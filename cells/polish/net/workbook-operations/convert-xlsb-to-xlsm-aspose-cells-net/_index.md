@@ -135,16 +135,20 @@ Aby uzyskać bardziej szczegółowe wskazówki, odwiedź naszą stronę [Dokumen
 
 ## Sekcja FAQ
 
-1. **Jaka jest różnica między XLSB i XLSM?**
-   - XLSB to format binarny zoptymalizowany pod względem rozmiaru; XLSM obsługuje makra w celu automatyzacji.
-2. **Czy Aspose.Cells wydajnie obsługuje duże pliki?**
-   - Tak, zarządza dużymi skoroszytami, wykorzystując funkcje optymalizacji wydajności.
-3. **Czy do korzystania ze wszystkich funkcji Aspose.Cells potrzebna jest płatna licencja?**
-   - Funkcje zaawansowane wymagają ważnej licencji, choć biblioteki można używać w trybie próbnym.
-4. **W jaki sposób Aspose.Cells zapewnia integralność danych podczas konwersji?**
-   - Zachowuje oryginalne formatowanie i strukturę, aby zagwarantować wysoką wierność odtwarzania pomiędzy formatami.
-5. **Jakie są najczęstsze problemy podczas konwersji formatów plików za pomocą Aspose.Cells?**
-   - Problemy takie jak nieprawidłowe ustawienia ścieżki lub błędy zarządzania pamięcią można złagodzić, stosując się do najlepszych praktyk opisanych tutaj.
+**Jaka jest różnica między XLSB i XLSM?**  
+XLSB to format binarny zoptymalizowany pod względem rozmiaru; XLSM obsługuje makra w celu automatyzacji.
+
+**Czy Aspose.Cells wydajnie obsługuje duże pliki?**  
+Tak, zarządza dużymi skoroszytami, wykorzystując funkcje optymalizacji wydajności.
+
+**Czy do korzystania ze wszystkich funkcji Aspose.Cells potrzebna jest płatna licencja?**  
+Funkcje zaawansowane wymagają ważnej licencji, choć biblioteki można używać w trybie próbnym.
+
+**W jaki sposób Aspose.Cells zapewnia integralność danych podczas konwersji?**  
+Zachowuje oryginalne formatowanie i strukturę, aby zagwarantować wysoką wierność odtwarzania pomiędzy formatami.
+
+**Jakie są najczęstsze problemy podczas konwersji formatów plików za pomocą Aspose.Cells?**  
+Problemy takie jak nieprawidłowe ustawienia ścieżki lub błędy zarządzania pamięcią można złagodzić, stosując się do najlepszych praktyk opisanych tutaj.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/)

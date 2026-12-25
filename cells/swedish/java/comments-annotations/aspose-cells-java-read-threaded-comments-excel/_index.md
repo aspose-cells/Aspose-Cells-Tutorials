@@ -123,16 +123,21 @@ Utforska andra funktioner i Aspose.Cells, som att skapa eller ändra kommentarer
 Redo att dyka djupare? Försök att implementera den här lösningen i dina egna projekt!
 
 ## FAQ-sektion
-1. **Hur hanterar jag flera kalkylblad för trådade kommentarer?**
-   - Gå igenom varje arbetsblad med hjälp av `workbook.getWorksheets().forEach()` och tillämpa samma logik.
-2. **Kan Aspose.Cells hantera andra Excel-filer än .xlsx?**
-   - Ja, den stöder olika format inklusive `.xls`, `.xlsm`, och mer.
-3. **Vad händer om jag stöter på fel när jag läser kommentarer?**
-   - Se till att dina filsökvägar är korrekta och att du har nödvändig behörighet att läsa filer.
-4. **Hur uppdaterar eller tar jag bort en trådad kommentar med hjälp av Aspose.Cells?**
-   - Använda `worksheet.getComments().add()` för uppdateringar, och `worksheet.getComments().removeAt(index)` för raderingar.
-5. **Finns det stöd för andra programmeringsspråk förutom Java?**
-   - Ja, Aspose.Cells är tillgängligt i C#, .NET, Python och mer.
+
+**Hur hanterar jag flera kalkylblad för trådade kommentarer?**  
+Gå igenom varje arbetsblad med hjälp av `workbook.getWorksheets().forEach()` och tillämpa samma logik.
+
+**Kan Aspose.Cells hantera andra Excel-filer än .xlsx?**  
+Ja, den stöder olika format inklusive `.xls`, `.xlsm`, och mer.
+
+**Vad händer om jag stöter på fel när jag läser kommentarer?**  
+Se till att dina filsökvägar är korrekta och att du har nödvändig behörighet att läsa filer.
+
+**Hur uppdaterar eller tar jag bort en trådad kommentar med hjälp av Aspose.Cells?**  
+Använda `worksheet.getComments().add()` för uppdateringar, och `worksheet.getComments().removeAt(index)` för raderingar.
+
+**Finns det stöd för andra programmeringsspråk förutom Java?**  
+Ja, Aspose.Cells är tillgängligt i C#, .NET, Python och mer.
 
 ## Resurser
 - [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/java/)

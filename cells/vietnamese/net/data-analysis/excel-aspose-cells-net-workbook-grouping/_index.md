@@ -159,20 +159,20 @@ Bạn đã sẵn sàng nâng cao kỹ năng Excel của mình chưa? Hãy thử 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Cells dành cho .NET là gì?**  
-   Một thư viện mạnh mẽ để quản lý và thao tác các tệp Excel theo chương trình.
-   
-2. **Làm thế nào để cài đặt Aspose.Cells trên máy của tôi?**  
-   Sử dụng .NET CLI hoặc Package Manager như đã nêu chi tiết ở trên.
+**Aspose.Cells dành cho .NET là gì?**  
+Một thư viện mạnh mẽ để quản lý và thao tác các tệp Excel theo chương trình.
 
-3. **Tôi có thể nhóm nhiều hàng hoặc cột cùng một lúc không?**  
-   Có, bạn có thể điều chỉnh `StartRow`, `TotalCount` cho các hàng và `StartColumn`, `TotalCount` cho các cột tương ứng.
+**Làm thế nào để cài đặt Aspose.Cells trên máy của tôi?**  
+Sử dụng .NET CLI hoặc Package Manager như đã nêu chi tiết ở trên.
 
-4. **Phải làm sao nếu tệp Excel của tôi quá lớn và không thể xử lý hiệu quả?**  
-   Hãy cân nhắc việc tối ưu hóa việc xử lý dữ liệu theo từng phần hoặc sử dụng các tính năng nâng cao của Aspose.Cells như phát trực tuyến.
+**Tôi có thể nhóm nhiều hàng hoặc cột cùng một lúc không?**  
+Có, bạn có thể điều chỉnh `StartRow`, `TotalCount` cho các hàng và `StartColumn`, `TotalCount` cho các cột tương ứng.
 
-5. **Tôi có thể tìm thêm tài nguyên về Aspose.Cells ở đâu?**  
-   Kiểm tra [Tài liệu Aspose](https://reference.aspose.com/cells/net/) và các liên kết khác được cung cấp để có hướng dẫn và hỗ trợ toàn diện.
+**Phải làm sao nếu tệp Excel của tôi quá lớn và không thể xử lý hiệu quả?**  
+Hãy cân nhắc việc tối ưu hóa việc xử lý dữ liệu theo từng phần hoặc sử dụng các tính năng nâng cao của Aspose.Cells như phát trực tuyến.
+
+**Tôi có thể tìm thêm tài nguyên về Aspose.Cells ở đâu?**  
+Kiểm tra [Tài liệu Aspose](https://reference.aspose.com/cells/net/) và các liên kết khác được cung cấp để có hướng dẫn và hỗ trợ toàn diện.
 
 ## Tài nguyên
 

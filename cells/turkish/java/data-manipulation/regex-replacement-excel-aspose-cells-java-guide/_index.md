@@ -146,16 +146,20 @@ Excel otomasyon yeteneklerinizi daha da geliştirmek için Aspose.Cells'in veri 
 
 ## SSS Bölümü
 
-1. **Büyük/küçük harf duyarlılığı için regex seçeneklerini nasıl yapılandırabilirim?**
-   - Kullanmak `replace.setCaseSensitive(true);` büyük/küçük harfe duyarlı değiştirmeleri etkinleştirmek için.
-2. **Bir çalışma kitabındaki birden fazla sayfadaki metni değiştirebilir miyim?**
-   - Evet, verilen kod parçacığı çalışma kitabındaki tüm erişilebilir hücrelerdeki metni değiştirir.
-3. **Regex desenim beklendiği gibi çalışmazsa ne olur?**
-   - Desen sözdiziminizi iki kez kontrol edin ve Java'nın regex motorunda doğru şekilde kaçış yapıldığından emin olun.
-4. **Aspose.Cells hakkında ek kaynakları nerede bulabilirim?**
-   - Ziyaret etmek [Aspose Belgeleri](https://reference.aspose.com/cells/java/) Kapsamlı kılavuzlar ve örnekler için.
-5. **Lisans satın almadan uygulamamı test etmenin bir yolu var mı?**
-   - Evet, şu adreste mevcut olan ücretsiz denemeyle başlayın: [Ücretsiz Deneme Alın](https://releases.aspose.com/cells/java/).
+**Büyük/küçük harf duyarlılığı için regex seçeneklerini nasıl yapılandırabilirim?**  
+Kullanmak `replace.setCaseSensitive(true);` büyük/küçük harfe duyarlı değiştirmeleri etkinleştirmek için.
+
+**Bir çalışma kitabındaki birden fazla sayfadaki metni değiştirebilir miyim?**  
+Evet, verilen kod parçacığı çalışma kitabındaki tüm erişilebilir hücrelerdeki metni değiştirir.
+
+**Regex desenim beklendiği gibi çalışmazsa ne olur?**  
+Desen sözdiziminizi iki kez kontrol edin ve Java'nın regex motorunda doğru şekilde kaçış yapıldığından emin olun.
+
+**Aspose.Cells hakkında ek kaynakları nerede bulabilirim?**  
+Ziyaret etmek [Aspose Belgeleri](https://reference.aspose.com/cells/java/) Kapsamlı kılavuzlar ve örnekler için.
+
+**Lisans satın almadan uygulamamı test etmenin bir yolu var mı?**  
+Evet, şu adreste mevcut olan ücretsiz denemeyle başlayın: [Ücretsiz Deneme Alın](https://releases.aspose.com/cells/java/).
 
 ## Kaynaklar
 - Belgeler: [Aspose.Cells Java Belgeleri](https://reference.aspose.com/cells/java/)

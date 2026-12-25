@@ -163,20 +163,21 @@ Seguendo questa guida, hai imparato come impostare le directory per la gestione 
 Prova ad implementare queste soluzioni nel tuo prossimo progetto e scopri la differenza che fanno!
 
 ## Sezione FAQ
-1. **Che cos'è Aspose.Cells per .NET?**
-   - Una libreria che consente di lavorare con i file Excel a livello di programmazione, offrendo funzionalità come la creazione, la manipolazione e l'applicazione di stili alle cartelle di lavoro.
 
-2. **Come faccio a installare Aspose.Cells nel mio progetto?**
-   - Utilizzare la CLI .NET o Package Manager con `dotnet add package Aspose.Cells` O `PM> NuGet\Install-Package Aspose.Cells`.
+**Che cos'è Aspose.Cells per .NET?**  
+Una libreria che consente di lavorare con i file Excel a livello di programmazione, offrendo funzionalità come la creazione, la manipolazione e l'applicazione di stili alle cartelle di lavoro.
 
-3. **Posso applicare uno stile a intere righe o colonne?**
-   - Sì, puoi applicare stili a intere righe e colonne utilizzando i metodi forniti da Aspose.Cells.
+**Come faccio a installare Aspose.Cells nel mio progetto?**  
+Utilizzare la CLI .NET o Package Manager con `dotnet add package Aspose.Cells` O `PM> NuGet\Install-Package Aspose.Cells`.
 
-4. **Quali sono alcuni problemi comuni durante il salvataggio delle cartelle di lavoro?**
-   - Prima di tentare di salvare i file, assicurarsi che le directory esistano e gestire le eccezioni relative alle autorizzazioni dei file.
+**Posso applicare uno stile a intere righe o colonne?**  
+Sì, puoi applicare stili a intere righe e colonne utilizzando i metodi forniti da Aspose.Cells.
 
-5. **Come posso ottimizzare le prestazioni con file Excel di grandi dimensioni?**
-   - Utilizzare pratiche che consentono di utilizzare in modo efficiente la memoria, come lo streaming dei dati, anziché caricare interi file nella memoria.
+**Quali sono alcuni problemi comuni durante il salvataggio delle cartelle di lavoro?**  
+Prima di tentare di salvare i file, assicurarsi che le directory esistano e gestire le eccezioni relative alle autorizzazioni dei file.
+
+**Come posso ottimizzare le prestazioni con file Excel di grandi dimensioni?**  
+Utilizzare pratiche che consentono di utilizzare in modo efficiente la memoria, come lo streaming dei dati, anziché caricare interi file nella memoria.
 
 ## Risorse
 - [Documentazione di Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

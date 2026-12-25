@@ -162,20 +162,20 @@ Aspose.Cells를 더 자세히 알아보려면 광범위한 설명서를 살펴�
 
 ## FAQ 섹션
 
-1. **Java용 Aspose.Cells란 무엇인가요?**
-   - Microsoft Office를 설치하지 않고도 개발자가 Excel 파일을 프로그래밍 방식으로 만들고, 수정하고, 변환할 수 있는 강력한 API입니다.
+**Java용 Aspose.Cells란 무엇인가요?**  
+Microsoft Office를 설치하지 않고도 개발자가 Excel 파일을 프로그래밍 방식으로 만들고, 수정하고, 변환할 수 있는 강력한 API입니다.
 
-2. **Aspose.Cells의 무료 평가판 라이선스를 받으려면 어떻게 해야 하나요?**
-   - 임시면허를 신청할 수 있습니다. [여기](https://purchase.aspose.com/temporary-license/) Aspose.Cells의 모든 기능을 살펴보세요.
+**Aspose.Cells의 무료 평가판 라이선스를 받으려면 어떻게 해야 하나요?**  
+임시면허를 신청할 수 있습니다. [여기](https://purchase.aspose.com/temporary-license/) Aspose.Cells의 모든 기능을 살펴보세요.
 
-3. **Aspose.Cells를 다른 프로그래밍 언어와 함께 사용할 수 있나요?**
-   - 네, Aspose는 .NET, C++ 등에 대한 라이브러리를 제공하여 다양한 기술 스택 간 통합이 가능합니다.
+**Aspose.Cells를 다른 프로그래밍 언어와 함께 사용할 수 있나요?**  
+네, Aspose는 .NET, C++ 등에 대한 라이브러리를 제공하여 다양한 기술 스택 간 통합이 가능합니다.
 
-4. **Java를 사용하여 Excel에서 글꼴 크기를 설정할 때 일반적으로 발생하는 문제는 무엇입니까?**
-   - 일반적인 문제로는 잘못된 라이브러리 버전이나 경로가 있습니다. 모든 종속성이 최신 상태이고 올바르게 구성되어 있는지 확인하세요.
+**Java를 사용하여 Excel에서 글꼴 크기를 설정할 때 일반적으로 발생하는 문제는 무엇입니까?**  
+일반적인 문제로는 잘못된 라이브러리 버전이나 경로가 있습니다. 모든 종속성이 최신 상태이고 올바르게 구성되어 있는지 확인하세요.
 
-5. **Aspose.Cells for Java에 대한 고급 튜토리얼은 어디에서 찾을 수 있나요?**
-   - 공식 문서 사이트에서는 포괄적인 가이드와 예시를 제공합니다. [Aspose 문서](https://reference.aspose.com/cells/java/).
+**Aspose.Cells for Java에 대한 고급 튜토리얼은 어디에서 찾을 수 있나요?**  
+공식 문서 사이트에서는 포괄적인 가이드와 예시를 제공합니다. [Aspose 문서](https://reference.aspose.com/cells/java/).
 
 ## 자원
 - **선적 서류 비치:** 자세한 API 참조를 살펴보세요. [Aspose.Cells Java 문서](https://reference.aspose.com/cells/java/).

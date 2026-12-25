@@ -97,16 +97,21 @@ You've learned how to use Aspose.Cells for .NET to find formula cells in Excel w
 **Next Steps**: Explore other Aspose.Cells features like creating or modifying Excel files programmatically. Consult the documentation for more insights.
 
 ## FAQ Section
-1. **Can I use Aspose.Cells for large datasets?**
-   - Yes, it's optimized for performance. Consider memory management practices with very large files.
-2. **Is there a cost to using Aspose.Cells?**
-   - A free trial license is available. Purchase a license for continuous use.
-3. **How do I troubleshoot common issues?**
-   - Refer to the [Aspose forum](https://forum.aspose.com/c/cells/9) for community support and troubleshooting tips.
-4. **Can Aspose.Cells be used with other programming languages?**
-   - It supports multiple platforms, including Java, C++, Python, etc., but this guide focuses on .NET specifically.
-5. **What if I can't find a specific formula cell?**
-   - Ensure the search string matches exactly and verify that the worksheet contains the formula you're searching for.
+
+**Can I use Aspose.Cells for large datasets?**  
+Yes, it's optimized for performance. Consider memory management practices with very large files.
+
+**Is there a cost to using Aspose.Cells?**  
+A free trial license is available. Purchase a license for continuous use.
+
+**How do I troubleshoot common issues?**  
+Refer to the [Aspose forum](https://forum.aspose.com/c/cells/9) for community support and troubleshooting tips.
+
+**Can Aspose.Cells be used with other programming languages?**  
+It supports multiple platforms, including Java, C++, Python, etc., but this guide focuses on .NET specifically.
+
+**What if I can't find a specific formula cell?**  
+Ensure the search string matches exactly and verify that the worksheet contains the formula you're searching for.
 
 ## Resources
 For further exploration:

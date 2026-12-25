@@ -135,20 +135,20 @@ Klaar om het uit te proberen? Implementeer deze oplossing vandaag nog in uw proj
 
 ## FAQ-sectie
 
-1. **Wat is het belangrijkste gebruik van sorteren op celkleur?**
-   - Sorteren op celkleur is ideaal voor het visueel onderscheiden van gegevens en het automatiseren van taken op basis van specifieke voorwaarden.
+**Wat is het belangrijkste gebruik van sorteren op celkleur?**  
+Sorteren op celkleur is ideaal voor het visueel onderscheiden van gegevens en het automatiseren van taken op basis van specifieke voorwaarden.
 
-2. **Kan ik meerdere kolommen tegelijk op verschillende kleuren sorteren?**
-   - Ja, u kunt meerdere sleutels toevoegen aan de `DataSorter` object, elk met zijn eigen criteria.
+**Kan ik meerdere kolommen tegelijk op verschillende kleuren sorteren?**  
+Ja, u kunt meerdere sleutels toevoegen aan de `DataSorter` object, elk met zijn eigen criteria.
 
-3. **Wat moet ik doen als mijn sorteerbewerking mislukt?**
-   - Controleer op veelvoorkomende problemen, zoals onjuiste celverwijzingen of niet-ondersteunde gegevenstypen in uw dataset.
+**Wat moet ik doen als mijn sorteerbewerking mislukt?**  
+Controleer op veelvoorkomende problemen, zoals onjuiste celverwijzingen of niet-ondersteunde gegevenstypen in uw dataset.
 
-4. **Is het mogelijk om gegevens te sorteren zonder Aspose.Cells te gebruiken?**
-   - Hoewel het mogelijk is, biedt Aspose.Cells een efficiëntere en veelzijdigere oplossing, speciaal ontwikkeld voor .NET-toepassingen.
+**Is het mogelijk om gegevens te sorteren zonder Aspose.Cells te gebruiken?**  
+Hoewel het mogelijk is, biedt Aspose.Cells een efficiëntere en veelzijdigere oplossing, speciaal ontwikkeld voor .NET-toepassingen.
 
-5. **Hoe kan ik ondersteuning krijgen als ik een probleem tegenkom?**
-   - Bezoek de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9) voor hulp van experts en ontwikkelaars uit de gemeenschap.
+**Hoe kan ik ondersteuning krijgen als ik een probleem tegenkom?**  
+Bezoek de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9) voor hulp van experts en ontwikkelaars uit de gemeenschap.
 
 ## Bronnen
 - **Documentatie:** Ontdek gedetailleerde gidsen op [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/).

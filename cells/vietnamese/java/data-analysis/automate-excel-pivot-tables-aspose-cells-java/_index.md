@@ -153,16 +153,22 @@ Trong hướng dẫn này, chúng tôi đã khám phá cách Aspose.Cells for Ja
 - Tích hợp Aspose.Cells vào các dự án lớn hơn
 Sẵn sàng để thử nó? Hãy lặn vào [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/java/) để biết thêm thông tin chi tiết!
 ## Phần Câu hỏi thường gặp (H2)
-1. **Làm thế nào để cài đặt Aspose.Cells vào dự án Java của tôi?**
-   - Sử dụng phụ thuộc Maven hoặc Gradle như được hiển thị ở trên.
-2. **Tôi có thể định dạng nhiều ô cùng lúc không?**
-   - Có, lặp lại các tập hợp ô và áp dụng kiểu bằng vòng lặp.
-3. **Một số vấn đề thường gặp khi truy cập bảng trục là gì?**
-   - Đảm bảo sổ làm việc chứa các bảng trục trước khi cố gắng truy cập để tránh `NullPointerException`.
-4. **Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả?**
-   - Hãy cân nhắc việc đọc và xử lý dữ liệu theo từng phần hoặc tối ưu hóa việc sử dụng bộ nhớ bằng cách loại bỏ các đối tượng ngay lập tức.
-5. **Tôi có thể nhận được hỗ trợ ở đâu nếu gặp vấn đề?**
-   - Thăm nom [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9) để được cộng đồng và các chuyên gia hỗ trợ.
+
+**Làm thế nào để cài đặt Aspose.Cells vào dự án Java của tôi?**  
+Sử dụng phụ thuộc Maven hoặc Gradle như được hiển thị ở trên.
+
+**Tôi có thể định dạng nhiều ô cùng lúc không?**  
+Có, lặp lại các tập hợp ô và áp dụng kiểu bằng vòng lặp.
+
+**Một số vấn đề thường gặp khi truy cập bảng trục là gì?**  
+Đảm bảo sổ làm việc chứa các bảng trục trước khi cố gắng truy cập để tránh `NullPointerException`.
+
+**Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả?**  
+Hãy cân nhắc việc đọc và xử lý dữ liệu theo từng phần hoặc tối ưu hóa việc sử dụng bộ nhớ bằng cách loại bỏ các đối tượng ngay lập tức.
+
+**Tôi có thể nhận được hỗ trợ ở đâu nếu gặp vấn đề?**  
+Thăm nom [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9) để được cộng đồng và các chuyên gia hỗ trợ.
+
 ## Tài nguyên
 - **Tài liệu:** Khám phá thêm tại [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/java/)
 - **Tải xuống:** Nhận phiên bản mới nhất [đây](https://releases.aspose.com/cells/java/)

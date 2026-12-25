@@ -146,16 +146,21 @@ Dans ce tutoriel, nous avons découvert comment créer des classeurs, personnali
 Pour explorer davantage les fonctionnalités d'Aspose.Cells, plongez dans le [documentation](https://reference.aspose.com/cells/java/) ou expérimentez différentes configurations en fonction de vos besoins.
 
 ## Section FAQ
-1. **Comment modifier le format de papier par défaut ?**
-   - Utiliser `customPaperSize()` méthode dans la classe PageSetup.
-2. **Aspose.Cells peut-il gérer efficacement les fichiers Excel volumineux ?**
-   - Oui, il est conçu pour gérer de grands ensembles de données avec des performances optimisées.
-3. **Une licence est-elle requise pour utiliser Aspose.Cells ?**
-   - Un essai gratuit est disponible ; cependant, une licence est nécessaire pour une utilisation commerciale.
-4. **Comment convertir un fichier Excel en PDF à l'aide de Java ?**
-   - Utilisez le `save()` méthode avec `SaveFormat.PDF`.
-5. **Quels sont les problèmes courants lors de la définition de formats de papier personnalisés ?**
-   - Assurez-vous que les dimensions correspondent aux capacités de l’imprimante et vérifiez la configuration de votre environnement.
+
+**Comment modifier le format de papier par défaut ?**  
+Utiliser `customPaperSize()` méthode dans la classe PageSetup.
+
+**Aspose.Cells peut-il gérer efficacement les fichiers Excel volumineux ?**  
+Oui, il est conçu pour gérer de grands ensembles de données avec des performances optimisées.
+
+**Une licence est-elle requise pour utiliser Aspose.Cells ?**  
+Un essai gratuit est disponible ; cependant, une licence est nécessaire pour une utilisation commerciale.
+
+**Comment convertir un fichier Excel en PDF à l'aide de Java ?**  
+Utilisez le `save()` méthode avec `SaveFormat.PDF`.
+
+**Quels sont les problèmes courants lors de la définition de formats de papier personnalisés ?**  
+Assurez-vous que les dimensions correspondent aux capacités de l’imprimante et vérifiez la configuration de votre environnement.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/cells/java/)

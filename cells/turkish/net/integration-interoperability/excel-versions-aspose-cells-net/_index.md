@@ -148,16 +148,21 @@ Aspose.Cells for .NET kullanarak Excel dosyalarından sürüm bilgilerini etkili
 Bir sonraki adımı atmaya hazır mısınız? Bu çözümü projelerinize uygulayın ve keşfedin [Aspose Belgeleri](https://reference.aspose.com/cells/net/).
 
 ## SSS Bölümü
-1. **Aspose.Cells sürüm alma için hangi formatları destekler?**
-   - Hem XLS hem XLSX formatları.
-2. **Bu özelliği bir web uygulamasında kullanabilir miyim?**
-   - Evet, Excel dosyalarını online yönetmek için ASP.NET uygulamalarına entegre edilebilir.
-3. **Üretim amaçlı kullanım için lisansa ihtiyacım var mı?**
-   - Üretim ortamlarında tam işlevsellik için geçerli bir lisansa ihtiyaç vardır.
-4. **Excel dosyasında sürüm bilgisi eksikse ne olur?**
-   - `BuiltInDocumentProperties.Version` null veya varsayılan değerler döndürebilir.
-5. **Sürüm dizelerindeki farklı yerel ayarları nasıl işleyebilirim?**
-   - Sürüm numaralarını uygun şekilde biçimlendirmek ve yorumlamak için .NET'in küreselleştirme özelliklerini kullanın.
+
+**Aspose.Cells sürüm alma için hangi formatları destekler?**  
+Hem XLS hem XLSX formatları.
+
+**Bu özelliği bir web uygulamasında kullanabilir miyim?**  
+Evet, Excel dosyalarını online yönetmek için ASP.NET uygulamalarına entegre edilebilir.
+
+**Üretim amaçlı kullanım için lisansa ihtiyacım var mı?**  
+Üretim ortamlarında tam işlevsellik için geçerli bir lisansa ihtiyaç vardır.
+
+**Excel dosyasında sürüm bilgisi eksikse ne olur?**  
+`BuiltInDocumentProperties.Version` null veya varsayılan değerler döndürebilir.
+
+**Sürüm dizelerindeki farklı yerel ayarları nasıl işleyebilirim?**  
+Sürüm numaralarını uygun şekilde biçimlendirmek ve yorumlamak için .NET'in küreselleştirme özelliklerini kullanın.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/)

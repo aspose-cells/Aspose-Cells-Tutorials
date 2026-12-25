@@ -164,20 +164,20 @@ Découvrez d'autres fonctionnalités d'Aspose.Cells telles que les calculs de fo
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Cells pour .NET ?**
-   - Une bibliothèque puissante pour gérer les feuilles de calcul Excel par programmation.
-   
-2. **Puis-je utiliser Aspose.Cells avec d’autres langages de programmation ?**
-   - Oui, il prend en charge plusieurs langages, notamment Java et Python.
+**Qu'est-ce qu'Aspose.Cells pour .NET ?**  
+Une bibliothèque puissante pour gérer les feuilles de calcul Excel par programmation.
 
-3. **L’utilisation d’Aspose.Cells a-t-elle un coût ?**
-   - Un essai gratuit est disponible. Pour une utilisation continue, vous devez acheter une licence.
+**Puis-je utiliser Aspose.Cells avec d’autres langages de programmation ?**  
+Oui, il prend en charge plusieurs langages, notamment Java et Python.
 
-4. **Comment gérer efficacement les fichiers Excel volumineux ?**
-   - Utilisez les méthodes de traitement par lots fournies par Aspose.Cells pour des performances optimales.
+**L’utilisation d’Aspose.Cells a-t-elle un coût ?**  
+Un essai gratuit est disponible. Pour une utilisation continue, vous devez acheter une licence.
 
-5. **Aspose.Cells peut-il être intégré aux services cloud ?**
-   - Oui, il peut être utilisé conjointement avec diverses plates-formes cloud pour améliorer l’évolutivité et l’accessibilité.
+**Comment gérer efficacement les fichiers Excel volumineux ?**  
+Utilisez les méthodes de traitement par lots fournies par Aspose.Cells pour des performances optimales.
+
+**Aspose.Cells peut-il être intégré aux services cloud ?**  
+Oui, il peut être utilisé conjointement avec diverses plates-formes cloud pour améliorer l’évolutivité et l’accessibilité.
 
 ## Ressources
 

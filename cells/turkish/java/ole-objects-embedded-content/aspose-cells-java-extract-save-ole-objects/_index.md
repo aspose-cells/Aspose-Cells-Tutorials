@@ -171,16 +171,20 @@ Java uygulamalarınızı daha da genişletmek için Aspose.Cells'in grafik düze
 
 ## SSS Bölümü
 
-1. **Desteklenmeyen OLE nesne biçimlerini nasıl işlerim?**
-   - Bilinmeyen nesneler için varsayılan bir format (örneğin JPG) kullanın.
-2. **Birden fazla sayfadan OLE nesnelerini çıkarabilir miyim?**
-   - Evet, çalışma kitabındaki her çalışma sayfasının üzerinde yineleme yapın ve çıkarma işlemini tekrarlayın.
-3. **Bir OLE nesnesi doğru şekilde kaydedilemezse ne olur?**
-   - Dosya izinlerini kontrol edin ve çıktı dizini yollarının doğru olduğundan emin olun.
-4. **Aspose.Cells tüm Excel sürümlerini destekliyor mu?**
-   - Aspose.Cells, XLS gibi eski formatlar da dahil olmak üzere çok çeşitli Excel formatlarını destekler.
-5. **Büyük dosyalarla çalışırken performansı nasıl optimize edebilirim?**
-   - Bellek kullanımını etkili bir şekilde yönetmek için, işlemleri parçalar halinde yapmayı veya dosya akışı tekniklerini kullanmayı düşünün.
+**Desteklenmeyen OLE nesne biçimlerini nasıl işlerim?**  
+Bilinmeyen nesneler için varsayılan bir format (örneğin JPG) kullanın.
+
+**Birden fazla sayfadan OLE nesnelerini çıkarabilir miyim?**  
+Evet, çalışma kitabındaki her çalışma sayfasının üzerinde yineleme yapın ve çıkarma işlemini tekrarlayın.
+
+**Bir OLE nesnesi doğru şekilde kaydedilemezse ne olur?**  
+Dosya izinlerini kontrol edin ve çıktı dizini yollarının doğru olduğundan emin olun.
+
+**Aspose.Cells tüm Excel sürümlerini destekliyor mu?**  
+Aspose.Cells, XLS gibi eski formatlar da dahil olmak üzere çok çeşitli Excel formatlarını destekler.
+
+**Büyük dosyalarla çalışırken performansı nasıl optimize edebilirim?**  
+Bellek kullanımını etkili bir şekilde yönetmek için, işlemleri parçalar halinde yapmayı veya dosya akışı tekniklerini kullanmayı düşünün.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/cells/java/)

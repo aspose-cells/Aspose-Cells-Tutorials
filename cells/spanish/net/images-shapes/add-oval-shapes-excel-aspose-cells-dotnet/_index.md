@@ -215,16 +215,20 @@ En este tutorial, exploramos cómo agregar y configurar formas ovaladas en hojas
 
 ## Sección de preguntas frecuentes
 
-1. **¿Puedo utilizar Aspose.Cells sin una licencia?**
-   - Sí, pero con algunas limitaciones. Hay una versión de prueba disponible.
-2. **¿Cómo cambio el color de una forma ovalada?**
-   - Utilice el `FillFormat` Propiedad para personalizar el color y el estilo de relleno.
-3. **¿Es posible agregar texto dentro de una forma ovalada?**
-   - Sí, puedes insertar formas de texto dentro de óvalos usando la API de Aspose.Cells.
-4. **¿Puedo automatizar este proceso para varios archivos?**
-   - Por supuesto, recorra su conjunto de archivos y aplique estos métodos mediante programación.
-5. **¿Cuáles son los requisitos del sistema para ejecutar Aspose.Cells?**
-   - Es compatible con .NET Framework 2.0 y superior, incluidos .NET Core y .NET 5/6.
+**¿Puedo utilizar Aspose.Cells sin una licencia?**  
+Sí, pero con algunas limitaciones. Hay una versión de prueba disponible.
+
+**¿Cómo cambio el color de una forma ovalada?**  
+Utilice el `FillFormat` Propiedad para personalizar el color y el estilo de relleno.
+
+**¿Es posible agregar texto dentro de una forma ovalada?**  
+Sí, puedes insertar formas de texto dentro de óvalos usando la API de Aspose.Cells.
+
+**¿Puedo automatizar este proceso para varios archivos?**  
+Por supuesto, recorra su conjunto de archivos y aplique estos métodos mediante programación.
+
+**¿Cuáles son los requisitos del sistema para ejecutar Aspose.Cells?**  
+Es compatible con .NET Framework 2.0 y superior, incluidos .NET Core y .NET 5/6.
 
 ## Recursos
 - [Documentación de Aspose.Cells](https://reference.aspose.com/cells/net/)

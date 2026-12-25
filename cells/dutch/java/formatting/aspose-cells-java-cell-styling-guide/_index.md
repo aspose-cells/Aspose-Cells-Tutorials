@@ -119,16 +119,22 @@ In dit gedeelte laten we zien hoe u een cel kunt stylen met behulp van verschill
 Door deze handleiding te volgen, beschikt u nu over de tools om cellen in Excel-bestanden efficiënt te stylen met Aspose.Cells voor Java. Dit verbetert niet alleen uw gegevenspresentatie, maar bespaart ook tijd ten opzichte van handmatige aanpassingen. Ontdek meer functies van Aspose.Cells door hun website te bezoeken. [documentatie](https://reference.aspose.com/cells/java/).
 Klaar om je Excel-sheets te stylen? Probeer het eens en ontdek de mogelijkheden!
 ## FAQ-sectie
-1. **Hoe stel ik aangepaste lettertypen in cellen in?**
-   - Gebruik `Font` klassemethoden zoals `setFontName()` En `setBold()`.
-2. **Kan ik stijlen voorwaardelijk toepassen op basis van celwaarden?**
-   - Ja, gebruik Java-logica om voorwaarden te bepalen voordat stijlen worden toegepast.
-3. **Wat als mijn werkmap meerdere vellen bevat?**
-   - U kunt ze openen met behulp van de `getWorksheets().get(index)` methode.
-4. **Hoe kan ik grote Excel-bestanden efficiënt verwerken?**
-   - Verwerk gegevens in delen en optimaliseer het geheugengebruik met de streamingfuncties van Aspose.
-5. **Waar kan ik extra stylingopties vinden?**
-   - Raadpleeg de [Aspose.Cells voor Java-documentatie](https://reference.aspose.com/cells/java/).
+
+**Hoe stel ik aangepaste lettertypen in cellen in?**  
+Gebruik `Font` klassemethoden zoals `setFontName()` En `setBold()`.
+
+**Kan ik stijlen voorwaardelijk toepassen op basis van celwaarden?**  
+Ja, gebruik Java-logica om voorwaarden te bepalen voordat stijlen worden toegepast.
+
+**Wat als mijn werkmap meerdere vellen bevat?**  
+U kunt ze openen met behulp van de `getWorksheets().get(index)` methode.
+
+**Hoe kan ik grote Excel-bestanden efficiënt verwerken?**  
+Verwerk gegevens in delen en optimaliseer het geheugengebruik met de streamingfuncties van Aspose.
+
+**Waar kan ik extra stylingopties vinden?**  
+Raadpleeg de [Aspose.Cells voor Java-documentatie](https://reference.aspose.com/cells/java/).
+
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/cells/java/)
 - [Download Bibliotheek](https://releases.aspose.com/cells/java/)

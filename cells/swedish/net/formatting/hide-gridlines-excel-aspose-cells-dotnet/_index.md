@@ -123,16 +123,21 @@ Genom att följa den här handledningen har du lärt dig hur du använder Aspose
 **Nästa steg**Experimentera med andra funktioner som erbjuds av Aspose.Cells, som datamanipulation eller diagram, för att ytterligare förbättra dina Excel-filer.
 
 ## FAQ-sektion
-1. **Vad är Aspose.Cells för .NET?**
-   - Det är ett bibliotek som låter utvecklare manipulera Excel-filer programmatiskt i C#- och .NET-applikationer.
-2. **Behöver jag en licens för att använda Aspose.Cells?**
-   - Även om du kan börja med en gratis provperiod krävs en licens för fortsatt eller avancerad användning.
-3. **Hur konfigurerar jag Aspose.Cells i mitt projekt?**
-   - Installera det via .NET CLI eller pakethanterarkonsolen som visas ovan.
-4. **Kan jag dölja rutnät från alla ark samtidigt?**
-   - För närvarande behöver du komma åt varje arbetsblad individuellt och ställa in `IsGridlinesVisible` till falskt.
-5. **Vilka andra anpassningsalternativ finns det i Aspose.Cells?**
-   - Du kan formatera celler, skapa diagram, använda formler och mycket mer.
+
+**Vad är Aspose.Cells för .NET?**  
+Det är ett bibliotek som låter utvecklare manipulera Excel-filer programmatiskt i C#- och .NET-applikationer.
+
+**Behöver jag en licens för att använda Aspose.Cells?**  
+Även om du kan börja med en gratis provperiod krävs en licens för fortsatt eller avancerad användning.
+
+**Hur konfigurerar jag Aspose.Cells i mitt projekt?**  
+Installera det via .NET CLI eller pakethanterarkonsolen som visas ovan.
+
+**Kan jag dölja rutnät från alla ark samtidigt?**  
+För närvarande behöver du komma åt varje arbetsblad individuellt och ställa in `IsGridlinesVisible` till falskt.
+
+**Vilka andra anpassningsalternativ finns det i Aspose.Cells?**  
+Du kan formatera celler, skapa diagram, använda formler och mycket mer.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/cells/net/)

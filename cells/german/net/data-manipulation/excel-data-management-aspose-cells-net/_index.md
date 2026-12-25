@@ -123,16 +123,21 @@ Sie haben nun gelernt, wie Sie mit Aspose.Cells für .NET eine ODS-Datei in eine
 Um die Funktionen von Aspose.Cells weiter zu erkunden, sollten Sie in ihre eintauchen [Dokumentation](https://reference.aspose.com/cells/net/) oder experimentieren Sie mit erweiterten Funktionen, die in ihrer Bibliothek verfügbar sind.
 
 ## FAQ-Bereich
-1. **Wie verarbeite ich große Datensätze mit Aspose.Cells?**
-   - Verwenden Sie Massenvorgänge und verwalten Sie Ressourcen sorgfältig, um die Leistung zu optimieren.
-2. **Kann ich Aspose.Cells kostenlos nutzen?**
-   - Ja, es ist eine kostenlose Testversion verfügbar, für eine erweiterte Nutzung benötigen Sie jedoch möglicherweise eine Lizenz.
-3. **Welche Dateiformate werden von Aspose.Cells unterstützt?**
-   - Es unterstützt verschiedene Formate, darunter XLSX, ODS und CSV.
-4. **Wie gehe ich mit Lizenzierungsproblemen bei Aspose.Cells um?**
-   - Befolgen Sie die Schritte, um eine temporäre oder vollständige Lizenz von der Website zu erwerben.
-5. **Wo finde ich Unterstützung, wenn ich auf Probleme stoße?**
-   - Besuchen Sie die [Aspose-Supportforum](https://forum.aspose.com/c/cells/9) um Hilfe.
+
+**Wie verarbeite ich große Datensätze mit Aspose.Cells?**  
+Verwenden Sie Massenvorgänge und verwalten Sie Ressourcen sorgfältig, um die Leistung zu optimieren.
+
+**Kann ich Aspose.Cells kostenlos nutzen?**  
+Ja, es ist eine kostenlose Testversion verfügbar, für eine erweiterte Nutzung benötigen Sie jedoch möglicherweise eine Lizenz.
+
+**Welche Dateiformate werden von Aspose.Cells unterstützt?**  
+Es unterstützt verschiedene Formate, darunter XLSX, ODS und CSV.
+
+**Wie gehe ich mit Lizenzierungsproblemen bei Aspose.Cells um?**  
+Befolgen Sie die Schritte, um eine temporäre oder vollständige Lizenz von der Website zu erwerben.
+
+**Wo finde ich Unterstützung, wenn ich auf Probleme stoße?**  
+Besuchen Sie die [Aspose-Supportforum](https://forum.aspose.com/c/cells/9) um Hilfe.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/cells/net/)

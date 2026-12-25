@@ -148,16 +148,21 @@ Most már megtanultad, hogyan módosíthatod egy Excel-diagram adatforrását az
 Készen állsz alkalmazni a tanultakat? Alkalmazd ezeket a megoldásokat a projektjeidben még ma!
 
 ## GYIK szekció
-1. **Mire használják az Aspose.Cells for .NET-et?**
-   - Ez egy olyan könyvtár, amely lehetővé teszi az Excel-fájlok programozott kezelését, beleértve az adatok és diagramok olvasását, írását és módosítását.
-2. **Használhatom az Aspose.Cells-t más programozási nyelvekkel?**
-   - Igen, több platformot is támogat, beleértve a Java, C++ és Python nyelveket.
-3. **Hogyan kezelhetek nagy adathalmazokat hatékonyan az Aspose.Cells segítségével?**
-   - Használjon hatékony adatszerkezeteket és kötegelt feldolgozást az erőforrások hatékony kezeléséhez.
-4. **Melyek az Aspose.Cells .NET-hez való használatának legfontosabb előnyei?**
-   - Nagy teljesítményt, platformfüggetlen támogatást és átfogó Excel-manipulációs képességeket kínál.
-5. **Van-e korlátozás az Aspose.Cells-szel hozzáadható munkalapok számára?**
-   - Nincs szigorú korlát, de ajánlott az erőforrásokat körültekintően kezelni, ha sok munkalappal dolgozunk.
+
+**Mire használják az Aspose.Cells for .NET-et?**  
+Ez egy olyan könyvtár, amely lehetővé teszi az Excel-fájlok programozott kezelését, beleértve az adatok és diagramok olvasását, írását és módosítását.
+
+**Használhatom az Aspose.Cells-t más programozási nyelvekkel?**  
+Igen, több platformot is támogat, beleértve a Java, C++ és Python nyelveket.
+
+**Hogyan kezelhetek nagy adathalmazokat hatékonyan az Aspose.Cells segítségével?**  
+Használjon hatékony adatszerkezeteket és kötegelt feldolgozást az erőforrások hatékony kezeléséhez.
+
+**Melyek az Aspose.Cells .NET-hez való használatának legfontosabb előnyei?**  
+Nagy teljesítményt, platformfüggetlen támogatást és átfogó Excel-manipulációs képességeket kínál.
+
+**Van-e korlátozás az Aspose.Cells-szel hozzáadható munkalapok számára?**  
+Nincs szigorú korlát, de ajánlott az erőforrásokat körültekintően kezelni, ha sok munkalappal dolgozunk.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

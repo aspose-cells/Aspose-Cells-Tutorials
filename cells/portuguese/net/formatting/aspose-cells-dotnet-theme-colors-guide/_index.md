@@ -127,20 +127,21 @@ Seguindo este guia, você aprendeu a usar o Aspose.Cells para .NET com eficiênc
 Explore mais recursos do Aspose.Cells analisando sua extensa documentação e experimentando opções de estilo mais complexas.
 
 ## Seção de perguntas frequentes (H2)
-1. **O que são cores de tema?**
-   - As cores do tema são paletas de cores predefinidas que garantem consistência visual em diferentes versões de documentos do Excel.
 
-2. **Como aplico vários estilos a uma célula?**
-   - Encadeie as propriedades do estilo antes de aplicá-las usando `SetStyle()`.
+**O que são cores de tema?**  
+As cores do tema são paletas de cores predefinidas que garantem consistência visual em diferentes versões de documentos do Excel.
 
-3. **Posso usar o Aspose.Cells com o .NET Core?**
-   - Sim, o Aspose.Cells é compatível com aplicativos .NET Framework e .NET Core.
+**Como aplico vários estilos a uma célula?**  
+Encadeie as propriedades do estilo antes de aplicá-las usando `SetStyle()`.
 
-4. **E se meu arquivo não for salvo corretamente?**
-   - Verifique se você tem as permissões corretas para gravar arquivos no disco e se não há erros de sintaxe no seu código.
+**Posso usar o Aspose.Cells com o .NET Core?**  
+Sim, o Aspose.Cells é compatível com aplicativos .NET Framework e .NET Core.
 
-5. **É possível automatizar a geração de relatórios do Excel usando o Aspose.Cells?**
-   - Com certeza! O Aspose.Cells fornece uma estrutura robusta para automatizar diversas tarefas no Excel, incluindo a geração de relatórios.
+**E se meu arquivo não for salvo corretamente?**  
+Verifique se você tem as permissões corretas para gravar arquivos no disco e se não há erros de sintaxe no seu código.
+
+**É possível automatizar a geração de relatórios do Excel usando o Aspose.Cells?**  
+Com certeza! O Aspose.Cells fornece uma estrutura robusta para automatizar diversas tarefas no Excel, incluindo a geração de relatórios.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/cells/net/)

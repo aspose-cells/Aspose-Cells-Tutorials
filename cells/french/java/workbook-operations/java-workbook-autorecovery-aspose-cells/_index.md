@@ -155,16 +155,21 @@ Dans ce tutoriel, vous avez appris à gérer efficacement les paramètres de ré
 Prêt à prendre le contrôle de vos fichiers Excel ? Essayez cette solution pour votre prochain projet !
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Cells pour Java ?**
-   - Une bibliothèque puissante qui vous permet de travailler avec des fichiers Excel par programmation en Java, offrant des fonctionnalités étendues au-delà de la manipulation de fichiers de base.
-2. **Comment gérer efficacement les fichiers Excel volumineux ?**
-   - Utilisez les API de streaming fournies par Aspose.Cells et optimisez l'utilisation de la mémoire en traitant les données par blocs.
-3. **Puis-je personnaliser le format de sortie des fichiers Excel enregistrés ?**
-   - Oui, vous pouvez définir diverses options d’enregistrement pour contrôler des aspects tels que la compression, le formatage, etc.
-4. **Qu'est-ce qu'une licence temporaire pour Aspose.Cells ?**
-   - Une licence gratuite qui accorde un accès complet à toutes les fonctionnalités à des fins d'évaluation sans limitations pendant sa période de validité.
-5. **Comment intégrer Aspose.Cells avec d'autres systèmes ?**
-   - Utilisez l’API robuste de la bibliothèque pour connecter et automatiser les tâches entre les classeurs Excel et vos applications ou bases de données.
+
+**Qu'est-ce qu'Aspose.Cells pour Java ?**  
+Une bibliothèque puissante qui vous permet de travailler avec des fichiers Excel par programmation en Java, offrant des fonctionnalités étendues au-delà de la manipulation de fichiers de base.
+
+**Comment gérer efficacement les fichiers Excel volumineux ?**  
+Utilisez les API de streaming fournies par Aspose.Cells et optimisez l'utilisation de la mémoire en traitant les données par blocs.
+
+**Puis-je personnaliser le format de sortie des fichiers Excel enregistrés ?**  
+Oui, vous pouvez définir diverses options d’enregistrement pour contrôler des aspects tels que la compression, le formatage, etc.
+
+**Qu'est-ce qu'une licence temporaire pour Aspose.Cells ?**  
+Une licence gratuite qui accorde un accès complet à toutes les fonctionnalités à des fins d'évaluation sans limitations pendant sa période de validité.
+
+**Comment intégrer Aspose.Cells avec d'autres systèmes ?**  
+Utilisez l’API robuste de la bibliothèque pour connecter et automatiser les tâches entre les classeurs Excel et vos applications ou bases de données.
 
 ## Ressources
 - **Documentation**: Explorez des guides complets sur [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/java/).

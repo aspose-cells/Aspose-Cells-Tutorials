@@ -146,16 +146,20 @@ Hãy cân nhắc khám phá các tính năng khác của Aspose.Cells, chẳng h
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để cấu hình tùy chọn regex cho phân biệt chữ hoa chữ thường?**
-   - Sử dụng `replace.setCaseSensitive(true);` để cho phép thay thế phân biệt chữ hoa chữ thường.
-2. **Tôi có thể thay thế văn bản trên nhiều trang tính trong một bảng tính không?**
-   - Có, đoạn mã được cung cấp sẽ thay thế văn bản trong tất cả các ô có thể truy cập được trong toàn bộ sổ làm việc.
-3. **Nếu mẫu biểu thức chính quy của tôi không hoạt động như mong đợi thì sao?**
-   - Kiểm tra lại cú pháp mẫu của bạn và đảm bảo nó được thoát đúng cho công cụ biểu thức chính quy của Java.
-4. **Tôi có thể tìm thêm tài nguyên về Aspose.Cells ở đâu?**
-   - Thăm nom [Tài liệu Aspose](https://reference.aspose.com/cells/java/) để có hướng dẫn và ví dụ toàn diện.
-5. **Có cách nào để kiểm tra việc triển khai của tôi mà không cần mua giấy phép không?**
-   - Có, hãy bắt đầu với bản dùng thử miễn phí có sẵn tại [Nhận bản dùng thử miễn phí](https://releases.aspose.com/cells/java/).
+**Làm thế nào để cấu hình tùy chọn regex cho phân biệt chữ hoa chữ thường?**  
+Sử dụng `replace.setCaseSensitive(true);` để cho phép thay thế phân biệt chữ hoa chữ thường.
+
+**Tôi có thể thay thế văn bản trên nhiều trang tính trong một bảng tính không?**  
+Có, đoạn mã được cung cấp sẽ thay thế văn bản trong tất cả các ô có thể truy cập được trong toàn bộ sổ làm việc.
+
+**Nếu mẫu biểu thức chính quy của tôi không hoạt động như mong đợi thì sao?**  
+Kiểm tra lại cú pháp mẫu của bạn và đảm bảo nó được thoát đúng cho công cụ biểu thức chính quy của Java.
+
+**Tôi có thể tìm thêm tài nguyên về Aspose.Cells ở đâu?**  
+Thăm nom [Tài liệu Aspose](https://reference.aspose.com/cells/java/) để có hướng dẫn và ví dụ toàn diện.
+
+**Có cách nào để kiểm tra việc triển khai của tôi mà không cần mua giấy phép không?**  
+Có, hãy bắt đầu với bản dùng thử miễn phí có sẵn tại [Nhận bản dùng thử miễn phí](https://releases.aspose.com/cells/java/).
 
 ## Tài nguyên
 - Tài liệu: [Tài liệu Java Aspose.Cells](https://reference.aspose.com/cells/java/)

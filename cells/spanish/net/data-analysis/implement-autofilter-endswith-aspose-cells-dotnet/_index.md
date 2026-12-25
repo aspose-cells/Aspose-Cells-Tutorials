@@ -130,16 +130,21 @@ Ya aprendió a implementar el autofiltro "EndsWith" de Excel con Aspose.Cells pa
 Como próximos pasos, experimente con diferentes criterios de filtro o integre esta funcionalidad en aplicaciones más grandes para ver cómo puede agilizar sus flujos de trabajo.
 
 ## Sección de preguntas frecuentes
-1. **¿Puedo utilizar el filtro automático para otras columnas además de la primera?**
-   - ¡Sí! Ajusta el índice de la columna en `worksheet.AutoFilter.Custom(0,...)` respectivamente.
-2. **¿Cómo puedo aplicar múltiples criterios de filtro simultáneamente?**
-   - Utilice el `Add` método para combinar diferentes filtros utilizando operadores lógicos como AND/OR.
-3. **¿Qué pasa si mi conjunto de datos es excepcionalmente grande?**
-   - Considere procesar datos en fragmentos u optimizar su lógica de filtro para mejorar el rendimiento.
-4. **¿Aspose.Cells es de uso gratuito?**
-   - Hay una prueba gratuita disponible, pero el acceso a todas las funciones requiere una licencia.
-5. **¿Puedo aplicar filtros sin saber la longitud exacta de la cadena?**
-   - El autofiltro está diseñado para funcionar con criterios específicos como "Termina con", así que asegúrese de que sus criterios coincidan con los patrones de datos esperados.
+
+**¿Puedo utilizar el filtro automático para otras columnas además de la primera?**  
+¡Sí! Ajusta el índice de la columna en `worksheet.AutoFilter.Custom(0,...)` respectivamente.
+
+**¿Cómo puedo aplicar múltiples criterios de filtro simultáneamente?**  
+Utilice el `Add` método para combinar diferentes filtros utilizando operadores lógicos como AND/OR.
+
+**¿Qué pasa si mi conjunto de datos es excepcionalmente grande?**  
+Considere procesar datos en fragmentos u optimizar su lógica de filtro para mejorar el rendimiento.
+
+**¿Aspose.Cells es de uso gratuito?**  
+Hay una prueba gratuita disponible, pero el acceso a todas las funciones requiere una licencia.
+
+**¿Puedo aplicar filtros sin saber la longitud exacta de la cadena?**  
+El autofiltro está diseñado para funcionar con criterios específicos como "Termina con", así que asegúrese de que sus criterios coincidan con los patrones de datos esperados.
 
 ## Recursos
 Para mayor exploración y soporte:

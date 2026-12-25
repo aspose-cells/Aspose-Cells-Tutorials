@@ -149,16 +149,20 @@ Rozważ eksperymentowanie z innymi właściwościami stylu i zbadaj możliwości
 
 ## Sekcja FAQ
 
-1. **Czym jest prefiks cudzysłowu w arkuszach kalkulacyjnych?**
-   - Prefiks cudzysłowu służy do umieszczania tekstu w cudzysłowie, co ma wpływ na sposób interpretacji danych przez aplikacje takie jak Excel.
-2. **Czy mogę zastosować wiele stylów jednocześnie używając Aspose.Cells?**
-   - Tak, użyj `StyleFlag` aby kontrolować, które właściwości stylu są stosowane podczas aktualizacji.
-3. **Jak zarządzać pamięcią podczas pracy z dużymi arkuszami kalkulacyjnymi w środowisku .NET?**
-   - Po użyciu należy pozbyć się obiektów ze skoroszytów i arkuszy kalkulacyjnych w odpowiedni sposób, aby zwolnić zasoby.
-4. **Gdzie mogę znaleźć więcej przykładów wykorzystania Aspose.Cells do zaawansowanego formatowania?**
-   - Ten [Dokumentacja Aspose](https://reference.aspose.com/cells/net/) zawiera obszerne przewodniki i przykłady kodu.
-5. **Jakie są korzyści z korzystania z tymczasowej licencji na Aspose.Cells?**
-   - Tymczasowa licencja umożliwia zapoznanie się ze wszystkimi funkcjami bez ograniczeń, co pomaga w podjęciu decyzji o zakupie.
+**Czym jest prefiks cudzysłowu w arkuszach kalkulacyjnych?**  
+Prefiks cudzysłowu służy do umieszczania tekstu w cudzysłowie, co ma wpływ na sposób interpretacji danych przez aplikacje takie jak Excel.
+
+**Czy mogę zastosować wiele stylów jednocześnie używając Aspose.Cells?**  
+Tak, użyj `StyleFlag` aby kontrolować, które właściwości stylu są stosowane podczas aktualizacji.
+
+**Jak zarządzać pamięcią podczas pracy z dużymi arkuszami kalkulacyjnymi w środowisku .NET?**  
+Po użyciu należy pozbyć się obiektów ze skoroszytów i arkuszy kalkulacyjnych w odpowiedni sposób, aby zwolnić zasoby.
+
+**Gdzie mogę znaleźć więcej przykładów wykorzystania Aspose.Cells do zaawansowanego formatowania?**  
+Ten [Dokumentacja Aspose](https://reference.aspose.com/cells/net/) zawiera obszerne przewodniki i przykłady kodu.
+
+**Jakie są korzyści z korzystania z tymczasowej licencji na Aspose.Cells?**  
+Tymczasowa licencja umożliwia zapoznanie się ze wszystkimi funkcjami bez ograniczeń, co pomaga w podjęciu decyzji o zakupie.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/)

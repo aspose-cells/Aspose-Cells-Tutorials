@@ -174,20 +174,20 @@ En este tutorial, aprendió a optimizar las propiedades de la segmentación de d
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cuál es la diferencia entre las segmentaciones flotantes y fijas?**
-   - Las segmentaciones de datos flotantes se pueden mover por la hoja de cálculo, mientras que las segmentaciones de datos fijas permanecen ancladas a celdas específicas.
+**¿Cuál es la diferencia entre las segmentaciones flotantes y fijas?**  
+Las segmentaciones de datos flotantes se pueden mover por la hoja de cálculo, mientras que las segmentaciones de datos fijas permanecen ancladas a celdas específicas.
 
-2. **¿Puedo utilizar segmentaciones de datos en archivos de Excel creados sin tablas?**
-   - Las segmentaciones de datos suelen estar vinculadas a tablas o tablas dinámicas. Es posible que primero deba convertir sus datos a formato de tabla.
+**¿Puedo utilizar segmentaciones de datos en archivos de Excel creados sin tablas?**  
+Las segmentaciones de datos suelen estar vinculadas a tablas o tablas dinámicas. Es posible que primero deba convertir sus datos a formato de tabla.
 
-3. **¿Cómo obtengo una licencia temporal para Aspose.Cells?**
-   - Visita [Página de licencia temporal de Aspose](https://purchase.aspose.com/temporary-license/) y siga las instrucciones proporcionadas.
+**¿Cómo obtengo una licencia temporal para Aspose.Cells?**  
+Visita [Página de licencia temporal de Aspose](https://purchase.aspose.com/temporary-license/) y siga las instrucciones proporcionadas.
 
-4. **¿Cuáles son algunos errores comunes al agregar segmentaciones de datos mediante programación?**
-   - Asegúrese de que su archivo de Excel contenga tablas o tablas dinámicas válidas. Las referencias incorrectas a tablas pueden generar excepciones en tiempo de ejecución.
+**¿Cuáles son algunos errores comunes al agregar segmentaciones de datos mediante programación?**  
+Asegúrese de que su archivo de Excel contenga tablas o tablas dinámicas válidas. Las referencias incorrectas a tablas pueden generar excepciones en tiempo de ejecución.
 
-5. **¿Puedo cambiar los estilos de segmentación de datos mediante programación?**
-   - Sí, Aspose.Cells le permite personalizar los estilos de segmentación utilizando varias propiedades y métodos.
+**¿Puedo cambiar los estilos de segmentación de datos mediante programación?**  
+Sí, Aspose.Cells le permite personalizar los estilos de segmentación utilizando varias propiedades y métodos.
 
 ## Recursos
 - [Documentación de Aspose.Cells](https://reference.aspose.com/cells/net/)

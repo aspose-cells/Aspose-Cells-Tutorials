@@ -145,16 +145,21 @@ Anda telah berhasil mempelajari cara merender halaman berurutan terbatas dari fi
 - Jelajahi kemampuan Aspose.Cells lainnya seperti manipulasi data dan pembuatan bagan.
 
 ## GYIK szekció
-1. **Bagaimana cara merender halaman yang tidak berurutan?**
-   - Gunakan beberapa `ImageOrPrintOptions` konfigurasi dan mengulanginya untuk memperoleh rendering non-sekuensial.
-2. **Használhatom ezt a módszert nagy Excel fájlokkal?**
-   - Ya, tetapi pastikan sumber daya sistem Anda memadai untuk menangani buku kerja yang lebih besar secara efisien.
-3. **Bisakah ditampilkan dalam format selain PNG?**
-   - Tentu saja! Aspose.Cells mendukung berbagai format gambar seperti JPEG dan BMP.
-4. **Bagaimana jika saya menemui kesalahan rendering?**
-   - Periksa pengaturan tata letak halaman buku kerja dan pastikan cocok dengan opsi rendering Anda.
-5. **Bagaimana saya dapat mengoptimalkan kinerja lebih lanjut?**
-   - Bereksperimenlah dengan parameter memori JVM dan pertimbangkan untuk memecah buku kerja besar menjadi bagian-bagian yang lebih kecil untuk diproses.
+
+**Bagaimana cara merender halaman yang tidak berurutan?**  
+Gunakan beberapa `ImageOrPrintOptions` konfigurasi dan mengulanginya untuk memperoleh rendering non-sekuensial.
+
+**Használhatom ezt a módszert nagy Excel fájlokkal?**  
+Ya, tetapi pastikan sumber daya sistem Anda memadai untuk menangani buku kerja yang lebih besar secara efisien.
+
+**Bisakah ditampilkan dalam format selain PNG?**  
+Tentu saja! Aspose.Cells mendukung berbagai format gambar seperti JPEG dan BMP.
+
+**Bagaimana jika saya menemui kesalahan rendering?**  
+Periksa pengaturan tata letak halaman buku kerja dan pastikan cocok dengan opsi rendering Anda.
+
+**Bagaimana saya dapat mengoptimalkan kinerja lebih lanjut?**  
+Bereksperimenlah dengan parameter memori JVM dan pertimbangkan untuk memecah buku kerja besar menjadi bagian-bagian yang lebih kecil untuk diproses.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/java/)

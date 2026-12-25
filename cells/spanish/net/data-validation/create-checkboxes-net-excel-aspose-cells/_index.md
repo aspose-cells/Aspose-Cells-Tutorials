@@ -113,16 +113,21 @@ En esta guía, exploramos cómo mejorar sus archivos de Excel con casillas de ve
 **Próximos pasos**:Experimente agregando otros tipos de controles o explore las funciones avanzadas de Aspose.Cells para mejorar aún más sus proyectos.
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo instalo Aspose.Cells para un proyecto .NET Core?**
-   - Utilice el `.NET CLI` dominio: `dotnet add package Aspose.Cells`.
-2. **¿Puedo vincular varias celdas a una casilla de verificación?**
-   - Si bien no es posible vincular directamente varias celdas, puedes usar VBA o scripts para lograr una funcionalidad similar.
-3. **¿Qué pasa si mi casilla de verificación no aparece en Excel?**
-   - Verifique que el índice de su hoja de cálculo sea correcto y asegúrese de que las dimensiones permitan la visibilidad dentro del rango visible de la hoja de cálculo.
-4. **¿Existe un límite en la cantidad de casillas de verificación que puedo agregar?**
-   - No hay límites explícitos, pero el rendimiento puede degradarse con controles excesivos; administre los recursos sabiamente.
-5. **¿Puede Aspose.Cells para .NET funcionar sin conexión?**
-   - Sí, una vez instalado y licenciado, puedes usarlo sin conexión a Internet.
+
+**¿Cómo instalo Aspose.Cells para un proyecto .NET Core?**  
+Utilice el `.NET CLI` dominio: `dotnet add package Aspose.Cells`.
+
+**¿Puedo vincular varias celdas a una casilla de verificación?**  
+Si bien no es posible vincular directamente varias celdas, puedes usar VBA o scripts para lograr una funcionalidad similar.
+
+**¿Qué pasa si mi casilla de verificación no aparece en Excel?**  
+Verifique que el índice de su hoja de cálculo sea correcto y asegúrese de que las dimensiones permitan la visibilidad dentro del rango visible de la hoja de cálculo.
+
+**¿Existe un límite en la cantidad de casillas de verificación que puedo agregar?**  
+No hay límites explícitos, pero el rendimiento puede degradarse con controles excesivos; administre los recursos sabiamente.
+
+**¿Puede Aspose.Cells para .NET funcionar sin conexión?**  
+Sí, una vez instalado y licenciado, puedes usarlo sin conexión a Internet.
 
 ## Recursos
 - [Documentación de Aspose.Cells](https://reference.aspose.com/cells/net/)

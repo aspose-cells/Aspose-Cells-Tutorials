@@ -139,16 +139,21 @@ In dieser Anleitung haben Sie gelernt, wie Sie CSV-Dateien mit Aspose.Cells für
 Bereit, tiefer einzutauchen? Versuchen Sie, diese Lösungen in Ihrem nächsten Projekt zu implementieren!
 
 ## FAQ-Bereich
-1. **Kann ich CSV-Dateien direkt von einer URL laden?**
-   - Ja, Sie können die Datei in ein Workbook-Objekt streamen mit `Workbook` Konstruktor, der einen InputStream akzeptiert.
-2. **Welche Zeichenkodierung unterstützt Aspose.Cells?**
-   - Es unterstützt verschiedene Kodierungen, darunter UTF-8, ISO-8859-1 und mehr.
-3. **Wie gehe ich effizient mit großen CSV-Dateien um?**
-   - Verarbeiten Sie in Blöcken oder verwenden Sie parallele Verarbeitungstechniken, um die Speichernutzung zu optimieren.
-4. **Gibt es eine kostenlose Version von Aspose.Cells für Java?**
-   - Ja, Sie können mit einer kostenlosen Testversion beginnen, um die Funktionen kennenzulernen.
-5. **Kann Aspose.Cells zwischen anderen Dateiformaten als CSV konvertieren?**
-   - Absolut! Es unterstützt eine Vielzahl von Formaten wie XLSX, PDF und mehr.
+
+**Kann ich CSV-Dateien direkt von einer URL laden?**  
+Ja, Sie können die Datei in ein Workbook-Objekt streamen mit `Workbook` Konstruktor, der einen InputStream akzeptiert.
+
+**Welche Zeichenkodierung unterstützt Aspose.Cells?**  
+Es unterstützt verschiedene Kodierungen, darunter UTF-8, ISO-8859-1 und mehr.
+
+**Wie gehe ich effizient mit großen CSV-Dateien um?**  
+Verarbeiten Sie in Blöcken oder verwenden Sie parallele Verarbeitungstechniken, um die Speichernutzung zu optimieren.
+
+**Gibt es eine kostenlose Version von Aspose.Cells für Java?**  
+Ja, Sie können mit einer kostenlosen Testversion beginnen, um die Funktionen kennenzulernen.
+
+**Kann Aspose.Cells zwischen anderen Dateiformaten als CSV konvertieren?**  
+Absolut! Es unterstützt eine Vielzahl von Formaten wie XLSX, PDF und mehr.
 
 ## Ressourcen
 - [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/java/)

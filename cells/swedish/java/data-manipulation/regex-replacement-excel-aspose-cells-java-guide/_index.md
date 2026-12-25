@@ -146,16 +146,20 @@ I den här handledningen lärde du dig hur du använder Aspose.Cells för Java f
 
 ## FAQ-sektion
 
-1. **Hur konfigurerar jag regex-alternativ för skiftlägeskänslighet?**
-   - Använda `replace.setCaseSensitive(true);` för att aktivera ersättningar med skiftlägeskänslighet.
-2. **Kan jag ersätta text på flera blad i en arbetsbok?**
-   - Ja, det angivna kodavsnittet ersätter text i alla tillgängliga celler i hela arbetsboken.
-3. **Vad händer om mitt regex-mönster inte fungerar som förväntat?**
-   - Dubbelkolla din mönstersyntax och se till att den är korrekt escaped för Javas regex-motor.
-4. **Var kan jag hitta ytterligare resurser om Aspose.Cells?**
-   - Besök [Aspose-dokumentation](https://reference.aspose.com/cells/java/) för omfattande guider och exempel.
-5. **Finns det något sätt att testa min implementering utan att köpa en licens?**
-   - Ja, börja med den kostnadsfria provperioden som finns tillgänglig på [Få gratis provperiod](https://releases.aspose.com/cells/java/).
+**Hur konfigurerar jag regex-alternativ för skiftlägeskänslighet?**  
+Använda `replace.setCaseSensitive(true);` för att aktivera ersättningar med skiftlägeskänslighet.
+
+**Kan jag ersätta text på flera blad i en arbetsbok?**  
+Ja, det angivna kodavsnittet ersätter text i alla tillgängliga celler i hela arbetsboken.
+
+**Vad händer om mitt regex-mönster inte fungerar som förväntat?**  
+Dubbelkolla din mönstersyntax och se till att den är korrekt escaped för Javas regex-motor.
+
+**Var kan jag hitta ytterligare resurser om Aspose.Cells?**  
+Besök [Aspose-dokumentation](https://reference.aspose.com/cells/java/) för omfattande guider och exempel.
+
+**Finns det något sätt att testa min implementering utan att köpa en licens?**  
+Ja, börja med den kostnadsfria provperioden som finns tillgänglig på [Få gratis provperiod](https://releases.aspose.com/cells/java/).
 
 ## Resurser
 - Dokumentation: [Aspose.Cells Java-dokumentation](https://reference.aspose.com/cells/java/)

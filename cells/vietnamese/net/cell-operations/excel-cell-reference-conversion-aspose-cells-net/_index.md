@@ -123,20 +123,20 @@ Sẵn sàng triển khai chưa? Hãy thử chuyển đổi chỉ số ô của r
 
 ## Phần Câu hỏi thường gặp
 
-1. **Công dụng chính của nó là gì? `CellsHelper.CellIndexToName` trong Aspose.Cells cho .NET?**
-   - Nó chuyển đổi các chỉ số hàng và cột bắt đầu từ số 0 thành các tham chiếu ô mà con người có thể đọc được của Excel như "A1".
+**Công dụng chính của nó là gì? `CellsHelper.CellIndexToName` trong Aspose.Cells cho .NET?**  
+Nó chuyển đổi các chỉ số hàng và cột bắt đầu từ số 0 thành các tham chiếu ô mà con người có thể đọc được của Excel như "A1".
 
-2. **Tôi có thể sử dụng tính năng này với các tập dữ liệu lớn mà không gặp vấn đề về hiệu suất không?**
-   - Có, nhưng hãy cân nhắc các hoạt động xử lý theo lô để tối ưu hóa việc sử dụng tài nguyên.
+**Tôi có thể sử dụng tính năng này với các tập dữ liệu lớn mà không gặp vấn đề về hiệu suất không?**  
+Có, nhưng hãy cân nhắc các hoạt động xử lý theo lô để tối ưu hóa việc sử dụng tài nguyên.
 
-3. **Làm thế nào để tôi có được giấy phép tạm thời cho Aspose.Cells?**
-   - Ghé thăm [Trang web Aspose](https://purchase.aspose.com/temporary-license/) và làm theo hướng dẫn để xin giấy phép tạm thời.
+**Làm thế nào để tôi có được giấy phép tạm thời cho Aspose.Cells?**  
+Ghé thăm [Trang web Aspose](https://purchase.aspose.com/temporary-license/) và làm theo hướng dẫn để xin giấy phép tạm thời.
 
-4. **Có cách nào để xử lý các chỉ mục không hợp lệ một cách nhẹ nhàng không?**
-   - Thực hiện kiểm tra trước khi gọi `CellIndexToName` để đảm bảo các chỉ số nằm trong phạm vi hợp lệ.
+**Có cách nào để xử lý các chỉ mục không hợp lệ một cách nhẹ nhàng không?**  
+Thực hiện kiểm tra trước khi gọi `CellIndexToName` để đảm bảo các chỉ số nằm trong phạm vi hợp lệ.
 
-5. **Tính năng này có thể tích hợp vào các ứng dụng .NET hiện có không?**
-   - Hoàn toàn có thể! Aspose.Cells được thiết kế để tích hợp liền mạch với bất kỳ dự án .NET nào.
+**Tính năng này có thể tích hợp vào các ứng dụng .NET hiện có không?**  
+Hoàn toàn có thể! Aspose.Cells được thiết kế để tích hợp liền mạch với bất kỳ dự án .NET nào.
 
 ## Tài nguyên
 

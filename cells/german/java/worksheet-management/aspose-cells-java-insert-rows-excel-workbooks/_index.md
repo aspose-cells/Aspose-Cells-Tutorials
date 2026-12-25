@@ -167,20 +167,20 @@ Herzlichen Glückwunsch! Sie haben gelernt, wie Sie mit Aspose.Cells für Java e
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Cells für Java?**
-   - Eine Bibliothek, die die programmgesteuerte Bearbeitung von Excel-Dateien ermöglicht, ohne dass Microsoft Office installiert sein muss.
-   
-2. **Kann ich mit Aspose.Cells andere Aspekte einer Excel-Datei ändern?**
-   - Ja, Sie können Zellenwerte aktualisieren, Zellen formatieren und sogar programmgesteuert komplexe Diagramme erstellen.
+**Was ist Aspose.Cells für Java?**  
+Eine Bibliothek, die die programmgesteuerte Bearbeitung von Excel-Dateien ermöglicht, ohne dass Microsoft Office installiert sein muss.
 
-3. **Wie verarbeite ich große Excel-Dateien mit Aspose.Cells?**
-   - Verarbeiten Sie die Verarbeitung in kleineren Abschnitten oder verwenden Sie Speicherverwaltungstechniken, um die Leistung zu optimieren.
+**Kann ich mit Aspose.Cells andere Aspekte einer Excel-Datei ändern?**  
+Ja, Sie können Zellenwerte aktualisieren, Zellen formatieren und sogar programmgesteuert komplexe Diagramme erstellen.
 
-4. **Gibt es Unterstützung für andere Dateiformate außer .xls und .xlsx?**
-   - Ja, Aspose.Cells unterstützt eine Vielzahl von Tabellenkalkulationsformaten wie CSV, JSON und mehr.
+**Wie verarbeite ich große Excel-Dateien mit Aspose.Cells?**  
+Verarbeiten Sie die Verarbeitung in kleineren Abschnitten oder verwenden Sie Speicherverwaltungstechniken, um die Leistung zu optimieren.
 
-5. **Was passiert, wenn bei der Implementierung Fehler auftreten?**
-   - Die Dokumentation finden Sie unter [Aspose-Dokumentation](https://reference.aspose.com/cells/java/) oder wenden Sie sich für Hilfe an das Community-Forum.
+**Gibt es Unterstützung für andere Dateiformate außer .xls und .xlsx?**  
+Ja, Aspose.Cells unterstützt eine Vielzahl von Tabellenkalkulationsformaten wie CSV, JSON und mehr.
+
+**Was passiert, wenn bei der Implementierung Fehler auftreten?**  
+Die Dokumentation finden Sie unter [Aspose-Dokumentation](https://reference.aspose.com/cells/java/) oder wenden Sie sich für Hilfe an das Community-Forum.
 
 ## Ressourcen
 

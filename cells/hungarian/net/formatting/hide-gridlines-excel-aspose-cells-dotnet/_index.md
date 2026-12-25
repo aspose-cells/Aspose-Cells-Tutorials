@@ -123,16 +123,21 @@ Ezzel az oktatóanyaggal megtanultad, hogyan használhatod az Aspose.Cells for .
 **Következő lépések**Kísérletezzen az Aspose.Cells által kínált egyéb funkciókkal, például az adatkezeléssel vagy a diagramkészítéssel, hogy tovább javítsa Excel-fájljai teljesítményét.
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells .NET-hez?**
-   - Ez egy olyan könyvtár, amely lehetővé teszi a fejlesztők számára, hogy programozottan manipulálják az Excel fájlokat C# és .NET alkalmazásokban.
-2. **Szükségem van licencre az Aspose.Cells használatához?**
-   - Bár ingyenes próbaverzióval is elkezdheted, a folyamatos vagy haladó szintű használathoz licenc szükséges.
-3. **Hogyan tudom beállítani az Aspose.Cells-t a projektemben?**
-   - Telepítse a .NET CLI-n vagy a Package Manager Console-on keresztül a fent látható módon.
-4. **Elrejthetek rácsvonalakat egyszerre az összes munkalapról?**
-   - Jelenleg minden egyes munkalapot külön kell elérnie és beállítani `IsGridlinesVisible` hamisnak.
-5. **Milyen egyéb testreszabási lehetőségek vannak az Aspose.Cells-ben?**
-   - Formázhatja a cellákat, diagramokat hozhat létre, képleteket alkalmazhat és sok minden mást is végezhet.
+
+**Mi az Aspose.Cells .NET-hez?**  
+Ez egy olyan könyvtár, amely lehetővé teszi a fejlesztők számára, hogy programozottan manipulálják az Excel fájlokat C# és .NET alkalmazásokban.
+
+**Szükségem van licencre az Aspose.Cells használatához?**  
+Bár ingyenes próbaverzióval is elkezdheted, a folyamatos vagy haladó szintű használathoz licenc szükséges.
+
+**Hogyan tudom beállítani az Aspose.Cells-t a projektemben?**  
+Telepítse a .NET CLI-n vagy a Package Manager Console-on keresztül a fent látható módon.
+
+**Elrejthetek rácsvonalakat egyszerre az összes munkalapról?**  
+Jelenleg minden egyes munkalapot külön kell elérnie és beállítani `IsGridlinesVisible` hamisnak.
+
+**Milyen egyéb testreszabási lehetőségek vannak az Aspose.Cells-ben?**  
+Formázhatja a cellákat, diagramokat hozhat létre, képleteket alkalmazhat és sok minden mást is végezhet.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/net/)

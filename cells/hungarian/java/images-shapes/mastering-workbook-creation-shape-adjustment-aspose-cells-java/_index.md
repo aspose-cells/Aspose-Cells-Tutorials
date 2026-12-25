@@ -148,20 +148,20 @@ Próbáld ki ezt a megoldást a következő projektedben, és tapasztald meg, ho
 
 ## GYIK szekció
 
-1. **Hogyan kezeljem hatékonyan a nagy fájlokat?**
-   - Használja az Aspose.Cells által biztosított streaming API-kat nagy adathalmazok feldolgozásához túlzott memóriafelhasználás nélkül.
+**Hogyan kezeljem hatékonyan a nagy fájlokat?**  
+Használja az Aspose.Cells által biztosított streaming API-kat nagy adathalmazok feldolgozásához túlzott memóriafelhasználás nélkül.
 
-2. **Módosíthatok egyszerre több alakzatot?**
-   - Igen, ismételje meg a `getShapes()` gyűjtemény, és programozottan alkalmazza a módosításokat az egyes alakzatokra.
+**Módosíthatok egyszerre több alakzatot?**  
+Igen, ismételje meg a `getShapes()` gyűjtemény, és programozottan alkalmazza a módosításokat az egyes alakzatokra.
 
-3. **Mi van, ha egy alakzattípus nem támogatott Java-ban?**
-   - Ellenőrzés [Aspose dokumentáció](https://reference.aspose.com/cells/java/) kompatibilitási listákat, vagy fontoljon meg alternatív megközelítéseket, például képátfedéseket.
+**Mi van, ha egy alakzattípus nem támogatott Java-ban?**  
+Ellenőrzés [Aspose dokumentáció](https://reference.aspose.com/cells/java/) kompatibilitási listákat, vagy fontoljon meg alternatív megközelítéseket, például képátfedéseket.
 
-4. **Hogyan biztosíthatom, hogy a kódom különböző operációs rendszereken is fusson?**
-   - Az Aspose.Cells absztrakt módon kezeli az operációs rendszer szintjén a fájlokat, így több platformon is használható. Győződjön meg róla, hogy a JDK minden rendszeren megfelelően van beállítva.
+**Hogyan biztosíthatom, hogy a kódom különböző operációs rendszereken is fusson?**  
+Az Aspose.Cells absztrakt módon kezeli az operációs rendszer szintjén a fájlokat, így több platformon is használható. Győződjön meg róla, hogy a JDK minden rendszeren megfelelően van beállítva.
 
-5. **Van mód az Excel-feladatok automatizálására kódolás nélkül?**
-   - Míg az Aspose.Cells a programozott megoldásokra összpontosít, érdemes lehet VBA szkripteket használni a nem kódoló automatizáláshoz magán az Excelen belül.
+**Van mód az Excel-feladatok automatizálására kódolás nélkül?**  
+Míg az Aspose.Cells a programozott megoldásokra összpontosít, érdemes lehet VBA szkripteket használni a nem kódoló automatizáláshoz magán az Excelen belül.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells Java referencia](https://reference.aspose.com/cells/java/)

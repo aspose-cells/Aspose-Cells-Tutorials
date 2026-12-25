@@ -135,20 +135,20 @@ Készen állsz a mélyebb elmélyülésre? Alkalmazd ezt a megoldást a projekte
 
 ## GYIK szekció
 
-1. **Hogyan kezeljem a kivételeket munkafüzetek betöltésekor?** 
-   Használjon try-catch blokkokat a munkafüzet betöltési kódja körül a „fájl nem található” vagy a „sérült fájl” hibák szabályos kezeléséhez.
+**Hogyan kezeljem a kivételeket munkafüzetek betöltésekor?**  
+Használjon try-catch blokkokat a munkafüzet betöltési kódja körül a „fájl nem található” vagy a „sérült fájl” hibák szabályos kezeléséhez.
 
-2. **Exportálhatok adatokat DataTables-től eltérő formátumba?**
-   Igen, az Aspose.Cells támogatja a különféle formátumokba, például CSV, JSON és XML formátumba történő exportálást a könyvtárban elérhető különböző módszerek használatával.
+**Exportálhatok adatokat DataTables-től eltérő formátumba?**  
+Igen, az Aspose.Cells támogatja a különféle formátumokba, például CSV, JSON és XML formátumba történő exportálást a könyvtárban elérhető különböző módszerek használatával.
 
-3. **Mi van, ha a névvel ellátott tartományom nem létezik a munkafüzetben?**
-   A futásidejű hibák elkerülése érdekében mindig ellenőrizd a null értékeket, miután megnevezett tartományt próbáltál lekérni.
+**Mi van, ha a névvel ellátott tartományom nem létezik a munkafüzetben?**  
+A futásidejű hibák elkerülése érdekében mindig ellenőrizd a null értékeket, miután megnevezett tartományt próbáltál lekérni.
 
-4. **Hogyan igényelhetek ideiglenes jogosítványt?**
-   Kövesse a „Licenc beszerzése” részben leírt lépéseket, és győződjön meg arról, hogy az alkalmazás elérési útja a megfelelő licencfájl helyére mutat.
+**Hogyan igényelhetek ideiglenes jogosítványt?**  
+Kövesse a „Licenc beszerzése” részben leírt lépéseket, és győződjön meg arról, hogy az alkalmazás elérési útja a megfelelő licencfájl helyére mutat.
 
-5. **Milyen gyakori buktatók vannak az Aspose.Cells .NET-hez való használatakor?**
-   Gyakori problémák közé tartozik a licenc helytelen beállítása, a kivételek kezelésének elmulasztása vagy az objektumok eltávolításának elfelejtése, ami memóriaszivárgáshoz vezethet.
+**Milyen gyakori buktatók vannak az Aspose.Cells .NET-hez való használatakor?**  
+Gyakori problémák közé tartozik a licenc helytelen beállítása, a kivételek kezelésének elmulasztása vagy az objektumok eltávolításának elfelejtése, ami memóriaszivárgáshoz vezethet.
 
 ## Erőforrás
 

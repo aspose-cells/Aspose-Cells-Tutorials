@@ -142,16 +142,21 @@ Du har lärt dig hur du ställer in dokumentversionen i en Excel-fil med Aspose.
 - Utforska den omfattande [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/java/) för fler funktioner.
 
 ## FAQ-sektion
-1. **Vad är Aspose.Cells för Java?**
-   - Ett robust bibliotek för att hantera Excel-filer i Java-applikationer, med stöd för en mängd olika format och funktioner.
-2. **Kan jag använda Aspose.Cells utan internetanslutning?**
-   - Ja, när det väl är installerat körs det lokalt på ditt system.
-3. **Hur hanterar jag stora Excel-filer med Aspose.Cells?**
-   - Optimera minnesanvändningen genom att bearbeta data i bitar eller använda streaming-API:er som finns tillgängliga i nyare versioner.
-4. **Vilka är fördelarna med att ange dokumentegenskaper som versionshantering?**
-   - Det hjälper till att upprätthålla konsekvens och spårbarhet mellan flera dokument, särskilt användbart för samarbetsprojekt.
-5. **Kostar det något att använda Aspose.Cells för Java?**
-   - En gratis provperiod är tillgänglig, men en licens krävs för produktionsanvändning.
+
+**Vad är Aspose.Cells för Java?**  
+Ett robust bibliotek för att hantera Excel-filer i Java-applikationer, med stöd för en mängd olika format och funktioner.
+
+**Kan jag använda Aspose.Cells utan internetanslutning?**  
+Ja, när det väl är installerat körs det lokalt på ditt system.
+
+**Hur hanterar jag stora Excel-filer med Aspose.Cells?**  
+Optimera minnesanvändningen genom att bearbeta data i bitar eller använda streaming-API:er som finns tillgängliga i nyare versioner.
+
+**Vilka är fördelarna med att ange dokumentegenskaper som versionshantering?**  
+Det hjälper till att upprätthålla konsekvens och spårbarhet mellan flera dokument, särskilt användbart för samarbetsprojekt.
+
+**Kostar det något att använda Aspose.Cells för Java?**  
+En gratis provperiod är tillgänglig, men en licens krävs för produktionsanvändning.
 
 ## Resurser
 - [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/java/)

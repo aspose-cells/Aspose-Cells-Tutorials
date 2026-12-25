@@ -138,16 +138,20 @@ Seguindo este guia, você aprendeu a utilizar o Aspose.Cells para aplicar listra
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.Cells para .NET?**
-   - É uma poderosa API de manipulação de planilhas que permite aos desenvolvedores criar, modificar, converter e renderizar arquivos do Excel sem precisar instalar o Microsoft Office.
-2. **Posso usar o Aspose.Cells em projetos comerciais?**
-   - Sim, você pode usá-lo comercialmente após obter a licença apropriada.
-3. **Como aplico várias condições em um intervalo?**
-   - Adicionar vários `FormatCondition` objetos para o mesmo `FormatConditionCollection`.
-4. **Existe um limite de quantos formatos condicionais posso adicionar?**
-   - O limite é restringido principalmente pela memória e capacidade de desempenho do seu sistema.
-5. **Onde posso encontrar mais exemplos de recursos do Aspose.Cells?**
-   - Confira [Documentação da Aspose](https://reference.aspose.com/cells/net/) para guias e exemplos abrangentes.
+**O que é Aspose.Cells para .NET?**  
+É uma poderosa API de manipulação de planilhas que permite aos desenvolvedores criar, modificar, converter e renderizar arquivos do Excel sem precisar instalar o Microsoft Office.
+
+**Posso usar o Aspose.Cells em projetos comerciais?**  
+Sim, você pode usá-lo comercialmente após obter a licença apropriada.
+
+**Como aplico várias condições em um intervalo?**  
+Adicionar vários `FormatCondition` objetos para o mesmo `FormatConditionCollection`.
+
+**Existe um limite de quantos formatos condicionais posso adicionar?**  
+O limite é restringido principalmente pela memória e capacidade de desempenho do seu sistema.
+
+**Onde posso encontrar mais exemplos de recursos do Aspose.Cells?**  
+Confira [Documentação da Aspose](https://reference.aspose.com/cells/net/) para guias e exemplos abrangentes.
 
 ## Recursos
 

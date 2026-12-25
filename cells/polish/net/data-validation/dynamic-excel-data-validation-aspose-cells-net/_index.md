@@ -172,20 +172,21 @@ Opanowałeś już tworzenie dynamicznej walidacji danych listy przy użyciu Aspo
 Gotowy do wdrożenia swojego rozwiązania? Zanurz się w dokumentacji [Tutaj](https://reference.aspose.com/cells/net/) Więcej szczegółów i zacznij odkrywać możliwości Aspose.Cells już dziś!
 
 ## Sekcja FAQ
-1. **Jak dynamicznie aktualizować nazwany zakres?**
-   - Używać `worksheet.Cells.RemoveRange()` aby wyczyścić istniejące nazwy przed ich ponownym zdefiniowaniem.
 
-2. **Czy mogę zastosować walidację listy w wielu arkuszach kalkulacyjnych?**
-   - Tak, powtórz ten proces dla każdego arkusza, którego poprawność wymaga weryfikacji.
+**Jak dynamicznie aktualizować nazwany zakres?**  
+Używać `worksheet.Cells.RemoveRange()` aby wyczyścić istniejące nazwy przed ich ponownym zdefiniowaniem.
 
-3. **Co zrobić, gdy moja lista rozwijana jest długa?**
-   - Aby uzyskać lepszą wydajność, warto podzielić je na kategorie lub zastosować listy hierarchiczne.
+**Czy mogę zastosować walidację listy w wielu arkuszach kalkulacyjnych?**  
+Tak, powtórz ten proces dla każdego arkusza, którego poprawność wymaga weryfikacji.
 
-4. **Jak radzić sobie z błędami podczas stosowania walidacji?**
-   - Wdrażaj bloki try-catch, aby zarządzać wyjątkami i dostarczać użytkownikom informacje zwrotne.
+**Co zrobić, gdy moja lista rozwijana jest długa?**  
+Aby uzyskać lepszą wydajność, warto podzielić je na kategorie lub zastosować listy hierarchiczne.
 
-5. **Czy Aspose.Cells współpracuje z innymi formatami plików?**
-   - Oczywiście! Obsługuje różne formaty, w tym XLSX, CSV, PDF i inne.
+**Jak radzić sobie z błędami podczas stosowania walidacji?**  
+Wdrażaj bloki try-catch, aby zarządzać wyjątkami i dostarczać użytkownikom informacje zwrotne.
+
+**Czy Aspose.Cells współpracuje z innymi formatami plików?**  
+Oczywiście! Obsługuje różne formaty, w tym XLSX, CSV, PDF i inne.
 
 Aby uzyskać dalszą pomoc, dołącz do [Forum społeczności Aspose](https://forum.aspose.com/c/cells/9). Miłego kodowania!
 

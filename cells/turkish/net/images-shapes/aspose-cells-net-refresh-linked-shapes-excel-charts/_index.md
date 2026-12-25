@@ -156,20 +156,20 @@ Excel becerilerinizi bir üst seviyeye taşımaya hazır mısınız? Bu teknikle
 
 ## SSS Bölümü
 
-1. **Excel'de bağlantılı şekil nedir?**
-   - Bağlantılı şekil, belirli hücrelerden gelen verilere göre dinamik olarak güncellenen bir nesneyi ifade eder.
+**Excel'de bağlantılı şekil nedir?**  
+Bağlantılı şekil, belirli hücrelerden gelen verilere göre dinamik olarak güncellenen bir nesneyi ifade eder.
 
-2. **Aspose.Cells for .NET'i Excel'in herhangi bir sürümüyle kullanabilir miyim?**
-   - Evet, ancak desteklenen sürümler için Aspose.Cells belgelerini kontrol ederek uyumluluğu sağlayın.
+**Aspose.Cells for .NET'i Excel'in herhangi bir sürümüyle kullanabilir miyim?**  
+Evet, ancak desteklenen sürümler için Aspose.Cells belgelerini kontrol ederek uyumluluğu sağlayın.
 
-3. **Çalışma kitabı yüklenirken oluşan hataları nasıl çözerim?**
-   - İstisnaları yakalamak ve sorunları etkili bir şekilde ayıklamak için try-catch bloklarını kullanın.
+**Çalışma kitabı yüklenirken oluşan hataları nasıl çözerim?**  
+İstisnaları yakalamak ve sorunları etkili bir şekilde ayıklamak için try-catch bloklarını kullanın.
 
-4. **Birden fazla bağlantılı şekli aynı anda güncellemenin bir yolu var mı?**
-   - Her şeklin içinden geçin ve Aspose.Cells API yöntemlerini kullanarak gerektiği gibi güncellemeleri uygulayın.
+**Birden fazla bağlantılı şekli aynı anda güncellemenin bir yolu var mı?**  
+Her şeklin içinden geçin ve Aspose.Cells API yöntemlerini kullanarak gerektiği gibi güncellemeleri uygulayın.
 
-5. **Aspose.Cells harici veri kaynaklarına sahip elektronik tablolardaki bağlantıları yenileyebilir mi?**
-   - Evet, ancak güncellemeler yaparken veri kaynağınızın erişilebilir olduğundan emin olun.
+**Aspose.Cells harici veri kaynaklarına sahip elektronik tablolardaki bağlantıları yenileyebilir mi?**  
+Evet, ancak güncellemeler yaparken veri kaynağınızın erişilebilir olduğundan emin olun.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/)

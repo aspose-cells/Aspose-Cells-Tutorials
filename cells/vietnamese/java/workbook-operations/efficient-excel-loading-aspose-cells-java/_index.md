@@ -129,16 +129,21 @@ Bây giờ bạn đã biết cách tận dụng Aspose.Cells for Java để tả
 Sẵn sàng bắt đầu chưa? Hãy thử triển khai giải pháp này vào dự án Java tiếp theo của bạn!
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Cells dành cho Java là gì?**
-   - Aspose.Cells là một thư viện mạnh mẽ cho phép các nhà phát triển làm việc với các tệp Excel theo chương trình, cung cấp khả năng xử lý dữ liệu mở rộng.
-2. **Tôi có thể sử dụng Aspose.Cells miễn phí không?**
-   - Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí và yêu cầu cấp giấy phép tạm thời để khám phá các tính năng mà không bị giới hạn.
-3. **Làm thế nào để loại trừ các thành phần cụ thể như biểu đồ khi tải tệp Excel?**
-   - Sử dụng `LoadDataFilterOptions` kết hợp với `setLoadDataFilterOptions` phương pháp để chỉ định phần nào của tệp Excel sẽ được tải hoặc bỏ qua.
-4. **Một số vấn đề thường gặp khi sử dụng Aspose.Cells cho Java là gì?**
-   - Các vấn đề thường gặp bao gồm phiên bản thư viện không đúng, đường dẫn cấu hình sai và cài đặt cấp phép không đủ. Đảm bảo môi trường của bạn được thiết lập đúng và tham khảo tài liệu nếu cần.
-5. **Làm thế nào để tối ưu hóa hiệu suất khi xử lý các tệp Excel lớn?**
-   - Loại trừ các thành phần không cần thiết như biểu đồ để giảm mức sử dụng bộ nhớ, quản lý tài nguyên hiệu quả và cân nhắc chia nhỏ tác vụ thành các quy trình nhỏ hơn để xử lý tốt hơn.
+
+**Aspose.Cells dành cho Java là gì?**  
+Aspose.Cells là một thư viện mạnh mẽ cho phép các nhà phát triển làm việc với các tệp Excel theo chương trình, cung cấp khả năng xử lý dữ liệu mở rộng.
+
+**Tôi có thể sử dụng Aspose.Cells miễn phí không?**  
+Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí và yêu cầu cấp giấy phép tạm thời để khám phá các tính năng mà không bị giới hạn.
+
+**Làm thế nào để loại trừ các thành phần cụ thể như biểu đồ khi tải tệp Excel?**  
+Sử dụng `LoadDataFilterOptions` kết hợp với `setLoadDataFilterOptions` phương pháp để chỉ định phần nào của tệp Excel sẽ được tải hoặc bỏ qua.
+
+**Một số vấn đề thường gặp khi sử dụng Aspose.Cells cho Java là gì?**  
+Các vấn đề thường gặp bao gồm phiên bản thư viện không đúng, đường dẫn cấu hình sai và cài đặt cấp phép không đủ. Đảm bảo môi trường của bạn được thiết lập đúng và tham khảo tài liệu nếu cần.
+
+**Làm thế nào để tối ưu hóa hiệu suất khi xử lý các tệp Excel lớn?**  
+Loại trừ các thành phần không cần thiết như biểu đồ để giảm mức sử dụng bộ nhớ, quản lý tài nguyên hiệu quả và cân nhắc chia nhỏ tác vụ thành các quy trình nhỏ hơn để xử lý tốt hơn.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/java/)

@@ -172,16 +172,20 @@ Dalam tutorial ini, kami telah mempelajari cara memanipulasi teks dalam bentuk d
 
 ## GYIK szekció
 
-1. **Bagaimana cara menginstal Aspose.Cells untuk Java?**
-   - Instal melalui Maven atau Gradle seperti yang ditunjukkan di bagian pengaturan.
-2. **Bisakah saya menggunakan pendekatan ini dengan format Excel yang lebih lama?**
-   - Ya, Aspose.Cells mendukung berbagai format file termasuk XLS dan XLSX.
-3. **Bagaimana jika bentuk saya tumpang tindih setelah penyesuaian rotasi teks?**
-   - Sesuaikan properti bentuk secara manual untuk memastikan tidak saling tumpang tindih.
-4. **Bagaimana cara memutar teks pada derajat tertentu?**
-   - Használat `setRotationAngle` pada `TextBody` untuk penyesuaian sudut yang tepat.
-5. **Van elérhető támogatás, ha problémákba ütközöm?**
-   - Ya, Aspose menawarkan layanan yang komprehensif [mendukung](https://forum.aspose.com/c/cells/9).
+**Bagaimana cara menginstal Aspose.Cells untuk Java?**  
+Instal melalui Maven atau Gradle seperti yang ditunjukkan di bagian pengaturan.
+
+**Bisakah saya menggunakan pendekatan ini dengan format Excel yang lebih lama?**  
+Ya, Aspose.Cells mendukung berbagai format file termasuk XLS dan XLSX.
+
+**Bagaimana jika bentuk saya tumpang tindih setelah penyesuaian rotasi teks?**  
+Sesuaikan properti bentuk secara manual untuk memastikan tidak saling tumpang tindih.
+
+**Bagaimana cara memutar teks pada derajat tertentu?**  
+Használat `setRotationAngle` pada `TextBody` untuk penyesuaian sudut yang tepat.
+
+**Van elérhető támogatás, ha problémákba ütközöm?**  
+Ya, Aspose menawarkan layanan yang komprehensif [mendukung](https://forum.aspose.com/c/cells/9).
 
 ## Erőforrás
 

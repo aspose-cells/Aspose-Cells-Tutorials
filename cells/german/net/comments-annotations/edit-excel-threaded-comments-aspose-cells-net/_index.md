@@ -162,20 +162,20 @@ Das Bearbeiten von Thread-Kommentaren in Excel mit Aspose.Cells vereinfacht die 
 
 ## FAQ-Bereich
 
-1. **Welchen Vorteil bietet die Verwendung von Aspose.Cells zum Bearbeiten von Thread-Kommentaren?**
-   - Automatisiert sich wiederholende Aufgaben, spart Zeit und reduziert Fehler im Vergleich zur manuellen Bearbeitung.
-   
-2. **Kann ich mehrere Thread-Kommentare gleichzeitig bearbeiten?**
-   - Während sich dieses Lernprogramm auf Kommentare zu einzelnen Zellen konzentriert, können Sie Zellen oder Arbeitsblätter durchlaufen, um eine ähnliche Logik anzuwenden.
+**Welchen Vorteil bietet die Verwendung von Aspose.Cells zum Bearbeiten von Thread-Kommentaren?**  
+Automatisiert sich wiederholende Aufgaben, spart Zeit und reduziert Fehler im Vergleich zur manuellen Bearbeitung.
 
-3. **Ist Aspose.Cells .NET mit allen Excel-Dateiformaten kompatibel?**
-   - Ja, es unterstützt verschiedene Formate wie XLSX, XLS und CSV.
-   
-4. **Wie gehe ich mit der Lizenzierung einer kommerziellen Anwendung um?**
-   - Erwerben Sie eine Volllizenz über die [Aspose-Kaufseite](https://purchase.aspose.com/buy).
+**Kann ich mehrere Thread-Kommentare gleichzeitig bearbeiten?**  
+Während sich dieses Lernprogramm auf Kommentare zu einzelnen Zellen konzentriert, können Sie Zellen oder Arbeitsblätter durchlaufen, um eine ähnliche Logik anzuwenden.
 
-5. **Was passiert, wenn Benutzer mit unterschiedlichen Excel-Versionen auf meine Thread-Kommentare zugreifen müssen?**
-   - Aspose.Cells gewährleistet die Kompatibilität zwischen verschiedenen Excel-Versionen und bietet konsistente Funktionalität.
+**Ist Aspose.Cells .NET mit allen Excel-Dateiformaten kompatibel?**  
+Ja, es unterstützt verschiedene Formate wie XLSX, XLS und CSV.
+
+**Wie gehe ich mit der Lizenzierung einer kommerziellen Anwendung um?**  
+Erwerben Sie eine Volllizenz über die [Aspose-Kaufseite](https://purchase.aspose.com/buy).
+
+**Was passiert, wenn Benutzer mit unterschiedlichen Excel-Versionen auf meine Thread-Kommentare zugreifen müssen?**  
+Aspose.Cells gewährleistet die Kompatibilität zwischen verschiedenen Excel-Versionen und bietet konsistente Funktionalität.
 
 ## Ressourcen
 

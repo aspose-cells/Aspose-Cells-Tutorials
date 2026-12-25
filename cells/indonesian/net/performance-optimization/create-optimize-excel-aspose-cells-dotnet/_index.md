@@ -124,16 +124,21 @@ Membuat dan mengoptimalkan file Excel dengan Aspose.Cells untuk .NET dapat menin
 Siap untuk mencobanya? Terapkan teknik ini dalam proyek Anda hari ini!
 
 ## GYIK szekció
-1. **Hogyan telepíthetem az Aspose.Cells for .NET-et?**
-   - Gunakan .NET CLI atau Package Manager seperti yang dijelaskan.
-2. **Bisakah saya membuat file Excel tanpa masalah lisensi?**
-   - Mulailah dengan uji coba gratis dan ajukan lisensi sementara jika diperlukan.
-3. **Apakah mungkin untuk membuat file Excel lebih cepat?**
-   - Ya, dengan mengoptimalkan penggunaan memori dan mungkin menggunakan pemrosesan paralel.
-4. **Apa saja kesalahan umum saat membuat file Excel?**
-   - Pastikan jalurnya benar dan sumber daya dikelola dengan baik.
-5. **Hol találok további forrásokat az Aspose.Cells-szel kapcsolatban?**
-   - Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/net/) részletes útmutatókért és példákért.
+
+**Hogyan telepíthetem az Aspose.Cells for .NET-et?**  
+Gunakan .NET CLI atau Package Manager seperti yang dijelaskan.
+
+**Bisakah saya membuat file Excel tanpa masalah lisensi?**  
+Mulailah dengan uji coba gratis dan ajukan lisensi sementara jika diperlukan.
+
+**Apakah mungkin untuk membuat file Excel lebih cepat?**  
+Ya, dengan mengoptimalkan penggunaan memori dan mungkin menggunakan pemrosesan paralel.
+
+**Apa saja kesalahan umum saat membuat file Excel?**  
+Pastikan jalurnya benar dan sumber daya dikelola dengan baik.
+
+**Hol találok további forrásokat az Aspose.Cells-szel kapcsolatban?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/net/) részletes útmutatókért és példákért.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells .NET dokumentáció](https://reference.aspose.com/cells/net/)

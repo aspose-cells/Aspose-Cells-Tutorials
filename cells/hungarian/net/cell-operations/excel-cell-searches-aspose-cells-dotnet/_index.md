@@ -189,20 +189,20 @@ Készen állsz, hogy elkezdjed? Tekintsd meg forrásainkat, és kezdd el megval�
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells .NET-hez?**
-   - Egy olyan könyvtár, amely lehetővé teszi az Excel-fájlok használatát a .NET-alkalmazásokban, és számos funkciót kínál, beleértve a cellakeresést is.
+**Mi az Aspose.Cells .NET-hez?**  
+Egy olyan könyvtár, amely lehetővé teszi az Excel-fájlok használatát a .NET-alkalmazásokban, és számos funkciót kínál, beleértve a cellakeresést is.
 
-2. **Hogyan telepíthetem az Aspose.Cells-t a projektembe?**
-   - fentiek szerint a .NET CLI vagy a csomagkezelő segítségével adhatod hozzá a projekt függőségeihez.
+**Hogyan telepíthetem az Aspose.Cells-t a projektembe?**  
+fentiek szerint a .NET CLI vagy a csomagkezelő segítségével adhatod hozzá a projekt függőségeihez.
 
-3. **Ingyenesen használhatom az Aspose.Cells-t?**
-   - Igen, elkezdheted egy ingyenes próbaverzióval, de a teljes funkcionalitáshoz és támogatáshoz licencre lesz szükséged.
+**Ingyenesen használhatom az Aspose.Cells-t?**  
+Igen, elkezdheted egy ingyenes próbaverzióval, de a teljes funkcionalitáshoz és támogatáshoz licencre lesz szükséged.
 
-4. **Milyen gyakori problémák merülhetnek fel a FindOptions használatakor?**
-   - Győződjön meg arról, hogy a `LookInType` és `LookAtType` beállítások illeszkedjenek a keresési feltételekhez, hogy elkerülje a váratlan eredményeket.
+**Milyen gyakori problémák merülhetnek fel a FindOptions használatakor?**  
+Győződjön meg arról, hogy a `LookInType` és `LookAtType` beállítások illeszkedjenek a keresési feltételekhez, hogy elkerülje a váratlan eredményeket.
 
-5. **Hogyan optimalizálhatom a teljesítményt nagy Excel fájlok keresése közben?**
-   - Koncentrálj a célzott keresésekre, okosan bánj a memóriáddal, és alkalmazz hatékony kódolási gyakorlatokat.
+**Hogyan optimalizálhatom a teljesítményt nagy Excel fájlok keresése közben?**  
+Koncentrálj a célzott keresésekre, okosan bánj a memóriáddal, és alkalmazz hatékony kódolási gyakorlatokat.
 
 ## Erőforrás
 

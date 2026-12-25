@@ -179,11 +179,21 @@ Ebben az útmutatóban megtanultad, hogyan kell megvalósítani `LightCellsDataH
 - Lépj kapcsolatba a közösséggel a következőn: [Aspose fóruma](https://forum.aspose.com/c/cells/9) hogy megosszák a meglátásaikat vagy tanácsot kérjenek.
 
 ## GYIK szekció
-1. **Hogyan kezeljem a hibákat a feldolgozás során?** Implementálj kivételkezelést a kódblokkjaid köré, és a konkrét hibakódokkal kapcsolatban tekintsd meg az Aspose dokumentációját.
-2. **Feldolgozhatok Excel fájlokat egy adatbázisból?** Igen, töltsd le a fájlt memóriába vagy lemezre, mielőtt betöltenéd az Aspose.Cells-szel.
-3. **Milyen előnyei vannak a használatának? `LightCellsDataHandler`?** Hatékony feldolgozást tesz lehetővé minimális memóriahasználattal, ideális nagy adathalmazok esetén.
-4. **Az Aspose.Cells kompatibilis az összes Excel formátummal?** Igen, számos Excel formátumot támogat, beleértve az XLS-t, XLSX-et és egyebeket.
-5. **Hogyan bővíthetem a funkciókat az alapvető cellaszámláláson túl?** Fedezd fel az Aspose.Cells API-t, hogy kihasználhasd a fejlett funkciókat, mint például a képletszámítás vagy a formázás.
+
+**Hogyan kezeljem a hibákat a feldolgozás során?**  
+Implementálj kivételkezelést a kódblokkjaid köré, és a konkrét hibakódokkal kapcsolatban tekintsd meg az Aspose dokumentációját.
+
+**Feldolgozhatok Excel fájlokat egy adatbázisból?**  
+Igen, töltsd le a fájlt memóriába vagy lemezre, mielőtt betöltenéd az Aspose.Cells-szel.
+
+**Milyen előnyei vannak a használatának? `LightCellsDataHandler`?**  
+Hatékony feldolgozást tesz lehetővé minimális memóriahasználattal, ideális nagy adathalmazok esetén.
+
+**Az Aspose.Cells kompatibilis az összes Excel formátummal?**  
+Igen, számos Excel formátumot támogat, beleértve az XLS-t, XLSX-et és egyebeket.
+
+**Hogyan bővíthetem a funkciókat az alapvető cellaszámláláson túl?**  
+Fedezd fel az Aspose.Cells API-t, hogy kihasználhasd a fejlett funkciókat, mint például a képletszámítás vagy a formázás.
 
 ## Erőforrás
 - [Aspose.Cells Java dokumentáció](https://reference.aspose.com/cells/java/)

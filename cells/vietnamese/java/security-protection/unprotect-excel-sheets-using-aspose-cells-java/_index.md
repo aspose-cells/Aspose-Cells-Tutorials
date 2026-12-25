@@ -148,16 +148,20 @@ Sẵn sàng để thử thách nhiều hơn? Hãy triển khai giải pháp này
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi có thể bỏ bảo vệ nhiều trang tính cùng lúc không?**
-   - Vâng, lặp lại `WorksheetCollection` để truy cập và mở khóa từng trang riêng lẻ.
-2. **Điều gì xảy ra nếu mật khẩu không đúng?**
-   - Một ngoại lệ sẽ được đưa ra; hãy xử lý tình huống này bằng logic xử lý lỗi phù hợp.
-3. **Có thể bảo vệ lại trang tính sau khi gỡ bỏ chế độ bảo vệ không?**
-   - Chắc chắn rồi! Sử dụng `worksheet.protect("password")` để áp dụng lại biện pháp bảo vệ.
-4. **Tôi có thể sử dụng Aspose.Cells mà không cần mua giấy phép cho mục đích thương mại không?**
-   - Cần phải có giấy phép tạm thời hoặc giấy phép mua để sử dụng cho mục đích thương mại sau thời gian đánh giá.
-5. **Một số thách thức tích hợp phổ biến với Aspose.Cells là gì?**
-   - Việc xử lý các tệp lớn một cách hiệu quả và đảm bảo khả năng tương thích trên nhiều phiên bản Excel khác nhau có thể là một thách thức nhưng có thể quản lý được bằng các biện pháp tốt nhất hiện có.
+**Tôi có thể bỏ bảo vệ nhiều trang tính cùng lúc không?**  
+Vâng, lặp lại `WorksheetCollection` để truy cập và mở khóa từng trang riêng lẻ.
+
+**Điều gì xảy ra nếu mật khẩu không đúng?**  
+Một ngoại lệ sẽ được đưa ra; hãy xử lý tình huống này bằng logic xử lý lỗi phù hợp.
+
+**Có thể bảo vệ lại trang tính sau khi gỡ bỏ chế độ bảo vệ không?**  
+Chắc chắn rồi! Sử dụng `worksheet.protect("password")` để áp dụng lại biện pháp bảo vệ.
+
+**Tôi có thể sử dụng Aspose.Cells mà không cần mua giấy phép cho mục đích thương mại không?**  
+Cần phải có giấy phép tạm thời hoặc giấy phép mua để sử dụng cho mục đích thương mại sau thời gian đánh giá.
+
+**Một số thách thức tích hợp phổ biến với Aspose.Cells là gì?**  
+Việc xử lý các tệp lớn một cách hiệu quả và đảm bảo khả năng tương thích trên nhiều phiên bản Excel khác nhau có thể là một thách thức nhưng có thể quản lý được bằng các biện pháp tốt nhất hiện có.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/java/)

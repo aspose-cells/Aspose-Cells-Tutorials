@@ -130,16 +130,21 @@ Sie beherrschen nun das Erstellen und Speichern einer PivotTable mit Aspose.Cell
 - Entdecken Sie zusätzliche Funktionen von Aspose.Cells wie Diagrammerstellung und Formatierung.
 
 ## FAQ-Bereich
-1. **Wie installiere ich Aspose.Cells für Java?**
-   - Verwenden Sie Maven oder Gradle, um Abhängigkeiten hinzuzufügen, wie im Setup-Abschnitt gezeigt.
-2. **Kann ich eine kostenlose Version von Aspose.Cells verwenden?**
-   - Ja, es ist eine Testversion mit eingeschränkter Funktionalität verfügbar.
-3. **Welche Dateiformate unterstützt Aspose.Cells?**
-   - Es unterstützt verschiedene Formate, darunter unter anderem XLSX, CSV und ODS.
-4. **Ist es möglich, in Aspose.Cells Diagramme zu erstellen?**
-   - Absolut, Aspose.Cells bietet umfangreiche Diagrammfunktionen.
-5. **Wie kann ich die Leistung bei großen Datensätzen optimieren?**
-   - Optimieren Sie die Speichernutzung, indem Sie die Lebenszyklen von Objekten verwalten und effiziente Datenstrukturen verwenden.
+
+**Wie installiere ich Aspose.Cells für Java?**  
+Verwenden Sie Maven oder Gradle, um Abhängigkeiten hinzuzufügen, wie im Setup-Abschnitt gezeigt.
+
+**Kann ich eine kostenlose Version von Aspose.Cells verwenden?**  
+Ja, es ist eine Testversion mit eingeschränkter Funktionalität verfügbar.
+
+**Welche Dateiformate unterstützt Aspose.Cells?**  
+Es unterstützt verschiedene Formate, darunter unter anderem XLSX, CSV und ODS.
+
+**Ist es möglich, in Aspose.Cells Diagramme zu erstellen?**  
+Absolut, Aspose.Cells bietet umfangreiche Diagrammfunktionen.
+
+**Wie kann ich die Leistung bei großen Datensätzen optimieren?**  
+Optimieren Sie die Speichernutzung, indem Sie die Lebenszyklen von Objekten verwalten und effiziente Datenstrukturen verwenden.
 
 ## Ressourcen
 - [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/java/)

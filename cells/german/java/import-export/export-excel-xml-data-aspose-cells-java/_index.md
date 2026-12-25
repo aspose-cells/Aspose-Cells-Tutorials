@@ -129,16 +129,21 @@ In diesem Tutorial haben Sie gelernt, wie Sie eine Excel-Arbeitsmappe laden und 
 Erwägen Sie die Erkundung zusätzlicher Funktionen wie das Lesen, Ändern oder Speichern von Excel-Dateien in verschiedenen Formaten mit Aspose.Cells.
 
 ## FAQ-Bereich
-1. **Kann ich Aspose.Cells für Java ohne Lizenz verwenden?**
-   - Ja, Sie können mit einer kostenlosen Testversion beginnen, diese kann jedoch Einschränkungen aufweisen. Erwägen Sie den Erwerb einer temporären oder kommerziellen Lizenz für den vollen Funktionsumfang.
-2. **Welche anderen Dateiformate unterstützt Aspose.Cells?**
-   - Neben Excel-Dateien unterstützt Aspose.Cells CSV, ODS und mehr. Weitere Informationen finden Sie im [Dokumentation](https://reference.aspose.com/cells/java/) für Details.
-3. **Wie verarbeite ich große Datensätze effizient in Java mit Aspose.Cells?**
-   - Weisen Sie ausreichend Speicher zu und erwägen Sie die Verarbeitung der Daten in kleineren Blöcken oder Stapeln.
-4. **Gibt es Unterstützung für benutzerdefinierte XML-Strukturen beim Datenexport?**
-   - Ja, Sie können die XML-Ausgabe nach Bedarf anpassen, indem Sie die Arbeitsmappe und ihren Inhalt vor dem Export bearbeiten.
-5. **Wo bekomme ich Hilfe, wenn ich auf Probleme stoße?**
-   - Weitere Informationen finden Sie im [Aspose Support Forum](https://forum.aspose.com/c/cells/9) wo Sie Fragen stellen oder Lösungen von anderen Benutzern finden können.
+
+**Kann ich Aspose.Cells für Java ohne Lizenz verwenden?**  
+Ja, Sie können mit einer kostenlosen Testversion beginnen, diese kann jedoch Einschränkungen aufweisen. Erwägen Sie den Erwerb einer temporären oder kommerziellen Lizenz für den vollen Funktionsumfang.
+
+**Welche anderen Dateiformate unterstützt Aspose.Cells?**  
+Neben Excel-Dateien unterstützt Aspose.Cells CSV, ODS und mehr. Weitere Informationen finden Sie im [Dokumentation](https://reference.aspose.com/cells/java/) für Details.
+
+**Wie verarbeite ich große Datensätze effizient in Java mit Aspose.Cells?**  
+Weisen Sie ausreichend Speicher zu und erwägen Sie die Verarbeitung der Daten in kleineren Blöcken oder Stapeln.
+
+**Gibt es Unterstützung für benutzerdefinierte XML-Strukturen beim Datenexport?**  
+Ja, Sie können die XML-Ausgabe nach Bedarf anpassen, indem Sie die Arbeitsmappe und ihren Inhalt vor dem Export bearbeiten.
+
+**Wo bekomme ich Hilfe, wenn ich auf Probleme stoße?**  
+Weitere Informationen finden Sie im [Aspose Support Forum](https://forum.aspose.com/c/cells/9) wo Sie Fragen stellen oder Lösungen von anderen Benutzern finden können.
 
 ## Ressourcen
 - **Dokumentation**: Entdecken Sie detaillierte Anleitungen und API-Referenzen unter [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/java/).

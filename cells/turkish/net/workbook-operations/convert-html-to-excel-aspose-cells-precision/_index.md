@@ -173,16 +173,21 @@ Bu eğitimde, HTML içeriğini Excel çalışma kitabına nasıl dönüştürece
 **Bir sonraki adımı atmaya hazır mısınız?** Bu teknikleri bugün projelerinize uygulayın!
 
 ## SSS Bölümü
-1. **HTML'i Excel'e dönüştürürken sayı hassasiyetini nasıl koruyabilirim?**
-   - Kullanmak `HtmlLoadOptions` ile `KeepPrecision = true`.
-2. **Aspose.Cells büyük HTML dosyalarını verimli bir şekilde işleyebilir mi?**
-   - Evet, performans açısından optimize edilmiştir ve büyük veri kümelerini işleyebilir.
-3. **Tam işlevsellik için lisansa ihtiyacım var mı?**
-   - Geçici veya satın alınmış bir lisans, tüm özelliklerin hiçbir sınırlama olmaksızın kilidini açar.
-4. **Bu çözüm .NET Core projeleriyle uyumlu mu?**
-   - Kesinlikle, Aspose.Cells hem .NET Framework'ü hem de .NET Core'u destekler.
-5. **Dönüşüm sırasında karşılaşılan yaygın sorunlar nelerdir?**
-   - HTML kodunuzun düzgün biçimlendirildiğinden emin olun; aksi takdirde, dönüştürmeden önce ön işleme tabi tutmayı düşünün.
+
+**HTML'i Excel'e dönüştürürken sayı hassasiyetini nasıl koruyabilirim?**  
+Kullanmak `HtmlLoadOptions` ile `KeepPrecision = true`.
+
+**Aspose.Cells büyük HTML dosyalarını verimli bir şekilde işleyebilir mi?**  
+Evet, performans açısından optimize edilmiştir ve büyük veri kümelerini işleyebilir.
+
+**Tam işlevsellik için lisansa ihtiyacım var mı?**  
+Geçici veya satın alınmış bir lisans, tüm özelliklerin hiçbir sınırlama olmaksızın kilidini açar.
+
+**Bu çözüm .NET Core projeleriyle uyumlu mu?**  
+Kesinlikle, Aspose.Cells hem .NET Framework'ü hem de .NET Core'u destekler.
+
+**Dönüşüm sırasında karşılaşılan yaygın sorunlar nelerdir?**  
+HTML kodunuzun düzgün biçimlendirildiğinden emin olun; aksi takdirde, dönüştürmeden önce ön işleme tabi tutmayı düşünün.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/)

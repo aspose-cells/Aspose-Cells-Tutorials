@@ -127,20 +127,20 @@ Pronti a provarlo? Iniziate integrando Aspose.Cells nel vostro prossimo progetto
 
 ## Sezione FAQ
 
-1. **Qual è il caso d'uso principale di Aspose.Cells?**
-   - Conversione di file Excel in vari formati, incluso PDF.
-   
-2. **Posso convertire più fogli di una cartella di lavoro in file PDF separati?**
-   - Sì, scorrendo ogni foglio e salvandoli singolarmente.
+**Qual è il caso d'uso principale di Aspose.Cells?**  
+Conversione di file Excel in vari formati, incluso PDF.
 
-3. **È possibile personalizzare l'output PDF (ad esempio aggiungendo filigrane)?**
-   - Aspose.Cells offre opzioni di personalizzazione, come l'impostazione delle proprietà di impostazione della pagina prima della conversione.
+**Posso convertire più fogli di una cartella di lavoro in file PDF separati?**  
+Sì, scorrendo ogni foglio e salvandoli singolarmente.
 
-4. **In che modo Aspose.Cells gestisce i file Excel di grandi dimensioni?**
-   - Gestisce in modo efficiente l'utilizzo della memoria, ma le prestazioni possono essere ottimizzate semplificando, ove possibile, i documenti Excel.
+**È possibile personalizzare l'output PDF (ad esempio aggiungendo filigrane)?**  
+Aspose.Cells offre opzioni di personalizzazione, come l'impostazione delle proprietà di impostazione della pagina prima della conversione.
 
-5. **Quali sono le limitazioni nell'utilizzo di una licenza di prova gratuita?**
-   - La versione di prova potrebbe presentare delle restrizioni sulle dimensioni dei file o sulle funzionalità di conversione; durante il test, si consiglia di acquistare una licenza temporanea per usufruire di tutte le funzionalità.
+**In che modo Aspose.Cells gestisce i file Excel di grandi dimensioni?**  
+Gestisce in modo efficiente l'utilizzo della memoria, ma le prestazioni possono essere ottimizzate semplificando, ove possibile, i documenti Excel.
+
+**Quali sono le limitazioni nell'utilizzo di una licenza di prova gratuita?**  
+La versione di prova potrebbe presentare delle restrizioni sulle dimensioni dei file o sulle funzionalità di conversione; durante il test, si consiglia di acquistare una licenza temporanea per usufruire di tutte le funzionalità.
 
 ## Risorse
 

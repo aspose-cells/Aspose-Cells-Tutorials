@@ -144,20 +144,20 @@ Essayez d’implémenter cette solution dans votre prochain projet et améliorez
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Cells pour Java ?**
-   - Il s'agit d'une bibliothèque puissante qui permet des conversions de formats de fichiers, notamment d'Excel en PDF, avec des options avancées telles que la conformité en matière d'accessibilité.
+**Qu'est-ce qu'Aspose.Cells pour Java ?**  
+Il s'agit d'une bibliothèque puissante qui permet des conversions de formats de fichiers, notamment d'Excel en PDF, avec des options avancées telles que la conformité en matière d'accessibilité.
 
-2. **Comment gérer efficacement les fichiers volumineux avec Aspose.Cells ?**
-   - Augmentez l'allocation de mémoire de votre JVM et utilisez des structures de données efficaces pour gérer efficacement les ressources.
+**Comment gérer efficacement les fichiers volumineux avec Aspose.Cells ?**  
+Augmentez l'allocation de mémoire de votre JVM et utilisez des structures de données efficaces pour gérer efficacement les ressources.
 
-3. **Puis-je personnaliser davantage le PDF de sortie ?**
-   - Oui, `PdfSaveOptions` offre une large gamme de paramètres pour peaufiner la sortie, des niveaux de conformité aux options de cryptage.
+**Puis-je personnaliser davantage le PDF de sortie ?**  
+Oui, `PdfSaveOptions` offre une large gamme de paramètres pour peaufiner la sortie, des niveaux de conformité aux options de cryptage.
 
-4. **Existe-t-il une assistance si je rencontre des problèmes lors de la mise en œuvre ?**
-   - Aspose fournit une documentation complète et un forum communautaire pour le dépannage et les conseils.
+**Existe-t-il une assistance si je rencontre des problèmes lors de la mise en œuvre ?**  
+Aspose fournit une documentation complète et un forum communautaire pour le dépannage et les conseils.
 
-5. **Y a-t-il des coûts associés à l’utilisation d’Aspose.Cells ?**
-   - Bien qu'il offre un essai gratuit, son utilisation continue nécessite l'achat d'une licence ou l'obtention d'une licence temporaire à des fins d'évaluation.
+**Y a-t-il des coûts associés à l’utilisation d’Aspose.Cells ?**  
+Bien qu'il offre un essai gratuit, son utilisation continue nécessite l'achat d'une licence ou l'obtention d'une licence temporaire à des fins d'évaluation.
 
 ## Ressources
 - [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/java/)

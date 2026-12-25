@@ -152,20 +152,20 @@ Siap untuk meningkatkan keterampilan integrasi Excel Anda ke tingkat berikutnya?
 
 ## GYIK szekció
 
-1. **Bisakah saya menerapkan beberapa mesin kalkulasi khusus sekaligus?**
-   - Tidak, buku kerja hanya dapat menggunakan satu mesin kustom per sesi perhitungan. Namun, Anda dapat beralih di antara berbagai mesin sesuai kebutuhan.
+**Bisakah saya menerapkan beberapa mesin kalkulasi khusus sekaligus?**  
+Tidak, buku kerja hanya dapat menggunakan satu mesin kustom per sesi perhitungan. Namun, Anda dapat beralih di antara berbagai mesin sesuai kebutuhan.
 
-2. **Apa dampak kinerja dari penggunaan mesin kalkulasi khusus?**
-   - Logika kustom dapat memengaruhi kinerja jika tidak dioptimalkan dengan benar. Pastikan perhitungannya efisien dan uji dengan kumpulan data besar untuk mengidentifikasi potensi hambatan.
+**Apa dampak kinerja dari penggunaan mesin kalkulasi khusus?**  
+Logika kustom dapat memengaruhi kinerja jika tidak dioptimalkan dengan benar. Pastikan perhitungannya efisien dan uji dengan kumpulan data besar untuk mengidentifikasi potensi hambatan.
 
-3. **Bagaimana cara men-debug masalah pada mesin kalkulasi khusus saya?**
-   - Gunakan pencatatan dalam `Calculate` metode untuk melacak nilai data dan alur logika, membantu Anda mengidentifikasi di mana kesalahan terjadi.
+**Bagaimana cara men-debug masalah pada mesin kalkulasi khusus saya?**  
+Gunakan pencatatan dalam `Calculate` metode untuk melacak nilai data dan alur logika, membantu Anda mengidentifikasi di mana kesalahan terjadi.
 
-4. **Apakah mungkin untuk memperluas fungsi Excel lainnya selain SUM?**
-   - Ya, Anda dapat mengganti `Calculate` metode untuk nama fungsi apa pun dengan memeriksa `data.FunctionName` terhadap formula yang diinginkan.
+**Apakah mungkin untuk memperluas fungsi Excel lainnya selain SUM?**  
+Ya, Anda dapat mengganti `Calculate` metode untuk nama fungsi apa pun dengan memeriksa `data.FunctionName` terhadap formula yang diinginkan.
 
-5. **Di mana saya dapat menemukan lebih banyak contoh mesin khusus?**
-   - Dokumentasi dan forum Aspose.Cells adalah sumber yang bagus untuk mengeksplorasi kasus penggunaan tambahan dan solusi komunitas.
+**Di mana saya dapat menemukan lebih banyak contoh mesin khusus?**  
+Dokumentasi dan forum Aspose.Cells adalah sumber yang bagus untuk mengeksplorasi kasus penggunaan tambahan dan solusi komunitas.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

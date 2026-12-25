@@ -126,16 +126,21 @@ Sie sollten nun mit der Anpassung von Diagrammlegenden mit Aspose.Cells für Jav
 **Nächste Schritte**: Versuchen Sie, diese Lösung in Ihrem nächsten Projekt zu implementieren, oder erkunden Sie die erweiterten Anpassungsoptionen, die in Aspose.Cells verfügbar sind.
 
 ## FAQ-Bereich
-1. **Wie beantrage ich eine vorläufige Lizenz?**
-   - Besuchen Sie die [Aspose Temporäre Lizenz](https://purchase.aspose.com/temporary-license/) Seite und befolgen Sie die Anweisungen, um es in Ihrem Code anzuwenden.
-2. **Kann ich diese Funktion mit Excel-Dateien aus verschiedenen Versionen verwenden?**
-   - Ja, Aspose.Cells unterstützt verschiedene Excel-Formate, einschließlich XLSX, XLS usw.
-3. **Was soll ich tun, wenn mein Diagrammindex falsch ist?**
-   - Überprüfen Sie die Arbeitsmappe noch einmal, um sicherzustellen, dass Sie über den Index auf das richtige Diagramm zugreifen.
-4. **Wie kann ich die Leistung für große Datensätze optimieren?**
-   - Erwägen Sie die Verwendung der Streaming-Optionen von Aspose.Cells und laden Sie nur die erforderlichen Teile Ihrer Daten.
-5. **Wo finde ich weitere Dokumentation zu Aspose.Cells?**
-   - Besuchen [Aspose-Dokumentation](https://reference.aspose.com/cells/java/) für umfassende Anleitungen und API-Referenzen.
+
+**Wie beantrage ich eine vorläufige Lizenz?**  
+Besuchen Sie die [Aspose Temporäre Lizenz](https://purchase.aspose.com/temporary-license/) Seite und befolgen Sie die Anweisungen, um es in Ihrem Code anzuwenden.
+
+**Kann ich diese Funktion mit Excel-Dateien aus verschiedenen Versionen verwenden?**  
+Ja, Aspose.Cells unterstützt verschiedene Excel-Formate, einschließlich XLSX, XLS usw.
+
+**Was soll ich tun, wenn mein Diagrammindex falsch ist?**  
+Überprüfen Sie die Arbeitsmappe noch einmal, um sicherzustellen, dass Sie über den Index auf das richtige Diagramm zugreifen.
+
+**Wie kann ich die Leistung für große Datensätze optimieren?**  
+Erwägen Sie die Verwendung der Streaming-Optionen von Aspose.Cells und laden Sie nur die erforderlichen Teile Ihrer Daten.
+
+**Wo finde ich weitere Dokumentation zu Aspose.Cells?**  
+Besuchen [Aspose-Dokumentation](https://reference.aspose.com/cells/java/) für umfassende Anleitungen und API-Referenzen.
 
 ## Ressourcen
 - **Dokumentation**: Entdecken Sie alle Möglichkeiten unter [Aspose Cells Java-Referenz](https://reference.aspose.com/cells/java/).

@@ -155,13 +155,18 @@ Den här handledningen utforskade hur man använder Aspose.Cells för Java för 
 - Fördjupa dig i prestandajustering för storskalig Excel-bearbetning.
 **Uppmaning till handling:** Försök att implementera den här lösningen i ditt nästa Java-projekt och se hur den förbättrar produktiviteten!
 ## FAQ-sektion
-1. **Hur hanterar jag fel när jag laddar en arbetsbok?**
-   - Se till att filsökvägen är korrekt och använd try-catch-block för att hantera undantag på ett smidigt sätt.
-2. **Kan Aspose.Cells fungera med molnbaserade Excel-filer?**
-   - Ja, genom att integrera med molnlagringslösningar som AWS S3 eller Azure Blob Storage.
-3. **Vad händer om jag behöver ta bort alla kommentarer från ett kalkylblad?**
-   - Iterera över `CommentCollection` och använda `removeAt(index)` för varje kommentar.
-4. **Är det möjligt att lägga till nya trådade kommentarer programmatiskt?**
-   - Ja, med hjälp av metoder som `addThreadedComment(String cellName, String text)` på `CommentCollection`.
-5. **Hur hanterar jag stora arbetsböcker effektivt?**
-   - Ladda endast nödvändiga ark och optimera minnesanvändningen genom att bearbeta data i bitar.
+
+**Hur hanterar jag fel när jag laddar en arbetsbok?**  
+Se till att filsökvägen är korrekt och använd try-catch-block för att hantera undantag på ett smidigt sätt.
+
+**Kan Aspose.Cells fungera med molnbaserade Excel-filer?**  
+Ja, genom att integrera med molnlagringslösningar som AWS S3 eller Azure Blob Storage.
+
+**Vad händer om jag behöver ta bort alla kommentarer från ett kalkylblad?**  
+Iterera över `CommentCollection` och använda `removeAt(index)` för varje kommentar.
+
+**Är det möjligt att lägga till nya trådade kommentarer programmatiskt?**  
+Ja, med hjälp av metoder som `addThreadedComment(String cellName, String text)` på `CommentCollection`.
+
+**Hur hanterar jag stora arbetsböcker effektivt?**  
+Ladda endast nödvändiga ark och optimera minnesanvändningen genom att bearbeta data i bitar.

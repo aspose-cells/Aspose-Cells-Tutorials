@@ -137,16 +137,21 @@ Most már elsajátítottad, hogyan adhatsz digitális aláírást egy már alá�
 Készen állsz arra, hogy továbbfejleszd a képességeidet? Próbáld ki ezt a megoldást a következő projektedben!
 
 ## GYIK szekció
-1. **Mi az a digitális aláírás az Excel fájlokban?**
-   - A digitális aláírás megerősíti az Excel-fájl hitelességét és integritását, hasonlóan a dokumentumok digitális aláírásához.
-2. **Eltávolíthatom vagy szerkeszthetem a meglévő aláírásokat az Aspose.Cells segítségével?**
-   - Az Aspose.Cells lehetővé teszi az aláírások kezelését, de nem közvetlenül az eltávolítását; ehelyett szükség esetén újra aláírhatja a dokumentumot.
-3. **Mennyire biztonságos a digitális aláírási folyamat az Aspose.Cells-ben?**
-   - Iparági szabványoknak megfelelő titkosítási módszereket használ a magas biztonság garantálása érdekében.
-4. **Milyen gyakori problémák merülnek fel digitális aláírások hozzáadásakor?**
-   - A helytelen tanúsítványútvonalak vagy jelszavak hitelesítési hibákhoz vezethetnek.
-5. **Ingyenesen használhatom az Aspose.Cells-t?**
-   - Igen, ingyenes próbaverzióval; azonban kereskedelmi célú felhasználáshoz licenc szükséges.
+
+**Mi az a digitális aláírás az Excel fájlokban?**  
+A digitális aláírás megerősíti az Excel-fájl hitelességét és integritását, hasonlóan a dokumentumok digitális aláírásához.
+
+**Eltávolíthatom vagy szerkeszthetem a meglévő aláírásokat az Aspose.Cells segítségével?**  
+Az Aspose.Cells lehetővé teszi az aláírások kezelését, de nem közvetlenül az eltávolítását; ehelyett szükség esetén újra aláírhatja a dokumentumot.
+
+**Mennyire biztonságos a digitális aláírási folyamat az Aspose.Cells-ben?**  
+Iparági szabványoknak megfelelő titkosítási módszereket használ a magas biztonság garantálása érdekében.
+
+**Milyen gyakori problémák merülnek fel digitális aláírások hozzáadásakor?**  
+A helytelen tanúsítványútvonalak vagy jelszavak hitelesítési hibákhoz vezethetnek.
+
+**Ingyenesen használhatom az Aspose.Cells-t?**  
+Igen, ingyenes próbaverzióval; azonban kereskedelmi célú felhasználáshoz licenc szükséges.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

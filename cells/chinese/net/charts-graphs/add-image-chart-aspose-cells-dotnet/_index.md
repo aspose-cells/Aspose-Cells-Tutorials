@@ -125,16 +125,21 @@ Console.WriteLine("AddingPictureInChart executed successfully.");
 准备好尝试一下了吗？深入了解 [Aspose 文档](https://reference.aspose.com/cells/net/) 以获得更详细的见解！
 
 ## 常见问题解答部分
-1. **什么是 Aspose.Cells for .NET？**
-   - 一个允许在 .NET 应用程序中操作 Excel 文件的库，提供图表创建和图像插入等功能。
-2. **我可以在一张图表中添加多张图片吗？**
-   - 是的，迭代 `chart.Shapes` 集合以根据需要添加尽可能多的图像。
-3. **如何有效地处理大图像？**
-   - 在添加图像之前对其进行优化，并有效地管理流资源以防止内存泄漏。
-4. **Aspose.Cells 是否与所有 .NET 版本兼容？**
-   - 它支持各种.NET框架；检查 [文档](https://reference.aspose.com/cells/net/) 了解具体的兼容性详细信息。
-5. **添加图像时有哪些常见问题？**
-   - 常见的陷阱包括不正确的路径引用和由于没有正确关闭流而导致的内存泄漏。
+
+**什么是 Aspose.Cells for .NET？**  
+一个允许在 .NET 应用程序中操作 Excel 文件的库，提供图表创建和图像插入等功能。
+
+**我可以在一张图表中添加多张图片吗？**  
+是的，迭代 `chart.Shapes` 集合以根据需要添加尽可能多的图像。
+
+**如何有效地处理大图像？**  
+在添加图像之前对其进行优化，并有效地管理流资源以防止内存泄漏。
+
+**Aspose.Cells 是否与所有 .NET 版本兼容？**  
+它支持各种.NET框架；检查 [文档](https://reference.aspose.com/cells/net/) 了解具体的兼容性详细信息。
+
+**添加图像时有哪些常见问题？**  
+常见的陷阱包括不正确的路径引用和由于没有正确关闭流而导致的内存泄漏。
 
 ## 资源
 - **文档：** [Aspose.Cells .NET参考](https://reference.aspose.com/cells/net/)

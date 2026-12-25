@@ -139,16 +139,21 @@ Siguiendo esta guía, ha aprendido a aprovechar al máximo el potencial de Aspos
 **Próximos pasos**Experimente con diferentes configuraciones, explore características adicionales de Aspose.Cells y considere integrar esta solución en flujos de trabajo más grandes.
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es un minigráfico en Excel?**
-   - Los minigráficos son pequeños gráficos dentro de una celda que muestran tendencias de datos de un vistazo.
-2. **¿Puedo usar Aspose.Cells para Java sin una licencia?**
-   - Sí, pero con limitaciones. Una prueba gratuita o una licencia temporal proporciona funcionalidad completa temporalmente.
-3. **¿Cómo actualizo el rango del minigráfico en un libro de trabajo existente?**
-   - Acceder a la `SparklineGroup` y modificar los rangos de datos utilizando métodos como `add`.
-4. **¿Cuáles son algunos problemas comunes al iniciar Aspose.Cells para Java?**
-   - Asegúrese de que todas las dependencias estén configuradas correctamente y que las rutas de los archivos sean precisas.
-5. **¿Dónde puedo encontrar más recursos sobre Aspose.Cells para Java?**
-   - Visita el [documentación oficial](https://reference.aspose.com/cells/java/) y consulte los foros de la comunidad para obtener ayuda.
+
+**¿Qué es un minigráfico en Excel?**  
+Los minigráficos son pequeños gráficos dentro de una celda que muestran tendencias de datos de un vistazo.
+
+**¿Puedo usar Aspose.Cells para Java sin una licencia?**  
+Sí, pero con limitaciones. Una prueba gratuita o una licencia temporal proporciona funcionalidad completa temporalmente.
+
+**¿Cómo actualizo el rango del minigráfico en un libro de trabajo existente?**  
+Acceder a la `SparklineGroup` y modificar los rangos de datos utilizando métodos como `add`.
+
+**¿Cuáles son algunos problemas comunes al iniciar Aspose.Cells para Java?**  
+Asegúrese de que todas las dependencias estén configuradas correctamente y que las rutas de los archivos sean precisas.
+
+**¿Dónde puedo encontrar más recursos sobre Aspose.Cells para Java?**  
+Visita el [documentación oficial](https://reference.aspose.com/cells/java/) y consulte los foros de la comunidad para obtener ayuda.
 
 ## Recursos
 - Documentación: [Aspose.Cells para documentación de Java](https://reference.aspose.com/cells/java/)

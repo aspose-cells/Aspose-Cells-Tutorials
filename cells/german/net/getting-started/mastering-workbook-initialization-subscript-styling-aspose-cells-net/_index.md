@@ -141,20 +141,20 @@ Sie haben gelernt, wie Sie mit Aspose.Cells für .NET eine Arbeitsmappe initiali
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Cells für .NET?**
-   - Eine Bibliothek, die es Entwicklern ermöglicht, Excel-Dateien programmgesteuert in .NET-Anwendungen zu lesen, zu schreiben und zu bearbeiten.
+**Was ist Aspose.Cells für .NET?**  
+Eine Bibliothek, die es Entwicklern ermöglicht, Excel-Dateien programmgesteuert in .NET-Anwendungen zu lesen, zu schreiben und zu bearbeiten.
 
-2. **Wie wende ich die Formatierung „Hochstellung“ anstelle von „Tiefstellung“ an?**
-   - Legen Sie die `style.Font.IsSuperscript` Eigentum zu `true`.
+**Wie wende ich die Formatierung „Hochstellung“ anstelle von „Tiefstellung“ an?**  
+Legen Sie die `style.Font.IsSuperscript` Eigentum zu `true`.
 
-3. **Kann Aspose.Cells große Excel-Dateien effizient verarbeiten?**
-   - Ja, mit der richtigen Speicherverwaltung und Stapelverarbeitungstechniken.
+**Kann Aspose.Cells große Excel-Dateien effizient verarbeiten?**  
+Ja, mit der richtigen Speicherverwaltung und Stapelverarbeitungstechniken.
 
-4. **Gibt es eine kostenlose Version von Aspose.Cells für .NET?**
-   - Es ist eine eingeschränkte Testlizenz verfügbar, für die volle Funktionalität in Produktionsumgebungen ist jedoch eine kostenpflichtige Lizenz erforderlich.
+**Gibt es eine kostenlose Version von Aspose.Cells für .NET?**  
+Es ist eine eingeschränkte Testlizenz verfügbar, für die volle Funktionalität in Produktionsumgebungen ist jedoch eine kostenpflichtige Lizenz erforderlich.
 
-5. **Wie konvertiere ich eine Excel-Datei mit Aspose.Cells in ein anderes Format?**
-   - Verwenden Sie die `Workbook.Save()` Methode mit dem gewünschten Ausgabeformat angegeben.
+**Wie konvertiere ich eine Excel-Datei mit Aspose.Cells in ein anderes Format?**  
+Verwenden Sie die `Workbook.Save()` Methode mit dem gewünschten Ausgabeformat angegeben.
 
 ## Ressourcen
 

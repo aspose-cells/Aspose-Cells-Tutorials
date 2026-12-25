@@ -172,16 +172,20 @@ Készen állsz a továbbiakra? Fedezz fel olyan fejlett funkciókat, mint a diag
 
 ## GYIK szekció
 
-1. **Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells segítségével?**
-   - Használjon streameket és kötegelt feldolgozást a memória hatékony kezeléséhez.
-2. **Használhatom az Aspose.Cells-t más Java keretrendszerekkel?**
-   - Igen, zökkenőmentesen integrálható a Spring Boot, Hibernate stb. rendszerekkel.
-3. **Mik azok a SmartMarkerek?**
-   - Lehetővé teszik a dinamikus adatkötést az Excel-sablonokban speciális jelölők használatával.
-4. **Hogyan javíthatom ki a feldolgozás során fellépő hibákat?**
-   - Ellenőrizze a hiányzó vagy helytelen jelölő szintaxist, és győződjön meg arról, hogy minden függőség megfelelően van konfigurálva.
-5. **Alkalmas az Aspose.Cells nagy teljesítményű alkalmazásokhoz?**
-   - Igen, megfelelő optimalizálási technikákkal, mint amilyeneket fentebb említettünk.
+**Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells segítségével?**  
+Használjon streameket és kötegelt feldolgozást a memória hatékony kezeléséhez.
+
+**Használhatom az Aspose.Cells-t más Java keretrendszerekkel?**  
+Igen, zökkenőmentesen integrálható a Spring Boot, Hibernate stb. rendszerekkel.
+
+**Mik azok a SmartMarkerek?**  
+Lehetővé teszik a dinamikus adatkötést az Excel-sablonokban speciális jelölők használatával.
+
+**Hogyan javíthatom ki a feldolgozás során fellépő hibákat?**  
+Ellenőrizze a hiányzó vagy helytelen jelölő szintaxist, és győződjön meg arról, hogy minden függőség megfelelően van konfigurálva.
+
+**Alkalmas az Aspose.Cells nagy teljesítményű alkalmazásokhoz?**  
+Igen, megfelelő optimalizálási technikákkal, mint amilyeneket fentebb említettünk.
 
 ## Erőforrás
 

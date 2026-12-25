@@ -163,16 +163,21 @@ Bây giờ bạn đã thành thạo các tính năng thiết yếu của Aspose.
 Sẵn sàng để tìm hiểu sâu hơn? Hãy thử triển khai các tính năng này vào dự án tiếp theo của bạn!
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Cells dành cho Java là gì?**
-   - Một thư viện cung cấp khả năng toàn diện để làm việc với các tệp Excel trong các ứng dụng Java.
-2. **Làm thế nào để cài đặt Aspose.Cells bằng Maven?**
-   - Thêm đoạn mã phụ thuộc được cung cấp ở trên vào `pom.xml`.
-3. **Tôi có thể sử dụng Aspose.Cells miễn phí không?**
-   - Bạn có thể bắt đầu bằng bản dùng thử miễn phí và nhận giấy phép tạm thời để đánh giá mở rộng.
-4. **Aspose.Cells hỗ trợ những định dạng tệp nào?**
-   - Nó hỗ trợ nhiều định dạng Excel, bao gồm `.xls`, `.xlsx`và nhiều hơn nữa.
-5. **Làm thế nào để hủy nhóm các hàng trong Aspose.Cells?**
-   - Sử dụng `ungroupRows(int firstRow, int totalRows)` phương pháp trên của bạn `Cells` sự vật.
+
+**Aspose.Cells dành cho Java là gì?**  
+Một thư viện cung cấp khả năng toàn diện để làm việc với các tệp Excel trong các ứng dụng Java.
+
+**Làm thế nào để cài đặt Aspose.Cells bằng Maven?**  
+Thêm đoạn mã phụ thuộc được cung cấp ở trên vào `pom.xml`.
+
+**Tôi có thể sử dụng Aspose.Cells miễn phí không?**  
+Bạn có thể bắt đầu bằng bản dùng thử miễn phí và nhận giấy phép tạm thời để đánh giá mở rộng.
+
+**Aspose.Cells hỗ trợ những định dạng tệp nào?**  
+Nó hỗ trợ nhiều định dạng Excel, bao gồm `.xls`, `.xlsx`và nhiều hơn nữa.
+
+**Làm thế nào để hủy nhóm các hàng trong Aspose.Cells?**  
+Sử dụng `ungroupRows(int firstRow, int totalRows)` phương pháp trên của bạn `Cells` sự vật.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/java/)

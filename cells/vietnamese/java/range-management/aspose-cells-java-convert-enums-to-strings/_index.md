@@ -126,16 +126,21 @@ Bây giờ bạn đã biết cách hiển thị phiên bản Aspose.Cells cho Ja
 - Hãy thử tích hợp chức năng này vào dự án của bạn.
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Cells dành cho Java là gì?**
-   - Một thư viện toàn diện để quản lý các tệp Excel theo chương trình bằng Java.
-2. **Làm thế nào để tôi có được giấy phép sử dụng Aspose.Cells?**
-   - Thăm nom [Trang mua hàng của Aspose](https://purchase.aspose.com/buy) hoặc yêu cầu cấp giấy phép tạm thời thông qua trang web của họ.
-3. **Tôi có thể sử dụng Aspose.Cells mà không cần mua không?**
-   - Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí để đánh giá các tính năng của nó.
-4. **Tôi quản lý bộ nhớ như thế nào khi sử dụng Aspose.Cells?**
-   - Sử dụng `Workbook.dispose()` và chỉ tải dữ liệu cần thiết để đạt hiệu quả.
-5. **Mục đích của việc chuyển đổi kiểu chữ HTML thành chuỗi là gì?**
-   - Nó giúp tùy chỉnh cách hiển thị nội dung Excel sang định dạng HTML.
+
+**Aspose.Cells dành cho Java là gì?**  
+Một thư viện toàn diện để quản lý các tệp Excel theo chương trình bằng Java.
+
+**Làm thế nào để tôi có được giấy phép sử dụng Aspose.Cells?**  
+Thăm nom [Trang mua hàng của Aspose](https://purchase.aspose.com/buy) hoặc yêu cầu cấp giấy phép tạm thời thông qua trang web của họ.
+
+**Tôi có thể sử dụng Aspose.Cells mà không cần mua không?**  
+Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí để đánh giá các tính năng của nó.
+
+**Tôi quản lý bộ nhớ như thế nào khi sử dụng Aspose.Cells?**  
+Sử dụng `Workbook.dispose()` và chỉ tải dữ liệu cần thiết để đạt hiệu quả.
+
+**Mục đích của việc chuyển đổi kiểu chữ HTML thành chuỗi là gì?**  
+Nó giúp tùy chỉnh cách hiển thị nội dung Excel sang định dạng HTML.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/java/)

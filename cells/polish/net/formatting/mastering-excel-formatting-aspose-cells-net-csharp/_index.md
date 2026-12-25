@@ -164,20 +164,20 @@ W celu dalszego zgłębiania tematu, rozważ integrację Aspose.Cells z innymi �
 
 ## Sekcja FAQ
 
-1. **Jak zainstalować Aspose.Cells dla .NET?**
-   - Użyj interfejsu wiersza poleceń .NET CLI lub Menedżera pakietów, zgodnie z opisem w sekcji dotyczącej wymagań wstępnych.
+**Jak zainstalować Aspose.Cells dla .NET?**  
+Użyj interfejsu wiersza poleceń .NET CLI lub Menedżera pakietów, zgodnie z opisem w sekcji dotyczącej wymagań wstępnych.
 
-2. **Czy mogę zastosować wiele stylów do zakresu komórek?**
-   - Tak, użyj `Range.ApplyStyle` z `StyleFlag` obiekt, aby określić, które właściwości stylu mają zostać zastosowane.
+**Czy mogę zastosować wiele stylów do zakresu komórek?**  
+Tak, użyj `Range.ApplyStyle` z `StyleFlag` obiekt, aby określić, które właściwości stylu mają zostać zastosowane.
 
-3. **Czym jest formatowanie warunkowe?**
-   - Formatowanie warunkowe dynamicznie stosuje style na podstawie wartości komórek lub warunków.
+**Czym jest formatowanie warunkowe?**  
+Formatowanie warunkowe dynamicznie stosuje style na podstawie wartości komórek lub warunków.
 
-4. **Jak efektywnie obsługiwać duże zbiory danych?**
-   - Grupuj operacje stylizacji i ostrożnie zarządzaj zasobami, aby zoptymalizować wydajność.
+**Jak efektywnie obsługiwać duże zbiory danych?**  
+Grupuj operacje stylizacji i ostrożnie zarządzaj zasobami, aby zoptymalizować wydajność.
 
-5. **Gdzie mogę znaleźć więcej przykładów użycia Aspose.Cells?**
-   - Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/cells/net/) aby uzyskać kompleksowe przewodniki i przykłady kodu.
+**Gdzie mogę znaleźć więcej przykładów użycia Aspose.Cells?**  
+Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/cells/net/) aby uzyskać kompleksowe przewodniki i przykłady kodu.
 
 ## Zasoby
 

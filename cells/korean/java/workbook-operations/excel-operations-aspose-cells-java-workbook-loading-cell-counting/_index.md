@@ -129,16 +129,21 @@ long largeCellCount = worksheet.getCells().getCountLarge();
 더 자세히 알아보려면 데이터 조작이나 새 Excel 파일 생성과 같은 고급 기능을 살펴보세요. 이러한 솔루션을 프로젝트에 구현하여 Aspose.Cells의 잠재력을 최대한 활용해 보세요.
 
 ## FAQ 섹션
-1. **Java용 Aspose.Cells란 무엇인가요?**
-   - 스프레드시트 관리를 위한 강력한 라이브러리로, Excel 파일에 대한 작업을 프로그래밍 방식으로 수행할 수 있습니다.
-2. **Aspose.Cells를 사용하여 대용량 Excel 파일을 처리하려면 어떻게 해야 하나요?**
-   - 사용 `getCountLarge()` 표준 정수 한도를 초과하는 워크시트의 경우.
-3. **Aspose.Cells를 사용하여 셀 데이터를 조작할 수 있나요?**
-   - 네, 라이브러리는 셀 값을 읽고 쓰는 데 사용할 수 있는 다양한 메서드를 제공합니다.
-4. **Aspose.Cells는 엔터프라이즈 애플리케이션에 적합합니까?**
-   - 물론입니다. 대용량 데이터 세트를 효율적으로 처리하도록 설계되었으며 다른 시스템과도 잘 통합됩니다.
-5. **Aspose.Cells 사용에 대한 추가 리소스는 어디에서 찾을 수 있나요?**
-   - 방문하세요 [Aspose 문서](https://reference.aspose.com/cells/java/) 자세한 가이드와 예시를 확인하세요.
+
+**Java용 Aspose.Cells란 무엇인가요?**  
+스프레드시트 관리를 위한 강력한 라이브러리로, Excel 파일에 대한 작업을 프로그래밍 방식으로 수행할 수 있습니다.
+
+**Aspose.Cells를 사용하여 대용량 Excel 파일을 처리하려면 어떻게 해야 하나요?**  
+사용 `getCountLarge()` 표준 정수 한도를 초과하는 워크시트의 경우.
+
+**Aspose.Cells를 사용하여 셀 데이터를 조작할 수 있나요?**  
+네, 라이브러리는 셀 값을 읽고 쓰는 데 사용할 수 있는 다양한 메서드를 제공합니다.
+
+**Aspose.Cells는 엔터프라이즈 애플리케이션에 적합합니까?**  
+물론입니다. 대용량 데이터 세트를 효율적으로 처리하도록 설계되었으며 다른 시스템과도 잘 통합됩니다.
+
+**Aspose.Cells 사용에 대한 추가 리소스는 어디에서 찾을 수 있나요?**  
+방문하세요 [Aspose 문서](https://reference.aspose.com/cells/java/) 자세한 가이드와 예시를 확인하세요.
 
 ## 자원
 - **선적 서류 비치**: 포괄적인 가이드 및 API 참조 [Aspose 문서](https://reference.aspose.com/cells/java/).

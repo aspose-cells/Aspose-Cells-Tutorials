@@ -191,20 +191,20 @@ Készen állsz arra, hogy továbbfejleszd a képességeidet? Próbáld ki ezeket
 
 ## GYIK szekció
 
-1. **Több munkalapot egyetlen képpé renderelhetek?**
-   - Igen, beállíthatja a `SheetRender` objektum több munkalap összevonásához, ha szükséges.
+**Több munkalapot egyetlen képpé renderelhetek?**  
+Igen, beállíthatja a `SheetRender` objektum több munkalap összevonásához, ha szükséges.
 
-2. **Hogyan kezeljem a nagy Excel fájlokat?**
-   - Használjon hatékony memóriakezelési gyakorlatokat, és fontolja meg a nagy fájlok kisebb részekre bontását feldolgozás céljából.
+**Hogyan kezeljem a nagy Excel fájlokat?**  
+Használjon hatékony memóriakezelési gyakorlatokat, és fontolja meg a nagy fájlok kisebb részekre bontását feldolgozás céljából.
 
-3. **Ingyenesen használható az Aspose.Cells?**
-   - Létezik próbaverzió, de a korlátozások nélküli teljes funkcionalitás eléréséhez licenc szükséges.
+**Ingyenesen használható az Aspose.Cells?**  
+Létezik próbaverzió, de a korlátozások nélküli teljes funkcionalitás eléréséhez licenc szükséges.
 
-4. **Milyen képformátumok támogatottak?**
-   - Az Aspose.Cells különféle formátumokat támogat, például PNG, JPEG és BMP.
+**Milyen képformátumok támogatottak?**  
+Az Aspose.Cells különféle formátumokat támogat, például PNG, JPEG és BMP.
 
-5. **Hogyan oldhatom meg a renderelési hibákat?**
-   - Ellenőrizd a konfigurációs beállításokat, és győződj meg róla, hogy helyes az Excel fájl elérési útja. Ha a problémák továbbra is fennállnak, fordulj az Aspose támogatási fórumaihoz.
+**Hogyan oldhatom meg a renderelési hibákat?**  
+Ellenőrizd a konfigurációs beállításokat, és győződj meg róla, hogy helyes az Excel fájl elérési útja. Ha a problémák továbbra is fennállnak, fordulj az Aspose támogatási fórumaihoz.
 
 ## Erőforrás
 - Dokumentáció: [Aspose.Cells Java referencia](https://reference.aspose.com/cells/java/)

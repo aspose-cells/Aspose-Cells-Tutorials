@@ -138,16 +138,21 @@ Genom att följa den här guiden har du lärt dig hur du förbättrar dina Excel
 **Nästa steg:** Experimentera med olika sidinställningar eller integrera den här funktionen i större projekt för en heltäckande förståelse.
 
 ## FAQ-sektion
-1. **Vad är syftet med att använda "&G" i rubriker?**
-   - Den används för att infoga bilder i Excel-rubriker, vilket förbättrar dokumentets estetik.
-2. **Hur säkerställer jag att min arbetsbok sparas korrekt?**
-   - Verifiera sökvägen och behörigheterna till utdatakatalogen; spara filer med filtillägg som stöds av Aspose.Cells (t.ex. `.xls`, `.xlsx`).
-3. **Kan jag använda den här koden för stora datamängder i Excel?**
-   - Ja, men överväg att optimera bilder och hantera minnesanvändningen för att bibehålla prestandan.
-4. **Vad händer om min bild inte visas efter att jag har sparat den?**
-   - Se till att bildens sökväg är korrekt och att dess format stöds av Excel.
-5. **Är Aspose.Cells Java kompatibelt med alla operativsystem?**
-   - Aspose.Cells för Java körs på alla plattformar där Java stöds, inklusive Windows, macOS och Linux.
+
+**Vad är syftet med att använda "&G" i rubriker?**  
+Den används för att infoga bilder i Excel-rubriker, vilket förbättrar dokumentets estetik.
+
+**Hur säkerställer jag att min arbetsbok sparas korrekt?**  
+Verifiera sökvägen och behörigheterna till utdatakatalogen; spara filer med filtillägg som stöds av Aspose.Cells (t.ex. `.xls`, `.xlsx`).
+
+**Kan jag använda den här koden för stora datamängder i Excel?**  
+Ja, men överväg att optimera bilder och hantera minnesanvändningen för att bibehålla prestandan.
+
+**Vad händer om min bild inte visas efter att jag har sparat den?**  
+Se till att bildens sökväg är korrekt och att dess format stöds av Excel.
+
+**Är Aspose.Cells Java kompatibelt med alla operativsystem?**  
+Aspose.Cells för Java körs på alla plattformar där Java stöds, inklusive Windows, macOS och Linux.
 
 ## Resurser
 - [Aspose-dokumentation](https://reference.aspose.com/cells/java/)

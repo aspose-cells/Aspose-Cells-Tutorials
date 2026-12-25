@@ -151,20 +151,20 @@ Készen állsz a következő lépésre? Fedezd fel az Aspose.Cells további funk
 
 ## GYIK szekció
 
-1. **Hogyan telepíthetem az Aspose.Cells for .NET-et?**
-   - Használja a NuGet csomagkezelőt vagy a .NET CLI parancsokat a beállítási szakaszban leírtak szerint.
+**Hogyan telepíthetem az Aspose.Cells for .NET-et?**  
+Használja a NuGet csomagkezelőt vagy a .NET CLI parancsokat a beállítási szakaszban leírtak szerint.
 
-2. **Csoportosíthatom a mezőket egyéni időszakok szerint az Aspose.Cells használatával?**
-   - Igen, adjon meg bármilyen időszakot a `DateTime` tartomány- és csoportosítási típuslista.
+**Csoportosíthatom a mezőket egyéni időszakok szerint az Aspose.Cells használatával?**  
+Igen, adjon meg bármilyen időszakot a `DateTime` tartomány- és csoportosítási típuslista.
 
-3. **Mit tegyek, ha a pivot táblázatom nem frissül megfelelően?**
-   - Győződjön meg róla, hogy `RefreshDataFlag` értékre van állítva az adatok frissítése és utána történő újraszámítása előtt.
+**Mit tegyek, ha a pivot táblázatom nem frissül megfelelően?**  
+Győződjön meg róla, hogy `RefreshDataFlag` értékre van állítva az adatok frissítése és utána történő újraszámítása előtt.
 
-4. **Van mód ennek alkalmazására kötegelt feldolgozási forgatókönyvekben?**
-   - Több Excel-fájl vagy munkalap iteratív feldolgozása ugyanazon alkalmazáslogikán belül.
+**Van mód ennek alkalmazására kötegelt feldolgozási forgatókönyvekben?**  
+Több Excel-fájl vagy munkalap iteratív feldolgozása ugyanazon alkalmazáslogikán belül.
 
-5. **Hol kaphatok támogatást, ha problémákba ütközöm?**
-   - Látogassa meg az Aspose hivatalos támogatási fórumát, ahol segítséget kaphat a felmerülő technikai kihívásokkal kapcsolatban.
+**Hol kaphatok támogatást, ha problémákba ütközöm?**  
+Látogassa meg az Aspose hivatalos támogatási fórumát, ahol segítséget kaphat a felmerülő technikai kihívásokkal kapcsolatban.
 
 ## Erőforrás
 

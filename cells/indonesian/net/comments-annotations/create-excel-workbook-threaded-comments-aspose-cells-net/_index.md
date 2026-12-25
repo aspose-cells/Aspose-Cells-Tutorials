@@ -120,16 +120,20 @@ Untuk eksplorasi lebih lanjut, pertimbangkan untuk mendalami fitur-fitur Aspose.
 
 ## GYIK szekció
 
-1. **Használhatom az Aspose.Cells-t licenc nélkül?**
-   - Ya, tetapi dengan beberapa batasan. Pertimbangkan untuk mengajukan lisensi sementara atau penuh agar fungsionalitasnya lengkap.
-2. **Apa manfaat utama menggunakan komentar berulir?**
-   - Komentar berulir memungkinkan banyak pengguna untuk menambahkan catatan dan umpan balik pada sel tertentu tanpa menimpa masukan satu sama lain.
-3. **Hogyan kezelhetek nagy Excel fájlokat az Aspose.Cells segítségével?**
-   - Memanfaatkan strategi batching dan manajemen memori untuk mengelola penggunaan sumber daya secara efisien.
-4. **Apakah ada alternatif untuk Aspose.Cells untuk .NET?**
-   - Meski ada pustaka lain, Aspose.Cells dikenal karena rangkaian fiturnya yang luas dan kinerja yang tangguh.
-5. **Bisakah saya menyesuaikan tampilan komentar?**
-   - Ya, Anda dapat menggunakan fitur tambahan di Aspose.Cells untuk memformat dan memberi gaya pada komentar sesuai kebutuhan.
+**Használhatom az Aspose.Cells-t licenc nélkül?**  
+Ya, tetapi dengan beberapa batasan. Pertimbangkan untuk mengajukan lisensi sementara atau penuh agar fungsionalitasnya lengkap.
+
+**Apa manfaat utama menggunakan komentar berulir?**  
+Komentar berulir memungkinkan banyak pengguna untuk menambahkan catatan dan umpan balik pada sel tertentu tanpa menimpa masukan satu sama lain.
+
+**Hogyan kezelhetek nagy Excel fájlokat az Aspose.Cells segítségével?**  
+Memanfaatkan strategi batching dan manajemen memori untuk mengelola penggunaan sumber daya secara efisien.
+
+**Apakah ada alternatif untuk Aspose.Cells untuk .NET?**  
+Meski ada pustaka lain, Aspose.Cells dikenal karena rangkaian fiturnya yang luas dan kinerja yang tangguh.
+
+**Bisakah saya menyesuaikan tampilan komentar?**  
+Ya, Anda dapat menggunakan fitur tambahan di Aspose.Cells untuk memformat dan memberi gaya pada komentar sesuai kebutuhan.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

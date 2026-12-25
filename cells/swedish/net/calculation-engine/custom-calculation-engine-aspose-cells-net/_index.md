@@ -152,20 +152,20 @@ Redo att ta dina Excel-integrationsfärdigheter till nästa nivå? Testa att imp
 
 ## FAQ-sektion
 
-1. **Kan jag använda flera anpassade beräkningsmotorer samtidigt?**
-   - Nej, en arbetsbok kan bara använda en anpassad motor per beräkningssession. Du kan dock växla mellan olika motorer efter behov.
+**Kan jag använda flera anpassade beräkningsmotorer samtidigt?**  
+Nej, en arbetsbok kan bara använda en anpassad motor per beräkningssession. Du kan dock växla mellan olika motorer efter behov.
 
-2. **Vilka är prestandapåverkan av att använda en anpassad beräkningsmotor?**
-   - Anpassad logik kan påverka prestandan om den inte optimeras korrekt. Se till att beräkningarna är effektiva och testa med stora datamängder för att identifiera potentiella flaskhalsar.
+**Vilka är prestandapåverkan av att använda en anpassad beräkningsmotor?**  
+Anpassad logik kan påverka prestandan om den inte optimeras korrekt. Se till att beräkningarna är effektiva och testa med stora datamängder för att identifiera potentiella flaskhalsar.
 
-3. **Hur felsöker jag problem i min anpassade beräkningsmotor?**
-   - Använd loggning i din `Calculate` metod för att spåra datavärden och logikflöde, vilket hjälper dig att identifiera var fel uppstår.
+**Hur felsöker jag problem i min anpassade beräkningsmotor?**  
+Använd loggning i din `Calculate` metod för att spåra datavärden och logikflöde, vilket hjälper dig att identifiera var fel uppstår.
 
-4. **Är det möjligt att utöka andra Excel-funktioner förutom SUMMA?**
-   - Ja, du kan åsidosätta `Calculate` metod för valfritt funktionsnamn genom att kontrollera `data.FunctionName` mot den önskade formeln.
+**Är det möjligt att utöka andra Excel-funktioner förutom SUMMA?**  
+Ja, du kan åsidosätta `Calculate` metod för valfritt funktionsnamn genom att kontrollera `data.FunctionName` mot den önskade formeln.
 
-5. **Var kan jag hitta fler exempel på specialbyggda motorer?**
-   - Aspose.Cells-dokumentationen och forumen är utmärkta resurser för att utforska ytterligare användningsfall och community-lösningar.
+**Var kan jag hitta fler exempel på specialbyggda motorer?**  
+Aspose.Cells-dokumentationen och forumen är utmärkta resurser för att utforska ytterligare användningsfall och community-lösningar.
 
 ## Resurser
 - [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/)

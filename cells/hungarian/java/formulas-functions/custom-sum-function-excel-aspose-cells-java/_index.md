@@ -112,16 +112,21 @@ Ezzel az oktatóanyaggal megtanultad, hogyan bővítheted ki a számítási moto
 Az Aspose.Cells funkcióinak további felfedezéséhez érdemes lehet más függvényekkel kísérletezni, vagy integrálni ezt a megoldást nagyobb projektekbe. A lehetőségek hatalmasak!
 
 ## GYIK szekció
-1. **Hogyan integrálhatok egyéni számítási motorokat a meglévő rendszerekkel?**
-   - A kompatibilitás biztosítása integrációs pontok tesztelésével és az adatfolyamok szükség szerinti módosításával.
-2. **Módosíthatok más Excel függvényeket a SUM függvényen kívül az Aspose.Cells használatával?**
-   - Igen, kiterjesztheted a motort bármely Excel-függvény viselkedésének módosításához.
-3. **Mi van, ha a számításaim bonyolultabb logikát igényelnek, mint egy állandó érték összeadása?**
-   - Feltételes utasításokat és további logikát is implementálhatsz a `calculate` módszer.
-4. **Hogyan kezeljem a hibákat az egyéni számítási függvényekben?**
-   - A kritikus műveletek körüli kivételkezelés megvalósításával zökkenőmentesen kezelheti a váratlan bemeneteket.
-5. **Skálázható ez a megoldás vállalati alkalmazásokhoz?**
-   - Megfelelő erőforrás-gazdálkodással ez a megközelítés nagymértékben skálázható nagyméretű alkalmazásokhoz.
+
+**Hogyan integrálhatok egyéni számítási motorokat a meglévő rendszerekkel?**  
+A kompatibilitás biztosítása integrációs pontok tesztelésével és az adatfolyamok szükség szerinti módosításával.
+
+**Módosíthatok más Excel függvényeket a SUM függvényen kívül az Aspose.Cells használatával?**  
+Igen, kiterjesztheted a motort bármely Excel-függvény viselkedésének módosításához.
+
+**Mi van, ha a számításaim bonyolultabb logikát igényelnek, mint egy állandó érték összeadása?**  
+Feltételes utasításokat és további logikát is implementálhatsz a `calculate` módszer.
+
+**Hogyan kezeljem a hibákat az egyéni számítási függvényekben?**  
+A kritikus műveletek körüli kivételkezelés megvalósításával zökkenőmentesen kezelheti a váratlan bemeneteket.
+
+**Skálázható ez a megoldás vállalati alkalmazásokhoz?**  
+Megfelelő erőforrás-gazdálkodással ez a megközelítés nagymértékben skálázható nagyméretű alkalmazásokhoz.
 
 ## Erőforrás
 - [Aspose.Cells Java dokumentáció](https://reference.aspose.com/cells/java/)

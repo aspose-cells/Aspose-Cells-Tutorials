@@ -121,16 +121,22 @@ Trong hướng dẫn này, bạn đã học cách bảo mật tài liệu PDF b�
 Các bước tiếp theo bao gồm khám phá các tính năng khác của Aspose.Cells hoặc tích hợp nó vào hệ thống quản lý tài liệu hiện có của bạn.
 **Kêu gọi hành động:** Hãy bắt đầu áp dụng những kỹ thuật này ngay hôm nay để tăng cường tính bảo mật cho tài liệu PDF của bạn!
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để thiết lập giấy phép tạm thời cho Aspose.Cells?**
-   - Thăm nom [Trang giấy phép tạm thời của Aspose](https://purchase.aspose.com/temporary-license/) và làm theo hướng dẫn được cung cấp.
-2. **Tôi có thể sử dụng Aspose.Cells mà không cần mua giấy phép không?**
-   - Có, bạn có thể dùng thử phiên bản dùng thử miễn phí của họ có sẵn trên [trang phát hành](https://releases.aspose.com/cells/net/).
-3. **Tôi phải làm sao nếu gặp phải sự cố tương thích với phiên bản .NET?**
-   - Đảm bảo bạn đã cài đặt phiên bản mới nhất của Aspose.Cells và kiểm tra [Tài liệu Aspose](https://reference.aspose.com/cells/net/) để biết ghi chú về khả năng tương thích cụ thể.
-4. **Có giới hạn nào về kích thước tài liệu khi sử dụng Aspose.Cells không?**
-   - Mặc dù Aspose.Cells hỗ trợ các tệp lớn, hãy lưu ý đến các cân nhắc về hiệu suất như đã thảo luận trong phần "Cân nhắc về hiệu suất".
-5. **Làm thế nào để tích hợp Aspose.Cells với các hệ thống khác như CRM?**
-   - Sử dụng API của Aspose.Cells để tự động tạo tài liệu an toàn và tích hợp vào quy trình làm việc hiện tại của bạn để xử lý dữ liệu liền mạch.
+
+**Làm thế nào để thiết lập giấy phép tạm thời cho Aspose.Cells?**  
+Thăm nom [Trang giấy phép tạm thời của Aspose](https://purchase.aspose.com/temporary-license/) và làm theo hướng dẫn được cung cấp.
+
+**Tôi có thể sử dụng Aspose.Cells mà không cần mua giấy phép không?**  
+Có, bạn có thể dùng thử phiên bản dùng thử miễn phí của họ có sẵn trên [trang phát hành](https://releases.aspose.com/cells/net/).
+
+**Tôi phải làm sao nếu gặp phải sự cố tương thích với phiên bản .NET?**  
+Đảm bảo bạn đã cài đặt phiên bản mới nhất của Aspose.Cells và kiểm tra [Tài liệu Aspose](https://reference.aspose.com/cells/net/) để biết ghi chú về khả năng tương thích cụ thể.
+
+**Có giới hạn nào về kích thước tài liệu khi sử dụng Aspose.Cells không?**  
+Mặc dù Aspose.Cells hỗ trợ các tệp lớn, hãy lưu ý đến các cân nhắc về hiệu suất như đã thảo luận trong phần "Cân nhắc về hiệu suất".
+
+**Làm thế nào để tích hợp Aspose.Cells với các hệ thống khác như CRM?**  
+Sử dụng API của Aspose.Cells để tự động tạo tài liệu an toàn và tích hợp vào quy trình làm việc hiện tại của bạn để xử lý dữ liệu liền mạch.
+
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu Aspose.Cells .NET](https://reference.aspose.com/cells/net/)
 - **Tải xuống:** [Aspose.Cells phát hành](https://releases.aspose.com/cells/net/)

@@ -164,20 +164,20 @@ Untuk lebih mengeksplorasi kemampuan Aspose.Cells, pertimbangkan untuk bereksper
 
 ## GYIK szekció (H2)
 
-1. **Format file apa yang dapat saya ekstrak sebagai objek OLE?**
-   - Format yang umum didukung meliputi DOC, XLSX, PPT, dan PDF. Format yang tidak dikenal akan disimpan sebagai JPG secara default.
-   
-2. **Bagaimana cara menangani file Excel besar dengan banyak objek yang tertanam?**
-   - Optimalkan kinerja dengan memproses dalam potongan atau batch yang dapat dikelola.
+**Format file apa yang dapat saya ekstrak sebagai objek OLE?**  
+Format yang umum didukung meliputi DOC, XLSX, PPT, dan PDF. Format yang tidak dikenal akan disimpan sebagai JPG secara default.
 
-3. **Bisakah metode ini mengekstrak gambar dari lembar Excel?**
-   - Ya, gambar dapat diekstraksi dan disimpan secara terpisah menggunakan kemampuan Aspose.Cells.
+**Bagaimana cara menangani file Excel besar dengan banyak objek yang tertanam?**  
+Optimalkan kinerja dengan memproses dalam potongan atau batch yang dapat dikelola.
 
-4. **Apakah ada batasan jumlah objek OLE yang dapat diekstraksi sekaligus?**
-   - Tidak ada batasan khusus, tetapi keterbatasan sumber daya mungkin memerlukan pemrosesan batch untuk jumlah yang besar.
+**Bisakah metode ini mengekstrak gambar dari lembar Excel?**  
+Ya, gambar dapat diekstraksi dan disimpan secara terpisah menggunakan kemampuan Aspose.Cells.
 
-5. **Bagaimana cara menangani kesalahan selama ekstraksi?**
-   - Terapkan blok try-catch di sekitar kode Anda untuk mengelola pengecualian dan memastikan eksekusi yang lancar.
+**Apakah ada batasan jumlah objek OLE yang dapat diekstraksi sekaligus?**  
+Tidak ada batasan khusus, tetapi keterbatasan sumber daya mungkin memerlukan pemrosesan batch untuk jumlah yang besar.
+
+**Bagaimana cara menangani kesalahan selama ekstraksi?**  
+Terapkan blok try-catch di sekitar kode Anda untuk mengelola pengecualian dan memastikan eksekusi yang lancar.
 
 ## Erőforrás
 

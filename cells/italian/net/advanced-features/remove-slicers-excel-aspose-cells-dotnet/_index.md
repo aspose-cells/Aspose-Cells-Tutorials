@@ -138,20 +138,20 @@ Esplora altre funzionalità di Aspose.Cells, come la creazione di grafici dinami
 
 ## Sezione FAQ
 
-1. **Cos'è un'affettatrice in Excel?**
-   - Uno slicer è un filtro visivo che consente agli utenti di filtrare facilmente i dati nelle tabelle pivot cliccando sugli elementi che desiderano includere o escludere.
+**Cos'è un'affettatrice in Excel?**  
+Uno slicer è un filtro visivo che consente agli utenti di filtrare facilmente i dati nelle tabelle pivot cliccando sugli elementi che desiderano includere o escludere.
 
-2. **Posso rimuovere più slicer contemporaneamente con Aspose.Cells per .NET?**
-   - Sì, iterare su `Slicers` raccolta e utilizzo del `Remove` metodo in un ciclo.
+**Posso rimuovere più slicer contemporaneamente con Aspose.Cells per .NET?**  
+Sì, iterare su `Slicers` raccolta e utilizzo del `Remove` metodo in un ciclo.
 
-3. **Ci sono costi di licenza per l'utilizzo di Aspose.Cells per .NET?**
-   - È disponibile una prova gratuita; tuttavia, per usufruire di funzionalità estese, si consiglia di acquistare una licenza temporanea o completa.
+**Ci sono costi di licenza per l'utilizzo di Aspose.Cells per .NET?**  
+È disponibile una prova gratuita; tuttavia, per usufruire di funzionalità estese, si consiglia di acquistare una licenza temporanea o completa.
 
-4. **Come gestisco gli errori durante la rimozione degli slicer?**
-   - Assicurarsi che i percorsi della cartella di lavoro e del foglio di lavoro siano corretti e verificare che i filtri siano presenti prima di tentare di rimuoverli.
+**Come gestisco gli errori durante la rimozione degli slicer?**  
+Assicurarsi che i percorsi della cartella di lavoro e del foglio di lavoro siano corretti e verificare che i filtri siano presenti prima di tentare di rimuoverli.
 
-5. **Aspose.Cells può essere utilizzato in ambienti non .NET?**
-   - Aspose.Cells è progettato per le applicazioni .NET, ma esistono librerie equivalenti per altre piattaforme come Java o Python.
+**Aspose.Cells può essere utilizzato in ambienti non .NET?**  
+Aspose.Cells è progettato per le applicazioni .NET, ma esistono librerie equivalenti per altre piattaforme come Java o Python.
 
 ## Risorse
 - **Documentazione**: [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/net/)

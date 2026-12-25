@@ -127,20 +127,21 @@ Bu kılavuzu takip ederek, Excel dosyalarında tema renklerini uygulamak ve öze
 Aspose.Cells'in diğer özelliklerini keşfetmek için kapsamlı dokümanlarını inceleyin ve daha karmaşık stil seçeneklerini deneyin.
 
 ## SSS Bölümü (H2)
-1. **Tema renkleri nelerdir?**
-   - Tema renkleri, Excel belgelerinin farklı sürümlerinde görsel tutarlılığı garanti eden önceden tanımlanmış renk paletleridir.
 
-2. **Bir hücreye birden fazla stil nasıl uygularım?**
-   - Bunları uygulamadan önce zincir stili özelliklerini bir araya getirin `SetStyle()`.
+**Tema renkleri nelerdir?**  
+Tema renkleri, Excel belgelerinin farklı sürümlerinde görsel tutarlılığı garanti eden önceden tanımlanmış renk paletleridir.
 
-3. **Aspose.Cells'i .NET Core ile kullanabilir miyim?**
-   - Evet, Aspose.Cells hem .NET Framework hem de .NET Core uygulamalarıyla uyumludur.
+**Bir hücreye birden fazla stil nasıl uygularım?**  
+Bunları uygulamadan önce zincir stili özelliklerini bir araya getirin `SetStyle()`.
 
-4. **Ya dosyam düzgün kaydedilmezse?**
-   - Dosyaları diske yazmak için doğru izinlere sahip olduğunuzdan ve kodunuzda sözdizimi hatası olmadığından emin olun.
+**Aspose.Cells'i .NET Core ile kullanabilir miyim?**  
+Evet, Aspose.Cells hem .NET Framework hem de .NET Core uygulamalarıyla uyumludur.
 
-5. **Aspose.Cells kullanarak Excel rapor oluşturmayı otomatikleştirmek mümkün müdür?**
-   - Kesinlikle! Aspose.Cells, rapor oluşturma da dahil olmak üzere Excel içindeki çeşitli görevleri otomatikleştirmek için sağlam bir çerçeve sunar.
+**Ya dosyam düzgün kaydedilmezse?**  
+Dosyaları diske yazmak için doğru izinlere sahip olduğunuzdan ve kodunuzda sözdizimi hatası olmadığından emin olun.
+
+**Aspose.Cells kullanarak Excel rapor oluşturmayı otomatikleştirmek mümkün müdür?**  
+Kesinlikle! Aspose.Cells, rapor oluşturma da dahil olmak üzere Excel içindeki çeşitli görevleri otomatikleştirmek için sağlam bir çerçeve sunar.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/cells/net/)

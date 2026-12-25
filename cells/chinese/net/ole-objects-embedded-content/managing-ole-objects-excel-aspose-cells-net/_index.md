@@ -129,20 +129,20 @@ wb.Save("updatedWorkbook.xls");
 
 ## 常见问题解答部分
 
-1. **什么是 OLE 对象？**
-   - OLE（对象链接和嵌入）对象允许将 PowerPoint 等应用程序的内容嵌入到 Excel 文档中。
+**什么是 OLE 对象？**  
+OLE（对象链接和嵌入）对象允许将 PowerPoint 等应用程序的内容嵌入到 Excel 文档中。
 
-2. **如何处理工作表中的多个 OLE 对象？**
-   - 迭代 `ws.OleObjects` 集合来单独管理每个嵌入的项目。
+**如何处理工作表中的多个 OLE 对象？**  
+迭代 `ws.OleObjects` 集合来单独管理每个嵌入的项目。
 
-3. **如果我的 GUID 不正确或者无法识别怎么办？**
-   - 确保您的 GUID 格式符合标准约定并与有效的应用程序标识符相对应。
+**如果我的 GUID 不正确或者无法识别怎么办？**  
+确保您的 GUID 格式符合标准约定并与有效的应用程序标识符相对应。
 
-4. **我可以在商业项目中使用 Aspose.Cells 吗？**
-   - 是的，从购买必要的许可证后 [Aspose 购买](https://purchase。aspose.com/buy).
+**我可以在商业项目中使用 Aspose.Cells 吗？**  
+是的，从购买必要的许可证后 [Aspose 购买](https://purchase。aspose.com/buy).
 
-5. **我如何报告问题或寻求支持？**
-   - 访问 [Aspose 支持论坛](https://forum.aspose.com/c/cells/9) 寻求帮助。
+**我如何报告问题或寻求支持？**  
+访问 [Aspose 支持论坛](https://forum.aspose.com/c/cells/9) 寻求帮助。
 
 ## 资源
 - **文档**：综合指南和 API 参考可在 [Aspose 文档](https://reference。aspose.com/cells/net/).

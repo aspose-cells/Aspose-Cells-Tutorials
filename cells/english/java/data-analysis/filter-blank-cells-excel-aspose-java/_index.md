@@ -166,20 +166,20 @@ We encourage you to [try implementing this solution](https://releases.aspose.com
 
 ## FAQ Section (H2)
 
-1. **How can I filter out non-blank cells instead?**
-   - Use `matchNonBlanks` method to target non-empty cells.
+**How can I filter out non-blank cells instead?**  
+Use `matchNonBlanks` method to target non-empty cells.
 
-2. **What if I want to apply filters across multiple columns?**
-   - Call `matchBlanks` or `matchNonBlanks` for each column index you wish to filter.
+**What if I want to apply filters across multiple columns?**  
+Call `matchBlanks` or `matchNonBlanks` for each column index you wish to filter.
 
-3. **Can Aspose.Cells handle large Excel files efficiently?**
-   - Yes, it is designed to work with extensive datasets efficiently.
+**Can Aspose.Cells handle large Excel files efficiently?**  
+Yes, it is designed to work with extensive datasets efficiently.
 
-4. **What if I encounter a licensing error during setup?**
-   - Ensure your license file path is correct and the library version matches your license.
+**What if I encounter a licensing error during setup?**  
+Ensure your license file path is correct and the library version matches your license.
 
-5. **Is there support for other spreadsheet formats?**
-   - Aspose.Cells supports various formats like XLSX, CSV, ODS, etc.
+**Is there support for other spreadsheet formats?**  
+Aspose.Cells supports various formats like XLSX, CSV, ODS, etc.
 
 ## Resources
 - [Aspose.Cells Documentation](https://reference.aspose.com/cells/java/)

@@ -157,16 +157,20 @@ Implementeer deze oplossing in uw volgende project om documentverwerkingstaken t
 
 ## FAQ-sectie
 
-1. **Hoe pas ik subscript-opmaak toe?**
-   - Vergelijkbaar met superscript, set `font.setSubscript(true)` op het lettertype van de cel.
-2. **Kan ik het lettertype, de lettergrootte en de kleur wijzigen, net als superscript?**
-   - Ja, wijzig andere eigenschappen van de `Font` object zoals `setSize()` of `setColor()` voordat u de stijl vastlegt.
-3. **Wat moet ik doen als mijn werkmap niet correct wordt opgeslagen?**
-   - Zorg ervoor dat u schrijfrechten hebt voor de map waarin uw toepassing het bestand probeert op te slaan.
-4. **Hoe kan ik superscript toepassen op een celbereik?**
-   - Herhaal over het gewenste celbereik en pas de opmaak afzonderlijk toe.
-5. **Is Aspose.Cells gratis?**
-   - Er is een gratis proefperiode met beperkingen. Voor volledige toegang kunt u overwegen een licentie aan te schaffen.
+**Hoe pas ik subscript-opmaak toe?**  
+Vergelijkbaar met superscript, set `font.setSubscript(true)` op het lettertype van de cel.
+
+**Kan ik het lettertype, de lettergrootte en de kleur wijzigen, net als superscript?**  
+Ja, wijzig andere eigenschappen van de `Font` object zoals `setSize()` of `setColor()` voordat u de stijl vastlegt.
+
+**Wat moet ik doen als mijn werkmap niet correct wordt opgeslagen?**  
+Zorg ervoor dat u schrijfrechten hebt voor de map waarin uw toepassing het bestand probeert op te slaan.
+
+**Hoe kan ik superscript toepassen op een celbereik?**  
+Herhaal over het gewenste celbereik en pas de opmaak afzonderlijk toe.
+
+**Is Aspose.Cells gratis?**  
+Er is een gratis proefperiode met beperkingen. Voor volledige toegang kunt u overwegen een licentie aan te schaffen.
 
 ## Bronnen
 

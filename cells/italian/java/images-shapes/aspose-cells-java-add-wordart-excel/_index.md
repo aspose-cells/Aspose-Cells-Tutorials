@@ -133,16 +133,21 @@ Per garantire prestazioni ottimali quando si lavora con Aspose.Cells:
 Seguendo questo tutorial, hai imparato come aggiungere testo WordArt ai file Excel utilizzando Aspose.Cells per Java. Questa funzionalità può migliorare significativamente l'aspetto grafico dei tuoi fogli di calcolo, rendendoli più accattivanti e informativi. Per approfondire le potenzialità di Aspose.Cells, ti consigliamo di consultare la sua completa documentazione.
 
 ## Sezione FAQ
-1. **Come posso modificare la dimensione del carattere in WordArt?**
-   - Attualmente, gli stili preimpostati determinano lo stile; i font personalizzati richiedono regolazioni manuali utilizzando le proprietà della forma.
-2. **Posso integrare Aspose.Cells con altri sistemi?**
-   - Sì! Aspose.Cells può essere integrato in varie applicazioni Java e pipeline di elaborazione dati.
-3. **Cosa succede se il mio file Excel contiene macro? Funzioneranno dopo aver aggiunto WordArt?**
-   - L'aggiunta di elementi WordArt non influisce sulle macro, garantendone la piena funzionalità.
-4. **Esiste un limite al numero di forme che posso aggiungere a un foglio Excel?**
-   - Non esiste un limite esplicito, ma le prestazioni potrebbero peggiorare con forme eccessivamente complesse.
-5. **Posso utilizzare Aspose.Cells gratuitamente per scopi commerciali?**
-   - È disponibile una prova gratuita, ma per un uso commerciale è necessario acquistare una licenza.
+
+**Come posso modificare la dimensione del carattere in WordArt?**  
+Attualmente, gli stili preimpostati determinano lo stile; i font personalizzati richiedono regolazioni manuali utilizzando le proprietà della forma.
+
+**Posso integrare Aspose.Cells con altri sistemi?**  
+Sì! Aspose.Cells può essere integrato in varie applicazioni Java e pipeline di elaborazione dati.
+
+**Cosa succede se il mio file Excel contiene macro? Funzioneranno dopo aver aggiunto WordArt?**  
+L'aggiunta di elementi WordArt non influisce sulle macro, garantendone la piena funzionalità.
+
+**Esiste un limite al numero di forme che posso aggiungere a un foglio Excel?**  
+Non esiste un limite esplicito, ma le prestazioni potrebbero peggiorare con forme eccessivamente complesse.
+
+**Posso utilizzare Aspose.Cells gratuitamente per scopi commerciali?**  
+È disponibile una prova gratuita, ma per un uso commerciale è necessario acquistare una licenza.
 
 ## Risorse
 - [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/java/)

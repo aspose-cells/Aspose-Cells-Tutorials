@@ -119,16 +119,21 @@ För optimal prestanda vid användning av Aspose.Cells:
 Den här handledningen gav en detaljerad metod för att hantera fel vid konvertering från Excel till PDF med Aspose.Cells för Java. Detta säkerställer att din applikation bearbetar filer smidigt, även när mindre problem uppstår i källdata. Utforska mer avancerade funktioner som erbjuds av Aspose.Cells, såsom formatering och diagramhantering i PDF-filer, som nästa steg.
 
 ## FAQ-sektion
-1. **Vad händer om jag stöter på licensproblem med Aspose.Cells?**
-   - Se till att du har ansökt om din licens korrekt. Besök [Asposes köpsida](https://purchase.aspose.com/buy) för mer information om hur man skaffar en licens.
-2. **Hur kan jag optimera minnesanvändningen vid konvertering av stora Excel-filer?**
-   - Bryt ner arbetsboken i mindre delar eller optimera data före konvertering.
-3. **Kan jag bara konvertera specifika ark till PDF?**
-   - Ja, ange specifika ark för konvertering med `PdfSaveOptions`.
-4. **Vilka versioner av Java är kompatibla med Aspose.Cells för Java?**
-   - Aspose.Cells stöder de flesta moderna Java-versioner. Kontrollera [Aspose-dokumentation](https://reference.aspose.com/cells/java/) för detaljer.
-5. **Var kan jag hitta fler exempel och stöd?**
-   - Besök [Aspose-forumet](https://forum.aspose.com/c/cells/9) eller kolla den officiella [dokumentation](https://reference.aspose.com/cells/java/).
+
+**Vad händer om jag stöter på licensproblem med Aspose.Cells?**  
+Se till att du har ansökt om din licens korrekt. Besök [Asposes köpsida](https://purchase.aspose.com/buy) för mer information om hur man skaffar en licens.
+
+**Hur kan jag optimera minnesanvändningen vid konvertering av stora Excel-filer?**  
+Bryt ner arbetsboken i mindre delar eller optimera data före konvertering.
+
+**Kan jag bara konvertera specifika ark till PDF?**  
+Ja, ange specifika ark för konvertering med `PdfSaveOptions`.
+
+**Vilka versioner av Java är kompatibla med Aspose.Cells för Java?**  
+Aspose.Cells stöder de flesta moderna Java-versioner. Kontrollera [Aspose-dokumentation](https://reference.aspose.com/cells/java/) för detaljer.
+
+**Var kan jag hitta fler exempel och stöd?**  
+Besök [Aspose-forumet](https://forum.aspose.com/c/cells/9) eller kolla den officiella [dokumentation](https://reference.aspose.com/cells/java/).
 
 ## Resurser
 - **Dokumentation**: [Aspose.Cells Java-referens](https://reference.aspose.com/cells/java/)

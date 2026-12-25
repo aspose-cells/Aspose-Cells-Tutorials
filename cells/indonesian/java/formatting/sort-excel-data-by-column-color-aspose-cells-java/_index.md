@@ -150,16 +150,21 @@ Untuk melangkah lebih jauh, jelajahi fitur penyortiran tambahan yang ditawarkan 
 Siap untuk meningkatkan kemampuan pemrosesan Excel Anda? Cobalah solusi ini hari ini!
 
 ## GYIK szekció
-1. **Bagaimana cara mengurutkan berdasarkan beberapa kolom dalam urutan yang berbeda?**
-   - Használd a `addKey` metode beberapa kali dengan parameter yang berbeda untuk menentukan setiap kriteria penyortiran.
-2. **Dapatkah saya menggunakan Aspose.Cells untuk Java tanpa lisensi?**
-   - Ya, tetapi beroperasi dalam mode evaluasi dengan batasan jumlah baris dan sel yang diproses.
-3. **Apa saja kesalahan umum saat menyiapkan Aspose.Cells dengan Maven/Gradle?**
-   - Pastikan Anda `pom.xml` vagy `build.gradle` berkas memiliki versi yang benar yang ditentukan untuk dependensi.
-4. **Bagaimana cara menerapkan lisensi sementara untuk proyek saya?**
-   - Unduh lisensi sementara dari [Aspose weboldal](https://purchase.aspose.com/temporary-license/) dan menggunakan `setLicense` metode seperti yang ditunjukkan dalam panduan pengaturan.
-5. **Apakah mungkin untuk mengurutkan data berdasarkan properti sel lainnya?**
-   - Ya, Aspose.Cells mendukung penyortiran berdasarkan nilai, font, dan bahkan kriteria khusus melalui API serbagunanya.
+
+**Bagaimana cara mengurutkan berdasarkan beberapa kolom dalam urutan yang berbeda?**  
+Használd a `addKey` metode beberapa kali dengan parameter yang berbeda untuk menentukan setiap kriteria penyortiran.
+
+**Dapatkah saya menggunakan Aspose.Cells untuk Java tanpa lisensi?**  
+Ya, tetapi beroperasi dalam mode evaluasi dengan batasan jumlah baris dan sel yang diproses.
+
+**Apa saja kesalahan umum saat menyiapkan Aspose.Cells dengan Maven/Gradle?**  
+Pastikan Anda `pom.xml` vagy `build.gradle` berkas memiliki versi yang benar yang ditentukan untuk dependensi.
+
+**Bagaimana cara menerapkan lisensi sementara untuk proyek saya?**  
+Unduh lisensi sementara dari [Aspose weboldal](https://purchase.aspose.com/temporary-license/) dan menggunakan `setLicense` metode seperti yang ditunjukkan dalam panduan pengaturan.
+
+**Apakah mungkin untuk mengurutkan data berdasarkan properti sel lainnya?**  
+Ya, Aspose.Cells mendukung penyortiran berdasarkan nilai, font, dan bahkan kriteria khusus melalui API serbagunanya.
 
 ## Erőforrás
 - [Dokumentasi Java Aspose.Cells](https://reference.aspose.com/cells/java/)

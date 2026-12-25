@@ -120,16 +120,21 @@ Bu öğreticiyi takip ederek, Excel dosyalarını uyarı geri aramalarıyla yük
 - Aspose.Cells'in biçimlendirme veya grafik düzenleme gibi diğer özelliklerini keşfedin.
 
 ## SSS Bölümü
-1. **Aspose.Cells'de uyarı geri araması nedir?**
-   - Excel dosyasının yüklenmesi sırasında oluşan uyarıları yakalamak ve yönetmek için bir mekanizmadır.
-2. **Lisans satın almadan Aspose.Cells for Java'yı hemen kullanabilir miyim?**
-   - Evet, ücretsiz denemeyle başlayabilirsiniz.
-3. **Projemde yükleme seçeneklerini nasıl ayarlarım?**
-   - Kullanmak `LoadOptions` ve çalışma kitabını yüklemeden önce istediğiniz yapılandırmaları ayarlayın.
-4. **Uyarı geri araması tarafından yakalanan bazı yaygın uyarılar nelerdir?**
-   - Tekrarlanan tanımlanmış adlar, hatalı veri biçimleri, vb.
-5. **Aspose.Cells tüm Java IDE'leriyle uyumlu mudur?**
-   - Evet, IntelliJ IDEA ve Eclipse gibi en popüler Java geliştirme ortamlarının çoğuyla sorunsuz bir şekilde entegre olur.
+
+**Aspose.Cells'de uyarı geri araması nedir?**  
+Excel dosyasının yüklenmesi sırasında oluşan uyarıları yakalamak ve yönetmek için bir mekanizmadır.
+
+**Lisans satın almadan Aspose.Cells for Java'yı hemen kullanabilir miyim?**  
+Evet, ücretsiz denemeyle başlayabilirsiniz.
+
+**Projemde yükleme seçeneklerini nasıl ayarlarım?**  
+Kullanmak `LoadOptions` ve çalışma kitabını yüklemeden önce istediğiniz yapılandırmaları ayarlayın.
+
+**Uyarı geri araması tarafından yakalanan bazı yaygın uyarılar nelerdir?**  
+Tekrarlanan tanımlanmış adlar, hatalı veri biçimleri, vb.
+
+**Aspose.Cells tüm Java IDE'leriyle uyumlu mudur?**  
+Evet, IntelliJ IDEA ve Eclipse gibi en popüler Java geliştirme ortamlarının çoğuyla sorunsuz bir şekilde entegre olur.
 
 ## Kaynaklar
 - **Belgeleme**: [Java için Aspose.Cells Referansı](https://reference.aspose.com/cells/java/)

@@ -119,16 +119,21 @@ vPageBreaks.removeAt(0); // Első függőleges oldaltörés eltávolítása
 Ebben az oktatóanyagban megtanultad, hogyan kezelheted és távolíthatod el hatékonyan az oldaltöréseket Excel-fájlokból az Aspose.Cells Java használatával. A vázolt lépéseket követve zökkenőmentesen automatizálhatod a dokumentumkezelési folyamataidat. További információkért érdemes lehet az Aspose.Cells fejlettebb funkcióinak megismerését vagy más rendszerekkel való integrálását is elvégezni egy robusztus megoldás érdekében.
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells Java-hoz?**
-   - Átfogó könyvtár Excel fájlok programozott kezeléséhez és manipulálásához Java nyelven.
-2. **Hogyan távolíthatok el több oldaltörést egyszerre?**
-   - Ismételje át a `HvagyizontalPageBreakCollection` or `VerticalPageBreakCollection`, hívás `removeAt()` minden törölni kívánt indexhez.
-3. **Az Aspose.Cells hatékonyan tudja kezelni a nagy Excel fájlokat?**
-   - Igen, teljesítményre tervezték, és megfelelő optimalizálási technikákkal hatékonyan képes kezelni a méretes munkafüzeteket.
-4. **Hol találok további dokumentációt az Aspose.Cells funkcióiról?**
-   - Látogassa meg a [Aspose.Cells Java dokumentáció](https://reference.aspose.com/cells/java/) részletes útmutatókért és API-referenciákért.
-5. **Van közösségi támogatói fórum az Aspose termékekhez?**
-   - Igen, igénybe veheti a támogatást a következő címen: [Aspose Fórum](https://forum.aspose.com/c/cells/9).
+
+**Mi az Aspose.Cells Java-hoz?**  
+Átfogó könyvtár Excel fájlok programozott kezeléséhez és manipulálásához Java nyelven.
+
+**Hogyan távolíthatok el több oldaltörést egyszerre?**  
+Ismételje át a `HvagyizontalPageBreakCollection` or `VerticalPageBreakCollection`, hívás `removeAt()` minden törölni kívánt indexhez.
+
+**Az Aspose.Cells hatékonyan tudja kezelni a nagy Excel fájlokat?**  
+Igen, teljesítményre tervezték, és megfelelő optimalizálási technikákkal hatékonyan képes kezelni a méretes munkafüzeteket.
+
+**Hol találok további dokumentációt az Aspose.Cells funkcióiról?**  
+Látogassa meg a [Aspose.Cells Java dokumentáció](https://reference.aspose.com/cells/java/) részletes útmutatókért és API-referenciákért.
+
+**Van közösségi támogatói fórum az Aspose termékekhez?**  
+Igen, igénybe veheti a támogatást a következő címen: [Aspose Fórum](https://forum.aspose.com/c/cells/9).
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells Java dokumentáció](https://reference.aspose.com/cells/java/)

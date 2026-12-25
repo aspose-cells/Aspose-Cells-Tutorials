@@ -178,20 +178,20 @@ workbook.save(outDir + "/test_udf.xlsx", com.aspose.cells.SaveFormat.XLSX);
 
 ## 常見問題部分
 
-1. **使用 Aspose.Cells 的先決條件是什麼？**
-   - 需要有可運作的Java環境和Excel操作的基本知識。
+**使用 Aspose.Cells 的先決條件是什麼？**  
+需要有可運作的Java環境和Excel操作的基本知識。
 
-2. **註冊外掛函數時如何處理錯誤？**
-   - 確保檔案路徑正確，並且函數名稱與外掛程式中的函數名稱完全相符。
+**註冊外掛函數時如何處理錯誤？**  
+確保檔案路徑正確，並且函數名稱與外掛程式中的函數名稱完全相符。
 
-3. **我可以將此功能用於 .NET 專案嗎？**
-   - 本教學重點在於 Aspose.Cells for Java；但是，Aspose.Cells for .NET 中也存在類似的功能。
+**我可以將此功能用於 .NET 專案嗎？**  
+本教學重點在於 Aspose.Cells for Java；但是，Aspose.Cells for .NET 中也存在類似的功能。
 
-4. **在哪裡可以找到更多在 Java 中使用 Excel 函數的範例？**
-   - 這 [Aspose 文檔](https://reference.aspose.com/cells/java/) 提供廣泛的指南和程式碼範例。
+**在哪裡可以找到更多在 Java 中使用 Excel 函數的範例？**  
+這 [Aspose 文檔](https://reference.aspose.com/cells/java/) 提供廣泛的指南和程式碼範例。
 
-5. **如果函數沒有如預期執行，我該怎麼辦？**
-   - 仔細檢查您的公式語法，確保插件正確加載，並驗證它可能具有的任何依賴關係。
+**如果函數沒有如預期執行，我該怎麼辦？**  
+仔細檢查您的公式語法，確保插件正確加載，並驗證它可能具有的任何依賴關係。
 
 ## 資源
 

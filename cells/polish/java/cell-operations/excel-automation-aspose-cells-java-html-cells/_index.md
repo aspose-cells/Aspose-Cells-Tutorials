@@ -167,23 +167,6 @@ workbook.save(outDir + "/DisplayBullets_out.xlsx");
 - **HTML nie renderuje się** – Upewnij się, że HTML jest poprawny i używa obsługiwanych właściwości CSS; Aspose.Cells nie obsługuje wszystkich reguł CSS.  
 - **Wypunktowania nie wyświetlają się** – Czcionka Wingdings musi być dostępna na maszynie, na której otwierany jest plik Excel.
 
-## Sekcja FAQ
-
-1. **Jak radzić sobie z dużymi zestawami danych w Aspose.Cells for Java?**  
-   - Używaj przetwarzania wsadowego i technik optymalizacji pamięci, aby efektywnie zarządzać dużymi skoroszytami.
-
-2. **Czy mogę dostosować style czcionek w komórkach HTML poza tym, co jest tutaj pokazane?**  
-   - Tak, `setHtmlString` obsługuje szeroki zakres opcji stylizacji CSS dla formatowania bogatego tekstu.
-
-3. **Co zrobić, jeśli mój skoroszyt nie zapisuje się z powodu problemów z uprawnieniami?**  
-   - Upewnij się, że aplikacja ma uprawnienia do zapisu w określonym katalogu wyjściowym.
-
-4. **Jak mogę konwertować pliki Excel między różnymi formatami przy użyciu Aspose.Cells?**  
-   - Użyj metody `save` z żądanym rozszerzeniem pliku (np. `.csv`, `.pdf`) lub opcjami zapisu specyficznymi dla formatu.
-
-5. **Czy Aspose.Cells wspiera języki skryptowe inne niż Java?**  
-   - Tak, Aspose.Cells jest dostępny dla .NET, Pythona i innych platform.
-
 ## Najczęściej zadawane pytania
 
 **P: Jak **embed html in excel** komórki bez użycia Wingdings do wypunktowań?**  
@@ -197,6 +180,21 @@ O: Tak — użyj metody `Cell.setValue` z Unicode bullet lub zastosuj niestandar
 
 **P: Czy to podejście działa z **generate excel file java** na platformach chmurowych?**  
 O: Zdecydowanie. Biblioteka jest czystą Javą i działa w każdym środowisku, w którym dostępna jest JRE, w tym AWS Lambda, Azure Functions i Google Cloud Run.
+
+**P: Jak radzić sobie z dużymi zestawami danych w Aspose.Cells for Java?**  
+Używaj przetwarzania wsadowego i technik optymalizacji pamięci, aby efektywnie zarządzać dużymi skoroszytami.
+
+**P: Czy mogę dostosować style czcionek w komórkach HTML poza tym, co jest tutaj pokazane?**  
+Tak, `setHtmlString` obsługuje szeroki zakres opcji stylizacji CSS dla formatowania bogatego tekstu.
+
+**P: Co zrobić, jeśli mój skoroszyt nie zapisuje się z powodu problemów z uprawnieniami?**  
+Upewnij się, że aplikacja ma uprawnienia do zapisu w określonym katalogu wyjściowym.
+
+**P: Jak mogę konwertować pliki Excel między różnymi formatami przy użyciu Aspose.Cells?**  
+Użyj metody `save` z żądanym rozszerzeniem pliku (np. `.csv`, `.pdf`) lub opcjami zapisu specyficznymi dla formatu.
+
+**P: Czy Aspose.Cells wspiera języki skryptowe inne niż Java?**  
+Tak, Aspose.Cells jest dostępny dla .NET, Pythona i innych platform.
 
 ## Zasoby
 

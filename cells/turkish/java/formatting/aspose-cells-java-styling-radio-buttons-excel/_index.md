@@ -180,16 +180,21 @@ Java için Aspose.Cells ile çalışırken şu ipuçlarını göz önünde bulun
 Bu eğitimde, Aspose.Cells for Java kullanarak bir çalışma sayfası oluşturmayı ve biçimlendirmeyi, etkileşimli radyo düğmeleri eklemeyi ve bir Excel dosyasını kaydetmeyi inceledik. Bu beceriler, dinamik ve görsel olarak çekici Excel belgelerini programatik olarak üretmenizi sağlar. Uzmanlığınızı daha da geliştirmek için Aspose.Cells tarafından sağlanan diğer özellikleri keşfedin ve bunları daha büyük projelere entegre etmeyi düşünün.
 
 ## SSS Bölümü
-1. **Aspose.Cells için gereken minimum Java sürümü nedir?**
-   - Java 8 veya üzeri önerilir.
-2. **Aspose.Cells'i diğer programlama dilleriyle birlikte kullanabilir miyim?**
-   - Evet, Aspose .NET, C++ ve daha fazlası için kütüphaneler sunuyor.
-3. **Java'da büyük Excel dosyalarını nasıl verimli bir şekilde kullanabilirim?**
-   - Akış API'lerini kullanın ve bellek ayarlarını optimize edin.
-4. **Aspose.Cells kullanarak koşullu biçimlendirme uygulamak mümkün müdür?**
-   - Evet, kullanabilirsiniz `Style` karmaşık biçimlendirme kurallarını uygulamak için sınıf.
-5. **Aspose.Cells ile ilgili sorunların giderilmesi için hangi destek seçenekleri mevcuttur?**
-   - Erişim [Aspose forumu](https://forum.aspose.com/c/cells/9) veya doğrudan destek ekibiyle iletişime geçin.
+
+**Aspose.Cells için gereken minimum Java sürümü nedir?**  
+Java 8 veya üzeri önerilir.
+
+**Aspose.Cells'i diğer programlama dilleriyle birlikte kullanabilir miyim?**  
+Evet, Aspose .NET, C++ ve daha fazlası için kütüphaneler sunuyor.
+
+**Java'da büyük Excel dosyalarını nasıl verimli bir şekilde kullanabilirim?**  
+Akış API'lerini kullanın ve bellek ayarlarını optimize edin.
+
+**Aspose.Cells kullanarak koşullu biçimlendirme uygulamak mümkün müdür?**  
+Evet, kullanabilirsiniz `Style` karmaşık biçimlendirme kurallarını uygulamak için sınıf.
+
+**Aspose.Cells ile ilgili sorunların giderilmesi için hangi destek seçenekleri mevcuttur?**  
+Erişim [Aspose forumu](https://forum.aspose.com/c/cells/9) veya doğrudan destek ekibiyle iletişime geçin.
 
 ## Kaynaklar
 - **Belgeleme**: Kapsamlı kılavuzlar ve API referansları şu adreste bulunabilir: [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/java/)

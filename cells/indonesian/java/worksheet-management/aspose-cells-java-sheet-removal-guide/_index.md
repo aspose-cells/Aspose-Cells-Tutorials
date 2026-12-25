@@ -163,20 +163,20 @@ Anda kini telah mempelajari cara menghapus lembar kerja berdasarkan namanya meng
 
 ## GYIK szekció
 
-1. **Apa versi terbaru Aspose.Cells untuk Java?**
-   - Versi 25.3 saat ini; periksa [Aspose](https://reference.aspose.com/cells/java/) untuk pembaruan.
+**Apa versi terbaru Aspose.Cells untuk Java?**  
+Versi 25.3 saat ini; periksa [Aspose](https://reference.aspose.com/cells/java/) untuk pembaruan.
 
-2. **Bagaimana cara menangani pengecualian saat menghapus lembar kerja?**
-   - Gunakan blok try-catch untuk mengelola `IOException` dan kesalahan potensial lainnya.
+**Bagaimana cara menangani pengecualian saat menghapus lembar kerja?**  
+Gunakan blok try-catch untuk mengelola `IOException` dan kesalahan potensial lainnya.
 
-3. **Bisakah saya mengeluarkan beberapa lembar dalam satu operasi?**
-   - Ya, ulangi melalui koleksi lembar kerja dan terapkan `removeAt()` szükség szerint.
+**Bisakah saya mengeluarkan beberapa lembar dalam satu operasi?**  
+Ya, ulangi melalui koleksi lembar kerja dan terapkan `removeAt()` szükség szerint.
 
-4. **Ingyenes az Aspose.Cells kereskedelmi célú felhasználása?**
-   - Versi uji coba tersedia; lisensi diperlukan untuk penggunaan komersial.
+**Ingyenes az Aspose.Cells kereskedelmi célú felhasználása?**  
+Versi uji coba tersedia; lisensi diperlukan untuk penggunaan komersial.
 
-5. **Hol találok további forrásokat az Aspose.Cells-szel kapcsolatban?**
-   - Látogatás [Aspose dokumentáció](https://reference.aspose.com/cells/java/) dan sumber daya terkait lainnya di atas.
+**Hol találok további forrásokat az Aspose.Cells-szel kapcsolatban?**  
+Látogatás [Aspose dokumentáció](https://reference.aspose.com/cells/java/) dan sumber daya terkait lainnya di atas.
 
 ## Erőforrás
 

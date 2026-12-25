@@ -140,20 +140,20 @@ Experimentieren Sie mit verschiedenen Konsolidierungsfunktionen oder passen Sie 
 
 ## FAQ-Bereich
 
-1. **Wie installiere ich Aspose.Cells für .NET?** 
-   Verwenden Sie die .NET-CLI oder den Paket-Manager, wie im Setup-Abschnitt gezeigt.
+**Wie installiere ich Aspose.Cells für .NET?**  
+Verwenden Sie die .NET-CLI oder den Paket-Manager, wie im Setup-Abschnitt gezeigt.
 
-2. **Kann ich Zwischensummen auf mehrere Spalten gleichzeitig anwenden?**
-   Ja, geben Sie zusätzliche Spaltenindizes in der `Subtotal` Array-Parameter der Methode.
+**Kann ich Zwischensummen auf mehrere Spalten gleichzeitig anwenden?**  
+Ja, geben Sie zusätzliche Spaltenindizes in der `Subtotal` Array-Parameter der Methode.
 
-3. **Was passiert, wenn meine Zwischensummenberechnungen falsch sind?**
-   Überprüfen Sie die Genauigkeit Ihrer Zellbereichs- und Konsolidierungsfunktionseinstellungen.
+**Was passiert, wenn meine Zwischensummenberechnungen falsch sind?**  
+Überprüfen Sie die Genauigkeit Ihrer Zellbereichs- und Konsolidierungsfunktionseinstellungen.
 
-4. **Wie erhalte ich eine vorläufige Lizenz?**
-   Besuchen [Asposes temporäre Lizenzseite](https://purchase.aspose.com/temporary-license/) um eines anzufordern.
+**Wie erhalte ich eine vorläufige Lizenz?**  
+Besuchen [Asposes temporäre Lizenzseite](https://purchase.aspose.com/temporary-license/) um eines anzufordern.
 
-5. **Wo finde ich weitere Beispiele für Aspose.Cells-Funktionen?**
-   Der [offizielle Dokumentation und Foren](https://forum.aspose.com/c/cells/9) sind hervorragende Ressourcen für weitere Erkundungen.
+**Wo finde ich weitere Beispiele für Aspose.Cells-Funktionen?**  
+Der [offizielle Dokumentation und Foren](https://forum.aspose.com/c/cells/9) sind hervorragende Ressourcen für weitere Erkundungen.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose.Cells für .NET-Dokumentation](https://reference.aspose.com/cells/net/)

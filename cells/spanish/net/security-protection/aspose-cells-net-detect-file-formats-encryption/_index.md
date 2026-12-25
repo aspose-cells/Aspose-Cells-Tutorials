@@ -133,16 +133,21 @@ Ahora cuenta con las habilidades para detectar formatos de archivo y comprobar e
 ¡Intenta implementar estas técnicas en tus proyectos hoy y verás la diferencia que pueden generar!
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo manejo los formatos de archivos no compatibles?**
-   - Consulte la documentación de Aspose.Cells para obtener actualizaciones sobre los formatos compatibles o convierta archivos a un formato compatible utilizando herramientas de terceros.
-2. **¿Puedo automatizar las comprobaciones de cifrado en procesos por lotes?**
-   - Sí, use bucles y colecciones para procesar múltiples archivos simultáneamente, asegurándose de que se verifique el estado de cifrado de cada uno.
-3. **¿Qué pasa si mi aplicación falla al detectar formatos de archivos?**
-   - Asegúrese de usar la última versión de Aspose.Cells. Revise los registros de errores para detectar problemas específicos relacionados con rutas de archivo o formatos no compatibles.
-4. **¿Es posible integrar Aspose.Cells con otros servicios de datos?**
-   - ¡Por supuesto! Utilice las API y los SDK de servicios como Azure, AWS o Google Cloud para mejorar la funcionalidad.
-5. **¿Cuánto tiempo es válida la prueba gratuita de Aspose.Cells?**
-   - La prueba gratuita ofrece acceso completo a las funciones por un periodo limitado, normalmente de 30 días. Después, considere obtener una licencia temporal para una evaluación más extensa.
+
+**¿Cómo manejo los formatos de archivos no compatibles?**  
+Consulte la documentación de Aspose.Cells para obtener actualizaciones sobre los formatos compatibles o convierta archivos a un formato compatible utilizando herramientas de terceros.
+
+**¿Puedo automatizar las comprobaciones de cifrado en procesos por lotes?**  
+Sí, use bucles y colecciones para procesar múltiples archivos simultáneamente, asegurándose de que se verifique el estado de cifrado de cada uno.
+
+**¿Qué pasa si mi aplicación falla al detectar formatos de archivos?**  
+Asegúrese de usar la última versión de Aspose.Cells. Revise los registros de errores para detectar problemas específicos relacionados con rutas de archivo o formatos no compatibles.
+
+**¿Es posible integrar Aspose.Cells con otros servicios de datos?**  
+¡Por supuesto! Utilice las API y los SDK de servicios como Azure, AWS o Google Cloud para mejorar la funcionalidad.
+
+**¿Cuánto tiempo es válida la prueba gratuita de Aspose.Cells?**  
+La prueba gratuita ofrece acceso completo a las funciones por un periodo limitado, normalmente de 30 días. Después, considere obtener una licencia temporal para una evaluación más extensa.
 
 ## Recursos
 - [Documentación de Aspose.Cells](https://reference.aspose.com/cells/net/)

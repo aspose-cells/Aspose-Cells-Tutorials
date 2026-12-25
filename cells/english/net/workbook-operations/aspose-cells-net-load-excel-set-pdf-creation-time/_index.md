@@ -153,16 +153,21 @@ Explore further functionalities of Aspose.Cells by diving into charting options 
 **Call-to-Action:** Implement this solution in your project today and experience the transformative power of Aspose.Cells in document handling.
 
 ## FAQ Section
-1. **What is Aspose.Cells .NET?**
-   - A powerful library for working with Excel files programmatically within .NET applications.
-2. **How do I set the PDF creation time using Aspose.Cells?**
-   - Use `PdfSaveOptions.CreatedTime` to specify the timestamp before saving as a PDF.
-3. **Can I use Aspose.Cells without purchasing a license?**
-   - Yes, you can start with a free trial but it comes with evaluation limitations. A temporary or full license is recommended for production.
-4. **What file formats can I convert to PDF using Aspose.Cells?**
-   - Besides Excel files, Aspose.Cells supports converting CSV and JSON into PDF format.
-5. **Where can I find more documentation on Aspose.Cells .NET?**
-   - Comprehensive guides and API references are available at [Aspose Documentation](https://reference.aspose.com/cells/net/).
+
+**What is Aspose.Cells .NET?**  
+A powerful library for working with Excel files programmatically within .NET applications.
+
+**How do I set the PDF creation time using Aspose.Cells?**  
+Use `PdfSaveOptions.CreatedTime` to specify the timestamp before saving as a PDF.
+
+**Can I use Aspose.Cells without purchasing a license?**  
+Yes, you can start with a free trial but it comes with evaluation limitations. A temporary or full license is recommended for production.
+
+**What file formats can I convert to PDF using Aspose.Cells?**  
+Besides Excel files, Aspose.Cells supports converting CSV and JSON into PDF format.
+
+**Where can I find more documentation on Aspose.Cells .NET?**  
+Comprehensive guides and API references are available at [Aspose Documentation](https://reference.aspose.com/cells/net/).
 
 ## Resources
 - **Documentation:** Explore guides at [Aspose Cells .NET Documentation](https://reference.aspose.com/cells/net/)

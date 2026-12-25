@@ -163,20 +163,21 @@ Seguindo este guia, você aprendeu a configurar diretórios para gerenciar arqui
 Experimente implementar essas soluções em seu próximo projeto e veja a diferença que elas fazem!
 
 ## Seção de perguntas frequentes
-1. **O que é Aspose.Cells para .NET?**
-   - Uma biblioteca que permite trabalhar com arquivos do Excel programaticamente, oferecendo recursos como criação, manipulação e estilo de pastas de trabalho.
 
-2. **Como instalo o Aspose.Cells no meu projeto?**
-   - Use o .NET CLI ou o Gerenciador de Pacotes com `dotnet add package Aspose.Cells` ou `PM> NuGet\Install-Package Aspose.Cells`.
+**O que é Aspose.Cells para .NET?**  
+Uma biblioteca que permite trabalhar com arquivos do Excel programaticamente, oferecendo recursos como criação, manipulação e estilo de pastas de trabalho.
 
-3. **Posso estilizar linhas ou colunas inteiras?**
-   - Sim, você pode aplicar estilos a linhas e colunas inteiras usando métodos fornecidos pelo Aspose.Cells.
+**Como instalo o Aspose.Cells no meu projeto?**  
+Use o .NET CLI ou o Gerenciador de Pacotes com `dotnet add package Aspose.Cells` ou `PM> NuGet\Install-Package Aspose.Cells`.
 
-4. **Quais são alguns problemas comuns ao salvar pastas de trabalho?**
-   - Certifique-se de que os diretórios existam antes de tentar salvar arquivos e trate exceções relacionadas às permissões de arquivo.
+**Posso estilizar linhas ou colunas inteiras?**  
+Sim, você pode aplicar estilos a linhas e colunas inteiras usando métodos fornecidos pelo Aspose.Cells.
 
-5. **Como otimizar o desempenho com arquivos grandes do Excel?**
-   - Use práticas de eficiência de memória, como streaming de dados, em vez de carregar arquivos inteiros na memória.
+**Quais são alguns problemas comuns ao salvar pastas de trabalho?**  
+Certifique-se de que os diretórios existam antes de tentar salvar arquivos e trate exceções relacionadas às permissões de arquivo.
+
+**Como otimizar o desempenho com arquivos grandes do Excel?**  
+Use práticas de eficiência de memória, como streaming de dados, em vez de carregar arquivos inteiros na memória.
 
 ## Recursos
 - [Documentação do Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

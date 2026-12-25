@@ -227,5 +227,5 @@ Entdecken Sie weitere Möglichkeiten von Aspose.Cells, indem Sie sich die [Dokum
 
 ## FAQ-Bereich
 
-1. **Wie gehe ich mit großen Excel-Dateien um?**
-   - Nutzen Sie Stapelverarbeitung und asynchrone Methoden, um große Datensätze effizient zu verwalten.
+**Wie gehe ich mit großen Excel-Dateien um?**  
+Nutzen Sie Stapelverarbeitung und asynchrone Methoden, um große Datensätze effizient zu verwalten.

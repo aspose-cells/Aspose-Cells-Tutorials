@@ -171,16 +171,20 @@ Wir empfehlen Ihnen, diese Lösung in Ihren Projekten zu implementieren. Bei Pro
 
 ## FAQ-Bereich
 
-1. **Was ist ein benutzerdefinierter Stream-Anbieter?**
-   - Eine Komponente, die Dateiströme während Datenexportprozessen verwaltet und die Anpassung von Pfaden und Lebenszyklusverwaltung ermöglicht.
-2. **Wie richte ich Aspose.Cells für .NET ein?**
-   - Installieren Sie es über den NuGet-Paketmanager oder die .NET-CLI und konfigurieren Sie dann Ihr Projekt mit der erforderlichen Lizenz.
-3. **Kann ich Aspose.Cells verwenden, um andere Formate als HTML zu exportieren?**
-   - Ja, es unterstützt mehrere Formate wie PDF und CSV.
-4. **Welche Probleme treten häufig bei der Verwendung benutzerdefinierter Stream-Anbieter auf?**
-   - Fehler wie `DirectoryNotFoundException` oder es können Ausnahmen beim Dateizugriff auftreten, wenn die Pfade nicht richtig eingerichtet sind.
-5. **Wo finde ich weitere Ressourcen zu Aspose.Cells .NET?**
-   - Überprüfen Sie die [offizielle Dokumentation](https://reference.aspose.com/cells/net/) und Supportforen für umfassende Anleitungen und Community-Unterstützung.
+**Was ist ein benutzerdefinierter Stream-Anbieter?**  
+Eine Komponente, die Dateiströme während Datenexportprozessen verwaltet und die Anpassung von Pfaden und Lebenszyklusverwaltung ermöglicht.
+
+**Wie richte ich Aspose.Cells für .NET ein?**  
+Installieren Sie es über den NuGet-Paketmanager oder die .NET-CLI und konfigurieren Sie dann Ihr Projekt mit der erforderlichen Lizenz.
+
+**Kann ich Aspose.Cells verwenden, um andere Formate als HTML zu exportieren?**  
+Ja, es unterstützt mehrere Formate wie PDF und CSV.
+
+**Welche Probleme treten häufig bei der Verwendung benutzerdefinierter Stream-Anbieter auf?**  
+Fehler wie `DirectoryNotFoundException` oder es können Ausnahmen beim Dateizugriff auftreten, wenn die Pfade nicht richtig eingerichtet sind.
+
+**Wo finde ich weitere Ressourcen zu Aspose.Cells .NET?**  
+Überprüfen Sie die [offizielle Dokumentation](https://reference.aspose.com/cells/net/) und Supportforen für umfassende Anleitungen und Community-Unterstützung.
 
 ## Ressourcen
 

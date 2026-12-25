@@ -163,20 +163,20 @@ Bir sonraki adımı atın: Bu çözümleri kendi ortamınızda uygulamaya çalı
 
 ## SSS Bölümü
 
-1. **Aspose.Cells'i .NET ile kullanmak için sistem gereksinimleri nelerdir?**
-   - .NET Framework (4.7.2+) ve Visual Studio veya benzeri IDE'nin uyumlu bir sürümü.
-   
-2. **Sadece yazdırma alanlarını değil, tüm çalışma sayfalarını HTML'e aktarabilir miyim?**
-   - Evet, ayarla `ExportPrintAreaOnly` yanlış yapmak `HtmlSaveOptions`.
+**Aspose.Cells'i .NET ile kullanmak için sistem gereksinimleri nelerdir?**  
+.NET Framework (4.7.2+) ve Visual Studio veya benzeri IDE'nin uyumlu bir sürümü.
 
-3. **Bellek sorunları yaşamadan büyük Excel dosyalarını nasıl yönetebilirim?**
-   - Verimli veri işleme tekniklerini kullanın ve nesneleri uygun şekilde bertaraf ederek kaynakları yönetin.
+**Sadece yazdırma alanlarını değil, tüm çalışma sayfalarını HTML'e aktarabilir miyim?**  
+Evet, ayarla `ExportPrintAreaOnly` yanlış yapmak `HtmlSaveOptions`.
 
-4. **HTML dışa aktarımı sırasında özel stil uygulamak mümkün müdür?**
-   - Evet, şurada bulunan özellikleri kullanarak stilleri yapılandırabilirsiniz: `HtmlSaveOptions`.
+**Bellek sorunları yaşamadan büyük Excel dosyalarını nasıl yönetebilirim?**  
+Verimli veri işleme tekniklerini kullanın ve nesneleri uygun şekilde bertaraf ederek kaynakları yönetin.
 
-5. **Aspose.Cells ile ilgili sorunlarla karşılaşırsam hangi destekten faydalanabilirim?**
-   - Sorun giderme ve topluluk yardımı için Aspose forumlarını ziyaret edin veya belgelerine bakın.
+**HTML dışa aktarımı sırasında özel stil uygulamak mümkün müdür?**  
+Evet, şurada bulunan özellikleri kullanarak stilleri yapılandırabilirsiniz: `HtmlSaveOptions`.
+
+**Aspose.Cells ile ilgili sorunlarla karşılaşırsam hangi destekten faydalanabilirim?**  
+Sorun giderme ve topluluk yardımı için Aspose forumlarını ziyaret edin veya belgelerine bakın.
 
 ## Kaynaklar
 

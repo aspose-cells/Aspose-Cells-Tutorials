@@ -123,20 +123,20 @@ Ahora sabe cómo convertir índices de celda en referencias de Excel con Aspose.
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cuál es el uso principal de? `CellsHelper.CellIndexToName` ¿en Aspose.Cells para .NET?**
-   - Convierte índices de fila y columna basados en cero en referencias de celda legibles por humanos de Excel, como "A1".
+**¿Cuál es el uso principal de? `CellsHelper.CellIndexToName` ¿en Aspose.Cells para .NET?**  
+Convierte índices de fila y columna basados en cero en referencias de celda legibles por humanos de Excel, como "A1".
 
-2. **¿Puedo utilizar esta función con grandes conjuntos de datos sin problemas de rendimiento?**
-   - Sí, pero considere realizar operaciones en lotes para optimizar el uso de recursos.
+**¿Puedo utilizar esta función con grandes conjuntos de datos sin problemas de rendimiento?**  
+Sí, pero considere realizar operaciones en lotes para optimizar el uso de recursos.
 
-3. **¿Cómo obtengo una licencia temporal para Aspose.Cells?**
-   - Visita el [Sitio web de Aspose](https://purchase.aspose.com/temporary-license/) y siga las instrucciones para adquirir una licencia temporal.
+**¿Cómo obtengo una licencia temporal para Aspose.Cells?**  
+Visita el [Sitio web de Aspose](https://purchase.aspose.com/temporary-license/) y siga las instrucciones para adquirir una licencia temporal.
 
-4. **¿Hay alguna forma de manejar índices no válidos de manera elegante?**
-   - Implementar comprobaciones antes de llamar `CellIndexToName` para garantizar que los índices estén dentro de rangos válidos.
+**¿Hay alguna forma de manejar índices no válidos de manera elegante?**  
+Implementar comprobaciones antes de llamar `CellIndexToName` para garantizar que los índices estén dentro de rangos válidos.
 
-5. **¿Es posible integrar esta función en aplicaciones .NET existentes?**
-   - ¡Por supuesto! Aspose.Cells está diseñado para integrarse a la perfección con cualquier proyecto .NET.
+**¿Es posible integrar esta función en aplicaciones .NET existentes?**  
+¡Por supuesto! Aspose.Cells está diseñado para integrarse a la perfección con cualquier proyecto .NET.
 
 ## Recursos
 

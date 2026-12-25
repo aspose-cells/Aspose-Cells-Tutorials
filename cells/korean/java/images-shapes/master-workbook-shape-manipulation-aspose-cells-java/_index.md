@@ -177,20 +177,20 @@ Java 기반 Excel 자동화 기술을 한 단계 업그레이드할 준비가 �
 
 ## FAQ 섹션
 
-1. **Aspose.Cells for Java는 무엇에 사용되나요?**  
-   Java 애플리케이션에서 Excel 파일을 프로그래밍 방식으로 만들고, 편집하고, 변환하기 위한 라이브러리입니다.
+**Aspose.Cells for Java는 무엇에 사용되나요?**  
+Java 애플리케이션에서 Excel 파일을 프로그래밍 방식으로 만들고, 편집하고, 변환하기 위한 라이브러리입니다.
 
-2. **Aspose.Cells를 사용하여 Excel 워크시트에 다양한 모양을 추가하려면 어떻게 해야 하나요?**  
-   다음과 같은 방법을 사용하세요 `addTextBox()`, `addChart()`, 또는 `addPicture()` 워크시트의 도형 모음에 대해.
+**Aspose.Cells를 사용하여 Excel 워크시트에 다양한 모양을 추가하려면 어떻게 해야 하나요?**  
+다음과 같은 방법을 사용하세요 `addTextBox()`, `addChart()`, 또는 `addPicture()` 워크시트의 도형 모음에 대해.
 
-3. **Aspose.Cells로 대용량 Excel 파일을 처리할 수 있나요?**  
-   네, 하지만 최적의 성능을 위해서는 메모리를 효과적으로 관리하고 청크 단위로 처리하는 것을 고려하세요.
+**Aspose.Cells로 대용량 Excel 파일을 처리할 수 있나요?**  
+네, 하지만 최적의 성능을 위해서는 메모리를 효과적으로 관리하고 청크 단위로 처리하는 것을 고려하세요.
 
-4. **Aspose.Cells에서 문제가 발생하면 지원을 받을 수 있나요?**  
-   물론입니다! 방문하세요 [Aspose 포럼](https://forum.aspose.com/c/cells/9) 커뮤니티의 도움을 받으려면 지원팀에 문의하세요.
+**Aspose.Cells에서 문제가 발생하면 지원을 받을 수 있나요?**  
+물론입니다! 방문하세요 [Aspose 포럼](https://forum.aspose.com/c/cells/9) 커뮤니티의 도움을 받으려면 지원팀에 문의하세요.
 
-5. **엔터프라이즈 애플리케이션에서 Aspose.Cells를 일반적으로 사용하는 방법은 무엇입니까?**  
-   보고서 생성, 데이터 분석, Excel 파일 조작이 필요한 시스템 통합에 자주 사용됩니다.
+**엔터프라이즈 애플리케이션에서 Aspose.Cells를 일반적으로 사용하는 방법은 무엇입니까?**  
+보고서 생성, 데이터 분석, Excel 파일 조작이 필요한 시스템 통합에 자주 사용됩니다.
 
 ## 자원
 - [Aspose.Cells 문서](https://reference.aspose.com/cells/java/)

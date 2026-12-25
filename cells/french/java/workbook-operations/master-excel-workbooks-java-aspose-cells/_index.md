@@ -164,20 +164,20 @@ Dans les prochaines étapes, envisagez d’approfondir les fonctionnalités plus
 
 ## Section FAQ
 
-1. **À quoi sert Aspose.Cells pour Java ?**  
-   C'est une bibliothèque puissante pour manipuler les feuilles de calcul Excel par programmation dans les applications Java.
+**À quoi sert Aspose.Cells pour Java ?**  
+C'est une bibliothèque puissante pour manipuler les feuilles de calcul Excel par programmation dans les applications Java.
 
-2. **Comment obtenir une licence temporaire pour Aspose.Cells ?**  
-   Visitez le [Site Web d'Aspose](https://purchase.aspose.com/temporary-license/) et suivez les instructions pour demander un permis temporaire.
+**Comment obtenir une licence temporaire pour Aspose.Cells ?**  
+Visitez le [Site Web d'Aspose](https://purchase.aspose.com/temporary-license/) et suivez les instructions pour demander un permis temporaire.
 
-3. **Aspose.Cells peut-il gérer efficacement les fichiers Excel volumineux ?**  
-   Oui, il est conçu pour gérer de grands ensembles de données avec des performances optimisées.
+**Aspose.Cells peut-il gérer efficacement les fichiers Excel volumineux ?**  
+Oui, il est conçu pour gérer de grands ensembles de données avec des performances optimisées.
 
-4. **Quelles versions de Java sont compatibles avec Aspose.Cells pour Java 25.3 ?**  
-   Java 8 ou une version ultérieure est recommandé pour la compatibilité et des performances optimales.
+**Quelles versions de Java sont compatibles avec Aspose.Cells pour Java 25.3 ?**  
+Java 8 ou une version ultérieure est recommandé pour la compatibilité et des performances optimales.
 
-5. **Où puis-je trouver plus d’exemples d’utilisation d’Aspose.Cells pour Java ?**  
-   Le [Documentation Aspose](https://reference.aspose.com/cells/java/) fournit des guides complets et des exemples de code.
+**Où puis-je trouver plus d’exemples d’utilisation d’Aspose.Cells pour Java ?**  
+Le [Documentation Aspose](https://reference.aspose.com/cells/java/) fournit des guides complets et des exemples de code.
 
 ## Ressources
 

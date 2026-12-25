@@ -149,20 +149,20 @@ Try implementing this solution in your next project and enhance document accessi
 
 ## FAQ Section
 
-1. **What is Aspose.Cells for Java?**
-   - It's a powerful library that enables file format conversions, including Excel to PDF, with advanced options like accessibility compliance.
+**What is Aspose.Cells for Java?**  
+It's a powerful library that enables file format conversions, including Excel to PDF, with advanced options like accessibility compliance.
 
-2. **How do I handle large files efficiently with Aspose.Cells?**
-   - Increase your JVM's memory allocation and use efficient data structures to manage resources effectively.
+**How do I handle large files efficiently with Aspose.Cells?**  
+Increase your JVM's memory allocation and use efficient data structures to manage resources effectively.
 
-3. **Can I customize the output PDF further?**
-   - Yes, `PdfSaveOptions` offers a wide range of settings for tweaking the output, from compliance levels to encryption options.
+**Can I customize the output PDF further?**  
+Yes, `PdfSaveOptions` offers a wide range of settings for tweaking the output, from compliance levels to encryption options.
 
-4. **Is there support if I encounter issues during implementation?**
-   - Aspose provides extensive documentation and a community forum for troubleshooting and advice.
+**Is there support if I encounter issues during implementation?**  
+Aspose provides extensive documentation and a community forum for troubleshooting and advice.
 
-5. **Are there any costs associated with using Aspose.Cells?**
-   - While it offers a free trial, continued use requires purchasing a license or obtaining a temporary license for evaluation purposes.
+**Are there any costs associated with using Aspose.Cells?**  
+While it offers a free trial, continued use requires purchasing a license or obtaining a temporary license for evaluation purposes.
 
 ## Resources
 - [Aspose.Cells Documentation](https://reference.aspose.com/cells/java/)

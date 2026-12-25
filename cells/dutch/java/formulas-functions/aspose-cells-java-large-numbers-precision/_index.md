@@ -126,16 +126,21 @@ In deze tutorial heb je geleerd hoe je Aspose.Cells voor Java kunt gebruiken om 
 Als u verder wilt ontdekken wat Aspose.Cells te bieden heeft, kunt u experimenteren met verschillende functies en configuraties.
 
 ## FAQ-sectie
-1. **Wat is het maximale aantal cellen dat Aspose.Cells aankan?**
-   - Aspose.Cells verwerkt standaard zeer grote getallen, zolang ze binnen de Java-regels vallen. `BigDecimal` limieten.
-2. **Hoe zorg ik voor compatibiliteit tussen verschillende systemen?**
-   - Gebruik altijd de nieuwste versie van Aspose.Cells om te profiteren van platformonafhankelijke functies en updates.
-3. **Kan ik HTML met complexe structuren converteren?**
-   - Ja, Aspose.Cells ondersteunt verschillende HTML-structuren, maar zorg ervoor dat uw `HtmlLoadOptions` zijn correct geconfigureerd.
-4. **Wat moet ik doen als ik geheugenproblemen ervaar tijdens het verwerken van grote bestanden?**
-   - Pas de heap-grootte-instellingen van Java aan of gebruik streamingopties om gegevens in kleinere delen te verwerken.
-5. **Wordt er ondersteuning geboden voor andere bestandsformaten dan Excel en HTML?**
-   - Ja, Aspose.Cells ondersteunt een breed scala aan bestandsindelingen, waaronder CSV, PDF en meer.
+
+**Wat is het maximale aantal cellen dat Aspose.Cells aankan?**  
+Aspose.Cells verwerkt standaard zeer grote getallen, zolang ze binnen de Java-regels vallen. `BigDecimal` limieten.
+
+**Hoe zorg ik voor compatibiliteit tussen verschillende systemen?**  
+Gebruik altijd de nieuwste versie van Aspose.Cells om te profiteren van platformonafhankelijke functies en updates.
+
+**Kan ik HTML met complexe structuren converteren?**  
+Ja, Aspose.Cells ondersteunt verschillende HTML-structuren, maar zorg ervoor dat uw `HtmlLoadOptions` zijn correct geconfigureerd.
+
+**Wat moet ik doen als ik geheugenproblemen ervaar tijdens het verwerken van grote bestanden?**  
+Pas de heap-grootte-instellingen van Java aan of gebruik streamingopties om gegevens in kleinere delen te verwerken.
+
+**Wordt er ondersteuning geboden voor andere bestandsformaten dan Excel en HTML?**  
+Ja, Aspose.Cells ondersteunt een breed scala aan bestandsindelingen, waaronder CSV, PDF en meer.
 
 ## Bronnen
 - **Documentatie**: [Aspose.Cells Java-referentie](https://reference.aspose.com/cells/java/)

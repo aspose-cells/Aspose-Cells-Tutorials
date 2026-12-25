@@ -114,20 +114,21 @@ In this tutorial, you've learned how to use Aspose.Cells for .NET to change Exce
 Ready to take the next step? Implement these techniques in your applications!
 
 ## FAQ Section
-1. **What is TabId in Excel?**
-   - `TabId` is a unique identifier assigned to each worksheet, facilitating consistent referencing across different environments.
 
-2. **Can I change TabIds for multiple sheets at once?**
-   - Yes, iterate over the worksheets collection and modify each `TabId` as needed.
+**What is TabId in Excel?**  
+`TabId` is a unique identifier assigned to each worksheet, facilitating consistent referencing across different environments.
 
-3. **Is there a limit to how many times I can change a sheet's ID?**
-   - No hard limit exists, but ensure IDs remain unique within the workbook to avoid conflicts.
+**Can I change TabIds for multiple sheets at once?**  
+Yes, iterate over the worksheets collection and modify each `TabId` as needed.
 
-4. **What if I encounter an error when changing TabIds?**
-   - Check for invalid values or file path issues and ensure your environment is correctly set up with necessary dependencies.
+**Is there a limit to how many times I can change a sheet's ID?**  
+No hard limit exists, but ensure IDs remain unique within the workbook to avoid conflicts.
 
-5. **How do I handle large Excel files efficiently with Aspose.Cells?**
-   - Utilize memory-efficient methods provided by Aspose.Cells and avoid opening multiple workbooks simultaneously.
+**What if I encounter an error when changing TabIds?**  
+Check for invalid values or file path issues and ensure your environment is correctly set up with necessary dependencies.
+
+**How do I handle large Excel files efficiently with Aspose.Cells?**  
+Utilize memory-efficient methods provided by Aspose.Cells and avoid opening multiple workbooks simultaneously.
 
 ## Resources
 - [Aspose.Cells Documentation](https://reference.aspose.com/cells/net/)

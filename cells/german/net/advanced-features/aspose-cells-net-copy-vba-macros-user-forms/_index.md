@@ -172,20 +172,21 @@ Entdecken Sie weitere Funktionen von Aspose.Cells, wie z. B. erweiterte Datenman
 Bereit, Ihre Excel-Projekte auf die nächste Stufe zu heben? Versuchen Sie noch heute, diese Lösung in Ihrer Umgebung zu implementieren!
 
 ## FAQ-Bereich
-1. **Was ist Aspose.Cells für .NET?**
-   - Eine Bibliothek zur programmgesteuerten Verwaltung von Excel-Dateien.
 
-2. **Wie erhalte ich eine Lizenz für Aspose.Cells?**
-   - Besuchen [Asposes Kaufseite](https://purchase.aspose.com/buy) oder beantragen Sie eine vorläufige Lizenz.
+**Was ist Aspose.Cells für .NET?**  
+Eine Bibliothek zur programmgesteuerten Verwaltung von Excel-Dateien.
 
-3. **Kann ich nur bestimmte Makros aus der Quellarbeitsmappe kopieren?**
-   - Ja, indem Sie die Module durchlaufen und diejenigen auswählen, die Sie übertragen möchten.
+**Wie erhalte ich eine Lizenz für Aspose.Cells?**  
+Besuchen [Asposes Kaufseite](https://purchase.aspose.com/buy) oder beantragen Sie eine vorläufige Lizenz.
 
-4. **Was passiert, wenn meine Zielarbeitsmappe bereits VBA-Code enthält?**
-   - Der vorhandene Code wird überschrieben, sofern in Ihrer Implementierungslogik nichts anderes vorgesehen ist.
+**Kann ich nur bestimmte Makros aus der Quellarbeitsmappe kopieren?**  
+Ja, indem Sie die Module durchlaufen und diejenigen auswählen, die Sie übertragen möchten.
 
-5. **Wie gehe ich mit Fehlern während des Kopiervorgangs um?**
-   - Verwenden Sie Try-Catch-Blöcke zur Fehlerbehandlung und zum Debuggen von Meldungen zur Fehlerbehebung.
+**Was passiert, wenn meine Zielarbeitsmappe bereits VBA-Code enthält?**  
+Der vorhandene Code wird überschrieben, sofern in Ihrer Implementierungslogik nichts anderes vorgesehen ist.
+
+**Wie gehe ich mit Fehlern während des Kopiervorgangs um?**  
+Verwenden Sie Try-Catch-Blöcke zur Fehlerbehandlung und zum Debuggen von Meldungen zur Fehlerbehebung.
 
 ## Ressourcen
 - [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/)

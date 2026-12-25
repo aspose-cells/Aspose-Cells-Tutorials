@@ -184,17 +184,18 @@ In diesem Tutorial haben Sie gelernt, wie Sie Globalisierungseinstellungen für 
 Bereit zur Implementierung? Testen Sie diese Lösung in Ihrem nächsten Projekt und erleben Sie, wie sie die Benutzerinteraktion verändert!
 
 ## FAQ-Bereich
-1. **Wie wende ich Globalisierungseinstellungen auf andere Sprachen als Russisch an?**
-   Erstellen Sie neue Klassen ähnlich wie `RussianGlobalization` für andere Sprachen, indem die erforderlichen Methoden durch Übersetzungen überschrieben werden.
 
-2. **Kann ich Fehlermeldungen über das in diesem Tutorial Gezeigte hinaus anpassen?**
-   Ja, erweitern Sie die Switch-Anweisung innerhalb `GetErrorValueString` um bei Bedarf weitere Excel-Fehler zu behandeln.
+**Wie wende ich Globalisierungseinstellungen auf andere Sprachen als Russisch an?**  
+Erstellen Sie neue Klassen ähnlich wie `RussianGlobalization` für andere Sprachen, indem die erforderlichen Methoden durch Übersetzungen überschrieben werden.
 
-3. **Was soll ich tun, wenn die Arbeitsmappe nach dem Anwenden der Einstellungen nicht richtig gespeichert wird?**
-   Stellen Sie sicher, dass alle Pfade richtig angegeben sind, und prüfen Sie, ob während des Speichervorgangs Ausnahmen aufgetreten sind.
+**Kann ich Fehlermeldungen über das in diesem Tutorial Gezeigte hinaus anpassen?**  
+Ja, erweitern Sie die Switch-Anweisung innerhalb `GetErrorValueString` um bei Bedarf weitere Excel-Fehler zu behandeln.
 
-4. **Wie kann ich diese Änderungen testen, ohne Live-Daten zu beeinträchtigen?**
-   Verwenden Sie eine Kopie Ihrer Arbeitsmappe oder arbeiten Sie in einer Entwicklungsumgebung, um Änderungen vor der Bereitstellung zu validieren.
+**Was soll ich tun, wenn die Arbeitsmappe nach dem Anwenden der Einstellungen nicht richtig gespeichert wird?**  
+Stellen Sie sicher, dass alle Pfade richtig angegeben sind, und prüfen Sie, ob während des Speichervorgangs Ausnahmen aufgetreten sind.
 
-5. **Wo erhalte ich Unterstützung, wenn ich Probleme mit Aspose.Cells habe?**
-   Besuchen Sie die [Aspose-Forum](https://forum.aspose.com/c/cells/9) für gemeinschaftliche und professionelle Unterstützung bei gemeinsamen Herausforderungen.
+**Wie kann ich diese Änderungen testen, ohne Live-Daten zu beeinträchtigen?**  
+Verwenden Sie eine Kopie Ihrer Arbeitsmappe oder arbeiten Sie in einer Entwicklungsumgebung, um Änderungen vor der Bereitstellung zu validieren.
+
+**Wo erhalte ich Unterstützung, wenn ich Probleme mit Aspose.Cells habe?**  
+Besuchen Sie die [Aspose-Forum](https://forum.aspose.com/c/cells/9) für gemeinschaftliche und professionelle Unterstützung bei gemeinsamen Herausforderungen.

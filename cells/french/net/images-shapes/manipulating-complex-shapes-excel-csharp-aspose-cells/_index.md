@@ -142,16 +142,21 @@ Vous maîtrisez désormais l'accès aux formes non primitives grâce à Aspose.C
 Prêt à aller plus loin ? Essayez d'implémenter ces solutions dans vos projets dès aujourd'hui !
 
 ## Section FAQ
-1. **Qu'est-ce qu'une forme non primitive dans Excel ?**
-   - Les formes non primitives sont des graphiques complexes au-delà des formes géométriques de base, permettant des conceptions complexes.
-2. **Comment gérer des fichiers Excel volumineux avec de nombreuses formes à l'aide d'Aspose.Cells ?**
-   - Optimisez en traitant les formes par lots et en exploitant les fonctionnalités de mise en cache d'Aspose.
-3. **Les formes non primitives peuvent-elles être modifiées après avoir été accessibles via Aspose.Cells ?**
-   - Oui, vous pouvez modifier les propriétés telles que la taille et la position une fois qu'elles sont accessibles.
-4. **Que dois-je faire si ma forme n’est pas reconnue comme non primitive ?**
-   - Vérifiez le type de forme à l'aide de `AutoShapeType` et assurez-vous qu'il est correctement défini dans Excel.
-5. **Existe-t-il des limitations lors de l’accès aux formes avec Aspose.Cells ?**
-   - Bien que complet, Aspose.Cells peut avoir un support limité pour les graphiques très complexes ou personnalisés créés en dehors des outils standard.
+
+**Qu'est-ce qu'une forme non primitive dans Excel ?**  
+Les formes non primitives sont des graphiques complexes au-delà des formes géométriques de base, permettant des conceptions complexes.
+
+**Comment gérer des fichiers Excel volumineux avec de nombreuses formes à l'aide d'Aspose.Cells ?**  
+Optimisez en traitant les formes par lots et en exploitant les fonctionnalités de mise en cache d'Aspose.
+
+**Les formes non primitives peuvent-elles être modifiées après avoir été accessibles via Aspose.Cells ?**  
+Oui, vous pouvez modifier les propriétés telles que la taille et la position une fois qu'elles sont accessibles.
+
+**Que dois-je faire si ma forme n’est pas reconnue comme non primitive ?**  
+Vérifiez le type de forme à l'aide de `AutoShapeType` et assurez-vous qu'il est correctement défini dans Excel.
+
+**Existe-t-il des limitations lors de l’accès aux formes avec Aspose.Cells ?**  
+Bien que complet, Aspose.Cells peut avoir un support limité pour les graphiques très complexes ou personnalisés créés en dehors des outils standard.
 
 ## Ressources
 - [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/)

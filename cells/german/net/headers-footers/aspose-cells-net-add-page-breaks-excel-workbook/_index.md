@@ -153,16 +153,22 @@ Sie beherrschen nun das Hinzufügen von Seitenumbrüchen in Excel-Arbeitsmappen 
 Erkunden Sie die Möglichkeiten noch weiter, indem Sie mit anderen von Aspose.Cells angebotenen Funktionen experimentieren, wie etwa Diagrammmanipulation oder komplexe Formelberechnungen.
 **Handlungsaufforderung**: Versuchen Sie, diese Lösungen in Ihren Projekten zu implementieren, um zu sehen, welchen Unterschied sie machen können!
 ## FAQ-Bereich
-1. **Was ist Aspose.Cells für .NET?**
-   - Eine leistungsstarke Bibliothek, die umfassende Excel-Dateiverwaltungsfunktionen innerhalb von .NET-Anwendungen bietet.
-2. **Wie erwerbe ich eine Lizenz für Aspose.Cells?**
-   - Fordern Sie eine kostenlose Testversion an oder erwerben Sie eine Lizenz über die im Abschnitt „Ressourcen“ bereitgestellten Links.
-3. **Kann ich Aspose.Cells mit verschiedenen Versionen von .NET verwenden?**
-   - Ja, es unterstützt sowohl .NET Framework- als auch .NET Core-Anwendungen.
-4. **Welche Probleme treten häufig beim Hinzufügen von Seitenumbrüchen auf?**
-   - Fehler können durch falsche Zellbezüge oder fehlende Berechtigungen im Ausgabeverzeichnis entstehen.
-5. **Wie optimiere ich die Leistung mit Aspose.Cells?**
-   - Nutzen Sie Speicherverwaltungspraktiken, minimieren Sie die Dateigröße, indem Sie nur die erforderlichen Daten speichern, und verwenden Sie nach Möglichkeit Massenvorgänge.
+
+**Was ist Aspose.Cells für .NET?**  
+Eine leistungsstarke Bibliothek, die umfassende Excel-Dateiverwaltungsfunktionen innerhalb von .NET-Anwendungen bietet.
+
+**Wie erwerbe ich eine Lizenz für Aspose.Cells?**  
+Fordern Sie eine kostenlose Testversion an oder erwerben Sie eine Lizenz über die im Abschnitt „Ressourcen“ bereitgestellten Links.
+
+**Kann ich Aspose.Cells mit verschiedenen Versionen von .NET verwenden?**  
+Ja, es unterstützt sowohl .NET Framework- als auch .NET Core-Anwendungen.
+
+**Welche Probleme treten häufig beim Hinzufügen von Seitenumbrüchen auf?**  
+Fehler können durch falsche Zellbezüge oder fehlende Berechtigungen im Ausgabeverzeichnis entstehen.
+
+**Wie optimiere ich die Leistung mit Aspose.Cells?**  
+Nutzen Sie Speicherverwaltungspraktiken, minimieren Sie die Dateigröße, indem Sie nur die erforderlichen Daten speichern, und verwenden Sie nach Möglichkeit Massenvorgänge.
+
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/cells/net/)
 - [Laden Sie Aspose.Cells für .NET herunter](https://releases.aspose.com/cells/net/)

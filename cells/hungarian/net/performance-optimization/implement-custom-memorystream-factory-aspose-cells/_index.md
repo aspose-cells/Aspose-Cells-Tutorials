@@ -167,20 +167,20 @@ Javasoljuk, hogy próbáld meg megvalósítani ezeket a megoldásokat a projektj
 
 ## GYIK szekció
 
-1. **Mi a szokás célja? `MemoryStream` gyár?**
-   - Testreszabott memóriakezelési képességeket biztosít, lehetővé téve a hatékonyabb erőforrás-kihasználást a .NET alkalmazásokban.
+**Mi a szokás célja? `MemoryStream` gyár?**  
+Testreszabott memóriakezelési képességeket biztosít, lehetővé téve a hatékonyabb erőforrás-kihasználást a .NET alkalmazásokban.
 
-2. **Hogyan integrálhatom az Aspose.Cells-t a meglévő .NET projektemmel?**
-   - A NuGet segítségével telepítsd az Aspose.Cells-t, és állítsd be a licencedet a korábban leírtak szerint.
+**Hogyan integrálhatom az Aspose.Cells-t a meglévő .NET projektemmel?**  
+A NuGet segítségével telepítsd az Aspose.Cells-t, és állítsd be a licencedet a korábban leírtak szerint.
 
-3. **Használható az egyéni gyár az Aspose.Cells-en kívül más könyvtárakkal is?**
-   - Igen, de biztosítsa a kompatibilitást, és szükség szerint igazítsa a megvalósításokat a különböző felhasználási esetekhez.
+**Használható az egyéni gyár az Aspose.Cells-en kívül más könyvtárakkal is?**  
+Igen, de biztosítsa a kompatibilitást, és szükség szerint igazítsa a megvalósításokat a különböző felhasználási esetekhez.
 
-4. **Milyen gyakori problémák merülhetnek fel egy `MemoryStream` gyár?**
-   - Tipikus kihívások közé tartozik a nem megfelelő megsemmisítés, ami memóriaszivárgásokhoz vezet, vagy az eltérő adatfolyam-kapacitások, amelyek hatékonyságvesztést okoznak.
+**Milyen gyakori problémák merülhetnek fel egy `MemoryStream` gyár?**  
+Tipikus kihívások közé tartozik a nem megfelelő megsemmisítés, ami memóriaszivárgásokhoz vezet, vagy az eltérő adatfolyam-kapacitások, amelyek hatékonyságvesztést okoznak.
 
-5. **Hol találok további forrásokat az Aspose.Cells és a .NET fejlesztés témájában?**
-   - Látogatás [Az Aspose hivatalos dokumentációja](https://reference.aspose.com/cells/net/) átfogó útmutatókért és támogató fórumokért.
+**Hol találok további forrásokat az Aspose.Cells és a .NET fejlesztés témájában?**  
+Látogatás [Az Aspose hivatalos dokumentációja](https://reference.aspose.com/cells/net/) átfogó útmutatókért és támogató fórumokért.
 
 ## Erőforrás
 

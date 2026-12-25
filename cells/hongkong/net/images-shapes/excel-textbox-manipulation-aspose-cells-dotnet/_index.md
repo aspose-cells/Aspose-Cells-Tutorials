@@ -124,16 +124,21 @@ string anotherTextContent = textbox1.Text;
 探索 Aspose.Cells 提供的更多功能，例如圖表操作或進階資料分析功能。
 
 ## 常見問題部分
-1. **如何處理載入 Excel 文件時的錯誤？**
-   - 使用 try-catch 區塊來管理異常，例如 `FileLoadException`。
-2. **除了文字方塊之外，我還可以修改其他物件嗎？**
-   - 是的，Aspose.Cells 支援對形狀、圖表等進行廣泛的操作。
-3. **可以使用受保護的 Excel 檔案嗎？**
-   - 是的，您可以使用 Aspose.Cells 方法解鎖受保護的工作表或工作簿。
-4. **如果我的應用程式記憶體不足，我該怎麼辦？**
-   - 透過正確處理物件和有效管理資源來優化您的程式碼。
-5. **如何將 Aspose.Cells 與其他系統整合？**
-   - 使用 Aspose 的廣泛 API 將 Excel 資料與資料庫、Web 服務或其他應用程式連接起來。
+
+**如何處理載入 Excel 文件時的錯誤？**  
+使用 try-catch 區塊來管理異常，例如 `FileLoadException`。
+
+**除了文字方塊之外，我還可以修改其他物件嗎？**  
+是的，Aspose.Cells 支援對形狀、圖表等進行廣泛的操作。
+
+**可以使用受保護的 Excel 檔案嗎？**  
+是的，您可以使用 Aspose.Cells 方法解鎖受保護的工作表或工作簿。
+
+**如果我的應用程式記憶體不足，我該怎麼辦？**  
+透過正確處理物件和有效管理資源來優化您的程式碼。
+
+**如何將 Aspose.Cells 與其他系統整合？**  
+使用 Aspose 的廣泛 API 將 Excel 資料與資料庫、Web 服務或其他應用程式連接起來。
 
 ## 資源
 - [Aspose.Cells for .NET文檔](https://reference.aspose.com/cells/net/)

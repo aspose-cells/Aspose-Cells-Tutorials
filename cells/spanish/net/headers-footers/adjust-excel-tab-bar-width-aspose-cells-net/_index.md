@@ -154,20 +154,20 @@ medida que explore más, considere integrar esta funcionalidad en proyectos más
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Cells para .NET?**
-   - Una biblioteca completa para administrar archivos de Excel mediante programación, que ofrece una amplia gama de funciones más allá de los ajustes del ancho de las pestañas.
+**¿Qué es Aspose.Cells para .NET?**  
+Una biblioteca completa para administrar archivos de Excel mediante programación, que ofrece una amplia gama de funciones más allá de los ajustes del ancho de las pestañas.
 
-2. **¿Puedo ajustar el ancho de la barra de pestañas a cualquier tamaño?**
-   - Sí, puedes especificar cualquier valor de píxel usando `SheetTabBarWidth`, aunque los tamaños extremadamente grandes pueden afectar la usabilidad.
+**¿Puedo ajustar el ancho de la barra de pestañas a cualquier tamaño?**  
+Sí, puedes especificar cualquier valor de píxel usando `SheetTabBarWidth`, aunque los tamaños extremadamente grandes pueden afectar la usabilidad.
 
-3. **¿Es posible ocultar pestañas específicas?**
-   - Mientras que Aspose.Cells permite el control de visibilidad para todas las pestañas a través de `ShowTabs`Ocultar pestañas individuales requiere soluciones personalizadas.
+**¿Es posible ocultar pestañas específicas?**  
+Mientras que Aspose.Cells permite el control de visibilidad para todas las pestañas a través de `ShowTabs`Ocultar pestañas individuales requiere soluciones personalizadas.
 
-4. **¿Cómo afecta el ajuste del ancho de la barra de pestañas al rendimiento?**
-   - La gestión adecuada del ancho de las pestañas puede mejorar la experiencia del usuario sin inconvenientes significativos en el rendimiento; sin embargo, tenga en cuenta la complejidad y el tamaño general del libro de trabajo.
+**¿Cómo afecta el ajuste del ancho de la barra de pestañas al rendimiento?**  
+La gestión adecuada del ancho de las pestañas puede mejorar la experiencia del usuario sin inconvenientes significativos en el rendimiento; sin embargo, tenga en cuenta la complejidad y el tamaño general del libro de trabajo.
 
-5. **¿Qué otras características ofrece Aspose.Cells para la manipulación de Excel?**
-   - Las funciones incluyen importación/exportación de datos, formato de celdas, creación de gráficos y mucho más.
+**¿Qué otras características ofrece Aspose.Cells para la manipulación de Excel?**  
+Las funciones incluyen importación/exportación de datos, formato de celdas, creación de gráficos y mucho más.
 
 ## Recursos
 

@@ -128,20 +128,20 @@ Pronti a mettere in pratica le vostre nuove conoscenze? Iniziate subito a implem
 
 ## Sezione FAQ
 
-1. **Posso convertire più tabelle contemporaneamente?**
-   - Sì, scorrere attraverso il `ListObjects` raccolta e applicazione `ConvertToRange()` su ogni tavolo.
-   
-2. **La conversione di una tabella in un intervallo influisce sulle formule esistenti?**
-   - Le formule rimangono intatte poiché vengono ricalcolate in base alla nuova struttura dell'intervallo.
+**Posso convertire più tabelle contemporaneamente?**  
+Sì, scorrere attraverso il `ListObjects` raccolta e applicazione `ConvertToRange()` su ogni tavolo.
 
-3. **Come posso gestire in modo efficiente file Excel di grandi dimensioni con Aspose.Cells?**
-   - Utilizzare tecniche di streaming e di elaborazione batch per gestire in modo efficace l'utilizzo della memoria.
+**La conversione di una tabella in un intervallo influisce sulle formule esistenti?**  
+Le formule rimangono intatte poiché vengono ricalcolate in base alla nuova struttura dell'intervallo.
 
-4. **È possibile convertire nuovamente un intervallo in una tabella utilizzando Aspose.Cells?**
-   - Sebbene non sia direttamente supportato, è possibile ricreare a livello di programmazione la struttura della tabella utilizzando i metodi disponibili.
+**Come posso gestire in modo efficiente file Excel di grandi dimensioni con Aspose.Cells?**  
+Utilizzare tecniche di streaming e di elaborazione batch per gestire in modo efficace l'utilizzo della memoria.
 
-5. **Quali sono alcuni problemi comuni durante la conversione di tabelle in intervalli?**
-   - Per evitare risultati imprevisti, assicurarsi che tutti i dati nella tabella siano formattati in modo coerente prima della conversione.
+**È possibile convertire nuovamente un intervallo in una tabella utilizzando Aspose.Cells?**  
+Sebbene non sia direttamente supportato, è possibile ricreare a livello di programmazione la struttura della tabella utilizzando i metodi disponibili.
+
+**Quali sono alcuni problemi comuni durante la conversione di tabelle in intervalli?**  
+Per evitare risultati imprevisti, assicurarsi che tutti i dati nella tabella siano formattati in modo coerente prima della conversione.
 
 ## Risorse
 

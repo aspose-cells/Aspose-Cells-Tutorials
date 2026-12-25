@@ -167,16 +167,21 @@ Saat menangani kumpulan data besar, mengoptimalkan kinerja sangatlah penting:
 Anda telah berhasil menavigasi proses inisialisasi buku kerja Excel, menambahkan lembar kerja, dan menyesuaikan gaya sel menggunakan Aspose.Cells untuk Java. Pustaka ini memungkinkan manipulasi lembar kerja tingkat lanjut langsung dari aplikasi Java Anda tanpa memerlukan Microsoft Office. Jelajahi lebih jauh dengan menyelami [Aspose dokumentáció](https://reference.aspose.com/cells/java/) untuk fitur lebih lanjut.
 
 ## GYIK szekció
-1. **Használhatom az Aspose.Cells-t más programozási nyelvekkel?**
-   Ya, tersedia untuk .NET, C++, Python, dan lainnya.
-2. **Apakah lisensi diperlukan untuk menggunakan Aspose.Cells untuk Java dalam produksi?**
-   Lisensi yang dibeli diperlukan untuk aplikasi komersial tanpa batasan evaluasi.
-3. **Bisakah saya memodifikasi file Excel yang ada dengan Aspose.Cells?**
-   Tentu saja! Anda dapat membuka dan mengedit berkas yang sudah ada seperti halnya Anda membuat berkas baru.
-4. **Az Aspose.Cells támogatja az összes Excel formátumot?**
-   Ya, alat ini mendukung XLS, XLSX, CSV, dan lainnya, yang memungkinkan konversi file dengan lancar.
-5. **Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells segítségével?**
-   Gunakan metode streaming dan optimalkan manajemen memori untuk memproses file besar secara efisien.
+
+**Használhatom az Aspose.Cells-t más programozási nyelvekkel?**  
+Ya, tersedia untuk .NET, C++, Python, dan lainnya.
+
+**Apakah lisensi diperlukan untuk menggunakan Aspose.Cells untuk Java dalam produksi?**  
+Lisensi yang dibeli diperlukan untuk aplikasi komersial tanpa batasan evaluasi.
+
+**Bisakah saya memodifikasi file Excel yang ada dengan Aspose.Cells?**  
+Tentu saja! Anda dapat membuka dan mengedit berkas yang sudah ada seperti halnya Anda membuat berkas baru.
+
+**Az Aspose.Cells támogatja az összes Excel formátumot?**  
+Ya, alat ini mendukung XLS, XLSX, CSV, dan lainnya, yang memungkinkan konversi file dengan lancar.
+
+**Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells segítségével?**  
+Gunakan metode streaming dan optimalkan manajemen memori untuk memproses file besar secara efisien.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

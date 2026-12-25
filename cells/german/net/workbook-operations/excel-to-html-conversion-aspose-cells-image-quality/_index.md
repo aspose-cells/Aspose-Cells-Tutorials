@@ -128,20 +128,20 @@ Die nächsten Schritte umfassen die Erkundung zusätzlicher Funktionen von Aspos
 
 ## FAQ-Bereich
 
-1. **Wie installiere ich Aspose.Cells?**
-   - Verwenden Sie die .NET-CLI oder den Paket-Manager, um Aspose.Cells zu Ihrem Projekt hinzuzufügen.
+**Wie installiere ich Aspose.Cells?**  
+Verwenden Sie die .NET-CLI oder den Paket-Manager, um Aspose.Cells zu Ihrem Projekt hinzuzufügen.
 
-2. **Was ist `SmoothingMode` für?**
-   - Es verbessert die Bildqualität, indem es gezackte Kanten in Grafiken und Text reduziert.
+**Was ist `SmoothingMode` für?**  
+Es verbessert die Bildqualität, indem es gezackte Kanten in Grafiken und Text reduziert.
 
-3. **Kann ich mehrere Tabellen gleichzeitig konvertieren?**
-   - Ja, iterieren Sie mithilfe von Schleifen zur Stapelverarbeitung über Dateien in einem Verzeichnis.
+**Kann ich mehrere Tabellen gleichzeitig konvertieren?**  
+Ja, iterieren Sie mithilfe von Schleifen zur Stapelverarbeitung über Dateien in einem Verzeichnis.
 
-4. **Was ist, wenn meine Bilder immer noch verpixelt aussehen?**
-   - Sicherstellen `TextRenderingHint` ist eingestellt auf `AntiAlias`.
+**Was ist, wenn meine Bilder immer noch verpixelt aussehen?**  
+Sicherstellen `TextRenderingHint` ist eingestellt auf `AntiAlias`.
 
-5. **Ist die Nutzung von Aspose.Cells kostenlos?**
-   - Es wird eine Testversion angeboten; für eine erweiterte Nutzung sind Kauf- oder Zeitlizenzen verfügbar.
+**Ist die Nutzung von Aspose.Cells kostenlos?**  
+Es wird eine Testversion angeboten; für eine erweiterte Nutzung sind Kauf- oder Zeitlizenzen verfügbar.
 
 ## Ressourcen
 

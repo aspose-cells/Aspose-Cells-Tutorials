@@ -144,16 +144,21 @@ This tutorial explored how to implement custom subtotals with Aspose.Cells for .
 **Next Steps:** Experiment further by adding other consolidation functions or integrating these functionalities into larger applications.
 
 ## FAQ Section
-1. **What is Aspose.Cells for .NET?**
-   - It's a library allowing developers to work with Excel files programmatically without needing Microsoft Office installed.
-2. **How do I handle errors when calculating formulas?**
-   - Ensure all cell ranges are correctly specified and check for circular references in your workbook.
-3. **Can I apply custom subtotal labels for different functions?**
-   - Yes, extend the `GetTotalName` method to handle various consolidation function types beyond just averages.
-4. **Is Aspose.Cells free to use?**
-   - A trial version is available with full feature access for 30 days. For continued use, a license purchase is required.
-5. **Can I process multiple workbooks at once using this library?**
-   - Yes, by iterating over each workbook in a loop and applying similar operations as demonstrated above.
+
+**What is Aspose.Cells for .NET?**  
+It's a library allowing developers to work with Excel files programmatically without needing Microsoft Office installed.
+
+**How do I handle errors when calculating formulas?**  
+Ensure all cell ranges are correctly specified and check for circular references in your workbook.
+
+**Can I apply custom subtotal labels for different functions?**  
+Yes, extend the `GetTotalName` method to handle various consolidation function types beyond just averages.
+
+**Is Aspose.Cells free to use?**  
+A trial version is available with full feature access for 30 days. For continued use, a license purchase is required.
+
+**Can I process multiple workbooks at once using this library?**  
+Yes, by iterating over each workbook in a loop and applying similar operations as demonstrated above.
 
 ## Resources
 - [Aspose.Cells Documentation](https://reference.aspose.com/cells/net/)

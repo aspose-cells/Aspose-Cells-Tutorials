@@ -129,16 +129,21 @@ Az útmutató követésével megtanultad, hogyan hozhatsz létre és kezelhetsz 
 **Következő lépések:** Kísérletezz az Aspose.Cells különböző funkcióival az alkalmazásaid további fejlesztése érdekében.
 
 ## GYIK szekció (H2)
-1. **Hogyan javíthatom ki a munkafüzet mentésével kapcsolatos hibákat?**
-   - Győződjön meg arról, hogy a kimeneti könyvtár létezik, és rendelkezik írási jogosultságokkal.
-2. **Használhatok névvel ellátott tartományokat több munkalapon keresztül?**
-   - Igen, a tartományt a munkalapnevek használatával kell meghatározni a `setRefersTo` módszer.
-3. **Mi a legjobb módja a nagy Excel fájlok kezelésének az Aspose.Cells segítségével?**
-   - Használjon streamelési API-kat, vagy dolgozza fel az adatokat darabokban a memóriahasználat minimalizálása érdekében.
-4. **Van-e korlátozás a létrehozható elnevezett tartományok számára?**
-   - Bár nincsenek szigorú korlátok, a teljesítmény szempontjából célszerű hatékonyan kezelni őket.
-5. **Hogyan frissíthetek egy meglévő munkafüzetet az Aspose.Cells segítségével?**
-   - Töltsd be a munkafüzetet egy `Workbook` objektumot, és alkalmazza a módosításokat mentés előtt.
+
+**Hogyan javíthatom ki a munkafüzet mentésével kapcsolatos hibákat?**  
+Győződjön meg arról, hogy a kimeneti könyvtár létezik, és rendelkezik írási jogosultságokkal.
+
+**Használhatok névvel ellátott tartományokat több munkalapon keresztül?**  
+Igen, a tartományt a munkalapnevek használatával kell meghatározni a `setRefersTo` módszer.
+
+**Mi a legjobb módja a nagy Excel fájlok kezelésének az Aspose.Cells segítségével?**  
+Használjon streamelési API-kat, vagy dolgozza fel az adatokat darabokban a memóriahasználat minimalizálása érdekében.
+
+**Van-e korlátozás a létrehozható elnevezett tartományok számára?**  
+Bár nincsenek szigorú korlátok, a teljesítmény szempontjából célszerű hatékonyan kezelni őket.
+
+**Hogyan frissíthetek egy meglévő munkafüzetet az Aspose.Cells segítségével?**  
+Töltsd be a munkafüzetet egy `Workbook` objektumot, és alkalmazza a módosításokat mentés előtt.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

@@ -124,16 +124,21 @@ Bu kılavuz, bir Excel çalışma kitabını yükleme, çalışma sayfalarına e
 Aspose.Cells'in sunduğu grafik düzenleme veya gelişmiş veri analizi yetenekleri gibi diğer işlevleri keşfedin.
 
 ## SSS Bölümü
-1. **Excel dosyası yüklenirken oluşan hataları nasıl çözerim?**
-   - Try-catch bloklarını kullanarak istisnaları yönetin `FileLoadException`.
-2. **Metin kutuları dışında diğer nesneleri değiştirebilir miyim?**
-   - Evet, Aspose.Cells şekiller, grafikler ve daha fazlası için geniş yelpazede düzenlemeleri destekler.
-3. **Korunan Excel dosyalarıyla çalışmak mümkün müdür?**
-   - Evet, Aspose.Cells yöntemlerini kullanarak korumalı sayfaların veya çalışma kitaplarının kilidini açabilirsiniz.
-4. **Uygulamamın belleği dolarsa ne yapmalıyım?**
-   - Nesneleri doğru şekilde düzenleyerek ve kaynakları verimli bir şekilde yöneterek kodunuzu optimize edin.
-5. **Aspose.Cells'i diğer sistemlerle nasıl entegre edebilirim?**
-   - Excel verilerinizi veritabanlarına, web servislerine veya diğer uygulamalara bağlamak için Aspose'un kapsamlı API'sini kullanın.
+
+**Excel dosyası yüklenirken oluşan hataları nasıl çözerim?**  
+Try-catch bloklarını kullanarak istisnaları yönetin `FileLoadException`.
+
+**Metin kutuları dışında diğer nesneleri değiştirebilir miyim?**  
+Evet, Aspose.Cells şekiller, grafikler ve daha fazlası için geniş yelpazede düzenlemeleri destekler.
+
+**Korunan Excel dosyalarıyla çalışmak mümkün müdür?**  
+Evet, Aspose.Cells yöntemlerini kullanarak korumalı sayfaların veya çalışma kitaplarının kilidini açabilirsiniz.
+
+**Uygulamamın belleği dolarsa ne yapmalıyım?**  
+Nesneleri doğru şekilde düzenleyerek ve kaynakları verimli bir şekilde yöneterek kodunuzu optimize edin.
+
+**Aspose.Cells'i diğer sistemlerle nasıl entegre edebilirim?**  
+Excel verilerinizi veritabanlarına, web servislerine veya diğer uygulamalara bağlamak için Aspose'un kapsamlı API'sini kullanın.
 
 ## Kaynaklar
 - [Aspose.Cells for .NET Belgeleri](https://reference.aspose.com/cells/net/)

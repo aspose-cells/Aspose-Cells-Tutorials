@@ -144,20 +144,20 @@ Prêt à l'essayer ? Implémentez cette solution dans vos projets dès aujourd'
 
 ## Section FAQ
 
-1. **À quoi sert Aspose.Cells pour Java ?**
-   - C'est une bibliothèque de traitement de fichiers Excel, offrant des fonctionnalités telles que la lecture, l'écriture et la conversion dans divers formats, y compris HTML.
+**À quoi sert Aspose.Cells pour Java ?**  
+C'est une bibliothèque de traitement de fichiers Excel, offrant des fonctionnalités telles que la lecture, l'écriture et la conversion dans divers formats, y compris HTML.
 
-2. **Puis-je convertir plusieurs feuilles de calcul à la fois ?**
-   - Oui, en configurant HtmlSaveOptions, vous pouvez gérer la manière dont chaque feuille est exportée vers HTML.
+**Puis-je convertir plusieurs feuilles de calcul à la fois ?**  
+Oui, en configurant HtmlSaveOptions, vous pouvez gérer la manière dont chaque feuille est exportée vers HTML.
 
-3. **Comment gérer efficacement les fichiers Excel volumineux ?**
-   - Utilisez des stratégies de gestion de la mémoire et envisagez le streaming de données lorsque vous traitez des ensembles de données volumineux.
+**Comment gérer efficacement les fichiers Excel volumineux ?**  
+Utilisez des stratégies de gestion de la mémoire et envisagez le streaming de données lorsque vous traitez des ensembles de données volumineux.
 
-4. **Que se passe-t-il si mon processus de conversion échoue ?**
-   - Assurez-vous que tous les chemins d'accès aux fichiers sont corrects et vérifiez que les autorisations sont suffisantes. Consultez les journaux d'erreurs pour détecter des problèmes spécifiques.
+**Que se passe-t-il si mon processus de conversion échoue ?**  
+Assurez-vous que tous les chemins d'accès aux fichiers sont corrects et vérifiez que les autorisations sont suffisantes. Consultez les journaux d'erreurs pour détecter des problèmes spécifiques.
 
-5. **Existe-t-il un moyen de styliser la sortie HTML ?**
-   - Oui, utilisez CSS dans vos fichiers HTML ou manipulez HtmlSaveOptions pour plus de contrôle sur l'apparence.
+**Existe-t-il un moyen de styliser la sortie HTML ?**  
+Oui, utilisez CSS dans vos fichiers HTML ou manipulez HtmlSaveOptions pour plus de contrôle sur l'apparence.
 
 ## Ressources
 

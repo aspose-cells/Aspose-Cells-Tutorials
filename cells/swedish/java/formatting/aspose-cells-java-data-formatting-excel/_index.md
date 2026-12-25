@@ -148,16 +148,20 @@ Du har nu lärt dig hur du använder tal- och anpassade datumformat med Aspose.C
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Cells för Java?**
-   - Ett bibliotek för att hantera Excel-filer programmatiskt i Java.
-2. **Hur formaterar jag flera rader med samma stil?**
-   - Loopa igenom varje rad och använd stilen med hjälp av `applyStyle` metod.
-3. **Kan jag använda det här biblioteket utan att köpa en licens?**
-   - Ja, du kan börja med en gratis provperiod för att utforska dess funktioner.
-4. **Är det möjligt att formatera hela ark samtidigt?**
-   - Även om det inte direkt stöds för hela ark, kan du effektivt tillämpa stilar på rader eller kolumner.
-5. **Vilka är systemkraven för att använda Aspose.Cells?**
-   - En kompatibel Java-miljö (JDK 8+) och en IDE som IntelliJ IDEA eller Eclipse.
+**Vad är Aspose.Cells för Java?**  
+Ett bibliotek för att hantera Excel-filer programmatiskt i Java.
+
+**Hur formaterar jag flera rader med samma stil?**  
+Loopa igenom varje rad och använd stilen med hjälp av `applyStyle` metod.
+
+**Kan jag använda det här biblioteket utan att köpa en licens?**  
+Ja, du kan börja med en gratis provperiod för att utforska dess funktioner.
+
+**Är det möjligt att formatera hela ark samtidigt?**  
+Även om det inte direkt stöds för hela ark, kan du effektivt tillämpa stilar på rader eller kolumner.
+
+**Vilka är systemkraven för att använda Aspose.Cells?**  
+En kompatibel Java-miljö (JDK 8+) och en IDE som IntelliJ IDEA eller Eclipse.
 
 ## Resurser
 

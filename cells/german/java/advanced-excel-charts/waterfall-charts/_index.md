@@ -144,22 +144,20 @@ Sie können weitere Reihen hinzufügen, indem Sie `chart.getNSeries().add("C2:C6
 ### Wo finde ich weitere Ressourcen und Beispiele für Aspose.Cells für Java?
 Entdecken Sie die vollständige Dokumentation in der Aspose.Cells Java API‑Referenz: [Aspose.Cells Java API reference](https://reference.aspose.com/cells/java/).
 
-## FAQ
+### Wie setze ich den Diagrammdatenbereich für ein finanzielles Wasserfalldiagramm?
+Verwenden Sie die `add`‑Methode der Diagramm‑Serie und übergeben Sie den Zellbereich, der Ihre Werte enthält, z. B. `"B2:B6"`.
 
-**Q: Wie setze ich den Diagrammdatenbereich für ein finanzielles Wasserfalldiagramm?**  
-A: Verwenden Sie die `add`‑Methode der Diagramm‑Serie und übergeben Sie den Zellbereich, der Ihre Werte enthält, z. B. `"B2:B6"`.
+### Kann ich die Arbeitsmappe statt XLSX als PDF exportieren?
+Ja, rufen Sie `workbook.save("WaterfallChart.pdf", SaveFormat.PDF);` auf, um eine PDF‑Version zu erzeugen.
 
-**Q: Kann ich die Arbeitsmappe statt XLSX als PDF exportieren?**  
-A: Ja, rufen Sie `workbook.save("WaterfallChart.pdf", SaveFormat.PDF);` auf, um eine PDF‑Version zu erzeugen.
+### Was tun, wenn ich ein Wasserfalldiagramm mit mehr Kategorien erstellen muss?
+Erweitern Sie den Datenbereich sowohl in der Wertespalte als auch in der Kategoriespalte und passen Sie anschließend die Aufrufe von `add` und `setCategoryData` entsprechend an.
 
-**Q: Was tun, wenn ich ein Wasserfalldiagramm mit mehr Kategorien erstellen muss?**  
-A: Erweitern Sie den Datenbereich sowohl in der Wertespalte als auch in der Kategoriespalte und passen Sie anschließend die Aufrufe von `add` und `setCategoryData` entsprechend an.
+### Gibt es eine Möglichkeit, positive und negative Balken automatisch zu formatieren?
+Durchlaufen Sie die `Series`‑Sammlung und setzen Sie die `FillFormat`‑Farbe basierend auf dem Vorzeichen jedes Wertes; Aspose.Cells ermöglicht die programmgesteuerte Anwendung von bedingter Formatierung.
 
-**Q: Gibt es eine Möglichkeit, positive und negative Balken automatisch zu formatieren?**  
-A: Durchlaufen Sie die `Series`‑Sammlung und setzen Sie die `FillFormat`‑Farbe basierend auf dem Vorzeichen jedes Wertes; Aspose.Cells ermöglicht die programmgesteuerte Anwendung von bedingter Formatierung.
-
-**Q: Unterstützt Aspose.Cells dynamische Datenaktualisierungen für Diagramme?**  
-A: Ja. Nach dem Ändern von Zellwerten speichern Sie die Arbeitsmappe einfach erneut – das Diagramm spiegelt die neuen Daten automatisch wider.
+### Unterstützt Aspose.Cells dynamische Datenaktualisierungen für Diagramme?
+Ja. Nach dem Ändern von Zellwerten speichern Sie die Arbeitsmappe einfach erneut – das Diagramm spiegelt die neuen Daten automatisch wider.
 
 ---
 

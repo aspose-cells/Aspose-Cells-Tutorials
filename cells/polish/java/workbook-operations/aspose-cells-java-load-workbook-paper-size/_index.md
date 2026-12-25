@@ -139,16 +139,21 @@ W tym samouczku nauczyłeś się, jak ładować skoroszyty z katalogu, uzyskiwa�
 Aby lepiej poznać Aspose.Cells, rozważ zanurzenie się w jego obszernej dokumentacji lub eksperymentowanie z bardziej zaawansowanymi funkcjami, takimi jak manipulacja danymi i wykresy. Następnym krokiem może być zintegrowanie tych umiejętności z większą aplikacją lub optymalizacja istniejących przepływów pracy.
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.Cells dla Java?**
-   - Potężna biblioteka umożliwiająca programowe zarządzanie plikami Excel w aplikacjach Java.
-2. **Jak skonfigurować Aspose.Cells w moim projekcie?**
-   - Użyj Maven lub Gradle, aby uwzględnić zależność i odpowiednio skonfigurować projekt.
-3. **Czy mogę używać Aspose.Cells bez zakupu licencji?**
-   - Tak, możesz zacząć od bezpłatnej licencji próbnej, dostępnej na ich stronie internetowej.
-4. **Jak sprawdzić, czy rozmiar papieru arkusza kalkulacyjnego jest automatyczny?**
-   - Użyj `isAutomaticPaperSize()` metoda z `PageSetup` klasa a `Worksheet`.
-5. **Jakie typowe problemy występują podczas korzystania z Aspose.Cells dla Java?**
-   - Nieprawidłowe ścieżki plików, brakujące zależności i nieprawidłowe zarządzanie zasobami.
+
+**Czym jest Aspose.Cells dla Java?**  
+Potężna biblioteka umożliwiająca programowe zarządzanie plikami Excel w aplikacjach Java.
+
+**Jak skonfigurować Aspose.Cells w moim projekcie?**  
+Użyj Maven lub Gradle, aby uwzględnić zależność i odpowiednio skonfigurować projekt.
+
+**Czy mogę używać Aspose.Cells bez zakupu licencji?**  
+Tak, możesz zacząć od bezpłatnej licencji próbnej, dostępnej na ich stronie internetowej.
+
+**Jak sprawdzić, czy rozmiar papieru arkusza kalkulacyjnego jest automatyczny?**  
+Użyj `isAutomaticPaperSize()` metoda z `PageSetup` klasa a `Worksheet`.
+
+**Jakie typowe problemy występują podczas korzystania z Aspose.Cells dla Java?**  
+Nieprawidłowe ścieżki plików, brakujące zależności i nieprawidłowe zarządzanie zasobami.
 
 ## Zasoby
 Więcej informacji znajdziesz w następujących zasobach:

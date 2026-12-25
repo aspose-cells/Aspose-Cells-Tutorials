@@ -119,16 +119,21 @@ Bây giờ bạn đã thành thạo cách thêm Văn bản nghệ thuật Word v
 Sẵn sàng để cải thiện tài liệu Excel của bạn? Hãy khám phá [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/) để có thêm nhiều tính năng nâng cao!
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể tùy chỉnh thêm kiểu Word Art không?**
-   - Trong khi các kiểu tích hợp cung cấp khởi đầu nhanh chóng, Aspose.Cells cho phép tùy chỉnh chi tiết nếu bạn cần.
-2. **Có giới hạn số lượng phần tử Word Art trên mỗi trang không?**
-   - Không có giới hạn cứng nào, nhưng hiệu suất có thể giảm nếu sử dụng quá mức.
-3. **Làm thế nào để cập nhật thư viện Aspose.Cells của tôi?**
-   - Sử dụng lệnh NuGet hoặc tải xuống phiên bản mới nhất từ [Trang phát hành của Aspose](https://releases.aspose.com/cells/net/).
-4. **Có thể sử dụng Word Art trong Excel Online không?**
-   - Có, miễn là bạn lưu nó ở định dạng tương thích như .xlsx.
-5. **Điều gì xảy ra nếu tôi không có giấy phép sử dụng Aspose.Cells?**
-   - Thư viện vẫn hoạt động nhưng có một số hạn chế, chẳng hạn như hình mờ và hạn chế một số tính năng.
+
+**Tôi có thể tùy chỉnh thêm kiểu Word Art không?**  
+Trong khi các kiểu tích hợp cung cấp khởi đầu nhanh chóng, Aspose.Cells cho phép tùy chỉnh chi tiết nếu bạn cần.
+
+**Có giới hạn số lượng phần tử Word Art trên mỗi trang không?**  
+Không có giới hạn cứng nào, nhưng hiệu suất có thể giảm nếu sử dụng quá mức.
+
+**Làm thế nào để cập nhật thư viện Aspose.Cells của tôi?**  
+Sử dụng lệnh NuGet hoặc tải xuống phiên bản mới nhất từ [Trang phát hành của Aspose](https://releases.aspose.com/cells/net/).
+
+**Có thể sử dụng Word Art trong Excel Online không?**  
+Có, miễn là bạn lưu nó ở định dạng tương thích như .xlsx.
+
+**Điều gì xảy ra nếu tôi không có giấy phép sử dụng Aspose.Cells?**  
+Thư viện vẫn hoạt động nhưng có một số hạn chế, chẳng hạn như hình mờ và hạn chế một số tính năng.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/)

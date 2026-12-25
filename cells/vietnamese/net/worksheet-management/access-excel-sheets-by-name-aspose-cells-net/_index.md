@@ -129,16 +129,21 @@ Khám phá các tính năng bổ sung của Aspose.Cells như tạo biểu đồ
 **Hãy thử thực hiện các giải pháp này ngay hôm nay** và xem cách chúng có thể chuyển đổi khả năng xử lý Excel của bạn trong .NET!
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Cells dành cho .NET là gì?**
-   - Đây là thư viện cho phép các nhà phát triển làm việc với các tệp Excel theo cách lập trình trong các ứng dụng .NET.
-2. **Làm thế nào để cài đặt Aspose.Cells?**
-   - Sử dụng .NET CLI hoặc Package Manager như được hiển thị trong phần thiết lập ở trên.
-3. **Tôi có thể sử dụng phương pháp này với các trang tính được bảo vệ bằng mật khẩu không?**
-   - Có, nhưng bạn sẽ cần mở khóa trang tính bằng các phương pháp bổ sung do Aspose.Cells cung cấp.
-4. **Nếu tên bảng tính của tôi chứa khoảng trắng thì sao?**
-   - Đặt tên trang tính trong dấu ngoặc kép khi truy cập trang tính đó: `workbook.Worksheets["Sheet Name"]`.
-5. **Có giới hạn số lượng bài tập mà tôi có thể truy cập theo cách này không?**
-   - Không có giới hạn cố hữu, nhưng hiệu suất có thể bị ảnh hưởng với các tệp rất lớn hoặc nhiều trang tính.
+
+**Aspose.Cells dành cho .NET là gì?**  
+Đây là thư viện cho phép các nhà phát triển làm việc với các tệp Excel theo cách lập trình trong các ứng dụng .NET.
+
+**Làm thế nào để cài đặt Aspose.Cells?**  
+Sử dụng .NET CLI hoặc Package Manager như được hiển thị trong phần thiết lập ở trên.
+
+**Tôi có thể sử dụng phương pháp này với các trang tính được bảo vệ bằng mật khẩu không?**  
+Có, nhưng bạn sẽ cần mở khóa trang tính bằng các phương pháp bổ sung do Aspose.Cells cung cấp.
+
+**Nếu tên bảng tính của tôi chứa khoảng trắng thì sao?**  
+Đặt tên trang tính trong dấu ngoặc kép khi truy cập trang tính đó: `workbook.Worksheets["Sheet Name"]`.
+
+**Có giới hạn số lượng bài tập mà tôi có thể truy cập theo cách này không?**  
+Không có giới hạn cố hữu, nhưng hiệu suất có thể bị ảnh hưởng với các tệp rất lớn hoặc nhiều trang tính.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/cells/net/)

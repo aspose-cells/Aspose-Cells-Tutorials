@@ -120,16 +120,21 @@ Teraz wiesz, jak ukrywać arkusze kalkulacyjne w plikach Excela za pomocą Aspos
 - Zapoznaj się z dokumentacją Aspose.Cells, aby odkryć większy potencjał.
 
 ## Sekcja FAQ
-1. **Jak zainstalować Aspose.Cells dla Java?**
-   - Użyj Maven lub Gradle, aby dodać zależności, lub pobierz plik JAR z [Pobieranie Aspose](https://releases.aspose.com/cells/java/).
-2. **Czy mogę ukryć wiele arkuszy kalkulacyjnych jednocześnie?**
-   - Tak, przejdź przez pętlę `WorksheetCollection` i zastosuj `setVisible(false)` do każdego.
-3. **W jakich formatach mogę zapisać skoroszyt?**
-   - Aspose.Cells obsługuje różne formaty, takie jak XLSX, PDF, CSV itp.
-4. **Czy potrzebuję licencji na wszystkie funkcje?**
-   - Bezpłatna wersja próbna lub licencja tymczasowa umożliwiają dostęp do większości funkcji. Jednak niektóre zaawansowane funkcje wymagają płatnej licencji.
-5. **Jak mogę rozwiązać problemy z ładowaniem skoroszytu?**
-   - Upewnij się, że ścieżka do pliku jest poprawna i dostępna. Sprawdź uprawnienia odczytu w swoim systemie.
+
+**Jak zainstalować Aspose.Cells dla Java?**  
+Użyj Maven lub Gradle, aby dodać zależności, lub pobierz plik JAR z [Pobieranie Aspose](https://releases.aspose.com/cells/java/).
+
+**Czy mogę ukryć wiele arkuszy kalkulacyjnych jednocześnie?**  
+Tak, przejdź przez pętlę `WorksheetCollection` i zastosuj `setVisible(false)` do każdego.
+
+**W jakich formatach mogę zapisać skoroszyt?**  
+Aspose.Cells obsługuje różne formaty, takie jak XLSX, PDF, CSV itp.
+
+**Czy potrzebuję licencji na wszystkie funkcje?**  
+Bezpłatna wersja próbna lub licencja tymczasowa umożliwiają dostęp do większości funkcji. Jednak niektóre zaawansowane funkcje wymagają płatnej licencji.
+
+**Jak mogę rozwiązać problemy z ładowaniem skoroszytu?**  
+Upewnij się, że ścieżka do pliku jest poprawna i dostępna. Sprawdź uprawnienia odczytu w swoim systemie.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/java/)

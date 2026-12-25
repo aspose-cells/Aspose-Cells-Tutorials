@@ -155,16 +155,21 @@ Abordamos os fundamentos para criar um gráfico de bolhas usando o Aspose.Cells 
 - Integre essa funcionalidade em projetos C# maiores ou sistemas de relatórios automatizados.
 
 ## Seção de perguntas frequentes
-1. **O que é um gráfico de bolhas?**
-   - Um gráfico de bolhas exibe três dimensões de dados, usando o eixo X para uma variável, o eixo Y para outra e o tamanho das bolhas para representar uma terceira dimensão.
-2. **Posso usar o Aspose.Cells sem uma licença?**
-   - Sim, você pode usá-lo em modo de teste com algumas limitações. Para funcionalidade completa, considere obter uma licença temporária ou comprada.
-3. **Como faço para alterar as cores das bolhas?**
-   - As cores das bolhas podem ser personalizadas usando o `chart.NSeries[0].Area.ForegroundColor` propriedade dentro de Aspose.Cells.
-4. **O Aspose.Cells é compatível com todas as plataformas?**
-   - O Aspose.Cells para .NET oferece suporte a ambientes Windows, Linux e macOS onde o .NET está disponível.
-5. **Posso exportar gráficos para outros formatos?**
-   - Sim, o Aspose.Cells permite exportar gráficos em vários formatos de imagem, como PNG ou JPEG, usando o `chart.ToImage()` método.
+
+**O que é um gráfico de bolhas?**  
+Um gráfico de bolhas exibe três dimensões de dados, usando o eixo X para uma variável, o eixo Y para outra e o tamanho das bolhas para representar uma terceira dimensão.
+
+**Posso usar o Aspose.Cells sem uma licença?**  
+Sim, você pode usá-lo em modo de teste com algumas limitações. Para funcionalidade completa, considere obter uma licença temporária ou comprada.
+
+**Como faço para alterar as cores das bolhas?**  
+As cores das bolhas podem ser personalizadas usando o `chart.NSeries[0].Area.ForegroundColor` propriedade dentro de Aspose.Cells.
+
+**O Aspose.Cells é compatível com todas as plataformas?**  
+O Aspose.Cells para .NET oferece suporte a ambientes Windows, Linux e macOS onde o .NET está disponível.
+
+**Posso exportar gráficos para outros formatos?**  
+Sim, o Aspose.Cells permite exportar gráficos em vários formatos de imagem, como PNG ou JPEG, usando o `chart.ToImage()` método.
 
 ## Recursos
 - [Documentação do Aspose.Cells](https://reference.aspose.com/cells/net/)

@@ -155,20 +155,20 @@ Ez az oktatóanyag egy egyéni számítási motor .NET-ben történő megvalós�
 
 ## GYIK szekció
 
-1. **Hogyan telepíthetem az Aspose.Cells for .NET-et?**
-   - Használja a .NET CLI-t vagy a csomagkezelőt a Beállítás részben leírtak szerint.
+**Hogyan telepíthetem az Aspose.Cells for .NET-et?**  
+Használja a .NET CLI-t vagy a csomagkezelőt a Beállítás részben leírtak szerint.
 
-2. **Használhatom az Aspose.Cells ingyenes próbaverzióját?**
-   - Igen, töltsd le és fedezd fel a korlátozott funkciókat egy ingyenes próbaverzióval.
+**Használhatom az Aspose.Cells ingyenes próbaverzióját?**  
+Igen, töltsd le és fedezd fel a korlátozott funkciókat egy ingyenes próbaverzióval.
 
-3. **Mi az `CalcModeType.Manual` mire használják?**
-   - Manuális számítási módba állítja a munkafüzetet, lehetővé téve a képletek újraszámításának vezérlését.
+**Mi az `CalcModeType.Manual` mire használják?**  
+Manuális számítási módba állítja a munkafüzetet, lehetővé téve a képletek újraszámításának vezérlését.
 
-4. **Hogyan menthetem el a munkafüzetemet különböző formátumokban?**
-   - Használd a `Save` a Workbook osztály metódusát, és adja meg a kívánt fájlformátumot.
+**Hogyan menthetem el a munkafüzetemet különböző formátumokban?**  
+Használd a `Save` a Workbook osztály metódusát, és adja meg a kívánt fájlformátumot.
 
-5. **Integrálható ez a funkció más .NET alkalmazásokkal?**
-   - Abszolút! Az Aspose.Cells bármilyen alkalmazásba beépíthető, amely támogatja a .NET könyvtárakat.
+**Integrálható ez a funkció más .NET alkalmazásokkal?**  
+Abszolút! Az Aspose.Cells bármilyen alkalmazásba beépíthető, amely támogatja a .NET könyvtárakat.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

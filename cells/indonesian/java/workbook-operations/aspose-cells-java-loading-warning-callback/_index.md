@@ -120,16 +120,21 @@ Dengan mengikuti tutorial ini, Anda telah mempelajari cara menyiapkan dan menggu
 - Jelajahi fitur Aspose.Cells lainnya seperti pemformatan atau manipulasi bagan.
 
 ## GYIK szekció
-1. **Apa itu panggilan balik peringatan di Aspose.Cells?**
-   - Ini adalah mekanisme untuk menangkap dan menangani peringatan yang terjadi selama pemuatan file Excel.
-2. **Dapatkah saya menggunakan Aspose.Cells untuk Java tanpa harus segera membeli lisensi?**
-   - Ya, Anda dapat memulai dengan uji coba gratis.
-3. **Bagaimana cara mengatur opsi pemuatan di proyek saya?**
-   - Használat `LoadOptions` dan atur konfigurasi yang Anda inginkan sebelum memuat buku kerja.
-4. **Apa saja peringatan umum yang tertangkap oleh panggilan balik peringatan?**
-   - Nama yang ditentukan ganda, format data yang salah, dll.
-5. **Apakah Aspose.Cells kompatibel dengan semua IDE Java?**
-   - Ya, ini terintegrasi secara mulus dengan sebagian besar lingkungan pengembangan Java populer seperti IntelliJ IDEA dan Eclipse.
+
+**Apa itu panggilan balik peringatan di Aspose.Cells?**  
+Ini adalah mekanisme untuk menangkap dan menangani peringatan yang terjadi selama pemuatan file Excel.
+
+**Dapatkah saya menggunakan Aspose.Cells untuk Java tanpa harus segera membeli lisensi?**  
+Ya, Anda dapat memulai dengan uji coba gratis.
+
+**Bagaimana cara mengatur opsi pemuatan di proyek saya?**  
+Használat `LoadOptions` dan atur konfigurasi yang Anda inginkan sebelum memuat buku kerja.
+
+**Apa saja peringatan umum yang tertangkap oleh panggilan balik peringatan?**  
+Nama yang ditentukan ganda, format data yang salah, dll.
+
+**Apakah Aspose.Cells kompatibel dengan semua IDE Java?**  
+Ya, ini terintegrasi secara mulus dengan sebagian besar lingkungan pengembangan Java populer seperti IntelliJ IDEA dan Eclipse.
 
 ## Erőforrás
 - **Dokumentáció**: [Referensi Aspose.Cells untuk Java](https://reference.aspose.com/cells/java/)

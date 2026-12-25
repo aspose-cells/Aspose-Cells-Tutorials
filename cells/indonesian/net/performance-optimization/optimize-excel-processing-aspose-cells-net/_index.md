@@ -134,20 +134,20 @@ Siap untuk membawa kemampuan pemrosesan Excel Anda ke tingkat berikutnya? Cobala
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells .NET-hez?**
-   - Pustaka yang canggih untuk mengelola dan memanipulasi berkas Excel dalam aplikasi .NET.
+**Mi az Aspose.Cells .NET-hez?**  
+Pustaka yang canggih untuk mengelola dan memanipulasi berkas Excel dalam aplikasi .NET.
 
-2. **Hogyan kezdjem el az Aspose.Cells használatát?**
-   - Instal melalui NuGet Package Manager atau .NET CLI, seperti yang ditunjukkan di atas.
+**Hogyan kezdjem el az Aspose.Cells használatát?**  
+Instal melalui NuGet Package Manager atau .NET CLI, seperti yang ditunjukkan di atas.
 
-3. **Bisakah saya menghitung rumus tanpa mengaktifkan rantai perhitungan?**
-   - Ya, menonaktifkannya dapat mengoptimalkan kinerja untuk kasus penggunaan tertentu.
+**Bisakah saya menghitung rumus tanpa mengaktifkan rantai perhitungan?**  
+Ya, menonaktifkannya dapat mengoptimalkan kinerja untuk kasus penggunaan tertentu.
 
-4. **Apa saja praktik terbaik untuk menggunakan Aspose.Cells?**
-   - Optimalkan perhitungan rumus dan kelola penggunaan memori secara efektif.
+**Apa saja praktik terbaik untuk menggunakan Aspose.Cells?**  
+Optimalkan perhitungan rumus dan kelola penggunaan memori secara efektif.
 
-5. **Hol találok további forrásokat az Aspose.Cells-szel kapcsolatban?**
-   - Látogatás [Aspose dokumentáció](https://reference.aspose.com/cells/net/) átfogó útmutatókért és példákért.
+**Hol találok további forrásokat az Aspose.Cells-szel kapcsolatban?**  
+Látogatás [Aspose dokumentáció](https://reference.aspose.com/cells/net/) átfogó útmutatókért és példákért.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/net/)

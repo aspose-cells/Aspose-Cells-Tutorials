@@ -105,16 +105,22 @@ You now understand how to load, configure, and save Excel workbooks as CSV files
 **Next Steps:**
 Explore further features of Aspose.Cells such as data manipulation and advanced formatting to enhance functionality.
 ## FAQ Section
-1. **How do I handle large files with Aspose.Cells?**
-   - Use streaming APIs and optimize memory usage by disposing resources promptly.
-2. **Can I use Aspose.Cells without a license for production?**
-   - A commercial license is required for production; start with a trial to explore capabilities.
-3. **How do I handle different CSV delimiters?**
-   - Configure `TxtSaveOptions` using methods like `setSeparator(';')`.
-4. **What if my workbook contains formulas?**
-   - Aspose.Cells will compute and export formula results when saving to text formats.
-5. **Can I customize cell formatting during conversion?**
-   - Yes, explore additional options within Aspose.Cells for styling and data presentation.
+
+**How do I handle large files with Aspose.Cells?**  
+Use streaming APIs and optimize memory usage by disposing resources promptly.
+
+**Can I use Aspose.Cells without a license for production?**  
+A commercial license is required for production; start with a trial to explore capabilities.
+
+**How do I handle different CSV delimiters?**  
+Configure `TxtSaveOptions` using methods like `setSeparator(';')`.
+
+**What if my workbook contains formulas?**  
+Aspose.Cells will compute and export formula results when saving to text formats.
+
+**Can I customize cell formatting during conversion?**  
+Yes, explore additional options within Aspose.Cells for styling and data presentation.
+
 ## Resources
 - [Aspose.Cells Documentation](https://reference.aspose.com/cells/java/)
 - [Download Aspose.Cells](https://releases.aspose.com/cells/java/)

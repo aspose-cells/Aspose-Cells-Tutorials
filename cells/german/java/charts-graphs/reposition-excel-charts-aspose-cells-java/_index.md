@@ -152,16 +152,21 @@ In diesem Tutorial haben wir gezeigt, wie Sie Diagramme in einer Excel-Arbeitsma
 **Nächste Schritte:** Experimentieren Sie mit anderen Diagrammbearbeitungsfunktionen von Aspose.Cells oder erkunden Sie die Möglichkeiten in verschiedenen Szenarien, beispielsweise bei der Handhabung mehrerer Blätter oder der Automatisierung ganzer Arbeitsabläufe.
 
 ## FAQ-Bereich
-1. **Wie installiere ich Aspose.Cells für Nicht-Maven/Gradle-Projekte?**
-   - Laden Sie die JAR-Datei herunter von [Aspose Downloads](https://releases.aspose.com/cells/java/) und fügen Sie es manuell zum Build-Pfad Ihres Projekts hinzu.
-2. **Kann ich mehrere Diagramme in einer Arbeitsmappe neu positionieren?**
-   - Ja, iterieren über `worksheet.getCharts()` um auf jedes Diagramm einzeln zuzugreifen und es zu ändern.
-3. **Was ist, wenn meine Excel-Datei passwortgeschützt ist?**
-   - Verwenden Sie die Entschlüsselungsfunktionen von Aspose.Cells, um die Datei vor dem Laden zu entsperren.
-4. **Gibt es Unterstützung für andere Dateiformate wie CSV oder XLSX?**
-   - Ja, Aspose.Cells unterstützt verschiedene Dateiformate. Stellen Sie sicher, dass Sie für jeden Typ die richtigen Ladeoptionen verwenden.
-5. **Wo finde ich fortgeschrittenere Techniken zur Diagrammmanipulation?**
-   - Kasse [Die umfassende Dokumentation von Aspose](https://reference.aspose.com/cells/java/) und erkunden Sie ihre Community-Foren für weitere Einblicke.
+
+**Wie installiere ich Aspose.Cells für Nicht-Maven/Gradle-Projekte?**  
+Laden Sie die JAR-Datei herunter von [Aspose Downloads](https://releases.aspose.com/cells/java/) und fügen Sie es manuell zum Build-Pfad Ihres Projekts hinzu.
+
+**Kann ich mehrere Diagramme in einer Arbeitsmappe neu positionieren?**  
+Ja, iterieren über `worksheet.getCharts()` um auf jedes Diagramm einzeln zuzugreifen und es zu ändern.
+
+**Was ist, wenn meine Excel-Datei passwortgeschützt ist?**  
+Verwenden Sie die Entschlüsselungsfunktionen von Aspose.Cells, um die Datei vor dem Laden zu entsperren.
+
+**Gibt es Unterstützung für andere Dateiformate wie CSV oder XLSX?**  
+Ja, Aspose.Cells unterstützt verschiedene Dateiformate. Stellen Sie sicher, dass Sie für jeden Typ die richtigen Ladeoptionen verwenden.
+
+**Wo finde ich fortgeschrittenere Techniken zur Diagrammmanipulation?**  
+Kasse [Die umfassende Dokumentation von Aspose](https://reference.aspose.com/cells/java/) und erkunden Sie ihre Community-Foren für weitere Einblicke.
 
 ## Ressourcen
 - **Dokumentation**: Entdecken Sie ausführliche Anleitungen unter [Aspose-Dokumentation](https://reference.aspose.com/cells/java/).

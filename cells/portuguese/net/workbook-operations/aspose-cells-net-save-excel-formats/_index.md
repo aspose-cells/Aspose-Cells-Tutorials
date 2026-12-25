@@ -158,20 +158,20 @@ Pronto para implementar esta solução? Experimente hoje mesmo e veja como o Asp
 
 ## Seção de perguntas frequentes
 
-1. **Qual é o principal benefício de usar o Aspose.Cells para .NET?**
-   - Ele fornece suporte robusto para vários formatos de arquivo, tornando-o ideal para compartilhamento de dados entre plataformas.
+**Qual é o principal benefício de usar o Aspose.Cells para .NET?**  
+Ele fornece suporte robusto para vários formatos de arquivo, tornando-o ideal para compartilhamento de dados entre plataformas.
 
-2. **Como lidar com pastas de trabalho grandes sem problemas de desempenho?**
-   - Otimize o uso de memória descartando objetos e processando arquivos em lotes.
+**Como lidar com pastas de trabalho grandes sem problemas de desempenho?**  
+Otimize o uso de memória descartando objetos e processando arquivos em lotes.
 
-3. **O Aspose.Cells pode converter arquivos do Excel para formatos de imagem?**
-   - Sim, ele suporta conversão para vários formatos de imagem, como PNG e JPEG.
+**O Aspose.Cells pode converter arquivos do Excel para formatos de imagem?**  
+Sim, ele suporta conversão para vários formatos de imagem, como PNG e JPEG.
 
-4. **Existe uma maneira de automatizar o salvamento de arquivos em diferentes formatos?**
-   - Você pode criar um script para o processo usando C# para converter arquivos em lote programaticamente.
+**Existe uma maneira de automatizar o salvamento de arquivos em diferentes formatos?**  
+Você pode criar um script para o processo usando C# para converter arquivos em lote programaticamente.
 
-5. **O que devo fazer se minha licença expirar durante o desenvolvimento?**
-   - Solicite uma licença temporária para continuar os testes sem interrupções.
+**O que devo fazer se minha licença expirar durante o desenvolvimento?**  
+Solicite uma licença temporária para continuar os testes sem interrupções.
 
 ## Recursos
 - [Documentação do Aspose.Cells](https://reference.aspose.com/cells/net/)

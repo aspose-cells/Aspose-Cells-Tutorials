@@ -156,20 +156,20 @@ Probeer het eens uit en ontdek hoe aangepaste consolidatienamen uw gegevensverwe
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Cells?**  
-   Aspose.Cells is een krachtige bibliotheek waarmee ontwikkelaars programmatisch met Excel-bestanden kunnen werken zonder dat Microsoft Office geïnstalleerd hoeft te worden.
+**Wat is Aspose.Cells?**  
+Aspose.Cells is een krachtige bibliotheek waarmee ontwikkelaars programmatisch met Excel-bestanden kunnen werken zonder dat Microsoft Office geïnstalleerd hoeft te worden.
 
-2. **Kan ik andere functienamen aanpassen?**  
-   Ja, u kunt de `GlobalizationSettings` klasse verder aanpassen om indien nodig extra functies aan te passen.
+**Kan ik andere functienamen aanpassen?**  
+Ja, u kunt de `GlobalizationSettings` klasse verder aanpassen om indien nodig extra functies aan te passen.
 
-3. **Hoe ga ik efficiënt om met grote datasets?**  
-   Houd het geheugengebruik in de gaten en pas de JVM-instellingen aan voor optimale prestaties bij het verwerken van grote Excel-bestanden.
+**Hoe ga ik efficiënt om met grote datasets?**  
+Houd het geheugengebruik in de gaten en pas de JVM-instellingen aan voor optimale prestaties bij het verwerken van grote Excel-bestanden.
 
-4. **Is er een limiet aan het aanpassen van namen in Aspose.Cells?**  
-   Aanpassingen zijn onderworpen aan de beschikbare methoden binnen `GlobalizationSettings`Controleer altijd de nieuwste documentatie voor updates.
+**Is er een limiet aan het aanpassen van namen in Aspose.Cells?**  
+Aanpassingen zijn onderworpen aan de beschikbare methoden binnen `GlobalizationSettings`Controleer altijd de nieuwste documentatie voor updates.
 
-5. **Wat als mijn licentie niet onmiddellijk van toepassing is?**  
-   Zorg ervoor dat uw licentiebestand zich op de juiste locatie bevindt en toegankelijk is voor de runtime-omgeving van uw toepassing.
+**Wat als mijn licentie niet onmiddellijk van toepassing is?**  
+Zorg ervoor dat uw licentiebestand zich op de juiste locatie bevindt en toegankelijk is voor de runtime-omgeving van uw toepassing.
 
 ## Bronnen
 

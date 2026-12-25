@@ -146,20 +146,20 @@ Hãy thử triển khai các giải pháp này để xem chúng có thể hợp 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để cài đặt Aspose.Cells cho .NET?**
-   - Cài đặt thông qua .NET CLI hoặc Package Manager như đã mô tả trước đó.
+**Làm thế nào để cài đặt Aspose.Cells cho .NET?**  
+Cài đặt thông qua .NET CLI hoặc Package Manager như đã mô tả trước đó.
 
-2. **Tôi có thể sử dụng Aspose.Cells mà không cần giấy phép không?**
-   - Có, nhưng có giới hạn. Hãy lấy bản dùng thử hoặc giấy phép tạm thời để mở khóa đầy đủ tính năng.
+**Tôi có thể sử dụng Aspose.Cells mà không cần giấy phép không?**  
+Có, nhưng có giới hạn. Hãy lấy bản dùng thử hoặc giấy phép tạm thời để mở khóa đầy đủ tính năng.
 
-3. **Những lỗi thường gặp khi truy cập thuộc tính là gì?**
-   - Các vấn đề thường gặp bao gồm đường dẫn tệp không đúng và tên thuộc tính không tồn tại. Đảm bảo thiết lập của bạn là chính xác trước khi chạy mã.
+**Những lỗi thường gặp khi truy cập thuộc tính là gì?**  
+Các vấn đề thường gặp bao gồm đường dẫn tệp không đúng và tên thuộc tính không tồn tại. Đảm bảo thiết lập của bạn là chính xác trước khi chạy mã.
 
-4. **Làm thế nào tôi có thể tích hợp Aspose.Cells với các hệ thống khác?**
-   - Nó hỗ trợ tích hợp thông qua API, cho phép bạn kết nối với cơ sở dữ liệu hoặc dịch vụ web một cách liền mạch.
+**Làm thế nào tôi có thể tích hợp Aspose.Cells với các hệ thống khác?**  
+Nó hỗ trợ tích hợp thông qua API, cho phép bạn kết nối với cơ sở dữ liệu hoặc dịch vụ web một cách liền mạch.
 
-5. **Có phải sẽ mất hiệu suất khi truy cập thường xuyên vào các thuộc tính tùy chỉnh không?**
-   - Truy cập hàng loạt các thuộc tính tùy chỉnh có thể ảnh hưởng đến hiệu suất; hãy tối ưu hóa bằng cách đọc một lần và lưu trữ kết quả vào bộ nhớ đệm nếu có thể.
+**Có phải sẽ mất hiệu suất khi truy cập thường xuyên vào các thuộc tính tùy chỉnh không?**  
+Truy cập hàng loạt các thuộc tính tùy chỉnh có thể ảnh hưởng đến hiệu suất; hãy tối ưu hóa bằng cách đọc một lần và lưu trữ kết quả vào bộ nhớ đệm nếu có thể.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/)

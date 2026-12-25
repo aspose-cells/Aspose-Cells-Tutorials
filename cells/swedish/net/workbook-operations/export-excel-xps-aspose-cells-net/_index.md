@@ -176,20 +176,20 @@ Genom den här guiden har du lärt dig hur du effektivt använder Aspose.Cells f
 
 ## FAQ-sektion
 
-1. **Vad är skillnaden mellan XPS och PDF?**
-   - Båda är dokumentformat med fast layout, men XPS är mer anpassat till Windows utskriftsarkitektur.
+**Vad är skillnaden mellan XPS och PDF?**  
+Båda är dokumentformat med fast layout, men XPS är mer anpassat till Windows utskriftsarkitektur.
 
-2. **Kan jag konvertera Excel till andra bildformat med hjälp av Aspose.Cells?**
-   - Ja, du kan konfigurera `ImageOrPrintOptions` att spara i olika bildformat som PNG eller JPEG.
+**Kan jag konvertera Excel till andra bildformat med hjälp av Aspose.Cells?**  
+Ja, du kan konfigurera `ImageOrPrintOptions` att spara i olika bildformat som PNG eller JPEG.
 
-3. **Hur hanterar jag licensiering för storskaliga applikationer?**
-   - För företagsanvändning, överväg att köpa en kommersiell licens från [Aspose](https://purchase.aspose.com/buy).
+**Hur hanterar jag licensiering för storskaliga applikationer?**  
+För företagsanvändning, överväg att köpa en kommersiell licens från [Aspose](https://purchase.aspose.com/buy).
 
-4. **Finns det några begränsningar vid rendering av stora arbetsböcker?**
-   - Att rendera mycket stora arbetsböcker kan kräva optimeringar för att hantera minnesanvändningen effektivt.
+**Finns det några begränsningar vid rendering av stora arbetsböcker?**  
+Att rendera mycket stora arbetsböcker kan kräva optimeringar för att hantera minnesanvändningen effektivt.
 
-5. **Hur kan jag felsöka problem med Aspose.Cells?**
-   - Konsultera den omfattande dokumentationen eller kontakta [Aspose community forum](https://forum.aspose.com/c/cells/9) för stöd.
+**Hur kan jag felsöka problem med Aspose.Cells?**  
+Konsultera den omfattande dokumentationen eller kontakta [Aspose community forum](https://forum.aspose.com/c/cells/9) för stöd.
 
 ## Resurser
 

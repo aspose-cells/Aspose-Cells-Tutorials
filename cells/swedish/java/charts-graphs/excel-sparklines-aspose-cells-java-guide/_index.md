@@ -139,16 +139,21 @@ Genom att följa den här guiden har du lärt dig att utnyttja kraften i Aspose.
 **Nästa steg**Experimentera med olika konfigurationer, utforska ytterligare Aspose.Cells-funktioner och överväg att integrera den här lösningen i större arbetsflöden.
 
 ## FAQ-sektion
-1. **Vad är en miniatyrgrafik i Excel?**
-   - Miniatyrdiagram är små diagram i en cell som visar datatrender med en snabb blick.
-2. **Kan jag använda Aspose.Cells för Java utan licens?**
-   - Ja, men med begränsningar. En gratis provperiod eller tillfällig licens ger tillfälligt full funktionalitet.
-3. **Hur uppdaterar jag miniatyrdiagrammets intervall i en befintlig arbetsbok?**
-   - Åtkomst till `SparklineGroup` och modifiera dataintervallen med metoder som `add`.
-4. **Vilka är några vanliga problem när man startar med Aspose.Cells för Java?**
-   - Se till att alla beroenden är korrekt konfigurerade och att sökvägarna till filerna är korrekta.
-5. **Var kan jag hitta fler resurser om Aspose.Cells för Java?**
-   - Besök [officiell dokumentation](https://reference.aspose.com/cells/java/) och kolla in communityforum för support.
+
+**Vad är en miniatyrgrafik i Excel?**  
+Miniatyrdiagram är små diagram i en cell som visar datatrender med en snabb blick.
+
+**Kan jag använda Aspose.Cells för Java utan licens?**  
+Ja, men med begränsningar. En gratis provperiod eller tillfällig licens ger tillfälligt full funktionalitet.
+
+**Hur uppdaterar jag miniatyrdiagrammets intervall i en befintlig arbetsbok?**  
+Åtkomst till `SparklineGroup` och modifiera dataintervallen med metoder som `add`.
+
+**Vilka är några vanliga problem när man startar med Aspose.Cells för Java?**  
+Se till att alla beroenden är korrekt konfigurerade och att sökvägarna till filerna är korrekta.
+
+**Var kan jag hitta fler resurser om Aspose.Cells för Java?**  
+Besök [officiell dokumentation](https://reference.aspose.com/cells/java/) och kolla in communityforum för support.
 
 ## Resurser
 - Dokumentation: [Aspose.Cells för Java-dokument](https://reference.aspose.com/cells/java/)

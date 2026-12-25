@@ -163,20 +163,20 @@ Volgende stappen? Experimenteer met verschillende lijnconfiguraties en integreer
 
 ## FAQ-sectie
 
-1. **Kan ik de kleur van de pijlpunten veranderen?**
-   - Ja, u kunt zowel de lijn- als de pijlpuntkleuren aanpassen door in te stellen `SolidFill.Color`.
+**Kan ik de kleur van de pijlpunten veranderen?**  
+Ja, u kunt zowel de lijn- als de pijlpuntkleuren aanpassen door in te stellen `SolidFill.Color`.
 
-2. **Hoe voeg ik meerdere lijnen met verschillende pijlpunten toe?**
-   - Voeg elke regel toe met behulp van de `worksheet.Shapes.AddLine` methode, waarbij pijlpunten individueel worden geconfigureerd.
+**Hoe voeg ik meerdere lijnen met verschillende pijlpunten toe?**  
+Voeg elke regel toe met behulp van de `worksheet.Shapes.AddLine` methode, waarbij pijlpunten individueel worden geconfigureerd.
 
-3. **Wat zijn de beste werkwijzen voor geheugenbeheer in .NET bij gebruik van Aspose.Cells?**
-   - Gooi objecten weg en gebruik efficiënte bestandsbewerkingen om het gebruik van bronnen te minimaliseren.
+**Wat zijn de beste werkwijzen voor geheugenbeheer in .NET bij gebruik van Aspose.Cells?**  
+Gooi objecten weg en gebruik efficiënte bestandsbewerkingen om het gebruik van bronnen te minimaliseren.
 
-4. **Is het mogelijk om naast lijnen ook andere vormen toe te voegen?**
-   - Absoluut! Aspose.Cells ondersteunt een breed scala aan vormen, waaronder rechthoeken, ellipsen, enzovoort.
+**Is het mogelijk om naast lijnen ook andere vormen toe te voegen?**  
+Absoluut! Aspose.Cells ondersteunt een breed scala aan vormen, waaronder rechthoeken, ellipsen, enzovoort.
 
-5. **Hoe kan ik een tijdelijke licentie verkrijgen voor evaluatiedoeleinden?**
-   - Bezoek de [Aspose-site](https://purchase.aspose.com/temporary-license/) om een tijdelijke vergunning aan te vragen.
+**Hoe kan ik een tijdelijke licentie verkrijgen voor evaluatiedoeleinden?**  
+Bezoek de [Aspose-site](https://purchase.aspose.com/temporary-license/) om een tijdelijke vergunning aan te vragen.
 
 ## Bronnen
 

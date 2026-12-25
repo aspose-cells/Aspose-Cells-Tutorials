@@ -144,16 +144,21 @@ Grattis! Du har lärt dig hur du anger kommentarer på Excel-listobjekt med Aspo
 **Nästa steg:** Försök att implementera dessa funktioner i dina projekt för att effektivisera datahanteringsprocesser.
 
 ## FAQ-sektion
-1. **Hur ansöker jag om en licens för Aspose.Cells?**
-   - Ladda ner licensfilen och använd `License` klass som visats tidigare.
-2. **Kan jag ange kommentarer på flera listobjekt samtidigt?**
-   - Ja, iterera över alla listobjekt i ditt kalkylblad med hjälp av en loop.
-3. **Vilka är vanliga problem när man skriver kommentarer?**
-   - Se till att arbetsboken inte är skrivskyddad och kontrollera om det finns giltiga datakataloger.
-4. **Är Aspose.Cells kompatibelt med andra Java-ramverk?**
-   - Absolut! Det integreras bra med Maven, Gradle och olika IDE:er.
-5. **Hur hanterar jag stora datamängder effektivt?**
-   - Använd batchbehandling och hantera minnesinställningar på lämpligt sätt.
+
+**Hur ansöker jag om en licens för Aspose.Cells?**  
+Ladda ner licensfilen och använd `License` klass som visats tidigare.
+
+**Kan jag ange kommentarer på flera listobjekt samtidigt?**  
+Ja, iterera över alla listobjekt i ditt kalkylblad med hjälp av en loop.
+
+**Vilka är vanliga problem när man skriver kommentarer?**  
+Se till att arbetsboken inte är skrivskyddad och kontrollera om det finns giltiga datakataloger.
+
+**Är Aspose.Cells kompatibelt med andra Java-ramverk?**  
+Absolut! Det integreras bra med Maven, Gradle och olika IDE:er.
+
+**Hur hanterar jag stora datamängder effektivt?**  
+Använd batchbehandling och hantera minnesinställningar på lämpligt sätt.
 
 ## Resurser
 - [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/java/)

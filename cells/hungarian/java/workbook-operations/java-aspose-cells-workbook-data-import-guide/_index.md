@@ -167,16 +167,21 @@ Az útmutató követésével most már rendelkezik azokkal az eszközökkel, ame
 Fedezze fel a lehetőségeket további kísérletezéssel különböző adatszerkezetekkel, vagy integrálja az Aspose.Cells-t nagyobb projektekbe a funkcionalitás bővítése érdekében.
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells?**  
-   Egy hatékony könyvtár Excel fájlok programozott kezeléséhez, ideális Java fejlesztők számára.
-2. **Hogyan kezeljem hatékonyan a nagy adathalmazokat?**  
-   Használja a memóriakezelés legjobb gyakorlatait, és használja ki az Aspose.Cells hatékony adatkezelési funkcióit.
-3. **Importálhatok adatokat anélkül, hogy az első sort lejjebb tolnám?**  
-   Igen, konfigurálás `ImportTableOptions` -vel `setShiftFirstRowDown(false)` a sorok eltolódásának elkerülése érdekében importálás közben.
-4. **Vannak-e költségei az Aspose.Cells használatának?**  
-   Bár van egy kereskedelmi aspektusa, elkezdheti egy ingyenes próbaverzióval, hogy felmérje a képességeit.
-5. **Hol találok további forrásokat az Aspose.Cells for Java-ról?**  
-   Látogassa meg a hivatalos [Aspose dokumentáció](https://reference.aspose.com/cells/java/) és közösségi fórumok támogatásért és példákért.
+
+**Mi az Aspose.Cells?**  
+Egy hatékony könyvtár Excel fájlok programozott kezeléséhez, ideális Java fejlesztők számára.
+
+**Hogyan kezeljem hatékonyan a nagy adathalmazokat?**  
+Használja a memóriakezelés legjobb gyakorlatait, és használja ki az Aspose.Cells hatékony adatkezelési funkcióit.
+
+**Importálhatok adatokat anélkül, hogy az első sort lejjebb tolnám?**  
+Igen, konfigurálás `ImportTableOptions` -vel `setShiftFirstRowDown(false)` a sorok eltolódásának elkerülése érdekében importálás közben.
+
+**Vannak-e költségei az Aspose.Cells használatának?**  
+Bár van egy kereskedelmi aspektusa, elkezdheti egy ingyenes próbaverzióval, hogy felmérje a képességeit.
+
+**Hol találok további forrásokat az Aspose.Cells for Java-ról?**  
+Látogassa meg a hivatalos [Aspose dokumentáció](https://reference.aspose.com/cells/java/) és közösségi fórumok támogatásért és példákért.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Cells referencia](https://reference.aspose.com/cells/java/)

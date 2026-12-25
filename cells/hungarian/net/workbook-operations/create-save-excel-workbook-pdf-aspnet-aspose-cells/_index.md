@@ -140,16 +140,21 @@ Mostanra már alaposan ismernie kell az Aspose.Cells munkafüzetek PDF fájlokk�
 Javasoljuk, hogy próbálja ki ezen megoldások megvalósítását projektjeiben, fedezzen fel további funkciókat, és csatlakozzon a [Aspose Fórum](https://forum.aspose.com/c/cells/9) a közösségi támogatásért és a beszélgetésekért.
 
 ## GYIK szekció
-1. **Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells segítségével?**
-   - Használjon hatékony adatfeldolgozási technikákat, és fontolja meg a feladatok kisebb műveletekre bontását a memória hatékony kezelése érdekében.
-2. **Használható az Aspose.Cells webes alkalmazásokban?**
-   - Teljes mértékben, zökkenőmentesen integrálható az ASP.NET környezetekkel a robusztus szerveroldali Excel fájlkezelés érdekében.
-3. **Milyen licencelési lehetőségek vannak az Aspose.Cells-hez?**
-   - A lehetőségek az ingyenes próbalicenctől az ideiglenes és teljes kereskedelmi licencekig terjednek. Látogassa meg a weboldalt. [Aspose licencelés](https://purchase.aspose.com/buy) további információkért.
-4. **Van elérhető támogatás, ha problémákba ütközöm az Aspose.Cells használatával?**
-   - Igen, részletes dokumentációt találhat a következő címen: [Aspose dokumentáció](https://reference.aspose.com/cells/net/) és tegyen fel kérdéseket a közösségi fórumon.
-5. **Milyen bevált gyakorlatok vannak az Aspose.Cells PDF-generáláshoz való használatához?**
-   - Használat `PdfSaveOptions` a kimeneti beállítások finomhangolásához és az optimális teljesítmény biztosításához az erőforrások hatékony kezelésével.
+
+**Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells segítségével?**  
+Használjon hatékony adatfeldolgozási technikákat, és fontolja meg a feladatok kisebb műveletekre bontását a memória hatékony kezelése érdekében.
+
+**Használható az Aspose.Cells webes alkalmazásokban?**  
+Teljes mértékben, zökkenőmentesen integrálható az ASP.NET környezetekkel a robusztus szerveroldali Excel fájlkezelés érdekében.
+
+**Milyen licencelési lehetőségek vannak az Aspose.Cells-hez?**  
+A lehetőségek az ingyenes próbalicenctől az ideiglenes és teljes kereskedelmi licencekig terjednek. Látogassa meg a weboldalt. [Aspose licencelés](https://purchase.aspose.com/buy) további információkért.
+
+**Van elérhető támogatás, ha problémákba ütközöm az Aspose.Cells használatával?**  
+Igen, részletes dokumentációt találhat a következő címen: [Aspose dokumentáció](https://reference.aspose.com/cells/net/) és tegyen fel kérdéseket a közösségi fórumon.
+
+**Milyen bevált gyakorlatok vannak az Aspose.Cells PDF-generáláshoz való használatához?**  
+Használat `PdfSaveOptions` a kimeneti beállítások finomhangolásához és az optimális teljesítmény biztosításához az erőforrások hatékony kezelésével.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/net/)

@@ -206,20 +206,20 @@ Ebben az oktatóanyagban megtanultad, hogyan implementálhatsz egyéni elemzőke
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells?**
-   - Egy robusztus .NET könyvtár táblázatkezeléshez, amely lehetővé teszi a fejlesztők számára az Excel fájlok programozott olvasását/írását.
+**Mi az Aspose.Cells?**  
+Egy robusztus .NET könyvtár táblázatkezeléshez, amely lehetővé teszi a fejlesztők számára az Excel fájlok programozott olvasását/írását.
 
-2. **Használhatok egyéni elemzőket a CSV-n kívül más adatformátumokkal is?**
-   - Igen, az Aspose.Cells több fájlformátumot is támogat, és hasonló elemzési logikát lehet megvalósítani hozzájuk.
+**Használhatok egyéni elemzőket a CSV-n kívül más adatformátumokkal is?**  
+Igen, az Aspose.Cells több fájlformátumot is támogat, és hasonló elemzési logikát lehet megvalósítani hozzájuk.
 
-3. **Milyen előnyei vannak az Aspose.Cells használatának a natív .NET könyvtárakkal szemben?**
-   - Széleskörű funkciókat kínál, beleértve a fejlett formázási, diagramkészítési és adatkezelési képességeket, amelyek túlmutatnak a szabványos .NET könyvtárakban elérhetőkön.
+**Milyen előnyei vannak az Aspose.Cells használatának a natív .NET könyvtárakkal szemben?**  
+Széleskörű funkciókat kínál, beleértve a fejlett formázási, diagramkészítési és adatkezelési képességeket, amelyek túlmutatnak a szabványos .NET könyvtárakban elérhetőkön.
 
-4. **Hogyan kezeljem a CSV-elemzés során fellépő hibákat egyéni elemzőkkel?**
-   - Kivételkezelés megvalósítása az elemzési hibák észlelésére és naplózására felülvizsgálat vagy felhasználói értesítés céljából.
+**Hogyan kezeljem a CSV-elemzés során fellépő hibákat egyéni elemzőkkel?**  
+Kivételkezelés megvalósítása az elemzési hibák észlelésére és naplózására felülvizsgálat vagy felhasználói értesítés céljából.
 
-5. **Alkalmas az Aspose.Cells nagyvállalati alkalmazásokhoz?**
-   - Igen, úgy tervezték, hogy hatékonyan kezelje az összetett adatfeldolgozási feladatokat, így ideális vállalati szintű projektekhez.
+**Alkalmas az Aspose.Cells nagyvállalati alkalmazásokhoz?**  
+Igen, úgy tervezték, hogy hatékonyan kezelje az összetett adatfeldolgozási feladatokat, így ideális vállalati szintű projektekhez.
 
 ## Erőforrás
 

@@ -146,20 +146,20 @@ Nós encorajamos você a experimentar esta solução em seus projetos e comparti
 
 ## Seção de perguntas frequentes
 
-1. **Como obtenho uma licença temporária para o Aspose.Cells?**
-   - Visite o [Página de Licença Temporária](https://purchase.aspose.com/temporary-license/) para solicitá-lo.
-   
-2. **Posso exportar planilhas de um arquivo Excel armazenado em uma unidade de rede?**
-   - Sim, forneça o caminho correto no seu código ao acessar os arquivos.
+**Como obtenho uma licença temporária para o Aspose.Cells?**  
+Visite o [Página de Licença Temporária](https://purchase.aspose.com/temporary-license/) para solicitá-lo.
 
-3. **E se meu HTML exportado não mantiver a formatação?**
-   - Verifique se você aplicou todos os estilos e formatos necessários antes de exportar.
+**Posso exportar planilhas de um arquivo Excel armazenado em uma unidade de rede?**  
+Sim, forneça o caminho correto no seu código ao acessar os arquivos.
 
-4. **Há suporte para Java 8 ou versões mais recentes?**
-   - O Aspose.Cells suporta Java 8 e versões posteriores, garantindo compatibilidade com ambientes modernos.
+**E se meu HTML exportado não mantiver a formatação?**  
+Verifique se você aplicou todos os estilos e formatos necessários antes de exportar.
 
-5. **Como posso lidar com arquivos grandes de forma eficiente?**
-   - Use APIs de streaming fornecidas pela Aspose para gerenciar o uso de memória de forma eficaz.
+**Há suporte para Java 8 ou versões mais recentes?**  
+O Aspose.Cells suporta Java 8 e versões posteriores, garantindo compatibilidade com ambientes modernos.
+
+**Como posso lidar com arquivos grandes de forma eficiente?**  
+Use APIs de streaming fornecidas pela Aspose para gerenciar o uso de memória de forma eficaz.
 
 ## Recursos
 

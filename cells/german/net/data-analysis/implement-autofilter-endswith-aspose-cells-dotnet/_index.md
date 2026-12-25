@@ -130,16 +130,21 @@ Sie haben nun gelernt, wie Sie den Excel-Autofilter „EndsWith“ mit Aspose.Ce
 Experimentieren Sie als nächste Schritte mit verschiedenen Filterkriterien oder integrieren Sie diese Funktionalität in größere Anwendungen, um zu sehen, wie sie Ihre Arbeitsabläufe optimieren kann.
 
 ## FAQ-Bereich
-1. **Kann ich den Autofilter für andere Spalten als die erste verwenden?**
-   - Ja! Passen Sie den Spaltenindex an in `worksheet.AutoFilter.Custom(0,...)` entsprechend.
-2. **Wie wende ich mehrere Filterkriterien gleichzeitig an?**
-   - Verwenden Sie die `Add` Methode zum Kombinieren verschiedener Filter mithilfe logischer Operatoren wie UND/ODER.
-3. **Was ist, wenn mein Datensatz außergewöhnlich groß ist?**
-   - Erwägen Sie die Verarbeitung von Daten in Blöcken oder die Optimierung Ihrer Filterlogik im Hinblick auf die Leistung.
-4. **Ist die Nutzung von Aspose.Cells kostenlos?**
-   - Es ist eine kostenlose Testversion verfügbar, für den vollständigen Funktionszugriff ist jedoch eine Lizenz erforderlich.
-5. **Kann ich Filter anwenden, ohne die genaue Zeichenfolgenlänge zu kennen?**
-   - Der Autofilter ist für die Arbeit mit bestimmten Kriterien wie „EndsWith“ konzipiert. Stellen Sie daher sicher, dass Ihre Kriterien den erwarteten Datenmustern entsprechen.
+
+**Kann ich den Autofilter für andere Spalten als die erste verwenden?**  
+Ja! Passen Sie den Spaltenindex an in `worksheet.AutoFilter.Custom(0,...)` entsprechend.
+
+**Wie wende ich mehrere Filterkriterien gleichzeitig an?**  
+Verwenden Sie die `Add` Methode zum Kombinieren verschiedener Filter mithilfe logischer Operatoren wie UND/ODER.
+
+**Was ist, wenn mein Datensatz außergewöhnlich groß ist?**  
+Erwägen Sie die Verarbeitung von Daten in Blöcken oder die Optimierung Ihrer Filterlogik im Hinblick auf die Leistung.
+
+**Ist die Nutzung von Aspose.Cells kostenlos?**  
+Es ist eine kostenlose Testversion verfügbar, für den vollständigen Funktionszugriff ist jedoch eine Lizenz erforderlich.
+
+**Kann ich Filter anwenden, ohne die genaue Zeichenfolgenlänge zu kennen?**  
+Der Autofilter ist für die Arbeit mit bestimmten Kriterien wie „EndsWith“ konzipiert. Stellen Sie daher sicher, dass Ihre Kriterien den erwarteten Datenmustern entsprechen.
 
 ## Ressourcen
 Zur weiteren Erkundung und Unterstützung:

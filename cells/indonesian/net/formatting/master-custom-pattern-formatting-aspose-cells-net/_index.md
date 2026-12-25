@@ -143,20 +143,20 @@ Pertimbangkan untuk bereksperimen dengan format lain, mengeksplorasi opsi integr
 
 ## GYIK szekció (H2)
 
-1. **Bagaimana cara menerapkan format khusus yang berbeda?**
-   - Gunakan kode format tertentu di `st.Custom` sesuai dengan dokumentasi format Excel.
+**Bagaimana cara menerapkan format khusus yang berbeda?**  
+Gunakan kode format tertentu di `st.Custom` sesuai dengan dokumentasi format Excel.
 
-2. **Tudok egyszerre több munkalapot is kezelni?**
-   - Ya, ulangi lagi `Worksheets` koleksi dan terapkan perubahan pada setiap lembar satu per satu.
+**Tudok egyszerre több munkalapot is kezelni?**  
+Ya, ulangi lagi `Worksheets` koleksi dan terapkan perubahan pada setiap lembar satu per satu.
 
-3. **Bagaimana jika pola khusus saya tidak muncul dengan benar?**
-   - Periksa kembali kode Anda untuk kesalahan sintaksis dan pastikan Anda menggunakan kode format yang valid.
+**Bagaimana jika pola khusus saya tidak muncul dengan benar?**  
+Periksa kembali kode Anda untuk kesalahan sintaksis dan pastikan Anda menggunakan kode format yang valid.
 
-4. **Az Aspose.Cells kompatibilis az összes Excel verzióval?**
-   - Ya, ini mendukung berbagai format file Excel termasuk XLS, XLSX, dan banyak lagi.
+**Az Aspose.Cells kompatibilis az összes Excel verzióval?**  
+Ya, ini mendukung berbagai format file Excel termasuk XLS, XLSX, dan banyak lagi.
 
-5. **Bagaimana cara menangani kumpulan data besar secara efisien?**
-   - Gunakan teknik pemrosesan aliran dan optimalkan penggunaan memori dengan segera melepaskan objek yang tidak digunakan.
+**Bagaimana cara menangani kumpulan data besar secara efisien?**  
+Gunakan teknik pemrosesan aliran dan optimalkan penggunaan memori dengan segera melepaskan objek yang tidak digunakan.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

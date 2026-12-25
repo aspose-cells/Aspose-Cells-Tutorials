@@ -171,16 +171,20 @@ Prendi in considerazione l'esplorazione di funzionalità aggiuntive di Aspose.Ce
 
 ## Sezione FAQ
 
-1. **Come posso gestire i formati di oggetti OLE non supportati?**
-   - Per gli oggetti sconosciuti, utilizzare un formato predefinito (ad esempio JPG).
-2. **Posso estrarre oggetti OLE da più fogli?**
-   - Sì, ripeti l'operazione su ogni foglio di lavoro della cartella di lavoro e ripeti il processo di estrazione.
-3. **Cosa succede se un oggetto OLE non viene salvato correttamente?**
-   - Controllare i permessi dei file e assicurarsi che i percorsi delle directory di output siano corretti.
-4. **Aspose.Cells supporta tutte le versioni di Excel?**
-   - Aspose.Cells supporta un'ampia gamma di formati Excel, compresi quelli legacy come XLS.
-5. **Come posso ottimizzare le prestazioni quando gestisco file di grandi dimensioni?**
-   - Si consiglia di elaborare i dati in blocchi o di utilizzare tecniche di streaming dei file per gestire in modo efficace l'utilizzo della memoria.
+**Come posso gestire i formati di oggetti OLE non supportati?**  
+Per gli oggetti sconosciuti, utilizzare un formato predefinito (ad esempio JPG).
+
+**Posso estrarre oggetti OLE da più fogli?**  
+Sì, ripeti l'operazione su ogni foglio di lavoro della cartella di lavoro e ripeti il processo di estrazione.
+
+**Cosa succede se un oggetto OLE non viene salvato correttamente?**  
+Controllare i permessi dei file e assicurarsi che i percorsi delle directory di output siano corretti.
+
+**Aspose.Cells supporta tutte le versioni di Excel?**  
+Aspose.Cells supporta un'ampia gamma di formati Excel, compresi quelli legacy come XLS.
+
+**Come posso ottimizzare le prestazioni quando gestisco file di grandi dimensioni?**  
+Si consiglia di elaborare i dati in blocchi o di utilizzare tecniche di streaming dei file per gestire in modo efficace l'utilizzo della memoria.
 
 ## Risorse
 - [Documentazione](https://reference.aspose.com/cells/java/)

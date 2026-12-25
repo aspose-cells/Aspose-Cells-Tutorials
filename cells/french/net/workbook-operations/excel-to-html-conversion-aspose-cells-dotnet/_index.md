@@ -148,20 +148,20 @@ Prêt à aller plus loin ? Essayez ces solutions et explorez les fonctionnalit�
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Cells pour .NET ?**
-   - Une bibliothèque qui permet le traitement de fichiers Excel, y compris la lecture, l'écriture et la conversion vers divers formats.
+**Qu'est-ce qu'Aspose.Cells pour .NET ?**  
+Une bibliothèque qui permet le traitement de fichiers Excel, y compris la lecture, l'écriture et la conversion vers divers formats.
 
-2. **Comment gérer des fichiers Excel volumineux avec Aspose.Cells ?**
-   - Traitez les données par blocs ou utilisez des méthodes économes en mémoire fournies par la bibliothèque.
+**Comment gérer des fichiers Excel volumineux avec Aspose.Cells ?**  
+Traitez les données par blocs ou utilisez des méthodes économes en mémoire fournies par la bibliothèque.
 
-3. **Puis-je personnaliser davantage la sortie HTML ?**
-   - Oui, explorez `HtmlSaveOptions` pour plus de personnalisation comme la définition des types d'encodage et l'intégration de ressources.
+**Puis-je personnaliser davantage la sortie HTML ?**  
+Oui, explorez `HtmlSaveOptions` pour plus de personnalisation comme la définition des types d'encodage et l'intégration de ressources.
 
-4. **Quelles sont les alternatives à Aspose.Cells pour la conversion Excel ?**
-   - Les bibliothèques open source comme EPPlus ou ClosedXML offrent des fonctionnalités similaires avec des caractéristiques variées.
+**Quelles sont les alternatives à Aspose.Cells pour la conversion Excel ?**  
+Les bibliothèques open source comme EPPlus ou ClosedXML offrent des fonctionnalités similaires avec des caractéristiques variées.
 
-5. **Une licence est-elle requise pour l'utilisation commerciale d'Aspose.Cells ?**
-   - Oui, une licence commerciale est nécessaire pour les déploiements de production sans limitations d’essai.
+**Une licence est-elle requise pour l'utilisation commerciale d'Aspose.Cells ?**  
+Oui, une licence commerciale est nécessaire pour les déploiements de production sans limitations d’essai.
 
 ## Ressources
 - [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/)

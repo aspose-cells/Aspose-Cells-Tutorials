@@ -150,20 +150,20 @@ Langkah selanjutnya termasuk menjelajahi fitur Aspose.Cells yang lebih canggih, 
 
 ## GYIK szekció
 
-1. **Bagaimana cara menerapkan gaya pada sel tertentu saja?**
-   - Használhatod `StyleFlag` untuk menentukan atribut gaya mana yang harus diterapkan saat mengatur gaya sel.
+**Bagaimana cara menerapkan gaya pada sel tertentu saja?**  
+Használhatod `StyleFlag` untuk menentukan atribut gaya mana yang harus diterapkan saat mengatur gaya sel.
 
-2. **Bisakah saya mengubah font default menggunakan Aspose.Cells?**
-   - Ya, Anda dapat menyesuaikan font dengan memodifikasi `Font` properti dalam objek Gaya.
+**Bisakah saya mengubah font default menggunakan Aspose.Cells?**  
+Ya, Anda dapat menyesuaikan font dengan memodifikasi `Font` properti dalam objek Gaya.
 
-3. **Bagaimana jika gaya saya tidak diterapkan setelah disimpan?**
-   - Pastikan buku kerja disimpan setelah semua perubahan dan gaya diterapkan.
+**Bagaimana jika gaya saya tidak diterapkan setelah disimpan?**  
+Pastikan buku kerja disimpan setelah semua perubahan dan gaya diterapkan.
 
-4. **Hogyan kezeli az Aspose.Cells a nagy Excel fájlokat?**
-   - Ia mengelola sumber daya secara efisien, tetapi pertimbangkan untuk menggunakan streaming untuk kumpulan data yang sangat besar guna mengoptimalkan kinerja.
+**Hogyan kezeli az Aspose.Cells a nagy Excel fájlokat?**  
+Ia mengelola sumber daya secara efisien, tetapi pertimbangkan untuk menggunakan streaming untuk kumpulan data yang sangat besar guna mengoptimalkan kinerja.
 
-5. **Apakah mungkin untuk membuat gaya kondisional dengan Aspose.Cells?**
-   - Igen, használhatod a `ConditionalFormatting` fitur untuk menerapkan gaya berdasarkan kondisi tertentu.
+**Apakah mungkin untuk membuat gaya kondisional dengan Aspose.Cells?**  
+Igen, használhatod a `ConditionalFormatting` fitur untuk menerapkan gaya berdasarkan kondisi tertentu.
 
 ## Erőforrás
 

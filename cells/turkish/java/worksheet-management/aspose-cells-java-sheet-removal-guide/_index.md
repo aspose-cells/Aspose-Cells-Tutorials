@@ -163,20 +163,20 @@ Artık Aspose.Cells for Java kullanarak bir çalışma sayfasını adıyla nası
 
 ## SSS Bölümü
 
-1. **Aspose.Cells for Java'nın en son sürümü nedir?**
-   - Şimdilik 25.3 sürümü; kontrol edin [Aspose](https://reference.aspose.com/cells/java/) güncellemeler için.
+**Aspose.Cells for Java'nın en son sürümü nedir?**  
+Şimdilik 25.3 sürümü; kontrol edin [Aspose](https://reference.aspose.com/cells/java/) güncellemeler için.
 
-2. **Çalışma sayfalarını kaldırırken istisnaları nasıl ele alırım?**
-   - Yönetmek için try-catch bloklarını kullanın `IOException` ve diğer potansiyel hatalar.
+**Çalışma sayfalarını kaldırırken istisnaları nasıl ele alırım?**  
+Yönetmek için try-catch bloklarını kullanın `IOException` ve diğer potansiyel hatalar.
 
-3. **Tek seferde birden fazla sayfayı çıkarabilir miyim?**
-   - Evet, çalışma sayfası koleksiyonunu yineleyin ve uygulayın `removeAt()` ihtiyaç duyulduğu takdirde.
+**Tek seferde birden fazla sayfayı çıkarabilir miyim?**  
+Evet, çalışma sayfası koleksiyonunu yineleyin ve uygulayın `removeAt()` ihtiyaç duyulduğu takdirde.
 
-4. **Aspose.Cells ticari kullanım için ücretsiz mi?**
-   - Deneme sürümü mevcut; ticari kullanım için lisans gerekiyor.
+**Aspose.Cells ticari kullanım için ücretsiz mi?**  
+Deneme sürümü mevcut; ticari kullanım için lisans gerekiyor.
 
-5. **Aspose.Cells hakkında ek kaynakları nerede bulabilirim?**
-   - Ziyaret etmek [Aspose Belgeleri](https://reference.aspose.com/cells/java/) ve yukarıdaki bağlantılı diğer kaynaklar.
+**Aspose.Cells hakkında ek kaynakları nerede bulabilirim?**  
+Ziyaret etmek [Aspose Belgeleri](https://reference.aspose.com/cells/java/) ve yukarıdaki bağlantılı diğer kaynaklar.
 
 ## Kaynaklar
 

@@ -220,9 +220,11 @@ In this guide, you've learned how to create and configure Excel workbooks, add w
 
 ## FAQ Section
 
-1. **How do I set up Aspose.Cells in my project?**
-   - Use Maven or Gradle dependencies as outlined in this guide.
-2. **Can I style entire rows or columns with Aspose.Cells?**
-   - Yes, you can apply styles to ranges using the `StyleFlag` class.
-3. **What file formats does Aspose.Cells support for Java?**
-   - It supports various Excel formats, including XLSX and CSV.
+**How do I set up Aspose.Cells in my project?**  
+Use Maven or Gradle dependencies as outlined in this guide.
+
+**Can I style entire rows or columns with Aspose.Cells?**  
+Yes, you can apply styles to ranges using the `StyleFlag` class.
+
+**What file formats does Aspose.Cells support for Java?**  
+It supports various Excel formats, including XLSX and CSV.

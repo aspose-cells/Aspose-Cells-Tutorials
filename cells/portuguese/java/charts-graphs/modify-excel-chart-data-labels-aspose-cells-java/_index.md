@@ -170,20 +170,20 @@ Explore recursos adicionais fornecidos pelo Aspose.Cells, como criar gráficos d
 
 ## Seção de perguntas frequentes
 
-1. **Como lidar com pastas de trabalho grandes com o Aspose.Cells?**
-   - Use streaming e otimize o uso de memória processando uma planilha por vez.
-   
-2. **Posso modificar gráficos em arquivos do Excel sem abri-los?**
-   - Sim, o Aspose.Cells permite que você manipule o conteúdo do Excel programaticamente.
+**Como lidar com pastas de trabalho grandes com o Aspose.Cells?**  
+Use streaming e otimize o uso de memória processando uma planilha por vez.
 
-3. **E se meus rótulos de dados excederem o tamanho do gráfico?**
-   - Ajuste as opções de formatação de rótulos ou considere métodos de visualização alternativos.
+**Posso modificar gráficos em arquivos do Excel sem abri-los?**  
+Sim, o Aspose.Cells permite que você manipule o conteúdo do Excel programaticamente.
 
-4. **Há suporte para outros formatos de arquivo além de XLS e XLSX?**
-   - Sim, o Aspose.Cells suporta uma ampla variedade de formatos de planilhas.
+**E se meus rótulos de dados excederem o tamanho do gráfico?**  
+Ajuste as opções de formatação de rótulos ou considere métodos de visualização alternativos.
 
-5. **Como gerencio licenças em ambientes de produção?**
-   - Use uma licença adquirida para garantir acesso ininterrupto a todos os recursos.
+**Há suporte para outros formatos de arquivo além de XLS e XLSX?**  
+Sim, o Aspose.Cells suporta uma ampla variedade de formatos de planilhas.
+
+**Como gerencio licenças em ambientes de produção?**  
+Use uma licença adquirida para garantir acesso ininterrupto a todos os recursos.
 
 ## Recursos
 

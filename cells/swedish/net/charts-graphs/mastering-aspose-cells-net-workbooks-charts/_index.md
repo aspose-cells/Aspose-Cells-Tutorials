@@ -199,17 +199,17 @@ Som nästa steg kan du överväga att utforska mer avancerade diagramtyper, arbe
 
 ## FAQ-sektion
 
-1. **Hur installerar jag Aspose.Cells för .NET?**
-   - Använd NuGet-pakethanteraren: `Install-Package Aspose.Cells`.
+**Hur installerar jag Aspose.Cells för .NET?**  
+Använd NuGet-pakethanteraren: `Install-Package Aspose.Cells`.
 
-2. **Kan jag använda Aspose.Cells utan licens?**
-   - Ja, men med begränsningar som utvärderingsvattenstämplar.
+**Kan jag använda Aspose.Cells utan licens?**  
+Ja, men med begränsningar som utvärderingsvattenstämplar.
 
-3. **Vilka typer av diagram kan skapas med Aspose.Cells?**
-   - Olika diagramtyper inklusive linje, stapel, cirkel, spridningsdiagram med mera.
+**Vilka typer av diagram kan skapas med Aspose.Cells?**  
+Olika diagramtyper inklusive linje, stapel, cirkel, spridningsdiagram med mera.
 
-4. **Hur hanterar jag stora datamängder effektivt i Aspose.Cells?**
-   - Ladda endast nödvändiga dataintervall och använd effektiva minneshanteringsmetoder.
+**Hur hanterar jag stora datamängder effektivt i Aspose.Cells?**  
+Ladda endast nödvändiga dataintervall och använd effektiva minneshanteringsmetoder.
 
-5. **Var kan jag hitta ytterligare resurser för att lära mig Aspose.Cells?**
-   - Besök [officiell dokumentation](https://reference.aspose.com/cells/net/).
+**Var kan jag hitta ytterligare resurser för att lära mig Aspose.Cells?**  
+Besök [officiell dokumentation](https://reference.aspose.com/cells/net/).

@@ -129,16 +129,21 @@ wb.save(outDir + "outputTrimBlankColumns.csv", opts);
 لمزيد من الاستكشاف، فكر في الغوص في الوظائف الأكثر تقدمًا التي تقدمها Aspose.Cells.
 
 ## قسم الأسئلة الشائعة
-1. **ما هي متطلبات النظام لاستخدام Aspose.Cells في Java؟**
-   - JDK 8 أو أعلى وأي IDE حديث مثل IntelliJ IDEA أو Eclipse.
-2. **كيف يمكنني الحصول على نسخة تجريبية مجانية من Aspose.Cells لـ Java؟**
-   - قم بتنزيله مباشرة من [صفحة إصدارات Aspose](https://releases.aspose.com/cells/java/).
-3. **هل يمكن لـ Aspose.Cells التعامل مع ملفات Excel الكبيرة بكفاءة؟**
-   - نعم، ولكن مراقبة استخدام الذاكرة وتحسين مسارات التعليمات البرمجية أمر بالغ الأهمية.
-4. **ما هي التنسيقات التي يمكنني تحويل Excel إليها باستخدام Aspose.Cells؟**
-   - بالإضافة إلى تنسيق CSV، يمكنك الحفظ بتنسيق XLSX، وPDF، وHTML، والمزيد.
-5. **كيف أقوم بمعالجة الصفوف والأعمدة الفارغة عند الحفظ في CSV؟**
-   - يستخدم `TxtSaveOptions` مع `setTrimLeadingBlankRowAndColumn(true)` لخيارات التشذيب.
+
+**ما هي متطلبات النظام لاستخدام Aspose.Cells في Java؟**  
+JDK 8 أو أعلى وأي IDE حديث مثل IntelliJ IDEA أو Eclipse.
+
+**كيف يمكنني الحصول على نسخة تجريبية مجانية من Aspose.Cells لـ Java؟**  
+قم بتنزيله مباشرة من [صفحة إصدارات Aspose](https://releases.aspose.com/cells/java/).
+
+**هل يمكن لـ Aspose.Cells التعامل مع ملفات Excel الكبيرة بكفاءة؟**  
+نعم، ولكن مراقبة استخدام الذاكرة وتحسين مسارات التعليمات البرمجية أمر بالغ الأهمية.
+
+**ما هي التنسيقات التي يمكنني تحويل Excel إليها باستخدام Aspose.Cells؟**  
+بالإضافة إلى تنسيق CSV، يمكنك الحفظ بتنسيق XLSX، وPDF، وHTML، والمزيد.
+
+**كيف أقوم بمعالجة الصفوف والأعمدة الفارغة عند الحفظ في CSV؟**  
+يستخدم `TxtSaveOptions` مع `setTrimLeadingBlankRowAndColumn(true)` لخيارات التشذيب.
 
 ## موارد
 - [التوثيق](https://reference.aspose.com/cells/java/)

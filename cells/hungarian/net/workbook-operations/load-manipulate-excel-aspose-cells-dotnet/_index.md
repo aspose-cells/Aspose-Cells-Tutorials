@@ -227,5 +227,5 @@ Fedezze fel az Aspose.Cells további képességeit a következő linken kereszt�
 
 ## GYIK szekció
 
-1. **Hogyan kezeljem a nagy Excel fájlokat?**
-   - Használja a kötegelt feldolgozást és az aszinkron módszereket a nagy adathalmazok hatékony kezeléséhez.
+**Hogyan kezeljem a nagy Excel fájlokat?**  
+Használja a kötegelt feldolgozást és az aszinkron módszereket a nagy adathalmazok hatékony kezeléséhez.

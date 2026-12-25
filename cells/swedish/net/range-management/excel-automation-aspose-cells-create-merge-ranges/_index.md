@@ -149,20 +149,20 @@ Genom att bemästra skapande av arbetsböcker och sammanslagning av intervall me
 
 ## FAQ-sektion
 
-1. **Hur installerar jag Aspose.Cells för .NET?**  
-   Använd NuGet CLI eller pakethanterarkonsolen som visas ovan.
+**Hur installerar jag Aspose.Cells för .NET?**  
+Använd NuGet CLI eller pakethanterarkonsolen som visas ovan.
 
-2. **Kan jag slå samman flera områden samtidigt?**  
-   Ja, genom att skapa separata `Range` objekt för varje sektion du vill sammanfoga.
+**Kan jag slå samman flera områden samtidigt?**  
+Ja, genom att skapa separata `Range` objekt för varje sektion du vill sammanfoga.
 
-3. **Vad händer om den angivna katalogen inte finns?**  
-   Sparoperationen kommer att misslyckas; se till att din katalogsökväg är korrekt och tillgänglig.
+**Vad händer om den angivna katalogen inte finns?**  
+Sparoperationen kommer att misslyckas; se till att din katalogsökväg är korrekt och tillgänglig.
 
-4. **Finns det en gräns för hur många celler jag kan slå samman?**  
-   Aspose.Cells stöder stora intervall, men prestandan kan variera beroende på systemresurser.
+**Finns det en gräns för hur många celler jag kan slå samman?**  
+Aspose.Cells stöder stora intervall, men prestandan kan variera beroende på systemresurser.
 
-5. **Hur formaterar jag sammanslagna celler?**  
-   Använda `Style` objekt tillgängliga i Aspose.Cells för anpassning efter sammanslagning.
+**Hur formaterar jag sammanslagna celler?**  
+Använda `Style` objekt tillgängliga i Aspose.Cells för anpassning efter sammanslagning.
 
 ## Resurser
 

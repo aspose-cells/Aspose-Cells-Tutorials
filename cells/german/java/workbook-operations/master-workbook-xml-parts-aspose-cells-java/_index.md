@@ -178,16 +178,20 @@ Gehen Sie noch tiefer in die Materie, indem Sie diese Techniken in größere Anw
 
 ## FAQ-Bereich
 
-1. **Wofür wird Aspose.Cells für Java verwendet?**
-   - Es handelt sich um eine leistungsstarke Bibliothek zum Verwalten von Excel-Dateien, einschließlich der programmgesteuerten Erstellung, Änderung und Extraktion von Daten.
-2. **Wie gehe ich mit großen XML-Datensätzen in Arbeitsmappen um?**
-   - Erwägen Sie, den Datensatz in kleinere Teile aufzuteilen oder Ihr Schema zu optimieren, um die Leistung zu verbessern.
-3. **Kann ich vorhandene XML-Teile nach dem Hinzufügen ändern?**
-   - Ja, Sie können sie bei Bedarf anhand ihrer eindeutigen IDs abrufen und aktualisieren.
-4. **Was sind einige häufige Probleme mit Aspose.Cells Java?**
-   - Lizenzbeschränkungen während Testzeiträumen, Speicherverwaltung für große Datensätze und Versionskompatibilität.
-5. **Wie erhalte ich Unterstützung, wenn Probleme auftreten?**
-   - Besuchen Sie die [Aspose Support Forum](https://forum.aspose.com/c/cells/9) für Unterstützung durch Aspose-Experten und Community-Mitglieder.
+**Wofür wird Aspose.Cells für Java verwendet?**  
+Es handelt sich um eine leistungsstarke Bibliothek zum Verwalten von Excel-Dateien, einschließlich der programmgesteuerten Erstellung, Änderung und Extraktion von Daten.
+
+**Wie gehe ich mit großen XML-Datensätzen in Arbeitsmappen um?**  
+Erwägen Sie, den Datensatz in kleinere Teile aufzuteilen oder Ihr Schema zu optimieren, um die Leistung zu verbessern.
+
+**Kann ich vorhandene XML-Teile nach dem Hinzufügen ändern?**  
+Ja, Sie können sie bei Bedarf anhand ihrer eindeutigen IDs abrufen und aktualisieren.
+
+**Was sind einige häufige Probleme mit Aspose.Cells Java?**  
+Lizenzbeschränkungen während Testzeiträumen, Speicherverwaltung für große Datensätze und Versionskompatibilität.
+
+**Wie erhalte ich Unterstützung, wenn Probleme auftreten?**  
+Besuchen Sie die [Aspose Support Forum](https://forum.aspose.com/c/cells/9) für Unterstützung durch Aspose-Experten und Community-Mitglieder.
 
 ## Ressourcen
 - **Dokumentation**: Umfassende Anleitungen und API-Referenzen unter [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/java/)

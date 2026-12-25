@@ -145,20 +145,20 @@ Bạn đã sẵn sàng thử chưa? Hãy triển khai giải pháp này vào d�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi có thể chỉ xuất một số bảng tính cụ thể sang HTML không?**  
-   Có, bạn có thể cấu hình `HtmlSaveOptions` để xuất các bảng tính đã chọn bằng cách sử dụng chỉ mục bảng tính.
+**Tôi có thể chỉ xuất một số bảng tính cụ thể sang HTML không?**  
+Có, bạn có thể cấu hình `HtmlSaveOptions` để xuất các bảng tính đã chọn bằng cách sử dụng chỉ mục bảng tính.
 
-2. **Nếu tệp Excel của tôi chứa biểu đồ và hình ảnh thì sao? Chúng được xử lý như thế nào trong quá trình xuất?**  
-   Biểu đồ và hình ảnh sẽ tự động được chuyển đổi thành định dạng HTML tương đương để tương thích với web.
+**Nếu tệp Excel của tôi chứa biểu đồ và hình ảnh thì sao? Chúng được xử lý như thế nào trong quá trình xuất?**  
+Biểu đồ và hình ảnh sẽ tự động được chuyển đổi thành định dạng HTML tương đương để tương thích với web.
 
-3. **Có thể giữ nguyên định dạng gốc trong HTML không?**  
-   Aspose.Cells hướng đến mục tiêu giữ nguyên định dạng nhiều nhất có thể, nhưng các tính năng phức tạp của Excel có thể cần phải điều chỉnh thủ công sau khi xuất.
+**Có thể giữ nguyên định dạng gốc trong HTML không?**  
+Aspose.Cells hướng đến mục tiêu giữ nguyên định dạng nhiều nhất có thể, nhưng các tính năng phức tạp của Excel có thể cần phải điều chỉnh thủ công sau khi xuất.
 
-4. **Làm sao để xử lý các tệp lớn mà không hết bộ nhớ?**  
-   Hãy cân nhắc xử lý tệp theo từng phần hoặc sử dụng tính năng phát trực tuyến của Aspose.Cells nếu phiên bản của bạn có tính năng này.
+**Làm sao để xử lý các tệp lớn mà không hết bộ nhớ?**  
+Hãy cân nhắc xử lý tệp theo từng phần hoặc sử dụng tính năng phát trực tuyến của Aspose.Cells nếu phiên bản của bạn có tính năng này.
 
-5. **Tôi có thể tìm thấy các tùy chọn tùy chỉnh nâng cao hơn cho xuất HTML ở đâu?**  
-   Ghé thăm [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/) để biết danh sách đầy đủ các tính năng và cài đặt.
+**Tôi có thể tìm thấy các tùy chọn tùy chỉnh nâng cao hơn cho xuất HTML ở đâu?**  
+Ghé thăm [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/) để biết danh sách đầy đủ các tính năng và cài đặt.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu tham khảo Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

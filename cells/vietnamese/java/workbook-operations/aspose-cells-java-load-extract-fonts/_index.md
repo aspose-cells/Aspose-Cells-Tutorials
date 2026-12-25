@@ -137,16 +137,21 @@ Các vấn đề phổ biến có thể bao gồm đường dẫn tệp không c
 Bây giờ bạn đã nắm vững những điều cơ bản khi sử dụng **Aspose.Cells cho Java** để tải sổ làm việc và trích xuất phông chữ. Những kỹ năng này có thể hợp lý hóa đáng kể quy trình quản lý dữ liệu của bạn và đảm bảo tính nhất quán trên các tài liệu Excel. Tiếp theo là gì? Hãy cân nhắc khám phá các chức năng nâng cao của Aspose.Cells như thao tác biểu đồ, tính toán công thức hoặc tích hợp các tính năng này vào một ứng dụng lớn hơn.
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để xử lý các định dạng tệp khác nhau với Aspose.Cells?**
-   - Aspose.Cells hỗ trợ nhiều định dạng khác nhau bao gồm XLSX, XLS và CSV. Tham khảo [tài liệu](https://reference.aspose.com/cells/java/) để biết các phương pháp cụ thể liên quan đến từng định dạng.
-2. **Một số lỗi thường gặp khi tải bảng tính là gì?**
-   - Các vấn đề thường gặp bao gồm lỗi đường dẫn tệp hoặc thiếu phụ thuộc. Luôn xác minh đường dẫn và đảm bảo bản dựng dự án của bạn bao gồm Aspose.Cells.
-3. **Tôi có thể trích xuất thông tin phông chữ từ các tệp Excel được bảo vệ không?**
-   - Có, Aspose.Cells có thể xử lý các tệp được bảo vệ bằng mật khẩu. Tham khảo tài liệu để biết phương pháp mở khóa các sổ làm việc này trước khi trích xuất.
-4. **Làm thế nào để tùy chỉnh thông tin chi tiết đầu ra của phông chữ?**
-   - Truy cập các thuộc tính cụ thể của đối tượng Phông chữ trong vòng lặp để có đầu ra tùy chỉnh như tên và kiểu.
-5. **Tôi phải làm sao nếu gặp phải sự cố về hiệu suất khi xử lý các tệp lớn?**
-   - Tối ưu hóa bằng cách tải có chọn lọc các trang tính hoặc phạm vi dữ liệu cần thiết và cân nhắc sử dụng các tính năng tiết kiệm bộ nhớ của Aspose.Cells.
+
+**Làm thế nào để xử lý các định dạng tệp khác nhau với Aspose.Cells?**  
+Aspose.Cells hỗ trợ nhiều định dạng khác nhau bao gồm XLSX, XLS và CSV. Tham khảo [tài liệu](https://reference.aspose.com/cells/java/) để biết các phương pháp cụ thể liên quan đến từng định dạng.
+
+**Một số lỗi thường gặp khi tải bảng tính là gì?**  
+Các vấn đề thường gặp bao gồm lỗi đường dẫn tệp hoặc thiếu phụ thuộc. Luôn xác minh đường dẫn và đảm bảo bản dựng dự án của bạn bao gồm Aspose.Cells.
+
+**Tôi có thể trích xuất thông tin phông chữ từ các tệp Excel được bảo vệ không?**  
+Có, Aspose.Cells có thể xử lý các tệp được bảo vệ bằng mật khẩu. Tham khảo tài liệu để biết phương pháp mở khóa các sổ làm việc này trước khi trích xuất.
+
+**Làm thế nào để tùy chỉnh thông tin chi tiết đầu ra của phông chữ?**  
+Truy cập các thuộc tính cụ thể của đối tượng Phông chữ trong vòng lặp để có đầu ra tùy chỉnh như tên và kiểu.
+
+**Tôi phải làm sao nếu gặp phải sự cố về hiệu suất khi xử lý các tệp lớn?**  
+Tối ưu hóa bằng cách tải có chọn lọc các trang tính hoặc phạm vi dữ liệu cần thiết và cân nhắc sử dụng các tính năng tiết kiệm bộ nhớ của Aspose.Cells.
 
 ## Tài nguyên
 - [Tài liệu Java Aspose.Cells](https://reference.aspose.com/cells/java/)

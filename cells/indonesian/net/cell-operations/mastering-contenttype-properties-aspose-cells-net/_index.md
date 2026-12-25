@@ -141,16 +141,21 @@ Anda kini telah menguasai penambahan dan pengelolaan Properti ContentType dengan
 Siap untuk menyempurnakan solusi Excel Anda? Terapkan solusi ini pada proyek Anda berikutnya dan lihat perbedaannya!
 
 ## GYIK szekció
-1. **Apa itu Properti ContentType di Aspose.Cells untuk .NET?**
-   - Ini adalah properti kustom yang dapat Anda tambahkan ke buku kerja Excel untuk metadata atau manajemen informasi tambahan.
-2. **Dapatkah saya menggunakan Properti ContentType dengan bahasa pemrograman lain yang didukung oleh Aspose.Cells?**
-   - Ya, fungsi serupa tersedia dalam berbagai bahasa pemrograman seperti Java dan C++.
-3. **Bagaimana cara menangani kesalahan saat menambahkan Properti ContentType?**
-   - Bungkus kode Anda dalam blok try-catch untuk mengelola pengecualian dengan baik.
-4. **Berapa jumlah maksimum Properti ContentType yang diizinkan per buku kerja?**
-   - Tidak ada batasan khusus, tetapi pastikan penggunaannya bijaksana demi alasan kinerja.
-5. **Bisakah saya menghapus Properti ContentType dari buku kerja yang ada?**
-   - Ya, Anda dapat menggunakan metode yang disediakan oleh Aspose.Cells untuk menghapus atau mengubah properti ini.
+
+**Apa itu Properti ContentType di Aspose.Cells untuk .NET?**  
+Ini adalah properti kustom yang dapat Anda tambahkan ke buku kerja Excel untuk metadata atau manajemen informasi tambahan.
+
+**Dapatkah saya menggunakan Properti ContentType dengan bahasa pemrograman lain yang didukung oleh Aspose.Cells?**  
+Ya, fungsi serupa tersedia dalam berbagai bahasa pemrograman seperti Java dan C++.
+
+**Bagaimana cara menangani kesalahan saat menambahkan Properti ContentType?**  
+Bungkus kode Anda dalam blok try-catch untuk mengelola pengecualian dengan baik.
+
+**Berapa jumlah maksimum Properti ContentType yang diizinkan per buku kerja?**  
+Tidak ada batasan khusus, tetapi pastikan penggunaannya bijaksana demi alasan kinerja.
+
+**Bisakah saya menghapus Properti ContentType dari buku kerja yang ada?**  
+Ya, Anda dapat menggunakan metode yang disediakan oleh Aspose.Cells untuk menghapus atau mengubah properti ini.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/net/)

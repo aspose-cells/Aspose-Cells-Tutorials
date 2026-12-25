@@ -131,20 +131,20 @@ Başlamaya hazır mısınız? Bu çözümü bir sonraki projenizde uygulamaya ç
 
 ## SSS Bölümü
 
-1. **Aspose.Cells for .NET ne için kullanılır?** 
-   Aspose.Cells for .NET, Excel dosyalarının işlenmesi için tasarlanmış bir kütüphanedir; buna elektronik tabloların programlı olarak okunması, yazılması ve değiştirilmesi de dahildir.
+**Aspose.Cells for .NET ne için kullanılır?**  
+Aspose.Cells for .NET, Excel dosyalarının işlenmesi için tasarlanmış bir kütüphanedir; buna elektronik tabloların programlı olarak okunması, yazılması ve değiştirilmesi de dahildir.
 
-2. **Bir çalışma kitabının tamamının parola korumalı olup olmadığını nasıl kontrol edebilirim?**
-   Kullanabilirsiniz `Workbook.Settings.Password` çalışma kitabının kendisinin bir parola ayarlanıp ayarlanmadığını doğrulamak için.
+**Bir çalışma kitabının tamamının parola korumalı olup olmadığını nasıl kontrol edebilirim?**  
+Kullanabilirsiniz `Workbook.Settings.Password` çalışma kitabının kendisinin bir parola ayarlanıp ayarlanmadığını doğrulamak için.
 
-3. **Aspose.Cells büyük Excel dosyalarını verimli bir şekilde yönetebilir mi?**
-   Evet, optimize edilmiş performans teknikleriyle büyük dosyaların işlenmesini destekler.
+**Aspose.Cells büyük Excel dosyalarını verimli bir şekilde yönetebilir mi?**  
+Evet, optimize edilmiş performans teknikleriyle büyük dosyaların işlenmesini destekler.
 
-4. **Farklı .NET sürümleri için destek var mı?**
-   Aspose.Cells, .NET Core ve .NET Framework dahil olmak üzere birden fazla .NET framework ile uyumludur.
+**Farklı .NET sürümleri için destek var mı?**  
+Aspose.Cells, .NET Core ve .NET Framework dahil olmak üzere birden fazla .NET framework ile uyumludur.
 
-5. **Aspose.Cells kullanımına dair daha fazla örneği nerede bulabilirim?**
-   Ziyaret edin [Aspose Belgeleri](https://reference.aspose.com/cells/net/) daha fazla kullanım durumu ve özelliği keşfetmek için.
+**Aspose.Cells kullanımına dair daha fazla örneği nerede bulabilirim?**  
+Ziyaret edin [Aspose Belgeleri](https://reference.aspose.com/cells/net/) daha fazla kullanım durumu ve özelliği keşfetmek için.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Cells for .NET Belgeleri](https://reference.aspose.com/cells/net/)

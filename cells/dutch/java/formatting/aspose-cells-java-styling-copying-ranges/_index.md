@@ -149,20 +149,20 @@ Je hebt geleerd hoe je bereiken kunt maken en vormgeven, gegevens kunt kopiëren
 
 ## FAQ-sectie
 
-1. **Hoe verkrijg ik een tijdelijke licentie voor Aspose.Cells?**
-   - Bezoek de [Tijdelijke licentiepagina](https://purchase.aspose.com/temporary-license/) toepassen.
+**Hoe verkrijg ik een tijdelijke licentie voor Aspose.Cells?**  
+Bezoek de [Tijdelijke licentiepagina](https://purchase.aspose.com/temporary-license/) toepassen.
 
-2. **Kan ik Aspose.Cells gebruiken met andere programmeertalen?**
-   - Ja, het is beschikbaar voor .NET en C++. Raadpleeg hun documentatie.
+**Kan ik Aspose.Cells gebruiken met andere programmeertalen?**  
+Ja, het is beschikbaar voor .NET en C++. Raadpleeg hun documentatie.
 
-3. **Wat als mijn stijlen niet correct worden toegepast?**
-   - Ervoor zorgen `StyleFlag` instellingen overeenkomen met uw stijlopties.
+**Wat als mijn stijlen niet correct worden toegepast?**  
+Ervoor zorgen `StyleFlag` instellingen overeenkomen met uw stijlopties.
 
-4. **Is het mogelijk om bereiken met opmaak te kopiëren in Java?**
-   - Ja, de `copyData()` kopieert standaard zowel de gegevens als de opmaak.
+**Is het mogelijk om bereiken met opmaak te kopiëren in Java?**  
+Ja, de `copyData()` kopieert standaard zowel de gegevens als de opmaak.
 
-5. **Hoe los ik prestatieproblemen op?**
-   - Bekijk de procedures voor geheugenbeheer en overweeg streaming-API's voor grote bestanden.
+**Hoe los ik prestatieproblemen op?**  
+Bekijk de procedures voor geheugenbeheer en overweeg streaming-API's voor grote bestanden.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/cells/java/)

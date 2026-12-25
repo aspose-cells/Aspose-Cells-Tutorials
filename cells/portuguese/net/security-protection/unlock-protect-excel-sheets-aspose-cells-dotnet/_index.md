@@ -176,16 +176,21 @@ Seguindo este guia, você aprendeu a desbloquear todas as colunas com eficiênci
 Como próximos passos, explore recursos mais avançados do Aspose.Cells ou integre essas técnicas em aplicativos maiores para aumentar sua produtividade.
 
 ## Seção de perguntas frequentes
-1. **Como começo a usar o Aspose.Cells?**
-   - Baixe a biblioteca via NuGet e configure um projeto básico conforme descrito neste guia.
-2. **Posso desbloquear colunas sem afetar outras configurações?**
-   - Sim, ajustando apenas o `IsLocked` propriedade dentro do estilo de cada coluna.
-3. **E se minha pasta de trabalho não for salva corretamente após aplicar estilos?**
-   - Certifique-se de que você está ligando para o `Save` método com parâmetros e formato corretos.
-4. **Existem limitações para bloquear colunas em Aspose.Cells?**
-   - bloqueio afeta apenas as interações do usuário; ele não criptografa nem protege os dados inerentemente.
-5. **Como posso proteger ainda mais minhas planilhas?**
-   - Combine a proteção em nível de coluna com a proteção por senha em nível de planilha usando o `Protect` método.
+
+**Como começo a usar o Aspose.Cells?**  
+Baixe a biblioteca via NuGet e configure um projeto básico conforme descrito neste guia.
+
+**Posso desbloquear colunas sem afetar outras configurações?**  
+Sim, ajustando apenas o `IsLocked` propriedade dentro do estilo de cada coluna.
+
+**E se minha pasta de trabalho não for salva corretamente após aplicar estilos?**  
+Certifique-se de que você está ligando para o `Save` método com parâmetros e formato corretos.
+
+**Existem limitações para bloquear colunas em Aspose.Cells?**  
+bloqueio afeta apenas as interações do usuário; ele não criptografa nem protege os dados inerentemente.
+
+**Como posso proteger ainda mais minhas planilhas?**  
+Combine a proteção em nível de coluna com a proteção por senha em nível de planilha usando o `Protect` método.
 
 ## Recursos
 - [Documentação do Aspose.Cells](https://reference.aspose.com/cells/net/)

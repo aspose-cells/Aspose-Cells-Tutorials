@@ -130,16 +130,21 @@ Ora hai imparato a creare e salvare una tabella pivot utilizzando Aspose.Cells p
 - Esplora ulteriori funzionalità di Aspose.Cells, come la creazione di grafici e la formattazione.
 
 ## Sezione FAQ
-1. **Come faccio a installare Aspose.Cells per Java?**
-   - Utilizzare Maven o Gradle per aggiungere dipendenze come mostrato nella sezione di configurazione.
-2. **Posso utilizzare una versione gratuita di Aspose.Cells?**
-   - Sì, è disponibile una versione di prova con funzionalità limitate.
-3. **Quali formati di file supporta Aspose.Cells?**
-   - Supporta vari formati tra cui XLSX, CSV e ODS, tra gli altri.
-4. **È possibile creare grafici in Aspose.Cells?**
-   - Certamente, Aspose.Cells consente ampie capacità di creazione di grafici.
-5. **Come posso ottimizzare le prestazioni con set di dati di grandi dimensioni?**
-   - Ottimizza l'utilizzo della memoria gestendo i cicli di vita degli oggetti e utilizzando strutture dati efficienti.
+
+**Come faccio a installare Aspose.Cells per Java?**  
+Utilizzare Maven o Gradle per aggiungere dipendenze come mostrato nella sezione di configurazione.
+
+**Posso utilizzare una versione gratuita di Aspose.Cells?**  
+Sì, è disponibile una versione di prova con funzionalità limitate.
+
+**Quali formati di file supporta Aspose.Cells?**  
+Supporta vari formati tra cui XLSX, CSV e ODS, tra gli altri.
+
+**È possibile creare grafici in Aspose.Cells?**  
+Certamente, Aspose.Cells consente ampie capacità di creazione di grafici.
+
+**Come posso ottimizzare le prestazioni con set di dati di grandi dimensioni?**  
+Ottimizza l'utilizzo della memoria gestendo i cicli di vita degli oggetti e utilizzando strutture dati efficienti.
 
 ## Risorse
 - [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/java/)

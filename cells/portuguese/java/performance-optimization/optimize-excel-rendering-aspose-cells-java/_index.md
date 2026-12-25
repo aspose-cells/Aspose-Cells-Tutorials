@@ -191,20 +191,20 @@ Pronto para aprimorar suas habilidades? Experimente implementar essas técnicas 
 
 ## Seção de perguntas frequentes
 
-1. **Posso renderizar várias folhas em uma imagem?**
-   - Sim, você pode configurar o `SheetRender` objeto para combinar várias folhas, se necessário.
+**Posso renderizar várias folhas em uma imagem?**  
+Sim, você pode configurar o `SheetRender` objeto para combinar várias folhas, se necessário.
 
-2. **Como lidar com arquivos grandes do Excel?**
-   - Use práticas eficientes de gerenciamento de memória e considere dividir arquivos grandes em seções menores para processamento.
+**Como lidar com arquivos grandes do Excel?**  
+Use práticas eficientes de gerenciamento de memória e considere dividir arquivos grandes em seções menores para processamento.
 
-3. **O Aspose.Cells é gratuito?**
-   - Uma versão de teste está disponível, mas é necessária uma licença para funcionalidade completa sem limitações.
+**O Aspose.Cells é gratuito?**  
+Uma versão de teste está disponível, mas é necessária uma licença para funcionalidade completa sem limitações.
 
-4. **Quais são os formatos de imagem suportados?**
-   - O Aspose.Cells suporta vários formatos como PNG, JPEG e BMP.
+**Quais são os formatos de imagem suportados?**  
+O Aspose.Cells suporta vários formatos como PNG, JPEG e BMP.
 
-5. **Como resolvo erros de renderização?**
-   - Verifique suas opções de configuração e certifique-se de que o caminho do arquivo do Excel esteja correto. Consulte os fóruns de suporte do Aspose se os problemas persistirem.
+**Como resolvo erros de renderização?**  
+Verifique suas opções de configuração e certifique-se de que o caminho do arquivo do Excel esteja correto. Consulte os fóruns de suporte do Aspose se os problemas persistirem.
 
 ## Recursos
 - Documentação: [Referência Java Aspose.Cells](https://reference.aspose.com/cells/java/)

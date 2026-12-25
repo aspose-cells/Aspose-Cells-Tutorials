@@ -145,16 +145,21 @@ Você aprendeu com sucesso a carregar e iterar linhas em um arquivo Excel usando
 - Explore funcionalidades de formatação condicional ou validação de dados no Aspose.Cells.
 
 ## Seção de perguntas frequentes
-1. **Como instalo o Aspose.Cells para Java?**
-   - Use Maven ou Gradle para adicionar a dependência, conforme detalhado acima.
-2. **Posso usar o Aspose.Cells sem uma licença?**
-   - Sim, mas com limitações como marcas d'água de avaliação e recursos restritos.
-3. **Quais são os principais benefícios de usar o Aspose.Cells?**
-   - Ele oferece recursos robustos de manipulação do Excel com esforço mínimo de codificação.
-4. **Como lidar com grandes conjuntos de dados de forma eficiente?**
-   - Processe dados em lotes e gerencie o uso de memória com cuidado.
-5. **É possível integrar o Aspose.Cells com outras bibliotecas Java?**
-   - Com certeza, pois é compatível com a maioria dos ambientes e ferramentas de desenvolvimento Java.
+
+**Como instalo o Aspose.Cells para Java?**  
+Use Maven ou Gradle para adicionar a dependência, conforme detalhado acima.
+
+**Posso usar o Aspose.Cells sem uma licença?**  
+Sim, mas com limitações como marcas d'água de avaliação e recursos restritos.
+
+**Quais são os principais benefícios de usar o Aspose.Cells?**  
+Ele oferece recursos robustos de manipulação do Excel com esforço mínimo de codificação.
+
+**Como lidar com grandes conjuntos de dados de forma eficiente?**  
+Processe dados em lotes e gerencie o uso de memória com cuidado.
+
+**É possível integrar o Aspose.Cells com outras bibliotecas Java?**  
+Com certeza, pois é compatível com a maioria dos ambientes e ferramentas de desenvolvimento Java.
 
 ## Recursos
 - [Documentação do Aspose.Cells](https://reference.aspose.com/cells/java/)

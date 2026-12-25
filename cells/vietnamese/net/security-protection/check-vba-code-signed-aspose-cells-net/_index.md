@@ -127,20 +127,20 @@ Hãy thử áp dụng các bước này vào ứng dụng .NET của bạn để
 
 ## Phần Câu hỏi thường gặp
 
-1. **Dự án VBA được ký có nghĩa là gì?**
-   - Một dự án VBA đã ký cho biết mã đã được xác minh kỹ thuật số, đảm bảo tính toàn vẹn và độ tin cậy về nguồn gốc.
+**Dự án VBA được ký có nghĩa là gì?**  
+Một dự án VBA đã ký cho biết mã đã được xác minh kỹ thuật số, đảm bảo tính toàn vẹn và độ tin cậy về nguồn gốc.
 
-2. **Làm thế nào tôi có thể tự động kiểm tra các dự án VBA đã ký?**
-   - Tích hợp kiểm tra này vào quy trình xây dựng hoặc kiểm tra bảo mật của bạn bằng API Aspose.Cells.
+**Làm thế nào tôi có thể tự động kiểm tra các dự án VBA đã ký?**  
+Tích hợp kiểm tra này vào quy trình xây dựng hoặc kiểm tra bảo mật của bạn bằng API Aspose.Cells.
 
-3. **Aspose.Cells có thể xử lý các tệp Excel lớn một cách hiệu quả không?**
-   - Có, với khả năng quản lý tài nguyên phù hợp, nó được thiết kế để xử lý hiệu quả các bảng tính lớn.
+**Aspose.Cells có thể xử lý các tệp Excel lớn một cách hiệu quả không?**  
+Có, với khả năng quản lý tài nguyên phù hợp, nó được thiết kế để xử lý hiệu quả các bảng tính lớn.
 
-4. **Có cần phải có giấy phép cho tất cả tính năng của Aspose.Cells không?**
-   - Một số tính năng nâng cao yêu cầu phải mua giấy phép, nhưng nhiều chức năng có sẵn trong bản dùng thử miễn phí.
+**Có cần phải có giấy phép cho tất cả tính năng của Aspose.Cells không?**  
+Một số tính năng nâng cao yêu cầu phải mua giấy phép, nhưng nhiều chức năng có sẵn trong bản dùng thử miễn phí.
 
-5. **Tôi có thể nhận được hỗ trợ như thế nào nếu gặp vấn đề?**
-   - Thăm nom [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9) để được hỗ trợ và mẹo khắc phục sự cố.
+**Tôi có thể nhận được hỗ trợ như thế nào nếu gặp vấn đề?**  
+Thăm nom [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9) để được hỗ trợ và mẹo khắc phục sự cố.
 
 ## Tài nguyên
 

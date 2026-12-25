@@ -159,16 +159,20 @@ estas alturas, ya deberías estar familiarizado con Aspose.Cells para .NET para 
 
 ## Sección de preguntas frecuentes
 
-1. **¿Puedo usar Aspose.Cells para .NET con versiones anteriores de Excel?**
-   - Sí, admite una amplia gama de formatos de Excel, incluidos los antiguos.
-2. **¿Cómo puedo manejar los errores durante la creación de un libro de trabajo?**
-   - Implemente bloques try-catch para gestionar excepciones con elegancia.
-3. **¿Existe soporte para formato condicional?**
-   - Aspose.Cells ofrece amplias funciones para un estilo avanzado, incluido el formato condicional.
-4. **¿Puedo modificar archivos Excel existentes?**
-   - ¡Por supuesto! Puedes cargar y editar cualquier archivo de Excel compatible con la biblioteca.
-5. **¿Dónde puedo encontrar más documentación sobre Aspose.Cells?**
-   - Visita [Documentación de Aspose.Cells](https://reference.aspose.com/cells/net/) para obtener orientación detallada.
+**¿Puedo usar Aspose.Cells para .NET con versiones anteriores de Excel?**  
+Sí, admite una amplia gama de formatos de Excel, incluidos los antiguos.
+
+**¿Cómo puedo manejar los errores durante la creación de un libro de trabajo?**  
+Implemente bloques try-catch para gestionar excepciones con elegancia.
+
+**¿Existe soporte para formato condicional?**  
+Aspose.Cells ofrece amplias funciones para un estilo avanzado, incluido el formato condicional.
+
+**¿Puedo modificar archivos Excel existentes?**  
+¡Por supuesto! Puedes cargar y editar cualquier archivo de Excel compatible con la biblioteca.
+
+**¿Dónde puedo encontrar más documentación sobre Aspose.Cells?**  
+Visita [Documentación de Aspose.Cells](https://reference.aspose.com/cells/net/) para obtener orientación detallada.
 
 ## Recursos
 - **Documentación**: https://reference.aspose.com/cells/net/

@@ -146,16 +146,21 @@ Dans ce tutoriel, nous avons découvert comment définir les marges de page avec
 Pourquoi ne pas essayer ? Commencez dès aujourd'hui à implémenter ces solutions dans vos applications !
 
 ## Section FAQ
-1. **Puis-je utiliser Aspose.Cells avec .NET Core ?**
-   - Oui, Aspose.Cells prend en charge les applications .NET Framework et .NET Core.
-2. **Comment gérer les exceptions lors de la définition des marges de page ?**
-   - Enveloppez votre code dans des blocs try-catch pour gérer les erreurs potentielles avec élégance.
-3. **Est-il possible de définir des unités personnalisées pour les marges autres que les pouces ?**
-   - Oui, Aspose.Cells prend en charge diverses unités de mesure ; reportez-vous à la documentation pour plus de détails.
-4. **Que dois-je faire si la mise en page de mon document change de manière inattendue après avoir défini les marges ?**
-   - Vérifiez que tous les paramètres de marge sont correctement appliqués et recherchez d’éventuels styles ou formats conflictuels.
-5. **Comment puis-je automatiser la génération de rapports Excel avec Aspose.Cells ?**
-   - Utilisez l'API d'Aspose.Cells pour créer, modifier et enregistrer par programmation des fichiers Excel en fonction de vos besoins en données.
+
+**Puis-je utiliser Aspose.Cells avec .NET Core ?**  
+Oui, Aspose.Cells prend en charge les applications .NET Framework et .NET Core.
+
+**Comment gérer les exceptions lors de la définition des marges de page ?**  
+Enveloppez votre code dans des blocs try-catch pour gérer les erreurs potentielles avec élégance.
+
+**Est-il possible de définir des unités personnalisées pour les marges autres que les pouces ?**  
+Oui, Aspose.Cells prend en charge diverses unités de mesure ; reportez-vous à la documentation pour plus de détails.
+
+**Que dois-je faire si la mise en page de mon document change de manière inattendue après avoir défini les marges ?**  
+Vérifiez que tous les paramètres de marge sont correctement appliqués et recherchez d’éventuels styles ou formats conflictuels.
+
+**Comment puis-je automatiser la génération de rapports Excel avec Aspose.Cells ?**  
+Utilisez l'API d'Aspose.Cells pour créer, modifier et enregistrer par programmation des fichiers Excel en fonction de vos besoins en données.
 
 ## Ressources
 - [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/)

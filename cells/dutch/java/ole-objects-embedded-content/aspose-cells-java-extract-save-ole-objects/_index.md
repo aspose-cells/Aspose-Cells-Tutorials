@@ -171,16 +171,20 @@ Overweeg de extra functies van Aspose.Cells, zoals grafiekmanipulatie of geavanc
 
 ## FAQ-sectie
 
-1. **Hoe ga ik om met niet-ondersteunde OLE-objectindelingen?**
-   - Gebruik een standaardformaat (zoals JPG) voor onbekende objecten.
-2. **Kan ik OLE-objecten uit meerdere werkbladen halen?**
-   - Ja, herhaal het extractieproces voor elk werkblad in de werkmap.
-3. **Wat als een OLE-object niet correct wordt opgeslagen?**
-   - Controleer de bestandsrechten en zorg dat de paden naar de uitvoermappen correct zijn.
-4. **Ondersteunt Aspose.Cells alle Excel-versies?**
-   - Aspose.Cells ondersteunt een breed scala aan Excel-indelingen, waaronder oudere indelingen zoals XLS.
-5. **Hoe optimaliseer ik de prestaties bij het werken met grote bestanden?**
-   - Overweeg om de gegevens in delen te verwerken of gebruik te maken van filestreamingtechnieken om het geheugengebruik effectief te beheren.
+**Hoe ga ik om met niet-ondersteunde OLE-objectindelingen?**  
+Gebruik een standaardformaat (zoals JPG) voor onbekende objecten.
+
+**Kan ik OLE-objecten uit meerdere werkbladen halen?**  
+Ja, herhaal het extractieproces voor elk werkblad in de werkmap.
+
+**Wat als een OLE-object niet correct wordt opgeslagen?**  
+Controleer de bestandsrechten en zorg dat de paden naar de uitvoermappen correct zijn.
+
+**Ondersteunt Aspose.Cells alle Excel-versies?**  
+Aspose.Cells ondersteunt een breed scala aan Excel-indelingen, waaronder oudere indelingen zoals XLS.
+
+**Hoe optimaliseer ik de prestaties bij het werken met grote bestanden?**  
+Overweeg om de gegevens in delen te verwerken of gebruik te maken van filestreamingtechnieken om het geheugengebruik effectief te beheren.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/cells/java/)

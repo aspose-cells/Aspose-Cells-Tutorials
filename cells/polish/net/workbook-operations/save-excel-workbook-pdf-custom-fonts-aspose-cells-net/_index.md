@@ -98,16 +98,21 @@ Aby jeszcze bardziej rozwinąć swoje umiejętności, zapoznaj się z dodatkowym
 **Następne kroki**: Spróbuj wdrożyć to rozwiązanie w swoich projektach i poeksperymentuj z innymi opcjami dostosowywania udostępnianymi przez Aspose.Cells.
 
 ## Sekcja FAQ
-1. **Jakich formatów plików mogę używać w przypadku czcionek niestandardowych?**
-   - Obsługiwane formaty czcionek obejmują pliki .ttf i .otf.
-2. **Czy mogę zastosować te ustawienia do wielu skoroszytów jednocześnie?**
-   - Tak, możesz skonfigurować `IndividualFontConfigs` raz i używać go ponownie w różnych skoroszytach.
-3. **Czy korzystanie z Aspose.Cells jest bezpłatne?**
-   - Dostępna jest wersja próbna do oceny. Aby uzyskać pełną funkcjonalność, wymagana jest licencja.
-4. **Czy mogę zintegrować tę funkcję z innymi systemami?**
-   - Tak, możesz łatwo zintegrować Aspose.Cells z istniejącymi aplikacjami i przepływami pracy .NET.
-5. **Jak rozwiązać problemy z licencjonowaniem czcionek?**
-   - Upewnij się, że posiadasz niezbędne licencje na wszelkie niestandardowe czcionki używane w dokumentach.
+
+**Jakich formatów plików mogę używać w przypadku czcionek niestandardowych?**  
+Obsługiwane formaty czcionek obejmują pliki .ttf i .otf.
+
+**Czy mogę zastosować te ustawienia do wielu skoroszytów jednocześnie?**  
+Tak, możesz skonfigurować `IndividualFontConfigs` raz i używać go ponownie w różnych skoroszytach.
+
+**Czy korzystanie z Aspose.Cells jest bezpłatne?**  
+Dostępna jest wersja próbna do oceny. Aby uzyskać pełną funkcjonalność, wymagana jest licencja.
+
+**Czy mogę zintegrować tę funkcję z innymi systemami?**  
+Tak, możesz łatwo zintegrować Aspose.Cells z istniejącymi aplikacjami i przepływami pracy .NET.
+
+**Jak rozwiązać problemy z licencjonowaniem czcionek?**  
+Upewnij się, że posiadasz niezbędne licencje na wszelkie niestandardowe czcionki używane w dokumentach.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/)

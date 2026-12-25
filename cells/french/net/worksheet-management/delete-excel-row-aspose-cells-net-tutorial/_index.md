@@ -158,28 +158,23 @@ Pour explorer davantage les fonctionnalités d'Aspose.Cells, pensez à vous plon
 
 ## Section FAQ
 
-1. **Comment supprimer plusieurs lignes à la fois ?**
-   
-   Utilisez le `DeleteRows` méthode, spécifiant l'index de départ et le nombre de lignes à supprimer :
-   ```csharp
+**Comment supprimer plusieurs lignes à la fois ?**  
+Utilisez le `DeleteRows` méthode, spécifiant l'index de départ et le nombre de lignes à supprimer :
+```csharp
    worksheet.Cells.DeleteRows(2, 3); // Supprime 3 lignes à partir de l'index de ligne 2
    ```
 
-2. **Aspose.Cells peut-il gérer efficacement les fichiers Excel volumineux ?**
-   
-   Oui, il est conçu pour la performance avec des techniques de gestion de la mémoire efficaces.
+**Aspose.Cells peut-il gérer efficacement les fichiers Excel volumineux ?**  
+Oui, il est conçu pour la performance avec des techniques de gestion de la mémoire efficaces.
 
-3. **Quelles sont les options de licence pour Aspose.Cells ?**
-   
-   Vous pouvez commencer par un essai gratuit et acheter des licences en fonction de vos besoins.
+**Quelles sont les options de licence pour Aspose.Cells ?**  
+Vous pouvez commencer par un essai gratuit et acheter des licences en fonction de vos besoins.
 
-4. **Existe-t-il une assistance disponible si je rencontre des problèmes ?**
-   
-   Le [Forum Aspose](https://forum.aspose.com/c/cells/9) est une excellente ressource de soutien et d’assistance communautaire.
+**Existe-t-il une assistance disponible si je rencontre des problèmes ?**  
+Le [Forum Aspose](https://forum.aspose.com/c/cells/9) est une excellente ressource de soutien et d’assistance communautaire.
 
-5. **Comment formater des cellules après avoir supprimé des lignes ?**
-   
-   Utilisez le `Cells` propriété permettant d'accéder et de styliser les cellules de votre feuille de calcul selon vos besoins.
+**Comment formater des cellules après avoir supprimé des lignes ?**  
+Utilisez le `Cells` propriété permettant d'accéder et de styliser les cellules de votre feuille de calcul selon vos besoins.
 
 ## Ressources
 

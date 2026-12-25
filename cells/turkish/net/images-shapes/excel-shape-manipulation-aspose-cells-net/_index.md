@@ -145,20 +145,20 @@ Excel belgenizin görsellerini kontrol altına almaya hazır mısınız? Bugün 
 
 ## SSS Bölümü (H2)
 
-1. **Aspose.Cells for .NET nedir?**
-   - C# kullanarak Excel dosyalarını programlı olarak yönetmek ve düzenlemek için güçlü bir kütüphanedir.
-   
-2. **Birden fazla şeklin Z sırasını aynı anda nasıl değiştirebilirim?**
-   - Şekil koleksiyonunuzda yineleme yapın ve uygulayın `ToFrontOrBack()` her birine ayrı ayrı.
+**Aspose.Cells for .NET nedir?**  
+C# kullanarak Excel dosyalarını programlı olarak yönetmek ve düzenlemek için güçlü bir kütüphanedir.
 
-3. **Aspose.Cells for .NET'i diğer programlama dilleriyle birlikte kullanabilir miyim?**
-   - Evet, Java, Python ve daha fazlası dahil olmak üzere çeşitli platformları destekler.
+**Birden fazla şeklin Z sırasını aynı anda nasıl değiştirebilirim?**  
+Şekil koleksiyonunuzda yineleme yapın ve uygulayın `ToFrontOrBack()` her birine ayrı ayrı.
 
-4. **Dosyayı kaydettikten sonra değişikliklerim yansıtılmazsa ne olur?**
-   - Doğru şekillere eriştiğinizden ve bunları değiştirdiğinizden emin olun.
+**Aspose.Cells for .NET'i diğer programlama dilleriyle birlikte kullanabilir miyim?**  
+Evet, Java, Python ve daha fazlası dahil olmak üzere çeşitli platformları destekler.
 
-5. **Genişletilmiş test için geçici lisansı nasıl alabilirim?**
-   - Ziyaret etmek [Aspose'nin Geçici Lisans sayfası](https://purchase.aspose.com/temporary-license/) Birini talep etmek.
+**Dosyayı kaydettikten sonra değişikliklerim yansıtılmazsa ne olur?**  
+Doğru şekillere eriştiğinizden ve bunları değiştirdiğinizden emin olun.
+
+**Genişletilmiş test için geçici lisansı nasıl alabilirim?**  
+Ziyaret etmek [Aspose'nin Geçici Lisans sayfası](https://purchase.aspose.com/temporary-license/) Birini talep etmek.
 
 ## Kaynaklar
 

@@ -160,20 +160,20 @@ Most már megtanultad, hogyan hozhatsz létre és formázhatsz cellatartományok
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells .NET-hez?**
-   - Egy olyan függvénytár, amely lehetővé teszi Excel-fájlok programozott létrehozását, módosítását és formázását C# használatával.
+**Mi az Aspose.Cells .NET-hez?**  
+Egy olyan függvénytár, amely lehetővé teszi Excel-fájlok programozott létrehozását, módosítását és formázását C# használatával.
 
-2. **Hogyan telepítsem az Aspose.Cells-t?**
-   - Használja a .NET CLI-t vagy a csomagkezelőt a beállítási szakaszban részletezettek szerint.
+**Hogyan telepítsem az Aspose.Cells-t?**  
+Használja a .NET CLI-t vagy a csomagkezelőt a beállítási szakaszban részletezettek szerint.
 
-3. **Alkalmazhatok különböző stílusokat különböző cellákra?**
-   - Igen, több létrehozásával `Style` tárgyak és azok egyenkénti alkalmazása.
+**Alkalmazhatok különböző stílusokat különböző cellákra?**  
+Igen, több létrehozásával `Style` tárgyak és azok egyenkénti alkalmazása.
 
-4. **Milyen gyakori problémák merülnek fel az Excel-cellák Aspose.Cells segítségével történő formázásakor?**
-   - Gyakori problémák közé tartoznak a helytelen tartománydefiníciók vagy a hiányzó stílusjelzők bizonyos attribútumokhoz.
+**Milyen gyakori problémák merülnek fel az Excel-cellák Aspose.Cells segítségével történő formázásakor?**  
+Gyakori problémák közé tartoznak a helytelen tartománydefiníciók vagy a hiányzó stílusjelzők bizonyos attribútumokhoz.
 
-5. **Hol kaphatok további segítséget, ha szükségem van rá?**
-   - Látogassa meg a [Aspose fórum](https://forum.aspose.com/c/cells/9) támogatásért és további kérdésekért.
+**Hol kaphatok további segítséget, ha szükségem van rá?**  
+Látogassa meg a [Aspose fórum](https://forum.aspose.com/c/cells/9) támogatásért és további kérdésekért.
 
 ## Erőforrás
 

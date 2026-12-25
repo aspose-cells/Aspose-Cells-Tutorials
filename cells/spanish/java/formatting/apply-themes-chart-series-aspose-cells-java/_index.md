@@ -156,20 +156,20 @@ Aprendió a aplicar temas a una serie de gráficos con Aspose.Cells para Java. E
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cuál es la diferencia entre Accent_6 y otros ThemeColors?**
-   - Accent_6 es uno de varios colores de tema predefinidos en Aspose.Cells, cada uno de los cuales proporciona una paleta de colores distinta que se puede personalizar para lograr transparencia e intensidad.
+**¿Cuál es la diferencia entre Accent_6 y otros ThemeColors?**  
+Accent_6 es uno de varios colores de tema predefinidos en Aspose.Cells, cada uno de los cuales proporciona una paleta de colores distinta que se puede personalizar para lograr transparencia e intensidad.
 
-2. **¿Puedo aplicar temas a varias series de gráficos a la vez?**
-   - Sí, puedes iterar a través de la colección de series y aplicar temas de manera similar a como se demostró con la primera serie.
+**¿Puedo aplicar temas a varias series de gráficos a la vez?**  
+Sí, puedes iterar a través de la colección de series y aplicar temas de manera similar a como se demostró con la primera serie.
 
-3. **¿Cómo cambio el tipo de relleno de un área de gráfico?**
-   - Usar `setFillType(FillType)` Método para especificar diferentes estilos de relleno, como relleno degradado o de patrón.
+**¿Cómo cambio el tipo de relleno de un área de gráfico?**  
+Usar `setFillType(FillType)` Método para especificar diferentes estilos de relleno, como relleno degradado o de patrón.
 
-4. **¿Aspose.Cells para Java es compatible con todas las versiones de archivos Excel?**
-   - Sí, Aspose.Cells admite varias versiones de formatos de Excel, incluidos XLS y XLSX.
+**¿Aspose.Cells para Java es compatible con todas las versiones de archivos Excel?**  
+Sí, Aspose.Cells admite varias versiones de formatos de Excel, incluidos XLS y XLSX.
 
-5. **¿Cuáles son algunos problemas comunes que surgen al configurar temas?**
-   - Pueden surgir problemas debido a rutas de archivos incorrectas o tipos de relleno no admitidos; asegúrese de que las rutas sean precisas y utilice configuraciones de relleno compatibles.
+**¿Cuáles son algunos problemas comunes que surgen al configurar temas?**  
+Pueden surgir problemas debido a rutas de archivos incorrectas o tipos de relleno no admitidos; asegúrese de que las rutas sean precisas y utilice configuraciones de relleno compatibles.
 
 ## Recursos
 - **Documentación:** [Referencia de Java de Aspose Cells](https://reference.aspose.com/cells/java/)

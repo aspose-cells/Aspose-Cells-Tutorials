@@ -145,20 +145,20 @@ Redo att testa det? Implementera lösningen i dina projekt idag!
 
 ## FAQ-sektion
 
-1. **Kan jag bara exportera specifika kalkylblad till HTML?**  
-   Ja, du kan konfigurera `HtmlSaveOptions` för att exportera valda kalkylblad med hjälp av kalkylbladsindex.
+**Kan jag bara exportera specifika kalkylblad till HTML?**  
+Ja, du kan konfigurera `HtmlSaveOptions` för att exportera valda kalkylblad med hjälp av kalkylbladsindex.
 
-2. **Vad händer om min Excel-fil innehåller diagram och bilder? Hur hanteras de vid export?**  
-   Diagram och bilder konverteras automatiskt till sina HTML-motsvarigheter för webbkompatibilitet.
+**Vad händer om min Excel-fil innehåller diagram och bilder? Hur hanteras de vid export?**  
+Diagram och bilder konverteras automatiskt till sina HTML-motsvarigheter för webbkompatibilitet.
 
-3. **Är det möjligt att behålla den ursprungliga formateringen i HTML?**  
-   Aspose.Cells strävar efter att bevara så mycket formatering som möjligt, men komplexa Excel-funktioner kan behöva manuella justeringar efter export.
+**Är det möjligt att behålla den ursprungliga formateringen i HTML?**  
+Aspose.Cells strävar efter att bevara så mycket formatering som möjligt, men komplexa Excel-funktioner kan behöva manuella justeringar efter export.
 
-4. **Hur hanterar jag stora filer utan att minnet tar slut?**  
-   Överväg att bearbeta filer i bitar eller använda Aspose.Cells strömningsfunktioner om dessa är tillgängliga för din version.
+**Hur hanterar jag stora filer utan att minnet tar slut?**  
+Överväg att bearbeta filer i bitar eller använda Aspose.Cells strömningsfunktioner om dessa är tillgängliga för din version.
 
-5. **Var kan jag hitta mer avancerade anpassningsalternativ för HTML-export?**  
-   Besök [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/) för en omfattande lista över funktioner och inställningar.
+**Var kan jag hitta mer avancerade anpassningsalternativ för HTML-export?**  
+Besök [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/) för en omfattande lista över funktioner och inställningar.
 
 ## Resurser
 - **Dokumentation**: [Aspose.Cells .NET-referens](https://reference.aspose.com/cells/net/)

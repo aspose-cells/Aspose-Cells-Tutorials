@@ -163,20 +163,20 @@ Prêt à améliorer vos applications .NET ? Essayez ces techniques dès aujourd
 
 ## Section FAQ
 
-1. **Puis-je détecter les formats de fichiers pour les documents non Microsoft Office à l’aide d’Aspose.Cells ?**
-   - Bien que principalement conçu pour les documents Microsoft Office, Aspose.Cells peut prendre en charge des fonctionnalités limitées avec d'autres formats via des bibliothèques associées telles qu'Aspose.Cells ou Aspose.Slides.
+**Puis-je détecter les formats de fichiers pour les documents non Microsoft Office à l’aide d’Aspose.Cells ?**  
+Bien que principalement conçu pour les documents Microsoft Office, Aspose.Cells peut prendre en charge des fonctionnalités limitées avec d'autres formats via des bibliothèques associées telles qu'Aspose.Cells ou Aspose.Slides.
 
-2. **Existe-t-il une différence de performances lors de la détection de fichiers cryptés ?**
-   - La détection des formats de fichiers des documents cryptés peut prendre un peu plus de temps en raison du processus de décryptage, mais reste généralement efficace.
+**Existe-t-il une différence de performances lors de la détection de fichiers cryptés ?**  
+La détection des formats de fichiers des documents cryptés peut prendre un peu plus de temps en raison du processus de décryptage, mais reste généralement efficace.
 
-3. **Comment gérer les formats de fichiers non pris en charge ?**
-   - Le `DetectFileFormat` la méthode renvoie une erreur ou un statut approprié si elle rencontre un format non pris en charge.
+**Comment gérer les formats de fichiers non pris en charge ?**  
+Le `DetectFileFormat` la méthode renvoie une erreur ou un statut approprié si elle rencontre un format non pris en charge.
 
-4. **Quels sont les problèmes courants lors de la détection des formats de fichiers et comment peuvent-ils être résolus ?**
-   - Assurez-vous que votre bibliothèque Aspose.Cells est à jour pour éviter les problèmes de compatibilité. Vérifiez toujours que les autorisations sont suffisantes lorsque vous accédez à des fichiers chiffrés.
+**Quels sont les problèmes courants lors de la détection des formats de fichiers et comment peuvent-ils être résolus ?**  
+Assurez-vous que votre bibliothèque Aspose.Cells est à jour pour éviter les problèmes de compatibilité. Vérifiez toujours que les autorisations sont suffisantes lorsque vous accédez à des fichiers chiffrés.
 
-5. **Puis-je utiliser Aspose.Cells sur un environnement de serveur Web ?**
-   - Oui, Aspose.Cells peut être déployé dans divers environnements, y compris les serveurs Web, à condition que les exigences du framework .NET soient respectées.
+**Puis-je utiliser Aspose.Cells sur un environnement de serveur Web ?**  
+Oui, Aspose.Cells peut être déployé dans divers environnements, y compris les serveurs Web, à condition que les exigences du framework .NET soient respectées.
 
 ## Ressources
 - [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/)

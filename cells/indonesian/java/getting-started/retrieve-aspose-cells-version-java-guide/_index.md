@@ -120,16 +120,20 @@ Anda kini telah mempelajari cara memeriksa versi pustaka Aspose.Cells dalam apli
 
 ## GYIK szekció
 
-1. **Bagaimana kalau `CellsHelper.getVersion()` mengembalikan null?**
-   - Pastikan pustaka Aspose.Cells ditambahkan dengan benar ke dependensi proyek Anda dan tidak ada konflik dengan pustaka lainnya.
-2. **Bisakah saya menggunakan metode ini dalam lingkungan produksi?**
-   - Ya, memeriksa versi dapat menjadi bagian dari rutinitas diagnostik atau pencatatan aplikasi Anda.
-3. **Seberapa sering saya harus memeriksa pembaruan Aspose.Cells?**
-   - Disarankan untuk meninjau rilis baru secara berkala untuk memanfaatkan peningkatan dan fitur baru.
-4. **Apakah perlu menangani pengecualian saat mengambil versi pustaka?**
-   - Merupakan praktik yang baik untuk menerapkan penanganan kesalahan guna membuat aplikasi Anda lebih tangguh.
-5. **Apa kata kunci ekor panjang untuk Aspose.Cells di Java?**
-   - Pertimbangkan frasa seperti "menerapkan pemeriksaan versi Aspose.Cells" atau "manajemen kompatibilitas Aspose.Cells."
+**Bagaimana kalau `CellsHelper.getVersion()` mengembalikan null?**  
+Pastikan pustaka Aspose.Cells ditambahkan dengan benar ke dependensi proyek Anda dan tidak ada konflik dengan pustaka lainnya.
+
+**Bisakah saya menggunakan metode ini dalam lingkungan produksi?**  
+Ya, memeriksa versi dapat menjadi bagian dari rutinitas diagnostik atau pencatatan aplikasi Anda.
+
+**Seberapa sering saya harus memeriksa pembaruan Aspose.Cells?**  
+Disarankan untuk meninjau rilis baru secara berkala untuk memanfaatkan peningkatan dan fitur baru.
+
+**Apakah perlu menangani pengecualian saat mengambil versi pustaka?**  
+Merupakan praktik yang baik untuk menerapkan penanganan kesalahan guna membuat aplikasi Anda lebih tangguh.
+
+**Apa kata kunci ekor panjang untuk Aspose.Cells di Java?**  
+Pertimbangkan frasa seperti "menerapkan pemeriksaan versi Aspose.Cells" atau "manajemen kompatibilitas Aspose.Cells."
 
 ## Erőforrás
 

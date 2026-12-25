@@ -122,16 +122,22 @@ A Java memóriakezelési legjobb gyakorlatok betartása biztosítja az Aspose.Ce
 Ebben az oktatóanyagban megtanultad, hogyan használhatod az Aspose.Cells for Java függvényt adott cellatartományok kijelölésére egy Excel-munkalapon belül. A következő lépéseket követve automatizálhatod a táblázatkezelési feladatokat, és hatékonyan integrálhatod azokat nagyobb rendszerekbe.
 További kutatáshoz próbáljon meg különböző adattípusokat manipulálni, vagy integrálja megoldását más alkalmazásokkal. Ha kérdése van, tekintse meg az alábbi forrásokat.
 ## GYIK szekció
-1. **Hogyan telepíthetem az Aspose.Cells for Java-t Eclipse-ben?**
-   - Adja hozzá a Maven függőséget a `pom.xml`, és az Eclipse elintézi a többit.
-2. **Mit jelent a `selectRange` módszer csinálni?**
-   - Kijelöl egy megadott cellatartományt, lehetővé téve a műveleteket vagy a formázást.
-3. **Használhatom az Aspose.Cells-t licenc vásárlása nélkül?**
-   - Igen, de korlátozásokkal. Fontolja meg egy ideiglenes licenc beszerzését a kibővített funkciókhoz.
-4. **Hogyan optimalizálhatom a teljesítményt nagy Excel-fájlok kezelésekor?**
-   - Csak a szükséges munkalapokat töltse be, és minimalizálja a tartományalapú műveleteket.
-5. **Hol találok részletesebb dokumentációt az Aspose.Cells-ről?**
-   - Látogassa meg a [Aspose.Cells Java dokumentáció](https://reference.aspose.com/cells/java/) átfogó útmutatókért.
+
+**Hogyan telepíthetem az Aspose.Cells for Java-t Eclipse-ben?**  
+Adja hozzá a Maven függőséget a `pom.xml`, és az Eclipse elintézi a többit.
+
+**Mit jelent a `selectRange` módszer csinálni?**  
+Kijelöl egy megadott cellatartományt, lehetővé téve a műveleteket vagy a formázást.
+
+**Használhatom az Aspose.Cells-t licenc vásárlása nélkül?**  
+Igen, de korlátozásokkal. Fontolja meg egy ideiglenes licenc beszerzését a kibővített funkciókhoz.
+
+**Hogyan optimalizálhatom a teljesítményt nagy Excel-fájlok kezelésekor?**  
+Csak a szükséges munkalapokat töltse be, és minimalizálja a tartományalapú műveleteket.
+
+**Hol találok részletesebb dokumentációt az Aspose.Cells-ről?**  
+Látogassa meg a [Aspose.Cells Java dokumentáció](https://reference.aspose.com/cells/java/) átfogó útmutatókért.
+
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Cells Java referencia](https://reference.aspose.com/cells/java/)
 - **Letöltés:** [Legújabb kiadások](https://releases.aspose.com/cells/java/)

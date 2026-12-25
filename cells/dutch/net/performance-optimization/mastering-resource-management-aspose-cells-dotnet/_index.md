@@ -123,16 +123,20 @@ Ontdek de verdere functionaliteiten van Aspose.Cells door de uitgebreide documen
 
 ## FAQ-sectie
 
-1. **Wat is het verschil tussen Dispose- en 'using'-statements?**
-   - `Dispose` geeft handmatig bronnen vrij, terwijl 'using' automatisch de verwijdering regelt wanneer de scope eindigt.
-2. **Kan ik Aspose.Cells gebruiken zonder licentie?**
-   - Ja, maar met beperkingen. Overweeg een gratis proefversie of tijdelijke licentie aan te schaffen voor volledige toegang.
-3. **Welke invloed heeft resourcemanagement op de prestaties?**
-   - Goed beheer voorkomt geheugenlekken en zorgt ervoor dat applicaties efficiënt en soepel werken.
-4. **Wat zijn de meest voorkomende problemen bij het beheren van resources in Aspose.Cells?**
-   - Als u vergeet om objecten handmatig te verwijderen, kunnen er geheugenlekken ontstaan. Door 'using'-instructies te gebruiken, beperkt u dit risico.
-5. **Waar kan ik meer voorbeelden vinden van het gebruik van Aspose.Cells?**
-   - De officiële documentatie en GitHub-repositories bieden talloze codevoorbeelden en use cases.
+**Wat is het verschil tussen Dispose- en 'using'-statements?**  
+`Dispose` geeft handmatig bronnen vrij, terwijl 'using' automatisch de verwijdering regelt wanneer de scope eindigt.
+
+**Kan ik Aspose.Cells gebruiken zonder licentie?**  
+Ja, maar met beperkingen. Overweeg een gratis proefversie of tijdelijke licentie aan te schaffen voor volledige toegang.
+
+**Welke invloed heeft resourcemanagement op de prestaties?**  
+Goed beheer voorkomt geheugenlekken en zorgt ervoor dat applicaties efficiënt en soepel werken.
+
+**Wat zijn de meest voorkomende problemen bij het beheren van resources in Aspose.Cells?**  
+Als u vergeet om objecten handmatig te verwijderen, kunnen er geheugenlekken ontstaan. Door 'using'-instructies te gebruiken, beperkt u dit risico.
+
+**Waar kan ik meer voorbeelden vinden van het gebruik van Aspose.Cells?**  
+De officiële documentatie en GitHub-repositories bieden talloze codevoorbeelden en use cases.
 
 ## Bronnen
 - [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/)

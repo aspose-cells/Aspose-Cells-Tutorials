@@ -146,16 +146,21 @@ Trong hướng dẫn này, chúng tôi đã khám phá cách quản lý các phi
 Các bước tiếp theo bao gồm thử nghiệm các cấu hình khác nhau hoặc tích hợp các tính năng này vào các dự án lớn hơn. Khám phá [Tài liệu Aspose](https://reference.aspose.com/cells/java/) để có những khả năng nâng cao hơn.
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để kiểm tra xem giấy phép Aspose.Cells của tôi có hợp lệ không?**
-   - Đảm bảo đường dẫn tệp giấy phép của bạn được thiết lập chính xác và gọi `license.setLicense()` để xác thực.
-2. **Tôi có thể tải nhiều bảng tính có bộ lọc khác nhau cùng lúc không?**
-   - Có, cấu hình riêng biệt `LoadOptions` các trường hợp cho mỗi sổ làm việc khi cần thiết.
-3. **Tôi phải làm gì nếu không lưu được bảng tính?**
-   - Xác minh quyền của tệp trong thư mục đầu ra và đảm bảo có đủ dung lượng đĩa.
-4. **Làm thế nào tôi có thể loại trừ các thành phần khác như bình luận hoặc bảng tính trong khi tải?**
-   - Sử dụng các bộ lọc bổ sung như `LoadDataFilterOptions.COMMENTS` ở trong `LoadFilter`.
-5. **Lợi ích của việc sử dụng Aspose.Cells để quản lý phiên bản là gì?**
-   - Nó đơn giản hóa việc theo dõi và đảm bảo khả năng tương thích trên nhiều môi trường khác nhau.
+
+**Làm thế nào để kiểm tra xem giấy phép Aspose.Cells của tôi có hợp lệ không?**  
+Đảm bảo đường dẫn tệp giấy phép của bạn được thiết lập chính xác và gọi `license.setLicense()` để xác thực.
+
+**Tôi có thể tải nhiều bảng tính có bộ lọc khác nhau cùng lúc không?**  
+Có, cấu hình riêng biệt `LoadOptions` các trường hợp cho mỗi sổ làm việc khi cần thiết.
+
+**Tôi phải làm gì nếu không lưu được bảng tính?**  
+Xác minh quyền của tệp trong thư mục đầu ra và đảm bảo có đủ dung lượng đĩa.
+
+**Làm thế nào tôi có thể loại trừ các thành phần khác như bình luận hoặc bảng tính trong khi tải?**  
+Sử dụng các bộ lọc bổ sung như `LoadDataFilterOptions.COMMENTS` ở trong `LoadFilter`.
+
+**Lợi ích của việc sử dụng Aspose.Cells để quản lý phiên bản là gì?**  
+Nó đơn giản hóa việc theo dõi và đảm bảo khả năng tương thích trên nhiều môi trường khác nhau.
 
 ## Tài nguyên
 - [Tài liệu về Aspose Cells](https://reference.aspose.com/cells/java/)

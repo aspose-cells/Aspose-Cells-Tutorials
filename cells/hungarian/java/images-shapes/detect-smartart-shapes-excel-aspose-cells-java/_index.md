@@ -149,20 +149,20 @@ Ebben az oktatóanyagban megtanultad, hogyan észlelhetsz SmartArt alakzatokat E
 
 ## GYIK szekció
 
-1. **Hogyan kezelhetek több alakzatot egy munkalapon?**
-   - Iterálja az alakzatok gyűjteményét a következő használatával: `ws.getShapes().toArray()` hogy mindegyiket egyenként feldolgozzuk.
+**Hogyan kezelhetek több alakzatot egy munkalapon?**  
+Iterálja az alakzatok gyűjteményét a következő használatával: `ws.getShapes().toArray()` hogy mindegyiket egyenként feldolgozzuk.
 
-2. **Más típusú alakzatokat is tudok érzékelni?**
-   - Igen, az Aspose.Cells olyan metódusokat kínál, mint a `isChart()`, `isTextBox()`stb., különféle alakzatok detektálására.
+**Más típusú alakzatokat is tudok érzékelni?**  
+Igen, az Aspose.Cells olyan metódusokat kínál, mint a `isChart()`, `isTextBox()`stb., különféle alakzatok detektálására.
 
-3. **Mi van, ha az Excel-fájlom nem tartalmaz SmartArt-alakzatokat?**
-   - A metódus hamis értéket ad vissza, ami azt jelzi, hogy nincs SmartArt-ábra a vizsgált alakzatgyűjteményben.
+**Mi van, ha az Excel-fájlom nem tartalmaz SmartArt-alakzatokat?**  
+A metódus hamis értéket ad vissza, ami azt jelzi, hogy nincs SmartArt-ábra a vizsgált alakzatgyűjteményben.
 
-4. **Hogyan integrálhatom az Aspose.Cells-t más Java alkalmazásokkal?**
-   - Használd az Aspose átfogó API-ját az Excel-műveletek zökkenőmentes kezeléséhez az alkalmazásodban.
+**Hogyan integrálhatom az Aspose.Cells-t más Java alkalmazásokkal?**  
+Használd az Aspose átfogó API-ját az Excel-műveletek zökkenőmentes kezeléséhez az alkalmazásodban.
 
-5. **Van-e korlátozás a feldolgozható Excel-fájlok méretére vonatkozóan?**
-   - Bár nincs explicit fájlméret-korlát, a nagy fájlok feldolgozása további memóriakezelési stratégiákat igényelhet.
+**Van-e korlátozás a feldolgozható Excel-fájlok méretére vonatkozóan?**  
+Bár nincs explicit fájlméret-korlát, a nagy fájlok feldolgozása további memóriakezelési stratégiákat igényelhet.
 
 ## Erőforrás
 

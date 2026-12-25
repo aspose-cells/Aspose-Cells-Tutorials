@@ -93,16 +93,22 @@ Beachten Sie beim Arbeiten mit großen Datensätzen die folgenden Tipps zur Leis
 Sie haben nun gelernt, wie Sie mit Aspose.Cells für .NET effizient Zeilen in ein Excel-Arbeitsblatt einfügen. Diese Anleitung behandelt die Einrichtung der Bibliothek, die Implementierung des Zeileneinfügungsvorgangs und bietet Einblicke in praktische Anwendungen und Leistungsaspekte.
 **Nächste Schritte:** Entdecken Sie weitere Funktionen von Aspose.Cells, wie z. B. Zellenformatierung oder Datenvalidierung, um Ihre Excel-Automatisierungsfunktionen weiter zu verbessern.
 ## FAQ-Bereich (H2)
-1. **Wie verarbeite ich große Excel-Dateien mit Aspose.Cells?**
-   - Verwenden Sie Streaming-Techniken und Batch-Operationen, um den Speicher effizient zu verwalten.
-2. **Kann ich mit Aspose.Cells mehrere Zeilen gleichzeitig einfügen?**
-   - Ja, verwenden Sie die `InsertRows` Methode zum gleichzeitigen Einfügen mehrerer Zeilen.
-3. **Was ist, wenn mein Excel-Dateiformat anders ist (z. B. .xlsx)?**
-   - Aspose.Cells unterstützt verschiedene Formate. Passen Sie einfach Ihre Dateipfaderweiterung und Initialisierung entsprechend an.
-4. **Gibt es eine Begrenzung für die Anzahl der Zeilen, die ich einfügen kann?**
-   - Die Grenze hängt im Allgemeinen vom Systemspeicher ab, aber Aspose.Cells verarbeitet große Dateien effektiv mit der richtigen Ressourcenverwaltung.
-5. **Wie gehe ich mit Ausnahmen bei Excel-Operationen um?**
-   - Implementieren Sie Try-Catch-Blöcke um Ihren Code, um Fehler ordnungsgemäß zu verwalten und sicherzustellen, dass Ressourcen ordnungsgemäß freigegeben werden.
+
+**Wie verarbeite ich große Excel-Dateien mit Aspose.Cells?**  
+Verwenden Sie Streaming-Techniken und Batch-Operationen, um den Speicher effizient zu verwalten.
+
+**Kann ich mit Aspose.Cells mehrere Zeilen gleichzeitig einfügen?**  
+Ja, verwenden Sie die `InsertRows` Methode zum gleichzeitigen Einfügen mehrerer Zeilen.
+
+**Was ist, wenn mein Excel-Dateiformat anders ist (z. B. .xlsx)?**  
+Aspose.Cells unterstützt verschiedene Formate. Passen Sie einfach Ihre Dateipfaderweiterung und Initialisierung entsprechend an.
+
+**Gibt es eine Begrenzung für die Anzahl der Zeilen, die ich einfügen kann?**  
+Die Grenze hängt im Allgemeinen vom Systemspeicher ab, aber Aspose.Cells verarbeitet große Dateien effektiv mit der richtigen Ressourcenverwaltung.
+
+**Wie gehe ich mit Ausnahmen bei Excel-Operationen um?**  
+Implementieren Sie Try-Catch-Blöcke um Ihren Code, um Fehler ordnungsgemäß zu verwalten und sicherzustellen, dass Ressourcen ordnungsgemäß freigegeben werden.
+
 ## Ressourcen
 - [Aspose.Cells für .NET-Dokumentation](https://reference.aspose.com/cells/net/)
 - [Laden Sie Aspose.Cells für .NET herunter](https://releases.aspose.com/cells/net/)

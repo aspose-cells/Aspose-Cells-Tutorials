@@ -139,20 +139,21 @@ Sie haben gelernt, wie Sie Aspose.Cells für .NET nutzen, um Excel-Tabellen in B
 Bereit zum Einstieg? Setzen Sie diese Schritte um und sehen Sie, wie sie Ihre Datenpräsentationsaufgaben optimieren können!
 
 ## FAQ-Bereich
-1. **Wofür wird Aspose.Cells für .NET verwendet?**
-   - Es handelt sich um eine leistungsstarke Bibliothek zur programmgesteuerten Verwaltung von Excel-Dateien, mit der Sie komplexe Vorgänge wie das Rendern von Tabellenblättern als Bilder durchführen können.
 
-2. **Wie erhalte ich eine temporäre Lizenz für Aspose.Cells?**
-   - Sie können eine [vorläufige Lizenz](https://purchase.aspose.com/temporary-license/) um alle Funktionen zu Testzwecken freizuschalten.
+**Wofür wird Aspose.Cells für .NET verwendet?**  
+Es handelt sich um eine leistungsstarke Bibliothek zur programmgesteuerten Verwaltung von Excel-Dateien, mit der Sie komplexe Vorgänge wie das Rendern von Tabellenblättern als Bilder durchführen können.
 
-3. **Kann ich bestimmte Seiten einer Excel-Datei in Bilder umwandeln?**
-   - Ja, durch die Einstellung `PageIndex` Und `PageCount` im `ImageOrPrintOptions`.
+**Wie erhalte ich eine temporäre Lizenz für Aspose.Cells?**  
+Sie können eine [vorläufige Lizenz](https://purchase.aspose.com/temporary-license/) um alle Funktionen zu Testzwecken freizuschalten.
 
-4. **Welche Bildformate werden für das Rendering unterstützt?**
-   - Aspose.Cells unterstützt verschiedene Formate wie PNG, JPEG, BMP usw.
+**Kann ich bestimmte Seiten einer Excel-Datei in Bilder umwandeln?**  
+Ja, durch die Einstellung `PageIndex` Und `PageCount` im `ImageOrPrintOptions`.
 
-5. **Wie stelle ich eine optimale Leistung bei der Verwendung von Aspose.Cells sicher?**
-   - Verwalten Sie den Speicher, indem Sie Objekte entsorgen und große Dateien in überschaubaren Blöcken verarbeiten.
+**Welche Bildformate werden für das Rendering unterstützt?**  
+Aspose.Cells unterstützt verschiedene Formate wie PNG, JPEG, BMP usw.
+
+**Wie stelle ich eine optimale Leistung bei der Verwendung von Aspose.Cells sicher?**  
+Verwalten Sie den Speicher, indem Sie Objekte entsorgen und große Dateien in überschaubaren Blöcken verarbeiten.
 
 ### Ressourcen
 - [Aspose.Cells .NET-Dokumentation](https://reference.aspose.com/cells/net/)

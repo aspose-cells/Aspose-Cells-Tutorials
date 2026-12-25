@@ -123,16 +123,21 @@ Seguindo este tutorial, você aprendeu a usar o Aspose.Cells para .NET para ocul
 **Próximos passos**Experimente outros recursos oferecidos pelo Aspose.Cells, como manipulação de dados ou gráficos, para aprimorar ainda mais seus arquivos do Excel.
 
 ## Seção de perguntas frequentes
-1. **O que é Aspose.Cells para .NET?**
-   - É uma biblioteca que permite aos desenvolvedores manipular arquivos do Excel programaticamente em aplicativos C# e .NET.
-2. **Preciso de uma licença para usar o Aspose.Cells?**
-   - Embora você possa começar com um teste gratuito, uma licença é necessária para uso contínuo ou avançado.
-3. **Como configuro o Aspose.Cells no meu projeto?**
-   - Instale-o por meio do .NET CLI ou do Console do Gerenciador de Pacotes, conforme mostrado acima.
-4. **Posso ocultar linhas de grade de todas as planilhas de uma só vez?**
-   - Atualmente, você precisa acessar cada planilha individualmente e definir `IsGridlinesVisible` para falso.
-5. **Quais são outras opções de personalização no Aspose.Cells?**
-   - Você pode formatar células, criar gráficos, aplicar fórmulas e muito mais.
+
+**O que é Aspose.Cells para .NET?**  
+É uma biblioteca que permite aos desenvolvedores manipular arquivos do Excel programaticamente em aplicativos C# e .NET.
+
+**Preciso de uma licença para usar o Aspose.Cells?**  
+Embora você possa começar com um teste gratuito, uma licença é necessária para uso contínuo ou avançado.
+
+**Como configuro o Aspose.Cells no meu projeto?**  
+Instale-o por meio do .NET CLI ou do Console do Gerenciador de Pacotes, conforme mostrado acima.
+
+**Posso ocultar linhas de grade de todas as planilhas de uma só vez?**  
+Atualmente, você precisa acessar cada planilha individualmente e definir `IsGridlinesVisible` para falso.
+
+**Quais são outras opções de personalização no Aspose.Cells?**  
+Você pode formatar células, criar gráficos, aplicar fórmulas e muito mais.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/cells/net/)

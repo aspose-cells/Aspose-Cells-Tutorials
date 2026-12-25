@@ -125,16 +125,20 @@ A megértés elmélyítése érdekében próbáljon ki különböző, az Aspose.
 
 ## GYIK szekció
 
-1. **Mi az előnye az Aspose.Cells használatának más könyvtárakkal szemben?**
-   - Átfogó támogatást nyújt az Excel fájlok kezeléséhez anélkül, hogy telepíteni kellene a Microsoft Office-t.
-2. **Használhatom ezt a módszert több sor másolására is?**
-   - Igen, hasonló módszerek léteznek teljes sorok másolására a munkalapok között.
-3. **Hogyan kezelhetek nagyméretű Excel fájlokat hatékonyan az Aspose.Cells segítségével?**
-   - Használja ki a streamelési és kötegelt feldolgozási funkciókat a memóriahasználat hatékony kezeléséhez.
-4. **Van mód automatizálni ezt a folyamatot az ütemezett feladatokban?**
-   - kódot bármilyen .NET alkalmazásba integrálhatja, és ütemezheti a Windows Feladatütemező vagy hasonló eszközök segítségével.
-5. **Mi van, ha hibákba ütközöm a végrehajtás során?**
-   - Keressen gyakori problémákat, például fájlelérési út hibákat, hiányzó Aspose.Cells hivatkozásokat vagy helytelen oszlopindexeket.
+**Mi az előnye az Aspose.Cells használatának más könyvtárakkal szemben?**  
+Átfogó támogatást nyújt az Excel fájlok kezeléséhez anélkül, hogy telepíteni kellene a Microsoft Office-t.
+
+**Használhatom ezt a módszert több sor másolására is?**  
+Igen, hasonló módszerek léteznek teljes sorok másolására a munkalapok között.
+
+**Hogyan kezelhetek nagyméretű Excel fájlokat hatékonyan az Aspose.Cells segítségével?**  
+Használja ki a streamelési és kötegelt feldolgozási funkciókat a memóriahasználat hatékony kezeléséhez.
+
+**Van mód automatizálni ezt a folyamatot az ütemezett feladatokban?**  
+kódot bármilyen .NET alkalmazásba integrálhatja, és ütemezheti a Windows Feladatütemező vagy hasonló eszközök segítségével.
+
+**Mi van, ha hibákba ütközöm a végrehajtás során?**  
+Keressen gyakori problémákat, például fájlelérési út hibákat, hiányzó Aspose.Cells hivatkozásokat vagy helytelen oszlopindexeket.
 
 ## Erőforrás
 

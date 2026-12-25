@@ -172,9 +172,12 @@ Az Aspose.Cells használatakor az optimális teljesítmény biztosítása érdek
 Anda telah mempelajari cara mengelola buku kerja dan pemotong Excel dengan Aspose.Cells untuk Java. Mengotomatiskan tugas-tugas ini akan meningkatkan produktivitas dan memastikan keakuratan dalam proses pengelolaan data Anda. Terus jelajahi kemampuan pustaka dengan mempelajari fitur dan integrasi yang lebih canggih.
 Langkah Berikutnya: Terapkan proyek kecil menggunakan fungsi-fungsi ini untuk memperdalam pemahaman Anda.
 ## GYIK szekció
-1. **Bagaimana cara menginstal Aspose.Cells untuk Java?**
-   - Gunakan dependensi Maven atau Gradle seperti yang ditunjukkan di bagian pengaturan.
-2. **Apa itu slicer di Excel?**
-   - Slicer menyediakan cara interaktif untuk memfilter data dan memvisualisasikannya dalam tabel pivot.
-3. **Használhatom az Aspose.Cells-t licenc nélkül?**
-   - Ya, tetapi ada batasannya. Pertimbangkan untuk mengajukan lisensi sementara atau permanen untuk fitur lengkap.
+
+**Bagaimana cara menginstal Aspose.Cells untuk Java?**  
+Gunakan dependensi Maven atau Gradle seperti yang ditunjukkan di bagian pengaturan.
+
+**Apa itu slicer di Excel?**  
+Slicer menyediakan cara interaktif untuk memfilter data dan memvisualisasikannya dalam tabel pivot.
+
+**Használhatom az Aspose.Cells-t licenc nélkül?**  
+Ya, tetapi ada batasannya. Pertimbangkan untuk mengajukan lisensi sementara atau permanen untuk fitur lengkap.

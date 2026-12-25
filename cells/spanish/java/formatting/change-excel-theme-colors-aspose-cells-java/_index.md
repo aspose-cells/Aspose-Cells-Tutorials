@@ -170,16 +170,21 @@ En este tutorial, exploramos cómo cambiar los colores del tema en Excel usando 
 Los próximos pasos incluyen experimentar con otras funciones de Aspose.Cells o integrar estos cambios en sus proyectos existentes. Considere explorar funcionalidades adicionales como la manipulación de gráficos o el cálculo de fórmulas.
 
 ## Sección de preguntas frecuentes
-1. **¿Qué versiones de Java son compatibles con Aspose.Cells?**
-   - Aspose.Cells para Java es compatible con JDK 8 y superior.
-2. **¿Cómo obtengo una licencia temporal para Aspose.Cells?**
-   - Solicitar una licencia temporal [aquí](https://purchase.aspose.com/temporary-license/).
-3. **¿Se pueden cambiar los colores del tema en varias hojas a la vez?**
-   - Sí, iterando a través de cada hoja de trabajo y aplicando cambios.
-4. **¿Cuáles son algunos problemas comunes al modificar archivos de Excel mediante programación?**
-   - Los problemas comunes incluyen corrupción de archivos si el libro no se guarda correctamente o errores de memoria con archivos grandes.
-5. **¿Hay alguna forma de obtener una vista previa de los cambios de tema antes de guardar el documento?**
-   - Si bien Aspose.Cells no proporciona una función de vista previa directa, puede guardar versiones temporales de su archivo Excel para fines de prueba.
+
+**¿Qué versiones de Java son compatibles con Aspose.Cells?**  
+Aspose.Cells para Java es compatible con JDK 8 y superior.
+
+**¿Cómo obtengo una licencia temporal para Aspose.Cells?**  
+Solicitar una licencia temporal [aquí](https://purchase.aspose.com/temporary-license/).
+
+**¿Se pueden cambiar los colores del tema en varias hojas a la vez?**  
+Sí, iterando a través de cada hoja de trabajo y aplicando cambios.
+
+**¿Cuáles son algunos problemas comunes al modificar archivos de Excel mediante programación?**  
+Los problemas comunes incluyen corrupción de archivos si el libro no se guarda correctamente o errores de memoria con archivos grandes.
+
+**¿Hay alguna forma de obtener una vista previa de los cambios de tema antes de guardar el documento?**  
+Si bien Aspose.Cells no proporciona una función de vista previa directa, puede guardar versiones temporales de su archivo Excel para fines de prueba.
 
 ## Recursos
 - [Documentación de Aspose.Cells](https://reference.aspose.com/cells/java/)

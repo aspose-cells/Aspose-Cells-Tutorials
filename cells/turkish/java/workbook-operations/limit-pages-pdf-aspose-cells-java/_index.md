@@ -115,16 +115,20 @@ Bilginizi daha da artırmak için Aspose.Cells tarafından sunulan veri işleme 
 
 ## SSS Bölümü
 
-1. **Aspose.Cells'i kullanmaya nasıl başlarım?**
-   - Öncelikle kütüphaneyi indirip Maven veya Gradle kullanarak Java projenize entegre edebilirsiniz.
-2. **Sayfaları ardışık olmayan aralıklarla sınırlayabilir miyim?**
-   - Evet, bunu başarmak için belirli sayfa indeksleri ayarlayabilirsiniz.
-3. **Ya PDF'im hala tüm sayfaları içeriyorsa?**
-   - İki kez kontrol edin `PdfSaveOptions` Doğru endeks ve sayım ayarları için yapılandırma.
-4. **Kaydetmeden önce PDF'yi önizlemenin bir yolu var mı?**
-   - Aspose.Cells dosya oluşturma ve düzenlemeye odaklandığından, önizlemeleri görüntülemek için ek kütüphanelere veya araçlara ihtiyaç duyabilirsiniz.
-5. **Aspose.Cells ile ilgili lisanslama sorunlarını nasıl çözebilirim?**
-   - İlk test için ücretsiz denemeden yararlanın, ardından satın almadan önce gerekirse geçici lisans başvurusunda bulunun.
+**Aspose.Cells'i kullanmaya nasıl başlarım?**  
+Öncelikle kütüphaneyi indirip Maven veya Gradle kullanarak Java projenize entegre edebilirsiniz.
+
+**Sayfaları ardışık olmayan aralıklarla sınırlayabilir miyim?**  
+Evet, bunu başarmak için belirli sayfa indeksleri ayarlayabilirsiniz.
+
+**Ya PDF'im hala tüm sayfaları içeriyorsa?**  
+İki kez kontrol edin `PdfSaveOptions` Doğru endeks ve sayım ayarları için yapılandırma.
+
+**Kaydetmeden önce PDF'yi önizlemenin bir yolu var mı?**  
+Aspose.Cells dosya oluşturma ve düzenlemeye odaklandığından, önizlemeleri görüntülemek için ek kütüphanelere veya araçlara ihtiyaç duyabilirsiniz.
+
+**Aspose.Cells ile ilgili lisanslama sorunlarını nasıl çözebilirim?**  
+İlk test için ücretsiz denemeden yararlanın, ardından satın almadan önce gerekirse geçici lisans başvurusunda bulunun.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Cells Java Belgeleri](https://reference.aspose.com/cells/java/)

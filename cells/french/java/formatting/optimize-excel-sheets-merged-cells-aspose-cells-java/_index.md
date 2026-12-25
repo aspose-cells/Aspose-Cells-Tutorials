@@ -181,20 +181,20 @@ Explorez d'autres fonctionnalités d'Aspose.Cells en plongeant dans sa documenta
 
 ## Section FAQ
 
-1. **Comment installer Aspose.Cells pour Java ?**
-   - Utilisez Maven ou Gradle comme indiqué ci-dessus pour ajouter la dépendance à votre projet.
+**Comment installer Aspose.Cells pour Java ?**  
+Utilisez Maven ou Gradle comme indiqué ci-dessus pour ajouter la dépendance à votre projet.
 
-2. **Qu'est-ce qu'une cellule fusionnée ?**
-   - Une cellule fusionnée combine deux ou plusieurs cellules en une seule, utile pour les en-têtes et les titres.
+**Qu'est-ce qu'une cellule fusionnée ?**  
+Une cellule fusionnée combine deux ou plusieurs cellules en une seule, utile pour les en-têtes et les titres.
 
-3. **Puis-je styliser les cellules fusionnées différemment des autres ?**
-   - Oui, appliquez des styles spécifiquement aux cellules fusionnées à l’aide de l’objet Style.
+**Puis-je styliser les cellules fusionnées différemment des autres ?**  
+Oui, appliquez des styles spécifiquement aux cellules fusionnées à l’aide de l’objet Style.
 
-4. **Comment gérer des fichiers Excel volumineux avec Aspose.Cells ?**
-   - Utilisez des techniques de traitement par lots et optimisez la gestion de la mémoire comme suggéré.
+**Comment gérer des fichiers Excel volumineux avec Aspose.Cells ?**  
+Utilisez des techniques de traitement par lots et optimisez la gestion de la mémoire comme suggéré.
 
-5. **Où puis-je obtenir un essai gratuit d'Aspose.Cells pour Java ?**
-   - Téléchargez-le depuis [Page de sortie d'Aspose](https://releases.aspose.com/cells/java/).
+**Où puis-je obtenir un essai gratuit d'Aspose.Cells pour Java ?**  
+Téléchargez-le depuis [Page de sortie d'Aspose](https://releases.aspose.com/cells/java/).
 
 ## Ressources
 - **Documentation**: Découvrez-en plus sur la bibliothèque sur [Documentation des cellules Aspose](https://reference.aspose.com/cells/java)

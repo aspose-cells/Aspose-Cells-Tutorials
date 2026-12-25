@@ -167,20 +167,20 @@ public class IdentifyRangeCells {
 
 ## 常見問題部分
 
-1. **Excel 中的命名範圍是什麼？**
-   - 命名範圍為儲存格、儲存格群組、行、列甚至複雜範圍指派名稱。
+**Excel 中的命名範圍是什麼？**  
+命名範圍為儲存格、儲存格群組、行、列甚至複雜範圍指派名稱。
 
-2. **我可以將 Aspose.Cells 與其他程式語言一起使用嗎？**
-   - 是的！ Aspose.Cells 支援多種語言，包括.NET、C++ 和 Python。
+**我可以將 Aspose.Cells 與其他程式語言一起使用嗎？**  
+是的！ Aspose.Cells 支援多種語言，包括.NET、C++ 和 Python。
 
-3. **如何有效率地處理大型 Excel 文件？**
-   - 使用 Aspose.Cells 中提供的串流選項來處理數據，而無需將整個檔案載入到記憶體中。
+**如何有效率地處理大型 Excel 文件？**  
+使用 Aspose.Cells 中提供的串流選項來處理數據，而無需將整個檔案載入到記憶體中。
 
-4. **Aspose.Cells 有哪些常見問題？**
-   - 常見問題包括許可證錯誤或處理損壞文件時出現異常；確保您的環境設定正確。
+**Aspose.Cells 有哪些常見問題？**  
+常見問題包括許可證錯誤或處理損壞文件時出現異常；確保您的環境設定正確。
 
-5. **我可以使用 Aspose.Cells 自訂單元格格式嗎？**
-   - 絕對地！ Aspose.Cells 為以程式設計方式客製化單元格樣式和格式提供了廣泛的支援。
+**我可以使用 Aspose.Cells 自訂單元格格式嗎？**  
+絕對地！ Aspose.Cells 為以程式設計方式客製化單元格樣式和格式提供了廣泛的支援。
 
 ## 資源
 - [Aspose.Cells文檔](https://reference.aspose.com/cells/java/)

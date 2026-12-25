@@ -158,16 +158,21 @@ Java için Aspose.Cells'e hakim olarak, pivot tabloları içeren karmaşık gör
 **Harekete Geçme Çağrısı:** Bu teknikleri bugün projelerinizde uygulamaya çalışın ve elektronik tablo verilerinin işlenmesinde önemli bir gelişmeye tanık olun!
 
 ## SSS Bölümü
-1. **Java için Aspose.Cells nedir?**
-   - Java'da Excel dosyalarını programlı olarak düzenlemenize olanak tanıyan, elektronik tablolarla çalışmak için kapsamlı özellikler sunan güçlü bir kütüphanedir.
-2. **Aspose.Cells'i projeme nasıl yüklerim?**
-   - Bağımlılığı eklemek ve ortamınızın doğru şekilde ayarlandığından emin olmak için yukarıda gösterildiği gibi Maven veya Gradle kullanın.
-3. **Lisans satın almadan Aspose.Cells'i kullanabilir miyim?**
-   - Evet, satın alma işlemi yapmadan önce işlevlerini keşfetmek için ücretsiz deneme lisansıyla başlayabilirsiniz.
-4. **Büyük Excel dosyaları kullanılırken karşılaşılan bazı yaygın performans sorunları nelerdir?**
-   - Olası sorunlar arasında bellek sızıntıları ve yavaş işlem süreleri yer alır; bunlar, kodun optimize edilmesi ve kaynakların verimli bir şekilde yönetilmesiyle azaltılabilir.
-5. **Excel dosyasında yapılan değişiklikleri nasıl kaydederim?**
-   - Kullanın `save` bir yöntem üzerinde `Workbook` İstediğiniz çıktı yolunu ve dosya adını belirterek nesneyi oluşturun.
+
+**Java için Aspose.Cells nedir?**  
+Java'da Excel dosyalarını programlı olarak düzenlemenize olanak tanıyan, elektronik tablolarla çalışmak için kapsamlı özellikler sunan güçlü bir kütüphanedir.
+
+**Aspose.Cells'i projeme nasıl yüklerim?**  
+Bağımlılığı eklemek ve ortamınızın doğru şekilde ayarlandığından emin olmak için yukarıda gösterildiği gibi Maven veya Gradle kullanın.
+
+**Lisans satın almadan Aspose.Cells'i kullanabilir miyim?**  
+Evet, satın alma işlemi yapmadan önce işlevlerini keşfetmek için ücretsiz deneme lisansıyla başlayabilirsiniz.
+
+**Büyük Excel dosyaları kullanılırken karşılaşılan bazı yaygın performans sorunları nelerdir?**  
+Olası sorunlar arasında bellek sızıntıları ve yavaş işlem süreleri yer alır; bunlar, kodun optimize edilmesi ve kaynakların verimli bir şekilde yönetilmesiyle azaltılabilir.
+
+**Excel dosyasında yapılan değişiklikleri nasıl kaydederim?**  
+Kullanın `save` bir yöntem üzerinde `Workbook` İstediğiniz çıktı yolunu ve dosya adını belirterek nesneyi oluşturun.
 
 ## Kaynaklar
 - **Belgeler:** [Java için Aspose.Cells Referansı](https://reference.aspose.com/cells/java/)

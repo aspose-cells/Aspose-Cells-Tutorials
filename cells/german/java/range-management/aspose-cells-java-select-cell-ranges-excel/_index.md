@@ -122,16 +122,22 @@ Die Einhaltung der Best Practices für die Java-Speicherverwaltung gewährleiste
 In diesem Tutorial haben Sie gelernt, wie Sie mit Aspose.Cells für Java bestimmte Zellbereiche in einem Excel-Arbeitsblatt auswählen. Mit diesen Schritten können Sie Tabellenkalkulationsaufgaben automatisieren und effektiv in größere Systeme integrieren.
 Um weitere Einblicke zu gewinnen, können Sie verschiedene Datentypen bearbeiten oder Ihre Lösung in andere Anwendungen integrieren. Bei Fragen finden Sie weitere Informationen in den unten aufgeführten Ressourcen.
 ## FAQ-Bereich
-1. **Wie installiere ich Aspose.Cells für Java in Eclipse?**
-   - Fügen Sie die Maven-Abhängigkeit zu Ihrem `pom.xml`, und Eclipse erledigt den Rest.
-2. **Was bedeutet der `selectRange` Methode tun?**
-   - Es wählt einen angegebenen Zellbereich aus und ermöglicht Operationen oder Formatierungen.
-3. **Kann ich Aspose.Cells verwenden, ohne eine Lizenz zu erwerben?**
-   - Ja, allerdings mit Einschränkungen. Erwägen Sie den Erwerb einer temporären Lizenz für erweiterte Funktionen.
-4. **Wie kann ich die Leistung beim Arbeiten mit großen Excel-Dateien optimieren?**
-   - Laden Sie nur die erforderlichen Arbeitsblätter und minimieren Sie bereichsbasierte Operationen.
-5. **Wo finde ich ausführlichere Dokumentation zu Aspose.Cells?**
-   - Besuchen Sie die [Aspose.Cells Java-Dokumentation](https://reference.aspose.com/cells/java/) für umfassende Anleitungen.
+
+**Wie installiere ich Aspose.Cells für Java in Eclipse?**  
+Fügen Sie die Maven-Abhängigkeit zu Ihrem `pom.xml`, und Eclipse erledigt den Rest.
+
+**Was bedeutet der `selectRange` Methode tun?**  
+Es wählt einen angegebenen Zellbereich aus und ermöglicht Operationen oder Formatierungen.
+
+**Kann ich Aspose.Cells verwenden, ohne eine Lizenz zu erwerben?**  
+Ja, allerdings mit Einschränkungen. Erwägen Sie den Erwerb einer temporären Lizenz für erweiterte Funktionen.
+
+**Wie kann ich die Leistung beim Arbeiten mit großen Excel-Dateien optimieren?**  
+Laden Sie nur die erforderlichen Arbeitsblätter und minimieren Sie bereichsbasierte Operationen.
+
+**Wo finde ich ausführlichere Dokumentation zu Aspose.Cells?**  
+Besuchen Sie die [Aspose.Cells Java-Dokumentation](https://reference.aspose.com/cells/java/) für umfassende Anleitungen.
+
 ## Ressourcen
 - **Dokumentation:** [Aspose.Cells Java-Referenz](https://reference.aspose.com/cells/java/)
 - **Herunterladen:** [Neuerscheinungen](https://releases.aspose.com/cells/java/)

@@ -138,16 +138,21 @@ Khi làm việc với các tập dữ liệu lớn, hãy cân nhắc những đi
 Bây giờ bạn đã thành thạo việc tạo và định dạng sổ làm việc Excel bằng Aspose.Cells for Java. Bằng cách làm theo các bước này, bạn có thể tự động hóa và nâng cao hiệu quả các tác vụ quản lý tệp Excel của mình. Để khám phá thêm những gì Aspose.Cells cung cấp, hãy tìm hiểu tài liệu hoặc dùng thử một số tính năng nâng cao như tạo biểu đồ và bảng trục.
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để đặt chữ mũ thay vì chữ chỉ số dưới?**
-   - Sử dụng `font.setSuperscript(true);` thay thế `setSubscript()`.
-2. **Aspose.Cells có thể xử lý các tệp Excel lớn một cách hiệu quả không?**
-   - Có, nó được tối ưu hóa để xử lý các tập dữ liệu lớn với dung lượng bộ nhớ tối thiểu.
-3. **Có cách nào để áp dụng định dạng có điều kiện bằng Aspose.Cells Java không?**
-   - Có, Aspose.Cells hỗ trợ định dạng có điều kiện, cho phép bạn định dạng ô một cách linh hoạt dựa trên giá trị của chúng.
-4. **Làm thế nào để lưu bảng tính ở nhiều định dạng khác nhau?**
-   - Sử dụng `workbook.save("path/to/file", SaveFormat.XLSX);` Ở đâu `SaveFormat` chỉ định định dạng mong muốn.
-5. **Aspose.Cells có thể tích hợp với các framework Java như Spring hoặc Hibernate không?**
-   - Hoàn toàn có thể tích hợp dễ dàng vào bất kỳ môi trường ứng dụng nào dựa trên Java.
+
+**Làm thế nào để đặt chữ mũ thay vì chữ chỉ số dưới?**  
+Sử dụng `font.setSuperscript(true);` thay thế `setSubscript()`.
+
+**Aspose.Cells có thể xử lý các tệp Excel lớn một cách hiệu quả không?**  
+Có, nó được tối ưu hóa để xử lý các tập dữ liệu lớn với dung lượng bộ nhớ tối thiểu.
+
+**Có cách nào để áp dụng định dạng có điều kiện bằng Aspose.Cells Java không?**  
+Có, Aspose.Cells hỗ trợ định dạng có điều kiện, cho phép bạn định dạng ô một cách linh hoạt dựa trên giá trị của chúng.
+
+**Làm thế nào để lưu bảng tính ở nhiều định dạng khác nhau?**  
+Sử dụng `workbook.save("path/to/file", SaveFormat.XLSX);` Ở đâu `SaveFormat` chỉ định định dạng mong muốn.
+
+**Aspose.Cells có thể tích hợp với các framework Java như Spring hoặc Hibernate không?**  
+Hoàn toàn có thể tích hợp dễ dàng vào bất kỳ môi trường ứng dụng nào dựa trên Java.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu tham khảo Aspose.Cells cho Java](https://reference.aspose.com/cells/java/)

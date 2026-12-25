@@ -150,16 +150,20 @@ Készen áll a kezdésre? Alkalmazza ezt a megoldást a következő projektjébe
 
 ## GYIK szekció
 
-1. **Mire használják az Aspose.Cells for .NET-et?**
-   - Ez egy hatékony könyvtár, amely Excel-fájlok programozott létrehozására, módosítására és konvertálására szolgál.
-2. **Hogyan tudok hatékonyan egyesíteni nagyszámú Excel fájlt?**
-   - Kötegelt feldolgozási technikákkal több fájlt kezelhet egyszerre anélkül, hogy túlterhelné a rendszer erőforrásait.
-3. **Mi van, ha az egyesített fájlom meghaladja az Excel munkalap-korlátait?**
-   - Egyesítéskor ügyeljen a munkalaponkénti 1 048 576 soros és 16 384 oszlopos korlátra.
-4. **Használhatom az Aspose.Cells for .NET-et bármilyen platformon?**
-   - Igen, kompatibilis Windows, Linux és macOS rendszerekkel, amennyiben a .NET keretrendszer támogatott verziójával rendelkezel.
-5. **Van elérhető támogatás, ha problémákba ütközöm?**
-   - Látogatás [Aspose támogatói fóruma](https://forum.aspose.com/c/cells/9) segítségért a közösségtől és az Aspose támogató csapatától.
+**Mire használják az Aspose.Cells for .NET-et?**  
+Ez egy hatékony könyvtár, amely Excel-fájlok programozott létrehozására, módosítására és konvertálására szolgál.
+
+**Hogyan tudok hatékonyan egyesíteni nagyszámú Excel fájlt?**  
+Kötegelt feldolgozási technikákkal több fájlt kezelhet egyszerre anélkül, hogy túlterhelné a rendszer erőforrásait.
+
+**Mi van, ha az egyesített fájlom meghaladja az Excel munkalap-korlátait?**  
+Egyesítéskor ügyeljen a munkalaponkénti 1 048 576 soros és 16 384 oszlopos korlátra.
+
+**Használhatom az Aspose.Cells for .NET-et bármilyen platformon?**  
+Igen, kompatibilis Windows, Linux és macOS rendszerekkel, amennyiben a .NET keretrendszer támogatott verziójával rendelkezel.
+
+**Van elérhető támogatás, ha problémákba ütközöm?**  
+Látogatás [Aspose támogatói fóruma](https://forum.aspose.com/c/cells/9) segítségért a közösségtől és az Aspose támogató csapatától.
 
 ## Erőforrás
 

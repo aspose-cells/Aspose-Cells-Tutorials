@@ -178,20 +178,20 @@ Az útmutató követésével most már rendelkezik azokkal az eszközökkel, ame
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells?**
-   - Egy könyvtár Excel fájlok programozott kezeléséhez különböző programozási nyelveken, beleértve a Java-t is.
-   
-2. **Hogyan kezelhetek több pivot táblát egy munkalapon?**
-   - Ciklusstruktúrák használatával iterálhat a által visszaadott gyűjteményen. `getPivotTables()`.
+**Mi az Aspose.Cells?**  
+Egy könyvtár Excel fájlok programozott kezeléséhez különböző programozási nyelveken, beleértve a Java-t is.
 
-3. **Dinamikusan frissíthetem a pivot táblák adatforrásait?**
-   - Igen, az Aspose.Cells lehetővé teszi a pivot táblák adatforrás-tartományának dinamikus frissítését.
-   
-4. **Van-e teljesítménybeli különbség a pivot táblák referencia és pozíció szerinti eltávolítása között?**
-   - Kis munkafüzetek esetén általában elhanyagolható; az objektumhivatkozások eltávolítása azonban intuitívabb lehet.
+**Hogyan kezelhetek több pivot táblát egy munkalapon?**  
+Ciklusstruktúrák használatával iterálhat a által visszaadott gyűjteményen. `getPivotTables()`.
 
-5. **Hatékonyan használhatom az Aspose.Cells-t nagyméretű Excel fájlokhoz?**
-   - Igen, a memóriaoptimalizálási technikák alkalmazása biztosítja a nagyobb fájlok hatékony kezelését.
+**Dinamikusan frissíthetem a pivot táblák adatforrásait?**  
+Igen, az Aspose.Cells lehetővé teszi a pivot táblák adatforrás-tartományának dinamikus frissítését.
+
+**Van-e teljesítménybeli különbség a pivot táblák referencia és pozíció szerinti eltávolítása között?**  
+Kis munkafüzetek esetén általában elhanyagolható; az objektumhivatkozások eltávolítása azonban intuitívabb lehet.
+
+**Hatékonyan használhatom az Aspose.Cells-t nagyméretű Excel fájlokhoz?**  
+Igen, a memóriaoptimalizálási technikák alkalmazása biztosítja a nagyobb fájlok hatékony kezelését.
 
 ## Erőforrás
 

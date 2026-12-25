@@ -139,20 +139,20 @@ Aspose.Cells의 더욱 고급 기능을 탐색하려면 다음을 살펴보세�
 
 ## FAQ 섹션
 
-1. **Aspose.Cells for .NET이란 무엇인가요?**
-   - .NET에서 Excel 파일을 조작하기 위한 강력한 라이브러리로, 이를 통해 Excel 파일을 프로그래밍 방식으로 만들고 수정할 수 있습니다.
+**Aspose.Cells for .NET이란 무엇인가요?**  
+.NET에서 Excel 파일을 조작하기 위한 강력한 라이브러리로, 이를 통해 Excel 파일을 프로그래밍 방식으로 만들고 수정할 수 있습니다.
 
-2. **NuGet을 사용하여 Aspose.Cells를 어떻게 설치합니까?**
-   - 사용 `dotnet add package Aspose.Cells` 또는 `PM> NuGet\Install-Package Aspose.Cells`.
+**NuGet을 사용하여 Aspose.Cells를 어떻게 설치합니까?**  
+사용 `dotnet add package Aspose.Cells` 또는 `PM> NuGet\Install-Package Aspose.Cells`.
 
-3. **Aspose.Cells를 사용하여 하나의 셀에 여러 스타일을 적용할 수 있나요?**
-   - 네, 다양한 서식 옵션을 적용하여 Excel 파일을 향상시킬 수 있습니다.
+**Aspose.Cells를 사용하여 하나의 셀에 여러 스타일을 적용할 수 있나요?**  
+네, 다양한 서식 옵션을 적용하여 Excel 파일을 향상시킬 수 있습니다.
 
-4. **디렉토리 생성에 실패하면 어떻게 해야 하나요?**
-   - 권한을 확인하고 경로가 올바른지 확인하세요. 코드에서 예외를 매끄럽게 처리하세요.
+**디렉토리 생성에 실패하면 어떻게 해야 하나요?**  
+권한을 확인하고 경로가 올바른지 확인하세요. 코드에서 예외를 매끄럽게 처리하세요.
 
-5. **.NET에서 Aspose.Cells를 사용하는 데 대한 추가 리소스는 어디에서 찾을 수 있나요?**
-   - 방문하세요 [Aspose 문서](https://reference.aspose.com/cells/net/) 포괄적인 가이드와 예시를 확인하세요.
+**.NET에서 Aspose.Cells를 사용하는 데 대한 추가 리소스는 어디에서 찾을 수 있나요?**  
+방문하세요 [Aspose 문서](https://reference.aspose.com/cells/net/) 포괄적인 가이드와 예시를 확인하세요.
 
 ## 자원
 - **선적 서류 비치:** 자세한 API 참조를 살펴보세요. [Aspose 문서](https://reference.aspose.com/cells/net/).

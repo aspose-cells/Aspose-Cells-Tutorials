@@ -140,20 +140,20 @@ Overweeg de extra functies van Aspose.Cells, zoals diagrammen en opmaakopties, t
 
 ## FAQ-sectie
 
-1. **Hoe ga ik om met fouten bij het laden van een Excel-bestand?**
-   - Zorg ervoor dat het bestandspad correct is en dat de bestandsindeling door Aspose.Cells wordt ondersteund.
+**Hoe ga ik om met fouten bij het laden van een Excel-bestand?**  
+Zorg ervoor dat het bestandspad correct is en dat de bestandsindeling door Aspose.Cells wordt ondersteund.
 
-2. **Kan ik querytabellen wijzigen met andere gegevensbronnen dan webquery's?**
-   - Ja, zolang ze erkend worden als `TableDataSourceType.QueryTable`.
+**Kan ik querytabellen wijzigen met andere gegevensbronnen dan webquery's?**  
+Ja, zolang ze erkend worden als `TableDataSourceType.QueryTable`.
 
-3. **Wat als mijn tabel geen QueryTable DataSource heeft?**
-   - Controleer de bron van uw Excel-bestand en converteer het naar een querygebaseerde bron.
+**Wat als mijn tabel geen QueryTable DataSource heeft?**  
+Controleer de bron van uw Excel-bestand en converteer het naar een querygebaseerde bron.
 
-4. **Hoe zorg ik voor compatibiliteit tussen verschillende versies van Aspose.Cells?**
-   - Raadpleeg altijd de [officiële documentatie](https://reference.aspose.com/cells/net/) voor versiespecifieke functies.
+**Hoe zorg ik voor compatibiliteit tussen verschillende versies van Aspose.Cells?**  
+Raadpleeg altijd de [officiële documentatie](https://reference.aspose.com/cells/net/) voor versiespecifieke functies.
 
-5. **Kan ik Aspose.Cells voor .NET gebruiken met andere programmeertalen?**
-   - Hoewel deze gids zich richt op C#, biedt Aspose.Cells ook bibliotheken voor Java, Python en andere programma's.
+**Kan ik Aspose.Cells voor .NET gebruiken met andere programmeertalen?**  
+Hoewel deze gids zich richt op C#, biedt Aspose.Cells ook bibliotheken voor Java, Python en andere programma's.
 
 ## Bronnen
 

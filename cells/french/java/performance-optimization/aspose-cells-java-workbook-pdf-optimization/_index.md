@@ -157,16 +157,21 @@ En intégrant ces fonctionnalités, vous avez amélioré la capacité de vos app
 **Prochaines étapes :** Plongez plus profondément dans la documentation complète de l'API et expérimentez d'autres fonctionnalités telles que la création de graphiques ou les outils d'analyse de données.
 
 ## Section FAQ
-1. **À quoi sert Aspose.Cells pour Java ?**
-   - Il est principalement utilisé pour créer, modifier et convertir des fichiers Excel dans des applications Java.
-2. **Comment éviter les pages blanches lors de l'enregistrement au format PDF ?**
-   - Utilisez le `setOutputBlankPageWhenNothingToPrint(false)` option dans `PdfSaveOptions`.
-3. **Aspose.Cells peut-il gérer efficacement de grands ensembles de données ?**
-   - Oui, il est optimisé pour les performances, mais tenez toujours compte des pratiques de gestion de la mémoire.
-4. **L’utilisation d’Aspose.Cells pour Java a-t-elle un coût ?**
-   - Un essai gratuit est disponible ; des licences d'achat ou temporaires peuvent être acquises sur le site Web d'Aspose.
-5. **Comment intégrer Aspose.Cells avec d'autres systèmes ?**
-   - Vous pouvez utiliser ses nombreuses fonctionnalités API pour vous connecter à des bases de données, des services Web, etc.
+
+**À quoi sert Aspose.Cells pour Java ?**  
+Il est principalement utilisé pour créer, modifier et convertir des fichiers Excel dans des applications Java.
+
+**Comment éviter les pages blanches lors de l'enregistrement au format PDF ?**  
+Utilisez le `setOutputBlankPageWhenNothingToPrint(false)` option dans `PdfSaveOptions`.
+
+**Aspose.Cells peut-il gérer efficacement de grands ensembles de données ?**  
+Oui, il est optimisé pour les performances, mais tenez toujours compte des pratiques de gestion de la mémoire.
+
+**L’utilisation d’Aspose.Cells pour Java a-t-elle un coût ?**  
+Un essai gratuit est disponible ; des licences d'achat ou temporaires peuvent être acquises sur le site Web d'Aspose.
+
+**Comment intégrer Aspose.Cells avec d'autres systèmes ?**  
+Vous pouvez utiliser ses nombreuses fonctionnalités API pour vous connecter à des bases de données, des services Web, etc.
 
 ## Ressources
 - [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/java/)

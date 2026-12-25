@@ -156,16 +156,21 @@ wb.save(outDir + "CopyWithinWorkbook_out.xls");
 透過掌握 Aspose.Cells for Java，您就解鎖了 Excel 檔案操作的強大工具集。無論是自動化報告還是整合數據，這些技能都可以顯著簡化您的工作流程。為了進一步探索 Aspose.Cells 的功能，請考慮深入研究 [官方文檔](https://reference。aspose.com/cells/java/).
 
 ## 常見問題部分
-1. **如何處理載入檔案時的錯誤？**
-   - 使用 try-catch 區塊來管理異常，例如 `FileNotFoundException`。
-2. **我可以使用 Aspose.Cells 將 Excel 檔案轉換為其他格式嗎？**
-   - 是的，Aspose.Cells 支援將工作簿匯出為各種格式，如 PDF 和 CSV。
-3. **如果我的工作表名稱包含空格，我該怎麼辦？**
-   - 呼叫以下方法時，請使用引號將工作表名稱引起來 `addCopy`。
-4. **是否可以在不先將 Excel 檔案儲存到磁碟的情況下對其進行操作？**
-   - 是的，您可以使用 Aspose.Cells 對記憶體檔案處理的支援直接處理流程。
-5. **如何確保我的應用程式能夠有效擴展大型 Excel 檔案？**
-   - 透過減少不必要的操作和利用批次技術進行最佳化。
+
+**如何處理載入檔案時的錯誤？**  
+使用 try-catch 區塊來管理異常，例如 `FileNotFoundException`。
+
+**我可以使用 Aspose.Cells 將 Excel 檔案轉換為其他格式嗎？**  
+是的，Aspose.Cells 支援將工作簿匯出為各種格式，如 PDF 和 CSV。
+
+**如果我的工作表名稱包含空格，我該怎麼辦？**  
+呼叫以下方法時，請使用引號將工作表名稱引起來 `addCopy`。
+
+**是否可以在不先將 Excel 檔案儲存到磁碟的情況下對其進行操作？**  
+是的，您可以使用 Aspose.Cells 對記憶體檔案處理的支援直接處理流程。
+
+**如何確保我的應用程式能夠有效擴展大型 Excel 檔案？**  
+透過減少不必要的操作和利用批次技術進行最佳化。
 
 ## 資源
 進一步探索：

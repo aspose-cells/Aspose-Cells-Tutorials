@@ -104,16 +104,22 @@ Optimiser les performances de votre application lors de l'utilisation d'Aspose.C
 Dans ce tutoriel, vous avez appris à utiliser Aspose.Cells pour .NET pour copier des feuilles d'un classeur en C#. Cette fonctionnalité puissante peut considérablement améliorer vos tâches d'automatisation Excel. Pour explorer davantage les fonctionnalités d'Aspose.Cells, envisagez d'explorer des fonctionnalités plus avancées ou de les intégrer à d'autres systèmes de votre infrastructure technologique.
 **Prochaines étapes**:Essayez d’implémenter cette solution dans vos projets et observez les améliorations d’efficacité de première main !
 ## Section FAQ
-1. **Puis-je copier plusieurs feuilles à la fois ?**
-   - Oui, parcourez une liste de noms de feuilles et utilisez `AddCopy` pour chacun.
-2. **Aspose.Cells est-il uniquement compatible avec .NET Core ?**
-   - Non, il prend en charge les applications .NET Framework et .NET Core.
-3. **Comment gérer efficacement les gros classeurs ?**
-   - Envisagez de traiter les feuilles par lots pour mieux gérer l’utilisation de la mémoire.
-4. **Que se passe-t-il si la feuille d’origine contient des formules faisant référence à d’autres feuilles ?**
-   - Assurez-vous que les références sont correctement mises à jour lors de la copie des feuilles.
-5. **Où puis-je trouver plus d'exemples d'utilisation d'Aspose.Cells ?**
-   - Consultez le site officiel [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/).
+
+**Puis-je copier plusieurs feuilles à la fois ?**  
+Oui, parcourez une liste de noms de feuilles et utilisez `AddCopy` pour chacun.
+
+**Aspose.Cells est-il uniquement compatible avec .NET Core ?**  
+Non, il prend en charge les applications .NET Framework et .NET Core.
+
+**Comment gérer efficacement les gros classeurs ?**  
+Envisagez de traiter les feuilles par lots pour mieux gérer l’utilisation de la mémoire.
+
+**Que se passe-t-il si la feuille d’origine contient des formules faisant référence à d’autres feuilles ?**  
+Assurez-vous que les références sont correctement mises à jour lors de la copie des feuilles.
+
+**Où puis-je trouver plus d'exemples d'utilisation d'Aspose.Cells ?**  
+Consultez le site officiel [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/).
+
 ## Ressources
 - **Documentation**: Explorez les guides et les références API sur [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/).
 - **Télécharger**: Obtenez la dernière version à partir de [Sorties d'Aspose](https://releases.aspose.com/cells/net/).

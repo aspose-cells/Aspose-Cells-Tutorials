@@ -142,20 +142,20 @@ workbook.Save(outputDir + "/output.out.xls", SaveFormat.Excel97To2003);
 
 ## 常見問題部分
 
-1. **如果運行後工作表仍然受保護怎麼辦 `Unprotect()`？**
-   - 確保沒有工作簿級密碼等額外保護。
-   
-2. **我能否將 Excel 檔案儲存為 Excel 97-2003 以外的格式？**
-   - 是的，Aspose.Cells 支援各種格式，包括 XLSX、CSV 等。
+**如果運行後工作表仍然受保護怎麼辦 `Unprotect()`？**  
+確保沒有工作簿級密碼等額外保護。
 
-3. **如何使用 Aspose.Cells 高效處理大型 Excel 檔案？**
-   - 利用串流資料等節省記憶體的做法，而不是將整個工作簿載入到記憶體中。
+**我能否將 Excel 檔案儲存為 Excel 97-2003 以外的格式？**  
+是的，Aspose.Cells 支援各種格式，包括 XLSX、CSV 等。
 
-4. **所有功能都需要許可證嗎？**
-   - 某些高級功能需要有效的許可證，但可以使用免費試用版測試基本操作。
+**如何使用 Aspose.Cells 高效處理大型 Excel 檔案？**  
+利用串流資料等節省記憶體的做法，而不是將整個工作簿載入到記憶體中。
 
-5. **如果在工作簿操作過程中遇到錯誤怎麼辦？**
-   - 檢查錯誤訊息以尋找線索並參考 [Aspose 的文檔](https://reference.aspose.com/cells/net/) 或者 [支援論壇](https://forum。aspose.com/c/cells/9).
+**所有功能都需要許可證嗎？**  
+某些高級功能需要有效的許可證，但可以使用免費試用版測試基本操作。
+
+**如果在工作簿操作過程中遇到錯誤怎麼辦？**  
+檢查錯誤訊息以尋找線索並參考 [Aspose 的文檔](https://reference.aspose.com/cells/net/) 或者 [支援論壇](https://forum。aspose.com/c/cells/9).
 
 ## 資源
 

@@ -126,16 +126,22 @@ Khi xử lý các tập dữ liệu lớn, hãy cân nhắc những mẹo sau:
 Bây giờ bạn đã thành thạo việc xuất bảng tính Excel dưới dạng hình ảnh bằng Aspose.Cells for Java. Kỹ năng này cho phép bạn chuyển đổi các bảng tính phức tạp thành hình ảnh hấp dẫn về mặt thị giác, phù hợp cho các bài thuyết trình hoặc báo cáo. Tiếp tục khám phá các tính năng khác của Aspose.Cells và cân nhắc tích hợp nó với các hệ thống khác để nâng cao khả năng quản lý dữ liệu.
 Sẵn sàng triển khai các giải pháp này trong dự án của bạn? Hãy thử các đoạn mã được cung cấp và khám phá thêm tài liệu tại [Trang tài liệu của Aspose](https://reference.aspose.com/cells/java/).
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để thay đổi định dạng hình ảnh từ JPEG sang PNG?**
-   - Biến đổi `setImageType(ImageType.PNG);` trong cấu hình tùy chọn hình ảnh.
-2. **Tôi có thể xuất nhiều bảng tính thành các hình ảnh riêng biệt không?**
-   - Có, lặp qua từng trang tính bằng cách sử dụng `getWorksheets().toArray()` và hiển thị chúng riêng lẻ.
-3. **Nếu hình ảnh xuất ra của tôi có chất lượng thấp thì sao?**
-   - Tăng độ phân giải để có độ rõ nét tốt hơn.
-4. **Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả bằng Aspose.Cells?**
-   - Hãy cân nhắc tải từng trang tính một hoặc sử dụng tính năng phát trực tuyến để quản lý việc sử dụng bộ nhớ.
-5. **Quá trình này có thể được tự động hóa trong các tập lệnh hàng loạt không?**
-   - Có, hãy bọc mã Java của bạn trong shell hoặc tập lệnh hàng loạt để tự động hóa.
+
+**Làm thế nào để thay đổi định dạng hình ảnh từ JPEG sang PNG?**  
+Biến đổi `setImageType(ImageType.PNG);` trong cấu hình tùy chọn hình ảnh.
+
+**Tôi có thể xuất nhiều bảng tính thành các hình ảnh riêng biệt không?**  
+Có, lặp qua từng trang tính bằng cách sử dụng `getWorksheets().toArray()` và hiển thị chúng riêng lẻ.
+
+**Nếu hình ảnh xuất ra của tôi có chất lượng thấp thì sao?**  
+Tăng độ phân giải để có độ rõ nét tốt hơn.
+
+**Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả bằng Aspose.Cells?**  
+Hãy cân nhắc tải từng trang tính một hoặc sử dụng tính năng phát trực tuyến để quản lý việc sử dụng bộ nhớ.
+
+**Quá trình này có thể được tự động hóa trong các tập lệnh hàng loạt không?**  
+Có, hãy bọc mã Java của bạn trong shell hoặc tập lệnh hàng loạt để tự động hóa.
+
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/cells/java/)
 - [Tải xuống Aspose.Cells](https://releases.aspose.com/cells/java/)

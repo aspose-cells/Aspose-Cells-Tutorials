@@ -232,20 +232,20 @@ Sẵn sàng đưa kỹ năng trực quan hóa dữ liệu của bạn lên một
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Cells được sử dụng để làm gì?**
-   - Đây là thư viện dùng để quản lý các tệp Excel theo chương trình, cho phép bạn tạo, sửa đổi và phân tích bảng tính.
+**Aspose.Cells được sử dụng để làm gì?**  
+Đây là thư viện dùng để quản lý các tệp Excel theo chương trình, cho phép bạn tạo, sửa đổi và phân tích bảng tính.
 
-2. **Tôi có thể sử dụng Aspose.Cells mà không cần giấy phép không?**
-   - Có, nhưng có giới hạn. Bản dùng thử miễn phí hoặc giấy phép tạm thời cho phép truy cập đầy đủ vào các tính năng.
+**Tôi có thể sử dụng Aspose.Cells mà không cần giấy phép không?**  
+Có, nhưng có giới hạn. Bản dùng thử miễn phí hoặc giấy phép tạm thời cho phép truy cập đầy đủ vào các tính năng.
 
-3. **Làm thế nào để tùy chỉnh thêm giao diện biểu đồ hình tròn của tôi?**
-   - Sử dụng các thuộc tính bổ sung như `pie.NSeries[0].Area.Formatting` để kiểm soát tính thẩm mỹ tốt hơn.
+**Làm thế nào để tùy chỉnh thêm giao diện biểu đồ hình tròn của tôi?**  
+Sử dụng các thuộc tính bổ sung như `pie.NSeries[0].Area.Formatting` để kiểm soát tính thẩm mỹ tốt hơn.
 
-4. **Một số vấn đề thường gặp khi tạo biểu đồ trong Aspose.Cells là gì?**
-   - Đảm bảo phạm vi dữ liệu được chỉ định chính xác và bạn đã cấu hình tất cả các thuộc tính biểu đồ cần thiết trước khi kết xuất.
+**Một số vấn đề thường gặp khi tạo biểu đồ trong Aspose.Cells là gì?**  
+Đảm bảo phạm vi dữ liệu được chỉ định chính xác và bạn đã cấu hình tất cả các thuộc tính biểu đồ cần thiết trước khi kết xuất.
 
-5. **Làm thế nào tôi có thể tích hợp Aspose.Cells với các thư viện .NET khác?**
-   - Sử dụng Aspose.Cells như một phần của giải pháp .NET lớn hơn, tận dụng khả năng của nó cùng với các thư viện khác để tạo ra các ứng dụng toàn diện.
+**Làm thế nào tôi có thể tích hợp Aspose.Cells với các thư viện .NET khác?**  
+Sử dụng Aspose.Cells như một phần của giải pháp .NET lớn hơn, tận dụng khả năng của nó cùng với các thư viện khác để tạo ra các ứng dụng toàn diện.
 
 ## Tài nguyên
 

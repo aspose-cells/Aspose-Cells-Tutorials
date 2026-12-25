@@ -172,20 +172,21 @@ Console.WriteLine("Workbook saved successfully.");
 准备好将您的 Excel 项目提升到新的水平了吗？立即在您的环境中尝试实施此解决方案！
 
 ## 常见问题解答部分
-1. **什么是 Aspose.Cells for .NET？**
-   - 用于以编程方式管理 Excel 文件的库。
 
-2. **如何获得 Aspose.Cells 的许可证？**
-   - 访问 [Aspose的购买页面](https://purchase.aspose.com/buy) 或申请临时执照。
+**什么是 Aspose.Cells for .NET？**  
+用于以编程方式管理 Excel 文件的库。
 
-3. **我可以仅从源工作簿复制特定的宏吗？**
-   - 是的，通过迭代模块并选择您想要传输的模块。
+**如何获得 Aspose.Cells 的许可证？**  
+访问 [Aspose的购买页面](https://purchase.aspose.com/buy) 或申请临时执照。
 
-4. **如果我的目标工作簿已经包含 VBA 代码会发生什么？**
-   - 除非在您的实现逻辑中特别管理，否则现有代码将被覆盖。
+**我可以仅从源工作簿复制特定的宏吗？**  
+是的，通过迭代模块并选择您想要传输的模块。
 
-5. **如何处理复制过程中的错误？**
-   - 使用 try-catch 块进行错误处理并使用调试消息进行故障排除。
+**如果我的目标工作簿已经包含 VBA 代码会发生什么？**  
+除非在您的实现逻辑中特别管理，否则现有代码将被覆盖。
+
+**如何处理复制过程中的错误？**  
+使用 try-catch 块进行错误处理并使用调试消息进行故障排除。
 
 ## 资源
 - [Aspose.Cells文档](https://reference.aspose.com/cells/net/)

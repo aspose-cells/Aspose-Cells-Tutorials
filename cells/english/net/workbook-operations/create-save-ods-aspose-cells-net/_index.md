@@ -171,20 +171,20 @@ Try implementing the solution in a test project to see how it fits within your w
 
 ## FAQ Section
 
-1. **What is ODS?**
-   - ODS (OpenDocument Spreadsheet) is an open XML file format used by spreadsheet applications, especially those based on LibreOffice and OpenOffice.
+**What is ODS?**  
+ODS (OpenDocument Spreadsheet) is an open XML file format used by spreadsheet applications, especially those based on LibreOffice and OpenOffice.
 
-2. **How do I install Aspose.Cells for .NET?**
-   - Use the NuGet Package Manager or .NET CLI as shown in this tutorial.
+**How do I install Aspose.Cells for .NET?**  
+Use the NuGet Package Manager or .NET CLI as shown in this tutorial.
 
-3. **What are ODF specifications?**
-   - ODF (OpenDocument Format) is a standard for document files, including spreadsheets, text documents, and presentations.
+**What are ODF specifications?**  
+ODF (OpenDocument Format) is a standard for document files, including spreadsheets, text documents, and presentations.
 
-4. **Can I use Aspose.Cells with other spreadsheet formats?**
-   - Yes, Aspose.Cells supports multiple formats like XLSX, CSV, PDF, etc.
+**Can I use Aspose.Cells with other spreadsheet formats?**  
+Yes, Aspose.Cells supports multiple formats like XLSX, CSV, PDF, etc.
 
-5. **What if my ODS file does not save correctly?**
-   - Ensure your directory paths are correct and that you have the necessary write permissions. Check for any exceptions in your code.
+**What if my ODS file does not save correctly?**  
+Ensure your directory paths are correct and that you have the necessary write permissions. Check for any exceptions in your code.
 
 ## Resources
 

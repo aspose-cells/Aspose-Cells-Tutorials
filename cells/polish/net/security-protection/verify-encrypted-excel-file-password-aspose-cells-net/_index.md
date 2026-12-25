@@ -169,20 +169,20 @@ Gotowy na głębsze zanurzenie? Spróbuj wdrożyć rozwiązanie i odkryj ogromne
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Cells dla .NET?**
-   - To potężna biblioteka umożliwiająca programistom programowe zarządzanie plikami Excel w aplikacjach .NET.
+**Czym jest Aspose.Cells dla .NET?**  
+To potężna biblioteka umożliwiająca programistom programowe zarządzanie plikami Excel w aplikacjach .NET.
 
-2. **Czy mogę używać Aspose.Cells z dowolną wersją .NET?**
-   - Tak, obsługuje zarówno .NET Framework, jak i .NET Core od wersji 4.5.
+**Czy mogę używać Aspose.Cells z dowolną wersją .NET?**  
+Tak, obsługuje zarówno .NET Framework, jak i .NET Core od wersji 4.5.
 
-3. **Jak radzić sobie z wyjątkami podczas weryfikacji haseł?**
-   - Użyj bloków try-catch, aby sprawnie zarządzać błędami, takimi jak nieprawidłowe ścieżki lub nieprawidłowe hasła.
+**Jak radzić sobie z wyjątkami podczas weryfikacji haseł?**  
+Użyj bloków try-catch, aby sprawnie zarządzać błędami, takimi jak nieprawidłowe ścieżki lub nieprawidłowe hasła.
 
-4. **Jakie są najczęstsze problemy związane z zarządzaniem strumieniami plików?**
-   - Nieprawidłowe zamykanie strumieni może prowadzić do wycieków zasobów i uszkodzenia danych.
+**Jakie są najczęstsze problemy związane z zarządzaniem strumieniami plików?**  
+Nieprawidłowe zamykanie strumieni może prowadzić do wycieków zasobów i uszkodzenia danych.
 
-5. **Czy istnieje ograniczenie rozmiaru plików Excel, które mogę przetwarzać?**
-   - Aspose.Cells obsługuje duże pliki, jednak wydajność może się różnić w zależności od zasobów systemowych.
+**Czy istnieje ograniczenie rozmiaru plików Excel, które mogę przetwarzać?**  
+Aspose.Cells obsługuje duże pliki, jednak wydajność może się różnić w zależności od zasobów systemowych.
 
 ## Zasoby
 

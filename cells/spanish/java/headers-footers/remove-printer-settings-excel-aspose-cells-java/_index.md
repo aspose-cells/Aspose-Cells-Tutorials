@@ -129,15 +129,20 @@ Para una mayor exploración, considere experimentar con otras características d
 **Próximos pasos**¡Intente implementar estos pasos en un proyecto para ver cómo mejoran la eficiencia!
 
 ## Sección de preguntas frecuentes
-1. **¿Cuál es la última versión de Aspose.Cells para Java?**
+
+**¿Cuál es la última versión de Aspose.Cells para Java?**  
 La última versión estable al momento de escribir esto es la versión 25.3. Siempre verifique [Descargas de Aspose](https://releases.aspose.com/cells/java/) para actualizaciones.
-2. **¿Puedo eliminar la configuración de la impresora sin una licencia?**
+
+**¿Puedo eliminar la configuración de la impresora sin una licencia?**  
 Sí, puedes usar la prueba gratuita para probar y desarrollar tu aplicación, pero con limitaciones.
-3. **¿Cómo manejo los errores al cargar libros de trabajo?**
+
+**¿Cómo manejo los errores al cargar libros de trabajo?**  
 Utilice bloques try-catch alrededor del código de inicialización de su libro de trabajo para administrar las excepciones con elegancia.
-4. **¿Cuáles son los problemas comunes al eliminar la configuración de la impresora?**
+
+**¿Cuáles son los problemas comunes al eliminar la configuración de la impresora?**  
 Asegúrese de que las hojas de trabajo tengan configuraciones de página definidas antes de intentar realizar cambios.
-5. **¿Se puede utilizar Aspose.Cells para otros formatos de archivos?**
+
+**¿Se puede utilizar Aspose.Cells para otros formatos de archivos?**  
 ¡Por supuesto! Admite varios formatos, como XLS, XLSX, CSV y más.
 
 ## Recursos

@@ -154,20 +154,20 @@ Bu çözümü projelerinize uygulamaktan çekinmeyin ve Aspose.Cells'in tüm pot
 
 ## SSS Bölümü
 
-1. **Aspose.Cells for .NET nedir?**
-   - Geliştiricilerin .NET uygulamalarında Excel dosyaları oluşturmasına, düzenlemesine ve dönüştürmesine olanak tanıyan güçlü bir kütüphanedir.
+**Aspose.Cells for .NET nedir?**  
+Geliştiricilerin .NET uygulamalarında Excel dosyaları oluşturmasına, düzenlemesine ve dönüştürmesine olanak tanıyan güçlü bir kütüphanedir.
 
-2. **Lisans satın almadan Aspose.Cells'i kullanabilir miyim?**
-   - Evet, ücretsiz denemeyle başlayabilir veya geçici bir süre için tüm özelliklere erişmek üzere geçici lisans başvurusunda bulunabilirsiniz.
+**Lisans satın almadan Aspose.Cells'i kullanabilir miyim?**  
+Evet, ücretsiz denemeyle başlayabilir veya geçici bir süre için tüm özelliklere erişmek üzere geçici lisans başvurusunda bulunabilirsiniz.
 
-3. **Aspose.Cells'i kullanarak diğer formatları dönüştürmek mümkün müdür?**
-   - Kesinlikle! Aspose.Cells CSV, PDF ve daha fazlası dahil olmak üzere çeşitli dosya formatlarını destekler.
+**Aspose.Cells'i kullanarak diğer formatları dönüştürmek mümkün müdür?**  
+Kesinlikle! Aspose.Cells CSV, PDF ve daha fazlası dahil olmak üzere çeşitli dosya formatlarını destekler.
 
-4. **Uygulamamda büyük Excel dosyalarını nasıl işlerim?**
-   - Nesneleri doğru şekilde yerleştirmek ve verileri parçalar halinde işlemek gibi bellek yönetimi tekniklerini kullanın.
+**Uygulamamda büyük Excel dosyalarını nasıl işlerim?**  
+Nesneleri doğru şekilde yerleştirmek ve verileri parçalar halinde işlemek gibi bellek yönetimi tekniklerini kullanın.
 
-5. **Bu dönüşüm süreci bir işletme iş akışında otomatikleştirilebilir mi?**
-   - Evet, CRM veya veri tabanları gibi sistemlerle entegre olarak canlı verilerden sunumların oluşturulmasını otomatikleştirebilirsiniz.
+**Bu dönüşüm süreci bir işletme iş akışında otomatikleştirilebilir mi?**  
+Evet, CRM veya veri tabanları gibi sistemlerle entegre olarak canlı verilerden sunumların oluşturulmasını otomatikleştirebilirsiniz.
 
 ## Kaynaklar
 

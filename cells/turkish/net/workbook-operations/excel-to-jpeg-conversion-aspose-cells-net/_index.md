@@ -123,16 +123,21 @@ Bu kılavuzu takip ederek, Aspose.Cells for .NET kullanarak Excel çalışma say
 Sonraki adımlar, farklı işleme seçenekleriyle denemeler yapmak ve Aspose.Cells'in ek özelliklerini keşfetmektir. Daha ayrıntılı bilgi için şuraya bakın: [Aspose belgeleri](https://reference.aspose.com/cells/net/).
 
 ## SSS Bölümü
-1. **Excel sayfalarını diğer resim formatlarına dönüştürebilir miyim?**
-   - Evet, ayarlayarak `ImageType` içinde `ImageOrPrintOptions`PNG, BMP, GIF ve daha fazlasını çıktı olarak alabilirsiniz.
-2. **Büyük Excel dosyalarını nasıl idare edebilirim?**
-   - Bellek kullanımını etkili bir şekilde yönetmek için, sayfaları tek tek işlemeyi veya dönüştürmeden önce verileri optimize etmeyi düşünün.
-3. **Aspose.Cells için lisans gerekli mi?**
-   - Ücretsiz deneme sürümü mevcut olsa da ticari kullanım için lisans satın alınması gerekiyor.
-4. **Bu süreç .NET uygulamalarında otomatikleştirilebilir mi?**
-   - Kesinlikle! Bu adımları toplu işleme veya olay odaklı dönüşümler için uygulama mantığınıza entegre edin.
-5. **Sorun yaşarsam nereden destek alabilirim?**
-   - The [Aspose forumları](https://forum.aspose.com/c/cells/9) Topluluktan ve Aspose personelinden yardım almak için harika bir yerdir.
+
+**Excel sayfalarını diğer resim formatlarına dönüştürebilir miyim?**  
+Evet, ayarlayarak `ImageType` içinde `ImageOrPrintOptions`PNG, BMP, GIF ve daha fazlasını çıktı olarak alabilirsiniz.
+
+**Büyük Excel dosyalarını nasıl idare edebilirim?**  
+Bellek kullanımını etkili bir şekilde yönetmek için, sayfaları tek tek işlemeyi veya dönüştürmeden önce verileri optimize etmeyi düşünün.
+
+**Aspose.Cells için lisans gerekli mi?**  
+Ücretsiz deneme sürümü mevcut olsa da ticari kullanım için lisans satın alınması gerekiyor.
+
+**Bu süreç .NET uygulamalarında otomatikleştirilebilir mi?**  
+Kesinlikle! Bu adımları toplu işleme veya olay odaklı dönüşümler için uygulama mantığınıza entegre edin.
+
+**Sorun yaşarsam nereden destek alabilirim?**  
+The [Aspose forumları](https://forum.aspose.com/c/cells/9) Topluluktan ve Aspose personelinden yardım almak için harika bir yerdir.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/cells/net/)

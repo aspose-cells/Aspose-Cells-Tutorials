@@ -187,20 +187,20 @@ In deze tutorial hebben we uitgelegd hoe je een Excel-werkmap laadt, het VBA-pro
 
 ## FAQ-sectie
 
-1. **Wat is een VBA-project?**
-   - Een VBA-project is een verzameling macro's, modules en procedures die worden gebruikt om taken in Excel-bestanden te automatiseren.
+**Wat is een VBA-project?**  
+Een VBA-project is een verzameling macro's, modules en procedures die worden gebruikt om taken in Excel-bestanden te automatiseren.
 
-2. **Hoe kan ik mijn werkmap beveiligen zonder Aspose.Cells?**
-   - Hoewel er standaardbeveiligingsfuncties bestaan, biedt Aspose.Cells geavanceerde controle over de beveiligingsinstellingen.
+**Hoe kan ik mijn werkmap beveiligen zonder Aspose.Cells?**  
+Hoewel er standaardbeveiligingsfuncties bestaan, biedt Aspose.Cells geavanceerde controle over de beveiligingsinstellingen.
 
-3. **Kan ik Aspose.Cells voor Java gebruiken met andere spreadsheetformaten?**
-   - Ja, Aspose.Cells ondersteunt meerdere formaten, waaronder XLS, XLSX en meer.
+**Kan ik Aspose.Cells voor Java gebruiken met andere spreadsheetformaten?**  
+Ja, Aspose.Cells ondersteunt meerdere formaten, waaronder XLS, XLSX en meer.
 
-4. **Wat zijn de voordelen van het gebruik van een tijdelijke licentie voor Aspose.Cells?**
-   - Met een tijdelijke licentie kunt u tijdens de evaluatie alle functies zonder beperkingen uitproberen.
+**Wat zijn de voordelen van het gebruik van een tijdelijke licentie voor Aspose.Cells?**  
+Met een tijdelijke licentie kunt u tijdens de evaluatie alle functies zonder beperkingen uitproberen.
 
-5. **Waar kan ik indien nodig extra ondersteuning vinden?**
-   - Bezoek de [Aspose.Cells Forum](https://forum.aspose.com/c/cells/9) voor steun van de gemeenschap en de overheid.
+**Waar kan ik indien nodig extra ondersteuning vinden?**  
+Bezoek de [Aspose.Cells Forum](https://forum.aspose.com/c/cells/9) voor steun van de gemeenschap en de overheid.
 
 ## Bronnen
 - **Documentatie**: [Aspose.Cells Java-documentatie](https://docs.aspose.com/cells/java/)

@@ -183,20 +183,21 @@ Erwägen Sie als nächste Schritte, erweiterte Funktionen von Aspose.Cells zu er
 **Werde aktiv**: Versuchen Sie, diese Techniken noch heute in Ihren Projekten zu implementieren!
 
 ## FAQ-Bereich (H2)
-1. **Wie überprüfe ich die installierte Version von Aspose.Cells?**
-   - Verwenden `CellsHelper.getVersion()` um die aktuelle Bibliotheksversion anzuzeigen.
 
-2. **Kann ich die Ränder für alle Formen in einer Arbeitsmappe gleichzeitig anpassen?**
-   - Ja, durchlaufen Sie jedes Arbeitsblatt und greifen Sie mithilfe von Schleifen auf seine Formen zu.
+**Wie überprüfe ich die installierte Version von Aspose.Cells?**  
+Verwenden `CellsHelper.getVersion()` um die aktuelle Bibliotheksversion anzuzeigen.
 
-3. **Welche Probleme treten häufig beim Festlegen von Formrändern auf?**
-   - Stellen Sie sicher, dass die Pfade korrekt sind und dass die Arbeitsmappe ordnungsgemäß geladen wird, um dies zu vermeiden `FileNotFoundException`.
+**Kann ich die Ränder für alle Formen in einer Arbeitsmappe gleichzeitig anpassen?**  
+Ja, durchlaufen Sie jedes Arbeitsblatt und greifen Sie mithilfe von Schleifen auf seine Formen zu.
 
-4. **Ist es möglich, diesen Vorgang für mehrere Dateien zu automatisieren?**
-   - Verwenden Sie unbedingt die Datei-E/A-Funktionen von Java, um durch Verzeichnisse mit Excel-Dateien zu iterieren.
+**Welche Probleme treten häufig beim Festlegen von Formrändern auf?**  
+Stellen Sie sicher, dass die Pfade korrekt sind und dass die Arbeitsmappe ordnungsgemäß geladen wird, um dies zu vermeiden `FileNotFoundException`.
 
-5. **Wie kann ich zur Entwicklung von Aspose.Cells beitragen oder Hilfe erhalten?**
-   - Engagieren Sie sich mit der Community auf ihrer [Support-Forum](https://forum.aspose.com/c/cells/9) für die Unterstützung und Beiträge.
+**Ist es möglich, diesen Vorgang für mehrere Dateien zu automatisieren?**  
+Verwenden Sie unbedingt die Datei-E/A-Funktionen von Java, um durch Verzeichnisse mit Excel-Dateien zu iterieren.
+
+**Wie kann ich zur Entwicklung von Aspose.Cells beitragen oder Hilfe erhalten?**  
+Engagieren Sie sich mit der Community auf ihrer [Support-Forum](https://forum.aspose.com/c/cells/9) für die Unterstützung und Beiträge.
 
 ## Ressourcen
 - **Dokumentation**: Entdecken Sie detaillierte Anleitungen unter [Aspose.Cells Java-Dokumentation](https://reference.aspose.com/cells/java/)

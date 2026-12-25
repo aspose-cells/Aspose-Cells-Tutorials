@@ -187,16 +187,20 @@ W kolejnych krokach zbadaj dalsze funkcjonalności, takie jak eksportowanie form
 
 ## Sekcja FAQ
 
-1. **Jakie są wymagania systemowe dla korzystania z Aspose.Cells?**
-   - .NET Framework 4.0+ lub .NET Core/5+/6+.
-2. **Czy mogę eksportować wykresy z arkuszy Excela do HTML za pomocą Aspose.Cells?**
-   - Tak, wykresy są obsługiwane w eksporcie HTML.
-3. **Jak rozwiązywać problemy z licencją Aspose.Cells?**
-   - Sprawdź, czy ścieżka jest prawidłowa i dostępna; sprawdź, czy nie ma literówek i błędów uprawnień.
-4. **Co powinienem zrobić, jeśli eksport się nie powiedzie ze względu na limity rozmiaru pliku?**
-   - Przed eksportem warto rozważyć podzielenie dużych plików na mniejsze segmenty.
-5. **Jak mogę zachować style podczas eksportowania do formatu HTML?**
-   - Używać `HtmlSaveOptions` aby dostosować ustawienia zachowania stylu.
+**Jakie są wymagania systemowe dla korzystania z Aspose.Cells?**  
+.NET Framework 4.0+ lub .NET Core/5+/6+.
+
+**Czy mogę eksportować wykresy z arkuszy Excela do HTML za pomocą Aspose.Cells?**  
+Tak, wykresy są obsługiwane w eksporcie HTML.
+
+**Jak rozwiązywać problemy z licencją Aspose.Cells?**  
+Sprawdź, czy ścieżka jest prawidłowa i dostępna; sprawdź, czy nie ma literówek i błędów uprawnień.
+
+**Co powinienem zrobić, jeśli eksport się nie powiedzie ze względu na limity rozmiaru pliku?**  
+Przed eksportem warto rozważyć podzielenie dużych plików na mniejsze segmenty.
+
+**Jak mogę zachować style podczas eksportowania do formatu HTML?**  
+Używać `HtmlSaveOptions` aby dostosować ustawienia zachowania stylu.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/)

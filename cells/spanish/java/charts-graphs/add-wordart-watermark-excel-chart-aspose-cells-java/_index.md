@@ -141,26 +141,6 @@ Al usar Aspose.Cells, considera:
 ## Conclusión
 Ahora tienes una comprensión funcional de **cómo agregar una marca de agua confidencial a un gráfico de Excel** usando Aspose.Cells para Java. Esta característica mejora el atractivo visual y añade una capa de seguridad a tus documentos. Para una mayor exploración, experimenta con diferentes efectos de texto o integra esta funcionalidad en aplicaciones más grandes.
 
-## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.Cells?**  
-   - Una biblioteca potente para gestionar archivos Excel en Java.  
-2. **¿Cómo comenzar con Aspose.Cells?**  
-   - Instálala vía Maven/Gradle y configura una licencia si es necesario.  
-3. **¿Puedo agregar diferentes efectos de texto a la marca de agua?**  
-   - Sí, explora las opciones `MsoPresetTextEffect` para varios estilos.  
-4. **¿Cuáles son los problemas comunes al establecer la transparencia?**  
-   - Asegúrate de que el nivel de transparencia esté entre 0 (opaco) y 1 (completamente transparente).  
-5. **¿Dónde puedo encontrar más recursos sobre Aspose.Cells?**  
-   - Visita su [documentación](https://reference.aspose.com/cells/java/) para guías completas.
-
-## Recursos
-- [Documentation](https://reference.aspose.com/cells/java/)
-- [Download Latest Version](https://releases.aspose.com/cells/java/)
-- [Purchase License](https://purchase.aspose.com/buy)
-- [Free Trial](https://releases.aspose.com/cells/java/)
-- [Temporary License](https://purchase.aspose.com/temporary-license/)
-- [Support Forum](https://forum.aspose.com/c/cells/9)
-
 ## Preguntas frecuentes
 
 **P: ¿La marca de agua aparece en hojas de Excel impresas?**  
@@ -177,6 +157,29 @@ R: El aumento es mínimo, ya que solo se agrega un único objeto de forma.
 
 **P: ¿Cómo elimino la marca de agua más tarde?**  
 R: Localiza la forma por su nombre o índice en `chart.getShapes()` y llama a `shape.delete()`.
+
+**P: ¿Qué es Aspose.Cells?**  
+R: Una biblioteca potente para gestionar archivos Excel en Java.  
+
+**P: ¿Cómo comenzar con Aspose.Cells?**  
+R: Instálala vía Maven/Gradle y configura una licencia si es necesario.  
+
+**P: ¿Puedo agregar diferentes efectos de texto a la marca de agua?**  
+R: Sí, explora las opciones `MsoPresetTextEffect` para varios estilos.  
+
+**P: ¿Cuáles son los problemas comunes al establecer la transparencia?**  
+R: Asegúrate de que el nivel de transparencia esté entre 0 (opaco) y 1 (completamente transparente).  
+
+**P: ¿Dónde puedo encontrar más recursos sobre Aspose.Cells?**  
+R: Visita su [documentación](https://reference.aspose.com/cells/java/) para guías completas.
+
+## Recursos
+- [Documentation](https://reference.aspose.com/cells/java/)
+- [Download Latest Version](https://releases.aspose.com/cells/java/)
+- [Purchase License](https://purchase.aspose.com/buy)
+- [Free Trial](https://releases.aspose.com/cells/java/)
+- [Temporary License](https://purchase.aspose.com/temporary-license/)
+- [Support Forum](https://forum.aspose.com/c/cells/9)
 
 ---
 

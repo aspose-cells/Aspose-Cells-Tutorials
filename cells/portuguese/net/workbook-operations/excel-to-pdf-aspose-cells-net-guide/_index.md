@@ -148,16 +148,21 @@ Agora você aprendeu a automatizar a criação e a conversão de pastas de traba
 Explore recursos avançados como estilo de célula ou gerenciamento de tipo de dados no Aspose.Cells para enriquecer ainda mais seus projetos.
 
 ## Seção de perguntas frequentes
-1. **Como lidar com exceções em Aspose.Cells?**
-   - Use blocos try-catch em torno de operações que podem gerar `CellsException`, como salvar arquivos.
-2. **Posso interromper qualquer tarefa dentro do Aspose.Cells?**
-   - Sim, usar o recurso InterruptMonitor permite o gerenciamento eficaz de tarefas de longa duração.
-3. **Quais são os problemas comuns ao converter para PDFs?**
-   - Os problemas podem incluir caminhos incorretos ou permissões insuficientes para gravação de arquivos.
-4. **Como posso melhorar o desempenho de conversão?**
-   - Otimize as estruturas de dados da pasta de trabalho e use práticas de encadeamento eficientes.
-5. **O Aspose.Cells é compatível com todos os ambientes .NET?**
-   - Sim, mas certifique-se de que seu ambiente suporte as bibliotecas e dependências necessárias.
+
+**Como lidar com exceções em Aspose.Cells?**  
+Use blocos try-catch em torno de operações que podem gerar `CellsException`, como salvar arquivos.
+
+**Posso interromper qualquer tarefa dentro do Aspose.Cells?**  
+Sim, usar o recurso InterruptMonitor permite o gerenciamento eficaz de tarefas de longa duração.
+
+**Quais são os problemas comuns ao converter para PDFs?**  
+Os problemas podem incluir caminhos incorretos ou permissões insuficientes para gravação de arquivos.
+
+**Como posso melhorar o desempenho de conversão?**  
+Otimize as estruturas de dados da pasta de trabalho e use práticas de encadeamento eficientes.
+
+**O Aspose.Cells é compatível com todos os ambientes .NET?**  
+Sim, mas certifique-se de que seu ambiente suporte as bibliotecas e dependências necessárias.
 
 ## Recursos
 - [Documentação do Aspose.Cells](https://reference.aspose.com/cells/net/)

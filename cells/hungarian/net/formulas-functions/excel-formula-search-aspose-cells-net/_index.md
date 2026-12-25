@@ -120,20 +120,20 @@ A következő lépések közé tartozik a bonyolultabb keresési lekérdezésekk
 
 ## GYIK szekció
 
-1. **Hogyan telepíthetem az Aspose.Cells for .NET-et?**
-   - A megadott CLI vagy Package Manager parancsokkal adhatod hozzá az Aspose.Cells-t a projektedhez.
-   
-2. **Mi az `LookInType` használt `FindOptions`?**
-   - Meghatározza, hogy hová kell a keresésnek fókuszálnia, például a képleteken belül.
+**Hogyan telepíthetem az Aspose.Cells for .NET-et?**  
+A megadott CLI vagy Package Manager parancsokkal adhatod hozzá az Aspose.Cells-t a projektedhez.
 
-3. **Megtalálhatom egy képlet többszörös előfordulását?**
-   - Igen, az eredmények iterációjával a következőből: `Find` módszer és a paraméterek beállítása.
-   
-4. **Lehetséges nagyméretű Excel fájlokat hatékonyan kezelni az Aspose.Cells segítségével?**
-   - Igen, teljesítménynövelő tippek alkalmazásával, mint például a kötegelt feldolgozás és a memóriahasználat optimalizálása.
+**Mi az `LookInType` használt `FindOptions`?**  
+Meghatározza, hogy hová kell a keresésnek fókuszálnia, például a képleteken belül.
 
-5. **Milyen gyakori problémák merülnek fel a képletek keresésekor?**
-   - Biztosítsa a megfelelő konfigurációt `FindOptions` és ellenőrizze a képlet pontos szintaxisát.
+**Megtalálhatom egy képlet többszörös előfordulását?**  
+Igen, az eredmények iterációjával a következőből: `Find` módszer és a paraméterek beállítása.
+
+**Lehetséges nagyméretű Excel fájlokat hatékonyan kezelni az Aspose.Cells segítségével?**  
+Igen, teljesítménynövelő tippek alkalmazásával, mint például a kötegelt feldolgozás és a memóriahasználat optimalizálása.
+
+**Milyen gyakori problémák merülnek fel a képletek keresésekor?**  
+Biztosítsa a megfelelő konfigurációt `FindOptions` és ellenőrizze a képlet pontos szintaxisát.
 
 ## Erőforrás
 

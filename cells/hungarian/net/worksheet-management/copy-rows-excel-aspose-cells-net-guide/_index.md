@@ -160,16 +160,20 @@ Javasoljuk, hogy próbálja ki ezt a megoldást, és nézze meg, hogyan illeszke
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells .NET-hez?**
-   - Egy könyvtár Excel fájlok kezeléséhez .NET alkalmazásokban.
-2. **Használhatom ezt a módszert nagy Excel fájlokkal?**
-   - Igen, de vegye figyelembe a tárgyalt teljesítményoptimalizálási stratégiákat.
-3. **Hogyan kezeljem a kivételeket sormásolás közben?**
-   - Implementáljon try-catch blokkokat a potenciális hibák szabályos kezelése érdekében.
-4. **Szükséges licenc az Aspose.Cells használatához?**
-   - Ingyenes próbaverzió érhető el; éles használathoz vásárlás vagy ideiglenes licenc szükséges.
-5. **Másolhatok sorokat különböző munkalapok között?**
-   - Igen, a célmunkalap megadásával a kódban.
+**Mi az Aspose.Cells .NET-hez?**  
+Egy könyvtár Excel fájlok kezeléséhez .NET alkalmazásokban.
+
+**Használhatom ezt a módszert nagy Excel fájlokkal?**  
+Igen, de vegye figyelembe a tárgyalt teljesítményoptimalizálási stratégiákat.
+
+**Hogyan kezeljem a kivételeket sormásolás közben?**  
+Implementáljon try-catch blokkokat a potenciális hibák szabályos kezelése érdekében.
+
+**Szükséges licenc az Aspose.Cells használatához?**  
+Ingyenes próbaverzió érhető el; éles használathoz vásárlás vagy ideiglenes licenc szükséges.
+
+**Másolhatok sorokat különböző munkalapok között?**  
+Igen, a célmunkalap megadásával a kódban.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

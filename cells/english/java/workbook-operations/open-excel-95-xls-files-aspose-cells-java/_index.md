@@ -152,16 +152,21 @@ Opening Excel 95/5.0 XLS files using Aspose.Cells Java is a straightforward proc
 **Call-to-Action:** Try implementing this solution today to unlock the full potential of handling legacy Excel files in your Java applications!
 
 ## FAQ Section
-1. **Can I use Aspose.Cells with other file formats?**
-   - Yes, Aspose.Cells supports a wide range of file formats including XLSX, CSV, and more.
-2. **What are some common issues when opening XLS files?**
-   - Path errors or missing dependencies can cause failures in loading files.
-3. **Is there any performance overhead with using Aspose.Cells for large datasets?**
-   - While Aspose.Cells is optimized for performance, consider batch processing for very large datasets to manage resource usage effectively.
-4. **How do I handle exceptions when opening an Excel file?**
-   - Use try-catch blocks around your code to gracefully handle any potential errors during file operations.
-5. **Where can I find more documentation on Aspose.Cells features?**
-   - Detailed documentation is available at [Aspose Documentation](https://reference.aspose.com/cells/java/).
+
+**Can I use Aspose.Cells with other file formats?**  
+Yes, Aspose.Cells supports a wide range of file formats including XLSX, CSV, and more.
+
+**What are some common issues when opening XLS files?**  
+Path errors or missing dependencies can cause failures in loading files.
+
+**Is there any performance overhead with using Aspose.Cells for large datasets?**  
+While Aspose.Cells is optimized for performance, consider batch processing for very large datasets to manage resource usage effectively.
+
+**How do I handle exceptions when opening an Excel file?**  
+Use try-catch blocks around your code to gracefully handle any potential errors during file operations.
+
+**Where can I find more documentation on Aspose.Cells features?**  
+Detailed documentation is available at [Aspose Documentation](https://reference.aspose.com/cells/java/).
 
 ## Resources
 - **Documentation**: Explore comprehensive guides and API references [here](https://reference.aspose.com/cells/java/).

@@ -172,16 +172,20 @@ Aspose.Cells for .NET kullanarak özel bir veri kaynağıyla akıllı işaretley
 
 ## SSS Bölümü
 
-1. **Akıllı işaretleyici hatalarını nasıl giderebilirim?**
-   - İşaretçi adlarındaki yazım hatalarını kontrol edin ve tüm veri alanlarının doğru şekilde eşleştirildiğinden emin olun.
-2. **Akıllı işaretçilerle başka veri kaynaklarını kullanabilir miyim?**
-   - Evet, bu yaklaşımı dizilerle, veritabanlarıyla veya web API'leriyle çalışacak şekilde uyarlayın.
-3. **Çalışma sayfası başına akıllı kalemlerin sayısında bir sınır var mı?**
-   - Pratik sınırlar sistem kaynaklarına bağlıdır; Aspose.Cells büyük veri kümelerini verimli bir şekilde işler.
-4. **Excel yerine PDF formatında rapor oluşturmam gerekirse ne olur?**
-   - Aspose.Cells, PDF dahil olmak üzere çeşitli formatlarda belge kaydetmeyi destekler. Dönüştürme seçenekleri için belgelere bakın.
-5. **Aspose.Cells ile rapor özelleştirmesini nasıl daha da geliştirebilirim?**
-   - Raporlarınızı zenginleştirmek için koşullu biçimlendirme, formüller ve grafik entegrasyonu gibi özellikleri keşfedin.
+**Akıllı işaretleyici hatalarını nasıl giderebilirim?**  
+İşaretçi adlarındaki yazım hatalarını kontrol edin ve tüm veri alanlarının doğru şekilde eşleştirildiğinden emin olun.
+
+**Akıllı işaretçilerle başka veri kaynaklarını kullanabilir miyim?**  
+Evet, bu yaklaşımı dizilerle, veritabanlarıyla veya web API'leriyle çalışacak şekilde uyarlayın.
+
+**Çalışma sayfası başına akıllı kalemlerin sayısında bir sınır var mı?**  
+Pratik sınırlar sistem kaynaklarına bağlıdır; Aspose.Cells büyük veri kümelerini verimli bir şekilde işler.
+
+**Excel yerine PDF formatında rapor oluşturmam gerekirse ne olur?**  
+Aspose.Cells, PDF dahil olmak üzere çeşitli formatlarda belge kaydetmeyi destekler. Dönüştürme seçenekleri için belgelere bakın.
+
+**Aspose.Cells ile rapor özelleştirmesini nasıl daha da geliştirebilirim?**  
+Raporlarınızı zenginleştirmek için koşullu biçimlendirme, formüller ve grafik entegrasyonu gibi özellikleri keşfedin.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/cells/net/)

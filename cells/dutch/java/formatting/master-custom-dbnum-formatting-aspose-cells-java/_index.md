@@ -152,16 +152,21 @@ Je beheerst nu de implementatie van aangepaste decimale getalopmaak in Java met 
 Klaar voor de volgende stap? Probeer deze functies in uw projecten te implementeren en zie hoe ze de dataverwerking verbeteren!
 
 ## FAQ-sectie
-1. **Waarvoor wordt Aspose.Cells voor Java gebruikt?**
-   - Het is een krachtige bibliotheek voor het beheren van Excel-bestanden, waarmee u complexe opmaak en bewerkingen rechtstreeks vanuit Java-toepassingen kunt uitvoeren.
-2. **Hoe pas ik getalnotaties aan met Aspose.Cells?**
-   - Gebruik de `setCustom` methode voor celopmaakprofielen om specifieke Excel-achtige opmaakpatronen toe te passen.
-3. **Kan ik met Aspose.Cells geformatteerde gegevens in PDF-formaat opslaan?**
-   - Ja, door de werkmap op te slaan met `SaveFormat.PDF`.
-4. **Wat zijn enkele veelvoorkomende problemen bij het gebruik van Aspose.Cells?**
-   - Veelvoorkomende problemen zijn onder meer verkeerde configuraties van afhankelijkheden en onjuiste syntaxis in aangepaste indelingen.
-5. **Waar kan ik meer informatie vinden over Aspose.Cells?**
-   - Bezoek de [Aspose-documentatie](https://reference.aspose.com/cells/java/) voor uitgebreide handleidingen en API-referenties.
+
+**Waarvoor wordt Aspose.Cells voor Java gebruikt?**  
+Het is een krachtige bibliotheek voor het beheren van Excel-bestanden, waarmee u complexe opmaak en bewerkingen rechtstreeks vanuit Java-toepassingen kunt uitvoeren.
+
+**Hoe pas ik getalnotaties aan met Aspose.Cells?**  
+Gebruik de `setCustom` methode voor celopmaakprofielen om specifieke Excel-achtige opmaakpatronen toe te passen.
+
+**Kan ik met Aspose.Cells geformatteerde gegevens in PDF-formaat opslaan?**  
+Ja, door de werkmap op te slaan met `SaveFormat.PDF`.
+
+**Wat zijn enkele veelvoorkomende problemen bij het gebruik van Aspose.Cells?**  
+Veelvoorkomende problemen zijn onder meer verkeerde configuraties van afhankelijkheden en onjuiste syntaxis in aangepaste indelingen.
+
+**Waar kan ik meer informatie vinden over Aspose.Cells?**  
+Bezoek de [Aspose-documentatie](https://reference.aspose.com/cells/java/) voor uitgebreide handleidingen en API-referenties.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/cells/java/)

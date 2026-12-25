@@ -148,16 +148,20 @@ Ontdek de andere opmaakopties die Aspose.Cells biedt, zoals lettertypeopmaak of 
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Cells voor .NET?**
-   - Een robuuste bibliotheek voor het programmatisch bewerken van Excel-bestanden.
-2. **Kan ik tekst in elke gewenste hoek roteren met Aspose.Cells?**
-   - Ja, de `RotationAngle` Met deze eigenschap kunt u aangepaste hoeken instellen.
-3. **Is er een licentie vereist om Aspose.Cells te gebruiken?**
-   - U kunt de software uitproberen met een proefversie, maar voor productiegebruik is een volledige licentie vereist.
-4. **Hoe kan ik het Excel-bestand opslaan nadat ik wijzigingen heb aangebracht?**
-   - Gebruik de `Save()` methode van de `Workbook` klasse met het door u gewenste formaat en pad.
-5. **Kan tekstrotatie op meerdere cellen tegelijk worden toegepast?**
-   - Ja, u kunt over een reeks cellen itereren en stijlen afzonderlijk of in bulk toepassen.
+**Wat is Aspose.Cells voor .NET?**  
+Een robuuste bibliotheek voor het programmatisch bewerken van Excel-bestanden.
+
+**Kan ik tekst in elke gewenste hoek roteren met Aspose.Cells?**  
+Ja, de `RotationAngle` Met deze eigenschap kunt u aangepaste hoeken instellen.
+
+**Is er een licentie vereist om Aspose.Cells te gebruiken?**  
+U kunt de software uitproberen met een proefversie, maar voor productiegebruik is een volledige licentie vereist.
+
+**Hoe kan ik het Excel-bestand opslaan nadat ik wijzigingen heb aangebracht?**  
+Gebruik de `Save()` methode van de `Workbook` klasse met het door u gewenste formaat en pad.
+
+**Kan tekstrotatie op meerdere cellen tegelijk worden toegepast?**  
+Ja, u kunt over een reeks cellen itereren en stijlen afzonderlijk of in bulk toepassen.
 
 ## Bronnen
 - [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/)

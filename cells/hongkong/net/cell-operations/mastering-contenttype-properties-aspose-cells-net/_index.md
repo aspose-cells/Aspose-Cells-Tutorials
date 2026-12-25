@@ -141,16 +141,21 @@ namespace Aspose.Cells.Examples.CSharp._Workbook
 準備好增強您的 Excel 解決方案了嗎？在您的下一個專案中實施此解決方案並看看它帶來的不同！
 
 ## 常見問題部分
-1. **Aspose.Cells for .NET 中的 ContentType 屬性是什麼？**
-   - 它是一個自訂屬性，您可以將其新增至 Excel 工作簿以進行元資料或其他資訊管理。
-2. **我可以將 ContentType 屬性與 Aspose.Cells 支援的其他程式語言一起使用嗎？**
-   - 是的，Java 和 C++ 等各種程式語言都具有類似的功能。
-3. **新增 ContentType 屬性時如何處理錯誤？**
-   - 將程式碼包裝在 try-catch 區塊中，以便優雅地管理異常。
-4. **每個工作簿允許的最大 ContentType 屬性數量是多少？**
-   - 沒有具體的限制，但為了性能原因，請確保明智地使用它們。
-5. **我可以從現有工作簿中刪除 ContentType 屬性嗎？**
-   - 是的，您可以使用 Aspose.Cells 提供的方法來刪除或修改這些屬性。
+
+**Aspose.Cells for .NET 中的 ContentType 屬性是什麼？**  
+它是一個自訂屬性，您可以將其新增至 Excel 工作簿以進行元資料或其他資訊管理。
+
+**我可以將 ContentType 屬性與 Aspose.Cells 支援的其他程式語言一起使用嗎？**  
+是的，Java 和 C++ 等各種程式語言都具有類似的功能。
+
+**新增 ContentType 屬性時如何處理錯誤？**  
+將程式碼包裝在 try-catch 區塊中，以便優雅地管理異常。
+
+**每個工作簿允許的最大 ContentType 屬性數量是多少？**  
+沒有具體的限制，但為了性能原因，請確保明智地使用它們。
+
+**我可以從現有工作簿中刪除 ContentType 屬性嗎？**  
+是的，您可以使用 Aspose.Cells 提供的方法來刪除或修改這些屬性。
 
 ## 資源
 - [文件](https://reference.aspose.com/cells/net/)

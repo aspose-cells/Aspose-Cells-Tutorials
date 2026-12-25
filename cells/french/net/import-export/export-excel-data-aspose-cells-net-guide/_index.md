@@ -143,20 +143,20 @@ Vous devriez maintenant maîtriser parfaitement l'exportation de données depuis
 
 ## Section FAQ
 
-1. **Quelle est la configuration système requise pour utiliser Aspose.Cells .NET ?**
-   - Un environnement Windows avec un .NET Framework ou .NET Core installé.
-   
-2. **Puis-je utiliser Aspose.Cells pour gérer efficacement des fichiers Excel volumineux ?**
-   - Oui, il est conçu pour gérer de vastes ensembles de données avec une utilisation optimisée de la mémoire.
+**Quelle est la configuration système requise pour utiliser Aspose.Cells .NET ?**  
+Un environnement Windows avec un .NET Framework ou .NET Core installé.
 
-3. **Existe-t-il un support pour la lecture et l’écriture de formules Excel à l’aide d’Aspose.Cells ?**
-   - Absolument ! Aspose.Cells prend en charge de nombreuses fonctionnalités Excel, notamment le calcul de formules.
+**Puis-je utiliser Aspose.Cells pour gérer efficacement des fichiers Excel volumineux ?**  
+Oui, il est conçu pour gérer de vastes ensembles de données avec une utilisation optimisée de la mémoire.
 
-4. **Comment gérer les lignes/colonnes masquées lors de l'exportation de tables de données ?**
-   - Utilisez le `PlotVisibleColumns` option pour les exclure de votre exportation.
+**Existe-t-il un support pour la lecture et l’écriture de formules Excel à l’aide d’Aspose.Cells ?**  
+Absolument ! Aspose.Cells prend en charge de nombreuses fonctionnalités Excel, notamment le calcul de formules.
 
-5. **Quels types de licences sont disponibles pour Aspose.Cells .NET ?**
-   - Vous pouvez choisir entre une licence temporaire, un essai gratuit ou acheter une licence complète pour une utilisation commerciale.
+**Comment gérer les lignes/colonnes masquées lors de l'exportation de tables de données ?**  
+Utilisez le `PlotVisibleColumns` option pour les exclure de votre exportation.
+
+**Quels types de licences sont disponibles pour Aspose.Cells .NET ?**  
+Vous pouvez choisir entre une licence temporaire, un essai gratuit ou acheter une licence complète pour une utilisation commerciale.
 
 ## Ressources
 

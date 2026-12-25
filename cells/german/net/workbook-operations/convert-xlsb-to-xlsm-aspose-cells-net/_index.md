@@ -135,16 +135,20 @@ Für ausführlichere Anleitungen besuchen Sie unsere [Aspose.Cells-Dokumentation
 
 ## FAQ-Bereich
 
-1. **Was ist der Unterschied zwischen XLSB und XLSM?**
-   - XLSB ist ein auf Größe optimiertes Binärformat; XLSM unterstützt Makros zur Automatisierung.
-2. **Verarbeitet Aspose.Cells große Dateien effizient?**
-   - Ja, es verwaltet große Arbeitsmappen mit Funktionen zur Leistungsoptimierung.
-3. **Ist für alle Funktionen von Aspose.Cells eine kostenpflichtige Lizenz erforderlich?**
-   - Für erweiterte Funktionen ist eine gültige Lizenz erforderlich, die Bibliothek kann jedoch im Testmodus verwendet werden.
-4. **Wie stellt Aspose.Cells die Datenintegrität während der Konvertierung sicher?**
-   - Die ursprüngliche Formatierung und Struktur werden beibehalten, um eine hohe Wiedergabetreue zwischen den Formaten sicherzustellen.
-5. **Welche Probleme treten häufig beim Konvertieren von Dateiformaten mit Aspose.Cells auf?**
-   - Probleme wie falsche Pfadeinstellungen oder Speicherverwaltungsfehler können durch Befolgen der hier beschriebenen Best Practices gemildert werden.
+**Was ist der Unterschied zwischen XLSB und XLSM?**  
+XLSB ist ein auf Größe optimiertes Binärformat; XLSM unterstützt Makros zur Automatisierung.
+
+**Verarbeitet Aspose.Cells große Dateien effizient?**  
+Ja, es verwaltet große Arbeitsmappen mit Funktionen zur Leistungsoptimierung.
+
+**Ist für alle Funktionen von Aspose.Cells eine kostenpflichtige Lizenz erforderlich?**  
+Für erweiterte Funktionen ist eine gültige Lizenz erforderlich, die Bibliothek kann jedoch im Testmodus verwendet werden.
+
+**Wie stellt Aspose.Cells die Datenintegrität während der Konvertierung sicher?**  
+Die ursprüngliche Formatierung und Struktur werden beibehalten, um eine hohe Wiedergabetreue zwischen den Formaten sicherzustellen.
+
+**Welche Probleme treten häufig beim Konvertieren von Dateiformaten mit Aspose.Cells auf?**  
+Probleme wie falsche Pfadeinstellungen oder Speicherverwaltungsfehler können durch Befolgen der hier beschriebenen Best Practices gemildert werden.
 
 ## Ressourcen
 - [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/)

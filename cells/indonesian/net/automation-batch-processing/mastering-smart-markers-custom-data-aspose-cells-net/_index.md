@@ -172,16 +172,20 @@ Anda telah menguasai penggunaan penanda cerdas dengan sumber data kustom menggun
 
 ## GYIK szekció
 
-1. **Bagaimana cara memecahkan masalah kesalahan penanda pintar?**
-   - Periksa kesalahan ketik pada nama penanda dan pastikan semua bidang data dipetakan dengan benar.
-2. **Dapatkah saya menggunakan sumber data lain dengan penanda pintar?**
-   - Ya, sesuaikan pendekatan ini untuk bekerja dengan array, basis data, atau API web.
-3. **Apakah ada batasan jumlah penanda pintar per lembar kerja?**
-   - Batasan praktis bergantung pada sumber daya sistem; Aspose.Cells menangani kumpulan data besar secara efisien.
-4. **Bagaimana jika saya perlu membuat laporan dalam format PDF, bukan Excel?**
-   - Aspose.Cells mendukung penyimpanan dokumen dalam berbagai format, termasuk PDF. Lihat dokumentasi untuk opsi konversi.
-5. **Bagaimana saya dapat lebih meningkatkan kustomisasi laporan dengan Aspose.Cells?**
-   - Jelajahi fitur seperti pemformatan bersyarat, rumus, dan integrasi bagan untuk memperkaya laporan Anda.
+**Bagaimana cara memecahkan masalah kesalahan penanda pintar?**  
+Periksa kesalahan ketik pada nama penanda dan pastikan semua bidang data dipetakan dengan benar.
+
+**Dapatkah saya menggunakan sumber data lain dengan penanda pintar?**  
+Ya, sesuaikan pendekatan ini untuk bekerja dengan array, basis data, atau API web.
+
+**Apakah ada batasan jumlah penanda pintar per lembar kerja?**  
+Batasan praktis bergantung pada sumber daya sistem; Aspose.Cells menangani kumpulan data besar secara efisien.
+
+**Bagaimana jika saya perlu membuat laporan dalam format PDF, bukan Excel?**  
+Aspose.Cells mendukung penyimpanan dokumen dalam berbagai format, termasuk PDF. Lihat dokumentasi untuk opsi konversi.
+
+**Bagaimana saya dapat lebih meningkatkan kustomisasi laporan dengan Aspose.Cells?**  
+Jelajahi fitur seperti pemformatan bersyarat, rumus, dan integrasi bagan untuk memperkaya laporan Anda.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/net/)

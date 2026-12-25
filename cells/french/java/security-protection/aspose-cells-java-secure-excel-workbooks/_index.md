@@ -140,13 +140,18 @@ Lors de l'utilisation d'Aspose.Cells pour Java :
 Dans ce tutoriel, vous avez appris à sécuriser vos classeurs Excel avec Aspose.Cells pour Java. La protection par mot de passe et le chiffrement vous permettent de protéger efficacement vos informations sensibles. Pour approfondir vos recherches, vous pouvez expérimenter d'autres fonctionnalités d'Aspose.Cells ou l'intégrer à des applications plus vastes. Bon codage !
 
 ## Section FAQ
-1. **Quel est le but de définir un mot de passe sur un classeur Excel ?**
-   - La définition d'un mot de passe restreint l'accès au classeur, garantissant que seuls les utilisateurs autorisés peuvent ouvrir et afficher son contenu.
-2. **Comment le chiffrement améliore-t-il la sécurité du classeur ?**
-   - Le cryptage transforme les données dans un format illisible sans clés de décryptage, les protégeant ainsi contre tout accès non autorisé même si les fichiers sont interceptés ou volés.
-3. **Puis-je utiliser Aspose.Cells pour Java dans des projets commerciaux ?**
-   - Oui, Aspose.Cells peut être utilisé commercialement avec la licence appropriée achetée auprès de [Aspose](https://purchase.aspose.com/buy).
-4. **Que dois-je faire si mon classeur n’est pas enregistré après le chiffrement ?**
-   - Assurez-vous que tous les chemins sont correctement spécifiés et que vous disposez des autorisations d’écriture pour votre répertoire de sortie.
-5. **Aspose.Cells est-il compatible avec différentes versions de fichiers Excel ?**
-   - Oui, Aspose.Cells prend en charge une large gamme de formats de fichiers Excel, y compris les anciennes versions telles que `.xls` et des plus récents comme `.xlsx`.
+
+**Quel est le but de définir un mot de passe sur un classeur Excel ?**  
+La définition d'un mot de passe restreint l'accès au classeur, garantissant que seuls les utilisateurs autorisés peuvent ouvrir et afficher son contenu.
+
+**Comment le chiffrement améliore-t-il la sécurité du classeur ?**  
+Le cryptage transforme les données dans un format illisible sans clés de décryptage, les protégeant ainsi contre tout accès non autorisé même si les fichiers sont interceptés ou volés.
+
+**Puis-je utiliser Aspose.Cells pour Java dans des projets commerciaux ?**  
+Oui, Aspose.Cells peut être utilisé commercialement avec la licence appropriée achetée auprès de [Aspose](https://purchase.aspose.com/buy).
+
+**Que dois-je faire si mon classeur n’est pas enregistré après le chiffrement ?**  
+Assurez-vous que tous les chemins sont correctement spécifiés et que vous disposez des autorisations d’écriture pour votre répertoire de sortie.
+
+**Aspose.Cells est-il compatible avec différentes versions de fichiers Excel ?**  
+Oui, Aspose.Cells prend en charge une large gamme de formats de fichiers Excel, y compris les anciennes versions telles que `.xls` et des plus récents comme `.xlsx`.

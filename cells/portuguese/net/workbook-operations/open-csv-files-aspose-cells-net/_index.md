@@ -119,16 +119,21 @@ Neste tutorial, você aprendeu a abrir arquivos CSV com eficiência usando o Asp
 Pronto para experimentar? Implemente esta solução no seu próximo projeto!
 
 ## Seção de perguntas frequentes
-1. **Como lidar com arquivos CSV grandes de forma eficiente?**
-   - Use opções de streaming e gerencie a memória processando dados em blocos.
-2. **O Aspose.Cells pode processar outros formatos de arquivo além de CSV?**
-   - Sim, ele suporta uma ampla variedade de formatos de planilhas, incluindo XLSX, XLS, ODS e muito mais.
-3. **Existe um limite para o tamanho dos arquivos CSV que posso abrir com o Aspose.Cells?**
-   - Embora o Aspose.Cells seja altamente eficiente, certifique-se de que seu sistema tenha recursos suficientes para arquivos muito grandes.
-4. **Quais são alguns problemas comuns ao abrir arquivos CSV?**
-   - Caminhos de arquivo incorretos e delimitadores incompatíveis são problemas frequentes; sempre verifique a integridade do arquivo.
-5. **Onde posso encontrar mais exemplos de uso de Aspose.Cells em C#?**
-   - Verifique o oficial [Documentação Aspose](https://reference.aspose.com/cells/net/) para guias detalhados e exemplos de código.
+
+**Como lidar com arquivos CSV grandes de forma eficiente?**  
+Use opções de streaming e gerencie a memória processando dados em blocos.
+
+**O Aspose.Cells pode processar outros formatos de arquivo além de CSV?**  
+Sim, ele suporta uma ampla variedade de formatos de planilhas, incluindo XLSX, XLS, ODS e muito mais.
+
+**Existe um limite para o tamanho dos arquivos CSV que posso abrir com o Aspose.Cells?**  
+Embora o Aspose.Cells seja altamente eficiente, certifique-se de que seu sistema tenha recursos suficientes para arquivos muito grandes.
+
+**Quais são alguns problemas comuns ao abrir arquivos CSV?**  
+Caminhos de arquivo incorretos e delimitadores incompatíveis são problemas frequentes; sempre verifique a integridade do arquivo.
+
+**Onde posso encontrar mais exemplos de uso de Aspose.Cells em C#?**  
+Verifique o oficial [Documentação Aspose](https://reference.aspose.com/cells/net/) para guias detalhados e exemplos de código.
 
 ## Recursos
 - **Documentação**: [Documentação do Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

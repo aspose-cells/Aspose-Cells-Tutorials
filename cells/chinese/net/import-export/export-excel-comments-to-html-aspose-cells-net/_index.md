@@ -131,16 +131,21 @@ Console.WriteLine("ExportCommentsWhileSavingExcelFileToHtml executed successfull
 **号召性用语**：在您的项目中实施此解决方案，以简化您在线共享 Excel 数据的方式！
 
 ## 常见问题解答部分
-1. **什么是 Aspose.Cells for .NET？**
-   - 一个允许 .NET 开发人员以编程方式处理 Excel 文件的库。
-2. **我如何处理生产用途的许可？**
-   - 通过 Aspose 官方网站购买许可证。
-3. **我可以将其他元素与评论一起导出吗？**
-   - 是的，探索 `HtmlSaveOptions` 定制您的出口需求。
-4. **如果我的 Excel 文件很大怎么办？**
-   - 如果有必要，请考虑优化内存使用和分块处理。
-5. **在哪里可以找到有关 Aspose.Cells 问题的支持？**
-   - 访问 Aspose 论坛或查阅官方文档 [Aspose.Cells文档](https://reference。aspose.com/cells/net/).
+
+**什么是 Aspose.Cells for .NET？**  
+一个允许 .NET 开发人员以编程方式处理 Excel 文件的库。
+
+**我如何处理生产用途的许可？**  
+通过 Aspose 官方网站购买许可证。
+
+**我可以将其他元素与评论一起导出吗？**  
+是的，探索 `HtmlSaveOptions` 定制您的出口需求。
+
+**如果我的 Excel 文件很大怎么办？**  
+如果有必要，请考虑优化内存使用和分块处理。
+
+**在哪里可以找到有关 Aspose.Cells 问题的支持？**  
+访问 Aspose 论坛或查阅官方文档 [Aspose.Cells文档](https://reference。aspose.com/cells/net/).
 
 ## 资源
 - [文档](https://reference.aspose.com/cells/net/)

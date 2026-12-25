@@ -115,16 +115,22 @@ workbook.Save(outputDir + "AutoFittedColumns_out.xlsx");
 Aspose.Cells for .NET'i projelerinize entegre ederek Excel'in sunum yeteneklerini zahmetsizce geliştirebilirsiniz. İster zengin HTML içeriği yerleştirmek ister sütun genişliklerini otomatik olarak ayarlamak olsun, bu özellikler elektronik tablolarınızın hem işlevsel hem de görsel olarak çekici olmasını sağlar. 
 **Sonraki Adımlar:** Excel çözümlerinizi daha da özelleştirmek için diğer Aspose.Cells işlevlerini deneyin.
 ## SSS Bölümü
-1. **Aspose.Cells for .NET kullanmanın temel faydası nedir?**
-   - Zengin içeriklerin Excel dosyalarına programlı olarak kusursuz bir şekilde entegre edilmesini sağlar.
-2. **HTML stillerini tüm Excel sürümlerinde kullanabilir miyim?**
-   - The `HtmlString` Bu özellik, zengin metin biçimlendirmesinin desteklendiği Excel 2007 ve sonraki sürümlerde çalışır.
-3. **Aspose.Cells ile büyük veri kümelerini nasıl işlerim?**
-   - Performansı optimize etmek için toplu işlemeyi kullanın ve kaynak kullanımını izleyin.
-4. **Aspose.Cells'i üretimde kullanmak için lisans gerekli mi?**
-   - Evet, ücretsiz deneme süresinin ötesinde uzun süreli kullanım için geçerli bir lisansa ihtiyacınız olacak.
-5. **Aspose.Cells hakkında ek kaynakları nerede bulabilirim?**
-   - Ziyaret etmek [Aspose Belgeleri](https://reference.aspose.com/cells/net/) ve destek için topluluk forumunu keşfedin.
+
+**Aspose.Cells for .NET kullanmanın temel faydası nedir?**  
+Zengin içeriklerin Excel dosyalarına programlı olarak kusursuz bir şekilde entegre edilmesini sağlar.
+
+**HTML stillerini tüm Excel sürümlerinde kullanabilir miyim?**  
+The `HtmlString` Bu özellik, zengin metin biçimlendirmesinin desteklendiği Excel 2007 ve sonraki sürümlerde çalışır.
+
+**Aspose.Cells ile büyük veri kümelerini nasıl işlerim?**  
+Performansı optimize etmek için toplu işlemeyi kullanın ve kaynak kullanımını izleyin.
+
+**Aspose.Cells'i üretimde kullanmak için lisans gerekli mi?**  
+Evet, ücretsiz deneme süresinin ötesinde uzun süreli kullanım için geçerli bir lisansa ihtiyacınız olacak.
+
+**Aspose.Cells hakkında ek kaynakları nerede bulabilirim?**  
+Ziyaret etmek [Aspose Belgeleri](https://reference.aspose.com/cells/net/) ve destek için topluluk forumunu keşfedin.
+
 ## Kaynaklar
 - **Belgeler:** https://reference.aspose.com/cells/net/
 - **İndirmek:** https://releases.aspose.com/hücreler/net/

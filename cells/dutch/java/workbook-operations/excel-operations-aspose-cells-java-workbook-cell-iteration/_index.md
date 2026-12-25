@@ -162,20 +162,21 @@ Je zou nu een gedegen begrip moeten hebben van hoe je werkmappen laadt en over c
 Wij moedigen u aan om deze oplossingen in uw eigen projecten te implementeren!
 
 ## FAQ-sectie (H2)
-1. **Hoe installeer ik Aspose.Cells voor Java?**
-   - U kunt het toevoegen via Maven of Gradle, zoals beschreven in het installatiegedeelte.
 
-2. **Kan ik over meerdere werkbladen itereren?**
-   - Ja, gebruik een lus om toegang te krijgen tot elk werkblad en pas celiteratiemethoden toe.
+**Hoe installeer ik Aspose.Cells voor Java?**  
+U kunt het toevoegen via Maven of Gradle, zoals beschreven in het installatiegedeelte.
 
-3. **Wat is de beste manier om grote Excel-bestanden te verwerken?**
-   - Gebruik streaming- en efficiënt geheugenbeheertechnieken.
+**Kan ik over meerdere werkbladen itereren?**  
+Ja, gebruik een lus om toegang te krijgen tot elk werkblad en pas celiteratiemethoden toe.
 
-4. **Is Aspose.Cells Java gratis voor commercieel gebruik?**
-   - Er is een proefversie beschikbaar. Voor commercieel gebruik hebt u een licentie nodig.
+**Wat is de beste manier om grote Excel-bestanden te verwerken?**  
+Gebruik streaming- en efficiënt geheugenbeheertechnieken.
 
-5. **Hoe kan ik celiteratieproblemen opsporen?**
-   - Controleer de bereikdefinities en zorg dat de werkmap correct wordt geladen.
+**Is Aspose.Cells Java gratis voor commercieel gebruik?**  
+Er is een proefversie beschikbaar. Voor commercieel gebruik hebt u een licentie nodig.
+
+**Hoe kan ik celiteratieproblemen opsporen?**  
+Controleer de bereikdefinities en zorg dat de werkmap correct wordt geladen.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/cells/java/)

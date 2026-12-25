@@ -166,16 +166,20 @@ In deze tutorial hebben we uitgelegd hoe je WordArt-watermerken toevoegt aan Exc
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Cells voor .NET?**
-   - Een bibliotheek waarmee ontwikkelaars Excel-bestanden in .NET-toepassingen kunnen maken, bewerken en converteren.
-2. **Hoe kan ik een tijdelijke licentie voor Aspose.Cells verkrijgen?**
-   - Bezoek de [Aspose-website](https://purchase.aspose.com/temporary-license/) om een tijdelijke vergunning aan te vragen.
-3. **Kan ik watermerken aan meerdere grafieken tegelijk toevoegen?**
-   - Ja, u kunt de grafieken in uw werkblad doorlopen en vergelijkbare codefragmenten op elke grafiek toepassen.
-4. **Welke formaten ondersteunt Aspose.Cells voor het opslaan van bestanden?**
-   - Het ondersteunt verschillende Excel-bestandsformaten, zoals XLSX, XLS, CSV en meer.
-5. **Hoe zorg ik ervoor dat mijn watermerk zichtbaar is, maar niet opdringerig?**
-   - Pas de transparantie en de lettergrootte van de WordArt aan om een balans te bereiken tussen zichtbaarheid en subtiliteit.
+**Wat is Aspose.Cells voor .NET?**  
+Een bibliotheek waarmee ontwikkelaars Excel-bestanden in .NET-toepassingen kunnen maken, bewerken en converteren.
+
+**Hoe kan ik een tijdelijke licentie voor Aspose.Cells verkrijgen?**  
+Bezoek de [Aspose-website](https://purchase.aspose.com/temporary-license/) om een tijdelijke vergunning aan te vragen.
+
+**Kan ik watermerken aan meerdere grafieken tegelijk toevoegen?**  
+Ja, u kunt de grafieken in uw werkblad doorlopen en vergelijkbare codefragmenten op elke grafiek toepassen.
+
+**Welke formaten ondersteunt Aspose.Cells voor het opslaan van bestanden?**  
+Het ondersteunt verschillende Excel-bestandsformaten, zoals XLSX, XLS, CSV en meer.
+
+**Hoe zorg ik ervoor dat mijn watermerk zichtbaar is, maar niet opdringerig?**  
+Pas de transparantie en de lettergrootte van de WordArt aan om een balans te bereiken tussen zichtbaarheid en subtiliteit.
 
 ## Bronnen
 - [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/)

@@ -135,16 +135,20 @@ Bu öğreticiyi yararlı bulduysanız, bu teknikleri projelerinizde uygulamaya �
 
 ## SSS Bölümü
 
-1. **Aspose.Cells Nedir?**
-   - Excel dosyalarını programlı olarak yönetmek için bir kütüphane.
-2. **Yorumları düzenlerken hataları nasıl düzeltebilirim?**
-   - Dosya yollarınızın doğru olduğundan ve çalışma sayfanızın/indekslerinizin mevcut olduğundan emin olun.
-3. **Lisans olmadan Aspose.Cells'i kullanabilir miyim?**
-   - Evet, sınırlamalarla. Genişletilmiş özellikler için geçici veya tam lisans edinmeyi düşünün.
-4. **Aspose.Cells'i kullanarak diğer Excel öğelerini düzenlemek mümkün müdür?**
-   - Kesinlikle! Aspose.Cells, çeşitli Excel bileşenlerinin kapsamlı bir şekilde yönetilmesini destekler.
-5. **Aspose.Cells ile bellek yönetimi için en iyi uygulamalar nelerdir?**
-   - Yeterli JVM belleği ayırın ve çalışma kitaplarını verimli bir şekilde işleyin.
+**Aspose.Cells Nedir?**  
+Excel dosyalarını programlı olarak yönetmek için bir kütüphane.
+
+**Yorumları düzenlerken hataları nasıl düzeltebilirim?**  
+Dosya yollarınızın doğru olduğundan ve çalışma sayfanızın/indekslerinizin mevcut olduğundan emin olun.
+
+**Lisans olmadan Aspose.Cells'i kullanabilir miyim?**  
+Evet, sınırlamalarla. Genişletilmiş özellikler için geçici veya tam lisans edinmeyi düşünün.
+
+**Aspose.Cells'i kullanarak diğer Excel öğelerini düzenlemek mümkün müdür?**  
+Kesinlikle! Aspose.Cells, çeşitli Excel bileşenlerinin kapsamlı bir şekilde yönetilmesini destekler.
+
+**Aspose.Cells ile bellek yönetimi için en iyi uygulamalar nelerdir?**  
+Yeterli JVM belleği ayırın ve çalışma kitaplarını verimli bir şekilde işleyin.
 
 ## Kaynaklar
 

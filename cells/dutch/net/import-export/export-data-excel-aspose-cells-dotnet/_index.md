@@ -134,16 +134,20 @@ Deze handleiding laat zien hoe u gegevens uit Excel kunt exporteren met Aspose.C
 
 ## FAQ-sectie (H2)
 
-1. **Wat is Aspose.Cells?**
-   - Een uitgebreide bibliotheek voor het beheren van Excel-bestanden in .NET-omgevingen.
-2. **Hoe kan ik een gratis proeflicentie verkrijgen?**
-   - Bezoek de [Aspose tijdelijke licentiepagina](https://purchase.aspose.com/temporary-license/) om er een aan te vragen.
-3. **Kan ik gegevens uit meerdere werkbladen tegelijk exporteren?**
-   - Ja, herhaal `Workbook.Worksheets` en gebruik vergelijkbare logica voor elk werkblad.
-4. **Welke bestandsformaten worden ondersteund door Aspose.Cells?**
-   - Het ondersteunt een breed scala aan formaten, waaronder XLS, XLSX, CSV en meer.
-5. **Hoe ga ik om met uitzonderingen bij het werken met bestanden?**
-   - Implementeer try-catch-blokken rondom bestandsbewerkingen om fouten op een elegante manier af te handelen.
+**Wat is Aspose.Cells?**  
+Een uitgebreide bibliotheek voor het beheren van Excel-bestanden in .NET-omgevingen.
+
+**Hoe kan ik een gratis proeflicentie verkrijgen?**  
+Bezoek de [Aspose tijdelijke licentiepagina](https://purchase.aspose.com/temporary-license/) om er een aan te vragen.
+
+**Kan ik gegevens uit meerdere werkbladen tegelijk exporteren?**  
+Ja, herhaal `Workbook.Worksheets` en gebruik vergelijkbare logica voor elk werkblad.
+
+**Welke bestandsformaten worden ondersteund door Aspose.Cells?**  
+Het ondersteunt een breed scala aan formaten, waaronder XLS, XLSX, CSV en meer.
+
+**Hoe ga ik om met uitzonderingen bij het werken met bestanden?**  
+Implementeer try-catch-blokken rondom bestandsbewerkingen om fouten op een elegante manier af te handelen.
 
 ## Hulpbronnen (H2)
 

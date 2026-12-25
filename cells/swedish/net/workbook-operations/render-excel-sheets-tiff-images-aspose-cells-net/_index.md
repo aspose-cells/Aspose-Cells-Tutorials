@@ -167,16 +167,21 @@ Genom att följa den här guiden har du lärt dig hur du använder Aspose.Cells 
 Redo att dyka djupare? Försök att implementera lösningen i dina projekt idag!
 
 ## FAQ-sektion
-1. **Hur hanterar jag flera ark?**
-   - Iterera över `book.Worksheets` samling för att komma åt varje ark individuellt.
-2. **Kan jag bara rendera specifika celler i en bild?**
-   - Ja, genom att ange ett område i kalkylbladet med hjälp av `SheetRender` alternativ.
-3. **Är Aspose.Cells gratis för kommersiellt bruk?**
-   - En testlicens är tillgänglig, men du behöver en köpt licens för produktionsmiljöer.
-4. **Vilka alternativ finns det till TIFF-komprimering?**
-   - Överväg andra format som stöds av Aspose, som PNG eller JPEG, baserat på dina behov.
-5. **Hur felsöker jag renderingsfel?**
-   - Kontrollera felmeddelanden noggrant och se till att alla sökvägar och index är korrekta; kontakta [Aspose-dokumentation](https://reference.aspose.com/cells/net/) för felsökningstips.
+
+**Hur hanterar jag flera ark?**  
+Iterera över `book.Worksheets` samling för att komma åt varje ark individuellt.
+
+**Kan jag bara rendera specifika celler i en bild?**  
+Ja, genom att ange ett område i kalkylbladet med hjälp av `SheetRender` alternativ.
+
+**Är Aspose.Cells gratis för kommersiellt bruk?**  
+En testlicens är tillgänglig, men du behöver en köpt licens för produktionsmiljöer.
+
+**Vilka alternativ finns det till TIFF-komprimering?**  
+Överväg andra format som stöds av Aspose, som PNG eller JPEG, baserat på dina behov.
+
+**Hur felsöker jag renderingsfel?**  
+Kontrollera felmeddelanden noggrant och se till att alla sökvägar och index är korrekta; kontakta [Aspose-dokumentation](https://reference.aspose.com/cells/net/) för felsökningstips.
 
 ## Resurser
 - **Dokumentation**Utforska omfattande guider på [Aspose.Cells-dokumentation](https://docs.aspose.com/cells/net/).

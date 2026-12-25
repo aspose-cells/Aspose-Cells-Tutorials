@@ -139,26 +139,6 @@ Aspose.Cells를 사용할 때는 다음을 고려하세요:
 ## 결론
 이제 **Aspose.Cells for Java**를 사용하여 Excel 차트에 기밀 워터마크를 추가하는 방법을 이해했습니다. 이 기능은 시각적 효과를 높이고 문서 보안을 강화합니다. 추가 탐색을 위해 다양한 텍스트 효과를 실험하거나 이 기능을 더 큰 애플리케이션에 통합해 보세요.
 
-## FAQ 섹션
-1. **Aspose.Cells란?**  
-   - Java에서 Excel 파일을 관리하기 위한 강력한 라이브러리입니다.  
-2. **Aspose.Cells를 어떻게 시작하나요?**  
-   - Maven/Gradle을 통해 설치하고 필요 시 라이선스를 설정합니다.  
-3. **워터마크에 다양한 텍스트 효과를 적용할 수 있나요?**  
-   - 예, `MsoPresetTextEffect` 옵션을 사용해 다양한 스타일을 적용할 수 있습니다.  
-4. **투명도 설정 시 흔히 발생하는 문제는?**  
-   - 투명도 값은 0(불투명)과 1(완전 투명) 사이여야 합니다.  
-5. **Aspose.Cells에 대한 추가 자료는 어디서 찾을 수 있나요?**  
-   - 포괄적인 가이드는 [documentation](https://reference.aspose.com/cells/java/)을 참고하세요.
-
-## 리소스
-- [Documentation](https://reference.aspose.com/cells/java/)
-- [Download Latest Version](https://releases.aspose.com/cells/java/)
-- [Purchase License](https://purchase.aspose.com/buy)
-- [Free Trial](https://releases.aspose.com/cells/java/)
-- [Temporary License](https://purchase.aspose.com/temporary-license/)
-- [Support Forum](https://forum.aspose.com/c/cells/9)
-
 ## 자주 묻는 질문
 
 **Q: 워터마크가 인쇄된 Excel 시트에 표시되나요?**  
@@ -175,6 +155,29 @@ A: 증가폭은 최소 수준이며, 단일 도형 객체만 추가됩니다.
 
 **Q: 나중에 워터마크를 제거하려면 어떻게 하나요?**  
 A: `chart.getShapes()`에서 이름이나 인덱스로 도형을 찾아 `shape.delete()`를 호출하면 됩니다.
+
+**Q: Aspose.Cells란?**  
+A: Java에서 Excel 파일을 관리하기 위한 강력한 라이브러리입니다.  
+
+**Q: Aspose.Cells를 어떻게 시작하나요?**  
+A: Maven/Gradle을 통해 설치하고 필요 시 라이선스를 설정합니다.  
+
+**Q: 워터마크에 다양한 텍스트 효과를 적용할 수 있나요?**  
+A: 예, `MsoPresetTextEffect` 옵션을 사용해 다양한 스타일을 적용할 수 있습니다.  
+
+**Q: 투명도 설정 시 흔히 발생하는 문제는?**  
+A: 투명도 값은 0(불투명)과 1(완전 투명) 사이여야 합니다.  
+
+**Q: Aspose.Cells에 대한 추가 자료는 어디서 찾을 수 있나요?**  
+A: 포괄적인 가이드는 [documentation](https://reference.aspose.com/cells/java/)을 참고하세요.
+
+## 리소스
+- [Documentation](https://reference.aspose.com/cells/java/)
+- [Download Latest Version](https://releases.aspose.com/cells/java/)
+- [Purchase License](https://purchase.aspose.com/buy)
+- [Free Trial](https://releases.aspose.com/cells/java/)
+- [Temporary License](https://purchase.aspose.com/temporary-license/)
+- [Support Forum](https://forum.aspose.com/c/cells/9)
 
 ---
 

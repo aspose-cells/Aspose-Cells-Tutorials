@@ -149,20 +149,20 @@ Gotowy wdrożyć to rozwiązanie w swoich projektach? Zacznij już dziś!
 
 ## Sekcja FAQ
 
-1. **Jak zainstalować Aspose.Cells dla .NET?**
-   - Użyj Menedżera pakietów NuGet lub interfejsu wiersza poleceń .NET, jak opisano powyżej.
+**Jak zainstalować Aspose.Cells dla .NET?**  
+Użyj Menedżera pakietów NuGet lub interfejsu wiersza poleceń .NET, jak opisano powyżej.
 
-2. **Czy mogę używać Aspose.Cells zarówno z .NET Framework, jak i .NET Core?**
-   - Tak, obsługuje wiele środowisk, w tym .NET Core i .NET 5/6+.
+**Czy mogę używać Aspose.Cells zarówno z .NET Framework, jak i .NET Core?**  
+Tak, obsługuje wiele środowisk, w tym .NET Core i .NET 5/6+.
 
-3. **Jakich separatorów mogę używać przy zapisywaniu plików tekstowych?**
-   - Do typowych separatorów należą przecinki (`,`), średniki (`;`), zakładki (`\t`), itp.
+**Jakich separatorów mogę używać przy zapisywaniu plików tekstowych?**  
+Do typowych separatorów należą przecinki (`,`), średniki (`;`), zakładki (`\t`), itp.
 
-4. **Czy istnieje bezpłatna wersja Aspose.Cells do testowania?**
-   - Dostępna jest wersja próbna, można także poprosić o licencję tymczasową.
+**Czy istnieje bezpłatna wersja Aspose.Cells do testowania?**  
+Dostępna jest wersja próbna, można także poprosić o licencję tymczasową.
 
-5. **Co powinienem zrobić, jeśli podczas konwersji pliku wystąpią błędy?**
-   - Sprawdź ścieżki katalogów, upewnij się, że plik Excel jest dostępny i potwierdź, że znak separatora jest prawidłowy.
+**Co powinienem zrobić, jeśli podczas konwersji pliku wystąpią błędy?**  
+Sprawdź ścieżki katalogów, upewnij się, że plik Excel jest dostępny i potwierdź, że znak separatora jest prawidłowy.
 
 ## Zasoby
 

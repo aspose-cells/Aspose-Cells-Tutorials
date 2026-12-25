@@ -183,16 +183,20 @@ Cobalah menerapkan solusi ini pada proyek Anda dan lihat perbedaannya!
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells?**
-   - Pustaka yang canggih untuk manipulasi berkas Excel dalam aplikasi .NET, memungkinkan operasi yang rumit dengan mudah.
-2. **Hogyan kezdjem el az Aspose.Cells használatát?**
-   - Instal melalui NuGet dan ikuti panduan pengaturan terperinci kami.
-3. **Ingyenesen használhatom az Aspose.Cells-t?**
-   - Ya, versi uji coba tersedia. Untuk akses penuh, pertimbangkan untuk membeli atau memperoleh lisensi sementara.
-4. **Apa manfaat utama menggunakan Aspose.Cells?**
-   - Menawarkan kemampuan manipulasi Excel yang komprehensif dengan kinerja dan keandalan tinggi.
-5. **Apakah ada batasan dalam hal format file?**
-   - Mendukung berbagai format Excel, termasuk XLS, XLSX, dan CSV, antara lain.
+**Mi az Aspose.Cells?**  
+Pustaka yang canggih untuk manipulasi berkas Excel dalam aplikasi .NET, memungkinkan operasi yang rumit dengan mudah.
+
+**Hogyan kezdjem el az Aspose.Cells használatát?**  
+Instal melalui NuGet dan ikuti panduan pengaturan terperinci kami.
+
+**Ingyenesen használhatom az Aspose.Cells-t?**  
+Ya, versi uji coba tersedia. Untuk akses penuh, pertimbangkan untuk membeli atau memperoleh lisensi sementara.
+
+**Apa manfaat utama menggunakan Aspose.Cells?**  
+Menawarkan kemampuan manipulasi Excel yang komprehensif dengan kinerja dan keandalan tinggi.
+
+**Apakah ada batasan dalam hal format file?**  
+Mendukung berbagai format Excel, termasuk XLS, XLSX, dan CSV, antara lain.
 
 ## Erőforrás
 

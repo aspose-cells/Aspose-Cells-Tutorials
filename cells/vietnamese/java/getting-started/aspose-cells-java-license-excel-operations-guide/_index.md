@@ -185,20 +185,20 @@ Bây giờ bạn đã học cách thiết lập Aspose.Cells trong Java, mở v�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để tôi có được giấy phép sử dụng Aspose.Cells?**
-   - Bạn có thể bắt đầu bằng bản dùng thử miễn phí hoặc đăng ký giấy phép tạm thời trên trang web Aspose.
+**Làm thế nào để tôi có được giấy phép sử dụng Aspose.Cells?**  
+Bạn có thể bắt đầu bằng bản dùng thử miễn phí hoặc đăng ký giấy phép tạm thời trên trang web Aspose.
 
-2. **Yêu cầu hệ thống để sử dụng Aspose.Cells trong Java là gì?**
-   - Cần có phiên bản JDK tương thích và IDE hỗ trợ Maven hoặc Gradle.
+**Yêu cầu hệ thống để sử dụng Aspose.Cells trong Java là gì?**  
+Cần có phiên bản JDK tương thích và IDE hỗ trợ Maven hoặc Gradle.
 
-3. **Tôi có thể sử dụng Aspose.Cells để chuyển đổi tệp Excel sang PDF không?**
-   - Có, Aspose.Cells hỗ trợ lưu tệp Excel dưới dạng PDF cùng nhiều định dạng khác.
+**Tôi có thể sử dụng Aspose.Cells để chuyển đổi tệp Excel sang PDF không?**  
+Có, Aspose.Cells hỗ trợ lưu tệp Excel dưới dạng PDF cùng nhiều định dạng khác.
 
-4. **Có thể sửa đổi biểu đồ trong tệp Excel bằng Aspose.Cells không?**
-   - Hoàn toàn có thể truy cập và thao tác dữ liệu biểu đồ trong bảng tính của bạn.
+**Có thể sửa đổi biểu đồ trong tệp Excel bằng Aspose.Cells không?**  
+Hoàn toàn có thể truy cập và thao tác dữ liệu biểu đồ trong bảng tính của bạn.
 
-5. **Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả bằng Aspose.Cells?**
-   - Sử dụng các hoạt động dựa trên luồng và quản lý tài nguyên một cách cẩn thận để có hiệu suất tốt hơn.
+**Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả bằng Aspose.Cells?**  
+Sử dụng các hoạt động dựa trên luồng và quản lý tài nguyên một cách cẩn thận để có hiệu suất tốt hơn.
 
 ## Tài nguyên
 

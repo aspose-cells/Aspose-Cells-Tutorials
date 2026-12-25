@@ -129,20 +129,20 @@ Az útmutató követésével megtanultad, hogyan használhatod az Aspose.Cells .
 
 ## GYIK szekció
 
-1. **Mire használják az Aspose.Cells .NET-et?**
-   - Ez egy olyan könyvtár, amely Excel-fájlok programozott kezelésére és manipulálására szolgál, ideális a jelentéskészítési feladatok automatizálásához.
+**Mire használják az Aspose.Cells .NET-et?**  
+Ez egy olyan könyvtár, amely Excel-fájlok programozott kezelésére és manipulálására szolgál, ideális a jelentéskészítési feladatok automatizálásához.
 
-2. **Használhatom az Aspose.Cells-t kereskedelmi projektekben?**
-   - Igen, de ehhez meg kell vásárolnia vagy be kell szereznie a megfelelő engedélyt.
+**Használhatom az Aspose.Cells-t kereskedelmi projektekben?**  
+Igen, de ehhez meg kell vásárolnia vagy be kell szereznie a megfelelő engedélyt.
 
-3. **Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells segítségével?**
-   - Hatékony adatkezelési technikákat alkalmazzon, és a memória kezelésével selejtezze a már nem szükséges objektumokat.
+**Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells segítségével?**  
+Hatékony adatkezelési technikákat alkalmazzon, és a memória kezelésével selejtezze a már nem szükséges objektumokat.
 
-4. **Milyen gyakori problémák merülnek fel az Aspose.Cells .NET-hez való beállításakor?**
-   - Gyakori problémák lehetnek a helytelen könyvtártelepítési útvonalak vagy a licencfájl-hibák.
+**Milyen gyakori problémák merülnek fel az Aspose.Cells .NET-hez való beállításakor?**  
+Gyakori problémák lehetnek a helytelen könyvtártelepítési útvonalak vagy a licencfájl-hibák.
 
-5. **Integrálhatom az Aspose.Cells-t más programozási nyelvekkel?**
-   - Bár elsősorban .NET-ben használják, interop szolgáltatások segítségével integrálható más, COM objektumokat támogató környezetekkel.
+**Integrálhatom az Aspose.Cells-t más programozási nyelvekkel?**  
+Bár elsősorban .NET-ben használják, interop szolgáltatások segítségével integrálható más, COM objektumokat támogató környezetekkel.
 
 ## Erőforrás
 

@@ -124,16 +124,21 @@ You've now mastered how to add Word Art Text with built-in styles in Excel files
 Ready to enhance your Excel documents? Dive into the [Aspose.Cells documentation](https://reference.aspose.com/cells/net/) for more advanced features!
 
 ## FAQ Section
-1. **Can I customize Word Art styles further?**
-   - While built-in styles offer a quick start, Aspose.Cells allows detailed customization if you need it.
-2. **Is there a limit to the number of Word Art elements per sheet?**
-   - No hard limit exists, but performance may degrade with excessive use.
-3. **How do I update my Aspose.Cells library?**
-   - Use NuGet commands or download the latest version from [Aspose's releases page](https://releases.aspose.com/cells/net/).
-4. **Can Word Art be used in Excel Online?**
-   - Yes, as long as you save it in a compatible format like .xlsx.
-5. **What happens if I don't have a license for Aspose.Cells?**
-   - The library will still function but with limitations, such as watermarks and restrictions on certain features.
+
+**Can I customize Word Art styles further?**  
+While built-in styles offer a quick start, Aspose.Cells allows detailed customization if you need it.
+
+**Is there a limit to the number of Word Art elements per sheet?**  
+No hard limit exists, but performance may degrade with excessive use.
+
+**How do I update my Aspose.Cells library?**  
+Use NuGet commands or download the latest version from [Aspose's releases page](https://releases.aspose.com/cells/net/).
+
+**Can Word Art be used in Excel Online?**  
+Yes, as long as you save it in a compatible format like .xlsx.
+
+**What happens if I don't have a license for Aspose.Cells?**  
+The library will still function but with limitations, such as watermarks and restrictions on certain features.
 
 ## Resources
 - **Documentation**: [Aspose.Cells Documentation](https://reference.aspose.com/cells/net/)

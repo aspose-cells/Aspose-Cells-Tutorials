@@ -94,16 +94,22 @@ Dominar el acceso al rango máximo de visualización de una hoja de cálculo en 
 - Explore funciones adicionales como el formato de celdas y la creación de gráficos.
 ¿Listo para poner esto en práctica? ¡Intenta implementar la solución en tu próximo proyecto!
 ## Sección de preguntas frecuentes
-1. **¿Cuál es el rango máximo de visualización en Aspose.Cells para Java?**
-   - Se refiere al bloque contiguo más grande de celdas visibles en una sola pantalla o página en una hoja de cálculo de Excel.
-2. **¿Puedo utilizar Aspose.Cells sin una licencia?**
-   - Sí, pero con funcionalidad limitada durante el período de evaluación.
-3. **¿Cómo puedo manejar archivos grandes de Excel de manera eficiente?**
-   - Utilice las opciones de transmisión proporcionadas por Aspose.Cells para administrar el uso de la memoria de manera efectiva.
-4. **¿Cuáles son algunos problemas comunes al acceder a los rangos de visualización?**
-   - Las rutas de archivos incorrectas o las licencias no configuradas pueden provocar errores.
-5. **¿Dónde puedo encontrar más información sobre Aspose.Cells para Java?**
-   - Visita el [Documentación de Aspose](https://reference.aspose.com/cells/java/) y explorar varios recursos disponibles en su sitio web.
+
+**¿Cuál es el rango máximo de visualización en Aspose.Cells para Java?**  
+Se refiere al bloque contiguo más grande de celdas visibles en una sola pantalla o página en una hoja de cálculo de Excel.
+
+**¿Puedo utilizar Aspose.Cells sin una licencia?**  
+Sí, pero con funcionalidad limitada durante el período de evaluación.
+
+**¿Cómo puedo manejar archivos grandes de Excel de manera eficiente?**  
+Utilice las opciones de transmisión proporcionadas por Aspose.Cells para administrar el uso de la memoria de manera efectiva.
+
+**¿Cuáles son algunos problemas comunes al acceder a los rangos de visualización?**  
+Las rutas de archivos incorrectas o las licencias no configuradas pueden provocar errores.
+
+**¿Dónde puedo encontrar más información sobre Aspose.Cells para Java?**  
+Visita el [Documentación de Aspose](https://reference.aspose.com/cells/java/) y explorar varios recursos disponibles en su sitio web.
+
 ## Recursos
 - **Documentación:** [Referencia de Java de Aspose.Cells](https://reference.aspose.com/cells/java/)
 - **Descargar:** [Lanzamientos de Aspose](https://releases.aspose.com/cells/java/)

@@ -139,20 +139,20 @@ Opanowanie Aspose.Cells dla .NET otwiera świat możliwości automatyzacji opera
 
 ## Sekcja FAQ
 
-1. **Jak obsługiwać duże pliki Excela za pomocą Aspose.Cells?**
-   - Stosuj metody oszczędzające pamięć, np. pracę ze strumieniami i szybkie usuwanie obiektów.
+**Jak obsługiwać duże pliki Excela za pomocą Aspose.Cells?**  
+Stosuj metody oszczędzające pamięć, np. pracę ze strumieniami i szybkie usuwanie obiektów.
 
-2. **Czy mogę konwertować pliki Excel do innych formatów niż PDF?**
-   - Tak, Aspose.Cells obsługuje różne formaty, takie jak XLSX, CSV, HTML itp.
+**Czy mogę konwertować pliki Excel do innych formatów niż PDF?**  
+Tak, Aspose.Cells obsługuje różne formaty, takie jak XLSX, CSV, HTML itp.
 
-3. **Co zrobić, jeśli moja tabela przestawna zawiera formuły, które wymagają ponownego obliczenia?**
-   - Upewnij się, że dzwonisz `pt.CalculateData()` po odświeżeniu danych w celu uzyskania dokładnych wyników.
+**Co zrobić, jeśli moja tabela przestawna zawiera formuły, które wymagają ponownego obliczenia?**  
+Upewnij się, że dzwonisz `pt.CalculateData()` po odświeżeniu danych w celu uzyskania dokładnych wyników.
 
-4. **Czy istnieje sposób na automatyzację aktualizacji plików Excel według harmonogramu?**
-   - Tak, zintegruj swój kod ze skryptami wsadowymi lub użyj harmonogramów zadań.
+**Czy istnieje sposób na automatyzację aktualizacji plików Excel według harmonogramu?**  
+Tak, zintegruj swój kod ze skryptami wsadowymi lub użyj harmonogramów zadań.
 
-5. **Czy mogę modyfikować wiele komórek jednocześnie za pomocą Aspose.Cells?**
-   - Oczywiście! Używaj zakresów komórek i stosuj zmiany zbiorczo dla wydajności.
+**Czy mogę modyfikować wiele komórek jednocześnie za pomocą Aspose.Cells?**  
+Oczywiście! Używaj zakresów komórek i stosuj zmiany zbiorczo dla wydajności.
 
 ## Zasoby
 - **Dokumentacja:** [Dokumentacja Aspose Cells](https://reference.aspose.com/cells/net/)

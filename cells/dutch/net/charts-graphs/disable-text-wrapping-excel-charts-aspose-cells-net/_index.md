@@ -116,16 +116,21 @@ U weet nu hoe u tekstomloop voor gegevenslabels in Excel-grafieken kunt uitschak
 Ontdek verder met [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/) en experimenteer met andere functies. Probeer deze oplossing vandaag nog in uw projecten te implementeren!
 
 ## FAQ-sectie
-1. **Wat zijn de voordelen van het gebruik van Aspose.Cells voor .NET?**
-   - Hiermee kunt u Excel-bestanden naadloos bewerken zonder dat u Microsoft Office hoeft te installeren.
-2. **Hoe kan ik updaten naar een nieuwere versie van Aspose.Cells?**
-   - Gebruik NuGet of download het vanaf de officiële site.
-3. **Kan ik Aspose.Cells gebruiken in mijn commerciële projecten?**
-   - Ja, met een passende vergunning; zie [Aspose Aankoop](https://purchase.aspose.com/buy) voor meer informatie.
-4. **Wat als de tekstomloop nog steeds zichtbaar is nadat u deze hebt ingesteld? `IsTextWrapped` naar onwaar?**
-   - Zorg ervoor dat de grafiekreeksen correct zijn bijgewerkt en opgeslagen. Controleer ook de logica van je code.
-5. **Waar kan ik meer voorbeelden van Aspose.Cells-functionaliteiten vinden?**
-   - Ontdekken [Officiële documentatie van Aspose](https://reference.aspose.com/cells/net/) voor verschillende use cases en codevoorbeelden.
+
+**Wat zijn de voordelen van het gebruik van Aspose.Cells voor .NET?**  
+Hiermee kunt u Excel-bestanden naadloos bewerken zonder dat u Microsoft Office hoeft te installeren.
+
+**Hoe kan ik updaten naar een nieuwere versie van Aspose.Cells?**  
+Gebruik NuGet of download het vanaf de officiële site.
+
+**Kan ik Aspose.Cells gebruiken in mijn commerciële projecten?**  
+Ja, met een passende vergunning; zie [Aspose Aankoop](https://purchase.aspose.com/buy) voor meer informatie.
+
+**Wat als de tekstomloop nog steeds zichtbaar is nadat u deze hebt ingesteld? `IsTextWrapped` naar onwaar?**  
+Zorg ervoor dat de grafiekreeksen correct zijn bijgewerkt en opgeslagen. Controleer ook de logica van je code.
+
+**Waar kan ik meer voorbeelden van Aspose.Cells-functionaliteiten vinden?**  
+Ontdekken [Officiële documentatie van Aspose](https://reference.aspose.com/cells/net/) voor verschillende use cases en codevoorbeelden.
 
 ## Bronnen
 - **Documentatie:** [Aspose.Cells .NET-documentatie](https://reference.aspose.com/cells/net/)

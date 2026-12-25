@@ -151,20 +151,20 @@ Jelajahi lebih jauh dengan mempelajari fitur dan kemampuan tambahan Aspose.Cells
 
 ## GYIK szekció
 
-1. **Apa versi terbaru Aspose.Cells?**
-   - Rilis stabil terbaru saat tulisan ini dibuat adalah versi 25.3.
+**Apa versi terbaru Aspose.Cells?**  
+Rilis stabil terbaru saat tulisan ini dibuat adalah versi 25.3.
 
-2. **Bagaimana saya dapat menangani file Excel besar secara efisien dengan Aspose.Cells?**
-   - Memanfaatkan kemampuan streaming dan memastikan manajemen memori yang efisien untuk memproses file besar dengan lancar.
+**Bagaimana saya dapat menangani file Excel besar secara efisien dengan Aspose.Cells?**  
+Memanfaatkan kemampuan streaming dan memastikan manajemen memori yang efisien untuk memproses file besar dengan lancar.
 
-3. **Dapatkah saya mengakses tabel pivot dari beberapa lembar kerja dalam satu buku kerja?**
-   - Ya, ulangi koleksi lembar kerja dan ambil setiap tabel pivot sesuai kebutuhan.
+**Dapatkah saya mengakses tabel pivot dari beberapa lembar kerja dalam satu buku kerja?**  
+Ya, ulangi koleksi lembar kerja dan ambil setiap tabel pivot sesuai kebutuhan.
 
-4. **Apakah ada cara untuk mengubah data dalam tabel pivot menggunakan Aspose.Cells?**
-   - Meskipun modifikasi langsung struktur tabel pivot terbatas, Anda dapat memperbarui data sumber yang akan mencerminkan perubahan dalam tabel pivot.
+**Apakah ada cara untuk mengubah data dalam tabel pivot menggunakan Aspose.Cells?**  
+Meskipun modifikasi langsung struktur tabel pivot terbatas, Anda dapat memperbarui data sumber yang akan mencerminkan perubahan dalam tabel pivot.
 
-5. **Bagaimana cara mengatasi masalah lisensi dengan Aspose.Cells untuk Java?**
-   - Pastikan jalur berkas lisensi Anda benar dan telah disiapkan dengan benar seperti yang ditunjukkan di bagian inisialisasi.
+**Bagaimana cara mengatasi masalah lisensi dengan Aspose.Cells untuk Java?**  
+Pastikan jalur berkas lisensi Anda benar dan telah disiapkan dengan benar seperti yang ditunjukkan di bagian inisialisasi.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

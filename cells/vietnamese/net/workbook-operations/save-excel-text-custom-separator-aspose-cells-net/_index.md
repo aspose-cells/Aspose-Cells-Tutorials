@@ -149,20 +149,20 @@ Bạn đã sẵn sàng triển khai giải pháp này vào dự án của mình 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để cài đặt Aspose.Cells cho .NET?**
-   - Sử dụng NuGet Package Manager hoặc .NET CLI như mô tả ở trên.
+**Làm thế nào để cài đặt Aspose.Cells cho .NET?**  
+Sử dụng NuGet Package Manager hoặc .NET CLI như mô tả ở trên.
 
-2. **Tôi có thể sử dụng Aspose.Cells với cả .NET Framework và .NET Core không?**
-   - Có, nó hỗ trợ nhiều nền tảng bao gồm .NET Core và .NET 5/6+.
+**Tôi có thể sử dụng Aspose.Cells với cả .NET Framework và .NET Core không?**  
+Có, nó hỗ trợ nhiều nền tảng bao gồm .NET Core và .NET 5/6+.
 
-3. **Tôi có thể sử dụng dấu phân cách nào khi lưu tệp văn bản?**
-   - Các dấu phân cách thông thường bao gồm dấu phẩy (`,`), dấu chấm phẩy (`;`), các tab (`\t`), vân vân.
+**Tôi có thể sử dụng dấu phân cách nào khi lưu tệp văn bản?**  
+Các dấu phân cách thông thường bao gồm dấu phẩy (`,`), dấu chấm phẩy (`;`), các tab (`\t`), vân vân.
 
-4. **Có phiên bản Aspose.Cells miễn phí để thử nghiệm không?**
-   - Có phiên bản dùng thử và bạn cũng có thể yêu cầu cấp giấy phép tạm thời.
+**Có phiên bản Aspose.Cells miễn phí để thử nghiệm không?**  
+Có phiên bản dùng thử và bạn cũng có thể yêu cầu cấp giấy phép tạm thời.
 
-5. **Tôi phải làm gì nếu gặp lỗi trong quá trình chuyển đổi tập tin?**
-   - Kiểm tra đường dẫn thư mục, đảm bảo tệp Excel có thể truy cập được và xác minh ký tự phân cách là hợp lệ.
+**Tôi phải làm gì nếu gặp lỗi trong quá trình chuyển đổi tập tin?**  
+Kiểm tra đường dẫn thư mục, đảm bảo tệp Excel có thể truy cập được và xác minh ký tự phân cách là hợp lệ.
 
 ## Tài nguyên
 

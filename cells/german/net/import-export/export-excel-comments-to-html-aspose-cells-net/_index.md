@@ -131,16 +131,21 @@ Sie haben nun gelernt, wie Sie Kommentare aus einer Excel-Datei mit Aspose.Cells
 **Handlungsaufforderung**: Implementieren Sie diese Lösung in Ihren Projekten, um die Online-Freigabe von Excel-Daten zu optimieren!
 
 ## FAQ-Bereich
-1. **Was ist Aspose.Cells für .NET?**
-   - Eine Bibliothek, die es .NET-Entwicklern ermöglicht, programmgesteuert mit Excel-Dateien zu arbeiten.
-2. **Wie handhabe ich die Lizenzierung für den Produktionseinsatz?**
-   - Erwerben Sie eine Lizenz über die offizielle Aspose-Website.
-3. **Kann ich neben Kommentaren auch andere Elemente exportieren?**
-   - Ja, erkunden `HtmlSaveOptions` um Ihre Exportanforderungen anzupassen.
-4. **Was ist, wenn meine Excel-Datei sehr groß ist?**
-   - Erwägen Sie, die Speichernutzung zu optimieren und die Verarbeitung gegebenenfalls in Blöcken durchzuführen.
-5. **Wo finde ich Unterstützung bei Aspose.Cells-Problemen?**
-   - Besuchen Sie das Aspose-Forum oder konsultieren Sie die offizielle Dokumentation unter [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/).
+
+**Was ist Aspose.Cells für .NET?**  
+Eine Bibliothek, die es .NET-Entwicklern ermöglicht, programmgesteuert mit Excel-Dateien zu arbeiten.
+
+**Wie handhabe ich die Lizenzierung für den Produktionseinsatz?**  
+Erwerben Sie eine Lizenz über die offizielle Aspose-Website.
+
+**Kann ich neben Kommentaren auch andere Elemente exportieren?**  
+Ja, erkunden `HtmlSaveOptions` um Ihre Exportanforderungen anzupassen.
+
+**Was ist, wenn meine Excel-Datei sehr groß ist?**  
+Erwägen Sie, die Speichernutzung zu optimieren und die Verarbeitung gegebenenfalls in Blöcken durchzuführen.
+
+**Wo finde ich Unterstützung bei Aspose.Cells-Problemen?**  
+Besuchen Sie das Aspose-Forum oder konsultieren Sie die offizielle Dokumentation unter [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/).
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/cells/net/)

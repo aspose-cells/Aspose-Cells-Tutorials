@@ -153,16 +153,21 @@ Aspose.Cells를 사용할 때 성능을 최적화하려면:
 오늘부터 이러한 솔루션을 구현하여 데이터 처리 프로세스에 어떤 혁신을 가져올 수 있는지 확인해 보세요!
 
 ## FAQ 섹션
-1. **Aspose.Cells에 대한 임시 라이선스를 얻으려면 어떻게 해야 하나요?**
-   - 방문하세요 [임시 면허 페이지](https://purchase.aspose.com/temporary-license/), 양식을 작성하고 지시를 따르세요.
-2. **Aspose.Cells를 사용하여 다른 프린터로 인쇄할 수 있나요?**
-   - 예, 설치된 프린터 이름을 지정하세요. `ToPrinter` 방법.
-3. **Aspose.Cells는 인쇄를 위해 어떤 이미지 형식을 지원합니까?**
-   - PNG, JPEG, BMP 및 TIFF와 같은 형식은 다음을 통해 지원됩니다. `ImageOrPrintOptions`.
-4. **프로젝트에서 파일 경로 문제를 해결하려면 어떻게 해야 하나요?**
-   - 소스 디렉토리가 올바르게 설정되어 애플리케이션에서 접근 가능한지 확인하세요.
-5. **Aspose.Cells를 클라우드 서비스와 통합하는 것이 가능합니까?**
-   - 네, Aspose의 클라우드 API를 사용하여 확장성이 더 뛰어난 솔루션을 위한 통합 가능성을 살펴보세요.
+
+**Aspose.Cells에 대한 임시 라이선스를 얻으려면 어떻게 해야 하나요?**  
+방문하세요 [임시 면허 페이지](https://purchase.aspose.com/temporary-license/), 양식을 작성하고 지시를 따르세요.
+
+**Aspose.Cells를 사용하여 다른 프린터로 인쇄할 수 있나요?**  
+예, 설치된 프린터 이름을 지정하세요. `ToPrinter` 방법.
+
+**Aspose.Cells는 인쇄를 위해 어떤 이미지 형식을 지원합니까?**  
+PNG, JPEG, BMP 및 TIFF와 같은 형식은 다음을 통해 지원됩니다. `ImageOrPrintOptions`.
+
+**프로젝트에서 파일 경로 문제를 해결하려면 어떻게 해야 하나요?**  
+소스 디렉토리가 올바르게 설정되어 애플리케이션에서 접근 가능한지 확인하세요.
+
+**Aspose.Cells를 클라우드 서비스와 통합하는 것이 가능합니까?**  
+네, Aspose의 클라우드 API를 사용하여 확장성이 더 뛰어난 솔루션을 위한 통합 가능성을 살펴보세요.
 
 ## 자원
 - [Aspose 문서](https://reference.aspose.com/cells/net/)

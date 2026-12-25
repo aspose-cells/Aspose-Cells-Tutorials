@@ -163,20 +163,20 @@ workbook.Save(dataDir + "EnhancedReport.xlsx");
 
 ## 常见问题解答部分
 
-1. **我可以改变箭头的颜色吗？**
-   - 是的，您可以通过设置自定义线条和箭头的颜色 `SolidFill。Color`.
+**我可以改变箭头的颜色吗？**  
+是的，您可以通过设置自定义线条和箭头的颜色 `SolidFill。Color`.
 
-2. **如何添加具有不同箭头的多条线？**
-   - 使用 `worksheet.Shapes.AddLine` 方法，单独配置箭头。
+**如何添加具有不同箭头的多条线？**  
+使用 `worksheet.Shapes.AddLine` 方法，单独配置箭头。
 
-3. **使用 Aspose.Cells 时，.NET 中内存管理的最佳实践是什么？**
-   - 处理对象并使用高效的文件操作来最大限度地减少资源使用。
+**使用 Aspose.Cells 时，.NET 中内存管理的最佳实践是什么？**  
+处理对象并使用高效的文件操作来最大限度地减少资源使用。
 
-4. **是否可以除了线条之外添加其他形状？**
-   - 当然！Aspose.Cells 支持各种形状，包括矩形、椭圆形等。
+**是否可以除了线条之外添加其他形状？**  
+当然！Aspose.Cells 支持各种形状，包括矩形、椭圆形等。
 
-5. **如何获得用于评估目的的临时许可证？**
-   - 访问 [Aspose 网站](https://purchase.aspose.com/temporary-license/) 申请临时执照。
+**如何获得用于评估目的的临时许可证？**  
+访问 [Aspose 网站](https://purchase.aspose.com/temporary-license/) 申请临时执照。
 
 ## 资源
 

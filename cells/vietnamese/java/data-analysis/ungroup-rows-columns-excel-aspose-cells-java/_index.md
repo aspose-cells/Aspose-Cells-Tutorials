@@ -136,20 +136,20 @@ Việc tách nhóm các hàng và cột trong Excel bằng Aspose.Cells Java r�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi có thể sử dụng Aspose.Cells cho Java với các ngôn ngữ lập trình khác không?**
-   - Mặc dù hướng dẫn này tập trung vào Java, Aspose cũng cung cấp các thư viện cho .NET, C++, Python, cùng nhiều thư viện khác.
+**Tôi có thể sử dụng Aspose.Cells cho Java với các ngôn ngữ lập trình khác không?**  
+Mặc dù hướng dẫn này tập trung vào Java, Aspose cũng cung cấp các thư viện cho .NET, C++, Python, cùng nhiều thư viện khác.
 
-2. **Tôi phải làm gì nếu thao tác tách nhóm của tôi không thành công?**
-   - Xác minh đường dẫn tệp của bạn và đảm bảo bạn có đủ quyền cần thiết để đọc/ghi tệp.
+**Tôi phải làm gì nếu thao tác tách nhóm của tôi không thành công?**  
+Xác minh đường dẫn tệp của bạn và đảm bảo bạn có đủ quyền cần thiết để đọc/ghi tệp.
 
-3. **Aspose.Cells xử lý các tệp Excel lớn hiệu quả như thế nào?**
-   - Sử dụng các phương pháp tiết kiệm bộ nhớ do thư viện cung cấp để quản lý tài nguyên tốt hơn.
+**Aspose.Cells xử lý các tệp Excel lớn hiệu quả như thế nào?**  
+Sử dụng các phương pháp tiết kiệm bộ nhớ do thư viện cung cấp để quản lý tài nguyên tốt hơn.
 
-4. **Có giới hạn về số hàng hoặc cột tôi có thể tách nhóm cùng một lúc không?**
-   - API hỗ trợ việc tách nhóm trong phạm vi xác định, nhưng hãy luôn kiểm tra hiệu suất với tập dữ liệu cụ thể của bạn.
+**Có giới hạn về số hàng hoặc cột tôi có thể tách nhóm cùng một lúc không?**  
+API hỗ trợ việc tách nhóm trong phạm vi xác định, nhưng hãy luôn kiểm tra hiệu suất với tập dữ liệu cụ thể của bạn.
 
-5. **Một số tính năng nâng cao của Aspose.Cells ngoài tính năng nhóm và hủy nhóm là gì?**
-   - Khám phá các chức năng như tính toán công thức, tạo biểu đồ và chuyển đổi PDF thông qua tài liệu chính thức.
+**Một số tính năng nâng cao của Aspose.Cells ngoài tính năng nhóm và hủy nhóm là gì?**  
+Khám phá các chức năng như tính toán công thức, tạo biểu đồ và chuyển đổi PDF thông qua tài liệu chính thức.
 
 ## Tài nguyên
 

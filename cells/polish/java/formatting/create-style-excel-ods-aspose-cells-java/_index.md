@@ -145,16 +145,21 @@ W tym samouczku nauczyłeś się, jak tworzyć i stylizować pliki Excel/ODS prz
 Poznaj bardziej zaawansowane funkcje Aspose.Cells, takie jak tworzenie wykresów, obliczenia formuł i techniki ochrony skoroszytu. Dołącz do [Forum Aspose](https://forum.aspose.com/c/cells/9) w celu uzyskania wsparcia społeczności i dyskusji na temat najlepszych praktyk.
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.Cells dla Java?**
-   - Biblioteka umożliwiająca tworzenie, modyfikowanie i stylizowanie plików Excel w aplikacjach Java.
-2. **Jak rozpocząć korzystanie z Aspose.Cells?**
-   - Pobierz z [Strona pobierania Aspose](https://releases.aspose.com/cells/java/), skonfiguruj środowisko za pomocą Maven lub Gradle i uzyskaj tymczasową licencję zapewniającą pełny dostęp.
-3. **Czy Aspose.Cells może wydajnie obsługiwać duże zbiory danych?**
-   - Tak, przy odpowiednim dostrojeniu JVM i technikach zarządzania pamięcią.
-4. **Z jakimi formatami plików mogę pracować korzystając z Aspose.Cells?**
-   - Między innymi Excel (XLS/XLSX) i OpenDocument Spreadsheet (ODS).
-5. **Jak stylizować komórki w pliku ODS?**
-   - Użyj metod takich jak `OdsPageBackground` aby programowo ustawić kolory, czcionki i obramowania.
+
+**Czym jest Aspose.Cells dla Java?**  
+Biblioteka umożliwiająca tworzenie, modyfikowanie i stylizowanie plików Excel w aplikacjach Java.
+
+**Jak rozpocząć korzystanie z Aspose.Cells?**  
+Pobierz z [Strona pobierania Aspose](https://releases.aspose.com/cells/java/), skonfiguruj środowisko za pomocą Maven lub Gradle i uzyskaj tymczasową licencję zapewniającą pełny dostęp.
+
+**Czy Aspose.Cells może wydajnie obsługiwać duże zbiory danych?**  
+Tak, przy odpowiednim dostrojeniu JVM i technikach zarządzania pamięcią.
+
+**Z jakimi formatami plików mogę pracować korzystając z Aspose.Cells?**  
+Między innymi Excel (XLS/XLSX) i OpenDocument Spreadsheet (ODS).
+
+**Jak stylizować komórki w pliku ODS?**  
+Użyj metod takich jak `OdsPageBackground` aby programowo ustawić kolory, czcionki i obramowania.
 
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja Aspose.Cells Java](https://reference.aspose.com/cells/java/)

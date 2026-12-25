@@ -145,16 +145,21 @@ Utforska fler funktioner i Aspose.Cells, som dataimport/export eller avancerad f
 Implementera den här lösningen i ditt nästa projekt och upplev kraften hos Aspose.Cells för .NET!
 
 ## FAQ-sektion
-1. **Hur uppdaterar jag en befintlig länkad bild?**
-   - Ändra bildens URL med hjälp av `AddLinkedPicture` med den nya adressen.
-2. **Kan jag länka till privata webbadresser?**
-   - Ja, så länge din applikation har åtkomsträttigheter.
-3. **Vilka är vanliga problem när man länkar bilder?**
-   - Felaktiga webbadresser eller nätverksbegränsningar kan förhindra att bilder laddas.
-4. **Hur påverkar länkade bilder filstorleken?**
-   - Länkade bilder ökar inte Excel-filens storlek eftersom de inte är inbäddade.
-5. **Kan Aspose.Cells hantera olika bildformat?**
-   - Ja, den stöder webbvänliga format som JPEG och PNG.
+
+**Hur uppdaterar jag en befintlig länkad bild?**  
+Ändra bildens URL med hjälp av `AddLinkedPicture` med den nya adressen.
+
+**Kan jag länka till privata webbadresser?**  
+Ja, så länge din applikation har åtkomsträttigheter.
+
+**Vilka är vanliga problem när man länkar bilder?**  
+Felaktiga webbadresser eller nätverksbegränsningar kan förhindra att bilder laddas.
+
+**Hur påverkar länkade bilder filstorleken?**  
+Länkade bilder ökar inte Excel-filens storlek eftersom de inte är inbäddade.
+
+**Kan Aspose.Cells hantera olika bildformat?**  
+Ja, den stöder webbvänliga format som JPEG och PNG.
 
 ## Resurser
 - **Dokumentation:** [Aspose.Cells för .NET-dokumentation](https://reference.aspose.com/cells/net/)

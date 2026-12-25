@@ -184,20 +184,21 @@ Nous avons démontré comment **aspose cells vba** vous permet de charger un cla
 **Appel à l'action :** Téléchargez dès aujourd'hui une version d'essai gratuite d'Aspose.Cells for Java et commencez à automatiser vos flux de travail VBA !
 
 ## FAQ Section (H2)
-1. **Comment gérer les fichiers Excel sans modules VBA ?**  
-   Si votre classeur ne contient aucun projet VBA, l'appel à `getVbaProject()` renverra `null`.
 
-2. **Puis‑je modifier plusieurs classeurs simultanément avec cette approche ?**  
-   Oui, parcourez une collection de chemins de fichiers et appliquez la même logique à chaque classeur.
+**Comment gérer les fichiers Excel sans modules VBA ?**  
+Si votre classeur ne contient aucun projet VBA, l'appel à `getVbaProject()` renverra `null`.
 
-3. **Quelles versions de Java sont compatibles avec Aspose.Cells for Java ?**  
-   JDK 8 ou ultérieur est recommandé pour des performances et une compatibilité optimales.
+**Puis‑je modifier plusieurs classeurs simultanément avec cette approche ?**  
+Oui, parcourez une collection de chemins de fichiers et appliquez la même logique à chaque classeur.
 
-4. **Est‑il possible de créer des modules VBA s'ils n'existent pas dans mon classeur ?**  
-   Absolument. Utilisez `workbook.getVbaProject().addModule("ModuleName")` pour créer un nouveau module.
+**Quelles versions de Java sont compatibles avec Aspose.Cells for Java ?**  
+JDK 8 ou ultérieur est recommandé pour des performances et une compatibilité optimales.
 
-5. **Comment gérer les permissions de fichiers lors de l'accès programmatique aux fichiers Excel ?**  
-   Assurez‑vous que votre application possède les droits de lecture/écriture sur les répertoires cibles et que les fichiers ne sont pas verrouillés par un autre processus.
+**Est‑il possible de créer des modules VBA s'ils n'existent pas dans mon classeur ?**  
+Absolument. Utilisez `workbook.getVbaProject().addModule("ModuleName")` pour créer un nouveau module.
+
+**Comment gérer les permissions de fichiers lors de l'accès programmatique aux fichiers Excel ?**  
+Assurez‑vous que votre application possède les droits de lecture/écriture sur les répertoires cibles et que les fichiers ne sont pas verrouillés par un autre processus.
 
 ## Ressources
 - [Documentation Aspose.Cells Java](https://reference.aspose.com/cells/java/)

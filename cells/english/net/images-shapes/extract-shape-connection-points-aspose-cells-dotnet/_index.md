@@ -99,16 +99,22 @@ You've learned how to extract shape connection points using Aspose.Cells for .NE
 - Experiment with other drawing objects and their properties.
 - Explore integration with database systems to automate data-driven workflows.
 ## FAQ Section
-1. **What are connection points?**
-   Connection points are specific locations on a shape used for connecting lines or arrows, crucial in flowcharts and diagrams.
-2. **How can I handle multiple shapes at once?**
-   Iterate over the `Shapes` collection of your worksheet to process each shape individually.
-3. **Is Aspose.Cells free to use?**
-   You can start with a free trial, but for extended usage, you'll need to obtain a license.
-4. **Can I manipulate other Excel elements using Aspose.Cells?**
-   Yes, Aspose.Cells offers extensive functionalities beyond shapes, including cells, worksheets, and data manipulation.
-5. **What should I do if I encounter an error?**
-   Check the syntax and ensure your library version is up-to-date. Consult Aspose’s documentation or forums for specific issues.
+
+**What are connection points?**  
+Connection points are specific locations on a shape used for connecting lines or arrows, crucial in flowcharts and diagrams.
+
+**How can I handle multiple shapes at once?**  
+Iterate over the `Shapes` collection of your worksheet to process each shape individually.
+
+**Is Aspose.Cells free to use?**  
+You can start with a free trial, but for extended usage, you'll need to obtain a license.
+
+**Can I manipulate other Excel elements using Aspose.Cells?**  
+Yes, Aspose.Cells offers extensive functionalities beyond shapes, including cells, worksheets, and data manipulation.
+
+**What should I do if I encounter an error?**  
+Check the syntax and ensure your library version is up-to-date. Consult Aspose’s documentation or forums for specific issues.
+
 ## Resources
 - [Aspose.Cells .NET Documentation](https://reference.aspose.com/cells/net/)
 - [Download Aspose.Cells .NET](https://releases.aspose.com/cells/net/)

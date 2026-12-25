@@ -155,20 +155,20 @@ Aspose.Cells'in kapsamlı özelliklerine dalarak daha gelişmiş özelliklerini 
 
 ## SSS Bölümü
 
-1. **Java için Aspose.Cells'i nasıl yüklerim?**
-   - Bağımlılığı eklemek ve ortamınızın doğru şekilde ayarlandığından emin olmak için Maven veya Gradle kullanın.
+**Java için Aspose.Cells'i nasıl yüklerim?**  
+Bağımlılığı eklemek ve ortamınızın doğru şekilde ayarlandığından emin olmak için Maven veya Gradle kullanın.
 
-2. **Lisans olmadan Aspose.Cells'i kullanabilir miyim?**
-   - Evet, ancak sınırlamalarla. Tam erişim için geçici bir lisans başvurusunda bulunmayı düşünün.
+**Lisans olmadan Aspose.Cells'i kullanabilir miyim?**  
+Evet, ancak sınırlamalarla. Tam erişim için geçici bir lisans başvurusunda bulunmayı düşünün.
 
-3. **Aspose.Cells Java kullanılarak pivot tablolar hangi formlarda görüntülenebilir?**
-   - Kompakt, Anahat ve Tablo formları desteklenmektedir.
+**Aspose.Cells Java kullanılarak pivot tablolar hangi formlarda görüntülenebilir?**  
+Kompakt, Anahat ve Tablo formları desteklenmektedir.
 
-4. **Aspose.Cells ile ilgili yaygın sorunları nasıl giderebilirim?**
-   - Kontrol et [destek forumu](https://forum.aspose.com/c/cells/9) Ortak sorunlara çözüm için.
+**Aspose.Cells ile ilgili yaygın sorunları nasıl giderebilirim?**  
+Kontrol et [destek forumu](https://forum.aspose.com/c/cells/9) Ortak sorunlara çözüm için.
 
-5. **Aspose.Cells Java büyük veri kümeleri için uygun mudur?**
-   - Evet, ancak sisteminizin yeterli kaynaklara sahip olduğundan emin olun ve optimum performans için en iyi uygulamaları izleyin.
+**Aspose.Cells Java büyük veri kümeleri için uygun mudur?**  
+Evet, ancak sisteminizin yeterli kaynaklara sahip olduğundan emin olun ve optimum performans için en iyi uygulamaları izleyin.
 
 ## Kaynaklar
 - **Belgeler:** [Java için Aspose.Cells Belgeleri](https://reference.aspose.com/cells/java/)

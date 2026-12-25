@@ -174,20 +174,20 @@ Gotowy do wdrożenia tego rozwiązania? Wypróbuj je w swoim następnym projekci
 
 ## Sekcja FAQ
 
-1. **Jak zainstalować Aspose.Cells dla .NET na moim komputerze?**
-   - Za pomocą dostarczonych poleceń CLI lub Menedżera pakietów dodaj Aspose.Cells do zależności projektu.
+**Jak zainstalować Aspose.Cells dla .NET na moim komputerze?**  
+Za pomocą dostarczonych poleceń CLI lub Menedżera pakietów dodaj Aspose.Cells do zależności projektu.
 
-2. **Czy mogę stosować tę metodę w przypadku dużych zbiorów danych?**
-   - Tak, ale należy rozważyć optymalizację wydajności, np. przetwarzanie wsadowe i metody asynchroniczne, aby zapewnić płynniejszą pracę.
+**Czy mogę stosować tę metodę w przypadku dużych zbiorów danych?**  
+Tak, ale należy rozważyć optymalizację wydajności, np. przetwarzanie wsadowe i metody asynchroniczne, aby zapewnić płynniejszą pracę.
 
-3. **Co to jest `ImportTableOptions` używane w Aspose.Cells?**
-   - Umożliwia dostosowanie sposobu importowania danych z tabeli DataTable do programu Excel, na przykład poprzez wyświetlanie nazw pól lub wybieranie określonych kolumn.
+**Co to jest `ImportTableOptions` używane w Aspose.Cells?**  
+Umożliwia dostosowanie sposobu importowania danych z tabeli DataTable do programu Excel, na przykład poprzez wyświetlanie nazw pól lub wybieranie określonych kolumn.
 
-4. **Czy możliwe jest zapisanie skoroszytu w innych formatach niż `.xls`?**
-   - Oczywiście! Możesz zapisać swój skoroszyt w różnych formatach, takich jak `.xlsx`, `.csv`itp., zmieniając rozszerzenie pliku w `Save` metoda.
+**Czy możliwe jest zapisanie skoroszytu w innych formatach niż `.xls`?**  
+Oczywiście! Możesz zapisać swój skoroszyt w różnych formatach, takich jak `.xlsx`, `.csv`itp., zmieniając rozszerzenie pliku w `Save` metoda.
 
-5. **Co mam zrobić, jeśli podczas próby zapisania skoroszytu katalog nie istnieje?**
-   - Przed zapisaniem pliku sprawdź, czy ścieżka wyjściowa istnieje, korzystając z metod Directory.Exists i Directory.CreateDirectory.
+**Co mam zrobić, jeśli podczas próby zapisania skoroszytu katalog nie istnieje?**  
+Przed zapisaniem pliku sprawdź, czy ścieżka wyjściowa istnieje, korzystając z metod Directory.Exists i Directory.CreateDirectory.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/)

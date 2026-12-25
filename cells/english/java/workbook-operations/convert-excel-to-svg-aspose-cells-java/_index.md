@@ -173,13 +173,18 @@ This tutorial explored converting Excel sheets into SVG format using Aspose.Cell
 Try implementing these steps with a sample workbook from your own projects! Explore further by integrating SVG outputs into web applications or design tools.
 
 ## FAQ Section
-1. **What is Aspose.Cells for Java?**
-   - A library for reading, writing, and manipulating Excel files programmatically in Java.
-2. **How do I obtain an Aspose.Cells license?**
-   - You can get a free trial or purchase a license from [Aspose’s website](https://purchase.aspose.com/buy).
-3. **Can SVGs be scaled without losing quality?**
-   - Yes, SVG is vector-based and maintains image clarity at any scale.
-4. **What formats does Aspose.Cells support for output?**
-   - Besides SVG, it supports various other image formats like PNG, JPEG, and PDF.
-5. **How do I handle large Excel files in Java usage?**
-   - Optimize memory management and consider batch processing to efficiently handle large files.
+
+**What is Aspose.Cells for Java?**  
+A library for reading, writing, and manipulating Excel files programmatically in Java.
+
+**How do I obtain an Aspose.Cells license?**  
+You can get a free trial or purchase a license from [Aspose’s website](https://purchase.aspose.com/buy).
+
+**Can SVGs be scaled without losing quality?**  
+Yes, SVG is vector-based and maintains image clarity at any scale.
+
+**What formats does Aspose.Cells support for output?**  
+Besides SVG, it supports various other image formats like PNG, JPEG, and PDF.
+
+**How do I handle large Excel files in Java usage?**  
+Optimize memory management and consider batch processing to efficiently handle large files.

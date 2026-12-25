@@ -123,16 +123,21 @@ In diesem Tutorial haben Sie gelernt, wie Sie mit Aspose.Cells für .NET Gittern
 **Nächste Schritte**Experimentieren Sie mit anderen von Aspose.Cells angebotenen Funktionen, wie Datenmanipulation oder Diagrammerstellung, um Ihre Excel-Dateien weiter zu verbessern.
 
 ## FAQ-Bereich
-1. **Was ist Aspose.Cells für .NET?**
-   - Es handelt sich um eine Bibliothek, die es Entwicklern ermöglicht, Excel-Dateien programmgesteuert in C#- und .NET-Anwendungen zu bearbeiten.
-2. **Benötige ich eine Lizenz, um Aspose.Cells zu verwenden?**
-   - Sie können zwar mit einer kostenlosen Testversion beginnen, für die fortgesetzte oder erweiterte Nutzung ist jedoch eine Lizenz erforderlich.
-3. **Wie richte ich Aspose.Cells in meinem Projekt ein?**
-   - Installieren Sie es wie oben gezeigt über die .NET-CLI oder die Package Manager-Konsole.
-4. **Kann ich Gitternetzlinien aus allen Blättern gleichzeitig ausblenden?**
-   - Derzeit müssen Sie auf jedes Arbeitsblatt einzeln zugreifen und festlegen `IsGridlinesVisible` auf falsch.
-5. **Welche weiteren Anpassungsoptionen gibt es in Aspose.Cells?**
-   - Sie können Zellen formatieren, Diagramme erstellen, Formeln anwenden und vieles mehr.
+
+**Was ist Aspose.Cells für .NET?**  
+Es handelt sich um eine Bibliothek, die es Entwicklern ermöglicht, Excel-Dateien programmgesteuert in C#- und .NET-Anwendungen zu bearbeiten.
+
+**Benötige ich eine Lizenz, um Aspose.Cells zu verwenden?**  
+Sie können zwar mit einer kostenlosen Testversion beginnen, für die fortgesetzte oder erweiterte Nutzung ist jedoch eine Lizenz erforderlich.
+
+**Wie richte ich Aspose.Cells in meinem Projekt ein?**  
+Installieren Sie es wie oben gezeigt über die .NET-CLI oder die Package Manager-Konsole.
+
+**Kann ich Gitternetzlinien aus allen Blättern gleichzeitig ausblenden?**  
+Derzeit müssen Sie auf jedes Arbeitsblatt einzeln zugreifen und festlegen `IsGridlinesVisible` auf falsch.
+
+**Welche weiteren Anpassungsoptionen gibt es in Aspose.Cells?**  
+Sie können Zellen formatieren, Diagramme erstellen, Formeln anwenden und vieles mehr.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/cells/net/)

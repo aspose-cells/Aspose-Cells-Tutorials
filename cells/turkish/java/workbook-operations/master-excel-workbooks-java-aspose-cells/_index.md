@@ -164,20 +164,20 @@ Bir sonraki adımda, daha gelişmiş işlevlere derinlemesine dalmayı veya mevc
 
 ## SSS Bölümü
 
-1. **Java için Aspose.Cells ne için kullanılır?**  
-   Java uygulamalarında Excel elektronik tablolarını programlı olarak yönetmek için güçlü bir kütüphanedir.
+**Java için Aspose.Cells ne için kullanılır?**  
+Java uygulamalarında Excel elektronik tablolarını programlı olarak yönetmek için güçlü bir kütüphanedir.
 
-2. **Aspose.Cells için geçici lisansı nasıl alabilirim?**  
-   Ziyaret edin [Aspose web sitesi](https://purchase.aspose.com/temporary-license/) ve geçici lisans talebinde bulunmak için talimatları izleyin.
+**Aspose.Cells için geçici lisansı nasıl alabilirim?**  
+Ziyaret edin [Aspose web sitesi](https://purchase.aspose.com/temporary-license/) ve geçici lisans talebinde bulunmak için talimatları izleyin.
 
-3. **Aspose.Cells büyük Excel dosyalarını verimli bir şekilde yönetebilir mi?**  
-   Evet, büyük veri kümelerini optimize edilmiş performansla yönetmek için tasarlanmıştır.
+**Aspose.Cells büyük Excel dosyalarını verimli bir şekilde yönetebilir mi?**  
+Evet, büyük veri kümelerini optimize edilmiş performansla yönetmek için tasarlanmıştır.
 
-4. **Aspose.Cells for Java 25.3 ile hangi Java sürümleri uyumludur?**  
-   Uyumluluk ve optimum performans için Java 8 veya üzeri önerilir.
+**Aspose.Cells for Java 25.3 ile hangi Java sürümleri uyumludur?**  
+Uyumluluk ve optimum performans için Java 8 veya üzeri önerilir.
 
-5. **Java için Aspose.Cells kullanımına ilişkin daha fazla örneği nerede bulabilirim?**  
-   The [Aspose belgeleri](https://reference.aspose.com/cells/java/) kapsamlı kılavuzlar ve kod örnekleri sağlar.
+**Java için Aspose.Cells kullanımına ilişkin daha fazla örneği nerede bulabilirim?**  
+The [Aspose belgeleri](https://reference.aspose.com/cells/java/) kapsamlı kılavuzlar ve kod örnekleri sağlar.
 
 ## Kaynaklar
 

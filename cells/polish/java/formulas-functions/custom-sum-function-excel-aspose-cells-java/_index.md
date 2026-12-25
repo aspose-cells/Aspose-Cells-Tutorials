@@ -112,16 +112,21 @@ Po zapoznaniu się z tym samouczkiem nauczyłeś się, jak rozszerzyć silnik ob
 Aby dalej eksplorować funkcje Aspose.Cells, rozważ eksperymentowanie z innymi funkcjami lub integrację tego rozwiązania z większymi projektami. Możliwości są ogromne!
 
 ## Sekcja FAQ
-1. **Jak zintegrować niestandardowe silniki obliczeniowe z istniejącymi systemami?**
-   - Zapewnij zgodność poprzez testowanie punktów integracji i dostosowywanie przepływów danych w razie potrzeby.
-2. **Czy mogę modyfikować inne funkcje programu Excel oprócz SUMA za pomocą Aspose.Cells?**
-   - Tak, można rozszerzyć silnik, aby zmienić zachowanie dowolnej funkcji programu Excel.
-3. **Co zrobić, jeśli moje obliczenia wymagają bardziej złożonej logiki niż dodanie stałej wartości?**
-   - Możesz zaimplementować instrukcje warunkowe i dodatkową logikę w swoim `calculate` metoda.
-4. **Jak radzić sobie z błędami w niestandardowych funkcjach obliczeniowych?**
-   - Wdrożenie obsługi wyjątków w ramach operacji krytycznych w celu sprawnego zarządzania nieoczekiwanymi danymi wejściowymi.
-5. **Czy to rozwiązanie jest skalowalne dla zastosowań korporacyjnych?**
-   - Przy odpowiednim zarządzaniu zasobami podejście to jest wysoce skalowalne i nadaje się do zastosowań na dużą skalę.
+
+**Jak zintegrować niestandardowe silniki obliczeniowe z istniejącymi systemami?**  
+Zapewnij zgodność poprzez testowanie punktów integracji i dostosowywanie przepływów danych w razie potrzeby.
+
+**Czy mogę modyfikować inne funkcje programu Excel oprócz SUMA za pomocą Aspose.Cells?**  
+Tak, można rozszerzyć silnik, aby zmienić zachowanie dowolnej funkcji programu Excel.
+
+**Co zrobić, jeśli moje obliczenia wymagają bardziej złożonej logiki niż dodanie stałej wartości?**  
+Możesz zaimplementować instrukcje warunkowe i dodatkową logikę w swoim `calculate` metoda.
+
+**Jak radzić sobie z błędami w niestandardowych funkcjach obliczeniowych?**  
+Wdrożenie obsługi wyjątków w ramach operacji krytycznych w celu sprawnego zarządzania nieoczekiwanymi danymi wejściowymi.
+
+**Czy to rozwiązanie jest skalowalne dla zastosowań korporacyjnych?**  
+Przy odpowiednim zarządzaniu zasobami podejście to jest wysoce skalowalne i nadaje się do zastosowań na dużą skalę.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells Java](https://reference.aspose.com/cells/java/)

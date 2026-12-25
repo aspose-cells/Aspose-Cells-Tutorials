@@ -145,20 +145,20 @@ Sind Sie bereit, die visuelle Gestaltung Ihres Excel-Dokuments zu übernehmen? P
 
 ## FAQ-Bereich (H2)
 
-1. **Was ist Aspose.Cells für .NET?**
-   - Es handelt sich um eine leistungsstarke Bibliothek zum programmgesteuerten Verwalten und Bearbeiten von Excel-Dateien mit C#.
-   
-2. **Wie ändere ich die Z-Reihenfolge mehrerer Formen gleichzeitig?**
-   - Iterieren Sie durch Ihre Formensammlung und wenden Sie `ToFrontOrBack()` individuell zu jedem.
+**Was ist Aspose.Cells für .NET?**  
+Es handelt sich um eine leistungsstarke Bibliothek zum programmgesteuerten Verwalten und Bearbeiten von Excel-Dateien mit C#.
 
-3. **Kann ich Aspose.Cells für .NET mit anderen Programmiersprachen verwenden?**
-   - Ja, es unterstützt verschiedene Plattformen, darunter Java, Python und mehr.
+**Wie ändere ich die Z-Reihenfolge mehrerer Formen gleichzeitig?**  
+Iterieren Sie durch Ihre Formensammlung und wenden Sie `ToFrontOrBack()` individuell zu jedem.
 
-4. **Was passiert, wenn meine Änderungen nach dem Speichern der Datei nicht übernommen werden?**
-   - Überprüfen Sie noch einmal, ob Sie auf die richtigen Formen zugreifen und diese ändern.
+**Kann ich Aspose.Cells für .NET mit anderen Programmiersprachen verwenden?**  
+Ja, es unterstützt verschiedene Plattformen, darunter Java, Python und mehr.
 
-5. **Wie erhalte ich eine temporäre Lizenz für erweiterte Tests?**
-   - Besuchen [Seite zur temporären Lizenz von Aspose](https://purchase.aspose.com/temporary-license/) um eines anzufordern.
+**Was passiert, wenn meine Änderungen nach dem Speichern der Datei nicht übernommen werden?**  
+Überprüfen Sie noch einmal, ob Sie auf die richtigen Formen zugreifen und diese ändern.
+
+**Wie erhalte ich eine temporäre Lizenz für erweiterte Tests?**  
+Besuchen [Seite zur temporären Lizenz von Aspose](https://purchase.aspose.com/temporary-license/) um eines anzufordern.
 
 ## Ressourcen
 

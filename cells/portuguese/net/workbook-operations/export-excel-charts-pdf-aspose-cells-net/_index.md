@@ -126,16 +126,20 @@ Explore recursos adicionais do Aspose.Cells, como criar novos gráficos ou manip
 
 ## Seção de perguntas frequentes
 
-1. **Como obtenho uma licença temporária para o Aspose.Cells?**
-   - Visite o [página de licença temporária](https://purchase.aspose.com/temporary-license/) para aplicar.
-2. **Posso exportar vários gráficos de uma só vez?**
-   - Sim, itere através do `Charts` coleção em sua planilha e exporte cada uma delas.
-3. **Para quais formatos de arquivo o Aspose.Cells pode exportar além de PDF?**
-   - Ele suporta vários formatos, incluindo XPS, HTML, CSV e muito mais.
-4. **Como lidar com arquivos grandes do Excel sem problemas de desempenho?**
-   - Otimize o uso de recursos processando dados em blocos e empregando técnicas eficientes de gerenciamento de memória.
-5. **Existe uma maneira de personalizar a saída em PDF?**
-   - O Aspose.Cells permite a personalização das configurações de PDF por meio de opções de configuração adicionais disponíveis em sua documentação.
+**Como obtenho uma licença temporária para o Aspose.Cells?**  
+Visite o [página de licença temporária](https://purchase.aspose.com/temporary-license/) para aplicar.
+
+**Posso exportar vários gráficos de uma só vez?**  
+Sim, itere através do `Charts` coleção em sua planilha e exporte cada uma delas.
+
+**Para quais formatos de arquivo o Aspose.Cells pode exportar além de PDF?**  
+Ele suporta vários formatos, incluindo XPS, HTML, CSV e muito mais.
+
+**Como lidar com arquivos grandes do Excel sem problemas de desempenho?**  
+Otimize o uso de recursos processando dados em blocos e empregando técnicas eficientes de gerenciamento de memória.
+
+**Existe uma maneira de personalizar a saída em PDF?**  
+O Aspose.Cells permite a personalização das configurações de PDF por meio de opções de configuração adicionais disponíveis em sua documentação.
 
 ## Recursos
 - [Documentação do Aspose.Cells](https://reference.aspose.com/cells/net/)

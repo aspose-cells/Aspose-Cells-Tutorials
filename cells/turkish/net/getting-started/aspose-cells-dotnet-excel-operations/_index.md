@@ -173,16 +173,20 @@ Artık Aspose.Cells for .NET'i kullanarak farklı ölçütlere göre belirli hü
 
 ## SSS Bölümü
 
-1. **Büyük Excel dosyaları için Aspose.Cells'i kullanabilir miyim?**
-   - Evet, Aspose.Cells büyük dosyaları verimli bir şekilde işleyecek şekilde optimize edilmiştir.
-2. **Aspose.Cells'i kullanmanın bir maliyeti var mı?**
-   - Deneme lisansları da dahil olmak üzere hem ücretsiz hem de ücretli seçenekler mevcuttur.
-3. **Projemdeki Aspose.Cells'i nasıl güncellerim?**
-   - Paketinizi en son sürüme güncellemek için NuGet Paket Yöneticisini kullanın.
-4. **Aspose.Cells, C# dışında başka programlama dilleriyle de çalışabilir mi?**
-   - Evet, Java, Python gibi birden fazla platformu ve dili destekliyor.
-5. **Sorunlarla karşılaşırsam hangi destek seçenekleri mevcut?**
-   - Şuna bir göz atın: [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9) yardım için.
+**Büyük Excel dosyaları için Aspose.Cells'i kullanabilir miyim?**  
+Evet, Aspose.Cells büyük dosyaları verimli bir şekilde işleyecek şekilde optimize edilmiştir.
+
+**Aspose.Cells'i kullanmanın bir maliyeti var mı?**  
+Deneme lisansları da dahil olmak üzere hem ücretsiz hem de ücretli seçenekler mevcuttur.
+
+**Projemdeki Aspose.Cells'i nasıl güncellerim?**  
+Paketinizi en son sürüme güncellemek için NuGet Paket Yöneticisini kullanın.
+
+**Aspose.Cells, C# dışında başka programlama dilleriyle de çalışabilir mi?**  
+Evet, Java, Python gibi birden fazla platformu ve dili destekliyor.
+
+**Sorunlarla karşılaşırsam hangi destek seçenekleri mevcut?**  
+Şuna bir göz atın: [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9) yardım için.
 
 ## Kaynaklar
 

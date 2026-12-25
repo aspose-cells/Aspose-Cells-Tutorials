@@ -147,16 +147,21 @@ Posiadasz teraz umiejętności drukowania określonych stron z skoroszytów i ar
 - Zintegruj te funkcjonalności w ramach większych projektów, aby zautomatyzować obieg dokumentów.
 
 ## Sekcja FAQ
-1. **Jakie są wymagania systemowe dla korzystania z Aspose.Cells dla .NET?**
-   - Zgodny z wersją .NET Framework 4.6 i nowszymi oraz aplikacjami .NET Core/Standard.
-2. **Jak poradzić sobie z błędami drukarki podczas korzystania z Aspose.Cells?**
-   - Sprawdź łączność z drukarką, upewnij się, że nazwa drukarki jest prawidłowa i zweryfikuj poprawność zakresu stron w kodzie.
-3. **Czy mogę drukować do pliku PDF zamiast używać fizycznej drukarki?**
-   - Tak, skonfiguruj `ImageOrPrintOptions` aby zapisać dane wyjściowe w formacie PDF w celu dalszej dystrybucji lub archiwizacji.
-4. **Co powinienem zrobić, jeśli napotkam problemy z licencją Aspose.Cells?**
-   - Sprawdź konfigurację licencji i skontaktuj się z nami [Wsparcie Aspose](https://forum.aspose.com/c/cells/9) jeśli to konieczne.
-5. **Czy istnieją jakieś ograniczenia przy drukowaniu dużych skoroszytów?**
-   - Wydajność może się różnić w zależności od zasobów systemowych. Rozważ podzielenie bardzo dużych dokumentów w celu optymalizacji przetwarzania.
+
+**Jakie są wymagania systemowe dla korzystania z Aspose.Cells dla .NET?**  
+Zgodny z wersją .NET Framework 4.6 i nowszymi oraz aplikacjami .NET Core/Standard.
+
+**Jak poradzić sobie z błędami drukarki podczas korzystania z Aspose.Cells?**  
+Sprawdź łączność z drukarką, upewnij się, że nazwa drukarki jest prawidłowa i zweryfikuj poprawność zakresu stron w kodzie.
+
+**Czy mogę drukować do pliku PDF zamiast używać fizycznej drukarki?**  
+Tak, skonfiguruj `ImageOrPrintOptions` aby zapisać dane wyjściowe w formacie PDF w celu dalszej dystrybucji lub archiwizacji.
+
+**Co powinienem zrobić, jeśli napotkam problemy z licencją Aspose.Cells?**  
+Sprawdź konfigurację licencji i skontaktuj się z nami [Wsparcie Aspose](https://forum.aspose.com/c/cells/9) jeśli to konieczne.
+
+**Czy istnieją jakieś ograniczenia przy drukowaniu dużych skoroszytów?**  
+Wydajność może się różnić w zależności od zasobów systemowych. Rozważ podzielenie bardzo dużych dokumentów w celu optymalizacji przetwarzania.
 
 ## Zasoby
 - **Dokumentacja**:Przeglądaj kompleksowe przewodniki na [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/).

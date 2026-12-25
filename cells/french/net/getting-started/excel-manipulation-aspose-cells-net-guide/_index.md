@@ -177,16 +177,20 @@ Pour les prochaines étapes, envisagez d'explorer d'autres fonctionnalités avan
 
 ## Section FAQ
 
-1. **Comment gérer des fichiers Excel volumineux avec Aspose.Cells ?**
-   - Envisagez d’utiliser des API de streaming et de traiter par lots pour de meilleures performances.
-2. **Puis-je modifier uniquement des feuilles de calcul spécifiques ?**
-   - Oui, accédez aux feuilles de calcul individuelles par leur index ou leur nom dans le classeur `Worksheets` collection.
-3. **Que faire si je rencontre des problèmes de licence pendant le développement ?**
-   - Assurez-vous que votre licence temporaire est correctement configurée et valide pendant toute la durée de la phase de test de votre projet.
-4. **Aspose.Cells peut-il gérer des formules Excel complexes ?**
-   - Absolument, il prend en charge une large gamme de types de formules, y compris les fonctions personnalisées.
-5. **Comment résoudre les erreurs liées aux modifications de configuration de page ?**
-   - Vérifiez que le `PageSetup` l'objet n'est pas nul avant de tenter de modifier ses propriétés.
+**Comment gérer des fichiers Excel volumineux avec Aspose.Cells ?**  
+Envisagez d’utiliser des API de streaming et de traiter par lots pour de meilleures performances.
+
+**Puis-je modifier uniquement des feuilles de calcul spécifiques ?**  
+Oui, accédez aux feuilles de calcul individuelles par leur index ou leur nom dans le classeur `Worksheets` collection.
+
+**Que faire si je rencontre des problèmes de licence pendant le développement ?**  
+Assurez-vous que votre licence temporaire est correctement configurée et valide pendant toute la durée de la phase de test de votre projet.
+
+**Aspose.Cells peut-il gérer des formules Excel complexes ?**  
+Absolument, il prend en charge une large gamme de types de formules, y compris les fonctions personnalisées.
+
+**Comment résoudre les erreurs liées aux modifications de configuration de page ?**  
+Vérifiez que le `PageSetup` l'objet n'est pas nul avant de tenter de modifier ses propriétés.
 
 ## Ressources
 

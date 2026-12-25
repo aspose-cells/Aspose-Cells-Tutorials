@@ -122,16 +122,21 @@ Ora hai imparato ad accedere a tutti gli intervalli denominati in Excel utilizza
 - Partecipa ai forum della community Aspose per condividere idee e ottenere supporto.
 
 ## Sezione FAQ
-1. **Che cos'è Aspose.Cells per .NET?**
-   - Una libreria che consente la manipolazione di file Excel a livello di programmazione utilizzando .NET.
-2. **Posso usare Aspose.Cells senza licenza?**
-   - Sì, ma con delle limitazioni. Valuta l'acquisto di una licenza temporanea o completa per un accesso completo.
-3. **Come posso gestire in modo efficiente file Excel di grandi dimensioni?**
-   - Ottimizza l'utilizzo della memoria ed elimina gli oggetti quando non sono più necessari.
-4. **Quali sono alcuni problemi comuni quando si accede a intervalli denominati?**
-   - Percorsi di file errati o licenze mancanti possono causare errori.
-5. **Aspose.Cells è compatibile con tutte le versioni di .NET?**
-   - Sì, supporta un'ampia gamma di framework .NET.
+
+**Che cos'è Aspose.Cells per .NET?**  
+Una libreria che consente la manipolazione di file Excel a livello di programmazione utilizzando .NET.
+
+**Posso usare Aspose.Cells senza licenza?**  
+Sì, ma con delle limitazioni. Valuta l'acquisto di una licenza temporanea o completa per un accesso completo.
+
+**Come posso gestire in modo efficiente file Excel di grandi dimensioni?**  
+Ottimizza l'utilizzo della memoria ed elimina gli oggetti quando non sono più necessari.
+
+**Quali sono alcuni problemi comuni quando si accede a intervalli denominati?**  
+Percorsi di file errati o licenze mancanti possono causare errori.
+
+**Aspose.Cells è compatibile con tutte le versioni di .NET?**  
+Sì, supporta un'ampia gamma di framework .NET.
 
 ## Risorse
 - [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/net/)

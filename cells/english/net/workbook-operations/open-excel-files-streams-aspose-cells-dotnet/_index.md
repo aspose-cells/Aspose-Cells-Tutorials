@@ -119,16 +119,20 @@ Ready to dive deeper? Implement this solution in your next project and explore t
 
 ## FAQ Section
 
-1. **How do I handle large Excel files efficiently?**
-   - Use streams to manage memory usage effectively while processing large files.
-2. **Can I use Aspose.Cells for commercial projects?**
-   - Yes, but you'll need a purchased license for full capabilities in commercial applications.
-3. **What are the benefits of using streams with Aspose.Cells?**
-   - Streams allow efficient file handling without loading entire content into memory at once.
-4. **Do I need special configurations to use Aspose.Cells in .NET Core?**
-   - Ensure compatibility, but generally, Aspose.Cells works seamlessly across .NET Framework and .NET Core environments.
-5. **Where can I find more examples of using Aspose.Cells?**
-   - Visit the [Aspose documentation](https://reference.aspose.com/cells/net/) for comprehensive guides and code samples.
+**How do I handle large Excel files efficiently?**  
+Use streams to manage memory usage effectively while processing large files.
+
+**Can I use Aspose.Cells for commercial projects?**  
+Yes, but you'll need a purchased license for full capabilities in commercial applications.
+
+**What are the benefits of using streams with Aspose.Cells?**  
+Streams allow efficient file handling without loading entire content into memory at once.
+
+**Do I need special configurations to use Aspose.Cells in .NET Core?**  
+Ensure compatibility, but generally, Aspose.Cells works seamlessly across .NET Framework and .NET Core environments.
+
+**Where can I find more examples of using Aspose.Cells?**  
+Visit the [Aspose documentation](https://reference.aspose.com/cells/net/) for comprehensive guides and code samples.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/cells/net/)

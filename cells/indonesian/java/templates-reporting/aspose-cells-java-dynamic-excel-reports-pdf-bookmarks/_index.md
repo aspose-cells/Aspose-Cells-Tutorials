@@ -175,16 +175,21 @@ Tutorial ini membahas aspek-aspek utama pengelolaan buku kerja Excel dan konfigu
 Untuk eksplorasi lebih lanjut, pertimbangkan untuk mendalami fitur yang lebih canggih seperti manipulasi bagan atau gaya khusus di Aspose.Cells. Siap untuk melangkah ke tahap berikutnya? Terapkan teknik ini dalam proyek Anda hari ini!
 
 ## GYIK szekció
-1. **Bagaimana cara mengatur Aspose.Cells untuk Java dengan Gradle?**
-   - Termasuk `implementation 'com.aspose:aspose-cells:25.3'` a te `build.gradle`.
-2. **Használhatom az Aspose.Cells-t licenc nélkül?**
-   - Ya, tetapi output akan memiliki batasan evaluasi. Dapatkan lisensi sementara atau penuh untuk fungsionalitas tanpa batasan.
-3. **Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**
-   - Memproses data dalam potongan yang lebih kecil dan memanfaatkan pengumpulan sampah Java untuk mengelola penggunaan memori secara efektif.
-4. **Apa praktik terbaik untuk mengelola lembar kerja?**
-   - Gunakan nama yang bermakna dan susun lembar Anda secara logis untuk meningkatkan keterbacaan dan aksesibilitas.
-5. **Apakah mungkin untuk mengekspor hanya halaman tertentu sebagai PDF?**
-   - Ya, konfigurasikan `PdfSaveOptions` untuk menentukan rentang halaman atau penanda yang mengarah ke bagian tertentu buku kerja Anda.
+
+**Bagaimana cara mengatur Aspose.Cells untuk Java dengan Gradle?**  
+Termasuk `implementation 'com.aspose:aspose-cells:25.3'` a te `build.gradle`.
+
+**Használhatom az Aspose.Cells-t licenc nélkül?**  
+Ya, tetapi output akan memiliki batasan evaluasi. Dapatkan lisensi sementara atau penuh untuk fungsionalitas tanpa batasan.
+
+**Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**  
+Memproses data dalam potongan yang lebih kecil dan memanfaatkan pengumpulan sampah Java untuk mengelola penggunaan memori secara efektif.
+
+**Apa praktik terbaik untuk mengelola lembar kerja?**  
+Gunakan nama yang bermakna dan susun lembar Anda secara logis untuk meningkatkan keterbacaan dan aksesibilitas.
+
+**Apakah mungkin untuk mengekspor hanya halaman tertentu sebagai PDF?**  
+Ya, konfigurasikan `PdfSaveOptions` untuk menentukan rentang halaman atau penanda yang mengarah ke bagian tertentu buku kerja Anda.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

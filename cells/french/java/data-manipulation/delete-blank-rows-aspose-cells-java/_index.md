@@ -147,16 +147,21 @@ Vous savez maintenant comment utiliser Aspose.Cells pour Java pour supprimer les
 Expérimentez d'autres fonctionnalités comme le formatage de cellules ou la fusion de feuilles. Découvrez [Documentation Aspose](https://reference.aspose.com/cells/java/) pour des méthodes et fonctionnalités supplémentaires.
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Cells pour Java ?**
-   Une bibliothèque puissante qui vous permet de travailler avec des fichiers Excel par programmation en Java.
-2. **Comment gérer efficacement de grands ensembles de données ?**
-   Utilisez des pratiques de gestion de la mémoire et envisagez de traiter les données par blocs.
-3. **Puis-je utiliser ce code avec d’autres formats de feuille de calcul comme CSV ?**
-   Oui, Aspose.Cells prend en charge divers formats, notamment XLSX, XLS et CSV.
-4. **Que dois-je faire si la bibliothèque ne fonctionne pas comme prévu ?**
-   Vérifiez la configuration de votre environnement et assurez-vous que vous utilisez des versions compatibles des dépendances.
-5. **Existe-t-il des limites à la suppression des lignes vides avec cette méthode ?**
-   La principale limitation est la performance ; les fichiers très volumineux peuvent nécessiter des stratégies d’optimisation.
+
+**Qu'est-ce qu'Aspose.Cells pour Java ?**  
+Une bibliothèque puissante qui vous permet de travailler avec des fichiers Excel par programmation en Java.
+
+**Comment gérer efficacement de grands ensembles de données ?**  
+Utilisez des pratiques de gestion de la mémoire et envisagez de traiter les données par blocs.
+
+**Puis-je utiliser ce code avec d’autres formats de feuille de calcul comme CSV ?**  
+Oui, Aspose.Cells prend en charge divers formats, notamment XLSX, XLS et CSV.
+
+**Que dois-je faire si la bibliothèque ne fonctionne pas comme prévu ?**  
+Vérifiez la configuration de votre environnement et assurez-vous que vous utilisez des versions compatibles des dépendances.
+
+**Existe-t-il des limites à la suppression des lignes vides avec cette méthode ?**  
+La principale limitation est la performance ; les fichiers très volumineux peuvent nécessiter des stratégies d’optimisation.
 
 ## Ressources
 - [Documentation d'Aspose.Cells pour Java](https://reference.aspose.com/cells/java/)

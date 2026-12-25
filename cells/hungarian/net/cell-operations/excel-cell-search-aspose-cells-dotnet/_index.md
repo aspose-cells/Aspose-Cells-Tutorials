@@ -129,20 +129,20 @@ Most, hogy megtanultad, hogyan kereshetsz hatékonyan számokat és karakterlán
 
 ## GYIK szekció
 
-1. **Mire használják az Aspose.Cells for .NET-et?**
-   - Ez egy könyvtár Excel-fájlok kezelésére, beleértve az adatok programozott létrehozását, módosítását és kinyerését.
+**Mire használják az Aspose.Cells for .NET-et?**  
+Ez egy könyvtár Excel-fájlok kezelésére, beleértve az adatok programozott létrehozását, módosítását és kinyerését.
 
-2. **Hogyan telepíthetem az Aspose.Cells-t a .NET projektembe?**
-   - A fent megadott .NET CLI vagy Package Manager Console parancsokkal adhatja hozzá függőségként.
+**Hogyan telepíthetem az Aspose.Cells-t a .NET projektembe?**  
+A fent megadott .NET CLI vagy Package Manager Console parancsokkal adhatja hozzá függőségként.
 
-3. **Kereshetek cellákat részleges karakterláncok segítségével?**
-   - Igen, beállítással `opts.LookAtType` hogy `LookAtType.Contains`.
+**Kereshetek cellákat részleges karakterláncok segítségével?**  
+Igen, beállítással `opts.LookAtType` hogy `LookAtType.Contains`.
 
-4. **Mit tegyek, ha a keresésem nem ad eredményt?**
-   - Ellenőrizd a keresett adattípust és értékeket; győződj meg róla, hogy léteznek az adathalmazban.
+**Mit tegyek, ha a keresésem nem ad eredményt?**  
+Ellenőrizd a keresett adattípust és értékeket; győződj meg róla, hogy léteznek az adathalmazban.
 
-5. **Az Aspose.Cells csak .NET alkalmazásokhoz használható?**
-   - Bár ez az oktatóanyag a .NET-re összpontosít, az Aspose más platformokhoz, például Java-hoz és Pythonhoz is biztosít könyvtárakat.
+**Az Aspose.Cells csak .NET alkalmazásokhoz használható?**  
+Bár ez az oktatóanyag a .NET-re összpontosít, az Aspose más platformokhoz, például Java-hoz és Pythonhoz is biztosít könyvtárakat.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

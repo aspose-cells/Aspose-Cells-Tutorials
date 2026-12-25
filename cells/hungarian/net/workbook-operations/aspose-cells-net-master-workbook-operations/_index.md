@@ -123,16 +123,21 @@ Ebben az útmutatóban azt vizsgáltuk, hogy az Aspose.Cells for .NET hogyan egy
 **Következő lépések:** Fedezzen fel további funkciókat, például az adatexportálási lehetőségeket vagy a stílusmanipulációt, hogy még jobban kihasználhassa az Aspose.Cells erejét.
 
 ## GYIK szekció
-1. **Mi a különbség az ideiglenes licenc és a teljes licenc megvásárlása között?**
-   - Egy ideiglenes licenc lehetővé teszi a kiterjesztett tesztelést a teljes funkcióhozzáféréssel, míg egy megvásárolt licenc időkorlát nélkül támogatja az éles használatot.
-2. **Több munkafüzetet is be lehet tölteni egyszerre?**
-   - Igen, de ügyeljen a memóriahasználatra. Mindegyik `Workbook` A példány erőforrásokat fogyaszt.
-3. **Hogyan követhetem nyomon egy teljes tartomány precedenseit egyetlen cella helyett?**
-   - Használd a `GetPrecedents()` metódust a kívánt tartományon belüli minden cellán, vagy programozottan iteráljon a cellákon.
-4. **Mi van, ha a munkafüzetem nem töltődik be megfelelően?**
-   - Győződjön meg arról, hogy a fájlelérési utak helyesek, és hogy rendelkezik a fájlok olvasásához szükséges jogosultságokkal. Ellenőrizze azt is, hogy nincsenek-e kompatibilitási problémák az Excel verzióival.
-5. **Alkalmas az Aspose.Cells .NET nagyvállalati alkalmazásokhoz?**
-   - Igen, a teljesítményoptimalizálás és a gazdag funkciókészlet ideálissá teszi a robusztus adatkezelési képességeket igénylő vállalati szintű projektekhez.
+
+**Mi a különbség az ideiglenes licenc és a teljes licenc megvásárlása között?**  
+Egy ideiglenes licenc lehetővé teszi a kiterjesztett tesztelést a teljes funkcióhozzáféréssel, míg egy megvásárolt licenc időkorlát nélkül támogatja az éles használatot.
+
+**Több munkafüzetet is be lehet tölteni egyszerre?**  
+Igen, de ügyeljen a memóriahasználatra. Mindegyik `Workbook` A példány erőforrásokat fogyaszt.
+
+**Hogyan követhetem nyomon egy teljes tartomány precedenseit egyetlen cella helyett?**  
+Használd a `GetPrecedents()` metódust a kívánt tartományon belüli minden cellán, vagy programozottan iteráljon a cellákon.
+
+**Mi van, ha a munkafüzetem nem töltődik be megfelelően?**  
+Győződjön meg arról, hogy a fájlelérési utak helyesek, és hogy rendelkezik a fájlok olvasásához szükséges jogosultságokkal. Ellenőrizze azt is, hogy nincsenek-e kompatibilitási problémák az Excel verzióival.
+
+**Alkalmas az Aspose.Cells .NET nagyvállalati alkalmazásokhoz?**  
+Igen, a teljesítményoptimalizálás és a gazdag funkciókészlet ideálissá teszi a robusztus adatkezelési képességeket igénylő vállalati szintű projektekhez.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

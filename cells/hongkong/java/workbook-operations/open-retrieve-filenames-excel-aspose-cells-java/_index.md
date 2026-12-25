@@ -108,16 +108,21 @@ String fileName = workbook4.getFileName();
 準備好進一步了解嗎？嘗試不同的 Aspose.Cells 功能並了解它們如何增強您的 Java 應用程式。
 
 ## 常見問題部分
-1. **XLS 和 XLSX 檔有什麼差別？**
-   - XLS 是一種較舊的 Excel 格式，而 XLSX 是一種在 Excel 2007 中引入的基於 XML 的較新的格式。
-2. **我可以將 Aspose.Cells 與其他電子表格格式（如 CSV 或 ODS）一起使用嗎？**
-   - 是的，Aspose.Cells 支援 Excel 以外的各種檔案格式。
-3. **開啟檔案時如何處理異常？**
-   - 使用 try-catch 區塊來管理異常，例如 `FileNotFoundException`。
-4. **使用 Aspose.Cells 處理的 Excel 檔案大小有限制嗎？**
-   - 該庫專為處理大型資料集而設計，但效能可能會根據您的系統資源而有所不同。
-5. **使用 Aspose.Cells 開啟 Excel 檔案後我可以修改它嗎？**
-   - 絕對地！您可以使用 Aspose.Cells 豐富的功能集編輯和儲存工作簿的變更。
+
+**XLS 和 XLSX 檔有什麼差別？**  
+XLS 是一種較舊的 Excel 格式，而 XLSX 是一種在 Excel 2007 中引入的基於 XML 的較新的格式。
+
+**我可以將 Aspose.Cells 與其他電子表格格式（如 CSV 或 ODS）一起使用嗎？**  
+是的，Aspose.Cells 支援 Excel 以外的各種檔案格式。
+
+**開啟檔案時如何處理異常？**  
+使用 try-catch 區塊來管理異常，例如 `FileNotFoundException`。
+
+**使用 Aspose.Cells 處理的 Excel 檔案大小有限制嗎？**  
+該庫專為處理大型資料集而設計，但效能可能會根據您的系統資源而有所不同。
+
+**使用 Aspose.Cells 開啟 Excel 檔案後我可以修改它嗎？**  
+絕對地！您可以使用 Aspose.Cells 豐富的功能集編輯和儲存工作簿的變更。
 
 ## 資源
 - [Aspose.Cells Java文檔](https://reference.aspose.com/cells/java/)

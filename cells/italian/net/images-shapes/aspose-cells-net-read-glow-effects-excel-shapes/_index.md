@@ -133,20 +133,20 @@ Prova a implementare queste tecniche nei tuoi progetti per vedere come semplific
 
 ## Sezione FAQ
 
-1. **Qual è lo scopo della lettura degli effetti luminosi dalle forme di Excel?**
-   - La lettura degli effetti luminosi consente la manipolazione programmatica, garantendo uno stile coerente in tutti i documenti.
+**Qual è lo scopo della lettura degli effetti luminosi dalle forme di Excel?**  
+La lettura degli effetti luminosi consente la manipolazione programmatica, garantendo uno stile coerente in tutti i documenti.
 
-2. **Posso usare Aspose.Cells senza licenza?**
-   - Sì, puoi iniziare con una prova gratuita o una licenza temporanea per valutarne le funzionalità.
+**Posso usare Aspose.Cells senza licenza?**  
+Sì, puoi iniziare con una prova gratuita o una licenza temporanea per valutarne le funzionalità.
 
-3. **Come faccio a gestire più forme in un file Excel?**
-   - Passa attraverso il `Shapes` raccolta del foglio di lavoro e applica la tua logica a ciascuna forma.
+**Come faccio a gestire più forme in un file Excel?**  
+Passa attraverso il `Shapes` raccolta del foglio di lavoro e applica la tua logica a ciascuna forma.
 
-4. **Quali sono alcuni problemi comuni quando si lavora con Aspose.Cells?**
-   - Assicurati di aver fatto riferimento alla versione corretta della libreria, poiché potrebbero esserci modifiche sostanziali tra le versioni.
+**Quali sono alcuni problemi comuni quando si lavora con Aspose.Cells?**  
+Assicurati di aver fatto riferimento alla versione corretta della libreria, poiché potrebbero esserci modifiche sostanziali tra le versioni.
 
-5. **È possibile modificare gli effetti luminosi dopo averli letti?**
-   - Sì, Aspose.Cells consente di modificare le proprietà delle forme esistenti, compresi gli effetti di luminosità.
+**È possibile modificare gli effetti luminosi dopo averli letti?**  
+Sì, Aspose.Cells consente di modificare le proprietà delle forme esistenti, compresi gli effetti di luminosità.
 
 ## Risorse
 - [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/net/)

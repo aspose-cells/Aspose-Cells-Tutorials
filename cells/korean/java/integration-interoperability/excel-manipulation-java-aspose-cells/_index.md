@@ -260,20 +260,20 @@ Aspose.Cells for Java의 기능을 활용하여 다양한 비즈니스 프로세
 
 ## 자주 묻는 질문(FAQ)
 
-1.  **Java용 Aspose.Cells란 무엇인가요?**
-    * Aspose.Cells for Java는 Microsoft Excel을 설치하지 않고도 Excel 파일을 만들고, 조작하고, 변환할 수 있는 강력한 Java API입니다.
+**Java용 Aspose.Cells란 무엇인가요?**  
+Aspose.Cells for Java는 Microsoft Excel을 설치하지 않고도 Excel 파일을 만들고, 조작하고, 변환할 수 있는 강력한 Java API입니다.
 
-2.  **내가 만든 표에 조건부 서식을 적용할 수 있나요?**
-    * 예, Aspose.Cells는 다음을 통해 모든 Excel 조건부 서식 옵션에 대한 포괄적인 지원을 제공합니다. `FormatConditionCollection` API.
+**내가 만든 표에 조건부 서식을 적용할 수 있나요?**  
+예, Aspose.Cells는 다음을 통해 모든 Excel 조건부 서식 옵션에 대한 포괄적인 지원을 제공합니다. `FormatConditionCollection` API.
 
-3.  **Aspose.Cells for Java에서는 어떤 유형의 차트를 지원합니까?**
-    * Aspose.Cells는 세로 막대형, 막대형, 꺾은선형, 원형, 영역형, 분산형 등 다양한 표준 Excel 차트 유형을 지원합니다.
+**Aspose.Cells for Java에서는 어떤 유형의 차트를 지원합니까?**  
+Aspose.Cells는 세로 막대형, 막대형, 꺾은선형, 원형, 영역형, 분산형 등 다양한 표준 Excel 차트 유형을 지원합니다.
 
-4.  **Aspose.Cells를 사용하여 Excel 통합 문서의 특정 부분을 보호할 수 있나요?**
-    * 물론입니다! 시트 수준, 통합 문서 수준, 심지어 특정 셀 범위까지 다양한 권한 설정을 적용하여 보호 수준을 적용할 수 있습니다.
+**Aspose.Cells를 사용하여 Excel 통합 문서의 특정 부분을 보호할 수 있나요?**  
+물론입니다! 시트 수준, 통합 문서 수준, 심지어 특정 셀 범위까지 다양한 권한 설정을 적용하여 보호 수준을 적용할 수 있습니다.
 
-5.  **Aspose.Cells for Java는 다양한 Excel 파일 형식과 호환됩니까?**
-    * 네, Aspose.Cells는 읽기 및 쓰기 작업 모두에 대해 XLS, XLSX, XLSM, XLSB, CSV 등 다양한 Excel 파일 형식을 지원합니다.
+**Aspose.Cells for Java는 다양한 Excel 파일 형식과 호환됩니까?**  
+네, Aspose.Cells는 읽기 및 쓰기 작업 모두에 대해 XLS, XLSX, XLSM, XLSB, CSV 등 다양한 Excel 파일 형식을 지원합니다.
 
 ## 유용한 자료
 

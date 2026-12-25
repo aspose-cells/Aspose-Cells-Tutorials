@@ -124,16 +124,21 @@ Esta guía lo ha guiado a través de cómo cargar un libro de Excel, acceder a h
 Explore otras funcionalidades que ofrece Aspose.Cells, como la manipulación de gráficos o capacidades avanzadas de análisis de datos.
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo manejo los errores al cargar un archivo Excel?**
-   - Utilice bloques try-catch para gestionar excepciones como `FileLoadException`.
-2. **¿Puedo modificar otros objetos además de los cuadros de texto?**
-   - Sí, Aspose.Cells admite una amplia gama de manipulaciones para formas, gráficos y más.
-3. **¿Es posible trabajar con archivos de Excel protegidos?**
-   - Sí, puedes desbloquear hojas o libros de trabajo protegidos mediante los métodos Aspose.Cells.
-4. **¿Qué debo hacer si mi aplicación se queda sin memoria?**
-   - Optimice su código eliminando los objetos de forma adecuada y administrando los recursos de manera eficiente.
-5. **¿Cómo integro Aspose.Cells con otros sistemas?**
-   - Utilice la extensa API de Aspose para conectar datos de Excel con bases de datos, servicios web u otras aplicaciones.
+
+**¿Cómo manejo los errores al cargar un archivo Excel?**  
+Utilice bloques try-catch para gestionar excepciones como `FileLoadException`.
+
+**¿Puedo modificar otros objetos además de los cuadros de texto?**  
+Sí, Aspose.Cells admite una amplia gama de manipulaciones para formas, gráficos y más.
+
+**¿Es posible trabajar con archivos de Excel protegidos?**  
+Sí, puedes desbloquear hojas o libros de trabajo protegidos mediante los métodos Aspose.Cells.
+
+**¿Qué debo hacer si mi aplicación se queda sin memoria?**  
+Optimice su código eliminando los objetos de forma adecuada y administrando los recursos de manera eficiente.
+
+**¿Cómo integro Aspose.Cells con otros sistemas?**  
+Utilice la extensa API de Aspose para conectar datos de Excel con bases de datos, servicios web u otras aplicaciones.
 
 ## Recursos
 - [Documentación de Aspose.Cells para .NET](https://reference.aspose.com/cells/net/)

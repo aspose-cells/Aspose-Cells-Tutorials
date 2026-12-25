@@ -119,20 +119,22 @@ Bây giờ bạn đã biết cách chuyển đổi bảng tính Excel thành hì
 
 Hãy thử triển khai giải pháp này vào dự án tiếp theo của bạn để xem nó cải thiện việc chia sẻ và trình bày dữ liệu như thế nào!
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để chuyển đổi tệp Excel sang định dạng khác ngoài TIFF?**
-   - Bạn có thể thiết lập `ImageType` tài sản của `ImageOrPrintOptions` sang nhiều loại được hỗ trợ khác nhau như JPEG hoặc PNG.
 
-2. **Nếu hình ảnh đầu ra của tôi không có chất lượng cao thì sao?**
-   - Đảm bảo cài đặt độ phân giải được cấu hình chính xác, thường là 300 DPI để có hình ảnh chất lượng cao.
+**Làm thế nào để chuyển đổi tệp Excel sang định dạng khác ngoài TIFF?**  
+Bạn có thể thiết lập `ImageType` tài sản của `ImageOrPrintOptions` sang nhiều loại được hỗ trợ khác nhau như JPEG hoặc PNG.
 
-3. **Tôi có thể sử dụng Aspose.Cells mà không cần giấy phép không?**
-   - Có, nhưng có một số hạn chế như chèn hình mờ vào đầu ra và hạn chế về cách sử dụng.
+**Nếu hình ảnh đầu ra của tôi không có chất lượng cao thì sao?**  
+Đảm bảo cài đặt độ phân giải được cấu hình chính xác, thường là 300 DPI để có hình ảnh chất lượng cao.
 
-4. **Có thể chỉ chuyển đổi các ô hoặc phạm vi cụ thể trong một trang tính Excel không?**
-   - Mặc dù việc chuyển đổi trực tiếp các phạm vi ô cụ thể không được hỗ trợ, bạn vẫn có thể sửa đổi bảng tính của mình cho phù hợp trước khi hiển thị.
+**Tôi có thể sử dụng Aspose.Cells mà không cần giấy phép không?**  
+Có, nhưng có một số hạn chế như chèn hình mờ vào đầu ra và hạn chế về cách sử dụng.
 
-5. **Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả bằng Aspose.Cells?**
-   - Hãy cân nhắc tối ưu hóa việc sử dụng bộ nhớ bằng cách xử lý dữ liệu theo từng phần và tận dụng cài đặt hiệu suất của Aspose.Cells.
+**Có thể chỉ chuyển đổi các ô hoặc phạm vi cụ thể trong một trang tính Excel không?**  
+Mặc dù việc chuyển đổi trực tiếp các phạm vi ô cụ thể không được hỗ trợ, bạn vẫn có thể sửa đổi bảng tính của mình cho phù hợp trước khi hiển thị.
+
+**Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả bằng Aspose.Cells?**  
+Hãy cân nhắc tối ưu hóa việc sử dụng bộ nhớ bằng cách xử lý dữ liệu theo từng phần và tận dụng cài đặt hiệu suất của Aspose.Cells.
+
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/)
 - [Tải xuống Aspose.Cells cho .NET](https://releases.aspose.com/cells/net/)

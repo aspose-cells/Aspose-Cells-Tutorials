@@ -145,20 +145,20 @@ Je beheerst nu het maken en stylen van benoemde bereiken in Excel met Aspose.Cel
 
 ## FAQ-sectie
 
-1. **Wat is een benoemd bereik?**
-   Met een benoemd bereik kunt u een beschrijvende naam toewijzen aan een specifieke set cellen in een Excel-werkblad, waardoor het verwijzen naar gegevens eenvoudiger wordt.
+**Wat is een benoemd bereik?**  
+Met een benoemd bereik kunt u een beschrijvende naam toewijzen aan een specifieke set cellen in een Excel-werkblad, waardoor het verwijzen naar gegevens eenvoudiger wordt.
 
-2. **Hoe pas ik meerdere stijlen toe op een bereik met Aspose.Cells .NET?**
-   Maak aparte `Style` objecten voor elk stijlkenmerk en pas ze sequentieel toe met behulp van de `SetStyle` methode.
+**Hoe pas ik meerdere stijlen toe op een bereik met Aspose.Cells .NET?**  
+Maak aparte `Style` objecten voor elk stijlkenmerk en pas ze sequentieel toe met behulp van de `SetStyle` methode.
 
-3. **Kan ik benoemde bereiken gebruiken in verschillende werkbladen in dezelfde werkmap?**
-   Ja, benoemde bereiken kunnen op elk werkblad in dezelfde werkmap worden gedefinieerd, waardoor verwijzingen tussen werkbladen worden verbeterd.
+**Kan ik benoemde bereiken gebruiken in verschillende werkbladen in dezelfde werkmap?**  
+Ja, benoemde bereiken kunnen op elk werkblad in dezelfde werkmap worden gedefinieerd, waardoor verwijzingen tussen werkbladen worden verbeterd.
 
-4. **Wat zijn enkele veelvoorkomende problemen bij het stylen van bereiken met Aspose.Cells .NET?**
-   Veelvoorkomende problemen zijn onder meer het vergeten van een licentie voordat u bewerkingen uitvoert of het onjuist instellen van stijlkenmerken vanwege onjuiste eigenschapsnamen.
+**Wat zijn enkele veelvoorkomende problemen bij het stylen van bereiken met Aspose.Cells .NET?**  
+Veelvoorkomende problemen zijn onder meer het vergeten van een licentie voordat u bewerkingen uitvoert of het onjuist instellen van stijlkenmerken vanwege onjuiste eigenschapsnamen.
 
-5. **Hoe zorg ik ervoor dat mijn Excel-bestanden geoptimaliseerd blijven na het gebruik van Aspose.Cells voor .NET?**
-   Ruim regelmatig ongebruikte benoemde bereiken en stijlen op en overweeg batchupdates te gebruiken voor meer efficiëntie.
+**Hoe zorg ik ervoor dat mijn Excel-bestanden geoptimaliseerd blijven na het gebruik van Aspose.Cells voor .NET?**  
+Ruim regelmatig ongebruikte benoemde bereiken en stijlen op en overweeg batchupdates te gebruiken voor meer efficiëntie.
 
 ## Bronnen
 

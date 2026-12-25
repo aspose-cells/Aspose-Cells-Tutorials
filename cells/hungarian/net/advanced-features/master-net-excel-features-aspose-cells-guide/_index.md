@@ -159,20 +159,21 @@ book.Save(outputFilePath);
 Az útmutató követésével betekintést nyerhetett a könyvtárak beállításába, munkafüzetek létrehozásába, védett tartományok kezelésébe és fájlok mentésébe az Aspose.Cells for .NET segítségével. Ezek a készségek elengedhetetlenek minden fejlesztő számára, aki .NET környezetben dolgozik Excellel. Az Aspose.Cells képességeinek további megismeréséhez érdemes megfontolni a részletes elemzését. [dokumentáció](https://reference.aspose.com/cells/net/) vagy más funkciókkal kísérletezik.
 
 ## GYIK szekció
-1. **Hogyan telepíthetem az Aspose.Cells for .NET-et?**
-   - Használja a .NET CLI parancsot `dotnet add package Aspose.Cells` vagy a csomagkezelő `Install-Package Aspose.Cells`.
-   
-2. **Védelemmel tudom ellátni a teljes munkafüzetet, nem csak a munkalapot?**
-   - Igen, a védelmet mind a munkalap, mind a munkafüzet szintjén alkalmazhatja hasonló módszerekkel.
-   
-3. **Milyen gyakori problémák merülhetnek fel a könyvtárak beállításakor?**
-   - Győződjön meg arról, hogy az elérési utak helyesen vannak definiálva, és az alkalmazás futtatási környezete elérhetővé teszi őket.
-   
-4. **Hogyan szerezhetek ingyenes próbaverziós licencet az Aspose.Cells-hez?**
-   - Látogassa meg a [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/) oldal ideiglenes engedély igényléséhez.
-   
-5. **Használható az Aspose.Cells webes alkalmazásokban?**
-   - Abszolút! Az Aspose.Cells kompatibilis a különféle .NET környezetekkel, beleértve az ASP.NET-et is a webes alkalmazások fejlesztéséhez.
+
+**Hogyan telepíthetem az Aspose.Cells for .NET-et?**  
+Használja a .NET CLI parancsot `dotnet add package Aspose.Cells` vagy a csomagkezelő `Install-Package Aspose.Cells`.
+
+**Védelemmel tudom ellátni a teljes munkafüzetet, nem csak a munkalapot?**  
+Igen, a védelmet mind a munkalap, mind a munkafüzet szintjén alkalmazhatja hasonló módszerekkel.
+
+**Milyen gyakori problémák merülhetnek fel a könyvtárak beállításakor?**  
+Győződjön meg arról, hogy az elérési utak helyesen vannak definiálva, és az alkalmazás futtatási környezete elérhetővé teszi őket.
+
+**Hogyan szerezhetek ingyenes próbaverziós licencet az Aspose.Cells-hez?**  
+Látogassa meg a [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/) oldal ideiglenes engedély igényléséhez.
+
+**Használható az Aspose.Cells webes alkalmazásokban?**  
+Abszolút! Az Aspose.Cells kompatibilis a különféle .NET környezetekkel, beleértve az ASP.NET-et is a webes alkalmazások fejlesztéséhez.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells .NET dokumentációhoz](https://reference.aspose.com/cells/net/)

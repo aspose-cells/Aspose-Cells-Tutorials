@@ -199,20 +199,20 @@ Siap menerapkan solusi ini? Cobalah dan lihat bagaimana Aspose.Cells for .NET da
 
 ## GYIK szekció
 
-1. **Hogyan szerezhetek ideiglenes licencet az Aspose.Cells-hez?**
-   - Látogassa meg a [Ideiglenes licencoldal](https://purchase.aspose.com/temporary-license/) dan ikuti petunjuk untuk mendaftar.
+**Hogyan szerezhetek ideiglenes licencet az Aspose.Cells-hez?**  
+Látogassa meg a [Ideiglenes licencoldal](https://purchase.aspose.com/temporary-license/) dan ikuti petunjuk untuk mendaftar.
 
-2. **Bisakah saya mengunci hanya baris tertentu, bukan seluruh kolom?**
-   - Igen, használom `sheet.Cells.Rows[index].SetStyle(lockStyle);` untuk mengunci baris individual.
+**Bisakah saya mengunci hanya baris tertentu, bukan seluruh kolom?**  
+Igen, használom `sheet.Cells.Rows[index].SetStyle(lockStyle);` untuk mengunci baris individual.
 
-3. **Apa yang terjadi jika saya mencoba membuka kunci sel yang sudah terbuka?**
-   - Operasi ini tidak mempunyai efek buruk; hanya menegaskan kembali keadaan sel.
+**Apa yang terjadi jika saya mencoba membuka kunci sel yang sudah terbuka?**  
+Operasi ini tidak mempunyai efek buruk; hanya menegaskan kembali keadaan sel.
 
-4. **Apakah ada batasan berapa banyak sel yang dapat saya kunci dalam lembar kerja?**
-   - Aspose.Cells tidak memaksakan batasan khusus, tetapi mempertimbangkan implikasi kinerja saat mengunci banyak sel.
+**Apakah ada batasan berapa banyak sel yang dapat saya kunci dalam lembar kerja?**  
+Aspose.Cells tidak memaksakan batasan khusus, tetapi mempertimbangkan implikasi kinerja saat mengunci banyak sel.
 
-5. **Dapatkah saya mengintegrasikan Aspose.Cells dengan bahasa pemrograman atau platform lain?**
-   - Ya, Aspose.Cells tersedia untuk berbagai platform termasuk Java, Python, dan banyak lagi.
+**Dapatkah saya mengintegrasikan Aspose.Cells dengan bahasa pemrograman atau platform lain?**  
+Ya, Aspose.Cells tersedia untuk berbagai platform termasuk Java, Python, dan banyak lagi.
 
 ## Erőforrás
 

@@ -140,20 +140,20 @@ Các bước tiếp theo bao gồm khám phá thêm các tính năng của Aspos
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Cells dành cho .NET là gì?**  
-   Một thư viện cho phép các nhà phát triển tạo, thao tác và chuyển đổi các tệp Excel theo chương trình trong các ứng dụng .NET.
+**Aspose.Cells dành cho .NET là gì?**  
+Một thư viện cho phép các nhà phát triển tạo, thao tác và chuyển đổi các tệp Excel theo chương trình trong các ứng dụng .NET.
 
-2. **Tôi có thể sử dụng Aspose.Cells với các dự án ASP.NET không?**  
-   Có, nó tích hợp liền mạch với các ứng dụng .NET trên nền web.
+**Tôi có thể sử dụng Aspose.Cells với các dự án ASP.NET không?**  
+Có, nó tích hợp liền mạch với các ứng dụng .NET trên nền web.
 
-3. **Phạm vi được đặt tên cải thiện việc quản lý dữ liệu như thế nào?**  
-   Chúng cung cấp một cách để tham chiếu các ô hoặc phạm vi ô cụ thể theo tên, giúp công thức dễ đọc và quản lý hơn.
+**Phạm vi được đặt tên cải thiện việc quản lý dữ liệu như thế nào?**  
+Chúng cung cấp một cách để tham chiếu các ô hoặc phạm vi ô cụ thể theo tên, giúp công thức dễ đọc và quản lý hơn.
 
-4. **Lợi ích của việc sử dụng công thức phức tạp trong bảng tính Excel là gì?**  
-   Các công thức phức tạp cho phép tính toán nâng cao và tự động hóa trong bảng tính, giảm lỗi thủ công và tăng hiệu quả.
+**Lợi ích của việc sử dụng công thức phức tạp trong bảng tính Excel là gì?**  
+Các công thức phức tạp cho phép tính toán nâng cao và tự động hóa trong bảng tính, giảm lỗi thủ công và tăng hiệu quả.
 
-5. **Tôi có thể tìm thêm thông tin về Aspose.Cells cho .NET ở đâu?**  
-   Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/cells/net/) để biết hướng dẫn và tài nguyên chi tiết.
+**Tôi có thể tìm thêm thông tin về Aspose.Cells cho .NET ở đâu?**  
+Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/cells/net/) để biết hướng dẫn và tài nguyên chi tiết.
 
 ## Tài nguyên
 

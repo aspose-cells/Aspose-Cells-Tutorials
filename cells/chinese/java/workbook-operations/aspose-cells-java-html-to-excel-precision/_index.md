@@ -137,16 +137,21 @@ Aspose.Cells 适用于各种实际场景：
 **后续步骤**：尝试不同的配置 `HtmlLoadOptions` 根据您的特定需求定制 HTML 解析流程。深入了解 Aspose 文档，了解高级功能。
 
 ## 常见问题解答部分
-1. **如何使用 Aspose.Cells 处理大型 HTML 文件？**
-   - 分解大型 HTML 文档或增加 Java 堆大小以获得更好的性能。
-2. **我可以使用 Aspose.Cells 解析非标准 HTML 标签吗？**
-   - 自定义 HtmlLoadOptions 以适应特定的解析要求。
-3. **可以一次转换多个 HTML 文件吗？**
-   - 通过遍历文件列表并应用相同的加载和保存操作来实现批处理。
-4. **如何在我的应用程序中管理 Aspose.Cells 的许可证？**
-   - 按照 Aspose 的许可文档以编程方式在您的 Java 项目中嵌入或应用您的许可证。
-5. **使用 Aspose.Cells 加载 HTML 时有哪些常见问题？**
-   - 不匹配的标签和不受支持的属性可能会导致解析错误；在转换之前请确保您的 HTML 格式正确。
+
+**如何使用 Aspose.Cells 处理大型 HTML 文件？**  
+分解大型 HTML 文档或增加 Java 堆大小以获得更好的性能。
+
+**我可以使用 Aspose.Cells 解析非标准 HTML 标签吗？**  
+自定义 HtmlLoadOptions 以适应特定的解析要求。
+
+**可以一次转换多个 HTML 文件吗？**  
+通过遍历文件列表并应用相同的加载和保存操作来实现批处理。
+
+**如何在我的应用程序中管理 Aspose.Cells 的许可证？**  
+按照 Aspose 的许可文档以编程方式在您的 Java 项目中嵌入或应用您的许可证。
+
+**使用 Aspose.Cells 加载 HTML 时有哪些常见问题？**  
+不匹配的标签和不受支持的属性可能会导致解析错误；在转换之前请确保您的 HTML 格式正确。
 
 ## 资源
 - [Aspose.Cells文档](https://reference.aspose.com/cells/java/)

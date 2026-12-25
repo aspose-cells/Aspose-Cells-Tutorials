@@ -136,16 +136,21 @@ Du har nu bemästrat grunderna i att modifiera arbetsboksvalideringar med Aspose
 Redo att ta dina Excel-automatiseringsfärdigheter till nästa nivå? Testa att implementera dessa lösningar idag!
 
 ## FAQ-sektion
-1. **Hur får jag en tillfällig licens för utökad provkörning?**  
-   Besök [Aspose tillfällig licens](https://purchase.aspose.com/temporary-license/) för mer information om att få en gratis tillfällig licens.
-2. **Kan Aspose.Cells hantera stora Excel-filer effektivt?**  
-   Ja, med optimerade minneshanteringstekniker och effektiva datahanteringsmetoder kan Aspose.Cells effektivt bearbeta omfattande Excel-arbetsböcker.
-3. **Vilka är några vanliga fel när man ändrar valideringar?**  
-   Se till att arbetsbladet och valideringsindexen finns för att undvika `IndexOutOfRangeException`Verifiera alltid sökvägar för käll- och utdatakataloger.
-4. **Hur felsöker jag problem med att spara filer?**  
-   Kontrollera sökvägsbehörigheterna för filen och se till att ditt program har skrivåtkomst till den angivna katalogen.
-5. **Finns det begränsningar för Excel-versioner som stöds av Aspose.Cells?**  
-   Aspose.Cells stöder ett brett utbud av Excel-format, inklusive äldre versioner som Excel 97-2003 och nyare som XLSX och XLSM.
+
+**Hur får jag en tillfällig licens för utökad provkörning?**  
+Besök [Aspose tillfällig licens](https://purchase.aspose.com/temporary-license/) för mer information om att få en gratis tillfällig licens.
+
+**Kan Aspose.Cells hantera stora Excel-filer effektivt?**  
+Ja, med optimerade minneshanteringstekniker och effektiva datahanteringsmetoder kan Aspose.Cells effektivt bearbeta omfattande Excel-arbetsböcker.
+
+**Vilka är några vanliga fel när man ändrar valideringar?**  
+Se till att arbetsbladet och valideringsindexen finns för att undvika `IndexOutOfRangeException`Verifiera alltid sökvägar för käll- och utdatakataloger.
+
+**Hur felsöker jag problem med att spara filer?**  
+Kontrollera sökvägsbehörigheterna för filen och se till att ditt program har skrivåtkomst till den angivna katalogen.
+
+**Finns det begränsningar för Excel-versioner som stöds av Aspose.Cells?**  
+Aspose.Cells stöder ett brett utbud av Excel-format, inklusive äldre versioner som Excel 97-2003 och nyare som XLSX och XLSM.
 
 ## Resurser
 Utforska vidare med dessa värdefulla resurser:

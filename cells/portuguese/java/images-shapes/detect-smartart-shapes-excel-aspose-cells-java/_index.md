@@ -149,20 +149,20 @@ Neste tutorial, você aprendeu a detectar formas SmartArt em arquivos Excel usan
 
 ## Seção de perguntas frequentes
 
-1. **Como lidar com várias formas em uma planilha?**
-   - Iterar sobre a coleção de formas usando `ws.getShapes().toArray()` para processar cada um individualmente.
+**Como lidar com várias formas em uma planilha?**  
+Iterar sobre a coleção de formas usando `ws.getShapes().toArray()` para processar cada um individualmente.
 
-2. **Posso detectar outros tipos de formas também?**
-   - Sim, Aspose.Cells fornece métodos como `isChart()`, `isTextBox()`etc., para detectar vários tipos de formas.
+**Posso detectar outros tipos de formas também?**  
+Sim, Aspose.Cells fornece métodos como `isChart()`, `isTextBox()`etc., para detectar vários tipos de formas.
 
-3. **E se meu arquivo do Excel não contiver nenhuma forma SmartArt?**
-   - O método retornará falso, indicando que nenhum SmartArt está presente na coleção de formas inspecionada.
+**E se meu arquivo do Excel não contiver nenhuma forma SmartArt?**  
+O método retornará falso, indicando que nenhum SmartArt está presente na coleção de formas inspecionada.
 
-4. **Como posso integrar o Aspose.Cells com outros aplicativos Java?**
-   - Use a API abrangente do Aspose para manipular operações do Excel dentro do seu aplicativo sem problemas.
+**Como posso integrar o Aspose.Cells com outros aplicativos Java?**  
+Use a API abrangente do Aspose para manipular operações do Excel dentro do seu aplicativo sem problemas.
 
-5. **Existe um limite para o tamanho dos arquivos do Excel que posso processar?**
-   - Embora não haja um limite explícito para o tamanho do arquivo, o processamento de arquivos grandes pode exigir estratégias adicionais de gerenciamento de memória.
+**Existe um limite para o tamanho dos arquivos do Excel que posso processar?**  
+Embora não haja um limite explícito para o tamanho do arquivo, o processamento de arquivos grandes pode exigir estratégias adicionais de gerenciamento de memória.
 
 ## Recursos
 

@@ -162,16 +162,21 @@ Az Aspose.Cells zökkenőmentesen integrálható a vállalati rendszerekbe olyan
 - Integrálja az Aspose.Cells-t nagyobb .NET alkalmazásokba a funkcionalitás bővítése érdekében.
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells?**
-   - Az Aspose.Cells egy hatékony függvénykönyvtár Excel fájlok kezeléséhez és manipulálásához .NET alkalmazásokban.
-2. **Használhatom az Aspose.Cells-t Linuxon vagy macOS-en?**
-   - Igen, az Aspose.Cells támogatja a platformfüggetlen használatot a .NET Core-ral.
-3. **Van-e bármilyen költsége az Aspose.Cells ingyenes próbaverziójának használatának?**
-   - Az ingyenes próbaverzió teljes funkcionalitású, de a fájlméret és a funkciók tekintetében korlátozások vannak.
-4. **Hogyan kezeljem a képletszámításokban előforduló hibákat?**
-   - Használj try-catch blokkokat a számítási logikád körül, és ellenőrizd az Aspose.Cells által biztosított specifikus kivételeket.
-5. **Exportálhatok Excelen kívül más formátumba is?**
-   - Igen, az Aspose.Cells támogatja a PDF, CSV, HTML és más formátumokba történő exportálást.
+
+**Mi az Aspose.Cells?**  
+Az Aspose.Cells egy hatékony függvénykönyvtár Excel fájlok kezeléséhez és manipulálásához .NET alkalmazásokban.
+
+**Használhatom az Aspose.Cells-t Linuxon vagy macOS-en?**  
+Igen, az Aspose.Cells támogatja a platformfüggetlen használatot a .NET Core-ral.
+
+**Van-e bármilyen költsége az Aspose.Cells ingyenes próbaverziójának használatának?**  
+Az ingyenes próbaverzió teljes funkcionalitású, de a fájlméret és a funkciók tekintetében korlátozások vannak.
+
+**Hogyan kezeljem a képletszámításokban előforduló hibákat?**  
+Használj try-catch blokkokat a számítási logikád körül, és ellenőrizd az Aspose.Cells által biztosított specifikus kivételeket.
+
+**Exportálhatok Excelen kívül más formátumba is?**  
+Igen, az Aspose.Cells támogatja a PDF, CSV, HTML és más formátumokba történő exportálást.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/net/)

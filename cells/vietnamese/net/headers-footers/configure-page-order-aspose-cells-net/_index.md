@@ -139,16 +139,20 @@ Hãy thử triển khai giải pháp này vào dự án tiếp theo của bạn 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để cài đặt Aspose.Cells cho .NET?**
-   - Cài đặt thông qua NuGet bằng các lệnh được cung cấp.
-2. **Tôi có thể tùy chỉnh cài đặt in ngoài thứ tự trang không?**
-   - Có, Aspose.Cells cung cấp nhiều tùy chọn tùy chỉnh bao gồm lề, hướng và tỷ lệ.
-3. **Một số vấn đề thường gặp khi thiết lập thứ tự trang là gì?**
-   - Đảm bảo đường dẫn tệp và cài đặt thư viện đúng để tránh lỗi.
-4. **Có ảnh hưởng gì đến hiệu suất khi sử dụng Aspose.Cells cho các tệp lớn không?**
-   - Quản lý tài nguyên hợp lý có thể giảm thiểu tác động tiềm ẩn đến hiệu suất.
-5. **Tôi có thể tìm thêm tài nguyên về tính năng của Aspose.Cells ở đâu?**
-   - Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/cells/net/) để biết hướng dẫn chi tiết và tài liệu tham khảo API.
+**Làm thế nào để cài đặt Aspose.Cells cho .NET?**  
+Cài đặt thông qua NuGet bằng các lệnh được cung cấp.
+
+**Tôi có thể tùy chỉnh cài đặt in ngoài thứ tự trang không?**  
+Có, Aspose.Cells cung cấp nhiều tùy chọn tùy chỉnh bao gồm lề, hướng và tỷ lệ.
+
+**Một số vấn đề thường gặp khi thiết lập thứ tự trang là gì?**  
+Đảm bảo đường dẫn tệp và cài đặt thư viện đúng để tránh lỗi.
+
+**Có ảnh hưởng gì đến hiệu suất khi sử dụng Aspose.Cells cho các tệp lớn không?**  
+Quản lý tài nguyên hợp lý có thể giảm thiểu tác động tiềm ẩn đến hiệu suất.
+
+**Tôi có thể tìm thêm tài nguyên về tính năng của Aspose.Cells ở đâu?**  
+Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/cells/net/) để biết hướng dẫn chi tiết và tài liệu tham khảo API.
 
 ## Tài nguyên
 - **Tài liệu**: [Khám phá Tài liệu Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

@@ -120,16 +120,20 @@ Trong hướng dẫn này, chúng tôi đã khám phá cách khóa từng ô ri�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để mở khóa ô bị khóa trong Aspose.Cells?**
-   - Bộ `IsLocked` ĐẾN `false` cho kiểu dáng cụ thể của tế bào.
-2. **Tôi có thể áp dụng chế độ bảo vệ mà không cần mật khẩu không?**
-   - Có, mặc dù nó kém an toàn hơn so với việc sử dụng mật khẩu.
-3. **Cái gì làm `ProtectionType.All` LÀM?**
-   - Nó ngăn chặn mọi sửa đổi trừ khi bị ghi đè bằng mật khẩu.
-4. **Làm thế nào để mở khóa toàn bộ bảng tính?**
-   - Sử dụng `Unprotect()` phương pháp trên đối tượng bảng tính.
-5. **Có giới hạn nào cho bản dùng thử miễn phí không?**
-   - Bản dùng thử miễn phí cho phép truy cập đầy đủ tính năng trong 30 ngày.
+**Làm thế nào để mở khóa ô bị khóa trong Aspose.Cells?**  
+Bộ `IsLocked` ĐẾN `false` cho kiểu dáng cụ thể của tế bào.
+
+**Tôi có thể áp dụng chế độ bảo vệ mà không cần mật khẩu không?**  
+Có, mặc dù nó kém an toàn hơn so với việc sử dụng mật khẩu.
+
+**Cái gì làm `ProtectionType.All` LÀM?**  
+Nó ngăn chặn mọi sửa đổi trừ khi bị ghi đè bằng mật khẩu.
+
+**Làm thế nào để mở khóa toàn bộ bảng tính?**  
+Sử dụng `Unprotect()` phương pháp trên đối tượng bảng tính.
+
+**Có giới hạn nào cho bản dùng thử miễn phí không?**  
+Bản dùng thử miễn phí cho phép truy cập đầy đủ tính năng trong 30 ngày.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/cells/net/)

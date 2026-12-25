@@ -186,16 +186,20 @@ Grazie a questo tutorial, hai imparato a creare, caricare e manipolare efficacem
 
 ## Sezione FAQ
 
-1. **Posso definire lo stile di più tabelle pivot contemporaneamente?**
-   - Sì, è possibile scorrere tutte le tabelle pivot in un foglio di lavoro e applicare gli stili secondo necessità.
-2. **Come posso gestire cartelle di lavoro di grandi dimensioni senza problemi di prestazioni?**
-   - Ottimizza elaborando i dati in segmenti più piccoli o utilizzando funzionalità come lo streaming per ridurre l'occupazione di memoria.
-3. **È possibile personalizzare gli stili dei caratteri insieme ai colori di sfondo?**
-   - Certamente, Aspose.Cells consente una definizione completa dello stile, inclusi font, bordi e altro ancora.
-4. **Cosa succede se il nome del foglio di lavoro contiene caratteri speciali?**
-   - Assicurati che il tuo codice gestisca correttamente questi casi utilizzando tecniche appropriate di codifica o di escape delle stringhe.
-5. **Posso ripristinare lo stile originale di una tabella pivot dopo aver applicato le modifiche?**
-   - Per ripristinare gli stili, è necessario memorizzare lo stato originale prima di apportare modifiche, per poi ripristinarlo quando necessario.
+**Posso definire lo stile di più tabelle pivot contemporaneamente?**  
+Sì, è possibile scorrere tutte le tabelle pivot in un foglio di lavoro e applicare gli stili secondo necessità.
+
+**Come posso gestire cartelle di lavoro di grandi dimensioni senza problemi di prestazioni?**  
+Ottimizza elaborando i dati in segmenti più piccoli o utilizzando funzionalità come lo streaming per ridurre l'occupazione di memoria.
+
+**È possibile personalizzare gli stili dei caratteri insieme ai colori di sfondo?**  
+Certamente, Aspose.Cells consente una definizione completa dello stile, inclusi font, bordi e altro ancora.
+
+**Cosa succede se il nome del foglio di lavoro contiene caratteri speciali?**  
+Assicurati che il tuo codice gestisca correttamente questi casi utilizzando tecniche appropriate di codifica o di escape delle stringhe.
+
+**Posso ripristinare lo stile originale di una tabella pivot dopo aver applicato le modifiche?**  
+Per ripristinare gli stili, è necessario memorizzare lo stato originale prima di apportare modifiche, per poi ripristinarlo quando necessario.
 
 ## Risorse
 - [Documentazione Java di Aspose.Cells](https://reference.aspose.com/cells/java/)

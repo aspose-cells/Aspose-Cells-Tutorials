@@ -120,16 +120,20 @@ Dans ce tutoriel, nous avons découvert comment verrouiller des cellules individ
 
 ## Section FAQ
 
-1. **Comment déverrouiller une cellule verrouillée dans Aspose.Cells ?**
-   - Ensemble `IsLocked` à `false` pour le style de cellule spécifique.
-2. **Puis-je appliquer une protection sans mot de passe ?**
-   - Oui, même si c'est moins sûr que d'en utiliser un.
-3. **Qu'est-ce que `ProtectionType.All` faire?**
-   - Il empêche toutes les modifications à moins d'être remplacées par un mot de passe.
-4. **Comment puis-je déverrouiller une feuille de calcul entière ?**
-   - Utilisez le `Unprotect()` méthode sur l'objet de feuille de calcul.
-5. **Existe-t-il des limitations à la licence d’essai gratuite ?**
-   - L'essai gratuit permet un accès complet aux fonctionnalités pendant 30 jours.
+**Comment déverrouiller une cellule verrouillée dans Aspose.Cells ?**  
+Ensemble `IsLocked` à `false` pour le style de cellule spécifique.
+
+**Puis-je appliquer une protection sans mot de passe ?**  
+Oui, même si c'est moins sûr que d'en utiliser un.
+
+**Qu'est-ce que `ProtectionType.All` faire?**  
+Il empêche toutes les modifications à moins d'être remplacées par un mot de passe.
+
+**Comment puis-je déverrouiller une feuille de calcul entière ?**  
+Utilisez le `Unprotect()` méthode sur l'objet de feuille de calcul.
+
+**Existe-t-il des limitations à la licence d’essai gratuite ?**  
+L'essai gratuit permet un accès complet aux fonctionnalités pendant 30 jours.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/cells/net/)

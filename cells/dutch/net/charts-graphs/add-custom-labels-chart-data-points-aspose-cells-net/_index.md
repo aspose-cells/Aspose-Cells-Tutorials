@@ -162,20 +162,21 @@ U hebt nu geleerd hoe u aangepaste labels kunt toevoegen aan datapunten in een g
 Probeer deze oplossing in uw projecten uit en experimenteer met verschillende grafiektypen en configuraties!
 
 ## FAQ-sectie
-1. **Wat is Aspose.Cells voor .NET?**  
-   Het is een bibliotheek waarmee ontwikkelaars programmatisch met Excel-bestanden kunnen werken en functies kunnen bieden zoals het lezen, schrijven en wijzigen van spreadsheets.
 
-2. **Kan ik labels toevoegen aan alle typen grafieken in Aspose.Cells?**  
-   Ja, u kunt labels voor gegevenspunten in verschillende diagramtypen aanpassen, waaronder staaf-, lijn-, cirkel- en spreidingsdiagrammen.
+**Wat is Aspose.Cells voor .NET?**  
+Het is een bibliotheek waarmee ontwikkelaars programmatisch met Excel-bestanden kunnen werken en functies kunnen bieden zoals het lezen, schrijven en wijzigen van spreadsheets.
 
-3. **Hoe ga ik om met grote datasets bij het toevoegen van aangepaste labels?**  
-   Optimaliseer uw prestaties door gegevens efficiënt te verwerken en gebruik te maken van de functies van Aspose.Cells die speciaal zijn ontworpen voor de verwerking van grote bestanden.
+**Kan ik labels toevoegen aan alle typen grafieken in Aspose.Cells?**  
+Ja, u kunt labels voor gegevenspunten in verschillende diagramtypen aanpassen, waaronder staaf-, lijn-, cirkel- en spreidingsdiagrammen.
 
-4. **Zit er een limiet aan het aantal aangepaste labels dat ik kan toevoegen?**  
-   Er zijn geen expliciete limieten, maar u moet rekening houden met de rij- en celbeperkingen van Excel wanneer u met grote datasets werkt.
+**Hoe ga ik om met grote datasets bij het toevoegen van aangepaste labels?**  
+Optimaliseer uw prestaties door gegevens efficiënt te verwerken en gebruik te maken van de functies van Aspose.Cells die speciaal zijn ontworpen voor de verwerking van grote bestanden.
 
-5. **Kan ik de labelopmaak in Aspose.Cells wijzigen?**  
-   Ja, Aspose.Cells biedt opties voor het aanpassen van labellettertypen, kleuren en posities aan uw eigen stijlbehoeften.
+**Zit er een limiet aan het aantal aangepaste labels dat ik kan toevoegen?**  
+Er zijn geen expliciete limieten, maar u moet rekening houden met de rij- en celbeperkingen van Excel wanneer u met grote datasets werkt.
+
+**Kan ik de labelopmaak in Aspose.Cells wijzigen?**  
+Ja, Aspose.Cells biedt opties voor het aanpassen van labellettertypen, kleuren en posities aan uw eigen stijlbehoeften.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/cells/net/)

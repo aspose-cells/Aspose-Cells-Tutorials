@@ -183,20 +183,20 @@ Envisagez d’aller plus loin en intégrant d’autres systèmes ou en automatis
 
 ## Section FAQ
 
-1. **Quel est le principal cas d’utilisation des signets PDF dans les fichiers Excel ?**
-   - Pour améliorer la navigation dans des documents complexes, en permettant aux utilisateurs d'accéder directement à des sections ou des points de données spécifiques.
+**Quel est le principal cas d’utilisation des signets PDF dans les fichiers Excel ?**  
+Pour améliorer la navigation dans des documents complexes, en permettant aux utilisateurs d'accéder directement à des sections ou des points de données spécifiques.
 
-2. **Puis-je créer des signets sans écrire de code ?**
-   - Aspose.Cells nécessite un accès programmatique ; cependant, il simplifie le processus grâce à son API par rapport aux méthodes manuelles.
+**Puis-je créer des signets sans écrire de code ?**  
+Aspose.Cells nécessite un accès programmatique ; cependant, il simplifie le processus grâce à son API par rapport aux méthodes manuelles.
 
-3. **Comment gérer les fichiers Excel volumineux lors de la création de PDF avec des signets ?**
-   - Chargez uniquement les feuilles de calcul nécessaires et optimisez votre traitement des données pour gérer efficacement la mémoire.
+**Comment gérer les fichiers Excel volumineux lors de la création de PDF avec des signets ?**  
+Chargez uniquement les feuilles de calcul nécessaires et optimisez votre traitement des données pour gérer efficacement la mémoire.
 
-4. **Existe-t-il des limitations sur les niveaux d’imbrication des signets dans Aspose.Cells pour .NET ?**
-   - Bien qu'il n'y ait pas de limites explicites, tenez compte de l'expérience utilisateur et de la lisibilité du document lors de la conception de structures profondément imbriquées.
+**Existe-t-il des limitations sur les niveaux d’imbrication des signets dans Aspose.Cells pour .NET ?**  
+Bien qu'il n'y ait pas de limites explicites, tenez compte de l'expérience utilisateur et de la lisibilité du document lors de la conception de structures profondément imbriquées.
 
-5. **Quelles autres fonctionnalités Aspose.Cells propose-t-il pour la conversion PDF ?**
-   - Il prend en charge diverses options telles que la personnalisation des paramètres de page, l'intégration de polices et l'ajout de filigranes à vos PDF.
+**Quelles autres fonctionnalités Aspose.Cells propose-t-il pour la conversion PDF ?**  
+Il prend en charge diverses options telles que la personnalisation des paramètres de page, l'intégration de polices et l'ajout de filigranes à vos PDF.
 
 ## Ressources
 

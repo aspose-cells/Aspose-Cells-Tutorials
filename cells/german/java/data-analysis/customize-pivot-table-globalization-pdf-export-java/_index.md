@@ -158,20 +158,20 @@ Bereit für die Umsetzung dieser Lösungen? Probieren Sie noch heute ein einfach
 
 ## FAQ-Bereich
 
-1. **Kann ich Aspose.Cells ohne Java verwenden?**
-   - Nein, diese Anleitung bezieht sich speziell auf Java-Implementierungen mit Aspose.Cells für Java.
+**Kann ich Aspose.Cells ohne Java verwenden?**  
+Nein, diese Anleitung bezieht sich speziell auf Java-Implementierungen mit Aspose.Cells für Java.
 
-2. **Wie aktualisiere ich meine Aspose.Cells-Bibliotheksversion in Maven?**
-   - Aktualisieren Sie die `<version>` Tag in Ihrem `pom.xml` Datei mit der gewünschten Versionsnummer.
+**Wie aktualisiere ich meine Aspose.Cells-Bibliotheksversion in Maven?**  
+Aktualisieren Sie die `<version>` Tag in Ihrem `pom.xml` Datei mit der gewünschten Versionsnummer.
 
-3. **Welche Probleme treten häufig beim Exportieren von PDFs auf?**
-   - Stellen Sie vor dem Speichern sicher, dass alle Daten berechnet wurden, und überprüfen Sie, ob alle Einstellungen Ihren Exportanforderungen entsprechen.
+**Welche Probleme treten häufig beim Exportieren von PDFs auf?**  
+Stellen Sie vor dem Speichern sicher, dass alle Daten berechnet wurden, und überprüfen Sie, ob alle Einstellungen Ihren Exportanforderungen entsprechen.
 
-4. **Gibt es eine Begrenzung für die Anzahl der Pivot-Tabellen, die ich pro Arbeitsmappe anpassen kann?**
-   - Es gibt keine wesentlichen Einschränkungen, aber verwalten Sie die Ressourcen effizient, um eine optimale Leistung zu erzielen.
+**Gibt es eine Begrenzung für die Anzahl der Pivot-Tabellen, die ich pro Arbeitsmappe anpassen kann?**  
+Es gibt keine wesentlichen Einschränkungen, aber verwalten Sie die Ressourcen effizient, um eine optimale Leistung zu erzielen.
 
-5. **Wie behebe ich Fehler bei der Etikettenanpassung?**
-   - Überprüfen Sie die Methodenüberschreibungen in Ihrem `GlobalizationSettings` Erweiterung und stellen Sie sicher, dass sie dem erwarteten Format von Aspose.Cells entsprechen.
+**Wie behebe ich Fehler bei der Etikettenanpassung?**  
+Überprüfen Sie die Methodenüberschreibungen in Ihrem `GlobalizationSettings` Erweiterung und stellen Sie sicher, dass sie dem erwarteten Format von Aspose.Cells entsprechen.
 
 ## Ressourcen
 - [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/java/)

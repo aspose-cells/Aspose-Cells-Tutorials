@@ -166,16 +166,20 @@ Bằng cách thành thạo nhóm hàng và cột trong Aspose.Cells, bạn có t
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để xử lý các trường hợp ngoại lệ khi sử dụng FileStream?**
-   - Sử dụng các khối try-catch xung quanh các thao tác tệp để quản lý ngoại lệ một cách khéo léo.
-2. **Tôi có thể nhóm các hàng và cột trong một thao tác duy nhất không?**
-   - Có, nhưng thường thì thực hiện các hành động này riêng biệt sẽ dễ đọc hơn.
-3. **Nếu tệp của tôi quá lớn để mở nhanh thì sao?**
-   - Hãy cân nhắc sử dụng tùy chọn tải trực tuyến của Aspose.Cells để xử lý các tệp lớn hiệu quả hơn.
-4. **Làm thế nào để khôi phục các hàng/cột ẩn?** 
-   - Sử dụng `whoặcksheet.Cells.UngroupRows` or `worksheet.Cells.UngroupColumns`.
-5. **Yêu cầu cấp phép cho mục đích thương mại là gì?**
-   - Các ứng dụng thương mại yêu cầu phải mua giấy phép; tham khảo [Mua Aspose](https://purchase.aspose.com/buy).
+**Làm thế nào để xử lý các trường hợp ngoại lệ khi sử dụng FileStream?**  
+Sử dụng các khối try-catch xung quanh các thao tác tệp để quản lý ngoại lệ một cách khéo léo.
+
+**Tôi có thể nhóm các hàng và cột trong một thao tác duy nhất không?**  
+Có, nhưng thường thì thực hiện các hành động này riêng biệt sẽ dễ đọc hơn.
+
+**Nếu tệp của tôi quá lớn để mở nhanh thì sao?**  
+Hãy cân nhắc sử dụng tùy chọn tải trực tuyến của Aspose.Cells để xử lý các tệp lớn hiệu quả hơn.
+
+**Làm thế nào để khôi phục các hàng/cột ẩn?**  
+Sử dụng `whoặcksheet.Cells.UngroupRows` or `worksheet.Cells.UngroupColumns`.
+
+**Yêu cầu cấp phép cho mục đích thương mại là gì?**  
+Các ứng dụng thương mại yêu cầu phải mua giấy phép; tham khảo [Mua Aspose](https://purchase.aspose.com/buy).
 
 ## Tài nguyên
 

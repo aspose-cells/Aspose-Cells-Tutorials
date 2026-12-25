@@ -121,20 +121,20 @@ Pronto para proteger suas pastas de trabalho do Excel? Comece a implementar essa
 
 ## Seção de perguntas frequentes
 
-1. **O que é uma assinatura de projeto VBA?**
-   - Uma assinatura digital que confirma a autenticidade e a integridade de uma pasta de trabalho habilitada para macro.
+**O que é uma assinatura de projeto VBA?**  
+Uma assinatura digital que confirma a autenticidade e a integridade de uma pasta de trabalho habilitada para macro.
 
-2. **Posso usar o Aspose.Cells para fins não comerciais?**
-   - Sim, você pode começar com um teste gratuito para explorar seus recursos para projetos pessoais ou educacionais.
+**Posso usar o Aspose.Cells para fins não comerciais?**  
+Sim, você pode começar com um teste gratuito para explorar seus recursos para projetos pessoais ou educacionais.
 
-3. **Como lidar com arquivos grandes do Excel com o Aspose.Cells?**
-   - Otimize o uso da memória descartando objetos adequadamente e considere processar arquivos em partes, se necessário.
+**Como lidar com arquivos grandes do Excel com o Aspose.Cells?**  
+Otimize o uso da memória descartando objetos adequadamente e considere processar arquivos em partes, se necessário.
 
-4. **Há suporte disponível caso eu encontre problemas?**
-   - Claro, confira os fóruns da Aspose para obter suporte da comunidade ou entre em contato com o atendimento ao cliente.
+**Há suporte disponível caso eu encontre problemas?**  
+Claro, confira os fóruns da Aspose para obter suporte da comunidade ou entre em contato com o atendimento ao cliente.
 
-5. **Quais outros formatos de documento o Aspose.Cells pode manipular?**
-   - Além das pastas de trabalho do Excel, ele suporta vários formatos de arquivo como CSV, ODS e PDF.
+**Quais outros formatos de documento o Aspose.Cells pode manipular?**  
+Além das pastas de trabalho do Excel, ele suporta vários formatos de arquivo como CSV, ODS e PDF.
 
 ## Recursos
 

@@ -141,20 +141,20 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara mengelola log revisi s
 
 ## GYIK szekció
 
-1. **Bagaimana jika saya menemukan kesalahan saat menyimpan buku kerja?**
-   - Pastikan semua jalur ditetapkan dengan benar, dan izin memperbolehkan penulisan berkas.
+**Bagaimana jika saya menemukan kesalahan saat menyimpan buku kerja?**  
+Pastikan semua jalur ditetapkan dengan benar, dan izin memperbolehkan penulisan berkas.
 
-2. **Bagaimana saya dapat menyesuaikan jumlah hari secara dinamis?**
-   - Memodifikasi `DaysPreservingHistory` berdasarkan masukan pengguna atau kondisi yang telah ditetapkan sebelumnya.
+**Bagaimana saya dapat menyesuaikan jumlah hari secara dinamis?**  
+Memodifikasi `DaysPreservingHistory` berdasarkan masukan pengguna atau kondisi yang telah ditetapkan sebelumnya.
 
-3. **Apakah mungkin untuk menonaktifkan log revisi sepenuhnya?**
-   - Ya, dengan pengaturan `DaysPreservingHistory` ke 0, Anda secara efektif menonaktifkan penyimpanan log.
+**Apakah mungkin untuk menonaktifkan log revisi sepenuhnya?**  
+Ya, dengan pengaturan `DaysPreservingHistory` ke 0, Anda secara efektif menonaktifkan penyimpanan log.
 
-4. **Bisakah saya menerapkan fitur ini dalam proses batch?**
-   - Tentu saja! Ini dapat diintegrasikan ke dalam skrip untuk memproses beberapa buku kerja.
+**Bisakah saya menerapkan fitur ini dalam proses batch?**  
+Tentu saja! Ini dapat diintegrasikan ke dalam skrip untuk memproses beberapa buku kerja.
 
-5. **Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**
-   - Memanfaatkan fitur Aspose.Cells yang dirancang untuk pengoptimalan kinerja dengan kumpulan data yang luas.
+**Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**  
+Memanfaatkan fitur Aspose.Cells yang dirancang untuk pengoptimalan kinerja dengan kumpulan data yang luas.
 
 ## Erőforrás
 

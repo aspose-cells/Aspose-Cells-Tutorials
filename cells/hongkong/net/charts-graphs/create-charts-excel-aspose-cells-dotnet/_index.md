@@ -221,11 +221,14 @@ workbook.Save(outputDir + "outputSettingCategoryData.xlsx");
 
 ## 常見問題部分
 
-1. **什麼是 Aspose.Cells for .NET？**
-   - 它是一個庫，為開發人員提供以程式設計方式操作 Excel 文件的能力，而無需安裝 Microsoft Office。
-2. **我可以將 Aspose.Cells 用於商業項目嗎？**
-   - 是的，但您需要從 Aspose 網站購買許可證或申請臨時許可證。
-3. **Aspose.Cells 是否支援所有 Excel 圖表類型？**
-   - 是的，它支援多種圖表類型，包括長條圖、折線圖、圓餅圖等。
-4. **Aspose.Cells 可以使用哪些程式語言？**
-   - 它主要支援 C# 和 VB.NET，但也提供 Java、Python 和其他語言的 API。
+**什麼是 Aspose.Cells for .NET？**  
+它是一個庫，為開發人員提供以程式設計方式操作 Excel 文件的能力，而無需安裝 Microsoft Office。
+
+**我可以將 Aspose.Cells 用於商業項目嗎？**  
+是的，但您需要從 Aspose 網站購買許可證或申請臨時許可證。
+
+**Aspose.Cells 是否支援所有 Excel 圖表類型？**  
+是的，它支援多種圖表類型，包括長條圖、折線圖、圓餅圖等。
+
+**Aspose.Cells 可以使用哪些程式語言？**  
+它主要支援 C# 和 VB.NET，但也提供 Java、Python 和其他語言的 API。

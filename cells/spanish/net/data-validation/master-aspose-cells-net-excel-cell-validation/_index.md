@@ -166,20 +166,20 @@ Siguiendo esta guía, ha aprendido a inicializar libros y validar datos en celda
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo instalo Aspose.Cells para .NET?**
-   - Utilice .NET CLI o el Administrador de paquetes como se muestra arriba.
+**¿Cómo instalo Aspose.Cells para .NET?**  
+Utilice .NET CLI o el Administrador de paquetes como se muestra arriba.
 
-2. **¿Cuáles son las opciones de licencia para Aspose.Cells?**
-   - Las opciones incluyen una prueba gratuita, una licencia temporal y una compra para uso a largo plazo.
+**¿Cuáles son las opciones de licencia para Aspose.Cells?**  
+Las opciones incluyen una prueba gratuita, una licencia temporal y una compra para uso a largo plazo.
 
-3. **¿Puedo validar datos en archivos Excel creados por otro software?**
-   - Sí, Aspose.Cells admite varios formatos de Excel.
+**¿Puedo validar datos en archivos Excel creados por otro software?**  
+Sí, Aspose.Cells admite varios formatos de Excel.
 
-4. **¿Es posible automatizar las comprobaciones de validación para varias celdas simultáneamente?**
-   - Si bien este tutorial se centra en celdas individuales, puede ampliar la lógica para manejar múltiples celdas y validaciones.
+**¿Es posible automatizar las comprobaciones de validación para varias celdas simultáneamente?**  
+Si bien este tutorial se centra en celdas individuales, puede ampliar la lógica para manejar múltiples celdas y validaciones.
 
-5. **¿Cómo puedo solucionar errores en la validación de datos?**
-   - Asegúrese de que su archivo de Excel tenga configuradas las reglas de validación adecuadas y verifique dos veces su código para verificar la coherencia lógica.
+**¿Cómo puedo solucionar errores en la validación de datos?**  
+Asegúrese de que su archivo de Excel tenga configuradas las reglas de validación adecuadas y verifique dos veces su código para verificar la coherencia lógica.
 
 ## Recursos
 

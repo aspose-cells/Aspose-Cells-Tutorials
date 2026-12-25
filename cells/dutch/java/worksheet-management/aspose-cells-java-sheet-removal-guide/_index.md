@@ -163,20 +163,20 @@ Je hebt nu geleerd hoe je een werkblad op naam kunt verwijderen met Aspose.Cells
 
 ## FAQ-sectie
 
-1. **Wat is de nieuwste versie van Aspose.Cells voor Java?**
-   - Versie 25.3 vanaf nu; controleer [Aspose](https://reference.aspose.com/cells/java/) voor updates.
+**Wat is de nieuwste versie van Aspose.Cells voor Java?**  
+Versie 25.3 vanaf nu; controleer [Aspose](https://reference.aspose.com/cells/java/) voor updates.
 
-2. **Hoe ga ik om met uitzonderingen bij het verwijderen van werkbladen?**
-   - Gebruik try-catch-blokken om te beheren `IOException` en andere mogelijke fouten.
+**Hoe ga ik om met uitzonderingen bij het verwijderen van werkbladen?**  
+Gebruik try-catch-blokken om te beheren `IOException` en andere mogelijke fouten.
 
-3. **Kan ik meerdere vellen in één keer verwijderen?**
-   - Ja, doorloop de werkbladverzameling en pas toe `removeAt()` indien nodig.
+**Kan ik meerdere vellen in één keer verwijderen?**  
+Ja, doorloop de werkbladverzameling en pas toe `removeAt()` indien nodig.
 
-4. **Is Aspose.Cells gratis voor commercieel gebruik?**
-   - Er is een proefversie beschikbaar; voor commercieel gebruik is een licentie vereist.
+**Is Aspose.Cells gratis voor commercieel gebruik?**  
+Er is een proefversie beschikbaar; voor commercieel gebruik is een licentie vereist.
 
-5. **Waar kan ik aanvullende informatie over Aspose.Cells vinden?**
-   - Bezoek [Aspose-documentatie](https://reference.aspose.com/cells/java/) en andere hierboven gelinkte bronnen.
+**Waar kan ik aanvullende informatie over Aspose.Cells vinden?**  
+Bezoek [Aspose-documentatie](https://reference.aspose.com/cells/java/) en andere hierboven gelinkte bronnen.
 
 ## Bronnen
 

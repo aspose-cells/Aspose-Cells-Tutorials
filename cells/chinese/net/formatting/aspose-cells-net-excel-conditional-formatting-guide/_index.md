@@ -150,20 +150,21 @@ Aspose.Cells 可用于各种场景：
 **后续步骤：** 尝试不同类型的条件格式并探索丰富的文档 [Aspose 文档](https://reference。aspose.com/cells/net/).
 
 ## 常见问题解答部分
-1. **如何将多个条件应用于一个单元格区域？**
-   - 使用额外的 `AddCondition()` 要求在单个规则内 `FormatConditionCollection`。
 
-2. **条件格式会影响大型数据集的性能吗？**
-   - 是的，尽可能限制规则的数量和单元格范围的大小。
+**如何将多个条件应用于一个单元格区域？**  
+使用额外的 `AddCondition()` 要求在单个规则内 `FormatConditionCollection`。
 
-3. **不购买许可证可以使用 Aspose.Cells 吗？**
-   - 您可以使用免费试用版或申请临时许可证以进行评估。
+**条件格式会影响大型数据集的性能吗？**  
+是的，尽可能限制规则的数量和单元格范围的大小。
 
-4. **设置 Aspose.Cells 时有哪些常见错误？**
-   - 确保所有命名空间都已正确导入，并且库已正确安装在您的项目中。
+**不购买许可证可以使用 Aspose.Cells 吗？**  
+您可以使用免费试用版或申请临时许可证以进行评估。
 
-5. **如果需要，如何重置条件格式？**
-   - 使用以下方式删除现有规则 `sheet.ConditionalFormattings.RemoveAt(index)` 或者清除所有 `sheet。ConditionalFormattings.Clear()`.
+**设置 Aspose.Cells 时有哪些常见错误？**  
+确保所有命名空间都已正确导入，并且库已正确安装在您的项目中。
+
+**如果需要，如何重置条件格式？**  
+使用以下方式删除现有规则 `sheet.ConditionalFormattings.RemoveAt(index)` 或者清除所有 `sheet。ConditionalFormattings.Clear()`.
 
 ## 资源
 - [Aspose.Cells文档](https://reference.aspose.com/cells/net/)

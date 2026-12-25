@@ -149,16 +149,20 @@ wb1.dispose();
 
 ## 常見問題部分
 
-1. **Aspose.Cells for Java 用於什麼？**
-   - 它是一個強大的庫，用於以程式設計方式管理 Excel 文件，非常適合自動執行任務並與其他應用程式整合。
-2. **使用 Aspose.Cells 時如何管理記憶體？**
-   - 總是打電話給 `dispose()` 完成工作簿操作後的方法釋放資源。
-3. **我可以在不購買許可證的情況下使用 Aspose.Cells 嗎？**
-   - 是的，你可以從 [免費試用](https://releases.aspose.com/cells/java/) 用於評估目的。
-4. **使用 Aspose.Cells 時有哪些常見問題？**
-   - 常見的挑戰包括記憶體管理和資源洩漏，可以透過適當處理工作簿實例來緩解。
-5. **如何將 Aspose.Cells 與其他 Java 應用程式整合？**
-   - 使用 Maven 或 Gradle 新增依賴項並按照本指南中概述的初始化步驟進行操作。
+**Aspose.Cells for Java 用於什麼？**  
+它是一個強大的庫，用於以程式設計方式管理 Excel 文件，非常適合自動執行任務並與其他應用程式整合。
+
+**使用 Aspose.Cells 時如何管理記憶體？**  
+總是打電話給 `dispose()` 完成工作簿操作後的方法釋放資源。
+
+**我可以在不購買許可證的情況下使用 Aspose.Cells 嗎？**  
+是的，你可以從 [免費試用](https://releases.aspose.com/cells/java/) 用於評估目的。
+
+**使用 Aspose.Cells 時有哪些常見問題？**  
+常見的挑戰包括記憶體管理和資源洩漏，可以透過適當處理工作簿實例來緩解。
+
+**如何將 Aspose.Cells 與其他 Java 應用程式整合？**  
+使用 Maven 或 Gradle 新增依賴項並按照本指南中概述的初始化步驟進行操作。
 
 ## 資源
 

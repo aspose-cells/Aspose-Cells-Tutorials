@@ -128,16 +128,21 @@ Bằng cách thiết lập chế độ tính toán công thức của sổ làm 
 **Các bước tiếp theo**:Thử nghiệm với nhiều sổ làm việc khác nhau và khám phá các tính năng bổ sung của Aspose.Cells để tối ưu hóa hơn nữa các dự án tự động hóa Excel của bạn.
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Cells dành cho .NET là gì?**
-   - Đây là một thư viện mạnh mẽ cho phép các nhà phát triển tạo, thao tác và chuyển đổi các tệp Excel theo chương trình mà không cần cài đặt Microsoft Office.
-2. **Thiết lập tính toán thủ công cải thiện hiệu suất như thế nào?**
-   - Bằng cách ngăn chặn việc tính toán lại tự động sau mỗi thay đổi, nó sẽ giảm thời gian xử lý và tăng cường hiệu quả.
-3. **Tôi có thể chuyển lại chế độ tính toán tự động nếu cần không?**
-   - Có, bạn có thể thiết lập `CalculationMode` tài sản trở lại `Automatic`.
-4. **Aspose.Cells có miễn phí sử dụng không?**
-   - Có phiên bản dùng thử để thử nghiệm. Để có đầy đủ tính năng, bạn phải mua giấy phép.
-5. **Tôi có thể tìm thêm tài nguyên về cách sử dụng Aspose.Cells cho .NET ở đâu?**
-   - Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/cells/net/) và khám phá các liên kết khác được cung cấp trong hướng dẫn này để được hỗ trợ và tải xuống thêm.
+
+**Aspose.Cells dành cho .NET là gì?**  
+Đây là một thư viện mạnh mẽ cho phép các nhà phát triển tạo, thao tác và chuyển đổi các tệp Excel theo chương trình mà không cần cài đặt Microsoft Office.
+
+**Thiết lập tính toán thủ công cải thiện hiệu suất như thế nào?**  
+Bằng cách ngăn chặn việc tính toán lại tự động sau mỗi thay đổi, nó sẽ giảm thời gian xử lý và tăng cường hiệu quả.
+
+**Tôi có thể chuyển lại chế độ tính toán tự động nếu cần không?**  
+Có, bạn có thể thiết lập `CalculationMode` tài sản trở lại `Automatic`.
+
+**Aspose.Cells có miễn phí sử dụng không?**  
+Có phiên bản dùng thử để thử nghiệm. Để có đầy đủ tính năng, bạn phải mua giấy phép.
+
+**Tôi có thể tìm thêm tài nguyên về cách sử dụng Aspose.Cells cho .NET ở đâu?**  
+Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/cells/net/) và khám phá các liên kết khác được cung cấp trong hướng dẫn này để được hỗ trợ và tải xuống thêm.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/)

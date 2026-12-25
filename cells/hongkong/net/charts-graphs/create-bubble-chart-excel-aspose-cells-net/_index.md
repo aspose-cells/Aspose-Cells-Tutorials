@@ -155,16 +155,21 @@ Workbook workbook = new Workbook();
 - 將此功能整合到更大的 C# 專案或自動報告系統中。
 
 ## 常見問題部分
-1. **什麼是氣泡圖？**
-   - 氣泡圖顯示三維數據，使用 X 軸表示一個變量，Y 軸表示另一個變量，氣泡的大小表示第三個維度。
-2. **我可以在沒有許可證的情況下使用 Aspose.Cells 嗎？**
-   - 是的，您可以在試用模式下使用它，但有一些限制。為了獲得完整的功能，請考慮取得臨時或購買的許可證。
-3. **如何改變氣泡顏色？**
-   - 氣泡顏色可以使用 `chart.NSeries[0].Area.ForegroundColor` Aspose.Cells 中的屬性。
-4. **Aspose.Cells 是否支援所有平台？**
-   - Aspose.Cells for .NET 支援可使用 .NET 的 Windows、Linux 和 macOS 環境。
-5. **我可以將圖表匯出為其他格式嗎？**
-   - 是的，Aspose.Cells 允許使用以下方式將圖表匯出為各種圖像格式，例如 PNG 或 JPEG `chart.ToImage()` 方法。
+
+**什麼是氣泡圖？**  
+氣泡圖顯示三維數據，使用 X 軸表示一個變量，Y 軸表示另一個變量，氣泡的大小表示第三個維度。
+
+**我可以在沒有許可證的情況下使用 Aspose.Cells 嗎？**  
+是的，您可以在試用模式下使用它，但有一些限制。為了獲得完整的功能，請考慮取得臨時或購買的許可證。
+
+**如何改變氣泡顏色？**  
+氣泡顏色可以使用 `chart.NSeries[0].Area.ForegroundColor` Aspose.Cells 中的屬性。
+
+**Aspose.Cells 是否支援所有平台？**  
+Aspose.Cells for .NET 支援可使用 .NET 的 Windows、Linux 和 macOS 環境。
+
+**我可以將圖表匯出為其他格式嗎？**  
+是的，Aspose.Cells 允許使用以下方式將圖表匯出為各種圖像格式，例如 PNG 或 JPEG `chart.ToImage()` 方法。
 
 ## 資源
 - [Aspose.Cells文檔](https://reference.aspose.com/cells/net/)

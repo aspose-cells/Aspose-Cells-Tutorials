@@ -137,16 +137,21 @@ Dzięki temu przewodnikowi nauczyłeś się, jak efektywnie ładować pliki HTML
 **Następne kroki**:Eksperymentuj z różnymi konfiguracjami `HtmlLoadOptions` aby dostosować proces parsowania HTML do Twoich konkretnych potrzeb. Zanurz się głębiej w dokumentacji Aspose, aby poznać zaawansowane funkcjonalności.
 
 ## Sekcja FAQ
-1. **Jak obsługiwać duże pliki HTML za pomocą Aspose.Cells?**
-   - Podziel duże dokumenty HTML lub zwiększ rozmiar sterty Java, aby uzyskać lepszą wydajność.
-2. **Czy mogę analizować niestandardowe znaczniki HTML za pomocą Aspose.Cells?**
-   - Dostosuj HtmlLoadOptions, aby spełnić szczególne wymagania dotyczące analizy składniowej.
-3. **Czy można konwertować wiele plików HTML jednocześnie?**
-   - Wdrażanie przetwarzania wsadowego polega na iteracyjnym przeglądaniu listy plików i stosowaniu tych samych operacji ładowania i zapisywania.
-4. **Jak mogę zarządzać licencjami Aspose.Cells w mojej aplikacji?**
-   - Postępuj zgodnie z dokumentacją licencyjną Aspose, aby osadzić lub zastosować licencję programowo w swoim projekcie Java.
-5. **Jakie są najczęstsze problemy występujące przy ładowaniu kodu HTML za pomocą Aspose.Cells?**
-   - Niezgodne tagi i nieobsługiwane atrybuty mogą być przyczyną błędów parsowania. Przed konwersją upewnij się, że kod HTML jest poprawnie sformatowany.
+
+**Jak obsługiwać duże pliki HTML za pomocą Aspose.Cells?**  
+Podziel duże dokumenty HTML lub zwiększ rozmiar sterty Java, aby uzyskać lepszą wydajność.
+
+**Czy mogę analizować niestandardowe znaczniki HTML za pomocą Aspose.Cells?**  
+Dostosuj HtmlLoadOptions, aby spełnić szczególne wymagania dotyczące analizy składniowej.
+
+**Czy można konwertować wiele plików HTML jednocześnie?**  
+Wdrażanie przetwarzania wsadowego polega na iteracyjnym przeglądaniu listy plików i stosowaniu tych samych operacji ładowania i zapisywania.
+
+**Jak mogę zarządzać licencjami Aspose.Cells w mojej aplikacji?**  
+Postępuj zgodnie z dokumentacją licencyjną Aspose, aby osadzić lub zastosować licencję programowo w swoim projekcie Java.
+
+**Jakie są najczęstsze problemy występujące przy ładowaniu kodu HTML za pomocą Aspose.Cells?**  
+Niezgodne tagi i nieobsługiwane atrybuty mogą być przyczyną błędów parsowania. Przed konwersją upewnij się, że kod HTML jest poprawnie sformatowany.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/java/)

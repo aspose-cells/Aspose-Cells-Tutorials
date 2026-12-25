@@ -111,16 +111,21 @@ Vous savez maintenant comment extraire les polices d'un classeur Excel avec Aspo
 **Prochaines étapes**:Essayez d’appliquer ces connaissances dans un projet personnel pour constater les avantages par vous-même !
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Cells pour .NET ?**
-   - Une bibliothèque complète pour manipuler les fichiers Excel par programmation dans les applications .NET.
-2. **Puis-je utiliser Aspose.Cells avec d’autres langages de programmation ?**
-   - Oui, Aspose propose des bibliothèques pour Java, Python et bien d'autres. Consultez leur documentation pour plus de détails.
-3. **Quelle est la configuration système requise pour utiliser Aspose.Cells ?**
-   - Nécessite un environnement .NET compatible (Framework ou Core) installé sur votre machine.
-4. **Comment puis-je gérer efficacement des fichiers Excel volumineux avec Aspose.Cells ?**
-   - Utilisez des méthodes économes en mémoire et supprimez les objets lorsqu'ils ne sont pas nécessaires pour optimiser les performances.
-5. **Existe-t-il un support pour l'extraction d'images avec des polices ?**
-   - Oui, Aspose.Cells fournit des fonctionnalités étendues pour gérer tous les éléments du classeur, y compris les images.
+
+**Qu'est-ce qu'Aspose.Cells pour .NET ?**  
+Une bibliothèque complète pour manipuler les fichiers Excel par programmation dans les applications .NET.
+
+**Puis-je utiliser Aspose.Cells avec d’autres langages de programmation ?**  
+Oui, Aspose propose des bibliothèques pour Java, Python et bien d'autres. Consultez leur documentation pour plus de détails.
+
+**Quelle est la configuration système requise pour utiliser Aspose.Cells ?**  
+Nécessite un environnement .NET compatible (Framework ou Core) installé sur votre machine.
+
+**Comment puis-je gérer efficacement des fichiers Excel volumineux avec Aspose.Cells ?**  
+Utilisez des méthodes économes en mémoire et supprimez les objets lorsqu'ils ne sont pas nécessaires pour optimiser les performances.
+
+**Existe-t-il un support pour l'extraction d'images avec des polices ?**  
+Oui, Aspose.Cells fournit des fonctionnalités étendues pour gérer tous les éléments du classeur, y compris les images.
 
 ## Ressources
 - [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/)

@@ -166,20 +166,20 @@ Az Aspose.Cells képességeinek további felfedezéséhez érdemes lehet más fu
 
 ## GYIK szekció
 
-1. **Összekapcsolhatok több ingatlant ugyanahhoz a tartományhoz?**
-   - Igen, több tulajdonságot is társíthat egyetlen tartalomterülethez az Excel-fájljában.
+**Összekapcsolhatok több ingatlant ugyanahhoz a tartományhoz?**  
+Igen, több tulajdonságot is társíthat egyetlen tartalomterülethez az Excel-fájljában.
 
-2. **Mi van, ha a csatolt tartományom törlődik?**
-   - A tulajdonság a helyén marad, de elveszíti dinamikus kapcsolatát, amíg újra nem csatolják egy meglévő tartományhoz.
+**Mi van, ha a csatolt tartományom törlődik?**  
+A tulajdonság a helyén marad, de elveszíti dinamikus kapcsolatát, amíg újra nem csatolják egy meglévő tartományhoz.
 
-3. **Hogyan távolíthatok el egy hivatkozást egy dokumentum tulajdonságából?**
-   - Egyszerűen állítsa be az ingatlan `IsLinkedToContent` tulajdonít `false`.
+**Hogyan távolíthatok el egy hivatkozást egy dokumentum tulajdonságából?**  
+Egyszerűen állítsa be az ingatlan `IsLinkedToContent` tulajdonít `false`.
 
-4. **Automatizálható ez egyszerre több fájlra?**
-   - Igen, egy Excel-fájlokból álló könyvtáron keresztül iterálva, ugyanazt az összekapcsolási logikát alkalmazva.
+**Automatizálható ez egyszerre több fájlra?**  
+Igen, egy Excel-fájlokból álló könyvtáron keresztül iterálva, ugyanazt az összekapcsolási logikát alkalmazva.
 
-5. **Milyen long tail kulcsszavak kapcsolódnak az Aspose.Cells .NET linkelési tulajdonságaihoz?**
-   - „Aspose.Cells dinamikus dokumentumtulajdonság-összekapcsolás”, „Excel tartalomtartomány-tulajdonságautomatizálás Aspose-szal.”
+**Milyen long tail kulcsszavak kapcsolódnak az Aspose.Cells .NET linkelési tulajdonságaihoz?**  
+„Aspose.Cells dinamikus dokumentumtulajdonság-összekapcsolás”, „Excel tartalomtartomány-tulajdonságautomatizálás Aspose-szal.”
 
 ## Erőforrás
 

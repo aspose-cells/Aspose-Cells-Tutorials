@@ -150,16 +150,21 @@ Az útmutatóban ismertetett funkciók és technikák elsajátításával haték
 - Fedezze fel az integrációs lehetőségeket az alkalmazásai más rendszerekkel való összekapcsolásával az Aspose.Cells robusztus API-jának használatával.
 
 ## GYIK szekció
-1. **Hogyan tudok különböző szövegeffektusokat alkalmazni az Excel cellákban?**
-   - Használd a `Style` objektum a betűtípus tulajdonságainak módosításához, beleértve a felső indexet, az alsó indexet, a félkövért, a dőlt betűtípust stb.
-2. **Lehetséges meglévő Excel fájlokkal dolgozni az Aspose.Cells segítségével?**
-   - Igen, bármelyik meglévő Excel fájlt betöltheti és módosíthatja az elérési útjának átadásával. `Workbook` konstruktőr.
-3. **Milyen gyakori problémák merülhetnek fel munkafüzetek mentésekor?**
-   - Győződjön meg arról, hogy minden elérési út érvényes, és hogy rendelkezik írási jogosultságokkal a megadott könyvtárhoz.
-4. **Használhatom az Aspose.Cells-t nem .NET nyelvekkel?**
-   - Igen, az Aspose kínálja a könyvtárainak verzióit Java, C++ és más nyelvekhez. A részletekért tekintse meg a dokumentációjukat.
-5. **Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**
-   - Használjon streamelési API-kat és optimalizálja az adatkezelést a memóriahasználat hatékony kezelése érdekében.
+
+**Hogyan tudok különböző szövegeffektusokat alkalmazni az Excel cellákban?**  
+Használd a `Style` objektum a betűtípus tulajdonságainak módosításához, beleértve a felső indexet, az alsó indexet, a félkövért, a dőlt betűtípust stb.
+
+**Lehetséges meglévő Excel fájlokkal dolgozni az Aspose.Cells segítségével?**  
+Igen, bármelyik meglévő Excel fájlt betöltheti és módosíthatja az elérési útjának átadásával. `Workbook` konstruktőr.
+
+**Milyen gyakori problémák merülhetnek fel munkafüzetek mentésekor?**  
+Győződjön meg arról, hogy minden elérési út érvényes, és hogy rendelkezik írási jogosultságokkal a megadott könyvtárhoz.
+
+**Használhatom az Aspose.Cells-t nem .NET nyelvekkel?**  
+Igen, az Aspose kínálja a könyvtárainak verzióit Java, C++ és más nyelvekhez. A részletekért tekintse meg a dokumentációjukat.
+
+**Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**  
+Használjon streamelési API-kat és optimalizálja az adatkezelést a memóriahasználat hatékony kezelése érdekében.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

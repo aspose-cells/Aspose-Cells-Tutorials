@@ -126,16 +126,21 @@ Ez az útmutató azt vizsgálta, hogyan használható az Aspose.Cells for Java m
 Készen állsz, hogy továbbfejleszd a képességeidet? Merülj el mélyebben a témában! [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/) és próbáld ki ezeket a technikákat a mai projektjeidben is alkalmazni!
 
 ## GYIK szekció
-1. **Mire használják az Aspose.Cells for Java-t?**
-   - Ez egy hatékony könyvtár az Excel-fájlok kezeléséhez, amely lehetővé teszi a fejlesztők számára, hogy programozottan hozzanak létre, módosítsanak és kezeljenek munkafüzeteket.
-2. **Használhatom az Aspose.Cells-t licenc nélkül?**
-   - Igen, de korlátozott képességekkel. A teljes hozzáféréshez ideiglenes vagy állandó licenc szükséges.
-3. **Hogyan adhatok hozzá adatokat a munkafüzetemhez a létrehozása után?**
-   - Használd ki a `Worksheet` és `Cells` osztályok az adatok beviteléhez és kezeléséhez a táblázatokban.
-4. **Az Aspose.Cells kompatibilis az összes Excel verzióval?**
-   - Számos Excel formátumot támogat, így biztosítva a kompatibilitást a különböző verziók között.
-5. **Milyen gyakori problémák merülnek fel az Aspose.Cells használatakor?**
-   - A gyakori kihívások közé tartozik a nagy adathalmazok hatékony kezelése és az oldalbeállítások helyes konfigurálása – a hibaelhárítási tippeket a dokumentációban találja.
+
+**Mire használják az Aspose.Cells for Java-t?**  
+Ez egy hatékony könyvtár az Excel-fájlok kezeléséhez, amely lehetővé teszi a fejlesztők számára, hogy programozottan hozzanak létre, módosítsanak és kezeljenek munkafüzeteket.
+
+**Használhatom az Aspose.Cells-t licenc nélkül?**  
+Igen, de korlátozott képességekkel. A teljes hozzáféréshez ideiglenes vagy állandó licenc szükséges.
+
+**Hogyan adhatok hozzá adatokat a munkafüzetemhez a létrehozása után?**  
+Használd ki a `Worksheet` és `Cells` osztályok az adatok beviteléhez és kezeléséhez a táblázatokban.
+
+**Az Aspose.Cells kompatibilis az összes Excel verzióval?**  
+Számos Excel formátumot támogat, így biztosítva a kompatibilitást a különböző verziók között.
+
+**Milyen gyakori problémák merülnek fel az Aspose.Cells használatakor?**  
+A gyakori kihívások közé tartozik a nagy adathalmazok hatékony kezelése és az oldalbeállítások helyes konfigurálása – a hibaelhárítási tippeket a dokumentációban találja.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

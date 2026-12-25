@@ -127,20 +127,20 @@ Trong hướng dẫn này, bạn đã học cách sử dụng Aspose.Cells cho .
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Cells hỗ trợ những phiên bản .NET nào?**
-   - Aspose.Cells hỗ trợ nhiều phiên bản .NET Framework và .NET Core. Kiểm tra [tài liệu](https://reference.aspose.com/cells/net/) để biết thông tin cụ thể.
+**Aspose.Cells hỗ trợ những phiên bản .NET nào?**  
+Aspose.Cells hỗ trợ nhiều phiên bản .NET Framework và .NET Core. Kiểm tra [tài liệu](https://reference.aspose.com/cells/net/) để biết thông tin cụ thể.
 
-2. **Làm thế nào tôi có thể nhận được giấy phép tạm thời cho Aspose.Cells?**
-   - Nộp đơn xin cấp giấy phép tạm thời thông qua [trang mua hàng](https://purchase.aspose.com/temporary-license/).
+**Làm thế nào tôi có thể nhận được giấy phép tạm thời cho Aspose.Cells?**  
+Nộp đơn xin cấp giấy phép tạm thời thông qua [trang mua hàng](https://purchase.aspose.com/temporary-license/).
 
-3. **Tôi có thể hủy nhập các ô trong các tệp Excel lớn mà không gặp sự cố về hiệu suất không?**
-   - Có, bằng cách tối ưu hóa việc sử dụng bộ nhớ và chỉ xử lý những phần cần thiết của bảng tính.
+**Tôi có thể hủy nhập các ô trong các tệp Excel lớn mà không gặp sự cố về hiệu suất không?**  
+Có, bằng cách tối ưu hóa việc sử dụng bộ nhớ và chỉ xử lý những phần cần thiết của bảng tính.
 
-4. **Aspose.Cells có tương thích với các ứng dụng đám mây không?**
-   - Hoàn toàn có thể tích hợp vào nhiều môi trường khác nhau, bao gồm cả dịch vụ đám mây.
+**Aspose.Cells có tương thích với các ứng dụng đám mây không?**  
+Hoàn toàn có thể tích hợp vào nhiều môi trường khác nhau, bao gồm cả dịch vụ đám mây.
 
-5. **Tôi có thể tìm thấy các tính năng nâng cao hơn của Aspose.Cells ở đâu?**
-   - Lặn sâu hơn vào [Tài liệu của Aspose](https://reference.aspose.com/cells/net/) để hiểu toàn diện về khả năng của nó.
+**Tôi có thể tìm thấy các tính năng nâng cao hơn của Aspose.Cells ở đâu?**  
+Lặn sâu hơn vào [Tài liệu của Aspose](https://reference.aspose.com/cells/net/) để hiểu toàn diện về khả năng của nó.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu tham khảo Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

@@ -152,16 +152,21 @@ Bây giờ bạn đã thành thạo việc triển khai định dạng Số th�
 Sẵn sàng thực hiện bước tiếp theo? Hãy thử triển khai các tính năng này vào dự án của bạn và xem chúng cải thiện việc xử lý dữ liệu như thế nào!
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Cells for Java được sử dụng để làm gì?**
-   - Đây là một thư viện mạnh mẽ để quản lý các tệp Excel, cho phép định dạng và thao tác phức tạp trực tiếp từ các ứng dụng Java.
-2. **Làm thế nào để tùy chỉnh định dạng số bằng Aspose.Cells?**
-   - Sử dụng `setCustom` phương pháp về kiểu ô để áp dụng các mẫu định dạng cụ thể giống Excel.
-3. **Tôi có thể lưu dữ liệu đã định dạng ở định dạng PDF bằng Aspose.Cells không?**
-   - Có, bằng cách lưu sổ làm việc với `SaveFormat.PDF`.
-4. **Một số vấn đề thường gặp khi sử dụng Aspose.Cells là gì?**
-   - Các vấn đề thường gặp bao gồm cấu hình phụ thuộc sai và cú pháp không chính xác trong các định dạng tùy chỉnh.
-5. **Tôi có thể tìm thêm thông tin về Aspose.Cells ở đâu?**
-   - Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/cells/java/) để có hướng dẫn toàn diện và tài liệu tham khảo API.
+
+**Aspose.Cells for Java được sử dụng để làm gì?**  
+Đây là một thư viện mạnh mẽ để quản lý các tệp Excel, cho phép định dạng và thao tác phức tạp trực tiếp từ các ứng dụng Java.
+
+**Làm thế nào để tùy chỉnh định dạng số bằng Aspose.Cells?**  
+Sử dụng `setCustom` phương pháp về kiểu ô để áp dụng các mẫu định dạng cụ thể giống Excel.
+
+**Tôi có thể lưu dữ liệu đã định dạng ở định dạng PDF bằng Aspose.Cells không?**  
+Có, bằng cách lưu sổ làm việc với `SaveFormat.PDF`.
+
+**Một số vấn đề thường gặp khi sử dụng Aspose.Cells là gì?**  
+Các vấn đề thường gặp bao gồm cấu hình phụ thuộc sai và cú pháp không chính xác trong các định dạng tùy chỉnh.
+
+**Tôi có thể tìm thêm thông tin về Aspose.Cells ở đâu?**  
+Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/cells/java/) để có hướng dẫn toàn diện và tài liệu tham khảo API.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/cells/java/)

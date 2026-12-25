@@ -177,16 +177,20 @@ Som nästa steg, överväg att utforska andra avancerade funktioner som erbjuds 
 
 ## FAQ-sektion
 
-1. **Hur hanterar jag stora Excel-filer med Aspose.Cells?**
-   - Överväg att använda strömmande API:er och bearbetning i batchar för bättre prestanda.
-2. **Kan jag bara ändra specifika kalkylblad?**
-   - Ja, få åtkomst till enskilda kalkylblad via deras index eller namn i arbetsbokens `Worksheets` samling.
-3. **Vad händer om jag stöter på licensproblem under utvecklingen?**
-   - Se till att din tillfälliga licens är korrekt konfigurerad och giltig under hela projektets testfas.
-4. **Kan Aspose.Cells hantera komplexa Excel-formler?**
-   - Absolut, den stöder ett brett utbud av formeltyper, inklusive anpassade funktioner.
-5. **Hur felsöker jag fel med ändringar i sidinställningar?**
-   - Verifiera att `PageSetup` objektet är inte null innan man försöker ändra dess egenskaper.
+**Hur hanterar jag stora Excel-filer med Aspose.Cells?**  
+Överväg att använda strömmande API:er och bearbetning i batchar för bättre prestanda.
+
+**Kan jag bara ändra specifika kalkylblad?**  
+Ja, få åtkomst till enskilda kalkylblad via deras index eller namn i arbetsbokens `Worksheets` samling.
+
+**Vad händer om jag stöter på licensproblem under utvecklingen?**  
+Se till att din tillfälliga licens är korrekt konfigurerad och giltig under hela projektets testfas.
+
+**Kan Aspose.Cells hantera komplexa Excel-formler?**  
+Absolut, den stöder ett brett utbud av formeltyper, inklusive anpassade funktioner.
+
+**Hur felsöker jag fel med ändringar i sidinställningar?**  
+Verifiera att `PageSetup` objektet är inte null innan man försöker ändra dess egenskaper.
 
 ## Resurser
 

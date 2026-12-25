@@ -134,16 +134,21 @@ In dieser Anleitung haben Sie gelernt, wie Sie Ihre Excel-Diagramme mit Aspose.C
 Sind Sie bereit, noch einen Schritt weiterzugehen? Experimentieren Sie mit verschiedenen Diagrammtypen und Anpassungen oder integrieren Sie diese Diagramme in einen größeren Anwendungs-Workflow!
 
 ## FAQ-Bereich
-1. **Wie installiere ich Aspose.Cells für .NET, wenn ich Visual Studio 2019 verwende?**
-   - Verwenden Sie den NuGet-Paket-Manager zum Suchen und Installieren `Aspose.Cells`.
-2. **Kann ich Aspose.Cells verwenden, ohne sofort eine Lizenz zu erwerben?**
-   - Ja, Sie können mit einer kostenlosen Testversion beginnen oder eine temporäre Lizenz anfordern.
-3. **Welche anderen Diagrammtypen werden von Aspose.Cells für .NET unterstützt?**
-   - Neben Säulendiagrammen unterstützt Aspose.Cells Kreis-, Linien-, Balken-, Flächendiagramme und mehr.
-4. **Wie stelle ich sicher, dass meine Diagramme in mit Aspose.Cells generierten Excel-Dateien professionell aussehen?**
-   - Passen Sie Farben an, verwenden Sie Gitternetzlinien und nutzen Sie Serienformatierungsoptionen für ein elegantes Erscheinungsbild.
-5. **Gibt es hinsichtlich der Datengröße oder -komplexität Einschränkungen bei der Verwendung von Aspose.Cells für .NET?**
-   - Obwohl Aspose.Cells große Datensätze effizient verarbeitet, sollten Sie bei der Arbeit mit sehr komplexen Diagrammen immer die Leistung überwachen.
+
+**Wie installiere ich Aspose.Cells für .NET, wenn ich Visual Studio 2019 verwende?**  
+Verwenden Sie den NuGet-Paket-Manager zum Suchen und Installieren `Aspose.Cells`.
+
+**Kann ich Aspose.Cells verwenden, ohne sofort eine Lizenz zu erwerben?**  
+Ja, Sie können mit einer kostenlosen Testversion beginnen oder eine temporäre Lizenz anfordern.
+
+**Welche anderen Diagrammtypen werden von Aspose.Cells für .NET unterstützt?**  
+Neben Säulendiagrammen unterstützt Aspose.Cells Kreis-, Linien-, Balken-, Flächendiagramme und mehr.
+
+**Wie stelle ich sicher, dass meine Diagramme in mit Aspose.Cells generierten Excel-Dateien professionell aussehen?**  
+Passen Sie Farben an, verwenden Sie Gitternetzlinien und nutzen Sie Serienformatierungsoptionen für ein elegantes Erscheinungsbild.
+
+**Gibt es hinsichtlich der Datengröße oder -komplexität Einschränkungen bei der Verwendung von Aspose.Cells für .NET?**  
+Obwohl Aspose.Cells große Datensätze effizient verarbeitet, sollten Sie bei der Arbeit mit sehr komplexen Diagrammen immer die Leistung überwachen.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/cells/net/)

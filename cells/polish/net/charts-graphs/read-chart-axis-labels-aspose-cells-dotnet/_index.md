@@ -137,16 +137,20 @@ Jeśli chcesz dowiedzieć się więcej, rozważ zapoznanie się z bardziej zaawa
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Cells dla .NET?**
-   - Biblioteka przeznaczona do programistycznego manipulowania plikami Excela w aplikacjach .NET.
-2. **Jak obsługiwać duże pliki Excela za pomocą Aspose.Cells?**
-   - Przetwarzaj dane w blokach i zadbaj o to, aby stosowane były praktyki efektywnego zarządzania pamięcią.
-3. **Czy mogę używać Aspose.Cells bez licencji w środowisku produkcyjnym?**
-   - Do użytku komercyjnego po zakończeniu okresu próbnego wymagana jest licencja tymczasowa lub zakupiona.
-4. **Co zrobić, jeśli indeks mojego wykresu nie istnieje?**
-   - Przed uzyskaniem dostępu do wykresu upewnij się, że kod sprawdza, czy wykres istnieje, aby uniknąć błędów w czasie wykonywania.
-5. **W jaki sposób mogę jeszcze bardziej dostosować etykiety osi?**
-   - Zapoznaj się z dokumentacją Aspose.Cells, aby poznać metody umożliwiające szczegółową personalizację elementów wykresu.
+**Czym jest Aspose.Cells dla .NET?**  
+Biblioteka przeznaczona do programistycznego manipulowania plikami Excela w aplikacjach .NET.
+
+**Jak obsługiwać duże pliki Excela za pomocą Aspose.Cells?**  
+Przetwarzaj dane w blokach i zadbaj o to, aby stosowane były praktyki efektywnego zarządzania pamięcią.
+
+**Czy mogę używać Aspose.Cells bez licencji w środowisku produkcyjnym?**  
+Do użytku komercyjnego po zakończeniu okresu próbnego wymagana jest licencja tymczasowa lub zakupiona.
+
+**Co zrobić, jeśli indeks mojego wykresu nie istnieje?**  
+Przed uzyskaniem dostępu do wykresu upewnij się, że kod sprawdza, czy wykres istnieje, aby uniknąć błędów w czasie wykonywania.
+
+**W jaki sposób mogę jeszcze bardziej dostosować etykiety osi?**  
+Zapoznaj się z dokumentacją Aspose.Cells, aby poznać metody umożliwiające szczegółową personalizację elementów wykresu.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/)

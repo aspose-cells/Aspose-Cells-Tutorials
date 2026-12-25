@@ -142,20 +142,20 @@ Prêt à passer à la vitesse supérieure en matière de génération de fichier
 
 ## Section FAQ
 
-1. **Puis-je utiliser Aspose.Cells gratuitement ?**  
-   Vous pouvez essayer un essai gratuit, mais les fonctionnalités complètes nécessitent une licence.
+**Puis-je utiliser Aspose.Cells gratuitement ?**  
+Vous pouvez essayer un essai gratuit, mais les fonctionnalités complètes nécessitent une licence.
 
-2. **Comment gérer efficacement de grands ensembles de données ?**  
-   Optimisez en gérant l’utilisation de la mémoire et en exploitant le traitement parallèle lorsque cela est possible.
+**Comment gérer efficacement de grands ensembles de données ?**  
+Optimisez en gérant l’utilisation de la mémoire et en exploitant le traitement parallèle lorsque cela est possible.
 
-3. **Est-il compatible avec toutes les versions de .NET ?**  
-   Oui, Aspose.Cells prend en charge .NET Framework et .NET Core.
+**Est-il compatible avec toutes les versions de .NET ?**  
+Oui, Aspose.Cells prend en charge .NET Framework et .NET Core.
 
-4. **Puis-je générer des graphiques dans des fichiers Excel à l’aide d’Aspose.Cells ?**  
-   Absolument ! Aspose.Cells offre une prise en charge robuste pour l'ajout de différents types de graphiques.
+**Puis-je générer des graphiques dans des fichiers Excel à l’aide d’Aspose.Cells ?**  
+Absolument ! Aspose.Cells offre une prise en charge robuste pour l'ajout de différents types de graphiques.
 
-5. **Que faire si mes chemins de fichiers sont incorrects lors de l'enregistrement ?**  
-   Vérifiez les répertoires source et de sortie dans votre code pour vous assurer qu'ils sont correctement définis.
+**Que faire si mes chemins de fichiers sont incorrects lors de l'enregistrement ?**  
+Vérifiez les répertoires source et de sortie dans votre code pour vous assurer qu'ils sont correctement définis.
 
 ## Ressources
 - [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/)

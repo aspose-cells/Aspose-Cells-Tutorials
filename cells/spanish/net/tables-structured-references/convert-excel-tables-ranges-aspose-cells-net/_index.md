@@ -128,20 +128,20 @@ Siguiendo esta guía, ha aprendido a convertir eficazmente una tabla de Excel en
 
 ## Sección de preguntas frecuentes
 
-1. **¿Puedo convertir varias tablas a la vez?**
-   - Sí, iterar a través de la `ListObjects` Recopilación y aplicación `ConvertToRange()` en cada mesa.
-   
-2. **¿Convertir una tabla a un rango afecta las fórmulas existentes?**
-   - Las fórmulas permanecen intactas a medida que se recalculan en función de la nueva estructura de rango.
+**¿Puedo convertir varias tablas a la vez?**  
+Sí, iterar a través de la `ListObjects` Recopilación y aplicación `ConvertToRange()` en cada mesa.
 
-3. **¿Cómo puedo manejar archivos grandes de Excel de manera eficiente con Aspose.Cells?**
-   - Utilice técnicas de procesamiento por lotes y de transmisión para administrar eficazmente el uso de la memoria.
+**¿Convertir una tabla a un rango afecta las fórmulas existentes?**  
+Las fórmulas permanecen intactas a medida que se recalculan en función de la nueva estructura de rango.
 
-4. **¿Es posible revertir un rango a una tabla usando Aspose.Cells?**
-   - Si bien no se admite directamente, puede recrear programáticamente la estructura de la tabla utilizando los métodos disponibles.
+**¿Cómo puedo manejar archivos grandes de Excel de manera eficiente con Aspose.Cells?**  
+Utilice técnicas de procesamiento por lotes y de transmisión para administrar eficazmente el uso de la memoria.
 
-5. **¿Cuáles son algunos problemas comunes al convertir tablas en rangos?**
-   - Asegúrese de que todos los datos de la tabla tengan el mismo formato antes de la conversión para evitar resultados inesperados.
+**¿Es posible revertir un rango a una tabla usando Aspose.Cells?**  
+Si bien no se admite directamente, puede recrear programáticamente la estructura de la tabla utilizando los métodos disponibles.
+
+**¿Cuáles son algunos problemas comunes al convertir tablas en rangos?**  
+Asegúrese de que todos los datos de la tabla tengan el mismo formato antes de la conversión para evitar resultados inesperados.
 
 ## Recursos
 

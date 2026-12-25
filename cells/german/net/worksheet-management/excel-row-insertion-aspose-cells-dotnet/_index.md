@@ -147,16 +147,20 @@ In dieser Anleitung haben Sie gelernt, wie Sie Excel-Dateien mit Aspose.Cells f�
 
 ## FAQ-Bereich
 
-1. **Wie verarbeite ich sehr große Excel-Dateien mit Aspose.Cells?**
-   - Verwenden Sie Streaming-APIs für die speichereffiziente Verarbeitung großer Datensätze.
-2. **Kann Aspose.Cells sowohl mit dem XLS- als auch mit dem XLSX-Format arbeiten?**
-   - Ja, es unterstützt mehrere Excel-Dateiformate, einschließlich .xls und .xlsx.
-3. **Fallen Kosten für die Verwendung von Aspose.Cells in der Produktion an?**
-   - Für den Produktionseinsatz ist eine kommerzielle Lizenz erforderlich, es ist jedoch eine kostenlose Testversion verfügbar.
-4. **Kann ich Diagramme mit Aspose.Cells bearbeiten?**
-   - Absolut! Die Bibliothek bietet umfassende Möglichkeiten zur Diagrammbearbeitung.
-5. **Was passiert, wenn beim Einfügen von Zeilen Fehler auftreten?**
-   - Stellen Sie sicher, dass die Datei nicht beschädigt ist und dass Sie über ausreichende Berechtigungen zum Ändern verfügen.
+**Wie verarbeite ich sehr große Excel-Dateien mit Aspose.Cells?**  
+Verwenden Sie Streaming-APIs für die speichereffiziente Verarbeitung großer Datensätze.
+
+**Kann Aspose.Cells sowohl mit dem XLS- als auch mit dem XLSX-Format arbeiten?**  
+Ja, es unterstützt mehrere Excel-Dateiformate, einschließlich .xls und .xlsx.
+
+**Fallen Kosten für die Verwendung von Aspose.Cells in der Produktion an?**  
+Für den Produktionseinsatz ist eine kommerzielle Lizenz erforderlich, es ist jedoch eine kostenlose Testversion verfügbar.
+
+**Kann ich Diagramme mit Aspose.Cells bearbeiten?**  
+Absolut! Die Bibliothek bietet umfassende Möglichkeiten zur Diagrammbearbeitung.
+
+**Was passiert, wenn beim Einfügen von Zeilen Fehler auftreten?**  
+Stellen Sie sicher, dass die Datei nicht beschädigt ist und dass Sie über ausreichende Berechtigungen zum Ändern verfügen.
 
 ## Ressourcen
 

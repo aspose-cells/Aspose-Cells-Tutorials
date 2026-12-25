@@ -108,16 +108,21 @@ Ten samouczek pokazał Ci, jak używać Aspose.Cells dla .NET do stylizowania ta
 - Poznaj inne funkcje, takie jak wykresy i tabele przestawne.
 
 ## Sekcja FAQ
-1. **Jak zmienić style tabeli dla wielu komórek?**
-   - Za pomocą pętli możesz iterować po żądanym zakresie komórek i programowo stosować style.
-2. **Czy mogę używać Aspose.Cells bez zakupu licencji?**
-   - Tak, możesz wypróbować jego funkcje korzystając z tymczasowej licencji próbnej.
-3. **Jakie formaty plików są obsługiwane przez Aspose.Cells w ramach konwersji?**
-   - Obsługuje formaty Excela, takie jak XLSX, XLS i CSV.
-4. **Jak wydajnie obsługiwać duże zbiory danych w Aspose.Cells?**
-   - Wykorzystuj techniki zarządzania pamięcią i optymalizuj logikę przetwarzania danych.
-5. **Gdzie mogę znaleźć więcej materiałów na temat Aspose.Cells?**
-   - Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/cells/net/) aby uzyskać kompleksowe przewodniki i przykłady.
+
+**Jak zmienić style tabeli dla wielu komórek?**  
+Za pomocą pętli możesz iterować po żądanym zakresie komórek i programowo stosować style.
+
+**Czy mogę używać Aspose.Cells bez zakupu licencji?**  
+Tak, możesz wypróbować jego funkcje korzystając z tymczasowej licencji próbnej.
+
+**Jakie formaty plików są obsługiwane przez Aspose.Cells w ramach konwersji?**  
+Obsługuje formaty Excela, takie jak XLSX, XLS i CSV.
+
+**Jak wydajnie obsługiwać duże zbiory danych w Aspose.Cells?**  
+Wykorzystuj techniki zarządzania pamięcią i optymalizuj logikę przetwarzania danych.
+
+**Gdzie mogę znaleźć więcej materiałów na temat Aspose.Cells?**  
+Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/cells/net/) aby uzyskać kompleksowe przewodniki i przykłady.
 
 ## Zasoby
 - Dokumentacja: [Aspose.Cells .NET Dokumentacja](https://reference.aspose.com/cells/net/)

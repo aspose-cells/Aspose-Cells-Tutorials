@@ -154,16 +154,21 @@ In deze tutorial hebben we de stappen doorlopen voor het groeperen en verbergen 
 **Volgende stappen:** Experimenteer met verschillende groeperingen of integreer deze functies in uw bestaande Java-toepassingen.
 
 ## FAQ-sectie
-1. **Wat is het doel van het groeperen van rijen/kolommen?**
-   - Door groeperen worden gegevens georganiseerd, zodat ze beter leesbaar zijn en beter kunnen worden geanalyseerd.
-2. **Kan ik rijen degroeperen nadat ze zijn gegroepeerd?**
-   - Ja, je kunt gebruiken `cells.ungroupRows()` of `cells.ungroupColumns()` om de groepering om te draaien.
-3. **Wat gebeurt er als ik probeer om niet-aangrenzende rijen/kolommen te groeperen?**
-   - Groepering is alleen van toepassing op aaneengesloten bereiken. Als u probeert om niet-aangrenzende bereiken te groeperen, resulteert dit in een fout.
-4. **Hoe kan ik ervoor zorgen dat mijn licentie correct is ingesteld voor Aspose.Cells?**
-   - Volg de instructies op de Aspose-website om uw licentiebestand correct te downloaden en toe te passen.
-5. **Is het mogelijk om rijen/kolommen in meerdere werkbladen te groeperen?**
-   - U kunt itereren over meerdere werkbladen, maar de groepering gebeurt per werkbladinstantie.
+
+**Wat is het doel van het groeperen van rijen/kolommen?**  
+Door groeperen worden gegevens georganiseerd, zodat ze beter leesbaar zijn en beter kunnen worden geanalyseerd.
+
+**Kan ik rijen degroeperen nadat ze zijn gegroepeerd?**  
+Ja, je kunt gebruiken `cells.ungroupRows()` of `cells.ungroupColumns()` om de groepering om te draaien.
+
+**Wat gebeurt er als ik probeer om niet-aangrenzende rijen/kolommen te groeperen?**  
+Groepering is alleen van toepassing op aaneengesloten bereiken. Als u probeert om niet-aangrenzende bereiken te groeperen, resulteert dit in een fout.
+
+**Hoe kan ik ervoor zorgen dat mijn licentie correct is ingesteld voor Aspose.Cells?**  
+Volg de instructies op de Aspose-website om uw licentiebestand correct te downloaden en toe te passen.
+
+**Is het mogelijk om rijen/kolommen in meerdere werkbladen te groeperen?**  
+U kunt itereren over meerdere werkbladen, maar de groepering gebeurt per werkbladinstantie.
 
 ## Bronnen
 - [Aspose.Cells Java-documentatie](https://reference.aspose.com/cells/java/)

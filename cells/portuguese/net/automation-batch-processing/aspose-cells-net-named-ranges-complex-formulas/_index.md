@@ -140,20 +140,20 @@ Os próximos passos incluem explorar mais recursos do Aspose.Cells, como criaç�
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.Cells para .NET?**  
-   Uma biblioteca que permite aos desenvolvedores criar, manipular e converter arquivos do Excel programaticamente em aplicativos .NET.
+**O que é Aspose.Cells para .NET?**  
+Uma biblioteca que permite aos desenvolvedores criar, manipular e converter arquivos do Excel programaticamente em aplicativos .NET.
 
-2. **Posso usar Aspose.Cells com projetos ASP.NET?**  
-   Sim, ele se integra perfeitamente com aplicativos .NET baseados na web.
+**Posso usar Aspose.Cells com projetos ASP.NET?**  
+Sim, ele se integra perfeitamente com aplicativos .NET baseados na web.
 
-3. **Como intervalos nomeados melhoram o gerenciamento de dados?**  
-   Eles fornecem uma maneira de referenciar células específicas ou intervalos de células pelo nome, tornando as fórmulas mais fáceis de ler e gerenciar.
+**Como intervalos nomeados melhoram o gerenciamento de dados?**  
+Eles fornecem uma maneira de referenciar células específicas ou intervalos de células pelo nome, tornando as fórmulas mais fáceis de ler e gerenciar.
 
-4. **Quais são os benefícios de usar fórmulas complexas em pastas de trabalho do Excel?**  
-   Fórmulas complexas permitem cálculos avançados e automação em planilhas, reduzindo erros manuais e aumentando a eficiência.
+**Quais são os benefícios de usar fórmulas complexas em pastas de trabalho do Excel?**  
+Fórmulas complexas permitem cálculos avançados e automação em planilhas, reduzindo erros manuais e aumentando a eficiência.
 
-5. **Onde posso encontrar mais informações sobre o Aspose.Cells para .NET?**  
-   Visite o [Documentação Aspose](https://reference.aspose.com/cells/net/) para guias e recursos detalhados.
+**Onde posso encontrar mais informações sobre o Aspose.Cells para .NET?**  
+Visite o [Documentação Aspose](https://reference.aspose.com/cells/net/) para guias e recursos detalhados.
 
 ## Recursos
 

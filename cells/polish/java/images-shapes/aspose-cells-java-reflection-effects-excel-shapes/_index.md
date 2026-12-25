@@ -159,16 +159,21 @@ Udało Ci się nauczyć, jak implementować efekty odbicia w kształtach Excela 
 Spróbuj zastosować to rozwiązanie w swoim kolejnym projekcie i zobacz, jak podniesie ono jakość Twoich plików Excel!
 
 ## Sekcja FAQ
-1. **Czy mogę zastosować wiele efektów odbicia do jednego kształtu?**
-   - Tak, możesz modyfikować ten sam kształt, używając różnych ustawień, jeśli zajdzie taka potrzeba.
-2. **Jakie są ograniczenia stosowania Aspose.Cells w Javie?**
-   - Mimo że Aspose.Cells jest bardzo rozbudowany, może wymagać licencji w celu uzyskania pełnej funkcjonalności i obsługi zaawansowanych funkcji.
-3. **Jak radzić sobie z błędami w kodzie odbicia?**
-   - Użyj bloków try-catch do zarządzania wyjątkami i upewnij się, że ścieżki plików oraz indeksy są poprawne.
-4. **Czy można zautomatyzować stosowanie efektów odbicia do wielu kształtów?**
-   - Tak, można przeglądać zbiory kształtów i stosować ustawienia programowo.
-5. **Gdzie mogę znaleźć więcej przykładów dla Aspose.Cells?**
-   - Badać [Dokumentacja Aspose](https://reference.aspose.com/cells/java/) oraz fora społecznościowe, na których można znaleźć dodatkowe zasoby i wsparcie.
+
+**Czy mogę zastosować wiele efektów odbicia do jednego kształtu?**  
+Tak, możesz modyfikować ten sam kształt, używając różnych ustawień, jeśli zajdzie taka potrzeba.
+
+**Jakie są ograniczenia stosowania Aspose.Cells w Javie?**  
+Mimo że Aspose.Cells jest bardzo rozbudowany, może wymagać licencji w celu uzyskania pełnej funkcjonalności i obsługi zaawansowanych funkcji.
+
+**Jak radzić sobie z błędami w kodzie odbicia?**  
+Użyj bloków try-catch do zarządzania wyjątkami i upewnij się, że ścieżki plików oraz indeksy są poprawne.
+
+**Czy można zautomatyzować stosowanie efektów odbicia do wielu kształtów?**  
+Tak, można przeglądać zbiory kształtów i stosować ustawienia programowo.
+
+**Gdzie mogę znaleźć więcej przykładów dla Aspose.Cells?**  
+Badać [Dokumentacja Aspose](https://reference.aspose.com/cells/java/) oraz fora społecznościowe, na których można znaleźć dodatkowe zasoby i wsparcie.
 
 ## Zasoby
 - **Dokumentacja:** [Dokumentacja Aspose.Cells dla Java](https://reference.aspose.com/cells/java/)

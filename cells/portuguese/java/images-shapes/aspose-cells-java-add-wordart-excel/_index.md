@@ -133,16 +133,21 @@ Para garantir o desempenho ideal ao trabalhar com Aspose.Cells:
 Seguindo este tutorial, você aprendeu a adicionar texto WordArt a arquivos Excel usando o Aspose.Cells para Java. Este recurso pode melhorar significativamente o apelo visual das suas planilhas, tornando-as mais envolventes e informativas. Para explorar mais a fundo o que o Aspose.Cells tem a oferecer, considere consultar sua documentação completa.
 
 ## Seção de perguntas frequentes
-1. **Como altero o tamanho da fonte no WordArt?**
-   - Atualmente, os estilos predefinidos determinam o estilo; fontes personalizadas exigem ajustes manuais usando propriedades de forma.
-2. **Posso integrar o Aspose.Cells com outros sistemas?**
-   - Sim! O Aspose.Cells pode ser integrado a vários aplicativos Java e pipelines de processamento de dados.
-3. **E se meu arquivo do Excel contiver macros? Elas funcionarão depois de adicionar WordArt?**
-   - As macros não são afetadas pela adição de elementos do WordArt, garantindo funcionalidade total.
-4. **Existe um limite para o número de formas que posso adicionar a uma planilha do Excel?**
-   - Não há limite explícito, mas o desempenho pode diminuir com formas excessivamente complexas.
-5. **Posso usar o Aspose.Cells gratuitamente para fins comerciais?**
-   - Uma avaliação gratuita está disponível, mas para uso comercial, você precisará adquirir uma licença.
+
+**Como altero o tamanho da fonte no WordArt?**  
+Atualmente, os estilos predefinidos determinam o estilo; fontes personalizadas exigem ajustes manuais usando propriedades de forma.
+
+**Posso integrar o Aspose.Cells com outros sistemas?**  
+Sim! O Aspose.Cells pode ser integrado a vários aplicativos Java e pipelines de processamento de dados.
+
+**E se meu arquivo do Excel contiver macros? Elas funcionarão depois de adicionar WordArt?**  
+As macros não são afetadas pela adição de elementos do WordArt, garantindo funcionalidade total.
+
+**Existe um limite para o número de formas que posso adicionar a uma planilha do Excel?**  
+Não há limite explícito, mas o desempenho pode diminuir com formas excessivamente complexas.
+
+**Posso usar o Aspose.Cells gratuitamente para fins comerciais?**  
+Uma avaliação gratuita está disponível, mas para uso comercial, você precisará adquirir uma licença.
 
 ## Recursos
 - [Documentação do Aspose.Cells](https://reference.aspose.com/cells/java/)

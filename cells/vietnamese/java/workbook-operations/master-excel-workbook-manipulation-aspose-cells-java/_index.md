@@ -228,5 +228,5 @@ Trong hướng dẫn này, chúng tôi đã khám phá những điều cần thi
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để cài đặt Aspose.Cells cho Java?**
-   - Sử dụng Maven hoặc Gradle để đưa trực tiếp từ kho lưu trữ vào dự án của bạn.
+**Làm thế nào để cài đặt Aspose.Cells cho Java?**  
+Sử dụng Maven hoặc Gradle để đưa trực tiếp từ kho lưu trữ vào dự án của bạn.

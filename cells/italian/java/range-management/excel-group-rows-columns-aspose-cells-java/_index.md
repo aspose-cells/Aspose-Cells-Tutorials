@@ -175,16 +175,20 @@ Ora hai le competenze per raggruppare righe e colonne, nonché per configurare l
 
 ## Sezione FAQ
 
-1. **Come faccio a installare Aspose.Cells per Java?**
-   - Utilizzare Maven o Gradle per aggiungere la dipendenza come mostrato nella sezione di configurazione sopra.
-2. **Posso usare Aspose.Cells senza licenza?**
-   - Sì, ma con limitazioni. Ottieni una licenza temporanea per l'accesso completo.
-3. **Cosa succede se le mie righe/colonne raggruppate non vengono visualizzate nascoste per impostazione predefinita?**
-   - Assicurare il `hidden` il parametro è impostato su true quando si chiama `groupRows()` O `groupColumns()`.
-4. **Come posso gestire in modo efficiente file Excel di grandi dimensioni?**
-   - Utilizza flussi e ottimizza il codice per l'utilizzo della memoria come descritto nella sezione sulle prestazioni.
-5. **Dove posso trovare supporto se riscontro problemi?**
-   - Visita Aspose [forum di supporto](https://forum.aspose.com/c/cells/9) per ricevere assistenza dalla loro comunità e dagli esperti.
+**Come faccio a installare Aspose.Cells per Java?**  
+Utilizzare Maven o Gradle per aggiungere la dipendenza come mostrato nella sezione di configurazione sopra.
+
+**Posso usare Aspose.Cells senza licenza?**  
+Sì, ma con limitazioni. Ottieni una licenza temporanea per l'accesso completo.
+
+**Cosa succede se le mie righe/colonne raggruppate non vengono visualizzate nascoste per impostazione predefinita?**  
+Assicurare il `hidden` il parametro è impostato su true quando si chiama `groupRows()` O `groupColumns()`.
+
+**Come posso gestire in modo efficiente file Excel di grandi dimensioni?**  
+Utilizza flussi e ottimizza il codice per l'utilizzo della memoria come descritto nella sezione sulle prestazioni.
+
+**Dove posso trovare supporto se riscontro problemi?**  
+Visita Aspose [forum di supporto](https://forum.aspose.com/c/cells/9) per ricevere assistenza dalla loro comunità e dagli esperti.
 
 ## Risorse
 - **Documentazione**: [Documentazione Java di Aspose.Cells](https://reference.aspose.com/cells/java/)

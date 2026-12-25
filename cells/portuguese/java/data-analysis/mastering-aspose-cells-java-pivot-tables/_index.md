@@ -170,16 +170,21 @@ Agora você já explorou como carregar, atualizar, classificar, ocultar linhas e
 Pronto para experimentar? Implemente estas soluções e assuma o controle do seu gerenciamento de dados do Excel!
 
 ## Seção de perguntas frequentes
-1. **Para que é usado o Aspose.Cells Java?**
-   - É uma biblioteca para gerenciar arquivos do Excel programaticamente, ideal para automatizar tarefas de dados.
-2. **Como lidar com grandes conjuntos de dados com o Aspose.Cells?**
-   - Otimize limpando dados não utilizados e configurando as definições de memória da JVM.
-3. **Posso usar Aspose.Cells em ambientes não Java?**
-   - Está disponível para .NET e outras plataformas; no entanto, este tutorial se concentra em Java.
-4. **O que devo fazer se minha tabela dinâmica não for atualizada corretamente?**
-   - Certifique-se de que seus dados de origem estejam atualizados e verifique as configurações de conexão da tabela dinâmica.
-5. **Como posso personalizar ainda mais a classificação da tabela dinâmica?**
-   - Explorar `PivotField` métodos para definir campos específicos e ordens de classificação com base em suas necessidades.
+
+**Para que é usado o Aspose.Cells Java?**  
+É uma biblioteca para gerenciar arquivos do Excel programaticamente, ideal para automatizar tarefas de dados.
+
+**Como lidar com grandes conjuntos de dados com o Aspose.Cells?**  
+Otimize limpando dados não utilizados e configurando as definições de memória da JVM.
+
+**Posso usar Aspose.Cells em ambientes não Java?**  
+Está disponível para .NET e outras plataformas; no entanto, este tutorial se concentra em Java.
+
+**O que devo fazer se minha tabela dinâmica não for atualizada corretamente?**  
+Certifique-se de que seus dados de origem estejam atualizados e verifique as configurações de conexão da tabela dinâmica.
+
+**Como posso personalizar ainda mais a classificação da tabela dinâmica?**  
+Explorar `PivotField` métodos para definir campos específicos e ordens de classificação com base em suas necessidades.
 
 ## Recursos
 - **Documentação:** Acesse guias detalhados em [Referência de Aspose](https://reference.aspose.com/cells/java/).

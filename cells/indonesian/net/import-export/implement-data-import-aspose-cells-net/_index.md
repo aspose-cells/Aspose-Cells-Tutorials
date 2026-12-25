@@ -174,20 +174,20 @@ Siap menerapkan solusi ini? Cobalah di proyek Anda berikutnya!
 
 ## GYIK szekció
 
-1. **Bagaimana cara menginstal Aspose.Cells untuk .NET di komputer saya?**
-   - Gunakan perintah CLI atau Package Manager yang disediakan untuk menambahkan Aspose.Cells ke dependensi proyek Anda.
+**Bagaimana cara menginstal Aspose.Cells untuk .NET di komputer saya?**  
+Gunakan perintah CLI atau Package Manager yang disediakan untuk menambahkan Aspose.Cells ke dependensi proyek Anda.
 
-2. **Bisakah saya menggunakan metode ini dengan kumpulan data besar?**
-   - Ya, tetapi pertimbangkan pengoptimalan kinerja seperti metode batching dan async agar operasi lebih lancar.
+**Bisakah saya menggunakan metode ini dengan kumpulan data besar?**  
+Ya, tetapi pertimbangkan pengoptimalan kinerja seperti metode batching dan async agar operasi lebih lancar.
 
-3. **Mi az `ImportTableOptions` digunakan dalam Aspose.Cells?**
-   - Memungkinkan Anda menyesuaikan cara data dari DataTable diimpor ke Excel, seperti memperlihatkan nama bidang atau memilih kolom tertentu.
+**Mi az `ImportTableOptions` digunakan dalam Aspose.Cells?**  
+Memungkinkan Anda menyesuaikan cara data dari DataTable diimpor ke Excel, seperti memperlihatkan nama bidang atau memilih kolom tertentu.
 
-4. **Apakah mungkin untuk menyimpan buku kerja dalam format selain `.xls`?**
-   - Tentu saja! Anda dapat menyimpan buku kerja Anda dalam berbagai format seperti `.xlsx`, `.csv`, dll., dengan mengubah ekstensi file di `Save` módszer.
+**Apakah mungkin untuk menyimpan buku kerja dalam format selain `.xls`?**  
+Tentu saja! Anda dapat menyimpan buku kerja Anda dalam berbagai format seperti `.xlsx`, `.csv`, dll., dengan mengubah ekstensi file di `Save` módszer.
 
-5. **Apa yang harus saya lakukan jika direktori tidak ada saat mencoba menyimpan buku kerja saya?**
-   - Gunakan metode Directory.Exists dan Directory.CreateDirectory untuk memastikan jalur keluaran ada sebelum menyimpan berkas Anda.
+**Apa yang harus saya lakukan jika direktori tidak ada saat mencoba menyimpan buku kerja saya?**  
+Gunakan metode Directory.Exists dan Directory.CreateDirectory untuk memastikan jalur keluaran ada sebelum menyimpan berkas Anda.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

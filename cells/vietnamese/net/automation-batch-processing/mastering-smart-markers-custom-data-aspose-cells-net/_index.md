@@ -172,16 +172,20 @@ Bạn đã thành thạo sử dụng các điểm đánh dấu thông minh với
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để khắc phục lỗi đánh dấu thông minh?**
-   - Kiểm tra lỗi đánh máy trong tên điểm đánh dấu và đảm bảo tất cả các trường dữ liệu được ánh xạ chính xác.
-2. **Tôi có thể sử dụng các nguồn dữ liệu khác với điểm đánh dấu thông minh không?**
-   - Có, hãy áp dụng cách tiếp cận này để làm việc với mảng, cơ sở dữ liệu hoặc API web.
-3. **Có giới hạn số lượng bút thông minh cho mỗi bài tập không?**
-   - Giới hạn thực tế phụ thuộc vào tài nguyên hệ thống; Aspose.Cells xử lý các tập dữ liệu lớn một cách hiệu quả.
-4. **Tôi phải làm sao nếu cần tạo báo cáo ở định dạng PDF thay vì Excel?**
-   - Aspose.Cells hỗ trợ lưu tài liệu ở nhiều định dạng khác nhau, bao gồm PDF. Tham khảo tài liệu để biết các tùy chọn chuyển đổi.
-5. **Làm thế nào tôi có thể nâng cao hơn nữa khả năng tùy chỉnh báo cáo bằng Aspose.Cells?**
-   - Khám phá các tính năng như định dạng có điều kiện, công thức và tích hợp biểu đồ để làm phong phú thêm báo cáo của bạn.
+**Làm thế nào để khắc phục lỗi đánh dấu thông minh?**  
+Kiểm tra lỗi đánh máy trong tên điểm đánh dấu và đảm bảo tất cả các trường dữ liệu được ánh xạ chính xác.
+
+**Tôi có thể sử dụng các nguồn dữ liệu khác với điểm đánh dấu thông minh không?**  
+Có, hãy áp dụng cách tiếp cận này để làm việc với mảng, cơ sở dữ liệu hoặc API web.
+
+**Có giới hạn số lượng bút thông minh cho mỗi bài tập không?**  
+Giới hạn thực tế phụ thuộc vào tài nguyên hệ thống; Aspose.Cells xử lý các tập dữ liệu lớn một cách hiệu quả.
+
+**Tôi phải làm sao nếu cần tạo báo cáo ở định dạng PDF thay vì Excel?**  
+Aspose.Cells hỗ trợ lưu tài liệu ở nhiều định dạng khác nhau, bao gồm PDF. Tham khảo tài liệu để biết các tùy chọn chuyển đổi.
+
+**Làm thế nào tôi có thể nâng cao hơn nữa khả năng tùy chỉnh báo cáo bằng Aspose.Cells?**  
+Khám phá các tính năng như định dạng có điều kiện, công thức và tích hợp biểu đồ để làm phong phú thêm báo cáo của bạn.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/cells/net/)

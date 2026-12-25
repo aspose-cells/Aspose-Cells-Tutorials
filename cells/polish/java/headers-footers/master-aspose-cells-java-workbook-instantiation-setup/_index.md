@@ -180,16 +180,21 @@ tym samouczku nauczyłeś się, jak utworzyć nowy skoroszyt programu Excel i do
 Aby jeszcze bardziej rozwinąć swoje umiejętności, rozważ zapoznanie się z dodatkowymi funkcjami biblioteki Aspose.Cells, takimi jak obliczanie formuł lub tworzenie wykresów.
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.Cells?**
-   - Solidna biblioteka Java do zaawansowanej obsługi arkuszy kalkulacyjnych, zaprojektowana do programowej pracy z plikami Excel.
-2. **Jak obsługiwać duże zbiory danych w Aspose.Cells?**
-   - Aby uzyskać optymalną wydajność, należy korzystać z buforowania arkuszy kalkulacyjnych i technik optymalizacji pamięci udostępnianych przez bibliotekę.
-3. **Czy mogę modyfikować istniejące pliki Excela za pomocą Aspose.Cells dla Java?**
-   - Tak, można otwierać i edytować istniejące skoroszyty, co czyni je wszechstronnymi w zadaniach tworzenia i modyfikowania.
-4. **Co zrobić, jeśli napotkam ograniczenia oceny w Aspose.Cells?**
-   - Złóż wniosek o tymczasową licencję, aby móc korzystać ze wszystkich funkcji bez ograniczeń podczas fazy testowej.
-5. **Gdzie mogę znaleźć więcej dokumentacji na temat Aspose.Cells dla Java?**
-   - Odwiedzać [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/java/) aby uzyskać kompleksowe przewodniki i przykłady.
+
+**Czym jest Aspose.Cells?**  
+Solidna biblioteka Java do zaawansowanej obsługi arkuszy kalkulacyjnych, zaprojektowana do programowej pracy z plikami Excel.
+
+**Jak obsługiwać duże zbiory danych w Aspose.Cells?**  
+Aby uzyskać optymalną wydajność, należy korzystać z buforowania arkuszy kalkulacyjnych i technik optymalizacji pamięci udostępnianych przez bibliotekę.
+
+**Czy mogę modyfikować istniejące pliki Excela za pomocą Aspose.Cells dla Java?**  
+Tak, można otwierać i edytować istniejące skoroszyty, co czyni je wszechstronnymi w zadaniach tworzenia i modyfikowania.
+
+**Co zrobić, jeśli napotkam ograniczenia oceny w Aspose.Cells?**  
+Złóż wniosek o tymczasową licencję, aby móc korzystać ze wszystkich funkcji bez ograniczeń podczas fazy testowej.
+
+**Gdzie mogę znaleźć więcej dokumentacji na temat Aspose.Cells dla Java?**  
+Odwiedzać [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/java/) aby uzyskać kompleksowe przewodniki i przykłady.
 
 ## Zasoby
 - **Dokumentacja:** Przeglądaj szczegółowe przewodniki na stronie [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/java/).

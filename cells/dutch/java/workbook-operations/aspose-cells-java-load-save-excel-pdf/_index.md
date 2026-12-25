@@ -126,16 +126,21 @@ In deze tutorial heb je geleerd hoe je Excel-werkmappen efficiënt laadt, grafie
 De volgende stappen zijn het verkennen van geavanceerdere functies van Aspose.Cells of het integreren van deze oplossing in grotere toepassingen.
 
 ## FAQ-sectie
-1. **Wat moet ik doen als ik de foutmelding 'bestand niet gevonden' krijg?**
-   - Zorg ervoor dat de bestandspaden in `dataDir` En `outDir` correct zijn ingesteld.
-2. **Hoe kan ik specifieke bladen als PDF opslaan?**
-   - Gebruik maken `Workbook.save(String fileName, int[] sheetIndexes, PdfSaveOptions opts)` om bladindexen te specificeren.
-3. **Is er een manier om andere filters toe te passen dan grafieken uit te sluiten?**
-   - Ja, wijzig de `LoadFilter` opties om verschillende werkmapcomponenten uit te sluiten of op te nemen.
-4. **Kan ik Aspose.Cells voor Java gebruiken in commerciële projecten?**
-   - Absoluut! U kunt bij Aspose een licentie kopen die past bij de behoeften van uw project.
-5. **Hoe werk ik efficiënt met grote werkmappen?**
-   - Overweeg het gebruik van streaming-API's en stel geschikte laadopties in om het geheugengebruik effectief te beheren.
+
+**Wat moet ik doen als ik de foutmelding 'bestand niet gevonden' krijg?**  
+Zorg ervoor dat de bestandspaden in `dataDir` En `outDir` correct zijn ingesteld.
+
+**Hoe kan ik specifieke bladen als PDF opslaan?**  
+Gebruik maken `Workbook.save(String fileName, int[] sheetIndexes, PdfSaveOptions opts)` om bladindexen te specificeren.
+
+**Is er een manier om andere filters toe te passen dan grafieken uit te sluiten?**  
+Ja, wijzig de `LoadFilter` opties om verschillende werkmapcomponenten uit te sluiten of op te nemen.
+
+**Kan ik Aspose.Cells voor Java gebruiken in commerciële projecten?**  
+Absoluut! U kunt bij Aspose een licentie kopen die past bij de behoeften van uw project.
+
+**Hoe werk ik efficiënt met grote werkmappen?**  
+Overweeg het gebruik van streaming-API's en stel geschikte laadopties in om het geheugengebruik effectief te beheren.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/cells/java/)

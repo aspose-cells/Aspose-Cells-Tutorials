@@ -146,16 +146,21 @@ Postępując zgodnie z tym przewodnikiem, możesz skutecznie renderować arkusze
 Kolejne kroki mogą obejmować integrację tych funkcji z większymi aplikacjami lub automatyzację procesów generowania obrazów.
 
 ## Sekcja FAQ
-1. **Jak radzić sobie z dużymi plikami Excela podczas renderowania obrazów?**
-   - Aby skutecznie zarządzać wykorzystaniem pamięci, warto rozważyć przetwarzanie arkuszy osobno.
-2. **Czy mogę renderować określone komórki zamiast całego arkusza?**
-   - Tak, możesz określić zakresy komórek za pomocą `SheetRender` opcje uzyskania bardziej ukierunkowanych wyników.
-3. **Jakie formaty obrazów są obsługiwane przez Aspose.Cells?**
-   - Formaty takie jak PNG, JPEG i BMP są powszechnie używane; pełną listę można znaleźć w dokumentacji.
-4. **Jak rozwiązywać problemy z renderowaniem?**
-   - Sprawdź ścieżki plików, upewnij się, że skoroszyt został prawidłowo załadowany i zweryfikuj opcje renderowania.
-5. **Czy można zautomatyzować ten proces w trybie wsadowym?**
-   - Tak, poprzez napisanie skryptu logicznego i wykorzystanie możliwości automatyzacji zadań .NET.
+
+**Jak radzić sobie z dużymi plikami Excela podczas renderowania obrazów?**  
+Aby skutecznie zarządzać wykorzystaniem pamięci, warto rozważyć przetwarzanie arkuszy osobno.
+
+**Czy mogę renderować określone komórki zamiast całego arkusza?**  
+Tak, możesz określić zakresy komórek za pomocą `SheetRender` opcje uzyskania bardziej ukierunkowanych wyników.
+
+**Jakie formaty obrazów są obsługiwane przez Aspose.Cells?**  
+Formaty takie jak PNG, JPEG i BMP są powszechnie używane; pełną listę można znaleźć w dokumentacji.
+
+**Jak rozwiązywać problemy z renderowaniem?**  
+Sprawdź ścieżki plików, upewnij się, że skoroszyt został prawidłowo załadowany i zweryfikuj opcje renderowania.
+
+**Czy można zautomatyzować ten proces w trybie wsadowym?**  
+Tak, poprzez napisanie skryptu logicznego i wykorzystanie możliwości automatyzacji zadań .NET.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/)

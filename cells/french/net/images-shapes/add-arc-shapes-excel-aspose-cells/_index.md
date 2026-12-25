@@ -161,20 +161,20 @@ Pour une exploration plus approfondie, envisagez d’intégrer cette fonctionnal
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Cells ?**
-   - Une bibliothèque puissante pour gérer les fichiers Excel par programmation dans les environnements .NET.
+**Qu'est-ce qu'Aspose.Cells ?**  
+Une bibliothèque puissante pour gérer les fichiers Excel par programmation dans les environnements .NET.
 
-2. **Puis-je ajouter d’autres formes en plus des arcs ?**
-   - Oui, `Aspose.Cells` prend en charge une large gamme de formes, notamment des rectangles, des cercles, etc.
+**Puis-je ajouter d’autres formes en plus des arcs ?**  
+Oui, `Aspose.Cells` prend en charge une large gamme de formes, notamment des rectangles, des cercles, etc.
 
-3. **Comment gérer de grands ensembles de données avec Aspose.Cells ?**
-   - Utilisez des techniques de gestion de la mémoire telles que la suppression d’objets et la diffusion en continu pour améliorer les performances.
+**Comment gérer de grands ensembles de données avec Aspose.Cells ?**  
+Utilisez des techniques de gestion de la mémoire telles que la suppression d’objets et la diffusion en continu pour améliorer les performances.
 
-4. **Cette méthode peut-elle être utilisée pour les fichiers Excel dans le stockage cloud ?**
-   - Oui, mais vous aurez besoin d’une configuration supplémentaire pour accéder aux API de stockage cloud.
+**Cette méthode peut-elle être utilisée pour les fichiers Excel dans le stockage cloud ?**  
+Oui, mais vous aurez besoin d’une configuration supplémentaire pour accéder aux API de stockage cloud.
 
-5. **Quels sont les avantages de l’utilisation d’Aspose.Cells par rapport à l’interopérabilité native d’Excel ?**
-   - Fiabilité accrue dans différents environnements et dépendance réduite aux installations Microsoft Office.
+**Quels sont les avantages de l’utilisation d’Aspose.Cells par rapport à l’interopérabilité native d’Excel ?**  
+Fiabilité accrue dans différents environnements et dépendance réduite aux installations Microsoft Office.
 
 ## Ressources
 

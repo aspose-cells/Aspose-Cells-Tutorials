@@ -162,20 +162,20 @@ wb.Save(outputDir + "outputCreateSlicerToPivotTable.xlsb", SaveFormat.Xlsb);
 
 ## 常见问题解答部分
 
-1. **Excel 中的切片器是什么？**
-   - 切片器提供了一种交互式的方式来过滤数据透视表中的数据，使用户能够快速直观地对数据集进行分段。
+**Excel 中的切片器是什么？**  
+切片器提供了一种交互式的方式来过滤数据透视表中的数据，使用户能够快速直观地对数据集进行分段。
 
-2. **我可以将 Aspose.Cells 与 .NET Core 一起使用吗？**
-   - 是的，Aspose.Cells 同时支持 .NET Framework 和 .NET Core 环境。
+**我可以将 Aspose.Cells 与 .NET Core 一起使用吗？**  
+是的，Aspose.Cells 同时支持 .NET Framework 和 .NET Core 环境。
 
-3. **如何获得 Aspose.Cells 的免费试用许可证？**
-   - 访问 [Aspose 网站](https://releases.aspose.com/cells/net/) 下载试用版或申请临时许可证。
+**如何获得 Aspose.Cells 的免费试用许可证？**  
+访问 [Aspose 网站](https://releases.aspose.com/cells/net/) 下载试用版或申请临时许可证。
 
-4. **使用免费试用版有哪些限制？**
-   - 免费试用版可能对功能和文件大小有限制，但可以通过购买许可证解锁。
+**使用免费试用版有哪些限制？**  
+免费试用版可能对功能和文件大小有限制，但可以通过购买许可证解锁。
 
-5. **切片器可以在 Aspose.Cells 中有效处理大型数据集吗？**
-   - 是的，但性能取决于数据集的复杂度。请优化数据范围以获得最佳结果。
+**切片器可以在 Aspose.Cells 中有效处理大型数据集吗？**  
+是的，但性能取决于数据集的复杂度。请优化数据范围以获得最佳结果。
 
 ## 资源
 

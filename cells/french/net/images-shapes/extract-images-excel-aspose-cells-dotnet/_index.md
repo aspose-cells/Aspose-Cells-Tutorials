@@ -110,16 +110,21 @@ Prochaines étapes ? Explorez les fonctionnalités supplémentaires d'Aspose.Ce
 **Appel à l'action :** Implémentez cette solution dans vos projets dès aujourd’hui !
 
 ## Section FAQ
-1. **Comment extraire des images de plusieurs feuilles de calcul à la fois ?**
-   - Parcourez chaque feuille de calcul à l’aide d’une boucle et appliquez la logique d’extraction à toutes les images trouvées.
-2. **Puis-je extraire des images autres que des JPEG ?**
-   - Oui, changez le `ImageType` dans `ImageOrPrintOptions` vers des formats tels que PNG ou BMP.
-3. **Que faire si mon fichier Excel ne contient aucune image ?**
-   - Assurez-vous que la feuille de calcul contient des images intégrées ; sinon, gérez les cas où aucune image n’est présente.
-4. **Comment configurer Aspose.Cells sous Linux ?**
-   - Suivez des étapes d’installation similaires à l’aide de .NET Core et assurez la compatibilité avec votre distribution Linux.
-5. **Quelle est la différence entre une licence temporaire et une licence achetée ?**
-   - Une licence temporaire permet de tester pendant une durée limitée, tandis qu'une licence achetée offre un accès complet.
+
+**Comment extraire des images de plusieurs feuilles de calcul à la fois ?**  
+Parcourez chaque feuille de calcul à l’aide d’une boucle et appliquez la logique d’extraction à toutes les images trouvées.
+
+**Puis-je extraire des images autres que des JPEG ?**  
+Oui, changez le `ImageType` dans `ImageOrPrintOptions` vers des formats tels que PNG ou BMP.
+
+**Que faire si mon fichier Excel ne contient aucune image ?**  
+Assurez-vous que la feuille de calcul contient des images intégrées ; sinon, gérez les cas où aucune image n’est présente.
+
+**Comment configurer Aspose.Cells sous Linux ?**  
+Suivez des étapes d’installation similaires à l’aide de .NET Core et assurez la compatibilité avec votre distribution Linux.
+
+**Quelle est la différence entre une licence temporaire et une licence achetée ?**  
+Une licence temporaire permet de tester pendant une durée limitée, tandis qu'une licence achetée offre un accès complet.
 
 ## Ressources
 - [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/)

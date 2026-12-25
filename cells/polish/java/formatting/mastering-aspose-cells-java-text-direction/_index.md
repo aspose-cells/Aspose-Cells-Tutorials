@@ -188,20 +188,20 @@ Zachęcamy Was do wypróbowania tych technik w swoich projektach i dzielenia si�
 
 ## Sekcja FAQ
 
-1. **Czy mogę zmienić kierunek tekstu z powrotem na od lewej do prawej?**  
-   Tak, ustaw `style.setTextDirection(TextDirectionType.LEFT_TO_RIGHT);` od stylu komórki.
-   
-2. **Jak obsługiwać wyjątki podczas operacji na skoroszycie?**  
-   Użyj bloków try-catch wokół fragmentów kodu, aby przechwytywać i obsługiwać `CellsException`.
-   
-3. **Czy Aspose.Cells jest kompatybilny ze wszystkimi formatami Excela?**  
-   Tak, obsługuje formaty XLS, XLSX i inne.
-   
-4. **Czy mogę używać Aspose.Cells w przypadku dużych zbiorów danych?**  
-   Oczywiście. Jest zaprojektowany do wydajnego przetwarzania rozległych danych za pomocą zoptymalizowanych algorytmów.
+**Czy mogę zmienić kierunek tekstu z powrotem na od lewej do prawej?**  
+Tak, ustaw `style.setTextDirection(TextDirectionType.LEFT_TO_RIGHT);` od stylu komórki.
 
-5. **Gdzie mogę znaleźć więcej przykładów użycia Aspose.Cells?**  
-   Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/cells/java/) i przejrzyj różne przykłady kodu.
+**Jak obsługiwać wyjątki podczas operacji na skoroszycie?**  
+Użyj bloków try-catch wokół fragmentów kodu, aby przechwytywać i obsługiwać `CellsException`.
+
+**Czy Aspose.Cells jest kompatybilny ze wszystkimi formatami Excela?**  
+Tak, obsługuje formaty XLS, XLSX i inne.
+
+**Czy mogę używać Aspose.Cells w przypadku dużych zbiorów danych?**  
+Oczywiście. Jest zaprojektowany do wydajnego przetwarzania rozległych danych za pomocą zoptymalizowanych algorytmów.
+
+**Gdzie mogę znaleźć więcej przykładów użycia Aspose.Cells?**  
+Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/cells/java/) i przejrzyj różne przykłady kodu.
 
 ## Zasoby
 

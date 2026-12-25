@@ -152,16 +152,21 @@ You now have the skills to print specific pages from Excel workbooks and workshe
 - Integrate these functionalities into larger projects to automate document workflows.
 
 ## FAQ Section
-1. **What are the system requirements for using Aspose.Cells for .NET?**
-   - Compatible with .NET Framework versions 4.6 or higher and .NET Core/Standard applications.
-2. **How can I handle printer errors while using Aspose.Cells?**
-   - Check printer connectivity, ensure correct printer name specification, and verify page range validity in your code.
-3. **Can I print to a PDF file instead of a physical printer?**
-   - Yes, configure `ImageOrPrintOptions` to save output as PDFs for further distribution or archival purposes.
-4. **What should I do if I encounter licensing issues with Aspose.Cells?**
-   - Review your license setup and contact [Aspose Support](https://forum.aspose.com/c/cells/9) if needed.
-5. **Are there any limitations when printing large workbooks?**
-   - Performance may vary based on system resources; consider splitting very large documents for optimal processing.
+
+**What are the system requirements for using Aspose.Cells for .NET?**  
+Compatible with .NET Framework versions 4.6 or higher and .NET Core/Standard applications.
+
+**How can I handle printer errors while using Aspose.Cells?**  
+Check printer connectivity, ensure correct printer name specification, and verify page range validity in your code.
+
+**Can I print to a PDF file instead of a physical printer?**  
+Yes, configure `ImageOrPrintOptions` to save output as PDFs for further distribution or archival purposes.
+
+**What should I do if I encounter licensing issues with Aspose.Cells?**  
+Review your license setup and contact [Aspose Support](https://forum.aspose.com/c/cells/9) if needed.
+
+**Are there any limitations when printing large workbooks?**  
+Performance may vary based on system resources; consider splitting very large documents for optimal processing.
 
 ## Resources
 - **Documentation**: Explore comprehensive guides at the [Aspose.Cells documentation](https://reference.aspose.com/cells/net/).

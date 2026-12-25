@@ -178,16 +178,21 @@ Ce tutoriel vous guide pas à pas pour créer et gérer des graphiques avec Aspo
 **Prochaines étapes :** Expérimentez différents styles de graphiques et intégrez Aspose.Cells dans des projets plus vastes pour exploiter pleinement son potentiel.
 
 ## Section FAQ
-1. **Quels autres types de graphiques Aspose.Cells prend-il en charge ?**
-   - Aspose.Cells prend en charge une variété de types de graphiques, notamment à barres, à lignes, à secteurs, à nuages de points, etc.
-2. **Puis-je modifier des graphiques existants dans un fichier Excel à l’aide d’Aspose.Cells ?**
-   - Oui, vous pouvez accéder et modifier tous les graphiques existants en chargeant le classeur et en accédant au `Charts` collection.
-3. **Est-il possible d'automatiser les mises à jour des graphiques avec des données dynamiques ?**
-   - Absolument ! Vous pouvez mettre à jour les sources de données des graphiques par programmation afin de refléter les changements en temps réel.
-4. **Comment gérer de grands ensembles de données sans dégradation des performances ?**
-   - Optimisez en limitant les lignes/colonnes visibles et en utilisant des pratiques efficaces de gestion de la mémoire.
-5. **Aspose.Cells peut-il être utilisé à la fois pour les applications .NET Framework et .NET Core ?**
-   - Oui, il est compatible avec les deux plates-formes, offrant une flexibilité dans différents environnements.
+
+**Quels autres types de graphiques Aspose.Cells prend-il en charge ?**  
+Aspose.Cells prend en charge une variété de types de graphiques, notamment à barres, à lignes, à secteurs, à nuages de points, etc.
+
+**Puis-je modifier des graphiques existants dans un fichier Excel à l’aide d’Aspose.Cells ?**  
+Oui, vous pouvez accéder et modifier tous les graphiques existants en chargeant le classeur et en accédant au `Charts` collection.
+
+**Est-il possible d'automatiser les mises à jour des graphiques avec des données dynamiques ?**  
+Absolument ! Vous pouvez mettre à jour les sources de données des graphiques par programmation afin de refléter les changements en temps réel.
+
+**Comment gérer de grands ensembles de données sans dégradation des performances ?**  
+Optimisez en limitant les lignes/colonnes visibles et en utilisant des pratiques efficaces de gestion de la mémoire.
+
+**Aspose.Cells peut-il être utilisé à la fois pour les applications .NET Framework et .NET Core ?**  
+Oui, il est compatible avec les deux plates-formes, offrant une flexibilité dans différents environnements.
 
 ## Ressources
 - **Documentation:** Explorez-en davantage sur [Documentation officielle d'Aspose](https://docs.aspose.com/cells/net/).

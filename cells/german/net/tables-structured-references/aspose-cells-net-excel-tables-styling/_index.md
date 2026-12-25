@@ -176,16 +176,21 @@ In diesem Tutorial haben Sie gelernt, wie Sie Excel-Tabellen mit Aspose.Cells in
 Bereit zum Ausprobieren? Beginnen Sie noch heute mit der Implementierung dieser Lösungen in Ihren Projekten!
 
 ## FAQ-Bereich
-1. **Was ist Aspose.Cells für .NET?**
-   - Eine Bibliothek zur programmgesteuerten Verwaltung von Excel-Dateien.
-2. **Wie installiere ich Aspose.Cells?**
-   - Verwenden Sie NuGet oder die Paketmanager-Konsole, wie zuvor beschrieben.
-3. **Kann ich Aspose.Cells in einer Webanwendung verwenden?**
-   - Ja, es unterstützt die Integration in verschiedene .NET-basierte Anwendungen.
-4. **Fallen für die Nutzung von Aspose.Cells Kosten an?**
-   - Eine kostenlose Testversion ist verfügbar. Für die volle Funktionalität ist ein Kauf erforderlich.
-5. **Wie beantrage ich eine Lizenz?**
-   - Befolgen Sie die Schritte im Abschnitt „Lizenzerwerb“ oben.
+
+**Was ist Aspose.Cells für .NET?**  
+Eine Bibliothek zur programmgesteuerten Verwaltung von Excel-Dateien.
+
+**Wie installiere ich Aspose.Cells?**  
+Verwenden Sie NuGet oder die Paketmanager-Konsole, wie zuvor beschrieben.
+
+**Kann ich Aspose.Cells in einer Webanwendung verwenden?**  
+Ja, es unterstützt die Integration in verschiedene .NET-basierte Anwendungen.
+
+**Fallen für die Nutzung von Aspose.Cells Kosten an?**  
+Eine kostenlose Testversion ist verfügbar. Für die volle Funktionalität ist ein Kauf erforderlich.
+
+**Wie beantrage ich eine Lizenz?**  
+Befolgen Sie die Schritte im Abschnitt „Lizenzerwerb“ oben.
 
 ## Ressourcen
 - [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/)

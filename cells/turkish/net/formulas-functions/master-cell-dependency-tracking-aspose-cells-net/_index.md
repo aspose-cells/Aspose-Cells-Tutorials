@@ -126,16 +126,21 @@ Excel'de bağımlı hücreleri izlemek için Aspose.Cells .NET'i nasıl kullanac
 Bu teknikleri daha büyük uygulamalara entegre etmeyi keşfedin veya grafik düzenleme veya gelişmiş biçimlendirme gibi Aspose.Cells özelliklerini daha derinlemesine inceleyin.
 
 ## SSS Bölümü
-1. **Hücre bağımlılıklarının izlenmesinin temel kullanımı nedir?**
-   - Excel çalışma kitabındaki hesaplamaları etkileyen veri bağlantılarını anlamak.
-2. **Birden fazla hücre için bağımlılıkları aynı anda izleyebilir miyim?**
-   - Evet, bir aralık üzerinde yineleme yapın ve her hücreye bağımlılık kontrolleri uygulayın.
-3. **Aspose.Cells kütüphanesi tanınmıyorsa ne yapmalıyım?**
-   - NuGet üzerinden doğru kurulumu ve doğru proje referanslarını sağlayın.
-4. **Aspose.Cells for .NET'i kullanmanın herhangi bir maliyeti var mı?**
-   - Ücretsiz deneme sürümü mevcut ancak uzun süreli kullanım için lisans satın alınması gerekiyor.
-5. **Bağımlılıkları izlerken hataları nasıl hallederim?**
-   - İstisnaları yönetmek ve sorunsuz yürütmeyi sağlamak için try-catch bloklarını uygulayın.
+
+**Hücre bağımlılıklarının izlenmesinin temel kullanımı nedir?**  
+Excel çalışma kitabındaki hesaplamaları etkileyen veri bağlantılarını anlamak.
+
+**Birden fazla hücre için bağımlılıkları aynı anda izleyebilir miyim?**  
+Evet, bir aralık üzerinde yineleme yapın ve her hücreye bağımlılık kontrolleri uygulayın.
+
+**Aspose.Cells kütüphanesi tanınmıyorsa ne yapmalıyım?**  
+NuGet üzerinden doğru kurulumu ve doğru proje referanslarını sağlayın.
+
+**Aspose.Cells for .NET'i kullanmanın herhangi bir maliyeti var mı?**  
+Ücretsiz deneme sürümü mevcut ancak uzun süreli kullanım için lisans satın alınması gerekiyor.
+
+**Bağımlılıkları izlerken hataları nasıl hallederim?**  
+İstisnaları yönetmek ve sorunsuz yürütmeyi sağlamak için try-catch bloklarını uygulayın.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/)

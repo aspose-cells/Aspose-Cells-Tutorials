@@ -149,16 +149,20 @@ Hãy thử nghiệm các thuộc tính kiểu khác và khám phá khả năng t
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tiền tố trích dẫn trong bảng tính là gì?**
-   - Tiền tố dấu ngoặc kép được sử dụng để đặt văn bản trong dấu ngoặc kép, ảnh hưởng đến cách dữ liệu được các ứng dụng như Excel diễn giải.
-2. **Tôi có thể áp dụng nhiều kiểu cùng lúc bằng Aspose.Cells không?**
-   - Có, sử dụng `StyleFlag` để kiểm soát các thuộc tính kiểu nào được áp dụng trong quá trình cập nhật.
-3. **Làm thế nào để quản lý bộ nhớ khi làm việc với bảng tính lớn trong .NET?**
-   - Xử lý đúng cách các đối tượng trong bảng tính và trang tính sau khi sử dụng để giải phóng tài nguyên.
-4. **Tôi có thể tìm thêm ví dụ về cách sử dụng Aspose.Cells để định dạng nâng cao ở đâu?**
-   - Các [Tài liệu Aspose](https://reference.aspose.com/cells/net/) cung cấp hướng dẫn và mẫu mã chi tiết.
-5. **Lợi ích của việc sử dụng giấy phép tạm thời cho Aspose.Cells là gì?**
-   - Giấy phép tạm thời cho phép bạn đánh giá tất cả các tính năng mà không có giới hạn, giúp bạn đưa ra quyết định mua hàng.
+**Tiền tố trích dẫn trong bảng tính là gì?**  
+Tiền tố dấu ngoặc kép được sử dụng để đặt văn bản trong dấu ngoặc kép, ảnh hưởng đến cách dữ liệu được các ứng dụng như Excel diễn giải.
+
+**Tôi có thể áp dụng nhiều kiểu cùng lúc bằng Aspose.Cells không?**  
+Có, sử dụng `StyleFlag` để kiểm soát các thuộc tính kiểu nào được áp dụng trong quá trình cập nhật.
+
+**Làm thế nào để quản lý bộ nhớ khi làm việc với bảng tính lớn trong .NET?**  
+Xử lý đúng cách các đối tượng trong bảng tính và trang tính sau khi sử dụng để giải phóng tài nguyên.
+
+**Tôi có thể tìm thêm ví dụ về cách sử dụng Aspose.Cells để định dạng nâng cao ở đâu?**  
+Các [Tài liệu Aspose](https://reference.aspose.com/cells/net/) cung cấp hướng dẫn và mẫu mã chi tiết.
+
+**Lợi ích của việc sử dụng giấy phép tạm thời cho Aspose.Cells là gì?**  
+Giấy phép tạm thời cho phép bạn đánh giá tất cả các tính năng mà không có giới hạn, giúp bạn đưa ra quyết định mua hàng.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/)

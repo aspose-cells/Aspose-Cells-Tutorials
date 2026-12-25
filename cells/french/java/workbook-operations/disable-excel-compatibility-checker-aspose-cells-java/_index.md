@@ -109,16 +109,21 @@ En suivant ce guide, vous avez appris à désactiver le vérificateur de compati
 - Intégrez Aspose.Cells dans un projet Java plus vaste pour automatiser les opérations Excel.
 
 ## Section FAQ
-1. **Qu'est-ce que le vérificateur de compatibilité dans Excel ?**
-   - Il alerte les utilisateurs des problèmes potentiels lorsqu'un fichier Excel créé dans des versions plus récentes est ouvert dans des versions plus anciennes.
-2. **Comment sa désactivation affecte-t-elle mes fichiers ?**
-   - La désactivation empêche les avertissements mais ne supprime pas les fonctionnalités non prises en charge, qui peuvent provoquer des erreurs si elles sont utilisées.
-3. **Puis-je toujours utiliser d’autres fonctionnalités d’Aspose.Cells après avoir désactivé le vérificateur de compatibilité ?**
-   - Oui, ce paramètre affecte uniquement les vérifications de compatibilité et non l'accès à d'autres fonctionnalités.
-4. **Existe-t-il une différence de performances lorsque le vérificateur de compatibilité est désactivé ?**
-   - La désactiver peut légèrement améliorer les performances en ignorant les vérifications supplémentaires lors de l'enregistrement/du chargement du fichier.
-5. **Ai-je besoin d'une licence pour toutes les fonctionnalités d'Aspose.Cells ?**
-   - Une licence temporaire ou complète est requise pour utiliser les fonctionnalités avancées sans limitations.
+
+**Qu'est-ce que le vérificateur de compatibilité dans Excel ?**  
+Il alerte les utilisateurs des problèmes potentiels lorsqu'un fichier Excel créé dans des versions plus récentes est ouvert dans des versions plus anciennes.
+
+**Comment sa désactivation affecte-t-elle mes fichiers ?**  
+La désactivation empêche les avertissements mais ne supprime pas les fonctionnalités non prises en charge, qui peuvent provoquer des erreurs si elles sont utilisées.
+
+**Puis-je toujours utiliser d’autres fonctionnalités d’Aspose.Cells après avoir désactivé le vérificateur de compatibilité ?**  
+Oui, ce paramètre affecte uniquement les vérifications de compatibilité et non l'accès à d'autres fonctionnalités.
+
+**Existe-t-il une différence de performances lorsque le vérificateur de compatibilité est désactivé ?**  
+La désactiver peut légèrement améliorer les performances en ignorant les vérifications supplémentaires lors de l'enregistrement/du chargement du fichier.
+
+**Ai-je besoin d'une licence pour toutes les fonctionnalités d'Aspose.Cells ?**  
+Une licence temporaire ou complète est requise pour utiliser les fonctionnalités avancées sans limitations.
 
 ## Ressources
 - [Documentation Java d'Aspose.Cells](https://reference.aspose.com/cells/java/)

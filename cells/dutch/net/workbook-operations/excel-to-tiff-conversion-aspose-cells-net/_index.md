@@ -110,16 +110,21 @@ Door deze handleiding te volgen, hebt u geleerd hoe u Excel-werkbladen kunt conv
 Voor verdere verkenning, bekijk de [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/).
 
 ## FAQ-sectie
-1. **Hoe ga ik om met grote Excel-bestanden?**
-   - Optimaliseer uw geheugen door de taken in delen te verwerken en objecten snel weg te gooien.
-2. **Kan ik converteren naar andere formaten dan TIFF?**
-   - Ja, Aspose.Cells ondersteunt meerdere afbeeldingstypen. Aanpassen `ImageType` overeenkomstig.
-3. **Wat zijn veelvoorkomende problemen bij het converteren van afbeeldingen?**
-   - Zorg ervoor dat alle werkbladen correct zijn geladen. Controleer de bestandspaden en machtigingen.
-4. **Hoe verbeter ik de conversiesnelheid?**
-   - Verlaag de afbeeldingsresolutie als hoge kwaliteit niet van groot belang is, omdat dit de verwerkingstijd verkort.
-5. **Waar kan ik ondersteuning krijgen voor Aspose.Cells?**
-   - Bezoek de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9) voor gemeenschaps- en professionele hulp.
+
+**Hoe ga ik om met grote Excel-bestanden?**  
+Optimaliseer uw geheugen door de taken in delen te verwerken en objecten snel weg te gooien.
+
+**Kan ik converteren naar andere formaten dan TIFF?**  
+Ja, Aspose.Cells ondersteunt meerdere afbeeldingstypen. Aanpassen `ImageType` overeenkomstig.
+
+**Wat zijn veelvoorkomende problemen bij het converteren van afbeeldingen?**  
+Zorg ervoor dat alle werkbladen correct zijn geladen. Controleer de bestandspaden en machtigingen.
+
+**Hoe verbeter ik de conversiesnelheid?**  
+Verlaag de afbeeldingsresolutie als hoge kwaliteit niet van groot belang is, omdat dit de verwerkingstijd verkort.
+
+**Waar kan ik ondersteuning krijgen voor Aspose.Cells?**  
+Bezoek de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9) voor gemeenschaps- en professionele hulp.
 
 ## Bronnen
 - **Documentatie**: [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/)

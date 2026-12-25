@@ -187,16 +187,20 @@ Verken vervolgens verdere functionaliteiten zoals export van voorwaardelijke opm
 
 ## FAQ-sectie
 
-1. **Wat zijn de systeemvereisten voor het gebruik van Aspose.Cells?**
-   - .NET Framework 4.0+ of .NET Core/5+/6+.
-2. **Kan ik met Aspose.Cells grafieken van Excel-sheets naar HTML exporteren?**
-   - Ja, grafieken worden ondersteund in HTML-exporten.
-3. **Hoe los ik licentieproblemen met Aspose.Cells op?**
-   - Zorg ervoor dat het pad correct en toegankelijk is. Controleer op typefouten en machtigingsfouten.
-4. **Wat moet ik doen als het exporteren mislukt vanwege een bestandsgroottebeperking?**
-   - Overweeg om grote bestanden op te delen in kleinere segmenten voordat u ze exporteert.
-5. **Hoe kan ik stijlen behouden tijdens HTML-export?**
-   - Gebruik `HtmlSaveOptions` om de instellingen voor stijlbehoud aan te passen.
+**Wat zijn de systeemvereisten voor het gebruik van Aspose.Cells?**  
+.NET Framework 4.0+ of .NET Core/5+/6+.
+
+**Kan ik met Aspose.Cells grafieken van Excel-sheets naar HTML exporteren?**  
+Ja, grafieken worden ondersteund in HTML-exporten.
+
+**Hoe los ik licentieproblemen met Aspose.Cells op?**  
+Zorg ervoor dat het pad correct en toegankelijk is. Controleer op typefouten en machtigingsfouten.
+
+**Wat moet ik doen als het exporteren mislukt vanwege een bestandsgroottebeperking?**  
+Overweeg om grote bestanden op te delen in kleinere segmenten voordat u ze exporteert.
+
+**Hoe kan ik stijlen behouden tijdens HTML-export?**  
+Gebruik `HtmlSaveOptions` om de instellingen voor stijlbehoud aan te passen.
 
 ## Bronnen
 - [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/)

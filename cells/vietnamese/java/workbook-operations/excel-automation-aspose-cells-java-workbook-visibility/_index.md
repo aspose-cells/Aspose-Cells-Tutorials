@@ -195,20 +195,20 @@ Bây giờ, bạn đã có hiểu biết vững chắc về cách tạo và thao
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để bắt đầu sử dụng Aspose.Cells cho Java?**
-   - Bắt đầu bằng cách thêm thư viện vào dự án của bạn thông qua Maven hoặc Gradle và khám phá [Tài liệu Aspose](https://reference.aspose.com/cells/java/).
+**Làm thế nào để bắt đầu sử dụng Aspose.Cells cho Java?**  
+Bắt đầu bằng cách thêm thư viện vào dự án của bạn thông qua Maven hoặc Gradle và khám phá [Tài liệu Aspose](https://reference.aspose.com/cells/java/).
 
-2. **Tôi có thể sử dụng Aspose.Cells trong ứng dụng thương mại không?**
-   - Có, nhưng bạn sẽ cần phải mua giấy phép để sử dụng lâu dài.
+**Tôi có thể sử dụng Aspose.Cells trong ứng dụng thương mại không?**  
+Có, nhưng bạn sẽ cần phải mua giấy phép để sử dụng lâu dài.
 
-3. **Một số vấn đề thường gặp khi sử dụng Aspose.Cells là gì?**
-   - Các vấn đề thường gặp bao gồm phiên bản thư viện không đúng hoặc khởi tạo không đúng cách. Đảm bảo thiết lập của bạn phù hợp với hướng dẫn của tài liệu.
+**Một số vấn đề thường gặp khi sử dụng Aspose.Cells là gì?**  
+Các vấn đề thường gặp bao gồm phiên bản thư viện không đúng hoặc khởi tạo không đúng cách. Đảm bảo thiết lập của bạn phù hợp với hướng dẫn của tài liệu.
 
-4. **Làm thế nào để tối ưu hóa hiệu suất với các tệp Excel lớn?**
-   - Sử dụng API phát trực tuyến và quản lý bộ nhớ bằng cách xử lý các đối tượng một cách hợp lý.
+**Làm thế nào để tối ưu hóa hiệu suất với các tệp Excel lớn?**  
+Sử dụng API phát trực tuyến và quản lý bộ nhớ bằng cách xử lý các đối tượng một cách hợp lý.
 
-5. **Có hỗ trợ nào để khắc phục sự cố không?**
-   - Aspose cung cấp một [diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9) nơi bạn có thể đặt câu hỏi và nhận được sự hỗ trợ từ cộng đồng và nhà phát triển.
+**Có hỗ trợ nào để khắc phục sự cố không?**  
+Aspose cung cấp một [diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9) nơi bạn có thể đặt câu hỏi và nhận được sự hỗ trợ từ cộng đồng và nhà phát triển.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/java/)

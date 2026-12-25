@@ -158,20 +158,20 @@ Ya aprendió a implementar firmas digitales XAdES con Aspose.Cells para .NET. Es
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es XAdES en las firmas digitales?**
-   - XAdES (XML Advanced Electronic Signatures) es un estándar abierto para firmas electrónicas que ofrece funciones de seguridad mejoradas, incluido el sellado de tiempo y la identificación del firmante.
+**¿Qué es XAdES en las firmas digitales?**  
+XAdES (XML Advanced Electronic Signatures) es un estándar abierto para firmas electrónicas que ofrece funciones de seguridad mejoradas, incluido el sellado de tiempo y la identificación del firmante.
 
-2. **¿Cómo obtengo un archivo de certificado PFX?**
-   - Puede generar o comprar uno de una autoridad de certificación (CA) confiable.
+**¿Cómo obtengo un archivo de certificado PFX?**  
+Puede generar o comprar uno de una autoridad de certificación (CA) confiable.
 
-3. **¿Puedo usar Aspose.Cells para .NET en Linux?**
-   - Sí, siempre que su entorno admita .NET Core/5+.
+**¿Puedo usar Aspose.Cells para .NET en Linux?**  
+Sí, siempre que su entorno admita .NET Core/5+.
 
-4. **¿Cuáles son los beneficios de utilizar firmas digitales en archivos de Excel?**
-   - Garantizan la integridad de los datos, autentican a los firmantes y proporcionan no repudio.
+**¿Cuáles son los beneficios de utilizar firmas digitales en archivos de Excel?**  
+Garantizan la integridad de los datos, autentican a los firmantes y proporcionan no repudio.
 
-5. **¿Es posible eliminar una firma digital de un archivo Excel?**
-   - Una vez aplicada, eliminar una firma sin alterar el contenido del archivo es un desafío; considere volver a firmar con contenido actualizado si es necesario.
+**¿Es posible eliminar una firma digital de un archivo Excel?**  
+Una vez aplicada, eliminar una firma sin alterar el contenido del archivo es un desafío; considere volver a firmar con contenido actualizado si es necesario.
 
 ## Recursos
 

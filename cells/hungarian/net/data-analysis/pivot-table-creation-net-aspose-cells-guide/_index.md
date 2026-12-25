@@ -145,16 +145,21 @@ Ebben az útmutatóban megtanultad, hogyan hozhatsz létre kimutatástáblát az
 Készen állsz arra, hogy továbbfejlesszd a képességeidet? Próbálj ki egy megoldást az Aspose.Cells használatával, és nézd meg, hogyan alakítja át az adatvizualizációs képességeidet!
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells elsődleges felhasználása .NET alkalmazásokban?**
-   - Elsősorban Excel fájlok létrehozására, módosítására és exportálására használják anélkül, hogy telepíteni kellene a Microsoft Office-t.
-2. **Létrehozhatok összetett, több mezőt tartalmazó pivot táblákat?**
-   - Igen, több mezőt is áthúzhat különböző területekre (sor, oszlop, adat) átfogó kimutatástáblázatok létrehozásához.
-3. **Hogyan kezelhetem az Aspose.Cells licenceit a projektemben?**
-   - Szükséged van egy érvényes licencfájlra, amely a projektkönyvtárban található, és futásidőben be van töltve.
-4. **Milyen gyakori problémák merülhetnek fel egy pivot tábla beállításakor?**
-   - Gyakori problémák közé tartoznak a helytelen adattartomány-hivatkozások és a helytelenül konfigurált mezőindexek.
-5. **Vannak-e korlátozások az Aspose.Cells ingyenes próbaverziójának?**
-   - Az ingyenes próbaverzió lehetővé teszi a funkciók tesztelését, de korlátozhatja a funkcionalitást, vagy vízjeleket adhat hozzá a dokumentumokhoz.
+
+**Mi az Aspose.Cells elsődleges felhasználása .NET alkalmazásokban?**  
+Elsősorban Excel fájlok létrehozására, módosítására és exportálására használják anélkül, hogy telepíteni kellene a Microsoft Office-t.
+
+**Létrehozhatok összetett, több mezőt tartalmazó pivot táblákat?**  
+Igen, több mezőt is áthúzhat különböző területekre (sor, oszlop, adat) átfogó kimutatástáblázatok létrehozásához.
+
+**Hogyan kezelhetem az Aspose.Cells licenceit a projektemben?**  
+Szükséged van egy érvényes licencfájlra, amely a projektkönyvtárban található, és futásidőben be van töltve.
+
+**Milyen gyakori problémák merülhetnek fel egy pivot tábla beállításakor?**  
+Gyakori problémák közé tartoznak a helytelen adattartomány-hivatkozások és a helytelenül konfigurált mezőindexek.
+
+**Vannak-e korlátozások az Aspose.Cells ingyenes próbaverziójának?**  
+Az ingyenes próbaverzió lehetővé teszi a funkciók tesztelését, de korlátozhatja a funkcionalitást, vagy vízjeleket adhat hozzá a dokumentumokhoz.
 
 ## Erőforrás
 További információkért és támogatásért:

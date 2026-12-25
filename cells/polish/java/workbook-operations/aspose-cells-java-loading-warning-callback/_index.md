@@ -120,16 +120,21 @@ Dzięki temu samouczkowi nauczyłeś się, jak skonfigurować i używać Aspose.
 - Poznaj inne funkcje Aspose.Cells, takie jak formatowanie i manipulowanie wykresami.
 
 ## Sekcja FAQ
-1. **Czym jest wywołanie zwrotne ostrzeżenia w Aspose.Cells?**
-   - Jest to mechanizm wychwytywania i obsługi ostrzeżeń pojawiających się podczas ładowania pliku Excel.
-2. **Czy mogę używać Aspose.Cells dla Java bez natychmiastowego zakupu licencji?**
-   - Tak, możesz zacząć od bezpłatnego okresu próbnego.
-3. **Jak skonfigurować opcje ładowania w projekcie?**
-   - Używać `LoadOptions` i ustaw żądane konfiguracje przed załadowaniem skoroszytu.
-4. **Jakie są najczęstsze ostrzeżenia wychwycone przez wywołanie zwrotne ostrzeżenia?**
-   - Zduplikowane nazwy zdefiniowane, nieprawidłowe formaty danych, itp.
-5. **Czy Aspose.Cells jest kompatybilny ze wszystkimi środowiskami IDE Java?**
-   - Tak, integruje się bezproblemowo z większością popularnych środowisk programistycznych Java, takich jak IntelliJ IDEA i Eclipse.
+
+**Czym jest wywołanie zwrotne ostrzeżenia w Aspose.Cells?**  
+Jest to mechanizm wychwytywania i obsługi ostrzeżeń pojawiających się podczas ładowania pliku Excel.
+
+**Czy mogę używać Aspose.Cells dla Java bez natychmiastowego zakupu licencji?**  
+Tak, możesz zacząć od bezpłatnego okresu próbnego.
+
+**Jak skonfigurować opcje ładowania w projekcie?**  
+Używać `LoadOptions` i ustaw żądane konfiguracje przed załadowaniem skoroszytu.
+
+**Jakie są najczęstsze ostrzeżenia wychwycone przez wywołanie zwrotne ostrzeżenia?**  
+Zduplikowane nazwy zdefiniowane, nieprawidłowe formaty danych, itp.
+
+**Czy Aspose.Cells jest kompatybilny ze wszystkimi środowiskami IDE Java?**  
+Tak, integruje się bezproblemowo z większością popularnych środowisk programistycznych Java, takich jak IntelliJ IDEA i Eclipse.
 
 ## Zasoby
 - **Dokumentacja**: [Aspose.Cells dla Java Reference](https://reference.aspose.com/cells/java/)

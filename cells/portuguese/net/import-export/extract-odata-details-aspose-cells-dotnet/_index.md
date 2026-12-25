@@ -122,16 +122,21 @@ Neste tutorial, exploramos como usar o Aspose.Cells para .NET para extrair detal
 Pronto para se aprofundar? Experimente implementar estas soluções e explore todo o potencial do Aspose.Cells!
 
 ## Seção de perguntas frequentes
-1. **O que é Aspose.Cells para .NET?**
-   - Uma biblioteca que permite aos desenvolvedores gerenciar arquivos do Excel programaticamente, oferecendo recursos como leitura, gravação e modificação de planilhas.
-2. **Posso usar o Aspose.Cells gratuitamente?**
-   - Você pode experimentar com uma licença temporária ou uma versão de teste limitada.
-3. **Quais versões do .NET são suportadas?**
-   - O Aspose.Cells é compatível com o .NET Framework 4.6.1+ e o .NET Core.
-4. **Como lidar com grandes conjuntos de dados no Excel usando o Aspose.Cells?**
-   - Use práticas eficientes de gerenciamento de memória, como descartar objetos após o uso.
-5. **O Aspose.Cells é adequado para aplicações corporativas?**
-   - Sim, ele foi projetado para lidar com tarefas complexas de processamento de dados, tornando-o ideal para ambientes corporativos.
+
+**O que é Aspose.Cells para .NET?**  
+Uma biblioteca que permite aos desenvolvedores gerenciar arquivos do Excel programaticamente, oferecendo recursos como leitura, gravação e modificação de planilhas.
+
+**Posso usar o Aspose.Cells gratuitamente?**  
+Você pode experimentar com uma licença temporária ou uma versão de teste limitada.
+
+**Quais versões do .NET são suportadas?**  
+O Aspose.Cells é compatível com o .NET Framework 4.6.1+ e o .NET Core.
+
+**Como lidar com grandes conjuntos de dados no Excel usando o Aspose.Cells?**  
+Use práticas eficientes de gerenciamento de memória, como descartar objetos após o uso.
+
+**O Aspose.Cells é adequado para aplicações corporativas?**  
+Sim, ele foi projetado para lidar com tarefas complexas de processamento de dados, tornando-o ideal para ambientes corporativos.
 
 ## Recursos
 - [Documentação Aspose](https://reference.aspose.com/cells/net/)

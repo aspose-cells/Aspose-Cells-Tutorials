@@ -191,20 +191,20 @@ Pronti a mettere a frutto le vostre competenze? Provate a implementare queste te
 
 ## Sezione FAQ
 
-1. **Posso trasformare più fogli in un'unica immagine?**
-   - Sì, puoi configurare il `SheetRender` oggetto per combinare più fogli se necessario.
+**Posso trasformare più fogli in un'unica immagine?**  
+Sì, puoi configurare il `SheetRender` oggetto per combinare più fogli se necessario.
 
-2. **Come gestire file Excel di grandi dimensioni?**
-   - Utilizzare pratiche di gestione efficiente della memoria e valutare la possibilità di suddividere i file di grandi dimensioni in sezioni più piccole per l'elaborazione.
+**Come gestire file Excel di grandi dimensioni?**  
+Utilizzare pratiche di gestione efficiente della memoria e valutare la possibilità di suddividere i file di grandi dimensioni in sezioni più piccole per l'elaborazione.
 
-3. **Aspose.Cells è gratuito?**
-   - È disponibile una versione di prova, ma per usufruire di tutte le funzionalità senza limitazioni è necessaria una licenza.
+**Aspose.Cells è gratuito?**  
+È disponibile una versione di prova, ma per usufruire di tutte le funzionalità senza limitazioni è necessaria una licenza.
 
-4. **Quali sono i formati immagine supportati?**
-   - Aspose.Cells supporta vari formati come PNG, JPEG e BMP.
+**Quali sono i formati immagine supportati?**  
+Aspose.Cells supporta vari formati come PNG, JPEG e BMP.
 
-5. **Come posso risolvere gli errori di rendering?**
-   - Controlla le opzioni di configurazione e assicurati che il percorso del file Excel sia corretto. Consulta i forum di supporto di Aspose se i problemi persistono.
+**Come posso risolvere gli errori di rendering?**  
+Controlla le opzioni di configurazione e assicurati che il percorso del file Excel sia corretto. Consulta i forum di supporto di Aspose se i problemi persistono.
 
 ## Risorse
 - Documentazione: [Riferimento Java per Aspose.Cells](https://reference.aspose.com/cells/java/)

@@ -147,16 +147,21 @@ Wir haben das Öffnen, Ändern und Speichern von Excel-Dateien mit Aspose.Cells 
 **Nächste Schritte:** Versuchen Sie, eine benutzerdefinierte Funktion zu implementieren oder Aspose.Cells in Ihre aktuellen Anwendungen zu integrieren, um echte Vorteile zu sehen.
 
 ## FAQ-Bereich
-1. **F: Was ist Aspose.Cells?**
-   A: Aspose.Cells ist eine leistungsstarke .NET-Bibliothek zur programmgesteuerten Verwaltung von Excel-Dateien und bietet umfangreiche Funktionen zur Automatisierung und Bearbeitung.
-2. **F: Kann ich Aspose.Cells mit .NET Core verwenden?**
-   A: Ja, Aspose.Cells unterstützt sowohl .NET Framework- als auch .NET Core-Anwendungen.
-3. **F: Wie gehe ich effizient mit großen Excel-Dateien um?**
-   A: Verwenden Sie FileStream, um Daten in Blöcken zu lesen/schreiben und so den Speicheraufwand zu reduzieren.
-4. **F: Welche Probleme treten häufig beim Kopieren der bedingten Formatierung auf?**
-   A: Stellen Sie sicher, dass Quell- und Zielbereiche kompatible Zellstrukturen haben, um Fehler während des Kopiervorgangs zu vermeiden.
-5. **F: Wo finde ich weitere Ressourcen zu Aspose.Cells?**
-   A: Besuchen [Offizielle Dokumentation von Aspose](https://reference.aspose.com/cells/net/) für ausführliche Anleitungen und Tutorials.
+
+**Was ist Aspose.Cells?**  
+Aspose.Cells ist eine leistungsstarke .NET-Bibliothek zur programmgesteuerten Verwaltung von Excel-Dateien und bietet umfangreiche Funktionen zur Automatisierung und Bearbeitung.
+
+**Kann ich Aspose.Cells mit .NET Core verwenden?**  
+Ja, Aspose.Cells unterstützt sowohl .NET Framework- als auch .NET Core-Anwendungen.
+
+**Wie gehe ich effizient mit großen Excel-Dateien um?**  
+Verwenden Sie FileStream, um Daten in Blöcken zu lesen/schreiben und so den Speicheraufwand zu reduzieren.
+
+**Welche Probleme treten häufig beim Kopieren der bedingten Formatierung auf?**  
+Stellen Sie sicher, dass Quell- und Zielbereiche kompatible Zellstrukturen haben, um Fehler während des Kopiervorgangs zu vermeiden.
+
+**Wo finde ich weitere Ressourcen zu Aspose.Cells?**  
+Besuchen [Offizielle Dokumentation von Aspose](https://reference.aspose.com/cells/net/) für ausführliche Anleitungen und Tutorials.
 
 ## Ressourcen
 - **Dokumentation:** Detaillierte API-Referenzen finden Sie unter [Aspose-Dokumentation](https://reference.aspose.com/cells/net/)

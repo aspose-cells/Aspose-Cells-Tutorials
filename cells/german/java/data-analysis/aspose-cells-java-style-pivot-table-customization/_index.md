@@ -157,16 +157,22 @@ wb.save(outDir + "/ModifyPivotTableQuickStyle_out.xlsx");
 In dieser Anleitung erfahren Sie, wie Sie Ihre Excel-Berichte mit Aspose.Cells für Java optimieren. Diese Techniken sorgen für mehr Klarheit und visuelle Attraktivität in Ihren Datenpräsentationen und machen sie aufschlussreicher und professioneller.
 **Nächste Schritte:** Experimentieren Sie, indem Sie diese Stile in Ihre eigenen Projekte integrieren oder die Funktionalität mit zusätzlichen Anpassungen erweitern, die in der Aspose.Cells-Bibliothek verfügbar sind.
 ## FAQ-Bereich
-1. **Wie kann ich die Schriftgröße zusammen mit der Farbe ändern?**
-   - Nutzen `style.getFont().setSize(int size)` um die Schriftgröße anzupassen und gleichzeitig die Farben einzustellen.
-2. **Kann ich diese Stile auf mehrere Pivot-Tabellen gleichzeitig anwenden?**
-   - Ja, durchlaufen Sie alle Pivot-Tabellen in einem Arbeitsblatt und wenden Sie den gewünschten Stil programmgesteuert an.
-3. **Was sind einige bewährte Methoden zum Verwalten großer Excel-Dateien mit Aspose.Cells?**
-   - Laden Sie nur die erforderlichen Daten in den Speicher, verwenden Sie Streaming-APIs, sofern verfügbar, und löschen Sie nicht verwendete Objekte regelmäßig.
-4. **Ist es möglich, formatierte Excel-Dateien in PDF oder Bilder zu exportieren?**
-   - Absolut, Aspose.Cells unterstützt den direkten Export formatierter Dokumente in Formate wie PDF und Bilddateien.
-5. **Kann ich das Styling in Stapelprozessen automatisieren?**
-   - Ja, das Skripting der Anwendung von Stilen auf mehrere Dateien ist mit Aspose.Cells effizient und steigert die Produktivität.
+
+**Wie kann ich die Schriftgröße zusammen mit der Farbe ändern?**  
+Nutzen `style.getFont().setSize(int size)` um die Schriftgröße anzupassen und gleichzeitig die Farben einzustellen.
+
+**Kann ich diese Stile auf mehrere Pivot-Tabellen gleichzeitig anwenden?**  
+Ja, durchlaufen Sie alle Pivot-Tabellen in einem Arbeitsblatt und wenden Sie den gewünschten Stil programmgesteuert an.
+
+**Was sind einige bewährte Methoden zum Verwalten großer Excel-Dateien mit Aspose.Cells?**  
+Laden Sie nur die erforderlichen Daten in den Speicher, verwenden Sie Streaming-APIs, sofern verfügbar, und löschen Sie nicht verwendete Objekte regelmäßig.
+
+**Ist es möglich, formatierte Excel-Dateien in PDF oder Bilder zu exportieren?**  
+Absolut, Aspose.Cells unterstützt den direkten Export formatierter Dokumente in Formate wie PDF und Bilddateien.
+
+**Kann ich das Styling in Stapelprozessen automatisieren?**  
+Ja, das Skripting der Anwendung von Stilen auf mehrere Dateien ist mit Aspose.Cells effizient und steigert die Produktivität.
+
 ## Ressourcen
 - [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/java/)
 - [Laden Sie Aspose.Cells für Java herunter](https://releases.aspose.com/cells/java)

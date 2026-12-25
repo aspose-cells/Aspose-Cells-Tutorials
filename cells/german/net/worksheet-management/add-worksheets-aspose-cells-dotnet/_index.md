@@ -125,16 +125,20 @@ In dieser Anleitung haben Sie gelernt, wie Sie mit Aspose.Cells für .NET Arbeit
 
 ## FAQ-Bereich
 
-1. **Wie installiere ich Aspose.Cells für .NET?**
-   - Verwenden Sie entweder die .NET-CLI oder den NuGet-Paket-Manager, um es Ihrem Projekt hinzuzufügen.
-2. **Kann ich auch bestehende Arbeitsblätter ändern?**
-   - Ja, Sie können jedes Arbeitsblatt mit Aspose.Cells bearbeiten.
-3. **Fallen für die Verwendung von Aspose.Cells für .NET Kosten an?**
-   - Eine kostenlose Testversion ist verfügbar. Für die langfristige Nutzung können Sie den Kauf einer Lizenz in Erwägung ziehen.
-4. **Was passiert, wenn beim Hinzufügen von Arbeitsblättern Fehler auftreten?**
-   - Stellen Sie sicher, dass die Dateipfade korrekt sind und Sie über die erforderlichen Berechtigungen zum Lesen/Schreiben von Dateien verfügen.
-5. **Wie gehe ich effizient mit großen Excel-Dateien um?**
-   - Nutzen Sie die Streaming-Funktionen von Aspose.Cells und befolgen Sie die Best Practices von .NET für die Speicherverwaltung.
+**Wie installiere ich Aspose.Cells für .NET?**  
+Verwenden Sie entweder die .NET-CLI oder den NuGet-Paket-Manager, um es Ihrem Projekt hinzuzufügen.
+
+**Kann ich auch bestehende Arbeitsblätter ändern?**  
+Ja, Sie können jedes Arbeitsblatt mit Aspose.Cells bearbeiten.
+
+**Fallen für die Verwendung von Aspose.Cells für .NET Kosten an?**  
+Eine kostenlose Testversion ist verfügbar. Für die langfristige Nutzung können Sie den Kauf einer Lizenz in Erwägung ziehen.
+
+**Was passiert, wenn beim Hinzufügen von Arbeitsblättern Fehler auftreten?**  
+Stellen Sie sicher, dass die Dateipfade korrekt sind und Sie über die erforderlichen Berechtigungen zum Lesen/Schreiben von Dateien verfügen.
+
+**Wie gehe ich effizient mit großen Excel-Dateien um?**  
+Nutzen Sie die Streaming-Funktionen von Aspose.Cells und befolgen Sie die Best Practices von .NET für die Speicherverwaltung.
 
 ## Ressourcen
 - [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/)

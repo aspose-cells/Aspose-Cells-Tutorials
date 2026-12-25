@@ -129,15 +129,20 @@ Bây giờ, bạn đã có thể thoải mái tải sổ làm việc Excel, lặ
 **Các bước tiếp theo**:Hãy thử áp dụng các bước này vào một dự án để xem chúng nâng cao hiệu quả như thế nào!
 
 ## Phần Câu hỏi thường gặp
-1. **Phiên bản mới nhất của Aspose.Cells cho Java là gì?**
+
+**Phiên bản mới nhất của Aspose.Cells cho Java là gì?**  
 Phiên bản ổn định mới nhất tính đến thời điểm viết bài này là phiên bản 25.3. Luôn kiểm tra [Tải xuống của Aspose](https://releases.aspose.com/cells/java/) để cập nhật.
-2. **Tôi có thể xóa cài đặt máy in mà không cần giấy phép không?**
+
+**Tôi có thể xóa cài đặt máy in mà không cần giấy phép không?**  
 Có, bạn có thể sử dụng bản dùng thử miễn phí để kiểm tra và phát triển ứng dụng nhưng sẽ có một số hạn chế.
-3. **Tôi phải xử lý lỗi như thế nào khi tải bảng tính?**
+
+**Tôi phải xử lý lỗi như thế nào khi tải bảng tính?**  
 Sử dụng các khối try-catch xung quanh mã khởi tạo sổ làm việc của bạn để quản lý các ngoại lệ một cách hợp lý.
-4. **Những vấn đề thường gặp khi xóa cài đặt máy in là gì?**
+
+**Những vấn đề thường gặp khi xóa cài đặt máy in là gì?**  
 Đảm bảo rằng các trang tính đã được xác định trước khi thực hiện thay đổi.
-5. **Aspose.Cells có thể sử dụng cho các định dạng tệp khác không?**
+
+**Aspose.Cells có thể sử dụng cho các định dạng tệp khác không?**  
 Chắc chắn rồi! Nó hỗ trợ nhiều định dạng khác nhau bao gồm XLS, XLSX, CSV, v.v.
 
 ## Tài nguyên

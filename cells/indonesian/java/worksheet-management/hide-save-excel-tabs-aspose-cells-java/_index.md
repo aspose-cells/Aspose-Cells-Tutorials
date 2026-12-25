@@ -138,16 +138,21 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara menggunakan Java Aspos
 Siap untuk melangkah ke tahap berikutnya? Jelajahi lebih banyak fitur Aspose.Cells dan integrasikan ke dalam proyek Anda!
 
 ## GYIK szekció
-1. **Bagaimana cara menginstal Aspose.Cells untuk Java di lingkungan non-Maven?**
-   - Anda dapat mengunduh file JAR langsung dari situs web Aspose dan menambahkannya ke classpath proyek Anda.
-2. **Használhatom az Aspose.Cells-t más programozási nyelvekkel?**
-   - Ya, Aspose menawarkan pustaka untuk .NET, C++, Android, dan lainnya. Periksa dokumentasi mereka untuk mengetahui spesifikasinya.
-3. **Apa batasan lisensi uji coba gratis?**
-   - Uji coba gratis sering kali memiliki tanda air evaluasi pada dokumen atau sejumlah halaman dokumen yang diproses.
-4. **Bagaimana cara menangani file Excel yang besar tanpa kehabisan memori?**
-   - Gunakan struktur data yang efisien dan lepaskan sumber daya yang tidak digunakan secara berkala untuk mengelola ruang tumpukan Java secara efektif.
-5. **Apakah ada dukungan untuk versi file Excel yang lebih lama (misalnya, .xls)?**
-   - Ya, Aspose.Cells mendukung berbagai format, termasuk format lama seperti .xls.
+
+**Bagaimana cara menginstal Aspose.Cells untuk Java di lingkungan non-Maven?**  
+Anda dapat mengunduh file JAR langsung dari situs web Aspose dan menambahkannya ke classpath proyek Anda.
+
+**Használhatom az Aspose.Cells-t más programozási nyelvekkel?**  
+Ya, Aspose menawarkan pustaka untuk .NET, C++, Android, dan lainnya. Periksa dokumentasi mereka untuk mengetahui spesifikasinya.
+
+**Apa batasan lisensi uji coba gratis?**  
+Uji coba gratis sering kali memiliki tanda air evaluasi pada dokumen atau sejumlah halaman dokumen yang diproses.
+
+**Bagaimana cara menangani file Excel yang besar tanpa kehabisan memori?**  
+Gunakan struktur data yang efisien dan lepaskan sumber daya yang tidak digunakan secara berkala untuk mengelola ruang tumpukan Java secara efektif.
+
+**Apakah ada dukungan untuk versi file Excel yang lebih lama (misalnya, .xls)?**  
+Ya, Aspose.Cells mendukung berbagai format, termasuk format lama seperti .xls.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/java/)

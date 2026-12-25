@@ -169,16 +169,21 @@ Para aquellos que buscan ampliar aún más sus conocimientos, consideren explora
 ¿Listo para empezar a convertir tus archivos HTML en libros de Excel? Visita [El sitio web de Aspose](https://purchase.aspose.com/buy) ¡y obtén una licencia temporal para probar Aspose.Cells hoy mismo!
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.Cells para .NET?**  
-   Una biblioteca sólida que le permite crear, modificar y convertir archivos Excel en aplicaciones .NET.
-2. **¿Puedo usar esto con otros formatos de datos además de HTML?**  
-   Sí, Aspose.Cells admite una variedad de formatos de archivos, incluidos CSV, PDF, JSON y más.
-3. **¿Existe algún costo asociado con el uso de Aspose.Cells para .NET?**  
-   Si bien hay una prueba gratuita disponible, el uso a largo plazo requiere la compra de una licencia.
-4. **¿Cómo manejo archivos HTML grandes?**  
-   Optimice su código para administrar la memoria de manera eficiente y considere procesar el archivo en fragmentos si es necesario.
-5. **¿Puedo personalizar cómo se cargan los datos desde un archivo HTML?**  
-   Sí, mediante el uso `HtmlLoadOptions`Puede adaptar el proceso de carga para satisfacer sus necesidades.
+
+**¿Qué es Aspose.Cells para .NET?**  
+Una biblioteca sólida que le permite crear, modificar y convertir archivos Excel en aplicaciones .NET.
+
+**¿Puedo usar esto con otros formatos de datos además de HTML?**  
+Sí, Aspose.Cells admite una variedad de formatos de archivos, incluidos CSV, PDF, JSON y más.
+
+**¿Existe algún costo asociado con el uso de Aspose.Cells para .NET?**  
+Si bien hay una prueba gratuita disponible, el uso a largo plazo requiere la compra de una licencia.
+
+**¿Cómo manejo archivos HTML grandes?**  
+Optimice su código para administrar la memoria de manera eficiente y considere procesar el archivo en fragmentos si es necesario.
+
+**¿Puedo personalizar cómo se cargan los datos desde un archivo HTML?**  
+Sí, mediante el uso `HtmlLoadOptions`Puede adaptar el proceso de carga para satisfacer sus necesidades.
 
 ## Recursos
 - [Documentación de Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

@@ -164,20 +164,20 @@ Explore más integrando Aspose.Cells en proyectos más grandes o experimentando 
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Cells para Java?**
-   - Es una potente biblioteca que se utiliza para crear, modificar y convertir archivos de Excel mediante programación.
+**¿Qué es Aspose.Cells para Java?**  
+Es una potente biblioteca que se utiliza para crear, modificar y convertir archivos de Excel mediante programación.
 
-2. **¿Cómo obtengo una licencia para Aspose.Cells?**
-   - Puede adquirir una prueba gratuita o comprar una licencia completa en [Sitio web de Aspose](https://purchase.aspose.com/buy).
+**¿Cómo obtengo una licencia para Aspose.Cells?**  
+Puede adquirir una prueba gratuita o comprar una licencia completa en [Sitio web de Aspose](https://purchase.aspose.com/buy).
 
-3. **¿Puedo usar fuentes personalizadas en todos los tipos de documentos de Excel?**
-   - Sí, se pueden aplicar fuentes personalizadas a varios tipos de documentos siempre que sean compatibles con Aspose.Cells.
+**¿Puedo usar fuentes personalizadas en todos los tipos de documentos de Excel?**  
+Sí, se pueden aplicar fuentes personalizadas a varios tipos de documentos siempre que sean compatibles con Aspose.Cells.
 
-4. **¿Qué debo hacer si una fuente no se muestra correctamente?**
-   - Asegúrese de que la ruta del archivo de fuente sea correcta y que su aplicación pueda acceder a él.
+**¿Qué debo hacer si una fuente no se muestra correctamente?**  
+Asegúrese de que la ruta del archivo de fuente sea correcta y que su aplicación pueda acceder a él.
 
-5. **¿Existen limitaciones en la cantidad de fuentes personalizadas que puedo usar?**
-   - Si bien no existe un límite explícito, tenga en cuenta los recursos del sistema cuando utilice archivos de fuentes numerosos o grandes.
+**¿Existen limitaciones en la cantidad de fuentes personalizadas que puedo usar?**  
+Si bien no existe un límite explícito, tenga en cuenta los recursos del sistema cuando utilice archivos de fuentes numerosos o grandes.
 
 ## Recursos
 - [Documentación de Aspose.Cells](https://reference.aspose.com/cells/java/)

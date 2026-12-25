@@ -221,11 +221,14 @@ Zastosuj te techniki w swoim kolejnym projekcie i zobacz, jak mogą usprawnić T
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Cells dla .NET?**
-   - Jest to biblioteka umożliwiająca programistom programistyczne manipulowanie dokumentami Excela bez konieczności instalowania pakietu Microsoft Office.
-2. **Czy mogę używać Aspose.Cells w projektach komercyjnych?**
-   - Tak, ale musisz zakupić licencję lub złożyć wniosek o licencję tymczasową na stronie internetowej Aspose.
-3. **Czy Aspose.Cells obsługuje wszystkie typy wykresów programu Excel?**
-   - Tak, obsługuje szeroką gamę typów wykresów, w tym wykresy kolumnowe, liniowe, kołowe i inne.
-4. **Jakie języki programowania można wykorzystać w Aspose.Cells?**
-   - Obsługuje przede wszystkim języki C# i VB.NET, ale oferuje także interfejsy API dla języków Java, Python i innych.
+**Czym jest Aspose.Cells dla .NET?**  
+Jest to biblioteka umożliwiająca programistom programistyczne manipulowanie dokumentami Excela bez konieczności instalowania pakietu Microsoft Office.
+
+**Czy mogę używać Aspose.Cells w projektach komercyjnych?**  
+Tak, ale musisz zakupić licencję lub złożyć wniosek o licencję tymczasową na stronie internetowej Aspose.
+
+**Czy Aspose.Cells obsługuje wszystkie typy wykresów programu Excel?**  
+Tak, obsługuje szeroką gamę typów wykresów, w tym wykresy kolumnowe, liniowe, kołowe i inne.
+
+**Jakie języki programowania można wykorzystać w Aspose.Cells?**  
+Obsługuje przede wszystkim języki C# i VB.NET, ale oferuje także interfejsy API dla języków Java, Python i innych.

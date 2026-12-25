@@ -137,16 +137,20 @@ Je weet nu hoe je schaduweffecten kunt toepassen met Aspose.Cells voor Java, waa
 
 ## FAQ-sectie
 
-1. **Hoe pas ik schaduweffecten toe op meerdere vormen?**
-   - Doorloop de vormverzameling en pas de `ShadowEffect` aan elke vorm.
-2. **Kan ik schaduwkleuren in Aspose.Cells aanpassen?**
-   - Ja, gebruik de `setColor()` methode op `ShadowEffect`.
-3. **Wat moet ik doen als mijn werkmap niet goed wordt opgeslagen nadat ik effecten heb toegepast?**
-   - Zorg ervoor dat het bestandspad correct is en dat u schrijfrechten hebt.
-4. **Hoe kan ik grote Excel-bestanden efficiënt verwerken met Aspose.Cells?**
-   - Gebruik geheugenefficiënte technieken zoals streaming dataverwerking.
-5. **Is het mogelijk om andere visuele effecten toe te passen met Aspose.Cells?**
-   - Absoluut! Ontdek kleurverloopvullingen, 3D-effecten en meer in de [Aspose-documentatie](https://reference.aspose.com/cells/java/).
+**Hoe pas ik schaduweffecten toe op meerdere vormen?**  
+Doorloop de vormverzameling en pas de `ShadowEffect` aan elke vorm.
+
+**Kan ik schaduwkleuren in Aspose.Cells aanpassen?**  
+Ja, gebruik de `setColor()` methode op `ShadowEffect`.
+
+**Wat moet ik doen als mijn werkmap niet goed wordt opgeslagen nadat ik effecten heb toegepast?**  
+Zorg ervoor dat het bestandspad correct is en dat u schrijfrechten hebt.
+
+**Hoe kan ik grote Excel-bestanden efficiënt verwerken met Aspose.Cells?**  
+Gebruik geheugenefficiënte technieken zoals streaming dataverwerking.
+
+**Is het mogelijk om andere visuele effecten toe te passen met Aspose.Cells?**  
+Absoluut! Ontdek kleurverloopvullingen, 3D-effecten en meer in de [Aspose-documentatie](https://reference.aspose.com/cells/java/).
 
 ## Bronnen
 

@@ -139,20 +139,20 @@ Neste guia, abordamos como abrir uma pasta de trabalho do Excel a partir de um f
 
 ## Seção de perguntas frequentes
 
-1. **Qual é a principal vantagem de usar Aspose.Cells para Java?**
-   - Ele fornece uma API abrangente para manipulação de arquivos do Excel, suportando perfeitamente formatos antigos e modernos.
+**Qual é a principal vantagem de usar Aspose.Cells para Java?**  
+Ele fornece uma API abrangente para manipulação de arquivos do Excel, suportando perfeitamente formatos antigos e modernos.
 
-2. **Posso processar um arquivo do Excel sem salvá-lo no disco primeiro?**
-   - Sim, você pode carregar arquivos diretamente de fluxos, ideal para manipular dados em redes ou aplicativos na memória.
+**Posso processar um arquivo do Excel sem salvá-lo no disco primeiro?**  
+Sim, você pode carregar arquivos diretamente de fluxos, ideal para manipular dados em redes ou aplicativos na memória.
 
-3. **Quais são alguns problemas comuns ao trabalhar com fluxos?**
-   - Esquecer de fechar fluxos é um erro frequente que pode levar a vazamentos de recursos.
+**Quais são alguns problemas comuns ao trabalhar com fluxos?**  
+Esquecer de fechar fluxos é um erro frequente que pode levar a vazamentos de recursos.
 
-4. **Como lidar com exceções durante operações de fluxo?**
-   - Use tentar com recursos ou explícito `try-catch-finally` blocos para garantir que os recursos sejam fechados corretamente em caso de erros.
+**Como lidar com exceções durante operações de fluxo?**  
+Use tentar com recursos ou explícito `try-catch-finally` blocos para garantir que os recursos sejam fechados corretamente em caso de erros.
 
-5. **O Aspose.Cells Java é adequado para processamento de dados em larga escala?**
-   - Sim, seu manuseio eficiente e gerenciamento de memória o tornam ideal para aplicativos de nível empresarial.
+**O Aspose.Cells Java é adequado para processamento de dados em larga escala?**  
+Sim, seu manuseio eficiente e gerenciamento de memória o tornam ideal para aplicativos de nível empresarial.
 
 ## Recursos
 

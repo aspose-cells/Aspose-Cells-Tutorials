@@ -128,16 +128,21 @@ Ebben az oktatóanyagban megtanultad, hogyan használhatod ki az Aspose.Cells fo
 A következő lépések közé tartozik az Aspose.Cells egyéb funkcióinak mélyebb megismerése, vagy a megoldás integrálása nagyobb projektekbe.
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells .NET-hez?**
-   - Robusztus függvénytár Excel-fájlok programozott kezeléséhez, amely számos funkciót kínál, például munkafüzetek létrehozását, adatkezelést és formázást.
-2. **Hogyan telepíthetem az Aspose.Cells-t a projektembe?**
-   - Használja a .NET CLI-t vagy a Package Manager Console-t a fenti beállítási szakaszban leírtak szerint.
-3. **Hozzáadhatok megjegyzéseket egyszerre több cellához?**
-   - Igen, iterálja a cellatartományt, és használja `Comments.Add` minden célcellához.
-4. **Milyen testreszabási lehetőségek érhetők el a hozzászólásokhoz?**
-   - Az Aspose.Cells gazdag API-jával beállíthatod a szöveg igazítását, a betűszínt, a háttérszínt és egyebeket.
-5. **Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**
-   - Használja ki a streamelési funkciókat, és kezelje hatékonyan a memóriát a már nem szükséges objektumok megsemmisítésével.
+
+**Mi az Aspose.Cells .NET-hez?**  
+Robusztus függvénytár Excel-fájlok programozott kezeléséhez, amely számos funkciót kínál, például munkafüzetek létrehozását, adatkezelést és formázást.
+
+**Hogyan telepíthetem az Aspose.Cells-t a projektembe?**  
+Használja a .NET CLI-t vagy a Package Manager Console-t a fenti beállítási szakaszban leírtak szerint.
+
+**Hozzáadhatok megjegyzéseket egyszerre több cellához?**  
+Igen, iterálja a cellatartományt, és használja `Comments.Add` minden célcellához.
+
+**Milyen testreszabási lehetőségek érhetők el a hozzászólásokhoz?**  
+Az Aspose.Cells gazdag API-jával beállíthatod a szöveg igazítását, a betűszínt, a háttérszínt és egyebeket.
+
+**Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**  
+Használja ki a streamelési funkciókat, és kezelje hatékonyan a memóriát a már nem szükséges objektumok megsemmisítésével.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

@@ -101,16 +101,21 @@ Genom att följa den här guiden har du lärt dig hur du exporterar Excel-diagra
 För att utforska ytterligare vad Aspose.Cells kan erbjuda, överväg att kolla in deras dokumentation eller experimentera med ytterligare diagramfunktioner.
 
 ## FAQ-sektion
-1. **Kan jag exportera flera diagram från ett enda kalkylblad?**
-   - Ja, iterera över `Charts` samling för att komma åt varje diagram individuellt.
-2. **Vad används SVGFitToViewPort till?**
-   - Det säkerställer att din exporterade SVG passar inom viewportens dimensioner och bevarar bildförhållandena.
-3. **Hur hanterar jag stora Excel-filer effektivt?**
-   - Använd strömmar och minneseffektiva metoder vid bearbetning av större datamängder.
-4. **Är Aspose.Cells kompatibelt med alla .NET-versioner?**
-   - Ja, den stöder olika .NET Frameworks och .NET Core-versioner.
-5. **Vilka är fördelarna med att använda SVG jämfört med andra format som PNG?**
-   - SVG-filer är skalbara utan att förlora kvalitet och har vanligtvis mindre filstorlekar för vektorgrafik.
+
+**Kan jag exportera flera diagram från ett enda kalkylblad?**  
+Ja, iterera över `Charts` samling för att komma åt varje diagram individuellt.
+
+**Vad används SVGFitToViewPort till?**  
+Det säkerställer att din exporterade SVG passar inom viewportens dimensioner och bevarar bildförhållandena.
+
+**Hur hanterar jag stora Excel-filer effektivt?**  
+Använd strömmar och minneseffektiva metoder vid bearbetning av större datamängder.
+
+**Är Aspose.Cells kompatibelt med alla .NET-versioner?**  
+Ja, den stöder olika .NET Frameworks och .NET Core-versioner.
+
+**Vilka är fördelarna med att använda SVG jämfört med andra format som PNG?**  
+SVG-filer är skalbara utan att förlora kvalitet och har vanligtvis mindre filstorlekar för vektorgrafik.
 
 ## Resurser
 - [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/)

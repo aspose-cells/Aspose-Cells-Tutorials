@@ -172,16 +172,20 @@ Du har bemästrat användningen av smarta markörer med en anpassad datakälla m
 
 ## FAQ-sektion
 
-1. **Hur felsöker jag fel med smarta markörer?**
-   - Kontrollera om det finns stavfel i markörnamnen och se till att alla datafält är korrekt mappade.
-2. **Kan jag använda andra datakällor med smarta markörer?**
-   - Ja, anpassa den här metoden för att arbeta med arrayer, databaser eller webb-API:er.
-3. **Finns det en gräns för antalet smarta markörer per kalkylblad?**
-   - Praktiska begränsningar beror på systemresurser; Aspose.Cells hanterar stora datamängder effektivt.
-4. **Vad händer om jag behöver generera rapporter i PDF-format istället för Excel?**
-   - Aspose.Cells har stöd för att spara dokument i olika format, inklusive PDF. Se dokumentationen för konverteringsalternativ.
-5. **Hur kan jag ytterligare förbättra rapportanpassningen med Aspose.Cells?**
-   - Utforska funktioner som villkorsstyrd formatering, formler och diagramintegration för att berika dina rapporter.
+**Hur felsöker jag fel med smarta markörer?**  
+Kontrollera om det finns stavfel i markörnamnen och se till att alla datafält är korrekt mappade.
+
+**Kan jag använda andra datakällor med smarta markörer?**  
+Ja, anpassa den här metoden för att arbeta med arrayer, databaser eller webb-API:er.
+
+**Finns det en gräns för antalet smarta markörer per kalkylblad?**  
+Praktiska begränsningar beror på systemresurser; Aspose.Cells hanterar stora datamängder effektivt.
+
+**Vad händer om jag behöver generera rapporter i PDF-format istället för Excel?**  
+Aspose.Cells har stöd för att spara dokument i olika format, inklusive PDF. Se dokumentationen för konverteringsalternativ.
+
+**Hur kan jag ytterligare förbättra rapportanpassningen med Aspose.Cells?**  
+Utforska funktioner som villkorsstyrd formatering, formler och diagramintegration för att berika dina rapporter.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/cells/net/)

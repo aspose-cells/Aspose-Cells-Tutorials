@@ -162,16 +162,21 @@ Trong suốt hướng dẫn này, chúng tôi đã khám phá cách tạo, truy 
 Để hiểu sâu hơn về Aspose.Cells, hãy khám phá [tài liệu chính thức](https://reference.aspose.com/cells/java/) hoặc thử tự mình thực hiện các kịch bản phức tạp hơn. Đừng ngần ngại tham gia [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9) để được cộng đồng hỗ trợ và có thêm thông tin chi tiết.
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để cài đặt Aspose.Cells vào dự án Java của tôi?**
-   - Sử dụng các phụ thuộc Maven hoặc Gradle như đã mô tả trước đó.
-2. **Tôi có thể định dạng ô mà không sử dụng kiểu không?**
-   - Mặc dù có thể định dạng trực tiếp, nhưng việc sử dụng kiểu sẽ đảm bảo tính nhất quán trên toàn bộ sổ làm việc của bạn.
-3. **Lợi ích của việc sử dụng giấy phép tạm thời là gì?**
-   - Giấy phép tạm thời sẽ loại bỏ những hạn chế trong đánh giá, cho phép truy cập đầy đủ tính năng cho mục đích thử nghiệm.
-4. **Làm thế nào để xử lý các tập dữ liệu lớn bằng Aspose.Cells?**
-   - Tối ưu hóa việc sử dụng bộ nhớ và sử dụng các kỹ thuật phân trang để quản lý hiệu suất hiệu quả.
-5. **Aspose.Cells có hỗ trợ đa luồng không?**
-   - Mặc dù các hoạt động của Aspose.Cells an toàn với luồng, nhưng có thể cần các mẫu thiết kế cụ thể tùy thuộc vào cách triển khai của bạn.
+
+**Làm thế nào để cài đặt Aspose.Cells vào dự án Java của tôi?**  
+Sử dụng các phụ thuộc Maven hoặc Gradle như đã mô tả trước đó.
+
+**Tôi có thể định dạng ô mà không sử dụng kiểu không?**  
+Mặc dù có thể định dạng trực tiếp, nhưng việc sử dụng kiểu sẽ đảm bảo tính nhất quán trên toàn bộ sổ làm việc của bạn.
+
+**Lợi ích của việc sử dụng giấy phép tạm thời là gì?**  
+Giấy phép tạm thời sẽ loại bỏ những hạn chế trong đánh giá, cho phép truy cập đầy đủ tính năng cho mục đích thử nghiệm.
+
+**Làm thế nào để xử lý các tập dữ liệu lớn bằng Aspose.Cells?**  
+Tối ưu hóa việc sử dụng bộ nhớ và sử dụng các kỹ thuật phân trang để quản lý hiệu suất hiệu quả.
+
+**Aspose.Cells có hỗ trợ đa luồng không?**  
+Mặc dù các hoạt động của Aspose.Cells an toàn với luồng, nhưng có thể cần các mẫu thiết kế cụ thể tùy thuộc vào cách triển khai của bạn.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/cells/java/)

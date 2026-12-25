@@ -161,20 +161,20 @@ Experimente diferentes estilos e condições para personalizar ainda mais sua ap
 
 ## Seção de perguntas frequentes (H2)
 
-1. **O que é Aspose.Cells para .NET?**
-   - Uma biblioteca para gerenciar arquivos do Excel programaticamente, oferecendo uma ampla gama de funcionalidades, incluindo formatação condicional.
+**O que é Aspose.Cells para .NET?**  
+Uma biblioteca para gerenciar arquivos do Excel programaticamente, oferecendo uma ampla gama de funcionalidades, incluindo formatação condicional.
 
-2. **Como instalo o Aspose.Cells?**
-   - Use o gerenciador de pacotes NuGet ou o .NET CLI, conforme descrito na seção de configuração.
+**Como instalo o Aspose.Cells?**  
+Use o gerenciador de pacotes NuGet ou o .NET CLI, conforme descrito na seção de configuração.
 
-3. **Posso aplicar estilos diferentes em linhas alternadas?**
-   - Sim, personalize o `Style` objeto com várias propriedades, como cor da fonte e tipo de padrão.
+**Posso aplicar estilos diferentes em linhas alternadas?**  
+Sim, personalize o `Style` objeto com várias propriedades, como cor da fonte e tipo de padrão.
 
-4. **Quais são alguns problemas comuns ao aplicar formatação condicional?**
-   - Fórmulas ou caminhos incorretos podem levar a erros; certifique-se de que todos os parâmetros estejam definidos corretamente.
+**Quais são alguns problemas comuns ao aplicar formatação condicional?**  
+Fórmulas ou caminhos incorretos podem levar a erros; certifique-se de que todos os parâmetros estejam definidos corretamente.
 
-5. **Como posso estender essa funcionalidade para cenários mais complexos?**
-   - Explore a documentação do Aspose.Cells para recursos avançados, como validação de dados, criação de gráficos e tabelas dinâmicas.
+**Como posso estender essa funcionalidade para cenários mais complexos?**  
+Explore a documentação do Aspose.Cells para recursos avançados, como validação de dados, criação de gráficos e tabelas dinâmicas.
 
 ## Recursos
 - [Documentação do Aspose.Cells](https://reference.aspose.com/cells/net/)

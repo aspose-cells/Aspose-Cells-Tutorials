@@ -128,16 +128,21 @@ In diesem Tutorial haben Sie gelernt, wie Sie die Leistungsfähigkeit von Aspose
 Zu den nächsten Schritten gehört es, tiefer in andere Funktionen von Aspose.Cells einzutauchen oder diese Lösung in größere Projekte zu integrieren.
 
 ## FAQ-Bereich
-1. **Was ist Aspose.Cells für .NET?**
-   - Eine robuste Bibliothek zur programmgesteuerten Bearbeitung von Excel-Dateien, die eine breite Palette an Funktionen wie Arbeitsmappenerstellung, Datenverwaltung und Formatierung bietet.
-2. **Wie installiere ich Aspose.Cells in meinem Projekt?**
-   - Verwenden Sie die .NET-CLI oder die Paket-Manager-Konsole, wie im obigen Setup-Abschnitt beschrieben.
-3. **Kann ich mehreren Zellen gleichzeitig Kommentare hinzufügen?**
-   - Ja, iterieren Sie durch einen Zellbereich und verwenden Sie `Comments.Add` für jede Zielzelle.
-4. **Welche Anpassungsmöglichkeiten gibt es für Kommentare?**
-   - Sie können die Textausrichtung, Schriftfarbe, Hintergrundfarbe und mehr mit der umfangreichen API von Aspose.Cells anpassen.
-5. **Wie gehe ich effizient mit großen Excel-Dateien um?**
-   - Nutzen Sie Streaming-Funktionen und verwalten Sie den Speicher effektiv, indem Sie Objekte entsorgen, wenn sie nicht mehr benötigt werden.
+
+**Was ist Aspose.Cells für .NET?**  
+Eine robuste Bibliothek zur programmgesteuerten Bearbeitung von Excel-Dateien, die eine breite Palette an Funktionen wie Arbeitsmappenerstellung, Datenverwaltung und Formatierung bietet.
+
+**Wie installiere ich Aspose.Cells in meinem Projekt?**  
+Verwenden Sie die .NET-CLI oder die Paket-Manager-Konsole, wie im obigen Setup-Abschnitt beschrieben.
+
+**Kann ich mehreren Zellen gleichzeitig Kommentare hinzufügen?**  
+Ja, iterieren Sie durch einen Zellbereich und verwenden Sie `Comments.Add` für jede Zielzelle.
+
+**Welche Anpassungsmöglichkeiten gibt es für Kommentare?**  
+Sie können die Textausrichtung, Schriftfarbe, Hintergrundfarbe und mehr mit der umfangreichen API von Aspose.Cells anpassen.
+
+**Wie gehe ich effizient mit großen Excel-Dateien um?**  
+Nutzen Sie Streaming-Funktionen und verwalten Sie den Speicher effektiv, indem Sie Objekte entsorgen, wenn sie nicht mehr benötigt werden.
 
 ## Ressourcen
 - [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/)

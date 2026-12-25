@@ -112,20 +112,21 @@ Beim Arbeiten mit großen Dateien oder zahlreichen OLE-Objekten:
 Sie haben nun gelernt, wie Sie mit Aspose.Cells für .NET auf die Beschriftungen von OLE-Objekten zugreifen und diese ändern können. Diese Funktion verbessert Ihre Möglichkeiten zur Automatisierung und Optimierung der Excel-Dateiverwaltung in Ihren Anwendungen erheblich. Für weitere Informationen können Sie sich auch mit den weiteren Funktionen von Aspose.Cells befassen, beispielsweise mit der Diagrammbearbeitung oder den Datenimport-/-exportfunktionen.
 
 ## FAQ-Bereich
-1. **Was ist ein OLE-Objekt in Excel?**
-   Ein OLE-Objekt (Object Linking and Embedding) ermöglicht das Einbetten von Dateien aus verschiedenen Anwendungen in Excel-Tabellen.
 
-2. **Kann ich mit Aspose.Cells mehrere OLE-Objekte gleichzeitig ändern?**
-   Ja, Sie können iterieren durch die `OleObjects` Sammlung, um auf jedes Objekt einzeln zuzugreifen und es zu ändern.
+**Was ist ein OLE-Objekt in Excel?**  
+Ein OLE-Objekt (Object Linking and Embedding) ermöglicht das Einbetten von Dateien aus verschiedenen Anwendungen in Excel-Tabellen.
 
-3. **Gibt es eine Begrenzung für die Anzahl der OLE-Objekte, die ich in einer Excel-Datei mit Aspose.Cells verarbeiten kann?**
-   Obwohl Aspose.Cells große Dateien effizient verarbeitet, kann die Leistung je nach Systemressourcen variieren.
+**Kann ich mit Aspose.Cells mehrere OLE-Objekte gleichzeitig ändern?**  
+Ja, Sie können iterieren durch die `OleObjects` Sammlung, um auf jedes Objekt einzeln zuzugreifen und es zu ändern.
 
-4. **Wie gehe ich mit Fehlern beim Zugriff auf OLE-Objekte um?**
-   Implementieren Sie Try-Catch-Blöcke, um Ausnahmen, die während der Dateibearbeitung auftreten können, ordnungsgemäß zu verwalten.
+**Gibt es eine Begrenzung für die Anzahl der OLE-Objekte, die ich in einer Excel-Datei mit Aspose.Cells verarbeiten kann?**  
+Obwohl Aspose.Cells große Dateien effizient verarbeitet, kann die Leistung je nach Systemressourcen variieren.
 
-5. **Kann ich Aspose.Cells für .NET in einer Nicht-.NET-Umgebung verwenden?**
-   Obwohl Aspose in erster Linie für .NET entwickelt wurde, bietet es Versionen seiner Bibliotheken für andere Umgebungen wie Java und C++ an.
+**Wie gehe ich mit Fehlern beim Zugriff auf OLE-Objekte um?**  
+Implementieren Sie Try-Catch-Blöcke, um Ausnahmen, die während der Dateibearbeitung auftreten können, ordnungsgemäß zu verwalten.
+
+**Kann ich Aspose.Cells für .NET in einer Nicht-.NET-Umgebung verwenden?**  
+Obwohl Aspose in erster Linie für .NET entwickelt wurde, bietet es Versionen seiner Bibliotheken für andere Umgebungen wie Java und C++ an.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/)

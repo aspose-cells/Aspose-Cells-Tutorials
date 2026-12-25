@@ -143,16 +143,21 @@ Al usar Aspose.Cells para Java, puede personalizar fácilmente la configuración
 - Únete a la [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9) Para asistencia y actualizaciones de la comunidad
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo configuro Aspose.Cells en mi proyecto Java?**
-   - Utilice las dependencias de Maven o Gradle para agregar Aspose.Cells, lo que garantiza que su `pom.xml` o `build.gradle` Se actualiza en consecuencia.
-2. **¿Puedo utilizar esta función con otras versiones de archivos de Excel (por ejemplo, .xlsx)?**
-   - Sí, Aspose.Cells admite varios formatos de archivo, incluidos `.xls` y `.xlsx`.
-3. **¿Qué pasa si las barras de desplazamiento no se ocultan como se espera?**
-   - Verifique la ruta de su libro de trabajo, asegúrese de que las dependencias estén configuradas correctamente y consulte la documentación de Aspose para solucionar problemas.
-4. **¿Tiene algún coste utilizar Aspose.Cells?**
-   - Hay una prueba gratuita disponible; también puede obtener una licencia temporal o comprar acceso completo según sus necesidades.
-5. **¿Cómo integro estas configuraciones en mi aplicación Java existente?**
-   - Incorpore el código de muestra proporcionado, ajustando las rutas de archivos y la configuración según sea necesario para una integración perfecta.
+
+**¿Cómo configuro Aspose.Cells en mi proyecto Java?**  
+Utilice las dependencias de Maven o Gradle para agregar Aspose.Cells, lo que garantiza que su `pom.xml` o `build.gradle` Se actualiza en consecuencia.
+
+**¿Puedo utilizar esta función con otras versiones de archivos de Excel (por ejemplo, .xlsx)?**  
+Sí, Aspose.Cells admite varios formatos de archivo, incluidos `.xls` y `.xlsx`.
+
+**¿Qué pasa si las barras de desplazamiento no se ocultan como se espera?**  
+Verifique la ruta de su libro de trabajo, asegúrese de que las dependencias estén configuradas correctamente y consulte la documentación de Aspose para solucionar problemas.
+
+**¿Tiene algún coste utilizar Aspose.Cells?**  
+Hay una prueba gratuita disponible; también puede obtener una licencia temporal o comprar acceso completo según sus necesidades.
+
+**¿Cómo integro estas configuraciones en mi aplicación Java existente?**  
+Incorpore el código de muestra proporcionado, ajustando las rutas de archivos y la configuración según sea necesario para una integración perfecta.
 
 ## Recursos
 - [Documentación de Aspose.Cells](https://reference.aspose.com/cells/java/)

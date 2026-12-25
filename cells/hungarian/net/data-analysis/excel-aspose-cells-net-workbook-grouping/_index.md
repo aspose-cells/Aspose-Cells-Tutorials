@@ -159,20 +159,20 @@ Készen állsz arra, hogy Excel-készségeidet a következő szintre emeld? Pró
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells .NET-hez?**  
-   Egy hatékony függvénykönyvtár Excel-fájlok programozott kezeléséhez és manipulálásához.
-   
-2. **Hogyan telepíthetem az Aspose.Cells-t a gépemre?**  
-   Használja a .NET CLI-t vagy a csomagkezelőt a fent részletezettek szerint.
+**Mi az Aspose.Cells .NET-hez?**  
+Egy hatékony függvénykönyvtár Excel-fájlok programozott kezeléséhez és manipulálásához.
 
-3. **Csoportosíthatok egyszerre több sort vagy oszlopot is?**  
-   Igen, beállíthatod `StartRow`, `TotalCount` sorokhoz és `StartColumn`, `TotalCount` az oszlopokhoz ennek megfelelően.
+**Hogyan telepíthetem az Aspose.Cells-t a gépemre?**  
+Használja a .NET CLI-t vagy a csomagkezelőt a fent részletezettek szerint.
 
-4. **Mi van, ha az Excel-fájlom túl nagy ahhoz, hogy hatékonyan kezeljem?**  
-   Fontold meg az adatfeldolgozás darabokban történő optimalizálását, vagy az Aspose.Cells fejlett funkcióinak, például a streamelésnek a használatát.
+**Csoportosíthatok egyszerre több sort vagy oszlopot is?**  
+Igen, beállíthatod `StartRow`, `TotalCount` sorokhoz és `StartColumn`, `TotalCount` az oszlopokhoz ennek megfelelően.
 
-5. **Hol találok további forrásokat az Aspose.Cells-szel kapcsolatban?**  
-   Ellenőrizze a [Aspose dokumentáció](https://reference.aspose.com/cells/net/) és további linkek átfogó útmutatókhoz és támogatáshoz.
+**Mi van, ha az Excel-fájlom túl nagy ahhoz, hogy hatékonyan kezeljem?**  
+Fontold meg az adatfeldolgozás darabokban történő optimalizálását, vagy az Aspose.Cells fejlett funkcióinak, például a streamelésnek a használatát.
+
+**Hol találok további forrásokat az Aspose.Cells-szel kapcsolatban?**  
+Ellenőrizze a [Aspose dokumentáció](https://reference.aspose.com/cells/net/) és további linkek átfogó útmutatókhoz és támogatáshoz.
 
 ## Erőforrás
 

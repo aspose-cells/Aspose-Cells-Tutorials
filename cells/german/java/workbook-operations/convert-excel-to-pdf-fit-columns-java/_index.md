@@ -165,20 +165,20 @@ Bereit zum Ausprobieren? Beginnen Sie noch heute mit der Umsetzung dieser Schrit
 
 ## FAQ-Bereich
 
-1. **Welche Java-Version ist für Aspose.Cells mindestens erforderlich?** 
-   Sie benötigen mindestens Java 8, um mit Aspose.Cells für Java zu arbeiten.
+**Welche Java-Version ist für Aspose.Cells mindestens erforderlich?**  
+Sie benötigen mindestens Java 8, um mit Aspose.Cells für Java zu arbeiten.
 
-2. **Wie verarbeite ich große Dateien, ohne dass es zu Speicherproblemen kommt?**
-   Optimieren Sie die JVM-Einstellungen und erwägen Sie bei Bedarf die Aufteilung von Aufgaben.
+**Wie verarbeite ich große Dateien, ohne dass es zu Speicherproblemen kommt?**  
+Optimieren Sie die JVM-Einstellungen und erwägen Sie bei Bedarf die Aufteilung von Aufgaben.
 
-3. **Kann ich Aspose.Cells in einem kommerziellen Projekt verwenden?**
-   Ja, aber stellen Sie sicher, dass Sie über die entsprechende Lizenz für den Zugriff auf alle Funktionen verfügen.
+**Kann ich Aspose.Cells in einem kommerziellen Projekt verwenden?**  
+Ja, aber stellen Sie sicher, dass Sie über die entsprechende Lizenz für den Zugriff auf alle Funktionen verfügen.
 
-4. **Was passiert, wenn meine Excel-Datei Bilder enthält? Bleiben diese im PDF erhalten?**
-   Bilder bleiben während der Konvertierung erhalten. Überprüfen Sie die Einstellungen zur Anpassung der Bildqualität.
+**Was passiert, wenn meine Excel-Datei Bilder enthält? Bleiben diese im PDF erhalten?**  
+Bilder bleiben während der Konvertierung erhalten. Überprüfen Sie die Einstellungen zur Anpassung der Bildqualität.
 
-5. **Wie passe ich die Seitenausrichtung beim Speichern als PDF an?**
-   Verwenden Sie zusätzliche `PdfSaveOptions` Eigenschaften wie `setPageOrientation()` um die gewünschte Ausrichtung einzustellen.
+**Wie passe ich die Seitenausrichtung beim Speichern als PDF an?**  
+Verwenden Sie zusätzliche `PdfSaveOptions` Eigenschaften wie `setPageOrientation()` um die gewünschte Ausrichtung einzustellen.
 
 ## Ressourcen
 - [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/java/)

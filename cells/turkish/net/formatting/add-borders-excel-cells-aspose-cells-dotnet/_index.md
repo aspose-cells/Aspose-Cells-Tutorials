@@ -124,16 +124,22 @@ Aspose.Cells for .NET kullanarak hücrelere kenarlık eklemek, verilerinizin sun
 - Grafikler veya formüller gibi ek Aspose.Cells işlevlerini keşfedin.
 **E-tablolarınızı geliştirmeye hazır mısınız? Bugün Aspose.Cells kullanarak kenarlıklar eklemeyi deneyin!**
 ## SSS Bölümü
-1. **Aspose.Cells for .NET nedir?**
-   - Microsoft Office'in kurulmasına gerek kalmadan .NET uygulamalarında Excel dosyalarının düzenlenmesine olanak sağlayan bir kütüphane.
-2. **Özel kenarlık stilleri nasıl eklerim?**
-   - Kullanmak `LineStyle` Ve `Color` içindeki özellikler `Style.Borders` sınırları özelleştirmek için dizi.
-3. **Aspose.Cells büyük Excel dosyalarını verimli bir şekilde yönetebilir mi?**
-   - Evet, büyük veri kümeleriyle performansı optimize etmek için çeşitli seçenekler sunar.
-4. **Aspose.Cells hakkında ek kaynakları nerede bulabilirim?**
-   - Ziyaret etmek [Aspose Belgeleri](https://reference.aspose.com/cells/net/) kapsamlı kılavuzlar ve API referansları için.
-5. **Sorunla karşılaşırsam destek alabileceğim bir yer var mı?**
-   - Evet, yardım isteyebilirsiniz [Aspose Forum](https://forum.aspose.com/c/cells/9).
+
+**Aspose.Cells for .NET nedir?**  
+Microsoft Office'in kurulmasına gerek kalmadan .NET uygulamalarında Excel dosyalarının düzenlenmesine olanak sağlayan bir kütüphane.
+
+**Özel kenarlık stilleri nasıl eklerim?**  
+Kullanmak `LineStyle` Ve `Color` içindeki özellikler `Style.Borders` sınırları özelleştirmek için dizi.
+
+**Aspose.Cells büyük Excel dosyalarını verimli bir şekilde yönetebilir mi?**  
+Evet, büyük veri kümeleriyle performansı optimize etmek için çeşitli seçenekler sunar.
+
+**Aspose.Cells hakkında ek kaynakları nerede bulabilirim?**  
+Ziyaret etmek [Aspose Belgeleri](https://reference.aspose.com/cells/net/) kapsamlı kılavuzlar ve API referansları için.
+
+**Sorunla karşılaşırsam destek alabileceğim bir yer var mı?**  
+Evet, yardım isteyebilirsiniz [Aspose Forum](https://forum.aspose.com/c/cells/9).
+
 ## Kaynaklar
 - **Belgeleme**: Ayrıntılı kılavuzları keşfedin [Aspose Belgeleri](https://reference.aspose.com/cells/net/)
 - **İndirmek**: Aspose.Cells'i kullanmaya başlayın [Burada](https://releases.aspose.com/cells/net/)

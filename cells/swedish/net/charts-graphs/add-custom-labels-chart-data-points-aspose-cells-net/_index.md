@@ -162,20 +162,21 @@ Du har nu lärt dig hur du lägger till anpassade etiketter till datapunkter i e
 Försök att implementera den här lösningen i dina projekt och experimentera med olika diagramtyper och konfigurationer!
 
 ## FAQ-sektion
-1. **Vad är Aspose.Cells för .NET?**  
-   Det är ett bibliotek som låter utvecklare arbeta med Excel-filer programmatiskt och erbjuder funktioner som att läsa, skriva och ändra kalkylblad.
 
-2. **Kan jag lägga till etiketter till alla typer av diagram i Aspose.Cells?**  
-   Ja, du kan anpassa datapunktsetiketter i olika diagramtyper, inklusive stapeldiagram, linjediagram, cirkeldiagram och punktdiagram.
+**Vad är Aspose.Cells för .NET?**  
+Det är ett bibliotek som låter utvecklare arbeta med Excel-filer programmatiskt och erbjuder funktioner som att läsa, skriva och ändra kalkylblad.
 
-3. **Hur hanterar jag stora datamängder när jag lägger till anpassade etiketter?**  
-   Optimera prestanda genom att bearbeta data effektivt och använda Aspose.Cells funktioner utformade för att hantera stora filer.
+**Kan jag lägga till etiketter till alla typer av diagram i Aspose.Cells?**  
+Ja, du kan anpassa datapunktsetiketter i olika diagramtyper, inklusive stapeldiagram, linjediagram, cirkeldiagram och punktdiagram.
 
-4. **Finns det en gräns för antalet anpassade etiketter jag kan lägga till?**  
-   Det finns inga explicita begränsningar, men du bör vara uppmärksam på Excels rad- och cellbegränsningar när du hanterar omfattande datamängder.
+**Hur hanterar jag stora datamängder när jag lägger till anpassade etiketter?**  
+Optimera prestanda genom att bearbeta data effektivt och använda Aspose.Cells funktioner utformade för att hantera stora filer.
 
-5. **Kan jag ändra etikettformatering i Aspose.Cells?**  
-   Ja, Aspose.Cells erbjuder alternativ för att ändra etikettens teckensnitt, färger och positioner för att passa dina stilbehov.
+**Finns det en gräns för antalet anpassade etiketter jag kan lägga till?**  
+Det finns inga explicita begränsningar, men du bör vara uppmärksam på Excels rad- och cellbegränsningar när du hanterar omfattande datamängder.
+
+**Kan jag ändra etikettformatering i Aspose.Cells?**  
+Ja, Aspose.Cells erbjuder alternativ för att ändra etikettens teckensnitt, färger och positioner för att passa dina stilbehov.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/cells/net/)

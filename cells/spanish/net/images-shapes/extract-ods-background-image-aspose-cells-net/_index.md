@@ -126,16 +126,21 @@ En este tutorial, explicamos cómo extraer y guardar una imagen de fondo ODS con
 ¿Listo para probarlo? ¡Consulta la documentación y empieza a implementarlo!
 
 ## Sección de preguntas frecuentes
-1. **¿Para qué se utiliza Aspose.Cells para .NET?**
-   - Es una biblioteca para crear, manipular y convertir archivos de hojas de cálculo en aplicaciones .NET.
-2. **¿Puedo utilizar Aspose.Cells con diferentes formatos de archivo?**
-   - Sí, admite varios formatos, incluidos XLSX, CSV, ODS y más.
-3. **¿Existe algún costo por utilizar Aspose.Cells?**
-   - Puedes comenzar con una prueba gratuita; para tener acceso completo, existen opciones de compra o licencias temporales.
-4. **¿Cómo manejo archivos grandes de manera eficiente en .NET con Aspose.Cells?**
-   - Utilice técnicas que hagan un uso eficiente de la memoria, como la eliminación adecuada de objetos y secuencias.
-5. **¿Puedo extraer imágenes de otras secciones de la hoja de cálculo además de los fondos?**
-   - Sí, Aspose.Cells permite la extracción de imágenes incrustadas dentro de celdas o como parte de gráficos.
+
+**¿Para qué se utiliza Aspose.Cells para .NET?**  
+Es una biblioteca para crear, manipular y convertir archivos de hojas de cálculo en aplicaciones .NET.
+
+**¿Puedo utilizar Aspose.Cells con diferentes formatos de archivo?**  
+Sí, admite varios formatos, incluidos XLSX, CSV, ODS y más.
+
+**¿Existe algún costo por utilizar Aspose.Cells?**  
+Puedes comenzar con una prueba gratuita; para tener acceso completo, existen opciones de compra o licencias temporales.
+
+**¿Cómo manejo archivos grandes de manera eficiente en .NET con Aspose.Cells?**  
+Utilice técnicas que hagan un uso eficiente de la memoria, como la eliminación adecuada de objetos y secuencias.
+
+**¿Puedo extraer imágenes de otras secciones de la hoja de cálculo además de los fondos?**  
+Sí, Aspose.Cells permite la extracción de imágenes incrustadas dentro de celdas o como parte de gráficos.
 
 ## Recursos
 - [Documentación de Aspose.Cells](https://reference.aspose.com/cells/net/)

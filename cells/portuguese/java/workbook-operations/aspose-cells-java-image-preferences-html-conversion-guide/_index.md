@@ -134,17 +134,22 @@ Seguindo este guia, você aprendeu a definir preferências de imagem ao converte
 Para uma exploração mais aprofundada, considere explorar outras opções de conversão fornecidas pelo Aspose.Cells ou seus recursos com PDFs e planilhas.
 
 ## Seção de perguntas frequentes
-1. **Quais são os problemas comuns ao converter Excel para HTML?**
-   - Certifique-se de que todos os caminhos de arquivo estejam corretos.
-   - Verifique se a codificação Base64 está habilitada para imagens.
-2. **Posso usar esse método para grandes conjuntos de dados?**
-   - Sim, mas considere otimizar o uso da memória e os tempos de processamento.
-3. **Como posso incorporar gráficos como imagens na saída HTML?**
-   - Usar `setExportImagesAsBase64(true)` para garantir que os gráficos sejam incorporados corretamente.
-4. **E se meu HTML convertido não for exibido corretamente nos navegadores?**
-   - Verifique se as configurações do HtmlSaveOptions estão alinhadas com os requisitos do seu navegador.
-5. **Existe uma maneira de personalizar a aparência das imagens no HTML de saída?**
-   - Personalize usando CSS no arquivo HTML gerado para ajustes de estilo e layout.
+
+**Quais são os problemas comuns ao converter Excel para HTML?**  
+Certifique-se de que todos os caminhos de arquivo estejam corretos.
+- Verifique se a codificação Base64 está habilitada para imagens.
+
+**Posso usar esse método para grandes conjuntos de dados?**  
+Sim, mas considere otimizar o uso da memória e os tempos de processamento.
+
+**Como posso incorporar gráficos como imagens na saída HTML?**  
+Usar `setExportImagesAsBase64(true)` para garantir que os gráficos sejam incorporados corretamente.
+
+**E se meu HTML convertido não for exibido corretamente nos navegadores?**  
+Verifique se as configurações do HtmlSaveOptions estão alinhadas com os requisitos do seu navegador.
+
+**Existe uma maneira de personalizar a aparência das imagens no HTML de saída?**  
+Personalize usando CSS no arquivo HTML gerado para ajustes de estilo e layout.
 
 ## Recursos
 - **Documentação**: [Referência Java Aspose.Cells](https://reference.aspose.com/cells/java/)

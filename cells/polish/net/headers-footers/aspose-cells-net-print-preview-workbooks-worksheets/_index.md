@@ -141,16 +141,21 @@ Omówiliśmy, jak zaimplementować podgląd wydruku w skoroszytach i arkuszach r
 Gotowy pójść o krok dalej? Spróbuj wdrożyć te rozwiązania w swoich projektach już dziś!
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.Cells dla .NET?**
-   - Kompleksowa biblioteka umożliwiająca programistom programowe zarządzanie plikami Excel w aplikacjach .NET.
-2. **Czy mogę używać Aspose.Cells bez zakupu, jeśli moje potrzeby są ograniczone?**
-   - Tak, możesz zacząć od bezpłatnej wersji próbnej i ocenić jej funkcje przed zakupem pełnej licencji.
-3. **Czy można dostosować opcje drukowania w Aspose.Cells?**
-   - Oczywiście! Możesz dostosować różne ustawienia za pomocą `ImageOrPrintOptions` zajęcia dostosowane do Twoich konkretnych wymagań.
-4. **Jak obsługiwać duże pliki Excela za pomocą Aspose.Cells?**
-   - Stosuj efektywne metody zarządzania pamięcią i, jeśli to konieczne, rozważ podzielenie dużych plików na mniejsze segmenty.
-5. **Czy istnieją jakieś ograniczenia przy generowaniu podglądu wydruku?**
-   - Chociaż Aspose.Cells jest bardzo rozbudowany, aby odblokować pełen zakres jego możliwości, należy przestrzegać warunków licencji dotyczących użytku komercyjnego.
+
+**Czym jest Aspose.Cells dla .NET?**  
+Kompleksowa biblioteka umożliwiająca programistom programowe zarządzanie plikami Excel w aplikacjach .NET.
+
+**Czy mogę używać Aspose.Cells bez zakupu, jeśli moje potrzeby są ograniczone?**  
+Tak, możesz zacząć od bezpłatnej wersji próbnej i ocenić jej funkcje przed zakupem pełnej licencji.
+
+**Czy można dostosować opcje drukowania w Aspose.Cells?**  
+Oczywiście! Możesz dostosować różne ustawienia za pomocą `ImageOrPrintOptions` zajęcia dostosowane do Twoich konkretnych wymagań.
+
+**Jak obsługiwać duże pliki Excela za pomocą Aspose.Cells?**  
+Stosuj efektywne metody zarządzania pamięcią i, jeśli to konieczne, rozważ podzielenie dużych plików na mniejsze segmenty.
+
+**Czy istnieją jakieś ograniczenia przy generowaniu podglądu wydruku?**  
+Chociaż Aspose.Cells jest bardzo rozbudowany, aby odblokować pełen zakres jego możliwości, należy przestrzegać warunków licencji dotyczących użytku komercyjnego.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/cells/net/)

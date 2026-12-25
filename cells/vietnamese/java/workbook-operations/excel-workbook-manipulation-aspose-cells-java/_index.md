@@ -145,16 +145,20 @@ Khám phá các tính năng bổ sung của Aspose.Cells như thao tác biểu �
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Cells là gì?**
-   - Một thư viện Java để thao tác với tệp Excel mà không cần cài đặt Microsoft Office.
-2. **Tôi phải xử lý ngoại lệ như thế nào khi sử dụng Aspose.Cells?**
-   - Sử dụng khối try-catch để quản lý lỗi một cách hiệu quả trong các thao tác trên sổ làm việc.
-3. **Tôi có thể sử dụng Aspose.Cells với các phiên bản tệp Excel cũ hơn không?**
-   - Có, nó hỗ trợ nhiều định dạng khác nhau bao gồm cả những định dạng cũ hơn như `.xls`.
-4. **Có giới hạn số lượng bài tập mà tôi có thể thao tác không?**
-   - Thư viện xử lý hiệu quả các sổ làm việc lớn nhưng hãy lưu ý đến tài nguyên hệ thống.
-5. **Làm thế nào để tối ưu hóa hiệu suất khi xử lý các tệp lớn?**
-   - Tập trung vào các phạm vi dữ liệu cụ thể và sử dụng các biện pháp quản lý bộ nhớ tốt nhất.
+**Aspose.Cells là gì?**  
+Một thư viện Java để thao tác với tệp Excel mà không cần cài đặt Microsoft Office.
+
+**Tôi phải xử lý ngoại lệ như thế nào khi sử dụng Aspose.Cells?**  
+Sử dụng khối try-catch để quản lý lỗi một cách hiệu quả trong các thao tác trên sổ làm việc.
+
+**Tôi có thể sử dụng Aspose.Cells với các phiên bản tệp Excel cũ hơn không?**  
+Có, nó hỗ trợ nhiều định dạng khác nhau bao gồm cả những định dạng cũ hơn như `.xls`.
+
+**Có giới hạn số lượng bài tập mà tôi có thể thao tác không?**  
+Thư viện xử lý hiệu quả các sổ làm việc lớn nhưng hãy lưu ý đến tài nguyên hệ thống.
+
+**Làm thế nào để tối ưu hóa hiệu suất khi xử lý các tệp lớn?**  
+Tập trung vào các phạm vi dữ liệu cụ thể và sử dụng các biện pháp quản lý bộ nhớ tốt nhất.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/java/)

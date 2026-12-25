@@ -165,20 +165,20 @@ Készen állsz kipróbálni? Kezdd el még ma megvalósítani ezeket a lépések
 
 ## GYIK szekció
 
-1. **Mi a minimális Java verzió, amire szüksége van az Aspose.Cells-hez?** 
-   Legalább Java 8-as verzióra van szükség az Aspose.Cells for Java használatához.
+**Mi a minimális Java verzió, amire szüksége van az Aspose.Cells-hez?**  
+Legalább Java 8-as verzióra van szükség az Aspose.Cells for Java használatához.
 
-2. **Hogyan kezelhetek nagy fájlokat memóriaproblémák nélkül?**
-   Optimalizálja a JVM beállításait, és szükség esetén fontolja meg a feladatok lebontását.
+**Hogyan kezelhetek nagy fájlokat memóriaproblémák nélkül?**  
+Optimalizálja a JVM beállításait, és szükség esetén fontolja meg a feladatok lebontását.
 
-3. **Használhatom az Aspose.Cells-t egy kereskedelmi projektben?**
-   Igen, de győződjön meg arról, hogy rendelkezik a megfelelő licenccel a teljes funkcionalitás eléréséhez.
+**Használhatom az Aspose.Cells-t egy kereskedelmi projektben?**  
+Igen, de győződjön meg arról, hogy rendelkezik a megfelelő licenccel a teljes funkcionalitás eléréséhez.
 
-4. **Mi történik, ha az Excel fájlom képeket tartalmaz? Megőrződnek a PDF-ben?**
-   A képek a konvertálás során megőrződnek; ellenőrizze a képminőség-beállításokat.
+**Mi történik, ha az Excel fájlom képeket tartalmaz? Megőrződnek a PDF-ben?**  
+A képek a konvertálás során megőrződnek; ellenőrizze a képminőség-beállításokat.
 
-5. **Hogyan szabhatom testre az oldal tájolását PDF-ként mentéskor?**
-   Használjon további `PdfSaveOptions` olyan tulajdonságok, mint `setPageOrientation()` a kívánt tájolás beállításához.
+**Hogyan szabhatom testre az oldal tájolását PDF-ként mentéskor?**  
+Használjon további `PdfSaveOptions` olyan tulajdonságok, mint `setPageOrientation()` a kívánt tájolás beállításához.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

@@ -130,16 +130,21 @@ Udało Ci się już skutecznie nauczyć, jak identyfikować i konwertować kszta
 Spróbuj zastosować te techniki w swoich projektach i zobacz, jak usprawnią Twój przepływ pracy!
 
 ## Sekcja FAQ
-1. **Jak zainstalować Aspose.Cells dla .NET?**
-   - Użyj Menedżera pakietów NuGet lub interfejsu wiersza poleceń .NET, jak pokazano powyżej.
-2. **Czy mogę przekonwertować wiele kształtów SmartArt jednocześnie?**
-   - Tak, przejdź przez pętlę `Worksheet.Shapes` kolekcja umożliwiająca indywidualne przetwarzanie każdego kształtu.
-3. **Czym jest kształt grupy w programie Excel?**
-   - Kształt grupy pozwala traktować wiele elementów jako jedną całość, co ułatwia manipulację.
-4. **Jak mogę zastosować style do przekonwertowanych kształtów grup?**
-   - Użyj metod stylizacji Aspose.Cells po konwersji, aby dostosować wygląd.
-5. **Czy mogę liczyć na pomoc, jeśli wystąpią jakieś problemy?**
-   - Tak, odwiedź [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9) po pomoc.
+
+**Jak zainstalować Aspose.Cells dla .NET?**  
+Użyj Menedżera pakietów NuGet lub interfejsu wiersza poleceń .NET, jak pokazano powyżej.
+
+**Czy mogę przekonwertować wiele kształtów SmartArt jednocześnie?**  
+Tak, przejdź przez pętlę `Worksheet.Shapes` kolekcja umożliwiająca indywidualne przetwarzanie każdego kształtu.
+
+**Czym jest kształt grupy w programie Excel?**  
+Kształt grupy pozwala traktować wiele elementów jako jedną całość, co ułatwia manipulację.
+
+**Jak mogę zastosować style do przekonwertowanych kształtów grup?**  
+Użyj metod stylizacji Aspose.Cells po konwersji, aby dostosować wygląd.
+
+**Czy mogę liczyć na pomoc, jeśli wystąpią jakieś problemy?**  
+Tak, odwiedź [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9) po pomoc.
 
 ## Zasoby
 - Dokumentacja: [Aspose.Cells .NET Dokumentacja](https://reference.aspose.com/cells/net/)

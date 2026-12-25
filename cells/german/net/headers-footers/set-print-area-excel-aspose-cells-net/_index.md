@@ -126,16 +126,21 @@ In dieser Anleitung haben Sie gelernt, wie Sie mit Aspose.Cells für .NET einen 
 Bereit, tiefer einzutauchen? Wenden Sie diese Techniken in Ihren Projekten an und sehen Sie, wie sie Ihre Excel-Dateiverwaltung verändern können!
 
 ## FAQ-Bereich
-1. **Wie installiere ich Aspose.Cells in meinem Projekt?**
-   - Verwenden Sie den NuGet Package Manager oder die .NET CLI wie oben gezeigt, um Aspose.Cells in Ihre Lösung zu integrieren.
-2. **Kann ich Aspose.Cells kostenlos nutzen?**
-   - Ja, eine kostenlose Testversion mit eingeschränkter Funktionalität ist verfügbar. Fordern Sie während der Entwicklung eine temporäre Lizenz für den vollständigen Zugriff an.
-3. **Welche Probleme treten häufig beim Festlegen von Druckbereichen auf?**
-   - Stellen Sie sicher, dass der Arbeitsblattindex und der Zellbereich in `PrintArea` korrekt sind, um Fehler zu vermeiden.
-4. **Wie handhabe ich die Speicherverwaltung mit Aspose.Cells?**
-   - Entsorgen Sie Workbook-Objekte nach der Verwendung ordnungsgemäß, insbesondere bei umfangreichen Anwendungen, um Speicherlecks zu vermeiden.
-5. **Welche weiteren Funktionen bietet Aspose.Cells?**
-   - Neben der Einstellung von Druckbereichen umfasst es Datenimport/-export, Diagrammerstellung und erweiterte Unterstützung von Excel-Formeln.
+
+**Wie installiere ich Aspose.Cells in meinem Projekt?**  
+Verwenden Sie den NuGet Package Manager oder die .NET CLI wie oben gezeigt, um Aspose.Cells in Ihre Lösung zu integrieren.
+
+**Kann ich Aspose.Cells kostenlos nutzen?**  
+Ja, eine kostenlose Testversion mit eingeschränkter Funktionalität ist verfügbar. Fordern Sie während der Entwicklung eine temporäre Lizenz für den vollständigen Zugriff an.
+
+**Welche Probleme treten häufig beim Festlegen von Druckbereichen auf?**  
+Stellen Sie sicher, dass der Arbeitsblattindex und der Zellbereich in `PrintArea` korrekt sind, um Fehler zu vermeiden.
+
+**Wie handhabe ich die Speicherverwaltung mit Aspose.Cells?**  
+Entsorgen Sie Workbook-Objekte nach der Verwendung ordnungsgemäß, insbesondere bei umfangreichen Anwendungen, um Speicherlecks zu vermeiden.
+
+**Welche weiteren Funktionen bietet Aspose.Cells?**  
+Neben der Einstellung von Druckbereichen umfasst es Datenimport/-export, Diagrammerstellung und erweiterte Unterstützung von Excel-Formeln.
 
 ## Ressourcen
 - **Dokumentation:** [Aspose.Cells .NET-Referenz](https://reference.aspose.com/cells/net/)

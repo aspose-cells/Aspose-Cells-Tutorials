@@ -162,16 +162,21 @@ En este tutorial, hemos explorado cómo crear, acceder y dar formato a libros de
 Para profundizar su comprensión de Aspose.Cells, explore el [documentación oficial](https://reference.aspose.com/cells/java/) intenta implementar escenarios más complejos por tu cuenta. No dudes en unirte a la comunidad. [Foro de Aspose](https://forum.aspose.com/c/cells/9) para obtener apoyo de la comunidad y conocimientos adicionales.
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo instalo Aspose.Cells en mi proyecto Java?**
-   - Utilice las dependencias de Maven o Gradle como se describió anteriormente.
-2. **¿Puedo formatear celdas sin usar estilos?**
-   - Si bien es posible aplicar formato directo, el uso de estilos garantiza la coherencia en todo el libro de trabajo.
-3. **¿Cuáles son los beneficios de utilizar una licencia temporal?**
-   - Una licencia temporal elimina las limitaciones de evaluación y permite el acceso completo a las funciones para fines de prueba.
-4. **¿Cómo manejo conjuntos de datos grandes con Aspose.Cells?**
-   - Optimice el uso de la memoria y utilice técnicas de paginación para administrar el rendimiento de manera eficaz.
-5. **¿Existe soporte para subprocesos múltiples con Aspose.Cells?**
-   - Si bien las operaciones de Aspose.Cells son seguras para subprocesos, es posible que se necesiten patrones de diseño específicos según su implementación.
+
+**¿Cómo instalo Aspose.Cells en mi proyecto Java?**  
+Utilice las dependencias de Maven o Gradle como se describió anteriormente.
+
+**¿Puedo formatear celdas sin usar estilos?**  
+Si bien es posible aplicar formato directo, el uso de estilos garantiza la coherencia en todo el libro de trabajo.
+
+**¿Cuáles son los beneficios de utilizar una licencia temporal?**  
+Una licencia temporal elimina las limitaciones de evaluación y permite el acceso completo a las funciones para fines de prueba.
+
+**¿Cómo manejo conjuntos de datos grandes con Aspose.Cells?**  
+Optimice el uso de la memoria y utilice técnicas de paginación para administrar el rendimiento de manera eficaz.
+
+**¿Existe soporte para subprocesos múltiples con Aspose.Cells?**  
+Si bien las operaciones de Aspose.Cells son seguras para subprocesos, es posible que se necesiten patrones de diseño específicos según su implementación.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/cells/java/)

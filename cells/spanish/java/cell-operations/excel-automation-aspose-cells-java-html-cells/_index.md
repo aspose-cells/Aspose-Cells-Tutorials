@@ -167,23 +167,6 @@ workbook.save(outDir + "/DisplayBullets_out.xlsx");
 - **HTML no se renderiza** – Asegúrate de que el HTML esté bien formado y use propiedades CSS compatibles; Aspose.Cells no soporta todas las reglas CSS.  
 - **Las viñetas no aparecen** – La fuente Wingdings debe estar disponible en la máquina donde se abre el archivo Excel.
 
-## Sección de preguntas frecuentes
-
-1. **¿Cómo manejo grandes conjuntos de datos con Aspose.Cells para Java?**  
-   - Utiliza procesamiento por lotes y técnicas de optimización de memoria para gestionar libros de trabajo grandes de manera eficaz.
-
-2. **¿Puedo personalizar los estilos de fuente en celdas HTML más allá de lo mostrado aquí?**  
-   - Sí, `setHtmlString` soporta una amplia gama de opciones de estilo CSS para formato de texto enriquecido.
-
-3. **¿Qué pasa si mi libro de trabajo no se guarda debido a problemas de permisos?**  
-   - Asegúrate de que tu aplicación tenga permisos de escritura para el directorio de salida especificado.
-
-4. **¿Cómo puedo convertir archivos Excel entre diferentes formatos usando Aspose.Cells?**  
-   - Usa el método `save` con la extensión de archivo deseada (p. ej., `.csv`, `.pdf`) o con opciones de guardado específicas del formato.
-
-5. **¿Hay soporte para lenguajes de scripting distintos a Java con Aspose.Cells?**  
-   - Sí, Aspose.Cells está disponible para .NET, Python y otras plataformas.
-
 ## Preguntas frecuentes
 
 **P: ¿Cómo **embed html in excel** celdas sin usar Wingdings para viñetas?**  
@@ -197,6 +180,21 @@ R: Sí—usa el método `Cell.setValue` con viñetas Unicode o aplica un formato
 
 **P: ¿Este enfoque funciona con **generate excel file java** en plataformas cloud?**  
 R: Absolutamente. La biblioteca es Java puro y funciona en cualquier entorno donde esté disponible el JRE, incluyendo AWS Lambda, Azure Functions y Google Cloud Run.
+
+**P: ¿Cómo manejo grandes conjuntos de datos con Aspose.Cells para Java?**  
+Utiliza procesamiento por lotes y técnicas de optimización de memoria para gestionar libros de trabajo grandes de manera eficaz.
+
+**P: ¿Puedo personalizar los estilos de fuente en celdas HTML más allá de lo mostrado aquí?**  
+Sí, `setHtmlString` soporta una amplia gama de opciones de estilo CSS para formato de texto enriquecido.
+
+**P: ¿Qué pasa si mi libro de trabajo no se guarda debido a problemas de permisos?**  
+Asegúrate de que tu aplicación tenga permisos de escritura para el directorio de salida especificado.
+
+**P: ¿Cómo puedo convertir archivos Excel entre diferentes formatos usando Aspose.Cells?**  
+Usa el método `save` con la extensión de archivo deseada (p. ej., `.csv`, `.pdf`) o con opciones de guardado específicas del formato.
+
+**P: ¿Hay soporte para lenguajes de scripting distintos a Java con Aspose.Cells?**  
+Sí, Aspose.Cells está disponible para .NET, Python y otras plataformas.
 
 ## Recursos
 

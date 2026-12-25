@@ -150,16 +150,21 @@ Hướng dẫn này khám phá cách Aspose.Cells for Java có thể sắp xếp
 Bạn đã sẵn sàng nâng cao khả năng xử lý Excel của mình chưa? Hãy thử giải pháp này ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để sắp xếp theo nhiều cột theo thứ tự khác nhau?**
-   - Sử dụng `addKey` phương pháp nhiều lần với các tham số khác nhau để xác định từng tiêu chí sắp xếp.
-2. **Tôi có thể sử dụng Aspose.Cells cho Java mà không cần giấy phép không?**
-   - Có, nhưng nó hoạt động ở chế độ đánh giá với giới hạn về số hàng và ô được xử lý.
-3. **Một số lỗi thường gặp khi thiết lập Aspose.Cells với Maven/Gradle là gì?**
-   - Đảm bảo rằng của bạn `pom.xml` hoặc `build.gradle` tệp có phiên bản chính xác được chỉ định cho các phụ thuộc.
-4. **Làm thế nào để tôi áp dụng giấy phép tạm thời cho dự án của mình?**
-   - Tải xuống giấy phép tạm thời từ [Trang web Aspose](https://purchase.aspose.com/temporary-license/) và sử dụng `setLicense` phương pháp như được hiển thị trong hướng dẫn thiết lập.
-5. **Có thể sắp xếp dữ liệu dựa trên các thuộc tính khác của ô không?**
-   - Có, Aspose.Cells hỗ trợ sắp xếp theo giá trị, phông chữ và thậm chí cả tiêu chí tùy chỉnh thông qua API đa năng của nó.
+
+**Làm thế nào để sắp xếp theo nhiều cột theo thứ tự khác nhau?**  
+Sử dụng `addKey` phương pháp nhiều lần với các tham số khác nhau để xác định từng tiêu chí sắp xếp.
+
+**Tôi có thể sử dụng Aspose.Cells cho Java mà không cần giấy phép không?**  
+Có, nhưng nó hoạt động ở chế độ đánh giá với giới hạn về số hàng và ô được xử lý.
+
+**Một số lỗi thường gặp khi thiết lập Aspose.Cells với Maven/Gradle là gì?**  
+Đảm bảo rằng của bạn `pom.xml` hoặc `build.gradle` tệp có phiên bản chính xác được chỉ định cho các phụ thuộc.
+
+**Làm thế nào để tôi áp dụng giấy phép tạm thời cho dự án của mình?**  
+Tải xuống giấy phép tạm thời từ [Trang web Aspose](https://purchase.aspose.com/temporary-license/) và sử dụng `setLicense` phương pháp như được hiển thị trong hướng dẫn thiết lập.
+
+**Có thể sắp xếp dữ liệu dựa trên các thuộc tính khác của ô không?**  
+Có, Aspose.Cells hỗ trợ sắp xếp theo giá trị, phông chữ và thậm chí cả tiêu chí tùy chỉnh thông qua API đa năng của nó.
 
 ## Tài nguyên
 - [Tài liệu Java Aspose.Cells](https://reference.aspose.com/cells/java/)

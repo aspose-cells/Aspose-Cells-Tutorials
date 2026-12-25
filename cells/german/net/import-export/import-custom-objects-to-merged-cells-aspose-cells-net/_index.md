@@ -155,20 +155,20 @@ In dieser Anleitung haben Sie gelernt, wie Sie mit Aspose.Cells für .NET benutz
 
 ## FAQ-Bereich
 
-1. **Kann ich Objekte in nicht verbundene Zellen importieren?**
-   - Ja, anpassen `ImportTableOptions` entsprechend, um zusammengeführte Zellenprüfungen zu überspringen.
-   
-2. **Wie verarbeite ich große Datensätze mit Aspose.Cells?**
-   - Nutzen Sie die Streaming-API für die effiziente Verarbeitung großer Excel-Dateien.
+**Kann ich Objekte in nicht verbundene Zellen importieren?**  
+Ja, anpassen `ImportTableOptions` entsprechend, um zusammengeführte Zellenprüfungen zu überspringen.
 
-3. **Was passiert, wenn meine Datentypen nicht mit den Spalten der Vorlage übereinstimmen?**
-   - Stellen Sie sicher, dass Ihre benutzerdefinierten Objekteigenschaften mit den erwarteten Datenformaten in Excel übereinstimmen.
+**Wie verarbeite ich große Datensätze mit Aspose.Cells?**  
+Nutzen Sie die Streaming-API für die effiziente Verarbeitung großer Excel-Dateien.
 
-4. **Gibt es eine Begrenzung für die Anzahl der Objekte, die ich importieren kann?**
-   - Die Leistung kann je nach Systemressourcen variieren. Testen Sie zunächst mit Beispieldatensätzen.
+**Was passiert, wenn meine Datentypen nicht mit den Spalten der Vorlage übereinstimmen?**  
+Stellen Sie sicher, dass Ihre benutzerdefinierten Objekteigenschaften mit den erwarteten Datenformaten in Excel übereinstimmen.
 
-5. **Wie behebe ich Fehler beim Importieren?**
-   - Überprüfen Sie die Integrität der Vorlage und stellen Sie die richtige Konfiguration sicher. `ImportTableOptions`.
+**Gibt es eine Begrenzung für die Anzahl der Objekte, die ich importieren kann?**  
+Die Leistung kann je nach Systemressourcen variieren. Testen Sie zunächst mit Beispieldatensätzen.
+
+**Wie behebe ich Fehler beim Importieren?**  
+Überprüfen Sie die Integrität der Vorlage und stellen Sie die richtige Konfiguration sicher. `ImportTableOptions`.
 
 ## Ressourcen
 

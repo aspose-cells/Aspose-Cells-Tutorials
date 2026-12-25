@@ -162,20 +162,20 @@ Ebben az oktatóanyagban megtanultad, hogyan teheted biztonságossá Excel-munka
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells?**
-   - Egy nagy teljesítményű függvénytár Excel fájlok kezeléséhez .NET környezetekben, amely számos funkciót kínál, beleértve a munkalapvédelmet is.
+**Mi az Aspose.Cells?**  
+Egy nagy teljesítményű függvénytár Excel fájlok kezeléséhez .NET környezetekben, amely számos funkciót kínál, beleértve a munkalapvédelmet is.
 
-2. **Hogyan kezeljem a hibákat a jelszóvédelem alkalmazásakor?**
-   - Győződjön meg arról, hogy a fájlelérési utak helyesek, és hogy a licence (ha szükséges) megfelelően van beállítva.
+**Hogyan kezeljem a hibákat a jelszóvédelem alkalmazásakor?**  
+Győződjön meg arról, hogy a fájlelérési utak helyesek, és hogy a licence (ha szükséges) megfelelően van beállítva.
 
-3. **Védelemmel tudom ellátni a munkalap csak bizonyos részeit?**
-   - Igen, az Aspose.Cells lehetővé teszi a munkalapon belüli elemek védelmének részletes szabályozását.
+**Védelemmel tudom ellátni a munkalap csak bizonyos részeit?**  
+Igen, az Aspose.Cells lehetővé teszi a munkalapon belüli elemek védelmének részletes szabályozását.
 
-4. **Lehetséges eltávolítani a védelmet egy munkalapról?**
-   - Feltétlenül. Használd a `Unprotect` módszer a helyes jelszóval.
+**Lehetséges eltávolítani a védelmet egy munkalapról?**  
+Feltétlenül. Használd a `Unprotect` módszer a helyes jelszóval.
 
-5. **Milyen fájlformátumokat támogat az Aspose.Cells a lapok védelméhez?**
-   - Különböző Excel formátumokat támogat, beleértve az XLS-t, XLSX-et és egyebeket.
+**Milyen fájlformátumokat támogat az Aspose.Cells a lapok védelméhez?**  
+Különböző Excel formátumokat támogat, beleértve az XLS-t, XLSX-et és egyebeket.
 
 ## Erőforrás
 

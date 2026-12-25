@@ -192,20 +192,20 @@ Experimenteer met extra grafiekstijlen en verken andere functies van Aspose.Cell
 
 ## FAQ-sectie
 
-1. **Hoe installeer ik Aspose.Cells voor .NET?**
-   - Gebruik de NuGet Package Manager of .NET CLI zoals beschreven in het installatiegedeelte.
+**Hoe installeer ik Aspose.Cells voor .NET?**  
+Gebruik de NuGet Package Manager of .NET CLI zoals beschreven in het installatiegedeelte.
 
-2. **Kan ik grafieken exporteren naar andere formaten dan afbeeldingen en PDF?**
-   - Ja, u kunt de aanvullende exportopties bekijken die beschikbaar zijn in de Aspose.Cells-documentatie.
+**Kan ik grafieken exporteren naar andere formaten dan afbeeldingen en PDF?**  
+Ja, u kunt de aanvullende exportopties bekijken die beschikbaar zijn in de Aspose.Cells-documentatie.
 
-3. **Welke grafiektypen worden ondersteund door Aspose.Cells?**
-   - Aspose.Cells ondersteunt een breed scala aan diagramtypen, van eenvoudige kolomdiagrammen tot complexe 3D-visualisaties.
+**Welke grafiektypen worden ondersteund door Aspose.Cells?**  
+Aspose.Cells ondersteunt een breed scala aan diagramtypen, van eenvoudige kolomdiagrammen tot complexe 3D-visualisaties.
 
-4. **Is het mogelijk om het uiterlijk van grafieken aan te passen?**
-   - Absoluut! Aspose.Cells biedt uitgebreide aanpassingsmogelijkheden voor grafiekstijlen en -opmaken.
+**Is het mogelijk om het uiterlijk van grafieken aan te passen?**  
+Absoluut! Aspose.Cells biedt uitgebreide aanpassingsmogelijkheden voor grafiekstijlen en -opmaken.
 
-5. **Hoe los ik problemen op met de weergave van grafieken?**
-   - Zorg ervoor dat uw gegevens correct zijn opgemaakt en controleer de instellingen voor beeldrendering op kwaliteitsaanpassingen.
+**Hoe los ik problemen op met de weergave van grafieken?**  
+Zorg ervoor dat uw gegevens correct zijn opgemaakt en controleer de instellingen voor beeldrendering op kwaliteitsaanpassingen.
 
 ## Bronnen
 

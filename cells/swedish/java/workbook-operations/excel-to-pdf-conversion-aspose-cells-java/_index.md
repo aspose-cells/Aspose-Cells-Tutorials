@@ -129,16 +129,22 @@ Implementera en anpassad `IStreamProvider` Med Aspose.Cells för Java är det et
 - Utforska ytterligare Aspose.Cells-funktioner för mer avancerade dokumenthanteringsfunktioner.
 Redo att börja implementera? Utforska våra resurser nedan för ytterligare vägledning och support!
 ## FAQ-sektion
-1. **Vad används Aspose.Cells för Java till?**
-   - Det är ett bibliotek som möjliggör manipulation av Excel-filer, inklusive konverteringar till PDF med anpassad resurshantering.
-2. **Hur hanterar jag stora bilder i min Excel-till-PDF-konvertering?**
-   - Optimera bildstorlekar innan du bäddar in dem med hjälp av `IStreamProvider`.
-3. **Kan jag använda Aspose.Cells utan att köpa en licens omedelbart?**
-   - Ja, du kan börja med en gratis provperiod för att utvärdera dess funktioner.
-4. **Vilka är några vanliga problem när man konverterar Excel-filer till PDF?**
-   - Mishantering av resurser, felaktiga filsökvägar och otillräcklig minnesallokering är vanliga fallgropar.
-5. **Hur integrerar jag Aspose.Cells i mina befintliga Java-projekt?**
-   - Använd Maven eller Gradle för beroendehantering enligt beskrivningen i installationsavsnittet.
+
+**Vad används Aspose.Cells för Java till?**  
+Det är ett bibliotek som möjliggör manipulation av Excel-filer, inklusive konverteringar till PDF med anpassad resurshantering.
+
+**Hur hanterar jag stora bilder i min Excel-till-PDF-konvertering?**  
+Optimera bildstorlekar innan du bäddar in dem med hjälp av `IStreamProvider`.
+
+**Kan jag använda Aspose.Cells utan att köpa en licens omedelbart?**  
+Ja, du kan börja med en gratis provperiod för att utvärdera dess funktioner.
+
+**Vilka är några vanliga problem när man konverterar Excel-filer till PDF?**  
+Mishantering av resurser, felaktiga filsökvägar och otillräcklig minnesallokering är vanliga fallgropar.
+
+**Hur integrerar jag Aspose.Cells i mina befintliga Java-projekt?**  
+Använd Maven eller Gradle för beroendehantering enligt beskrivningen i installationsavsnittet.
+
 ## Resurser
 - **Dokumentation:** [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/java/)
 - **Ladda ner:** [Aspose.Cells-utgåvor](https://releases.aspose.com/cells/java/)

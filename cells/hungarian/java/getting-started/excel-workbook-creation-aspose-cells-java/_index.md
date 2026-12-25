@@ -143,16 +143,21 @@ Most már elsajátítottad az Excel-munkafüzetek létrehozását, mentését é
 A további feltáráshoz érdemes lehet ezeket a technikákat nagyobb alkalmazásokba integrálni, vagy az Aspose.Cells által kínált további funkciókat felfedezni.
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells Java-hoz?**
-   - Robusztus függvénytár Excel-fájlok programozott kezeléséhez Java segítségével.
-2. **Hogyan alkalmazhatok WordArt stílust egy Excel cellában lévő szövegre?**
-   - Szerezd meg a `FontSetting` a szövegedből, majd használd a `setWordArtStyle()` módszer.
-3. **Testreszabhatom a szövegdoboz méretét és pozícióját?**
-   - Igen, a méreteket koordináták (x, y) és méretparaméterek (szélesség, magasság) segítségével állíthatja be.
-4. **Milyen felhasználási esetei vannak az Aspose.Cells-nek vállalati környezetben?**
-   - Pénzügyi jelentések automatizálása, számlák generálása és dinamikus irányítópultok létrehozása.
-5. **Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells segítségével?**
-   - Optimalizálja a memóriahasználatot az adatok kötegelt feldolgozásával és hatékony erőforrás-gazdálkodási technikák alkalmazásával.
+
+**Mi az Aspose.Cells Java-hoz?**  
+Robusztus függvénytár Excel-fájlok programozott kezeléséhez Java segítségével.
+
+**Hogyan alkalmazhatok WordArt stílust egy Excel cellában lévő szövegre?**  
+Szerezd meg a `FontSetting` a szövegedből, majd használd a `setWordArtStyle()` módszer.
+
+**Testreszabhatom a szövegdoboz méretét és pozícióját?**  
+Igen, a méreteket koordináták (x, y) és méretparaméterek (szélesség, magasság) segítségével állíthatja be.
+
+**Milyen felhasználási esetei vannak az Aspose.Cells-nek vállalati környezetben?**  
+Pénzügyi jelentések automatizálása, számlák generálása és dinamikus irányítópultok létrehozása.
+
+**Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells segítségével?**  
+Optimalizálja a memóriahasználatot az adatok kötegelt feldolgozásával és hatékony erőforrás-gazdálkodási technikák alkalmazásával.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells Java referencia](https://reference.aspose.com/cells/java/)

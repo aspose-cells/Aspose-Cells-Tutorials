@@ -130,20 +130,21 @@ Aspose.Cells를 사용하여 작업할 때 애플리케이션이 효율적으로
 실제로 사용해 볼 준비가 되셨나요? 한번 시도해 보고 Excel 기반 애플리케이션이 어떻게 변하는지 확인해 보세요!
 
 ## FAQ 섹션(H2)
-1. **Aspose.Cells for .NET이란 무엇인가요?**
-   - .NET 애플리케이션에서 Excel 파일을 조작할 수 있는 라이브러리로, 피벗 테이블 서식 지정과 같은 기능을 제공합니다.
 
-2. **Aspose.Cells 무료 체험판을 시작하려면 어떻게 해야 하나요?**
-   - 방문하세요 [무료 체험 페이지](https://releases.aspose.com/cells/net/) Aspose.Cells를 다운로드하고 실험을 시작하세요.
+**Aspose.Cells for .NET이란 무엇인가요?**  
+.NET 애플리케이션에서 Excel 파일을 조작할 수 있는 라이브러리로, 피벗 테이블 서식 지정과 같은 기능을 제공합니다.
 
-3. **Aspose.Cells를 사용하여 Excel의 다른 요소의 서식을 지정할 수 있나요?**
-   - 네, 워크시트, 셀, 차트 등의 서식을 지정하여 Excel 파일을 광범위하게 제어할 수 있습니다.
+**Aspose.Cells 무료 체험판을 시작하려면 어떻게 해야 하나요?**  
+방문하세요 [무료 체험 페이지](https://releases.aspose.com/cells/net/) Aspose.Cells를 다운로드하고 실험을 시작하세요.
 
-4. **피벗 테이블을 서식 지정할 때 흔히 저지르는 함정은 무엇인가요?**
-   - 스타일이 기존 형식과 충돌하지 않도록 주의하세요. 항상 변경 사항을 저장하여 형식을 유지하세요.
+**Aspose.Cells를 사용하여 Excel의 다른 요소의 서식을 지정할 수 있나요?**  
+네, 워크시트, 셀, 차트 등의 서식을 지정하여 Excel 파일을 광범위하게 제어할 수 있습니다.
 
-5. **Aspose.Cells는 모든 버전의 .NET과 호환됩니까?**
-   - Aspose.Cells는 .NET Framework와 .NET Core를 모두 지원하여 다양한 환경에서 호환성을 보장합니다.
+**피벗 테이블을 서식 지정할 때 흔히 저지르는 함정은 무엇인가요?**  
+스타일이 기존 형식과 충돌하지 않도록 주의하세요. 항상 변경 사항을 저장하여 형식을 유지하세요.
+
+**Aspose.Cells는 모든 버전의 .NET과 호환됩니까?**  
+Aspose.Cells는 .NET Framework와 .NET Core를 모두 지원하여 다양한 환경에서 호환성을 보장합니다.
 
 ## 자원
 - [.NET용 Aspose.Cells 문서](https://reference.aspose.com/cells/net/)

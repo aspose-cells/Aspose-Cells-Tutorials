@@ -181,20 +181,20 @@ Các bước tiếp theo bao gồm thử nghiệm với các tập dữ liệu k
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi có thể sử dụng Aspose.Cells cho Java mà không cần giấy phép không?**
-   - Có, nhưng có một số hạn chế như hình mờ đánh giá trên các tài liệu được tạo.
+**Tôi có thể sử dụng Aspose.Cells cho Java mà không cần giấy phép không?**  
+Có, nhưng có một số hạn chế như hình mờ đánh giá trên các tài liệu được tạo.
 
-2. **Làm thế nào để xử lý các tập dữ liệu lớn trong Excel bằng Aspose.Cells?**
-   - Sử dụng các kỹ thuật tải dữ liệu hiệu quả và tối ưu hóa việc quản lý bộ nhớ của ứng dụng Java.
+**Làm thế nào để xử lý các tập dữ liệu lớn trong Excel bằng Aspose.Cells?**  
+Sử dụng các kỹ thuật tải dữ liệu hiệu quả và tối ưu hóa việc quản lý bộ nhớ của ứng dụng Java.
 
-3. **Có thể tạo nhiều bảng trục trong một bảng tính không?**
-   - Hoàn toàn có thể thêm nhiều bảng trục vào nhiều trang tính khác nhau trong cùng một bảng tính.
+**Có thể tạo nhiều bảng trục trong một bảng tính không?**  
+Hoàn toàn có thể thêm nhiều bảng trục vào nhiều trang tính khác nhau trong cùng một bảng tính.
 
-4. **Thực hành tốt nhất để định dạng các trường trong bảng trục là gì?**
-   - Sử dụng các định dạng và kiểu có sẵn của Aspose.Cells để duy trì tính nhất quán và khả năng đọc.
+**Thực hành tốt nhất để định dạng các trường trong bảng trục là gì?**  
+Sử dụng các định dạng và kiểu có sẵn của Aspose.Cells để duy trì tính nhất quán và khả năng đọc.
 
-5. **Làm thế nào để cập nhật bảng trục hiện có trong Excel bằng Aspose.Cells?**
-   - Truy cập đối tượng bảng trục, sửa đổi thuộc tính hoặc nguồn dữ liệu của đối tượng đó và lưu lại sổ làm việc.
+**Làm thế nào để cập nhật bảng trục hiện có trong Excel bằng Aspose.Cells?**  
+Truy cập đối tượng bảng trục, sửa đổi thuộc tính hoặc nguồn dữ liệu của đối tượng đó và lưu lại sổ làm việc.
 
 ## Tài nguyên
 

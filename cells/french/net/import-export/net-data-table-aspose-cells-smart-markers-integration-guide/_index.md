@@ -153,16 +153,21 @@ Ce guide explique comment créer et remplir un DataTable en C# et exploiter Aspo
 Pour une exploration plus approfondie, envisagez d'expérimenter des modèles plus complexes ou d'intégrer des fonctionnalités supplémentaires offertes par Aspose.Cells, vous permettant de personnaliser des solutions pour des besoins commerciaux spécifiques.
 
 ## Section FAQ
-1. **Qu'est-ce qu'un marqueur intelligent ?**
-   - Un espace réservé dans un modèle Excel automatiquement rempli de données à l'aide d'Aspose.Cells.
-2. **Comment gérer de grands ensembles de données avec DataTables et Aspose.Cells ?**
-   - Utilisez des pratiques de gestion de la mémoire telles que la suppression d’objets et envisagez le traitement par lots pour plus d’efficacité.
-3. **Puis-je utiliser Aspose.Cells sans licence ?**
-   - Oui, mais il fonctionne en mode d'évaluation avec des limitations. Envisagez d'acquérir une licence temporaire ou complète pour bénéficier de toutes les fonctionnalités.
-4. **Quels sont les avantages de l’utilisation de marqueurs intelligents par rapport à la saisie manuelle des données ?**
-   - Permet de gagner du temps et de réduire les erreurs en automatisant le remplissage des données en fonction de modèles.
-5. **Comment intégrer Aspose.Cells dans des applications .NET existantes ?**
-   - Installez via NuGet, incluez les espaces de noms nécessaires et initialisez dans votre code comme démontré.
+
+**Qu'est-ce qu'un marqueur intelligent ?**  
+Un espace réservé dans un modèle Excel automatiquement rempli de données à l'aide d'Aspose.Cells.
+
+**Comment gérer de grands ensembles de données avec DataTables et Aspose.Cells ?**  
+Utilisez des pratiques de gestion de la mémoire telles que la suppression d’objets et envisagez le traitement par lots pour plus d’efficacité.
+
+**Puis-je utiliser Aspose.Cells sans licence ?**  
+Oui, mais il fonctionne en mode d'évaluation avec des limitations. Envisagez d'acquérir une licence temporaire ou complète pour bénéficier de toutes les fonctionnalités.
+
+**Quels sont les avantages de l’utilisation de marqueurs intelligents par rapport à la saisie manuelle des données ?**  
+Permet de gagner du temps et de réduire les erreurs en automatisant le remplissage des données en fonction de modèles.
+
+**Comment intégrer Aspose.Cells dans des applications .NET existantes ?**  
+Installez via NuGet, incluez les espaces de noms nécessaires et initialisez dans votre code comme démontré.
 
 ## Ressources
 - **Documentation**: [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/)

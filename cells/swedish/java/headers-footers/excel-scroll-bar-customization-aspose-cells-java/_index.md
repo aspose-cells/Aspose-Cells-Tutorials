@@ -143,16 +143,21 @@ Genom att använda Aspose.Cells för Java kan du enkelt anpassa inställningarna
 - Gå med i [Aspose Supportforum](https://forum.aspose.com/c/cells/9) för samhällshjälp och uppdateringar
 
 ## FAQ-sektion
-1. **Hur konfigurerar jag Aspose.Cells i mitt Java-projekt?**
-   - Använd Maven- eller Gradle-beroenden för att lägga till Aspose.Cells, och se till att dina `pom.xml` eller `build.gradle` uppdateras i enlighet därmed.
-2. **Kan jag använda den här funktionen med andra versioner av Excel-filer (t.ex. .xlsx)?**
-   - Ja, Aspose.Cells stöder flera filformat inklusive `.xls` och `.xlsx`.
-3. **Vad händer om rullningslisterna inte döljs som förväntat?**
-   - Kontrollera sökvägen till din arbetsbok, se till att beroenden är korrekt konfigurerade och läs Aspose-dokumentationen för felsökning.
-4. **Kostar det något att använda Aspose.Cells?**
-   - En gratis provperiod är tillgänglig; du kan också skaffa en tillfällig licens eller köpa fullständig åtkomst baserat på dina behov.
-5. **Hur integrerar jag dessa inställningar i mitt befintliga Java-program?**
-   - Inkorporera den medföljande exempelkoden och justera filsökvägar och inställningar efter behov för sömlös integration.
+
+**Hur konfigurerar jag Aspose.Cells i mitt Java-projekt?**  
+Använd Maven- eller Gradle-beroenden för att lägga till Aspose.Cells, och se till att dina `pom.xml` eller `build.gradle` uppdateras i enlighet därmed.
+
+**Kan jag använda den här funktionen med andra versioner av Excel-filer (t.ex. .xlsx)?**  
+Ja, Aspose.Cells stöder flera filformat inklusive `.xls` och `.xlsx`.
+
+**Vad händer om rullningslisterna inte döljs som förväntat?**  
+Kontrollera sökvägen till din arbetsbok, se till att beroenden är korrekt konfigurerade och läs Aspose-dokumentationen för felsökning.
+
+**Kostar det något att använda Aspose.Cells?**  
+En gratis provperiod är tillgänglig; du kan också skaffa en tillfällig licens eller köpa fullständig åtkomst baserat på dina behov.
+
+**Hur integrerar jag dessa inställningar i mitt befintliga Java-program?**  
+Inkorporera den medföljande exempelkoden och justera filsökvägar och inställningar efter behov för sömlös integration.
 
 ## Resurser
 - [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/java/)

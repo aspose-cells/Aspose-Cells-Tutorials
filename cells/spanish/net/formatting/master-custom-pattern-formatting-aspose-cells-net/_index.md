@@ -143,20 +143,20 @@ Considere experimentar con otros formatos, explorar opciones de integración con
 
 ## Sección de preguntas frecuentes (H2)
 
-1. **¿Cómo aplico diferentes formatos personalizados?**
-   - Utilice códigos de formato específicos en `st.Custom` Según la documentación de formato de Excel.
+**¿Cómo aplico diferentes formatos personalizados?**  
+Utilice códigos de formato específicos en `st.Custom` Según la documentación de formato de Excel.
 
-2. **¿Puedo manipular varias hojas de trabajo a la vez?**
-   - Sí, iterar sobre el `Worksheets` colección y aplicar cambios a cada hoja individualmente.
+**¿Puedo manipular varias hojas de trabajo a la vez?**  
+Sí, iterar sobre el `Worksheets` colección y aplicar cambios a cada hoja individualmente.
 
-3. **¿Qué pasa si mi patrón personalizado no aparece correctamente?**
-   - Verifique nuevamente su código para detectar errores de sintaxis y asegúrese de estar utilizando códigos de formato válidos.
+**¿Qué pasa si mi patrón personalizado no aparece correctamente?**  
+Verifique nuevamente su código para detectar errores de sintaxis y asegúrese de estar utilizando códigos de formato válidos.
 
-4. **¿Aspose.Cells es compatible con todas las versiones de Excel?**
-   - Sí, admite una amplia gama de formatos de archivos Excel, incluidos XLS, XLSX y más.
+**¿Aspose.Cells es compatible con todas las versiones de Excel?**  
+Sí, admite una amplia gama de formatos de archivos Excel, incluidos XLS, XLSX y más.
 
-5. **¿Cómo puedo manejar grandes conjuntos de datos de manera eficiente?**
-   - Utilice técnicas de procesamiento de flujo y optimice el uso de la memoria liberando rápidamente los objetos no utilizados.
+**¿Cómo puedo manejar grandes conjuntos de datos de manera eficiente?**  
+Utilice técnicas de procesamiento de flujo y optimice el uso de la memoria liberando rápidamente los objetos no utilizados.
 
 ## Recursos
 - [Documentación de Aspose.Cells](https://reference.aspose.com/cells/net/)

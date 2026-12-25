@@ -101,16 +101,21 @@ Bu kılavuzu takip ederek, Aspose.Cells for .NET kullanarak Excel grafiklerini S
 Aspose.Cells'in neler sunabileceğini daha fazla keşfetmek için belgelerini incelemeyi veya ek grafik özelliklerini denemeyi düşünebilirsiniz.
 
 ## SSS Bölümü
-1. **Tek bir çalışma sayfasından birden fazla grafiği dışa aktarabilir miyim?**
-   - Evet, üzerinde yineleme yapın `Charts` Her bir grafiğe ayrı ayrı erişmek için koleksiyon.
-2. **SVGFitToViewPort ne için kullanılır?**
-   - Dışa aktardığınız SVG'nin görünüm alanı boyutlarına uymasını ve en boy oranlarını korumasını sağlar.
-3. **Büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**
-   - Daha büyük veri kümelerini işlerken akışları ve belleği verimli kullanan yöntemleri kullanın.
-4. **Aspose.Cells tüm .NET sürümleriyle uyumlu mudur?**
-   - Evet, çeşitli .NET Framework'leri ve .NET Core sürümlerini destekler.
-5. **PNG gibi diğer formatlara kıyasla SVG kullanmanın avantajları nelerdir?**
-   - SVG dosyaları kalite kaybı olmadan ölçeklenebilir ve vektörel grafikler için genellikle daha küçük dosya boyutlarına sahiptir.
+
+**Tek bir çalışma sayfasından birden fazla grafiği dışa aktarabilir miyim?**  
+Evet, üzerinde yineleme yapın `Charts` Her bir grafiğe ayrı ayrı erişmek için koleksiyon.
+
+**SVGFitToViewPort ne için kullanılır?**  
+Dışa aktardığınız SVG'nin görünüm alanı boyutlarına uymasını ve en boy oranlarını korumasını sağlar.
+
+**Büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**  
+Daha büyük veri kümelerini işlerken akışları ve belleği verimli kullanan yöntemleri kullanın.
+
+**Aspose.Cells tüm .NET sürümleriyle uyumlu mudur?**  
+Evet, çeşitli .NET Framework'leri ve .NET Core sürümlerini destekler.
+
+**PNG gibi diğer formatlara kıyasla SVG kullanmanın avantajları nelerdir?**  
+SVG dosyaları kalite kaybı olmadan ölçeklenebilir ve vektörel grafikler için genellikle daha küçük dosya boyutlarına sahiptir.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/)

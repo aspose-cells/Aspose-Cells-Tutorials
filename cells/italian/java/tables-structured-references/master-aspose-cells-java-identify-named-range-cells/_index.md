@@ -167,20 +167,20 @@ Per approfondire ulteriormente, si consiglia di approfondire le funzionalità pi
 
 ## Sezione FAQ
 
-1. **Che cos'è un intervallo denominato in Excel?**
-   - Un intervallo denominato assegna un nome a una cella, a un gruppo di celle, a una riga, a una colonna o anche a un intervallo complesso.
+**Che cos'è un intervallo denominato in Excel?**  
+Un intervallo denominato assegna un nome a una cella, a un gruppo di celle, a una riga, a una colonna o anche a un intervallo complesso.
 
-2. **Posso usare Aspose.Cells con altri linguaggi di programmazione?**
-   - Sì! Aspose.Cells supporta diversi linguaggi, tra cui .NET, C++ e Python.
+**Posso usare Aspose.Cells con altri linguaggi di programmazione?**  
+Sì! Aspose.Cells supporta diversi linguaggi, tra cui .NET, C++ e Python.
 
-3. **Come posso gestire in modo efficiente file Excel di grandi dimensioni?**
-   - Utilizzare le opzioni di streaming disponibili in Aspose.Cells per elaborare i dati senza caricare l'intero file nella memoria.
+**Come posso gestire in modo efficiente file Excel di grandi dimensioni?**  
+Utilizzare le opzioni di streaming disponibili in Aspose.Cells per elaborare i dati senza caricare l'intero file nella memoria.
 
-4. **Quali sono alcuni problemi comuni con Aspose.Cells?**
-   - I problemi più comuni includono errori di licenza o eccezioni durante la gestione di file corrotti; assicurarsi che l'ambiente sia configurato correttamente.
+**Quali sono alcuni problemi comuni con Aspose.Cells?**  
+I problemi più comuni includono errori di licenza o eccezioni durante la gestione di file corrotti; assicurarsi che l'ambiente sia configurato correttamente.
 
-5. **Posso personalizzare la formattazione delle celle utilizzando Aspose.Cells?**
-   - Assolutamente sì! Aspose.Cells offre un ampio supporto per la personalizzazione di stili e formati di celle a livello di codice.
+**Posso personalizzare la formattazione delle celle utilizzando Aspose.Cells?**  
+Assolutamente sì! Aspose.Cells offre un ampio supporto per la personalizzazione di stili e formati di celle a livello di codice.
 
 ## Risorse
 - [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/java/)

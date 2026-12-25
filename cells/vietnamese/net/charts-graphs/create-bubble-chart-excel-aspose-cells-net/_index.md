@@ -155,16 +155,21 @@ Chúng tôi đã đề cập đến những điều cần thiết để tạo bi
 - Tích hợp chức năng này vào các dự án C# lớn hơn hoặc hệ thống báo cáo tự động.
 
 ## Phần Câu hỏi thường gặp
-1. **Biểu đồ bong bóng là gì?**
-   - Biểu đồ bong bóng hiển thị ba chiều dữ liệu, sử dụng trục X cho một biến, trục Y cho một biến khác và kích thước của bong bóng để biểu diễn chiều thứ ba.
-2. **Tôi có thể sử dụng Aspose.Cells mà không cần giấy phép không?**
-   - Có, bạn có thể sử dụng ở chế độ dùng thử với một số hạn chế. Để có đầy đủ chức năng, hãy cân nhắc mua giấy phép tạm thời hoặc mua.
-3. **Làm thế nào để thay đổi màu bong bóng?**
-   - Màu sắc bong bóng có thể được tùy chỉnh bằng cách sử dụng `chart.NSeries[0].Area.ForegroundColor` thuộc tính trong Aspose.Cells.
-4. **Aspose.Cells có được hỗ trợ trên mọi nền tảng không?**
-   - Aspose.Cells for .NET hỗ trợ các môi trường Windows, Linux và macOS có sẵn .NET.
-5. **Tôi có thể xuất biểu đồ sang các định dạng khác không?**
-   - Có, Aspose.Cells cho phép xuất biểu đồ sang nhiều định dạng hình ảnh khác nhau như PNG hoặc JPEG bằng cách sử dụng `chart.ToImage()` phương pháp.
+
+**Biểu đồ bong bóng là gì?**  
+Biểu đồ bong bóng hiển thị ba chiều dữ liệu, sử dụng trục X cho một biến, trục Y cho một biến khác và kích thước của bong bóng để biểu diễn chiều thứ ba.
+
+**Tôi có thể sử dụng Aspose.Cells mà không cần giấy phép không?**  
+Có, bạn có thể sử dụng ở chế độ dùng thử với một số hạn chế. Để có đầy đủ chức năng, hãy cân nhắc mua giấy phép tạm thời hoặc mua.
+
+**Làm thế nào để thay đổi màu bong bóng?**  
+Màu sắc bong bóng có thể được tùy chỉnh bằng cách sử dụng `chart.NSeries[0].Area.ForegroundColor` thuộc tính trong Aspose.Cells.
+
+**Aspose.Cells có được hỗ trợ trên mọi nền tảng không?**  
+Aspose.Cells for .NET hỗ trợ các môi trường Windows, Linux và macOS có sẵn .NET.
+
+**Tôi có thể xuất biểu đồ sang các định dạng khác không?**  
+Có, Aspose.Cells cho phép xuất biểu đồ sang nhiều định dạng hình ảnh khác nhau như PNG hoặc JPEG bằng cách sử dụng `chart.ToImage()` phương pháp.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/)

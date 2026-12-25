@@ -110,16 +110,21 @@ Je hebt nu geleerd hoe je directe berekeningsformules in Excel implementeert met
 **Volgende stappen**: Ontdek andere functies van Aspose.Cells, zoals data-import/-export of het genereren van grafieken om uw toepassingen verder te verbeteren.
 
 ## FAQ-sectie
-1. **Wat is Aspose.Cells voor .NET?**
-   - Het is een veelzijdige bibliotheek waarmee ontwikkelaars programmatisch met Excel-bestanden kunnen werken in .NET-omgevingen.
-2. **Kan ik Aspose.Cells gebruiken zonder een licentie aan te schaffen?**
-   - Ja, u kunt beginnen met een gratis proefperiode om de mogelijkheden te ontdekken.
-3. **Hoe kan ik grote datasets efficiënt verwerken met Aspose.Cells?**
-   - Maak gebruik van geheugenbeheermethoden en optimaliseer uw formules voor prestaties.
-4. **Is het mogelijk om Aspose.Cells te integreren met andere systemen?**
-   - Absoluut, Aspose.Cells ondersteunt verschillende integraties en verbetert zo de functionaliteit in uiteenlopende toepassingen.
-5. **Wat moet ik doen als mijn formule niet correct wordt berekend?**
-   - Controleer de celverwijzingen nogmaals en zorg ervoor dat ze binnen het gegevensbereik van uw werkblad vallen.
+
+**Wat is Aspose.Cells voor .NET?**  
+Het is een veelzijdige bibliotheek waarmee ontwikkelaars programmatisch met Excel-bestanden kunnen werken in .NET-omgevingen.
+
+**Kan ik Aspose.Cells gebruiken zonder een licentie aan te schaffen?**  
+Ja, u kunt beginnen met een gratis proefperiode om de mogelijkheden te ontdekken.
+
+**Hoe kan ik grote datasets efficiënt verwerken met Aspose.Cells?**  
+Maak gebruik van geheugenbeheermethoden en optimaliseer uw formules voor prestaties.
+
+**Is het mogelijk om Aspose.Cells te integreren met andere systemen?**  
+Absoluut, Aspose.Cells ondersteunt verschillende integraties en verbetert zo de functionaliteit in uiteenlopende toepassingen.
+
+**Wat moet ik doen als mijn formule niet correct wordt berekend?**  
+Controleer de celverwijzingen nogmaals en zorg ervoor dat ze binnen het gegevensbereik van uw werkblad vallen.
 
 ## Bronnen
 Voor meer informatie en bronnen, zie:

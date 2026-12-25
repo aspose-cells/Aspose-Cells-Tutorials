@@ -176,16 +176,20 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách sử dụng A
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để cập nhật tỷ lệ của hình ảnh đã sao chép?**
-   - Bạn có thể điều chỉnh `WidthScale` Và `HeightScale` các thông số trong `add` phương pháp thay đổi kích thước theo tỷ lệ.
-2. **Tôi có thể sao chép nhiều hình ảnh cùng một lúc không?**
-   - Có, lặp qua bộ sưu tập bằng cách sử dụng `getPictures().size()` và áp dụng logic sao chép cho từng hình ảnh.
-3. **Nếu bảng tính không tồn tại thì sao?**
-   - Aspose.Cells sẽ đưa ra ngoại lệ; xử lý bằng cách kiểm tra xem trang tính có tồn tại hay không trước khi cố gắng truy cập vào trang tính đó.
-4. **Có cách nào để tự động hóa quy trình này cho nhiều sổ làm việc không?**
-   - Triển khai vòng lặp duyệt qua tất cả các tệp trong thư mục, áp dụng các bước sau cho từng tệp.
-5. **Tôi có thể giải quyết lỗi liên quan đến giấy phép như thế nào?**
-   - Đảm bảo đường dẫn tệp giấy phép của bạn là chính xác và bạn đã khởi tạo nó trước khi tạo bất kỳ đối tượng Workbook nào.
+**Làm thế nào để cập nhật tỷ lệ của hình ảnh đã sao chép?**  
+Bạn có thể điều chỉnh `WidthScale` Và `HeightScale` các thông số trong `add` phương pháp thay đổi kích thước theo tỷ lệ.
+
+**Tôi có thể sao chép nhiều hình ảnh cùng một lúc không?**  
+Có, lặp qua bộ sưu tập bằng cách sử dụng `getPictures().size()` và áp dụng logic sao chép cho từng hình ảnh.
+
+**Nếu bảng tính không tồn tại thì sao?**  
+Aspose.Cells sẽ đưa ra ngoại lệ; xử lý bằng cách kiểm tra xem trang tính có tồn tại hay không trước khi cố gắng truy cập vào trang tính đó.
+
+**Có cách nào để tự động hóa quy trình này cho nhiều sổ làm việc không?**  
+Triển khai vòng lặp duyệt qua tất cả các tệp trong thư mục, áp dụng các bước sau cho từng tệp.
+
+**Tôi có thể giải quyết lỗi liên quan đến giấy phép như thế nào?**  
+Đảm bảo đường dẫn tệp giấy phép của bạn là chính xác và bạn đã khởi tạo nó trước khi tạo bất kỳ đối tượng Workbook nào.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/cells/java/)

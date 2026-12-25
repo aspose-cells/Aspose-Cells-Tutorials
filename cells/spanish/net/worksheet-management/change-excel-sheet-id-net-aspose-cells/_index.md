@@ -109,20 +109,21 @@ En este tutorial, aprendió a usar Aspose.Cells para .NET para cambiar los ID de
 ¿Listo para dar el siguiente paso? ¡Implementa estas técnicas en tus aplicaciones!
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es TabId en Excel?**
-   - `TabId` es un identificador único asignado a cada hoja de trabajo, lo que facilita la referencia consistente en diferentes entornos.
 
-2. **¿Puedo cambiar los TabIds de varias hojas a la vez?**
-   - Sí, itere sobre la colección de hojas de trabajo y modifique cada una `TabId` según sea necesario.
+**¿Qué es TabId en Excel?**  
+`TabId` es un identificador único asignado a cada hoja de trabajo, lo que facilita la referencia consistente en diferentes entornos.
 
-3. **¿Existe un límite en la cantidad de veces que puedo cambiar el ID de una hoja?**
-   - No existe un límite estricto, pero asegúrese de que los identificadores permanezcan únicos dentro del libro de trabajo para evitar conflictos.
+**¿Puedo cambiar los TabIds de varias hojas a la vez?**  
+Sí, itere sobre la colección de hojas de trabajo y modifique cada una `TabId` según sea necesario.
 
-4. **¿Qué pasa si encuentro un error al cambiar TabIds?**
-   - Verifique si hay valores no válidos o problemas con la ruta de archivo y asegúrese de que su entorno esté configurado correctamente con las dependencias necesarias.
+**¿Existe un límite en la cantidad de veces que puedo cambiar el ID de una hoja?**  
+No existe un límite estricto, pero asegúrese de que los identificadores permanezcan únicos dentro del libro de trabajo para evitar conflictos.
 
-5. **¿Cómo puedo manejar archivos grandes de Excel de manera eficiente con Aspose.Cells?**
-   - Utilice métodos de uso eficiente de la memoria proporcionados por Aspose.Cells y evite abrir varios libros de trabajo simultáneamente.
+**¿Qué pasa si encuentro un error al cambiar TabIds?**  
+Verifique si hay valores no válidos o problemas con la ruta de archivo y asegúrese de que su entorno esté configurado correctamente con las dependencias necesarias.
+
+**¿Cómo puedo manejar archivos grandes de Excel de manera eficiente con Aspose.Cells?**  
+Utilice métodos de uso eficiente de la memoria proporcionados por Aspose.Cells y evite abrir varios libros de trabajo simultáneamente.
 
 ## Recursos
 - [Documentación de Aspose.Cells](https://reference.aspose.com/cells/net/)

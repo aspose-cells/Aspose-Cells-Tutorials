@@ -145,16 +145,20 @@ Seguendo questa guida, hai imparato come caricare una cartella di lavoro di Exce
 
 ## Sezione FAQ
 
-1. **Che cos'è Aspose.Cells per .NET?**
-   - Una potente libreria per la gestione programmatica dei file Excel.
-2. **Come faccio a escludere intervalli denominati quando carico un file Excel?**
-   - Utilizzo `LoadFilter` con `DefinedNames` impostato su falso.
-3. **Posso utilizzare Aspose.Cells in un progetto commerciale?**
-   - Sì, ma per l'uso in produzione è necessaria una licenza valida.
-4. **Quali sono i vantaggi dell'esclusione dei nomi definiti dalle cartelle di lavoro?**
-   - Riduce i potenziali conflitti e semplifica le attività di elaborazione dei dati.
-5. **Come posso ottimizzare le prestazioni quando carico file Excel di grandi dimensioni?**
-   - Utilizzare opzioni di carico specifiche per limitare i dati caricati e gestire le risorse in modo efficiente.
+**Che cos'è Aspose.Cells per .NET?**  
+Una potente libreria per la gestione programmatica dei file Excel.
+
+**Come faccio a escludere intervalli denominati quando carico un file Excel?**  
+Utilizzo `LoadFilter` con `DefinedNames` impostato su falso.
+
+**Posso utilizzare Aspose.Cells in un progetto commerciale?**  
+Sì, ma per l'uso in produzione è necessaria una licenza valida.
+
+**Quali sono i vantaggi dell'esclusione dei nomi definiti dalle cartelle di lavoro?**  
+Riduce i potenziali conflitti e semplifica le attività di elaborazione dei dati.
+
+**Come posso ottimizzare le prestazioni quando carico file Excel di grandi dimensioni?**  
+Utilizzare opzioni di carico specifiche per limitare i dati caricati e gestire le risorse in modo efficiente.
 
 ## Risorse
 

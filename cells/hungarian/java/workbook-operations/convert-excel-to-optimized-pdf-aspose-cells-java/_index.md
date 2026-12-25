@@ -127,16 +127,21 @@ Ez a lépés a megadott könyvtárba írja az optimalizált PDF fájlt.
 Az útmutató követésével megtanultad, hogyan tölthetsz be egy Excel fájlt egy `Workbook` objektumot, és mentse el optimalizált PDF-ként az Aspose.Cells for Java használatával. Ezek a készségek felbecsülhetetlen értékűek számos professzionális helyzetben, ahol a hatékonyság és a minőség kiemelkedő fontosságú. Készen állsz arra, hogy továbbfejleszd a készségeidet? Fedezd fel az Aspose.Cells további fejlett funkcióit!
 
 ## GYIK szekció
-1. **Mi a JDK minimális verziója az Aspose.Cells használatához?**
-   - JDK 8 vagy újabb.
-2. **Hogyan csökkenthetem a PDF fájl méretét az Aspose.Cells segítségével?**
-   - Használat `PdfSaveOptions` optimalizálási típusokkal, mint például `MINIMUM_SIZE`.
-3. **Az Aspose.Cells képes kezelni a makrókat tartalmazó összetett Excel fájlokat?**
-   - Igen, de bizonyos funkciókhoz fizetős licenc szükséges a teljes funkcionalitás eléréséhez.
-4. **Van-e korlátozás arra vonatkozóan, hogy hány munkalapot konvertálhatok PDF-be?**
-   - Nincsenek inherens korlátok, de a teljesítmény a rendszer erőforrásaitól függően változhat.
-5. **Hogyan oldhatom meg a fájlelérési útvonallal kapcsolatos problémákat az Aspose.Cells fájlban?**
-   - Győződjön meg arról, hogy az összes könyvtár helyesen van megadva és elérhető a Java alkalmazás számára.
+
+**Mi a JDK minimális verziója az Aspose.Cells használatához?**  
+JDK 8 vagy újabb.
+
+**Hogyan csökkenthetem a PDF fájl méretét az Aspose.Cells segítségével?**  
+Használat `PdfSaveOptions` optimalizálási típusokkal, mint például `MINIMUM_SIZE`.
+
+**Az Aspose.Cells képes kezelni a makrókat tartalmazó összetett Excel fájlokat?**  
+Igen, de bizonyos funkciókhoz fizetős licenc szükséges a teljes funkcionalitás eléréséhez.
+
+**Van-e korlátozás arra vonatkozóan, hogy hány munkalapot konvertálhatok PDF-be?**  
+Nincsenek inherens korlátok, de a teljesítmény a rendszer erőforrásaitól függően változhat.
+
+**Hogyan oldhatom meg a fájlelérési útvonallal kapcsolatos problémákat az Aspose.Cells fájlban?**  
+Győződjön meg arról, hogy az összes könyvtár helyesen van megadva és elérhető a Java alkalmazás számára.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/java/)

@@ -138,20 +138,20 @@ Padroneggiando le formule condivise in Aspose.Cells per .NET, potenzierai le tue
 
 ## Sezione FAQ
 
-1. **Qual è il vantaggio di utilizzare Aspose.Cells rispetto ad altre librerie Excel?**
-   - Aspose.Cells offre funzionalità complete e prestazioni elevate per la gestione programmatica dei file Excel.
+**Qual è il vantaggio di utilizzare Aspose.Cells rispetto ad altre librerie Excel?**  
+Aspose.Cells offre funzionalità complete e prestazioni elevate per la gestione programmatica dei file Excel.
 
-2. **Posso applicare formule condivise a celle non contigue?**
-   - Le formule condivise sono più adatte per intervalli di celle contigui; tuttavia, è possibile utilizzare metodi alternativi come gli intervalli denominati.
+**Posso applicare formule condivise a celle non contigue?**  
+Le formule condivise sono più adatte per intervalli di celle contigui; tuttavia, è possibile utilizzare metodi alternativi come gli intervalli denominati.
 
-3. **Come posso aggiornare una formula condivisa in Aspose.Cells?**
-   - Utilizzare il `SetSharedFormula` metodo con parametri aggiornati per modificare le formule condivise esistenti.
+**Come posso aggiornare una formula condivisa in Aspose.Cells?**  
+Utilizzare il `SetSharedFormula` metodo con parametri aggiornati per modificare le formule condivise esistenti.
 
-4. **È possibile limitare l'utilizzo della memoria quando si lavora con file Excel di grandi dimensioni?**
-   - Sì, attraverso una gestione efficiente delle risorse e impostando proprietà come `MaxRowsOfSharedFormula`.
+**È possibile limitare l'utilizzo della memoria quando si lavora con file Excel di grandi dimensioni?**  
+Sì, attraverso una gestione efficiente delle risorse e impostando proprietà come `MaxRowsOfSharedFormula`.
 
-5. **Dove posso trovare una documentazione più dettagliata sui metodi Aspose.Cells?**
-   - Visita il [documentazione ufficiale](https://reference.aspose.com/cells/net/) per guide ed esempi approfonditi.
+**Dove posso trovare una documentazione più dettagliata sui metodi Aspose.Cells?**  
+Visita il [documentazione ufficiale](https://reference.aspose.com/cells/net/) per guide ed esempi approfonditi.
 
 ## Risorse
 - Documentazione: [Riferimento Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

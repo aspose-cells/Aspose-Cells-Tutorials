@@ -146,16 +146,20 @@ public class ImplementDirectCalculationOfCustomFunction
 
 ## 常见问题解答部分
 
-1. **什么是 Aspose.Cells？**
-   - 一个全面的 .NET 库，允许以编程方式操作 Excel 电子表格。
-2. **如何使用自定义计算来处理大型数据集？**
-   - 通过限制复杂逻辑和密切监控内存使用情况进行优化。
-3. **我可以在 Web 应用程序中使用这种方法吗？**
-   - 是的，将 Aspose.Cells 集成到您的后端流程中以处理电子表格计算。
-4. **Aspose.Cells 有哪些许可证？**
-   - 免费试用、测试临时许可证以及生产使用完整许可证。
-5. **在哪里可以找到更多使用自定义计算的示例？**
-   - 检查 [Aspose 文档](https://reference.aspose.com/cells/net/) 以获得全面的指南和代码示例。
+**什么是 Aspose.Cells？**  
+一个全面的 .NET 库，允许以编程方式操作 Excel 电子表格。
+
+**如何使用自定义计算来处理大型数据集？**  
+通过限制复杂逻辑和密切监控内存使用情况进行优化。
+
+**我可以在 Web 应用程序中使用这种方法吗？**  
+是的，将 Aspose.Cells 集成到您的后端流程中以处理电子表格计算。
+
+**Aspose.Cells 有哪些许可证？**  
+免费试用、测试临时许可证以及生产使用完整许可证。
+
+**在哪里可以找到更多使用自定义计算的示例？**  
+检查 [Aspose 文档](https://reference.aspose.com/cells/net/) 以获得全面的指南和代码示例。
 
 ## 资源
 

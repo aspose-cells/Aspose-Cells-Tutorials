@@ -126,16 +126,21 @@ Trong hướng dẫn này, bạn đã học cách tải sổ làm việc Excel h
 Các bước tiếp theo bao gồm khám phá các tính năng nâng cao hơn của Aspose.Cells hoặc tích hợp giải pháp này vào các ứng dụng lớn hơn.
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi phải làm sao nếu gặp lỗi 'không tìm thấy tệp'?**
-   - Đảm bảo đường dẫn tập tin trong `dataDir` Và `outDir` được thiết lập chính xác.
-2. **Làm thế nào để lưu các trang tính cụ thể dưới dạng PDF?**
-   - Sử dụng `Workbook.save(String fileName, int[] sheetIndexes, PdfSaveOptions opts)` để chỉ định chỉ mục trang tính.
-3. **Có cách nào để áp dụng bộ lọc ngoài việc loại trừ biểu đồ không?**
-   - Có, sửa đổi `LoadFilter` tùy chọn để loại trừ hoặc bao gồm các thành phần khác nhau của sổ làm việc.
-4. **Tôi có thể sử dụng Aspose.Cells cho Java trong các dự án thương mại không?**
-   - Hoàn toàn được! Bạn có thể mua giấy phép phù hợp với nhu cầu của dự án từ Aspose.
-5. **Làm thế nào để xử lý hiệu quả các bảng tính lớn?**
-   - Hãy cân nhắc sử dụng API phát trực tuyến và thiết lập các tùy chọn tải phù hợp để quản lý việc sử dụng bộ nhớ hiệu quả.
+
+**Tôi phải làm sao nếu gặp lỗi 'không tìm thấy tệp'?**  
+Đảm bảo đường dẫn tập tin trong `dataDir` Và `outDir` được thiết lập chính xác.
+
+**Làm thế nào để lưu các trang tính cụ thể dưới dạng PDF?**  
+Sử dụng `Workbook.save(String fileName, int[] sheetIndexes, PdfSaveOptions opts)` để chỉ định chỉ mục trang tính.
+
+**Có cách nào để áp dụng bộ lọc ngoài việc loại trừ biểu đồ không?**  
+Có, sửa đổi `LoadFilter` tùy chọn để loại trừ hoặc bao gồm các thành phần khác nhau của sổ làm việc.
+
+**Tôi có thể sử dụng Aspose.Cells cho Java trong các dự án thương mại không?**  
+Hoàn toàn được! Bạn có thể mua giấy phép phù hợp với nhu cầu của dự án từ Aspose.
+
+**Làm thế nào để xử lý hiệu quả các bảng tính lớn?**  
+Hãy cân nhắc sử dụng API phát trực tuyến và thiết lập các tùy chọn tải phù hợp để quản lý việc sử dụng bộ nhớ hiệu quả.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/cells/java/)

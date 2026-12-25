@@ -169,20 +169,20 @@ Siap membawa otomatisasi Excel Anda ke tingkat berikutnya? Cobalah menerapkan so
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells .NET-hez?**
-   - Pustaka yang canggih untuk mengelola dan mengotomatisasi berkas Excel dalam aplikasi .NET.
+**Mi az Aspose.Cells .NET-hez?**  
+Pustaka yang canggih untuk mengelola dan mengotomatisasi berkas Excel dalam aplikasi .NET.
 
-2. **Bagaimana cara menerapkan fungsi konsolidasi yang berbeda dalam PivotTable?**
-   - Akses `DataFields` koleksi PivotTable Anda dan atur fungsi yang diinginkan, seperti `ConsolidationFunction.Average`.
+**Bagaimana cara menerapkan fungsi konsolidasi yang berbeda dalam PivotTable?**  
+Akses `DataFields` koleksi PivotTable Anda dan atur fungsi yang diinginkan, seperti `ConsolidationFunction.Average`.
 
-3. **Dapatkah saya menggunakan Aspose.Cells untuk .NET dengan bahasa pemrograman lain?**
-   - Ya, meskipun tutorial ini berfokus pada C#, Aspose.Cells juga tersedia untuk Java, Python, dan lainnya.
+**Dapatkah saya menggunakan Aspose.Cells untuk .NET dengan bahasa pemrograman lain?**  
+Ya, meskipun tutorial ini berfokus pada C#, Aspose.Cells juga tersedia untuk Java, Python, dan lainnya.
 
-4. **Apa saja masalah umum saat membuat buku kerja?**
-   - Pastikan jalur berkas sudah benar dan tangani pengecualian yang terkait dengan izin akses berkas.
+**Apa saja masalah umum saat membuat buku kerja?**  
+Pastikan jalur berkas sudah benar dan tangani pengecualian yang terkait dengan izin akses berkas.
 
-5. **Bagaimana cara mengoptimalkan kinerja Aspose.Cells di aplikasi saya?**
-   - Kelola memori secara efisien dengan membuang objek secara tepat dan memproses data dalam kelompok yang dapat dikelola.
+**Bagaimana cara mengoptimalkan kinerja Aspose.Cells di aplikasi saya?**  
+Kelola memori secara efisien dengan membuang objek secara tepat dan memproses data dalam kelompok yang dapat dikelola.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Cells .NET dokumentáció](https://reference.aspose.com/cells/net/)

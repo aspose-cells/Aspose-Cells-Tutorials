@@ -128,20 +128,20 @@ Next steps include experimenting with more complex search queries or integrating
 
 ## FAQ Section
 
-1. **How do I install Aspose.Cells for .NET?**
-   - Use the provided CLI or Package Manager commands to add Aspose.Cells to your project.
-   
-2. **What is `LookInType` used for in `FindOptions`?**
-   - It specifies where the search should focus, such as within formulas.
+**How do I install Aspose.Cells for .NET?**  
+Use the provided CLI or Package Manager commands to add Aspose.Cells to your project.
 
-3. **Can I find multiple occurrences of a formula?**
-   - Yes, by iterating over results from the `Find` method and adjusting parameters.
-   
-4. **Is it possible to handle large Excel files efficiently with Aspose.Cells?**
-   - Yes, by employing performance tips like batch processing and optimizing memory usage.
+**What is `LookInType` used for in `FindOptions`?**  
+It specifies where the search should focus, such as within formulas.
 
-5. **What are some common issues when searching formulas?**
-   - Ensure proper configuration of `FindOptions` and verify the formula's exact syntax.
+**Can I find multiple occurrences of a formula?**  
+Yes, by iterating over results from the `Find` method and adjusting parameters.
+
+**Is it possible to handle large Excel files efficiently with Aspose.Cells?**  
+Yes, by employing performance tips like batch processing and optimizing memory usage.
+
+**What are some common issues when searching formulas?**  
+Ensure proper configuration of `FindOptions` and verify the formula's exact syntax.
 
 ## Resources
 

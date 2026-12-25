@@ -170,20 +170,20 @@ workbook.save(outDir + "/SetFontStyle_out.xls", FileFormatType.EXCEL_97_TO_2003)
 
 ## 常见问题解答部分
 
-1. **使用 Aspose.Cells for Java 有哪些好处？**
-   - 自动执行 Excel 任务，通过减少手动工作来提高生产力，并无缝集成到 Java 应用程序中。
+**使用 Aspose.Cells for Java 有哪些好处？**  
+自动执行 Excel 任务，通过减少手动工作来提高生产力，并无缝集成到 Java 应用程序中。
 
-2. **我可以在没有许可证的情况下使用 Aspose.Cells 吗？**
-   - 是的，您可以先免费试用，以评估其功能，然后再购买完整许可证。
+**我可以在没有许可证的情况下使用 Aspose.Cells 吗？**  
+是的，您可以先免费试用，以评估其功能，然后再购买完整许可证。
 
-3. **如何在 Aspose.Cells 中处理大型数据集？**
-   - 使用流式 API 实现高效的处理和内存管理。
+**如何在 Aspose.Cells 中处理大型数据集？**  
+使用流式 API 实现高效的处理和内存管理。
 
-4. **是否可以操作存储在云存储中的 Excel 文件？**
-   - 是的，使用其 API 将云存储解决方案与 Aspose.Cells 集成，实现无缝文件操作。
+**是否可以操作存储在云存储中的 Excel 文件？**  
+是的，使用其 API 将云存储解决方案与 Aspose.Cells 集成，实现无缝文件操作。
 
-5. **Aspose.Cells 支持哪些类型的文件格式？**
-   - 支持多种 Excel 格式，包括 XLS、XLSX 和 CSV 等。
+**Aspose.Cells 支持哪些类型的文件格式？**  
+支持多种 Excel 格式，包括 XLS、XLSX 和 CSV 等。
 
 ## 资源
 - [Aspose.Cells文档](https://reference.aspose.com/cells/java/)

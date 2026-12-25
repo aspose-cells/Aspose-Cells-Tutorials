@@ -129,20 +129,20 @@ Nu när du har lärt dig hur du effektivt hittar celler som innehåller tal och 
 
 ## FAQ-sektion
 
-1. **Vad används Aspose.Cells för .NET till?**
-   - Det är ett bibliotek för att hantera Excel-filer, inklusive att skapa, modifiera och extrahera data programmatiskt.
+**Vad används Aspose.Cells för .NET till?**  
+Det är ett bibliotek för att hantera Excel-filer, inklusive att skapa, modifiera och extrahera data programmatiskt.
 
-2. **Hur installerar jag Aspose.Cells i mitt .NET-projekt?**
-   - Använd .NET CLI- eller Package Manager-konsolkommandona som anges ovan för att lägga till det som ett beroende.
+**Hur installerar jag Aspose.Cells i mitt .NET-projekt?**  
+Använd .NET CLI- eller Package Manager-konsolkommandona som anges ovan för att lägga till det som ett beroende.
 
-3. **Kan jag söka efter celler med hjälp av partiella strängar?**
-   - Ja, genom att ställa in `opts.LookAtType` till `LookAtType.Contains`.
+**Kan jag söka efter celler med hjälp av partiella strängar?**  
+Ja, genom att ställa in `opts.LookAtType` till `LookAtType.Contains`.
 
-4. **Vad ska jag göra om min sökning inte ger några resultat?**
-   - Dubbelkolla datatypen och värdena du söker efter; se till att de finns i din datauppsättning.
+**Vad ska jag göra om min sökning inte ger några resultat?**  
+Dubbelkolla datatypen och värdena du söker efter; se till att de finns i din datauppsättning.
 
-5. **Är Aspose.Cells bara för .NET-applikationer?**
-   - Även om den här handledningen fokuserar på .NET, tillhandahåller Aspose även bibliotek för andra plattformar som Java och Python.
+**Är Aspose.Cells bara för .NET-applikationer?**  
+Även om den här handledningen fokuserar på .NET, tillhandahåller Aspose även bibliotek för andra plattformar som Java och Python.
 
 ## Resurser
 - [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/)

@@ -124,16 +124,20 @@ Pronti a mettere alla prova le vostre competenze? Provate a implementare questi 
 
 ## Sezione FAQ
 
-1. **Che cos'è Aspose.Cells per .NET?**
-   - Una libreria per la gestione programmatica dei file Excel, che offre funzionalità come il filtro automatico senza dover installare Microsoft Office.
-2. **Come faccio ad applicare filtri a più colonne contemporaneamente?**
-   - Imposta il `AutoFilter.Range` proprietà con un intervallo che include tutte le colonne desiderate.
-3. **Posso utilizzare Aspose.Cells in progetti commerciali?**
-   - Sì, ma per l'uso commerciale è necessaria una licenza valida.
-4. **Quali sono alcuni problemi comuni quando si utilizza Aspose.Cells?**
-   - Errori nei percorsi dei file e problemi di autorizzazione sono frequenti; assicurarsi che i percorsi siano corretti e accessibili.
-5. **C'è supporto disponibile se riscontro problemi?**
-   - Sì, visita il [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9) per ricevere assistenza dagli esperti della comunità e dallo staff di Aspose.
+**Che cos'è Aspose.Cells per .NET?**  
+Una libreria per la gestione programmatica dei file Excel, che offre funzionalità come il filtro automatico senza dover installare Microsoft Office.
+
+**Come faccio ad applicare filtri a più colonne contemporaneamente?**  
+Imposta il `AutoFilter.Range` proprietà con un intervallo che include tutte le colonne desiderate.
+
+**Posso utilizzare Aspose.Cells in progetti commerciali?**  
+Sì, ma per l'uso commerciale è necessaria una licenza valida.
+
+**Quali sono alcuni problemi comuni quando si utilizza Aspose.Cells?**  
+Errori nei percorsi dei file e problemi di autorizzazione sono frequenti; assicurarsi che i percorsi siano corretti e accessibili.
+
+**C'è supporto disponibile se riscontro problemi?**  
+Sì, visita il [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9) per ricevere assistenza dagli esperti della comunità e dallo staff di Aspose.
 
 ## Risorse
 - **Documentazione:** [Documentazione di Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

@@ -178,16 +178,20 @@ Ya aprendió a importar datos con fórmulas a hojas de cálculo de Excel con Asp
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo manejo conjuntos de datos grandes?**
-   - Utilice el procesamiento por lotes para administrar el uso de memoria de manera eficiente.
-2. **¿Pueden las fórmulas ser dinámicas en varias hojas?**
-   - Sí, asegúrese de hacer referencias adecuadas al definir fórmulas.
-3. **¿Qué pasa si la sintaxis de mi fórmula es incorrecta después de la importación?**
-   - Verificar su `ImportTableOptions` Configuraciones y cadenas de fórmulas para errores.
-4. **¿Existe un límite en la cantidad de fórmulas que puedo importar?**
-   - El rendimiento puede degradarse con fórmulas excesivas; optimice donde sea posible.
-5. **¿Cómo puedo solucionar problemas de importación?**
-   - Verifique los registros y asegúrese de que los tipos de datos coincidan con los formatos esperados en Aspose.Cells.
+**¿Cómo manejo conjuntos de datos grandes?**  
+Utilice el procesamiento por lotes para administrar el uso de memoria de manera eficiente.
+
+**¿Pueden las fórmulas ser dinámicas en varias hojas?**  
+Sí, asegúrese de hacer referencias adecuadas al definir fórmulas.
+
+**¿Qué pasa si la sintaxis de mi fórmula es incorrecta después de la importación?**  
+Verificar su `ImportTableOptions` Configuraciones y cadenas de fórmulas para errores.
+
+**¿Existe un límite en la cantidad de fórmulas que puedo importar?**  
+El rendimiento puede degradarse con fórmulas excesivas; optimice donde sea posible.
+
+**¿Cómo puedo solucionar problemas de importación?**  
+Verifique los registros y asegúrese de que los tipos de datos coincidan con los formatos esperados en Aspose.Cells.
 
 ## Recursos
 

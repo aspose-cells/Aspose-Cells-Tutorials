@@ -162,20 +162,20 @@ Készen állsz a tanultak alkalmazására? Kezdd a mellékelt kód kipróbálás
 
 ## GYIK szekció
 
-1. **Mi az a szeletelő az Excelben?**
-   - A szeletelők interaktív módot kínálnak az adatok szűrésére a kimutatástáblákban, lehetővé téve a felhasználók számára az adathalmazok gyors vizuális szegmentálását.
+**Mi az a szeletelő az Excelben?**  
+A szeletelők interaktív módot kínálnak az adatok szűrésére a kimutatástáblákban, lehetővé téve a felhasználók számára az adathalmazok gyors vizuális szegmentálását.
 
-2. **Használhatom az Aspose.Cells-t .NET Core-ral?**
-   - Igen, az Aspose.Cells támogatja mind a .NET Framework, mind a .NET Core környezeteket.
+**Használhatom az Aspose.Cells-t .NET Core-ral?**  
+Igen, az Aspose.Cells támogatja mind a .NET Framework, mind a .NET Core környezeteket.
 
-3. **Hogyan szerezhetek ingyenes próbaverziós licencet az Aspose.Cells-hez?**
-   - Látogassa meg a [Aspose weboldal](https://releases.aspose.com/cells/net/) próbaverzió letöltéséhez vagy ideiglenes licenc igényléséhez.
+**Hogyan szerezhetek ingyenes próbaverziós licencet az Aspose.Cells-hez?**  
+Látogassa meg a [Aspose weboldal](https://releases.aspose.com/cells/net/) próbaverzió letöltéséhez vagy ideiglenes licenc igényléséhez.
 
-4. **Milyen korlátai vannak az ingyenes próbaverzió használatának?**
-   - Az ingyenes próbaverzió funkciókra és fájlméretre vonatkozó korlátozásokkal rendelkezhet, amelyek egy megvásárolt licenccel feloldhatók.
+**Milyen korlátai vannak az ingyenes próbaverzió használatának?**  
+Az ingyenes próbaverzió funkciókra és fájlméretre vonatkozó korlátozásokkal rendelkezhet, amelyek egy megvásárolt licenccel feloldhatók.
 
-5. **A szeletelők hatékonyan tudják kezelni a nagy adathalmazokat az Aspose.Cells-ben?**
-   - Igen, de a teljesítmény az adathalmaz összetettségétől függ. A legjobb eredmény elérése érdekében optimalizálja az adattartományokat.
+**A szeletelők hatékonyan tudják kezelni a nagy adathalmazokat az Aspose.Cells-ben?**  
+Igen, de a teljesítmény az adathalmaz összetettségétől függ. A legjobb eredmény elérése érdekében optimalizálja az adattartományokat.
 
 ## Erőforrás
 

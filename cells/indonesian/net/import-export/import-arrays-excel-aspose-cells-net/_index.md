@@ -153,16 +153,20 @@ Anda telah mempelajari cara mengotomatiskan entri data ke Excel menggunakan Aspo
 
 ## GYIK szekció
 
-1. **Hogyan telepíthetem az Aspose.Cells for .NET-et?**
-   - Gunakan NuGet atau .NET CLI seperti yang ditunjukkan sebelumnya untuk menambahkannya ke proyek Anda.
-2. **Bisakah saya menggunakan pustaka ini dengan bahasa pemrograman lain?**
-   - Ya, Aspose menawarkan pustaka serupa untuk Java, C++, dan banyak lagi.
-3. **Milyen fájlformátumokat támogat az Aspose.Cells?**
-   - Mendukung berbagai format termasuk XLSX, CSV, dan PDF.
-4. **Apakah ada batasan data yang dapat saya impor?**
-   - Meskipun tidak ada batasan yang ketat, perhatikan penggunaan memori untuk kumpulan data besar.
-5. **Bisakah saya mengekspor kembali data dari Excel?**
-   - Ya, Aspose.Cells juga memungkinkan pembacaan dari file Excel.
+**Hogyan telepíthetem az Aspose.Cells for .NET-et?**  
+Gunakan NuGet atau .NET CLI seperti yang ditunjukkan sebelumnya untuk menambahkannya ke proyek Anda.
+
+**Bisakah saya menggunakan pustaka ini dengan bahasa pemrograman lain?**  
+Ya, Aspose menawarkan pustaka serupa untuk Java, C++, dan banyak lagi.
+
+**Milyen fájlformátumokat támogat az Aspose.Cells?**  
+Mendukung berbagai format termasuk XLSX, CSV, dan PDF.
+
+**Apakah ada batasan data yang dapat saya impor?**  
+Meskipun tidak ada batasan yang ketat, perhatikan penggunaan memori untuk kumpulan data besar.
+
+**Bisakah saya mengekspor kembali data dari Excel?**  
+Ya, Aspose.Cells juga memungkinkan pembacaan dari file Excel.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/net/)

@@ -132,20 +132,20 @@ Hãy thử áp dụng các kỹ thuật này và xem chúng có thể cải thi�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Cells dành cho .NET là gì?**
-   - Một thư viện mạnh mẽ để quản lý và thao tác các tệp Excel theo chương trình với sự hỗ trợ cho nhiều tính năng khác nhau, bao gồm tùy chỉnh biểu đồ.
+**Aspose.Cells dành cho .NET là gì?**  
+Một thư viện mạnh mẽ để quản lý và thao tác các tệp Excel theo chương trình với sự hỗ trợ cho nhiều tính năng khác nhau, bao gồm tùy chỉnh biểu đồ.
 
-2. **Làm thế nào để thiết lập giấy phép tạm thời cho Aspose.Cells?**
-   - Bạn có thể nộp đơn xin giấy phép tạm thời thông qua [Trang web Aspose](https://purchase.aspose.com/temporary-license/).
+**Làm thế nào để thiết lập giấy phép tạm thời cho Aspose.Cells?**  
+Bạn có thể nộp đơn xin giấy phép tạm thời thông qua [Trang web Aspose](https://purchase.aspose.com/temporary-license/).
 
-3. **Tôi có thể sử dụng Aspose.Cells để tạo biểu đồ từ đầu không?**
-   - Có, bạn có thể lập trình và thao tác biểu đồ Excel bằng Aspose.Cells.
+**Tôi có thể sử dụng Aspose.Cells để tạo biểu đồ từ đầu không?**  
+Có, bạn có thể lập trình và thao tác biểu đồ Excel bằng Aspose.Cells.
 
-4. **Một số vấn đề hiệu suất phổ biến với Aspose.Cells là gì?**
-   - Việc xử lý tệp lớn và sử dụng bộ nhớ có thể ảnh hưởng đến hiệu suất; bạn nên tối ưu hóa mã để đạt hiệu quả.
+**Một số vấn đề hiệu suất phổ biến với Aspose.Cells là gì?**  
+Việc xử lý tệp lớn và sử dụng bộ nhớ có thể ảnh hưởng đến hiệu suất; bạn nên tối ưu hóa mã để đạt hiệu quả.
 
-5. **Làm thế nào để khắc phục sự cố hiển thị nhãn dữ liệu trong biểu đồ của tôi?**
-   - Đảm bảo phạm vi ô được chỉ định là chính xác, hãy kiểm tra xem `ShowCellRange` được đặt thành đúng và xác minh tên trang tính được sử dụng trong `LinkedSource`.
+**Làm thế nào để khắc phục sự cố hiển thị nhãn dữ liệu trong biểu đồ của tôi?**  
+Đảm bảo phạm vi ô được chỉ định là chính xác, hãy kiểm tra xem `ShowCellRange` được đặt thành đúng và xác minh tên trang tính được sử dụng trong `LinkedSource`.
 
 ## Tài nguyên
 

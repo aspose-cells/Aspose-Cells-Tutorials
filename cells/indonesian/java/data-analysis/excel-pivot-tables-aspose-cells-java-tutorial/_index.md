@@ -155,16 +155,21 @@ Dalam tutorial ini, Anda telah mempelajari cara menggunakan Aspose.Cells for Jav
 Sebagai langkah berikutnya, pertimbangkan untuk menjelajahi fitur-fitur tambahan Aspose.Cells seperti pembuatan bagan atau evaluasi rumus, yang selanjutnya memperluas kegunaannya dalam aplikasi pemrosesan data.
 
 ## GYIK szekció
-1. **Apa itu Aspose.Cells untuk Java?**
-   - Ini adalah pustaka yang memungkinkan Anda membuat, memanipulasi, dan menyimpan file Excel secara terprogram dalam aplikasi Java.
-2. **Bagaimana cara memulai menggunakan Aspose.Cells untuk Java?**
-   - Tambahkan dependensi Aspose.Cells ke proyek Anda melalui Maven atau Gradle dan unduh pustaka yang diperlukan dari mereka [letöltési oldal](https://releases.aspose.com/cells/java/).
-3. **Használhatom az Aspose.Cells-t licenc nélkül?**
-   - Ya, Anda dapat memulai dengan uji coba gratis tetapi akan menghadapi batasan seperti tanda air pada berkas keluaran.
-4. **Bagaimana cara mengubah properti lain dari tabel pivot menggunakan Aspose.Cells?**
-   - Fedezze fel a `PivotTable` kelas di [Aspose dokumentáció](https://reference.aspose.com/cells/java/) untuk metode menyesuaikan berbagai aspek seperti bidang baris, bidang kolom, dan banyak lagi.
-5. **Apa saja masalah umum saat bekerja dengan file Excel secara terprogram?**
-   - Tantangan umum meliputi penanganan pengecualian I/O file, pengelolaan kumpulan data besar tanpa kehabisan memori, dan memastikan kompatibilitas di berbagai versi format Excel.
+
+**Apa itu Aspose.Cells untuk Java?**  
+Ini adalah pustaka yang memungkinkan Anda membuat, memanipulasi, dan menyimpan file Excel secara terprogram dalam aplikasi Java.
+
+**Bagaimana cara memulai menggunakan Aspose.Cells untuk Java?**  
+Tambahkan dependensi Aspose.Cells ke proyek Anda melalui Maven atau Gradle dan unduh pustaka yang diperlukan dari mereka [letöltési oldal](https://releases.aspose.com/cells/java/).
+
+**Használhatom az Aspose.Cells-t licenc nélkül?**  
+Ya, Anda dapat memulai dengan uji coba gratis tetapi akan menghadapi batasan seperti tanda air pada berkas keluaran.
+
+**Bagaimana cara mengubah properti lain dari tabel pivot menggunakan Aspose.Cells?**  
+Fedezze fel a `PivotTable` kelas di [Aspose dokumentáció](https://reference.aspose.com/cells/java/) untuk metode menyesuaikan berbagai aspek seperti bidang baris, bidang kolom, dan banyak lagi.
+
+**Apa saja masalah umum saat bekerja dengan file Excel secara terprogram?**  
+Tantangan umum meliputi penanganan pengecualian I/O file, pengelolaan kumpulan data besar tanpa kehabisan memori, dan memastikan kompatibilitas di berbagai versi format Excel.
 
 ## Erőforrás
 - [Dokumentasi Aspose.Cells untuk Java](https://reference.aspose.com/cells/java/)

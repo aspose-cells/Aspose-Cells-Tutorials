@@ -134,20 +134,21 @@ Aspose.Cells for .NET kullanarak Excel çalışma kitaplarındaki SmartArt metni
 Sonraki adımlar arasında Aspose.Cells'in daha fazla özelliğini keşfetmek ve daha fazla verimlilik için bunları projelerinize entegre etmek yer alıyor.
 
 ## SSS Bölümü
-1. **Aspose.Cells'i diğer programlama dilleriyle birlikte kullanabilir miyim?**
-   Evet, Aspose Java, C++ ve Python da dahil olmak üzere birçok dil için kütüphaneler sunuyor.
 
-2. **İşleyebileceğim çalışma kağıdı veya şekil sayısında bir sınır var mı?**
-   Kütüphane büyük dosyaları verimli bir şekilde işleyecek şekilde tasarlanmıştır, ancak performans sistem kaynaklarına bağlı olarak değişebilir.
+**Aspose.Cells'i diğer programlama dilleriyle birlikte kullanabilir miyim?**  
+Evet, Aspose Java, C++ ve Python da dahil olmak üzere birçok dil için kütüphaneler sunuyor.
 
-3. **SmartArt güncellemelerinin görünmemesiyle ilgili sorunları nasıl giderebilirim?**
-   Emin olmak `UpdateSmartArt` Kaydetme seçeneklerinizde true olarak ayarlandığından ve kaynak dosyanızın yolunun doğru olduğundan emin olun.
+**İşleyebileceğim çalışma kağıdı veya şekil sayısında bir sınır var mı?**  
+Kütüphane büyük dosyaları verimli bir şekilde işleyecek şekilde tasarlanmıştır, ancak performans sistem kaynaklarına bağlı olarak değişebilir.
 
-4. **Şekillerin metin dışındaki diğer özelliklerini değiştirebilir miyim?**
-   Evet, Aspose.Cells boyut, renk ve konum gibi çeşitli şekil niteliklerini özelleştirmenize olanak tanır.
+**SmartArt güncellemelerinin görünmemesiyle ilgili sorunları nasıl giderebilirim?**  
+Emin olmak `UpdateSmartArt` Kaydetme seçeneklerinizde true olarak ayarlandığından ve kaynak dosyanızın yolunun doğru olduğundan emin olun.
 
-5. **Aspose.Cells'in .NET uygulamalarında yaygın kullanım durumları nelerdir?**
-   SmartArt güncellemelerinin ötesinde, veri analizi otomasyonu, rapor oluşturma ve Excel işlevlerinin web veya masaüstü uygulamalarına entegre edilmesi için kullanılır.
+**Şekillerin metin dışındaki diğer özelliklerini değiştirebilir miyim?**  
+Evet, Aspose.Cells boyut, renk ve konum gibi çeşitli şekil niteliklerini özelleştirmenize olanak tanır.
+
+**Aspose.Cells'in .NET uygulamalarında yaygın kullanım durumları nelerdir?**  
+SmartArt güncellemelerinin ötesinde, veri analizi otomasyonu, rapor oluşturma ve Excel işlevlerinin web veya masaüstü uygulamalarına entegre edilmesi için kullanılır.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/)

@@ -132,16 +132,21 @@ Bu kılavuz, Aspose.Cells .NET kullanarak özel varsayılan yazı tipleriyle ele
 **Sonraki Adımlar:** Bu yöntemleri kuruluşunuzda gerçek bir senaryoda uygulayarak faydalarını ilk elden deneyimleyin.
 
 ## SSS Bölümü
-1. **Aspose.Cells .NET nedir?**
-   - Geliştiricilerin Excel dosyalarını programlı bir şekilde okumasına, yazmasına ve düzenlemesine olanak tanıyan, elektronik tabloları yönetmek için güçlü bir kütüphane.
-2. **E-tablo oluşturma işlemimde eksik yazı tiplerini nasıl düzeltebilirim?**
-   - Varsayılan yazı tipini kullanarak ayarlayın `DefaultFont` mülk `ImageOrPrintOptions`, tutarlı metin gösterimini garanti eder.
-3. **Aspose.Cells PDF'leri de işleyebilir mi?**
-   - Evet, PDF, Excel dosyaları ve resimler dahil olmak üzere çeşitli çıktı formatlarını destekler.
-4. **Aspose.Cells ile performansı optimize etmek için en iyi uygulamalar nelerdir?**
-   - Verimli bellek yönetimi uygulamalarını kullanın ve kalite ile performansı dengeleyecek şekilde işleme seçeneklerini ayarlayın.
-5. **Aspose.Cells .NET kullanımı hakkında daha fazla kaynağı nerede bulabilirim?**
-   - Ziyaret edin [Aspose belgeleri](https://reference.aspose.com/cells/net/) Kapsamlı kılavuzlar ve örnekler için.
+
+**Aspose.Cells .NET nedir?**  
+Geliştiricilerin Excel dosyalarını programlı bir şekilde okumasına, yazmasına ve düzenlemesine olanak tanıyan, elektronik tabloları yönetmek için güçlü bir kütüphane.
+
+**E-tablo oluşturma işlemimde eksik yazı tiplerini nasıl düzeltebilirim?**  
+Varsayılan yazı tipini kullanarak ayarlayın `DefaultFont` mülk `ImageOrPrintOptions`, tutarlı metin gösterimini garanti eder.
+
+**Aspose.Cells PDF'leri de işleyebilir mi?**  
+Evet, PDF, Excel dosyaları ve resimler dahil olmak üzere çeşitli çıktı formatlarını destekler.
+
+**Aspose.Cells ile performansı optimize etmek için en iyi uygulamalar nelerdir?**  
+Verimli bellek yönetimi uygulamalarını kullanın ve kalite ile performansı dengeleyecek şekilde işleme seçeneklerini ayarlayın.
+
+**Aspose.Cells .NET kullanımı hakkında daha fazla kaynağı nerede bulabilirim?**  
+Ziyaret edin [Aspose belgeleri](https://reference.aspose.com/cells/net/) Kapsamlı kılavuzlar ve örnekler için.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Cells for .NET Belgeleri](https://reference.aspose.com/cells/net/)

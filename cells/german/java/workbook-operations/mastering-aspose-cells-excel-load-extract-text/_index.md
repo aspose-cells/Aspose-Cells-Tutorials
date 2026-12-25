@@ -170,16 +170,20 @@ Im nächsten Schritt erkunden Sie weitere Funktionen von Aspose.Cells, wie z. B.
 
 ## FAQ-Bereich
 
-1. **Wie gehe ich effizient mit großen Excel-Dateien um?**
-   - Verwenden Sie Streaming-APIs und verwalten Sie den Speicher effektiv.
-2. **Kann Aspose.Cells mit beiden arbeiten `.xls` Und `.xlsx` Dateien?**
-   - Ja, es unterstützt nahtlos mehrere Excel-Formate.
-3. **Was passiert, wenn meine Lizenz während der Testphase abläuft?**
-   - Ihre Anwendung wird weiterhin ausgeführt, fügt den Dokumenten jedoch ein Wasserzeichen hinzu.
-4. **Wie kann ich Text aus Nicht-SmartArt-Formen extrahieren?**
-   - Greifen Sie direkt über die Indizes auf die Shapes zu, ohne `getResultOfSmartArt()`.
-5. **Ist Aspose.Cells mit allen Java-IDEs kompatibel?**
-   - Ja, es lässt sich gut in beliebte IDEs wie IntelliJ IDEA und Eclipse integrieren.
+**Wie gehe ich effizient mit großen Excel-Dateien um?**  
+Verwenden Sie Streaming-APIs und verwalten Sie den Speicher effektiv.
+
+**Kann Aspose.Cells mit beiden arbeiten `.xls` Und `.xlsx` Dateien?**  
+Ja, es unterstützt nahtlos mehrere Excel-Formate.
+
+**Was passiert, wenn meine Lizenz während der Testphase abläuft?**  
+Ihre Anwendung wird weiterhin ausgeführt, fügt den Dokumenten jedoch ein Wasserzeichen hinzu.
+
+**Wie kann ich Text aus Nicht-SmartArt-Formen extrahieren?**  
+Greifen Sie direkt über die Indizes auf die Shapes zu, ohne `getResultOfSmartArt()`.
+
+**Ist Aspose.Cells mit allen Java-IDEs kompatibel?**  
+Ja, es lässt sich gut in beliebte IDEs wie IntelliJ IDEA und Eclipse integrieren.
 
 ## Ressourcen
 

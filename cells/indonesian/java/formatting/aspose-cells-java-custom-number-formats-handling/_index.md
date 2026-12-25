@@ -171,16 +171,21 @@ Dalam tutorial ini, Anda telah mempelajari cara membuat dan mengonfigurasi buku 
 Jelajahi lebih jauh fungsionalitas yang disediakan oleh Aspose.Cells, seperti analisis data tingkat lanjut atau kemampuan pembuatan grafik, untuk menyempurnakan aplikasi Anda.
 
 ## GYIK szekció
-1. **Apa itu Aspose.Cells untuk Java?**
-   Aspose.Cells untuk Java adalah pustaka hebat yang dirancang untuk mengelola file Excel secara terprogram dalam aplikasi Java.
-2. **Használhatom az Aspose.Cells-t licenc nélkül?**
-   Ya, Anda dapat menggunakannya dengan batasan dengan mendapatkan lisensi uji coba gratis dari [Aspose weboldal](https://releases.aspose.com/cells/java/).
-3. **Bagaimana cara menangani format angka kustom yang tidak valid?**
-   Terapkan penanganan pengecualian di sekitar Anda `setCustom` pemanggilan metode untuk mengelola kesalahan dengan baik.
-4. **Apa saja masalah umum saat menggunakan Aspose.Cells?**
-   Tantangan umum meliputi pengelolaan kumpulan data besar dan memastikan format khusus yang valid; ini dapat diatasi dengan mengikuti praktik terbaik untuk pengoptimalan kinerja.
-5. **Az Aspose.Cells kompatibilis az összes Excel verzióval?**
-   Ya, ini mendukung berbagai format dan versi file Excel.
+
+**Apa itu Aspose.Cells untuk Java?**  
+Aspose.Cells untuk Java adalah pustaka hebat yang dirancang untuk mengelola file Excel secara terprogram dalam aplikasi Java.
+
+**Használhatom az Aspose.Cells-t licenc nélkül?**  
+Ya, Anda dapat menggunakannya dengan batasan dengan mendapatkan lisensi uji coba gratis dari [Aspose weboldal](https://releases.aspose.com/cells/java/).
+
+**Bagaimana cara menangani format angka kustom yang tidak valid?**  
+Terapkan penanganan pengecualian di sekitar Anda `setCustom` pemanggilan metode untuk mengelola kesalahan dengan baik.
+
+**Apa saja masalah umum saat menggunakan Aspose.Cells?**  
+Tantangan umum meliputi pengelolaan kumpulan data besar dan memastikan format khusus yang valid; ini dapat diatasi dengan mengikuti praktik terbaik untuk pengoptimalan kinerja.
+
+**Az Aspose.Cells kompatibilis az összes Excel verzióval?**  
+Ya, ini mendukung berbagai format dan versi file Excel.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

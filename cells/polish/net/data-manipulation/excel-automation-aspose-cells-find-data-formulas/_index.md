@@ -143,16 +143,21 @@ Postępując zgodnie z tym przewodnikiem, nauczyłeś się, jak wykorzystać Asp
 Wypróbuj te techniki już dziś i przekonaj się na własnej skórze o możliwościach zautomatyzowanego przetwarzania danych w programie Excel!
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.Cells dla .NET?**
-   - Potężna biblioteka umożliwiająca programową pracę z plikami Excel w środowisku .NET.
-2. **Jak zainstalować Aspose.Cells dla .NET?**
-   - Użyj interfejsu wiersza poleceń .NET CLI lub Menedżera pakietów NuGet, jak opisano powyżej.
-3. **Czy mogę znaleźć formuły używając Aspose.Cells?**
-   - Tak, możesz skonfigurować opcje wyszukiwania, aby zlokalizować określone formuły w plikach Excel.
-4. **Jakie są najczęstsze problemy z wydajnością dużych zbiorów danych?**
-   - Przeszukiwanie obszernych zakresów danych i nieefektywne zarządzanie pamięcią mogą wydłużyć czas przetwarzania.
-5. **Jak kupić licencję na Aspose.Cells?**
-   - Odwiedź [Zakup Aspose](https://purchase.aspose.com/buy) strona, aby dowiedzieć się więcej o opcjach licencjonowania.
+
+**Czym jest Aspose.Cells dla .NET?**  
+Potężna biblioteka umożliwiająca programową pracę z plikami Excel w środowisku .NET.
+
+**Jak zainstalować Aspose.Cells dla .NET?**  
+Użyj interfejsu wiersza poleceń .NET CLI lub Menedżera pakietów NuGet, jak opisano powyżej.
+
+**Czy mogę znaleźć formuły używając Aspose.Cells?**  
+Tak, możesz skonfigurować opcje wyszukiwania, aby zlokalizować określone formuły w plikach Excel.
+
+**Jakie są najczęstsze problemy z wydajnością dużych zbiorów danych?**  
+Przeszukiwanie obszernych zakresów danych i nieefektywne zarządzanie pamięcią mogą wydłużyć czas przetwarzania.
+
+**Jak kupić licencję na Aspose.Cells?**  
+Odwiedź [Zakup Aspose](https://purchase.aspose.com/buy) strona, aby dowiedzieć się więcej o opcjach licencjonowania.
 
 ## Zasoby
 - **Dokumentacja:** Przeglądaj szczegółowe przewodniki na stronie [Dokumentacja Aspose](https://reference.aspose.com/cells/net/).

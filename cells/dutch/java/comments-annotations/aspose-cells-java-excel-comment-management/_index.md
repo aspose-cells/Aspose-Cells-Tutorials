@@ -155,13 +155,18 @@ In deze tutorial hebben we het gebruik van Aspose.Cells voor Java onderzocht om 
 - Duik dieper in prestatie-optimalisatie voor grootschalige Excel-verwerking.
 **Oproep tot actie:** Probeer deze oplossing in uw volgende Java-project en zie hoe het de productiviteit verbetert!
 ## FAQ-sectie
-1. **Hoe ga ik om met fouten bij het laden van een werkmap?**
-   - Zorg ervoor dat het bestandspad correct is en gebruik try-catch-blokken om uitzonderingen op een correcte manier te beheren.
-2. **Kan Aspose.Cells werken met cloudgebaseerde Excel-bestanden?**
-   - Ja, door integratie met cloudopslagoplossingen zoals AWS S3 of Azure Blob Storage.
-3. **Wat moet ik doen als ik alle opmerkingen uit een werkblad wil verwijderen?**
-   - Herhaal over de `CommentCollection` en gebruik `removeAt(index)` voor elke opmerking.
-4. **Is het mogelijk om programmatisch nieuwe opmerkingen toe te voegen?**
-   - Ja, met behulp van methoden zoals `addThreadedComment(String cellName, String text)` op de `CommentCollection`.
-5. **Hoe werk ik efficiënt met grote werkmappen?**
-   - Laad alleen de benodigde sheets en optimaliseer het geheugengebruik door gegevens in delen te verwerken.
+
+**Hoe ga ik om met fouten bij het laden van een werkmap?**  
+Zorg ervoor dat het bestandspad correct is en gebruik try-catch-blokken om uitzonderingen op een correcte manier te beheren.
+
+**Kan Aspose.Cells werken met cloudgebaseerde Excel-bestanden?**  
+Ja, door integratie met cloudopslagoplossingen zoals AWS S3 of Azure Blob Storage.
+
+**Wat moet ik doen als ik alle opmerkingen uit een werkblad wil verwijderen?**  
+Herhaal over de `CommentCollection` en gebruik `removeAt(index)` voor elke opmerking.
+
+**Is het mogelijk om programmatisch nieuwe opmerkingen toe te voegen?**  
+Ja, met behulp van methoden zoals `addThreadedComment(String cellName, String text)` op de `CommentCollection`.
+
+**Hoe werk ik efficiënt met grote werkmappen?**  
+Laad alleen de benodigde sheets en optimaliseer het geheugengebruik door gegevens in delen te verwerken.

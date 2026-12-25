@@ -110,16 +110,21 @@ Prossimi passi? Esplora ulteriori funzionalità di Aspose.Cells, come la manipol
 **Invito all'azione:** Implementa questa soluzione nei tuoi progetti oggi stesso!
 
 ## Sezione FAQ
-1. **Come faccio a estrarre immagini da più fogli di lavoro contemporaneamente?**
-   - Eseguire un'iterazione su ogni foglio di lavoro utilizzando un ciclo e applicare la logica di estrazione a tutte le immagini trovate.
-2. **Posso estrarre immagini diverse dai JPEG?**
-   - Sì, cambia il `ImageType` In `ImageOrPrintOptions` in formati come PNG o BMP.
-3. **Cosa succede se il mio file Excel non contiene immagini?**
-   - Assicurarsi che il foglio di lavoro contenga immagini incorporate; in caso contrario, gestire i casi in cui non sono presenti immagini.
-4. **Come posso configurare Aspose.Cells su Linux?**
-   - Seguire passaggi di installazione simili utilizzando .NET Core e garantire la compatibilità con la distribuzione Linux.
-5. **Qual è la differenza tra una licenza temporanea e una acquistata?**
-   - Una licenza temporanea consente di effettuare test per un periodo di tempo limitato, mentre una licenza acquistata offre l'accesso completo.
+
+**Come faccio a estrarre immagini da più fogli di lavoro contemporaneamente?**  
+Eseguire un'iterazione su ogni foglio di lavoro utilizzando un ciclo e applicare la logica di estrazione a tutte le immagini trovate.
+
+**Posso estrarre immagini diverse dai JPEG?**  
+Sì, cambia il `ImageType` In `ImageOrPrintOptions` in formati come PNG o BMP.
+
+**Cosa succede se il mio file Excel non contiene immagini?**  
+Assicurarsi che il foglio di lavoro contenga immagini incorporate; in caso contrario, gestire i casi in cui non sono presenti immagini.
+
+**Come posso configurare Aspose.Cells su Linux?**  
+Seguire passaggi di installazione simili utilizzando .NET Core e garantire la compatibilità con la distribuzione Linux.
+
+**Qual è la differenza tra una licenza temporanea e una acquistata?**  
+Una licenza temporanea consente di effettuare test per un periodo di tempo limitato, mentre una licenza acquistata offre l'accesso completo.
 
 ## Risorse
 - [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/net/)

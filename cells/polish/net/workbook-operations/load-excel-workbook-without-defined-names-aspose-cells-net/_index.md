@@ -145,16 +145,20 @@ Postępując zgodnie z tym przewodnikiem, nauczyłeś się, jak załadować skor
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Cells dla .NET?**
-   - Potężna biblioteka umożliwiająca programowe zarządzanie plikami Excel.
-2. **Jak wykluczyć zakresy nazwane podczas ładowania pliku Excel?**
-   - Używać `LoadFilter` z `DefinedNames` ustaw na fałsz.
-3. **Czy mogę używać Aspose.Cells w projekcie komercyjnym?**
-   - Tak, ale do użytku produkcyjnego potrzebna jest ważna licencja.
-4. **Jakie są korzyści z wykluczania zdefiniowanych nazw ze skoroszytów?**
-   - Zmniejsza liczbę potencjalnych konfliktów i usprawnia zadania związane z przetwarzaniem danych.
-5. **Jak zoptymalizować wydajność podczas ładowania dużych plików Excela?**
-   - Wykorzystuj określone opcje ładowania, aby ograniczyć ilość ładowanych danych i efektywnie zarządzać zasobami.
+**Czym jest Aspose.Cells dla .NET?**  
+Potężna biblioteka umożliwiająca programowe zarządzanie plikami Excel.
+
+**Jak wykluczyć zakresy nazwane podczas ładowania pliku Excel?**  
+Używać `LoadFilter` z `DefinedNames` ustaw na fałsz.
+
+**Czy mogę używać Aspose.Cells w projekcie komercyjnym?**  
+Tak, ale do użytku produkcyjnego potrzebna jest ważna licencja.
+
+**Jakie są korzyści z wykluczania zdefiniowanych nazw ze skoroszytów?**  
+Zmniejsza liczbę potencjalnych konfliktów i usprawnia zadania związane z przetwarzaniem danych.
+
+**Jak zoptymalizować wydajność podczas ładowania dużych plików Excela?**  
+Wykorzystuj określone opcje ładowania, aby ograniczyć ilość ładowanych danych i efektywnie zarządzać zasobami.
 
 ## Zasoby
 

@@ -134,20 +134,20 @@ Je hebt geleerd hoe je Excel-werkmappen kunt openen, openen en wijzigen met Aspo
 
 ## FAQ-sectie
 
-1. **V: Hoe stel ik tabbladkleuren in voor meerdere werkbladen?**
-   - A: Loop door de `Worksheets` kleuren verzamelen en individueel toepassen met behulp van hun index of naam.
+**Hoe stel ik tabbladkleuren in voor meerdere werkbladen?**  
+Loop door de `Worksheets` kleuren verzamelen en individueel toepassen met behulp van hun index of naam.
 
-2. **V: Kan ik elke kleur gebruiken, of zijn er beperkingen?**
-   - A: U kunt elke beschikbare kleur gebruiken `System.Drawing.Color`, maar zorg ervoor dat het contrast goed is voor de leesbaarheid.
+**Kan ik elke kleur gebruiken, of zijn er beperkingen?**  
+U kunt elke beschikbare kleur gebruiken `System.Drawing.Color`, maar zorg ervoor dat het contrast goed is voor de leesbaarheid.
 
-3. **V: Wat als mijn Excel-bestand met een wachtwoord is beveiligd?**
-   - A: Gebruik de decoderingsmethoden van Aspose.Cells om de werkmap te openen voordat u bewerkingen uitvoert.
+**Wat als mijn Excel-bestand met een wachtwoord is beveiligd?**  
+Gebruik de decoderingsmethoden van Aspose.Cells om de werkmap te openen voordat u bewerkingen uitvoert.
 
-4. **V: Hoe kan ik grote Excel-bestanden efficiënt verwerken?**
-   - A: Laad alleen de werkbladen die u echt nodig hebt en verwijder deze zo snel mogelijk, zodat u het geheugengebruik effectief kunt beheren.
+**Hoe kan ik grote Excel-bestanden efficiënt verwerken?**  
+Laad alleen de werkbladen die u echt nodig hebt en verwijder deze zo snel mogelijk, zodat u het geheugengebruik effectief kunt beheren.
 
-5. **V: Zijn er alternatieven voor het handmatig instellen van tabbladkleuren?**
-   - A: Hoewel Aspose.Cells dit niet automatiseert, kunt u de kleurinstellingen scripten op basis van specifieke criteria of metagegevens in uw werkmap.
+**Zijn er alternatieven voor het handmatig instellen van tabbladkleuren?**  
+Hoewel Aspose.Cells dit niet automatiseert, kunt u de kleurinstellingen scripten op basis van specifieke criteria of metagegevens in uw werkmap.
 
 ## Bronnen
 - **Documentatie:** [Aspose.Cells voor .NET-referentie](https://reference.aspose.com/cells/net/)

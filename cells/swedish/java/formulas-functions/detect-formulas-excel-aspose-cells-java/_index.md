@@ -153,16 +153,20 @@ Vi uppmuntrar dig att prova att implementera dessa lösningar i dina projekt! F�
 
 ## FAQ-sektion
 
-1. **Hur konfigurerar jag Aspose.Cells för Java med hjälp av andra byggverktyg?**
-   - Du kan använda Ivy eller manuellt ladda ner JAR-filen och lägga till den i ditt projekts klassväg.
-2. **Kan jag söka efter formler i flera kalkylblad samtidigt?**
-   - Ja, iterera över alla kalkylblad och tillämpa sökåtgärden på vart och ett.
-3. **Vad händer om formelsyntaxen är felaktig i min Excel-fil?**
-   - Se till att dina Excel-filer är felfria innan du kör koden för att undvika oväntade resultat.
-4. **Hur hanterar jag stora datamängder effektivt med Aspose.Cells?**
-   - Använd strömmande API:er och optimera inläsningstekniker för arbetsböcker.
-5. **Är det möjligt att hitta formler i flera arbetsböcker?**
-   - Ja, iterera igenom din samling av arbetsböcker på samma sätt som du bearbetar kalkylblad.
+**Hur konfigurerar jag Aspose.Cells för Java med hjälp av andra byggverktyg?**  
+Du kan använda Ivy eller manuellt ladda ner JAR-filen och lägga till den i ditt projekts klassväg.
+
+**Kan jag söka efter formler i flera kalkylblad samtidigt?**  
+Ja, iterera över alla kalkylblad och tillämpa sökåtgärden på vart och ett.
+
+**Vad händer om formelsyntaxen är felaktig i min Excel-fil?**  
+Se till att dina Excel-filer är felfria innan du kör koden för att undvika oväntade resultat.
+
+**Hur hanterar jag stora datamängder effektivt med Aspose.Cells?**  
+Använd strömmande API:er och optimera inläsningstekniker för arbetsböcker.
+
+**Är det möjligt att hitta formler i flera arbetsböcker?**  
+Ja, iterera igenom din samling av arbetsböcker på samma sätt som du bearbetar kalkylblad.
 
 ## Resurser
 - [Aspose.Cells Java-dokumentation](https://reference.aspose.com/cells/java/)

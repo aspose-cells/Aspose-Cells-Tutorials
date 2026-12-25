@@ -122,16 +122,21 @@ workbook.Save(OutputDir + "/ClearAllPageBreaks_out.xls");
 我們鼓勵您嘗試此解決方案並探索 Aspose.Cells 的廣泛功能。編碼愉快！
 
 ## 常見問題部分
-1. **什麼是 Aspose.Cells for .NET？**
-   - 一個使用 C# 以程式設計方式操作 Excel 檔案的強大函式庫。
-2. **如何在我的專案中安裝 Aspose.Cells？**
-   - 使用 .NET CLI 或套件管理器將其新增為相依性。
-3. **我可以在不購買許可證的情況下使用 Aspose.Cells 嗎？**
-   - 是的，從免費試用開始或取得臨時許可證以延長存取權限。
-4. **此方法與所有版本的 Excel 檔案相容嗎？**
-   - 是的，Aspose.Cells 支援各種格式，包括 .xls 和 .xlsx。
-5. **如果我在儲存檔案時遇到錯誤怎麼辦？**
-   - 確保目錄路徑正確並檢查是否有足夠的寫入權限。
+
+**什麼是 Aspose.Cells for .NET？**  
+一個使用 C# 以程式設計方式操作 Excel 檔案的強大函式庫。
+
+**如何在我的專案中安裝 Aspose.Cells？**  
+使用 .NET CLI 或套件管理器將其新增為相依性。
+
+**我可以在不購買許可證的情況下使用 Aspose.Cells 嗎？**  
+是的，從免費試用開始或取得臨時許可證以延長存取權限。
+
+**此方法與所有版本的 Excel 檔案相容嗎？**  
+是的，Aspose.Cells 支援各種格式，包括 .xls 和 .xlsx。
+
+**如果我在儲存檔案時遇到錯誤怎麼辦？**  
+確保目錄路徑正確並檢查是否有足夠的寫入權限。
 
 ## 資源
 - **文件:** [Aspose.Cells文檔](https://reference.aspose.com/cells/net/)

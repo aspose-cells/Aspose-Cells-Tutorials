@@ -109,16 +109,21 @@ Agora você domina o gerenciamento e a exibição do posicionamento absoluto de 
 Pronto para aprimorar suas habilidades? Implemente essas soluções no seu próximo projeto e veja a diferença!
 
 ## Seção de perguntas frequentes
-1. **O que é Aspose.Cells para .NET?**
-   - Uma biblioteca abrangente para gerenciar arquivos do Excel em aplicativos .NET, oferecendo uma ampla gama de recursos, incluindo posicionamento de formas.
-2. **Posso usar o Aspose.Cells com o .NET Core?**
-   - Sim, o Aspose.Cells suporta projetos .NET Framework e .NET Core.
-3. **Como posso ajustar a posição de várias formas ao mesmo tempo?**
-   - Utilize loops para iterar por uma coleção de formas dentro de uma planilha para processamento em lote.
-4. **Quais são alguns usos comuns para posicionamento de formas em arquivos do Excel?**
-   - Projetar modelos, personalizar relatórios e aprimorar visualizações de dados.
-5. **Há suporte disponível caso eu encontre problemas?**
-   - Sim, o Aspose oferece documentação detalhada e um fórum de usuários ativo para solução de problemas e dicas.
+
+**O que é Aspose.Cells para .NET?**  
+Uma biblioteca abrangente para gerenciar arquivos do Excel em aplicativos .NET, oferecendo uma ampla gama de recursos, incluindo posicionamento de formas.
+
+**Posso usar o Aspose.Cells com o .NET Core?**  
+Sim, o Aspose.Cells suporta projetos .NET Framework e .NET Core.
+
+**Como posso ajustar a posição de várias formas ao mesmo tempo?**  
+Utilize loops para iterar por uma coleção de formas dentro de uma planilha para processamento em lote.
+
+**Quais são alguns usos comuns para posicionamento de formas em arquivos do Excel?**  
+Projetar modelos, personalizar relatórios e aprimorar visualizações de dados.
+
+**Há suporte disponível caso eu encontre problemas?**  
+Sim, o Aspose oferece documentação detalhada e um fórum de usuários ativo para solução de problemas e dicas.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/cells/net/)

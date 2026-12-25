@@ -155,16 +155,21 @@ wb.save(outDir + "outputTableCssId.html", opts);
 - 探索其他 Aspose.Cells 功能以进一步定制输出。
 
 ## 常见问题解答部分
-1. **什么是 Aspose.Cells for Java？** 
-   一个使开发人员能够在 Java 应用程序内管理和转换 Excel 文件的库。
-2. **如何给我的单元格添加更多样式？**
-   使用 `Style` 类来调整格式选项，如字体大小、背景颜色、边框等。
-3. **我可以为工作簿中的每个表应用不同的 CSS ID 吗？**
-   是的，使用以下方式设置唯一的 CSS ID `setTableCssId` 根据需要用于单独的工作表或表格。
-4. **如果我的 Java 项目不使用 Maven 或 Gradle 怎么办？**
-   直接从 Aspose 的 [下载页面](https://releases.aspose.com/cells/java/) 并将它们包含在您的项目构建路径中。
-5. **如何高效地处理大型 Excel 文件？**
-   通过使用流、分块处理数据或尽可能利用并行处理进行优化。
+
+**什么是 Aspose.Cells for Java？**  
+一个使开发人员能够在 Java 应用程序内管理和转换 Excel 文件的库。
+
+**如何给我的单元格添加更多样式？**  
+使用 `Style` 类来调整格式选项，如字体大小、背景颜色、边框等。
+
+**我可以为工作簿中的每个表应用不同的 CSS ID 吗？**  
+是的，使用以下方式设置唯一的 CSS ID `setTableCssId` 根据需要用于单独的工作表或表格。
+
+**如果我的 Java 项目不使用 Maven 或 Gradle 怎么办？**  
+直接从 Aspose 的 [下载页面](https://releases.aspose.com/cells/java/) 并将它们包含在您的项目构建路径中。
+
+**如何高效地处理大型 Excel 文件？**  
+通过使用流、分块处理数据或尽可能利用并行处理进行优化。
 
 ## 资源
 - **文档：** [Aspose.Cells Java参考](https://reference.aspose.com/cells/java/)

@@ -153,16 +153,21 @@ W tym samouczku sprawdziliśmy, jak dodać linię podpisu do obrazu w pliku Exce
 Zachęcamy do wypróbowania tych rozwiązań i sprawdzenia, jak mogą usprawnić Twoje przepływy pracy. Aby uzyskać dalszą pomoc, skontaktuj się ze społecznością Aspose lub sprawdź ich kompleksową dokumentację.
 
 ## Sekcja FAQ
-1. **Jak skonfigurować tymczasową licencję do celów testowych?**
-   - Odwiedzać [Licencja tymczasowa Aspose](https://purchase.aspose.com/temporary-license/) i postępuj zgodnie z wyświetlanymi instrukcjami.
-2. **Czy mogę dodać do obrazu wiele wierszy podpisu?**
-   - Obecnie Aspose.Cells obsługuje dodawanie pojedynczej linii podpisu na obiekt obrazu.
-3. **Jakie formaty plików obsługuje Aspose.Cells?**
-   - Obsługuje różne formaty Excela, w tym XLSX, XLSM i CSV.
-4. **Czy można manipulować istniejącymi obrazami w programie Excel?**
-   - Tak, możesz modyfikować obrazy za pomocą `getPictures()` metodę po uzyskaniu do nich dostępu.
-5. **Gdzie mogę znaleźć szczegółową dokumentację API dla Aspose.Cells?**
-   - Odwiedzać [Dokumentacja Aspose](https://reference.aspose.com/cells/java/) aby uzyskać kompleksowe przewodniki i materiały referencyjne.
+
+**Jak skonfigurować tymczasową licencję do celów testowych?**  
+Odwiedzać [Licencja tymczasowa Aspose](https://purchase.aspose.com/temporary-license/) i postępuj zgodnie z wyświetlanymi instrukcjami.
+
+**Czy mogę dodać do obrazu wiele wierszy podpisu?**  
+Obecnie Aspose.Cells obsługuje dodawanie pojedynczej linii podpisu na obiekt obrazu.
+
+**Jakie formaty plików obsługuje Aspose.Cells?**  
+Obsługuje różne formaty Excela, w tym XLSX, XLSM i CSV.
+
+**Czy można manipulować istniejącymi obrazami w programie Excel?**  
+Tak, możesz modyfikować obrazy za pomocą `getPictures()` metodę po uzyskaniu do nich dostępu.
+
+**Gdzie mogę znaleźć szczegółową dokumentację API dla Aspose.Cells?**  
+Odwiedzać [Dokumentacja Aspose](https://reference.aspose.com/cells/java/) aby uzyskać kompleksowe przewodniki i materiały referencyjne.
 
 ## Zasoby
 - **Dokumentacja:** Przeglądaj szczegółowe przewodniki na stronie [Odniesienie Aspose](https://reference.aspose.com/cells/java/).

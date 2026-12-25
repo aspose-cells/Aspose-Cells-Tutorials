@@ -183,20 +183,20 @@ Ebben az oktatóanyagban megtanultad, hogyan használhatod az Aspose.Cells for J
 
 ## GYIK szekció (H2)
 
-1. **Hogyan telepíthetem az Aspose.Cells-t Java-hoz?** 
-   Kövesd a beállítási részben található Maven vagy Gradle utasításokat a függőségként való hozzáadáshoz.
+**Hogyan telepíthetem az Aspose.Cells-t Java-hoz?**  
+Kövesd a beállítási részben található Maven vagy Gradle utasításokat a függőségként való hozzáadáshoz.
 
-2. **Használhatom az Aspose.Cells-t anélkül, hogy azonnal licencet vásárolnék?**
-   Igen, letölthet egy ingyenes próbaverziót és beszerezhet egy ideiglenes licencet az Aspose weboldaláról.
+**Használhatom az Aspose.Cells-t anélkül, hogy azonnal licencet vásárolnék?**  
+Igen, letölthet egy ingyenes próbaverziót és beszerezhet egy ideiglenes licencet az Aspose weboldaláról.
 
-3. **Milyen gyakori problémák merülnek fel a diagramcímek beállításakor?**
-   Győződjön meg arról, hogy az adattartomány helyesen van megadva, és hogy a diagram objektum megfelelően van példányosítva.
+**Milyen gyakori problémák merülnek fel a diagramcímek beállításakor?**  
+Győződjön meg arról, hogy az adattartomány helyesen van megadva, és hogy a diagram objektum megfelelően van példányosítva.
 
-4. **Hogyan szabhatom testre a tengelycímeket a diagramjaimban?**
-   Használat `getCategoryAxis()` és `getValueAxis()` metódusok mindkét tengely eléréséhez és címek beállításához.
+**Hogyan szabhatom testre a tengelycímeket a diagramjaimban?**  
+Használat `getCategoryAxis()` és `getValueAxis()` metódusok mindkét tengely eléréséhez és címek beállításához.
 
-5. **Lehetséges-e a sorozatok színeit dinamikusan megváltoztatni a feltételek alapján?**
-   Igen, feltételes logikát használhatsz a Java-kódodban a sorozatok színeinek programozott beállításához.
+**Lehetséges-e a sorozatok színeit dinamikusan megváltoztatni a feltételek alapján?**  
+Igen, feltételes logikát használhatsz a Java-kódodban a sorozatok színeinek programozott beállításához.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells Java API](https://reference.aspose.com/cells/java/)

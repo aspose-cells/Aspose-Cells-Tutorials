@@ -193,17 +193,17 @@ Java용 Aspose.Cells는 새로운 가능성의 세계를 열어줍니다.
 
 ## FAQ 섹션(H2)
 
-1. **Aspose.Cells란 무엇인가요?**
-   - 개발자가 Microsoft Office를 설치하지 않고도 Excel 파일을 프로그래밍 방식으로 관리할 수 있도록 해주는 라이브러리입니다.
+**Aspose.Cells란 무엇인가요?**  
+개발자가 Microsoft Office를 설치하지 않고도 Excel 파일을 프로그래밍 방식으로 관리할 수 있도록 해주는 라이브러리입니다.
 
-2. **Aspose.Cells를 다른 프로그래밍 언어와 함께 사용할 수 있나요?**
-   - 네, .NET, Java, C++ 등에서 사용할 수 있으므로 여러 플랫폼에서 다양하게 활용할 수 있습니다.
+**Aspose.Cells를 다른 프로그래밍 언어와 함께 사용할 수 있나요?**  
+네, .NET, Java, C++ 등에서 사용할 수 있으므로 여러 플랫폼에서 다양하게 활용할 수 있습니다.
 
-3. **대용량 데이터 세트를 효율적으로 처리하려면 어떻게 해야 하나요?**
-   - 성능을 유지하려면 일괄 작업을 사용하고 메모리 사용량을 신중하게 관리하세요.
+**대용량 데이터 세트를 효율적으로 처리하려면 어떻게 해야 하나요?**  
+성능을 유지하려면 일괄 작업을 사용하고 메모리 사용량을 신중하게 관리하세요.
 
-4. **다양한 Excel 형식이 지원되나요?**
-   - 네, Aspose.Cells는 XLSX, XLS, CSV 등 다양한 Excel 파일 형식을 지원합니다.
+**다양한 Excel 형식이 지원되나요?**  
+네, Aspose.Cells는 XLSX, XLS, CSV 등 다양한 Excel 파일 형식을 지원합니다.
 
-5. **더 많은 리소스나 지역 사회의 도움을 어디에서 찾을 수 있나요?**
-   - 방문하세요 [Aspose.Cells 문서](https://docs.aspose.com/cells/java/) 그리고 그들과 합류하다 [커뮤니티 포럼](https://forum.aspose.com/).
+**더 많은 리소스나 지역 사회의 도움을 어디에서 찾을 수 있나요?**  
+방문하세요 [Aspose.Cells 문서](https://docs.aspose.com/cells/java/) 그리고 그들과 합류하다 [커뮤니티 포럼](https://forum.aspose.com/).

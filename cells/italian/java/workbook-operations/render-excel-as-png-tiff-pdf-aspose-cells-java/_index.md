@@ -158,16 +158,21 @@ In questa sezione esploreremo come convertire i file Excel nei formati PNG, TIFF
 Ora hai imparato a convertire file Excel nei formati PNG, TIFF e PDF utilizzando Aspose.Cells per Java. Queste competenze miglioreranno significativamente le tue capacità di presentazione dei dati. Per esplorare ulteriori funzionalità di Aspose.Cells, consulta la relativa guida. [documentazione](https://reference.aspose.com/cells/java/) oppure prova la versione di prova gratuita.
 
 ## Sezione FAQ
-1. **Come gestire file Excel di grandi dimensioni?**
-   - Per aumentare l'efficienza dell'elaborazione, si consiglia di suddividere le cartelle di lavoro di grandi dimensioni in cartelle più piccole.
-2. **Posso personalizzare la risoluzione dell'immagine durante il rendering?**
-   - Sì, regola le impostazioni DPI in `ImageOrPrintOptions`.
-3. **Cosa succede se il mio font predefinito non è disponibile su tutti i sistemi?**
-   - Assicurarsi che il font predefinito scelto sia installato su tutti i sistemi di destinazione.
-4. **Come posso richiedere una licenza temporanea?**
-   - Visita [Pagina della licenza temporanea di Aspose](https://purchase.aspose.com/temporary-license/) per istruzioni.
-5. **Dove posso trovare supporto se riscontro problemi?**
-   - Utilizzare il [Forum di Aspose](https://forum.aspose.com/c/cells/9) per cercare assistenza dalla comunità e dagli esperti di Aspose.
+
+**Come gestire file Excel di grandi dimensioni?**  
+Per aumentare l'efficienza dell'elaborazione, si consiglia di suddividere le cartelle di lavoro di grandi dimensioni in cartelle più piccole.
+
+**Posso personalizzare la risoluzione dell'immagine durante il rendering?**  
+Sì, regola le impostazioni DPI in `ImageOrPrintOptions`.
+
+**Cosa succede se il mio font predefinito non è disponibile su tutti i sistemi?**  
+Assicurarsi che il font predefinito scelto sia installato su tutti i sistemi di destinazione.
+
+**Come posso richiedere una licenza temporanea?**  
+Visita [Pagina della licenza temporanea di Aspose](https://purchase.aspose.com/temporary-license/) per istruzioni.
+
+**Dove posso trovare supporto se riscontro problemi?**  
+Utilizzare il [Forum di Aspose](https://forum.aspose.com/c/cells/9) per cercare assistenza dalla comunità e dagli esperti di Aspose.
 
 ## Risorse
 - **Documentazione:** [Documentazione Java di Aspose.Cells](https://reference.aspose.com/cells/java/)

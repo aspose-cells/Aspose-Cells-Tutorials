@@ -152,16 +152,21 @@ Ebben az oktatóanyagban bemutattuk, hogyan helyezhet át diagramokat egy Excel-
 **Következő lépések:** Kísérletezz az Aspose.Cells által kínált egyéb diagramkezelési funkciókkal, vagy fedezd fel a képességeit különböző forgatókönyvekben, például több munkalap kezelésében vagy teljes munkafolyamatok automatizálásában.
 
 ## GYIK szekció
-1. **Hogyan telepíthetem az Aspose.Cells-t nem Maven/Gradle projektekhez?**
-   - Töltsd le a JAR fájlt innen [Aspose letöltések](https://releases.aspose.com/cells/java/) és manuálisan add hozzá a projekt építési útvonalához.
-2. **Áthelyezhetek több diagramot egy munkafüzetben?**
-   - Igen, ismételje meg újra `worksheet.getCharts()` hogy minden egyes diagramot egyenként elérhessen és módosíthasson.
-3. **Mi van, ha az Excel fájlom jelszóval védett?**
-   - Az Aspose.Cells visszafejtési funkcióival oldd fel a fájl zárolását a betöltés előtt.
-4. **Támogatnak más fájlformátumokat is, például CSV-t vagy XLSX-et?**
-   - Igen, az Aspose.Cells számos fájlformátumot támogat; győződjön meg arról, hogy minden típushoz a megfelelő betöltési beállításokat használja.
-5. **Hol találok fejlettebb diagrammanipulációs technikákat?**
-   - Fizetés [Az Aspose átfogó dokumentációja](https://reference.aspose.com/cells/java/) és további információkért böngészd át közösségi fórumaikat.
+
+**Hogyan telepíthetem az Aspose.Cells-t nem Maven/Gradle projektekhez?**  
+Töltsd le a JAR fájlt innen [Aspose letöltések](https://releases.aspose.com/cells/java/) és manuálisan add hozzá a projekt építési útvonalához.
+
+**Áthelyezhetek több diagramot egy munkafüzetben?**  
+Igen, ismételje meg újra `worksheet.getCharts()` hogy minden egyes diagramot egyenként elérhessen és módosíthasson.
+
+**Mi van, ha az Excel fájlom jelszóval védett?**  
+Az Aspose.Cells visszafejtési funkcióival oldd fel a fájl zárolását a betöltés előtt.
+
+**Támogatnak más fájlformátumokat is, például CSV-t vagy XLSX-et?**  
+Igen, az Aspose.Cells számos fájlformátumot támogat; győződjön meg arról, hogy minden típushoz a megfelelő betöltési beállításokat használja.
+
+**Hol találok fejlettebb diagrammanipulációs technikákat?**  
+Fizetés [Az Aspose átfogó dokumentációja](https://reference.aspose.com/cells/java/) és további információkért böngészd át közösségi fórumaikat.
 
 ## Erőforrás
 - **Dokumentáció**Részletes útmutatók itt: [Aspose dokumentáció](https://reference.aspose.com/cells/java/).

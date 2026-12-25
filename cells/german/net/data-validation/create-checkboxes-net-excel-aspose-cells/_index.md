@@ -113,16 +113,21 @@ In dieser Anleitung haben wir untersucht, wie Sie Ihre Excel-Dateien mit Aspose.
 **Nächste Schritte**: Experimentieren Sie, indem Sie andere Arten von Steuerelementen hinzufügen, oder erkunden Sie erweiterte Funktionen von Aspose.Cells, um Ihre Projekte weiter zu verbessern.
 
 ## FAQ-Bereich
-1. **Wie installiere ich Aspose.Cells für ein .NET Core-Projekt?**
-   - Verwenden Sie die `.NET CLI` Befehl: `dotnet add package Aspose.Cells`.
-2. **Kann ich mehrere Zellen mit einem Kontrollkästchen verknüpfen?**
-   - Obwohl Sie mehrere Zellen nicht direkt verknüpfen können, können Sie mithilfe von VBA oder Skripts ähnliche Funktionen erreichen.
-3. **Was ist, wenn mein Kontrollkästchen in Excel nicht angezeigt wird?**
-   - Überprüfen Sie, ob Ihr Arbeitsblattindex korrekt ist, und stellen Sie sicher, dass die Abmessungen die Sichtbarkeit innerhalb des sichtbaren Bereichs der Tabelle ermöglichen.
-4. **Gibt es eine Begrenzung für die Anzahl der Kontrollkästchen, die ich hinzufügen kann?**
-   - Es gibt keine expliziten Beschränkungen, aber bei übermäßiger Kontrolle kann die Leistung nachlassen. Gehen Sie daher mit den Ressourcen umsichtig um.
-5. **Kann Aspose.Cells für .NET offline arbeiten?**
-   - Ja, nach der Installation und Lizenzierung können Sie es ohne Internetverbindung verwenden.
+
+**Wie installiere ich Aspose.Cells für ein .NET Core-Projekt?**  
+Verwenden Sie die `.NET CLI` Befehl: `dotnet add package Aspose.Cells`.
+
+**Kann ich mehrere Zellen mit einem Kontrollkästchen verknüpfen?**  
+Obwohl Sie mehrere Zellen nicht direkt verknüpfen können, können Sie mithilfe von VBA oder Skripts ähnliche Funktionen erreichen.
+
+**Was ist, wenn mein Kontrollkästchen in Excel nicht angezeigt wird?**  
+Überprüfen Sie, ob Ihr Arbeitsblattindex korrekt ist, und stellen Sie sicher, dass die Abmessungen die Sichtbarkeit innerhalb des sichtbaren Bereichs der Tabelle ermöglichen.
+
+**Gibt es eine Begrenzung für die Anzahl der Kontrollkästchen, die ich hinzufügen kann?**  
+Es gibt keine expliziten Beschränkungen, aber bei übermäßiger Kontrolle kann die Leistung nachlassen. Gehen Sie daher mit den Ressourcen umsichtig um.
+
+**Kann Aspose.Cells für .NET offline arbeiten?**  
+Ja, nach der Installation und Lizenzierung können Sie es ohne Internetverbindung verwenden.
 
 ## Ressourcen
 - [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/)

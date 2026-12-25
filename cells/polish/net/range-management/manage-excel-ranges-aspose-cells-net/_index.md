@@ -147,20 +147,21 @@ W tym samouczku nauczyłeś się, jak wydajnie tworzyć i nazywać zakresy komó
 Gotowy na kolejny krok? Spróbuj wdrożyć te rozwiązania w swoich projektach już dziś!
 
 ## Sekcja FAQ
-1. **Do czego służy Aspose.Cells for .NET?**
-   - Aspose.Cells for .NET to zaawansowana biblioteka umożliwiająca programowe tworzenie, modyfikowanie i zarządzanie plikami Excela w aplikacjach .NET.
 
-2. **Czy mogę używać Aspose.Cells za darmo?**
-   - Tak, dostępna jest bezpłatna wersja próbna, która umożliwia przetestowanie funkcji bez ograniczeń przez ograniczony czas.
+**Do czego służy Aspose.Cells for .NET?**  
+Aspose.Cells for .NET to zaawansowana biblioteka umożliwiająca programowe tworzenie, modyfikowanie i zarządzanie plikami Excela w aplikacjach .NET.
 
-3. **Jak nazwać zakres komórek w pliku Excel, korzystając z języka C#?**
-   - Użyj `CreateRange` metoda definiowania zakresu komórek i nadawania mu nazwy za pomocą `Name` nieruchomość.
+**Czy mogę używać Aspose.Cells za darmo?**  
+Tak, dostępna jest bezpłatna wersja próbna, która umożliwia przetestowanie funkcji bez ograniczeń przez ograniczony czas.
 
-4. **Czy istnieje pomoc techniczna, jeśli napotkam problemy z Aspose.Cells?**
-   - Tak, możesz uzyskać dostęp do forów społecznościowych i oficjalnej pomocy technicznej, aby zadać pytania lub rozwiązać problemy.
+**Jak nazwać zakres komórek w pliku Excel, korzystając z języka C#?**  
+Użyj `CreateRange` metoda definiowania zakresu komórek i nadawania mu nazwy za pomocą `Name` nieruchomość.
 
-5. **W jaki sposób Aspose.Cells integruje się z innymi systemami?**
-   - Aspose.Cells można zintegrować z aplikacjami .NET, co pozwala na bezproblemową wymianę danych między plikami Excela i rozwiązaniami programowymi.
+**Czy istnieje pomoc techniczna, jeśli napotkam problemy z Aspose.Cells?**  
+Tak, możesz uzyskać dostęp do forów społecznościowych i oficjalnej pomocy technicznej, aby zadać pytania lub rozwiązać problemy.
+
+**W jaki sposób Aspose.Cells integruje się z innymi systemami?**  
+Aspose.Cells można zintegrować z aplikacjami .NET, co pozwala na bezproblemową wymianę danych między plikami Excela i rozwiązaniami programowymi.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/)

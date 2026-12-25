@@ -124,16 +124,21 @@ Teraz nauczyłeś się, jak uzyskiwać dostęp do komórek według nazwy za pomo
 Poznaj dodatkowe funkcjonalności pakietu Aspose.Cells, takie jak tworzenie wykresów lub automatyzowanie aktualizacji plików Excel w aplikacjach Java.
 
 ## Sekcja FAQ
-1. **Jaka jest zaleta dostępu do komórek według nazwy?**
-   - Dzięki temu kod jest bardziej czytelny i łatwiejszy w utrzymaniu.
-2. **Czy mogę używać Aspose.Cells bez pełnej licencji?**
-   - Tak, możesz zacząć od bezpłatnej licencji próbnej w celach ewaluacyjnych.
-3. **Jak obsługiwać zakresy nazwane w Aspose.Cells?**
-   - Zakresy nazwane powinny być wstępnie zdefiniowane w programie Excel lub utworzone programowo przy użyciu interfejsu API Aspose.
-4. **Jakie są najlepsze praktyki zarządzania pamięcią podczas pracy z dużymi plikami?**
-   - Prawidłowo pozbuj się przedmiotów i rozważ przetwarzanie danych w partiach.
-5. **Czy Aspose.Cells można zintegrować z innymi bibliotekami Java?**
-   - Tak, integruje się dobrze z różnymi frameworkami i bibliotekami Java.
+
+**Jaka jest zaleta dostępu do komórek według nazwy?**  
+Dzięki temu kod jest bardziej czytelny i łatwiejszy w utrzymaniu.
+
+**Czy mogę używać Aspose.Cells bez pełnej licencji?**  
+Tak, możesz zacząć od bezpłatnej licencji próbnej w celach ewaluacyjnych.
+
+**Jak obsługiwać zakresy nazwane w Aspose.Cells?**  
+Zakresy nazwane powinny być wstępnie zdefiniowane w programie Excel lub utworzone programowo przy użyciu interfejsu API Aspose.
+
+**Jakie są najlepsze praktyki zarządzania pamięcią podczas pracy z dużymi plikami?**  
+Prawidłowo pozbuj się przedmiotów i rozważ przetwarzanie danych w partiach.
+
+**Czy Aspose.Cells można zintegrować z innymi bibliotekami Java?**  
+Tak, integruje się dobrze z różnymi frameworkami i bibliotekami Java.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/cells/java/)

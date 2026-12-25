@@ -170,16 +170,21 @@ Je hebt nu ontdekt hoe je specifieke rijen in een draaitabel kunt laden, vernieu
 Klaar om het uit te proberen? Implementeer deze oplossingen en neem de controle over uw Excel-gegevensbeheer!
 
 ## FAQ-sectie
-1. **Waarvoor wordt Aspose.Cells Java gebruikt?**
-   - Het is een bibliotheek voor het programmatisch beheren van Excel-bestanden, ideaal voor het automatiseren van gegevenstaken.
-2. **Hoe ga ik om met grote datasets met Aspose.Cells?**
-   - Optimaliseer door ongebruikte gegevens te wissen en de JVM-geheugeninstellingen te configureren.
-3. **Kan ik Aspose.Cells gebruiken in niet-Java-omgevingen?**
-   - Het is beschikbaar voor .NET en andere platforms. Deze tutorial richt zich echter op Java.
-4. **Wat moet ik doen als mijn draaitabel niet correct wordt vernieuwd?**
-   - Zorg ervoor dat de brongegevens zijn bijgewerkt en controleer de verbindingsinstellingen van de draaitabel.
-5. **Hoe kan ik de sortering van de draaitabel verder aanpassen?**
-   - Ontdekken `PivotField` Methoden om specifieke velden in te stellen en volgordes te sorteren op basis van uw behoeften.
+
+**Waarvoor wordt Aspose.Cells Java gebruikt?**  
+Het is een bibliotheek voor het programmatisch beheren van Excel-bestanden, ideaal voor het automatiseren van gegevenstaken.
+
+**Hoe ga ik om met grote datasets met Aspose.Cells?**  
+Optimaliseer door ongebruikte gegevens te wissen en de JVM-geheugeninstellingen te configureren.
+
+**Kan ik Aspose.Cells gebruiken in niet-Java-omgevingen?**  
+Het is beschikbaar voor .NET en andere platforms. Deze tutorial richt zich echter op Java.
+
+**Wat moet ik doen als mijn draaitabel niet correct wordt vernieuwd?**  
+Zorg ervoor dat de brongegevens zijn bijgewerkt en controleer de verbindingsinstellingen van de draaitabel.
+
+**Hoe kan ik de sortering van de draaitabel verder aanpassen?**  
+Ontdekken `PivotField` Methoden om specifieke velden in te stellen en volgordes te sorteren op basis van uw behoeften.
 
 ## Bronnen
 - **Documentatie:** Krijg toegang tot uitgebreide handleidingen op [Referentie van Aspose](https://reference.aspose.com/cells/java/).

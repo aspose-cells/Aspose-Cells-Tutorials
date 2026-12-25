@@ -116,16 +116,21 @@ Den här guiden har guidat dig genom hur du använder Aspose.Cells för .NET fö
 Testa att implementera dessa tekniker idag och förbättra hur du hanterar Excel-filer i .NET!
 
 ## FAQ-sektion
-1. **Vad är XLSB-formatet?**
-   - XLSB, eller Excel Binary Workbook, är ett binärt format som introducerades med Excel 2007 för att minska filstorleken och förbättra prestandan.
-2. **Kan jag spara kalkylblad individuellt som XLSB?**
-   - Ja, du kan spara enskilda ark genom att skapa separata arbetsboksinstanser för varje ark innan du sparar i XLSB-format.
-3. **Är Aspose.Cells gratis att använda?**
-   - En testversion finns tillgänglig, men en licens krävs för full funktionalitet och kommersiell användning.
-4. **Hur skiljer sig XLSB från det traditionella XLSX-formatet?**
-   - XLSB-filer är vanligtvis mindre och laddas snabbare än XLSX på grund av sin binära natur.
-5. **Vilka är några vanliga problem när man sparar som XLSB?**
-   - Se till att dina data är kompatibla med Excels specifikationer, särskilt när det gäller formler och makron, som kanske inte fungerar identiskt i XLSB-format.
+
+**Vad är XLSB-formatet?**  
+XLSB, eller Excel Binary Workbook, är ett binärt format som introducerades med Excel 2007 för att minska filstorleken och förbättra prestandan.
+
+**Kan jag spara kalkylblad individuellt som XLSB?**  
+Ja, du kan spara enskilda ark genom att skapa separata arbetsboksinstanser för varje ark innan du sparar i XLSB-format.
+
+**Är Aspose.Cells gratis att använda?**  
+En testversion finns tillgänglig, men en licens krävs för full funktionalitet och kommersiell användning.
+
+**Hur skiljer sig XLSB från det traditionella XLSX-formatet?**  
+XLSB-filer är vanligtvis mindre och laddas snabbare än XLSX på grund av sin binära natur.
+
+**Vilka är några vanliga problem när man sparar som XLSB?**  
+Se till att dina data är kompatibla med Excels specifikationer, särskilt när det gäller formler och makron, som kanske inte fungerar identiskt i XLSB-format.
 
 ## Resurser
 För mer information om Aspose.Cells för .NET:

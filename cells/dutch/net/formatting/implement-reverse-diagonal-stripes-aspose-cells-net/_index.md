@@ -138,16 +138,20 @@ Door deze handleiding te volgen, hebt u geleerd hoe u Aspose.Cells kunt gebruike
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Cells voor .NET?**
-   - Het is een krachtige API voor het manipuleren van spreadsheets waarmee ontwikkelaars Excel-bestanden kunnen maken, wijzigen, converteren en weergeven zonder dat Microsoft Office geïnstalleerd hoeft te worden.
-2. **Kan ik Aspose.Cells gebruiken in commerciële projecten?**
-   - Ja, u mag het commercieel gebruiken nadat u de juiste licentie hebt verkregen.
-3. **Hoe pas ik meerdere voorwaarden toe in één bereik?**
-   - Meerdere toevoegen `FormatCondition` objecten op hetzelfde `FormatConditionCollection`.
-4. **Zit er een limiet aan het aantal voorwaardelijke opmaken dat ik kan toevoegen?**
-   - De limiet wordt voornamelijk bepaald door het geheugen en de prestaties van uw systeem.
-5. **Waar kan ik meer voorbeelden van Aspose.Cells-functies vinden?**
-   - Uitchecken [Aspose's documentatie](https://reference.aspose.com/cells/net/) voor uitgebreide handleidingen en voorbeelden.
+**Wat is Aspose.Cells voor .NET?**  
+Het is een krachtige API voor het manipuleren van spreadsheets waarmee ontwikkelaars Excel-bestanden kunnen maken, wijzigen, converteren en weergeven zonder dat Microsoft Office geïnstalleerd hoeft te worden.
+
+**Kan ik Aspose.Cells gebruiken in commerciële projecten?**  
+Ja, u mag het commercieel gebruiken nadat u de juiste licentie hebt verkregen.
+
+**Hoe pas ik meerdere voorwaarden toe in één bereik?**  
+Meerdere toevoegen `FormatCondition` objecten op hetzelfde `FormatConditionCollection`.
+
+**Zit er een limiet aan het aantal voorwaardelijke opmaken dat ik kan toevoegen?**  
+De limiet wordt voornamelijk bepaald door het geheugen en de prestaties van uw systeem.
+
+**Waar kan ik meer voorbeelden van Aspose.Cells-functies vinden?**  
+Uitchecken [Aspose's documentatie](https://reference.aspose.com/cells/net/) voor uitgebreide handleidingen en voorbeelden.
 
 ## Bronnen
 

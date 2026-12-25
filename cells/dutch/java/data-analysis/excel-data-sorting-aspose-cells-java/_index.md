@@ -205,16 +205,20 @@ Probeer deze functionaliteit uit te breiden door deze te integreren in grotere s
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Cells voor Java?**
-   - Een bibliotheek waarmee Excel-bestanden programmatisch kunnen worden gemanipuleerd in Java-toepassingen.
-2. **Hoe stel ik Aspose.Cells in mijn project in?**
-   - Voeg de afhankelijkheid toe aan uw Maven- of Gradle-buildconfiguratie en download de JAR van de site van Aspose.
-3. **Kan ik gegevens sorteren op basis van meerdere criteria?**
-   - Ja, door meerdere sleutels en orders in te stellen met behulp van `DataSorter`.
-4. **Wat is een tijdelijke licentie voor Aspose.Cells?**
-   - Met een tijdelijke licentie krijgt u volledige toegang tot alle functies, zonder beperkingen, voor evaluatiedoeleinden.
-5. **Hoe kan ik grote Excel-bestanden efficiënt verwerken?**
-   - Ga zorgvuldig om met het geheugen en overweeg om de heapgrootte van Java te vergroten, indien nodig.
+**Wat is Aspose.Cells voor Java?**  
+Een bibliotheek waarmee Excel-bestanden programmatisch kunnen worden gemanipuleerd in Java-toepassingen.
+
+**Hoe stel ik Aspose.Cells in mijn project in?**  
+Voeg de afhankelijkheid toe aan uw Maven- of Gradle-buildconfiguratie en download de JAR van de site van Aspose.
+
+**Kan ik gegevens sorteren op basis van meerdere criteria?**  
+Ja, door meerdere sleutels en orders in te stellen met behulp van `DataSorter`.
+
+**Wat is een tijdelijke licentie voor Aspose.Cells?**  
+Met een tijdelijke licentie krijgt u volledige toegang tot alle functies, zonder beperkingen, voor evaluatiedoeleinden.
+
+**Hoe kan ik grote Excel-bestanden efficiënt verwerken?**  
+Ga zorgvuldig om met het geheugen en overweeg om de heapgrootte van Java te vergroten, indien nodig.
 
 ## Bronnen
 - [Aspose.Cells-documentatie](https://reference.aspose.com/cells/java/)

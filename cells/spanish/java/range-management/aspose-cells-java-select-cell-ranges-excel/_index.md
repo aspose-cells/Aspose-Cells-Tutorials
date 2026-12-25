@@ -122,16 +122,22 @@ Adherirse a las mejores prácticas de administración de memoria de Java garanti
 En este tutorial, aprendiste a usar Aspose.Cells para Java para seleccionar rangos de celdas específicos en una hoja de cálculo de Excel. Siguiendo estos pasos, puedes automatizar tareas de hojas de cálculo e integrarlas eficazmente en sistemas más grandes.
 Para explorar más a fondo, intente manipular diferentes tipos de datos o integrar su solución con otras aplicaciones. Si tiene alguna pregunta, explore los recursos que se ofrecen a continuación.
 ## Sección de preguntas frecuentes
-1. **¿Cómo instalo Aspose.Cells para Java en Eclipse?**
-   - Agregue la dependencia de Maven a su `pom.xml`y Eclipse se encargará del resto.
-2. **¿Qué significa el? `selectRange` ¿que metodo hacer?**
-   - Selecciona un rango específico de celdas, permitiendo realizar operaciones o formatear.
-3. **¿Puedo utilizar Aspose.Cells sin comprar una licencia?**
-   - Sí, pero con limitaciones. Considere obtener una licencia temporal para funciones extendidas.
-4. **¿Cómo puedo optimizar el rendimiento al trabajar con archivos grandes de Excel?**
-   - Cargue únicamente las hojas de trabajo necesarias y minimice las operaciones basadas en rango.
-5. **¿Dónde puedo encontrar documentación más detallada sobre Aspose.Cells?**
-   - Visita el [Documentación de Java de Aspose.Cells](https://reference.aspose.com/cells/java/) para guías completas.
+
+**¿Cómo instalo Aspose.Cells para Java en Eclipse?**  
+Agregue la dependencia de Maven a su `pom.xml`y Eclipse se encargará del resto.
+
+**¿Qué significa el? `selectRange` ¿que metodo hacer?**  
+Selecciona un rango específico de celdas, permitiendo realizar operaciones o formatear.
+
+**¿Puedo utilizar Aspose.Cells sin comprar una licencia?**  
+Sí, pero con limitaciones. Considere obtener una licencia temporal para funciones extendidas.
+
+**¿Cómo puedo optimizar el rendimiento al trabajar con archivos grandes de Excel?**  
+Cargue únicamente las hojas de trabajo necesarias y minimice las operaciones basadas en rango.
+
+**¿Dónde puedo encontrar documentación más detallada sobre Aspose.Cells?**  
+Visita el [Documentación de Java de Aspose.Cells](https://reference.aspose.com/cells/java/) para guías completas.
+
 ## Recursos
 - **Documentación:** [Referencia de Java de Aspose.Cells](https://reference.aspose.com/cells/java/)
 - **Descargar:** [Últimos lanzamientos](https://releases.aspose.com/cells/java/)

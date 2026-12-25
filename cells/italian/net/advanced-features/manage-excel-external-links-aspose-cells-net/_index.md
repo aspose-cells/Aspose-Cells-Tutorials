@@ -117,16 +117,21 @@ Ora hai imparato a gestire efficacemente i collegamenti esterni in Excel utilizz
 **Prossimi passi**sperimenta diversi scenari di gestione dei collegamenti o approfondisci la documentazione completa di Aspose.Cells per sbloccare funzionalità più avanzate.
 
 ## Sezione FAQ
-1. **Come gestire più collegamenti esterni in una cartella di lavoro?**
-   - Utilizzare un ciclo per scorrere `Worksheets.ExternalLinks`.
-2. **Posso modificare l'origine dati di tutti i link esterni contemporaneamente?**
-   - Sì, utilizza un ciclo per le modifiche batch.
-3. **Cosa succede se la mia cartella di lavoro non contiene link esterni?**
-   - Controllare il conteggio prima dell'accesso; gestire le eccezioni in modo appropriato.
-4. **Come posso assicurarmi che il mio codice gestisca in modo efficiente file di grandi dimensioni?**
-   - Ottimizzare l'utilizzo della memoria e prendere in considerazione l'elaborazione asincrona.
-5. **Aspose.Cells .NET è adatto alle applicazioni di livello aziendale?**
-   - Sì, è progettato per supportare soluzioni robuste e scalabili.
+
+**Come gestire più collegamenti esterni in una cartella di lavoro?**  
+Utilizzare un ciclo per scorrere `Worksheets.ExternalLinks`.
+
+**Posso modificare l'origine dati di tutti i link esterni contemporaneamente?**  
+Sì, utilizza un ciclo per le modifiche batch.
+
+**Cosa succede se la mia cartella di lavoro non contiene link esterni?**  
+Controllare il conteggio prima dell'accesso; gestire le eccezioni in modo appropriato.
+
+**Come posso assicurarmi che il mio codice gestisca in modo efficiente file di grandi dimensioni?**  
+Ottimizzare l'utilizzo della memoria e prendere in considerazione l'elaborazione asincrona.
+
+**Aspose.Cells .NET è adatto alle applicazioni di livello aziendale?**  
+Sì, è progettato per supportare soluzioni robuste e scalabili.
 
 ## Risorse
 - [Documentazione](https://reference.aspose.com/cells/net/)

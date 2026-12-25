@@ -154,20 +154,20 @@ Postępując zgodnie z tym przewodnikiem, masz teraz narzędzia do tworzenia nie
 
 ## Sekcja FAQ
 
-1. **Czym jest monitor obliczeń?**
-   - Narzędzie umożliwiające kontrolowanie momentu przeliczania formuł programu Excel, co pozwala na optymalizację konkretnych komórek lub arkuszy.
+**Czym jest monitor obliczeń?**  
+Narzędzie umożliwiające kontrolowanie momentu przeliczania formuł programu Excel, co pozwala na optymalizację konkretnych komórek lub arkuszy.
 
-2. **Jak sobie radzić z przerwami w działaniu wielu komórek?**
-   - Rozszerz `if` stan w `BeforeCalculate` aby dopasować dodatkowe komórki za pomocą operatorów logicznych, takich jak `||`.
+**Jak sobie radzić z przerwami w działaniu wielu komórek?**  
+Rozszerz `if` stan w `BeforeCalculate` aby dopasować dodatkowe komórki za pomocą operatorów logicznych, takich jak `||`.
 
-3. **Czy Aspose.Cells może wydajnie obsługiwać duże skoroszyty?**
-   - Tak, przy odpowiednim zarządzaniu pamięcią i zastosowaniu technik optymalizacji.
+**Czy Aspose.Cells może wydajnie obsługiwać duże skoroszyty?**  
+Tak, przy odpowiednim zarządzaniu pamięcią i zastosowaniu technik optymalizacji.
 
-4. **Gdzie mogę znaleźć więcej przykładów użycia Aspose.Cells?**
-   - Ten [Dokumentacja Aspose](https://reference.aspose.com/cells/net/) zawiera kompleksowe przewodniki i przykłady kodu.
+**Gdzie mogę znaleźć więcej przykładów użycia Aspose.Cells?**  
+Ten [Dokumentacja Aspose](https://reference.aspose.com/cells/net/) zawiera kompleksowe przewodniki i przykłady kodu.
 
-5. **Co zrobić, jeśli moja licencja nie jest poprawnie skonfigurowana?**
-   - Upewnij się, że plik licencji jest prawidłowo odwoływany w projekcie lub poproś o tymczasową licencję w celu przeprowadzenia testów.
+**Co zrobić, jeśli moja licencja nie jest poprawnie skonfigurowana?**  
+Upewnij się, że plik licencji jest prawidłowo odwoływany w projekcie lub poproś o tymczasową licencję w celu przeprowadzenia testów.
 
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

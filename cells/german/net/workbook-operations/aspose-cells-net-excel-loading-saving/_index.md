@@ -110,16 +110,21 @@ Mit diesem Leitfaden erschließen Sie sich das Potenzial, Excel-Dateien mit Aspo
 **Nächste Schritte**: Entdecken Sie weitere Funktionen von Aspose.Cells, indem Sie in die umfangreiche Dokumentation eintauchen und mit verschiedenen Dateiformaten experimentieren.
 
 ## FAQ-Bereich
-1. **Was ist Aspose.Cells?**
-   - Eine umfassende Bibliothek zur Excel-Verarbeitung innerhalb von .NET-Anwendungen.
-2. **Wie gehe ich mit großen Excel-Dateien um?**
-   - Verwenden Sie Streaming, um Daten in Blöcken zu verarbeiten und so den Speicherbedarf zu reduzieren.
-3. **Kann ich passwortgeschützte Excel-Dateien laden?**
-   - Ja, verwenden Sie die `Workbook` Konstruktor mit einem `LoadOptions` Objekt, das das Passwort angibt.
-4. **Gibt es Unterstützung für andere Dateiformate außer HTML?**
-   - Aspose.Cells unterstützt verschiedene Formate wie PDF, CSV und Bilddateien.
-5. **Was passiert, wenn beim Testen ein Lizenzfehler auftritt?**
-   - Stellen Sie sicher, dass Sie Ihre Test- oder temporäre Lizenz im Projekt korrekt eingerichtet haben.
+
+**Was ist Aspose.Cells?**  
+Eine umfassende Bibliothek zur Excel-Verarbeitung innerhalb von .NET-Anwendungen.
+
+**Wie gehe ich mit großen Excel-Dateien um?**  
+Verwenden Sie Streaming, um Daten in Blöcken zu verarbeiten und so den Speicherbedarf zu reduzieren.
+
+**Kann ich passwortgeschützte Excel-Dateien laden?**  
+Ja, verwenden Sie die `Workbook` Konstruktor mit einem `LoadOptions` Objekt, das das Passwort angibt.
+
+**Gibt es Unterstützung für andere Dateiformate außer HTML?**  
+Aspose.Cells unterstützt verschiedene Formate wie PDF, CSV und Bilddateien.
+
+**Was passiert, wenn beim Testen ein Lizenzfehler auftritt?**  
+Stellen Sie sicher, dass Sie Ihre Test- oder temporäre Lizenz im Projekt korrekt eingerichtet haben.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose.Cells für .NET-Dokumentation](https://reference.aspose.com/cells/net/)

@@ -123,16 +123,21 @@ Siguiendo este tutorial, aprendió a usar Aspose.Cells para .NET para ocultar l�
 **Próximos pasos**Experimente con otras funciones que ofrece Aspose.Cells, como la manipulación de datos o la creación de gráficos, para mejorar aún más sus archivos de Excel.
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.Cells para .NET?**
-   - Es una biblioteca que permite a los desarrolladores manipular archivos de Excel mediante programación en aplicaciones C# y .NET.
-2. **¿Necesito una licencia para utilizar Aspose.Cells?**
-   - Si bien puedes comenzar con una prueba gratuita, se requiere una licencia para el uso continuo o avanzado.
-3. **¿Cómo configuro Aspose.Cells en mi proyecto?**
-   - Instálelo a través de la CLI de .NET o la consola del administrador de paquetes como se muestra arriba.
-4. **¿Puedo ocultar las líneas de cuadrícula de todas las hojas a la vez?**
-   - Actualmente, necesita acceder a cada hoja de trabajo individualmente y configurarla `IsGridlinesVisible` a falso.
-5. **¿Cuáles son otras opciones de personalización en Aspose.Cells?**
-   - Puede formatear celdas, crear gráficos, aplicar fórmulas y mucho más.
+
+**¿Qué es Aspose.Cells para .NET?**  
+Es una biblioteca que permite a los desarrolladores manipular archivos de Excel mediante programación en aplicaciones C# y .NET.
+
+**¿Necesito una licencia para utilizar Aspose.Cells?**  
+Si bien puedes comenzar con una prueba gratuita, se requiere una licencia para el uso continuo o avanzado.
+
+**¿Cómo configuro Aspose.Cells en mi proyecto?**  
+Instálelo a través de la CLI de .NET o la consola del administrador de paquetes como se muestra arriba.
+
+**¿Puedo ocultar las líneas de cuadrícula de todas las hojas a la vez?**  
+Actualmente, necesita acceder a cada hoja de trabajo individualmente y configurarla `IsGridlinesVisible` a falso.
+
+**¿Cuáles son otras opciones de personalización en Aspose.Cells?**  
+Puede formatear celdas, crear gráficos, aplicar fórmulas y mucho más.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/cells/net/)

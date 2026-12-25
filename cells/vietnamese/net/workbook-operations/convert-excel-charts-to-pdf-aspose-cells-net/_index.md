@@ -163,16 +163,20 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách chuyển đ�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Cách tốt nhất để xử lý các tệp Excel lớn là gì?**
-   - Sử dụng các biện pháp quản lý bộ nhớ hiệu quả, chẳng hạn như sắp xếp các đối tượng hợp lý và tối ưu hóa logic xử lý dữ liệu.
-2. **Tôi có thể chuyển đổi nhiều biểu đồ cùng lúc không?**
-   - Có, lặp lại tất cả các biểu đồ trong một bảng tính bằng cách sử dụng vòng lặp và áp dụng `ToPdf` phương pháp riêng lẻ.
-3. **Tôi phải xử lý những trường hợp ngoại lệ trong quá trình chuyển đổi như thế nào?**
-   - Triển khai các khối try-catch để quản lý các lỗi tiềm ẩn như sự cố truy cập tệp hoặc định dạng không khớp.
-4. **Aspose.Cells có tương thích với các ngôn ngữ lập trình khác ngoài C# không?**
-   - Có, nó hỗ trợ nhiều ngôn ngữ thông qua thư viện .NET và Java.
-5. **Tôi phải làm sao nếu gặp phải tình trạng tắc nghẽn hiệu suất?**
-   - Tạo hồ sơ cho ứng dụng của bạn để xác định các phần chậm và tối ưu hóa chúng bằng cách cập nhật thư viện hoặc điều chỉnh mức sử dụng tài nguyên.
+**Cách tốt nhất để xử lý các tệp Excel lớn là gì?**  
+Sử dụng các biện pháp quản lý bộ nhớ hiệu quả, chẳng hạn như sắp xếp các đối tượng hợp lý và tối ưu hóa logic xử lý dữ liệu.
+
+**Tôi có thể chuyển đổi nhiều biểu đồ cùng lúc không?**  
+Có, lặp lại tất cả các biểu đồ trong một bảng tính bằng cách sử dụng vòng lặp và áp dụng `ToPdf` phương pháp riêng lẻ.
+
+**Tôi phải xử lý những trường hợp ngoại lệ trong quá trình chuyển đổi như thế nào?**  
+Triển khai các khối try-catch để quản lý các lỗi tiềm ẩn như sự cố truy cập tệp hoặc định dạng không khớp.
+
+**Aspose.Cells có tương thích với các ngôn ngữ lập trình khác ngoài C# không?**  
+Có, nó hỗ trợ nhiều ngôn ngữ thông qua thư viện .NET và Java.
+
+**Tôi phải làm sao nếu gặp phải tình trạng tắc nghẽn hiệu suất?**  
+Tạo hồ sơ cho ứng dụng của bạn để xác định các phần chậm và tối ưu hóa chúng bằng cách cập nhật thư viện hoặc điều chỉnh mức sử dụng tài nguyên.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/cells/net/)

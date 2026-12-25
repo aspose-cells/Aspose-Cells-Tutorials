@@ -137,20 +137,20 @@ Próbálja ki ezt a megoldást a következő projektjében, hogy megtapasztalja 
 
 ## GYIK szekció
 
-1. **Ingyenesen használhatom az Aspose.Cells-t?**
-   - Igen, elérhető egy ingyenes próbaverzió [itt](https://releases.aspose.com/cells/net/).
+**Ingyenesen használhatom az Aspose.Cells-t?**  
+Igen, elérhető egy ingyenes próbaverzió [itt](https://releases.aspose.com/cells/net/).
 
-2. **Milyen formátumokat tud kezelni az Aspose.Cells az XLSX-en kívül?**
-   - Különböző formátumokat támogat, beleértve a CSV-t, PDF-et és egyebeket.
+**Milyen formátumokat tud kezelni az Aspose.Cells az XLSX-en kívül?**  
+Különböző formátumokat támogat, beleértve a CSV-t, PDF-et és egyebeket.
 
-3. **Az Aspose.Cells kompatibilis az összes .NET verzióval?**
-   - Igen, kompatibilis mind a .NET Framework, mind a .NET Core rendszerrel.
+**Az Aspose.Cells kompatibilis az összes .NET verzióval?**  
+Igen, kompatibilis mind a .NET Framework, mind a .NET Core rendszerrel.
 
-4. **Hogyan oldhatom meg a fájlbetöltési hibákat az Aspose.Cells fájlban?**
-   - Győződjön meg arról, hogy a fájl elérési útja helyes, ellenőrizze az Excel-fájlokban található nem támogatott funkciókat, és ellenőrizze, hogy rendelkezik-e a fájl eléréséhez szükséges jogosultságokkal.
+**Hogyan oldhatom meg a fájlbetöltési hibákat az Aspose.Cells fájlban?**  
+Győződjön meg arról, hogy a fájl elérési útja helyes, ellenőrizze az Excel-fájlokban található nem támogatott funkciókat, és ellenőrizze, hogy rendelkezik-e a fájl eléréséhez szükséges jogosultságokkal.
 
-5. **Milyen fejlett funkciói vannak az Aspose.Cells-nek?**
-   - Olyan funkciókat tartalmaz, mint a diagramkészítés, a képletszámítás és az adatellenőrzés.
+**Milyen fejlett funkciói vannak az Aspose.Cells-nek?**  
+Olyan funkciókat tartalmaz, mint a diagramkészítés, a képletszámítás és az adatellenőrzés.
 
 ## Erőforrás
 

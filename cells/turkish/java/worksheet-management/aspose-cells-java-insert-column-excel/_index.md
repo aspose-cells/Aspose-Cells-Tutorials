@@ -147,20 +147,21 @@ Aspose.Cells'in satır ekleme veya hücre biçimlendirme gibi diğer özellikler
 **Harekete Geçirici Mesaj**: Bu çözümü projelerinize uygulamayı deneyin ve Aspose.Cells'in tüm potansiyelini keşfedin!
 
 ## SSS Bölümü (H2)
-1. **Aspose.Cells ile büyük Excel dosyalarını nasıl işlerim?**
-   - Daha iyi bellek yönetimi için akış API'lerini kullanın ve JVM ayarlarını düzenleyin.
-   
-2. **Lisans olmadan Aspose.Cells'i kullanabilir miyim?**
-   - Evet, ancak çıktıda değerlendirme filigranları olacak. Geçici veya satın alınmış bir lisans edinmeyi düşünün.
 
-3. **Aspose.Cells için Maven ve Gradle kurulumları arasındaki fark nedir?**
-   - Her ikisi de bağımlılıkları yönetir; projenizin yapı sistemi tercihlerine göre seçim yapın.
+**Aspose.Cells ile büyük Excel dosyalarını nasıl işlerim?**  
+Daha iyi bellek yönetimi için akış API'lerini kullanın ve JVM ayarlarını düzenleyin.
 
-4. **Sütun ekleme mantığını nasıl özelleştirebilirim?**
-   - Diğer yöntemleri kullanın `Cells` Gerektiğinde çalışma kitabı yapılarını düzenlemek için kullanılan sınıf.
+**Lisans olmadan Aspose.Cells'i kullanabilir miyim?**  
+Evet, ancak çıktıda değerlendirme filigranları olacak. Geçici veya satın alınmış bir lisans edinmeyi düşünün.
 
-5. **Aspose.Cells kullanarak sütun eklerken herhangi bir sınırlama var mı?**
-   - Veri tutarsızlıklarını önlemek için hücre değerlerinin ve formüllerin eklemeden sonra doğru şekilde ayarlandığından emin olun.
+**Aspose.Cells için Maven ve Gradle kurulumları arasındaki fark nedir?**  
+Her ikisi de bağımlılıkları yönetir; projenizin yapı sistemi tercihlerine göre seçim yapın.
+
+**Sütun ekleme mantığını nasıl özelleştirebilirim?**  
+Diğer yöntemleri kullanın `Cells` Gerektiğinde çalışma kitabı yapılarını düzenlemek için kullanılan sınıf.
+
+**Aspose.Cells kullanarak sütun eklerken herhangi bir sınırlama var mı?**  
+Veri tutarsızlıklarını önlemek için hücre değerlerinin ve formüllerin eklemeden sonra doğru şekilde ayarlandığından emin olun.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/java/)

@@ -118,16 +118,21 @@ Megtanultad, hogyan manipulálhatod az Excel lapok láthatóságát az Aspose.Ce
 **Következő lépések**Integrálja a fülmegjelenítési funkciót egy nagyobb alkalmazásba, vagy automatizálja a jelentéskészítési folyamatot ezzel az új funkcióval!
 
 ## GYIK szekció
-1. **Hogyan rejthetem el a füleket a megjelenítés helyett?**
-   - Készlet `showTabs` hogy `false`: `workbook.getSettings().setShowTabs(false);`
-2. **Milyen fájlformátumokat támogat az Aspose.Cells?**
-   - Különböző formátumokat támogat, például XLS, XLSX, CSV és egyebeket.
-3. **Használhatom az Aspose.Cells-t más Java könyvtárakkal?**
-   - Igen, jól integrálható a könyvtárakkal olyan feladatokhoz, mint az adatbázis-kapcsolat vagy a webszolgáltatások létrehozása.
-4. **Mi van, ha az alkalmazásom hibát jelez? `FileNotFoundException` Excel fájl betöltésekor?**
-   - Győződjön meg arról, hogy a fájl elérési útja helyes, és hogy a fájl létezik a megadott helyen.
-5. **Hogyan optimalizálhatom a teljesítményt nagy fájlok feldolgozásakor?**
-   - Érdemes lehet az Aspose.Cells streaming API-ját használni az adatok darabokban történő kezeléséhez a teljes munkafüzetek memóriába való betöltése helyett.
+
+**Hogyan rejthetem el a füleket a megjelenítés helyett?**  
+Készlet `showTabs` hogy `false`: `workbook.getSettings().setShowTabs(false);`
+
+**Milyen fájlformátumokat támogat az Aspose.Cells?**  
+Különböző formátumokat támogat, például XLS, XLSX, CSV és egyebeket.
+
+**Használhatom az Aspose.Cells-t más Java könyvtárakkal?**  
+Igen, jól integrálható a könyvtárakkal olyan feladatokhoz, mint az adatbázis-kapcsolat vagy a webszolgáltatások létrehozása.
+
+**Mi van, ha az alkalmazásom hibát jelez? `FileNotFoundException` Excel fájl betöltésekor?**  
+Győződjön meg arról, hogy a fájl elérési útja helyes, és hogy a fájl létezik a megadott helyen.
+
+**Hogyan optimalizálhatom a teljesítményt nagy fájlok feldolgozásakor?**  
+Érdemes lehet az Aspose.Cells streaming API-ját használni az adatok darabokban történő kezeléséhez a teljes munkafüzetek memóriába való betöltése helyett.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/java/)

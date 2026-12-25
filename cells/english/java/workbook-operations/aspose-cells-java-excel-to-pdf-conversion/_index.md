@@ -165,20 +165,20 @@ Experiment with additional features of Aspose.Cells like chart conversion or dat
 
 ## FAQ Section
 
-1. **How do I update Aspose.Cells for Java?**
-   - Update by changing the version number in your build tool configuration and re-importing dependencies.
+**How do I update Aspose.Cells for Java?**  
+Update by changing the version number in your build tool configuration and re-importing dependencies.
 
-2. **Can I convert multiple Excel sheets into a single PDF?**
-   - Yes, configure PDF save options to combine all worksheets into one document.
+**Can I convert multiple Excel sheets into a single PDF?**  
+Yes, configure PDF save options to combine all worksheets into one document.
 
-3. **What is the best way to handle large Excel files?**
-   - Use Aspose.Cells' memory optimization features and consider processing in smaller chunks.
+**What is the best way to handle large Excel files?**  
+Use Aspose.Cells' memory optimization features and consider processing in smaller chunks.
 
-4. **Is there a limit on file size for conversion?**
-   - No inherent limits, but performance may degrade with very large files; optimize your approach accordingly.
+**Is there a limit on file size for conversion?**  
+No inherent limits, but performance may degrade with very large files; optimize your approach accordingly.
 
-5. **How do I get support if I encounter issues?**
-   - Visit [Aspose's forum](https://forum.aspose.com/c/cells/9) or check the [documentation](https://reference.aspose.com/cells/java/) for troubleshooting tips.
+**How do I get support if I encounter issues?**  
+Visit [Aspose's forum](https://forum.aspose.com/c/cells/9) or check the [documentation](https://reference.aspose.com/cells/java/) for troubleshooting tips.
 
 ## Resources
 

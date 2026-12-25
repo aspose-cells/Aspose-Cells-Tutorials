@@ -147,16 +147,20 @@ En suivant ce guide, vous avez appris à manipuler efficacement des fichiers Exc
 
 ## Section FAQ
 
-1. **Comment gérer des fichiers Excel très volumineux avec Aspose.Cells ?**
-   - Utilisez des API de streaming pour un traitement efficace en termes de mémoire de grands ensembles de données.
-2. **Aspose.Cells peut-il fonctionner avec les formats .xls et .xlsx ?**
-   - Oui, il prend en charge plusieurs formats de fichiers Excel, notamment .xls et .xlsx.
-3. **L’utilisation d’Aspose.Cells en production a-t-elle un coût ?**
-   - Une licence commerciale est requise pour une utilisation en production, mais un essai gratuit est disponible.
-4. **Puis-je manipuler des graphiques avec Aspose.Cells ?**
-   - Absolument ! La bibliothèque offre des fonctionnalités complètes de manipulation de graphiques.
-5. **Que faire si je rencontre des erreurs lors de l’insertion de lignes ?**
-   - Assurez-vous que le fichier n'est pas corrompu et que vous disposez des autorisations suffisantes pour le modifier.
+**Comment gérer des fichiers Excel très volumineux avec Aspose.Cells ?**  
+Utilisez des API de streaming pour un traitement efficace en termes de mémoire de grands ensembles de données.
+
+**Aspose.Cells peut-il fonctionner avec les formats .xls et .xlsx ?**  
+Oui, il prend en charge plusieurs formats de fichiers Excel, notamment .xls et .xlsx.
+
+**L’utilisation d’Aspose.Cells en production a-t-elle un coût ?**  
+Une licence commerciale est requise pour une utilisation en production, mais un essai gratuit est disponible.
+
+**Puis-je manipuler des graphiques avec Aspose.Cells ?**  
+Absolument ! La bibliothèque offre des fonctionnalités complètes de manipulation de graphiques.
+
+**Que faire si je rencontre des erreurs lors de l’insertion de lignes ?**  
+Assurez-vous que le fichier n'est pas corrompu et que vous disposez des autorisations suffisantes pour le modifier.
 
 ## Ressources
 

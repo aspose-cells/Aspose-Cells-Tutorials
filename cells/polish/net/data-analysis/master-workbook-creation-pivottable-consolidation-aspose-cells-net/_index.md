@@ -169,20 +169,20 @@ Gotowy, aby przenieść automatyzację Excela na wyższy poziom? Spróbuj wdroż
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Cells dla .NET?**
-   - Potężna biblioteka do zarządzania plikami Excel i automatyzacji ich działania w aplikacjach .NET.
+**Czym jest Aspose.Cells dla .NET?**  
+Potężna biblioteka do zarządzania plikami Excel i automatyzacji ich działania w aplikacjach .NET.
 
-2. **Jak zastosować różne funkcje konsolidacji w tabeli przestawnej?**
-   - Uzyskaj dostęp do `DataFields` kolekcję tabeli przestawnej i ustaw żądaną funkcję, taką jak `ConsolidationFunction.Average`.
+**Jak zastosować różne funkcje konsolidacji w tabeli przestawnej?**  
+Uzyskaj dostęp do `DataFields` kolekcję tabeli przestawnej i ustaw żądaną funkcję, taką jak `ConsolidationFunction.Average`.
 
-3. **Czy mogę używać Aspose.Cells dla .NET z innymi językami programowania?**
-   - Tak, choć ten samouczek skupia się na języku C#, Aspose.Cells jest również dostępny w językach Java, Python i innych.
+**Czy mogę używać Aspose.Cells dla .NET z innymi językami programowania?**  
+Tak, choć ten samouczek skupia się na języku C#, Aspose.Cells jest również dostępny w językach Java, Python i innych.
 
-4. **Jakie są najczęstsze problemy występujące podczas tworzenia skoroszytów?**
-   - Upewnij się, że ścieżki do plików są poprawne i obsługuj wyjątki związane z uprawnieniami dostępu do plików.
+**Jakie są najczęstsze problemy występujące podczas tworzenia skoroszytów?**  
+Upewnij się, że ścieżki do plików są poprawne i obsługuj wyjątki związane z uprawnieniami dostępu do plików.
 
-5. **Jak mogę zoptymalizować wydajność Aspose.Cells w moich aplikacjach?**
-   - Zarządzaj pamięcią efektywnie, odpowiednio rozmieszczając obiekty i przetwarzaj dane w łatwych do opanowania partiach.
+**Jak mogę zoptymalizować wydajność Aspose.Cells w moich aplikacjach?**  
+Zarządzaj pamięcią efektywnie, odpowiednio rozmieszczając obiekty i przetwarzaj dane w łatwych do opanowania partiach.
 
 ## Zasoby
 - **Dokumentacja:** [Dokumentacja Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

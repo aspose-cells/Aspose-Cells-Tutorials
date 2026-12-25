@@ -159,20 +159,20 @@ Excel becerilerinizi bir üst seviyeye taşımaya hazır mısınız? Bu özellik
 
 ## SSS Bölümü
 
-1. **Aspose.Cells for .NET nedir?**  
-   Excel dosyalarını programlı olarak yönetmek ve düzenlemek için güçlü bir kütüphane.
-   
-2. **Aspose.Cells'i makineme nasıl kurarım?**  
-   Yukarıda açıklandığı gibi .NET CLI veya Paket Yöneticisini kullanın.
+**Aspose.Cells for .NET nedir?**  
+Excel dosyalarını programlı olarak yönetmek ve düzenlemek için güçlü bir kütüphane.
 
-3. **Aynı anda birden fazla satırı veya sütunu gruplayabilir miyim?**  
-   Evet, ayarlayabilirsiniz `StartRow`, `TotalCount` satırlar ve `StartColumn`, `TotalCount` sütunlar için de buna göre.
+**Aspose.Cells'i makineme nasıl kurarım?**  
+Yukarıda açıklandığı gibi .NET CLI veya Paket Yöneticisini kullanın.
 
-4. **Excel dosyam verimli bir şekilde işlenemeyecek kadar büyükse ne yapmalıyım?**  
-   Veri işlemeyi parçalar halinde optimize etmeyi veya Aspose.Cells'in akış gibi gelişmiş özelliklerini kullanmayı düşünün.
+**Aynı anda birden fazla satırı veya sütunu gruplayabilir miyim?**  
+Evet, ayarlayabilirsiniz `StartRow`, `TotalCount` satırlar ve `StartColumn`, `TotalCount` sütunlar için de buna göre.
 
-5. **Aspose.Cells hakkında daha fazla kaynağı nerede bulabilirim?**  
-   Kontrol et [Aspose belgeleri](https://reference.aspose.com/cells/net/) ve kapsamlı kılavuzlar ve destek için sağlanan diğer bağlantılar.
+**Excel dosyam verimli bir şekilde işlenemeyecek kadar büyükse ne yapmalıyım?**  
+Veri işlemeyi parçalar halinde optimize etmeyi veya Aspose.Cells'in akış gibi gelişmiş özelliklerini kullanmayı düşünün.
+
+**Aspose.Cells hakkında daha fazla kaynağı nerede bulabilirim?**  
+Kontrol et [Aspose belgeleri](https://reference.aspose.com/cells/net/) ve kapsamlı kılavuzlar ve destek için sağlanan diğer bağlantılar.
 
 ## Kaynaklar
 

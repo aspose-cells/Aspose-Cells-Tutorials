@@ -159,20 +159,20 @@ Klaar om het uit te proberen? Download de nieuwste versie van Aspose.Cells en be
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Cells voor .NET?**
-   - Een bibliotheek waarmee ontwikkelaars Excel-bestanden programmatisch kunnen beheren en manipuleren in .NET-toepassingen.
+**Wat is Aspose.Cells voor .NET?**  
+Een bibliotheek waarmee ontwikkelaars Excel-bestanden programmatisch kunnen beheren en manipuleren in .NET-toepassingen.
 
-2. **Kan ik 3D-effecten toepassen op alle vormen in een Excel-bestand?**
-   - Ja, u kunt elke vorm in uw werkmap openen en wijzigen met behulp van dezelfde methode als hierboven beschreven.
+**Kan ik 3D-effecten toepassen op alle vormen in een Excel-bestand?**  
+Ja, u kunt elke vorm in uw werkmap openen en wijzigen met behulp van dezelfde methode als hierboven beschreven.
 
-3. **Heeft het toepassen van 3D-effecten invloed op de prestaties?**
-   - Hoewel het toevoegen van effecten de verwerkingstijd iets kan verlengen, is Aspose.Cells geoptimaliseerd voor efficiënte verwerking van grote bestanden.
+**Heeft het toepassen van 3D-effecten invloed op de prestaties?**  
+Hoewel het toevoegen van effecten de verwerkingstijd iets kan verlengen, is Aspose.Cells geoptimaliseerd voor efficiënte verwerking van grote bestanden.
 
-4. **Hoe verkrijg ik een Aspose.Cells-licentie?**
-   - Bezoek hun website om een tijdelijke licentie aan te schaffen of te verkrijgen voor testdoeleinden.
+**Hoe verkrijg ik een Aspose.Cells-licentie?**  
+Bezoek hun website om een tijdelijke licentie aan te schaffen of te verkrijgen voor testdoeleinden.
 
-5. **Kan Aspose.Cells worden geïntegreerd met andere software?**
-   - Ja, het kan worden geïntegreerd in verschillende omgevingen en systemen die .NET-ontwikkeling ondersteunen.
+**Kan Aspose.Cells worden geïntegreerd met andere software?**  
+Ja, het kan worden geïntegreerd in verschillende omgevingen en systemen die .NET-ontwikkeling ondersteunen.
 
 ## Bronnen
 

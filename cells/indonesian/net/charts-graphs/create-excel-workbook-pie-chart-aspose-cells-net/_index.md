@@ -208,20 +208,20 @@ Membuat buku kerja Excel dengan diagram lingkaran menggunakan Aspose.Cells for .
 
 ## GYIK szekció
 
-1. **Hogyan telepíthetem az Aspose.Cells for .NET-et?**
-   - Gunakan .NET CLI atau Manajer Paket seperti yang dijelaskan di bagian pengaturan.
+**Hogyan telepíthetem az Aspose.Cells for .NET-et?**  
+Gunakan .NET CLI atau Manajer Paket seperti yang dijelaskan di bagian pengaturan.
 
-2. **Ingyenesen használhatom az Aspose.Cells-t?**
-   - Uji coba gratis tersedia, tetapi lisensi diperlukan untuk fitur tambahan dan penggunaan komersial.
+**Ingyenesen használhatom az Aspose.Cells-t?**  
+Uji coba gratis tersedia, tetapi lisensi diperlukan untuk fitur tambahan dan penggunaan komersial.
 
-3. **Jenis bagan apa yang dapat saya buat dengan Aspose.Cells?**
-   - Selain diagram lingkaran, Anda dapat membuat diagram batang, garis, sebaran, area, dan lainnya menggunakan Aspose.Cells.
+**Jenis bagan apa yang dapat saya buat dengan Aspose.Cells?**  
+Selain diagram lingkaran, Anda dapat membuat diagram batang, garis, sebaran, area, dan lainnya menggunakan Aspose.Cells.
 
-4. **Bagaimana cara menangani kumpulan data besar di Excel dengan Aspose.Cells?**
-   - Gunakan fitur penanganan data perpustakaan yang efisien untuk mengelola dan memproses kumpulan data besar secara efektif.
+**Bagaimana cara menangani kumpulan data besar di Excel dengan Aspose.Cells?**  
+Gunakan fitur penanganan data perpustakaan yang efisien untuk mengelola dan memproses kumpulan data besar secara efektif.
 
-5. **Az Aspose.Cells kompatibilis a .NET összes verziójával?**
-   - Ya, ini kompatibel dengan berbagai versi .NET Framework dan .NET Core.
+**Az Aspose.Cells kompatibilis a .NET összes verziójával?**  
+Ya, ini kompatibel dengan berbagai versi .NET Framework dan .NET Core.
 
 ## Rekomendasi Kata Kunci
 - "Aspose.Cells untuk .NET"

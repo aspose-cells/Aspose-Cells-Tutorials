@@ -122,16 +122,22 @@ Sau đây là một số tình huống thực tế mà tính năng này vô cùn
 Bây giờ, bạn đã hiểu rõ cách tùy chỉnh công thức Excel bằng cách sử dụng `GlobalizationSettings` trong Aspose.Cells cho Java. Tính năng này tăng cường khả năng thích ứng của phần mềm trên các vùng khác nhau bằng cách cho phép tên công thức khớp với ngôn ngữ địa phương. Để khám phá thêm các khả năng của Aspose.Cells, hãy cân nhắc tìm hiểu sâu hơn về tài liệu mở rộng của nó và thử nghiệm các tính năng nâng cao hơn.
 **Các bước tiếp theo**:Hãy thử tích hợp giải pháp này vào các dự án hiện tại của bạn hoặc phát triển một ứng dụng nhỏ tận dụng các công thức bản địa hóa để thu hút người dùng tốt hơn.
 ## Phần Câu hỏi thường gặp
-1. **Là gì `GlobalizationSettings` trong Aspose.Cells?**
-   - Nó cho phép tùy chỉnh tên chức năng dựa trên yêu cầu bản địa hóa, tăng cường khả năng thích ứng của phần mềm trên khắp các khu vực.
-2. **Làm thế nào để thiết lập Aspose.Cells với Maven?**
-   - Thêm sự phụ thuộc `<artifactId>aspose-cells</artifactId>` đến bạn `pom.xml` tập tin dưới dạng phụ thuộc.
-3. **Tôi có thể sử dụng Aspose.Cells miễn phí không?**
-   - Có, bạn có thể tải xuống phiên bản dùng thử miễn phí từ trang web Aspose và nhận giấy phép tạm thời để đánh giá.
-4. **Một số mẹo cải thiện hiệu suất khi sử dụng Aspose.Cells là gì?**
-   - Tối ưu hóa thời gian tải bảng tính, quản lý bộ nhớ hiệu quả với các biện pháp thực hành tốt nhất của Java và lưu trữ kết quả công thức vào bộ nhớ đệm để nâng cao hiệu suất.
-5. **Việc tùy chỉnh công thức có ích gì trong các ứng dụng thực tế?**
-   - Nó đảm bảo rằng phần mềm thân thiện với người dùng ở nhiều ngôn ngữ khác nhau bằng cách liên kết tên chức năng với ngôn ngữ địa phương, cải thiện khả năng sử dụng và khả năng hiểu.
+
+**Là gì `GlobalizationSettings` trong Aspose.Cells?**  
+Nó cho phép tùy chỉnh tên chức năng dựa trên yêu cầu bản địa hóa, tăng cường khả năng thích ứng của phần mềm trên khắp các khu vực.
+
+**Làm thế nào để thiết lập Aspose.Cells với Maven?**  
+Thêm sự phụ thuộc `<artifactId>aspose-cells</artifactId>` đến bạn `pom.xml` tập tin dưới dạng phụ thuộc.
+
+**Tôi có thể sử dụng Aspose.Cells miễn phí không?**  
+Có, bạn có thể tải xuống phiên bản dùng thử miễn phí từ trang web Aspose và nhận giấy phép tạm thời để đánh giá.
+
+**Một số mẹo cải thiện hiệu suất khi sử dụng Aspose.Cells là gì?**  
+Tối ưu hóa thời gian tải bảng tính, quản lý bộ nhớ hiệu quả với các biện pháp thực hành tốt nhất của Java và lưu trữ kết quả công thức vào bộ nhớ đệm để nâng cao hiệu suất.
+
+**Việc tùy chỉnh công thức có ích gì trong các ứng dụng thực tế?**  
+Nó đảm bảo rằng phần mềm thân thiện với người dùng ở nhiều ngôn ngữ khác nhau bằng cách liên kết tên chức năng với ngôn ngữ địa phương, cải thiện khả năng sử dụng và khả năng hiểu.
+
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/cells/java/)
 - [Tải xuống Aspose.Cells cho Java](https://releases.aspose.com/cells/java/)

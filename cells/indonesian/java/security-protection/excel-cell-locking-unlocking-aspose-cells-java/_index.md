@@ -170,16 +170,21 @@ Anda kini telah menguasai cara membuat, membuka kunci, dan mengunci sel dalam bu
 Jelajahi lebih jauh fungsionalitas pustaka Aspose.Cells untuk meningkatkan kemampuan penanganan data Anda di Java.
 
 ## GYIK szekció
-1. **Apa itu Aspose.Cells untuk Java?**
-   - Pustaka yang canggih untuk membuat dan memanipulasi file Excel secara terprogram menggunakan Java.
-2. **Bagaimana cara membuka kunci semua sel dalam satu lembar?**
-   - Beriterasi melalui kolom atau baris, menerapkan `style.setLocked(false)` untuk masing-masing.
-3. **Bisakah saya mengunci rentang sel tertentu, bukan rentang sel individual?**
-   - Ya, dengan mengakses rentang dan mengatur gaya yang sama seperti mengunci sel tunggal.
-4. **Di mana saya dapat menemukan dokumentasi untuk pustaka Java Aspose.Cells?**
-   - Látogatás [Aspose Cells dokumentáció](https://reference.aspose.com/cells/java/).
-5. **Hogyan kezelhetek nagyméretű Excel fájlokat hatékonyan az Aspose.Cells segítségével?**
-   - Gunakan teknik manajemen memori seperti membuang objek buku kerja saat tidak lagi diperlukan.
+
+**Apa itu Aspose.Cells untuk Java?**  
+Pustaka yang canggih untuk membuat dan memanipulasi file Excel secara terprogram menggunakan Java.
+
+**Bagaimana cara membuka kunci semua sel dalam satu lembar?**  
+Beriterasi melalui kolom atau baris, menerapkan `style.setLocked(false)` untuk masing-masing.
+
+**Bisakah saya mengunci rentang sel tertentu, bukan rentang sel individual?**  
+Ya, dengan mengakses rentang dan mengatur gaya yang sama seperti mengunci sel tunggal.
+
+**Di mana saya dapat menemukan dokumentasi untuk pustaka Java Aspose.Cells?**  
+Látogatás [Aspose Cells dokumentáció](https://reference.aspose.com/cells/java/).
+
+**Hogyan kezelhetek nagyméretű Excel fájlokat hatékonyan az Aspose.Cells segítségével?**  
+Gunakan teknik manajemen memori seperti membuang objek buku kerja saat tidak lagi diperlukan.
 
 ## Erőforrás
 - **Dokumentáció**: [Referensi Java Aspose Sel](https://reference.aspose.com/cells/java/)

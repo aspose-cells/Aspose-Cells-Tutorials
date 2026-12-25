@@ -104,16 +104,22 @@ Optymalizacja wydajności aplikacji podczas korzystania z Aspose.Cells ma kluczo
 W tym samouczku nauczyłeś się, jak używać Aspose.Cells dla .NET do kopiowania arkuszy w skoroszycie przy użyciu języka C#. Ta potężna funkcja może znacznie usprawnić zadania automatyzacji programu Excel. Aby lepiej poznać możliwości Aspose.Cells, rozważ zanurzenie się w bardziej zaawansowanych funkcjach lub zintegrowanie ich z innymi systemami w stosie technologicznym.
 **Następne kroki**:Wypróbuj to rozwiązanie w swoich projektach i zobacz na własne oczy poprawę wydajności!
 ## Sekcja FAQ
-1. **Czy mogę kopiować wiele arkuszy jednocześnie?**
-   - Tak, przejrzyj listę nazw arkuszy i użyj `AddCopy` dla każdego.
-2. **Czy Aspose.Cells jest kompatybilny tylko z .NET Core?**
-   - Nie, obsługuje zarówno aplikacje .NET Framework, jak i .NET Core.
-3. **Jak wydajnie obsługiwać duże skoroszyty?**
-   - Rozważ przetwarzanie arkuszy w partiach, aby lepiej zarządzać wykorzystaniem pamięci.
-4. **Co zrobić, jeśli oryginalny arkusz zawiera formuły odwołujące się do innych arkuszy?**
-   - Upewnij się, że odniesienia są poprawnie aktualizowane podczas kopiowania arkuszy.
-5. **Gdzie mogę znaleźć więcej przykładów użycia Aspose.Cells?**
-   - Sprawdź oficjalne [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/).
+
+**Czy mogę kopiować wiele arkuszy jednocześnie?**  
+Tak, przejrzyj listę nazw arkuszy i użyj `AddCopy` dla każdego.
+
+**Czy Aspose.Cells jest kompatybilny tylko z .NET Core?**  
+Nie, obsługuje zarówno aplikacje .NET Framework, jak i .NET Core.
+
+**Jak wydajnie obsługiwać duże skoroszyty?**  
+Rozważ przetwarzanie arkuszy w partiach, aby lepiej zarządzać wykorzystaniem pamięci.
+
+**Co zrobić, jeśli oryginalny arkusz zawiera formuły odwołujące się do innych arkuszy?**  
+Upewnij się, że odniesienia są poprawnie aktualizowane podczas kopiowania arkuszy.
+
+**Gdzie mogę znaleźć więcej przykładów użycia Aspose.Cells?**  
+Sprawdź oficjalne [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/).
+
 ## Zasoby
 - **Dokumentacja**:Przeglądaj przewodniki i odniesienia do API na stronie [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/).
 - **Pobierać**:Pobierz najnowszą wersję z [Wydania Aspose](https://releases.aspose.com/cells/net/).

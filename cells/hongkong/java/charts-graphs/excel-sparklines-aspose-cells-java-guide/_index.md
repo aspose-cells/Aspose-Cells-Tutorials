@@ -139,16 +139,21 @@ workbook.save(outDir + "/CopySparkline_out.xlsx");
 **後續步驟**：嘗試不同的配置，探索其他 Aspose.Cells 功能，並考慮將此解決方案整合到更大的工作流程中。
 
 ## 常見問題部分
-1. **Excel 中的迷你圖是什麼？**
-   - 迷你圖是單元格內的微型圖表，可以一目了然地顯示資料趨勢。
-2. **我可以在沒有許可證的情況下使用 Aspose.Cells for Java 嗎？**
-   - 是的，但有限制。免費試用或臨時許可證暫時提供全部功能。
-3. **如何更新現有工作簿中的迷你圖範圍？**
-   - 訪問 `SparklineGroup` 並使用類似方法修改資料範圍 `add`。
-4. **開始使用 Aspose.Cells for Java 時有哪些常見問題？**
-   - 確保所有依賴項都正確設置，並且檔案路徑準確。
-5. **在哪裡可以找到更多關於 Aspose.Cells for Java 的資源？**
-   - 訪問 [官方文檔](https://reference.aspose.com/cells/java/) 並查看社區論壇以獲得支援。
+
+**Excel 中的迷你圖是什麼？**  
+迷你圖是單元格內的微型圖表，可以一目了然地顯示資料趨勢。
+
+**我可以在沒有許可證的情況下使用 Aspose.Cells for Java 嗎？**  
+是的，但有限制。免費試用或臨時許可證暫時提供全部功能。
+
+**如何更新現有工作簿中的迷你圖範圍？**  
+訪問 `SparklineGroup` 並使用類似方法修改資料範圍 `add`。
+
+**開始使用 Aspose.Cells for Java 時有哪些常見問題？**  
+確保所有依賴項都正確設置，並且檔案路徑準確。
+
+**在哪裡可以找到更多關於 Aspose.Cells for Java 的資源？**  
+訪問 [官方文檔](https://reference.aspose.com/cells/java/) 並查看社區論壇以獲得支援。
 
 ## 資源
 - 文件: [Aspose.Cells for Java 文檔](https://reference.aspose.com/cells/java/)

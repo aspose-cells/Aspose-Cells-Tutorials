@@ -159,20 +159,21 @@ Anda telah berhasil mempelajari cara menandatangani proyek VBA secara digital da
 Siap menerapkan solusi ini? Kunjungi sumber resmi di bawah ini untuk keterangan lebih lanjut!
 
 ## GYIK szekció
-1. **Apa itu tanda tangan digital dalam proyek Excel VBA?**
-   - Tanda tangan digital memverifikasi bahwa proyek VBA file Excel belum diubah sejak ditandatangani, memastikan integritas dan keaslian data.
 
-2. **Dapatkah saya menggunakan Aspose.Cells untuk menandatangani beberapa berkas sekaligus secara digital?**
-   - Ya, Anda dapat mengotomatiskan proses menggunakan skrip batch atau mengintegrasikannya dengan sistem yang ada untuk pemrosesan massal.
+**Apa itu tanda tangan digital dalam proyek Excel VBA?**  
+Tanda tangan digital memverifikasi bahwa proyek VBA file Excel belum diubah sejak ditandatangani, memastikan integritas dan keaslian data.
 
-3. **Apa yang harus saya lakukan jika kata sandi sertifikat saya hilang?**
-   - Hubungi Otoritas Sertifikat (CA) yang menerbitkan jika memungkinkan; jika tidak, buat ulang sertifikat baru dan tandatangani ulang berkasnya.
+**Dapatkah saya menggunakan Aspose.Cells untuk menandatangani beberapa berkas sekaligus secara digital?**  
+Ya, Anda dapat mengotomatiskan proses menggunakan skrip batch atau mengintegrasikannya dengan sistem yang ada untuk pemrosesan massal.
 
-4. **Bagaimana penandatanganan digital memengaruhi kinerja file Excel?**
-   - Tanda tangan digital memiliki dampak minimal pada kinerja tetapi menambahkan lapisan keamanan penting tanpa memengaruhi kegunaan.
+**Apa yang harus saya lakukan jika kata sandi sertifikat saya hilang?**  
+Hubungi Otoritas Sertifikat (CA) yang menerbitkan jika memungkinkan; jika tidak, buat ulang sertifikat baru dan tandatangani ulang berkasnya.
 
-5. **Apakah ada batasan untuk proyek VBA yang ditandatangani secara digital?**
-   - Setelah ditandatangani, kode VBA tidak dapat diubah kecuali ditandatangani ulang dengan tanda tangan baru, yang mungkin tidak selalu memungkinkan untuk pembaruan yang sering.
+**Bagaimana penandatanganan digital memengaruhi kinerja file Excel?**  
+Tanda tangan digital memiliki dampak minimal pada kinerja tetapi menambahkan lapisan keamanan penting tanpa memengaruhi kegunaan.
+
+**Apakah ada batasan untuk proyek VBA yang ditandatangani secara digital?**  
+Setelah ditandatangani, kode VBA tidak dapat diubah kecuali ditandatangani ulang dengan tanda tangan baru, yang mungkin tidak selalu memungkinkan untuk pembaruan yang sering.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://docs.aspose.com/cells/net/)

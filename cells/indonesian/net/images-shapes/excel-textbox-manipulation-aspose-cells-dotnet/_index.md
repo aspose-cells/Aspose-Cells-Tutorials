@@ -124,16 +124,21 @@ Panduan ini memandu Anda melalui pemuatan buku kerja Excel, mengakses lembar ker
 Jelajahi lebih lanjut fungsionalitas yang ditawarkan oleh Aspose.Cells, seperti manipulasi bagan atau kemampuan analisis data tingkat lanjut.
 
 ## GYIK szekció
-1. **Bagaimana cara menangani kesalahan saat memuat berkas Excel?**
-   - Gunakan blok try-catch untuk mengelola pengecualian seperti `FileLoadException`.
-2. **Bisakah saya memodifikasi objek lain selain kotak teks?**
-   - Ya, Aspose.Cells mendukung berbagai manipulasi untuk bentuk, bagan, dan banyak lagi.
-3. **Apakah mungkin untuk bekerja dengan file Excel yang dilindungi?**
-   - Ya, Anda dapat membuka kunci lembar atau buku kerja yang dilindungi menggunakan metode Aspose.Cells.
-4. **Apa yang harus saya lakukan jika aplikasi saya kehabisan memori?**
-   - Optimalkan kode Anda dengan membuang objek secara tepat dan mengelola sumber daya secara efisien.
-5. **Bagaimana cara mengintegrasikan Aspose.Cells dengan sistem lain?**
-   - Gunakan API Aspose yang luas untuk menghubungkan data Excel dengan database, layanan web, atau aplikasi lainnya.
+
+**Bagaimana cara menangani kesalahan saat memuat berkas Excel?**  
+Gunakan blok try-catch untuk mengelola pengecualian seperti `FileLoadException`.
+
+**Bisakah saya memodifikasi objek lain selain kotak teks?**  
+Ya, Aspose.Cells mendukung berbagai manipulasi untuk bentuk, bagan, dan banyak lagi.
+
+**Apakah mungkin untuk bekerja dengan file Excel yang dilindungi?**  
+Ya, Anda dapat membuka kunci lembar atau buku kerja yang dilindungi menggunakan metode Aspose.Cells.
+
+**Apa yang harus saya lakukan jika aplikasi saya kehabisan memori?**  
+Optimalkan kode Anda dengan membuang objek secara tepat dan mengelola sumber daya secara efisien.
+
+**Bagaimana cara mengintegrasikan Aspose.Cells dengan sistem lain?**  
+Gunakan API Aspose yang luas untuk menghubungkan data Excel dengan database, layanan web, atau aplikasi lainnya.
 
 ## Erőforrás
 - [Aspose.Cells .NET dokumentációhoz](https://reference.aspose.com/cells/net/)

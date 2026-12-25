@@ -162,20 +162,20 @@ Postępując zgodnie z tym samouczkiem, nauczyłeś się, jak włączyć podglą
 
 ## Sekcja FAQ (H2)
 
-1. **Czym jest Aspose.Cells dla Java?**
-   - To potężna biblioteka umożliwiająca programowe tworzenie, modyfikowanie i konwertowanie plików Excela przy użyciu języka Java.
-   
-2. **Jak efektywnie obsługiwać duże pliki Excela za pomocą Aspose.Cells?**
-   - Korzystaj z funkcji przesyłania strumieniowego, aby przetwarzać dane w blokach, zamiast ładować całe skoroszyty do pamięci.
+**Czym jest Aspose.Cells dla Java?**  
+To potężna biblioteka umożliwiająca programowe tworzenie, modyfikowanie i konwertowanie plików Excela przy użyciu języka Java.
 
-3. **Czy mogę używać Aspose.Cells w celach komercyjnych?**
-   - Tak, ale będziesz potrzebować ważnej licencji, jeśli zamierzasz korzystać z programu po zakończeniu okresu próbnego.
+**Jak efektywnie obsługiwać duże pliki Excela za pomocą Aspose.Cells?**  
+Korzystaj z funkcji przesyłania strumieniowego, aby przetwarzać dane w blokach, zamiast ładować całe skoroszyty do pamięci.
 
-4. **Czy istnieje pomoc techniczna, jeśli napotkam problemy z Aspose.Cells?**
-   - Dostęp do pomocy technicznej można uzyskać za pośrednictwem [Forum Aspose](https://forum.aspose.com/c/cells/9).
+**Czy mogę używać Aspose.Cells w celach komercyjnych?**  
+Tak, ale będziesz potrzebować ważnej licencji, jeśli zamierzasz korzystać z programu po zakończeniu okresu próbnego.
 
-5. **Jakie formaty plików obsługuje Aspose.Cells?**
-   - Obsługuje szeroką gamę formatów programu Excel, w tym .xls, .xlsx i inne.
+**Czy istnieje pomoc techniczna, jeśli napotkam problemy z Aspose.Cells?**  
+Dostęp do pomocy technicznej można uzyskać za pośrednictwem [Forum Aspose](https://forum.aspose.com/c/cells/9).
+
+**Jakie formaty plików obsługuje Aspose.Cells?**  
+Obsługuje szeroką gamę formatów programu Excel, w tym .xls, .xlsx i inne.
 
 ## Zasoby
 

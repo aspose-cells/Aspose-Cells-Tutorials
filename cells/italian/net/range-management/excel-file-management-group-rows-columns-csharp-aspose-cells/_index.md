@@ -166,16 +166,20 @@ Padroneggiando il raggruppamento di righe e colonne in Aspose.Cells, puoi miglio
 
 ## Sezione FAQ
 
-1. **Come gestisco le eccezioni quando utilizzo FileStream?**
-   - Utilizzare blocchi try-catch attorno alle operazioni sui file per gestire le eccezioni in modo efficiente.
-2. **Posso raggruppare righe e colonne in un'unica operazione?**
-   - Sì, ma spesso è più chiaro eseguire queste azioni separatamente per una migliore leggibilità.
-3. **Cosa succede se il mio file è troppo grande per essere aperto velocemente?**
-   - Si consiglia di utilizzare le opzioni di caricamento streaming di Aspose.Cells per gestire file di grandi dimensioni in modo più efficiente.
-4. **Come posso ripristinare righe/colonne nascoste?** 
-   - Utilizzo `wOksheet.Cells.UngroupRows` or `worksheet.Cells.UngroupColumns`.
-5. **Quali sono i requisiti di licenza per l'uso commerciale?**
-   - Le applicazioni commerciali richiedono una licenza acquistata; fare riferimento a [Acquisto Aspose](https://purchase.aspose.com/buy).
+**Come gestisco le eccezioni quando utilizzo FileStream?**  
+Utilizzare blocchi try-catch attorno alle operazioni sui file per gestire le eccezioni in modo efficiente.
+
+**Posso raggruppare righe e colonne in un'unica operazione?**  
+Sì, ma spesso è più chiaro eseguire queste azioni separatamente per una migliore leggibilità.
+
+**Cosa succede se il mio file è troppo grande per essere aperto velocemente?**  
+Si consiglia di utilizzare le opzioni di caricamento streaming di Aspose.Cells per gestire file di grandi dimensioni in modo più efficiente.
+
+**Come posso ripristinare righe/colonne nascoste?**  
+Utilizzo `wOksheet.Cells.UngroupRows` or `worksheet.Cells.UngroupColumns`.
+
+**Quali sono i requisiti di licenza per l'uso commerciale?**  
+Le applicazioni commerciali richiedono una licenza acquistata; fare riferimento a [Acquisto Aspose](https://purchase.aspose.com/buy).
 
 ## Risorse
 

@@ -209,16 +209,20 @@ Jelajahi lebih jauh fitur Aspose.Cells dengan mengintegrasikannya dengan sistem 
 
 ## GYIK szekció
 
-1. **Apa cara terbaik untuk menerapkan tanda air di beberapa lembar kerja?**
-   - Ulangi setiap lembar kerja menggunakan putaran, terapkan tanda air dengan cara yang sama seperti yang ditunjukkan.
-2. **Bisakah saya mengubah gaya atau ukuran font di WordArt?**
-   - Ya, sesuaikan parameter di `addTextEffect` untuk font dan ukuran khusus.
-3. **Bagaimana cara menangani pengecualian saat menyimpan file?**
-   - Gunakan blok try-catch untuk mengelola potensi kesalahan I/O file selama operasi penyimpanan.
-4. **Apakah mungkin menggunakan tanda air tanpa batasan evaluasi?**
-   - Ya, terapkan lisensi yang valid seperti yang dibahas di bagian pengaturan.
-5. **Di mana saya dapat menemukan lebih banyak contoh fitur Aspose.Cells?**
-   - Látogatás [Dokumentasi Aspose](https://reference.aspose.com/cells/java/) átfogó útmutatókért és API-referenciákért.
+**Apa cara terbaik untuk menerapkan tanda air di beberapa lembar kerja?**  
+Ulangi setiap lembar kerja menggunakan putaran, terapkan tanda air dengan cara yang sama seperti yang ditunjukkan.
+
+**Bisakah saya mengubah gaya atau ukuran font di WordArt?**  
+Ya, sesuaikan parameter di `addTextEffect` untuk font dan ukuran khusus.
+
+**Bagaimana cara menangani pengecualian saat menyimpan file?**  
+Gunakan blok try-catch untuk mengelola potensi kesalahan I/O file selama operasi penyimpanan.
+
+**Apakah mungkin menggunakan tanda air tanpa batasan evaluasi?**  
+Ya, terapkan lisensi yang valid seperti yang dibahas di bagian pengaturan.
+
+**Di mana saya dapat menemukan lebih banyak contoh fitur Aspose.Cells?**  
+Látogatás [Dokumentasi Aspose](https://reference.aspose.com/cells/java/) átfogó útmutatókért és API-referenciákért.
 
 ## Erőforrás
 

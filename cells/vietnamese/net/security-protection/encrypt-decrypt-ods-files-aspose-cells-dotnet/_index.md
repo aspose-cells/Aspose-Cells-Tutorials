@@ -162,20 +162,20 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách mã hóa và 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Sự khác biệt giữa mã hóa ODS và bảo vệ bằng mật khẩu trong Excel là gì?**
-   Mặc dù cả hai phương pháp đều hạn chế quyền truy cập, Aspose.Cells cung cấp API mạnh mẽ để kiểm soát theo chương trình đối với các tệp ODS.
+**Sự khác biệt giữa mã hóa ODS và bảo vệ bằng mật khẩu trong Excel là gì?**  
+Mặc dù cả hai phương pháp đều hạn chế quyền truy cập, Aspose.Cells cung cấp API mạnh mẽ để kiểm soát theo chương trình đối với các tệp ODS.
 
-2. **Tôi có thể sử dụng Aspose.Cells để mã hóa tệp PDF không?**
-   Có, Aspose.Cells có thể xử lý nhiều định dạng tệp khác nhau bao gồm PDF với thư viện liên quan là Aspose.PDF cho .NET.
+**Tôi có thể sử dụng Aspose.Cells để mã hóa tệp PDF không?**  
+Có, Aspose.Cells có thể xử lý nhiều định dạng tệp khác nhau bao gồm PDF với thư viện liên quan là Aspose.PDF cho .NET.
 
-3. **Làm thế nào để khắc phục sự cố mã hóa không thành công?**
-   Kiểm tra độ chính xác của mật khẩu và đảm bảo đường dẫn tệp là chính xác.
+**Làm thế nào để khắc phục sự cố mã hóa không thành công?**  
+Kiểm tra độ chính xác của mật khẩu và đảm bảo đường dẫn tệp là chính xác.
 
-4. **Có thể tích hợp Aspose.Cells với các dịch vụ đám mây không?**
-   Chắc chắn rồi! Bạn có thể tích hợp liền mạch với các giải pháp lưu trữ đám mây như AWS S3 hoặc Azure Blob Storage để quản lý dữ liệu tốt hơn.
+**Có thể tích hợp Aspose.Cells với các dịch vụ đám mây không?**  
+Chắc chắn rồi! Bạn có thể tích hợp liền mạch với các giải pháp lưu trữ đám mây như AWS S3 hoặc Azure Blob Storage để quản lý dữ liệu tốt hơn.
 
-5. **Tôi phải làm gì nếu tệp giải mã của tôi bị hỏng?**
-   Xác minh mật khẩu và đảm bảo không có lỗi nào xảy ra trong quá trình giải mã. Cân nhắc mã hóa lại và giải mã để kiểm tra tính toàn vẹn của tệp.
+**Tôi phải làm gì nếu tệp giải mã của tôi bị hỏng?**  
+Xác minh mật khẩu và đảm bảo không có lỗi nào xảy ra trong quá trình giải mã. Cân nhắc mã hóa lại và giải mã để kiểm tra tính toàn vẹn của tệp.
 
 ## Tài nguyên
 

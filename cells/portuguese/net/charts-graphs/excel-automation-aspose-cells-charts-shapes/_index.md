@@ -144,16 +144,21 @@ Neste tutorial, você aprendeu a automatizar a criação de planilhas do Excel e
 **Chamada para ação:** Implemente essas soluções em seu próximo projeto para testemunhar seu poderoso impacto em primeira mão!
 
 ## Seção de perguntas frequentes
-1. **Como posso integrar o Aspose.Cells com outros sistemas?**
-   - Use APIs para conectividade de banco de dados ou integração de armazenamento em nuvem.
-2. **Quais são os requisitos de sistema para usar o Aspose.Cells?**
-   - É necessário o .NET Framework 4.0+, juntamente com um IDE compatível, como o Visual Studio.
-3. **Posso criar tabelas dinâmicas usando Aspose.Cells?**
-   - Sim, tabelas dinâmicas podem ser criadas e manipuladas programaticamente.
-4. **Como o Aspose.Cells lida com grandes conjuntos de dados?**
-   - Ele gerencia o uso de memória com eficiência, mas considera o processamento de dados em streaming para arquivos muito grandes.
-5. **Há suporte para tipos de gráficos personalizados?**
-   - Os gráficos padrão são suportados imediatamente, com amplas opções de personalização disponíveis.
+
+**Como posso integrar o Aspose.Cells com outros sistemas?**  
+Use APIs para conectividade de banco de dados ou integração de armazenamento em nuvem.
+
+**Quais são os requisitos de sistema para usar o Aspose.Cells?**  
+É necessário o .NET Framework 4.0+, juntamente com um IDE compatível, como o Visual Studio.
+
+**Posso criar tabelas dinâmicas usando Aspose.Cells?**  
+Sim, tabelas dinâmicas podem ser criadas e manipuladas programaticamente.
+
+**Como o Aspose.Cells lida com grandes conjuntos de dados?**  
+Ele gerencia o uso de memória com eficiência, mas considera o processamento de dados em streaming para arquivos muito grandes.
+
+**Há suporte para tipos de gráficos personalizados?**  
+Os gráficos padrão são suportados imediatamente, com amplas opções de personalização disponíveis.
 
 ## Recursos
 - [Documentação do Aspose.Cells](https://reference.aspose.com/cells/net/)

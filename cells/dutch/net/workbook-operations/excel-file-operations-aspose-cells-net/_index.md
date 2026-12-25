@@ -211,20 +211,20 @@ Door deze handleiding te volgen, hebt u geleerd hoe u Excel-bestanden kunt opene
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Cells voor .NET?**
-   - Het is een krachtige bibliotheek waarmee u programmatisch Excel-bestanden kunt bewerken, met functies als lezen, schrijven, bewerken en converteren tussen verschillende formaten.
+**Wat is Aspose.Cells voor .NET?**  
+Het is een krachtige bibliotheek waarmee u programmatisch Excel-bestanden kunt bewerken, met functies als lezen, schrijven, bewerken en converteren tussen verschillende formaten.
 
-2. **Hoe installeer ik Aspose.Cells in mijn project?**
-   - Gebruik de NuGet Package Manager of .NET CLI om het toe te voegen zoals eerder beschreven.
+**Hoe installeer ik Aspose.Cells in mijn project?**  
+Gebruik de NuGet Package Manager of .NET CLI om het toe te voegen zoals eerder beschreven.
 
-3. **Kan ik Aspose.Cells voor commerciële doeleinden gebruiken?**
-   - Ja, maar voor commercieel gebruik moet u een licentie aanschaffen. U kunt een gratis proefversie of tijdelijke licentie aanschaffen om de functies te evalueren.
+**Kan ik Aspose.Cells voor commerciële doeleinden gebruiken?**  
+Ja, maar voor commercieel gebruik moet u een licentie aanschaffen. U kunt een gratis proefversie of tijdelijke licentie aanschaffen om de functies te evalueren.
 
-4. **Is Aspose.Cells compatibel met alle Excel-versies?**
-   - Aspose.Cells ondersteunt een breed scala aan Excel-indelingen, waaronder XLSX, XLS en CSV.
+**Is Aspose.Cells compatibel met alle Excel-versies?**  
+Aspose.Cells ondersteunt een breed scala aan Excel-indelingen, waaronder XLSX, XLS en CSV.
 
-5. **Wat moet ik doen als ik prestatieproblemen ervaar?**
-   - Controleer uw code op efficiënt geheugengebruik, overweeg de sorteerlogica te optimaliseren of raadpleeg de [Aspose-documentatie](https://reference.aspose.com/cells/net/) voor beste praktijken.
+**Wat moet ik doen als ik prestatieproblemen ervaar?**  
+Controleer uw code op efficiënt geheugengebruik, overweeg de sorteerlogica te optimaliseren of raadpleeg de [Aspose-documentatie](https://reference.aspose.com/cells/net/) voor beste praktijken.
 
 ## Bronnen
 

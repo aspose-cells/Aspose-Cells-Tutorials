@@ -153,16 +153,21 @@ Dalam panduan ini, Anda telah mempelajari cara memuat, mengurutkan berdasarkan w
 Jelajahi fitur tambahan Aspose.Cells, seperti pemfilteran data dan pembuatan bagan, untuk lebih menyempurnakan aplikasi Anda.
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells?**
-   - Pustaka yang ampuh untuk memanipulasi berkas Excel di Java.
-2. **Bisakah saya mengurutkan berdasarkan kriteria lain selain warna?**
-   - Ya, Anda dapat mengurutkan berdasarkan teks, angka, tanggal, dll.
-3. **Bagaimana cara menangani kumpulan data besar secara efisien?**
-   - Optimalkan rentang penyortiran dan kelola penggunaan memori secara efektif.
-4. **Bagaimana jika warna sel tidak konsisten di seluruh data saya?**
-   - Pastikan keseragaman dalam kumpulan data Anda sebelum menerapkan pengurutan berdasarkan warna.
-5. **Apakah ada batasan berapa banyak berkas yang dapat saya proses dengan Aspose.Cells?**
-   - Kapasitas pemrosesan bergantung pada sumber daya sistem; optimalkan untuk kumpulan data besar.
+
+**Mi az Aspose.Cells?**  
+Pustaka yang ampuh untuk memanipulasi berkas Excel di Java.
+
+**Bisakah saya mengurutkan berdasarkan kriteria lain selain warna?**  
+Ya, Anda dapat mengurutkan berdasarkan teks, angka, tanggal, dll.
+
+**Bagaimana cara menangani kumpulan data besar secara efisien?**  
+Optimalkan rentang penyortiran dan kelola penggunaan memori secara efektif.
+
+**Bagaimana jika warna sel tidak konsisten di seluruh data saya?**  
+Pastikan keseragaman dalam kumpulan data Anda sebelum menerapkan pengurutan berdasarkan warna.
+
+**Apakah ada batasan berapa banyak berkas yang dapat saya proses dengan Aspose.Cells?**  
+Kapasitas pemrosesan bergantung pada sumber daya sistem; optimalkan untuk kumpulan data besar.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/java/)

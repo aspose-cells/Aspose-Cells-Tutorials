@@ -148,16 +148,20 @@ Entdecken Sie weitere mit Aspose.Cells verfügbare Formatierungsoptionen, wie z.
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Cells für .NET?**
-   - Eine robuste Bibliothek zur programmgesteuerten Bearbeitung von Excel-Dateien.
-2. **Kann ich Text mit Aspose.Cells um einen beliebigen Winkel drehen?**
-   - Ja, die `RotationAngle` Mit dieser Eigenschaft können Sie benutzerdefinierte Winkel festlegen.
-3. **Ist für die Nutzung von Aspose.Cells eine Lizenz erforderlich?**
-   - Sie können zwar eine Testversion ausprobieren, für den produktiven Einsatz ist jedoch eine Volllizenz erforderlich.
-4. **Wie speichere ich die Excel-Datei nach Änderungen?**
-   - Verwenden Sie die `Save()` Methode der `Workbook` Klasse mit dem gewünschten Format und Pfad.
-5. **Kann die Textdrehung auf mehrere Zellen gleichzeitig angewendet werden?**
-   - Ja, iterieren Sie über einen Zellbereich und wenden Sie Stile einzeln oder in großen Mengen an.
+**Was ist Aspose.Cells für .NET?**  
+Eine robuste Bibliothek zur programmgesteuerten Bearbeitung von Excel-Dateien.
+
+**Kann ich Text mit Aspose.Cells um einen beliebigen Winkel drehen?**  
+Ja, die `RotationAngle` Mit dieser Eigenschaft können Sie benutzerdefinierte Winkel festlegen.
+
+**Ist für die Nutzung von Aspose.Cells eine Lizenz erforderlich?**  
+Sie können zwar eine Testversion ausprobieren, für den produktiven Einsatz ist jedoch eine Volllizenz erforderlich.
+
+**Wie speichere ich die Excel-Datei nach Änderungen?**  
+Verwenden Sie die `Save()` Methode der `Workbook` Klasse mit dem gewünschten Format und Pfad.
+
+**Kann die Textdrehung auf mehrere Zellen gleichzeitig angewendet werden?**  
+Ja, iterieren Sie über einen Zellbereich und wenden Sie Stile einzeln oder in großen Mengen an.
 
 ## Ressourcen
 - [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/)

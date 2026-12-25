@@ -125,16 +125,21 @@ Aspose.Cells for .NET kullanarak Excel'de kesikli kenarlıklarla koşullu biçim
 - Projeleriniz için farklı kenarlık stilleri ve renkleri deneyin.
 
 ## SSS Bölümü
-1. **Aspose.Cells Nedir?**
-   - Geliştiricilerin Excel dosyalarını programlı bir şekilde oluşturmasına, düzenlemesine ve biçimlendirmesine olanak tanıyan bir kütüphane.
-2. **Aspose.Cells for .NET'i nasıl kurarım?**
-   - Yukarıda gösterildiği gibi .NET CLI veya Paket Yöneticisi Konsolunu kullanın.
-3. **Tek bir aralıkta birden fazla koşul uygulayabilir miyim?**
-   - Evet, aynı sayfanın farklı alanlarına birden fazla koşullu biçimlendirme ekleyin.
-4. **Koşullu biçimlendirmede yaygın sorunlar nelerdir?**
-   - Yanlış aralıklar ve yanlış yapılandırılmış koşullar sık görülür. Bu ayarları iki kez kontrol edin.
-5. **Aspose.Cells büyük veri kümelerini nasıl işler?**
-   - Verimli bellek yönetimi için tasarlanmıştır, ancak kapsamlı verilerle performansı izler.
+
+**Aspose.Cells Nedir?**  
+Geliştiricilerin Excel dosyalarını programlı bir şekilde oluşturmasına, düzenlemesine ve biçimlendirmesine olanak tanıyan bir kütüphane.
+
+**Aspose.Cells for .NET'i nasıl kurarım?**  
+Yukarıda gösterildiği gibi .NET CLI veya Paket Yöneticisi Konsolunu kullanın.
+
+**Tek bir aralıkta birden fazla koşul uygulayabilir miyim?**  
+Evet, aynı sayfanın farklı alanlarına birden fazla koşullu biçimlendirme ekleyin.
+
+**Koşullu biçimlendirmede yaygın sorunlar nelerdir?**  
+Yanlış aralıklar ve yanlış yapılandırılmış koşullar sık görülür. Bu ayarları iki kez kontrol edin.
+
+**Aspose.Cells büyük veri kümelerini nasıl işler?**  
+Verimli bellek yönetimi için tasarlanmıştır, ancak kapsamlı verilerle performansı izler.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/)

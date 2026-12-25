@@ -127,20 +127,20 @@ In questa guida, hai imparato come utilizzare Aspose.Cells per .NET per separare
 
 ## Sezione FAQ
 
-1. **Quali versioni di .NET supporta Aspose.Cells?**
-   - Aspose.Cells supporta diverse versioni di .NET Framework e .NET Core. Controlla [documentazione](https://reference.aspose.com/cells/net/) per dettagli specifici.
+**Quali versioni di .NET supporta Aspose.Cells?**  
+Aspose.Cells supporta diverse versioni di .NET Framework e .NET Core. Controlla [documentazione](https://reference.aspose.com/cells/net/) per dettagli specifici.
 
-2. **Come posso ottenere una licenza temporanea per Aspose.Cells?**
-   - Richiedi una licenza temporanea tramite il [pagina di acquisto](https://purchase.aspose.com/temporary-license/).
+**Come posso ottenere una licenza temporanea per Aspose.Cells?**  
+Richiedi una licenza temporanea tramite il [pagina di acquisto](https://purchase.aspose.com/temporary-license/).
 
-3. **Posso dividere le celle in file Excel di grandi dimensioni senza problemi di prestazioni?**
-   - Sì, ottimizzando l'utilizzo della memoria ed elaborando solo le parti necessarie della cartella di lavoro.
+**Posso dividere le celle in file Excel di grandi dimensioni senza problemi di prestazioni?**  
+Sì, ottimizzando l'utilizzo della memoria ed elaborando solo le parti necessarie della cartella di lavoro.
 
-4. **Aspose.Cells è compatibile con le applicazioni basate su cloud?**
-   - Certamente, può essere integrato in vari ambienti, compresi i servizi cloud.
+**Aspose.Cells è compatibile con le applicazioni basate su cloud?**  
+Certamente, può essere integrato in vari ambienti, compresi i servizi cloud.
 
-5. **Dove posso trovare funzionalità più avanzate di Aspose.Cells?**
-   - Approfondisci [Documentazione di Aspose](https://reference.aspose.com/cells/net/) per una comprensione completa delle sue capacità.
+**Dove posso trovare funzionalità più avanzate di Aspose.Cells?**  
+Approfondisci [Documentazione di Aspose](https://reference.aspose.com/cells/net/) per una comprensione completa delle sue capacità.
 
 ## Risorse
 - **Documentazione**: [Riferimento Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

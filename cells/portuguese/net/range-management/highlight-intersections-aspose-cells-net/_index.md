@@ -139,16 +139,20 @@ Agora você domina como detectar e destacar intervalos que se cruzam usando o As
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.Cells?**
-   - Uma biblioteca para gerenciar arquivos do Excel programaticamente em ambientes .NET.
-2. **Como instalo o Aspose.Cells?**
-   - Use o Gerenciador de Pacotes NuGet ou o .NET CLI, conforme demonstrado.
-3. **Este método pode lidar com planilhas grandes do Excel?**
-   - Sim, com gerenciamento de memória adequado e manuseio de alcance eficiente.
-4. **Quais são as opções de estilo disponíveis?**
-   - Personalize usando várias propriedades como `ForegroundColor`, `PatternType`, etc.
-5. **O Aspose.Cells é gratuito?**
-   - Uma versão de teste está disponível; para uso prolongado, é necessária a compra de uma licença.
+**O que é Aspose.Cells?**  
+Uma biblioteca para gerenciar arquivos do Excel programaticamente em ambientes .NET.
+
+**Como instalo o Aspose.Cells?**  
+Use o Gerenciador de Pacotes NuGet ou o .NET CLI, conforme demonstrado.
+
+**Este método pode lidar com planilhas grandes do Excel?**  
+Sim, com gerenciamento de memória adequado e manuseio de alcance eficiente.
+
+**Quais são as opções de estilo disponíveis?**  
+Personalize usando várias propriedades como `ForegroundColor`, `PatternType`, etc.
+
+**O Aspose.Cells é gratuito?**  
+Uma versão de teste está disponível; para uso prolongado, é necessária a compra de uma licença.
 
 ## Recursos
 - [Documentação do Aspose.Cells](https://reference.aspose.com/cells/net/)

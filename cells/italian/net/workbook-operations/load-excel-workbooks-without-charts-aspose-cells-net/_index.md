@@ -133,20 +133,20 @@ Pronti a provarlo? Implementate questa soluzione e scoprite come ottimizza i vos
 
 ## Sezione FAQ
 
-1. **Che cosa è LoadDataFilterOptions?**
-   - Si tratta di un'enumerazione che consente di specificare quali parti della cartella di lavoro devono essere caricate, ad esempio fogli di lavoro o grafici.
-   
-2. **Posso caricare cartelle di lavoro da un database utilizzando Aspose.Cells?**
-   - Sì, dopo aver caricato i dati nella memoria, puoi utilizzare Aspose.Cells per elaborarli in modo simile.
+**Che cosa è LoadDataFilterOptions?**  
+Si tratta di un'enumerazione che consente di specificare quali parti della cartella di lavoro devono essere caricate, ad esempio fogli di lavoro o grafici.
 
-3. **Come posso gestire in modo efficiente file Excel di grandi dimensioni con Aspose.Cells?**
-   - Utilizzare `LoadFilter` opzioni per escludere gli elementi non necessari e valutare la possibilità di suddividere i file di grandi dimensioni in file più piccoli, se possibile.
+**Posso caricare cartelle di lavoro da un database utilizzando Aspose.Cells?**  
+Sì, dopo aver caricato i dati nella memoria, puoi utilizzare Aspose.Cells per elaborarli in modo simile.
 
-4. **In quali formati posso salvare una cartella di lavoro utilizzando Aspose.Cells?**
-   - Oltre al PDF, puoi salvare le cartelle di lavoro in vari formati, tra cui Excel, CSV, HTML e altri ancora.
+**Come posso gestire in modo efficiente file Excel di grandi dimensioni con Aspose.Cells?**  
+Utilizzare `LoadFilter` opzioni per escludere gli elementi non necessari e valutare la possibilità di suddividere i file di grandi dimensioni in file più piccoli, se possibile.
 
-5. **Aspose.Cells supporta la manipolazione dei grafici?**
-   - Sebbene questo tutorial si concentri sull'esclusione dei grafici, Aspose.Cells offre funzionalità estese per manipolare i dati dei grafici quando necessario.
+**In quali formati posso salvare una cartella di lavoro utilizzando Aspose.Cells?**  
+Oltre al PDF, puoi salvare le cartelle di lavoro in vari formati, tra cui Excel, CSV, HTML e altri ancora.
+
+**Aspose.Cells supporta la manipolazione dei grafici?**  
+Sebbene questo tutorial si concentri sull'esclusione dei grafici, Aspose.Cells offre funzionalità estese per manipolare i dati dei grafici quando necessario.
 
 ## Risorse
 

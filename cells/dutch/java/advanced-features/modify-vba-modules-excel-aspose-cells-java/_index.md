@@ -184,20 +184,21 @@ We hebben laten zien hoe **aspose cells vba** je in staat stelt een Excel‑werk
 **Call to Action:** Download vandaag nog een gratis proefversie van Aspose.Cells voor Java en begin met het automatiseren van je VBA‑workflows!
 
 ## FAQ‑sectie (H2)
-1. **Hoe ga ik om met Excel‑bestanden zonder VBA‑modules?**  
-   Als je werkmap geen VBA‑projecten bevat, geeft `getVbaProject()` `null` terug.
 
-2. **Kan ik meerdere werkmappen tegelijk wijzigen met deze aanpak?**  
-   Ja, itereer over een collectie bestandspaden en pas dezelfde logica toe op elke werkmap.
+**Hoe ga ik om met Excel‑bestanden zonder VBA‑modules?**  
+Als je werkmap geen VBA‑projecten bevat, geeft `getVbaProject()` `null` terug.
 
-3. **Welke Java‑versies zijn compatibel met Aspose.Cells for Java?**  
-   JDK 8 of hoger wordt aanbevolen voor optimale prestaties en compatibiliteit.
+**Kan ik meerdere werkmappen tegelijk wijzigen met deze aanpak?**  
+Ja, itereer over een collectie bestandspaden en pas dezelfde logica toe op elke werkmap.
 
-4. **Is het mogelijk om VBA‑modules aan te maken als die niet bestaan in mijn werkmap?**  
-   Absoluut. Gebruik `workbook.getVbaProject().addModule("ModuleName")` om een nieuwe module te creëren.
+**Welke Java‑versies zijn compatibel met Aspose.Cells for Java?**  
+JDK 8 of hoger wordt aanbevolen voor optimale prestaties en compatibiliteit.
 
-5. **Hoe ga ik om met bestands‑rechten bij het programmatisch benaderen van Excel‑bestanden?**  
-   Zorg ervoor dat je applicatie lees‑/schrijfrechten heeft voor de doel‑mappen en dat de bestanden niet door een ander proces zijn vergrendeld.
+**Is het mogelijk om VBA‑modules aan te maken als die niet bestaan in mijn werkmap?**  
+Absoluut. Gebruik `workbook.getVbaProject().addModule("ModuleName")` om een nieuwe module te creëren.
+
+**Hoe ga ik om met bestands‑rechten bij het programmatisch benaderen van Excel‑bestanden?**  
+Zorg ervoor dat je applicatie lees‑/schrijfrechten heeft voor de doel‑mappen en dat de bestanden niet door een ander proces zijn vergrendeld.
 
 ## Resources
 - [Aspose.Cells Java Documentation](https://reference.aspose.com/cells/java/)

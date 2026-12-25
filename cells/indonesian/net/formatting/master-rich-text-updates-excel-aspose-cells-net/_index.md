@@ -171,16 +171,20 @@ Anda kini telah menguasai pembaruan sel teks kaya menggunakan Aspose.Cells untuk
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells .NET-hez?**
-   - Pustaka yang dirancang untuk membuat, memanipulasi, dan mengonversi file Excel secara terprogram menggunakan C#.
-2. **Használhatom az Aspose.Cells-t licenc nélkül?**
-   - Ya, tetapi ada batasannya. Dapatkan lisensi sementara atau penuh untuk akses tanpa batas ke semua fitur.
-3. **Hogyan telepíthetem az Aspose.Cells-t a projektembe?**
-   - Gunakan .NET CLI: `dotnet add package Aspose.Cells` atau Manajer Paket: `NuGet\Install-Package Aspose.Cells`.
-4. **Apa saja masalah umum saat memperbarui sel teks kaya?**
-   - Lupa menerapkan perubahan menggunakan `SetCharacters()` merupakan suatu kelalaian yang sering terjadi.
-5. **Bagaimana saya dapat mengoptimalkan kinerja dengan file Excel yang besar?**
-   - Gunakan pemrosesan batch dan pastikan manajemen sumber daya yang tepat dengan membuang objek setelah digunakan.
+**Mi az Aspose.Cells .NET-hez?**  
+Pustaka yang dirancang untuk membuat, memanipulasi, dan mengonversi file Excel secara terprogram menggunakan C#.
+
+**Használhatom az Aspose.Cells-t licenc nélkül?**  
+Ya, tetapi ada batasannya. Dapatkan lisensi sementara atau penuh untuk akses tanpa batas ke semua fitur.
+
+**Hogyan telepíthetem az Aspose.Cells-t a projektembe?**  
+Gunakan .NET CLI: `dotnet add package Aspose.Cells` atau Manajer Paket: `NuGet\Install-Package Aspose.Cells`.
+
+**Apa saja masalah umum saat memperbarui sel teks kaya?**  
+Lupa menerapkan perubahan menggunakan `SetCharacters()` merupakan suatu kelalaian yang sering terjadi.
+
+**Bagaimana saya dapat mengoptimalkan kinerja dengan file Excel yang besar?**  
+Gunakan pemrosesan batch dan pastikan manajemen sumber daya yang tepat dengan membuang objek setelah digunakan.
 
 ## Erőforrás
 

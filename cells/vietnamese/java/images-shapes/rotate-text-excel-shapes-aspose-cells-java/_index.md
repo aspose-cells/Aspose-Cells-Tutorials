@@ -172,16 +172,20 @@ Trong hướng dẫn này, chúng tôi đã khám phá cách thao tác văn bả
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để cài đặt Aspose.Cells cho Java?**
-   - Cài đặt thông qua Maven hoặc Gradle như được hiển thị trong phần thiết lập.
-2. **Tôi có thể sử dụng cách này với các định dạng Excel cũ hơn không?**
-   - Có, Aspose.Cells hỗ trợ nhiều định dạng tệp bao gồm XLS và XLSX.
-3. **Phải làm sao nếu hình dạng của tôi chồng lên nhau sau khi điều chỉnh xoay văn bản?**
-   - Điều chỉnh các thuộc tính hình dạng theo cách thủ công để đảm bảo chúng không chồng lên nhau.
-4. **Làm thế nào tôi có thể xoay văn bản theo một độ cụ thể?**
-   - Sử dụng `setRotationAngle` trên `TextBody` để điều chỉnh góc chính xác.
-5. **Tôi có được hỗ trợ nếu gặp vấn đề không?**
-   - Có, Aspose cung cấp toàn diện [ủng hộ](https://forum.aspose.com/c/cells/9).
+**Làm thế nào để cài đặt Aspose.Cells cho Java?**  
+Cài đặt thông qua Maven hoặc Gradle như được hiển thị trong phần thiết lập.
+
+**Tôi có thể sử dụng cách này với các định dạng Excel cũ hơn không?**  
+Có, Aspose.Cells hỗ trợ nhiều định dạng tệp bao gồm XLS và XLSX.
+
+**Phải làm sao nếu hình dạng của tôi chồng lên nhau sau khi điều chỉnh xoay văn bản?**  
+Điều chỉnh các thuộc tính hình dạng theo cách thủ công để đảm bảo chúng không chồng lên nhau.
+
+**Làm thế nào tôi có thể xoay văn bản theo một độ cụ thể?**  
+Sử dụng `setRotationAngle` trên `TextBody` để điều chỉnh góc chính xác.
+
+**Tôi có được hỗ trợ nếu gặp vấn đề không?**  
+Có, Aspose cung cấp toàn diện [ủng hộ](https://forum.aspose.com/c/cells/9).
 
 ## Tài nguyên
 

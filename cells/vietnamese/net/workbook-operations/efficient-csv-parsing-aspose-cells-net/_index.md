@@ -206,20 +206,20 @@ Trong hướng dẫn này, bạn đã học cách triển khai trình phân tíc
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Cells là gì?**
-   - Một thư viện .NET mạnh mẽ để xử lý bảng tính, cho phép các nhà phát triển đọc/ghi các tệp Excel theo cách lập trình.
+**Aspose.Cells là gì?**  
+Một thư viện .NET mạnh mẽ để xử lý bảng tính, cho phép các nhà phát triển đọc/ghi các tệp Excel theo cách lập trình.
 
-2. **Tôi có thể sử dụng trình phân tích cú pháp tùy chỉnh với các định dạng dữ liệu khác ngoài CSV không?**
-   - Có, Aspose.Cells hỗ trợ nhiều định dạng tệp và bạn có thể triển khai logic phân tích cú pháp tương tự cho chúng.
+**Tôi có thể sử dụng trình phân tích cú pháp tùy chỉnh với các định dạng dữ liệu khác ngoài CSV không?**  
+Có, Aspose.Cells hỗ trợ nhiều định dạng tệp và bạn có thể triển khai logic phân tích cú pháp tương tự cho chúng.
 
-3. **Lợi ích của việc sử dụng Aspose.Cells so với thư viện .NET gốc là gì?**
-   - Nó cung cấp nhiều tính năng, bao gồm định dạng nâng cao, lập biểu đồ và khả năng xử lý dữ liệu vượt xa những tính năng có trong thư viện .NET chuẩn.
+**Lợi ích của việc sử dụng Aspose.Cells so với thư viện .NET gốc là gì?**  
+Nó cung cấp nhiều tính năng, bao gồm định dạng nâng cao, lập biểu đồ và khả năng xử lý dữ liệu vượt xa những tính năng có trong thư viện .NET chuẩn.
 
-4. **Tôi phải xử lý lỗi như thế nào trong quá trình phân tích cú pháp CSV bằng trình phân tích cú pháp tùy chỉnh?**
-   - Triển khai xử lý ngoại lệ để phát hiện lỗi phân tích cú pháp và ghi lại để xem xét hoặc thông báo cho người dùng.
+**Tôi phải xử lý lỗi như thế nào trong quá trình phân tích cú pháp CSV bằng trình phân tích cú pháp tùy chỉnh?**  
+Triển khai xử lý ngoại lệ để phát hiện lỗi phân tích cú pháp và ghi lại để xem xét hoặc thông báo cho người dùng.
 
-5. **Aspose.Cells có phù hợp cho các ứng dụng doanh nghiệp quy mô lớn không?**
-   - Có, nó được thiết kế để xử lý hiệu quả các tác vụ xử lý dữ liệu phức tạp, rất lý tưởng cho các dự án cấp doanh nghiệp.
+**Aspose.Cells có phù hợp cho các ứng dụng doanh nghiệp quy mô lớn không?**  
+Có, nó được thiết kế để xử lý hiệu quả các tác vụ xử lý dữ liệu phức tạp, rất lý tưởng cho các dự án cấp doanh nghiệp.
 
 ## Tài nguyên
 

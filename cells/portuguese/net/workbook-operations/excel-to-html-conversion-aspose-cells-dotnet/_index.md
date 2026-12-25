@@ -148,20 +148,20 @@ Pronto para se aprofundar? Experimente implementar essas soluções e explore fu
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.Cells para .NET?**
-   - Uma biblioteca que permite o processamento de arquivos do Excel, incluindo leitura, gravação e conversão para vários formatos.
+**O que é Aspose.Cells para .NET?**  
+Uma biblioteca que permite o processamento de arquivos do Excel, incluindo leitura, gravação e conversão para vários formatos.
 
-2. **Como lidar com arquivos grandes do Excel com o Aspose.Cells?**
-   - Processe dados em blocos ou use métodos de uso eficiente de memória fornecidos pela biblioteca.
+**Como lidar com arquivos grandes do Excel com o Aspose.Cells?**  
+Processe dados em blocos ou use métodos de uso eficiente de memória fornecidos pela biblioteca.
 
-3. **Posso personalizar ainda mais a saída HTML?**
-   - Sim, explore `HtmlSaveOptions` para mais personalização, como definir tipos de codificação e incorporar recursos.
+**Posso personalizar ainda mais a saída HTML?**  
+Sim, explore `HtmlSaveOptions` para mais personalização, como definir tipos de codificação e incorporar recursos.
 
-4. **Quais são algumas alternativas ao Aspose.Cells para conversão do Excel?**
-   - Bibliotecas de código aberto como EPPlus ou ClosedXML oferecem funcionalidades semelhantes com recursos variados.
+**Quais são algumas alternativas ao Aspose.Cells para conversão do Excel?**  
+Bibliotecas de código aberto como EPPlus ou ClosedXML oferecem funcionalidades semelhantes com recursos variados.
 
-5. **É necessária uma licença para uso comercial do Aspose.Cells?**
-   - Sim, uma licença comercial é necessária para implantações de produção sem limitações de teste.
+**É necessária uma licença para uso comercial do Aspose.Cells?**  
+Sim, uma licença comercial é necessária para implantações de produção sem limitações de teste.
 
 ## Recursos
 - [Documentação do Aspose.Cells](https://reference.aspose.com/cells/net/)

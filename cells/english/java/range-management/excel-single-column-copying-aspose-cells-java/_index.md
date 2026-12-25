@@ -123,16 +123,21 @@ You've now mastered how to efficiently copy a single column across multiple colu
 Next steps could include exploring more advanced features of Aspose.Cells or integrating this functionality into larger applications. Consider trying out different use cases to fully leverage the power of programmatic Excel handling with Aspose.Cells.
 
 ## FAQ Section
-1. **Can I copy multiple columns simultaneously?**
-   - Yes, you can loop through a range of source indices and apply `copyColumn` in each iteration.
-2. **What if my worksheet name is different?**
-   - Replace `"Columns"` with your specific sheet name when accessing the `Cells` collection.
-3. **How do I handle large Excel files efficiently?**
-   - Optimize memory usage by processing data in chunks and ensuring adequate JVM heap space.
-4. **Is Aspose.Cells Java compatible with newer versions of Excel?**
-   - Yes, it supports a wide range of Excel file formats, including the latest versions.
-5. **How can I get support for Aspose.Cells?**
-   - Visit the [Aspose Support Forum](https://forum.aspose.com/c/cells/9) for assistance from the community and support team.
+
+**Can I copy multiple columns simultaneously?**  
+Yes, you can loop through a range of source indices and apply `copyColumn` in each iteration.
+
+**What if my worksheet name is different?**  
+Replace `"Columns"` with your specific sheet name when accessing the `Cells` collection.
+
+**How do I handle large Excel files efficiently?**  
+Optimize memory usage by processing data in chunks and ensuring adequate JVM heap space.
+
+**Is Aspose.Cells Java compatible with newer versions of Excel?**  
+Yes, it supports a wide range of Excel file formats, including the latest versions.
+
+**How can I get support for Aspose.Cells?**  
+Visit the [Aspose Support Forum](https://forum.aspose.com/c/cells/9) for assistance from the community and support team.
 
 ## Resources
 - Documentation: [Aspose.Cells Java Reference](https://reference.aspose.com/cells/java/)

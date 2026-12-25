@@ -149,20 +149,20 @@ Redo att omsätta den här kunskapen i praktiken? Experimentera genom att skapa 
 
 ## FAQ-sektion
 
-1. **Vilket är det bästa sättet att dynamiskt justera cellstorlekar med radbruten text i Java med hjälp av Aspose.Cells?**
-   - Använda `autoFitRow` och `autoFitColumn` metoder för att automatiskt justera storlekar baserat på innehåll.
+**Vilket är det bästa sättet att dynamiskt justera cellstorlekar med radbruten text i Java med hjälp av Aspose.Cells?**  
+Använda `autoFitRow` och `autoFitColumn` metoder för att automatiskt justera storlekar baserat på innehåll.
 
-2. **Kan jag tillämpa olika stilar på radbruten text över flera celler?**
-   - Ja, skapa olika stilobjekt och tillämpa dem individuellt efter behov.
+**Kan jag tillämpa olika stilar på radbruten text över flera celler?**  
+Ja, skapa olika stilobjekt och tillämpa dem individuellt efter behov.
 
-3. **Hur hanterar jag undantag när jag sparar en Excel-fil med Aspose.Cells i Java?**
-   - Använd try-catch-block runt `save` metod för att fånga upp eventuella IOExceptions som kan uppstå.
+**Hur hanterar jag undantag när jag sparar en Excel-fil med Aspose.Cells i Java?**  
+Använd try-catch-block runt `save` metod för att fånga upp eventuella IOExceptions som kan uppstå.
 
-4. **Finns det ett sätt att förhandsgranska ändringar innan man sparar arbetsboken med Aspose.Cells?**
-   - Även om direkt förhandsgranskning inte är tillgänglig kan du granska cellvärden och stilar programmatiskt innan du sparar.
+**Finns det ett sätt att förhandsgranska ändringar innan man sparar arbetsboken med Aspose.Cells?**  
+Även om direkt förhandsgranskning inte är tillgänglig kan du granska cellvärden och stilar programmatiskt innan du sparar.
 
-5. **Kan textbrytning tillämpas villkorligt baserat på innehållslängd i Java med Aspose.Cells?**
-   - Ja, implementera logik som kontrollerar innehållslängden och tillämpar textradbrytning därefter.
+**Kan textbrytning tillämpas villkorligt baserat på innehållslängd i Java med Aspose.Cells?**  
+Ja, implementera logik som kontrollerar innehållslängden och tillämpar textradbrytning därefter.
 
 ## Resurser
 

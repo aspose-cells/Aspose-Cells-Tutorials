@@ -143,16 +143,21 @@ sr.toImage(0, "YOUR_OUTPUT_DIRECTORY/EWSheetToImage_out.png");
 **號召性用語：** 立即嘗試實施該解決方案，看看它如何改變您的資料處理流程！
 
 ## 常見問題部分
-1. **什麼是 Aspose.Cells for Java？**
-   - 它是一個用於以程式設計方式建立、操作和呈現 Excel 電子表格的函式庫。
-2. **我可以一次匯出多張表格嗎？**
-   - 是的，循環 `getWorksheets()` 集合來單獨呈現每張表。
-3. **是否可以動態改變影像尺寸？**
-   - 絕對地！調整 `setDesiredSize(width, height)` 根據您的要求。
-4. **如何有效率地處理大型 Excel 文件？**
-   - 利用 Aspose.Cells 的記憶體高效方法並有效地管理 Java 的垃圾收集。
-5. **在哪裡可以找到更多關於 Aspose.Cells for Java 的資源？**
-   - 訪問 [Aspose.Cells 文檔](https://reference.aspose.com/cells/java/) 並探索他們的論壇以獲得社區支持。
+
+**什麼是 Aspose.Cells for Java？**  
+它是一個用於以程式設計方式建立、操作和呈現 Excel 電子表格的函式庫。
+
+**我可以一次匯出多張表格嗎？**  
+是的，循環 `getWorksheets()` 集合來單獨呈現每張表。
+
+**是否可以動態改變影像尺寸？**  
+絕對地！調整 `setDesiredSize(width, height)` 根據您的要求。
+
+**如何有效率地處理大型 Excel 文件？**  
+利用 Aspose.Cells 的記憶體高效方法並有效地管理 Java 的垃圾收集。
+
+**在哪裡可以找到更多關於 Aspose.Cells for Java 的資源？**  
+訪問 [Aspose.Cells 文檔](https://reference.aspose.com/cells/java/) 並探索他們的論壇以獲得社區支持。
 
 ## 資源
 - **文件:** [Aspose.Cells for Java參考](https://reference.aspose.com/cells/java/)

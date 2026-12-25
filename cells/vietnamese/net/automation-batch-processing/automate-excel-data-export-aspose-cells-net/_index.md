@@ -135,20 +135,20 @@ Sẵn sàng để tìm hiểu sâu hơn? Triển khai giải pháp này vào d�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi phải xử lý ngoại lệ như thế nào khi tải sổ làm việc?** 
-   Sử dụng các khối try-catch xung quanh mã tải sổ làm việc để quản lý lỗi không tìm thấy tệp hoặc lỗi tệp bị hỏng một cách hiệu quả.
+**Tôi phải xử lý ngoại lệ như thế nào khi tải sổ làm việc?**  
+Sử dụng các khối try-catch xung quanh mã tải sổ làm việc để quản lý lỗi không tìm thấy tệp hoặc lỗi tệp bị hỏng một cách hiệu quả.
 
-2. **Tôi có thể xuất dữ liệu sang các định dạng khác ngoài DataTables không?**
-   Có, Aspose.Cells hỗ trợ xuất sang nhiều định dạng khác nhau như CSV, JSON và XML bằng nhiều phương pháp khác nhau có sẵn trong thư viện.
+**Tôi có thể xuất dữ liệu sang các định dạng khác ngoài DataTables không?**  
+Có, Aspose.Cells hỗ trợ xuất sang nhiều định dạng khác nhau như CSV, JSON và XML bằng nhiều phương pháp khác nhau có sẵn trong thư viện.
 
-3. **Nếu phạm vi được đặt tên của tôi không tồn tại trong sổ làm việc thì sao?**
-   Luôn kiểm tra giá trị null sau khi cố gắng truy xuất một phạm vi được đặt tên để tránh lỗi thời gian chạy.
+**Nếu phạm vi được đặt tên của tôi không tồn tại trong sổ làm việc thì sao?**  
+Luôn kiểm tra giá trị null sau khi cố gắng truy xuất một phạm vi được đặt tên để tránh lỗi thời gian chạy.
 
-4. **Tôi phải làm thế nào để xin giấy phép tạm thời?**
-   Thực hiện theo các bước được nêu trong phần "Xin giấy phép" và đảm bảo đường dẫn ứng dụng của bạn trỏ đến đúng vị trí tệp giấy phép.
+**Tôi phải làm thế nào để xin giấy phép tạm thời?**  
+Thực hiện theo các bước được nêu trong phần "Xin giấy phép" và đảm bảo đường dẫn ứng dụng của bạn trỏ đến đúng vị trí tệp giấy phép.
 
-5. **Một số lỗi thường gặp khi sử dụng Aspose.Cells cho .NET là gì?**
-   Các vấn đề thường gặp bao gồm không thiết lập giấy phép đúng cách, bỏ qua việc xử lý các ngoại lệ hoặc quên loại bỏ các đối tượng có thể dẫn đến rò rỉ bộ nhớ.
+**Một số lỗi thường gặp khi sử dụng Aspose.Cells cho .NET là gì?**  
+Các vấn đề thường gặp bao gồm không thiết lập giấy phép đúng cách, bỏ qua việc xử lý các ngoại lệ hoặc quên loại bỏ các đối tượng có thể dẫn đến rò rỉ bộ nhớ.
 
 ## Tài nguyên
 

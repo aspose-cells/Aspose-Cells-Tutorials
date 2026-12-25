@@ -108,16 +108,21 @@ Den här handledningen visade hur du använder Aspose.Cells för .NET för att u
 - Utforska andra funktioner som diagram eller pivottabeller.
 
 ## FAQ-sektion
-1. **Hur ändrar jag tabellformat för flera celler?**
-   - Använd en loop för att iterera över önskat cellområde och tillämpa stilar programmatiskt.
-2. **Kan jag använda Aspose.Cells utan att köpa en licens?**
-   - Ja, du kan prova dess funktioner med en tillfällig testlicens.
-3. **Vilka filformat stöds av Aspose.Cells för konvertering?**
-   - Den stöder Excel-format som XLSX, XLS och CSV bland andra.
-4. **Hur hanterar jag stora datamängder effektivt i Aspose.Cells?**
-   - Använda minneshanteringstekniker och optimera databehandlingslogik.
-5. **Var kan jag hitta fler resurser om Aspose.Cells?**
-   - Besök [Aspose-dokumentation](https://reference.aspose.com/cells/net/) för omfattande guider och exempel.
+
+**Hur ändrar jag tabellformat för flera celler?**  
+Använd en loop för att iterera över önskat cellområde och tillämpa stilar programmatiskt.
+
+**Kan jag använda Aspose.Cells utan att köpa en licens?**  
+Ja, du kan prova dess funktioner med en tillfällig testlicens.
+
+**Vilka filformat stöds av Aspose.Cells för konvertering?**  
+Den stöder Excel-format som XLSX, XLS och CSV bland andra.
+
+**Hur hanterar jag stora datamängder effektivt i Aspose.Cells?**  
+Använda minneshanteringstekniker och optimera databehandlingslogik.
+
+**Var kan jag hitta fler resurser om Aspose.Cells?**  
+Besök [Aspose-dokumentation](https://reference.aspose.com/cells/net/) för omfattande guider och exempel.
 
 ## Resurser
 - Dokumentation: [Aspose.Cells .NET-referens](https://reference.aspose.com/cells/net/)

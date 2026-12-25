@@ -138,16 +138,21 @@ Aspose.Cells for Java kullanarak Excel'de resim başlıklarının nasıl eklenec
 Daha fazla okuma ve destek için şu adresi ziyaret edin: [Aspose'un belgeleri](https://reference.aspose.com/cells/java/).
 
 ## SSS Bölümü
-1. **Başka resim formatları kullanabilir miyim?**
-   - Evet, JPEG, PNG, BMP gibi formatlar destekleniyor.
-2. **Tüm sayfalara üstbilgi nasıl uygulanır?**
-   - Kaldırmak `setHFDiffFirst(true)` ve global olarak yapılandırın.
-3. **Peki ya internetteki görseller?**
-   - Yukarıda gösterildiği gibi kullanmadan önce görseli indirin.
-4. **Büyük dosyaları etkin bir şekilde yönetebiliyor musunuz?**
-   - Evet, doğru bellek yönetimi uygulamalarıyla.
-5. **Aspose.Cells özelliklerine dair daha fazla örnek?**
-   - Kontrol etmek [Aspose'un resmi örnekleri](https://reference.aspose.com/cells/java/).
+
+**Başka resim formatları kullanabilir miyim?**  
+Evet, JPEG, PNG, BMP gibi formatlar destekleniyor.
+
+**Tüm sayfalara üstbilgi nasıl uygulanır?**  
+Kaldırmak `setHFDiffFirst(true)` ve global olarak yapılandırın.
+
+**Peki ya internetteki görseller?**  
+Yukarıda gösterildiği gibi kullanmadan önce görseli indirin.
+
+**Büyük dosyaları etkin bir şekilde yönetebiliyor musunuz?**  
+Evet, doğru bellek yönetimi uygulamalarıyla.
+
+**Aspose.Cells özelliklerine dair daha fazla örnek?**  
+Kontrol etmek [Aspose'un resmi örnekleri](https://reference.aspose.com/cells/java/).
 
 ## Kaynaklar
 - Belgeler: [Java Belgeleri için Aspose.Cells](https://reference.aspose.com/cells/java/)

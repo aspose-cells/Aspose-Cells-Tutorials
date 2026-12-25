@@ -139,16 +139,22 @@ Seguendo questa guida, hai imparato come importare oggetti personalizzati in cel
 - Esplora ulteriori funzionalità di Aspose.Cells come la creazione di grafici e la valutazione delle formule.
 Pronti a spingervi oltre? Provate a implementare queste tecniche nei vostri progetti!
 ## Sezione FAQ
-1. **A cosa serve Aspose.Cells per Java?**
-   - Aspose.Cells per Java è una libreria progettata per creare, manipolare e convertire file Excel a livello di programmazione.
-2. **Posso usare Aspose.Cells con altri linguaggi di programmazione?**
-   - Sì, supporta diversi linguaggi come C#, .NET, Python e altri.
-3. **Come posso gestire in modo efficiente set di dati di grandi dimensioni?**
-   - Utilizza l'elaborazione in blocchi e i metodi efficienti in termini di memoria forniti da Aspose.Cells.
-4. **Cosa devo fare se i miei dati non vengono allineati correttamente nelle celle unite?**
-   - Garantire `setCheckMergedCells(true)` è abilitato a rispettare l'unione delle celle durante l'importazione.
-5. **Dove posso trovare altre risorse su Aspose.Cells per Java?**
-   - Per guide dettagliate e assistenza da parte della community, visita la documentazione ufficiale e i forum di supporto indicati di seguito.
+
+**A cosa serve Aspose.Cells per Java?**  
+Aspose.Cells per Java è una libreria progettata per creare, manipolare e convertire file Excel a livello di programmazione.
+
+**Posso usare Aspose.Cells con altri linguaggi di programmazione?**  
+Sì, supporta diversi linguaggi come C#, .NET, Python e altri.
+
+**Come posso gestire in modo efficiente set di dati di grandi dimensioni?**  
+Utilizza l'elaborazione in blocchi e i metodi efficienti in termini di memoria forniti da Aspose.Cells.
+
+**Cosa devo fare se i miei dati non vengono allineati correttamente nelle celle unite?**  
+Garantire `setCheckMergedCells(true)` è abilitato a rispettare l'unione delle celle durante l'importazione.
+
+**Dove posso trovare altre risorse su Aspose.Cells per Java?**  
+Per guide dettagliate e assistenza da parte della community, visita la documentazione ufficiale e i forum di supporto indicati di seguito.
+
 ## Risorse
 - **Documentazione:** [Documentazione di Aspose.Cells per Java](https://reference.aspose.com/cells/java/)
 - **Scaricamento:** [Rilasci di Aspose.Cells](https://releases.aspose.com/cells/java/)

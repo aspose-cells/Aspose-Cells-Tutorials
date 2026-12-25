@@ -137,20 +137,20 @@ Console.WriteLine("Current paper size width: " + sheet.PageSetup.PaperWidth + ",
 
 ## 常见问题解答部分
 
-1. **使用 Aspose.Cells 的先决条件是什么？**
-   - 您需要安装 .NET 并具备基本的 C# 知识。
+**使用 Aspose.Cells 的先决条件是什么？**  
+您需要安装 .NET 并具备基本的 C# 知识。
 
-2. **如何获得 Aspose.Cells 的免费试用许可证？**
-   - 访问 [Aspose 的免费试用页面](https://releases。aspose.com/cells/net/).
+**如何获得 Aspose.Cells 的免费试用许可证？**  
+访问 [Aspose 的免费试用页面](https://releases。aspose.com/cells/net/).
 
-3. **我可以使用 Aspose.Cells 设置自定义纸张尺寸吗？**
-   - 是的，通过在 `PageSetup` 特性。
+**我可以使用 Aspose.Cells 设置自定义纸张尺寸吗？**  
+是的，通过在 `PageSetup` 特性。
 
-4. **设置页面尺寸时有哪些常见问题？**
-   - 确保您的工作簿未被锁定或损坏，并且您拥有有效的许可证。
+**设置页面尺寸时有哪些常见问题？**  
+确保您的工作簿未被锁定或损坏，并且您拥有有效的许可证。
 
-5. **Aspose.Cells 如何处理大型 Excel 文件？**
-   - 它有效地管理内存，从而可以顺利处理大量文档。
+**Aspose.Cells 如何处理大型 Excel 文件？**  
+它有效地管理内存，从而可以顺利处理大量文档。
 
 ## 资源
 - [Aspose.Cells文档](https://reference.aspose.com/cells/net/)

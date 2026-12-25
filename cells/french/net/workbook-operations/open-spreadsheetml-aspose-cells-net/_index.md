@@ -117,16 +117,21 @@ Pour une exploration plus approfondie, envisagez d'approfondir d'autres fonction
 Essayez d’implémenter cette solution dans vos projets dès aujourd’hui et débloquez de nouvelles possibilités dans la gestion des fichiers SpreadsheetML !
 
 ## Section FAQ
-1. **Qu'est-ce qu'un fichier SpreadsheetML ?**
-   - Un format de fichier développé par Microsoft pour les feuilles de calcul basées sur XML, prenant en charge l'échange de données entre différents systèmes.
-2. **Puis-je utiliser Aspose.Cells avec d’autres versions de .NET ?**
-   - Oui, il prend en charge plusieurs frameworks .NET ; assurez-vous de la compatibilité avec votre projet.
-3. **Comment gérer efficacement les fichiers SpreadsheetML volumineux ?**
-   - Utilisez des techniques de gestion de la mémoire et traitez les fichiers par morceaux pour optimiser les performances.
-4. **Quelles sont les options de licence pour Aspose.Cells ?**
-   - Vous pouvez opter pour un essai gratuit, une licence temporaire ou acheter une licence commerciale en fonction de vos besoins.
-5. **Où puis-je trouver des ressources supplémentaires pour en savoir plus sur Aspose.Cells ?**
-   - Visite [Documentation Aspose](https://reference.aspose.com/cells/net/) et leur [forum](https://forum.aspose.com/c/cells/9) pour le soutien.
+
+**Qu'est-ce qu'un fichier SpreadsheetML ?**  
+Un format de fichier développé par Microsoft pour les feuilles de calcul basées sur XML, prenant en charge l'échange de données entre différents systèmes.
+
+**Puis-je utiliser Aspose.Cells avec d’autres versions de .NET ?**  
+Oui, il prend en charge plusieurs frameworks .NET ; assurez-vous de la compatibilité avec votre projet.
+
+**Comment gérer efficacement les fichiers SpreadsheetML volumineux ?**  
+Utilisez des techniques de gestion de la mémoire et traitez les fichiers par morceaux pour optimiser les performances.
+
+**Quelles sont les options de licence pour Aspose.Cells ?**  
+Vous pouvez opter pour un essai gratuit, une licence temporaire ou acheter une licence commerciale en fonction de vos besoins.
+
+**Où puis-je trouver des ressources supplémentaires pour en savoir plus sur Aspose.Cells ?**  
+Visite [Documentation Aspose](https://reference.aspose.com/cells/net/) et leur [forum](https://forum.aspose.com/c/cells/9) pour le soutien.
 
 ## Ressources
 - **Documentation**: [Référence Aspose Cells .NET](https://reference.aspose.com/cells/net/)

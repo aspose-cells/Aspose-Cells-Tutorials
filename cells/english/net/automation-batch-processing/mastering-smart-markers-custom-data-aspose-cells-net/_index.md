@@ -177,16 +177,20 @@ You've mastered using smart markers with a custom data source using Aspose.Cells
 
 ## FAQ Section
 
-1. **How do I troubleshoot smart marker errors?**
-   - Check for typos in marker names and ensure all data fields are correctly mapped.
-2. **Can I use other data sources with smart markers?**
-   - Yes, adapt this approach to work with arrays, databases, or web APIs.
-3. **Is there a limit to the number of smart markers per worksheet?**
-   - Practical limits depend on system resources; Aspose.Cells handles large datasets efficiently.
-4. **What if I need to generate reports in PDF format instead of Excel?**
-   - Aspose.Cells supports saving documents in various formats, including PDF. Consult the documentation for conversion options.
-5. **How can I further enhance report customization with Aspose.Cells?**
-   - Explore features like conditional formatting, formulas, and chart integration to enrich your reports.
+**How do I troubleshoot smart marker errors?**  
+Check for typos in marker names and ensure all data fields are correctly mapped.
+
+**Can I use other data sources with smart markers?**  
+Yes, adapt this approach to work with arrays, databases, or web APIs.
+
+**Is there a limit to the number of smart markers per worksheet?**  
+Practical limits depend on system resources; Aspose.Cells handles large datasets efficiently.
+
+**What if I need to generate reports in PDF format instead of Excel?**  
+Aspose.Cells supports saving documents in various formats, including PDF. Consult the documentation for conversion options.
+
+**How can I further enhance report customization with Aspose.Cells?**  
+Explore features like conditional formatting, formulas, and chart integration to enrich your reports.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/cells/net/)

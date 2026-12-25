@@ -145,16 +145,21 @@ Vous avez appris avec succès à restituer des pages séquentielles limitées à
 - Découvrez d’autres fonctionnalités d’Aspose.Cells telles que la manipulation de données et la génération de graphiques.
 
 ## Section FAQ
-1. **Comment rendre des pages non séquentielles ?**
-   - Utiliser plusieurs `ImageOrPrintOptions` configurations et les parcourir pour obtenir un rendu non séquentiel.
-2. **Puis-je utiliser cette méthode avec des fichiers Excel volumineux ?**
-   - Oui, mais assurez-vous que les ressources de votre système sont suffisantes pour gérer efficacement des classeurs plus volumineux.
-3. **Est-il possible de rendre dans des formats autres que PNG ?**
-   - Absolument ! Aspose.Cells prend en charge plusieurs formats d'image, comme JPEG et BMP.
-4. **Que faire si je rencontre une erreur de rendu ?**
-   - Vérifiez les paramètres de mise en page du classeur et assurez-vous qu’ils correspondent à vos options de rendu.
-5. **Comment puis-je optimiser davantage les performances ?**
-   - Expérimentez avec les paramètres de mémoire JVM et envisagez de décomposer les grands classeurs en parties plus petites pour le traitement.
+
+**Comment rendre des pages non séquentielles ?**  
+Utiliser plusieurs `ImageOrPrintOptions` configurations et les parcourir pour obtenir un rendu non séquentiel.
+
+**Puis-je utiliser cette méthode avec des fichiers Excel volumineux ?**  
+Oui, mais assurez-vous que les ressources de votre système sont suffisantes pour gérer efficacement des classeurs plus volumineux.
+
+**Est-il possible de rendre dans des formats autres que PNG ?**  
+Absolument ! Aspose.Cells prend en charge plusieurs formats d'image, comme JPEG et BMP.
+
+**Que faire si je rencontre une erreur de rendu ?**  
+Vérifiez les paramètres de mise en page du classeur et assurez-vous qu’ils correspondent à vos options de rendu.
+
+**Comment puis-je optimiser davantage les performances ?**  
+Expérimentez avec les paramètres de mémoire JVM et envisagez de décomposer les grands classeurs en parties plus petites pour le traitement.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/cells/java/)

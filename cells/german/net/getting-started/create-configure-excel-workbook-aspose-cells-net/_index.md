@@ -132,16 +132,21 @@ Sie haben gelernt, wie Sie mit Aspose.Cells in .NET eine Excel-Arbeitsmappe erst
 - Weitere Funktionen finden Sie in der Aspose.Cells-Dokumentation.
 
 ## FAQ-Bereich
-1. **Wie installiere ich Aspose.Cells in Visual Studio?**
-   - Verwenden Sie die .NET-CLI oder den Paket-Manager wie oben gezeigt.
-2. **Kann ich vorhandene Excel-Dateien ändern?**
-   - Ja, laden Sie eine vorhandene Datei mit `new Workbook("path_to_file.xlsx")`.
-3. **Was sind die Hauptfunktionen von Aspose.Cells für .NET?**
-   - Es ermöglicht das programmgesteuerte Erstellen, Ändern und Speichern von Excel-Tabellen.
-4. **Wie gehe ich effizient mit großen Datensätzen um?**
-   - Verwenden Sie Streams und Batchvorgänge, um die Speichernutzung effektiv zu verwalten.
-5. **Ist die Nutzung von Aspose.Cells kostenlos?**
-   - Eine Testversion ist verfügbar, für die kommerzielle Nutzung ist jedoch eine Lizenz erforderlich.
+
+**Wie installiere ich Aspose.Cells in Visual Studio?**  
+Verwenden Sie die .NET-CLI oder den Paket-Manager wie oben gezeigt.
+
+**Kann ich vorhandene Excel-Dateien ändern?**  
+Ja, laden Sie eine vorhandene Datei mit `new Workbook("path_to_file.xlsx")`.
+
+**Was sind die Hauptfunktionen von Aspose.Cells für .NET?**  
+Es ermöglicht das programmgesteuerte Erstellen, Ändern und Speichern von Excel-Tabellen.
+
+**Wie gehe ich effizient mit großen Datensätzen um?**  
+Verwenden Sie Streams und Batchvorgänge, um die Speichernutzung effektiv zu verwalten.
+
+**Ist die Nutzung von Aspose.Cells kostenlos?**  
+Eine Testversion ist verfügbar, für die kommerzielle Nutzung ist jedoch eine Lizenz erforderlich.
 
 ## Ressourcen
 - [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/)

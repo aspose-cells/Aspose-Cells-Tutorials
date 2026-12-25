@@ -175,16 +175,20 @@ Para explorar más a fondo las características de Aspose.Cells, considere profu
 
 ## Sección de preguntas frecuentes
 
-1. **¿Para qué se utiliza IStreamProvider?**
-   - Se utiliza para gestionar el procesamiento de transmisiones personalizadas durante las exportaciones de archivos, proporcionando control sobre cómo y dónde se escriben los datos.
-2. **¿Cómo instalar Aspose.Cells en un proyecto Maven?**
-   - Agregue el fragmento de dependencia proporcionado anteriormente a su `pom.xml`.
-3. **¿Puedo exportar archivos de Excel a formatos distintos a HTML?**
-   - Sí, Aspose.Cells admite múltiples formatos de archivos como PDF, CSV y más.
-4. **¿Cuáles son los beneficios de utilizar Aspose.Cells para Java?**
-   - Ofrece una amplia funcionalidad, alto rendimiento y facilidad de uso para manejar archivos Excel en aplicaciones Java.
-5. **¿Cómo puedo manejar archivos grandes de Excel de manera eficiente?**
-   - Optimice la implementación de su proveedor de transmisión para administrar el uso de memoria de manera efectiva y considere procesar datos en fragmentos si es necesario.
+**¿Para qué se utiliza IStreamProvider?**  
+Se utiliza para gestionar el procesamiento de transmisiones personalizadas durante las exportaciones de archivos, proporcionando control sobre cómo y dónde se escriben los datos.
+
+**¿Cómo instalar Aspose.Cells en un proyecto Maven?**  
+Agregue el fragmento de dependencia proporcionado anteriormente a su `pom.xml`.
+
+**¿Puedo exportar archivos de Excel a formatos distintos a HTML?**  
+Sí, Aspose.Cells admite múltiples formatos de archivos como PDF, CSV y más.
+
+**¿Cuáles son los beneficios de utilizar Aspose.Cells para Java?**  
+Ofrece una amplia funcionalidad, alto rendimiento y facilidad de uso para manejar archivos Excel en aplicaciones Java.
+
+**¿Cómo puedo manejar archivos grandes de Excel de manera eficiente?**  
+Optimice la implementación de su proveedor de transmisión para administrar el uso de memoria de manera efectiva y considere procesar datos en fragmentos si es necesario.
 
 ## Recursos
 

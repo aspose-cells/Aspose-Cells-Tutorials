@@ -145,16 +145,21 @@ Explore más funciones de Aspose.Cells, como la importación/exportación de dat
 ¡Implemente esta solución en su próximo proyecto y experimente el poder de Aspose.Cells para .NET!
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo actualizo una imagen vinculada existente?**
-   - Cambiar la URL de la imagen usando `AddLinkedPicture` con la nueva dirección.
-2. **¿Puedo vincularme a direcciones web privadas?**
-   - Sí, siempre que su aplicación tenga derechos de acceso.
-3. **¿Cuáles son los problemas comunes al vincular imágenes?**
-   - Las URL incorrectas o las restricciones de red pueden impedir la carga de la imagen.
-4. **¿Cómo afectan las imágenes vinculadas al tamaño del archivo?**
-   - Las imágenes vinculadas no aumentan el tamaño del archivo de Excel ya que no están incrustadas.
-5. **¿Puede Aspose.Cells manejar diferentes formatos de imagen?**
-   - Sí, admite formatos compatibles con la web como JPEG y PNG.
+
+**¿Cómo actualizo una imagen vinculada existente?**  
+Cambiar la URL de la imagen usando `AddLinkedPicture` con la nueva dirección.
+
+**¿Puedo vincularme a direcciones web privadas?**  
+Sí, siempre que su aplicación tenga derechos de acceso.
+
+**¿Cuáles son los problemas comunes al vincular imágenes?**  
+Las URL incorrectas o las restricciones de red pueden impedir la carga de la imagen.
+
+**¿Cómo afectan las imágenes vinculadas al tamaño del archivo?**  
+Las imágenes vinculadas no aumentan el tamaño del archivo de Excel ya que no están incrustadas.
+
+**¿Puede Aspose.Cells manejar diferentes formatos de imagen?**  
+Sí, admite formatos compatibles con la web como JPEG y PNG.
 
 ## Recursos
 - **Documentación:** [Documentación de Aspose.Cells para .NET](https://reference.aspose.com/cells/net/)

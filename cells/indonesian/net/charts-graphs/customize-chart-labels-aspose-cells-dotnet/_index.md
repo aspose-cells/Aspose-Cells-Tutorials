@@ -127,16 +127,21 @@ Anda kini telah menguasai cara menyesuaikan label bagan dalam file Excel menggun
 Langkah selanjutnya? Jelajahi lebih lanjut apa yang ditawarkan Aspose.Cells dengan mempelajari dokumentasinya yang lengkap atau bereksperimen dengan fitur lain seperti jenis bagan dan pemformatan tingkat lanjut.
 
 ## GYIK szekció
-1. **Mire használják az Aspose.Cells for .NET-et?**
-   - Ini adalah pustaka untuk mengotomatiskan tugas Excel dalam aplikasi .NET, termasuk membuat, memodifikasi, dan mengekspor lembar kerja.
-2. **Bisakah saya menyesuaikan bagan selain bagan pai?**
-   - Ya, pendekatan ini dapat diadaptasi untuk jenis diagram batang, garis, dan diagram yang lebih kompleks.
-3. **Bagaimana cara kerja lokalisasi dengan Aspose.Cells?**
-   - Használatával `GlobalizationSettings`Anda dapat menyesuaikan konten berdasarkan pengaturan budaya yang ditentukan oleh pengenal lokal (LCID).
-4. **Mungkinkah menangani file Excel berukuran besar secara efisien?**
-   - Tentu saja, Aspose.Cells mendukung berbagai teknik pengoptimalan untuk menangani kumpulan data besar.
-5. **Apa yang harus saya lakukan jika label grafik tidak berubah seperti yang diharapkan?**
-   - Periksa kembali `GetOtherName` logika metode dan memastikan lokal sistem buku kerja sesuai dengan harapan Anda.
+
+**Mire használják az Aspose.Cells for .NET-et?**  
+Ini adalah pustaka untuk mengotomatiskan tugas Excel dalam aplikasi .NET, termasuk membuat, memodifikasi, dan mengekspor lembar kerja.
+
+**Bisakah saya menyesuaikan bagan selain bagan pai?**  
+Ya, pendekatan ini dapat diadaptasi untuk jenis diagram batang, garis, dan diagram yang lebih kompleks.
+
+**Bagaimana cara kerja lokalisasi dengan Aspose.Cells?**  
+Használatával `GlobalizationSettings`Anda dapat menyesuaikan konten berdasarkan pengaturan budaya yang ditentukan oleh pengenal lokal (LCID).
+
+**Mungkinkah menangani file Excel berukuran besar secara efisien?**  
+Tentu saja, Aspose.Cells mendukung berbagai teknik pengoptimalan untuk menangani kumpulan data besar.
+
+**Apa yang harus saya lakukan jika label grafik tidak berubah seperti yang diharapkan?**  
+Periksa kembali `GetOtherName` logika metode dan memastikan lokal sistem buku kerja sesuai dengan harapan Anda.
 
 ## Erőforrás
 - [Aspose.Cells .NET dokumentáció](https://reference.aspose.com/cells/net/)

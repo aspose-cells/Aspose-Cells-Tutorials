@@ -139,16 +139,20 @@ Opanowałeś już, jak wykrywać i wyróżniać przecinające się zakresy za po
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Cells?**
-   - Biblioteka umożliwiająca programowe zarządzanie plikami Excel w środowiskach .NET.
-2. **Jak zainstalować Aspose.Cells?**
-   - Użyj Menedżera pakietów NuGet lub interfejsu wiersza poleceń .NET, jak pokazano na rysunku.
-3. **Czy ta metoda poradzi sobie z dużymi arkuszami Excela?**
-   - Tak, przy odpowiednim zarządzaniu pamięcią i efektywnym zarządzaniu zakresem.
-4. **Jakie są dostępne opcje stylizacji?**
-   - Dostosuj za pomocą różnych właściwości, takich jak `ForegroundColor`, `PatternType`itd.
-5. **Czy korzystanie z Aspose.Cells jest bezpłatne?**
-   - Dostępna jest wersja próbna. W celu dłuższego korzystania konieczny jest zakup licencji.
+**Czym jest Aspose.Cells?**  
+Biblioteka umożliwiająca programowe zarządzanie plikami Excel w środowiskach .NET.
+
+**Jak zainstalować Aspose.Cells?**  
+Użyj Menedżera pakietów NuGet lub interfejsu wiersza poleceń .NET, jak pokazano na rysunku.
+
+**Czy ta metoda poradzi sobie z dużymi arkuszami Excela?**  
+Tak, przy odpowiednim zarządzaniu pamięcią i efektywnym zarządzaniu zakresem.
+
+**Jakie są dostępne opcje stylizacji?**  
+Dostosuj za pomocą różnych właściwości, takich jak `ForegroundColor`, `PatternType`itd.
+
+**Czy korzystanie z Aspose.Cells jest bezpłatne?**  
+Dostępna jest wersja próbna. W celu dłuższego korzystania konieczny jest zakup licencji.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/)

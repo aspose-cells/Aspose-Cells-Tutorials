@@ -144,20 +144,20 @@ Pronto para experimentar? Implemente esta solução em seus projetos hoje mesmo!
 
 ## Seção de perguntas frequentes
 
-1. **Para que é usado o Aspose.Cells para Java?**
-   - É uma biblioteca para processamento de arquivos do Excel, oferecendo funcionalidades como leitura, gravação e conversão para vários formatos, incluindo HTML.
+**Para que é usado o Aspose.Cells para Java?**  
+É uma biblioteca para processamento de arquivos do Excel, oferecendo funcionalidades como leitura, gravação e conversão para vários formatos, incluindo HTML.
 
-2. **Posso converter várias planilhas de uma só vez?**
-   - Sim, configurando HtmlSaveOptions, você pode gerenciar como cada planilha é exportada para HTML.
+**Posso converter várias planilhas de uma só vez?**  
+Sim, configurando HtmlSaveOptions, você pode gerenciar como cada planilha é exportada para HTML.
 
-3. **Como lidar com arquivos grandes do Excel de forma eficiente?**
-   - Utilize estratégias de gerenciamento de memória e considere o streaming de dados ao lidar com conjuntos de dados extensos.
+**Como lidar com arquivos grandes do Excel de forma eficiente?**  
+Utilize estratégias de gerenciamento de memória e considere o streaming de dados ao lidar com conjuntos de dados extensos.
 
-4. **E se meu processo de conversão falhar?**
-   - Certifique-se de que todos os caminhos de arquivo estejam corretos e verifique se há permissões suficientes. Revise os logs de erros para identificar problemas específicos.
+**E se meu processo de conversão falhar?**  
+Certifique-se de que todos os caminhos de arquivo estejam corretos e verifique se há permissões suficientes. Revise os logs de erros para identificar problemas específicos.
 
-5. **Existe uma maneira de estilizar a saída HTML?**
-   - Sim, use CSS em seus arquivos HTML ou manipule HtmlSaveOptions para ter mais controle sobre a aparência.
+**Existe uma maneira de estilizar a saída HTML?**  
+Sim, use CSS em seus arquivos HTML ou manipule HtmlSaveOptions para ter mais controle sobre a aparência.
 
 ## Recursos
 

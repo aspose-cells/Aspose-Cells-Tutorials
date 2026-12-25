@@ -120,16 +120,21 @@ Seguindo este tutorial, você aprendeu a configurar e usar o Aspose.Cells Java p
 - Explore outros recursos do Aspose.Cells, como formatação ou manipulação de gráficos.
 
 ## Seção de perguntas frequentes
-1. **O que é um retorno de chamada de aviso em Aspose.Cells?**
-   - É um mecanismo para capturar e manipular avisos que ocorrem durante o carregamento de um arquivo do Excel.
-2. **Posso usar o Aspose.Cells para Java sem comprar uma licença imediatamente?**
-   - Sim, você pode começar com um teste gratuito.
-3. **Como configuro opções de carga no meu projeto?**
-   - Usar `LoadOptions` e defina as configurações desejadas antes de carregar uma pasta de trabalho.
-4. **Quais são alguns avisos comuns capturados pelo retorno de chamada de aviso?**
-   - Nomes definidos duplicados, formatos de dados incorretos, etc.
-5. **O Aspose.Cells é compatível com todos os IDEs Java?**
-   - Sim, ele se integra perfeitamente com a maioria dos ambientes de desenvolvimento Java populares, como IntelliJ IDEA e Eclipse.
+
+**O que é um retorno de chamada de aviso em Aspose.Cells?**  
+É um mecanismo para capturar e manipular avisos que ocorrem durante o carregamento de um arquivo do Excel.
+
+**Posso usar o Aspose.Cells para Java sem comprar uma licença imediatamente?**  
+Sim, você pode começar com um teste gratuito.
+
+**Como configuro opções de carga no meu projeto?**  
+Usar `LoadOptions` e defina as configurações desejadas antes de carregar uma pasta de trabalho.
+
+**Quais são alguns avisos comuns capturados pelo retorno de chamada de aviso?**  
+Nomes definidos duplicados, formatos de dados incorretos, etc.
+
+**O Aspose.Cells é compatível com todos os IDEs Java?**  
+Sim, ele se integra perfeitamente com a maioria dos ambientes de desenvolvimento Java populares, como IntelliJ IDEA e Eclipse.
 
 ## Recursos
 - **Documentação**: [Referência do Aspose.Cells para Java](https://reference.aspose.com/cells/java/)

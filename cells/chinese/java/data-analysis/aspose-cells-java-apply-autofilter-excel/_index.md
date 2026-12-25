@@ -131,16 +131,21 @@ try {
 **后续步骤**：探索图表和数据透视表等更多功能，丰富您的应用程序。接下来尝试实现更多功能！
 
 ## 常见问题解答部分
-1. **什么是 Aspose.Cells for Java？**
-   - 一个强大的库，用于在 Java 中处理 Excel 文件，支持文件创建、编辑和转换。
-2. **如何使用 Aspose.Cells 高效处理大型数据集？**
-   - 使用内存管理实践，例如及时关闭工作簿并在必要时分块处理数据。
-3. **我可以同时在多个列上应用过滤器吗？**
-   - 是的，通过指定索引为几列设置自动过滤器。
-4. **有什么区别 `matchBlanks` 以及其他类型的过滤器？**
-   - `matchBlanks` 针对非空白单元格，而其他方法则侧重于特定值或条件。
-5. **在哪里可以找到更多 Aspose.Cells 使用示例？**
-   - 访问 [Aspose 文档](https://reference.aspose.com/cells/java/) 以获得详细的指南和代码示例。
+
+**什么是 Aspose.Cells for Java？**  
+一个强大的库，用于在 Java 中处理 Excel 文件，支持文件创建、编辑和转换。
+
+**如何使用 Aspose.Cells 高效处理大型数据集？**  
+使用内存管理实践，例如及时关闭工作簿并在必要时分块处理数据。
+
+**我可以同时在多个列上应用过滤器吗？**  
+是的，通过指定索引为几列设置自动过滤器。
+
+**有什么区别 `matchBlanks` 以及其他类型的过滤器？**  
+`matchBlanks` 针对非空白单元格，而其他方法则侧重于特定值或条件。
+
+**在哪里可以找到更多 Aspose.Cells 使用示例？**  
+访问 [Aspose 文档](https://reference.aspose.com/cells/java/) 以获得详细的指南和代码示例。
 
 ## 资源
 - **文档**：探索丰富的指南 [Aspose 文档](https://reference。aspose.com/cells/java/).

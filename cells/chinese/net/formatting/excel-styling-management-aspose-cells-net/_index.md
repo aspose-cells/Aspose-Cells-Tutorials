@@ -139,20 +139,20 @@ workbook.save(outputDir + "/book1.out.xlsx");
 
 ## 常见问题解答部分
 
-1. **什么是 Aspose.Cells for .NET？**
-   - .NET 中用于操作 Excel 文件的强大库，允许您以编程方式创建和修改 Excel 文件。
+**什么是 Aspose.Cells for .NET？**  
+.NET 中用于操作 Excel 文件的强大库，允许您以编程方式创建和修改 Excel 文件。
 
-2. **如何使用 NuGet 安装 Aspose.Cells？**
-   - 使用 `dotnet add package Aspose.Cells` 或者 `PM> NuGet\Install-Package Aspose。Cells`.
+**如何使用 NuGet 安装 Aspose.Cells？**  
+使用 `dotnet add package Aspose.Cells` 或者 `PM> NuGet\Install-Package Aspose。Cells`.
 
-3. **我可以使用 Aspose.Cells 将多种样式应用于单个单元格吗？**
-   - 是的，您可以应用各种格式选项来增强您的 Excel 文件。
+**我可以使用 Aspose.Cells 将多种样式应用于单个单元格吗？**  
+是的，您可以应用各种格式选项来增强您的 Excel 文件。
 
-4. **目录创建失败怎么办？**
-   - 检查权限并确保路径正确。在代码中妥善处理异常。
+**目录创建失败怎么办？**  
+检查权限并确保路径正确。在代码中妥善处理异常。
 
-5. **在哪里可以找到有关使用 Aspose.Cells for .NET 的更多资源？**
-   - 访问 [Aspose 文档](https://reference.aspose.com/cells/net/) 以获得全面的指南和示例。
+**在哪里可以找到有关使用 Aspose.Cells for .NET 的更多资源？**  
+访问 [Aspose 文档](https://reference.aspose.com/cells/net/) 以获得全面的指南和示例。
 
 ## 资源
 - **文档：** 探索详细的 API 参考 [Aspose 文档](https://reference。aspose.com/cells/net/).

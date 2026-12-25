@@ -136,20 +136,21 @@ Abbiamo esplorato come copiare immagini tra fogli di lavoro Excel utilizzando As
 Pronti a provarla? Implementate questa soluzione nel vostro prossimo progetto e scoprite come semplifica il vostro flusso di lavoro!
 
 ## Sezione FAQ
-1. **Come posso gestire più immagini contemporaneamente?**
-   - Iterare su `Pictures` raccolta di un foglio di lavoro per gestire ciascuna immagine singolarmente.
 
-2. **Cosa succede se la mia immagine sorgente non viene trovata?**
-   - Assicurati che il foglio di lavoro e l'indice specificati siano presenti nella tua cartella di lavoro.
+**Come posso gestire più immagini contemporaneamente?**  
+Iterare su `Pictures` raccolta di un foglio di lavoro per gestire ciascuna immagine singolarmente.
 
-3. **Questo metodo può funzionare con i progetti .NET Core?**
-   - Sì, Aspose.Cells per .NET supporta sia .NET Framework che .NET Core/5+.
+**Cosa succede se la mia immagine sorgente non viene trovata?**  
+Assicurati che il foglio di lavoro e l'indice specificati siano presenti nella tua cartella di lavoro.
 
-4. **È possibile copiare le immagini senza ridimensionarle?**
-   - Impostato `WidthScale` E `HeightScale` parametri al 100% se si desidera che le dimensioni dell'immagine rimangano invariate.
+**Questo metodo può funzionare con i progetti .NET Core?**  
+Sì, Aspose.Cells per .NET supporta sia .NET Framework che .NET Core/5+.
 
-5. **Come posso integrare questa funzionalità con altri sistemi?**
-   - Aspose.Cells può essere utilizzato insieme ad API o database per automatizzare attività Excel basate sui dati.
+**È possibile copiare le immagini senza ridimensionarle?**  
+Impostato `WidthScale` E `HeightScale` parametri al 100% se si desidera che le dimensioni dell'immagine rimangano invariate.
+
+**Come posso integrare questa funzionalità con altri sistemi?**  
+Aspose.Cells può essere utilizzato insieme ad API o database per automatizzare attività Excel basate sui dati.
 
 ## Risorse
 - [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/net/)

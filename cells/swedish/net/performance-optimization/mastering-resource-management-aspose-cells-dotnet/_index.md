@@ -123,16 +123,20 @@ Utforska ytterligare funktioner i Aspose.Cells genom att fördjupa dig i dess om
 
 ## FAQ-sektion
 
-1. **Vad är skillnaden mellan Dispose- och 'using'-satser?**
-   - `Dispose` frigör resurser manuellt, medan 'användning' hanterar avyttring automatiskt när omfånget slutar.
-2. **Kan jag använda Aspose.Cells utan licens?**
-   - Ja, men med begränsningar. Överväg att skaffa en gratis provperiod eller en tillfällig licens för fullständig åtkomst.
-3. **Hur påverkar resurshantering prestandan?**
-   - Korrekt hantering förhindrar minnesläckor och säkerställer att applikationer körs effektivt och smidigt.
-4. **Vilka är de vanligaste problemen vid hantering av resurser i Aspose.Cells?**
-   - Att glömma att kassera objekt manuellt kan leda till minnesläckor; att använda 'using'-satser minskar denna risk.
-5. **Var kan jag hitta fler exempel på användning av Aspose.Cells?**
-   - Den officiella dokumentationen och GitHub-arkiverna tillhandahåller ett flertal kodexempel och användningsfall.
+**Vad är skillnaden mellan Dispose- och 'using'-satser?**  
+`Dispose` frigör resurser manuellt, medan 'användning' hanterar avyttring automatiskt när omfånget slutar.
+
+**Kan jag använda Aspose.Cells utan licens?**  
+Ja, men med begränsningar. Överväg att skaffa en gratis provperiod eller en tillfällig licens för fullständig åtkomst.
+
+**Hur påverkar resurshantering prestandan?**  
+Korrekt hantering förhindrar minnesläckor och säkerställer att applikationer körs effektivt och smidigt.
+
+**Vilka är de vanligaste problemen vid hantering av resurser i Aspose.Cells?**  
+Att glömma att kassera objekt manuellt kan leda till minnesläckor; att använda 'using'-satser minskar denna risk.
+
+**Var kan jag hitta fler exempel på användning av Aspose.Cells?**  
+Den officiella dokumentationen och GitHub-arkiverna tillhandahåller ett flertal kodexempel och användningsfall.
 
 ## Resurser
 - [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/)

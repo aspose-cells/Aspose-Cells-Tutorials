@@ -115,16 +115,20 @@ Tudásod bővítéséhez fedezd fel az Aspose.Cells által kínált további fun
 
 ## GYIK szekció
 
-1. **Hogyan kezdjem el az Aspose.Cells használatát?**
-   - Kezdd a könyvtár letöltésével és a Maven vagy a Gradle használatával való integrálásával a Java projektedbe.
-2. **Korlátozhatom az oldalakat nem egymást követő tartományokra?**
-   - Igen, beállíthat konkrét oldalindexeket ennek eléréséhez.
-3. **Mi van, ha a PDF-em továbbra is tartalmazza az összes oldalt?**
-   - Ellenőrizze kétszer a `PdfSaveOptions` konfiguráció a helyes index- és darabszámbeállításokhoz.
-4. **Van mód a PDF megtekintésére mentés előtt?**
-   - Szükséged lehet további könyvtárakra vagy eszközökre az előnézetek megtekintéséhez, mivel az Aspose.Cells a fájlok létrehozására és kezelésére összpontosít.
-5. **Hogyan kezelhetem az Aspose.Cells licencelési problémáit?**
-   - Használd az ingyenes próbaidőszakot a kezdeti teszteléshez, majd szükség esetén igényelj ideiglenes licencet a vásárlás előtt.
+**Hogyan kezdjem el az Aspose.Cells használatát?**  
+Kezdd a könyvtár letöltésével és a Maven vagy a Gradle használatával való integrálásával a Java projektedbe.
+
+**Korlátozhatom az oldalakat nem egymást követő tartományokra?**  
+Igen, beállíthat konkrét oldalindexeket ennek eléréséhez.
+
+**Mi van, ha a PDF-em továbbra is tartalmazza az összes oldalt?**  
+Ellenőrizze kétszer a `PdfSaveOptions` konfiguráció a helyes index- és darabszámbeállításokhoz.
+
+**Van mód a PDF megtekintésére mentés előtt?**  
+Szükséged lehet további könyvtárakra vagy eszközökre az előnézetek megtekintéséhez, mivel az Aspose.Cells a fájlok létrehozására és kezelésére összpontosít.
+
+**Hogyan kezelhetem az Aspose.Cells licencelési problémáit?**  
+Használd az ingyenes próbaidőszakot a kezdeti teszteléshez, majd szükség esetén igényelj ideiglenes licencet a vásárlás előtt.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells Java dokumentáció](https://reference.aspose.com/cells/java/)

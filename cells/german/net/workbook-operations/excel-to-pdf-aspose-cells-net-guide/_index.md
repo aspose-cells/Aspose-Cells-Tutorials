@@ -148,16 +148,21 @@ Sie haben nun gelernt, wie Sie die Erstellung von Excel-Arbeitsmappen und die Ko
 Entdecken Sie erweiterte Funktionen wie Zellenstil oder Datentypverwaltung in Aspose.Cells, um Ihre Projekte weiter zu bereichern.
 
 ## FAQ-Bereich
-1. **Wie behandle ich Ausnahmen in Aspose.Cells?**
-   - Verwenden Sie Try-Catch-Blöcke um Operationen, die `CellsException`, beispielsweise das Speichern von Dateien.
-2. **Kann ich jede Aufgabe in Aspose.Cells unterbrechen?**
-   - Ja, die Verwendung der InterruptMonitor-Funktion ermöglicht die effektive Verwaltung lang andauernder Aufgaben.
-3. **Welche Probleme treten häufig bei der Konvertierung in PDFs auf?**
-   - Zu den Problemen können falsche Pfade oder unzureichende Berechtigungen zum Schreiben von Dateien gehören.
-4. **Wie kann ich die Konvertierungsleistung verbessern?**
-   - Optimieren Sie die Datenstrukturen von Arbeitsmappen und verwenden Sie effiziente Threading-Verfahren.
-5. **Ist Aspose.Cells mit allen .NET-Umgebungen kompatibel?**
-   - Ja, aber stellen Sie sicher, dass Ihre Umgebung die erforderlichen Bibliotheken und Abhängigkeiten unterstützt.
+
+**Wie behandle ich Ausnahmen in Aspose.Cells?**  
+Verwenden Sie Try-Catch-Blöcke um Operationen, die `CellsException`, beispielsweise das Speichern von Dateien.
+
+**Kann ich jede Aufgabe in Aspose.Cells unterbrechen?**  
+Ja, die Verwendung der InterruptMonitor-Funktion ermöglicht die effektive Verwaltung lang andauernder Aufgaben.
+
+**Welche Probleme treten häufig bei der Konvertierung in PDFs auf?**  
+Zu den Problemen können falsche Pfade oder unzureichende Berechtigungen zum Schreiben von Dateien gehören.
+
+**Wie kann ich die Konvertierungsleistung verbessern?**  
+Optimieren Sie die Datenstrukturen von Arbeitsmappen und verwenden Sie effiziente Threading-Verfahren.
+
+**Ist Aspose.Cells mit allen .NET-Umgebungen kompatibel?**  
+Ja, aber stellen Sie sicher, dass Ihre Umgebung die erforderlichen Bibliotheken und Abhängigkeiten unterstützt.
 
 ## Ressourcen
 - [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/)

@@ -175,16 +175,20 @@ Ahora puede agrupar filas y columnas, así como configurar las opciones de resum
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo instalo Aspose.Cells para Java?**
-   - Utilice Maven o Gradle para agregar la dependencia como se muestra en la sección de configuración anterior.
-2. **¿Puedo utilizar Aspose.Cells sin una licencia?**
-   - Sí, pero con limitaciones. Obtenga una licencia temporal para tener acceso completo.
-3. **¿Qué pasa si mis filas/columnas agrupadas no aparecen ocultas de forma predeterminada?**
-   - Asegúrese de que `hidden` El parámetro se establece en verdadero cuando se llama `groupRows()` o `groupColumns()`.
-4. **¿Cómo puedo manejar archivos grandes de Excel de manera eficiente?**
-   - Utilice transmisiones y optimice su código para el uso de memoria como se detalla en la sección de rendimiento.
-5. **¿Dónde puedo encontrar ayuda si tengo problemas?**
-   - Visita Aspose's [foro de soporte](https://forum.aspose.com/c/cells/9) para recibir ayuda de su comunidad y de expertos.
+**¿Cómo instalo Aspose.Cells para Java?**  
+Utilice Maven o Gradle para agregar la dependencia como se muestra en la sección de configuración anterior.
+
+**¿Puedo utilizar Aspose.Cells sin una licencia?**  
+Sí, pero con limitaciones. Obtenga una licencia temporal para tener acceso completo.
+
+**¿Qué pasa si mis filas/columnas agrupadas no aparecen ocultas de forma predeterminada?**  
+Asegúrese de que `hidden` El parámetro se establece en verdadero cuando se llama `groupRows()` o `groupColumns()`.
+
+**¿Cómo puedo manejar archivos grandes de Excel de manera eficiente?**  
+Utilice transmisiones y optimice su código para el uso de memoria como se detalla en la sección de rendimiento.
+
+**¿Dónde puedo encontrar ayuda si tengo problemas?**  
+Visita Aspose's [foro de soporte](https://forum.aspose.com/c/cells/9) para recibir ayuda de su comunidad y de expertos.
 
 ## Recursos
 - **Documentación**: [Documentación de Java de Aspose.Cells](https://reference.aspose.com/cells/java/)

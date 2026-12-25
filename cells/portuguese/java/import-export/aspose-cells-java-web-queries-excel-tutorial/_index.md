@@ -147,20 +147,20 @@ Pronto para se aprofundar? Implemente esta solução no seu próximo projeto!
 
 ## Seção de perguntas frequentes
 
-1. **Para que é usado o Aspose.Cells para Java?**
-   - É uma biblioteca para manipular arquivos do Excel programaticamente, ideal para processamento de dados e automação.
+**Para que é usado o Aspose.Cells para Java?**  
+É uma biblioteca para manipular arquivos do Excel programaticamente, ideal para processamento de dados e automação.
 
-2. **Como lidar com múltiplas conexões externas?**
-   - Iterar através do `getDataConnections()` matriz para gerenciar cada conexão individualmente.
+**Como lidar com múltiplas conexões externas?**  
+Iterar através do `getDataConnections()` matriz para gerenciar cada conexão individualmente.
 
-3. **Posso acessar conexões de consulta que não sejam da web?**
-   - Sim, lance-os para seus tipos específicos, semelhantes a `WebQueryConnection`.
+**Posso acessar conexões de consulta que não sejam da web?**  
+Sim, lance-os para seus tipos específicos, semelhantes a `WebQueryConnection`.
 
-4. **E se minha pasta de trabalho não tiver conexões externas?**
-   - O código retornará uma matriz vazia; certifique-se de que seu arquivo Excel esteja configurado corretamente.
+**E se minha pasta de trabalho não tiver conexões externas?**  
+O código retornará uma matriz vazia; certifique-se de que seu arquivo Excel esteja configurado corretamente.
 
-5. **Como gerenciar pastas de trabalho grandes com eficiência?**
-   - Otimize o ambiente Java e processe os dados em blocos para melhorar o desempenho.
+**Como gerenciar pastas de trabalho grandes com eficiência?**  
+Otimize o ambiente Java e processe os dados em blocos para melhorar o desempenho.
 
 ## Recursos
 

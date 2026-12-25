@@ -135,16 +135,21 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách tải sổ l�
 Sẵn sàng áp dụng kiến thức mới học được vào thực tế? Hãy tìm hiểu sâu hơn về Aspose.Cells và xem cách nó có thể biến đổi khả năng xử lý Excel của bạn!
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Cells dành cho .NET là gì?**
-   - Một thư viện mạnh mẽ cho phép các nhà phát triển làm việc với các tệp Excel theo chương trình mà không cần cài đặt Microsoft Office.
-2. **Làm thế nào để áp dụng giấy phép tạm thời cho dự án của tôi?**
-   - Thực hiện theo các hướng dẫn trên [Trang web Aspose](https://purchase.aspose.com/temporary-license/) để xin và nộp hồ sơ cấp giấy phép tạm thời.
-3. **Aspose.Cells có thể hoạt động hiệu quả với các tệp Excel lớn không?**
-   - Có, nó được thiết kế để có hiệu suất cao, nhưng hãy luôn đảm bảo bạn quản lý bộ nhớ hiệu quả bằng cách loại bỏ các đối tượng khi không cần thiết.
-4. **Lợi ích chính của việc sử dụng thuộc tính PageSetup trong Aspose.Cells là gì?**
-   - Chúng cho phép kiểm soát chính xác cách tài liệu hiển thị khi in hoặc xem trên màn hình, rất lý tưởng cho các báo cáo và bài thuyết trình chuyên nghiệp.
-5. **Làm thế nào tôi có thể tối ưu hóa việc sử dụng tài nguyên khi làm việc với Aspose.Cells?**
-   - Sử dụng các kỹ thuật quản lý bộ nhớ, chỉ tải các sổ làm việc cần thiết và truy cập các thuộc tính một cách chiến lược để giảm thiểu chi phí.
+
+**Aspose.Cells dành cho .NET là gì?**  
+Một thư viện mạnh mẽ cho phép các nhà phát triển làm việc với các tệp Excel theo chương trình mà không cần cài đặt Microsoft Office.
+
+**Làm thế nào để áp dụng giấy phép tạm thời cho dự án của tôi?**  
+Thực hiện theo các hướng dẫn trên [Trang web Aspose](https://purchase.aspose.com/temporary-license/) để xin và nộp hồ sơ cấp giấy phép tạm thời.
+
+**Aspose.Cells có thể hoạt động hiệu quả với các tệp Excel lớn không?**  
+Có, nó được thiết kế để có hiệu suất cao, nhưng hãy luôn đảm bảo bạn quản lý bộ nhớ hiệu quả bằng cách loại bỏ các đối tượng khi không cần thiết.
+
+**Lợi ích chính của việc sử dụng thuộc tính PageSetup trong Aspose.Cells là gì?**  
+Chúng cho phép kiểm soát chính xác cách tài liệu hiển thị khi in hoặc xem trên màn hình, rất lý tưởng cho các báo cáo và bài thuyết trình chuyên nghiệp.
+
+**Làm thế nào tôi có thể tối ưu hóa việc sử dụng tài nguyên khi làm việc với Aspose.Cells?**  
+Sử dụng các kỹ thuật quản lý bộ nhớ, chỉ tải các sổ làm việc cần thiết và truy cập các thuộc tính một cách chiến lược để giảm thiểu chi phí.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/)

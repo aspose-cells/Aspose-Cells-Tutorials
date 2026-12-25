@@ -175,16 +175,21 @@ Bu eğitim, Excel çalışma kitaplarını yönetmenin ve Aspose.Cells for Java 
 Daha fazla keşif için, Aspose.Cells'de grafik düzenleme veya özel stiller gibi daha gelişmiş özelliklere dalmayı düşünün. Bir sonraki adımı atmaya hazır mısınız? Bu teknikleri bugün projelerinize uygulayın!
 
 ## SSS Bölümü
-1. **Gradle ile Java için Aspose.Cells'i nasıl kurarım?**
-   - Katmak `implementation 'com.aspose:aspose-cells:25.3'` senin içinde `build.gradle`.
-2. **Lisans olmadan Aspose.Cells'i kullanabilir miyim?**
-   - Evet, ancak çıktının değerlendirme sınırlamaları olacaktır. Sınırsız işlevsellik için geçici veya tam lisans edinin.
-3. **Büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**
-   - Verileri daha küçük parçalara ayırın ve bellek kullanımını etkili bir şekilde yönetmek için Java'nın çöp toplama özelliğinden yararlanın.
-4. **Çalışma sayfalarını yönetmek için en iyi uygulamalar nelerdir?**
-   - Okunabilirliği ve erişilebilirliği artırmak için anlamlı isimler kullanın ve sayfalarınızı mantıksal olarak düzenleyin.
-5. **Sadece belirli sayfaları PDF olarak dışarı aktarmak mümkün müdür?**
-   - Evet, yapılandır `PdfSaveOptions` çalışma kitabınızın belirli bölümlerine yönlendiren sayfa aralıklarını veya yer imlerini belirtmek için.
+
+**Gradle ile Java için Aspose.Cells'i nasıl kurarım?**  
+Katmak `implementation 'com.aspose:aspose-cells:25.3'` senin içinde `build.gradle`.
+
+**Lisans olmadan Aspose.Cells'i kullanabilir miyim?**  
+Evet, ancak çıktının değerlendirme sınırlamaları olacaktır. Sınırsız işlevsellik için geçici veya tam lisans edinin.
+
+**Büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**  
+Verileri daha küçük parçalara ayırın ve bellek kullanımını etkili bir şekilde yönetmek için Java'nın çöp toplama özelliğinden yararlanın.
+
+**Çalışma sayfalarını yönetmek için en iyi uygulamalar nelerdir?**  
+Okunabilirliği ve erişilebilirliği artırmak için anlamlı isimler kullanın ve sayfalarınızı mantıksal olarak düzenleyin.
+
+**Sadece belirli sayfaları PDF olarak dışarı aktarmak mümkün müdür?**  
+Evet, yapılandır `PdfSaveOptions` çalışma kitabınızın belirli bölümlerine yönlendiren sayfa aralıklarını veya yer imlerini belirtmek için.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/java/)

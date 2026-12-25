@@ -195,20 +195,20 @@ Je zou nu een goed begrip moeten hebben van hoe je Excel-werkmappen kunt maken e
 
 ## FAQ-sectie
 
-1. **Hoe ga ik aan de slag met Aspose.Cells voor Java?**
-   - Begin met het toevoegen van de bibliotheek aan uw project via Maven of Gradle en verken de [Aspose-documentatie](https://reference.aspose.com/cells/java/).
+**Hoe ga ik aan de slag met Aspose.Cells voor Java?**  
+Begin met het toevoegen van de bibliotheek aan uw project via Maven of Gradle en verken de [Aspose-documentatie](https://reference.aspose.com/cells/java/).
 
-2. **Kan ik Aspose.Cells in een commerciële toepassing gebruiken?**
-   - Ja, maar voor langdurig gebruik moet u een licentie aanschaffen.
+**Kan ik Aspose.Cells in een commerciële toepassing gebruiken?**  
+Ja, maar voor langdurig gebruik moet u een licentie aanschaffen.
 
-3. **Wat zijn enkele veelvoorkomende problemen bij het gebruik van Aspose.Cells?**
-   - Veelvoorkomende problemen zijn onder andere onjuiste bibliotheekversies of onjuiste initialisatie. Zorg ervoor dat uw configuratie voldoet aan de documentatierichtlijnen.
+**Wat zijn enkele veelvoorkomende problemen bij het gebruik van Aspose.Cells?**  
+Veelvoorkomende problemen zijn onder andere onjuiste bibliotheekversies of onjuiste initialisatie. Zorg ervoor dat uw configuratie voldoet aan de documentatierichtlijnen.
 
-4. **Hoe kan ik de prestaties van grote Excel-bestanden optimaliseren?**
-   - Maak gebruik van streaming API's en beheer het geheugen door objecten op de juiste manier te verwijderen.
+**Hoe kan ik de prestaties van grote Excel-bestanden optimaliseren?**  
+Maak gebruik van streaming API's en beheer het geheugen door objecten op de juiste manier te verwijderen.
 
-5. **Is er ondersteuning beschikbaar voor het oplossen van problemen?**
-   - Aspose biedt een [ondersteuningsforum](https://forum.aspose.com/c/cells/9) waar u vragen kunt stellen en hulp kunt krijgen van de community en ontwikkelaars.
+**Is er ondersteuning beschikbaar voor het oplossen van problemen?**  
+Aspose biedt een [ondersteuningsforum](https://forum.aspose.com/c/cells/9) waar u vragen kunt stellen en hulp kunt krijgen van de community en ontwikkelaars.
 
 ## Bronnen
 - [Aspose.Cells-documentatie](https://reference.aspose.com/cells/java/)

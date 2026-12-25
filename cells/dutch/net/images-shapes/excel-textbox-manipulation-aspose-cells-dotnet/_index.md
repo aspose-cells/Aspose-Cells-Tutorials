@@ -124,16 +124,21 @@ Deze gids heeft u door het laden van een Excel-werkmap, het openen van werkblade
 Ontdek de verdere functionaliteiten die Aspose.Cells biedt, zoals grafiekmanipulatie of geavanceerde mogelijkheden voor gegevensanalyse.
 
 ## FAQ-sectie
-1. **Hoe ga ik om met fouten bij het laden van een Excel-bestand?**
-   - Gebruik try-catch-blokken om uitzonderingen te beheren zoals `FileLoadException`.
-2. **Kan ik ook andere objecten dan tekstvakken wijzigen?**
-   - Ja, Aspose.Cells ondersteunt een breed scala aan manipulaties voor vormen, grafieken en meer.
-3. **Is het mogelijk om met beveiligde Excel-bestanden te werken?**
-   - Ja, u kunt beveiligde werkbladen of werkmappen ontgrendelen met behulp van Aspose.Cells-methoden.
-4. **Wat moet ik doen als mijn applicatie geen geheugen meer heeft?**
-   - Optimaliseer uw code door objecten op de juiste manier te verwijderen en bronnen efficiënt te beheren.
-5. **Hoe integreer ik Aspose.Cells met andere systemen?**
-   - Gebruik de uitgebreide API van Aspose om Excel-gegevens te verbinden met databases, webservices of andere toepassingen.
+
+**Hoe ga ik om met fouten bij het laden van een Excel-bestand?**  
+Gebruik try-catch-blokken om uitzonderingen te beheren zoals `FileLoadException`.
+
+**Kan ik ook andere objecten dan tekstvakken wijzigen?**  
+Ja, Aspose.Cells ondersteunt een breed scala aan manipulaties voor vormen, grafieken en meer.
+
+**Is het mogelijk om met beveiligde Excel-bestanden te werken?**  
+Ja, u kunt beveiligde werkbladen of werkmappen ontgrendelen met behulp van Aspose.Cells-methoden.
+
+**Wat moet ik doen als mijn applicatie geen geheugen meer heeft?**  
+Optimaliseer uw code door objecten op de juiste manier te verwijderen en bronnen efficiënt te beheren.
+
+**Hoe integreer ik Aspose.Cells met andere systemen?**  
+Gebruik de uitgebreide API van Aspose om Excel-gegevens te verbinden met databases, webservices of andere toepassingen.
 
 ## Bronnen
 - [Aspose.Cells voor .NET-documentatie](https://reference.aspose.com/cells/net/)

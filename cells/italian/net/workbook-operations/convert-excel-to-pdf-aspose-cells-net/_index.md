@@ -156,20 +156,21 @@ Questo tutorial ti ha guidato nella creazione e nello stile di cartelle di lavor
 **invito all'azione**: Applica queste tecniche nel tuo prossimo progetto per vedere la differenza che fanno!
 
 ## Sezione FAQ
-1. **Come faccio a gestire i font mancanti durante la conversione in PDF?**
-   - Assicurati che i font richiesti siano installati sul tuo sistema e, se necessario, utilizza le impostazioni di sostituzione dei font.
-  
-2. **Posso convertire più cartelle di lavoro contemporaneamente?**
-   - Sì, è possibile scorrere una raccolta di percorsi di cartelle di lavoro e applicare la stessa logica di conversione per l'elaborazione batch.
 
-3. **A cosa serve il trattino unificatore nelle celle di Excel?**
-   - Un trattino unificatore impedisce che le interruzioni di riga si verifichino in quel punto del testo, il che è utile per preservare l'integrità dei dati durante le conversioni.
+**Come faccio a gestire i font mancanti durante la conversione in PDF?**  
+Assicurati che i font richiesti siano installati sul tuo sistema e, se necessario, utilizza le impostazioni di sostituzione dei font.
 
-4. **Come posso ottenere una licenza temporanea di Aspose.Cells?**
-   - Richiedi una licenza temporanea tramite il loro [portale di acquisto](https://purchase.aspose.com/temporary-license/).
+**Posso convertire più cartelle di lavoro contemporaneamente?**  
+Sì, è possibile scorrere una raccolta di percorsi di cartelle di lavoro e applicare la stessa logica di conversione per l'elaborazione batch.
 
-5. **Quali sono i vantaggi dell'utilizzo di PdfSaveOptions con Aspose.Cells?**
-   - Permette di personalizzare il salvataggio dei documenti, incluse le opzioni di sostituzione dei font e di rendering.
+**A cosa serve il trattino unificatore nelle celle di Excel?**  
+Un trattino unificatore impedisce che le interruzioni di riga si verifichino in quel punto del testo, il che è utile per preservare l'integrità dei dati durante le conversioni.
+
+**Come posso ottenere una licenza temporanea di Aspose.Cells?**  
+Richiedi una licenza temporanea tramite il loro [portale di acquisto](https://purchase.aspose.com/temporary-license/).
+
+**Quali sono i vantaggi dell'utilizzo di PdfSaveOptions con Aspose.Cells?**  
+Permette di personalizzare il salvataggio dei documenti, incluse le opzioni di sostituzione dei font e di rendering.
 
 ## Risorse
 - **Documentazione**: Esplora le guide dettagliate sull'utilizzo su [Documentazione di Aspose](https://docs.aspose.com/cells/net/)

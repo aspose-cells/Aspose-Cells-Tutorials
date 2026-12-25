@@ -166,16 +166,20 @@ Dengan menguasai pengelompokan baris dan kolom di Aspose.Cells, Anda dapat menin
 
 ## GYIK szekció
 
-1. **Bagaimana cara menangani pengecualian saat menggunakan FileStream?**
-   - Gunakan blok try-catch di sekitar operasi file untuk mengelola pengecualian dengan baik.
-2. **Bisakah saya mengelompokkan baris dan kolom dalam satu operasi?**
-   - Ya, tetapi seringkali lebih jelas untuk melakukan tindakan ini secara terpisah agar mudah dibaca.
-3. **Bagaimana jika berkas saya terlalu besar untuk dibuka dengan cepat?**
-   - Pertimbangkan untuk menggunakan opsi pemuatan streaming Aspose.Cells untuk menangani file besar secara lebih efisien.
-4. **Bagaimana cara mengembalikan baris/kolom tersembunyi?** 
-   - Használat `wvagyksheet.Cells.UngroupRows` or `worksheet.Cells.UngroupColumns`.
-5. **Apa persyaratan perizinan untuk penggunaan komersial?**
-   - Aplikasi komersial memerlukan lisensi yang dibeli; lihat [Aspose vásárlás](https://purchase.aspose.com/buy).
+**Bagaimana cara menangani pengecualian saat menggunakan FileStream?**  
+Gunakan blok try-catch di sekitar operasi file untuk mengelola pengecualian dengan baik.
+
+**Bisakah saya mengelompokkan baris dan kolom dalam satu operasi?**  
+Ya, tetapi seringkali lebih jelas untuk melakukan tindakan ini secara terpisah agar mudah dibaca.
+
+**Bagaimana jika berkas saya terlalu besar untuk dibuka dengan cepat?**  
+Pertimbangkan untuk menggunakan opsi pemuatan streaming Aspose.Cells untuk menangani file besar secara lebih efisien.
+
+**Bagaimana cara mengembalikan baris/kolom tersembunyi?**  
+Használat `wvagyksheet.Cells.UngroupRows` or `worksheet.Cells.UngroupColumns`.
+
+**Apa persyaratan perizinan untuk penggunaan komersial?**  
+Aplikasi komersial memerlukan lisensi yang dibeli; lihat [Aspose vásárlás](https://purchase.aspose.com/buy).
 
 ## Erőforrás
 

@@ -125,16 +125,21 @@ Om uw reis met Aspose.Cells verder te zetten, verken de [officiële documentatie
 Klaar om deze vaardigheden toe te passen in je volgende project? Probeer ze en ervaar het verschil!
 
 ## FAQ-sectie
-1. **Waarvoor wordt Aspose.Cells voor Java gebruikt?**
-   - Het is een robuuste bibliotheek voor het beheren van Excel-bestanden, ideaal voor het efficiënt verwerken van grote datasets.
-2. **Hoe optimaliseer ik het geheugengebruik bij het lezen van grote Excel-bestanden?**
-   - Gebruik `MemorySetting.MEMORY_PREFERENCE` in uw laadopties om het geheugen effectief te beheren.
-3. **Kan Aspose.Cells verschillende Excel-formaten verwerken?**
-   - Ja, het ondersteunt verschillende Excel-bestandsformaten, waaronder XLSX en CSV.
-4. **Zijn er kosten verbonden aan het gebruik van Aspose.Cells voor Java?**
-   - Er is een gratis proefversie beschikbaar. Voor volledige functies na de proefperiode dient u een licentie aan te schaffen.
-5. **Waar kan ik meer informatie over Aspose.Cells vinden?**
-   - Bekijk de [officiële documentatie](https://reference.aspose.com/cells/java/) en andere hieronder vermelde bronnen.
+
+**Waarvoor wordt Aspose.Cells voor Java gebruikt?**  
+Het is een robuuste bibliotheek voor het beheren van Excel-bestanden, ideaal voor het efficiënt verwerken van grote datasets.
+
+**Hoe optimaliseer ik het geheugengebruik bij het lezen van grote Excel-bestanden?**  
+Gebruik `MemorySetting.MEMORY_PREFERENCE` in uw laadopties om het geheugen effectief te beheren.
+
+**Kan Aspose.Cells verschillende Excel-formaten verwerken?**  
+Ja, het ondersteunt verschillende Excel-bestandsformaten, waaronder XLSX en CSV.
+
+**Zijn er kosten verbonden aan het gebruik van Aspose.Cells voor Java?**  
+Er is een gratis proefversie beschikbaar. Voor volledige functies na de proefperiode dient u een licentie aan te schaffen.
+
+**Waar kan ik meer informatie over Aspose.Cells vinden?**  
+Bekijk de [officiële documentatie](https://reference.aspose.com/cells/java/) en andere hieronder vermelde bronnen.
 
 ## Bronnen
 - Documentatie: [Aspose.Cells voor Java](https://reference.aspose.com/cells/java/)

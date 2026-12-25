@@ -110,16 +110,22 @@ Saat bekerja dengan Aspose.Cells di Java, pertimbangkan hal berikut untuk kinerj
 Dalam tutorial ini, Anda telah mempelajari cara menerapkan warna tema kustom di Aspose.Cells dengan Java. Dengan mengikuti langkah-langkah ini, Anda dapat membuat laporan Excel yang menarik secara visual sesuai dengan kebutuhan Anda. Untuk eksplorasi lebih lanjut, pertimbangkan untuk bereksperimen dengan berbagai kombinasi warna atau mengintegrasikan Aspose.Cells ke dalam alur kerja pemrosesan data yang lebih besar.
 **Következő lépések:** Fedezze fel a [Aspose dokumentáció](https://reference.aspose.com/cells/java/) untuk fitur dan fungsi Aspose.Cells yang lebih canggih.
 ## GYIK szekció
-1. **Bagaimana cara menyiapkan Aspose.Cells untuk proyek baru?**
-   - Gunakan Maven atau Gradle untuk menyertakan dependensi, lalu inisialisasi `Workbook` objek seperti yang ditunjukkan dalam tutorial ini.
-2. **Bisakah saya menggunakan tema khusus di beberapa buku kerja?**
-   - Ya, setelah didefinisikan, Anda dapat menerapkan susunan tema kustom ke contoh buku kerja mana pun.
-3. **Apa yang harus saya lakukan jika warna saya tidak muncul dengan benar?**
-   - Pastikan bahwa penetapan warna sesuai dengan posisi elemen tematik seperti yang ditentukan oleh dokumentasi Aspose.Cells.
-4. **Apakah ada batasan jumlah tema khusus yang dapat saya tentukan?**
-   - Meskipun Anda dapat membuat banyak tema, mengelola tema-tema tersebut secara efisien dalam aplikasi Anda sangat penting untuk kinerja.
-5. **Di mana saya dapat menemukan lebih banyak sumber daya atau dukungan jika diperlukan?**
-   - Látogatás [Aspose támogatás](https://forum.aspose.com/c/cells/9) untuk bantuan dan sumber daya tambahan seperti dokumentasi dan forum komunitas.
+
+**Bagaimana cara menyiapkan Aspose.Cells untuk proyek baru?**  
+Gunakan Maven atau Gradle untuk menyertakan dependensi, lalu inisialisasi `Workbook` objek seperti yang ditunjukkan dalam tutorial ini.
+
+**Bisakah saya menggunakan tema khusus di beberapa buku kerja?**  
+Ya, setelah didefinisikan, Anda dapat menerapkan susunan tema kustom ke contoh buku kerja mana pun.
+
+**Apa yang harus saya lakukan jika warna saya tidak muncul dengan benar?**  
+Pastikan bahwa penetapan warna sesuai dengan posisi elemen tematik seperti yang ditentukan oleh dokumentasi Aspose.Cells.
+
+**Apakah ada batasan jumlah tema khusus yang dapat saya tentukan?**  
+Meskipun Anda dapat membuat banyak tema, mengelola tema-tema tersebut secara efisien dalam aplikasi Anda sangat penting untuk kinerja.
+
+**Di mana saya dapat menemukan lebih banyak sumber daya atau dukungan jika diperlukan?**  
+Látogatás [Aspose támogatás](https://forum.aspose.com/c/cells/9) untuk bantuan dan sumber daya tambahan seperti dokumentasi dan forum komunitas.
+
 ## Erőforrás
 - Dokumentáció: [Referensi Java Aspose.Cells](https://reference.aspose.com/cells/java/)
 - Aspose.Cells letöltése: [Kiadások oldala](https://releases.aspose.com/cells/java/)

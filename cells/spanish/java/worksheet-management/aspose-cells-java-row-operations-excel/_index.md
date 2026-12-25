@@ -137,16 +137,21 @@ Siguiendo esta guía, ha aprendido a gestionar filas de Excel eficazmente con As
 Como próximos pasos, considere explorar otras características de Aspose.Cells como el formato de celdas o la generación de gráficos para expandir aún más su conjunto de herramientas de administración de Excel.
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.Cells?** 
-   Aspose.Cells es una potente biblioteca para administrar archivos de Excel mediante programación en varios lenguajes de programación, incluido Java.
-2. **¿Puedo utilizar Aspose.Cells con otros formatos de hojas de cálculo?**
-   Sí, Aspose.Cells admite múltiples formatos como XLSX, CSV y PDF, entre otros.
-3. **¿Cómo manejo las excepciones al insertar o eliminar filas?**
-   Envuelva siempre sus operaciones en bloques try-catch para gestionar posibles errores con elegancia.
-4. **¿Existe un límite en la cantidad de filas que se pueden insertar o eliminar?**
-   Si bien Aspose.Cells admite grandes conjuntos de datos, el rendimiento puede variar según los recursos del sistema y la complejidad del archivo Excel.
-5. **¿Puedo automatizar estos procesos para varios archivos a la vez?**
-   Sí, puedes recorrer varios archivos en tu aplicación para aplicar operaciones de fila mediante programación.
+
+**¿Qué es Aspose.Cells?**  
+Aspose.Cells es una potente biblioteca para administrar archivos de Excel mediante programación en varios lenguajes de programación, incluido Java.
+
+**¿Puedo utilizar Aspose.Cells con otros formatos de hojas de cálculo?**  
+Sí, Aspose.Cells admite múltiples formatos como XLSX, CSV y PDF, entre otros.
+
+**¿Cómo manejo las excepciones al insertar o eliminar filas?**  
+Envuelva siempre sus operaciones en bloques try-catch para gestionar posibles errores con elegancia.
+
+**¿Existe un límite en la cantidad de filas que se pueden insertar o eliminar?**  
+Si bien Aspose.Cells admite grandes conjuntos de datos, el rendimiento puede variar según los recursos del sistema y la complejidad del archivo Excel.
+
+**¿Puedo automatizar estos procesos para varios archivos a la vez?**  
+Sí, puedes recorrer varios archivos en tu aplicación para aplicar operaciones de fila mediante programación.
 
 ## Recursos
 - [Documentación de Aspose.Cells](https://reference.aspose.com/cells/java/)

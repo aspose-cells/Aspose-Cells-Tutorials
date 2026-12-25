@@ -181,20 +181,20 @@ A következő lépések közé tartozik a különböző adatkészletekkel való 
 
 ## GYIK szekció
 
-1. **Használhatom az Aspose.Cells-t Java-ban licenc nélkül?**
-   - Igen, de bizonyos korlátozásokkal, például értékelési vízjelekkel a létrehozott dokumentumokon.
+**Használhatom az Aspose.Cells-t Java-ban licenc nélkül?**  
+Igen, de bizonyos korlátozásokkal, például értékelési vízjelekkel a létrehozott dokumentumokon.
 
-2. **Hogyan kezelhetek nagy adathalmazokat Excelben az Aspose.Cells használatával?**
-   - Használjon hatékony adatbetöltési technikákat, és optimalizálja Java alkalmazásának memóriakezelését.
+**Hogyan kezelhetek nagy adathalmazokat Excelben az Aspose.Cells használatával?**  
+Használjon hatékony adatbetöltési technikákat, és optimalizálja Java alkalmazásának memóriakezelését.
 
-3. **Lehetséges több pivot táblát létrehozni egy munkafüzetben?**
-   - Természetesen több pivot táblát is hozzáadhatsz egyetlen munkafüzeten belüli különböző munkalapokon.
+**Lehetséges több pivot táblát létrehozni egy munkafüzetben?**  
+Természetesen több pivot táblát is hozzáadhatsz egyetlen munkafüzeten belüli különböző munkalapokon.
 
-4. **Melyek a pivot tábla mezőinek formázásának legjobb gyakorlatai?**
-   - Használd az Aspose.Cells beépített stílusait és formátumait a konzisztencia és az olvashatóság megőrzése érdekében.
+**Melyek a pivot tábla mezőinek formázásának legjobb gyakorlatai?**  
+Használd az Aspose.Cells beépített stílusait és formátumait a konzisztencia és az olvashatóság megőrzése érdekében.
 
-5. **Hogyan frissíthetek egy meglévő pivot táblát Excelben az Aspose.Cells használatával?**
-   - Nyissa meg a kimutatástábla objektumot, módosítsa a tulajdonságait vagy az adatforrásait, majd mentse el újra a munkafüzetet.
+**Hogyan frissíthetek egy meglévő pivot táblát Excelben az Aspose.Cells használatával?**  
+Nyissa meg a kimutatástábla objektumot, módosítsa a tulajdonságait vagy az adatforrásait, majd mentse el újra a munkafüzetet.
 
 ## Erőforrás
 

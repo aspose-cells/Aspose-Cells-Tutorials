@@ -121,16 +121,21 @@ Artık Aspose.Cells for .NET kullanarak tek tırnak önekine sahip hücre değer
 **Harekete Geçme Çağrısı:** Önekli hücre değerlerini sorunsuz bir şekilde işlemek için bu çözümü bir sonraki projenizde uygulamayı deneyin!
 
 ## SSS Bölümü
-1. **Tek tırnak işareti nedir?**
-   - Excel'de metnin başında tek tırnak işareti olması, metnin formül olarak tanınmasını engeller.
-2. **Aspose.Cells bu önekleri nasıl algılıyor?**
-   - Şunu kullanır: `QuotePrefix` Önekli değerleri tanımlamak için hücrenin stili içindeki özellik.
-3. **Bu yöntemi sayısal veriler için kullanabilir miyim?**
-   - Kontrol edebilirsiniz ancak tek tırnak işaretleri genellikle Excel'in metni bir formül olarak yorumlamasını önlemek için metinlerde kullanılır.
-4. **Ya Aspose.Cells sürümüm güncel değilse?**
-   - NuGet üzerinden güncellemeleri kontrol edin ve proje kurulumunuzla uyumluluğundan emin olun.
-5. **Daha fazla örneği nerede bulabilirim?**
-   - Ziyaret etmek [Aspose Belgeleri](https://reference.aspose.com/cells/net/) Kapsamlı rehberler ve eğitimler için.
+
+**Tek tırnak işareti nedir?**  
+Excel'de metnin başında tek tırnak işareti olması, metnin formül olarak tanınmasını engeller.
+
+**Aspose.Cells bu önekleri nasıl algılıyor?**  
+Şunu kullanır: `QuotePrefix` Önekli değerleri tanımlamak için hücrenin stili içindeki özellik.
+
+**Bu yöntemi sayısal veriler için kullanabilir miyim?**  
+Kontrol edebilirsiniz ancak tek tırnak işaretleri genellikle Excel'in metni bir formül olarak yorumlamasını önlemek için metinlerde kullanılır.
+
+**Ya Aspose.Cells sürümüm güncel değilse?**  
+NuGet üzerinden güncellemeleri kontrol edin ve proje kurulumunuzla uyumluluğundan emin olun.
+
+**Daha fazla örneği nerede bulabilirim?**  
+Ziyaret etmek [Aspose Belgeleri](https://reference.aspose.com/cells/net/) Kapsamlı rehberler ve eğitimler için.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/cells/net/)

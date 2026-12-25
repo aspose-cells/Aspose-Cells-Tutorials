@@ -219,20 +219,20 @@ Untuk lebih meningkatkan keterampilan Anda, jelajahi fungsi tambahan yang ditawa
 
 ## GYIK szekció (H2)
 
-1. **Bagaimana cara menginstal Aspose.Cells untuk Java?**
-   - Gunakan Maven atau Gradle untuk menambahkan dependensi dan konfigurasikan proyek Anda sebagaimana mestinya.
+**Bagaimana cara menginstal Aspose.Cells untuk Java?**  
+Gunakan Maven atau Gradle untuk menambahkan dependensi dan konfigurasikan proyek Anda sebagaimana mestinya.
 
-2. **Bisakah saya menerapkan beberapa validasi pada rentang sel tunggal?**
-   - Ya, Anda dapat menentukan beberapa aturan validasi dalam satu `ValidationCollection`.
+**Bisakah saya menerapkan beberapa validasi pada rentang sel tunggal?**  
+Ya, Anda dapat menentukan beberapa aturan validasi dalam satu `ValidationCollection`.
 
-3. **Jenis data apa yang dapat divalidasi menggunakan Aspose.Cells?**
-   - Validasi tanggal, waktu, angka, daftar, dan lainnya dengan dukungan bawaan untuk berbagai jenis validasi.
+**Jenis data apa yang dapat divalidasi menggunakan Aspose.Cells?**  
+Validasi tanggal, waktu, angka, daftar, dan lainnya dengan dukungan bawaan untuk berbagai jenis validasi.
 
-4. **Bagaimana cara menangani file Excel berukuran besar secara efisien di Java?**
-   - Optimalkan kode Anda dengan memproses sel secara batch dan mengelola penggunaan memori secara hati-hati.
+**Bagaimana cara menangani file Excel berukuran besar secara efisien di Java?**  
+Optimalkan kode Anda dengan memproses sel secara batch dan mengelola penggunaan memori secara hati-hati.
 
-5. **Apakah ada batasan saat menggunakan Aspose.Cells untuk Java?**
-   - Meskipun hebat, perhatikan persyaratan perizinan untuk penggunaan komersial dan periksa dokumentasi pustaka untuk dukungan fitur tertentu.
+**Apakah ada batasan saat menggunakan Aspose.Cells untuk Java?**  
+Meskipun hebat, perhatikan persyaratan perizinan untuk penggunaan komersial dan periksa dokumentasi pustaka untuk dukungan fitur tertentu.
 
 ## Erőforrás
 

@@ -136,17 +136,18 @@ In dieser Anleitung haben Sie gelernt, wie Sie Excel-Dateien mit Aspose.Cells f�
 Zu den nächsten Schritten könnte die Integration dieser Techniken in größere Datenverarbeitungs-Workflows oder die Erkundung anderer Aspose-Bibliotheken für umfassende Dokumentenverwaltungslösungen gehören.
 
 ## FAQ-Bereich
-1. **Wie installiere ich Aspose.Cells?**
-   - Verwenden Sie den NuGet-Paket-Manager oder die .NET-CLI, wie im Setup-Abschnitt gezeigt.
-   
-2. **Kann ich eine kostenlose Testversion von Aspose.Cells verwenden?**
-   - Ja, Sie können mit einer kostenlosen Testversion beginnen, um die Funktionen zu testen.
 
-3. **Welche Dokumenttypen kann ich mit Aspose.Cells bearbeiten?**
-   - Hauptsächlich Excel-Dateien (.xlsx), aber es werden mehrere Formate zur Konvertierung und Bearbeitung unterstützt.
+**Wie installiere ich Aspose.Cells?**  
+Verwenden Sie den NuGet-Paket-Manager oder die .NET-CLI, wie im Setup-Abschnitt gezeigt.
 
-4. **Gibt es Unterstützung für .NET Core oder .NET Framework?**
-   - Aspose.Cells ist sowohl mit .NET Core- als auch mit .NET Framework-Projekten kompatibel.
+**Kann ich eine kostenlose Testversion von Aspose.Cells verwenden?**  
+Ja, Sie können mit einer kostenlosen Testversion beginnen, um die Funktionen zu testen.
 
-5. **Wie formatiere ich Text innerhalb einer Form?**
-   - Zugriff auf die `TextBody` Eigenschaft der Form, um Texteigenschaften wie den Zeilenabstand zu ändern, wie in diesem Lernprogramm gezeigt.
+**Welche Dokumenttypen kann ich mit Aspose.Cells bearbeiten?**  
+Hauptsächlich Excel-Dateien (.xlsx), aber es werden mehrere Formate zur Konvertierung und Bearbeitung unterstützt.
+
+**Gibt es Unterstützung für .NET Core oder .NET Framework?**  
+Aspose.Cells ist sowohl mit .NET Core- als auch mit .NET Framework-Projekten kompatibel.
+
+**Wie formatiere ich Text innerhalb einer Form?**  
+Zugriff auf die `TextBody` Eigenschaft der Form, um Texteigenschaften wie den Zeilenabstand zu ändern, wie in diesem Lernprogramm gezeigt.

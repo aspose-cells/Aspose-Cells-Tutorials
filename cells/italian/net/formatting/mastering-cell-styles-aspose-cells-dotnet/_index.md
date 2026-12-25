@@ -155,20 +155,20 @@ I passaggi successivi potrebbero includere l'esplorazione delle opzioni di forma
 
 ## Sezione FAQ
 
-1. **Qual è l'utilizzo principale di Aspose.Cells per .NET?**
-   - Viene utilizzato per manipolare i file Excel a livello di programmazione, offrendo un'ampia gamma di funzionalità, tra cui la lettura, la scrittura e l'applicazione di stili alle celle.
-   
-2. **Posso applicare stili a intere colonne o righe utilizzando Aspose.Cells?**
-   - Sì, è possibile estendere la logica dell'applicazione dello stile da singole celle a intervalli che comprendono intere righe o colonne.
+**Qual è l'utilizzo principale di Aspose.Cells per .NET?**  
+Viene utilizzato per manipolare i file Excel a livello di programmazione, offrendo un'ampia gamma di funzionalità, tra cui la lettura, la scrittura e l'applicazione di stili alle celle.
 
-3. **È possibile salvare i file in formati diversi da Excel 97-2003?**
-   - Assolutamente! Aspose.Cells supporta vari formati di file, tra cui XLSX e PDF.
+**Posso applicare stili a intere colonne o righe utilizzando Aspose.Cells?**  
+Sì, è possibile estendere la logica dell'applicazione dello stile da singole celle a intervalli che comprendono intere righe o colonne.
 
-4. **Come posso gestire in modo efficiente set di dati di grandi dimensioni con Aspose.Cells?**
-   - Utilizza le API di streaming fornite da Aspose per gestire grandi set di dati senza consumare troppa memoria.
+**È possibile salvare i file in formati diversi da Excel 97-2003?**  
+Assolutamente! Aspose.Cells supporta vari formati di file, tra cui XLSX e PDF.
 
-5. **Posso applicare la formattazione condizionale utilizzando Aspose.Cells?**
-   - Sì, la libreria supporta l'impostazione di stili basati su regole per migliorare la leggibilità dei report e l'estrazione di informazioni.
+**Come posso gestire in modo efficiente set di dati di grandi dimensioni con Aspose.Cells?**  
+Utilizza le API di streaming fornite da Aspose per gestire grandi set di dati senza consumare troppa memoria.
+
+**Posso applicare la formattazione condizionale utilizzando Aspose.Cells?**  
+Sì, la libreria supporta l'impostazione di stili basati su regole per migliorare la leggibilità dei report e l'estrazione di informazioni.
 
 ## Risorse
 

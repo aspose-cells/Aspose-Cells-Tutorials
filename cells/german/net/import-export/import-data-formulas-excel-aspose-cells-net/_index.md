@@ -178,16 +178,20 @@ Sie haben nun gelernt, wie Sie mit Aspose.Cells für .NET Daten mit Formeln in E
 
 ## FAQ-Bereich
 
-1. **Wie gehe ich mit großen Datensätzen um?**
-   - Verwenden Sie die Stapelverarbeitung, um die Speichernutzung effizient zu verwalten.
-2. **Können Formeln über mehrere Blätter hinweg dynamisch sein?**
-   - Ja, achten Sie beim Definieren von Formeln auf die richtige Referenzierung.
-3. **Was passiert, wenn meine Formelsyntax nach dem Import falsch ist?**
-   - Überprüfen Sie Ihre `ImportTableOptions` Einstellungen und Formelzeichenfolgen auf Fehler.
-4. **Gibt es eine Begrenzung für die Anzahl der Formeln, die ich importieren kann?**
-   - Bei übermäßigen Formeln kann die Leistung nachlassen; optimieren Sie, wo möglich.
-5. **Wie behebe ich Importprobleme?**
-   - Überprüfen Sie die Protokolle und stellen Sie sicher, dass die Datentypen den erwarteten Formaten in Aspose.Cells entsprechen.
+**Wie gehe ich mit großen Datensätzen um?**  
+Verwenden Sie die Stapelverarbeitung, um die Speichernutzung effizient zu verwalten.
+
+**Können Formeln über mehrere Blätter hinweg dynamisch sein?**  
+Ja, achten Sie beim Definieren von Formeln auf die richtige Referenzierung.
+
+**Was passiert, wenn meine Formelsyntax nach dem Import falsch ist?**  
+Überprüfen Sie Ihre `ImportTableOptions` Einstellungen und Formelzeichenfolgen auf Fehler.
+
+**Gibt es eine Begrenzung für die Anzahl der Formeln, die ich importieren kann?**  
+Bei übermäßigen Formeln kann die Leistung nachlassen; optimieren Sie, wo möglich.
+
+**Wie behebe ich Importprobleme?**  
+Überprüfen Sie die Protokolle und stellen Sie sicher, dass die Datentypen den erwarteten Formaten in Aspose.Cells entsprechen.
 
 ## Ressourcen
 

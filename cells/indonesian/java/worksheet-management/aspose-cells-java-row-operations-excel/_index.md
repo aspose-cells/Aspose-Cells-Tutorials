@@ -137,16 +137,21 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara mengelola baris di Exc
 Sebagai langkah selanjutnya, pertimbangkan untuk menjelajahi fitur Aspose.Cells lainnya seperti pemformatan sel atau pembuatan bagan untuk lebih memperluas perangkat manajemen Excel Anda.
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells?** 
-   Aspose.Cells adalah pustaka yang hebat untuk mengelola file Excel secara terprogram dalam berbagai bahasa pemrograman, termasuk Java.
-2. **Használhatom az Aspose.Cells-t más táblázatkezelő formátumokkal?**
-   Ya, Aspose.Cells mendukung berbagai format seperti XLSX, CSV, dan PDF antara lain.
-3. **Bagaimana cara menangani pengecualian saat menyisipkan atau menghapus baris?**
-   Selalu bungkus operasi Anda dalam blok try-catch untuk mengelola potensi kesalahan dengan baik.
-4. **Apakah ada batasan jumlah baris yang dapat disisipkan atau dihapus?**
-   Meskipun Aspose.Cells mendukung kumpulan data besar, kinerjanya dapat bervariasi tergantung pada sumber daya sistem dan kompleksitas file Excel.
-5. **Bisakah saya mengotomatiskan proses ini untuk beberapa file sekaligus?**
-   Ya, Anda dapat melakukan pengulangan melalui beberapa file dalam aplikasi Anda untuk menerapkan operasi baris secara terprogram.
+
+**Mi az Aspose.Cells?**  
+Aspose.Cells adalah pustaka yang hebat untuk mengelola file Excel secara terprogram dalam berbagai bahasa pemrograman, termasuk Java.
+
+**Használhatom az Aspose.Cells-t más táblázatkezelő formátumokkal?**  
+Ya, Aspose.Cells mendukung berbagai format seperti XLSX, CSV, dan PDF antara lain.
+
+**Bagaimana cara menangani pengecualian saat menyisipkan atau menghapus baris?**  
+Selalu bungkus operasi Anda dalam blok try-catch untuk mengelola potensi kesalahan dengan baik.
+
+**Apakah ada batasan jumlah baris yang dapat disisipkan atau dihapus?**  
+Meskipun Aspose.Cells mendukung kumpulan data besar, kinerjanya dapat bervariasi tergantung pada sumber daya sistem dan kompleksitas file Excel.
+
+**Bisakah saya mengotomatiskan proses ini untuk beberapa file sekaligus?**  
+Ya, Anda dapat melakukan pengulangan melalui beberapa file dalam aplikasi Anda untuk menerapkan operasi baris secara terprogram.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

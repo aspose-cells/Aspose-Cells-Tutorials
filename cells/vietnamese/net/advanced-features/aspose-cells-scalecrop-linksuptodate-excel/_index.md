@@ -129,20 +129,20 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách sử dụng A
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Cells .NET được sử dụng để làm gì?**
-   - Đây là thư viện dùng để quản lý và thao tác các tệp Excel theo chương trình, lý tưởng để tự động hóa các tác vụ báo cáo.
+**Aspose.Cells .NET được sử dụng để làm gì?**  
+Đây là thư viện dùng để quản lý và thao tác các tệp Excel theo chương trình, lý tưởng để tự động hóa các tác vụ báo cáo.
 
-2. **Tôi có thể sử dụng Aspose.Cells trong các dự án thương mại không?**
-   - Có, nhưng bạn sẽ cần phải mua hoặc có được giấy phép phù hợp.
+**Tôi có thể sử dụng Aspose.Cells trong các dự án thương mại không?**  
+Có, nhưng bạn sẽ cần phải mua hoặc có được giấy phép phù hợp.
 
-3. **Làm thế nào để xử lý các tập dữ liệu lớn bằng Aspose.Cells?**
-   - Sử dụng các kỹ thuật xử lý dữ liệu hiệu quả và quản lý bộ nhớ bằng cách loại bỏ các đối tượng khi không còn cần thiết.
+**Làm thế nào để xử lý các tập dữ liệu lớn bằng Aspose.Cells?**  
+Sử dụng các kỹ thuật xử lý dữ liệu hiệu quả và quản lý bộ nhớ bằng cách loại bỏ các đối tượng khi không còn cần thiết.
 
-4. **Những vấn đề thường gặp khi thiết lập Aspose.Cells cho .NET là gì?**
-   - Những thách thức thường gặp bao gồm đường dẫn cài đặt thư viện không chính xác hoặc lỗi tệp giấy phép.
+**Những vấn đề thường gặp khi thiết lập Aspose.Cells cho .NET là gì?**  
+Những thách thức thường gặp bao gồm đường dẫn cài đặt thư viện không chính xác hoặc lỗi tệp giấy phép.
 
-5. **Tôi có thể tích hợp Aspose.Cells với các ngôn ngữ lập trình khác không?**
-   - Mặc dù chủ yếu được sử dụng trong .NET, nó có thể được tích hợp bằng các dịch vụ tương tác với các môi trường khác hỗ trợ đối tượng COM.
+**Tôi có thể tích hợp Aspose.Cells với các ngôn ngữ lập trình khác không?**  
+Mặc dù chủ yếu được sử dụng trong .NET, nó có thể được tích hợp bằng các dịch vụ tương tác với các môi trường khác hỗ trợ đối tượng COM.
 
 ## Tài nguyên
 

@@ -172,16 +172,20 @@ Siap untuk lebih banyak lagi? Jelajahi fitur-fitur canggih seperti pembuatan bag
 
 ## GYIK szekció
 
-1. **Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells segítségével?**
-   - Gunakan aliran dan pemrosesan batch untuk mengelola memori secara efisien.
-2. **Bisakah saya menggunakan Aspose.Cells dengan framework Java lainnya?**
-   - Ya, ini terintegrasi secara mulus dengan Spring Boot, Hibernate, dll.
-3. **Apa itu SmartMarkers?**
-   - Mereka memungkinkan pengikatan data dinamis dalam templat Excel menggunakan penanda khusus.
-4. **Bagaimana cara memecahkan masalah kesalahan selama pemrosesan?**
-   - Periksa sintaks penanda yang hilang atau salah dan pastikan semua dependensi dikonfigurasi dengan benar.
-5. **Apakah Aspose.Cells cocok untuk aplikasi berkinerja tinggi?**
-   - Ya, dengan teknik pengoptimalan yang tepat seperti yang disebutkan di atas.
+**Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells segítségével?**  
+Gunakan aliran dan pemrosesan batch untuk mengelola memori secara efisien.
+
+**Bisakah saya menggunakan Aspose.Cells dengan framework Java lainnya?**  
+Ya, ini terintegrasi secara mulus dengan Spring Boot, Hibernate, dll.
+
+**Apa itu SmartMarkers?**  
+Mereka memungkinkan pengikatan data dinamis dalam templat Excel menggunakan penanda khusus.
+
+**Bagaimana cara memecahkan masalah kesalahan selama pemrosesan?**  
+Periksa sintaks penanda yang hilang atau salah dan pastikan semua dependensi dikonfigurasi dengan benar.
+
+**Apakah Aspose.Cells cocok untuk aplikasi berkinerja tinggi?**  
+Ya, dengan teknik pengoptimalan yang tepat seperti yang disebutkan di atas.
 
 ## Erőforrás
 

@@ -143,20 +143,20 @@ Experimentieren Sie mit anderen Formaten, erkunden Sie Integrationsoptionen mit 
 
 ## FAQ-Bereich (H2)
 
-1. **Wie wende ich verschiedene benutzerdefinierte Formate an?**
-   - Verwenden Sie bestimmte Formatcodes in `st.Custom` gemäß der Excel-Formatierungsdokumentation.
+**Wie wende ich verschiedene benutzerdefinierte Formate an?**  
+Verwenden Sie bestimmte Formatcodes in `st.Custom` gemäß der Excel-Formatierungsdokumentation.
 
-2. **Kann ich mehrere Arbeitsblätter gleichzeitig bearbeiten?**
-   - Ja, iterieren Sie über die `Worksheets` Sammlung und wenden Sie Änderungen auf jedes Blatt einzeln an.
+**Kann ich mehrere Arbeitsblätter gleichzeitig bearbeiten?**  
+Ja, iterieren Sie über die `Worksheets` Sammlung und wenden Sie Änderungen auf jedes Blatt einzeln an.
 
-3. **Was passiert, wenn mein benutzerdefiniertes Muster nicht richtig angezeigt wird?**
-   - Überprüfen Sie Ihren Code noch einmal auf Syntaxfehler und stellen Sie sicher, dass Sie gültige Formatcodes verwenden.
+**Was passiert, wenn mein benutzerdefiniertes Muster nicht richtig angezeigt wird?**  
+Überprüfen Sie Ihren Code noch einmal auf Syntaxfehler und stellen Sie sicher, dass Sie gültige Formatcodes verwenden.
 
-4. **Ist Aspose.Cells mit allen Excel-Versionen kompatibel?**
-   - Ja, es unterstützt eine Vielzahl von Excel-Dateiformaten, darunter XLS, XLSX und mehr.
+**Ist Aspose.Cells mit allen Excel-Versionen kompatibel?**  
+Ja, es unterstützt eine Vielzahl von Excel-Dateiformaten, darunter XLS, XLSX und mehr.
 
-5. **Wie gehe ich effizient mit großen Datensätzen um?**
-   - Verwenden Sie Stream-Verarbeitungstechniken und optimieren Sie die Speichernutzung, indem Sie nicht verwendete Objekte umgehend freigeben.
+**Wie gehe ich effizient mit großen Datensätzen um?**  
+Verwenden Sie Stream-Verarbeitungstechniken und optimieren Sie die Speichernutzung, indem Sie nicht verwendete Objekte umgehend freigeben.
 
 ## Ressourcen
 - [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/)

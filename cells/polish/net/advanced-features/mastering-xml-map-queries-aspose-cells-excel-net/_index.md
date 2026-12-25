@@ -126,16 +126,21 @@ Aby zapewnić optymalną wydajność podczas pracy z Aspose.Cells i dużymi zbio
 Teraz wiesz, jak skonfigurować i wykorzystać Aspose.Cells dla .NET do wykonywania zapytań map XML w programie Excel przy użyciu języka C#. Dzięki tej wiedzy możesz udoskonalić swoje aplikacje, skutecznie integrując złożone struktury danych. Aby uzyskać dalsze informacje, rozważ eksperymentowanie z różnymi ścieżkami zapytań lub integrowanie tych możliwości w większych systemach.
 
 ## Sekcja FAQ
-1. **Czym jest mapa XML w programie Excel?**
-   - Mapa XML umożliwia mapowanie elementów danych XML na określone komórki w arkuszu kalkulacyjnym Excel.
-2. **Czy mogę używać Aspose.Cells dla .NET bez natychmiastowego zakupu licencji?**
-   - Tak, możesz zacząć od bezpłatnego okresu próbnego lub licencji tymczasowej w celach ewaluacyjnych.
-3. **Jak wydajnie obsługiwać duże pliki XML?**
-   - Optymalizuj, wysyłając zapytania o precyzyjne ścieżki i skutecznie zarządzając pamięcią podczas przetwarzania.
-4. **Czy możliwe jest automatyczne aktualizowanie danych programu Excel pochodzących ze źródła XML?**
-   - Oczywiście, wykorzystanie funkcji Mapy XML pozwala na dynamiczne aktualizacje na podstawie zmian danych XML.
-5. **Gdzie mogę znaleźć więcej materiałów lub pomoc dotyczącą Aspose.Cells?**
-   - Odwiedzać [Dokumentacja Aspose](https://reference.aspose.com/cells/net/) i ich [Forum wsparcia](https://forum.aspose.com/c/cells/9) aby uzyskać obszerne przewodniki i pomoc społeczności.
+
+**Czym jest mapa XML w programie Excel?**  
+Mapa XML umożliwia mapowanie elementów danych XML na określone komórki w arkuszu kalkulacyjnym Excel.
+
+**Czy mogę używać Aspose.Cells dla .NET bez natychmiastowego zakupu licencji?**  
+Tak, możesz zacząć od bezpłatnego okresu próbnego lub licencji tymczasowej w celach ewaluacyjnych.
+
+**Jak wydajnie obsługiwać duże pliki XML?**  
+Optymalizuj, wysyłając zapytania o precyzyjne ścieżki i skutecznie zarządzając pamięcią podczas przetwarzania.
+
+**Czy możliwe jest automatyczne aktualizowanie danych programu Excel pochodzących ze źródła XML?**  
+Oczywiście, wykorzystanie funkcji Mapy XML pozwala na dynamiczne aktualizacje na podstawie zmian danych XML.
+
+**Gdzie mogę znaleźć więcej materiałów lub pomoc dotyczącą Aspose.Cells?**  
+Odwiedzać [Dokumentacja Aspose](https://reference.aspose.com/cells/net/) i ich [Forum wsparcia](https://forum.aspose.com/c/cells/9) aby uzyskać obszerne przewodniki i pomoc społeczności.
 
 ## Zasoby
 - **Dokumentacja**: [Aspose.Cells .NET Dokumentacja](https://reference.aspose.com/cells/net/)

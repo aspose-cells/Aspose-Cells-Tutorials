@@ -155,16 +155,21 @@ Omówiliśmy podstawy tworzenia wykresu bąbelkowego przy użyciu Aspose.Cells d
 - Zintegruj tę funkcjonalność z większymi projektami C# lub zautomatyzowanymi systemami raportowania.
 
 ## Sekcja FAQ
-1. **Czym jest wykres bąbelkowy?**
-   - Wykres bąbelkowy prezentuje dane w trzech wymiarach, używając osi X dla jednej zmiennej, osi Y dla innej, a wielkość bąbelków reprezentuje trzeci wymiar.
-2. **Czy mogę używać Aspose.Cells bez licencji?**
-   - Tak, możesz używać go w trybie próbnym z pewnymi ograniczeniami. Aby uzyskać pełną funkcjonalność, rozważ uzyskanie licencji tymczasowej lub zakupionej.
-3. **Jak zmienić kolory bąbelków?**
-   - Kolory bąbelków można dostosować za pomocą `chart.NSeries[0].Area.ForegroundColor` właściwość w Aspose.Cells.
-4. **Czy Aspose.Cells jest obsługiwany na wszystkich platformach?**
-   - Aspose.Cells dla .NET obsługuje środowiska Windows, Linux i macOS, w których dostępna jest platforma .NET.
-5. **Czy mogę eksportować wykresy do innych formatów?**
-   - Tak, Aspose.Cells pozwala na eksportowanie wykresów do różnych formatów obrazów, takich jak PNG lub JPEG, za pomocą `chart.ToImage()` metoda.
+
+**Czym jest wykres bąbelkowy?**  
+Wykres bąbelkowy prezentuje dane w trzech wymiarach, używając osi X dla jednej zmiennej, osi Y dla innej, a wielkość bąbelków reprezentuje trzeci wymiar.
+
+**Czy mogę używać Aspose.Cells bez licencji?**  
+Tak, możesz używać go w trybie próbnym z pewnymi ograniczeniami. Aby uzyskać pełną funkcjonalność, rozważ uzyskanie licencji tymczasowej lub zakupionej.
+
+**Jak zmienić kolory bąbelków?**  
+Kolory bąbelków można dostosować za pomocą `chart.NSeries[0].Area.ForegroundColor` właściwość w Aspose.Cells.
+
+**Czy Aspose.Cells jest obsługiwany na wszystkich platformach?**  
+Aspose.Cells dla .NET obsługuje środowiska Windows, Linux i macOS, w których dostępna jest platforma .NET.
+
+**Czy mogę eksportować wykresy do innych formatów?**  
+Tak, Aspose.Cells pozwala na eksportowanie wykresów do różnych formatów obrazów, takich jak PNG lub JPEG, za pomocą `chart.ToImage()` metoda.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/)

@@ -123,16 +123,20 @@ Entdecken Sie weitere Funktionen von Aspose.Cells, indem Sie in die umfassende D
 
 ## FAQ-Bereich
 
-1. **Was ist der Unterschied zwischen Dispose- und „Using“-Anweisungen?**
-   - `Dispose` gibt Ressourcen manuell frei, während „Verwenden“ die Entsorgung automatisch übernimmt, wenn der Umfang endet.
-2. **Kann ich Aspose.Cells ohne Lizenz verwenden?**
-   - Ja, allerdings mit Einschränkungen. Erwägen Sie den Erwerb einer kostenlosen Testversion oder einer temporären Lizenz für den Vollzugriff.
-3. **Welchen Einfluss hat das Ressourcenmanagement auf die Leistung?**
-   - Durch ordnungsgemäßes Management werden Speicherlecks vermieden und sichergestellt, dass Anwendungen effizient und reibungslos ausgeführt werden.
-4. **Welche Probleme treten häufig bei der Verwaltung von Ressourcen in Aspose.Cells auf?**
-   - Wenn Sie vergessen, Objekte manuell zu entsorgen, kann dies zu Speicherlecks führen. Durch die Verwendung von „using“-Anweisungen wird dieses Risiko verringert.
-5. **Wo finde ich weitere Beispiele zur Verwendung von Aspose.Cells?**
-   - Die offizielle Dokumentation und die GitHub-Repositories bieten zahlreiche Codebeispiele und Anwendungsfälle.
+**Was ist der Unterschied zwischen Dispose- und „Using“-Anweisungen?**  
+`Dispose` gibt Ressourcen manuell frei, während „Verwenden“ die Entsorgung automatisch übernimmt, wenn der Umfang endet.
+
+**Kann ich Aspose.Cells ohne Lizenz verwenden?**  
+Ja, allerdings mit Einschränkungen. Erwägen Sie den Erwerb einer kostenlosen Testversion oder einer temporären Lizenz für den Vollzugriff.
+
+**Welchen Einfluss hat das Ressourcenmanagement auf die Leistung?**  
+Durch ordnungsgemäßes Management werden Speicherlecks vermieden und sichergestellt, dass Anwendungen effizient und reibungslos ausgeführt werden.
+
+**Welche Probleme treten häufig bei der Verwaltung von Ressourcen in Aspose.Cells auf?**  
+Wenn Sie vergessen, Objekte manuell zu entsorgen, kann dies zu Speicherlecks führen. Durch die Verwendung von „using“-Anweisungen wird dieses Risiko verringert.
+
+**Wo finde ich weitere Beispiele zur Verwendung von Aspose.Cells?**  
+Die offizielle Dokumentation und die GitHub-Repositories bieten zahlreiche Codebeispiele und Anwendungsfälle.
 
 ## Ressourcen
 - [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/)

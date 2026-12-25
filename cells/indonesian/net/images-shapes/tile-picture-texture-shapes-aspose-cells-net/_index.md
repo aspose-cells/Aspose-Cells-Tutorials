@@ -126,16 +126,21 @@ Dalam tutorial ini, kami mengeksplorasi cara menggunakan Aspose.Cells for .NET u
 **Cselekvésre ösztönzés:** Cobalah menerapkan solusi ini di proyek Anda berikutnya untuk melihat bagaimana solusi ini mengubah laporan Excel Anda!
 
 ## GYIK szekció
-1. **Apa kegunaan utama dari menyusun gambar sebagai tekstur?**
-   - Untuk meningkatkan daya tarik visual dan pengenalan merek dengan mengulangi pola di dalam bentuk.
-2. **Bisakah saya menggunakan format gambar apa pun untuk tekstur?**
-   - Ya, Aspose.Cells mendukung berbagai format seperti PNG, JPEG, BMP, dll., dengan dukungan transparansi dalam PNG.
-3. **Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**
-   - Memanfaatkan fitur seperti pengaturan pengoptimalan memori dan pemrosesan batch untuk mengelola penggunaan sumber daya secara efektif.
-4. **Milyen licencelési lehetőségek vannak az Aspose.Cells-hez?**
-   - Pilihannya mencakup uji coba gratis, lisensi sementara untuk pengujian, atau pembelian lisensi penuh untuk penggunaan produksi.
-5. **Hol találok további forrásokat az Aspose.Cells-szel kapcsolatban?**
-   - Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/net/) dan forum komunitas untuk panduan dan dukungan terperinci.
+
+**Apa kegunaan utama dari menyusun gambar sebagai tekstur?**  
+Untuk meningkatkan daya tarik visual dan pengenalan merek dengan mengulangi pola di dalam bentuk.
+
+**Bisakah saya menggunakan format gambar apa pun untuk tekstur?**  
+Ya, Aspose.Cells mendukung berbagai format seperti PNG, JPEG, BMP, dll., dengan dukungan transparansi dalam PNG.
+
+**Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**  
+Memanfaatkan fitur seperti pengaturan pengoptimalan memori dan pemrosesan batch untuk mengelola penggunaan sumber daya secara efektif.
+
+**Milyen licencelési lehetőségek vannak az Aspose.Cells-hez?**  
+Pilihannya mencakup uji coba gratis, lisensi sementara untuk pengujian, atau pembelian lisensi penuh untuk penggunaan produksi.
+
+**Hol találok további forrásokat az Aspose.Cells-szel kapcsolatban?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/net/) dan forum komunitas untuk panduan dan dukungan terperinci.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Cells .NET referencia](https://reference.aspose.com/cells/net/)

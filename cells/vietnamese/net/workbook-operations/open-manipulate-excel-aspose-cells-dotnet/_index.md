@@ -130,16 +130,21 @@ Bạn đã học cách sử dụng Aspose.Cells cho .NET để mở tệp Excel 
 **Hãy thử áp dụng giải pháp này vào dự án tiếp theo của bạn!**
 
 ## Phần Câu hỏi thường gặp
-1. **Sự khác biệt giữa việc đọc tệp Excel và tệp văn bản bằng C# là gì?**
-   - Đọc tệp Excel liên quan đến việc phân tích dữ liệu ô và công thức, trong khi tệp văn bản được xử lý dưới dạng chuỗi ký tự thuần túy.
-2. **Aspose.Cells có thể xử lý các tệp Excel lớn một cách hiệu quả không?**
-   - Có, tính năng này được tối ưu hóa về hiệu suất với các tùy chọn làm việc với các trang tính hoặc ô cụ thể.
-3. **Tôi cần gì để bắt đầu sử dụng Aspose.Cells trong dự án của mình?**
-   - Cài đặt gói thông qua NuGet và đảm bảo bạn đã thiết lập môi trường .NET.
-4. **Có mất phí gì khi sử dụng Aspose.Cells không?**
-   - Có bản dùng thử miễn phí, nhưng để có đầy đủ tính năng, bạn cần phải mua giấy phép hoặc xin giấy phép tạm thời.
-5. **Tôi có thể xử lý lỗi khi mở tệp bằng Aspose.Cells như thế nào?**
-   - Sử dụng khối try-catch để quản lý các ngoại lệ và đảm bảo ứng dụng của bạn có thể xử lý các sự cố truy cập tệp một cách bình thường.
+
+**Sự khác biệt giữa việc đọc tệp Excel và tệp văn bản bằng C# là gì?**  
+Đọc tệp Excel liên quan đến việc phân tích dữ liệu ô và công thức, trong khi tệp văn bản được xử lý dưới dạng chuỗi ký tự thuần túy.
+
+**Aspose.Cells có thể xử lý các tệp Excel lớn một cách hiệu quả không?**  
+Có, tính năng này được tối ưu hóa về hiệu suất với các tùy chọn làm việc với các trang tính hoặc ô cụ thể.
+
+**Tôi cần gì để bắt đầu sử dụng Aspose.Cells trong dự án của mình?**  
+Cài đặt gói thông qua NuGet và đảm bảo bạn đã thiết lập môi trường .NET.
+
+**Có mất phí gì khi sử dụng Aspose.Cells không?**  
+Có bản dùng thử miễn phí, nhưng để có đầy đủ tính năng, bạn cần phải mua giấy phép hoặc xin giấy phép tạm thời.
+
+**Tôi có thể xử lý lỗi khi mở tệp bằng Aspose.Cells như thế nào?**  
+Sử dụng khối try-catch để quản lý các ngoại lệ và đảm bảo ứng dụng của bạn có thể xử lý các sự cố truy cập tệp một cách bình thường.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/cells/net/)

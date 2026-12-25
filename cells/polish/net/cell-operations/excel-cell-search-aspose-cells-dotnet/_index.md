@@ -129,20 +129,20 @@ Teraz, gdy nauczyłeś się, jak skutecznie wyszukiwać komórki zawierające li
 
 ## Sekcja FAQ
 
-1. **Do czego służy Aspose.Cells for .NET?**
-   - Jest to biblioteka umożliwiająca zarządzanie plikami Excela, w tym programowe tworzenie, modyfikowanie i wyodrębnianie danych.
+**Do czego służy Aspose.Cells for .NET?**  
+Jest to biblioteka umożliwiająca zarządzanie plikami Excela, w tym programowe tworzenie, modyfikowanie i wyodrębnianie danych.
 
-2. **Jak zainstalować Aspose.Cells w moim projekcie .NET?**
-   - Aby dodać go jako zależność, należy użyć poleceń .NET CLI lub konsoli Menedżera pakietów podanych powyżej.
+**Jak zainstalować Aspose.Cells w moim projekcie .NET?**  
+Aby dodać go jako zależność, należy użyć poleceń .NET CLI lub konsoli Menedżera pakietów podanych powyżej.
 
-3. **Czy mogę wyszukiwać komórki za pomocą częściowych ciągów?**
-   - Tak, poprzez ustawienie `opts.LookAtType` Do `LookAtType.Contains`.
+**Czy mogę wyszukiwać komórki za pomocą częściowych ciągów?**  
+Tak, poprzez ustawienie `opts.LookAtType` Do `LookAtType.Contains`.
 
-4. **Co mam zrobić, jeśli wyszukiwanie nie dało żadnych wyników?**
-   - Sprawdź dokładnie typ danych i wartości, których szukasz; upewnij się, że znajdują się one w Twoim zestawie danych.
+**Co mam zrobić, jeśli wyszukiwanie nie dało żadnych wyników?**  
+Sprawdź dokładnie typ danych i wartości, których szukasz; upewnij się, że znajdują się one w Twoim zestawie danych.
 
-5. **Czy Aspose.Cells jest przeznaczony wyłącznie dla aplikacji .NET?**
-   - Choć ten samouczek skupia się na platformie .NET, Aspose udostępnia również biblioteki dla innych platform, takich jak Java i Python.
+**Czy Aspose.Cells jest przeznaczony wyłącznie dla aplikacji .NET?**  
+Choć ten samouczek skupia się na platformie .NET, Aspose udostępnia również biblioteki dla innych platform, takich jak Java i Python.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/)

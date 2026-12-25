@@ -110,16 +110,21 @@ Genom att följa den här guiden har du lärt dig hur du konverterar Excel-kalky
 För vidare utforskning, kolla in [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/).
 
 ## FAQ-sektion
-1. **Hur hanterar jag stora Excel-filer?**
-   - Optimera minnet genom att bearbeta i bitar och kassera objekt snabbt.
-2. **Kan jag konvertera till andra format än TIFF?**
-   - Ja, Aspose.Cells stöder flera bildtyper. Justera `ImageType` följaktligen.
-3. **Vilka är vanliga problem vid konvertering av bilder?**
-   - Se till att alla kalkylblad är korrekt laddade; kontrollera filsökvägar och behörigheter.
-4. **Hur förbättrar jag konverteringshastigheten?**
-   - Minska bildupplösningen om hög kvalitet inte är avgörande, vilket minskar bearbetningstiden.
-5. **Var kan jag få support för Aspose.Cells?**
-   - Besök [Aspose Supportforum](https://forum.aspose.com/c/cells/9) för samhälls- och professionell hjälp.
+
+**Hur hanterar jag stora Excel-filer?**  
+Optimera minnet genom att bearbeta i bitar och kassera objekt snabbt.
+
+**Kan jag konvertera till andra format än TIFF?**  
+Ja, Aspose.Cells stöder flera bildtyper. Justera `ImageType` följaktligen.
+
+**Vilka är vanliga problem vid konvertering av bilder?**  
+Se till att alla kalkylblad är korrekt laddade; kontrollera filsökvägar och behörigheter.
+
+**Hur förbättrar jag konverteringshastigheten?**  
+Minska bildupplösningen om hög kvalitet inte är avgörande, vilket minskar bearbetningstiden.
+
+**Var kan jag få support för Aspose.Cells?**  
+Besök [Aspose Supportforum](https://forum.aspose.com/c/cells/9) för samhälls- och professionell hjälp.
 
 ## Resurser
 - **Dokumentation**: [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/)

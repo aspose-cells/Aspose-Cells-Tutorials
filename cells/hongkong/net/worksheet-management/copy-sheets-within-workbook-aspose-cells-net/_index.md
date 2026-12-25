@@ -104,16 +104,22 @@ wb.Save(dataDir + "CopyWithinWorkbook_out.xls");
 在本教學中，您學習如何使用 Aspose.Cells for .NET 透過 C# 複製工作簿中的工作表。此強大的功能可顯著增強您的 Excel 自動化任務。為了進一步探索 Aspose.Cells 的功能，請考慮深入研究更高級的功能或將其與技術堆疊中的其他系統整合。
 **後續步驟**：嘗試在您的專案中實施此解決方案並親眼觀察效率的提升！
 ## 常見問題部分
-1. **我可以一次影印多張紙嗎？**
-   - 是的，遍歷工作表名稱列表並使用 `AddCopy` 每一個。
-2. **Aspose.Cells 僅與 .NET Core 相容嗎？**
-   - 不，它同時支援 .NET Framework 和 .NET Core 應用程式。
-3. **如何有效率地處理大型工作簿？**
-   - 考慮分批處理工作表以更好地管理記憶體使用。
-4. **如果原始工作表有引用其他工作表的公式怎麼辦？**
-   - 複製工作表時確保參考資料正確更新。
-5. **在哪裡可以找到更多 Aspose.Cells 使用範例？**
-   - 看官方 [Aspose.Cells文檔](https://reference。aspose.com/cells/net/).
+
+**我可以一次影印多張紙嗎？**  
+是的，遍歷工作表名稱列表並使用 `AddCopy` 每一個。
+
+**Aspose.Cells 僅與 .NET Core 相容嗎？**  
+不，它同時支援 .NET Framework 和 .NET Core 應用程式。
+
+**如何有效率地處理大型工作簿？**  
+考慮分批處理工作表以更好地管理記憶體使用。
+
+**如果原始工作表有引用其他工作表的公式怎麼辦？**  
+複製工作表時確保參考資料正確更新。
+
+**在哪裡可以找到更多 Aspose.Cells 使用範例？**  
+看官方 [Aspose.Cells文檔](https://reference。aspose.com/cells/net/).
+
 ## 資源
 - **文件**：探索指南和 API 參考 [Aspose.Cells文檔](https://reference。aspose.com/cells/net/).
 - **下載**：從取得最新版本 [Aspose 版本](https://releases。aspose.com/cells/net/).

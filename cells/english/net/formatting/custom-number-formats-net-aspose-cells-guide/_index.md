@@ -142,16 +142,21 @@ By following this guide, you've learned how to implement custom number formats i
 **Next Steps**: Experiment with other formatting options available within Aspose.Cells, such as conditional formatting or chart enhancements.
 
 ## FAQ Section
-1. **How do I obtain a temporary license for Aspose.Cells?**
-   - Apply at the [Temporary License Page](https://purchase.aspose.com/temporary-license/).
-2. **What formats are supported for custom number styles in Aspose.Cells?**
-   - Date, percentage, currency, and more, using standard Excel format strings.
-3. **Can I use Aspose.Cells with other .NET languages like VB.NET?**
-   - Yes, the library is compatible across all .NET-supported languages.
-4. **What should I do if my formatted numbers don't display correctly?**
-   - Double-check your custom number format string for typos or syntax errors.
-5. **Where can I find more examples of Aspose.Cells usage?**
-   - Explore detailed documentation and sample codes at [Aspose Documentation](https://reference.aspose.com/cells/net/).
+
+**How do I obtain a temporary license for Aspose.Cells?**  
+Apply at the [Temporary License Page](https://purchase.aspose.com/temporary-license/).
+
+**What formats are supported for custom number styles in Aspose.Cells?**  
+Date, percentage, currency, and more, using standard Excel format strings.
+
+**Can I use Aspose.Cells with other .NET languages like VB.NET?**  
+Yes, the library is compatible across all .NET-supported languages.
+
+**What should I do if my formatted numbers don't display correctly?**  
+Double-check your custom number format string for typos or syntax errors.
+
+**Where can I find more examples of Aspose.Cells usage?**  
+Explore detailed documentation and sample codes at [Aspose Documentation](https://reference.aspose.com/cells/net/).
 
 ## Resources
 - [Aspose.Cells for .NET Documentation](https://reference.aspose.com/cells/net/)

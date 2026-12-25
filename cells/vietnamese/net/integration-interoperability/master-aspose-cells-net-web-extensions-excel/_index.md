@@ -150,20 +150,20 @@ Sẵn sàng cải thiện ứng dụng Excel của bạn? Hãy thử triển kha
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Cells dành cho .NET là gì?**
-   Aspose.Cells for .NET là một thư viện cho phép các nhà phát triển tạo, sửa đổi và quản lý các tệp Excel theo cách lập trình trong môi trường .NET.
+**Aspose.Cells dành cho .NET là gì?**  
+Aspose.Cells for .NET là một thư viện cho phép các nhà phát triển tạo, sửa đổi và quản lý các tệp Excel theo cách lập trình trong môi trường .NET.
 
-2. **Tôi có thể truy cập tiện ích mở rộng web trong các phiên bản Excel cũ hơn bằng Aspose.Cells không?**
-   Để truy cập tiện ích mở rộng web, bạn cần sử dụng Aspose.Cells phiên bản 22.3 trở lên cho .NET.
+**Tôi có thể truy cập tiện ích mở rộng web trong các phiên bản Excel cũ hơn bằng Aspose.Cells không?**  
+Để truy cập tiện ích mở rộng web, bạn cần sử dụng Aspose.Cells phiên bản 22.3 trở lên cho .NET.
 
-3. **Làm thế nào để thiết lập giấy phép tạm thời cho Aspose.Cells?**
-   Thăm nom [Giấy phép tạm thời Aspose](https://purchase.aspose.com/temporary-license/) để yêu cầu một.
+**Làm thế nào để thiết lập giấy phép tạm thời cho Aspose.Cells?**  
+Thăm nom [Giấy phép tạm thời Aspose](https://purchase.aspose.com/temporary-license/) để yêu cầu một.
 
-4. **Một số vấn đề thường gặp khi truy cập vào ngăn tác vụ là gì?**
-   Đảm bảo tệp Excel của bạn chứa phần mở rộng web hợp lệ và đường dẫn trong mã của bạn được cấu hình chính xác.
+**Một số vấn đề thường gặp khi truy cập vào ngăn tác vụ là gì?**  
+Đảm bảo tệp Excel của bạn chứa phần mở rộng web hợp lệ và đường dẫn trong mã của bạn được cấu hình chính xác.
 
-5. **Tôi có thể tìm thêm tài nguyên về Aspose.Cells cho .NET ở đâu?**
-   Thăm nom [Tài liệu Aspose](https://reference.aspose.com/cells/net/) để có hướng dẫn toàn diện và tài liệu tham khảo API.
+**Tôi có thể tìm thêm tài nguyên về Aspose.Cells cho .NET ở đâu?**  
+Thăm nom [Tài liệu Aspose](https://reference.aspose.com/cells/net/) để có hướng dẫn toàn diện và tài liệu tham khảo API.
 
 ## Tài nguyên
 - **Tài liệu**: Khám phá hướng dẫn chi tiết tại [Tài liệu Aspose](https://reference.aspose.com/cells/net/).

@@ -153,16 +153,21 @@ Neste tutorial, exploramos a inicialização de um provedor de fluxo personaliza
 Pronto para implementar esta solução? Experimente configurar o Stream Provider no seu projeto hoje mesmo!
 
 ## Seção de perguntas frequentes
-1. **O que é um provedor de streaming e por que preciso de um?**
-   - Um provedor de fluxo gerencia caminhos de saída de arquivos dinamicamente, essencial para aplicativos que manipulam vários arquivos.
-2. **Como posso solucionar problemas com caminhos de arquivo que não estão sendo criados?**
-   - Verifique as permissões do diretório e certifique-se do caminho fornecido para `FileOutputStream` é válido.
-3. **É necessário fechar fluxos manualmente em Java?**
-   - Sim, fechar fluxos ajuda a evitar vazamentos de recursos e garante a integridade dos dados.
-4. **Esta implementação pode ser usada para outros formatos de arquivo além do Excel?**
-   - O Aspose.Cells manipula especificamente arquivos do Excel, mas conceitos semelhantes se aplicam a outras bibliotecas.
-5. **Como usar um provedor de fluxo personalizado melhora o desempenho?**
-   - Ele otimiza como e onde os arquivos são salvos, reduzindo as operações de E/S de disco e aumentando a eficiência.
+
+**O que é um provedor de streaming e por que preciso de um?**  
+Um provedor de fluxo gerencia caminhos de saída de arquivos dinamicamente, essencial para aplicativos que manipulam vários arquivos.
+
+**Como posso solucionar problemas com caminhos de arquivo que não estão sendo criados?**  
+Verifique as permissões do diretório e certifique-se do caminho fornecido para `FileOutputStream` é válido.
+
+**É necessário fechar fluxos manualmente em Java?**  
+Sim, fechar fluxos ajuda a evitar vazamentos de recursos e garante a integridade dos dados.
+
+**Esta implementação pode ser usada para outros formatos de arquivo além do Excel?**  
+O Aspose.Cells manipula especificamente arquivos do Excel, mas conceitos semelhantes se aplicam a outras bibliotecas.
+
+**Como usar um provedor de fluxo personalizado melhora o desempenho?**  
+Ele otimiza como e onde os arquivos são salvos, reduzindo as operações de E/S de disco e aumentando a eficiência.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/cells/java/)

@@ -133,16 +133,21 @@ Du har lärt dig hur du infogar en kolumn i en Excel-fil med Aspose.Cells för .
 - Integrera den här funktionen i ett större automatiseringsprojekt.
 
 ## FAQ-sektion
-1. **Vad är det primära användningsfallet för Aspose.Cells?**
-   - Automatisera manipulation av Excel-filer utan att Microsoft Office behöver installeras på din server.
-2. **Kan jag använda Aspose.Cells i en molnmiljö?**
-   - Ja, den stöder olika miljöer, inklusive .NET Core-applikationer och webbtjänster.
-3. **Hur hanterar jag stora datamängder effektivt med Aspose.Cells?**
-   - Använd batchbehandlingstekniker och optimera minnesanvändningen genom att kassera objekt snabbt.
-4. **Vilka typer av Excel-filer kan manipuleras med Aspose.Cells?**
-   - Du kan arbeta med XLS, XLSX och andra format som stöds.
-5. **Finns det ett sätt att testa Aspose.Cells innan man köper?**
-   - Ja, du kan börja med en gratis provperiod från deras [släppsida](https://releases.aspose.com/cells/net/).
+
+**Vad är det primära användningsfallet för Aspose.Cells?**  
+Automatisera manipulation av Excel-filer utan att Microsoft Office behöver installeras på din server.
+
+**Kan jag använda Aspose.Cells i en molnmiljö?**  
+Ja, den stöder olika miljöer, inklusive .NET Core-applikationer och webbtjänster.
+
+**Hur hanterar jag stora datamängder effektivt med Aspose.Cells?**  
+Använd batchbehandlingstekniker och optimera minnesanvändningen genom att kassera objekt snabbt.
+
+**Vilka typer av Excel-filer kan manipuleras med Aspose.Cells?**  
+Du kan arbeta med XLS, XLSX och andra format som stöds.
+
+**Finns det ett sätt att testa Aspose.Cells innan man köper?**  
+Ja, du kan börja med en gratis provperiod från deras [släppsida](https://releases.aspose.com/cells/net/).
 
 ## Resurser
 - **Dokumentation**För detaljerade API-referenser, besök [Asposes dokumentation](https://reference.aspose.com/cells/net/).

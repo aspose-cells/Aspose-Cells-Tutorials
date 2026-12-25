@@ -94,16 +94,22 @@ Nắm vững cách truy cập phạm vi hiển thị tối đa của một bản
 - Khám phá các tính năng bổ sung như định dạng ô và tạo biểu đồ.
 Sẵn sàng áp dụng giải pháp này vào thực tế chưa? Hãy thử áp dụng giải pháp này vào dự án tiếp theo của bạn!
 ## Phần Câu hỏi thường gặp
-1. **Phạm vi hiển thị tối đa trong Aspose.Cells cho Java là bao nhiêu?**
-   - Thuật ngữ này đề cập đến khối ô liền kề lớn nhất có thể nhìn thấy trên một màn hình hoặc trang trong bảng tính Excel.
-2. **Tôi có thể sử dụng Aspose.Cells mà không cần giấy phép không?**
-   - Có, nhưng chức năng bị hạn chế trong giai đoạn đánh giá.
-3. **Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả?**
-   - Sử dụng các tùy chọn phát trực tuyến do Aspose.Cells cung cấp để quản lý việc sử dụng bộ nhớ hiệu quả.
-4. **Một số vấn đề thường gặp khi truy cập phạm vi hiển thị là gì?**
-   - Đường dẫn tệp không chính xác hoặc giấy phép chưa được cấu hình có thể dẫn đến lỗi.
-5. **Tôi có thể tìm thêm thông tin về Aspose.Cells cho Java ở đâu?**
-   - Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/cells/java/) và khám phá nhiều tài nguyên khác nhau có sẵn trên trang web của họ.
+
+**Phạm vi hiển thị tối đa trong Aspose.Cells cho Java là bao nhiêu?**  
+Thuật ngữ này đề cập đến khối ô liền kề lớn nhất có thể nhìn thấy trên một màn hình hoặc trang trong bảng tính Excel.
+
+**Tôi có thể sử dụng Aspose.Cells mà không cần giấy phép không?**  
+Có, nhưng chức năng bị hạn chế trong giai đoạn đánh giá.
+
+**Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả?**  
+Sử dụng các tùy chọn phát trực tuyến do Aspose.Cells cung cấp để quản lý việc sử dụng bộ nhớ hiệu quả.
+
+**Một số vấn đề thường gặp khi truy cập phạm vi hiển thị là gì?**  
+Đường dẫn tệp không chính xác hoặc giấy phép chưa được cấu hình có thể dẫn đến lỗi.
+
+**Tôi có thể tìm thêm thông tin về Aspose.Cells cho Java ở đâu?**  
+Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/cells/java/) và khám phá nhiều tài nguyên khác nhau có sẵn trên trang web của họ.
+
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu tham khảo Java Aspose.Cells](https://reference.aspose.com/cells/java/)
 - **Tải xuống:** [Aspose phát hành](https://releases.aspose.com/cells/java/)

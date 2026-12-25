@@ -152,20 +152,20 @@ Gotowy, aby przenieść swoje umiejętności integracji Excela na wyższy poziom
 
 ## Sekcja FAQ
 
-1. **Czy mogę zastosować wiele niestandardowych silników obliczeniowych jednocześnie?**
-   - Nie, skoroszyt może wykorzystywać tylko jeden niestandardowy silnik na sesję obliczeniową. Możesz jednak przełączać się między różnymi silnikami w razie potrzeby.
+**Czy mogę zastosować wiele niestandardowych silników obliczeniowych jednocześnie?**  
+Nie, skoroszyt może wykorzystywać tylko jeden niestandardowy silnik na sesję obliczeniową. Możesz jednak przełączać się między różnymi silnikami w razie potrzeby.
 
-2. **Jaki wpływ na wydajność ma korzystanie z niestandardowego modułu obliczeniowego?**
-   - Niestandardowa logika może mieć wpływ na wydajność, jeśli nie zostanie odpowiednio zoptymalizowana. Upewnij się, że obliczenia są wydajne i przetestuj je na dużych zestawach danych, aby zidentyfikować potencjalne wąskie gardła.
+**Jaki wpływ na wydajność ma korzystanie z niestandardowego modułu obliczeniowego?**  
+Niestandardowa logika może mieć wpływ na wydajność, jeśli nie zostanie odpowiednio zoptymalizowana. Upewnij się, że obliczenia są wydajne i przetestuj je na dużych zestawach danych, aby zidentyfikować potencjalne wąskie gardła.
 
-3. **Jak mogę debugować problemy w moim niestandardowym silniku obliczeniowym?**
-   - Użyj rejestrowania w swoim `Calculate` metoda śledzenia wartości danych i przepływu logicznego, pomagająca zidentyfikować miejsca występowania błędów.
+**Jak mogę debugować problemy w moim niestandardowym silniku obliczeniowym?**  
+Użyj rejestrowania w swoim `Calculate` metoda śledzenia wartości danych i przepływu logicznego, pomagająca zidentyfikować miejsca występowania błędów.
 
-4. **Czy można rozszerzyć funkcje programu Excel poza SUMA?**
-   - Tak, możesz to pominąć `Calculate` metoda dla dowolnej nazwy funkcji poprzez sprawdzenie `data.FunctionName` w stosunku do żądanej formuły.
+**Czy można rozszerzyć funkcje programu Excel poza SUMA?**  
+Tak, możesz to pominąć `Calculate` metoda dla dowolnej nazwy funkcji poprzez sprawdzenie `data.FunctionName` w stosunku do żądanej formuły.
 
-5. **Gdzie mogę znaleźć więcej przykładów niestandardowych silników?**
-   - Dokumentacja i fora Aspose.Cells stanowią doskonałe źródła informacji, w których można poznać dodatkowe przypadki użycia i rozwiązania proponowane przez społeczność.
+**Gdzie mogę znaleźć więcej przykładów niestandardowych silników?**  
+Dokumentacja i fora Aspose.Cells stanowią doskonałe źródła informacji, w których można poznać dodatkowe przypadki użycia i rozwiązania proponowane przez społeczność.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/)

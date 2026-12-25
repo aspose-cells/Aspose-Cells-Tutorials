@@ -125,16 +125,21 @@ Anda telah mempelajari cara menerapkan pemformatan bersyarat dengan batas putus-
 - Bereksperimenlah dengan berbagai gaya dan warna batas untuk proyek Anda.
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells?**
-   - Pustaka yang memungkinkan pengembang untuk membuat, memanipulasi, dan memformat file Excel secara terprogram.
-2. **Hogyan telepíthetem az Aspose.Cells for .NET-et?**
-   - Gunakan .NET CLI atau Konsol Manajer Paket seperti yang ditunjukkan di atas.
-3. **Bisakah saya menerapkan beberapa kondisi dalam rentang yang tunggal?**
-   - Ya, tambahkan beberapa format kondisional ke area berbeda dalam lembar yang sama.
-4. **Apa saja masalah umum dengan pemformatan bersyarat?**
-   - Rentang yang salah dan kondisi yang salah konfigurasi sering terjadi. Periksa kembali pengaturan ini.
-5. **Bagaimana Aspose.Cells menangani kumpulan data besar?**
-   - Dirancang untuk manajemen memori yang efisien, tetapi memantau kinerja dengan data yang luas.
+
+**Mi az Aspose.Cells?**  
+Pustaka yang memungkinkan pengembang untuk membuat, memanipulasi, dan memformat file Excel secara terprogram.
+
+**Hogyan telepíthetem az Aspose.Cells for .NET-et?**  
+Gunakan .NET CLI atau Konsol Manajer Paket seperti yang ditunjukkan di atas.
+
+**Bisakah saya menerapkan beberapa kondisi dalam rentang yang tunggal?**  
+Ya, tambahkan beberapa format kondisional ke area berbeda dalam lembar yang sama.
+
+**Apa saja masalah umum dengan pemformatan bersyarat?**  
+Rentang yang salah dan kondisi yang salah konfigurasi sering terjadi. Periksa kembali pengaturan ini.
+
+**Bagaimana Aspose.Cells menangani kumpulan data besar?**  
+Dirancang untuk manajemen memori yang efisien, tetapi memantau kinerja dengan data yang luas.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

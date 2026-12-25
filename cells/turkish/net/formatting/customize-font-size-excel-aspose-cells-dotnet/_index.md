@@ -106,16 +106,22 @@ Sonraki Adımlar:
 - Renk, kalın veya italik yazı tipleri gibi diğer stil seçeneklerini deneyin
 Daha derine dalmaya hazır mısınız? Bu çözümleri bugün projelerinizde uygulamaya çalışın!
 ## SSS Bölümü (H2)
-1. **Yazı tipi boyutunun yanı sıra yazı tipi stillerini nasıl değiştirebilirim?**
-   - Kullanmak `style.Font.Bold`, `style.Font.Italic` Kalın ve italik stiller için.
-2. **Dizin oluşturma işlemi başarısız olursa ne olur?**
-   - Dosya izinlerini veya disk alanı sorunlarını kontrol edin.
-3. **Aspose.Cells büyük Excel dosyalarını verimli bir şekilde yönetebilir mi?**
-   - Evet, karmaşık elektronik tabloları yüksek performansla işlemek için optimize edilmiştir.
-4. **C# dışında başka programlama dilleri için destek var mı?**
-   - Aspose.Cells, .NET uyumlu birçok dili destekler ve ayrıca Java, Python vb. için kütüphanelere sahiptir.
-5. **Birden fazla hücreye aynı anda nasıl stil uygulayabilirim?**
-   - Stilleri aynı anda birden fazla hücreye uygulamak için bir döngü veya aralık seçimi kullanın.
+
+**Yazı tipi boyutunun yanı sıra yazı tipi stillerini nasıl değiştirebilirim?**  
+Kullanmak `style.Font.Bold`, `style.Font.Italic` Kalın ve italik stiller için.
+
+**Dizin oluşturma işlemi başarısız olursa ne olur?**  
+Dosya izinlerini veya disk alanı sorunlarını kontrol edin.
+
+**Aspose.Cells büyük Excel dosyalarını verimli bir şekilde yönetebilir mi?**  
+Evet, karmaşık elektronik tabloları yüksek performansla işlemek için optimize edilmiştir.
+
+**C# dışında başka programlama dilleri için destek var mı?**  
+Aspose.Cells, .NET uyumlu birçok dili destekler ve ayrıca Java, Python vb. için kütüphanelere sahiptir.
+
+**Birden fazla hücreye aynı anda nasıl stil uygulayabilirim?**  
+Stilleri aynı anda birden fazla hücreye uygulamak için bir döngü veya aralık seçimi kullanın.
+
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/)
 - [Aspose.Cells'i indirin](https://releases.aspose.com/cells/net/)

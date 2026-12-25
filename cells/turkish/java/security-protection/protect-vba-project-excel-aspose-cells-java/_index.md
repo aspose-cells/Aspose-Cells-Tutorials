@@ -144,20 +144,20 @@ Hemen harekete geçin ve bu çözümü projelerinize uygulamaya çalışın!
 
 ## SSS Bölümü
 
-1. **Aspose.Cells Nedir?**
-   - VBA proje koruması da dahil olmak üzere Excel dosyalarını yönetmek için güçlü bir Java kütüphanesidir.
+**Aspose.Cells Nedir?**  
+VBA proje koruması da dahil olmak üzere Excel dosyalarını yönetmek için güçlü bir Java kütüphanesidir.
 
-2. **Aspose.Cells için lisans nasıl alabilirim?**
-   - Ziyaret edin [satın alma sayfası](https://purchase.aspose.com/buy) veya tüm özellikleri kullanmaya başlamak için geçici lisans başvurusunda bulunabilirsiniz.
+**Aspose.Cells için lisans nasıl alabilirim?**  
+Ziyaret edin [satın alma sayfası](https://purchase.aspose.com/buy) veya tüm özellikleri kullanmaya başlamak için geçici lisans başvurusunda bulunabilirsiniz.
 
-3. **Aspose.Cells'i diğer Java framework'leriyle birlikte kullanabilir miyim?**
-   - Evet, Maven ve Gradle projeleriyle sorunsuz bir şekilde entegre olur ve bu sayede farklı ortamlarda çok yönlü kullanılabilir.
+**Aspose.Cells'i diğer Java framework'leriyle birlikte kullanabilir miyim?**  
+Evet, Maven ve Gradle projeleriyle sorunsuz bir şekilde entegre olur ve bu sayede farklı ortamlarda çok yönlü kullanılabilir.
 
-4. **VBA projem zaten korumalıysa ne olur?**
-   - Özelliklerine hala erişebilirsiniz; sadece korumayı ayarlarken doğru şifreye sahip olduğunuzdan emin olun.
+**VBA projem zaten korumalıysa ne olur?**  
+Özelliklerine hala erişebilirsiniz; sadece korumayı ayarlarken doğru şifreye sahip olduğunuzdan emin olun.
 
-5. **Büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**
-   - Performansı optimize etmek için Aspose.Cells'in bellek yönetimi özelliklerini ve Java'nın en iyi uygulamalarını kullanın.
+**Büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**  
+Performansı optimize etmek için Aspose.Cells'in bellek yönetimi özelliklerini ve Java'nın en iyi uygulamalarını kullanın.
 
 ## Kaynaklar
 

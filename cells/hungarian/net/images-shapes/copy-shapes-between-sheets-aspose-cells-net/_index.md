@@ -204,18 +204,14 @@ További információkért tekintse meg a dokumentációjukat a weboldalukon. [h
 
 ## GYIK szekció
 
-1. **Mire van szükségem az Aspose.Cells telepítéséhez a .NET projektemben?**
-   
-   A mellékelt .NET CLI vagy Package Manager Console parancsokkal adhatod hozzá az Aspose.Cells-t a projektedhez.
+**Mire van szükségem az Aspose.Cells telepítéséhez a .NET projektemben?**  
+A mellékelt .NET CLI vagy Package Manager Console parancsokkal adhatod hozzá az Aspose.Cells-t a projektedhez.
 
-2. **Használhatom az Aspose.Cells-t a Visual Studio régebbi verzióival?**
-   
-   Igen, kompatibilis a Visual Studio legújabb verzióival; ellenőrizze az adott verzió kompatibilitását a dokumentációs oldalon.
+**Használhatom az Aspose.Cells-t a Visual Studio régebbi verzióival?**  
+Igen, kompatibilis a Visual Studio legújabb verzióival; ellenőrizze az adott verzió kompatibilitását a dokumentációs oldalon.
 
-3. **Hogyan kezelhetem hatékonyan a memóriahasználatot, amikor nagyméretű Excel-fájlokkal dolgozom .NET-ben?**
-   
-   Használat után dobd ki az objektumokat és zárd be a streameket. Ha a teljesítmény problémát jelent, érdemes lehet darabokban feldolgozni az adatokat.
+**Hogyan kezelhetem hatékonyan a memóriahasználatot, amikor nagyméretű Excel-fájlokkal dolgozom .NET-ben?**  
+Használat után dobd ki az objektumokat és zárd be a streameket. Ha a teljesítmény problémát jelent, érdemes lehet darabokban feldolgozni az adatokat.
 
-4. **Képes az Aspose.Cells kezelni az összetett alakzatokat, például képeket és diagramokat?**
-   
-   Igen, támogatja az alakzatok széles skálájának másolását, beleértve a képeket, diagramokat és szövegdobozokat.
+**Képes az Aspose.Cells kezelni az összetett alakzatokat, például képeket és diagramokat?**  
+Igen, támogatja az alakzatok széles skálájának másolását, beleértve a képeket, diagramokat és szövegdobozokat.

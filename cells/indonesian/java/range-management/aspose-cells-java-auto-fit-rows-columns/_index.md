@@ -141,16 +141,20 @@ Siap untuk meningkatkan keterampilan manipulasi buku kerja Anda? Bereksperimenla
 
 ## GYIK szekció
 
-1. **Bagaimana cara menginstal Aspose.Cells untuk Java di proyek saya?**
-   - Gunakan dependensi Maven atau Gradle seperti yang ditunjukkan sebelumnya.
-2. **Bisakah saya menyesuaikan otomatis beberapa baris/kolom sekaligus?**
-   - Ya, ulangi indeks baris dan kolom untuk menerapkannya `autoFitRow` és `autoFitColumn`.
-3. **Bagaimana jika saya mengalami kesalahan saat menyimpan buku kerja?**
-   - Győződjön meg arról, hogy rendelkezik írási jogosultságokkal a kimeneti könyvtárhoz.
-4. **Apakah Aspose.Cells Java gratis untuk digunakan?**
-   - Versi uji coba tersedia; beli atau dapatkan lisensi sementara untuk akses penuh.
-5. **Bagaimana Aspose.Cells menangani file Excel berukuran besar secara efisien?**
-   - Ini menyediakan metode dan teknik manajemen memori yang dioptimalkan.
+**Bagaimana cara menginstal Aspose.Cells untuk Java di proyek saya?**  
+Gunakan dependensi Maven atau Gradle seperti yang ditunjukkan sebelumnya.
+
+**Bisakah saya menyesuaikan otomatis beberapa baris/kolom sekaligus?**  
+Ya, ulangi indeks baris dan kolom untuk menerapkannya `autoFitRow` és `autoFitColumn`.
+
+**Bagaimana jika saya mengalami kesalahan saat menyimpan buku kerja?**  
+Győződjön meg arról, hogy rendelkezik írási jogosultságokkal a kimeneti könyvtárhoz.
+
+**Apakah Aspose.Cells Java gratis untuk digunakan?**  
+Versi uji coba tersedia; beli atau dapatkan lisensi sementara untuk akses penuh.
+
+**Bagaimana Aspose.Cells menangani file Excel berukuran besar secara efisien?**  
+Ini menyediakan metode dan teknik manajemen memori yang dioptimalkan.
 
 ## Erőforrás
 

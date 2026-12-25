@@ -144,16 +144,21 @@ workbook.save(outDir + "/SSharedFormula_out.xlsx", SaveFormat.XLSX);
 이 기술을 실제로 활용할 준비가 되셨나요? 프로젝트에 이 솔루션을 구현하고 Excel 자동화의 힘을 직접 경험해 보세요!
 
 ## FAQ 섹션
-1. **Java용 Aspose.Cells란 무엇인가요?**
-   - Java 애플리케이션에서 Excel 파일을 프로그래밍 방식으로 조작할 수 있게 해주는 강력한 라이브러리입니다.
-2. **Maven이나 Gradle을 사용하여 Aspose.Cells를 설치하려면 어떻게 해야 하나요?**
-   - 종속성 구성에 대한 자세한 내용은 위의 설정 섹션을 참조하세요.
-3. **공유 수식을 모든 범위 크기에 적용할 수 있나요?**
-   - 네, 하지만 시스템 리소스가 넓은 범위를 수용할 만큼 충분한지 확인하세요.
-4. **Aspose.Cells는 어떤 파일 형식을 지원하나요?**
-   - XLSX, CSV 등 다양한 Excel 형식을 지원합니다.
-5. **Aspose.Cells에 대한 추가 문서는 어디에서 찾을 수 있나요?**
-   - 방문하세요 [Aspose 문서](https://reference.aspose.com/cells/java/) 포괄적인 가이드와 API 참조를 확인하세요.
+
+**Java용 Aspose.Cells란 무엇인가요?**  
+Java 애플리케이션에서 Excel 파일을 프로그래밍 방식으로 조작할 수 있게 해주는 강력한 라이브러리입니다.
+
+**Maven이나 Gradle을 사용하여 Aspose.Cells를 설치하려면 어떻게 해야 하나요?**  
+종속성 구성에 대한 자세한 내용은 위의 설정 섹션을 참조하세요.
+
+**공유 수식을 모든 범위 크기에 적용할 수 있나요?**  
+네, 하지만 시스템 리소스가 넓은 범위를 수용할 만큼 충분한지 확인하세요.
+
+**Aspose.Cells는 어떤 파일 형식을 지원하나요?**  
+XLSX, CSV 등 다양한 Excel 형식을 지원합니다.
+
+**Aspose.Cells에 대한 추가 문서는 어디에서 찾을 수 있나요?**  
+방문하세요 [Aspose 문서](https://reference.aspose.com/cells/java/) 포괄적인 가이드와 API 참조를 확인하세요.
 
 ## 자원
 - **선적 서류 비치:** [Aspose.Cells Java 참조](https://reference.aspose.com/cells/java/)

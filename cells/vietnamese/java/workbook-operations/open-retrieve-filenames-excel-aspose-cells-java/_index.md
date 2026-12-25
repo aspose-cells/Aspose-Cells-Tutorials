@@ -108,16 +108,21 @@ Bạn đã học cách mở tệp Excel 2007 XLSX và lấy tên tệp của t�
 Sẵn sàng để tiến xa hơn? Hãy thử nghiệm các khả năng khác nhau của Aspose.Cells và xem chúng có thể cải thiện ứng dụng Java của bạn như thế nào.
 
 ## Phần Câu hỏi thường gặp
-1. **Sự khác biệt giữa tệp XLS và XLSX là gì?**
-   - XLS là định dạng Excel cũ, trong khi XLSX là định dạng mới hơn dựa trên XML được giới thiệu trong Excel 2007.
-2. **Tôi có thể sử dụng Aspose.Cells với các định dạng bảng tính khác như CSV hoặc ODS không?**
-   - Có, Aspose.Cells hỗ trợ nhiều định dạng tệp khác nhau ngoài Excel.
-3. **Tôi phải xử lý ngoại lệ như thế nào khi mở tệp?**
-   - Sử dụng các khối try-catch để quản lý các ngoại lệ như `FileNotFoundException`.
-4. **Có giới hạn về kích thước tệp Excel mà tôi có thể xử lý bằng Aspose.Cells không?**
-   - Thư viện được thiết kế để xử lý các tập dữ liệu lớn, nhưng hiệu suất có thể thay đổi tùy theo tài nguyên hệ thống của bạn.
-5. **Tôi có thể sửa đổi tệp Excel sau khi mở bằng Aspose.Cells không?**
-   - Hoàn toàn có thể! Bạn có thể chỉnh sửa và lưu các thay đổi vào sổ làm việc bằng bộ tính năng phong phú của Aspose.Cells.
+
+**Sự khác biệt giữa tệp XLS và XLSX là gì?**  
+XLS là định dạng Excel cũ, trong khi XLSX là định dạng mới hơn dựa trên XML được giới thiệu trong Excel 2007.
+
+**Tôi có thể sử dụng Aspose.Cells với các định dạng bảng tính khác như CSV hoặc ODS không?**  
+Có, Aspose.Cells hỗ trợ nhiều định dạng tệp khác nhau ngoài Excel.
+
+**Tôi phải xử lý ngoại lệ như thế nào khi mở tệp?**  
+Sử dụng các khối try-catch để quản lý các ngoại lệ như `FileNotFoundException`.
+
+**Có giới hạn về kích thước tệp Excel mà tôi có thể xử lý bằng Aspose.Cells không?**  
+Thư viện được thiết kế để xử lý các tập dữ liệu lớn, nhưng hiệu suất có thể thay đổi tùy theo tài nguyên hệ thống của bạn.
+
+**Tôi có thể sửa đổi tệp Excel sau khi mở bằng Aspose.Cells không?**  
+Hoàn toàn có thể! Bạn có thể chỉnh sửa và lưu các thay đổi vào sổ làm việc bằng bộ tính năng phong phú của Aspose.Cells.
 
 ## Tài nguyên
 - [Tài liệu Java Aspose.Cells](https://reference.aspose.com/cells/java/)

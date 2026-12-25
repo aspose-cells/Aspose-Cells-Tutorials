@@ -140,22 +140,20 @@ A 欄保存類別標籤，B 欄則包含瀑布圖的數值。此佈局符合財�
 ### 我可以在哪裡找到更多 Aspose.Cells for Java 的資源與範例？
 請參閱 Aspose.Cells Java API 參考文件取得完整說明：https://reference.aspose.com/cells/java/（[Aspose.Cells Java API reference](https://reference.aspose.com/cells/java/)）。
 
-## 常見問答
+### 如何設定財務瀑布圖的圖表資料範圍？
+使用圖表系列的 `add` 方法，傳入包含數值的儲存格範圍，例如 `"B2:B6"`。
 
-**Q: 如何設定財務瀑布圖的圖表資料範圍？**  
-A: 使用圖表系列的 `add` 方法，傳入包含數值的儲存格範圍，例如 `"B2:B6"`。
+### 我可以將活頁簿匯出為 PDF 而非 XLSX 嗎？
+可以，呼叫 `workbook.save("WaterfallChart.pdf", SaveFormat.PDF);` 以產生 PDF 版本。
 
-**Q: 我可以將活頁簿匯出為 PDF 而非 XLSX 嗎？**  
-A: 可以，呼叫 `workbook.save("WaterfallChart.pdf", SaveFormat.PDF);` 以產生 PDF 版本。
+### 如果需要建立包含更多類別的瀑布圖該怎麼辦？
+同時擴展數值欄與類別欄的資料範圍，然後相應更新 `add` 與 `setCategoryData` 呼叫。
 
-**Q: 如果需要建立包含更多類別的瀑布圖該怎麼辦？**  
-A: 同時擴展數值欄與類別欄的資料範圍，然後相應更新 `add` 與 `setCategoryData` 呼叫。
+### 有沒有辦法自動格式化正負條形？
+迭代 `Series` 集合，根據每個數值的正負設定 `FillFormat` 顏色；Aspose.Cells 允許以程式方式套用條件格式。
 
-**Q: 有沒有辦法自動格式化正負條形？**  
-A: 迭代 `Series` 集合，根據每個數值的正負設定 `FillFormat` 顏色；Aspose.Cells 允許以程式方式套用條件格式。
-
-**Q: Aspose.Cells 支援圖表的動態資料更新嗎？**  
-A: 支援。修改儲存格數值後，只需重新儲存活頁簿——圖表會自動反映新資料。
+### Aspose.Cells 支援圖表的動態資料更新嗎？
+支援。修改儲存格數值後，只需重新儲存活頁簿——圖表會自動反映新資料。
 
 ---
 

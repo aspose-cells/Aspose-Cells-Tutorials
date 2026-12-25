@@ -164,20 +164,20 @@ Pronti per l'implementazione? Iniziate configurando il vostro ambiente e iniziat
 
 ## Sezione FAQ
 
-1. **Che cos'è Aspose.Cells per Java?**
-   - Si tratta di una potente libreria utilizzata per creare, modificare e convertire file Excel a livello di programmazione.
+**Che cos'è Aspose.Cells per Java?**  
+Si tratta di una potente libreria utilizzata per creare, modificare e convertire file Excel a livello di programmazione.
 
-2. **Come posso ottenere una licenza per Aspose.Cells?**
-   - È possibile acquisire una prova gratuita o acquistare una licenza completa da [Sito web di Aspose](https://purchase.aspose.com/buy).
+**Come posso ottenere una licenza per Aspose.Cells?**  
+È possibile acquisire una prova gratuita o acquistare una licenza completa da [Sito web di Aspose](https://purchase.aspose.com/buy).
 
-3. **Posso utilizzare font personalizzati in tutti i tipi di documenti Excel?**
-   - Sì, i font personalizzati possono essere applicati a vari tipi di documenti, a condizione che siano supportati da Aspose.Cells.
+**Posso utilizzare font personalizzati in tutti i tipi di documenti Excel?**  
+Sì, i font personalizzati possono essere applicati a vari tipi di documenti, a condizione che siano supportati da Aspose.Cells.
 
-4. **Cosa devo fare se un font non viene visualizzato correttamente?**
-   - Assicurati che il percorso del file del font sia corretto e che sia accessibile dalla tua applicazione.
+**Cosa devo fare se un font non viene visualizzato correttamente?**  
+Assicurati che il percorso del file del font sia corretto e che sia accessibile dalla tua applicazione.
 
-5. **Ci sono delle limitazioni al numero di font personalizzati che posso utilizzare?**
-   - Sebbene non ci siano limiti espliciti, è opportuno prestare attenzione alle risorse di sistema quando si utilizzano file di font numerosi o di grandi dimensioni.
+**Ci sono delle limitazioni al numero di font personalizzati che posso utilizzare?**  
+Sebbene non ci siano limiti espliciti, è opportuno prestare attenzione alle risorse di sistema quando si utilizzano file di font numerosi o di grandi dimensioni.
 
 ## Risorse
 - [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/java/)

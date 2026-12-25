@@ -159,16 +159,21 @@ Aby jeszcze lepiej poznać możliwości pakietu Aspose.Cells, warto zapoznać si
 **Następne kroki:** Eksperymentuj z różnymi ustawieniami strony i poznaj inne funkcjonalności udostępniane przez Aspose.Cells dla platformy .NET.
 
 ## Sekcja FAQ
-1. **Czy mogę zmienić orientację wielu arkuszy kalkulacyjnych jednocześnie?**
-   - Tak, powtórz `Worksheets` kolekcja umożliwiająca indywidualną modyfikację każdego arkusza.
-2. **Co zrobić, jeśli podczas konfiguracji wystąpi błąd?**
-   - Sprawdź środowisko i instalacje pakietów. Zapoznaj się z dokumentacją Aspose, aby uzyskać informacje na temat rozwiązywania problemów.
-3. **Jak zapewnić zgodność z różnymi wersjami programu Excel?**
-   - Aspose.Cells obsługuje szeroki zakres formatów Excela. Przetestuj swoje pliki w wielu wersjach, aby mieć pewność.
-4. **Czy mogę liczyć na pomoc, jeśli wystąpią jakieś problemy?**
-   - Tak, odwiedź [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9) aby uzyskać pomoc od ekspertów społeczności i pracowników Aspose.
-5. **Czy Aspose.Cells może wydajnie obsługiwać duże pliki Excela?**
-   - Jest zoptymalizowany pod kątem wydajności; jednak w celu uzyskania optymalnej szybkości przetwarzania należy rozważyć podzielenie bardzo dużych plików.
+
+**Czy mogę zmienić orientację wielu arkuszy kalkulacyjnych jednocześnie?**  
+Tak, powtórz `Worksheets` kolekcja umożliwiająca indywidualną modyfikację każdego arkusza.
+
+**Co zrobić, jeśli podczas konfiguracji wystąpi błąd?**  
+Sprawdź środowisko i instalacje pakietów. Zapoznaj się z dokumentacją Aspose, aby uzyskać informacje na temat rozwiązywania problemów.
+
+**Jak zapewnić zgodność z różnymi wersjami programu Excel?**  
+Aspose.Cells obsługuje szeroki zakres formatów Excela. Przetestuj swoje pliki w wielu wersjach, aby mieć pewność.
+
+**Czy mogę liczyć na pomoc, jeśli wystąpią jakieś problemy?**  
+Tak, odwiedź [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9) aby uzyskać pomoc od ekspertów społeczności i pracowników Aspose.
+
+**Czy Aspose.Cells może wydajnie obsługiwać duże pliki Excela?**  
+Jest zoptymalizowany pod kątem wydajności; jednak w celu uzyskania optymalnej szybkości przetwarzania należy rozważyć podzielenie bardzo dużych plików.
 
 ## Zasoby
 Więcej informacji na temat korzystania z Aspose.Cells dla .NET:

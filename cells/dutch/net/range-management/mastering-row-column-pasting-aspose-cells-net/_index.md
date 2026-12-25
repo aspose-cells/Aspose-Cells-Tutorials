@@ -145,16 +145,21 @@ Je begrijpt nu hoe je het moet gebruiken `CopyOptions` En `PasteOptions` Met Asp
 Klaar voor de volgende stap? Duik dieper in de officiële [documentatie](https://reference.aspose.com/cells/net/) en experimenteer met verschillende functies!
 
 ## FAQ-sectie
-1. **Wat is Aspose.Cells voor .NET?**
-   - Het is een bibliotheek die uitgebreide functionaliteit biedt voor het werken met Excel-bestanden in .NET-toepassingen.
-2. **Kan ik PasteOptions gebruiken om formules te kopiëren?**
-   - Ja, pas de `PasteType` in `PasteOptions` om indien nodig formules toe te voegen.
-3. **Hoe kan ik grote Excel-bestanden efficiënt verwerken?**
-   - Gebruik streaming- en objectverwijderingstechnieken voor beter geheugenbeheer.
-4. **Waar kan ik meer voorbeelden vinden van het gebruik van Aspose.Cells?**
-   - Bekijk hun [GitHub-repository](https://github.com/aspose-cells/Aspose.Cells-for-.NET) voor uitgebreide voorbeelden.
-5. **Welke ondersteuningsopties zijn beschikbaar als ik problemen ondervind?**
-   - Bezoek de [Aspose-forum](https://forum.aspose.com/c/cells/9) om hulp te krijgen van de community en het ondersteuningsteam.
+
+**Wat is Aspose.Cells voor .NET?**  
+Het is een bibliotheek die uitgebreide functionaliteit biedt voor het werken met Excel-bestanden in .NET-toepassingen.
+
+**Kan ik PasteOptions gebruiken om formules te kopiëren?**  
+Ja, pas de `PasteType` in `PasteOptions` om indien nodig formules toe te voegen.
+
+**Hoe kan ik grote Excel-bestanden efficiënt verwerken?**  
+Gebruik streaming- en objectverwijderingstechnieken voor beter geheugenbeheer.
+
+**Waar kan ik meer voorbeelden vinden van het gebruik van Aspose.Cells?**  
+Bekijk hun [GitHub-repository](https://github.com/aspose-cells/Aspose.Cells-for-.NET) voor uitgebreide voorbeelden.
+
+**Welke ondersteuningsopties zijn beschikbaar als ik problemen ondervind?**  
+Bezoek de [Aspose-forum](https://forum.aspose.com/c/cells/9) om hulp te krijgen van de community en het ondersteuningsteam.
 
 ## Bronnen
 - **Documentatie**: Ontdek gedetailleerde gidsen op [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/)

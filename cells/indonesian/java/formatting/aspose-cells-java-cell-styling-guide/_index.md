@@ -119,16 +119,22 @@ Bagian ini memperagakan cara memberi gaya pada sel menggunakan berbagai opsi gay
 Dengan mengikuti panduan ini, Anda sekarang memiliki alat untuk menata sel secara efisien dalam file Excel menggunakan Aspose.Cells untuk Java. Ini tidak hanya meningkatkan presentasi data Anda tetapi juga menghemat waktu dibandingkan dengan penyesuaian manual. Jelajahi lebih banyak fitur Aspose.Cells dengan mengunjungi [dokumentáció](https://reference.aspose.com/cells/java/).
 Siap untuk mulai menata lembar Excel Anda? Cobalah dan jelajahi kemungkinannya!
 ## GYIK szekció
-1. **Bagaimana cara mengatur font khusus dalam sel?**
-   - Használat `Font` metode kelas seperti `setFontName()` és `setBold()`.
-2. **Bisakah saya menerapkan gaya secara kondisional berdasarkan nilai sel?**
-   - Ya, gunakan logika Java untuk menentukan kondisi sebelum menerapkan gaya.
-3. **Bagaimana jika buku kerja saya berisi beberapa lembar?**
-   - Akses mereka menggunakan `getWorksheets().get(index)` módszer.
-4. **Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**
-   - Memproses data dalam potongan dan mengoptimalkan penggunaan memori dengan fitur streaming Aspose.
-5. **Di mana saya dapat menemukan pilihan gaya tambahan?**
-   - Konsultasikan dengan [Dokumentasi Aspose.Cells untuk Java](https://reference.aspose.com/cells/java/).
+
+**Bagaimana cara mengatur font khusus dalam sel?**  
+Használat `Font` metode kelas seperti `setFontName()` és `setBold()`.
+
+**Bisakah saya menerapkan gaya secara kondisional berdasarkan nilai sel?**  
+Ya, gunakan logika Java untuk menentukan kondisi sebelum menerapkan gaya.
+
+**Bagaimana jika buku kerja saya berisi beberapa lembar?**  
+Akses mereka menggunakan `getWorksheets().get(index)` módszer.
+
+**Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**  
+Memproses data dalam potongan dan mengoptimalkan penggunaan memori dengan fitur streaming Aspose.
+
+**Di mana saya dapat menemukan pilihan gaya tambahan?**  
+Konsultasikan dengan [Dokumentasi Aspose.Cells untuk Java](https://reference.aspose.com/cells/java/).
+
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/java/)
 - [Letöltési könyvtár](https://releases.aspose.com/cells/java/)

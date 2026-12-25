@@ -160,20 +160,20 @@ Anda kini telah menguasai pembuatan dan penggunaan rentang bernama dengan Aspose
 
 ## GYIK szekció
 
-1. **Bagaimana cara memperbarui rentang bernama?**
-   - Akses `Name` objek menggunakan `getNames().get(index)` dan memodifikasinya `RefersTo` ingatlan.
-   
-2. **Bisakah rentang bernama menjangkau beberapa sel?**
-   - Ya, Anda dapat mengaturnya `RefersTo` ke rentang sel seperti `"=Sheet1!$A$3:$B$10"`.
+**Bagaimana cara memperbarui rentang bernama?**  
+Akses `Name` objek menggunakan `getNames().get(index)` dan memodifikasinya `RefersTo` ingatlan.
 
-3. **Bagaimana jika rumus saya tidak diperbarui secara otomatis?**
-   - Mindenképpen hívd fel `book.calculateFormula()` setelah menetapkan nilai atau rumus.
+**Bisakah rentang bernama menjangkau beberapa sel?**  
+Ya, Anda dapat mengaturnya `RefersTo` ke rentang sel seperti `"=Sheet1!$A$3:$B$10"`.
 
-4. **Bagaimana cara menghapus rentang bernama?**
-   - Használat `worksheets.getNames().remove(index)` ahol `index` adalah posisi rentang bernama dalam koleksi.
+**Bagaimana jika rumus saya tidak diperbarui secara otomatis?**  
+Mindenképpen hívd fel `book.calculateFormula()` setelah menetapkan nilai atau rumus.
 
-5. **Apakah ada batasan jumlah rentang bernama?**
-   - Meskipun secara teknis terbatas, kendala praktis bergantung pada kompleksitas dan ukuran buku kerja Anda.
+**Bagaimana cara menghapus rentang bernama?**  
+Használat `worksheets.getNames().remove(index)` ahol `index` adalah posisi rentang bernama dalam koleksi.
+
+**Apakah ada batasan jumlah rentang bernama?**  
+Meskipun secara teknis terbatas, kendala praktis bergantung pada kompleksitas dan ukuran buku kerja Anda.
 
 ## Erőforrás
 

@@ -196,20 +196,20 @@ Ready to take your skills further? Try implementing these techniques in a real-w
 
 ## FAQ Section
 
-1. **Can I render multiple sheets into one image?**
-   - Yes, you can configure the `SheetRender` object to combine multiple sheets if needed.
+**Can I render multiple sheets into one image?**  
+Yes, you can configure the `SheetRender` object to combine multiple sheets if needed.
 
-2. **How do I handle large Excel files?**
-   - Use efficient memory management practices and consider breaking down large files into smaller sections for processing.
+**How do I handle large Excel files?**  
+Use efficient memory management practices and consider breaking down large files into smaller sections for processing.
 
-3. **Is Aspose.Cells free to use?**
-   - A trial version is available, but a license is required for full functionality without limitations.
+**Is Aspose.Cells free to use?**  
+A trial version is available, but a license is required for full functionality without limitations.
 
-4. **What are the supported image formats?**
-   - Aspose.Cells supports various formats like PNG, JPEG, and BMP.
+**What are the supported image formats?**  
+Aspose.Cells supports various formats like PNG, JPEG, and BMP.
 
-5. **How do I resolve rendering errors?**
-   - Check your configuration options and ensure the Excel file path is correct. Consult Aspose support forums if issues persist.
+**How do I resolve rendering errors?**  
+Check your configuration options and ensure the Excel file path is correct. Consult Aspose support forums if issues persist.
 
 ## Resources
 - Documentation: [Aspose.Cells Java Reference](https://reference.aspose.com/cells/java/)

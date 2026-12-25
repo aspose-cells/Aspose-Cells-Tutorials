@@ -110,16 +110,21 @@ for (int j = 0; j < sr.PageCount; j++)
 如需進一步了解，請查看 [Aspose.Cells文檔](https://reference。aspose.com/cells/net/).
 
 ## 常見問題部分
-1. **如何處理大型 Excel 文件？**
-   - 透過分塊處理並及時處理物件來優化記憶體。
-2. **我可以轉換為 TIFF 以外的格式嗎？**
-   - 是的，Aspose.Cells 支援多種圖像類型。調整 `ImageType` 因此。
-3. **轉換影像時常見的問題有哪些？**
-   - 確保所有工作表均正確載入；檢查檔案路徑和權限。
-4. **如何提高轉換速度？**
-   - 如果品質不是那麼重要，則降低影像分辨率，以減少處理時間。
-5. **我可以在哪裡獲得 Aspose.Cells 的支援？**
-   - 訪問 [Aspose 支援論壇](https://forum.aspose.com/c/cells/9) 尋求社區和專業援助。
+
+**如何處理大型 Excel 文件？**  
+透過分塊處理並及時處理物件來優化記憶體。
+
+**我可以轉換為 TIFF 以外的格式嗎？**  
+是的，Aspose.Cells 支援多種圖像類型。調整 `ImageType` 因此。
+
+**轉換影像時常見的問題有哪些？**  
+確保所有工作表均正確載入；檢查檔案路徑和權限。
+
+**如何提高轉換速度？**  
+如果品質不是那麼重要，則降低影像分辨率，以減少處理時間。
+
+**我可以在哪裡獲得 Aspose.Cells 的支援？**  
+訪問 [Aspose 支援論壇](https://forum.aspose.com/c/cells/9) 尋求社區和專業援助。
 
 ## 資源
 - **文件**： [Aspose.Cells文檔](https://reference.aspose.com/cells/net/)

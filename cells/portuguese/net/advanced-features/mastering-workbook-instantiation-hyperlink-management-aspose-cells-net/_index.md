@@ -136,20 +136,20 @@ Explore funcionalidades mais avançadas no [Documentação do Aspose.Cells](http
 
 ## Seção de perguntas frequentes
 
-1. **O que é uma pasta de trabalho no Aspose.Cells?**
-   - UM `Workbook` representa um arquivo Excel que pode conter várias planilhas e entradas de dados.
-   
-2. **Como adiciono mais hiperlinks a uma planilha?**
-   - Use o `Hyperlinks.Add()` método com diferentes referências de células e URLs.
+**O que é uma pasta de trabalho no Aspose.Cells?**  
+UM `Workbook` representa um arquivo Excel que pode conter várias planilhas e entradas de dados.
 
-3. **Posso modificar pastas de trabalho existentes em vez de criar novas?**
-   - Sim, carregue uma pasta de trabalho existente usando `new Workbook("existingFile.xlsx")`.
+**Como adiciono mais hiperlinks a uma planilha?**  
+Use o `Hyperlinks.Add()` método com diferentes referências de células e URLs.
 
-4. **Há alguma limitação no comprimento do texto do hiperlink no Aspose.Cells?**
-   - Geralmente não há um limite rígido, mas é uma boa prática manter os textos concisos.
+**Posso modificar pastas de trabalho existentes em vez de criar novas?**  
+Sim, carregue uma pasta de trabalho existente usando `new Workbook("existingFile.xlsx")`.
 
-5. **Quais são alguns problemas comuns ao salvar uma pasta de trabalho?**
-   - Certifique-se de que todas as manipulações de dados estejam concluídas e que o diretório de saída esteja especificado corretamente.
+**Há alguma limitação no comprimento do texto do hiperlink no Aspose.Cells?**  
+Geralmente não há um limite rígido, mas é uma boa prática manter os textos concisos.
+
+**Quais são alguns problemas comuns ao salvar uma pasta de trabalho?**  
+Certifique-se de que todas as manipulações de dados estejam concluídas e que o diretório de saída esteja especificado corretamente.
 
 ## Recursos
 

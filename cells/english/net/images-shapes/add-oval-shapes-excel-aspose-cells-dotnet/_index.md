@@ -220,16 +220,20 @@ In this tutorial, we explored how to add and configure oval shapes in Excel work
 
 ## FAQ Section
 
-1. **Can I use Aspose.Cells without a license?**
-   - Yes, but with some limitations. A trial version is available for testing purposes.
-2. **How do I change the color of an oval shape?**
-   - Use the `FillFormat` property to customize the fill color and style.
-3. **Is it possible to add text inside an oval shape?**
-   - Yes, you can insert text shapes within ovals using Aspose.Cells' API.
-4. **Can I automate this process for multiple files?**
-   - Absolutely, loop through your file set and apply these methods programmatically.
-5. **What are the system requirements for running Aspose.Cells?**
-   - It supports .NET Framework 2.0 and above, including .NET Core and .NET 5/6.
+**Can I use Aspose.Cells without a license?**  
+Yes, but with some limitations. A trial version is available for testing purposes.
+
+**How do I change the color of an oval shape?**  
+Use the `FillFormat` property to customize the fill color and style.
+
+**Is it possible to add text inside an oval shape?**  
+Yes, you can insert text shapes within ovals using Aspose.Cells' API.
+
+**Can I automate this process for multiple files?**  
+Absolutely, loop through your file set and apply these methods programmatically.
+
+**What are the system requirements for running Aspose.Cells?**  
+It supports .NET Framework 2.0 and above, including .NET Core and .NET 5/6.
 
 ## Resources
 - [Aspose.Cells Documentation](https://reference.aspose.com/cells/net/)

@@ -196,13 +196,18 @@ Aspose.Cells for Java'nın bu temel özelliklerini öğrenerek karmaşık Excel 
 Aspose.Cells'in kapsamlı içeriğine dalarak daha fazlasını keşfedin [belgeleme](https://reference.aspose.com/cells/java/) veya gelişmiş işlevsellik için diğer Java sistemleriyle entegre etmeyi deneyin.
 
 ## SSS Bölümü
-1. **Java için Aspose.Cells nedir?**
-   - Java uygulamalarında Excel dosyalarını yönetmek, veri işleme ve otomasyon görevlerini kolaylaştırmak için güçlü bir kütüphanedir.
-2. **Aspose.Cells kullanarak yazdırma başlıklarını nasıl ayarlarım?**
-   - Kullanın `PageSetup.setPrintTitleColumns()` Ve `setPrintTitleRows()` Sütun ve satırları yazdırma başlıkları olarak tanımlama yöntemleri.
-3. **Aspose.Cells büyük Excel dosyalarını verimli bir şekilde yönetebilir mi?**
-   - Evet, uygun kaynak yönetimi ve bellek kullanımında en iyi uygulamaları takip ederek.
-4. **Java'da Aspose.Cells için yaygın kullanım örnekleri nelerdir?**
-   - Finansal raporlama, veri aktarımı ve dinamik şablon oluşturma popüler uygulamalardır.
-5. **Aspose.Cells ile ilgili sorunları nasıl giderebilirim?**
-   - Danışın [resmi belgeler](https://reference.aspose.com/cells/java/) veya topluluk forumlarından destek alabilirsiniz.
+
+**Java için Aspose.Cells nedir?**  
+Java uygulamalarında Excel dosyalarını yönetmek, veri işleme ve otomasyon görevlerini kolaylaştırmak için güçlü bir kütüphanedir.
+
+**Aspose.Cells kullanarak yazdırma başlıklarını nasıl ayarlarım?**  
+Kullanın `PageSetup.setPrintTitleColumns()` Ve `setPrintTitleRows()` Sütun ve satırları yazdırma başlıkları olarak tanımlama yöntemleri.
+
+**Aspose.Cells büyük Excel dosyalarını verimli bir şekilde yönetebilir mi?**  
+Evet, uygun kaynak yönetimi ve bellek kullanımında en iyi uygulamaları takip ederek.
+
+**Java'da Aspose.Cells için yaygın kullanım örnekleri nelerdir?**  
+Finansal raporlama, veri aktarımı ve dinamik şablon oluşturma popüler uygulamalardır.
+
+**Aspose.Cells ile ilgili sorunları nasıl giderebilirim?**  
+Danışın [resmi belgeler](https://reference.aspose.com/cells/java/) veya topluluk forumlarından destek alabilirsiniz.

@@ -146,20 +146,20 @@ Pronti ad approfondire? Scoprite il [Documentazione di Aspose.Cells](https://ref
 
 ## Sezione FAQ
 
-1. **Cosa sono i metadati nei file Excel?**
-   - I metadati includono informazioni su un file Excel, come dettagli sulla paternità, data di creazione e proprietà personalizzate aggiunte per scopi specifici.
+**Cosa sono i metadati nei file Excel?**  
+I metadati includono informazioni su un file Excel, come dettagli sulla paternità, data di creazione e proprietà personalizzate aggiunte per scopi specifici.
 
-2. **Come posso aggiungere una licenza temporanea ad Aspose.Cells?**
-   - Visita il [pagina della licenza temporanea](https://purchase.aspose.com/temporary-license/) per richiederne uno. Seguire le istruzioni fornite lì.
+**Come posso aggiungere una licenza temporanea ad Aspose.Cells?**  
+Visita il [pagina della licenza temporanea](https://purchase.aspose.com/temporary-license/) per richiederne uno. Seguire le istruzioni fornite lì.
 
-3. **Posso usare Aspose.Cells con progetti .NET Core?**
-   - Sì, Aspose.Cells è compatibile sia con le applicazioni .NET Framework che .NET Core.
+**Posso usare Aspose.Cells con progetti .NET Core?**  
+Sì, Aspose.Cells è compatibile sia con le applicazioni .NET Framework che .NET Core.
 
-4. **Quali sono i problemi più comuni durante l'impostazione dei metadati?**
-   - Assicurati che i percorsi dei file siano corretti e di disporre delle autorizzazioni necessarie per leggere/scrivere i file in quelle posizioni.
+**Quali sono i problemi più comuni durante l'impostazione dei metadati?**  
+Assicurati che i percorsi dei file siano corretti e di disporre delle autorizzazioni necessarie per leggere/scrivere i file in quelle posizioni.
 
-5. **Come posso rimuovere le proprietà personalizzate del documento?**
-   - Utilizzo `meta.CustomDocumentProperties.Remove("PropertyName")` per eliminare proprietà specifiche.
+**Come posso rimuovere le proprietà personalizzate del documento?**  
+Utilizzo `meta.CustomDocumentProperties.Remove("PropertyName")` per eliminare proprietà specifiche.
 
 ## Risorse
 

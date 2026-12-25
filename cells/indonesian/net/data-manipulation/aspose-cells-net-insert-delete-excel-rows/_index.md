@@ -143,16 +143,21 @@ Anda kini telah menguasai cara memasukkan dan menghapus baris dalam buku kerja E
 Untuk penjelajahan lebih lanjut, pertimbangkan untuk mempelajari fitur lain yang ditawarkan oleh Aspose.Cells atau mengintegrasikannya dengan sistem tambahan seperti basis data atau aplikasi web.
 
 ## GYIK szekció
-1. **Berapa versi .NET minimum yang diperlukan?**
-   - Aspose.Cells mendukung .NET Framework 4.0 dan versi yang lebih baru, termasuk .NET Core.
-2. **Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**
-   - Memanfaatkan metode streaming yang disediakan oleh Aspose.Cells untuk mengelola penggunaan memori secara efektif.
-3. **Bisakah saya memanipulasi beberapa lembar kerja secara bersamaan?**
-   - Igen, ismételje meg a `Worksheets` koleksi untuk mengakses dan memodifikasi setiap lembar sesuai kebutuhan.
-4. **Apakah ada dukungan untuk format Excel yang berbeda?**
-   - Aspose.Cells mendukung berbagai format, termasuk XLSX, XLSM, dan CSV.
-5. **Di mana saya dapat menemukan contoh penggunaan Aspose.Cells yang lebih canggih?**
-   - Látogassa meg a [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/) átfogó útmutatókért és példákért.
+
+**Berapa versi .NET minimum yang diperlukan?**  
+Aspose.Cells mendukung .NET Framework 4.0 dan versi yang lebih baru, termasuk .NET Core.
+
+**Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**  
+Memanfaatkan metode streaming yang disediakan oleh Aspose.Cells untuk mengelola penggunaan memori secara efektif.
+
+**Bisakah saya memanipulasi beberapa lembar kerja secara bersamaan?**  
+Igen, ismételje meg a `Worksheets` koleksi untuk mengakses dan memodifikasi setiap lembar sesuai kebutuhan.
+
+**Apakah ada dukungan untuk format Excel yang berbeda?**  
+Aspose.Cells mendukung berbagai format, termasuk XLSX, XLSM, dan CSV.
+
+**Di mana saya dapat menemukan contoh penggunaan Aspose.Cells yang lebih canggih?**  
+Látogassa meg a [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/) átfogó útmutatókért és példákért.
 
 ## Erőforrás
 - **Dokumentáció:** Jelajahi panduan terperinci di [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/).

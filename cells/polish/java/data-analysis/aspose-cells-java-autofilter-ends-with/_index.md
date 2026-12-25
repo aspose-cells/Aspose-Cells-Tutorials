@@ -132,16 +132,20 @@ Gotowy, aby rozwinąć swoje umiejętności automatyzacji? Zanurz się głębiej
 
 ## Sekcja FAQ
 
-1. **Jak rozpocząć pracę z Aspose.Cells dla Java?** 
-   Dodaj zależność biblioteki za pomocą Maven lub Gradle, a następnie uzyskaj licencję od Aspose.
-2. **Czy mogę zastosować wiele filtrów jednocześnie?**
-   Tak, możesz zastosować różne kryteria filtrowania, aby jeszcze bardziej udoskonalić swój zbiór danych.
-3. **Co zrobić, jeśli moje dane nie są filtrowane zgodnie z oczekiwaniami?**
-   Upewnij się, że zakres jest ustawiony poprawnie i tekst jest dokładnie taki sam, z uwzględnieniem wielkości liter.
-4. **Czy Aspose.Cells nadaje się do zastosowań na dużą skalę?**
-   Oczywiście! Jest zaprojektowany dla solidności, co czyni go idealnym dla rozwiązań korporacyjnych.
-5. **Gdzie mogę znaleźć więcej przykładów wykorzystania autofiltrów?**
-   Przeglądaj oficjalną dokumentację i fora społeczności, aby zapoznać się z zaawansowanymi przypadkami użycia i przykładami kodu.
+**Jak rozpocząć pracę z Aspose.Cells dla Java?**  
+Dodaj zależność biblioteki za pomocą Maven lub Gradle, a następnie uzyskaj licencję od Aspose.
+
+**Czy mogę zastosować wiele filtrów jednocześnie?**  
+Tak, możesz zastosować różne kryteria filtrowania, aby jeszcze bardziej udoskonalić swój zbiór danych.
+
+**Co zrobić, jeśli moje dane nie są filtrowane zgodnie z oczekiwaniami?**  
+Upewnij się, że zakres jest ustawiony poprawnie i tekst jest dokładnie taki sam, z uwzględnieniem wielkości liter.
+
+**Czy Aspose.Cells nadaje się do zastosowań na dużą skalę?**  
+Oczywiście! Jest zaprojektowany dla solidności, co czyni go idealnym dla rozwiązań korporacyjnych.
+
+**Gdzie mogę znaleźć więcej przykładów wykorzystania autofiltrów?**  
+Przeglądaj oficjalną dokumentację i fora społeczności, aby zapoznać się z zaawansowanymi przypadkami użycia i przykładami kodu.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/java/)

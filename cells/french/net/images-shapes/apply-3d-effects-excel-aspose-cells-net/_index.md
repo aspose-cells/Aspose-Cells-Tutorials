@@ -159,20 +159,20 @@ Prêt à l'essayer ? Téléchargez la dernière version d'Aspose.Cells et comme
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Cells pour .NET ?**
-   - Une bibliothèque qui permet aux développeurs de gérer et de manipuler des fichiers Excel par programmation dans des applications .NET.
+**Qu'est-ce qu'Aspose.Cells pour .NET ?**  
+Une bibliothèque qui permet aux développeurs de gérer et de manipuler des fichiers Excel par programmation dans des applications .NET.
 
-2. **Puis-je appliquer des effets 3D à toutes les formes d’un fichier Excel ?**
-   - Oui, vous pouvez accéder et modifier n’importe quelle forme présente dans votre classeur en utilisant la même méthode décrite ci-dessus.
+**Puis-je appliquer des effets 3D à toutes les formes d’un fichier Excel ?**  
+Oui, vous pouvez accéder et modifier n’importe quelle forme présente dans votre classeur en utilisant la même méthode décrite ci-dessus.
 
-3. **Y a-t-il un impact sur les performances lors de l’application d’effets 3D ?**
-   - Bien que l'ajout d'effets puisse augmenter légèrement le temps de traitement, Aspose.Cells est optimisé pour une gestion efficace des fichiers volumineux.
+**Y a-t-il un impact sur les performances lors de l’application d’effets 3D ?**  
+Bien que l'ajout d'effets puisse augmenter légèrement le temps de traitement, Aspose.Cells est optimisé pour une gestion efficace des fichiers volumineux.
 
-4. **Comment obtenir une licence Aspose.Cells ?**
-   - Visitez leur site Web pour acheter ou acquérir une licence temporaire à des fins de test.
+**Comment obtenir une licence Aspose.Cells ?**  
+Visitez leur site Web pour acheter ou acquérir une licence temporaire à des fins de test.
 
-5. **Aspose.Cells peut-il s'intégrer à d'autres logiciels ?**
-   - Oui, il peut être intégré dans divers environnements et systèmes prenant en charge le développement .NET.
+**Aspose.Cells peut-il s'intégrer à d'autres logiciels ?**  
+Oui, il peut être intégré dans divers environnements et systèmes prenant en charge le développement .NET.
 
 ## Ressources
 

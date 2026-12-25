@@ -136,16 +136,21 @@ Sie haben nun gelernt, wie Sie mit Aspose.Cells für .NET eine Excel-Arbeitsmapp
 Um Ihre Fähigkeiten weiter zu verbessern, erkunden Sie zusätzliche Funktionen von Aspose.Cells wie Diagrammerstellung, Datenimport/-export und erweiterte Formatierungsoptionen.
 
 ## FAQ-Bereich
-1. **Wie kann ich mehrere Etiketten hinzufügen?**
-   - Verwenden Sie eine Schleife, um jedes Etikett einzeln zu erstellen und zu konfigurieren.
-2. **Kann ich das Arbeitsmappenformat ändern (z. B. XLSX)?**
-   - Ja, geben Sie das gewünschte Format in der Speichermethode an, wie `workbook.Save(OutputDir + "/book1.xlsx");`.
-3. **Was passiert, wenn meine Arbeitsmappe nicht richtig gespeichert wird?**
-   - Überprüfen Sie die Dateiberechtigungen und stellen Sie sicher, dass die Pfade korrekt sind.
-4. **Wie gehe ich mit Fehlern bei der Arbeitsmappenerstellung um?**
-   - Implementieren Sie Try-Catch-Blöcke, um Ausnahmen ordnungsgemäß zu verwalten.
-5. **Ist Aspose.Cells für andere Sprachen als C# verfügbar?**
-   - Ja, es unterstützt mehrere .NET-kompatible Sprachen.
+
+**Wie kann ich mehrere Etiketten hinzufügen?**  
+Verwenden Sie eine Schleife, um jedes Etikett einzeln zu erstellen und zu konfigurieren.
+
+**Kann ich das Arbeitsmappenformat ändern (z. B. XLSX)?**  
+Ja, geben Sie das gewünschte Format in der Speichermethode an, wie `workbook.Save(OutputDir + "/book1.xlsx");`.
+
+**Was passiert, wenn meine Arbeitsmappe nicht richtig gespeichert wird?**  
+Überprüfen Sie die Dateiberechtigungen und stellen Sie sicher, dass die Pfade korrekt sind.
+
+**Wie gehe ich mit Fehlern bei der Arbeitsmappenerstellung um?**  
+Implementieren Sie Try-Catch-Blöcke, um Ausnahmen ordnungsgemäß zu verwalten.
+
+**Ist Aspose.Cells für andere Sprachen als C# verfügbar?**  
+Ja, es unterstützt mehrere .NET-kompatible Sprachen.
 
 ## Ressourcen
 - [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/)

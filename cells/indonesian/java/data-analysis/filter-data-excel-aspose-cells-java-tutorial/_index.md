@@ -128,16 +128,21 @@ Sekarang, Anda seharusnya sudah memiliki pemahaman yang kuat tentang cara memfil
 **Következő lépések**:Coba terapkan solusi ini dalam proyek Anda sendiri untuk melihat manfaatnya secara langsung!
 
 ## GYIK szekció
-1. **Bisakah saya memuat file Excel tanpa bagan menggunakan Aspose.Cells?**
-   Ya, dengan pengaturan yang tepat `LoadDataFilterOptions`.
-2. **Format apa yang dapat saya gunakan untuk menyimpan buku kerja saya?**
-   Format seperti PDF, XLSX, dan CSV didukung.
-3. **Ingyenesen használható az Aspose.Cells?**
-   Menawarkan masa uji coba; untuk akses penuh, diperlukan pembelian.
-4. **Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**
-   Gunakan filter untuk memuat hanya bagian buku kerja yang diperlukan.
-5. **Bisakah pendekatan ini digunakan dalam aplikasi web?**
-   Tentu saja! Ideal untuk memuat data secara selektif sebelum ditampilkan di halaman web.
+
+**Bisakah saya memuat file Excel tanpa bagan menggunakan Aspose.Cells?**  
+Ya, dengan pengaturan yang tepat `LoadDataFilterOptions`.
+
+**Format apa yang dapat saya gunakan untuk menyimpan buku kerja saya?**  
+Format seperti PDF, XLSX, dan CSV didukung.
+
+**Ingyenesen használható az Aspose.Cells?**  
+Menawarkan masa uji coba; untuk akses penuh, diperlukan pembelian.
+
+**Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**  
+Gunakan filter untuk memuat hanya bagian buku kerja yang diperlukan.
+
+**Bisakah pendekatan ini digunakan dalam aplikasi web?**  
+Tentu saja! Ideal untuk memuat data secara selektif sebelum ditampilkan di halaman web.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

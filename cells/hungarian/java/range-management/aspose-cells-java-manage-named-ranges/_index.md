@@ -193,17 +193,17 @@ Most már elsajátítottad az elnevezett tartományok létrehozását, másolás
 
 ## GYIK szekció (H2)
 
-1. **Mi az Aspose.Cells?**
-   - Egy olyan könyvtár, amely lehetővé teszi a fejlesztők számára az Excel-fájlok programozott kezelését anélkül, hogy telepíteni kellene a Microsoft Office-t.
+**Mi az Aspose.Cells?**  
+Egy olyan könyvtár, amely lehetővé teszi a fejlesztők számára az Excel-fájlok programozott kezelését anélkül, hogy telepíteni kellene a Microsoft Office-t.
 
-2. **Használhatom az Aspose.Cells-t más programozási nyelvekkel?**
-   - Igen, elérhető .NET, Java, C++ és más platformokon, így sokoldalúan használható különböző platformokon.
+**Használhatom az Aspose.Cells-t más programozási nyelvekkel?**  
+Igen, elérhető .NET, Java, C++ és más platformokon, így sokoldalúan használható különböző platformokon.
 
-3. **Hogyan kezeljem hatékonyan a nagy adathalmazokat?**
-   - A teljesítmény fenntartása érdekében kötegelt műveleteket használjon, és gondosan kezelje a memóriahasználatot.
+**Hogyan kezeljem hatékonyan a nagy adathalmazokat?**  
+A teljesítmény fenntartása érdekében kötegelt műveleteket használjon, és gondosan kezelje a memóriahasználatot.
 
-4. **Van támogatás a különböző Excel formátumokhoz?**
-   - Igen, az Aspose.Cells számos Excel fájlformátumot támogat, beleértve az XLSX, XLS, CSV stb. fájlokat.
+**Van támogatás a különböző Excel formátumokhoz?**  
+Igen, az Aspose.Cells számos Excel fájlformátumot támogat, beleértve az XLSX, XLS, CSV stb. fájlokat.
 
-5. **Hol találok további forrásokat vagy közösségi segítséget?**
-   - Látogassa meg a [Aspose.Cells dokumentáció](https://docs.aspose.com/cells/java/) és csatlakozz hozzájuk [közösségi fórumok](https://forum.aspose.com/).
+**Hol találok további forrásokat vagy közösségi segítséget?**  
+Látogassa meg a [Aspose.Cells dokumentáció](https://docs.aspose.com/cells/java/) és csatlakozz hozzájuk [közösségi fórumok](https://forum.aspose.com/).

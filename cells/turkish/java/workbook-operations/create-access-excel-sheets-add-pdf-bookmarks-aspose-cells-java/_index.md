@@ -172,16 +172,21 @@ Aspose.Cells ile çalışırken şunları göz önünde bulundurun:
 Bu eğitim, Excel dosyalarını yüklemek, çalışma sayfalarına erişmek, PDF yer imleri oluşturmak ve çalışma kitabınızı gezilebilir bir PDF olarak kaydetmek için Aspose.Cells for Java'nın nasıl kullanılacağını göstermiştir. Bu adımlar, verimli veri yönetimini güçlendirir ve karmaşık elektronik tablolarla kullanıcı etkileşimini geliştirir. Daha fazla deneyerek Aspose.Cells'in diğer özelliklerini keşfedin.
 
 ## SSS Bölümü
-1. **Büyük Excel dosyalarını nasıl idare edebilirim?**
-   - İşlemleri daha küçük görevlere bölün ve verimli bellek uygulamalarını kullanın.
-2. **PDF'lerdeki yer imi görünümünü özelleştirebilir miyim?**
-   - Görünümleri, mevcut seçenekler aracılığıyla ayarlayın `PdfSaveOptions`.
-3. **Aspose.Cells Java Excel'in tüm sürümleriyle uyumlu mudur?**
-   - Evet, eski formatlar da dahil olmak üzere çeşitli sürümleri destekler `.xls` ve daha yenileri gibi `.xlsx`.
-4. **PDF dönüştürme sırasında hatalarla karşılaşırsam ne olur?**
-   - Metotlar tarafından atılan istisnaları kontrol edin ve kütüphane sürümünüzün güncel olduğundan emin olun.
-5. **Aspose.Cells desteğine nasıl erişebilirim?**
-   - Ziyaret etmek [Aspose'un Destek Forumu](https://forum.aspose.com/c/cells/9) Sorunlarınız veya sorularınız için yardıma ihtiyacınız varsa.
+
+**Büyük Excel dosyalarını nasıl idare edebilirim?**  
+İşlemleri daha küçük görevlere bölün ve verimli bellek uygulamalarını kullanın.
+
+**PDF'lerdeki yer imi görünümünü özelleştirebilir miyim?**  
+Görünümleri, mevcut seçenekler aracılığıyla ayarlayın `PdfSaveOptions`.
+
+**Aspose.Cells Java Excel'in tüm sürümleriyle uyumlu mudur?**  
+Evet, eski formatlar da dahil olmak üzere çeşitli sürümleri destekler `.xls` ve daha yenileri gibi `.xlsx`.
+
+**PDF dönüştürme sırasında hatalarla karşılaşırsam ne olur?**  
+Metotlar tarafından atılan istisnaları kontrol edin ve kütüphane sürümünüzün güncel olduğundan emin olun.
+
+**Aspose.Cells desteğine nasıl erişebilirim?**  
+Ziyaret etmek [Aspose'un Destek Forumu](https://forum.aspose.com/c/cells/9) Sorunlarınız veya sorularınız için yardıma ihtiyacınız varsa.
 
 ## Kaynaklar
 - Belgeler: [Aspose.Cells Java Referansı](https://reference.aspose.com/cells/java/)

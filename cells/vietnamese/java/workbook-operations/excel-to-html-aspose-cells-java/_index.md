@@ -114,16 +114,21 @@ Bằng cách tận dụng Aspose.Cells for Java, bạn có thể dễ dàng chuy
 Sẵn sàng chuyển đổi bảng tính của riêng bạn? Hãy bắt đầu bằng cách tích hợp các bước nêu trên vào dự án của bạn ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Cells for Java được sử dụng để làm gì?**
-   - Đây là thư viện hỗ trợ việc tạo, xử lý và chuyển đổi các tệp Excel trong các ứng dụng Java.
-2. **Làm thế nào để đảm bảo đầu ra HTML của tôi vẫn giữ nguyên định dạng?**
-   - Sử dụng `HtmlSaveOptions` với `setPresentationPreference(true)` để tăng cường khả năng hiển thị trực quan cho tệp HTML của bạn.
-3. **Aspose.Cells có thể xử lý các tệp Excel lớn một cách hiệu quả không?**
-   - Có, bằng cách sử dụng API phát trực tuyến và tối ưu hóa việc quản lý bộ nhớ trong Java.
-4. **Có thể chuyển đổi nhiều trang tính thành các trang HTML riêng biệt không?**
-   - Mặc dù không được đề cập trực tiếp ở đây, bạn có thể lặp lại từng bảng tính và lưu chúng riêng lẻ với các tùy chọn cụ thể.
-5. **Làm thế nào để khắc phục sự cố thường gặp với Aspose.Cells?**
-   - Kiểm tra [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9) để tìm giải pháp hoặc liên hệ với nhóm hỗ trợ của họ.
+
+**Aspose.Cells for Java được sử dụng để làm gì?**  
+Đây là thư viện hỗ trợ việc tạo, xử lý và chuyển đổi các tệp Excel trong các ứng dụng Java.
+
+**Làm thế nào để đảm bảo đầu ra HTML của tôi vẫn giữ nguyên định dạng?**  
+Sử dụng `HtmlSaveOptions` với `setPresentationPreference(true)` để tăng cường khả năng hiển thị trực quan cho tệp HTML của bạn.
+
+**Aspose.Cells có thể xử lý các tệp Excel lớn một cách hiệu quả không?**  
+Có, bằng cách sử dụng API phát trực tuyến và tối ưu hóa việc quản lý bộ nhớ trong Java.
+
+**Có thể chuyển đổi nhiều trang tính thành các trang HTML riêng biệt không?**  
+Mặc dù không được đề cập trực tiếp ở đây, bạn có thể lặp lại từng bảng tính và lưu chúng riêng lẻ với các tùy chọn cụ thể.
+
+**Làm thế nào để khắc phục sự cố thường gặp với Aspose.Cells?**  
+Kiểm tra [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9) để tìm giải pháp hoặc liên hệ với nhóm hỗ trợ của họ.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu tham khảo Java Aspose.Cells](https://reference.aspose.com/cells/java/)

@@ -135,20 +135,20 @@ Gotowy na głębsze zanurzenie? Wdróż to rozwiązanie w swoim projekcie już d
 
 ## Sekcja FAQ
 
-1. **Jak radzić sobie z wyjątkami podczas ładowania skoroszytów?** 
-   Użyj bloków try-catch w kodzie ładowania skoroszytu, aby sprawnie zarządzać błędami informującymi o tym, że plik nie został znaleziony lub że plik jest uszkodzony.
+**Jak radzić sobie z wyjątkami podczas ładowania skoroszytów?**  
+Użyj bloków try-catch w kodzie ładowania skoroszytu, aby sprawnie zarządzać błędami informującymi o tym, że plik nie został znaleziony lub że plik jest uszkodzony.
 
-2. **Czy mogę eksportować dane do formatów innych niż DataTables?**
-   Tak, Aspose.Cells obsługuje eksportowanie do różnych formatów, takich jak CSV, JSON i XML, za pomocą różnych metod dostępnych w bibliotece.
+**Czy mogę eksportować dane do formatów innych niż DataTables?**  
+Tak, Aspose.Cells obsługuje eksportowanie do różnych formatów, takich jak CSV, JSON i XML, za pomocą różnych metod dostępnych w bibliotece.
 
-3. **Co zrobić, jeśli mój zakres nazwany nie istnieje w skoroszycie?**
-   Zawsze sprawdzaj, czy po próbie pobrania nazwanego zakresu nie ma wartości null, aby uniknąć błędów w czasie wykonywania.
+**Co zrobić, jeśli mój zakres nazwany nie istnieje w skoroszycie?**  
+Zawsze sprawdzaj, czy po próbie pobrania nazwanego zakresu nie ma wartości null, aby uniknąć błędów w czasie wykonywania.
 
-4. **Jak ubiegać się o tymczasową licencję?**
-   Wykonaj kroki opisane w części „Uzyskiwanie licencji” i upewnij się, że ścieżka aplikacji wskazuje prawidłową lokalizację pliku licencji.
+**Jak ubiegać się o tymczasową licencję?**  
+Wykonaj kroki opisane w części „Uzyskiwanie licencji” i upewnij się, że ścieżka aplikacji wskazuje prawidłową lokalizację pliku licencji.
 
-5. **Jakie są najczęstsze pułapki przy korzystaniu z Aspose.Cells dla .NET?**
-   Do typowych problemów zalicza się nieprawidłowe skonfigurowanie licencji, zaniedbanie obsługi wyjątków lub zapomnienie o usuwaniu obiektów, co może prowadzić do wycieków pamięci.
+**Jakie są najczęstsze pułapki przy korzystaniu z Aspose.Cells dla .NET?**  
+Do typowych problemów zalicza się nieprawidłowe skonfigurowanie licencji, zaniedbanie obsługi wyjątków lub zapomnienie o usuwaniu obiektów, co może prowadzić do wycieków pamięci.
 
 ## Zasoby
 

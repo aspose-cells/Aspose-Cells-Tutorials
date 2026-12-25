@@ -129,16 +129,21 @@ In deze tutorial heb je geleerd hoe je een Excel-werkmap laadt en de XML-gegeven
 Overweeg om aanvullende functionaliteiten te verkennen, zoals het lezen, wijzigen of opslaan van Excel-bestanden in verschillende indelingen met Aspose.Cells.
 
 ## FAQ-sectie
-1. **Kan ik Aspose.Cells voor Java gebruiken zonder licentie?**
-   - Ja, u kunt beginnen met een gratis proefperiode, maar deze kan beperkingen hebben. Overweeg een tijdelijke of commerciële licentie aan te schaffen voor volledige functionaliteit.
-2. **Welke andere bestandsindelingen ondersteunt Aspose.Cells?**
-   - Naast Excel-bestanden ondersteunt Aspose.Cells CSV, ODS en meer. Raadpleeg de [documentatie](https://reference.aspose.com/cells/java/) voor meer informatie.
-3. **Hoe kan ik grote datasets efficiënt verwerken in Java met Aspose.Cells?**
-   - Zorg voor voldoende geheugen en overweeg om gegevens in kleinere stukken of batches te verwerken.
-4. **Wordt er ondersteuning geboden voor aangepaste XML-structuren bij het exporteren van gegevens?**
-   - Ja, u kunt de XML-uitvoer naar wens aanpassen door de werkmap en de inhoud ervan te bewerken voordat u deze exporteert.
-5. **Waar kan ik hulp krijgen als ik problemen ondervind?**
-   - Voor hulp kunt u terecht op de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9) waar u vragen kunt stellen of oplossingen van andere gebruikers kunt vinden.
+
+**Kan ik Aspose.Cells voor Java gebruiken zonder licentie?**  
+Ja, u kunt beginnen met een gratis proefperiode, maar deze kan beperkingen hebben. Overweeg een tijdelijke of commerciële licentie aan te schaffen voor volledige functionaliteit.
+
+**Welke andere bestandsindelingen ondersteunt Aspose.Cells?**  
+Naast Excel-bestanden ondersteunt Aspose.Cells CSV, ODS en meer. Raadpleeg de [documentatie](https://reference.aspose.com/cells/java/) voor meer informatie.
+
+**Hoe kan ik grote datasets efficiënt verwerken in Java met Aspose.Cells?**  
+Zorg voor voldoende geheugen en overweeg om gegevens in kleinere stukken of batches te verwerken.
+
+**Wordt er ondersteuning geboden voor aangepaste XML-structuren bij het exporteren van gegevens?**  
+Ja, u kunt de XML-uitvoer naar wens aanpassen door de werkmap en de inhoud ervan te bewerken voordat u deze exporteert.
+
+**Waar kan ik hulp krijgen als ik problemen ondervind?**  
+Voor hulp kunt u terecht op de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9) waar u vragen kunt stellen of oplossingen van andere gebruikers kunt vinden.
 
 ## Bronnen
 - **Documentatie**: Ontdek gedetailleerde handleidingen en API-referenties op [Aspose.Cells-documentatie](https://reference.aspose.com/cells/java/).

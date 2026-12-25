@@ -132,16 +132,21 @@ wb.save(outDir + "outputParsingPivotCachedRecordsWhileLoadingExcelFile.xlsx");
 **號召性用語**：嘗試在您的專案中實施此解決方案並與我們分享您的經驗！
 
 ## 常見問題部分
-1. **什麼是 Aspose.Cells for Java？**
-   - 用於在 Java 應用程式中以程式設計方式建立、修改和操作 Excel 檔案的程式庫。
-2. **如何設定 Aspose.Cells 的免費試用版？**
-   - 下載試用版 [Aspose 的發佈頁面](https://releases。aspose.com/cells/java/).
-3. **我可以將 Aspose.Cells 用於商業用途嗎？**
-   - 是的，透過以下方式購買許可證後 [Aspose 的購買門戶](https://purchase。aspose.com/buy).
-4. **在哪裡可以找到 Aspose.Cells 的文件？**
-   - 訪問 [官方文件頁面](https://reference。aspose.com/cells/java/).
-5. **如果我在使用 Aspose.Cells 時遇到問題怎麼辦？**
-   - 尋求支持 [Aspose 的論壇](https://forum.aspose.com/c/cells/9) 尋求幫助。
+
+**什麼是 Aspose.Cells for Java？**  
+用於在 Java 應用程式中以程式設計方式建立、修改和操作 Excel 檔案的程式庫。
+
+**如何設定 Aspose.Cells 的免費試用版？**  
+下載試用版 [Aspose 的發佈頁面](https://releases。aspose.com/cells/java/).
+
+**我可以將 Aspose.Cells 用於商業用途嗎？**  
+是的，透過以下方式購買許可證後 [Aspose 的購買門戶](https://purchase。aspose.com/buy).
+
+**在哪裡可以找到 Aspose.Cells 的文件？**  
+訪問 [官方文件頁面](https://reference。aspose.com/cells/java/).
+
+**如果我在使用 Aspose.Cells 時遇到問題怎麼辦？**  
+尋求支持 [Aspose 的論壇](https://forum.aspose.com/c/cells/9) 尋求幫助。
 
 ## 資源
 - **文件**： [Aspose.Cells for Java文檔](https://reference.aspose.com/cells/java/)

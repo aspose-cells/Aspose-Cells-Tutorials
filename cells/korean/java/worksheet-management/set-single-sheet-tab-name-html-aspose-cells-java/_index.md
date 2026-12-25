@@ -147,20 +147,20 @@ wb.save(outDir + "outputSampleSingleSheet.htm", options);
 
 ## FAQ 섹션
 
-1. **Maven/Gradle이 아닌 프로젝트에 Aspose.Cells를 어떻게 설치합니까?**
-   - JAR을 다운로드하세요 [Aspose.Cells 다운로드 페이지](https://releases.aspose.com/cells/java/) 클래스 경로에 추가하세요.
+**Maven/Gradle이 아닌 프로젝트에 Aspose.Cells를 어떻게 설치합니까?**  
+JAR을 다운로드하세요 [Aspose.Cells 다운로드 페이지](https://releases.aspose.com/cells/java/) 클래스 경로에 추가하세요.
 
-2. **HTML로 내보낼 때 탭 이름 외에 다른 것도 사용자 정의할 수 있나요?**
-   - 예, `HtmlSaveOptions` 인코딩, 이미지 내보내기 형식, CSS 스타일 컨트롤 등 다양한 사용자 정의 옵션을 제공합니다.
+**HTML로 내보낼 때 탭 이름 외에 다른 것도 사용자 정의할 수 있나요?**  
+예, `HtmlSaveOptions` 인코딩, 이미지 내보내기 형식, CSS 스타일 컨트롤 등 다양한 사용자 정의 옵션을 제공합니다.
 
-3. **Excel 파일에 여러 개의 시트가 있는 경우는 어떻게 되나요?**
-   - 현재 설정은 단일 시트 파일에 초점을 맞추고 있지만, 유사한 작업을 위해 여러 시트로 구성된 통합 문서의 각 시트를 반복할 수 있습니다.
+**Excel 파일에 여러 개의 시트가 있는 경우는 어떻게 되나요?**  
+현재 설정은 단일 시트 파일에 초점을 맞추고 있지만, 유사한 작업을 위해 여러 시트로 구성된 통합 문서의 각 시트를 반복할 수 있습니다.
 
-4. **내보낼 수 있는 Excel 파일의 크기에 제한이 있나요?**
-   - Aspose.Cells는 대용량 파일을 효율적으로 처리하지만, 성능은 시스템 리소스와 특정 구성에 따라 달라질 수 있습니다.
+**내보낼 수 있는 Excel 파일의 크기에 제한이 있나요?**  
+Aspose.Cells는 대용량 파일을 효율적으로 처리하지만, 성능은 시스템 리소스와 특정 구성에 따라 달라질 수 있습니다.
 
-5. **필요한 경우 추가 예제나 지원은 어디에서 찾을 수 있나요?**
-   - 더 탐색하기 [여기](https://reference.aspose.com/cells/java/) 문서에 포함시키고 커뮤니티 토론에 참여하세요. [Aspose 포럼](https://forum.aspose.com/c/cells/9).
+**필요한 경우 추가 예제나 지원은 어디에서 찾을 수 있나요?**  
+더 탐색하기 [여기](https://reference.aspose.com/cells/java/) 문서에 포함시키고 커뮤니티 토론에 참여하세요. [Aspose 포럼](https://forum.aspose.com/c/cells/9).
 
 ## 자원
 

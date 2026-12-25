@@ -150,16 +150,20 @@ Sẵn sàng bắt đầu chưa? Triển khai giải pháp này vào dự án ti�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Cells for .NET được sử dụng để làm gì?**
-   - Đây là một thư viện mạnh mẽ được sử dụng để tạo, sửa đổi và chuyển đổi các tệp Excel theo cách lập trình.
-2. **Làm thế nào tôi có thể hợp nhất nhiều tệp Excel một cách hiệu quả?**
-   - Sử dụng kỹ thuật xử lý hàng loạt để xử lý nhiều tệp cùng lúc mà không làm quá tải tài nguyên hệ thống.
-3. **Phải làm sao nếu tệp đã hợp nhất của tôi vượt quá giới hạn trang tính của Excel?**
-   - Hãy lưu ý đến giới hạn 1.048.576 hàng và 16.384 cột cho mỗi trang tính khi hợp nhất.
-4. **Tôi có thể sử dụng Aspose.Cells cho .NET trên bất kỳ nền tảng nào không?**
-   - Có, nó tương thích với Windows, Linux và macOS miễn là bạn có phiên bản .NET framework được hỗ trợ.
-5. **Tôi có được hỗ trợ nếu gặp vấn đề không?**
-   - Thăm nom [Diễn đàn hỗ trợ của Aspose](https://forum.aspose.com/c/cells/9) để được cộng đồng và nhóm hỗ trợ của Aspose giúp đỡ.
+**Aspose.Cells for .NET được sử dụng để làm gì?**  
+Đây là một thư viện mạnh mẽ được sử dụng để tạo, sửa đổi và chuyển đổi các tệp Excel theo cách lập trình.
+
+**Làm thế nào tôi có thể hợp nhất nhiều tệp Excel một cách hiệu quả?**  
+Sử dụng kỹ thuật xử lý hàng loạt để xử lý nhiều tệp cùng lúc mà không làm quá tải tài nguyên hệ thống.
+
+**Phải làm sao nếu tệp đã hợp nhất của tôi vượt quá giới hạn trang tính của Excel?**  
+Hãy lưu ý đến giới hạn 1.048.576 hàng và 16.384 cột cho mỗi trang tính khi hợp nhất.
+
+**Tôi có thể sử dụng Aspose.Cells cho .NET trên bất kỳ nền tảng nào không?**  
+Có, nó tương thích với Windows, Linux và macOS miễn là bạn có phiên bản .NET framework được hỗ trợ.
+
+**Tôi có được hỗ trợ nếu gặp vấn đề không?**  
+Thăm nom [Diễn đàn hỗ trợ của Aspose](https://forum.aspose.com/c/cells/9) để được cộng đồng và nhóm hỗ trợ của Aspose giúp đỡ.
 
 ## Tài nguyên
 

@@ -158,28 +158,23 @@ Als u de mogelijkheden van Aspose.Cells verder wilt verkennen, kunt u de uitgebr
 
 ## FAQ-sectie
 
-1. **Hoe verwijder ik meerdere rijen tegelijk?**
-   
-   Gebruik de `DeleteRows` methode, waarbij de startindex en het aantal te verwijderen rijen worden opgegeven:
-   ```csharp
+**Hoe verwijder ik meerdere rijen tegelijk?**  
+Gebruik de `DeleteRows` methode, waarbij de startindex en het aantal te verwijderen rijen worden opgegeven:
+```csharp
    worksheet.Cells.DeleteRows(2, 3); // Verwijdert 3 rijen vanaf rijindex 2
    ```
 
-2. **Kan Aspose.Cells grote Excel-bestanden efficiënt verwerken?**
-   
-   Ja, het is ontworpen voor prestaties met efficiënte geheugenbeheertechnieken.
+**Kan Aspose.Cells grote Excel-bestanden efficiënt verwerken?**  
+Ja, het is ontworpen voor prestaties met efficiënte geheugenbeheertechnieken.
 
-3. **Wat zijn de licentieopties voor Aspose.Cells?**
-   
-   U kunt beginnen met een gratis proefversie en vervolgens licenties aanschaffen op basis van uw behoeften.
+**Wat zijn de licentieopties voor Aspose.Cells?**  
+U kunt beginnen met een gratis proefversie en vervolgens licenties aanschaffen op basis van uw behoeften.
 
-4. **Is er ondersteuning beschikbaar als ik problemen ondervind?**
-   
-   De [Aspose-forum](https://forum.aspose.com/c/cells/9) is een uitstekende bron voor ondersteuning en hulp aan de gemeenschap.
+**Is er ondersteuning beschikbaar als ik problemen ondervind?**  
+De [Aspose-forum](https://forum.aspose.com/c/cells/9) is een uitstekende bron voor ondersteuning en hulp aan de gemeenschap.
 
-5. **Hoe kan ik cellen opmaken nadat ik rijen heb verwijderd?**
-   
-   Gebruik de `Cells` eigenschap om de cellen van uw werkblad te openen en indien nodig te stylen.
+**Hoe kan ik cellen opmaken nadat ik rijen heb verwijderd?**  
+Gebruik de `Cells` eigenschap om de cellen van uw werkblad te openen en indien nodig te stylen.
 
 ## Bronnen
 

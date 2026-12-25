@@ -155,20 +155,20 @@ Các bước tiếp theo có thể bao gồm khám phá các tùy chọn định
 
 ## Phần Câu hỏi thường gặp
 
-1. **Công dụng chính của Aspose.Cells cho .NET là gì?**
-   - Nó được sử dụng để thao tác các tệp Excel theo chương trình, cung cấp nhiều chức năng bao gồm đọc, ghi và định dạng ô.
-   
-2. **Tôi có thể áp dụng kiểu cho toàn bộ cột hoặc hàng bằng Aspose.Cells không?**
-   - Có, bạn có thể mở rộng logic ứng dụng kiểu từ các ô riêng lẻ sang các phạm vi bao gồm toàn bộ hàng hoặc cột.
+**Công dụng chính của Aspose.Cells cho .NET là gì?**  
+Nó được sử dụng để thao tác các tệp Excel theo chương trình, cung cấp nhiều chức năng bao gồm đọc, ghi và định dạng ô.
 
-3. **Có thể lưu tệp ở định dạng khác ngoài Excel 97-2003 không?**
-   - Chắc chắn rồi! Aspose.Cells hỗ trợ nhiều định dạng tệp khác nhau bao gồm XLSX và PDF.
+**Tôi có thể áp dụng kiểu cho toàn bộ cột hoặc hàng bằng Aspose.Cells không?**  
+Có, bạn có thể mở rộng logic ứng dụng kiểu từ các ô riêng lẻ sang các phạm vi bao gồm toàn bộ hàng hoặc cột.
 
-4. **Làm thế nào để xử lý hiệu quả các tập dữ liệu lớn bằng Aspose.Cells?**
-   - Sử dụng API phát trực tuyến do Aspose cung cấp để xử lý các tập dữ liệu lớn mà không tốn quá nhiều bộ nhớ.
+**Có thể lưu tệp ở định dạng khác ngoài Excel 97-2003 không?**  
+Chắc chắn rồi! Aspose.Cells hỗ trợ nhiều định dạng tệp khác nhau bao gồm XLSX và PDF.
 
-5. **Tôi có thể áp dụng định dạng có điều kiện bằng Aspose.Cells không?**
-   - Có, thư viện hỗ trợ thiết lập kiểu dựa trên quy tắc để tăng khả năng đọc báo cáo và trích xuất thông tin chi tiết.
+**Làm thế nào để xử lý hiệu quả các tập dữ liệu lớn bằng Aspose.Cells?**  
+Sử dụng API phát trực tuyến do Aspose cung cấp để xử lý các tập dữ liệu lớn mà không tốn quá nhiều bộ nhớ.
+
+**Tôi có thể áp dụng định dạng có điều kiện bằng Aspose.Cells không?**  
+Có, thư viện hỗ trợ thiết lập kiểu dựa trên quy tắc để tăng khả năng đọc báo cáo và trích xuất thông tin chi tiết.
 
 ## Tài nguyên
 

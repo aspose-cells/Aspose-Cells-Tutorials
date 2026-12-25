@@ -130,16 +130,21 @@ Ya domina la creación y el guardado de tablas dinámicas con Aspose.Cells para 
 - Explore capacidades adicionales de Aspose.Cells, como gráficos y formato.
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo instalo Aspose.Cells para Java?**
-   - Utilice Maven o Gradle para agregar dependencias como se muestra en la sección de configuración.
-2. **¿Puedo utilizar una versión gratuita de Aspose.Cells?**
-   - Sí, hay una versión de prueba disponible con funcionalidad limitada.
-3. **¿Qué formatos de archivos admite Aspose.Cells?**
-   - Admite varios formatos, incluidos XLSX, CSV y ODS, entre otros.
-4. **¿Es posible crear gráficos en Aspose.Cells?**
-   - Por supuesto, Aspose.Cells permite amplias capacidades de creación de gráficos.
-5. **¿Cómo puedo optimizar el rendimiento con grandes conjuntos de datos?**
-   - Optimice el uso de la memoria administrando los ciclos de vida de los objetos y utilizando estructuras de datos eficientes.
+
+**¿Cómo instalo Aspose.Cells para Java?**  
+Utilice Maven o Gradle para agregar dependencias como se muestra en la sección de configuración.
+
+**¿Puedo utilizar una versión gratuita de Aspose.Cells?**  
+Sí, hay una versión de prueba disponible con funcionalidad limitada.
+
+**¿Qué formatos de archivos admite Aspose.Cells?**  
+Admite varios formatos, incluidos XLSX, CSV y ODS, entre otros.
+
+**¿Es posible crear gráficos en Aspose.Cells?**  
+Por supuesto, Aspose.Cells permite amplias capacidades de creación de gráficos.
+
+**¿Cómo puedo optimizar el rendimiento con grandes conjuntos de datos?**  
+Optimice el uso de la memoria administrando los ciclos de vida de los objetos y utilizando estructuras de datos eficientes.
 
 ## Recursos
 - [Documentación de Aspose.Cells](https://reference.aspose.com/cells/java/)

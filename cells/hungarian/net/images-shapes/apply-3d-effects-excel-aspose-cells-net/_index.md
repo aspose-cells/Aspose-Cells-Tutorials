@@ -159,20 +159,20 @@ Készen állsz kipróbálni? Töltsd le az Aspose.Cells legújabb verzióját, �
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells .NET-hez?**
-   - Egy olyan függvénytár, amely lehetővé teszi a fejlesztők számára az Excel-fájlok programozott kezelését és manipulálását .NET-alkalmazásokban.
+**Mi az Aspose.Cells .NET-hez?**  
+Egy olyan függvénytár, amely lehetővé teszi a fejlesztők számára az Excel-fájlok programozott kezelését és manipulálását .NET-alkalmazásokban.
 
-2. **Alkalmazhatok 3D effektusokat egy Excel-fájl összes alakzatára?**
-   - Igen, a munkafüzetben található bármely alakzatot elérheti és módosíthatja a fent leírt módszerrel.
+**Alkalmazhatok 3D effektusokat egy Excel-fájl összes alakzatára?**  
+Igen, a munkafüzetben található bármely alakzatot elérheti és módosíthatja a fent leírt módszerrel.
 
-3. **Van-e teljesítménybeli hatása a 3D effektusok alkalmazásának?**
-   - Bár az effektek hozzáadása kissé növelheti a feldolgozási időt, az Aspose.Cells a nagy fájlok hatékony kezelésére van optimalizálva.
+**Van-e teljesítménybeli hatása a 3D effektusok alkalmazásának?**  
+Bár az effektek hozzáadása kissé növelheti a feldolgozási időt, az Aspose.Cells a nagy fájlok hatékony kezelésére van optimalizálva.
 
-4. **Hogyan szerezhetek Aspose.Cells licencet?**
-   - Látogasson el a weboldalukra, ha tesztelési célú ideiglenes licencet szeretne vásárolni vagy beszerezni.
+**Hogyan szerezhetek Aspose.Cells licencet?**  
+Látogasson el a weboldalukra, ha tesztelési célú ideiglenes licencet szeretne vásárolni vagy beszerezni.
 
-5. **Integrálható-e az Aspose.Cells más szoftverekkel?**
-   - Igen, integrálható különféle környezetekbe és .NET fejlesztést támogató rendszerekbe.
+**Integrálható-e az Aspose.Cells más szoftverekkel?**  
+Igen, integrálható különféle környezetekbe és .NET fejlesztést támogató rendszerekbe.
 
 ## Erőforrás
 

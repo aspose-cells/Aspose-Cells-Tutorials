@@ -130,16 +130,21 @@ Aspose.Cells for .NET은 다양한 실제 시나리오에 적용될 수 있습�
 **다음 단계**: Aspose.Cells for .NET을 사용하여 현재 워크플로의 특정 부분을 자동화하는 작은 프로젝트를 구현해 보세요. 차트 생성이나 데이터 유효성 검사와 같은 추가 기능을 살펴보고 툴킷을 확장해 보세요.
 
 ## FAQ 섹션
-1. **Aspose.Cells for .NET이란 무엇인가요?**
-   - .NET 애플리케이션에서 Excel 파일을 관리하기 위한 강력한 라이브러리로, 통합 문서 생성, 수식 계산, 시트 관리와 같은 기능을 제공합니다.
-2. **.NET용 Aspose.Cells를 어떻게 설치하나요?**
-   - 이전에 보여준 대로 NuGet 패키지 관리자나 .NET CLI를 사용해 프로젝트에 추가하세요.
-3. **라이선스를 구매하지 않고도 Aspose.Cells를 사용할 수 있나요?**
-   - 네, 무료 체험판으로 시작해서 필요한 경우 임시 라이선스를 요청할 수 있습니다.
-4. **Aspose.Cells를 사용하여 Excel에서 행/열을 삭제할 때 참조를 어떻게 업데이트합니까?**
-   - 사용 `DeleteOptions` 와 함께 `UpdateReference` 속성이 true로 설정되었습니다.
-5. **.NET용 Aspose.Cells에 대한 추가 문서는 어디에서 찾을 수 있나요?**
-   - 방문하다 [Aspose 공식 문서](https://reference.aspose.com/cells/net/) 포괄적인 가이드와 예시를 확인하세요.
+
+**Aspose.Cells for .NET이란 무엇인가요?**  
+.NET 애플리케이션에서 Excel 파일을 관리하기 위한 강력한 라이브러리로, 통합 문서 생성, 수식 계산, 시트 관리와 같은 기능을 제공합니다.
+
+**.NET용 Aspose.Cells를 어떻게 설치하나요?**  
+이전에 보여준 대로 NuGet 패키지 관리자나 .NET CLI를 사용해 프로젝트에 추가하세요.
+
+**라이선스를 구매하지 않고도 Aspose.Cells를 사용할 수 있나요?**  
+네, 무료 체험판으로 시작해서 필요한 경우 임시 라이선스를 요청할 수 있습니다.
+
+**Aspose.Cells를 사용하여 Excel에서 행/열을 삭제할 때 참조를 어떻게 업데이트합니까?**  
+사용 `DeleteOptions` 와 함께 `UpdateReference` 속성이 true로 설정되었습니다.
+
+**.NET용 Aspose.Cells에 대한 추가 문서는 어디에서 찾을 수 있나요?**  
+방문하다 [Aspose 공식 문서](https://reference.aspose.com/cells/net/) 포괄적인 가이드와 예시를 확인하세요.
 
 ## 자원
 - **선적 서류 비치**: 자세한 가이드를 살펴보세요 [Aspose 문서](https://reference.aspose.com/cells/net/)

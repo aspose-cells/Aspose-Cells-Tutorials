@@ -181,20 +181,20 @@ Sonraki adımlar arasında farklı veri kümeleriyle denemeler yapmak ve raporla
 
 ## SSS Bölümü
 
-1. **Lisans olmadan Aspose.Cells for Java'yı kullanabilir miyim?**
-   - Evet, ancak oluşturulan belgelerde değerlendirme filigranları gibi bazı sınırlamalarla.
+**Lisans olmadan Aspose.Cells for Java'yı kullanabilir miyim?**  
+Evet, ancak oluşturulan belgelerde değerlendirme filigranları gibi bazı sınırlamalarla.
 
-2. **Aspose.Cells'i kullanarak Excel'de büyük veri kümelerini nasıl işlerim?**
-   - Verimli veri yükleme tekniklerini kullanın ve Java uygulamanızın bellek yönetimini optimize edin.
+**Aspose.Cells'i kullanarak Excel'de büyük veri kümelerini nasıl işlerim?**  
+Verimli veri yükleme tekniklerini kullanın ve Java uygulamanızın bellek yönetimini optimize edin.
 
-3. **Bir çalışma kitabında birden fazla pivot tablo oluşturmak mümkün müdür?**
-   - Kesinlikle, tek bir çalışma kitabının içindeki farklı çalışma sayfalarına birden fazla pivot tablo ekleyebilirsiniz.
+**Bir çalışma kitabında birden fazla pivot tablo oluşturmak mümkün müdür?**  
+Kesinlikle, tek bir çalışma kitabının içindeki farklı çalışma sayfalarına birden fazla pivot tablo ekleyebilirsiniz.
 
-4. **Pivot tablo alanlarını biçimlendirmek için en iyi uygulamalar nelerdir?**
-   - Tutarlılığı ve okunabilirliği korumak için Aspose.Cells'in yerleşik stillerini ve biçimlerini kullanın.
+**Pivot tablo alanlarını biçimlendirmek için en iyi uygulamalar nelerdir?**  
+Tutarlılığı ve okunabilirliği korumak için Aspose.Cells'in yerleşik stillerini ve biçimlerini kullanın.
 
-5. **Aspose.Cells kullanarak Excel'de var olan bir pivot tabloyu nasıl güncellerim?**
-   - Pivot tablo nesnesine erişin, özelliklerini veya veri kaynaklarını değiştirin ve çalışma kitabını yeniden kaydedin.
+**Aspose.Cells kullanarak Excel'de var olan bir pivot tabloyu nasıl güncellerim?**  
+Pivot tablo nesnesine erişin, özelliklerini veya veri kaynaklarını değiştirin ve çalışma kitabını yeniden kaydedin.
 
 ## Kaynaklar
 

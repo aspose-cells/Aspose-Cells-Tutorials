@@ -126,16 +126,21 @@ Saat bekerja dengan Aspose.Cells dan Java, pertimbangkan tips berikut:
 Dengan mengikuti panduan ini, Anda telah mempelajari cara memanipulasi arah teks dalam komentar Excel menggunakan Aspose.Cells untuk Java. Fitur ini secara signifikan meningkatkan kejelasan dokumen, terutama dalam lingkungan multibahasa. Jelajahi fungsi Aspose.Cells lainnya atau integrasikan solusi Anda dengan sistem yang lebih besar berikutnya!
 
 ## GYIK szekció
-1. **Apa itu Aspose.Cells untuk Java?**
-   - Pustaka yang menyediakan kemampuan untuk bekerja dengan berkas Excel dalam aplikasi Java.
-2. **Bisakah saya mengubah arah teks di komentar yang ada?**
-   - Ya, Anda dapat mengubah properti komentar yang ada seperti ditunjukkan di atas.
-3. **Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**
-   - Gunakan fitur streaming Aspose.Cells dan muat hanya bagian file yang diperlukan untuk menghemat memori.
-4. **Bagaimana jika perataan teks saya tidak berfungsi seperti yang diharapkan?**
-   - Periksa kembali pengaturan penyelarasan Anda, pastikan Anda menggunakan enum yang benar, dan verifikasi bahwa objek komentar direferensikan dengan benar.
-5. **Apakah ada cara untuk mengotomatiskan proses ini untuk banyak file?**
-   - Ya, dengan mengulangi kumpulan file dalam Java, terapkan perubahan ini secara terprogram di seluruh dokumen.
+
+**Apa itu Aspose.Cells untuk Java?**  
+Pustaka yang menyediakan kemampuan untuk bekerja dengan berkas Excel dalam aplikasi Java.
+
+**Bisakah saya mengubah arah teks di komentar yang ada?**  
+Ya, Anda dapat mengubah properti komentar yang ada seperti ditunjukkan di atas.
+
+**Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**  
+Gunakan fitur streaming Aspose.Cells dan muat hanya bagian file yang diperlukan untuk menghemat memori.
+
+**Bagaimana jika perataan teks saya tidak berfungsi seperti yang diharapkan?**  
+Periksa kembali pengaturan penyelarasan Anda, pastikan Anda menggunakan enum yang benar, dan verifikasi bahwa objek komentar direferensikan dengan benar.
+
+**Apakah ada cara untuk mengotomatiskan proses ini untuk banyak file?**  
+Ya, dengan mengulangi kumpulan file dalam Java, terapkan perubahan ini secara terprogram di seluruh dokumen.
 
 ## Erőforrás
 Untuk informasi lebih rinci, kunjungi dokumentasi resmi Aspose dan jelajahi fitur tambahan:

@@ -126,16 +126,21 @@ En este tutorial, exploramos cómo usar Aspose.Cells para .NET para crear mosaic
 **Llamada a la acción:** ¡Pruebe implementar esta solución en su próximo proyecto para ver cómo transforma sus informes de Excel!
 
 ## Sección de preguntas frecuentes
-1. **¿Cuál es el uso principal de usar mosaicos para crear una imagen como textura?**
-   - Para mejorar el atractivo visual y el reconocimiento de la marca repitiendo patrones dentro de las formas.
-2. **¿Puedo usar cualquier formato de imagen para las texturas?**
-   - Sí, Aspose.Cells admite varios formatos como PNG, JPEG, BMP, etc., con soporte de transparencia en PNG.
-3. **¿Cómo puedo manejar archivos grandes de Excel de manera eficiente?**
-   - Utilice funciones como configuraciones de optimización de memoria y procesamiento por lotes para administrar el uso de recursos de manera eficaz.
-4. **¿Cuáles son las opciones de licencia para Aspose.Cells?**
-   - Las opciones incluyen una prueba gratuita, una licencia temporal para probar o la compra de una licencia completa para uso en producción.
-5. **¿Dónde puedo encontrar más recursos sobre Aspose.Cells?**
-   - Visita el [Documentación de Aspose](https://reference.aspose.com/cells/net/) y foros comunitarios para obtener guías detalladas y soporte.
+
+**¿Cuál es el uso principal de usar mosaicos para crear una imagen como textura?**  
+Para mejorar el atractivo visual y el reconocimiento de la marca repitiendo patrones dentro de las formas.
+
+**¿Puedo usar cualquier formato de imagen para las texturas?**  
+Sí, Aspose.Cells admite varios formatos como PNG, JPEG, BMP, etc., con soporte de transparencia en PNG.
+
+**¿Cómo puedo manejar archivos grandes de Excel de manera eficiente?**  
+Utilice funciones como configuraciones de optimización de memoria y procesamiento por lotes para administrar el uso de recursos de manera eficaz.
+
+**¿Cuáles son las opciones de licencia para Aspose.Cells?**  
+Las opciones incluyen una prueba gratuita, una licencia temporal para probar o la compra de una licencia completa para uso en producción.
+
+**¿Dónde puedo encontrar más recursos sobre Aspose.Cells?**  
+Visita el [Documentación de Aspose](https://reference.aspose.com/cells/net/) y foros comunitarios para obtener guías detalladas y soporte.
 
 ## Recursos
 - **Documentación:** [Referencia de Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

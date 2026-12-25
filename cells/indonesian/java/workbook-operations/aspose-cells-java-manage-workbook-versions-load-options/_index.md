@@ -146,16 +146,21 @@ Dalam tutorial ini, kami telah mempelajari cara mengelola versi buku kerja dan m
 Langkah selanjutnya termasuk bereksperimen dengan konfigurasi yang berbeda atau mengintegrasikan fitur-fitur ini ke dalam proyek yang lebih besar. Jelajahi [Aspose dokumentáció](https://reference.aspose.com/cells/java/) untuk kemampuan yang lebih maju.
 
 ## GYIK szekció
-1. **Bagaimana cara memeriksa apakah lisensi Aspose.Cells saya valid?**
-   - Pastikan jalur file lisensi Anda diatur dengan benar dan panggil `license.setLicense()` untuk memvalidasi.
-2. **Bisakah saya memuat beberapa buku kerja dengan filter berbeda secara bersamaan?**
-   - Ya, konfigurasikan secara terpisah `LoadOptions` contoh untuk setiap buku kerja sesuai kebutuhan.
-3. **Apa yang harus saya lakukan jika buku kerja gagal disimpan?**
-   - Verifikasi izin berkas di direktori keluaran Anda dan pastikan ada cukup ruang disk.
-4. **Bagaimana saya bisa mengecualikan elemen lain seperti komentar atau lembar kerja saat memuat?**
-   - Gunakan filter tambahan seperti `LoadDataFilterOptions.COMMENTS` di dalam `LoadFilter`.
-5. **Apa keuntungan menggunakan Aspose.Cells untuk manajemen versi?**
-   - Ini menyederhanakan pelacakan dan memastikan kompatibilitas di berbagai lingkungan.
+
+**Bagaimana cara memeriksa apakah lisensi Aspose.Cells saya valid?**  
+Pastikan jalur file lisensi Anda diatur dengan benar dan panggil `license.setLicense()` untuk memvalidasi.
+
+**Bisakah saya memuat beberapa buku kerja dengan filter berbeda secara bersamaan?**  
+Ya, konfigurasikan secara terpisah `LoadOptions` contoh untuk setiap buku kerja sesuai kebutuhan.
+
+**Apa yang harus saya lakukan jika buku kerja gagal disimpan?**  
+Verifikasi izin berkas di direktori keluaran Anda dan pastikan ada cukup ruang disk.
+
+**Bagaimana saya bisa mengecualikan elemen lain seperti komentar atau lembar kerja saat memuat?**  
+Gunakan filter tambahan seperti `LoadDataFilterOptions.COMMENTS` di dalam `LoadFilter`.
+
+**Apa keuntungan menggunakan Aspose.Cells untuk manajemen versi?**  
+Ini menyederhanakan pelacakan dan memastikan kompatibilitas di berbagai lingkungan.
 
 ## Erőforrás
 - [Aspose Cells dokumentáció](https://reference.aspose.com/cells/java/)

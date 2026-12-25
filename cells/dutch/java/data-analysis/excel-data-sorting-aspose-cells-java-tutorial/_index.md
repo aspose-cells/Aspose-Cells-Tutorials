@@ -180,20 +180,20 @@ We moedigen u aan om de hier besproken oplossing in uw projecten te implementere
 
 ## FAQ-sectie
 
-1. **Wat is de minimale Java-versie die vereist is voor Aspose.Cells?**  
-   - Java 8 of hoger wordt aanbevolen.
+**Wat is de minimale Java-versie die vereist is voor Aspose.Cells?**  
+Java 8 of hoger wordt aanbevolen.
 
-2. **Kan ik gegevens over meerdere kolommen sorteren?**  
-   - Ja, door extra sleutels aan de sorteerder toe te voegen met `sorter.addKey()`.
+**Kan ik gegevens over meerdere kolommen sorteren?**  
+Ja, door extra sleutels aan de sorteerder toe te voegen met `sorter.addKey()`.
 
-3. **Hoe kan ik grote Excel-bestanden efficiënt verwerken?**  
-   - Maak gebruik van de streamingmogelijkheden van Aspose.Cells en beheer het geheugengebruik zorgvuldig.
+**Hoe kan ik grote Excel-bestanden efficiënt verwerken?**  
+Maak gebruik van de streamingmogelijkheden van Aspose.Cells en beheer het geheugengebruik zorgvuldig.
 
-4. **Is het mogelijk om sorteerbewerkingen uit te voeren op gegevens uit externe bronnen?**  
-   - Jazeker, door eerst de externe gegevens in een werkmap te laden of te importeren.
+**Is het mogelijk om sorteerbewerkingen uit te voeren op gegevens uit externe bronnen?**  
+Jazeker, door eerst de externe gegevens in een werkmap te laden of te importeren.
 
-5. **Wat zijn enkele veelvoorkomende fouten bij het gebruik van Aspose.Cells voor Java?**  
-   - Veelvoorkomende problemen zijn onder andere fouten in het bestandspad en onjuiste celverwijzingen. Zorg ervoor dat de paden correct zijn en de bereiken nauwkeurig zijn gedefinieerd.
+**Wat zijn enkele veelvoorkomende fouten bij het gebruik van Aspose.Cells voor Java?**  
+Veelvoorkomende problemen zijn onder andere fouten in het bestandspad en onjuiste celverwijzingen. Zorg ervoor dat de paden correct zijn en de bereiken nauwkeurig zijn gedefinieerd.
 
 ## Bronnen
 

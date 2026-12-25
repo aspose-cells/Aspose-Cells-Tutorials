@@ -158,16 +158,21 @@ Bu eğitimde, çalışma kitaplarını yüklemek, pivot tablolarına erişmek, g
 Aspose.Cells kütüphanesinin diğer özelliklerini inceleyerek veya kapsamlı veri yönetimi çözümleri için farklı sistemlerle entegre ederek daha fazlasını keşfedin. Aspose.Cells Java'nın veri işleme görevlerinizi nasıl dönüştürebileceğini görmek için bugün bu uygulamayı deneyin!
 
 ## SSS Bölümü
-1. **Aspose.Cells kullanarak büyük veri kümelerini nasıl işlerim?**
-   - Toplu işlemeyi kullanın ve yalnızca gerekli bileşenleri yükleyerek bellek kullanımını optimize edin.
-2. **Aspose.Cells'i diğer programlama dilleriyle birlikte kullanabilir miyim?**
-   - Evet, Aspose .NET, Python, C++ ve daha fazlası için kütüphaneler sunuyor.
-3. **Aspose.Cells Java'yı kullanmanın Excel'de manuel işleme göre başlıca avantajları nelerdir?**
-   - Otomasyon, veri işleme görevlerinde zamandan tasarruf sağlar, hataları azaltır ve ölçeklenebilirliği artırır.
-4. **Aspose.Cells Java'yı kullanmanın bir maliyeti var mı?**
-   - Değerlendirme amaçlı ücretsiz deneme mevcuttur. Uzun süreli kullanım için geçici bir lisans satın alabilir veya edinebilirsiniz.
-5. **Pivot alanları gruplandırırken sorunları nasıl giderebilirim?**
-   - Doğru tarih biçimlerini ve geçerli çalışma sayfası dizinlerini sağlayın. Yaygın hatalar için API belgelerini kontrol edin.
+
+**Aspose.Cells kullanarak büyük veri kümelerini nasıl işlerim?**  
+Toplu işlemeyi kullanın ve yalnızca gerekli bileşenleri yükleyerek bellek kullanımını optimize edin.
+
+**Aspose.Cells'i diğer programlama dilleriyle birlikte kullanabilir miyim?**  
+Evet, Aspose .NET, Python, C++ ve daha fazlası için kütüphaneler sunuyor.
+
+**Aspose.Cells Java'yı kullanmanın Excel'de manuel işleme göre başlıca avantajları nelerdir?**  
+Otomasyon, veri işleme görevlerinde zamandan tasarruf sağlar, hataları azaltır ve ölçeklenebilirliği artırır.
+
+**Aspose.Cells Java'yı kullanmanın bir maliyeti var mı?**  
+Değerlendirme amaçlı ücretsiz deneme mevcuttur. Uzun süreli kullanım için geçici bir lisans satın alabilir veya edinebilirsiniz.
+
+**Pivot alanları gruplandırırken sorunları nasıl giderebilirim?**  
+Doğru tarih biçimlerini ve geçerli çalışma sayfası dizinlerini sağlayın. Yaygın hatalar için API belgelerini kontrol edin.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/java/)

@@ -154,20 +154,20 @@ Arra biztatunk, hogy alkalmazza ezeket a megoldásokat saját projektjeiben, és
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells .NET-hez?**
-   - Átfogó könyvtár Excel-fájlok programozott kezeléséhez, amely a tabulátor szélességének beállításán túl számos funkciót kínál.
+**Mi az Aspose.Cells .NET-hez?**  
+Átfogó könyvtár Excel-fájlok programozott kezeléséhez, amely a tabulátor szélességének beállításán túl számos funkciót kínál.
 
-2. **Beállíthatom a fülsáv szélességét bármilyen méretre?**
-   - Igen, bármilyen pixelértéket megadhat a következővel: `SheetTabBarWidth`, bár a rendkívül nagy méretek befolyásolhatják a használhatóságot.
+**Beállíthatom a fülsáv szélességét bármilyen méretre?**  
+Igen, bármilyen pixelértéket megadhat a következővel: `SheetTabBarWidth`, bár a rendkívül nagy méretek befolyásolhatják a használhatóságot.
 
-3. **Lehetséges bizonyos füleket elrejteni?**
-   - Míg az Aspose.Cells lehetővé teszi az összes lap láthatóságának szabályozását a `ShowTabs`Az egyes fülek elrejtése egyedi megoldásokat igényel.
+**Lehetséges bizonyos füleket elrejteni?**  
+Míg az Aspose.Cells lehetővé teszi az összes lap láthatóságának szabályozását a `ShowTabs`Az egyes fülek elrejtése egyedi megoldásokat igényel.
 
-4. **Hogyan befolyásolja a teljesítményt a fülsáv szélességének módosítása?**
-   - tabulátorszélességek megfelelő kezelése jelentős teljesítménybeli hátrányok nélkül javíthatja a felhasználói élményt; azonban vegye figyelembe a munkafüzet általános összetettségét és méretét.
+**Hogyan befolyásolja a teljesítményt a fülsáv szélességének módosítása?**  
+tabulátorszélességek megfelelő kezelése jelentős teljesítménybeli hátrányok nélkül javíthatja a felhasználói élményt; azonban vegye figyelembe a munkafüzet általános összetettségét és méretét.
 
-5. **Milyen egyéb funkciókat kínál az Aspose.Cells az Excel kezeléséhez?**
-   - A funkciók közé tartozik az adatok importálása/exportálása, a cellák formázása, diagramok létrehozása és még sok más.
+**Milyen egyéb funkciókat kínál az Aspose.Cells az Excel kezeléséhez?**  
+A funkciók közé tartozik az adatok importálása/exportálása, a cellák formázása, diagramok létrehozása és még sok más.
 
 ## Erőforrás
 

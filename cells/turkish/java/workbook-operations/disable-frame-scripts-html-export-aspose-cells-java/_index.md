@@ -129,16 +129,21 @@ Bu kılavuzu takip ederek, Aspose.Cells for Java kullanarak HTML dönüşümü s
 Aspose.Cells'in daha fazla özelliğini keşfetmek için şu adımları izleyin: [resmi belgeler](https://reference.aspose.com/cells/java/) veya farklı çalışma kitabı düzenlemelerini denemek.
 
 ## SSS Bölümü
-1. **Çerçeve betikleri nelerdir?**
-   - Çerçeve betikleri, bir tarayıcıya yüklendiğinde çeşitli işlevleri yürütebilen HTML dosyalarının içine yerleştirilmiş JavaScript kod parçalarıdır.
-2. **Betik dışa aktarma özelliğini devre dışı bıraktıktan sonra çalışma kitaplarını değiştirmeye devam edebilir miyim?**
-   - Evet, çalışma kitabının işlenmesi betik dışa aktarma ayarlarından bağımsızdır.
-3. **Tüm özellikler için Aspose.Cells'i satın almam gerekiyor mu?**
-   - Birçok özellik deneme modunda kullanılabilirken, bazı gelişmiş özellikler için lisans gerekir.
-4. **Aspose.Cells büyük veri kümeleri için uygun mudur?**
-   - Kesinlikle. Uygun kaynak yönetimi uygulamalarıyla büyük çalışma kitaplarını verimli bir şekilde yönetir.
-5. **Sorun yaşarsam nereden destek alabilirim?**
-   - Ziyaret edin [Aspose forumu](https://forum.aspose.com/c/cells/9) Topluluk ve profesyonel destek için.
+
+**Çerçeve betikleri nelerdir?**  
+Çerçeve betikleri, bir tarayıcıya yüklendiğinde çeşitli işlevleri yürütebilen HTML dosyalarının içine yerleştirilmiş JavaScript kod parçalarıdır.
+
+**Betik dışa aktarma özelliğini devre dışı bıraktıktan sonra çalışma kitaplarını değiştirmeye devam edebilir miyim?**  
+Evet, çalışma kitabının işlenmesi betik dışa aktarma ayarlarından bağımsızdır.
+
+**Tüm özellikler için Aspose.Cells'i satın almam gerekiyor mu?**  
+Birçok özellik deneme modunda kullanılabilirken, bazı gelişmiş özellikler için lisans gerekir.
+
+**Aspose.Cells büyük veri kümeleri için uygun mudur?**  
+Kesinlikle. Uygun kaynak yönetimi uygulamalarıyla büyük çalışma kitaplarını verimli bir şekilde yönetir.
+
+**Sorun yaşarsam nereden destek alabilirim?**  
+Ziyaret edin [Aspose forumu](https://forum.aspose.com/c/cells/9) Topluluk ve profesyonel destek için.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Cells Java Referansı](https://reference.aspose.com/cells/java/)

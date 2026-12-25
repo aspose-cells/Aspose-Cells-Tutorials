@@ -166,9 +166,11 @@ A continuación, intente implementar estas técnicas en sus proyectos o profundi
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo puedo garantizar que mi archivo de Excel cifrado permanezca seguro?**
-   - Utilice contraseñas seguras y configuraciones de cifrado. Actualícelas periódicamente según sus políticas de seguridad.
-2. **¿Qué pasa si los usuarios no pueden acceder al archivo Excel protegido?**
-   - Asegúrese de que tengan la contraseña correcta y verifique si es necesario establecer permisos adicionales.
-3. **¿Puedo utilizar Aspose.Cells para el procesamiento por lotes de archivos?**
-   - Sí, admite operaciones por lotes, lo que puede mejorar significativamente la productividad al manejar múltiples archivos.
+**¿Cómo puedo garantizar que mi archivo de Excel cifrado permanezca seguro?**  
+Utilice contraseñas seguras y configuraciones de cifrado. Actualícelas periódicamente según sus políticas de seguridad.
+
+**¿Qué pasa si los usuarios no pueden acceder al archivo Excel protegido?**  
+Asegúrese de que tengan la contraseña correcta y verifique si es necesario establecer permisos adicionales.
+
+**¿Puedo utilizar Aspose.Cells para el procesamiento por lotes de archivos?**  
+Sí, admite operaciones por lotes, lo que puede mejorar significativamente la productividad al manejar múltiples archivos.

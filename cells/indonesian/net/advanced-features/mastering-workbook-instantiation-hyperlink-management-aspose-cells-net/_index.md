@@ -136,20 +136,20 @@ Jelajahi fungsi yang lebih canggih di [Aspose.Cells dokumentáció](https://refe
 
 ## GYIK szekció
 
-1. **Apa itu Buku Kerja di Aspose.Cells?**
-   - Egy `Workbook` mewakili berkas Excel yang dapat berisi beberapa lembar kerja dan entri data.
-   
-2. **Bagaimana cara menambahkan lebih banyak hyperlink ke lembar kerja?**
-   - Használd a `Hyperlinks.Add()` metode dengan referensi sel dan URL yang berbeda.
+**Apa itu Buku Kerja di Aspose.Cells?**  
+Egy `Workbook` mewakili berkas Excel yang dapat berisi beberapa lembar kerja dan entri data.
 
-3. **Bisakah saya memodifikasi buku kerja yang ada alih-alih membuat yang baru?**
-   - Ya, muat buku kerja yang ada menggunakan `new Workbook("existingFile.xlsx")`.
+**Bagaimana cara menambahkan lebih banyak hyperlink ke lembar kerja?**  
+Használd a `Hyperlinks.Add()` metode dengan referensi sel dan URL yang berbeda.
 
-4. **Apakah ada batasan panjang teks hyperlink di Aspose.Cells?**
-   - Secara umum tidak ada batasan yang tegas, tetapi sebaiknya teks dibuat ringkas.
+**Bisakah saya memodifikasi buku kerja yang ada alih-alih membuat yang baru?**  
+Ya, muat buku kerja yang ada menggunakan `new Workbook("existingFile.xlsx")`.
 
-5. **Milyen gyakori problémák merülhetnek fel munkafüzetek mentésekor?**
-   - Pastikan semua manipulasi data selesai dan direktori keluaran ditentukan dengan benar.
+**Apakah ada batasan panjang teks hyperlink di Aspose.Cells?**  
+Secara umum tidak ada batasan yang tegas, tetapi sebaiknya teks dibuat ringkas.
+
+**Milyen gyakori problémák merülhetnek fel munkafüzetek mentésekor?**  
+Pastikan semua manipulasi data selesai dan direktori keluaran ditentukan dengan benar.
 
 ## Erőforrás
 

@@ -149,20 +149,20 @@ Készen állsz arra, hogy ezt a megoldást megvalósítsd a projektjeidben? Kezd
 
 ## GYIK szekció
 
-1. **Hogyan telepíthetem az Aspose.Cells for .NET-et?**
-   - Használja a NuGet csomagkezelőt vagy a .NET parancssori felületet a fent leírtak szerint.
+**Hogyan telepíthetem az Aspose.Cells for .NET-et?**  
+Használja a NuGet csomagkezelőt vagy a .NET parancssori felületet a fent leírtak szerint.
 
-2. **Használhatom az Aspose.Cells-t mind a .NET Framework, mind a .NET Core rendszerrel?**
-   - Igen, több keretrendszert is támogat, beleértve a .NET Core-t és a .NET 5/6+-ot.
+**Használhatom az Aspose.Cells-t mind a .NET Framework, mind a .NET Core rendszerrel?**  
+Igen, több keretrendszert is támogat, beleértve a .NET Core-t és a .NET 5/6+-ot.
 
-3. **Milyen elválasztókat használhatok szövegfájlok mentésekor?**
-   - A gyakori elválasztók közé tartoznak a vesszők (`,`), pontosvesszők (`;`), fülek (`\t`), stb.
+**Milyen elválasztókat használhatok szövegfájlok mentésekor?**  
+A gyakori elválasztók közé tartoznak a vesszők (`,`), pontosvesszők (`;`), fülek (`\t`), stb.
 
-4. **Van az Aspose.Cells ingyenes verziója tesztelésre?**
-   - Próbaverzió elérhető, és ideiglenes licencet is igényelhet.
+**Van az Aspose.Cells ingyenes verziója tesztelésre?**  
+Próbaverzió elérhető, és ideiglenes licencet is igényelhet.
 
-5. **Mit tegyek, ha hibákat tapasztalok a fájlkonvertálás során?**
-   - Ellenőrizze a könyvtár elérési útját, győződjön meg arról, hogy az Excel-fájl elérhető, és ellenőrizze, hogy az elválasztó karakter érvényes-e.
+**Mit tegyek, ha hibákat tapasztalok a fájlkonvertálás során?**  
+Ellenőrizze a könyvtár elérési útját, győződjön meg arról, hogy az Excel-fájl elérhető, és ellenőrizze, hogy az elválasztó karakter érvényes-e.
 
 ## Erőforrás
 

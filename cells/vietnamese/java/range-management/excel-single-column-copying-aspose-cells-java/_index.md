@@ -118,16 +118,21 @@ Bây giờ bạn đã thành thạo cách sao chép hiệu quả một cột duy
 Các bước tiếp theo có thể bao gồm khám phá các tính năng nâng cao hơn của Aspose.Cells hoặc tích hợp chức năng này vào các ứng dụng lớn hơn. Hãy cân nhắc thử các trường hợp sử dụng khác nhau để tận dụng tối đa sức mạnh của việc xử lý Excel theo chương trình với Aspose.Cells.
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể sao chép nhiều cột cùng lúc không?**
-   - Có, bạn có thể lặp qua một loạt các chỉ mục nguồn và áp dụng `copyColumn` trong mỗi lần lặp lại.
-2. **Nếu tên bảng tính của tôi khác thì sao?**
-   - Thay thế `"Columns"` với tên trang tính cụ thể của bạn khi truy cập `Cells` bộ sưu tập.
-3. **Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả?**
-   - Tối ưu hóa việc sử dụng bộ nhớ bằng cách xử lý dữ liệu thành từng phần và đảm bảo đủ không gian heap JVM.
-4. **Aspose.Cells Java có tương thích với các phiên bản Excel mới hơn không?**
-   - Có, nó hỗ trợ nhiều định dạng tệp Excel, bao gồm cả phiên bản mới nhất.
-5. **Tôi có thể nhận được hỗ trợ cho Aspose.Cells như thế nào?**
-   - Ghé thăm [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9) để được cộng đồng và đội ngũ hỗ trợ giúp đỡ.
+
+**Tôi có thể sao chép nhiều cột cùng lúc không?**  
+Có, bạn có thể lặp qua một loạt các chỉ mục nguồn và áp dụng `copyColumn` trong mỗi lần lặp lại.
+
+**Nếu tên bảng tính của tôi khác thì sao?**  
+Thay thế `"Columns"` với tên trang tính cụ thể của bạn khi truy cập `Cells` bộ sưu tập.
+
+**Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả?**  
+Tối ưu hóa việc sử dụng bộ nhớ bằng cách xử lý dữ liệu thành từng phần và đảm bảo đủ không gian heap JVM.
+
+**Aspose.Cells Java có tương thích với các phiên bản Excel mới hơn không?**  
+Có, nó hỗ trợ nhiều định dạng tệp Excel, bao gồm cả phiên bản mới nhất.
+
+**Tôi có thể nhận được hỗ trợ cho Aspose.Cells như thế nào?**  
+Ghé thăm [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9) để được cộng đồng và đội ngũ hỗ trợ giúp đỡ.
 
 ## Tài nguyên
 - Tài liệu: [Tài liệu tham khảo Java Aspose.Cells](https://reference.aspose.com/cells/java/)

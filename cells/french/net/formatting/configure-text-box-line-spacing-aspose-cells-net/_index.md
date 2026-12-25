@@ -136,17 +136,18 @@ En suivant ce guide, vous avez appris à manipuler efficacement des fichiers Exc
 Les prochaines étapes pourraient inclure l’intégration de ces techniques dans des flux de travail de traitement de données plus importants ou l’exploration d’autres bibliothèques Aspose pour des solutions complètes de gestion de documents.
 
 ## Section FAQ
-1. **Comment installer Aspose.Cells ?**
-   - Utilisez le gestionnaire de packages NuGet ou l’interface de ligne de commande .NET comme indiqué dans la section de configuration.
-   
-2. **Puis-je utiliser une version d'essai gratuite d'Aspose.Cells ?**
-   - Oui, vous pouvez commencer par un essai gratuit pour évaluer ses capacités.
 
-3. **Quels types de documents puis-je manipuler avec Aspose.Cells ?**
-   - Il s'agit principalement de fichiers Excel (.xlsx), mais il prend en charge plusieurs formats pour la conversion et la manipulation.
+**Comment installer Aspose.Cells ?**  
+Utilisez le gestionnaire de packages NuGet ou l’interface de ligne de commande .NET comme indiqué dans la section de configuration.
 
-4. **Existe-t-il un support pour .NET Core ou .NET Framework ?**
-   - Aspose.Cells est compatible avec les projets .NET Core et .NET Framework.
+**Puis-je utiliser une version d'essai gratuite d'Aspose.Cells ?**  
+Oui, vous pouvez commencer par un essai gratuit pour évaluer ses capacités.
 
-5. **Comment formater du texte dans une forme ?**
-   - Accéder au `TextBody` propriété de la forme pour modifier les propriétés du texte comme l'espacement des lignes, comme démontré dans ce didacticiel.
+**Quels types de documents puis-je manipuler avec Aspose.Cells ?**  
+Il s'agit principalement de fichiers Excel (.xlsx), mais il prend en charge plusieurs formats pour la conversion et la manipulation.
+
+**Existe-t-il un support pour .NET Core ou .NET Framework ?**  
+Aspose.Cells est compatible avec les projets .NET Core et .NET Framework.
+
+**Comment formater du texte dans une forme ?**  
+Accéder au `TextBody` propriété de la forme pour modifier les propriétés du texte comme l'espacement des lignes, comme démontré dans ce didacticiel.

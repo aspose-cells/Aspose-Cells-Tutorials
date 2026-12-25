@@ -174,20 +174,20 @@ Bạn đã sẵn sàng triển khai giải pháp này chưa? Hãy thử áp dụ
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để cài đặt Aspose.Cells cho .NET trên máy của tôi?**
-   - Sử dụng lệnh CLI hoặc Package Manager được cung cấp để thêm Aspose.Cells vào các phụ thuộc của dự án bạn.
+**Làm thế nào để cài đặt Aspose.Cells cho .NET trên máy của tôi?**  
+Sử dụng lệnh CLI hoặc Package Manager được cung cấp để thêm Aspose.Cells vào các phụ thuộc của dự án bạn.
 
-2. **Tôi có thể sử dụng phương pháp này với các tập dữ liệu lớn không?**
-   - Có, nhưng hãy cân nhắc đến việc tối ưu hóa hiệu suất như phương pháp xử lý hàng loạt và bất đồng bộ để hoạt động mượt mà hơn.
+**Tôi có thể sử dụng phương pháp này với các tập dữ liệu lớn không?**  
+Có, nhưng hãy cân nhắc đến việc tối ưu hóa hiệu suất như phương pháp xử lý hàng loạt và bất đồng bộ để hoạt động mượt mà hơn.
 
-3. **Là gì `ImportTableOptions` được sử dụng trong Aspose.Cells?**
-   - Tính năng này cho phép bạn tùy chỉnh cách nhập dữ liệu từ DataTable vào Excel, chẳng hạn như hiển thị tên trường hoặc chọn các cột cụ thể.
+**Là gì `ImportTableOptions` được sử dụng trong Aspose.Cells?**  
+Tính năng này cho phép bạn tùy chỉnh cách nhập dữ liệu từ DataTable vào Excel, chẳng hạn như hiển thị tên trường hoặc chọn các cột cụ thể.
 
-4. **Có thể lưu sổ làm việc ở các định dạng khác không? `.xls`?**
-   - Chắc chắn rồi! Bạn có thể lưu sổ làm việc của mình ở nhiều định dạng khác nhau như `.xlsx`, `.csv`, v.v., bằng cách thay đổi phần mở rộng tệp trong `Save` phương pháp.
+**Có thể lưu sổ làm việc ở các định dạng khác không? `.xls`?**  
+Chắc chắn rồi! Bạn có thể lưu sổ làm việc của mình ở nhiều định dạng khác nhau như `.xlsx`, `.csv`, v.v., bằng cách thay đổi phần mở rộng tệp trong `Save` phương pháp.
 
-5. **Tôi phải làm gì nếu thư mục không tồn tại khi tôi cố lưu bảng tính?**
-   - Sử dụng phương thức Directory.Exists và Directory.CreateDirectory để đảm bảo đường dẫn đầu ra tồn tại trước khi lưu tệp của bạn.
+**Tôi phải làm gì nếu thư mục không tồn tại khi tôi cố lưu bảng tính?**  
+Sử dụng phương thức Directory.Exists và Directory.CreateDirectory để đảm bảo đường dẫn đầu ra tồn tại trước khi lưu tệp của bạn.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/)

@@ -170,20 +170,20 @@ Các bước tiếp theo bao gồm thử nghiệm với các loại tệp khác 
 
 ## Phần Câu hỏi thường gặp (H2)
 
-1. **Tôi phải xử lý mật khẩu không đúng như thế nào?**
-   - Sử dụng xử lý ngoại lệ xung quanh `detectFileFormat` phương pháp quản lý lỗi một cách khéo léo.
+**Tôi phải xử lý mật khẩu không đúng như thế nào?**  
+Sử dụng xử lý ngoại lệ xung quanh `detectFileFormat` phương pháp quản lý lỗi một cách khéo léo.
 
-2. **Aspose.Cells có thể phát hiện tất cả các định dạng tệp không?**
-   - Nó hỗ trợ nhiều định dạng, nhưng hãy luôn kiểm tra các bản cập nhật hoặc tài liệu để biết bất kỳ hạn chế nào.
+**Aspose.Cells có thể phát hiện tất cả các định dạng tệp không?**  
+Nó hỗ trợ nhiều định dạng, nhưng hãy luôn kiểm tra các bản cập nhật hoặc tài liệu để biết bất kỳ hạn chế nào.
 
-3. **Cách tốt nhất để quản lý các tệp lớn bằng Aspose.Cells là gì?**
-   - Xử lý tệp theo từng phần và sử dụng các kỹ thuật quản lý bộ nhớ hiệu quả.
+**Cách tốt nhất để quản lý các tệp lớn bằng Aspose.Cells là gì?**  
+Xử lý tệp theo từng phần và sử dụng các kỹ thuật quản lý bộ nhớ hiệu quả.
 
-4. **Có thể tự động hóa quá trình này trên nhiều tệp không?**
-   - Có, bằng cách lặp lại một thư mục tệp và áp dụng logic phát hiện theo chương trình.
+**Có thể tự động hóa quá trình này trên nhiều tệp không?**  
+Có, bằng cách lặp lại một thư mục tệp và áp dụng logic phát hiện theo chương trình.
 
-5. **Tôi phải làm sao nếu cần hỗ trợ thêm các định dạng tệp khác?**
-   - Khám phá các thư viện khác của Aspose hoặc liên hệ với họ [diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9) để được hướng dẫn.
+**Tôi phải làm sao nếu cần hỗ trợ thêm các định dạng tệp khác?**  
+Khám phá các thư viện khác của Aspose hoặc liên hệ với họ [diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9) để được hướng dẫn.
 
 ## Tài nguyên
 

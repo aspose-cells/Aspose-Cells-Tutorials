@@ -183,20 +183,20 @@ W tym samouczku nauczyłeś się, jak używać Aspose.Cells for Java do ulepszan
 
 ## Sekcja FAQ (H2)
 
-1. **Jak zainstalować Aspose.Cells dla Java?** 
-   Aby dodać tę zależność, postępuj zgodnie z instrukcjami Maven lub Gradle podanymi w sekcji konfiguracji.
+**Jak zainstalować Aspose.Cells dla Java?**  
+Aby dodać tę zależność, postępuj zgodnie z instrukcjami Maven lub Gradle podanymi w sekcji konfiguracji.
 
-2. **Czy mogę używać Aspose.Cells bez konieczności natychmiastowego zakupu licencji?**
-   Tak, możesz pobrać bezpłatną wersję próbną i uzyskać tymczasową licencję na stronie internetowej Aspose.
+**Czy mogę używać Aspose.Cells bez konieczności natychmiastowego zakupu licencji?**  
+Tak, możesz pobrać bezpłatną wersję próbną i uzyskać tymczasową licencję na stronie internetowej Aspose.
 
-3. **Jakie są najczęstsze problemy przy ustawianiu tytułów wykresów?**
-   Upewnij się, że zakres danych jest poprawnie określony i że obiekt wykresu został poprawnie utworzony.
+**Jakie są najczęstsze problemy przy ustawianiu tytułów wykresów?**  
+Upewnij się, że zakres danych jest poprawnie określony i że obiekt wykresu został poprawnie utworzony.
 
-4. **Jak mogę dostosować tytuły osi na wykresach?**
-   Używać `getCategoryAxis()` I `getValueAxis()` metody dostępu i ustawiania tytułów dla obu osi.
+**Jak mogę dostosować tytuły osi na wykresach?**  
+Używać `getCategoryAxis()` I `getValueAxis()` metody dostępu i ustawiania tytułów dla obu osi.
 
-5. **Czy istnieje możliwość dynamicznej zmiany kolorów serii w zależności od warunków?**
-   Tak, możesz użyć logiki warunkowej w kodzie Java, aby programowo ustawić kolory serii.
+**Czy istnieje możliwość dynamicznej zmiany kolorów serii w zależności od warunków?**  
+Tak, możesz użyć logiki warunkowej w kodzie Java, aby programowo ustawić kolory serii.
 
 ## Zasoby
 - **Dokumentacja**: [Aspose.Cells API Java](https://reference.aspose.com/cells/java/)

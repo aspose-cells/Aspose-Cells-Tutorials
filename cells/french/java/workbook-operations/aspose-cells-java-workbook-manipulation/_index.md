@@ -158,16 +158,21 @@ Vous maîtrisez désormais les bases de la création et de la manipulation de cl
 Pour obtenir de l'aide ou des commentaires, rejoignez le [Forum Aspose](https://forum.aspose.com/c/cells/9).
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Cells pour Java ?**
-   - C'est une bibliothèque puissante pour manipuler des fichiers Excel par programmation dans des applications Java.
-2. **Comment gérer des fichiers Excel volumineux avec Aspose.Cells ?**
-   - Optimisez les paramètres de mémoire et utilisez des méthodes de traitement de données efficaces fournies par la bibliothèque.
-3. **Puis-je formater des cellules à l’aide d’Aspose.Cells ?**
-   - Oui, vous pouvez appliquer diverses options de formatage pour améliorer l’apparence de votre classeur.
-4. **Est-il possible d'ajouter des formules aux cellules ?**
-   - Absolument ! Aspose.Cells prend en charge l'ajout et le calcul de formules Excel dans les classeurs.
-5. **Que dois-je faire si la version de ma bibliothèque est obsolète ?**
-   - Vérifiez le [Page de téléchargement d'Aspose](https://releases.aspose.com/cells/java/) pour les mises à jour et mettez à niveau vos dépendances en conséquence.
+
+**Qu'est-ce qu'Aspose.Cells pour Java ?**  
+C'est une bibliothèque puissante pour manipuler des fichiers Excel par programmation dans des applications Java.
+
+**Comment gérer des fichiers Excel volumineux avec Aspose.Cells ?**  
+Optimisez les paramètres de mémoire et utilisez des méthodes de traitement de données efficaces fournies par la bibliothèque.
+
+**Puis-je formater des cellules à l’aide d’Aspose.Cells ?**  
+Oui, vous pouvez appliquer diverses options de formatage pour améliorer l’apparence de votre classeur.
+
+**Est-il possible d'ajouter des formules aux cellules ?**  
+Absolument ! Aspose.Cells prend en charge l'ajout et le calcul de formules Excel dans les classeurs.
+
+**Que dois-je faire si la version de ma bibliothèque est obsolète ?**  
+Vérifiez le [Page de téléchargement d'Aspose](https://releases.aspose.com/cells/java/) pour les mises à jour et mettez à niveau vos dépendances en conséquence.
 
 ## Ressources
 - **Documentation**: Explorez des guides détaillés sur [Documentation Java d'Aspose.Cells](https://reference.aspose.com/cells/java/).

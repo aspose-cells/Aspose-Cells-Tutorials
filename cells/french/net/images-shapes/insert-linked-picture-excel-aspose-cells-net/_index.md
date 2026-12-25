@@ -145,16 +145,21 @@ Explorez davantage de fonctionnalités d'Aspose.Cells telles que l'importation/e
 Implémentez cette solution dans votre prochain projet et découvrez la puissance d'Aspose.Cells pour .NET !
 
 ## Section FAQ
-1. **Comment mettre à jour une image liée existante ?**
-   - Modifiez l'URL de l'image en utilisant `AddLinkedPicture` avec la nouvelle adresse.
-2. **Puis-je créer un lien vers des adresses Web privées ?**
-   - Oui, à condition que votre application dispose de droits d'accès.
-3. **Quels sont les problèmes courants lors de la liaison d’images ?**
-   - Des URL incorrectes ou des restrictions réseau peuvent empêcher le chargement de l'image.
-4. **Comment les images liées affectent-elles la taille du fichier ?**
-   - Les images liées n'augmentent pas la taille du fichier Excel car elles ne sont pas intégrées.
-5. **Aspose.Cells peut-il gérer différents formats d'image ?**
-   - Oui, il prend en charge les formats Web tels que JPEG et PNG.
+
+**Comment mettre à jour une image liée existante ?**  
+Modifiez l'URL de l'image en utilisant `AddLinkedPicture` avec la nouvelle adresse.
+
+**Puis-je créer un lien vers des adresses Web privées ?**  
+Oui, à condition que votre application dispose de droits d'accès.
+
+**Quels sont les problèmes courants lors de la liaison d’images ?**  
+Des URL incorrectes ou des restrictions réseau peuvent empêcher le chargement de l'image.
+
+**Comment les images liées affectent-elles la taille du fichier ?**  
+Les images liées n'augmentent pas la taille du fichier Excel car elles ne sont pas intégrées.
+
+**Aspose.Cells peut-il gérer différents formats d'image ?**  
+Oui, il prend en charge les formats Web tels que JPEG et PNG.
 
 ## Ressources
 - **Documentation:** [Documentation d'Aspose.Cells pour .NET](https://reference.aspose.com/cells/net/)

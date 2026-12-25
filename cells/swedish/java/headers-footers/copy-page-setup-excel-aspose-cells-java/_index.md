@@ -150,20 +150,21 @@ Som nästa steg, överväg att utforska andra funktioner i Aspose.Cells, såsom 
 **Testa det:** Implementera den här lösningen i ditt nästa projekt och upplev fördelarna på nära håll!
 
 ## Vanliga frågor (H2)
-1. **Vad är Aspose.Cells?**
-   - Aspose.Cells för Java är ett bibliotek för att hantera Excel-filer programmatiskt utan att Microsoft Office behöver installeras.
 
-2. **Kan jag kopiera sidinställningar mellan arbetsböcker?**
-   - Ja, liknande metoder kan användas för att överföra inställningar mellan olika arbetsboksinstanser.
+**Vad är Aspose.Cells?**  
+Aspose.Cells för Java är ett bibliotek för att hantera Excel-filer programmatiskt utan att Microsoft Office behöver installeras.
 
-3. **Finns den här funktionen i andra programmeringsspråk?**
-   - Aspose.Cells erbjuder liknande funktioner i .NET, C++ och mer.
+**Kan jag kopiera sidinställningar mellan arbetsböcker?**  
+Ja, liknande metoder kan användas för att överföra inställningar mellan olika arbetsboksinstanser.
 
-4. **Vilka är systemkraven för att använda Aspose.Cells Java?**
-   - Kräver JDK 8 eller högre; inga specifika operativsystemberoenden eftersom det körs på alla plattformar som stöder Java.
+**Finns den här funktionen i andra programmeringsspråk?**  
+Aspose.Cells erbjuder liknande funktioner i .NET, C++ och mer.
 
-5. **Hur hanterar jag fel vid kopiering av sidinställningar?**
-   - Implementera undantagshantering kring nyckeloperationer för att hantera potentiella problem på ett smidigt sätt.
+**Vilka är systemkraven för att använda Aspose.Cells Java?**  
+Kräver JDK 8 eller högre; inga specifika operativsystemberoenden eftersom det körs på alla plattformar som stöder Java.
+
+**Hur hanterar jag fel vid kopiering av sidinställningar?**  
+Implementera undantagshantering kring nyckeloperationer för att hantera potentiella problem på ett smidigt sätt.
 
 ## Resurser
 - **Dokumentation:** [Aspose.Cells Java-referens](https://reference.aspose.com/cells/java/)

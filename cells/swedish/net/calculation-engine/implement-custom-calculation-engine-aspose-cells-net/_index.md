@@ -155,20 +155,20 @@ Den här handledningen har guidat dig genom implementeringen av en anpassad ber�
 
 ## FAQ-sektion
 
-1. **Hur installerar jag Aspose.Cells för .NET?**
-   - Använd .NET CLI eller pakethanteraren enligt beskrivningen i installationsavsnittet.
+**Hur installerar jag Aspose.Cells för .NET?**  
+Använd .NET CLI eller pakethanteraren enligt beskrivningen i installationsavsnittet.
 
-2. **Kan jag använda en gratis provversion av Aspose.Cells?**
-   - Ja, ladda ner och utforska begränsade funktioner med en gratis provperiod.
+**Kan jag använda en gratis provversion av Aspose.Cells?**  
+Ja, ladda ner och utforska begränsade funktioner med en gratis provperiod.
 
-3. **Vad är `CalcModeType.Manual` används till?**
-   - Den ställer in arbetsboken i manuellt beräkningsläge, vilket ger kontroll över när formler beräknas om.
+**Vad är `CalcModeType.Manual` används till?**  
+Den ställer in arbetsboken i manuellt beräkningsläge, vilket ger kontroll över när formler beräknas om.
 
-4. **Hur sparar jag min arbetsbok i olika format?**
-   - Använd `Save` metoden för Workbook-klassen och ange önskat filformat.
+**Hur sparar jag min arbetsbok i olika format?**  
+Använd `Save` metoden för Workbook-klassen och ange önskat filformat.
 
-5. **Kan den här funktionen integreras med andra .NET-applikationer?**
-   - Absolut! Aspose.Cells kan integreras i alla applikationer som stöder .NET-bibliotek.
+**Kan den här funktionen integreras med andra .NET-applikationer?**  
+Absolut! Aspose.Cells kan integreras i alla applikationer som stöder .NET-bibliotek.
 
 ## Resurser
 - [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/)

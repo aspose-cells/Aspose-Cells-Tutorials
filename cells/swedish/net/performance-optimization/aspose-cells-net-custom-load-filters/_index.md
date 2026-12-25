@@ -179,20 +179,20 @@ Nästa steg:
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Cells?**  
-   Aspose.Cells är ett bibliotek som låter utvecklare skapa, manipulera och konvertera Excel-filer programmatiskt i .NET-applikationer.
+**Vad är Aspose.Cells?**  
+Aspose.Cells är ett bibliotek som låter utvecklare skapa, manipulera och konvertera Excel-filer programmatiskt i .NET-applikationer.
 
-2. **Hur använder jag anpassade filter på en hel arbetsbok?**  
-   Använd `LoadOptions` klass med din definierade `CustomLoadFilter`.
+**Hur använder jag anpassade filter på en hel arbetsbok?**  
+Använd `LoadOptions` klass med din definierade `CustomLoadFilter`.
 
-3. **Kan jag exkludera andra komponenter som datavalidering från inläsning?**  
-   Ja, genom att justera `LoadDataFilterOptions` i din anpassade filterlogik.
+**Kan jag exkludera andra komponenter som datavalidering från inläsning?**  
+Ja, genom att justera `LoadDataFilterOptions` i din anpassade filterlogik.
 
-4. **Vilka är några vanliga problem när man renderar Excel-ark som bilder?**  
-   Säkerställ att kataloger finns och hantera eventuella undantag under renderingsprocessen för att felsöka effektivt.
+**Vilka är några vanliga problem när man renderar Excel-ark som bilder?**  
+Säkerställ att kataloger finns och hantera eventuella undantag under renderingsprocessen för att felsöka effektivt.
 
-5. **Hur kan jag optimera laddningstiden för arbetsböcker ytterligare?**  
-   Använd anpassade laddningsfilter strategiskt och hantera minnesresurser noggrant.
+**Hur kan jag optimera laddningstiden för arbetsböcker ytterligare?**  
+Använd anpassade laddningsfilter strategiskt och hantera minnesresurser noggrant.
 
 ## Resurser
 

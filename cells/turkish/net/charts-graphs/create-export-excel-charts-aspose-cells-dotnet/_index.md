@@ -192,20 +192,20 @@ Uzmanlığınızı genişletmek için ek grafik stilleri deneyin ve Aspose.Cells
 
 ## SSS Bölümü
 
-1. **Aspose.Cells for .NET'i nasıl kurarım?**
-   - Kurulum bölümünde açıklandığı gibi NuGet Paket Yöneticisini veya .NET CLI'yi kullanın.
+**Aspose.Cells for .NET'i nasıl kurarım?**  
+Kurulum bölümünde açıklandığı gibi NuGet Paket Yöneticisini veya .NET CLI'yi kullanın.
 
-2. **Grafikleri resim ve PDF dışındaki formatlara aktarabilir miyim?**
-   - Evet, Aspose.Cells belgelerinde bulunan ek dışa aktarma seçeneklerini inceleyebilirsiniz.
+**Grafikleri resim ve PDF dışındaki formatlara aktarabilir miyim?**  
+Evet, Aspose.Cells belgelerinde bulunan ek dışa aktarma seçeneklerini inceleyebilirsiniz.
 
-3. **Aspose.Cells hangi grafik türlerini destekliyor?**
-   - Aspose.Cells, temel sütun grafiklerinden karmaşık 3B görselleştirmelere kadar çok çeşitli grafik türlerini destekler.
+**Aspose.Cells hangi grafik türlerini destekliyor?**  
+Aspose.Cells, temel sütun grafiklerinden karmaşık 3B görselleştirmelere kadar çok çeşitli grafik türlerini destekler.
 
-4. **Grafiklerin görünümünü özelleştirmek mümkün müdür?**
-   - Kesinlikle! Aspose.Cells, grafik stilleri ve biçimleri için kapsamlı özelleştirme seçenekleri sunar.
+**Grafiklerin görünümünü özelleştirmek mümkün müdür?**  
+Kesinlikle! Aspose.Cells, grafik stilleri ve biçimleri için kapsamlı özelleştirme seçenekleri sunar.
 
-5. **Grafiklerdeki işleme sorunlarını nasıl giderebilirim?**
-   - Verilerinizin doğru biçimde biçimlendirildiğinden emin olun ve görüntü işleme ayarlarında kalite ayarlamalarını kontrol edin.
+**Grafiklerdeki işleme sorunlarını nasıl giderebilirim?**  
+Verilerinizin doğru biçimde biçimlendirildiğinden emin olun ve görüntü işleme ayarlarında kalite ayarlamalarını kontrol edin.
 
 ## Kaynaklar
 

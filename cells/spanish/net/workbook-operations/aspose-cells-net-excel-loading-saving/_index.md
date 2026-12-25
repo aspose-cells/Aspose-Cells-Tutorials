@@ -110,16 +110,21 @@ Con esta guía, ha descubierto el potencial para cargar y guardar archivos de Ex
 **Próximos pasos**:Explore más características de Aspose.Cells profundizando en su extensa documentación y experimentando con diferentes formatos de archivos.
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.Cells?**
-   - Una biblioteca completa para el procesamiento de Excel dentro de aplicaciones .NET.
-2. **¿Cómo manejo archivos grandes de Excel?**
-   - Utilice la transmisión para procesar datos en fragmentos, lo que reduce el uso de memoria.
-3. **¿Puedo cargar archivos de Excel protegidos con contraseña?**
-   - Sí, usa el `Workbook` constructor con un `LoadOptions` objeto que especifica la contraseña.
-4. **¿Hay soporte para otros formatos de archivos además de HTML?**
-   - Aspose.Cells admite varios formatos como PDF, CSV y archivos de imagen.
-5. **¿Qué pasa si encuentro un error de licencia durante la prueba?**
-   - Asegúrese de haber configurado correctamente su licencia de prueba o temporal en el proyecto.
+
+**¿Qué es Aspose.Cells?**  
+Una biblioteca completa para el procesamiento de Excel dentro de aplicaciones .NET.
+
+**¿Cómo manejo archivos grandes de Excel?**  
+Utilice la transmisión para procesar datos en fragmentos, lo que reduce el uso de memoria.
+
+**¿Puedo cargar archivos de Excel protegidos con contraseña?**  
+Sí, usa el `Workbook` constructor con un `LoadOptions` objeto que especifica la contraseña.
+
+**¿Hay soporte para otros formatos de archivos además de HTML?**  
+Aspose.Cells admite varios formatos como PDF, CSV y archivos de imagen.
+
+**¿Qué pasa si encuentro un error de licencia durante la prueba?**  
+Asegúrese de haber configurado correctamente su licencia de prueba o temporal en el proyecto.
 
 ## Recursos
 - **Documentación**: [Documentación de Aspose.Cells para .NET](https://reference.aspose.com/cells/net/)

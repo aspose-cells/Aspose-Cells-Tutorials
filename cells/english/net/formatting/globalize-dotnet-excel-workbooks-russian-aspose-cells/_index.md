@@ -189,17 +189,18 @@ In this tutorial, you’ve learned how to implement .NET workbook globalization 
 Ready to implement? Try out this solution in your next project and see how it transforms user interactions!
 
 ## FAQ Section
-1. **How do I apply globalization settings to different languages besides Russian?**
-   Create new classes similar to `RussianGlobalization` for other languages, overriding the necessary methods with translations.
 
-2. **Can I customize error messages beyond what's shown in this tutorial?**
-   Yes, extend the switch statement within `GetErrorValueString` to handle additional Excel errors as needed.
+**How do I apply globalization settings to different languages besides Russian?**  
+Create new classes similar to `RussianGlobalization` for other languages, overriding the necessary methods with translations.
 
-3. **What should I do if the workbook doesn't save correctly after applying settings?**
-   Ensure all paths are correctly specified and check for any exceptions thrown during the save operation.
+**Can I customize error messages beyond what's shown in this tutorial?**  
+Yes, extend the switch statement within `GetErrorValueString` to handle additional Excel errors as needed.
 
-4. **How can I test these changes without affecting live data?**
-   Use a copy of your workbook or work within a development environment to validate changes before deployment.
+**What should I do if the workbook doesn't save correctly after applying settings?**  
+Ensure all paths are correctly specified and check for any exceptions thrown during the save operation.
 
-5. **Where can I get support if I encounter issues with Aspose.Cells?**
-   Visit the [Aspose forum](https://forum.aspose.com/c/cells/9) for community and professional support on common challenges.
+**How can I test these changes without affecting live data?**  
+Use a copy of your workbook or work within a development environment to validate changes before deployment.
+
+**Where can I get support if I encounter issues with Aspose.Cells?**  
+Visit the [Aspose forum](https://forum.aspose.com/c/cells/9) for community and professional support on common challenges.

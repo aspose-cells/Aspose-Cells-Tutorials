@@ -137,16 +137,21 @@ Typowe problemy mogą obejmować nieprawidłowe ścieżki plików lub brakujące
 Opanowałeś już podstawy korzystania z **Aspose.Cells dla Javy** aby załadować skoroszyty i wyodrębnić czcionki. Te umiejętności mogą znacznie usprawnić procesy zarządzania danymi i zapewnić spójność dokumentów Excela. Co dalej? Rozważ eksplorację zaawansowanych funkcji Aspose.Cells, takich jak manipulacja wykresami, obliczenia formuł lub zintegrowanie tych funkcji w większej aplikacji.
 
 ## Sekcja FAQ
-1. **Jak obsługiwać różne formaty plików za pomocą Aspose.Cells?**
-   - Aspose.Cells obsługuje różne formaty, w tym XLSX, XLS i CSV. Zapoznaj się z [dokumentacja](https://reference.aspose.com/cells/java/) dla konkretnych metod związanych z każdym formatem.
-2. **Jakie są najczęstsze błędy występujące podczas ładowania skoroszytów?**
-   - Typowe problemy obejmują błędy ścieżki pliku lub brakujące zależności. Zawsze weryfikuj ścieżki i upewnij się, że kompilacja projektu obejmuje Aspose.Cells.
-3. **Czy mogę wyodrębnić informacje o czcionkach z chronionych plików Excel?**
-   - Tak, Aspose.Cells może obsługiwać pliki chronione hasłem. Zapoznaj się z dokumentacją, aby poznać metody odblokowania tych skoroszytów przed ekstrakcją.
-4. **Jak mogę dostosować szczegóły wyjściowej czcionki?**
-   - Uzyskaj dostęp do określonych właściwości obiektów Font w pętli, aby uzyskać niestandardowe wyniki, takie jak nazwa i styl.
-5. **Co zrobić, jeśli wystąpią problemy z wydajnością przy dużych plikach?**
-   - Zoptymalizuj działanie, selektywnie ładując niezbędne arkusze lub zakresy danych, i rozważ wykorzystanie funkcji Aspose.Cells, które pozwalają na efektywne wykorzystanie pamięci.
+
+**Jak obsługiwać różne formaty plików za pomocą Aspose.Cells?**  
+Aspose.Cells obsługuje różne formaty, w tym XLSX, XLS i CSV. Zapoznaj się z [dokumentacja](https://reference.aspose.com/cells/java/) dla konkretnych metod związanych z każdym formatem.
+
+**Jakie są najczęstsze błędy występujące podczas ładowania skoroszytów?**  
+Typowe problemy obejmują błędy ścieżki pliku lub brakujące zależności. Zawsze weryfikuj ścieżki i upewnij się, że kompilacja projektu obejmuje Aspose.Cells.
+
+**Czy mogę wyodrębnić informacje o czcionkach z chronionych plików Excel?**  
+Tak, Aspose.Cells może obsługiwać pliki chronione hasłem. Zapoznaj się z dokumentacją, aby poznać metody odblokowania tych skoroszytów przed ekstrakcją.
+
+**Jak mogę dostosować szczegóły wyjściowej czcionki?**  
+Uzyskaj dostęp do określonych właściwości obiektów Font w pętli, aby uzyskać niestandardowe wyniki, takie jak nazwa i styl.
+
+**Co zrobić, jeśli wystąpią problemy z wydajnością przy dużych plikach?**  
+Zoptymalizuj działanie, selektywnie ładując niezbędne arkusze lub zakresy danych, i rozważ wykorzystanie funkcji Aspose.Cells, które pozwalają na efektywne wykorzystanie pamięci.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells Java](https://reference.aspose.com/cells/java/)

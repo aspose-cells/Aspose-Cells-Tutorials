@@ -138,20 +138,20 @@ Anda kini telah mempelajari cara menyalin baris secara efisien di Excel mengguna
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells .NET-hez?**
-   - Ini adalah pustaka yang hebat untuk manipulasi berkas Excel, yang memungkinkan pembuatan, modifikasi, dan konversi lembar kerja secara terprogram.
+**Mi az Aspose.Cells .NET-hez?**  
+Ini adalah pustaka yang hebat untuk manipulasi berkas Excel, yang memungkinkan pembuatan, modifikasi, dan konversi lembar kerja secara terprogram.
 
-2. **Bisakah saya menyalin lebih dari satu baris dalam satu waktu?**
-   - Ya, sesuaikan kondisi loop untuk menentukan beberapa baris.
+**Bisakah saya menyalin lebih dari satu baris dalam satu waktu?**  
+Ya, sesuaikan kondisi loop untuk menentukan beberapa baris.
 
-3. **Bagaimana cara menangani kesalahan selama eksekusi?**
-   - Terapkan blok try-catch di sekitar kode Anda untuk mengelola pengecualian dengan baik.
+**Bagaimana cara menangani kesalahan selama eksekusi?**  
+Terapkan blok try-catch di sekitar kode Anda untuk mengelola pengecualian dengan baik.
 
-4. **Apakah metode ini cocok untuk file Excel berukuran besar?**
-   - Aspose.Cells menangani berkas besar secara efisien, tetapi selalu pertimbangkan praktik manajemen memori.
+**Apakah metode ini cocok untuk file Excel berukuran besar?**  
+Aspose.Cells menangani berkas besar secara efisien, tetapi selalu pertimbangkan praktik manajemen memori.
 
-5. **Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.Cells?**
-   - Látogatás [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/) dan jelajahi lebih lanjut melalui forum dukungan mereka.
+**Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.Cells?**  
+Látogatás [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/) dan jelajahi lebih lanjut melalui forum dukungan mereka.
 
 ## Erőforrás
 

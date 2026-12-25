@@ -126,16 +126,21 @@ Rozważ zapoznanie się z dodatkowymi funkcjami, takimi jak formatowanie komóre
 Gotowy, aby rozwinąć swoje umiejętności? Zanurz się głębiej w [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/java/) i spróbuj zastosować te techniki w swoich projektach już dziś!
 
 ## Sekcja FAQ
-1. **Do czego służy Aspose.Cells for Java?**
-   - Jest to potężna biblioteka do edycji plików Excela, umożliwiająca programistom programowe tworzenie, modyfikowanie i zarządzanie skoroszytami.
-2. **Czy mogę używać Aspose.Cells bez licencji?**
-   - Tak, ale z ograniczonymi możliwościami. Do pełnego dostępu wymagana jest licencja tymczasowa lub stała.
-3. **Jak dodać dane do skoroszytu po jego utworzeniu?**
-   - Wykorzystaj `Worksheet` I `Cells` klasy umożliwiające wprowadzanie i manipulowanie danymi w arkuszach.
-4. **Czy Aspose.Cells jest kompatybilny ze wszystkimi wersjami programu Excel?**
-   - Obsługuje szeroką gamę formatów Excela, zapewniając kompatybilność między różnymi wersjami.
-5. **Jakie są najczęstsze problemy podczas korzystania z Aspose.Cells?**
-   - Do typowych wyzwań należy efektywne zarządzanie dużymi zbiorami danych i prawidłowa konfiguracja ustawień stron — w dokumentacji można znaleźć wskazówki dotyczące rozwiązywania problemów.
+
+**Do czego służy Aspose.Cells for Java?**  
+Jest to potężna biblioteka do edycji plików Excela, umożliwiająca programistom programowe tworzenie, modyfikowanie i zarządzanie skoroszytami.
+
+**Czy mogę używać Aspose.Cells bez licencji?**  
+Tak, ale z ograniczonymi możliwościami. Do pełnego dostępu wymagana jest licencja tymczasowa lub stała.
+
+**Jak dodać dane do skoroszytu po jego utworzeniu?**  
+Wykorzystaj `Worksheet` I `Cells` klasy umożliwiające wprowadzanie i manipulowanie danymi w arkuszach.
+
+**Czy Aspose.Cells jest kompatybilny ze wszystkimi wersjami programu Excel?**  
+Obsługuje szeroką gamę formatów Excela, zapewniając kompatybilność między różnymi wersjami.
+
+**Jakie są najczęstsze problemy podczas korzystania z Aspose.Cells?**  
+Do typowych wyzwań należy efektywne zarządzanie dużymi zbiorami danych i prawidłowa konfiguracja ustawień stron — w dokumentacji można znaleźć wskazówki dotyczące rozwiązywania problemów.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/java/)

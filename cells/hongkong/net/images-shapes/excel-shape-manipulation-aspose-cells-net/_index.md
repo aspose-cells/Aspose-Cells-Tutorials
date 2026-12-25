@@ -145,20 +145,20 @@ workbook.Save("outputToFrontOrBack.xlsx");
 
 ## 常見問題部分（H2）
 
-1. **什麼是 Aspose.Cells for .NET？**
-   - 它是一個強大的庫，用於使用 C# 以程式設計方式管理和操作 Excel 檔案。
-   
-2. **如何一次更改多個形狀的 Z 順序？**
-   - 遍歷您的形狀集合併套用 `ToFrontOrBack()` 每個人單獨。
+**什麼是 Aspose.Cells for .NET？**  
+它是一個強大的庫，用於使用 C# 以程式設計方式管理和操作 Excel 檔案。
 
-3. **我可以將 Aspose.Cells for .NET 與其他程式語言一起使用嗎？**
-   - 是的，它支援各種平台，包括 Java、Python 等。
+**如何一次更改多個形狀的 Z 順序？**  
+遍歷您的形狀集合併套用 `ToFrontOrBack()` 每個人單獨。
 
-4. **如果儲存檔案後我的變更沒有反映出來怎麼辦？**
-   - 仔細檢查您是否存取和修改了正確的形狀。
+**我可以將 Aspose.Cells for .NET 與其他程式語言一起使用嗎？**  
+是的，它支援各種平台，包括 Java、Python 等。
 
-5. **如何獲得延長測試的臨時許可證？**
-   - 訪問 [Aspose 的臨時許可證頁面](https://purchase.aspose.com/temporary-license/) 請求一個。
+**如果儲存檔案後我的變更沒有反映出來怎麼辦？**  
+仔細檢查您是否存取和修改了正確的形狀。
+
+**如何獲得延長測試的臨時許可證？**  
+訪問 [Aspose 的臨時許可證頁面](https://purchase.aspose.com/temporary-license/) 請求一個。
 
 ## 資源
 

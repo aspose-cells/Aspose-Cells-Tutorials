@@ -158,16 +158,21 @@ Ao dominar o Aspose.Cells para Java, você pode automatizar tarefas complexas en
 **Chamada para ação:** Experimente implementar essas técnicas em seus projetos hoje mesmo e testemunhe uma melhoria significativa no manuseio de dados de planilhas!
 
 ## Seção de perguntas frequentes
-1. **O que é Aspose.Cells para Java?**
-   - É uma biblioteca poderosa que permite manipular arquivos do Excel programaticamente em Java, oferecendo recursos abrangentes para trabalhar com planilhas.
-2. **Como instalo o Aspose.Cells no meu projeto?**
-   - Use Maven ou Gradle como mostrado acima para adicionar a dependência e garantir que seu ambiente esteja configurado corretamente.
-3. **Posso usar o Aspose.Cells sem comprar uma licença?**
-   - Sim, você pode começar com uma licença de teste gratuita para explorar suas funcionalidades antes de fazer uma compra.
-4. **Quais são alguns problemas comuns de desempenho ao usar arquivos grandes do Excel?**
-   - Possíveis problemas incluem vazamentos de memória e tempos de processamento lentos; eles podem ser atenuados pela otimização do código e pelo gerenciamento eficiente dos recursos.
-5. **Como faço para salvar as alterações feitas em um arquivo do Excel?**
-   - Use o `save` método em um `Workbook` objeto, especificando o caminho de saída e o nome do arquivo desejados.
+
+**O que é Aspose.Cells para Java?**  
+É uma biblioteca poderosa que permite manipular arquivos do Excel programaticamente em Java, oferecendo recursos abrangentes para trabalhar com planilhas.
+
+**Como instalo o Aspose.Cells no meu projeto?**  
+Use Maven ou Gradle como mostrado acima para adicionar a dependência e garantir que seu ambiente esteja configurado corretamente.
+
+**Posso usar o Aspose.Cells sem comprar uma licença?**  
+Sim, você pode começar com uma licença de teste gratuita para explorar suas funcionalidades antes de fazer uma compra.
+
+**Quais são alguns problemas comuns de desempenho ao usar arquivos grandes do Excel?**  
+Possíveis problemas incluem vazamentos de memória e tempos de processamento lentos; eles podem ser atenuados pela otimização do código e pelo gerenciamento eficiente dos recursos.
+
+**Como faço para salvar as alterações feitas em um arquivo do Excel?**  
+Use o `save` método em um `Workbook` objeto, especificando o caminho de saída e o nome do arquivo desejados.
 
 ## Recursos
 - **Documentação:** [Referência do Aspose.Cells para Java](https://reference.aspose.com/cells/java/)

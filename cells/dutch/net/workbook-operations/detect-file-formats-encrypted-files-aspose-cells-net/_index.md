@@ -122,16 +122,22 @@ We hebben onderzocht hoe u de indeling van versleutelde Excel-bestanden kunt det
 - Ontdek andere functies van Aspose.Cells om de mogelijkheden van uw applicatie verder te verbeteren.
 **Oproep tot actie**: Probeer deze oplossing eens te implementeren in uw volgende project. Uw gegevensverwerkingsprocessen zullen u dankbaar zijn!
 ## FAQ-sectie
-1. **Welke bestandsformaten kan Aspose.Cells detecteren?**
-   - Aspose.Cells kan verschillende Excel-bestandsindelingen detecteren, waaronder XLSX, XLS en CSV.
-2. **Kan ik Aspose.Cells voor .NET gebruiken met andere gecodeerde bestanden dan Excel?**
-   - Deze tutorial behandelt specifiek versleutelde Excel-bestanden met Aspose.Cells voor .NET.
-3. **Is er een licentie vereist om Aspose.Cells te gebruiken voor het detecteren van bestandsindelingen?**
-   - Voor volledige functionaliteit en om beperkingen van de proefversie te verwijderen, wordt een licentie aanbevolen. De basisfuncties zijn echter beschikbaar in de gratis versie.
-4. **Hoe ga ik om met fouten tijdens het detecteren van het formaat?**
-   - Zorg ervoor dat uw wachtwoord correct is. Gebruik try-catch-blokken om uitzonderingen netjes te beheren.
-5. **Kan ik Aspose.Cells integreren met andere bestandsverwerkingsbibliotheken?**
-   - Ja, Aspose.Cells kan samenwerken met andere bibliotheken om de mogelijkheden voor documentverwerking te verbeteren.
+
+**Welke bestandsformaten kan Aspose.Cells detecteren?**  
+Aspose.Cells kan verschillende Excel-bestandsindelingen detecteren, waaronder XLSX, XLS en CSV.
+
+**Kan ik Aspose.Cells voor .NET gebruiken met andere gecodeerde bestanden dan Excel?**  
+Deze tutorial behandelt specifiek versleutelde Excel-bestanden met Aspose.Cells voor .NET.
+
+**Is er een licentie vereist om Aspose.Cells te gebruiken voor het detecteren van bestandsindelingen?**  
+Voor volledige functionaliteit en om beperkingen van de proefversie te verwijderen, wordt een licentie aanbevolen. De basisfuncties zijn echter beschikbaar in de gratis versie.
+
+**Hoe ga ik om met fouten tijdens het detecteren van het formaat?**  
+Zorg ervoor dat uw wachtwoord correct is. Gebruik try-catch-blokken om uitzonderingen netjes te beheren.
+
+**Kan ik Aspose.Cells integreren met andere bestandsverwerkingsbibliotheken?**  
+Ja, Aspose.Cells kan samenwerken met andere bibliotheken om de mogelijkheden voor documentverwerking te verbeteren.
+
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/cells/net/)
 - [Download](https://releases.aspose.com/cells/net/)

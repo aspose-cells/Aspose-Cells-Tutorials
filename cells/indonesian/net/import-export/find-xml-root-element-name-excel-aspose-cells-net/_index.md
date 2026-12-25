@@ -144,16 +144,20 @@ Anda telah mempelajari cara menemukan nama elemen akar peta XML secara efektif m
 
 ## GYIK szekció
 
-1. **Apa kegunaan utama menemukan nama elemen akar Peta XML?**
-   - Membantu mengidentifikasi dan bekerja dengan node utama, memfasilitasi tugas integrasi dan manipulasi data.
-2. **Bisakah saya mengekstrak beberapa Peta XML dari satu file Excel?**
-   - Ya, Anda dapat mengulanginya `workbook.Worksheets.XmlMaps` untuk mengakses semua peta yang tersedia.
-3. **Apakah Aspose.Cells untuk .NET hanya kompatibel dengan lingkungan Windows?**
-   - Tidak, aplikasi ini mendukung pengembangan lintas platform dengan .NET Core, sehingga dapat digunakan di Linux dan macOS juga.
-4. **Bagaimana cara menangani berkas Excel berukuran besar tanpa penurunan kinerja?**
-   - Terapkan praktik terbaik manajemen memori dan pertimbangkan pemrosesan data dalam kelompok yang lebih kecil.
-5. **Hol kaphatok támogatást, ha problémákba ütközöm?**
-   - milik Aspose [Támogatási fórum](https://forum.aspose.com/c/cells/9) merupakan sumber yang bagus untuk pemecahan masalah dan saran.
+**Apa kegunaan utama menemukan nama elemen akar Peta XML?**  
+Membantu mengidentifikasi dan bekerja dengan node utama, memfasilitasi tugas integrasi dan manipulasi data.
+
+**Bisakah saya mengekstrak beberapa Peta XML dari satu file Excel?**  
+Ya, Anda dapat mengulanginya `workbook.Worksheets.XmlMaps` untuk mengakses semua peta yang tersedia.
+
+**Apakah Aspose.Cells untuk .NET hanya kompatibel dengan lingkungan Windows?**  
+Tidak, aplikasi ini mendukung pengembangan lintas platform dengan .NET Core, sehingga dapat digunakan di Linux dan macOS juga.
+
+**Bagaimana cara menangani berkas Excel berukuran besar tanpa penurunan kinerja?**  
+Terapkan praktik terbaik manajemen memori dan pertimbangkan pemrosesan data dalam kelompok yang lebih kecil.
+
+**Hol kaphatok támogatást, ha problémákba ütközöm?**  
+milik Aspose [Támogatási fórum](https://forum.aspose.com/c/cells/9) merupakan sumber yang bagus untuk pemecahan masalah dan saran.
 
 ## Erőforrás
 - **Dokumentáció**Részletes útmutatók itt: [Aspose dokumentáció](https://reference.aspose.com/cells/net/)

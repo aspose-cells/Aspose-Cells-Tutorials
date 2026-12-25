@@ -115,16 +115,21 @@ Vous maîtrisez désormais les fonctionnalités clés d'Aspose.Cells Java, de l'
 - Rejoignez le [Forum communautaire Aspose](https://forum.aspose.com/c/cells/9) pour partager des idées et apprendre de ses pairs.
 
 ## Section FAQ
-1. **Qu'est-ce qu'une carte XML dans Excel ?**
-   - Une carte XML relie des sources de données externes à des cellules de feuille de calcul, permettant le chargement et la manipulation dynamiques des données.
-2. **Comment gérer efficacement de grands ensembles de données avec Aspose.Cells ?**
-   - Utilisez des techniques économes en mémoire comme le streaming ou le traitement des données par parties.
-3. **Puis-je utiliser Aspose.Cells pour des projets commerciaux ?**
-   - Oui, achetez une licence complète pour l'utiliser dans des environnements commerciaux sans restrictions.
-4. **Quels sont les avantages de l’enregistrement des classeurs au format XLSX ?**
-   - Les fichiers XLSX prennent en charge des fonctionnalités avancées telles que les macros et le formatage riche, ce qui les rend adaptés à une analyse complète des données.
-5. **Aspose.Cells Java est-il compatible avec d'autres langages de programmation ?**
-   - Bien que ce didacticiel se concentre sur Java, Aspose propose également des bibliothèques pour .NET, C++ et plus encore, garantissant ainsi la compatibilité multiplateforme.
+
+**Qu'est-ce qu'une carte XML dans Excel ?**  
+Une carte XML relie des sources de données externes à des cellules de feuille de calcul, permettant le chargement et la manipulation dynamiques des données.
+
+**Comment gérer efficacement de grands ensembles de données avec Aspose.Cells ?**  
+Utilisez des techniques économes en mémoire comme le streaming ou le traitement des données par parties.
+
+**Puis-je utiliser Aspose.Cells pour des projets commerciaux ?**  
+Oui, achetez une licence complète pour l'utiliser dans des environnements commerciaux sans restrictions.
+
+**Quels sont les avantages de l’enregistrement des classeurs au format XLSX ?**  
+Les fichiers XLSX prennent en charge des fonctionnalités avancées telles que les macros et le formatage riche, ce qui les rend adaptés à une analyse complète des données.
+
+**Aspose.Cells Java est-il compatible avec d'autres langages de programmation ?**  
+Bien que ce didacticiel se concentre sur Java, Aspose propose également des bibliothèques pour .NET, C++ et plus encore, garantissant ainsi la compatibilité multiplateforme.
 
 ## Ressources
 - [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/java/)

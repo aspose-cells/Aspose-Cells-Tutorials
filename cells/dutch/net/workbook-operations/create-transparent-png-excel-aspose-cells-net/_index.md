@@ -119,16 +119,21 @@ Je beheerst nu hoe je transparante PNG-afbeeldingen vanuit Excel kunt maken met 
 Probeer verschillende soorten werkbladen te converteren en ontdek de extra aanpassingsmogelijkheden van Aspose.Cells. Als u problemen ondervindt, raadpleeg dan het Aspose-forum voor ondersteuning.
 
 ## FAQ-sectie
-1. **Kan ik meerdere werkbladen tegelijk naar afbeeldingen converteren?**
-   - Ja, herhaal elk werkblad met behulp van een lus en pas toe `SheetRender` voor elk van hen.
-2. **Hoe ga ik om met verschillende afbeeldingsformaten?**
-   - Gebruik `ImageOrPrintOptions.ImageType` om het gewenste formaat op te geven (bijv. JPEG, BMP).
-3. **Wat moet ik doen als mijn PNG's niet correct worden weergegeven op een website?**
-   - Controleer de transparantie-instellingen en zorg ervoor dat uw webpagina PNG-transparantie ondersteunt.
-4. **Is het mogelijk om meerdere Excel-bestanden batchgewijs te verwerken?**
-   - Absoluut. Gebruik bestandssysteembewerkingen om door mappen van Excel-bestanden te itereren.
-5. **Hoe kan ik de uitvoergrootte van de afbeelding verkleinen zonder kwaliteitsverlies?**
-   - Pas de resolutie aan of comprimeer de afbeelding na de generatie met behulp van een externe bibliotheek.
+
+**Kan ik meerdere werkbladen tegelijk naar afbeeldingen converteren?**  
+Ja, herhaal elk werkblad met behulp van een lus en pas toe `SheetRender` voor elk van hen.
+
+**Hoe ga ik om met verschillende afbeeldingsformaten?**  
+Gebruik `ImageOrPrintOptions.ImageType` om het gewenste formaat op te geven (bijv. JPEG, BMP).
+
+**Wat moet ik doen als mijn PNG's niet correct worden weergegeven op een website?**  
+Controleer de transparantie-instellingen en zorg ervoor dat uw webpagina PNG-transparantie ondersteunt.
+
+**Is het mogelijk om meerdere Excel-bestanden batchgewijs te verwerken?**  
+Absoluut. Gebruik bestandssysteembewerkingen om door mappen van Excel-bestanden te itereren.
+
+**Hoe kan ik de uitvoergrootte van de afbeelding verkleinen zonder kwaliteitsverlies?**  
+Pas de resolutie aan of comprimeer de afbeelding na de generatie met behulp van een externe bibliotheek.
 
 ## Bronnen
 - **Documentatie**: [Aspose.Cells .NET-documentatie](https://reference.aspose.com/cells/net/)

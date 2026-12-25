@@ -177,16 +177,20 @@ Overweeg als volgende stap om andere geavanceerde functies van Aspose.Cells te v
 
 ## FAQ-sectie
 
-1. **Hoe werk ik met grote Excel-bestanden met Aspose.Cells?**
-   - Overweeg het gebruik van streaming-API's en batchverwerking voor betere prestaties.
-2. **Kan ik alleen specifieke werkbladen wijzigen?**
-   - Ja, u kunt toegang krijgen tot individuele werkbladen via hun index of naam in de werkmap. `Worksheets` verzameling.
-3. **Wat als ik tijdens de ontwikkeling licentieproblemen tegenkom?**
-   - Zorg ervoor dat uw tijdelijke licentie correct is ingesteld en geldig is voor de duur van de testfase van uw project.
-4. **Kan Aspose.Cells complexe Excel-formules verwerken?**
-   - Jazeker, het ondersteunt een breed scala aan formuletypen, inclusief aangepaste functies.
-5. **Hoe los ik fouten op bij het wijzigen van de pagina-instelling?**
-   - Controleer of de `PageSetup` object is niet null voordat er wordt geprobeerd om de eigenschappen ervan te wijzigen.
+**Hoe werk ik met grote Excel-bestanden met Aspose.Cells?**  
+Overweeg het gebruik van streaming-API's en batchverwerking voor betere prestaties.
+
+**Kan ik alleen specifieke werkbladen wijzigen?**  
+Ja, u kunt toegang krijgen tot individuele werkbladen via hun index of naam in de werkmap. `Worksheets` verzameling.
+
+**Wat als ik tijdens de ontwikkeling licentieproblemen tegenkom?**  
+Zorg ervoor dat uw tijdelijke licentie correct is ingesteld en geldig is voor de duur van de testfase van uw project.
+
+**Kan Aspose.Cells complexe Excel-formules verwerken?**  
+Jazeker, het ondersteunt een breed scala aan formuletypen, inclusief aangepaste functies.
+
+**Hoe los ik fouten op bij het wijzigen van de pagina-instelling?**  
+Controleer of de `PageSetup` object is niet null voordat er wordt geprobeerd om de eigenschappen ervan te wijzigen.
 
 ## Bronnen
 

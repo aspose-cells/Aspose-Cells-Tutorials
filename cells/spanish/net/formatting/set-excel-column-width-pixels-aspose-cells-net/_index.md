@@ -153,20 +153,20 @@ En este tutorial, hemos explorado cómo configurar el ancho de columna en píxel
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Cells para .NET?**  
-   Una potente biblioteca para crear, modificar y convertir archivos Excel mediante programación.
+**¿Qué es Aspose.Cells para .NET?**  
+Una potente biblioteca para crear, modificar y convertir archivos Excel mediante programación.
 
-2. **¿Puedo configurar el ancho de la columna sin una licencia?**  
-   Sí, pero con limitaciones. Considere obtener una licencia temporal o permanente para tener acceso completo.
+**¿Puedo configurar el ancho de la columna sin una licencia?**  
+Sí, pero con limitaciones. Considere obtener una licencia temporal o permanente para tener acceso completo.
 
-3. **¿Cómo puedo asegurarme de que mis cambios se guarden correctamente?**  
-   Llama siempre al `Save` Método en el objeto del libro de trabajo para conservar los cambios.
+**¿Cómo puedo asegurarme de que mis cambios se guarden correctamente?**  
+Llama siempre al `Save` Método en el objeto del libro de trabajo para conservar los cambios.
 
-4. **¿Qué pasa si configurar el ancho de las columnas en píxeles no funciona?**  
-   Verifique nuevamente el índice de columna y los valores de píxeles, asegurándose de que estén dentro de rangos válidos para su documento.
+**¿Qué pasa si configurar el ancho de las columnas en píxeles no funciona?**  
+Verifique nuevamente el índice de columna y los valores de píxeles, asegurándose de que estén dentro de rangos válidos para su documento.
 
-5. **¿Puedo utilizar Aspose.Cells con otros lenguajes de programación?**  
-   Sí, Aspose.Cells admite varios lenguajes, incluidos Java, Python y más.
+**¿Puedo utilizar Aspose.Cells con otros lenguajes de programación?**  
+Sí, Aspose.Cells admite varios lenguajes, incluidos Java, Python y más.
 
 ## Recursos
 

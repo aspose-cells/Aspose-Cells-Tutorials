@@ -153,20 +153,20 @@ Seguendo questo tutorial, hai imparato a creare una nuova cartella di lavoro di 
 
 ## Sezione FAQ (H2)
 
-1. **Come gestire file XML di grandi dimensioni con Aspose.Cells?**
-   - Si consiglia di suddividere i file XML più grandi in parti più piccole oppure di ottimizzare il processo di caricamento per gestire la memoria in modo efficiente.
+**Come gestire file XML di grandi dimensioni con Aspose.Cells?**  
+Si consiglia di suddividere i file XML più grandi in parti più piccole oppure di ottimizzare il processo di caricamento per gestire la memoria in modo efficiente.
 
-2. **Posso modificare una cartella di lavoro esistente utilizzando Aspose.Cells?**
-   - Sì, puoi aprire e modificare le cartelle di lavoro caricandole utilizzando `Workbook.Load()` metodo prima di aggiungere nuovi dati.
+**Posso modificare una cartella di lavoro esistente utilizzando Aspose.Cells?**  
+Sì, puoi aprire e modificare le cartelle di lavoro caricandole utilizzando `Workbook.Load()` metodo prima di aggiungere nuovi dati.
 
-3. **È possibile mappare più file XML in un'unica cartella di lavoro?**
-   - Assolutamente! Puoi aggiungere tutte le mappe XML che desideri utilizzando `XmlMaps.Add()` metodo per ogni file.
+**È possibile mappare più file XML in un'unica cartella di lavoro?**  
+Assolutamente! Puoi aggiungere tutte le mappe XML che desideri utilizzando `XmlMaps.Add()` metodo per ogni file.
 
-4. **Cosa succede se il percorso del mio file XML non è corretto?**
-   - La libreria genererà un'eccezione, quindi assicurati che i percorsi siano accurati e accessibili prima di eseguire il codice.
+**Cosa succede se il percorso del mio file XML non è corretto?**  
+La libreria genererà un'eccezione, quindi assicurati che i percorsi siano accurati e accessibili prima di eseguire il codice.
 
-5. **Posso usare Aspose.Cells senza licenza?**
-   - È possibile eseguire la libreria in modalità di valutazione con alcune limitazioni; richiedendo una licenza temporanea o acquistandone una nuova, tali restrizioni vengono rimosse.
+**Posso usare Aspose.Cells senza licenza?**  
+È possibile eseguire la libreria in modalità di valutazione con alcune limitazioni; richiedendo una licenza temporanea o acquistandone una nuova, tali restrizioni vengono rimosse.
 
 ## Risorse
 

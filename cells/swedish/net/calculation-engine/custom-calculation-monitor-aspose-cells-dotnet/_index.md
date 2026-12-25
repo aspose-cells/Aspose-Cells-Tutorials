@@ -154,20 +154,20 @@ Genom att följa den här guiden har du nu verktygen för att skapa en anpassad 
 
 ## FAQ-sektion
 
-1. **Vad är en beräkningsmonitor?**
-   - Ett verktyg för att styra när Excel-formler beräknas om, vilket möjliggör optimeringar för specifika celler eller ark.
+**Vad är en beräkningsmonitor?**  
+Ett verktyg för att styra när Excel-formler beräknas om, vilket möjliggör optimeringar för specifika celler eller ark.
 
-2. **Hur hanterar jag flera cellavbrott?**
-   - Förläng `if` skick i `BeforeCalculate` för att matcha ytterligare celler med hjälp av logiska operatorer som `||`.
+**Hur hanterar jag flera cellavbrott?**  
+Förläng `if` skick i `BeforeCalculate` för att matcha ytterligare celler med hjälp av logiska operatorer som `||`.
 
-3. **Kan Aspose.Cells hantera stora arbetsböcker effektivt?**
-   - Ja, med korrekt minneshantering och optimeringstekniker.
+**Kan Aspose.Cells hantera stora arbetsböcker effektivt?**  
+Ja, med korrekt minneshantering och optimeringstekniker.
 
-4. **Var kan jag hitta fler exempel på användning av Aspose.Cells?**
-   - De [Aspose-dokumentation](https://reference.aspose.com/cells/net/) tillhandahåller omfattande guider och kodexempel.
+**Var kan jag hitta fler exempel på användning av Aspose.Cells?**  
+De [Aspose-dokumentation](https://reference.aspose.com/cells/net/) tillhandahåller omfattande guider och kodexempel.
 
-5. **Vad händer om min licens inte är korrekt konfigurerad?**
-   - Se till att din licensfil refereras korrekt i ditt projekt, eller begär en tillfällig licens för testning.
+**Vad händer om min licens inte är korrekt konfigurerad?**  
+Se till att din licensfil refereras korrekt i ditt projekt, eller begär en tillfällig licens för testning.
 
 ## Resurser
 - **Dokumentation**: [Aspose.Cells .NET-dokumentation](https://reference.aspose.com/cells/net/)

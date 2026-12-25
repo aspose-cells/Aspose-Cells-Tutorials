@@ -196,13 +196,18 @@ Aspose.Cells for Java의 필수 기능을 숙달하면 복잡한 Excel 작업을
 Aspose.Cells의 광범위한 내용을 탐색하여 더 자세히 알아보세요. [선적 서류 비치](https://reference.aspose.com/cells/java/) 또는 다른 Java 시스템과 통합하여 기능을 향상시켜 보세요.
 
 ## FAQ 섹션
-1. **Java용 Aspose.Cells란 무엇인가요?**
-   - Java 애플리케이션에서 Excel 파일을 관리하고 데이터 조작 및 자동화 작업을 용이하게 하는 강력한 라이브러리입니다.
-2. **Aspose.Cells를 사용하여 인쇄 제목을 설정하려면 어떻게 해야 하나요?**
-   - 사용하세요 `PageSetup.setPrintTitleColumns()` 그리고 `setPrintTitleRows()` 열과 행을 인쇄 제목으로 정의하는 방법입니다.
-3. **Aspose.Cells는 대용량 Excel 파일을 효율적으로 처리할 수 있나요?**
-   - 네, 적절한 리소스 관리와 메모리 사용에 대한 모범 사례를 따르면 가능합니다.
-4. **Java에서 Aspose.Cells의 일반적인 사용 사례는 무엇입니까?**
-   - 재무 보고, 데이터 내보내기, 동적 템플릿 생성 등이 인기 있는 애플리케이션입니다.
-5. **Aspose.Cells의 문제를 어떻게 해결할 수 있나요?**
-   - 를 참조하십시오 [공식 문서](https://reference.aspose.com/cells/java/) 또는 커뮤니티 포럼에서 지원을 구하세요.
+
+**Java용 Aspose.Cells란 무엇인가요?**  
+Java 애플리케이션에서 Excel 파일을 관리하고 데이터 조작 및 자동화 작업을 용이하게 하는 강력한 라이브러리입니다.
+
+**Aspose.Cells를 사용하여 인쇄 제목을 설정하려면 어떻게 해야 하나요?**  
+사용하세요 `PageSetup.setPrintTitleColumns()` 그리고 `setPrintTitleRows()` 열과 행을 인쇄 제목으로 정의하는 방법입니다.
+
+**Aspose.Cells는 대용량 Excel 파일을 효율적으로 처리할 수 있나요?**  
+네, 적절한 리소스 관리와 메모리 사용에 대한 모범 사례를 따르면 가능합니다.
+
+**Java에서 Aspose.Cells의 일반적인 사용 사례는 무엇입니까?**  
+재무 보고, 데이터 내보내기, 동적 템플릿 생성 등이 인기 있는 애플리케이션입니다.
+
+**Aspose.Cells의 문제를 어떻게 해결할 수 있나요?**  
+를 참조하십시오 [공식 문서](https://reference.aspose.com/cells/java/) 또는 커뮤니티 포럼에서 지원을 구하세요.

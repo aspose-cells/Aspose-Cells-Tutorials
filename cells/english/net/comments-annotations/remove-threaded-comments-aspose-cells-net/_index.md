@@ -158,16 +158,20 @@ Ready to try it out? Implement the solution in your projects and see how it simp
 
 ## FAQ Section
 
-1. **What is a threaded comment?**
-   - A feature allowing multiple replies to a single comment, facilitating discussions directly within Excel cells.
-2. **How do I handle large workbooks efficiently with Aspose.Cells?**
-   - Use resource management techniques like processing in chunks and disposing of objects properly.
-3. **Can I remove all comments at once?**
-   - Yes, iterate through the `CommentCollection` and use `RemoveAt` for each comment reference.
-4. **What if my license expires during development?**
-   - Utilize a temporary license to continue working without interruptions until you purchase a full one.
-5. **How do I integrate Aspose.Cells with other systems?**
-   - Leverage its robust API support for seamless integration, whether through web services or direct file manipulation.
+**What is a threaded comment?**  
+A feature allowing multiple replies to a single comment, facilitating discussions directly within Excel cells.
+
+**How do I handle large workbooks efficiently with Aspose.Cells?**  
+Use resource management techniques like processing in chunks and disposing of objects properly.
+
+**Can I remove all comments at once?**  
+Yes, iterate through the `CommentCollection` and use `RemoveAt` for each comment reference.
+
+**What if my license expires during development?**  
+Utilize a temporary license to continue working without interruptions until you purchase a full one.
+
+**How do I integrate Aspose.Cells with other systems?**  
+Leverage its robust API support for seamless integration, whether through web services or direct file manipulation.
 
 ## Resources
 

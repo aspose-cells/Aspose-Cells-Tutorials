@@ -122,16 +122,21 @@ Artık Aspose.Cells for .NET kullanarak Excel'deki tüm adlandırılmış aralı
 - Görüşlerinizi paylaşmak ve destek almak için Aspose topluluk forumlarına katılın.
 
 ## SSS Bölümü
-1. **Aspose.Cells for .NET nedir?**
-   - .NET kullanarak Excel dosyalarının programlı olarak düzenlenmesine olanak sağlayan bir kütüphane.
-2. **Lisans olmadan Aspose.Cells'i kullanabilir miyim?**
-   - Evet, ancak sınırlamalarla. Tam erişim için geçici veya tam lisans edinmeyi düşünün.
-3. **Büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**
-   - Bellek kullanımını optimize edin ve artık ihtiyaç duyulmadığında nesnelerden kurtulun.
-4. **Adlandırılmış aralıklara erişirken karşılaşılan yaygın sorunlar nelerdir?**
-   - Hatalı dosya yolları veya eksik lisanslar hatalara yol açabilir.
-5. **Aspose.Cells .NET'in tüm sürümleriyle uyumlu mudur?**
-   - Evet, geniş yelpazede .NET framework'lerini destekler.
+
+**Aspose.Cells for .NET nedir?**  
+.NET kullanarak Excel dosyalarının programlı olarak düzenlenmesine olanak sağlayan bir kütüphane.
+
+**Lisans olmadan Aspose.Cells'i kullanabilir miyim?**  
+Evet, ancak sınırlamalarla. Tam erişim için geçici veya tam lisans edinmeyi düşünün.
+
+**Büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**  
+Bellek kullanımını optimize edin ve artık ihtiyaç duyulmadığında nesnelerden kurtulun.
+
+**Adlandırılmış aralıklara erişirken karşılaşılan yaygın sorunlar nelerdir?**  
+Hatalı dosya yolları veya eksik lisanslar hatalara yol açabilir.
+
+**Aspose.Cells .NET'in tüm sürümleriyle uyumlu mudur?**  
+Evet, geniş yelpazede .NET framework'lerini destekler.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/)

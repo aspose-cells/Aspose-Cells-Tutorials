@@ -141,20 +141,20 @@ Das Löschen einer Spalte aus einem Excel-Arbeitsblatt mit Aspose.Cells in C# is
 
 ## FAQ-Bereich
 
-1. **Wie wende ich eine Lizenz in Aspose.Cells an?**
-   - Erhalten Sie eine temporäre oder vollständige Lizenz von [Aspose](https://purchase.aspose.com/buy) und stellen Sie es mit dem `License` Klasse vor dem Erstellen der `Workbook` Objekt.
+**Wie wende ich eine Lizenz in Aspose.Cells an?**  
+Erhalten Sie eine temporäre oder vollständige Lizenz von [Aspose](https://purchase.aspose.com/buy) und stellen Sie es mit dem `License` Klasse vor dem Erstellen der `Workbook` Objekt.
 
-2. **Kann ich mehrere Spalten gleichzeitig löschen?**
-   - Ja, verwenden Sie die überladene Methode `DeleteColumns(startIndex, totalColumns, updateReference)` um mehrere zusammenhängende Spalten zu entfernen.
+**Kann ich mehrere Spalten gleichzeitig löschen?**  
+Ja, verwenden Sie die überladene Methode `DeleteColumns(startIndex, totalColumns, updateReference)` um mehrere zusammenhängende Spalten zu entfernen.
 
-3. **Was passiert, wenn der Spaltenindex außerhalb des gültigen Bereichs liegt?**
-   - Aspose.Cells löst eine Ausnahme aus. Stellen Sie vor dem Löschen sicher, dass gültige Indizes vorhanden sind.
+**Was passiert, wenn der Spaltenindex außerhalb des gültigen Bereichs liegt?**  
+Aspose.Cells löst eine Ausnahme aus. Stellen Sie vor dem Löschen sicher, dass gültige Indizes vorhanden sind.
 
-4. **Gibt es eine Möglichkeit, Änderungen vor dem Speichern in der Vorschau anzuzeigen?**
-   - Während keine direkte Vorschau verfügbar ist, können Sie temporäre Dateipfade für Zwischenspeicherungen verwenden und diese manuell überprüfen.
+**Gibt es eine Möglichkeit, Änderungen vor dem Speichern in der Vorschau anzuzeigen?**  
+Während keine direkte Vorschau verfügbar ist, können Sie temporäre Dateipfade für Zwischenspeicherungen verwenden und diese manuell überprüfen.
 
-5. **Wie gehe ich effizient mit großen Excel-Dateien um?**
-   - Verwenden Sie die Speicheroptimierungsfunktionen von Aspose und schließen Sie alle Streams umgehend nach der Verarbeitung.
+**Wie gehe ich effizient mit großen Excel-Dateien um?**  
+Verwenden Sie die Speicheroptimierungsfunktionen von Aspose und schließen Sie alle Streams umgehend nach der Verarbeitung.
 
 ## Ressourcen
 

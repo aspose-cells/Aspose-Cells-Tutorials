@@ -159,20 +159,20 @@ workbook.Save(outputDir + "/output.xls");
 
 ## 常見問題部分
 
-1. **什麼是 Aspose.Cells for .NET？**  
-   一個用於以程式設計方式管理和操作 Excel 檔案的強大函式庫。
-   
-2. **如何在我的電腦上安裝 Aspose.Cells？**  
-   使用如上所述的 .NET CLI 或套件管理器。
+**什麼是 Aspose.Cells for .NET？**  
+一個用於以程式設計方式管理和操作 Excel 檔案的強大函式庫。
 
-3. **我可以一次將多行或多列分組嗎？**  
-   是的，你可以調整 `StartRow`， `TotalCount` 對於行和 `StartColumn`， `TotalCount` 相應地針對列。
+**如何在我的電腦上安裝 Aspose.Cells？**  
+使用如上所述的 .NET CLI 或套件管理器。
 
-4. **如果我的 Excel 檔案太大而無法有效處理怎麼辦？**  
-   考慮優化分塊資料處理或利用 Aspose.Cells 的串流等進階功能。
+**我可以一次將多行或多列分組嗎？**  
+是的，你可以調整 `StartRow`， `TotalCount` 對於行和 `StartColumn`， `TotalCount` 相應地針對列。
 
-5. **在哪裡可以找到更多有關 Aspose.Cells 的資源？**  
-   檢查 [Aspose 文檔](https://reference.aspose.com/cells/net/) 以及其他提供全面指導和支持的連結。
+**如果我的 Excel 檔案太大而無法有效處理怎麼辦？**  
+考慮優化分塊資料處理或利用 Aspose.Cells 的串流等進階功能。
+
+**在哪裡可以找到更多有關 Aspose.Cells 的資源？**  
+檢查 [Aspose 文檔](https://reference.aspose.com/cells/net/) 以及其他提供全面指導和支持的連結。
 
 ## 資源
 

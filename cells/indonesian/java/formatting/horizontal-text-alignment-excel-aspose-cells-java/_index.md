@@ -162,16 +162,20 @@ Siap untuk melangkah lebih jauh? Terapkan teknik ini pada proyek Anda berikutnya
 
 ## GYIK szekció
 
-1. **Bagaimana cara menginstal Aspose.Cells untuk Java?**
-   - Gunakan dependensi Maven atau Gradle seperti yang ditunjukkan di atas.
-2. **Bisakah saya menyelaraskan teks secara vertikal menggunakan Aspose.Cells?**
-   - Igen, használd a `setVerticalAlignment` metode dengan jenis penyelarasan yang tepat.
-3. **Bagaimana jika file Excel tidak tersimpan dengan benar?**
-   - Pastikan Anda memiliki izin menulis dan periksa pengecualian apa pun dalam kode Anda.
-4. **Apakah ada batasan jumlah lembar kerja yang dapat saya buat?**
-   - Aspose.Cells mendukung hingga 1.048.576 lembar per buku kerja.
-5. **Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells segítségével?**
-   - Gunakan pemrosesan batch dan optimalkan pengaturan memori untuk kinerja yang lebih baik.
+**Bagaimana cara menginstal Aspose.Cells untuk Java?**  
+Gunakan dependensi Maven atau Gradle seperti yang ditunjukkan di atas.
+
+**Bisakah saya menyelaraskan teks secara vertikal menggunakan Aspose.Cells?**  
+Igen, használd a `setVerticalAlignment` metode dengan jenis penyelarasan yang tepat.
+
+**Bagaimana jika file Excel tidak tersimpan dengan benar?**  
+Pastikan Anda memiliki izin menulis dan periksa pengecualian apa pun dalam kode Anda.
+
+**Apakah ada batasan jumlah lembar kerja yang dapat saya buat?**  
+Aspose.Cells mendukung hingga 1.048.576 lembar per buku kerja.
+
+**Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells segítségével?**  
+Gunakan pemrosesan batch dan optimalkan pengaturan memori untuk kinerja yang lebih baik.
 
 ## Erőforrás
 

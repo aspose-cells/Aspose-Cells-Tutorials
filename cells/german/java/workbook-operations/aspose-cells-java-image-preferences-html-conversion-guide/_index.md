@@ -134,17 +134,22 @@ In dieser Anleitung haben Sie gelernt, wie Sie Bildeinstellungen beim Konvertier
 Um die Funktionen weiter zu erkunden, können Sie sich mit den anderen Konvertierungsoptionen von Aspose.Cells befassen oder die Funktionen mit PDFs und Tabellenkalkulationen erkunden.
 
 ## FAQ-Bereich
-1. **Welche Probleme treten häufig bei der Konvertierung von Excel in HTML auf?**
-   - Stellen Sie sicher, dass alle Dateipfade korrekt sind.
-   - Stellen Sie sicher, dass die Base64-Kodierung für Bilder aktiviert ist.
-2. **Kann ich diese Methode für große Datensätze verwenden?**
-   - Ja, aber denken Sie daran, die Speichernutzung und die Verarbeitungszeiten zu optimieren.
-3. **Wie bettet man Diagramme als Bilder in die HTML-Ausgabe ein?**
-   - Verwenden `setExportImagesAsBase64(true)` um sicherzustellen, dass die Diagramme richtig eingebettet sind.
-4. **Was passiert, wenn mein konvertiertes HTML in Browsern nicht richtig angezeigt wird?**
-   - Überprüfen Sie, ob Ihre HtmlSaveOptions-Einstellungen den Anforderungen Ihres Browsers entsprechen.
-5. **Gibt es eine Möglichkeit, das Erscheinungsbild von Bildern im Ausgabe-HTML anzupassen?**
-   - Passen Sie Stil und Layout mithilfe von CSS in der generierten HTML-Datei an.
+
+**Welche Probleme treten häufig bei der Konvertierung von Excel in HTML auf?**  
+Stellen Sie sicher, dass alle Dateipfade korrekt sind.
+- Stellen Sie sicher, dass die Base64-Kodierung für Bilder aktiviert ist.
+
+**Kann ich diese Methode für große Datensätze verwenden?**  
+Ja, aber denken Sie daran, die Speichernutzung und die Verarbeitungszeiten zu optimieren.
+
+**Wie bettet man Diagramme als Bilder in die HTML-Ausgabe ein?**  
+Verwenden `setExportImagesAsBase64(true)` um sicherzustellen, dass die Diagramme richtig eingebettet sind.
+
+**Was passiert, wenn mein konvertiertes HTML in Browsern nicht richtig angezeigt wird?**  
+Überprüfen Sie, ob Ihre HtmlSaveOptions-Einstellungen den Anforderungen Ihres Browsers entsprechen.
+
+**Gibt es eine Möglichkeit, das Erscheinungsbild von Bildern im Ausgabe-HTML anzupassen?**  
+Passen Sie Stil und Layout mithilfe von CSS in der generierten HTML-Datei an.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose.Cells Java-Referenz](https://reference.aspose.com/cells/java/)

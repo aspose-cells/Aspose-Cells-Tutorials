@@ -125,16 +125,20 @@ Most már alaposan ismered az Aspose.Cells for .NET használatát Excel-munkafü
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells .NET-hez?** 
-   Hatékony függvénykönyvtár Excel-fájlok programozott létrehozásához, módosításához és konvertálásához .NET alkalmazásokban.
-2. **Használhatom az Aspose.Cells-t próbaverzióként?**
-   Igen, letölthetek egy ingyenes próbaverziót az Aspose.Cells funkcióinak teszteléséhez [itt](https://releases.aspose.com/cells/net/).
-3. **Hogyan kezelhetek nagyméretű Excel fájlokat hatékonyan az Aspose.Cells segítségével?**
-   Használjon meghatározott tartományokat az adatexportáláshoz, és kezelje a memóriát az objektumok megfelelő eltávolításával.
-4. **Lehetséges csak a látható sorokat exportálni egy Excel táblázatból?**
-   Abszolút, használva `ExportTableOptions` beállíthatod `PlotVisibleRows` igaznak.
-5. **Hol kaphatok támogatást, ha problémákba ütközöm az Aspose.Cells for .NET használatával?**
-   Látogassa meg a [Aspose fórum](https://forum.aspose.com/c/cells/9) a közösségi és hivatalos támogatásért.
+**Mi az Aspose.Cells .NET-hez?**  
+Hatékony függvénykönyvtár Excel-fájlok programozott létrehozásához, módosításához és konvertálásához .NET alkalmazásokban.
+
+**Használhatom az Aspose.Cells-t próbaverzióként?**  
+Igen, letölthetek egy ingyenes próbaverziót az Aspose.Cells funkcióinak teszteléséhez [itt](https://releases.aspose.com/cells/net/).
+
+**Hogyan kezelhetek nagyméretű Excel fájlokat hatékonyan az Aspose.Cells segítségével?**  
+Használjon meghatározott tartományokat az adatexportáláshoz, és kezelje a memóriát az objektumok megfelelő eltávolításával.
+
+**Lehetséges csak a látható sorokat exportálni egy Excel táblázatból?**  
+Abszolút, használva `ExportTableOptions` beállíthatod `PlotVisibleRows` igaznak.
+
+**Hol kaphatok támogatást, ha problémákba ütközöm az Aspose.Cells for .NET használatával?**  
+Látogassa meg a [Aspose fórum](https://forum.aspose.com/c/cells/9) a közösségi és hivatalos támogatásért.
 
 ## Erőforrás
 

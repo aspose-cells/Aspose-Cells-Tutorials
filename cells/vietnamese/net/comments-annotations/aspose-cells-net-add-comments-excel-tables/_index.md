@@ -110,16 +110,21 @@ Xin chúc mừng! Bạn đã thêm thành công chú thích vào bảng hoặc d
 Hãy thử nghiệm những khái niệm này để xem chúng phù hợp như thế nào với dự án của bạn.
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để cài đặt Aspose.Cells?** 
-   Cài đặt thông qua NuGet bằng cách sử dụng `dotnet add package Aspose.Cells` hoặc thông qua Bảng điều khiển quản lý gói.
-2. **Tôi có thể sử dụng thư viện này trong ứng dụng .NET Core không?**
-   Có, Aspose.Cells hỗ trợ cả ứng dụng .NET Framework và .NET Core.
-3. **Nếu tệp Excel của tôi có nhiều đối tượng danh sách thì sao?**
-   Truy cập chúng bằng cách sử dụng các chỉ số của chúng như `worksheet.ListObjects[index]`.
-4. **Có mất chi phí nào khi sử dụng Aspose.Cells không?**
-   Có bản dùng thử miễn phí, nhưng để sử dụng cho mục đích sản xuất, có thể cần phải mua giấy phép hoặc xin giấy phép tạm thời.
-5. **Tôi có thể tùy chỉnh thêm nội dung bình luận như thế nào?**
-   Khám phá các thuộc tính bổ sung của `ListObject.Comment` để định dạng và thiết kế bình luận của bạn khi cần.
+
+**Làm thế nào để cài đặt Aspose.Cells?**  
+Cài đặt thông qua NuGet bằng cách sử dụng `dotnet add package Aspose.Cells` hoặc thông qua Bảng điều khiển quản lý gói.
+
+**Tôi có thể sử dụng thư viện này trong ứng dụng .NET Core không?**  
+Có, Aspose.Cells hỗ trợ cả ứng dụng .NET Framework và .NET Core.
+
+**Nếu tệp Excel của tôi có nhiều đối tượng danh sách thì sao?**  
+Truy cập chúng bằng cách sử dụng các chỉ số của chúng như `worksheet.ListObjects[index]`.
+
+**Có mất chi phí nào khi sử dụng Aspose.Cells không?**  
+Có bản dùng thử miễn phí, nhưng để sử dụng cho mục đích sản xuất, có thể cần phải mua giấy phép hoặc xin giấy phép tạm thời.
+
+**Tôi có thể tùy chỉnh thêm nội dung bình luận như thế nào?**  
+Khám phá các thuộc tính bổ sung của `ListObject.Comment` để định dạng và thiết kế bình luận của bạn khi cần.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

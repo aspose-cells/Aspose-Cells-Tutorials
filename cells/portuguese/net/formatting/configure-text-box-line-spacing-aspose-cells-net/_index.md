@@ -136,17 +136,18 @@ Seguindo este guia, você aprendeu a manipular arquivos do Excel com o Aspose.Ce
 Os próximos passos podem incluir a integração dessas técnicas em fluxos de trabalho maiores de processamento de dados ou a exploração de outras bibliotecas Aspose para soluções abrangentes de gerenciamento de documentos.
 
 ## Seção de perguntas frequentes
-1. **Como instalo o Aspose.Cells?**
-   - Use o Gerenciador de Pacotes NuGet ou o .NET CLI, conforme mostrado na seção de configuração.
-   
-2. **Posso usar uma versão de teste gratuita do Aspose.Cells?**
-   - Sim, você pode começar com um teste gratuito para avaliar seus recursos.
 
-3. **Que tipos de documentos posso manipular com o Aspose.Cells?**
-   - Principalmente arquivos Excel (.xlsx), mas suporta vários formatos para conversão e manipulação.
+**Como instalo o Aspose.Cells?**  
+Use o Gerenciador de Pacotes NuGet ou o .NET CLI, conforme mostrado na seção de configuração.
 
-4. **Há suporte para .NET Core ou .NET Framework?**
-   - Aspose.Cells é compatível com projetos .NET Core e .NET Framework.
+**Posso usar uma versão de teste gratuita do Aspose.Cells?**  
+Sim, você pode começar com um teste gratuito para avaliar seus recursos.
 
-5. **Como formato texto dentro de uma forma?**
-   - Acesse o `TextBody` propriedade da forma para modificar propriedades de texto, como espaçamento de linha, conforme demonstrado neste tutorial.
+**Que tipos de documentos posso manipular com o Aspose.Cells?**  
+Principalmente arquivos Excel (.xlsx), mas suporta vários formatos para conversão e manipulação.
+
+**Há suporte para .NET Core ou .NET Framework?**  
+Aspose.Cells é compatível com projetos .NET Core e .NET Framework.
+
+**Como formato texto dentro de uma forma?**  
+Acesse o `TextBody` propriedade da forma para modificar propriedades de texto, como espaçamento de linha, conforme demonstrado neste tutorial.

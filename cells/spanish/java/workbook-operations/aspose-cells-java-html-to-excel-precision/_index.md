@@ -137,16 +137,21 @@ Siguiendo esta guía, ha aprendido a cargar archivos HTML de forma eficiente y p
 **Próximos pasos**:Experimente con diferentes configuraciones de `HtmlLoadOptions` Para adaptar el análisis de HTML a sus necesidades específicas. Consulte la documentación de Aspose para obtener más información sobre funcionalidades avanzadas.
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo manejo archivos HTML grandes con Aspose.Cells?**
-   - Divida documentos HTML grandes o aumente el tamaño del montón de Java para obtener un mejor rendimiento.
-2. **¿Puedo analizar etiquetas HTML no estándar utilizando Aspose.Cells?**
-   - Personalice HtmlLoadOptions para adaptarse a los requisitos de análisis específicos.
-3. **¿Es posible convertir varios archivos HTML a la vez?**
-   - Implemente el procesamiento por lotes iterando sobre una lista de archivos y aplicando las mismas operaciones de carga y guardado.
-4. **¿Cómo administro las licencias de Aspose.Cells en mi aplicación?**
-   - Siga la documentación de licencias de Aspose para integrar o aplicar su licencia programáticamente dentro de su proyecto Java.
-5. **¿Cuáles son algunos problemas comunes al cargar HTML con Aspose.Cells?**
-   - Las etiquetas no coincidentes y los atributos no admitidos pueden provocar errores de análisis; asegúrese de que su HTML esté bien formado antes de la conversión.
+
+**¿Cómo manejo archivos HTML grandes con Aspose.Cells?**  
+Divida documentos HTML grandes o aumente el tamaño del montón de Java para obtener un mejor rendimiento.
+
+**¿Puedo analizar etiquetas HTML no estándar utilizando Aspose.Cells?**  
+Personalice HtmlLoadOptions para adaptarse a los requisitos de análisis específicos.
+
+**¿Es posible convertir varios archivos HTML a la vez?**  
+Implemente el procesamiento por lotes iterando sobre una lista de archivos y aplicando las mismas operaciones de carga y guardado.
+
+**¿Cómo administro las licencias de Aspose.Cells en mi aplicación?**  
+Siga la documentación de licencias de Aspose para integrar o aplicar su licencia programáticamente dentro de su proyecto Java.
+
+**¿Cuáles son algunos problemas comunes al cargar HTML con Aspose.Cells?**  
+Las etiquetas no coincidentes y los atributos no admitidos pueden provocar errores de análisis; asegúrese de que su HTML esté bien formado antes de la conversión.
 
 ## Recursos
 - [Documentación de Aspose.Cells](https://reference.aspose.com/cells/java/)

@@ -137,20 +137,21 @@ workbook.Save(OutputDir + "outputSettingStrongEncryptionType.xlsx");
 接下来，探索 Aspose.Cells 的更多功能或将其进一步集成到您的应用程序中以增强文档管理功能。
 
 ## 常见问题解答部分（H2）
-1. **什么是强加密？**
-   - 强加密是指使用复杂的算法和密钥长度来保护数据，使未经授权的一方难以解密内容。
 
-2. **如何获得 Aspose.Cells 的临时许可证？**
-   - 访问 [Aspose 的临时许可证页面](https://purchase.aspose.com/temporary-license/) 申请具有完整功能访问权限的试用版。
+**什么是强加密？**  
+强加密是指使用复杂的算法和密钥长度来保护数据，使未经授权的一方难以解密内容。
 
-3. **我可以在 .NET Core 项目中使用 Aspose.Cells 吗？**
-   - 是的，Aspose.Cells 与 .NET Framework 和 .NET Core 应用程序兼容。
+**如何获得 Aspose.Cells 的临时许可证？**  
+访问 [Aspose 的临时许可证页面](https://purchase.aspose.com/temporary-license/) 申请具有完整功能访问权限的试用版。
 
-4. **使用 Aspose.Cells 加密时常见错误有哪些？**
-   - 常见问题包括文件路径不正确或缺少 DLL 引用 - 请确保您的项目设置正确。
+**我可以在 .NET Core 项目中使用 Aspose.Cells 吗？**  
+是的，Aspose.Cells 与 .NET Framework 和 .NET Core 应用程序兼容。
 
-5. **设置密码如何增强Excel文件的安全性？**
-   - 密码限制对文件的访问，需要进行身份验证才能打开或修改文件。
+**使用 Aspose.Cells 加密时常见错误有哪些？**  
+常见问题包括文件路径不正确或缺少 DLL 引用 - 请确保您的项目设置正确。
+
+**设置密码如何增强Excel文件的安全性？**  
+密码限制对文件的访问，需要进行身份验证才能打开或修改文件。
 
 ## 资源
 - [Aspose.Cells文档](https://reference.aspose.com/cells/net/)

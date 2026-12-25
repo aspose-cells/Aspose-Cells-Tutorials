@@ -146,16 +146,21 @@ I den här handledningen har vi utforskat hur man hanterar arbetsboksversioner o
 Nästa steg inkluderar att experimentera med olika konfigurationer eller integrera dessa funktioner i större projekt. Utforska [Aspose-dokumentation](https://reference.aspose.com/cells/java/) för mer avancerade funktioner.
 
 ## FAQ-sektion
-1. **Hur kontrollerar jag om min Aspose.Cells-licens är giltig?**
-   - Se till att din licensfils sökväg är korrekt inställd och anropa `license.setLicense()` att validera.
-2. **Kan jag läsa in flera arbetsböcker med olika filter samtidigt?**
-   - Ja, konfigurera separat `LoadOptions` instanser för varje arbetsbok efter behov.
-3. **Vad ska jag göra om arbetsboken inte kan sparas?**
-   - Kontrollera filbehörigheterna i din utdatakatalog och se till att det finns tillräckligt med diskutrymme.
-4. **Hur kan jag utesluta andra element som kommentarer eller kalkylblad när jag laddar?**
-   - Använd ytterligare filter som `LoadDataFilterOptions.COMMENTS` inom `LoadFilter`.
-5. **Vilka är fördelarna med att använda Aspose.Cells för versionshantering?**
-   - Det förenklar spårning och säkerställer kompatibilitet mellan olika miljöer.
+
+**Hur kontrollerar jag om min Aspose.Cells-licens är giltig?**  
+Se till att din licensfils sökväg är korrekt inställd och anropa `license.setLicense()` att validera.
+
+**Kan jag läsa in flera arbetsböcker med olika filter samtidigt?**  
+Ja, konfigurera separat `LoadOptions` instanser för varje arbetsbok efter behov.
+
+**Vad ska jag göra om arbetsboken inte kan sparas?**  
+Kontrollera filbehörigheterna i din utdatakatalog och se till att det finns tillräckligt med diskutrymme.
+
+**Hur kan jag utesluta andra element som kommentarer eller kalkylblad när jag laddar?**  
+Använd ytterligare filter som `LoadDataFilterOptions.COMMENTS` inom `LoadFilter`.
+
+**Vilka är fördelarna med att använda Aspose.Cells för versionshantering?**  
+Det förenklar spårning och säkerställer kompatibilitet mellan olika miljöer.
 
 ## Resurser
 - [Aspose Cells-dokumentation](https://reference.aspose.com/cells/java/)

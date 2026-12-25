@@ -153,20 +153,20 @@ Siap untuk mendalami otomatisasi Excel lebih dalam? Coba terapkan langkah-langka
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells .NET-hez?**  
-   Pustaka yang canggih untuk membuat, memodifikasi, dan mengonversi file Excel secara terprogram.
+**Mi az Aspose.Cells .NET-hez?**  
+Pustaka yang canggih untuk membuat, memodifikasi, dan mengonversi file Excel secara terprogram.
 
-2. **Bisakah saya mengatur lebar kolom tanpa lisensi?**  
-   Ya, tetapi ada batasannya. Pertimbangkan untuk mendapatkan lisensi sementara atau permanen untuk akses penuh.
+**Bisakah saya mengatur lebar kolom tanpa lisensi?**  
+Ya, tetapi ada batasannya. Pertimbangkan untuk mendapatkan lisensi sementara atau permanen untuk akses penuh.
 
-3. **Bagaimana saya memastikan perubahan saya disimpan dengan benar?**  
-   Selalu menelepon `Save` metode pada objek buku kerja Anda untuk mempertahankan perubahan.
+**Bagaimana saya memastikan perubahan saya disimpan dengan benar?**  
+Selalu menelepon `Save` metode pada objek buku kerja Anda untuk mempertahankan perubahan.
 
-4. **Bagaimana jika pengaturan lebar kolom dalam piksel tidak berhasil?**  
-   Periksa kembali indeks kolom dan nilai piksel Anda, pastikan semuanya berada dalam rentang yang valid untuk dokumen Anda.
+**Bagaimana jika pengaturan lebar kolom dalam piksel tidak berhasil?**  
+Periksa kembali indeks kolom dan nilai piksel Anda, pastikan semuanya berada dalam rentang yang valid untuk dokumen Anda.
 
-5. **Használhatom az Aspose.Cells-t más programozási nyelvekkel?**  
-   Ya, Aspose.Cells mendukung banyak bahasa termasuk Java, Python, dan banyak lagi.
+**Használhatom az Aspose.Cells-t más programozási nyelvekkel?**  
+Ya, Aspose.Cells mendukung banyak bahasa termasuk Java, Python, dan banyak lagi.
 
 ## Erőforrás
 

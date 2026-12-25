@@ -134,20 +134,20 @@ Hai imparato come aprire, accedere e modificare le cartelle di lavoro di Excel u
 
 ## Sezione FAQ
 
-1. **D: Come faccio a impostare i colori delle schede per più fogli di lavoro?**
-   - A: Passa attraverso il `Worksheets` raccolta e applicare i colori singolarmente utilizzando il loro indice o nome.
+**Come faccio a impostare i colori delle schede per più fogli di lavoro?**  
+Passa attraverso il `Worksheets` raccolta e applicare i colori singolarmente utilizzando il loro indice o nome.
 
-2. **D: Posso usare qualsiasi colore o ci sono delle limitazioni?**
-   - A: Puoi usare qualsiasi colore disponibile in `System.Drawing.Color`, ma assicurati che il contrasto sia buono per una migliore leggibilità.
+**Posso usare qualsiasi colore o ci sono delle limitazioni?**  
+Puoi usare qualsiasi colore disponibile in `System.Drawing.Color`, ma assicurati che il contrasto sia buono per una migliore leggibilità.
 
-3. **D: Cosa succede se il mio file Excel è protetto da password?**
-   - A: Utilizzare i metodi di decrittazione di Aspose.Cells per aprire la cartella di lavoro prima di eseguire operazioni.
+**Cosa succede se il mio file Excel è protetto da password?**  
+Utilizzare i metodi di decrittazione di Aspose.Cells per aprire la cartella di lavoro prima di eseguire operazioni.
 
-4. **D: Come posso gestire in modo efficiente file Excel di grandi dimensioni?**
-   - R: Caricare solo i fogli di lavoro necessari ed eliminare prontamente gli oggetti per gestire in modo efficace l'utilizzo della memoria.
+**Come posso gestire in modo efficiente file Excel di grandi dimensioni?**  
+Caricare solo i fogli di lavoro necessari ed eliminare prontamente gli oggetti per gestire in modo efficace l'utilizzo della memoria.
 
-5. **D: Esistono alternative all'impostazione manuale dei colori delle schede?**
-   - R: Sebbene Aspose.Cells non automatizzi questa operazione, puoi scrivere script per le impostazioni del colore in base a criteri specifici o metadati nella tua cartella di lavoro.
+**Esistono alternative all'impostazione manuale dei colori delle schede?**  
+Sebbene Aspose.Cells non automatizzi questa operazione, puoi scrivere script per le impostazioni del colore in base a criteri specifici o metadati nella tua cartella di lavoro.
 
 ## Risorse
 - **Documentazione:** [Riferimento Aspose.Cells per .NET](https://reference.aspose.com/cells/net/)

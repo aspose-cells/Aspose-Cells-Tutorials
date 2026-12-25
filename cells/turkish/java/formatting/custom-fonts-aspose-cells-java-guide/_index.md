@@ -182,14 +182,14 @@ Bu çözümleri projelerinizde uygulamaya çalışmanızı öneririz. Herhangi b
 
 ## SSS Bölümü
 
-1. **Geçici ehliyet nasıl alınır?**
-   - Ziyaret etmek [Aspose'nin Geçici Lisans sayfası](https://purchase.aspose.com/temporary-license/) ve ücretsiz deneme talebinde bulunmak için talimatları izleyin.
+**Geçici ehliyet nasıl alınır?**  
+Ziyaret etmek [Aspose'nin Geçici Lisans sayfası](https://purchase.aspose.com/temporary-license/) ve ücretsiz deneme talebinde bulunmak için talimatları izleyin.
 
-2. **Excel dosyalarını PDF olarak kaydetmeden özel yazı tipleri kullanabilir miyim?**
-   - Evet, özel yazı tipleri doğrudan Excel çalışma kitaplarında oluşturma amaçları için kullanılabilir.
+**Excel dosyalarını PDF olarak kaydetmeden özel yazı tipleri kullanabilir miyim?**  
+Evet, özel yazı tipleri doğrudan Excel çalışma kitaplarında oluşturma amaçları için kullanılabilir.
 
-3. **Özel yazı tipleri dizinim yanlışsa ne olur?**
-   - Yolun doğru olduğundan emin olun; aksi takdirde varsayılan yazı tipleri kullanılabilir ve bu da tutarsızlıklara yol açabilir.
+**Özel yazı tipleri dizinim yanlışsa ne olur?**  
+Yolun doğru olduğundan emin olun; aksi takdirde varsayılan yazı tipleri kullanılabilir ve bu da tutarsızlıklara yol açabilir.
 
-4. **Maven'da Aspose.Cells'i nasıl güncellerim?**
-   - Sürüm numaranızı değiştirin `pom.xml` dosyayı en son sürüme güncelleyin ve bağımlılıkları yenileyin.
+**Maven'da Aspose.Cells'i nasıl güncellerim?**  
+Sürüm numaranızı değiştirin `pom.xml` dosyayı en son sürüme güncelleyin ve bağımlılıkları yenileyin.

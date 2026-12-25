@@ -160,20 +160,20 @@ Anda kini telah mempelajari cara membuat dan menata rentang sel menggunakan Aspo
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells .NET-hez?**
-   - Pustaka yang memungkinkan Anda membuat, memodifikasi, dan memberi gaya pada file Excel secara terprogram menggunakan C#.
+**Mi az Aspose.Cells .NET-hez?**  
+Pustaka yang memungkinkan Anda membuat, memodifikasi, dan memberi gaya pada file Excel secara terprogram menggunakan C#.
 
-2. **Hogyan telepítsem az Aspose.Cells-t?**
-   - Gunakan .NET CLI atau Manajer Paket seperti yang dijelaskan dalam bagian pengaturan.
+**Hogyan telepítsem az Aspose.Cells-t?**  
+Gunakan .NET CLI atau Manajer Paket seperti yang dijelaskan dalam bagian pengaturan.
 
-3. **Bisakah saya menerapkan gaya yang berbeda pada sel yang berbeda?**
-   - Ya, dengan membuat beberapa `Style` objek dan menerapkannya secara individual.
+**Bisakah saya menerapkan gaya yang berbeda pada sel yang berbeda?**  
+Ya, dengan membuat beberapa `Style` objek dan menerapkannya secara individual.
 
-4. **Apa saja masalah umum saat menata sel Excel dengan Aspose.Cells?**
-   - Masalah umum meliputi definisi rentang yang salah atau hilangnya tanda gaya untuk atribut tertentu.
+**Apa saja masalah umum saat menata sel Excel dengan Aspose.Cells?**  
+Masalah umum meliputi definisi rentang yang salah atau hilangnya tanda gaya untuk atribut tertentu.
 
-5. **Di mana saya bisa mendapatkan bantuan lebih lanjut jika diperlukan?**
-   - Látogassa meg a [Aspose fórum](https://forum.aspose.com/c/cells/9) untuk dukungan dan pertanyaan lebih lanjut.
+**Di mana saya bisa mendapatkan bantuan lebih lanjut jika diperlukan?**  
+Látogassa meg a [Aspose fórum](https://forum.aspose.com/c/cells/9) untuk dukungan dan pertanyaan lebih lanjut.
 
 ## Erőforrás
 

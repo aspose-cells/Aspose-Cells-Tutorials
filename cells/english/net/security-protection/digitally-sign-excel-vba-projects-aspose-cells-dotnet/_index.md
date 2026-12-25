@@ -164,20 +164,21 @@ You've successfully learned how to digitally sign VBA projects in Excel files us
 Ready to implement this solution? Head over to the official resources below for more details!
 
 ## FAQ Section
-1. **What is a digital signature in Excel VBA projects?**
-   - A digital signature verifies that an Excel file’s VBA project hasn’t been altered since it was signed, ensuring data integrity and authenticity.
 
-2. **Can I use Aspose.Cells to digitally sign multiple files at once?**
-   - Yes, you can automate the process using batch scripts or integrate with your existing systems for bulk processing.
+**What is a digital signature in Excel VBA projects?**  
+A digital signature verifies that an Excel file’s VBA project hasn’t been altered since it was signed, ensuring data integrity and authenticity.
 
-3. **What should I do if my certificate password is lost?**
-   - Contact the issuing Certificate Authority (CA) if possible; otherwise, regenerate a new certificate and re-sign the files.
+**Can I use Aspose.Cells to digitally sign multiple files at once?**  
+Yes, you can automate the process using batch scripts or integrate with your existing systems for bulk processing.
 
-4. **How does digital signing impact Excel file performance?**
-   - Digital signatures have minimal impact on performance but add an essential security layer without affecting usability.
+**What should I do if my certificate password is lost?**  
+Contact the issuing Certificate Authority (CA) if possible; otherwise, regenerate a new certificate and re-sign the files.
 
-5. **Are there any limitations to digitally signed VBA projects?**
-   - Once signed, VBA code cannot be altered unless it's re-signed with a new signature, which may not always be feasible for frequent updates.
+**How does digital signing impact Excel file performance?**  
+Digital signatures have minimal impact on performance but add an essential security layer without affecting usability.
+
+**Are there any limitations to digitally signed VBA projects?**  
+Once signed, VBA code cannot be altered unless it's re-signed with a new signature, which may not always be feasible for frequent updates.
 
 ## Resources
 - [Aspose.Cells Documentation](https://docs.aspose.com/cells/net/)

@@ -147,16 +147,21 @@ We hebben het openen, wijzigen en opslaan van Excel-bestanden met Aspose.Cells i
 **Volgende stappen:** Probeer een aangepaste functie te implementeren of integreer Aspose.Cells met uw huidige toepassingen om de echte voordelen te zien.
 
 ## FAQ-sectie
-1. **V: Wat is Aspose.Cells?**
-   A: Aspose.Cells is een krachtige .NET-bibliotheek voor het programmatisch beheren van Excel-bestanden, met uitgebreide functies voor automatisering en manipulatie.
-2. **V: Kan ik Aspose.Cells gebruiken met .NET Core?**
-   A: Ja, Aspose.Cells ondersteunt zowel .NET Framework- als .NET Core-toepassingen.
-3. **V: Hoe kan ik grote Excel-bestanden efficiënt verwerken?**
-   A: Gebruik FileStream om gegevens in delen te lezen/schrijven, waardoor de geheugenoverhead wordt verminderd.
-4. **V: Wat zijn enkele veelvoorkomende problemen bij het kopiëren van voorwaardelijke opmaak?**
-   A: Zorg ervoor dat de bron- en doelbereiken compatibele celstructuren hebben om fouten tijdens het kopieerproces te voorkomen.
-5. **V: Waar kan ik meer informatie over Aspose.Cells vinden?**
-   A: Bezoek [Officiële documentatie van Aspose](https://reference.aspose.com/cells/net/) voor gedetailleerde handleidingen en tutorials.
+
+**Wat is Aspose.Cells?**  
+Aspose.Cells is een krachtige .NET-bibliotheek voor het programmatisch beheren van Excel-bestanden, met uitgebreide functies voor automatisering en manipulatie.
+
+**Kan ik Aspose.Cells gebruiken met .NET Core?**  
+Ja, Aspose.Cells ondersteunt zowel .NET Framework- als .NET Core-toepassingen.
+
+**Hoe kan ik grote Excel-bestanden efficiënt verwerken?**  
+Gebruik FileStream om gegevens in delen te lezen/schrijven, waardoor de geheugenoverhead wordt verminderd.
+
+**Wat zijn enkele veelvoorkomende problemen bij het kopiëren van voorwaardelijke opmaak?**  
+Zorg ervoor dat de bron- en doelbereiken compatibele celstructuren hebben om fouten tijdens het kopieerproces te voorkomen.
+
+**Waar kan ik meer informatie over Aspose.Cells vinden?**  
+Bezoek [Officiële documentatie van Aspose](https://reference.aspose.com/cells/net/) voor gedetailleerde handleidingen en tutorials.
 
 ## Bronnen
 - **Documentatie:** Ontdek gedetailleerde API-referenties op [Aspose-documentatie](https://reference.aspose.com/cells/net/)

@@ -142,20 +142,20 @@ W tym przewodniku dowiesz się, jak korzystać z **Aspose.Cells dla .NET** aby s
 
 ## Sekcja FAQ
 
-1. **Jak mogę mieć pewność, że załadowane zostaną tylko określone arkusze?** 
-   Użyj niestandardowego `LoadFilter` aby określić, które arkusze mają zostać przetworzone, na podstawie ich nazw lub innych kryteriów.
+**Jak mogę mieć pewność, że załadowane zostaną tylko określone arkusze?**  
+Użyj niestandardowego `LoadFilter` aby określić, które arkusze mają zostać przetworzone, na podstawie ich nazw lub innych kryteriów.
 
-2. **Czy mogę załadować wiele konkretnych arkuszy używając Aspose.Cells?**
-   Tak, zmodyfikuj `StartSheet` w filtrze niestandardowym, aby uwzględnić dodatkowe warunki ładowania wielu arkuszy.
+**Czy mogę załadować wiele konkretnych arkuszy używając Aspose.Cells?**  
+Tak, zmodyfikuj `StartSheet` w filtrze niestandardowym, aby uwzględnić dodatkowe warunki ładowania wielu arkuszy.
 
-3. **Co się stanie, jeśli arkusz nie istnieje, mimo że został określony w LoadFilter?**
-   Skoroszyt zostanie załadowany pomyślnie, ale nieistniejący arkusz nie zostanie uwzględniony w przetwarzaniu.
+**Co się stanie, jeśli arkusz nie istnieje, mimo że został określony w LoadFilter?**  
+Skoroszyt zostanie załadowany pomyślnie, ale nieistniejący arkusz nie zostanie uwzględniony w przetwarzaniu.
 
-4. **Czy istnieje możliwość załadowania danych z określonych zakresów w arkuszu kalkulacyjnym?**
-   Tak, możesz przedłużyć swój `LoadFilter` logika umożliwiająca określenie opcji ładowania dla konkretnych zakresów komórek.
+**Czy istnieje możliwość załadowania danych z określonych zakresów w arkuszu kalkulacyjnym?**  
+Tak, możesz przedłużyć swój `LoadFilter` logika umożliwiająca określenie opcji ładowania dla konkretnych zakresów komórek.
 
-5. **Jak obsługiwać licencjonowanie w Aspose.Cells?**
-   Uzyskaj bezpłatną licencję próbną lub kup ją za pośrednictwem [Strona internetowa Aspose](https://purchase.aspose.com/buy) aby usunąć ograniczenia oceny.
+**Jak obsługiwać licencjonowanie w Aspose.Cells?**  
+Uzyskaj bezpłatną licencję próbną lub kup ją za pośrednictwem [Strona internetowa Aspose](https://purchase.aspose.com/buy) aby usunąć ograniczenia oceny.
 
 ## Zasoby
 

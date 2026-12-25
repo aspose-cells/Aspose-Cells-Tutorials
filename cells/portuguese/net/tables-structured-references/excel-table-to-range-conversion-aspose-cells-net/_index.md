@@ -160,20 +160,20 @@ Explore recursos adicionais do Aspose.Cells analisando a documentação ou exper
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.Cells para .NET?**
-   - Uma biblioteca poderosa projetada para manipulação de arquivos do Excel em aplicativos .NET.
+**O que é Aspose.Cells para .NET?**  
+Uma biblioteca poderosa projetada para manipulação de arquivos do Excel em aplicativos .NET.
 
-2. **Como instalo o Aspose.Cells no meu projeto?**
-   - Use o .NET CLI ou o Gerenciador de Pacotes, conforme mostrado anteriormente.
+**Como instalo o Aspose.Cells no meu projeto?**  
+Use o .NET CLI ou o Gerenciador de Pacotes, conforme mostrado anteriormente.
 
-3. **Posso converter apenas uma parte de uma tabela do Excel em um intervalo?**
-   - Sim, usando `TableToRangeOptions` para especificar configurações personalizadas.
+**Posso converter apenas uma parte de uma tabela do Excel em um intervalo?**  
+Sim, usando `TableToRangeOptions` para especificar configurações personalizadas.
 
-4. **O que devo fazer se os caminhos do meu diretório estiverem incorretos?**
-   - Verifique e corrija os caminhos no seu código antes da execução.
+**O que devo fazer se os caminhos do meu diretório estiverem incorretos?**  
+Verifique e corrija os caminhos no seu código antes da execução.
 
-5. **Há alguma limitação ao converter tabelas em intervalos?**
-   - Certifique-se de entender as estruturas das tabelas, pois elas podem mudar após a conversão.
+**Há alguma limitação ao converter tabelas em intervalos?**  
+Certifique-se de entender as estruturas das tabelas, pois elas podem mudar após a conversão.
 
 ## Recursos
 

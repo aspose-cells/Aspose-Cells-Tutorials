@@ -180,16 +180,20 @@ Jeśli chcesz dowiedzieć się więcej, rozważ dokładniejsze zapoznanie się z
 
 ## Sekcja FAQ
 
-1. **Czy mogę używać Aspose.Cells bez licencji?**
-   - Tak, ale wersja ewaluacyjna ma ograniczenia dotyczące funkcjonalności i rozmiaru pliku.
-2. **Jak obsługiwać wiele podpisów cyfrowych w jednym arkuszu kalkulacyjnym?**
-   - Użyj `DigitalSignatureCollection` aby przejrzeć każdy podpis pod kątem weryfikacji.
-3. **A co jeśli mój podpis jest nieważny?**
-   - Aby dowiedzieć się więcej, sprawdź szczegóły certyfikatu lub skonsultuj się z działem IT.
-4. **Czy Aspose.Cells może weryfikować pliki Excel na serwerze?**
-   - Oczywiście, jest przeznaczony zarówno do zastosowań desktopowych, jak i serwerowych.
-5. **Czy oprócz Excela są obsługiwane inne formaty arkuszy kalkulacyjnych?**
-   - Tak, Aspose.Cells obsługuje różne formaty, w tym XLSX, CSV i inne.
+**Czy mogę używać Aspose.Cells bez licencji?**  
+Tak, ale wersja ewaluacyjna ma ograniczenia dotyczące funkcjonalności i rozmiaru pliku.
+
+**Jak obsługiwać wiele podpisów cyfrowych w jednym arkuszu kalkulacyjnym?**  
+Użyj `DigitalSignatureCollection` aby przejrzeć każdy podpis pod kątem weryfikacji.
+
+**A co jeśli mój podpis jest nieważny?**  
+Aby dowiedzieć się więcej, sprawdź szczegóły certyfikatu lub skonsultuj się z działem IT.
+
+**Czy Aspose.Cells może weryfikować pliki Excel na serwerze?**  
+Oczywiście, jest przeznaczony zarówno do zastosowań desktopowych, jak i serwerowych.
+
+**Czy oprócz Excela są obsługiwane inne formaty arkuszy kalkulacyjnych?**  
+Tak, Aspose.Cells obsługuje różne formaty, w tym XLSX, CSV i inne.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/java/)

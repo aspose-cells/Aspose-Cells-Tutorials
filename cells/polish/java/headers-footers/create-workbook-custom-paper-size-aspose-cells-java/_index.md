@@ -146,16 +146,21 @@ W tym samouczku sprawdziliśmy, jak tworzyć skoroszyty, dostosowywać rozmiary 
 Aby lepiej poznać funkcje Aspose.Cells, zagłęb się w [dokumentacja](https://reference.aspose.com/cells/java/) lub eksperymentuj z różnymi konfiguracjami, aby dopasować je do swoich potrzeb.
 
 ## Sekcja FAQ
-1. **Jak zmienić domyślny rozmiar papieru?**
-   - Używać `customPaperSize()` metoda w klasie PageSetup.
-2. **Czy Aspose.Cells może wydajnie obsługiwać duże pliki Excela?**
-   - Tak, jest przeznaczony do obsługi dużych zbiorów danych przy zoptymalizowanej wydajności.
-3. **Czy do korzystania z Aspose.Cells wymagana jest licencja?**
-   - Dostępna jest bezpłatna wersja próbna, jednak do użytku komercyjnego wymagana jest licencja.
-4. **Jak przekonwertować plik Excela na PDF za pomocą Java?**
-   - Wykorzystaj `save()` metoda z `SaveFormat.PDF`.
-5. **Jakie są najczęstsze problemy przy ustawianiu niestandardowych rozmiarów papieru?**
-   - Upewnij się, że wymiary są zgodne z możliwościami drukarki i sprawdź konfigurację środowiska.
+
+**Jak zmienić domyślny rozmiar papieru?**  
+Używać `customPaperSize()` metoda w klasie PageSetup.
+
+**Czy Aspose.Cells może wydajnie obsługiwać duże pliki Excela?**  
+Tak, jest przeznaczony do obsługi dużych zbiorów danych przy zoptymalizowanej wydajności.
+
+**Czy do korzystania z Aspose.Cells wymagana jest licencja?**  
+Dostępna jest bezpłatna wersja próbna, jednak do użytku komercyjnego wymagana jest licencja.
+
+**Jak przekonwertować plik Excela na PDF za pomocą Java?**  
+Wykorzystaj `save()` metoda z `SaveFormat.PDF`.
+
+**Jakie są najczęstsze problemy przy ustawianiu niestandardowych rozmiarów papieru?**  
+Upewnij się, że wymiary są zgodne z możliwościami drukarki i sprawdź konfigurację środowiska.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/cells/java/)

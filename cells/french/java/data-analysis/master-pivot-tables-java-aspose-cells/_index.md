@@ -215,20 +215,20 @@ Vous maîtrisez désormais les bases de la configuration et de la manipulation d
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Cells ?**
-   - Une bibliothèque qui permet aux développeurs de créer, modifier et convertir des fichiers Excel en Java.
-   
-2. **Comment démarrer avec Aspose.Cells pour Java ?**
-   - Installez la bibliothèque via Maven ou Gradle comme indiqué ci-dessus et obtenez une licence sur le site Web Aspose.
+**Qu'est-ce qu'Aspose.Cells ?**  
+Une bibliothèque qui permet aux développeurs de créer, modifier et convertir des fichiers Excel en Java.
 
-3. **Puis-je utiliser Aspose.Cells sans licence ?**
-   - Oui, mais il y aura des limitations de fonctionnalités et un filigrane d'évaluation dans vos documents.
-   
-4. **Comment actualiser les données d'un tableau croisé dynamique ?**
-   - Utiliser `pvtTable.refreshData()` suivi de `pvtTable.calculateData()` pour mettre à jour les données.
+**Comment démarrer avec Aspose.Cells pour Java ?**  
+Installez la bibliothèque via Maven ou Gradle comme indiqué ci-dessus et obtenez une licence sur le site Web Aspose.
 
-5. **Quels sont les problèmes courants avec Aspose.Cells ?**
-   - Les performances peuvent se dégrader avec des fichiers volumineux ; assurez une gestion efficace de la mémoire et optimisez la structure de votre classeur.
+**Puis-je utiliser Aspose.Cells sans licence ?**  
+Oui, mais il y aura des limitations de fonctionnalités et un filigrane d'évaluation dans vos documents.
+
+**Comment actualiser les données d'un tableau croisé dynamique ?**  
+Utiliser `pvtTable.refreshData()` suivi de `pvtTable.calculateData()` pour mettre à jour les données.
+
+**Quels sont les problèmes courants avec Aspose.Cells ?**  
+Les performances peuvent se dégrader avec des fichiers volumineux ; assurez une gestion efficace de la mémoire et optimisez la structure de votre classeur.
 
 ## Ressources
 

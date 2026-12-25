@@ -147,16 +147,21 @@ Az Excel 95/5.0 XLS fájlok megnyitása Aspose.Cells Java használatával egysze
 **Cselekvésre ösztönzés:** Próbálja ki ezt a megoldást még ma, hogy kiaknázhassa a régi Excel fájlok Java-alkalmazásokban való kezelésének teljes potenciálját!
 
 ## GYIK szekció
-1. **Használhatom az Aspose.Cells fájlt más fájlformátumokkal?**
-   - Igen, az Aspose.Cells számos fájlformátumot támogat, beleértve az XLSX-et, a CSV-t és egyebeket.
-2. **Milyen gyakori problémák merülhetnek fel az XLS fájlok megnyitásakor?**
-   - Az elérési út hibái vagy a hiányzó függőségek hibákat okozhatnak a fájlok betöltése során.
-3. **Van-e bármilyen teljesítménynövekedése az Aspose.Cells használatának nagy adathalmazok esetén?**
-   - Bár az Aspose.Cells a teljesítményre van optimalizálva, érdemes lehet nagyon nagy adathalmazok kötegelt feldolgozását is megfontolni az erőforrás-felhasználás hatékony kezelése érdekében.
-4. **Hogyan kezeljem a kivételeket egy Excel fájl megnyitásakor?**
-   - Használj try-catch blokkokat a kódod körül, hogy szabályosan kezelhesd a fájlműveletek során esetlegesen előforduló hibákat.
-5. **Hol találok további dokumentációt az Aspose.Cells funkcióiról?**
-   - Részletes dokumentáció elérhető a következő címen: [Aspose dokumentáció](https://reference.aspose.com/cells/java/).
+
+**Használhatom az Aspose.Cells fájlt más fájlformátumokkal?**  
+Igen, az Aspose.Cells számos fájlformátumot támogat, beleértve az XLSX-et, a CSV-t és egyebeket.
+
+**Milyen gyakori problémák merülhetnek fel az XLS fájlok megnyitásakor?**  
+Az elérési út hibái vagy a hiányzó függőségek hibákat okozhatnak a fájlok betöltése során.
+
+**Van-e bármilyen teljesítménynövekedése az Aspose.Cells használatának nagy adathalmazok esetén?**  
+Bár az Aspose.Cells a teljesítményre van optimalizálva, érdemes lehet nagyon nagy adathalmazok kötegelt feldolgozását is megfontolni az erőforrás-felhasználás hatékony kezelése érdekében.
+
+**Hogyan kezeljem a kivételeket egy Excel fájl megnyitásakor?**  
+Használj try-catch blokkokat a kódod körül, hogy szabályosan kezelhesd a fájlműveletek során esetlegesen előforduló hibákat.
+
+**Hol találok további dokumentációt az Aspose.Cells funkcióiról?**  
+Részletes dokumentáció elérhető a következő címen: [Aspose dokumentáció](https://reference.aspose.com/cells/java/).
 
 ## Erőforrás
 - **Dokumentáció**: Átfogó útmutatók és API-referenciák felfedezése [itt](https://reference.aspose.com/cells/java/).

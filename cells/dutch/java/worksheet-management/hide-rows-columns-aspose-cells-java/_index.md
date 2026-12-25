@@ -123,16 +123,20 @@ Je hebt geleerd hoe je Aspose.Cells met Java kunt gebruiken om specifieke rijen 
 
 ## FAQ-sectie
 
-1. **Kan ik meerdere rijen of kolommen tegelijk verbergen?**
-   - Ja, u kunt door indices heen lussen en `hideRow()` of `hideColumn()` voor elk.
-2. **Wat gebeurt er met de gegevens in verborgen rijen/kolommen?**
-   - De gegevens blijven intact, maar worden onzichtbaar totdat u ze verwijdert.
-3. **Hoe maak ik een rij of kolom zichtbaar?**
-   - Gebruik de `unHideRow(index)` En `unHideColumn(index)` methoden.
-4. **Zijn er beperkingen bij het gebruik van Aspose.Cells met grote bestanden?**
-   - Hoewel efficiënt, kunnen de prestaties variëren afhankelijk van systeembronnen en bestandsgrootte.
-5. **Kan ik deze methode toepassen in een webapplicatie?**
-   - Absoluut! Aspose.Cells kan naadloos worden geïntegreerd in Java-gebaseerde server-side applicaties.
+**Kan ik meerdere rijen of kolommen tegelijk verbergen?**  
+Ja, u kunt door indices heen lussen en `hideRow()` of `hideColumn()` voor elk.
+
+**Wat gebeurt er met de gegevens in verborgen rijen/kolommen?**  
+De gegevens blijven intact, maar worden onzichtbaar totdat u ze verwijdert.
+
+**Hoe maak ik een rij of kolom zichtbaar?**  
+Gebruik de `unHideRow(index)` En `unHideColumn(index)` methoden.
+
+**Zijn er beperkingen bij het gebruik van Aspose.Cells met grote bestanden?**  
+Hoewel efficiënt, kunnen de prestaties variëren afhankelijk van systeembronnen en bestandsgrootte.
+
+**Kan ik deze methode toepassen in een webapplicatie?**  
+Absoluut! Aspose.Cells kan naadloos worden geïntegreerd in Java-gebaseerde server-side applicaties.
 
 ## Bronnen
 - [Aspose.Cells voor Java-documentatie](https://reference.aspose.com/cells/java/)

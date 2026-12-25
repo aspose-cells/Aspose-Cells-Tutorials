@@ -232,20 +232,20 @@ Készen állsz arra, hogy adatvizualizációs készségeidet a következő szint
 
 ## GYIK szekció
 
-1. **Mire használják az Aspose.Cells-t?**
-   - Ez egy olyan könyvtár, amely Excel-fájlok programozott kezelését teszi lehetővé, lehetővé téve táblázatok létrehozását, módosítását és elemzését.
+**Mire használják az Aspose.Cells-t?**  
+Ez egy olyan könyvtár, amely Excel-fájlok programozott kezelését teszi lehetővé, lehetővé téve táblázatok létrehozását, módosítását és elemzését.
 
-2. **Használhatom az Aspose.Cells-t licenc nélkül?**
-   - Igen, de korlátozásokkal. Az ingyenes próbaverzió vagy az ideiglenes licenc teljes hozzáférést biztosít a funkciókhoz.
+**Használhatom az Aspose.Cells-t licenc nélkül?**  
+Igen, de korlátozásokkal. Az ingyenes próbaverzió vagy az ideiglenes licenc teljes hozzáférést biztosít a funkciókhoz.
 
-3. **Hogyan tudom tovább testreszabni a kördiagram megjelenését?**
-   - Használjon további tulajdonságokat, például `pie.NSeries[0].Area.Formatting` az esztétika feletti nagyobb kontroll érdekében.
+**Hogyan tudom tovább testreszabni a kördiagram megjelenését?**  
+Használjon további tulajdonságokat, például `pie.NSeries[0].Area.Formatting` az esztétika feletti nagyobb kontroll érdekében.
 
-4. **Milyen gyakori problémák merülnek fel diagramok létrehozásakor az Aspose.Cells-ben?**
-   - A renderelés előtt győződjön meg arról, hogy az adattartományok helyesen vannak megadva, és hogy az összes szükséges diagramtulajdonságot konfigurálta.
+**Milyen gyakori problémák merülnek fel diagramok létrehozásakor az Aspose.Cells-ben?**  
+A renderelés előtt győződjön meg arról, hogy az adattartományok helyesen vannak megadva, és hogy az összes szükséges diagramtulajdonságot konfigurálta.
 
-5. **Hogyan integrálhatom az Aspose.Cells-t más .NET könyvtárakkal?**
-   - Használja az Aspose.Cells-t egy nagyobb .NET megoldás részeként, kihasználva annak képességeit más könyvtárakkal együtt az átfogó alkalmazásokhoz.
+**Hogyan integrálhatom az Aspose.Cells-t más .NET könyvtárakkal?**  
+Használja az Aspose.Cells-t egy nagyobb .NET megoldás részeként, kihasználva annak képességeit más könyvtárakkal együtt az átfogó alkalmazásokhoz.
 
 ## Erőforrás
 

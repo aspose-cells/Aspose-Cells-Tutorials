@@ -119,16 +119,21 @@ Du har nu bemästrat hur man skapar transparenta PNG-bilder från Excel med hjä
 Försök att konvertera olika typer av ark och utforska ytterligare anpassningsfunktioner som erbjuds av Aspose.Cells. Om du stöter på några problem kan du besöka Aspose-forumet för support.
 
 ## FAQ-sektion
-1. **Kan jag konvertera flera arbetsblad till bilder samtidigt?**
-   - Ja, iterera över varje kalkylblad med hjälp av en loop och tillämpa `SheetRender` för var och en.
-2. **Hur hanterar jag olika bildformat?**
-   - Använda `ImageOrPrintOptions.ImageType` för att ange önskat format (t.ex. JPEG, BMP).
-3. **Vad ska jag göra om mina PNG-filer inte visas korrekt på en webbplats?**
-   - Kontrollera transparensinställningarna och se till att din webbsida stöder PNG-transparens.
-4. **Är det möjligt att batchbearbeta flera Excel-filer?**
-   - Absolut. Använd filsystemsåtgärder för att iterera genom kataloger med Excel-filer.
-5. **Hur kan jag minska storleken på den utgående bilden utan att förlora kvalitet?**
-   - Justera upplösningen eller komprimera bilden efter generering med hjälp av ett externt bibliotek.
+
+**Kan jag konvertera flera arbetsblad till bilder samtidigt?**  
+Ja, iterera över varje kalkylblad med hjälp av en loop och tillämpa `SheetRender` för var och en.
+
+**Hur hanterar jag olika bildformat?**  
+Använda `ImageOrPrintOptions.ImageType` för att ange önskat format (t.ex. JPEG, BMP).
+
+**Vad ska jag göra om mina PNG-filer inte visas korrekt på en webbplats?**  
+Kontrollera transparensinställningarna och se till att din webbsida stöder PNG-transparens.
+
+**Är det möjligt att batchbearbeta flera Excel-filer?**  
+Absolut. Använd filsystemsåtgärder för att iterera genom kataloger med Excel-filer.
+
+**Hur kan jag minska storleken på den utgående bilden utan att förlora kvalitet?**  
+Justera upplösningen eller komprimera bilden efter generering med hjälp av ett externt bibliotek.
 
 ## Resurser
 - **Dokumentation**: [Aspose.Cells .NET-dokumentation](https://reference.aspose.com/cells/net/)

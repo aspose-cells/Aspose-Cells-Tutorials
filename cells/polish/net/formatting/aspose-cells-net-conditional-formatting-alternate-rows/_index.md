@@ -161,20 +161,20 @@ Eksperymentuj z różnymi stylami i warunkami, aby jeszcze bardziej dostosować 
 
 ## Sekcja FAQ (H2)
 
-1. **Czym jest Aspose.Cells dla .NET?**
-   - Biblioteka umożliwiająca programowe zarządzanie plikami Excela, oferująca szeroką gamę funkcjonalności, w tym formatowanie warunkowe.
+**Czym jest Aspose.Cells dla .NET?**  
+Biblioteka umożliwiająca programowe zarządzanie plikami Excela, oferująca szeroką gamę funkcjonalności, w tym formatowanie warunkowe.
 
-2. **Jak zainstalować Aspose.Cells?**
-   - Użyj menedżera pakietów NuGet lub interfejsu wiersza poleceń .NET, jak opisano w sekcji dotyczącej konfiguracji.
+**Jak zainstalować Aspose.Cells?**  
+Użyj menedżera pakietów NuGet lub interfejsu wiersza poleceń .NET, jak opisano w sekcji dotyczącej konfiguracji.
 
-3. **Czy mogę stosować różne style do naprzemiennych rzędów?**
-   - Tak, dostosuj `Style` obiekt o różnych właściwościach, takich jak kolor czcionki i rodzaj wzoru.
+**Czy mogę stosować różne style do naprzemiennych rzędów?**  
+Tak, dostosuj `Style` obiekt o różnych właściwościach, takich jak kolor czcionki i rodzaj wzoru.
 
-4. **Jakie są najczęstsze problemy przy stosowaniu formatowania warunkowego?**
-   - Nieprawidłowe formuły lub ścieżki mogą prowadzić do błędów. Upewnij się, że wszystkie parametry są ustawione poprawnie.
+**Jakie są najczęstsze problemy przy stosowaniu formatowania warunkowego?**  
+Nieprawidłowe formuły lub ścieżki mogą prowadzić do błędów. Upewnij się, że wszystkie parametry są ustawione poprawnie.
 
-5. **W jaki sposób mogę rozszerzyć tę funkcjonalność na potrzeby bardziej złożonych scenariuszy?**
-   - Zapoznaj się z dokumentacją Aspose.Cells, aby poznać zaawansowane funkcje, takie jak walidacja danych, tworzenie wykresów i tabele przestawne.
+**W jaki sposób mogę rozszerzyć tę funkcjonalność na potrzeby bardziej złożonych scenariuszy?**  
+Zapoznaj się z dokumentacją Aspose.Cells, aby poznać zaawansowane funkcje, takie jak walidacja danych, tworzenie wykresów i tabele przestawne.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/)

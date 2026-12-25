@@ -173,16 +173,21 @@ workbook.Save(outputDir + "/outputAvoidExponentialNotationWhileImportingFromHtml
 **准备好进行下一步了吗？** 今天就在您的项目中实施这些技术吧！
 
 ## 常见问题解答部分
-1. **将 HTML 转换为 Excel 时如何保持数字精度？**
-   - 使用 `HtmlLoadOptions` 和 `KeepPrecision = true`。
-2. **Aspose.Cells 能有效处理大型 HTML 文件吗？**
-   - 是的，它针对性能进行了优化，可以处理大型数据集。
-3. **我是否需要许可证才能使用全部功能？**
-   - 临时或购买的许可证可无限制解锁所有功能。
-4. **此解决方案与 .NET Core 项目兼容吗？**
-   - 当然，Aspose.Cells 同时支持 .NET Framework 和 .NET Core。
-5. **转换过程中有哪些常见问题？**
-   - 确保您的 HTML 格式正确；否则，请考虑在转换之前对其进行预处理。
+
+**将 HTML 转换为 Excel 时如何保持数字精度？**  
+使用 `HtmlLoadOptions` 和 `KeepPrecision = true`。
+
+**Aspose.Cells 能有效处理大型 HTML 文件吗？**  
+是的，它针对性能进行了优化，可以处理大型数据集。
+
+**我是否需要许可证才能使用全部功能？**  
+临时或购买的许可证可无限制解锁所有功能。
+
+**此解决方案与 .NET Core 项目兼容吗？**  
+当然，Aspose.Cells 同时支持 .NET Framework 和 .NET Core。
+
+**转换过程中有哪些常见问题？**  
+确保您的 HTML 格式正确；否则，请考虑在转换之前对其进行预处理。
 
 ## 资源
 - [Aspose.Cells文档](https://reference.aspose.com/cells/net/)

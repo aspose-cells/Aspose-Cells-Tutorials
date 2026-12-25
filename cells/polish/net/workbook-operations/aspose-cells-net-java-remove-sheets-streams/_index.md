@@ -139,20 +139,20 @@ Opanowując te funkcje Aspose.Cells .NET z Javą, możesz zwiększyć swoją zdo
 
 ## Sekcja FAQ
 
-1. **Jak obsługiwać wyjątki podczas usuwania arkusza kalkulacyjnego?**
-   - Umieść swój kod w blokach try-catch, aby sprawnie obsługiwać błędy i dostarczać informacyjne komunikaty.
-   
-2. **Czy mogę używać Aspose.Cells w przypadku dużych plików Excela?**
-   - Tak, skutecznie zarządza wykorzystaniem pamięci, ale w razie potrzeby należy rozważyć podzielenie bardzo dużych plików.
+**Jak obsługiwać wyjątki podczas usuwania arkusza kalkulacyjnego?**  
+Umieść swój kod w blokach try-catch, aby sprawnie obsługiwać błędy i dostarczać informacyjne komunikaty.
 
-3. **Jakie są korzyści z używania strumieni plików z Aspose.Cells?**
-   - Strumienie pozwalają na efektywne przetwarzanie danych bez konieczności ładowania całych plików do pamięci, co zmniejsza zużycie zasobów.
-   
-4. **Czy Aspose.Cells jest odpowiedni dla wszystkich wersji programu Excel?**
-   - Tak, obsługuje szeroką gamę formatów Excela, co zapewnia kompatybilność między różnymi wersjami.
+**Czy mogę używać Aspose.Cells w przypadku dużych plików Excela?**  
+Tak, skutecznie zarządza wykorzystaniem pamięci, ale w razie potrzeby należy rozważyć podzielenie bardzo dużych plików.
 
-5. **Jak mogę uzyskać pomoc, jeśli napotkam problemy?**
-   - Odwiedź [Forum Aspose](https://forum.aspose.com/c/cells/9) o wsparcie społeczności i profesjonalistów.
+**Jakie są korzyści z używania strumieni plików z Aspose.Cells?**  
+Strumienie pozwalają na efektywne przetwarzanie danych bez konieczności ładowania całych plików do pamięci, co zmniejsza zużycie zasobów.
+
+**Czy Aspose.Cells jest odpowiedni dla wszystkich wersji programu Excel?**  
+Tak, obsługuje szeroką gamę formatów Excela, co zapewnia kompatybilność między różnymi wersjami.
+
+**Jak mogę uzyskać pomoc, jeśli napotkam problemy?**  
+Odwiedź [Forum Aspose](https://forum.aspose.com/c/cells/9) o wsparcie społeczności i profesjonalistów.
 
 ## Zasoby
 

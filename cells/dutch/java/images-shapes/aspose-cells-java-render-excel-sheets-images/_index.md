@@ -150,16 +150,20 @@ Door Aspose.Cells voor Java onder de knie te krijgen, kunt u uw datavisualisatie
 
 ## FAQ-sectie
 
-1. **Wat is het beste formaat om werkbladen als afbeeldingen te exporteren?**
-   - JPEG wordt vaak gebruikt vanwege de balans tussen kwaliteit en bestandsgrootte.
-2. **Kan ik de resolutie van de uitvoerafbeelding aanpassen?**
-   - Ja, gebruik `setHorizontalResolution` En `setVerticalResolution` methoden in `ImageOrPrintOptions`.
-3. **Is het mogelijk om alleen specifieke sheets te renderen?**
-   - Jazeker, selecteer bladen op index of naam tijdens de iteratie.
-4. **Hoe los ik veelvoorkomende problemen met rendering op?**
-   - Zorg ervoor dat alle afhankelijkheden correct zijn geïnstalleerd en controleer of er tijdens de uitvoering uitzonderingen optreden.
-5. **Kan Aspose.Cells grote Excel-bestanden efficiënt verwerken?**
-   - Ja, het is geoptimaliseerd voor prestaties, maar zorg ervoor dat er voldoende systeembronnen zijn.
+**Wat is het beste formaat om werkbladen als afbeeldingen te exporteren?**  
+JPEG wordt vaak gebruikt vanwege de balans tussen kwaliteit en bestandsgrootte.
+
+**Kan ik de resolutie van de uitvoerafbeelding aanpassen?**  
+Ja, gebruik `setHorizontalResolution` En `setVerticalResolution` methoden in `ImageOrPrintOptions`.
+
+**Is het mogelijk om alleen specifieke sheets te renderen?**  
+Jazeker, selecteer bladen op index of naam tijdens de iteratie.
+
+**Hoe los ik veelvoorkomende problemen met rendering op?**  
+Zorg ervoor dat alle afhankelijkheden correct zijn geïnstalleerd en controleer of er tijdens de uitvoering uitzonderingen optreden.
+
+**Kan Aspose.Cells grote Excel-bestanden efficiënt verwerken?**  
+Ja, het is geoptimaliseerd voor prestaties, maar zorg ervoor dat er voldoende systeembronnen zijn.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/cells/java/)

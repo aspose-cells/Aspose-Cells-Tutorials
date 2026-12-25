@@ -122,16 +122,21 @@ estas alturas, ya deberías tener una sólida comprensión de cómo ocultar enca
 Para seguir explorando Aspose.Cells, considere explorar otras funciones como la validación de datos o la manipulación de gráficos. Experimentar más le ayudará a aprovechar al máximo el potencial de esta herramienta en sus proyectos.
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.Cells .NET?**
-   - Una biblioteca para administrar archivos de Excel mediante programación, que ofrece una amplia gama de funcionalidades, incluida la creación, edición y formato de archivos.
-2. **¿Cómo instalo Aspose.Cells para mi proyecto?**
-   - Utilice el Administrador de paquetes NuGet con `Install-Package Aspose.Cells` o a través de la CLI .NET.
-3. **¿Puedo utilizar Aspose.Cells sin comprar una licencia?**
-   - Sí, puedes probarlo gratis con limitaciones utilizando su versión de prueba.
-4. **¿Qué formatos de archivos admite Aspose.Cells?**
-   - Admite varios formatos de Excel, incluidos XLS y XLSX.
-5. **¿Cómo administrar archivos grandes de manera eficiente en Aspose.Cells?**
-   - Optimice el rendimiento minimizando el uso de recursos y aprovechando los métodos de procesamiento de datos eficientes proporcionados por la biblioteca.
+
+**¿Qué es Aspose.Cells .NET?**  
+Una biblioteca para administrar archivos de Excel mediante programación, que ofrece una amplia gama de funcionalidades, incluida la creación, edición y formato de archivos.
+
+**¿Cómo instalo Aspose.Cells para mi proyecto?**  
+Utilice el Administrador de paquetes NuGet con `Install-Package Aspose.Cells` o a través de la CLI .NET.
+
+**¿Puedo utilizar Aspose.Cells sin comprar una licencia?**  
+Sí, puedes probarlo gratis con limitaciones utilizando su versión de prueba.
+
+**¿Qué formatos de archivos admite Aspose.Cells?**  
+Admite varios formatos de Excel, incluidos XLS y XLSX.
+
+**¿Cómo administrar archivos grandes de manera eficiente en Aspose.Cells?**  
+Optimice el rendimiento minimizando el uso de recursos y aprovechando los métodos de procesamiento de datos eficientes proporcionados por la biblioteca.
 
 ## Recursos
 - [Documentación de Aspose.Cells](https://reference.aspose.com/cells/net/)

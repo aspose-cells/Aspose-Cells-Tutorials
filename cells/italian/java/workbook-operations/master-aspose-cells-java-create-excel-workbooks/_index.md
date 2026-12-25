@@ -147,16 +147,21 @@ In questo tutorial, hai imparato a creare, salvare e gestire cartelle di lavoro 
 Per migliorare ulteriormente le tue competenze, esplora le funzionalità aggiuntive fornite da Aspose.Cells e valuta la possibilità di integrarle in sistemi o flussi di lavoro più complessi.
 
 ## Sezione FAQ
-1. **Che cos'è Aspose.Cells per Java?**
-   - Una libreria che consente agli sviluppatori di creare e manipolare file Excel utilizzando Java.
-2. **Come faccio ad aggiungere un riferimento registrato in VBA?**
-   - Utilizzare il `addRegisteredReference` metodo con parametri appropriati come GUID e percorsi dei file.
-3. **Posso usare Aspose.Cells senza licenza?**
-   - Puoi iniziare con una prova gratuita, ma finché non acquisterai una licenza completa, dovrai affrontare delle limitazioni.
-4. **Quali sono alcuni problemi comuni durante il salvataggio delle cartelle di lavoro?**
-   - Assicurarsi che i percorsi delle directory siano corretti e che le autorizzazioni siano sufficienti per la scrittura dei file.
-5. **Come posso gestire l'utilizzo della memoria in Aspose.Cells?**
-   - Configurare le impostazioni della memoria tramite `Workbook.setMemorySetting`.
+
+**Che cos'è Aspose.Cells per Java?**  
+Una libreria che consente agli sviluppatori di creare e manipolare file Excel utilizzando Java.
+
+**Come faccio ad aggiungere un riferimento registrato in VBA?**  
+Utilizzare il `addRegisteredReference` metodo con parametri appropriati come GUID e percorsi dei file.
+
+**Posso usare Aspose.Cells senza licenza?**  
+Puoi iniziare con una prova gratuita, ma finché non acquisterai una licenza completa, dovrai affrontare delle limitazioni.
+
+**Quali sono alcuni problemi comuni durante il salvataggio delle cartelle di lavoro?**  
+Assicurarsi che i percorsi delle directory siano corretti e che le autorizzazioni siano sufficienti per la scrittura dei file.
+
+**Come posso gestire l'utilizzo della memoria in Aspose.Cells?**  
+Configurare le impostazioni della memoria tramite `Workbook.setMemorySetting`.
 
 ## Risorse
 - [Documentazione](https://reference.aspose.com/cells/java/)

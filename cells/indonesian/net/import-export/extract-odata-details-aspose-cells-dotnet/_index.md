@@ -122,16 +122,21 @@ Dalam tutorial ini, kami telah mempelajari cara menggunakan Aspose.Cells for .NE
 Siap untuk menyelami lebih dalam? Cobalah menerapkan solusi ini dan jelajahi potensi penuh Aspose.Cells!
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells .NET-hez?**
-   - Pustaka yang memungkinkan pengembang mengelola berkas Excel secara terprogram, menawarkan fitur-fitur seperti membaca, menulis, dan memodifikasi lembar kerja.
-2. **Ingyenesen használhatom az Aspose.Cells-t?**
-   - Anda dapat mencobanya dengan lisensi sementara atau versi uji coba terbatas.
-3. **Versi .NET apa yang didukung?**
-   - Aspose.Cells mendukung .NET Framework 4.6.1+ dan .NET Core.
-4. **Bagaimana cara menangani kumpulan data besar di Excel menggunakan Aspose.Cells?**
-   - Gunakan praktik manajemen memori yang efisien, seperti membuang benda setelah digunakan.
-5. **Apakah Aspose.Cells cocok untuk aplikasi perusahaan?**
-   - Ya, ia dirancang untuk menangani tugas-tugas pemrosesan data yang kompleks, sehingga ideal untuk lingkungan perusahaan.
+
+**Mi az Aspose.Cells .NET-hez?**  
+Pustaka yang memungkinkan pengembang mengelola berkas Excel secara terprogram, menawarkan fitur-fitur seperti membaca, menulis, dan memodifikasi lembar kerja.
+
+**Ingyenesen használhatom az Aspose.Cells-t?**  
+Anda dapat mencobanya dengan lisensi sementara atau versi uji coba terbatas.
+
+**Versi .NET apa yang didukung?**  
+Aspose.Cells mendukung .NET Framework 4.6.1+ dan .NET Core.
+
+**Bagaimana cara menangani kumpulan data besar di Excel menggunakan Aspose.Cells?**  
+Gunakan praktik manajemen memori yang efisien, seperti membuang benda setelah digunakan.
+
+**Apakah Aspose.Cells cocok untuk aplikasi perusahaan?**  
+Ya, ia dirancang untuk menangani tugas-tugas pemrosesan data yang kompleks, sehingga ideal untuk lingkungan perusahaan.
 
 ## Erőforrás
 - [Aspose dokumentáció](https://reference.aspose.com/cells/net/)

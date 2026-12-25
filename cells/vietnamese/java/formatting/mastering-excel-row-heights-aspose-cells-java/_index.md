@@ -135,16 +135,21 @@ Trong hướng dẫn này, bạn đã học cách thiết lập chiều cao hàn
 Thử nghiệm với các tính năng khác của Aspose.Cells để tự động hóa và tối ưu hóa các tác vụ bảng tính của bạn. Khám phá sâu hơn tài liệu của họ để biết thêm các chức năng nâng cao!
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để thiết lập chiều cao của từng hàng?**
-   - Sử dụng `getCells().setRowHeight(row, height)` phương pháp nơi `row` là chỉ số và `height` theo điểm.
-2. **Tôi có thể điều chỉnh độ rộng cột theo cách tương tự không?**
-   - Có, sử dụng `setColumnWidth(columnIndex, widthInPoints)` cho các cột.
-3. **Nếu phiên bản Aspose.Cells của tôi đã lỗi thời thì sao?**
-   - Cập nhật các phần phụ thuộc của bạn lên bản phát hành ổn định mới nhất để truy cập các tính năng mới và sửa lỗi.
-4. **Tôi phải xử lý các ngoại lệ trong quá trình xử lý tệp như thế nào?**
-   - Triển khai các khối try-catch xung quanh các thao tác tệp để quản lý lỗi một cách hiệu quả.
-5. **Tôi có thể tìm thêm ví dụ về cách sử dụng Aspose.Cells ở đâu?**
-   - Khám phá chính thức [Tài liệu tham khảo Java Aspose.Cells](https://reference.aspose.com/cells/java/) để có hướng dẫn toàn diện và mẫu mã.
+
+**Làm thế nào để thiết lập chiều cao của từng hàng?**  
+Sử dụng `getCells().setRowHeight(row, height)` phương pháp nơi `row` là chỉ số và `height` theo điểm.
+
+**Tôi có thể điều chỉnh độ rộng cột theo cách tương tự không?**  
+Có, sử dụng `setColumnWidth(columnIndex, widthInPoints)` cho các cột.
+
+**Nếu phiên bản Aspose.Cells của tôi đã lỗi thời thì sao?**  
+Cập nhật các phần phụ thuộc của bạn lên bản phát hành ổn định mới nhất để truy cập các tính năng mới và sửa lỗi.
+
+**Tôi phải xử lý các ngoại lệ trong quá trình xử lý tệp như thế nào?**  
+Triển khai các khối try-catch xung quanh các thao tác tệp để quản lý lỗi một cách hiệu quả.
+
+**Tôi có thể tìm thêm ví dụ về cách sử dụng Aspose.Cells ở đâu?**  
+Khám phá chính thức [Tài liệu tham khảo Java Aspose.Cells](https://reference.aspose.com/cells/java/) để có hướng dẫn toàn diện và mẫu mã.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu tham khảo Java Aspose.Cells](https://reference.aspose.com/cells/java/)

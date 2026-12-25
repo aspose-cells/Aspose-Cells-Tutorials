@@ -135,16 +135,21 @@ workbook.save(outDir + "SettingHeightAllRows_out.xls");
 다른 Aspose.Cells 기능을 사용하여 스프레드시트 작업을 더욱 자동화하고 최적화해 보세요. 더 고급 기능을 원하시면 관련 문서를 자세히 살펴보세요!
 
 ## FAQ 섹션
-1. **각 행 높이를 어떻게 설정합니까?**
-   - 사용 `getCells().setRowHeight(row, height)` 방법 `row` 는 인덱스이고 `height` 포인트로.
-2. **열 너비도 비슷하게 조정할 수 있나요?**
-   - 네, 사용하세요 `setColumnWidth(columnIndex, widthInPoints)` 열에 대해.
-3. **Aspose.Cells 버전이 오래되면 어떻게 되나요?**
-   - 새로운 기능과 버그 수정을 이용하려면 종속성을 최신 안정 릴리스로 업데이트하세요.
-4. **파일 작업 중에 예외를 어떻게 처리하나요?**
-   - 오류를 자연스럽게 관리하기 위해 파일 작업 주변에 try-catch 블록을 구현합니다.
-5. **Aspose.Cells를 사용한 더 많은 예는 어디에서 볼 수 있나요?**
-   - 공식을 탐색하세요 [Aspose.Cells Java 참조](https://reference.aspose.com/cells/java/) 포괄적인 가이드와 코드 샘플을 확인하세요.
+
+**각 행 높이를 어떻게 설정합니까?**  
+사용 `getCells().setRowHeight(row, height)` 방법 `row` 는 인덱스이고 `height` 포인트로.
+
+**열 너비도 비슷하게 조정할 수 있나요?**  
+네, 사용하세요 `setColumnWidth(columnIndex, widthInPoints)` 열에 대해.
+
+**Aspose.Cells 버전이 오래되면 어떻게 되나요?**  
+새로운 기능과 버그 수정을 이용하려면 종속성을 최신 안정 릴리스로 업데이트하세요.
+
+**파일 작업 중에 예외를 어떻게 처리하나요?**  
+오류를 자연스럽게 관리하기 위해 파일 작업 주변에 try-catch 블록을 구현합니다.
+
+**Aspose.Cells를 사용한 더 많은 예는 어디에서 볼 수 있나요?**  
+공식을 탐색하세요 [Aspose.Cells Java 참조](https://reference.aspose.com/cells/java/) 포괄적인 가이드와 코드 샘플을 확인하세요.
 
 ## 자원
 - **선적 서류 비치**: [Aspose.Cells Java 참조](https://reference.aspose.com/cells/java/)

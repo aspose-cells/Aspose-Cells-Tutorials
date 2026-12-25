@@ -109,20 +109,21 @@ In diesem Tutorial haben Sie gelernt, wie Sie mit Aspose.Cells für .NET Excel-T
 Bereit für den nächsten Schritt? Implementieren Sie diese Techniken in Ihren Anwendungen!
 
 ## FAQ-Bereich
-1. **Was ist TabId in Excel?**
-   - `TabId` ist eine eindeutige Kennung, die jedem Arbeitsblatt zugewiesen wird und eine konsistente Referenzierung in verschiedenen Umgebungen ermöglicht.
 
-2. **Kann ich TabIds für mehrere Blätter gleichzeitig ändern?**
-   - Ja, iterieren Sie über die Arbeitsblattsammlung und ändern Sie jedes `TabId` nach Bedarf.
+**Was ist TabId in Excel?**  
+`TabId` ist eine eindeutige Kennung, die jedem Arbeitsblatt zugewiesen wird und eine konsistente Referenzierung in verschiedenen Umgebungen ermöglicht.
 
-3. **Gibt es eine Begrenzung, wie oft ich die ID eines Blattes ändern kann?**
-   - Es gibt keine feste Grenze, aber stellen Sie sicher, dass die IDs innerhalb der Arbeitsmappe eindeutig bleiben, um Konflikte zu vermeiden.
+**Kann ich TabIds für mehrere Blätter gleichzeitig ändern?**  
+Ja, iterieren Sie über die Arbeitsblattsammlung und ändern Sie jedes `TabId` nach Bedarf.
 
-4. **Was passiert, wenn beim Ändern der TabIds ein Fehler auftritt?**
-   - Suchen Sie nach ungültigen Werten oder Dateipfadproblemen und stellen Sie sicher, dass Ihre Umgebung mit den erforderlichen Abhängigkeiten richtig eingerichtet ist.
+**Gibt es eine Begrenzung, wie oft ich die ID eines Blattes ändern kann?**  
+Es gibt keine feste Grenze, aber stellen Sie sicher, dass die IDs innerhalb der Arbeitsmappe eindeutig bleiben, um Konflikte zu vermeiden.
 
-5. **Wie verarbeite ich große Excel-Dateien effizient mit Aspose.Cells?**
-   - Nutzen Sie die speichereffizienten Methoden von Aspose.Cells und vermeiden Sie das gleichzeitige Öffnen mehrerer Arbeitsmappen.
+**Was passiert, wenn beim Ändern der TabIds ein Fehler auftritt?**  
+Suchen Sie nach ungültigen Werten oder Dateipfadproblemen und stellen Sie sicher, dass Ihre Umgebung mit den erforderlichen Abhängigkeiten richtig eingerichtet ist.
+
+**Wie verarbeite ich große Excel-Dateien effizient mit Aspose.Cells?**  
+Nutzen Sie die speichereffizienten Methoden von Aspose.Cells und vermeiden Sie das gleichzeitige Öffnen mehrerer Arbeitsmappen.
 
 ## Ressourcen
 - [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/)

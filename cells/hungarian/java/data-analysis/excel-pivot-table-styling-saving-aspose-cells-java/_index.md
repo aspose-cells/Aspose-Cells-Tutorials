@@ -186,16 +186,20 @@ Ebből az oktatóanyagból megtanultad, hogyan hozhatsz létre, tölthetsz be é
 
 ## GYIK szekció
 
-1. **Több pivot táblát is lehet egyszerre formázni?**
-   - Igen, végigmehetsz az összes kimutatástáblán egy munkalapon, és szükség szerint alkalmazhatsz stílusokat.
-2. **Hogyan kezelhetek nagyméretű munkafüzeteket teljesítményproblémák nélkül?**
-   - Optimalizáljon az adatok kisebb szegmensekben történő feldolgozásával, vagy olyan funkciók használatával, mint a streamelés, a memóriahasználat csökkentése érdekében.
-3. **Lehetséges a betűtípusokat a háttérszínekkel együtt testre szabni?**
-   - Az Aspose.Cells abszolút átfogó stíluskezelést tesz lehetővé, beleértve a betűtípusokat, szegélyeket és egyebeket.
-4. **Mi van, ha a munkalap neve speciális karaktereket tartalmaz?**
-   - Győződjön meg róla, hogy a kódja megfelelően kezeli az ilyen eseteket megfelelő karakterlánc-escape vagy kódolási technikák használatával.
-5. **Visszaállíthatom a pivot tábla eredeti stílusát a módosítások alkalmazása után?**
-   - A stílusok visszaállításához a módosítások elvégzése előtt el kell menteni az eredeti állapotot, majd szükség szerint vissza kell állítani.
+**Több pivot táblát is lehet egyszerre formázni?**  
+Igen, végigmehetsz az összes kimutatástáblán egy munkalapon, és szükség szerint alkalmazhatsz stílusokat.
+
+**Hogyan kezelhetek nagyméretű munkafüzeteket teljesítményproblémák nélkül?**  
+Optimalizáljon az adatok kisebb szegmensekben történő feldolgozásával, vagy olyan funkciók használatával, mint a streamelés, a memóriahasználat csökkentése érdekében.
+
+**Lehetséges a betűtípusokat a háttérszínekkel együtt testre szabni?**  
+Az Aspose.Cells abszolút átfogó stíluskezelést tesz lehetővé, beleértve a betűtípusokat, szegélyeket és egyebeket.
+
+**Mi van, ha a munkalap neve speciális karaktereket tartalmaz?**  
+Győződjön meg róla, hogy a kódja megfelelően kezeli az ilyen eseteket megfelelő karakterlánc-escape vagy kódolási technikák használatával.
+
+**Visszaállíthatom a pivot tábla eredeti stílusát a módosítások alkalmazása után?**  
+A stílusok visszaállításához a módosítások elvégzése előtt el kell menteni az eredeti állapotot, majd szükség szerint vissza kell állítani.
 
 ## Erőforrás
 - [Aspose.Cells Java dokumentáció](https://reference.aspose.com/cells/java/)

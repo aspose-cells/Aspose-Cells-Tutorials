@@ -154,20 +154,20 @@ Sẵn sàng để tìm hiểu sâu hơn? Hãy thử triển khai các giải ph�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Cells for Java được sử dụng để làm gì?**
-   - Đây là một thư viện mạnh mẽ được sử dụng để tạo, sửa đổi và chuyển đổi các tệp Excel theo cách lập trình.
+**Aspose.Cells for Java được sử dụng để làm gì?**  
+Đây là một thư viện mạnh mẽ được sử dụng để tạo, sửa đổi và chuyển đổi các tệp Excel theo cách lập trình.
 
-2. **Làm thế nào để áp dụng các loại bộ lọc khác với Aspose.Cells?**
-   - Sử dụng `custom` phương pháp với khác nhau `FilterOperatorType` các giá trị như `CONTAINS`, `ENDS_WITH`, vân vân.
+**Làm thế nào để áp dụng các loại bộ lọc khác với Aspose.Cells?**  
+Sử dụng `custom` phương pháp với khác nhau `FilterOperatorType` các giá trị như `CONTAINS`, `ENDS_WITH`, vân vân.
 
-3. **Tôi có thể sử dụng Aspose.Cells cho Java trong môi trường đám mây không?**
-   - Có, nó có thể được tích hợp vào các ứng dụng đám mây bằng cách sử dụng máy ảo hoặc vùng chứa hỗ trợ Java.
+**Tôi có thể sử dụng Aspose.Cells cho Java trong môi trường đám mây không?**  
+Có, nó có thể được tích hợp vào các ứng dụng đám mây bằng cách sử dụng máy ảo hoặc vùng chứa hỗ trợ Java.
 
-4. **Một số vấn đề thường gặp khi thiết lập bộ lọc là gì và tôi có thể giải quyết chúng như thế nào?**
-   - Đảm bảo phạm vi ô chính xác được chỉ định. Kiểm tra lại tiêu chí lọc để khớp chính xác các loại dữ liệu.
+**Một số vấn đề thường gặp khi thiết lập bộ lọc là gì và tôi có thể giải quyết chúng như thế nào?**  
+Đảm bảo phạm vi ô chính xác được chỉ định. Kiểm tra lại tiêu chí lọc để khớp chính xác các loại dữ liệu.
 
-5. **Aspose.Cells cho Java có miễn phí không?**
-   - Có phiên bản dùng thử với một số hạn chế, nhưng bạn phải mua giấy phép để có đầy đủ chức năng.
+**Aspose.Cells cho Java có miễn phí không?**  
+Có phiên bản dùng thử với một số hạn chế, nhưng bạn phải mua giấy phép để có đầy đủ chức năng.
 
 ## Tài nguyên
 

@@ -175,16 +175,21 @@ Daha karmaşık yer imi yapıları ekleyerek veya bu işlevselliği daha büyük
 **Harekete Geçirici Mesaj**: Bu çözümleri projelerinizde uygulamayı deneyin ve veri erişilebilirliğini nasıl dönüştürdüklerini görün!
 
 ## SSS Bölümü
-1. **Java için Aspose.Cells'i nasıl yüklerim?**
-   - Yukarıda gösterildiği gibi bağımlılığı eklemek için Maven veya Gradle kullanın.
-2. **Bunu Excel dosyalarının eski sürümleriyle kullanabilir miyim?**
-   - Evet, Aspose.Cells çok çeşitli dosya formatlarını ve sürümlerini destekler.
-3. **Yer imlerim PDF'de görünmüyorsa ne yapmalıyım?**
-   - Kaydetme seçeneklerinizin yer imlerini de içerecek şekilde doğru şekilde ayarlandığından emin olun.
-4. **Büyük Excel çalışma kitaplarını nasıl verimli bir şekilde yönetebilirim?**
-   - Veri yapısını optimize edin ve bellek yönetim tekniklerini kullanın.
-5. **Oluşturabileceğim alt yer imi sayısında bir sınır var mı?**
-   - Kesin bir sınır yok ama okunabilirlik ve performans etkilerini göz önünde bulundurun.
+
+**Java için Aspose.Cells'i nasıl yüklerim?**  
+Yukarıda gösterildiği gibi bağımlılığı eklemek için Maven veya Gradle kullanın.
+
+**Bunu Excel dosyalarının eski sürümleriyle kullanabilir miyim?**  
+Evet, Aspose.Cells çok çeşitli dosya formatlarını ve sürümlerini destekler.
+
+**Yer imlerim PDF'de görünmüyorsa ne yapmalıyım?**  
+Kaydetme seçeneklerinizin yer imlerini de içerecek şekilde doğru şekilde ayarlandığından emin olun.
+
+**Büyük Excel çalışma kitaplarını nasıl verimli bir şekilde yönetebilirim?**  
+Veri yapısını optimize edin ve bellek yönetim tekniklerini kullanın.
+
+**Oluşturabileceğim alt yer imi sayısında bir sınır var mı?**  
+Kesin bir sınır yok ama okunabilirlik ve performans etkilerini göz önünde bulundurun.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/java/)

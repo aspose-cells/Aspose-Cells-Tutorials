@@ -208,20 +208,20 @@ Créer des classeurs Excel avec des graphiques à secteurs avec Aspose.Cells pou
 
 ## Section FAQ
 
-1. **Comment installer Aspose.Cells pour .NET ?**
-   - Utilisez l’interface de ligne de commande .NET ou le gestionnaire de packages comme décrit dans la section de configuration.
+**Comment installer Aspose.Cells pour .NET ?**  
+Utilisez l’interface de ligne de commande .NET ou le gestionnaire de packages comme décrit dans la section de configuration.
 
-2. **Puis-je utiliser Aspose.Cells gratuitement ?**
-   - Un essai gratuit est disponible, mais une licence est nécessaire pour les fonctionnalités étendues et l'utilisation commerciale.
+**Puis-je utiliser Aspose.Cells gratuitement ?**  
+Un essai gratuit est disponible, mais une licence est nécessaire pour les fonctionnalités étendues et l'utilisation commerciale.
 
-3. **Quels types de graphiques puis-je créer avec Aspose.Cells ?**
-   - Outre les graphiques à secteurs, vous pouvez créer des graphiques à barres, des graphiques linéaires, des graphiques à nuages de points, des graphiques à aires et bien plus encore à l'aide d'Aspose.Cells.
+**Quels types de graphiques puis-je créer avec Aspose.Cells ?**  
+Outre les graphiques à secteurs, vous pouvez créer des graphiques à barres, des graphiques linéaires, des graphiques à nuages de points, des graphiques à aires et bien plus encore à l'aide d'Aspose.Cells.
 
-4. **Comment gérer de grands ensembles de données dans Excel avec Aspose.Cells ?**
-   - Utilisez les fonctionnalités efficaces de gestion des données de la bibliothèque pour gérer et traiter efficacement de grands ensembles de données.
+**Comment gérer de grands ensembles de données dans Excel avec Aspose.Cells ?**  
+Utilisez les fonctionnalités efficaces de gestion des données de la bibliothèque pour gérer et traiter efficacement de grands ensembles de données.
 
-5. **Aspose.Cells est-il compatible avec toutes les versions de .NET ?**
-   - Oui, il est compatible avec une large gamme de .NET Frameworks et de versions .NET Core.
+**Aspose.Cells est-il compatible avec toutes les versions de .NET ?**  
+Oui, il est compatible avec une large gamme de .NET Frameworks et de versions .NET Core.
 
 ## Recommandations de mots clés
 - « Aspose.Cells pour .NET »

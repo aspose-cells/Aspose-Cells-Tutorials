@@ -153,16 +153,20 @@ Bạn đã sẵn sàng thử chưa? Hãy triển khai giải pháp này vào d�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Bình luận theo chủ đề là gì?**
-   - Một tính năng cho phép trả lời nhiều lần cho một bình luận, tạo điều kiện thảo luận trực tiếp trong các ô Excel.
-2. **Làm thế nào để xử lý hiệu quả các bảng tính lớn bằng Aspose.Cells?**
-   - Sử dụng các kỹ thuật quản lý tài nguyên như xử lý theo từng phần và loại bỏ các đối tượng một cách hợp lý.
-3. **Tôi có thể xóa tất cả bình luận cùng một lúc không?**
-   - Vâng, lặp lại thông qua `CommentCollection` và sử dụng `RemoveAt` cho mỗi tham chiếu bình luận.
-4. **Nếu giấy phép của tôi hết hạn trong quá trình phát triển thì sao?**
-   - Sử dụng giấy phép tạm thời để tiếp tục làm việc mà không bị gián đoạn cho đến khi bạn mua được giấy phép đầy đủ.
-5. **Làm thế nào để tích hợp Aspose.Cells với các hệ thống khác?**
-   - Tận dụng hỗ trợ API mạnh mẽ để tích hợp liền mạch, dù thông qua dịch vụ web hay thao tác tệp trực tiếp.
+**Bình luận theo chủ đề là gì?**  
+Một tính năng cho phép trả lời nhiều lần cho một bình luận, tạo điều kiện thảo luận trực tiếp trong các ô Excel.
+
+**Làm thế nào để xử lý hiệu quả các bảng tính lớn bằng Aspose.Cells?**  
+Sử dụng các kỹ thuật quản lý tài nguyên như xử lý theo từng phần và loại bỏ các đối tượng một cách hợp lý.
+
+**Tôi có thể xóa tất cả bình luận cùng một lúc không?**  
+Vâng, lặp lại thông qua `CommentCollection` và sử dụng `RemoveAt` cho mỗi tham chiếu bình luận.
+
+**Nếu giấy phép của tôi hết hạn trong quá trình phát triển thì sao?**  
+Sử dụng giấy phép tạm thời để tiếp tục làm việc mà không bị gián đoạn cho đến khi bạn mua được giấy phép đầy đủ.
+
+**Làm thế nào để tích hợp Aspose.Cells với các hệ thống khác?**  
+Tận dụng hỗ trợ API mạnh mẽ để tích hợp liền mạch, dù thông qua dịch vụ web hay thao tác tệp trực tiếp.
 
 ## Tài nguyên
 

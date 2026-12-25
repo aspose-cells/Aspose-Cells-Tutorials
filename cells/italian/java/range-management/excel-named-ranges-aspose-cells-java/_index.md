@@ -160,20 +160,20 @@ Ora hai imparato a creare e utilizzare intervalli denominati con Aspose.Cells pe
 
 ## Sezione FAQ
 
-1. **Come faccio ad aggiornare un intervallo denominato?**
-   - Accedi al `Name` oggetto utilizzando `getNames().get(index)` e modificarlo `RefersTo` proprietà.
-   
-2. **Gli intervalli denominati possono estendersi su più celle?**
-   - Sì, puoi impostare `RefersTo` a un intervallo di celle come `"=Sheet1!$A$3:$B$10"`.
+**Come faccio ad aggiornare un intervallo denominato?**  
+Accedi al `Name` oggetto utilizzando `getNames().get(index)` e modificarlo `RefersTo` proprietà.
 
-3. **Cosa succede se la mia formula non si aggiorna automaticamente?**
-   - Assicurati di chiamare `book.calculateFormula()` dopo aver impostato valori o formule.
+**Gli intervalli denominati possono estendersi su più celle?**  
+Sì, puoi impostare `RefersTo` a un intervallo di celle come `"=Sheet1!$A$3:$B$10"`.
 
-4. **Come posso rimuovere un intervallo denominato?**
-   - Utilizzo `worksheets.getNames().remove(index)` Dove `index` è la posizione dell'intervallo denominato nella raccolta.
+**Cosa succede se la mia formula non si aggiorna automaticamente?**  
+Assicurati di chiamare `book.calculateFormula()` dopo aver impostato valori o formule.
 
-5. **Esiste un limite al numero di intervalli denominati?**
-   - Sebbene tecnicamente limitati, i vincoli pratici dipendono dalla complessità e dalle dimensioni della cartella di lavoro.
+**Come posso rimuovere un intervallo denominato?**  
+Utilizzo `worksheets.getNames().remove(index)` Dove `index` è la posizione dell'intervallo denominato nella raccolta.
+
+**Esiste un limite al numero di intervalli denominati?**  
+Sebbene tecnicamente limitati, i vincoli pratici dipendono dalla complessità e dalle dimensioni della cartella di lavoro.
 
 ## Risorse
 

@@ -155,20 +155,20 @@ A következő lépések magukban foglalhatják a feltételes formázási lehető
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells fő felhasználási módja .NET-ben?**
-   - Programozottan kezeli az Excel fájlokat, és számos funkciót kínál, beleértve a cellák olvasását, írását és formázását.
-   
-2. **Alkalmazhatok stílusokat teljes oszlopokra vagy sorokra az Aspose.Cells használatával?**
-   - Igen, kiterjesztheti a stílusalkalmazás logikáját az egyes cellákról a teljes sorokat vagy oszlopokat magában foglaló tartományokra.
+**Mi az Aspose.Cells fő felhasználási módja .NET-ben?**  
+Programozottan kezeli az Excel fájlokat, és számos funkciót kínál, beleértve a cellák olvasását, írását és formázását.
 
-3. **Lehetséges fájlokat menteni az Excel 97-2003-tól eltérő formátumban?**
-   - Abszolút! Az Aspose.Cells számos fájlformátumot támogat, beleértve az XLSX-et és a PDF-et is.
+**Alkalmazhatok stílusokat teljes oszlopokra vagy sorokra az Aspose.Cells használatával?**  
+Igen, kiterjesztheti a stílusalkalmazás logikáját az egyes cellákról a teljes sorokat vagy oszlopokat magában foglaló tartományokra.
 
-4. **Hogyan kezelhetek nagy adathalmazokat hatékonyan az Aspose.Cells segítségével?**
-   - Használja az Aspose által biztosított streaming API-kat nagy adathalmazok kezelésére túlzott memóriafelhasználás nélkül.
+**Lehetséges fájlokat menteni az Excel 97-2003-tól eltérő formátumban?**  
+Abszolút! Az Aspose.Cells számos fájlformátumot támogat, beleértve az XLSX-et és a PDF-et is.
 
-5. **Alkalmazhatok feltételes formázást az Aspose.Cells segítségével?**
-   - Igen, a könyvtár támogatja a szabályokon alapuló formázás beállítását a jelentések olvashatóságának és az információk kinyerésének javítása érdekében.
+**Hogyan kezelhetek nagy adathalmazokat hatékonyan az Aspose.Cells segítségével?**  
+Használja az Aspose által biztosított streaming API-kat nagy adathalmazok kezelésére túlzott memóriafelhasználás nélkül.
+
+**Alkalmazhatok feltételes formázást az Aspose.Cells segítségével?**  
+Igen, a könyvtár támogatja a szabályokon alapuló formázás beállítását a jelentések olvashatóságának és az információk kinyerésének javítása érdekében.
 
 ## Erőforrás
 

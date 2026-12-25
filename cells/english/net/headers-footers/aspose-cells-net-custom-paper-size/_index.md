@@ -124,16 +124,22 @@ Setting a custom paper size with Aspose.Cells is simple yet powerful. By tailori
 
 Ready to try it yourself? Begin implementing your custom paper size settings today!
 ## FAQ Section
-1. **How do I set a custom paper size in inches?**
-   - Use the `PageSetup.CustomPaperSize` method, specifying dimensions as parameters.
-2. **Can Aspose.Cells handle different file formats besides PDF?**
-   - Yes, it supports various formats like Excel, CSV, and more.
-3. **What if my documents exceed memory limits?**
-   - Consider optimizing your code or using a temporary license for higher capacity.
-4. **Where can I find support if I run into issues?**
-   - Visit the [Aspose forum](https://forum.aspose.com/c/cells/9) for community and professional assistance.
-5. **Is there a way to test Aspose.Cells features before purchasing?**
-   - Yes, you can start with a free trial or request a temporary license.
+
+**How do I set a custom paper size in inches?**  
+Use the `PageSetup.CustomPaperSize` method, specifying dimensions as parameters.
+
+**Can Aspose.Cells handle different file formats besides PDF?**  
+Yes, it supports various formats like Excel, CSV, and more.
+
+**What if my documents exceed memory limits?**  
+Consider optimizing your code or using a temporary license for higher capacity.
+
+**Where can I find support if I run into issues?**  
+Visit the [Aspose forum](https://forum.aspose.com/c/cells/9) for community and professional assistance.
+
+**Is there a way to test Aspose.Cells features before purchasing?**  
+Yes, you can start with a free trial or request a temporary license.
+
 ## Resources
 - **Documentation**: [Aspose.Cells .NET Reference](https://reference.aspose.com/cells/net/)
 - **Download**: [Aspose Releases for .NET](https://releases.aspose.com/cells/net/)

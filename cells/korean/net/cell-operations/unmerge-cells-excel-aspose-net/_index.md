@@ -127,20 +127,20 @@ wbk.Save(outputDir + "/outputUnMergingtheMergedCells.xlsx");
 
 ## FAQ 섹션
 
-1. **Aspose.Cells는 어떤 버전의 .NET을 지원합니까?**
-   - Aspose.Cells는 다양한 .NET Framework 및 .NET Core 버전을 지원합니다. [선적 서류 비치](https://reference.aspose.com/cells/net/) 자세한 내용은.
+**Aspose.Cells는 어떤 버전의 .NET을 지원합니까?**  
+Aspose.Cells는 다양한 .NET Framework 및 .NET Core 버전을 지원합니다. [선적 서류 비치](https://reference.aspose.com/cells/net/) 자세한 내용은.
 
-2. **Aspose.Cells에 대한 임시 라이선스를 어떻게 받을 수 있나요?**
-   - 임시 면허 신청은 다음을 통해 신청하세요. [구매 페이지](https://purchase.aspose.com/temporary-license/).
+**Aspose.Cells에 대한 임시 라이선스를 어떻게 받을 수 있나요?**  
+임시 면허 신청은 다음을 통해 신청하세요. [구매 페이지](https://purchase.aspose.com/temporary-license/).
 
-3. **성능 문제 없이 대용량 Excel 파일의 셀 병합을 해제할 수 있나요?**
-   - 네, 메모리 사용을 최적화하고 통합 문서의 필요한 부분만 처리합니다.
+**성능 문제 없이 대용량 Excel 파일의 셀 병합을 해제할 수 있나요?**  
+네, 메모리 사용을 최적화하고 통합 문서의 필요한 부분만 처리합니다.
 
-4. **Aspose.Cells는 클라우드 기반 애플리케이션과 호환됩니까?**
-   - 물론입니다. 클라우드 서비스를 포함한 다양한 환경에 통합될 수 있습니다.
+**Aspose.Cells는 클라우드 기반 애플리케이션과 호환됩니까?**  
+물론입니다. 클라우드 서비스를 포함한 다양한 환경에 통합될 수 있습니다.
 
-5. **Aspose.Cells의 고급 기능은 어디에서 찾을 수 있나요?**
-   - 더 깊이 파고들다 [Aspose의 문서](https://reference.aspose.com/cells/net/) 해당 기능에 대한 포괄적인 이해를 위해.
+**Aspose.Cells의 고급 기능은 어디에서 찾을 수 있나요?**  
+더 깊이 파고들다 [Aspose의 문서](https://reference.aspose.com/cells/net/) 해당 기능에 대한 포괄적인 이해를 위해.
 
 ## 자원
 - **선적 서류 비치**: [Aspose.Cells .NET 참조](https://reference.aspose.com/cells/net/)

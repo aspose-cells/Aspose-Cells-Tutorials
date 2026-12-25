@@ -129,20 +129,20 @@ Klaar om de oplossing te implementeren? Duik dieper in de materie door meer func
 
 ## FAQ-sectie
 
-1. **Wat als ik meerdere bladen als afbeeldingen wil weergeven?**
-   - Doorloop eenvoudig elk werkblad in uw werkmap en pas de `SheetRender` individueel verwerken.
+**Wat als ik meerdere bladen als afbeeldingen wil weergeven?**  
+Doorloop eenvoudig elk werkblad in uw werkmap en pas de `SheetRender` individueel verwerken.
 
-2. **Kan ik de grootte van de uitvoerafbeelding aanpassen?**
-   - Ja, pas de afmetingen aan met eigenschappen zoals `HorizontalResolution` En `VerticalResolution`.
+**Kan ik de grootte van de uitvoerafbeelding aanpassen?**  
+Ja, pas de afmetingen aan met eigenschappen zoals `HorizontalResolution` En `VerticalResolution`.
 
-3. **Zit er een limiet aan het aantal sheets dat ik kan renderen?**
-   - Er bestaat geen inherente limiet, maar zorg ervoor dat uw systeem over voldoende bronnen beschikt om grote werkmappen te verwerken.
+**Zit er een limiet aan het aantal sheets dat ik kan renderen?**  
+Er bestaat geen inherente limiet, maar zorg ervoor dat uw systeem over voldoende bronnen beschikt om grote werkmappen te verwerken.
 
-4. **Hoe los ik weergavefouten met Aspose.Cells op?**
-   - Controleer de uitzonderingsberichten voor aanwijzingen en raadpleeg indien nodig de officiële documentatie of ondersteuningsforums.
+**Hoe los ik weergavefouten met Aspose.Cells op?**  
+Controleer de uitzonderingsberichten voor aanwijzingen en raadpleeg indien nodig de officiële documentatie of ondersteuningsforums.
 
-5. **Kan ik deze methode gebruiken in een webapplicatie?**
-   - Absoluut! Zorg voor goed resourcebeheer om geheugenlekken te voorkomen.
+**Kan ik deze methode gebruiken in een webapplicatie?**  
+Absoluut! Zorg voor goed resourcebeheer om geheugenlekken te voorkomen.
 
 ## Bronnen
 - [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/)

@@ -171,20 +171,20 @@ Redo att omsätta dina nya kunskaper i praktiken? Försök att implementera en l
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Cells för .NET?**
-   - Ett bibliotek som låter utvecklare skapa, manipulera och konvertera Excel-filer i C# utan att behöva installera Microsoft Office.
+**Vad är Aspose.Cells för .NET?**  
+Ett bibliotek som låter utvecklare skapa, manipulera och konvertera Excel-filer i C# utan att behöva installera Microsoft Office.
 
-2. **Hur kan jag komma igång med Aspose.Cells?**
-   - Installera det via NuGet-pakethanteraren eller .NET CLI enligt beskrivningen tidigare. Börja med att skapa en enkel arbetsbok för att bekanta dig med dess funktioner.
+**Hur kan jag komma igång med Aspose.Cells?**  
+Installera det via NuGet-pakethanteraren eller .NET CLI enligt beskrivningen tidigare. Börja med att skapa en enkel arbetsbok för att bekanta dig med dess funktioner.
 
-3. **Kan jag använda Aspose.Cells för stora datamängder?**
-   - Ja, den är optimerad för prestanda och kan hantera stora datamängder effektivt när den används korrekt.
+**Kan jag använda Aspose.Cells för stora datamängder?**  
+Ja, den är optimerad för prestanda och kan hantera stora datamängder effektivt när den används korrekt.
 
-4. **Finns det support tillgänglig om jag stöter på problem?**
-   - Absolut! Besök [Aspose-forumet](https://forum.aspose.com/c/cells/9) för stöd från samhället och myndigheterna.
+**Finns det support tillgänglig om jag stöter på problem?**  
+Absolut! Besök [Aspose-forumet](https://forum.aspose.com/c/cells/9) för stöd från samhället och myndigheterna.
 
-5. **Hur fungerar formler i Aspose.Cells?**
-   - Formler kan tilldelas celler programmatiskt, vilket möjliggör dynamiska beräkningar i dina Excel-filer.
+**Hur fungerar formler i Aspose.Cells?**  
+Formler kan tilldelas celler programmatiskt, vilket möjliggör dynamiska beräkningar i dina Excel-filer.
 
 ## Resurser
 

@@ -144,20 +144,20 @@ Bu eğitim, Aspose.Cells for Java kullanarak Excel'de sütun kopyalamayı otomat
 
 ## SSS Bölümü
 
-1. **Sütunları kopyalarken oluşan hataları nasıl düzeltebilirim?**
-   - Dosya bulunamadı veya geçersiz sütun dizinleri gibi sorunlar için kodunuzda uygun istisna işlemeyi sağlayın.
+**Sütunları kopyalarken oluşan hataları nasıl düzeltebilirim?**  
+Dosya bulunamadı veya geçersiz sütun dizinleri gibi sorunlar için kodunuzda uygun istisna işlemeyi sağlayın.
 
-2. **Birden fazla sütunu aynı anda kopyalayabilir miyim?**
-   - Evet, gerekli sütun dizinleri üzerinde yineleme yapın ve şunu kullanın: `copyColumn` Her biri için bir yöntem.
+**Birden fazla sütunu aynı anda kopyalayabilir miyim?**  
+Evet, gerekli sütun dizinleri üzerinde yineleme yapın ve şunu kullanın: `copyColumn` Her biri için bir yöntem.
 
-3. **Aspose.Cells'i çalıştırmak için sistem gereksinimleri nelerdir?**
-   - Excel çalışma kitaplarınızı işleyebilmek için uyumlu bir Java ortamına (JDK 8+) ve yeterli belleğe ihtiyacınız var.
+**Aspose.Cells'i çalıştırmak için sistem gereksinimleri nelerdir?**  
+Excel çalışma kitaplarınızı işleyebilmek için uyumlu bir Java ortamına (JDK 8+) ve yeterli belleğe ihtiyacınız var.
 
-4. **Kopyalayabileceğim sütun sayısında bir sınırlama var mı?**
-   - Hayır, ancak performans çalışma kitabının boyutuna ve sistem kaynaklarına bağlı olarak değişebilir.
+**Kopyalayabileceğim sütun sayısında bir sınırlama var mı?**  
+Hayır, ancak performans çalışma kitabının boyutuna ve sistem kaynaklarına bağlı olarak değişebilir.
 
-5. **Aspose.Cells, Java'daki diğer veri işleme kütüphaneleriyle entegre olabilir mi?**
-   - Evet, veri işleme ve analizi için çeşitli Java çerçeveleriyle uyumludur.
+**Aspose.Cells, Java'daki diğer veri işleme kütüphaneleriyle entegre olabilir mi?**  
+Evet, veri işleme ve analizi için çeşitli Java çerçeveleriyle uyumludur.
 
 ## Kaynaklar
 

@@ -170,16 +170,20 @@ Experiment with different `ImageOrPrintOptions` settings or integrate this featu
 
 ## FAQ Section
 
-1. **Can I use Aspose.Cells for .NET in commercial projects?**
-   Yes, but you'll need to purchase a license. You can start with a temporary license for evaluation.
-2. **What image formats are supported by Aspose.Cells?**
-   JPEG, PNG, BMP, and more. Check the `ImageType` property for details.
-3. **How do I handle large Excel files efficiently?**
-   Consider processing data in chunks or using asynchronous operations to manage memory usage effectively.
-4. **Can this method convert multiple sheets at once?**
-   Yes, you can loop through all worksheets in a workbook and apply the same rendering process.
-5. **What are some common troubleshooting tips for Aspose.Cells .NET issues?**
-   Ensure your library version is up-to-date and verify that file paths are correctly specified.
+**Can I use Aspose.Cells for .NET in commercial projects?**  
+Yes, but you'll need to purchase a license. You can start with a temporary license for evaluation.
+
+**What image formats are supported by Aspose.Cells?**  
+JPEG, PNG, BMP, and more. Check the `ImageType` property for details.
+
+**How do I handle large Excel files efficiently?**  
+Consider processing data in chunks or using asynchronous operations to manage memory usage effectively.
+
+**Can this method convert multiple sheets at once?**  
+Yes, you can loop through all worksheets in a workbook and apply the same rendering process.
+
+**What are some common troubleshooting tips for Aspose.Cells .NET issues?**  
+Ensure your library version is up-to-date and verify that file paths are correctly specified.
 
 ## Resources
 - [Aspose Documentation](https://reference.aspose.com/cells/net/)

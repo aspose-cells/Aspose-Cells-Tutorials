@@ -152,16 +152,20 @@ Denemeye hazır mısınız? FORMULA TEXT işlevini projelerinize uygulamak Aspos
 
 ## SSS Bölümü
 
-1. **Formül metnini çıkarmak için bazı yaygın kullanımlar nelerdir?**
-   - Excel dosyalarının denetlenmesi, dokümantasyonu ve hata ayıklaması.
-2. **Aspose.Cells ile büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**
-   - Bellekten tasarruf etmek için dosya işlemleri yerine akışları kullanın.
-3. **Aspose.Cells'i diğer programlama dilleriyle entegre edebilir miyim?**
-   - Evet, Aspose Java, C++ ve daha fazlası için kütüphaneler sağlar.
-4. **Formülüm doğru hesaplanmıyorsa ne yapmalıyım?**
-   - Sözdiziminin doğru olduğundan ve referansların doğru olduğundan emin olun.
-5. **Sorun yaşarsam nereden destek alabilirim?**
-   - Rehberlik için Aspose forumunu ziyaret edin veya resmi belgelerini kontrol edin.
+**Formül metnini çıkarmak için bazı yaygın kullanımlar nelerdir?**  
+Excel dosyalarının denetlenmesi, dokümantasyonu ve hata ayıklaması.
+
+**Aspose.Cells ile büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**  
+Bellekten tasarruf etmek için dosya işlemleri yerine akışları kullanın.
+
+**Aspose.Cells'i diğer programlama dilleriyle entegre edebilir miyim?**  
+Evet, Aspose Java, C++ ve daha fazlası için kütüphaneler sağlar.
+
+**Formülüm doğru hesaplanmıyorsa ne yapmalıyım?**  
+Sözdiziminin doğru olduğundan ve referansların doğru olduğundan emin olun.
+
+**Sorun yaşarsam nereden destek alabilirim?**  
+Rehberlik için Aspose forumunu ziyaret edin veya resmi belgelerini kontrol edin.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/cells/net/)

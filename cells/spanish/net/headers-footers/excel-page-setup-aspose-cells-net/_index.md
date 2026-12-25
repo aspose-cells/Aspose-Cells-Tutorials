@@ -137,20 +137,20 @@ Explore otras funcionalidades como estilo, manipulación de datos o integración
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cuáles son los requisitos previos para utilizar Aspose.Cells?**
-   - Necesita tener .NET instalado y conocimientos básicos de C#.
+**¿Cuáles son los requisitos previos para utilizar Aspose.Cells?**  
+Necesita tener .NET instalado y conocimientos básicos de C#.
 
-2. **¿Cómo puedo obtener una licencia de prueba gratuita para Aspose.Cells?**
-   - Visita [Página de prueba gratuita de Aspose](https://releases.aspose.com/cells/net/).
+**¿Cómo puedo obtener una licencia de prueba gratuita para Aspose.Cells?**  
+Visita [Página de prueba gratuita de Aspose](https://releases.aspose.com/cells/net/).
 
-3. **¿Puedo configurar tamaños de papel personalizados con Aspose.Cells?**
-   - Sí, especificando dimensiones personalizadas en el `PageSetup` propiedades.
+**¿Puedo configurar tamaños de papel personalizados con Aspose.Cells?**  
+Sí, especificando dimensiones personalizadas en el `PageSetup` propiedades.
 
-4. **¿Cuáles son algunos problemas comunes al configurar las dimensiones de la página?**
-   - Asegúrese de que su libro de trabajo no esté bloqueado o dañado y de que tenga una licencia válida.
+**¿Cuáles son algunos problemas comunes al configurar las dimensiones de la página?**  
+Asegúrese de que su libro de trabajo no esté bloqueado o dañado y de que tenga una licencia válida.
 
-5. **¿Cómo maneja Aspose.Cells archivos grandes de Excel?**
-   - Administra eficientemente la memoria, lo que permite un procesamiento fluido de documentos de gran tamaño.
+**¿Cómo maneja Aspose.Cells archivos grandes de Excel?**  
+Administra eficientemente la memoria, lo que permite un procesamiento fluido de documentos de gran tamaño.
 
 ## Recursos
 - [Documentación de Aspose.Cells](https://reference.aspose.com/cells/net/)

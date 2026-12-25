@@ -104,16 +104,22 @@ Việc tối ưu hóa hiệu suất ứng dụng của bạn khi sử dụng Asp
 Trong hướng dẫn này, bạn đã học cách sử dụng Aspose.Cells cho .NET để sao chép các trang tính trong sổ làm việc bằng C#. Tính năng mạnh mẽ này có thể cải thiện đáng kể các tác vụ tự động hóa Excel của bạn. Để khám phá thêm các khả năng của Aspose.Cells, hãy cân nhắc tìm hiểu sâu hơn về các tính năng nâng cao hơn hoặc tích hợp chúng với các hệ thống khác trong ngăn xếp công nghệ của bạn.
 **Các bước tiếp theo**:Hãy thử triển khai giải pháp này vào dự án của bạn và tận mắt chứng kiến sự cải thiện hiệu quả!
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể sao chép nhiều trang tính cùng một lúc không?**
-   - Có, lặp lại danh sách tên trang tính và sử dụng `AddCopy` cho mỗi người.
-2. **Aspose.Cells chỉ tương thích với .NET Core phải không?**
-   - Không, nó hỗ trợ cả ứng dụng .NET Framework và .NET Core.
-3. **Làm thế nào để xử lý hiệu quả các bảng tính lớn?**
-   - Hãy cân nhắc xử lý các trang tính theo từng đợt để quản lý việc sử dụng bộ nhớ tốt hơn.
-4. **Nếu trang tính gốc có công thức tham chiếu đến các trang tính khác thì sao?**
-   - Đảm bảo tài liệu tham khảo được cập nhật chính xác khi sao chép trang tính.
-5. **Tôi có thể tìm thêm ví dụ về cách sử dụng Aspose.Cells ở đâu?**
-   - Kiểm tra chính thức [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/).
+
+**Tôi có thể sao chép nhiều trang tính cùng một lúc không?**  
+Có, lặp lại danh sách tên trang tính và sử dụng `AddCopy` cho mỗi người.
+
+**Aspose.Cells chỉ tương thích với .NET Core phải không?**  
+Không, nó hỗ trợ cả ứng dụng .NET Framework và .NET Core.
+
+**Làm thế nào để xử lý hiệu quả các bảng tính lớn?**  
+Hãy cân nhắc xử lý các trang tính theo từng đợt để quản lý việc sử dụng bộ nhớ tốt hơn.
+
+**Nếu trang tính gốc có công thức tham chiếu đến các trang tính khác thì sao?**  
+Đảm bảo tài liệu tham khảo được cập nhật chính xác khi sao chép trang tính.
+
+**Tôi có thể tìm thêm ví dụ về cách sử dụng Aspose.Cells ở đâu?**  
+Kiểm tra chính thức [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/).
+
 ## Tài nguyên
 - **Tài liệu**: Khám phá hướng dẫn và tài liệu tham khảo API tại [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/).
 - **Tải về**: Nhận phiên bản mới nhất từ [Aspose phát hành](https://releases.aspose.com/cells/net/).

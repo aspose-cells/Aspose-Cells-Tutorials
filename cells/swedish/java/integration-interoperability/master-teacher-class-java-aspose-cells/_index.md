@@ -125,12 +125,14 @@ Genom att följa den här guiden har du lärt dig att implementera en `Teacher` 
 
 ## FAQ-sektion
 
-1. **Hur säkerställer jag kompatibilitet mellan JDK-versioner och Aspose.Cells?**
-   - Kontrollera alltid biblioteksdokumentationen för kompatibla JDK-versioner.
-2. **Kan jag hantera flera elevklasser (t.ex. olika årskurser) med hjälp av den här strukturen?**
-   - Ja, genom att förlänga din `Teacher` klassen för att inkludera ytterligare attribut eller metoder.
-3. **Vilka är några vanliga fallgropar vid integration av Aspose.Cells?**
-   - Se till att alla beroenden är korrekt tillagda och att licenser är korrekt konfigurerade.
+**Hur säkerställer jag kompatibilitet mellan JDK-versioner och Aspose.Cells?**  
+Kontrollera alltid biblioteksdokumentationen för kompatibla JDK-versioner.
+
+**Kan jag hantera flera elevklasser (t.ex. olika årskurser) med hjälp av den här strukturen?**  
+Ja, genom att förlänga din `Teacher` klassen för att inkludera ytterligare attribut eller metoder.
+
+**Vilka är några vanliga fallgropar vid integration av Aspose.Cells?**  
+Se till att alla beroenden är korrekt tillagda och att licenser är korrekt konfigurerade.
 
 ## Resurser
 - [Aspose.Cells för Java-dokumentation](https://reference.aspose.com/cells/java/)

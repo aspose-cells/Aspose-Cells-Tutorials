@@ -153,16 +153,21 @@ Tutorial ini telah menunjukkan kepada Anda cara menghapus beberapa baris dari le
 - Integrasikan operasi ini ke dalam aplikasi yang lebih besar untuk menangani kumpulan data yang kompleks.
 
 ## GYIK szekció
-1. **Bagaimana cara menyiapkan Aspose.Cells untuk proyek non-Maven/Gradle?**
-   - Unduh file JAR dari [Az Aspose letöltési oldala](https://releases.aspose.com/cells/java/) dan memasukkannya ke dalam classpath Anda.
-2. **Bisakah saya menghapus baris berdasarkan kondisi tertentu dengan Aspose.Cells?**
-   - Ya, ulangi sel untuk memeriksa kondisi sebelum menghapus baris secara terprogram.
-3. **Apakah ada batasan jumlah baris yang dapat saya hapus sekaligus?**
-   - Batasan praktis bergantung pada sumber daya mesin Anda; Aspose.Cells menangani kumpulan data besar secara efisien dengan manajemen memori yang tepat.
-4. **Bagaimana cara menangani file Excel dengan beberapa lembar menggunakan Aspose.Cells?**
-   - Akses setiap lembar berdasarkan indeks atau nama dan lakukan operasi sesuai kebutuhan, mirip dengan metode yang ditunjukkan di atas.
-5. **Apa saja masalah umum saat menghapus baris dalam file Excel secara terprogram?**
-   - Masalahnya termasuk indeks baris yang salah, izin akses file, dan kendala memori selama operasi berskala besar.
+
+**Bagaimana cara menyiapkan Aspose.Cells untuk proyek non-Maven/Gradle?**  
+Unduh file JAR dari [Az Aspose letöltési oldala](https://releases.aspose.com/cells/java/) dan memasukkannya ke dalam classpath Anda.
+
+**Bisakah saya menghapus baris berdasarkan kondisi tertentu dengan Aspose.Cells?**  
+Ya, ulangi sel untuk memeriksa kondisi sebelum menghapus baris secara terprogram.
+
+**Apakah ada batasan jumlah baris yang dapat saya hapus sekaligus?**  
+Batasan praktis bergantung pada sumber daya mesin Anda; Aspose.Cells menangani kumpulan data besar secara efisien dengan manajemen memori yang tepat.
+
+**Bagaimana cara menangani file Excel dengan beberapa lembar menggunakan Aspose.Cells?**  
+Akses setiap lembar berdasarkan indeks atau nama dan lakukan operasi sesuai kebutuhan, mirip dengan metode yang ditunjukkan di atas.
+
+**Apa saja masalah umum saat menghapus baris dalam file Excel secara terprogram?**  
+Masalahnya termasuk indeks baris yang salah, izin akses file, dan kendala memori selama operasi berskala besar.
 
 ## Erőforrás
 - [Dokumentasi Aspose.Cells untuk Java](https://reference.aspose.com/cells/java/)

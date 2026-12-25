@@ -122,16 +122,22 @@ public class WorkbookFormulaLocalization {
 Artık Excel formüllerini kullanarak nasıl özelleştireceğiniz konusunda sağlam bir anlayışa sahip olmalısınız. `GlobalizationSettings` Java için Aspose.Cells'de. Bu özellik, formül adlarının yerel dillerle eşleşmesine izin vererek farklı bölgelerde yazılım uyarlanabilirliğini artırır. Aspose.Cells yeteneklerini daha fazla keşfetmek için kapsamlı belgelerine dalmayı ve daha gelişmiş özelliklerle denemeler yapmayı düşünün.
 **Sonraki Adımlar**:Bu çözümü mevcut projelerinize entegre etmeyi deneyin veya daha iyi kullanıcı etkileşimi için yerelleştirilmiş formüllerden yararlanan küçük bir uygulama geliştirin.
 ## SSS Bölümü
-1. **Nedir? `GlobalizationSettings` Aspose.Cells'de mi?**
-   - Yazılımın bölgelere göre uyarlanabilirliğini artırarak, yerelleştirme gereksinimlerine göre fonksiyon adlarının özelleştirilmesine olanak tanır.
-2. **Maven ile Aspose.Cells'i nasıl kurarım?**
-   - Bağımlılığı ekle `<artifactId>aspose-cells</artifactId>` sana `pom.xml` bağımlılıklar altındaki dosya.
-3. **Aspose.Cells'i ücretsiz kullanabilir miyim?**
-   - Evet, Aspose web sitesinden ücretsiz deneme sürümünü indirebilir ve değerlendirme amaçlı geçici bir lisans alabilirsiniz.
-4. **Aspose.Cells kullanırken performans ipuçları nelerdir?**
-   - Çalışma kitabı yükleme sürelerini optimize edin, Java en iyi uygulamalarıyla belleği verimli bir şekilde yönetin ve performansı artırmak için formül sonuçlarını önbelleğe alın.
-5. **Formülleri özelleştirmek gerçek dünya uygulamalarında nasıl yardımcı olur?**
-   - Fonksiyon adlarını yerel dillerle uyumlu hale getirerek yazılımın farklı yerellerde kullanıcı dostu olmasını sağlar, kullanılabilirliği ve anlaşılırlığı artırır.
+
+**Nedir? `GlobalizationSettings` Aspose.Cells'de mi?**  
+Yazılımın bölgelere göre uyarlanabilirliğini artırarak, yerelleştirme gereksinimlerine göre fonksiyon adlarının özelleştirilmesine olanak tanır.
+
+**Maven ile Aspose.Cells'i nasıl kurarım?**  
+Bağımlılığı ekle `<artifactId>aspose-cells</artifactId>` sana `pom.xml` bağımlılıklar altındaki dosya.
+
+**Aspose.Cells'i ücretsiz kullanabilir miyim?**  
+Evet, Aspose web sitesinden ücretsiz deneme sürümünü indirebilir ve değerlendirme amaçlı geçici bir lisans alabilirsiniz.
+
+**Aspose.Cells kullanırken performans ipuçları nelerdir?**  
+Çalışma kitabı yükleme sürelerini optimize edin, Java en iyi uygulamalarıyla belleği verimli bir şekilde yönetin ve performansı artırmak için formül sonuçlarını önbelleğe alın.
+
+**Formülleri özelleştirmek gerçek dünya uygulamalarında nasıl yardımcı olur?**  
+Fonksiyon adlarını yerel dillerle uyumlu hale getirerek yazılımın farklı yerellerde kullanıcı dostu olmasını sağlar, kullanılabilirliği ve anlaşılırlığı artırır.
+
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/cells/java/)
 - [Java için Aspose.Cells'i indirin](https://releases.aspose.com/cells/java/)

@@ -163,16 +163,21 @@ En suivant ce guide, vous avez appris à déverrouiller des colonnes, à verroui
 Pour explorer davantage les fonctionnalités d'Aspose.Cells, explorez des fonctionnalités plus avancées comme la création de graphiques ou la conversion de PDF. Implémentez ces solutions dans vos projets dès aujourd'hui !
 
 ## Section FAQ
-1. **Comment débloquer une colonne spécifique au lieu de toutes ?**
-   - Ajustez la condition de boucle pour cibler des colonnes spécifiques par leurs indices.
-2. **Puis-je appliquer une mise en forme conditionnelle lors du déverrouillage des cellules ?**
-   - Oui, utilisez les riches options de style d'Aspose.Cells en plus du déverrouillage des cellules.
-3. **Quelles sont les différences entre `ProtectionType` paramètres?**
-   - Chaque type restreint différentes actions (par exemple, modifier le contenu ou insérer des lignes).
-4. **Comment puis-je optimiser l’utilisation de la mémoire avec des classeurs volumineux ?**
-   - Mettez en œuvre des techniques de chargement paresseux et jetez les objets lorsqu'ils ne sont pas utilisés.
-5. **Existe-t-il un moyen d’appliquer une protection sans modifier les styles de cellules ?**
-   - Utilisez le `Protect` méthode directement sur les objets de la feuille de calcul, en contournant les changements de style.
+
+**Comment débloquer une colonne spécifique au lieu de toutes ?**  
+Ajustez la condition de boucle pour cibler des colonnes spécifiques par leurs indices.
+
+**Puis-je appliquer une mise en forme conditionnelle lors du déverrouillage des cellules ?**  
+Oui, utilisez les riches options de style d'Aspose.Cells en plus du déverrouillage des cellules.
+
+**Quelles sont les différences entre `ProtectionType` paramètres?**  
+Chaque type restreint différentes actions (par exemple, modifier le contenu ou insérer des lignes).
+
+**Comment puis-je optimiser l’utilisation de la mémoire avec des classeurs volumineux ?**  
+Mettez en œuvre des techniques de chargement paresseux et jetez les objets lorsqu'ils ne sont pas utilisés.
+
+**Existe-t-il un moyen d’appliquer une protection sans modifier les styles de cellules ?**  
+Utilisez le `Protect` méthode directement sur les objets de la feuille de calcul, en contournant les changements de style.
 
 ## Ressources
 Pour plus de lectures et de ressources :

@@ -128,16 +128,21 @@ Bây giờ, bạn đã hiểu rõ cách lọc dữ liệu Excel trong khi tải 
 **Các bước tiếp theo**:Hãy thử triển khai giải pháp này vào dự án của bạn để tận mắt chứng kiến những lợi ích!
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể tải tệp Excel không có biểu đồ bằng Aspose.Cells không?**
-   Có, bằng cách thiết lập thích hợp `LoadDataFilterOptions`.
-2. **Tôi có thể lưu bảng tính của mình ở định dạng nào?**
-   Các định dạng như PDF, XLSX và CSV được hỗ trợ.
-3. **Aspose.Cells có miễn phí sử dụng không?**
-   Nó cung cấp thời gian dùng thử; để có quyền truy cập đầy đủ, bạn phải mua.
-4. **Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả?**
-   Sử dụng bộ lọc để chỉ tải những phần cần thiết của bảng tính.
-5. **Phương pháp này có thể sử dụng trong các ứng dụng web không?**
-   Hoàn toàn đúng! Nó lý tưởng cho việc tải dữ liệu có chọn lọc trước khi hiển thị trên các trang web.
+
+**Tôi có thể tải tệp Excel không có biểu đồ bằng Aspose.Cells không?**  
+Có, bằng cách thiết lập thích hợp `LoadDataFilterOptions`.
+
+**Tôi có thể lưu bảng tính của mình ở định dạng nào?**  
+Các định dạng như PDF, XLSX và CSV được hỗ trợ.
+
+**Aspose.Cells có miễn phí sử dụng không?**  
+Nó cung cấp thời gian dùng thử; để có quyền truy cập đầy đủ, bạn phải mua.
+
+**Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả?**  
+Sử dụng bộ lọc để chỉ tải những phần cần thiết của bảng tính.
+
+**Phương pháp này có thể sử dụng trong các ứng dụng web không?**  
+Hoàn toàn đúng! Nó lý tưởng cho việc tải dữ liệu có chọn lọc trước khi hiển thị trên các trang web.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/java/)

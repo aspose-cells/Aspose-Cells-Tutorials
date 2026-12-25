@@ -151,20 +151,21 @@ Dalam tutorial ini, kami telah mempelajari cara memanfaatkan Aspose.Cells Java u
 **Következő lépések**Cobalah menerapkan fitur-fitur ini ke dalam proyek dunia nyata atau bereksperimen dengan opsi gaya tambahan yang tersedia di Aspose.Cells.
 
 ## GYIK szekció
-1. **Apa kegunaan utama Aspose.Cells untuk Java?**
-   - Digunakan untuk membuat, mengedit, dan memformat file Excel secara terprogram.
 
-2. **Bisakah saya menerapkan gaya ke seluruh lembar kerja?**
-   - Ya, Anda dapat menerapkan gaya ke rentang tertentu atau seluruh lembar.
+**Apa kegunaan utama Aspose.Cells untuk Java?**  
+Digunakan untuk membuat, mengedit, dan memformat file Excel secara terprogram.
 
-3. **Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells segítségével?**
-   - Optimalkan dengan mengelola data dalam potongan-potongan dan menggunakan praktik manajemen memori yang efisien.
+**Bisakah saya menerapkan gaya ke seluruh lembar kerja?**  
+Ya, Anda dapat menerapkan gaya ke rentang tertentu atau seluruh lembar.
 
-4. **Apakah mungkin untuk mengekspor file Excel yang bergaya ke format lain?**
-   - Aspose.Cells mendukung ekspor ke berbagai format file seperti PDF, CSV, dll.
+**Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells segítségével?**  
+Optimalkan dengan mengelola data dalam potongan-potongan dan menggunakan praktik manajemen memori yang efisien.
 
-5. **Apa saja masalah umum saat menata sel?**
-   - Pastikan gaya dikonfigurasikan dengan benar dengan properti yang valid, dan batas/gaya tidak tumpang tindih secara tidak terduga.
+**Apakah mungkin untuk mengekspor file Excel yang bergaya ke format lain?**  
+Aspose.Cells mendukung ekspor ke berbagai format file seperti PDF, CSV, dll.
+
+**Apa saja masalah umum saat menata sel?**  
+Pastikan gaya dikonfigurasikan dengan benar dengan properti yang valid, dan batas/gaya tidak tumpang tindih secara tidak terduga.
 
 ## Erőforrás
 - **Dokumentáció**: [Referensi Java Aspose.Cells](https://reference.aspose.com/cells/java/)

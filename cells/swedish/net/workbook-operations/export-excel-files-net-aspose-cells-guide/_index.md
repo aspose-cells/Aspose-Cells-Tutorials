@@ -133,20 +133,21 @@ Genom att följa den här guiden har du lärt dig hur du exporterar Excel-filer 
 **Uppmaning till handling:** Försök att implementera den här lösningen i ditt nästa projekt för att uppleva fördelarna på nära håll!
 
 ## Vanliga frågor (H2)
-1. **Hur hanterar jag stora Excel-filer med Aspose.Cells?**
-   - Använd streamingfunktioner och optimera minnesinställningarna för bättre prestanda.
 
-2. **Kan jag exportera data från en databas direkt till en Excel-fil med hjälp av Aspose.Cells?**
-   - Ja, integrera dina databasfrågor i processen för att skapa arbetsböcker.
+**Hur hanterar jag stora Excel-filer med Aspose.Cells?**  
+Använd streamingfunktioner och optimera minnesinställningarna för bättre prestanda.
 
-3. **Vilka format kan Aspose.Cells spara filer i?**
-   - Stöder olika format som XLSX, CSV, PDF och mer.
+**Kan jag exportera data från en databas direkt till en Excel-fil med hjälp av Aspose.Cells?**  
+Ja, integrera dina databasfrågor i processen för att skapa arbetsböcker.
 
-4. **Finns det stöd för anpassad formatering i exporterade Excel-filer?**
-   - Använd absolut stilalternativen som tillhandahålls av Aspose.Cells för att anpassa dina kalkylblad.
+**Vilka format kan Aspose.Cells spara filer i?**  
+Stöder olika format som XLSX, CSV, PDF och mer.
 
-5. **Hur felsöker jag filexportfel?**
-   - Kontrollera serverbehörigheter, se till att initieringen är korrekt `HttpResponse` objektet och granska felloggarna för detaljerade meddelanden.
+**Finns det stöd för anpassad formatering i exporterade Excel-filer?**  
+Använd absolut stilalternativen som tillhandahålls av Aspose.Cells för att anpassa dina kalkylblad.
+
+**Hur felsöker jag filexportfel?**  
+Kontrollera serverbehörigheter, se till att initieringen är korrekt `HttpResponse` objektet och granska felloggarna för detaljerade meddelanden.
 
 ## Resurser
 - [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/)

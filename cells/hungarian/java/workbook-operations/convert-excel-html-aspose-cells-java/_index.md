@@ -130,16 +130,21 @@ Az útmutató követésével megtanultad, hogyan konvertálhatsz Excel-fájlokat
 Az Aspose.Cells képességeinek további felfedezéséhez érdemes lehet más fájlformátumokat és olyan speciális funkciókat is megismerni, mint a diagramkészítés és a képletek kiértékelése.
 
 ## GYIK szekció
-1. **Több fájlt is konvertálhatok egyszerre?**
-   - Igen, ismételd végig a fájljaidat a könyvtárban, és alkalmazd az átalakítási folyamatot mindegyikre.
-2. **Hogyan biztosíthatom a képek kiváló minőségét HTML-ben?**
-   - Használat `options.setExportImagesAsBase64(true);` képek közvetlen HTML fájlba való beágyazásához.
-3. **Mi van, ha makrókat tartalmaz az Excel fájlom?**
-   - Az Aspose.Cells az adatokra és a struktúrára összpontosít, így a makrók nem konvertálódnak HTML-lé.
-4. **Van mód a táblázatstílusok testreszabására a HTML kimenetben?**
-   - Igen, a HTML-fájlba a konvertálás után beágyazott további CSS-stílusok révén.
-5. **Konvertálhatok Excel fájlokat anélkül, hogy először megnyitnám őket?**
-   - Abszolút, amíg elérési úttal vagy URL-lel elérhetők, az Aspose.Cells közvetlenül feldolgozhatja őket.
+
+**Több fájlt is konvertálhatok egyszerre?**  
+Igen, ismételd végig a fájljaidat a könyvtárban, és alkalmazd az átalakítási folyamatot mindegyikre.
+
+**Hogyan biztosíthatom a képek kiváló minőségét HTML-ben?**  
+Használat `options.setExportImagesAsBase64(true);` képek közvetlen HTML fájlba való beágyazásához.
+
+**Mi van, ha makrókat tartalmaz az Excel fájlom?**  
+Az Aspose.Cells az adatokra és a struktúrára összpontosít, így a makrók nem konvertálódnak HTML-lé.
+
+**Van mód a táblázatstílusok testreszabására a HTML kimenetben?**  
+Igen, a HTML-fájlba a konvertálás után beágyazott további CSS-stílusok révén.
+
+**Konvertálhatok Excel fájlokat anélkül, hogy először megnyitnám őket?**  
+Abszolút, amíg elérési úttal vagy URL-lel elérhetők, az Aspose.Cells közvetlenül feldolgozhatja őket.
 
 ## Erőforrás
 További információkért és forrásokért tekintse meg az alábbi linkeket:

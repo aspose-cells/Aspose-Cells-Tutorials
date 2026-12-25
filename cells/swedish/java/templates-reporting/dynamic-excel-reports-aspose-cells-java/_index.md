@@ -148,20 +148,20 @@ Redo att implementera det du har lärt dig? Börja skapa dynamiska rapporter ida
 
 ## FAQ-sektion
 
-1. **Hur hanterar jag beroenden när jag använder Aspose.Cells för Java?**
-   - Använd Maven eller Gradle för att hantera biblioteksberoenden effektivt.
+**Hur hanterar jag beroenden när jag använder Aspose.Cells för Java?**  
+Använd Maven eller Gradle för att hantera biblioteksberoenden effektivt.
 
-2. **Vad ska jag göra om min formel för namngivna intervall inte fungerar?**
-   - Dubbelkolla cellreferenser och arknamn i dina formler.
+**Vad ska jag göra om min formel för namngivna intervall inte fungerar?**  
+Dubbelkolla cellreferenser och arknamn i dina formler.
 
-3. **Kan Aspose.Cells hantera stora Excel-filer?**
-   - Ja, med korrekt minneshantering och effektiva kodningsrutiner.
+**Kan Aspose.Cells hantera stora Excel-filer?**  
+Ja, med korrekt minneshantering och effektiva kodningsrutiner.
 
-4. **Är det möjligt att använda Aspose.Cells gratis?**
-   - Du kan ladda ner en testversion eller skaffa en tillfällig licens för utvärderingsändamål.
+**Är det möjligt att använda Aspose.Cells gratis?**  
+Du kan ladda ner en testversion eller skaffa en tillfällig licens för utvärderingsändamål.
 
-5. **Var kan jag hitta fler resurser om hur man använder Aspose.Cells?**
-   - Besök det officiella dokumentations- och supportforumet på [Aspose-dokumentation](https://reference.aspose.com/cells/java/).
+**Var kan jag hitta fler resurser om hur man använder Aspose.Cells?**  
+Besök det officiella dokumentations- och supportforumet på [Aspose-dokumentation](https://reference.aspose.com/cells/java/).
 
 ## Resurser
 - **Dokumentation:** [Besök här](https://reference.aspose.com/cells/java/)

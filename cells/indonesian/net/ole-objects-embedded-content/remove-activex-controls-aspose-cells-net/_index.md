@@ -130,16 +130,21 @@ Mematuhi praktik terbaik .NET akan memastikan kinerja yang lancar dan pemanfaata
 Dengan mengikuti panduan ini, Anda telah mempelajari cara menghapus kontrol ActiveX secara efektif dari buku kerja Excel menggunakan Aspose.Cells for .NET. Kemampuan ini dapat menyederhanakan alur kerja Anda secara signifikan saat menangani lembar kerja yang rumit. Untuk meningkatkan keterampilan Anda lebih jauh, jelajahi lebih banyak fitur pustaka Aspose.Cells dan integrasikan ke dalam proyek Anda.
 
 ## GYIK szekció
-1. **Apa itu kontrol ActiveX?**
-   - Kontrol ActiveX adalah komponen perangkat lunak yang digunakan untuk menambahkan elemen interaktif seperti tombol atau kotak kombo ke file Excel.
-2. **Használhatom az Aspose.Cells-t .NET Core-ral?**
-   - Ya, Aspose.Cells untuk .NET mendukung .NET Core dan versi yang lebih baru.
-3. **Apakah ada biaya yang dikenakan dalam penggunaan Aspose.Cells?**
-   - Uji coba gratis tersedia, tetapi penggunaan jangka panjang memerlukan pembelian lisensi atau memperoleh lisensi sementara.
-4. **Bagaimana cara menangani kesalahan saat menghapus kontrol ActiveX?**
-   - Gunakan blok try-catch untuk mengelola pengecualian dan mencatat kesalahan dengan baik untuk pemecahan masalah.
-5. **Bisakah saya menghapus beberapa kontrol ActiveX sekaligus?**
-   - Igen, ismételje meg a `Shapes` pengumpulan dan penerapan logika penghapusan sesuai kebutuhan.
+
+**Apa itu kontrol ActiveX?**  
+Kontrol ActiveX adalah komponen perangkat lunak yang digunakan untuk menambahkan elemen interaktif seperti tombol atau kotak kombo ke file Excel.
+
+**Használhatom az Aspose.Cells-t .NET Core-ral?**  
+Ya, Aspose.Cells untuk .NET mendukung .NET Core dan versi yang lebih baru.
+
+**Apakah ada biaya yang dikenakan dalam penggunaan Aspose.Cells?**  
+Uji coba gratis tersedia, tetapi penggunaan jangka panjang memerlukan pembelian lisensi atau memperoleh lisensi sementara.
+
+**Bagaimana cara menangani kesalahan saat menghapus kontrol ActiveX?**  
+Gunakan blok try-catch untuk mengelola pengecualian dan mencatat kesalahan dengan baik untuk pemecahan masalah.
+
+**Bisakah saya menghapus beberapa kontrol ActiveX sekaligus?**  
+Igen, ismételje meg a `Shapes` pengumpulan dan penerapan logika penghapusan sesuai kebutuhan.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

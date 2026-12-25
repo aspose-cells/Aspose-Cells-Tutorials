@@ -106,16 +106,21 @@ Ez az oktatóanyag bemutatta, hogyan képes az Aspose.Cells for .NET Excel-munka
 Kísérletezzen a különböző mentési lehetőségekkel, amelyeket a `TxtSaveOptions` a kimenetek további testreszabásához. További haladó funkciókért tekintse meg az Aspose.Cells dokumentációját.
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells for .NET használatának fő előnye CSV konverziókhoz?**
-   - Leegyszerűsíti az összetett Excel-manipulációkat, beleértve a konvertálás során végrehajtott vágási beállításokat is.
-2. **Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells segítségével?**
-   - Optimalizálja a memóriahasználatot és megfelelően szabaduljon meg az objektumoktól a teljesítmény fenntartása érdekében.
-3. **Automatizálhatom az átalakítási folyamatot ütemezetten?**
-   - Igen, integrálja ezt a funkciót olyan szkriptekbe vagy alkalmazásokba, amelyek ütemezetten végrehajthatók.
-4. **Milyen más fájlformátumokat konvertálhatok az Aspose.Cells segítségével?**
-   - A CSV-n kívül számos Excelhez kapcsolódó formátumot is támogat, mint például az XLSX, XLSM és egyebek.
-5. **Van támogatás a többszálú műveletekhez az Aspose.Cells-szel?**
-   - Bár nem eredendően szálbiztos, tervezze meg az alkalmazását úgy, hogy gondosan kezelje a munkafüzetek különálló szálakban történő feldolgozását.
+
+**Mi az Aspose.Cells for .NET használatának fő előnye CSV konverziókhoz?**  
+Leegyszerűsíti az összetett Excel-manipulációkat, beleértve a konvertálás során végrehajtott vágási beállításokat is.
+
+**Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells segítségével?**  
+Optimalizálja a memóriahasználatot és megfelelően szabaduljon meg az objektumoktól a teljesítmény fenntartása érdekében.
+
+**Automatizálhatom az átalakítási folyamatot ütemezetten?**  
+Igen, integrálja ezt a funkciót olyan szkriptekbe vagy alkalmazásokba, amelyek ütemezetten végrehajthatók.
+
+**Milyen más fájlformátumokat konvertálhatok az Aspose.Cells segítségével?**  
+A CSV-n kívül számos Excelhez kapcsolódó formátumot is támogat, mint például az XLSX, XLSM és egyebek.
+
+**Van támogatás a többszálú műveletekhez az Aspose.Cells-szel?**  
+Bár nem eredendően szálbiztos, tervezze meg az alkalmazását úgy, hogy gondosan kezelje a munkafüzetek különálló szálakban történő feldolgozását.
 
 ## Erőforrás
 - [Aspose.Cells .NET dokumentáció](https://reference.aspose.com/cells/net/)

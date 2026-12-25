@@ -160,20 +160,21 @@ Ao integrar o Aspose.Cells para .NET, você pode criar e personalizar facilmente
 **Chamada para ação**: Experimente implementar essas soluções em seus projetos e conheça os recursos aprimorados do Excel por meio do Aspose.Cells!
 
 ## Seção de perguntas frequentes (H2)
-1. **Como instalo o Aspose.Cells para .NET?**
-   - Use o .NET CLI ou o Gerenciador de Pacotes, conforme mostrado acima, para adicioná-lo ao seu projeto.
 
-2. **Posso personalizar fontes de caixa de texto usando Aspose.Cells?**
-   - Sim, você pode definir propriedades de fonte como cor, tamanho e estilo programaticamente.
+**Como instalo o Aspose.Cells para .NET?**  
+Use o .NET CLI ou o Gerenciador de Pacotes, conforme mostrado acima, para adicioná-lo ao seu projeto.
 
-3. **O que é PlacementType em Aspose.Cells?**
-   - Ele define como uma caixa de texto se comporta em relação à planilha, como FREE_FLOATING ou MOVE_AND_SIZE.
+**Posso personalizar fontes de caixa de texto usando Aspose.Cells?**  
+Sim, você pode definir propriedades de fonte como cor, tamanho e estilo programaticamente.
 
-4. **Como adiciono hiperlinks às caixas de texto?**
-   - Usar `addHyperlink` método no objeto TextBox com a URL desejada.
+**O que é PlacementType em Aspose.Cells?**  
+Ele define como uma caixa de texto se comporta em relação à planilha, como FREE_FLOATING ou MOVE_AND_SIZE.
 
-5. **Onde posso encontrar mais exemplos de uso do Aspose.Cells para .NET?**
-   - Visite o [Documentação Aspose](https://reference.aspose.com/cells/net/) e explorar vários tutoriais e referências de API.
+**Como adiciono hiperlinks às caixas de texto?**  
+Usar `addHyperlink` método no objeto TextBox com a URL desejada.
+
+**Onde posso encontrar mais exemplos de uso do Aspose.Cells para .NET?**  
+Visite o [Documentação Aspose](https://reference.aspose.com/cells/net/) e explorar vários tutoriais e referências de API.
 
 ## Recursos
 - **Documentação**: [Documentação do Aspose.Cells](https://reference.aspose.com/cells/net/)

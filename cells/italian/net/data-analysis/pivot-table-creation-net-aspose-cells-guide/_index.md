@@ -145,16 +145,21 @@ In questa guida hai imparato a creare una tabella pivot utilizzando Aspose.Cells
 Pronti a potenziare ulteriormente le vostre competenze? Provate a implementare una soluzione utilizzando Aspose.Cells e scoprite come trasforma le vostre capacità di visualizzazione dei dati!
 
 ## Sezione FAQ
-1. **Qual è l'uso principale di Aspose.Cells nelle applicazioni .NET?**
-   - Viene utilizzato principalmente per creare, modificare ed esportare file Excel senza dover installare Microsoft Office.
-2. **Posso creare tabelle pivot complesse con più campi?**
-   - Sì, puoi trascinare più campi in aree diverse (riga, colonna, dati) per creare tabelle pivot complete.
-3. **Come posso gestire le licenze per Aspose.Cells nel mio progetto?**
-   - È necessario che il file di licenza sia valido e incluso nella directory del progetto, caricato durante l'esecuzione.
-4. **Quali sono alcuni problemi comuni quando si imposta una tabella pivot?**
-   - Tra i problemi più comuni rientrano riferimenti errati agli intervalli di dati e indici di campo configurati in modo errato.
-5. **Ci sono delle limitazioni con la prova gratuita di Aspose.Cells?**
-   - La versione di prova gratuita consente di testare le funzionalità, ma potrebbe limitarne le funzionalità o aggiungere filigrane nei documenti.
+
+**Qual è l'uso principale di Aspose.Cells nelle applicazioni .NET?**  
+Viene utilizzato principalmente per creare, modificare ed esportare file Excel senza dover installare Microsoft Office.
+
+**Posso creare tabelle pivot complesse con più campi?**  
+Sì, puoi trascinare più campi in aree diverse (riga, colonna, dati) per creare tabelle pivot complete.
+
+**Come posso gestire le licenze per Aspose.Cells nel mio progetto?**  
+È necessario che il file di licenza sia valido e incluso nella directory del progetto, caricato durante l'esecuzione.
+
+**Quali sono alcuni problemi comuni quando si imposta una tabella pivot?**  
+Tra i problemi più comuni rientrano riferimenti errati agli intervalli di dati e indici di campo configurati in modo errato.
+
+**Ci sono delle limitazioni con la prova gratuita di Aspose.Cells?**  
+La versione di prova gratuita consente di testare le funzionalità, ma potrebbe limitarne le funzionalità o aggiungere filigrane nei documenti.
 
 ## Risorse
 Per ulteriori approfondimenti e supporto:

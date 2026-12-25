@@ -176,16 +176,21 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách mở khóa hi
 Bước tiếp theo, hãy khám phá thêm các tính năng nâng cao của Aspose.Cells hoặc tích hợp các kỹ thuật này vào các ứng dụng lớn hơn để nâng cao năng suất của bạn.
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để bắt đầu sử dụng Aspose.Cells?**
-   - Tải xuống thư viện qua NuGet và thiết lập một dự án cơ bản như được nêu trong hướng dẫn này.
-2. **Tôi có thể mở khóa các cột mà không ảnh hưởng đến các cài đặt khác không?**
-   - Có, chỉ bằng cách điều chỉnh `IsLocked` thuộc tính trong kiểu của mỗi cột.
-3. **Phải làm sao nếu sổ làm việc của tôi không lưu đúng cách sau khi áp dụng kiểu?**
-   - Đảm bảo rằng bạn đang gọi `Save` phương pháp có tham số và định dạng chính xác.
-4. **Có giới hạn nào khi khóa cột trong Aspose.Cells không?**
-   - Khóa chỉ ảnh hưởng đến tương tác của người dùng; về bản chất nó không mã hóa hoặc bảo mật dữ liệu.
-5. **Tôi có thể bảo vệ bài tập của mình tốt hơn bằng cách nào?**
-   - Kết hợp bảo vệ cấp cột với bảo vệ bằng mật khẩu cấp trang tính bằng cách sử dụng `Protect` phương pháp.
+
+**Làm thế nào để bắt đầu sử dụng Aspose.Cells?**  
+Tải xuống thư viện qua NuGet và thiết lập một dự án cơ bản như được nêu trong hướng dẫn này.
+
+**Tôi có thể mở khóa các cột mà không ảnh hưởng đến các cài đặt khác không?**  
+Có, chỉ bằng cách điều chỉnh `IsLocked` thuộc tính trong kiểu của mỗi cột.
+
+**Phải làm sao nếu sổ làm việc của tôi không lưu đúng cách sau khi áp dụng kiểu?**  
+Đảm bảo rằng bạn đang gọi `Save` phương pháp có tham số và định dạng chính xác.
+
+**Có giới hạn nào khi khóa cột trong Aspose.Cells không?**  
+Khóa chỉ ảnh hưởng đến tương tác của người dùng; về bản chất nó không mã hóa hoặc bảo mật dữ liệu.
+
+**Tôi có thể bảo vệ bài tập của mình tốt hơn bằng cách nào?**  
+Kết hợp bảo vệ cấp cột với bảo vệ bằng mật khẩu cấp trang tính bằng cách sử dụng `Protect` phương pháp.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/)

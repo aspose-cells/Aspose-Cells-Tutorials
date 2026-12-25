@@ -156,13 +156,17 @@ Ez az útmutató felvértezi Önt az Excel oldalmargóinak programozott beállí
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells elsődleges felhasználása Java-ban?**
-   - Lehetővé teszi az Excel-fájlok programozott kezelését, beleértve a munkafüzetek létrehozását, szerkesztését és formázását.
-2. **Hogyan tudom a margókat centiméterben beállítani hüvelyk helyett?**
-   - Váltsa át az értékeket centiméterről hüvelykre az átváltási tényező (1 hüvelyk = 2,54 cm) segítségével, mielőtt beállítja őket `PageSetup`.
-3. **Az Aspose.Cells hatékonyan tudja kezelni a nagy Excel fájlokat?**
-   - Igen, úgy tervezték, hogy hatékonyan kezelje a nagy fájlokat; azonban a memóriahasználat optimalizálása ajánlott nagyon nagy adathalmazok esetén.
-4. **Milyen előnyei vannak az Aspose.Cells használatának más könyvtárakkal szemben?**
-   - Átfogó funkcionalitást kínál nagy teljesítménnyel és különféle Excel formátumok támogatásával, így sokoldalúan használható a különböző igényekhez.
-5. **Hogyan oldhatom meg a projektemben hiányzó függőségekkel kapcsolatos hibákat?**
-   - Győződj meg róla, hogy a build konfigurációd (Maven vagy Gradle) tartalmazza az Aspose.Cells megfelelő függőségi bejegyzését.
+**Mi az Aspose.Cells elsődleges felhasználása Java-ban?**  
+Lehetővé teszi az Excel-fájlok programozott kezelését, beleértve a munkafüzetek létrehozását, szerkesztését és formázását.
+
+**Hogyan tudom a margókat centiméterben beállítani hüvelyk helyett?**  
+Váltsa át az értékeket centiméterről hüvelykre az átváltási tényező (1 hüvelyk = 2,54 cm) segítségével, mielőtt beállítja őket `PageSetup`.
+
+**Az Aspose.Cells hatékonyan tudja kezelni a nagy Excel fájlokat?**  
+Igen, úgy tervezték, hogy hatékonyan kezelje a nagy fájlokat; azonban a memóriahasználat optimalizálása ajánlott nagyon nagy adathalmazok esetén.
+
+**Milyen előnyei vannak az Aspose.Cells használatának más könyvtárakkal szemben?**  
+Átfogó funkcionalitást kínál nagy teljesítménnyel és különféle Excel formátumok támogatásával, így sokoldalúan használható a különböző igényekhez.
+
+**Hogyan oldhatom meg a projektemben hiányzó függőségekkel kapcsolatos hibákat?**  
+Győződj meg róla, hogy a build konfigurációd (Maven vagy Gradle) tartalmazza az Aspose.Cells megfelelő függőségi bejegyzését.

@@ -126,16 +126,21 @@ Dans ce tutoriel, nous avons expliqué comment extraire et enregistrer une image
 Prêt à l'essayer ? Plongez dans la documentation et commencez à l'implémenter !
 
 ## Section FAQ
-1. **À quoi sert Aspose.Cells pour .NET ?**
-   - Il s'agit d'une bibliothèque permettant de créer, de manipuler et de convertir des fichiers de feuille de calcul dans des applications .NET.
-2. **Puis-je utiliser Aspose.Cells avec différents formats de fichiers ?**
-   - Oui, il prend en charge divers formats, notamment XLSX, CSV, ODS, etc.
-3. **L’utilisation d’Aspose.Cells entraîne-t-elle des frais ?**
-   - Vous pouvez commencer par un essai gratuit ; pour un accès complet, des licences d'achat ou temporaires sont disponibles.
-4. **Comment gérer efficacement les fichiers volumineux dans .NET avec Aspose.Cells ?**
-   - Utilisez des techniques efficaces en termes de mémoire, comme la suppression appropriée des objets et des flux.
-5. **Puis-je extraire des images d’autres sections de la feuille de calcul en plus des arrière-plans ?**
-   - Oui, Aspose.Cells permet l'extraction d'images intégrées dans des cellules ou dans le cadre de graphiques.
+
+**À quoi sert Aspose.Cells pour .NET ?**  
+Il s'agit d'une bibliothèque permettant de créer, de manipuler et de convertir des fichiers de feuille de calcul dans des applications .NET.
+
+**Puis-je utiliser Aspose.Cells avec différents formats de fichiers ?**  
+Oui, il prend en charge divers formats, notamment XLSX, CSV, ODS, etc.
+
+**L’utilisation d’Aspose.Cells entraîne-t-elle des frais ?**  
+Vous pouvez commencer par un essai gratuit ; pour un accès complet, des licences d'achat ou temporaires sont disponibles.
+
+**Comment gérer efficacement les fichiers volumineux dans .NET avec Aspose.Cells ?**  
+Utilisez des techniques efficaces en termes de mémoire, comme la suppression appropriée des objets et des flux.
+
+**Puis-je extraire des images d’autres sections de la feuille de calcul en plus des arrière-plans ?**  
+Oui, Aspose.Cells permet l'extraction d'images intégrées dans des cellules ou dans le cadre de graphiques.
 
 ## Ressources
 - [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/)

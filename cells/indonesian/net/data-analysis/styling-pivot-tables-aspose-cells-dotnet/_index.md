@@ -154,20 +154,20 @@ Cobalah menerapkan solusi ini dalam proyek Anda berikutnya, dan lihat bagaimana 
 
 ## GYIK szekció (H2)
 
-1. **Bagaimana cara menerapkan pemformatan bersyarat?**
-   - Pemformatan bersyarat dapat diterapkan menggunakan metode bawaan Aspose.Cells untuk mengevaluasi kondisi secara dinamis.
+**Bagaimana cara menerapkan pemformatan bersyarat?**  
+Pemformatan bersyarat dapat diterapkan menggunakan metode bawaan Aspose.Cells untuk mengevaluasi kondisi secara dinamis.
 
-2. **Bisakah saya menata beberapa tabel pivot sekaligus?**
-   - Ya, ulangi semua tabel pivot dalam buku kerja dan terapkan gaya sesuai kebutuhan.
+**Bisakah saya menata beberapa tabel pivot sekaligus?**  
+Ya, ulangi semua tabel pivot dalam buku kerja dan terapkan gaya sesuai kebutuhan.
 
-3. **Apa keuntungan menggunakan Aspose.Cells untuk mendesain tabel pivot?**
-   - Menyediakan dukungan API yang kuat, terintegrasi secara mulus dengan aplikasi .NET, dan menawarkan opsi penyesuaian yang luas.
+**Apa keuntungan menggunakan Aspose.Cells untuk mendesain tabel pivot?**  
+Menyediakan dukungan API yang kuat, terintegrasi secara mulus dengan aplikasi .NET, dan menawarkan opsi penyesuaian yang luas.
 
-4. **Apakah mungkin untuk mengubah font atau batas sel?**
-   - Tentu saja! Sesuaikan properti font dan gaya border menggunakan `Font` és `Borders` kelas di Aspose.Cells.
+**Apakah mungkin untuk mengubah font atau batas sel?**  
+Tentu saja! Sesuaikan properti font dan gaya border menggunakan `Font` és `Borders` kelas di Aspose.Cells.
 
-5. **Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**
-   - Gunakan teknik manajemen memori Aspose yang dioptimalkan, seperti pemrosesan data streaming untuk file yang sangat besar.
+**Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**  
+Gunakan teknik manajemen memori Aspose yang dioptimalkan, seperti pemrosesan data streaming untuk file yang sangat besar.
 
 ## Erőforrás
 

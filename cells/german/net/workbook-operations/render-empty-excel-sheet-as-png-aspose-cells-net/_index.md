@@ -129,20 +129,20 @@ Sind Sie bereit, die Lösung zu implementieren? Tauchen Sie tiefer ein und entde
 
 ## FAQ-Bereich
 
-1. **Was ist, wenn ich mehrere Blätter als Bilder rendern möchte?**
-   - Gehen Sie einfach jedes Arbeitsblatt in Ihrer Arbeitsmappe durch und wenden Sie die `SheetRender` individuell verarbeiten.
+**Was ist, wenn ich mehrere Blätter als Bilder rendern möchte?**  
+Gehen Sie einfach jedes Arbeitsblatt in Ihrer Arbeitsmappe durch und wenden Sie die `SheetRender` individuell verarbeiten.
 
-2. **Kann ich die Größe des Ausgabebildes anpassen?**
-   - Ja, passen Sie die Abmessungen mit Eigenschaften wie `HorizontalResolution` Und `VerticalResolution`.
+**Kann ich die Größe des Ausgabebildes anpassen?**  
+Ja, passen Sie die Abmessungen mit Eigenschaften wie `HorizontalResolution` Und `VerticalResolution`.
 
-3. **Gibt es eine Begrenzung für die Anzahl der Blätter, die ich rendern kann?**
-   - Es gibt keine inhärente Begrenzung, stellen Sie jedoch sicher, dass Ihr System über genügend Ressourcen verfügt, um große Arbeitsmappen zu verarbeiten.
+**Gibt es eine Begrenzung für die Anzahl der Blätter, die ich rendern kann?**  
+Es gibt keine inhärente Begrenzung, stellen Sie jedoch sicher, dass Ihr System über genügend Ressourcen verfügt, um große Arbeitsmappen zu verarbeiten.
 
-4. **Wie behebe ich Rendering-Fehler mit Aspose.Cells?**
-   - Suchen Sie in Ausnahmemeldungen nach Hinweisen und konsultieren Sie bei Bedarf die offizielle Dokumentation oder die Supportforen.
+**Wie behebe ich Rendering-Fehler mit Aspose.Cells?**  
+Suchen Sie in Ausnahmemeldungen nach Hinweisen und konsultieren Sie bei Bedarf die offizielle Dokumentation oder die Supportforen.
 
-5. **Kann ich diese Methode in einer Webanwendung verwenden?**
-   - Absolut! Sorgen Sie für eine ordnungsgemäße Ressourcenverwaltung, um Speicherlecks zu vermeiden.
+**Kann ich diese Methode in einer Webanwendung verwenden?**  
+Absolut! Sorgen Sie für eine ordnungsgemäße Ressourcenverwaltung, um Speicherlecks zu vermeiden.
 
 ## Ressourcen
 - [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/)

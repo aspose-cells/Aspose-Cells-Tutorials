@@ -136,16 +136,21 @@ Az útmutató követésével megtanultad, hogyan inicializálhatsz egy munkafüz
 **Következő lépések**Kísérletezz további stílusbeállításokkal, vagy integráld az Aspose.Cells-t nagyobb alkalmazásokba, hogy lásd, mire képes még!
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells elsődleges felhasználása Java-ban?**
-   - Lehetővé teszi az Excel fájlok átfogó kezelését és manipulálását Java alkalmazásokban.
-2. **Hogyan tudok egyszerre több cellát formázni?**
-   - Programozottan haladhat végig a cellatartományokon, és alkalmazhat stílusokat.
-3. **Meg tudom változtatni a betűméretet az Aspose.Cells segítségével?**
-   - Igen, hozzáférek a `Font` az objektum tulajdonságait a méret szükség szerinti módosításához.
-4. **Mi van, ha az Excel fájlom nem töltődik be megfelelően?**
-   - Ellenőrizd a fájl elérési útját, és győződj meg róla, hogy helyesen állítottad be a függőségeket.
-5. **Van mód a stílusok feltételes alkalmazására?**
-   - Java logika használatával határozza meg, hogy mely feltételek teljesülése esetén kell alkalmazni a stílusokat.
+
+**Mi az Aspose.Cells elsődleges felhasználása Java-ban?**  
+Lehetővé teszi az Excel fájlok átfogó kezelését és manipulálását Java alkalmazásokban.
+
+**Hogyan tudok egyszerre több cellát formázni?**  
+Programozottan haladhat végig a cellatartományokon, és alkalmazhat stílusokat.
+
+**Meg tudom változtatni a betűméretet az Aspose.Cells segítségével?**  
+Igen, hozzáférek a `Font` az objektum tulajdonságait a méret szükség szerinti módosításához.
+
+**Mi van, ha az Excel fájlom nem töltődik be megfelelően?**  
+Ellenőrizd a fájl elérési útját, és győződj meg róla, hogy helyesen állítottad be a függőségeket.
+
+**Van mód a stílusok feltételes alkalmazására?**  
+Java logika használatával határozza meg, hogy mely feltételek teljesülése esetén kell alkalmazni a stílusokat.
 
 ## Erőforrás
 További információkért tekintse meg ezeket a forrásokat:

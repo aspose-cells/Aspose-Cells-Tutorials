@@ -126,16 +126,21 @@ In diesem Tutorial haben wir untersucht, wie Sie mit Aspose.Cells für .NET ein 
 **Handlungsaufforderung:** Versuchen Sie, diese Lösung in Ihrem nächsten Projekt zu implementieren, um zu sehen, wie sie Ihre Excel-Berichte verändert!
 
 ## FAQ-Bereich
-1. **Was ist der Hauptzweck der Kachelung eines Bildes als Textur?**
-   - Verbessern Sie die visuelle Attraktivität und Markenbekanntheit durch die Wiederholung von Mustern innerhalb von Formen.
-2. **Kann ich für Texturen jedes beliebige Bildformat verwenden?**
-   - Ja, Aspose.Cells unterstützt verschiedene Formate wie PNG, JPEG, BMP usw. mit Transparenzunterstützung in PNGs.
-3. **Wie gehe ich effizient mit großen Excel-Dateien um?**
-   - Nutzen Sie Funktionen wie Speicheroptimierungseinstellungen und Stapelverarbeitung, um die Ressourcennutzung effektiv zu verwalten.
-4. **Welche Lizenzierungsoptionen gibt es für Aspose.Cells?**
-   - Zu den Optionen gehören eine kostenlose Testversion, eine temporäre Lizenz zum Testen oder der Erwerb einer Volllizenz für den Produktionseinsatz.
-5. **Wo finde ich weitere Ressourcen zu Aspose.Cells?**
-   - Besuchen Sie die [Aspose-Dokumentation](https://reference.aspose.com/cells/net/) und Community-Foren für detaillierte Anleitungen und Support.
+
+**Was ist der Hauptzweck der Kachelung eines Bildes als Textur?**  
+Verbessern Sie die visuelle Attraktivität und Markenbekanntheit durch die Wiederholung von Mustern innerhalb von Formen.
+
+**Kann ich für Texturen jedes beliebige Bildformat verwenden?**  
+Ja, Aspose.Cells unterstützt verschiedene Formate wie PNG, JPEG, BMP usw. mit Transparenzunterstützung in PNGs.
+
+**Wie gehe ich effizient mit großen Excel-Dateien um?**  
+Nutzen Sie Funktionen wie Speicheroptimierungseinstellungen und Stapelverarbeitung, um die Ressourcennutzung effektiv zu verwalten.
+
+**Welche Lizenzierungsoptionen gibt es für Aspose.Cells?**  
+Zu den Optionen gehören eine kostenlose Testversion, eine temporäre Lizenz zum Testen oder der Erwerb einer Volllizenz für den Produktionseinsatz.
+
+**Wo finde ich weitere Ressourcen zu Aspose.Cells?**  
+Besuchen Sie die [Aspose-Dokumentation](https://reference.aspose.com/cells/net/) und Community-Foren für detaillierte Anleitungen und Support.
 
 ## Ressourcen
 - **Dokumentation:** [Aspose.Cells .NET-Referenz](https://reference.aspose.com/cells/net/)

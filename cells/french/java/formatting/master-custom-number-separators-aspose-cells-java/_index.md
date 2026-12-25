@@ -99,16 +99,22 @@ Lorsque vous travaillez avec de grands ensembles de données dans Aspose.Cells, 
 Dans ce tutoriel, nous avons exploré l'implémentation de séparateurs de nombres personnalisés avec Aspose.Cells pour Java. Cette fonctionnalité est essentielle pour garantir la clarté et la précision des données dans divers formats internationaux. Grâce à ces compétences, vous pouvez améliorer la lisibilité de vos fichiers Excel en les adaptant à vos préférences régionales.
 Dans une prochaine étape, envisagez d’explorer d’autres fonctionnalités de formatage fournies par Aspose.Cells ou de l’intégrer dans des projets plus vastes qui nécessitent des capacités avancées de manipulation de feuilles de calcul.
 ## Section FAQ
-1. **Comment installer Aspose.Cells pour Java ?**
-   - Ajoutez la dépendance via Maven ou Gradle comme indiqué dans la section de configuration.
-2. **Puis-je modifier les séparateurs après avoir créé un classeur ?**
-   - Oui, vous pouvez définir des séparateurs personnalisés à tout moment avant d’enregistrer votre classeur.
-3. **Dans quels autres formats puis-je enregistrer mon classeur ?**
-   - Aspose.Cells prend en charge divers formats, notamment XLSX, CSV et PDF.
-4. **Existe-t-il des limitations avec l’essai gratuit d’Aspose.Cells ?**
-   - L'essai gratuit peut comporter certaines restrictions d'utilisation ; envisagez d'obtenir une licence temporaire pour un accès complet pendant l'évaluation.
-5. **Comment résoudre les problèmes de formatage dans les fichiers Excel ?**
-   - Assurez-vous que vos chaînes de format personnalisées sont correctes et vérifiez si elles correspondent aux paramètres régionaux attendus par les utilisateurs finaux.
+
+**Comment installer Aspose.Cells pour Java ?**  
+Ajoutez la dépendance via Maven ou Gradle comme indiqué dans la section de configuration.
+
+**Puis-je modifier les séparateurs après avoir créé un classeur ?**  
+Oui, vous pouvez définir des séparateurs personnalisés à tout moment avant d’enregistrer votre classeur.
+
+**Dans quels autres formats puis-je enregistrer mon classeur ?**  
+Aspose.Cells prend en charge divers formats, notamment XLSX, CSV et PDF.
+
+**Existe-t-il des limitations avec l’essai gratuit d’Aspose.Cells ?**  
+L'essai gratuit peut comporter certaines restrictions d'utilisation ; envisagez d'obtenir une licence temporaire pour un accès complet pendant l'évaluation.
+
+**Comment résoudre les problèmes de formatage dans les fichiers Excel ?**  
+Assurez-vous que vos chaînes de format personnalisées sont correctes et vérifiez si elles correspondent aux paramètres régionaux attendus par les utilisateurs finaux.
+
 ## Ressources
 Pour plus d'informations, vous pouvez explorer ces ressources :
 - [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/java/)

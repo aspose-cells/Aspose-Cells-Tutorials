@@ -145,20 +145,21 @@ Aspose.Cells .NET 可以在各種實際場景中使用：
 準備好將您的 Excel 管理技能提升到新的水平了嗎？今天就嘗試在您的專案中實施這些解決方案吧！
 
 ## 常見問題部分（H2）
-1. **Aspose.Cells for .NET 用於什麼？**
-   - 它是一個以程式設計方式管理和操作 Excel 檔案的函式庫。
 
-2. **我可以僅顯示特定單元格而不是整個工作表的公式嗎？**
-   - 是的，透過設定 `ShowFormulas` 在工作表物件內的各個單元格範圍上。
+**Aspose.Cells for .NET 用於什麼？**  
+它是一個以程式設計方式管理和操作 Excel 檔案的函式庫。
 
-3. **如何使用 Aspose.Cells 處理大型 Excel 檔案？**
-   - 透過分塊處理資料並及時釋放資源來優化記憶體使用量。
+**我可以僅顯示特定單元格而不是整個工作表的公式嗎？**  
+是的，透過設定 `ShowFormulas` 在工作表物件內的各個單元格範圍上。
 
-4. **有沒有辦法將公式的可見性恢復為值？**
-   - 簡單設定 `worksheet.ShowFormulas = false;` 再次隱藏它們。
+**如何使用 Aspose.Cells 處理大型 Excel 檔案？**  
+透過分塊處理資料並及時釋放資源來優化記憶體使用量。
 
-5. **載入工作簿時有哪些常見問題？**
-   - 確保檔案路徑正確，並處理以下異常 `FileNotFoundException`。
+**有沒有辦法將公式的可見性恢復為值？**  
+簡單設定 `worksheet.ShowFormulas = false;` 再次隱藏它們。
+
+**載入工作簿時有哪些常見問題？**  
+確保檔案路徑正確，並處理以下異常 `FileNotFoundException`。
 
 ## 資源
 - [Aspose.Cells .NET文檔](https://reference.aspose.com/cells/net/)

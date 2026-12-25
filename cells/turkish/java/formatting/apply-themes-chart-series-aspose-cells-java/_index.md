@@ -156,20 +156,20 @@ Java için Aspose.Cells'i kullanarak bir grafik serisine temaların nasıl uygul
 
 ## SSS Bölümü
 
-1. **Accent_6 ile diğer ThemeColors arasındaki fark nedir?**
-   - Accent_6, Aspose.Cells'deki önceden tanımlanmış tema renklerinden biridir ve her biri şeffaflık ve yoğunluk için özelleştirilebilen farklı bir renk paleti sağlar.
+**Accent_6 ile diğer ThemeColors arasındaki fark nedir?**  
+Accent_6, Aspose.Cells'deki önceden tanımlanmış tema renklerinden biridir ve her biri şeffaflık ve yoğunluk için özelleştirilebilen farklı bir renk paleti sağlar.
 
-2. **Temaları aynı anda birden fazla grafik serisine uygulayabilir miyim?**
-   - Evet, seri koleksiyonunda yinelemeler yapabilir ve ilk seride gösterildiği gibi temaları benzer şekilde uygulayabilirsiniz.
+**Temaları aynı anda birden fazla grafik serisine uygulayabilir miyim?**  
+Evet, seri koleksiyonunda yinelemeler yapabilir ve ilk seride gösterildiği gibi temaları benzer şekilde uygulayabilirsiniz.
 
-3. **Bir grafik alanının dolgu türünü nasıl değiştiririm?**
-   - Kullanmak `setFillType(FillType)` Gradyan veya Desen dolguları gibi farklı dolgu stilleri belirtme yöntemi.
+**Bir grafik alanının dolgu türünü nasıl değiştiririm?**  
+Kullanmak `setFillType(FillType)` Gradyan veya Desen dolguları gibi farklı dolgu stilleri belirtme yöntemi.
 
-4. **Aspose.Cells for Java Excel dosyalarının tüm sürümleriyle uyumlu mudur?**
-   - Evet, Aspose.Cells XLS ve XLSX dahil olmak üzere Excel formatlarının çeşitli sürümlerini destekler.
+**Aspose.Cells for Java Excel dosyalarının tüm sürümleriyle uyumlu mudur?**  
+Evet, Aspose.Cells XLS ve XLSX dahil olmak üzere Excel formatlarının çeşitli sürümlerini destekler.
 
-5. **Temaları ayarlarken karşılaşılan yaygın sorunlar nelerdir?**
-   - Hatalı dosya yolları veya desteklenmeyen dolgu türleri nedeniyle sorunlar ortaya çıkabilir; yolların doğru olduğundan emin olun ve desteklenen dolgu yapılandırmalarını kullanın.
+**Temaları ayarlarken karşılaşılan yaygın sorunlar nelerdir?**  
+Hatalı dosya yolları veya desteklenmeyen dolgu türleri nedeniyle sorunlar ortaya çıkabilir; yolların doğru olduğundan emin olun ve desteklenen dolgu yapılandırmalarını kullanın.
 
 ## Kaynaklar
 - **Belgeler:** [Aspose Hücreleri Java Referansı](https://reference.aspose.com/cells/java/)

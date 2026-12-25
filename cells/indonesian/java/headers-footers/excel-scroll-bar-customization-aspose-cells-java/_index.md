@@ -143,16 +143,21 @@ Dengan memanfaatkan Aspose.Cells untuk Java, Anda dapat dengan mudah menyesuaika
 - Bergabunglah dengan [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9) untuk bantuan dan informasi terkini masyarakat
 
 ## GYIK szekció
-1. **Bagaimana cara mengatur Aspose.Cells di proyek Java saya?**
-   - Gunakan dependensi Maven atau Gradle untuk menambahkan Aspose.Cells, memastikan Anda `pom.xml` vagy `build.gradle` diperbarui sebagaimana mestinya.
-2. **Dapatkah saya menggunakan fitur ini dengan versi file Excel lainnya (misalnya, .xlsx)?**
-   - Ya, Aspose.Cells mendukung beberapa format file termasuk `.xls` és `.xlsx`.
-3. **Bagaimana jika bilah gulir tidak tersembunyi seperti yang diharapkan?**
-   - Periksa jalur buku kerja Anda, pastikan dependensi dikonfigurasi dengan benar, dan lihat dokumentasi Aspose untuk pemecahan masalah.
-4. **Apakah ada biaya untuk menggunakan Aspose.Cells?**
-   - Uji coba gratis tersedia; Anda juga dapat memperoleh lisensi sementara atau membeli akses penuh berdasarkan kebutuhan Anda.
-5. **Bagaimana cara mengintegrasikan pengaturan ini ke aplikasi Java saya yang sudah ada?**
-   - Gabungkan kode contoh yang disediakan, sesuaikan jalur file dan pengaturan sebagaimana diperlukan untuk integrasi yang lancar.
+
+**Bagaimana cara mengatur Aspose.Cells di proyek Java saya?**  
+Gunakan dependensi Maven atau Gradle untuk menambahkan Aspose.Cells, memastikan Anda `pom.xml` vagy `build.gradle` diperbarui sebagaimana mestinya.
+
+**Dapatkah saya menggunakan fitur ini dengan versi file Excel lainnya (misalnya, .xlsx)?**  
+Ya, Aspose.Cells mendukung beberapa format file termasuk `.xls` és `.xlsx`.
+
+**Bagaimana jika bilah gulir tidak tersembunyi seperti yang diharapkan?**  
+Periksa jalur buku kerja Anda, pastikan dependensi dikonfigurasi dengan benar, dan lihat dokumentasi Aspose untuk pemecahan masalah.
+
+**Apakah ada biaya untuk menggunakan Aspose.Cells?**  
+Uji coba gratis tersedia; Anda juga dapat memperoleh lisensi sementara atau membeli akses penuh berdasarkan kebutuhan Anda.
+
+**Bagaimana cara mengintegrasikan pengaturan ini ke aplikasi Java saya yang sudah ada?**  
+Gabungkan kode contoh yang disediakan, sesuaikan jalur file dan pengaturan sebagaimana diperlukan untuk integrasi yang lancar.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

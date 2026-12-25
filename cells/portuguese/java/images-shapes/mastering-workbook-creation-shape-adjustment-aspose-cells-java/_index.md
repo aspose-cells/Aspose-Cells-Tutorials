@@ -148,20 +148,20 @@ Tente implementar esta solução em seu próximo projeto e veja como o Aspose.Ce
 
 ## Seção de perguntas frequentes
 
-1. **Como lidar com arquivos grandes de forma eficiente?**
-   - Use APIs de streaming fornecidas pelo Aspose.Cells para processar grandes conjuntos de dados sem consumir memória excessiva.
+**Como lidar com arquivos grandes de forma eficiente?**  
+Use APIs de streaming fornecidas pelo Aspose.Cells para processar grandes conjuntos de dados sem consumir memória excessiva.
 
-2. **Posso modificar várias formas de uma só vez?**
-   - Sim, itere através do `getShapes()` coleção e aplicar alterações em cada forma programaticamente.
+**Posso modificar várias formas de uma só vez?**  
+Sim, itere através do `getShapes()` coleção e aplicar alterações em cada forma programaticamente.
 
-3. **E se um tipo de forma não for suportado em Java?**
-   - Verificar [Documentação Aspose](https://reference.aspose.com/cells/java/) para listas de compatibilidade ou considere abordagens alternativas, como sobreposições de imagens.
+**E se um tipo de forma não for suportado em Java?**  
+Verificar [Documentação Aspose](https://reference.aspose.com/cells/java/) para listas de compatibilidade ou considere abordagens alternativas, como sobreposições de imagens.
 
-4. **Como posso garantir que meu código seja executado em diferentes sistemas operacionais?**
-   - O Aspose.Cells abstrai o processamento de arquivos no nível do sistema operacional, tornando-o multiplataforma. Certifique-se de que seu JDK esteja configurado corretamente em cada sistema.
+**Como posso garantir que meu código seja executado em diferentes sistemas operacionais?**  
+O Aspose.Cells abstrai o processamento de arquivos no nível do sistema operacional, tornando-o multiplataforma. Certifique-se de que seu JDK esteja configurado corretamente em cada sistema.
 
-5. **Existe uma maneira de automatizar tarefas do Excel sem codificação?**
-   - Embora o Aspose.Cells se concentre em soluções programáticas, considere usar scripts VBA para automação sem codificação dentro do próprio Excel.
+**Existe uma maneira de automatizar tarefas do Excel sem codificação?**  
+Embora o Aspose.Cells se concentre em soluções programáticas, considere usar scripts VBA para automação sem codificação dentro do próprio Excel.
 
 ## Recursos
 - **Documentação**: [Referência Java Aspose.Cells](https://reference.aspose.com/cells/java/)

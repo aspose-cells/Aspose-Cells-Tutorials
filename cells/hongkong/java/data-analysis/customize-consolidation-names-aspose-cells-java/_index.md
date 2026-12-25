@@ -156,20 +156,20 @@ GlobalizationSettings.setInstance(new CustomSettings());
 
 ## 常見問題部分
 
-1. **什麼是 Aspose.Cells？**  
-   Aspose.Cells 是一個功能強大的程式庫，可讓開發人員以程式設計方式處理 Excel 文件，而無需安裝 Microsoft Office。
+**什麼是 Aspose.Cells？**  
+Aspose.Cells 是一個功能強大的程式庫，可讓開發人員以程式設計方式處理 Excel 文件，而無需安裝 Microsoft Office。
 
-2. **我可以自訂其他函數名稱嗎？**  
-   是的，你可以延長 `GlobalizationSettings` 類別進一步根據需要自訂附加功能。
+**我可以自訂其他函數名稱嗎？**  
+是的，你可以延長 `GlobalizationSettings` 類別進一步根據需要自訂附加功能。
 
-3. **如何有效處理大型資料集？**  
-   監控記憶體使用情況並調整 JVM 設定以獲得處理大型 Excel 檔案時的最佳效能。
+**如何有效處理大型資料集？**  
+監控記憶體使用情況並調整 JVM 設定以獲得處理大型 Excel 檔案時的最佳效能。
 
-4. **Aspose.Cells 中自訂名稱是否有限制？**  
-   客製化取決於可用的方法 `GlobalizationSettings`。請務必檢查最新文件以獲取更新。
+**Aspose.Cells 中自訂名稱是否有限制？**  
+客製化取決於可用的方法 `GlobalizationSettings`。請務必檢查最新文件以獲取更新。
 
-5. **如果我的許可證不能立即適用怎麼辦？**  
-   確保您的許可證文件位於正確的位置並且可供應用程式的運行時環境存取。
+**如果我的許可證不能立即適用怎麼辦？**  
+確保您的許可證文件位於正確的位置並且可供應用程式的運行時環境存取。
 
 ## 資源
 

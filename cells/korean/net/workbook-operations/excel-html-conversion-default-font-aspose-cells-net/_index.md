@@ -158,16 +158,21 @@ Aspose.Cells for .NET을 사용하여 Excel 파일을 HTML로 변환할 때 기�
 **다음 단계**: 이 솔루션을 귀하의 프로젝트에 구현해 보고 귀하의 특정 요구 사항에 맞게 사용자 정의해 보세요.
 
 ## FAQ 섹션
-1. **Aspose.Cells for .NET이란 무엇인가요?**
-   - .NET 애플리케이션 내에서 Excel 파일을 조작하고 변환할 수 있는 라이브러리입니다.
-2. **Aspose.Cells를 어떻게 설치하나요?**
-   - 위에 표시된 대로 NuGet 패키지 관리자나 .NET CLI를 사용하세요.
-3. **이 기능을 이전 버전의 .NET에서도 사용할 수 있나요?**
-   - 라이브러리의 시스템 요구 사항을 확인하여 호환성을 확인하세요.
-4. **기본 글꼴이 모든 시스템에서 지원되지 않으면 어떻게 되나요?**
-   - 지정된 기본 글꼴이 사용되어 플랫폼 간 일관성이 보장됩니다.
-5. **Aspose.Cells에 대한 추가 리소스와 지원은 어디에서 찾을 수 있나요?**
-   - 참조하다 [Aspose 문서](https://reference.aspose.com/cells/net/) 또는 [지원 포럼](https://forum.aspose.com/c/cells/9).
+
+**Aspose.Cells for .NET이란 무엇인가요?**  
+.NET 애플리케이션 내에서 Excel 파일을 조작하고 변환할 수 있는 라이브러리입니다.
+
+**Aspose.Cells를 어떻게 설치하나요?**  
+위에 표시된 대로 NuGet 패키지 관리자나 .NET CLI를 사용하세요.
+
+**이 기능을 이전 버전의 .NET에서도 사용할 수 있나요?**  
+라이브러리의 시스템 요구 사항을 확인하여 호환성을 확인하세요.
+
+**기본 글꼴이 모든 시스템에서 지원되지 않으면 어떻게 되나요?**  
+지정된 기본 글꼴이 사용되어 플랫폼 간 일관성이 보장됩니다.
+
+**Aspose.Cells에 대한 추가 리소스와 지원은 어디에서 찾을 수 있나요?**  
+참조하다 [Aspose 문서](https://reference.aspose.com/cells/net/) 또는 [지원 포럼](https://forum.aspose.com/c/cells/9).
 
 ## 자원
 - **선적 서류 비치**: [Aspose.Cells .NET 참조](https://reference.aspose.com/cells/net/)

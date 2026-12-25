@@ -133,16 +133,21 @@ den här handledningen utforskade vi hur Aspose.Cells för .NET kan effektiviser
 **Nästa steg**Experimentera med andra Aspose.Cells-funktioner eller utforska mer avancerade funktioner som datamanipulation och diagramgenerering.
 
 ## FAQ-sektion
-1. **Vad är Aspose.Cells för .NET?**
-   - Ett bibliotek som låter utvecklare skapa, modifiera och konvertera Excel-filer programmatiskt.
-2. **Hur tillämpar jag skyddsinställningar på en hel arbetsbok?**
-   - Skydda enskilda ark med hjälp av `worksheet.Protection` egenskaper som visas ovan.
-3. **Kan jag använda Aspose.Cells med andra programmeringsspråk?**
-   - Ja, Aspose erbjuder versioner för Java, C++ och mer.
-4. **Vilka filformat stöder Aspose.Cells?**
-   - Den stöder XLS, XLSX, CSV, HTML, PDF och många andra.
-5. **Hur hanterar jag stora Excel-filer effektivt?**
-   - Använd FileStreams för att hantera minnesanvändningen effektivt under bearbetning.
+
+**Vad är Aspose.Cells för .NET?**  
+Ett bibliotek som låter utvecklare skapa, modifiera och konvertera Excel-filer programmatiskt.
+
+**Hur tillämpar jag skyddsinställningar på en hel arbetsbok?**  
+Skydda enskilda ark med hjälp av `worksheet.Protection` egenskaper som visas ovan.
+
+**Kan jag använda Aspose.Cells med andra programmeringsspråk?**  
+Ja, Aspose erbjuder versioner för Java, C++ och mer.
+
+**Vilka filformat stöder Aspose.Cells?**  
+Den stöder XLS, XLSX, CSV, HTML, PDF och många andra.
+
+**Hur hanterar jag stora Excel-filer effektivt?**  
+Använd FileStreams för att hantera minnesanvändningen effektivt under bearbetning.
 
 ## Resurser
 - **Dokumentation**: [Aspose.Cells för .NET-dokumentation](https://reference.aspose.com/cells/net/)

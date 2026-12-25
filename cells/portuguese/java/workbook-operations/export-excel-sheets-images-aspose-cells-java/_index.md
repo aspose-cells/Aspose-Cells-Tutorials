@@ -126,16 +126,22 @@ Ao lidar com grandes conjuntos de dados, considere estas dicas:
 Agora você domina a exportação de planilhas do Excel como imagens usando o Aspose.Cells para Java. Essa habilidade permite transformar planilhas complexas em imagens visualmente atraentes, adequadas para apresentações ou relatórios. Continue explorando outros recursos do Aspose.Cells e considere integrá-lo a outros sistemas para aprimorar os recursos de gerenciamento de dados.
 Pronto para implementar essas soluções em seus projetos? Experimente os trechos de código fornecidos e explore mais documentação em [Página de documentação do Aspose](https://reference.aspose.com/cells/java/).
 ## Seção de perguntas frequentes
-1. **Como faço para alterar o formato da imagem de JPEG para PNG?**
-   - Modificar `setImageType(ImageType.PNG);` na configuração de opções de imagem.
-2. **Posso exportar várias planilhas em imagens separadas?**
-   - Sim, faça um loop em cada planilha usando `getWorksheets().toArray()` renderizá-los individualmente.
-3. **E se minhas imagens exportadas forem de baixa qualidade?**
-   - Aumente as configurações de resolução para melhor clareza.
-4. **Como posso lidar com arquivos grandes do Excel de forma eficiente com o Aspose.Cells?**
-   - Considere carregar as planilhas uma de cada vez ou utilizar recursos de streaming para gerenciar o uso da memória.
-5. **Esse processo pode ser automatizado em scripts em lote?**
-   - Sim, envolva seu código Java em scripts de shell ou em lote para fins de automação.
+
+**Como faço para alterar o formato da imagem de JPEG para PNG?**  
+Modificar `setImageType(ImageType.PNG);` na configuração de opções de imagem.
+
+**Posso exportar várias planilhas em imagens separadas?**  
+Sim, faça um loop em cada planilha usando `getWorksheets().toArray()` renderizá-los individualmente.
+
+**E se minhas imagens exportadas forem de baixa qualidade?**  
+Aumente as configurações de resolução para melhor clareza.
+
+**Como posso lidar com arquivos grandes do Excel de forma eficiente com o Aspose.Cells?**  
+Considere carregar as planilhas uma de cada vez ou utilizar recursos de streaming para gerenciar o uso da memória.
+
+**Esse processo pode ser automatizado em scripts em lote?**  
+Sim, envolva seu código Java em scripts de shell ou em lote para fins de automação.
+
 ## Recursos
 - [Documentação](https://reference.aspose.com/cells/java/)
 - [Baixar Aspose.Cells](https://releases.aspose.com/cells/java/)

@@ -124,16 +124,20 @@ wb.save(outDir + "/outputHidingOverlavedContentWithCross.html", opts);
 
 ## 常见问题解答部分
 
-1. **我可以将 Aspose.Cells 用于大型数据集吗？**
-   - 是的，通过适当的配置和 Java 内存管理技术。
-2. **在 Excel 到 HTML 转换期间如何处理重叠数据？**
-   - 使用 `HtmlSaveOptions` 使用 CrossHideRight 方法，如所示。
-3. **免费试用许可证有哪些限制？**
-   - 免费试用版允许完全访问评估，但在您购买许可证之前，输出文件上可能会出现水印。
-4. **Aspose.Cells 是否与所有版本的 Excel 文件兼容？**
-   - 是的，它支持各种格式，包括 XLS 和 XLSX。
-5. **我如何进一步定制 HTML 输出？**
-   - 探索更多酒店 `HtmlSaveOptions` 根据需要定制您的输出。
+**我可以将 Aspose.Cells 用于大型数据集吗？**  
+是的，通过适当的配置和 Java 内存管理技术。
+
+**在 Excel 到 HTML 转换期间如何处理重叠数据？**  
+使用 `HtmlSaveOptions` 使用 CrossHideRight 方法，如所示。
+
+**免费试用许可证有哪些限制？**  
+免费试用版允许完全访问评估，但在您购买许可证之前，输出文件上可能会出现水印。
+
+**Aspose.Cells 是否与所有版本的 Excel 文件兼容？**  
+是的，它支持各种格式，包括 XLS 和 XLSX。
+
+**我如何进一步定制 HTML 输出？**  
+探索更多酒店 `HtmlSaveOptions` 根据需要定制您的输出。
 
 ## 资源
 - [Aspose.Cells Java文档](https://reference.aspose.com/cells/java/)

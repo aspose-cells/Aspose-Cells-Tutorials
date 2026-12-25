@@ -154,20 +154,20 @@ Seguendo questa guida, ora disponi degli strumenti necessari per creare una clas
 
 ## Sezione FAQ
 
-1. **Che cosa è un monitor di calcolo?**
-   - Uno strumento per controllare quando le formule di Excel vengono ricalcolate, consentendo ottimizzazioni per celle o fogli specifici.
+**Che cosa è un monitor di calcolo?**  
+Uno strumento per controllare quando le formule di Excel vengono ricalcolate, consentendo ottimizzazioni per celle o fogli specifici.
 
-2. **Come gestire le interruzioni di più celle?**
-   - Estendi il `if` condizione in `BeforeCalculate` per abbinare celle aggiuntive utilizzando operatori logici come `||`.
+**Come gestire le interruzioni di più celle?**  
+Estendi il `if` condizione in `BeforeCalculate` per abbinare celle aggiuntive utilizzando operatori logici come `||`.
 
-3. **Aspose.Cells è in grado di gestire in modo efficiente cartelle di lavoro di grandi dimensioni?**
-   - Sì, con tecniche di ottimizzazione e gestione della memoria adeguate.
+**Aspose.Cells è in grado di gestire in modo efficiente cartelle di lavoro di grandi dimensioni?**  
+Sì, con tecniche di ottimizzazione e gestione della memoria adeguate.
 
-4. **Dove posso trovare altri esempi di utilizzo di Aspose.Cells?**
-   - IL [Documentazione di Aspose](https://reference.aspose.com/cells/net/) fornisce guide complete ed esempi di codice.
+**Dove posso trovare altri esempi di utilizzo di Aspose.Cells?**  
+IL [Documentazione di Aspose](https://reference.aspose.com/cells/net/) fornisce guide complete ed esempi di codice.
 
-5. **Cosa succede se la mia licenza non è impostata correttamente?**
-   - Assicurati che il tuo file di licenza sia correttamente referenziato nel tuo progetto oppure richiedi una licenza temporanea per i test.
+**Cosa succede se la mia licenza non è impostata correttamente?**  
+Assicurati che il tuo file di licenza sia correttamente referenziato nel tuo progetto oppure richiedi una licenza temporanea per i test.
 
 ## Risorse
 - **Documentazione**: [Documentazione di Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

@@ -185,17 +185,17 @@ En este tutorial, exploramos cómo aprovechar Aspose.Cells para Java para automa
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cuál es la principal ventaja de utilizar Aspose.Cells para Java?**
-   - Automatizar tareas de Excel en entornos Java, mejorando la productividad y reduciendo errores manuales.
+**¿Cuál es la principal ventaja de utilizar Aspose.Cells para Java?**  
+Automatizar tareas de Excel en entornos Java, mejorando la productividad y reduciendo errores manuales.
 
-2. **¿Cómo instalo Aspose.Cells si no estoy usando Maven o Gradle?**
-   - Descargue los archivos JAR directamente desde [Descargas de Aspose](https://releases.aspose.com/cells/java/) e incluirlos en la ruta de clases de su proyecto.
+**¿Cómo instalo Aspose.Cells si no estoy usando Maven o Gradle?**  
+Descargue los archivos JAR directamente desde [Descargas de Aspose](https://releases.aspose.com/cells/java/) e incluirlos en la ruta de clases de su proyecto.
 
-3. **¿Puedo aplicar múltiples reglas de formato condicional a un solo rango de celdas?**
-   - Sí, Aspose.Cells permite configuraciones de reglas complejas en rangos específicos.
+**¿Puedo aplicar múltiples reglas de formato condicional a un solo rango de celdas?**  
+Sí, Aspose.Cells permite configuraciones de reglas complejas en rangos específicos.
 
-4. **¿Cómo cambio el tipo de condición de BETWEEN a GREATER_THAN?**
-   - Modificar el `addCondition` parámetros del método:
-     ```java
-     fcs.addCondition(FormatConditionType.CELL_VALUE, OperatorType.GREATER, "100", null);
-     ```
+**¿Cómo cambio el tipo de condición de BETWEEN a GREATER_THAN?**  
+Modificar el `addCondition` parámetros del método:
+ ```java
+ fcs.addCondition(FormatConditionType.CELL_VALUE, OperatorType.GREATER, "100", null);
+ ```

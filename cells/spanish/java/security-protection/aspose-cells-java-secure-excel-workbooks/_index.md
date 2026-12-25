@@ -140,13 +140,18 @@ Al utilizar Aspose.Cells para Java:
 En este tutorial, aprendiste a proteger tus libros de Excel con Aspose.Cells para Java. Al aplicar protección con contraseña y cifrado, puedes proteger eficazmente la información confidencial. Para explorar más, considera experimentar con otras funciones de Aspose.Cells o integrarlo en aplicaciones más grandes. ¡Que disfrutes programando!
 
 ## Sección de preguntas frecuentes
-1. **¿Cuál es el propósito de establecer una contraseña en un libro de Excel?**
-   - Establecer una contraseña restringe el acceso al libro de trabajo, garantizando que sólo los usuarios autorizados puedan abrir y ver su contenido.
-2. **¿Cómo mejora el cifrado la seguridad del libro de trabajo?**
-   - El cifrado transforma los datos a un formato ilegible sin claves de descifrado, protegiéndolos del acceso no autorizado incluso si los archivos son interceptados o robados.
-3. **¿Puedo utilizar Aspose.Cells para Java en proyectos comerciales?**
-   - Sí, Aspose.Cells se puede utilizar comercialmente con la licencia adecuada adquirida en [Supongamos](https://purchase.aspose.com/buy).
-4. **¿Qué debo hacer si mi libro de trabajo no se guarda después del cifrado?**
-   - Asegúrese de que todas las rutas estén especificadas correctamente y de que tenga permisos de escritura para el directorio de salida.
-5. **¿Aspose.Cells es compatible con diferentes versiones de archivos de Excel?**
-   - Sí, Aspose.Cells admite una amplia gama de formatos de archivos de Excel, incluidas versiones anteriores como `.xls` otros más nuevos como `.xlsx`.
+
+**¿Cuál es el propósito de establecer una contraseña en un libro de Excel?**  
+Establecer una contraseña restringe el acceso al libro de trabajo, garantizando que sólo los usuarios autorizados puedan abrir y ver su contenido.
+
+**¿Cómo mejora el cifrado la seguridad del libro de trabajo?**  
+El cifrado transforma los datos a un formato ilegible sin claves de descifrado, protegiéndolos del acceso no autorizado incluso si los archivos son interceptados o robados.
+
+**¿Puedo utilizar Aspose.Cells para Java en proyectos comerciales?**  
+Sí, Aspose.Cells se puede utilizar comercialmente con la licencia adecuada adquirida en [Supongamos](https://purchase.aspose.com/buy).
+
+**¿Qué debo hacer si mi libro de trabajo no se guarda después del cifrado?**  
+Asegúrese de que todas las rutas estén especificadas correctamente y de que tenga permisos de escritura para el directorio de salida.
+
+**¿Aspose.Cells es compatible con diferentes versiones de archivos de Excel?**  
+Sí, Aspose.Cells admite una amplia gama de formatos de archivos de Excel, incluidas versiones anteriores como `.xls` otros más nuevos como `.xlsx`.

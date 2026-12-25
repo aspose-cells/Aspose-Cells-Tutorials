@@ -153,16 +153,21 @@ Gefeliciteerd! Je hebt geleerd hoe je een Excel-werkmap laadt, toegang krijgt to
 Probeer deze technieken vandaag nog in uw projecten te implementeren!
 
 ## FAQ-sectie
-1. **Wat is het verschil tussen tekenafstand en regelafstand?**
-   - Met de tekenafstand bepaalt u de ruimte tussen tekens; met de regelafstand bepaalt u de ruimte tussen tekstregels.
-2. **Kan ik Aspose.Cells gebruiken met andere programmeertalen?**
-   - Ja, Aspose biedt bibliotheken voor .NET, C++, Python, etc.
-3. **Is een licentie nodig om Aspose.Cells te gebruiken?**
-   - Er is een gratis proefversie beschikbaar, maar voor alle functies hebt u een aangeschafte of tijdelijke licentie nodig.
-4. **Hoe kan ik grote Excel-bestanden efficiënt verwerken met Aspose.Cells?**
-   - Maak gebruik van geheugenbeheertechnieken en overweeg om de instellingen van uw Java-omgeving te optimaliseren.
-5. **Kan ik naast de tekenafstand ook andere texteigenschappen aanpassen?**
-   - Absoluut! Je kunt de lettergrootte, kleur, stijl en meer aanpassen met vergelijkbare methoden in Aspose.Cells.
+
+**Wat is het verschil tussen tekenafstand en regelafstand?**  
+Met de tekenafstand bepaalt u de ruimte tussen tekens; met de regelafstand bepaalt u de ruimte tussen tekstregels.
+
+**Kan ik Aspose.Cells gebruiken met andere programmeertalen?**  
+Ja, Aspose biedt bibliotheken voor .NET, C++, Python, etc.
+
+**Is een licentie nodig om Aspose.Cells te gebruiken?**  
+Er is een gratis proefversie beschikbaar, maar voor alle functies hebt u een aangeschafte of tijdelijke licentie nodig.
+
+**Hoe kan ik grote Excel-bestanden efficiënt verwerken met Aspose.Cells?**  
+Maak gebruik van geheugenbeheertechnieken en overweeg om de instellingen van uw Java-omgeving te optimaliseren.
+
+**Kan ik naast de tekenafstand ook andere texteigenschappen aanpassen?**  
+Absoluut! Je kunt de lettergrootte, kleur, stijl en meer aanpassen met vergelijkbare methoden in Aspose.Cells.
 
 ## Bronnen
 - [Aspose.Cells-documentatie](https://reference.aspose.com/cells/java/)

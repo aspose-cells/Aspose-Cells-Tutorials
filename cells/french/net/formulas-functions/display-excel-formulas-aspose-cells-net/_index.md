@@ -145,20 +145,21 @@ Dans ce tutoriel, vous avez appris à exploiter la puissance d'Aspose.Cells .NET
 Prêt à améliorer vos compétences en gestion Excel ? Essayez dès aujourd'hui d'intégrer ces solutions à vos projets !
 
 ## Section FAQ (H2)
-1. **À quoi sert Aspose.Cells pour .NET ?**
-   - C'est une bibliothèque permettant de gérer et de manipuler des fichiers Excel par programmation.
 
-2. **Puis-je afficher des formules uniquement pour des cellules spécifiques au lieu d'une feuille de calcul entière ?**
-   - Oui, en définissant `ShowFormulas` sur des plages de cellules individuelles dans l'objet de feuille de calcul.
+**À quoi sert Aspose.Cells pour .NET ?**  
+C'est une bibliothèque permettant de gérer et de manipuler des fichiers Excel par programmation.
 
-3. **Comment gérer des fichiers Excel volumineux avec Aspose.Cells ?**
-   - Optimisez l'utilisation de la mémoire en traitant les données par blocs et en libérant rapidement les ressources.
+**Puis-je afficher des formules uniquement pour des cellules spécifiques au lieu d'une feuille de calcul entière ?**  
+Oui, en définissant `ShowFormulas` sur des plages de cellules individuelles dans l'objet de feuille de calcul.
 
-4. **Existe-t-il un moyen de rétablir la visibilité des formules aux valeurs ?**
-   - Simplement réglé `worksheet.ShowFormulas = false;` pour les cacher à nouveau.
+**Comment gérer des fichiers Excel volumineux avec Aspose.Cells ?**  
+Optimisez l'utilisation de la mémoire en traitant les données par blocs et en libérant rapidement les ressources.
 
-5. **Quels sont les problèmes courants lors du chargement des classeurs ?**
-   - Assurez-vous que les chemins d'accès aux fichiers sont corrects et gérez les exceptions telles que `FileNotFoundException`.
+**Existe-t-il un moyen de rétablir la visibilité des formules aux valeurs ?**  
+Simplement réglé `worksheet.ShowFormulas = false;` pour les cacher à nouveau.
+
+**Quels sont les problèmes courants lors du chargement des classeurs ?**  
+Assurez-vous que les chemins d'accès aux fichiers sont corrects et gérez les exceptions telles que `FileNotFoundException`.
 
 ## Ressources
 - [Documentation Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

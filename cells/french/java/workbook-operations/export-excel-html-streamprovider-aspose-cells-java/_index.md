@@ -175,16 +175,20 @@ Pour explorer davantage les fonctionnalités d'Aspose.Cells, envisagez de vous p
 
 ## Section FAQ
 
-1. **À quoi sert IStreamProvider ?**
-   - Il est utilisé pour gérer le traitement des flux personnalisés lors des exportations de fichiers, offrant un contrôle sur la manière et l'endroit où les données sont écrites.
-2. **Comment installer Aspose.Cells dans un projet Maven ?**
-   - Ajoutez l'extrait de dépendance fourni ci-dessus à votre `pom.xml`.
-3. **Puis-je exporter des fichiers Excel vers des formats autres que HTML ?**
-   - Oui, Aspose.Cells prend en charge plusieurs formats de fichiers tels que PDF, CSV, etc.
-4. **Quels sont les avantages de l’utilisation d’Aspose.Cells pour Java ?**
-   - Il offre des fonctionnalités étendues, des performances élevées et une facilité d'utilisation pour la gestion des fichiers Excel dans les applications Java.
-5. **Comment gérer efficacement les fichiers Excel volumineux ?**
-   - Optimisez l'implémentation de votre fournisseur de flux pour gérer efficacement l'utilisation de la mémoire et envisagez de traiter les données par blocs si nécessaire.
+**À quoi sert IStreamProvider ?**  
+Il est utilisé pour gérer le traitement des flux personnalisés lors des exportations de fichiers, offrant un contrôle sur la manière et l'endroit où les données sont écrites.
+
+**Comment installer Aspose.Cells dans un projet Maven ?**  
+Ajoutez l'extrait de dépendance fourni ci-dessus à votre `pom.xml`.
+
+**Puis-je exporter des fichiers Excel vers des formats autres que HTML ?**  
+Oui, Aspose.Cells prend en charge plusieurs formats de fichiers tels que PDF, CSV, etc.
+
+**Quels sont les avantages de l’utilisation d’Aspose.Cells pour Java ?**  
+Il offre des fonctionnalités étendues, des performances élevées et une facilité d'utilisation pour la gestion des fichiers Excel dans les applications Java.
+
+**Comment gérer efficacement les fichiers Excel volumineux ?**  
+Optimisez l'implémentation de votre fournisseur de flux pour gérer efficacement l'utilisation de la mémoire et envisagez de traiter les données par blocs si nécessaire.
 
 ## Ressources
 

@@ -135,20 +135,20 @@ Wir empfehlen Ihnen, diese Strategien umzusetzen und den Unterschied beim Umgang
 
 ## FAQ-Bereich
 
-1. **Was ist `OutOfMemoryException`?** 
-   Ein Fehler, der auftritt, wenn einem Programm beim Laden oder Verarbeiten von Daten der verfügbare Systemspeicher ausgeht.
+**Was ist `OutOfMemoryException`?**  
+Ein Fehler, der auftritt, wenn einem Programm beim Laden oder Verarbeiten von Daten der verfügbare Systemspeicher ausgeht.
 
-2. **Wie hilft Aspose.Cells bei diesem Problem?**
-   Durch die Konfiguration der Speichereinstellungen wird die Speichernutzung bei Dateivorgängen optimiert.
+**Wie hilft Aspose.Cells bei diesem Problem?**  
+Durch die Konfiguration der Speichereinstellungen wird die Speichernutzung bei Dateivorgängen optimiert.
 
-3. **Kann ich Aspose.Cells kostenlos nutzen?**
-   Ja, eine kostenlose Testversion ist verfügbar [Hier](https://releases.aspose.com/cells/net/).
+**Kann ich Aspose.Cells kostenlos nutzen?**  
+Ja, eine kostenlose Testversion ist verfügbar [Hier](https://releases.aspose.com/cells/net/).
 
-4. **Was soll ich tun, wenn nach der Einstellung immer noch Speicherprobleme auftreten? `MemoryPreference`?**
-   Überprüfen Sie die RAM-Verfügbarkeit Ihres Systems und ziehen Sie in Erwägung, die Daten in kleineren Blöcken zu verarbeiten.
+**Was soll ich tun, wenn nach der Einstellung immer noch Speicherprobleme auftreten? `MemoryPreference`?**  
+Überprüfen Sie die RAM-Verfügbarkeit Ihres Systems und ziehen Sie in Erwägung, die Daten in kleineren Blöcken zu verarbeiten.
 
-5. **Wo erhalte ich Support für Aspose.Cells?**
-   Treten Sie der [Aspose Forum](https://forum.aspose.com/c/cells/9) um Fragen zu stellen und Erkenntnisse mit anderen Benutzern auszutauschen.
+**Wo erhalte ich Support für Aspose.Cells?**  
+Treten Sie der [Aspose Forum](https://forum.aspose.com/c/cells/9) um Fragen zu stellen und Erkenntnisse mit anderen Benutzern auszutauschen.
 
 ## Ressourcen
 - **Dokumentation**: Entdecken Sie Anleitungen unter [Aspose-Dokumentation](https://reference.aspose.com/cells/net/)

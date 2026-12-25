@@ -208,20 +208,20 @@ Tworzenie skoroszytów programu Excel z wykresami kołowymi przy użyciu Aspose.
 
 ## Sekcja FAQ
 
-1. **Jak zainstalować Aspose.Cells dla .NET?**
-   - Użyj interfejsu wiersza poleceń .NET CLI lub Menedżera pakietów zgodnie z opisem w sekcji dotyczącej konfiguracji.
+**Jak zainstalować Aspose.Cells dla .NET?**  
+Użyj interfejsu wiersza poleceń .NET CLI lub Menedżera pakietów zgodnie z opisem w sekcji dotyczącej konfiguracji.
 
-2. **Czy mogę używać Aspose.Cells za darmo?**
-   - Dostępna jest bezpłatna wersja próbna, jednak w celu korzystania z rozszerzonych funkcji i użytku komercyjnego wymagana jest licencja.
+**Czy mogę używać Aspose.Cells za darmo?**  
+Dostępna jest bezpłatna wersja próbna, jednak w celu korzystania z rozszerzonych funkcji i użytku komercyjnego wymagana jest licencja.
 
-3. **Jakie typy wykresów mogę utworzyć za pomocą Aspose.Cells?**
-   - Oprócz wykresów kołowych można także tworzyć wykresy słupkowe, liniowe, punktowe, warstwowe i inne przy użyciu Aspose.Cells.
+**Jakie typy wykresów mogę utworzyć za pomocą Aspose.Cells?**  
+Oprócz wykresów kołowych można także tworzyć wykresy słupkowe, liniowe, punktowe, warstwowe i inne przy użyciu Aspose.Cells.
 
-4. **Jak obsługiwać duże zbiory danych w programie Excel za pomocą Aspose.Cells?**
-   - Wykorzystaj wydajne funkcje biblioteki do przetwarzania danych, aby skutecznie zarządzać dużymi zbiorami danych i je przetwarzać.
+**Jak obsługiwać duże zbiory danych w programie Excel za pomocą Aspose.Cells?**  
+Wykorzystaj wydajne funkcje biblioteki do przetwarzania danych, aby skutecznie zarządzać dużymi zbiorami danych i je przetwarzać.
 
-5. **Czy Aspose.Cells jest kompatybilny ze wszystkimi wersjami .NET?**
-   - Tak, jest kompatybilny z szeroką gamą wersji .NET Framework i .NET Core.
+**Czy Aspose.Cells jest kompatybilny ze wszystkimi wersjami .NET?**  
+Tak, jest kompatybilny z szeroką gamą wersji .NET Framework i .NET Core.
 
 ## Rekomendacje słów kluczowych
 - „Aspose.Cells dla .NET”

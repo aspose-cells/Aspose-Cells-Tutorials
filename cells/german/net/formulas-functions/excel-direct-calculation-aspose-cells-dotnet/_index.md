@@ -110,16 +110,21 @@ Sie haben nun gelernt, wie Sie mit Aspose.Cells für .NET direkte Berechnungsfor
 **Nächste Schritte**: Entdecken Sie weitere Funktionen von Aspose.Cells wie Datenimport/-export oder Diagrammerstellung, um Ihre Anwendungen weiter zu verbessern.
 
 ## FAQ-Bereich
-1. **Was ist Aspose.Cells für .NET?**
-   - Es handelt sich um eine vielseitige Bibliothek, die es Entwicklern ermöglicht, programmgesteuert in .NET-Umgebungen mit Excel-Dateien zu arbeiten.
-2. **Kann ich Aspose.Cells verwenden, ohne eine Lizenz zu erwerben?**
-   - Ja, Sie können mit einer kostenlosen Testversion beginnen, um die Funktionen kennenzulernen.
-3. **Wie verarbeite ich große Datensätze effizient mit Aspose.Cells?**
-   - Nutzen Sie Speicherverwaltungspraktiken und optimieren Sie Ihre Formeln für die Leistung.
-4. **Ist es möglich, Aspose.Cells in andere Systeme zu integrieren?**
-   - Absolut, Aspose.Cells unterstützt verschiedene Integrationen und verbessert seine Funktionalität in unterschiedlichen Anwendungen.
-5. **Was soll ich tun, wenn meine Formel nicht richtig berechnet wird?**
-   - Überprüfen Sie die Zellreferenzen noch einmal und stellen Sie sicher, dass sie innerhalb des Datenbereichs Ihres Arbeitsblatts liegen.
+
+**Was ist Aspose.Cells für .NET?**  
+Es handelt sich um eine vielseitige Bibliothek, die es Entwicklern ermöglicht, programmgesteuert in .NET-Umgebungen mit Excel-Dateien zu arbeiten.
+
+**Kann ich Aspose.Cells verwenden, ohne eine Lizenz zu erwerben?**  
+Ja, Sie können mit einer kostenlosen Testversion beginnen, um die Funktionen kennenzulernen.
+
+**Wie verarbeite ich große Datensätze effizient mit Aspose.Cells?**  
+Nutzen Sie Speicherverwaltungspraktiken und optimieren Sie Ihre Formeln für die Leistung.
+
+**Ist es möglich, Aspose.Cells in andere Systeme zu integrieren?**  
+Absolut, Aspose.Cells unterstützt verschiedene Integrationen und verbessert seine Funktionalität in unterschiedlichen Anwendungen.
+
+**Was soll ich tun, wenn meine Formel nicht richtig berechnet wird?**  
+Überprüfen Sie die Zellreferenzen noch einmal und stellen Sie sicher, dass sie innerhalb des Datenbereichs Ihres Arbeitsblatts liegen.
 
 ## Ressourcen
 Weitere Informationen und Ressourcen finden Sie unter:

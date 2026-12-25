@@ -149,20 +149,20 @@ En maîtrisant la création de classeurs et la fusion de gammes avec **Aspose.Ce
 
 ## Section FAQ
 
-1. **Comment installer Aspose.Cells pour .NET ?**  
-   Utilisez NuGet CLI ou la console du gestionnaire de packages comme indiqué ci-dessus.
+**Comment installer Aspose.Cells pour .NET ?**  
+Utilisez NuGet CLI ou la console du gestionnaire de packages comme indiqué ci-dessus.
 
-2. **Puis-je fusionner plusieurs plages à la fois ?**  
-   Oui, en créant des `Range` objets pour chaque section que vous souhaitez fusionner.
+**Puis-je fusionner plusieurs plages à la fois ?**  
+Oui, en créant des `Range` objets pour chaque section que vous souhaitez fusionner.
 
-3. **Que se passe-t-il si le répertoire spécifié n'existe pas ?**  
-   L'opération de sauvegarde échouera ; assurez-vous que le chemin de votre répertoire est correct et accessible.
+**Que se passe-t-il si le répertoire spécifié n'existe pas ?**  
+L'opération de sauvegarde échouera ; assurez-vous que le chemin de votre répertoire est correct et accessible.
 
-4. **Existe-t-il une limite au nombre de cellules que je peux fusionner ?**  
-   Aspose.Cells prend en charge de grandes plages, mais les performances peuvent varier en fonction des ressources système.
+**Existe-t-il une limite au nombre de cellules que je peux fusionner ?**  
+Aspose.Cells prend en charge de grandes plages, mais les performances peuvent varier en fonction des ressources système.
 
-5. **Comment appliquer une mise en forme aux cellules fusionnées ?**  
-   Utiliser `Style` objets disponibles dans Aspose.Cells pour personnalisation après fusion.
+**Comment appliquer une mise en forme aux cellules fusionnées ?**  
+Utiliser `Style` objets disponibles dans Aspose.Cells pour personnalisation après fusion.
 
 ## Ressources
 

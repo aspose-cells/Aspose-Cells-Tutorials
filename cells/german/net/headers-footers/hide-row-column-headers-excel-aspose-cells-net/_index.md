@@ -122,16 +122,21 @@ Sie sollten nun ein solides Verständnis dafür haben, wie Sie Zeilen- und Spalt
 Um Aspose.Cells weiter zu erkunden, sollten Sie sich auch mit anderen Funktionen wie Datenvalidierung und Diagrammbearbeitung befassen. Weitere Experimente helfen Ihnen, das volle Potenzial dieses Tools in Ihren Projekten auszuschöpfen.
 
 ## FAQ-Bereich
-1. **Was ist Aspose.Cells .NET?**
-   - Eine Bibliothek zur programmgesteuerten Verwaltung von Excel-Dateien, die eine breite Palette an Funktionen bietet, darunter das Erstellen, Bearbeiten und Formatieren von Dateien.
-2. **Wie installiere ich Aspose.Cells für mein Projekt?**
-   - Verwenden Sie den NuGet-Paket-Manager mit `Install-Package Aspose.Cells` oder über die .NET CLI.
-3. **Kann ich Aspose.Cells verwenden, ohne eine Lizenz zu erwerben?**
-   - Ja, Sie können es mit der Testversion kostenlos und mit Einschränkungen ausprobieren.
-4. **Welche Dateiformate unterstützt Aspose.Cells?**
-   - Es unterstützt verschiedene Excel-Formate, einschließlich XLS und XLSX.
-5. **Wie verwalte ich große Dateien effizient in Aspose.Cells?**
-   - Optimieren Sie die Leistung, indem Sie die Ressourcennutzung minimieren und die effizienten Datenverarbeitungsmethoden der Bibliothek nutzen.
+
+**Was ist Aspose.Cells .NET?**  
+Eine Bibliothek zur programmgesteuerten Verwaltung von Excel-Dateien, die eine breite Palette an Funktionen bietet, darunter das Erstellen, Bearbeiten und Formatieren von Dateien.
+
+**Wie installiere ich Aspose.Cells für mein Projekt?**  
+Verwenden Sie den NuGet-Paket-Manager mit `Install-Package Aspose.Cells` oder über die .NET CLI.
+
+**Kann ich Aspose.Cells verwenden, ohne eine Lizenz zu erwerben?**  
+Ja, Sie können es mit der Testversion kostenlos und mit Einschränkungen ausprobieren.
+
+**Welche Dateiformate unterstützt Aspose.Cells?**  
+Es unterstützt verschiedene Excel-Formate, einschließlich XLS und XLSX.
+
+**Wie verwalte ich große Dateien effizient in Aspose.Cells?**  
+Optimieren Sie die Leistung, indem Sie die Ressourcennutzung minimieren und die effizienten Datenverarbeitungsmethoden der Bibliothek nutzen.
 
 ## Ressourcen
 - [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/)

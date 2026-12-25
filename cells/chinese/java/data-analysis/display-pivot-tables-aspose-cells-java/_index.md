@@ -155,20 +155,20 @@ workbook.save("YOUR_OUTPUT_DIRECTORY/TabularForm.xlsx");
 
 ## 常见问题解答部分
 
-1. **如何安装 Aspose.Cells for Java？**
-   - 使用 Maven 或 Gradle 添加依赖项并确保您的环境设置正确。
+**如何安装 Aspose.Cells for Java？**  
+使用 Maven 或 Gradle 添加依赖项并确保您的环境设置正确。
 
-2. **我可以在没有许可证的情况下使用 Aspose.Cells 吗？**
-   - 是的，但有限制。您可以考虑申请临时许可证以获得完全访问权限。
+**我可以在没有许可证的情况下使用 Aspose.Cells 吗？**  
+是的，但有限制。您可以考虑申请临时许可证以获得完全访问权限。
 
-3. **使用 Aspose.Cells Java 可以以什么形式显示数据透视表？**
-   - 支持紧凑、大纲和表格形式。
+**使用 Aspose.Cells Java 可以以什么形式显示数据透视表？**  
+支持紧凑、大纲和表格形式。
 
-4. **如何解决 Aspose.Cells 的常见问题？**
-   - 检查 [支持论坛](https://forum.aspose.com/c/cells/9) 寻找常见问题的解决方案。
+**如何解决 Aspose.Cells 的常见问题？**  
+检查 [支持论坛](https://forum.aspose.com/c/cells/9) 寻找常见问题的解决方案。
 
-5. **Aspose.Cells Java 适合大型数据集吗？**
-   - 是的，但请确保您的系统有足够的资源并遵循最佳实践以获得最佳性能。
+**Aspose.Cells Java 适合大型数据集吗？**  
+是的，但请确保您的系统有足够的资源并遵循最佳实践以获得最佳性能。
 
 ## 资源
 - **文档：** [Aspose.Cells for Java文档](https://reference.aspose.com/cells/java/)

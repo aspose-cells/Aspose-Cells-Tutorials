@@ -129,20 +129,20 @@ Készen állsz adatelemzési képességeid fejlesztésére? Alkalmazd a megoldá
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells .NET-hez?**
-   - Ez egy olyan könyvtár, amely lehetővé teszi a fejlesztők számára, hogy programozottan dolgozzanak Excel-fájlokkal.
+**Mi az Aspose.Cells .NET-hez?**  
+Ez egy olyan könyvtár, amely lehetővé teszi a fejlesztők számára, hogy programozottan dolgozzanak Excel-fájlokkal.
 
-2. **Hogyan kezelhetek nagy adathalmazokat hatékonyan az Aspose.Cells segítségével?**
-   - Optimalizálja az adatfeldolgozást és kövesse a memóriakezelés legjobb gyakorlatait.
+**Hogyan kezelhetek nagy adathalmazokat hatékonyan az Aspose.Cells segítségével?**  
+Optimalizálja az adatfeldolgozást és kövesse a memóriakezelés legjobb gyakorlatait.
 
-3. **Testreszabhatok a pivot táblázatokban nem csak null karakterláncokat?**
-   - Igen, fedezzen fel különféle ingatlanokat, például `DisplayNullString` további testreszabáshoz.
+**Testreszabhatok a pivot táblázatokban nem csak null karakterláncokat?**  
+Igen, fedezzen fel különféle ingatlanokat, például `DisplayNullString` további testreszabáshoz.
 
-4. **Szükséges licenc az Aspose.Cells használatához?**
-   - Ingyenes próbaverzió érhető el, azonban a próbaidőszakon túli folyamatos használathoz licenc szükséges.
+**Szükséges licenc az Aspose.Cells használatához?**  
+Ingyenes próbaverzió érhető el, azonban a próbaidőszakon túli folyamatos használathoz licenc szükséges.
 
-5. **Hol találok további forrásokat az Aspose.Cells .NET-hez való használatáról?**
-   - Látogassa meg a [dokumentáció](https://reference.aspose.com/cells/net/) és fedezze fel az útmutatóban található további linkeket.
+**Hol találok további forrásokat az Aspose.Cells .NET-hez való használatáról?**  
+Látogassa meg a [dokumentáció](https://reference.aspose.com/cells/net/) és fedezze fel az útmutatóban található további linkeket.
 
 ## Erőforrás
 

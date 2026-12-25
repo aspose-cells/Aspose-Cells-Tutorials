@@ -133,20 +133,20 @@ workbook.Save(OutputDir + "outputLoadTemplateWithoutCharts.pdf", SaveFormat.Pdf)
 
 ## 常见问题解答部分
 
-1. **什么是 LoadDataFilterOptions？**
-   - 它是一个枚举，允许您指定应加载工作簿的哪些部分，例如工作表或图表。
-   
-2. **我可以使用 Aspose.Cells 从数据库加载工作簿吗？**
-   - 是的，将数据提取到内存后，您可以使用 Aspose.Cells 进行类似的处理。
+**什么是 LoadDataFilterOptions？**  
+它是一个枚举，允许您指定应加载工作簿的哪些部分，例如工作表或图表。
 
-3. **如何使用 Aspose.Cells 高效处理大型 Excel 文件？**
-   - 利用 `LoadFilter` 排除不必要元素的选项，并考虑将大文件分解为较小的文件（如果可能）。
+**我可以使用 Aspose.Cells 从数据库加载工作簿吗？**  
+是的，将数据提取到内存后，您可以使用 Aspose.Cells 进行类似的处理。
 
-4. **我可以使用 Aspose.Cells 将工作簿保存为哪些格式？**
-   - 除了 PDF，您还可以将工作簿保存为各种格式，包括 Excel、CSV、HTML 等。
+**如何使用 Aspose.Cells 高效处理大型 Excel 文件？**  
+利用 `LoadFilter` 排除不必要元素的选项，并考虑将大文件分解为较小的文件（如果可能）。
 
-5. **是否支持使用 Aspose.Cells 进行图表操作？**
-   - 虽然本教程重点介绍排除图表，但 Aspose.Cells 提供了在需要时操作图表数据的广泛功能。
+**我可以使用 Aspose.Cells 将工作簿保存为哪些格式？**  
+除了 PDF，您还可以将工作簿保存为各种格式，包括 Excel、CSV、HTML 等。
+
+**是否支持使用 Aspose.Cells 进行图表操作？**  
+虽然本教程重点介绍排除图表，但 Aspose.Cells 提供了在需要时操作图表数据的广泛功能。
 
 ## 资源
 

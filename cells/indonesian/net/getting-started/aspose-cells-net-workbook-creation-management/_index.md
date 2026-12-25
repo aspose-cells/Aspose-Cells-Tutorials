@@ -166,16 +166,20 @@ Langkah selanjutnya dapat mencakup penjelajahan fitur-fitur lanjutan seperti pen
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells?**
-   - Pustaka .NET untuk mengelola berkas Excel tanpa perlu menginstal Microsoft Office.
-2. **Bagaimana cara menangani kumpulan data besar di Aspose.Cells?**
-   - Memanfaatkan fitur streaming dan pemrosesan potongan yang tersedia dalam perpustakaan.
-3. **Bisakah saya mengedit buku kerja Excel yang ada dengan Aspose.Cells?**
-   - Ya, Anda dapat memuat dan memodifikasi aspek apa pun dari buku kerja yang ada secara terprogram.
-4. **Apakah ada dukungan untuk format file Excel yang berbeda?**
-   - Tentu saja! Aspose.Cells mendukung berbagai format termasuk `.xls`, `.xlsx`, és még sok más.
-5. **Di mana saya dapat menemukan dokumentasi lanjutan tentang Aspose.Cells?**
-   - Referensi dan panduan API terperinci tersedia [itt](https://reference.aspose.com/cells/net/).
+**Mi az Aspose.Cells?**  
+Pustaka .NET untuk mengelola berkas Excel tanpa perlu menginstal Microsoft Office.
+
+**Bagaimana cara menangani kumpulan data besar di Aspose.Cells?**  
+Memanfaatkan fitur streaming dan pemrosesan potongan yang tersedia dalam perpustakaan.
+
+**Bisakah saya mengedit buku kerja Excel yang ada dengan Aspose.Cells?**  
+Ya, Anda dapat memuat dan memodifikasi aspek apa pun dari buku kerja yang ada secara terprogram.
+
+**Apakah ada dukungan untuk format file Excel yang berbeda?**  
+Tentu saja! Aspose.Cells mendukung berbagai format termasuk `.xls`, `.xlsx`, és még sok más.
+
+**Di mana saya dapat menemukan dokumentasi lanjutan tentang Aspose.Cells?**  
+Referensi dan panduan API terperinci tersedia [itt](https://reference.aspose.com/cells/net/).
 
 ## Erőforrás
 - **Dokumentáció**:Rincian lengkap dapat ditemukan di [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/).

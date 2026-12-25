@@ -172,20 +172,20 @@ Masz teraz narzędzia do automatyzacji manipulacji w programie Excel za pomocą 
 
 ## Sekcja FAQ
 
-1. **Jak zainstalować Aspose.Cells?**
-   - Użyj poleceń .NET CLI lub Menedżera pakietów podanych powyżej.
+**Jak zainstalować Aspose.Cells?**  
+Użyj poleceń .NET CLI lub Menedżera pakietów podanych powyżej.
 
-2. **Czy mogę używać Aspose.Cells bez licencji w celach komercyjnych?**
-   - Do użytku komercyjnego po zakończeniu bezpłatnego okresu próbnego wymagana jest tymczasowa licencja.
+**Czy mogę używać Aspose.Cells bez licencji w celach komercyjnych?**  
+Do użytku komercyjnego po zakończeniu bezpłatnego okresu próbnego wymagana jest tymczasowa licencja.
 
-3. **Jakie są najczęstsze problemy z ładowaniem skoroszytów?**
-   - Upewnij się, że ścieżki do plików są poprawne i dostępne ze środowiska Twojej aplikacji.
+**Jakie są najczęstsze problemy z ładowaniem skoroszytów?**  
+Upewnij się, że ścieżki do plików są poprawne i dostępne ze środowiska Twojej aplikacji.
 
-4. **Jak mogę zapisać wyniki formatowania warunkowego jako obrazy?**
-   - Użyj `ConditionalFormattingIcon` Klasa umożliwiająca wyodrębnianie i zapisywanie zestawów ikon.
+**Jak mogę zapisać wyniki formatowania warunkowego jako obrazy?**  
+Użyj `ConditionalFormattingIcon` Klasa umożliwiająca wyodrębnianie i zapisywanie zestawów ikon.
 
-5. **Gdzie mogę znaleźć bardziej zaawansowane funkcje Aspose.Cells?**
-   - Odkryj [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/) aby uzyskać szczegółowe wskazówki i przykłady.
+**Gdzie mogę znaleźć bardziej zaawansowane funkcje Aspose.Cells?**  
+Odkryj [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/) aby uzyskać szczegółowe wskazówki i przykłady.
 
 ## Zasoby
 

@@ -162,20 +162,20 @@ workbook.save(dataDir + "PageBreakPreview_out.xls");
 
 ## 常見問題部分（H2）
 
-1. **什麼是 Aspose.Cells for Java？**
-   - 它是一個強大的程式庫，可讓您使用 Java 以程式設計方式建立、修改和轉換 Excel 檔案。
-   
-2. **如何使用 Aspose.Cells 高效處理大型 Excel 檔案？**
-   - 使用流程功能分塊處理數據，而不是將整個工作簿載入記憶體。
+**什麼是 Aspose.Cells for Java？**  
+它是一個強大的程式庫，可讓您使用 Java 以程式設計方式建立、修改和轉換 Excel 檔案。
 
-3. **我可以將 Aspose.Cells 用於商業用途嗎？**
-   - 是的，但如果您打算在試用期之後使用它，則需要有效的許可證。
+**如何使用 Aspose.Cells 高效處理大型 Excel 檔案？**  
+使用流程功能分塊處理數據，而不是將整個工作簿載入記憶體。
 
-4. **如果我遇到 Aspose.Cells 問題，可以獲得支援嗎？**
-   - 您可以透過以下方式獲得支持 [Aspose 論壇](https://forum。aspose.com/c/cells/9).
+**我可以將 Aspose.Cells 用於商業用途嗎？**  
+是的，但如果您打算在試用期之後使用它，則需要有效的許可證。
 
-5. **Aspose.Cells 支援哪些檔案格式？**
-   - 它支援多種與 Excel 相關的格式，包括 .xls、.xlsx 等。
+**如果我遇到 Aspose.Cells 問題，可以獲得支援嗎？**  
+您可以透過以下方式獲得支持 [Aspose 論壇](https://forum。aspose.com/c/cells/9).
+
+**Aspose.Cells 支援哪些檔案格式？**  
+它支援多種與 Excel 相關的格式，包括 .xls、.xlsx 等。
 
 ## 資源
 

@@ -136,16 +136,20 @@ Artık Aspose.Cells for .NET kullanarak sorgu tablosu sonuçlarını nasıl alac
 
 ## SSS Bölümü
 
-1. **Aspose.Cells for .NET'i Linux'ta kullanabilir miyim?**
-   - Evet, .NET Core ile uyumludur ve bu sayede Linux'ta kullanılabilir.
-2. **Aspose.Cells'i çalıştırmak için sistem gereksinimleri nelerdir?**
-   - .NET Framework veya .NET Core ve Visual Studio'nun (veya herhangi bir C# IDE'nin) uyumlu bir sürümü.
-3. **Büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**
-   - Okuma/yazma işlemlerini optimize edin ve bellek yönetim tekniklerini göz önünde bulundurun.
-4. **Aspose.Cells kullanıcıları için bir topluluk veya destek forumu var mı?**
-   - Evet, ziyaret edin [Aspose'un forumları](https://forum.aspose.com/c/cells/9) Destek ve tartışmalar için.
-5. **Veri alma sürecini daha da özelleştirebilir miyim?**
-   - Kesinlikle! Çözümü ihtiyaçlarınıza göre uyarlamak için Aspose.Cells'in gelişmiş özelliklerini keşfedin.
+**Aspose.Cells for .NET'i Linux'ta kullanabilir miyim?**  
+Evet, .NET Core ile uyumludur ve bu sayede Linux'ta kullanılabilir.
+
+**Aspose.Cells'i çalıştırmak için sistem gereksinimleri nelerdir?**  
+.NET Framework veya .NET Core ve Visual Studio'nun (veya herhangi bir C# IDE'nin) uyumlu bir sürümü.
+
+**Büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**  
+Okuma/yazma işlemlerini optimize edin ve bellek yönetim tekniklerini göz önünde bulundurun.
+
+**Aspose.Cells kullanıcıları için bir topluluk veya destek forumu var mı?**  
+Evet, ziyaret edin [Aspose'un forumları](https://forum.aspose.com/c/cells/9) Destek ve tartışmalar için.
+
+**Veri alma sürecini daha da özelleştirebilir miyim?**  
+Kesinlikle! Çözümü ihtiyaçlarınıza göre uyarlamak için Aspose.Cells'in gelişmiş özelliklerini keşfedin.
 
 ## Kaynaklar
 - **Belgeleme**: Kapsamlı rehberler [Aspose Belgeleri](https://reference.aspose.com/cells/net/)

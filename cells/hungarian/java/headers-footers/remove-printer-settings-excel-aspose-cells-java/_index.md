@@ -129,15 +129,20 @@ További kutatás céljából érdemes lehet kipróbálni az Aspose.Cells más f
 **Következő lépések**Próbáld meg megvalósítani ezeket a lépéseket egy projektben, hogy lásd, hogyan növelik a hatékonyságot!
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells legújabb verziója Java-hoz?**
+
+**Mi az Aspose.Cells legújabb verziója Java-hoz?**  
 Jelen írás pillanatában a legújabb stabil kiadás a 25.3-as verzió. Mindig ellenőrizd [Aspose letöltései](https://releases.aspose.com/cells/java/) frissítésekért.
-2. **Eltávolíthatom a nyomtatóbeállításokat licenc nélkül?**
+
+**Eltávolíthatom a nyomtatóbeállításokat licenc nélkül?**  
 Igen, használhatod az ingyenes próbaverziót az alkalmazásod tesztelésére és fejlesztésére, de korlátozásokkal.
-3. **Hogyan kezeljem a munkafüzetek betöltésekor fellépő hibákat?**
+
+**Hogyan kezeljem a munkafüzetek betöltésekor fellépő hibákat?**  
 Használj try-catch blokkokat a munkafüzet inicializálási kódja körül a kivételek szabályos kezeléséhez.
-4. **Milyen gyakori problémák merülnek fel a nyomtatóbeállítások eltávolításakor?**
+
+**Milyen gyakori problémák merülnek fel a nyomtatóbeállítások eltávolításakor?**  
 A módosítások megkísérlése előtt győződjön meg arról, hogy a munkalapokon definiált oldalbeállítások vannak.
-5. **Használható az Aspose.Cells más fájlformátumokhoz?**
+
+**Használható az Aspose.Cells más fájlformátumokhoz?**  
 Abszolút! Különböző formátumokat támogat, beleértve az XLS-t, XLSX-et, CSV-t és egyebeket.
 
 ## Erőforrás

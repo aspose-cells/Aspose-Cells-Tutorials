@@ -129,16 +129,21 @@ En suivant ce guide, vous avez appris à désactiver efficacement les scripts de
 Découvrez davantage de fonctionnalités d'Aspose.Cells en consultant le [documentation officielle](https://reference.aspose.com/cells/java/) ou expérimenter différentes manipulations de classeur.
 
 ## Section FAQ
-1. **Que sont les scripts de trame ?**
-   - Les scripts de cadre sont des segments de code JavaScript intégrés dans des fichiers HTML qui peuvent exécuter diverses fonctions lorsqu'ils sont chargés dans un navigateur.
-2. **Puis-je toujours manipuler les classeurs après avoir désactivé les exportations de scripts ?**
-   - Oui, la manipulation du classeur est indépendante des paramètres d’exportation du script.
-3. **Dois-je acheter Aspose.Cells pour toutes les fonctionnalités ?**
-   - Bien que de nombreuses fonctionnalités soient disponibles en mode d’essai, certaines fonctionnalités avancées nécessitent une licence.
-4. **Aspose.Cells est-il adapté aux grands ensembles de données ?**
-   - Absolument. Il gère efficacement les classeurs volumineux grâce à des pratiques de gestion des ressources appropriées.
-5. **Où puis-je obtenir de l’aide si je rencontre des problèmes ?**
-   - Visitez le [Forum Aspose](https://forum.aspose.com/c/cells/9) pour le soutien communautaire et professionnel.
+
+**Que sont les scripts de trame ?**  
+Les scripts de cadre sont des segments de code JavaScript intégrés dans des fichiers HTML qui peuvent exécuter diverses fonctions lorsqu'ils sont chargés dans un navigateur.
+
+**Puis-je toujours manipuler les classeurs après avoir désactivé les exportations de scripts ?**  
+Oui, la manipulation du classeur est indépendante des paramètres d’exportation du script.
+
+**Dois-je acheter Aspose.Cells pour toutes les fonctionnalités ?**  
+Bien que de nombreuses fonctionnalités soient disponibles en mode d’essai, certaines fonctionnalités avancées nécessitent une licence.
+
+**Aspose.Cells est-il adapté aux grands ensembles de données ?**  
+Absolument. Il gère efficacement les classeurs volumineux grâce à des pratiques de gestion des ressources appropriées.
+
+**Où puis-je obtenir de l’aide si je rencontre des problèmes ?**  
+Visitez le [Forum Aspose](https://forum.aspose.com/c/cells/9) pour le soutien communautaire et professionnel.
 
 ## Ressources
 - **Documentation**: [Référence Java Aspose.Cells](https://reference.aspose.com/cells/java/)

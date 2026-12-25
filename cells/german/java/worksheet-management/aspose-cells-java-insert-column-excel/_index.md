@@ -147,20 +147,21 @@ Experimentieren Sie weiter, indem Sie andere Funktionen von Aspose.Cells erkunde
 **Handlungsaufforderung**: Versuchen Sie, diese Lösung in Ihren Projekten zu implementieren und entdecken Sie das volle Potenzial von Aspose.Cells!
 
 ## FAQ-Bereich (H2)
-1. **Wie verarbeite ich große Excel-Dateien mit Aspose.Cells?**
-   - Verwenden Sie Streaming-APIs und passen Sie die JVM-Einstellungen für eine bessere Speicherverwaltung an.
-   
-2. **Kann ich Aspose.Cells ohne Lizenz verwenden?**
-   - Ja, die Ausgabe enthält jedoch Evaluierungswasserzeichen. Erwägen Sie den Erwerb einer temporären oder kostenpflichtigen Lizenz.
 
-3. **Was ist der Unterschied zwischen Maven- und Gradle-Setups für Aspose.Cells?**
-   - Beide verwalten Abhängigkeiten. Wählen Sie basierend auf der Build-System-Präferenz Ihres Projekts.
+**Wie verarbeite ich große Excel-Dateien mit Aspose.Cells?**  
+Verwenden Sie Streaming-APIs und passen Sie die JVM-Einstellungen für eine bessere Speicherverwaltung an.
 
-4. **Wie passe ich die Logik zum Einfügen von Spalten an?**
-   - Nutzen Sie andere Methoden in `Cells` Klasse, um Arbeitsmappenstrukturen nach Bedarf zu bearbeiten.
+**Kann ich Aspose.Cells ohne Lizenz verwenden?**  
+Ja, die Ausgabe enthält jedoch Evaluierungswasserzeichen. Erwägen Sie den Erwerb einer temporären oder kostenpflichtigen Lizenz.
 
-5. **Gibt es Einschränkungen beim Einfügen von Spalten mit Aspose.Cells?**
-   - Stellen Sie sicher, dass Zellenwerte und Formeln nach dem Einfügen richtig angepasst werden, um Dateninkonsistenzen zu vermeiden.
+**Was ist der Unterschied zwischen Maven- und Gradle-Setups für Aspose.Cells?**  
+Beide verwalten Abhängigkeiten. Wählen Sie basierend auf der Build-System-Präferenz Ihres Projekts.
+
+**Wie passe ich die Logik zum Einfügen von Spalten an?**  
+Nutzen Sie andere Methoden in `Cells` Klasse, um Arbeitsmappenstrukturen nach Bedarf zu bearbeiten.
+
+**Gibt es Einschränkungen beim Einfügen von Spalten mit Aspose.Cells?**  
+Stellen Sie sicher, dass Zellenwerte und Formeln nach dem Einfügen richtig angepasst werden, um Dateninkonsistenzen zu vermeiden.
 
 ## Ressourcen
 - [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/java/)

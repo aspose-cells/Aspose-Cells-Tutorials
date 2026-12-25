@@ -123,16 +123,21 @@ Du har nu lärt dig hur du laddar en ODS-fil till ett .NET-program med hjälp av
 För att utforska funktionerna i Aspose.Cells ytterligare, överväg att dyka in i deras [dokumentation](https://reference.aspose.com/cells/net/) eller experimentera med mer avancerade funktioner som finns i deras bibliotek.
 
 ## FAQ-sektion
-1. **Hur hanterar jag stora datamängder med Aspose.Cells?**
-   - Använd massåtgärder och hantera resurser noggrant för att optimera prestandan.
-2. **Kan jag använda Aspose.Cells gratis?**
-   - Ja, en gratis provperiod är tillgänglig, men du kan behöva en licens för längre tids användning.
-3. **Vilka filformat stöds av Aspose.Cells?**
-   - Den stöder olika format inklusive XLSX, ODS och CSV.
-4. **Hur hanterar jag licensproblem med Aspose.Cells?**
-   - Följ stegen för att skaffa en tillfällig eller fullständig licens från deras webbplats.
-5. **Var kan jag hitta stöd om jag stöter på problem?**
-   - Besök [Aspose supportforum](https://forum.aspose.com/c/cells/9) för hjälp.
+
+**Hur hanterar jag stora datamängder med Aspose.Cells?**  
+Använd massåtgärder och hantera resurser noggrant för att optimera prestandan.
+
+**Kan jag använda Aspose.Cells gratis?**  
+Ja, en gratis provperiod är tillgänglig, men du kan behöva en licens för längre tids användning.
+
+**Vilka filformat stöds av Aspose.Cells?**  
+Den stöder olika format inklusive XLSX, ODS och CSV.
+
+**Hur hanterar jag licensproblem med Aspose.Cells?**  
+Följ stegen för att skaffa en tillfällig eller fullständig licens från deras webbplats.
+
+**Var kan jag hitta stöd om jag stöter på problem?**  
+Besök [Aspose supportforum](https://forum.aspose.com/c/cells/9) för hjälp.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/cells/net/)

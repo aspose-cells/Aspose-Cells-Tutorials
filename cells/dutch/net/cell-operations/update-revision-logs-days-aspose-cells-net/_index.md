@@ -141,20 +141,20 @@ Door deze handleiding te volgen, hebt u geleerd hoe u revisielogboeken in gedeel
 
 ## FAQ-sectie
 
-1. **Wat moet ik doen als er fouten optreden bij het opslaan van een werkmap?**
-   - Zorg ervoor dat alle paden correct zijn ingesteld en dat de machtigingen het schrijven naar bestanden toestaan.
+**Wat moet ik doen als er fouten optreden bij het opslaan van een werkmap?**  
+Zorg ervoor dat alle paden correct zijn ingesteld en dat de machtigingen het schrijven naar bestanden toestaan.
 
-2. **Hoe kan ik het aantal dagen dynamisch aanpassen?**
-   - Bewerken `DaysPreservingHistory` op basis van gebruikersinvoer of vooraf gedefinieerde voorwaarden.
+**Hoe kan ik het aantal dagen dynamisch aanpassen?**  
+Bewerken `DaysPreservingHistory` op basis van gebruikersinvoer of vooraf gedefinieerde voorwaarden.
 
-3. **Is het mogelijk om revisie-logs volledig uit te schakelen?**
-   - Ja, door in te stellen `DaysPreservingHistory` Als u de waarde 0 instelt, schakelt u het bewaren van logboeken effectief uit.
+**Is het mogelijk om revisie-logs volledig uit te schakelen?**  
+Ja, door in te stellen `DaysPreservingHistory` Als u de waarde 0 instelt, schakelt u het bewaren van logboeken effectief uit.
 
-4. **Kan ik deze functionaliteit toepassen in batchprocessen?**
-   - Absoluut! Dit kan worden geïntegreerd in scripts voor de verwerking van meerdere werkmappen.
+**Kan ik deze functionaliteit toepassen in batchprocessen?**  
+Absoluut! Dit kan worden geïntegreerd in scripts voor de verwerking van meerdere werkmappen.
 
-5. **Hoe kan ik grote Excel-bestanden efficiënt verwerken?**
-   - Maak gebruik van de functies van Aspose.Cells die zijn ontworpen voor prestatie-optimalisatie met uitgebreide datasets.
+**Hoe kan ik grote Excel-bestanden efficiënt verwerken?**  
+Maak gebruik van de functies van Aspose.Cells die zijn ontworpen voor prestatie-optimalisatie met uitgebreide datasets.
 
 ## Bronnen
 

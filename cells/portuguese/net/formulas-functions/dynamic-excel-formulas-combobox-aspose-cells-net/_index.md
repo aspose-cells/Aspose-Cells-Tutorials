@@ -146,16 +146,21 @@ Otimize o desempenho ao usar Aspose.Cells no .NET:
 Você aprendeu a criar intervalos nomeados, adicionar ComboBoxes vinculados a esses intervalos, preencher células com dados, criar fórmulas dinâmicas e configurar gráficos usando o Aspose.Cells para .NET. Esses recursos aumentam a interatividade e a eficiência dos seus relatórios do Excel. Explore funcionalidades adicionais, como formatação condicional ou tabelas dinâmicas, para enriquecer ainda mais seus aplicativos.
 
 ## Seção de perguntas frequentes
-1. **O que é Aspose.Cells para .NET?** 
-   Uma biblioteca que permite aos desenvolvedores criar, modificar e gerenciar arquivos do Excel programaticamente.
-2. **Como instalo o Aspose.Cells para .NET?**
-   Use o .NET CLI ou o Gerenciador de Pacotes, conforme mostrado acima.
-3. **Posso usar o Aspose.Cells sem uma licença?**
-   Sim, mas com limitações. Obtenha uma licença temporária para funcionalidade completa.
-4. **que são fórmulas dinâmicas?**
-   Fórmulas que se ajustam automaticamente com base em entradas do usuário ou alterações de dados.
-5. **Como vincular uma ComboBox a um intervalo nomeado no Excel usando Aspose.Cells?**
-   Defina o `InputRange` propriedade do ComboBox ao nome do seu intervalo, conforme demonstrado acima.
+
+**O que é Aspose.Cells para .NET?**  
+Uma biblioteca que permite aos desenvolvedores criar, modificar e gerenciar arquivos do Excel programaticamente.
+
+**Como instalo o Aspose.Cells para .NET?**  
+Use o .NET CLI ou o Gerenciador de Pacotes, conforme mostrado acima.
+
+**Posso usar o Aspose.Cells sem uma licença?**  
+Sim, mas com limitações. Obtenha uma licença temporária para funcionalidade completa.
+
+**que são fórmulas dinâmicas?**  
+Fórmulas que se ajustam automaticamente com base em entradas do usuário ou alterações de dados.
+
+**Como vincular uma ComboBox a um intervalo nomeado no Excel usando Aspose.Cells?**  
+Defina o `InputRange` propriedade do ComboBox ao nome do seu intervalo, conforme demonstrado acima.
 
 ## Recursos
 - [Documentação do Aspose.Cells para .NET](https://reference.aspose.com/cells/net/)

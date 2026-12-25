@@ -182,16 +182,21 @@ Door Aspose.Cells voor Java te implementeren, kunt u HTML-spaties effectief behe
 Klaar om je Java-projecten naar een hoger niveau te tillen? Implementeer deze oplossingen vandaag nog en zie het verschil dat ze maken in je dataverwerking!
 
 ## FAQ-sectie
-1. **Waarvoor wordt Aspose.Cells voor Java gebruikt?**
-   - Het is een bibliotheek die is ontworpen voor het maken, wijzigen en converteren van Excel-bestanden in Java-toepassingen.
-2. **Hoe ga ik om met grote werkmappen met Aspose.Cells?**
-   - Optimaliseer het geheugengebruik door gegevens in kleinere stukken te verwerken of de JVM-heapgrootte te vergroten.
-3. **Kan ik Aspose.Cells gebruiken zonder een licentie aan te schaffen?**
-   - Ja, u kunt beginnen met de gratis proefperiode om de functionaliteiten te verkennen, maar voor commercieel gebruik op de lange termijn is een aankoop vereist.
-4. **Hoe verwijder ik overbodige spaties uit HTML met behulp van Java?**
-   - Gebruik `HtmlLoadOptions` en ingesteld `deleteRedundantSpaces(true)` bij het laden van uw HTML-inhoud in een Aspose.Cells-werkmap.
-5. **Heeft het automatisch aanpassen van kolommen invloed op de prestaties?**
-   - Automatisch aanpassen kan veel resources vergen bij grote datasets. Gebruik het daarom verstandig op basis van de omvang van uw data.
+
+**Waarvoor wordt Aspose.Cells voor Java gebruikt?**  
+Het is een bibliotheek die is ontworpen voor het maken, wijzigen en converteren van Excel-bestanden in Java-toepassingen.
+
+**Hoe ga ik om met grote werkmappen met Aspose.Cells?**  
+Optimaliseer het geheugengebruik door gegevens in kleinere stukken te verwerken of de JVM-heapgrootte te vergroten.
+
+**Kan ik Aspose.Cells gebruiken zonder een licentie aan te schaffen?**  
+Ja, u kunt beginnen met de gratis proefperiode om de functionaliteiten te verkennen, maar voor commercieel gebruik op de lange termijn is een aankoop vereist.
+
+**Hoe verwijder ik overbodige spaties uit HTML met behulp van Java?**  
+Gebruik `HtmlLoadOptions` en ingesteld `deleteRedundantSpaces(true)` bij het laden van uw HTML-inhoud in een Aspose.Cells-werkmap.
+
+**Heeft het automatisch aanpassen van kolommen invloed op de prestaties?**  
+Automatisch aanpassen kan veel resources vergen bij grote datasets. Gebruik het daarom verstandig op basis van de omvang van uw data.
 
 ## Bronnen
 - [Aspose.Cells Java-documentatie](https://reference.aspose.com/cells/java/)

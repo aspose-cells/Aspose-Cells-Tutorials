@@ -170,20 +170,20 @@ Kísérletezz az Aspose.Cells további funkcióival, hogy robusztus Excel-alapú
 
 ## GYIK szekció
 
-1. **Milyen előnyei vannak az Aspose.Cells Java-ban való használatának?**
-   - Automatizálja az Excel feladatokat, növeli a termelékenységet a manuális munka csökkentésével, és zökkenőmentesen integrálódik a Java alkalmazásokba.
+**Milyen előnyei vannak az Aspose.Cells Java-ban való használatának?**  
+Automatizálja az Excel feladatokat, növeli a termelékenységet a manuális munka csökkentésével, és zökkenőmentesen integrálódik a Java alkalmazásokba.
 
-2. **Használhatom az Aspose.Cells-t licenc nélkül?**
-   - Igen, ingyenes próbaverzióval kipróbálhatod a funkciókat, mielőtt teljes licencet vásárolnál.
+**Használhatom az Aspose.Cells-t licenc nélkül?**  
+Igen, ingyenes próbaverzióval kipróbálhatod a funkciókat, mielőtt teljes licencet vásárolnál.
 
-3. **Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells-ben?**
-   - Használjon streamelési API-kat a hatékony feldolgozáshoz és memóriakezeléshez.
+**Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells-ben?**  
+Használjon streamelési API-kat a hatékony feldolgozáshoz és memóriakezeléshez.
 
-4. **Lehetséges a felhőalapú tárhelyen tárolt Excel fájlok kezelése?**
-   - Igen, integrálja a felhőalapú tárolási megoldásokat az Aspose.Cells-szel az API-juk használatával a zökkenőmentes fájlkezelés érdekében.
+**Lehetséges a felhőalapú tárhelyen tárolt Excel fájlok kezelése?**  
+Igen, integrálja a felhőalapú tárolási megoldásokat az Aspose.Cells-szel az API-juk használatával a zökkenőmentes fájlkezelés érdekében.
 
-5. **Milyen típusú fájlformátumokat támogat az Aspose.Cells?**
-   - Számos Excel formátumot támogat, többek között az XLS, XLSX és CSV fájlokat.
+**Milyen típusú fájlformátumokat támogat az Aspose.Cells?**  
+Számos Excel formátumot támogat, többek között az XLS, XLSX és CSV fájlokat.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

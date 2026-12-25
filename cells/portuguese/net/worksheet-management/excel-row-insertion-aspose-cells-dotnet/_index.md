@@ -147,16 +147,20 @@ Seguindo este guia, você aprendeu a manipular arquivos do Excel com eficiência
 
 ## Seção de perguntas frequentes
 
-1. **Como lidar com arquivos muito grandes do Excel com o Aspose.Cells?**
-   - Use APIs de streaming para processamento com eficiência de memória de grandes conjuntos de dados.
-2. **O Aspose.Cells funciona com os formatos .xls e .xlsx?**
-   - Sim, ele suporta vários formatos de arquivo do Excel, incluindo .xls e .xlsx.
-3. **Existe algum custo para usar o Aspose.Cells em produção?**
-   - Uma licença comercial é necessária para uso em produção, mas um teste gratuito está disponível.
-4. **Posso manipular gráficos com Aspose.Cells?**
-   - Com certeza! A biblioteca oferece recursos abrangentes de manipulação de gráficos.
-5. **E se eu encontrar erros ao inserir linhas?**
-   - Certifique-se de que o arquivo não esteja corrompido e que você tenha permissões suficientes para modificá-lo.
+**Como lidar com arquivos muito grandes do Excel com o Aspose.Cells?**  
+Use APIs de streaming para processamento com eficiência de memória de grandes conjuntos de dados.
+
+**O Aspose.Cells funciona com os formatos .xls e .xlsx?**  
+Sim, ele suporta vários formatos de arquivo do Excel, incluindo .xls e .xlsx.
+
+**Existe algum custo para usar o Aspose.Cells em produção?**  
+Uma licença comercial é necessária para uso em produção, mas um teste gratuito está disponível.
+
+**Posso manipular gráficos com Aspose.Cells?**  
+Com certeza! A biblioteca oferece recursos abrangentes de manipulação de gráficos.
+
+**E se eu encontrar erros ao inserir linhas?**  
+Certifique-se de que o arquivo não esteja corrompido e que você tenha permissões suficientes para modificá-lo.
 
 ## Recursos
 

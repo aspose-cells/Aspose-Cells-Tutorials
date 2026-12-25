@@ -147,16 +147,20 @@ Door deze handleiding te volgen, hebt u geleerd hoe u Excel-bestanden efficiënt
 
 ## FAQ-sectie
 
-1. **Hoe werk ik met zeer grote Excel-bestanden met Aspose.Cells?**
-   - Gebruik streaming API's voor geheugenefficiënte verwerking van grote datasets.
-2. **Kan Aspose.Cells zowel met .xls- als .xlsx-formaten werken?**
-   - Ja, het ondersteunt meerdere Excel-bestandsformaten, waaronder .xls en .xlsx.
-3. **Zijn er kosten verbonden aan het gebruik van Aspose.Cells in productie?**
-   - Voor productiegebruik is een commerciële licentie vereist, maar er is een gratis proefversie beschikbaar.
-4. **Kan ik grafieken manipuleren met Aspose.Cells?**
-   - Absoluut! De bibliotheek biedt uitgebreide mogelijkheden voor grafiekmanipulatie.
-5. **Wat moet ik doen als er fouten optreden bij het invoegen van rijen?**
-   - Controleer of het bestand niet beschadigd is en of u over de juiste rechten beschikt om het te wijzigen.
+**Hoe werk ik met zeer grote Excel-bestanden met Aspose.Cells?**  
+Gebruik streaming API's voor geheugenefficiënte verwerking van grote datasets.
+
+**Kan Aspose.Cells zowel met .xls- als .xlsx-formaten werken?**  
+Ja, het ondersteunt meerdere Excel-bestandsformaten, waaronder .xls en .xlsx.
+
+**Zijn er kosten verbonden aan het gebruik van Aspose.Cells in productie?**  
+Voor productiegebruik is een commerciële licentie vereist, maar er is een gratis proefversie beschikbaar.
+
+**Kan ik grafieken manipuleren met Aspose.Cells?**  
+Absoluut! De bibliotheek biedt uitgebreide mogelijkheden voor grafiekmanipulatie.
+
+**Wat moet ik doen als er fouten optreden bij het invoegen van rijen?**  
+Controleer of het bestand niet beschadigd is en of u over de juiste rechten beschikt om het te wijzigen.
 
 ## Bronnen
 

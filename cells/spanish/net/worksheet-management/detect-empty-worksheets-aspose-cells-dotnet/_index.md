@@ -148,16 +148,20 @@ En este tutorial, aprendiste a detectar hojas de cálculo vacías con Aspose.Cel
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Cells para .NET?**
-   - Una potente biblioteca para administrar archivos de Excel mediante programación utilizando C# y .NET.
-2. **¿Puedo detectar hojas de cálculo vacías sin formas o celdas inicializadas?**
-   - Sí, marcando `MaxDataRow` y `MaxDataColumn`.
-3. **¿Existe un límite en la cantidad de hojas de trabajo que puedo procesar a la vez?**
-   - Aspose.Cells maneja eficientemente libros de trabajo grandes; sin embargo, el rendimiento depende de los recursos de su sistema.
-4. **¿Cómo manejo archivos Excel muy grandes con Aspose.Cells?**
-   - Utilice técnicas de gestión de memoria eficientes y repita el proceso secuencialmente en las hojas.
-5. **¿Puedo integrar esta solución en una aplicación .NET más grande?**
-   - ¡Por supuesto! Esta funcionalidad se integra perfectamente en cualquier proyecto .NET.
+**¿Qué es Aspose.Cells para .NET?**  
+Una potente biblioteca para administrar archivos de Excel mediante programación utilizando C# y .NET.
+
+**¿Puedo detectar hojas de cálculo vacías sin formas o celdas inicializadas?**  
+Sí, marcando `MaxDataRow` y `MaxDataColumn`.
+
+**¿Existe un límite en la cantidad de hojas de trabajo que puedo procesar a la vez?**  
+Aspose.Cells maneja eficientemente libros de trabajo grandes; sin embargo, el rendimiento depende de los recursos de su sistema.
+
+**¿Cómo manejo archivos Excel muy grandes con Aspose.Cells?**  
+Utilice técnicas de gestión de memoria eficientes y repita el proceso secuencialmente en las hojas.
+
+**¿Puedo integrar esta solución en una aplicación .NET más grande?**  
+¡Por supuesto! Esta funcionalidad se integra perfectamente en cualquier proyecto .NET.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/cells/net/)

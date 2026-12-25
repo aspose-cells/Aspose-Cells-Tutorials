@@ -148,16 +148,20 @@ In dieser Anleitung erfahren Sie, wie Sie den Schutz von Excel-Arbeitsblättern 
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Cells?**
-   - Eine umfassende Bibliothek zur Excel-Dateibearbeitung in .NET-Umgebungen.
-2. **Kann ich ein Arbeitsblatt schützen, nachdem ich den Schutz aufgehoben habe?**
-   - Ja, Sie können den Schutz erneut anwenden mit dem `Protect` Methode mit Ihren gewünschten Parametern.
-3. **Muss ich beim Aufheben des Blattschutzes ein Kennwort angeben?**
-   - Wenn kein Passwort festgelegt ist, müssen Sie beim Anrufen keins angeben. `Unprotect()`.
-4. **Welche Dateiformate unterstützt Aspose.Cells?**
-   - Es unterstützt mehrere Excel-Formate, einschließlich XLS und XLSX.
-5. **Wo finde ich Dokumentation zu erweiterten Funktionen?**
-   - Besuchen Sie die [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/) für detaillierte Anleitungen zu zusätzlichen Funktionen.
+**Was ist Aspose.Cells?**  
+Eine umfassende Bibliothek zur Excel-Dateibearbeitung in .NET-Umgebungen.
+
+**Kann ich ein Arbeitsblatt schützen, nachdem ich den Schutz aufgehoben habe?**  
+Ja, Sie können den Schutz erneut anwenden mit dem `Protect` Methode mit Ihren gewünschten Parametern.
+
+**Muss ich beim Aufheben des Blattschutzes ein Kennwort angeben?**  
+Wenn kein Passwort festgelegt ist, müssen Sie beim Anrufen keins angeben. `Unprotect()`.
+
+**Welche Dateiformate unterstützt Aspose.Cells?**  
+Es unterstützt mehrere Excel-Formate, einschließlich XLS und XLSX.
+
+**Wo finde ich Dokumentation zu erweiterten Funktionen?**  
+Besuchen Sie die [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/) für detaillierte Anleitungen zu zusätzlichen Funktionen.
 
 ## Ressourcen
 - **Dokumentation:** [Besuchen Sie hier](https://reference.aspose.com/cells/net/)

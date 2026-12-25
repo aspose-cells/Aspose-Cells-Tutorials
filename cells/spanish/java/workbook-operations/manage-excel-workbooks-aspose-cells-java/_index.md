@@ -172,9 +172,12 @@ Para garantizar un rendimiento óptimo al utilizar Aspose.Cells:
 Ha aprendido a administrar libros y segmentaciones de datos de Excel con Aspose.Cells para Java. Automatizar estas tareas mejora la productividad y garantiza la precisión en sus procesos de gestión de datos. Continúe explorando las capacidades de la biblioteca profundizando en las funciones e integraciones más avanzadas.
 Próximos pasos: Implemente un pequeño proyecto utilizando estas funcionalidades para profundizar su comprensión.
 ## Sección de preguntas frecuentes
-1. **¿Cómo instalo Aspose.Cells para Java?**
-   - Utilice las dependencias de Maven o Gradle como se muestra en la sección de configuración.
-2. **¿Qué es una segmentación de datos en Excel?**
-   - Una segmentación de datos proporciona una forma interactiva de filtrar datos y visualizarlos dentro de tablas dinámicas.
-3. **¿Puedo utilizar Aspose.Cells sin una licencia?**
-   - Sí, pero con limitaciones. Considere solicitar una licencia temporal o permanente para disfrutar de todas las funciones.
+
+**¿Cómo instalo Aspose.Cells para Java?**  
+Utilice las dependencias de Maven o Gradle como se muestra en la sección de configuración.
+
+**¿Qué es una segmentación de datos en Excel?**  
+Una segmentación de datos proporciona una forma interactiva de filtrar datos y visualizarlos dentro de tablas dinámicas.
+
+**¿Puedo utilizar Aspose.Cells sin una licencia?**  
+Sí, pero con limitaciones. Considere solicitar una licencia temporal o permanente para disfrutar de todas las funciones.

@@ -138,20 +138,20 @@ Opanowując współdzielone formuły w Aspose.Cells for .NET, wyposażasz swoje 
 
 ## Sekcja FAQ
 
-1. **Jaka jest zaleta korzystania z Aspose.Cells w porównaniu z innymi bibliotekami programu Excel?**
-   - Aspose.Cells oferuje wszechstronne funkcje i wysoką wydajność w zakresie programowego zarządzania plikami Excel.
+**Jaka jest zaleta korzystania z Aspose.Cells w porównaniu z innymi bibliotekami programu Excel?**  
+Aspose.Cells oferuje wszechstronne funkcje i wysoką wydajność w zakresie programowego zarządzania plikami Excel.
 
-2. **Czy mogę stosować współdzielone formuły do komórek, które nie sąsiadują ze sobą?**
-   - Współdzielone formuły najlepiej sprawdzają się w przypadku ciągłych zakresów komórek, jednak można stosować również inne metody, na przykład zakresy nazwane.
+**Czy mogę stosować współdzielone formuły do komórek, które nie sąsiadują ze sobą?**  
+Współdzielone formuły najlepiej sprawdzają się w przypadku ciągłych zakresów komórek, jednak można stosować również inne metody, na przykład zakresy nazwane.
 
-3. **Jak zaktualizować współdzieloną formułę w Aspose.Cells?**
-   - Użyj `SetSharedFormula` metoda z aktualizowanymi parametrami umożliwiająca modyfikację istniejących współdzielonych formuł.
+**Jak zaktualizować współdzieloną formułę w Aspose.Cells?**  
+Użyj `SetSharedFormula` metoda z aktualizowanymi parametrami umożliwiająca modyfikację istniejących współdzielonych formuł.
 
-4. **Czy można ograniczyć użycie pamięci podczas pracy z dużymi plikami Excela?**
-   - Tak, poprzez efektywne zarządzanie zasobami i ustawianie właściwości, takich jak `MaxRowsOfSharedFormula`.
+**Czy można ograniczyć użycie pamięci podczas pracy z dużymi plikami Excela?**  
+Tak, poprzez efektywne zarządzanie zasobami i ustawianie właściwości, takich jak `MaxRowsOfSharedFormula`.
 
-5. **Gdzie mogę znaleźć bardziej szczegółową dokumentację dotyczącą metod Aspose.Cells?**
-   - Odwiedź [oficjalna dokumentacja](https://reference.aspose.com/cells/net/) aby uzyskać szczegółowe przewodniki i przykłady.
+**Gdzie mogę znaleźć bardziej szczegółową dokumentację dotyczącą metod Aspose.Cells?**  
+Odwiedź [oficjalna dokumentacja](https://reference.aspose.com/cells/net/) aby uzyskać szczegółowe przewodniki i przykłady.
 
 ## Zasoby
 - Dokumentacja: [Aspose.Cells .NET Dokumentacja](https://reference.aspose.com/cells/net/)

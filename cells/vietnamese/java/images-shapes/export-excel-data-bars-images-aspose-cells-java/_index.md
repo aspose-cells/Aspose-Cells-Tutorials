@@ -181,20 +181,20 @@ Trong hướng dẫn này, bạn đã học cách tận dụng Aspose.Cells for 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để cài đặt Aspose.Cells cho một loại dự án khác?**
-   - Tham khảo hướng dẫn thiết lập Maven/Gradle và điều chỉnh theo công cụ xây dựng của bạn.
+**Làm thế nào để cài đặt Aspose.Cells cho một loại dự án khác?**  
+Tham khảo hướng dẫn thiết lập Maven/Gradle và điều chỉnh theo công cụ xây dựng của bạn.
 
-2. **Tôi có thể xuất thanh dữ liệu sang các định dạng khác ngoài PNG không?**
-   - Có, sửa đổi `ImageOrPrintOptions` để sử dụng các loại hình ảnh được hỗ trợ khác như JPEG hoặc BMP.
+**Tôi có thể xuất thanh dữ liệu sang các định dạng khác ngoài PNG không?**  
+Có, sửa đổi `ImageOrPrintOptions` để sử dụng các loại hình ảnh được hỗ trợ khác như JPEG hoặc BMP.
 
-3. **Có giải pháp thay thế nào nếu Aspose.Cells quá đắt không?**
-   - Hãy cân nhắc sử dụng các thư viện mã nguồn mở như Apache POI cho nhu cầu thao tác Excel cơ bản.
+**Có giải pháp thay thế nào nếu Aspose.Cells quá đắt không?**  
+Hãy cân nhắc sử dụng các thư viện mã nguồn mở như Apache POI cho nhu cầu thao tác Excel cơ bản.
 
-4. **Làm thế nào để khắc phục sự cố liên quan đến khả năng hiển thị thanh dữ liệu?**
-   - Đảm bảo phạm vi ô được chỉ định cho định dạng có điều kiện được căn chỉnh chính xác và chứa các giá trị số.
+**Làm thế nào để khắc phục sự cố liên quan đến khả năng hiển thị thanh dữ liệu?**  
+Đảm bảo phạm vi ô được chỉ định cho định dạng có điều kiện được căn chỉnh chính xác và chứa các giá trị số.
 
-5. **Tôi có thể áp dụng nhiều loại định dạng có điều kiện không?**
-   - Hoàn toàn có thể, Aspose.Cells hỗ trợ xếp chồng nhiều định dạng khác nhau trên cùng một ô hoặc phạm vi.
+**Tôi có thể áp dụng nhiều loại định dạng có điều kiện không?**  
+Hoàn toàn có thể, Aspose.Cells hỗ trợ xếp chồng nhiều định dạng khác nhau trên cùng một ô hoặc phạm vi.
 
 ## Tài nguyên
 

@@ -166,16 +166,20 @@ Các bước tiếp theo bao gồm khám phá các tính năng nâng cao hơn c�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để cài đặt Aspose.Cells cho Java?**
-   - Sử dụng Maven hoặc Gradle để thêm nó dưới dạng phần phụ thuộc vào dự án của bạn.
-2. **Tôi có thể sử dụng Aspose.Cells mà không cần giấy phép không?**
-   - Có, nhưng có giới hạn. Hãy cân nhắc việc mua giấy phép tạm thời hoặc đầy đủ để truy cập không giới hạn.
-3. **Aspose.Cells hỗ trợ những định dạng tệp nào?**
-   - Nó hỗ trợ nhiều định dạng Excel khác nhau bao gồm XLSX và CSV, cùng nhiều định dạng khác.
-4. **Có thể tự động hóa các tác vụ ngoài việc bình luận không?**
-   - Chắc chắn rồi! Bạn có thể tạo biểu đồ, thực hiện phân tích dữ liệu và nhiều hơn thế nữa.
-5. **Tôi phải xử lý lỗi như thế nào khi làm việc với các tệp lớn?**
-   - Triển khai xử lý ngoại lệ và tối ưu hóa mã của bạn để quản lý bộ nhớ tốt hơn.
+**Làm thế nào để cài đặt Aspose.Cells cho Java?**  
+Sử dụng Maven hoặc Gradle để thêm nó dưới dạng phần phụ thuộc vào dự án của bạn.
+
+**Tôi có thể sử dụng Aspose.Cells mà không cần giấy phép không?**  
+Có, nhưng có giới hạn. Hãy cân nhắc việc mua giấy phép tạm thời hoặc đầy đủ để truy cập không giới hạn.
+
+**Aspose.Cells hỗ trợ những định dạng tệp nào?**  
+Nó hỗ trợ nhiều định dạng Excel khác nhau bao gồm XLSX và CSV, cùng nhiều định dạng khác.
+
+**Có thể tự động hóa các tác vụ ngoài việc bình luận không?**  
+Chắc chắn rồi! Bạn có thể tạo biểu đồ, thực hiện phân tích dữ liệu và nhiều hơn thế nữa.
+
+**Tôi phải xử lý lỗi như thế nào khi làm việc với các tệp lớn?**  
+Triển khai xử lý ngoại lệ và tối ưu hóa mã của bạn để quản lý bộ nhớ tốt hơn.
 
 ## Tài nguyên
 

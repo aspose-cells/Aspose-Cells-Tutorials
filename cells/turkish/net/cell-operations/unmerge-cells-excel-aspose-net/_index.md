@@ -127,20 +127,20 @@ Bu kılavuzda, Excel'de birleştirilmiş hücreleri ayırmak için Aspose.Cells 
 
 ## SSS Bölümü
 
-1. **Aspose.Cells hangi .NET sürümlerini destekliyor?**
-   - Aspose.Cells çeşitli .NET Framework ve .NET Core sürümlerini destekler. Kontrol edin [belgeleme](https://reference.aspose.com/cells/net/) ayrıntılar için.
+**Aspose.Cells hangi .NET sürümlerini destekliyor?**  
+Aspose.Cells çeşitli .NET Framework ve .NET Core sürümlerini destekler. Kontrol edin [belgeleme](https://reference.aspose.com/cells/net/) ayrıntılar için.
 
-2. **Aspose.Cells için geçici lisansı nasıl alabilirim?**
-   - Geçici lisans için başvuruda bulunun [satın alma sayfası](https://purchase.aspose.com/temporary-license/).
+**Aspose.Cells için geçici lisansı nasıl alabilirim?**  
+Geçici lisans için başvuruda bulunun [satın alma sayfası](https://purchase.aspose.com/temporary-license/).
 
-3. **Büyük Excel dosyalarındaki hücreleri performans sorunları yaşamadan ayırabilir miyim?**
-   - Evet, bellek kullanımını optimize ederek ve çalışma kitabının yalnızca gerekli kısımlarını işleyerek.
+**Büyük Excel dosyalarındaki hücreleri performans sorunları yaşamadan ayırabilir miyim?**  
+Evet, bellek kullanımını optimize ederek ve çalışma kitabının yalnızca gerekli kısımlarını işleyerek.
 
-4. **Aspose.Cells bulut tabanlı uygulamalarla uyumlu mudur?**
-   - Kesinlikle, bulut servisleri de dahil olmak üzere çeşitli ortamlara entegre edilebilir.
+**Aspose.Cells bulut tabanlı uygulamalarla uyumlu mudur?**  
+Kesinlikle, bulut servisleri de dahil olmak üzere çeşitli ortamlara entegre edilebilir.
 
-5. **Aspose.Cells'in daha gelişmiş özelliklerini nerede bulabilirim?**
-   - Daha derine dalın [Aspose'un belgeleri](https://reference.aspose.com/cells/net/) Yeteneklerinin kapsamlı bir şekilde anlaşılması için.
+**Aspose.Cells'in daha gelişmiş özelliklerini nerede bulabilirim?**  
+Daha derine dalın [Aspose'un belgeleri](https://reference.aspose.com/cells/net/) Yeteneklerinin kapsamlı bir şekilde anlaşılması için.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Cells .NET Başvurusu](https://reference.aspose.com/cells/net/)

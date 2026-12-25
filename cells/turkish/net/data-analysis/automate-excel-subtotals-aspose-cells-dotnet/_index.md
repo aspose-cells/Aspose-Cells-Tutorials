@@ -140,20 +140,20 @@ Bu çözümü bugün uygulamaya çalışın ve veri işleme görevlerinizde ne k
 
 ## SSS Bölümü (H2)
 
-1. **Aspose.Cells ile büyük Excel dosyalarını nasıl işlerim?** 
-   Veri akışı veya hücre erişim modellerini iyileştirme gibi hafıza açısından verimli uygulamaları kullanmayı düşünün.
-   
-2. **Lisans satın almadan Aspose.Cells for .NET'i kullanabilir miyim?**
-   Evet, ücretsiz denemeyle başlayabilir ve daha sonra ihtiyacınıza göre geçici veya tam lisans alabilirsiniz.
+**Aspose.Cells ile büyük Excel dosyalarını nasıl işlerim?**  
+Veri akışı veya hücre erişim modellerini iyileştirme gibi hafıza açısından verimli uygulamaları kullanmayı düşünün.
 
-3. **Ara toplamları uygularken sık yapılan hatalar nelerdir?**
-   Sizin emin olun `CellArea` sınır dışı istisnalardan kaçınmak için doğru şekilde tanımlanmıştır.
+**Lisans satın almadan Aspose.Cells for .NET'i kullanabilir miyim?**  
+Evet, ücretsiz denemeyle başlayabilir ve daha sonra ihtiyacınıza göre geçici veya tam lisans alabilirsiniz.
 
-4. **Aspose.Cells tüm Excel sürümleriyle uyumlu mudur?**
-   Evet, XLS, XLSX ve CSV dahil olmak üzere çeşitli formatları destekler.
+**Ara toplamları uygularken sık yapılan hatalar nelerdir?**  
+Sizin emin olun `CellArea` sınır dışı istisnalardan kaçınmak için doğru şekilde tanımlanmıştır.
 
-5. **Aspose topluluğuna nasıl katkıda bulunabilirim veya destek alabilirim?**
-   Ziyaret etmek [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9) yardım almak veya görüşlerinizi diğer kullanıcılarla paylaşmak için.
+**Aspose.Cells tüm Excel sürümleriyle uyumlu mudur?**  
+Evet, XLS, XLSX ve CSV dahil olmak üzere çeşitli formatları destekler.
+
+**Aspose topluluğuna nasıl katkıda bulunabilirim veya destek alabilirim?**  
+Ziyaret etmek [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9) yardım almak veya görüşlerinizi diğer kullanıcılarla paylaşmak için.
 
 ## Kaynaklar
 

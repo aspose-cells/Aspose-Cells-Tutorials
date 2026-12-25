@@ -163,16 +163,20 @@ Fontold meg a fejlettebb szűrési lehetőségek feltárását, vagy az Aspose.C
 
 ## GYIK szekció
 
-1. **Hogyan telepíthetem az Aspose.Cells for .NET-et?**
-   - Használja a NuGet csomagkezelőt vagy a .NET parancssori felületet a fent bemutatott módon.
-2. **Szűrhetek adatokat egyszerre több oszlopban?**
-   - Igen, szűrőket alkalmazhat különböző oszlopokra a megfelelő tartományok és feltételek megadásával.
-3. **Mi van, ha a tartományom meghaladja az elérhető munkalap sorokat?**
-   - A hibák elkerülése érdekében győződjön meg arról, hogy a megadott tartomány az aktuális munkalap méretein belül van.
-4. **Hogyan szerezhetek ingyenes próbaverziós licencet az Aspose.Cells-hez?**
-   - Látogassa meg a hivatalos weboldalt, és igényeljen ideiglenes licencet értékelési célokra.
-5. **Vissza lehet vonni a változtatásokat, ha valami rosszul sül el?**
-   - Igen, szűrők vagy egyéb módosítások alkalmazása előtt készítsen biztonsági másolatot a munkafüzeteiről.
+**Hogyan telepíthetem az Aspose.Cells for .NET-et?**  
+Használja a NuGet csomagkezelőt vagy a .NET parancssori felületet a fent bemutatott módon.
+
+**Szűrhetek adatokat egyszerre több oszlopban?**  
+Igen, szűrőket alkalmazhat különböző oszlopokra a megfelelő tartományok és feltételek megadásával.
+
+**Mi van, ha a tartományom meghaladja az elérhető munkalap sorokat?**  
+A hibák elkerülése érdekében győződjön meg arról, hogy a megadott tartomány az aktuális munkalap méretein belül van.
+
+**Hogyan szerezhetek ingyenes próbaverziós licencet az Aspose.Cells-hez?**  
+Látogassa meg a hivatalos weboldalt, és igényeljen ideiglenes licencet értékelési célokra.
+
+**Vissza lehet vonni a változtatásokat, ha valami rosszul sül el?**  
+Igen, szűrők vagy egyéb módosítások alkalmazása előtt készítsen biztonsági másolatot a munkafüzeteiről.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/net/)

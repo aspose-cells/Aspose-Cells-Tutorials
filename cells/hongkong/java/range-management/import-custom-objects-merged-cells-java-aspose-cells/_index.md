@@ -139,16 +139,22 @@ workbook.save(outDir + "sampleMergedTemplate_out.xlsx", SaveFormat.XLSX);
 - 探索其他 Aspose.Cells 功能，如圖表建立和公式評估。
 準備好進一步了解嗎？嘗試在您的專案中實施這些技術！
 ## 常見問題部分
-1. **Aspose.Cells for Java 用於什麼？**
-   - Aspose.Cells for Java 是用於以程式設計方式建立、操作和轉換 Excel 檔案的函式庫。
-2. **我可以將 Aspose.Cells 與其他程式語言一起使用嗎？**
-   - 是的，它支援多種語言，如 C#、.NET、Python 等。
-3. **如何有效處理大型資料集？**
-   - 使用 Aspose.Cells 提供的區塊處理和記憶體高效方法。
-4. **如果合併儲存格中的資料沒有正確對齊，我該怎麼辦？**
-   - 確保 `setCheckMergedCells(true)` 可以在匯入期間尊重儲存格合併。
-5. **在哪裡可以找到更多關於 Aspose.Cells for Java 的資源？**
-   - 請造訪下面連結的官方文件和支援論壇，以獲取詳細指南和社群協助。
+
+**Aspose.Cells for Java 用於什麼？**  
+Aspose.Cells for Java 是用於以程式設計方式建立、操作和轉換 Excel 檔案的函式庫。
+
+**我可以將 Aspose.Cells 與其他程式語言一起使用嗎？**  
+是的，它支援多種語言，如 C#、.NET、Python 等。
+
+**如何有效處理大型資料集？**  
+使用 Aspose.Cells 提供的區塊處理和記憶體高效方法。
+
+**如果合併儲存格中的資料沒有正確對齊，我該怎麼辦？**  
+確保 `setCheckMergedCells(true)` 可以在匯入期間尊重儲存格合併。
+
+**在哪裡可以找到更多關於 Aspose.Cells for Java 的資源？**  
+請造訪下面連結的官方文件和支援論壇，以獲取詳細指南和社群協助。
+
 ## 資源
 - **文件:** [Aspose.Cells for Java文檔](https://reference.aspose.com/cells/java/)
 - **下載：** [Aspose.Cells 發布](https://releases.aspose.com/cells/java/)

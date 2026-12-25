@@ -134,16 +134,21 @@ We've explored how to leverage the powerful features of Aspose.Cells for Java to
 For further exploration, consider diving into more advanced functionalities offered by Aspose.Cells.
 
 ## FAQ Section
-1. **What are the system requirements for using Aspose.Cells in Java?**
-   - JDK 8 or higher and any modern IDE like IntelliJ IDEA or Eclipse.
-2. **How can I obtain a free trial of Aspose.Cells for Java?**
-   - Download it directly from [Aspose’s releases page](https://releases.aspose.com/cells/java/).
-3. **Can Aspose.Cells handle large Excel files efficiently?**
-   - Yes, but monitoring memory usage and optimizing code paths are crucial.
-4. **What formats can I convert Excel to using Aspose.Cells?**
-   - Apart from CSV, you can save as XLSX, PDF, HTML, and more.
-5. **How do I address blank rows and columns when saving to CSV?**
-   - Use `TxtSaveOptions` with `setTrimLeadingBlankRowAndColumn(true)` for trimming options.
+
+**What are the system requirements for using Aspose.Cells in Java?**  
+JDK 8 or higher and any modern IDE like IntelliJ IDEA or Eclipse.
+
+**How can I obtain a free trial of Aspose.Cells for Java?**  
+Download it directly from [Aspose’s releases page](https://releases.aspose.com/cells/java/).
+
+**Can Aspose.Cells handle large Excel files efficiently?**  
+Yes, but monitoring memory usage and optimizing code paths are crucial.
+
+**What formats can I convert Excel to using Aspose.Cells?**  
+Apart from CSV, you can save as XLSX, PDF, HTML, and more.
+
+**How do I address blank rows and columns when saving to CSV?**  
+Use `TxtSaveOptions` with `setTrimLeadingBlankRowAndColumn(true)` for trimming options.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/cells/java/)

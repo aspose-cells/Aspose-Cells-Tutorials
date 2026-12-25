@@ -149,20 +149,21 @@ Aspose.Cells for .NET kullanarak lider çizgileriyle pasta grafikleri oluşturma
 Grafik görünümlerinde daha fazla özelleştirmeyi keşfedin veya Aspose.Cells'te bulunan diğer grafik türlerini deneyin.
 
 ## SSS Bölümü
-1. **Pasta grafiğinde lider çizgisi nedir?**
-   Lider çizgiler, veri etiketlerini ilgili segmentlere bağlayarak okunabilirliği artırır.
 
-2. **Aspose.Cells'i ücretsiz kullanabilir miyim?**
-   Evet, ücretsiz denemeyle başlayabilirsiniz, ancak tüm özellikleri kullanabilmek için lisansa ihtiyacınız var.
+**Pasta grafiğinde lider çizgisi nedir?**  
+Lider çizgiler, veri etiketlerini ilgili segmentlere bağlayarak okunabilirliği artırır.
 
-3. **Grafikleri resim olarak dışarı aktarmak mümkün müdür?**
-   Kesinlikle! Kullan `ImageOrPrintOptions` Grafiklerinizi PNG veya JPEG gibi resim formatlarında kaydetmek için.
+**Aspose.Cells'i ücretsiz kullanabilir miyim?**  
+Evet, ücretsiz denemeyle başlayabilirsiniz, ancak tüm özellikleri kullanabilmek için lisansa ihtiyacınız var.
 
-4. **Veri etiketi konumlarını manuel olarak nasıl ayarlarım?**
-   Seri noktaları döngüsü içindeki veri etiketlerinin X ve Y koordinatlarını değiştirin.
+**Grafikleri resim olarak dışarı aktarmak mümkün müdür?**  
+Kesinlikle! Kullan `ImageOrPrintOptions` Grafiklerinizi PNG veya JPEG gibi resim formatlarında kaydetmek için.
 
-5. **Aspose.Cells diğer sistemlerle entegre olabilir mi?**
-   Evet, otomatik raporlama çözümleri için veritabanları, web servisleri ve daha fazlasıyla birlikte kullanılabilir.
+**Veri etiketi konumlarını manuel olarak nasıl ayarlarım?**  
+Seri noktaları döngüsü içindeki veri etiketlerinin X ve Y koordinatlarını değiştirin.
+
+**Aspose.Cells diğer sistemlerle entegre olabilir mi?**  
+Evet, otomatik raporlama çözümleri için veritabanları, web servisleri ve daha fazlasıyla birlikte kullanılabilir.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/)

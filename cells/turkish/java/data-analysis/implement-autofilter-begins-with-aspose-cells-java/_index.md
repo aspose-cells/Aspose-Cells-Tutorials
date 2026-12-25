@@ -154,20 +154,20 @@ Daha derine dalmaya hazır mısınız? Bu çözümleri bugün projelerinizde uyg
 
 ## SSS Bölümü
 
-1. **Java için Aspose.Cells ne için kullanılır?**
-   - Excel dosyalarını programlı olarak oluşturmak, değiştirmek ve dönüştürmek için kullanılan güçlü bir kütüphanedir.
+**Java için Aspose.Cells ne için kullanılır?**  
+Excel dosyalarını programlı olarak oluşturmak, değiştirmek ve dönüştürmek için kullanılan güçlü bir kütüphanedir.
 
-2. **Aspose.Cells ile diğer filtre türlerini nasıl uygularım?**
-   - Kullanın `custom` farklı bir yöntemle `FilterOperatorType` gibi değerler `CONTAINS`, `ENDS_WITH`, vesaire.
+**Aspose.Cells ile diğer filtre türlerini nasıl uygularım?**  
+Kullanın `custom` farklı bir yöntemle `FilterOperatorType` gibi değerler `CONTAINS`, `ENDS_WITH`, vesaire.
 
-3. **Java için Aspose.Cells'i bulut ortamında kullanabilir miyim?**
-   - Evet, Java'yı destekleyen sanal makineler veya konteynerlar kullanılarak bulut tabanlı uygulamalara entegre edilebilir.
+**Java için Aspose.Cells'i bulut ortamında kullanabilir miyim?**  
+Evet, Java'yı destekleyen sanal makineler veya konteynerlar kullanılarak bulut tabanlı uygulamalara entegre edilebilir.
 
-4. **Filtreleri ayarlarken karşılaşılan yaygın sorunlar nelerdir ve bunları nasıl çözebilirim?**
-   - Doğru hücre aralığının belirtildiğinden emin olun. Veri türlerini doğru şekilde eşleştirmek için filtre ölçütlerini iki kez kontrol edin.
+**Filtreleri ayarlarken karşılaşılan yaygın sorunlar nelerdir ve bunları nasıl çözebilirim?**  
+Doğru hücre aralığının belirtildiğinden emin olun. Veri türlerini doğru şekilde eşleştirmek için filtre ölçütlerini iki kez kontrol edin.
 
-5. **Java için Aspose.Cells ücretsiz olarak kullanılabilir mi?**
-   - Kısıtlamalar içeren bir deneme sürümü mevcuttur, ancak tüm işlevlerden yararlanmak için lisans satın alınması gerekir.
+**Java için Aspose.Cells ücretsiz olarak kullanılabilir mi?**  
+Kısıtlamalar içeren bir deneme sürümü mevcuttur, ancak tüm işlevlerden yararlanmak için lisans satın alınması gerekir.
 
 ## Kaynaklar
 

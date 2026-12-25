@@ -146,16 +146,21 @@ Optymalizacja wydajności podczas korzystania z Aspose.Cells w .NET:
 Nauczyłeś się, jak tworzyć nazwane zakresy, dodawać pola kombi połączone z tymi zakresami, wypełniać komórki danymi, tworzyć dynamiczne formuły i konfigurować wykresy za pomocą Aspose.Cells dla .NET. Te funkcje zwiększają interaktywność i wydajność raportów Excela. Poznaj dodatkowe funkcjonalności, takie jak formatowanie warunkowe lub tabele przestawne, aby jeszcze bardziej wzbogacić swoje aplikacje.
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.Cells dla .NET?** 
-   Biblioteka umożliwiająca programistom programowe tworzenie, modyfikowanie i zarządzanie plikami Excela.
-2. **Jak zainstalować Aspose.Cells dla .NET?**
-   Użyj interfejsu wiersza poleceń .NET CLI lub Menedżera pakietów, jak pokazano powyżej.
-3. **Czy mogę używać Aspose.Cells bez licencji?**
-   Tak, ale z ograniczeniami. Uzyskaj tymczasową licencję, aby uzyskać pełną funkcjonalność.
-4. **Czym są formuły dynamiczne?**
-   Formuły, które automatycznie dostosowują się do danych wprowadzonych przez użytkownika lub zmian danych.
-5. **Jak połączyć ComboBox z nazwanym zakresem w programie Excel za pomocą Aspose.Cells?**
-   Ustaw `InputRange` właściwość ComboBox na nazwę zakresu, jak pokazano powyżej.
+
+**Czym jest Aspose.Cells dla .NET?**  
+Biblioteka umożliwiająca programistom programowe tworzenie, modyfikowanie i zarządzanie plikami Excela.
+
+**Jak zainstalować Aspose.Cells dla .NET?**  
+Użyj interfejsu wiersza poleceń .NET CLI lub Menedżera pakietów, jak pokazano powyżej.
+
+**Czy mogę używać Aspose.Cells bez licencji?**  
+Tak, ale z ograniczeniami. Uzyskaj tymczasową licencję, aby uzyskać pełną funkcjonalność.
+
+**Czym są formuły dynamiczne?**  
+Formuły, które automatycznie dostosowują się do danych wprowadzonych przez użytkownika lub zmian danych.
+
+**Jak połączyć ComboBox z nazwanym zakresem w programie Excel za pomocą Aspose.Cells?**  
+Ustaw `InputRange` właściwość ComboBox na nazwę zakresu, jak pokazano powyżej.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells dla .NET](https://reference.aspose.com/cells/net/)

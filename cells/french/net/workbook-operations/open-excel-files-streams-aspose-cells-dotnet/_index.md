@@ -113,16 +113,20 @@ Prêt à approfondir vos connaissances ? Implémentez cette solution dans votre
 
 ## Section FAQ
 
-1. **Comment gérer efficacement les fichiers Excel volumineux ?**
-   - Utilisez des flux pour gérer efficacement l’utilisation de la mémoire lors du traitement de fichiers volumineux.
-2. **Puis-je utiliser Aspose.Cells pour des projets commerciaux ?**
-   - Oui, mais vous aurez besoin d'une licence achetée pour bénéficier de toutes les fonctionnalités des applications commerciales.
-3. **Quels sont les avantages de l’utilisation de flux avec Aspose.Cells ?**
-   - Les flux permettent une gestion efficace des fichiers sans charger l'intégralité du contenu en mémoire en une seule fois.
-4. **Ai-je besoin de configurations spéciales pour utiliser Aspose.Cells dans .NET Core ?**
-   - Assurez la compatibilité, mais en général, Aspose.Cells fonctionne de manière transparente dans les environnements .NET Framework et .NET Core.
-5. **Où puis-je trouver plus d’exemples d’utilisation d’Aspose.Cells ?**
-   - Visitez le [Documentation Aspose](https://reference.aspose.com/cells/net/) pour des guides complets et des exemples de code.
+**Comment gérer efficacement les fichiers Excel volumineux ?**  
+Utilisez des flux pour gérer efficacement l’utilisation de la mémoire lors du traitement de fichiers volumineux.
+
+**Puis-je utiliser Aspose.Cells pour des projets commerciaux ?**  
+Oui, mais vous aurez besoin d'une licence achetée pour bénéficier de toutes les fonctionnalités des applications commerciales.
+
+**Quels sont les avantages de l’utilisation de flux avec Aspose.Cells ?**  
+Les flux permettent une gestion efficace des fichiers sans charger l'intégralité du contenu en mémoire en une seule fois.
+
+**Ai-je besoin de configurations spéciales pour utiliser Aspose.Cells dans .NET Core ?**  
+Assurez la compatibilité, mais en général, Aspose.Cells fonctionne de manière transparente dans les environnements .NET Framework et .NET Core.
+
+**Où puis-je trouver plus d’exemples d’utilisation d’Aspose.Cells ?**  
+Visitez le [Documentation Aspose](https://reference.aspose.com/cells/net/) pour des guides complets et des exemples de code.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/cells/net/)

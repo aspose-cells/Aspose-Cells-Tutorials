@@ -136,16 +136,21 @@ Per ulteriori approfondimenti, si consiglia di integrare Aspose.Cells con altre 
 - Esplora le funzionalità avanzate di Aspose.Cells per progetti più complessi.
 
 ## Sezione FAQ
-1. **Che cos'è un intervallo denominato con ambito cartella di lavoro?**
-   Un intervallo denominato a cui è possibile accedere da tutti i fogli di una cartella di lavoro di Excel, facilitando riferimenti coerenti ai dati.
-2. **Posso utilizzare intervalli denominati in formule e grafici?**
-   Sì, gli intervalli denominati semplificano la sintassi delle formule e possono essere utilizzati come riferimento nei grafici per aggiornamenti dinamici.
-3. **Come posso risolvere i conflitti con gli intervalli denominati esistenti?**
-   Assicurati che il nuovo intervallo abbia un nome univoco o aggiorna i nomi esistenti per evitare conflitti.
-4. **Aspose.Cells è gratuito?**
-   È disponibile una licenza temporanea per la prova, ma per un utilizzo prolungato è necessario acquistarla.
-5. **Dove posso trovare altre risorse su Aspose.Cells?**
-   Visita il [Documentazione di Aspose](https://reference.aspose.com/cells/net/) per guide complete e riferimenti API.
+
+**Che cos'è un intervallo denominato con ambito cartella di lavoro?**  
+Un intervallo denominato a cui è possibile accedere da tutti i fogli di una cartella di lavoro di Excel, facilitando riferimenti coerenti ai dati.
+
+**Posso utilizzare intervalli denominati in formule e grafici?**  
+Sì, gli intervalli denominati semplificano la sintassi delle formule e possono essere utilizzati come riferimento nei grafici per aggiornamenti dinamici.
+
+**Come posso risolvere i conflitti con gli intervalli denominati esistenti?**  
+Assicurati che il nuovo intervallo abbia un nome univoco o aggiorna i nomi esistenti per evitare conflitti.
+
+**Aspose.Cells è gratuito?**  
+È disponibile una licenza temporanea per la prova, ma per un utilizzo prolungato è necessario acquistarla.
+
+**Dove posso trovare altre risorse su Aspose.Cells?**  
+Visita il [Documentazione di Aspose](https://reference.aspose.com/cells/net/) per guide complete e riferimenti API.
 
 ## Risorse
 - **Documentazione**: [Documentazione di Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

@@ -138,16 +138,21 @@ Você aprendeu a adicionar cabeçalhos de imagem no Excel usando o Aspose.Cells 
 Para mais leitura e suporte, visite [Documentação do Aspose](https://reference.aspose.com/cells/java/).
 
 ## Seção de perguntas frequentes
-1. **Posso usar outros formatos de imagem?**
-   - Sim, formatos como JPEG, PNG e BMP são suportados.
-2. **Como aplicar cabeçalhos a todas as páginas?**
-   - Remover `setHFDiffFirst(true)` e configurar globalmente.
-3. **E as imagens online?**
-   - Baixe a imagem antes de usá-la, conforme mostrado acima.
-4. **Lidando com arquivos grandes com eficiência?**
-   - Sim, com práticas adequadas de gerenciamento de memória.
-5. **Mais exemplos de recursos do Aspose.Cells?**
-   - Verificar [Exemplos oficiais da Aspose](https://reference.aspose.com/cells/java/).
+
+**Posso usar outros formatos de imagem?**  
+Sim, formatos como JPEG, PNG e BMP são suportados.
+
+**Como aplicar cabeçalhos a todas as páginas?**  
+Remover `setHFDiffFirst(true)` e configurar globalmente.
+
+**E as imagens online?**  
+Baixe a imagem antes de usá-la, conforme mostrado acima.
+
+**Lidando com arquivos grandes com eficiência?**  
+Sim, com práticas adequadas de gerenciamento de memória.
+
+**Mais exemplos de recursos do Aspose.Cells?**  
+Verificar [Exemplos oficiais da Aspose](https://reference.aspose.com/cells/java/).
 
 ## Recursos
 - Documentação: [Documentação do Aspose.Cells para Java](https://reference.aspose.com/cells/java/)

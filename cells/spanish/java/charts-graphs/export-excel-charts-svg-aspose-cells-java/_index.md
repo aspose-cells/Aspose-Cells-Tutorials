@@ -129,16 +129,21 @@ En este tutorial, explicamos cómo exportar gráficos de Excel a SVG con Aspose.
 ¡Pruebe implementar esta función hoy y mejore sus capacidades de manejo de datos basadas en Java!
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es SVG y por qué usarlo para gráficos?**
-   - SVG (gráficos vectoriales escalables) garantiza que las imágenes permanezcan claras en cualquier escala, lo que las hace ideales para gráficos visualizados en diferentes dispositivos o medios de impresión.
-2. **¿Puedo exportar varios gráficos desde un solo archivo Excel usando Aspose.Cells?**
-   - Sí, itere a través de la colección de gráficos en una hoja de trabajo para exportar cada uno individualmente.
-3. **¿Cómo manejo conjuntos de datos grandes al exportar gráficos?**
-   - Optimice procesando únicamente datos esenciales y utilice las prácticas de administración de memoria de Java para lograr eficiencia.
-4. **¿Aspose.Cells es de uso gratuito?**
-   - Está disponible una licencia de prueba, pero para el uso comercial es necesario comprar una licencia completa.
-5. **¿Se puede utilizar este método en aplicaciones web?**
-   - ¡Por supuesto! Los SVG exportados se pueden integrar fácilmente en páginas HTML u otras tecnologías web.
+
+**¿Qué es SVG y por qué usarlo para gráficos?**  
+SVG (gráficos vectoriales escalables) garantiza que las imágenes permanezcan claras en cualquier escala, lo que las hace ideales para gráficos visualizados en diferentes dispositivos o medios de impresión.
+
+**¿Puedo exportar varios gráficos desde un solo archivo Excel usando Aspose.Cells?**  
+Sí, itere a través de la colección de gráficos en una hoja de trabajo para exportar cada uno individualmente.
+
+**¿Cómo manejo conjuntos de datos grandes al exportar gráficos?**  
+Optimice procesando únicamente datos esenciales y utilice las prácticas de administración de memoria de Java para lograr eficiencia.
+
+**¿Aspose.Cells es de uso gratuito?**  
+Está disponible una licencia de prueba, pero para el uso comercial es necesario comprar una licencia completa.
+
+**¿Se puede utilizar este método en aplicaciones web?**  
+¡Por supuesto! Los SVG exportados se pueden integrar fácilmente en páginas HTML u otras tecnologías web.
 
 ## Recursos
 - **Documentación:** [Referencia de Java de Aspose.Cells](https://reference.aspose.com/cells/java/)

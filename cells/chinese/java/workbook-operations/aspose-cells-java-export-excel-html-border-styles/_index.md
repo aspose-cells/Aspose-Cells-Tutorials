@@ -182,20 +182,20 @@ Aspose.Cells for Java 功能多样，可用于各种场景：
 
 ## 常见问题解答部分
 
-1. **Aspose.Cells for Java 用于什么？**
-   - 它是一个以编程方式管理 Excel 电子表格的库，提供读取、写入和转换文件等功能。
+**Aspose.Cells for Java 用于什么？**  
+它是一个以编程方式管理 Excel 电子表格的库，提供读取、写入和转换文件等功能。
 
-2. **导出为 HTML 时如何确保样式一致？**
-   - 使用 `HtmlSaveOptions` 类来配置特定的导出设置，例如类似的边框样式。
+**导出为 HTML 时如何确保样式一致？**  
+使用 `HtmlSaveOptions` 类来配置特定的导出设置，例如类似的边框样式。
 
-3. **Aspose.Cells 能有效处理大型 Excel 文件吗？**
-   - 是的，它是为性能而设计的，但您可能需要针对非常大的数据集调整 JVM 内存设置。
+**Aspose.Cells 能有效处理大型 Excel 文件吗？**  
+是的，它是为性能而设计的，但您可能需要针对非常大的数据集调整 JVM 内存设置。
 
-4. **Aspose.Cells for Java 是否需要许可证？**
-   - 可以免费试用，并且可以从 Aspose 获得临时或完整许可证以供延长使用。
+**Aspose.Cells for Java 是否需要许可证？**  
+可以免费试用，并且可以从 Aspose 获得临时或完整许可证以供延长使用。
 
-5. **在哪里可以找到有关 Aspose.Cells for Java 的更多信息？**
-   - 访问 [Aspose 文档](https://reference.aspose.com/cells/java/) 以获得全面的指南和 API 参考。
+**在哪里可以找到有关 Aspose.Cells for Java 的更多信息？**  
+访问 [Aspose 文档](https://reference.aspose.com/cells/java/) 以获得全面的指南和 API 参考。
 
 ## 资源
 - **文档**：查看详细指南 [Aspose 的参考网站](https://reference。aspose.com/cells/java/).

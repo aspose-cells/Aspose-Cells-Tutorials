@@ -160,16 +160,20 @@ We raden u aan deze oplossing uit te proberen en te zien hoe deze binnen uw toep
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Cells voor .NET?**
-   - Een bibliotheek voor het beheren van Excel-bestanden in .NET-toepassingen.
-2. **Kan ik deze methode gebruiken met grote Excel-bestanden?**
-   - Ja, maar overweeg de besproken strategieën voor prestatie-optimalisatie.
-3. **Hoe ga ik om met uitzonderingen tijdens het kopiëren van rijen?**
-   - Implementeer try-catch-blokken om potentiële fouten op een elegante manier te beheren.
-4. **Is er een licentie vereist voor Aspose.Cells?**
-   - Er is een gratis proefversie beschikbaar. Voor gebruik in productieomgevingen zijn aankoop- of tijdelijke licenties nodig.
-5. **Kan ik rijen naar verschillende werkbladen kopiëren?**
-   - Ja, door het doelwerkblad in uw code te specificeren.
+**Wat is Aspose.Cells voor .NET?**  
+Een bibliotheek voor het beheren van Excel-bestanden in .NET-toepassingen.
+
+**Kan ik deze methode gebruiken met grote Excel-bestanden?**  
+Ja, maar overweeg de besproken strategieën voor prestatie-optimalisatie.
+
+**Hoe ga ik om met uitzonderingen tijdens het kopiëren van rijen?**  
+Implementeer try-catch-blokken om potentiële fouten op een elegante manier te beheren.
+
+**Is er een licentie vereist voor Aspose.Cells?**  
+Er is een gratis proefversie beschikbaar. Voor gebruik in productieomgevingen zijn aankoop- of tijdelijke licenties nodig.
+
+**Kan ik rijen naar verschillende werkbladen kopiëren?**  
+Ja, door het doelwerkblad in uw code te specificeren.
 
 ## Bronnen
 - [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/)

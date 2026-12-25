@@ -150,20 +150,21 @@ Erwägen Sie als nächste Schritte, andere Funktionen von Aspose.Cells zu erkund
 **Probieren Sie es aus:** Implementieren Sie diese Lösung in Ihrem nächsten Projekt und erleben Sie die Vorteile aus erster Hand!
 
 ## FAQ-Bereich (H2)
-1. **Was ist Aspose.Cells?**
-   - Aspose.Cells für Java ist eine Bibliothek zum programmgesteuerten Verwalten von Excel-Dateien, ohne dass Microsoft Office installiert sein muss.
 
-2. **Kann ich Seiteneinstellungen zwischen Arbeitsmappen kopieren?**
-   - Ja, ähnliche Methoden können verwendet werden, um Einstellungen zwischen verschiedenen Arbeitsmappeninstanzen zu übertragen.
+**Was ist Aspose.Cells?**  
+Aspose.Cells für Java ist eine Bibliothek zum programmgesteuerten Verwalten von Excel-Dateien, ohne dass Microsoft Office installiert sein muss.
 
-3. **Ist diese Funktion in anderen Programmiersprachen verfügbar?**
-   - Aspose.Cells bietet ähnliche Funktionen für .NET, C++ und mehr.
+**Kann ich Seiteneinstellungen zwischen Arbeitsmappen kopieren?**  
+Ja, ähnliche Methoden können verwendet werden, um Einstellungen zwischen verschiedenen Arbeitsmappeninstanzen zu übertragen.
 
-4. **Was sind die Systemanforderungen für die Verwendung von Aspose.Cells Java?**
-   - Erfordert JDK 8 oder höher; keine spezifischen Betriebssystemabhängigkeiten, da es auf jeder Plattform läuft, die Java unterstützt.
+**Ist diese Funktion in anderen Programmiersprachen verfügbar?**  
+Aspose.Cells bietet ähnliche Funktionen für .NET, C++ und mehr.
 
-5. **Wie gehe ich mit Fehlern beim Kopieren der Seiteneinrichtung um?**
-   - Implementieren Sie eine Ausnahmebehandlung für wichtige Vorgänge, um potenzielle Probleme elegant zu bewältigen.
+**Was sind die Systemanforderungen für die Verwendung von Aspose.Cells Java?**  
+Erfordert JDK 8 oder höher; keine spezifischen Betriebssystemabhängigkeiten, da es auf jeder Plattform läuft, die Java unterstützt.
+
+**Wie gehe ich mit Fehlern beim Kopieren der Seiteneinrichtung um?**  
+Implementieren Sie eine Ausnahmebehandlung für wichtige Vorgänge, um potenzielle Probleme elegant zu bewältigen.
 
 ## Ressourcen
 - **Dokumentation:** [Aspose.Cells Java-Referenz](https://reference.aspose.com/cells/java/)

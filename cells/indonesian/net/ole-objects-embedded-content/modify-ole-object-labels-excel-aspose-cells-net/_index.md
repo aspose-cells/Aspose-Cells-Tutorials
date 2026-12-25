@@ -112,20 +112,21 @@ Saat bekerja dengan file besar atau sejumlah objek OLE:
 Anda kini telah mempelajari cara mengakses dan mengubah label objek OLE menggunakan Aspose.Cells untuk .NET. Kemampuan ini dapat meningkatkan kemampuan Anda untuk mengotomatiskan dan menyederhanakan manajemen berkas Excel dalam aplikasi Anda secara signifikan. Untuk eksplorasi lebih lanjut, pertimbangkan untuk mempelajari fitur lain yang ditawarkan oleh Aspose.Cells seperti manipulasi bagan atau fungsi impor/ekspor data.
 
 ## GYIK szekció
-1. **Apa itu objek OLE di Excel?**
-   Objek OLE (Object Linking and Embedding) memungkinkan penyematan berkas dari berbagai aplikasi ke dalam lembar Excel.
 
-2. **Bisakah saya memodifikasi beberapa objek OLE sekaligus dengan Aspose.Cells?**
-   Igen, végigmehetsz a `OleObjects` koleksi untuk mengakses dan memodifikasi setiap objek secara individual.
+**Apa itu objek OLE di Excel?**  
+Objek OLE (Object Linking and Embedding) memungkinkan penyematan berkas dari berbagai aplikasi ke dalam lembar Excel.
 
-3. **Apakah ada batasan jumlah objek OLE yang dapat saya tangani dalam file Excel menggunakan Aspose.Cells?**
-   Bár az Aspose.Cells hatékonyan kezeli a nagy fájlokat, a teljesítménye a rendszer erőforrásaitól függően változhat.
+**Bisakah saya memodifikasi beberapa objek OLE sekaligus dengan Aspose.Cells?**  
+Igen, végigmehetsz a `OleObjects` koleksi untuk mengakses dan memodifikasi setiap objek secara individual.
 
-4. **Bagaimana cara menangani kesalahan saat mengakses objek OLE?**
-   Terapkan blok try-catch untuk mengelola pengecualian yang mungkin terjadi selama manipulasi file dengan baik.
+**Apakah ada batasan jumlah objek OLE yang dapat saya tangani dalam file Excel menggunakan Aspose.Cells?**  
+Bár az Aspose.Cells hatékonyan kezeli a nagy fájlokat, a teljesítménye a rendszer erőforrásaitól függően változhat.
 
-5. **Dapatkah saya menggunakan Aspose.Cells untuk .NET di lingkungan non-.NET?**
-   Meskipun terutama dirancang untuk .NET, Aspose menawarkan versi pustakanya untuk lingkungan lain seperti Java dan C++.
+**Bagaimana cara menangani kesalahan saat mengakses objek OLE?**  
+Terapkan blok try-catch untuk mengelola pengecualian yang mungkin terjadi selama manipulasi file dengan baik.
+
+**Dapatkah saya menggunakan Aspose.Cells untuk .NET di lingkungan non-.NET?**  
+Meskipun terutama dirancang untuk .NET, Aspose menawarkan versi pustakanya untuk lingkungan lain seperti Java dan C++.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

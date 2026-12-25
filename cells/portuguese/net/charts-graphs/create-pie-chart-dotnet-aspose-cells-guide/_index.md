@@ -232,20 +232,20 @@ Pronto para levar suas habilidades de visualização de dados para o próximo n�
 
 ## Seção de perguntas frequentes
 
-1. **Para que serve o Aspose.Cells?**
-   - É uma biblioteca para gerenciar arquivos do Excel programaticamente, permitindo que você crie, modifique e analise planilhas.
+**Para que serve o Aspose.Cells?**  
+É uma biblioteca para gerenciar arquivos do Excel programaticamente, permitindo que você crie, modifique e analise planilhas.
 
-2. **Posso usar o Aspose.Cells sem uma licença?**
-   - Sim, mas com limitações. Uma avaliação gratuita ou uma licença temporária permite acesso total aos recursos.
+**Posso usar o Aspose.Cells sem uma licença?**  
+Sim, mas com limitações. Uma avaliação gratuita ou uma licença temporária permite acesso total aos recursos.
 
-3. **Como posso personalizar ainda mais a aparência do meu gráfico de pizza?**
-   - Use propriedades adicionais como `pie.NSeries[0].Area.Formatting` para maior controle sobre a estética.
+**Como posso personalizar ainda mais a aparência do meu gráfico de pizza?**  
+Use propriedades adicionais como `pie.NSeries[0].Area.Formatting` para maior controle sobre a estética.
 
-4. **Quais são alguns problemas comuns ao criar gráficos no Aspose.Cells?**
-   - Certifique-se de que os intervalos de dados estejam especificados corretamente e que você tenha configurado todas as propriedades necessárias do gráfico antes da renderização.
+**Quais são alguns problemas comuns ao criar gráficos no Aspose.Cells?**  
+Certifique-se de que os intervalos de dados estejam especificados corretamente e que você tenha configurado todas as propriedades necessárias do gráfico antes da renderização.
 
-5. **Como posso integrar o Aspose.Cells com outras bibliotecas .NET?**
-   - Use o Aspose.Cells como parte de uma solução .NET maior, aproveitando seus recursos junto com outras bibliotecas para aplicativos abrangentes.
+**Como posso integrar o Aspose.Cells com outras bibliotecas .NET?**  
+Use o Aspose.Cells como parte de uma solução .NET maior, aproveitando seus recursos junto com outras bibliotecas para aplicativos abrangentes.
 
 ## Recursos
 

@@ -127,16 +127,21 @@ Du har nu bemästrat hur man anpassar diagrametiketter i Excel-filer med hjälp 
 Nästa steg? Utforska mer av vad Aspose.Cells erbjuder genom att dyka ner i dess omfattande dokumentation eller experimentera med andra funktioner som diagramtyper och avancerad formatering.
 
 ## FAQ-sektion
-1. **Vad används Aspose.Cells för .NET till?**
-   - Det är ett bibliotek för att automatisera Excel-uppgifter i .NET-applikationer, inklusive att skapa, ändra och exportera kalkylblad.
-2. **Kan jag anpassa andra diagram än cirkeldiagram?**
-   - Ja, metoden kan anpassas för stapeldiagram, linjediagram och mer komplexa diagramtyper.
-3. **Hur fungerar lokalisering med Aspose.Cells?**
-   - Genom att använda `GlobalizationSettings`kan du skräddarsy innehåll baserat på kulturella miljöer som definieras av lokala identifierare (LCID).
-4. **Är det möjligt att hantera stora Excel-filer effektivt?**
-   - Absolut, Aspose.Cells stöder olika optimeringstekniker för att hantera stora datamängder.
-5. **Vad ska jag göra om diagrammets etiketter inte ändras som förväntat?**
-   - Dubbelkolla din `GetOtherName` metodlogik och se till att arbetsbokens systemspråk matchar dina förväntningar.
+
+**Vad används Aspose.Cells för .NET till?**  
+Det är ett bibliotek för att automatisera Excel-uppgifter i .NET-applikationer, inklusive att skapa, ändra och exportera kalkylblad.
+
+**Kan jag anpassa andra diagram än cirkeldiagram?**  
+Ja, metoden kan anpassas för stapeldiagram, linjediagram och mer komplexa diagramtyper.
+
+**Hur fungerar lokalisering med Aspose.Cells?**  
+Genom att använda `GlobalizationSettings`kan du skräddarsy innehåll baserat på kulturella miljöer som definieras av lokala identifierare (LCID).
+
+**Är det möjligt att hantera stora Excel-filer effektivt?**  
+Absolut, Aspose.Cells stöder olika optimeringstekniker för att hantera stora datamängder.
+
+**Vad ska jag göra om diagrammets etiketter inte ändras som förväntat?**  
+Dubbelkolla din `GetOtherName` metodlogik och se till att arbetsbokens systemspråk matchar dina förväntningar.
 
 ## Resurser
 - [Aspose.Cells .NET-dokumentation](https://reference.aspose.com/cells/net/)

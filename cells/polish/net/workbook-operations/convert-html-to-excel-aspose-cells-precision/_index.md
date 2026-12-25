@@ -173,16 +173,21 @@ W tym samouczku nauczysz się, jak konwertować zawartość HTML do skoroszytu p
 **Gotowy na kolejny krok?** Wdrażaj te techniki w swoich projektach już dziś!
 
 ## Sekcja FAQ
-1. **Jak zachować precyzję liczb podczas konwersji kodu HTML do programu Excel?**
-   - Używać `HtmlLoadOptions` z `KeepPrecision = true`.
-2. **Czy Aspose.Cells może wydajnie obsługiwać duże pliki HTML?**
-   - Tak, jest zoptymalizowany pod kątem wydajności i może przetwarzać duże zbiory danych.
-3. **Czy potrzebuję licencji, aby korzystać z pełnej funkcjonalności?**
-   - Tymczasowa lub zakupiona licencja odblokowuje wszystkie funkcje bez ograniczeń.
-4. **Czy to rozwiązanie jest zgodne z projektami .NET Core?**
-   - Oczywiście, Aspose.Cells obsługuje zarówno .NET Framework, jak i .NET Core.
-5. **Jakie są najczęstsze problemy występujące podczas konwersji?**
-   - Upewnij się, że kod HTML jest poprawny; jeśli nie, rozważ jego wstępne przetworzenie przed konwersją.
+
+**Jak zachować precyzję liczb podczas konwersji kodu HTML do programu Excel?**  
+Używać `HtmlLoadOptions` z `KeepPrecision = true`.
+
+**Czy Aspose.Cells może wydajnie obsługiwać duże pliki HTML?**  
+Tak, jest zoptymalizowany pod kątem wydajności i może przetwarzać duże zbiory danych.
+
+**Czy potrzebuję licencji, aby korzystać z pełnej funkcjonalności?**  
+Tymczasowa lub zakupiona licencja odblokowuje wszystkie funkcje bez ograniczeń.
+
+**Czy to rozwiązanie jest zgodne z projektami .NET Core?**  
+Oczywiście, Aspose.Cells obsługuje zarówno .NET Framework, jak i .NET Core.
+
+**Jakie są najczęstsze problemy występujące podczas konwersji?**  
+Upewnij się, że kod HTML jest poprawny; jeśli nie, rozważ jego wstępne przetworzenie przed konwersją.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/)

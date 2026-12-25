@@ -119,16 +119,20 @@ Untuk penjelajahan lebih jauh, pertimbangkan untuk bereksperimen dengan format k
 
 ## GYIK szekció
 
-1. **Mi a különbség az XPS és a PDF között?**
-   - Keduanya adalah format tata letak tetap, tetapi XPS dikembangkan oleh Microsoft sementara PDF oleh Adobe.
-2. **Bisakah saya mengonversi beberapa lembar dalam berkas Excel menjadi satu dokumen XPS?**
-   - Ya, Aspose.Cells menangani semua lembar buku kerja selama konversi.
-3. **Bagaimana cara memastikan XPS yang dikonversi mempertahankan format dari Excel?**
-   - Aspose.Cells dirancang untuk mempertahankan sebagian besar fitur pemformatan selama konversi.
-4. **Apakah ada cara untuk mengonversi beberapa file sekaligus secara batch?**
-   - Terapkan loop dalam aplikasi Java Anda untuk memproses beberapa file secara berurutan.
-5. **Bisakah saya menggunakan metode ini untuk kumpulan data besar tanpa masalah kinerja?**
-   - Ya, mengoptimalkan penggunaan memori dan menggunakan praktik penanganan data yang efisien dapat mengurangi masalah kinerja.
+**Mi a különbség az XPS és a PDF között?**  
+Keduanya adalah format tata letak tetap, tetapi XPS dikembangkan oleh Microsoft sementara PDF oleh Adobe.
+
+**Bisakah saya mengonversi beberapa lembar dalam berkas Excel menjadi satu dokumen XPS?**  
+Ya, Aspose.Cells menangani semua lembar buku kerja selama konversi.
+
+**Bagaimana cara memastikan XPS yang dikonversi mempertahankan format dari Excel?**  
+Aspose.Cells dirancang untuk mempertahankan sebagian besar fitur pemformatan selama konversi.
+
+**Apakah ada cara untuk mengonversi beberapa file sekaligus secara batch?**  
+Terapkan loop dalam aplikasi Java Anda untuk memproses beberapa file secara berurutan.
+
+**Bisakah saya menggunakan metode ini untuk kumpulan data besar tanpa masalah kinerja?**  
+Ya, mengoptimalkan penggunaan memori dan menggunakan praktik penanganan data yang efisien dapat mengurangi masalah kinerja.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

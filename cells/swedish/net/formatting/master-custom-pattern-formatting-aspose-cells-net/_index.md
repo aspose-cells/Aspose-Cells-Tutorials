@@ -143,20 +143,20 @@ Den här handledningen har utforskat hur man använder anpassad mönsterformater
 
 ## Vanliga frågor (H2)
 
-1. **Hur använder jag olika anpassade format?**
-   - Använd specifika formatkoder i `st.Custom` enligt Excel-formateringsdokumentationen.
+**Hur använder jag olika anpassade format?**  
+Använd specifika formatkoder i `st.Custom` enligt Excel-formateringsdokumentationen.
 
-2. **Kan jag manipulera flera kalkylblad samtidigt?**
-   - Ja, iterera över `Worksheets` samling och tillämpa ändringarna på varje ark individuellt.
+**Kan jag manipulera flera kalkylblad samtidigt?**  
+Ja, iterera över `Worksheets` samling och tillämpa ändringarna på varje ark individuellt.
 
-3. **Vad händer om mitt anpassade mönster inte visas korrekt?**
-   - Dubbelkolla din kod för syntaxfel och se till att du använder giltiga formatkoder.
+**Vad händer om mitt anpassade mönster inte visas korrekt?**  
+Dubbelkolla din kod för syntaxfel och se till att du använder giltiga formatkoder.
 
-4. **Är Aspose.Cells kompatibelt med alla Excel-versioner?**
-   - Ja, den stöder ett brett utbud av Excel-filformat, inklusive XLS, XLSX och fler.
+**Är Aspose.Cells kompatibelt med alla Excel-versioner?**  
+Ja, den stöder ett brett utbud av Excel-filformat, inklusive XLS, XLSX och fler.
 
-5. **Hur hanterar jag stora datamängder effektivt?**
-   - Använd strömningsbehandlingstekniker och optimera minnesanvändningen genom att släppa oanvända objekt omedelbart.
+**Hur hanterar jag stora datamängder effektivt?**  
+Använd strömningsbehandlingstekniker och optimera minnesanvändningen genom att släppa oanvända objekt omedelbart.
 
 ## Resurser
 - [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/)

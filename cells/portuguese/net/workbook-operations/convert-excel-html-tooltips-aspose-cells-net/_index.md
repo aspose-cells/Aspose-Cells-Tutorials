@@ -120,20 +120,20 @@ Experimente implementar esta solução em seus projetos para ver como ela transf
 
 ## Seção de perguntas frequentes
 
-1. **Qual é o uso principal das dicas de ferramentas na conversão de HTML?**
-   - As dicas de ferramentas fornecem contexto e informações adicionais, melhorando a interação do usuário sem desorganizar o espaço visual.
+**Qual é o uso principal das dicas de ferramentas na conversão de HTML?**  
+As dicas de ferramentas fornecem contexto e informações adicionais, melhorando a interação do usuário sem desorganizar o espaço visual.
 
-2. **Como soluciono problemas com a instalação do Aspose.Cells?**
-   - Certifique-se de ter a versão correta do .NET instalada e que as referências do seu projeto estejam atualizadas.
+**Como soluciono problemas com a instalação do Aspose.Cells?**  
+Certifique-se de ter a versão correta do .NET instalada e que as referências do seu projeto estejam atualizadas.
 
-3. **Posso converter arquivos grandes do Excel para HTML com eficiência?**
-   - Sim, otimizando o uso de recursos e gerenciando a memória de forma eficaz, conforme discutido nas considerações de desempenho.
+**Posso converter arquivos grandes do Excel para HTML com eficiência?**  
+Sim, otimizando o uso de recursos e gerenciando a memória de forma eficaz, conforme discutido nas considerações de desempenho.
 
-4. **Existe um limite para o tamanho do arquivo para conversão?**
-   - O Aspose.Cells suporta arquivos grandes, mas o desempenho pode variar dependendo dos recursos do sistema.
+**Existe um limite para o tamanho do arquivo para conversão?**  
+O Aspose.Cells suporta arquivos grandes, mas o desempenho pode variar dependendo dos recursos do sistema.
 
-5. **Como posso solicitar uma licença temporária?**
-   - Visite o [Site Aspose](https://purchase.aspose.com/temporary-license/) para solicitar uma licença temporária.
+**Como posso solicitar uma licença temporária?**  
+Visite o [Site Aspose](https://purchase.aspose.com/temporary-license/) para solicitar uma licença temporária.
 
 ## Recursos
 - **Documentação**: Explore guias detalhados e referências de API em [Documentação Aspose](https://reference.aspose.com/cells/net/).

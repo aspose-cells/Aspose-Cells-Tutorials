@@ -142,16 +142,21 @@ Aspose.Cells for Java kullanarak bir Excel dosyasında belge sürümünün nası
 - Kapsamlı keşfedin [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/java/) Daha fazla özellik için.
 
 ## SSS Bölümü
-1. **Java için Aspose.Cells nedir?**
-   - Java uygulamalarında Excel dosyalarını yönetmek için geniş bir format ve özellik yelpazesini destekleyen sağlam bir kütüphane.
-2. **İnternet bağlantısı olmadan Aspose.Cells'i kullanabilir miyim?**
-   - Evet, kurulduktan sonra sisteminizde yerel olarak çalışır.
-3. **Aspose.Cells ile büyük Excel dosyalarını nasıl işlerim?**
-   - Verileri parçalar halinde işleyerek veya daha yeni sürümlerde bulunan akış API'lerini kullanarak bellek kullanımını optimize edin.
-4. **Sürüm oluşturma gibi belge özelliklerini ayarlamanın faydaları nelerdir?**
-   - Özellikle işbirlikli projelerde, birden fazla belge arasında tutarlılık ve izlenebilirliğin sağlanmasına yardımcı olur.
-5. **Java için Aspose.Cells'i kullanmanın bir maliyeti var mı?**
-   - Ücretsiz deneme sürümü mevcut ancak üretim amaçlı kullanım için lisans gerekiyor.
+
+**Java için Aspose.Cells nedir?**  
+Java uygulamalarında Excel dosyalarını yönetmek için geniş bir format ve özellik yelpazesini destekleyen sağlam bir kütüphane.
+
+**İnternet bağlantısı olmadan Aspose.Cells'i kullanabilir miyim?**  
+Evet, kurulduktan sonra sisteminizde yerel olarak çalışır.
+
+**Aspose.Cells ile büyük Excel dosyalarını nasıl işlerim?**  
+Verileri parçalar halinde işleyerek veya daha yeni sürümlerde bulunan akış API'lerini kullanarak bellek kullanımını optimize edin.
+
+**Sürüm oluşturma gibi belge özelliklerini ayarlamanın faydaları nelerdir?**  
+Özellikle işbirlikli projelerde, birden fazla belge arasında tutarlılık ve izlenebilirliğin sağlanmasına yardımcı olur.
+
+**Java için Aspose.Cells'i kullanmanın bir maliyeti var mı?**  
+Ücretsiz deneme sürümü mevcut ancak üretim amaçlı kullanım için lisans gerekiyor.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/java/)

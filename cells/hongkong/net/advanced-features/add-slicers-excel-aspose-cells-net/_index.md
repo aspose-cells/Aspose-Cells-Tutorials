@@ -116,16 +116,22 @@ license.SetLicense("Aspose.Total.NET.lic");
 透過遵循本指南，您將學習如何使用 Aspose.Cells for .NET 以程式設計方式載入 Excel 檔案、存取其中的特定元素以及新增切片器。現在您已經掌握了這些技能，請考慮探索 Aspose.Cells 的更多功能以增強您的資料管理能力。
 **後續步驟：** 嘗試將這些技術整合到更大的專案中或探索其他 Aspose.Cells 功能，如圖表和資料透視表。
 ## 常見問題部分
-1. **如何使用切片器處理大型 Excel 檔案？**
-   - 使用 Aspose.Cells 提供的記憶體高效方法，例如流 API。
-2. **我可以為同一張表添加多個切片器嗎？**
-   - 是的，透過呼叫來建立額外的切片器 `worksheet.Slicers.Add()` 具有不同的參數。
-3. **如果我的切片器沒有出現在 Excel 中呢？**
-   - 確保輸出目錄路徑正確且工作簿保存成功。
-4. **我可以透過編程自訂切片器的外觀嗎？**
-   - 是的，Aspose.Cells 允許透過附加屬性自訂切片器樣式。
-5. **Aspose.Cells 是否支援其他檔案格式？**
-   - 是的，Aspose.Cells 支援各種檔案格式，包括 XLSX、CSV 等。
+
+**如何使用切片器處理大型 Excel 檔案？**  
+使用 Aspose.Cells 提供的記憶體高效方法，例如流 API。
+
+**我可以為同一張表添加多個切片器嗎？**  
+是的，透過呼叫來建立額外的切片器 `worksheet.Slicers.Add()` 具有不同的參數。
+
+**如果我的切片器沒有出現在 Excel 中呢？**  
+確保輸出目錄路徑正確且工作簿保存成功。
+
+**我可以透過編程自訂切片器的外觀嗎？**  
+是的，Aspose.Cells 允許透過附加屬性自訂切片器樣式。
+
+**Aspose.Cells 是否支援其他檔案格式？**  
+是的，Aspose.Cells 支援各種檔案格式，包括 XLSX、CSV 等。
+
 ## 資源
 - [Aspose.Cells文檔](https://reference.aspose.com/cells/net/)
 - [下載 Aspose.Cells for .NET](https://releases.aspose.com/cells/net/)

@@ -118,16 +118,21 @@ Você aprendeu a manipular a visibilidade das guias do Excel usando o Aspose.Cel
 **Próximos passos**: Integre a funcionalidade de exibição de guias em um aplicativo maior ou automatize seu processo de geração de relatórios com este novo recurso!
 
 ## Seção de perguntas frequentes
-1. **Como faço para ocultar as guias em vez de mostrá-las?**
-   - Definir `showTabs` para `false`: `workbook.getSettings().setShowTabs(false);`
-2. **Quais formatos de arquivo o Aspose.Cells suporta?**
-   - Ele suporta vários formatos como XLS, XLSX, CSV e muito mais.
-3. **Posso usar Aspose.Cells com outras bibliotecas Java?**
-   - Sim, ele se integra bem com bibliotecas para tarefas como conectividade de banco de dados ou criação de serviços web.
-4. **E se meu aplicativo gerar um `FileNotFoundException` ao carregar um arquivo Excel?**
-   - Verifique se o caminho do arquivo está correto e se o arquivo existe no local especificado.
-5. **Como posso otimizar o desempenho ao processar arquivos grandes?**
-   - Considere usar a API de streaming do Aspose.Cells para manipular dados em blocos em vez de carregar pastas de trabalho inteiras na memória.
+
+**Como faço para ocultar as guias em vez de mostrá-las?**  
+Definir `showTabs` para `false`: `workbook.getSettings().setShowTabs(false);`
+
+**Quais formatos de arquivo o Aspose.Cells suporta?**  
+Ele suporta vários formatos como XLS, XLSX, CSV e muito mais.
+
+**Posso usar Aspose.Cells com outras bibliotecas Java?**  
+Sim, ele se integra bem com bibliotecas para tarefas como conectividade de banco de dados ou criação de serviços web.
+
+**E se meu aplicativo gerar um `FileNotFoundException` ao carregar um arquivo Excel?**  
+Verifique se o caminho do arquivo está correto e se o arquivo existe no local especificado.
+
+**Como posso otimizar o desempenho ao processar arquivos grandes?**  
+Considere usar a API de streaming do Aspose.Cells para manipular dados em blocos em vez de carregar pastas de trabalho inteiras na memória.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/cells/java/)

@@ -134,16 +134,20 @@ fstream.Close();
 
 ## 常見問題部分（H2）
 
-1. **什麼是 Aspose.Cells？**
-   - 用於在 .NET 環境中管理 Excel 檔案的綜合庫。
-2. **如何獲得免費試用許可證？**
-   - 訪問 [Aspose 臨時許可證頁面](https://purchase.aspose.com/temporary-license/) 請求一個。
-3. **我可以同時從多個工作表匯出資料嗎？**
-   - 是的，迭代 `Workbook.Worksheets` 並對每個工作表使用類似的邏輯。
-4. **Aspose.Cells 支援哪些檔案格式？**
-   - 它支援多種格式，包括 XLS、XLSX、CSV 等。
-5. **處理文件時如何處理異常？**
-   - 圍繞檔案操作實作 try-catch 區塊以優雅地處理錯誤。
+**什麼是 Aspose.Cells？**  
+用於在 .NET 環境中管理 Excel 檔案的綜合庫。
+
+**如何獲得免費試用許可證？**  
+訪問 [Aspose 臨時許可證頁面](https://purchase.aspose.com/temporary-license/) 請求一個。
+
+**我可以同時從多個工作表匯出資料嗎？**  
+是的，迭代 `Workbook.Worksheets` 並對每個工作表使用類似的邏輯。
+
+**Aspose.Cells 支援哪些檔案格式？**  
+它支援多種格式，包括 XLS、XLSX、CSV 等。
+
+**處理文件時如何處理異常？**  
+圍繞檔案操作實作 try-catch 區塊以優雅地處理錯誤。
 
 ## 資源（H2）
 

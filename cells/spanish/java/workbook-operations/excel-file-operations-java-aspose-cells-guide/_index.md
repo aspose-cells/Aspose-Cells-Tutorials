@@ -173,16 +173,20 @@ En este tutorial, aprendió a cargar un libro de Excel con Aspose.Cells Java y a
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo manejo archivos grandes de Excel con Aspose.Cells?**
-   - Utilice técnicas de gestión de memoria eficientes y optimice las operaciones de lectura/escritura.
-2. **¿Puedo modificar un archivo Excel existente usando Aspose.Cells Java?**
-   - Sí, puedes cargar el archivo, realizar cambios y guardarlo nuevamente en el disco sin problemas.
-3. **¿Cuáles son los requisitos del sistema para ejecutar Aspose.Cells Java?**
-   - Se recomienda una versión JDK 8 o superior junto con el IDE de su elección.
-4. **¿Hay alguna manera de manejar errores durante la carga del libro de trabajo?**
-   - Implemente el manejo de excepciones en su código para detectar y gestionar cualquier problema de manera efectiva.
-5. **¿Cómo puedo comprobar si un rango con nombre tiene enlaces externos?**
-   - Utilice el `getReferredAreas(true)` método e inspeccionar cada uno `ReferredArea` para enlaces externos.
+**¿Cómo manejo archivos grandes de Excel con Aspose.Cells?**  
+Utilice técnicas de gestión de memoria eficientes y optimice las operaciones de lectura/escritura.
+
+**¿Puedo modificar un archivo Excel existente usando Aspose.Cells Java?**  
+Sí, puedes cargar el archivo, realizar cambios y guardarlo nuevamente en el disco sin problemas.
+
+**¿Cuáles son los requisitos del sistema para ejecutar Aspose.Cells Java?**  
+Se recomienda una versión JDK 8 o superior junto con el IDE de su elección.
+
+**¿Hay alguna manera de manejar errores durante la carga del libro de trabajo?**  
+Implemente el manejo de excepciones en su código para detectar y gestionar cualquier problema de manera efectiva.
+
+**¿Cómo puedo comprobar si un rango con nombre tiene enlaces externos?**  
+Utilice el `getReferredAreas(true)` método e inspeccionar cada uno `ReferredArea` para enlaces externos.
 
 ## Recursos
 - [Documentación de Aspose.Cells](https://reference.aspose.com/cells/java)

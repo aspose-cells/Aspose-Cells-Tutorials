@@ -140,20 +140,20 @@ I prossimi passi potrebbero includere l'esplorazione di funzionalità più avanz
 
 ## Sezione FAQ
 
-1. **Qual è lo scopo della convalida cellulare?**
-   - Per garantire che i dati immessi nelle celle soddisfino criteri specifici, mantenendo l'integrità dei dati.
-   
-2. **Posso convalidare valori non decimali utilizzando Aspose.Cells?**
-   - Sì, puoi applicare e verificare diversi tipi di convalide, come la lunghezza del testo o i formati della data.
+**Qual è lo scopo della convalida cellulare?**  
+Per garantire che i dati immessi nelle celle soddisfino criteri specifici, mantenendo l'integrità dei dati.
 
-3. **Come posso gestire più regole di convalida in una singola cella?**
-   - Utilizzare il `ValidationCollection` per gestire più regole per una determinata cella.
+**Posso convalidare valori non decimali utilizzando Aspose.Cells?**  
+Sì, puoi applicare e verificare diversi tipi di convalide, come la lunghezza del testo o i formati della data.
 
-4. **Quali sono le opzioni di licenza disponibili per Aspose.Cells?**
-   - Le opzioni includono prove gratuite, licenze temporanee per scopi di valutazione e acquisti commerciali per un utilizzo continuativo.
+**Come posso gestire più regole di convalida in una singola cella?**  
+Utilizzare il `ValidationCollection` per gestire più regole per una determinata cella.
 
-5. **Come posso ottimizzare le prestazioni quando lavoro con file Excel di grandi dimensioni?**
-   - Limita l'accesso ai dati richiesti, gestisci la memoria in modo efficiente e utilizza i metodi ottimizzati di Aspose.
+**Quali sono le opzioni di licenza disponibili per Aspose.Cells?**  
+Le opzioni includono prove gratuite, licenze temporanee per scopi di valutazione e acquisti commerciali per un utilizzo continuativo.
+
+**Come posso ottimizzare le prestazioni quando lavoro con file Excel di grandi dimensioni?**  
+Limita l'accesso ai dati richiesti, gestisci la memoria in modo efficiente e utilizza i metodi ottimizzati di Aspose.
 
 ## Risorse
 

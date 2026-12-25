@@ -162,20 +162,20 @@ Untuk dokumentasi dan sumber daya yang lebih rinci, kunjungi [Aspose.Cells dokum
 
 ## GYIK szekció
 
-1. **Apa perbedaan antara enkripsi ODS dan perlindungan kata sandi di Excel?**
-   Meskipun kedua metode membatasi akses, Aspose.Cells menyediakan API yang kuat untuk kontrol terprogram atas file ODS.
+**Apa perbedaan antara enkripsi ODS dan perlindungan kata sandi di Excel?**  
+Meskipun kedua metode membatasi akses, Aspose.Cells menyediakan API yang kuat untuk kontrol terprogram atas file ODS.
 
-2. **Dapatkah saya menggunakan Aspose.Cells untuk mengenkripsi PDF juga?**
-   Ya, Aspose.Cells dapat menangani berbagai format file termasuk PDF dengan pustaka saudaranya, Aspose.PDF untuk .NET.
+**Dapatkah saya menggunakan Aspose.Cells untuk mengenkripsi PDF juga?**  
+Ya, Aspose.Cells dapat menangani berbagai format file termasuk PDF dengan pustaka saudaranya, Aspose.PDF untuk .NET.
 
-3. **Bagaimana cara memecahkan masalah upaya enkripsi yang gagal?**
-   Periksa keakuratan kata sandi Anda dan pastikan jalur berkas sudah benar.
+**Bagaimana cara memecahkan masalah upaya enkripsi yang gagal?**  
+Periksa keakuratan kata sandi Anda dan pastikan jalur berkas sudah benar.
 
-4. **Lehetséges az Aspose.Cells integrálása felhőszolgáltatásokkal?**
-   Tentu saja! Anda dapat mengintegrasikannya dengan solusi penyimpanan cloud seperti AWS S3 atau Azure Blob Storage untuk manajemen data yang lebih baik.
+**Lehetséges az Aspose.Cells integrálása felhőszolgáltatásokkal?**  
+Tentu saja! Anda dapat mengintegrasikannya dengan solusi penyimpanan cloud seperti AWS S3 atau Azure Blob Storage untuk manajemen data yang lebih baik.
 
-5. **Apa yang harus saya lakukan jika berkas saya yang didekripsi ternyata rusak?**
-   Verifikasi kata sandi dan pastikan tidak ada kesalahan yang terjadi selama proses dekripsi. Pertimbangkan untuk mengenkripsi dan mendekripsi ulang guna menguji integritas berkas.
+**Apa yang harus saya lakukan jika berkas saya yang didekripsi ternyata rusak?**  
+Verifikasi kata sandi dan pastikan tidak ada kesalahan yang terjadi selama proses dekripsi. Pertimbangkan untuk mengenkripsi dan mendekripsi ulang guna menguji integritas berkas.
 
 ## Erőforrás
 

@@ -163,17 +163,18 @@ Os próximos passos incluem explorar mais recursos do Aspose.Cells ou integrá-l
 **Tente implementar esta solução** no seu projeto hoje e experimente a facilidade de lidar com conjuntos de dados globais!
 
 ## Seção de perguntas frequentes
-1. **O que é `CultureInfo`?**
-   - É uma classe .NET que fornece informações de formatação específicas da cultura, cruciais para análise de data e hora.
 
-2. **Posso usar o Aspose.Cells com outras linguagens de programação?**
-   - Sim, o Aspose.Cells suporta diversas plataformas e linguagens, incluindo Java, Python, etc.
+**O que é `CultureInfo`?**  
+É uma classe .NET que fornece informações de formatação específicas da cultura, cruciais para análise de data e hora.
 
-3. **Como lidar com diferentes localidades no Aspose.Cells?**
-   - Configurar `CultureInfo` conforme mostrado para gerenciar formatos de data específicos de localidade.
+**Posso usar o Aspose.Cells com outras linguagens de programação?**  
+Sim, o Aspose.Cells suporta diversas plataformas e linguagens, incluindo Java, Python, etc.
 
-4. **Existe um limite para o número de pastas de trabalho que posso processar ao mesmo tempo?**
-   - O processamento de grandes números deve ser gerenciado por meio de técnicas de processamento em lote e otimização de memória.
+**Como lidar com diferentes localidades no Aspose.Cells?**  
+Configurar `CultureInfo` conforme mostrado para gerenciar formatos de data específicos de localidade.
 
-5. **Onde encontro mais recursos sobre o Aspose.Cells?**
-   - Visite o [documentação oficial](https://reference.aspose.com/cells/net/) para guias abrangentes e referências de API.
+**Existe um limite para o número de pastas de trabalho que posso processar ao mesmo tempo?**  
+O processamento de grandes números deve ser gerenciado por meio de técnicas de processamento em lote e otimização de memória.
+
+**Onde encontro mais recursos sobre o Aspose.Cells?**  
+Visite o [documentação oficial](https://reference.aspose.com/cells/net/) para guias abrangentes e referências de API.

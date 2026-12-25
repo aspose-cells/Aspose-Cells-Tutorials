@@ -110,16 +110,22 @@ Saat menggunakan Aspose.Cells, mengoptimalkan kinerja sangatlah penting:
 Kini Anda memiliki pemahaman dasar tentang cara membuat dan menyimpan buku kerja Excel menggunakan Aspose.Cells di Java. Untuk lebih meningkatkan keterampilan Anda, jelajahi fitur-fitur tambahan seperti penghitungan rumus, pembuatan bagan, dan opsi gaya yang tersedia dalam pustaka.
 Langkah selanjutnya dapat melibatkan pengintegrasian fungsi-fungsi ini ke dalam proyek yang lebih besar atau mengeksplorasi pustaka lain untuk solusi manajemen data yang komprehensif.
 ## GYIK szekció
-1. **Apa itu Aspose.Cells untuk Java?**
-   - Ini adalah pustaka yang memungkinkan manipulasi berkas Excel dalam aplikasi Java.
-2. **Bagaimana cara menginstal Aspose.Cells menggunakan Gradle?**
-   - Add hozzá a `aspose-cells` ketergantungan pada anda `build.gradle`.
-3. **Bisakah saya membuat bagan dengan Aspose.Cells?**
-   - Ya, ini mendukung pembuatan dan penyesuaian grafik.
-4. **Van az Aspose.Cells ingyenes verziója?**
-   - Lisensi uji coba tersedia untuk menguji fitur lengkap tanpa batasan.
-5. **Bagaimana cara menangani kesalahan saat menyimpan buku kerja?**
-   - Pastikan jalur direktori keluaran Anda benar dan Anda memiliki izin menulis.
+
+**Apa itu Aspose.Cells untuk Java?**  
+Ini adalah pustaka yang memungkinkan manipulasi berkas Excel dalam aplikasi Java.
+
+**Bagaimana cara menginstal Aspose.Cells menggunakan Gradle?**  
+Add hozzá a `aspose-cells` ketergantungan pada anda `build.gradle`.
+
+**Bisakah saya membuat bagan dengan Aspose.Cells?**  
+Ya, ini mendukung pembuatan dan penyesuaian grafik.
+
+**Van az Aspose.Cells ingyenes verziója?**  
+Lisensi uji coba tersedia untuk menguji fitur lengkap tanpa batasan.
+
+**Bagaimana cara menangani kesalahan saat menyimpan buku kerja?**  
+Pastikan jalur direktori keluaran Anda benar dan Anda memiliki izin menulis.
+
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/java/)
 - [Letöltés](https://releases.aspose.com/cells/java/)

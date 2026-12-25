@@ -215,9 +215,11 @@ den här guiden har du lärt dig hur du skapar och konfigurerar Excel-arbetsböc
 
 ## FAQ-sektion
 
-1. **Hur konfigurerar jag Aspose.Cells i mitt projekt?**
-   - Använd Maven- eller Gradle-beroenden enligt beskrivningen i den här guiden.
-2. **Kan jag formatera hela rader eller kolumner med Aspose.Cells?**
-   - Ja, du kan tillämpa stilar på intervall med hjälp av `StyleFlag` klass.
-3. **Vilka filformat stöder Aspose.Cells för Java?**
-   - Den stöder olika Excel-format, inklusive XLSX och CSV.
+**Hur konfigurerar jag Aspose.Cells i mitt projekt?**  
+Använd Maven- eller Gradle-beroenden enligt beskrivningen i den här guiden.
+
+**Kan jag formatera hela rader eller kolumner med Aspose.Cells?**  
+Ja, du kan tillämpa stilar på intervall med hjälp av `StyleFlag` klass.
+
+**Vilka filformat stöder Aspose.Cells för Java?**  
+Den stöder olika Excel-format, inklusive XLSX och CSV.

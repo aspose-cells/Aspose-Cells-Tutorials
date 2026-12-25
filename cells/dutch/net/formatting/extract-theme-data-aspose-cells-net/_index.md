@@ -143,16 +143,21 @@ U zou nu een goed begrip moeten hebben van hoe u themagegevens uit Excel-werkmap
 Probeer deze technieken in een klein project te implementeren om je begrip te vergroten. Experimenteer met verschillende Excel-bestanden om alle stylingopties van Aspose.Cells voor .NET te ontdekken.
 
 ## FAQ-sectie
-1. **Kan ik themagegevens uit meerdere werkmappen tegelijk extraheren?**
-   - Ja, u kunt over een verzameling werkmapobjecten itereren en vergelijkbare extractielogica toepassen.
-2. **Wat als er geen thema op mijn bestand is toegepast?**
-   - De code geeft aan dat er geen thema-informatie is door standaardberichten weer te geven, zoals: 'Er is geen voorgrondkleur gedefinieerd voor het thema.'
-3. **Is Aspose.Cells voor .NET compatibel met alle versies van Excel-bestanden?**
-   - Ja, het ondersteunt een breed scala aan Excel-formaten, waaronder XLSX en XLSB.
-4. **Hoe ga ik om met fouten tijdens het extraheren van thema's?**
-   - Implementeer try-catch-blokken in uw code om uitzonderingen op een elegante manier te beheren.
-5. **Waar kan ik meer informatie vinden over Aspose.Cells voor .NET?**
-   - Raadpleeg de officiële documentatie: [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/).
+
+**Kan ik themagegevens uit meerdere werkmappen tegelijk extraheren?**  
+Ja, u kunt over een verzameling werkmapobjecten itereren en vergelijkbare extractielogica toepassen.
+
+**Wat als er geen thema op mijn bestand is toegepast?**  
+De code geeft aan dat er geen thema-informatie is door standaardberichten weer te geven, zoals: 'Er is geen voorgrondkleur gedefinieerd voor het thema.'
+
+**Is Aspose.Cells voor .NET compatibel met alle versies van Excel-bestanden?**  
+Ja, het ondersteunt een breed scala aan Excel-formaten, waaronder XLSX en XLSB.
+
+**Hoe ga ik om met fouten tijdens het extraheren van thema's?**  
+Implementeer try-catch-blokken in uw code om uitzonderingen op een elegante manier te beheren.
+
+**Waar kan ik meer informatie vinden over Aspose.Cells voor .NET?**  
+Raadpleeg de officiële documentatie: [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/).
 
 ## Bronnen
 - **Documentatie:** [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/)

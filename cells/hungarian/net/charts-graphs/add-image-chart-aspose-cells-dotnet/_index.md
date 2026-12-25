@@ -125,16 +125,21 @@ Ezután fedezze fel az Aspose.Cells által kínált további diagram-testreszab�
 Készen állsz kipróbálni? Merülj el a [Aspose dokumentáció](https://reference.aspose.com/cells/net/) részletesebb információkért!
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells .NET-hez?**
-   - Egy olyan függvénykönyvtár, amely lehetővé teszi az Excel-fájlok kezelését .NET-alkalmazásokban, olyan funkciókat biztosítva, mint a diagramok létrehozása és a képek beszúrása.
-2. **Több képet is hozzáadhatok egyetlen diagramhoz?**
-   - Igen, ismételje meg a `chart.Shapes` gyűjtemény, hogy annyi képet adhass hozzá, amennyire szükséged van.
-3. **Hogyan kezeljem hatékonyan a nagyméretű képeket?**
-   - Optimalizáld a képeidet a hozzáadása előtt, és kezeld hatékonyan a stream erőforrásokat a memóriavesztés megelőzése érdekében.
-4. **Az Aspose.Cells kompatibilis az összes .NET verzióval?**
-   - Különböző .NET keretrendszereket támogat; ellenőrizze a [dokumentáció](https://reference.aspose.com/cells/net/) a kompatibilitási részletekért.
-5. **Milyen gyakori problémák merülhetnek fel képek hozzáadásakor?**
-   - Gyakori buktatók a helytelen elérési út hivatkozások és a memóriaszivárgások, amelyek a streamek nem megfelelő lezárásából erednek.
+
+**Mi az Aspose.Cells .NET-hez?**  
+Egy olyan függvénykönyvtár, amely lehetővé teszi az Excel-fájlok kezelését .NET-alkalmazásokban, olyan funkciókat biztosítva, mint a diagramok létrehozása és a képek beszúrása.
+
+**Több képet is hozzáadhatok egyetlen diagramhoz?**  
+Igen, ismételje meg a `chart.Shapes` gyűjtemény, hogy annyi képet adhass hozzá, amennyire szükséged van.
+
+**Hogyan kezeljem hatékonyan a nagyméretű képeket?**  
+Optimalizáld a képeidet a hozzáadása előtt, és kezeld hatékonyan a stream erőforrásokat a memóriavesztés megelőzése érdekében.
+
+**Az Aspose.Cells kompatibilis az összes .NET verzióval?**  
+Különböző .NET keretrendszereket támogat; ellenőrizze a [dokumentáció](https://reference.aspose.com/cells/net/) a kompatibilitási részletekért.
+
+**Milyen gyakori problémák merülhetnek fel képek hozzáadásakor?**  
+Gyakori buktatók a helytelen elérési út hivatkozások és a memóriaszivárgások, amelyek a streamek nem megfelelő lezárásából erednek.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Cells .NET referencia](https://reference.aspose.com/cells/net/)

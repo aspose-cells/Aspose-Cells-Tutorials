@@ -145,20 +145,20 @@ Excel yönetim becerilerinizi bir üst seviyeye taşımaya hazır mısınız? Bu
 
 ## SSS Bölümü
 
-1. **Aspose.Cells'i projeme nasıl yüklerim?**  
-   Kurulum bölümünde gösterildiği gibi .NET CLI veya Paket Yöneticisini kullanın.
+**Aspose.Cells'i projeme nasıl yüklerim?**  
+Kurulum bölümünde gösterildiği gibi .NET CLI veya Paket Yöneticisini kullanın.
 
-2. **Stilleri tüm satırlara veya sütunlara uygulayabilir miyim?**  
-   Evet, tüm satırları veya sütunları kapsayan aralıklar tanımlayarak ve hücrelere benzer stiller uygulayarak.
+**Stilleri tüm satırlara veya sütunlara uygulayabilir miyim?**  
+Evet, tüm satırları veya sütunları kapsayan aralıklar tanımlayarak ve hücrelere benzer stiller uygulayarak.
 
-3. **Ya stil değişikliklerim işe yaramazsa?**  
-   Değişiklikleri yaptıktan sonra çalışma kitabınızı kaydettiğinizden emin olun `workbook.Save()` yöntem.
+**Ya stil değişikliklerim işe yaramazsa?**  
+Değişiklikleri yaptıktan sonra çalışma kitabınızı kaydettiğinizden emin olun `workbook.Save()` yöntem.
 
-4. **Aspose.Cells ile büyük Excel dosyalarını nasıl işlerim?**  
-   Stilleri yalnızca gerekli olduğu yerde uygulayarak ve belleği etkili bir şekilde yöneterek performansı optimize edin.
+**Aspose.Cells ile büyük Excel dosyalarını nasıl işlerim?**  
+Stilleri yalnızca gerekli olduğu yerde uygulayarak ve belleği etkili bir şekilde yöneterek performansı optimize edin.
 
-5. **Oluşturabileceğim özel stil sayısında bir sınır var mı?**  
-   Kesin bir sınır yoktur, ancak elektronik tablolarınızdaki anlaşılırlığı korumak için stilleri akıllıca yönetin.
+**Oluşturabileceğim özel stil sayısında bir sınır var mı?**  
+Kesin bir sınır yoktur, ancak elektronik tablolarınızdaki anlaşılırlığı korumak için stilleri akıllıca yönetin.
 
 ## Kaynaklar
 

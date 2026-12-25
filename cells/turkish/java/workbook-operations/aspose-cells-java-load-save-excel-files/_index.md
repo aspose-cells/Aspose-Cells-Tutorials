@@ -213,7 +213,8 @@ Aspose.Cells'in yeteneklerini daha fazla keşfetmek için kapsamlı dokümanlar�
 
 ## SSS Bölümü
 
-1. **Aspose.Cells'i kullanmak için gereken minimum Java sürümü nedir?**
-   - JDK 8 veya üzeri önerilir.
-2. **Aspose.Cells kullanarak bir Excel dosyasını farklı formatlarda kaydedebilir miyim?**
-   - Evet, Aspose.Cells XLSX, PDF, CSV ve daha fazlası dahil olmak üzere birden fazla çıktı formatını destekler.
+**Aspose.Cells'i kullanmak için gereken minimum Java sürümü nedir?**  
+JDK 8 veya üzeri önerilir.
+
+**Aspose.Cells kullanarak bir Excel dosyasını farklı formatlarda kaydedebilir miyim?**  
+Evet, Aspose.Cells XLSX, PDF, CSV ve daha fazlası dahil olmak üzere birden fazla çıktı formatını destekler.

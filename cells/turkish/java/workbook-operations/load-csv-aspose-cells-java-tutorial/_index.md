@@ -150,16 +150,20 @@ Denemeye hazır mısınız? Bu çözümü bir sonraki projenizde uygulayın ve k
 
 ## SSS Bölümü
 
-1. **Bellek tükenmeden büyük CSV dosyalarını nasıl işleyebilirim?**
-   - JVM yığın boyutunu izleyin ve gerektiği gibi yapılandırmaları ayarlayın.
-2. **Aspose.Cells standart dışı sınırlayıcılara sahip CSV dosyalarını yükleyebilir mi?**
-   - Evet, yapılandır `LoadOptions` özel sınırlayıcıları belirtmek için.
-3. **CSV dosyam karmaşık veri tipleri içeriyorsa ne yapmalıyım?**
-   - Doğru veri gösterimi için Aspose'un gelişmiş ayrıştırma özelliklerini kullanın.
-4. **Yüklenen bir CSV dosyasını Excel formatına nasıl dönüştürebilirim?**
-   - Yükledikten sonra şunu kullanın: `Workbook.save()` uygun kaydetme biçimine sahip bir yöntem.
-5. **Aspose.Cells'i kullanmak ücretsiz mi?**
-   - Değerlendirme için geçici lisans mevcuttur; ticari kullanım için lisans satın alın.
+**Bellek tükenmeden büyük CSV dosyalarını nasıl işleyebilirim?**  
+JVM yığın boyutunu izleyin ve gerektiği gibi yapılandırmaları ayarlayın.
+
+**Aspose.Cells standart dışı sınırlayıcılara sahip CSV dosyalarını yükleyebilir mi?**  
+Evet, yapılandır `LoadOptions` özel sınırlayıcıları belirtmek için.
+
+**CSV dosyam karmaşık veri tipleri içeriyorsa ne yapmalıyım?**  
+Doğru veri gösterimi için Aspose'un gelişmiş ayrıştırma özelliklerini kullanın.
+
+**Yüklenen bir CSV dosyasını Excel formatına nasıl dönüştürebilirim?**  
+Yükledikten sonra şunu kullanın: `Workbook.save()` uygun kaydetme biçimine sahip bir yöntem.
+
+**Aspose.Cells'i kullanmak ücretsiz mi?**  
+Değerlendirme için geçici lisans mevcuttur; ticari kullanım için lisans satın alın.
 
 ## Kaynaklar
 

@@ -113,16 +113,20 @@ Készen állsz mélyebbre merülni? Implementáld ezt a megoldást a következő
 
 ## GYIK szekció
 
-1. **Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**
-   - Használjon adatfolyamokat a memóriahasználat hatékony kezelésére nagy fájlok feldolgozása közben.
-2. **Használhatom az Aspose.Cells-t kereskedelmi projektekhez?**
-   - Igen, de a kereskedelmi alkalmazásokban a teljes funkcionalitás eléréséhez licencet kell vásárolnia.
-3. **Milyen előnyei vannak a streamek használatának az Aspose.Cells-szel?**
-   - A streamek hatékony fájlkezelést tesznek lehetővé anélkül, hogy a teljes tartalom egyszerre a memóriába kerülne.
-4. **Szükségem van speciális konfigurációkra az Aspose.Cells .NET Core-ban való használatához?**
-   - Biztosítsa a kompatibilitást, de általánosságban elmondható, hogy az Aspose.Cells zökkenőmentesen működik a .NET Framework és a .NET Core környezetekben.
-5. **Hol találok további példákat az Aspose.Cells használatára?**
-   - Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/net/) átfogó útmutatókért és kódmintákért.
+**Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**  
+Használjon adatfolyamokat a memóriahasználat hatékony kezelésére nagy fájlok feldolgozása közben.
+
+**Használhatom az Aspose.Cells-t kereskedelmi projektekhez?**  
+Igen, de a kereskedelmi alkalmazásokban a teljes funkcionalitás eléréséhez licencet kell vásárolnia.
+
+**Milyen előnyei vannak a streamek használatának az Aspose.Cells-szel?**  
+A streamek hatékony fájlkezelést tesznek lehetővé anélkül, hogy a teljes tartalom egyszerre a memóriába kerülne.
+
+**Szükségem van speciális konfigurációkra az Aspose.Cells .NET Core-ban való használatához?**  
+Biztosítsa a kompatibilitást, de általánosságban elmondható, hogy az Aspose.Cells zökkenőmentesen működik a .NET Framework és a .NET Core környezetekben.
+
+**Hol találok további példákat az Aspose.Cells használatára?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/net/) átfogó útmutatókért és kódmintákért.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/net/)

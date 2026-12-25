@@ -146,20 +146,20 @@ Most már elsajátítottad az ODS fájlok kezelésének alapjait az Aspose.Cells
 
 ## GYIK szekció
 
-1. **Hogyan telepíthetem az Aspose.Cells-t különböző IDE-kre?**
-   A csomag hozzáadásához használhatja a .NET CLI-t vagy a Visual Studio csomagkezelő konzolját.
+**Hogyan telepíthetem az Aspose.Cells-t különböző IDE-kre?**  
+A csomag hozzáadásához használhatja a .NET CLI-t vagy a Visual Studio csomagkezelő konzolját.
 
-2. **Kezelhetek több diagramot egyetlen ODS fájlban?**
-   Igen, ismételje meg újra `worksheet.Charts` az összes elérhető diagram eléréséhez.
+**Kezelhetek több diagramot egyetlen ODS fájlban?**  
+Igen, ismételje meg újra `worksheet.Charts` az összes elérhető diagram eléréséhez.
 
-3. **Mi történik, ha a diagramindex kívül esik a tartományon?**
-   Kivétel keletkezik. Győződjön meg róla, hogy az indexei a gyűjtemény határain belül vannak.
+**Mi történik, ha a diagramindex kívül esik a tartományon?**  
+Kivétel keletkezik. Győződjön meg róla, hogy az indexei a gyűjtemény határain belül vannak.
 
-4. **Hogyan kezelhetek nagy fájlokat az Aspose.Cells segítségével?**
-   Optimalizáljon csak a legszükségesebb alkatrészek berakodásával és a tárgyak azonnali megsemmisítésével.
+**Hogyan kezelhetek nagy fájlokat az Aspose.Cells segítségével?**  
+Optimalizáljon csak a legszükségesebb alkatrészek berakodásával és a tárgyak azonnali megsemmisítésével.
 
-5. **Van mód a kivételek kezelésére a diagramfeldolgozás során?**
-   Implementálj try-catch blokkokat a kódod köré a robusztus hibakezelés érdekében.
+**Van mód a kivételek kezelésére a diagramfeldolgozás során?**  
+Implementálj try-catch blokkokat a kódod köré a robusztus hibakezelés érdekében.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

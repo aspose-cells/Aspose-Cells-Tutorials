@@ -187,20 +187,20 @@ W tym samouczku omówiliśmy, jak załadować skoroszyt programu Excel, uzyskać
 
 ## Sekcja FAQ
 
-1. **Czym jest projekt VBA?**
-   - Projekt VBA to zbiór makr, modułów i procedur służących do automatyzacji zadań w plikach programu Excel.
+**Czym jest projekt VBA?**  
+Projekt VBA to zbiór makr, modułów i procedur służących do automatyzacji zadań w plikach programu Excel.
 
-2. **Jak mogę chronić skoroszyt bez Aspose.Cells?**
-   - Mimo że istnieją natywne funkcje ochrony, Aspose.Cells oferuje zaawansowaną kontrolę nad ustawieniami zabezpieczeń.
+**Jak mogę chronić skoroszyt bez Aspose.Cells?**  
+Mimo że istnieją natywne funkcje ochrony, Aspose.Cells oferuje zaawansowaną kontrolę nad ustawieniami zabezpieczeń.
 
-3. **Czy mogę używać Aspose.Cells for Java z innymi formatami arkuszy kalkulacyjnych?**
-   - Tak, Aspose.Cells obsługuje wiele formatów, w tym XLS, XLSX i inne.
+**Czy mogę używać Aspose.Cells for Java z innymi formatami arkuszy kalkulacyjnych?**  
+Tak, Aspose.Cells obsługuje wiele formatów, w tym XLS, XLSX i inne.
 
-4. **Jakie są korzyści z korzystania z tymczasowej licencji na Aspose.Cells?**
-   - Tymczasowa licencja umożliwia zapoznanie się ze wszystkimi funkcjami bez ograniczeń w okresie testowym.
+**Jakie są korzyści z korzystania z tymczasowej licencji na Aspose.Cells?**  
+Tymczasowa licencja umożliwia zapoznanie się ze wszystkimi funkcjami bez ograniczeń w okresie testowym.
 
-5. **Gdzie mogę znaleźć dodatkową pomoc, jeśli będzie mi potrzebna?**
-   - Odwiedź [Forum Aspose.Cells](https://forum.aspose.com/c/cells/9) o wsparcie społeczności i władz.
+**Gdzie mogę znaleźć dodatkową pomoc, jeśli będzie mi potrzebna?**  
+Odwiedź [Forum Aspose.Cells](https://forum.aspose.com/c/cells/9) o wsparcie społeczności i władz.
 
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja Aspose.Cells Java](https://docs.aspose.com/cells/java/)

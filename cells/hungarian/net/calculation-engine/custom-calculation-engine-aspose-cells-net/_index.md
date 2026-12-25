@@ -152,20 +152,20 @@ Készen állsz arra, hogy Excel integrációs készségeidet a következő szint
 
 ## GYIK szekció
 
-1. **Alkalmazhatok egyszerre több egyéni számítási motort?**
-   - Nem, egy munkafüzet csak egy egyéni motort használhat számítási munkamenetenként. Azonban szükség szerint válthat a különböző motorok között.
+**Alkalmazhatok egyszerre több egyéni számítási motort?**  
+Nem, egy munkafüzet csak egy egyéni motort használhat számítási munkamenetenként. Azonban szükség szerint válthat a különböző motorok között.
 
-2. **Milyen teljesítménybeli hatásai vannak egy egyéni számítási motor használatának?**
-   - Az egyéni logika nem megfelelő optimalizálás esetén befolyásolhatja a teljesítményt. Győződjön meg a számítások hatékonyságáról, és tesztelje nagy adathalmazokkal a lehetséges szűk keresztmetszetek azonosítása érdekében.
+**Milyen teljesítménybeli hatásai vannak egy egyéni számítási motor használatának?**  
+Az egyéni logika nem megfelelő optimalizálás esetén befolyásolhatja a teljesítményt. Győződjön meg a számítások hatékonyságáról, és tesztelje nagy adathalmazokkal a lehetséges szűk keresztmetszetek azonosítása érdekében.
 
-3. **Hogyan tudok hibakeresni a problémákat az egyéni számítási motoromban?**
-   - Használja a naplózást a sajátján belül `Calculate` módszer az adatértékek és a logikai folyamat nyomon követésére, segítve a hibák azonosítását.
+**Hogyan tudok hibakeresni a problémákat az egyéni számítási motoromban?**  
+Használja a naplózást a sajátján belül `Calculate` módszer az adatértékek és a logikai folyamat nyomon követésére, segítve a hibák azonosítását.
 
-4. **Lehetséges a SZUM függvényen kívül más Excel függvényeket is kiterjeszteni?**
-   - Igen, felülírhatja a `Calculate` metódus bármely függvénynévhez ellenőrzéssel `data.FunctionName` a kívánt képlettel szemben.
+**Lehetséges a SZUM függvényen kívül más Excel függvényeket is kiterjeszteni?**  
+Igen, felülírhatja a `Calculate` metódus bármely függvénynévhez ellenőrzéssel `data.FunctionName` a kívánt képlettel szemben.
 
-5. **Hol találok további példákat az egyedi motorokra?**
-   - Az Aspose.Cells dokumentációja és fórumai nagyszerű források további használati esetek és közösségi megoldások felfedezéséhez.
+**Hol találok további példákat az egyedi motorokra?**  
+Az Aspose.Cells dokumentációja és fórumai nagyszerű források további használati esetek és közösségi megoldások felfedezéséhez.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

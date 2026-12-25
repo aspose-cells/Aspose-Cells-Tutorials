@@ -171,7 +171,9 @@ Este tutorial oferece um guia completo sobre como criar pastas de trabalho dinâ
 **Chamada para ação:** Experimente implementar essas soluções em seu próximo projeto e experimente a facilidade de gerenciar arquivos do Excel programaticamente!
 
 ## Seção de perguntas frequentes
-1. **O que é Aspose.Cells para .NET?**
-   - Uma biblioteca poderosa que permite aos desenvolvedores trabalhar com planilhas do Excel em um ambiente .NET, oferecendo recursos como criação de pastas de trabalho, manipulação de dados e cálculos de fórmulas.
-2. **Como instalo o Aspose.Cells para .NET?**
-   - Use os comandos do .NET CLI ou do Console do Gerenciador de Pacotes fornecidos acima.
+
+**O que é Aspose.Cells para .NET?**  
+Uma biblioteca poderosa que permite aos desenvolvedores trabalhar com planilhas do Excel em um ambiente .NET, oferecendo recursos como criação de pastas de trabalho, manipulação de dados e cálculos de fórmulas.
+
+**Como instalo o Aspose.Cells para .NET?**  
+Use os comandos do .NET CLI ou do Console do Gerenciador de Pacotes fornecidos acima.

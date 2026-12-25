@@ -208,20 +208,20 @@ Tạo sổ làm việc Excel với biểu đồ hình tròn bằng Aspose.Cells 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để cài đặt Aspose.Cells cho .NET?**
-   - Sử dụng .NET CLI hoặc Package Manager như mô tả trong phần thiết lập.
+**Làm thế nào để cài đặt Aspose.Cells cho .NET?**  
+Sử dụng .NET CLI hoặc Package Manager như mô tả trong phần thiết lập.
 
-2. **Tôi có thể sử dụng Aspose.Cells miễn phí không?**
-   - Có bản dùng thử miễn phí, nhưng cần có giấy phép để sử dụng các tính năng mở rộng và mục đích thương mại.
+**Tôi có thể sử dụng Aspose.Cells miễn phí không?**  
+Có bản dùng thử miễn phí, nhưng cần có giấy phép để sử dụng các tính năng mở rộng và mục đích thương mại.
 
-3. **Tôi có thể tạo loại biểu đồ nào bằng Aspose.Cells?**
-   - Bên cạnh biểu đồ hình tròn, bạn có thể tạo biểu đồ thanh, đường, phân tán, diện tích và nhiều biểu đồ khác bằng Aspose.Cells.
+**Tôi có thể tạo loại biểu đồ nào bằng Aspose.Cells?**  
+Bên cạnh biểu đồ hình tròn, bạn có thể tạo biểu đồ thanh, đường, phân tán, diện tích và nhiều biểu đồ khác bằng Aspose.Cells.
 
-4. **Làm thế nào để xử lý các tập dữ liệu lớn trong Excel bằng Aspose.Cells?**
-   - Sử dụng các tính năng xử lý dữ liệu hiệu quả của thư viện để quản lý và xử lý các tập dữ liệu lớn một cách hiệu quả.
+**Làm thế nào để xử lý các tập dữ liệu lớn trong Excel bằng Aspose.Cells?**  
+Sử dụng các tính năng xử lý dữ liệu hiệu quả của thư viện để quản lý và xử lý các tập dữ liệu lớn một cách hiệu quả.
 
-5. **Aspose.Cells có tương thích với tất cả các phiên bản .NET không?**
-   - Có, nó tương thích với nhiều phiên bản .NET Framework và .NET Core.
+**Aspose.Cells có tương thích với tất cả các phiên bản .NET không?**  
+Có, nó tương thích với nhiều phiên bản .NET Framework và .NET Core.
 
 ## Khuyến nghị từ khóa
 - "Aspose.Cells cho .NET"

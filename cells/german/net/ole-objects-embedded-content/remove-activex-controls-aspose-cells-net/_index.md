@@ -130,16 +130,21 @@ Durch die Einhaltung der Best Practices von .NET wird eine reibungslose Leistung
 In dieser Anleitung haben Sie gelernt, wie Sie ActiveX-Steuerelemente mit Aspose.Cells für .NET effektiv aus Excel-Arbeitsmappen entfernen. Diese Funktion vereinfacht Ihren Workflow bei komplexen Tabellen erheblich. Um Ihre Kenntnisse zu vertiefen, erkunden Sie weitere Funktionen der Aspose.Cells-Bibliothek und integrieren Sie diese in Ihre Projekte.
 
 ## FAQ-Bereich
-1. **Was ist ein ActiveX-Steuerelement?**
-   - Ein ActiveX-Steuerelement ist eine Softwarekomponente, mit der interaktive Elemente wie Schaltflächen oder Kombinationsfelder zu Excel-Dateien hinzugefügt werden.
-2. **Kann ich Aspose.Cells mit .NET Core verwenden?**
-   - Ja, Aspose.Cells für .NET unterstützt .NET Core und spätere Versionen.
-3. **Fallen für die Nutzung von Aspose.Cells Kosten an?**
-   - Eine kostenlose Testversion ist verfügbar, für die langfristige Nutzung ist jedoch der Kauf einer Lizenz oder der Erwerb einer temporären Lizenz erforderlich.
-4. **Wie gehe ich mit Fehlern beim Entfernen von ActiveX-Steuerelementen um?**
-   - Verwenden Sie Try-Catch-Blöcke, um Ausnahmen ordnungsgemäß zu verwalten und Fehler zur Fehlerbehebung zu protokollieren.
-5. **Kann ich mehrere ActiveX-Steuerelemente gleichzeitig entfernen?**
-   - Ja, iterieren Sie durch die `Shapes` Sammlung und wenden Sie nach Bedarf eine Entfernungslogik an.
+
+**Was ist ein ActiveX-Steuerelement?**  
+Ein ActiveX-Steuerelement ist eine Softwarekomponente, mit der interaktive Elemente wie Schaltflächen oder Kombinationsfelder zu Excel-Dateien hinzugefügt werden.
+
+**Kann ich Aspose.Cells mit .NET Core verwenden?**  
+Ja, Aspose.Cells für .NET unterstützt .NET Core und spätere Versionen.
+
+**Fallen für die Nutzung von Aspose.Cells Kosten an?**  
+Eine kostenlose Testversion ist verfügbar, für die langfristige Nutzung ist jedoch der Kauf einer Lizenz oder der Erwerb einer temporären Lizenz erforderlich.
+
+**Wie gehe ich mit Fehlern beim Entfernen von ActiveX-Steuerelementen um?**  
+Verwenden Sie Try-Catch-Blöcke, um Ausnahmen ordnungsgemäß zu verwalten und Fehler zur Fehlerbehebung zu protokollieren.
+
+**Kann ich mehrere ActiveX-Steuerelemente gleichzeitig entfernen?**  
+Ja, iterieren Sie durch die `Shapes` Sammlung und wenden Sie nach Bedarf eine Entfernungslogik an.
 
 ## Ressourcen
 - [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/)

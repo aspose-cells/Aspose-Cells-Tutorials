@@ -174,20 +174,20 @@ U weet nu hoe u Excel-werkmappen kunt verrijken met webextensies en taakvensters
 
 ## FAQ-sectie
 
-1. **Wat is een webextensie in Excel?**
-   - Met een webextensie integreert u een externe website of toepassing in een Excel-werkmap, zodat gebruikers toegang krijgen tot extra functionaliteiten zonder Excel te verlaten.
+**Wat is een webextensie in Excel?**  
+Met een webextensie integreert u een externe website of toepassing in een Excel-werkmap, zodat gebruikers toegang krijgen tot extra functionaliteiten zonder Excel te verlaten.
 
-2. **Hoe verkrijg ik een licentie voor Aspose.Cells?**
-   - Vraag een tijdelijke licentie aan via de [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/) pagina. Om een volledige licentie te kopen, ga naar [Aankoop Aspose](https://purchase.aspose.com/buy).
+**Hoe verkrijg ik een licentie voor Aspose.Cells?**  
+Vraag een tijdelijke licentie aan via de [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/) pagina. Om een volledige licentie te kopen, ga naar [Aankoop Aspose](https://purchase.aspose.com/buy).
 
-3. **Kan ik meerdere taakvensters aan een werkmap toevoegen?**
-   - Ja, u kunt meerdere taakvensters toevoegen en deze onafhankelijk van elkaar configureren voor verschillende webextensies.
+**Kan ik meerdere taakvensters aan een werkmap toevoegen?**  
+Ja, u kunt meerdere taakvensters toevoegen en deze onafhankelijk van elkaar configureren voor verschillende webextensies.
 
-4. **Zijn er beperkingen bij het gebruik van Aspose.Cells voor .NET?**
-   - Hoewel Aspose.Cells uitgebreide functies biedt, is voor volledige functionaliteit na de proefperiode een speciale licentie vereist.
+**Zijn er beperkingen bij het gebruik van Aspose.Cells voor .NET?**  
+Hoewel Aspose.Cells uitgebreide functies biedt, is voor volledige functionaliteit na de proefperiode een speciale licentie vereist.
 
-5. **Hoe los ik problemen met de zichtbaarheid van het taakvenster op?**
-   - Ervoor zorgen `IsVisible` is ingesteld op true en controleer of uw Excel-versie taakvensters ondersteunt.
+**Hoe los ik problemen met de zichtbaarheid van het taakvenster op?**  
+Ervoor zorgen `IsVisible` is ingesteld op true en controleer of uw Excel-versie taakvensters ondersteunt.
 
 ## Bronnen
 

@@ -138,20 +138,20 @@ Artık Aspose.Cells for .NET kullanarak Excel'de satırları etkili bir şekilde
 
 ## SSS Bölümü
 
-1. **Aspose.Cells for .NET nedir?**
-   - Excel dosyalarını düzenlemeye yönelik güçlü bir kütüphanedir ve elektronik tabloların programlı bir şekilde oluşturulmasına, değiştirilmesine ve dönüştürülmesine olanak tanır.
+**Aspose.Cells for .NET nedir?**  
+Excel dosyalarını düzenlemeye yönelik güçlü bir kütüphanedir ve elektronik tabloların programlı bir şekilde oluşturulmasına, değiştirilmesine ve dönüştürülmesine olanak tanır.
 
-2. **Aynı anda birden fazla satırı kopyalayabilir miyim?**
-   - Evet, birden fazla satırı belirtmek için döngü koşullarını ayarlayın.
+**Aynı anda birden fazla satırı kopyalayabilir miyim?**  
+Evet, birden fazla satırı belirtmek için döngü koşullarını ayarlayın.
 
-3. **Yürütme sırasında oluşan hataları nasıl hallederim?**
-   - İstisnaları zarif bir şekilde yönetmek için kodunuzun etrafına try-catch blokları uygulayın.
+**Yürütme sırasında oluşan hataları nasıl hallederim?**  
+İstisnaları zarif bir şekilde yönetmek için kodunuzun etrafına try-catch blokları uygulayın.
 
-4. **Bu yöntem büyük Excel dosyaları için uygun mudur?**
-   - Aspose.Cells büyük dosyaları verimli bir şekilde işler ancak her zaman bellek yönetimi uygulamalarını dikkate alır.
+**Bu yöntem büyük Excel dosyaları için uygun mudur?**  
+Aspose.Cells büyük dosyaları verimli bir şekilde işler ancak her zaman bellek yönetimi uygulamalarını dikkate alır.
 
-5. **Aspose.Cells hakkında daha fazla kaynağı nerede bulabilirim?**
-   - Ziyaret etmek [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/) ve destek forumları aracılığıyla daha fazlasını keşfedin.
+**Aspose.Cells hakkında daha fazla kaynağı nerede bulabilirim?**  
+Ziyaret etmek [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/) ve destek forumları aracılığıyla daha fazlasını keşfedin.
 
 ## Kaynaklar
 

@@ -132,16 +132,21 @@ Aspose.Cells ile çalışırken şu ipuçlarını göz önünde bulundurun:
 - Ek özellikler için Aspose.Cells belgelerini inceleyin.
 
 ## SSS Bölümü
-1. **Visual Studio'ya Aspose.Cells'i nasıl yüklerim?**
-   - Yukarıda gösterildiği gibi .NET CLI veya Paket Yöneticisini kullanın.
-2. **Mevcut Excel dosyalarında değişiklik yapabilir miyim?**
-   - Evet, mevcut bir dosyayı yükleyin `new Workbook("path_to_file.xlsx")`.
-3. **Aspose.Cells for .NET'in temel işlevleri nelerdir?**
-   - Excel elektronik tablolarını programlı olarak oluşturmanıza, değiştirmenize ve kaydetmenize olanak tanır.
-4. **Büyük veri kümelerini nasıl verimli bir şekilde yönetebilirim?**
-   - Bellek kullanımını etkili bir şekilde yönetmek için akışları ve toplu işlemleri kullanın.
-5. **Aspose.Cells'i kullanmak ücretsiz mi?**
-   - Deneme sürümü mevcut ancak ticari kullanım için lisans gerekiyor.
+
+**Visual Studio'ya Aspose.Cells'i nasıl yüklerim?**  
+Yukarıda gösterildiği gibi .NET CLI veya Paket Yöneticisini kullanın.
+
+**Mevcut Excel dosyalarında değişiklik yapabilir miyim?**  
+Evet, mevcut bir dosyayı yükleyin `new Workbook("path_to_file.xlsx")`.
+
+**Aspose.Cells for .NET'in temel işlevleri nelerdir?**  
+Excel elektronik tablolarını programlı olarak oluşturmanıza, değiştirmenize ve kaydetmenize olanak tanır.
+
+**Büyük veri kümelerini nasıl verimli bir şekilde yönetebilirim?**  
+Bellek kullanımını etkili bir şekilde yönetmek için akışları ve toplu işlemleri kullanın.
+
+**Aspose.Cells'i kullanmak ücretsiz mi?**  
+Deneme sürümü mevcut ancak ticari kullanım için lisans gerekiyor.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/)

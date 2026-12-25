@@ -199,11 +199,11 @@ Opanowałeś już tworzenie i zarządzanie skoroszytami programu Excel przy uży
 
 ## Sekcja FAQ
 
-1. **Jak zainstalować Aspose.Cells for Java w moim projekcie?**
-   - Dodaj go jako zależność za pomocą Maven lub Gradle, jak pokazano w tym samouczku.
+**Jak zainstalować Aspose.Cells for Java w moim projekcie?**  
+Dodaj go jako zależność za pomocą Maven lub Gradle, jak pokazano w tym samouczku.
 
-2. **Czy mogę kopiować formaty komórek wraz z wysokościami wierszy?**
-   - Tak, użyj `PasteType.FORMATS` aby zachować atrybuty formatowania podczas kopiowania.
+**Czy mogę kopiować formaty komórek wraz z wysokościami wierszy?**  
+Tak, użyj `PasteType.FORMATS` aby zachować atrybuty formatowania podczas kopiowania.
 
-3. **Czy są obsługiwane inne formaty plików Excel poza XLSX?**
-   - Oczywiście! Aspose.Cells obsługuje różne formaty, w tym XLS i CSV.
+**Czy są obsługiwane inne formaty plików Excel poza XLSX?**  
+Oczywiście! Aspose.Cells obsługuje różne formaty, w tym XLS i CSV.

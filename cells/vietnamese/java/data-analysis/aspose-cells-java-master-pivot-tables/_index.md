@@ -149,16 +149,20 @@ Khám phá các tính năng khác của Aspose.Cells như tạo biểu đồ, t�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để tích hợp Aspose.Cells vào ứng dụng Spring Boot?**
-   - Thêm sự phụ thuộc vào `pom.xml` và cấu hình nó trong lớp dịch vụ của bạn.
-2. **Aspose.Cells có thể xử lý các tệp lớn một cách hiệu quả không?**
-   - Có, với khả năng quản lý bộ nhớ và API phát trực tuyến phù hợp, nó có thể xử lý các tập dữ liệu lớn một cách hiệu quả.
-3. **Một số vấn đề thường gặp khi sửa đổi bảng trục là gì?**
-   - Đảm bảo các trường dữ liệu tồn tại trước khi áp dụng các hàm; kiểm tra chỉ mục chính xác để tránh lỗi.
-4. **Có cách nào để tự động tạo báo cáo Excel hàng ngày không?**
-   - Lên lịch tác vụ bằng cách sử dụng các công việc cron hoặc các công cụ tương tự, tích hợp Aspose.Cells trong các tập lệnh này.
-5. **Tôi có thể nhận được hỗ trợ như thế nào nếu gặp sự cố với Aspose.Cells?**
-   - Ghé thăm [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9) để được cộng đồng hỗ trợ và hỗ trợ chính thức.
+**Làm thế nào để tích hợp Aspose.Cells vào ứng dụng Spring Boot?**  
+Thêm sự phụ thuộc vào `pom.xml` và cấu hình nó trong lớp dịch vụ của bạn.
+
+**Aspose.Cells có thể xử lý các tệp lớn một cách hiệu quả không?**  
+Có, với khả năng quản lý bộ nhớ và API phát trực tuyến phù hợp, nó có thể xử lý các tập dữ liệu lớn một cách hiệu quả.
+
+**Một số vấn đề thường gặp khi sửa đổi bảng trục là gì?**  
+Đảm bảo các trường dữ liệu tồn tại trước khi áp dụng các hàm; kiểm tra chỉ mục chính xác để tránh lỗi.
+
+**Có cách nào để tự động tạo báo cáo Excel hàng ngày không?**  
+Lên lịch tác vụ bằng cách sử dụng các công việc cron hoặc các công cụ tương tự, tích hợp Aspose.Cells trong các tập lệnh này.
+
+**Tôi có thể nhận được hỗ trợ như thế nào nếu gặp sự cố với Aspose.Cells?**  
+Ghé thăm [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9) để được cộng đồng hỗ trợ và hỗ trợ chính thức.
 
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu tham khảo Java Aspose.Cells](https://reference.aspose.com/cells/java/)

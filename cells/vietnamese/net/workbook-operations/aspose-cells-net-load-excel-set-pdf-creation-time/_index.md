@@ -148,16 +148,21 @@ Khám phá thêm các chức năng của Aspose.Cells bằng cách tìm hiểu c
 **Kêu gọi hành động:** Triển khai giải pháp này vào dự án của bạn ngay hôm nay và trải nghiệm sức mạnh chuyển đổi của Aspose.Cells trong việc xử lý tài liệu.
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Cells .NET là gì?**
-   - Một thư viện mạnh mẽ để làm việc với các tệp Excel theo cách lập trình trong các ứng dụng .NET.
-2. **Làm thế nào để thiết lập thời gian tạo PDF bằng Aspose.Cells?**
-   - Sử dụng `PdfSaveOptions.CreatedTime` để chỉ định dấu thời gian trước khi lưu dưới dạng PDF.
-3. **Tôi có thể sử dụng Aspose.Cells mà không cần mua giấy phép không?**
-   - Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí nhưng nó đi kèm với những hạn chế về đánh giá. Nên sử dụng giấy phép tạm thời hoặc đầy đủ để sản xuất.
-4. **Tôi có thể chuyển đổi định dạng tệp nào sang PDF bằng Aspose.Cells?**
-   - Bên cạnh các tệp Excel, Aspose.Cells còn hỗ trợ chuyển đổi CSV và JSON sang định dạng PDF.
-5. **Tôi có thể tìm thêm tài liệu về Aspose.Cells .NET ở đâu?**
-   - Hướng dẫn toàn diện và tài liệu tham khảo API có sẵn tại [Tài liệu Aspose](https://reference.aspose.com/cells/net/).
+
+**Aspose.Cells .NET là gì?**  
+Một thư viện mạnh mẽ để làm việc với các tệp Excel theo cách lập trình trong các ứng dụng .NET.
+
+**Làm thế nào để thiết lập thời gian tạo PDF bằng Aspose.Cells?**  
+Sử dụng `PdfSaveOptions.CreatedTime` để chỉ định dấu thời gian trước khi lưu dưới dạng PDF.
+
+**Tôi có thể sử dụng Aspose.Cells mà không cần mua giấy phép không?**  
+Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí nhưng nó đi kèm với những hạn chế về đánh giá. Nên sử dụng giấy phép tạm thời hoặc đầy đủ để sản xuất.
+
+**Tôi có thể chuyển đổi định dạng tệp nào sang PDF bằng Aspose.Cells?**  
+Bên cạnh các tệp Excel, Aspose.Cells còn hỗ trợ chuyển đổi CSV và JSON sang định dạng PDF.
+
+**Tôi có thể tìm thêm tài liệu về Aspose.Cells .NET ở đâu?**  
+Hướng dẫn toàn diện và tài liệu tham khảo API có sẵn tại [Tài liệu Aspose](https://reference.aspose.com/cells/net/).
 
 ## Tài nguyên
 - **Tài liệu:** Khám phá hướng dẫn tại [Tài liệu Aspose Cells .NET](https://reference.aspose.com/cells/net/)

@@ -142,16 +142,20 @@ Bạn đã sẵn sàng nâng cao kỹ năng tùy chỉnh Excel của mình chưa
 
 ## Phần Câu hỏi thường gặp
 
-1. **Trường hợp sử dụng chính của việc thay đổi hướng văn bản trong bình luận là gì?**
-   - Lý tưởng cho các tài liệu đa ngôn ngữ và hỗ trợ ngôn ngữ RTL.
-2. **Tôi có thể thay đổi căn chỉnh văn bản mà không thay đổi hướng văn bản không?**
-   - Có, cả căn chỉnh theo chiều dọc và chiều ngang đều có thể cấu hình độc lập.
-3. **Aspose.Cells có miễn phí sử dụng không?**
-   - Có phiên bản dùng thử; tính năng đầy đủ yêu cầu phải mua giấy phép hoặc nộp đơn xin giấy phép tạm thời.
-4. **Tôi phải làm gì nếu những thay đổi của tôi không được lưu đúng cách?**
-   - Kiểm tra quyền ghi vào thư mục nơi bạn đang lưu tệp.
-5. **Làm thế nào tôi có thể tích hợp Aspose.Cells với các hệ thống khác một cách hiệu quả?**
-   - Tận dụng API để kết nối với cơ sở dữ liệu, công cụ CRM hoặc nền tảng báo cáo một cách liền mạch.
+**Trường hợp sử dụng chính của việc thay đổi hướng văn bản trong bình luận là gì?**  
+Lý tưởng cho các tài liệu đa ngôn ngữ và hỗ trợ ngôn ngữ RTL.
+
+**Tôi có thể thay đổi căn chỉnh văn bản mà không thay đổi hướng văn bản không?**  
+Có, cả căn chỉnh theo chiều dọc và chiều ngang đều có thể cấu hình độc lập.
+
+**Aspose.Cells có miễn phí sử dụng không?**  
+Có phiên bản dùng thử; tính năng đầy đủ yêu cầu phải mua giấy phép hoặc nộp đơn xin giấy phép tạm thời.
+
+**Tôi phải làm gì nếu những thay đổi của tôi không được lưu đúng cách?**  
+Kiểm tra quyền ghi vào thư mục nơi bạn đang lưu tệp.
+
+**Làm thế nào tôi có thể tích hợp Aspose.Cells với các hệ thống khác một cách hiệu quả?**  
+Tận dụng API để kết nối với cơ sở dữ liệu, công cụ CRM hoặc nền tảng báo cáo một cách liền mạch.
 
 ## Tài nguyên
 

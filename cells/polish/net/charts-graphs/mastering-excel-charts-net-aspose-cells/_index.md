@@ -154,20 +154,20 @@ Kolejne kroki obejmują zapoznanie się z większą liczbą funkcji pakietu Aspo
 
 ## Sekcja FAQ
 
-1. **Jak obsługiwać duże pliki Excela za pomocą Aspose.Cells?**
-   - Stosuj efektywne techniki zarządzania pamięcią i jeśli to możliwe, przetwarzaj dane w blokach.
+**Jak obsługiwać duże pliki Excela za pomocą Aspose.Cells?**  
+Stosuj efektywne techniki zarządzania pamięcią i jeśli to możliwe, przetwarzaj dane w blokach.
 
-2. **Czy mogę modyfikować właściwości wykresu za pomocą Aspose.Cells?**
-   - Tak, Aspose.Cells oferuje rozbudowane możliwości manipulacji wykresami.
+**Czy mogę modyfikować właściwości wykresu za pomocą Aspose.Cells?**  
+Tak, Aspose.Cells oferuje rozbudowane możliwości manipulacji wykresami.
 
-3. **Czy do korzystania z Aspose.Cells wymagana jest instalacja pakietu Microsoft Office?**
-   - Nie, Aspose.Cells działa niezależnie od pakietu Microsoft Office.
+**Czy do korzystania z Aspose.Cells wymagana jest instalacja pakietu Microsoft Office?**  
+Nie, Aspose.Cells działa niezależnie od pakietu Microsoft Office.
 
-4. **Jakie są opcje licencjonowania Aspose.Cells?**
-   - Możesz wybrać bezpłatną wersję próbną, licencję tymczasową lub zakupić pełną licencję.
+**Jakie są opcje licencjonowania Aspose.Cells?**  
+Możesz wybrać bezpłatną wersję próbną, licencję tymczasową lub zakupić pełną licencję.
 
-5. **Jak rozwiązywać problemy z ładowaniem skoroszytów?**
-   - Sprawdź, czy ścieżki do plików są poprawne i czy podczas procesu ładowania nie wystąpiły żadne wyjątki.
+**Jak rozwiązywać problemy z ładowaniem skoroszytów?**  
+Sprawdź, czy ścieżki do plików są poprawne i czy podczas procesu ładowania nie wystąpiły żadne wyjątki.
 
 ## Zasoby
 

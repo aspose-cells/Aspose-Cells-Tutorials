@@ -227,8 +227,8 @@ Chúng tôi khuyến khích bạn thử những kỹ thuật này vào dự án 
 
 ## Phần Câu hỏi thường gặp (H2)
 
-1. **Làm thế nào để cấu hình thông báo xác thực tùy chỉnh?**
-   Sử dụng `validation.ErrorMessage` thuộc tính để thiết lập thông báo lỗi thân thiện với người dùng.
+**Làm thế nào để cấu hình thông báo xác thực tùy chỉnh?**  
+Sử dụng `validation.ErrorMessage` thuộc tính để thiết lập thông báo lỗi thân thiện với người dùng.
 
-2. **Có thể áp dụng xác thực một cách linh hoạt dựa trên những thay đổi dữ liệu không?**
-   Có, hãy sử dụng trình xử lý sự kiện để xử lý thay đổi dữ liệu động.
+**Có thể áp dụng xác thực một cách linh hoạt dựa trên những thay đổi dữ liệu không?**  
+Có, hãy sử dụng trình xử lý sự kiện để xử lý thay đổi dữ liệu động.

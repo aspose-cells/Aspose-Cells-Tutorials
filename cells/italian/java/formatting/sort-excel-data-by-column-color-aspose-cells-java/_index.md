@@ -150,16 +150,21 @@ Per approfondire ulteriormente, esplora le funzionalità di ordinamento aggiunti
 Pronti a migliorare le vostre capacità di elaborazione Excel? Provate questa soluzione oggi stesso!
 
 ## Sezione FAQ
-1. **Come posso ordinare più colonne in ordini diversi?**
-   - Utilizzare il `addKey` metodo più volte con parametri diversi per definire ciascun criterio di ordinamento.
-2. **Posso utilizzare Aspose.Cells per Java senza licenza?**
-   - Sì, ma funziona in modalità di valutazione con limitazioni sul numero di righe e celle elaborate.
-3. **Quali sono alcuni errori comuni durante la configurazione di Aspose.Cells con Maven/Gradle?**
-   - Assicurati che il tuo `pom.xml` O `build.gradle` il file ha la versione corretta specificata per le dipendenze.
-4. **Come posso applicare una licenza temporanea al mio progetto?**
-   - Scarica la licenza temporanea da [Sito web di Aspose](https://purchase.aspose.com/temporary-license/) e usa il `setLicense` metodo come mostrato nella guida all'installazione.
-5. **È possibile ordinare i dati in base ad altre proprietà delle celle?**
-   - Sì, Aspose.Cells supporta l'ordinamento in base a valori, caratteri e persino criteri personalizzati tramite la sua versatile API.
+
+**Come posso ordinare più colonne in ordini diversi?**  
+Utilizzare il `addKey` metodo più volte con parametri diversi per definire ciascun criterio di ordinamento.
+
+**Posso utilizzare Aspose.Cells per Java senza licenza?**  
+Sì, ma funziona in modalità di valutazione con limitazioni sul numero di righe e celle elaborate.
+
+**Quali sono alcuni errori comuni durante la configurazione di Aspose.Cells con Maven/Gradle?**  
+Assicurati che il tuo `pom.xml` O `build.gradle` il file ha la versione corretta specificata per le dipendenze.
+
+**Come posso applicare una licenza temporanea al mio progetto?**  
+Scarica la licenza temporanea da [Sito web di Aspose](https://purchase.aspose.com/temporary-license/) e usa il `setLicense` metodo come mostrato nella guida all'installazione.
+
+**È possibile ordinare i dati in base ad altre proprietà delle celle?**  
+Sì, Aspose.Cells supporta l'ordinamento in base a valori, caratteri e persino criteri personalizzati tramite la sua versatile API.
 
 ## Risorse
 - [Documentazione Java di Aspose.Cells](https://reference.aspose.com/cells/java/)

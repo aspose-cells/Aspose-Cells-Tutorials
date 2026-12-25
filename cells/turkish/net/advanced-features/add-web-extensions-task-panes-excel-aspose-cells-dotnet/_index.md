@@ -174,20 +174,20 @@ Artık Aspose.Cells for .NET kullanarak Excel çalışma kitaplarını web uzant
 
 ## SSS Bölümü
 
-1. **Excel'de web uzantısı nedir?**
-   - Bir web uzantısı, harici bir web sitesini veya uygulamayı bir Excel çalışma kitabına entegre ederek kullanıcıların Excel'den çıkmadan ek işlevlere erişmesini sağlar.
+**Excel'de web uzantısı nedir?**  
+Bir web uzantısı, harici bir web sitesini veya uygulamayı bir Excel çalışma kitabına entegre ederek kullanıcıların Excel'den çıkmadan ek işlevlere erişmesini sağlar.
 
-2. **Aspose.Cells için lisans nasıl alabilirim?**
-   - Geçici bir lisans talebinde bulunun [Geçici Lisans](https://purchase.aspose.com/temporary-license/) sayfa. Tam lisans satın almak için ziyaret edin [Aspose'u satın al](https://purchase.aspose.com/buy).
+**Aspose.Cells için lisans nasıl alabilirim?**  
+Geçici bir lisans talebinde bulunun [Geçici Lisans](https://purchase.aspose.com/temporary-license/) sayfa. Tam lisans satın almak için ziyaret edin [Aspose'u satın al](https://purchase.aspose.com/buy).
 
-3. **Bir çalışma kitabına birden fazla görev bölmesi ekleyebilir miyim?**
-   - Evet, birden fazla görev bölmesi ekleyebilir ve bunları farklı web uzantıları için bağımsız olarak yapılandırabilirsiniz.
+**Bir çalışma kitabına birden fazla görev bölmesi ekleyebilir miyim?**  
+Evet, birden fazla görev bölmesi ekleyebilir ve bunları farklı web uzantıları için bağımsız olarak yapılandırabilirsiniz.
 
-4. **Aspose.Cells for .NET'i kullanırken herhangi bir sınırlama var mı?**
-   - Aspose.Cells kapsamlı özellikler sunsa da deneme süresinin ötesinde tam işlevsellik için uygun lisanslama gerektirir.
+**Aspose.Cells for .NET'i kullanırken herhangi bir sınırlama var mı?**  
+Aspose.Cells kapsamlı özellikler sunsa da deneme süresinin ötesinde tam işlevsellik için uygun lisanslama gerektirir.
 
-5. **Görev bölmesi görünürlüğüyle ilgili sorunları nasıl giderebilirim?**
-   - Emin olmak `IsVisible` true olarak ayarlandığından ve Excel sürümünüzün görev bölmelerini desteklediğinden emin olun.
+**Görev bölmesi görünürlüğüyle ilgili sorunları nasıl giderebilirim?**  
+Emin olmak `IsVisible` true olarak ayarlandığından ve Excel sürümünüzün görev bölmelerini desteklediğinden emin olun.
 
 ## Kaynaklar
 

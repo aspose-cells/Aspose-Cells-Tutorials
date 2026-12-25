@@ -177,20 +177,20 @@ Pour une exploration plus approfondie, envisagez d'approfondir le riche ensemble
 
 ## Section FAQ
 
-1. **Comment installer Aspose.Cells pour Java ?**
-   - Ajoutez la dépendance via Maven ou Gradle comme indiqué dans ce guide.
+**Comment installer Aspose.Cells pour Java ?**  
+Ajoutez la dépendance via Maven ou Gradle comme indiqué dans ce guide.
 
-2. **Puis-je exporter vers d’autres formats que JPEG ?**
-   - Oui, modifier `setImageType()` avec des formats comme PNG ou BMP pris en charge par Aspose.Cells.
+**Puis-je exporter vers d’autres formats que JPEG ?**  
+Oui, modifier `setImageType()` avec des formats comme PNG ou BMP pris en charge par Aspose.Cells.
 
-3. **Que faire si ma zone d’impression ne correspond pas à la taille de l’image ?**
-   - Assurez-vous que la plage et les marges spécifiées sont correctes ; ajustez-les si nécessaire pour obtenir le résultat souhaité.
+**Que faire si ma zone d’impression ne correspond pas à la taille de l’image ?**  
+Assurez-vous que la plage et les marges spécifiées sont correctes ; ajustez-les si nécessaire pour obtenir le résultat souhaité.
 
-4. **Comment obtenir une licence d'essai gratuite ?**
-   - Visite [Essai gratuit d'Aspose](https://releases.aspose.com/cells/java/) pour commencer avec un accès illimité.
+**Comment obtenir une licence d'essai gratuite ?**  
+Visite [Essai gratuit d'Aspose](https://releases.aspose.com/cells/java/) pour commencer avec un accès illimité.
 
-5. **Où puis-je trouver plus de documentation sur les fonctionnalités d'Aspose.Cells ?**
-   - Explorez le programme complet [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/java/).
+**Où puis-je trouver plus de documentation sur les fonctionnalités d'Aspose.Cells ?**  
+Explorez le programme complet [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/java/).
 
 ## Ressources
 

@@ -143,16 +143,21 @@ Sie beherrschen nun das Einfügen und Löschen von Zeilen in Excel-Arbeitsmappen
 Um die Funktionen von Aspose.Cells noch weiter zu erkunden, können Sie sich auch mit ihnen befassen oder es in zusätzliche Systeme wie Datenbanken oder Webanwendungen integrieren.
 
 ## FAQ-Bereich
-1. **Welche .NET-Version ist mindestens erforderlich?**
-   - Aspose.Cells unterstützt .NET Framework 4.0 und spätere Versionen, einschließlich .NET Core.
-2. **Wie gehe ich effizient mit großen Excel-Dateien um?**
-   - Nutzen Sie die von Aspose.Cells bereitgestellten Streaming-Methoden, um die Speichernutzung effektiv zu verwalten.
-3. **Kann ich mehrere Arbeitsblätter gleichzeitig bearbeiten?**
-   - Ja, iterieren Sie durch die `Worksheets` Sammlung, um auf jedes Blatt zuzugreifen und es nach Bedarf zu ändern.
-4. **Gibt es Unterstützung für verschiedene Excel-Formate?**
-   - Aspose.Cells unterstützt verschiedene Formate, darunter XLSX, XLSM und CSV.
-5. **Wo finde ich fortgeschrittenere Beispiele zur Verwendung von Aspose.Cells?**
-   - Besuchen Sie die [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/) für umfassende Anleitungen und Beispiele.
+
+**Welche .NET-Version ist mindestens erforderlich?**  
+Aspose.Cells unterstützt .NET Framework 4.0 und spätere Versionen, einschließlich .NET Core.
+
+**Wie gehe ich effizient mit großen Excel-Dateien um?**  
+Nutzen Sie die von Aspose.Cells bereitgestellten Streaming-Methoden, um die Speichernutzung effektiv zu verwalten.
+
+**Kann ich mehrere Arbeitsblätter gleichzeitig bearbeiten?**  
+Ja, iterieren Sie durch die `Worksheets` Sammlung, um auf jedes Blatt zuzugreifen und es nach Bedarf zu ändern.
+
+**Gibt es Unterstützung für verschiedene Excel-Formate?**  
+Aspose.Cells unterstützt verschiedene Formate, darunter XLSX, XLSM und CSV.
+
+**Wo finde ich fortgeschrittenere Beispiele zur Verwendung von Aspose.Cells?**  
+Besuchen Sie die [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/) für umfassende Anleitungen und Beispiele.
 
 ## Ressourcen
 - **Dokumentation:** Entdecken Sie detaillierte Anleitungen unter [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/).

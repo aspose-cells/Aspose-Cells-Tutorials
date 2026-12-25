@@ -161,20 +161,20 @@ Experimentieren Sie mit verschiedenen Stilen und Bedingungen, um Ihre Datenpräs
 
 ## FAQ-Bereich (H2)
 
-1. **Was ist Aspose.Cells für .NET?**
-   - Eine Bibliothek zur programmgesteuerten Verwaltung von Excel-Dateien, die eine breite Palette an Funktionen einschließlich bedingter Formatierung bietet.
+**Was ist Aspose.Cells für .NET?**  
+Eine Bibliothek zur programmgesteuerten Verwaltung von Excel-Dateien, die eine breite Palette an Funktionen einschließlich bedingter Formatierung bietet.
 
-2. **Wie installiere ich Aspose.Cells?**
-   - Verwenden Sie den NuGet-Paketmanager oder die .NET-CLI, wie im Abschnitt „Setup“ beschrieben.
+**Wie installiere ich Aspose.Cells?**  
+Verwenden Sie den NuGet-Paketmanager oder die .NET-CLI, wie im Abschnitt „Setup“ beschrieben.
 
-3. **Kann ich auf abwechselnde Zeilen unterschiedliche Stile anwenden?**
-   - Ja, passen Sie die `Style` Objekt mit verschiedenen Eigenschaften wie Schriftfarbe und Mustertyp.
+**Kann ich auf abwechselnde Zeilen unterschiedliche Stile anwenden?**  
+Ja, passen Sie die `Style` Objekt mit verschiedenen Eigenschaften wie Schriftfarbe und Mustertyp.
 
-4. **Welche Probleme treten häufig bei der Anwendung der bedingten Formatierung auf?**
-   - Falsche Formeln oder Pfade können zu Fehlern führen. Stellen Sie sicher, dass alle Parameter richtig eingestellt sind.
+**Welche Probleme treten häufig bei der Anwendung der bedingten Formatierung auf?**  
+Falsche Formeln oder Pfade können zu Fehlern führen. Stellen Sie sicher, dass alle Parameter richtig eingestellt sind.
 
-5. **Wie erweitere ich diese Funktionalität für komplexere Szenarien?**
-   - Erkunden Sie die Aspose.Cells-Dokumentation für erweiterte Funktionen wie Datenvalidierung, Diagrammerstellung und Pivot-Tabellen.
+**Wie erweitere ich diese Funktionalität für komplexere Szenarien?**  
+Erkunden Sie die Aspose.Cells-Dokumentation für erweiterte Funktionen wie Datenvalidierung, Diagrammerstellung und Pivot-Tabellen.
 
 ## Ressourcen
 - [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/)

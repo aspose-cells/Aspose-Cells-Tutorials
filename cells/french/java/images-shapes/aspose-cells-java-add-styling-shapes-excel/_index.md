@@ -149,20 +149,20 @@ Expérimentez différents types et styles de formes ou intégrez la bibliothèqu
 
 ## Section FAQ
 
-1. **Quelles versions d'Aspose.Cells sont compatibles avec Java 11 ?**
-   - La version 25.3 et les versions ultérieures devraient être compatibles, mais vérifiez toujours les notes de version pour connaître les exigences spécifiques.
-   
-2. **Comment appliquer un remplissage dégradé à d’autres formes en plus des rectangles ?**
-   - La méthode `setOneColorGradient` peut être appliqué de la même manière sur différents types de formes prenant en charge les remplissages.
+**Quelles versions d'Aspose.Cells sont compatibles avec Java 11 ?**  
+La version 25.3 et les versions ultérieures devraient être compatibles, mais vérifiez toujours les notes de version pour connaître les exigences spécifiques.
 
-3. **Aspose.Cells peut-il gérer efficacement les fichiers Excel volumineux ?**
-   - Oui, avec une gestion appropriée de la mémoire et des mises à jour de la bibliothèque, il gère bien les fichiers volumineux.
+**Comment appliquer un remplissage dégradé à d’autres formes en plus des rectangles ?**  
+La méthode `setOneColorGradient` peut être appliqué de la même manière sur différents types de formes prenant en charge les remplissages.
 
-4. **Quels sont les problèmes courants lors du style des formes dans Aspose.Cells ?**
-   - Les pièges courants incluent des paramètres de coordonnées incorrects ou la non-application de styles avant d’enregistrer le classeur.
+**Aspose.Cells peut-il gérer efficacement les fichiers Excel volumineux ?**  
+Oui, avec une gestion appropriée de la mémoire et des mises à jour de la bibliothèque, il gère bien les fichiers volumineux.
 
-5. **Comment puis-je contribuer à l’amélioration de la documentation ou des fonctionnalités d’Aspose.Cells ?**
-   - S'engager avec la communauté sur leur [forum d'assistance](https://forum.aspose.com/c/cells/9) et partager vos commentaires ou suggestions d’amélioration.
+**Quels sont les problèmes courants lors du style des formes dans Aspose.Cells ?**  
+Les pièges courants incluent des paramètres de coordonnées incorrects ou la non-application de styles avant d’enregistrer le classeur.
+
+**Comment puis-je contribuer à l’amélioration de la documentation ou des fonctionnalités d’Aspose.Cells ?**  
+S'engager avec la communauté sur leur [forum d'assistance](https://forum.aspose.com/c/cells/9) et partager vos commentaires ou suggestions d’amélioration.
 
 ## Ressources
 - **Documentation:** Explorez des guides détaillés sur [Documentation Aspose](https://reference.aspose.com/cells/java/).

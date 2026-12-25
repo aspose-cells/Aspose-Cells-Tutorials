@@ -141,20 +141,22 @@ Most már átfogó ismeretekkel rendelkezel a Java pivot táblák optimalizálá
 - Fedezze fel az integrációs lehetőségeket más szoftverrendszerekkel a funkciók bővítése érdekében.
 **Cselekvésre ösztönzés**Próbálja meg alkalmazni ezeket a technikákat a projektjeiben az adatkezelési folyamatok egyszerűsítése érdekében!
 ## GYIK szekció (H2)
-1. **Hogyan kezelhetek nagy Excel fájlokat az Aspose.Cells segítségével?**
-   Használjon memóriahatékony módszereket, mint például `loadOptions` és csak a munkafüzet szükséges részeit dolgozza fel.
 
-2. **Tudok egyszerre több pivot táblát is kezelni?**
-   Igen, ismételje meg a `PivotTableCollection` a módosítások alkalmazásához egy munkalap összes táblázatában.
+**Hogyan kezelhetek nagy Excel fájlokat az Aspose.Cells segítségével?**  
+Használjon memóriahatékony módszereket, mint például `loadOptions` és csak a munkafüzet szükséges részeit dolgozza fel.
 
-3. **Milyen gyakori buktatók vannak a pivot táblák módosításakor?**
-   Győződjön meg arról, hogy az adatmezők megfelelően ki vannak törölve és vissza vannak adva; ellenkező esetben hibák léphetnek fel az újraszámítás során.
+**Tudok egyszerre több pivot táblát is kezelni?**  
+Igen, ismételje meg a `PivotTableCollection` a módosítások alkalmazásához egy munkalap összes táblázatában.
 
-4. **Hogyan tudok hibakeresni az Aspose.Cells kóddal kapcsolatos problémákat?**
-   Használja a naplózást és a kivételkezelést a hibák nyomon követéséhez és a folyamat minden egyes lépésének ellenőrzéséhez.
+**Milyen gyakori buktatók vannak a pivot táblák módosításakor?**  
+Győződjön meg arról, hogy az adatmezők megfelelően ki vannak törölve és vissza vannak adva; ellenkező esetben hibák léphetnek fel az újraszámítás során.
 
-5. **Van mód a pivot tábla frissítéseinek automatizálására?**
-   Igen, szkripteld a műveleteidet Java használatával, és ütemezd be őket szükség szerint a rendszeres frissítésekhez.
+**Hogyan tudok hibakeresni az Aspose.Cells kóddal kapcsolatos problémákat?**  
+Használja a naplózást és a kivételkezelést a hibák nyomon követéséhez és a folyamat minden egyes lépésének ellenőrzéséhez.
+
+**Van mód a pivot tábla frissítéseinek automatizálására?**  
+Igen, szkripteld a műveleteidet Java használatával, és ütemezd be őket szükség szerint a rendszeres frissítésekhez.
+
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)
 - [Aspose.Cells letöltése Java-hoz](https://releases.aspose.com/cells/java/)

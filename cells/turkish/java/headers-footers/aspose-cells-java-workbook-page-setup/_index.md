@@ -126,16 +126,21 @@ Aspose.Cells ile hücreleri biçimlendirme veya formülleri işleme gibi ek öze
 Becerilerinizi daha da ileriye taşımaya hazır mısınız? Daha derinlemesine dalın [Aspose.Cells belgeleri](https://reference.aspose.com/cells/java/) ve bu teknikleri bugün projelerinize uygulamaya çalışın!
 
 ## SSS Bölümü
-1. **Java için Aspose.Cells ne için kullanılır?**
-   - Geliştiricilerin çalışma kitaplarını programlı bir şekilde oluşturmalarına, değiştirmelerine ve yönetmelerine olanak tanıyan, Excel dosya düzenleme için güçlü bir kütüphanedir.
-2. **Lisans olmadan Aspose.Cells'i kullanabilir miyim?**
-   - Evet, ancak sınırlı yeteneklerle. Tam erişim için geçici veya kalıcı bir lisans gereklidir.
-3. **Çalışma kitabımı oluşturduktan sonra ona nasıl veri eklerim?**
-   - Kullanın `Worksheet` Ve `Cells` Sayfalarınızdaki verileri girmek ve düzenlemek için sınıflar.
-4. **Aspose.Cells tüm Excel sürümleriyle uyumlu mudur?**
-   - Farklı sürümler arasında uyumluluğu garanti altına alarak geniş bir Excel format yelpazesini destekler.
-5. **Aspose.Cells kullanırken karşılaşılan yaygın sorunlar nelerdir?**
-   - Yaygın zorluklar arasında büyük veri kümelerini verimli bir şekilde yönetmek ve sayfa kurulumlarını doğru şekilde yapılandırmak yer alır; sorun giderme ipuçları için belgelere bakın.
+
+**Java için Aspose.Cells ne için kullanılır?**  
+Geliştiricilerin çalışma kitaplarını programlı bir şekilde oluşturmalarına, değiştirmelerine ve yönetmelerine olanak tanıyan, Excel dosya düzenleme için güçlü bir kütüphanedir.
+
+**Lisans olmadan Aspose.Cells'i kullanabilir miyim?**  
+Evet, ancak sınırlı yeteneklerle. Tam erişim için geçici veya kalıcı bir lisans gereklidir.
+
+**Çalışma kitabımı oluşturduktan sonra ona nasıl veri eklerim?**  
+Kullanın `Worksheet` Ve `Cells` Sayfalarınızdaki verileri girmek ve düzenlemek için sınıflar.
+
+**Aspose.Cells tüm Excel sürümleriyle uyumlu mudur?**  
+Farklı sürümler arasında uyumluluğu garanti altına alarak geniş bir Excel format yelpazesini destekler.
+
+**Aspose.Cells kullanırken karşılaşılan yaygın sorunlar nelerdir?**  
+Yaygın zorluklar arasında büyük veri kümelerini verimli bir şekilde yönetmek ve sayfa kurulumlarını doğru şekilde yapılandırmak yer alır; sorun giderme ipuçları için belgelere bakın.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/java/)

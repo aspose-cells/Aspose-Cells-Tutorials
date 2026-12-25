@@ -179,20 +179,20 @@ Następne kroki:
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Cells?**  
-   Aspose.Cells to biblioteka umożliwiająca programistom tworzenie, edytowanie i konwertowanie plików Excela programowo w aplikacjach .NET.
+**Czym jest Aspose.Cells?**  
+Aspose.Cells to biblioteka umożliwiająca programistom tworzenie, edytowanie i konwertowanie plików Excela programowo w aplikacjach .NET.
 
-2. **Jak zastosować niestandardowe filtry do całego skoroszytu?**  
-   Użyj `LoadOptions` klasa z twoją definicją `CustomLoadFilter`.
+**Jak zastosować niestandardowe filtry do całego skoroszytu?**  
+Użyj `LoadOptions` klasa z twoją definicją `CustomLoadFilter`.
 
-3. **Czy mogę wykluczyć inne komponenty, np. walidację danych, z ładowania?**  
-   Tak, poprzez regulację `LoadDataFilterOptions` w logice Twojego niestandardowego filtra.
+**Czy mogę wykluczyć inne komponenty, np. walidację danych, z ładowania?**  
+Tak, poprzez regulację `LoadDataFilterOptions` w logice Twojego niestandardowego filtra.
 
-4. **Jakie są najczęstsze problemy występujące podczas renderowania arkuszy programu Excel jako obrazów?**  
-   Upewnij się, że katalogi istnieją i obsłuż wszystkie wyjątki podczas procesu renderowania, aby skutecznie rozwiązywać problemy.
+**Jakie są najczęstsze problemy występujące podczas renderowania arkuszy programu Excel jako obrazów?**  
+Upewnij się, że katalogi istnieją i obsłuż wszystkie wyjątki podczas procesu renderowania, aby skutecznie rozwiązywać problemy.
 
-5. **Jak mogę jeszcze bardziej zoptymalizować czas ładowania skoroszytu?**  
-   Strategicznie stosuj niestandardowe filtry obciążenia i rozważnie zarządzaj zasobami pamięci.
+**Jak mogę jeszcze bardziej zoptymalizować czas ładowania skoroszytu?**  
+Strategicznie stosuj niestandardowe filtry obciążenia i rozważnie zarządzaj zasobami pamięci.
 
 ## Zasoby
 

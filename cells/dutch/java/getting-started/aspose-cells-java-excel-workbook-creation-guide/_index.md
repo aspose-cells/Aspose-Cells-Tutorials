@@ -129,16 +129,21 @@ Door deze handleiding te volgen, hebt u geleerd hoe u Excel-werkmappen kunt make
 **Volgende stappen:** Experimenteer met verschillende functies van Aspose.Cells om uw toepassingen verder te verbeteren.
 
 ## FAQ-sectie (H2)
-1. **Hoe los ik fouten bij het opslaan van een werkmap op?**
-   - Zorg ervoor dat de uitvoermap bestaat en schrijfrechten heeft.
-2. **Kan ik benoemde bereiken gebruiken op meerdere werkbladen?**
-   - Ja, definieer het bereik met behulp van bladnamen in de `setRefersTo` methode.
-3. **Wat is de beste manier om grote Excel-bestanden te verwerken met Aspose.Cells?**
-   - Gebruik streaming API's of verwerk gegevens in delen om het geheugengebruik te minimaliseren.
-4. **Zit er een limiet aan het aantal benoemde bereiken dat ik kan maken?**
-   - Hoewel er geen vaste limiet bestaat, is het om prestatieredenen raadzaam om ze efficiënt te beheren.
-5. **Hoe werk ik een bestaande werkmap bij met Aspose.Cells?**
-   - Laad de werkmap in een `Workbook` object en pas de wijzigingen toe voordat u ze opslaat.
+
+**Hoe los ik fouten bij het opslaan van een werkmap op?**  
+Zorg ervoor dat de uitvoermap bestaat en schrijfrechten heeft.
+
+**Kan ik benoemde bereiken gebruiken op meerdere werkbladen?**  
+Ja, definieer het bereik met behulp van bladnamen in de `setRefersTo` methode.
+
+**Wat is de beste manier om grote Excel-bestanden te verwerken met Aspose.Cells?**  
+Gebruik streaming API's of verwerk gegevens in delen om het geheugengebruik te minimaliseren.
+
+**Zit er een limiet aan het aantal benoemde bereiken dat ik kan maken?**  
+Hoewel er geen vaste limiet bestaat, is het om prestatieredenen raadzaam om ze efficiënt te beheren.
+
+**Hoe werk ik een bestaande werkmap bij met Aspose.Cells?**  
+Laad de werkmap in een `Workbook` object en pas de wijzigingen toe voordat u ze opslaat.
 
 ## Bronnen
 - [Aspose.Cells-documentatie](https://reference.aspose.com/cells/java/)

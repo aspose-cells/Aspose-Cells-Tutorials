@@ -183,20 +183,20 @@ Dalam tutorial ini, Anda telah mempelajari cara menggunakan Aspose.Cells untuk J
 
 ## GYIK szekció (H2)
 
-1. **Bagaimana cara menginstal Aspose.Cells untuk Java?** 
-   Ikuti petunjuk Maven atau Gradle yang disediakan di bagian pengaturan untuk menambahkannya sebagai dependensi.
+**Bagaimana cara menginstal Aspose.Cells untuk Java?**  
+Ikuti petunjuk Maven atau Gradle yang disediakan di bagian pengaturan untuk menambahkannya sebagai dependensi.
 
-2. **Bisakah saya langsung menggunakan Aspose.Cells tanpa harus membeli lisensi?**
-   Ya, Anda dapat mengunduh uji coba gratis dan memperoleh lisensi sementara dari situs web Aspose.
+**Bisakah saya langsung menggunakan Aspose.Cells tanpa harus membeli lisensi?**  
+Ya, Anda dapat mengunduh uji coba gratis dan memperoleh lisensi sementara dari situs web Aspose.
 
-3. **Apa saja masalah umum saat menetapkan judul bagan?**
-   Pastikan rentang data Anda ditentukan dengan benar dan objek bagan diwujudkan dengan benar.
+**Apa saja masalah umum saat menetapkan judul bagan?**  
+Pastikan rentang data Anda ditentukan dengan benar dan objek bagan diwujudkan dengan benar.
 
-4. **Bagaimana cara menyesuaikan judul sumbu di bagan saya?**
-   Használat `getCategoryAxis()` és `getValueAxis()` metode untuk mengakses dan mengatur judul untuk kedua sumbu.
+**Bagaimana cara menyesuaikan judul sumbu di bagan saya?**  
+Használat `getCategoryAxis()` és `getValueAxis()` metode untuk mengakses dan mengatur judul untuk kedua sumbu.
 
-5. **Apakah mungkin untuk mengubah warna seri secara dinamis berdasarkan kondisi?**
-   Ya, Anda dapat menggunakan logika kondisional dalam kode Java Anda untuk mengatur warna seri secara terprogram.
+**Apakah mungkin untuk mengubah warna seri secara dinamis berdasarkan kondisi?**  
+Ya, Anda dapat menggunakan logika kondisional dalam kode Java Anda untuk mengatur warna seri secara terprogram.
 
 ## Erőforrás
 - **Dokumentáció**: [API Java Aspose.Cells](https://reference.aspose.com/cells/java/)

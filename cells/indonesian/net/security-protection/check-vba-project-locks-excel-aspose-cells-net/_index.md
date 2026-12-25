@@ -125,16 +125,21 @@ Berikutnya, pertimbangkan untuk menjelajahi fitur tambahan yang ditawarkan oleh 
 **Cselekvésre ösztönzés**Terapkan langkah-langkah ini di lingkungan Anda hari ini!
 
 ## GYIK szekció
-1. **Apa maksudnya 'terkunci untuk dilihat'?**
-   - Artinya proyek VBA tidak dapat dilihat tanpa kata sandi.
-2. **Bagaimana cara membuka kunci proyek VBA jika diperlukan?**
-   - Anda harus memiliki izin yang sesuai dan mungkin kata sandi untuk membukanya.
-3. **Az Aspose.Cells hatékonyan tudja kezelni a nagy Excel fájlokat?**
-   - Ya, dengan teknik manajemen memori yang tepat, ia menanganinya dengan baik.
-4. **Ez a funkció az Aspose.Cells for .NET összes verziójában elérhető?**
-   - Ya, tetapi pastikan Anda menggunakan versi yang mendukung proyek VBA (periksa dokumentasi).
-5. **Apa yang harus saya lakukan jika berkas saya memunculkan pengecualian?**
-   - Pastikan berkas Anda diformat dengan benar dan berisi proyek VBA.
+
+**Apa maksudnya 'terkunci untuk dilihat'?**  
+Artinya proyek VBA tidak dapat dilihat tanpa kata sandi.
+
+**Bagaimana cara membuka kunci proyek VBA jika diperlukan?**  
+Anda harus memiliki izin yang sesuai dan mungkin kata sandi untuk membukanya.
+
+**Az Aspose.Cells hatékonyan tudja kezelni a nagy Excel fájlokat?**  
+Ya, dengan teknik manajemen memori yang tepat, ia menanganinya dengan baik.
+
+**Ez a funkció az Aspose.Cells for .NET összes verziójában elérhető?**  
+Ya, tetapi pastikan Anda menggunakan versi yang mendukung proyek VBA (periksa dokumentasi).
+
+**Apa yang harus saya lakukan jika berkas saya memunculkan pengecualian?**  
+Pastikan berkas Anda diformat dengan benar dan berisi proyek VBA.
 
 ## Erőforrás
 Untuk informasi lebih rinci:

@@ -125,12 +125,14 @@ Bu kılavuzu takip ederek, bir uygulamayı nasıl uygulayacağınızı öğrendi
 
 ## SSS Bölümü
 
-1. **JDK sürümleri ile Aspose.Cells arasındaki uyumluluğu nasıl sağlayabilirim?**
-   - Uyumlu JDK sürümleri için daima kütüphane belgelerini kontrol edin.
-2. **Bu yapıyı kullanarak birden fazla sınıftaki öğrencileri (örneğin farklı sınıflar) yönetebilir miyim?**
-   - Evet, uzatarak `Teacher` ek nitelikleri veya yöntemleri içerecek sınıf.
-3. **Aspose.Cells'i entegre ederken karşılaşılan yaygın tuzaklar nelerdir?**
-   - Tüm bağımlılıkların doğru şekilde eklendiğinden ve lisansların düzgün şekilde yapılandırıldığından emin olun.
+**JDK sürümleri ile Aspose.Cells arasındaki uyumluluğu nasıl sağlayabilirim?**  
+Uyumlu JDK sürümleri için daima kütüphane belgelerini kontrol edin.
+
+**Bu yapıyı kullanarak birden fazla sınıftaki öğrencileri (örneğin farklı sınıflar) yönetebilir miyim?**  
+Evet, uzatarak `Teacher` ek nitelikleri veya yöntemleri içerecek sınıf.
+
+**Aspose.Cells'i entegre ederken karşılaşılan yaygın tuzaklar nelerdir?**  
+Tüm bağımlılıkların doğru şekilde eklendiğinden ve lisansların düzgün şekilde yapılandırıldığından emin olun.
 
 ## Kaynaklar
 - [Java için Aspose.Cells Belgeleri](https://reference.aspose.com/cells/java/)

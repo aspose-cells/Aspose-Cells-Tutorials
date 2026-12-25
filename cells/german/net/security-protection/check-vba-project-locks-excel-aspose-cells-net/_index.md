@@ -125,16 +125,21 @@ Als Nächstes sollten Sie die zusätzlichen Funktionen von Aspose.Cells erkunden
 **Handlungsaufforderung**: Implementieren Sie diese Schritte noch heute in Ihrer Umgebung!
 
 ## FAQ-Bereich
-1. **Was bedeutet „Für die Anzeige gesperrt“?**
-   - Dies bedeutet, dass das VBA-Projekt ohne Kennwort nicht angezeigt werden kann.
-2. **Wie kann ich ein VBA-Projekt bei Bedarf entsperren?**
-   - Zum Entsperren müssen Sie über die entsprechenden Berechtigungen und ggf. das Passwort verfügen.
-3. **Kann Aspose.Cells große Excel-Dateien effizient verarbeiten?**
-   - Ja, mit den richtigen Speicherverwaltungstechniken lassen sie sich gut handhaben.
-4. **Ist diese Funktion in allen Versionen von Aspose.Cells für .NET verfügbar?**
-   - Ja, aber stellen Sie sicher, dass Sie eine Version verwenden, die VBA-Projekte unterstützt (lesen Sie die Dokumentation).
-5. **Was soll ich tun, wenn meine Datei eine Ausnahme auslöst?**
-   - Stellen Sie sicher, dass Ihre Datei richtig formatiert ist und ein VBA-Projekt enthält.
+
+**Was bedeutet „Für die Anzeige gesperrt“?**  
+Dies bedeutet, dass das VBA-Projekt ohne Kennwort nicht angezeigt werden kann.
+
+**Wie kann ich ein VBA-Projekt bei Bedarf entsperren?**  
+Zum Entsperren müssen Sie über die entsprechenden Berechtigungen und ggf. das Passwort verfügen.
+
+**Kann Aspose.Cells große Excel-Dateien effizient verarbeiten?**  
+Ja, mit den richtigen Speicherverwaltungstechniken lassen sie sich gut handhaben.
+
+**Ist diese Funktion in allen Versionen von Aspose.Cells für .NET verfügbar?**  
+Ja, aber stellen Sie sicher, dass Sie eine Version verwenden, die VBA-Projekte unterstützt (lesen Sie die Dokumentation).
+
+**Was soll ich tun, wenn meine Datei eine Ausnahme auslöst?**  
+Stellen Sie sicher, dass Ihre Datei richtig formatiert ist und ein VBA-Projekt enthält.
 
 ## Ressourcen
 Für weitere Informationen:

@@ -114,16 +114,21 @@ Con Aspose.Cells para Java, convertir hojas de cálculo de Excel en imágenes es
 **Próximos pasos:** Intente implementar funciones adicionales como el procesamiento por lotes de varias hojas o la personalización de formatos de salida para ampliar la funcionalidad de su proyecto.
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.Cells para Java?**
-   - Es una biblioteca que le permite administrar y convertir archivos Excel en aplicaciones Java.
-2. **¿Cómo manejo archivos grandes de Excel con Aspose.Cells?**
-   - Optimice el uso de la memoria administrando los ciclos de vida de los objetos y utilizando API de transmisión si están disponibles.
-3. **¿Puedo personalizar las dimensiones de la imagen al convertir hojas a imágenes?**
-   - Sí, ajuste las opciones de renderizado o procese posteriormente las imágenes según sea necesario para los requisitos de dimensión específicos.
-4. **¿Cuáles son algunos errores comunes durante la conversión?**
-   - Asegúrese de que las rutas sean correctas y verifique que haya permisos suficientes en los directorios involucrados en la lectura/escritura de archivos.
-5. **¿Cómo puedo mejorar la calidad de la imagen?**
-   - Aumentar la configuración de DPI en `ImageOrPrintOptions` pero tenga en cuenta las compensaciones en el rendimiento.
+
+**¿Qué es Aspose.Cells para Java?**  
+Es una biblioteca que le permite administrar y convertir archivos Excel en aplicaciones Java.
+
+**¿Cómo manejo archivos grandes de Excel con Aspose.Cells?**  
+Optimice el uso de la memoria administrando los ciclos de vida de los objetos y utilizando API de transmisión si están disponibles.
+
+**¿Puedo personalizar las dimensiones de la imagen al convertir hojas a imágenes?**  
+Sí, ajuste las opciones de renderizado o procese posteriormente las imágenes según sea necesario para los requisitos de dimensión específicos.
+
+**¿Cuáles son algunos errores comunes durante la conversión?**  
+Asegúrese de que las rutas sean correctas y verifique que haya permisos suficientes en los directorios involucrados en la lectura/escritura de archivos.
+
+**¿Cómo puedo mejorar la calidad de la imagen?**  
+Aumentar la configuración de DPI en `ImageOrPrintOptions` pero tenga en cuenta las compensaciones en el rendimiento.
 
 ## Recursos
 - [Documentación de Aspose.Cells](https://reference.aspose.com/cells/java/)

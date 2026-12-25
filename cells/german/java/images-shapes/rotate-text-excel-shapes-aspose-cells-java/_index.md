@@ -172,16 +172,20 @@ In diesem Tutorial haben wir untersucht, wie Sie Text in Formen in Excel mit Asp
 
 ## FAQ-Bereich
 
-1. **Wie installiere ich Aspose.Cells für Java?**
-   - Installieren Sie es über Maven oder Gradle, wie im Setup-Abschnitt gezeigt.
-2. **Kann ich diesen Ansatz mit älteren Excel-Formaten verwenden?**
-   - Ja, Aspose.Cells unterstützt mehrere Dateiformate, einschließlich XLS und XLSX.
-3. **Was passiert, wenn sich meine Formen nach der Anpassung der Textdrehung überlappen?**
-   - Passen Sie die Formeigenschaften manuell an, um sicherzustellen, dass sie sich nicht überlappen.
-4. **Wie kann ich Text um einen bestimmten Grad drehen?**
-   - Verwenden `setRotationAngle` auf der `TextBody` für präzise Winkeleinstellungen.
-5. **Gibt es Support, wenn ich auf Probleme stoße?**
-   - Ja, Aspose bietet umfassende [Unterstützung](https://forum.aspose.com/c/cells/9).
+**Wie installiere ich Aspose.Cells für Java?**  
+Installieren Sie es über Maven oder Gradle, wie im Setup-Abschnitt gezeigt.
+
+**Kann ich diesen Ansatz mit älteren Excel-Formaten verwenden?**  
+Ja, Aspose.Cells unterstützt mehrere Dateiformate, einschließlich XLS und XLSX.
+
+**Was passiert, wenn sich meine Formen nach der Anpassung der Textdrehung überlappen?**  
+Passen Sie die Formeigenschaften manuell an, um sicherzustellen, dass sie sich nicht überlappen.
+
+**Wie kann ich Text um einen bestimmten Grad drehen?**  
+Verwenden `setRotationAngle` auf der `TextBody` für präzise Winkeleinstellungen.
+
+**Gibt es Support, wenn ich auf Probleme stoße?**  
+Ja, Aspose bietet umfassende [Unterstützung](https://forum.aspose.com/c/cells/9).
 
 ## Ressourcen
 

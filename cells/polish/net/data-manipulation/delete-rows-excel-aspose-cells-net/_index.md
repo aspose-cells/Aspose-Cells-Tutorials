@@ -111,16 +111,21 @@ W tym samouczku dowiedziałeś się, jak używać Aspose.Cells dla .NET do wydaj
 - Poznaj możliwości integracji Aspose.Cells z innymi aplikacjami .NET w celu uzyskania rozszerzonej funkcjonalności.
 
 ## Sekcja FAQ
-1. **Jak zainstalować Aspose.Cells w moim systemie?**
-   - Użyj Menedżera pakietów NuGet za pomocą polecenia `dotnet add package Aspose.Cells`.
-2. **Czy mogę używać Aspose.Cells bez licencji?**
-   - Tak, ale w trybie próbnym dostępne są ograniczone funkcje.
-3. **Jaki jest najlepszy sposób obsługi dużych plików Excela?**
-   - Wykorzystaj operacje wsadowe i zoptymalizuj wykorzystanie pamięci poprzez prawidłowe usuwanie obiektów.
-4. **Jak usuwać wiersze w oparciu o określone warunki?**
-   - Zaimplementuj logikę przed wywołaniem `DeleteRows` aby wybrać wiersze spełniające Twoje kryteria.
-5. **Czy Aspose.Cells jest kompatybilny ze wszystkimi wersjami .NET?**
-   - Tak, obsługuje szeroką gamę środowisk .NET, w tym Core i Framework.
+
+**Jak zainstalować Aspose.Cells w moim systemie?**  
+Użyj Menedżera pakietów NuGet za pomocą polecenia `dotnet add package Aspose.Cells`.
+
+**Czy mogę używać Aspose.Cells bez licencji?**  
+Tak, ale w trybie próbnym dostępne są ograniczone funkcje.
+
+**Jaki jest najlepszy sposób obsługi dużych plików Excela?**  
+Wykorzystaj operacje wsadowe i zoptymalizuj wykorzystanie pamięci poprzez prawidłowe usuwanie obiektów.
+
+**Jak usuwać wiersze w oparciu o określone warunki?**  
+Zaimplementuj logikę przed wywołaniem `DeleteRows` aby wybrać wiersze spełniające Twoje kryteria.
+
+**Czy Aspose.Cells jest kompatybilny ze wszystkimi wersjami .NET?**  
+Tak, obsługuje szeroką gamę środowisk .NET, w tym Core i Framework.
 
 ## Zasoby
 W celu dalszej lektury i eksploracji:

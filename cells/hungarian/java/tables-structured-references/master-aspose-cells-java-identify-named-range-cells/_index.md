@@ -167,20 +167,20 @@ További felfedezéshez érdemes lehet az Aspose.Cells fejlettebb funkcióinak m
 
 ## GYIK szekció
 
-1. **Mi az a névvel ellátott tartomány az Excelben?**
-   - Egy elnevezett tartomány nevet rendel egy cellához, cellacsoporthoz, sorhoz, oszlophoz vagy akár egy összetett tartományhoz.
+**Mi az a névvel ellátott tartomány az Excelben?**  
+Egy elnevezett tartomány nevet rendel egy cellához, cellacsoporthoz, sorhoz, oszlophoz vagy akár egy összetett tartományhoz.
 
-2. **Használhatom az Aspose.Cells-t más programozási nyelvekkel?**
-   - Igen! Az Aspose.Cells több nyelvet is támogat, beleértve a .NET-et, a C++-t és a Pythont.
+**Használhatom az Aspose.Cells-t más programozási nyelvekkel?**  
+Igen! Az Aspose.Cells több nyelvet is támogat, beleértve a .NET-et, a C++-t és a Pythont.
 
-3. **Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**
-   - Az Aspose.Cells fájlban elérhető streamelési beállításokkal feldolgozhatod az adatokat anélkül, hogy a teljes fájlt a memóriába kellene töltened.
+**Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**  
+Az Aspose.Cells fájlban elérhető streamelési beállításokkal feldolgozhatod az adatokat anélkül, hogy a teljes fájlt a memóriába kellene töltened.
 
-4. **Milyen gyakori problémák vannak az Aspose.Cells-szel kapcsolatban?**
-   - Gyakori problémák lehetnek a licenchibák vagy a sérült fájlok kezelésekor fellépő kivételek; győződjön meg arról, hogy a környezete megfelelően van beállítva.
+**Milyen gyakori problémák vannak az Aspose.Cells-szel kapcsolatban?**  
+Gyakori problémák lehetnek a licenchibák vagy a sérült fájlok kezelésekor fellépő kivételek; győződjön meg arról, hogy a környezete megfelelően van beállítva.
 
-5. **Testreszabhatom a cellaformázást az Aspose.Cells segítségével?**
-   - Abszolút! Az Aspose.Cells széleskörű támogatást nyújt a cellastílusok és -formátumok programozott testreszabásához.
+**Testreszabhatom a cellaformázást az Aspose.Cells segítségével?**  
+Abszolút! Az Aspose.Cells széleskörű támogatást nyújt a cellastílusok és -formátumok programozott testreszabásához.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

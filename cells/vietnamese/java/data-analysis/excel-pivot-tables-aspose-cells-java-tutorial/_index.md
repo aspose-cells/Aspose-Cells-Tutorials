@@ -155,16 +155,21 @@ Trong hướng dẫn này, bạn đã học cách sử dụng Aspose.Cells for J
 Bước tiếp theo, hãy cân nhắc khám phá các tính năng bổ sung của Aspose.Cells như tạo biểu đồ hoặc đánh giá công thức, giúp mở rộng thêm tiện ích của ứng dụng này trong các ứng dụng xử lý dữ liệu.
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Cells dành cho Java là gì?**
-   - Đây là thư viện cho phép bạn lập trình, thao tác và lưu các tệp Excel trong các ứng dụng Java.
-2. **Làm thế nào để bắt đầu sử dụng Aspose.Cells cho Java?**
-   - Thêm phụ thuộc Aspose.Cells vào dự án của bạn thông qua Maven hoặc Gradle và tải xuống các thư viện cần thiết từ chúng [trang tải xuống](https://releases.aspose.com/cells/java/).
-3. **Tôi có thể sử dụng Aspose.Cells mà không cần giấy phép không?**
-   - Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí nhưng sẽ gặp phải một số hạn chế như thêm hình mờ vào tệp đầu ra.
-4. **Làm thế nào để sửa đổi các thuộc tính khác của bảng trục bằng Aspose.Cells?**
-   - Khám phá `PivotTable` lớp học trong [Tài liệu Aspose](https://reference.aspose.com/cells/java/) để biết các phương pháp tùy chỉnh các khía cạnh khác nhau như trường hàng, trường cột, v.v.
-5. **Một số vấn đề thường gặp khi làm việc với tệp Excel theo chương trình là gì?**
-   - Những thách thức phổ biến bao gồm xử lý các ngoại lệ I/O tệp, quản lý các tập dữ liệu lớn mà không hết bộ nhớ và đảm bảo khả năng tương thích giữa các phiên bản định dạng Excel khác nhau.
+
+**Aspose.Cells dành cho Java là gì?**  
+Đây là thư viện cho phép bạn lập trình, thao tác và lưu các tệp Excel trong các ứng dụng Java.
+
+**Làm thế nào để bắt đầu sử dụng Aspose.Cells cho Java?**  
+Thêm phụ thuộc Aspose.Cells vào dự án của bạn thông qua Maven hoặc Gradle và tải xuống các thư viện cần thiết từ chúng [trang tải xuống](https://releases.aspose.com/cells/java/).
+
+**Tôi có thể sử dụng Aspose.Cells mà không cần giấy phép không?**  
+Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí nhưng sẽ gặp phải một số hạn chế như thêm hình mờ vào tệp đầu ra.
+
+**Làm thế nào để sửa đổi các thuộc tính khác của bảng trục bằng Aspose.Cells?**  
+Khám phá `PivotTable` lớp học trong [Tài liệu Aspose](https://reference.aspose.com/cells/java/) để biết các phương pháp tùy chỉnh các khía cạnh khác nhau như trường hàng, trường cột, v.v.
+
+**Một số vấn đề thường gặp khi làm việc với tệp Excel theo chương trình là gì?**  
+Những thách thức phổ biến bao gồm xử lý các ngoại lệ I/O tệp, quản lý các tập dữ liệu lớn mà không hết bộ nhớ và đảm bảo khả năng tương thích giữa các phiên bản định dạng Excel khác nhau.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells cho Java](https://reference.aspose.com/cells/java/)

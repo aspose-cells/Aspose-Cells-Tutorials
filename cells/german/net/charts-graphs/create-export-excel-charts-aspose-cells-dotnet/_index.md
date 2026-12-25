@@ -192,20 +192,20 @@ Experimentieren Sie mit zusätzlichen Diagrammstilen und erkunden Sie andere Fun
 
 ## FAQ-Bereich
 
-1. **Wie installiere ich Aspose.Cells für .NET?**
-   - Verwenden Sie den NuGet-Paket-Manager oder die .NET-CLI, wie im Setup-Abschnitt beschrieben.
+**Wie installiere ich Aspose.Cells für .NET?**  
+Verwenden Sie den NuGet-Paket-Manager oder die .NET-CLI, wie im Setup-Abschnitt beschrieben.
 
-2. **Kann ich Diagramme in andere Formate als Bilder und PDF exportieren?**
-   - Ja, Sie können zusätzliche Exportoptionen in der Aspose.Cells-Dokumentation erkunden.
+**Kann ich Diagramme in andere Formate als Bilder und PDF exportieren?**  
+Ja, Sie können zusätzliche Exportoptionen in der Aspose.Cells-Dokumentation erkunden.
 
-3. **Welche Diagrammtypen werden von Aspose.Cells unterstützt?**
-   - Aspose.Cells unterstützt eine breite Palette von Diagrammtypen, von einfachen Säulendiagrammen bis hin zu komplexen 3D-Visualisierungen.
+**Welche Diagrammtypen werden von Aspose.Cells unterstützt?**  
+Aspose.Cells unterstützt eine breite Palette von Diagrammtypen, von einfachen Säulendiagrammen bis hin zu komplexen 3D-Visualisierungen.
 
-4. **Ist es möglich, das Erscheinungsbild von Diagrammen anzupassen?**
-   - Absolut! Aspose.Cells bietet umfangreiche Anpassungsmöglichkeiten für Diagrammstile und -formate.
+**Ist es möglich, das Erscheinungsbild von Diagrammen anzupassen?**  
+Absolut! Aspose.Cells bietet umfangreiche Anpassungsmöglichkeiten für Diagrammstile und -formate.
 
-5. **Wie behebe ich Darstellungsprobleme bei Diagrammen?**
-   - Stellen Sie sicher, dass Ihre Daten richtig formatiert sind, und überprüfen Sie die Bildwiedergabeeinstellungen auf Qualitätsanpassungen.
+**Wie behebe ich Darstellungsprobleme bei Diagrammen?**  
+Stellen Sie sicher, dass Ihre Daten richtig formatiert sind, und überprüfen Sie die Bildwiedergabeeinstellungen auf Qualitätsanpassungen.
 
 ## Ressourcen
 

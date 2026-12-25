@@ -215,9 +215,11 @@ Trong hướng dẫn này, bạn đã học cách tạo và cấu hình sổ là
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để thiết lập Aspose.Cells trong dự án của tôi?**
-   - Sử dụng các phụ thuộc Maven hoặc Gradle như được nêu trong hướng dẫn này.
-2. **Tôi có thể định dạng toàn bộ hàng hoặc cột bằng Aspose.Cells không?**
-   - Có, bạn có thể áp dụng các kiểu cho phạm vi bằng cách sử dụng `StyleFlag` lớp học.
-3. **Aspose.Cells hỗ trợ những định dạng tệp nào cho Java?**
-   - Nó hỗ trợ nhiều định dạng Excel khác nhau, bao gồm XLSX và CSV.
+**Làm thế nào để thiết lập Aspose.Cells trong dự án của tôi?**  
+Sử dụng các phụ thuộc Maven hoặc Gradle như được nêu trong hướng dẫn này.
+
+**Tôi có thể định dạng toàn bộ hàng hoặc cột bằng Aspose.Cells không?**  
+Có, bạn có thể áp dụng các kiểu cho phạm vi bằng cách sử dụng `StyleFlag` lớp học.
+
+**Aspose.Cells hỗ trợ những định dạng tệp nào cho Java?**  
+Nó hỗ trợ nhiều định dạng Excel khác nhau, bao gồm XLSX và CSV.

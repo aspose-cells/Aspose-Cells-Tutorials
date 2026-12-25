@@ -152,16 +152,21 @@ Hiểu được cách các phạm vi được đặt tên hoạt động với h
 Hướng dẫn này trình bày cách sử dụng các phạm vi được đặt tên với các hàm SUM trong Aspose.Cells for Java. Bạn đã tìm hiểu về cách thiết lập dự án, tạo sổ làm việc, quản lý bảng tính, thêm phạm vi được đặt tên và lưu tệp hiệu quả. Để khám phá thêm, hãy cân nhắc tìm hiểu sâu hơn về các tính năng khác của Aspose.Cells như lập biểu đồ hoặc xác thực dữ liệu. Thử nghiệm với các công thức và cấu hình khác nhau để xem công thức nào phù hợp nhất với nhu cầu của bạn.
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để cài đặt Aspose.Cells cho Java?**
-   - Sử dụng Maven hoặc Gradle như được hiển thị trong phần thiết lập.
-2. **Phạm vi được đặt tên là gì và tại sao lại sử dụng chúng?**
-   - Phạm vi được đặt tên cung cấp tên có ý nghĩa cho các tham chiếu ô, tăng cường tính rõ ràng và giảm lỗi.
-3. **Tôi có thể tính tổng giá trị từ nhiều hơn hai trang tính không?**
-   - Có, sửa đổi `RefersTo` thuộc tính của đối tượng Tên để bao gồm các tham chiếu trang tính bổ sung.
-4. **Điều gì xảy ra nếu không tìm thấy phạm vi được đặt tên trong quá trình tính toán?**
-   - Aspose.Cells sẽ báo lỗi; hãy đảm bảo tất cả tên được xác định chính xác trước khi tính toán.
-5. **Làm thế nào để xử lý hiệu quả các tập dữ liệu lớn bằng Aspose.Cells?**
-   - Sử dụng cấu trúc dữ liệu tối ưu và quản lý bộ nhớ hiệu quả bằng cách loại bỏ các đối tượng khi không còn cần thiết.
+
+**Làm thế nào để cài đặt Aspose.Cells cho Java?**  
+Sử dụng Maven hoặc Gradle như được hiển thị trong phần thiết lập.
+
+**Phạm vi được đặt tên là gì và tại sao lại sử dụng chúng?**  
+Phạm vi được đặt tên cung cấp tên có ý nghĩa cho các tham chiếu ô, tăng cường tính rõ ràng và giảm lỗi.
+
+**Tôi có thể tính tổng giá trị từ nhiều hơn hai trang tính không?**  
+Có, sửa đổi `RefersTo` thuộc tính của đối tượng Tên để bao gồm các tham chiếu trang tính bổ sung.
+
+**Điều gì xảy ra nếu không tìm thấy phạm vi được đặt tên trong quá trình tính toán?**  
+Aspose.Cells sẽ báo lỗi; hãy đảm bảo tất cả tên được xác định chính xác trước khi tính toán.
+
+**Làm thế nào để xử lý hiệu quả các tập dữ liệu lớn bằng Aspose.Cells?**  
+Sử dụng cấu trúc dữ liệu tối ưu và quản lý bộ nhớ hiệu quả bằng cách loại bỏ các đối tượng khi không còn cần thiết.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells cho Java](https://reference.aspose.com/cells/java/)

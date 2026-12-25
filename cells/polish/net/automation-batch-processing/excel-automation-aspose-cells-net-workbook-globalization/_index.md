@@ -159,16 +159,21 @@ Nauczyłeś się, jak wykorzystać Aspose.Cells dla .NET do automatyzacji operac
 Kolejne kroki mogą obejmować integrację tych zadań automatyzacji z większymi przepływami pracy lub zapoznanie się z innymi zaawansowanymi operacjami programu Excel obsługiwanymi przez bibliotekę.
 
 ## Sekcja FAQ
-1. **Jakie jest główne zastosowanie Aspose.Cells w środowisku .NET?**
-   - Służy do programowego automatyzowania i manipulowania plikami Excela, zwiększając wydajność zadań związanych z zarządzaniem danymi.
-2. **Jak mogę dostosować nazwy sum częściowych w różnych językach?**
-   - Wdrożenie niestandardowego `GlobalizationSettings` klasy i metody nadpisywania, takie jak `GetTotalName`.
-3. **O jakich kwestiach dotyczących wydajności powinienem pamiętać?**
-   - Przy obsłudze dużych plików Excela kluczowe znaczenie ma efektywne zarządzanie pamięcią i minimalna liczba operacji.
-4. **Czy Aspose.Cells obsługuje złożone obliczenia w skoroszytach?**
-   - Tak, obsługuje szeroką gamę funkcji, w tym obliczenia sum częściowych i niestandardowe formuły.
-5. **Gdzie mogę znaleźć dodatkowe materiały, w których dowiem się więcej na temat Aspose.Cells?**
-   - Odwiedź [Dokumentacja Aspose.Cells .NET](https://reference.aspose.com/cells/net/) i przeglądaj dostępne [pobieranie](https://releases.aspose.com/cells/net/).
+
+**Jakie jest główne zastosowanie Aspose.Cells w środowisku .NET?**  
+Służy do programowego automatyzowania i manipulowania plikami Excela, zwiększając wydajność zadań związanych z zarządzaniem danymi.
+
+**Jak mogę dostosować nazwy sum częściowych w różnych językach?**  
+Wdrożenie niestandardowego `GlobalizationSettings` klasy i metody nadpisywania, takie jak `GetTotalName`.
+
+**O jakich kwestiach dotyczących wydajności powinienem pamiętać?**  
+Przy obsłudze dużych plików Excela kluczowe znaczenie ma efektywne zarządzanie pamięcią i minimalna liczba operacji.
+
+**Czy Aspose.Cells obsługuje złożone obliczenia w skoroszytach?**  
+Tak, obsługuje szeroką gamę funkcji, w tym obliczenia sum częściowych i niestandardowe formuły.
+
+**Gdzie mogę znaleźć dodatkowe materiały, w których dowiem się więcej na temat Aspose.Cells?**  
+Odwiedź [Dokumentacja Aspose.Cells .NET](https://reference.aspose.com/cells/net/) i przeglądaj dostępne [pobieranie](https://releases.aspose.com/cells/net/).
 
 ## Zasoby
 - Dokumentacja: [Dokumentacja Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

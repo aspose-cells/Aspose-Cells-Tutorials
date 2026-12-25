@@ -143,16 +143,21 @@ Következő lépésként érdemes lehet az Aspose.Cells által kínált további
 **Cselekvésre ösztönzés**Próbálja ki ezt a megoldást még ma a projektjeiben, és nézze meg, hogyan növeli az adatprezentációs képességeit!
 
 ## GYIK szekció
-1. **Mely Java verziók kompatibilisek az Aspose.Cells-szel?**
-   - Az optimális teljesítmény érdekében a JDK 8 vagy újabb verziója ajánlott.
-2. **Alkalmazhatok 3D formázást minden alakzattípusra?**
-   - Igen, az Excelben a legtöbb alakzat támogatja a háromdimenziós effektusokat.
-3. **Hogyan kezelhetek nagy Excel fájlokat memóriaproblémák nélkül?**
-   - Használja a streaming API-t és biztosítsa a hatékony objektumkezelést.
-4. **Van mód arra, hogy a 3D formázási változtatásokat könnyen vissza lehessen állítani?**
-   - Visszaállíthatja a tulajdonságokat, vagy betölthet egy eredeti biztonsági mentési fájlt a gyors visszaállításhoz.
-5. **Integrálható-e az Aspose.Cells más Java könyvtárakkal?**
-   - Igen, zökkenőmentesen működik különféle Java keretrendszerekkel és könyvtárakkal.
+
+**Mely Java verziók kompatibilisek az Aspose.Cells-szel?**  
+Az optimális teljesítmény érdekében a JDK 8 vagy újabb verziója ajánlott.
+
+**Alkalmazhatok 3D formázást minden alakzattípusra?**  
+Igen, az Excelben a legtöbb alakzat támogatja a háromdimenziós effektusokat.
+
+**Hogyan kezelhetek nagy Excel fájlokat memóriaproblémák nélkül?**  
+Használja a streaming API-t és biztosítsa a hatékony objektumkezelést.
+
+**Van mód arra, hogy a 3D formázási változtatásokat könnyen vissza lehessen állítani?**  
+Visszaállíthatja a tulajdonságokat, vagy betölthet egy eredeti biztonsági mentési fájlt a gyors visszaállításhoz.
+
+**Integrálható-e az Aspose.Cells más Java könyvtárakkal?**  
+Igen, zökkenőmentesen működik különféle Java keretrendszerekkel és könyvtárakkal.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

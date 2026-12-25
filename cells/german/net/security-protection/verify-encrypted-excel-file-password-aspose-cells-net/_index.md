@@ -169,20 +169,20 @@ Bereit, tiefer einzutauchen? Versuchen Sie, die Lösung zu implementieren und en
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Cells für .NET?**
-   - Es handelt sich um eine leistungsstarke Bibliothek, die es Entwicklern ermöglicht, Excel-Dateien programmgesteuert in .NET-Anwendungen zu verwalten.
+**Was ist Aspose.Cells für .NET?**  
+Es handelt sich um eine leistungsstarke Bibliothek, die es Entwicklern ermöglicht, Excel-Dateien programmgesteuert in .NET-Anwendungen zu verwalten.
 
-2. **Kann ich Aspose.Cells mit jeder Version von .NET verwenden?**
-   - Ja, es unterstützt sowohl .NET Framework- als auch .NET Core-Versionen ab 4.5.
+**Kann ich Aspose.Cells mit jeder Version von .NET verwenden?**  
+Ja, es unterstützt sowohl .NET Framework- als auch .NET Core-Versionen ab 4.5.
 
-3. **Wie gehe ich mit Ausnahmen bei der Kennwortüberprüfung um?**
-   - Verwenden Sie Try-Catch-Blöcke, um Fehler wie falsche Pfade oder ungültige Passwörter ordnungsgemäß zu verwalten.
+**Wie gehe ich mit Ausnahmen bei der Kennwortüberprüfung um?**  
+Verwenden Sie Try-Catch-Blöcke, um Fehler wie falsche Pfade oder ungültige Passwörter ordnungsgemäß zu verwalten.
 
-4. **Welche häufigen Probleme treten bei der Dateistreamverwaltung auf?**
-   - Das nicht ordnungsgemäße Schließen von Streams kann zu Ressourcenlecks und Datenbeschädigungen führen.
+**Welche häufigen Probleme treten bei der Dateistreamverwaltung auf?**  
+Das nicht ordnungsgemäße Schließen von Streams kann zu Ressourcenlecks und Datenbeschädigungen führen.
 
-5. **Gibt es eine Größenbeschränkung für die Excel-Dateien, die ich verarbeiten kann?**
-   - Obwohl Aspose.Cells große Dateien unterstützt, kann die Leistung je nach Systemressourcen variieren.
+**Gibt es eine Größenbeschränkung für die Excel-Dateien, die ich verarbeiten kann?**  
+Obwohl Aspose.Cells große Dateien unterstützt, kann die Leistung je nach Systemressourcen variieren.
 
 ## Ressourcen
 

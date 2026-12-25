@@ -111,16 +111,21 @@ Trong hướng dẫn này, bạn đã học cách sử dụng Aspose.Cells cho .
 - Khám phá việc tích hợp Aspose.Cells với các ứng dụng .NET khác để nâng cao chức năng.
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để cài đặt Aspose.Cells trên hệ thống của tôi?**
-   - Sử dụng NuGet Package Manager với lệnh `dotnet add package Aspose.Cells`.
-2. **Tôi có thể sử dụng Aspose.Cells mà không cần giấy phép không?**
-   - Có, nhưng tính năng có trong chế độ dùng thử bị hạn chế.
-3. **Cách tốt nhất để xử lý các tệp Excel lớn là gì?**
-   - Sử dụng các hoạt động hàng loạt và tối ưu hóa việc sử dụng bộ nhớ bằng cách xử lý các đối tượng một cách hợp lý.
-4. **Làm thế nào để xóa các hàng dựa trên các điều kiện cụ thể?**
-   - Thực hiện logic trước khi gọi `DeleteRows` để chọn những hàng đáp ứng tiêu chí của bạn.
-5. **Aspose.Cells có tương thích với tất cả các phiên bản .NET không?**
-   - Có, nó hỗ trợ nhiều loại .NET framework bao gồm Core và Framework.
+
+**Làm thế nào để cài đặt Aspose.Cells trên hệ thống của tôi?**  
+Sử dụng NuGet Package Manager với lệnh `dotnet add package Aspose.Cells`.
+
+**Tôi có thể sử dụng Aspose.Cells mà không cần giấy phép không?**  
+Có, nhưng tính năng có trong chế độ dùng thử bị hạn chế.
+
+**Cách tốt nhất để xử lý các tệp Excel lớn là gì?**  
+Sử dụng các hoạt động hàng loạt và tối ưu hóa việc sử dụng bộ nhớ bằng cách xử lý các đối tượng một cách hợp lý.
+
+**Làm thế nào để xóa các hàng dựa trên các điều kiện cụ thể?**  
+Thực hiện logic trước khi gọi `DeleteRows` để chọn những hàng đáp ứng tiêu chí của bạn.
+
+**Aspose.Cells có tương thích với tất cả các phiên bản .NET không?**  
+Có, nó hỗ trợ nhiều loại .NET framework bao gồm Core và Framework.
 
 ## Tài nguyên
 Để đọc và khám phá thêm:

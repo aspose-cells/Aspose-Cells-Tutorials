@@ -170,20 +170,20 @@ Aspose.Cells tarafından sağlanan sıfırdan grafik oluşturma veya çalışma 
 
 ## SSS Bölümü
 
-1. **Aspose.Cells ile büyük çalışma kitaplarını nasıl yönetebilirim?**
-   - Akışı kullanın ve bir seferde bir çalışma sayfasını işleyerek bellek kullanımını optimize edin.
-   
-2. **Excel dosyalarını açmadan içindeki grafikleri değiştirebilir miyim?**
-   - Evet, Aspose.Cells Excel içeriğini program aracılığıyla düzenlemenize olanak tanır.
+**Aspose.Cells ile büyük çalışma kitaplarını nasıl yönetebilirim?**  
+Akışı kullanın ve bir seferde bir çalışma sayfasını işleyerek bellek kullanımını optimize edin.
 
-3. **Veri etiketlerim grafik boyutunu aşarsa ne olur?**
-   - Etiket biçimlendirme seçeneklerini ayarlayın veya alternatif görselleştirme yöntemlerini göz önünde bulundurun.
+**Excel dosyalarını açmadan içindeki grafikleri değiştirebilir miyim?**  
+Evet, Aspose.Cells Excel içeriğini program aracılığıyla düzenlemenize olanak tanır.
 
-4. **XLS ve XLSX dışında başka dosya formatları için destek var mı?**
-   - Evet, Aspose.Cells çok çeşitli elektronik tablo formatlarını destekler.
+**Veri etiketlerim grafik boyutunu aşarsa ne olur?**  
+Etiket biçimlendirme seçeneklerini ayarlayın veya alternatif görselleştirme yöntemlerini göz önünde bulundurun.
 
-5. **Üretim ortamlarında lisansları nasıl yönetirim?**
-   - Kesintisiz tüm özelliklere erişim sağlamak için satın alınmış lisans kullanın.
+**XLS ve XLSX dışında başka dosya formatları için destek var mı?**  
+Evet, Aspose.Cells çok çeşitli elektronik tablo formatlarını destekler.
+
+**Üretim ortamlarında lisansları nasıl yönetirim?**  
+Kesintisiz tüm özelliklere erişim sağlamak için satın alınmış lisans kullanın.
 
 ## Kaynaklar
 

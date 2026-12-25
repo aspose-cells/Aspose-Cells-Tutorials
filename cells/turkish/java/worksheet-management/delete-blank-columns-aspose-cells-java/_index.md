@@ -137,16 +137,21 @@ Artık, Excel dosyalarındaki boş sütunları silmek için Aspose.Cells for Jav
 **Harekete Geçme Çağrısı:** Bu çözümü bugün veri kümelerinizle uygulamaya çalışın ve yarattığı farkı görün!
 
 ## SSS Bölümü
-1. **Büyük Excel dosyalarını hafızam dolmadan nasıl yönetebilirim?** 
-   - Kaynakları etkili bir şekilde yönetmek için toplu işlemeyi kullanın ve Java'nın bellek ayarlarını optimize edin.
-2. **Aspose.Cells'i kullanarak boş satırları da silebilir miyim?**
-   - Evet, kullanın `deleteBlankRows()` benzer yöntem `deleteBlankColumns()` Satır yönetimi için.
-3. **Uygulama sırasında hatalarla karşılaşırsam ne yapmalıyım?**
-   - Bağımlılıkları, dosya yollarını kontrol edin ve doğru kitaplık sürümlerinin kullanıldığından emin olun. [Aspose belgeleri](https://reference.aspose.com/cells/java/) rehberlik için.
-4. **Aspose.Cells tüm Excel formatlarıyla uyumlu mudur?**
-   - Evet, XLSX, XLS, CSV ve daha fazlası dahil olmak üzere çeşitli formatları destekler.
-5. **Yardıma ihtiyacım olursa nereden destek alabilirim?**
-   - Ziyaret edin [Aspose forumları](https://forum.aspose.com/c/cells/9) Topluluk desteği için veya doğrudan Aspose destek ekibiyle iletişime geçin.
+
+**Büyük Excel dosyalarını hafızam dolmadan nasıl yönetebilirim?**  
+Kaynakları etkili bir şekilde yönetmek için toplu işlemeyi kullanın ve Java'nın bellek ayarlarını optimize edin.
+
+**Aspose.Cells'i kullanarak boş satırları da silebilir miyim?**  
+Evet, kullanın `deleteBlankRows()` benzer yöntem `deleteBlankColumns()` Satır yönetimi için.
+
+**Uygulama sırasında hatalarla karşılaşırsam ne yapmalıyım?**  
+Bağımlılıkları, dosya yollarını kontrol edin ve doğru kitaplık sürümlerinin kullanıldığından emin olun. [Aspose belgeleri](https://reference.aspose.com/cells/java/) rehberlik için.
+
+**Aspose.Cells tüm Excel formatlarıyla uyumlu mudur?**  
+Evet, XLSX, XLS, CSV ve daha fazlası dahil olmak üzere çeşitli formatları destekler.
+
+**Yardıma ihtiyacım olursa nereden destek alabilirim?**  
+Ziyaret edin [Aspose forumları](https://forum.aspose.com/c/cells/9) Topluluk desteği için veya doğrudan Aspose destek ekibiyle iletişime geçin.
 
 ## Kaynaklar
 - **Belgeler:** Ayrıntılı kılavuzları keşfedin [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/java/)

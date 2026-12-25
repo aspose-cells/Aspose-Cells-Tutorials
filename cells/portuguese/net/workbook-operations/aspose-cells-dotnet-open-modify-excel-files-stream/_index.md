@@ -144,11 +144,21 @@ Parabéns! Agora você domina a abertura e a modificação de arquivos do Excel 
 Como próximos passos, considere explorar recursos mais avançados do Aspose.Cells ou integrá-lo a outras tecnologias do seu stack. Não hesite em experimentar e inovar!
 
 ## Seção de perguntas frequentes
-1. **Qual é o uso principal do FileStream com Aspose.Cells?** Ele permite que você abra e manipule arquivos do Excel programaticamente, sem depender do Microsoft Office.
-2. **Posso modificar outras propriedades além da visibilidade?** Sim, você pode acessar uma ampla variedade de propriedades da planilha, como nomes, cores e fórmulas.
-3. **Existe um limite para o tamanho dos arquivos do Excel que o Aspose.Cells pode manipular?** O Aspose.Cells suporta arquivos grandes de forma eficiente, mas o desempenho pode variar dependendo dos recursos do seu sistema.
-4. **Como posso começar a usar o Aspose.Cells se não tenho o Visual Studio instalado?** Você pode usar o .NET CLI ou qualquer outro IDE que suporte pacotes C# e NuGet.
-5. **O que devo fazer se meu arquivo do Excel estiver protegido por senha?** Use o `Workbook` construtor que aceita um parâmetro de senha para manipular arquivos criptografados.
+
+**Qual é o uso principal do FileStream com Aspose.Cells?**  
+Ele permite que você abra e manipule arquivos do Excel programaticamente, sem depender do Microsoft Office.
+
+**Posso modificar outras propriedades além da visibilidade?**  
+Sim, você pode acessar uma ampla variedade de propriedades da planilha, como nomes, cores e fórmulas.
+
+**Existe um limite para o tamanho dos arquivos do Excel que o Aspose.Cells pode manipular?**  
+O Aspose.Cells suporta arquivos grandes de forma eficiente, mas o desempenho pode variar dependendo dos recursos do seu sistema.
+
+**Como posso começar a usar o Aspose.Cells se não tenho o Visual Studio instalado?**  
+Você pode usar o .NET CLI ou qualquer outro IDE que suporte pacotes C# e NuGet.
+
+**O que devo fazer se meu arquivo do Excel estiver protegido por senha?**  
+Use o `Workbook` construtor que aceita um parâmetro de senha para manipular arquivos criptografados.
 
 ## Recursos
 - [Documentação do Aspose.Cells](https://reference.aspose.com/cells/net/)

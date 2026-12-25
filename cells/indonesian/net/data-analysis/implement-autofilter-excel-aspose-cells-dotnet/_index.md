@@ -163,16 +163,20 @@ Pertimbangkan untuk menjelajahi opsi pemfilteran yang lebih canggih atau mengint
 
 ## GYIK szekció
 
-1. **Hogyan telepíthetem az Aspose.Cells for .NET-et?**
-   - Gunakan NuGet Package Manager atau .NET CLI seperti yang ditunjukkan di atas.
-2. **Bisakah saya memfilter data di beberapa kolom sekaligus?**
-   - Ya, Anda dapat menerapkan filter di berbagai kolom dengan menentukan rentang dan kondisinya masing-masing.
-3. **Bagaimana jika jangkauan saya melebihi baris lembar kerja yang tersedia?**
-   - Pastikan rentang yang Anda tentukan berada dalam dimensi lembar kerja saat ini untuk menghindari kesalahan.
-4. **Bagaimana cara mendapatkan lisensi uji coba gratis untuk Aspose.Cells?**
-   - Kunjungi situs web resmi dan minta lisensi sementara untuk tujuan evaluasi.
-5. **Bisakah saya membatalkan perubahan jika terjadi kesalahan?**
-   - Ya, simpan salinan cadangan buku kerja Anda sebelum menerapkan filter atau modifikasi lainnya.
+**Hogyan telepíthetem az Aspose.Cells for .NET-et?**  
+Gunakan NuGet Package Manager atau .NET CLI seperti yang ditunjukkan di atas.
+
+**Bisakah saya memfilter data di beberapa kolom sekaligus?**  
+Ya, Anda dapat menerapkan filter di berbagai kolom dengan menentukan rentang dan kondisinya masing-masing.
+
+**Bagaimana jika jangkauan saya melebihi baris lembar kerja yang tersedia?**  
+Pastikan rentang yang Anda tentukan berada dalam dimensi lembar kerja saat ini untuk menghindari kesalahan.
+
+**Bagaimana cara mendapatkan lisensi uji coba gratis untuk Aspose.Cells?**  
+Kunjungi situs web resmi dan minta lisensi sementara untuk tujuan evaluasi.
+
+**Bisakah saya membatalkan perubahan jika terjadi kesalahan?**  
+Ya, simpan salinan cadangan buku kerja Anda sebelum menerapkan filter atau modifikasi lainnya.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/net/)

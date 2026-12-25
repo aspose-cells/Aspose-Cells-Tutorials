@@ -171,16 +171,20 @@ Artık Aspose.Cells for .NET kullanarak zengin metin hücrelerini güncelleme ko
 
 ## SSS Bölümü
 
-1. **Aspose.Cells for .NET nedir?**
-   - C# kullanarak Excel dosyalarını programlı olarak oluşturmak, düzenlemek ve dönüştürmek için tasarlanmış bir kütüphane.
-2. **Lisans olmadan Aspose.Cells'i kullanabilir miyim?**
-   - Evet, ancak sınırlamalarla. Tüm özelliklere sınırsız erişim için geçici veya tam lisans edinin.
-3. **Aspose.Cells'i projeme nasıl yüklerim?**
-   - .NET CLI'yi kullanın: `dotnet add package Aspose.Cells` veya Paket Yöneticisi: `NuGet\Install-Package Aspose.Cells`.
-4. **Zengin metin hücrelerini güncellerken karşılaşılan yaygın sorunlar nelerdir?**
-   - Değişiklikleri uygulamayı unutmak `SetCharacters()` sık sık gözden kaçan bir durumdur.
-5. **Büyük Excel dosyalarında performansı nasıl optimize edebilirim?**
-   - Toplu işlemeyi kullanın ve kullanımdan sonra nesneleri atarak uygun kaynak yönetimini sağlayın.
+**Aspose.Cells for .NET nedir?**  
+C# kullanarak Excel dosyalarını programlı olarak oluşturmak, düzenlemek ve dönüştürmek için tasarlanmış bir kütüphane.
+
+**Lisans olmadan Aspose.Cells'i kullanabilir miyim?**  
+Evet, ancak sınırlamalarla. Tüm özelliklere sınırsız erişim için geçici veya tam lisans edinin.
+
+**Aspose.Cells'i projeme nasıl yüklerim?**  
+.NET CLI'yi kullanın: `dotnet add package Aspose.Cells` veya Paket Yöneticisi: `NuGet\Install-Package Aspose.Cells`.
+
+**Zengin metin hücrelerini güncellerken karşılaşılan yaygın sorunlar nelerdir?**  
+Değişiklikleri uygulamayı unutmak `SetCharacters()` sık sık gözden kaçan bir durumdur.
+
+**Büyük Excel dosyalarında performansı nasıl optimize edebilirim?**  
+Toplu işlemeyi kullanın ve kullanımdan sonra nesneleri atarak uygun kaynak yönetimini sağlayın.
 
 ## Kaynaklar
 

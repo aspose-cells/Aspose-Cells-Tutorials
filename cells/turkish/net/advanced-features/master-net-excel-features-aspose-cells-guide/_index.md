@@ -159,20 +159,21 @@ book.Save(outputFilePath);
 Bu kılavuzu takip ederek, dizinleri ayarlama, çalışma kitapları oluşturma, korumalı aralıkları yönetme ve Aspose.Cells for .NET kullanarak dosyaları kaydetme konusunda içgörüler kazandınız. Bu beceriler, .NET ortamında Excel ile çalışan herhangi bir geliştirici için çok önemlidir. Aspose.Cells'in yeteneklerini daha fazla keşfetmek için, onun [belgeleme](https://reference.aspose.com/cells/net/) veya diğer özellikleri denemek.
 
 ## SSS Bölümü
-1. **Aspose.Cells for .NET'i nasıl kurarım?**
-   - .NET CLI komutunu kullanın `dotnet add package Aspose.Cells` veya Paket Yöneticisi'nin `Install-Package Aspose.Cells`.
-   
-2. **Sadece bir çalışma sayfasını değil, tüm çalışma kitabını koruyabilir miyim?**
-   - Evet, benzer yöntemleri kullanarak hem çalışma sayfası hem de çalışma kitabı düzeyinde koruma uygulayabilirsiniz.
-   
-3. **Dizinleri kurarken karşılaşılan yaygın sorunlar nelerdir?**
-   - Yolların doğru şekilde tanımlandığından ve uygulamanızın çalışma ortamı tarafından erişilebilir olduğundan emin olun.
-   
-4. **Aspose.Cells için ücretsiz deneme lisansını nasıl alabilirim?**
-   - Ziyaret edin [Geçici Lisans](https://purchase.aspose.com/temporary-license/) Geçici lisans talebinde bulunmak için sayfaya tıklayın.
-   
-5. **Aspose.Cells web uygulamalarında kullanılabilir mi?**
-   - Kesinlikle! Aspose.Cells, web uygulaması geliştirme için ASP.NET de dahil olmak üzere çeşitli .NET ortamlarıyla uyumludur.
+
+**Aspose.Cells for .NET'i nasıl kurarım?**  
+.NET CLI komutunu kullanın `dotnet add package Aspose.Cells` veya Paket Yöneticisi'nin `Install-Package Aspose.Cells`.
+
+**Sadece bir çalışma sayfasını değil, tüm çalışma kitabını koruyabilir miyim?**  
+Evet, benzer yöntemleri kullanarak hem çalışma sayfası hem de çalışma kitabı düzeyinde koruma uygulayabilirsiniz.
+
+**Dizinleri kurarken karşılaşılan yaygın sorunlar nelerdir?**  
+Yolların doğru şekilde tanımlandığından ve uygulamanızın çalışma ortamı tarafından erişilebilir olduğundan emin olun.
+
+**Aspose.Cells için ücretsiz deneme lisansını nasıl alabilirim?**  
+Ziyaret edin [Geçici Lisans](https://purchase.aspose.com/temporary-license/) Geçici lisans talebinde bulunmak için sayfaya tıklayın.
+
+**Aspose.Cells web uygulamalarında kullanılabilir mi?**  
+Kesinlikle! Aspose.Cells, web uygulaması geliştirme için ASP.NET de dahil olmak üzere çeşitli .NET ortamlarıyla uyumludur.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Cells for .NET Belgeleri](https://reference.aspose.com/cells/net/)

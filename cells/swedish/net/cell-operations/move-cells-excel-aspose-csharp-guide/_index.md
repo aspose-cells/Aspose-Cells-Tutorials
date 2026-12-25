@@ -164,20 +164,20 @@ Utforska andra funktioner i Aspose.Cells, såsom formelberäkningar, diagram och
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Cells för .NET?**
-   - Ett kraftfullt bibliotek för att hantera Excel-kalkylblad programmatiskt.
-   
-2. **Kan jag använda Aspose.Cells med andra programmeringsspråk?**
-   - Ja, det stöder flera språk inklusive Java och Python.
+**Vad är Aspose.Cells för .NET?**  
+Ett kraftfullt bibliotek för att hantera Excel-kalkylblad programmatiskt.
 
-3. **Kostar det något att använda Aspose.Cells?**
-   - Det finns en gratis provperiod tillgänglig. För fortsatt användning måste du köpa en licens.
+**Kan jag använda Aspose.Cells med andra programmeringsspråk?**  
+Ja, det stöder flera språk inklusive Java och Python.
 
-4. **Hur hanterar jag stora Excel-filer effektivt?**
-   - Använd batchbearbetningsmetoder som tillhandahålls av Aspose.Cells för optimal prestanda.
+**Kostar det något att använda Aspose.Cells?**  
+Det finns en gratis provperiod tillgänglig. För fortsatt användning måste du köpa en licens.
 
-5. **Kan Aspose.Cells integreras med molntjänster?**
-   - Ja, det kan användas tillsammans med olika molnplattformar för att förbättra skalbarhet och tillgänglighet.
+**Hur hanterar jag stora Excel-filer effektivt?**  
+Använd batchbearbetningsmetoder som tillhandahålls av Aspose.Cells för optimal prestanda.
+
+**Kan Aspose.Cells integreras med molntjänster?**  
+Ja, det kan användas tillsammans med olika molnplattformar för att förbättra skalbarhet och tillgänglighet.
 
 ## Resurser
 

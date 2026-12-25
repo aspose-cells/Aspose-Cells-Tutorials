@@ -165,20 +165,20 @@ book.save(outDir + "/FAWorksheetColumns_out.pdf", saveOptions);
 
 ## 常見問題部分
 
-1. **Aspose.Cells 所需的最低 Java 版本是多少？** 
-   您至少需要 Java 8 才能使用 Aspose.Cells for Java。
+**Aspose.Cells 所需的最低 Java 版本是多少？**  
+您至少需要 Java 8 才能使用 Aspose.Cells for Java。
 
-2. **如何處理大檔案而不遇到記憶體問題？**
-   優化 JVM 設定並考慮在必要時分解任務。
+**如何處理大檔案而不遇到記憶體問題？**  
+優化 JVM 設定並考慮在必要時分解任務。
 
-3. **我可以在商業專案中使用 Aspose.Cells 嗎？**
-   是的，但請確保您擁有適當的許可證才能存取全部功能。
+**我可以在商業專案中使用 Aspose.Cells 嗎？**  
+是的，但請確保您擁有適當的許可證才能存取全部功能。
 
-4. **如果我的 Excel 檔案包含圖像會發生什麼情況？它們會保存在 PDF 中嗎？**
-   轉換過程中影像被保留；檢查影像品質調整設定。
+**如果我的 Excel 檔案包含圖像會發生什麼情況？它們會保存在 PDF 中嗎？**  
+轉換過程中影像被保留；檢查影像品質調整設定。
 
-5. **儲存為 PDF 時如何自訂頁面方向？**
-   使用額外的 `PdfSaveOptions` 類似屬性 `setPageOrientation()` 設定您想要的方向。
+**儲存為 PDF 時如何自訂頁面方向？**  
+使用額外的 `PdfSaveOptions` 類似屬性 `setPageOrientation()` 設定您想要的方向。
 
 ## 資源
 - [Aspose.Cells文檔](https://reference.aspose.com/cells/java/)

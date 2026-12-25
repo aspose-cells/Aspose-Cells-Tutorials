@@ -172,20 +172,21 @@ Khám phá thêm các chức năng do Aspose.Cells cung cấp, chẳng hạn nh�
 Sẵn sàng đưa các dự án Excel của bạn lên tầm cao mới? Hãy thử triển khai giải pháp này vào môi trường của bạn ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Cells dành cho .NET là gì?**
-   - Một thư viện để quản lý các tập tin Excel theo chương trình.
 
-2. **Làm thế nào để tôi có được giấy phép sử dụng Aspose.Cells?**
-   - Thăm nom [Trang mua hàng của Aspose](https://purchase.aspose.com/buy) hoặc xin cấp giấy phép tạm thời.
+**Aspose.Cells dành cho .NET là gì?**  
+Một thư viện để quản lý các tập tin Excel theo chương trình.
 
-3. **Tôi có thể chỉ sao chép các macro cụ thể từ bảng tính nguồn không?**
-   - Có, bằng cách lặp lại các mô-đun và chọn những mô-đun bạn muốn chuyển.
+**Làm thế nào để tôi có được giấy phép sử dụng Aspose.Cells?**  
+Thăm nom [Trang mua hàng của Aspose](https://purchase.aspose.com/buy) hoặc xin cấp giấy phép tạm thời.
 
-4. **Điều gì xảy ra nếu bảng tính mục tiêu của tôi đã chứa mã VBA?**
-   - Mã hiện tại sẽ bị ghi đè trừ khi được quản lý cụ thể trong logic triển khai của bạn.
+**Tôi có thể chỉ sao chép các macro cụ thể từ bảng tính nguồn không?**  
+Có, bằng cách lặp lại các mô-đun và chọn những mô-đun bạn muốn chuyển.
 
-5. **Tôi phải xử lý lỗi trong quá trình sao chép như thế nào?**
-   - Sử dụng khối try-catch để xử lý lỗi và thông báo gỡ lỗi để khắc phục sự cố.
+**Điều gì xảy ra nếu bảng tính mục tiêu của tôi đã chứa mã VBA?**  
+Mã hiện tại sẽ bị ghi đè trừ khi được quản lý cụ thể trong logic triển khai của bạn.
+
+**Tôi phải xử lý lỗi trong quá trình sao chép như thế nào?**  
+Sử dụng khối try-catch để xử lý lỗi và thông báo gỡ lỗi để khắc phục sự cố.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/)

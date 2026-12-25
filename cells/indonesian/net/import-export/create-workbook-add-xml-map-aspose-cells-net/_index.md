@@ -153,20 +153,20 @@ Dengan mengikuti tutorial ini, Anda telah mempelajari cara membuat buku kerja Ex
 
 ## GYIK szekció (H2)
 
-1. **Bagaimana cara menangani file XML besar dengan Aspose.Cells?**
-   - Pertimbangkan untuk memecah file XML yang lebih besar menjadi potongan-potongan yang lebih kecil atau mengoptimalkan proses pemuatan untuk mengelola memori secara efisien.
+**Bagaimana cara menangani file XML besar dengan Aspose.Cells?**  
+Pertimbangkan untuk memecah file XML yang lebih besar menjadi potongan-potongan yang lebih kecil atau mengoptimalkan proses pemuatan untuk mengelola memori secara efisien.
 
-2. **Bisakah saya memodifikasi buku kerja yang ada menggunakan Aspose.Cells?**
-   - Ya, Anda dapat membuka dan mengedit buku kerja dengan memuatnya menggunakan `Workbook.Load()` metode sebelum menambahkan data baru.
+**Bisakah saya memodifikasi buku kerja yang ada menggunakan Aspose.Cells?**  
+Ya, Anda dapat membuka dan mengedit buku kerja dengan memuatnya menggunakan `Workbook.Load()` metode sebelum menambahkan data baru.
 
-3. **Apakah mungkin untuk memetakan beberapa file XML ke dalam satu buku kerja?**
-   - Tentu saja! Anda dapat menambahkan peta XML sebanyak yang diperlukan menggunakan `XmlMaps.Add()` metode untuk setiap berkas.
+**Apakah mungkin untuk memetakan beberapa file XML ke dalam satu buku kerja?**  
+Tentu saja! Anda dapat menambahkan peta XML sebanyak yang diperlukan menggunakan `XmlMaps.Add()` metode untuk setiap berkas.
 
-4. **Apa yang terjadi jika jalur file XML saya salah?**
-   - Pustaka akan memunculkan pengecualian, jadi pastikan jalurnya akurat dan dapat diakses sebelum menjalankan kode Anda.
+**Apa yang terjadi jika jalur file XML saya salah?**  
+Pustaka akan memunculkan pengecualian, jadi pastikan jalurnya akurat dan dapat diakses sebelum menjalankan kode Anda.
 
-5. **Használhatom az Aspose.Cells-t licenc nélkül?**
-   - Anda dapat menjalankan perpustakaan dalam mode evaluasi dengan batasan tertentu; mengajukan lisensi sementara atau membeli lisensi akan menghilangkan batasan ini.
+**Használhatom az Aspose.Cells-t licenc nélkül?**  
+Anda dapat menjalankan perpustakaan dalam mode evaluasi dengan batasan tertentu; mengajukan lisensi sementara atau membeli lisensi akan menghilangkan batasan ini.
 
 ## Erőforrás
 

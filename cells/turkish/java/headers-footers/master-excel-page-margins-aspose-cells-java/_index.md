@@ -156,13 +156,17 @@ Bu kılavuz, Aspose.Cells Java kullanarak Excel sayfa kenar boşluklarını prog
 
 ## SSS Bölümü
 
-1. **Java için Aspose.Cells'in birincil kullanımı nedir?**
-   - Excel dosyalarının programlı bir şekilde işlenmesine, çalışma kitaplarının oluşturulmasına, düzenlenmesine ve biçimlendirilmesine olanak tanır.
-2. **Kenar boşluklarını inç yerine santimetre olarak nasıl ayarlarım?**
-   - Değerlerinizi, ayarlamadan önce dönüştürme faktörünü (1 inç = 2,54 cm) kullanarak santimetreden inçe dönüştürün. `PageSetup`.
-3. **Aspose.Cells büyük Excel dosyalarını verimli bir şekilde yönetebilir mi?**
-   - Evet, büyük dosyaları etkili bir şekilde yönetmek için tasarlanmıştır; ancak çok büyük veri kümeleri için bellek kullanımının optimize edilmesi önerilir.
-4. **Aspose.Cells'i diğer kütüphanelere göre kullanmanın avantajları nelerdir?**
-   - Yüksek performans ve çeşitli Excel formatlarını destekleyen kapsamlı işlevsellik sunarak farklı ihtiyaçlara yönelik çok yönlülük sağlar.
-5. **Projemde eksik bağımlılıklarla ilgili hataları nasıl çözebilirim?**
-   - Yapı yapılandırmanızın (Maven veya Gradle) Aspose.Cells için doğru bağımlılık girişini içerdiğinden emin olun.
+**Java için Aspose.Cells'in birincil kullanımı nedir?**  
+Excel dosyalarının programlı bir şekilde işlenmesine, çalışma kitaplarının oluşturulmasına, düzenlenmesine ve biçimlendirilmesine olanak tanır.
+
+**Kenar boşluklarını inç yerine santimetre olarak nasıl ayarlarım?**  
+Değerlerinizi, ayarlamadan önce dönüştürme faktörünü (1 inç = 2,54 cm) kullanarak santimetreden inçe dönüştürün. `PageSetup`.
+
+**Aspose.Cells büyük Excel dosyalarını verimli bir şekilde yönetebilir mi?**  
+Evet, büyük dosyaları etkili bir şekilde yönetmek için tasarlanmıştır; ancak çok büyük veri kümeleri için bellek kullanımının optimize edilmesi önerilir.
+
+**Aspose.Cells'i diğer kütüphanelere göre kullanmanın avantajları nelerdir?**  
+Yüksek performans ve çeşitli Excel formatlarını destekleyen kapsamlı işlevsellik sunarak farklı ihtiyaçlara yönelik çok yönlülük sağlar.
+
+**Projemde eksik bağımlılıklarla ilgili hataları nasıl çözebilirim?**  
+Yapı yapılandırmanızın (Maven veya Gradle) Aspose.Cells için doğru bağımlılık girişini içerdiğinden emin olun.

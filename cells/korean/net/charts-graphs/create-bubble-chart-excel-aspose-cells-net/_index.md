@@ -155,16 +155,21 @@ Aspose.Cells for .NET을 사용하여 거품형 차트를 만드는 데 필요�
 - 이 기능을 대규모 C# 프로젝트나 자동화된 보고 시스템에 통합하세요.
 
 ## FAQ 섹션
-1. **버블 차트란 무엇인가요?**
-   - 거품형 차트는 X축을 하나의 변수, Y축을 다른 변수로 사용하여 세 차원의 데이터를 표시하고, 거품의 크기를 통해 세 번째 차원을 나타냅니다.
-2. **라이선스 없이 Aspose.Cells를 사용할 수 있나요?**
-   - 네, 일부 제한 사항이 있지만 체험판으로 사용하실 수 있습니다. 모든 기능을 사용하려면 임시 라이선스 또는 구매 라이선스를 구매하시는 것이 좋습니다.
-3. **거품 색상을 어떻게 바꾸나요?**
-   - 거품 색상은 다음을 사용하여 사용자 정의할 수 있습니다. `chart.NSeries[0].Area.ForegroundColor` Aspose.Cells 내의 속성.
-4. **Aspose.Cells는 모든 플랫폼에서 지원됩니까?**
-   - Aspose.Cells for .NET은 .NET을 사용할 수 있는 Windows, Linux, macOS 환경을 지원합니다.
-5. **차트를 다른 형식으로 내보낼 수 있나요?**
-   - 예, Aspose.Cells를 사용하면 PNG 또는 JPEG와 같은 다양한 이미지 형식으로 차트를 내보낼 수 있습니다. `chart.ToImage()` 방법.
+
+**버블 차트란 무엇인가요?**  
+거품형 차트는 X축을 하나의 변수, Y축을 다른 변수로 사용하여 세 차원의 데이터를 표시하고, 거품의 크기를 통해 세 번째 차원을 나타냅니다.
+
+**라이선스 없이 Aspose.Cells를 사용할 수 있나요?**  
+네, 일부 제한 사항이 있지만 체험판으로 사용하실 수 있습니다. 모든 기능을 사용하려면 임시 라이선스 또는 구매 라이선스를 구매하시는 것이 좋습니다.
+
+**거품 색상을 어떻게 바꾸나요?**  
+거품 색상은 다음을 사용하여 사용자 정의할 수 있습니다. `chart.NSeries[0].Area.ForegroundColor` Aspose.Cells 내의 속성.
+
+**Aspose.Cells는 모든 플랫폼에서 지원됩니까?**  
+Aspose.Cells for .NET은 .NET을 사용할 수 있는 Windows, Linux, macOS 환경을 지원합니다.
+
+**차트를 다른 형식으로 내보낼 수 있나요?**  
+예, Aspose.Cells를 사용하면 PNG 또는 JPEG와 같은 다양한 이미지 형식으로 차트를 내보낼 수 있습니다. `chart.ToImage()` 방법.
 
 ## 자원
 - [Aspose.Cells 문서](https://reference.aspose.com/cells/net/)

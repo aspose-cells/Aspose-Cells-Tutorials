@@ -126,20 +126,20 @@ File.WriteAllBytes(outputDir + "outputExportVBACertificateToFile_Certificate", c
 
 ## 常见问题解答部分
 
-1. **什么是 VBA 证书？**
-   - 用于验证和保护 Excel 文件中 VBA 项目的完整性的数字签名。
+**什么是 VBA 证书？**  
+用于验证和保护 Excel 文件中 VBA 项目的完整性的数字签名。
 
-2. **如果 `CertRawData` 返回 null？**
-   - 确保您的工作簿包含具有有效数字证书的活动 VBA 项目。
+**如果 `CertRawData` 返回 null？**  
+确保您的工作簿包含具有有效数字证书的活动 VBA 项目。
 
-3. **Aspose.Cells 能否有效管理大型 Excel 文件？**
-   - 是的，它针对高性能进行了优化，可以有效地处理大型数据集。
+**Aspose.Cells 能否有效管理大型 Excel 文件？**  
+是的，它针对高性能进行了优化，可以有效地处理大型数据集。
 
-4. **Aspose.Cells 有哪些许可选项？**
-   - 选项包括免费试用、临时许可或购买永久访问权限。
+**Aspose.Cells 有哪些许可选项？**  
+选项包括免费试用、临时许可或购买永久访问权限。
 
-5. **在哪里可以找到更多资源？**
-   - 访问 [Aspose的官方文档](https://reference.aspose.com/cells/net/) 以及提供全面指南和社区帮助的支持论坛。
+**在哪里可以找到更多资源？**  
+访问 [Aspose的官方文档](https://reference.aspose.com/cells/net/) 以及提供全面指南和社区帮助的支持论坛。
 
 ## 资源
 - **文档**： [Aspose.Cells .NET参考](https://reference.aspose.com/cells/net/)

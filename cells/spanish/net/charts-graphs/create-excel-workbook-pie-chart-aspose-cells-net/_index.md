@@ -208,20 +208,20 @@ Crear libros de Excel con gráficos circulares con Aspose.Cells para .NET es una
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo instalo Aspose.Cells para .NET?**
-   - Utilice la CLI de .NET o el Administrador de paquetes como se describe en la sección de configuración.
+**¿Cómo instalo Aspose.Cells para .NET?**  
+Utilice la CLI de .NET o el Administrador de paquetes como se describe en la sección de configuración.
 
-2. **¿Puedo utilizar Aspose.Cells gratis?**
-   - Hay una prueba gratuita disponible, pero se necesita una licencia para funciones ampliadas y uso comercial.
+**¿Puedo utilizar Aspose.Cells gratis?**  
+Hay una prueba gratuita disponible, pero se necesita una licencia para funciones ampliadas y uso comercial.
 
-3. **¿Qué tipos de gráficos puedo crear con Aspose.Cells?**
-   - Además de gráficos circulares, puede crear gráficos de barras, líneas, dispersión, áreas y más usando Aspose.Cells.
+**¿Qué tipos de gráficos puedo crear con Aspose.Cells?**  
+Además de gráficos circulares, puede crear gráficos de barras, líneas, dispersión, áreas y más usando Aspose.Cells.
 
-4. **¿Cómo manejo conjuntos de datos grandes en Excel con Aspose.Cells?**
-   - Utilice las eficientes funciones de manejo de datos de la biblioteca para administrar y procesar grandes conjuntos de datos de manera eficaz.
+**¿Cómo manejo conjuntos de datos grandes en Excel con Aspose.Cells?**  
+Utilice las eficientes funciones de manejo de datos de la biblioteca para administrar y procesar grandes conjuntos de datos de manera eficaz.
 
-5. **¿Aspose.Cells es compatible con todas las versiones de .NET?**
-   - Sí, es compatible con una amplia gama de versiones de .NET Frameworks y .NET Core.
+**¿Aspose.Cells es compatible con todas las versiones de .NET?**  
+Sí, es compatible con una amplia gama de versiones de .NET Frameworks y .NET Core.
 
 ## Recomendaciones de palabras clave
 - Aspose.Cells para .NET

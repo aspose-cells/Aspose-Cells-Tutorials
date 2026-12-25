@@ -163,20 +163,20 @@ Sie haben nun gelernt, wie Sie mit Aspose.Cells für Java ein Arbeitsblatt anhan
 
 ## FAQ-Bereich
 
-1. **Was ist die neueste Version von Aspose.Cells für Java?**
-   - Version 25.3 ab sofort; prüfen [Aspose](https://reference.aspose.com/cells/java/) für Updates.
+**Was ist die neueste Version von Aspose.Cells für Java?**  
+Version 25.3 ab sofort; prüfen [Aspose](https://reference.aspose.com/cells/java/) für Updates.
 
-2. **Wie gehe ich mit Ausnahmen beim Entfernen von Arbeitsblättern um?**
-   - Verwenden Sie Try-Catch-Blöcke zur Verwaltung `IOException` und andere mögliche Fehler.
+**Wie gehe ich mit Ausnahmen beim Entfernen von Arbeitsblättern um?**  
+Verwenden Sie Try-Catch-Blöcke zur Verwaltung `IOException` und andere mögliche Fehler.
 
-3. **Kann ich mehrere Blätter in einem Vorgang entfernen?**
-   - Ja, iterieren Sie durch die Arbeitsblattsammlung und wenden Sie `removeAt()` nach Bedarf.
+**Kann ich mehrere Blätter in einem Vorgang entfernen?**  
+Ja, iterieren Sie durch die Arbeitsblattsammlung und wenden Sie `removeAt()` nach Bedarf.
 
-4. **Ist Aspose.Cells für die kommerzielle Nutzung kostenlos?**
-   - Eine Testversion ist verfügbar; für die kommerzielle Nutzung ist eine Lizenz erforderlich.
+**Ist Aspose.Cells für die kommerzielle Nutzung kostenlos?**  
+Eine Testversion ist verfügbar; für die kommerzielle Nutzung ist eine Lizenz erforderlich.
 
-5. **Wo finde ich zusätzliche Ressourcen zu Aspose.Cells?**
-   - Besuchen [Aspose-Dokumentation](https://reference.aspose.com/cells/java/) und andere oben verlinkte Ressourcen.
+**Wo finde ich zusätzliche Ressourcen zu Aspose.Cells?**  
+Besuchen [Aspose-Dokumentation](https://reference.aspose.com/cells/java/) und andere oben verlinkte Ressourcen.
 
 ## Ressourcen
 

@@ -126,20 +126,21 @@ You've now mastered the basics of unmerging Excel cells using Aspose.Cells for J
 Ready to take your spreadsheet management skills to the next level? Try implementing these techniques in your projects today!
 
 ## FAQ Section
-1. **Can I use Aspose.Cells for Java in commercial applications?**
-   Yes, a license is required for commercial use. You can start with a free trial or obtain a temporary license.
 
-2. **What are some common issues when using Aspose.Cells Java?**
-   Typical issues include incorrect file paths and memory leaks. Ensure paths are correct and release unused objects to manage resources efficiently.
+**Can I use Aspose.Cells for Java in commercial applications?**  
+Yes, a license is required for commercial use. You can start with a free trial or obtain a temporary license.
 
-3. **How do I handle different Excel formats like .xlsx or .csv with Aspose.Cells?**
-   Aspose.Cells supports various formats, including `.xls`, `.xlsx`, and `.csv`. Use the appropriate `Workbook` constructor for each format.
+**What are some common issues when using Aspose.Cells Java?**  
+Typical issues include incorrect file paths and memory leaks. Ensure paths are correct and release unused objects to manage resources efficiently.
 
-4. **Can Aspose.Cells Java be used in web applications?**
-   Absolutely! It integrates well into server-side Java environments like Spring Boot or Jakarta EE.
+**How do I handle different Excel formats like .xlsx or .csv with Aspose.Cells?**  
+Aspose.Cells supports various formats, including `.xls`, `.xlsx`, and `.csv`. Use the appropriate `Workbook` constructor for each format.
 
-5. **What if I encounter a bug while using Aspose.Cells?**
-   Report it through [Aspose Support](https://forum.aspose.com/c/cells/9) for assistance and updates on fixes.
+**Can Aspose.Cells Java be used in web applications?**  
+Absolutely! It integrates well into server-side Java environments like Spring Boot or Jakarta EE.
+
+**What if I encounter a bug while using Aspose.Cells?**  
+Report it through [Aspose Support](https://forum.aspose.com/c/cells/9) for assistance and updates on fixes.
 
 ## Resources
 - **Documentation**: Explore the comprehensive [Aspose.Cells Java Documentation](https://reference.aspose.com/cells/java/)

@@ -183,11 +183,12 @@ In questa guida, hai imparato come escludere le macro VBA dalle cartelle di lavo
 Pronti a implementare questa soluzione? Iniziate subito con una prova gratuita!
 
 ## Sezione FAQ
-1. **Come posso configurare Aspose.Cells senza Maven o Gradle?**
-   - Scarica il JAR da [Download di Aspose](https://releases.aspose.com/cells/java/)e aggiungilo manualmente al percorso di build del tuo progetto.
 
-2. **Posso escludere altri componenti oltre alle macro VBA?**
-   - Sì, regolare `LoadFilter` opzioni di conseguenza per filtrare i diversi componenti della cartella di lavoro.
+**Come posso configurare Aspose.Cells senza Maven o Gradle?**  
+Scarica il JAR da [Download di Aspose](https://releases.aspose.com/cells/java/)e aggiungilo manualmente al percorso di build del tuo progetto.
 
-3. **Cosa succede se la mia cartella di lavoro contiene ancora VBA dopo il filtraggio?**
-   - Assicurare il percorso corretto del file e verificarlo `LoadOptions` siano configurati correttamente.
+**Posso escludere altri componenti oltre alle macro VBA?**  
+Sì, regolare `LoadFilter` opzioni di conseguenza per filtrare i diversi componenti della cartella di lavoro.
+
+**Cosa succede se la mia cartella di lavoro contiene ancora VBA dopo il filtraggio?**  
+Assicurare il percorso corretto del file e verificarlo `LoadOptions` siano configurati correttamente.

@@ -169,20 +169,20 @@ Sind Sie bereit, Ihre Excel-Automatisierung auf die nächste Stufe zu heben? Pro
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Cells für .NET?**
-   - Eine leistungsstarke Bibliothek zum Verwalten und Automatisieren von Excel-Dateien in .NET-Anwendungen.
+**Was ist Aspose.Cells für .NET?**  
+Eine leistungsstarke Bibliothek zum Verwalten und Automatisieren von Excel-Dateien in .NET-Anwendungen.
 
-2. **Wie wende ich verschiedene Konsolidierungsfunktionen in einer PivotTable an?**
-   - Zugriff auf die `DataFields` Sammlung Ihrer PivotTable und stellen Sie die gewünschte Funktion ein, wie zum Beispiel `ConsolidationFunction.Average`.
+**Wie wende ich verschiedene Konsolidierungsfunktionen in einer PivotTable an?**  
+Zugriff auf die `DataFields` Sammlung Ihrer PivotTable und stellen Sie die gewünschte Funktion ein, wie zum Beispiel `ConsolidationFunction.Average`.
 
-3. **Kann ich Aspose.Cells für .NET mit anderen Programmiersprachen verwenden?**
-   - Ja, während sich dieses Tutorial auf C# konzentriert, ist Aspose.Cells auch für Java, Python und mehr verfügbar.
+**Kann ich Aspose.Cells für .NET mit anderen Programmiersprachen verwenden?**  
+Ja, während sich dieses Tutorial auf C# konzentriert, ist Aspose.Cells auch für Java, Python und mehr verfügbar.
 
-4. **Welche Probleme treten häufig beim Erstellen von Arbeitsmappen auf?**
-   - Stellen Sie sicher, dass die Dateipfade korrekt sind, und behandeln Sie Ausnahmen im Zusammenhang mit Dateizugriffsberechtigungen.
+**Welche Probleme treten häufig beim Erstellen von Arbeitsmappen auf?**  
+Stellen Sie sicher, dass die Dateipfade korrekt sind, und behandeln Sie Ausnahmen im Zusammenhang mit Dateizugriffsberechtigungen.
 
-5. **Wie optimiere ich die Leistung von Aspose.Cells in meinen Anwendungen?**
-   - Verwalten Sie den Speicher effizient, indem Sie Objekte ordnungsgemäß entsorgen und Daten in überschaubaren Stapeln verarbeiten.
+**Wie optimiere ich die Leistung von Aspose.Cells in meinen Anwendungen?**  
+Verwalten Sie den Speicher effizient, indem Sie Objekte ordnungsgemäß entsorgen und Daten in überschaubaren Stapeln verarbeiten.
 
 ## Ressourcen
 - **Dokumentation:** [Aspose.Cells .NET-Dokumentation](https://reference.aspose.com/cells/net/)

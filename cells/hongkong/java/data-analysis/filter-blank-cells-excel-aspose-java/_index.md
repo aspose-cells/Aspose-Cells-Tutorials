@@ -161,20 +161,20 @@ workbook.save(outDir + "FilteredBlank.xlsx");
 
 ## 常見問題部分（H2）
 
-1. **我怎麼才能過濾掉非空白單元格？**
-   - 使用 `matchNonBlanks` 方法來定位非空白單元格。
+**我怎麼才能過濾掉非空白單元格？**  
+使用 `matchNonBlanks` 方法來定位非空白單元格。
 
-2. **如果我想在多列中套用篩選器怎麼辦？**
-   - 稱呼 `matchBlanks` 或者 `matchNonBlanks` 對於您想要過濾的每個列索引。
+**如果我想在多列中套用篩選器怎麼辦？**  
+稱呼 `matchBlanks` 或者 `matchNonBlanks` 對於您想要過濾的每個列索引。
 
-3. **Aspose.Cells 能有效處理大型 Excel 檔案嗎？**
-   - 是的，它旨在高效處理大量資料集。
+**Aspose.Cells 能有效處理大型 Excel 檔案嗎？**  
+是的，它旨在高效處理大量資料集。
 
-4. **如果我在安裝過程中遇到許可錯誤怎麼辦？**
-   - 確保您的許可證文件路徑正確且庫版本與您的許可證相符。
+**如果我在安裝過程中遇到許可錯誤怎麼辦？**  
+確保您的許可證文件路徑正確且庫版本與您的許可證相符。
 
-5. **是否支援其他電子表格格式？**
-   - Aspose.Cells 支援各種格式，如 XLSX、CSV、ODS 等。
+**是否支援其他電子表格格式？**  
+Aspose.Cells 支援各種格式，如 XLSX、CSV、ODS 等。
 
 ## 資源
 - [Aspose.Cells文檔](https://reference.aspose.com/cells/java/)

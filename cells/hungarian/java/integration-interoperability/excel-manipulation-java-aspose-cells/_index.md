@@ -260,20 +260,20 @@ Ezen technikák elsajátításával jelentősen egyszerűsítheti Excel-alapú m
 
 ## Gyakran Ismételt Kérdések (GYIK)
 
-1.  **Mi az Aspose.Cells Java-hoz?**
-    * Az Aspose.Cells for Java egy robusztus Java API, amely lehetővé teszi Excel fájlok létrehozását, kezelését és konvertálását anélkül, hogy telepíteni kellene a Microsoft Excelt.
+**Mi az Aspose.Cells Java-hoz?**  
+Az Aspose.Cells for Java egy robusztus Java API, amely lehetővé teszi Excel fájlok létrehozását, kezelését és konvertálását anélkül, hogy telepíteni kellene a Microsoft Excelt.
 
-2.  **Alkalmazhatok feltételes formázást a létrehozott táblázatokra?**
-    * Igen, az Aspose.Cells átfogó támogatást nyújt az Excel összes feltételes formázási beállításához a következőn keresztül: `FormatConditionCollection` API.
+**Alkalmazhatok feltételes formázást a létrehozott táblázatokra?**  
+Igen, az Aspose.Cells átfogó támogatást nyújt az Excel összes feltételes formázási beállításához a következőn keresztül: `FormatConditionCollection` API.
 
-3.  **Milyen típusú diagramokat támogat az Aspose.Cells for Java?**
-    * Az Aspose.Cells számos szabványos Excel diagramtípust támogat, beleértve az oszlop-, sáv-, vonal-, kör-, terület-, szórásdiagramokat és sok mást.
+**Milyen típusú diagramokat támogat az Aspose.Cells for Java?**  
+Az Aspose.Cells számos szabványos Excel diagramtípust támogat, beleértve az oszlop-, sáv-, vonal-, kör-, terület-, szórásdiagramokat és sok mást.
 
-4.  **Lehetséges az Excel-munkafüzeteim bizonyos részeit az Aspose.Cells használatával védeni?**
-    * Természetesen! Különböző szintű védelmet alkalmazhatsz, beleértve a munkalap szintű, munkafüzet szintű, sőt akár adott cellatartomány-védelmet is, különböző jogosultsági beállításokkal.
+**Lehetséges az Excel-munkafüzeteim bizonyos részeit az Aspose.Cells használatával védeni?**  
+Természetesen! Különböző szintű védelmet alkalmazhatsz, beleértve a munkalap szintű, munkafüzet szintű, sőt akár adott cellatartomány-védelmet is, különböző jogosultsági beállításokkal.
 
-5.  **Az Aspose.Cells for Java működik különböző Excel fájlformátumokkal?**
-    * Igen, az Aspose.Cells számos Excel fájlformátumot támogat, beleértve az XLS, XLSX, XLSM, XLSB, CSV és más formátumokat, mind olvasási, mind írási műveletekhez.
+**Az Aspose.Cells for Java működik különböző Excel fájlformátumokkal?**  
+Igen, az Aspose.Cells számos Excel fájlformátumot támogat, beleértve az XLS, XLSX, XLSM, XLSB, CSV és más formátumokat, mind olvasási, mind írási műveletekhez.
 
 ## Hasznos források
 

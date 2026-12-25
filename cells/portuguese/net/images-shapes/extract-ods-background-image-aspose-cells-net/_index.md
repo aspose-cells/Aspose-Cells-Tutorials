@@ -126,16 +126,21 @@ Neste tutorial, abordamos como extrair e salvar uma imagem de fundo ODS usando o
 Pronto para experimentar? Explore a documentação e comece a implementar!
 
 ## Seção de perguntas frequentes
-1. **Para que é usado o Aspose.Cells for .NET?**
-   - É uma biblioteca para criar, manipular e converter arquivos de planilhas em aplicativos .NET.
-2. **Posso usar o Aspose.Cells com diferentes formatos de arquivo?**
-   - Sim, ele suporta vários formatos, incluindo XLSX, CSV, ODS e mais.
-3. **Existe algum custo envolvido no uso do Aspose.Cells?**
-   - Você pode começar com um teste gratuito; para acesso total, há opções de compra ou licenças temporárias disponíveis.
-4. **Como lidar com arquivos grandes de forma eficiente no .NET com Aspose.Cells?**
-   - Use técnicas de eficiência de memória, como descartar objetos e fluxos corretamente.
-5. **Posso extrair imagens de outras seções da planilha além dos planos de fundo?**
-   - Sim, o Aspose.Cells permite a extração de imagens incorporadas em células ou como parte de gráficos.
+
+**Para que é usado o Aspose.Cells for .NET?**  
+É uma biblioteca para criar, manipular e converter arquivos de planilhas em aplicativos .NET.
+
+**Posso usar o Aspose.Cells com diferentes formatos de arquivo?**  
+Sim, ele suporta vários formatos, incluindo XLSX, CSV, ODS e mais.
+
+**Existe algum custo envolvido no uso do Aspose.Cells?**  
+Você pode começar com um teste gratuito; para acesso total, há opções de compra ou licenças temporárias disponíveis.
+
+**Como lidar com arquivos grandes de forma eficiente no .NET com Aspose.Cells?**  
+Use técnicas de eficiência de memória, como descartar objetos e fluxos corretamente.
+
+**Posso extrair imagens de outras seções da planilha além dos planos de fundo?**  
+Sim, o Aspose.Cells permite a extração de imagens incorporadas em células ou como parte de gráficos.
 
 ## Recursos
 - [Documentação do Aspose.Cells](https://reference.aspose.com/cells/net/)

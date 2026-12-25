@@ -137,20 +137,20 @@ license.SetLicense("Path to your license file");
 
 ## 常見問題部分
 
-1. **與傳統 Interop 相比，使用 Aspose.Cells 有什麼優點？**
-   - Aspose.Cells 提供增強的效能和靈活性，並且不需要在伺服器上安裝 Microsoft Office。
+**與傳統 Interop 相比，使用 Aspose.Cells 有什麼優點？**  
+Aspose.Cells 提供增強的效能和靈活性，並且不需要在伺服器上安裝 Microsoft Office。
 
-2. **我可以在沒有活動 Excel 安裝的情況下自動執行 Excel 任務嗎？**
-   - 是的，使用 Aspose.Cells for .NET，您可以獨立於 Excel 執行大多數操作。
+**我可以在沒有活動 Excel 安裝的情況下自動執行 Excel 任務嗎？**  
+是的，使用 Aspose.Cells for .NET，您可以獨立於 Excel 執行大多數操作。
 
-3. **如何處理自動化腳本中的異常？**
-   - 使用 try-catch 區塊有效地擷取和管理錯誤，確保您的應用程式保持健全。
+**如何處理自動化腳本中的異常？**  
+使用 try-catch 區塊有效地擷取和管理錯誤，確保您的應用程式保持健全。
 
-4. **使用 Interop 開啟檔案時常見問題有哪些？**
-   - 經常出現檔案鎖定或權限問題；確保沒有其他進程同時存取該檔案。
+**使用 Interop 開啟檔案時常見問題有哪些？**  
+經常出現檔案鎖定或權限問題；確保沒有其他進程同時存取該檔案。
 
-5. **我可以在多執行緒環境中使用 Aspose.Cells 嗎？**
-   - 是的，但請記住，Aspose.Cells 物件預設不是執行緒安全的，因此要適當管理存取權限。
+**我可以在多執行緒環境中使用 Aspose.Cells 嗎？**  
+是的，但請記住，Aspose.Cells 物件預設不是執行緒安全的，因此要適當管理存取權限。
 
 ## 資源
 - [Aspose.Cells文檔](https://reference.aspose.com/cells/net/)

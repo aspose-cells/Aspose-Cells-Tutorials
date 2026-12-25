@@ -154,20 +154,20 @@ Pronto para dar o próximo passo? Implemente essas técnicas em seus projetos ho
 
 ## Seção de perguntas frequentes
 
-1. **Como lidar com arquivos grandes do Excel de forma eficiente?**
-   - Use as opções de streaming fornecidas pelo Aspose.Cells para processar grandes conjuntos de dados de forma incremental.
+**Como lidar com arquivos grandes do Excel de forma eficiente?**  
+Use as opções de streaming fornecidas pelo Aspose.Cells para processar grandes conjuntos de dados de forma incremental.
 
-2. **Posso usar o Aspose.Cells para aplicativos multiplataforma?**
-   - Sim, desde que a plataforma suporte ambientes de execução .NET, como .NET Core ou Mono.
+**Posso usar o Aspose.Cells para aplicativos multiplataforma?**  
+Sim, desde que a plataforma suporte ambientes de execução .NET, como .NET Core ou Mono.
 
-3. **Quais são alguns problemas comuns com a recuperação de conexão SQL?**
-   - Certifique-se de que todas as conexões no Excel estejam definidas corretamente e sejam compatíveis com a configuração do seu banco de dados.
+**Quais são alguns problemas comuns com a recuperação de conexão SQL?**  
+Certifique-se de que todas as conexões no Excel estejam definidas corretamente e sejam compatíveis com a configuração do seu banco de dados.
 
-4. **Como soluciono erros relacionados à licença?**
-   - Verifique se o caminho do arquivo de licença está correto e acessível durante o tempo de execução.
+**Como soluciono erros relacionados à licença?**  
+Verifique se o caminho do arquivo de licença está correto e acessível durante o tempo de execução.
 
-5. **É possível atualizar conexões de dados existentes programaticamente?**
-   - Sim, você pode modificar detalhes de conexão usando métodos da API Aspose.Cells.
+**É possível atualizar conexões de dados existentes programaticamente?**  
+Sim, você pode modificar detalhes de conexão usando métodos da API Aspose.Cells.
 
 ## Recursos
 - **Documentação**: [Documentação do Aspose.Cells para .NET](https://reference.aspose.com/cells/net/)

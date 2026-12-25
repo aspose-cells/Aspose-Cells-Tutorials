@@ -129,20 +129,20 @@ Setelah Anda mempelajari cara menemukan sel yang berisi angka dan string secara 
 
 ## GYIK szekció
 
-1. **Mire használják az Aspose.Cells for .NET-et?**
-   - Ini adalah pustaka untuk mengelola file Excel, termasuk membuat, memodifikasi, dan mengekstrak data secara terprogram.
+**Mire használják az Aspose.Cells for .NET-et?**  
+Ini adalah pustaka untuk mengelola file Excel, termasuk membuat, memodifikasi, dan mengekstrak data secara terprogram.
 
-2. **Hogyan telepíthetem az Aspose.Cells-t a .NET projektembe?**
-   - Gunakan perintah .NET CLI atau Konsol Manajer Paket yang disediakan di atas untuk menambahkannya sebagai dependensi.
+**Hogyan telepíthetem az Aspose.Cells-t a .NET projektembe?**  
+Gunakan perintah .NET CLI atau Konsol Manajer Paket yang disediakan di atas untuk menambahkannya sebagai dependensi.
 
-3. **Bisakah saya mencari sel menggunakan string parsial?**
-   - Ya, dengan pengaturan `opts.LookAtType` hogy `LookAtType.Contains`.
+**Bisakah saya mencari sel menggunakan string parsial?**  
+Ya, dengan pengaturan `opts.LookAtType` hogy `LookAtType.Contains`.
 
-4. **Apa yang harus saya lakukan jika pencarian saya tidak menghasilkan hasil apa pun?**
-   - Periksa ulang tipe data dan nilai yang Anda cari; pastikan semuanya ada dalam kumpulan data Anda.
+**Apa yang harus saya lakukan jika pencarian saya tidak menghasilkan hasil apa pun?**  
+Periksa ulang tipe data dan nilai yang Anda cari; pastikan semuanya ada dalam kumpulan data Anda.
 
-5. **Apakah Aspose.Cells hanya untuk aplikasi .NET?**
-   - Meskipun tutorial ini berfokus pada .NET, Aspose juga menyediakan pustaka untuk platform lain seperti Java dan Python.
+**Apakah Aspose.Cells hanya untuk aplikasi .NET?**  
+Meskipun tutorial ini berfokus pada .NET, Aspose juga menyediakan pustaka untuk platform lain seperti Java dan Python.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

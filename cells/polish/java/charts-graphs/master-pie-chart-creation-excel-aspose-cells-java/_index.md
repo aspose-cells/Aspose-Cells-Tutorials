@@ -165,9 +165,12 @@ Aby zoptymalizować wydajność:
 Dzięki temu przewodnikowi nauczyłeś się tworzyć, konfigurować i dostosowywać wykresy kołowe w programie Excel przy użyciu Aspose.Cells for Java. Ta potężna biblioteka umożliwia programistom bezproblemową integrację zaawansowanych funkcji arkusza kalkulacyjnego w aplikacjach Java.
 Jeśli chcesz dowiedzieć się więcej, rozważ zapoznanie się z innymi typami wykresów lub rozszerz możliwości manipulowania danymi o dodatkowe funkcje oferowane przez Aspose.Cells.
 ## Sekcja FAQ
-1. **Czy mogę używać Aspose.Cells za darmo?**
-   - Tak, dostępna jest bezpłatna wersja próbna. Aby uzyskać pełny dostęp do funkcji bez ograniczeń, możesz ubiegać się o tymczasową licencję.
-2. **Czy można tworzyć inne typy wykresów używając Aspose.Cells?**
-   - Oczywiście! Możesz tworzyć wykresy słupkowe, wykresy liniowe i inne, dostosowując `ChartType`.
-3. **Jak obsługiwać duże zbiory danych w programie Excel za pomocą języka Java?**
-   - Stosuj wydajne techniki ładowania danych i rozważ przesyłanie strumieniowe bardzo dużych plików.
+
+**Czy mogę używać Aspose.Cells za darmo?**  
+Tak, dostępna jest bezpłatna wersja próbna. Aby uzyskać pełny dostęp do funkcji bez ograniczeń, możesz ubiegać się o tymczasową licencję.
+
+**Czy można tworzyć inne typy wykresów używając Aspose.Cells?**  
+Oczywiście! Możesz tworzyć wykresy słupkowe, wykresy liniowe i inne, dostosowując `ChartType`.
+
+**Jak obsługiwać duże zbiory danych w programie Excel za pomocą języka Java?**  
+Stosuj wydajne techniki ładowania danych i rozważ przesyłanie strumieniowe bardzo dużych plików.

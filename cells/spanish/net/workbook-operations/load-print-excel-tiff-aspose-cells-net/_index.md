@@ -153,16 +153,21 @@ Ya ha aprendido a cargar, configurar e imprimir libros de Excel con Aspose.Cells
 ¡Pruebe implementar estas soluciones hoy y vea cómo pueden revolucionar sus procesos de manejo de datos!
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo obtengo una licencia temporal para Aspose.Cells?**
-   - Visita el [Página de Licencia Temporal](https://purchase.aspose.com/temporary-license/), complete el formulario y siga las instrucciones.
-2. **¿Puedo imprimir en diferentes impresoras usando Aspose.Cells?**
-   - Sí, especifique cualquier nombre de impresora instalada en el `ToPrinter` método.
-3. **¿Qué formatos de imagen admite Aspose.Cells para imprimir?**
-   - Se admiten formatos como PNG, JPEG, BMP y TIFF a través de `ImageOrPrintOptions`.
-4. **¿Cómo puedo solucionar problemas de rutas de archivos en mi proyecto?**
-   - Verifique que su directorio de origen esté configurado correctamente y sea accesible desde su aplicación.
-5. **¿Es posible integrar Aspose.Cells con servicios en la nube?**
-   - Sí, explore las posibilidades de integración utilizando las API en la nube de Aspose para obtener soluciones más escalables.
+
+**¿Cómo obtengo una licencia temporal para Aspose.Cells?**  
+Visita el [Página de Licencia Temporal](https://purchase.aspose.com/temporary-license/), complete el formulario y siga las instrucciones.
+
+**¿Puedo imprimir en diferentes impresoras usando Aspose.Cells?**  
+Sí, especifique cualquier nombre de impresora instalada en el `ToPrinter` método.
+
+**¿Qué formatos de imagen admite Aspose.Cells para imprimir?**  
+Se admiten formatos como PNG, JPEG, BMP y TIFF a través de `ImageOrPrintOptions`.
+
+**¿Cómo puedo solucionar problemas de rutas de archivos en mi proyecto?**  
+Verifique que su directorio de origen esté configurado correctamente y sea accesible desde su aplicación.
+
+**¿Es posible integrar Aspose.Cells con servicios en la nube?**  
+Sí, explore las posibilidades de integración utilizando las API en la nube de Aspose para obtener soluciones más escalables.
 
 ## Recursos
 - [Documentación de Aspose](https://reference.aspose.com/cells/net/)

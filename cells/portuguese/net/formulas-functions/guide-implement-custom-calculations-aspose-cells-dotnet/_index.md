@@ -146,16 +146,20 @@ Ao implementar um mecanismo de cálculo personalizado com o Aspose.Cells para .N
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.Cells?**
-   - Uma biblioteca .NET abrangente que permite a manipulação de planilhas do Excel programaticamente.
-2. **Como lidar com grandes conjuntos de dados com cálculos personalizados?**
-   - Otimize limitando a lógica complexa e monitorando o uso da memória de perto.
-3. **Posso usar essa abordagem em aplicativos web?**
-   - Sim, integre o Aspose.Cells aos seus processos de backend para lidar com cálculos de planilhas.
-4. **Quais licenças estão disponíveis para o Aspose.Cells?**
-   - Testes gratuitos, licenças temporárias para testes e licenças completas para uso em produção.
-5. **Onde posso encontrar mais exemplos de uso de cálculos personalizados?**
-   - Verifique o [Documentação Aspose](https://reference.aspose.com/cells/net/) para guias abrangentes e exemplos de código.
+**O que é Aspose.Cells?**  
+Uma biblioteca .NET abrangente que permite a manipulação de planilhas do Excel programaticamente.
+
+**Como lidar com grandes conjuntos de dados com cálculos personalizados?**  
+Otimize limitando a lógica complexa e monitorando o uso da memória de perto.
+
+**Posso usar essa abordagem em aplicativos web?**  
+Sim, integre o Aspose.Cells aos seus processos de backend para lidar com cálculos de planilhas.
+
+**Quais licenças estão disponíveis para o Aspose.Cells?**  
+Testes gratuitos, licenças temporárias para testes e licenças completas para uso em produção.
+
+**Onde posso encontrar mais exemplos de uso de cálculos personalizados?**  
+Verifique o [Documentação Aspose](https://reference.aspose.com/cells/net/) para guias abrangentes e exemplos de código.
 
 ## Recursos
 

@@ -143,20 +143,20 @@ Sẵn sàng bắt đầu lưu sổ làm việc của bạn ở nhiều định d
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để thiết lập Aspose.Cells for Java trên hệ thống của tôi?**
-   - Làm theo hướng dẫn thiết lập Maven hoặc Gradle được cung cấp ở trên.
+**Làm thế nào để thiết lập Aspose.Cells for Java trên hệ thống của tôi?**  
+Làm theo hướng dẫn thiết lập Maven hoặc Gradle được cung cấp ở trên.
 
-2. **Tôi có thể lưu tệp Excel ở định dạng tùy chỉnh bằng Aspose.Cells không?**
-   - Có, Aspose.Cells hỗ trợ nhiều định dạng chuẩn và tùy chỉnh.
+**Tôi có thể lưu tệp Excel ở định dạng tùy chỉnh bằng Aspose.Cells không?**  
+Có, Aspose.Cells hỗ trợ nhiều định dạng chuẩn và tùy chỉnh.
 
-3. **Tôi phải làm gì nếu gặp lỗi khi lưu tệp?**
-   - Đảm bảo mọi phụ thuộc được thiết lập đúng và giấy phép của bạn được cấu hình đúng.
+**Tôi phải làm gì nếu gặp lỗi khi lưu tệp?**  
+Đảm bảo mọi phụ thuộc được thiết lập đúng và giấy phép của bạn được cấu hình đúng.
 
-4. **Aspose.Cells có phù hợp với các tệp Excel lớn không?**
-   - Hoàn toàn đúng, với các kỹ thuật quản lý bộ nhớ phù hợp, nó có thể xử lý các tệp lớn một cách hiệu quả.
+**Aspose.Cells có phù hợp với các tệp Excel lớn không?**  
+Hoàn toàn đúng, với các kỹ thuật quản lý bộ nhớ phù hợp, nó có thể xử lý các tệp lớn một cách hiệu quả.
 
-5. **Tôi có thể tìm thêm thông tin về các tính năng của Aspose.Cells ở đâu?**
-   - Ghé thăm [Tài liệu tham khảo Java Aspose.Cells](https://reference.aspose.com/cells/java/) để có hướng dẫn và ví dụ toàn diện.
+**Tôi có thể tìm thêm thông tin về các tính năng của Aspose.Cells ở đâu?**  
+Ghé thăm [Tài liệu tham khảo Java Aspose.Cells](https://reference.aspose.com/cells/java/) để có hướng dẫn và ví dụ toàn diện.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu tham khảo Java Aspose.Cells](https://reference.aspose.com/cells/java/)

@@ -186,23 +186,6 @@ Ebben az útmutatóban megtanulta, hogyan **java merge excel cells** a **create 
 - Próbáljon ki különböző cellatartományokat, és figyelje meg, hogyan változik az elrendezés.  
 - Tekintse meg az [Aspose dokumentációt](https://reference.aspose.com/cells/java/) a fejlett funkciók, például a feltételes formázás és képlet beszúrása megismeréséhez.
 
-## GYIK szakasz
-
-1. **Egyesíthetek nem‑szomszédos cellákat az Aspose.Cells használatával?**  
-   - Nem, csak szomszédos cellatartományok egyesíthetők.
-
-2. **Hogyan kezelem a kivételeket az egyesítés vagy visszaállítás során?**  
-   - Használjon try‑catch blokkokat a lehetséges hibák kezelésére és a fájl integritásának biztosítására.
-
-3. **Lehet visszavonni az egyesítést a fájl mentése nélkül?**  
-   - A változások azonnal a memóriában történnek, de a fájlban való megőrzéshez menteni kell.
-
-4. **Mi a teendő, ha teljesítményproblémákat tapasztalok nagy fájlok esetén?**  
-   - Fontolja meg a stream-ek használatát vagy az Aspose.Cells verziójának frissítését a hatékonyság növelése érdekében.
-
-5. **Hol találok további forrásokat az Aspose.Cells funkcióiról?**  
-   - Látogassa meg az [Aspose dokumentációt](https://reference.aspose.com/cells/java/) és böngéssze a közösségi fórumokat a támogatásért.
-
 ## Gyakran Ismételt Kérdések
 
 **K: Támogatja az Aspose.Cells a cellák egyesítését jelszóval védett munkafüzetekben?**  
@@ -219,6 +202,21 @@ V: Használja a `isMerged()` metódust egy `Cell` objektumon, hogy ellenőrizze,
 
 **K: Hogyan állíthatom be a szöveg igazítását egy egyesített fejlécen belül?**  
 V: Az egyesítés után szerezze meg a bal‑felső cellát, és módosítsa a `Style` tulajdonságát (pl. `setHorizontalAlignment(HorizontalAlignmentType.CENTER)`).
+
+**K: Egyesíthetek nem‑szomszédos cellákat az Aspose.Cells használatával?**  
+V: Nem, csak szomszédos cellatartományok egyesíthetők.
+
+**K: Hogyan kezelem a kivételeket az egyesítés vagy visszaállítás során?**  
+V: Használjon try‑catch blokkokat a lehetséges hibák kezelésére és a fájl integritásának biztosítására.
+
+**K: Lehet visszavonni az egyesítést a fájl mentése nélkül?**  
+V: A változások azonnal a memóriában történnek, de a fájlban való megőrzéshez menteni kell.
+
+**K: Mi a teendő, ha teljesítményproblémákat tapasztalok nagy fájlok esetén?**  
+V: Fontolja meg a stream-ek használatát vagy az Aspose.Cells verziójának frissítését a hatékonyság növelése érdekében.
+
+**K: Hol találok további forrásokat az Aspose.Cells funkcióiról?**  
+V: Látogassa meg az [Aspose dokumentációt](https://reference.aspose.com/cells/java/) és böngéssze a közösségi fórumokat a támogatásért.
 
 ## Erőforrások
 

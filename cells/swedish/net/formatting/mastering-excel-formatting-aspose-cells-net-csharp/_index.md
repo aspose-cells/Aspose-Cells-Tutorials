@@ -164,20 +164,20 @@ För vidare utforskning kan du överväga att integrera Aspose.Cells med andra d
 
 ## FAQ-sektion
 
-1. **Hur installerar jag Aspose.Cells för .NET?**
-   - Använd .NET CLI eller pakethanteraren enligt vad som visas i avsnittet om krav.
+**Hur installerar jag Aspose.Cells för .NET?**  
+Använd .NET CLI eller pakethanteraren enligt vad som visas i avsnittet om krav.
 
-2. **Kan jag tillämpa flera stilar på ett cellområde?**
-   - Ja, använd `Range.ApplyStyle` med en `StyleFlag` objekt för att ange vilka stilegenskaper som ska tillämpas.
+**Kan jag tillämpa flera stilar på ett cellområde?**  
+Ja, använd `Range.ApplyStyle` med en `StyleFlag` objekt för att ange vilka stilegenskaper som ska tillämpas.
 
-3. **Vad är villkorsstyrd formatering?**
-   - Villkorsstyrd formatering tillämpar dynamiskt formatering baserat på cellvärden eller villkor.
+**Vad är villkorsstyrd formatering?**  
+Villkorsstyrd formatering tillämpar dynamiskt formatering baserat på cellvärden eller villkor.
 
-4. **Hur hanterar jag stora datamängder effektivt?**
-   - Gruppera styling-operationer och hantera resurser noggrant för att optimera prestanda.
+**Hur hanterar jag stora datamängder effektivt?**  
+Gruppera styling-operationer och hantera resurser noggrant för att optimera prestanda.
 
-5. **Var kan jag hitta fler exempel på användning av Aspose.Cells?**
-   - Besök [Aspose-dokumentation](https://reference.aspose.com/cells/net/) för omfattande guider och kodexempel.
+**Var kan jag hitta fler exempel på användning av Aspose.Cells?**  
+Besök [Aspose-dokumentation](https://reference.aspose.com/cells/net/) för omfattande guider och kodexempel.
 
 ## Resurser
 

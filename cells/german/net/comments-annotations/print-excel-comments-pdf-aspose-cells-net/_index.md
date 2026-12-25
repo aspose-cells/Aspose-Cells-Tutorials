@@ -114,20 +114,21 @@ In dieser Anleitung erfahren Sie, wie Sie mit Aspose.Cells für .NET Kommentare 
 **Nächste Schritte**: Entdecken Sie zusätzliche Funktionen von Aspose.Cells wie Datenmanipulation oder Diagrammerstellung, um Ihre Anwendungen weiter zu bereichern.
 
 ## FAQ-Bereich
-1. **Wie installiere ich Aspose.Cells für .NET auf meinem System?**
-   - Verwenden Sie entweder die .NET-CLI oder den Paket-Manager, wie oben gezeigt.
 
-2. **Kann ich Kommentare innerhalb des Blattes statt am Ende drucken?**
-   - Ja, verwenden `PrintCommentsType.PrintInPlace` um diesen Effekt zu erzielen.
+**Wie installiere ich Aspose.Cells für .NET auf meinem System?**  
+Verwenden Sie entweder die .NET-CLI oder den Paket-Manager, wie oben gezeigt.
 
-3. **Ist die Nutzung von Aspose.Cells kostenlos?**
-   - Eine Testversion ist verfügbar, für die erweiterte Nutzung ist jedoch eine Lizenz erforderlich.
+**Kann ich Kommentare innerhalb des Blattes statt am Ende drucken?**  
+Ja, verwenden `PrintCommentsType.PrintInPlace` um diesen Effekt zu erzielen.
 
-4. **Welche Dateiformate kann ich mit Aspose.Cells aus Excel exportieren?**
-   - Es unterstützt mehrere Formate, darunter PDF, XLSX, CSV und mehr.
+**Ist die Nutzung von Aspose.Cells kostenlos?**  
+Eine Testversion ist verfügbar, für die erweiterte Nutzung ist jedoch eine Lizenz erforderlich.
 
-5. **Wo finde ich Unterstützung, wenn ich auf Probleme stoße?**
-   - Besuchen Sie das offizielle Aspose-Forum für Community- und professionellen Support.
+**Welche Dateiformate kann ich mit Aspose.Cells aus Excel exportieren?**  
+Es unterstützt mehrere Formate, darunter PDF, XLSX, CSV und mehr.
+
+**Wo finde ich Unterstützung, wenn ich auf Probleme stoße?**  
+Besuchen Sie das offizielle Aspose-Forum für Community- und professionellen Support.
 
 ## Ressourcen
 - [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/)

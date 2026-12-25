@@ -190,16 +190,21 @@ Ebben az oktatóanyagban megtanultad, hogyan használhatod az Aspose.Cells for .
 **Következő lépések:** Fedezze fel az Aspose.Cells fejlettebb funkcióit, mint például a diagramkészítés és a pivot táblák. Kísérletezzen a megoldás nagyobb projektekbe való integrálásával, hogy lássa, hogyan illeszkedik az adatfeldolgozási munkafolyamataiba.
 
 ## GYIK szekció
-1. **Mik azok az intelligens jelölők?**
-   - Az intelligens jelölők olyan helyőrzők az Excel-táblázatokban, amelyek automatikusan kötődnek az adatforrásokhoz, leegyszerűsítve a jelentéskészítést.
-2. **Ingyenesen használhatom az Aspose.Cells-t?**
-   - Ingyenes próbaverzióval kezdheted, de hosszú távú használathoz és további funkciókhoz licencre lesz szükséged.
-3. **Hogyan frissíthetem az Aspose.Cells könyvtáramat?**
-   - A NuGet csomagkezelővel frissítheted a csomagodat a legújabb verzióra.
-4. **Mire kell figyelnem nagy adathalmazokkal való munka során?**
-   - Optimalizálja a memóriahasználatot az adatok darabokban történő feldolgozásával és a munkafüzet-objektumok használat utáni eltávolításával.
-5. **Használhatók az intelligens jelölők más programozási nyelvekkel?**
-   - Igen, az Aspose.Cells több platformot is támogat, beleértve a Java-t és a Python-t is, hasonló funkciókkal.
+
+**Mik azok az intelligens jelölők?**  
+Az intelligens jelölők olyan helyőrzők az Excel-táblázatokban, amelyek automatikusan kötődnek az adatforrásokhoz, leegyszerűsítve a jelentéskészítést.
+
+**Ingyenesen használhatom az Aspose.Cells-t?**  
+Ingyenes próbaverzióval kezdheted, de hosszú távú használathoz és további funkciókhoz licencre lesz szükséged.
+
+**Hogyan frissíthetem az Aspose.Cells könyvtáramat?**  
+A NuGet csomagkezelővel frissítheted a csomagodat a legújabb verzióra.
+
+**Mire kell figyelnem nagy adathalmazokkal való munka során?**  
+Optimalizálja a memóriahasználatot az adatok darabokban történő feldolgozásával és a munkafüzet-objektumok használat utáni eltávolításával.
+
+**Használhatók az intelligens jelölők más programozási nyelvekkel?**  
+Igen, az Aspose.Cells több platformot is támogat, beleértve a Java-t és a Python-t is, hasonló funkciókkal.
 
 ## Erőforrás
 - [Aspose.Cells .NET dokumentáció](https://reference.aspose.com/cells/net/)

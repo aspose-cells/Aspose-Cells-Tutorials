@@ -184,20 +184,20 @@ W tym samouczku zbadaliśmy tworzenie skoroszytu przy użyciu Aspose.Cells dla J
 
 ## Sekcja FAQ
 
-1. **Które wersje Javy są kompatybilne z Aspose.Cells?**
-   - Aspose.Cells jest kompatybilny z Java 8 i nowszymi wersjami.
-   
-2. **Czy mogę używać Aspose.Cells w projektach komercyjnych?**
-   - Tak, ale będziesz musiał kupić licencję, aby móc korzystać z niej komercyjnie.
+**Które wersje Javy są kompatybilne z Aspose.Cells?**  
+Aspose.Cells jest kompatybilny z Java 8 i nowszymi wersjami.
 
-3. **Jak wydajnie obsługiwać duże pliki Excela?**
-   - Użyj funkcji przesyłania strumieniowego Aspose, aby zarządzać dużymi zbiorami danych bez konieczności pełnego ładowania ich do pamięci.
+**Czy mogę używać Aspose.Cells w projektach komercyjnych?**  
+Tak, ale będziesz musiał kupić licencję, aby móc korzystać z niej komercyjnie.
 
-4. **Czy można zastosować formatowanie warunkowe za pomocą Aspose.Cells?**
-   - Tak, Aspose.Cells obsługuje różne opcje stylizacji, w tym formatowanie warunkowe.
-   
-5. **Czy Aspose.Cells może generować wykresy w plikach Excel?**
-   - Oczywiście! Zapewnia kompleksowe wsparcie w zakresie tworzenia i dostosowywania wykresów.
+**Jak wydajnie obsługiwać duże pliki Excela?**  
+Użyj funkcji przesyłania strumieniowego Aspose, aby zarządzać dużymi zbiorami danych bez konieczności pełnego ładowania ich do pamięci.
+
+**Czy można zastosować formatowanie warunkowe za pomocą Aspose.Cells?**  
+Tak, Aspose.Cells obsługuje różne opcje stylizacji, w tym formatowanie warunkowe.
+
+**Czy Aspose.Cells może generować wykresy w plikach Excel?**  
+Oczywiście! Zapewnia kompleksowe wsparcie w zakresie tworzenia i dostosowywania wykresów.
 
 ## Zasoby
 

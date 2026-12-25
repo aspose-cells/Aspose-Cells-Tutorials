@@ -199,20 +199,20 @@ wb.Save(outputDir + "/output_locked.xls", SaveFormat.Excel97To2003);
 
 ## 常見問題部分
 
-1. **如何取得 Aspose.Cells 的臨時授權？**
-   - 訪問 [臨時許可證頁面](https://purchase.aspose.com/temporary-license/) 並按照說明進行申請。
+**如何取得 Aspose.Cells 的臨時授權？**  
+訪問 [臨時許可證頁面](https://purchase.aspose.com/temporary-license/) 並按照說明進行申請。
 
-2. **我可以只鎖定特定行而不是整個列嗎？**
-   - 是的，使用 `sheet.Cells.Rows[index].SetStyle(lockStyle);` 鎖定個別行。
+**我可以只鎖定特定行而不是整個列嗎？**  
+是的，使用 `sheet.Cells.Rows[index].SetStyle(lockStyle);` 鎖定個別行。
 
-3. **如果我嘗試解鎖已解鎖的單元格會發生什麼？**
-   - 手術無不良影響；它只是重申了細胞的狀態。
+**如果我嘗試解鎖已解鎖的單元格會發生什麼？**  
+手術無不良影響；它只是重申了細胞的狀態。
 
-4. **我可以在工作表中鎖定多少個單元格有限制嗎？**
-   - Aspose.Cells 沒有施加特定的限制，但在鎖定大量單元格時會考慮效能影響。
+**我可以在工作表中鎖定多少個單元格有限制嗎？**  
+Aspose.Cells 沒有施加特定的限制，但在鎖定大量單元格時會考慮效能影響。
 
-5. **我可以將 Aspose.Cells 與其他程式語言或平台整合嗎？**
-   - 是的，Aspose.Cells 適用於各種平台，包括 Java、Python 等。
+**我可以將 Aspose.Cells 與其他程式語言或平台整合嗎？**  
+是的，Aspose.Cells 適用於各種平台，包括 Java、Python 等。
 
 ## 資源
 

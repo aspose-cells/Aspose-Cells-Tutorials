@@ -136,20 +136,20 @@ Sẵn sàng để tìm hiểu sâu hơn? Hãy xem các tài nguyên bên dưới
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Cells dành cho .NET là gì?**
-   - Một thư viện mạnh mẽ để quản lý các tệp Excel theo chương trình trong môi trường .NET.
+**Aspose.Cells dành cho .NET là gì?**  
+Một thư viện mạnh mẽ để quản lý các tệp Excel theo chương trình trong môi trường .NET.
 
-2. **Làm thế nào để cài đặt Aspose.Cells?**
-   - Sử dụng NuGet CLI hoặc Package Manager như đã trình bày ở trên.
+**Làm thế nào để cài đặt Aspose.Cells?**  
+Sử dụng NuGet CLI hoặc Package Manager như đã trình bày ở trên.
 
-3. **Tôi có thể sử dụng Aspose.Cells mà không cần mua giấy phép không?**
-   - Có, để thử nghiệm thông qua bản dùng thử miễn phí, nhưng để sử dụng lâu dài thì cần phải mua giấy phép.
+**Tôi có thể sử dụng Aspose.Cells mà không cần mua giấy phép không?**  
+Có, để thử nghiệm thông qua bản dùng thử miễn phí, nhưng để sử dụng lâu dài thì cần phải mua giấy phép.
 
-4. **Một số vấn đề thường gặp khi tính chiều rộng văn bản là gì?**
-   - Đảm bảo chi tiết phông chữ và nội dung ô được chỉ định chính xác để tránh tính toán sai.
+**Một số vấn đề thường gặp khi tính chiều rộng văn bản là gì?**  
+Đảm bảo chi tiết phông chữ và nội dung ô được chỉ định chính xác để tránh tính toán sai.
 
-5. **Làm thế nào để tối ưu hóa hiệu suất với Aspose.Cells?**
-   - Sử dụng các biện pháp quản lý tài nguyên hiệu quả và xử lý hoạt động theo từng đợt.
+**Làm thế nào để tối ưu hóa hiệu suất với Aspose.Cells?**  
+Sử dụng các biện pháp quản lý tài nguyên hiệu quả và xử lý hoạt động theo từng đợt.
 
 ## Tài nguyên
 

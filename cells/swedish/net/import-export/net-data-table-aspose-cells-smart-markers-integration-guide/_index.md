@@ -153,16 +153,21 @@ Den här guiden visade hur man skapar och fyller i en DataTable med hjälp av C#
 För vidare utforskning kan du experimentera med mer komplexa mallar eller integrera ytterligare funktioner som erbjuds av Aspose.Cells, så att du kan anpassa lösningar för specifika affärsbehov.
 
 ## FAQ-sektion
-1. **Vad är en smart markör?**
-   - En platshållare i en Excel-mall fylls automatiskt med data med hjälp av Aspose.Cells.
-2. **Hur hanterar jag stora datamängder med DataTables och Aspose.Cells?**
-   - Använd minneshanteringsmetoder som att kassera objekt och överväg batchbearbetning för effektivitet.
-3. **Kan jag använda Aspose.Cells utan licens?**
-   - Ja, men det körs i utvärderingsläge med begränsningar. Överväg att skaffa en tillfällig eller fullständig licens för fullständig funktionalitet.
-4. **Vilka är fördelarna med att använda smarta markörer jämfört med manuell datainmatning?**
-   - Sparar tid och minskar fel genom att automatisera datainmatning baserat på mallar.
-5. **Hur integrerar jag Aspose.Cells i befintliga .NET-applikationer?**
-   - Installera via NuGet, inkludera nödvändiga namnrymder och initiera i din kod enligt demonstrationen.
+
+**Vad är en smart markör?**  
+En platshållare i en Excel-mall fylls automatiskt med data med hjälp av Aspose.Cells.
+
+**Hur hanterar jag stora datamängder med DataTables och Aspose.Cells?**  
+Använd minneshanteringsmetoder som att kassera objekt och överväg batchbearbetning för effektivitet.
+
+**Kan jag använda Aspose.Cells utan licens?**  
+Ja, men det körs i utvärderingsläge med begränsningar. Överväg att skaffa en tillfällig eller fullständig licens för fullständig funktionalitet.
+
+**Vilka är fördelarna med att använda smarta markörer jämfört med manuell datainmatning?**  
+Sparar tid och minskar fel genom att automatisera datainmatning baserat på mallar.
+
+**Hur integrerar jag Aspose.Cells i befintliga .NET-applikationer?**  
+Installera via NuGet, inkludera nödvändiga namnrymder och initiera i din kod enligt demonstrationen.
 
 ## Resurser
 - **Dokumentation**: [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/)

@@ -149,16 +149,21 @@ En suivant ce guide, vous avez appris à charger et à parcourir des classeurs E
 Prêt à prendre le contrôle de vos données Excel ? Découvrez Aspose.Cells en explorant les [documentation officielle](https://reference.aspose.com/cells/java/).
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Cells pour Java ?**  
-   Une bibliothèque puissante pour gérer les fichiers Excel par programmation dans les applications Java.
-2. **Comment installer Aspose.Cells ?**  
-   Utilisez les dépendances Maven ou Gradle comme indiqué ci-dessus et assurez-vous d'avoir la bonne version.
-3. **Puis-je utiliser Aspose.Cells sans licence ?**  
-   Oui, mais avec certaines limitations. Pensez à demander une licence temporaire pour accéder à toutes les fonctionnalités.
-4. **Comment effectuer une itération uniquement sur des cellules non vides ?**  
-   Utiliser `getMaxDataRow` et `getMaxDataColumn` méthodes pour limiter vos boucles.
-5. **Quelles sont les meilleures pratiques en matière de performance ?**  
-   Une gestion efficace de la mémoire, un traitement par lots et une itération optimisée sont essentiels.
+
+**Qu'est-ce qu'Aspose.Cells pour Java ?**  
+Une bibliothèque puissante pour gérer les fichiers Excel par programmation dans les applications Java.
+
+**Comment installer Aspose.Cells ?**  
+Utilisez les dépendances Maven ou Gradle comme indiqué ci-dessus et assurez-vous d'avoir la bonne version.
+
+**Puis-je utiliser Aspose.Cells sans licence ?**  
+Oui, mais avec certaines limitations. Pensez à demander une licence temporaire pour accéder à toutes les fonctionnalités.
+
+**Comment effectuer une itération uniquement sur des cellules non vides ?**  
+Utiliser `getMaxDataRow` et `getMaxDataColumn` méthodes pour limiter vos boucles.
+
+**Quelles sont les meilleures pratiques en matière de performance ?**  
+Une gestion efficace de la mémoire, un traitement par lots et une itération optimisée sont essentiels.
 
 ## Ressources
 - **Documentation:** [Documentation Java d'Aspose.Cells](https://reference.aspose.com/cells/java/)

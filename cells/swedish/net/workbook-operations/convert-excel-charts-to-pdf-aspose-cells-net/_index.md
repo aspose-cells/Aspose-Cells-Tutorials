@@ -163,16 +163,20 @@ Genom att följa den här guiden har du lärt dig hur du konverterar Excel-diagr
 
 ## FAQ-sektion
 
-1. **Vilket är det bästa sättet att hantera stora Excel-filer?**
-   - Använd effektiva minneshanteringsmetoder, som att kassera objekt på rätt sätt och optimera databehandlingslogik.
-2. **Kan jag konvertera flera diagram samtidigt?**
-   - Ja, iterera över alla diagram i ett kalkylblad med hjälp av loopar och tillämpa `ToPdf` metoden individuellt.
-3. **Hur hanterar jag undantag under konvertering?**
-   - Implementera try-catch-block för att hantera potentiella fel som filåtkomstproblem eller formatavvikelser.
-4. **Är Aspose.Cells kompatibelt med andra programmeringsspråk förutom C#?**
-   - Ja, den stöder flera språk genom sina .NET- och Java-bibliotek.
-5. **Vad händer om jag stöter på prestandaflaskhalsar?**
-   - Profilera din applikation för att identifiera långsamma avsnitt och optimera dem genom att uppdatera biblioteket eller justera resursanvändningen.
+**Vilket är det bästa sättet att hantera stora Excel-filer?**  
+Använd effektiva minneshanteringsmetoder, som att kassera objekt på rätt sätt och optimera databehandlingslogik.
+
+**Kan jag konvertera flera diagram samtidigt?**  
+Ja, iterera över alla diagram i ett kalkylblad med hjälp av loopar och tillämpa `ToPdf` metoden individuellt.
+
+**Hur hanterar jag undantag under konvertering?**  
+Implementera try-catch-block för att hantera potentiella fel som filåtkomstproblem eller formatavvikelser.
+
+**Är Aspose.Cells kompatibelt med andra programmeringsspråk förutom C#?**  
+Ja, den stöder flera språk genom sina .NET- och Java-bibliotek.
+
+**Vad händer om jag stöter på prestandaflaskhalsar?**  
+Profilera din applikation för att identifiera långsamma avsnitt och optimera dem genom att uppdatera biblioteket eller justera resursanvändningen.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/cells/net/)

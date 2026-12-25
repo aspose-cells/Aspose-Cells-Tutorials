@@ -148,16 +148,20 @@ Khám phá các tùy chọn định dạng khác có sẵn với Aspose.Cells, c
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Cells dành cho .NET là gì?**
-   - Một thư viện mạnh mẽ để xử lý các tệp Excel theo cách lập trình.
-2. **Tôi có thể xoay văn bản theo bất kỳ góc nào khi sử dụng Aspose.Cells không?**
-   - Vâng, `RotationAngle` Thuộc tính này cho phép bạn thiết lập góc tùy chỉnh.
-3. **Tôi có cần giấy phép để sử dụng Aspose.Cells không?**
-   - Mặc dù bạn có thể dùng thử để đánh giá, nhưng cần có giấy phép đầy đủ để sử dụng cho mục đích sản xuất.
-4. **Làm thế nào để lưu tệp Excel sau khi sửa đổi?**
-   - Sử dụng `Save()` phương pháp của `Workbook` lớp có định dạng và đường dẫn mong muốn của bạn.
-5. **Có thể áp dụng xoay văn bản cho nhiều ô cùng lúc không?**
-   - Có, lặp lại trên một phạm vi ô và áp dụng các kiểu riêng lẻ hoặc hàng loạt.
+**Aspose.Cells dành cho .NET là gì?**  
+Một thư viện mạnh mẽ để xử lý các tệp Excel theo cách lập trình.
+
+**Tôi có thể xoay văn bản theo bất kỳ góc nào khi sử dụng Aspose.Cells không?**  
+Vâng, `RotationAngle` Thuộc tính này cho phép bạn thiết lập góc tùy chỉnh.
+
+**Tôi có cần giấy phép để sử dụng Aspose.Cells không?**  
+Mặc dù bạn có thể dùng thử để đánh giá, nhưng cần có giấy phép đầy đủ để sử dụng cho mục đích sản xuất.
+
+**Làm thế nào để lưu tệp Excel sau khi sửa đổi?**  
+Sử dụng `Save()` phương pháp của `Workbook` lớp có định dạng và đường dẫn mong muốn của bạn.
+
+**Có thể áp dụng xoay văn bản cho nhiều ô cùng lúc không?**  
+Có, lặp lại trên một phạm vi ô và áp dụng các kiểu riêng lẻ hoặc hàng loạt.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/)

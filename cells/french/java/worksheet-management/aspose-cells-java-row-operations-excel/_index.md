@@ -137,16 +137,21 @@ En suivant ce guide, vous avez appris à gérer efficacement les lignes dans Exc
 Dans les prochaines étapes, envisagez d’explorer d’autres fonctionnalités d’Aspose.Cells telles que la mise en forme des cellules ou la génération de graphiques pour étendre davantage votre boîte à outils de gestion Excel.
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Cells ?** 
-   Aspose.Cells est une bibliothèque puissante permettant de gérer les fichiers Excel par programmation dans divers langages de programmation, dont Java.
-2. **Puis-je utiliser Aspose.Cells avec d’autres formats de feuille de calcul ?**
-   Oui, Aspose.Cells prend en charge plusieurs formats tels que XLSX, CSV et PDF, entre autres.
-3. **Comment gérer les exceptions lors de l'insertion ou de la suppression de lignes ?**
-   Enveloppez toujours vos opérations dans des blocs try-catch pour gérer les erreurs potentielles avec élégance.
-4. **Existe-t-il une limite au nombre de lignes pouvant être insérées ou supprimées ?**
-   Bien qu'Aspose.Cells prenne en charge de grands ensembles de données, les performances peuvent varier en fonction des ressources système et de la complexité du fichier Excel.
-5. **Puis-je automatiser ces processus pour plusieurs fichiers à la fois ?**
-   Oui, vous pouvez parcourir plusieurs fichiers dans votre application pour appliquer des opérations de ligne par programmation.
+
+**Qu'est-ce qu'Aspose.Cells ?**  
+Aspose.Cells est une bibliothèque puissante permettant de gérer les fichiers Excel par programmation dans divers langages de programmation, dont Java.
+
+**Puis-je utiliser Aspose.Cells avec d’autres formats de feuille de calcul ?**  
+Oui, Aspose.Cells prend en charge plusieurs formats tels que XLSX, CSV et PDF, entre autres.
+
+**Comment gérer les exceptions lors de l'insertion ou de la suppression de lignes ?**  
+Enveloppez toujours vos opérations dans des blocs try-catch pour gérer les erreurs potentielles avec élégance.
+
+**Existe-t-il une limite au nombre de lignes pouvant être insérées ou supprimées ?**  
+Bien qu'Aspose.Cells prenne en charge de grands ensembles de données, les performances peuvent varier en fonction des ressources système et de la complexité du fichier Excel.
+
+**Puis-je automatiser ces processus pour plusieurs fichiers à la fois ?**  
+Oui, vous pouvez parcourir plusieurs fichiers dans votre application pour appliquer des opérations de ligne par programmation.
 
 ## Ressources
 - [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/java/)

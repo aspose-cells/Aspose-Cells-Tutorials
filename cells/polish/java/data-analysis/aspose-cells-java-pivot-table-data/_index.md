@@ -151,20 +151,20 @@ Poznaj więcej, zagłębiając się w dodatkowe funkcje i możliwości Aspose.Ce
 
 ## Sekcja FAQ
 
-1. **Jaka jest najnowsza wersja Aspose.Cells?**
-   - W chwili pisania tego tekstu najnowszą stabilną wersją jest wersja 25.3.
+**Jaka jest najnowsza wersja Aspose.Cells?**  
+W chwili pisania tego tekstu najnowszą stabilną wersją jest wersja 25.3.
 
-2. **Jak mogę wydajnie obsługiwać duże pliki Excela za pomocą Aspose.Cells?**
-   - Wykorzystaj możliwości przesyłania strumieniowego i zadbaj o efektywne zarządzanie pamięcią, aby płynnie przetwarzać duże pliki.
+**Jak mogę wydajnie obsługiwać duże pliki Excela za pomocą Aspose.Cells?**  
+Wykorzystaj możliwości przesyłania strumieniowego i zadbaj o efektywne zarządzanie pamięcią, aby płynnie przetwarzać duże pliki.
 
-3. **Czy mogę uzyskać dostęp do tabel przestawnych z wielu arkuszy kalkulacyjnych w jednym skoroszycie?**
-   - Tak, przejrzyj zbiór arkuszy i pobierz każdą tabelę przestawną w razie potrzeby.
+**Czy mogę uzyskać dostęp do tabel przestawnych z wielu arkuszy kalkulacyjnych w jednym skoroszycie?**  
+Tak, przejrzyj zbiór arkuszy i pobierz każdą tabelę przestawną w razie potrzeby.
 
-4. **Czy istnieje sposób na modyfikację danych w tabeli przestawnej za pomocą Aspose.Cells?**
-   - Mimo że możliwość bezpośredniej modyfikacji struktury tabeli przestawnej jest ograniczona, można aktualizować dane źródłowe, co będzie odzwierciedlać zmiany w tabeli przestawnej.
+**Czy istnieje sposób na modyfikację danych w tabeli przestawnej za pomocą Aspose.Cells?**  
+Mimo że możliwość bezpośredniej modyfikacji struktury tabeli przestawnej jest ograniczona, można aktualizować dane źródłowe, co będzie odzwierciedlać zmiany w tabeli przestawnej.
 
-5. **Jak rozwiązać problemy z licencjonowaniem Aspose.Cells dla Java?**
-   - Sprawdź, czy ścieżka do pliku licencji jest prawidłowa i czy jest on poprawnie skonfigurowany, tak jak pokazano w sekcji dotyczącej inicjalizacji.
+**Jak rozwiązać problemy z licencjonowaniem Aspose.Cells dla Java?**  
+Sprawdź, czy ścieżka do pliku licencji jest prawidłowa i czy jest on poprawnie skonfigurowany, tak jak pokazano w sekcji dotyczącej inicjalizacji.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/java/)

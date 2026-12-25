@@ -168,20 +168,20 @@ Siap menerapkan solusi ini dalam proyek Anda? Kunjungi [Aspose dokumentáció](h
 
 ## GYIK szekció
 
-1. **Apa yang terjadi jika saya tidak menetapkan lisensi untuk Aspose.Cells?**
-   - Tanpa lisensi yang valid, Aspose.Cells beroperasi dalam mode evaluasi dengan beberapa batasan pada fitur dan ukuran file.
+**Apa yang terjadi jika saya tidak menetapkan lisensi untuk Aspose.Cells?**  
+Tanpa lisensi yang valid, Aspose.Cells beroperasi dalam mode evaluasi dengan beberapa batasan pada fitur dan ukuran file.
 
-2. **Bisakah saya memperbarui lisensi saya setelah pembelian?**
-   - Ya, Anda dapat memperbarui atau memutakhirkan lisensi Anda melalui situs web Aspose untuk memperluas dukungan atau memutakhirkan versi.
+**Bisakah saya memperbarui lisensi saya setelah pembelian?**  
+Ya, Anda dapat memperbarui atau memutakhirkan lisensi Anda melalui situs web Aspose untuk memperluas dukungan atau memutakhirkan versi.
 
-3. **Di mana saya dapat menemukan dokumentasi terperinci untuk fitur-fitur lanjutan?**
-   - Panduan terperinci dan referensi API tersedia di [Aspose dokumentáció](https://reference.aspose.com/cells/java/).
+**Di mana saya dapat menemukan dokumentasi terperinci untuk fitur-fitur lanjutan?**  
+Panduan terperinci dan referensi API tersedia di [Aspose dokumentáció](https://reference.aspose.com/cells/java/).
 
-4. **Bagaimana jika aplikasi saya menampilkan kesalahan perizinan?**
-   - Periksa jalur berkas lisensi, pastikan versi Aspose.Cells Anda kompatibel dengan lisensi Anda, dan verifikasi bahwa Anda telah menerapkannya dengan benar.
+**Bagaimana jika aplikasi saya menampilkan kesalahan perizinan?**  
+Periksa jalur berkas lisensi, pastikan versi Aspose.Cells Anda kompatibel dengan lisensi Anda, dan verifikasi bahwa Anda telah menerapkannya dengan benar.
 
-5. **Hogyan kaphatok támogatást, ha problémákba ütközöm?**
-   - Látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9) untuk bantuan dari anggota masyarakat dan staf pendukung resmi.
+**Hogyan kaphatok támogatást, ha problémákba ütközöm?**  
+Látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9) untuk bantuan dari anggota masyarakat dan staf pendukung resmi.
 
 ## Erőforrás
 - **Dokumentáció**: Pelajari lebih lanjut fitur Aspose.Cells di [Aspose dokumentáció](https://reference.aspose.com/cells/java/).

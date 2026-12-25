@@ -111,16 +111,21 @@ Dalam tutorial ini, Anda telah mempelajari cara memuat dan memodifikasi modul VB
 Cobalah menerapkan solusi ini dalam skenario atau eksperimen dunia nyata dengan menambahkan logika tambahan untuk memanipulasi modul VBA berdasarkan persyaratan bisnis tertentu.
 
 ## GYIK szekció
-1. **Dapatkah saya menggunakan Aspose.Cells untuk .NET tanpa membeli lisensi?**
-   - Ya, Anda dapat memulai dengan uji coba gratis untuk menguji kemampuan penuh perpustakaan.
-2. **Bagaimana cara menangani kesalahan saat memuat file Excel?**
-   - Bungkus kode Anda dalam blok try-catch dan tangani pengecualian dengan tepat, seperti `FileLoadException`.
-3. **Apakah mungkin untuk memodifikasi hanya tipe modul VBA tertentu?**
-   - Ya, Anda dapat menambahkan pemeriksaan bersyarat ke modul target berdasarkan nama atau properti lainnya.
-4. **Apa yang terjadi jika string yang ditentukan tidak ditemukan dalam kode modul?**
-   - Kode tetap tidak berubah karena tidak ada penggantian yang dieksekusi tanpa kecocokan.
-5. **Bisakah saya mengubah referensi proyek VBA menggunakan Aspose.Cells?**
-   - Meskipun manipulasi referensi secara langsung tidak didukung, Anda dapat menyesuaikan kode modul secara terprogram untuk mengubah perilaku secara tidak langsung.
+
+**Dapatkah saya menggunakan Aspose.Cells untuk .NET tanpa membeli lisensi?**  
+Ya, Anda dapat memulai dengan uji coba gratis untuk menguji kemampuan penuh perpustakaan.
+
+**Bagaimana cara menangani kesalahan saat memuat file Excel?**  
+Bungkus kode Anda dalam blok try-catch dan tangani pengecualian dengan tepat, seperti `FileLoadException`.
+
+**Apakah mungkin untuk memodifikasi hanya tipe modul VBA tertentu?**  
+Ya, Anda dapat menambahkan pemeriksaan bersyarat ke modul target berdasarkan nama atau properti lainnya.
+
+**Apa yang terjadi jika string yang ditentukan tidak ditemukan dalam kode modul?**  
+Kode tetap tidak berubah karena tidak ada penggantian yang dieksekusi tanpa kecocokan.
+
+**Bisakah saya mengubah referensi proyek VBA menggunakan Aspose.Cells?**  
+Meskipun manipulasi referensi secara langsung tidak didukung, Anda dapat menyesuaikan kode modul secara terprogram untuk mengubah perilaku secara tidak langsung.
 
 ## Erőforrás
 - [Aspose.Cells .NET dokumentációhoz](https://reference.aspose.com/cells/net/)

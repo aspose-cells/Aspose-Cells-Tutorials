@@ -166,20 +166,20 @@ Valuta la possibilità di esplorare funzionalità aggiuntive, come la manipolazi
 
 ## Sezione FAQ
 
-1. **Come faccio a installare Aspose.Cells per Java?** 
-   Aggiungilo come dipendenza utilizzando Maven o Gradle includendo la versione specificata nel file di configurazione della build.
+**Come faccio a installare Aspose.Cells per Java?**  
+Aggiungilo come dipendenza utilizzando Maven o Gradle includendo la versione specificata nel file di configurazione della build.
 
-2. **Posso utilizzare Aspose.Cells senza acquistare una licenza?**
-   Sì, inizia con una prova gratuita, ma tieni presente i limiti della valutazione. Per usufruire di tutte le funzionalità, acquista una licenza o richiedine una temporanea.
+**Posso utilizzare Aspose.Cells senza acquistare una licenza?**  
+Sì, inizia con una prova gratuita, ma tieni presente i limiti della valutazione. Per usufruire di tutte le funzionalità, acquista una licenza o richiedine una temporanea.
 
-3. **Quali sono i problemi più comuni quando si manipolano le caselle di testo in Excel con Java?**
-   Tra i problemi più comuni rientrano riferimenti di percorso errati alle cartelle di lavoro e la dimenticanza di salvare le modifiche dopo aver modificato la cartella di lavoro.
+**Quali sono i problemi più comuni quando si manipolano le caselle di testo in Excel con Java?**  
+Tra i problemi più comuni rientrano riferimenti di percorso errati alle cartelle di lavoro e la dimenticanza di salvare le modifiche dopo aver modificato la cartella di lavoro.
 
-4. **Come posso gestire più fogli all'interno di un file Excel utilizzando Aspose.Cells?**
-   Utilizzo `Workbook.getWorksheets()` per accedere a tutti i fogli, quindi scorrerli secondo necessità.
+**Come posso gestire più fogli all'interno di un file Excel utilizzando Aspose.Cells?**  
+Utilizzo `Workbook.getWorksheets()` per accedere a tutti i fogli, quindi scorrerli secondo necessità.
 
-5. **È possibile creare nuove caselle di testo in Excel utilizzando Java?**
-   Sì, usa il `addTextBox` metodo su un foglio di lavoro per aggiungere nuovi controlli casella di testo a livello di programmazione.
+**È possibile creare nuove caselle di testo in Excel utilizzando Java?**  
+Sì, usa il `addTextBox` metodo su un foglio di lavoro per aggiungere nuovi controlli casella di testo a livello di programmazione.
 
 ## Risorse
 - **Documentazione**: Esplora guide dettagliate e 

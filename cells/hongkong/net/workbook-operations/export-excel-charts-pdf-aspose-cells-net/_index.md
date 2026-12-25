@@ -126,16 +126,20 @@ Console.WriteLine("ChartToPdf executed successfully.");
 
 ## 常見問題部分
 
-1. **如何取得 Aspose.Cells 的臨時授權？**
-   - 訪問 [臨時執照頁面](https://purchase.aspose.com/temporary-license/) 申請。
-2. **我可以一次匯出多個圖表嗎？**
-   - 是的，迭代 `Charts` 收集工作表中的內容並匯出每一個。
-3. **除了 PDF 之外，Aspose.Cells 還可以匯出哪些文件格式？**
-   - 它支援各種格式，包括 XPS、HTML、CSV 等。
-4. **如何處理大型 Excel 檔案而不會出現效能問題？**
-   - 透過分塊處理資料並採用高效的記憶體管理技術來優化資源使用。
-5. **有沒有辦法自訂 PDF 輸出？**
-   - Aspose.Cells 允許透過其文件中提供的附加配置選項自訂 PDF 設定。
+**如何取得 Aspose.Cells 的臨時授權？**  
+訪問 [臨時執照頁面](https://purchase.aspose.com/temporary-license/) 申請。
+
+**我可以一次匯出多個圖表嗎？**  
+是的，迭代 `Charts` 收集工作表中的內容並匯出每一個。
+
+**除了 PDF 之外，Aspose.Cells 還可以匯出哪些文件格式？**  
+它支援各種格式，包括 XPS、HTML、CSV 等。
+
+**如何處理大型 Excel 檔案而不會出現效能問題？**  
+透過分塊處理資料並採用高效的記憶體管理技術來優化資源使用。
+
+**有沒有辦法自訂 PDF 輸出？**  
+Aspose.Cells 允許透過其文件中提供的附加配置選項自訂 PDF 設定。
 
 ## 資源
 - [Aspose.Cells文檔](https://reference.aspose.com/cells/net/)

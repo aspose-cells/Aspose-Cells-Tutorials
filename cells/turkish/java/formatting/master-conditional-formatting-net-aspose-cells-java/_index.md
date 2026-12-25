@@ -185,17 +185,17 @@ Bu eğitimde, .NET çalışma kitaplarında koşullu biçimlendirmeyi otomatikle
 
 ## SSS Bölümü
 
-1. **Java için Aspose.Cells kullanmanın birincil avantajı nedir?**
-   - Java ortamlarında Excel görevlerinin otomatikleştirilmesi, üretkenliğin artırılması ve manuel hataların azaltılması.
+**Java için Aspose.Cells kullanmanın birincil avantajı nedir?**  
+Java ortamlarında Excel görevlerinin otomatikleştirilmesi, üretkenliğin artırılması ve manuel hataların azaltılması.
 
-2. **Maven veya Gradle kullanmıyorsam Aspose.Cells'i nasıl kurarım?**
-   - JAR dosyalarını doğrudan şu adresten indirin: [Aspose İndirmeleri](https://releases.aspose.com/cells/java/) ve bunları projenizin sınıf yoluna ekleyin.
+**Maven veya Gradle kullanmıyorsam Aspose.Cells'i nasıl kurarım?**  
+JAR dosyalarını doğrudan şu adresten indirin: [Aspose İndirmeleri](https://releases.aspose.com/cells/java/) ve bunları projenizin sınıf yoluna ekleyin.
 
-3. **Tek bir hücre aralığına birden fazla koşullu biçimlendirme kuralı uygulayabilir miyim?**
-   - Evet, Aspose.Cells belirtilen aralıklarda karmaşık kural yapılandırmalarına izin verir.
+**Tek bir hücre aralığına birden fazla koşullu biçimlendirme kuralı uygulayabilir miyim?**  
+Evet, Aspose.Cells belirtilen aralıklarda karmaşık kural yapılandırmalarına izin verir.
 
-4. **Koşul türünü BETWEEN'den GREATER_THAN'e nasıl değiştirebilirim?**
-   - Değiştir `addCondition` yöntem parametreleri:
-     ```java
-     fcs.addCondition(FormatConditionType.CELL_VALUE, OperatorType.GREATER, "100", null);
-     ```
+**Koşul türünü BETWEEN'den GREATER_THAN'e nasıl değiştirebilirim?**  
+Değiştir `addCondition` yöntem parametreleri:
+ ```java
+ fcs.addCondition(FormatConditionType.CELL_VALUE, OperatorType.GREATER, "100", null);
+ ```

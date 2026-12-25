@@ -226,16 +226,20 @@ Gotowy na głębsze zanurzenie? Spróbuj wdrożyć te rozwiązania w swoich proj
 
 ## Sekcja FAQ
 
-1. **Do czego służy Aspose.Cells .NET?**
-   - To potężna biblioteka umożliwiająca programowe zarządzanie plikami Excela, idealna do zadań związanych z manipulowaniem danymi.
-2. **Czy mogę formatować komórki w istniejącym skoroszycie za pomocą Aspose.Cells?**
-   - Tak, możesz stosować style do komórek w dowolnym załadowanym skoroszycie.
-3. **Jak obsługiwać duże zbiory danych za pomocą Aspose.Cells?**
-   - Stosuj najlepsze praktyki zarządzania pamięcią i eksportuj tylko niezbędne części danych.
-4. **Czy można eksportować określone wiersze lub kolumny za pomocą Aspose.Cells?**
-   - Oczywiście, możesz określić zakres podczas eksportowania tabel danych.
-5. **Jakie typowe problemy można napotkać podczas korzystania z Aspose.Cells?**
-   - Do typowych problemów zaliczają się nieprawidłowe ustawienia ścieżki i nieobsługiwane wyjątki spowodowane brakującymi zależnościami bibliotecznymi.
+**Do czego służy Aspose.Cells .NET?**  
+To potężna biblioteka umożliwiająca programowe zarządzanie plikami Excela, idealna do zadań związanych z manipulowaniem danymi.
+
+**Czy mogę formatować komórki w istniejącym skoroszycie za pomocą Aspose.Cells?**  
+Tak, możesz stosować style do komórek w dowolnym załadowanym skoroszycie.
+
+**Jak obsługiwać duże zbiory danych za pomocą Aspose.Cells?**  
+Stosuj najlepsze praktyki zarządzania pamięcią i eksportuj tylko niezbędne części danych.
+
+**Czy można eksportować określone wiersze lub kolumny za pomocą Aspose.Cells?**  
+Oczywiście, możesz określić zakres podczas eksportowania tabel danych.
+
+**Jakie typowe problemy można napotkać podczas korzystania z Aspose.Cells?**  
+Do typowych problemów zaliczają się nieprawidłowe ustawienia ścieżki i nieobsługiwane wyjątki spowodowane brakującymi zależnościami bibliotecznymi.
 
 ## Zasoby
 

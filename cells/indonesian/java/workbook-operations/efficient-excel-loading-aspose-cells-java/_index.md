@@ -129,16 +129,21 @@ Anda kini telah mempelajari cara memanfaatkan Aspose.Cells untuk Java guna memua
 Siap untuk memulai? Coba terapkan solusi ini di proyek Java Anda berikutnya!
 
 ## GYIK szekció
-1. **Apa itu Aspose.Cells untuk Java?**
-   - Aspose.Cells adalah pustaka hebat yang memungkinkan pengembang bekerja dengan berkas Excel secara terprogram, menawarkan kemampuan manipulasi data yang luas.
-2. **Ingyenesen használhatom az Aspose.Cells-t?**
-   - Ya, Anda dapat memulai dengan uji coba gratis dan meminta lisensi sementara untuk menjelajahi fitur-fiturnya tanpa batasan.
-3. **Bagaimana cara mengecualikan elemen tertentu seperti bagan saat memuat berkas Excel?**
-   - Használat `LoadDataFilterOptions` sehubungan dengan `setLoadDataFilterOptions` metode untuk menentukan bagian mana dari file Excel yang harus dimuat atau diabaikan.
-4. **Apa saja masalah umum saat menggunakan Aspose.Cells untuk Java?**
-   - Masalah umum meliputi versi pustaka yang salah, jalur yang salah dikonfigurasi, dan pengaturan lisensi yang tidak memadai. Pastikan lingkungan Anda telah disiapkan dengan benar dan lihat dokumentasi jika diperlukan.
-5. **Bagaimana saya dapat mengoptimalkan kinerja saat memproses file Excel berukuran besar?**
-   - Hilangkan elemen yang tidak perlu seperti bagan untuk mengurangi penggunaan memori, kelola sumber daya secara efisien, dan pertimbangkan untuk memecah tugas menjadi proses yang lebih kecil untuk penanganan yang lebih baik.
+
+**Apa itu Aspose.Cells untuk Java?**  
+Aspose.Cells adalah pustaka hebat yang memungkinkan pengembang bekerja dengan berkas Excel secara terprogram, menawarkan kemampuan manipulasi data yang luas.
+
+**Ingyenesen használhatom az Aspose.Cells-t?**  
+Ya, Anda dapat memulai dengan uji coba gratis dan meminta lisensi sementara untuk menjelajahi fitur-fiturnya tanpa batasan.
+
+**Bagaimana cara mengecualikan elemen tertentu seperti bagan saat memuat berkas Excel?**  
+Használat `LoadDataFilterOptions` sehubungan dengan `setLoadDataFilterOptions` metode untuk menentukan bagian mana dari file Excel yang harus dimuat atau diabaikan.
+
+**Apa saja masalah umum saat menggunakan Aspose.Cells untuk Java?**  
+Masalah umum meliputi versi pustaka yang salah, jalur yang salah dikonfigurasi, dan pengaturan lisensi yang tidak memadai. Pastikan lingkungan Anda telah disiapkan dengan benar dan lihat dokumentasi jika diperlukan.
+
+**Bagaimana saya dapat mengoptimalkan kinerja saat memproses file Excel berukuran besar?**  
+Hilangkan elemen yang tidak perlu seperti bagan untuk mengurangi penggunaan memori, kelola sumber daya secara efisien, dan pertimbangkan untuk memecah tugas menjadi proses yang lebih kecil untuk penanganan yang lebih baik.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

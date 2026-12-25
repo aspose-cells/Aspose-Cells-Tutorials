@@ -149,16 +149,21 @@ Siguiendo esta guía, ha aprendido a cargar e iterar libros de Excel con Aspose.
 ¿Listo para tomar el control de tus datos de Excel? Profundiza en Aspose.Cells explorando... [documentación oficial](https://reference.aspose.com/cells/java/).
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.Cells para Java?**  
-   Una potente biblioteca para gestionar archivos Excel mediante programación en aplicaciones Java.
-2. **¿Cómo instalo Aspose.Cells?**  
-   Utilice las dependencias de Maven o Gradle como se muestra arriba y asegúrese de tener la versión correcta.
-3. **¿Puedo utilizar Aspose.Cells sin una licencia?**  
-   Sí, pero con limitaciones. Considere solicitar una licencia temporal para desbloquear todas las funciones.
-4. **¿Cómo puedo iterar únicamente sobre celdas que no estén vacías?**  
-   Usar `getMaxDataRow` y `getMaxDataColumn` Métodos para limitar sus bucles.
-5. **¿Cuáles son las mejores prácticas de rendimiento?**  
-   La gestión eficiente de la memoria, el procesamiento por lotes y la iteración optimizada son claves.
+
+**¿Qué es Aspose.Cells para Java?**  
+Una potente biblioteca para gestionar archivos Excel mediante programación en aplicaciones Java.
+
+**¿Cómo instalo Aspose.Cells?**  
+Utilice las dependencias de Maven o Gradle como se muestra arriba y asegúrese de tener la versión correcta.
+
+**¿Puedo utilizar Aspose.Cells sin una licencia?**  
+Sí, pero con limitaciones. Considere solicitar una licencia temporal para desbloquear todas las funciones.
+
+**¿Cómo puedo iterar únicamente sobre celdas que no estén vacías?**  
+Usar `getMaxDataRow` y `getMaxDataColumn` Métodos para limitar sus bucles.
+
+**¿Cuáles son las mejores prácticas de rendimiento?**  
+La gestión eficiente de la memoria, el procesamiento por lotes y la iteración optimizada son claves.
 
 ## Recursos
 - **Documentación:** [Documentación de Java de Aspose.Cells](https://reference.aspose.com/cells/java/)

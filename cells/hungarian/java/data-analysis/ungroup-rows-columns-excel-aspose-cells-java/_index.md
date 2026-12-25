@@ -136,20 +136,20 @@ Az Aspose.Cells képességeinek további felfedezéséhez vagy a projektekbe int
 
 ## GYIK szekció
 
-1. **Használhatom az Aspose.Cells for Java-t más programozási nyelvekkel?**
-   - Míg ez az útmutató a Java nyelvre összpontosít, az Aspose többek között .NET, C++ és Python nyelvekhez is biztosít könyvtárakat.
+**Használhatom az Aspose.Cells for Java-t más programozási nyelvekkel?**  
+Míg ez az útmutató a Java nyelvre összpontosít, az Aspose többek között .NET, C++ és Python nyelvekhez is biztosít könyvtárakat.
 
-2. **Mit tegyek, ha a csoportosítás megszüntetése sikertelen?**
-   - Ellenőrizze a fájl elérési útját, és győződjön meg arról, hogy rendelkezik a fájlok olvasásához/írásához szükséges engedélyekkel.
+**Mit tegyek, ha a csoportosítás megszüntetése sikertelen?**  
+Ellenőrizze a fájl elérési útját, és győződjön meg arról, hogy rendelkezik a fájlok olvasásához/írásához szükséges engedélyekkel.
 
-3. **Hogyan kezeli hatékonyan az Aspose.Cells a nagy Excel fájlokat?**
-   - Használja a könyvtár által biztosított memóriahatékony módszereket az erőforrások jobb kezelése érdekében.
+**Hogyan kezeli hatékonyan az Aspose.Cells a nagy Excel fájlokat?**  
+Használja a könyvtár által biztosított memóriahatékony módszereket az erőforrások jobb kezelése érdekében.
 
-4. **Van-e korlátozás arra vonatkozóan, hogy egyszerre hány sort vagy oszlopot bonthatok szét?**
-   - Az API támogatja a csoportosítás felbontását a meghatározott tartományokon belül, de mindig tesztelje a teljesítményt az adott adathalmazzal.
+**Van-e korlátozás arra vonatkozóan, hogy egyszerre hány sort vagy oszlopot bonthatok szét?**  
+Az API támogatja a csoportosítás felbontását a meghatározott tartományokon belül, de mindig tesztelje a teljesítményt az adott adathalmazzal.
 
-5. **Milyen fejlett funkciói vannak az Aspose.Cells-nek a csoportosításon és a csoportosítás felbontásán túl?**
-   - Fedezze fel a funkciókat, mint például a képletszámítás, a diagramkészítés és a PDF-konvertálás a hivatalos dokumentációban.
+**Milyen fejlett funkciói vannak az Aspose.Cells-nek a csoportosításon és a csoportosítás felbontásán túl?**  
+Fedezze fel a funkciókat, mint például a képletszámítás, a diagramkészítés és a PDF-konvertálás a hivatalos dokumentációban.
 
 ## Erőforrás
 

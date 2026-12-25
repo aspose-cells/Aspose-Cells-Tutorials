@@ -172,20 +172,20 @@ Vous disposez désormais des outils nécessaires pour automatiser les manipulati
 
 ## Section FAQ
 
-1. **Comment installer Aspose.Cells ?**
-   - Utilisez les commandes .NET CLI ou Package Manager fournies ci-dessus.
+**Comment installer Aspose.Cells ?**  
+Utilisez les commandes .NET CLI ou Package Manager fournies ci-dessus.
 
-2. **Puis-je utiliser Aspose.Cells sans licence à des fins commerciales ?**
-   - Une licence temporaire est requise pour une utilisation commerciale au-delà de la période d'essai gratuite.
+**Puis-je utiliser Aspose.Cells sans licence à des fins commerciales ?**  
+Une licence temporaire est requise pour une utilisation commerciale au-delà de la période d'essai gratuite.
 
-3. **Quels sont les problèmes courants liés au chargement des classeurs ?**
-   - Assurez-vous que les chemins d'accès aux fichiers sont corrects et accessibles depuis l'environnement de votre application.
+**Quels sont les problèmes courants liés au chargement des classeurs ?**  
+Assurez-vous que les chemins d'accès aux fichiers sont corrects et accessibles depuis l'environnement de votre application.
 
-4. **Comment puis-je enregistrer les résultats de mise en forme conditionnelle sous forme d’images ?**
-   - Utilisez le `ConditionalFormattingIcon` classe pour extraire et enregistrer des ensembles d'icônes.
+**Comment puis-je enregistrer les résultats de mise en forme conditionnelle sous forme d’images ?**  
+Utilisez le `ConditionalFormattingIcon` classe pour extraire et enregistrer des ensembles d'icônes.
 
-5. **Où puis-je trouver des fonctionnalités plus avancées d'Aspose.Cells ?**
-   - Explorez le [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/) pour des guides détaillés et des exemples.
+**Où puis-je trouver des fonctionnalités plus avancées d'Aspose.Cells ?**  
+Explorez le [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/) pour des guides détaillés et des exemples.
 
 ## Ressources
 

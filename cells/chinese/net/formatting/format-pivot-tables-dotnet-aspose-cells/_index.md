@@ -130,20 +130,21 @@ workbook.Save(dataDir + "output.xls");
 准备好付诸实践了吗？快来尝试一下，看看它如何改变你的 Excel 应用程序！
 
 ## 常见问题解答部分（H2）
-1. **什么是 Aspose.Cells for .NET？**
-   - 允许在 .NET 应用程序中操作 Excel 文件的库，提供数据透视表格式化等功能。
 
-2. **如何开始免费试用 Aspose.Cells？**
-   - 访问 [免费试用页面](https://releases.aspose.com/cells/net/) 下载并开始尝试使用 Aspose.Cells。
+**什么是 Aspose.Cells for .NET？**  
+允许在 .NET 应用程序中操作 Excel 文件的库，提供数据透视表格式化等功能。
 
-3. **我可以使用 Aspose.Cells 格式化 Excel 中的其他元素吗？**
-   - 是的，您可以格式化工作表、单元格、图表等，从而对 Excel 文件进行广泛的控制。
+**如何开始免费试用 Aspose.Cells？**  
+访问 [免费试用页面](https://releases.aspose.com/cells/net/) 下载并开始尝试使用 Aspose.Cells。
 
-4. **格式化数据透视表时有哪些常见的陷阱？**
-   - 确保样式不与现有格式冲突；始终保存更改以保留格式。
+**我可以使用 Aspose.Cells 格式化 Excel 中的其他元素吗？**  
+是的，您可以格式化工作表、单元格、图表等，从而对 Excel 文件进行广泛的控制。
 
-5. **Aspose.Cells 是否与所有版本的 .NET 兼容？**
-   - Aspose.Cells 同时支持 .NET Framework 和 .NET Core，确保跨各种环境的兼容性。
+**格式化数据透视表时有哪些常见的陷阱？**  
+确保样式不与现有格式冲突；始终保存更改以保留格式。
+
+**Aspose.Cells 是否与所有版本的 .NET 兼容？**  
+Aspose.Cells 同时支持 .NET Framework 和 .NET Core，确保跨各种环境的兼容性。
 
 ## 资源
 - [Aspose.Cells for .NET文档](https://reference.aspose.com/cells/net/)

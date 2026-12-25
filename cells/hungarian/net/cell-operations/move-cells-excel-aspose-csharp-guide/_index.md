@@ -164,20 +164,20 @@ Fedezze fel az Aspose.Cells egyéb funkcióit, például a képletszámításoka
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells .NET-hez?**
-   - Hatékony könyvtár Excel-táblázatok programozott kezeléséhez.
-   
-2. **Használhatom az Aspose.Cells-t más programozási nyelvekkel?**
-   - Igen, több nyelvet is támogat, beleértve a Java-t és a Python-t.
+**Mi az Aspose.Cells .NET-hez?**  
+Hatékony könyvtár Excel-táblázatok programozott kezeléséhez.
 
-3. **Van-e költsége az Aspose.Cells használatának?**
-   - Ingyenes próbaverzió érhető el. A további használathoz licencet kell vásárolnia.
+**Használhatom az Aspose.Cells-t más programozási nyelvekkel?**  
+Igen, több nyelvet is támogat, beleértve a Java-t és a Python-t.
 
-4. **Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**
-   - Az optimális teljesítmény érdekében használja az Aspose.Cells által biztosított kötegelt feldolgozási módszereket.
+**Van-e költsége az Aspose.Cells használatának?**  
+Ingyenes próbaverzió érhető el. A további használathoz licencet kell vásárolnia.
 
-5. **Integrálható az Aspose.Cells felhőszolgáltatásokkal?**
-   - Igen, különféle felhőplatformokkal együtt használható a skálázhatóság és az akadálymentesítés javítása érdekében.
+**Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**  
+Az optimális teljesítmény érdekében használja az Aspose.Cells által biztosított kötegelt feldolgozási módszereket.
+
+**Integrálható az Aspose.Cells felhőszolgáltatásokkal?**  
+Igen, különféle felhőplatformokkal együtt használható a skálázhatóság és az akadálymentesítés javítása érdekében.
 
 ## Erőforrás
 

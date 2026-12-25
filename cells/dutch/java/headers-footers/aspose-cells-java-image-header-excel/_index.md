@@ -138,16 +138,21 @@ Je hebt geleerd hoe je afbeeldingskoppen toevoegt in Excel met Aspose.Cells voor
 Voor meer informatie en ondersteuning, bezoek [Aspose's documentatie](https://reference.aspose.com/cells/java/).
 
 ## FAQ-sectie
-1. **Kan ik andere afbeeldingformaten gebruiken?**
-   - Ja, formaten zoals JPEG, PNG en BMP worden ondersteund.
-2. **Hoe pas ik kopteksten toe op alle pagina's?**
-   - Verwijderen `setHFDiffFirst(true)` en globaal configureren.
-3. **Hoe zit het met online afbeeldingen?**
-   - Download de afbeelding voordat u deze gebruikt zoals hierboven weergegeven.
-4. **Grote bestanden efficiënt verwerken?**
-   - Ja, met de juiste geheugenbeheerpraktijken.
-5. **Nog meer voorbeelden van Aspose.Cells-functies?**
-   - Rekening [Officiële voorbeelden van Aspose](https://reference.aspose.com/cells/java/).
+
+**Kan ik andere afbeeldingformaten gebruiken?**  
+Ja, formaten zoals JPEG, PNG en BMP worden ondersteund.
+
+**Hoe pas ik kopteksten toe op alle pagina's?**  
+Verwijderen `setHFDiffFirst(true)` en globaal configureren.
+
+**Hoe zit het met online afbeeldingen?**  
+Download de afbeelding voordat u deze gebruikt zoals hierboven weergegeven.
+
+**Grote bestanden efficiënt verwerken?**  
+Ja, met de juiste geheugenbeheerpraktijken.
+
+**Nog meer voorbeelden van Aspose.Cells-functies?**  
+Rekening [Officiële voorbeelden van Aspose](https://reference.aspose.com/cells/java/).
 
 ## Bronnen
 - Documentatie: [Aspose.Cells voor Java-documentatie](https://reference.aspose.com/cells/java/)

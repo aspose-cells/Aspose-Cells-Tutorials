@@ -170,16 +170,21 @@ Teraz wiesz, jak dodawać kształty łuków z wypełnieniami gradientowymi w pro
 **Następne kroki:** Eksperymentuj, dodając różne kształty lub integrując pliki Excela z większymi projektami.
 
 ## Sekcja FAQ
-1. **Jak zacząć używać Aspose.Cells dla Java?**
-   - Zainstaluj bibliotekę za pomocą Maven/Gradle i w razie potrzeby zastosuj licencję.
-2. **Czy mogę dodać inne kształty oprócz łuków?**
-   - Tak, eksploruj `MsoDrawingType` dla różnych opcji.
-3. **Jakie są najlepsze praktyki zarządzania dużymi plikami programu Excel?**
-   - Wykorzystaj interfejsy API przesyłania strumieniowego do wydajnego przetwarzania danych.
-4. **W jaki sposób mogę jeszcze bardziej dostosować gradienty?**
-   - Eksperymentuj z różnymi stylami gradientu i odcieniami koloru.
-5. **Czy Aspose.Cells Java jest darmowy?**
-   - Dostępna jest wersja próbna, ale do korzystania z pełnej funkcjonalności może być wymagana licencja.
+
+**Jak zacząć używać Aspose.Cells dla Java?**  
+Zainstaluj bibliotekę za pomocą Maven/Gradle i w razie potrzeby zastosuj licencję.
+
+**Czy mogę dodać inne kształty oprócz łuków?**  
+Tak, eksploruj `MsoDrawingType` dla różnych opcji.
+
+**Jakie są najlepsze praktyki zarządzania dużymi plikami programu Excel?**  
+Wykorzystaj interfejsy API przesyłania strumieniowego do wydajnego przetwarzania danych.
+
+**W jaki sposób mogę jeszcze bardziej dostosować gradienty?**  
+Eksperymentuj z różnymi stylami gradientu i odcieniami koloru.
+
+**Czy Aspose.Cells Java jest darmowy?**  
+Dostępna jest wersja próbna, ale do korzystania z pełnej funkcjonalności może być wymagana licencja.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/cells/java/)

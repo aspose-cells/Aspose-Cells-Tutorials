@@ -176,16 +176,21 @@ Door deze handleiding te volgen, hebt u geleerd hoe u efficiënt alle kolommen k
 Ontdek in de volgende stappen de meer geavanceerde functies van Aspose.Cells of integreer deze technieken in grotere toepassingen om uw productiviteit te verbeteren.
 
 ## FAQ-sectie
-1. **Hoe ga ik aan de slag met Aspose.Cells?**
-   - Download de bibliotheek via NuGet en stel een basisproject in zoals beschreven in deze handleiding.
-2. **Kan ik kolommen ontgrendelen zonder andere instellingen te beïnvloeden?**
-   - Ja, door alleen de `IsLocked` eigenschap binnen de stijl van elke kolom.
-3. **Wat moet ik doen als mijn werkmap niet correct wordt opgeslagen nadat ik stijlen heb toegepast?**
-   - Zorg ervoor dat u de `Save` methode met de juiste parameters en opmaak.
-4. **Zijn er beperkingen aan het vergrendelen van kolommen in Aspose.Cells?**
-   - Vergrendelen heeft alleen invloed op gebruikersinteracties. Gegevens worden hierdoor niet op zichzelf versleuteld of beveiligd.
-5. **Hoe kan ik mijn werkbladen verder beveiligen?**
-   - Combineer kolomniveaubeveiliging met wachtwoordbeveiliging op bladniveau met behulp van de `Protect` methode.
+
+**Hoe ga ik aan de slag met Aspose.Cells?**  
+Download de bibliotheek via NuGet en stel een basisproject in zoals beschreven in deze handleiding.
+
+**Kan ik kolommen ontgrendelen zonder andere instellingen te beïnvloeden?**  
+Ja, door alleen de `IsLocked` eigenschap binnen de stijl van elke kolom.
+
+**Wat moet ik doen als mijn werkmap niet correct wordt opgeslagen nadat ik stijlen heb toegepast?**  
+Zorg ervoor dat u de `Save` methode met de juiste parameters en opmaak.
+
+**Zijn er beperkingen aan het vergrendelen van kolommen in Aspose.Cells?**  
+Vergrendelen heeft alleen invloed op gebruikersinteracties. Gegevens worden hierdoor niet op zichzelf versleuteld of beveiligd.
+
+**Hoe kan ik mijn werkbladen verder beveiligen?**  
+Combineer kolomniveaubeveiliging met wachtwoordbeveiliging op bladniveau met behulp van de `Protect` methode.
 
 ## Bronnen
 - [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/)

@@ -164,20 +164,20 @@ Gotowy do wdrożenia? Zacznij od skonfigurowania środowiska i zacznij dostosowy
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Cells dla Java?**
-   - To potężna biblioteka służąca do programowego tworzenia, modyfikowania i konwertowania plików Excel.
+**Czym jest Aspose.Cells dla Java?**  
+To potężna biblioteka służąca do programowego tworzenia, modyfikowania i konwertowania plików Excel.
 
-2. **Jak uzyskać licencję na Aspose.Cells?**
-   - Możesz nabyć bezpłatną wersję próbną lub kupić pełną licencję na stronie [Strona internetowa Aspose](https://purchase.aspose.com/buy).
+**Jak uzyskać licencję na Aspose.Cells?**  
+Możesz nabyć bezpłatną wersję próbną lub kupić pełną licencję na stronie [Strona internetowa Aspose](https://purchase.aspose.com/buy).
 
-3. **Czy mogę używać niestandardowych czcionek we wszystkich typach dokumentów Excela?**
-   - Tak, niestandardowe czcionki można stosować w różnych typach dokumentów, pod warunkiem że są one obsługiwane przez Aspose.Cells.
+**Czy mogę używać niestandardowych czcionek we wszystkich typach dokumentów Excela?**  
+Tak, niestandardowe czcionki można stosować w różnych typach dokumentów, pod warunkiem że są one obsługiwane przez Aspose.Cells.
 
-4. **Co zrobić, jeśli czcionka nie jest wyświetlana prawidłowo?**
-   - Sprawdź, czy ścieżka do pliku czcionki jest prawidłowa i czy jest dostępna dla Twojej aplikacji.
+**Co zrobić, jeśli czcionka nie jest wyświetlana prawidłowo?**  
+Sprawdź, czy ścieżka do pliku czcionki jest prawidłowa i czy jest dostępna dla Twojej aplikacji.
 
-5. **Czy istnieją ograniczenia co do liczby niestandardowych czcionek, których mogę używać?**
-   - Chociaż nie ma wyraźnego limitu, należy pamiętać o zasobach systemowych podczas korzystania z dużej liczby plików czcionek lub plików o dużych rozmiarach.
+**Czy istnieją ograniczenia co do liczby niestandardowych czcionek, których mogę używać?**  
+Chociaż nie ma wyraźnego limitu, należy pamiętać o zasobach systemowych podczas korzystania z dużej liczby plików czcionek lub plików o dużych rozmiarach.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/java/)

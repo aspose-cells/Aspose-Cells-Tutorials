@@ -130,16 +130,21 @@ Aspose.Cells for .NET을 사용하면 다양한 시나리오에서 XML 경로 �
 새로 배운 기술을 실제로 활용할 준비가 되셨나요? 다음 프로젝트에 이 솔루션을 구현해 보세요!
 
 ## FAQ 섹션
-1. **Aspose.Cells의 ListObject는 무엇인가요?**
-   - ListObject는 구조화된 데이터 컬렉션 역할을 하는 Excel 테이블이나 셀 범위를 나타냅니다.
-2. **여러 ListObjects에서 XML 경로를 한 번에 추출할 수 있나요?**
-   - 네, 워크시트의 모든 ListObjects를 반복하고 동일한 논리를 적용합니다.
-3. **Aspose.Cells는 무료로 사용할 수 있나요?**
-   - 테스트 목적으로 체험판을 사용할 수 있으며, 모든 기능을 사용하려면 라이선스를 구매해야 합니다.
-4. **많은 ListObjects가 포함된 대용량 Excel 파일을 효율적으로 처리하려면 어떻게 해야 하나요?**
-   - 필요한 워크시트만 로드하고 모든 객체를 반복하는 대신 특정 인덱스를 사용합니다.
-5. **Aspose.Cells를 사용한 더 많은 예는 어디에서 볼 수 있나요?**
-   - 방문하세요 [Aspose 문서](https://reference.aspose.com/cells/net/) 포괄적인 가이드와 코드 샘플을 확인하세요.
+
+**Aspose.Cells의 ListObject는 무엇인가요?**  
+ListObject는 구조화된 데이터 컬렉션 역할을 하는 Excel 테이블이나 셀 범위를 나타냅니다.
+
+**여러 ListObjects에서 XML 경로를 한 번에 추출할 수 있나요?**  
+네, 워크시트의 모든 ListObjects를 반복하고 동일한 논리를 적용합니다.
+
+**Aspose.Cells는 무료로 사용할 수 있나요?**  
+테스트 목적으로 체험판을 사용할 수 있으며, 모든 기능을 사용하려면 라이선스를 구매해야 합니다.
+
+**많은 ListObjects가 포함된 대용량 Excel 파일을 효율적으로 처리하려면 어떻게 해야 하나요?**  
+필요한 워크시트만 로드하고 모든 객체를 반복하는 대신 특정 인덱스를 사용합니다.
+
+**Aspose.Cells를 사용한 더 많은 예는 어디에서 볼 수 있나요?**  
+방문하세요 [Aspose 문서](https://reference.aspose.com/cells/net/) 포괄적인 가이드와 코드 샘플을 확인하세요.
 
 ## 자원
 - **선적 서류 비치**: [Aspose Cells .NET API 참조](https://reference.aspose.com/cells/net/)

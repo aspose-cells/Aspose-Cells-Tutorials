@@ -168,20 +168,20 @@ In dieser Anleitung haben Sie gelernt, wie Sie die Leistungsfähigkeit von Autof
 
 ## FAQ-Bereich
 
-1. **Was ist der primäre Anwendungsfall für Autofilter in Aspose.Cells?**  
-   Autofilter helfen bei der Verwaltung großer Excel-Datensätze, indem sie nicht relevante Zeilen basierend auf angegebenen Kriterien dynamisch ausblenden.
+**Was ist der primäre Anwendungsfall für Autofilter in Aspose.Cells?**  
+Autofilter helfen bei der Verwaltung großer Excel-Datensätze, indem sie nicht relevante Zeilen basierend auf angegebenen Kriterien dynamisch ausblenden.
 
-2. **Wie gehe ich mit Fehlern beim Anwenden von Filtern um?**  
-   Stellen Sie sicher, dass die richtigen Spaltenindizes verwendet werden und dass die Datentypen den Filterkriterien entsprechen, um Laufzeitausnahmen zu vermeiden.
+**Wie gehe ich mit Fehlern beim Anwenden von Filtern um?**  
+Stellen Sie sicher, dass die richtigen Spaltenindizes verwendet werden und dass die Datentypen den Filterkriterien entsprechen, um Laufzeitausnahmen zu vermeiden.
 
-3. **Kann der Autofilter gleichzeitig auf mehrere Spalten angewendet werden?**  
-   Ja, Sie können komplexe Filter über mehrere Spalten hinweg einrichten, indem Sie `addFilter` Methode mit entsprechenden Parametern.
+**Kann der Autofilter gleichzeitig auf mehrere Spalten angewendet werden?**  
+Ja, Sie können komplexe Filter über mehrere Spalten hinweg einrichten, indem Sie `addFilter` Methode mit entsprechenden Parametern.
 
-4. **Was ist, wenn ich eine benutzerdefinierte Filterlogik anwenden muss?**  
-   Aspose.Cells ermöglicht benutzerdefinierte Filterbedingungen durch erweiterte APIs und Skriptschnittstellen.
+**Was ist, wenn ich eine benutzerdefinierte Filterlogik anwenden muss?**  
+Aspose.Cells ermöglicht benutzerdefinierte Filterbedingungen durch erweiterte APIs und Skriptschnittstellen.
 
-5. **Wie stelle ich eine optimale Leistung beim Arbeiten mit großen Excel-Dateien sicher?**  
-   Verwenden Sie die Stapelverarbeitung, minimieren Sie die Speichernutzung, indem Sie Objekte umgehend schließen, und aktualisieren Sie Filter nur bei Bedarf selektiv.
+**Wie stelle ich eine optimale Leistung beim Arbeiten mit großen Excel-Dateien sicher?**  
+Verwenden Sie die Stapelverarbeitung, minimieren Sie die Speichernutzung, indem Sie Objekte umgehend schließen, und aktualisieren Sie Filter nur bei Bedarf selektiv.
 
 ## Ressourcen
 

@@ -145,16 +145,20 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách tải sổ l�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Cells dành cho .NET là gì?**
-   - Một thư viện mạnh mẽ để quản lý các tệp Excel theo chương trình.
-2. **Làm thế nào để loại trừ các phạm vi được đặt tên khi tải tệp Excel?**
-   - Sử dụng `LoadFilter` với `DefinedNames` đặt thành sai.
-3. **Tôi có thể sử dụng Aspose.Cells trong dự án thương mại không?**
-   - Có, nhưng bạn cần có giấy phép hợp lệ để sử dụng cho mục đích sản xuất.
-4. **Lợi ích của việc loại trừ tên đã xác định khỏi sổ làm việc là gì?**
-   - Giảm thiểu xung đột tiềm ẩn và đơn giản hóa tác vụ xử lý dữ liệu.
-5. **Làm thế nào để tối ưu hóa hiệu suất khi tải các tệp Excel lớn?**
-   - Sử dụng các tùy chọn tải cụ thể để giới hạn dữ liệu được tải và quản lý tài nguyên hiệu quả.
+**Aspose.Cells dành cho .NET là gì?**  
+Một thư viện mạnh mẽ để quản lý các tệp Excel theo chương trình.
+
+**Làm thế nào để loại trừ các phạm vi được đặt tên khi tải tệp Excel?**  
+Sử dụng `LoadFilter` với `DefinedNames` đặt thành sai.
+
+**Tôi có thể sử dụng Aspose.Cells trong dự án thương mại không?**  
+Có, nhưng bạn cần có giấy phép hợp lệ để sử dụng cho mục đích sản xuất.
+
+**Lợi ích của việc loại trừ tên đã xác định khỏi sổ làm việc là gì?**  
+Giảm thiểu xung đột tiềm ẩn và đơn giản hóa tác vụ xử lý dữ liệu.
+
+**Làm thế nào để tối ưu hóa hiệu suất khi tải các tệp Excel lớn?**  
+Sử dụng các tùy chọn tải cụ thể để giới hạn dữ liệu được tải và quản lý tài nguyên hiệu quả.
 
 ## Tài nguyên
 

@@ -140,20 +140,20 @@ Hãy cân nhắc khám phá thêm các tính năng của Aspose.Cells, chẳng h
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi phải xử lý lỗi như thế nào khi tải tệp Excel?**
-   - Đảm bảo đường dẫn tệp là chính xác và định dạng tệp được Aspose.Cells hỗ trợ.
+**Tôi phải xử lý lỗi như thế nào khi tải tệp Excel?**  
+Đảm bảo đường dẫn tệp là chính xác và định dạng tệp được Aspose.Cells hỗ trợ.
 
-2. **Tôi có thể sửa đổi bảng truy vấn bằng các nguồn dữ liệu khác ngoài truy vấn web không?**
-   - Có, miễn là chúng được công nhận là `TableDataSourceType.QueryTable`.
+**Tôi có thể sửa đổi bảng truy vấn bằng các nguồn dữ liệu khác ngoài truy vấn web không?**  
+Có, miễn là chúng được công nhận là `TableDataSourceType.QueryTable`.
 
-3. **Nếu bảng của tôi không có QueryTable DataSource thì sao?**
-   - Kiểm tra nguồn tệp Excel của bạn và chuyển đổi nó để sử dụng nguồn dựa trên truy vấn.
+**Nếu bảng của tôi không có QueryTable DataSource thì sao?**  
+Kiểm tra nguồn tệp Excel của bạn và chuyển đổi nó để sử dụng nguồn dựa trên truy vấn.
 
-4. **Làm thế nào để đảm bảo khả năng tương thích giữa các phiên bản khác nhau của Aspose.Cells?**
-   - Luôn luôn tham khảo [tài liệu chính thức](https://reference.aspose.com/cells/net/) để có các tính năng cụ thể cho từng phiên bản.
+**Làm thế nào để đảm bảo khả năng tương thích giữa các phiên bản khác nhau của Aspose.Cells?**  
+Luôn luôn tham khảo [tài liệu chính thức](https://reference.aspose.com/cells/net/) để có các tính năng cụ thể cho từng phiên bản.
 
-5. **Tôi có thể sử dụng Aspose.Cells cho .NET với các ngôn ngữ lập trình khác không?**
-   - Mặc dù hướng dẫn này tập trung vào C#, Aspose.Cells cũng cung cấp các thư viện cho Java, Python và các ngôn ngữ khác.
+**Tôi có thể sử dụng Aspose.Cells cho .NET với các ngôn ngữ lập trình khác không?**  
+Mặc dù hướng dẫn này tập trung vào C#, Aspose.Cells cũng cung cấp các thư viện cho Java, Python và các ngôn ngữ khác.
 
 ## Tài nguyên
 

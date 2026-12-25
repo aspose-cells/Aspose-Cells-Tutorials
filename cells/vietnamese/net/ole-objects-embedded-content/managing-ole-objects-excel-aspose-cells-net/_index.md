@@ -129,20 +129,20 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách quản lý hi
 
 ## Phần Câu hỏi thường gặp
 
-1. **Đối tượng OLE là gì?**
-   - Đối tượng OLE (Liên kết và Nhúng đối tượng) cho phép nhúng nội dung từ các ứng dụng như PowerPoint vào tài liệu Excel.
+**Đối tượng OLE là gì?**  
+Đối tượng OLE (Liên kết và Nhúng đối tượng) cho phép nhúng nội dung từ các ứng dụng như PowerPoint vào tài liệu Excel.
 
-2. **Làm thế nào để xử lý nhiều đối tượng OLE trong một bảng tính?**
-   - Lặp lại qua `ws.OleObjects` bộ sưu tập để quản lý từng mục nhúng riêng lẻ.
+**Làm thế nào để xử lý nhiều đối tượng OLE trong một bảng tính?**  
+Lặp lại qua `ws.OleObjects` bộ sưu tập để quản lý từng mục nhúng riêng lẻ.
 
-3. **Nếu GUID của tôi không đúng hoặc không được nhận dạng thì sao?**
-   - Đảm bảo rằng định dạng GUID của bạn tuân thủ các quy ước chuẩn và tương ứng với các mã định danh ứng dụng hợp lệ.
+**Nếu GUID của tôi không đúng hoặc không được nhận dạng thì sao?**  
+Đảm bảo rằng định dạng GUID của bạn tuân thủ các quy ước chuẩn và tương ứng với các mã định danh ứng dụng hợp lệ.
 
-4. **Tôi có thể sử dụng Aspose.Cells trong dự án thương mại không?**
-   - Có, sau khi mua giấy phép cần thiết từ [Mua Aspose](https://purchase.aspose.com/buy).
+**Tôi có thể sử dụng Aspose.Cells trong dự án thương mại không?**  
+Có, sau khi mua giấy phép cần thiết từ [Mua Aspose](https://purchase.aspose.com/buy).
 
-5. **Tôi có thể báo cáo sự cố hoặc tìm kiếm sự hỗ trợ như thế nào?**
-   - Ghé thăm [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9) để được hỗ trợ.
+**Tôi có thể báo cáo sự cố hoặc tìm kiếm sự hỗ trợ như thế nào?**  
+Ghé thăm [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9) để được hỗ trợ.
 
 ## Tài nguyên
 - **Tài liệu**: Hướng dẫn toàn diện và tài liệu tham khảo API có sẵn tại [Tài liệu Aspose](https://reference.aspose.com/cells/net/).

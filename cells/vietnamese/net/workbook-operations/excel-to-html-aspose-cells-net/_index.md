@@ -106,16 +106,21 @@ Bây giờ bạn đã thành thạo việc chuyển đổi các tệp Excel sang
 Sẵn sàng bắt đầu triển khai các kỹ thuật này vào dự án của bạn? Hãy thử và xem Aspose.Cells có thể biến đổi khả năng xử lý dữ liệu của bạn như thế nào!
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để xử lý các tệp Excel lớn bằng Aspose.Cells?**
-   - Sử dụng phương pháp phát trực tuyến do Aspose.Cells cung cấp để quản lý bộ nhớ hiệu quả.
-2. **Tôi có thể tùy chỉnh định dạng đầu ra HTML không?**
-   - Có, Aspose.Cells cung cấp nhiều cài đặt khác nhau để tinh chỉnh giao diện và cấu trúc đầu ra HTML của bạn.
-3. **Aspose.Cells có tương thích với tất cả các phiên bản .NET không?**
-   - Nó hỗ trợ nhiều loại khung .NET, đảm bảo khả năng tương thích trên nhiều môi trường khác nhau.
-4. **Điều gì xảy ra nếu tệp Excel của tôi có macro?**
-   - Aspose.Cells sẽ duy trì chức năng macro trong HTML ở một mức độ nào đó, nhưng khả năng tương tác đầy đủ có thể không được hỗ trợ.
-5. **Làm thế nào để khắc phục lỗi chuyển đổi?**
-   - Xem lại các thông báo lỗi và tham khảo [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9) để được hướng dẫn.
+
+**Làm thế nào để xử lý các tệp Excel lớn bằng Aspose.Cells?**  
+Sử dụng phương pháp phát trực tuyến do Aspose.Cells cung cấp để quản lý bộ nhớ hiệu quả.
+
+**Tôi có thể tùy chỉnh định dạng đầu ra HTML không?**  
+Có, Aspose.Cells cung cấp nhiều cài đặt khác nhau để tinh chỉnh giao diện và cấu trúc đầu ra HTML của bạn.
+
+**Aspose.Cells có tương thích với tất cả các phiên bản .NET không?**  
+Nó hỗ trợ nhiều loại khung .NET, đảm bảo khả năng tương thích trên nhiều môi trường khác nhau.
+
+**Điều gì xảy ra nếu tệp Excel của tôi có macro?**  
+Aspose.Cells sẽ duy trì chức năng macro trong HTML ở một mức độ nào đó, nhưng khả năng tương tác đầy đủ có thể không được hỗ trợ.
+
+**Làm thế nào để khắc phục lỗi chuyển đổi?**  
+Xem lại các thông báo lỗi và tham khảo [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9) để được hướng dẫn.
 
 ## Tài nguyên
 - **Tài liệu**: Khám phá hướng dẫn chi tiết tại [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/)

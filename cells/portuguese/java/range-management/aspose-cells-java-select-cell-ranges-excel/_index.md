@@ -122,16 +122,22 @@ Aderir às melhores práticas de gerenciamento de memória Java garante a opera�
 Neste tutorial, você aprendeu a usar o Aspose.Cells para Java para selecionar intervalos de células específicos em uma planilha do Excel. Seguindo esses passos, você pode automatizar tarefas de planilha e integrá-las a sistemas maiores de forma eficaz.
 Para explorar mais a fundo, tente manipular diferentes tipos de dados ou integrar sua solução a outros aplicativos. Se tiver dúvidas, explore os recursos fornecidos abaixo.
 ## Seção de perguntas frequentes
-1. **Como instalo o Aspose.Cells para Java no Eclipse?**
-   - Adicione a dependência Maven ao seu `pom.xml`, e o Eclipse cuidará do resto.
-2. **O que o `selectRange` método faz?**
-   - Ele seleciona um intervalo específico de células, permitindo operações ou formatação.
-3. **Posso usar o Aspose.Cells sem comprar uma licença?**
-   - Sim, mas com limitações. Considere obter uma licença temporária para recursos estendidos.
-4. **Como posso otimizar o desempenho ao trabalhar com arquivos grandes do Excel?**
-   - Carregue apenas planilhas necessárias e minimize as operações baseadas em intervalos.
-5. **Onde posso encontrar documentação mais detalhada sobre o Aspose.Cells?**
-   - Visite o [Documentação Java do Aspose.Cells](https://reference.aspose.com/cells/java/) para guias completos.
+
+**Como instalo o Aspose.Cells para Java no Eclipse?**  
+Adicione a dependência Maven ao seu `pom.xml`, e o Eclipse cuidará do resto.
+
+**O que o `selectRange` método faz?**  
+Ele seleciona um intervalo específico de células, permitindo operações ou formatação.
+
+**Posso usar o Aspose.Cells sem comprar uma licença?**  
+Sim, mas com limitações. Considere obter uma licença temporária para recursos estendidos.
+
+**Como posso otimizar o desempenho ao trabalhar com arquivos grandes do Excel?**  
+Carregue apenas planilhas necessárias e minimize as operações baseadas em intervalos.
+
+**Onde posso encontrar documentação mais detalhada sobre o Aspose.Cells?**  
+Visite o [Documentação Java do Aspose.Cells](https://reference.aspose.com/cells/java/) para guias completos.
+
 ## Recursos
 - **Documentação:** [Referência Java Aspose.Cells](https://reference.aspose.com/cells/java/)
 - **Download:** [Últimos lançamentos](https://releases.aspose.com/cells/java/)

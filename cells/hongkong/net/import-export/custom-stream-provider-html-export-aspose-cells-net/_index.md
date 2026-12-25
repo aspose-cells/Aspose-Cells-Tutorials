@@ -171,16 +171,20 @@ public class HtmlExportWithCustomStreamProvider
 
 ## 常見問題部分
 
-1. **什麼是自訂流程提供者？**
-   - 在資料匯出過程中管理文件流的元件，允許自訂路徑和生命週期管理。
-2. **如何設定 Aspose.Cells for .NET？**
-   - 透過 NuGet 套件管理器或 .NET CLI 安裝，然後使用必要的授權來設定您的專案。
-3. **我可以使用 Aspose.Cells 匯出 HTML 以外的格式嗎？**
-   - 是的，它支援多種格式，如 PDF 和 CSV。
-4. **使用自訂流提供者時有哪些常見問題？**
-   - 錯誤例如 `DirectoryNotFoundException` 或者如果路徑設定不正確，則可能會發生檔案存取異常。
-5. **在哪裡可以找到更多關於 Aspose.Cells .NET 的資源？**
-   - 檢查 [官方文檔](https://reference.aspose.com/cells/net/) 以及提供全面指南和社區援助的支援論壇。
+**什麼是自訂流程提供者？**  
+在資料匯出過程中管理文件流的元件，允許自訂路徑和生命週期管理。
+
+**如何設定 Aspose.Cells for .NET？**  
+透過 NuGet 套件管理器或 .NET CLI 安裝，然後使用必要的授權來設定您的專案。
+
+**我可以使用 Aspose.Cells 匯出 HTML 以外的格式嗎？**  
+是的，它支援多種格式，如 PDF 和 CSV。
+
+**使用自訂流提供者時有哪些常見問題？**  
+錯誤例如 `DirectoryNotFoundException` 或者如果路徑設定不正確，則可能會發生檔案存取異常。
+
+**在哪裡可以找到更多關於 Aspose.Cells .NET 的資源？**  
+檢查 [官方文檔](https://reference.aspose.com/cells/net/) 以及提供全面指南和社區援助的支援論壇。
 
 ## 資源
 

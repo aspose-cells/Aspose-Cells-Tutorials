@@ -158,28 +158,23 @@ Aby lepiej poznać możliwości pakietu Aspose.Cells, zapoznaj się z jego obsze
 
 ## Sekcja FAQ
 
-1. **Jak usunąć wiele wierszy jednocześnie?**
-   
-   Użyj `DeleteRows` metoda, określająca indeks początkowy i liczbę wierszy do usunięcia:
-   ```csharp
+**Jak usunąć wiele wierszy jednocześnie?**  
+Użyj `DeleteRows` metoda, określająca indeks początkowy i liczbę wierszy do usunięcia:
+```csharp
    worksheet.Cells.DeleteRows(2, 3); // Usuwa 3 wiersze, zaczynając od indeksu wiersza 2
    ```
 
-2. **Czy Aspose.Cells może wydajnie obsługiwać duże pliki Excela?**
-   
-   Tak, jest on zaprojektowany z myślą o wydajności przy wykorzystaniu efektywnych technik zarządzania pamięcią.
+**Czy Aspose.Cells może wydajnie obsługiwać duże pliki Excela?**  
+Tak, jest on zaprojektowany z myślą o wydajności przy wykorzystaniu efektywnych technik zarządzania pamięcią.
 
-3. **Jakie są opcje licencjonowania Aspose.Cells?**
-   
-   Możesz zacząć od bezpłatnego okresu próbnego i zakupić licencje odpowiadające Twoim potrzebom.
+**Jakie są opcje licencjonowania Aspose.Cells?**  
+Możesz zacząć od bezpłatnego okresu próbnego i zakupić licencje odpowiadające Twoim potrzebom.
 
-4. **Czy mogę liczyć na pomoc, jeśli wystąpią jakieś problemy?**
-   
-   Ten [Forum Aspose](https://forum.aspose.com/c/cells/9) jest doskonałym źródłem wsparcia i pomocy społecznej.
+**Czy mogę liczyć na pomoc, jeśli wystąpią jakieś problemy?**  
+Ten [Forum Aspose](https://forum.aspose.com/c/cells/9) jest doskonałym źródłem wsparcia i pomocy społecznej.
 
-5. **Jak sformatować komórki po usunięciu wierszy?**
-   
-   Użyj `Cells` właściwość umożliwiająca dostęp do komórek arkusza kalkulacyjnego i nadawanie im stylów według potrzeb.
+**Jak sformatować komórki po usunięciu wierszy?**  
+Użyj `Cells` właściwość umożliwiająca dostęp do komórek arkusza kalkulacyjnego i nadawanie im stylów według potrzeb.
 
 ## Zasoby
 

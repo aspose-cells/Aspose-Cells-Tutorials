@@ -140,20 +140,21 @@ In deze handleiding hebt u geleerd hoe u Aspose.Cells voor .NET kunt gebruiken o
 Probeer deze oplossing vandaag nog in uw projecten te implementeren!
 
 ## FAQ-sectie
-1. **Wat is een XLSB-bestand?**
-   - Een XLSB-bestand (Excel Binary Workbook) is een binaire versie van de traditionele .xls- of .xlsx-indelingen, geoptimaliseerd voor prestaties.
 
-2. **Kan Aspose.Cells andere Excel-bestandstypen verwerken?**
-   - Ja, het ondersteunt verschillende Excel-formaten, waaronder .xls, .xlsx en .xlsm.
+**Wat is een XLSB-bestand?**  
+Een XLSB-bestand (Excel Binary Workbook) is een binaire versie van de traditionele .xls- of .xlsx-indelingen, geoptimaliseerd voor prestaties.
 
-3. **Hoe los ik verbindingsproblemen met XLSB-bestanden op?**
-   - Controleer of de verbindingsreeksen van uw database correct zijn en zorg dat alle benodigde drivers zijn geïnstalleerd.
+**Kan Aspose.Cells andere Excel-bestandstypen verwerken?**  
+Ja, het ondersteunt verschillende Excel-formaten, waaronder .xls, .xlsx en .xlsm.
 
-4. **Wat moet ik doen als mijn wijzigingen niet goed worden opgeslagen?**
-   - Controleer de schrijfrechten voor de uitvoermap en valideer de bestandspaden.
+**Hoe los ik verbindingsproblemen met XLSB-bestanden op?**  
+Controleer of de verbindingsreeksen van uw database correct zijn en zorg dat alle benodigde drivers zijn geïnstalleerd.
 
-5. **Is er ondersteuning voor het tegelijk wijzigen van meerdere verbindingen?**
-   - Ja, je kunt itereren over `wb.DataConnections` om meerdere invoeren in een lus te wijzigen.
+**Wat moet ik doen als mijn wijzigingen niet goed worden opgeslagen?**  
+Controleer de schrijfrechten voor de uitvoermap en valideer de bestandspaden.
+
+**Is er ondersteuning voor het tegelijk wijzigen van meerdere verbindingen?**  
+Ja, je kunt itereren over `wb.DataConnections` om meerdere invoeren in een lus te wijzigen.
 
 ## Bronnen
 - [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/)

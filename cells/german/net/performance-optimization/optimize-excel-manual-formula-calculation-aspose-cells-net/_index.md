@@ -128,16 +128,21 @@ Indem Sie den Formelberechnungsmodus Ihrer Excel-Arbeitsmappe mit Aspose.Cells f
 **Nächste Schritte**: Experimentieren Sie mit verschiedenen Arbeitsmappen und erkunden Sie zusätzliche Funktionen von Aspose.Cells, um Ihre Excel-Automatisierungsprojekte weiter zu optimieren.
 
 ## FAQ-Bereich
-1. **Was ist Aspose.Cells für .NET?**
-   - Es handelt sich um eine robuste Bibliothek, die es Entwicklern ermöglicht, Excel-Dateien programmgesteuert zu erstellen, zu bearbeiten und zu konvertieren, ohne dass Microsoft Office installiert sein muss.
-2. **Wie verbessert die Einstellung der manuellen Berechnung die Leistung?**
-   - Durch die Verhinderung automatischer Neuberechnungen bei jeder Änderung wird die Verarbeitungszeit verkürzt und die Effizienz gesteigert.
-3. **Kann ich bei Bedarf wieder zur automatischen Berechnung wechseln?**
-   - Ja, Sie können die `CalculationMode` Eigentum zurück zu `Automatic`.
-4. **Ist die Nutzung von Aspose.Cells kostenlos?**
-   - Zu Testzwecken steht eine Testversion zur Verfügung. Für den vollen Funktionsumfang ist der Erwerb einer Lizenz erforderlich.
-5. **Wo finde ich weitere Ressourcen zur Verwendung von Aspose.Cells für .NET?**
-   - Besuchen Sie die [Aspose-Dokumentation](https://reference.aspose.com/cells/net/) und erkunden Sie die anderen in diesem Handbuch bereitgestellten Links für zusätzliche Unterstützung und Downloads.
+
+**Was ist Aspose.Cells für .NET?**  
+Es handelt sich um eine robuste Bibliothek, die es Entwicklern ermöglicht, Excel-Dateien programmgesteuert zu erstellen, zu bearbeiten und zu konvertieren, ohne dass Microsoft Office installiert sein muss.
+
+**Wie verbessert die Einstellung der manuellen Berechnung die Leistung?**  
+Durch die Verhinderung automatischer Neuberechnungen bei jeder Änderung wird die Verarbeitungszeit verkürzt und die Effizienz gesteigert.
+
+**Kann ich bei Bedarf wieder zur automatischen Berechnung wechseln?**  
+Ja, Sie können die `CalculationMode` Eigentum zurück zu `Automatic`.
+
+**Ist die Nutzung von Aspose.Cells kostenlos?**  
+Zu Testzwecken steht eine Testversion zur Verfügung. Für den vollen Funktionsumfang ist der Erwerb einer Lizenz erforderlich.
+
+**Wo finde ich weitere Ressourcen zur Verwendung von Aspose.Cells für .NET?**  
+Besuchen Sie die [Aspose-Dokumentation](https://reference.aspose.com/cells/net/) und erkunden Sie die anderen in diesem Handbuch bereitgestellten Links für zusätzliche Unterstützung und Downloads.
 
 ## Ressourcen
 - [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/)

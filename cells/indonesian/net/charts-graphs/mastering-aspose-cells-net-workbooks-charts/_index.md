@@ -199,17 +199,17 @@ Sebagai langkah berikutnya, pertimbangkan untuk menjelajahi jenis bagan yang leb
 
 ## GYIK szekció
 
-1. **Hogyan telepíthetem az Aspose.Cells for .NET-et?**
-   - Gunakan Pengelola Paket NuGet: `Install-Package Aspose.Cells`.
+**Hogyan telepíthetem az Aspose.Cells for .NET-et?**  
+Gunakan Pengelola Paket NuGet: `Install-Package Aspose.Cells`.
 
-2. **Használhatom az Aspose.Cells-t licenc nélkül?**
-   - Ya, tetapi dengan batasan seperti tanda air evaluasi.
+**Használhatom az Aspose.Cells-t licenc nélkül?**  
+Ya, tetapi dengan batasan seperti tanda air evaluasi.
 
-3. **Jenis bagan apa yang dapat dibuat menggunakan Aspose.Cells?**
-   - Berbagai jenis bagan termasuk garis, batang, pai, sebar, dan banyak lagi.
+**Jenis bagan apa yang dapat dibuat menggunakan Aspose.Cells?**  
+Berbagai jenis bagan termasuk garis, batang, pai, sebar, dan banyak lagi.
 
-4. **Bagaimana cara mengelola kumpulan data besar secara efisien di Aspose.Cells?**
-   - Muat hanya rentang data yang diperlukan dan gunakan praktik manajemen memori yang efisien.
+**Bagaimana cara mengelola kumpulan data besar secara efisien di Aspose.Cells?**  
+Muat hanya rentang data yang diperlukan dan gunakan praktik manajemen memori yang efisien.
 
-5. **Di mana saya dapat menemukan sumber daya tambahan untuk mempelajari Aspose.Cells?**
-   - Látogassa meg a [hivatalos dokumentáció](https://reference.aspose.com/cells/net/).
+**Di mana saya dapat menemukan sumber daya tambahan untuk mempelajari Aspose.Cells?**  
+Látogassa meg a [hivatalos dokumentáció](https://reference.aspose.com/cells/net/).

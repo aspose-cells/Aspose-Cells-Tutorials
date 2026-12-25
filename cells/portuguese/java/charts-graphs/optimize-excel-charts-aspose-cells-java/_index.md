@@ -183,20 +183,20 @@ Neste tutorial, você aprendeu a usar o Aspose.Cells para Java para aprimorar gr
 
 ## Seção de perguntas frequentes (H2)
 
-1. **Como instalo o Aspose.Cells para Java?** 
-   Siga as instruções do Maven ou Gradle fornecidas na seção de configuração para adicioná-lo como uma dependência.
+**Como instalo o Aspose.Cells para Java?**  
+Siga as instruções do Maven ou Gradle fornecidas na seção de configuração para adicioná-lo como uma dependência.
 
-2. **Posso usar o Aspose.Cells sem comprar uma licença imediatamente?**
-   Sim, você pode baixar uma versão de avaliação gratuita e obter uma licença temporária no site da Aspose.
+**Posso usar o Aspose.Cells sem comprar uma licença imediatamente?**  
+Sim, você pode baixar uma versão de avaliação gratuita e obter uma licença temporária no site da Aspose.
 
-3. **Quais são alguns problemas comuns ao definir títulos de gráficos?**
-   Certifique-se de que seu intervalo de dados esteja especificado corretamente e que o objeto do gráfico esteja instanciado corretamente.
+**Quais são alguns problemas comuns ao definir títulos de gráficos?**  
+Certifique-se de que seu intervalo de dados esteja especificado corretamente e que o objeto do gráfico esteja instanciado corretamente.
 
-4. **Como posso personalizar os títulos dos eixos nos meus gráficos?**
-   Usar `getCategoryAxis()` e `getValueAxis()` métodos para acessar e definir títulos para ambos os eixos.
+**Como posso personalizar os títulos dos eixos nos meus gráficos?**  
+Usar `getCategoryAxis()` e `getValueAxis()` métodos para acessar e definir títulos para ambos os eixos.
 
-5. **É possível alterar as cores das séries dinamicamente com base nas condições?**
-   Sim, você pode usar lógica condicional no seu código Java para definir cores de séries programaticamente.
+**É possível alterar as cores das séries dinamicamente com base nas condições?**  
+Sim, você pode usar lógica condicional no seu código Java para definir cores de séries programaticamente.
 
 ## Recursos
 - **Documentação**: [API Java Aspose.Cells](https://reference.aspose.com/cells/java/)

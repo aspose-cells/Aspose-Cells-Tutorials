@@ -127,20 +127,20 @@ Bạn đã sẵn sàng dùng thử chưa? Hãy bắt đầu bằng cách tích h
 
 ## Phần Câu hỏi thường gặp
 
-1. **Trường hợp sử dụng chính của Aspose.Cells là gì?**
-   - Chuyển đổi các tập tin Excel sang nhiều định dạng khác nhau, bao gồm cả PDF.
-   
-2. **Tôi có thể chuyển đổi nhiều trang tính trong một bảng tính thành các tệp PDF riêng biệt không?**
-   - Có, bằng cách lặp lại từng trang tính và lưu chúng riêng lẻ.
+**Trường hợp sử dụng chính của Aspose.Cells là gì?**  
+Chuyển đổi các tập tin Excel sang nhiều định dạng khác nhau, bao gồm cả PDF.
 
-3. **Có thể tùy chỉnh đầu ra PDF (ví dụ: thêm hình mờ) không?**
-   - Aspose.Cells cung cấp các tùy chọn tùy chỉnh như thiết lập thuộc tính trang trước khi chuyển đổi.
+**Tôi có thể chuyển đổi nhiều trang tính trong một bảng tính thành các tệp PDF riêng biệt không?**  
+Có, bằng cách lặp lại từng trang tính và lưu chúng riêng lẻ.
 
-4. **Aspose.Cells xử lý các tệp Excel lớn như thế nào?**
-   - Nó quản lý hiệu quả việc sử dụng bộ nhớ, nhưng hiệu suất có thể được tối ưu hóa bằng cách đơn giản hóa các tài liệu Excel của bạn khi có thể.
+**Có thể tùy chỉnh đầu ra PDF (ví dụ: thêm hình mờ) không?**  
+Aspose.Cells cung cấp các tùy chọn tùy chỉnh như thiết lập thuộc tính trang trước khi chuyển đổi.
 
-5. **Những hạn chế khi sử dụng bản dùng thử miễn phí là gì?**
-   - Phiên bản dùng thử có thể có những hạn chế về kích thước tệp hoặc tính năng chuyển đổi; hãy cân nhắc việc mua giấy phép tạm thời để sử dụng đầy đủ chức năng trong quá trình thử nghiệm.
+**Aspose.Cells xử lý các tệp Excel lớn như thế nào?**  
+Nó quản lý hiệu quả việc sử dụng bộ nhớ, nhưng hiệu suất có thể được tối ưu hóa bằng cách đơn giản hóa các tài liệu Excel của bạn khi có thể.
+
+**Những hạn chế khi sử dụng bản dùng thử miễn phí là gì?**  
+Phiên bản dùng thử có thể có những hạn chế về kích thước tệp hoặc tính năng chuyển đổi; hãy cân nhắc việc mua giấy phép tạm thời để sử dụng đầy đủ chức năng trong quá trình thử nghiệm.
 
 ## Tài nguyên
 

@@ -207,11 +207,12 @@ Trong suốt hướng dẫn này, chúng tôi đã khám phá cách Java có th�
 **Kêu gọi hành động:** Hãy thử áp dụng các giải pháp này vào dự án của bạn ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để đảm bảo khả năng tương thích giữa Java và .NET khi sử dụng Aspose.Cells?**
-   - Đảm bảo bạn đã thiết lập đúng cả hai môi trường, tập trung vào các phụ thuộc và phiên bản thư viện.
 
-2. **Một số vấn đề phổ biến khi tạo thư mục trong Java là gì?**
-   - Kiểm tra lỗi cấp phép và xác minh tính chính xác của đường dẫn để tránh trường hợp ngoại lệ.
+**Làm thế nào để đảm bảo khả năng tương thích giữa Java và .NET khi sử dụng Aspose.Cells?**  
+Đảm bảo bạn đã thiết lập đúng cả hai môi trường, tập trung vào các phụ thuộc và phiên bản thư viện.
 
-3. **Tôi có thể tùy chỉnh kiểu dấu gạch ngang ngoài các tùy chọn được xác định trước trong Aspose.Cells không?**
-   - Mặc dù có các kiểu chuẩn như nét liền hoặc nét đứt, việc tùy chỉnh có thể yêu cầu logic bổ sung bên ngoài các phương thức tích hợp sẵn.
+**Một số vấn đề phổ biến khi tạo thư mục trong Java là gì?**  
+Kiểm tra lỗi cấp phép và xác minh tính chính xác của đường dẫn để tránh trường hợp ngoại lệ.
+
+**Tôi có thể tùy chỉnh kiểu dấu gạch ngang ngoài các tùy chọn được xác định trước trong Aspose.Cells không?**  
+Mặc dù có các kiểu chuẩn như nét liền hoặc nét đứt, việc tùy chỉnh có thể yêu cầu logic bổ sung bên ngoài các phương thức tích hợp sẵn.

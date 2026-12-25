@@ -153,20 +153,20 @@ Als u nog meer wilt ontdekken wat Aspose.Cells te bieden heeft, kunt u de uitgeb
 
 ## FAQ-sectie
 
-1. **Hoe zorg ik voor compatibiliteit tussen Java- en .NET-projecten?**
-   - Gebruik platformonafhankelijke bibliotheken zoals Aspose.Cells voor .NET die integratie in verschillende omgevingen ondersteunen.
-   
-2. **Kan ik complexe gegevenstypen exporteren naar Excel?**
-   - Ja, Aspose.Cells ondersteunt verschillende gegevenstypen en complexe structuren.
+**Hoe zorg ik voor compatibiliteit tussen Java- en .NET-projecten?**  
+Gebruik platformonafhankelijke bibliotheken zoals Aspose.Cells voor .NET die integratie in verschillende omgevingen ondersteunen.
 
-3. **Wat als mijn DataTable meer dan 1000 rijen heeft?**
-   - Overweeg batchverwerking te gebruiken om grote datasets effectief te beheren.
+**Kan ik complexe gegevenstypen exporteren naar Excel?**  
+Ja, Aspose.Cells ondersteunt verschillende gegevenstypen en complexe structuren.
 
-4. **Is er een manier om het Excel-uitvoerformaat aan te passen?**
-   - Absoluut! Je kunt cellen stylen, formules toevoegen en grafieken maken in Aspose.Cells.
+**Wat als mijn DataTable meer dan 1000 rijen heeft?**  
+Overweeg batchverwerking te gebruiken om grote datasets effectief te beheren.
 
-5. **Hoe ga ik om met uitzonderingen tijdens het exporteren van gegevens?**
-   - Implementeer try-catch-blokken in uw code om fouten op een elegante manier te beheren.
+**Is er een manier om het Excel-uitvoerformaat aan te passen?**  
+Absoluut! Je kunt cellen stylen, formules toevoegen en grafieken maken in Aspose.Cells.
+
+**Hoe ga ik om met uitzonderingen tijdens het exporteren van gegevens?**  
+Implementeer try-catch-blokken in uw code om fouten op een elegante manier te beheren.
 
 ## Bronnen
 

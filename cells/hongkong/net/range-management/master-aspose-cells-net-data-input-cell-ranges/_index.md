@@ -103,16 +103,21 @@ Aspose.Cells for .NET 可以應用在各種實際場景：
 準備好嘗試了嗎？立即實施這些技術，並體驗 Aspose.Cells .NET 的自動化威力！
 
 ## 常見問題部分
-1. **什麼是 Aspose.Cells？**
-   - 用於 .NET 應用程式中電子表格操作的強大庫。
-2. **我可以在不購買許可證的情況下使用 Aspose.Cells 嗎？**
-   - 是的，先免費試用一下，探索其功能。
-3. **如何有效率地處理大型 Excel 文件？**
-   - 優化記憶體使用並考慮非同步處理以獲得更好的效能。
-4. **Aspose.Cells 在商業上有哪些常見用途？**
-   - 自動產生報告、管理財務數據、簡化庫存追蹤。
-5. **如果我遇到 Aspose.Cells 問題，可以獲得支援嗎？**
-   - 是的，請訪問 [Aspose 論壇](https://forum.aspose.com/c/cells/9) 尋求社區支援或直接聯繫他們的客戶服務。
+
+**什麼是 Aspose.Cells？**  
+用於 .NET 應用程式中電子表格操作的強大庫。
+
+**我可以在不購買許可證的情況下使用 Aspose.Cells 嗎？**  
+是的，先免費試用一下，探索其功能。
+
+**如何有效率地處理大型 Excel 文件？**  
+優化記憶體使用並考慮非同步處理以獲得更好的效能。
+
+**Aspose.Cells 在商業上有哪些常見用途？**  
+自動產生報告、管理財務數據、簡化庫存追蹤。
+
+**如果我遇到 Aspose.Cells 問題，可以獲得支援嗎？**  
+是的，請訪問 [Aspose 論壇](https://forum.aspose.com/c/cells/9) 尋求社區支援或直接聯繫他們的客戶服務。
 
 ## 資源
 - 文件: [Aspose Cells .NET 參考](https://reference.aspose.com/cells/net/)

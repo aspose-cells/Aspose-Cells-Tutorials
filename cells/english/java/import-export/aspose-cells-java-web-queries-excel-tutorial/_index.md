@@ -152,20 +152,20 @@ Ready to dive deeper? Implement this solution in your next project!
 
 ## FAQ Section
 
-1. **What is Aspose.Cells for Java used for?**
-   - It's a library for manipulating Excel files programmatically, ideal for data processing and automation.
+**What is Aspose.Cells for Java used for?**  
+It's a library for manipulating Excel files programmatically, ideal for data processing and automation.
 
-2. **How do I handle multiple external connections?**
-   - Iterate through the `getDataConnections()` array to manage each connection individually.
+**How do I handle multiple external connections?**  
+Iterate through the `getDataConnections()` array to manage each connection individually.
 
-3. **Can I access non-web query connections?**
-   - Yes, cast them to their specific types, similar to `WebQueryConnection`.
+**Can I access non-web query connections?**  
+Yes, cast them to their specific types, similar to `WebQueryConnection`.
 
-4. **What if my workbook doesn't have external connections?**
-   - The code will return an empty array; ensure your Excel file is set up correctly.
+**What if my workbook doesn't have external connections?**  
+The code will return an empty array; ensure your Excel file is set up correctly.
 
-5. **How do I manage large workbooks efficiently?**
-   - Optimize Java environment and process data in chunks for improved performance.
+**How do I manage large workbooks efficiently?**  
+Optimize Java environment and process data in chunks for improved performance.
 
 ## Resources
 

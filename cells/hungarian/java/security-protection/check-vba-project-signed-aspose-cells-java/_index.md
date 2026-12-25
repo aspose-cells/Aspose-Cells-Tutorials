@@ -121,20 +121,20 @@ Készen állsz Excel-munkafüzeteid biztonságossá tételére? Kezdd el alkalma
 
 ## GYIK szekció
 
-1. **Mi az a VBA projekt aláírás?**
-   - Egy digitális aláírás, amely megerősíti a makróbarát munkafüzet hitelességét és integritását.
+**Mi az a VBA projekt aláírás?**  
+Egy digitális aláírás, amely megerősíti a makróbarát munkafüzet hitelességét és integritását.
 
-2. **Használhatom az Aspose.Cells-t nem kereskedelmi célokra?**
-   - Igen, ingyenes próbaverzióval kezdheted, hogy felfedezd a képességeit személyes vagy oktatási projektekhez.
+**Használhatom az Aspose.Cells-t nem kereskedelmi célokra?**  
+Igen, ingyenes próbaverzióval kezdheted, hogy felfedezd a képességeit személyes vagy oktatási projektekhez.
 
-3. **Hogyan kezelhetek nagy Excel fájlokat az Aspose.Cells segítségével?**
-   - Optimalizálja a memóriahasználatot az objektumok megfelelő eltávolításával, és szükség esetén fontolja meg a fájlok darabokban történő feldolgozását.
+**Hogyan kezelhetek nagy Excel fájlokat az Aspose.Cells segítségével?**  
+Optimalizálja a memóriahasználatot az objektumok megfelelő eltávolításával, és szükség esetén fontolja meg a fájlok darabokban történő feldolgozását.
 
-4. **Van elérhető támogatás, ha problémákba ütközöm?**
-   - Mindenképpen nézd meg az Aspose fórumokat közösségi támogatásért, vagy vedd fel a kapcsolatot az ügyfélszolgálatukkal.
+**Van elérhető támogatás, ha problémákba ütközöm?**  
+Mindenképpen nézd meg az Aspose fórumokat közösségi támogatásért, vagy vedd fel a kapcsolatot az ügyfélszolgálatukkal.
 
-5. **Milyen más dokumentumformátumokat tud kezelni az Aspose.Cells?**
-   - Az Excel munkafüzeteken túl számos fájlformátumot támogat, például CSV, ODS és PDF formátumokat.
+**Milyen más dokumentumformátumokat tud kezelni az Aspose.Cells?**  
+Az Excel munkafüzeteken túl számos fájlformátumot támogat, például CSV, ODS és PDF formátumokat.
 
 ## Erőforrás
 

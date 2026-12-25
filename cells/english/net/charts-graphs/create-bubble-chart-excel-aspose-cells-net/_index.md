@@ -161,16 +161,21 @@ We’ve covered the essentials to create a bubble chart using Aspose.Cells for .
 - Integrate this functionality into larger C# projects or automated reporting systems.
 
 ## FAQ Section
-1. **What is a bubble chart?**
-   - A bubble chart displays three dimensions of data, using the X-axis for one variable, the Y-axis for another, and the size of the bubbles to represent a third dimension.
-2. **Can I use Aspose.Cells without a license?**
-   - Yes, you can use it in trial mode with some limitations. For full functionality, consider obtaining a temporary or purchased license.
-3. **How do I change bubble colors?**
-   - Bubble colors can be customized using the `chart.NSeries[0].Area.ForegroundColor` property within Aspose.Cells.
-4. **Is Aspose.Cells supported on all platforms?**
-   - Aspose.Cells for .NET supports Windows, Linux, and macOS environments where .NET is available.
-5. **Can I export charts to other formats?**
-   - Yes, Aspose.Cells allows exporting charts into various image formats like PNG or JPEG using the `chart.ToImage()` method.
+
+**What is a bubble chart?**  
+A bubble chart displays three dimensions of data, using the X-axis for one variable, the Y-axis for another, and the size of the bubbles to represent a third dimension.
+
+**Can I use Aspose.Cells without a license?**  
+Yes, you can use it in trial mode with some limitations. For full functionality, consider obtaining a temporary or purchased license.
+
+**How do I change bubble colors?**  
+Bubble colors can be customized using the `chart.NSeries[0].Area.ForegroundColor` property within Aspose.Cells.
+
+**Is Aspose.Cells supported on all platforms?**  
+Aspose.Cells for .NET supports Windows, Linux, and macOS environments where .NET is available.
+
+**Can I export charts to other formats?**  
+Yes, Aspose.Cells allows exporting charts into various image formats like PNG or JPEG using the `chart.ToImage()` method.
 
 ## Resources
 - [Aspose.Cells Documentation](https://reference.aspose.com/cells/net/)

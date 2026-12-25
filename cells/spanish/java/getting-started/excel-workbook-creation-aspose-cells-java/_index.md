@@ -143,16 +143,21 @@ Ya domina la creación, el guardado y la aplicación de estilos a libros de Exce
 Para explorar más a fondo, considere integrar estas técnicas en aplicaciones más grandes o explorar características adicionales que ofrece Aspose.Cells.
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.Cells para Java?**
-   - Una biblioteca robusta para gestionar archivos de Excel mediante programación con Java.
-2. **¿Cómo aplico un estilo de WordArt al texto en una celda de Excel?**
-   - Recuperar el `FontSetting` de tu texto, luego usa el `setWordArtStyle()` método.
-3. **¿Puedo personalizar el tamaño y la posición de mi cuadro de texto?**
-   - Sí, puedes establecer las dimensiones usando coordenadas (x, y) y parámetros de tamaño (ancho, alto).
-4. **¿Cuáles son algunos casos de uso de Aspose.Cells en entornos empresariales?**
-   - Automatizar informes financieros, generar facturas y crear paneles dinámicos.
-5. **¿Cómo manejo conjuntos de datos grandes con Aspose.Cells?**
-   - Optimice el uso de la memoria procesando datos en lotes y utilizando técnicas de gestión eficiente de recursos.
+
+**¿Qué es Aspose.Cells para Java?**  
+Una biblioteca robusta para gestionar archivos de Excel mediante programación con Java.
+
+**¿Cómo aplico un estilo de WordArt al texto en una celda de Excel?**  
+Recuperar el `FontSetting` de tu texto, luego usa el `setWordArtStyle()` método.
+
+**¿Puedo personalizar el tamaño y la posición de mi cuadro de texto?**  
+Sí, puedes establecer las dimensiones usando coordenadas (x, y) y parámetros de tamaño (ancho, alto).
+
+**¿Cuáles son algunos casos de uso de Aspose.Cells en entornos empresariales?**  
+Automatizar informes financieros, generar facturas y crear paneles dinámicos.
+
+**¿Cómo manejo conjuntos de datos grandes con Aspose.Cells?**  
+Optimice el uso de la memoria procesando datos en lotes y utilizando técnicas de gestión eficiente de recursos.
 
 ## Recursos
 - **Documentación**: [Referencia de Java de Aspose.Cells](https://reference.aspose.com/cells/java/)

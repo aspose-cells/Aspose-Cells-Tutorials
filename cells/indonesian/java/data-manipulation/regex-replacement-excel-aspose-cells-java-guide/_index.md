@@ -146,16 +146,20 @@ Pertimbangkan untuk menjelajahi fitur Aspose.Cells lainnya, seperti validasi dat
 
 ## GYIK szekció
 
-1. **Bagaimana cara mengonfigurasi opsi regex untuk peka huruf besar/kecil?**
-   - Használat `replace.setCaseSensitive(true);` untuk mengaktifkan penggantian peka huruf besar/kecil.
-2. **Bisakah saya mengganti teks di beberapa lembar dalam buku kerja?**
-   - Ya, potongan kode yang disediakan menggantikan teks di seluruh sel yang dapat diakses di seluruh buku kerja.
-3. **Bagaimana jika pola regex saya tidak berfungsi seperti yang diharapkan?**
-   - Periksa kembali sintaksis pola Anda dan pastikan sudah di-escape dengan benar untuk mesin regex Java.
-4. **Hol találok további forrásokat az Aspose.Cells-szel kapcsolatban?**
-   - Látogatás [Aspose dokumentáció](https://reference.aspose.com/cells/java/) átfogó útmutatókért és példákért.
-5. **Apakah ada cara untuk menguji implementasi saya tanpa membeli lisensi?**
-   - Ya, mulailah dengan uji coba gratis yang tersedia di [Dapatkan Uji Coba Gratis](https://releases.aspose.com/cells/java/).
+**Bagaimana cara mengonfigurasi opsi regex untuk peka huruf besar/kecil?**  
+Használat `replace.setCaseSensitive(true);` untuk mengaktifkan penggantian peka huruf besar/kecil.
+
+**Bisakah saya mengganti teks di beberapa lembar dalam buku kerja?**  
+Ya, potongan kode yang disediakan menggantikan teks di seluruh sel yang dapat diakses di seluruh buku kerja.
+
+**Bagaimana jika pola regex saya tidak berfungsi seperti yang diharapkan?**  
+Periksa kembali sintaksis pola Anda dan pastikan sudah di-escape dengan benar untuk mesin regex Java.
+
+**Hol találok további forrásokat az Aspose.Cells-szel kapcsolatban?**  
+Látogatás [Aspose dokumentáció](https://reference.aspose.com/cells/java/) átfogó útmutatókért és példákért.
+
+**Apakah ada cara untuk menguji implementasi saya tanpa membeli lisensi?**  
+Ya, mulailah dengan uji coba gratis yang tersedia di [Dapatkan Uji Coba Gratis](https://releases.aspose.com/cells/java/).
 
 ## Erőforrás
 - Dokumentáció: [Dokumentasi Java Aspose.Cells](https://reference.aspose.com/cells/java/)

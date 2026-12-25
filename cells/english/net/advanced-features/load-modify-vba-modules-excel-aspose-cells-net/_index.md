@@ -116,16 +116,21 @@ In this tutorial, you've learned how to load and modify VBA modules in Excel fil
 Try implementing this solution in a real-world scenario or experiment by adding additional logic to manipulate VBA modules based on specific business requirements.
 
 ## FAQ Section
-1. **Can I use Aspose.Cells for .NET without purchasing a license?**
-   - Yes, you can start with a free trial to test the full capabilities of the library.
-2. **How do I handle errors when loading Excel files?**
-   - Wrap your code in try-catch blocks and handle exceptions appropriately, such as `FileLoadException`.
-3. **Is it possible to modify only specific types of VBA modules?**
-   - Yes, you can add conditional checks to target modules based on their names or other properties.
-4. **What happens if the specified string isn't found in the module's code?**
-   - The code remains unchanged as no replacement is executed without a match.
-5. **Can I modify VBA project references using Aspose.Cells?**
-   - While direct manipulation of references isn't supported, you can programmatically adjust module codes to change behavior indirectly.
+
+**Can I use Aspose.Cells for .NET without purchasing a license?**  
+Yes, you can start with a free trial to test the full capabilities of the library.
+
+**How do I handle errors when loading Excel files?**  
+Wrap your code in try-catch blocks and handle exceptions appropriately, such as `FileLoadException`.
+
+**Is it possible to modify only specific types of VBA modules?**  
+Yes, you can add conditional checks to target modules based on their names or other properties.
+
+**What happens if the specified string isn't found in the module's code?**  
+The code remains unchanged as no replacement is executed without a match.
+
+**Can I modify VBA project references using Aspose.Cells?**  
+While direct manipulation of references isn't supported, you can programmatically adjust module codes to change behavior indirectly.
 
 ## Resources
 - [Aspose.Cells for .NET Documentation](https://reference.aspose.com/cells/net/)

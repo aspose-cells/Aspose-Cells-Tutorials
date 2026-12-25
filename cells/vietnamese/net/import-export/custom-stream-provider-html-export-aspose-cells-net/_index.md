@@ -171,16 +171,20 @@ Chúng tôi khuyến khích bạn thử triển khai giải pháp này trong cá
 
 ## Phần Câu hỏi thường gặp
 
-1. **Nhà cung cấp luồng tùy chỉnh là gì?**
-   - Một thành phần quản lý luồng tệp trong quá trình xuất dữ liệu, cho phép tùy chỉnh đường dẫn và quản lý vòng đời.
-2. **Làm thế nào để thiết lập Aspose.Cells cho .NET?**
-   - Cài đặt thông qua NuGet Package Manager hoặc .NET CLI, sau đó cấu hình dự án của bạn với giấy phép cần thiết.
-3. **Tôi có thể sử dụng Aspose.Cells để xuất sang các định dạng khác ngoài HTML không?**
-   - Có, nó hỗ trợ nhiều định dạng như PDF và CSV.
-4. **Một số vấn đề thường gặp khi sử dụng nhà cung cấp luồng tùy chỉnh là gì?**
-   - Các lỗi như `DirectoryNotFoundException` hoặc các trường hợp ngoại lệ truy cập tệp có thể xảy ra nếu đường dẫn không được thiết lập chính xác.
-5. **Tôi có thể tìm thêm tài nguyên về Aspose.Cells .NET ở đâu?**
-   - Kiểm tra [tài liệu chính thức](https://reference.aspose.com/cells/net/) và diễn đàn hỗ trợ để có hướng dẫn toàn diện và hỗ trợ cộng đồng.
+**Nhà cung cấp luồng tùy chỉnh là gì?**  
+Một thành phần quản lý luồng tệp trong quá trình xuất dữ liệu, cho phép tùy chỉnh đường dẫn và quản lý vòng đời.
+
+**Làm thế nào để thiết lập Aspose.Cells cho .NET?**  
+Cài đặt thông qua NuGet Package Manager hoặc .NET CLI, sau đó cấu hình dự án của bạn với giấy phép cần thiết.
+
+**Tôi có thể sử dụng Aspose.Cells để xuất sang các định dạng khác ngoài HTML không?**  
+Có, nó hỗ trợ nhiều định dạng như PDF và CSV.
+
+**Một số vấn đề thường gặp khi sử dụng nhà cung cấp luồng tùy chỉnh là gì?**  
+Các lỗi như `DirectoryNotFoundException` hoặc các trường hợp ngoại lệ truy cập tệp có thể xảy ra nếu đường dẫn không được thiết lập chính xác.
+
+**Tôi có thể tìm thêm tài nguyên về Aspose.Cells .NET ở đâu?**  
+Kiểm tra [tài liệu chính thức](https://reference.aspose.com/cells/net/) và diễn đàn hỗ trợ để có hướng dẫn toàn diện và hỗ trợ cộng đồng.
 
 ## Tài nguyên
 

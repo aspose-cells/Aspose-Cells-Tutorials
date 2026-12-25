@@ -140,20 +140,21 @@ Dalam panduan ini, Anda telah mempelajari cara memanfaatkan Aspose.Cells for .NE
 Cobalah menerapkan solusi ini dalam proyek Anda hari ini!
 
 ## GYIK szekció
-1. **Mi az XLSB fájl?**
-   - File XLSB (Buku Kerja Biner Excel) adalah versi biner dari format tradisional .xls atau .xlsx, yang dioptimalkan untuk kinerja.
 
-2. **Bisakah Aspose.Cells menangani tipe file Excel lainnya?**
-   - Ya, ini mendukung berbagai format Excel termasuk .xls, .xlsx, dan .xlsm.
+**Mi az XLSB fájl?**  
+File XLSB (Buku Kerja Biner Excel) adalah versi biner dari format tradisional .xls atau .xlsx, yang dioptimalkan untuk kinerja.
 
-3. **Bagaimana cara memecahkan masalah koneksi pada file XLSB?**
-   - Verifikasi kebenaran string koneksi basis data Anda dan pastikan semua driver yang diperlukan telah diinstal.
+**Bisakah Aspose.Cells menangani tipe file Excel lainnya?**  
+Ya, ini mendukung berbagai format Excel termasuk .xls, .xlsx, dan .xlsm.
 
-4. **Bagaimana jika modifikasi saya tidak tersimpan dengan benar?**
-   - Periksa izin menulis pada direktori keluaran dan validasi jalur berkas.
+**Bagaimana cara memecahkan masalah koneksi pada file XLSB?**  
+Verifikasi kebenaran string koneksi basis data Anda dan pastikan semua driver yang diperlukan telah diinstal.
 
-5. **Apakah ada dukungan untuk memodifikasi beberapa koneksi sekaligus?**
-   - Ya, Anda dapat mengulanginya `wb.DataConnections` untuk mengubah beberapa entri dalam satu putaran.
+**Bagaimana jika modifikasi saya tidak tersimpan dengan benar?**  
+Periksa izin menulis pada direktori keluaran dan validasi jalur berkas.
+
+**Apakah ada dukungan untuk memodifikasi beberapa koneksi sekaligus?**  
+Ya, Anda dapat mengulanginya `wb.DataConnections` untuk mengubah beberapa entri dalam satu putaran.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

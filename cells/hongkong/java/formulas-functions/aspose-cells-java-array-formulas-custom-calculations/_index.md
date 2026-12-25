@@ -211,16 +211,21 @@ workbook.save(outDir + "output.pdf");
 準備好進行下一步了嗎？深入研究更高級的主題或將這些解決方案整合到您當前的專案中！
 
 ## 常見問題部分
-1. **Excel 中的陣列公式是什麼？**
-   - 數組公式對區域中的一個或多個項目執行多個計算。
-2. **如何使用 Aspose.Cells 套用數位樣式？**
-   - 使用 `setNumber` 方法對單元格的樣式物件進行格式化。
-3. **我可以使用 Aspose.Cells 自訂計算邏輯嗎？**
-   - 是的，透過設定自訂函數並使用 `CalculationOptions`。
-4. **手動計算模式有什麼好處？**
-   - 它透過防止不必要的重新計算來提高效能。
-5. **如何使用 Aspose.Cells 將工作簿儲存為 PDF？**
-   - 使用 `save` 方法，並使用適當的檔案副檔名（`.pdf`）。
+
+**Excel 中的陣列公式是什麼？**  
+數組公式對區域中的一個或多個項目執行多個計算。
+
+**如何使用 Aspose.Cells 套用數位樣式？**  
+使用 `setNumber` 方法對單元格的樣式物件進行格式化。
+
+**我可以使用 Aspose.Cells 自訂計算邏輯嗎？**  
+是的，透過設定自訂函數並使用 `CalculationOptions`。
+
+**手動計算模式有什麼好處？**  
+它透過防止不必要的重新計算來提高效能。
+
+**如何使用 Aspose.Cells 將工作簿儲存為 PDF？**  
+使用 `save` 方法，並使用適當的檔案副檔名（`.pdf`）。
 
 ## 資源
 - [Aspose.Cells文檔](https://reference.aspose.com/cells/java/)

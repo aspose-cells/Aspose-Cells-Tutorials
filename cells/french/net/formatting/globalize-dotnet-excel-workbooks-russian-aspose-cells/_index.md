@@ -184,17 +184,18 @@ Dans ce tutoriel, vous avez appris à implémenter les paramètres de globalisat
 Prêt à mettre en œuvre cette solution ? Testez-la dans votre prochain projet et découvrez comment elle transforme les interactions utilisateur !
 
 ## Section FAQ
-1. **Comment appliquer les paramètres de mondialisation à différentes langues en plus du russe ?**
-   Créer de nouvelles classes similaires à `RussianGlobalization` pour les autres langues, en remplaçant les méthodes nécessaires par des traductions.
 
-2. **Puis-je personnaliser les messages d'erreur au-delà de ce qui est affiché dans ce didacticiel ?**
-   Oui, étendez l'instruction switch dans `GetErrorValueString` pour gérer les erreurs Excel supplémentaires si nécessaire.
+**Comment appliquer les paramètres de mondialisation à différentes langues en plus du russe ?**  
+Créer de nouvelles classes similaires à `RussianGlobalization` pour les autres langues, en remplaçant les méthodes nécessaires par des traductions.
 
-3. **Que dois-je faire si le classeur ne s'enregistre pas correctement après l'application des paramètres ?**
-   Assurez-vous que tous les chemins sont correctement spécifiés et vérifiez les éventuelles exceptions levées pendant l'opération de sauvegarde.
+**Puis-je personnaliser les messages d'erreur au-delà de ce qui est affiché dans ce didacticiel ?**  
+Oui, étendez l'instruction switch dans `GetErrorValueString` pour gérer les erreurs Excel supplémentaires si nécessaire.
 
-4. **Comment puis-je tester ces modifications sans affecter les données en direct ?**
-   Utilisez une copie de votre classeur ou travaillez dans un environnement de développement pour valider les modifications avant le déploiement.
+**Que dois-je faire si le classeur ne s'enregistre pas correctement après l'application des paramètres ?**  
+Assurez-vous que tous les chemins sont correctement spécifiés et vérifiez les éventuelles exceptions levées pendant l'opération de sauvegarde.
 
-5. **Où puis-je obtenir de l'aide si je rencontre des problèmes avec Aspose.Cells ?**
-   Visitez le [Forum Aspose](https://forum.aspose.com/c/cells/9) pour un soutien communautaire et professionnel sur des défis communs.
+**Comment puis-je tester ces modifications sans affecter les données en direct ?**  
+Utilisez une copie de votre classeur ou travaillez dans un environnement de développement pour valider les modifications avant le déploiement.
+
+**Où puis-je obtenir de l'aide si je rencontre des problèmes avec Aspose.Cells ?**  
+Visitez le [Forum Aspose](https://forum.aspose.com/c/cells/9) pour un soutien communautaire et professionnel sur des défis communs.

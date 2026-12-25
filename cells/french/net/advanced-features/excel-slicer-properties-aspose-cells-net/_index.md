@@ -174,20 +174,20 @@ Dans ce tutoriel, vous avez appris à optimiser les propriétés des segments Ex
 
 ## Section FAQ
 
-1. **Quelle est la différence entre les trancheurs flottants et fixes ?**
-   - Les segments flottants peuvent être déplacés dans la feuille de calcul, tandis que les segments fixes restent ancrés à des cellules spécifiques.
+**Quelle est la différence entre les trancheurs flottants et fixes ?**  
+Les segments flottants peuvent être déplacés dans la feuille de calcul, tandis que les segments fixes restent ancrés à des cellules spécifiques.
 
-2. **Puis-je utiliser des segments dans des fichiers Excel créés sans tableaux ?**
-   - Les segments sont généralement liés à des tableaux ou à des tableaux croisés dynamiques. Vous devrez peut-être d'abord convertir vos données au format tableau.
+**Puis-je utiliser des segments dans des fichiers Excel créés sans tableaux ?**  
+Les segments sont généralement liés à des tableaux ou à des tableaux croisés dynamiques. Vous devrez peut-être d'abord convertir vos données au format tableau.
 
-3. **Comment obtenir une licence temporaire pour Aspose.Cells ?**
-   - Visite [Page de licence temporaire d'Aspose](https://purchase.aspose.com/temporary-license/) et suivez les instructions fournies.
+**Comment obtenir une licence temporaire pour Aspose.Cells ?**  
+Visite [Page de licence temporaire d'Aspose](https://purchase.aspose.com/temporary-license/) et suivez les instructions fournies.
 
-4. **Quelles sont les erreurs courantes lors de l’ajout de slicers par programmation ?**
-   - Assurez-vous que votre fichier Excel contient des tableaux ou des tableaux croisés dynamiques valides. Des références de tableau incorrectes peuvent entraîner des exceptions d'exécution.
+**Quelles sont les erreurs courantes lors de l’ajout de slicers par programmation ?**  
+Assurez-vous que votre fichier Excel contient des tableaux ou des tableaux croisés dynamiques valides. Des références de tableau incorrectes peuvent entraîner des exceptions d'exécution.
 
-5. **Puis-je modifier les styles de slicer par programmation ?**
-   - Oui, Aspose.Cells vous permet de personnaliser les styles de slicer à l'aide de diverses propriétés et méthodes.
+**Puis-je modifier les styles de slicer par programmation ?**  
+Oui, Aspose.Cells vous permet de personnaliser les styles de slicer à l'aide de diverses propriétés et méthodes.
 
 ## Ressources
 - [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/)

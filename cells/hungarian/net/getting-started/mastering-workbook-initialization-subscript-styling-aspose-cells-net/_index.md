@@ -141,20 +141,20 @@ Megtanultad, hogyan inicializálhatsz egy munkafüzetet és hogyan alkalmazhatsz
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells .NET-hez?**
-   - Egy olyan függvénytár, amely lehetővé teszi a fejlesztők számára, hogy programozottan olvassanak, írjanak és szerkeszszenek Excel-fájlokat .NET-alkalmazásokban.
+**Mi az Aspose.Cells .NET-hez?**  
+Egy olyan függvénytár, amely lehetővé teszi a fejlesztők számára, hogy programozottan olvassanak, írjanak és szerkeszszenek Excel-fájlokat .NET-alkalmazásokban.
 
-2. **Hogyan alkalmazhatok felső index stílust alsó index helyett?**
-   - Állítsa be a `style.Font.IsSuperscript` ingatlan `true`.
+**Hogyan alkalmazhatok felső index stílust alsó index helyett?**  
+Állítsa be a `style.Font.IsSuperscript` ingatlan `true`.
 
-3. **Az Aspose.Cells hatékonyan tudja kezelni a nagy Excel fájlokat?**
-   - Igen, megfelelő memóriakezeléssel és kötegelt feldolgozási technikákkal.
+**Az Aspose.Cells hatékonyan tudja kezelni a nagy Excel fájlokat?**  
+Igen, megfelelő memóriakezeléssel és kötegelt feldolgozási technikákkal.
 
-4. **Létezik ingyenes verziója az Aspose.Cells-nek .NET-hez?**
-   - Korlátozott próbaverzió érhető el, de a teljes funkcionalitás eléréséhez éles környezetben fizetős licenc szükséges.
+**Létezik ingyenes verziója az Aspose.Cells-nek .NET-hez?**  
+Korlátozott próbaverzió érhető el, de a teljes funkcionalitás eléréséhez éles környezetben fizetős licenc szükséges.
 
-5. **Hogyan konvertálhatok egy Excel fájlt más formátumba az Aspose.Cells segítségével?**
-   - Használd a `Workbook.Save()` metódus a kívánt kimeneti formátum megadásával.
+**Hogyan konvertálhatok egy Excel fájlt más formátumba az Aspose.Cells segítségével?**  
+Használd a `Workbook.Save()` metódus a kívánt kimeneti formátum megadásával.
 
 ## Erőforrás
 

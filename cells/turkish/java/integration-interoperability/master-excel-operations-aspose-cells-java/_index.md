@@ -200,20 +200,20 @@ Bu eğitimde, temel Excel işlemlerini programatik olarak gerçekleştirmek içi
 
 ## SSS Bölümü (H2)
 
-1. **Java için Aspose.Cells'i nasıl yüklerim?**
-   Bağımlılığı projenizin derleme aracı yapılandırmasına ekleyin.
+**Java için Aspose.Cells'i nasıl yüklerim?**  
+Bağımlılığı projenizin derleme aracı yapılandırmasına ekleyin.
 
-2. **Makro içeren Excel dosyalarında Aspose.Cells'i kullanabilir miyim?**
-   Evet, ancak makro işlevselliğinin Aspose.Cells tarafından işlenmediğini unutmayın.
+**Makro içeren Excel dosyalarında Aspose.Cells'i kullanabilir miyim?**  
+Evet, ancak makro işlevselliğinin Aspose.Cells tarafından işlenmediğini unutmayın.
 
-3. **Java için Aspose.Cells kullanmanın başlıca faydaları nelerdir?**
-   Excel dosyalarının programlı olarak okunması, yazılması ve düzenlenmesi için kapsamlı destek sunar.
+**Java için Aspose.Cells kullanmanın başlıca faydaları nelerdir?**  
+Excel dosyalarının programlı olarak okunması, yazılması ve düzenlenmesi için kapsamlı destek sunar.
 
-4. **Aspose.Cells ile büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**
-   Bellek kullanımını etkili bir şekilde yönetmek için verileri daha küçük parçalara ayırın.
+**Aspose.Cells ile büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**  
+Bellek kullanımını etkili bir şekilde yönetmek için verileri daha küçük parçalara ayırın.
 
-5. **Küreselleşme ayarlarını yaparken nelere dikkat etmeliyim?**
-   Doğru biçimlendirmeyi sağlamak için veri kümelerinizin yerel gereksinimlerini anlayın.
+**Küreselleşme ayarlarını yaparken nelere dikkat etmeliyim?**  
+Doğru biçimlendirmeyi sağlamak için veri kümelerinizin yerel gereksinimlerini anlayın.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/java)

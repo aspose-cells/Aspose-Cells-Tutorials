@@ -139,20 +139,21 @@ Ha aprendido a aprovechar Aspose.Cells para .NET para convertir hojas de Excel e
 ¿Listo para empezar? ¡Implementa estos pasos y descubre cómo pueden optimizar tus presentaciones de datos!
 
 ## Sección de preguntas frecuentes
-1. **¿Para qué se utiliza Aspose.Cells para .NET?**
-   - Es una potente biblioteca para administrar archivos de Excel mediante programación, que le permite realizar operaciones complejas como representar hojas como imágenes.
 
-2. **¿Cómo obtengo una licencia temporal para Aspose.Cells?**
-   - Puedes solicitar una [licencia temporal](https://purchase.aspose.com/temporary-license/) para desbloquear funciones completas para fines de prueba.
+**¿Para qué se utiliza Aspose.Cells para .NET?**  
+Es una potente biblioteca para administrar archivos de Excel mediante programación, que le permite realizar operaciones complejas como representar hojas como imágenes.
 
-3. **¿Puedo convertir páginas específicas de un archivo Excel en imágenes?**
-   - Sí, mediante la configuración `PageIndex` y `PageCount` en el `ImageOrPrintOptions`.
+**¿Cómo obtengo una licencia temporal para Aspose.Cells?**  
+Puedes solicitar una [licencia temporal](https://purchase.aspose.com/temporary-license/) para desbloquear funciones completas para fines de prueba.
 
-4. **¿Qué formatos de imagen son compatibles con la renderización?**
-   - Aspose.Cells admite varios formatos como PNG, JPEG, BMP, etc.
+**¿Puedo convertir páginas específicas de un archivo Excel en imágenes?**  
+Sí, mediante la configuración `PageIndex` y `PageCount` en el `ImageOrPrintOptions`.
 
-5. **¿Cómo puedo garantizar un rendimiento óptimo al utilizar Aspose.Cells?**
-   - Administre la memoria eliminando objetos y procesando archivos grandes en fragmentos manejables.
+**¿Qué formatos de imagen son compatibles con la renderización?**  
+Aspose.Cells admite varios formatos como PNG, JPEG, BMP, etc.
+
+**¿Cómo puedo garantizar un rendimiento óptimo al utilizar Aspose.Cells?**  
+Administre la memoria eliminando objetos y procesando archivos grandes en fragmentos manejables.
 
 ### Recursos
 - [Documentación de Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

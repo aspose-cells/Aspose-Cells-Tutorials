@@ -187,16 +187,20 @@ namespace AsposeCellsExamples
 
 ## 常见问题解答部分
 
-1. **使用 Aspose.Cells 的系统要求是什么？**
-   - .NET Framework 4.0+ 或 .NET Core/5+/6+。
-2. **我可以使用 Aspose.Cells 将图表从 Excel 表导出为 HTML 吗？**
-   - 是的，HTML 导出支持图表。
-3. **如何解决 Aspose.Cells 的许可证问题？**
-   - 确保路径正确且可访问；检查是否有拼写错误或权限错误。
-4. **如果由于文件大小限制而导出失败，我该怎么办？**
-   - 考虑在导出之前将大文件分解成较小的段。
-5. **如何在 HTML 导出期间保持样式？**
-   - 使用 `HtmlSaveOptions` 自定义样式保存设置。
+**使用 Aspose.Cells 的系统要求是什么？**  
+.NET Framework 4.0+ 或 .NET Core/5+/6+。
+
+**我可以使用 Aspose.Cells 将图表从 Excel 表导出为 HTML 吗？**  
+是的，HTML 导出支持图表。
+
+**如何解决 Aspose.Cells 的许可证问题？**  
+确保路径正确且可访问；检查是否有拼写错误或权限错误。
+
+**如果由于文件大小限制而导出失败，我该怎么办？**  
+考虑在导出之前将大文件分解成较小的段。
+
+**如何在 HTML 导出期间保持样式？**  
+使用 `HtmlSaveOptions` 自定义样式保存设置。
 
 ## 资源
 - [Aspose.Cells文档](https://reference.aspose.com/cells/net/)

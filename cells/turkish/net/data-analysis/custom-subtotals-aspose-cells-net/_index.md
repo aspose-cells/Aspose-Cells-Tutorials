@@ -139,16 +139,21 @@ Bu eğitimde, .NET için Aspose.Cells ile özel alt toplamların nasıl uygulana
 **Sonraki Adımlar:** Diğer konsolidasyon işlevlerini ekleyerek veya bu işlevleri daha büyük uygulamalara entegre ederek daha fazla deney yapın.
 
 ## SSS Bölümü
-1. **Aspose.Cells for .NET nedir?**
-   - Geliştiricilerin Microsoft Office'in kurulumuna ihtiyaç duymadan Excel dosyalarıyla programlı bir şekilde çalışabilmelerine olanak sağlayan bir kütüphanedir.
-2. **Formül hesaplamaları sırasında oluşan hataları nasıl düzeltebilirim?**
-   - Tüm hücre aralıklarının doğru şekilde belirtildiğinden emin olun ve çalışma kitabınızda dairesel başvuruları kontrol edin.
-3. **Farklı işlevler için özel ara toplam etiketleri uygulayabilir miyim?**
-   - Evet, uzat `GetTotalName` Sadece ortalamaların ötesinde çeşitli konsolidasyon fonksiyon tiplerini ele alma yöntemi.
-4. **Aspose.Cells'i kullanmak ücretsiz mi?**
-   - 30 gün boyunca tam özellik erişimi sağlayan bir deneme sürümü mevcuttur. Sürekli kullanım için lisans satın alınması gerekir.
-5. **Bu kütüphaneyi kullanarak aynı anda birden fazla çalışma kitabını işleyebilir miyim?**
-   - Evet, her çalışma kitabı üzerinde bir döngü içerisinde yineleme yaparak ve yukarıda gösterildiği gibi benzer işlemleri uygulayarak.
+
+**Aspose.Cells for .NET nedir?**  
+Geliştiricilerin Microsoft Office'in kurulumuna ihtiyaç duymadan Excel dosyalarıyla programlı bir şekilde çalışabilmelerine olanak sağlayan bir kütüphanedir.
+
+**Formül hesaplamaları sırasında oluşan hataları nasıl düzeltebilirim?**  
+Tüm hücre aralıklarının doğru şekilde belirtildiğinden emin olun ve çalışma kitabınızda dairesel başvuruları kontrol edin.
+
+**Farklı işlevler için özel ara toplam etiketleri uygulayabilir miyim?**  
+Evet, uzat `GetTotalName` Sadece ortalamaların ötesinde çeşitli konsolidasyon fonksiyon tiplerini ele alma yöntemi.
+
+**Aspose.Cells'i kullanmak ücretsiz mi?**  
+30 gün boyunca tam özellik erişimi sağlayan bir deneme sürümü mevcuttur. Sürekli kullanım için lisans satın alınması gerekir.
+
+**Bu kütüphaneyi kullanarak aynı anda birden fazla çalışma kitabını işleyebilir miyim?**  
+Evet, her çalışma kitabı üzerinde bir döngü içerisinde yineleme yaparak ve yukarıda gösterildiği gibi benzer işlemleri uygulayarak.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/)

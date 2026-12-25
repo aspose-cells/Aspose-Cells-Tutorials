@@ -119,16 +119,21 @@ vPageBreaks.removeAt(0); // Usuń pierwszy pionowy podział strony
 W tym samouczku dowiedziałeś się, jak skutecznie zarządzać podziałami stron i usuwać je z plików Excela za pomocą Aspose.Cells Java. Postępując zgodnie z opisanymi krokami, możesz bezproblemowo zautomatyzować procesy obsługi dokumentów. Aby uzyskać dalsze informacje, rozważ zanurzenie się w bardziej zaawansowanych funkcjach Aspose.Cells lub zintegrowanie go z innymi systemami w celu uzyskania solidnego rozwiązania.
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.Cells dla Java?**
-   - Kompleksowa biblioteka do zarządzania plikami Excela i manipulowania nimi programowo w języku Java.
-2. **Jak usunąć wiele podziałów stron jednocześnie?**
-   - Iteruj po `HLubizontalPageBreakCollection` or `VerticalPageBreakCollection`, dzwoniąc `removeAt()` dla każdego indeksu, który chcesz usunąć.
-3. **Czy Aspose.Cells może wydajnie obsługiwać duże pliki Excela?**
-   - Tak, jest zaprojektowany z myślą o wydajności i może skutecznie zarządzać dużymi skoroszytami przy zastosowaniu odpowiednich technik optymalizacji.
-4. **Gdzie mogę znaleźć więcej dokumentacji na temat funkcji Aspose.Cells?**
-   - Odwiedź [Dokumentacja Aspose.Cells Java](https://reference.aspose.com/cells/java/) Aby uzyskać szczegółowe przewodniki i odniesienia do API.
-5. **Czy istnieje forum wsparcia społeczności dla produktów Aspose?**
-   - Tak, możesz uzyskać dostęp do pomocy technicznej za pośrednictwem [Forum Aspose](https://forum.aspose.com/c/cells/9).
+
+**Czym jest Aspose.Cells dla Java?**  
+Kompleksowa biblioteka do zarządzania plikami Excela i manipulowania nimi programowo w języku Java.
+
+**Jak usunąć wiele podziałów stron jednocześnie?**  
+Iteruj po `HLubizontalPageBreakCollection` or `VerticalPageBreakCollection`, dzwoniąc `removeAt()` dla każdego indeksu, który chcesz usunąć.
+
+**Czy Aspose.Cells może wydajnie obsługiwać duże pliki Excela?**  
+Tak, jest zaprojektowany z myślą o wydajności i może skutecznie zarządzać dużymi skoroszytami przy zastosowaniu odpowiednich technik optymalizacji.
+
+**Gdzie mogę znaleźć więcej dokumentacji na temat funkcji Aspose.Cells?**  
+Odwiedź [Dokumentacja Aspose.Cells Java](https://reference.aspose.com/cells/java/) Aby uzyskać szczegółowe przewodniki i odniesienia do API.
+
+**Czy istnieje forum wsparcia społeczności dla produktów Aspose?**  
+Tak, możesz uzyskać dostęp do pomocy technicznej za pośrednictwem [Forum Aspose](https://forum.aspose.com/c/cells/9).
 
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja Aspose.Cells Java](https://reference.aspose.com/cells/java/)

@@ -154,16 +154,21 @@ Ao dominar os recursos de quebra de página do Aspose.Cells para Java, você pod
 - Experimente métodos diferentes para lidar com grandes conjuntos de dados de forma eficiente.
 
 ## Seção de perguntas frequentes
-1. **Posso adicionar várias quebras de página de uma só vez?**
-   - Sim, itere pelos locais desejados e use o `add()` método para cada um.
-2. **O que acontece se uma referência de célula for inválida ao adicionar uma quebra de página?**
-   - Uma exceção pode ser lançada; certifique-se de que as referências de célula sejam válidas dentro do contexto da planilha.
-3. **Como faço para remover uma quebra de página?**
-   - Use métodos como `removeAt(int index)` para excluir quebras específicas de coleções.
-4. **O Aspose.Cells Java é adequado para manipulação de dados em tempo real?**
-   - Embora seja possível, considere as implicações de desempenho ao processar grandes conjuntos de dados em tempo real.
-5. **Essa configuração pode funcionar com outros idiomas?**
-   - Sim, o Aspose fornece funcionalidade semelhante em C#, Python e mais, então confira a documentação para implementações específicas.
+
+**Posso adicionar várias quebras de página de uma só vez?**  
+Sim, itere pelos locais desejados e use o `add()` método para cada um.
+
+**O que acontece se uma referência de célula for inválida ao adicionar uma quebra de página?**  
+Uma exceção pode ser lançada; certifique-se de que as referências de célula sejam válidas dentro do contexto da planilha.
+
+**Como faço para remover uma quebra de página?**  
+Use métodos como `removeAt(int index)` para excluir quebras específicas de coleções.
+
+**O Aspose.Cells Java é adequado para manipulação de dados em tempo real?**  
+Embora seja possível, considere as implicações de desempenho ao processar grandes conjuntos de dados em tempo real.
+
+**Essa configuração pode funcionar com outros idiomas?**  
+Sim, o Aspose fornece funcionalidade semelhante em C#, Python e mais, então confira a documentação para implementações específicas.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/cells/java/)

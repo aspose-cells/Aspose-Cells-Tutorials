@@ -126,16 +126,22 @@ Uzmanlığınızı daha da geliştirmek için:
 - Aspose.Cells tarafından desteklenen diğer programlama dillerini deneyin.
 - Topluluğa katılın [Aspose Forumları](https://forum.aspose.com/c/cells/9) Görüşlerinizi paylaşmak ve destek almak için.
 ## SSS Bölümü
-1. **Çalışma kitabı koruma hatalarını nasıl hallederim?**
-   - Şifrenizin doğru olduğundan ve koruma sırasında kullanılan şifreyle eşleştiğinden emin olun.
-2. **Aspose.Cells paylaşılmayan çalışma kitaplarını koruyabilir mi?**
-   - Evet, kullan `Protect` bireysel sayfalar veya tüm çalışma kitapları için yöntem.
-3. **Büyük Excel dosyalarında karşılaşılan yaygın performans sorunları nelerdir?**
-   - Büyük dosyalar işlemeyi yavaşlatabilir; verileri birden fazla sayfaya veya dosyaya bölmeyi düşünün.
-4. **Bir çalışma kitabında özel özellikleri nasıl ayarlarım?**
-   - Kullanın `Workbook.Properties` meta veri eklemek veya değiştirmek için koleksiyon.
-5. **Aspose.Cells .NET'in tüm sürümleriyle uyumlu mudur?**
-   - Evet, çeşitli .NET çerçevelerini destekler; uyumluluğu kontrol edin [Aspose web sitesi](https://reference.aspose.com/cells/net/).
+
+**Çalışma kitabı koruma hatalarını nasıl hallederim?**  
+Şifrenizin doğru olduğundan ve koruma sırasında kullanılan şifreyle eşleştiğinden emin olun.
+
+**Aspose.Cells paylaşılmayan çalışma kitaplarını koruyabilir mi?**  
+Evet, kullan `Protect` bireysel sayfalar veya tüm çalışma kitapları için yöntem.
+
+**Büyük Excel dosyalarında karşılaşılan yaygın performans sorunları nelerdir?**  
+Büyük dosyalar işlemeyi yavaşlatabilir; verileri birden fazla sayfaya veya dosyaya bölmeyi düşünün.
+
+**Bir çalışma kitabında özel özellikleri nasıl ayarlarım?**  
+Kullanın `Workbook.Properties` meta veri eklemek veya değiştirmek için koleksiyon.
+
+**Aspose.Cells .NET'in tüm sürümleriyle uyumlu mudur?**  
+Evet, çeşitli .NET çerçevelerini destekler; uyumluluğu kontrol edin [Aspose web sitesi](https://reference.aspose.com/cells/net/).
+
 ## Kaynaklar
 - **Belgeler:** Ayrıntılı kılavuzları ve API referanslarını şu adreste keşfedin: [Aspose Belgeleri](https://reference.aspose.com/cells/net/).
 - **İndirmek:** Aspose.Cells for .NET'in en son sürümlerine erişin [Burada](https://releases.aspose.com/cells/net/).

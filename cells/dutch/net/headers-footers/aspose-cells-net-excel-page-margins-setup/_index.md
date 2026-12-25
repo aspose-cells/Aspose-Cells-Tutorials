@@ -146,16 +146,21 @@ In deze tutorial hebben we besproken hoe je paginamarges instelt met Aspose.Cell
 Probeer het eens! Begin vandaag nog met de implementatie van deze oplossingen in uw eigen applicaties!
 
 ## FAQ-sectie
-1. **Kan ik Aspose.Cells gebruiken met .NET Core?**
-   - Ja, Aspose.Cells ondersteunt zowel .NET Framework- als .NET Core-toepassingen.
-2. **Hoe ga ik om met uitzonderingen bij het instellen van paginamarges?**
-   - Omhul uw code met try-catch-blokken om mogelijke fouten op een elegante manier te beheren.
-3. **Is het mogelijk om aangepaste eenheden voor marges in te stellen, anders dan inches?**
-   - Ja, Aspose.Cells ondersteunt verschillende meeteenheden. Raadpleeg de documentatie voor meer informatie.
-4. **Wat moet ik doen als de lay-out van mijn document onverwacht verandert nadat ik de marges heb ingesteld?**
-   - Controleer of alle marge-instellingen correct zijn toegepast en controleer of er conflicterende stijlen of opmaakprofielen zijn.
-5. **Hoe kan ik het genereren van Excel-rapporten automatiseren met Aspose.Cells?**
-   - Gebruik de API van Aspose.Cells om programmatisch Excel-bestanden te maken, wijzigen en opslaan op basis van uw gegevensvereisten.
+
+**Kan ik Aspose.Cells gebruiken met .NET Core?**  
+Ja, Aspose.Cells ondersteunt zowel .NET Framework- als .NET Core-toepassingen.
+
+**Hoe ga ik om met uitzonderingen bij het instellen van paginamarges?**  
+Omhul uw code met try-catch-blokken om mogelijke fouten op een elegante manier te beheren.
+
+**Is het mogelijk om aangepaste eenheden voor marges in te stellen, anders dan inches?**  
+Ja, Aspose.Cells ondersteunt verschillende meeteenheden. Raadpleeg de documentatie voor meer informatie.
+
+**Wat moet ik doen als de lay-out van mijn document onverwacht verandert nadat ik de marges heb ingesteld?**  
+Controleer of alle marge-instellingen correct zijn toegepast en controleer of er conflicterende stijlen of opmaakprofielen zijn.
+
+**Hoe kan ik het genereren van Excel-rapporten automatiseren met Aspose.Cells?**  
+Gebruik de API van Aspose.Cells om programmatisch Excel-bestanden te maken, wijzigen en opslaan op basis van uw gegevensvereisten.
 
 ## Bronnen
 - [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/)

@@ -156,16 +156,20 @@ Jelajahi fitur yang lebih canggih seperti manipulasi bagan atau pengikatan data 
 
 ## GYIK szekció
 
-1. **Apa kegunaan utama proteksi lembar kerja di Excel?**
-   - Perlindungan lembar kerja mencegah perubahan yang tidak sah dan memastikan integritas data.
-2. **Bagaimana saya dapat menangani file Excel besar secara efisien dengan Aspose.Cells?**
-   - Memproses data dalam potongan-potongan yang mudah dikelola dan memanfaatkan multi-threading untuk kinerja yang lebih baik.
-3. **Dapatkah saya menyesuaikan kekuatan kata sandi saat melindungi lembar kerja?**
-   - Ya, kata sandi yang kuat semakin meningkatkan keamanan.
-4. **Apa yang harus saya lakukan jika saya menemukan kesalahan saat menyimpan file Excel?**
-   - Pastikan direktori output Anda benar dan dapat diakses. Pastikan Aspose.Cells mendukung format penyimpanan yang diinginkan untuk versi Excel Anda.
-5. **Apakah ada batasan berapa banyak lembar kerja yang dapat saya lindungi dalam satu buku kerja?**
-   - Tidak, Anda dapat menerapkan pengaturan proteksi secara individual pada setiap lembar kerja sesuai kebutuhan.
+**Apa kegunaan utama proteksi lembar kerja di Excel?**  
+Perlindungan lembar kerja mencegah perubahan yang tidak sah dan memastikan integritas data.
+
+**Bagaimana saya dapat menangani file Excel besar secara efisien dengan Aspose.Cells?**  
+Memproses data dalam potongan-potongan yang mudah dikelola dan memanfaatkan multi-threading untuk kinerja yang lebih baik.
+
+**Dapatkah saya menyesuaikan kekuatan kata sandi saat melindungi lembar kerja?**  
+Ya, kata sandi yang kuat semakin meningkatkan keamanan.
+
+**Apa yang harus saya lakukan jika saya menemukan kesalahan saat menyimpan file Excel?**  
+Pastikan direktori output Anda benar dan dapat diakses. Pastikan Aspose.Cells mendukung format penyimpanan yang diinginkan untuk versi Excel Anda.
+
+**Apakah ada batasan berapa banyak lembar kerja yang dapat saya lindungi dalam satu buku kerja?**  
+Tidak, Anda dapat menerapkan pengaturan proteksi secara individual pada setiap lembar kerja sesuai kebutuhan.
 
 ## Erőforrás
 - [Dokumentasi Java Aspose.Cells](https://reference.aspose.com/cells/java/)

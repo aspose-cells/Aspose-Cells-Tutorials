@@ -123,16 +123,21 @@ Vous savez maintenant comment charger un fichier ODS dans une application .NET a
 Pour explorer davantage les fonctionnalités d'Aspose.Cells, pensez à plonger dans leur [documentation](https://reference.aspose.com/cells/net/) ou expérimenter des fonctionnalités plus avancées disponibles dans leur bibliothèque.
 
 ## Section FAQ
-1. **Comment gérer de grands ensembles de données avec Aspose.Cells ?**
-   - Utilisez des opérations en masse et gérez soigneusement les ressources pour optimiser les performances.
-2. **Puis-je utiliser Aspose.Cells gratuitement ?**
-   - Oui, un essai gratuit est disponible, mais vous aurez peut-être besoin d'une licence pour une utilisation prolongée.
-3. **Quels formats de fichiers sont pris en charge par Aspose.Cells ?**
-   - Il prend en charge divers formats, notamment XLSX, ODS et CSV.
-4. **Comment gérer les problèmes de licence avec Aspose.Cells ?**
-   - Suivez les étapes pour acquérir une licence temporaire ou complète sur leur site Web.
-5. **Où puis-je trouver de l’aide si je rencontre des problèmes ?**
-   - Visitez le [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9) pour obtenir de l'aide.
+
+**Comment gérer de grands ensembles de données avec Aspose.Cells ?**  
+Utilisez des opérations en masse et gérez soigneusement les ressources pour optimiser les performances.
+
+**Puis-je utiliser Aspose.Cells gratuitement ?**  
+Oui, un essai gratuit est disponible, mais vous aurez peut-être besoin d'une licence pour une utilisation prolongée.
+
+**Quels formats de fichiers sont pris en charge par Aspose.Cells ?**  
+Il prend en charge divers formats, notamment XLSX, ODS et CSV.
+
+**Comment gérer les problèmes de licence avec Aspose.Cells ?**  
+Suivez les étapes pour acquérir une licence temporaire ou complète sur leur site Web.
+
+**Où puis-je trouver de l’aide si je rencontre des problèmes ?**  
+Visitez le [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9) pour obtenir de l'aide.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/cells/net/)

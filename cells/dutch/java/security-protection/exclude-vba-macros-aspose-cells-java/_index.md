@@ -183,11 +183,12 @@ In deze handleiding hebt u geleerd hoe u VBA-macro's uit Excel-werkmappen kunt u
 Klaar om deze oplossing te implementeren? Start vandaag nog met een gratis proefperiode!
 
 ## FAQ-sectie
-1. **Hoe stel ik Aspose.Cells in zonder Maven of Gradle?**
-   - Download de JAR van [Aspose-downloads](https://releases.aspose.com/cells/java/)en voeg het handmatig toe aan het buildpad van uw project.
 
-2. **Kan ik andere componenten dan VBA-macro's uitsluiten?**
-   - Ja, aanpassen `LoadFilter` opties aanpassen om verschillende werkmapcomponenten eruit te filteren.
+**Hoe stel ik Aspose.Cells in zonder Maven of Gradle?**  
+Download de JAR van [Aspose-downloads](https://releases.aspose.com/cells/java/)en voeg het handmatig toe aan het buildpad van uw project.
 
-3. **Wat als mijn werkmap na het filteren nog steeds VBA bevat?**
-   - Zorg ervoor dat het bestandspad correct is en controleer of `LoadOptions` correct zijn geconfigureerd.
+**Kan ik andere componenten dan VBA-macro's uitsluiten?**  
+Ja, aanpassen `LoadFilter` opties aanpassen om verschillende werkmapcomponenten eruit te filteren.
+
+**Wat als mijn werkmap na het filteren nog steeds VBA bevat?**  
+Zorg ervoor dat het bestandspad correct is en controleer of `LoadOptions` correct zijn geconfigureerd.

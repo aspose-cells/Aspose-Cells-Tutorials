@@ -116,16 +116,21 @@ Esta guía le ha guiado a través del uso de Aspose.Cells para .NET para guardar
 ¡Pruebe implementar estas técnicas hoy y mejore su forma de administrar archivos de Excel en .NET!
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es el formato XLSB?**
-   - XLSB, o Libro binario de Excel, es un formato binario introducido con Excel 2007 para reducir el tamaño del archivo y mejorar el rendimiento.
-2. **¿Puedo guardar hojas de trabajo individualmente como XLSB?**
-   - Sí, puede guardar hojas individuales creando instancias de libro de trabajo independientes para cada hoja antes de guardar en formato XLSB.
-3. **¿Aspose.Cells es de uso gratuito?**
-   - Hay una versión de prueba disponible, pero se requiere una licencia para una funcionalidad completa y uso comercial.
-4. **¿En qué se diferencia XLSB del formato tradicional XLSX?**
-   - Los archivos XLSB suelen ser más pequeños y se cargan más rápido que los XLSX debido a su naturaleza binaria.
-5. **¿Cuáles son algunos problemas comunes al guardar como XLSB?**
-   - Asegúrese de que sus datos sean compatibles con las especificaciones de Excel, especialmente con respecto a fórmulas y macros, que pueden no funcionar de forma idéntica en formato XLSB.
+
+**¿Qué es el formato XLSB?**  
+XLSB, o Libro binario de Excel, es un formato binario introducido con Excel 2007 para reducir el tamaño del archivo y mejorar el rendimiento.
+
+**¿Puedo guardar hojas de trabajo individualmente como XLSB?**  
+Sí, puede guardar hojas individuales creando instancias de libro de trabajo independientes para cada hoja antes de guardar en formato XLSB.
+
+**¿Aspose.Cells es de uso gratuito?**  
+Hay una versión de prueba disponible, pero se requiere una licencia para una funcionalidad completa y uso comercial.
+
+**¿En qué se diferencia XLSB del formato tradicional XLSX?**  
+Los archivos XLSB suelen ser más pequeños y se cargan más rápido que los XLSX debido a su naturaleza binaria.
+
+**¿Cuáles son algunos problemas comunes al guardar como XLSB?**  
+Asegúrese de que sus datos sean compatibles con las especificaciones de Excel, especialmente con respecto a fórmulas y macros, que pueden no funcionar de forma idéntica en formato XLSB.
 
 ## Recursos
 Para obtener más información sobre Aspose.Cells para .NET:

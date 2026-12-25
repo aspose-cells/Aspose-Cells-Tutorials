@@ -127,16 +127,21 @@ Dieser Schritt schreibt Ihre optimierte PDF-Datei in das angegebene Verzeichnis.
 In dieser Anleitung haben Sie gelernt, wie Sie eine Excel-Datei in ein `Workbook` Objekt und speichern Sie es als optimiertes PDF mit Aspose.Cells für Java. Diese Fähigkeiten sind in vielen beruflichen Szenarien, in denen Effizienz und Qualität an erster Stelle stehen, von unschätzbarem Wert. Sind Sie bereit, Ihre Fähigkeiten zu vertiefen? Entdecken Sie die erweiterten Funktionen von Aspose.Cells!
 
 ## FAQ-Bereich
-1. **Welche JDK-Version wird mindestens für Aspose.Cells benötigt?**
-   - JDK 8 oder höher.
-2. **Wie reduziere ich die PDF-Dateigröße mit Aspose.Cells?**
-   - Verwenden `PdfSaveOptions` mit Optimierungstypen wie `MINIMUM_SIZE`.
-3. **Kann Aspose.Cells komplexe Excel-Dateien mit Makros verarbeiten?**
-   - Ja, für die volle Funktionalität bestimmter Funktionen ist jedoch möglicherweise eine kostenpflichtige Lizenz erforderlich.
-4. **Gibt es eine Begrenzung für die Anzahl der Arbeitsblätter, die ich in PDF konvertieren kann?**
-   - Keine inhärente Begrenzung, aber die Leistung kann je nach Systemressourcen variieren.
-5. **Wie behebe ich Dateipfadprobleme in Aspose.Cells?**
-   - Stellen Sie sicher, dass alle Verzeichnisse richtig angegeben sind und Ihre Java-Anwendung darauf zugreifen kann.
+
+**Welche JDK-Version wird mindestens für Aspose.Cells benötigt?**  
+JDK 8 oder höher.
+
+**Wie reduziere ich die PDF-Dateigröße mit Aspose.Cells?**  
+Verwenden `PdfSaveOptions` mit Optimierungstypen wie `MINIMUM_SIZE`.
+
+**Kann Aspose.Cells komplexe Excel-Dateien mit Makros verarbeiten?**  
+Ja, für die volle Funktionalität bestimmter Funktionen ist jedoch möglicherweise eine kostenpflichtige Lizenz erforderlich.
+
+**Gibt es eine Begrenzung für die Anzahl der Arbeitsblätter, die ich in PDF konvertieren kann?**  
+Keine inhärente Begrenzung, aber die Leistung kann je nach Systemressourcen variieren.
+
+**Wie behebe ich Dateipfadprobleme in Aspose.Cells?**  
+Stellen Sie sicher, dass alle Verzeichnisse richtig angegeben sind und Ihre Java-Anwendung darauf zugreifen kann.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/cells/java/)

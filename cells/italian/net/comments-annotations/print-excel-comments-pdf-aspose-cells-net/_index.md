@@ -114,20 +114,21 @@ Seguendo questa guida, hai imparato a stampare i commenti da un foglio di lavoro
 **Prossimi passi**: Esplora le funzionalità aggiuntive di Aspose.Cells, come la manipolazione dei dati o la generazione di grafici, per arricchire ulteriormente le tue applicazioni.
 
 ## Sezione FAQ
-1. **Come faccio a installare Aspose.Cells per .NET sul mio sistema?**
-   - Utilizzare la CLI .NET o Package Manager come mostrato sopra.
 
-2. **Posso stampare i commenti all'interno del foglio anziché alla fine?**
-   - Sì, usa `PrintCommentsType.PrintInPlace` per ottenere questo effetto.
+**Come faccio a installare Aspose.Cells per .NET sul mio sistema?**  
+Utilizzare la CLI .NET o Package Manager come mostrato sopra.
 
-3. **Aspose.Cells è gratuito?**
-   - È disponibile una versione di prova, ma per un utilizzo prolungato è necessaria una licenza.
+**Posso stampare i commenti all'interno del foglio anziché alla fine?**  
+Sì, usa `PrintCommentsType.PrintInPlace` per ottenere questo effetto.
 
-4. **Quali formati di file posso esportare da Excel utilizzando Aspose.Cells?**
-   - Supporta numerosi formati, tra cui PDF, XLSX, CSV e altri.
+**Aspose.Cells è gratuito?**  
+È disponibile una versione di prova, ma per un utilizzo prolungato è necessaria una licenza.
 
-5. **Dove posso trovare supporto se riscontro problemi?**
-   - Visita il forum ufficiale di Aspose per supporto alla community e ai professionisti.
+**Quali formati di file posso esportare da Excel utilizzando Aspose.Cells?**  
+Supporta numerosi formati, tra cui PDF, XLSX, CSV e altri.
+
+**Dove posso trovare supporto se riscontro problemi?**  
+Visita il forum ufficiale di Aspose per supporto alla community e ai professionisti.
 
 ## Risorse
 - [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/net/)

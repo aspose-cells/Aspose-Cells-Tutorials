@@ -140,20 +140,20 @@ Próbálja ki ezt a megoldást még ma, és nézze meg, mennyi időt takaríthat
 
 ## GYIK szekció (H2)
 
-1. **Hogyan kezelhetek nagy Excel fájlokat az Aspose.Cells segítségével?** 
-   Fontolja meg a memóriahatékony gyakorlatok alkalmazását, például az adatok streamelését vagy a cellahozzáférési minták optimalizálását.
-   
-2. **Használhatom az Aspose.Cells for .NET-et licenc vásárlása nélkül?**
-   Igen, elkezdheti egy ingyenes próbaverzióval, majd később szükség szerint ideiglenes vagy teljes licencet szerezhet.
+**Hogyan kezelhetek nagy Excel fájlokat az Aspose.Cells segítségével?**  
+Fontolja meg a memóriahatékony gyakorlatok alkalmazását, például az adatok streamelését vagy a cellahozzáférési minták optimalizálását.
 
-3. **Milyen gyakori hibák fordulnak elő a részösszegek alkalmazásakor?**
-   Biztosítsa a `CellArea` helyesen van definiálva a határokon kívüli kivételek elkerülése érdekében.
+**Használhatom az Aspose.Cells for .NET-et licenc vásárlása nélkül?**  
+Igen, elkezdheti egy ingyenes próbaverzióval, majd később szükség szerint ideiglenes vagy teljes licencet szerezhet.
 
-4. **Az Aspose.Cells kompatibilis az összes Excel verzióval?**
-   Igen, számos formátumot támogat, beleértve az XLS, XLSX és CSV fájlokat.
+**Milyen gyakori hibák fordulnak elő a részösszegek alkalmazásakor?**  
+Biztosítsa a `CellArea` helyesen van definiálva a határokon kívüli kivételek elkerülése érdekében.
 
-5. **Hogyan járulhatok hozzá az Aspose közösséghez vagy kaphatok támogatást?**
-   Látogatás [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9) segítségért, vagy ha meg szeretné osztani meglátásait más felhasználókkal.
+**Az Aspose.Cells kompatibilis az összes Excel verzióval?**  
+Igen, számos formátumot támogat, beleértve az XLS, XLSX és CSV fájlokat.
+
+**Hogyan járulhatok hozzá az Aspose közösséghez vagy kaphatok támogatást?**  
+Látogatás [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9) segítségért, vagy ha meg szeretné osztani meglátásait más felhasználókkal.
 
 ## Erőforrás
 

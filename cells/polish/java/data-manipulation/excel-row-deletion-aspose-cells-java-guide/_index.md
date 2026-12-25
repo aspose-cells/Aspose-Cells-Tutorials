@@ -153,16 +153,21 @@ tym samouczku pokazano, jak skutecznie usuwać wiele wierszy z arkusza kalkulacy
 - Zintegruj te operacje w większych aplikacjach, aby obsługiwać złożone zestawy danych.
 
 ## Sekcja FAQ
-1. **Jak skonfigurować Aspose.Cells w projekcie innym niż Maven/Gradle?**
-   - Pobierz plik JAR z [Strona pobierania Aspose](https://releases.aspose.com/cells/java/) i uwzględnij go w ścieżce klas.
-2. **Czy mogę usuwać wiersze na podstawie określonych warunków za pomocą Aspose.Cells?**
-   - Tak, przejrzyj komórki, aby sprawdzić warunki przed usunięciem wierszy programowo.
-3. **Czy istnieje limit liczby wierszy, które mogę usunąć jednocześnie?**
-   - Praktyczne ograniczenia zależą od zasobów Twojego komputera; Aspose.Cells sprawnie obsługuje duże zbiory danych dzięki odpowiedniemu zarządzaniu pamięcią.
-4. **Jak obsługiwać pliki Excela zawierające wiele arkuszy za pomocą Aspose.Cells?**
-   - Uzyskaj dostęp do każdego arkusza według indeksu lub nazwy i wykonaj potrzebne operacje, podobnie jak w przypadku metod pokazanych powyżej.
-5. **Jakie są najczęstsze problemy występujące podczas programowego usuwania wierszy w plikach Excela?**
-   - Do problemów zaliczają się nieprawidłowe indeksy wierszy, uprawnienia dostępu do plików oraz ograniczenia pamięci występujące podczas operacji na dużą skalę.
+
+**Jak skonfigurować Aspose.Cells w projekcie innym niż Maven/Gradle?**  
+Pobierz plik JAR z [Strona pobierania Aspose](https://releases.aspose.com/cells/java/) i uwzględnij go w ścieżce klas.
+
+**Czy mogę usuwać wiersze na podstawie określonych warunków za pomocą Aspose.Cells?**  
+Tak, przejrzyj komórki, aby sprawdzić warunki przed usunięciem wierszy programowo.
+
+**Czy istnieje limit liczby wierszy, które mogę usunąć jednocześnie?**  
+Praktyczne ograniczenia zależą od zasobów Twojego komputera; Aspose.Cells sprawnie obsługuje duże zbiory danych dzięki odpowiedniemu zarządzaniu pamięcią.
+
+**Jak obsługiwać pliki Excela zawierające wiele arkuszy za pomocą Aspose.Cells?**  
+Uzyskaj dostęp do każdego arkusza według indeksu lub nazwy i wykonaj potrzebne operacje, podobnie jak w przypadku metod pokazanych powyżej.
+
+**Jakie są najczęstsze problemy występujące podczas programowego usuwania wierszy w plikach Excela?**  
+Do problemów zaliczają się nieprawidłowe indeksy wierszy, uprawnienia dostępu do plików oraz ograniczenia pamięci występujące podczas operacji na dużą skalę.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells dla Java](https://reference.aspose.com/cells/java/)

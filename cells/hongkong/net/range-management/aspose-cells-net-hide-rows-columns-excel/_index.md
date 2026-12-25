@@ -147,16 +147,20 @@ using (FileStream fstream = new FileStream(SourceDir + "/book1.xls", FileMode.Op
 
 ## 常見問題部分
 
-1. **什麼是 Aspose.Cells for .NET？**
-   - 允許開發人員以程式設計方式建立、操作和呈現 Excel 電子表格的庫。
-2. **我可以將 Aspose.Cells 與其他程式語言一起使用嗎？**
-   - 是的，它支援 Java、C++、Python 等。
-3. **如何取得 Aspose.Cells 的授權？**
-   - 訪問 [Aspose購買頁面](https://purchase.aspose.com/buy) 購買完整許可證或申請臨時許可證。
-4. **隱藏行/列時常見的問題有哪些？**
-   - 確保索引使用和檔案路徑設定正確，以避免運行時錯誤。
-5. **Aspose.Cells 能有效處理大型 Excel 檔案嗎？**
-   - 是的，它針對流讀/寫等功能進行了效能最佳化。
+**什麼是 Aspose.Cells for .NET？**  
+允許開發人員以程式設計方式建立、操作和呈現 Excel 電子表格的庫。
+
+**我可以將 Aspose.Cells 與其他程式語言一起使用嗎？**  
+是的，它支援 Java、C++、Python 等。
+
+**如何取得 Aspose.Cells 的授權？**  
+訪問 [Aspose購買頁面](https://purchase.aspose.com/buy) 購買完整許可證或申請臨時許可證。
+
+**隱藏行/列時常見的問題有哪些？**  
+確保索引使用和檔案路徑設定正確，以避免運行時錯誤。
+
+**Aspose.Cells 能有效處理大型 Excel 檔案嗎？**  
+是的，它針對流讀/寫等功能進行了效能最佳化。
 
 ## 資源
 - [文件](https://reference.aspose.com/cells/net/)

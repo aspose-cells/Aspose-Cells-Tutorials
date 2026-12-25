@@ -144,16 +144,21 @@ Herzlichen Glückwunsch! Sie haben gelernt, wie Sie mit Aspose.Cells für Java K
 **Nächste Schritte:** Versuchen Sie, diese Funktionen in Ihren Projekten zu implementieren, um Datenverwaltungsprozesse zu optimieren.
 
 ## FAQ-Bereich
-1. **Wie beantrage ich eine Lizenz für Aspose.Cells?**
-   - Laden Sie die Lizenzdatei herunter und verwenden Sie die `License` Klasse, wie zuvor gezeigt.
-2. **Kann ich Kommentare für mehrere Listenobjekte gleichzeitig festlegen?**
-   - Ja, iterieren Sie mithilfe einer Schleife über alle Listenobjekte in Ihrem Arbeitsblatt.
-3. **Welche Probleme treten häufig beim Festlegen von Kommentaren auf?**
-   - Stellen Sie sicher, dass die Arbeitsmappe nicht schreibgeschützt ist, und suchen Sie nach gültigen Datenverzeichnissen.
-4. **Ist Aspose.Cells mit anderen Java-Frameworks kompatibel?**
-   - Absolut! Es lässt sich problemlos in Maven, Gradle und verschiedene IDEs integrieren.
-5. **Wie gehe ich effizient mit großen Datensätzen um?**
-   - Nutzen Sie die Stapelverarbeitung und verwalten Sie die Speichereinstellungen entsprechend.
+
+**Wie beantrage ich eine Lizenz für Aspose.Cells?**  
+Laden Sie die Lizenzdatei herunter und verwenden Sie die `License` Klasse, wie zuvor gezeigt.
+
+**Kann ich Kommentare für mehrere Listenobjekte gleichzeitig festlegen?**  
+Ja, iterieren Sie mithilfe einer Schleife über alle Listenobjekte in Ihrem Arbeitsblatt.
+
+**Welche Probleme treten häufig beim Festlegen von Kommentaren auf?**  
+Stellen Sie sicher, dass die Arbeitsmappe nicht schreibgeschützt ist, und suchen Sie nach gültigen Datenverzeichnissen.
+
+**Ist Aspose.Cells mit anderen Java-Frameworks kompatibel?**  
+Absolut! Es lässt sich problemlos in Maven, Gradle und verschiedene IDEs integrieren.
+
+**Wie gehe ich effizient mit großen Datensätzen um?**  
+Nutzen Sie die Stapelverarbeitung und verwalten Sie die Speichereinstellungen entsprechend.
 
 ## Ressourcen
 - [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/java/)

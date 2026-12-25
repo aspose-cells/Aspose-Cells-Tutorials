@@ -155,16 +155,21 @@ Kami telah membahas hal-hal penting untuk membuat bagan gelembung menggunakan As
 - Integrasikan fungsi ini ke dalam proyek C# yang lebih besar atau sistem pelaporan otomatis.
 
 ## GYIK szekció
-1. **Apa itu diagram gelembung?**
-   - Bagan gelembung menampilkan tiga dimensi data, menggunakan sumbu X untuk satu variabel, sumbu Y untuk variabel lain, dan ukuran gelembung untuk mewakili dimensi ketiga.
-2. **Használhatom az Aspose.Cells-t licenc nélkül?**
-   - Ya, Anda dapat menggunakannya dalam mode uji coba dengan beberapa batasan. Untuk fungsionalitas penuh, pertimbangkan untuk memperoleh lisensi sementara atau yang dibeli.
-3. **Bagaimana cara mengubah warna gelembung?**
-   - Warna gelembung dapat disesuaikan menggunakan `chart.NSeries[0].Area.ForegroundColor` properti dalam Aspose.Cells.
-4. **Apakah Aspose.Cells didukung pada semua platform?**
-   - Aspose.Cells untuk .NET mendukung lingkungan Windows, Linux, dan macOS tempat .NET tersedia.
-5. **Bisakah saya mengekspor grafik ke format lain?**
-   - Ya, Aspose.Cells memungkinkan mengekspor grafik ke berbagai format gambar seperti PNG atau JPEG menggunakan `chart.ToImage()` módszer.
+
+**Apa itu diagram gelembung?**  
+Bagan gelembung menampilkan tiga dimensi data, menggunakan sumbu X untuk satu variabel, sumbu Y untuk variabel lain, dan ukuran gelembung untuk mewakili dimensi ketiga.
+
+**Használhatom az Aspose.Cells-t licenc nélkül?**  
+Ya, Anda dapat menggunakannya dalam mode uji coba dengan beberapa batasan. Untuk fungsionalitas penuh, pertimbangkan untuk memperoleh lisensi sementara atau yang dibeli.
+
+**Bagaimana cara mengubah warna gelembung?**  
+Warna gelembung dapat disesuaikan menggunakan `chart.NSeries[0].Area.ForegroundColor` properti dalam Aspose.Cells.
+
+**Apakah Aspose.Cells didukung pada semua platform?**  
+Aspose.Cells untuk .NET mendukung lingkungan Windows, Linux, dan macOS tempat .NET tersedia.
+
+**Bisakah saya mengekspor grafik ke format lain?**  
+Ya, Aspose.Cells memungkinkan mengekspor grafik ke berbagai format gambar seperti PNG atau JPEG menggunakan `chart.ToImage()` módszer.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

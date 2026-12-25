@@ -114,16 +114,22 @@ Für optimale Leistung:
 Sie haben erfolgreich gelernt, wie Sie Aspose.Cells für .NET nutzen, um Excel-Dokumente mit Fortschrittsverfolgung in TIFF-Bilder zu konvertieren. Durch die Nutzung von Rückrufen können Sie steuern, welche Seiten gerendert werden, und erhalten in Echtzeit Einblicke in den Konvertierungsprozess.
 Bereit, deine neuen Fähigkeiten in die Tat umzusetzen? Experimentiere mit verschiedenen Konfigurationen und entdecke die weiteren Funktionen von Aspose.Cells. Viel Spaß beim Programmieren!
 ## FAQ-Bereich
-1. **Wofür wird Aspose.Cells für .NET verwendet?**
-   - Es handelt sich um eine Bibliothek zum Erstellen, Ändern und Rendern von Excel-Dateien in verschiedenen Formaten.
-2. **Wie verarbeite ich große Excel-Dokumente mit Aspose.Cells?**
-   - Optimieren Sie die Speichernutzung, indem Sie Seiten selektiv rendern und Objekte entsorgen, wenn sie nicht mehr benötigt werden.
-3. **Kann ich in andere Formate als TIFF konvertieren?**
-   - Ja, Aspose.Cells unterstützt mehrere Bildtypen, darunter PNG, JPEG, BMP usw.
-4. **Welche Vorteile bietet die Verwendung von Rückrufen bei der Dokumentkonvertierung?**
-   - Rückrufe ermöglichen eine Echtzeitüberwachung und Kontrolle darüber, welche Seiten konvertiert werden, und verbessern so Leistung und Flexibilität.
-5. **Wo bekomme ich Hilfe, wenn ich Probleme mit Aspose.Cells habe?**
-   - Besuchen Sie die [Aspose-Forum](https://forum.aspose.com/c/cells/9) für Unterstützung oder konsultieren Sie deren umfassende [Dokumentation](https://reference.aspose.com/cells/net/).
+
+**Wofür wird Aspose.Cells für .NET verwendet?**  
+Es handelt sich um eine Bibliothek zum Erstellen, Ändern und Rendern von Excel-Dateien in verschiedenen Formaten.
+
+**Wie verarbeite ich große Excel-Dokumente mit Aspose.Cells?**  
+Optimieren Sie die Speichernutzung, indem Sie Seiten selektiv rendern und Objekte entsorgen, wenn sie nicht mehr benötigt werden.
+
+**Kann ich in andere Formate als TIFF konvertieren?**  
+Ja, Aspose.Cells unterstützt mehrere Bildtypen, darunter PNG, JPEG, BMP usw.
+
+**Welche Vorteile bietet die Verwendung von Rückrufen bei der Dokumentkonvertierung?**  
+Rückrufe ermöglichen eine Echtzeitüberwachung und Kontrolle darüber, welche Seiten konvertiert werden, und verbessern so Leistung und Flexibilität.
+
+**Wo bekomme ich Hilfe, wenn ich Probleme mit Aspose.Cells habe?**  
+Besuchen Sie die [Aspose-Forum](https://forum.aspose.com/c/cells/9) für Unterstützung oder konsultieren Sie deren umfassende [Dokumentation](https://reference.aspose.com/cells/net/).
+
 ## Ressourcen
 - **Dokumentation**: Entdecken Sie detaillierte Anleitungen und API-Referenzen unter [Aspose-Dokumentation](https://reference.aspose.com/cells/net/)
 - **Herunterladen**: Holen Sie sich die neueste Version von [Veröffentlichungen](https://releases.aspose.com/cells/net/)

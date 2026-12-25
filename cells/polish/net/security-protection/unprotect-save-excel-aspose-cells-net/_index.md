@@ -142,20 +142,20 @@ Następne kroki obejmują eksplorację bardziej zaawansowanych funkcji, takich j
 
 ## Sekcja FAQ
 
-1. **Co się stanie, jeśli arkusz kalkulacyjny będzie nadal chroniony po uruchomieniu? `Unprotect()`?**
-   - Upewnij się, że nie ma żadnych dodatkowych zabezpieczeń, np. haseł na poziomie skoroszytu.
-   
-2. **Czy mogę zapisać pliki Excela w formatach innych niż Excel 97-2003?**
-   - Tak, Aspose.Cells obsługuje różne formaty, w tym XLSX, CSV i inne.
+**Co się stanie, jeśli arkusz kalkulacyjny będzie nadal chroniony po uruchomieniu? `Unprotect()`?**  
+Upewnij się, że nie ma żadnych dodatkowych zabezpieczeń, np. haseł na poziomie skoroszytu.
 
-3. **Jak efektywnie obsługiwać duże pliki Excela za pomocą Aspose.Cells?**
-   - Stosuj praktyki oszczędzające pamięć, takie jak przesyłanie strumieniowe danych, zamiast ładowania całych skoroszytów do pamięci.
+**Czy mogę zapisać pliki Excela w formatach innych niż Excel 97-2003?**  
+Tak, Aspose.Cells obsługuje różne formaty, w tym XLSX, CSV i inne.
 
-4. **Czy konieczne jest posiadanie licencji na wszystkie funkcjonalności?**
-   - Niektóre zaawansowane funkcje wymagają ważnej licencji, ale podstawowe operacje można przetestować, korzystając z bezpłatnej wersji próbnej.
+**Jak efektywnie obsługiwać duże pliki Excela za pomocą Aspose.Cells?**  
+Stosuj praktyki oszczędzające pamięć, takie jak przesyłanie strumieniowe danych, zamiast ładowania całych skoroszytów do pamięci.
 
-5. **Co zrobić, jeśli podczas pracy ze skoroszytem napotkam błędy?**
-   - Sprawdź komunikaty o błędach pod kątem wskazówek i zapoznaj się z [Dokumentacja Aspose'a](https://reference.aspose.com/cells/net/) Lub [forum wsparcia](https://forum.aspose.com/c/cells/9).
+**Czy konieczne jest posiadanie licencji na wszystkie funkcjonalności?**  
+Niektóre zaawansowane funkcje wymagają ważnej licencji, ale podstawowe operacje można przetestować, korzystając z bezpłatnej wersji próbnej.
+
+**Co zrobić, jeśli podczas pracy ze skoroszytem napotkam błędy?**  
+Sprawdź komunikaty o błędach pod kątem wskazówek i zapoznaj się z [Dokumentacja Aspose'a](https://reference.aspose.com/cells/net/) Lub [forum wsparcia](https://forum.aspose.com/c/cells/9).
 
 ## Zasoby
 

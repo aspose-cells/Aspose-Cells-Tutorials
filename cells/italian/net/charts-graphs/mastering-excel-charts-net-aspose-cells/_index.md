@@ -154,20 +154,20 @@ I prossimi passi prevedono l'esplorazione di altre funzionalità di Aspose.Cells
 
 ## Sezione FAQ
 
-1. **Come posso gestire file Excel di grandi dimensioni con Aspose.Cells?**
-   - Se possibile, utilizzare tecniche di gestione efficiente della memoria ed elaborare i dati in blocchi.
+**Come posso gestire file Excel di grandi dimensioni con Aspose.Cells?**  
+Se possibile, utilizzare tecniche di gestione efficiente della memoria ed elaborare i dati in blocchi.
 
-2. **Posso modificare le proprietà del grafico utilizzando Aspose.Cells?**
-   - Sì, Aspose.Cells offre ampie capacità di manipolazione dei grafici.
+**Posso modificare le proprietà del grafico utilizzando Aspose.Cells?**  
+Sì, Aspose.Cells offre ampie capacità di manipolazione dei grafici.
 
-3. **Per utilizzare Aspose.Cells è necessaria l'installazione di Microsoft Office?**
-   - No, Aspose.Cells funziona indipendentemente da Microsoft Office.
+**Per utilizzare Aspose.Cells è necessaria l'installazione di Microsoft Office?**  
+No, Aspose.Cells funziona indipendentemente da Microsoft Office.
 
-4. **Quali sono le opzioni di licenza per Aspose.Cells?**
-   - Puoi scegliere tra una prova gratuita, una licenza temporanea oppure acquistare una licenza completa.
+**Quali sono le opzioni di licenza per Aspose.Cells?**  
+Puoi scegliere tra una prova gratuita, una licenza temporanea oppure acquistare una licenza completa.
 
-5. **Come posso risolvere i problemi di caricamento delle cartelle di lavoro?**
-   - Assicurarsi che i percorsi dei file siano corretti e controllare eventuali eccezioni generate durante il processo di caricamento.
+**Come posso risolvere i problemi di caricamento delle cartelle di lavoro?**  
+Assicurarsi che i percorsi dei file siano corretti e controllare eventuali eccezioni generate durante il processo di caricamento.
 
 ## Risorse
 

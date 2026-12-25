@@ -149,16 +149,20 @@ Redo att implementera dessa strategier i dina projekt? Kom igång idag!
 
 ## FAQ-sektion
 
-1. **Vad används Aspose.Cells för Java till?**
-   - Det är ett kraftfullt bibliotek för att hantera Excel-filer programmatiskt, perfekt för att automatisera uppgifter och integrera med andra applikationer.
-2. **Hur hanterar jag minne när jag använder Aspose.Cells?**
-   - Ring alltid `dispose()` metod efter att arbetsboksoperationer har slutförts för att frigöra resurser.
-3. **Kan jag använda Aspose.Cells utan att köpa en licens?**
-   - Ja, du kan börja med en [gratis provperiod](https://releases.aspose.com/cells/java/) för utvärderingsändamål.
-4. **Vilka är några vanliga problem när man använder Aspose.Cells?**
-   - Vanliga utmaningar inkluderar minneshantering och resursläckor, vilket kan mildras genom korrekt kassering av arbetsboksinstanser.
-5. **Hur integrerar jag Aspose.Cells med andra Java-applikationer?**
-   - Använd Maven eller Gradle för att lägga till beroenden och följ initialiseringsstegen som beskrivs i den här guiden.
+**Vad används Aspose.Cells för Java till?**  
+Det är ett kraftfullt bibliotek för att hantera Excel-filer programmatiskt, perfekt för att automatisera uppgifter och integrera med andra applikationer.
+
+**Hur hanterar jag minne när jag använder Aspose.Cells?**  
+Ring alltid `dispose()` metod efter att arbetsboksoperationer har slutförts för att frigöra resurser.
+
+**Kan jag använda Aspose.Cells utan att köpa en licens?**  
+Ja, du kan börja med en [gratis provperiod](https://releases.aspose.com/cells/java/) för utvärderingsändamål.
+
+**Vilka är några vanliga problem när man använder Aspose.Cells?**  
+Vanliga utmaningar inkluderar minneshantering och resursläckor, vilket kan mildras genom korrekt kassering av arbetsboksinstanser.
+
+**Hur integrerar jag Aspose.Cells med andra Java-applikationer?**  
+Använd Maven eller Gradle för att lägga till beroenden och följ initialiseringsstegen som beskrivs i den här guiden.
 
 ## Resurser
 

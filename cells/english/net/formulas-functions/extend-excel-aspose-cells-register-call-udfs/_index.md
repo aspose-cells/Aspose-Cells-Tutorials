@@ -126,16 +126,21 @@ To optimize performance:
 You are now equipped to extend Excel's capabilities using Aspose.Cells to register and call UDFs from add-ins. Explore more advanced features like conditional formatting or data import/export with Aspose.Cells for further enhancements.
 
 ## FAQ Section
-1. **How do I handle errors in my UDF?**
-   - Implement error handling within the function itself to manage exceptions gracefully.
-2. **Can I use these UDFs across different Excel versions?**
-   - Yes, as long as they are compatible with your target Excel version.
-3. **What's the best way to debug UDFs in Aspose.Cells?**
-   - Use logging or output cells within your workbook for intermediate results during testing.
-4. **Can I register multiple add-ins at once?**
-   - Yes, call `RegisterAddInFunction` multiple times with different paths and names.
-5. **How do I ensure my UDFs are secure?**
-   - Follow best practices for coding security within your functions to prevent vulnerabilities.
+
+**How do I handle errors in my UDF?**  
+Implement error handling within the function itself to manage exceptions gracefully.
+
+**Can I use these UDFs across different Excel versions?**  
+Yes, as long as they are compatible with your target Excel version.
+
+**What's the best way to debug UDFs in Aspose.Cells?**  
+Use logging or output cells within your workbook for intermediate results during testing.
+
+**Can I register multiple add-ins at once?**  
+Yes, call `RegisterAddInFunction` multiple times with different paths and names.
+
+**How do I ensure my UDFs are secure?**  
+Follow best practices for coding security within your functions to prevent vulnerabilities.
 
 ## Resources
 - [Aspose.Cells Documentation](https://reference.aspose.com/cells/net/)

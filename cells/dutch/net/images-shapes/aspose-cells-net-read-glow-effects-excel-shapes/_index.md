@@ -133,20 +133,20 @@ Probeer deze technieken in uw projecten te implementeren en zie hoe ze uw Excel-
 
 ## FAQ-sectie
 
-1. **Wat is het doel van het lezen van gloei-effecten van Excel-vormen?**
-   - Het lezen van gloei-effecten maakt programmatische manipulatie mogelijk, waardoor een consistente opmaak in alle documenten wordt gegarandeerd.
+**Wat is het doel van het lezen van gloei-effecten van Excel-vormen?**  
+Het lezen van gloei-effecten maakt programmatische manipulatie mogelijk, waardoor een consistente opmaak in alle documenten wordt gegarandeerd.
 
-2. **Kan ik Aspose.Cells gebruiken zonder licentie?**
-   - Ja, u kunt beginnen met een gratis proefversie of tijdelijke licentie om de functies te evalueren.
+**Kan ik Aspose.Cells gebruiken zonder licentie?**  
+Ja, u kunt beginnen met een gratis proefversie of tijdelijke licentie om de functies te evalueren.
 
-3. **Hoe verwerk ik meerdere vormen in een Excel-bestand?**
-   - Loop door de `Shapes` verzameling van het werkblad en pas je logica toe op elke vorm.
+**Hoe verwerk ik meerdere vormen in een Excel-bestand?**  
+Loop door de `Shapes` verzameling van het werkblad en pas je logica toe op elke vorm.
 
-4. **Wat zijn enkele veelvoorkomende problemen bij het werken met Aspose.Cells?**
-   - Zorg ervoor dat u naar de juiste versie van de bibliotheek verwijst, aangezien er tussen versies mogelijk wijzigingen optreden die fouten veroorzaken.
+**Wat zijn enkele veelvoorkomende problemen bij het werken met Aspose.Cells?**  
+Zorg ervoor dat u naar de juiste versie van de bibliotheek verwijst, aangezien er tussen versies mogelijk wijzigingen optreden die fouten veroorzaken.
 
-5. **Is het mogelijk om gloei-effecten aan te passen nadat ik ze heb gelezen?**
-   - Ja, met Aspose.Cells kunt u bestaande vormeigenschappen aanpassen, inclusief gloei-effecten.
+**Is het mogelijk om gloei-effecten aan te passen nadat ik ze heb gelezen?**  
+Ja, met Aspose.Cells kunt u bestaande vormeigenschappen aanpassen, inclusief gloei-effecten.
 
 ## Bronnen
 - [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/)

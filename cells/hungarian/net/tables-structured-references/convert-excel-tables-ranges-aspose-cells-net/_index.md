@@ -128,20 +128,20 @@ Készen állsz arra, hogy újonnan megszerzett tudásodat a gyakorlatban is alka
 
 ## GYIK szekció
 
-1. **Több táblázatot is konvertálhatok egyszerre?**
-   - Igen, ismételje meg a `ListObjects` gyűjtés és alkalmazás `ConvertToRange()` minden egyes asztalon.
-   
-2. **Befolyásolja-e a táblázat tartomnyá konvertálása a meglévő képleteket?**
-   - A képletek változatlanok maradnak, mivel az új tartománystruktúra alapján újraszámításra kerülnek.
+**Több táblázatot is konvertálhatok egyszerre?**  
+Igen, ismételje meg a `ListObjects` gyűjtés és alkalmazás `ConvertToRange()` minden egyes asztalon.
 
-3. **Hogyan kezelhetek nagyméretű Excel fájlokat hatékonyan az Aspose.Cells segítségével?**
-   - Használja a streaming és a kötegelt feldolgozási technikákat a memóriahasználat hatékony kezeléséhez.
+**Befolyásolja-e a táblázat tartomnyá konvertálása a meglévő képleteket?**  
+A képletek változatlanok maradnak, mivel az új tartománystruktúra alapján újraszámításra kerülnek.
 
-4. **Lehetséges egy tartományt visszaállítani táblázattá az Aspose.Cells használatával?**
-   - Bár közvetlenül nem támogatott, programozottan újra létrehozhatja a táblaszerkezetet a rendelkezésre álló metódusok használatával.
+**Hogyan kezelhetek nagyméretű Excel fájlokat hatékonyan az Aspose.Cells segítségével?**  
+Használja a streaming és a kötegelt feldolgozási technikákat a memóriahasználat hatékony kezeléséhez.
 
-5. **Milyen gyakori problémák merülnek fel táblázatok tartományokká konvertálásakor?**
-   - A váratlan eredmények elkerülése érdekében a konvertálás előtt győződjön meg arról, hogy a táblázatban található összes adat egységesen van formázva.
+**Lehetséges egy tartományt visszaállítani táblázattá az Aspose.Cells használatával?**  
+Bár közvetlenül nem támogatott, programozottan újra létrehozhatja a táblaszerkezetet a rendelkezésre álló metódusok használatával.
+
+**Milyen gyakori problémák merülnek fel táblázatok tartományokká konvertálásakor?**  
+A váratlan eredmények elkerülése érdekében a konvertálás előtt győződjön meg arról, hogy a táblázatban található összes adat egységesen van formázva.
 
 ## Erőforrás
 

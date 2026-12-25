@@ -128,16 +128,21 @@ Trong hướng dẫn này, bạn đã học cách khai thác sức mạnh của 
 Các bước tiếp theo bao gồm tìm hiểu sâu hơn về các chức năng khác của Aspose.Cells hoặc tích hợp giải pháp này vào các dự án lớn hơn.
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Cells dành cho .NET là gì?**
-   - Một thư viện mạnh mẽ để xử lý các tệp Excel theo chương trình, cung cấp nhiều tính năng như tạo bảng tính, quản lý dữ liệu và định dạng.
-2. **Làm thế nào để cài đặt Aspose.Cells vào dự án của tôi?**
-   - Sử dụng .NET CLI hoặc Package Manager Console như mô tả trong phần thiết lập ở trên.
-3. **Tôi có thể thêm chú thích vào nhiều ô cùng lúc không?**
-   - Có, lặp lại qua một loạt các ô và sử dụng `Comments.Add` cho mỗi tế bào mục tiêu.
-4. **Có những tùy chọn tùy chỉnh nào cho bình luận?**
-   - Bạn có thể điều chỉnh căn chỉnh văn bản, màu phông chữ, màu nền và nhiều tùy chọn khác bằng API phong phú của Aspose.Cells.
-5. **Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả?**
-   - Sử dụng tính năng phát trực tuyến và quản lý bộ nhớ hiệu quả bằng cách loại bỏ các đối tượng khi không còn cần thiết.
+
+**Aspose.Cells dành cho .NET là gì?**  
+Một thư viện mạnh mẽ để xử lý các tệp Excel theo chương trình, cung cấp nhiều tính năng như tạo bảng tính, quản lý dữ liệu và định dạng.
+
+**Làm thế nào để cài đặt Aspose.Cells vào dự án của tôi?**  
+Sử dụng .NET CLI hoặc Package Manager Console như mô tả trong phần thiết lập ở trên.
+
+**Tôi có thể thêm chú thích vào nhiều ô cùng lúc không?**  
+Có, lặp lại qua một loạt các ô và sử dụng `Comments.Add` cho mỗi tế bào mục tiêu.
+
+**Có những tùy chọn tùy chỉnh nào cho bình luận?**  
+Bạn có thể điều chỉnh căn chỉnh văn bản, màu phông chữ, màu nền và nhiều tùy chọn khác bằng API phong phú của Aspose.Cells.
+
+**Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả?**  
+Sử dụng tính năng phát trực tuyến và quản lý bộ nhớ hiệu quả bằng cách loại bỏ các đối tượng khi không còn cần thiết.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/)

@@ -140,20 +140,20 @@ Untuk penjelajahan lebih jauh, pertimbangkan untuk mendalami fitur yang lebih ca
 
 ## GYIK szekció
 
-1. **Bagaimana cara menangani pengecualian saat membuat rentang gabungan?**
-   - Gunakan blok try-catch di sekitar kode Anda untuk mengelola potensi kesalahan dengan baik.
+**Bagaimana cara menangani pengecualian saat membuat rentang gabungan?**  
+Gunakan blok try-catch di sekitar kode Anda untuk mengelola potensi kesalahan dengan baik.
 
-2. **Bisakah saya menggabungkan rentang dari lembar yang berbeda menggunakan Aspose.Cells?**
-   - Tidak, rentang gabungan harus berada dalam lembar kerja yang sama.
+**Bisakah saya menggabungkan rentang dari lembar yang berbeda menggunakan Aspose.Cells?**  
+Tidak, rentang gabungan harus berada dalam lembar kerja yang sama.
 
-3. **Apa yang terjadi jika rentang yang ditentukan tumpang tindih dalam suatu kesatuan?**
-   - Sel yang bertumpang tindih akan berisi nilai yang ditetapkan untuk rentang gabungan.
+**Apa yang terjadi jika rentang yang ditentukan tumpang tindih dalam suatu kesatuan?**  
+Sel yang bertumpang tindih akan berisi nilai yang ditetapkan untuk rentang gabungan.
 
-4. **Apakah ada dukungan untuk menggabungkan bentuk non-persegi panjang?**
-   - Ya, Aspose.Cells menangani penyatuan bentuk kompleks dengan mulus.
+**Apakah ada dukungan untuk menggabungkan bentuk non-persegi panjang?**  
+Ya, Aspose.Cells menangani penyatuan bentuk kompleks dengan mulus.
 
-5. **Bagaimana cara memperbarui rentang serikat yang ada secara dinamis?**
-   - Buat ulang atau modifikasi `UnionRange` objek sesuai kebutuhan dan menyimpan perubahan menggunakan buku kerja `save` módszer.
+**Bagaimana cara memperbarui rentang serikat yang ada secara dinamis?**  
+Buat ulang atau modifikasi `UnionRange` objek sesuai kebutuhan dan menyimpan perubahan menggunakan buku kerja `save` módszer.
 
 ## Erőforrás
 

@@ -175,16 +175,21 @@ Kísérletezz összetettebb könyvjelző-struktúrák hozzáadásával, vagy int
 **Cselekvésre ösztönzés**Próbáld ki ezeket a megoldásokat a projektjeidben, és nézd meg, hogyan alakítják át az adatok hozzáférhetőségét!
 
 ## GYIK szekció
-1. **Hogyan telepíthetem az Aspose.Cells-t Java-hoz?**
-   - Használj Mavent vagy Gradle-t a függőség beillesztéséhez a fent látható módon.
-2. **Használhatom ezt régebbi Excel-fájlokkal?**
-   - Igen, az Aspose.Cells számos fájlformátumot és verziót támogat.
-3. **Mi van, ha a könyvjelzőim nem jelennek meg a PDF-ben?**
-   - Győződjön meg arról, hogy a mentési beállítások helyesen vannak beállítva, hogy tartalmazzák a könyvjelzőket.
-4. **Hogyan kezelhetem hatékonyan a nagyméretű Excel munkafüzeteket?**
-   - Optimalizálja az adatszerkezetet és alkalmazza a memóriakezelési technikákat.
-5. **Van-e korlátozás arra vonatkozóan, hogy hány alkönyvjelzőt hozhatok létre?**
-   - Nincs szigorú korlátozás, de vegye figyelembe az olvashatóságra és a teljesítményre gyakorolt hatásokat.
+
+**Hogyan telepíthetem az Aspose.Cells-t Java-hoz?**  
+Használj Mavent vagy Gradle-t a függőség beillesztéséhez a fent látható módon.
+
+**Használhatom ezt régebbi Excel-fájlokkal?**  
+Igen, az Aspose.Cells számos fájlformátumot és verziót támogat.
+
+**Mi van, ha a könyvjelzőim nem jelennek meg a PDF-ben?**  
+Győződjön meg arról, hogy a mentési beállítások helyesen vannak beállítva, hogy tartalmazzák a könyvjelzőket.
+
+**Hogyan kezelhetem hatékonyan a nagyméretű Excel munkafüzeteket?**  
+Optimalizálja az adatszerkezetet és alkalmazza a memóriakezelési technikákat.
+
+**Van-e korlátozás arra vonatkozóan, hogy hány alkönyvjelzőt hozhatok létre?**  
+Nincs szigorú korlátozás, de vegye figyelembe az olvashatóságra és a teljesítményre gyakorolt hatásokat.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

@@ -178,20 +178,20 @@ Workbook workbook = new Workbook();
 
 ## 常見問題部分
 
-1. **如何安裝 Aspose.Cells？**
-   - 使用 NuGet 套件管理器或 .NET CLI，如設定部分所示。
-   
-2. **我可以在沒有許可證的情況下使用 Aspose.Cells 嗎？**
-   - 是的，但有限制。取得臨時或商業許可證以獲得全部功能。
+**如何安裝 Aspose.Cells？**  
+使用 NuGet 套件管理器或 .NET CLI，如設定部分所示。
 
-3. **Aspose.Cells 支援哪些圖表類型？**
-   - 各種類型包括長條圖、折線圖、圓餅圖等。
+**我可以在沒有許可證的情況下使用 Aspose.Cells 嗎？**  
+是的，但有限制。取得臨時或商業許可證以獲得全部功能。
 
-4. **如何更改圖表中的系列類型？**
-   - 修改 `Type` 如圖所示，這是 NSeries 物件的屬性。
+**Aspose.Cells 支援哪些圖表類型？**  
+各種類型包括長條圖、折線圖、圓餅圖等。
 
-5. **在哪裡可以找到 Aspose.Cells 的文件？**
-   - 訪問 [Aspose 文檔](https://reference.aspose.com/cells/net/) 以獲得詳細的指南和範例。
+**如何更改圖表中的系列類型？**  
+修改 `Type` 如圖所示，這是 NSeries 物件的屬性。
+
+**在哪裡可以找到 Aspose.Cells 的文件？**  
+訪問 [Aspose 文檔](https://reference.aspose.com/cells/net/) 以獲得詳細的指南和範例。
 
 ## 資源
 

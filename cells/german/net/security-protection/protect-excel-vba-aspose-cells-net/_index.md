@@ -136,20 +136,20 @@ Sie haben gelernt, wie Sie mit Aspose.Cells für .NET auf VBA-Projekte in Excel-
 
 ## FAQ-Bereich
 
-1. **Wie erhalte ich eine temporäre Lizenz für Aspose.Cells?**
-   - Besuchen [dieser Link](https://purchase.aspose.com/temporary-license/) um eine vorläufige Lizenz anzufordern.
+**Wie erhalte ich eine temporäre Lizenz für Aspose.Cells?**  
+Besuchen [dieser Link](https://purchase.aspose.com/temporary-license/) um eine vorläufige Lizenz anzufordern.
 
-2. **Kann ich Aspose.Cells in jeder .NET-Anwendung verwenden?**
-   - Ja, es unterstützt verschiedene .NET-Anwendungen, einschließlich Web- und Desktop-Projekte.
+**Kann ich Aspose.Cells in jeder .NET-Anwendung verwenden?**  
+Ja, es unterstützt verschiedene .NET-Anwendungen, einschließlich Web- und Desktop-Projekte.
 
-3. **Gibt es Unterstützung für 32-Bit- und 64-Bit-Plattformen?**
-   - Absolut! Aspose.Cells funktioniert nahtlos über verschiedene Plattformarchitekturen hinweg.
+**Gibt es Unterstützung für 32-Bit- und 64-Bit-Plattformen?**  
+Absolut! Aspose.Cells funktioniert nahtlos über verschiedene Plattformarchitekturen hinweg.
 
-4. **Welche Vorteile bietet der Schutz eines VBA-Projekts?**
-   - Es verhindert unbefugte Änderungen und gewährleistet Datenintegrität und -sicherheit.
+**Welche Vorteile bietet der Schutz eines VBA-Projekts?**  
+Es verhindert unbefugte Änderungen und gewährleistet Datenintegrität und -sicherheit.
 
-5. **Wie kann ich die Leistung bei der Verwendung großer Excel-Dateien optimieren?**
-   - Implementieren Sie bewährte Methoden zur Speicherverwaltung, beispielsweise das umgehende Entsorgen nicht verwendeter Objekte.
+**Wie kann ich die Leistung bei der Verwendung großer Excel-Dateien optimieren?**  
+Implementieren Sie bewährte Methoden zur Speicherverwaltung, beispielsweise das umgehende Entsorgen nicht verwendeter Objekte.
 
 ## Ressourcen
 - [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/)

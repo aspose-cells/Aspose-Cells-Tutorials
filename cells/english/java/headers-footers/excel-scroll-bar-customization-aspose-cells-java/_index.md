@@ -148,16 +148,21 @@ By leveraging Aspose.Cells for Java, you can easily customize scroll bar setting
 - Join the [Aspose Support Forum](https://forum.aspose.com/c/cells/9) for community assistance and updates
 
 ## FAQ Section
-1. **How do I set up Aspose.Cells in my Java project?**
-   - Use Maven or Gradle dependencies to add Aspose.Cells, ensuring your `pom.xml` or `build.gradle` is updated accordingly.
-2. **Can I use this feature with other versions of Excel files (e.g., .xlsx)?**
-   - Yes, Aspose.Cells supports multiple file formats including `.xls` and `.xlsx`.
-3. **What if the scroll bars do not hide as expected?**
-   - Check your workbook path, ensure dependencies are correctly configured, and consult Aspose documentation for troubleshooting.
-4. **Is there a cost to using Aspose.Cells?**
-   - A free trial is available; you can also obtain a temporary license or purchase full access based on your needs.
-5. **How do I integrate these settings into my existing Java application?**
-   - Incorporate the sample code provided, adjusting file paths and settings as required for seamless integration.
+
+**How do I set up Aspose.Cells in my Java project?**  
+Use Maven or Gradle dependencies to add Aspose.Cells, ensuring your `pom.xml` or `build.gradle` is updated accordingly.
+
+**Can I use this feature with other versions of Excel files (e.g., .xlsx)?**  
+Yes, Aspose.Cells supports multiple file formats including `.xls` and `.xlsx`.
+
+**What if the scroll bars do not hide as expected?**  
+Check your workbook path, ensure dependencies are correctly configured, and consult Aspose documentation for troubleshooting.
+
+**Is there a cost to using Aspose.Cells?**  
+A free trial is available; you can also obtain a temporary license or purchase full access based on your needs.
+
+**How do I integrate these settings into my existing Java application?**  
+Incorporate the sample code provided, adjusting file paths and settings as required for seamless integration.
 
 ## Resources
 - [Aspose.Cells Documentation](https://reference.aspose.com/cells/java/)

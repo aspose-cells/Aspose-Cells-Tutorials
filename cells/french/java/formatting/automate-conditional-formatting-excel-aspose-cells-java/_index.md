@@ -157,16 +157,21 @@ Dans ce tutoriel, vous avez appris à utiliser Aspose.Cells pour Java pour crée
 Les prochaines étapes incluent l’expérimentation de différents types de conditions et l’exploration d’autres fonctionnalités offertes par la bibliothèque Aspose.Cells.
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Cells pour Java ?** 
-   Une bibliothèque puissante pour gérer les fichiers Excel par programmation en Java.
-2. **Puis-je appliquer plusieurs règles de mise en forme conditionnelle ?**
-   Oui, vous pouvez ajouter autant de règles que nécessaire en utilisant `ConditionalFormattingCollection`.
-3. **Comment gérer de grands ensembles de données avec Aspose.Cells ?**
-   Optimisez en limitant le nombre de conditions appliquées et en gérant efficacement l'utilisation de la mémoire.
-4. **L'utilisation d'Aspose.Cells pour Java est-elle payante ?**
-   Bien qu'il offre un essai gratuit, une utilisation à long terme nécessite l'achat d'une licence.
-5. **Où puis-je trouver plus de ressources sur Aspose.Cells pour Java ?**
-   Visitez le [documentation officielle](https://reference.aspose.com/cells/java/) et forum de support.
+
+**Qu'est-ce qu'Aspose.Cells pour Java ?**  
+Une bibliothèque puissante pour gérer les fichiers Excel par programmation en Java.
+
+**Puis-je appliquer plusieurs règles de mise en forme conditionnelle ?**  
+Oui, vous pouvez ajouter autant de règles que nécessaire en utilisant `ConditionalFormattingCollection`.
+
+**Comment gérer de grands ensembles de données avec Aspose.Cells ?**  
+Optimisez en limitant le nombre de conditions appliquées et en gérant efficacement l'utilisation de la mémoire.
+
+**L'utilisation d'Aspose.Cells pour Java est-elle payante ?**  
+Bien qu'il offre un essai gratuit, une utilisation à long terme nécessite l'achat d'une licence.
+
+**Où puis-je trouver plus de ressources sur Aspose.Cells pour Java ?**  
+Visitez le [documentation officielle](https://reference.aspose.com/cells/java/) et forum de support.
 
 ## Ressources
 - Documentation: [Référence Java Aspose.Cells](https://reference.aspose.com/cells/java/)

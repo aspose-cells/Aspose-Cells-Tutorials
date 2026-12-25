@@ -147,16 +147,21 @@ Otwieranie plików Excel 95/5.0 XLS przy użyciu Aspose.Cells Java to prosty pro
 **Wezwanie do działania:** Wypróbuj to rozwiązanie już dziś i wykorzystaj w pełni potencjał obsługi starszych plików Excel w swoich aplikacjach Java!
 
 ## Sekcja FAQ
-1. **Czy mogę używać Aspose.Cells z innymi formatami plików?**
-   - Tak, Aspose.Cells obsługuje szeroką gamę formatów plików, w tym XLSX, CSV i inne.
-2. **Jakie są najczęstsze problemy przy otwieraniu plików XLS?**
-   - Błędy ścieżki lub brakujące zależności mogą powodować problemy z ładowaniem plików.
-3. **Czy stosowanie Aspose.Cells w przypadku dużych zbiorów danych wiąże się z jakimś obciążeniem wydajności?**
-   - Chociaż Aspose.Cells jest zoptymalizowany pod kątem wydajności, warto rozważyć zastosowanie przetwarzania wsadowego w przypadku bardzo dużych zestawów danych, aby skutecznie zarządzać wykorzystaniem zasobów.
-4. **Jak radzić sobie z wyjątkami podczas otwierania pliku Excel?**
-   - Stosuj bloki try-catch w kodzie, aby sprawnie obsługiwać wszelkie potencjalne błędy występujące podczas operacji na plikach.
-5. **Gdzie mogę znaleźć więcej dokumentacji na temat funkcji Aspose.Cells?**
-   - Szczegółowa dokumentacja jest dostępna pod adresem [Dokumentacja Aspose](https://reference.aspose.com/cells/java/).
+
+**Czy mogę używać Aspose.Cells z innymi formatami plików?**  
+Tak, Aspose.Cells obsługuje szeroką gamę formatów plików, w tym XLSX, CSV i inne.
+
+**Jakie są najczęstsze problemy przy otwieraniu plików XLS?**  
+Błędy ścieżki lub brakujące zależności mogą powodować problemy z ładowaniem plików.
+
+**Czy stosowanie Aspose.Cells w przypadku dużych zbiorów danych wiąże się z jakimś obciążeniem wydajności?**  
+Chociaż Aspose.Cells jest zoptymalizowany pod kątem wydajności, warto rozważyć zastosowanie przetwarzania wsadowego w przypadku bardzo dużych zestawów danych, aby skutecznie zarządzać wykorzystaniem zasobów.
+
+**Jak radzić sobie z wyjątkami podczas otwierania pliku Excel?**  
+Stosuj bloki try-catch w kodzie, aby sprawnie obsługiwać wszelkie potencjalne błędy występujące podczas operacji na plikach.
+
+**Gdzie mogę znaleźć więcej dokumentacji na temat funkcji Aspose.Cells?**  
+Szczegółowa dokumentacja jest dostępna pod adresem [Dokumentacja Aspose](https://reference.aspose.com/cells/java/).
 
 ## Zasoby
 - **Dokumentacja**:Przeglądaj kompleksowe przewodniki i odniesienia do API [Tutaj](https://reference.aspose.com/cells/java/).

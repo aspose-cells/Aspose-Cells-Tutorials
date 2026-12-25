@@ -126,16 +126,21 @@ Teraz powinieneś czuć się komfortowo, dostosowując legendy wykresów za pomo
 **Następne kroki**: Spróbuj wdrożyć to rozwiązanie w swoim kolejnym projekcie lub zapoznaj się z bardziej zaawansowanymi opcjami dostosowywania dostępnymi w Aspose.Cells.
 
 ## Sekcja FAQ
-1. **Jak ubiegać się o tymczasową licencję?**
-   - Odwiedź [Licencja tymczasowa Aspose](https://purchase.aspose.com/temporary-license/) i postępuj zgodnie z instrukcjami, aby zastosować ją w swoim kodzie.
-2. **Czy mogę używać tej funkcji w przypadku plików Excela z różnych wersji?**
-   - Tak, Aspose.Cells obsługuje różne formaty Excela, w tym XLSX, XLS itp.
-3. **Co mam zrobić, jeśli indeks wykresu jest niepoprawny?**
-   - Sprawdź dokładnie skoroszyt, aby mieć pewność, że uzyskujesz dostęp do właściwego wykresu według jego indeksu.
-4. **Jak mogę zoptymalizować wydajność w przypadku dużych zbiorów danych?**
-   - Rozważ użycie opcji przesyłania strumieniowego Aspose.Cells i załaduj tylko niezbędną część danych.
-5. **Gdzie mogę znaleźć więcej dokumentacji na temat Aspose.Cells?**
-   - Odwiedzać [Dokumentacja Aspose](https://reference.aspose.com/cells/java/) aby uzyskać kompleksowe przewodniki i odniesienia do API.
+
+**Jak ubiegać się o tymczasową licencję?**  
+Odwiedź [Licencja tymczasowa Aspose](https://purchase.aspose.com/temporary-license/) i postępuj zgodnie z instrukcjami, aby zastosować ją w swoim kodzie.
+
+**Czy mogę używać tej funkcji w przypadku plików Excela z różnych wersji?**  
+Tak, Aspose.Cells obsługuje różne formaty Excela, w tym XLSX, XLS itp.
+
+**Co mam zrobić, jeśli indeks wykresu jest niepoprawny?**  
+Sprawdź dokładnie skoroszyt, aby mieć pewność, że uzyskujesz dostęp do właściwego wykresu według jego indeksu.
+
+**Jak mogę zoptymalizować wydajność w przypadku dużych zbiorów danych?**  
+Rozważ użycie opcji przesyłania strumieniowego Aspose.Cells i załaduj tylko niezbędną część danych.
+
+**Gdzie mogę znaleźć więcej dokumentacji na temat Aspose.Cells?**  
+Odwiedzać [Dokumentacja Aspose](https://reference.aspose.com/cells/java/) aby uzyskać kompleksowe przewodniki i odniesienia do API.
 
 ## Zasoby
 - **Dokumentacja**:Odkryj pełne możliwości na [Aspose Cells Java Reference](https://reference.aspose.com/cells/java/).

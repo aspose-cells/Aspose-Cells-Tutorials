@@ -147,20 +147,20 @@ Fontold meg ennek a megoldásnak a kipróbálását, hogy lásd, hogyan egyszer�
 
 ## GYIK szekció
 
-1. **Hogyan telepíthetem az Aspose.Cells-t egy nem Maven/Gradle projektben?**
-   - Töltsd le a JAR fájlt innen: [Aspose.Cells letöltési oldal](https://releases.aspose.com/cells/java/) és add hozzá az osztályútvonaladhoz.
+**Hogyan telepíthetem az Aspose.Cells-t egy nem Maven/Gradle projektben?**  
+Töltsd le a JAR fájlt innen: [Aspose.Cells letöltési oldal](https://releases.aspose.com/cells/java/) és add hozzá az osztályútvonaladhoz.
 
-2. **HTML exportáláskor a fül nevén kívül mást is testreszabhatok?**
-   - Igen, `HtmlSaveOptions` számos testreszabási lehetőséget kínál, például kódolást, képexportálási formátumokat és CSS stílusvezérlőket.
+**HTML exportáláskor a fül nevén kívül mást is testreszabhatok?**  
+Igen, `HtmlSaveOptions` számos testreszabási lehetőséget kínál, például kódolást, képexportálási formátumokat és CSS stílusvezérlőket.
 
-3. **Mi van, ha az Excel fájlom több munkalapból áll?**
-   - jelenlegi beállítás az egylapos fájlokra összpontosít; azonban egy többlapos munkafüzetben minden egyes lapon végighaladhat hasonló műveletek elvégzéséhez.
+**Mi van, ha az Excel fájlom több munkalapból áll?**  
+jelenlegi beállítás az egylapos fájlokra összpontosít; azonban egy többlapos munkafüzetben minden egyes lapon végighaladhat hasonló műveletek elvégzéséhez.
 
-4. **Van bármilyen méretkorlátozás az exportálható Excel-fájlokra vonatkozóan?**
-   - Az Aspose.Cells hatékonyan kezeli a nagy fájlokat, de a teljesítmény a rendszer erőforrásaitól és az adott konfigurációtól függően változhat.
+**Van bármilyen méretkorlátozás az exportálható Excel-fájlokra vonatkozóan?**  
+Az Aspose.Cells hatékonyan kezeli a nagy fájlokat, de a teljesítmény a rendszer erőforrásaitól és az adott konfigurációtól függően változhat.
 
-5. **Hol találok további példákat vagy támogatást, ha szükséges?**
-   - Fedezzen fel többet [itt](https://reference.aspose.com/cells/java/) dokumentációikban, és részt vesznek a közösségi beszélgetésekben a [Aspose Fórum](https://forum.aspose.com/c/cells/9).
+**Hol találok további példákat vagy támogatást, ha szükséges?**  
+Fedezzen fel többet [itt](https://reference.aspose.com/cells/java/) dokumentációikban, és részt vesznek a közösségi beszélgetésekben a [Aspose Fórum](https://forum.aspose.com/c/cells/9).
 
 ## Erőforrás
 

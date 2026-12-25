@@ -135,20 +135,21 @@ den här guiden lärde du dig hur du ställer in färger på kalkylbladsflikar m
 Nästa steg inkluderar att experimentera med andra funktioner som erbjuds av Aspose.Cells eller att integrera det i större databehandlingsarbetsflöden. Försök att implementera dessa koncept i dina projekt och se vilken skillnad de gör!
 
 ## FAQ-sektion
-1. **Kan jag använda den här metoden på alla versioner av Excel?**
-   - Ja, Aspose.Cells stöder olika Excel-format.
 
-2. **Hur ändrar jag flikfärger för flera kalkylblad samtidigt?**
-   - Gå igenom varje arbetsblad med hjälp av `workbook.getWorksheets()` och tillämpa färginställningarna individuellt.
+**Kan jag använda den här metoden på alla versioner av Excel?**  
+Ja, Aspose.Cells stöder olika Excel-format.
 
-3. **Finns det en gräns för hur många flikar jag kan färglägga?**
-   - Begränsningen beror främst på systemets resurser snarare än Aspose.Cells självt.
+**Hur ändrar jag flikfärger för flera kalkylblad samtidigt?**  
+Gå igenom varje arbetsblad med hjälp av `workbook.getWorksheets()` och tillämpa färginställningarna individuellt.
 
-4. **Vilka andra anpassningsalternativ finns tillgängliga för arbetsblad?**
-   - Förutom flikfärger kan du anpassa teckensnitt, stilar och mer med hjälp av Aspose.Cells.
+**Finns det en gräns för hur många flikar jag kan färglägga?**  
+Begränsningen beror främst på systemets resurser snarare än Aspose.Cells självt.
 
-5. **Hur hanterar jag undantag under filoperationer?**
-   - Implementera try-catch-block runt din kod för att hantera potentiella fel på ett smidigt sätt.
+**Vilka andra anpassningsalternativ finns tillgängliga för arbetsblad?**  
+Förutom flikfärger kan du anpassa teckensnitt, stilar och mer med hjälp av Aspose.Cells.
+
+**Hur hanterar jag undantag under filoperationer?**  
+Implementera try-catch-block runt din kod för att hantera potentiella fel på ett smidigt sätt.
 
 ## Resurser
 - [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/java/)

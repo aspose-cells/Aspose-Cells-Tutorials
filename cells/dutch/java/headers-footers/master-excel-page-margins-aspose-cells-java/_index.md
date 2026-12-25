@@ -156,13 +156,17 @@ Deze handleiding heeft u de kennis bijgebracht om paginamarges in Excel programm
 
 ## FAQ-sectie
 
-1. **Wat is het primaire gebruik van Aspose.Cells voor Java?**
-   - Hiermee is programmatische manipulatie van Excel-bestanden mogelijk, inclusief het maken, bewerken en opmaken van werkmappen.
-2. **Hoe stel ik de marges in centimeters in plaats van inches in?**
-   - Converteer uw waarden van centimeters naar inches met behulp van de conversiefactor (1 inch = 2,54 cm) voordat u ze instelt met `PageSetup`.
-3. **Kan Aspose.Cells grote Excel-bestanden efficiënt verwerken?**
-   - Ja, het is ontworpen om grote bestanden effectief te beheren. Voor zeer grote datasets is het echter raadzaam om het geheugengebruik te optimaliseren.
-4. **Wat zijn de voordelen van Aspose.Cells ten opzichte van andere bibliotheken?**
-   - Het biedt uitgebreide functionaliteit met hoge prestaties en ondersteuning voor verschillende Excel-indelingen, waardoor het veelzijdig is en aan verschillende behoeften voldoet.
-5. **Hoe los ik fouten op die verband houden met ontbrekende afhankelijkheden in mijn project?**
-   - Zorg ervoor dat uw buildconfiguratie (Maven of Gradle) de juiste afhankelijkheidsinvoer voor Aspose.Cells bevat.
+**Wat is het primaire gebruik van Aspose.Cells voor Java?**  
+Hiermee is programmatische manipulatie van Excel-bestanden mogelijk, inclusief het maken, bewerken en opmaken van werkmappen.
+
+**Hoe stel ik de marges in centimeters in plaats van inches in?**  
+Converteer uw waarden van centimeters naar inches met behulp van de conversiefactor (1 inch = 2,54 cm) voordat u ze instelt met `PageSetup`.
+
+**Kan Aspose.Cells grote Excel-bestanden efficiënt verwerken?**  
+Ja, het is ontworpen om grote bestanden effectief te beheren. Voor zeer grote datasets is het echter raadzaam om het geheugengebruik te optimaliseren.
+
+**Wat zijn de voordelen van Aspose.Cells ten opzichte van andere bibliotheken?**  
+Het biedt uitgebreide functionaliteit met hoge prestaties en ondersteuning voor verschillende Excel-indelingen, waardoor het veelzijdig is en aan verschillende behoeften voldoet.
+
+**Hoe los ik fouten op die verband houden met ontbrekende afhankelijkheden in mijn project?**  
+Zorg ervoor dat uw buildconfiguratie (Maven of Gradle) de juiste afhankelijkheidsinvoer voor Aspose.Cells bevat.

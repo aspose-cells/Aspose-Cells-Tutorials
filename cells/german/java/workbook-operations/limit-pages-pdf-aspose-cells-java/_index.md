@@ -115,16 +115,20 @@ Um Ihr Wissen zu erweitern, erkunden Sie die zusätzlichen Funktionen von Aspose
 
 ## FAQ-Bereich
 
-1. **Wie beginne ich mit Aspose.Cells?**
-   - Beginnen Sie, indem Sie die Bibliothek herunterladen und sie mit Maven oder Gradle in Ihr Java-Projekt integrieren.
-2. **Kann ich Seiten auf nicht sequenzielle Bereiche beschränken?**
-   - Ja, Sie können dazu bestimmte Seitenindizes festlegen.
-3. **Was ist, wenn mein PDF noch alle Seiten enthält?**
-   - Überprüfen Sie Ihre `PdfSaveOptions` Konfiguration für korrekte Index- und Zähleinstellungen.
-4. **Gibt es eine Möglichkeit, vor dem Speichern eine Vorschau der PDF-Datei anzuzeigen?**
-   - Möglicherweise benötigen Sie zusätzliche Bibliotheken oder Tools zum Anzeigen von Vorschauen, da sich Aspose.Cells auf die Erstellung und Bearbeitung von Dateien konzentriert.
-5. **Wie kann ich Lizenzierungsprobleme mit Aspose.Cells lösen?**
-   - Nutzen Sie die kostenlose Testversion für erste Tests und beantragen Sie dann bei Bedarf vor dem Kauf eine temporäre Lizenz.
+**Wie beginne ich mit Aspose.Cells?**  
+Beginnen Sie, indem Sie die Bibliothek herunterladen und sie mit Maven oder Gradle in Ihr Java-Projekt integrieren.
+
+**Kann ich Seiten auf nicht sequenzielle Bereiche beschränken?**  
+Ja, Sie können dazu bestimmte Seitenindizes festlegen.
+
+**Was ist, wenn mein PDF noch alle Seiten enthält?**  
+Überprüfen Sie Ihre `PdfSaveOptions` Konfiguration für korrekte Index- und Zähleinstellungen.
+
+**Gibt es eine Möglichkeit, vor dem Speichern eine Vorschau der PDF-Datei anzuzeigen?**  
+Möglicherweise benötigen Sie zusätzliche Bibliotheken oder Tools zum Anzeigen von Vorschauen, da sich Aspose.Cells auf die Erstellung und Bearbeitung von Dateien konzentriert.
+
+**Wie kann ich Lizenzierungsprobleme mit Aspose.Cells lösen?**  
+Nutzen Sie die kostenlose Testversion für erste Tests und beantragen Sie dann bei Bedarf vor dem Kauf eine temporäre Lizenz.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose.Cells Java-Dokumentation](https://reference.aspose.com/cells/java/)

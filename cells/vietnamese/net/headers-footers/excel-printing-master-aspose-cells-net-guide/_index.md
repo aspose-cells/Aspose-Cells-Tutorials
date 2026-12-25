@@ -147,16 +147,21 @@ Bây giờ bạn có kỹ năng in các trang cụ thể từ sổ làm việc v
 - Tích hợp các chức năng này vào các dự án lớn hơn để tự động hóa quy trình làm việc của tài liệu.
 
 ## Phần Câu hỏi thường gặp
-1. **Yêu cầu hệ thống để sử dụng Aspose.Cells cho .NET là gì?**
-   - Tương thích với .NET Framework phiên bản 4.6 trở lên và các ứng dụng .NET Core/Standard.
-2. **Tôi có thể xử lý lỗi máy in khi sử dụng Aspose.Cells như thế nào?**
-   - Kiểm tra kết nối máy in, đảm bảo tên máy in được chỉ định chính xác và xác minh tính hợp lệ của phạm vi trang trong mã của bạn.
-3. **Tôi có thể in thành tệp PDF thay vì máy in vật lý không?**
-   - Có, cấu hình `ImageOrPrintOptions` để lưu kết quả dưới dạng PDF nhằm mục đích phân phối hoặc lưu trữ sau này.
-4. **Tôi phải làm gì nếu gặp phải vấn đề cấp phép với Aspose.Cells?**
-   - Xem lại thiết lập giấy phép của bạn và liên hệ [Hỗ trợ Aspose](https://forum.aspose.com/c/cells/9) nếu cần.
-5. **Có hạn chế nào khi in bảng tính lớn không?**
-   - Hiệu suất có thể thay đổi tùy theo tài nguyên hệ thống; hãy cân nhắc việc chia nhỏ các tài liệu rất lớn để xử lý tối ưu.
+
+**Yêu cầu hệ thống để sử dụng Aspose.Cells cho .NET là gì?**  
+Tương thích với .NET Framework phiên bản 4.6 trở lên và các ứng dụng .NET Core/Standard.
+
+**Tôi có thể xử lý lỗi máy in khi sử dụng Aspose.Cells như thế nào?**  
+Kiểm tra kết nối máy in, đảm bảo tên máy in được chỉ định chính xác và xác minh tính hợp lệ của phạm vi trang trong mã của bạn.
+
+**Tôi có thể in thành tệp PDF thay vì máy in vật lý không?**  
+Có, cấu hình `ImageOrPrintOptions` để lưu kết quả dưới dạng PDF nhằm mục đích phân phối hoặc lưu trữ sau này.
+
+**Tôi phải làm gì nếu gặp phải vấn đề cấp phép với Aspose.Cells?**  
+Xem lại thiết lập giấy phép của bạn và liên hệ [Hỗ trợ Aspose](https://forum.aspose.com/c/cells/9) nếu cần.
+
+**Có hạn chế nào khi in bảng tính lớn không?**  
+Hiệu suất có thể thay đổi tùy theo tài nguyên hệ thống; hãy cân nhắc việc chia nhỏ các tài liệu rất lớn để xử lý tối ưu.
 
 ## Tài nguyên
 - **Tài liệu**: Khám phá hướng dẫn toàn diện tại [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/).

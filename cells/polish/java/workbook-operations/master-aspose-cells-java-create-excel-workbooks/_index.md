@@ -147,16 +147,21 @@ W tym samouczku nauczyłeś się, jak tworzyć, zapisywać i zarządzać skorosz
 Aby jeszcze bardziej rozwinąć swoje umiejętności, zapoznaj się z dodatkowymi funkcjami udostępnianymi przez Aspose.Cells i rozważ ich integrację z bardziej złożonymi systemami lub przepływami pracy.
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.Cells dla Java?**
-   - Biblioteka umożliwiająca programistom tworzenie i modyfikowanie plików Excela przy użyciu języka Java.
-2. **Jak dodać zarejestrowane odwołanie w VBA?**
-   - Użyj `addRegisteredReference` metodę z odpowiednimi parametrami, takimi jak GUID-y i ścieżki plików.
-3. **Czy mogę używać Aspose.Cells bez licencji?**
-   - Możesz zacząć od bezpłatnego okresu próbnego, ale dopóki nie zakupisz pełnej licencji, będziesz mieć pewne ograniczenia.
-4. **Jakie są najczęstsze problemy występujące przy zapisywaniu skoroszytów?**
-   - Upewnij się, że ścieżki do katalogów są prawidłowe i masz odpowiednie uprawnienia do zapisu plików.
-5. **Jak zarządzać wykorzystaniem pamięci w Aspose.Cells?**
-   - Skonfiguruj ustawienia pamięci za pomocą `Workbook.setMemorySetting`.
+
+**Czym jest Aspose.Cells dla Java?**  
+Biblioteka umożliwiająca programistom tworzenie i modyfikowanie plików Excela przy użyciu języka Java.
+
+**Jak dodać zarejestrowane odwołanie w VBA?**  
+Użyj `addRegisteredReference` metodę z odpowiednimi parametrami, takimi jak GUID-y i ścieżki plików.
+
+**Czy mogę używać Aspose.Cells bez licencji?**  
+Możesz zacząć od bezpłatnego okresu próbnego, ale dopóki nie zakupisz pełnej licencji, będziesz mieć pewne ograniczenia.
+
+**Jakie są najczęstsze problemy występujące przy zapisywaniu skoroszytów?**  
+Upewnij się, że ścieżki do katalogów są prawidłowe i masz odpowiednie uprawnienia do zapisu plików.
+
+**Jak zarządzać wykorzystaniem pamięci w Aspose.Cells?**  
+Skonfiguruj ustawienia pamięci za pomocą `Workbook.setMemorySetting`.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/cells/java/)

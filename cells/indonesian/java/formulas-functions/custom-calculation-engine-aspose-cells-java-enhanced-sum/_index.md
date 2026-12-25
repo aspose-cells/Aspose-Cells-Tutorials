@@ -187,20 +187,20 @@ Sebagai langkah selanjutnya, pertimbangkan untuk menjelajahi fitur Aspose.Cells 
 
 ## GYIK szekció
 
-1. **Apa itu Aspose.Cells Java?**
-   - Aspose.Cells untuk Java adalah pustaka yang memungkinkan Anda bekerja secara terprogram dengan file Excel dalam aplikasi Java.
+**Apa itu Aspose.Cells Java?**  
+Aspose.Cells untuk Java adalah pustaka yang memungkinkan Anda bekerja secara terprogram dengan file Excel dalam aplikasi Java.
 
-2. **Bagaimana cara mengatur pustaka Aspose.Cells?**
-   - Siapkan menggunakan Maven atau Gradle dengan menambahkan dependensi yang sesuai ke berkas konfigurasi proyek Anda.
+**Bagaimana cara mengatur pustaka Aspose.Cells?**  
+Siapkan menggunakan Maven atau Gradle dengan menambahkan dependensi yang sesuai ke berkas konfigurasi proyek Anda.
 
-3. **Bisakah saya memodifikasi fungsi lain selain SUM?**
-   - Ya, Anda dapat memperpanjang `AbstractCalculationEngine` untuk menyesuaikan fungsi apa pun yang didukung oleh Excel.
+**Bisakah saya memodifikasi fungsi lain selain SUM?**  
+Ya, Anda dapat memperpanjang `AbstractCalculationEngine` untuk menyesuaikan fungsi apa pun yang didukung oleh Excel.
 
-4. **Apa saja masalah umum dengan mesin khusus?**
-   - Masalah umum meliputi penggantian metode yang salah dan masalah kompatibilitas karena versi pustaka yang ketinggalan zaman.
+**Apa saja masalah umum dengan mesin khusus?**  
+Masalah umum meliputi penggantian metode yang salah dan masalah kompatibilitas karena versi pustaka yang ketinggalan zaman.
 
-5. **Di mana saya dapat menemukan informasi lebih lanjut tentang Aspose.Cells untuk Java?**
-   - Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/java/) részletes útmutatókért és API-referenciákért.
+**Di mana saya dapat menemukan informasi lebih lanjut tentang Aspose.Cells untuk Java?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/java/) részletes útmutatókért és API-referenciákért.
 
 ## Erőforrás
 

@@ -125,16 +125,21 @@ Daha sonra Aspose.Cells tarafından sunulan ek özellikleri keşfetmeyi veya bu 
 **Harekete Geçirici Mesaj**:Bu adımları bugün kendi ortamınızda uygulayın!
 
 ## SSS Bölümü
-1. **'Görüntülenmeye kapalı' ne anlama geliyor?**
-   - VBA projesinin şifresiz görüntülenemeyeceği anlamına gelir.
-2. **Gerektiğinde bir VBA projesinin kilidini nasıl açabilirim?**
-   - Kilidi açmak için uygun izinlere ve mümkünse şifreye sahip olmanız gerekir.
-3. **Aspose.Cells büyük Excel dosyalarını verimli bir şekilde yönetebilir mi?**
-   - Evet, doğru bellek yönetim teknikleriyle bunları iyi bir şekilde halleder.
-4. **Bu özellik Aspose.Cells for .NET'in tüm sürümlerinde mevcut mu?**
-   - Evet, ancak VBA projelerini destekleyen bir sürüm kullandığınızdan emin olun (belgeleri kontrol edin).
-5. **Dosyam bir istisna atarsa ne yapmalıyım?**
-   - Dosyanızın doğru biçimlendirildiğinden ve bir VBA projesi içerdiğinden emin olun.
+
+**'Görüntülenmeye kapalı' ne anlama geliyor?**  
+VBA projesinin şifresiz görüntülenemeyeceği anlamına gelir.
+
+**Gerektiğinde bir VBA projesinin kilidini nasıl açabilirim?**  
+Kilidi açmak için uygun izinlere ve mümkünse şifreye sahip olmanız gerekir.
+
+**Aspose.Cells büyük Excel dosyalarını verimli bir şekilde yönetebilir mi?**  
+Evet, doğru bellek yönetim teknikleriyle bunları iyi bir şekilde halleder.
+
+**Bu özellik Aspose.Cells for .NET'in tüm sürümlerinde mevcut mu?**  
+Evet, ancak VBA projelerini destekleyen bir sürüm kullandığınızdan emin olun (belgeleri kontrol edin).
+
+**Dosyam bir istisna atarsa ne yapmalıyım?**  
+Dosyanızın doğru biçimlendirildiğinden ve bir VBA projesi içerdiğinden emin olun.
 
 ## Kaynaklar
 Daha detaylı bilgi için:

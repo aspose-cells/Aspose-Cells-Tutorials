@@ -142,16 +142,21 @@ Sie haben gelernt, wie Sie Aspose.Cells für Java zum Öffnen von FODS-Dateien e
 Bereit loszulegen? Implementieren Sie diese Schritte in Ihrem Projekt und sehen Sie, wie Aspose.Cells Ihre Datenverarbeitungsfunktionen verbessert!
 
 ## FAQ-Bereich
-1. **Was ist eine FODS-Datei und warum sollte man zum Öffnen Aspose.Cells für Java verwenden?**
-   - Eine FODS-Datei ist ein Format zum Speichern strukturierter Daten. Aspose.Cells bietet robuste Unterstützung für das Öffnen dieser Dateien in Java.
-2. **Kann ich mit Aspose.Cells große FODS-Dateien effizient verarbeiten?**
-   - Ja, indem Sie Best Practices für Speicherverwaltung und effiziente Ladeoptionen befolgen.
-3. **Muss ich Aspose.Cells kaufen, um es für einen Testzeitraum zu nutzen?**
-   - Nein, Sie können eine kostenlose Testversion von der Aspose-Website herunterladen.
-4. **Wie gehe ich mit Fehlern beim Öffnen von FODS-Dateien um?**
-   - Überprüfen Sie Ihre Dateipfade und stellen Sie sicher, dass Sie kompatible Bibliotheksversionen verwenden.
-5. **Welche weiteren Funktionen bietet Aspose.Cells für Java-Entwickler?**
-   - Über das Öffnen von Dateien hinaus unterstützt es die Datenmanipulation, die Konvertierung in verschiedene Formate und vieles mehr.
+
+**Was ist eine FODS-Datei und warum sollte man zum Öffnen Aspose.Cells für Java verwenden?**  
+Eine FODS-Datei ist ein Format zum Speichern strukturierter Daten. Aspose.Cells bietet robuste Unterstützung für das Öffnen dieser Dateien in Java.
+
+**Kann ich mit Aspose.Cells große FODS-Dateien effizient verarbeiten?**  
+Ja, indem Sie Best Practices für Speicherverwaltung und effiziente Ladeoptionen befolgen.
+
+**Muss ich Aspose.Cells kaufen, um es für einen Testzeitraum zu nutzen?**  
+Nein, Sie können eine kostenlose Testversion von der Aspose-Website herunterladen.
+
+**Wie gehe ich mit Fehlern beim Öffnen von FODS-Dateien um?**  
+Überprüfen Sie Ihre Dateipfade und stellen Sie sicher, dass Sie kompatible Bibliotheksversionen verwenden.
+
+**Welche weiteren Funktionen bietet Aspose.Cells für Java-Entwickler?**  
+Über das Öffnen von Dateien hinaus unterstützt es die Datenmanipulation, die Konvertierung in verschiedene Formate und vieles mehr.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/cells/java/)

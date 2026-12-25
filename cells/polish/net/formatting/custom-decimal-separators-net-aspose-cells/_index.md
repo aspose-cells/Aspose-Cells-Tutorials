@@ -123,16 +123,20 @@ Dostosowywanie separatorów dziesiętnych i grupowych za pomocą Aspose.Cells dl
 
 ## Sekcja FAQ
 
-1. **Czy mogę zmienić separatory po utworzeniu skoroszytu?**
-   - Tak, ustawienia można zmienić w dowolnym momencie przed zapisaniem pliku.
-2. **Jakie formaty są obsługiwane dla separatorów dziesiętnych i grup?**
-   - Obsługiwane są najczęściej używane znaki, takie jak kropki, przecinki i spacje (zależnie od wymagań regionalnych).
-3. **Jak wydajnie obsługiwać duże pliki Excela?**
-   - Wykorzystaj funkcje optymalizacji pamięci programu Aspose.Cells i przetwarzaj dane partiami, jeśli to konieczne.
-4. **Czy istnieją jakieś ograniczenia w korzystaniu z licencji tymczasowej do celów programistycznych?**
-   - Licencje tymczasowe umożliwiają dostęp do wszystkich funkcji, ale tracą ważność po 30 dniach. Aby móc nadal korzystać z licencji, konieczne jest jej odnowienie lub zakup.
-5. **Czy mogę zintegrować to rozwiązanie z innymi aplikacjami .NET?**
-   - Zdecydowanie, Aspose.Cells integruje się bezproblemowo z dowolną aplikacją opartą na platformie .NET.
+**Czy mogę zmienić separatory po utworzeniu skoroszytu?**  
+Tak, ustawienia można zmienić w dowolnym momencie przed zapisaniem pliku.
+
+**Jakie formaty są obsługiwane dla separatorów dziesiętnych i grup?**  
+Obsługiwane są najczęściej używane znaki, takie jak kropki, przecinki i spacje (zależnie od wymagań regionalnych).
+
+**Jak wydajnie obsługiwać duże pliki Excela?**  
+Wykorzystaj funkcje optymalizacji pamięci programu Aspose.Cells i przetwarzaj dane partiami, jeśli to konieczne.
+
+**Czy istnieją jakieś ograniczenia w korzystaniu z licencji tymczasowej do celów programistycznych?**  
+Licencje tymczasowe umożliwiają dostęp do wszystkich funkcji, ale tracą ważność po 30 dniach. Aby móc nadal korzystać z licencji, konieczne jest jej odnowienie lub zakup.
+
+**Czy mogę zintegrować to rozwiązanie z innymi aplikacjami .NET?**  
+Zdecydowanie, Aspose.Cells integruje się bezproblemowo z dowolną aplikacją opartą na platformie .NET.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/)

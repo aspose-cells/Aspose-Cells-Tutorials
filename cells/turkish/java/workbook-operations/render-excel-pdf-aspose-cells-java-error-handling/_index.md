@@ -119,16 +119,21 @@ Aspose.Cells kullanırken en iyi performansı elde etmek için:
 Bu eğitim, Java için Aspose.Cells kullanarak Excel'den PDF'e dönüştürme sırasında hataları ele alma konusunda ayrıntılı bir yaklaşım sağladı. Bu, kaynak verilerde küçük sorunlar meydana geldiğinde bile uygulamanızın dosyaları sorunsuz bir şekilde işlemesini sağlar. Bir sonraki adımlar olarak PDF'lerde biçimlendirme ve grafik işleme gibi Aspose.Cells tarafından sunulan daha gelişmiş özellikleri keşfedin.
 
 ## SSS Bölümü
-1. **Aspose.Cells ile lisans sorunlarıyla karşılaşırsam ne olur?**
-   - Lisansınızı doğru bir şekilde uyguladığınızdan emin olun. Ziyaret edin [Aspose'un satın alma sayfası](https://purchase.aspose.com/buy) Lisans edinme hakkında daha fazla bilgi için.
-2. **Büyük Excel dosyalarını dönüştürürken bellek kullanımını nasıl optimize edebilirim?**
-   - Çalışma kitabını daha küçük parçalara bölün veya dönüştürmeden önce verileri optimize edin.
-3. **Sadece belirli sayfaları PDF'e dönüştürebilir miyim?**
-   - Evet, dönüştürme için belirli sayfaları ayarlayın `PdfSaveOptions`.
-4. **Aspose.Cells for Java ile hangi Java sürümleri uyumludur?**
-   - Aspose.Cells çoğu modern Java sürümünü destekler. Kontrol edin [Aspose belgeleri](https://reference.aspose.com/cells/java/) ayrıntılar için.
-5. **Daha fazla örnek ve desteği nerede bulabilirim?**
-   - Ziyaret edin [Aspose forumu](https://forum.aspose.com/c/cells/9) veya resmi kontrol edin [belgeleme](https://reference.aspose.com/cells/java/).
+
+**Aspose.Cells ile lisans sorunlarıyla karşılaşırsam ne olur?**  
+Lisansınızı doğru bir şekilde uyguladığınızdan emin olun. Ziyaret edin [Aspose'un satın alma sayfası](https://purchase.aspose.com/buy) Lisans edinme hakkında daha fazla bilgi için.
+
+**Büyük Excel dosyalarını dönüştürürken bellek kullanımını nasıl optimize edebilirim?**  
+Çalışma kitabını daha küçük parçalara bölün veya dönüştürmeden önce verileri optimize edin.
+
+**Sadece belirli sayfaları PDF'e dönüştürebilir miyim?**  
+Evet, dönüştürme için belirli sayfaları ayarlayın `PdfSaveOptions`.
+
+**Aspose.Cells for Java ile hangi Java sürümleri uyumludur?**  
+Aspose.Cells çoğu modern Java sürümünü destekler. Kontrol edin [Aspose belgeleri](https://reference.aspose.com/cells/java/) ayrıntılar için.
+
+**Daha fazla örnek ve desteği nerede bulabilirim?**  
+Ziyaret edin [Aspose forumu](https://forum.aspose.com/c/cells/9) veya resmi kontrol edin [belgeleme](https://reference.aspose.com/cells/java/).
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Cells Java Referansı](https://reference.aspose.com/cells/java/)

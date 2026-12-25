@@ -143,16 +143,21 @@ Sonraki adımlar olarak, daha karmaşık belge düzenlemeleri için Aspose.Cells
 **Harekete Geçirici Mesaj**:Bu çözümü bugün projelerinize uygulamayı deneyin ve veri sunum yeteneklerinizin nasıl geliştiğini görün!
 
 ## SSS Bölümü
-1. **Aspose.Cells ile hangi Java sürümleri uyumludur?**
-   - En iyi performans için JDK 8 veya üzeri önerilir.
-2. **3D biçimlendirmeyi tüm şekil tiplerine uygulayabilir miyim?**
-   - Evet, Excel'deki şekillerin çoğu üç boyutlu efektleri destekler.
-3. **Bellek sorunları yaşamadan büyük Excel dosyalarını nasıl yönetebilirim?**
-   - Akış API'sini kullanın ve verimli nesne yönetimi sağlayın.
-4. **3D biçimlendirme değişikliklerini kolayca geri almanın bir yolu var mı?**
-   - Özellikleri sıfırlayabilir veya hızlı geri alma için orijinal bir yedekleme dosyası yükleyebilirsiniz.
-5. **Aspose.Cells diğer Java kütüphaneleriyle entegre olabilir mi?**
-   - Evet, çeşitli Java framework'leri ve kütüphaneleriyle sorunsuz bir şekilde çalışır.
+
+**Aspose.Cells ile hangi Java sürümleri uyumludur?**  
+En iyi performans için JDK 8 veya üzeri önerilir.
+
+**3D biçimlendirmeyi tüm şekil tiplerine uygulayabilir miyim?**  
+Evet, Excel'deki şekillerin çoğu üç boyutlu efektleri destekler.
+
+**Bellek sorunları yaşamadan büyük Excel dosyalarını nasıl yönetebilirim?**  
+Akış API'sini kullanın ve verimli nesne yönetimi sağlayın.
+
+**3D biçimlendirme değişikliklerini kolayca geri almanın bir yolu var mı?**  
+Özellikleri sıfırlayabilir veya hızlı geri alma için orijinal bir yedekleme dosyası yükleyebilirsiniz.
+
+**Aspose.Cells diğer Java kütüphaneleriyle entegre olabilir mi?**  
+Evet, çeşitli Java framework'leri ve kütüphaneleriyle sorunsuz bir şekilde çalışır.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/java/)

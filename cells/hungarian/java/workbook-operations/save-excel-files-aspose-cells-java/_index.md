@@ -143,20 +143,20 @@ Készen állsz arra, hogy munkafüzeteidet különböző formátumokban mentsd? 
 
 ## GYIK szekció
 
-1. **Hogyan tudom beállítani az Aspose.Cells-t Java-hoz a rendszeremen?**
-   - Kövesd a fent megadott Maven vagy Gradle beállítási utasításokat.
+**Hogyan tudom beállítani az Aspose.Cells-t Java-hoz a rendszeremen?**  
+Kövesd a fent megadott Maven vagy Gradle beállítási utasításokat.
 
-2. **Menthetek Excel fájlokat egyéni formátumokban az Aspose.Cells használatával?**
-   - Igen, az Aspose.Cells különféle szabványos és egyéni formátumokat támogat.
+**Menthetek Excel fájlokat egyéni formátumokban az Aspose.Cells használatával?**  
+Igen, az Aspose.Cells különféle szabványos és egyéni formátumokat támogat.
 
-3. **Mit tegyek, ha hibát tapasztalok egy fájl mentése közben?**
-   - Győződjön meg arról, hogy minden függőség megfelelően van beállítva, és a licence megfelelően van konfigurálva.
+**Mit tegyek, ha hibát tapasztalok egy fájl mentése közben?**  
+Győződjön meg arról, hogy minden függőség megfelelően van beállítva, és a licence megfelelően van konfigurálva.
 
-4. **Alkalmas az Aspose.Cells nagyméretű Excel fájlokhoz?**
-   - Megfelelő memóriakezelési technikákkal abszolút hatékonyan kezeli a nagy fájlokat.
+**Alkalmas az Aspose.Cells nagyméretű Excel fájlokhoz?**  
+Megfelelő memóriakezelési technikákkal abszolút hatékonyan kezeli a nagy fájlokat.
 
-5. **Hol találok további információt az Aspose.Cells funkcióiról?**
-   - Látogassa meg a [Aspose.Cells Java referencia](https://reference.aspose.com/cells/java/) átfogó útmutatókért és példákért.
+**Hol találok további információt az Aspose.Cells funkcióiról?**  
+Látogassa meg a [Aspose.Cells Java referencia](https://reference.aspose.com/cells/java/) átfogó útmutatókért és példákért.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells Java referencia](https://reference.aspose.com/cells/java/)

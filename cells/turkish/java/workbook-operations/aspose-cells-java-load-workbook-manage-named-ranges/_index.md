@@ -132,20 +132,20 @@ Bir sonraki adımı atmaya hazır mısınız? Şuraya gidin: [Aspose'un belgeler
 
 ## SSS Bölümü
 
-1. **Excel'de adlandırılmış aralık nedir?**
-   - Adlandırılmış aralık, hücre başvuruları yerine hücrelere veya hücre gruplarına adlarıyla başvurmanıza olanak tanır ve karmaşık veri işlemlerini basitleştirir.
+**Excel'de adlandırılmış aralık nedir?**  
+Adlandırılmış aralık, hücre başvuruları yerine hücrelere veya hücre gruplarına adlarıyla başvurmanıza olanak tanır ve karmaşık veri işlemlerini basitleştirir.
 
-2. **Aspose.Cells ile büyük çalışma kitaplarını nasıl verimli bir şekilde yönetebilirim?**
-   - Performansı artırmak için mümkün olduğunda bellek yönetimi uygulamalarını ve toplu işlemleri kullanın.
+**Aspose.Cells ile büyük çalışma kitaplarını nasıl verimli bir şekilde yönetebilirim?**  
+Performansı artırmak için mümkün olduğunda bellek yönetimi uygulamalarını ve toplu işlemleri kullanın.
 
-3. **Aspose.Cells'i bir web uygulamasında kullanabilir miyim?**
-   - Evet, Aspose.Cells web uygulamaları da dahil olmak üzere hem masaüstü hem de sunucu tarafı uygulamalara entegre edilebilir.
+**Aspose.Cells'i bir web uygulamasında kullanabilir miyim?**  
+Evet, Aspose.Cells web uygulamaları da dahil olmak üzere hem masaüstü hem de sunucu tarafı uygulamalara entegre edilebilir.
 
-4. **Farklı Excel dosya formatları için destek var mı?**
-   - Kesinlikle! Aspose.Cells XLS, XLSX, CSV ve daha fazlası gibi çeşitli formatları destekler.
+**Farklı Excel dosya formatları için destek var mı?**  
+Kesinlikle! Aspose.Cells XLS, XLSX, CSV ve daha fazlası gibi çeşitli formatları destekler.
 
-5. **Dosyaları yüklerken istisnaları nasıl ele alabilirim?**
-   - Çalışma kitabı işlemleri sırasında olası G/Ç veya biçimle ilgili istisnaları yönetmek için try-catch bloklarını uygulayın.
+**Dosyaları yüklerken istisnaları nasıl ele alabilirim?**  
+Çalışma kitabı işlemleri sırasında olası G/Ç veya biçimle ilgili istisnaları yönetmek için try-catch bloklarını uygulayın.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/java/)

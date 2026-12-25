@@ -120,16 +120,20 @@ En este tutorial, exploramos cómo bloquear celdas individuales y proteger hojas
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo desbloqueo una celda bloqueada en Aspose.Cells?**
-   - Colocar `IsLocked` a `false` para el estilo de la celda específica.
-2. **¿Puedo aplicar protección sin contraseña?**
-   - Sí, aunque es menos seguro que utilizar uno.
-3. **¿Qué significa? `ProtectionType.All` ¿hacer?**
-   - Evita todas las modificaciones a menos que se anule mediante una contraseña.
-4. **¿Cómo puedo desbloquear una hoja de trabajo completa?**
-   - Utilice el `Unprotect()` método en el objeto de la hoja de trabajo.
-5. **¿Existen limitaciones para la licencia de prueba gratuita?**
-   - La prueba gratuita permite acceso a todas las funciones durante 30 días.
+**¿Cómo desbloqueo una celda bloqueada en Aspose.Cells?**  
+Colocar `IsLocked` a `false` para el estilo de la celda específica.
+
+**¿Puedo aplicar protección sin contraseña?**  
+Sí, aunque es menos seguro que utilizar uno.
+
+**¿Qué significa? `ProtectionType.All` ¿hacer?**  
+Evita todas las modificaciones a menos que se anule mediante una contraseña.
+
+**¿Cómo puedo desbloquear una hoja de trabajo completa?**  
+Utilice el `Unprotect()` método en el objeto de la hoja de trabajo.
+
+**¿Existen limitaciones para la licencia de prueba gratuita?**  
+La prueba gratuita permite acceso a todas las funciones durante 30 días.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/cells/net/)

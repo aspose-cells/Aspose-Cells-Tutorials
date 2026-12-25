@@ -127,20 +127,21 @@ In dieser Anleitung haben Sie gelernt, wie Sie Aspose.Cells für .NET effektiv n
 Entdecken Sie weitere Funktionen von Aspose.Cells, indem Sie in die umfangreiche Dokumentation eintauchen und mit komplexeren Styling-Optionen experimentieren.
 
 ## FAQ-Bereich (H2)
-1. **Was sind Designfarben?**
-   - Designfarben sind vordefinierte Farbpaletten, die eine visuelle Konsistenz zwischen verschiedenen Versionen von Excel-Dokumenten gewährleisten.
 
-2. **Wie wende ich mehrere Stile auf eine Zelle an?**
-   - Verketten Sie Stileigenschaften, bevor Sie sie anwenden, `SetStyle()`.
+**Was sind Designfarben?**  
+Designfarben sind vordefinierte Farbpaletten, die eine visuelle Konsistenz zwischen verschiedenen Versionen von Excel-Dokumenten gewährleisten.
 
-3. **Kann ich Aspose.Cells mit .NET Core verwenden?**
-   - Ja, Aspose.Cells ist sowohl mit .NET Framework- als auch mit .NET Core-Anwendungen kompatibel.
+**Wie wende ich mehrere Stile auf eine Zelle an?**  
+Verketten Sie Stileigenschaften, bevor Sie sie anwenden, `SetStyle()`.
 
-4. **Was passiert, wenn meine Datei nicht richtig gespeichert wird?**
-   - Stellen Sie sicher, dass Sie über die richtigen Berechtigungen zum Schreiben von Dateien auf die Festplatte verfügen und dass Ihr Code keine Syntaxfehler enthält.
+**Kann ich Aspose.Cells mit .NET Core verwenden?**  
+Ja, Aspose.Cells ist sowohl mit .NET Framework- als auch mit .NET Core-Anwendungen kompatibel.
 
-5. **Ist es möglich, die Excel-Berichterstellung mit Aspose.Cells zu automatisieren?**
-   - Absolut! Aspose.Cells bietet ein robustes Framework für die Automatisierung verschiedener Aufgaben in Excel, einschließlich der Berichterstellung.
+**Was passiert, wenn meine Datei nicht richtig gespeichert wird?**  
+Stellen Sie sicher, dass Sie über die richtigen Berechtigungen zum Schreiben von Dateien auf die Festplatte verfügen und dass Ihr Code keine Syntaxfehler enthält.
+
+**Ist es möglich, die Excel-Berichterstellung mit Aspose.Cells zu automatisieren?**  
+Absolut! Aspose.Cells bietet ein robustes Framework für die Automatisierung verschiedener Aufgaben in Excel, einschließlich der Berichterstellung.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/cells/net/)

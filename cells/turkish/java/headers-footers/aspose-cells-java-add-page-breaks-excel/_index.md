@@ -154,16 +154,21 @@ Aspose.Cells for Java'nın sayfa sonu özelliklerini öğrenerek Excel'deki veri
 - Büyük veri kümelerini verimli bir şekilde yönetmek için farklı yöntemleri deneyin.
 
 ## SSS Bölümü
-1. **Aynı anda birden fazla sayfa sonu ekleyebilir miyim?**
-   - Evet, istediğiniz konumlarda gezinin ve `add()` Her biri için bir yöntem.
-2. **Sayfa sonu eklerken hücre başvurusu geçersiz olursa ne olur?**
-   - Bir istisna atılabilir; hücre başvurularının çalışma sayfası bağlamında geçerli olduğundan emin olun.
-3. **Sayfa sonunu nasıl kaldırabilirim?**
-   - Şu yöntemleri kullanın: `removeAt(int index)` koleksiyonlardan belirli kesintileri silmek için.
-4. **Aspose.Cells Java gerçek zamanlı veri işleme için uygun mudur?**
-   - Yetenekli olsanız bile, büyük veri kümelerini gerçek zamanlı olarak işlerken performans etkilerini göz önünde bulundurun.
-5. **Bu kurulum diğer dillerle de çalışabilir mi?**
-   - Evet, Aspose C#, Python ve daha fazlasında benzer işlevler sağlar, bu nedenle belirli uygulamalar için belgelerine göz atın.
+
+**Aynı anda birden fazla sayfa sonu ekleyebilir miyim?**  
+Evet, istediğiniz konumlarda gezinin ve `add()` Her biri için bir yöntem.
+
+**Sayfa sonu eklerken hücre başvurusu geçersiz olursa ne olur?**  
+Bir istisna atılabilir; hücre başvurularının çalışma sayfası bağlamında geçerli olduğundan emin olun.
+
+**Sayfa sonunu nasıl kaldırabilirim?**  
+Şu yöntemleri kullanın: `removeAt(int index)` koleksiyonlardan belirli kesintileri silmek için.
+
+**Aspose.Cells Java gerçek zamanlı veri işleme için uygun mudur?**  
+Yetenekli olsanız bile, büyük veri kümelerini gerçek zamanlı olarak işlerken performans etkilerini göz önünde bulundurun.
+
+**Bu kurulum diğer dillerle de çalışabilir mi?**  
+Evet, Aspose C#, Python ve daha fazlasında benzer işlevler sağlar, bu nedenle belirli uygulamalar için belgelerine göz atın.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/cells/java/)

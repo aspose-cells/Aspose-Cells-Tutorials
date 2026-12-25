@@ -109,16 +109,21 @@ Genom att följa den här handledningen har du lärt dig hur du utnyttjar krafte
 Nästa steg inkluderar att utforska mer avancerade funktioner i Aspose.Cells eller integrera det med andra verktyg för heltäckande datalösningar.
 
 ## FAQ-sektion
-1. **Kan jag använda Aspose.Cells utan licens?**
-   - Ja, men med begränsningar. Överväg att ansöka om en tillfällig licens för fullständig åtkomst.
-2. **Stöder Aspose.Cells alla Excel-format?**
-   - Den stöder de flesta populära format som XLSX och CSV när den är korrekt konfigurerad.
-3. **Hur hanterar jag fel vid filinläsning?**
-   - Använd try-catch-block för att hantera undantag som `FileNotFoundException`.
-4. **Kan Aspose.Cells användas i en molnmiljö?**
-   - Ja, det kan integreras i olika miljöer, inklusive AWS eller Azure.
-5. **Vilket är det bästa sättet att lära sig mer om Aspose.Cells funktioner?**
-   - Utforska deras [officiell dokumentation](https://reference.aspose.com/cells/java/) för omfattande guider och exempel.
+
+**Kan jag använda Aspose.Cells utan licens?**  
+Ja, men med begränsningar. Överväg att ansöka om en tillfällig licens för fullständig åtkomst.
+
+**Stöder Aspose.Cells alla Excel-format?**  
+Den stöder de flesta populära format som XLSX och CSV när den är korrekt konfigurerad.
+
+**Hur hanterar jag fel vid filinläsning?**  
+Använd try-catch-block för att hantera undantag som `FileNotFoundException`.
+
+**Kan Aspose.Cells användas i en molnmiljö?**  
+Ja, det kan integreras i olika miljöer, inklusive AWS eller Azure.
+
+**Vilket är det bästa sättet att lära sig mer om Aspose.Cells funktioner?**  
+Utforska deras [officiell dokumentation](https://reference.aspose.com/cells/java/) för omfattande guider och exempel.
 
 ## Resurser
 - **Dokumentation:** Omfattande guider finns tillgängliga på [Aspose Cells Java-dokumentation](https://reference.aspose.com/cells/java/).

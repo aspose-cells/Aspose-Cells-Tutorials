@@ -136,20 +136,20 @@ Nauczyłeś się, jak uzyskać dostęp, chronić i weryfikować stan ochrony pro
 
 ## Sekcja FAQ
 
-1. **Jak uzyskać tymczasową licencję na Aspose.Cells?**
-   - Odwiedzać [ten link](https://purchase.aspose.com/temporary-license/) aby poprosić o tymczasową licencję.
+**Jak uzyskać tymczasową licencję na Aspose.Cells?**  
+Odwiedzać [ten link](https://purchase.aspose.com/temporary-license/) aby poprosić o tymczasową licencję.
 
-2. **Czy mogę używać Aspose.Cells w dowolnej aplikacji .NET?**
-   - Tak, obsługuje różne aplikacje .NET, w tym projekty internetowe i desktopowe.
+**Czy mogę używać Aspose.Cells w dowolnej aplikacji .NET?**  
+Tak, obsługuje różne aplikacje .NET, w tym projekty internetowe i desktopowe.
 
-3. **Czy istnieje wsparcie dla platform 32-bitowych i 64-bitowych?**
-   - Oczywiście! Aspose.Cells działa bezproblemowo na różnych architekturach platform.
+**Czy istnieje wsparcie dla platform 32-bitowych i 64-bitowych?**  
+Oczywiście! Aspose.Cells działa bezproblemowo na różnych architekturach platform.
 
-4. **Jakie są korzyści z ochrony projektu VBA?**
-   - Zapobiega nieautoryzowanym modyfikacjom, gwarantując integralność i bezpieczeństwo danych.
+**Jakie są korzyści z ochrony projektu VBA?**  
+Zapobiega nieautoryzowanym modyfikacjom, gwarantując integralność i bezpieczeństwo danych.
 
-5. **Jak mogę zoptymalizować wydajność korzystając z dużych plików Excela?**
-   - Wdrażaj najlepsze praktyki zarządzania pamięcią, np. niezwłocznie pozbuj się nieużywanych obiektów.
+**Jak mogę zoptymalizować wydajność korzystając z dużych plików Excela?**  
+Wdrażaj najlepsze praktyki zarządzania pamięcią, np. niezwłocznie pozbuj się nieużywanych obiektów.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/)

@@ -184,23 +184,6 @@ Neste tutorial, você aprendeu como **java merge excel cells** para **create mer
 - Teste diferentes intervalos de células e observe como o layout muda.  
 - Explore a [documentação da Aspose](https://reference.aspose.com/cells/java/) para recursos avançados, como formatação condicional e inserção de fórmulas.
 
-## Seção de Perguntas Frequentes
-
-1. **Posso mesclar células não contíguas usando Aspose.Cells?**  
-   - Não, apenas intervalos de células contíguas podem ser mesclados.
-
-2. **Como lidar com exceções durante a mesclagem ou desmesclagem?**  
-   - Use blocos try‑catch para gerenciar possíveis erros e garantir a integridade do arquivo.
-
-3. **É possível reverter a operação de mesclagem sem salvar o arquivo?**  
-   - As alterações são imediatas na memória, mas precisam ser salvas para persistir no arquivo Excel.
-
-4. **E se eu encontrar problemas de desempenho com arquivos grandes?**  
-   - Considere usar streams ou atualizar sua versão do Aspose.Cells para maior eficiência.
-
-5. **Onde posso encontrar mais recursos sobre as funcionalidades do Aspose.Cells?**  
-   - Visite a [documentação da Aspose](https://reference.aspose.com/cells/java/) e explore os fóruns da comunidade para suporte.
-
 ## Perguntas Frequentes
 
 **Q: O Aspose.Cells suporta mesclagem de células em pastas de trabalho protegidas por senha?**  
@@ -217,6 +200,21 @@ A: Use o método `isMerged()` em um objeto `Cell` para verificar se ele pertence
 
 **Q: Como definir o alinhamento do texto dentro de um cabeçalho mesclado?**  
 A: Após mesclar, recupere a célula superior esquerda e modifique sua propriedade `Style` (por exemplo, `setHorizontalAlignment(HorizontalAlignmentType.CENTER)`).
+
+**Q: Posso mesclar células não contíguas usando Aspose.Cells?**  
+A: Não, apenas intervalos de células contíguas podem ser mesclados.
+
+**Q: Como lidar com exceções durante a mesclagem ou desmesclagem?**  
+A: Use blocos try‑catch para gerenciar possíveis erros e garantir a integridade do arquivo.
+
+**Q: É possível reverter a operação de mesclagem sem salvar o arquivo?**  
+A: As alterações são imediatas na memória, mas precisam ser salvas para persistir no arquivo Excel.
+
+**Q: E se eu encontrar problemas de desempenho com arquivos grandes?**  
+A: Considere usar streams ou atualizar sua versão do Aspose.Cells para maior eficiência.
+
+**Q: Onde posso encontrar mais recursos sobre as funcionalidades do Aspose.Cells?**  
+A: Visite a [documentação da Aspose](https://reference.aspose.com/cells/java/) e explore os fóruns da comunidade para suporte.
 
 ## Recursos
 - **Documentação:** Explore guias detalhados em [Aspose Documentation](https://reference.aspose.com/cells/java/).

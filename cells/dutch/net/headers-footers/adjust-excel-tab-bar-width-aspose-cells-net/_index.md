@@ -154,20 +154,20 @@ Wij moedigen u aan om deze oplossingen in uw eigen projecten te implementeren en
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Cells voor .NET?**
-   - Een uitgebreide bibliotheek voor het programmatisch beheren van Excel-bestanden, met een breed scala aan functies die verder gaan dan het aanpassen van de tabbladbreedte.
+**Wat is Aspose.Cells voor .NET?**  
+Een uitgebreide bibliotheek voor het programmatisch beheren van Excel-bestanden, met een breed scala aan functies die verder gaan dan het aanpassen van de tabbladbreedte.
 
-2. **Kan ik de breedte van de tabbladbalk naar elke gewenste maat aanpassen?**
-   - Ja, u kunt elke pixelwaarde opgeven met `SheetTabBarWidth`, hoewel extreem grote formaten de bruikbaarheid kunnen beïnvloeden.
+**Kan ik de breedte van de tabbladbalk naar elke gewenste maat aanpassen?**  
+Ja, u kunt elke pixelwaarde opgeven met `SheetTabBarWidth`, hoewel extreem grote formaten de bruikbaarheid kunnen beïnvloeden.
 
-3. **Is het mogelijk om specifieke tabbladen te verbergen?**
-   - Terwijl Aspose.Cells de zichtbaarheidscontrole voor alle tabbladen via `ShowTabs`, het verbergen van afzonderlijke tabbladen vereist aangepaste oplossingen.
+**Is het mogelijk om specifieke tabbladen te verbergen?**  
+Terwijl Aspose.Cells de zichtbaarheidscontrole voor alle tabbladen via `ShowTabs`, het verbergen van afzonderlijke tabbladen vereist aangepaste oplossingen.
 
-4. **Welke invloed heeft het aanpassen van de breedte van de tabbladbalk op de prestaties?**
-   - Als u de tabbladbreedtes goed beheert, kunt u de gebruikerservaring verbeteren zonder dat dit grote prestatieverminderingen met zich meebrengt. Houd echter wel rekening met de algehele complexiteit en grootte van de werkmap.
+**Welke invloed heeft het aanpassen van de breedte van de tabbladbalk op de prestaties?**  
+Als u de tabbladbreedtes goed beheert, kunt u de gebruikerservaring verbeteren zonder dat dit grote prestatieverminderingen met zich meebrengt. Houd echter wel rekening met de algehele complexiteit en grootte van de werkmap.
 
-5. **Welke andere functies biedt Aspose.Cells voor Excel-manipulatie?**
-   - Functies zijn onder meer het importeren/exporteren van gegevens, het opmaken van cellen, het maken van grafieken en nog veel meer.
+**Welke andere functies biedt Aspose.Cells voor Excel-manipulatie?**  
+Functies zijn onder meer het importeren/exporteren van gegevens, het opmaken van cellen, het maken van grafieken en nog veel meer.
 
 ## Bronnen
 

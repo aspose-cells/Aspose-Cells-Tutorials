@@ -130,16 +130,21 @@ Agora você domina a extração de caminhos XML de ListObjects do Excel usando o
 Pronto para colocar suas novas habilidades em prática? Experimente implementar esta solução no seu próximo projeto!
 
 ## Seção de perguntas frequentes
-1. **O que é um ListObject em Aspose.Cells?**
-   - Um ListObject representa uma tabela do Excel ou um intervalo de células que atua como uma coleção de dados estruturados.
-2. **Posso extrair caminhos XML de vários ListObjects de uma só vez?**
-   - Sim, itere sobre todos os ListObjects na planilha e aplique a mesma lógica.
-3. **O Aspose.Cells é gratuito?**
-   - Uma versão de teste está disponível para fins de teste; recursos completos exigem a compra de uma licença.
-4. **Como posso lidar com arquivos grandes do Excel com muitos ListObjects de forma eficiente?**
-   - Carregue apenas planilhas necessárias e use índices específicos em vez de iterar sobre todos os objetos.
-5. **Onde posso encontrar mais exemplos de uso do Aspose.Cells?**
-   - Visite o [Documentação Aspose](https://reference.aspose.com/cells/net/) para guias abrangentes e exemplos de código.
+
+**O que é um ListObject em Aspose.Cells?**  
+Um ListObject representa uma tabela do Excel ou um intervalo de células que atua como uma coleção de dados estruturados.
+
+**Posso extrair caminhos XML de vários ListObjects de uma só vez?**  
+Sim, itere sobre todos os ListObjects na planilha e aplique a mesma lógica.
+
+**O Aspose.Cells é gratuito?**  
+Uma versão de teste está disponível para fins de teste; recursos completos exigem a compra de uma licença.
+
+**Como posso lidar com arquivos grandes do Excel com muitos ListObjects de forma eficiente?**  
+Carregue apenas planilhas necessárias e use índices específicos em vez de iterar sobre todos os objetos.
+
+**Onde posso encontrar mais exemplos de uso do Aspose.Cells?**  
+Visite o [Documentação Aspose](https://reference.aspose.com/cells/net/) para guias abrangentes e exemplos de código.
 
 ## Recursos
 - **Documentação**: [Referência da API Aspose Cells .NET](https://reference.aspose.com/cells/net/)

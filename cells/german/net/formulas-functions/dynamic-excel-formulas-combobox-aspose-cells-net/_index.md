@@ -146,16 +146,21 @@ Optimieren Sie die Leistung bei der Verwendung von Aspose.Cells in .NET:
 Sie haben gelernt, wie Sie benannte Bereiche erstellen, mit diesen Bereichen verknüpfte ComboBoxen hinzufügen, Zellen mit Daten füllen, dynamische Formeln erstellen und Diagramme mit Aspose.Cells für .NET konfigurieren. Diese Funktionen verbessern die Interaktivität und Effizienz Ihrer Excel-Berichte. Entdecken Sie zusätzliche Funktionen wie bedingte Formatierung oder Pivot-Tabellen, um Ihre Anwendungen weiter zu bereichern.
 
 ## FAQ-Bereich
-1. **Was ist Aspose.Cells für .NET?** 
-   Eine Bibliothek, die es Entwicklern ermöglicht, Excel-Dateien programmgesteuert zu erstellen, zu ändern und zu verwalten.
-2. **Wie installiere ich Aspose.Cells für .NET?**
-   Verwenden Sie die .NET-CLI oder den Paket-Manager wie oben gezeigt.
-3. **Kann ich Aspose.Cells ohne Lizenz verwenden?**
-   Ja, allerdings mit Einschränkungen. Erwerben Sie eine temporäre Lizenz für den vollen Funktionsumfang.
-4. **Was sind dynamische Formeln?**
-   Formeln, die sich automatisch an Benutzereingaben oder Datenänderungen anpassen.
-5. **Wie verknüpfe ich mithilfe von Aspose.Cells eine ComboBox mit einem benannten Bereich in Excel?**
-   Legen Sie die `InputRange` -Eigenschaft der ComboBox auf den Namen Ihres Bereichs, wie oben gezeigt.
+
+**Was ist Aspose.Cells für .NET?**  
+Eine Bibliothek, die es Entwicklern ermöglicht, Excel-Dateien programmgesteuert zu erstellen, zu ändern und zu verwalten.
+
+**Wie installiere ich Aspose.Cells für .NET?**  
+Verwenden Sie die .NET-CLI oder den Paket-Manager wie oben gezeigt.
+
+**Kann ich Aspose.Cells ohne Lizenz verwenden?**  
+Ja, allerdings mit Einschränkungen. Erwerben Sie eine temporäre Lizenz für den vollen Funktionsumfang.
+
+**Was sind dynamische Formeln?**  
+Formeln, die sich automatisch an Benutzereingaben oder Datenänderungen anpassen.
+
+**Wie verknüpfe ich mithilfe von Aspose.Cells eine ComboBox mit einem benannten Bereich in Excel?**  
+Legen Sie die `InputRange` -Eigenschaft der ComboBox auf den Namen Ihres Bereichs, wie oben gezeigt.
 
 ## Ressourcen
 - [Aspose.Cells für .NET-Dokumentation](https://reference.aspose.com/cells/net/)

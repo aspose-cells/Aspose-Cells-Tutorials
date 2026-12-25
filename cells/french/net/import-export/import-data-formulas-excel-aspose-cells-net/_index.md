@@ -178,16 +178,20 @@ Vous savez maintenant comment importer des données avec des formules dans des f
 
 ## Section FAQ
 
-1. **Comment gérer de grands ensembles de données ?**
-   - Utilisez le traitement par lots pour gérer efficacement l’utilisation de la mémoire.
-2. **Les formules peuvent-elles être dynamiques sur plusieurs feuilles ?**
-   - Oui, assurez-vous d'un référencement approprié lors de la définition des formules.
-3. **Que faire si la syntaxe de ma formule est incorrecte après l'importation ?**
-   - Vérifiez votre `ImportTableOptions` paramètres et chaînes de formules pour les erreurs.
-4. **Y a-t-il une limite au nombre de formules que je peux importer ?**
-   - Les performances peuvent se dégrader avec des formules excessives ; optimisez-les lorsque cela est possible.
-5. **Comment résoudre les problèmes d’importation ?**
-   - Vérifiez les journaux et assurez-vous que les types de données correspondent aux formats attendus dans Aspose.Cells.
+**Comment gérer de grands ensembles de données ?**  
+Utilisez le traitement par lots pour gérer efficacement l’utilisation de la mémoire.
+
+**Les formules peuvent-elles être dynamiques sur plusieurs feuilles ?**  
+Oui, assurez-vous d'un référencement approprié lors de la définition des formules.
+
+**Que faire si la syntaxe de ma formule est incorrecte après l'importation ?**  
+Vérifiez votre `ImportTableOptions` paramètres et chaînes de formules pour les erreurs.
+
+**Y a-t-il une limite au nombre de formules que je peux importer ?**  
+Les performances peuvent se dégrader avec des formules excessives ; optimisez-les lorsque cela est possible.
+
+**Comment résoudre les problèmes d’importation ?**  
+Vérifiez les journaux et assurez-vous que les types de données correspondent aux formats attendus dans Aspose.Cells.
 
 ## Ressources
 

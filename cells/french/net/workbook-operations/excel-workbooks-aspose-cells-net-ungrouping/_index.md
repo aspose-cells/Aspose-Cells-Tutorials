@@ -120,16 +120,21 @@ Maîtriser la gestion des classeurs et le dégroupage des lignes/colonnes avec A
 Plongez dans les fonctionnalités avancées d'Aspose.Cells pour améliorer davantage vos compétences en automatisation Excel.
 
 ## Section FAQ
-1. **Quel est le cas d’utilisation principal d’Aspose.Cells dans .NET ?**
-   - Automatisation des tâches de traitement de fichiers Excel telles que l'ouverture, la modification et l'enregistrement de classeurs par programmation.
-2. **Puis-je ouvrir des fichiers Excel protégés par mot de passe avec Aspose.Cells ?**
-   - Oui, en fournissant les informations d’identification nécessaires.
-3. **Comment l’utilisation d’un flux de fichiers profite-t-elle à la gestion des classeurs dans .NET ?**
-   - Il assure une gestion efficace des ressources et un contrôle sur le moment où les ressources sont libérées.
-4. **Que dois-je faire si mon application plante lors de l’enregistrement de fichiers Excel volumineux ?**
-   - Optimisez l'utilisation de la mémoire, traitez les données de manière incrémentielle ou augmentez les ressources système.
-5. **Est-il possible d'intégrer Aspose.Cells avec d'autres bibliothèques .NET ?**
-   - Oui, l’intégration transparente avec divers frameworks et bibliothèques .NET améliore les fonctionnalités.
+
+**Quel est le cas d’utilisation principal d’Aspose.Cells dans .NET ?**  
+Automatisation des tâches de traitement de fichiers Excel telles que l'ouverture, la modification et l'enregistrement de classeurs par programmation.
+
+**Puis-je ouvrir des fichiers Excel protégés par mot de passe avec Aspose.Cells ?**  
+Oui, en fournissant les informations d’identification nécessaires.
+
+**Comment l’utilisation d’un flux de fichiers profite-t-elle à la gestion des classeurs dans .NET ?**  
+Il assure une gestion efficace des ressources et un contrôle sur le moment où les ressources sont libérées.
+
+**Que dois-je faire si mon application plante lors de l’enregistrement de fichiers Excel volumineux ?**  
+Optimisez l'utilisation de la mémoire, traitez les données de manière incrémentielle ou augmentez les ressources système.
+
+**Est-il possible d'intégrer Aspose.Cells avec d'autres bibliothèques .NET ?**  
+Oui, l’intégration transparente avec divers frameworks et bibliothèques .NET améliore les fonctionnalités.
 
 ## Ressources
 - [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/)

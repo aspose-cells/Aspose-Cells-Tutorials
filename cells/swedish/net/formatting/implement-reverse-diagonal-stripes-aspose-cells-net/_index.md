@@ -138,16 +138,20 @@ Genom att följa den här guiden har du lärt dig hur du använder Aspose.Cells 
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Cells för .NET?**
-   - Det är ett kraftfullt API för kalkylbladsmanipulation som låter utvecklare skapa, modifiera, konvertera och rendera Excel-filer utan att behöva installera Microsoft Office.
-2. **Kan jag använda Aspose.Cells i kommersiella projekt?**
-   - Ja, du kan använda det kommersiellt efter att du har fått lämplig licens.
-3. **Hur tillämpar jag flera villkor i ett intervall?**
-   - Lägg till flera `FormatCondition` föremål till samma `FormatConditionCollection`.
-4. **Finns det en gräns för hur många villkorsstyrda format jag kan lägga till?**
-   - Gränsen begränsas främst av systemets minne och prestanda.
-5. **Var kan jag hitta fler exempel på Aspose.Cells-funktioner?**
-   - Checka ut [Asposes dokumentation](https://reference.aspose.com/cells/net/) för omfattande guider och exempel.
+**Vad är Aspose.Cells för .NET?**  
+Det är ett kraftfullt API för kalkylbladsmanipulation som låter utvecklare skapa, modifiera, konvertera och rendera Excel-filer utan att behöva installera Microsoft Office.
+
+**Kan jag använda Aspose.Cells i kommersiella projekt?**  
+Ja, du kan använda det kommersiellt efter att du har fått lämplig licens.
+
+**Hur tillämpar jag flera villkor i ett intervall?**  
+Lägg till flera `FormatCondition` föremål till samma `FormatConditionCollection`.
+
+**Finns det en gräns för hur många villkorsstyrda format jag kan lägga till?**  
+Gränsen begränsas främst av systemets minne och prestanda.
+
+**Var kan jag hitta fler exempel på Aspose.Cells-funktioner?**  
+Checka ut [Asposes dokumentation](https://reference.aspose.com/cells/net/) för omfattande guider och exempel.
 
 ## Resurser
 

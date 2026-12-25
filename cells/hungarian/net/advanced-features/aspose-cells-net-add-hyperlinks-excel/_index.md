@@ -133,16 +133,21 @@ További kutatáshoz:
 Próbáld ki ezeket a megoldásokat a projektjeidben, hogy megtapasztald az Aspose.Cells for .NET erejét!
 
 ## GYIK szekció
-1. **Hogyan telepíthetem az Aspose.Cells for .NET-et?**
-   - Használja a .NET CLI-t vagy a csomagkezelőt a fent látható módon.
-2. **Használhatom az Aspose.Cells-t licenc nélkül?**
-   - Igen, ingyenes próbaverzió érhető el. Hosszabb használathoz vásároljon vagy szerezzen be ideiglenes licencet.
-3. **Milyen előnyei vannak a hiperhivatkozások hozzáadásának az Excel-munkafüzetekben?**
-   - Javítják a navigációt és az adatok rendszerezését a fájlokban.
-4. **Hogyan kezelhetek nagyméretű Excel fájlokat az Aspose.Cells segítségével?**
-   - Optimalizálja a memóriahasználatot az objektumok megfelelő eltávolításával és az adatok hatékony kezelésével.
-5. **Hol találok további forrásokat az Aspose.Cells használatával kapcsolatban?**
-   - Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/net/) átfogó útmutatókért és példákért.
+
+**Hogyan telepíthetem az Aspose.Cells for .NET-et?**  
+Használja a .NET CLI-t vagy a csomagkezelőt a fent látható módon.
+
+**Használhatom az Aspose.Cells-t licenc nélkül?**  
+Igen, ingyenes próbaverzió érhető el. Hosszabb használathoz vásároljon vagy szerezzen be ideiglenes licencet.
+
+**Milyen előnyei vannak a hiperhivatkozások hozzáadásának az Excel-munkafüzetekben?**  
+Javítják a navigációt és az adatok rendszerezését a fájlokban.
+
+**Hogyan kezelhetek nagyméretű Excel fájlokat az Aspose.Cells segítségével?**  
+Optimalizálja a memóriahasználatot az objektumok megfelelő eltávolításával és az adatok hatékony kezelésével.
+
+**Hol találok további forrásokat az Aspose.Cells használatával kapcsolatban?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/net/) átfogó útmutatókért és példákért.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Cells .NET API referencia](https://reference.aspose.com/cells/net/)

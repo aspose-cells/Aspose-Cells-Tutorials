@@ -146,16 +146,20 @@ Ya ha aprendido a implementar fórmulas de rango con nombre en un contexto local
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo manejo diferentes configuraciones regionales en Excel con Aspose.Cells?**
-   - Personalice fórmulas utilizando funciones como `INDIRECT` que se adaptan a la configuración regional.
-2. **¿Puedo automatizar varios libros de trabajo a la vez?**
-   - Sí, iterando sobre colecciones de libros de trabajo y aplicando la misma lógica.
-3. **¿Qué pasa si mi fórmula no se evalúa correctamente en alemán?**
-   - Verifique las variaciones de sintaxis específicas de la configuración regional o utilice las funciones integradas de Aspose.Cells para la localización.
-4. **¿Existe un costo de rendimiento al utilizar rangos con nombre con fórmulas?**
-   - Generalmente mínimo, pero garantiza un uso eficiente de la memoria y evita recálculos innecesarios.
-5. **¿Cómo puedo ampliar esta solución a otros idiomas además del alemán?**
-   - Ajuste las cadenas de fórmulas para que coincidan con los requisitos específicos de cada configuración regional.
+**¿Cómo manejo diferentes configuraciones regionales en Excel con Aspose.Cells?**  
+Personalice fórmulas utilizando funciones como `INDIRECT` que se adaptan a la configuración regional.
+
+**¿Puedo automatizar varios libros de trabajo a la vez?**  
+Sí, iterando sobre colecciones de libros de trabajo y aplicando la misma lógica.
+
+**¿Qué pasa si mi fórmula no se evalúa correctamente en alemán?**  
+Verifique las variaciones de sintaxis específicas de la configuración regional o utilice las funciones integradas de Aspose.Cells para la localización.
+
+**¿Existe un costo de rendimiento al utilizar rangos con nombre con fórmulas?**  
+Generalmente mínimo, pero garantiza un uso eficiente de la memoria y evita recálculos innecesarios.
+
+**¿Cómo puedo ampliar esta solución a otros idiomas además del alemán?**  
+Ajuste las cadenas de fórmulas para que coincidan con los requisitos específicos de cada configuración regional.
 
 ## Recursos
 

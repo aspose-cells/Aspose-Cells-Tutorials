@@ -130,16 +130,21 @@ Sie haben nun erfolgreich gelernt, SmartArt-Formen mit Aspose.Cells für .NET zu
 Versuchen Sie, diese Techniken in Ihren Projekten zu implementieren und sehen Sie, wie sie Ihren Arbeitsablauf optimieren!
 
 ## FAQ-Bereich
-1. **Wie installiere ich Aspose.Cells für .NET?**
-   - Verwenden Sie den NuGet-Paket-Manager oder die .NET-CLI wie oben gezeigt.
-2. **Kann ich mehrere SmartArt-Formen gleichzeitig konvertieren?**
-   - Ja, Schleife durch die `Worksheet.Shapes` Sammlung, um jede Form einzeln zu verarbeiten.
-3. **Was ist eine Gruppenform in Excel?**
-   - Mit einer Gruppenform können Sie mehrere Elemente zur einfacheren Bearbeitung als eine Einheit behandeln.
-4. **Wie kann ich Stile auf konvertierte Gruppenformen anwenden?**
-   - Verwenden Sie die Styling-Methoden von Aspose.Cells nach der Konvertierung, um das Erscheinungsbild anzupassen.
-5. **Gibt es Support, wenn ich auf Probleme stoße?**
-   - Ja, besuchen Sie die [Aspose Support Forum](https://forum.aspose.com/c/cells/9) um Hilfe.
+
+**Wie installiere ich Aspose.Cells für .NET?**  
+Verwenden Sie den NuGet-Paket-Manager oder die .NET-CLI wie oben gezeigt.
+
+**Kann ich mehrere SmartArt-Formen gleichzeitig konvertieren?**  
+Ja, Schleife durch die `Worksheet.Shapes` Sammlung, um jede Form einzeln zu verarbeiten.
+
+**Was ist eine Gruppenform in Excel?**  
+Mit einer Gruppenform können Sie mehrere Elemente zur einfacheren Bearbeitung als eine Einheit behandeln.
+
+**Wie kann ich Stile auf konvertierte Gruppenformen anwenden?**  
+Verwenden Sie die Styling-Methoden von Aspose.Cells nach der Konvertierung, um das Erscheinungsbild anzupassen.
+
+**Gibt es Support, wenn ich auf Probleme stoße?**  
+Ja, besuchen Sie die [Aspose Support Forum](https://forum.aspose.com/c/cells/9) um Hilfe.
 
 ## Ressourcen
 - Dokumentation: [Aspose.Cells .NET-Referenz](https://reference.aspose.com/cells/net/)

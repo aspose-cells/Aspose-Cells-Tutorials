@@ -151,20 +151,21 @@ I den här handledningen har vi utforskat hur man använder Aspose.Cells Java f�
 **Nästa steg**Försök att implementera dessa funktioner i ett verkligt projekt eller experimentera med ytterligare stilalternativ som finns tillgängliga i Aspose.Cells.
 
 ## FAQ-sektion
-1. **Vad är den primära användningen av Aspose.Cells för Java?**
-   - Den används för att skapa, redigera och formatera Excel-filer programmatiskt.
 
-2. **Kan jag tillämpa stilar på hela kalkylblad?**
-   - Ja, du kan tillämpa stilar på specifika områden eller hela ark.
+**Vad är den primära användningen av Aspose.Cells för Java?**  
+Den används för att skapa, redigera och formatera Excel-filer programmatiskt.
 
-3. **Hur hanterar jag stora datamängder med Aspose.Cells?**
-   - Optimera genom att hantera data i bitar och använda effektiva metoder för minneshantering.
+**Kan jag tillämpa stilar på hela kalkylblad?**  
+Ja, du kan tillämpa stilar på specifika områden eller hela ark.
 
-4. **Är det möjligt att exportera formaterade Excel-filer till andra format?**
-   - Aspose.Cells stöder export till olika filformat som PDF, CSV, etc.
+**Hur hanterar jag stora datamängder med Aspose.Cells?**  
+Optimera genom att hantera data i bitar och använda effektiva metoder för minneshantering.
 
-5. **Vilka är några vanliga problem när man stylar celler?**
-   - Se till att stilarna är korrekt konfigurerade med giltiga egenskaper och att kantlinjer/stilar inte överlappar varandra oväntat.
+**Är det möjligt att exportera formaterade Excel-filer till andra format?**  
+Aspose.Cells stöder export till olika filformat som PDF, CSV, etc.
+
+**Vilka är några vanliga problem när man stylar celler?**  
+Se till att stilarna är korrekt konfigurerade med giltiga egenskaper och att kantlinjer/stilar inte överlappar varandra oväntat.
 
 ## Resurser
 - **Dokumentation**: [Aspose.Cells Java-referens](https://reference.aspose.com/cells/java/)

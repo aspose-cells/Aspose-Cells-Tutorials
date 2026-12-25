@@ -149,20 +149,20 @@ Dans ce tutoriel, vous avez appris à détecter des formes SmartArt dans des fic
 
 ## Section FAQ
 
-1. **Comment gérer plusieurs formes dans une feuille de calcul ?**
-   - Itérer sur la collection de formes en utilisant `ws.getShapes().toArray()` pour traiter chacun d'eux individuellement.
+**Comment gérer plusieurs formes dans une feuille de calcul ?**  
+Itérer sur la collection de formes en utilisant `ws.getShapes().toArray()` pour traiter chacun d'eux individuellement.
 
-2. **Puis-je également détecter d’autres types de formes ?**
-   - Oui, Aspose.Cells fournit des méthodes telles que `isChart()`, `isTextBox()`etc., pour détecter différents types de formes.
+**Puis-je également détecter d’autres types de formes ?**  
+Oui, Aspose.Cells fournit des méthodes telles que `isChart()`, `isTextBox()`etc., pour détecter différents types de formes.
 
-3. **Que faire si mon fichier Excel ne contient aucune forme SmartArt ?**
-   - La méthode renverra false, indiquant qu'aucun SmartArt n'est présent dans la collection de formes inspectée.
+**Que faire si mon fichier Excel ne contient aucune forme SmartArt ?**  
+La méthode renverra false, indiquant qu'aucun SmartArt n'est présent dans la collection de formes inspectée.
 
-4. **Comment puis-je intégrer Aspose.Cells avec d’autres applications Java ?**
-   - Utilisez l'API complète d'Aspose pour gérer les opérations Excel au sein de votre application de manière transparente.
+**Comment puis-je intégrer Aspose.Cells avec d’autres applications Java ?**  
+Utilisez l'API complète d'Aspose pour gérer les opérations Excel au sein de votre application de manière transparente.
 
-5. **Existe-t-il une limite à la taille des fichiers Excel que je peux traiter ?**
-   - Bien qu'il n'y ait pas de limite explicite de taille de fichier, le traitement de fichiers volumineux peut nécessiter des stratégies de gestion de la mémoire supplémentaires.
+**Existe-t-il une limite à la taille des fichiers Excel que je peux traiter ?**  
+Bien qu'il n'y ait pas de limite explicite de taille de fichier, le traitement de fichiers volumineux peut nécessiter des stratégies de gestion de la mémoire supplémentaires.
 
 ## Ressources
 

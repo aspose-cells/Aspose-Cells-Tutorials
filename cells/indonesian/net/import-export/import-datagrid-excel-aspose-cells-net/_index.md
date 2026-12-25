@@ -153,20 +153,20 @@ Untuk mengeksplorasi lebih jauh apa yang ditawarkan Aspose.Cells, pertimbangkan 
 
 ## GYIK szekció
 
-1. **Bagaimana cara memastikan kompatibilitas antara proyek Java dan .NET?**
-   - Gunakan pustaka lintas platform seperti Aspose.Cells untuk .NET yang mendukung integrasi lintas lingkungan.
-   
-2. **Bisakah saya mengekspor tipe data kompleks ke Excel?**
-   - Ya, Aspose.Cells mendukung berbagai tipe data dan struktur yang kompleks.
+**Bagaimana cara memastikan kompatibilitas antara proyek Java dan .NET?**  
+Gunakan pustaka lintas platform seperti Aspose.Cells untuk .NET yang mendukung integrasi lintas lingkungan.
 
-3. **Bagaimana jika DataTable saya memiliki lebih dari 1000 baris?**
-   - Pertimbangkan untuk menggunakan pemrosesan batch untuk mengelola kumpulan data besar secara efektif.
+**Bisakah saya mengekspor tipe data kompleks ke Excel?**  
+Ya, Aspose.Cells mendukung berbagai tipe data dan struktur yang kompleks.
 
-4. **Apakah ada cara untuk menyesuaikan format keluaran Excel?**
-   - Tentu saja! Anda dapat memberi gaya pada sel, menambahkan rumus, dan membuat bagan di Aspose.Cells.
+**Bagaimana jika DataTable saya memiliki lebih dari 1000 baris?**  
+Pertimbangkan untuk menggunakan pemrosesan batch untuk mengelola kumpulan data besar secara efektif.
 
-5. **Bagaimana cara menangani pengecualian selama ekspor data?**
-   - Terapkan blok try-catch di sekitar kode Anda untuk mengelola kesalahan dengan baik.
+**Apakah ada cara untuk menyesuaikan format keluaran Excel?**  
+Tentu saja! Anda dapat memberi gaya pada sel, menambahkan rumus, dan membuat bagan di Aspose.Cells.
+
+**Bagaimana cara menangani pengecualian selama ekspor data?**  
+Terapkan blok try-catch di sekitar kode Anda untuk mengelola kesalahan dengan baik.
 
 ## Erőforrás
 

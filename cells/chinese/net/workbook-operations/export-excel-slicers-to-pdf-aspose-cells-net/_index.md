@@ -76,16 +76,22 @@ workbook.Save(OutputDir + "SampleSlicerChart.pdf", SaveFormat.Pdf);
 - 尝试 Aspose.Cells 支持的不同文件格式。
 准备好开始实施了吗？立即试用该解决方案，看看它如何提升您的生产力！
 ## 常见问题解答部分
-1. **我可以免费使用 Aspose.Cells 吗？**
-   - 是的，您可以先免费试用。如果需要更多功能，请考虑购买或获取临时许可证。
-2. **Aspose.Cells 是否与所有 Excel 版本兼容？**
-   - Aspose.Cells 支持各种 Excel 格式，包括 .xlsx 和 .xls 等旧版本。
-3. **如何高效地处理大型 Excel 文件？**
-   - 通过使用高效的目录路径和适当管理内存使用来优化文件处理。
-4. **我可以自定义导出的 PDF 吗？**
-   - 虽然本教程重点介绍直接导出，但 Aspose.Cells 通过其广泛的 API 提供了自定义选项。
-5. **在哪里可以找到有关 Aspose.Cells 的更多资源？**
-   - 探索 [Aspose 的文档](https://reference.aspose.com/cells/net/) 和支持论坛以获取详细指导。
+
+**我可以免费使用 Aspose.Cells 吗？**  
+是的，您可以先免费试用。如果需要更多功能，请考虑购买或获取临时许可证。
+
+**Aspose.Cells 是否与所有 Excel 版本兼容？**  
+Aspose.Cells 支持各种 Excel 格式，包括 .xlsx 和 .xls 等旧版本。
+
+**如何高效地处理大型 Excel 文件？**  
+通过使用高效的目录路径和适当管理内存使用来优化文件处理。
+
+**我可以自定义导出的 PDF 吗？**  
+虽然本教程重点介绍直接导出，但 Aspose.Cells 通过其广泛的 API 提供了自定义选项。
+
+**在哪里可以找到有关 Aspose.Cells 的更多资源？**  
+探索 [Aspose 的文档](https://reference.aspose.com/cells/net/) 和支持论坛以获取详细指导。
+
 ## 资源
 - **文档**： [Aspose.Cells .NET文档](https://reference.aspose.com/cells/net/)
 - **下载**： [Aspose.Cells 发布](https://releases.aspose.com/cells/net/)

@@ -149,16 +149,21 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách tải và l�
 Sẵn sàng kiểm soát dữ liệu Excel của bạn? Hãy khám phá sâu hơn về Aspose.Cells bằng cách khám phá [tài liệu chính thức](https://reference.aspose.com/cells/java/).
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Cells dành cho Java là gì?**  
-   Một thư viện mạnh mẽ để quản lý các tệp Excel theo chương trình trong các ứng dụng Java.
-2. **Làm thế nào để cài đặt Aspose.Cells?**  
-   Sử dụng các phụ thuộc Maven hoặc Gradle như được hiển thị ở trên và đảm bảo bạn có phiên bản chính xác.
-3. **Tôi có thể sử dụng Aspose.Cells mà không cần giấy phép không?**  
-   Có, nhưng có giới hạn. Hãy cân nhắc việc xin giấy phép tạm thời để mở khóa đầy đủ tính năng.
-4. **Làm thế nào để lặp lại chỉ trên các ô không trống?**  
-   Sử dụng `getMaxDataRow` Và `getMaxDataColumn` phương pháp để hạn chế vòng lặp của bạn.
-5. **Những biện pháp thực hành tốt nhất về hiệu suất là gì?**  
-   Quản lý bộ nhớ hiệu quả, xử lý hàng loạt và lặp lại được tối ưu hóa là những yếu tố then chốt.
+
+**Aspose.Cells dành cho Java là gì?**  
+Một thư viện mạnh mẽ để quản lý các tệp Excel theo chương trình trong các ứng dụng Java.
+
+**Làm thế nào để cài đặt Aspose.Cells?**  
+Sử dụng các phụ thuộc Maven hoặc Gradle như được hiển thị ở trên và đảm bảo bạn có phiên bản chính xác.
+
+**Tôi có thể sử dụng Aspose.Cells mà không cần giấy phép không?**  
+Có, nhưng có giới hạn. Hãy cân nhắc việc xin giấy phép tạm thời để mở khóa đầy đủ tính năng.
+
+**Làm thế nào để lặp lại chỉ trên các ô không trống?**  
+Sử dụng `getMaxDataRow` Và `getMaxDataColumn` phương pháp để hạn chế vòng lặp của bạn.
+
+**Những biện pháp thực hành tốt nhất về hiệu suất là gì?**  
+Quản lý bộ nhớ hiệu quả, xử lý hàng loạt và lặp lại được tối ưu hóa là những yếu tố then chốt.
 
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu Java Aspose.Cells](https://reference.aspose.com/cells/java/)

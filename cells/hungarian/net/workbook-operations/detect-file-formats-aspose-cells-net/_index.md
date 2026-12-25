@@ -163,20 +163,20 @@ Készen állsz arra, hogy fejlesszd .NET alkalmazásaid színvonalát? Próbáld
 
 ## GYIK szekció
 
-1. **Felismerhetem a nem Microsoft Office dokumentumok fájlformátumait az Aspose.Cells használatával?**
-   - Bár elsősorban Microsoft Office dokumentumokhoz készült, az Aspose.Cells korlátozott funkcionalitást támogathat más formátumokkal a kapcsolódó könyvtárakon, például az Aspose.Cells-en vagy az Aspose.Slides-en keresztül.
+**Felismerhetem a nem Microsoft Office dokumentumok fájlformátumait az Aspose.Cells használatával?**  
+Bár elsősorban Microsoft Office dokumentumokhoz készült, az Aspose.Cells korlátozott funkcionalitást támogathat más formátumokkal a kapcsolódó könyvtárakon, például az Aspose.Cells-en vagy az Aspose.Slides-en keresztül.
 
-2. **Van teljesítménybeli különbség a titkosított fájlok észlelésekor?**
-   - A titkosított dokumentumok fájlformátumainak felismerése a visszafejtési folyamat miatt kissé tovább tarthat, de általában hatékony marad.
+**Van teljesítménybeli különbség a titkosított fájlok észlelésekor?**  
+A titkosított dokumentumok fájlformátumainak felismerése a visszafejtési folyamat miatt kissé tovább tarthat, de általában hatékony marad.
 
-3. **Hogyan kezeljem a nem támogatott fájlformátumokat?**
-   - A `DetectFileFormat` A metódus egy megfelelő hibát vagy állapotot ad vissza, ha nem támogatott formátumot talál.
+**Hogyan kezeljem a nem támogatott fájlformátumokat?**  
+A `DetectFileFormat` A metódus egy megfelelő hibát vagy állapotot ad vissza, ha nem támogatott formátumot talál.
 
-4. **Milyen gyakori problémák merülhetnek fel a fájlformátumok felismerésekor, és hogyan lehet ezeket megoldani?**
-   - A kompatibilitási problémák elkerülése érdekében győződjön meg róla, hogy az Aspose.Cells könyvtár naprakész. Titkosított fájlok elérésekor mindig ellenőrizze a megfelelő jogosultságokat.
+**Milyen gyakori problémák merülhetnek fel a fájlformátumok felismerésekor, és hogyan lehet ezeket megoldani?**  
+A kompatibilitási problémák elkerülése érdekében győződjön meg róla, hogy az Aspose.Cells könyvtár naprakész. Titkosított fájlok elérésekor mindig ellenőrizze a megfelelő jogosultságokat.
 
-5. **Használhatom az Aspose.Cells-t webszerver környezetben?**
-   - Igen, az Aspose.Cells különféle környezetekben, beleértve a webszervereket is, telepíthető, amennyiben a .NET keretrendszer követelményei teljesülnek.
+**Használhatom az Aspose.Cells-t webszerver környezetben?**  
+Igen, az Aspose.Cells különféle környezetekben, beleértve a webszervereket is, telepíthető, amennyiben a .NET keretrendszer követelményei teljesülnek.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

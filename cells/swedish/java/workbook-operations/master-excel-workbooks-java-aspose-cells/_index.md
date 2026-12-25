@@ -164,20 +164,20 @@ Som nästa steg, överväg att fördjupa dig i mer avancerade funktioner eller u
 
 ## FAQ-sektion
 
-1. **Vad används Aspose.Cells för Java till?**  
-   Det är ett kraftfullt bibliotek för att manipulera Excel-kalkylblad programmatiskt i Java-applikationer.
+**Vad används Aspose.Cells för Java till?**  
+Det är ett kraftfullt bibliotek för att manipulera Excel-kalkylblad programmatiskt i Java-applikationer.
 
-2. **Hur får jag en tillfällig licens för Aspose.Cells?**  
-   Besök [Aspose webbplats](https://purchase.aspose.com/temporary-license/) och följ instruktionerna för att begära ett tillfälligt körkort.
+**Hur får jag en tillfällig licens för Aspose.Cells?**  
+Besök [Aspose webbplats](https://purchase.aspose.com/temporary-license/) och följ instruktionerna för att begära ett tillfälligt körkort.
 
-3. **Kan Aspose.Cells hantera stora Excel-filer effektivt?**  
-   Ja, den är utformad för att hantera stora datamängder med optimerad prestanda.
+**Kan Aspose.Cells hantera stora Excel-filer effektivt?**  
+Ja, den är utformad för att hantera stora datamängder med optimerad prestanda.
 
-4. **Vilka versioner av Java är kompatibla med Aspose.Cells för Java 25.3?**  
-   Java 8 eller senare rekommenderas för kompatibilitet och optimal prestanda.
+**Vilka versioner av Java är kompatibla med Aspose.Cells för Java 25.3?**  
+Java 8 eller senare rekommenderas för kompatibilitet och optimal prestanda.
 
-5. **Var kan jag hitta fler exempel på hur man använder Aspose.Cells för Java?**  
-   De [Aspose-dokumentation](https://reference.aspose.com/cells/java/) tillhandahåller omfattande guider och kodexempel.
+**Var kan jag hitta fler exempel på hur man använder Aspose.Cells för Java?**  
+De [Aspose-dokumentation](https://reference.aspose.com/cells/java/) tillhandahåller omfattande guider och kodexempel.
 
 ## Resurser
 

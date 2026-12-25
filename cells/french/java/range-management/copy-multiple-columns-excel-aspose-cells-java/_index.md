@@ -102,16 +102,22 @@ Pour garantir des performances optimales lors de l'utilisation d'Aspose.Cells Ja
 Ce guide explique comment copier plusieurs colonnes dans une feuille de calcul avec Aspose.Cells Java, de la configuration de votre environnement à l'implémentation du code. Automatisez les tâches répétitives dans Excel et rationalisez vos processus de gestion des données.
 **Prochaines étapes**: Explorez d'autres fonctionnalités d'Aspose.Cells pour Java, telles que la mise en forme conditionnelle ou la création de graphiques, pour améliorer davantage vos compétences en automatisation Excel.
 ## Section FAQ
-1. **Comment résoudre les erreurs lors de la copie de colonnes ?**
-   - Assurez-vous que les indices source et de destination sont corrects et dans les limites des données disponibles.
-2. **Puis-je copier des colonnes sur différentes feuilles de calcul avec Aspose.Cells ?**
-   - Oui, en accédant à une autre feuille de calcul `Cells` collection de la même manière que nous avons accédé à la feuille « Colonnes ».
-3. **Que dois-je faire si mes colonnes copiées contiennent des formules qui doivent être mises à jour ?**
-   - Recalculer ou actualiser les cellules dépendantes après la copie à l'aide de méthodes de classeur telles que `calculateFormula()`.
-4. **Y a-t-il une limite au nombre de colonnes que je peux copier ?**
-   - En général, il n'existe aucune limite stricte, à l'exception des contraintes de mémoire et des limites de colonnes d'Excel (par exemple, 16 384 dans les versions modernes).
-5. **Comment intégrer cette fonctionnalité dans une application Java existante ?**
-   - Importer les classes Aspose.Cells, initialiser un `Workbook` objet avec votre chemin de fichier et appliquez les méthodes comme indiqué.
+
+**Comment résoudre les erreurs lors de la copie de colonnes ?**  
+Assurez-vous que les indices source et de destination sont corrects et dans les limites des données disponibles.
+
+**Puis-je copier des colonnes sur différentes feuilles de calcul avec Aspose.Cells ?**  
+Oui, en accédant à une autre feuille de calcul `Cells` collection de la même manière que nous avons accédé à la feuille « Colonnes ».
+
+**Que dois-je faire si mes colonnes copiées contiennent des formules qui doivent être mises à jour ?**  
+Recalculer ou actualiser les cellules dépendantes après la copie à l'aide de méthodes de classeur telles que `calculateFormula()`.
+
+**Y a-t-il une limite au nombre de colonnes que je peux copier ?**  
+En général, il n'existe aucune limite stricte, à l'exception des contraintes de mémoire et des limites de colonnes d'Excel (par exemple, 16 384 dans les versions modernes).
+
+**Comment intégrer cette fonctionnalité dans une application Java existante ?**  
+Importer les classes Aspose.Cells, initialiser un `Workbook` objet avec votre chemin de fichier et appliquez les méthodes comme indiqué.
+
 ## Ressources
 - [Documentation d'Aspose.Cells pour Java](https://reference.aspose.com/cells/java/)
 - [Télécharger la dernière version](https://releases.aspose.com/cells/java/)

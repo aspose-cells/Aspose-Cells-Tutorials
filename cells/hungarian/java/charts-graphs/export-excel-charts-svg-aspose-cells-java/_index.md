@@ -129,16 +129,21 @@ Ebben az oktatóanyagban bemutattuk, hogyan exportálhatsz Excel-diagramokat SVG
 Próbálja ki ennek a funkciónak a megvalósítását még ma, és fejlessze Java-alapú adatkezelési képességeit!
 
 ## GYIK szekció
-1. **Mi az SVG, és miért érdemes diagramokhoz használni?**
-   - Az SVG (skálázható vektorgrafika) biztosítja, hogy a képek bármilyen méretarányban élesek maradjanak, így ideálisak különböző eszközökön vagy nyomtatott médiumokon megtekinthető diagramokhoz.
-2. **Exportálhatok több diagramot egyetlen Excel fájlból az Aspose.Cells használatával?**
-   - Igen, a diagramgyűjteményen keresztül egy munkalapon keresztül, mindegyiket egyenként exportálhatja.
-3. **Hogyan kezeljem a nagy adathalmazokat diagramok exportálásakor?**
-   - Optimalizáljon csak a lényeges adatok feldolgozásával, és használja ki a Java memóriakezelési gyakorlatát a hatékonyság érdekében.
-4. **Ingyenesen használható az Aspose.Cells?**
-   - Próbaverzió elérhető, de a kereskedelmi felhasználáshoz teljes licenc vásárlása szükséges.
-5. **Használható ez a módszer webes alkalmazásokban?**
-   - Abszolút! Az exportált SVG-k könnyen integrálhatók HTML-oldalakba vagy más webes technológiákba.
+
+**Mi az SVG, és miért érdemes diagramokhoz használni?**  
+Az SVG (skálázható vektorgrafika) biztosítja, hogy a képek bármilyen méretarányban élesek maradjanak, így ideálisak különböző eszközökön vagy nyomtatott médiumokon megtekinthető diagramokhoz.
+
+**Exportálhatok több diagramot egyetlen Excel fájlból az Aspose.Cells használatával?**  
+Igen, a diagramgyűjteményen keresztül egy munkalapon keresztül, mindegyiket egyenként exportálhatja.
+
+**Hogyan kezeljem a nagy adathalmazokat diagramok exportálásakor?**  
+Optimalizáljon csak a lényeges adatok feldolgozásával, és használja ki a Java memóriakezelési gyakorlatát a hatékonyság érdekében.
+
+**Ingyenesen használható az Aspose.Cells?**  
+Próbaverzió elérhető, de a kereskedelmi felhasználáshoz teljes licenc vásárlása szükséges.
+
+**Használható ez a módszer webes alkalmazásokban?**  
+Abszolút! Az exportált SVG-k könnyen integrálhatók HTML-oldalakba vagy más webes technológiákba.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Cells Java referencia](https://reference.aspose.com/cells/java/)

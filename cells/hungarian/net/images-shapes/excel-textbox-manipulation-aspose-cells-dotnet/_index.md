@@ -124,16 +124,21 @@ Ez az útmutató végigvezetett egy Excel-munkafüzet betöltésén, a munkalapo
 Fedezze fel az Aspose.Cells által kínált további funkciókat, például a diagramkezelést vagy a fejlett adatelemzési képességeket.
 
 ## GYIK szekció
-1. **Hogyan kezeljem a hibákat egy Excel fájl betöltésekor?**
-   - Használjon try-catch blokkokat a kivételek kezelésére, mint például `FileLoadException`.
-2. **Módosíthatok más objektumokat is a szövegdobozokon kívül?**
-   - Igen, az Aspose.Cells számos manipulációt támogat alakzatok, diagramok és egyebek esetében.
-3. **Lehetséges védett Excel fájlokkal dolgozni?**
-   - Igen, az Aspose.Cells metódusokkal feloldhatja a védett munkalapokat vagy munkafüzeteket.
-4. **Mit tegyek, ha elfogy a memória az alkalmazásomban?**
-   - Optimalizáld a kódodat az objektumok megfelelő elhelyezésével és az erőforrások hatékony kezelésével.
-5. **Hogyan integrálhatom az Aspose.Cells-t más rendszerekkel?**
-   - Az Aspose kiterjedt API-ját használva Excel-adatokat adatbázisokkal, webszolgáltatásokkal vagy más alkalmazásokkal kapcsolhat össze.
+
+**Hogyan kezeljem a hibákat egy Excel fájl betöltésekor?**  
+Használjon try-catch blokkokat a kivételek kezelésére, mint például `FileLoadException`.
+
+**Módosíthatok más objektumokat is a szövegdobozokon kívül?**  
+Igen, az Aspose.Cells számos manipulációt támogat alakzatok, diagramok és egyebek esetében.
+
+**Lehetséges védett Excel fájlokkal dolgozni?**  
+Igen, az Aspose.Cells metódusokkal feloldhatja a védett munkalapokat vagy munkafüzeteket.
+
+**Mit tegyek, ha elfogy a memória az alkalmazásomban?**  
+Optimalizáld a kódodat az objektumok megfelelő elhelyezésével és az erőforrások hatékony kezelésével.
+
+**Hogyan integrálhatom az Aspose.Cells-t más rendszerekkel?**  
+Az Aspose kiterjedt API-ját használva Excel-adatokat adatbázisokkal, webszolgáltatásokkal vagy más alkalmazásokkal kapcsolhat össze.
 
 ## Erőforrás
 - [Aspose.Cells .NET dokumentációhoz](https://reference.aspose.com/cells/net/)

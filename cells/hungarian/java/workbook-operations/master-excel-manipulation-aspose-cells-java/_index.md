@@ -156,16 +156,21 @@ A teljesítmény optimalizálása nagy Excel-fájlok kezelésekor elengedhetetle
 Az Aspose.Cells Java-beli elsajátításával egy hatékony eszközkészletet kaptál az Excel-fájlok kezeléséhez. Akár jelentések automatizálásáról, akár adatok konszolidálásáról van szó, ezek a készségek jelentősen leegyszerűsíthetik a munkafolyamatot. Az Aspose.Cells képességeinek további felfedezéséhez érdemes lehet elmélyülni a… [hivatalos dokumentáció](https://reference.aspose.com/cells/java/).
 
 ## GYIK szekció
-1. **Hogyan kezeljem a fájlok betöltésekor fellépő hibákat?**
-   - Használjon try-catch blokkokat a kivételek kezelésére, például `FileNotFoundException`.
-2. **Átalakíthatok Excel fájlokat más formátumokba az Aspose.Cells segítségével?**
-   - Igen, az Aspose.Cells támogatja a munkafüzetek exportálását különféle formátumokba, például PDF és CSV formátumba.
-3. **Mit tegyek, ha a munkalapjaim neve szóközöket tartalmaz?**
-   - Használjon idézőjeleket a munkalap neve körül, amikor metódusokat hív meg, például: `addCopy`.
-4. **Lehetséges Excel fájlokat úgy manipulálni, hogy előtte nem kell lemezre menteni őket?**
-   - Igen, közvetlenül is dolgozhatsz streamekkel az Aspose.Cells memórián belüli fájlkezelési támogatásának köszönhetően.
-5. **Hogyan biztosíthatom, hogy az alkalmazásom hatékonyan skálázódjon nagy Excel-fájlokkal?**
-   - Optimalizáljon a felesleges műveletek csökkentésével és a kötegelt feldolgozási technikák kihasználásával.
+
+**Hogyan kezeljem a fájlok betöltésekor fellépő hibákat?**  
+Használjon try-catch blokkokat a kivételek kezelésére, például `FileNotFoundException`.
+
+**Átalakíthatok Excel fájlokat más formátumokba az Aspose.Cells segítségével?**  
+Igen, az Aspose.Cells támogatja a munkafüzetek exportálását különféle formátumokba, például PDF és CSV formátumba.
+
+**Mit tegyek, ha a munkalapjaim neve szóközöket tartalmaz?**  
+Használjon idézőjeleket a munkalap neve körül, amikor metódusokat hív meg, például: `addCopy`.
+
+**Lehetséges Excel fájlokat úgy manipulálni, hogy előtte nem kell lemezre menteni őket?**  
+Igen, közvetlenül is dolgozhatsz streamekkel az Aspose.Cells memórián belüli fájlkezelési támogatásának köszönhetően.
+
+**Hogyan biztosíthatom, hogy az alkalmazásom hatékonyan skálázódjon nagy Excel-fájlokkal?**  
+Optimalizáljon a felesleges műveletek csökkentésével és a kötegelt feldolgozási technikák kihasználásával.
 
 ## Erőforrás
 További kutatáshoz:

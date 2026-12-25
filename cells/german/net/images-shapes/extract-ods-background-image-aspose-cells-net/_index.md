@@ -126,16 +126,21 @@ In diesem Tutorial haben wir erläutert, wie Sie mit Aspose.Cells für .NET ein 
 Bereit zum Ausprobieren? Tauchen Sie ein in die Dokumentation und beginnen Sie mit der Implementierung!
 
 ## FAQ-Bereich
-1. **Wofür wird Aspose.Cells für .NET verwendet?**
-   - Es ist eine Bibliothek zum Erstellen, Bearbeiten und Konvertieren von Tabellenkalkulationsdateien in .NET-Anwendungen.
-2. **Kann ich Aspose.Cells mit verschiedenen Dateiformaten verwenden?**
-   - Ja, es unterstützt verschiedene Formate, darunter XLSX, CSV, ODS und mehr.
-3. **Fallen bei der Nutzung von Aspose.Cells Kosten an?**
-   - Sie können mit einer kostenlosen Testversion beginnen. Für den vollständigen Zugriff stehen Kauf- oder temporäre Lizenzen zur Verfügung.
-4. **Wie verarbeite ich große Dateien in .NET effizient mit Aspose.Cells?**
-   - Verwenden Sie speichereffiziente Techniken wie das ordnungsgemäße Entsorgen von Objekten und Streams.
-5. **Kann ich neben Hintergründen auch Bilder aus anderen Abschnitten der Tabelle extrahieren?**
-   - Ja, Aspose.Cells ermöglicht die Extraktion von Bildern, die in Zellen eingebettet oder Teil von Diagrammen sind.
+
+**Wofür wird Aspose.Cells für .NET verwendet?**  
+Es ist eine Bibliothek zum Erstellen, Bearbeiten und Konvertieren von Tabellenkalkulationsdateien in .NET-Anwendungen.
+
+**Kann ich Aspose.Cells mit verschiedenen Dateiformaten verwenden?**  
+Ja, es unterstützt verschiedene Formate, darunter XLSX, CSV, ODS und mehr.
+
+**Fallen bei der Nutzung von Aspose.Cells Kosten an?**  
+Sie können mit einer kostenlosen Testversion beginnen. Für den vollständigen Zugriff stehen Kauf- oder temporäre Lizenzen zur Verfügung.
+
+**Wie verarbeite ich große Dateien in .NET effizient mit Aspose.Cells?**  
+Verwenden Sie speichereffiziente Techniken wie das ordnungsgemäße Entsorgen von Objekten und Streams.
+
+**Kann ich neben Hintergründen auch Bilder aus anderen Abschnitten der Tabelle extrahieren?**  
+Ja, Aspose.Cells ermöglicht die Extraktion von Bildern, die in Zellen eingebettet oder Teil von Diagrammen sind.
 
 ## Ressourcen
 - [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/)

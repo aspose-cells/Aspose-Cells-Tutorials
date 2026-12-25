@@ -122,16 +122,21 @@ Sie beherrschen nun den Zugriff auf alle benannten Bereiche in Excel mit Aspose.
 - Treten Sie den Aspose-Community-Foren bei, um Erkenntnisse auszutauschen und Unterstützung zu erhalten.
 
 ## FAQ-Bereich
-1. **Was ist Aspose.Cells für .NET?**
-   - Eine Bibliothek, die die programmgesteuerte Bearbeitung von Excel-Dateien mithilfe von .NET ermöglicht.
-2. **Kann ich Aspose.Cells ohne Lizenz verwenden?**
-   - Ja, allerdings mit Einschränkungen. Für vollständigen Zugriff können Sie eine temporäre oder Volllizenz erwerben.
-3. **Wie gehe ich effizient mit großen Excel-Dateien um?**
-   - Optimieren Sie die Speichernutzung und entsorgen Sie Objekte, wenn sie nicht mehr benötigt werden.
-4. **Welche Probleme treten häufig beim Zugriff auf benannte Bereiche auf?**
-   - Falsche Dateipfade oder fehlende Lizenzen können zu Fehlern führen.
-5. **Ist Aspose.Cells mit allen Versionen von .NET kompatibel?**
-   - Ja, es unterstützt eine breite Palette von .NET-Frameworks.
+
+**Was ist Aspose.Cells für .NET?**  
+Eine Bibliothek, die die programmgesteuerte Bearbeitung von Excel-Dateien mithilfe von .NET ermöglicht.
+
+**Kann ich Aspose.Cells ohne Lizenz verwenden?**  
+Ja, allerdings mit Einschränkungen. Für vollständigen Zugriff können Sie eine temporäre oder Volllizenz erwerben.
+
+**Wie gehe ich effizient mit großen Excel-Dateien um?**  
+Optimieren Sie die Speichernutzung und entsorgen Sie Objekte, wenn sie nicht mehr benötigt werden.
+
+**Welche Probleme treten häufig beim Zugriff auf benannte Bereiche auf?**  
+Falsche Dateipfade oder fehlende Lizenzen können zu Fehlern führen.
+
+**Ist Aspose.Cells mit allen Versionen von .NET kompatibel?**  
+Ja, es unterstützt eine breite Palette von .NET-Frameworks.
 
 ## Ressourcen
 - [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/)

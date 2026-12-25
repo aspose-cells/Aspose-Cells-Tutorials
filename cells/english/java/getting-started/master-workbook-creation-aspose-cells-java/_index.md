@@ -191,20 +191,20 @@ In this tutorial, we've explored creating a workbook using Aspose.Cells for Java
 
 ## FAQ Section
 
-1. **What versions of Java are compatible with Aspose.Cells?**
-   - Aspose.Cells is compatible with Java 8 and above.
-   
-2. **Can I use Aspose.Cells in commercial projects?**
-   - Yes, but you will need to purchase a license for commercial use.
+**What versions of Java are compatible with Aspose.Cells?**  
+Aspose.Cells is compatible with Java 8 and above.
 
-3. **How do I handle large Excel files efficiently?**
-   - Use Aspose's streaming features to manage large datasets without loading them fully into memory.
+**Can I use Aspose.Cells in commercial projects?**  
+Yes, but you will need to purchase a license for commercial use.
 
-4. **Is it possible to apply conditional formatting using Aspose.Cells?**
-   - Yes, Aspose.Cells supports various styling options including conditional formatting.
-   
-5. **Can Aspose.Cells generate charts in Excel files?**
-   - Absolutely! It provides comprehensive support for creating and customizing charts.
+**How do I handle large Excel files efficiently?**  
+Use Aspose's streaming features to manage large datasets without loading them fully into memory.
+
+**Is it possible to apply conditional formatting using Aspose.Cells?**  
+Yes, Aspose.Cells supports various styling options including conditional formatting.
+
+**Can Aspose.Cells generate charts in Excel files?**  
+Absolutely! It provides comprehensive support for creating and customizing charts.
 
 ## Resources
 

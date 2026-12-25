@@ -137,16 +137,21 @@ Bây giờ bạn đã thành thạo cách thêm chữ ký số vào tệp Excel 
 Sẵn sàng nâng cao kỹ năng của bạn hơn nữa? Hãy thử áp dụng giải pháp này vào dự án tiếp theo của bạn!
 
 ## Phần Câu hỏi thường gặp
-1. **Chữ ký số trong tệp Excel là gì?**
-   - Chữ ký số xác nhận tính xác thực và toàn vẹn của tệp Excel, tương tự như việc ký tài liệu kỹ thuật số.
-2. **Tôi có thể xóa hoặc chỉnh sửa chữ ký hiện có bằng Aspose.Cells không?**
-   - Aspose.Cells cho phép bạn quản lý nhưng không thể xóa trực tiếp chữ ký; thay vào đó, hãy ký lại tài liệu nếu cần.
-3. **Quy trình chữ ký số trong Aspose.Cells an toàn đến mức nào?**
-   - Nó sử dụng các phương pháp mã hóa theo tiêu chuẩn công nghiệp để đảm bảo tính bảo mật cao.
-4. **Một số vấn đề thường gặp khi thêm chữ ký số là gì?**
-   - Đường dẫn chứng chỉ hoặc mật khẩu không chính xác có thể dẫn đến lỗi xác thực.
-5. **Tôi có thể sử dụng Aspose.Cells miễn phí không?**
-   - Có, có bản dùng thử miễn phí; tuy nhiên, cần phải có giấy phép để sử dụng cho mục đích thương mại.
+
+**Chữ ký số trong tệp Excel là gì?**  
+Chữ ký số xác nhận tính xác thực và toàn vẹn của tệp Excel, tương tự như việc ký tài liệu kỹ thuật số.
+
+**Tôi có thể xóa hoặc chỉnh sửa chữ ký hiện có bằng Aspose.Cells không?**  
+Aspose.Cells cho phép bạn quản lý nhưng không thể xóa trực tiếp chữ ký; thay vào đó, hãy ký lại tài liệu nếu cần.
+
+**Quy trình chữ ký số trong Aspose.Cells an toàn đến mức nào?**  
+Nó sử dụng các phương pháp mã hóa theo tiêu chuẩn công nghiệp để đảm bảo tính bảo mật cao.
+
+**Một số vấn đề thường gặp khi thêm chữ ký số là gì?**  
+Đường dẫn chứng chỉ hoặc mật khẩu không chính xác có thể dẫn đến lỗi xác thực.
+
+**Tôi có thể sử dụng Aspose.Cells miễn phí không?**  
+Có, có bản dùng thử miễn phí; tuy nhiên, cần phải có giấy phép để sử dụng cho mục đích thương mại.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/)

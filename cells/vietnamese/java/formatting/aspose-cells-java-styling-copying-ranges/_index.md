@@ -149,20 +149,20 @@ Bạn đã học cách tạo và định kiểu phạm vi, sao chép dữ liệu
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để tôi có được giấy phép tạm thời cho Aspose.Cells?**
-   - Ghé thăm [Trang giấy phép tạm thời](https://purchase.aspose.com/temporary-license/) để áp dụng.
+**Làm thế nào để tôi có được giấy phép tạm thời cho Aspose.Cells?**  
+Ghé thăm [Trang giấy phép tạm thời](https://purchase.aspose.com/temporary-license/) để áp dụng.
 
-2. **Tôi có thể sử dụng Aspose.Cells với các ngôn ngữ lập trình khác không?**
-   - Có, nó có sẵn cho .NET và C++. Hãy kiểm tra tài liệu của họ.
+**Tôi có thể sử dụng Aspose.Cells với các ngôn ngữ lập trình khác không?**  
+Có, nó có sẵn cho .NET và C++. Hãy kiểm tra tài liệu của họ.
 
-3. **Nếu kiểu dáng của tôi không áp dụng đúng thì sao?**
-   - Đảm bảo `StyleFlag` cài đặt phù hợp với tùy chọn kiểu dáng của bạn.
+**Nếu kiểu dáng của tôi không áp dụng đúng thì sao?**  
+Đảm bảo `StyleFlag` cài đặt phù hợp với tùy chọn kiểu dáng của bạn.
 
-4. **Có thể sao chép phạm vi có định dạng trong Java không?**
-   - Vâng, `copyData()` Phương pháp này sao chép cả dữ liệu và định dạng theo mặc định.
+**Có thể sao chép phạm vi có định dạng trong Java không?**  
+Vâng, `copyData()` Phương pháp này sao chép cả dữ liệu và định dạng theo mặc định.
 
-5. **Làm thế nào để khắc phục sự cố về hiệu suất?**
-   - Xem lại các biện pháp quản lý bộ nhớ và cân nhắc sử dụng API phát trực tuyến cho các tệp lớn.
+**Làm thế nào để khắc phục sự cố về hiệu suất?**  
+Xem lại các biện pháp quản lý bộ nhớ và cân nhắc sử dụng API phát trực tuyến cho các tệp lớn.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/cells/java/)

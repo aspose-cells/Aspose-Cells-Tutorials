@@ -171,20 +171,20 @@ Untuk eksplorasi lebih lanjut, pertimbangkan untuk mempelajari fitur-fitur cangg
 
 ## GYIK szekció
 
-1. **Berapa versi Java minimum yang diperlukan untuk Aspose.Cells?**
-   - Aspose.Cells mendukung Java 8 dan versi yang lebih baru.
+**Berapa versi Java minimum yang diperlukan untuk Aspose.Cells?**  
+Aspose.Cells mendukung Java 8 dan versi yang lebih baru.
 
-2. **Dapatkah saya menggunakan Aspose.Cells untuk membuat file Excel dari awal?**
-   - Ya, Anda dapat memulai yang baru `Workbook` objek tanpa memuat berkas yang ada.
+**Dapatkah saya menggunakan Aspose.Cells untuk membuat file Excel dari awal?**  
+Ya, Anda dapat memulai yang baru `Workbook` objek tanpa memuat berkas yang ada.
 
-3. **Hogyan kezelhetek nagyméretű Excel fájlokat hatékonyan az Aspose.Cells segítségével?**
-   - Memproses data dalam segmen yang lebih kecil dan mengoptimalkan pengaturan memori untuk kinerja yang lebih baik.
+**Hogyan kezelhetek nagyméretű Excel fájlokat hatékonyan az Aspose.Cells segítségével?**  
+Memproses data dalam segmen yang lebih kecil dan mengoptimalkan pengaturan memori untuk kinerja yang lebih baik.
 
-4. **Apakah ada dukungan untuk format Excel yang berbeda seperti .xlsx atau .xlsm?**
-   - Ya, Aspose.Cells mendukung berbagai format Excel termasuk `.xls`, `.xlsx`, és `.xlsm`.
+**Apakah ada dukungan untuk format Excel yang berbeda seperti .xlsx atau .xlsm?**  
+Ya, Aspose.Cells mendukung berbagai format Excel termasuk `.xls`, `.xlsx`, és `.xlsm`.
 
-5. **Bisakah saya melakukan operasi pada beberapa lembar kerja sekaligus?**
-   - Meskipun operasi multi-lembar langsung tidak tersedia, iterasi melalui `WorksheetCollection` memungkinkan pemrosesan batch.
+**Bisakah saya melakukan operasi pada beberapa lembar kerja sekaligus?**  
+Meskipun operasi multi-lembar langsung tidak tersedia, iterasi melalui `WorksheetCollection` memungkinkan pemrosesan batch.
 
 ## Erőforrás
 

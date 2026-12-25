@@ -136,20 +136,20 @@ Daha derinlere dalmaya hazır mısınız? Bu teknikleri projelerinizde uygulamay
 
 ## SSS Bölümü
 
-1. **Aspose.Cells için gereken minimum .NET sürümü nedir?**
-   - .NET Framework 4.0+ ve .NET Standard 2.0'ı destekler.
+**Aspose.Cells için gereken minimum .NET sürümü nedir?**  
+.NET Framework 4.0+ ve .NET Standard 2.0'ı destekler.
 
-2. **Aspose.Cells'i kurduktan sonra internet bağlantısı olmadan kullanabilir miyim?**
-   - Evet, tüm işlevler kurulumdan sonra çevrimdışı olarak çalışır.
+**Aspose.Cells'i kurduktan sonra internet bağlantısı olmadan kullanabilir miyim?**  
+Evet, tüm işlevler kurulumdan sonra çevrimdışı olarak çalışır.
 
-3. **Kırık dış bağlantıları otomatik olarak işlemenin bir yolu var mı?**
-   - Özel mantığı kullanarak yazabilirsiniz. `IsReferred` Bu senaryoları yönetmek için bir özellik.
+**Kırık dış bağlantıları otomatik olarak işlemenin bir yolu var mı?**  
+Özel mantığı kullanarak yazabilirsiniz. `IsReferred` Bu senaryoları yönetmek için bir özellik.
 
-4. **Aspose.Cells, Excel dosyalarını işleme konusunda diğer kütüphanelerle karşılaştırıldığında nasıldır?**
-   - Kapsamlı özellikler ve destek sunması onu kurumsal çözümler için ideal hale getiriyor.
+**Aspose.Cells, Excel dosyalarını işleme konusunda diğer kütüphanelerle karşılaştırıldığında nasıldır?**  
+Kapsamlı özellikler ve destek sunması onu kurumsal çözümler için ideal hale getiriyor.
 
-5. **Aspose.Cells'i ticari amaçlarla kullanabilir miyim?**
-   - Evet, ancak uzun vadeli ticari kullanım için satın alınmış bir lisansa ihtiyacınız olacak.
+**Aspose.Cells'i ticari amaçlarla kullanabilir miyim?**  
+Evet, ancak uzun vadeli ticari kullanım için satın alınmış bir lisansa ihtiyacınız olacak.
 
 ## Kaynaklar
 

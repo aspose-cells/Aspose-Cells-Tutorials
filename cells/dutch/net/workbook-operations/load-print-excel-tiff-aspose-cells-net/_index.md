@@ -153,16 +153,21 @@ U hebt nu geleerd hoe u Excel-werkmappen kunt laden, configureren en afdrukken m
 Probeer deze oplossingen vandaag nog te implementeren en ontdek hoe ze uw gegevensverwerkingsprocessen radicaal kunnen veranderen!
 
 ## FAQ-sectie
-1. **Hoe verkrijg ik een tijdelijke licentie voor Aspose.Cells?**
-   - Bezoek de [Tijdelijke licentiepagina](https://purchase.aspose.com/temporary-license/), vul het formulier in en volg de instructies.
-2. **Kan ik met Aspose.Cells op verschillende printers afdrukken?**
-   - Ja, geef de naam van een geïnstalleerde printer op in de `ToPrinter` methode.
-3. **Welke afbeeldingformaten worden door Aspose.Cells ondersteund voor het afdrukken?**
-   - Formaten zoals PNG, JPEG, BMP en TIFF worden ondersteund via `ImageOrPrintOptions`.
-4. **Hoe los ik problemen met het bestandspad in mijn project op?**
-   - Controleer of de bronmap correct is ingesteld en toegankelijk is vanuit uw toepassing.
-5. **Is het mogelijk om Aspose.Cells te integreren met cloudservices?**
-   - Ja, verken integratiemogelijkheden met behulp van de cloud-API's van Aspose voor schaalbare oplossingen.
+
+**Hoe verkrijg ik een tijdelijke licentie voor Aspose.Cells?**  
+Bezoek de [Tijdelijke licentiepagina](https://purchase.aspose.com/temporary-license/), vul het formulier in en volg de instructies.
+
+**Kan ik met Aspose.Cells op verschillende printers afdrukken?**  
+Ja, geef de naam van een geïnstalleerde printer op in de `ToPrinter` methode.
+
+**Welke afbeeldingformaten worden door Aspose.Cells ondersteund voor het afdrukken?**  
+Formaten zoals PNG, JPEG, BMP en TIFF worden ondersteund via `ImageOrPrintOptions`.
+
+**Hoe los ik problemen met het bestandspad in mijn project op?**  
+Controleer of de bronmap correct is ingesteld en toegankelijk is vanuit uw toepassing.
+
+**Is het mogelijk om Aspose.Cells te integreren met cloudservices?**  
+Ja, verken integratiemogelijkheden met behulp van de cloud-API's van Aspose voor schaalbare oplossingen.
 
 ## Bronnen
 - [Aspose-documentatie](https://reference.aspose.com/cells/net/)

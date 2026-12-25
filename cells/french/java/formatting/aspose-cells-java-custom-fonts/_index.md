@@ -164,20 +164,20 @@ Prêt à implémenter ? Commencez par configurer votre environnement et personn
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Cells pour Java ?**
-   - C'est une bibliothèque puissante utilisée pour créer, modifier et convertir des fichiers Excel par programmation.
+**Qu'est-ce qu'Aspose.Cells pour Java ?**  
+C'est une bibliothèque puissante utilisée pour créer, modifier et convertir des fichiers Excel par programmation.
 
-2. **Comment obtenir une licence pour Aspose.Cells ?**
-   - Vous pouvez acquérir un essai gratuit ou acheter une licence complète auprès du [Site Web d'Aspose](https://purchase.aspose.com/buy).
+**Comment obtenir une licence pour Aspose.Cells ?**  
+Vous pouvez acquérir un essai gratuit ou acheter une licence complète auprès du [Site Web d'Aspose](https://purchase.aspose.com/buy).
 
-3. **Puis-je utiliser des polices personnalisées dans tous les types de documents Excel ?**
-   - Oui, les polices personnalisées peuvent être appliquées à différents types de documents à condition qu'elles soient prises en charge par Aspose.Cells.
+**Puis-je utiliser des polices personnalisées dans tous les types de documents Excel ?**  
+Oui, les polices personnalisées peuvent être appliquées à différents types de documents à condition qu'elles soient prises en charge par Aspose.Cells.
 
-4. **Que dois-je faire si une police ne s’affiche pas correctement ?**
-   - Assurez-vous que le chemin du fichier de police est correct et qu'il est accessible par votre application.
+**Que dois-je faire si une police ne s’affiche pas correctement ?**  
+Assurez-vous que le chemin du fichier de police est correct et qu'il est accessible par votre application.
 
-5. **Existe-t-il des limites quant au nombre de polices personnalisées que je peux utiliser ?**
-   - Bien qu'il n'y ait pas de limite explicite, soyez attentif aux ressources système lorsque vous utilisez de nombreux fichiers de polices ou des fichiers volumineux.
+**Existe-t-il des limites quant au nombre de polices personnalisées que je peux utiliser ?**  
+Bien qu'il n'y ait pas de limite explicite, soyez attentif aux ressources système lorsque vous utilisez de nombreux fichiers de polices ou des fichiers volumineux.
 
 ## Ressources
 - [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/java/)

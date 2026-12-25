@@ -148,16 +148,20 @@ Découvrez d'autres options de formatage disponibles avec Aspose.Cells, telles q
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Cells pour .NET ?**
-   - Une bibliothèque robuste pour manipuler des fichiers Excel par programmation.
-2. **Puis-je faire pivoter le texte selon n'importe quel angle à l'aide d'Aspose.Cells ?**
-   - Oui, le `RotationAngle` la propriété vous permet de définir des angles personnalisés.
-3. **Une licence est-elle requise pour utiliser Aspose.Cells ?**
-   - Bien que vous puissiez l'évaluer avec une version d'essai, une licence complète est nécessaire pour une utilisation en production.
-4. **Comment enregistrer le fichier Excel après modifications ?**
-   - Utilisez le `Save()` méthode de la `Workbook` classe avec le format et le chemin souhaités.
-5. **La rotation du texte peut-elle être appliquée à plusieurs cellules à la fois ?**
-   - Oui, parcourez une plage de cellules et appliquez les styles individuellement ou en masse.
+**Qu'est-ce qu'Aspose.Cells pour .NET ?**  
+Une bibliothèque robuste pour manipuler des fichiers Excel par programmation.
+
+**Puis-je faire pivoter le texte selon n'importe quel angle à l'aide d'Aspose.Cells ?**  
+Oui, le `RotationAngle` la propriété vous permet de définir des angles personnalisés.
+
+**Une licence est-elle requise pour utiliser Aspose.Cells ?**  
+Bien que vous puissiez l'évaluer avec une version d'essai, une licence complète est nécessaire pour une utilisation en production.
+
+**Comment enregistrer le fichier Excel après modifications ?**  
+Utilisez le `Save()` méthode de la `Workbook` classe avec le format et le chemin souhaités.
+
+**La rotation du texte peut-elle être appliquée à plusieurs cellules à la fois ?**  
+Oui, parcourez une plage de cellules et appliquez les styles individuellement ou en masse.
 
 ## Ressources
 - [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/)

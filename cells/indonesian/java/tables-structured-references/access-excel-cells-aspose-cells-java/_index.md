@@ -124,16 +124,21 @@ Anda kini telah mempelajari cara mengakses sel berdasarkan nama menggunakan Aspo
 Jelajahi fungsionalitas tambahan Aspose.Cells, seperti membuat bagan atau mengotomatiskan pembaruan file Excel di aplikasi Java Anda.
 
 ## GYIK szekció
-1. **Apa keuntungan mengakses sel berdasarkan nama?**
-   - Ini membuat kode lebih mudah dibaca dan dirawat.
-2. **Bisakah saya menggunakan Aspose.Cells tanpa lisensi penuh?**
-   - Ya, Anda dapat memulai dengan lisensi uji coba gratis untuk tujuan evaluasi.
-3. **Bagaimana cara menangani rentang bernama di Aspose.Cells?**
-   - Rentang bernama harus ditentukan sebelumnya di Excel atau dibuat secara terprogram menggunakan API Aspose.
-4. **Apa praktik terbaik untuk manajemen memori saat bekerja dengan file besar?**
-   - Buang benda-benda dengan benar dan pertimbangkan untuk memproses data secara berkelompok.
-5. **Bisakah Aspose.Cells terintegrasi dengan pustaka Java lainnya?**
-   - Ya, ini terintegrasi dengan baik dengan berbagai kerangka kerja dan pustaka Java.
+
+**Apa keuntungan mengakses sel berdasarkan nama?**  
+Ini membuat kode lebih mudah dibaca dan dirawat.
+
+**Bisakah saya menggunakan Aspose.Cells tanpa lisensi penuh?**  
+Ya, Anda dapat memulai dengan lisensi uji coba gratis untuk tujuan evaluasi.
+
+**Bagaimana cara menangani rentang bernama di Aspose.Cells?**  
+Rentang bernama harus ditentukan sebelumnya di Excel atau dibuat secara terprogram menggunakan API Aspose.
+
+**Apa praktik terbaik untuk manajemen memori saat bekerja dengan file besar?**  
+Buang benda-benda dengan benar dan pertimbangkan untuk memproses data secara berkelompok.
+
+**Bisakah Aspose.Cells terintegrasi dengan pustaka Java lainnya?**  
+Ya, ini terintegrasi dengan baik dengan berbagai kerangka kerja dan pustaka Java.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/java/)

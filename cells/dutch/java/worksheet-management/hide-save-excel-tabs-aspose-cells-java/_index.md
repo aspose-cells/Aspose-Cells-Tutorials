@@ -138,16 +138,21 @@ Door deze handleiding te volgen, hebt u geleerd hoe u Aspose.Cells Java effectie
 Klaar voor de volgende stap? Ontdek meer functies van Aspose.Cells en integreer ze in je projecten!
 
 ## FAQ-sectie
-1. **Hoe installeer ik Aspose.Cells voor Java in een niet-Maven-omgeving?**
-   - U kunt de JAR-bestanden rechtstreeks van de website van Aspose downloaden en toevoegen aan het classpath van uw project.
-2. **Kan ik Aspose.Cells gebruiken met andere programmeertalen?**
-   - Ja, Aspose biedt bibliotheken voor .NET, C++, Android en meer. Raadpleeg hun documentatie voor meer informatie.
-3. **Wat zijn de beperkingen van een gratis proeflicentie?**
-   - Bij gratis proefversies worden er vaak evaluatiewatermerken op documenten weergegeven of wordt het aantal verwerkte documentpagina's beperkt.
-4. **Hoe kan ik grote Excel-bestanden verwerken zonder dat het geheugen vol raakt?**
-   - Gebruik efficiënte datastructuren en geef ongebruikte bronnen periodiek vrij om de heapruimte van Java effectief te beheren.
-5. **Wordt er ondersteuning geboden voor oudere versies van Excel-bestanden (bijv. .xls)?**
-   - Ja, Aspose.Cells ondersteunt verschillende formaten, waaronder oudere formaten zoals .xls.
+
+**Hoe installeer ik Aspose.Cells voor Java in een niet-Maven-omgeving?**  
+U kunt de JAR-bestanden rechtstreeks van de website van Aspose downloaden en toevoegen aan het classpath van uw project.
+
+**Kan ik Aspose.Cells gebruiken met andere programmeertalen?**  
+Ja, Aspose biedt bibliotheken voor .NET, C++, Android en meer. Raadpleeg hun documentatie voor meer informatie.
+
+**Wat zijn de beperkingen van een gratis proeflicentie?**  
+Bij gratis proefversies worden er vaak evaluatiewatermerken op documenten weergegeven of wordt het aantal verwerkte documentpagina's beperkt.
+
+**Hoe kan ik grote Excel-bestanden verwerken zonder dat het geheugen vol raakt?**  
+Gebruik efficiënte datastructuren en geef ongebruikte bronnen periodiek vrij om de heapruimte van Java effectief te beheren.
+
+**Wordt er ondersteuning geboden voor oudere versies van Excel-bestanden (bijv. .xls)?**  
+Ja, Aspose.Cells ondersteunt verschillende formaten, waaronder oudere formaten zoals .xls.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/cells/java/)

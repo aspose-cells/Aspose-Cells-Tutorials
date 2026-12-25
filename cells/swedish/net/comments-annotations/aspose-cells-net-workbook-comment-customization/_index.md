@@ -128,16 +128,21 @@ I den här handledningen har du lärt dig hur du utnyttjar kraften i Aspose.Cell
 Nästa steg inkluderar att fördjupa sig i andra Aspose.Cells-funktioner eller att integrera denna lösning i större projekt.
 
 ## FAQ-sektion
-1. **Vad är Aspose.Cells för .NET?**
-   - Ett robust bibliotek för att manipulera Excel-filer programmatiskt, med ett brett utbud av funktioner som skapande av arbetsböcker, datahantering och formatering.
-2. **Hur installerar jag Aspose.Cells i mitt projekt?**
-   - Använd .NET CLI eller pakethanterarkonsolen enligt beskrivningen i installationsavsnittet ovan.
-3. **Kan jag lägga till kommentarer i flera celler samtidigt?**
-   - Ja, iterera genom ett cellområde och använd `Comments.Add` för varje målcell.
-4. **Vilka anpassningsalternativ finns tillgängliga för kommentarer?**
-   - Du kan justera textjustering, teckenfärg, bakgrundsfärg och mer med hjälp av Aspose.Cells omfattande API.
-5. **Hur hanterar jag stora Excel-filer effektivt?**
-   - Använd strömningsfunktioner och hantera minne effektivt genom att kassera objekt när de inte längre behövs.
+
+**Vad är Aspose.Cells för .NET?**  
+Ett robust bibliotek för att manipulera Excel-filer programmatiskt, med ett brett utbud av funktioner som skapande av arbetsböcker, datahantering och formatering.
+
+**Hur installerar jag Aspose.Cells i mitt projekt?**  
+Använd .NET CLI eller pakethanterarkonsolen enligt beskrivningen i installationsavsnittet ovan.
+
+**Kan jag lägga till kommentarer i flera celler samtidigt?**  
+Ja, iterera genom ett cellområde och använd `Comments.Add` för varje målcell.
+
+**Vilka anpassningsalternativ finns tillgängliga för kommentarer?**  
+Du kan justera textjustering, teckenfärg, bakgrundsfärg och mer med hjälp av Aspose.Cells omfattande API.
+
+**Hur hanterar jag stora Excel-filer effektivt?**  
+Använd strömningsfunktioner och hantera minne effektivt genom att kassera objekt när de inte längre behövs.
 
 ## Resurser
 - [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/)

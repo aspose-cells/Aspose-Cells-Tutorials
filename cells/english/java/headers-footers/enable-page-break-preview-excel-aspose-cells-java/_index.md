@@ -169,20 +169,20 @@ By following this tutorial, you've learned how to enable page break preview in E
 
 ## FAQ Section (H2)
 
-1. **What is Aspose.Cells for Java?**
-   - It's a powerful library that allows you to create, modify, and convert Excel files programmatically using Java.
-   
-2. **How do I handle large Excel files efficiently with Aspose.Cells?**
-   - Use streaming features to process data in chunks rather than loading entire workbooks into memory.
+**What is Aspose.Cells for Java?**  
+It's a powerful library that allows you to create, modify, and convert Excel files programmatically using Java.
 
-3. **Can I use Aspose.Cells for commercial purposes?**
-   - Yes, but you'll need a valid license if you intend to use it beyond the trial period.
+**How do I handle large Excel files efficiently with Aspose.Cells?**  
+Use streaming features to process data in chunks rather than loading entire workbooks into memory.
 
-4. **Is there support available if I encounter issues with Aspose.Cells?**
-   - You can access support through the [Aspose Forum](https://forum.aspose.com/c/cells/9).
+**Can I use Aspose.Cells for commercial purposes?**  
+Yes, but you'll need a valid license if you intend to use it beyond the trial period.
 
-5. **What file formats does Aspose.Cells support?**
-   - It supports a wide range of Excel-related formats, including .xls, .xlsx, and more.
+**Is there support available if I encounter issues with Aspose.Cells?**  
+You can access support through the [Aspose Forum](https://forum.aspose.com/c/cells/9).
+
+**What file formats does Aspose.Cells support?**  
+It supports a wide range of Excel-related formats, including .xls, .xlsx, and more.
 
 ## Resources
 

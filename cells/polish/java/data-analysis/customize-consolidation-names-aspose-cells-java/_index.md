@@ -156,20 +156,20 @@ Wypróbuj i zobacz, jak niestandardowe nazwy konsolidacji mogą usprawnić Twoje
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Cells?**  
-   Aspose.Cells to rozbudowana biblioteka umożliwiająca programistom pracę z plikami Excela w sposób programistyczny, bez konieczności instalowania pakietu Microsoft Office.
+**Czym jest Aspose.Cells?**  
+Aspose.Cells to rozbudowana biblioteka umożliwiająca programistom pracę z plikami Excela w sposób programistyczny, bez konieczności instalowania pakietu Microsoft Office.
 
-2. **Czy mogę dostosować nazwy innych funkcji?**  
-   Tak, możesz przedłużyć `GlobalizationSettings` klasę można dostosować w razie potrzeby do dodatkowych funkcji.
+**Czy mogę dostosować nazwy innych funkcji?**  
+Tak, możesz przedłużyć `GlobalizationSettings` klasę można dostosować w razie potrzeby do dodatkowych funkcji.
 
-3. **Jak efektywnie obsługiwać duże zbiory danych?**  
-   Monitoruj wykorzystanie pamięci i dostosuj ustawienia JVM, aby uzyskać optymalną wydajność podczas przetwarzania dużych plików Excela.
+**Jak efektywnie obsługiwać duże zbiory danych?**  
+Monitoruj wykorzystanie pamięci i dostosuj ustawienia JVM, aby uzyskać optymalną wydajność podczas przetwarzania dużych plików Excela.
 
-4. **Czy istnieje limit dostosowywania nazw w Aspose.Cells?**  
-   Dostosowania podlegają dostępnym metodom w ramach `GlobalizationSettings`. Zawsze sprawdzaj najnowszą dokumentację pod kątem aktualizacji.
+**Czy istnieje limit dostosowywania nazw w Aspose.Cells?**  
+Dostosowania podlegają dostępnym metodom w ramach `GlobalizationSettings`. Zawsze sprawdzaj najnowszą dokumentację pod kątem aktualizacji.
 
-5. **Co się stanie, jeśli moje prawo jazdy nie zacznie obowiązywać natychmiast?**  
-   Upewnij się, że plik licencji znajduje się we właściwej lokalizacji i jest dostępny dla środowiska wykonawczego Twojej aplikacji.
+**Co się stanie, jeśli moje prawo jazdy nie zacznie obowiązywać natychmiast?**  
+Upewnij się, że plik licencji znajduje się we właściwej lokalizacji i jest dostępny dla środowiska wykonawczego Twojej aplikacji.
 
 ## Zasoby
 

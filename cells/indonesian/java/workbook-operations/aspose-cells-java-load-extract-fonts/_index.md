@@ -137,16 +137,21 @@ Masalah umum mungkin termasuk jalur file yang salah atau dependensi yang hilang.
 Anda sekarang telah menguasai dasar-dasar penggunaan **Aspose.Cells untuk Java** untuk memuat buku kerja dan mengekstrak font. Keterampilan ini dapat secara signifikan menyederhanakan proses manajemen data Anda dan memastikan konsistensi di seluruh dokumen Excel. Apa selanjutnya? Pertimbangkan untuk menjelajahi fungsionalitas Aspose.Cells tingkat lanjut seperti manipulasi bagan, kalkulasi rumus, atau mengintegrasikan fitur-fitur ini ke dalam aplikasi yang lebih besar.
 
 ## GYIK szekció
-1. **Bagaimana cara menangani format file yang berbeda dengan Aspose.Cells?**
-   - Aspose.Cells mendukung berbagai format termasuk XLSX, XLS, dan CSV. Lihat [dokumentáció](https://reference.aspose.com/cells/java/) untuk metode spesifik yang terkait dengan setiap format.
-2. **Apa saja kesalahan umum saat memuat buku kerja?**
-   - Masalah umum meliputi kesalahan jalur berkas atau dependensi yang hilang. Selalu verifikasi jalur dan pastikan build proyek Anda menyertakan Aspose.Cells.
-3. **Bisakah saya mengekstrak informasi font dari file Excel yang dilindungi?**
-   - Ya, Aspose.Cells dapat menangani file yang dilindungi kata sandi. Lihat dokumentasi untuk metode membuka kunci buku kerja ini sebelum mengekstraksi.
-4. **Bagaimana cara menyesuaikan detail keluaran font?**
-   - Akses properti spesifik objek Font dalam loop untuk keluaran yang disesuaikan seperti nama dan gaya.
-5. **Bagaimana jika saya mengalami masalah kinerja dengan file besar?**
-   - Optimalkan dengan memuat lembar atau rentang data yang diperlukan secara selektif, dan pertimbangkan untuk menggunakan fitur hemat memori Aspose.Cells.
+
+**Bagaimana cara menangani format file yang berbeda dengan Aspose.Cells?**  
+Aspose.Cells mendukung berbagai format termasuk XLSX, XLS, dan CSV. Lihat [dokumentáció](https://reference.aspose.com/cells/java/) untuk metode spesifik yang terkait dengan setiap format.
+
+**Apa saja kesalahan umum saat memuat buku kerja?**  
+Masalah umum meliputi kesalahan jalur berkas atau dependensi yang hilang. Selalu verifikasi jalur dan pastikan build proyek Anda menyertakan Aspose.Cells.
+
+**Bisakah saya mengekstrak informasi font dari file Excel yang dilindungi?**  
+Ya, Aspose.Cells dapat menangani file yang dilindungi kata sandi. Lihat dokumentasi untuk metode membuka kunci buku kerja ini sebelum mengekstraksi.
+
+**Bagaimana cara menyesuaikan detail keluaran font?**  
+Akses properti spesifik objek Font dalam loop untuk keluaran yang disesuaikan seperti nama dan gaya.
+
+**Bagaimana jika saya mengalami masalah kinerja dengan file besar?**  
+Optimalkan dengan memuat lembar atau rentang data yang diperlukan secara selektif, dan pertimbangkan untuk menggunakan fitur hemat memori Aspose.Cells.
 
 ## Erőforrás
 - [Dokumentasi Java Aspose.Cells](https://reference.aspose.com/cells/java/)

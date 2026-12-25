@@ -137,16 +137,21 @@ Bu kılavuzu takip ederek, Aspose.Cells kullanarak .NET uygulamalarınızda öze
 **Sonraki Adımlar**Aspose.Cells'de bulunan koşullu biçimlendirme veya grafik geliştirmeleri gibi diğer biçimlendirme seçeneklerini deneyin.
 
 ## SSS Bölümü
-1. **Aspose.Cells için geçici lisansı nasıl alabilirim?**
-   - Başvuruda bulunun [Geçici Lisans Sayfası](https://purchase.aspose.com/temporary-license/).
-2. **Aspose.Cells'de özel sayı stilleri için hangi formatlar destekleniyor?**
-   - Tarih, yüzde, para birimi ve daha fazlası, standart Excel biçim dizelerini kullanarak.
-3. **Aspose.Cells'i VB.NET gibi diğer .NET dilleriyle kullanabilir miyim?**
-   - Evet, kütüphane .NET destekli tüm dillerle uyumludur.
-4. **Biçimlendirilmiş sayılarım düzgün görüntülenmiyorsa ne yapmalıyım?**
-   - Özel sayı biçimi dizinizi yazım veya söz dizimi hataları açısından iki kez kontrol edin.
-5. **Aspose.Cells kullanımına dair daha fazla örneği nerede bulabilirim?**
-   - Ayrıntılı belgeleri ve örnek kodları inceleyin [Aspose Belgeleri](https://reference.aspose.com/cells/net/).
+
+**Aspose.Cells için geçici lisansı nasıl alabilirim?**  
+Başvuruda bulunun [Geçici Lisans Sayfası](https://purchase.aspose.com/temporary-license/).
+
+**Aspose.Cells'de özel sayı stilleri için hangi formatlar destekleniyor?**  
+Tarih, yüzde, para birimi ve daha fazlası, standart Excel biçim dizelerini kullanarak.
+
+**Aspose.Cells'i VB.NET gibi diğer .NET dilleriyle kullanabilir miyim?**  
+Evet, kütüphane .NET destekli tüm dillerle uyumludur.
+
+**Biçimlendirilmiş sayılarım düzgün görüntülenmiyorsa ne yapmalıyım?**  
+Özel sayı biçimi dizinizi yazım veya söz dizimi hataları açısından iki kez kontrol edin.
+
+**Aspose.Cells kullanımına dair daha fazla örneği nerede bulabilirim?**  
+Ayrıntılı belgeleri ve örnek kodları inceleyin [Aspose Belgeleri](https://reference.aspose.com/cells/net/).
 
 ## Kaynaklar
 - [Aspose.Cells for .NET Belgeleri](https://reference.aspose.com/cells/net/)

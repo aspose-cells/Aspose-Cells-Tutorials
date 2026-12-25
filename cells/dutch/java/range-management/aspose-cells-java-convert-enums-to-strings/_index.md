@@ -126,16 +126,21 @@ Je hebt nu geleerd hoe je de versie van Aspose.Cells voor Java kunt weergeven en
 - Probeer deze functionaliteit in uw projecten te integreren.
 
 ## FAQ-sectie
-1. **Wat is Aspose.Cells voor Java?**
-   - Een uitgebreide bibliotheek om Excel-bestanden programmatisch te beheren met Java.
-2. **Hoe verkrijg ik een licentie voor Aspose.Cells?**
-   - Bezoek [De aankooppagina van Aspose](https://purchase.aspose.com/buy) of vraag een tijdelijke licentie aan via hun site.
-3. **Kan ik Aspose.Cells gebruiken zonder het te kopen?**
-   - Ja, u kunt beginnen met een gratis proefperiode om de functies te evalueren.
-4. **Hoe beheer ik het geheugen bij gebruik van Aspose.Cells?**
-   - Gebruik `Workbook.dispose()` en laad alleen de gegevens die nodig zijn voor efficiëntie.
-5. **Wat is het doel van het converteren van HTML-cross-types naar strings?**
-   - Hiermee kunt u aanpassen hoe Excel-inhoud wordt weergegeven in HTML-formaat.
+
+**Wat is Aspose.Cells voor Java?**  
+Een uitgebreide bibliotheek om Excel-bestanden programmatisch te beheren met Java.
+
+**Hoe verkrijg ik een licentie voor Aspose.Cells?**  
+Bezoek [De aankooppagina van Aspose](https://purchase.aspose.com/buy) of vraag een tijdelijke licentie aan via hun site.
+
+**Kan ik Aspose.Cells gebruiken zonder het te kopen?**  
+Ja, u kunt beginnen met een gratis proefperiode om de functies te evalueren.
+
+**Hoe beheer ik het geheugen bij gebruik van Aspose.Cells?**  
+Gebruik `Workbook.dispose()` en laad alleen de gegevens die nodig zijn voor efficiëntie.
+
+**Wat is het doel van het converteren van HTML-cross-types naar strings?**  
+Hiermee kunt u aanpassen hoe Excel-inhoud wordt weergegeven in HTML-formaat.
 
 ## Bronnen
 - [Aspose.Cells-documentatie](https://reference.aspose.com/cells/java/)

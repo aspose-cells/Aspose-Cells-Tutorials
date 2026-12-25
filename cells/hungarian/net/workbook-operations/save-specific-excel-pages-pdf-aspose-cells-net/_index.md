@@ -156,16 +156,21 @@ Megtanultad, hogyan nyithatsz meg egy Excel-fájlt, hogyan konfigurálhatsz PDF-
 Készen állsz arra, hogy ezeket a készségeket a gyakorlatban is alkalmazd? Próbáld ki a megoldás bevezetését, és nézd meg, hogyan egyszerűsíti a dokumentumkezelési folyamatodat!
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells .NET-hez?**
-   - Ez egy hatékony könyvtár a .NET-ben lévő táblázatok kezeléséhez, beleértve az Excel-fájlok megnyitását, módosítását és mentését.
-2. **Hogyan tudom kiválasztani, hogy mely oldalakat mentsem PDF-ként?**
-   - Használd a `PageIndex` és `PageCount` tulajdonságai `PdfSaveOptions`.
-3. **Az Aspose.Cells hatékonyan tudja kezelni a nagy Excel fájlokat?**
-   - Igen, de az erőforrás-felhasználás optimalizálása kulcsfontosságú a nagyobb dokumentumok hatékony kezeléséhez.
-4. **Van-e korlátozás arra vonatkozóan, hogy hány oldalt konvertálhatok PDF-be?**
-   - A könyvtár támogatja a dokumentum oldalszámkorlátain belüli bármely tartomány konvertálását.
-5. **Hogyan kezdhetek hozzá az Aspose.Cells használatához, ha új vagyok a .NET programozásban?**
-   - Kezdje a könyvtár telepítésével, és tekintse át a dokumentációját oktatóanyagok és példákért.
+
+**Mi az Aspose.Cells .NET-hez?**  
+Ez egy hatékony könyvtár a .NET-ben lévő táblázatok kezeléséhez, beleértve az Excel-fájlok megnyitását, módosítását és mentését.
+
+**Hogyan tudom kiválasztani, hogy mely oldalakat mentsem PDF-ként?**  
+Használd a `PageIndex` és `PageCount` tulajdonságai `PdfSaveOptions`.
+
+**Az Aspose.Cells hatékonyan tudja kezelni a nagy Excel fájlokat?**  
+Igen, de az erőforrás-felhasználás optimalizálása kulcsfontosságú a nagyobb dokumentumok hatékony kezeléséhez.
+
+**Van-e korlátozás arra vonatkozóan, hogy hány oldalt konvertálhatok PDF-be?**  
+A könyvtár támogatja a dokumentum oldalszámkorlátain belüli bármely tartomány konvertálását.
+
+**Hogyan kezdhetek hozzá az Aspose.Cells használatához, ha új vagyok a .NET programozásban?**  
+Kezdje a könyvtár telepítésével, és tekintse át a dokumentációját oktatóanyagok és példákért.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

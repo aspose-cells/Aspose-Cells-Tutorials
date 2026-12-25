@@ -168,16 +168,21 @@ Explore funcionalidades adicionales de Aspose.Cells profundizando en la document
 ¡Pruebe implementar estas técnicas en sus proyectos hoy y experimente la funcionalidad mejorada que ofrecen!
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo instalo Aspose.Cells para Java?**
-   - Utilice Maven o Gradle para incluirlo como una dependencia en su proyecto, asegurándose de tener la versión 25.3 o superior.
-2. **¿Se pueden agregar cuadros de texto mediante programación sin tener Excel instalado?**
-   - Sí, Aspose.Cells maneja todas las operaciones internamente y no requiere la instalación de Excel en el servidor.
-3. **¿Existe un límite en la cantidad de cuadros de texto que se pueden agregar?**
-   - No existe un límite inherente, pero el rendimiento puede variar con un gran número de formas complejas.
-4. **¿Cómo puedo administrar estilos para múltiples cuadros de texto de manera eficiente?**
-   - Utilice objetos de estilo y aplíquelos a varios cuadros de texto para mantener la coherencia y reducir la redundancia.
-5. **¿Cuáles son las mejores prácticas para la gestión de memoria al utilizar Aspose.Cells?**
-   - Deseche los libros de trabajo y los recursos inmediatamente después de su uso y controle el uso de la memoria durante el procesamiento.
+
+**¿Cómo instalo Aspose.Cells para Java?**  
+Utilice Maven o Gradle para incluirlo como una dependencia en su proyecto, asegurándose de tener la versión 25.3 o superior.
+
+**¿Se pueden agregar cuadros de texto mediante programación sin tener Excel instalado?**  
+Sí, Aspose.Cells maneja todas las operaciones internamente y no requiere la instalación de Excel en el servidor.
+
+**¿Existe un límite en la cantidad de cuadros de texto que se pueden agregar?**  
+No existe un límite inherente, pero el rendimiento puede variar con un gran número de formas complejas.
+
+**¿Cómo puedo administrar estilos para múltiples cuadros de texto de manera eficiente?**  
+Utilice objetos de estilo y aplíquelos a varios cuadros de texto para mantener la coherencia y reducir la redundancia.
+
+**¿Cuáles son las mejores prácticas para la gestión de memoria al utilizar Aspose.Cells?**  
+Deseche los libros de trabajo y los recursos inmediatamente después de su uso y controle el uso de la memoria durante el procesamiento.
 
 ## Recursos
 - [Documentación de Aspose.Cells](https://reference.aspose.com/cells/java/)

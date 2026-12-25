@@ -117,16 +117,21 @@ Agora você aprendeu a carregar, modificar e salvar pastas de trabalho do Excel 
 Explore outros recursos, como criar gráficos ou aplicar estilos programaticamente com o Aspose.Cells!
 
 ## Seção de perguntas frequentes
-1. **Como lidar com exceções ao carregar uma pasta de trabalho?**
-   - Use blocos try-catch para gerenciar possíveis problemas de acesso a arquivos ou caminhos inválidos.
-2. **Posso modificar várias Tabelas Dinâmicas em uma pasta de trabalho?**
-   - Sim, itere através do `PivotTables` coleta e aplica alterações conforme necessário.
-3. **Quais são algumas práticas recomendadas para usar o Aspose.Cells com arquivos grandes do Excel?**
-   - Considere usar métodos de streaming para reduzir o uso de memória e melhorar o desempenho.
-4. **É possível adicionar novas Tabelas Dinâmicas programaticamente?**
-   - Com certeza! Use o `Worksheet.PivotTables.Add` método para criar novos.
-5. **Como posso aplicar formatação condicional às células de uma Tabela Dinâmica?**
-   - Utilize a API abrangente do Aspose.Cells para estilizar e formatar conteúdo do Excel conforme necessário.
+
+**Como lidar com exceções ao carregar uma pasta de trabalho?**  
+Use blocos try-catch para gerenciar possíveis problemas de acesso a arquivos ou caminhos inválidos.
+
+**Posso modificar várias Tabelas Dinâmicas em uma pasta de trabalho?**  
+Sim, itere através do `PivotTables` coleta e aplica alterações conforme necessário.
+
+**Quais são algumas práticas recomendadas para usar o Aspose.Cells com arquivos grandes do Excel?**  
+Considere usar métodos de streaming para reduzir o uso de memória e melhorar o desempenho.
+
+**É possível adicionar novas Tabelas Dinâmicas programaticamente?**  
+Com certeza! Use o `Worksheet.PivotTables.Add` método para criar novos.
+
+**Como posso aplicar formatação condicional às células de uma Tabela Dinâmica?**  
+Utilize a API abrangente do Aspose.Cells para estilizar e formatar conteúdo do Excel conforme necessário.
 
 ## Recursos
 - [Documentação do Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

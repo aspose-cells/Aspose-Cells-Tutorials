@@ -151,20 +151,20 @@ Vous maîtrisez désormais la conversion de feuilles Excel au format SVG grâce 
 
 ## Section FAQ
 
-1. **Puis-je convertir plusieurs fichiers Excel à la fois ?**
-   - Oui, parcourez les fichiers et appliquez la même logique.
+**Puis-je convertir plusieurs fichiers Excel à la fois ?**  
+Oui, parcourez les fichiers et appliquez la même logique.
 
-2. **Que faire si mon SVG ne s'affiche pas correctement sur un site Web ?**
-   - Vérifiez les éventuelles contraintes CSS ou HTML susceptibles d’affecter le rendu.
+**Que faire si mon SVG ne s'affiche pas correctement sur un site Web ?**  
+Vérifiez les éventuelles contraintes CSS ou HTML susceptibles d’affecter le rendu.
 
-3. **Comment gérer efficacement les gros classeurs ?**
-   - Traitez les feuilles individuellement pour gérer efficacement l'utilisation de la mémoire.
+**Comment gérer efficacement les gros classeurs ?**  
+Traitez les feuilles individuellement pour gérer efficacement l'utilisation de la mémoire.
 
-4. **Aspose.Cells est-il gratuit à utiliser ?**
-   - Une version d'essai est disponible, mais vous aurez peut-être besoin d'une licence pour une utilisation en production.
+**Aspose.Cells est-il gratuit à utiliser ?**  
+Une version d'essai est disponible, mais vous aurez peut-être besoin d'une licence pour une utilisation en production.
 
-5. **Vers quels autres formats Aspose.Cells peut-il exporter ?**
-   - Outre SVG, il prend en charge PDF, HTML et bien d'autres formats.
+**Vers quels autres formats Aspose.Cells peut-il exporter ?**  
+Outre SVG, il prend en charge PDF, HTML et bien d'autres formats.
 
 ## Ressources
 

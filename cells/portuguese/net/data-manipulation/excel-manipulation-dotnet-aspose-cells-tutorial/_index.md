@@ -158,16 +158,21 @@ Este tutorial guiou você na leitura e abertura de arquivos do Excel, bem como n
 Explore recursos avançados, como manipulação de dados, formatação de células ou integração com bancos de dados. Consulte a documentação completa para descobrir funcionalidades adicionais que podem otimizar ainda mais seus projetos.
 
 ## Seção de perguntas frequentes
-1. **Como lidar com arquivos grandes do Excel de forma eficiente?**
-   - Utilize técnicas de streaming e otimize o uso de memória por meio do descarte adequado de objetos.
-2. **Posso usar o Aspose.Cells para aplicativos .NET Framework e Core?**
-   - Sim, ele suporta várias versões do .NET, incluindo aplicativos Core e Framework.
-3. **Qual é a diferença entre uma licença temporária e uma compra completa?**
-   - Uma licença temporária oferece avaliação de recursos sem limitações por tempo limitado, enquanto a compra concede acesso permanente com suporte oficial.
-4. **Existe uma maneira de formatar células ao adicionar novas planilhas?**
-   - O Aspose.Cells fornece opções de estilo abrangentes detalhadas na documentação.
-5. **Como posso garantir que meu aplicativo lide com as permissões de arquivo corretamente?**
-   - Implemente o tratamento de exceções em operações de arquivo e verifique as permissões de diretório durante a instalação.
+
+**Como lidar com arquivos grandes do Excel de forma eficiente?**  
+Utilize técnicas de streaming e otimize o uso de memória por meio do descarte adequado de objetos.
+
+**Posso usar o Aspose.Cells para aplicativos .NET Framework e Core?**  
+Sim, ele suporta várias versões do .NET, incluindo aplicativos Core e Framework.
+
+**Qual é a diferença entre uma licença temporária e uma compra completa?**  
+Uma licença temporária oferece avaliação de recursos sem limitações por tempo limitado, enquanto a compra concede acesso permanente com suporte oficial.
+
+**Existe uma maneira de formatar células ao adicionar novas planilhas?**  
+O Aspose.Cells fornece opções de estilo abrangentes detalhadas na documentação.
+
+**Como posso garantir que meu aplicativo lide com as permissões de arquivo corretamente?**  
+Implemente o tratamento de exceções em operações de arquivo e verifique as permissões de diretório durante a instalação.
 
 ## Recursos
 Para mais exploração e suporte:

@@ -160,20 +160,20 @@ Sie beherrschen nun die Erstellung und Verwendung benannter Bereiche mit Aspose.
 
 ## FAQ-Bereich
 
-1. **Wie aktualisiere ich einen benannten Bereich?**
-   - Zugriff auf die `Name` Objekt mit `getNames().get(index)` und ändern Sie seine `RefersTo` Eigentum.
-   
-2. **Können benannte Bereiche mehrere Zellen umfassen?**
-   - Ja, Sie können einstellen `RefersTo` zu einem Zellbereich wie `"=Sheet1!$A$3:$B$10"`.
+**Wie aktualisiere ich einen benannten Bereich?**  
+Zugriff auf die `Name` Objekt mit `getNames().get(index)` und ändern Sie seine `RefersTo` Eigentum.
 
-3. **Was passiert, wenn meine Formel nicht automatisch aktualisiert wird?**
-   - Rufen Sie unbedingt an `book.calculateFormula()` nach dem Einstellen von Werten oder Formeln.
+**Können benannte Bereiche mehrere Zellen umfassen?**  
+Ja, Sie können einstellen `RefersTo` zu einem Zellbereich wie `"=Sheet1!$A$3:$B$10"`.
 
-4. **Wie entferne ich einen benannten Bereich?**
-   - Verwenden `worksheets.getNames().remove(index)` Wo `index` ist die Position des benannten Bereichs in der Sammlung.
+**Was passiert, wenn meine Formel nicht automatisch aktualisiert wird?**  
+Rufen Sie unbedingt an `book.calculateFormula()` nach dem Einstellen von Werten oder Formeln.
 
-5. **Gibt es eine Begrenzung für die Anzahl benannter Bereiche?**
-   - Obwohl technisch begrenzt, hängen praktische Einschränkungen von der Komplexität und Größe Ihrer Arbeitsmappe ab.
+**Wie entferne ich einen benannten Bereich?**  
+Verwenden `worksheets.getNames().remove(index)` Wo `index` ist die Position des benannten Bereichs in der Sammlung.
+
+**Gibt es eine Begrenzung für die Anzahl benannter Bereiche?**  
+Obwohl technisch begrenzt, hängen praktische Einschränkungen von der Komplexität und Größe Ihrer Arbeitsmappe ab.
 
 ## Ressourcen
 

@@ -178,20 +178,20 @@ Esplora altre funzionalità offerte da Aspose.Cells o integralo con altri sistem
 
 ## Sezione FAQ
 
-1. **Quali sono i prerequisiti per utilizzare Aspose.Cells?**
-   - Sono richiesti un ambiente Java funzionante e una conoscenza di base delle operazioni di Excel.
+**Quali sono i prerequisiti per utilizzare Aspose.Cells?**  
+Sono richiesti un ambiente Java funzionante e una conoscenza di base delle operazioni di Excel.
 
-2. **Come gestisco gli errori durante la registrazione di una funzione aggiuntiva?**
-   - Assicurati che il percorso del file sia corretto e che i nomi delle funzioni corrispondano esattamente a quelli presenti nel componente aggiuntivo.
+**Come gestisco gli errori durante la registrazione di una funzione aggiuntiva?**  
+Assicurati che il percorso del file sia corretto e che i nomi delle funzioni corrispondano esattamente a quelli presenti nel componente aggiuntivo.
 
-3. **Posso usare questa funzionalità anche per i progetti .NET?**
-   - Questo tutorial si concentra su Aspose.Cells per Java; tuttavia, funzionalità simili sono disponibili anche in Aspose.Cells per .NET.
+**Posso usare questa funzionalità anche per i progetti .NET?**  
+Questo tutorial si concentra su Aspose.Cells per Java; tuttavia, funzionalità simili sono disponibili anche in Aspose.Cells per .NET.
 
-4. **Dove posso trovare altri esempi di utilizzo delle funzioni di Excel in Java?**
-   - IL [Documentazione di Aspose](https://reference.aspose.com/cells/java/) offre guide dettagliate ed esempi di codice.
+**Dove posso trovare altri esempi di utilizzo delle funzioni di Excel in Java?**  
+IL [Documentazione di Aspose](https://reference.aspose.com/cells/java/) offre guide dettagliate ed esempi di codice.
 
-5. **Cosa devo fare se la funzione non viene eseguita come previsto?**
-   - Ricontrolla la sintassi della formula, assicurati che il componente aggiuntivo sia caricato correttamente e verifica eventuali dipendenze.
+**Cosa devo fare se la funzione non viene eseguita come previsto?**  
+Ricontrolla la sintassi della formula, assicurati che il componente aggiuntivo sia caricato correttamente e verifica eventuali dipendenze.
 
 ## Risorse
 

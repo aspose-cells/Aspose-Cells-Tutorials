@@ -130,20 +130,20 @@ Aspose.Cells'in sunduğu olanakları daha derinlemesine incelemek için, belgele
 
 ## SSS Bölümü
 
-1. **Aspose.Cells for .NET nedir?**
-   - .NET ortamlarında Excel dosyaları oluşturmak ve düzenlemek için araçlar sağlayan bir kütüphanedir.
+**Aspose.Cells for .NET nedir?**  
+.NET ortamlarında Excel dosyaları oluşturmak ve düzenlemek için araçlar sağlayan bir kütüphanedir.
 
-2. **Birden fazla sayfayı aynı anda kaydedebilir miyim?**
-   - Evet, tüm çalışma kitabı, tüm sayfaları dahil, yukarıda gösterildiği gibi kaydedilebilir.
+**Birden fazla sayfayı aynı anda kaydedebilir miyim?**  
+Evet, tüm çalışma kitabı, tüm sayfaları dahil, yukarıda gösterildiği gibi kaydedilebilir.
 
-3. **Büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**
-   - Bellek verimliliği için akışları kullanın ve arabellek boyutlarını optimize etmeyi düşünün.
+**Büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**  
+Bellek verimliliği için akışları kullanın ve arabellek boyutlarını optimize etmeyi düşünün.
 
-4. **Aspose.Cells kullanırken dosya boyutunda bir sınır var mı?**
-   - Kesin sınırlar olmamakla birlikte performans sistem kaynaklarına bağlı olarak değişiklik gösterebilir.
+**Aspose.Cells kullanırken dosya boyutunda bir sınır var mı?**  
+Kesin sınırlar olmamakla birlikte performans sistem kaynaklarına bağlı olarak değişiklik gösterebilir.
 
-5. **SaveFormat.Xlsx ile hangi formatlar kaydedilebilir?**
-   - XLSX formatı modern Excel özelliklerini destekler ve Excel 2007+ ile uyumluluğa uygundur.
+**SaveFormat.Xlsx ile hangi formatlar kaydedilebilir?**  
+XLSX formatı modern Excel özelliklerini destekler ve Excel 2007+ ile uyumluluğa uygundur.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/)

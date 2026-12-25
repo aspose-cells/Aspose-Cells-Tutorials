@@ -150,20 +150,20 @@ Siap untuk menyempurnakan aplikasi Excel Anda? Cobalah menerapkan solusi ini har
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells .NET-hez?**
-   Aspose.Cells untuk .NET adalah pustaka yang memungkinkan pengembang untuk membuat, memodifikasi, dan mengelola file Excel secara terprogram di lingkungan .NET.
+**Mi az Aspose.Cells .NET-hez?**  
+Aspose.Cells untuk .NET adalah pustaka yang memungkinkan pengembang untuk membuat, memodifikasi, dan mengelola file Excel secara terprogram di lingkungan .NET.
 
-2. **Dapatkah saya mengakses ekstensi web di versi Excel lama dengan Aspose.Cells?**
-   Mengakses ekstensi web memerlukan Aspose.Cells versi 22.3 atau yang lebih baru untuk .NET.
+**Dapatkah saya mengakses ekstensi web di versi Excel lama dengan Aspose.Cells?**  
+Mengakses ekstensi web memerlukan Aspose.Cells versi 22.3 atau yang lebih baru untuk .NET.
 
-3. **Hogyan állíthatok be ideiglenes licencet az Aspose.Cells-hez?**
-   Látogatás [Aspose ideiglenes engedély](https://purchase.aspose.com/temporary-license/) hogy kérjen egyet.
+**Hogyan állíthatok be ideiglenes licencet az Aspose.Cells-hez?**  
+Látogatás [Aspose ideiglenes engedély](https://purchase.aspose.com/temporary-license/) hogy kérjen egyet.
 
-4. **Apa saja masalah umum saat mengakses panel tugas?**
-   Pastikan file Excel Anda berisi ekstensi web yang valid dan jalur dalam kode Anda dikonfigurasi dengan benar.
+**Apa saja masalah umum saat mengakses panel tugas?**  
+Pastikan file Excel Anda berisi ekstensi web yang valid dan jalur dalam kode Anda dikonfigurasi dengan benar.
 
-5. **Hol találok további forrásokat az Aspose.Cells for .NET-tel kapcsolatban?**
-   Látogatás [Aspose dokumentáció](https://reference.aspose.com/cells/net/) átfogó útmutatókért és API-referenciákért.
+**Hol találok további forrásokat az Aspose.Cells for .NET-tel kapcsolatban?**  
+Látogatás [Aspose dokumentáció](https://reference.aspose.com/cells/net/) átfogó útmutatókért és API-referenciákért.
 
 ## Erőforrás
 - **Dokumentáció**Részletes útmutatók itt: [Aspose dokumentáció](https://reference.aspose.com/cells/net/).

@@ -173,16 +173,20 @@ Bu eğitimde, Aspose.Cells Java kullanarak bir Excel çalışma kitabını nası
 
 ## SSS Bölümü
 
-1. **Aspose.Cells ile büyük Excel dosyalarını nasıl işlerim?**
-   - Verimli bellek yönetim tekniklerini kullanın ve okuma/yazma işlemlerini optimize edin.
-2. **Aspose.Cells Java kullanarak mevcut bir Excel dosyasını değiştirebilir miyim?**
-   - Evet, dosyayı yükleyebilir, değişiklikler yapabilir ve sorunsuz bir şekilde diske geri kaydedebilirsiniz.
-3. **Aspose.Cells Java'yı çalıştırmak için sistem gereksinimleri nelerdir?**
-   - Tercih ettiğiniz IDE'nin yanı sıra JDK sürüm 8 veya üzeri önerilir.
-4. **Çalışma kitabı yüklenirken oluşan hataları işlemenin bir yolu var mı?**
-   - Herhangi bir sorunu etkili bir şekilde yakalamak ve yönetmek için kodunuzun etrafında istisna işleme uygulayın.
-5. **Adlandırılmış bir aralığın harici bağlantıları olup olmadığını nasıl kontrol edebilirim?**
-   - Kullanın `getReferredAreas(true)` yöntem ve her birini denetleyin `ReferredArea` dış bağlantılar için.
+**Aspose.Cells ile büyük Excel dosyalarını nasıl işlerim?**  
+Verimli bellek yönetim tekniklerini kullanın ve okuma/yazma işlemlerini optimize edin.
+
+**Aspose.Cells Java kullanarak mevcut bir Excel dosyasını değiştirebilir miyim?**  
+Evet, dosyayı yükleyebilir, değişiklikler yapabilir ve sorunsuz bir şekilde diske geri kaydedebilirsiniz.
+
+**Aspose.Cells Java'yı çalıştırmak için sistem gereksinimleri nelerdir?**  
+Tercih ettiğiniz IDE'nin yanı sıra JDK sürüm 8 veya üzeri önerilir.
+
+**Çalışma kitabı yüklenirken oluşan hataları işlemenin bir yolu var mı?**  
+Herhangi bir sorunu etkili bir şekilde yakalamak ve yönetmek için kodunuzun etrafında istisna işleme uygulayın.
+
+**Adlandırılmış bir aralığın harici bağlantıları olup olmadığını nasıl kontrol edebilirim?**  
+Kullanın `getReferredAreas(true)` yöntem ve her birini denetleyin `ReferredArea` dış bağlantılar için.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/java)

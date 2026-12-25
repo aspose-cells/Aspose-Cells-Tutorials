@@ -169,20 +169,20 @@ Du har nu utforskat hur man läser, modifierar och skriver Excel-frågetabeller 
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Cells för Java?**
-   - Ett bibliotek som låter dig arbeta med Excel-filer i Java, vilket möjliggör skapande, modifiering och konvertering utan att Microsoft Office behöver installeras.
+**Vad är Aspose.Cells för Java?**  
+Ett bibliotek som låter dig arbeta med Excel-filer i Java, vilket möjliggör skapande, modifiering och konvertering utan att Microsoft Office behöver installeras.
 
-2. **Hur installerar jag Aspose.Cells för Java med hjälp av Maven?**
-   - Lägg till beroendet till din `pom.xml` som visas i installationsavsnittet ovan.
+**Hur installerar jag Aspose.Cells för Java med hjälp av Maven?**  
+Lägg till beroendet till din `pom.xml` som visas i installationsavsnittet ovan.
 
-3. **Kan jag ändra flera frågetabeller samtidigt?**
-   - Ja, du kan iterera över alla frågetabeller i ett kalkylblad och tillämpa ändringarna programmatiskt.
+**Kan jag ändra flera frågetabeller samtidigt?**  
+Ja, du kan iterera över alla frågetabeller i ett kalkylblad och tillämpa ändringarna programmatiskt.
 
-4. **Vilka är några vanliga problem när man använder Aspose.Cells?**
-   - Vanliga problem inkluderar fel i sökvägen eller licensproblem. Se till att sökvägarna är korrekta och att licensen är korrekt inställd.
+**Vilka är några vanliga problem när man använder Aspose.Cells?**  
+Vanliga problem inkluderar fel i sökvägen eller licensproblem. Se till att sökvägarna är korrekta och att licensen är korrekt inställd.
 
-5. **Hur får jag support för Aspose.Cells?**
-   - Besök [Aspose Supportforum](https://forum.aspose.com/c/cells/9) för att ställa frågor eller söka i befintliga diskussioner.
+**Hur får jag support för Aspose.Cells?**  
+Besök [Aspose Supportforum](https://forum.aspose.com/c/cells/9) för att ställa frågor eller söka i befintliga diskussioner.
 
 ## Resurser
 - **Dokumentation:** Utforska detaljerade guider på [Aspose Cells-dokumentation](https://reference.aspose.com/cells/java/)

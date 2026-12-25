@@ -169,20 +169,20 @@ Dalam panduan ini, Anda telah mempelajari cara mengelola tabel pivot bertingkat 
 
 ## GYIK szekció
 
-1. **Apa itu Aspose.Cells untuk Java?**
-   - Pustaka yang memungkinkan pengembang Java untuk membuat, memanipulasi, dan mengonversi file Excel secara terprogram.
-   
-2. **Bagaimana cara memastikan tabel pivot saya disegarkan secara otomatis di Java?**
-   - Használd a `refreshData()` metode dalam satu loop pada semua tabel pivot anak.
-   
-3. **Bisakah Aspose.Cells menangani file Excel yang sangat besar secara efisien?**
-   - Ya, dengan manajemen memori yang tepat dan dengan memproses data dalam potongan yang lebih kecil.
+**Apa itu Aspose.Cells untuk Java?**  
+Pustaka yang memungkinkan pengembang Java untuk membuat, memanipulasi, dan mengonversi file Excel secara terprogram.
 
-4. **Apakah mungkin untuk mengintegrasikan Aspose.Cells dengan kerangka kerja Java lainnya?**
-   - Tentu saja! Dapat diintegrasikan dengan lancar dengan Spring Boot, JPA, dan lainnya.
+**Bagaimana cara memastikan tabel pivot saya disegarkan secara otomatis di Java?**  
+Használd a `refreshData()` metode dalam satu loop pada semua tabel pivot anak.
 
-5. **Bagaimana cara memecahkan masalah tabel pivot yang tidak diperbarui?**
-   - Pastikan Anda menelepon keduanya `refreshData()` és `calculateData()` metode pada setiap tabel pivot anak.
+**Bisakah Aspose.Cells menangani file Excel yang sangat besar secara efisien?**  
+Ya, dengan manajemen memori yang tepat dan dengan memproses data dalam potongan yang lebih kecil.
+
+**Apakah mungkin untuk mengintegrasikan Aspose.Cells dengan kerangka kerja Java lainnya?**  
+Tentu saja! Dapat diintegrasikan dengan lancar dengan Spring Boot, JPA, dan lainnya.
+
+**Bagaimana cara memecahkan masalah tabel pivot yang tidak diperbarui?**  
+Pastikan Anda menelepon keduanya `refreshData()` és `calculateData()` metode pada setiap tabel pivot anak.
 
 ## Erőforrás
 

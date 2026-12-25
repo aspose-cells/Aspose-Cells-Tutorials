@@ -122,16 +122,22 @@ Megvizsgáltuk, hogyan lehet felismerni a titkosított Excel-fájlok formátumá
 - Fedezze fel az Aspose.Cells további funkcióit, hogy tovább bővíthesse alkalmazása képességeit.
 **Cselekvésre ösztönzés**Próbáld meg megvalósítani ezt a megoldást a következő projektedben – az adatkezelési folyamataid hálásak lesznek érte!
 ## GYIK szekció
-1. **Milyen fájlformátumokat képes felismerni az Aspose.Cells?**
-   - Az Aspose.Cells különféle Excel fájlformátumokat képes felismerni, beleértve az XLSX, XLS és CSV fájlokat.
-2. **Használhatom az Aspose.Cells for .NET-et Excelen kívüli titkosított fájlokkal?**
-   - Ez az oktatóanyag kifejezetten az Aspose.Cells for .NET használatával titkosított Excel-fájlokat ismerteti.
-3. **Szükséges licenc az Aspose.Cells fájlformátumok felismeréséhez való használatához?**
-   - A teljes funkcionalitás eléréséhez és a próbaverzió korlátozásainak eltávolításához licenc ajánlott, de az alapvető funkciók elérhetők az ingyenes verzióban.
-4. **Hogyan kezeljem a formátumészlelés során fellépő hibákat?**
-   - Győződjön meg róla, hogy helyes a jelszava. Használja a try-catch blokkokat a kivételek szabályos kezeléséhez.
-5. **Integrálhatom az Aspose.Cells-t más fájlkezelő könyvtárakkal?**
-   - Igen, az Aspose.Cells más könyvtárakkal együtt is képes működni a dokumentumfeldolgozási képességek javítása érdekében.
+
+**Milyen fájlformátumokat képes felismerni az Aspose.Cells?**  
+Az Aspose.Cells különféle Excel fájlformátumokat képes felismerni, beleértve az XLSX, XLS és CSV fájlokat.
+
+**Használhatom az Aspose.Cells for .NET-et Excelen kívüli titkosított fájlokkal?**  
+Ez az oktatóanyag kifejezetten az Aspose.Cells for .NET használatával titkosított Excel-fájlokat ismerteti.
+
+**Szükséges licenc az Aspose.Cells fájlformátumok felismeréséhez való használatához?**  
+A teljes funkcionalitás eléréséhez és a próbaverzió korlátozásainak eltávolításához licenc ajánlott, de az alapvető funkciók elérhetők az ingyenes verzióban.
+
+**Hogyan kezeljem a formátumészlelés során fellépő hibákat?**  
+Győződjön meg róla, hogy helyes a jelszava. Használja a try-catch blokkokat a kivételek szabályos kezeléséhez.
+
+**Integrálhatom az Aspose.Cells-t más fájlkezelő könyvtárakkal?**  
+Igen, az Aspose.Cells más könyvtárakkal együtt is képes működni a dokumentumfeldolgozási képességek javítása érdekében.
+
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/net/)
 - [Letöltés](https://releases.aspose.com/cells/net/)

@@ -123,16 +123,21 @@ Jelajahi fitur Aspose.Cells lainnya, seperti membuat atau memodifikasi komentar,
 Siap untuk menyelami lebih dalam? Cobalah menerapkan solusi ini dalam proyek Anda sendiri!
 
 ## GYIK szekció
-1. **Bagaimana cara menangani beberapa lembar kerja untuk komentar berulir?**
-   - Ulangi setiap lembar kerja menggunakan `workbook.getWorksheets().forEach()` dan menerapkan logika yang sama.
-2. **Bisakah Aspose.Cells mengelola file Excel selain .xlsx?**
-   - Ya, ini mendukung berbagai format termasuk `.xls`, `.xlsm`, és még sok más.
-3. **Bagaimana jika saya menemukan kesalahan saat membaca komentar?**
-   - Pastikan jalur berkas Anda benar dan Anda memiliki izin yang diperlukan untuk membaca berkas.
-4. **Bagaimana cara memperbarui atau menghapus komentar berulir menggunakan Aspose.Cells?**
-   - Használat `worksheet.getComments().add()` untuk pembaruan, dan `worksheet.getComments().removeAt(index)` untuk penghapusan.
-5. **Apakah ada dukungan untuk bahasa pemrograman lain selain Java?**
-   - Ya, Aspose.Cells tersedia dalam C#, .NET, Python, dan lainnya.
+
+**Bagaimana cara menangani beberapa lembar kerja untuk komentar berulir?**  
+Ulangi setiap lembar kerja menggunakan `workbook.getWorksheets().forEach()` dan menerapkan logika yang sama.
+
+**Bisakah Aspose.Cells mengelola file Excel selain .xlsx?**  
+Ya, ini mendukung berbagai format termasuk `.xls`, `.xlsm`, és még sok más.
+
+**Bagaimana jika saya menemukan kesalahan saat membaca komentar?**  
+Pastikan jalur berkas Anda benar dan Anda memiliki izin yang diperlukan untuk membaca berkas.
+
+**Bagaimana cara memperbarui atau menghapus komentar berulir menggunakan Aspose.Cells?**  
+Használat `worksheet.getComments().add()` untuk pembaruan, dan `worksheet.getComments().removeAt(index)` untuk penghapusan.
+
+**Apakah ada dukungan untuk bahasa pemrograman lain selain Java?**  
+Ya, Aspose.Cells tersedia dalam C#, .NET, Python, dan lainnya.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

@@ -126,16 +126,21 @@ Aspose.Cells'in elektronik tabloları düzenleme veya verileri farklı biçimler
 Bu çözümü bir sonraki projenizde uygulamaya hazır mısınız? Deneyin ve iş akışınızı nasıl dönüştürdüğünü görün!
 
 ## SSS Bölümü
-1. **Aspose.Cells'i ücretsiz kullanabilir miyim?**
-   - Evet, onların sitesinde mevcut olan ücretsiz denemeyle başlayabilirsiniz. [yayın sayfası](https://releases.aspose.com/cells/net/).
-2. **Aspose.Cells hangi dosya formatlarını destekler?**
-   - XLSX, CSV ve Numbers gibi çeşitli elektronik tablo formatlarını destekler.
-3. **Büyük dosyaları nasıl verimli bir şekilde yönetebilirim?**
-   - Kaynakları etkin bir şekilde yöneterek ve toplu işlemler yaparak performansı optimize edin.
-4. **Tüm .NET sürümleriyle uyumlu mu?**
-   - Evet, Aspose.Cells hem .NET Core hem de .NET Framework ile uyumludur.
-5. **Aspose.Cells kullanımına dair daha fazla örneği nerede bulabilirim?**
-   - Resmi [Aspose belgeleri](https://reference.aspose.com/cells/net/) kapsamlı rehberler ve örnekler sunar.
+
+**Aspose.Cells'i ücretsiz kullanabilir miyim?**  
+Evet, onların sitesinde mevcut olan ücretsiz denemeyle başlayabilirsiniz. [yayın sayfası](https://releases.aspose.com/cells/net/).
+
+**Aspose.Cells hangi dosya formatlarını destekler?**  
+XLSX, CSV ve Numbers gibi çeşitli elektronik tablo formatlarını destekler.
+
+**Büyük dosyaları nasıl verimli bir şekilde yönetebilirim?**  
+Kaynakları etkin bir şekilde yöneterek ve toplu işlemler yaparak performansı optimize edin.
+
+**Tüm .NET sürümleriyle uyumlu mu?**  
+Evet, Aspose.Cells hem .NET Core hem de .NET Framework ile uyumludur.
+
+**Aspose.Cells kullanımına dair daha fazla örneği nerede bulabilirim?**  
+Resmi [Aspose belgeleri](https://reference.aspose.com/cells/net/) kapsamlı rehberler ve örnekler sunar.
 
 ## Kaynaklar
 - **Belgeler:** [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/)

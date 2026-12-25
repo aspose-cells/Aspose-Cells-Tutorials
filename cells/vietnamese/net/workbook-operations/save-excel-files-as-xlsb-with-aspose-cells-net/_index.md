@@ -116,16 +116,21 @@ Hướng dẫn này hướng dẫn bạn cách sử dụng Aspose.Cells cho .NET
 Hãy thử áp dụng các kỹ thuật này ngay hôm nay và cải thiện cách quản lý tệp Excel trong .NET!
 
 ## Phần Câu hỏi thường gặp
-1. **Định dạng XLSB là gì?**
-   - XLSB hay Excel Binary Workbook là định dạng nhị phân được giới thiệu trong Excel 2007 để giảm kích thước tệp và cải thiện hiệu suất.
-2. **Tôi có thể lưu từng trang tính riêng lẻ dưới dạng XLSB không?**
-   - Có, bạn có thể lưu từng trang tính bằng cách tạo các phiên bản sổ làm việc riêng biệt cho mỗi trang tính trước khi lưu ở định dạng XLSB.
-3. **Aspose.Cells có miễn phí sử dụng không?**
-   - Có phiên bản dùng thử nhưng cần phải có giấy phép để sử dụng đầy đủ chức năng và mục đích thương mại.
-4. **XLSB khác với định dạng XLSX truyền thống như thế nào?**
-   - Tệp XLSB thường nhỏ hơn và tải nhanh hơn XLSX do bản chất nhị phân của chúng.
-5. **Một số vấn đề thường gặp khi lưu dưới dạng XLSB là gì?**
-   - Đảm bảo dữ liệu của bạn tương thích với thông số kỹ thuật của Excel, đặc biệt là về công thức và macro vì chúng có thể không hoạt động giống hệt nhau ở định dạng XLSB.
+
+**Định dạng XLSB là gì?**  
+XLSB hay Excel Binary Workbook là định dạng nhị phân được giới thiệu trong Excel 2007 để giảm kích thước tệp và cải thiện hiệu suất.
+
+**Tôi có thể lưu từng trang tính riêng lẻ dưới dạng XLSB không?**  
+Có, bạn có thể lưu từng trang tính bằng cách tạo các phiên bản sổ làm việc riêng biệt cho mỗi trang tính trước khi lưu ở định dạng XLSB.
+
+**Aspose.Cells có miễn phí sử dụng không?**  
+Có phiên bản dùng thử nhưng cần phải có giấy phép để sử dụng đầy đủ chức năng và mục đích thương mại.
+
+**XLSB khác với định dạng XLSX truyền thống như thế nào?**  
+Tệp XLSB thường nhỏ hơn và tải nhanh hơn XLSX do bản chất nhị phân của chúng.
+
+**Một số vấn đề thường gặp khi lưu dưới dạng XLSB là gì?**  
+Đảm bảo dữ liệu của bạn tương thích với thông số kỹ thuật của Excel, đặc biệt là về công thức và macro vì chúng có thể không hoạt động giống hệt nhau ở định dạng XLSB.
 
 ## Tài nguyên
 Để biết thêm thông tin về Aspose.Cells cho .NET:

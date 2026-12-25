@@ -123,16 +123,20 @@ Készen állsz kipróbálni? Alkalmazd ezeket a megoldásokat a projektjeidben m
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells .NET-hez?**  
-   Egy hatékony könyvtár, amely lehetővé teszi a fejlesztők számára, hogy programozottan dolgozzanak Excel-fájlokkal, olyan funkciókat kínálva, mint a táblázatok olvasása, írása és módosítása.
-2. **Használhatom az Aspose.Cells-t más nyelvekhez is a C#-on kívül?**  
-   Igen, az Aspose.Cells több programozási környezetet is támogat, beleértve a Java-t, a Python-t és másokat.
-3. **Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**  
-   Használjon streamelési technikákat és kezelje gondosan az erőforrásokat az optimális teljesítmény biztosítása érdekében.
-4. **Van mód arra, hogy automatizáljam a pivot tábla frissítéseit Excelben az Aspose.Cells használatával?**  
-   Igen, az Aspose.Cells funkcióival programozottan frissítheti és frissítheti a pivot táblákat.
-5. **Követhetem nyomon a változásokat több munkalapon egyszerre?**  
-   Bár az egyes munkalap-módosítások nyomon követése egyszerű, a kötegelt feldolgozáshoz egyedi megvalósításokra lehet szükség.
+**Mi az Aspose.Cells .NET-hez?**  
+Egy hatékony könyvtár, amely lehetővé teszi a fejlesztők számára, hogy programozottan dolgozzanak Excel-fájlokkal, olyan funkciókat kínálva, mint a táblázatok olvasása, írása és módosítása.
+
+**Használhatom az Aspose.Cells-t más nyelvekhez is a C#-on kívül?**  
+Igen, az Aspose.Cells több programozási környezetet is támogat, beleértve a Java-t, a Python-t és másokat.
+
+**Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**  
+Használjon streamelési technikákat és kezelje gondosan az erőforrásokat az optimális teljesítmény biztosítása érdekében.
+
+**Van mód arra, hogy automatizáljam a pivot tábla frissítéseit Excelben az Aspose.Cells használatával?**  
+Igen, az Aspose.Cells funkcióival programozottan frissítheti és frissítheti a pivot táblákat.
+
+**Követhetem nyomon a változásokat több munkalapon egyszerre?**  
+Bár az egyes munkalap-módosítások nyomon követése egyszerű, a kötegelt feldolgozáshoz egyedi megvalósításokra lehet szükség.
 
 ## Erőforrás
 

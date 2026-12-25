@@ -100,16 +100,22 @@ Bây giờ bạn đã hiểu cách tải, cấu hình và lưu sổ làm việc 
 **Các bước tiếp theo:**
 Khám phá thêm các tính năng của Aspose.Cells như thao tác dữ liệu và định dạng nâng cao để tăng cường chức năng.
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để xử lý các tệp lớn bằng Aspose.Cells?**
-   - Sử dụng API phát trực tuyến và tối ưu hóa việc sử dụng bộ nhớ bằng cách phân bổ tài nguyên kịp thời.
-2. **Tôi có thể sử dụng Aspose.Cells mà không cần giấy phép sản xuất không?**
-   - Cần phải có giấy phép thương mại để sản xuất; hãy bắt đầu bằng bản dùng thử để khám phá các khả năng.
-3. **Tôi phải xử lý các ký tự phân cách CSV khác nhau như thế nào?**
-   - Cấu hình `TxtSaveOptions` sử dụng các phương pháp như `setSeparator(';')`.
-4. **Nếu bảng tính của tôi có chứa công thức thì sao?**
-   - Aspose.Cells sẽ tính toán và xuất kết quả công thức khi lưu sang định dạng văn bản.
-5. **Tôi có thể tùy chỉnh định dạng ô trong quá trình chuyển đổi không?**
-   - Có, hãy khám phá các tùy chọn bổ sung trong Aspose.Cells để tạo kiểu và trình bày dữ liệu.
+
+**Làm thế nào để xử lý các tệp lớn bằng Aspose.Cells?**  
+Sử dụng API phát trực tuyến và tối ưu hóa việc sử dụng bộ nhớ bằng cách phân bổ tài nguyên kịp thời.
+
+**Tôi có thể sử dụng Aspose.Cells mà không cần giấy phép sản xuất không?**  
+Cần phải có giấy phép thương mại để sản xuất; hãy bắt đầu bằng bản dùng thử để khám phá các khả năng.
+
+**Tôi phải xử lý các ký tự phân cách CSV khác nhau như thế nào?**  
+Cấu hình `TxtSaveOptions` sử dụng các phương pháp như `setSeparator(';')`.
+
+**Nếu bảng tính của tôi có chứa công thức thì sao?**  
+Aspose.Cells sẽ tính toán và xuất kết quả công thức khi lưu sang định dạng văn bản.
+
+**Tôi có thể tùy chỉnh định dạng ô trong quá trình chuyển đổi không?**  
+Có, hãy khám phá các tùy chọn bổ sung trong Aspose.Cells để tạo kiểu và trình bày dữ liệu.
+
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/java/)
 - [Tải xuống Aspose.Cells](https://releases.aspose.com/cells/java/)

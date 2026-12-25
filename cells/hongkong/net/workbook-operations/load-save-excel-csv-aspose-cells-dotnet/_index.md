@@ -106,16 +106,21 @@ license.SetLicense("path_to_your_license_file");
 嘗試提供的不同儲存選項 `TxtSaveOptions` 進一步定制您的輸出。探索 Aspose.Cells 的文件以了解更多進階功能。
 
 ## 常見問題部分
-1. **使用 Aspose.Cells for .NET 進行 CSV 轉換的主要優點是什麼？**
-   - 簡化複雜的 Excel 操作，包括轉換期間的修剪選項。
-2. **如何使用 Aspose.Cells 處理大型資料集？**
-   - 優化記憶體使用並適當處理物件以保持效能。
-3. **我可以按計劃自動執行轉換過程嗎？**
-   - 是的，將此功能整合到可以按計劃執行的腳本或應用程式中。
-4. **我可以使用 Aspose.Cells 轉換哪些其他檔案格式？**
-   - 除了 CSV，它還支援各種與 Excel 相關的格式，如 XLSX、XLSM 等。
-5. **Aspose.Cells 是否支援多執行緒操作？**
-   - 雖然應用程式本身並非線程安全的，但請謹慎設計應用程式以在單獨的線程中處理工作簿。
+
+**使用 Aspose.Cells for .NET 進行 CSV 轉換的主要優點是什麼？**  
+簡化複雜的 Excel 操作，包括轉換期間的修剪選項。
+
+**如何使用 Aspose.Cells 處理大型資料集？**  
+優化記憶體使用並適當處理物件以保持效能。
+
+**我可以按計劃自動執行轉換過程嗎？**  
+是的，將此功能整合到可以按計劃執行的腳本或應用程式中。
+
+**我可以使用 Aspose.Cells 轉換哪些其他檔案格式？**  
+除了 CSV，它還支援各種與 Excel 相關的格式，如 XLSX、XLSM 等。
+
+**Aspose.Cells 是否支援多執行緒操作？**  
+雖然應用程式本身並非線程安全的，但請謹慎設計應用程式以在單獨的線程中處理工作簿。
 
 ## 資源
 - [Aspose.Cells .NET文檔](https://reference.aspose.com/cells/net/)

@@ -196,20 +196,20 @@ Dengan menguasai Aspose.Cells untuk Java, Anda telah mempelajari cara membuka da
 
 ## GYIK szekció
 
-1. **Berapa jumlah maksimum kolom yang dapat saya buka?**
-   - Anda dapat membuka hingga 256 kolom menggunakan loop dari 0 hingga 255.
+**Berapa jumlah maksimum kolom yang dapat saya buka?**  
+Anda dapat membuka hingga 256 kolom menggunakan loop dari 0 hingga 255.
 
-2. **Bagaimana cara menerapkan gaya ke beberapa lembar kerja sekaligus?**
-   - Ulangi setiap lembar kerja di buku kerja Anda dan terapkan gaya yang diinginkan satu per satu.
+**Bagaimana cara menerapkan gaya ke beberapa lembar kerja sekaligus?**  
+Ulangi setiap lembar kerja di buku kerja Anda dan terapkan gaya yang diinginkan satu per satu.
 
-3. **Bisakah Aspose.Cells melindungi baris dan kolom secara bersamaan?**
-   - Ya, Anda dapat mengatur perlindungan pada kedua dimensi menggunakan metode yang sesuai untuk baris dan kolom.
+**Bisakah Aspose.Cells melindungi baris dan kolom secara bersamaan?**  
+Ya, Anda dapat mengatur perlindungan pada kedua dimensi menggunakan metode yang sesuai untuk baris dan kolom.
 
-4. **Apa saja kendala umum saat melindungi lembar kerja?**
-   - Pastikan proteksi kata sandi tidak dinonaktifkan jika Anda ingin membatasi akses lebih lanjut.
+**Apa saja kendala umum saat melindungi lembar kerja?**  
+Pastikan proteksi kata sandi tidak dinonaktifkan jika Anda ingin membatasi akses lebih lanjut.
 
-5. **Bagaimana Aspose.Cells menangani file Excel besar dalam aplikasi Java?**
-   - Ia mengelola memori secara efisien, tetapi pertimbangkan untuk mengoptimalkan kode Anda untuk mengurangi waktu pemrosesan pada kumpulan data yang sangat besar.
+**Bagaimana Aspose.Cells menangani file Excel besar dalam aplikasi Java?**  
+Ia mengelola memori secara efisien, tetapi pertimbangkan untuk mengoptimalkan kode Anda untuk mengurangi waktu pemrosesan pada kumpulan data yang sangat besar.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

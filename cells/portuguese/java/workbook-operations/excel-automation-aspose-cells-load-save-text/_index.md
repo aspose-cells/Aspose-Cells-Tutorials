@@ -218,20 +218,20 @@ Ao dominar o Aspose.Cells para Java, você desbloqueia recursos poderosos na aut
 
 ## Seção de perguntas frequentes
 
-1. **Como posso lidar com arquivos grandes do Excel de forma eficiente?**
-   - Use técnicas de gerenciamento de memória Java e considere dividir as tarefas em partes menores, se necessário.
+**Como posso lidar com arquivos grandes do Excel de forma eficiente?**  
+Use técnicas de gerenciamento de memória Java e considere dividir as tarefas em partes menores, se necessário.
 
-2. **O Aspose.Cells pode manipular fórmulas complexas durante a conversão para PDF?**
-   - Sim, ele preserva os cálculos da fórmula no PDF resultante.
+**O Aspose.Cells pode manipular fórmulas complexas durante a conversão para PDF?**  
+Sim, ele preserva os cálculos da fórmula no PDF resultante.
 
-3. **Quais são alguns problemas comuns ao substituir texto em cabeçalhos/rodapés?**
-   - Certifique-se de que os delimitadores em tags e substituições não entrem em conflito com o conteúdo real.
+**Quais são alguns problemas comuns ao substituir texto em cabeçalhos/rodapés?**  
+Certifique-se de que os delimitadores em tags e substituições não entrem em conflito com o conteúdo real.
 
-4. **Existe uma maneira de automatizar a criação de arquivos do Excel do zero usando o Aspose.Cells?**
-   - Com certeza, você pode criar programaticamente novas pastas de trabalho e preenchê-las com dados.
+**Existe uma maneira de automatizar a criação de arquivos do Excel do zero usando o Aspose.Cells?**  
+Com certeza, você pode criar programaticamente novas pastas de trabalho e preenchê-las com dados.
 
-5. **Como soluciono erros durante a conversão de PDF?**
-   - Verifique se há discrepâncias nos caminhos ou permissões dos arquivos e garanta que todas as dependências estejam configuradas corretamente.
+**Como soluciono erros durante a conversão de PDF?**  
+Verifique se há discrepâncias nos caminhos ou permissões dos arquivos e garanta que todas as dependências estejam configuradas corretamente.
 
 ## Recursos
 

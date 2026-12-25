@@ -123,20 +123,20 @@ Gotowy, aby zacząć konwertować swoje wykresy? Spróbuj i odkryj elastycznoś�
 
 ## Sekcja FAQ
 
-1. **Do jakich formatów plików mogę konwertować wykresy za pomocą Aspose.Cells dla .NET?**
-   - Wykresy można konwertować do różnych formatów obrazów, w tym JPEG, PNG, BMP i innych.
+**Do jakich formatów plików mogę konwertować wykresy za pomocą Aspose.Cells dla .NET?**  
+Wykresy można konwertować do różnych formatów obrazów, w tym JPEG, PNG, BMP i innych.
 
-2. **Czy mogę używać Aspose.Cells w projektach komercyjnych?**
-   - Tak, ale będziesz potrzebować ważnej licencji. Rozważ zakup, jeśli Twój projekt jest długoterminowy.
+**Czy mogę używać Aspose.Cells w projektach komercyjnych?**  
+Tak, ale będziesz potrzebować ważnej licencji. Rozważ zakup, jeśli Twój projekt jest długoterminowy.
 
-3. **Jak radzić sobie z błędami w procesie konwersji?**
-   - Użyj bloków try-catch w języku C# do efektywnego przechwytywania i zarządzania wyjątkami.
+**Jak radzić sobie z błędami w procesie konwersji?**  
+Użyj bloków try-catch w języku C# do efektywnego przechwytywania i zarządzania wyjątkami.
 
-4. **Czy można efektywnie konwertować wykresy z dużych plików Excela?**
-   - Tak, poprzez wczytywanie tylko niezbędnych arkuszy kalkulacyjnych i optymalizację wykorzystania zasobów.
+**Czy można efektywnie konwertować wykresy z dużych plików Excela?**  
+Tak, poprzez wczytywanie tylko niezbędnych arkuszy kalkulacyjnych i optymalizację wykorzystania zasobów.
 
-5. **Czy Aspose.Cells dla .NET można zintegrować z innymi systemami?**
-   - Oczywiście! Obsługuje różne integracje, zwiększając swoją użyteczność w złożonych projektach.
+**Czy Aspose.Cells dla .NET można zintegrować z innymi systemami?**  
+Oczywiście! Obsługuje różne integracje, zwiększając swoją użyteczność w złożonych projektach.
 
 ## Zasoby
 

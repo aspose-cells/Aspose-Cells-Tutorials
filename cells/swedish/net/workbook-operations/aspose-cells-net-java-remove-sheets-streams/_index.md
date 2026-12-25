@@ -139,20 +139,20 @@ Genom att bemästra dessa funktioner i Aspose.Cells .NET med Java kan du förbä
 
 ## FAQ-sektion
 
-1. **Hur hanterar jag undantag när jag tar bort ett kalkylblad?**
-   - Slå in din kod i try-catch-block för att hantera fel på ett smidigt sätt och ge informativa meddelanden.
-   
-2. **Kan jag använda Aspose.Cells med stora Excel-filer?**
-   - Ja, den hanterar minnesanvändningen effektivt, men överväg att dela upp mycket stora filer om det behövs.
+**Hur hanterar jag undantag när jag tar bort ett kalkylblad?**  
+Slå in din kod i try-catch-block för att hantera fel på ett smidigt sätt och ge informativa meddelanden.
 
-3. **Vilka är fördelarna med att använda filströmmar med Aspose.Cells?**
-   - Strömmar möjliggör effektiv hantering av data utan att ladda hela filer i minnet, vilket minskar resursförbrukningen.
-   
-4. **Är Aspose.Cells lämplig för alla Excel-versioner?**
-   - Ja, den stöder en mängd olika Excel-format, vilket säkerställer kompatibilitet mellan olika versioner.
+**Kan jag använda Aspose.Cells med stora Excel-filer?**  
+Ja, den hanterar minnesanvändningen effektivt, men överväg att dela upp mycket stora filer om det behövs.
 
-5. **Hur kan jag få support om jag stöter på problem?**
-   - Besök [Aspose-forumet](https://forum.aspose.com/c/cells/9) för stöd från samhället och professionellt.
+**Vilka är fördelarna med att använda filströmmar med Aspose.Cells?**  
+Strömmar möjliggör effektiv hantering av data utan att ladda hela filer i minnet, vilket minskar resursförbrukningen.
+
+**Är Aspose.Cells lämplig för alla Excel-versioner?**  
+Ja, den stöder en mängd olika Excel-format, vilket säkerställer kompatibilitet mellan olika versioner.
+
+**Hur kan jag få support om jag stöter på problem?**  
+Besök [Aspose-forumet](https://forum.aspose.com/c/cells/9) för stöd från samhället och professionellt.
 
 ## Resurser
 

@@ -113,16 +113,21 @@ Siguiendo esta guía, ha aprendido a usar Aspose.Cells para .NET para exportar e
 Para mejorar aún más sus habilidades, considere explorar características adicionales de Aspose.Cells e integrarlo con otros sistemas o aplicaciones.
 
 ## Sección de preguntas frecuentes
-1. **¿Cuál es la principal ventaja de utilizar Aspose.Cells para exportar estilos?**
-   - Garantiza un estilo uniforme en diferentes formatos, ahorrando tiempo en ajustes manuales.
-2. **¿Puedo utilizar Aspose.Cells sin una licencia?**
-   - Sí, pero enfrentará limitaciones como marcas de agua de evaluación y restricciones en el tamaño del archivo.
-3. **¿Cómo beneficia a mis presentaciones comerciales la exportación de estilos de borde similares?**
-   - Mejora la apariencia profesional de sus datos cuando se comparten en línea o se integran en páginas web.
-4. **¿Cuáles son algunos problemas comunes que se enfrentan durante la conversión?**
-   - Los problemas comunes incluyen especificaciones de ruta incorrectas, errores de permisos y cuellos de botella en el rendimiento con archivos grandes.
-5. **¿Es posible automatizar este proceso para múltiples archivos?**
-   - Sí, puedes crear un script del proceso usando C# u otros lenguajes .NET para convertir por lotes varios archivos de Excel de manera eficiente.
+
+**¿Cuál es la principal ventaja de utilizar Aspose.Cells para exportar estilos?**  
+Garantiza un estilo uniforme en diferentes formatos, ahorrando tiempo en ajustes manuales.
+
+**¿Puedo utilizar Aspose.Cells sin una licencia?**  
+Sí, pero enfrentará limitaciones como marcas de agua de evaluación y restricciones en el tamaño del archivo.
+
+**¿Cómo beneficia a mis presentaciones comerciales la exportación de estilos de borde similares?**  
+Mejora la apariencia profesional de sus datos cuando se comparten en línea o se integran en páginas web.
+
+**¿Cuáles son algunos problemas comunes que se enfrentan durante la conversión?**  
+Los problemas comunes incluyen especificaciones de ruta incorrectas, errores de permisos y cuellos de botella en el rendimiento con archivos grandes.
+
+**¿Es posible automatizar este proceso para múltiples archivos?**  
+Sí, puedes crear un script del proceso usando C# u otros lenguajes .NET para convertir por lotes varios archivos de Excel de manera eficiente.
 
 ## Recursos
 - [Documentación de Aspose.Cells](https://reference.aspose.com/cells/net/)

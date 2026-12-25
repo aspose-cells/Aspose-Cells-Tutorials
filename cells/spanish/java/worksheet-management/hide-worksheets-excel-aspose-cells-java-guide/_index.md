@@ -120,16 +120,21 @@ Ya aprendió a ocultar hojas de cálculo en archivos de Excel con Aspose.Cells J
 - Explore la documentación de Aspose.Cells para desbloquear más potencial.
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo instalo Aspose.Cells para Java?**
-   - Utilice Maven o Gradle para agregar dependencias o descargue el archivo JAR desde [Descargas de Aspose](https://releases.aspose.com/cells/java/).
-2. **¿Puedo ocultar varias hojas de trabajo a la vez?**
-   - Sí, recorre el `WorksheetCollection` y aplicar `setVisible(false)` A cada uno.
-3. **¿En qué formatos puedo guardar mi libro de trabajo?**
-   - Aspose.Cells admite varios formatos como XLSX, PDF, CSV, etc.
-4. **¿Necesito una licencia para todas las funciones?**
-   - Una prueba gratuita o una licencia temporal permite acceder a la mayoría de las funcionalidades; sin embargo, algunas funciones avanzadas requieren una licencia paga.
-5. **¿Cómo puedo solucionar problemas con la carga de libros de trabajo?**
-   - Asegúrese de que la ruta del archivo sea correcta y accesible. Compruebe los permisos de lectura en su sistema.
+
+**¿Cómo instalo Aspose.Cells para Java?**  
+Utilice Maven o Gradle para agregar dependencias o descargue el archivo JAR desde [Descargas de Aspose](https://releases.aspose.com/cells/java/).
+
+**¿Puedo ocultar varias hojas de trabajo a la vez?**  
+Sí, recorre el `WorksheetCollection` y aplicar `setVisible(false)` A cada uno.
+
+**¿En qué formatos puedo guardar mi libro de trabajo?**  
+Aspose.Cells admite varios formatos como XLSX, PDF, CSV, etc.
+
+**¿Necesito una licencia para todas las funciones?**  
+Una prueba gratuita o una licencia temporal permite acceder a la mayoría de las funcionalidades; sin embargo, algunas funciones avanzadas requieren una licencia paga.
+
+**¿Cómo puedo solucionar problemas con la carga de libros de trabajo?**  
+Asegúrese de que la ruta del archivo sea correcta y accesible. Compruebe los permisos de lectura en su sistema.
 
 ## Recursos
 - [Documentación de Aspose.Cells](https://reference.aspose.com/cells/java/)

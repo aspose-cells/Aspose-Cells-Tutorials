@@ -163,16 +163,21 @@ In this section, we'll explore how to render Excel files into PNG, TIFF, and PDF
 You've now learned how to convert Excel files into PNG, TIFF, and PDF formats using Aspose.Cells for Java. These skills will significantly enhance your data presentation capabilities. To explore more functionalities of Aspose.Cells, refer to their [documentation](https://reference.aspose.com/cells/java/) or try out a free trial.
 
 ## FAQ Section
-1. **How do I handle large Excel files?**
-   - Consider breaking down large workbooks into smaller ones for processing efficiency.
-2. **Can I customize image resolution when rendering?**
-   - Yes, adjust the DPI settings in `ImageOrPrintOptions`.
-3. **What if my default font isn't available on all systems?**
-   - Ensure that the chosen default font is installed across all target systems.
-4. **How do I apply for a temporary license?**
-   - Visit [Aspose's temporary license page](https://purchase.aspose.com/temporary-license/) for instructions.
-5. **Where can I find support if I encounter issues?**
-   - Use the [Aspose forums](https://forum.aspose.com/c/cells/9) to seek assistance from the community and Aspose experts.
+
+**How do I handle large Excel files?**  
+Consider breaking down large workbooks into smaller ones for processing efficiency.
+
+**Can I customize image resolution when rendering?**  
+Yes, adjust the DPI settings in `ImageOrPrintOptions`.
+
+**What if my default font isn't available on all systems?**  
+Ensure that the chosen default font is installed across all target systems.
+
+**How do I apply for a temporary license?**  
+Visit [Aspose's temporary license page](https://purchase.aspose.com/temporary-license/) for instructions.
+
+**Where can I find support if I encounter issues?**  
+Use the [Aspose forums](https://forum.aspose.com/c/cells/9) to seek assistance from the community and Aspose experts.
 
 ## Resources
 - **Documentation:** [Aspose.Cells Java Documentation](https://reference.aspose.com/cells/java/)

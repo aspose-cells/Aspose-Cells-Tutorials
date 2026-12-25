@@ -148,16 +148,20 @@ Sie haben nun gelernt, wie Sie Zahlen- und benutzerdefinierte Datumsformate mit 
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Cells für Java?**
-   - Eine Bibliothek zum programmgesteuerten Verwalten von Excel-Dateien in Java.
-2. **Wie formatiere ich mehrere Zeilen mit demselben Stil?**
-   - Gehen Sie jede Zeile durch und wenden Sie den Stil mit dem `applyStyle` Verfahren.
-3. **Kann ich diese Bibliothek verwenden, ohne eine Lizenz zu erwerben?**
-   - Ja, Sie können mit einer kostenlosen Testversion beginnen, um die Funktionen kennenzulernen.
-4. **Ist es möglich, ganze Blätter auf einmal zu formatieren?**
-   - Obwohl dies nicht direkt für ganze Blätter unterstützt wird, können Sie Stile effizient auf Zeilen oder Spalten anwenden.
-5. **Was sind die Systemanforderungen für die Verwendung von Aspose.Cells?**
-   - Eine kompatible Java-Umgebung (JDK 8+) und eine IDE wie IntelliJ IDEA oder Eclipse.
+**Was ist Aspose.Cells für Java?**  
+Eine Bibliothek zum programmgesteuerten Verwalten von Excel-Dateien in Java.
+
+**Wie formatiere ich mehrere Zeilen mit demselben Stil?**  
+Gehen Sie jede Zeile durch und wenden Sie den Stil mit dem `applyStyle` Verfahren.
+
+**Kann ich diese Bibliothek verwenden, ohne eine Lizenz zu erwerben?**  
+Ja, Sie können mit einer kostenlosen Testversion beginnen, um die Funktionen kennenzulernen.
+
+**Ist es möglich, ganze Blätter auf einmal zu formatieren?**  
+Obwohl dies nicht direkt für ganze Blätter unterstützt wird, können Sie Stile effizient auf Zeilen oder Spalten anwenden.
+
+**Was sind die Systemanforderungen für die Verwendung von Aspose.Cells?**  
+Eine kompatible Java-Umgebung (JDK 8+) und eine IDE wie IntelliJ IDEA oder Eclipse.
 
 ## Ressourcen
 

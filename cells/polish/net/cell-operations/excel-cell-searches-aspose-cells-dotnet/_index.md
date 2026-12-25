@@ -189,20 +189,20 @@ Gotowy, aby zacząć? Przeglądaj nasze zasoby i zacznij wdrażać te rozwiązan
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Cells dla .NET?**
-   - Biblioteka umożliwiająca pracę z plikami Excela w aplikacjach .NET, oferująca szeroki zakres funkcjonalności, w tym przeszukiwanie komórek.
+**Czym jest Aspose.Cells dla .NET?**  
+Biblioteka umożliwiająca pracę z plikami Excela w aplikacjach .NET, oferująca szeroki zakres funkcjonalności, w tym przeszukiwanie komórek.
 
-2. **Jak zainstalować Aspose.Cells w moim projekcie?**
-   - Aby dodać go do zależności projektu, należy użyć interfejsu wiersza poleceń .NET CLI lub Menedżera pakietów, jak pokazano powyżej.
+**Jak zainstalować Aspose.Cells w moim projekcie?**  
+Aby dodać go do zależności projektu, należy użyć interfejsu wiersza poleceń .NET CLI lub Menedżera pakietów, jak pokazano powyżej.
 
-3. **Czy mogę używać Aspose.Cells za darmo?**
-   - Tak, możesz zacząć od bezpłatnego okresu próbnego, ale aby uzyskać pełną funkcjonalność i wsparcie, będziesz potrzebować licencji.
+**Czy mogę używać Aspose.Cells za darmo?**  
+Tak, możesz zacząć od bezpłatnego okresu próbnego, ale aby uzyskać pełną funkcjonalność i wsparcie, będziesz potrzebować licencji.
 
-4. **Jakie są najczęstsze problemy podczas korzystania z FindOptions?**
-   - Upewnij się, że `LookInType` I `LookAtType` ustawienia są zgodne z kryteriami wyszukiwania, co pozwala uniknąć nieoczekiwanych wyników.
+**Jakie są najczęstsze problemy podczas korzystania z FindOptions?**  
+Upewnij się, że `LookInType` I `LookAtType` ustawienia są zgodne z kryteriami wyszukiwania, co pozwala uniknąć nieoczekiwanych wyników.
 
-5. **Jak zoptymalizować wydajność wyszukiwania w dużych plikach programu Excel?**
-   - Skup się na ukierunkowanych wyszukiwaniach, mądrze zarządzaj pamięcią i stosuj efektywne praktyki kodowania.
+**Jak zoptymalizować wydajność wyszukiwania w dużych plikach programu Excel?**  
+Skup się na ukierunkowanych wyszukiwaniach, mądrze zarządzaj pamięcią i stosuj efektywne praktyki kodowania.
 
 ## Zasoby
 

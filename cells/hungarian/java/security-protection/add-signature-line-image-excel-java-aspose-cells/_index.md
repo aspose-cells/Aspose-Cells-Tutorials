@@ -153,16 +153,21 @@ Ebben az oktatóanyagban azt vizsgáltuk meg, hogyan adhatunk aláírássort egy
 Javasoljuk, hogy próbálja ki ezen megoldások megvalósítását, és nézze meg, hogyan tudják egyszerűsíteni a munkafolyamatait. További segítségért forduljon bizalommal az Aspose közösséghez, vagy tekintse meg átfogó dokumentációjukat.
 
 ## GYIK szekció
-1. **Hogyan állíthatok be ideiglenes tesztelési licencet?**
-   - Látogatás [Aspose ideiglenes engedély](https://purchase.aspose.com/temporary-license/) és kövesse a megadott utasításokat.
-2. **Hozzáadhatok több aláírási sort egy képhez?**
-   - Az Aspose.Cells jelenleg egyetlen aláírási sor hozzáadását támogatja képobjektumonként.
-3. **Milyen fájlformátumokat támogat az Aspose.Cells?**
-   - Különböző Excel formátumokat támogat, beleértve az XLSX, XLSM és CSV fájlokat.
-4. **Lehetséges a meglévő képeket Excelben manipulálni?**
-   - Igen, a képek módosíthatók a következővel: `getPictures()` metódus a hozzáférésük után.
-5. **Hol találok részletes API dokumentációt az Aspose.Cells-hez?**
-   - Látogatás [Aspose dokumentáció](https://reference.aspose.com/cells/java/) átfogó útmutatókért és referenciákért.
+
+**Hogyan állíthatok be ideiglenes tesztelési licencet?**  
+Látogatás [Aspose ideiglenes engedély](https://purchase.aspose.com/temporary-license/) és kövesse a megadott utasításokat.
+
+**Hozzáadhatok több aláírási sort egy képhez?**  
+Az Aspose.Cells jelenleg egyetlen aláírási sor hozzáadását támogatja képobjektumonként.
+
+**Milyen fájlformátumokat támogat az Aspose.Cells?**  
+Különböző Excel formátumokat támogat, beleértve az XLSX, XLSM és CSV fájlokat.
+
+**Lehetséges a meglévő képeket Excelben manipulálni?**  
+Igen, a képek módosíthatók a következővel: `getPictures()` metódus a hozzáférésük után.
+
+**Hol találok részletes API dokumentációt az Aspose.Cells-hez?**  
+Látogatás [Aspose dokumentáció](https://reference.aspose.com/cells/java/) átfogó útmutatókért és referenciákért.
 
 ## Erőforrás
 - **Dokumentáció:** Részletes útmutatók megtekintése itt: [Aspose referencia](https://reference.aspose.com/cells/java/).

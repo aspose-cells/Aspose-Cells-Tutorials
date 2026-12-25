@@ -179,20 +179,20 @@ Klaar om je vaardigheden naar een hoger niveau te tillen? Probeer deze technieke
 
 ## FAQ-sectie
 
-1. **Wat zijn aangepaste eigenschappen in Excel?**
-   - Aangepaste eigenschappen zijn metadata-elementen die aan een Excel-bestand worden toegevoegd om extra informatie op te slaan naast de standaardgegevens.
-   
-2. **Kan ik alleen specifieke aangepaste eigenschappen exporteren?**
-   - Ja, u kunt configureren welke eigenschappen u wilt opnemen met behulp van `PdfSaveOptions`.
-   
-3. **Is Aspose.Cells onbeperkt gratis te gebruiken?**
-   - Er is een proefversie beschikbaar, maar voor volledige toegang moet u een licentie aanschaffen of een aanvraag voor een tijdelijke licentie indienen.
+**Wat zijn aangepaste eigenschappen in Excel?**  
+Aangepaste eigenschappen zijn metadata-elementen die aan een Excel-bestand worden toegevoegd om extra informatie op te slaan naast de standaardgegevens.
 
-4. **Hoe kan ik grote Excel-bestanden efficiënt verwerken met Aspose.Cells?**
-   - Gebruik streamingtechnieken en optimaliseer uw PdfSaveOptions-instellingen voor betere prestaties.
+**Kan ik alleen specifieke aangepaste eigenschappen exporteren?**  
+Ja, u kunt configureren welke eigenschappen u wilt opnemen met behulp van `PdfSaveOptions`.
 
-5. **Waar kan ik ondersteuning vinden als ik problemen ondervind?**
-   - Bezoek de [Aspose-forum](https://forum.aspose.com/c/cells/9) voor gemeenschaps- en professionele hulp.
+**Is Aspose.Cells onbeperkt gratis te gebruiken?**  
+Er is een proefversie beschikbaar, maar voor volledige toegang moet u een licentie aanschaffen of een aanvraag voor een tijdelijke licentie indienen.
+
+**Hoe kan ik grote Excel-bestanden efficiënt verwerken met Aspose.Cells?**  
+Gebruik streamingtechnieken en optimaliseer uw PdfSaveOptions-instellingen voor betere prestaties.
+
+**Waar kan ik ondersteuning vinden als ik problemen ondervind?**  
+Bezoek de [Aspose-forum](https://forum.aspose.com/c/cells/9) voor gemeenschaps- en professionele hulp.
 
 ## Bronnen
 

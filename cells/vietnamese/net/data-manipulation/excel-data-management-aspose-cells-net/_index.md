@@ -123,16 +123,21 @@ Bây giờ bạn đã học cách tải tệp ODS vào ứng dụng .NET bằng 
 Để khám phá thêm các tính năng của Aspose.Cells, hãy cân nhắc tìm hiểu sâu hơn về chúng [tài liệu](https://reference.aspose.com/cells/net/) hoặc thử nghiệm các chức năng nâng cao hơn có sẵn trong thư viện của họ.
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để xử lý các tập dữ liệu lớn bằng Aspose.Cells?**
-   - Sử dụng các thao tác hàng loạt và quản lý tài nguyên cẩn thận để tối ưu hóa hiệu suất.
-2. **Tôi có thể sử dụng Aspose.Cells miễn phí không?**
-   - Có, bạn có thể dùng thử miễn phí, nhưng có thể bạn sẽ cần giấy phép để sử dụng lâu dài.
-3. **Aspose.Cells hỗ trợ những định dạng tệp nào?**
-   - Nó hỗ trợ nhiều định dạng khác nhau bao gồm XLSX, ODS và CSV.
-4. **Tôi phải xử lý các vấn đề cấp phép với Aspose.Cells như thế nào?**
-   - Làm theo các bước để có được giấy phép tạm thời hoặc đầy đủ từ trang web của họ.
-5. **Tôi có thể tìm sự hỗ trợ ở đâu nếu gặp vấn đề?**
-   - Ghé thăm [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9) để được hỗ trợ.
+
+**Làm thế nào để xử lý các tập dữ liệu lớn bằng Aspose.Cells?**  
+Sử dụng các thao tác hàng loạt và quản lý tài nguyên cẩn thận để tối ưu hóa hiệu suất.
+
+**Tôi có thể sử dụng Aspose.Cells miễn phí không?**  
+Có, bạn có thể dùng thử miễn phí, nhưng có thể bạn sẽ cần giấy phép để sử dụng lâu dài.
+
+**Aspose.Cells hỗ trợ những định dạng tệp nào?**  
+Nó hỗ trợ nhiều định dạng khác nhau bao gồm XLSX, ODS và CSV.
+
+**Tôi phải xử lý các vấn đề cấp phép với Aspose.Cells như thế nào?**  
+Làm theo các bước để có được giấy phép tạm thời hoặc đầy đủ từ trang web của họ.
+
+**Tôi có thể tìm sự hỗ trợ ở đâu nếu gặp vấn đề?**  
+Ghé thăm [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9) để được hỗ trợ.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/cells/net/)

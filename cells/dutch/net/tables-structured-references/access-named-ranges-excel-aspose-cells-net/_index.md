@@ -106,16 +106,21 @@ Door deze handleiding te volgen, hebt u geleerd hoe u toegang krijgt tot specifi
 Klaar om meer te ontdekken? Probeer deze oplossing vandaag nog in uw projecten!
 
 ## FAQ-sectie
-1. **Wat is een benoemd bereik in Excel?**
-   - Een benoemd bereik is een herkenbaar label voor een specifieke cel of groep cellen in een Excel-werkmap.
-2. **Hoe verkrijg ik een tijdelijke licentie voor Aspose.Cells?**
-   - Bezoek [Aspose's tijdelijke licentiepagina](https://purchase.aspose.com/temporary-license/) om er een aan te vragen.
-3. **Kan ik in één bewerking toegang krijgen tot meerdere benoemde bereiken?**
-   - Ja, u kunt door alle benoemde bereiken heen lussen met `workbook.Worksheets.Names` verzameling.
-4. **Wat als het genoemde bereik niet bestaat?**
-   - De `GetRangeByName()` methode zal terugkeren `null`, zodat u dergelijke gevallen op een elegante manier kunt afhandelen.
-5. **Hoe verhoudt Aspose.Cells zich tot andere bibliotheken voor Excel-manipulatie?**
-   - Aspose.Cells biedt robuuste functies en ondersteuning op meerdere platforms, waardoor het een veelzijdige keuze is.
+
+**Wat is een benoemd bereik in Excel?**  
+Een benoemd bereik is een herkenbaar label voor een specifieke cel of groep cellen in een Excel-werkmap.
+
+**Hoe verkrijg ik een tijdelijke licentie voor Aspose.Cells?**  
+Bezoek [Aspose's tijdelijke licentiepagina](https://purchase.aspose.com/temporary-license/) om er een aan te vragen.
+
+**Kan ik in één bewerking toegang krijgen tot meerdere benoemde bereiken?**  
+Ja, u kunt door alle benoemde bereiken heen lussen met `workbook.Worksheets.Names` verzameling.
+
+**Wat als het genoemde bereik niet bestaat?**  
+De `GetRangeByName()` methode zal terugkeren `null`, zodat u dergelijke gevallen op een elegante manier kunt afhandelen.
+
+**Hoe verhoudt Aspose.Cells zich tot andere bibliotheken voor Excel-manipulatie?**  
+Aspose.Cells biedt robuuste functies en ondersteuning op meerdere platforms, waardoor het een veelzijdige keuze is.
 
 ## Bronnen
 - [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/)

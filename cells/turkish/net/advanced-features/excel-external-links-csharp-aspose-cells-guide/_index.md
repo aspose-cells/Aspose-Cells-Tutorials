@@ -121,16 +121,21 @@ Dinamik grafikler oluşturma veya diğer veri kaynaklarıyla bütünleştirme gi
 Becerilerinizi daha da ileriye taşımaya hazır mısınız? Bu teknikleri bugün projelerinize uygulayın!
 
 ## SSS Bölümü
-1. **Aspose.Cells Nedir?**
-   - Excel dosyalarını programlı olarak yönetmek için bir kütüphane.
-2. **Dış bağlantıları olan büyük veri kümelerini nasıl idare edebilirim?**
-   - Bellek ayarlarını optimize edin ve verileri parçalar halinde işleyin.
-3. **Aspose.Cells'i .NET Core projelerinde kullanabilir miyim?**
-   - Evet, hem .NET Framework'ü hem de .NET Core'u destekler.
-4. **Dış bağlantılarla çalışırken sık yapılan hatalar nelerdir?**
-   - Eksik dosyalar veya yanlış yollar sorunlara yol açabilir.
-5. **Geliştirme için geçici lisans başvurusunu nasıl yapabilirim?**
-   - Test sırasında tüm özelliklerin kilidini açmak için Aspose web sitesinden talepte bulunun.
+
+**Aspose.Cells Nedir?**  
+Excel dosyalarını programlı olarak yönetmek için bir kütüphane.
+
+**Dış bağlantıları olan büyük veri kümelerini nasıl idare edebilirim?**  
+Bellek ayarlarını optimize edin ve verileri parçalar halinde işleyin.
+
+**Aspose.Cells'i .NET Core projelerinde kullanabilir miyim?**  
+Evet, hem .NET Framework'ü hem de .NET Core'u destekler.
+
+**Dış bağlantılarla çalışırken sık yapılan hatalar nelerdir?**  
+Eksik dosyalar veya yanlış yollar sorunlara yol açabilir.
+
+**Geliştirme için geçici lisans başvurusunu nasıl yapabilirim?**  
+Test sırasında tüm özelliklerin kilidini açmak için Aspose web sitesinden talepte bulunun.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/cells/net/)

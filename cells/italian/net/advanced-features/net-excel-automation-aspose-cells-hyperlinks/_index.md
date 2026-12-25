@@ -167,20 +167,20 @@ Esplora ulteriori funzionalità di Aspose.Cells o integra questa soluzione in pr
 
 ## Sezione FAQ
 
-1. **Che cos'è Aspose.Cells per .NET?**
-   - Una libreria per la gestione dei file Excel nelle applicazioni .NET.
+**Che cos'è Aspose.Cells per .NET?**  
+Una libreria per la gestione dei file Excel nelle applicazioni .NET.
 
-2. **Come faccio ad aggiungere collegamenti ipertestuali alle celle utilizzando Aspose.Cells?**
-   - Utilizzare il `Hyperlinks.Add` metodo che specifica la posizione della cella e l'URL.
+**Come faccio ad aggiungere collegamenti ipertestuali alle celle utilizzando Aspose.Cells?**  
+Utilizzare il `Hyperlinks.Add` metodo che specifica la posizione della cella e l'URL.
 
-3. **Posso cambiare i colori dei collegamenti ipertestuali con Aspose.Cells?**
-   - Sì, modificando il colore del carattere del testo collegato in una cella.
+**Posso cambiare i colori dei collegamenti ipertestuali con Aspose.Cells?**  
+Sì, modificando il colore del carattere del testo collegato in una cella.
 
-4. **Quali sono alcuni problemi comuni durante il salvataggio delle cartelle di lavoro?**
-   - Assicurarsi che i percorsi siano corretti e che le autorizzazioni siano impostate per la scrittura dei file.
+**Quali sono alcuni problemi comuni durante il salvataggio delle cartelle di lavoro?**  
+Assicurarsi che i percorsi siano corretti e che le autorizzazioni siano impostate per la scrittura dei file.
 
-5. **Dove posso trovare altre risorse su Aspose.Cells?**
-   - Visita [Documentazione di Aspose](https://reference.aspose.com/cells/net/).
+**Dove posso trovare altre risorse su Aspose.Cells?**  
+Visita [Documentazione di Aspose](https://reference.aspose.com/cells/net/).
 
 ## Risorse
 

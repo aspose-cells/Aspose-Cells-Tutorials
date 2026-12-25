@@ -154,20 +154,20 @@ workbook.save(outDir + "outSourceSampleCountryNames.xlsx");
 
 ## 常见问题解答部分
 
-1. **Aspose.Cells for Java 用于什么？**
-   - 它是一个强大的库，用于以编程方式创建、修改和转换 Excel 文件。
+**Aspose.Cells for Java 用于什么？**  
+它是一个强大的库，用于以编程方式创建、修改和转换 Excel 文件。
 
-2. **如何使用 Aspose.Cells 应用其他类型的过滤器？**
-   - 使用 `custom` 方法不同 `FilterOperatorType` 像 `CONTAINS`， `ENDS_WITH`， ETC。
+**如何使用 Aspose.Cells 应用其他类型的过滤器？**  
+使用 `custom` 方法不同 `FilterOperatorType` 像 `CONTAINS`， `ENDS_WITH`， ETC。
 
-3. **我可以在云环境中使用 Aspose.Cells for Java 吗？**
-   - 是的，它可以使用支持 Java 的虚拟机或容器集成到基于云的应用程序中。
+**我可以在云环境中使用 Aspose.Cells for Java 吗？**  
+是的，它可以使用支持 Java 的虚拟机或容器集成到基于云的应用程序中。
 
-4. **设置过滤器时有哪些常见问题以及如何解决这些问题？**
-   - 确保指定了正确的单元格范围。仔细检查筛选条件，确保数据类型准确匹配。
+**设置过滤器时有哪些常见问题以及如何解决这些问题？**  
+确保指定了正确的单元格范围。仔细检查筛选条件，确保数据类型准确匹配。
 
-5. **Aspose.Cells for Java 是免费的吗？**
-   - 提供有限制的试用版，但必须购买许可证才能使用全部功能。
+**Aspose.Cells for Java 是免费的吗？**  
+提供有限制的试用版，但必须购买许可证才能使用全部功能。
 
 ## 资源
 

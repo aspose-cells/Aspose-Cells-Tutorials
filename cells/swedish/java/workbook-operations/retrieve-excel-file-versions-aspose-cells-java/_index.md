@@ -212,9 +212,11 @@ Redo att börja implementera den här lösningen i dina projekt? Testa den idag!
 
 ## FAQ-sektion
 
-1. **Hur hanterar jag fel när jag hämtar Excel-filversioner?**
-   - Säkerställ korrekt undantagshantering runt koden som åtkommer arbetsboksegenskaper.
-2. **Kan Aspose.Cells för Java hämta information från lösenordsskyddade filer?**
-   - Ja, du kan använda `Workbook` med en `LoadOptions` objekt för att ange lösenord.
-3. **Vilka är några vanliga fallgropar när man arbetar med olika Excel-versioner?**
-   - Var medveten om skillnader i filformatspecifikationer mellan versioner, till exempel hantering av VBA-projekt eller makron.
+**Hur hanterar jag fel när jag hämtar Excel-filversioner?**  
+Säkerställ korrekt undantagshantering runt koden som åtkommer arbetsboksegenskaper.
+
+**Kan Aspose.Cells för Java hämta information från lösenordsskyddade filer?**  
+Ja, du kan använda `Workbook` med en `LoadOptions` objekt för att ange lösenord.
+
+**Vilka är några vanliga fallgropar när man arbetar med olika Excel-versioner?**  
+Var medveten om skillnader i filformatspecifikationer mellan versioner, till exempel hantering av VBA-projekt eller makron.

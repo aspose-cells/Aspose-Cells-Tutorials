@@ -178,20 +178,20 @@ Genom den här handledningen har du lärt dig hur du utnyttjar kraften i Aspose.
 
 ## FAQ-sektion
 
-1. **Hur installerar jag Aspose.Cells för .NET?**
-   - Använd .NET CLI eller pakethanteraren som visas i installationsavsnittet.
-   
-2. **Kan jag använda en gratis provversion av Aspose.Cells?**
-   - Ja, ladda ner det och utforska dess funktioner utan begränsningar.
+**Hur installerar jag Aspose.Cells för .NET?**  
+Använd .NET CLI eller pakethanteraren som visas i installationsavsnittet.
 
-3. **Vilka typer av diagram kan jag skapa med Aspose.Cells?**
-   - Förutom kolumndiagram kan du skapa linjediagram, cirkeldiagram, punktdiagram och mer med hjälp av ChartType-uppräkningen.
-   
-4. **Hur hanterar jag stora datamängder effektivt i Excel med hjälp av Aspose.Cells?**
-   - Optimera genom att endast uppdatera modifierade celler och använda batchåtgärder.
+**Kan jag använda en gratis provversion av Aspose.Cells?**  
+Ja, ladda ner det och utforska dess funktioner utan begränsningar.
 
-5. **Vad händer om jag stöter på fel när jag sparar min arbetsbok?**
-   - Se till att din filsökväg är korrekt och att du har skrivbehörighet till den angivna katalogen.
+**Vilka typer av diagram kan jag skapa med Aspose.Cells?**  
+Förutom kolumndiagram kan du skapa linjediagram, cirkeldiagram, punktdiagram och mer med hjälp av ChartType-uppräkningen.
+
+**Hur hanterar jag stora datamängder effektivt i Excel med hjälp av Aspose.Cells?**  
+Optimera genom att endast uppdatera modifierade celler och använda batchåtgärder.
+
+**Vad händer om jag stöter på fel när jag sparar min arbetsbok?**  
+Se till att din filsökväg är korrekt och att du har skrivbehörighet till den angivna katalogen.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/cells/net/)

@@ -120,16 +120,20 @@ Vous savez maintenant comment vérifier la version de la bibliothèque Aspose.Ce
 
 ## Section FAQ
 
-1. **Et si `CellsHelper.getVersion()` renvoie null ?**
-   - Assurez-vous que la bibliothèque Aspose.Cells est correctement ajoutée aux dépendances de votre projet et qu'il n'y a pas de conflits avec d'autres bibliothèques.
-2. **Puis-je utiliser cette méthode dans un environnement de production ?**
-   - Oui, la vérification de la version peut faire partie des routines de diagnostic ou de journalisation de votre application.
-3. **À quelle fréquence dois-je vérifier les mises à jour d'Aspose.Cells ?**
-   - Il est recommandé de consulter régulièrement les nouvelles versions pour profiter des améliorations et des nouvelles fonctionnalités.
-4. **Est-il nécessaire de gérer les exceptions lors de la récupération de la version de la bibliothèque ?**
-   - Il est recommandé d’implémenter la gestion des erreurs pour rendre votre application plus robuste.
-5. **Quels sont les mots-clés à longue traîne pour Aspose.Cells en Java ?**
-   - Pensez à des expressions telles que « implémentation de la vérification de version d’Aspose.Cells » ou « gestion de la compatibilité d’Aspose.Cells ».
+**Et si `CellsHelper.getVersion()` renvoie null ?**  
+Assurez-vous que la bibliothèque Aspose.Cells est correctement ajoutée aux dépendances de votre projet et qu'il n'y a pas de conflits avec d'autres bibliothèques.
+
+**Puis-je utiliser cette méthode dans un environnement de production ?**  
+Oui, la vérification de la version peut faire partie des routines de diagnostic ou de journalisation de votre application.
+
+**À quelle fréquence dois-je vérifier les mises à jour d'Aspose.Cells ?**  
+Il est recommandé de consulter régulièrement les nouvelles versions pour profiter des améliorations et des nouvelles fonctionnalités.
+
+**Est-il nécessaire de gérer les exceptions lors de la récupération de la version de la bibliothèque ?**  
+Il est recommandé d’implémenter la gestion des erreurs pour rendre votre application plus robuste.
+
+**Quels sont les mots-clés à longue traîne pour Aspose.Cells en Java ?**  
+Pensez à des expressions telles que « implémentation de la vérification de version d’Aspose.Cells » ou « gestion de la compatibilité d’Aspose.Cells ».
 
 ## Ressources
 

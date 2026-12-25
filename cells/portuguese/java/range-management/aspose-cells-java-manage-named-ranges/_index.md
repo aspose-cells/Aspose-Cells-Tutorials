@@ -193,17 +193,17 @@ Agora você domina a criação, cópia e remoção de intervalos nomeados usando
 
 ## Seção de perguntas frequentes (H2)
 
-1. **O que é Aspose.Cells?**
-   - Uma biblioteca que permite aos desenvolvedores gerenciar arquivos do Excel programaticamente sem precisar instalar o Microsoft Office.
+**O que é Aspose.Cells?**  
+Uma biblioteca que permite aos desenvolvedores gerenciar arquivos do Excel programaticamente sem precisar instalar o Microsoft Office.
 
-2. **Posso usar o Aspose.Cells com outras linguagens de programação?**
-   - Sim, ele está disponível para .NET, Java, C++ e mais, o que o torna versátil em todas as plataformas.
+**Posso usar o Aspose.Cells com outras linguagens de programação?**  
+Sim, ele está disponível para .NET, Java, C++ e mais, o que o torna versátil em todas as plataformas.
 
-3. **Como lidar com grandes conjuntos de dados de forma eficiente?**
-   - Use operações em lote e gerencie o uso de memória com cuidado para manter o desempenho.
+**Como lidar com grandes conjuntos de dados de forma eficiente?**  
+Use operações em lote e gerencie o uso de memória com cuidado para manter o desempenho.
 
-4. **Há suporte para diferentes formatos do Excel?**
-   - Sim, o Aspose.Cells suporta vários formatos de arquivo do Excel, incluindo XLSX, XLS, CSV, etc.
+**Há suporte para diferentes formatos do Excel?**  
+Sim, o Aspose.Cells suporta vários formatos de arquivo do Excel, incluindo XLSX, XLS, CSV, etc.
 
-5. **Onde posso encontrar mais recursos ou ajuda da comunidade?**
-   - Visite o [Documentação do Aspose.Cells](https://docs.aspose.com/cells/java/) e junte-se a eles [fóruns da comunidade](https://forum.aspose.com/).
+**Onde posso encontrar mais recursos ou ajuda da comunidade?**  
+Visite o [Documentação do Aspose.Cells](https://docs.aspose.com/cells/java/) e junte-se a eles [fóruns da comunidade](https://forum.aspose.com/).

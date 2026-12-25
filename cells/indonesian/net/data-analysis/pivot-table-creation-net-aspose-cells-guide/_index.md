@@ -145,16 +145,21 @@ Dalam panduan ini, Anda mempelajari cara membuat PivotTable menggunakan Aspose.C
 Siap untuk mengembangkan keterampilan Anda lebih jauh? Cobalah menerapkan solusi menggunakan Aspose.Cells dan lihat bagaimana solusi tersebut mengubah kemampuan visualisasi data Anda!
 
 ## GYIK szekció
-1. **Apa kegunaan utama Aspose.Cells dalam aplikasi .NET?**
-   - Ini terutama digunakan untuk membuat, memodifikasi, dan mengekspor file Excel tanpa perlu menginstal Microsoft Office.
-2. **Bisakah saya membuat tabel pivot yang kompleks dengan beberapa bidang?**
-   - Ya, Anda dapat menyeret beberapa bidang ke area berbeda (baris, kolom, data) untuk membuat PivotTable yang komprehensif.
-3. **Bagaimana cara mengelola lisensi untuk Aspose.Cells di proyek saya?**
-   - Anda memerlukan berkas lisensi yang valid yang disertakan dalam direktori proyek Anda dan dimuat pada waktu proses.
-4. **Apa saja masalah umum saat menyiapkan tabel pivot?**
-   - Masalah umum meliputi referensi rentang data yang salah dan indeks bidang yang salah dikonfigurasi.
-5. **Apakah ada batasan dengan uji coba gratis Aspose.Cells?**
-   - Uji coba gratis memungkinkan Anda menguji fitur, tetapi dapat membatasi fungsionalitas atau menambahkan tanda air dalam dokumen Anda.
+
+**Apa kegunaan utama Aspose.Cells dalam aplikasi .NET?**  
+Ini terutama digunakan untuk membuat, memodifikasi, dan mengekspor file Excel tanpa perlu menginstal Microsoft Office.
+
+**Bisakah saya membuat tabel pivot yang kompleks dengan beberapa bidang?**  
+Ya, Anda dapat menyeret beberapa bidang ke area berbeda (baris, kolom, data) untuk membuat PivotTable yang komprehensif.
+
+**Bagaimana cara mengelola lisensi untuk Aspose.Cells di proyek saya?**  
+Anda memerlukan berkas lisensi yang valid yang disertakan dalam direktori proyek Anda dan dimuat pada waktu proses.
+
+**Apa saja masalah umum saat menyiapkan tabel pivot?**  
+Masalah umum meliputi referensi rentang data yang salah dan indeks bidang yang salah dikonfigurasi.
+
+**Apakah ada batasan dengan uji coba gratis Aspose.Cells?**  
+Uji coba gratis memungkinkan Anda menguji fitur, tetapi dapat membatasi fungsionalitas atau menambahkan tanda air dalam dokumen Anda.
 
 ## Erőforrás
 További információkért és támogatásért:

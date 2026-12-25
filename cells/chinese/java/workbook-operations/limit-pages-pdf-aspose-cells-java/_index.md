@@ -115,16 +115,20 @@ wb.save(dataDir + "LNOfPagesGenerated_out.pdf", options);
 
 ## 常见问题解答部分
 
-1. **如何开始使用 Aspose.Cells？**
-   - 首先下载该库并使用 Maven 或 Gradle 将其集成到您的 Java 项目中。
-2. **我可以将页面限制为非连续范围吗？**
-   - 是的，您可以设置特定的页面索引来实现这一点。
-3. **如果我的 PDF 仍然包含所有页面怎么办？**
-   - 仔细检查你的 `PdfSaveOptions` 正确索引和计数设置的配置。
-4. **有没有办法在保存之前预览 PDF？**
-   - 您可能需要额外的库或工具来查看预览，因为 Aspose.Cells 专注于文件创建和操作。
-5. **如何处理 Aspose.Cells 的许可问题？**
-   - 利用免费试用版进行初步测试，然后在购买前根据需要申请临时许可证。
+**如何开始使用 Aspose.Cells？**  
+首先下载该库并使用 Maven 或 Gradle 将其集成到您的 Java 项目中。
+
+**我可以将页面限制为非连续范围吗？**  
+是的，您可以设置特定的页面索引来实现这一点。
+
+**如果我的 PDF 仍然包含所有页面怎么办？**  
+仔细检查你的 `PdfSaveOptions` 正确索引和计数设置的配置。
+
+**有没有办法在保存之前预览 PDF？**  
+您可能需要额外的库或工具来查看预览，因为 Aspose.Cells 专注于文件创建和操作。
+
+**如何处理 Aspose.Cells 的许可问题？**  
+利用免费试用版进行初步测试，然后在购买前根据需要申请临时许可证。
 
 ## 资源
 - **文档**： [Aspose.Cells Java文档](https://reference.aspose.com/cells/java/)

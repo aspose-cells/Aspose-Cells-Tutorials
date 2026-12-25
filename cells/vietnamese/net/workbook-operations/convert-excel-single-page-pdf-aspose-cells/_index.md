@@ -134,16 +134,20 @@ Các bước tiếp theo bao gồm khám phá các tính năng khác của Aspos
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi có thể sử dụng Aspose.Cells mà không cần giấy phép không?** 
-   Có, nhưng bản dùng thử miễn phí có giới hạn. Hãy cân nhắc việc mua giấy phép tạm thời để có đầy đủ chức năng.
-2. **Tôi phải xử lý các tệp Excel lớn như thế nào?**
-   Tối ưu hóa hiệu suất bằng cách xử lý từng trang tính riêng lẻ và quản lý việc sử dụng bộ nhớ một cách cẩn thận.
-3. **Nếu tệp PDF đầu ra của tôi vẫn là nhiều trang trên một tờ thì sao?**
-   Kiểm tra lại xem `OnePagePerSheet` trong bạn `PdfSaveOptions` được đặt thành đúng.
-4. **Tôi có thể tích hợp Aspose.Cells với các hệ thống khác không?**
-   Có, API của nó cho phép tích hợp liền mạch vào nhiều ứng dụng và quy trình làm việc khác nhau.
-5. **Yêu cầu hệ thống cho Aspose.Cells là gì?**
-   Đảm bảo bạn có môi trường .NET tương thích. Để biết thông tin chi tiết, hãy tham khảo [Tài liệu Aspose](https://reference.aspose.com/cells/net/).
+**Tôi có thể sử dụng Aspose.Cells mà không cần giấy phép không?**  
+Có, nhưng bản dùng thử miễn phí có giới hạn. Hãy cân nhắc việc mua giấy phép tạm thời để có đầy đủ chức năng.
+
+**Tôi phải xử lý các tệp Excel lớn như thế nào?**  
+Tối ưu hóa hiệu suất bằng cách xử lý từng trang tính riêng lẻ và quản lý việc sử dụng bộ nhớ một cách cẩn thận.
+
+**Nếu tệp PDF đầu ra của tôi vẫn là nhiều trang trên một tờ thì sao?**  
+Kiểm tra lại xem `OnePagePerSheet` trong bạn `PdfSaveOptions` được đặt thành đúng.
+
+**Tôi có thể tích hợp Aspose.Cells với các hệ thống khác không?**  
+Có, API của nó cho phép tích hợp liền mạch vào nhiều ứng dụng và quy trình làm việc khác nhau.
+
+**Yêu cầu hệ thống cho Aspose.Cells là gì?**  
+Đảm bảo bạn có môi trường .NET tương thích. Để biết thông tin chi tiết, hãy tham khảo [Tài liệu Aspose](https://reference.aspose.com/cells/net/).
 
 ## Tài nguyên
 

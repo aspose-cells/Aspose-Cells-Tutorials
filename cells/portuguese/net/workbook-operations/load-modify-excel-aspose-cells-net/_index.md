@@ -139,20 +139,20 @@ Dominar o Aspose.Cells para .NET abre um mundo de possibilidades na automação 
 
 ## Seção de perguntas frequentes
 
-1. **Como lidar com arquivos grandes do Excel com o Aspose.Cells?**
-   - Utilize métodos que economizam memória, como trabalhar com fluxos e descartar objetos imediatamente.
+**Como lidar com arquivos grandes do Excel com o Aspose.Cells?**  
+Utilize métodos que economizam memória, como trabalhar com fluxos e descartar objetos imediatamente.
 
-2. **Posso converter arquivos do Excel para outros formatos além de PDF?**
-   - Sim, o Aspose.Cells suporta vários formatos como XLSX, CSV, HTML, etc.
+**Posso converter arquivos do Excel para outros formatos além de PDF?**  
+Sim, o Aspose.Cells suporta vários formatos como XLSX, CSV, HTML, etc.
 
-3. **E se minha tabela dinâmica tiver fórmulas que precisam ser recalculadas?**
-   - Certifique-se de ligar `pt.CalculateData()` após atualizar os dados para obter resultados precisos.
+**E se minha tabela dinâmica tiver fórmulas que precisam ser recalculadas?**  
+Certifique-se de ligar `pt.CalculateData()` após atualizar os dados para obter resultados precisos.
 
-4. **Existe uma maneira de automatizar atualizações de arquivos do Excel conforme uma programação?**
-   - Sim, integre seu código em scripts em lote ou use agendadores de tarefas.
+**Existe uma maneira de automatizar atualizações de arquivos do Excel conforme uma programação?**  
+Sim, integre seu código em scripts em lote ou use agendadores de tarefas.
 
-5. **Posso modificar várias células de uma só vez com o Aspose.Cells?**
-   - Com certeza! Use intervalos de células e aplique as alterações em massa para maior eficiência.
+**Posso modificar várias células de uma só vez com o Aspose.Cells?**  
+Com certeza! Use intervalos de células e aplique as alterações em massa para maior eficiência.
 
 ## Recursos
 - **Documentação:** [Documentação do Aspose Cells](https://reference.aspose.com/cells/net/)

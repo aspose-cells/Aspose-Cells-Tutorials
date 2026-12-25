@@ -129,16 +129,20 @@ Sie haben gelernt, wie Sie Excel-Dateien bearbeiten und benutzerdefinierte Daten
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Cells?**
-   - Eine leistungsstarke Bibliothek zum Arbeiten mit Excel-Dateien in .NET-Anwendungen.
-2. **Kann ich es verwenden, ohne eine Lizenz zu erwerben?**
-   - Ja, Sie können mit der kostenlosen Testversion beginnen und später eine temporäre oder Volllizenz erwerben.
-3. **Wie verarbeite ich große Datensätze effizient?**
-   - Verwenden Sie die Streaming-Funktionen von Aspose.Cells, um den Speicher besser zu verwalten.
-4. **Welche häufigen Probleme treten bei der Arbeit mit Aspose.Cells auf?**
-   - Sorgen Sie für die ordnungsgemäße Entsorgung von Objekten und behandeln Sie Ausnahmen für einen reibungslosen Betrieb.
-5. **Kann ich Aspose.Cells in andere Systeme integrieren?**
-   - Absolut, es unterstützt verschiedene Datenimport-/-exportformate wie CSV, JSON usw.
+**Was ist Aspose.Cells?**  
+Eine leistungsstarke Bibliothek zum Arbeiten mit Excel-Dateien in .NET-Anwendungen.
+
+**Kann ich es verwenden, ohne eine Lizenz zu erwerben?**  
+Ja, Sie können mit der kostenlosen Testversion beginnen und später eine temporäre oder Volllizenz erwerben.
+
+**Wie verarbeite ich große Datensätze effizient?**  
+Verwenden Sie die Streaming-Funktionen von Aspose.Cells, um den Speicher besser zu verwalten.
+
+**Welche häufigen Probleme treten bei der Arbeit mit Aspose.Cells auf?**  
+Sorgen Sie für die ordnungsgemäße Entsorgung von Objekten und behandeln Sie Ausnahmen für einen reibungslosen Betrieb.
+
+**Kann ich Aspose.Cells in andere Systeme integrieren?**  
+Absolut, es unterstützt verschiedene Datenimport-/-exportformate wie CSV, JSON usw.
 
 ## Ressourcen
 - [Aspose.Cells .NET-Dokumentation](https://reference.aspose.com/cells/net/)

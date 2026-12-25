@@ -171,16 +171,21 @@ Bu eğitimde, Java için Aspose.Cells kullanarak bir çalışma kitabı oluştur
 Uygulamalarınızı geliştirmek için Aspose.Cells'in sunduğu gelişmiş veri analizi veya grafik oluşturma yetenekleri gibi diğer işlevleri keşfedin.
 
 ## SSS Bölümü
-1. **Java için Aspose.Cells nedir?**
-   Aspose.Cells for Java, Java uygulamalarında Excel dosyalarını programlı olarak yönetmek için tasarlanmış güçlü bir kütüphanedir.
-2. **Lisans olmadan Aspose.Cells'i kullanabilir miyim?**
-   Evet, ücretsiz deneme lisansı alarak bunu kısıtlamalarla kullanabilirsiniz. [Aspose web sitesi](https://releases.aspose.com/cells/java/).
-3. **Geçersiz özel sayı biçimlerini nasıl idare edebilirim?**
-   Çevrenizde istisna işlemeyi uygulayın `setCustom` Hataları zarif bir şekilde yönetmek için yöntem çağrıları.
-4. **Aspose.Cells kullanırken karşılaşılan yaygın sorunlar nelerdir?**
-   Yaygın zorluklar arasında büyük veri kümelerini yönetmek ve geçerli özel formatları sağlamak yer alır; bunlar, performans optimizasyonu için en iyi uygulamaları izleyerek azaltılabilir.
-5. **Aspose.Cells tüm Excel sürümleriyle uyumlu mudur?**
-   Evet, geniş yelpazede Excel dosya formatlarını ve sürümlerini destekler.
+
+**Java için Aspose.Cells nedir?**  
+Aspose.Cells for Java, Java uygulamalarında Excel dosyalarını programlı olarak yönetmek için tasarlanmış güçlü bir kütüphanedir.
+
+**Lisans olmadan Aspose.Cells'i kullanabilir miyim?**  
+Evet, ücretsiz deneme lisansı alarak bunu kısıtlamalarla kullanabilirsiniz. [Aspose web sitesi](https://releases.aspose.com/cells/java/).
+
+**Geçersiz özel sayı biçimlerini nasıl idare edebilirim?**  
+Çevrenizde istisna işlemeyi uygulayın `setCustom` Hataları zarif bir şekilde yönetmek için yöntem çağrıları.
+
+**Aspose.Cells kullanırken karşılaşılan yaygın sorunlar nelerdir?**  
+Yaygın zorluklar arasında büyük veri kümelerini yönetmek ve geçerli özel formatları sağlamak yer alır; bunlar, performans optimizasyonu için en iyi uygulamaları izleyerek azaltılabilir.
+
+**Aspose.Cells tüm Excel sürümleriyle uyumlu mudur?**  
+Evet, geniş yelpazede Excel dosya formatlarını ve sürümlerini destekler.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/java/)

@@ -136,16 +136,21 @@ Agora você aprendeu a criar, personalizar e salvar uma pasta de trabalho do Exc
 Para aprimorar ainda mais suas habilidades, explore recursos adicionais do Aspose.Cells, como criação de gráficos, importação/exportação de dados e opções avançadas de formatação.
 
 ## Seção de perguntas frequentes
-1. **Como posso adicionar vários rótulos?**
-   - Use um loop para criar e configurar cada rótulo individualmente.
-2. **Posso alterar o formato da pasta de trabalho (por exemplo, XLSX)?**
-   - Sim, especifique o formato desejado no método de salvamento como `workbook.Save(OutputDir + "/book1.xlsx");`.
-3. **E se minha pasta de trabalho não for salva corretamente?**
-   - Verifique as permissões do arquivo e certifique-se de que os caminhos estejam corretos.
-4. **Como lidar com erros durante a criação da pasta de trabalho?**
-   - Implemente blocos try-catch para gerenciar exceções com elegância.
-5. **O Aspose.Cells está disponível para outras linguagens além de C#?**
-   - Sim, ele suporta várias linguagens compatíveis com .NET.
+
+**Como posso adicionar vários rótulos?**  
+Use um loop para criar e configurar cada rótulo individualmente.
+
+**Posso alterar o formato da pasta de trabalho (por exemplo, XLSX)?**  
+Sim, especifique o formato desejado no método de salvamento como `workbook.Save(OutputDir + "/book1.xlsx");`.
+
+**E se minha pasta de trabalho não for salva corretamente?**  
+Verifique as permissões do arquivo e certifique-se de que os caminhos estejam corretos.
+
+**Como lidar com erros durante a criação da pasta de trabalho?**  
+Implemente blocos try-catch para gerenciar exceções com elegância.
+
+**O Aspose.Cells está disponível para outras linguagens além de C#?**  
+Sim, ele suporta várias linguagens compatíveis com .NET.
 
 ## Recursos
 - [Documentação do Aspose.Cells](https://reference.aspose.com/cells/net/)

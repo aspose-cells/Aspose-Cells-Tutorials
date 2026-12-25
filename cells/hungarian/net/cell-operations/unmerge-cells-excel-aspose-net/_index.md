@@ -127,20 +127,20 @@ Ebben az útmutatóban megtanultad, hogyan használhatod az Aspose.Cells for .NE
 
 ## GYIK szekció
 
-1. **A .NET mely verzióit támogatja az Aspose.Cells?**
-   - Az Aspose.Cells a .NET Framework és a .NET Core különböző verzióit támogatja. Ellenőrizze a [dokumentáció](https://reference.aspose.com/cells/net/) a részletekért.
+**A .NET mely verzióit támogatja az Aspose.Cells?**  
+Az Aspose.Cells a .NET Framework és a .NET Core különböző verzióit támogatja. Ellenőrizze a [dokumentáció](https://reference.aspose.com/cells/net/) a részletekért.
 
-2. **Hogyan szerezhetek ideiglenes licencet az Aspose.Cells-hez?**
-   - Ideiglenes engedély igénylése a következő címen: [vásárlási oldal](https://purchase.aspose.com/temporary-license/).
+**Hogyan szerezhetek ideiglenes licencet az Aspose.Cells-hez?**  
+Ideiglenes engedély igénylése a következő címen: [vásárlási oldal](https://purchase.aspose.com/temporary-license/).
 
-3. **Teljesítményproblémák nélkül szétválaszthatom a cellákat nagy Excel-fájlokban?**
-   - Igen, a memóriahasználat optimalizálásával és a munkafüzet csak szükséges részeinek feldolgozásával.
+**Teljesítményproblémák nélkül szétválaszthatom a cellákat nagy Excel-fájlokban?**  
+Igen, a memóriahasználat optimalizálásával és a munkafüzet csak szükséges részeinek feldolgozásával.
 
-4. **Kompatibilis az Aspose.Cells a felhőalapú alkalmazásokkal?**
-   - Természetesen integrálható különféle környezetekbe, beleértve a felhőszolgáltatásokat is.
+**Kompatibilis az Aspose.Cells a felhőalapú alkalmazásokkal?**  
+Természetesen integrálható különféle környezetekbe, beleértve a felhőszolgáltatásokat is.
 
-5. **Hol találom az Aspose.Cells további fejlett funkcióit?**
-   - Merülj el mélyebben [Az Aspose dokumentációja](https://reference.aspose.com/cells/net/) képességeinek átfogó megértéséhez.
+**Hol találom az Aspose.Cells további fejlett funkcióit?**  
+Merülj el mélyebben [Az Aspose dokumentációja](https://reference.aspose.com/cells/net/) képességeinek átfogó megértéséhez.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells .NET referencia](https://reference.aspose.com/cells/net/)

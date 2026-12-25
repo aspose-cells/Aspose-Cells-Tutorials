@@ -148,16 +148,20 @@ Utforska andra formateringsalternativ som finns tillgängliga med Aspose.Cells, 
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Cells för .NET?**
-   - Ett robust bibliotek för att manipulera Excel-filer programmatiskt.
-2. **Kan jag rotera text i valfri vinkel med Aspose.Cells?**
-   - Ja, den `RotationAngle` Med egenskapen kan du ställa in egna vinklar.
-3. **Krävs en licens för att använda Aspose.Cells?**
-   - Även om du kan utvärdera med en testversion krävs en fullständig licens för produktionsanvändning.
-4. **Hur sparar jag Excel-filen efter ändringar?**
-   - Använd `Save()` metod för `Workbook` klass med önskat format och sökväg.
-5. **Kan textrotation tillämpas på flera celler samtidigt?**
-   - Ja, iterera över ett cellområde och tillämpa stilar individuellt eller i bulk.
+**Vad är Aspose.Cells för .NET?**  
+Ett robust bibliotek för att manipulera Excel-filer programmatiskt.
+
+**Kan jag rotera text i valfri vinkel med Aspose.Cells?**  
+Ja, den `RotationAngle` Med egenskapen kan du ställa in egna vinklar.
+
+**Krävs en licens för att använda Aspose.Cells?**  
+Även om du kan utvärdera med en testversion krävs en fullständig licens för produktionsanvändning.
+
+**Hur sparar jag Excel-filen efter ändringar?**  
+Använd `Save()` metod för `Workbook` klass med önskat format och sökväg.
+
+**Kan textrotation tillämpas på flera celler samtidigt?**  
+Ja, iterera över ett cellområde och tillämpa stilar individuellt eller i bulk.
 
 ## Resurser
 - [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/)

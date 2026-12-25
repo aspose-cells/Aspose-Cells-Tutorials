@@ -130,16 +130,22 @@ Artık .NET için Aspose.Cells ile Excel çalışma kitaplarını, örneklemeden
 - İş ihtiyaçlarınıza göre uyarlanmış özel çözümler uygulamayı deneyin.
 Excel yönetim becerilerinizi bir üst seviyeye taşımaya hazır mısınız? Bugün Aspose.Cells ile denemeler yapmaya başlayın!
 ## SSS Bölümü
-1. **Aspose.Cells for .NET ne için kullanılır?**
-   - .NET uygulamalarında Excel dosyalarını programlı olarak oluşturmak, değiştirmek ve kaydetmek için güçlü bir kütüphanedir.
-2. **Aspose.Cells'i ücretsiz kullanabilir miyim?**
-   - Bir ile başlayabilirsiniz [ücretsiz deneme](https://releases.aspose.com/cells/net/), tüm özelliklere geçici erişim içerir.
-3. **Aspose.Cells kullanarak bir Excel dosyasını SVG olarak nasıl kaydederim?**
-   - Kullanın `Save` yöntem ile `.svg` yalnızca işleme için etkin çalışma sayfasını belirten biçim.
-4. **Aspose.Cells'in iş uygulamalarında yaygın kullanım durumları nelerdir?**
-   - Otomatik veri raporlama, dinamik girdilere dayalı elektronik tablo oluşturma ve büyük ölçekli veri dönüşümü.
-5. **Sorun yaşarsam nereden destek alabilirim?**
-   - Şuna bir göz atın: [Aspose forumu](https://forum.aspose.com/c/cells/9) Topluluk desteği için veya doğrudan Aspose desteğiyle iletişime geçin.
+
+**Aspose.Cells for .NET ne için kullanılır?**  
+.NET uygulamalarında Excel dosyalarını programlı olarak oluşturmak, değiştirmek ve kaydetmek için güçlü bir kütüphanedir.
+
+**Aspose.Cells'i ücretsiz kullanabilir miyim?**  
+Bir ile başlayabilirsiniz [ücretsiz deneme](https://releases.aspose.com/cells/net/), tüm özelliklere geçici erişim içerir.
+
+**Aspose.Cells kullanarak bir Excel dosyasını SVG olarak nasıl kaydederim?**  
+Kullanın `Save` yöntem ile `.svg` yalnızca işleme için etkin çalışma sayfasını belirten biçim.
+
+**Aspose.Cells'in iş uygulamalarında yaygın kullanım durumları nelerdir?**  
+Otomatik veri raporlama, dinamik girdilere dayalı elektronik tablo oluşturma ve büyük ölçekli veri dönüşümü.
+
+**Sorun yaşarsam nereden destek alabilirim?**  
+Şuna bir göz atın: [Aspose forumu](https://forum.aspose.com/c/cells/9) Topluluk desteği için veya doğrudan Aspose desteğiyle iletişime geçin.
+
 ## Kaynaklar
 - **Belgeler:** [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/)
 - **Kütüphaneyi İndirin:** [Aspose Sürümleri](https://releases.aspose.com/cells/net/)

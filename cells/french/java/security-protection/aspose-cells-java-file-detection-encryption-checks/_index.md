@@ -156,20 +156,20 @@ Prêt à mettre ces compétences en pratique ? Essayez de les mettre en pratiqu
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Cells pour Java ?**
-   - Une bibliothèque puissante pour travailler avec des fichiers de feuille de calcul en Java.
-   
-2. **Comment vérifier si un fichier est crypté à l'aide d'Aspose.Cells ?**
-   - Utilisez le `isEncrypted` méthode de la `FileFormatInfo` objet.
+**Qu'est-ce qu'Aspose.Cells pour Java ?**  
+Une bibliothèque puissante pour travailler avec des fichiers de feuille de calcul en Java.
 
-3. **Puis-je détecter plusieurs formats de fichiers à la fois ?**
-   - Oui, parcourez un répertoire pour appliquer la détection de format sur chaque fichier.
+**Comment vérifier si un fichier est crypté à l'aide d'Aspose.Cells ?**  
+Utilisez le `isEncrypted` méthode de la `FileFormatInfo` objet.
 
-4. **Quels sont les problèmes courants lors de la détection des formats de fichiers ?**
-   - Assurez-vous que le chemin d'accès est correct et que les types de fichiers sont valides ; vérifiez les exceptions liées aux autorisations d'accès aux fichiers.
+**Puis-je détecter plusieurs formats de fichiers à la fois ?**  
+Oui, parcourez un répertoire pour appliquer la détection de format sur chaque fichier.
 
-5. **Aspose.Cells est-il compatible avec toutes les versions de Java ?**
-   - Il prend en charge Java 8 et les versions ultérieures, garantissant une large compatibilité.
+**Quels sont les problèmes courants lors de la détection des formats de fichiers ?**  
+Assurez-vous que le chemin d'accès est correct et que les types de fichiers sont valides ; vérifiez les exceptions liées aux autorisations d'accès aux fichiers.
+
+**Aspose.Cells est-il compatible avec toutes les versions de Java ?**  
+Il prend en charge Java 8 et les versions ultérieures, garantissant une large compatibilité.
 
 ## Ressources
 

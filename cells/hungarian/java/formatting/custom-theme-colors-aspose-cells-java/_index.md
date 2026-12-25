@@ -110,16 +110,22 @@ Amikor Java-ban az Aspose.Cells-szel dolgozol, az optimális teljesítmény érd
 Ebben az oktatóanyagban megtanultad, hogyan valósíthatsz meg egyéni témaszíneket az Aspose.Cells-ben Java segítségével. A lépéseket követve vizuálisan vonzó, az igényeidre szabott Excel-jelentéseket hozhatsz létre. További felfedezésként érdemes lehet kísérletezni különböző színkombinációkkal, vagy integrálni az Aspose.Cells-t nagyobb adatfeldolgozási munkafolyamatokba.
 **Következő lépések:** Fedezze fel a [Aspose dokumentáció](https://reference.aspose.com/cells/java/) az Aspose.Cells további fejlettebb funkcióiért és lehetőségeiért.
 ## GYIK szekció
-1. **Hogyan tudom beállítani az Aspose.Cells-t egy új projekthez?**
-   - Használj Mavent vagy Gradle-t a függőség felvételéhez, majd inicializáld a `Workbook` objektum, ahogy az ebben az oktatóanyagban látható.
-2. **Használhatok egyéni témákat több munkafüzetben is?**
-   - Igen, a definiálás után egyéni tématömböt alkalmazhat bármely munkafüzet-példányra.
-3. **Mit tegyek, ha a színeim nem jelennek meg megfelelően?**
-   - Győződjön meg róla, hogy a színhozzárendelések megegyeznek a tematikus elemek pozícióival az Aspose.Cells dokumentációjában meghatározottak szerint.
-4. **Van-e korlátozás az általam definiált egyéni témák számára?**
-   - Bár számos témát létrehozhatsz, a hatékony kezelésük az alkalmazáson belül kulcsfontosságú a teljesítmény szempontjából.
-5. **Hol találok további forrásokat vagy támogatást, ha szükségem van rá?**
-   - Látogatás [Aspose támogatás](https://forum.aspose.com/c/cells/9) segítségért és további forrásokért, például dokumentációért és közösségi fórumokért.
+
+**Hogyan tudom beállítani az Aspose.Cells-t egy új projekthez?**  
+Használj Mavent vagy Gradle-t a függőség felvételéhez, majd inicializáld a `Workbook` objektum, ahogy az ebben az oktatóanyagban látható.
+
+**Használhatok egyéni témákat több munkafüzetben is?**  
+Igen, a definiálás után egyéni tématömböt alkalmazhat bármely munkafüzet-példányra.
+
+**Mit tegyek, ha a színeim nem jelennek meg megfelelően?**  
+Győződjön meg róla, hogy a színhozzárendelések megegyeznek a tematikus elemek pozícióival az Aspose.Cells dokumentációjában meghatározottak szerint.
+
+**Van-e korlátozás az általam definiált egyéni témák számára?**  
+Bár számos témát létrehozhatsz, a hatékony kezelésük az alkalmazáson belül kulcsfontosságú a teljesítmény szempontjából.
+
+**Hol találok további forrásokat vagy támogatást, ha szükségem van rá?**  
+Látogatás [Aspose támogatás](https://forum.aspose.com/c/cells/9) segítségért és további forrásokért, például dokumentációért és közösségi fórumokért.
+
 ## Erőforrás
 - Dokumentáció: [Aspose.Cells Java referencia](https://reference.aspose.com/cells/java/)
 - Aspose.Cells letöltése: [Kiadások oldala](https://releases.aspose.com/cells/java/)

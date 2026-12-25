@@ -150,16 +150,21 @@ Para llevarlo más allá, explore las funciones de clasificación adicionales qu
 ¿Listo para mejorar tus capacidades de procesamiento de Excel? ¡Prueba esta solución hoy mismo!
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo puedo ordenar por múltiples columnas en diferentes órdenes?**
-   - Utilice el `addKey` método varias veces con diferentes parámetros para definir cada criterio de clasificación.
-2. **¿Puedo usar Aspose.Cells para Java sin una licencia?**
-   - Sí, pero funciona en modo de evaluación con limitaciones en el número de filas y celdas procesadas.
-3. **¿Cuáles son algunos errores comunes al configurar Aspose.Cells con Maven/Gradle?**
-   - Asegúrese de que su `pom.xml` o `build.gradle` El archivo tiene la versión correcta especificada para las dependencias.
-4. **¿Cómo aplico una licencia temporal a mi proyecto?**
-   - Descargue la licencia temporal desde el [Sitio web de Aspose](https://purchase.aspose.com/temporary-license/) y utilizar el `setLicense` método como se muestra en la guía de configuración.
-5. **¿Es posible ordenar datos en función de otras propiedades de la celda?**
-   - Sí, Aspose.Cells admite la clasificación por valores, fuentes e incluso criterios personalizados a través de su versátil API.
+
+**¿Cómo puedo ordenar por múltiples columnas en diferentes órdenes?**  
+Utilice el `addKey` método varias veces con diferentes parámetros para definir cada criterio de clasificación.
+
+**¿Puedo usar Aspose.Cells para Java sin una licencia?**  
+Sí, pero funciona en modo de evaluación con limitaciones en el número de filas y celdas procesadas.
+
+**¿Cuáles son algunos errores comunes al configurar Aspose.Cells con Maven/Gradle?**  
+Asegúrese de que su `pom.xml` o `build.gradle` El archivo tiene la versión correcta especificada para las dependencias.
+
+**¿Cómo aplico una licencia temporal a mi proyecto?**  
+Descargue la licencia temporal desde el [Sitio web de Aspose](https://purchase.aspose.com/temporary-license/) y utilizar el `setLicense` método como se muestra en la guía de configuración.
+
+**¿Es posible ordenar datos en función de otras propiedades de la celda?**  
+Sí, Aspose.Cells admite la clasificación por valores, fuentes e incluso criterios personalizados a través de su versátil API.
 
 ## Recursos
 - [Documentación de Java de Aspose.Cells](https://reference.aspose.com/cells/java/)

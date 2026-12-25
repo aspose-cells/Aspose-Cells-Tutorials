@@ -149,20 +149,20 @@ Prêt à mettre ces connaissances en pratique ? Expérimentez en créant un exe
 
 ## Section FAQ
 
-1. **Quelle est la meilleure façon d'ajuster dynamiquement la taille des cellules avec du texte enveloppé en Java à l'aide d'Aspose.Cells ?**
-   - Utiliser `autoFitRow` et `autoFitColumn` méthodes pour ajuster automatiquement les tailles en fonction du contenu.
+**Quelle est la meilleure façon d'ajuster dynamiquement la taille des cellules avec du texte enveloppé en Java à l'aide d'Aspose.Cells ?**  
+Utiliser `autoFitRow` et `autoFitColumn` méthodes pour ajuster automatiquement les tailles en fonction du contenu.
 
-2. **Puis-je appliquer différents styles aux textes enveloppés dans plusieurs cellules ?**
-   - Oui, créez différents objets de style et appliquez-les individuellement selon vos besoins.
+**Puis-je appliquer différents styles aux textes enveloppés dans plusieurs cellules ?**  
+Oui, créez différents objets de style et appliquez-les individuellement selon vos besoins.
 
-3. **Comment gérer les exceptions lors de l'enregistrement d'un fichier Excel à l'aide d'Aspose.Cells en Java ?**
-   - Utilisez des blocs try-catch autour du `save` méthode pour intercepter toutes les exceptions IOException qui peuvent survenir.
+**Comment gérer les exceptions lors de l'enregistrement d'un fichier Excel à l'aide d'Aspose.Cells en Java ?**  
+Utilisez des blocs try-catch autour du `save` méthode pour intercepter toutes les exceptions IOException qui peuvent survenir.
 
-4. **Existe-t-il un moyen de prévisualiser les modifications avant d’enregistrer le classeur avec Aspose.Cells ?**
-   - Bien que l'aperçu direct ne soit pas disponible, vous pouvez vérifier les valeurs et les styles des cellules par programmation avant d'enregistrer.
+**Existe-t-il un moyen de prévisualiser les modifications avant d’enregistrer le classeur avec Aspose.Cells ?**  
+Bien que l'aperçu direct ne soit pas disponible, vous pouvez vérifier les valeurs et les styles des cellules par programmation avant d'enregistrer.
 
-5. **L'habillage de texte peut-il être appliqué de manière conditionnelle en fonction de la longueur du contenu en Java à l'aide d'Aspose.Cells ?**
-   - Oui, implémentez une logique qui vérifie la longueur du contenu et applique un retour à la ligne en conséquence.
+**L'habillage de texte peut-il être appliqué de manière conditionnelle en fonction de la longueur du contenu en Java à l'aide d'Aspose.Cells ?**  
+Oui, implémentez une logique qui vérifie la longueur du contenu et applique un retour à la ligne en conséquence.
 
 ## Ressources
 

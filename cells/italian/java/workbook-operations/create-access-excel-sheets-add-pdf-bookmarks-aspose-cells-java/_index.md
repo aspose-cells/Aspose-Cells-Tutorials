@@ -172,16 +172,21 @@ Quando lavori con Aspose.Cells, tieni presente quanto segue:
 Questo tutorial ha mostrato come utilizzare Aspose.Cells per Java per caricare file Excel, accedere a fogli di lavoro, creare segnalibri PDF e salvare la cartella di lavoro come PDF navigabile. Questi passaggi consentono una gestione efficiente dei dati e migliorano l'interazione dell'utente con fogli di calcolo complessi. Esplora altre funzionalità di Aspose.Cells sperimentando ulteriormente.
 
 ## Sezione FAQ
-1. **Come gestire file Excel di grandi dimensioni?**
-   - Suddividere le operazioni in compiti più piccoli e utilizzare pratiche di memoria efficienti.
-2. **Posso personalizzare l'aspetto dei segnalibri nei PDF?**
-   - Regola l'aspetto tramite le opzioni disponibili in `PdfSaveOptions`.
-3. **Aspose.Cells Java è compatibile con tutte le versioni di Excel?**
-   - Sì, supporta varie versioni, compresi i formati più vecchi come `.xls` quelli più nuovi come `.xlsx`.
-4. **Cosa succede se riscontro degli errori durante la conversione del PDF?**
-   - Controlla le eccezioni generate dai metodi e assicurati che la versione della tua libreria sia aggiornata.
-5. **Come posso accedere al supporto di Aspose.Cells?**
-   - Visita [Forum di supporto di Aspose](https://forum.aspose.com/c/cells/9) per ricevere aiuto con problemi o domande.
+
+**Come gestire file Excel di grandi dimensioni?**  
+Suddividere le operazioni in compiti più piccoli e utilizzare pratiche di memoria efficienti.
+
+**Posso personalizzare l'aspetto dei segnalibri nei PDF?**  
+Regola l'aspetto tramite le opzioni disponibili in `PdfSaveOptions`.
+
+**Aspose.Cells Java è compatibile con tutte le versioni di Excel?**  
+Sì, supporta varie versioni, compresi i formati più vecchi come `.xls` quelli più nuovi come `.xlsx`.
+
+**Cosa succede se riscontro degli errori durante la conversione del PDF?**  
+Controlla le eccezioni generate dai metodi e assicurati che la versione della tua libreria sia aggiornata.
+
+**Come posso accedere al supporto di Aspose.Cells?**  
+Visita [Forum di supporto di Aspose](https://forum.aspose.com/c/cells/9) per ricevere aiuto con problemi o domande.
 
 ## Risorse
 - Documentazione: [Riferimento Java per Aspose.Cells](https://reference.aspose.com/cells/java/)

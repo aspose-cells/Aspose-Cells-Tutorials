@@ -144,16 +144,21 @@ Dans ce guide, nous avons expliqué comment fusionner et styliser efficacement d
 **Prochaines étapes :** Explorez des fonctionnalités supplémentaires telles que la manipulation de graphiques, la mise en forme conditionnelle et la validation des données avec Aspose.Cells pour améliorer vos capacités de traitement Excel.
 
 ## Section FAQ
-1. **Puis-je fusionner des cellules sur plusieurs feuilles de calcul ?**
-   - Oui, mais vous devez gérer chaque feuille de calcul séparément dans le même classeur.
-2. **L'habillage du texte est-il disponible pour tous les types de cellules ?**
-   - L'habillage du texte est principalement conçu pour les cellules basées sur du texte et peut ne pas affecter les cellules de formule ou d'image.
-3. **Comment l’ajustement automatique affecte-t-il les performances avec de grands ensembles de données ?**
-   - Bien que l'ajustement automatique améliore la lisibilité, il peut augmenter le temps de traitement des données volumineuses ; optimisez-le en l'utilisant de manière sélective.
-4. **Puis-je annuler une opération de fusion dans le code ?**
-   - Oui, vous pouvez dissocier des cellules en utilisant `range.unMerge()` si nécessaire.
-5. **Quels sont les problèmes courants liés au style des cellules fusionnées ?**
-   - Assurez-vous que les styles sont appliqués après la fusion pour éviter tout désalignement ou formatage incorrect.
+
+**Puis-je fusionner des cellules sur plusieurs feuilles de calcul ?**  
+Oui, mais vous devez gérer chaque feuille de calcul séparément dans le même classeur.
+
+**L'habillage du texte est-il disponible pour tous les types de cellules ?**  
+L'habillage du texte est principalement conçu pour les cellules basées sur du texte et peut ne pas affecter les cellules de formule ou d'image.
+
+**Comment l’ajustement automatique affecte-t-il les performances avec de grands ensembles de données ?**  
+Bien que l'ajustement automatique améliore la lisibilité, il peut augmenter le temps de traitement des données volumineuses ; optimisez-le en l'utilisant de manière sélective.
+
+**Puis-je annuler une opération de fusion dans le code ?**  
+Oui, vous pouvez dissocier des cellules en utilisant `range.unMerge()` si nécessaire.
+
+**Quels sont les problèmes courants liés au style des cellules fusionnées ?**  
+Assurez-vous que les styles sont appliqués après la fusion pour éviter tout désalignement ou formatage incorrect.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/cells/java/)

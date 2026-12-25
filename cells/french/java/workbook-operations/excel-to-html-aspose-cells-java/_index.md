@@ -114,16 +114,21 @@ Grâce à Aspose.Cells pour Java, vous pouvez facilement convertir des feuilles 
 Prêt à convertir vos propres feuilles de calcul ? Commencez dès aujourd'hui à intégrer les étapes décrites ci-dessus à votre projet !
 
 ## Section FAQ
-1. **À quoi sert Aspose.Cells pour Java ?**
-   - C'est une bibliothèque qui facilite la création, la manipulation et la conversion de fichiers Excel dans des applications Java.
-2. **Comment puis-je m’assurer que ma sortie HTML conserve le formatage ?**
-   - Utiliser `HtmlSaveOptions` avec `setPresentationPreference(true)` pour améliorer la présentation visuelle de votre fichier HTML.
-3. **Aspose.Cells peut-il gérer efficacement les fichiers Excel volumineux ?**
-   - Oui, en utilisant des API de streaming et en optimisant la gestion de la mémoire en Java.
-4. **Est-il possible de convertir plusieurs feuilles en pages HTML distinctes ?**
-   - Bien que cela ne soit pas directement abordé ici, vous pouvez parcourir chaque feuille de calcul et les enregistrer individuellement avec leurs options spécifiques.
-5. **Comment résoudre les problèmes courants avec Aspose.Cells ?**
-   - Vérifiez le [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9) pour des solutions ou contactez leur équipe d'assistance.
+
+**À quoi sert Aspose.Cells pour Java ?**  
+C'est une bibliothèque qui facilite la création, la manipulation et la conversion de fichiers Excel dans des applications Java.
+
+**Comment puis-je m’assurer que ma sortie HTML conserve le formatage ?**  
+Utiliser `HtmlSaveOptions` avec `setPresentationPreference(true)` pour améliorer la présentation visuelle de votre fichier HTML.
+
+**Aspose.Cells peut-il gérer efficacement les fichiers Excel volumineux ?**  
+Oui, en utilisant des API de streaming et en optimisant la gestion de la mémoire en Java.
+
+**Est-il possible de convertir plusieurs feuilles en pages HTML distinctes ?**  
+Bien que cela ne soit pas directement abordé ici, vous pouvez parcourir chaque feuille de calcul et les enregistrer individuellement avec leurs options spécifiques.
+
+**Comment résoudre les problèmes courants avec Aspose.Cells ?**  
+Vérifiez le [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9) pour des solutions ou contactez leur équipe d'assistance.
 
 ## Ressources
 - **Documentation**: [Référence Java Aspose.Cells](https://reference.aspose.com/cells/java/)

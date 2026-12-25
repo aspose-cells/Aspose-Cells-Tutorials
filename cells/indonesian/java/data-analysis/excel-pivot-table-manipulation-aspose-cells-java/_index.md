@@ -189,15 +189,19 @@ Siap untuk menyelami lebih dalam? Kunjungi [Aspose dokumentáció](https://refer
 
 ## GYIK szekció
 
-1. **Bagaimana cara memuat berkas Excel tanpa menentukan jalurnya?**
-   - Gunakan aliran atau URL, bukan jalur berkas langsung.
-2. **Bisakah Aspose.Cells menangani file Excel yang sangat besar secara efisien?**
-   - Ya, ini dioptimalkan untuk kinerja dengan kumpulan data besar tetapi pertimbangkan praktik terbaik manajemen memori.
-3. **Apa saja kendala umum saat mengonfigurasi tabel pivot?**
-   - Pastikan indeks bidang sesuai dengan struktur data Anda dan hindari pengaturan opsi yang saling bertentangan (misalnya, pengurutan dan pemfilteran pada bidang yang sama).
-4. **Bagaimana cara mengatasi kesalahan lisensi di Aspose.Cells?**
-   - Periksa kembali jalur ke berkas lisensi Anda atau hubungi dukungan Aspose untuk mendapatkan bantuan.
-5. **Dapatkah saya menggunakan Aspose.Cells dengan framework Java lain seperti Spring Boot?**
-   - Tentu saja! Ia terintegrasi dengan baik dalam berbagai lingkungan dan kerangka kerja Java.
+**Bagaimana cara memuat berkas Excel tanpa menentukan jalurnya?**  
+Gunakan aliran atau URL, bukan jalur berkas langsung.
+
+**Bisakah Aspose.Cells menangani file Excel yang sangat besar secara efisien?**  
+Ya, ini dioptimalkan untuk kinerja dengan kumpulan data besar tetapi pertimbangkan praktik terbaik manajemen memori.
+
+**Apa saja kendala umum saat mengonfigurasi tabel pivot?**  
+Pastikan indeks bidang sesuai dengan struktur data Anda dan hindari pengaturan opsi yang saling bertentangan (misalnya, pengurutan dan pemfilteran pada bidang yang sama).
+
+**Bagaimana cara mengatasi kesalahan lisensi di Aspose.Cells?**  
+Periksa kembali jalur ke berkas lisensi Anda atau hubungi dukungan Aspose untuk mendapatkan bantuan.
+
+**Dapatkah saya menggunakan Aspose.Cells dengan framework Java lain seperti Spring Boot?**  
+Tentu saja! Ia terintegrasi dengan baik dalam berbagai lingkungan dan kerangka kerja Java.
 
 Jelajahi lebih lanjut di [Sumber daya resmi Aspose](https://releases.aspose.com/cells/java/) dan jika Anda membutuhkan bantuan, jangan ragu untuk bertanya kepada komunitas mereka [támogató fórum](https://forum.aspose.com/c/cells/9)Selamat membuat kode!

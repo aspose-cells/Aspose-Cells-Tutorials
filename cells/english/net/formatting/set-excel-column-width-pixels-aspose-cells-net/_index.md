@@ -158,20 +158,20 @@ Ready to dive deeper into Excel automation? Try implementing these steps in your
 
 ## FAQ Section
 
-1. **What is Aspose.Cells for .NET?**  
-   A powerful library for creating, modifying, and converting Excel files programmatically.
+**What is Aspose.Cells for .NET?**  
+A powerful library for creating, modifying, and converting Excel files programmatically.
 
-2. **Can I set column width without a license?**  
-   Yes, but with limitations. Consider obtaining a temporary or permanent license for full access.
+**Can I set column width without a license?**  
+Yes, but with limitations. Consider obtaining a temporary or permanent license for full access.
 
-3. **How do I ensure my changes are saved correctly?**  
-   Always call the `Save` method on your workbook object to persist changes.
+**How do I ensure my changes are saved correctly?**  
+Always call the `Save` method on your workbook object to persist changes.
 
-4. **What if setting column widths in pixels doesn't work?**  
-   Double-check your column index and pixel values, ensuring they're within valid ranges for your document.
+**What if setting column widths in pixels doesn't work?**  
+Double-check your column index and pixel values, ensuring they're within valid ranges for your document.
 
-5. **Can I use Aspose.Cells with other programming languages?**  
-   Yes, Aspose.Cells supports multiple languages including Java, Python, and more.
+**Can I use Aspose.Cells with other programming languages?**  
+Yes, Aspose.Cells supports multiple languages including Java, Python, and more.
 
 ## Resources
 

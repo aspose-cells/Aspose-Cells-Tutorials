@@ -130,16 +130,21 @@ den här handledningen har du lärt dig hur du skapar och hanterar Excel-arbetsb
 **Nästa steg**Försök att implementera ett litet projekt som automatiserar en aspekt av ditt nuvarande arbetsflöde med Aspose.Cells för .NET. Utforska ytterligare funktioner som att skapa diagram eller datavalidering för att utöka din verktygslåda.
 
 ## FAQ-sektion
-1. **Vad är Aspose.Cells för .NET?**
-   - Det är ett robust bibliotek för att hantera Excel-filer i .NET-applikationer, och erbjuder funktioner som skapande av arbetsböcker, formelberäkning och arkhantering.
-2. **Hur installerar jag Aspose.Cells för .NET?**
-   - Använd NuGet-pakethanteraren eller .NET CLI som visats tidigare för att lägga till den i ditt projekt.
-3. **Kan jag använda Aspose.Cells utan att köpa en licens?**
-   - Ja, du kan börja med en gratis provperiod och begära en tillfällig licens om det behövs.
-4. **Hur uppdaterar jag referenser när jag tar bort rader/kolumner i Excel med hjälp av Aspose.Cells?**
-   - Använda `DeleteOptions` med den `UpdateReference` egenskapen är satt till sant.
-5. **Var kan jag hitta mer dokumentation om Aspose.Cells för .NET?**
-   - Besök [Asposes officiella dokumentation](https://reference.aspose.com/cells/net/) för omfattande guider och exempel.
+
+**Vad är Aspose.Cells för .NET?**  
+Det är ett robust bibliotek för att hantera Excel-filer i .NET-applikationer, och erbjuder funktioner som skapande av arbetsböcker, formelberäkning och arkhantering.
+
+**Hur installerar jag Aspose.Cells för .NET?**  
+Använd NuGet-pakethanteraren eller .NET CLI som visats tidigare för att lägga till den i ditt projekt.
+
+**Kan jag använda Aspose.Cells utan att köpa en licens?**  
+Ja, du kan börja med en gratis provperiod och begära en tillfällig licens om det behövs.
+
+**Hur uppdaterar jag referenser när jag tar bort rader/kolumner i Excel med hjälp av Aspose.Cells?**  
+Använda `DeleteOptions` med den `UpdateReference` egenskapen är satt till sant.
+
+**Var kan jag hitta mer dokumentation om Aspose.Cells för .NET?**  
+Besök [Asposes officiella dokumentation](https://reference.aspose.com/cells/net/) för omfattande guider och exempel.
 
 ## Resurser
 - **Dokumentation**Utforska detaljerade guider på [Aspose-dokumentation](https://reference.aspose.com/cells/net/)

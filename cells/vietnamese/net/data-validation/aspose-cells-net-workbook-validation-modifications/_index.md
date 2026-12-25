@@ -136,16 +136,21 @@ Bây giờ bạn đã nắm vững những điều cơ bản về việc sửa �
 Sẵn sàng nâng cao kỹ năng tự động hóa Excel của bạn lên một tầm cao mới? Hãy thử triển khai các giải pháp này ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để tôi có được giấy phép tạm thời để thử nghiệm mở rộng?**  
-   Thăm nom [Giấy phép tạm thời Aspose](https://purchase.aspose.com/temporary-license/) để biết thêm thông tin về việc xin giấy phép tạm thời miễn phí.
-2. **Aspose.Cells có thể xử lý các tệp Excel lớn một cách hiệu quả không?**  
-   Có, với các kỹ thuật quản lý bộ nhớ được tối ưu hóa và các phương pháp xử lý dữ liệu hiệu quả, Aspose.Cells có thể xử lý hiệu quả các bảng tính Excel lớn.
-3. **Một số lỗi thường gặp khi sửa đổi xác thực là gì?**  
-   Đảm bảo bảng tính và chỉ số xác thực tồn tại để tránh `IndexOutOfRangeException`. Luôn kiểm tra đường dẫn cho thư mục nguồn và thư mục đầu ra.
-4. **Làm thế nào để khắc phục sự cố khi lưu tệp?**  
-   Kiểm tra quyền đường dẫn tệp và đảm bảo rằng ứng dụng của bạn có quyền ghi vào thư mục đã chỉ định.
-5. **Có giới hạn nào đối với các phiên bản Excel được Aspose.Cells hỗ trợ không?**  
-   Aspose.Cells hỗ trợ nhiều định dạng Excel, bao gồm các phiên bản cũ hơn như Excel 97-2003 và các phiên bản mới hơn như XLSX và XLSM.
+
+**Làm thế nào để tôi có được giấy phép tạm thời để thử nghiệm mở rộng?**  
+Thăm nom [Giấy phép tạm thời Aspose](https://purchase.aspose.com/temporary-license/) để biết thêm thông tin về việc xin giấy phép tạm thời miễn phí.
+
+**Aspose.Cells có thể xử lý các tệp Excel lớn một cách hiệu quả không?**  
+Có, với các kỹ thuật quản lý bộ nhớ được tối ưu hóa và các phương pháp xử lý dữ liệu hiệu quả, Aspose.Cells có thể xử lý hiệu quả các bảng tính Excel lớn.
+
+**Một số lỗi thường gặp khi sửa đổi xác thực là gì?**  
+Đảm bảo bảng tính và chỉ số xác thực tồn tại để tránh `IndexOutOfRangeException`. Luôn kiểm tra đường dẫn cho thư mục nguồn và thư mục đầu ra.
+
+**Làm thế nào để khắc phục sự cố khi lưu tệp?**  
+Kiểm tra quyền đường dẫn tệp và đảm bảo rằng ứng dụng của bạn có quyền ghi vào thư mục đã chỉ định.
+
+**Có giới hạn nào đối với các phiên bản Excel được Aspose.Cells hỗ trợ không?**  
+Aspose.Cells hỗ trợ nhiều định dạng Excel, bao gồm các phiên bản cũ hơn như Excel 97-2003 và các phiên bản mới hơn như XLSX và XLSM.
 
 ## Tài nguyên
 Khám phá thêm với những nguồn tài nguyên có giá trị sau:

@@ -138,19 +138,6 @@ ArrayList<String> lstLabels = ch.getCategoryAxis().getAxisLabels();
 
 Artık **büyük Excel dosyalarını işleme** ve Aspose.Cells for Java kullanarak grafik eksen etiketlerini çıkarma konusunda eksiksiz, üretim‑hazır bir yönteme sahipsiniz. Çalışma kitabını yüklemekten grafiğin hesaplanmasının ardından etiketleri okumaya kadar her adım kapsanmıştır. Uygulamalarınıza entegre ederken ek grafik tipleri, ikincil eksenler veya özel biçimlendirmelerle denemeler yapmaktan çekinmeyin.
 
-## SSS Bölümü
-
-1. **Büyük Excel dosyalarını verimli bir şekilde nasıl yönetebilirim?**  
-   - İşlemeyi daha küçük görevlere bölmeyi, streaming API'leri kullanmayı ve nesneleri açıkça serbest bırakmayı düşünün.  
-2. **Aspose.Cells'i diğer programlama dilleriyle kullanabilir miyim?**  
-   - Evet, Aspose .NET, C++, Python ve daha fazlası için kütüphaneler sağlar.  
-3. **Grafiğim birden fazla eksene sahipse ne olur?**  
-   - `getSecondaryCategoryAxis()` gibi yöntemlerle her eksene erişin.  
-4. **Alınan etiketleri nasıl biçimlendirebilirim?**  
-   - Etiket dizelerini elde ettikten sonra Aspose.Cells'in biçimlendirme API'lerini kullanın.  
-5. **3D grafikler destekleniyor mu?**  
-   - Evet, Aspose.Cells 3D grafik tiplerini destekler; eksen çıkarımı benzer şekilde çalışır.
-
 ## Sıkça Sorulan Sorular
 
 **S: Bu yaklaşım şifre korumalı çalışma kitaplarıyla çalışır mı?**  
@@ -167,6 +154,21 @@ E: Evet, kalıcı bir lisans değerlendirme sınırlamalarını kaldırır ve te
 
 **S: Grafik manipülasyonu için daha fazla örnek nerede bulunur?**  
 E: Resmi dokümantasyon ve örnek projeler birçok ek senaryo içerir.
+
+**S: Büyük Excel dosyalarını verimli bir şekilde nasıl yönetebilirim?**  
+E: İşlemeyi daha küçük görevlere bölmeyi, streaming API'leri kullanmayı ve nesneleri açıkça serbest bırakmayı düşünün.  
+
+**S: Aspose.Cells'i diğer programlama dilleriyle kullanabilir miyim?**  
+E: Evet, Aspose .NET, C++, Python ve daha fazlası için kütüphaneler sağlar.  
+
+**S: Grafiğim birden fazla eksene sahipse ne olur?**  
+E: `getSecondaryCategoryAxis()` gibi yöntemlerle her eksene erişin.  
+
+**S: Alınan etiketleri nasıl biçimlendirebilirim?**  
+E: Etiket dizelerini elde ettikten sonra Aspose.Cells'in biçimlendirme API'lerini kullanın.  
+
+**S: 3D grafikler destekleniyor mu?**  
+E: Evet, Aspose.Cells 3D grafik tiplerini destekler; eksen çıkarımı benzer şekilde çalışır.
 
 ## Kaynaklar
 

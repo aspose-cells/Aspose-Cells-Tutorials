@@ -159,16 +159,21 @@ Gotowy na kolejny krok? Spróbuj wdrożyć te rozwiązania w swoich projektach j
 ## Sekcja FAQ
 
 ### Często zadawane pytania:
-1. **Jak efektywnie obsługiwać duże pliki Excela za pomocą Aspose.Cells?**
-   - Aby zoptymalizować wydajność, korzystaj z przetwarzania wsadowego i technik zarządzania pamięcią.
-2. **Czy mogę odświeżać tabele zapytań programowo?**
-   - Tak, możesz użyć `QueryTable.refresh()` metoda aktualizacji danych w razie potrzeby.
-3. **Jaka jest różnica między licencją tymczasową a licencją zakupioną?**
-   - Tymczasowa licencja usuwa ograniczenia ewaluacyjne na potrzeby testowania, natomiast zakupiona licencja zapewnia pełny dostęp bez ograniczeń.
-4. **Czy Aspose.Cells Java jest kompatybilny ze wszystkimi wersjami plików Excel?**
-   - Tak, obsługuje różne formaty plików Excel, w tym XLS, XLSX i inne.
-5. **Jak rozwiązywać typowe problemy występujące podczas ładowania skoroszytów?**
-   - Sprawdź, czy ścieżka do pliku jest prawidłowa, sprawdź, czy plik nie jest uszkodzony lub zaktualizuj Aspose.Cells do najnowszej wersji, aby naprawić błędy.
+
+**Jak efektywnie obsługiwać duże pliki Excela za pomocą Aspose.Cells?**  
+Aby zoptymalizować wydajność, korzystaj z przetwarzania wsadowego i technik zarządzania pamięcią.
+
+**Czy mogę odświeżać tabele zapytań programowo?**  
+Tak, możesz użyć `QueryTable.refresh()` metoda aktualizacji danych w razie potrzeby.
+
+**Jaka jest różnica między licencją tymczasową a licencją zakupioną?**  
+Tymczasowa licencja usuwa ograniczenia ewaluacyjne na potrzeby testowania, natomiast zakupiona licencja zapewnia pełny dostęp bez ograniczeń.
+
+**Czy Aspose.Cells Java jest kompatybilny ze wszystkimi wersjami plików Excel?**  
+Tak, obsługuje różne formaty plików Excel, w tym XLS, XLSX i inne.
+
+**Jak rozwiązywać typowe problemy występujące podczas ładowania skoroszytów?**  
+Sprawdź, czy ścieżka do pliku jest prawidłowa, sprawdź, czy plik nie jest uszkodzony lub zaktualizuj Aspose.Cells do najnowszej wersji, aby naprawić błędy.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells Java](https://reference.aspose.com/cells/java/)

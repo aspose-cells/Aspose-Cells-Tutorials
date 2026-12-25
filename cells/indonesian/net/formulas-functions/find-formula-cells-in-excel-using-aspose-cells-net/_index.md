@@ -92,16 +92,21 @@ Anda telah mempelajari cara menggunakan Aspose.Cells for .NET untuk menemukan se
 **Következő lépések**: Jelajahi fitur Aspose.Cells lainnya seperti membuat atau memodifikasi file Excel secara terprogram. Lihat dokumentasi untuk wawasan lebih lanjut.
 
 ## GYIK szekció
-1. **Használhatom az Aspose.Cells-t nagy adathalmazokhoz?**
-   - Ya, dioptimalkan untuk kinerja. Pertimbangkan praktik manajemen memori dengan file yang sangat besar.
-2. **Apakah ada biaya untuk menggunakan Aspose.Cells?**
-   - Lisensi uji coba gratis tersedia. Beli lisensi untuk penggunaan berkelanjutan.
-3. **Bagaimana cara memecahkan masalah umum?**
-   - Mengacu kepada [Aspose fórum](https://forum.aspose.com/c/cells/9) untuk dukungan komunitas dan kiat pemecahan masalah.
-4. **Bisakah Aspose.Cells digunakan dengan bahasa pemrograman lain?**
-   - Mendukung banyak platform, termasuk Java, C++, Python, dll., tetapi panduan ini berfokus pada .NET secara khusus.
-5. **Bagaimana jika saya tidak dapat menemukan sel rumus tertentu?**
-   - Pastikan string pencarian benar-benar cocok dan verifikasi bahwa lembar kerja berisi rumus yang Anda cari.
+
+**Használhatom az Aspose.Cells-t nagy adathalmazokhoz?**  
+Ya, dioptimalkan untuk kinerja. Pertimbangkan praktik manajemen memori dengan file yang sangat besar.
+
+**Apakah ada biaya untuk menggunakan Aspose.Cells?**  
+Lisensi uji coba gratis tersedia. Beli lisensi untuk penggunaan berkelanjutan.
+
+**Bagaimana cara memecahkan masalah umum?**  
+Mengacu kepada [Aspose fórum](https://forum.aspose.com/c/cells/9) untuk dukungan komunitas dan kiat pemecahan masalah.
+
+**Bisakah Aspose.Cells digunakan dengan bahasa pemrograman lain?**  
+Mendukung banyak platform, termasuk Java, C++, Python, dll., tetapi panduan ini berfokus pada .NET secara khusus.
+
+**Bagaimana jika saya tidak dapat menemukan sel rumus tertentu?**  
+Pastikan string pencarian benar-benar cocok dan verifikasi bahwa lembar kerja berisi rumus yang Anda cari.
 
 ## Erőforrás
 További kutatáshoz:

@@ -146,16 +146,21 @@ Bu kılavuzu izleyerek, .NET için Aspose.Cells kullanarak Excel sayfalarını e
 Sonraki adımlar arasında bu yeteneklerin daha büyük uygulamalara entegre edilmesi veya görüntü oluşturma süreçlerinin otomatikleştirilmesi yer alabilir.
 
 ## SSS Bölümü
-1. **Resimleri işlerken büyük Excel dosyalarını nasıl işlerim?**
-   - Bellek kullanımını etkili bir şekilde yönetmek için sayfaları tek tek işlemeyi düşünün.
-2. **Tüm bir sayfa yerine belirli hücreleri görüntüleyebilir miyim?**
-   - Evet, hücre aralıklarını kullanarak belirtebilirsiniz. `SheetRender` Daha hedefli çıktılar için seçenekler.
-3. **Aspose.Cells hangi görüntü formatlarını destekliyor?**
-   - PNG, JPEG ve BMP gibi formatlar yaygın olarak kullanılır; tam liste için belgelere bakın.
-4. **İşleme hatalarını nasıl giderebilirim?**
-   - Dosya yollarını kontrol edin, çalışma kitabının doğru şekilde yüklendiğinden emin olun ve işleme seçeneklerinizi doğrulayın.
-5. **Bu işlemi toplu modda otomatikleştirmek mümkün müdür?**
-   - Evet, mantığı yazarak ve .NET'in görev otomasyon yeteneklerini kullanarak.
+
+**Resimleri işlerken büyük Excel dosyalarını nasıl işlerim?**  
+Bellek kullanımını etkili bir şekilde yönetmek için sayfaları tek tek işlemeyi düşünün.
+
+**Tüm bir sayfa yerine belirli hücreleri görüntüleyebilir miyim?**  
+Evet, hücre aralıklarını kullanarak belirtebilirsiniz. `SheetRender` Daha hedefli çıktılar için seçenekler.
+
+**Aspose.Cells hangi görüntü formatlarını destekliyor?**  
+PNG, JPEG ve BMP gibi formatlar yaygın olarak kullanılır; tam liste için belgelere bakın.
+
+**İşleme hatalarını nasıl giderebilirim?**  
+Dosya yollarını kontrol edin, çalışma kitabının doğru şekilde yüklendiğinden emin olun ve işleme seçeneklerinizi doğrulayın.
+
+**Bu işlemi toplu modda otomatikleştirmek mümkün müdür?**  
+Evet, mantığı yazarak ve .NET'in görev otomasyon yeteneklerini kullanarak.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/)

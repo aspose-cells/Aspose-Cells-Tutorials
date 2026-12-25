@@ -126,16 +126,21 @@ Ebben az oktatóanyagban megtanultad, hogyan használhatod az Aspose.Cells for J
 Az Aspose.Cells további funkcióinak felfedezéséhez érdemes lehet kísérletezni a különböző funkciókkal és konfigurációkkal.
 
 ## GYIK szekció
-1. **Mi a maximális számméret, amit az Aspose.Cells képes kezelni?**
-   - Az Aspose.Cells alapértelmezés szerint nagyon nagy számokat kezel, amennyiben azok beleférnek a Java `BigDecimal` korlátok.
-2. **Hogyan biztosíthatom a kompatibilitást a különböző rendszerek között?**
-   - Mindig az Aspose.Cells legújabb verzióját használd, hogy kihasználhasd a platformfüggetlen funkciókat és frissítéseket.
-3. **Át tudok konvertálni összetett szerkezetű HTML-t?**
-   - Igen, az Aspose.Cells különféle HTML struktúrákat támogat, de győződjön meg róla, hogy a `HtmlLoadOptions` megfelelően vannak konfigurálva.
-4. **Mi van, ha memóriaproblémákba ütközöm nagy fájlok feldolgozása közben?**
-   - Módosítsd a Java heap méretbeállításait, vagy használj streamelési beállításokat az adatok kisebb egységekben történő feldolgozásához.
-5. **Az Excelen és a HTML-en kívül más fájlformátumok is támogatottak?**
-   - Igen, az Aspose.Cells számos fájlformátumot támogat, beleértve a CSV-t, PDF-et és egyebeket.
+
+**Mi a maximális számméret, amit az Aspose.Cells képes kezelni?**  
+Az Aspose.Cells alapértelmezés szerint nagyon nagy számokat kezel, amennyiben azok beleférnek a Java `BigDecimal` korlátok.
+
+**Hogyan biztosíthatom a kompatibilitást a különböző rendszerek között?**  
+Mindig az Aspose.Cells legújabb verzióját használd, hogy kihasználhasd a platformfüggetlen funkciókat és frissítéseket.
+
+**Át tudok konvertálni összetett szerkezetű HTML-t?**  
+Igen, az Aspose.Cells különféle HTML struktúrákat támogat, de győződjön meg róla, hogy a `HtmlLoadOptions` megfelelően vannak konfigurálva.
+
+**Mi van, ha memóriaproblémákba ütközöm nagy fájlok feldolgozása közben?**  
+Módosítsd a Java heap méretbeállításait, vagy használj streamelési beállításokat az adatok kisebb egységekben történő feldolgozásához.
+
+**Az Excelen és a HTML-en kívül más fájlformátumok is támogatottak?**  
+Igen, az Aspose.Cells számos fájlformátumot támogat, beleértve a CSV-t, PDF-et és egyebeket.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells Java referencia](https://reference.aspose.com/cells/java/)

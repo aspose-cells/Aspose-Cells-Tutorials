@@ -145,20 +145,20 @@ Bạn đã sẵn sàng kiểm soát hình ảnh trong tài liệu Excel của m�
 
 ## Phần Câu hỏi thường gặp (H2)
 
-1. **Aspose.Cells dành cho .NET là gì?**
-   - Đây là một thư viện mạnh mẽ để quản lý và thao tác các tệp Excel theo chương trình sử dụng C#.
-   
-2. **Làm thế nào để thay đổi thứ tự Z của nhiều hình dạng cùng một lúc?**
-   - Lặp lại bộ sưu tập hình dạng của bạn và áp dụng `ToFrontOrBack()` riêng cho từng người.
+**Aspose.Cells dành cho .NET là gì?**  
+Đây là một thư viện mạnh mẽ để quản lý và thao tác các tệp Excel theo chương trình sử dụng C#.
 
-3. **Tôi có thể sử dụng Aspose.Cells cho .NET với các ngôn ngữ lập trình khác không?**
-   - Có, nó hỗ trợ nhiều nền tảng khác nhau bao gồm Java, Python, v.v.
+**Làm thế nào để thay đổi thứ tự Z của nhiều hình dạng cùng một lúc?**  
+Lặp lại bộ sưu tập hình dạng của bạn và áp dụng `ToFrontOrBack()` riêng cho từng người.
 
-4. **Nếu những thay đổi của tôi không được phản ánh sau khi lưu tệp thì sao?**
-   - Kiểm tra lại xem bạn có đang truy cập và sửa đổi đúng hình dạng hay không.
+**Tôi có thể sử dụng Aspose.Cells cho .NET với các ngôn ngữ lập trình khác không?**  
+Có, nó hỗ trợ nhiều nền tảng khác nhau bao gồm Java, Python, v.v.
 
-5. **Làm thế nào để tôi có được giấy phép tạm thời để thử nghiệm mở rộng?**
-   - Thăm nom [Trang Giấy phép tạm thời của Aspose](https://purchase.aspose.com/temporary-license/) để yêu cầu một.
+**Nếu những thay đổi của tôi không được phản ánh sau khi lưu tệp thì sao?**  
+Kiểm tra lại xem bạn có đang truy cập và sửa đổi đúng hình dạng hay không.
+
+**Làm thế nào để tôi có được giấy phép tạm thời để thử nghiệm mở rộng?**  
+Thăm nom [Trang Giấy phép tạm thời của Aspose](https://purchase.aspose.com/temporary-license/) để yêu cầu một.
 
 ## Tài nguyên
 

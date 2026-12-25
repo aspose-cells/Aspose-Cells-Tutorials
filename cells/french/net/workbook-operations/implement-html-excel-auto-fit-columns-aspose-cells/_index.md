@@ -115,16 +115,22 @@ workbook.Save(outputDir + "AutoFittedColumns_out.xlsx");
 En intégrant Aspose.Cells pour .NET à vos projets, vous pouvez facilement améliorer les fonctionnalités de présentation d'Excel. Qu'il s'agisse d'intégrer du contenu HTML enrichi ou d'ajuster automatiquement la largeur des colonnes, ces fonctionnalités garantissent des feuilles de calcul à la fois fonctionnelles et attrayantes. 
 **Prochaines étapes :** Expérimentez d’autres fonctionnalités d’Aspose.Cells pour personnaliser davantage vos solutions Excel.
 ## Section FAQ
-1. **Quel est le principal avantage de l’utilisation d’Aspose.Cells pour .NET ?**
-   - Il permet une intégration transparente de contenu riche dans des fichiers Excel par programmation.
-2. **Puis-je utiliser des styles HTML dans toutes les versions d’Excel ?**
-   - Le `HtmlString` La fonctionnalité fonctionne avec Excel 2007 et versions ultérieures, où la mise en forme de texte enrichi est prise en charge.
-3. **Comment gérer de grands ensembles de données avec Aspose.Cells ?**
-   - Utilisez le traitement par lots et surveillez l’utilisation des ressources pour optimiser les performances.
-4. **Une licence est-elle requise pour utiliser Aspose.Cells en production ?**
-   - Oui, vous aurez besoin d’une licence valide pour une utilisation à long terme au-delà de la période d’essai gratuite.
-5. **Où puis-je trouver des ressources supplémentaires sur Aspose.Cells ?**
-   - Visite [Documentation Aspose](https://reference.aspose.com/cells/net/) et explorez le forum communautaire pour obtenir de l'aide.
+
+**Quel est le principal avantage de l’utilisation d’Aspose.Cells pour .NET ?**  
+Il permet une intégration transparente de contenu riche dans des fichiers Excel par programmation.
+
+**Puis-je utiliser des styles HTML dans toutes les versions d’Excel ?**  
+Le `HtmlString` La fonctionnalité fonctionne avec Excel 2007 et versions ultérieures, où la mise en forme de texte enrichi est prise en charge.
+
+**Comment gérer de grands ensembles de données avec Aspose.Cells ?**  
+Utilisez le traitement par lots et surveillez l’utilisation des ressources pour optimiser les performances.
+
+**Une licence est-elle requise pour utiliser Aspose.Cells en production ?**  
+Oui, vous aurez besoin d’une licence valide pour une utilisation à long terme au-delà de la période d’essai gratuite.
+
+**Où puis-je trouver des ressources supplémentaires sur Aspose.Cells ?**  
+Visite [Documentation Aspose](https://reference.aspose.com/cells/net/) et explorez le forum communautaire pour obtenir de l'aide.
+
 ## Ressources
 - **Documentation:** https://reference.aspose.com/cells/net/
 - **Télécharger:** https://releases.aspose.com/cells/net/

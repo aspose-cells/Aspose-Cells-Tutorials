@@ -167,20 +167,20 @@ public class UseCustomFactoryExample
 
 ## 常见问题解答部分
 
-1. **定制的目的是什么 `MemoryStream` 工厂？**
-   - 它提供定制的内存管理功能，允许在 .NET 应用程序中更有效地利用资源。
+**定制的目的是什么 `MemoryStream` 工厂？**  
+它提供定制的内存管理功能，允许在 .NET 应用程序中更有效地利用资源。
 
-2. **如何将 Aspose.Cells 与我现有的 .NET 项目集成？**
-   - 使用 NuGet 安装 Aspose.Cells 并按照前面所述设置您的许可证。
+**如何将 Aspose.Cells 与我现有的 .NET 项目集成？**  
+使用 NuGet 安装 Aspose.Cells 并按照前面所述设置您的许可证。
 
-3. **自定义工厂可以与 Aspose.Cells 以外的其他库一起使用吗？**
-   - 是的，但要确保兼容性并根据不同用例的需要调整实现。
+**自定义工厂可以与 Aspose.Cells 以外的其他库一起使用吗？**  
+是的，但要确保兼容性并根据不同用例的需要调整实现。
 
-4. **实施过程中常见的问题有哪些 `MemoryStream` 工厂？**
-   - 典型的挑战包括不当处置导致内存泄漏或流容量不匹配造成效率低下。
+**实施过程中常见的问题有哪些 `MemoryStream` 工厂？**  
+典型的挑战包括不当处置导致内存泄漏或流容量不匹配造成效率低下。
 
-5. **在哪里可以找到有关 Aspose.Cells 和 .NET 开发的更多资源？**
-   - 访问 [Aspose的官方文档](https://reference.aspose.com/cells/net/) 提供全面的指南和支持论坛。
+**在哪里可以找到有关 Aspose.Cells 和 .NET 开发的更多资源？**  
+访问 [Aspose的官方文档](https://reference.aspose.com/cells/net/) 提供全面的指南和支持论坛。
 
 ## 资源
 

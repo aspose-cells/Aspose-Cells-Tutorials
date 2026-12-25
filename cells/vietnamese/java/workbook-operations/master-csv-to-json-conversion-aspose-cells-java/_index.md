@@ -152,16 +152,21 @@ Bằng cách làm theo hướng dẫn này, bạn đã thành thạo việc chuy
 Đừng ngần ngại thử nghiệm và mở rộng nền tảng này để đáp ứng nhu cầu cụ thể của bạn!
 
 ## Phần Câu hỏi thường gặp
-1. **Lợi ích chính của việc sử dụng Aspose.Cells để chuyển đổi CSV sang JSON là gì?**
-   - Nó đơn giản hóa việc chuyển đổi dữ liệu với sự hỗ trợ mạnh mẽ cho nhiều tác vụ liên quan đến Excel, nâng cao năng suất và khả năng tương thích.
-2. **Tôi có thể chuyển đổi các tệp CSV lớn mà không gặp vấn đề về bộ nhớ không?**
-   - Có, bằng cách tối ưu hóa việc sử dụng bộ nhớ thông qua xử lý hàng loạt và các kỹ thuật quản lý tài nguyên hiệu quả.
-3. **Có thể tùy chỉnh định dạng đầu ra JSON không?**
-   - Hoàn toàn, sử dụng `ExportRangeToJsonOptions` cho phép cấu hình cấu trúc JSON theo ý muốn.
-4. **Tôi phải xử lý các tệp CSV có dấu phân cách khác nhau như thế nào?**
-   - Điều chỉnh `LoadOptions` để chỉ định các ký tự phân cách tùy chỉnh khi cần trong quá trình tải tệp.
-5. **Nếu môi trường Java của tôi không hỗ trợ một số phiên bản thư viện nhất định thì sao?**
-   - Đảm bảo khả năng tương thích bằng cách tham khảo tài liệu của Aspose và cân nhắc cập nhật JDK hoặc sử dụng các phiên bản thư viện tương thích.
+
+**Lợi ích chính của việc sử dụng Aspose.Cells để chuyển đổi CSV sang JSON là gì?**  
+Nó đơn giản hóa việc chuyển đổi dữ liệu với sự hỗ trợ mạnh mẽ cho nhiều tác vụ liên quan đến Excel, nâng cao năng suất và khả năng tương thích.
+
+**Tôi có thể chuyển đổi các tệp CSV lớn mà không gặp vấn đề về bộ nhớ không?**  
+Có, bằng cách tối ưu hóa việc sử dụng bộ nhớ thông qua xử lý hàng loạt và các kỹ thuật quản lý tài nguyên hiệu quả.
+
+**Có thể tùy chỉnh định dạng đầu ra JSON không?**  
+Hoàn toàn, sử dụng `ExportRangeToJsonOptions` cho phép cấu hình cấu trúc JSON theo ý muốn.
+
+**Tôi phải xử lý các tệp CSV có dấu phân cách khác nhau như thế nào?**  
+Điều chỉnh `LoadOptions` để chỉ định các ký tự phân cách tùy chỉnh khi cần trong quá trình tải tệp.
+
+**Nếu môi trường Java của tôi không hỗ trợ một số phiên bản thư viện nhất định thì sao?**  
+Đảm bảo khả năng tương thích bằng cách tham khảo tài liệu của Aspose và cân nhắc cập nhật JDK hoặc sử dụng các phiên bản thư viện tương thích.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/java/)

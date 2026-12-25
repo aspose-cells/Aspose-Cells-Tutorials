@@ -170,20 +170,20 @@ Consider exploring other features of Aspose.Cells to further enhance your Excel 
 
 ## FAQ Section
 
-1. **What is a non-sequenced range?**
-   - A non-sequenced range refers to multiple, separate cell groups within an Excel sheet that are logically grouped together but not adjacent.
-   
-2. **How do I handle errors with Aspose.Cells?**
-   - Check for exceptions during execution and ensure your references are correct.
+**What is a non-sequenced range?**  
+A non-sequenced range refers to multiple, separate cell groups within an Excel sheet that are logically grouped together but not adjacent.
 
-3. **Can I use non-sequenced ranges in formulas?**
-   - Yes, they can be used within Excel formulas for dynamic calculations.
+**How do I handle errors with Aspose.Cells?**  
+Check for exceptions during execution and ensure your references are correct.
 
-4. **What are the limitations of the free trial?**
-   - The free trial may impose restrictions on features or output file sizes.
+**Can I use non-sequenced ranges in formulas?**  
+Yes, they can be used within Excel formulas for dynamic calculations.
 
-5. **How do I extend the temporary license period?**
-   - Visit Aspose's licensing page to apply for an extended evaluation period if needed.
+**What are the limitations of the free trial?**  
+The free trial may impose restrictions on features or output file sizes.
+
+**How do I extend the temporary license period?**  
+Visit Aspose's licensing page to apply for an extended evaluation period if needed.
 
 ## Resources
 

@@ -126,16 +126,21 @@ public class Feature_SetTextOfChartLegend {
 **다음 단계**: 다음 프로젝트에서 이 솔루션을 구현해 보거나 Aspose.Cells에서 제공하는 더욱 고급 사용자 정의 옵션을 살펴보세요.
 
 ## FAQ 섹션
-1. **임시면허를 신청하려면 어떻게 해야 하나요?**
-   - 방문하세요 [Aspose 임시 면허](https://purchase.aspose.com/temporary-license/) 페이지로 이동하여 지침에 따라 코드에 적용하세요.
-2. **다른 버전의 Excel 파일에도 이 기능을 사용할 수 있나요?**
-   - 네, Aspose.Cells는 XLSX, XLS 등 다양한 Excel 형식을 지원합니다.
-3. **차트 인덱스가 올바르지 않으면 어떻게 해야 하나요?**
-   - 통합 문서를 다시 한 번 확인하여 인덱스를 통해 올바른 차트에 액세스하고 있는지 확인하세요.
-4. **대규모 데이터 세트의 성능을 최적화하려면 어떻게 해야 하나요?**
-   - Aspose.Cells의 스트리밍 옵션을 사용하여 필요한 데이터 부분만 로드하는 것을 고려해 보세요.
-5. **Aspose.Cells에 대한 추가 문서는 어디에서 찾을 수 있나요?**
-   - 방문하다 [Aspose 문서](https://reference.aspose.com/cells/java/) 포괄적인 가이드와 API 참조를 확인하세요.
+
+**임시면허를 신청하려면 어떻게 해야 하나요?**  
+방문하세요 [Aspose 임시 면허](https://purchase.aspose.com/temporary-license/) 페이지로 이동하여 지침에 따라 코드에 적용하세요.
+
+**다른 버전의 Excel 파일에도 이 기능을 사용할 수 있나요?**  
+네, Aspose.Cells는 XLSX, XLS 등 다양한 Excel 형식을 지원합니다.
+
+**차트 인덱스가 올바르지 않으면 어떻게 해야 하나요?**  
+통합 문서를 다시 한 번 확인하여 인덱스를 통해 올바른 차트에 액세스하고 있는지 확인하세요.
+
+**대규모 데이터 세트의 성능을 최적화하려면 어떻게 해야 하나요?**  
+Aspose.Cells의 스트리밍 옵션을 사용하여 필요한 데이터 부분만 로드하는 것을 고려해 보세요.
+
+**Aspose.Cells에 대한 추가 문서는 어디에서 찾을 수 있나요?**  
+방문하다 [Aspose 문서](https://reference.aspose.com/cells/java/) 포괄적인 가이드와 API 참조를 확인하세요.
 
 ## 자원
 - **선적 서류 비치**: 전체 기능을 살펴보세요 [Aspose Cells Java 참조](https://reference.aspose.com/cells/java/).

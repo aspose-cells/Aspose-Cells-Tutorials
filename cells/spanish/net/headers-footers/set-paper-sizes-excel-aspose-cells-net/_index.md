@@ -177,16 +177,21 @@ En este tutorial, aprendió a configurar y mostrar varios tamaños de papel en E
 **Llamada a la acción**¡Pruebe implementar esta solución en su próximo proyecto y experimente la integración perfecta de la personalización del tamaño del papel!
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.Cells?**
-   - Una biblioteca para administrar archivos de Excel mediante programación, que ofrece capacidades de manipulación avanzadas.
-2. **¿Puedo configurar tamaños de papel personalizados que no aparecen aquí?**
-   - Sí, mediante el uso `CustomPaperSize` en `PageSetup`.
-3. **¿Cómo puedo gestionar libros de trabajo grandes de manera eficiente?**
-   - Cargue únicamente las hojas de trabajo necesarias y utilice las funciones de administración de memoria de Aspose.
-4. **¿Cuáles son los beneficios de utilizar Aspose.Cells para .NET?**
-   - Simplifica las manipulaciones de archivos de Excel, admite múltiples formatos y garantiza un alto rendimiento.
-5. **¿Dónde puedo encontrar más documentación sobre Aspose.Cells?**
-   - Visita [Documentación de Aspose.Cells](https://reference.aspose.com/cells/net/) para guías completas y ejemplos.
+
+**¿Qué es Aspose.Cells?**  
+Una biblioteca para administrar archivos de Excel mediante programación, que ofrece capacidades de manipulación avanzadas.
+
+**¿Puedo configurar tamaños de papel personalizados que no aparecen aquí?**  
+Sí, mediante el uso `CustomPaperSize` en `PageSetup`.
+
+**¿Cómo puedo gestionar libros de trabajo grandes de manera eficiente?**  
+Cargue únicamente las hojas de trabajo necesarias y utilice las funciones de administración de memoria de Aspose.
+
+**¿Cuáles son los beneficios de utilizar Aspose.Cells para .NET?**  
+Simplifica las manipulaciones de archivos de Excel, admite múltiples formatos y garantiza un alto rendimiento.
+
+**¿Dónde puedo encontrar más documentación sobre Aspose.Cells?**  
+Visita [Documentación de Aspose.Cells](https://reference.aspose.com/cells/net/) para guías completas y ejemplos.
 
 ## Recursos
 - **Documentación**: [Referencia de Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

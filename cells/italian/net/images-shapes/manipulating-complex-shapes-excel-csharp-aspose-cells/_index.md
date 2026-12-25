@@ -142,16 +142,21 @@ Ora hai imparato ad accedere a forme non primitive utilizzando Aspose.Cells per 
 Pronti ad approfondire? Provate a implementare queste soluzioni nei vostri progetti oggi stesso!
 
 ## Sezione FAQ
-1. **Che cosa è una forma non primitiva in Excel?**
-   - Le forme non primitive sono grafiche complesse che vanno oltre le forme geometriche di base e consentono di realizzare disegni intricati.
-2. **Come posso gestire file Excel di grandi dimensioni con molte forme utilizzando Aspose.Cells?**
-   - Ottimizza elaborando le forme in batch e sfruttando le funzionalità di memorizzazione nella cache di Aspose.
-3. **È possibile modificare le forme non primitive dopo avervi avuto accesso tramite Aspose.Cells?**
-   - Sì, puoi modificare proprietà come dimensione e posizione una volta che vi si accede.
-4. **Cosa devo fare se la mia forma non viene riconosciuta come non primitiva?**
-   - Verificare il tipo di forma utilizzando `AutoShapeType` e assicurarsi che sia definito correttamente in Excel.
-5. **Ci sono delle limitazioni quando si accede alle forme con Aspose.Cells?**
-   - Sebbene completo, Aspose.Cells potrebbe offrire un supporto limitato per la grafica molto complessa o personalizzata creata al di fuori degli strumenti standard.
+
+**Che cosa è una forma non primitiva in Excel?**  
+Le forme non primitive sono grafiche complesse che vanno oltre le forme geometriche di base e consentono di realizzare disegni intricati.
+
+**Come posso gestire file Excel di grandi dimensioni con molte forme utilizzando Aspose.Cells?**  
+Ottimizza elaborando le forme in batch e sfruttando le funzionalità di memorizzazione nella cache di Aspose.
+
+**È possibile modificare le forme non primitive dopo avervi avuto accesso tramite Aspose.Cells?**  
+Sì, puoi modificare proprietà come dimensione e posizione una volta che vi si accede.
+
+**Cosa devo fare se la mia forma non viene riconosciuta come non primitiva?**  
+Verificare il tipo di forma utilizzando `AutoShapeType` e assicurarsi che sia definito correttamente in Excel.
+
+**Ci sono delle limitazioni quando si accede alle forme con Aspose.Cells?**  
+Sebbene completo, Aspose.Cells potrebbe offrire un supporto limitato per la grafica molto complessa o personalizzata creata al di fuori degli strumenti standard.
 
 ## Risorse
 - [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/net/)

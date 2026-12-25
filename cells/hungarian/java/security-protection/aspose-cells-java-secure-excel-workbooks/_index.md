@@ -140,13 +140,18 @@ Aspose.Cells Java-ban történő használata esetén:
 Ebben az oktatóanyagban megtanultad, hogyan teheted biztonságossá Excel-munkafüzeteidet az Aspose.Cells for Java segítségével. Jelszóvédelem és titkosítás alkalmazásával hatékonyan védheted a bizalmas információkat. További felfedezéshez érdemes lehet kipróbálnod az Aspose.Cells más funkcióit, vagy integrálnod nagyobb alkalmazásokba. Jó kódolást!
 
 ## GYIK szekció
-1. **Mi a célja jelszó beállításának egy Excel munkafüzetben?**
-   - A jelszó beállítása korlátozza a munkafüzethez való hozzáférést, biztosítva, hogy csak a jogosult felhasználók nyithassák meg és tekinthessék meg annak tartalmát.
-2. **Hogyan javítja a titkosítás a munkafüzet biztonságát?**
-   - A titkosítás olyan formátumba alakítja az adatokat, amely visszafejtési kulcsok nélkül olvashatatlan, így védi azokat a jogosulatlan hozzáféréstől, még akkor is, ha a fájlokat lehallgatják vagy ellopják.
-3. **Használhatom az Aspose.Cells for Java-t kereskedelmi projektekben?**
-   - Igen, az Aspose.Cells kereskedelmi célú felhasználása a megfelelő licenc megvásárlásával lehetséges. [Aspose](https://purchase.aspose.com/buy).
-4. **Mit tegyek, ha a munkafüzetem nem kerül mentésre a titkosítás után?**
-   - Győződjön meg arról, hogy minden elérési út helyesen van megadva, és hogy rendelkezik írási jogosultságokkal a kimeneti könyvtárhoz.
-5. **Kompatibilis az Aspose.Cells az Excel fájlok különböző verzióival?**
-   - Igen, az Aspose.Cells számos Excel fájlformátumot támogat, beleértve a régebbi verziókat is, mint például a `.xls` és az újabbak, mint például `.xlsx`.
+
+**Mi a célja jelszó beállításának egy Excel munkafüzetben?**  
+A jelszó beállítása korlátozza a munkafüzethez való hozzáférést, biztosítva, hogy csak a jogosult felhasználók nyithassák meg és tekinthessék meg annak tartalmát.
+
+**Hogyan javítja a titkosítás a munkafüzet biztonságát?**  
+A titkosítás olyan formátumba alakítja az adatokat, amely visszafejtési kulcsok nélkül olvashatatlan, így védi azokat a jogosulatlan hozzáféréstől, még akkor is, ha a fájlokat lehallgatják vagy ellopják.
+
+**Használhatom az Aspose.Cells for Java-t kereskedelmi projektekben?**  
+Igen, az Aspose.Cells kereskedelmi célú felhasználása a megfelelő licenc megvásárlásával lehetséges. [Aspose](https://purchase.aspose.com/buy).
+
+**Mit tegyek, ha a munkafüzetem nem kerül mentésre a titkosítás után?**  
+Győződjön meg arról, hogy minden elérési út helyesen van megadva, és hogy rendelkezik írási jogosultságokkal a kimeneti könyvtárhoz.
+
+**Kompatibilis az Aspose.Cells az Excel fájlok különböző verzióival?**  
+Igen, az Aspose.Cells számos Excel fájlformátumot támogat, beleértve a régebbi verziókat is, mint például a `.xls` és az újabbak, mint például `.xlsx`.

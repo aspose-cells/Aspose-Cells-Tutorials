@@ -125,16 +125,20 @@ Ebben az útmutatóban megtanultad, hogyan használhatod az Aspose.Cells for .NE
 
 ## GYIK szekció
 
-1. **Hogyan telepíthetem az Aspose.Cells for .NET-et?**
-   - A projekthez való hozzáadáshoz használd a .NET CLI-t vagy a NuGet csomagkezelőt.
-2. **Módosíthatom a meglévő munkalapokat is?**
-   - Igen, bármelyik munkalapot szerkesztheted az Aspose.Cells segítségével.
-3. **Vannak-e költségek az Aspose.Cells for .NET használatának?**
-   - Ingyenes próbaverzió érhető el; hosszú távú használatra érdemes licencet vásárolni.
-4. **Mi van, ha hibákba ütközöm a munkalapok hozzáadásakor?**
-   - Győződjön meg arról, hogy a fájlelérési utak helyesek, és rendelkezik a fájlok olvasásához/írásához szükséges engedélyekkel.
-5. **Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**
-   - Használja az Aspose.Cells által biztosított streamelési funkciókat, és kövesse a .NET memóriakezelési ajánlott gyakorlatait.
+**Hogyan telepíthetem az Aspose.Cells for .NET-et?**  
+A projekthez való hozzáadáshoz használd a .NET CLI-t vagy a NuGet csomagkezelőt.
+
+**Módosíthatom a meglévő munkalapokat is?**  
+Igen, bármelyik munkalapot szerkesztheted az Aspose.Cells segítségével.
+
+**Vannak-e költségek az Aspose.Cells for .NET használatának?**  
+Ingyenes próbaverzió érhető el; hosszú távú használatra érdemes licencet vásárolni.
+
+**Mi van, ha hibákba ütközöm a munkalapok hozzáadásakor?**  
+Győződjön meg arról, hogy a fájlelérési utak helyesek, és rendelkezik a fájlok olvasásához/írásához szükséges engedélyekkel.
+
+**Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**  
+Használja az Aspose.Cells által biztosított streamelési funkciókat, és kövesse a .NET memóriakezelési ajánlott gyakorlatait.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

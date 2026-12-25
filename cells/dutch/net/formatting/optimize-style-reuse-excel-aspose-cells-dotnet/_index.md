@@ -136,20 +136,20 @@ Klaar om je Excel-stijl naar een hoger niveau te tillen? Implementeer deze techn
 
 ## FAQ-sectie
 
-1. **Kan ik Aspose.Cells gebruiken zonder een licentie aan te schaffen?**  
-   Ja, u kunt beginnen met een gratis proefperiode of een tijdelijke licentie aanvragen voor evaluatiedoeleinden.
-   
-2. **Welke invloed heeft hergebruik van stijlen op de bestandsprestaties?**  
-   Door stijlen opnieuw te gebruiken, wordt redundantie verminderd en worden laadtijden verbeterd doordat het resourcegebruik wordt geminimaliseerd.
+**Kan ik Aspose.Cells gebruiken zonder een licentie aan te schaffen?**  
+Ja, u kunt beginnen met een gratis proefperiode of een tijdelijke licentie aanvragen voor evaluatiedoeleinden.
 
-3. **Wat zijn enkele veelvoorkomende problemen bij het toepassen van stijlen?**  
-   Zorg voor correcte celverwijzingen en controleer of de `Style` object correct is geconfigureerd vóór de toepassing.
+**Welke invloed heeft hergebruik van stijlen op de bestandsprestaties?**  
+Door stijlen opnieuw te gebruiken, wordt redundantie verminderd en worden laadtijden verbeterd doordat het resourcegebruik wordt geminimaliseerd.
 
-4. **Kan ik stijlen op meerdere werkbladen tegelijk toepassen?**  
-   Ja, u kunt door elk werkblad heen lopen en indien nodig stijlen toepassen om consistentie in alle documenten te creëren.
+**Wat zijn enkele veelvoorkomende problemen bij het toepassen van stijlen?**  
+Zorg voor correcte celverwijzingen en controleer of de `Style` object correct is geconfigureerd vóór de toepassing.
 
-5. **Is het mogelijk om toegepaste stijlen terug te draaien?**  
-   U kunt stijlen verwijderen of overschrijven door nieuwe configuraties op de gewenste cellen toe te passen.
+**Kan ik stijlen op meerdere werkbladen tegelijk toepassen?**  
+Ja, u kunt door elk werkblad heen lopen en indien nodig stijlen toepassen om consistentie in alle documenten te creëren.
+
+**Is het mogelijk om toegepaste stijlen terug te draaien?**  
+U kunt stijlen verwijderen of overschrijven door nieuwe configuraties op de gewenste cellen toe te passen.
 
 ## Bronnen
 

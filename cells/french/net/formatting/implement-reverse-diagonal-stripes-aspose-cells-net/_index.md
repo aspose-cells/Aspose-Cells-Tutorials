@@ -138,16 +138,20 @@ En suivant ce guide, vous avez appris à utiliser Aspose.Cells pour appliquer de
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Cells pour .NET ?**
-   - Il s'agit d'une puissante API de manipulation de feuilles de calcul qui permet aux développeurs de créer, modifier, convertir et restituer des fichiers Excel sans avoir besoin d'installer Microsoft Office.
-2. **Puis-je utiliser Aspose.Cells dans des projets commerciaux ?**
-   - Oui, vous pouvez l'utiliser à des fins commerciales après avoir obtenu la licence appropriée.
-3. **Comment appliquer plusieurs conditions dans une même plage ?**
-   - Ajouter plusieurs `FormatCondition` s'oppose au même `FormatConditionCollection`.
-4. **Existe-t-il une limite au nombre de formats conditionnels que je peux ajouter ?**
-   - La limite est principalement limitée par la mémoire et les capacités de performance de votre système.
-5. **Où puis-je trouver plus d’exemples de fonctionnalités d’Aspose.Cells ?**
-   - Vérifier [Documentation d'Aspose](https://reference.aspose.com/cells/net/) pour des guides et des exemples complets.
+**Qu'est-ce qu'Aspose.Cells pour .NET ?**  
+Il s'agit d'une puissante API de manipulation de feuilles de calcul qui permet aux développeurs de créer, modifier, convertir et restituer des fichiers Excel sans avoir besoin d'installer Microsoft Office.
+
+**Puis-je utiliser Aspose.Cells dans des projets commerciaux ?**  
+Oui, vous pouvez l'utiliser à des fins commerciales après avoir obtenu la licence appropriée.
+
+**Comment appliquer plusieurs conditions dans une même plage ?**  
+Ajouter plusieurs `FormatCondition` s'oppose au même `FormatConditionCollection`.
+
+**Existe-t-il une limite au nombre de formats conditionnels que je peux ajouter ?**  
+La limite est principalement limitée par la mémoire et les capacités de performance de votre système.
+
+**Où puis-je trouver plus d’exemples de fonctionnalités d’Aspose.Cells ?**  
+Vérifier [Documentation d'Aspose](https://reference.aspose.com/cells/net/) pour des guides et des exemples complets.
 
 ## Ressources
 

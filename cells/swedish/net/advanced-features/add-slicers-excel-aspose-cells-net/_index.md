@@ -116,16 +116,22 @@ Att integrera Aspose.Cells med andra system kan automatisera rapportgenerering o
 Genom att följa den här guiden har du lärt dig hur du laddar en Excel-fil, kommer åt specifika element i den och lägger till utsnitt programmatiskt med hjälp av Aspose.Cells för .NET. Nu när du har dessa kunskaper kan du överväga att utforska ytterligare funktioner i Aspose.Cells för att förbättra dina datahanteringsmöjligheter.
 **Nästa steg:** Försök att integrera dessa tekniker i ett större projekt eller utforska ytterligare Aspose.Cells-funktioner som diagram och pivottabeller.
 ## FAQ-sektion
-1. **Hur hanterar jag stora Excel-filer med utsnitt?**
-   - Använd minneseffektiva metoder som tillhandahålls av Aspose.Cells, till exempel streaming-API:er.
-2. **Kan jag lägga till flera utsnitt i samma tabell?**
-   - Ja, skapa ytterligare utsnitt genom att anropa `worksheet.Slicers.Add()` med olika parametrar.
-3. **Vad händer om min utsnittsfunktion inte visas i Excel?**
-   - Se till att sökvägen till utdatakatalogen är korrekt och att arbetsboken sparas utan problem.
-4. **Kan jag anpassa utsnittets utseende programmatiskt?**
-   - Ja, Aspose.Cells tillåter anpassning av utsnittsstilar via ytterligare egenskaper.
-5. **Finns det stöd för andra filformat med Aspose.Cells?**
-   - Ja, Aspose.Cells stöder olika filformat, inklusive XLSX, CSV och mer.
+
+**Hur hanterar jag stora Excel-filer med utsnitt?**  
+Använd minneseffektiva metoder som tillhandahålls av Aspose.Cells, till exempel streaming-API:er.
+
+**Kan jag lägga till flera utsnitt i samma tabell?**  
+Ja, skapa ytterligare utsnitt genom att anropa `worksheet.Slicers.Add()` med olika parametrar.
+
+**Vad händer om min utsnittsfunktion inte visas i Excel?**  
+Se till att sökvägen till utdatakatalogen är korrekt och att arbetsboken sparas utan problem.
+
+**Kan jag anpassa utsnittets utseende programmatiskt?**  
+Ja, Aspose.Cells tillåter anpassning av utsnittsstilar via ytterligare egenskaper.
+
+**Finns det stöd för andra filformat med Aspose.Cells?**  
+Ja, Aspose.Cells stöder olika filformat, inklusive XLSX, CSV och mer.
+
 ## Resurser
 - [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/)
 - [Ladda ner Aspose.Cells för .NET](https://releases.aspose.com/cells/net/)

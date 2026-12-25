@@ -166,20 +166,20 @@ Essayez d’implémenter la solution dans un projet de test pour voir comment el
 
 ## Section FAQ
 
-1. **Qu'est-ce que l'ODS ?**
-   - ODS (OpenDocument Spreadsheet) est un format de fichier XML ouvert utilisé par les applications de tableur, en particulier celles basées sur LibreOffice et OpenOffice.
+**Qu'est-ce que l'ODS ?**  
+ODS (OpenDocument Spreadsheet) est un format de fichier XML ouvert utilisé par les applications de tableur, en particulier celles basées sur LibreOffice et OpenOffice.
 
-2. **Comment installer Aspose.Cells pour .NET ?**
-   - Utilisez le gestionnaire de packages NuGet ou l’interface de ligne de commande .NET comme indiqué dans ce didacticiel.
+**Comment installer Aspose.Cells pour .NET ?**  
+Utilisez le gestionnaire de packages NuGet ou l’interface de ligne de commande .NET comme indiqué dans ce didacticiel.
 
-3. **Que sont les spécifications ODF ?**
-   - ODF (OpenDocument Format) est une norme pour les fichiers de documents, notamment les feuilles de calcul, les documents texte et les présentations.
+**Que sont les spécifications ODF ?**  
+ODF (OpenDocument Format) est une norme pour les fichiers de documents, notamment les feuilles de calcul, les documents texte et les présentations.
 
-4. **Puis-je utiliser Aspose.Cells avec d’autres formats de feuille de calcul ?**
-   - Oui, Aspose.Cells prend en charge plusieurs formats tels que XLSX, CSV, PDF, etc.
+**Puis-je utiliser Aspose.Cells avec d’autres formats de feuille de calcul ?**  
+Oui, Aspose.Cells prend en charge plusieurs formats tels que XLSX, CSV, PDF, etc.
 
-5. **Que faire si mon fichier ODS ne s'enregistre pas correctement ?**
-   - Assurez-vous que vos chemins de répertoire sont corrects et que vous disposez des autorisations d'écriture nécessaires. Vérifiez la présence d'exceptions dans votre code.
+**Que faire si mon fichier ODS ne s'enregistre pas correctement ?**  
+Assurez-vous que vos chemins de répertoire sont corrects et que vous disposez des autorisations d'écriture nécessaires. Vérifiez la présence d'exceptions dans votre code.
 
 ## Ressources
 

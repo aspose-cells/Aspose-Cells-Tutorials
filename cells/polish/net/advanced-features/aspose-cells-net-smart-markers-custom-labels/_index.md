@@ -156,20 +156,20 @@ Aby dalej zgłębiać funkcje pakietu Aspose.Cells, rozważ zapoznanie się z je
 
 ## Sekcja FAQ
 
-1. **Czym są inteligentne znaczniki?**
-   - Inteligentne znaczniki w Aspose.Cells dla .NET działają jak symbole zastępcze w szablonach programu Excel, które można automatycznie zastępować rzeczywistymi danymi w trakcie przetwarzania.
+**Czym są inteligentne znaczniki?**  
+Inteligentne znaczniki w Aspose.Cells dla .NET działają jak symbole zastępcze w szablonach programu Excel, które można automatycznie zastępować rzeczywistymi danymi w trakcie przetwarzania.
 
-2. **Jak efektywnie obsługiwać duże zbiory danych?**
-   - Podziel zbiór danych na mniejsze fragmenty i przetwarzaj je stopniowo, aby zapobiec przepełnieniu pamięci.
+**Jak efektywnie obsługiwać duże zbiory danych?**  
+Podziel zbiór danych na mniejsze fragmenty i przetwarzaj je stopniowo, aby zapobiec przepełnieniu pamięci.
 
-3. **Czy mogę zintegrować Aspose.Cells z innymi aplikacjami?**
-   - Tak, Aspose.Cells dla .NET można zintegrować z różnymi systemami, np. CRM i ERP, aby zautomatyzować przepływ danych.
+**Czy mogę zintegrować Aspose.Cells z innymi aplikacjami?**  
+Tak, Aspose.Cells dla .NET można zintegrować z różnymi systemami, np. CRM i ERP, aby zautomatyzować przepływ danych.
 
-4. **Czy istnieje darmowa wersja Aspose.Cells?**
-   - Dostępna jest wersja próbna umożliwiająca przetestowanie funkcji, jednak ma ona pewne ograniczenia w porównaniu do wersji z pełną licencją.
+**Czy istnieje darmowa wersja Aspose.Cells?**  
+Dostępna jest wersja próbna umożliwiająca przetestowanie funkcji, jednak ma ona pewne ograniczenia w porównaniu do wersji z pełną licencją.
 
-5. **Co powinienem zrobić, jeśli znaczniki inteligentne nie przetwarzają danych prawidłowo?**
-   - Sprawdź dokładnie składnię symboli zastępczych w szablonie i upewnij się, że dokładnie odpowiada strukturze źródła danych.
+**Co powinienem zrobić, jeśli znaczniki inteligentne nie przetwarzają danych prawidłowo?**  
+Sprawdź dokładnie składnię symboli zastępczych w szablonie i upewnij się, że dokładnie odpowiada strukturze źródła danych.
 
 ## Zasoby
 

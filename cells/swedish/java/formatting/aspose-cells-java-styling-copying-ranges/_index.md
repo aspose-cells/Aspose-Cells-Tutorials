@@ -149,20 +149,20 @@ Du har lärt dig hur du skapar och formaterar områden, kopierar data och sparar
 
 ## FAQ-sektion
 
-1. **Hur får jag en tillfällig licens för Aspose.Cells?**
-   - Besök [Sida för tillfällig licens](https://purchase.aspose.com/temporary-license/) att ansöka.
+**Hur får jag en tillfällig licens för Aspose.Cells?**  
+Besök [Sida för tillfällig licens](https://purchase.aspose.com/temporary-license/) att ansöka.
 
-2. **Kan jag använda Aspose.Cells med andra programmeringsspråk?**
-   - Ja, det är tillgängligt för .NET och C++. Kontrollera deras dokumentation.
+**Kan jag använda Aspose.Cells med andra programmeringsspråk?**  
+Ja, det är tillgängligt för .NET och C++. Kontrollera deras dokumentation.
 
-3. **Vad händer om mina stilar inte tillämpas korrekt?**
-   - Säkerställa `StyleFlag` inställningarna matchar dina stylingalternativ.
+**Vad händer om mina stilar inte tillämpas korrekt?**  
+Säkerställa `StyleFlag` inställningarna matchar dina stylingalternativ.
 
-4. **Är det möjligt att kopiera intervall med formatering i Java?**
-   - Ja, den `copyData()` Metoden kopierar både data och formatering som standard.
+**Är det möjligt att kopiera intervall med formatering i Java?**  
+Ja, den `copyData()` Metoden kopierar både data och formatering som standard.
 
-5. **Hur felsöker jag prestandaproblem?**
-   - Granska minneshanteringsmetoder och överväg strömmande API:er för stora filer.
+**Hur felsöker jag prestandaproblem?**  
+Granska minneshanteringsmetoder och överväg strömmande API:er för stora filer.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/cells/java/)

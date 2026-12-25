@@ -127,16 +127,21 @@ workbook.Save(Path.Combine(outputDirectory, "book1.out.xls"), SaveFormat.Excel97
 **后续步骤**：尝试图表创建或数据透视表等附加功能，以进一步增强您的 Excel 自动化解决方案。
 
 ## 常见问题解答部分
-1. **如何使用 Aspose.Cells 处理大型数据集？**
-   - 使用流式 API，并通过尽可能分块加载数据来优化内存使用情况。
-2. **我可以广泛地自定义单元格格式吗？**
-   - 是的，Aspose.Cells 提供了一套全面的样式选项来定制您的 Excel 表。
-3. **Aspose.Cells 是否需要安装 Microsoft Office？**
-   - 不，Aspose.Cells 是独立的，不需要在机器上安装 Microsoft Office。
-4. **我如何提供反馈或报告错误？**
-   - 访问 [Aspose 支持论坛](https://forum.aspose.com/c/cells/9) 寻求帮助和功能请求。
-5. **保存 Excel 文件时有哪些常见的陷阱？**
-   - 确保文件路径有效，并处理保存操作期间与磁盘空间或权限相关的异常。
+
+**如何使用 Aspose.Cells 处理大型数据集？**  
+使用流式 API，并通过尽可能分块加载数据来优化内存使用情况。
+
+**我可以广泛地自定义单元格格式吗？**  
+是的，Aspose.Cells 提供了一套全面的样式选项来定制您的 Excel 表。
+
+**Aspose.Cells 是否需要安装 Microsoft Office？**  
+不，Aspose.Cells 是独立的，不需要在机器上安装 Microsoft Office。
+
+**我如何提供反馈或报告错误？**  
+访问 [Aspose 支持论坛](https://forum.aspose.com/c/cells/9) 寻求帮助和功能请求。
+
+**保存 Excel 文件时有哪些常见的陷阱？**  
+确保文件路径有效，并处理保存操作期间与磁盘空间或权限相关的异常。
 
 ## 资源
 - **文档**： [Aspose.Cells .NET文档](https://reference.aspose.com/cells/net/)

@@ -121,16 +121,21 @@ Performansı optimize etmek için:
 Artık eklentilerden UDF'leri kaydetmek ve çağırmak için Aspose.Cells'i kullanarak Excel'in yeteneklerini genişletmek için donanımlısınız. Daha fazla geliştirme için Aspose.Cells ile koşullu biçimlendirme veya veri içe/dışa aktarma gibi daha gelişmiş özellikleri keşfedin.
 
 ## SSS Bölümü
-1. **UDF'deki hataları nasıl düzeltebilirim?**
-   - İstisnaları zarif bir şekilde yönetmek için hata işlemeyi fonksiyonun kendisinde uygulayın.
-2. **Bu UDF'leri farklı Excel sürümlerinde kullanabilir miyim?**
-   - Evet, hedef Excel sürümünüzle uyumlu oldukları sürece.
-3. **Aspose.Cells'de UDF'leri hata ayıklamanın en iyi yolu nedir?**
-   - Test sırasında ara sonuçlar için çalışma kitabınızdaki günlükleri veya çıktı hücrelerini kullanın.
-4. **Birden fazla eklentiyi aynı anda kaydedebilir miyim?**
-   - Evet, ara `RegisterAddInFunction` farklı yollar ve isimlerle birçok kez.
-5. **UDF'lerimin güvenli olduğundan nasıl emin olabilirim?**
-   - İşlevlerinizde güvenlik açıklarını önlemek için kodlama güvenliğine ilişkin en iyi uygulamaları izleyin.
+
+**UDF'deki hataları nasıl düzeltebilirim?**  
+İstisnaları zarif bir şekilde yönetmek için hata işlemeyi fonksiyonun kendisinde uygulayın.
+
+**Bu UDF'leri farklı Excel sürümlerinde kullanabilir miyim?**  
+Evet, hedef Excel sürümünüzle uyumlu oldukları sürece.
+
+**Aspose.Cells'de UDF'leri hata ayıklamanın en iyi yolu nedir?**  
+Test sırasında ara sonuçlar için çalışma kitabınızdaki günlükleri veya çıktı hücrelerini kullanın.
+
+**Birden fazla eklentiyi aynı anda kaydedebilir miyim?**  
+Evet, ara `RegisterAddInFunction` farklı yollar ve isimlerle birçok kez.
+
+**UDF'lerimin güvenli olduğundan nasıl emin olabilirim?**  
+İşlevlerinizde güvenlik açıklarını önlemek için kodlama güvenliğine ilişkin en iyi uygulamaları izleyin.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/)

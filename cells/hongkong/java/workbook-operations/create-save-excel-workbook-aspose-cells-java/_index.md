@@ -110,16 +110,22 @@ Aspose.Cells for Java 功能多樣，可應用於各領域：
 現在，您已經對使用 Java 中的 Aspose.Cells 建立和儲存 Excel 工作簿有了基本的了解。為了進一步提高您的技能，請探索庫中提供的附加功能，例如公式計算、圖表建立和樣式選項。
 下一步可能涉及將這些功能整合到更大的專案中或探索其他庫以獲得全面的資料管理解決方案。
 ## 常見問題部分
-1. **什麼是 Aspose.Cells for Java？**
-   - 它是一個支援在 Java 應用程式中操作 Excel 檔案的程式庫。
-2. **如何使用 Gradle 安裝 Aspose.Cells？**
-   - 添加 `aspose-cells` 依賴你的 `build。gradle`.
-3. **我可以使用 Aspose.Cells 建立圖表嗎？**
-   - 是的，它支援圖表創建和自訂。
-4. **Aspose.Cells 有免費版本嗎？**
-   - 試用許可證可用於無限制測試全部功能。
-5. **如何處理儲存工作簿時出現的錯誤？**
-   - 確保您的輸出目錄路徑正確並且您具有寫入權限。
+
+**什麼是 Aspose.Cells for Java？**  
+它是一個支援在 Java 應用程式中操作 Excel 檔案的程式庫。
+
+**如何使用 Gradle 安裝 Aspose.Cells？**  
+添加 `aspose-cells` 依賴你的 `build。gradle`.
+
+**我可以使用 Aspose.Cells 建立圖表嗎？**  
+是的，它支援圖表創建和自訂。
+
+**Aspose.Cells 有免費版本嗎？**  
+試用許可證可用於無限制測試全部功能。
+
+**如何處理儲存工作簿時出現的錯誤？**  
+確保您的輸出目錄路徑正確並且您具有寫入權限。
+
 ## 資源
 - [文件](https://reference.aspose.com/cells/java/)
 - [下載](https://releases.aspose.com/cells/java/)

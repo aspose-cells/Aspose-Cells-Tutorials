@@ -222,20 +222,20 @@ You've now mastered the basics of setting up and manipulating pivot tables in Ja
 
 ## FAQ Section
 
-1. **What is Aspose.Cells?**
-   - A library that allows developers to create, modify, and convert Excel files in Java.
-   
-2. **How do I get started with Aspose.Cells for Java?**
-   - Install the library via Maven or Gradle as shown above, and obtain a license from the Aspose website.
+**What is Aspose.Cells?**  
+A library that allows developers to create, modify, and convert Excel files in Java.
 
-3. **Can I use Aspose.Cells without a license?**
-   - Yes, but there will be limitations on functionality and an evaluation watermark in your documents.
-   
-4. **How do I refresh pivot table data?**
-   - Use `pvtTable.refreshData()` followed by `pvtTable.calculateData()` to update the data.
+**How do I get started with Aspose.Cells for Java?**  
+Install the library via Maven or Gradle as shown above, and obtain a license from the Aspose website.
 
-5. **What are some common issues with Aspose.Cells?**
-   - Performance might degrade with large files; ensure efficient memory management and optimize your workbook's structure.
+**Can I use Aspose.Cells without a license?**  
+Yes, but there will be limitations on functionality and an evaluation watermark in your documents.
+
+**How do I refresh pivot table data?**  
+Use `pvtTable.refreshData()` followed by `pvtTable.calculateData()` to update the data.
+
+**What are some common issues with Aspose.Cells?**  
+Performance might degrade with large files; ensure efficient memory management and optimize your workbook's structure.
 
 ## Resources
 

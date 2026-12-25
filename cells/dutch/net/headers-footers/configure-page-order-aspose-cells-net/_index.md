@@ -139,16 +139,20 @@ Probeer de oplossing in uw volgende project uit en ontdek nieuwe mogelijkheden v
 
 ## FAQ-sectie
 
-1. **Hoe installeer ik Aspose.Cells voor .NET?**
-   - Installeer via NuGet met behulp van de meegeleverde opdrachten.
-2. **Kan ik afdrukinstellingen aanpassen naast de paginavolgorde?**
-   - Ja, Aspose.Cells biedt uitgebreide aanpassingsopties, waaronder marges, oriëntatie en schaal.
-3. **Wat zijn enkele veelvoorkomende problemen bij het instellen van paginavolgordes?**
-   - Zorg ervoor dat de bestandspaden correct zijn en dat de bibliotheek correct is geïnstalleerd om fouten te voorkomen.
-4. **Heeft het gebruik van Aspose.Cells invloed op de prestaties van grote bestanden?**
-   - Een goed beheer van bronnen kan de potentiële impact op de prestaties minimaliseren.
-5. **Waar kan ik meer informatie vinden over de functies van Aspose.Cells?**
-   - Bezoek de [Aspose-documentatie](https://reference.aspose.com/cells/net/) voor gedetailleerde handleidingen en API-referenties.
+**Hoe installeer ik Aspose.Cells voor .NET?**  
+Installeer via NuGet met behulp van de meegeleverde opdrachten.
+
+**Kan ik afdrukinstellingen aanpassen naast de paginavolgorde?**  
+Ja, Aspose.Cells biedt uitgebreide aanpassingsopties, waaronder marges, oriëntatie en schaal.
+
+**Wat zijn enkele veelvoorkomende problemen bij het instellen van paginavolgordes?**  
+Zorg ervoor dat de bestandspaden correct zijn en dat de bibliotheek correct is geïnstalleerd om fouten te voorkomen.
+
+**Heeft het gebruik van Aspose.Cells invloed op de prestaties van grote bestanden?**  
+Een goed beheer van bronnen kan de potentiële impact op de prestaties minimaliseren.
+
+**Waar kan ik meer informatie vinden over de functies van Aspose.Cells?**  
+Bezoek de [Aspose-documentatie](https://reference.aspose.com/cells/net/) voor gedetailleerde handleidingen en API-referenties.
 
 ## Bronnen
 - **Documentatie**: [Verken Aspose.Cells .NET-documentatie](https://reference.aspose.com/cells/net/)

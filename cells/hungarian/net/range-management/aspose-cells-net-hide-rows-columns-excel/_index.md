@@ -147,16 +147,20 @@ Készen áll a következő lépésre? Alkalmazza ezeket a megoldásokat projektj
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells .NET-hez?**
-   - Egy olyan függvénykönyvtár, amely lehetővé teszi a fejlesztők számára Excel-táblázatok programozott létrehozását, kezelését és megjelenítését.
-2. **Használhatom az Aspose.Cells-t más programozási nyelvekkel?**
-   - Igen, támogatja a Java, C++, Python és egyebeket.
-3. **Hogyan szerezhetek licencet az Aspose.Cells-hez?**
-   - Látogassa meg a [Aspose vásárlási oldal](https://purchase.aspose.com/buy) teljes jogosítvány vásárlása vagy ideiglenes igénylése.
-4. **Milyen gyakori problémák merülnek fel a sorok/oszlopok elrejtésekor?**
-   - A futásidejű hibák elkerülése érdekében ügyeljen a helyes indexhasználatra és fájlelérési út beállításokra.
-5. **Az Aspose.Cells hatékonyan tudja kezelni a nagy Excel fájlokat?**
-   - Igen, teljesítményre optimalizált, olyan funkciókkal, mint a folyamatos olvasás/írás.
+**Mi az Aspose.Cells .NET-hez?**  
+Egy olyan függvénykönyvtár, amely lehetővé teszi a fejlesztők számára Excel-táblázatok programozott létrehozását, kezelését és megjelenítését.
+
+**Használhatom az Aspose.Cells-t más programozási nyelvekkel?**  
+Igen, támogatja a Java, C++, Python és egyebeket.
+
+**Hogyan szerezhetek licencet az Aspose.Cells-hez?**  
+Látogassa meg a [Aspose vásárlási oldal](https://purchase.aspose.com/buy) teljes jogosítvány vásárlása vagy ideiglenes igénylése.
+
+**Milyen gyakori problémák merülnek fel a sorok/oszlopok elrejtésekor?**  
+A futásidejű hibák elkerülése érdekében ügyeljen a helyes indexhasználatra és fájlelérési út beállításokra.
+
+**Az Aspose.Cells hatékonyan tudja kezelni a nagy Excel fájlokat?**  
+Igen, teljesítményre optimalizált, olyan funkciókkal, mint a folyamatos olvasás/írás.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/net/)

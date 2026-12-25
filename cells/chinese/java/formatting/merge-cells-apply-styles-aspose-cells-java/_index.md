@@ -167,16 +167,21 @@ wbk.save(outDir + "mergingcells_out.ods");
 **准备好尝试实施这些技术了吗？** 前往 [Aspose 文档](https://reference.aspose.com/cells/java/) 进一步阅读并从他们的图书馆下载 [官方网站](https://releases。aspose.com/cells/java/).
 
 ## 常见问题解答部分
-1. **Aspose.Cells for Java 用于什么？**
-   - 它是一个用于在 Java 应用程序中创建、修改和转换 Excel 文件的强大库。
-2. **我可以在不购买许可证的情况下使用 Aspose.Cells 吗？**
-   - 是的，您可以使用免费试用版或临时许可证来使用其有限的功能。
-3. **如何一次性将样式应用于多个单元格？**
-   - 使用循环或范围对象可以有效地将样式应用于单元格范围。
-4. **除了 Excel 之外，还支持其他文件格式吗？**
-   - Aspose.Cells 支持各种格式，如 CSV、ODS 等。
-5. **在 Excel 文件中合并单元格有什么好处？**
-   - 合并通过将信息整合到单个单元格中来提高可读性，非常适合标题或组合数据字段。
+
+**Aspose.Cells for Java 用于什么？**  
+它是一个用于在 Java 应用程序中创建、修改和转换 Excel 文件的强大库。
+
+**我可以在不购买许可证的情况下使用 Aspose.Cells 吗？**  
+是的，您可以使用免费试用版或临时许可证来使用其有限的功能。
+
+**如何一次性将样式应用于多个单元格？**  
+使用循环或范围对象可以有效地将样式应用于单元格范围。
+
+**除了 Excel 之外，还支持其他文件格式吗？**  
+Aspose.Cells 支持各种格式，如 CSV、ODS 等。
+
+**在 Excel 文件中合并单元格有什么好处？**  
+合并通过将信息整合到单个单元格中来提高可读性，非常适合标题或组合数据字段。
 
 ## 资源
 - [文档](https://reference.aspose.com/cells/java/)

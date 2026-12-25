@@ -172,20 +172,20 @@ Para continuar explorando, considere integrar o Aspose.Cells a outros sistemas o
 
 ## Seção de perguntas frequentes
 
-1. **Como lidar com pastas de trabalho grandes com o Aspose.Cells?**
-   - Use APIs de streaming para processar dados em blocos, reduzindo o uso de memória.
+**Como lidar com pastas de trabalho grandes com o Aspose.Cells?**  
+Use APIs de streaming para processar dados em blocos, reduzindo o uso de memória.
 
-2. **Posso formatar células sem afetar o desempenho?**
-   - Sim, atualizações em lote podem minimizar o impacto no desempenho ao estilizar várias células.
+**Posso formatar células sem afetar o desempenho?**  
+Sim, atualizações em lote podem minimizar o impacto no desempenho ao estilizar várias células.
 
-3. **O que devo fazer se minha pasta de trabalho não for salva corretamente?**
-   - Certifique-se de ter permissões de gravação para seu diretório de destino e verifique se há alguma exceção gerada durante o salvamento.
+**O que devo fazer se minha pasta de trabalho não for salva corretamente?**  
+Certifique-se de ter permissões de gravação para seu diretório de destino e verifique se há alguma exceção gerada durante o salvamento.
 
-4. **É possível usar o Aspose.Cells sem uma licença completa?**
-   - Sim, a biblioteca pode ser usada com uma licença temporária ou de teste para fins de teste.
+**É possível usar o Aspose.Cells sem uma licença completa?**  
+Sim, a biblioteca pode ser usada com uma licença temporária ou de teste para fins de teste.
 
-5. **Como integro o Aspose.Cells com frameworks Java como o Spring Boot?**
-   - Use ferramentas de gerenciamento de dependências como Maven ou Gradle para incluir Aspose.Cells no seu projeto e gerenciar dependências de forma eficaz.
+**Como integro o Aspose.Cells com frameworks Java como o Spring Boot?**  
+Use ferramentas de gerenciamento de dependências como Maven ou Gradle para incluir Aspose.Cells no seu projeto e gerenciar dependências de forma eficaz.
 
 ## Recursos
 - [Documentação do Aspose.Cells](https://reference.aspose.com/cells/java/)

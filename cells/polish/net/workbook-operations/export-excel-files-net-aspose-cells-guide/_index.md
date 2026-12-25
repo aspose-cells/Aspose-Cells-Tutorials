@@ -133,20 +133,21 @@ Rozważ zapoznanie się z dodatkowymi funkcjami Aspose.Cells, takimi jak importo
 **Wezwanie do działania:** Wypróbuj to rozwiązanie w swoim kolejnym projekcie, aby osobiście przekonać się o jego zaletach!
 
 ## Sekcja FAQ (H2)
-1. **Jak obsługiwać duże pliki Excela za pomocą Aspose.Cells?**
-   - Korzystaj z funkcji przesyłania strumieniowego i optymalizuj ustawienia pamięci, aby uzyskać lepszą wydajność.
 
-2. **Czy mogę eksportować dane z bazy danych bezpośrednio do pliku Excela przy użyciu Aspose.Cells?**
-   - Tak, zintegruj zapytania do bazy danych z procesem tworzenia skoroszytu.
+**Jak obsługiwać duże pliki Excela za pomocą Aspose.Cells?**  
+Korzystaj z funkcji przesyłania strumieniowego i optymalizuj ustawienia pamięci, aby uzyskać lepszą wydajność.
 
-3. **W jakich formatach Aspose.Cells może zapisywać pliki?**
-   - Obsługuje różne formaty, takie jak XLSX, CSV, PDF i inne.
+**Czy mogę eksportować dane z bazy danych bezpośrednio do pliku Excela przy użyciu Aspose.Cells?**  
+Tak, zintegruj zapytania do bazy danych z procesem tworzenia skoroszytu.
 
-4. **Czy w eksportowanych plikach Excela jest możliwe niestandardowe formatowanie?**
-   - Oczywiście, możesz użyć opcji stylizacji udostępnianych przez Aspose.Cells, aby dostosować arkusze kalkulacyjne.
+**W jakich formatach Aspose.Cells może zapisywać pliki?**  
+Obsługuje różne formaty, takie jak XLSX, CSV, PDF i inne.
 
-5. **Jak rozwiązywać problemy z eksportem plików?**
-   - Sprawdź uprawnienia serwera, upewnij się, że inicjalizacja jest prawidłowa `HttpResponse` obiekt i przejrzyj dzienniki błędów w celu znalezienia szczegółowych komunikatów.
+**Czy w eksportowanych plikach Excela jest możliwe niestandardowe formatowanie?**  
+Oczywiście, możesz użyć opcji stylizacji udostępnianych przez Aspose.Cells, aby dostosować arkusze kalkulacyjne.
+
+**Jak rozwiązywać problemy z eksportem plików?**  
+Sprawdź uprawnienia serwera, upewnij się, że inicjalizacja jest prawidłowa `HttpResponse` obiekt i przejrzyj dzienniki błędów w celu znalezienia szczegółowych komunikatów.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/)

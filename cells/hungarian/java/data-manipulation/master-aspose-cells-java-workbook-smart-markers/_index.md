@@ -135,16 +135,21 @@ Gratulálunk! Elsajátítottad az Aspose.Cells munkafüzet konfigurálását, az
 Készen állsz arra, hogy Excel-kezelési képességeidet a következő szintre emeld? Próbáld ki ezeket a technikákat a projektjeidben még ma!
 
 ## GYIK szekció
-1. **Mi az az intelligens jelölő?**
-   - Az intelligens jelölők helyőrzők az Excel-fájlokban, amelyek a feldolgozás során dinamikusan lecserélhetők tényleges adatokkal.
-2. **Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells segítségével?**
-   - Az adatokat kisebb darabokban dolgozza fel, és hatékony memóriakezelési gyakorlatokat alkalmazzon.
-3. **Használhatom az Aspose.Cells-t kereskedelmi projektekhez?**
-   - Igen, de éles környezetekhez licencet kell vásárolnia.
-4. **Mi van, ha a munkafüzet mentése sikertelen?**
-   - Győződjön meg arról, hogy a kimeneti útvonal érvényes, és ellenőrizze a fájlengedélyeket.
-5. **Vannak-e támogatások más fájlformátumokhoz az Excelen kívül?**
-   - Az Aspose.Cells különféle táblázatkezelő formátumokat támogat, beleértve az XLSX, XLSB, CSV stb.
+
+**Mi az az intelligens jelölő?**  
+Az intelligens jelölők helyőrzők az Excel-fájlokban, amelyek a feldolgozás során dinamikusan lecserélhetők tényleges adatokkal.
+
+**Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells segítségével?**  
+Az adatokat kisebb darabokban dolgozza fel, és hatékony memóriakezelési gyakorlatokat alkalmazzon.
+
+**Használhatom az Aspose.Cells-t kereskedelmi projektekhez?**  
+Igen, de éles környezetekhez licencet kell vásárolnia.
+
+**Mi van, ha a munkafüzet mentése sikertelen?**  
+Győződjön meg arról, hogy a kimeneti útvonal érvényes, és ellenőrizze a fájlengedélyeket.
+
+**Vannak-e támogatások más fájlformátumokhoz az Excelen kívül?**  
+Az Aspose.Cells különféle táblázatkezelő formátumokat támogat, beleértve az XLSX, XLSB, CSV stb.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/java/)

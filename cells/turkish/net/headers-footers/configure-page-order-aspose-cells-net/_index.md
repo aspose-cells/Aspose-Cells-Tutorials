@@ -139,16 +139,20 @@ Aspose.Cells for .NET kullanarak sayfa sırası ayarlarının nasıl yapılandı
 
 ## SSS Bölümü
 
-1. **Aspose.Cells for .NET'i nasıl kurarım?**
-   - Verilen komutları kullanarak NuGet üzerinden kurulum yapın.
-2. **Sayfa sırasının ötesinde yazdırma ayarlarını özelleştirebilir miyim?**
-   - Evet, Aspose.Cells kenar boşlukları, yönlendirme ve ölçekleme dahil olmak üzere kapsamlı özelleştirme seçenekleri sunar.
-3. **Sayfa sıralarını ayarlarken karşılaşılan yaygın sorunlar nelerdir?**
-   - Hataları önlemek için doğru dosya yollarının ve kütüphane kurulumunun yapıldığından emin olun.
-4. **Büyük dosyalarda Aspose.Cells kullanmanın performansa etkisi var mı?**
-   - Uygun kaynak yönetimi, potansiyel performans etkilerini en aza indirebilir.
-5. **Aspose.Cells özellikleri hakkında daha fazla kaynağı nerede bulabilirim?**
-   - Ziyaret edin [Aspose Belgeleri](https://reference.aspose.com/cells/net/) Ayrıntılı kılavuzlar ve API referansları için.
+**Aspose.Cells for .NET'i nasıl kurarım?**  
+Verilen komutları kullanarak NuGet üzerinden kurulum yapın.
+
+**Sayfa sırasının ötesinde yazdırma ayarlarını özelleştirebilir miyim?**  
+Evet, Aspose.Cells kenar boşlukları, yönlendirme ve ölçekleme dahil olmak üzere kapsamlı özelleştirme seçenekleri sunar.
+
+**Sayfa sıralarını ayarlarken karşılaşılan yaygın sorunlar nelerdir?**  
+Hataları önlemek için doğru dosya yollarının ve kütüphane kurulumunun yapıldığından emin olun.
+
+**Büyük dosyalarda Aspose.Cells kullanmanın performansa etkisi var mı?**  
+Uygun kaynak yönetimi, potansiyel performans etkilerini en aza indirebilir.
+
+**Aspose.Cells özellikleri hakkında daha fazla kaynağı nerede bulabilirim?**  
+Ziyaret edin [Aspose Belgeleri](https://reference.aspose.com/cells/net/) Ayrıntılı kılavuzlar ve API referansları için.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Cells .NET Belgelerini keşfedin](https://reference.aspose.com/cells/net/)

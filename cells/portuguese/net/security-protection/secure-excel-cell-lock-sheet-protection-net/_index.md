@@ -120,16 +120,20 @@ Neste tutorial, exploramos como bloquear células individuais e proteger planilh
 
 ## Seção de perguntas frequentes
 
-1. **Como desbloqueio uma célula bloqueada no Aspose.Cells?**
-   - Definir `IsLocked` para `false` para o estilo específico da célula.
-2. **Posso aplicar proteção sem uma senha?**
-   - Sim, embora seja menos seguro do que usar um.
-3. **O que faz `ProtectionType.All` fazer?**
-   - Ele impede todas as modificações, a menos que seja substituído por uma senha.
-4. **Como posso desbloquear uma planilha inteira?**
-   - Use o `Unprotect()` método no objeto de planilha.
-5. **Existem limitações para a licença de teste gratuita?**
-   - O teste gratuito permite acesso a todos os recursos por 30 dias.
+**Como desbloqueio uma célula bloqueada no Aspose.Cells?**  
+Definir `IsLocked` para `false` para o estilo específico da célula.
+
+**Posso aplicar proteção sem uma senha?**  
+Sim, embora seja menos seguro do que usar um.
+
+**O que faz `ProtectionType.All` fazer?**  
+Ele impede todas as modificações, a menos que seja substituído por uma senha.
+
+**Como posso desbloquear uma planilha inteira?**  
+Use o `Unprotect()` método no objeto de planilha.
+
+**Existem limitações para a licença de teste gratuita?**  
+O teste gratuito permite acesso a todos os recursos por 30 dias.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/cells/net/)

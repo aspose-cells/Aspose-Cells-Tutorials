@@ -133,16 +133,21 @@ Je hebt geleerd hoe je een kolom in een Excel-bestand invoegt met Aspose.Cells v
 - Integreer deze functionaliteit in een groter automatiseringsproject.
 
 ## FAQ-sectie
-1. **Wat is het primaire gebruiksscenario voor Aspose.Cells?**
-   - Automatiseer het bewerken van Excel-bestanden zonder dat u Microsoft Office op uw server hoeft te installeren.
-2. **Kan ik Aspose.Cells in een cloudomgeving gebruiken?**
-   - Ja, het ondersteunt verschillende omgevingen, waaronder .NET Core-toepassingen en webservices.
-3. **Hoe kan ik grote datasets efficiënt verwerken met Aspose.Cells?**
-   - Maak gebruik van batchverwerkingstechnieken en optimaliseer het geheugengebruik door objecten snel te verwijderen.
-4. **Welke typen Excel-bestanden kunnen met Aspose.Cells worden bewerkt?**
-   - U kunt werken met XLS, XLSX en andere ondersteunde formaten.
-5. **Is er een manier om Aspose.Cells uit te proberen voordat ik het koop?**
-   - Ja, u kunt beginnen met een gratis proefperiode van hun [releasepagina](https://releases.aspose.com/cells/net/).
+
+**Wat is het primaire gebruiksscenario voor Aspose.Cells?**  
+Automatiseer het bewerken van Excel-bestanden zonder dat u Microsoft Office op uw server hoeft te installeren.
+
+**Kan ik Aspose.Cells in een cloudomgeving gebruiken?**  
+Ja, het ondersteunt verschillende omgevingen, waaronder .NET Core-toepassingen en webservices.
+
+**Hoe kan ik grote datasets efficiënt verwerken met Aspose.Cells?**  
+Maak gebruik van batchverwerkingstechnieken en optimaliseer het geheugengebruik door objecten snel te verwijderen.
+
+**Welke typen Excel-bestanden kunnen met Aspose.Cells worden bewerkt?**  
+U kunt werken met XLS, XLSX en andere ondersteunde formaten.
+
+**Is er een manier om Aspose.Cells uit te proberen voordat ik het koop?**  
+Ja, u kunt beginnen met een gratis proefperiode van hun [releasepagina](https://releases.aspose.com/cells/net/).
 
 ## Bronnen
 - **Documentatie**: Voor gedetailleerde API-referenties, bezoek [Aspose's documentatie](https://reference.aspose.com/cells/net/).

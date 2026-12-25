@@ -141,20 +141,20 @@ Az útmutató követésével megtanulta, hogyan kezelheti hatékonyan a megoszto
 
 ## GYIK szekció
 
-1. **Mi a teendő, ha hibákat tapasztalok egy munkafüzet mentésekor?**
-   - Győződjön meg arról, hogy minden elérési út helyesen van beállítva, és az engedélyek lehetővé teszik a fájlok írását.
+**Mi a teendő, ha hibákat tapasztalok egy munkafüzet mentésekor?**  
+Győződjön meg arról, hogy minden elérési út helyesen van beállítva, és az engedélyek lehetővé teszik a fájlok írását.
 
-2. **Hogyan tudom dinamikusan beállítani a napok számát?**
-   - Módosítás `DaysPreservingHistory` felhasználói bevitel vagy előre meghatározott feltételek alapján.
+**Hogyan tudom dinamikusan beállítani a napok számát?**  
+Módosítás `DaysPreservingHistory` felhasználói bevitel vagy előre meghatározott feltételek alapján.
 
-3. **Lehetséges teljesen letiltani a módosítási naplókat?**
-   - Igen, beállítással `DaysPreservingHistory` 0-ra állításával gyakorlatilag letiltja a naplók megőrzését.
+**Lehetséges teljesen letiltani a módosítási naplókat?**  
+Igen, beállítással `DaysPreservingHistory` 0-ra állításával gyakorlatilag letiltja a naplók megőrzését.
 
-4. **Alkalmazhatom ezt a funkciót kötegelt folyamatokban?**
-   - Abszolút! Ez integrálható szkriptekbe több munkafüzet feldolgozásához.
+**Alkalmazhatom ezt a funkciót kötegelt folyamatokban?**  
+Abszolút! Ez integrálható szkriptekbe több munkafüzet feldolgozásához.
 
-5. **Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**
-   - Használja ki az Aspose.Cells teljesítményoptimalizálásra tervezett funkcióit kiterjedt adathalmazokkal.
+**Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**  
+Használja ki az Aspose.Cells teljesítményoptimalizálásra tervezett funkcióit kiterjedt adathalmazokkal.
 
 ## Erőforrás
 

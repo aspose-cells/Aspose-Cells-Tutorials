@@ -162,16 +162,20 @@ Pronti a fare un ulteriore passo avanti? Implementate queste tecniche nel vostro
 
 ## Sezione FAQ
 
-1. **Come faccio a installare Aspose.Cells per Java?**
-   - Utilizzare le dipendenze Maven o Gradle come mostrato sopra.
-2. **Posso allineare il testo verticalmente utilizzando Aspose.Cells?**
-   - Sì, usa il `setVerticalAlignment` metodo con tipi di allineamento appropriati.
-3. **Cosa succede se il file Excel non viene salvato correttamente?**
-   - Assicurati di avere i permessi di scrittura e controlla eventuali eccezioni nel tuo codice.
-4. **C'è un limite al numero di fogli di lavoro che posso creare?**
-   - Aspose.Cells supporta fino a 1.048.576 fogli per cartella di lavoro.
-5. **Come posso gestire set di dati di grandi dimensioni con Aspose.Cells?**
-   - Per ottenere prestazioni migliori, utilizzare l'elaborazione in batch e ottimizzare le impostazioni di memoria.
+**Come faccio a installare Aspose.Cells per Java?**  
+Utilizzare le dipendenze Maven o Gradle come mostrato sopra.
+
+**Posso allineare il testo verticalmente utilizzando Aspose.Cells?**  
+Sì, usa il `setVerticalAlignment` metodo con tipi di allineamento appropriati.
+
+**Cosa succede se il file Excel non viene salvato correttamente?**  
+Assicurati di avere i permessi di scrittura e controlla eventuali eccezioni nel tuo codice.
+
+**C'è un limite al numero di fogli di lavoro che posso creare?**  
+Aspose.Cells supporta fino a 1.048.576 fogli per cartella di lavoro.
+
+**Come posso gestire set di dati di grandi dimensioni con Aspose.Cells?**  
+Per ottenere prestazioni migliori, utilizzare l'elaborazione in batch e ottimizzare le impostazioni di memoria.
 
 ## Risorse
 

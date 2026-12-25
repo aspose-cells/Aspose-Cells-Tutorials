@@ -178,20 +178,20 @@ Utforska fler funktioner som erbjuds av Aspose.Cells eller integrera det med and
 
 ## FAQ-sektion
 
-1. **Vilka är förutsättningarna för att använda Aspose.Cells?**
-   - En fungerande Java-miljö och grundläggande kunskaper i Excel krävs.
+**Vilka är förutsättningarna för att använda Aspose.Cells?**  
+En fungerande Java-miljö och grundläggande kunskaper i Excel krävs.
 
-2. **Hur hanterar jag fel när jag registrerar en tilläggsfunktion?**
-   - Se till att filsökvägen är korrekt och att funktionsnamnen matchar exakt de i ditt tillägg.
+**Hur hanterar jag fel när jag registrerar en tilläggsfunktion?**  
+Se till att filsökvägen är korrekt och att funktionsnamnen matchar exakt de i ditt tillägg.
 
-3. **Kan jag använda den här funktionen för .NET-projekt även?**
-   - Den här handledningen fokuserar på Aspose.Cells för Java; liknande funktioner finns dock i Aspose.Cells för .NET.
+**Kan jag använda den här funktionen för .NET-projekt även?**  
+Den här handledningen fokuserar på Aspose.Cells för Java; liknande funktioner finns dock i Aspose.Cells för .NET.
 
-4. **Var kan jag hitta fler exempel på hur man använder Excel-funktioner i Java?**
-   - De [Aspose-dokumentation](https://reference.aspose.com/cells/java/) erbjuder omfattande guider och kodexempel.
+**Var kan jag hitta fler exempel på hur man använder Excel-funktioner i Java?**  
+De [Aspose-dokumentation](https://reference.aspose.com/cells/java/) erbjuder omfattande guider och kodexempel.
 
-5. **Vad ska jag göra om funktionen inte körs som förväntat?**
-   - Dubbelkolla din formelsyntax, se till att tillägget är korrekt laddat och verifiera eventuella beroenden det kan ha.
+**Vad ska jag göra om funktionen inte körs som förväntat?**  
+Dubbelkolla din formelsyntax, se till att tillägget är korrekt laddat och verifiera eventuella beroenden det kan ha.
 
 ## Resurser
 

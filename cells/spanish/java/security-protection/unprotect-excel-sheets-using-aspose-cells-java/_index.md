@@ -148,16 +148,20 @@ Ya aprendió a desproteger una hoja de cálculo de Excel con Aspose.Cells para J
 
 ## Sección de preguntas frecuentes
 
-1. **¿Puedo desproteger varias hojas a la vez?**
-   - Sí, pasar por el bucle `WorksheetCollection` para acceder y desproteger cada hoja individualmente.
-2. **¿Qué pasa si la contraseña es incorrecta?**
-   - Se lanzará una excepción; maneje este escenario con la lógica de manejo de errores adecuada.
-3. **¿Es posible volver a proteger una hoja de cálculo después de quitar la protección?**
-   - ¡Por supuesto! Usar `worksheet.protect("password")` para volver a aplicar la protección.
-4. **¿Puedo utilizar Aspose.Cells sin comprar una licencia para fines comerciales?**
-   - Se requiere una licencia temporal o comprada para el uso comercial más allá del período de evaluación.
-5. **¿Cuáles son algunos desafíos de integración comunes con Aspose.Cells?**
-   - Manejar archivos grandes de manera eficiente y garantizar la compatibilidad entre diferentes versiones de Excel puede ser un desafío, pero es manejable si se implementan las mejores prácticas.
+**¿Puedo desproteger varias hojas a la vez?**  
+Sí, pasar por el bucle `WorksheetCollection` para acceder y desproteger cada hoja individualmente.
+
+**¿Qué pasa si la contraseña es incorrecta?**  
+Se lanzará una excepción; maneje este escenario con la lógica de manejo de errores adecuada.
+
+**¿Es posible volver a proteger una hoja de cálculo después de quitar la protección?**  
+¡Por supuesto! Usar `worksheet.protect("password")` para volver a aplicar la protección.
+
+**¿Puedo utilizar Aspose.Cells sin comprar una licencia para fines comerciales?**  
+Se requiere una licencia temporal o comprada para el uso comercial más allá del período de evaluación.
+
+**¿Cuáles son algunos desafíos de integración comunes con Aspose.Cells?**  
+Manejar archivos grandes de manera eficiente y garantizar la compatibilidad entre diferentes versiones de Excel puede ser un desafío, pero es manejable si se implementan las mejores prácticas.
 
 ## Recursos
 - [Documentación de Aspose.Cells](https://reference.aspose.com/cells/java/)

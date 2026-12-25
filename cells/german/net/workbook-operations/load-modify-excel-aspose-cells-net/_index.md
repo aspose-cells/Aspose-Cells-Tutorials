@@ -139,20 +139,20 @@ Die Beherrschung von Aspose.Cells für .NET eröffnet Ihnen vielfältige Möglic
 
 ## FAQ-Bereich
 
-1. **Wie verarbeite ich große Excel-Dateien mit Aspose.Cells?**
-   - Nutzen Sie speichereffiziente Methoden, wie etwa das Arbeiten mit Streams und das sofortige Entsorgen von Objekten.
+**Wie verarbeite ich große Excel-Dateien mit Aspose.Cells?**  
+Nutzen Sie speichereffiziente Methoden, wie etwa das Arbeiten mit Streams und das sofortige Entsorgen von Objekten.
 
-2. **Kann ich Excel-Dateien in andere Formate als PDF konvertieren?**
-   - Ja, Aspose.Cells unterstützt verschiedene Formate wie XLSX, CSV, HTML usw.
+**Kann ich Excel-Dateien in andere Formate als PDF konvertieren?**  
+Ja, Aspose.Cells unterstützt verschiedene Formate wie XLSX, CSV, HTML usw.
 
-3. **Was ist, wenn meine Pivot-Tabelle Formeln enthält, die neu berechnet werden müssen?**
-   - Rufen Sie unbedingt an `pt.CalculateData()` nach der Aktualisierung der Daten für genaue Ergebnisse.
+**Was ist, wenn meine Pivot-Tabelle Formeln enthält, die neu berechnet werden müssen?**  
+Rufen Sie unbedingt an `pt.CalculateData()` nach der Aktualisierung der Daten für genaue Ergebnisse.
 
-4. **Gibt es eine Möglichkeit, Excel-Dateiaktualisierungen nach einem Zeitplan zu automatisieren?**
-   - Ja, integrieren Sie Ihren Code in Batch-Skripte oder verwenden Sie Taskplaner.
+**Gibt es eine Möglichkeit, Excel-Dateiaktualisierungen nach einem Zeitplan zu automatisieren?**  
+Ja, integrieren Sie Ihren Code in Batch-Skripte oder verwenden Sie Taskplaner.
 
-5. **Kann ich mit Aspose.Cells mehrere Zellen gleichzeitig ändern?**
-   - Absolut! Verwenden Sie Zellbereiche und wenden Sie Änderungen stapelweise an, um die Effizienz zu steigern.
+**Kann ich mit Aspose.Cells mehrere Zellen gleichzeitig ändern?**  
+Absolut! Verwenden Sie Zellbereiche und wenden Sie Änderungen stapelweise an, um die Effizienz zu steigern.
 
 ## Ressourcen
 - **Dokumentation:** [Aspose Cells Dokumentation](https://reference.aspose.com/cells/net/)

@@ -136,20 +136,20 @@ Fedezze fel a fejlettebb funkciókat a [Aspose.Cells dokumentáció](https://ref
 
 ## GYIK szekció
 
-1. **Mi az a munkafüzet az Aspose.Cells-ben?**
-   - Egy `Workbook` egy Excel fájlt jelöl, amely több munkalapot és adatbejegyzést tartalmazhat.
-   
-2. **Hogyan adhatok hozzá több hiperhivatkozást egy munkalaphoz?**
-   - Használd a `Hyperlinks.Add()` metódus különböző cellahivatkozásokkal és URL-címekkel.
+**Mi az a munkafüzet az Aspose.Cells-ben?**  
+Egy `Workbook` egy Excel fájlt jelöl, amely több munkalapot és adatbejegyzést tartalmazhat.
 
-3. **Módosíthatom a meglévő munkafüzeteket újak létrehozása helyett?**
-   - Igen, töltsön be egy meglévő munkafüzetet a következővel: `new Workbook("existingFile.xlsx")`.
+**Hogyan adhatok hozzá több hiperhivatkozást egy munkalaphoz?**  
+Használd a `Hyperlinks.Add()` metódus különböző cellahivatkozásokkal és URL-címekkel.
 
-4. **Vannak-e korlátozások a hiperhivatkozások szövegének hosszára vonatkozóan az Aspose.Cells-ben?**
-   - Általában nincs szigorú korlát, de jó gyakorlat, ha a szövegek tömörek maradnak.
+**Módosíthatom a meglévő munkafüzeteket újak létrehozása helyett?**  
+Igen, töltsön be egy meglévő munkafüzetet a következővel: `new Workbook("existingFile.xlsx")`.
 
-5. **Milyen gyakori problémák merülhetnek fel munkafüzetek mentésekor?**
-   - Győződjön meg arról, hogy minden adatkezelés befejeződött, és hogy a kimeneti könyvtár helyesen van megadva.
+**Vannak-e korlátozások a hiperhivatkozások szövegének hosszára vonatkozóan az Aspose.Cells-ben?**  
+Általában nincs szigorú korlát, de jó gyakorlat, ha a szövegek tömörek maradnak.
+
+**Milyen gyakori problémák merülhetnek fel munkafüzetek mentésekor?**  
+Győződjön meg arról, hogy minden adatkezelés befejeződött, és hogy a kimeneti könyvtár helyesen van megadva.
 
 ## Erőforrás
 

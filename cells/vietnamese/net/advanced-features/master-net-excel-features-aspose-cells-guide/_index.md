@@ -159,20 +159,21 @@ book.Save(outputFilePath);
 Bằng cách làm theo hướng dẫn này, bạn đã có được hiểu biết sâu sắc về cách thiết lập thư mục, tạo sổ làm việc, quản lý phạm vi được bảo vệ và lưu tệp bằng Aspose.Cells cho .NET. Những kỹ năng này rất quan trọng đối với bất kỳ nhà phát triển nào làm việc với Excel trong môi trường .NET. Để khám phá thêm về khả năng của Aspose.Cells, hãy cân nhắc tìm hiểu sâu hơn về [tài liệu](https://reference.aspose.com/cells/net/) hoặc thử nghiệm các tính năng khác.
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để cài đặt Aspose.Cells cho .NET?**
-   - Sử dụng lệnh .NET CLI `dotnet add package Aspose.Cells` hoặc Trình quản lý gói `Install-Package Aspose.Cells`.
-   
-2. **Tôi có thể bảo vệ toàn bộ bảng tính chứ không chỉ một bảng tính không?**
-   - Có, bạn có thể áp dụng chế độ bảo vệ ở cả cấp độ bảng tính và sổ làm việc bằng những phương pháp tương tự.
-   
-3. **Một số vấn đề thường gặp khi thiết lập thư mục là gì?**
-   - Đảm bảo đường dẫn được xác định chính xác và có thể truy cập được bởi môi trường chạy của ứng dụng.
-   
-4. **Làm thế nào để tôi có được giấy phép dùng thử miễn phí cho Aspose.Cells?**
-   - Ghé thăm [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/) trang để yêu cầu cấp giấy phép tạm thời.
-   
-5. **Aspose.Cells có thể được sử dụng trong các ứng dụng web không?**
-   - Hoàn toàn có thể! Aspose.Cells tương thích với nhiều môi trường .NET khác nhau, bao gồm ASP.NET để phát triển ứng dụng web.
+
+**Làm thế nào để cài đặt Aspose.Cells cho .NET?**  
+Sử dụng lệnh .NET CLI `dotnet add package Aspose.Cells` hoặc Trình quản lý gói `Install-Package Aspose.Cells`.
+
+**Tôi có thể bảo vệ toàn bộ bảng tính chứ không chỉ một bảng tính không?**  
+Có, bạn có thể áp dụng chế độ bảo vệ ở cả cấp độ bảng tính và sổ làm việc bằng những phương pháp tương tự.
+
+**Một số vấn đề thường gặp khi thiết lập thư mục là gì?**  
+Đảm bảo đường dẫn được xác định chính xác và có thể truy cập được bởi môi trường chạy của ứng dụng.
+
+**Làm thế nào để tôi có được giấy phép dùng thử miễn phí cho Aspose.Cells?**  
+Ghé thăm [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/) trang để yêu cầu cấp giấy phép tạm thời.
+
+**Aspose.Cells có thể được sử dụng trong các ứng dụng web không?**  
+Hoàn toàn có thể! Aspose.Cells tương thích với nhiều môi trường .NET khác nhau, bao gồm ASP.NET để phát triển ứng dụng web.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Aspose.Cells cho .NET](https://reference.aspose.com/cells/net/)

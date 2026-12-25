@@ -162,20 +162,20 @@ Hãy cân nhắc khám phá các tính năng khác của Aspose.Cells để nân
 
 ## Phần Câu hỏi thường gặp
 
-1. **Dãy số không tuần tự là gì?**
-   - Phạm vi không theo trình tự đề cập đến nhiều nhóm ô riêng biệt trong một trang tính Excel được nhóm lại với nhau một cách hợp lý nhưng không liền kề.
-   
-2. **Tôi phải xử lý lỗi với Aspose.Cells như thế nào?**
-   - Kiểm tra các trường hợp ngoại lệ trong quá trình thực hiện và đảm bảo các tham chiếu của bạn là chính xác.
+**Dãy số không tuần tự là gì?**  
+Phạm vi không theo trình tự đề cập đến nhiều nhóm ô riêng biệt trong một trang tính Excel được nhóm lại với nhau một cách hợp lý nhưng không liền kề.
 
-3. **Tôi có thể sử dụng các phạm vi không theo trình tự trong công thức không?**
-   - Có, chúng có thể được sử dụng trong các công thức Excel để tính toán động.
+**Tôi phải xử lý lỗi với Aspose.Cells như thế nào?**  
+Kiểm tra các trường hợp ngoại lệ trong quá trình thực hiện và đảm bảo các tham chiếu của bạn là chính xác.
 
-4. **Bản dùng thử miễn phí có những hạn chế gì?**
-   - Bản dùng thử miễn phí có thể áp dụng một số hạn chế về tính năng hoặc kích thước tệp đầu ra.
+**Tôi có thể sử dụng các phạm vi không theo trình tự trong công thức không?**  
+Có, chúng có thể được sử dụng trong các công thức Excel để tính toán động.
 
-5. **Làm thế nào để gia hạn thời hạn giấy phép tạm thời?**
-   - Truy cập trang cấp phép của Aspose để đăng ký gia hạn thời gian đánh giá nếu cần.
+**Bản dùng thử miễn phí có những hạn chế gì?**  
+Bản dùng thử miễn phí có thể áp dụng một số hạn chế về tính năng hoặc kích thước tệp đầu ra.
+
+**Làm thế nào để gia hạn thời hạn giấy phép tạm thời?**  
+Truy cập trang cấp phép của Aspose để đăng ký gia hạn thời gian đánh giá nếu cần.
 
 ## Tài nguyên
 

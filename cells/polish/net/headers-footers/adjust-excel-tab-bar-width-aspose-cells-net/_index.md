@@ -154,20 +154,20 @@ Zachęcamy Państwa do wdrożenia tych rozwiązań we własnych projektach i prz
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Cells dla .NET?**
-   - Kompleksowa biblioteka do programowego zarządzania plikami Excel, oferująca szeroki zakres funkcji wykraczających poza regulację szerokości zakładek.
+**Czym jest Aspose.Cells dla .NET?**  
+Kompleksowa biblioteka do programowego zarządzania plikami Excel, oferująca szeroki zakres funkcji wykraczających poza regulację szerokości zakładek.
 
-2. **Czy mogę dostosować szerokość paska kart do dowolnego rozmiaru?**
-   - Tak, możesz określić dowolną wartość piksela za pomocą `SheetTabBarWidth`Choć bardzo duże rozmiary mogą mieć wpływ na użyteczność.
+**Czy mogę dostosować szerokość paska kart do dowolnego rozmiaru?**  
+Tak, możesz określić dowolną wartość piksela za pomocą `SheetTabBarWidth`Choć bardzo duże rozmiary mogą mieć wpływ na użyteczność.
 
-3. **Czy można ukryć konkretne zakładki?**
-   - Podczas gdy Aspose.Cells umożliwia kontrolę widoczności wszystkich kart `ShowTabs`, ukrywanie poszczególnych kart wymaga niestandardowych rozwiązań.
+**Czy można ukryć konkretne zakładki?**  
+Podczas gdy Aspose.Cells umożliwia kontrolę widoczności wszystkich kart `ShowTabs`, ukrywanie poszczególnych kart wymaga niestandardowych rozwiązań.
 
-4. **Jak zmiana szerokości paska kart wpływa na wydajność?**
-   - Prawidłowe zarządzanie szerokością kart może poprawić komfort użytkowania bez znaczącego spadku wydajności. Należy jednak wziąć pod uwagę ogólną złożoność i rozmiar skoroszytu.
+**Jak zmiana szerokości paska kart wpływa na wydajność?**  
+Prawidłowe zarządzanie szerokością kart może poprawić komfort użytkowania bez znaczącego spadku wydajności. Należy jednak wziąć pod uwagę ogólną złożoność i rozmiar skoroszytu.
 
-5. **Jakie inne funkcje oferuje Aspose.Cells do pracy z Excelem?**
-   - Funkcje obejmują importowanie/eksportowanie danych, formatowanie komórek, tworzenie wykresów i wiele więcej.
+**Jakie inne funkcje oferuje Aspose.Cells do pracy z Excelem?**  
+Funkcje obejmują importowanie/eksportowanie danych, formatowanie komórek, tworzenie wykresów i wiele więcej.
 
 ## Zasoby
 

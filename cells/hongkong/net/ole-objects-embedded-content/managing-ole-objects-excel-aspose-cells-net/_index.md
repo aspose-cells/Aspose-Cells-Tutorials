@@ -129,20 +129,20 @@ wb.Save("updatedWorkbook.xls");
 
 ## 常見問題部分
 
-1. **什麼是 OLE 物件？**
-   - OLE（物件連結和嵌入）物件允許將 PowerPoint 等應用程式的內容嵌入到 Excel 文件中。
+**什麼是 OLE 物件？**  
+OLE（物件連結和嵌入）物件允許將 PowerPoint 等應用程式的內容嵌入到 Excel 文件中。
 
-2. **如何處理工作表中的多個 OLE 物件？**
-   - 迭代 `ws.OleObjects` 集合來單獨管理每個嵌入的項目。
+**如何處理工作表中的多個 OLE 物件？**  
+迭代 `ws.OleObjects` 集合來單獨管理每個嵌入的項目。
 
-3. **如果我的 GUID 不正確或無法辨識怎麼辦？**
-   - 確保您的 GUID 格式符合標準約定並與有效的應用程式識別碼相對應。
+**如果我的 GUID 不正確或無法辨識怎麼辦？**  
+確保您的 GUID 格式符合標準約定並與有效的應用程式識別碼相對應。
 
-4. **我可以在商業專案中使用 Aspose.Cells 嗎？**
-   - 是的，從購買必要的許可證後 [Aspose 購買](https://purchase。aspose.com/buy).
+**我可以在商業專案中使用 Aspose.Cells 嗎？**  
+是的，從購買必要的許可證後 [Aspose 購買](https://purchase。aspose.com/buy).
 
-5. **我該如何報告問題或尋求支持？**
-   - 訪問 [Aspose 支援論壇](https://forum.aspose.com/c/cells/9) 尋求幫助。
+**我該如何報告問題或尋求支持？**  
+訪問 [Aspose 支援論壇](https://forum.aspose.com/c/cells/9) 尋求幫助。
 
 ## 資源
 - **文件**：綜合指南和 API 參考可在 [Aspose 文檔](https://reference。aspose.com/cells/net/).

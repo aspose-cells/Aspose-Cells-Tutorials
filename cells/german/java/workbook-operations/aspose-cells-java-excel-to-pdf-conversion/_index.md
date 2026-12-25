@@ -158,20 +158,20 @@ Experimentieren Sie mit zusätzlichen Funktionen von Aspose.Cells wie Diagrammko
 
 ## FAQ-Bereich
 
-1. **Wie aktualisiere ich Aspose.Cells für Java?**
-   - Aktualisieren Sie, indem Sie die Versionsnummer in Ihrer Build-Tool-Konfiguration ändern und Abhängigkeiten erneut importieren.
+**Wie aktualisiere ich Aspose.Cells für Java?**  
+Aktualisieren Sie, indem Sie die Versionsnummer in Ihrer Build-Tool-Konfiguration ändern und Abhängigkeiten erneut importieren.
 
-2. **Kann ich mehrere Excel-Tabellen in eine einzige PDF-Datei konvertieren?**
-   - Ja, konfigurieren Sie die PDF-Speicheroptionen, um alle Arbeitsblätter in einem Dokument zusammenzufassen.
+**Kann ich mehrere Excel-Tabellen in eine einzige PDF-Datei konvertieren?**  
+Ja, konfigurieren Sie die PDF-Speicheroptionen, um alle Arbeitsblätter in einem Dokument zusammenzufassen.
 
-3. **Wie gehe ich am besten mit großen Excel-Dateien um?**
-   - Verwenden Sie die Speicheroptimierungsfunktionen von Aspose.Cells und erwägen Sie die Verarbeitung in kleineren Blöcken.
+**Wie gehe ich am besten mit großen Excel-Dateien um?**  
+Verwenden Sie die Speicheroptimierungsfunktionen von Aspose.Cells und erwägen Sie die Verarbeitung in kleineren Blöcken.
 
-4. **Gibt es eine Begrenzung der Dateigröße für die Konvertierung?**
-   - Keine inhärenten Beschränkungen, aber die Leistung kann bei sehr großen Dateien nachlassen; optimieren Sie Ihren Ansatz entsprechend.
+**Gibt es eine Begrenzung der Dateigröße für die Konvertierung?**  
+Keine inhärenten Beschränkungen, aber die Leistung kann bei sehr großen Dateien nachlassen; optimieren Sie Ihren Ansatz entsprechend.
 
-5. **Wie erhalte ich Unterstützung, wenn Probleme auftreten?**
-   - Besuchen [Asposes Forum](https://forum.aspose.com/c/cells/9) oder überprüfen Sie die [Dokumentation](https://reference.aspose.com/cells/java/) für Tipps zur Fehlerbehebung.
+**Wie erhalte ich Unterstützung, wenn Probleme auftreten?**  
+Besuchen [Asposes Forum](https://forum.aspose.com/c/cells/9) oder überprüfen Sie die [Dokumentation](https://reference.aspose.com/cells/java/) für Tipps zur Fehlerbehebung.
 
 ## Ressourcen
 

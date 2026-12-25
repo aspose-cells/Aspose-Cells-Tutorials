@@ -160,16 +160,20 @@ Chúng tôi khuyến khích bạn thử giải pháp này và xem nó có thể 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Cells dành cho .NET là gì?**
-   - Một thư viện để quản lý các tệp Excel trong các ứng dụng .NET.
-2. **Tôi có thể sử dụng phương pháp này với các tệp Excel lớn không?**
-   - Có, nhưng hãy cân nhắc đến các chiến lược tối ưu hóa hiệu suất đã thảo luận.
-3. **Tôi phải xử lý các ngoại lệ trong quá trình sao chép hàng như thế nào?**
-   - Triển khai các khối try-catch để quản lý các lỗi tiềm ẩn một cách khéo léo.
-4. **Aspose.Cells có yêu cầu giấy phép không?**
-   - Có bản dùng thử miễn phí; cần mua hoặc cấp giấy phép tạm thời để sử dụng cho mục đích sản xuất.
-5. **Tôi có thể sao chép các hàng trên nhiều trang tính khác nhau không?**
-   - Có, bằng cách chỉ định bảng tính mục tiêu trong mã của bạn.
+**Aspose.Cells dành cho .NET là gì?**  
+Một thư viện để quản lý các tệp Excel trong các ứng dụng .NET.
+
+**Tôi có thể sử dụng phương pháp này với các tệp Excel lớn không?**  
+Có, nhưng hãy cân nhắc đến các chiến lược tối ưu hóa hiệu suất đã thảo luận.
+
+**Tôi phải xử lý các ngoại lệ trong quá trình sao chép hàng như thế nào?**  
+Triển khai các khối try-catch để quản lý các lỗi tiềm ẩn một cách khéo léo.
+
+**Aspose.Cells có yêu cầu giấy phép không?**  
+Có bản dùng thử miễn phí; cần mua hoặc cấp giấy phép tạm thời để sử dụng cho mục đích sản xuất.
+
+**Tôi có thể sao chép các hàng trên nhiều trang tính khác nhau không?**  
+Có, bằng cách chỉ định bảng tính mục tiêu trong mã của bạn.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/)

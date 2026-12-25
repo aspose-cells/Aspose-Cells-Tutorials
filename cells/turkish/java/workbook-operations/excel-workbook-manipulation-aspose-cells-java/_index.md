@@ -145,16 +145,20 @@ Daha gelişmiş uygulamalar için Aspose.Cells'in grafik düzenleme veya formül
 
 ## SSS Bölümü
 
-1. **Aspose.Cells Nedir?**
-   - Microsoft Office kurulumuna ihtiyaç duymadan Excel dosyalarını düzenlemeye yarayan bir Java kütüphanesi.
-2. **Aspose.Cells kullanırken istisnaları nasıl ele alırım?**
-   - Çalışma kitabı işlemleri sırasında hataları zarif bir şekilde yönetmek için try-catch bloklarını kullanın.
-3. **Aspose.Cells'i eski Excel dosya sürümlerinde kullanabilir miyim?**
-   - Evet, eski olanlar da dahil olmak üzere çeşitli formatları destekler `.xls`.
-4. **İşleyebileceğim çalışma kağıdı sayısında bir sınır var mı?**
-   - Kütüphane büyük çalışma kitaplarını verimli bir şekilde yönetir ancak sistem kaynaklarına dikkat edin.
-5. **Büyük dosyaları işlerken performansı nasıl optimize edebilirim?**
-   - Belirli veri aralıklarına odaklanın ve bellek yönetimi konusunda en iyi uygulamaları kullanın.
+**Aspose.Cells Nedir?**  
+Microsoft Office kurulumuna ihtiyaç duymadan Excel dosyalarını düzenlemeye yarayan bir Java kütüphanesi.
+
+**Aspose.Cells kullanırken istisnaları nasıl ele alırım?**  
+Çalışma kitabı işlemleri sırasında hataları zarif bir şekilde yönetmek için try-catch bloklarını kullanın.
+
+**Aspose.Cells'i eski Excel dosya sürümlerinde kullanabilir miyim?**  
+Evet, eski olanlar da dahil olmak üzere çeşitli formatları destekler `.xls`.
+
+**İşleyebileceğim çalışma kağıdı sayısında bir sınır var mı?**  
+Kütüphane büyük çalışma kitaplarını verimli bir şekilde yönetir ancak sistem kaynaklarına dikkat edin.
+
+**Büyük dosyaları işlerken performansı nasıl optimize edebilirim?**  
+Belirli veri aralıklarına odaklanın ve bellek yönetimi konusunda en iyi uygulamaları kullanın.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/java/)

@@ -138,20 +138,21 @@ Seguir las mejores prácticas en la gestión de memoria de Java garantiza un fun
 ¿Listo para dar el siguiente paso? ¡Implementa estas técnicas en tus proyectos y observa la diferencia!
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.Cells para Java?**
-   - Una biblioteca que ofrece amplias capacidades para manipular archivos de Excel mediante programación en Java, lo que permite a los desarrolladores crear, modificar y convertir archivos de Excel.
 
-2. **¿Cómo puedo optimizar el rendimiento al trabajar con libros grandes?**
-   - Utilice las opciones de transmisión proporcionadas por Aspose.Cells, administre la memoria de manera eficiente y cree perfiles de su aplicación periódicamente para realizar mejoras.
+**¿Qué es Aspose.Cells para Java?**  
+Una biblioteca que ofrece amplias capacidades para manipular archivos de Excel mediante programación en Java, lo que permite a los desarrolladores crear, modificar y convertir archivos de Excel.
 
-3. **¿Puedo integrar las funcionalidades de Aspose.Cells en mis aplicaciones Java existentes?**
-   - ¡Por supuesto! Se integra a la perfección con proyectos Java, lo que te permite ampliar las funciones de Excel en tus soluciones de software.
+**¿Cómo puedo optimizar el rendimiento al trabajar con libros grandes?**  
+Utilice las opciones de transmisión proporcionadas por Aspose.Cells, administre la memoria de manera eficiente y cree perfiles de su aplicación periódicamente para realizar mejoras.
 
-4. **¿Cuáles son algunos problemas comunes al trabajar con Aspose.Cells?**
-   - Asegúrese de que la versión de la biblioteca sea la correcta y verifique que todas las dependencias estén incluidas correctamente en la configuración del proyecto.
+**¿Puedo integrar las funcionalidades de Aspose.Cells en mis aplicaciones Java existentes?**  
+¡Por supuesto! Se integra a la perfección con proyectos Java, lo que te permite ampliar las funciones de Excel en tus soluciones de software.
 
-5. **¿Dónde puedo encontrar más recursos sobre el uso de Aspose.Cells para Java?**
-   - Visita [Documentación de Aspose](https://reference.aspose.com/cells/java/) para obtener guías completas o explorar sus [foros](https://forum.aspose.com/c/cells/9) para el apoyo de la comunidad.
+**¿Cuáles son algunos problemas comunes al trabajar con Aspose.Cells?**  
+Asegúrese de que la versión de la biblioteca sea la correcta y verifique que todas las dependencias estén incluidas correctamente en la configuración del proyecto.
+
+**¿Dónde puedo encontrar más recursos sobre el uso de Aspose.Cells para Java?**  
+Visita [Documentación de Aspose](https://reference.aspose.com/cells/java/) para obtener guías completas o explorar sus [foros](https://forum.aspose.com/c/cells/9) para el apoyo de la comunidad.
 
 ## Recursos
 - **Documentación:** [Documentación de Aspose.Cells](https://reference.aspose.com/cells/java/)

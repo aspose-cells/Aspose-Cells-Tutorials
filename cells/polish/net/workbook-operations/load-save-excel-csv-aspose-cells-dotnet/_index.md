@@ -106,16 +106,21 @@ W tym samouczku pokazano, jak Aspose.Cells dla .NET może ładować i zapisywać
 Eksperymentuj z różnymi opcjami oszczędzania oferowanymi przez `TxtSaveOptions` aby jeszcze bardziej dostosować swoje wyniki. Zapoznaj się z dokumentacją Aspose.Cells, aby poznać bardziej zaawansowane funkcje.
 
 ## Sekcja FAQ
-1. **Jaka jest główna zaleta korzystania z Aspose.Cells dla .NET do konwersji plików CSV?**
-   - Ułatwia wykonywanie skomplikowanych operacji w programie Excel, w tym przycinanie opcji podczas konwersji.
-2. **Jak obsługiwać duże zbiory danych za pomocą Aspose.Cells?**
-   - Optymalizuj wykorzystanie pamięci i prawidłowo usuwaj obiekty, aby utrzymać wydajność.
-3. **Czy mogę zautomatyzować proces konwersji w sposób zaplanowany?**
-   - Tak, zintegruj tę funkcjonalność ze skryptami lub aplikacjami, które mogą być uruchamiane według harmonogramu.
-4. **Jakie inne formaty plików mogę konwertować za pomocą Aspose.Cells?**
-   - Oprócz CSV obsługuje również różne formaty związane z programem Excel, takie jak XLSX, XLSM i inne.
-5. **Czy Aspose.Cells obsługuje operacje wielowątkowe?**
-   - Mimo że aplikacja nie jest z natury bezpieczna pod względem wątków, należy ją projektować tak, aby obsługiwała przetwarzanie skoroszytów w oddzielnych wątkach.
+
+**Jaka jest główna zaleta korzystania z Aspose.Cells dla .NET do konwersji plików CSV?**  
+Ułatwia wykonywanie skomplikowanych operacji w programie Excel, w tym przycinanie opcji podczas konwersji.
+
+**Jak obsługiwać duże zbiory danych za pomocą Aspose.Cells?**  
+Optymalizuj wykorzystanie pamięci i prawidłowo usuwaj obiekty, aby utrzymać wydajność.
+
+**Czy mogę zautomatyzować proces konwersji w sposób zaplanowany?**  
+Tak, zintegruj tę funkcjonalność ze skryptami lub aplikacjami, które mogą być uruchamiane według harmonogramu.
+
+**Jakie inne formaty plików mogę konwertować za pomocą Aspose.Cells?**  
+Oprócz CSV obsługuje również różne formaty związane z programem Excel, takie jak XLSX, XLSM i inne.
+
+**Czy Aspose.Cells obsługuje operacje wielowątkowe?**  
+Mimo że aplikacja nie jest z natury bezpieczna pod względem wątków, należy ją projektować tak, aby obsługiwała przetwarzanie skoroszytów w oddzielnych wątkach.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

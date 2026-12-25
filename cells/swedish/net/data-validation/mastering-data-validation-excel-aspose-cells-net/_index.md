@@ -172,20 +172,20 @@ Genom den här handledningen har du lärt dig hur du skapar kataloger, konfigure
 
 ## FAQ-sektion
 
-1. **Kan jag tillämpa flera valideringsregler på en enda cell?**
-   - Ja, du kan lägga till olika valideringar med separata `Validation` objekt inom samma kalkylblad.
-   
-2. **Är det möjligt att validera data från flera kalkylblad i en och samma arbetsbok?**
-   - Absolut! Få åtkomst till varje ark via dess index eller namn och tillämpa nödvändiga valideringar individuellt.
+**Kan jag tillämpa flera valideringsregler på en enda cell?**  
+Ja, du kan lägga till olika valideringar med separata `Validation` objekt inom samma kalkylblad.
 
-3. **Hur hanterar jag undantag när en valideringsregel bryts?**
-   - Använd try-catch-block runt din kod för att fånga specifika Aspose.Cells-undantag och ge användarfeedback därefter.
-   
-4. **Vad ska jag göra om min arbetsbok inte sparas korrekt?**
-   - Se till att alla sökvägar är giltiga och kontrollera om det finns problem med behörigheter. Om problemen kvarstår, kontrollera att du använder ett kompatibelt filformat.
+**Är det möjligt att validera data från flera kalkylblad i en och samma arbetsbok?**  
+Absolut! Få åtkomst till varje ark via dess index eller namn och tillämpa nödvändiga valideringar individuellt.
 
-5. **Kan Aspose.Cells hantera Excel-filer med komplexa formler?**
-   - Ja, den har fullt stöd för formelutvärdering och -manipulation i Excel-arbetsböcker.
+**Hur hanterar jag undantag när en valideringsregel bryts?**  
+Använd try-catch-block runt din kod för att fånga specifika Aspose.Cells-undantag och ge användarfeedback därefter.
+
+**Vad ska jag göra om min arbetsbok inte sparas korrekt?**  
+Se till att alla sökvägar är giltiga och kontrollera om det finns problem med behörigheter. Om problemen kvarstår, kontrollera att du använder ett kompatibelt filformat.
+
+**Kan Aspose.Cells hantera Excel-filer med komplexa formler?**  
+Ja, den har fullt stöd för formelutvärdering och -manipulation i Excel-arbetsböcker.
 
 ## Resurser
 

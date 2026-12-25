@@ -155,13 +155,18 @@ Tutorial ini membahas penggunaan Aspose.Cells untuk Java untuk mengelola komenta
 - Pelajari lebih dalam penyetelan kinerja untuk pemrosesan Excel berskala besar.
 **Cselekvésre ösztönzés:** Cobalah menerapkan solusi ini dalam proyek Java Anda berikutnya dan lihat bagaimana ini meningkatkan produktivitas!
 ## GYIK szekció
-1. **Bagaimana cara menangani kesalahan saat memuat buku kerja?**
-   - Pastikan jalur berkas sudah benar, dan gunakan blok try-catch untuk mengelola pengecualian dengan baik.
-2. **Bisakah Aspose.Cells bekerja dengan file Excel berbasis cloud?**
-   - Ya, dengan mengintegrasikan dengan solusi penyimpanan cloud seperti AWS S3 atau Azure Blob Storage.
-3. **Bagaimana jika saya perlu menghapus semua komentar dari lembar kerja?**
-   - Ismételje át a `CommentCollection` dan gunakan `removeAt(index)` untuk setiap komentar.
-4. **Apakah mungkin untuk menambahkan komentar berulir baru secara terprogram?**
-   - Ya, menggunakan metode seperti `addThreadedComment(String cellName, String text)` pada `CommentCollection`.
-5. **Hogyan kezeljem hatékonyan a nagy munkafüzeteket?**
-   - Muat hanya lembar yang diperlukan dan optimalkan penggunaan memori dengan memproses data dalam potongan-potongan.
+
+**Bagaimana cara menangani kesalahan saat memuat buku kerja?**  
+Pastikan jalur berkas sudah benar, dan gunakan blok try-catch untuk mengelola pengecualian dengan baik.
+
+**Bisakah Aspose.Cells bekerja dengan file Excel berbasis cloud?**  
+Ya, dengan mengintegrasikan dengan solusi penyimpanan cloud seperti AWS S3 atau Azure Blob Storage.
+
+**Bagaimana jika saya perlu menghapus semua komentar dari lembar kerja?**  
+Ismételje át a `CommentCollection` dan gunakan `removeAt(index)` untuk setiap komentar.
+
+**Apakah mungkin untuk menambahkan komentar berulir baru secara terprogram?**  
+Ya, menggunakan metode seperti `addThreadedComment(String cellName, String text)` pada `CommentCollection`.
+
+**Hogyan kezeljem hatékonyan a nagy munkafüzeteket?**  
+Muat hanya lembar yang diperlukan dan optimalkan penggunaan memori dengan memproses data dalam potongan-potongan.

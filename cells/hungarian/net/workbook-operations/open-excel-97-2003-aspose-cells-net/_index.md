@@ -152,20 +152,20 @@ Próbáld ki ezt a megoldást a projektjeidben, és nézd meg, hogyan egyszerűs
 
 ## GYIK szekció (H2)
 
-1. **Hogyan konvertálhatok egy Excel 97-2003 fájlt egy újabb formátumba?**
-   - Használd a `Workbook.Save` módszer más fájlformátummal, például `SaveFormat.Xlsx`.
+**Hogyan konvertálhatok egy Excel 97-2003 fájlt egy újabb formátumba?**  
+Használd a `Workbook.Save` módszer más fájlformátummal, például `SaveFormat.Xlsx`.
 
-2. **Az Aspose.Cells képes kezelni a sérült Excel fájlokat?**
-   - Robusztus hibakezelést biztosít, de a feldolgozás előtt mindig biztosítja az adatok integritását.
+**Az Aspose.Cells képes kezelni a sérült Excel fájlokat?**  
+Robusztus hibakezelést biztosít, de a feldolgozás előtt mindig biztosítja az adatok integritását.
 
-3. **Van támogatás a többszálú működéshez az Aspose.Cells-ben?**
-   - Bár az Aspose.Cells szálbiztos, az ugyanazon a munkafüzet-példányon végzett műveleteket körültekintően kell kezelni.
+**Van támogatás a többszálú működéshez az Aspose.Cells-ben?**  
+Bár az Aspose.Cells szálbiztos, az ugyanazon a munkafüzet-példányon végzett műveleteket körültekintően kell kezelni.
 
-4. **Milyen gyakori problémák merülnek fel Excel fájlok Aspose.Cells segítségével történő megnyitásakor?**
-   - A helytelen fájlelérési útvonalak és a nem támogatott formátumok hibákat okozhatnak; győződjön meg a helyes fájlelérésről. `LoadOptions` használják.
+**Milyen gyakori problémák merülnek fel Excel fájlok Aspose.Cells segítségével történő megnyitásakor?**  
+A helytelen fájlelérési útvonalak és a nem támogatott formátumok hibákat okozhatnak; győződjön meg a helyes fájlelérésről. `LoadOptions` használják.
 
-5. **Hogyan frissíthetem a próbalicencemet teljes verzióra?**
-   - Látogatás [Aspose vásárlási oldala](https://purchase.aspose.com/buy) licenc vásárlásához, vagy további részletekért vegye fel a kapcsolatot az értékesítéssel.
+**Hogyan frissíthetem a próbalicencemet teljes verzióra?**  
+Látogatás [Aspose vásárlási oldala](https://purchase.aspose.com/buy) licenc vásárlásához, vagy további részletekért vegye fel a kapcsolatot az értékesítéssel.
 
 ## Erőforrás
 

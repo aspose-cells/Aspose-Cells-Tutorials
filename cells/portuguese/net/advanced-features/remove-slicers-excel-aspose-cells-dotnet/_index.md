@@ -138,20 +138,20 @@ Explore outros recursos do Aspose.Cells, como a criação de gráficos dinâmico
 
 ## Seção de perguntas frequentes
 
-1. **O que é um segmentador no Excel?**
-   - Um segmentador é um filtro visual que permite aos usuários filtrar facilmente dados em tabelas dinâmicas clicando nos itens que desejam incluir ou excluir.
+**O que é um segmentador no Excel?**  
+Um segmentador é um filtro visual que permite aos usuários filtrar facilmente dados em tabelas dinâmicas clicando nos itens que desejam incluir ou excluir.
 
-2. **Posso remover vários segmentadores de uma só vez com o Aspose.Cells para .NET?**
-   - Sim, itere sobre o `Slicers` coleta e uso do `Remove` método em um loop.
+**Posso remover vários segmentadores de uma só vez com o Aspose.Cells para .NET?**  
+Sim, itere sobre o `Slicers` coleta e uso do `Remove` método em um loop.
 
-3. **Existe algum custo de licenciamento para usar o Aspose.Cells para .NET?**
-   - Uma avaliação gratuita está disponível; no entanto, considere adquirir uma licença temporária ou completa para recursos estendidos.
+**Existe algum custo de licenciamento para usar o Aspose.Cells para .NET?**  
+Uma avaliação gratuita está disponível; no entanto, considere adquirir uma licença temporária ou completa para recursos estendidos.
 
-4. **Como lidar com erros ao remover segmentadores?**
-   - Certifique-se de que os caminhos da pasta de trabalho e da planilha estejam corretos e verifique se os segmentadores existem antes de tentar removê-los.
+**Como lidar com erros ao remover segmentadores?**  
+Certifique-se de que os caminhos da pasta de trabalho e da planilha estejam corretos e verifique se os segmentadores existem antes de tentar removê-los.
 
-5. **O Aspose.Cells pode ser usado em ambientes não-.NET?**
-   - Aspose.Cells foi projetado para aplicativos .NET, mas existem bibliotecas equivalentes para outras plataformas, como Java ou Python.
+**O Aspose.Cells pode ser usado em ambientes não-.NET?**  
+Aspose.Cells foi projetado para aplicativos .NET, mas existem bibliotecas equivalentes para outras plataformas, como Java ou Python.
 
 ## Recursos
 - **Documentação**: [Documentação do Aspose.Cells](https://reference.aspose.com/cells/net/)

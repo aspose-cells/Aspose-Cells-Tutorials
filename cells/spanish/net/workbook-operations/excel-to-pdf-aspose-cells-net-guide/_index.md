@@ -148,16 +148,21 @@ Ya aprendió a automatizar la creación y conversión de libros de Excel a PDF c
 Explore funciones avanzadas como el estilo de celdas o la gestión de tipos de datos en Aspose.Cells para enriquecer aún más sus proyectos.
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo manejo las excepciones en Aspose.Cells?**
-   - Utilice bloques try-catch alrededor de operaciones que puedan generar errores. `CellsException`, como guardar archivos.
-2. **¿Puedo interrumpir alguna tarea dentro de Aspose.Cells?**
-   - Sí, el uso de la función InterruptMonitor permite una gestión eficaz de tareas de larga ejecución.
-3. **¿Cuáles son los problemas comunes al convertir a PDF?**
-   - Los problemas pueden incluir rutas incorrectas o permisos insuficientes para escribir archivos.
-4. **¿Cómo puedo mejorar el rendimiento de conversión?**
-   - Optimice las estructuras de datos del libro de trabajo y utilice prácticas de subprocesamiento eficientes.
-5. **¿Es Aspose.Cells compatible con todos los entornos .NET?**
-   - Sí, pero asegúrese de que su entorno admita las bibliotecas y dependencias necesarias.
+
+**¿Cómo manejo las excepciones en Aspose.Cells?**  
+Utilice bloques try-catch alrededor de operaciones que puedan generar errores. `CellsException`, como guardar archivos.
+
+**¿Puedo interrumpir alguna tarea dentro de Aspose.Cells?**  
+Sí, el uso de la función InterruptMonitor permite una gestión eficaz de tareas de larga ejecución.
+
+**¿Cuáles son los problemas comunes al convertir a PDF?**  
+Los problemas pueden incluir rutas incorrectas o permisos insuficientes para escribir archivos.
+
+**¿Cómo puedo mejorar el rendimiento de conversión?**  
+Optimice las estructuras de datos del libro de trabajo y utilice prácticas de subprocesamiento eficientes.
+
+**¿Es Aspose.Cells compatible con todos los entornos .NET?**  
+Sí, pero asegúrese de que su entorno admita las bibliotecas y dependencias necesarias.
 
 ## Recursos
 - [Documentación de Aspose.Cells](https://reference.aspose.com/cells/net/)

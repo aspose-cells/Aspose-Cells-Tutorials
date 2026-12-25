@@ -162,20 +162,20 @@ Az Excelben a hozzászólásláncokba rendezett megjegyzések Aspose.Cells segí
 
 ## GYIK szekció
 
-1. **Mi az előnye az Aspose.Cells használatának a hozzászólásláncok szerkesztéséhez?**
-   - Automatizálja az ismétlődő feladatokat, időt takarít meg és csökkenti a hibákat a manuális szerkesztésekhez képest.
-   
-2. **Szerkeszthetek egyszerre több hozzászólásláncot?**
-   - Bár ez az oktatóanyag az egycellás megjegyzésekre összpontosít, a cellákon vagy munkalapokon is végiglépkedhet hasonló logika alkalmazása érdekében.
+**Mi az előnye az Aspose.Cells használatának a hozzászólásláncok szerkesztéséhez?**  
+Automatizálja az ismétlődő feladatokat, időt takarít meg és csökkenti a hibákat a manuális szerkesztésekhez képest.
 
-3. **Az Aspose.Cells .NET kompatibilis az összes Excel fájlformátummal?**
-   - Igen, támogatja a különféle formátumokat, például az XLSX-et, az XLS-t és a CSV-t.
-   
-4. **Hogyan kezeljem a kereskedelmi alkalmazások licencelését?**
-   - Vásároljon teljes licencet a [Aspose vásárlási oldal](https://purchase.aspose.com/buy).
+**Szerkeszthetek egyszerre több hozzászólásláncot?**  
+Bár ez az oktatóanyag az egycellás megjegyzésekre összpontosít, a cellákon vagy munkalapokon is végiglépkedhet hasonló logika alkalmazása érdekében.
 
-5. **Mi van akkor, ha a hozzászólásláncokban lévő megjegyzéseimhez az Excel különböző verzióit használó felhasználóknak kell hozzáférniük?**
-   - Az Aspose.Cells biztosítja a kompatibilitást a különböző Excel verziók között, így konzisztens funkcionalitást kínál.
+**Az Aspose.Cells .NET kompatibilis az összes Excel fájlformátummal?**  
+Igen, támogatja a különféle formátumokat, például az XLSX-et, az XLS-t és a CSV-t.
+
+**Hogyan kezeljem a kereskedelmi alkalmazások licencelését?**  
+Vásároljon teljes licencet a [Aspose vásárlási oldal](https://purchase.aspose.com/buy).
+
+**Mi van akkor, ha a hozzászólásláncokban lévő megjegyzéseimhez az Excel különböző verzióit használó felhasználóknak kell hozzáférniük?**  
+Az Aspose.Cells biztosítja a kompatibilitást a különböző Excel verziók között, így konzisztens funkcionalitást kínál.
 
 ## Erőforrás
 

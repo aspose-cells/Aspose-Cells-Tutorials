@@ -207,11 +207,12 @@ Sepanjang tutorial ini, kami telah menjajaki cara Java dapat diintegrasikan seca
 **Cselekvésre ösztönzés:** Cobalah menerapkan solusi ini dalam proyek Anda hari ini!
 
 ## GYIK szekció
-1. **Bagaimana cara memastikan kompatibilitas antara Java dan .NET saat menggunakan Aspose.Cells?**
-   - Pastikan Anda telah menyiapkan kedua lingkungan dengan benar, dengan fokus pada dependensi dan versi pustaka.
 
-2. **Apa saja masalah umum saat membuat direktori di Java?**
-   - Periksa kesalahan izin dan verifikasi kebenaran jalur untuk menghindari pengecualian.
+**Bagaimana cara memastikan kompatibilitas antara Java dan .NET saat menggunakan Aspose.Cells?**  
+Pastikan Anda telah menyiapkan kedua lingkungan dengan benar, dengan fokus pada dependensi dan versi pustaka.
 
-3. **Dapatkah saya menyesuaikan gaya tanda hubung di luar opsi yang telah ditetapkan di Aspose.Cells?**
-   - Meskipun ada gaya standar seperti padat atau putus-putus, penyesuaian mungkin memerlukan logika tambahan di luar metode bawaan.
+**Apa saja masalah umum saat membuat direktori di Java?**  
+Periksa kesalahan izin dan verifikasi kebenaran jalur untuk menghindari pengecualian.
+
+**Dapatkah saya menyesuaikan gaya tanda hubung di luar opsi yang telah ditetapkan di Aspose.Cells?**  
+Meskipun ada gaya standar seperti padat atau putus-putus, penyesuaian mungkin memerlukan logika tambahan di luar metode bawaan.

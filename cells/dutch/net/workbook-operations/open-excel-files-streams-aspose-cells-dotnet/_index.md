@@ -113,16 +113,20 @@ Klaar om er dieper in te duiken? Implementeer deze oplossing in uw volgende proj
 
 ## FAQ-sectie
 
-1. **Hoe kan ik grote Excel-bestanden efficiënt verwerken?**
-   - Gebruik streams om het geheugengebruik effectief te beheren tijdens het verwerken van grote bestanden.
-2. **Kan ik Aspose.Cells gebruiken voor commerciële projecten?**
-   - Ja, maar om alle mogelijkheden in commerciële toepassingen te kunnen benutten, hebt u een aangeschafte licentie nodig.
-3. **Wat zijn de voordelen van het gebruik van streams met Aspose.Cells?**
-   - Streams maken efficiënte bestandsverwerking mogelijk zonder dat de volledige inhoud in één keer in het geheugen hoeft te worden geladen.
-4. **Heb ik speciale configuraties nodig om Aspose.Cells in .NET Core te gebruiken?**
-   - Zorg voor compatibiliteit. Over het algemeen werkt Aspose.Cells naadloos in .NET Framework- en .NET Core-omgevingen.
-5. **Waar kan ik meer voorbeelden vinden van het gebruik van Aspose.Cells?**
-   - Bezoek de [Aspose-documentatie](https://reference.aspose.com/cells/net/) voor uitgebreide handleidingen en codevoorbeelden.
+**Hoe kan ik grote Excel-bestanden efficiënt verwerken?**  
+Gebruik streams om het geheugengebruik effectief te beheren tijdens het verwerken van grote bestanden.
+
+**Kan ik Aspose.Cells gebruiken voor commerciële projecten?**  
+Ja, maar om alle mogelijkheden in commerciële toepassingen te kunnen benutten, hebt u een aangeschafte licentie nodig.
+
+**Wat zijn de voordelen van het gebruik van streams met Aspose.Cells?**  
+Streams maken efficiënte bestandsverwerking mogelijk zonder dat de volledige inhoud in één keer in het geheugen hoeft te worden geladen.
+
+**Heb ik speciale configuraties nodig om Aspose.Cells in .NET Core te gebruiken?**  
+Zorg voor compatibiliteit. Over het algemeen werkt Aspose.Cells naadloos in .NET Framework- en .NET Core-omgevingen.
+
+**Waar kan ik meer voorbeelden vinden van het gebruik van Aspose.Cells?**  
+Bezoek de [Aspose-documentatie](https://reference.aspose.com/cells/net/) voor uitgebreide handleidingen en codevoorbeelden.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/cells/net/)

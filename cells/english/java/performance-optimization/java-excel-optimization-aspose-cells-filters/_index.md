@@ -165,20 +165,20 @@ Ready to take your Java and Excel processing skills to the next level? Try imple
 
 ## FAQ Section
 
-1. **What is Aspose.Cells for Java used for?**
-   - It's a powerful library for managing and manipulating Excel files programmatically, offering features like reading, writing, and converting Excel data.
+**What is Aspose.Cells for Java used for?**  
+It's a powerful library for managing and manipulating Excel files programmatically, offering features like reading, writing, and converting Excel data.
 
-2. **How do I install Aspose.Cells in my Java project?**
-   - Use Maven or Gradle to include the dependency as shown above, ensuring you have the correct version specified.
+**How do I install Aspose.Cells in my Java project?**  
+Use Maven or Gradle to include the dependency as shown above, ensuring you have the correct version specified.
 
-3. **Can I load only specific ranges within a worksheet?**
-   - While this tutorial focuses on loading entire sheets, Aspose.Cells also supports loading specific cell ranges if needed.
+**Can I load only specific ranges within a worksheet?**  
+While this tutorial focuses on loading entire sheets, Aspose.Cells also supports loading specific cell ranges if needed.
 
-4. **What should I do if my application crashes due to memory issues?**
-   - Consider using custom filters to reduce the amount of data loaded at once and adjust JVM memory settings accordingly.
+**What should I do if my application crashes due to memory issues?**  
+Consider using custom filters to reduce the amount of data loaded at once and adjust JVM memory settings accordingly.
 
-5. **Where can I find more resources on Aspose.Cells for Java?**
-   - Visit [Aspose's documentation](https://reference.aspose.com/cells/java/) for comprehensive guides and examples.
+**Where can I find more resources on Aspose.Cells for Java?**  
+Visit [Aspose's documentation](https://reference.aspose.com/cells/java/) for comprehensive guides and examples.
 
 ## Resources
 

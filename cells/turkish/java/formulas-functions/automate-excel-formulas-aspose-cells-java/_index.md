@@ -199,5 +199,6 @@ Java için Aspose.Cells kullanarak dinamik bir Excel çalışma kitabının nas�
 Aspose.Cells'in sunduğu kapsamlı yetenekleri denemekten ve keşfetmekten çekinmeyin. İyi kodlamalar!
 
 ## SSS Bölümü
-1. **Excel'de yayılma formülü nedir?**
-   Yayılan formül, yeni veri satırları eklendikçe otomatik olarak güncellenir ve manuel müdahaleye gerek kalmadan sürekli doğruluk sağlar.
+
+**Excel'de yayılma formülü nedir?**  
+Yayılan formül, yeni veri satırları eklendikçe otomatik olarak güncellenir ve manuel müdahaleye gerek kalmadan sürekli doğruluk sağlar.

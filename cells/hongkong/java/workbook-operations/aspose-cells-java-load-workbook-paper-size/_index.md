@@ -139,16 +139,21 @@ Aspose.Cells for Java可以整合到各種實際應用程式中：
 為了進一步探索 Aspose.Cells，請考慮深入了解其廣泛的文件或嘗試更高級的功能，例如資料操作和圖表。您的下一步可能是將這些技能整合到更大的應用程式中或優化現有的工作流程。
 
 ## 常見問題部分
-1. **什麼是 Aspose.Cells for Java？**
-   - 一個強大的庫，用於在 Java 應用程式中以程式設計方式管理 Excel 檔案。
-2. **如何在我的專案中設定 Aspose.Cells？**
-   - 使用 Maven 或 Gradle 來包含依賴項，並相應地配置您的專案。
-3. **我可以在不購買許可證的情況下使用 Aspose.Cells 嗎？**
-   - 是的，您可以從他們的網站上取得免費試用許可證。
-4. **如何檢查工作表的紙張尺寸是否自動？**
-   - 使用 `isAutomaticPaperSize()` 方法來自 `PageSetup` 一類 `Worksheet`。
-5. **使用 Aspose.Cells for Java 時常見問題有哪些？**
-   - 文件路徑不正確、缺少依賴項以及未正確管理資源。
+
+**什麼是 Aspose.Cells for Java？**  
+一個強大的庫，用於在 Java 應用程式中以程式設計方式管理 Excel 檔案。
+
+**如何在我的專案中設定 Aspose.Cells？**  
+使用 Maven 或 Gradle 來包含依賴項，並相應地配置您的專案。
+
+**我可以在不購買許可證的情況下使用 Aspose.Cells 嗎？**  
+是的，您可以從他們的網站上取得免費試用許可證。
+
+**如何檢查工作表的紙張尺寸是否自動？**  
+使用 `isAutomaticPaperSize()` 方法來自 `PageSetup` 一類 `Worksheet`。
+
+**使用 Aspose.Cells for Java 時常見問題有哪些？**  
+文件路徑不正確、缺少依賴項以及未正確管理資源。
 
 ## 資源
 欲了解更多信息，請瀏覽以下資源：

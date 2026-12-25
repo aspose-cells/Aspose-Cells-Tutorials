@@ -127,20 +127,20 @@ Vergessen Sie nicht, eine [kostenlose Testversion](https://releases.aspose.com/c
 
 ## FAQ-Bereich (H2)
 
-1. **F: Wie gehe ich beim Importieren mit Nullwerten in meinem Array um?**
-   - A: Aspose.Cells lässt Zellen leer, wenn der entsprechende Wert `null`.
+**Wie gehe ich beim Importieren mit Nullwerten in meinem Array um?**  
+Aspose.Cells lässt Zellen leer, wenn der entsprechende Wert `null`.
 
-2. **F: Kann ich Arrays in andere Blätter als „Blatt1“ importieren?**
-   - A: Ja, erstellen oder greifen Sie auf jedes Blatt zu, indem Sie `workbook.getWorksheets().add("SheetName")`.
+**Kann ich Arrays in andere Blätter als „Blatt1“ importieren?**  
+Ja, erstellen oder greifen Sie auf jedes Blatt zu, indem Sie `workbook.getWorksheets().add("SheetName")`.
 
-3. **F: Welche Probleme treten häufig beim Importieren großer Datensätze auf?**
-   - A: Der Speicherverbrauch ist ein häufiges Problem. Stellen Sie sicher, dass Ihrer JVM ausreichend Speicher zugewiesen wird.
+**Welche Probleme treten häufig beim Importieren großer Datensätze auf?**  
+Der Speicherverbrauch ist ein häufiges Problem. Stellen Sie sicher, dass Ihrer JVM ausreichend Speicher zugewiesen wird.
 
-4. **F: Gibt es Unterstützung für Nicht-String-Datentypen in Arrays?**
-   - A: Ja, Aspose.Cells unterstützt verschiedene Datentypen wie Ganzzahlen und Datumsangaben.
+**Gibt es Unterstützung für Nicht-String-Datentypen in Arrays?**  
+Ja, Aspose.Cells unterstützt verschiedene Datentypen wie Ganzzahlen und Datumsangaben.
 
-5. **F: Wie formatiere ich Zellen nach dem Importieren eines Arrays?**
-   - A: Verwenden Sie die `Style` Objekt, um die Formatierung nach dem Import anzuwenden mit `cells.get(rowIndex, colIndex).setStyle(style)`.
+**Wie formatiere ich Zellen nach dem Importieren eines Arrays?**  
+Verwenden Sie die `Style` Objekt, um die Formatierung nach dem Import anzuwenden mit `cells.get(rowIndex, colIndex).setStyle(style)`.
 
 ## Ressourcen
 - [Aspose.Cells Java-Dokumentation](https://reference.aspose.com/cells/java/)

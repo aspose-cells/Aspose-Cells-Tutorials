@@ -218,20 +218,20 @@ En maîtrisant Aspose.Cells pour Java, vous avez accès à de puissantes fonctio
 
 ## Section FAQ
 
-1. **Comment puis-je gérer efficacement des fichiers Excel volumineux ?**
-   - Utilisez les techniques de gestion de la mémoire Java et envisagez de diviser les tâches en morceaux plus petits si nécessaire.
+**Comment puis-je gérer efficacement des fichiers Excel volumineux ?**  
+Utilisez les techniques de gestion de la mémoire Java et envisagez de diviser les tâches en morceaux plus petits si nécessaire.
 
-2. **Aspose.Cells peut-il gérer des formules complexes lors de la conversion au format PDF ?**
-   - Oui, il conserve les calculs de formule dans le PDF résultant.
+**Aspose.Cells peut-il gérer des formules complexes lors de la conversion au format PDF ?**  
+Oui, il conserve les calculs de formule dans le PDF résultant.
 
-3. **Quels sont les problèmes courants lors du remplacement de texte dans les en-têtes/pieds de page ?**
-   - Assurez-vous que les délimiteurs dans les balises et les remplacements n'entrent pas en conflit avec le contenu réel.
+**Quels sont les problèmes courants lors du remplacement de texte dans les en-têtes/pieds de page ?**  
+Assurez-vous que les délimiteurs dans les balises et les remplacements n'entrent pas en conflit avec le contenu réel.
 
-4. **Existe-t-il un moyen d’automatiser la création de fichiers Excel à partir de zéro à l’aide d’Aspose.Cells ?**
-   - Absolument, vous pouvez créer par programmation de nouveaux classeurs et les remplir avec des données.
+**Existe-t-il un moyen d’automatiser la création de fichiers Excel à partir de zéro à l’aide d’Aspose.Cells ?**  
+Absolument, vous pouvez créer par programmation de nouveaux classeurs et les remplir avec des données.
 
-5. **Comment résoudre les erreurs lors de la conversion PDF ?**
-   - Vérifiez les éventuelles divergences dans les chemins d’accès aux fichiers ou les autorisations et assurez-vous que toutes les dépendances sont correctement configurées.
+**Comment résoudre les erreurs lors de la conversion PDF ?**  
+Vérifiez les éventuelles divergences dans les chemins d’accès aux fichiers ou les autorisations et assurez-vous que toutes les dépendances sont correctement configurées.
 
 ## Ressources
 

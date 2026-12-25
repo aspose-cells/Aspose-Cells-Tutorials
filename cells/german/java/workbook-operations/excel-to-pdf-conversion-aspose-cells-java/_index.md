@@ -129,16 +129,22 @@ Implementieren einer benutzerdefinierten `IStreamProvider` Mit Aspose.Cells für
 - Entdecken Sie zusätzliche Aspose.Cells-Funktionen für erweiterte Dokumentverarbeitungsfunktionen.
 Bereit für die Implementierung? Nutzen Sie unsere Ressourcen unten für weitere Anleitungen und Unterstützung!
 ## FAQ-Bereich
-1. **Wofür wird Aspose.Cells für Java verwendet?**
-   - Es handelt sich um eine Bibliothek, die die Bearbeitung von Excel-Dateien ermöglicht, einschließlich der Konvertierung in PDF mit benutzerdefinierter Ressourcenverwaltung.
-2. **Wie gehe ich mit großen Bildern bei meiner Excel-zu-PDF-Konvertierung um?**
-   - Optimieren Sie die Bildgröße vor dem Einbetten mit dem `IStreamProvider`.
-3. **Kann ich Aspose.Cells verwenden, ohne sofort eine Lizenz zu erwerben?**
-   - Ja, Sie können mit einer kostenlosen Testversion beginnen, um die Funktionen zu testen.
-4. **Welche Probleme treten häufig beim Konvertieren von Excel-Dateien in PDF auf?**
-   - Eine falsche Verwaltung der Ressourcen, falsche Dateipfade und eine unzureichende Speicherzuweisung sind häufige Fehler.
-5. **Wie integriere ich Aspose.Cells in meine bestehenden Java-Projekte?**
-   - Verwenden Sie Maven oder Gradle für die Abhängigkeitsverwaltung, wie im Setup-Abschnitt beschrieben.
+
+**Wofür wird Aspose.Cells für Java verwendet?**  
+Es handelt sich um eine Bibliothek, die die Bearbeitung von Excel-Dateien ermöglicht, einschließlich der Konvertierung in PDF mit benutzerdefinierter Ressourcenverwaltung.
+
+**Wie gehe ich mit großen Bildern bei meiner Excel-zu-PDF-Konvertierung um?**  
+Optimieren Sie die Bildgröße vor dem Einbetten mit dem `IStreamProvider`.
+
+**Kann ich Aspose.Cells verwenden, ohne sofort eine Lizenz zu erwerben?**  
+Ja, Sie können mit einer kostenlosen Testversion beginnen, um die Funktionen zu testen.
+
+**Welche Probleme treten häufig beim Konvertieren von Excel-Dateien in PDF auf?**  
+Eine falsche Verwaltung der Ressourcen, falsche Dateipfade und eine unzureichende Speicherzuweisung sind häufige Fehler.
+
+**Wie integriere ich Aspose.Cells in meine bestehenden Java-Projekte?**  
+Verwenden Sie Maven oder Gradle für die Abhängigkeitsverwaltung, wie im Setup-Abschnitt beschrieben.
+
 ## Ressourcen
 - **Dokumentation:** [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/java/)
 - **Herunterladen:** [Aspose.Cells-Versionen](https://releases.aspose.com/cells/java/)

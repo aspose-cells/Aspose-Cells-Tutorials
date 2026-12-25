@@ -172,16 +172,20 @@ Ontdek meer functies van Aspose.Cells door in de [documentatie](https://referenc
 
 ## FAQ-sectie
 
-1. **Hoe ga ik aan de slag met Aspose.Cells voor Java?**
-   - Begin met het instellen van de bibliotheek in uw project met behulp van Maven of Gradle, zoals hierboven weergegeven.
-2. **Kan ik meerdere stijlen op een cel toepassen?**
-   - Ja, u kunt verschillende stijlkenmerken instellen op de `Style` object voordat het op een cel wordt toegepast.
-3. **Wat moet ik doen als mijn werkmap te groot is voor het geheugen?**
-   - Overweeg om uw gegevens in kleinere delen te verwerken of het gebruik van bronnen te optimaliseren op basis van de hierboven beschreven prestatieoverwegingen.
-4. **Is er een manier om de functies van Aspose.Cells te testen zonder een licentie te kopen?**
-   - U kunt een tijdelijke vergunning verkrijgen bij de [Aspose-website](https://purchase.aspose.com/temporary-license/) om de volledige capaciteiten ervan te evalueren.
-5. **Kan ik Aspose.Cells integreren met andere Java-bibliotheken of -frameworks?**
-   - Ja, het is ontworpen met het oog op compatibiliteit en kan naadloos worden geïntegreerd in diverse Java-gebaseerde applicaties.
+**Hoe ga ik aan de slag met Aspose.Cells voor Java?**  
+Begin met het instellen van de bibliotheek in uw project met behulp van Maven of Gradle, zoals hierboven weergegeven.
+
+**Kan ik meerdere stijlen op een cel toepassen?**  
+Ja, u kunt verschillende stijlkenmerken instellen op de `Style` object voordat het op een cel wordt toegepast.
+
+**Wat moet ik doen als mijn werkmap te groot is voor het geheugen?**  
+Overweeg om uw gegevens in kleinere delen te verwerken of het gebruik van bronnen te optimaliseren op basis van de hierboven beschreven prestatieoverwegingen.
+
+**Is er een manier om de functies van Aspose.Cells te testen zonder een licentie te kopen?**  
+U kunt een tijdelijke vergunning verkrijgen bij de [Aspose-website](https://purchase.aspose.com/temporary-license/) om de volledige capaciteiten ervan te evalueren.
+
+**Kan ik Aspose.Cells integreren met andere Java-bibliotheken of -frameworks?**  
+Ja, het is ontworpen met het oog op compatibiliteit en kan naadloos worden geïntegreerd in diverse Java-gebaseerde applicaties.
 
 ## Bronnen
 - **Documentatie:** [Aspose.Cells Java-documentatie](https://reference.aspose.com/cells/java/)

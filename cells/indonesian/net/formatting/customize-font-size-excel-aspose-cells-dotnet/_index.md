@@ -106,16 +106,22 @@ Következő lépések:
 - Bereksperimen dengan pilihan gaya lain seperti warna, huruf tebal, atau miring
 Siap untuk menyelami lebih dalam? Cobalah menerapkan solusi ini dalam proyek Anda hari ini!
 ## GYIK szekció (H2)
-1. **Bagaimana cara mengubah gaya font selain ukuran?**
-   - Használat `style.Font.Bold`, `style.Font.Italic` untuk gaya tebal dan miring.
-2. **Bagaimana jika pembuatan direktori gagal?**
-   - Periksa izin berkas atau masalah ruang disk.
-3. **Az Aspose.Cells hatékonyan tudja kezelni a nagy Excel fájlokat?**
-   - Ya, ini dioptimalkan untuk menangani lembar kerja kompleks dengan kinerja tinggi.
-4. **Apakah ada dukungan untuk bahasa pemrograman lain selain C#?**
-   - Aspose.Cells mendukung berbagai bahasa yang kompatibel dengan .NET dan juga memiliki pustaka untuk Java, Python, dll.
-5. **Bagaimana cara menerapkan gaya ke beberapa sel sekaligus?**
-   - Gunakan pilihan loop atau rentang untuk menerapkan gaya pada beberapa sel secara bersamaan.
+
+**Bagaimana cara mengubah gaya font selain ukuran?**  
+Használat `style.Font.Bold`, `style.Font.Italic` untuk gaya tebal dan miring.
+
+**Bagaimana jika pembuatan direktori gagal?**  
+Periksa izin berkas atau masalah ruang disk.
+
+**Az Aspose.Cells hatékonyan tudja kezelni a nagy Excel fájlokat?**  
+Ya, ini dioptimalkan untuk menangani lembar kerja kompleks dengan kinerja tinggi.
+
+**Apakah ada dukungan untuk bahasa pemrograman lain selain C#?**  
+Aspose.Cells mendukung berbagai bahasa yang kompatibel dengan .NET dan juga memiliki pustaka untuk Java, Python, dll.
+
+**Bagaimana cara menerapkan gaya ke beberapa sel sekaligus?**  
+Gunakan pilihan loop atau rentang untuk menerapkan gaya pada beberapa sel secara bersamaan.
+
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)
 - [Aspose.Cells letöltése](https://releases.aspose.com/cells/net/)

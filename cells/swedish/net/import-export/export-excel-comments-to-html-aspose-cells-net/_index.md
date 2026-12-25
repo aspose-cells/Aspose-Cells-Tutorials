@@ -131,16 +131,21 @@ Du har nu lärt dig hur du exporterar kommentarer från en Excel-fil till HTML m
 **Uppmaning till handling**Implementera den här lösningen i dina projekt för att effektivisera hur du delar Excel-data online!
 
 ## FAQ-sektion
-1. **Vad är Aspose.Cells för .NET?**
-   - Ett bibliotek som gör det möjligt för .NET-utvecklare att arbeta med Excel-filer programmatiskt.
-2. **Hur hanterar jag licensiering för produktionsanvändning?**
-   - Köp en licens via den officiella Aspose-webbplatsen.
-3. **Kan jag exportera andra element tillsammans med kommentarer?**
-   - Ja, utforska `HtmlSaveOptions` för att anpassa dina exportbehov.
-4. **Vad händer om min Excel-fil är väldigt stor?**
-   - Överväg att optimera minnesanvändningen och bearbetningen i bitar om det behövs.
-5. **Var kan jag hitta support för Aspose.Cells-problem?**
-   - Besök Aspose-forumet eller konsultera den officiella dokumentationen på [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/).
+
+**Vad är Aspose.Cells för .NET?**  
+Ett bibliotek som gör det möjligt för .NET-utvecklare att arbeta med Excel-filer programmatiskt.
+
+**Hur hanterar jag licensiering för produktionsanvändning?**  
+Köp en licens via den officiella Aspose-webbplatsen.
+
+**Kan jag exportera andra element tillsammans med kommentarer?**  
+Ja, utforska `HtmlSaveOptions` för att anpassa dina exportbehov.
+
+**Vad händer om min Excel-fil är väldigt stor?**  
+Överväg att optimera minnesanvändningen och bearbetningen i bitar om det behövs.
+
+**Var kan jag hitta support för Aspose.Cells-problem?**  
+Besök Aspose-forumet eller konsultera den officiella dokumentationen på [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/).
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/cells/net/)

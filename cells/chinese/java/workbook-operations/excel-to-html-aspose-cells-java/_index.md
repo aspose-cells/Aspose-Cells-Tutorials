@@ -114,16 +114,21 @@ workbook.save(outDir + "EToHPPOption_out.html", options);
 准备好转换您自己的电子表格了吗？立即将上述步骤集成到您的项目中！
 
 ## 常见问题解答部分
-1. **Aspose.Cells for Java 用于什么？**
-   - 它是一个有助于在 Java 应用程序中创建、操作和转换 Excel 文件的库。
-2. **如何确保我的 HTML 输出保持格式？**
-   - 使用 `HtmlSaveOptions` 和 `setPresentationPreference(true)` 增强 HTML 文件的视觉呈现效果。
-3. **Aspose.Cells 能有效处理大型 Excel 文件吗？**
-   - 是的，通过使用流式 API 和优化 Java 中的内存管理。
-4. **可以将多张表转换为单独的 HTML 页面吗？**
-   - 虽然这里没有直接介绍，但您可以遍历每个工作表并使用其特定选项单独保存它们。
-5. **如何解决 Aspose.Cells 的常见问题？**
-   - 检查 [Aspose 支持论坛](https://forum.aspose.com/c/cells/9) 寻求解决方案或联系他们的支持团队。
+
+**Aspose.Cells for Java 用于什么？**  
+它是一个有助于在 Java 应用程序中创建、操作和转换 Excel 文件的库。
+
+**如何确保我的 HTML 输出保持格式？**  
+使用 `HtmlSaveOptions` 和 `setPresentationPreference(true)` 增强 HTML 文件的视觉呈现效果。
+
+**Aspose.Cells 能有效处理大型 Excel 文件吗？**  
+是的，通过使用流式 API 和优化 Java 中的内存管理。
+
+**可以将多张表转换为单独的 HTML 页面吗？**  
+虽然这里没有直接介绍，但您可以遍历每个工作表并使用其特定选项单独保存它们。
+
+**如何解决 Aspose.Cells 的常见问题？**  
+检查 [Aspose 支持论坛](https://forum.aspose.com/c/cells/9) 寻求解决方案或联系他们的支持团队。
 
 ## 资源
 - **文档**： [Aspose.Cells Java参考](https://reference.aspose.com/cells/java/)

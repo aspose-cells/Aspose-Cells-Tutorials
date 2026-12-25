@@ -176,20 +176,20 @@ A lo largo de esta guía, ha aprendido a usar Aspose.Cells para .NET eficazmente
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cuál es la diferencia entre XPS y PDF?**
-   - Ambos son formatos de documentos con diseño fijo, pero XPS está más alineado con la arquitectura de impresión de Windows.
+**¿Cuál es la diferencia entre XPS y PDF?**  
+Ambos son formatos de documentos con diseño fijo, pero XPS está más alineado con la arquitectura de impresión de Windows.
 
-2. **¿Puedo convertir Excel a otros formatos de imagen usando Aspose.Cells?**
-   - Sí, puedes configurarlo `ImageOrPrintOptions` para guardar en varios formatos de imagen como PNG o JPEG.
+**¿Puedo convertir Excel a otros formatos de imagen usando Aspose.Cells?**  
+Sí, puedes configurarlo `ImageOrPrintOptions` para guardar en varios formatos de imagen como PNG o JPEG.
 
-3. **¿Cómo gestionar las licencias para aplicaciones a gran escala?**
-   - Para uso empresarial, considere comprar una licencia comercial de [Supongamos](https://purchase.aspose.com/buy).
+**¿Cómo gestionar las licencias para aplicaciones a gran escala?**  
+Para uso empresarial, considere comprar una licencia comercial de [Supongamos](https://purchase.aspose.com/buy).
 
-4. **¿Existen limitaciones al renderizar libros de trabajo grandes?**
-   - La representación de libros de trabajo muy grandes puede requerir optimizaciones para administrar el uso de memoria de manera efectiva.
+**¿Existen limitaciones al renderizar libros de trabajo grandes?**  
+La representación de libros de trabajo muy grandes puede requerir optimizaciones para administrar el uso de memoria de manera efectiva.
 
-5. **¿Cómo puedo solucionar problemas con Aspose.Cells?**
-   - Consulte la documentación completa o póngase en contacto con el [Foro de la comunidad Aspose](https://forum.aspose.com/c/cells/9) para soporte.
+**¿Cómo puedo solucionar problemas con Aspose.Cells?**  
+Consulte la documentación completa o póngase en contacto con el [Foro de la comunidad Aspose](https://forum.aspose.com/c/cells/9) para soporte.
 
 ## Recursos
 

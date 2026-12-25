@@ -156,16 +156,21 @@ Die Leistungsoptimierung bei der Arbeit mit großen Excel-Dateien ist unerlässl
 Mit Aspose.Cells für Java verfügen Sie über ein leistungsstarkes Toolset für die Bearbeitung von Excel-Dateien. Ob Automatisierung von Berichten oder Datenkonsolidierung – diese Fähigkeiten können Ihren Workflow erheblich optimieren. Um die Funktionen von Aspose.Cells weiter zu erkunden, sollten Sie einen Blick auf die [offizielle Dokumentation](https://reference.aspose.com/cells/java/).
 
 ## FAQ-Bereich
-1. **Wie gehe ich mit Fehlern beim Laden von Dateien um?**
-   - Verwenden Sie Try-Catch-Blöcke, um Ausnahmen zu verwalten, wie z. B. `FileNotFoundException`.
-2. **Kann ich Excel-Dateien mit Aspose.Cells in andere Formate konvertieren?**
-   - Ja, Aspose.Cells unterstützt den Export von Arbeitsmappen in verschiedene Formate wie PDF und CSV.
-3. **Was soll ich tun, wenn meine Arbeitsblattnamen Leerzeichen enthalten?**
-   - Verwenden Sie Anführungszeichen um den Blattnamen, wenn Sie Methoden wie `addCopy`.
-4. **Ist es möglich, Excel-Dateien zu bearbeiten, ohne sie zuerst auf der Festplatte zu speichern?**
-   - Ja, Sie können mithilfe der Unterstützung von Aspose.Cells für die In-Memory-Dateiverwaltung direkt mit Streams arbeiten.
-5. **Wie stelle ich sicher, dass meine Anwendung mit großen Excel-Dateien effizient skaliert?**
-   - Optimieren Sie, indem Sie unnötige Vorgänge reduzieren und Stapelverarbeitungstechniken nutzen.
+
+**Wie gehe ich mit Fehlern beim Laden von Dateien um?**  
+Verwenden Sie Try-Catch-Blöcke, um Ausnahmen zu verwalten, wie z. B. `FileNotFoundException`.
+
+**Kann ich Excel-Dateien mit Aspose.Cells in andere Formate konvertieren?**  
+Ja, Aspose.Cells unterstützt den Export von Arbeitsmappen in verschiedene Formate wie PDF und CSV.
+
+**Was soll ich tun, wenn meine Arbeitsblattnamen Leerzeichen enthalten?**  
+Verwenden Sie Anführungszeichen um den Blattnamen, wenn Sie Methoden wie `addCopy`.
+
+**Ist es möglich, Excel-Dateien zu bearbeiten, ohne sie zuerst auf der Festplatte zu speichern?**  
+Ja, Sie können mithilfe der Unterstützung von Aspose.Cells für die In-Memory-Dateiverwaltung direkt mit Streams arbeiten.
+
+**Wie stelle ich sicher, dass meine Anwendung mit großen Excel-Dateien effizient skaliert?**  
+Optimieren Sie, indem Sie unnötige Vorgänge reduzieren und Stapelverarbeitungstechniken nutzen.
 
 ## Ressourcen
 Zur weiteren Erkundung:

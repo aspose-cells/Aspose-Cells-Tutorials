@@ -166,20 +166,20 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách khởi tạo 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để cài đặt Aspose.Cells cho .NET?**
-   - Sử dụng .NET CLI hoặc Package Manager như minh họa ở trên.
+**Làm thế nào để cài đặt Aspose.Cells cho .NET?**  
+Sử dụng .NET CLI hoặc Package Manager như minh họa ở trên.
 
-2. **Có những tùy chọn cấp phép nào cho Aspose.Cells?**
-   - Các tùy chọn bao gồm dùng thử miễn phí, giấy phép tạm thời và mua để sử dụng lâu dài.
+**Có những tùy chọn cấp phép nào cho Aspose.Cells?**  
+Các tùy chọn bao gồm dùng thử miễn phí, giấy phép tạm thời và mua để sử dụng lâu dài.
 
-3. **Tôi có thể xác thực dữ liệu trong các tệp Excel được tạo bởi phần mềm khác không?**
-   - Có, Aspose.Cells hỗ trợ nhiều định dạng Excel khác nhau.
+**Tôi có thể xác thực dữ liệu trong các tệp Excel được tạo bởi phần mềm khác không?**  
+Có, Aspose.Cells hỗ trợ nhiều định dạng Excel khác nhau.
 
-4. **Có thể tự động kiểm tra xác thực cho nhiều ô cùng lúc không?**
-   - Mặc dù hướng dẫn này tập trung vào các ô đơn lẻ, bạn có thể mở rộng logic để xử lý nhiều ô và xác thực.
+**Có thể tự động kiểm tra xác thực cho nhiều ô cùng lúc không?**  
+Mặc dù hướng dẫn này tập trung vào các ô đơn lẻ, bạn có thể mở rộng logic để xử lý nhiều ô và xác thực.
 
-5. **Làm thế nào để khắc phục lỗi trong quá trình xác thực dữ liệu?**
-   - Đảm bảo tệp Excel của bạn có thiết lập các quy tắc xác thực phù hợp và kiểm tra lại mã để đảm bảo tính nhất quán về mặt logic.
+**Làm thế nào để khắc phục lỗi trong quá trình xác thực dữ liệu?**  
+Đảm bảo tệp Excel của bạn có thiết lập các quy tắc xác thực phù hợp và kiểm tra lại mã để đảm bảo tính nhất quán về mặt logic.
 
 ## Tài nguyên
 

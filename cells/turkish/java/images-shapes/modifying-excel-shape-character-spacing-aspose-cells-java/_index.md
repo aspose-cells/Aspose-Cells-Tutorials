@@ -153,16 +153,21 @@ Tebrikler! Excel çalışma kitabını nasıl yükleyeceğinizi, şekillere nas�
 Bu teknikleri bugün projelerinize uygulamaya çalışın!
 
 ## SSS Bölümü
-1. **Karakter aralığı ile satır aralığı arasındaki fark nedir?**
-   - Karakter aralığı, karakterler arasındaki boşluğu ayarlar; satır aralığı, metin satırları arasındaki boşluğu ayarlar.
-2. **Aspose.Cells'i diğer programlama dilleriyle birlikte kullanabilir miyim?**
-   - Evet, Aspose .NET, C++, Python vb. için kütüphaneler sunuyor.
-3. **Aspose.Cells kullanmaya başlamak için lisans gerekli mi?**
-   - Ücretsiz deneme sürümü mevcut, ancak tüm özelliklerden yararlanmak için satın alınmış veya geçici bir lisansa ihtiyacınız olacak.
-4. **Aspose.Cells ile büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**
-   - Bellek yönetimi tekniklerini kullanın ve Java ortam ayarlarınızı iyileştirmeyi düşünün.
-5. **Karakter aralığının yanı sıra diğer metin özelliklerini de özelleştirebilir miyim?**
-   - Kesinlikle! Aspose.Cells'deki benzer yöntemleri kullanarak yazı tipi boyutunu, rengini, stilini ve daha fazlasını değiştirebilirsiniz.
+
+**Karakter aralığı ile satır aralığı arasındaki fark nedir?**  
+Karakter aralığı, karakterler arasındaki boşluğu ayarlar; satır aralığı, metin satırları arasındaki boşluğu ayarlar.
+
+**Aspose.Cells'i diğer programlama dilleriyle birlikte kullanabilir miyim?**  
+Evet, Aspose .NET, C++, Python vb. için kütüphaneler sunuyor.
+
+**Aspose.Cells kullanmaya başlamak için lisans gerekli mi?**  
+Ücretsiz deneme sürümü mevcut, ancak tüm özelliklerden yararlanmak için satın alınmış veya geçici bir lisansa ihtiyacınız olacak.
+
+**Aspose.Cells ile büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**  
+Bellek yönetimi tekniklerini kullanın ve Java ortam ayarlarınızı iyileştirmeyi düşünün.
+
+**Karakter aralığının yanı sıra diğer metin özelliklerini de özelleştirebilir miyim?**  
+Kesinlikle! Aspose.Cells'deki benzer yöntemleri kullanarak yazı tipi boyutunu, rengini, stilini ve daha fazlasını değiştirebilirsiniz.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/java/)

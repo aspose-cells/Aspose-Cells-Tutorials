@@ -133,16 +133,21 @@ Dalam tutorial ini, kami mengeksplorasi bagaimana Aspose.Cells untuk .NET dapat 
 **Következő lépések**: Bereksperimenlah dengan fungsionalitas Aspose.Cells lainnya atau jelajahi fitur yang lebih canggih seperti manipulasi data dan pembuatan bagan.
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells .NET-hez?**
-   - Pustaka yang memungkinkan pengembang untuk membuat, memodifikasi, dan mengonversi file Excel secara terprogram.
-2. **Bagaimana cara menerapkan pengaturan proteksi ke seluruh buku kerja?**
-   - Lindungi lembar individu menggunakan `worksheet.Protection` properti seperti yang ditunjukkan di atas.
-3. **Használhatom az Aspose.Cells-t más programozási nyelvekkel?**
-   - Ya, Aspose menawarkan versi untuk Java, C++, dan banyak lagi.
-4. **Milyen fájlformátumokat támogat az Aspose.Cells?**
-   - Mendukung XLS, XLSX, CSV, HTML, PDF, dan banyak lainnya.
-5. **Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**
-   - Gunakan FileStreams untuk mengelola penggunaan memori secara efektif selama pemrosesan.
+
+**Mi az Aspose.Cells .NET-hez?**  
+Pustaka yang memungkinkan pengembang untuk membuat, memodifikasi, dan mengonversi file Excel secara terprogram.
+
+**Bagaimana cara menerapkan pengaturan proteksi ke seluruh buku kerja?**  
+Lindungi lembar individu menggunakan `worksheet.Protection` properti seperti yang ditunjukkan di atas.
+
+**Használhatom az Aspose.Cells-t más programozási nyelvekkel?**  
+Ya, Aspose menawarkan versi untuk Java, C++, dan banyak lagi.
+
+**Milyen fájlformátumokat támogat az Aspose.Cells?**  
+Mendukung XLS, XLSX, CSV, HTML, PDF, dan banyak lainnya.
+
+**Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**  
+Gunakan FileStreams untuk mengelola penggunaan memori secara efektif selama pemrosesan.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells .NET dokumentációhoz](https://reference.aspose.com/cells/net/)

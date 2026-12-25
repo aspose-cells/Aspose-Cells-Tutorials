@@ -196,20 +196,20 @@ Door Aspose.Cells voor Java onder de knie te krijgen, heb je geleerd hoe je kolo
 
 ## FAQ-sectie
 
-1. **Wat is het maximale aantal kolommen dat ik kan ontgrendelen?**
-   - U kunt maximaal 256 kolommen ontgrendelen met een lus van 0 tot 255.
+**Wat is het maximale aantal kolommen dat ik kan ontgrendelen?**  
+U kunt maximaal 256 kolommen ontgrendelen met een lus van 0 tot 255.
 
-2. **Hoe pas ik stijlen op meerdere werkbladen tegelijk toe?**
-   - Doorloop elk werkblad in uw werkmap en pas de gewenste stijlen afzonderlijk toe.
+**Hoe pas ik stijlen op meerdere werkbladen tegelijk toe?**  
+Doorloop elk werkblad in uw werkmap en pas de gewenste stijlen afzonderlijk toe.
 
-3. **Kan Aspose.Cells zowel rijen als kolommen tegelijkertijd beschermen?**
-   - Ja, u kunt voor beide dimensies beveiliging instellen met behulp van geschikte methoden voor rijen en kolommen.
+**Kan Aspose.Cells zowel rijen als kolommen tegelijkertijd beschermen?**  
+Ja, u kunt voor beide dimensies beveiliging instellen met behulp van geschikte methoden voor rijen en kolommen.
 
-4. **Wat zijn enkele veelvoorkomende valkuilen bij het beveiligen van werkbladen?**
-   - Zorg ervoor dat de wachtwoordbeveiliging niet is uitgeschakeld als u de toegang verder wilt beperken.
+**Wat zijn enkele veelvoorkomende valkuilen bij het beveiligen van werkbladen?**  
+Zorg ervoor dat de wachtwoordbeveiliging niet is uitgeschakeld als u de toegang verder wilt beperken.
 
-5. **Hoe verwerkt Aspose.Cells grote Excel-bestanden in Java-toepassingen?**
-   - Het geheugen wordt efficiënt beheerd, maar u kunt overwegen uw code te optimaliseren om de verwerkingstijd bij zeer grote datasets te verkorten.
+**Hoe verwerkt Aspose.Cells grote Excel-bestanden in Java-toepassingen?**  
+Het geheugen wordt efficiënt beheerd, maar u kunt overwegen uw code te optimaliseren om de verwerkingstijd bij zeer grote datasets te verkorten.
 
 ## Bronnen
 - [Aspose.Cells-documentatie](https://reference.aspose.com/cells/java/)

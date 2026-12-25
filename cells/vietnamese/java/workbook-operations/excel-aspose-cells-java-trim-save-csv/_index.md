@@ -129,16 +129,21 @@ Chúng tôi đã khám phá cách tận dụng các tính năng mạnh mẽ củ
 Để khám phá sâu hơn, hãy cân nhắc tìm hiểu thêm các chức năng nâng cao hơn do Aspose.Cells cung cấp.
 
 ## Phần Câu hỏi thường gặp
-1. **Yêu cầu hệ thống để sử dụng Aspose.Cells trong Java là gì?**
-   - JDK 8 trở lên và bất kỳ IDE hiện đại nào như IntelliJ IDEA hoặc Eclipse.
-2. **Làm thế nào tôi có thể nhận được bản dùng thử miễn phí Aspose.Cells cho Java?**
-   - Tải xuống trực tiếp từ [Trang phát hành của Aspose](https://releases.aspose.com/cells/java/).
-3. **Aspose.Cells có thể xử lý các tệp Excel lớn một cách hiệu quả không?**
-   - Có, nhưng việc theo dõi việc sử dụng bộ nhớ và tối ưu hóa đường dẫn mã là rất quan trọng.
-4. **Tôi có thể chuyển đổi Excel sang định dạng nào bằng Aspose.Cells?**
-   - Ngoài CSV, bạn có thể lưu dưới dạng XLSX, PDF, HTML, v.v.
-5. **Tôi phải xử lý các hàng và cột trống như thế nào khi lưu vào CSV?**
-   - Sử dụng `TxtSaveOptions` với `setTrimLeadingBlankRowAndColumn(true)` để có tùy chọn cắt tỉa.
+
+**Yêu cầu hệ thống để sử dụng Aspose.Cells trong Java là gì?**  
+JDK 8 trở lên và bất kỳ IDE hiện đại nào như IntelliJ IDEA hoặc Eclipse.
+
+**Làm thế nào tôi có thể nhận được bản dùng thử miễn phí Aspose.Cells cho Java?**  
+Tải xuống trực tiếp từ [Trang phát hành của Aspose](https://releases.aspose.com/cells/java/).
+
+**Aspose.Cells có thể xử lý các tệp Excel lớn một cách hiệu quả không?**  
+Có, nhưng việc theo dõi việc sử dụng bộ nhớ và tối ưu hóa đường dẫn mã là rất quan trọng.
+
+**Tôi có thể chuyển đổi Excel sang định dạng nào bằng Aspose.Cells?**  
+Ngoài CSV, bạn có thể lưu dưới dạng XLSX, PDF, HTML, v.v.
+
+**Tôi phải xử lý các hàng và cột trống như thế nào khi lưu vào CSV?**  
+Sử dụng `TxtSaveOptions` với `setTrimLeadingBlankRowAndColumn(true)` để có tùy chọn cắt tỉa.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/cells/java/)

@@ -120,20 +120,20 @@ Langkah selanjutnya termasuk bereksperimen dengan kueri penelusuran yang lebih k
 
 ## GYIK szekció
 
-1. **Hogyan telepíthetem az Aspose.Cells for .NET-et?**
-   - Gunakan perintah CLI atau Package Manager yang disediakan untuk menambahkan Aspose.Cells ke proyek Anda.
-   
-2. **Mi az `LookInType` digunakan untuk di `FindOptions`?**
-   - Ini menentukan di mana pencarian harus difokuskan, seperti dalam rumus.
+**Hogyan telepíthetem az Aspose.Cells for .NET-et?**  
+Gunakan perintah CLI atau Package Manager yang disediakan untuk menambahkan Aspose.Cells ke proyek Anda.
 
-3. **Bisakah saya menemukan beberapa kemunculan suatu rumus?**
-   - Ya, dengan mengulang hasil dari `Find` metode dan penyesuaian parameter.
-   
-4. **Mungkinkah menangani berkas Excel berukuran besar secara efisien dengan Aspose.Cells?**
-   - Ya, dengan menerapkan kiat kinerja seperti pemrosesan batch dan mengoptimalkan penggunaan memori.
+**Mi az `LookInType` digunakan untuk di `FindOptions`?**  
+Ini menentukan di mana pencarian harus difokuskan, seperti dalam rumus.
 
-5. **Apa saja masalah umum saat mencari rumus?**
-   - Pastikan konfigurasi yang tepat `FindOptions` dan memverifikasi sintaksis rumus yang tepat.
+**Bisakah saya menemukan beberapa kemunculan suatu rumus?**  
+Ya, dengan mengulang hasil dari `Find` metode dan penyesuaian parameter.
+
+**Mungkinkah menangani berkas Excel berukuran besar secara efisien dengan Aspose.Cells?**  
+Ya, dengan menerapkan kiat kinerja seperti pemrosesan batch dan mengoptimalkan penggunaan memori.
+
+**Apa saja masalah umum saat mencari rumus?**  
+Pastikan konfigurasi yang tepat `FindOptions` dan memverifikasi sintaksis rumus yang tepat.
 
 ## Erőforrás
 

@@ -110,16 +110,21 @@ Med den här guiden har du öppnat upp potentialen att effektivt ladda och spara
 **Nästa steg**Utforska fler funktioner i Aspose.Cells genom att dyka ner i dess omfattande dokumentation och experimentera med olika filformat.
 
 ## FAQ-sektion
-1. **Vad är Aspose.Cells?**
-   - Ett omfattande bibliotek för Excel-bearbetning inom .NET-applikationer.
-2. **Hur hanterar jag stora Excel-filer?**
-   - Använd strömmande data för att bearbeta data i bitar, vilket minskar minnesbehovet.
-3. **Kan jag ladda lösenordsskyddade Excel-filer?**
-   - Ja, använd `Workbook` konstruktör med en `LoadOptions` objekt som anger lösenordet.
-4. **Finns det stöd för andra filformat förutom HTML?**
-   - Aspose.Cells stöder olika format som PDF, CSV och bildfiler.
-5. **Vad händer om jag stöter på ett licensfel under testningen?**
-   - Se till att du har konfigurerat din testversion eller tillfälliga licens korrekt i projektet.
+
+**Vad är Aspose.Cells?**  
+Ett omfattande bibliotek för Excel-bearbetning inom .NET-applikationer.
+
+**Hur hanterar jag stora Excel-filer?**  
+Använd strömmande data för att bearbeta data i bitar, vilket minskar minnesbehovet.
+
+**Kan jag ladda lösenordsskyddade Excel-filer?**  
+Ja, använd `Workbook` konstruktör med en `LoadOptions` objekt som anger lösenordet.
+
+**Finns det stöd för andra filformat förutom HTML?**  
+Aspose.Cells stöder olika format som PDF, CSV och bildfiler.
+
+**Vad händer om jag stöter på ett licensfel under testningen?**  
+Se till att du har konfigurerat din testversion eller tillfälliga licens korrekt i projektet.
 
 ## Resurser
 - **Dokumentation**: [Aspose.Cells för .NET-dokumentation](https://reference.aspose.com/cells/net/)

@@ -139,20 +139,21 @@ Je hebt geleerd hoe je Aspose.Cells voor .NET kunt gebruiken om Excel-sheets naa
 Klaar om aan de slag te gaan? Volg deze stappen en ontdek hoe ze je datapresentatie kunnen stroomlijnen!
 
 ## FAQ-sectie
-1. **Waarvoor wordt Aspose.Cells voor .NET gebruikt?**
-   - Het is een krachtige bibliotheek voor het programmatisch beheren van Excel-bestanden, waarmee u complexe bewerkingen kunt uitvoeren, zoals het weergeven van werkbladen als afbeeldingen.
 
-2. **Hoe verkrijg ik een tijdelijke licentie voor Aspose.Cells?**
-   - U kunt een verzoek indienen [tijdelijke licentie](https://purchase.aspose.com/temporary-license/) om de volledige functies te ontgrendelen voor proefdoeleinden.
+**Waarvoor wordt Aspose.Cells voor .NET gebruikt?**  
+Het is een krachtige bibliotheek voor het programmatisch beheren van Excel-bestanden, waarmee u complexe bewerkingen kunt uitvoeren, zoals het weergeven van werkbladen als afbeeldingen.
 
-3. **Kan ik specifieke pagina's van een Excel-bestand omzetten in afbeeldingen?**
-   - Ja, door in te stellen `PageIndex` En `PageCount` in de `ImageOrPrintOptions`.
+**Hoe verkrijg ik een tijdelijke licentie voor Aspose.Cells?**  
+U kunt een verzoek indienen [tijdelijke licentie](https://purchase.aspose.com/temporary-license/) om de volledige functies te ontgrendelen voor proefdoeleinden.
 
-4. **Welke afbeeldingformaten worden ondersteund voor rendering?**
-   - Aspose.Cells ondersteunt verschillende formaten, zoals PNG, JPEG, BMP, etc.
+**Kan ik specifieke pagina's van een Excel-bestand omzetten in afbeeldingen?**  
+Ja, door in te stellen `PageIndex` En `PageCount` in de `ImageOrPrintOptions`.
 
-5. **Hoe zorg ik voor optimale prestaties bij het gebruik van Aspose.Cells?**
-   - Beheer het geheugen door objecten te verwijderen en grote bestanden in beheersbare delen te verwerken.
+**Welke afbeeldingformaten worden ondersteund voor rendering?**  
+Aspose.Cells ondersteunt verschillende formaten, zoals PNG, JPEG, BMP, etc.
+
+**Hoe zorg ik voor optimale prestaties bij het gebruik van Aspose.Cells?**  
+Beheer het geheugen door objecten te verwijderen en grote bestanden in beheersbare delen te verwerken.
 
 ### Bronnen
 - [Aspose.Cells .NET-documentatie](https://reference.aspose.com/cells/net/)

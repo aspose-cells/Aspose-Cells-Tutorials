@@ -189,20 +189,20 @@ Pronto para começar? Explore nossos recursos e comece a implementar essas solu�
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.Cells para .NET?**
-   - Uma biblioteca que permite que você trabalhe com arquivos do Excel em seus aplicativos .NET, oferecendo uma ampla gama de funcionalidades, incluindo pesquisa em células.
+**O que é Aspose.Cells para .NET?**  
+Uma biblioteca que permite que você trabalhe com arquivos do Excel em seus aplicativos .NET, oferecendo uma ampla gama de funcionalidades, incluindo pesquisa em células.
 
-2. **Como instalo o Aspose.Cells no meu projeto?**
-   - Use o .NET CLI ou o Gerenciador de Pacotes, conforme mostrado acima, para adicioná-lo às dependências do seu projeto.
+**Como instalo o Aspose.Cells no meu projeto?**  
+Use o .NET CLI ou o Gerenciador de Pacotes, conforme mostrado acima, para adicioná-lo às dependências do seu projeto.
 
-3. **Posso usar o Aspose.Cells gratuitamente?**
-   - Sim, você pode começar com uma avaliação gratuita, mas precisará de uma licença para obter funcionalidade e suporte completos.
+**Posso usar o Aspose.Cells gratuitamente?**  
+Sim, você pode começar com uma avaliação gratuita, mas precisará de uma licença para obter funcionalidade e suporte completos.
 
-4. **Quais são alguns problemas comuns ao usar FindOptions?**
-   - Assegurar que o `LookInType` e `LookAtType` as configurações estão alinhadas com seus critérios de pesquisa para evitar resultados inesperados.
+**Quais são alguns problemas comuns ao usar FindOptions?**  
+Assegurar que o `LookInType` e `LookAtType` as configurações estão alinhadas com seus critérios de pesquisa para evitar resultados inesperados.
 
-5. **Como otimizo o desempenho ao pesquisar arquivos grandes do Excel?**
-   - Concentre-se em pesquisas direcionadas, gerencie a memória com sabedoria e use práticas de codificação eficientes.
+**Como otimizo o desempenho ao pesquisar arquivos grandes do Excel?**  
+Concentre-se em pesquisas direcionadas, gerencie a memória com sabedoria e use práticas de codificação eficientes.
 
 ## Recursos
 

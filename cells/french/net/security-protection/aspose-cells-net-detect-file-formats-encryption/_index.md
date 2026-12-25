@@ -133,16 +133,21 @@ Vous maîtrisez désormais la détection des formats de fichiers et la vérifica
 Essayez de mettre en œuvre ces techniques dans vos projets dès aujourd’hui et voyez la différence qu’elles peuvent faire !
 
 ## Section FAQ
-1. **Comment gérer les formats de fichiers non pris en charge ?**
-   - Consultez la documentation Aspose.Cells pour obtenir des mises à jour sur les formats pris en charge ou convertissez les fichiers dans un format compatible à l'aide d'outils tiers.
-2. **Puis-je automatiser les contrôles de chiffrement dans les processus par lots ?**
-   - Oui, utilisez des boucles et des collections pour traiter plusieurs fichiers simultanément, en vous assurant que l'état de cryptage de chacun est vérifié.
-3. **Que se passe-t-il si mon application plante lors de la détection des formats de fichiers ?**
-   - Assurez-vous d'utiliser la dernière version d'Aspose.Cells. Consultez les journaux d'erreurs pour détecter d'éventuels problèmes spécifiques liés aux chemins de fichiers ou aux formats non pris en charge.
-4. **Est-il possible d'intégrer Aspose.Cells avec d'autres services de données ?**
-   - Absolument ! Utilisez les API et les SDK fournis par des services comme Azure, AWS ou Google Cloud pour améliorer les fonctionnalités.
-5. **Quelle est la durée de validité de l'essai gratuit d'Aspose.Cells ?**
-   - L'essai gratuit vous donne accès à toutes les fonctionnalités pendant une période limitée, généralement de 30 jours. Vous pouvez ensuite envisager d'obtenir une licence temporaire pour une évaluation plus longue.
+
+**Comment gérer les formats de fichiers non pris en charge ?**  
+Consultez la documentation Aspose.Cells pour obtenir des mises à jour sur les formats pris en charge ou convertissez les fichiers dans un format compatible à l'aide d'outils tiers.
+
+**Puis-je automatiser les contrôles de chiffrement dans les processus par lots ?**  
+Oui, utilisez des boucles et des collections pour traiter plusieurs fichiers simultanément, en vous assurant que l'état de cryptage de chacun est vérifié.
+
+**Que se passe-t-il si mon application plante lors de la détection des formats de fichiers ?**  
+Assurez-vous d'utiliser la dernière version d'Aspose.Cells. Consultez les journaux d'erreurs pour détecter d'éventuels problèmes spécifiques liés aux chemins de fichiers ou aux formats non pris en charge.
+
+**Est-il possible d'intégrer Aspose.Cells avec d'autres services de données ?**  
+Absolument ! Utilisez les API et les SDK fournis par des services comme Azure, AWS ou Google Cloud pour améliorer les fonctionnalités.
+
+**Quelle est la durée de validité de l'essai gratuit d'Aspose.Cells ?**  
+L'essai gratuit vous donne accès à toutes les fonctionnalités pendant une période limitée, généralement de 30 jours. Vous pouvez ensuite envisager d'obtenir une licence temporaire pour une évaluation plus longue.
 
 ## Ressources
 - [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/)

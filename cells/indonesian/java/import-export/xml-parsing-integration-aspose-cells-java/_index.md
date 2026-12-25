@@ -177,16 +177,20 @@ Bereksperimenlah dengan struktur XML yang lebih kompleks atau format lain yang d
 
 ## GYIK szekció
 
-1. **Bagaimana cara menangani file XML berukuran besar?**
-   - Gunakan parser streaming seperti SAX untuk efisiensi.
-2. **Dapatkah saya mengintegrasikan format data lain dengan Aspose.Cells?**
-   - Ya, ia mendukung CSV dan JSON antara lain.
-3. **Bagaimana jika string XML rusak?**
-   - Terapkan penanganan kesalahan untuk menangkap pengecualian penguraian.
-4. **Hogyan frissíthetem az Aspose.Cells könyvtáramat?**
-   - Periksa pembaruan pada alat manajemen ketergantungan Anda (Maven/Gradle).
-5. **Apakah Aspose.Cells cocok untuk aplikasi perusahaan?**
-   - Tentu saja, ia dirancang dengan mempertimbangkan kinerja dan skalabilitas.
+**Bagaimana cara menangani file XML berukuran besar?**  
+Gunakan parser streaming seperti SAX untuk efisiensi.
+
+**Dapatkah saya mengintegrasikan format data lain dengan Aspose.Cells?**  
+Ya, ia mendukung CSV dan JSON antara lain.
+
+**Bagaimana jika string XML rusak?**  
+Terapkan penanganan kesalahan untuk menangkap pengecualian penguraian.
+
+**Hogyan frissíthetem az Aspose.Cells könyvtáramat?**  
+Periksa pembaruan pada alat manajemen ketergantungan Anda (Maven/Gradle).
+
+**Apakah Aspose.Cells cocok untuk aplikasi perusahaan?**  
+Tentu saja, ia dirancang dengan mempertimbangkan kinerja dan skalabilitas.
 
 ## Erőforrás
 

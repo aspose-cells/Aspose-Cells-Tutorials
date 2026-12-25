@@ -166,20 +166,20 @@ Overweeg om extra functionaliteiten te verkennen, zoals grafiekmanipulatie of he
 
 ## FAQ-sectie
 
-1. **Hoe installeer ik Aspose.Cells voor Java?** 
-   Voeg het toe als afhankelijkheid met behulp van Maven of Gradle door de opgegeven versie op te nemen in uw buildconfiguratiebestand.
+**Hoe installeer ik Aspose.Cells voor Java?**  
+Voeg het toe als afhankelijkheid met behulp van Maven of Gradle door de opgegeven versie op te nemen in uw buildconfiguratiebestand.
 
-2. **Kan ik Aspose.Cells gebruiken zonder een licentie aan te schaffen?**
-   Ja, begin met een gratis proefperiode, maar houd rekening met de beperkingen tijdens de evaluatie. Voor volledige functionaliteit kunt u een licentie aanschaffen of een tijdelijke licentie aanvragen.
+**Kan ik Aspose.Cells gebruiken zonder een licentie aan te schaffen?**  
+Ja, begin met een gratis proefperiode, maar houd rekening met de beperkingen tijdens de evaluatie. Voor volledige functionaliteit kunt u een licentie aanschaffen of een tijdelijke licentie aanvragen.
 
-3. **Wat zijn veelvoorkomende problemen bij het bewerken van tekstvakken in Excel met Java?**
-   Veelvoorkomende problemen zijn onder andere onjuiste padverwijzingen naar werkmappen en het vergeten wijzigingen op te slaan na het wijzigen van de werkmap.
+**Wat zijn veelvoorkomende problemen bij het bewerken van tekstvakken in Excel met Java?**  
+Veelvoorkomende problemen zijn onder andere onjuiste padverwijzingen naar werkmappen en het vergeten wijzigingen op te slaan na het wijzigen van de werkmap.
 
-4. **Hoe verwerk ik meerdere werkbladen in een Excel-bestand met Aspose.Cells?**
-   Gebruik `Workbook.getWorksheets()` om toegang te krijgen tot alle werkbladen en er indien nodig doorheen te bladeren.
+**Hoe verwerk ik meerdere werkbladen in een Excel-bestand met Aspose.Cells?**  
+Gebruik `Workbook.getWorksheets()` om toegang te krijgen tot alle werkbladen en er indien nodig doorheen te bladeren.
 
-5. **Is het mogelijk om nieuwe tekstvakken in Excel te maken met behulp van Java?**
-   Ja, gebruik de `addTextBox` Methode op een werkblad om programmatisch nieuwe tekstvakbesturingselementen toe te voegen.
+**Is het mogelijk om nieuwe tekstvakken in Excel te maken met behulp van Java?**  
+Ja, gebruik de `addTextBox` Methode op een werkblad om programmatisch nieuwe tekstvakbesturingselementen toe te voegen.
 
 ## Bronnen
 - **Documentatie**: Ontdek gedetailleerde gidsen en 

@@ -172,20 +172,20 @@ Az Aspose.Cells funkcióinak további felfedezéséhez érdemes lehet elmerülni
 
 ## GYIK szekció
 
-1. **Hogyan szerezhetek ideiglenes licencet az Aspose.Cells-hez?**
-   Látogassa meg a [ideiglenes licencoldal](https://purchase.aspose.com/temporary-license/) jelentkezni.
+**Hogyan szerezhetek ideiglenes licencet az Aspose.Cells-hez?**  
+Látogassa meg a [ideiglenes licencoldal](https://purchase.aspose.com/temporary-license/) jelentkezni.
 
-2. **Használhatom az Aspose.Cells-t .NET Core-ral vagy .NET 5/6-tal?**
-   Igen, az Aspose.Cells támogatja a .NET Standardot, így kompatibilis a .NET Core-ral és az újabb verziókkal.
+**Használhatom az Aspose.Cells-t .NET Core-ral vagy .NET 5/6-tal?**  
+Igen, az Aspose.Cells támogatja a .NET Standardot, így kompatibilis a .NET Core-ral és az újabb verziókkal.
 
-3. **Mi a különbség a kétszínű és a háromszínű skálák között a feltételes formázásban?**
-   A kétszínű skálák két szín közötti színátmenetet használnak, míg a háromszínű skálák egy köztes színt tartalmaznak az átlagértékek ábrázolására.
+**Mi a különbség a kétszínű és a háromszínű skálák között a feltételes formázásban?**  
+A kétszínű skálák két szín közötti színátmenetet használnak, míg a háromszínű skálák egy köztes színt tartalmaznak az átlagértékek ábrázolására.
 
-4. **Hogyan oldhatom meg a munkafüzet mentése során felmerülő hibákat?**
-   Győződjön meg arról, hogy a fájlelérési utak helyesek, ellenőrizze az írási jogosultságokat a kimeneti könyvtárban, és ellenőrizze, hogy érvényes-e az Aspose.Cells licence.
+**Hogyan oldhatom meg a munkafüzet mentése során felmerülő hibákat?**  
+Győződjön meg arról, hogy a fájlelérési utak helyesek, ellenőrizze az írási jogosultságokat a kimeneti könyvtárban, és ellenőrizze, hogy érvényes-e az Aspose.Cells licence.
 
-5. **Hol találok közösségi támogatást, ha problémákba ütközöm az Aspose.Cells használatával?**
-   A [Aspose fórumok](https://forum.aspose.com/c/cells/9) nagyszerű forrást jelentenek a hibakereséshez és tippeket nyújtanak mind a fejlesztőktől, mind az Aspose csapatától.
+**Hol találok közösségi támogatást, ha problémákba ütközöm az Aspose.Cells használatával?**  
+A [Aspose fórumok](https://forum.aspose.com/c/cells/9) nagyszerű forrást jelentenek a hibakereséshez és tippeket nyújtanak mind a fejlesztőktől, mind az Aspose csapatától.
 
 ## Erőforrás
 - **Dokumentáció**Átfogó útmutatók és API-hivatkozások a következő címen: [Aspose dokumentáció](https://reference.aspose.com/cells/net/)

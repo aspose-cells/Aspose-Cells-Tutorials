@@ -188,20 +188,20 @@ Bu teknikleri projelerinizde uygulamaya çalışmanızı ve geri bildirimleriniz
 
 ## SSS Bölümü
 
-1. **Metin yönünü tekrar soldan sağa değiştirebilir miyim?**  
-   Evet, ayarla `style.setTextDirection(TextDirectionType.LEFT_TO_RIGHT);` hücrenin tarzına göre.
-   
-2. **Çalışma kitabı işlemleri sırasında istisnaları nasıl ele alırım?**  
-   Yakalamak ve işlemek için kod parçacıklarınızın etrafında try-catch bloklarını kullanın `CellsException`.
-   
-3. **Aspose.Cells tüm Excel formatlarıyla uyumlu mudur?**  
-   Evet, XLS, XLSX ve diğer formatları destekler.
-   
-4. **Büyük veri kümeleri için Aspose.Cells'i kullanabilir miyim?**  
-   Kesinlikle. Optimize edilmiş algoritmalar aracılığıyla kapsamlı verileri verimli bir şekilde işlemek için tasarlanmıştır.
+**Metin yönünü tekrar soldan sağa değiştirebilir miyim?**  
+Evet, ayarla `style.setTextDirection(TextDirectionType.LEFT_TO_RIGHT);` hücrenin tarzına göre.
 
-5. **Aspose.Cells kullanımına dair daha fazla örneği nerede bulabilirim?**  
-   Ziyaret edin [Aspose belgeleri](https://reference.aspose.com/cells/java/) ve çeşitli kod örneklerini keşfedin.
+**Çalışma kitabı işlemleri sırasında istisnaları nasıl ele alırım?**  
+Yakalamak ve işlemek için kod parçacıklarınızın etrafında try-catch bloklarını kullanın `CellsException`.
+
+**Aspose.Cells tüm Excel formatlarıyla uyumlu mudur?**  
+Evet, XLS, XLSX ve diğer formatları destekler.
+
+**Büyük veri kümeleri için Aspose.Cells'i kullanabilir miyim?**  
+Kesinlikle. Optimize edilmiş algoritmalar aracılığıyla kapsamlı verileri verimli bir şekilde işlemek için tasarlanmıştır.
+
+**Aspose.Cells kullanımına dair daha fazla örneği nerede bulabilirim?**  
+Ziyaret edin [Aspose belgeleri](https://reference.aspose.com/cells/java/) ve çeşitli kod örneklerini keşfedin.
 
 ## Kaynaklar
 

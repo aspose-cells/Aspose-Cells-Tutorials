@@ -126,16 +126,21 @@ För att säkerställa optimal prestanda när du arbetar med Aspose.Cells och st
 Du har nu lärt dig hur du konfigurerar och använder Aspose.Cells för .NET för att utföra XML-mappningsfrågor i Excel med hjälp av C#. Med denna kunskap är du rustad att förbättra dina applikationer genom att effektivt integrera komplexa datastrukturer. För vidare utforskning kan du experimentera med olika frågevägar eller integrera dessa funktioner i större system.
 
 ## FAQ-sektion
-1. **Vad är en XML-karta i Excel?**
-   - En XML-mappning möjliggör mappning av XML-dataelement till specifika celler i ett Excel-kalkylblad.
-2. **Kan jag använda Aspose.Cells för .NET utan att köpa en licens omedelbart?**
-   - Ja, du kan börja med en gratis provperiod eller en tillfällig licens för utvärderingsändamål.
-3. **Hur hanterar jag stora XML-filer effektivt?**
-   - Optimera genom att fråga efter exakta sökvägar och hantera minne effektivt under bearbetning.
-4. **Är det möjligt att uppdatera Excel-data automatiskt från en XML-källa?**
-   - Absolut, genom att använda XML-mappfunktionen kan dynamiska uppdateringar göras baserade på ändringar i XML-data.
-5. **Var kan jag hitta fler resurser eller support för Aspose.Cells?**
-   - Besök [Aspose-dokumentation](https://reference.aspose.com/cells/net/) och deras [Supportforum](https://forum.aspose.com/c/cells/9) för omfattande guider och hjälp från samhället.
+
+**Vad är en XML-karta i Excel?**  
+En XML-mappning möjliggör mappning av XML-dataelement till specifika celler i ett Excel-kalkylblad.
+
+**Kan jag använda Aspose.Cells för .NET utan att köpa en licens omedelbart?**  
+Ja, du kan börja med en gratis provperiod eller en tillfällig licens för utvärderingsändamål.
+
+**Hur hanterar jag stora XML-filer effektivt?**  
+Optimera genom att fråga efter exakta sökvägar och hantera minne effektivt under bearbetning.
+
+**Är det möjligt att uppdatera Excel-data automatiskt från en XML-källa?**  
+Absolut, genom att använda XML-mappfunktionen kan dynamiska uppdateringar göras baserade på ändringar i XML-data.
+
+**Var kan jag hitta fler resurser eller support för Aspose.Cells?**  
+Besök [Aspose-dokumentation](https://reference.aspose.com/cells/net/) och deras [Supportforum](https://forum.aspose.com/c/cells/9) för omfattande guider och hjälp från samhället.
 
 ## Resurser
 - **Dokumentation**: [Aspose.Cells .NET-referens](https://reference.aspose.com/cells/net/)

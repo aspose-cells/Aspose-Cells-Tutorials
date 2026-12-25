@@ -188,20 +188,20 @@ Vi uppmuntrar dig att prova att implementera dessa tekniker i dina projekt och d
 
 ## FAQ-sektion
 
-1. **Kan jag ändra textriktningen tillbaka till vänster-till-höger?**  
-   Ja, ställ in `style.setTextDirection(TextDirectionType.LEFT_TO_RIGHT);` på cellens stil.
-   
-2. **Hur hanterar jag undantag under arbetsboksoperationer?**  
-   Använd try-catch-block runt dina kodavsnitt för att fånga och hantera `CellsException`.
-   
-3. **Är Aspose.Cells kompatibelt med alla Excel-format?**  
-   Ja, den stöder XLS, XLSX och andra format.
-   
-4. **Kan jag använda Aspose.Cells för stora datamängder?**  
-   Absolut. Den är utformad för att effektivt hantera omfattande data genom optimerade algoritmer.
+**Kan jag ändra textriktningen tillbaka till vänster-till-höger?**  
+Ja, ställ in `style.setTextDirection(TextDirectionType.LEFT_TO_RIGHT);` på cellens stil.
 
-5. **Var kan jag hitta fler exempel på hur man använder Aspose.Cells?**  
-   Besök [Aspose-dokumentation](https://reference.aspose.com/cells/java/) och utforska olika kodexempel.
+**Hur hanterar jag undantag under arbetsboksoperationer?**  
+Använd try-catch-block runt dina kodavsnitt för att fånga och hantera `CellsException`.
+
+**Är Aspose.Cells kompatibelt med alla Excel-format?**  
+Ja, den stöder XLS, XLSX och andra format.
+
+**Kan jag använda Aspose.Cells för stora datamängder?**  
+Absolut. Den är utformad för att effektivt hantera omfattande data genom optimerade algoritmer.
+
+**Var kan jag hitta fler exempel på hur man använder Aspose.Cells?**  
+Besök [Aspose-dokumentation](https://reference.aspose.com/cells/java/) och utforska olika kodexempel.
 
 ## Resurser
 

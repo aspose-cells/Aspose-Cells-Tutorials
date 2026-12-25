@@ -158,20 +158,25 @@ Fedezze fel a fejlett funkciókat a [Aspose dokumentáció](https://reference.as
 
 ## GYIK szekció
 
-1. **K:** Hogyan telepíthetem az Aspose.Cells-t Java-hoz?
-   - **V:** Add hozzá függőségként Maven vagy Gradle használatával, a beállítási részben látható módon.
+****  
+Hogyan telepíthetem az Aspose.Cells-t Java-hoz?
+- **V:** Add hozzá függőségként Maven vagy Gradle használatával, a beállítási részben látható módon.
 
-2. **K:** Használhatom az Aspose.Cells-t licenc nélkül?
-   - **V:** Igen, de bizonyos korlátozásokkal. Egy ingyenes próbaverzió segíthet a funkciók teljes körű kiértékelésében.
+****  
+Használhatom az Aspose.Cells-t licenc nélkül?
+- **V:** Igen, de bizonyos korlátozásokkal. Egy ingyenes próbaverzió segíthet a funkciók teljes körű kiértékelésében.
 
-3. **K:** Milyen formátumokban menthetem el az Excel fájlokat?
-   - **V:** Az Aspose.Cells különféle formátumokat támogat, beleértve az XLS, XLSX és CSV fájlokat.
+****  
+Milyen formátumokban menthetem el az Excel fájlokat?
+- **V:** Az Aspose.Cells különféle formátumokat támogat, beleértve az XLS, XLSX és CSV fájlokat.
 
-4. **K:** Hogyan szabhatom testre a cellastílusokat?
-   - **V:** Fedezze fel a `Style` osztálymetódusok további konfigurációkhoz, például betűmérethez vagy színhez.
+****  
+Hogyan szabhatom testre a cellastílusokat?
+- **V:** Fedezze fel a `Style` osztálymetódusok további konfigurációkhoz, például betűmérethez vagy színhez.
 
-5. **K:** Alkalmas az Aspose.Cells nagyméretű alkalmazásokhoz?
-   - **V:** Igen, teljesítményre van optimalizálva, és hatékonyan képes kezelni a nagy adathalmazokat.
+****  
+Alkalmas az Aspose.Cells nagyméretű alkalmazásokhoz?
+- **V:** Igen, teljesítményre van optimalizálva, és hatékonyan képes kezelni a nagy adathalmazokat.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Cells Java referencia](https://reference.aspose.com/cells/java/)

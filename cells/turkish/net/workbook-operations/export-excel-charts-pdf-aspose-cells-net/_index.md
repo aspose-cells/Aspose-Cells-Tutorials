@@ -126,16 +126,20 @@ Aspose.Cells'in yeni grafikler oluşturma veya elektronik tablo verilerini doğr
 
 ## SSS Bölümü
 
-1. **Aspose.Cells için geçici lisansı nasıl alabilirim?**
-   - Ziyaret edin [geçici lisans sayfası](https://purchase.aspose.com/temporary-license/) başvurmak.
-2. **Birden fazla grafiği aynı anda dışarı aktarabilir miyim?**
-   - Evet, yinelemeyi deneyin `Charts` Çalışma sayfanızda koleksiyonunuzu oluşturun ve her birini dışa aktarın.
-3. **Aspose.Cells PDF dışında hangi dosya formatlarına aktarım yapabilir?**
-   - XPS, HTML, CSV ve daha fazlası dahil olmak üzere çeşitli formatları destekler.
-4. **Büyük Excel dosyalarını performans sorunları yaşamadan nasıl yönetebilirim?**
-   - Verileri parçalar halinde işleyerek ve verimli bellek yönetimi tekniklerini kullanarak kaynak kullanımını optimize edin.
-5. **PDF çıktısını özelleştirmenin bir yolu var mı?**
-   - Aspose.Cells, belgelerinde bulunan ek yapılandırma seçenekleri aracılığıyla PDF ayarlarının özelleştirilmesine olanak tanır.
+**Aspose.Cells için geçici lisansı nasıl alabilirim?**  
+Ziyaret edin [geçici lisans sayfası](https://purchase.aspose.com/temporary-license/) başvurmak.
+
+**Birden fazla grafiği aynı anda dışarı aktarabilir miyim?**  
+Evet, yinelemeyi deneyin `Charts` Çalışma sayfanızda koleksiyonunuzu oluşturun ve her birini dışa aktarın.
+
+**Aspose.Cells PDF dışında hangi dosya formatlarına aktarım yapabilir?**  
+XPS, HTML, CSV ve daha fazlası dahil olmak üzere çeşitli formatları destekler.
+
+**Büyük Excel dosyalarını performans sorunları yaşamadan nasıl yönetebilirim?**  
+Verileri parçalar halinde işleyerek ve verimli bellek yönetimi tekniklerini kullanarak kaynak kullanımını optimize edin.
+
+**PDF çıktısını özelleştirmenin bir yolu var mı?**  
+Aspose.Cells, belgelerinde bulunan ek yapılandırma seçenekleri aracılığıyla PDF ayarlarının özelleştirilmesine olanak tanır.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/)

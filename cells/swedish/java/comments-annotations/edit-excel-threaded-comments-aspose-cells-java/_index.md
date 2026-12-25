@@ -135,16 +135,20 @@ Om du tyckte att den här handledningen var hjälpsam kan du prova att implement
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Cells?**
-   - Ett bibliotek för att hantera Excel-filer programmatiskt.
-2. **Hur hanterar jag fel när jag redigerar kommentarer?**
-   - Se till att dina filsökvägar är korrekta och att kalkylbladet/indexen finns.
-3. **Kan jag använda Aspose.Cells utan licens?**
-   - Ja, med begränsningar. Överväg att skaffa en tillfällig eller fullständig licens för utökade funktioner.
-4. **Är det möjligt att redigera andra Excel-element med hjälp av Aspose.Cells?**
-   - Absolut! Aspose.Cells stöder omfattande manipulation av olika Excel-komponenter.
-5. **Vilka är de bästa metoderna för minneshantering med Aspose.Cells?**
-   - Allokera tillräckligt med JVM-minne och bearbeta arbetsböcker effektivt.
+**Vad är Aspose.Cells?**  
+Ett bibliotek för att hantera Excel-filer programmatiskt.
+
+**Hur hanterar jag fel när jag redigerar kommentarer?**  
+Se till att dina filsökvägar är korrekta och att kalkylbladet/indexen finns.
+
+**Kan jag använda Aspose.Cells utan licens?**  
+Ja, med begränsningar. Överväg att skaffa en tillfällig eller fullständig licens för utökade funktioner.
+
+**Är det möjligt att redigera andra Excel-element med hjälp av Aspose.Cells?**  
+Absolut! Aspose.Cells stöder omfattande manipulation av olika Excel-komponenter.
+
+**Vilka är de bästa metoderna för minneshantering med Aspose.Cells?**  
+Allokera tillräckligt med JVM-minne och bearbeta arbetsböcker effektivt.
 
 ## Resurser
 

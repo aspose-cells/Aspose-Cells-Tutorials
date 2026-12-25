@@ -173,16 +173,20 @@ Anda kini telah mempelajari cara memanfaatkan Aspose.Cells untuk .NET guna menem
 
 ## GYIK szekció
 
-1. **Dapatkah saya menggunakan Aspose.Cells untuk file Excel berukuran besar?**
-   - Ya, Aspose.Cells dioptimalkan untuk menangani file besar secara efisien.
-2. **Apakah ada biaya yang terkait dengan penggunaan Aspose.Cells?**
-   - Tersedia pilihan gratis dan berbayar, termasuk lisensi uji coba.
-3. **Bagaimana cara memperbarui Aspose.Cells di proyek saya?**
-   - Gunakan NuGet Package Manager untuk memperbarui paket Anda ke versi terbaru.
-4. **Bisakah Aspose.Cells bekerja dengan bahasa pemrograman lain selain C#?**
-   - Ya, ini mendukung banyak platform dan bahasa seperti Java, Python, dll.
-5. **Pilihan dukungan apa yang tersedia jika saya mengalami masalah?**
-   - Nézd meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9) segítségért.
+**Dapatkah saya menggunakan Aspose.Cells untuk file Excel berukuran besar?**  
+Ya, Aspose.Cells dioptimalkan untuk menangani file besar secara efisien.
+
+**Apakah ada biaya yang terkait dengan penggunaan Aspose.Cells?**  
+Tersedia pilihan gratis dan berbayar, termasuk lisensi uji coba.
+
+**Bagaimana cara memperbarui Aspose.Cells di proyek saya?**  
+Gunakan NuGet Package Manager untuk memperbarui paket Anda ke versi terbaru.
+
+**Bisakah Aspose.Cells bekerja dengan bahasa pemrograman lain selain C#?**  
+Ya, ini mendukung banyak platform dan bahasa seperti Java, Python, dll.
+
+**Pilihan dukungan apa yang tersedia jika saya mengalami masalah?**  
+Nézd meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9) segítségért.
 
 ## Erőforrás
 

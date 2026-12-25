@@ -147,16 +147,21 @@ Att öppna Excel 95/5.0 XLS-filer med Aspose.Cells Java är en enkel process nä
 **Uppmaning till handling:** Testa att implementera den här lösningen idag för att få ut den fulla potentialen av att hantera äldre Excel-filer i dina Java-applikationer!
 
 ## FAQ-sektion
-1. **Kan jag använda Aspose.Cells med andra filformat?**
-   - Ja, Aspose.Cells stöder ett brett utbud av filformat, inklusive XLSX, CSV och mer.
-2. **Vilka är några vanliga problem när man öppnar XLS-filer?**
-   - Sökvägsfel eller saknade beroenden kan orsaka fel vid inläsning av filer.
-3. **Finns det någon prestandaöverbelastning med att använda Aspose.Cells för stora datamängder?**
-   - Även om Aspose.Cells är optimerat för prestanda, överväg batchbearbetning för mycket stora datamängder för att hantera resursanvändningen effektivt.
-4. **Hur hanterar jag undantag när jag öppnar en Excel-fil?**
-   - Använd try-catch-block runt din kod för att hantera eventuella fel under filoperationer på ett smidigt sätt.
-5. **Var kan jag hitta mer dokumentation om Aspose.Cells-funktioner?**
-   - Detaljerad dokumentation finns tillgänglig på [Aspose-dokumentation](https://reference.aspose.com/cells/java/).
+
+**Kan jag använda Aspose.Cells med andra filformat?**  
+Ja, Aspose.Cells stöder ett brett utbud av filformat, inklusive XLSX, CSV och mer.
+
+**Vilka är några vanliga problem när man öppnar XLS-filer?**  
+Sökvägsfel eller saknade beroenden kan orsaka fel vid inläsning av filer.
+
+**Finns det någon prestandaöverbelastning med att använda Aspose.Cells för stora datamängder?**  
+Även om Aspose.Cells är optimerat för prestanda, överväg batchbearbetning för mycket stora datamängder för att hantera resursanvändningen effektivt.
+
+**Hur hanterar jag undantag när jag öppnar en Excel-fil?**  
+Använd try-catch-block runt din kod för att hantera eventuella fel under filoperationer på ett smidigt sätt.
+
+**Var kan jag hitta mer dokumentation om Aspose.Cells-funktioner?**  
+Detaljerad dokumentation finns tillgänglig på [Aspose-dokumentation](https://reference.aspose.com/cells/java/).
 
 ## Resurser
 - **Dokumentation**Utforska omfattande guider och API-referenser [här](https://reference.aspose.com/cells/java/).

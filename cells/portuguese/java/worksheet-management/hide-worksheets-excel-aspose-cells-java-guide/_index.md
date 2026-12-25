@@ -120,16 +120,21 @@ Agora você aprendeu a ocultar planilhas em arquivos do Excel usando o Aspose.Ce
 - Explore a documentação do Aspose.Cells para desbloquear mais potencial.
 
 ## Seção de perguntas frequentes
-1. **Como instalo o Aspose.Cells para Java?**
-   - Use Maven ou Gradle para adicionar dependências ou baixe o arquivo JAR de [Downloads do Aspose](https://releases.aspose.com/cells/java/).
-2. **Posso ocultar várias planilhas de uma só vez?**
-   - Sim, faça um loop através do `WorksheetCollection` e aplicar `setVisible(false)` para cada um.
-3. **Em quais formatos posso salvar minha pasta de trabalho?**
-   - O Aspose.Cells suporta vários formatos como XLSX, PDF, CSV, etc.
-4. **Preciso de uma licença para todos os recursos?**
-   - Uma avaliação gratuita ou licença temporária permite acesso à maioria das funcionalidades; no entanto, alguns recursos avançados exigem uma licença paga.
-5. **Como posso solucionar problemas com o carregamento da pasta de trabalho?**
-   - Certifique-se de que o caminho do arquivo esteja correto e acessível. Verifique as permissões de leitura no seu sistema.
+
+**Como instalo o Aspose.Cells para Java?**  
+Use Maven ou Gradle para adicionar dependências ou baixe o arquivo JAR de [Downloads do Aspose](https://releases.aspose.com/cells/java/).
+
+**Posso ocultar várias planilhas de uma só vez?**  
+Sim, faça um loop através do `WorksheetCollection` e aplicar `setVisible(false)` para cada um.
+
+**Em quais formatos posso salvar minha pasta de trabalho?**  
+O Aspose.Cells suporta vários formatos como XLSX, PDF, CSV, etc.
+
+**Preciso de uma licença para todos os recursos?**  
+Uma avaliação gratuita ou licença temporária permite acesso à maioria das funcionalidades; no entanto, alguns recursos avançados exigem uma licença paga.
+
+**Como posso solucionar problemas com o carregamento da pasta de trabalho?**  
+Certifique-se de que o caminho do arquivo esteja correto e acessível. Verifique as permissões de leitura no seu sistema.
 
 ## Recursos
 - [Documentação do Aspose.Cells](https://reference.aspose.com/cells/java/)

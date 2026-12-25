@@ -137,16 +137,21 @@ Ya domina cómo agregar una firma digital a un archivo de Excel ya firmado con A
 ¿Listo para llevar tus habilidades al siguiente nivel? ¡Intenta implementar esta solución en tu próximo proyecto!
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es una firma digital en archivos Excel?**
-   - Una firma digital confirma la autenticidad e integridad de un archivo de Excel, de forma similar a firmar documentos digitalmente.
-2. **¿Puedo eliminar o editar firmas existentes con Aspose.Cells?**
-   - Aspose.Cells le permite administrar, pero no eliminar directamente las firmas; en su lugar, volver a firmar el documento si es necesario.
-3. **¿Qué tan seguro es el proceso de firma digital en Aspose.Cells?**
-   - Utiliza métodos de cifrado estándar de la industria para garantizar una alta seguridad.
-4. **¿Cuáles son algunos problemas comunes al agregar firmas digitales?**
-   - Las rutas de certificado o contraseñas incorrectas pueden provocar errores de autenticación.
-5. **¿Puedo utilizar Aspose.Cells gratis?**
-   - Sí, con una prueba gratuita disponible; sin embargo, se requiere una licencia para uso comercial.
+
+**¿Qué es una firma digital en archivos Excel?**  
+Una firma digital confirma la autenticidad e integridad de un archivo de Excel, de forma similar a firmar documentos digitalmente.
+
+**¿Puedo eliminar o editar firmas existentes con Aspose.Cells?**  
+Aspose.Cells le permite administrar, pero no eliminar directamente las firmas; en su lugar, volver a firmar el documento si es necesario.
+
+**¿Qué tan seguro es el proceso de firma digital en Aspose.Cells?**  
+Utiliza métodos de cifrado estándar de la industria para garantizar una alta seguridad.
+
+**¿Cuáles son algunos problemas comunes al agregar firmas digitales?**  
+Las rutas de certificado o contraseñas incorrectas pueden provocar errores de autenticación.
+
+**¿Puedo utilizar Aspose.Cells gratis?**  
+Sí, con una prueba gratuita disponible; sin embargo, se requiere una licencia para uso comercial.
 
 ## Recursos
 - [Documentación de Aspose.Cells](https://reference.aspose.com/cells/net/)

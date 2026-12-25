@@ -128,20 +128,20 @@ Volgende stappen zijn onder meer het verkennen van aanvullende functies van Aspo
 
 ## FAQ-sectie
 
-1. **Hoe installeer ik Aspose.Cells?**
-   - Gebruik de .NET CLI of Package Manager om Aspose.Cells aan uw project toe te voegen.
+**Hoe installeer ik Aspose.Cells?**  
+Gebruik de .NET CLI of Package Manager om Aspose.Cells aan uw project toe te voegen.
 
-2. **Wat is `SmoothingMode` voor?**
-   - Het verbetert de beeldkwaliteit door rafelige randen in afbeeldingen en tekst te verminderen.
+**Wat is `SmoothingMode` voor?**  
+Het verbetert de beeldkwaliteit door rafelige randen in afbeeldingen en tekst te verminderen.
 
-3. **Kan ik meerdere spreadsheets tegelijk converteren?**
-   - Ja, u kunt over bestanden in een directory itereren met behulp van lussen voor batchverwerking.
+**Kan ik meerdere spreadsheets tegelijk converteren?**  
+Ja, u kunt over bestanden in een directory itereren met behulp van lussen voor batchverwerking.
 
-4. **Wat als mijn afbeeldingen er nog steeds gepixeld uitzien?**
-   - Ervoor zorgen `TextRenderingHint` is ingesteld op `AntiAlias`.
+**Wat als mijn afbeeldingen er nog steeds gepixeld uitzien?**  
+Ervoor zorgen `TextRenderingHint` is ingesteld op `AntiAlias`.
 
-5. **Is Aspose.Cells gratis te gebruiken?**
-   - Er is een proefversie beschikbaar; voor uitgebreid gebruik kunt u een aankoop doen of een tijdelijke licentie aanschaffen.
+**Is Aspose.Cells gratis te gebruiken?**  
+Er is een proefversie beschikbaar; voor uitgebreid gebruik kunt u een aankoop doen of een tijdelijke licentie aanschaffen.
 
 ## Bronnen
 

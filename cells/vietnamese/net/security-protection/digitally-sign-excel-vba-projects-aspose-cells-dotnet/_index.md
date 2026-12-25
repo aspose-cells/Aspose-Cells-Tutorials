@@ -159,20 +159,21 @@ Bạn đã học thành công cách ký số các dự án VBA trong tệp Excel
 Bạn đã sẵn sàng triển khai giải pháp này chưa? Hãy truy cập các nguồn chính thức bên dưới để biết thêm chi tiết!
 
 ## Phần Câu hỏi thường gặp
-1. **Chữ ký số trong các dự án Excel VBA là gì?**
-   - Chữ ký số xác minh rằng dự án VBA của tệp Excel không bị thay đổi kể từ khi được ký, đảm bảo tính toàn vẹn và xác thực của dữ liệu.
 
-2. **Tôi có thể sử dụng Aspose.Cells để ký kỹ thuật số nhiều tệp cùng một lúc không?**
-   - Có, bạn có thể tự động hóa quy trình bằng cách sử dụng tập lệnh hàng loạt hoặc tích hợp với các hệ thống hiện có để xử lý hàng loạt.
+**Chữ ký số trong các dự án Excel VBA là gì?**  
+Chữ ký số xác minh rằng dự án VBA của tệp Excel không bị thay đổi kể từ khi được ký, đảm bảo tính toàn vẹn và xác thực của dữ liệu.
 
-3. **Tôi phải làm gì nếu mật khẩu chứng chỉ của tôi bị mất?**
-   - Nếu có thể, hãy liên hệ với Cơ quan cấp chứng chỉ (CA) cấp; nếu không, hãy tạo lại chứng chỉ mới và ký lại các tệp.
+**Tôi có thể sử dụng Aspose.Cells để ký kỹ thuật số nhiều tệp cùng một lúc không?**  
+Có, bạn có thể tự động hóa quy trình bằng cách sử dụng tập lệnh hàng loạt hoặc tích hợp với các hệ thống hiện có để xử lý hàng loạt.
 
-4. **Chữ ký số ảnh hưởng đến hiệu suất của tệp Excel như thế nào?**
-   - Chữ ký số có tác động tối thiểu đến hiệu suất nhưng bổ sung lớp bảo mật thiết yếu mà không ảnh hưởng đến khả năng sử dụng.
+**Tôi phải làm gì nếu mật khẩu chứng chỉ của tôi bị mất?**  
+Nếu có thể, hãy liên hệ với Cơ quan cấp chứng chỉ (CA) cấp; nếu không, hãy tạo lại chứng chỉ mới và ký lại các tệp.
 
-5. **Có bất kỳ hạn chế nào đối với các dự án VBA được ký số không?**
-   - Sau khi đã ký, mã VBA không thể thay đổi trừ khi được ký lại bằng chữ ký mới, điều này không phải lúc nào cũng khả thi đối với những bản cập nhật thường xuyên.
+**Chữ ký số ảnh hưởng đến hiệu suất của tệp Excel như thế nào?**  
+Chữ ký số có tác động tối thiểu đến hiệu suất nhưng bổ sung lớp bảo mật thiết yếu mà không ảnh hưởng đến khả năng sử dụng.
+
+**Có bất kỳ hạn chế nào đối với các dự án VBA được ký số không?**  
+Sau khi đã ký, mã VBA không thể thay đổi trừ khi được ký lại bằng chữ ký mới, điều này không phải lúc nào cũng khả thi đối với những bản cập nhật thường xuyên.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://docs.aspose.com/cells/net/)

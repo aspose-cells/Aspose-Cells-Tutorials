@@ -260,20 +260,20 @@ Bằng cách thành thạo các kỹ thuật này, bạn có thể hợp lý hó
 
 ## Những câu hỏi thường gặp (FAQ)
 
-1.  **Aspose.Cells dành cho Java là gì?**
-    * Aspose.Cells for Java là một API Java mạnh mẽ cho phép bạn tạo, thao tác và chuyển đổi các tệp Excel mà không cần cài đặt Microsoft Excel.
+**Aspose.Cells dành cho Java là gì?**  
+Aspose.Cells for Java là một API Java mạnh mẽ cho phép bạn tạo, thao tác và chuyển đổi các tệp Excel mà không cần cài đặt Microsoft Excel.
 
-2.  **Tôi có thể áp dụng định dạng có điều kiện cho các bảng tôi tạo không?**
-    * Có, Aspose.Cells cung cấp hỗ trợ toàn diện cho tất cả các tùy chọn định dạng có điều kiện của Excel thông qua `FormatConditionCollection` Giao diện lập trình ứng dụng (API).
+**Tôi có thể áp dụng định dạng có điều kiện cho các bảng tôi tạo không?**  
+Có, Aspose.Cells cung cấp hỗ trợ toàn diện cho tất cả các tùy chọn định dạng có điều kiện của Excel thông qua `FormatConditionCollection` Giao diện lập trình ứng dụng (API).
 
-3.  **Aspose.Cells for Java hỗ trợ những loại biểu đồ nào?**
-    * Aspose.Cells hỗ trợ nhiều loại biểu đồ Excel chuẩn, bao gồm biểu đồ cột, biểu đồ thanh, biểu đồ đường, biểu đồ tròn, biểu đồ diện tích, biểu đồ phân tán và nhiều loại khác nữa.
+**Aspose.Cells for Java hỗ trợ những loại biểu đồ nào?**  
+Aspose.Cells hỗ trợ nhiều loại biểu đồ Excel chuẩn, bao gồm biểu đồ cột, biểu đồ thanh, biểu đồ đường, biểu đồ tròn, biểu đồ diện tích, biểu đồ phân tán và nhiều loại khác nữa.
 
-4.  **Tôi có thể bảo vệ các phần cụ thể trong bảng tính Excel của mình bằng Aspose.Cells không?**
-    * Chắc chắn rồi! Bạn có thể áp dụng nhiều cấp độ bảo vệ khác nhau, bao gồm cấp độ trang tính, cấp độ sổ làm việc và thậm chí là bảo vệ phạm vi ô cụ thể với các thiết lập quyền khác nhau.
+**Tôi có thể bảo vệ các phần cụ thể trong bảng tính Excel của mình bằng Aspose.Cells không?**  
+Chắc chắn rồi! Bạn có thể áp dụng nhiều cấp độ bảo vệ khác nhau, bao gồm cấp độ trang tính, cấp độ sổ làm việc và thậm chí là bảo vệ phạm vi ô cụ thể với các thiết lập quyền khác nhau.
 
-5.  **Aspose.Cells for Java có hoạt động với các định dạng tệp Excel khác nhau không?**
-    * Có, Aspose.Cells hỗ trợ nhiều định dạng tệp Excel, bao gồm XLS, XLSX, XLSM, XLSB, CSV và các định dạng khác, cho cả thao tác đọc và ghi.
+**Aspose.Cells for Java có hoạt động với các định dạng tệp Excel khác nhau không?**  
+Có, Aspose.Cells hỗ trợ nhiều định dạng tệp Excel, bao gồm XLS, XLSX, XLSM, XLSB, CSV và các định dạng khác, cho cả thao tác đọc và ghi.
 
 ## Tài nguyên hữu ích
 

@@ -162,16 +162,21 @@ Excel görevlerini etkili bir şekilde otomatikleştirmek için Aspose.Cells for
 - İşlevselliği artırmak için Aspose.Cells'i daha büyük .NET uygulamalarına entegre edin.
 
 ## SSS Bölümü
-1. **Aspose.Cells Nedir?**
-   - Aspose.Cells, .NET uygulamalarında Excel dosyalarını yönetmek ve düzenlemek için güçlü bir kütüphanedir.
-2. **Aspose.Cells'i Linux veya macOS'ta kullanabilir miyim?**
-   - Evet, Aspose.Cells .NET Core ile platformlar arası kullanımı destekler.
-3. **Aspose.Cells'in ücretsiz deneme sürümünü kullanmanın herhangi bir maliyeti var mı?**
-   - Ücretsiz deneme sürümü tam işlevselliğe sahiptir ancak dosya boyutu ve özellikler konusunda sınırlamalar vardır.
-4. **Formül hesaplamalarındaki hataları nasıl düzeltebilirim?**
-   - Hesaplama mantığınız etrafında try-catch bloklarını kullanın ve Aspose.Cells tarafından sağlanan belirli istisnaları kontrol edin.
-5. **Excel dışındaki formatlara da aktarabilir miyim?**
-   - Evet, Aspose.Cells PDF, CSV, HTML ve daha fazlasına aktarmayı destekler.
+
+**Aspose.Cells Nedir?**  
+Aspose.Cells, .NET uygulamalarında Excel dosyalarını yönetmek ve düzenlemek için güçlü bir kütüphanedir.
+
+**Aspose.Cells'i Linux veya macOS'ta kullanabilir miyim?**  
+Evet, Aspose.Cells .NET Core ile platformlar arası kullanımı destekler.
+
+**Aspose.Cells'in ücretsiz deneme sürümünü kullanmanın herhangi bir maliyeti var mı?**  
+Ücretsiz deneme sürümü tam işlevselliğe sahiptir ancak dosya boyutu ve özellikler konusunda sınırlamalar vardır.
+
+**Formül hesaplamalarındaki hataları nasıl düzeltebilirim?**  
+Hesaplama mantığınız etrafında try-catch bloklarını kullanın ve Aspose.Cells tarafından sağlanan belirli istisnaları kontrol edin.
+
+**Excel dışındaki formatlara da aktarabilir miyim?**  
+Evet, Aspose.Cells PDF, CSV, HTML ve daha fazlasına aktarmayı destekler.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/cells/net/)

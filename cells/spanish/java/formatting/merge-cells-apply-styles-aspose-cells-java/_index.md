@@ -167,16 +167,21 @@ Los próximos pasos incluyen explorar características más avanzadas de Aspose.
 **¿Estás listo para intentar implementar estas técnicas?** Dirígete a la [Documentación de Aspose](https://reference.aspose.com/cells/java/) Para leer más y descargar la biblioteca desde su [sitio oficial](https://releases.aspose.com/cells/java/).
 
 ## Sección de preguntas frecuentes
-1. **¿Para qué se utiliza Aspose.Cells para Java?**
-   - Es una potente biblioteca para crear, modificar y convertir archivos Excel en aplicaciones Java.
-2. **¿Puedo utilizar Aspose.Cells sin comprar una licencia?**
-   - Sí, puedes usarlo con funcionalidad limitada utilizando una prueba gratuita o una licencia temporal.
-3. **¿Cómo aplico estilos a varias celdas a la vez?**
-   - Utilice bucles u objetos de rango para aplicar estilos de manera eficiente en un rango de celdas.
-4. **¿Hay soporte para otros formatos de archivos además de Excel?**
-   - Aspose.Cells admite varios formatos como CSV, ODS y más.
-5. **¿Cuáles son los beneficios de fusionar celdas en archivos de Excel?**
-   - La fusión mejora la legibilidad al consolidar la información en celdas individuales, ideal para encabezados o campos de datos combinados.
+
+**¿Para qué se utiliza Aspose.Cells para Java?**  
+Es una potente biblioteca para crear, modificar y convertir archivos Excel en aplicaciones Java.
+
+**¿Puedo utilizar Aspose.Cells sin comprar una licencia?**  
+Sí, puedes usarlo con funcionalidad limitada utilizando una prueba gratuita o una licencia temporal.
+
+**¿Cómo aplico estilos a varias celdas a la vez?**  
+Utilice bucles u objetos de rango para aplicar estilos de manera eficiente en un rango de celdas.
+
+**¿Hay soporte para otros formatos de archivos además de Excel?**  
+Aspose.Cells admite varios formatos como CSV, ODS y más.
+
+**¿Cuáles son los beneficios de fusionar celdas en archivos de Excel?**  
+La fusión mejora la legibilidad al consolidar la información en celdas individuales, ideal para encabezados o campos de datos combinados.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/cells/java/)

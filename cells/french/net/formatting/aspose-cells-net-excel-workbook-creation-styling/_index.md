@@ -147,16 +147,20 @@ Dans ce tutoriel, vous avez appris à instancier et à styliser des classeurs Ex
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Cells pour .NET ?**
-   - Une bibliothèque complète pour gérer les fichiers Excel par programmation dans les environnements .NET.
-2. **Comment installer Aspose.Cells pour .NET ?**
-   - Utilisez l’interface de ligne de commande .NET ou le gestionnaire de packages NuGet pour l’ajouter en tant que dépendance dans votre projet.
-3. **Puis-je utiliser Aspose.Cells sans licence ?**
-   - Oui, mais avec des fonctionnalités limitées. Envisagez d'obtenir une licence temporaire ou payante pour bénéficier de toutes les fonctionnalités.
-4. **Quels sont les problèmes courants lors de l’utilisation d’Aspose.Cells ?**
-   - Assurez-vous que vous disposez de la bonne version de .NET et que la bibliothèque est correctement sous licence pour toutes les fonctionnalités.
-5. **Où puis-je trouver de l’aide si je rencontre des problèmes ?**
-   - Visitez le [Forum Aspose](https://forum.aspose.com/c/cells/9) pour le soutien communautaire et officiel.
+**Qu'est-ce qu'Aspose.Cells pour .NET ?**  
+Une bibliothèque complète pour gérer les fichiers Excel par programmation dans les environnements .NET.
+
+**Comment installer Aspose.Cells pour .NET ?**  
+Utilisez l’interface de ligne de commande .NET ou le gestionnaire de packages NuGet pour l’ajouter en tant que dépendance dans votre projet.
+
+**Puis-je utiliser Aspose.Cells sans licence ?**  
+Oui, mais avec des fonctionnalités limitées. Envisagez d'obtenir une licence temporaire ou payante pour bénéficier de toutes les fonctionnalités.
+
+**Quels sont les problèmes courants lors de l’utilisation d’Aspose.Cells ?**  
+Assurez-vous que vous disposez de la bonne version de .NET et que la bibliothèque est correctement sous licence pour toutes les fonctionnalités.
+
+**Où puis-je trouver de l’aide si je rencontre des problèmes ?**  
+Visitez le [Forum Aspose](https://forum.aspose.com/c/cells/9) pour le soutien communautaire et officiel.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/cells/net/)

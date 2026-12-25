@@ -138,16 +138,20 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara memanfaatkan Aspose.Ce
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells .NET-hez?**
-   - Ini adalah API manipulasi lembar kerja canggih yang memungkinkan pengembang untuk membuat, memodifikasi, mengonversi, dan merender file Excel tanpa perlu menginstal Microsoft Office.
-2. **Dapatkah saya menggunakan Aspose.Cells dalam proyek komersial?**
-   - Ya, Anda dapat menggunakannya secara komersial setelah memperoleh lisensi yang sesuai.
-3. **Bagaimana cara menerapkan beberapa kondisi dalam satu rentang?**
-   - Tambahkan beberapa `FormatCondition` objek yang sama `FormatConditionCollection`.
-4. **Apakah ada batasan berapa banyak format kondisional yang dapat saya tambahkan?**
-   - Batasannya terutama dibatasi oleh memori dan kemampuan kinerja sistem Anda.
-5. **Di mana saya dapat menemukan lebih banyak contoh fitur Aspose.Cells?**
-   - Memeriksa [Dokumentasi Aspose](https://reference.aspose.com/cells/net/) átfogó útmutatókért és példákért.
+**Mi az Aspose.Cells .NET-hez?**  
+Ini adalah API manipulasi lembar kerja canggih yang memungkinkan pengembang untuk membuat, memodifikasi, mengonversi, dan merender file Excel tanpa perlu menginstal Microsoft Office.
+
+**Dapatkah saya menggunakan Aspose.Cells dalam proyek komersial?**  
+Ya, Anda dapat menggunakannya secara komersial setelah memperoleh lisensi yang sesuai.
+
+**Bagaimana cara menerapkan beberapa kondisi dalam satu rentang?**  
+Tambahkan beberapa `FormatCondition` objek yang sama `FormatConditionCollection`.
+
+**Apakah ada batasan berapa banyak format kondisional yang dapat saya tambahkan?**  
+Batasannya terutama dibatasi oleh memori dan kemampuan kinerja sistem Anda.
+
+**Di mana saya dapat menemukan lebih banyak contoh fitur Aspose.Cells?**  
+Memeriksa [Dokumentasi Aspose](https://reference.aspose.com/cells/net/) átfogó útmutatókért és példákért.
 
 ## Erőforrás
 

@@ -136,20 +136,20 @@ Daha derinlere dalmaya hazır mısınız? Bilginizi genişletmek için aşağıd
 
 ## SSS Bölümü
 
-1. **Aspose.Cells for .NET nedir?**
-   - .NET ortamlarında Excel dosyalarını programlı olarak yönetmek için güçlü bir kütüphane.
+**Aspose.Cells for .NET nedir?**  
+.NET ortamlarında Excel dosyalarını programlı olarak yönetmek için güçlü bir kütüphane.
 
-2. **Aspose.Cells'i nasıl kurarım?**
-   - Yukarıda gösterildiği gibi NuGet CLI veya Paket Yöneticisini kullanın.
+**Aspose.Cells'i nasıl kurarım?**  
+Yukarıda gösterildiği gibi NuGet CLI veya Paket Yöneticisini kullanın.
 
-3. **Lisans satın almadan Aspose.Cells'i kullanabilir miyim?**
-   - Evet, ücretsiz deneme yoluyla test amaçlı kullanabilirsiniz, ancak uzun süreli kullanım için lisans satın almanız gerekir.
+**Lisans satın almadan Aspose.Cells'i kullanabilir miyim?**  
+Evet, ücretsiz deneme yoluyla test amaçlı kullanabilirsiniz, ancak uzun süreli kullanım için lisans satın almanız gerekir.
 
-4. **Metin genişliği hesaplanırken karşılaşılan yaygın sorunlar nelerdir?**
-   - Yanlış hesaplamaları önlemek için yazı tipi ayrıntılarının ve hücre içeriğinin doğru şekilde belirtildiğinden emin olun.
+**Metin genişliği hesaplanırken karşılaşılan yaygın sorunlar nelerdir?**  
+Yanlış hesaplamaları önlemek için yazı tipi ayrıntılarının ve hücre içeriğinin doğru şekilde belirtildiğinden emin olun.
 
-5. **Aspose.Cells ile performansı nasıl optimize edebilirim?**
-   - Verimli kaynak yönetimi uygulamalarını kullanın ve operasyonları gruplar halinde yönetin.
+**Aspose.Cells ile performansı nasıl optimize edebilirim?**  
+Verimli kaynak yönetimi uygulamalarını kullanın ve operasyonları gruplar halinde yönetin.
 
 ## Kaynaklar
 

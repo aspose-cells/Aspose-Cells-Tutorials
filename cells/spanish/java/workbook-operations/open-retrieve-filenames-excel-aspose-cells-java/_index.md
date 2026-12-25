@@ -108,16 +108,21 @@ Aprendió a abrir un archivo XLSX de Excel 2007 y recuperar su nombre con Aspose
 ¿Listo para ir más allá? Experimenta con las diferentes funciones de Aspose.Cells y descubre cómo pueden mejorar tus aplicaciones Java.
 
 ## Sección de preguntas frecuentes
-1. **¿Cuál es la diferencia entre los archivos XLS y XLSX?**
-   - XLS es un formato de Excel más antiguo, mientras que XLSX es un formato más nuevo basado en XML introducido en Excel 2007.
-2. **¿Puedo usar Aspose.Cells con otros formatos de hojas de cálculo como CSV u ODS?**
-   - Sí, Aspose.Cells admite varios formatos de archivos además de Excel.
-3. **¿Cómo manejo las excepciones al abrir archivos?**
-   - Utilice bloques try-catch para gestionar excepciones como `FileNotFoundException`.
-4. **¿Existe un límite en el tamaño de los archivos de Excel que puedo procesar con Aspose.Cells?**
-   - La biblioteca está diseñada para manejar grandes conjuntos de datos, pero el rendimiento puede variar según los recursos del sistema.
-5. **¿Puedo modificar un archivo Excel después de abrirlo con Aspose.Cells?**
-   - ¡Por supuesto! Puedes editar y guardar los cambios en el libro de trabajo con las amplias funciones de Aspose.Cells.
+
+**¿Cuál es la diferencia entre los archivos XLS y XLSX?**  
+XLS es un formato de Excel más antiguo, mientras que XLSX es un formato más nuevo basado en XML introducido en Excel 2007.
+
+**¿Puedo usar Aspose.Cells con otros formatos de hojas de cálculo como CSV u ODS?**  
+Sí, Aspose.Cells admite varios formatos de archivos además de Excel.
+
+**¿Cómo manejo las excepciones al abrir archivos?**  
+Utilice bloques try-catch para gestionar excepciones como `FileNotFoundException`.
+
+**¿Existe un límite en el tamaño de los archivos de Excel que puedo procesar con Aspose.Cells?**  
+La biblioteca está diseñada para manejar grandes conjuntos de datos, pero el rendimiento puede variar según los recursos del sistema.
+
+**¿Puedo modificar un archivo Excel después de abrirlo con Aspose.Cells?**  
+¡Por supuesto! Puedes editar y guardar los cambios en el libro de trabajo con las amplias funciones de Aspose.Cells.
 
 ## Recursos
 - [Documentación de Java de Aspose.Cells](https://reference.aspose.com/cells/java/)

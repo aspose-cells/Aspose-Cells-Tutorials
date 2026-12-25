@@ -146,16 +146,21 @@ Configurar diretórios de origem e saída de forma eficiente pode otimizar seu f
 Ao dominar o carregamento de arquivos de texto com separadores e codificações personalizados no Aspose.Cells para .NET, você pode aprimorar significativamente suas capacidades de processamento de dados. Explore mais a fundo integrando essas técnicas a fluxos de trabalho maiores ou combinando-as com outras bibliotecas do Aspose para obter soluções abrangentes de manipulação de arquivos. Pronto para dar um passo adiante? Explore nossos recursos abaixo!
 
 ## Seção de perguntas frequentes
-1. **Como lidar com separadores diferentes no mesmo conjunto de dados?**
-   - Use a lógica de análise dinâmica para detectar e aplicar o separador correto, conforme necessário.
-2. **E se meus arquivos de texto não estiverem codificados corretamente?**
-   - Verifique novamente a codificação original do seu arquivo e certifique-se de que ela corresponde ao especificado `Encoding` parâmetro.
-3. **O Aspose.Cells pode manipular arquivos CSV muito grandes com eficiência?**
-   - Sim, com gerenciamento de memória adequado e opções de streaming, você pode processar conjuntos de dados extensos de forma eficaz.
-4. **Existe uma maneira de automatizar as configurações do caminho do diretório para processamento em lote?**
-   - Utilize arquivos de configuração ou variáveis de ambiente para otimizar as configurações de caminho para múltiplas operações de arquivo.
-5. **Quais são os requisitos de sistema para usar o Aspose.Cells no Linux?**
-   - Certifique-se de que o .NET Core esteja instalado e seja compatível com sua versão de distribuição.
+
+**Como lidar com separadores diferentes no mesmo conjunto de dados?**  
+Use a lógica de análise dinâmica para detectar e aplicar o separador correto, conforme necessário.
+
+**E se meus arquivos de texto não estiverem codificados corretamente?**  
+Verifique novamente a codificação original do seu arquivo e certifique-se de que ela corresponde ao especificado `Encoding` parâmetro.
+
+**O Aspose.Cells pode manipular arquivos CSV muito grandes com eficiência?**  
+Sim, com gerenciamento de memória adequado e opções de streaming, você pode processar conjuntos de dados extensos de forma eficaz.
+
+**Existe uma maneira de automatizar as configurações do caminho do diretório para processamento em lote?**  
+Utilize arquivos de configuração ou variáveis de ambiente para otimizar as configurações de caminho para múltiplas operações de arquivo.
+
+**Quais são os requisitos de sistema para usar o Aspose.Cells no Linux?**  
+Certifique-se de que o .NET Core esteja instalado e seja compatível com sua versão de distribuição.
 
 ## Recursos
 - [Documentação do Aspose.Cells](https://reference.aspose.com/cells/net/)

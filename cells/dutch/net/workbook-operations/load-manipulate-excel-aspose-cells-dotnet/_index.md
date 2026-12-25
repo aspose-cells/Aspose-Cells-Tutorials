@@ -227,5 +227,5 @@ Ontdek de verdere mogelijkheden van Aspose.Cells door de [documentatie](https://
 
 ## FAQ-sectie
 
-1. **Hoe ga ik om met grote Excel-bestanden?**
-   - Gebruik batchverwerking en asynchrone methoden om grote datasets efficiënt te beheren.
+**Hoe ga ik om met grote Excel-bestanden?**  
+Gebruik batchverwerking en asynchrone methoden om grote datasets efficiënt te beheren.

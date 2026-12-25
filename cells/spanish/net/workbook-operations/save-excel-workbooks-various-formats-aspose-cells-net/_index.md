@@ -158,16 +158,22 @@ Este tutorial le ha mostrado cómo aprovechar Aspose.Cells para .NET para guarda
 - Explore otras operaciones de archivos disponibles en Aspose.Cells para .NET.
 **Llamada a la acción:** ¡Pruebe implementar estas soluciones en su próximo proyecto para optimizar los procesos de manejo de datos!
 ## Sección de preguntas frecuentes
-1. **¿En qué formatos puedo guardar libros de Excel utilizando Aspose.Cells?**
-   - XLS, XLSX, XLSB, ODS, PDF, HTML y SpreadsheetML.
-2. **¿Existe algún costo asociado con el uso de Aspose.Cells para .NET?**
-   - Sí, si bien ofrece una prueba gratuita, es posible que debas comprar una licencia para uso prolongado.
-3. **¿Puedo guardar libros de trabajo con fórmulas complejas en estos formatos?**
-   - La mayoría de los formatos conservan las fórmulas; sin embargo, algunos como PDF no admiten elementos interactivos.
-4. **¿Cómo puedo gestionar archivos grandes de Excel de manera eficiente?**
-   - Optimice su código utilizando las funciones de Aspose.Cells diseñadas para mejorar el rendimiento.
-5. **¿Qué debo hacer si mi archivo guardado no se muestra correctamente en un formato diferente?**
-   - Verifique que todos los datos sean compatibles con el formato de destino y ajuste la configuración según sea necesario.
+
+**¿En qué formatos puedo guardar libros de Excel utilizando Aspose.Cells?**  
+XLS, XLSX, XLSB, ODS, PDF, HTML y SpreadsheetML.
+
+**¿Existe algún costo asociado con el uso de Aspose.Cells para .NET?**  
+Sí, si bien ofrece una prueba gratuita, es posible que debas comprar una licencia para uso prolongado.
+
+**¿Puedo guardar libros de trabajo con fórmulas complejas en estos formatos?**  
+La mayoría de los formatos conservan las fórmulas; sin embargo, algunos como PDF no admiten elementos interactivos.
+
+**¿Cómo puedo gestionar archivos grandes de Excel de manera eficiente?**  
+Optimice su código utilizando las funciones de Aspose.Cells diseñadas para mejorar el rendimiento.
+
+**¿Qué debo hacer si mi archivo guardado no se muestra correctamente en un formato diferente?**  
+Verifique que todos los datos sean compatibles con el formato de destino y ajuste la configuración según sea necesario.
+
 ## Recursos
 - **Documentación:** [Documentación de Aspose.Cells .NET](https://reference.aspose.com/cells/net/)
 - **Descargar:** [Lanzamientos de Aspose.Cells](https://releases.aspose.com/cells/net/)

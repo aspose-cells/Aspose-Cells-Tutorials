@@ -126,16 +126,21 @@ Aprendió a usar Aspose.Cells .NET para rastrear celdas dependientes en Excel, o
 Explore la integración de estas técnicas en aplicaciones más grandes o profundice en las características de Aspose.Cells como la manipulación de gráficos o el formato avanzado.
 
 ## Sección de preguntas frecuentes
-1. **¿Cuál es el uso principal del rastreo de dependencias celulares?**
-   - Comprender las interconexiones de datos que afectan los cálculos dentro de un libro de Excel.
-2. **¿Puedo rastrear dependencias para múltiples celdas a la vez?**
-   - Sí, iterar sobre un rango y aplicar comprobaciones de dependencia a cada celda.
-3. **¿Qué debo hacer si no se reconoce la biblioteca Aspose.Cells?**
-   - Asegúrese de una instalación correcta a través de NuGet y de referencias de proyecto adecuadas.
-4. **¿Existe algún costo asociado con el uso de Aspose.Cells para .NET?**
-   - Hay una prueba gratuita disponible, pero se requiere la compra de una licencia para el uso a largo plazo.
-5. **¿Cómo manejo los errores al rastrear dependencias?**
-   - Implemente bloques try-catch para administrar excepciones y garantizar una ejecución sin problemas.
+
+**¿Cuál es el uso principal del rastreo de dependencias celulares?**  
+Comprender las interconexiones de datos que afectan los cálculos dentro de un libro de Excel.
+
+**¿Puedo rastrear dependencias para múltiples celdas a la vez?**  
+Sí, iterar sobre un rango y aplicar comprobaciones de dependencia a cada celda.
+
+**¿Qué debo hacer si no se reconoce la biblioteca Aspose.Cells?**  
+Asegúrese de una instalación correcta a través de NuGet y de referencias de proyecto adecuadas.
+
+**¿Existe algún costo asociado con el uso de Aspose.Cells para .NET?**  
+Hay una prueba gratuita disponible, pero se requiere la compra de una licencia para el uso a largo plazo.
+
+**¿Cómo manejo los errores al rastrear dependencias?**  
+Implemente bloques try-catch para administrar excepciones y garantizar una ejecución sin problemas.
 
 ## Recursos
 - [Documentación de Aspose.Cells](https://reference.aspose.com/cells/net/)

@@ -153,16 +153,21 @@ In diesem Tutorial haben wir gezeigt, wie Sie mit Aspose.Cells für Java eine Si
 Wir empfehlen Ihnen, diese Lösungen zu implementieren und zu prüfen, wie sie Ihre Arbeitsabläufe optimieren können. Für weitere Unterstützung wenden Sie sich bitte an die Aspose-Community oder lesen Sie die umfassende Dokumentation.
 
 ## FAQ-Bereich
-1. **Wie richte ich eine temporäre Lizenz zum Testen ein?**
-   - Besuchen [Aspose Temporäre Lizenz](https://purchase.aspose.com/temporary-license/) und befolgen Sie die Anweisungen.
-2. **Kann ich einem Bild mehrere Signaturzeilen hinzufügen?**
-   - Derzeit unterstützt Aspose.Cells das Hinzufügen einer einzelnen Signaturzeile pro Bildobjekt.
-3. **Welche Dateiformate unterstützt Aspose.Cells?**
-   - Es unterstützt verschiedene Excel-Formate, darunter XLSX, XLSM und CSV.
-4. **Ist es möglich, vorhandene Bilder in Excel zu bearbeiten?**
-   - Ja, Sie können Bilder ändern mit dem `getPictures()` Methode nach dem Zugriff auf sie.
-5. **Wo finde ich eine ausführliche API-Dokumentation für Aspose.Cells?**
-   - Besuchen [Aspose-Dokumentation](https://reference.aspose.com/cells/java/) für umfassende Anleitungen und Referenzen.
+
+**Wie richte ich eine temporäre Lizenz zum Testen ein?**  
+Besuchen [Aspose Temporäre Lizenz](https://purchase.aspose.com/temporary-license/) und befolgen Sie die Anweisungen.
+
+**Kann ich einem Bild mehrere Signaturzeilen hinzufügen?**  
+Derzeit unterstützt Aspose.Cells das Hinzufügen einer einzelnen Signaturzeile pro Bildobjekt.
+
+**Welche Dateiformate unterstützt Aspose.Cells?**  
+Es unterstützt verschiedene Excel-Formate, darunter XLSX, XLSM und CSV.
+
+**Ist es möglich, vorhandene Bilder in Excel zu bearbeiten?**  
+Ja, Sie können Bilder ändern mit dem `getPictures()` Methode nach dem Zugriff auf sie.
+
+**Wo finde ich eine ausführliche API-Dokumentation für Aspose.Cells?**  
+Besuchen [Aspose-Dokumentation](https://reference.aspose.com/cells/java/) für umfassende Anleitungen und Referenzen.
 
 ## Ressourcen
 - **Dokumentation:** Entdecken Sie detaillierte Anleitungen unter [Aspose-Referenz](https://reference.aspose.com/cells/java/).

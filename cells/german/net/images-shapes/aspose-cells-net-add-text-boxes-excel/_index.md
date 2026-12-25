@@ -161,20 +161,20 @@ Experimentieren Sie, indem Sie diese Techniken in Ihre Projekte integrieren, ode
 
 ## FAQ-Bereich
 
-1. **Kann ich mehrere Textfelder hinzufügen?**
-   - Ja, verwenden `sheet.TextBoxes.Add()` immer wieder mit unterschiedlichen Positionen und Namen.
-   
-2. **Wie ändere ich die Eigenschaften des Textfelds?**
-   - Greifen Sie über Index oder Name auf das Textfeld zu und ändern Sie Eigenschaften wie `.Text`, `.Width`, `.Height`.
-   
-3. **Gibt es eine Begrenzung für die Anzahl der Textfelder, die ich hinzufügen kann?**
-   - In der Praxis wird es durch Systemressourcen und Leistungsaspekte eingeschränkt.
+**Kann ich mehrere Textfelder hinzufügen?**  
+Ja, verwenden `sheet.TextBoxes.Add()` immer wieder mit unterschiedlichen Positionen und Namen.
 
-4. **Was passiert, wenn mein benanntes Textfeld nicht gefunden wird?**
-   - Stellen Sie sicher, dass der Name richtig geschrieben und festgelegt wurde, bevor Sie versuchen, darauf zuzugreifen.
+**Wie ändere ich die Eigenschaften des Textfelds?**  
+Greifen Sie über Index oder Name auf das Textfeld zu und ändern Sie Eigenschaften wie `.Text`, `.Width`, `.Height`.
 
-5. **Kann ich dies in einer Webanwendung verwenden?**
-   - Ja, Aspose.Cells für .NET kann in serverseitige Anwendungen zur dynamischen Excel-Dateigenerierung integriert werden.
+**Gibt es eine Begrenzung für die Anzahl der Textfelder, die ich hinzufügen kann?**  
+In der Praxis wird es durch Systemressourcen und Leistungsaspekte eingeschränkt.
+
+**Was passiert, wenn mein benanntes Textfeld nicht gefunden wird?**  
+Stellen Sie sicher, dass der Name richtig geschrieben und festgelegt wurde, bevor Sie versuchen, darauf zuzugreifen.
+
+**Kann ich dies in einer Webanwendung verwenden?**  
+Ja, Aspose.Cells für .NET kann in serverseitige Anwendungen zur dynamischen Excel-Dateigenerierung integriert werden.
 
 ## Ressourcen
 

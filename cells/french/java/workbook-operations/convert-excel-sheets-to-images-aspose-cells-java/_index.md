@@ -188,20 +188,20 @@ Prêt à l'essayer ? Commencez à implémenter cette solution dans vos projets 
 
 ## Section FAQ
 
-1. **Puis-je utiliser Aspose.Cells sans licence ?**
-   - Oui, mais avec certaines limitations. Une version d'essai gratuite ou une licence temporaire permet un accès complet à des fins d'évaluation.
+**Puis-je utiliser Aspose.Cells sans licence ?**  
+Oui, mais avec certaines limitations. Une version d'essai gratuite ou une licence temporaire permet un accès complet à des fins d'évaluation.
 
-2. **Comment gérer efficacement les fichiers Excel volumineux ?**
-   - Traitez les feuilles individuellement et optimisez les techniques de gestion de la mémoire en Java pour garantir un fonctionnement fluide.
+**Comment gérer efficacement les fichiers Excel volumineux ?**  
+Traitez les feuilles individuellement et optimisez les techniques de gestion de la mémoire en Java pour garantir un fonctionnement fluide.
 
-3. **Quels formats d'image sont pris en charge par Aspose.Cells ?**
-   - Outre le format PNG, vous pouvez utiliser les formats JPEG, BMP, GIF, TIFF, etc.
+**Quels formats d'image sont pris en charge par Aspose.Cells ?**  
+Outre le format PNG, vous pouvez utiliser les formats JPEG, BMP, GIF, TIFF, etc.
 
-4. **Est-il possible de rendre uniquement des parties spécifiques d'une feuille ?**
-   - Oui, configurez le `ImageOrPrintOptions` pour cibler des plages de cellules spécifiques si nécessaire.
+**Est-il possible de rendre uniquement des parties spécifiques d'une feuille ?**  
+Oui, configurez le `ImageOrPrintOptions` pour cibler des plages de cellules spécifiques si nécessaire.
 
-5. **Que dois-je faire si mes images rendues manquent de clarté ?**
-   - Augmentez les paramètres de résolution ou vérifiez les problèmes de compatibilité avec votre environnement Java.
+**Que dois-je faire si mes images rendues manquent de clarté ?**  
+Augmentez les paramètres de résolution ou vérifiez les problèmes de compatibilité avec votre environnement Java.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/cells/java/)

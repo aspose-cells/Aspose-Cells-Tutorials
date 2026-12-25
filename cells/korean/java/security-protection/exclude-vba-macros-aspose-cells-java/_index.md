@@ -183,11 +183,12 @@ public class ExcludeVbaMacros {
 이 솔루션을 구현할 준비가 되셨나요? 오늘 무료 체험판을 시작하세요!
 
 ## FAQ 섹션
-1. **Maven이나 Gradle 없이 Aspose.Cells를 설정하려면 어떻게 해야 하나요?**
-   - JAR을 다운로드하세요 [Aspose 다운로드](https://releases.aspose.com/cells/java/), 프로젝트의 빌드 경로에 수동으로 추가하세요.
 
-2. **VBA 매크로 외에 다른 구성 요소를 제외할 수 있나요?**
-   - 네, 조정합니다 `LoadFilter` 다양한 통합 문서 구성 요소를 필터링하기 위한 옵션을 적절히 제공합니다.
+**Maven이나 Gradle 없이 Aspose.Cells를 설정하려면 어떻게 해야 하나요?**  
+JAR을 다운로드하세요 [Aspose 다운로드](https://releases.aspose.com/cells/java/), 프로젝트의 빌드 경로에 수동으로 추가하세요.
 
-3. **필터링 후에도 통합 문서에 VBA가 포함되어 있으면 어떻게 되나요?**
-   - 올바른 파일 경로를 확인하고 다음을 확인하세요. `LoadOptions` 올바르게 구성되었습니다.
+**VBA 매크로 외에 다른 구성 요소를 제외할 수 있나요?**  
+네, 조정합니다 `LoadFilter` 다양한 통합 문서 구성 요소를 필터링하기 위한 옵션을 적절히 제공합니다.
+
+**필터링 후에도 통합 문서에 VBA가 포함되어 있으면 어떻게 되나요?**  
+올바른 파일 경로를 확인하고 다음을 확인하세요. `LoadOptions` 올바르게 구성되었습니다.

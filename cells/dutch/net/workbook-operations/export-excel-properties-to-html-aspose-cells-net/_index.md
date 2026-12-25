@@ -145,20 +145,20 @@ Klaar om het uit te proberen? Implementeer de oplossing vandaag nog in uw projec
 
 ## FAQ-sectie
 
-1. **Kan ik alleen specifieke werkbladen naar HTML exporteren?**  
-   Ja, u kunt configureren `HtmlSaveOptions` om geselecteerde werkbladen te exporteren met behulp van werkbladindexen.
+**Kan ik alleen specifieke werkbladen naar HTML exporteren?**  
+Ja, u kunt configureren `HtmlSaveOptions` om geselecteerde werkbladen te exporteren met behulp van werkbladindexen.
 
-2. **Wat als mijn Excel-bestand grafieken en afbeeldingen bevat? Hoe worden deze verwerkt tijdens de export?**  
-   Grafieken en afbeeldingen worden automatisch omgezet naar hun HTML-equivalenten voor webcompatibiliteit.
+**Wat als mijn Excel-bestand grafieken en afbeeldingen bevat? Hoe worden deze verwerkt tijdens de export?**  
+Grafieken en afbeeldingen worden automatisch omgezet naar hun HTML-equivalenten voor webcompatibiliteit.
 
-3. **Is het mogelijk om de originele opmaak in HTML te behouden?**  
-   Aspose.Cells streeft ernaar om zoveel mogelijk opmaak te behouden, maar complexe Excel-functies moeten na de export mogelijk handmatig worden aangepast.
+**Is het mogelijk om de originele opmaak in HTML te behouden?**  
+Aspose.Cells streeft ernaar om zoveel mogelijk opmaak te behouden, maar complexe Excel-functies moeten na de export mogelijk handmatig worden aangepast.
 
-4. **Hoe kan ik grote bestanden verwerken zonder dat het geheugen vol raakt?**  
-   Overweeg om bestanden in delen te verwerken of gebruik te maken van de streamingmogelijkheden van Aspose.Cells, indien beschikbaar voor uw versie.
+**Hoe kan ik grote bestanden verwerken zonder dat het geheugen vol raakt?**  
+Overweeg om bestanden in delen te verwerken of gebruik te maken van de streamingmogelijkheden van Aspose.Cells, indien beschikbaar voor uw versie.
 
-5. **Waar kan ik meer geavanceerde aanpassingsopties voor HTML-export vinden?**  
-   Bezoek de [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/) voor een uitgebreide lijst met functies en instellingen.
+**Waar kan ik meer geavanceerde aanpassingsopties voor HTML-export vinden?**  
+Bezoek de [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/) voor een uitgebreide lijst met functies en instellingen.
 
 ## Bronnen
 - **Documentatie**: [Aspose.Cells .NET-referentie](https://reference.aspose.com/cells/net/)

@@ -194,14 +194,6 @@ Chúng tôi đã hướng dẫn cách thêm TextBox vào biểu đồ Excel bằ
 
 **Bước tiếp theo:** Thử nghiệm thêm bằng cách áp dụng các kiểu khác nhau hoặc khám phá các loại biểu đồ khác có trong Aspose.Cells. Kiểm tra tài liệu của họ tại [Aspose Reference](https://reference.aspose.com/cells/java/) để biết các chức năng nâng cao hơn.
 
-## Phần Câu hỏi Thường gặp
-
-1. **Tôi có thể thêm nhiều TextBox vào một biểu đồ không?** - Có, bạn có thể lặp lại phương thức `addTextBoxInChart` khi cần với các tọa độ khác nhau.
-2. **Điều gì xảy ra nếu tệp Excel của tôi không có biểu đồ?** - Cố gắng truy cập một biểu đồ không tồn tại sẽ gây ra ngoại lệ. Đảm bảo workbook của bạn có ít nhất một biểu đồ trước khi tiếp tục.
-3. **Có thể lưu tệp ở định dạng khác .xls không?** - Có, bạn có thể sử dụng các tùy chọn `SaveFormat` khác như `XLSX`, tùy theo nhu cầu.
-4. **Làm thế nào để xử lý ngoại lệ trong quá trình thao tác tệp?** - Thực hiện các khối try‑catch quanh các thao tác tải và lưu tệp để quản lý lỗi một cách nhẹ nhàng.
-5. **Aspose.Cells cho Java có thể dùng với các ngôn ngữ lập trình khác không?** - Mặc dù hướng dẫn này tập trung vào Java, Aspose.Cells cũng có sẵn cho .NET, C++, và hơn thế nữa. Kiểm tra [documentation](https://reference.aspose.com/cells/java/) của họ để có hướng dẫn cho từng ngôn ngữ.
-
 ## Câu hỏi Thường gặp
 
 **Q: Việc thêm TextBox có ảnh hưởng đến hiệu suất biểu đồ không?**  
@@ -218,6 +210,21 @@ A: Giấy phép Aspose.Cells đã mua sẽ loại bỏ mọi hạn chế đánh 
 
 **Q: Tôi có thể tìm thêm ví dụ về thao tác biểu đồ ở đâu?**  
 A: Tài liệu chính thức của Aspose.Cells và kho mẫu chứa nhiều kịch bản, bao gồm series động, các loại biểu đồ và kiểu dáng.
+
+**Q: Tôi có thể thêm nhiều TextBox vào một biểu đồ không?**  
+A: - Có, bạn có thể lặp lại phương thức `addTextBoxInChart` khi cần với các tọa độ khác nhau.
+
+**Q: Điều gì xảy ra nếu tệp Excel của tôi không có biểu đồ?**  
+A: - Cố gắng truy cập một biểu đồ không tồn tại sẽ gây ra ngoại lệ. Đảm bảo workbook của bạn có ít nhất một biểu đồ trước khi tiếp tục.
+
+**Q: Có thể lưu tệp ở định dạng khác .xls không?**  
+A: - Có, bạn có thể sử dụng các tùy chọn `SaveFormat` khác như `XLSX`, tùy theo nhu cầu.
+
+**Q: Làm thế nào để xử lý ngoại lệ trong quá trình thao tác tệp?**  
+A: - Thực hiện các khối try‑catch quanh các thao tác tải và lưu tệp để quản lý lỗi một cách nhẹ nhàng.
+
+**Q: Aspose.Cells cho Java có thể dùng với các ngôn ngữ lập trình khác không?**  
+A: - Mặc dù hướng dẫn này tập trung vào Java, Aspose.Cells cũng có sẵn cho .NET, C++, và hơn thế nữa. Kiểm tra [documentation](https://reference.aspose.com/cells/java/) của họ để có hướng dẫn cho từng ngôn ngữ.
 
 ## Tài nguyên
 

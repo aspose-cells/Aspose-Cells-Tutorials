@@ -143,16 +143,21 @@ workbook.getSettings().setHScrollBarVisible(false);
 - 加入 [Aspose 支持论坛](https://forum.aspose.com/c/cells/9) 获取社区援助和更新
 
 ## 常见问题解答部分
-1. **如何在我的 Java 项目中设置 Aspose.Cells？**
-   - 使用 Maven 或 Gradle 依赖项添加 Aspose.Cells，确保您的 `pom.xml` 或者 `build.gradle` 已相应更新。
-2. **我可以将此功能与其他版本的 Excel 文件（例如 .xlsx）一起使用吗？**
-   - 是的，Aspose.Cells 支持多种文件格式，包括 `.xls` 和 `。xlsx`.
-3. **如果滚动条没有按预期隐藏怎么办？**
-   - 检查您的工作簿路径，确保依赖项配置正确，并查阅 Aspose 文档进行故障排除。
-4. **使用 Aspose.Cells 需要付费吗？**
-   - 提供免费试用；您还可以根据需要获取临时许可证或购买完全访问权限。
-5. **如何将这些设置集成到我现有的 Java 应用程序中？**
-   - 结合提供的示例代码，根据需要调整文件路径和设置，实现无缝集成。
+
+**如何在我的 Java 项目中设置 Aspose.Cells？**  
+使用 Maven 或 Gradle 依赖项添加 Aspose.Cells，确保您的 `pom.xml` 或者 `build.gradle` 已相应更新。
+
+**我可以将此功能与其他版本的 Excel 文件（例如 .xlsx）一起使用吗？**  
+是的，Aspose.Cells 支持多种文件格式，包括 `.xls` 和 `。xlsx`.
+
+**如果滚动条没有按预期隐藏怎么办？**  
+检查您的工作簿路径，确保依赖项配置正确，并查阅 Aspose 文档进行故障排除。
+
+**使用 Aspose.Cells 需要付费吗？**  
+提供免费试用；您还可以根据需要获取临时许可证或购买完全访问权限。
+
+**如何将这些设置集成到我现有的 Java 应用程序中？**  
+结合提供的示例代码，根据需要调整文件路径和设置，实现无缝集成。
 
 ## 资源
 - [Aspose.Cells文档](https://reference.aspose.com/cells/java/)

@@ -126,16 +126,22 @@ Pour améliorer encore votre expertise :
 - Expérimentez avec d’autres langages de programmation pris en charge par Aspose.Cells.
 - Rejoignez la communauté sur [Forums Aspose](https://forum.aspose.com/c/cells/9) pour partager des idées et obtenir du soutien.
 ## Section FAQ
-1. **Comment gérer les erreurs de protection du classeur ?**
-   - Assurez-vous que le mot de passe est correct et correspond à celui utilisé lors de la protection.
-2. **Aspose.Cells peut-il protéger les classeurs non partagés ?**
-   - Oui, utilisez `Protect` méthode pour des feuilles individuelles ou des classeurs entiers.
-3. **Quels sont les problèmes de performances courants avec les fichiers Excel volumineux ?**
-   - Les fichiers volumineux peuvent ralentir le traitement ; pensez à diviser les données en plusieurs feuilles ou fichiers.
-4. **Comment définir des propriétés personnalisées dans un classeur ?**
-   - Utilisez le `Workbook.Properties` collection pour ajouter ou modifier des métadonnées.
-5. **Aspose.Cells est-il compatible avec toutes les versions de .NET ?**
-   - Oui, il prend en charge divers frameworks .NET ; vérifiez la compatibilité sur le [Site Web d'Aspose](https://reference.aspose.com/cells/net/).
+
+**Comment gérer les erreurs de protection du classeur ?**  
+Assurez-vous que le mot de passe est correct et correspond à celui utilisé lors de la protection.
+
+**Aspose.Cells peut-il protéger les classeurs non partagés ?**  
+Oui, utilisez `Protect` méthode pour des feuilles individuelles ou des classeurs entiers.
+
+**Quels sont les problèmes de performances courants avec les fichiers Excel volumineux ?**  
+Les fichiers volumineux peuvent ralentir le traitement ; pensez à diviser les données en plusieurs feuilles ou fichiers.
+
+**Comment définir des propriétés personnalisées dans un classeur ?**  
+Utilisez le `Workbook.Properties` collection pour ajouter ou modifier des métadonnées.
+
+**Aspose.Cells est-il compatible avec toutes les versions de .NET ?**  
+Oui, il prend en charge divers frameworks .NET ; vérifiez la compatibilité sur le [Site Web d'Aspose](https://reference.aspose.com/cells/net/).
+
 ## Ressources
 - **Documentation:** Explorez des guides détaillés et des références API sur [Documentation Aspose](https://reference.aspose.com/cells/net/).
 - **Télécharger:** Accédez aux dernières versions d'Aspose.Cells pour .NET [ici](https://releases.aspose.com/cells/net/).

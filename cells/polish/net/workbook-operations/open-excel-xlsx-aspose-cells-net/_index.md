@@ -137,20 +137,20 @@ Wypróbuj to rozwiązanie w swoim kolejnym projekcie i przekonaj się, jaką zap
 
 ## Sekcja FAQ
 
-1. **Czy mogę używać Aspose.Cells za darmo?**
-   - Tak, dostępna jest bezpłatna wersja próbna [Tutaj](https://releases.aspose.com/cells/net/).
+**Czy mogę używać Aspose.Cells za darmo?**  
+Tak, dostępna jest bezpłatna wersja próbna [Tutaj](https://releases.aspose.com/cells/net/).
 
-2. **Jakie formaty oprócz XLSX obsługuje Aspose.Cells?**
-   - Obsługuje różne formaty, w tym CSV, PDF i inne.
+**Jakie formaty oprócz XLSX obsługuje Aspose.Cells?**  
+Obsługuje różne formaty, w tym CSV, PDF i inne.
 
-3. **Czy Aspose.Cells jest kompatybilny ze wszystkimi wersjami .NET?**
-   - Tak, jest kompatybilny zarówno z .NET Framework, jak i .NET Core.
+**Czy Aspose.Cells jest kompatybilny ze wszystkimi wersjami .NET?**  
+Tak, jest kompatybilny zarówno z .NET Framework, jak i .NET Core.
 
-4. **Jak rozwiązywać problemy z ładowaniem plików w Aspose.Cells?**
-   - Sprawdź, czy ścieżka do pliku jest prawidłowa, sprawdź, czy w plikach programu Excel nie ma nieobsługiwanych funkcji i zweryfikuj, czy masz odpowiednie uprawnienia dostępu do pliku.
+**Jak rozwiązywać problemy z ładowaniem plików w Aspose.Cells?**  
+Sprawdź, czy ścieżka do pliku jest prawidłowa, sprawdź, czy w plikach programu Excel nie ma nieobsługiwanych funkcji i zweryfikuj, czy masz odpowiednie uprawnienia dostępu do pliku.
 
-5. **Jakie są zaawansowane funkcje Aspose.Cells?**
-   - Zawiera takie funkcjonalności, jak tworzenie wykresów, obliczanie wzorów i sprawdzanie poprawności danych.
+**Jakie są zaawansowane funkcje Aspose.Cells?**  
+Zawiera takie funkcjonalności, jak tworzenie wykresów, obliczanie wzorów i sprawdzanie poprawności danych.
 
 ## Zasoby
 

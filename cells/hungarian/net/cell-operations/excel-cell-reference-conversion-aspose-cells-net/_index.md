@@ -123,20 +123,20 @@ Készen állsz a megvalósításra? Próbáld ki a saját cellaindexeid konvert�
 
 ## GYIK szekció
 
-1. **Mi az elsődleges felhasználási módja `CellsHelper.CellIndexToName` az Aspose.Cells-ben .NET-hez?**
-   - A nulla alapú sor- és oszlopindexeket az Excel ember által olvasható cellahivatkozásaivá, például az „A1”-vé alakítja.
+**Mi az elsődleges felhasználási módja `CellsHelper.CellIndexToName` az Aspose.Cells-ben .NET-hez?**  
+A nulla alapú sor- és oszlopindexeket az Excel ember által olvasható cellahivatkozásaivá, például az „A1”-vé alakítja.
 
-2. **Használhatom ezt a funkciót nagy adathalmazokkal teljesítményproblémák nélkül?**
-   - Igen, de érdemes lehet kötegelt műveleteket is használni az erőforrás-felhasználás optimalizálása érdekében.
+**Használhatom ezt a funkciót nagy adathalmazokkal teljesítményproblémák nélkül?**  
+Igen, de érdemes lehet kötegelt műveleteket is használni az erőforrás-felhasználás optimalizálása érdekében.
 
-3. **Hogyan szerezhetek ideiglenes licencet az Aspose.Cells-hez?**
-   - Látogassa meg a [Aspose weboldal](https://purchase.aspose.com/temporary-license/) és kövesse az ideiglenes jogosítvány megszerzésére vonatkozó utasításokat.
+**Hogyan szerezhetek ideiglenes licencet az Aspose.Cells-hez?**  
+Látogassa meg a [Aspose weboldal](https://purchase.aspose.com/temporary-license/) és kövesse az ideiglenes jogosítvány megszerzésére vonatkozó utasításokat.
 
-4. **Van mód az érvénytelen indexek szabályos kezelésére?**
-   - Ellenőrzések végrehajtása hívás előtt `CellIndexToName` hogy az indexek érvényes tartományokon belül legyenek.
+**Van mód az érvénytelen indexek szabályos kezelésére?**  
+Ellenőrzések végrehajtása hívás előtt `CellIndexToName` hogy az indexek érvényes tartományokon belül legyenek.
 
-5. **Integrálható ez a funkció a meglévő .NET alkalmazásokba?**
-   - Abszolút! Az Aspose.Cells úgy lett kialakítva, hogy zökkenőmentesen integrálható legyen bármilyen .NET projektbe.
+**Integrálható ez a funkció a meglévő .NET alkalmazásokba?**  
+Abszolút! Az Aspose.Cells úgy lett kialakítva, hogy zökkenőmentesen integrálható legyen bármilyen .NET projektbe.
 
 ## Erőforrás
 

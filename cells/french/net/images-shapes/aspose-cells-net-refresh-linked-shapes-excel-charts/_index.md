@@ -156,20 +156,20 @@ Prêt à améliorer vos compétences Excel ? Mettez en œuvre ces techniques da
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'une forme liée dans Excel ?**
-   - Une forme liée fait référence à un objet qui se met à jour dynamiquement en fonction des données de cellules spécifiques.
+**Qu'est-ce qu'une forme liée dans Excel ?**  
+Une forme liée fait référence à un objet qui se met à jour dynamiquement en fonction des données de cellules spécifiques.
 
-2. **Puis-je utiliser Aspose.Cells pour .NET avec n’importe quelle version d’Excel ?**
-   - Oui, mais assurez-vous de la compatibilité en vérifiant la documentation Aspose.Cells pour les versions prises en charge.
+**Puis-je utiliser Aspose.Cells pour .NET avec n’importe quelle version d’Excel ?**  
+Oui, mais assurez-vous de la compatibilité en vérifiant la documentation Aspose.Cells pour les versions prises en charge.
 
-3. **Comment gérer les erreurs lors du chargement du classeur ?**
-   - Utilisez les blocs try-catch pour intercepter les exceptions et déboguer les problèmes efficacement.
+**Comment gérer les erreurs lors du chargement du classeur ?**  
+Utilisez les blocs try-catch pour intercepter les exceptions et déboguer les problèmes efficacement.
 
-4. **Existe-t-il un moyen de mettre à jour plusieurs formes liées à la fois ?**
-   - Parcourez chaque forme et appliquez les mises à jour selon vos besoins à l'aide des méthodes de l'API Aspose.Cells.
+**Existe-t-il un moyen de mettre à jour plusieurs formes liées à la fois ?**  
+Parcourez chaque forme et appliquez les mises à jour selon vos besoins à l'aide des méthodes de l'API Aspose.Cells.
 
-5. **Aspose.Cells peut-il actualiser les liens dans les feuilles de calcul avec des sources de données externes ?**
-   - Oui, mais assurez-vous que votre source de données est accessible lors des mises à jour.
+**Aspose.Cells peut-il actualiser les liens dans les feuilles de calcul avec des sources de données externes ?**  
+Oui, mais assurez-vous que votre source de données est accessible lors des mises à jour.
 
 ## Ressources
 - [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/)

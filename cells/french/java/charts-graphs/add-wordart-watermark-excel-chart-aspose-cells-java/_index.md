@@ -141,26 +141,6 @@ Lors de l’utilisation d’Aspose.Cells, prenez en compte :
 ## Conclusion
 Vous avez maintenant une compréhension fonctionnelle **de comment ajouter un filigrane confidentiel à un graphique Excel** avec Aspose.Cells pour Java. Cette fonctionnalité améliore l’aspect visuel et ajoute une couche de sécurité à vos documents. Pour aller plus loin, expérimentez différents effets de texte ou intégrez cette fonctionnalité dans des applications plus larges.
 
-## Section FAQ
-1. **Qu’est‑ce qu’Aspose.Cells ?**  
-   - Une bibliothèque puissante pour gérer les fichiers Excel en Java.  
-2. **Comment démarrer avec Aspose.Cells ?**  
-   - Installez‑la via Maven/Gradle et configurez une licence si nécessaire.  
-3. **Puis‑je ajouter différents effets de texte au filigrane ?**  
-   - Oui, explorez les options `MsoPresetTextEffect` pour divers styles.  
-4. **Quels sont les problèmes courants lors du réglage de la transparence ?**  
-   - Assurez‑vous que le niveau de transparence est compris entre 0 (opaque) et 1 (complètement transparent).  
-5. **Où trouver plus de ressources sur Aspose.Cells ?**  
-   - Consultez leur [documentation](https://reference.aspose.com/cells/java/) pour des guides complets.
-
-## Ressources
-- [Documentation](https://reference.aspose.com/cells/java/)
-- [Télécharger la dernière version](https://releases.aspose.com/cells/java/)
-- [Acheter une licence](https://purchase.aspose.com/buy)
-- [Essai gratuit](https://releases.aspose.com/cells/java/)
-- [Licence temporaire](https://purchase.aspose.com/temporary-license/)
-- [Forum de support](https://forum.aspose.com/c/cells/9)
-
 ## Questions fréquemment posées
 
 **Q : Le filigrane apparaît‑il sur les feuilles Excel imprimées ?**  
@@ -177,6 +157,29 @@ R : L’augmentation est minimale, car seul un objet forme est ajouté.
 
 **Q : Comment supprimer le filigrane ultérieurement ?**  
 R : Localisez la forme par son nom ou son index dans `chart.getShapes()` et appelez `shape.delete()`.
+
+**Q: Qu’est‑ce qu’Aspose.Cells ?**  
+R: Une bibliothèque puissante pour gérer les fichiers Excel en Java.  
+
+**Q: Comment démarrer avec Aspose.Cells ?**  
+R: Installez‑la via Maven/Gradle et configurez une licence si nécessaire.  
+
+**Q: Puis‑je ajouter différents effets de texte au filigrane ?**  
+R: Oui, explorez les options `MsoPresetTextEffect` pour divers styles.  
+
+**Q: Quels sont les problèmes courants lors du réglage de la transparence ?**  
+R: Assurez‑vous que le niveau de transparence est compris entre 0 (opaque) et 1 (complètement transparent).  
+
+**Q: Où trouver plus de ressources sur Aspose.Cells ?**  
+R: Consultez leur [documentation](https://reference.aspose.com/cells/java/) pour des guides complets.
+
+## Ressources
+- [Documentation](https://reference.aspose.com/cells/java/)
+- [Télécharger la dernière version](https://releases.aspose.com/cells/java/)
+- [Acheter une licence](https://purchase.aspose.com/buy)
+- [Essai gratuit](https://releases.aspose.com/cells/java/)
+- [Licence temporaire](https://purchase.aspose.com/temporary-license/)
+- [Forum de support](https://forum.aspose.com/c/cells/9)
 
 ---
 

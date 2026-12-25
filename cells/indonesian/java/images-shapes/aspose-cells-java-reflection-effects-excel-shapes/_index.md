@@ -159,16 +159,21 @@ Anda telah berhasil mempelajari cara menerapkan efek refleksi dalam bentuk Excel
 Cobalah menerapkan solusi ini pada proyek Anda berikutnya untuk melihat bagaimana solusi ini meningkatkan file Excel Anda!
 
 ## GYIK szekció
-1. **Bisakah saya menerapkan beberapa efek refleksi pada satu bentuk?**
-   - Ya, Anda dapat memodifikasi bentuk yang sama dengan pengaturan berbeda sesuai kebutuhan.
-2. **Apa saja batasan penggunaan Aspose.Cells untuk Java?**
-   - Meski hebat, Aspose.Cells mungkin memerlukan lisensi untuk fungsionalitas penuh dan mendukung fitur-fitur lanjutan.
-3. **Bagaimana cara menangani kesalahan dalam kode refleksi saya?**
-   - Gunakan blok try-catch untuk mengelola pengecualian dan memastikan jalur file dan indeks Anda benar.
-4. **Apakah mungkin untuk mengotomatiskan penerapan efek refleksi ke berbagai bentuk?**
-   - Ya, lakukan pengulangan melalui koleksi bentuk dan terapkan pengaturan secara terprogram.
-5. **Di mana saya dapat menemukan lebih banyak contoh untuk Aspose.Cells?**
-   - Felfedezés [Aspose dokumentáció](https://reference.aspose.com/cells/java/) dan forum komunitas untuk sumber daya dan dukungan tambahan.
+
+**Bisakah saya menerapkan beberapa efek refleksi pada satu bentuk?**  
+Ya, Anda dapat memodifikasi bentuk yang sama dengan pengaturan berbeda sesuai kebutuhan.
+
+**Apa saja batasan penggunaan Aspose.Cells untuk Java?**  
+Meski hebat, Aspose.Cells mungkin memerlukan lisensi untuk fungsionalitas penuh dan mendukung fitur-fitur lanjutan.
+
+**Bagaimana cara menangani kesalahan dalam kode refleksi saya?**  
+Gunakan blok try-catch untuk mengelola pengecualian dan memastikan jalur file dan indeks Anda benar.
+
+**Apakah mungkin untuk mengotomatiskan penerapan efek refleksi ke berbagai bentuk?**  
+Ya, lakukan pengulangan melalui koleksi bentuk dan terapkan pengaturan secara terprogram.
+
+**Di mana saya dapat menemukan lebih banyak contoh untuk Aspose.Cells?**  
+Felfedezés [Aspose dokumentáció](https://reference.aspose.com/cells/java/) dan forum komunitas untuk sumber daya dan dukungan tambahan.
 
 ## Erőforrás
 - **Dokumentáció:** [Dokumentasi Aspose.Cells untuk Java](https://reference.aspose.com/cells/java/)

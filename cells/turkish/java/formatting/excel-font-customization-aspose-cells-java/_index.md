@@ -150,20 +150,21 @@ Aspose.Cells for Java kullanarak bir Excel hücresinin belirli bölümlerindeki 
 - Otomatik rapor üretimi için Aspose.Cells'i veritabanlarıyla entegre etmeyi deneyin.
 
 ## SSS Bölümü
-1. **Aspose.Cells'i kullanmak için sistem gereksinimleri nelerdir?**
-   - Java JDK ve Maven veya Gradle projelerini destekleyen bir IDE çalıştıran bir makine.
 
-2. **Birden fazla yazı tipi ayarını aynı anda değiştirebilir miyim?**
-   - Evet, hepsini yineleyebilirsiniz `FontSetting` değişiklikleri toplu olarak uygulamak için hücre içindeki nesneler.
+**Aspose.Cells'i kullanmak için sistem gereksinimleri nelerdir?**  
+Java JDK ve Maven veya Gradle projelerini destekleyen bir IDE çalıştıran bir makine.
 
-3. **Aspose.Cells kullanılarak yapılan font değişikliklerini geri almak mümkün müdür?**
-   - Elbette, değişiklik yapmadan önce ilk halinin kaydedilmesiyle orijinal yazı tiplerine geri dönebilirsiniz.
+**Birden fazla yazı tipi ayarını aynı anda değiştirebilir miyim?**  
+Evet, hepsini yineleyebilirsiniz `FontSetting` değişiklikleri toplu olarak uygulamak için hücre içindeki nesneler.
 
-4. **Excel dosyalarındaki yazı tipi güncellemeleri sırasında oluşan hataları nasıl çözerim?**
-   - Çalışma zamanı sorunlarını yakalamak ve yönetmek için kod mantığınız etrafında istisna işleme uygulayın.
+**Aspose.Cells kullanılarak yapılan font değişikliklerini geri almak mümkün müdür?**  
+Elbette, değişiklik yapmadan önce ilk halinin kaydedilmesiyle orijinal yazı tiplerine geri dönebilirsiniz.
 
-5. **Aspose.Cells büyük ölçekli veri işleme için kullanılabilir mi?**
-   - Evet, ancak daha önce tartışıldığı gibi en iyi performansı elde etmek için kaynak kullanımını optimize etmeyi düşünün.
+**Excel dosyalarındaki yazı tipi güncellemeleri sırasında oluşan hataları nasıl çözerim?**  
+Çalışma zamanı sorunlarını yakalamak ve yönetmek için kod mantığınız etrafında istisna işleme uygulayın.
+
+**Aspose.Cells büyük ölçekli veri işleme için kullanılabilir mi?**  
+Evet, ancak daha önce tartışıldığı gibi en iyi performansı elde etmek için kaynak kullanımını optimize etmeyi düşünün.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/java/)

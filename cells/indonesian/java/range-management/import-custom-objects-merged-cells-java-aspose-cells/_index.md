@@ -139,16 +139,22 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara mengimpor objek kustom
 - Jelajahi fungsionalitas Aspose.Cells tambahan seperti pembuatan bagan dan evaluasi rumus.
 Siap untuk melangkah lebih jauh? Cobalah menerapkan teknik ini dalam proyek Anda!
 ## GYIK szekció
-1. **Untuk apa Aspose.Cells for Java digunakan?**
-   - Aspose.Cells untuk Java adalah pustaka yang dirancang untuk membuat, memanipulasi, dan mengonversi file Excel secara terprogram.
-2. **Használhatom az Aspose.Cells-t más programozási nyelvekkel?**
-   - Ya, ia mendukung banyak bahasa seperti C#, .NET, Python, dan banyak lagi.
-3. **Bagaimana cara menangani kumpulan data besar secara efisien?**
-   - Gunakan pemrosesan potongan dan metode hemat memori yang disediakan oleh Aspose.Cells.
-4. **Apa yang harus saya lakukan jika data saya tidak selaras dengan benar dalam sel yang digabungkan?**
-   - Biztosítsa `setCheckMergedCells(true)` diaktifkan untuk menghormati penggabungan sel selama impor.
-5. **Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.Cells untuk Java?**
-   - Kunjungi dokumentasi resmi dan forum dukungan yang tertaut di bawah ini untuk panduan terperinci dan bantuan komunitas.
+
+**Untuk apa Aspose.Cells for Java digunakan?**  
+Aspose.Cells untuk Java adalah pustaka yang dirancang untuk membuat, memanipulasi, dan mengonversi file Excel secara terprogram.
+
+**Használhatom az Aspose.Cells-t más programozási nyelvekkel?**  
+Ya, ia mendukung banyak bahasa seperti C#, .NET, Python, dan banyak lagi.
+
+**Bagaimana cara menangani kumpulan data besar secara efisien?**  
+Gunakan pemrosesan potongan dan metode hemat memori yang disediakan oleh Aspose.Cells.
+
+**Apa yang harus saya lakukan jika data saya tidak selaras dengan benar dalam sel yang digabungkan?**  
+Biztosítsa `setCheckMergedCells(true)` diaktifkan untuk menghormati penggabungan sel selama impor.
+
+**Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.Cells untuk Java?**  
+Kunjungi dokumentasi resmi dan forum dukungan yang tertaut di bawah ini untuk panduan terperinci dan bantuan komunitas.
+
 ## Erőforrás
 - **Dokumentáció:** [Dokumentasi Aspose.Cells untuk Java](https://reference.aspose.com/cells/java/)
 - **Letöltés:** [Aspose.Cells kiadások](https://releases.aspose.com/cells/java/)

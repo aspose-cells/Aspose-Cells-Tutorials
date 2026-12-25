@@ -132,16 +132,21 @@ if (!IsExists)
 - 探索 Aspose.Cells 文档以了解更多功能。
 
 ## 常见问题解答部分
-1. **如何在 Visual Studio 中安装 Aspose.Cells？**
-   - 使用 .NET CLI 或包管理器，如上所示。
-2. **我可以修改现有的 Excel 文件吗？**
-   - 是的，使用以下命令加载现有文件 `new Workbook("path_to_file。xlsx")`.
-3. **Aspose.Cells for .NET 的主要功能是什么？**
-   - 它允许以编程方式创建、修改和保存 Excel 电子表格。
-4. **如何有效地处理大型数据集？**
-   - 使用流和批处理操作来有效地管理内存使用情况。
-5. **Aspose.Cells 可以免费使用吗？**
-   - 有试用版可用，但商业使用需要许可证。
+
+**如何在 Visual Studio 中安装 Aspose.Cells？**  
+使用 .NET CLI 或包管理器，如上所示。
+
+**我可以修改现有的 Excel 文件吗？**  
+是的，使用以下命令加载现有文件 `new Workbook("path_to_file。xlsx")`.
+
+**Aspose.Cells for .NET 的主要功能是什么？**  
+它允许以编程方式创建、修改和保存 Excel 电子表格。
+
+**如何有效地处理大型数据集？**  
+使用流和批处理操作来有效地管理内存使用情况。
+
+**Aspose.Cells 可以免费使用吗？**  
+有试用版可用，但商业使用需要许可证。
 
 ## 资源
 - [Aspose.Cells文档](https://reference.aspose.com/cells/net/)

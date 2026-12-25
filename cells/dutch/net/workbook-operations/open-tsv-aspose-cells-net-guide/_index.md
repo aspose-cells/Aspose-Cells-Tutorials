@@ -112,20 +112,21 @@ Je hebt geleerd hoe je TSV-bestanden opent en beheert met Aspose.Cells voor .NET
 Klaar om je datamanagementvaardigheden naar een hoger niveau te tillen? Probeer deze oplossing vandaag nog!
 
 ## FAQ-sectie
-1. **Wat is de beste manier om grote TSV-bestanden te verwerken met Aspose.Cells?**
-   - Gebruik streamgebaseerd laden en lossen om geheugen efficiënt te beheren.
 
-2. **Kan ik een TSV-bestand met Aspose.Cells naar een ander formaat converteren?**
-   - Ja, nadat u het hebt geladen, kunt u het opslaan in verschillende formaten, zoals XLSX of CSV.
+**Wat is de beste manier om grote TSV-bestanden te verwerken met Aspose.Cells?**  
+Gebruik streamgebaseerd laden en lossen om geheugen efficiënt te beheren.
 
-3. **Heb ik een licentie nodig voor alle functies van Aspose.Cells?**
-   - Met een tijdelijke licentie krijgt u de volledige functionaliteit tijdens de proefperiode. Voor doorlopend gebruik moet u een aankoop doen.
+**Kan ik een TSV-bestand met Aspose.Cells naar een ander formaat converteren?**  
+Ja, nadat u het hebt geladen, kunt u het opslaan in verschillende formaten, zoals XLSX of CSV.
 
-4. **Is er ondersteuning beschikbaar als ik problemen ondervind?**
-   - Ja, bezoek [Aspose-ondersteuning](https://forum.aspose.com/c/cells/9) voor hulp.
+**Heb ik een licentie nodig voor alle functies van Aspose.Cells?**  
+Met een tijdelijke licentie krijgt u de volledige functionaliteit tijdens de proefperiode. Voor doorlopend gebruik moet u een aankoop doen.
 
-5. **Hoe verwerk ik speciale tekens in TSV-bestanden met Aspose.Cells?**
-   - Zorg ervoor dat uw laadopties zo zijn geconfigureerd dat de tekencodering correct wordt geïnterpreteerd.
+**Is er ondersteuning beschikbaar als ik problemen ondervind?**  
+Ja, bezoek [Aspose-ondersteuning](https://forum.aspose.com/c/cells/9) voor hulp.
+
+**Hoe verwerk ik speciale tekens in TSV-bestanden met Aspose.Cells?**  
+Zorg ervoor dat uw laadopties zo zijn geconfigureerd dat de tekencodering correct wordt geïnterpreteerd.
 
 ## Bronnen
 - **Documentatie**: [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/)

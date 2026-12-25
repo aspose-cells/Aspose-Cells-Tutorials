@@ -146,20 +146,20 @@ Daha derine dalmaya hazır mısınız? Şuraya göz atın: [Aspose.Cells belgele
 
 ## SSS Bölümü
 
-1. **Excel dosyalarındaki meta veri nedir?**
-   - Meta veriler, yazarlık ayrıntıları, oluşturulma tarihi ve belirli amaçlar için eklenen özel özellikler gibi bir Excel dosyasıyla ilgili bilgileri içerir.
+**Excel dosyalarındaki meta veri nedir?**  
+Meta veriler, yazarlık ayrıntıları, oluşturulma tarihi ve belirli amaçlar için eklenen özel özellikler gibi bir Excel dosyasıyla ilgili bilgileri içerir.
 
-2. **Aspose.Cells'e geçici lisans nasıl eklerim?**
-   - Ziyaret edin [geçici lisans sayfası](https://purchase.aspose.com/temporary-license/) Bir tane talep etmek için. Orada verilen talimatları izleyin.
+**Aspose.Cells'e geçici lisans nasıl eklerim?**  
+Ziyaret edin [geçici lisans sayfası](https://purchase.aspose.com/temporary-license/) Bir tane talep etmek için. Orada verilen talimatları izleyin.
 
-3. **Aspose.Cells'i .NET Core projelerinde kullanabilir miyim?**
-   - Evet, Aspose.Cells hem .NET Framework hem de .NET Core uygulamalarıyla uyumludur.
+**Aspose.Cells'i .NET Core projelerinde kullanabilir miyim?**  
+Evet, Aspose.Cells hem .NET Framework hem de .NET Core uygulamalarıyla uyumludur.
 
-4. **Meta verileri ayarlarken karşılaşılan yaygın sorunlar nelerdir?**
-   - Dosya yollarınızın doğru olduğundan ve bu konumlardaki dosyaları okumak/yazmak için gerekli izinlere sahip olduğunuzdan emin olun.
+**Meta verileri ayarlarken karşılaşılan yaygın sorunlar nelerdir?**  
+Dosya yollarınızın doğru olduğundan ve bu konumlardaki dosyaları okumak/yazmak için gerekli izinlere sahip olduğunuzdan emin olun.
 
-5. **Özel belge özelliklerini nasıl kaldırabilirim?**
-   - Kullanmak `meta.CustomDocumentProperties.Remove("PropertyName")` Belirli özellikleri silmek için.
+**Özel belge özelliklerini nasıl kaldırabilirim?**  
+Kullanmak `meta.CustomDocumentProperties.Remove("PropertyName")` Belirli özellikleri silmek için.
 
 ## Kaynaklar
 

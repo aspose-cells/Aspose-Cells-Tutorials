@@ -92,16 +92,21 @@ Sie haben gelernt, wie Sie mit Aspose.Cells für .NET Formelzellen in Excel-Arbe
 **Nächste Schritte**: Entdecken Sie weitere Aspose.Cells-Funktionen, z. B. das programmgesteuerte Erstellen oder Ändern von Excel-Dateien. Weitere Informationen finden Sie in der Dokumentation.
 
 ## FAQ-Bereich
-1. **Kann ich Aspose.Cells für große Datensätze verwenden?**
-   - Ja, es ist auf Leistung optimiert. Beachten Sie bei sehr großen Dateien die Speicherverwaltung.
-2. **Fallen für die Nutzung von Aspose.Cells Kosten an?**
-   - Eine kostenlose Testlizenz ist verfügbar. Erwerben Sie eine Lizenz für die dauerhafte Nutzung.
-3. **Wie behebe ich häufige Probleme?**
-   - Weitere Informationen finden Sie im [Aspose-Forum](https://forum.aspose.com/c/cells/9) für Community-Support und Tipps zur Fehlerbehebung.
-4. **Kann Aspose.Cells mit anderen Programmiersprachen verwendet werden?**
-   - Es unterstützt mehrere Plattformen, darunter Java, C++, Python usw., aber dieser Leitfaden konzentriert sich speziell auf .NET.
-5. **Was ist, wenn ich eine bestimmte Formelzelle nicht finden kann?**
-   - Stellen Sie sicher, dass die Suchzeichenfolge genau übereinstimmt, und überprüfen Sie, ob das Arbeitsblatt die gesuchte Formel enthält.
+
+**Kann ich Aspose.Cells für große Datensätze verwenden?**  
+Ja, es ist auf Leistung optimiert. Beachten Sie bei sehr großen Dateien die Speicherverwaltung.
+
+**Fallen für die Nutzung von Aspose.Cells Kosten an?**  
+Eine kostenlose Testlizenz ist verfügbar. Erwerben Sie eine Lizenz für die dauerhafte Nutzung.
+
+**Wie behebe ich häufige Probleme?**  
+Weitere Informationen finden Sie im [Aspose-Forum](https://forum.aspose.com/c/cells/9) für Community-Support und Tipps zur Fehlerbehebung.
+
+**Kann Aspose.Cells mit anderen Programmiersprachen verwendet werden?**  
+Es unterstützt mehrere Plattformen, darunter Java, C++, Python usw., aber dieser Leitfaden konzentriert sich speziell auf .NET.
+
+**Was ist, wenn ich eine bestimmte Formelzelle nicht finden kann?**  
+Stellen Sie sicher, dass die Suchzeichenfolge genau übereinstimmt, und überprüfen Sie, ob das Arbeitsblatt die gesuchte Formel enthält.
 
 ## Ressourcen
 Zur weiteren Erkundung:

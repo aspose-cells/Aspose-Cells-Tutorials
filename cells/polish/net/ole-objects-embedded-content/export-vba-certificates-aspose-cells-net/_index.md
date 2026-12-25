@@ -126,20 +126,20 @@ Poznaj inne funkcjonalności udostępniane przez Aspose.Cells, takie jak manipul
 
 ## Sekcja FAQ
 
-1. **Czym jest certyfikat VBA?**
-   - Podpis cyfrowy służący do uwierzytelniania i ochrony integralności projektów VBA w plikach Excela.
+**Czym jest certyfikat VBA?**  
+Podpis cyfrowy służący do uwierzytelniania i ochrony integralności projektów VBA w plikach Excela.
 
-2. **Jak rozwiązać problem, jeśli `CertRawData` zwraca null?**
-   - Upewnij się, że skoroszyt zawiera aktywny projekt VBA z ważnym certyfikatem cyfrowym.
+**Jak rozwiązać problem, jeśli `CertRawData` zwraca null?**  
+Upewnij się, że skoroszyt zawiera aktywny projekt VBA z ważnym certyfikatem cyfrowym.
 
-3. **Czy Aspose.Cells może wydajnie zarządzać dużymi plikami Excela?**
-   - Tak, jest zoptymalizowany pod kątem wysokiej wydajności i może efektywnie obsługiwać duże zbiory danych.
+**Czy Aspose.Cells może wydajnie zarządzać dużymi plikami Excela?**  
+Tak, jest zoptymalizowany pod kątem wysokiej wydajności i może efektywnie obsługiwać duże zbiory danych.
 
-4. **Jakie są opcje licencjonowania Aspose.Cells?**
-   - Opcje obejmują bezpłatne wersje próbne, licencje tymczasowe lub zakup stałego dostępu.
+**Jakie są opcje licencjonowania Aspose.Cells?**  
+Opcje obejmują bezpłatne wersje próbne, licencje tymczasowe lub zakup stałego dostępu.
 
-5. **Gdzie znajdę dodatkowe materiały?**
-   - Odwiedzać [Oficjalna dokumentacja Aspose](https://reference.aspose.com/cells/net/) oraz fora wsparcia oferujące kompleksowe przewodniki i pomoc społeczności.
+**Gdzie znajdę dodatkowe materiały?**  
+Odwiedzać [Oficjalna dokumentacja Aspose](https://reference.aspose.com/cells/net/) oraz fora wsparcia oferujące kompleksowe przewodniki i pomoc społeczności.
 
 ## Zasoby
 - **Dokumentacja**: [Aspose.Cells .NET Dokumentacja](https://reference.aspose.com/cells/net/)

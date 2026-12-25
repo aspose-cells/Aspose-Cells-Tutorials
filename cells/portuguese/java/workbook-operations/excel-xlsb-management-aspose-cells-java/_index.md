@@ -137,16 +137,21 @@ Considere explorar outros recursos, como manipulação de gráficos ou cálculo 
 **Chamada para ação:** Experimente implementar esta solução no seu próximo projeto e veja como ela melhora seu fluxo de trabalho!
 
 ## Seção de perguntas frequentes
-1. **O que é Aspose.Cells?**
-   - Uma poderosa biblioteca Java para gerenciar arquivos do Excel, oferecendo recursos como leitura, gravação e modificação de planilhas.
-2. **Posso usar o Aspose.Cells com outros formatos de arquivo além do XLSB?**
-   - Sim, ele suporta vários formatos do Excel, incluindo XLSX, CSV, etc.
-3. **Qual é a diferença entre SaveFormat.AUTO e outros formatos de salvamento?**
-   - SaveFormat.AUTO determina automaticamente o melhor formato a ser usado ao salvar uma pasta de trabalho com base no tipo de arquivo original.
-4. **Como lidar com grandes conjuntos de dados no Aspose.Cells?**
-   - Divida o conjunto de dados em pedaços menores ou otimize as configurações de memória do Java para melhor desempenho.
-5. **Existe algum custo associado ao uso do Aspose.Cells?**
-   - Embora haja um teste gratuito, o uso contínuo exige a compra de uma licença ou a obtenção de uma temporária para fins de avaliação.
+
+**O que é Aspose.Cells?**  
+Uma poderosa biblioteca Java para gerenciar arquivos do Excel, oferecendo recursos como leitura, gravação e modificação de planilhas.
+
+**Posso usar o Aspose.Cells com outros formatos de arquivo além do XLSB?**  
+Sim, ele suporta vários formatos do Excel, incluindo XLSX, CSV, etc.
+
+**Qual é a diferença entre SaveFormat.AUTO e outros formatos de salvamento?**  
+SaveFormat.AUTO determina automaticamente o melhor formato a ser usado ao salvar uma pasta de trabalho com base no tipo de arquivo original.
+
+**Como lidar com grandes conjuntos de dados no Aspose.Cells?**  
+Divida o conjunto de dados em pedaços menores ou otimize as configurações de memória do Java para melhor desempenho.
+
+**Existe algum custo associado ao uso do Aspose.Cells?**  
+Embora haja um teste gratuito, o uso contínuo exige a compra de uma licença ou a obtenção de uma temporária para fins de avaliação.
 
 ## Recursos
 - [Documentação do Aspose.Cells](https://reference.aspose.com/cells/java/)

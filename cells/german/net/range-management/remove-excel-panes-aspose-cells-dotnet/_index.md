@@ -146,16 +146,20 @@ In dieser Anleitung haben Sie gelernt, wie Sie mit Aspose.Cells für .NET Bereic
 
 ## FAQ-Bereich
 
-1. **Wie installiere ich Aspose.Cells für .NET?**
-   - Verwenden des .NET CLI-Befehls `dotnet add package Aspose.Cells` oder die Package Manager Console mit `Install-Package Aspose.Cells`.
-2. **Kann ich Bereiche aus mehreren Arbeitsblättern gleichzeitig entfernen?**
-   - Ja, durch jedes Arbeitsblatt schleifen mit `Workbook.Worksheets` und bewerben `RemoveSplit()` zu jedem.
-3. **Was ist, wenn meine Excel-Datei passwortgeschützt ist?**
-   - Beim Laden der Arbeitsmappe müssen Sie das Passwort angeben: `new Workbook("path", new LoadOptions { Password = "yourpassword" });`.
-4. **Wie verarbeite ich große Datensätze effizient mit Aspose.Cells?**
-   - Optimieren Sie Ihren Code, indem Sie die Speichernutzung verwalten, Daten stapelweise verarbeiten und Dateivorgänge minimieren.
-5. **Gibt es eine Möglichkeit, das Entfernen von Fenstern über mehrere Dateien hinweg zu automatisieren?**
-   - Ja, implementieren Sie eine Schleife in Ihrer C#-Anwendung, die über ein Verzeichnis von Excel-Dateien iteriert und dabei die `RemoveSplit()` Methode für jeden.
+**Wie installiere ich Aspose.Cells für .NET?**  
+Verwenden des .NET CLI-Befehls `dotnet add package Aspose.Cells` oder die Package Manager Console mit `Install-Package Aspose.Cells`.
+
+**Kann ich Bereiche aus mehreren Arbeitsblättern gleichzeitig entfernen?**  
+Ja, durch jedes Arbeitsblatt schleifen mit `Workbook.Worksheets` und bewerben `RemoveSplit()` zu jedem.
+
+**Was ist, wenn meine Excel-Datei passwortgeschützt ist?**  
+Beim Laden der Arbeitsmappe müssen Sie das Passwort angeben: `new Workbook("path", new LoadOptions { Password = "yourpassword" });`.
+
+**Wie verarbeite ich große Datensätze effizient mit Aspose.Cells?**  
+Optimieren Sie Ihren Code, indem Sie die Speichernutzung verwalten, Daten stapelweise verarbeiten und Dateivorgänge minimieren.
+
+**Gibt es eine Möglichkeit, das Entfernen von Fenstern über mehrere Dateien hinweg zu automatisieren?**  
+Ja, implementieren Sie eine Schleife in Ihrer C#-Anwendung, die über ein Verzeichnis von Excel-Dateien iteriert und dabei die `RemoveSplit()` Methode für jeden.
 
 ## Ressourcen
 - [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/)

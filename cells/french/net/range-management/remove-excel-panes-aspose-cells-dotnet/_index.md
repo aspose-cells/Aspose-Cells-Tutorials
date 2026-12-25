@@ -146,16 +146,20 @@ En suivant ce guide, vous avez appris à supprimer des volets de feuilles Excel 
 
 ## Section FAQ
 
-1. **Comment installer Aspose.Cells pour .NET ?**
-   - Utilisez la commande .NET CLI `dotnet add package Aspose.Cells` ou la console du gestionnaire de paquets avec `Install-Package Aspose.Cells`.
-2. **Puis-je supprimer des volets de plusieurs feuilles de calcul à la fois ?**
-   - Oui, parcourez chaque feuille de calcul en utilisant `Workbook.Worksheets` et appliquer `RemoveSplit()` à chacun.
-3. **Que faire si mon fichier Excel est protégé par mot de passe ?**
-   - Vous devez fournir le mot de passe lors du chargement du classeur : `new Workbook("path", new LoadOptions { Password = "yourpassword" });`.
-4. **Comment gérer efficacement de grands ensembles de données avec Aspose.Cells ?**
-   - Optimisez votre code en gérant l'utilisation de la mémoire, en traitant les données par lots et en minimisant les opérations sur les fichiers.
-5. **Existe-t-il un moyen d’automatiser la suppression des volets sur plusieurs fichiers ?**
-   - Oui, implémentez une boucle dans votre application C# qui parcourt un répertoire de fichiers Excel, en appliquant le `RemoveSplit()` méthode à chacun.
+**Comment installer Aspose.Cells pour .NET ?**  
+Utilisez la commande .NET CLI `dotnet add package Aspose.Cells` ou la console du gestionnaire de paquets avec `Install-Package Aspose.Cells`.
+
+**Puis-je supprimer des volets de plusieurs feuilles de calcul à la fois ?**  
+Oui, parcourez chaque feuille de calcul en utilisant `Workbook.Worksheets` et appliquer `RemoveSplit()` à chacun.
+
+**Que faire si mon fichier Excel est protégé par mot de passe ?**  
+Vous devez fournir le mot de passe lors du chargement du classeur : `new Workbook("path", new LoadOptions { Password = "yourpassword" });`.
+
+**Comment gérer efficacement de grands ensembles de données avec Aspose.Cells ?**  
+Optimisez votre code en gérant l'utilisation de la mémoire, en traitant les données par lots et en minimisant les opérations sur les fichiers.
+
+**Existe-t-il un moyen d’automatiser la suppression des volets sur plusieurs fichiers ?**  
+Oui, implémentez une boucle dans votre application C# qui parcourt un répertoire de fichiers Excel, en appliquant le `RemoveSplit()` méthode à chacun.
 
 ## Ressources
 - [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/)

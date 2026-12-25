@@ -145,16 +145,21 @@ Sie haben nun gelernt, wie Sie ODS-Dateien mit Aspose.Cells für Java ver- und e
 **Nächste Schritte**: Experimentieren Sie mit verschiedenen Konfigurationen und integrieren Sie diese Funktionen in Ihre Projekte.
 
 ## FAQ-Bereich
-1. **Kann ich dies mit Excel-Dateien verwenden?**
-   - Ja, Aspose.Cells unterstützt sowohl ODS- als auch Excel-Formate.
-2. **Was passiert, wenn das Passwort während der Entschlüsselung verloren geht?**
-   - Ohne das richtige Passwort können Sie die Datei nicht entschlüsseln. Bewahren Sie Passwörter immer sicher auf.
-3. **Wie wirkt sich die Verschlüsselung auf die Dateigröße aus?**
-   - Durch die Verschlüsselung kann es aufgrund zusätzlicher Sicherheitsebenen zu einer geringfügigen Vergrößerung der Dateigröße kommen.
-4. **Ist Aspose.Cells kostenlos?**
-   - Es ist eine Testversion verfügbar. Um jedoch alle Funktionen nutzen zu können, sollten Sie den Kauf einer Lizenz in Erwägung ziehen.
-5. **Was sind die Systemanforderungen?**
-   - Stellen Sie sicher, dass Sie über Java und eine IDE verfügen, die mit den Anforderungen Ihres Projekts kompatibel ist.
+
+**Kann ich dies mit Excel-Dateien verwenden?**  
+Ja, Aspose.Cells unterstützt sowohl ODS- als auch Excel-Formate.
+
+**Was passiert, wenn das Passwort während der Entschlüsselung verloren geht?**  
+Ohne das richtige Passwort können Sie die Datei nicht entschlüsseln. Bewahren Sie Passwörter immer sicher auf.
+
+**Wie wirkt sich die Verschlüsselung auf die Dateigröße aus?**  
+Durch die Verschlüsselung kann es aufgrund zusätzlicher Sicherheitsebenen zu einer geringfügigen Vergrößerung der Dateigröße kommen.
+
+**Ist Aspose.Cells kostenlos?**  
+Es ist eine Testversion verfügbar. Um jedoch alle Funktionen nutzen zu können, sollten Sie den Kauf einer Lizenz in Erwägung ziehen.
+
+**Was sind die Systemanforderungen?**  
+Stellen Sie sicher, dass Sie über Java und eine IDE verfügen, die mit den Anforderungen Ihres Projekts kompatibel ist.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/java/)

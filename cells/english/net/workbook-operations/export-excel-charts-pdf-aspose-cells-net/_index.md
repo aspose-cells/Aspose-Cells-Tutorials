@@ -131,16 +131,20 @@ Explore additional features of Aspose.Cells, such as creating new charts or mani
 
 ## FAQ Section
 
-1. **How do I obtain a temporary license for Aspose.Cells?**
-   - Visit the [temporary license page](https://purchase.aspose.com/temporary-license/) to apply.
-2. **Can I export multiple charts at once?**
-   - Yes, iterate through the `Charts` collection in your worksheet and export each one.
-3. **What file formats can Aspose.Cells export to besides PDF?**
-   - It supports various formats including XPS, HTML, CSV, and more.
-4. **How do I handle large Excel files without performance issues?**
-   - Optimize resource usage by processing data in chunks and employing efficient memory management techniques.
-5. **Is there a way to customize the PDF output?**
-   - Aspose.Cells allows customization of the PDF settings through additional configuration options available in their documentation.
+**How do I obtain a temporary license for Aspose.Cells?**  
+Visit the [temporary license page](https://purchase.aspose.com/temporary-license/) to apply.
+
+**Can I export multiple charts at once?**  
+Yes, iterate through the `Charts` collection in your worksheet and export each one.
+
+**What file formats can Aspose.Cells export to besides PDF?**  
+It supports various formats including XPS, HTML, CSV, and more.
+
+**How do I handle large Excel files without performance issues?**  
+Optimize resource usage by processing data in chunks and employing efficient memory management techniques.
+
+**Is there a way to customize the PDF output?**  
+Aspose.Cells allows customization of the PDF settings through additional configuration options available in their documentation.
 
 ## Resources
 - [Aspose.Cells Documentation](https://reference.aspose.com/cells/net/)

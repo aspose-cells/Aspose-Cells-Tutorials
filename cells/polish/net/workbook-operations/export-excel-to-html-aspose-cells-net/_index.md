@@ -133,16 +133,21 @@ Gotowy, aby to wypróbować? Wdróż te kroki w swoim projekcie i zobacz różni
 ## Sekcja FAQ
 
 ### Często zadawane pytania
-1. **Jak mogę uzyskać tymczasową licencję na Aspose.Cells?**
-   - Odwiedź [Strona licencji tymczasowej](https://purchase.aspose.com/temporary-license/) na stronie internetowej Aspose.
-2. **Czy mogę eksportować wiele plików Excela jednocześnie?**
-   - Tak, przejrzyj swoją kolekcję plików i zastosuj tę samą logikę do każdego skoroszytu.
-3. **Co powinienem zrobić, jeśli kod HTML, który otrzymam, nie jest zgodny z oczekiwaniami?**
-   - Sprawdź, czy `ExportFrameScriptsAndProperties` jest ustawiony na false i sprawdza ścieżki katalogów pod kątem błędów.
-4. **Czy istnieją jakieś ograniczenia w korzystaniu z Aspose.Cells dla .NET?**
-   - Mimo że biblioteka jest bardzo wydajna, należy zapoznać się z dokumentacją biblioteki pod kątem ograniczeń konkretnych funkcji.
-5. **Jak mogę zintegrować to rozwiązanie z większą aplikacją?**
-   - Rozważ kapsułkowanie logiki w obrębie klasy usługi i zintegrowanie jej za pomocą wstrzykiwania zależności.
+
+**Jak mogę uzyskać tymczasową licencję na Aspose.Cells?**  
+Odwiedź [Strona licencji tymczasowej](https://purchase.aspose.com/temporary-license/) na stronie internetowej Aspose.
+
+**Czy mogę eksportować wiele plików Excela jednocześnie?**  
+Tak, przejrzyj swoją kolekcję plików i zastosuj tę samą logikę do każdego skoroszytu.
+
+**Co powinienem zrobić, jeśli kod HTML, który otrzymam, nie jest zgodny z oczekiwaniami?**  
+Sprawdź, czy `ExportFrameScriptsAndProperties` jest ustawiony na false i sprawdza ścieżki katalogów pod kątem błędów.
+
+**Czy istnieją jakieś ograniczenia w korzystaniu z Aspose.Cells dla .NET?**  
+Mimo że biblioteka jest bardzo wydajna, należy zapoznać się z dokumentacją biblioteki pod kątem ograniczeń konkretnych funkcji.
+
+**Jak mogę zintegrować to rozwiązanie z większą aplikacją?**  
+Rozważ kapsułkowanie logiki w obrębie klasy usługi i zintegrowanie jej za pomocą wstrzykiwania zależności.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/)

@@ -157,16 +157,21 @@ Dengan menguasai manajemen direktori dan manipulasi file Excel dengan Aspose.Cel
 Jelajahi fitur-fitur canggih Aspose.Cells seperti pembuatan bagan, impor/ekspor data, dan integrasi dengan sistem lain untuk lebih menyempurnakan aplikasi Anda.
 
 ## GYIK szekció
-1. **Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**
-   - Pertimbangkan untuk menggunakan API streaming yang disediakan oleh Aspose.Cells untuk menangani kumpulan data besar.
-2. **Bisakah saya menyesuaikan format sel di Aspose.Cells?**
-   - Ya, Anda dapat menerapkan berbagai gaya dan format untuk meningkatkan tampilan sel.
-3. **Apa saja prasyarat untuk menggunakan Aspose.Cells?**
-   - Pemahaman dasar tentang C# dan .NET diperlukan bersama dengan versi berlisensi Aspose.Cells.
-4. **Bagaimana cara mengintegrasikan Aspose.Cells dengan sumber data lainnya?**
-   - Memanfaatkan API Aspose yang luas untuk menghubungkan dan memanipulasi file Excel dari database, layanan web, dll.
-5. **Pilihan dukungan apa yang tersedia jika saya mengalami masalah?**
-   - Látogatás [Forum Aspose](https://forum.aspose.com/c/cells/9) untuk dukungan komunitas atau menghubungi saluran dukungan resmi mereka.
+
+**Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**  
+Pertimbangkan untuk menggunakan API streaming yang disediakan oleh Aspose.Cells untuk menangani kumpulan data besar.
+
+**Bisakah saya menyesuaikan format sel di Aspose.Cells?**  
+Ya, Anda dapat menerapkan berbagai gaya dan format untuk meningkatkan tampilan sel.
+
+**Apa saja prasyarat untuk menggunakan Aspose.Cells?**  
+Pemahaman dasar tentang C# dan .NET diperlukan bersama dengan versi berlisensi Aspose.Cells.
+
+**Bagaimana cara mengintegrasikan Aspose.Cells dengan sumber data lainnya?**  
+Memanfaatkan API Aspose yang luas untuk menghubungkan dan memanipulasi file Excel dari database, layanan web, dll.
+
+**Pilihan dukungan apa yang tersedia jika saya mengalami masalah?**  
+Látogatás [Forum Aspose](https://forum.aspose.com/c/cells/9) untuk dukungan komunitas atau menghubungi saluran dukungan resmi mereka.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Cells .NET dokumentáció](https://reference.aspose.com/cells/net/)

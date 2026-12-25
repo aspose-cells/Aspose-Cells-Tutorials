@@ -108,16 +108,21 @@ Je beheerst de basisprincipes van het gebruik van Aspose.Cells voor .NET om Exce
 **Oproep tot actie:** Probeer deze oplossing vandaag nog om uw productiviteit en nauwkeurigheid te verbeteren!
 
 ## FAQ-sectie
-1. **Wat is de beste manier om grote Excel-bestanden te verwerken met Aspose.Cells?**
-   - Gebruik efficiënte geheugenbeheertechnieken, zoals het zo snel mogelijk weggooien van objecten.
-2. **Kan ik automatische filters op meerdere kolommen tegelijk toepassen?**
-   - Ja, specificeer hun indices in uw code voor verschillende kolommen.
-3. **Hoe ga je om met uitzonderingen met Aspose.Cells?**
-   - Implementeer try-catch-blokken om fouten op een elegante manier te beheren tijdens bestandsbewerkingen of gegevensmanipulaties.
-4. **Is het mogelijk om Aspose.Cells te gebruiken zonder licentie?**
-   - De evaluatieversie heeft weliswaar beperkingen, maar deze kan bijvoorbeeld watermerken op de uitvoerbestanden bevatten.
-5. **Kan ik naast filteren ook andere taken in Excel automatiseren?**
-   - Absoluut! Aspose.Cells biedt uitgebreide mogelijkheden voor het programmatisch lezen, schrijven en bewerken van Excel-gegevens.
+
+**Wat is de beste manier om grote Excel-bestanden te verwerken met Aspose.Cells?**  
+Gebruik efficiënte geheugenbeheertechnieken, zoals het zo snel mogelijk weggooien van objecten.
+
+**Kan ik automatische filters op meerdere kolommen tegelijk toepassen?**  
+Ja, specificeer hun indices in uw code voor verschillende kolommen.
+
+**Hoe ga je om met uitzonderingen met Aspose.Cells?**  
+Implementeer try-catch-blokken om fouten op een elegante manier te beheren tijdens bestandsbewerkingen of gegevensmanipulaties.
+
+**Is het mogelijk om Aspose.Cells te gebruiken zonder licentie?**  
+De evaluatieversie heeft weliswaar beperkingen, maar deze kan bijvoorbeeld watermerken op de uitvoerbestanden bevatten.
+
+**Kan ik naast filteren ook andere taken in Excel automatiseren?**  
+Absoluut! Aspose.Cells biedt uitgebreide mogelijkheden voor het programmatisch lezen, schrijven en bewerken van Excel-gegevens.
 
 ## Bronnen
 - [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/)

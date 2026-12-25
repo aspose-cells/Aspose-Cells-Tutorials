@@ -126,20 +126,20 @@ Fedezze fel az Aspose.Cells által biztosított egyéb funkciókat, például a 
 
 ## GYIK szekció
 
-1. **Mi az a VBA tanúsítvány?**
-   - Digitális aláírás, amely az Excel-fájlokban található VBA-projektek hitelesítésére és integritásának védelmére szolgál.
+**Mi az a VBA tanúsítvány?**  
+Digitális aláírás, amely az Excel-fájlokban található VBA-projektek hitelesítésére és integritásának védelmére szolgál.
 
-2. **Hogyan oldjam meg a hibát, ha `CertRawData` null értéket ad vissza?**
-   - Győződjön meg arról, hogy a munkafüzet tartalmaz egy érvényes digitális tanúsítvánnyal rendelkező aktív VBA-projektet.
+**Hogyan oldjam meg a hibát, ha `CertRawData` null értéket ad vissza?**  
+Győződjön meg arról, hogy a munkafüzet tartalmaz egy érvényes digitális tanúsítvánnyal rendelkező aktív VBA-projektet.
 
-3. **Az Aspose.Cells hatékonyan tudja kezelni a nagy Excel fájlokat?**
-   - Igen, nagy teljesítményre van optimalizálva, és hatékonyan képes kezelni a nagy adathalmazokat.
+**Az Aspose.Cells hatékonyan tudja kezelni a nagy Excel fájlokat?**  
+Igen, nagy teljesítményre van optimalizálva, és hatékonyan képes kezelni a nagy adathalmazokat.
 
-4. **Milyen licencelési lehetőségek vannak az Aspose.Cells-hez?**
-   - A lehetőségek közé tartoznak az ingyenes próbaverziók, az ideiglenes licencek, vagy az állandó hozzáférés megvásárlása.
+**Milyen licencelési lehetőségek vannak az Aspose.Cells-hez?**  
+A lehetőségek közé tartoznak az ingyenes próbaverziók, az ideiglenes licencek, vagy az állandó hozzáférés megvásárlása.
 
-5. **Hol találok további forrásokat?**
-   - Látogatás [Az Aspose hivatalos dokumentációja](https://reference.aspose.com/cells/net/) és támogató fórumok átfogó útmutatókért és közösségi segítségért.
+**Hol találok további forrásokat?**  
+Látogatás [Az Aspose hivatalos dokumentációja](https://reference.aspose.com/cells/net/) és támogató fórumok átfogó útmutatókért és közösségi segítségért.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells .NET referencia](https://reference.aspose.com/cells/net/)

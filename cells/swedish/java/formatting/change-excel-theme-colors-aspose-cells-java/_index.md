@@ -170,16 +170,21 @@ I den här handledningen utforskade vi hur man ändrar temafärger i Excel med h
 Nästa steg inkluderar att experimentera med andra funktioner i Aspose.Cells eller integrera dessa ändringar i dina befintliga projekt. Överväg att utforska ytterligare funktioner som diagrammanipulation eller formelberäkningar.
 
 ## FAQ-sektion
-1. **Vilka versioner av Java är kompatibla med Aspose.Cells?**
-   - Aspose.Cells för Java är kompatibelt med JDK 8 och senare.
-2. **Hur får jag en tillfällig licens för Aspose.Cells?**
-   - Ansök om en tillfällig licens [här](https://purchase.aspose.com/temporary-license/).
-3. **Kan temafärger ändras i flera ark samtidigt?**
-   - Ja, genom att iterera igenom varje kalkylblad och tillämpa ändringarna.
-4. **Vilka är några vanliga problem när man modifierar Excel-filer programmatiskt?**
-   - Vanliga problem inkluderar filkorruption om arbetsboken inte sparas korrekt eller minnesfel med stora filer.
-5. **Finns det något sätt att förhandsgranska temaändringar innan dokumentet sparas?**
-   - Även om Aspose.Cells inte erbjuder någon direkt förhandsgranskningsfunktion kan du spara tillfälliga versioner av din Excel-fil för teständamål.
+
+**Vilka versioner av Java är kompatibla med Aspose.Cells?**  
+Aspose.Cells för Java är kompatibelt med JDK 8 och senare.
+
+**Hur får jag en tillfällig licens för Aspose.Cells?**  
+Ansök om en tillfällig licens [här](https://purchase.aspose.com/temporary-license/).
+
+**Kan temafärger ändras i flera ark samtidigt?**  
+Ja, genom att iterera igenom varje kalkylblad och tillämpa ändringarna.
+
+**Vilka är några vanliga problem när man modifierar Excel-filer programmatiskt?**  
+Vanliga problem inkluderar filkorruption om arbetsboken inte sparas korrekt eller minnesfel med stora filer.
+
+**Finns det något sätt att förhandsgranska temaändringar innan dokumentet sparas?**  
+Även om Aspose.Cells inte erbjuder någon direkt förhandsgranskningsfunktion kan du spara tillfälliga versioner av din Excel-fil för teständamål.
 
 ## Resurser
 - [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/java/)

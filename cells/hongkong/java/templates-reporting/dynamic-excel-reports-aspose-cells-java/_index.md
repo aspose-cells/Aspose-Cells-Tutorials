@@ -148,20 +148,20 @@ range.setRefersTo(
 
 ## 常見問題部分
 
-1. **使用 Aspose.Cells for Java 時如何管理依賴關係？**
-   - 使用 Maven 或 Gradle 有效地處理庫相依性。
+**使用 Aspose.Cells for Java 時如何管理依賴關係？**  
+使用 Maven 或 Gradle 有效地處理庫相依性。
 
-2. **如果我的命名範圍公式不起作用，我該怎麼辦？**
-   - 仔細檢查公式中的儲存格參考和工作表名稱。
+**如果我的命名範圍公式不起作用，我該怎麼辦？**  
+仔細檢查公式中的儲存格參考和工作表名稱。
 
-3. **Aspose.Cells 可以處理大型 Excel 檔案嗎？**
-   - 是的，透過適當的記憶體管理和高效的編碼實踐。
+**Aspose.Cells 可以處理大型 Excel 檔案嗎？**  
+是的，透過適當的記憶體管理和高效的編碼實踐。
 
-4. **可以免費使用 Aspose.Cells 嗎？**
-   - 您可以下載試用版或取得臨時許可證以用於評估目的。
+**可以免費使用 Aspose.Cells 嗎？**  
+您可以下載試用版或取得臨時許可證以用於評估目的。
 
-5. **在哪裡可以找到更多有關使用 Aspose.Cells 的資源？**
-   - 造訪官方文件和支援論壇 [Aspose 文檔](https://reference。aspose.com/cells/java/).
+**在哪裡可以找到更多有關使用 Aspose.Cells 的資源？**  
+造訪官方文件和支援論壇 [Aspose 文檔](https://reference。aspose.com/cells/java/).
 
 ## 資源
 - **文件:** [請造訪此處](https://reference.aspose.com/cells/java/)

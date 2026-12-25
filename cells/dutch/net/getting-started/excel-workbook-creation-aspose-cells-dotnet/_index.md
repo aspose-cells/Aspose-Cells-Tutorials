@@ -159,16 +159,20 @@ Klaar voor de volgende stap? [Probeer Aspose.Cells te implementeren](https://rel
 
 ## FAQ-sectie
 
-1. **Kan ik Aspose.Cells voor .NET gebruiken met oudere versies van Excel?**
-   - Ja, het ondersteunt een breed scala aan Excel-indelingen, inclusief oudere indelingen.
-2. **Hoe ga ik om met fouten tijdens het maken van een werkmap?**
-   - Implementeer try-catch-blokken om uitzonderingen op een elegante manier te beheren.
-3. **Wordt voorwaardelijke opmaak ondersteund?**
-   - Aspose.Cells biedt uitgebreide functies voor geavanceerde styling, waaronder voorwaardelijke opmaak.
-4. **Kan ik bestaande Excel-bestanden wijzigen?**
-   - Absoluut! U kunt elk Excel-bestand laden en bewerken dat door de bibliotheek wordt ondersteund.
-5. **Waar vind ik meer documentatie over Aspose.Cells?**
-   - Bezoek [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/) voor gedetailleerde begeleiding.
+**Kan ik Aspose.Cells voor .NET gebruiken met oudere versies van Excel?**  
+Ja, het ondersteunt een breed scala aan Excel-indelingen, inclusief oudere indelingen.
+
+**Hoe ga ik om met fouten tijdens het maken van een werkmap?**  
+Implementeer try-catch-blokken om uitzonderingen op een elegante manier te beheren.
+
+**Wordt voorwaardelijke opmaak ondersteund?**  
+Aspose.Cells biedt uitgebreide functies voor geavanceerde styling, waaronder voorwaardelijke opmaak.
+
+**Kan ik bestaande Excel-bestanden wijzigen?**  
+Absoluut! U kunt elk Excel-bestand laden en bewerken dat door de bibliotheek wordt ondersteund.
+
+**Waar vind ik meer documentatie over Aspose.Cells?**  
+Bezoek [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/) voor gedetailleerde begeleiding.
 
 ## Bronnen
 - **Documentatie**: https://reference.aspose.com/cells/net/

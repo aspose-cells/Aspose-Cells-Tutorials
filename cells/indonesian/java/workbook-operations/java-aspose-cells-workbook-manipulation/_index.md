@@ -163,16 +163,21 @@ Anda kini telah menguasai fitur-fitur penting Aspose.Cells untuk Java, mulai dar
 Siap untuk menyelami lebih dalam? Cobalah menerapkan fitur-fitur ini ke dalam proyek Anda berikutnya!
 
 ## GYIK szekció
-1. **Apa itu Aspose.Cells untuk Java?**
-   - Pustaka yang menyediakan kemampuan komprehensif untuk bekerja dengan berkas Excel dalam aplikasi Java.
-2. **Bagaimana cara menginstal Aspose.Cells menggunakan Maven?**
-   - Tambahkan cuplikan dependensi yang disediakan di atas ke `pom.xml`.
-3. **Ingyenesen használhatom az Aspose.Cells-t?**
-   - Anda dapat memulai dengan uji coba gratis dan memperoleh lisensi sementara untuk evaluasi lanjutan.
-4. **Format file apa yang didukung oleh Aspose.Cells?**
-   - Ini mendukung berbagai format Excel, termasuk `.xls`, `.xlsx`, és még sok más.
-5. **Bagaimana cara memisahkan baris dalam Aspose.Cells?**
-   - Használd a `ungroupRows(int firstRow, int totalRows)` metode pada Anda `Cells` objektum.
+
+**Apa itu Aspose.Cells untuk Java?**  
+Pustaka yang menyediakan kemampuan komprehensif untuk bekerja dengan berkas Excel dalam aplikasi Java.
+
+**Bagaimana cara menginstal Aspose.Cells menggunakan Maven?**  
+Tambahkan cuplikan dependensi yang disediakan di atas ke `pom.xml`.
+
+**Ingyenesen használhatom az Aspose.Cells-t?**  
+Anda dapat memulai dengan uji coba gratis dan memperoleh lisensi sementara untuk evaluasi lanjutan.
+
+**Format file apa yang didukung oleh Aspose.Cells?**  
+Ini mendukung berbagai format Excel, termasuk `.xls`, `.xlsx`, és még sok más.
+
+**Bagaimana cara memisahkan baris dalam Aspose.Cells?**  
+Használd a `ungroupRows(int firstRow, int totalRows)` metode pada Anda `Cells` objektum.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

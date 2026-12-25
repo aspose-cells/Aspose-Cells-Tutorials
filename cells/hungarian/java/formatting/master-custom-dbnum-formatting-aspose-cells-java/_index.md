@@ -152,16 +152,21 @@ Most már elsajátítottad az egyéni decimális számformázás megvalósítás
 Készen állsz a következő lépésre? Próbáld ki ezeket a funkciókat a projektjeidben, és nézd meg, hogyan javítják az adatkezelést!
 
 ## GYIK szekció
-1. **Mire használják az Aspose.Cells for Java-t?**
-   - Ez egy hatékony könyvtár Excel fájlok kezeléséhez, amely lehetővé teszi az összetett formázást és manipulációt közvetlenül Java alkalmazásokból.
-2. **Hogyan szabhatom testre a számformátumokat az Aspose.Cells használatával?**
-   - Használd a `setCustom` módszer a cellastílusokra, hogy specifikus, Excel-szerű formázási mintákat alkalmazzon.
-3. **Elmenthetem a formázott adatokat PDF formátumban az Aspose.Cells segítségével?**
-   - Igen, a munkafüzet mentésével `SaveFormat.PDF`.
-4. **Milyen gyakori problémák merülnek fel az Aspose.Cells használatakor?**
-   - Gyakori problémák közé tartozik a függőségek helytelen konfigurációja és a helytelen szintaxis az egyéni formátumokban.
-5. **Hol találok további információt az Aspose.Cells-ről?**
-   - Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/java/) átfogó útmutatókért és API-referenciákért.
+
+**Mire használják az Aspose.Cells for Java-t?**  
+Ez egy hatékony könyvtár Excel fájlok kezeléséhez, amely lehetővé teszi az összetett formázást és manipulációt közvetlenül Java alkalmazásokból.
+
+**Hogyan szabhatom testre a számformátumokat az Aspose.Cells használatával?**  
+Használd a `setCustom` módszer a cellastílusokra, hogy specifikus, Excel-szerű formázási mintákat alkalmazzon.
+
+**Elmenthetem a formázott adatokat PDF formátumban az Aspose.Cells segítségével?**  
+Igen, a munkafüzet mentésével `SaveFormat.PDF`.
+
+**Milyen gyakori problémák merülnek fel az Aspose.Cells használatakor?**  
+Gyakori problémák közé tartozik a függőségek helytelen konfigurációja és a helytelen szintaxis az egyéni formátumokban.
+
+**Hol találok további információt az Aspose.Cells-ről?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/java/) átfogó útmutatókért és API-referenciákért.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/java/)

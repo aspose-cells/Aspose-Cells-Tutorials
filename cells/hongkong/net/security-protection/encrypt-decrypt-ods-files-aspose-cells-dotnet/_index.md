@@ -162,20 +162,20 @@ encryptedWorkbook.Save(outputDir + "/decryptedBook1.out.ods");
 
 ## 常見問題部分
 
-1. **Excel 中的 ODS 加密和密碼保護有什麼不同？**
-   雖然兩種方法都限制訪問，但 Aspose.Cells 提供了強大的 API 來對 ODS 檔案進行程式控制。
+**Excel 中的 ODS 加密和密碼保護有什麼不同？**  
+雖然兩種方法都限制訪問，但 Aspose.Cells 提供了強大的 API 來對 ODS 檔案進行程式控制。
 
-2. **我也可以使用 Aspose.Cells 來加密 PDF 嗎？**
-   是的，Aspose.Cells 可以使用其姊妹庫 Aspose.PDF for .NET 處理各種文件格式，包括 PDF。
+**我也可以使用 Aspose.Cells 來加密 PDF 嗎？**  
+是的，Aspose.Cells 可以使用其姊妹庫 Aspose.PDF for .NET 處理各種文件格式，包括 PDF。
 
-3. **如何解決加密嘗試失敗的問題？**
-   檢查您的密碼準確性並確保檔案路徑正確。
+**如何解決加密嘗試失敗的問題？**  
+檢查您的密碼準確性並確保檔案路徑正確。
 
-4. **可以將 Aspose.Cells 與雲端服務整合嗎？**
-   絕對地！您可以與 AWS S3 或 Azure Blob Storage 等雲端儲存解決方案無縫集成，以增強資料管理。
+**可以將 Aspose.Cells 與雲端服務整合嗎？**  
+絕對地！您可以與 AWS S3 或 Azure Blob Storage 等雲端儲存解決方案無縫集成，以增強資料管理。
 
-5. **如果我的解密檔案損壞了，我該怎麼辦？**
-   驗證密碼並確保解密過程中沒有出現錯誤。考慮重新加密和解密以測試檔案完整性。
+**如果我的解密檔案損壞了，我該怎麼辦？**  
+驗證密碼並確保解密過程中沒有出現錯誤。考慮重新加密和解密以測試檔案完整性。
 
 ## 資源
 

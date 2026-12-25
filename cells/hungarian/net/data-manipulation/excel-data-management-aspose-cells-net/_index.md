@@ -123,16 +123,21 @@ Most már megtanulta, hogyan tölthet be egy ODS-fájlt egy .NET-alkalmazásba a
 Az Aspose.Cells funkcióinak további felfedezéséhez érdemes lehet belemerülni a… [dokumentáció](https://reference.aspose.com/cells/net/) vagy kísérleteznek a könyvtárukban elérhető fejlettebb funkciókkal.
 
 ## GYIK szekció
-1. **Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells segítségével?**
-   - Használjon tömeges műveleteket és kezelje gondosan az erőforrásokat a teljesítmény optimalizálása érdekében.
-2. **Ingyenesen használhatom az Aspose.Cells-t?**
-   - Igen, elérhető egy ingyenes próbaverzió, de a hosszabb használathoz licencre lehet szükség.
-3. **Milyen fájlformátumokat támogat az Aspose.Cells?**
-   - Különböző formátumokat támogat, beleértve az XLSX-et, az ODS-t és a CSV-t.
-4. **Hogyan kezelhetem az Aspose.Cells licencelési problémáit?**
-   - Kövesd a lépéseket egy ideiglenes vagy teljes licenc beszerzéséhez a weboldalukról.
-5. **Hol találok támogatást, ha problémákba ütközöm?**
-   - Látogassa meg a [Aspose támogatói fórum](https://forum.aspose.com/c/cells/9) segítségért.
+
+**Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells segítségével?**  
+Használjon tömeges műveleteket és kezelje gondosan az erőforrásokat a teljesítmény optimalizálása érdekében.
+
+**Ingyenesen használhatom az Aspose.Cells-t?**  
+Igen, elérhető egy ingyenes próbaverzió, de a hosszabb használathoz licencre lehet szükség.
+
+**Milyen fájlformátumokat támogat az Aspose.Cells?**  
+Különböző formátumokat támogat, beleértve az XLSX-et, az ODS-t és a CSV-t.
+
+**Hogyan kezelhetem az Aspose.Cells licencelési problémáit?**  
+Kövesd a lépéseket egy ideiglenes vagy teljes licenc beszerzéséhez a weboldalukról.
+
+**Hol találok támogatást, ha problémákba ütközöm?**  
+Látogassa meg a [Aspose támogatói fórum](https://forum.aspose.com/c/cells/9) segítségért.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/net/)

@@ -154,20 +154,20 @@ Incentivamos você a implementar essas soluções em seus próprios projetos e e
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.Cells para .NET?**
-   - Uma biblioteca abrangente para gerenciar arquivos do Excel programaticamente, oferecendo uma ampla gama de recursos além de ajustes de largura de tabulação.
+**O que é Aspose.Cells para .NET?**  
+Uma biblioteca abrangente para gerenciar arquivos do Excel programaticamente, oferecendo uma ampla gama de recursos além de ajustes de largura de tabulação.
 
-2. **Posso ajustar a largura da barra de guias para qualquer tamanho?**
-   - Sim, você pode especificar qualquer valor de pixel usando `SheetTabBarWidth`, embora tamanhos extremamente grandes possam afetar a usabilidade.
+**Posso ajustar a largura da barra de guias para qualquer tamanho?**  
+Sim, você pode especificar qualquer valor de pixel usando `SheetTabBarWidth`, embora tamanhos extremamente grandes possam afetar a usabilidade.
 
-3. **É possível ocultar abas específicas?**
-   - Enquanto Aspose.Cells permite o controle de visibilidade para todas as guias por meio de `ShowTabs`, ocultar guias individuais requer soluções personalizadas.
+**É possível ocultar abas específicas?**  
+Enquanto Aspose.Cells permite o controle de visibilidade para todas as guias por meio de `ShowTabs`, ocultar guias individuais requer soluções personalizadas.
 
-4. **Como o ajuste da largura da barra de guias afeta o desempenho?**
-   - Gerenciar corretamente as larguras das guias pode melhorar a experiência do usuário sem causar problemas significativos de desempenho; no entanto, considere a complexidade e o tamanho geral da pasta de trabalho.
+**Como o ajuste da largura da barra de guias afeta o desempenho?**  
+Gerenciar corretamente as larguras das guias pode melhorar a experiência do usuário sem causar problemas significativos de desempenho; no entanto, considere a complexidade e o tamanho geral da pasta de trabalho.
 
-5. **Quais outros recursos o Aspose.Cells oferece para manipulação do Excel?**
-   - Os recursos incluem importação/exportação de dados, formatação de células, criação de gráficos e muito mais.
+**Quais outros recursos o Aspose.Cells oferece para manipulação do Excel?**  
+Os recursos incluem importação/exportação de dados, formatação de células, criação de gráficos e muito mais.
 
 ## Recursos
 

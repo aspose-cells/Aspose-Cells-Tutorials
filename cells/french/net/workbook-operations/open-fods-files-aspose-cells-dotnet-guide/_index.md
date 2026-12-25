@@ -81,16 +81,22 @@ Félicitations ! Vous avez appris à ouvrir des fichiers FODS avec Aspose.Cells
 - Intégrez Aspose.Cells à d’autres systèmes pour améliorer les capacités de votre application.
 Prêt à améliorer vos compétences ? Essayez d'appliquer ces techniques à vos projets dès aujourd'hui !
 ## Section FAQ (H2)
-1. **Qu'est-ce qu'un fichier FODS et pourquoi l'utiliser ?**
-   - Un fichier FODS est une structure de document OPC plate utilisée pour l'échange de données en environnement industriel. Il est apprécié pour sa simplicité et sa compatibilité avec divers systèmes.
-2. **Comment gérer efficacement les fichiers FODS volumineux ?**
-   - Optimisez l'utilisation de la mémoire en traitant les fichiers par morceaux et en utilisant des opérations d'E/S efficaces.
-3. **Aspose.Cells peut-il gérer d’autres formats de fichiers ?**
-   - Oui, Aspose.Cells prend en charge une large gamme de formats de fichiers, notamment Excel, CSV, etc.
-4. **Quelle est la configuration système requise pour utiliser Aspose.Cells ?**
-   - Compatible avec .NET Framework 4.6.1+ ou .NET Core 2.0+, ainsi qu'avec Visual Studio ou des IDE équivalents.
-5. **Existe-t-il une assistance disponible si je rencontre des problèmes ?**
-   - Oui, vous pouvez trouver de l'aide sur le [Forums Aspose](https://forum.aspose.com/c/cells/9).
+
+**Qu'est-ce qu'un fichier FODS et pourquoi l'utiliser ?**  
+Un fichier FODS est une structure de document OPC plate utilisée pour l'échange de données en environnement industriel. Il est apprécié pour sa simplicité et sa compatibilité avec divers systèmes.
+
+**Comment gérer efficacement les fichiers FODS volumineux ?**  
+Optimisez l'utilisation de la mémoire en traitant les fichiers par morceaux et en utilisant des opérations d'E/S efficaces.
+
+**Aspose.Cells peut-il gérer d’autres formats de fichiers ?**  
+Oui, Aspose.Cells prend en charge une large gamme de formats de fichiers, notamment Excel, CSV, etc.
+
+**Quelle est la configuration système requise pour utiliser Aspose.Cells ?**  
+Compatible avec .NET Framework 4.6.1+ ou .NET Core 2.0+, ainsi qu'avec Visual Studio ou des IDE équivalents.
+
+**Existe-t-il une assistance disponible si je rencontre des problèmes ?**  
+Oui, vous pouvez trouver de l'aide sur le [Forums Aspose](https://forum.aspose.com/c/cells/9).
+
 ## Ressources
 - **Documentation**: [Documentation Aspose.Cells .NET](https://reference.aspose.com/cells/net/)
 - **Télécharger**: [Téléchargements d'Aspose.Cells](https://releases.aspose.com/cells/net/)

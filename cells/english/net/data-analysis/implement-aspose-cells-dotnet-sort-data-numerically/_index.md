@@ -146,20 +146,20 @@ Ready to implement this solution? Try it out today!
 
 ## FAQ Section
 
-1. **What is the primary advantage of using Aspose.Cells for .NET for data sorting?**
-   - It provides a robust framework to handle Excel files programmatically with high performance and accuracy, especially useful in large datasets.
+**What is the primary advantage of using Aspose.Cells for .NET for data sorting?**  
+It provides a robust framework to handle Excel files programmatically with high performance and accuracy, especially useful in large datasets.
 
-2. **Can I sort data across multiple columns simultaneously?**
-   - Yes, you can add multiple keys to your sorter object to achieve multi-column sorting.
+**Can I sort data across multiple columns simultaneously?**  
+Yes, you can add multiple keys to your sorter object to achieve multi-column sorting.
 
-3. **How do I ensure my data is sorted numerically rather than alphabetically?**
-   - Use the `SortAsNumber` property of the DataSorter class to enforce numerical sorting.
+**How do I ensure my data is sorted numerically rather than alphabetically?**  
+Use the `SortAsNumber` property of the DataSorter class to enforce numerical sorting.
 
-4. **What should I do if my dataset is too large and causes performance issues?**
-   - Optimize by narrowing down the range being sorted, and manage memory usage effectively.
+**What should I do if my dataset is too large and causes performance issues?**  
+Optimize by narrowing down the range being sorted, and manage memory usage effectively.
 
-5. **Is Aspose.Cells compatible with all versions of Excel files?**
-   - Yes, it supports a wide range of Excel file formats including older versions like XLS.
+**Is Aspose.Cells compatible with all versions of Excel files?**  
+Yes, it supports a wide range of Excel file formats including older versions like XLS.
 
 ## Resources
 - [Aspose.Cells for .NET Documentation](https://reference.aspose.com/cells/net/)

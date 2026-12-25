@@ -152,20 +152,20 @@ Testa att implementera den här lösningen i dina projekt och se hur det förenk
 
 ## Vanliga frågor (H2)
 
-1. **Hur konverterar jag en Excel 97-2003-fil till ett nyare format?**
-   - Använd `Workbook.Save` metod med ett annat filformat, som `SaveFormat.Xlsx`.
+**Hur konverterar jag en Excel 97-2003-fil till ett nyare format?**  
+Använd `Workbook.Save` metod med ett annat filformat, som `SaveFormat.Xlsx`.
 
-2. **Kan Aspose.Cells hantera skadade Excel-filer?**
-   - Den erbjuder robust felhantering men säkerställ alltid dataintegriteten före bearbetning.
+**Kan Aspose.Cells hantera skadade Excel-filer?**  
+Den erbjuder robust felhantering men säkerställ alltid dataintegriteten före bearbetning.
 
-3. **Finns det stöd för multi-threading i Aspose.Cells?**
-   - Även om Aspose.Cells är trådsäkert bör operationer på samma arbetsboksinstans hanteras noggrant.
+**Finns det stöd för multi-threading i Aspose.Cells?**  
+Även om Aspose.Cells är trådsäkert bör operationer på samma arbetsboksinstans hanteras noggrant.
 
-4. **Vilka är vanliga problem när man öppnar Excel-filer med Aspose.Cells?**
-   - Felaktiga sökvägar och format som inte stöds kan orsaka fel; se till att de är korrekta `LoadOptions` används.
+**Vilka är vanliga problem när man öppnar Excel-filer med Aspose.Cells?**  
+Felaktiga sökvägar och format som inte stöds kan orsaka fel; se till att de är korrekta `LoadOptions` används.
 
-5. **Hur uppgraderar jag min testlicens till en fullständig version?**
-   - Besök [Asposes köpsida](https://purchase.aspose.com/buy) för att köpa en licens eller kontakta säljavdelningen för mer information.
+**Hur uppgraderar jag min testlicens till en fullständig version?**  
+Besök [Asposes köpsida](https://purchase.aspose.com/buy) för att köpa en licens eller kontakta säljavdelningen för mer information.
 
 ## Resurser
 

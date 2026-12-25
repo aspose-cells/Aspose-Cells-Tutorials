@@ -151,20 +151,20 @@ Pronti a fare il passo successivo? Esplorate altre funzionalità di Aspose.Cells
 
 ## Sezione FAQ
 
-1. **Come faccio a installare Aspose.Cells per .NET?**
-   - Utilizzare il gestore pacchetti NuGet o i comandi .NET CLI come descritto nella sezione di configurazione.
+**Come faccio a installare Aspose.Cells per .NET?**  
+Utilizzare il gestore pacchetti NuGet o i comandi .NET CLI come descritto nella sezione di configurazione.
 
-2. **Posso raggruppare i campi in base a periodi personalizzati utilizzando Aspose.Cells?**
-   - Sì, specifica qualsiasi periodo di tempo modificando il `DateTime` elenco dei tipi di intervallo e raggruppamento.
+**Posso raggruppare i campi in base a periodi personalizzati utilizzando Aspose.Cells?**  
+Sì, specifica qualsiasi periodo di tempo modificando il `DateTime` elenco dei tipi di intervallo e raggruppamento.
 
-3. **Cosa devo fare se la mia tabella pivot non si aggiorna correttamente?**
-   - Assicurare che `RefreshDataFlag` è impostato su true prima di aggiornare i dati e ricalcolarli in seguito.
+**Cosa devo fare se la mia tabella pivot non si aggiorna correttamente?**  
+Assicurare che `RefreshDataFlag` è impostato su true prima di aggiornare i dati e ricalcolarli in seguito.
 
-4. **Esiste un modo per applicare questa funzionalità in scenari di elaborazione batch?**
-   - Elaborare più file Excel o fogli di lavoro in modo iterativo all'interno della stessa logica applicativa.
+**Esiste un modo per applicare questa funzionalità in scenari di elaborazione batch?**  
+Elaborare più file Excel o fogli di lavoro in modo iterativo all'interno della stessa logica applicativa.
 
-5. **Dove posso trovare supporto se riscontro dei problemi?**
-   - Visita il forum di supporto ufficiale di Aspose per ricevere assistenza per qualsiasi problema tecnico che incontri.
+**Dove posso trovare supporto se riscontro dei problemi?**  
+Visita il forum di supporto ufficiale di Aspose per ricevere assistenza per qualsiasi problema tecnico che incontri.
 
 ## Risorse
 

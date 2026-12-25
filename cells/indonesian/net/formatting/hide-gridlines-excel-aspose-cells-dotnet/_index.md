@@ -123,16 +123,21 @@ Dengan mengikuti tutorial ini, Anda telah mempelajari cara menggunakan Aspose.Ce
 **Következő lépések**Bereksperimenlah dengan fitur lain yang ditawarkan oleh Aspose.Cells, seperti manipulasi data atau pembuatan bagan, untuk lebih menyempurnakan file Excel Anda.
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells .NET-hez?**
-   - Ini adalah pustaka yang memungkinkan pengembang untuk memanipulasi file Excel secara terprogram dalam aplikasi C# dan .NET.
-2. **Szükségem van licencre az Aspose.Cells használatához?**
-   - Meskipun Anda dapat memulai dengan uji coba gratis, lisensi diperlukan untuk penggunaan lanjutan atau lanjutan.
-3. **Hogyan tudom beállítani az Aspose.Cells-t a projektemben?**
-   - Instal melalui .NET CLI atau Konsol Manajer Paket seperti yang ditunjukkan di atas.
-4. **Bisakah saya menyembunyikan garis kisi dari semua lembar sekaligus?**
-   - Saat ini, Anda perlu mengakses setiap lembar kerja secara individual dan mengaturnya `IsGridlinesVisible` menjadi salah.
-5. **Apa sajakah pilihan penyesuaian lainnya di Aspose.Cells?**
-   - Anda dapat memformat sel, membuat bagan, menerapkan rumus, dan banyak lagi.
+
+**Mi az Aspose.Cells .NET-hez?**  
+Ini adalah pustaka yang memungkinkan pengembang untuk memanipulasi file Excel secara terprogram dalam aplikasi C# dan .NET.
+
+**Szükségem van licencre az Aspose.Cells használatához?**  
+Meskipun Anda dapat memulai dengan uji coba gratis, lisensi diperlukan untuk penggunaan lanjutan atau lanjutan.
+
+**Hogyan tudom beállítani az Aspose.Cells-t a projektemben?**  
+Instal melalui .NET CLI atau Konsol Manajer Paket seperti yang ditunjukkan di atas.
+
+**Bisakah saya menyembunyikan garis kisi dari semua lembar sekaligus?**  
+Saat ini, Anda perlu mengakses setiap lembar kerja secara individual dan mengaturnya `IsGridlinesVisible` menjadi salah.
+
+**Apa sajakah pilihan penyesuaian lainnya di Aspose.Cells?**  
+Anda dapat memformat sel, membuat bagan, menerapkan rumus, dan banyak lagi.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/net/)

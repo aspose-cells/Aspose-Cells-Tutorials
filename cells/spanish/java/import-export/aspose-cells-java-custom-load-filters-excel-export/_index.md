@@ -160,16 +160,21 @@ En este tutorial, aprendió a usar Aspose.Cells para Java para implementar filtr
 Los próximos pasos incluyen experimentar con otras características de Aspose.Cells o integrarlo en sus proyectos existentes para un manejo perfecto de los datos.
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es un filtro de carga personalizado?**
-   - Un filtro de carga personalizado le permite controlar qué partes de un libro de Excel se cargan, lo que mejora la eficiencia.
-2. **¿Puedo exportar hojas de trabajo en formatos distintos a PNG?**
-   - Sí, Aspose.Cells admite varios tipos de imágenes; ajuste el `setImageType` parámetro en consecuencia.
-3. **¿Cómo puedo manejar archivos grandes de Excel de manera eficiente?**
-   - Utilice filtros de carga personalizados para cargar solo los datos necesarios y administrar la configuración de memoria de manera eficaz.
-4. **¿Es posible aplicar múltiples filtros simultáneamente?**
-   - Por supuesto, configure múltiples condiciones dentro del `startSheet` Método para el control integral.
-5. **¿Qué debo hacer si mi libro de trabajo no se carga correctamente?**
-   - Verifique nuevamente las configuraciones de sus filtros y asegúrese de que las rutas de los archivos sean correctas.
+
+**¿Qué es un filtro de carga personalizado?**  
+Un filtro de carga personalizado le permite controlar qué partes de un libro de Excel se cargan, lo que mejora la eficiencia.
+
+**¿Puedo exportar hojas de trabajo en formatos distintos a PNG?**  
+Sí, Aspose.Cells admite varios tipos de imágenes; ajuste el `setImageType` parámetro en consecuencia.
+
+**¿Cómo puedo manejar archivos grandes de Excel de manera eficiente?**  
+Utilice filtros de carga personalizados para cargar solo los datos necesarios y administrar la configuración de memoria de manera eficaz.
+
+**¿Es posible aplicar múltiples filtros simultáneamente?**  
+Por supuesto, configure múltiples condiciones dentro del `startSheet` Método para el control integral.
+
+**¿Qué debo hacer si mi libro de trabajo no se carga correctamente?**  
+Verifique nuevamente las configuraciones de sus filtros y asegúrese de que las rutas de los archivos sean correctas.
 
 ## Recursos
 - [Documentación de Aspose.Cells](https://reference.aspose.com/cells/java/)

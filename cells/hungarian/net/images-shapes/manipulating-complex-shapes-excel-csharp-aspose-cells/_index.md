@@ -142,16 +142,21 @@ Most már elsajátítottad a nem primitív alakzatok elérését az Aspose.Cells
 Készen állsz a mélyebb elmélyülésre? Próbáld ki ezeket a megoldásokat a projektjeidben még ma!
 
 ## GYIK szekció
-1. **Mi az a nem primitív alakzat az Excelben?**
-   - A nem primitív alakzatok összetett grafikák, amelyek túlmutatnak az alapvető geometriai formákon, és lehetővé teszik a bonyolult minták létrehozását.
-2. **Hogyan kezelhetek nagyméretű, sok alakzatot tartalmazó Excel fájlokat az Aspose.Cells használatával?**
-   - Optimalizáljon az alakzatok kötegelt feldolgozásával és az Aspose gyorsítótárazási funkcióinak kihasználásával.
-3. **Szerkeszthetők-e a nem primitív alakzatok az Aspose.Cells-en keresztüli hozzáférés után?**
-   - Igen, módosíthatja az olyan tulajdonságokat, mint a méret és a pozíció, miután hozzáfért hozzájuk.
-4. **Mit tegyek, ha az alakzatomat nem ismeri fel a rendszer nem primitívként?**
-   - Ellenőrizze az alakzat típusát a következővel: `AutoShapeType` és győződjön meg arról, hogy helyesen van definiálva az Excelben.
-5. **Vannak-e korlátozások az alakzatok Aspose.Cells segítségével történő eléréséhez?**
-   - Bár átfogó, az Aspose.Cells korlátozott támogatást nyújthat a szabványos eszközökön kívül létrehozott nagyon összetett vagy egyedi grafikákhoz.
+
+**Mi az a nem primitív alakzat az Excelben?**  
+A nem primitív alakzatok összetett grafikák, amelyek túlmutatnak az alapvető geometriai formákon, és lehetővé teszik a bonyolult minták létrehozását.
+
+**Hogyan kezelhetek nagyméretű, sok alakzatot tartalmazó Excel fájlokat az Aspose.Cells használatával?**  
+Optimalizáljon az alakzatok kötegelt feldolgozásával és az Aspose gyorsítótárazási funkcióinak kihasználásával.
+
+**Szerkeszthetők-e a nem primitív alakzatok az Aspose.Cells-en keresztüli hozzáférés után?**  
+Igen, módosíthatja az olyan tulajdonságokat, mint a méret és a pozíció, miután hozzáfért hozzájuk.
+
+**Mit tegyek, ha az alakzatomat nem ismeri fel a rendszer nem primitívként?**  
+Ellenőrizze az alakzat típusát a következővel: `AutoShapeType` és győződjön meg arról, hogy helyesen van definiálva az Excelben.
+
+**Vannak-e korlátozások az alakzatok Aspose.Cells segítségével történő eléréséhez?**  
+Bár átfogó, az Aspose.Cells korlátozott támogatást nyújthat a szabványos eszközökön kívül létrehozott nagyon összetett vagy egyedi grafikákhoz.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

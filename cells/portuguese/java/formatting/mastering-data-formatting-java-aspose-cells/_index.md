@@ -184,16 +184,20 @@ Com o Aspose.Cells, você pode transformar a maneira como lida com dados do Exce
 
 ## Seção de perguntas frequentes
 
-1. **Como aplico estilos a várias células de forma eficiente?**
-   - Crie e reutilize objetos de estilo em vez de definir novos para cada célula.
-2. **O Aspose.Cells consegue lidar com arquivos grandes do Excel sem problemas?**
-   - Sim, mas considere otimizar seu código e usar práticas eficientes de gerenciamento de memória.
-3. **É possível automatizar a validação de dados em várias planilhas?**
-   - Com certeza! Use os métodos de validação de dados para toda a pasta de trabalho fornecidos pelo Aspose.Cells.
-4. **Como posso garantir que meu aplicativo seja escalável com o Aspose.Cells?**
-   - Utilize o processamento em lote e evite a criação redundante de objetos em loops.
-5. **Quais são algumas armadilhas comuns ao formatar arquivos do Excel usando Java?**
-   - Negligenciar a reutilização de estilos, tratamento inadequado de erros e negligenciar otimizações de desempenho.
+**Como aplico estilos a várias células de forma eficiente?**  
+Crie e reutilize objetos de estilo em vez de definir novos para cada célula.
+
+**O Aspose.Cells consegue lidar com arquivos grandes do Excel sem problemas?**  
+Sim, mas considere otimizar seu código e usar práticas eficientes de gerenciamento de memória.
+
+**É possível automatizar a validação de dados em várias planilhas?**  
+Com certeza! Use os métodos de validação de dados para toda a pasta de trabalho fornecidos pelo Aspose.Cells.
+
+**Como posso garantir que meu aplicativo seja escalável com o Aspose.Cells?**  
+Utilize o processamento em lote e evite a criação redundante de objetos em loops.
+
+**Quais são algumas armadilhas comuns ao formatar arquivos do Excel usando Java?**  
+Negligenciar a reutilização de estilos, tratamento inadequado de erros e negligenciar otimizações de desempenho.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/cells/java/)

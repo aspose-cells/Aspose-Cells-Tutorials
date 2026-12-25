@@ -135,20 +135,20 @@ Sẵn sàng thử chưa? Hãy triển khai giải pháp này vào dự án của
 
 ## Phần Câu hỏi thường gặp
 
-1. **Trường hợp sử dụng chính của việc sắp xếp theo màu ô là gì?**
-   - Sắp xếp theo màu ô là giải pháp lý tưởng để phân biệt dữ liệu trực quan và tự động hóa các tác vụ dựa trên các điều kiện cụ thể.
+**Trường hợp sử dụng chính của việc sắp xếp theo màu ô là gì?**  
+Sắp xếp theo màu ô là giải pháp lý tưởng để phân biệt dữ liệu trực quan và tự động hóa các tác vụ dựa trên các điều kiện cụ thể.
 
-2. **Tôi có thể sắp xếp nhiều cột theo màu khác nhau cùng lúc không?**
-   - Có, bạn có thể thêm nhiều khóa vào `DataSorter` đối tượng, mỗi đối tượng có tiêu chí riêng.
+**Tôi có thể sắp xếp nhiều cột theo màu khác nhau cùng lúc không?**  
+Có, bạn có thể thêm nhiều khóa vào `DataSorter` đối tượng, mỗi đối tượng có tiêu chí riêng.
 
-3. **Tôi phải làm gì nếu thao tác sắp xếp của tôi không thành công?**
-   - Kiểm tra các vấn đề phổ biến như tham chiếu ô không chính xác hoặc kiểu dữ liệu không được hỗ trợ trong tập dữ liệu của bạn.
+**Tôi phải làm gì nếu thao tác sắp xếp của tôi không thành công?**  
+Kiểm tra các vấn đề phổ biến như tham chiếu ô không chính xác hoặc kiểu dữ liệu không được hỗ trợ trong tập dữ liệu của bạn.
 
-4. **Có thể sắp xếp dữ liệu mà không sử dụng Aspose.Cells không?**
-   - Trong khi có thể, Aspose.Cells cung cấp giải pháp hiệu quả hơn và giàu tính năng hơn dành riêng cho các ứng dụng .NET.
+**Có thể sắp xếp dữ liệu mà không sử dụng Aspose.Cells không?**  
+Trong khi có thể, Aspose.Cells cung cấp giải pháp hiệu quả hơn và giàu tính năng hơn dành riêng cho các ứng dụng .NET.
 
-5. **Tôi có thể nhận được hỗ trợ như thế nào nếu gặp vấn đề?**
-   - Ghé thăm [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9) để được hỗ trợ từ các chuyên gia cộng đồng và nhà phát triển.
+**Tôi có thể nhận được hỗ trợ như thế nào nếu gặp vấn đề?**  
+Ghé thăm [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9) để được hỗ trợ từ các chuyên gia cộng đồng và nhà phát triển.
 
 ## Tài nguyên
 - **Tài liệu:** Khám phá hướng dẫn chi tiết tại [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/).

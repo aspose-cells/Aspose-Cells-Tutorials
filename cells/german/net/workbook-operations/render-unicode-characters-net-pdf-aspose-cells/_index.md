@@ -141,20 +141,20 @@ Bereit für die Konvertierung? Implementieren Sie diese Lösung noch heute in Ih
 
 ## FAQ-Bereich
 
-1. **Wie stelle ich sicher, dass alle Unicode-Zeichen korrekt wiedergegeben werden?**
-   - Überprüfen Sie die Kodierung in Ihrer Excel-Quelldatei und verwenden Sie die neueste Version von Aspose.Cells.
+**Wie stelle ich sicher, dass alle Unicode-Zeichen korrekt wiedergegeben werden?**  
+Überprüfen Sie die Kodierung in Ihrer Excel-Quelldatei und verwenden Sie die neueste Version von Aspose.Cells.
 
-2. **Kann Aspose.Cells große Dateien effizient verarbeiten?**
-   - Ja, aber ziehen Sie für eine optimale Leistung eine Optimierung der Speichernutzung wie oben beschrieben in Betracht.
+**Kann Aspose.Cells große Dateien effizient verarbeiten?**  
+Ja, aber ziehen Sie für eine optimale Leistung eine Optimierung der Speichernutzung wie oben beschrieben in Betracht.
 
-3. **Ist für die Verwendung von Aspose.Cells für .NET eine Lizenz erforderlich?**
-   - Für die volle Funktionalität ohne Einschränkungen wird eine Lizenz empfohlen. Es ist jedoch auch möglich, eine kostenlose Testversion oder eine temporäre Lizenz zu erwerben.
+**Ist für die Verwendung von Aspose.Cells für .NET eine Lizenz erforderlich?**  
+Für die volle Funktionalität ohne Einschränkungen wird eine Lizenz empfohlen. Es ist jedoch auch möglich, eine kostenlose Testversion oder eine temporäre Lizenz zu erwerben.
 
-4. **Kann ich Aspose.Cells in andere Systeme wie CRM oder ERP integrieren?**
-   - Absolut! Es bietet nahtlose Integrationsmöglichkeiten.
+**Kann ich Aspose.Cells in andere Systeme wie CRM oder ERP integrieren?**  
+Absolut! Es bietet nahtlose Integrationsmöglichkeiten.
 
-5. **Was soll ich tun, wenn meine Unicode-Zeichen nicht in der PDF-Ausgabe erscheinen?**
-   - Überprüfen Sie Ihre Excel-Datei auf Kodierungsprobleme und stellen Sie sicher, dass Ihre Aspose.Cells-Bibliothek auf dem neuesten Stand ist.
+**Was soll ich tun, wenn meine Unicode-Zeichen nicht in der PDF-Ausgabe erscheinen?**  
+Überprüfen Sie Ihre Excel-Datei auf Kodierungsprobleme und stellen Sie sicher, dass Ihre Aspose.Cells-Bibliothek auf dem neuesten Stand ist.
 
 ## Ressourcen
 - [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/)

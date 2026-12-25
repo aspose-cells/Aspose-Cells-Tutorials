@@ -136,16 +136,21 @@ Para uma exploração mais aprofundada, considere integrar o Aspose.Cells com ou
 - Explore recursos avançados do Aspose.Cells para projetos mais complexos.
 
 ## Seção de perguntas frequentes
-1. **O que é um intervalo nomeado no escopo da pasta de trabalho?**
-   Um intervalo nomeado que pode ser acessado em todas as planilhas de uma pasta de trabalho do Excel, facilitando referências de dados consistentes.
-2. **Posso usar intervalos nomeados em fórmulas e gráficos?**
-   Sim, intervalos nomeados simplificam a sintaxe da fórmula e podem ser referenciados em gráficos para atualizações dinâmicas.
-3. **Como resolvo conflitos com intervalos nomeados existentes?**
-   Certifique-se de que seu novo intervalo tenha um nome exclusivo ou atualize os nomes existentes para evitar conflitos.
-4. **O Aspose.Cells é gratuito?**
-   Uma licença temporária está disponível para teste, mas é necessário comprá-la para uso prolongado.
-5. **Onde posso encontrar mais recursos no Aspose.Cells?**
-   Visite o [Documentação Aspose](https://reference.aspose.com/cells/net/) para guias abrangentes e referências de API.
+
+**O que é um intervalo nomeado no escopo da pasta de trabalho?**  
+Um intervalo nomeado que pode ser acessado em todas as planilhas de uma pasta de trabalho do Excel, facilitando referências de dados consistentes.
+
+**Posso usar intervalos nomeados em fórmulas e gráficos?**  
+Sim, intervalos nomeados simplificam a sintaxe da fórmula e podem ser referenciados em gráficos para atualizações dinâmicas.
+
+**Como resolvo conflitos com intervalos nomeados existentes?**  
+Certifique-se de que seu novo intervalo tenha um nome exclusivo ou atualize os nomes existentes para evitar conflitos.
+
+**O Aspose.Cells é gratuito?**  
+Uma licença temporária está disponível para teste, mas é necessário comprá-la para uso prolongado.
+
+**Onde posso encontrar mais recursos no Aspose.Cells?**  
+Visite o [Documentação Aspose](https://reference.aspose.com/cells/net/) para guias abrangentes e referências de API.
 
 ## Recursos
 - **Documentação**: [Documentação do Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

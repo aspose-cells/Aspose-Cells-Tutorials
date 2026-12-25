@@ -122,16 +122,21 @@ Al dominar la biblioteca Aspose.Cells para consultar datos de mapas XML en Excel
 **Próximos pasos**Experimente con diferentes rutas XML y explore más funcionalidades dentro de Aspose.Cells para aprovechar al máximo su potencial.
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo manejo archivos grandes de Excel con Aspose.Cells?**
-   - Considere optimizar sus consultas y administrar la memoria de manera eficaz para evitar cuellos de botella en el rendimiento.
-2. **¿Puedo usar Aspose.Cells para Java sin comprar una licencia?**
-   - Sí, puedes comenzar con una licencia de prueba gratuita para evaluar las funciones antes de comprometerte con una compra.
-3. **¿Cuáles son algunos problemas comunes al consultar mapas XML?**
-   - Asegúrese de que sus rutas estén correctamente especificadas y que el mapa XML esté vinculado correctamente dentro de su archivo Excel.
-4. **¿Cómo integro Aspose.Cells con otras aplicaciones Java?**
-   - Utilice su API para extraer datos, que luego pueden procesarse o transferirse a otros sistemas sin problemas.
-5. **¿Dónde puedo encontrar más recursos sobre el uso de Aspose.Cells para Java?**
-   - Visita el [Documentación de Aspose](https://reference.aspose.com/cells/java/) y explorar varias guías y ejemplos.
+
+**¿Cómo manejo archivos grandes de Excel con Aspose.Cells?**  
+Considere optimizar sus consultas y administrar la memoria de manera eficaz para evitar cuellos de botella en el rendimiento.
+
+**¿Puedo usar Aspose.Cells para Java sin comprar una licencia?**  
+Sí, puedes comenzar con una licencia de prueba gratuita para evaluar las funciones antes de comprometerte con una compra.
+
+**¿Cuáles son algunos problemas comunes al consultar mapas XML?**  
+Asegúrese de que sus rutas estén correctamente especificadas y que el mapa XML esté vinculado correctamente dentro de su archivo Excel.
+
+**¿Cómo integro Aspose.Cells con otras aplicaciones Java?**  
+Utilice su API para extraer datos, que luego pueden procesarse o transferirse a otros sistemas sin problemas.
+
+**¿Dónde puedo encontrar más recursos sobre el uso de Aspose.Cells para Java?**  
+Visita el [Documentación de Aspose](https://reference.aspose.com/cells/java/) y explorar varias guías y ejemplos.
 
 ## Recursos
 - **Documentación**: [Documentación de Java de Aspose Cells](https://reference.aspose.com/cells/java/)

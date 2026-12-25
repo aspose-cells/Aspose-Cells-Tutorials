@@ -119,16 +119,20 @@ workbook.save("QEToXPSConversion_out.xps", SaveFormat.XPS);
 
 ## 常見問題部分
 
-1. **XPS 和 PDF 有什麼差別？**
-   - 兩者都是固定佈局格式，但 XPS 由 Microsoft 開發，而 PDF 由 Adobe 開發。
-2. **我可以將 Excel 文件中的多個工作表轉換為單一 XPS 文件嗎？**
-   - 是的，Aspose.Cells 在轉換過程中處理所有工作簿表。
-3. **如何確保轉換後的 XPS 保留 Excel 的格式？**
-   - Aspose.Cells 旨在轉換過程中保留大多數格式功能。
-4. **有沒有辦法一次批次轉換多個檔案？**
-   - 在 Java 應用程式中實作循環以順序處理多個檔案。
-5. **我可以將此方法用於大型資料集而不會出現效能問題嗎？**
-   - 是的，優化記憶體使用和使用高效的資料處理方法可以緩解效能問題。
+**XPS 和 PDF 有什麼差別？**  
+兩者都是固定佈局格式，但 XPS 由 Microsoft 開發，而 PDF 由 Adobe 開發。
+
+**我可以將 Excel 文件中的多個工作表轉換為單一 XPS 文件嗎？**  
+是的，Aspose.Cells 在轉換過程中處理所有工作簿表。
+
+**如何確保轉換後的 XPS 保留 Excel 的格式？**  
+Aspose.Cells 旨在轉換過程中保留大多數格式功能。
+
+**有沒有辦法一次批次轉換多個檔案？**  
+在 Java 應用程式中實作循環以順序處理多個檔案。
+
+**我可以將此方法用於大型資料集而不會出現效能問題嗎？**  
+是的，優化記憶體使用和使用高效的資料處理方法可以緩解效能問題。
 
 ## 資源
 - [Aspose.Cells文檔](https://reference.aspose.com/cells/java/)

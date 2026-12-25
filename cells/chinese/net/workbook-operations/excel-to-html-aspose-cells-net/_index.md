@@ -106,16 +106,21 @@ wb.Save(outputPath, SaveFormat.Html);
 准备好在您的项目中实施这些技术了吗？快来尝试一下，看看 Aspose.Cells 如何提升您的数据处理能力！
 
 ## 常见问题解答部分
-1. **如何使用 Aspose.Cells 处理大型 Excel 文件？**
-   - 使用 Aspose.Cells 提供的流方法来有效地管理内存。
-2. **我可以自定义 HTML 输出格式吗？**
-   - 是的，Aspose.Cells 提供各种设置来调整 HTML 输出的外观和结构。
-3. **Aspose.Cells 是否与所有版本的 .NET 兼容？**
-   - 它支持广泛的.NET框架，确保跨不同环境的兼容性。
-4. **如果我的 Excel 文件包含宏会发生什么？**
-   - Aspose.Cells 将在一定程度上保留 HTML 中的宏功能，但可能不支持完全交互性。
-5. **如何解决转换错误？**
-   - 查看错误消息并查阅 [Aspose 支持论坛](https://forum.aspose.com/c/cells/9) 寻求指导。
+
+**如何使用 Aspose.Cells 处理大型 Excel 文件？**  
+使用 Aspose.Cells 提供的流方法来有效地管理内存。
+
+**我可以自定义 HTML 输出格式吗？**  
+是的，Aspose.Cells 提供各种设置来调整 HTML 输出的外观和结构。
+
+**Aspose.Cells 是否与所有版本的 .NET 兼容？**  
+它支持广泛的.NET框架，确保跨不同环境的兼容性。
+
+**如果我的 Excel 文件包含宏会发生什么？**  
+Aspose.Cells 将在一定程度上保留 HTML 中的宏功能，但可能不支持完全交互性。
+
+**如何解决转换错误？**  
+查看错误消息并查阅 [Aspose 支持论坛](https://forum.aspose.com/c/cells/9) 寻求指导。
 
 ## 资源
 - **文档**：查看详细指南 [Aspose.Cells文档](https://reference.aspose.com/cells/net/)

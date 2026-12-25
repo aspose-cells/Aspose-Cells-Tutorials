@@ -141,20 +141,20 @@ Rozważ zapoznanie się z dodatkowymi funkcjami pakietu Aspose.Cells, takimi jak
 
 ## Sekcja FAQ
 
-1. **Co to jest zakres nazwany w programie Excel?**  
-   Zakres nazwany to zdefiniowana przez użytkownika nazwa komórki lub grupy komórek, dzięki której łatwiej jest odwoływać się do niej w formułach i skryptach.
-   
-2. **Czy mogę używać Aspose.Cells z aplikacjami .NET Core?**  
-   Tak, Aspose.Cells bezproblemowo obsługuje aplikacje .NET Core/.NET 5+.
-   
-3. **Jak obsługiwać duże pliki Excela za pomocą Aspose.Cells?**  
-   Stosuj efektywne praktyki przetwarzania danych, takie jak minimalizowanie wykorzystania pamięci i optymalizowanie odczytu/zapisu plików.
-   
-4. **Czy można modyfikować właściwości zakresu nazwanego za pomocą Aspose.Cells?**  
-   Tak, można programowo tworzyć i aktualizować zakresy nazwane.
-   
-5. **Gdzie mogę znaleźć więcej materiałów na temat Aspose.Cells dla .NET?**  
-   Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/cells/net/) lub na ich forach wsparcia, gdzie znajdziesz kompleksowe przewodniki i pomoc społeczności.
+**Co to jest zakres nazwany w programie Excel?**  
+Zakres nazwany to zdefiniowana przez użytkownika nazwa komórki lub grupy komórek, dzięki której łatwiej jest odwoływać się do niej w formułach i skryptach.
+
+**Czy mogę używać Aspose.Cells z aplikacjami .NET Core?**  
+Tak, Aspose.Cells bezproblemowo obsługuje aplikacje .NET Core/.NET 5+.
+
+**Jak obsługiwać duże pliki Excela za pomocą Aspose.Cells?**  
+Stosuj efektywne praktyki przetwarzania danych, takie jak minimalizowanie wykorzystania pamięci i optymalizowanie odczytu/zapisu plików.
+
+**Czy można modyfikować właściwości zakresu nazwanego za pomocą Aspose.Cells?**  
+Tak, można programowo tworzyć i aktualizować zakresy nazwane.
+
+**Gdzie mogę znaleźć więcej materiałów na temat Aspose.Cells dla .NET?**  
+Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/cells/net/) lub na ich forach wsparcia, gdzie znajdziesz kompleksowe przewodniki i pomoc społeczności.
 
 ## Zasoby
 

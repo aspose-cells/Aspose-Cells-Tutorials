@@ -178,16 +178,20 @@ Explorez davantage en intégrant ces techniques dans des applications plus vaste
 
 ## Section FAQ
 
-1. **À quoi sert Aspose.Cells pour Java ?**
-   - Il s'agit d'une bibliothèque puissante pour la gestion des fichiers Excel, notamment la création, la modification et l'extraction de données par programmation.
-2. **Comment gérer de grands ensembles de données XML dans des classeurs ?**
-   - Envisagez de décomposer l’ensemble de données en parties plus petites ou d’optimiser votre schéma pour améliorer les performances.
-3. **Puis-je modifier les parties XML existantes une fois ajoutées ?**
-   - Oui, vous pouvez les récupérer et les mettre à jour selon vos besoins en utilisant leurs identifiants uniques.
-4. **Quels sont les problèmes courants avec Aspose.Cells Java ?**
-   - Restrictions de licence pendant les périodes d'essai, gestion de la mémoire pour les grands ensembles de données et compatibilité des versions.
-5. **Comment puis-je obtenir de l’aide si je rencontre des problèmes ?**
-   - Visitez le [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9) pour obtenir l'aide des experts Aspose et des membres de la communauté.
+**À quoi sert Aspose.Cells pour Java ?**  
+Il s'agit d'une bibliothèque puissante pour la gestion des fichiers Excel, notamment la création, la modification et l'extraction de données par programmation.
+
+**Comment gérer de grands ensembles de données XML dans des classeurs ?**  
+Envisagez de décomposer l’ensemble de données en parties plus petites ou d’optimiser votre schéma pour améliorer les performances.
+
+**Puis-je modifier les parties XML existantes une fois ajoutées ?**  
+Oui, vous pouvez les récupérer et les mettre à jour selon vos besoins en utilisant leurs identifiants uniques.
+
+**Quels sont les problèmes courants avec Aspose.Cells Java ?**  
+Restrictions de licence pendant les périodes d'essai, gestion de la mémoire pour les grands ensembles de données et compatibilité des versions.
+
+**Comment puis-je obtenir de l’aide si je rencontre des problèmes ?**  
+Visitez le [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9) pour obtenir l'aide des experts Aspose et des membres de la communauté.
 
 ## Ressources
 - **Documentation**:Guides complets et références API sur [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/java/)

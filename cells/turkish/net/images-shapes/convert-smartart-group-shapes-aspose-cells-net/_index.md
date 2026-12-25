@@ -130,16 +130,21 @@ Artık Aspose.Cells for .NET kullanarak SmartArt şekillerini nasıl tanımlayac
 Bu teknikleri projelerinizde uygulamaya çalışın ve iş akışınızı ne kadar kolaylaştırdıklarını görün!
 
 ## SSS Bölümü
-1. **Aspose.Cells for .NET'i nasıl kurarım?**
-   - Yukarıda gösterildiği gibi NuGet Paket Yöneticisini veya .NET CLI'yi kullanın.
-2. **Birden fazla SmartArt şeklini aynı anda dönüştürebilir miyim?**
-   - Evet, döngüden geç `Worksheet.Shapes` Her şekli ayrı ayrı işlemek için koleksiyon.
-3. **Excel'de Grup Şekli Nedir?**
-   - Grup Şekli, daha kolay düzenleme için birden fazla öğeyi tek bir birim olarak ele almanızı sağlar.
-4. **Dönüştürülen grup şekillerine nasıl stil uygulayabilirim?**
-   - Görünümleri özelleştirmek için dönüştürme sonrası Aspose.Cells'in stil yöntemlerini kullanın.
-5. **Sorunla karşılaşırsam destek alabileceğim bir yer var mı?**
-   - Evet, ziyaret edin [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9) yardım için.
+
+**Aspose.Cells for .NET'i nasıl kurarım?**  
+Yukarıda gösterildiği gibi NuGet Paket Yöneticisini veya .NET CLI'yi kullanın.
+
+**Birden fazla SmartArt şeklini aynı anda dönüştürebilir miyim?**  
+Evet, döngüden geç `Worksheet.Shapes` Her şekli ayrı ayrı işlemek için koleksiyon.
+
+**Excel'de Grup Şekli Nedir?**  
+Grup Şekli, daha kolay düzenleme için birden fazla öğeyi tek bir birim olarak ele almanızı sağlar.
+
+**Dönüştürülen grup şekillerine nasıl stil uygulayabilirim?**  
+Görünümleri özelleştirmek için dönüştürme sonrası Aspose.Cells'in stil yöntemlerini kullanın.
+
+**Sorunla karşılaşırsam destek alabileceğim bir yer var mı?**  
+Evet, ziyaret edin [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9) yardım için.
 
 ## Kaynaklar
 - Belgeler: [Aspose.Cells .NET Başvurusu](https://reference.aspose.com/cells/net/)

@@ -113,16 +113,21 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách thiết lập
 Sẵn sàng để tìm hiểu sâu hơn? Hãy thử áp dụng các kỹ thuật này vào dự án của bạn ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp
-1. **Công dụng chính của Aspose.Cells cho .NET là gì?**
-   - Nó được sử dụng để quản lý bảng tính Excel, bao gồm đọc, sửa đổi và chuyển đổi chúng thành nhiều định dạng khác nhau như PDF.
-2. **Tôi có thể xuất biểu đồ sang các định dạng tệp khác bằng Aspose.Cells không?**
-   - Có, Aspose.Cells hỗ trợ nhiều tùy chọn xuất, bao gồm hình ảnh và nhiều loại tài liệu khác nhau.
-3. **Làm thế nào để xử lý các tập dữ liệu lớn bằng Aspose.Cells?**
-   - Tối ưu hóa bằng cách quản lý bộ nhớ hiệu quả, chia nhỏ các tác vụ và tận dụng các phương pháp xử lý dữ liệu hiệu quả do thư viện cung cấp.
-4. **Có giới hạn số lượng biểu đồ tôi có thể xuất cùng một lúc không?**
-   - Mặc dù Aspose.Cells rất mạnh mẽ nhưng hãy luôn theo dõi mức sử dụng tài nguyên khi làm việc với các tập dữ liệu mở rộng hoặc nhiều lần xuất cùng lúc.
-5. **Tôi có thể tìm thêm tài nguyên để thao tác biểu đồ nâng cao ở đâu?**
-   - Khám phá [Tài liệu của Aspose](https://reference.aspose.com/cells/net/) và diễn đàn cộng đồng để có hướng dẫn và hỗ trợ chuyên sâu.
+
+**Công dụng chính của Aspose.Cells cho .NET là gì?**  
+Nó được sử dụng để quản lý bảng tính Excel, bao gồm đọc, sửa đổi và chuyển đổi chúng thành nhiều định dạng khác nhau như PDF.
+
+**Tôi có thể xuất biểu đồ sang các định dạng tệp khác bằng Aspose.Cells không?**  
+Có, Aspose.Cells hỗ trợ nhiều tùy chọn xuất, bao gồm hình ảnh và nhiều loại tài liệu khác nhau.
+
+**Làm thế nào để xử lý các tập dữ liệu lớn bằng Aspose.Cells?**  
+Tối ưu hóa bằng cách quản lý bộ nhớ hiệu quả, chia nhỏ các tác vụ và tận dụng các phương pháp xử lý dữ liệu hiệu quả do thư viện cung cấp.
+
+**Có giới hạn số lượng biểu đồ tôi có thể xuất cùng một lúc không?**  
+Mặc dù Aspose.Cells rất mạnh mẽ nhưng hãy luôn theo dõi mức sử dụng tài nguyên khi làm việc với các tập dữ liệu mở rộng hoặc nhiều lần xuất cùng lúc.
+
+**Tôi có thể tìm thêm tài nguyên để thao tác biểu đồ nâng cao ở đâu?**  
+Khám phá [Tài liệu của Aspose](https://reference.aspose.com/cells/net/) và diễn đàn cộng đồng để có hướng dẫn và hỗ trợ chuyên sâu.
 
 ## Tài nguyên
 - **Tài liệu:** Hướng dẫn toàn diện tại [Tài liệu về Aspose Cells](https://reference.aspose.com/cells/net/)

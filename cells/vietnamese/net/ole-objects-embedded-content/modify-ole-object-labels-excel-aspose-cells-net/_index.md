@@ -112,20 +112,21 @@ Khi làm việc với các tệp lớn hoặc nhiều đối tượng OLE:
 Bây giờ bạn đã biết cách truy cập và sửa đổi nhãn của các đối tượng OLE bằng Aspose.Cells cho .NET. Khả năng này có thể cải thiện đáng kể khả năng tự động hóa và hợp lý hóa việc quản lý tệp Excel trong các ứng dụng của bạn. Để khám phá thêm, hãy cân nhắc tìm hiểu sâu hơn về các tính năng khác do Aspose.Cells cung cấp như thao tác biểu đồ hoặc chức năng nhập/xuất dữ liệu.
 
 ## Phần Câu hỏi thường gặp
-1. **Đối tượng OLE trong Excel là gì?**
-   Đối tượng OLE (Liên kết và Nhúng đối tượng) cho phép nhúng các tệp từ các ứng dụng khác nhau vào bảng tính Excel.
 
-2. **Tôi có thể sửa đổi nhiều đối tượng OLE cùng lúc bằng Aspose.Cells không?**
-   Có, bạn có thể lặp lại thông qua `OleObjects` bộ sưu tập để truy cập và sửa đổi từng đối tượng riêng lẻ.
+**Đối tượng OLE trong Excel là gì?**  
+Đối tượng OLE (Liên kết và Nhúng đối tượng) cho phép nhúng các tệp từ các ứng dụng khác nhau vào bảng tính Excel.
 
-3. **Có giới hạn số lượng đối tượng OLE mà tôi có thể xử lý trong tệp Excel khi sử dụng Aspose.Cells không?**
-   Mặc dù Aspose.Cells xử lý các tệp lớn một cách hiệu quả, hiệu suất có thể thay đổi tùy theo tài nguyên hệ thống.
+**Tôi có thể sửa đổi nhiều đối tượng OLE cùng lúc bằng Aspose.Cells không?**  
+Có, bạn có thể lặp lại thông qua `OleObjects` bộ sưu tập để truy cập và sửa đổi từng đối tượng riêng lẻ.
 
-4. **Tôi phải xử lý lỗi như thế nào khi truy cập các đối tượng OLE?**
-   Triển khai các khối try-catch để quản lý các ngoại lệ có thể xảy ra trong quá trình thao tác tệp.
+**Có giới hạn số lượng đối tượng OLE mà tôi có thể xử lý trong tệp Excel khi sử dụng Aspose.Cells không?**  
+Mặc dù Aspose.Cells xử lý các tệp lớn một cách hiệu quả, hiệu suất có thể thay đổi tùy theo tài nguyên hệ thống.
 
-5. **Tôi có thể sử dụng Aspose.Cells cho .NET trong môi trường không phải .NET không?**
-   Mặc dù chủ yếu được thiết kế cho .NET, Aspose cũng cung cấp các phiên bản thư viện cho các môi trường khác như Java và C++.
+**Tôi phải xử lý lỗi như thế nào khi truy cập các đối tượng OLE?**  
+Triển khai các khối try-catch để quản lý các ngoại lệ có thể xảy ra trong quá trình thao tác tệp.
+
+**Tôi có thể sử dụng Aspose.Cells cho .NET trong môi trường không phải .NET không?**  
+Mặc dù chủ yếu được thiết kế cho .NET, Aspose cũng cung cấp các phiên bản thư viện cho các môi trường khác như Java và C++.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/)

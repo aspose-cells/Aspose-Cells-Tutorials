@@ -158,16 +158,21 @@ Nesta seção, exploraremos como renderizar arquivos do Excel nos formatos PNG, 
 Agora você aprendeu a converter arquivos do Excel para os formatos PNG, TIFF e PDF usando o Aspose.Cells para Java. Essas habilidades aprimorarão significativamente suas capacidades de apresentação de dados. Para explorar mais funcionalidades do Aspose.Cells, consulte seu [documentação](https://reference.aspose.com/cells/java/) ou experimente uma avaliação gratuita.
 
 ## Seção de perguntas frequentes
-1. **Como lidar com arquivos grandes do Excel?**
-   - Considere dividir pastas de trabalho grandes em menores para maior eficiência no processamento.
-2. **Posso personalizar a resolução da imagem durante a renderização?**
-   - Sim, ajuste as configurações de DPI em `ImageOrPrintOptions`.
-3. **E se minha fonte padrão não estiver disponível em todos os sistemas?**
-   - Certifique-se de que a fonte padrão escolhida esteja instalada em todos os sistemas de destino.
-4. **Como posso solicitar uma licença temporária?**
-   - Visita [Página de licença temporária da Aspose](https://purchase.aspose.com/temporary-license/) para obter instruções.
-5. **Onde posso encontrar suporte se tiver problemas?**
-   - Use o [Fóruns Aspose](https://forum.aspose.com/c/cells/9) para buscar assistência da comunidade e dos especialistas da Aspose.
+
+**Como lidar com arquivos grandes do Excel?**  
+Considere dividir pastas de trabalho grandes em menores para maior eficiência no processamento.
+
+**Posso personalizar a resolução da imagem durante a renderização?**  
+Sim, ajuste as configurações de DPI em `ImageOrPrintOptions`.
+
+**E se minha fonte padrão não estiver disponível em todos os sistemas?**  
+Certifique-se de que a fonte padrão escolhida esteja instalada em todos os sistemas de destino.
+
+**Como posso solicitar uma licença temporária?**  
+Visita [Página de licença temporária da Aspose](https://purchase.aspose.com/temporary-license/) para obter instruções.
+
+**Onde posso encontrar suporte se tiver problemas?**  
+Use o [Fóruns Aspose](https://forum.aspose.com/c/cells/9) para buscar assistência da comunidade e dos especialistas da Aspose.
 
 ## Recursos
 - **Documentação:** [Documentação Java do Aspose.Cells](https://reference.aspose.com/cells/java/)

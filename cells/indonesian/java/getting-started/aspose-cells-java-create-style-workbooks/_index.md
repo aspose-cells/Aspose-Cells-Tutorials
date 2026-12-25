@@ -120,16 +120,21 @@ Anda kini telah menguasai dasar-dasar pembuatan dan penataan buku kerja Excel me
 - Jelajahi format file lain yang didukung oleh Aspose.Cells.
 Siap menghadapi tantangan berikutnya? Cobalah menerapkan solusi dalam proyek Anda hari ini!
 ## GYIK szekció
-1. **Bagaimana cara menginstal Aspose.Cells untuk Java?**
-   - Gunakan manajemen ketergantungan Maven atau Gradle seperti diuraikan di atas.
-2. **Bisakah saya menata sel secara terprogram dengan Aspose.Cells?**
-   - Ya, Anda dapat menerapkan berbagai gaya termasuk font, warna, dan batas untuk menyempurnakan tampilan buku kerja Anda.
-3. **Apakah mungkin untuk menyimpan file Excel dalam format selain PDF?**
-   - Tentu saja! Aspose.Cells mendukung berbagai format file seperti XLSX, CSV, HTML, dan banyak lagi.
-4. **Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells segítségével?**
-   - Pertimbangkan untuk menggunakan API streaming atau memproses data secara batch untuk manajemen memori yang efisien.
-5. **Apa saja kendala umum saat mendesain sel?**
-   - Pastikan objek gaya dikloning dengan benar sebelum menerapkannya ke beberapa sel untuk menghindari perubahan yang tidak diinginkan.
+
+**Bagaimana cara menginstal Aspose.Cells untuk Java?**  
+Gunakan manajemen ketergantungan Maven atau Gradle seperti diuraikan di atas.
+
+**Bisakah saya menata sel secara terprogram dengan Aspose.Cells?**  
+Ya, Anda dapat menerapkan berbagai gaya termasuk font, warna, dan batas untuk menyempurnakan tampilan buku kerja Anda.
+
+**Apakah mungkin untuk menyimpan file Excel dalam format selain PDF?**  
+Tentu saja! Aspose.Cells mendukung berbagai format file seperti XLSX, CSV, HTML, dan banyak lagi.
+
+**Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells segítségével?**  
+Pertimbangkan untuk menggunakan API streaming atau memproses data secara batch untuk manajemen memori yang efisien.
+
+**Apa saja kendala umum saat mendesain sel?**  
+Pastikan objek gaya dikloning dengan benar sebelum menerapkannya ke beberapa sel untuk menghindari perubahan yang tidak diinginkan.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/java/)

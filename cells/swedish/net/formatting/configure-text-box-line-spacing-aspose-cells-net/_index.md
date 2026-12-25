@@ -136,17 +136,18 @@ Genom att följa den här guiden har du lärt dig hur du effektivt hanterar Exce
 Nästa steg kan innefatta att integrera dessa tekniker i större databehandlingsarbetsflöden eller utforska andra Aspose-bibliotek för omfattande dokumenthanteringslösningar.
 
 ## FAQ-sektion
-1. **Hur installerar jag Aspose.Cells?**
-   - Använd NuGet Package Manager eller .NET CLI enligt installationsavsnittet.
-   
-2. **Kan jag använda en gratis testversion av Aspose.Cells?**
-   - Ja, du kan börja med en gratis provperiod för att utvärdera dess kapacitet.
 
-3. **Vilka typer av dokument kan jag manipulera med Aspose.Cells?**
-   - Främst Excel-filer (.xlsx), men det stöder flera format för konvertering och manipulation.
+**Hur installerar jag Aspose.Cells?**  
+Använd NuGet Package Manager eller .NET CLI enligt installationsavsnittet.
 
-4. **Finns det stöd för .NET Core eller .NET Framework?**
-   - Aspose.Cells är kompatibelt med både .NET Core- och .NET Framework-projekt.
+**Kan jag använda en gratis testversion av Aspose.Cells?**  
+Ja, du kan börja med en gratis provperiod för att utvärdera dess kapacitet.
 
-5. **Hur formaterar jag text i en form?**
-   - Åtkomst till `TextBody` egenskapen för formen för att ändra textegenskaper som radavstånd, som visas i den här handledningen.
+**Vilka typer av dokument kan jag manipulera med Aspose.Cells?**  
+Främst Excel-filer (.xlsx), men det stöder flera format för konvertering och manipulation.
+
+**Finns det stöd för .NET Core eller .NET Framework?**  
+Aspose.Cells är kompatibelt med både .NET Core- och .NET Framework-projekt.
+
+**Hur formaterar jag text i en form?**  
+Åtkomst till `TextBody` egenskapen för formen för att ändra textegenskaper som radavstånd, som visas i den här handledningen.

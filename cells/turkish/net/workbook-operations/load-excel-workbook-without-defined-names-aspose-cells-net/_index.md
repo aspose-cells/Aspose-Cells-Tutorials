@@ -145,16 +145,20 @@ Bu kılavuzu izleyerek, Aspose.Cells for .NET kullanarak önceden tanımlanmış
 
 ## SSS Bölümü
 
-1. **Aspose.Cells for .NET nedir?**
-   - Excel dosyalarını programlı olarak yönetmek için güçlü bir kütüphane.
-2. **Excel dosyası yüklenirken adlandırılmış aralıkları nasıl hariç tutabilirim?**
-   - Kullanmak `LoadFilter` ile `DefinedNames` false olarak ayarlandı.
-3. **Aspose.Cells'i ticari bir projede kullanabilir miyim?**
-   - Evet, ancak üretim amaçlı kullanım için geçerli bir lisansa ihtiyacınız var.
-4. **Tanımlı isimleri çalışma kitaplarından hariç tutmanın faydaları nelerdir?**
-   - Olası çatışmaları azaltır ve veri işleme görevlerini kolaylaştırır.
-5. **Büyük Excel dosyalarını yüklerken performansı nasıl optimize edebilirim?**
-   - Yüklenen verileri sınırlamak ve kaynakları verimli bir şekilde yönetmek için belirli yükleme seçeneklerini kullanın.
+**Aspose.Cells for .NET nedir?**  
+Excel dosyalarını programlı olarak yönetmek için güçlü bir kütüphane.
+
+**Excel dosyası yüklenirken adlandırılmış aralıkları nasıl hariç tutabilirim?**  
+Kullanmak `LoadFilter` ile `DefinedNames` false olarak ayarlandı.
+
+**Aspose.Cells'i ticari bir projede kullanabilir miyim?**  
+Evet, ancak üretim amaçlı kullanım için geçerli bir lisansa ihtiyacınız var.
+
+**Tanımlı isimleri çalışma kitaplarından hariç tutmanın faydaları nelerdir?**  
+Olası çatışmaları azaltır ve veri işleme görevlerini kolaylaştırır.
+
+**Büyük Excel dosyalarını yüklerken performansı nasıl optimize edebilirim?**  
+Yüklenen verileri sınırlamak ve kaynakları verimli bir şekilde yönetmek için belirli yükleme seçeneklerini kullanın.
 
 ## Kaynaklar
 

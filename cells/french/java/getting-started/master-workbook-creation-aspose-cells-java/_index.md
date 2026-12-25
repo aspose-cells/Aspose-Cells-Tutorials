@@ -184,20 +184,20 @@ Dans ce tutoriel, nous avons exploré la création d'un classeur avec Aspose.Cel
 
 ## Section FAQ
 
-1. **Quelles versions de Java sont compatibles avec Aspose.Cells ?**
-   - Aspose.Cells est compatible avec Java 8 et supérieur.
-   
-2. **Puis-je utiliser Aspose.Cells dans des projets commerciaux ?**
-   - Oui, mais vous devrez acheter une licence pour une utilisation commerciale.
+**Quelles versions de Java sont compatibles avec Aspose.Cells ?**  
+Aspose.Cells est compatible avec Java 8 et supérieur.
 
-3. **Comment gérer efficacement les fichiers Excel volumineux ?**
-   - Utilisez les fonctionnalités de streaming d'Aspose pour gérer de grands ensembles de données sans les charger entièrement en mémoire.
+**Puis-je utiliser Aspose.Cells dans des projets commerciaux ?**  
+Oui, mais vous devrez acheter une licence pour une utilisation commerciale.
 
-4. **Est-il possible d'appliquer une mise en forme conditionnelle à l'aide d'Aspose.Cells ?**
-   - Oui, Aspose.Cells prend en charge diverses options de style, notamment la mise en forme conditionnelle.
-   
-5. **Aspose.Cells peut-il générer des graphiques dans des fichiers Excel ?**
-   - Absolument ! Il offre un support complet pour la création et la personnalisation de graphiques.
+**Comment gérer efficacement les fichiers Excel volumineux ?**  
+Utilisez les fonctionnalités de streaming d'Aspose pour gérer de grands ensembles de données sans les charger entièrement en mémoire.
+
+**Est-il possible d'appliquer une mise en forme conditionnelle à l'aide d'Aspose.Cells ?**  
+Oui, Aspose.Cells prend en charge diverses options de style, notamment la mise en forme conditionnelle.
+
+**Aspose.Cells peut-il générer des graphiques dans des fichiers Excel ?**  
+Absolument ! Il offre un support complet pour la création et la personnalisation de graphiques.
 
 ## Ressources
 

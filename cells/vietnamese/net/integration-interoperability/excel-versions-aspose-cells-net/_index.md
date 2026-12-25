@@ -148,16 +148,21 @@ Bạn đã học cách lấy thông tin phiên bản hiệu quả từ các tệ
 Sẵn sàng thực hiện bước tiếp theo? Triển khai giải pháp này vào các dự án của bạn và khám phá [Tài liệu Aspose](https://reference.aspose.com/cells/net/).
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Cells hỗ trợ những định dạng nào để truy xuất phiên bản?**
-   - Cả định dạng XLS và XLSX.
-2. **Tôi có thể sử dụng tính năng này trong ứng dụng web không?**
-   - Có, có thể tích hợp vào các ứng dụng ASP.NET để quản lý tệp Excel trực tuyến.
-3. **Tôi có cần giấy phép để sử dụng sản xuất không?**
-   - Cần có giấy phép hợp lệ để có đầy đủ chức năng trong môi trường sản xuất.
-4. **Phải làm sao nếu thông tin phiên bản bị thiếu trong tệp Excel?**
-   - `BuiltInDocumentProperties.Version` có thể trả về giá trị null hoặc giá trị mặc định.
-5. **Tôi có thể xử lý các ngôn ngữ khác nhau trong chuỗi phiên bản như thế nào?**
-   - Sử dụng tính năng toàn cầu hóa của .NET để định dạng và diễn giải số phiên bản một cách phù hợp.
+
+**Aspose.Cells hỗ trợ những định dạng nào để truy xuất phiên bản?**  
+Cả định dạng XLS và XLSX.
+
+**Tôi có thể sử dụng tính năng này trong ứng dụng web không?**  
+Có, có thể tích hợp vào các ứng dụng ASP.NET để quản lý tệp Excel trực tuyến.
+
+**Tôi có cần giấy phép để sử dụng sản xuất không?**  
+Cần có giấy phép hợp lệ để có đầy đủ chức năng trong môi trường sản xuất.
+
+**Phải làm sao nếu thông tin phiên bản bị thiếu trong tệp Excel?**  
+`BuiltInDocumentProperties.Version` có thể trả về giá trị null hoặc giá trị mặc định.
+
+**Tôi có thể xử lý các ngôn ngữ khác nhau trong chuỗi phiên bản như thế nào?**  
+Sử dụng tính năng toàn cầu hóa của .NET để định dạng và diễn giải số phiên bản một cách phù hợp.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/)

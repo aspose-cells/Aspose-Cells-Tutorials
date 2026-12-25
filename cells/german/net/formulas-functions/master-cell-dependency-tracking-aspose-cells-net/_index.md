@@ -126,16 +126,21 @@ Sie haben gelernt, wie Sie mit Aspose.Cells .NET abhängige Zellen in Excel verf
 Erkunden Sie die Integration dieser Techniken in größere Anwendungen oder vertiefen Sie sich in die Funktionen von Aspose.Cells wie Diagrammbearbeitung oder erweiterte Formatierung.
 
 ## FAQ-Bereich
-1. **Was ist der Hauptzweck der Verfolgung von Zellabhängigkeiten?**
-   - Verstehen der Datenverbindungen, die sich auf Berechnungen in einer Excel-Arbeitsmappe auswirken.
-2. **Kann ich Abhängigkeiten für mehrere Zellen gleichzeitig verfolgen?**
-   - Ja, iterieren Sie über einen Bereich und wenden Sie Abhängigkeitsprüfungen auf jede Zelle an.
-3. **Was soll ich tun, wenn die Aspose.Cells-Bibliothek nicht erkannt wird?**
-   - Stellen Sie die korrekte Installation über NuGet und die richtigen Projektreferenzen sicher.
-4. **Fallen für die Verwendung von Aspose.Cells für .NET Kosten an?**
-   - Eine kostenlose Testversion ist verfügbar, für die langfristige Nutzung ist jedoch der Kauf einer Lizenz erforderlich.
-5. **Wie gehe ich mit Fehlern beim Verfolgen von Abhängigkeiten um?**
-   - Implementieren Sie Try-Catch-Blöcke, um Ausnahmen zu verwalten und eine reibungslose Ausführung sicherzustellen.
+
+**Was ist der Hauptzweck der Verfolgung von Zellabhängigkeiten?**  
+Verstehen der Datenverbindungen, die sich auf Berechnungen in einer Excel-Arbeitsmappe auswirken.
+
+**Kann ich Abhängigkeiten für mehrere Zellen gleichzeitig verfolgen?**  
+Ja, iterieren Sie über einen Bereich und wenden Sie Abhängigkeitsprüfungen auf jede Zelle an.
+
+**Was soll ich tun, wenn die Aspose.Cells-Bibliothek nicht erkannt wird?**  
+Stellen Sie die korrekte Installation über NuGet und die richtigen Projektreferenzen sicher.
+
+**Fallen für die Verwendung von Aspose.Cells für .NET Kosten an?**  
+Eine kostenlose Testversion ist verfügbar, für die langfristige Nutzung ist jedoch der Kauf einer Lizenz erforderlich.
+
+**Wie gehe ich mit Fehlern beim Verfolgen von Abhängigkeiten um?**  
+Implementieren Sie Try-Catch-Blöcke, um Ausnahmen zu verwalten und eine reibungslose Ausführung sicherzustellen.
 
 ## Ressourcen
 - [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/)

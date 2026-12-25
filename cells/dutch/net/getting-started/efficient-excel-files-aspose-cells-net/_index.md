@@ -142,20 +142,20 @@ Klaar om je Excel-bestandgeneratie naar een hoger niveau te tillen? Probeer het 
 
 ## FAQ-sectie
 
-1. **Kan ik Aspose.Cells gratis gebruiken?**  
-   U kunt een gratis proefversie uitproberen, maar voor alle functies hebt u een licentie nodig.
+**Kan ik Aspose.Cells gratis gebruiken?**  
+U kunt een gratis proefversie uitproberen, maar voor alle functies hebt u een licentie nodig.
 
-2. **Hoe ga ik efficiënt om met grote datasets?**  
-   Optimaliseer uw prestaties door het geheugengebruik te beheren en waar mogelijk parallelle verwerking te gebruiken.
+**Hoe ga ik efficiënt om met grote datasets?**  
+Optimaliseer uw prestaties door het geheugengebruik te beheren en waar mogelijk parallelle verwerking te gebruiken.
 
-3. **Is het compatibel met alle .NET-versies?**  
-   Ja, Aspose.Cells ondersteunt zowel .NET Framework als .NET Core.
+**Is het compatibel met alle .NET-versies?**  
+Ja, Aspose.Cells ondersteunt zowel .NET Framework als .NET Core.
 
-4. **Kan ik met Aspose.Cells grafieken in Excel-bestanden genereren?**  
-   Absoluut! Aspose.Cells biedt robuuste ondersteuning voor het toevoegen van verschillende grafiektypen.
+**Kan ik met Aspose.Cells grafieken in Excel-bestanden genereren?**  
+Absoluut! Aspose.Cells biedt robuuste ondersteuning voor het toevoegen van verschillende grafiektypen.
 
-5. **Wat als mijn bestandspaden onjuist zijn tijdens het opslaan?**  
-   Controleer de bron- en uitvoermappen in uw code om er zeker van te zijn dat ze correct zijn ingesteld.
+**Wat als mijn bestandspaden onjuist zijn tijdens het opslaan?**  
+Controleer de bron- en uitvoermappen in uw code om er zeker van te zijn dat ze correct zijn ingesteld.
 
 ## Bronnen
 - [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/)

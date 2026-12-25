@@ -125,16 +125,21 @@ Den här guiden utforskade hur man använder Aspose.Cells för .NET för att kon
 **Uppmaning till handling**Implementera dessa steg i din miljö idag!
 
 ## FAQ-sektion
-1. **Vad betyder "låst för visning"?**
-   - Det betyder att VBA-projektet inte kan visas utan ett lösenord.
-2. **Hur kan jag låsa upp ett VBA-projekt om det behövs?**
-   - Du måste ha rätt behörigheter och eventuellt lösenordet för att låsa upp den.
-3. **Kan Aspose.Cells hantera stora Excel-filer effektivt?**
-   - Ja, med rätt minneshanteringstekniker hanteras de bra.
-4. **Är den här funktionen tillgänglig i alla versioner av Aspose.Cells för .NET?**
-   - Ja, men se till att du använder en version som stöder VBA-projekt (kontrollera dokumentationen).
-5. **Vad ska jag göra om min fil genererar ett undantag?**
-   - Se till att din fil är korrekt formaterad och innehåller ett VBA-projekt.
+
+**Vad betyder "låst för visning"?**  
+Det betyder att VBA-projektet inte kan visas utan ett lösenord.
+
+**Hur kan jag låsa upp ett VBA-projekt om det behövs?**  
+Du måste ha rätt behörigheter och eventuellt lösenordet för att låsa upp den.
+
+**Kan Aspose.Cells hantera stora Excel-filer effektivt?**  
+Ja, med rätt minneshanteringstekniker hanteras de bra.
+
+**Är den här funktionen tillgänglig i alla versioner av Aspose.Cells för .NET?**  
+Ja, men se till att du använder en version som stöder VBA-projekt (kontrollera dokumentationen).
+
+**Vad ska jag göra om min fil genererar ett undantag?**  
+Se till att din fil är korrekt formaterad och innehåller ett VBA-projekt.
 
 ## Resurser
 För mer detaljerad information:

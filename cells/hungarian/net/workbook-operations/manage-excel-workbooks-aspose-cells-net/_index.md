@@ -130,16 +130,22 @@ Most már megtanultad, hogyan kezelheted az Excel-munkafüzeteket az Aspose.Cell
 - Próbáljon meg egyedi megoldásokat bevezetni, amelyek az üzleti igényeihez igazodnak.
 Készen állsz, hogy Excel-kezelési készségeidet a következő szintre emeld? Kezdj el kísérletezni az Aspose.Cells-szel még ma!
 ## GYIK szekció
-1. **Mire használják az Aspose.Cells for .NET-et?**
-   - Ez egy hatékony függvénytár Excel-fájlok programozott létrehozásához, módosításához és mentéséhez .NET-alkalmazásokban.
-2. **Ingyenesen használhatom az Aspose.Cells-t?**
-   - Kezdheted egy [ingyenes próba](https://releases.aspose.com/cells/net/), amely ideiglenes hozzáférést biztosít az összes funkcióhoz.
-3. **Hogyan menthetek el egy Excel fájlt SVG formátumban az Aspose.Cells használatával?**
-   - Használd a `Save` módszerrel `.svg` formátum, amely csak az aktív munkalapot adja meg a megjelenítéshez.
-4. **Milyen gyakori felhasználási esetei vannak az Aspose.Cells üzleti alkalmazásokban?**
-   - Automatizált adatszolgáltatás, táblázatok generálása dinamikus bemenetek alapján, és nagyméretű adatátalakítás.
-5. **Hol találok támogatást, ha problémákba ütközöm?**
-   - Nézd meg a [Aspose fórum](https://forum.aspose.com/c/cells/9) közösségi támogatásért, vagy közvetlenül az Aspose ügyfélszolgálatával való kapcsolatfelvételhez.
+
+**Mire használják az Aspose.Cells for .NET-et?**  
+Ez egy hatékony függvénytár Excel-fájlok programozott létrehozásához, módosításához és mentéséhez .NET-alkalmazásokban.
+
+**Ingyenesen használhatom az Aspose.Cells-t?**  
+Kezdheted egy [ingyenes próba](https://releases.aspose.com/cells/net/), amely ideiglenes hozzáférést biztosít az összes funkcióhoz.
+
+**Hogyan menthetek el egy Excel fájlt SVG formátumban az Aspose.Cells használatával?**  
+Használd a `Save` módszerrel `.svg` formátum, amely csak az aktív munkalapot adja meg a megjelenítéshez.
+
+**Milyen gyakori felhasználási esetei vannak az Aspose.Cells üzleti alkalmazásokban?**  
+Automatizált adatszolgáltatás, táblázatok generálása dinamikus bemenetek alapján, és nagyméretű adatátalakítás.
+
+**Hol találok támogatást, ha problémákba ütközöm?**  
+Nézd meg a [Aspose fórum](https://forum.aspose.com/c/cells/9) közösségi támogatásért, vagy közvetlenül az Aspose ügyfélszolgálatával való kapcsolatfelvételhez.
+
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)
 - **Könyvtár letöltése:** [Aspose kiadások](https://releases.aspose.com/cells/net/)

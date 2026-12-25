@@ -143,16 +143,21 @@ Poznaj dodatkowe funkcje pakietu Aspose.Cells, takie jak konwersja plików PDF c
 **Wezwanie do działania:** Wypróbuj nasze rozwiązanie już dziś i zobacz, jak może ono odmienić Twoje procesy przetwarzania danych!
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.Cells dla Java?**
-   - Jest to biblioteka przeznaczona do programowego tworzenia, modyfikowania i renderowania arkuszy kalkulacyjnych programu Excel.
-2. **Czy mogę eksportować wiele arkuszy jednocześnie?**
-   - Tak, przejdź przez pętlę `getWorksheets()` kolekcja umożliwiająca renderowanie każdego arkusza osobno.
-3. **Czy można dynamicznie zmieniać wymiary obrazu?**
-   - Oczywiście! Dostosuj `setDesiredSize(width, height)` w oparciu o Twoje wymagania.
-4. **Jak wydajnie obsługiwać duże pliki Excela?**
-   - Wykorzystaj metody Aspose.Cells oszczędzające pamięć i skutecznie zarządzaj zbieraniem śmieci w Javie.
-5. **Gdzie mogę znaleźć więcej materiałów na temat Aspose.Cells dla Java?**
-   - Odwiedź [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/java/) i przejrzyj ich fora, aby uzyskać wsparcie społeczności.
+
+**Czym jest Aspose.Cells dla Java?**  
+Jest to biblioteka przeznaczona do programowego tworzenia, modyfikowania i renderowania arkuszy kalkulacyjnych programu Excel.
+
+**Czy mogę eksportować wiele arkuszy jednocześnie?**  
+Tak, przejdź przez pętlę `getWorksheets()` kolekcja umożliwiająca renderowanie każdego arkusza osobno.
+
+**Czy można dynamicznie zmieniać wymiary obrazu?**  
+Oczywiście! Dostosuj `setDesiredSize(width, height)` w oparciu o Twoje wymagania.
+
+**Jak wydajnie obsługiwać duże pliki Excela?**  
+Wykorzystaj metody Aspose.Cells oszczędzające pamięć i skutecznie zarządzaj zbieraniem śmieci w Javie.
+
+**Gdzie mogę znaleźć więcej materiałów na temat Aspose.Cells dla Java?**  
+Odwiedź [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/java/) i przejrzyj ich fora, aby uzyskać wsparcie społeczności.
 
 ## Zasoby
 - **Dokumentacja:** [Aspose.Cells dla Java Reference](https://reference.aspose.com/cells/java/)

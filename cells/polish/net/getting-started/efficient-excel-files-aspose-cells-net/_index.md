@@ -142,20 +142,20 @@ Gotowy, aby przenieść generowanie plików Excel na wyższy poziom? Wypróbuj j
 
 ## Sekcja FAQ
 
-1. **Czy mogę używać Aspose.Cells za darmo?**  
-   Możesz skorzystać z bezpłatnej wersji próbnej, ale pełny dostęp do funkcji wymaga licencji.
+**Czy mogę używać Aspose.Cells za darmo?**  
+Możesz skorzystać z bezpłatnej wersji próbnej, ale pełny dostęp do funkcji wymaga licencji.
 
-2. **Jak efektywnie obsługiwać duże zbiory danych?**  
-   Zoptymalizuj wykorzystanie pamięci, zarządzając nią i wykorzystując przetwarzanie równoległe, gdzie to możliwe.
+**Jak efektywnie obsługiwać duże zbiory danych?**  
+Zoptymalizuj wykorzystanie pamięci, zarządzając nią i wykorzystując przetwarzanie równoległe, gdzie to możliwe.
 
-3. **Czy jest kompatybilny ze wszystkimi wersjami .NET?**  
-   Tak, Aspose.Cells obsługuje zarówno .NET Framework, jak i .NET Core.
+**Czy jest kompatybilny ze wszystkimi wersjami .NET?**  
+Tak, Aspose.Cells obsługuje zarówno .NET Framework, jak i .NET Core.
 
-4. **Czy mogę generować wykresy w plikach Excela za pomocą Aspose.Cells?**  
-   Oczywiście! Aspose.Cells zapewnia solidne wsparcie dla dodawania różnych typów wykresów.
+**Czy mogę generować wykresy w plikach Excela za pomocą Aspose.Cells?**  
+Oczywiście! Aspose.Cells zapewnia solidne wsparcie dla dodawania różnych typów wykresów.
 
-5. **Co się stanie, jeśli ścieżki do plików zostaną podane niepoprawnie podczas zapisywania?**  
-   Sprawdź dokładnie katalogi źródłowe i wyjściowe w kodzie, aby mieć pewność, że są ustawione poprawnie.
+**Co się stanie, jeśli ścieżki do plików zostaną podane niepoprawnie podczas zapisywania?**  
+Sprawdź dokładnie katalogi źródłowe i wyjściowe w kodzie, aby mieć pewność, że są ustawione poprawnie.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/)

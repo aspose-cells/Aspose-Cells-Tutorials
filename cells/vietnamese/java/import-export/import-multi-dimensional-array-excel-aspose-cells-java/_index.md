@@ -127,20 +127,20 @@ Bây giờ bạn đã thành thạo việc nhập dữ liệu từ một mảng 
 
 ## Phần Câu hỏi thường gặp (H2)
 
-1. **H: Tôi phải xử lý các giá trị null trong mảng của mình như thế nào khi nhập?**
-   - A: Aspose.Cells sẽ để lại các ô trống nếu giá trị tương ứng là `null`.
+**Tôi phải xử lý các giá trị null trong mảng của mình như thế nào khi nhập?**  
+Aspose.Cells sẽ để lại các ô trống nếu giá trị tương ứng là `null`.
 
-2. **H: Tôi có thể nhập mảng vào các trang tính cụ thể khác ngoài "Sheet1" không?**
-   - A: Có, tạo hoặc truy cập bất kỳ trang tính nào bằng cách sử dụng `workbook.getWorksheets().add("SheetName")`.
+**Tôi có thể nhập mảng vào các trang tính cụ thể khác ngoài "Sheet1" không?**  
+Có, tạo hoặc truy cập bất kỳ trang tính nào bằng cách sử dụng `workbook.getWorksheets().add("SheetName")`.
 
-3. **H: Một số vấn đề thường gặp khi nhập tập dữ liệu lớn là gì?**
-   - A: Tiêu thụ bộ nhớ là một vấn đề thường gặp; hãy đảm bảo phân bổ đủ bộ nhớ cho JVM của bạn.
+**Một số vấn đề thường gặp khi nhập tập dữ liệu lớn là gì?**  
+Tiêu thụ bộ nhớ là một vấn đề thường gặp; hãy đảm bảo phân bổ đủ bộ nhớ cho JVM của bạn.
 
-4. **H: Có hỗ trợ cho các kiểu dữ liệu không phải chuỗi trong mảng không?**
-   - A: Có, Aspose.Cells hỗ trợ nhiều kiểu dữ liệu khác nhau như số nguyên và ngày tháng.
+**Có hỗ trợ cho các kiểu dữ liệu không phải chuỗi trong mảng không?**  
+Có, Aspose.Cells hỗ trợ nhiều kiểu dữ liệu khác nhau như số nguyên và ngày tháng.
 
-5. **H: Làm thế nào để định dạng ô sau khi nhập một mảng?**
-   - A: Sử dụng `Style` đối tượng áp dụng định dạng sau khi nhập bằng cách sử dụng `cells.get(rowIndex, colIndex).setStyle(style)`.
+**Làm thế nào để định dạng ô sau khi nhập một mảng?**  
+Sử dụng `Style` đối tượng áp dụng định dạng sau khi nhập bằng cách sử dụng `cells.get(rowIndex, colIndex).setStyle(style)`.
 
 ## Tài nguyên
 - [Tài liệu Java Aspose.Cells](https://reference.aspose.com/cells/java/)

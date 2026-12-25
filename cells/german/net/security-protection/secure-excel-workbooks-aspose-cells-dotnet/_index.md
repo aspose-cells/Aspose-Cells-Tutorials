@@ -126,16 +126,22 @@ So erweitern Sie Ihr Fachwissen:
 - Experimentieren Sie mit anderen von Aspose.Cells unterstützten Programmiersprachen.
 - Treten Sie der Community bei auf [Aspose-Foren](https://forum.aspose.com/c/cells/9) um Erkenntnisse auszutauschen und Unterstützung zu erhalten.
 ## FAQ-Bereich
-1. **Wie gehe ich mit Arbeitsmappenschutzfehlern um?**
-   - Stellen Sie sicher, dass das Kennwort korrekt ist und mit dem während des Schutzes verwendeten Kennwort übereinstimmt.
-2. **Kann Aspose.Cells nicht freigegebene Arbeitsmappen schützen?**
-   - Ja, verwenden `Protect` Methode für einzelne Blätter oder ganze Arbeitsmappen.
-3. **Welche Leistungsprobleme treten bei großen Excel-Dateien häufig auf?**
-   - Große Dateien können die Verarbeitung verlangsamen. Erwägen Sie, die Daten auf mehrere Blätter oder Dateien aufzuteilen.
-4. **Wie lege ich benutzerdefinierte Eigenschaften in einer Arbeitsmappe fest?**
-   - Verwenden Sie die `Workbook.Properties` Sammlung, um Metadaten hinzuzufügen oder zu ändern.
-5. **Ist Aspose.Cells mit allen Versionen von .NET kompatibel?**
-   - Ja, es unterstützt verschiedene .NET-Frameworks. Überprüfen Sie die Kompatibilität auf der [Aspose-Website](https://reference.aspose.com/cells/net/).
+
+**Wie gehe ich mit Arbeitsmappenschutzfehlern um?**  
+Stellen Sie sicher, dass das Kennwort korrekt ist und mit dem während des Schutzes verwendeten Kennwort übereinstimmt.
+
+**Kann Aspose.Cells nicht freigegebene Arbeitsmappen schützen?**  
+Ja, verwenden `Protect` Methode für einzelne Blätter oder ganze Arbeitsmappen.
+
+**Welche Leistungsprobleme treten bei großen Excel-Dateien häufig auf?**  
+Große Dateien können die Verarbeitung verlangsamen. Erwägen Sie, die Daten auf mehrere Blätter oder Dateien aufzuteilen.
+
+**Wie lege ich benutzerdefinierte Eigenschaften in einer Arbeitsmappe fest?**  
+Verwenden Sie die `Workbook.Properties` Sammlung, um Metadaten hinzuzufügen oder zu ändern.
+
+**Ist Aspose.Cells mit allen Versionen von .NET kompatibel?**  
+Ja, es unterstützt verschiedene .NET-Frameworks. Überprüfen Sie die Kompatibilität auf der [Aspose-Website](https://reference.aspose.com/cells/net/).
+
 ## Ressourcen
 - **Dokumentation:** Entdecken Sie detaillierte Anleitungen und API-Referenzen unter [Aspose-Dokumentation](https://reference.aspose.com/cells/net/).
 - **Herunterladen:** Greifen Sie auf die neuesten Versionen von Aspose.Cells für .NET zu [Hier](https://releases.aspose.com/cells/net/).

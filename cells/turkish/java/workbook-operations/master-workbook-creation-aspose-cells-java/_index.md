@@ -138,16 +138,21 @@ Büyük veri kümeleriyle çalışırken aşağıdakileri göz önünde bulundur
 Artık Aspose.Cells for Java ile Excel çalışma kitapları oluşturma ve biçimlendirme konusunda ustalaştınız. Bu adımları izleyerek Excel dosya yönetimi görevlerinizi verimli bir şekilde otomatikleştirebilir ve geliştirebilirsiniz. Aspose.Cells'in sunduklarını daha fazla keşfetmek için belgelere göz atın veya grafik oluşturma ve pivot tablolar gibi bazı gelişmiş özellikleri deneyin.
 
 ## SSS Bölümü
-1. **Alt simge yerine üst simge metni nasıl ayarlarım?**
-   - Kullanmak `font.setSuperscript(true);` yerine `setSubscript()`.
-2. **Aspose.Cells büyük Excel dosyalarını verimli bir şekilde yönetebilir mi?**
-   - Evet, minimum bellek alanıyla büyük veri kümelerini işlemek için optimize edilmiştir.
-3. **Aspose.Cells Java'yı kullanarak koşullu biçimlendirmeyi uygulamanın bir yolu var mı?**
-   - Evet, Aspose.Cells koşullu biçimlendirmeyi destekler ve hücreleri değerlerine göre dinamik olarak biçimlendirmenize olanak tanır.
-4. **Çalışma kitabını farklı formatlarda nasıl kaydedebilirim?**
-   - Kullanmak `workbook.save("path/to/file", SaveFormat.XLSX);` Neresi `SaveFormat` İstenilen formatı belirtir.
-5. **Aspose.Cells, Spring veya Hibernate gibi Java çerçeveleriyle entegre olabilir mi?**
-   - Kesinlikle, herhangi bir Java tabanlı uygulama ortamına sorunsuz bir şekilde entegre olur.
+
+**Alt simge yerine üst simge metni nasıl ayarlarım?**  
+Kullanmak `font.setSuperscript(true);` yerine `setSubscript()`.
+
+**Aspose.Cells büyük Excel dosyalarını verimli bir şekilde yönetebilir mi?**  
+Evet, minimum bellek alanıyla büyük veri kümelerini işlemek için optimize edilmiştir.
+
+**Aspose.Cells Java'yı kullanarak koşullu biçimlendirmeyi uygulamanın bir yolu var mı?**  
+Evet, Aspose.Cells koşullu biçimlendirmeyi destekler ve hücreleri değerlerine göre dinamik olarak biçimlendirmenize olanak tanır.
+
+**Çalışma kitabını farklı formatlarda nasıl kaydedebilirim?**  
+Kullanmak `workbook.save("path/to/file", SaveFormat.XLSX);` Neresi `SaveFormat` İstenilen formatı belirtir.
+
+**Aspose.Cells, Spring veya Hibernate gibi Java çerçeveleriyle entegre olabilir mi?**  
+Kesinlikle, herhangi bir Java tabanlı uygulama ortamına sorunsuz bir şekilde entegre olur.
 
 ## Kaynaklar
 - **Belgeleme**: [Java için Aspose.Cells Referansı](https://reference.aspose.com/cells/java/)

@@ -137,20 +137,20 @@ Próbáld ki még ma ezt a kinyerési funkciót, és emeld adatkezelési készs�
 
 ## GYIK szekció (H2)
 
-1. **Ki tudok kinyerni .mol kiterjesztésű fájlokat az Aspose.Cells segítségével?**
-   - Igen, különféle fájltípusokat kinyerhet OLE-objektumként beágyazva az Excel-munkafüzetekbe.
+**Ki tudok kinyerni .mol kiterjesztésű fájlokat az Aspose.Cells segítségével?**  
+Igen, különféle fájltípusokat kinyerhet OLE-objektumként beágyazva az Excel-munkafüzetekbe.
 
-2. **Mi van, ha a munkafüzetem több beágyazott objektumokat tartalmazó lapot tartalmaz?**
-   - A kód végigmegy minden egyes munkalapon, és feldolgozza az összes beágyazott OLE objektumot.
+**Mi van, ha a munkafüzetem több beágyazott objektumokat tartalmazó lapot tartalmaz?**  
+A kód végigmegy minden egyes munkalapon, és feldolgozza az összes beágyazott OLE objektumot.
 
-3. **Hogyan kezeljem hatékonyan a nagy fájlokat?**
-   - Dolgozd fel az adatokat darabokban, vagy optimalizáld a környezetedet a jobb memóriakezelés érdekében.
+**Hogyan kezeljem hatékonyan a nagy fájlokat?**  
+Dolgozd fel az adatokat darabokban, vagy optimalizáld a környezetedet a jobb memóriakezelés érdekében.
 
-4. **Ingyenesen használható az Aspose.Cells?**
-   - Ingyenes próbaverzió érhető el, de a próbaidőszakon túli további használathoz licencvásárlásra lehet szükség.
+**Ingyenesen használható az Aspose.Cells?**  
+Ingyenes próbaverzió érhető el, de a próbaidőszakon túli további használathoz licencvásárlásra lehet szükség.
 
-5. **Integrálható ez a módszer más programozási nyelvekkel?**
-   - Igen, hasonló funkciók érhetők el az Aspose.Cells használatával .NET vagy C++ környezetben.
+**Integrálható ez a módszer más programozási nyelvekkel?**  
+Igen, hasonló funkciók érhetők el az Aspose.Cells használatával .NET vagy C++ környezetben.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells Java dokumentáció](https://reference.aspose.com/cells/java/)

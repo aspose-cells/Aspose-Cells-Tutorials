@@ -143,16 +143,21 @@ Bu kılavuzu takip ederek, Excel çalışma kitaplarında veri ve formülleri bu
 Bu teknikleri bugün uygulamaya çalışın ve otomatik Excel işlemlerinin gücünü ilk elden deneyimleyin!
 
 ## SSS Bölümü
-1. **Aspose.Cells for .NET nedir?**
-   - .NET ortamında Excel dosyalarıyla programlı olarak çalışmanıza olanak tanıyan güçlü bir kütüphane.
-2. **Aspose.Cells for .NET'i nasıl kurarım?**
-   - Yukarıda açıklandığı gibi .NET CLI veya NuGet Paket Yöneticisini kullanın.
-3. **Aspose.Cells kullanarak formüller bulabilir miyim?**
-   - Evet, Excel dosyalarınızdaki belirli formülleri bulmak için arama seçeneklerini yapılandırabilirsiniz.
-4. **Büyük veri kümelerinde karşılaşılan yaygın performans sorunları nelerdir?**
-   - Geniş aralıklarda arama yapmak ve yetersiz bellek yönetimi, işlem sürelerini yavaşlatabilir.
-5. **Aspose.Cells için lisans nasıl satın alabilirim?**
-   - Ziyaret edin [Aspose Satın Alma](https://purchase.aspose.com/buy) Lisanslama seçenekleri hakkında daha fazla bilgi edinmek için sayfaya gidin.
+
+**Aspose.Cells for .NET nedir?**  
+.NET ortamında Excel dosyalarıyla programlı olarak çalışmanıza olanak tanıyan güçlü bir kütüphane.
+
+**Aspose.Cells for .NET'i nasıl kurarım?**  
+Yukarıda açıklandığı gibi .NET CLI veya NuGet Paket Yöneticisini kullanın.
+
+**Aspose.Cells kullanarak formüller bulabilir miyim?**  
+Evet, Excel dosyalarınızdaki belirli formülleri bulmak için arama seçeneklerini yapılandırabilirsiniz.
+
+**Büyük veri kümelerinde karşılaşılan yaygın performans sorunları nelerdir?**  
+Geniş aralıklarda arama yapmak ve yetersiz bellek yönetimi, işlem sürelerini yavaşlatabilir.
+
+**Aspose.Cells için lisans nasıl satın alabilirim?**  
+Ziyaret edin [Aspose Satın Alma](https://purchase.aspose.com/buy) Lisanslama seçenekleri hakkında daha fazla bilgi edinmek için sayfaya gidin.
 
 ## Kaynaklar
 - **Belgeler:** Ayrıntılı kılavuzları keşfedin [Aspose Belgeleri](https://reference.aspose.com/cells/net/).

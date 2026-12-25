@@ -111,16 +111,21 @@ Dans ce tutoriel, vous avez appris à charger et modifier des modules VBA dans d
 Essayez d’implémenter cette solution dans un scénario réel ou expérimentez en ajoutant une logique supplémentaire pour manipuler les modules VBA en fonction des exigences commerciales spécifiques.
 
 ## Section FAQ
-1. **Puis-je utiliser Aspose.Cells pour .NET sans acheter de licence ?**
-   - Oui, vous pouvez commencer par un essai gratuit pour tester toutes les fonctionnalités de la bibliothèque.
-2. **Comment gérer les erreurs lors du chargement de fichiers Excel ?**
-   - Enveloppez votre code dans des blocs try-catch et gérez les exceptions de manière appropriée, telles que `FileLoadException`.
-3. **Est-il possible de modifier uniquement des types spécifiques de modules VBA ?**
-   - Oui, vous pouvez ajouter des vérifications conditionnelles aux modules cibles en fonction de leurs noms ou d’autres propriétés.
-4. **Que se passe-t-il si la chaîne spécifiée n'est pas trouvée dans le code du module ?**
-   - Le code reste inchangé car aucun remplacement n'est exécuté sans correspondance.
-5. **Puis-je modifier les références de projet VBA à l’aide d’Aspose.Cells ?**
-   - Bien que la manipulation directe des références ne soit pas prise en charge, vous pouvez ajuster par programmation les codes des modules pour modifier le comportement indirectement.
+
+**Puis-je utiliser Aspose.Cells pour .NET sans acheter de licence ?**  
+Oui, vous pouvez commencer par un essai gratuit pour tester toutes les fonctionnalités de la bibliothèque.
+
+**Comment gérer les erreurs lors du chargement de fichiers Excel ?**  
+Enveloppez votre code dans des blocs try-catch et gérez les exceptions de manière appropriée, telles que `FileLoadException`.
+
+**Est-il possible de modifier uniquement des types spécifiques de modules VBA ?**  
+Oui, vous pouvez ajouter des vérifications conditionnelles aux modules cibles en fonction de leurs noms ou d’autres propriétés.
+
+**Que se passe-t-il si la chaîne spécifiée n'est pas trouvée dans le code du module ?**  
+Le code reste inchangé car aucun remplacement n'est exécuté sans correspondance.
+
+**Puis-je modifier les références de projet VBA à l’aide d’Aspose.Cells ?**  
+Bien que la manipulation directe des références ne soit pas prise en charge, vous pouvez ajuster par programmation les codes des modules pour modifier le comportement indirectement.
 
 ## Ressources
 - [Documentation d'Aspose.Cells pour .NET](https://reference.aspose.com/cells/net/)

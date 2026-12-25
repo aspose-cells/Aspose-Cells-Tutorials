@@ -126,20 +126,20 @@ Ontdek andere functionaliteiten die Aspose.Cells biedt, zoals werkmapmanipulatie
 
 ## FAQ-sectie
 
-1. **Wat is een VBA-certificaat?**
-   - Een digitale handtekening die wordt gebruikt om de integriteit van VBA-projecten in Excel-bestanden te verifiëren en te beschermen.
+**Wat is een VBA-certificaat?**  
+Een digitale handtekening die wordt gebruikt om de integriteit van VBA-projecten in Excel-bestanden te verifiëren en te beschermen.
 
-2. **Hoe los ik problemen op als `CertRawData` geeft null terug?**
-   - Zorg ervoor dat uw werkmap een actief VBA-project met een geldig digitaal certificaat bevat.
+**Hoe los ik problemen op als `CertRawData` geeft null terug?**  
+Zorg ervoor dat uw werkmap een actief VBA-project met een geldig digitaal certificaat bevat.
 
-3. **Kan Aspose.Cells grote Excel-bestanden efficiënt beheren?**
-   - Ja, het is geoptimaliseerd voor hoge prestaties en kan grote datasets effectief verwerken.
+**Kan Aspose.Cells grote Excel-bestanden efficiënt beheren?**  
+Ja, het is geoptimaliseerd voor hoge prestaties en kan grote datasets effectief verwerken.
 
-4. **Wat zijn de licentieopties voor Aspose.Cells?**
-   - Opties zijn onder andere gratis proefversies, tijdelijke licenties of de aanschaf van permanente toegang.
+**Wat zijn de licentieopties voor Aspose.Cells?**  
+Opties zijn onder andere gratis proefversies, tijdelijke licenties of de aanschaf van permanente toegang.
 
-5. **Waar kan ik aanvullende informatie vinden?**
-   - Bezoek [Officiële documentatie van Aspose](https://reference.aspose.com/cells/net/) en ondersteuningsforums voor uitgebreide handleidingen en communityhulp.
+**Waar kan ik aanvullende informatie vinden?**  
+Bezoek [Officiële documentatie van Aspose](https://reference.aspose.com/cells/net/) en ondersteuningsforums voor uitgebreide handleidingen en communityhulp.
 
 ## Bronnen
 - **Documentatie**: [Aspose.Cells .NET-referentie](https://reference.aspose.com/cells/net/)

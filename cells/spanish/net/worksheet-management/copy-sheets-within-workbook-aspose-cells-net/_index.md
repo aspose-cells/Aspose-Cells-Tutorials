@@ -104,16 +104,22 @@ Optimizar el rendimiento de su aplicación al utilizar Aspose.Cells es crucial:
 En este tutorial, aprendiste a usar Aspose.Cells para .NET para copiar hojas dentro de un libro con C#. Esta potente función puede mejorar significativamente tus tareas de automatización de Excel. Para explorar más a fondo las capacidades de Aspose.Cells, considera explorar funciones más avanzadas o integrarlo con otros sistemas de tu infraestructura tecnológica.
 **Próximos pasos**¡Pruebe implementar esta solución en sus proyectos y observe de primera mano las mejoras de eficiencia!
 ## Sección de preguntas frecuentes
-1. **¿Puedo copiar varias hojas a la vez?**
-   - Sí, itere sobre una lista de nombres de hojas y use `AddCopy` para cada uno.
-2. **¿Aspose.Cells solo es compatible con .NET Core?**
-   - No, es compatible con aplicaciones .NET Framework y .NET Core.
-3. **¿Cómo puedo gestionar libros de trabajo grandes de manera eficiente?**
-   - Considere procesar hojas en lotes para administrar mejor el uso de la memoria.
-4. **¿Qué pasa si la hoja original tiene fórmulas que hacen referencia a otras hojas?**
-   - Asegúrese de que las referencias se actualicen correctamente al copiar hojas.
-5. **¿Dónde puedo encontrar más ejemplos del uso de Aspose.Cells?**
-   - Echa un vistazo a la información oficial [Documentación de Aspose.Cells](https://reference.aspose.com/cells/net/).
+
+**¿Puedo copiar varias hojas a la vez?**  
+Sí, itere sobre una lista de nombres de hojas y use `AddCopy` para cada uno.
+
+**¿Aspose.Cells solo es compatible con .NET Core?**  
+No, es compatible con aplicaciones .NET Framework y .NET Core.
+
+**¿Cómo puedo gestionar libros de trabajo grandes de manera eficiente?**  
+Considere procesar hojas en lotes para administrar mejor el uso de la memoria.
+
+**¿Qué pasa si la hoja original tiene fórmulas que hacen referencia a otras hojas?**  
+Asegúrese de que las referencias se actualicen correctamente al copiar hojas.
+
+**¿Dónde puedo encontrar más ejemplos del uso de Aspose.Cells?**  
+Echa un vistazo a la información oficial [Documentación de Aspose.Cells](https://reference.aspose.com/cells/net/).
+
 ## Recursos
 - **Documentación**:Explore guías y referencias de API en [Documentación de Aspose.Cells](https://reference.aspose.com/cells/net/).
 - **Descargar**: Obtenga la última versión de [Lanzamientos de Aspose](https://releases.aspose.com/cells/net/).

@@ -115,20 +115,21 @@ Java için Aspose.Cells'i kullanarak bir çalışma sayfasının yakınlaştırm
 Sonraki adımlar arasında daha karmaşık Excel manipülasyonlarını keşfetmek veya rapor oluşturma süreçlerini otomatikleştirmek yer alabilir.
 
 ## SSS Bölümü
-1. **Aspose.Cells ile ayarlayabileceğim maksimum yakınlaştırma seviyesi nedir?**
-   - Yakınlaştırma faktörü olarak 10 ile 400 arasında herhangi bir tam sayı değeri ayarlayabilirsiniz.
 
-2. **Birden fazla çalışma sayfasının yakınlaştırmasını aynı anda değiştirebilir miyim?**
-   - Evet, üzerinde yineleme yapın `WorksheetCollection` değişiklikleri tüm sayfalara uygulamak için.
+**Aspose.Cells ile ayarlayabileceğim maksimum yakınlaştırma seviyesi nedir?**  
+Yakınlaştırma faktörü olarak 10 ile 400 arasında herhangi bir tam sayı değeri ayarlayabilirsiniz.
 
-3. **Varsayılan yakınlaştırma seviyesine program aracılığıyla geri dönmek mümkün müdür?**
-   - Yakınlaştırma faktörünü 100'e geri ayarlamak varsayılan görünümü geri yükler.
+**Birden fazla çalışma sayfasının yakınlaştırmasını aynı anda değiştirebilir miyim?**  
+Evet, üzerinde yineleme yapın `WorksheetCollection` değişiklikleri tüm sayfalara uygulamak için.
 
-4. **Aspose.Cells büyük Excel dosyalarını performans açısından nasıl yönetiyor?**
-   - Performans için optimize edilmiştir, ancak mümkünse çok büyük çalışma kitaplarını daha küçük parçalara bölmeyi düşünün.
+**Varsayılan yakınlaştırma seviyesine program aracılığıyla geri dönmek mümkün müdür?**  
+Yakınlaştırma faktörünü 100'e geri ayarlamak varsayılan görünümü geri yükler.
 
-5. **Bu özelliği Aspose.Cells tarafından desteklenen diğer programlama dilleriyle kullanabilir miyim?**
-   - Evet, .NET ve Aspose.Cells tarafından desteklenen diğer platformlar için benzer işlevsellik mevcuttur.
+**Aspose.Cells büyük Excel dosyalarını performans açısından nasıl yönetiyor?**  
+Performans için optimize edilmiştir, ancak mümkünse çok büyük çalışma kitaplarını daha küçük parçalara bölmeyi düşünün.
+
+**Bu özelliği Aspose.Cells tarafından desteklenen diğer programlama dilleriyle kullanabilir miyim?**  
+Evet, .NET ve Aspose.Cells tarafından desteklenen diğer platformlar için benzer işlevsellik mevcuttur.
 
 ## Kaynaklar
 - **Belgeler:** [Aspose.Cells Java Belgeleri](https://reference.aspose.com/cells/java/)

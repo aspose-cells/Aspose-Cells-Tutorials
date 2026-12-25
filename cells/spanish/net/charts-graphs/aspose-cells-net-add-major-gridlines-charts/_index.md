@@ -134,16 +134,21 @@ Siguiendo esta guía, ha aprendido a mejorar sus gráficos de Excel con líneas 
 ¿Listo para ir un paso más allá? Experimenta con diferentes tipos de gráficos y personalizaciones, o integra estos gráficos en un flujo de trabajo más amplio.
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo instalo Aspose.Cells para .NET si estoy usando Visual Studio 2019?**
-   - Utilice el Administrador de paquetes NuGet para buscar e instalar `Aspose.Cells`.
-2. **¿Puedo utilizar Aspose.Cells sin comprar una licencia inmediatamente?**
-   - Sí, puedes comenzar con una prueba gratuita o solicitar una licencia temporal.
-3. **¿Qué otros tipos de gráficos son compatibles con Aspose.Cells para .NET?**
-   - Además de los gráficos de columnas, Aspose.Cells admite gráficos circulares, de líneas, de barras, de área y más.
-4. **¿Cómo puedo asegurarme de que mis gráficos se vean profesionales en archivos de Excel generados con Aspose.Cells?**
-   - Personalice colores, utilice líneas de cuadrícula y aproveche las opciones de formato de serie para lograr una apariencia elegante.
-5. **¿Existen limitaciones en el uso de Aspose.Cells para .NET en términos de tamaño o complejidad de los datos?**
-   - Si bien Aspose.Cells maneja grandes conjuntos de datos de manera eficiente, siempre monitoree el rendimiento cuando trabaje con gráficos muy complejos.
+
+**¿Cómo instalo Aspose.Cells para .NET si estoy usando Visual Studio 2019?**  
+Utilice el Administrador de paquetes NuGet para buscar e instalar `Aspose.Cells`.
+
+**¿Puedo utilizar Aspose.Cells sin comprar una licencia inmediatamente?**  
+Sí, puedes comenzar con una prueba gratuita o solicitar una licencia temporal.
+
+**¿Qué otros tipos de gráficos son compatibles con Aspose.Cells para .NET?**  
+Además de los gráficos de columnas, Aspose.Cells admite gráficos circulares, de líneas, de barras, de área y más.
+
+**¿Cómo puedo asegurarme de que mis gráficos se vean profesionales en archivos de Excel generados con Aspose.Cells?**  
+Personalice colores, utilice líneas de cuadrícula y aproveche las opciones de formato de serie para lograr una apariencia elegante.
+
+**¿Existen limitaciones en el uso de Aspose.Cells para .NET en términos de tamaño o complejidad de los datos?**  
+Si bien Aspose.Cells maneja grandes conjuntos de datos de manera eficiente, siempre monitoree el rendimiento cuando trabaje con gráficos muy complejos.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/cells/net/)

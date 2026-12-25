@@ -178,16 +178,21 @@ Questo tutorial ha fornito una guida passo passo alla creazione e alla gestione 
 **Prossimi passi:** Sperimenta diversi stili di grafici e integra Aspose.Cells in progetti più ampi per sfruttarne appieno il potenziale.
 
 ## Sezione FAQ
-1. **Quali altri tipi di grafici supporta Aspose.Cells?**
-   - Aspose.Cells supporta vari tipi di grafici, tra cui grafici a barre, a linee, a torta, a dispersione e altri ancora.
-2. **Posso modificare grafici esistenti in un file Excel utilizzando Aspose.Cells?**
-   - Sì, puoi accedere e modificare qualsiasi grafico esistente caricando la cartella di lavoro e accedendo al `Charts` collezione.
-3. **È possibile automatizzare gli aggiornamenti dei grafici con dati dinamici?**
-   - Assolutamente! È possibile aggiornare programmaticamente le fonti dati per i grafici in modo che riflettano le modifiche in tempo reale.
-4. **Come posso gestire grandi set di dati senza compromettere le prestazioni?**
-   - Ottimizzare limitando le righe/colonne visibili e utilizzando pratiche efficienti di gestione della memoria.
-5. **Aspose.Cells può essere utilizzato sia per le applicazioni .NET Framework che .NET Core?**
-   - Sì, è compatibile con entrambe le piattaforme, garantendo flessibilità in diversi ambienti.
+
+**Quali altri tipi di grafici supporta Aspose.Cells?**  
+Aspose.Cells supporta vari tipi di grafici, tra cui grafici a barre, a linee, a torta, a dispersione e altri ancora.
+
+**Posso modificare grafici esistenti in un file Excel utilizzando Aspose.Cells?**  
+Sì, puoi accedere e modificare qualsiasi grafico esistente caricando la cartella di lavoro e accedendo al `Charts` collezione.
+
+**È possibile automatizzare gli aggiornamenti dei grafici con dati dinamici?**  
+Assolutamente! È possibile aggiornare programmaticamente le fonti dati per i grafici in modo che riflettano le modifiche in tempo reale.
+
+**Come posso gestire grandi set di dati senza compromettere le prestazioni?**  
+Ottimizzare limitando le righe/colonne visibili e utilizzando pratiche efficienti di gestione della memoria.
+
+**Aspose.Cells può essere utilizzato sia per le applicazioni .NET Framework che .NET Core?**  
+Sì, è compatibile con entrambe le piattaforme, garantendo flessibilità in diversi ambienti.
 
 ## Risorse
 - **Documentazione:** Scopri di più su [Documentazione ufficiale di Aspose](https://docs.aspose.com/cells/net/).

@@ -126,16 +126,22 @@ Saat menangani kumpulan data besar, pertimbangkan kiat-kiat berikut:
 Anda kini telah menguasai pengeksporan lembar Excel sebagai gambar menggunakan Aspose.Cells untuk Java. Keterampilan ini memungkinkan Anda mengubah lembar kerja yang rumit menjadi gambar yang menarik secara visual, cocok untuk presentasi atau laporan. Terus jelajahi fitur-fitur Aspose.Cells lainnya dan pertimbangkan untuk mengintegrasikannya dengan sistem lain untuk meningkatkan kemampuan pengelolaan data.
 Siap menerapkan solusi ini dalam proyek Anda? Cobalah potongan kode yang disediakan dan pelajari dokumentasi lebih lanjut di [Halaman Dokumentasi Aspose](https://reference.aspose.com/cells/java/).
 ## GYIK szekció
-1. **Bagaimana cara mengubah format gambar dari JPEG ke PNG?**
-   - Memodifikasi `setImageType(ImageType.PNG);` dalam konfigurasi opsi gambar.
-2. **Bisakah saya mengekspor beberapa lembar kerja menjadi gambar terpisah?**
-   - Ya, ulangi setiap lembar kerja menggunakan `getWorksheets().toArray()` dan menyajikannya satu per satu.
-3. **Bagaimana jika gambar yang saya ekspor kualitasnya rendah?**
-   - Tingkatkan pengaturan resolusi untuk kejelasan yang lebih baik.
-4. **Hogyan kezelhetek nagyméretű Excel fájlokat hatékonyan az Aspose.Cells segítségével?**
-   - Pertimbangkan untuk memuat lembar satu per satu atau memanfaatkan fitur streaming untuk mengelola penggunaan memori.
-5. **Bisakah proses ini diotomatisasi dalam skrip batch?**
-   - Ya, bungkus kode Java Anda dalam skrip shell atau batch untuk tujuan otomatisasi.
+
+**Bagaimana cara mengubah format gambar dari JPEG ke PNG?**  
+Memodifikasi `setImageType(ImageType.PNG);` dalam konfigurasi opsi gambar.
+
+**Bisakah saya mengekspor beberapa lembar kerja menjadi gambar terpisah?**  
+Ya, ulangi setiap lembar kerja menggunakan `getWorksheets().toArray()` dan menyajikannya satu per satu.
+
+**Bagaimana jika gambar yang saya ekspor kualitasnya rendah?**  
+Tingkatkan pengaturan resolusi untuk kejelasan yang lebih baik.
+
+**Hogyan kezelhetek nagyméretű Excel fájlokat hatékonyan az Aspose.Cells segítségével?**  
+Pertimbangkan untuk memuat lembar satu per satu atau memanfaatkan fitur streaming untuk mengelola penggunaan memori.
+
+**Bisakah proses ini diotomatisasi dalam skrip batch?**  
+Ya, bungkus kode Java Anda dalam skrip shell atau batch untuk tujuan otomatisasi.
+
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/java/)
 - [Aspose.Cells letöltése](https://releases.aspose.com/cells/java/)

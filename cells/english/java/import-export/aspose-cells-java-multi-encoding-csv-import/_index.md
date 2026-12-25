@@ -128,16 +128,21 @@ We’ve explored how Aspose.Cells Java simplifies handling multi-encoded CSV fil
 Try implementing this solution today and streamline your data import processes!
 
 ## FAQ Section
-1. **What if my CSV file isn’t loading correctly?**
-   - Ensure `setMultiEncoded(true)` is used if the file contains multiple encodings.
-2. **Can I handle different file formats with Aspose.Cells?**
-   - Yes, Aspose.Cells supports a variety of formats including XLSX, CSV, and more.
-3. **Is there any performance difference between using TxtLoadOptions for single vs. multi-encoding files?**
-   - Multi-encoded options may slightly increase processing time due to additional encoding detection but are necessary for correct data interpretation.
-4. **Can I use Aspose.Cells without a license?**
-   - A free trial is available, and you can also apply for a temporary license.
-5. **Where can I find more examples of using Aspose.Cells with Java?**
-   - Visit the [Aspose.Cells documentation](https://reference.aspose.com/cells/java/) and explore various code samples.
+
+**What if my CSV file isn’t loading correctly?**  
+Ensure `setMultiEncoded(true)` is used if the file contains multiple encodings.
+
+**Can I handle different file formats with Aspose.Cells?**  
+Yes, Aspose.Cells supports a variety of formats including XLSX, CSV, and more.
+
+**Is there any performance difference between using TxtLoadOptions for single vs. multi-encoding files?**  
+Multi-encoded options may slightly increase processing time due to additional encoding detection but are necessary for correct data interpretation.
+
+**Can I use Aspose.Cells without a license?**  
+A free trial is available, and you can also apply for a temporary license.
+
+**Where can I find more examples of using Aspose.Cells with Java?**  
+Visit the [Aspose.Cells documentation](https://reference.aspose.com/cells/java/) and explore various code samples.
 
 ## Resources
 - **Documentation**: [Aspose.Cells Java API Reference](https://reference.aspose.com/cells/java/)

@@ -177,16 +177,20 @@ W tym samouczku przyjrzeliśmy się, jak można używać Aspose.Cells for Java, 
 
 ## Sekcja FAQ
 
-1. **Jak zmienić wersję Aspose.Cells w Maven?**
-   - Zaktualizuj `<version>` oznacz w swoim `pom.xml`.
-2. **Czy mogę ograniczyć tylko niektóre operacje w arkuszu kalkulacyjnym?**
-   - Tak, Aspose.Cells pozwala na dostosowywanie uprawnień dla każdej operacji.
-3. **Co powinienem zrobić, jeśli ustawienia ochrony nie działają zgodnie z oczekiwaniami?**
-   - Przed zapisaniem skoroszytu upewnij się, że wszystkie metody ochrony zostały wywołane i sprawdź ścieżki plików.
-4. **Czy istnieją jakieś ograniczenia w używaniu Aspose.Cells z Javą?**
-   - Mimo że system jest wydajny, należy upewnić się, że spełnia wymagania dotyczące pamięci dla dużych plików.
-5. **Jak mogę uzyskać pomoc, jeśli napotkam problemy?**
-   - Odwiedzać [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9) w celu uzyskania pomocy społeczności i ekspertów.
+**Jak zmienić wersję Aspose.Cells w Maven?**  
+Zaktualizuj `<version>` oznacz w swoim `pom.xml`.
+
+**Czy mogę ograniczyć tylko niektóre operacje w arkuszu kalkulacyjnym?**  
+Tak, Aspose.Cells pozwala na dostosowywanie uprawnień dla każdej operacji.
+
+**Co powinienem zrobić, jeśli ustawienia ochrony nie działają zgodnie z oczekiwaniami?**  
+Przed zapisaniem skoroszytu upewnij się, że wszystkie metody ochrony zostały wywołane i sprawdź ścieżki plików.
+
+**Czy istnieją jakieś ograniczenia w używaniu Aspose.Cells z Javą?**  
+Mimo że system jest wydajny, należy upewnić się, że spełnia wymagania dotyczące pamięci dla dużych plików.
+
+**Jak mogę uzyskać pomoc, jeśli napotkam problemy?**  
+Odwiedzać [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9) w celu uzyskania pomocy społeczności i ekspertów.
 
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja Aspose.Cells Java](https://reference.aspose.com/cells/java/)

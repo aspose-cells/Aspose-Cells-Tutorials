@@ -126,16 +126,21 @@ Bây giờ, bạn đã có thể thoải mái tùy chỉnh chú giải biểu đ
 **Các bước tiếp theo**:Hãy thử triển khai giải pháp này vào dự án tiếp theo của bạn hoặc khám phá các tùy chọn tùy chỉnh nâng cao hơn có sẵn trong Aspose.Cells.
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi phải làm thế nào để xin giấy phép tạm thời?**
-   - Ghé thăm [Giấy phép tạm thời Aspose](https://purchase.aspose.com/temporary-license/) và làm theo hướng dẫn để áp dụng vào mã của bạn.
-2. **Tôi có thể sử dụng tính năng này với các tệp Excel ở các phiên bản khác nhau không?**
-   - Có, Aspose.Cells hỗ trợ nhiều định dạng Excel bao gồm XLSX, XLS, v.v.
-3. **Tôi phải làm gì nếu chỉ số biểu đồ của tôi không chính xác?**
-   - Kiểm tra lại sổ làm việc để đảm bảo bạn đang truy cập đúng biểu đồ theo chỉ mục.
-4. **Làm thế nào tôi có thể tối ưu hóa hiệu suất cho các tập dữ liệu lớn?**
-   - Hãy cân nhắc sử dụng tùy chọn phát trực tuyến của Aspose.Cells và chỉ tải những phần dữ liệu cần thiết.
-5. **Tôi có thể tìm thêm tài liệu về Aspose.Cells ở đâu?**
-   - Thăm nom [Tài liệu Aspose](https://reference.aspose.com/cells/java/) để có hướng dẫn toàn diện và tài liệu tham khảo API.
+
+**Tôi phải làm thế nào để xin giấy phép tạm thời?**  
+Ghé thăm [Giấy phép tạm thời Aspose](https://purchase.aspose.com/temporary-license/) và làm theo hướng dẫn để áp dụng vào mã của bạn.
+
+**Tôi có thể sử dụng tính năng này với các tệp Excel ở các phiên bản khác nhau không?**  
+Có, Aspose.Cells hỗ trợ nhiều định dạng Excel bao gồm XLSX, XLS, v.v.
+
+**Tôi phải làm gì nếu chỉ số biểu đồ của tôi không chính xác?**  
+Kiểm tra lại sổ làm việc để đảm bảo bạn đang truy cập đúng biểu đồ theo chỉ mục.
+
+**Làm thế nào tôi có thể tối ưu hóa hiệu suất cho các tập dữ liệu lớn?**  
+Hãy cân nhắc sử dụng tùy chọn phát trực tuyến của Aspose.Cells và chỉ tải những phần dữ liệu cần thiết.
+
+**Tôi có thể tìm thêm tài liệu về Aspose.Cells ở đâu?**  
+Thăm nom [Tài liệu Aspose](https://reference.aspose.com/cells/java/) để có hướng dẫn toàn diện và tài liệu tham khảo API.
 
 ## Tài nguyên
 - **Tài liệu**: Khám phá đầy đủ các khả năng tại [Tài liệu tham khảo Java Aspose Cells](https://reference.aspose.com/cells/java/).

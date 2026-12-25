@@ -176,17 +176,17 @@ Gotowy, aby zastosować w praktyce to, czego się nauczyłeś? Spróbuj wdroży�
 
 ## Sekcja FAQ
 
-1. **Czym jest zgodność ze standardem PDF/A?**
-   - Zgodność ze standardem PDF/A gwarantuje, że dokumenty spełniają standardy długoterminowego przechowywania, dzięki czemu nadają się do archiwizacji.
+**Czym jest zgodność ze standardem PDF/A?**  
+Zgodność ze standardem PDF/A gwarantuje, że dokumenty spełniają standardy długoterminowego przechowywania, dzięki czemu nadają się do archiwizacji.
 
-2. **Czy mogę przekonwertować wiele plików Excela jednocześnie, używając Aspose.Cells?**
-   - Tak, można przejść przez katalog plików Excela i zastosować podobną logikę konwersji do każdego z nich.
+**Czy mogę przekonwertować wiele plików Excela jednocześnie, używając Aspose.Cells?**  
+Tak, można przejść przez katalog plików Excela i zastosować podobną logikę konwersji do każdego z nich.
 
-3. **Jakie typowe problemy występują przy zapisywaniu plików PDF za pomocą Aspose.Cells?**
-   - Do typowych problemów zaliczają się nieprawidłowe ścieżki plików lub błędnie skonfigurowane opcje zapisu, co prowadzi do błędów podczas konwersji.
+**Jakie typowe problemy występują przy zapisywaniu plików PDF za pomocą Aspose.Cells?**  
+Do typowych problemów zaliczają się nieprawidłowe ścieżki plików lub błędnie skonfigurowane opcje zapisu, co prowadzi do błędów podczas konwersji.
 
-4. **Jak obsługiwać duże zbiory danych w programie Excel za pomocą Aspose.Cells?**
-   - Wykorzystaj interfejsy API przesyłania strumieniowego i zoptymalizuj ustawienia pamięci, aby uzyskać lepszą wydajność.
+**Jak obsługiwać duże zbiory danych w programie Excel za pomocą Aspose.Cells?**  
+Wykorzystaj interfejsy API przesyłania strumieniowego i zoptymalizuj ustawienia pamięci, aby uzyskać lepszą wydajność.
 
-5. **Gdzie mogę znaleźć więcej informacji na temat różnych standardów PDF/A?**
-   - Możesz zbadać [Międzynarodowa Organizacja Normalizacyjna (ISO)](https://www.iso.org/standards.html) strona internetowa zawierająca szczegółową dokumentację dotyczącą różnych poziomów zgodności z PDF/A.
+**Gdzie mogę znaleźć więcej informacji na temat różnych standardów PDF/A?**  
+Możesz zbadać [Międzynarodowa Organizacja Normalizacyjna (ISO)](https://www.iso.org/standards.html) strona internetowa zawierająca szczegółową dokumentację dotyczącą różnych poziomów zgodności z PDF/A.

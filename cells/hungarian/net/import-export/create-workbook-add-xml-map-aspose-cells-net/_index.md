@@ -153,20 +153,20 @@ Ezzel az oktatóanyaggal megtanultad, hogyan hozhatsz létre új Excel-munkafüz
 
 ## GYIK szekció (H2)
 
-1. **Hogyan kezelhetek nagy XML fájlokat az Aspose.Cells segítségével?**
-   - Fontolja meg a nagyobb XML-fájlok kisebb darabokra bontását, vagy optimalizálja a betöltési folyamatot a memória hatékony kezelése érdekében.
+**Hogyan kezelhetek nagy XML fájlokat az Aspose.Cells segítségével?**  
+Fontolja meg a nagyobb XML-fájlok kisebb darabokra bontását, vagy optimalizálja a betöltési folyamatot a memória hatékony kezelése érdekében.
 
-2. **Módosíthatok egy meglévő munkafüzetet az Aspose.Cells használatával?**
-   - Igen, a munkafüzeteket a következővel töltheti be és szerkesztheti: `Workbook.Load()` metódust, mielőtt bármilyen új adatot hozzáadna.
+**Módosíthatok egy meglévő munkafüzetet az Aspose.Cells használatával?**  
+Igen, a munkafüzeteket a következővel töltheti be és szerkesztheti: `Workbook.Load()` metódust, mielőtt bármilyen új adatot hozzáadna.
 
-3. **Lehetséges több XML fájlt egyetlen munkafüzetbe leképezni?**
-   - Természetesen! Annyi XML-térképet adhatsz hozzá, amennyire szükséged van a használatával `XmlMaps.Add()` metódus minden fájlhoz.
+**Lehetséges több XML fájlt egyetlen munkafüzetbe leképezni?**  
+Természetesen! Annyi XML-térképet adhatsz hozzá, amennyire szükséged van a használatával `XmlMaps.Add()` metódus minden fájlhoz.
 
-4. **Mi történik, ha az XML fájlom elérési útja helytelen?**
-   - A függvénykönyvtár kivételt fog dobni, ezért a kód futtatása előtt győződjön meg arról, hogy az elérési utak pontosak és elérhetőek.
+**Mi történik, ha az XML fájlom elérési útja helytelen?**  
+A függvénykönyvtár kivételt fog dobni, ezért a kód futtatása előtt győződjön meg arról, hogy az elérési utak pontosak és elérhetőek.
 
-5. **Használhatom az Aspose.Cells-t licenc nélkül?**
-   - A könyvtárat bizonyos korlátozásokkal próbaüzemmódban is futtathatja; ideiglenes licenc igénylése vagy megvásárlása megszünteti ezeket a korlátozásokat.
+**Használhatom az Aspose.Cells-t licenc nélkül?**  
+A könyvtárat bizonyos korlátozásokkal próbaüzemmódban is futtathatja; ideiglenes licenc igénylése vagy megvásárlása megszünteti ezeket a korlátozásokat.
 
 ## Erőforrás
 

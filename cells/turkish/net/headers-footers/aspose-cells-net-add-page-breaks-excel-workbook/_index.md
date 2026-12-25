@@ -153,16 +153,22 @@ Artık Aspose.Cells for .NET kullanarak Excel çalışma kitaplarına sayfa sonl
 Aspose.Cells tarafından sunulan grafik düzenleme veya karmaşık formül hesaplamaları gibi diğer özellikleri deneyerek daha fazlasını keşfedin.
 **Harekete Geçirici Mesaj**: Bu çözümleri projelerinizde uygulamayı deneyin ve ne kadar fark yaratabileceklerini görün!
 ## SSS Bölümü
-1. **Aspose.Cells for .NET nedir?**
-   - .NET uygulamaları içerisinde kapsamlı Excel dosya yönetimi yetenekleri sağlayan güçlü bir kütüphane.
-2. **Aspose.Cells için lisans nasıl edinebilirim?**
-   - Kaynaklar bölümünde verilen bağlantılardan ücretsiz deneme sürümünü edinin veya lisans satın alın.
-3. **Aspose.Cells'i farklı .NET sürümleriyle kullanabilir miyim?**
-   - Evet, hem .NET Framework hem de .NET Core uygulamalarını destekler.
-4. **Sayfa sonu eklerken karşılaşılan yaygın sorunlar nelerdir?**
-   - Çıktı dizinindeki hatalı hücre başvuruları veya izinlerin eksikliği hatalara neden olabilir.
-5. **Aspose.Cells'i kullanarak performansı nasıl optimize edebilirim?**
-   - Bellek yönetimi uygulamalarını kullanın, yalnızca gerekli verileri kaydederek dosya boyutunu en aza indirin ve mümkün olduğunda toplu işlemleri kullanın.
+
+**Aspose.Cells for .NET nedir?**  
+.NET uygulamaları içerisinde kapsamlı Excel dosya yönetimi yetenekleri sağlayan güçlü bir kütüphane.
+
+**Aspose.Cells için lisans nasıl edinebilirim?**  
+Kaynaklar bölümünde verilen bağlantılardan ücretsiz deneme sürümünü edinin veya lisans satın alın.
+
+**Aspose.Cells'i farklı .NET sürümleriyle kullanabilir miyim?**  
+Evet, hem .NET Framework hem de .NET Core uygulamalarını destekler.
+
+**Sayfa sonu eklerken karşılaşılan yaygın sorunlar nelerdir?**  
+Çıktı dizinindeki hatalı hücre başvuruları veya izinlerin eksikliği hatalara neden olabilir.
+
+**Aspose.Cells'i kullanarak performansı nasıl optimize edebilirim?**  
+Bellek yönetimi uygulamalarını kullanın, yalnızca gerekli verileri kaydederek dosya boyutunu en aza indirin ve mümkün olduğunda toplu işlemleri kullanın.
+
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/cells/net/)
 - [.NET için Aspose.Cells'i indirin](https://releases.aspose.com/cells/net/)

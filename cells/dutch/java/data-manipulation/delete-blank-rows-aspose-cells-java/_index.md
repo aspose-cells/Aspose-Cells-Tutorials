@@ -147,16 +147,21 @@ Je weet nu hoe je Aspose.Cells voor Java kunt gebruiken om lege rijen uit Excel-
 Experimenteer met andere mogelijkheden, zoals het opmaken van cellen of het samenvoegen van werkbladen. Bekijk de [Aspose-documentatie](https://reference.aspose.com/cells/java/) voor aanvullende methoden en functionaliteiten.
 
 ## FAQ-sectie
-1. **Wat is Aspose.Cells voor Java?**
-   Een krachtige bibliotheek waarmee u programmatisch met Excel-bestanden in Java kunt werken.
-2. **Hoe ga ik efficiënt om met grote datasets?**
-   Maak gebruik van geheugenbeheertechnieken en overweeg om gegevens in delen te verwerken.
-3. **Kan ik deze code gebruiken met andere spreadsheetformaten, zoals CSV?**
-   Ja, Aspose.Cells ondersteunt verschillende formaten, waaronder XLSX, XLS en CSV.
-4. **Wat moet ik doen als de bibliotheek niet werkt zoals verwacht?**
-   Controleer de instellingen van uw omgeving nogmaals en zorg dat u compatibele versies van afhankelijkheden gebruikt.
-5. **Zijn er beperkingen aan het verwijderen van lege rijen met deze methode?**
-   De belangrijkste beperking is de prestatie: zeer grote bestanden vereisen mogelijk optimalisatiestrategieën.
+
+**Wat is Aspose.Cells voor Java?**  
+Een krachtige bibliotheek waarmee u programmatisch met Excel-bestanden in Java kunt werken.
+
+**Hoe ga ik efficiënt om met grote datasets?**  
+Maak gebruik van geheugenbeheertechnieken en overweeg om gegevens in delen te verwerken.
+
+**Kan ik deze code gebruiken met andere spreadsheetformaten, zoals CSV?**  
+Ja, Aspose.Cells ondersteunt verschillende formaten, waaronder XLSX, XLS en CSV.
+
+**Wat moet ik doen als de bibliotheek niet werkt zoals verwacht?**  
+Controleer de instellingen van uw omgeving nogmaals en zorg dat u compatibele versies van afhankelijkheden gebruikt.
+
+**Zijn er beperkingen aan het verwijderen van lege rijen met deze methode?**  
+De belangrijkste beperking is de prestatie: zeer grote bestanden vereisen mogelijk optimalisatiestrategieën.
 
 ## Bronnen
 - [Aspose.Cells voor Java-documentatie](https://reference.aspose.com/cells/java/)

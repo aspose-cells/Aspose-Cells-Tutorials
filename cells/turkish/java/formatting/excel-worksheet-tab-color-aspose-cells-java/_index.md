@@ -135,20 +135,21 @@ Bu kılavuzda, Java için Aspose.Cells'i kullanarak çalışma sayfası sekme re
 Sonraki adımlar arasında Aspose.Cells tarafından sunulan diğer özellikleri denemek veya bunları daha büyük veri işleme iş akışlarına entegre etmek yer alıyor. Bu kavramları projelerinizde uygulamaya çalışın ve yarattıkları farkı görün!
 
 ## SSS Bölümü
-1. **Bu yöntemi Excel'in tüm versiyonlarında kullanabilir miyim?**
-   - Evet, Aspose.Cells çeşitli Excel formatlarını destekler.
 
-2. **Birden fazla çalışma sayfasının sekme renklerini aynı anda nasıl değiştirebilirim?**
-   - Her çalışma sayfasını kullanarak döngü oluşturun `workbook.getWorksheets()` ve renk ayarlarını ayrı ayrı uygulayın.
+**Bu yöntemi Excel'in tüm versiyonlarında kullanabilir miyim?**  
+Evet, Aspose.Cells çeşitli Excel formatlarını destekler.
 
-3. **Renklendirebileceğim sekme sayısında bir sınırlama var mı?**
-   - Sınırlama esas olarak Aspose.Cells'in kendisinden ziyade sisteminizin kaynaklarına bağlıdır.
+**Birden fazla çalışma sayfasının sekme renklerini aynı anda nasıl değiştirebilirim?**  
+Her çalışma sayfasını kullanarak döngü oluşturun `workbook.getWorksheets()` ve renk ayarlarını ayrı ayrı uygulayın.
 
-4. **Çalışma sayfaları için başka hangi özelleştirme seçenekleri mevcuttur?**
-   - Aspose.Cells'i kullanarak sekme renklerinin yanı sıra yazı tiplerini, stilleri ve daha fazlasını özelleştirebilirsiniz.
+**Renklendirebileceğim sekme sayısında bir sınırlama var mı?**  
+Sınırlama esas olarak Aspose.Cells'in kendisinden ziyade sisteminizin kaynaklarına bağlıdır.
 
-5. **Dosya işlemleri sırasında istisnaları nasıl ele alırım?**
-   - Olası hataları zarif bir şekilde yönetmek için kodunuzun etrafına try-catch blokları uygulayın.
+**Çalışma sayfaları için başka hangi özelleştirme seçenekleri mevcuttur?**  
+Aspose.Cells'i kullanarak sekme renklerinin yanı sıra yazı tiplerini, stilleri ve daha fazlasını özelleştirebilirsiniz.
+
+**Dosya işlemleri sırasında istisnaları nasıl ele alırım?**  
+Olası hataları zarif bir şekilde yönetmek için kodunuzun etrafına try-catch blokları uygulayın.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/java/)

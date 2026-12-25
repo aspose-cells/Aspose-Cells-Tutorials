@@ -143,20 +143,20 @@ Vid det här laget bör du ha en gedigen förståelse för hur man exporterar da
 
 ## FAQ-sektion
 
-1. **Vilka systemkrav finns för att använda Aspose.Cells .NET?**
-   - En Windows-miljö med ett .NET Framework eller .NET Core installerat.
-   
-2. **Kan jag använda Aspose.Cells för att hantera stora Excel-filer effektivt?**
-   - Ja, den är utformad för att hantera omfattande datamängder med optimerad minnesanvändning.
+**Vilka systemkrav finns för att använda Aspose.Cells .NET?**  
+En Windows-miljö med ett .NET Framework eller .NET Core installerat.
 
-3. **Finns det stöd för att läsa och skriva Excel-formler med Aspose.Cells?**
-   - Absolut! Aspose.Cells stöder ett brett utbud av Excel-funktioner, inklusive formelberäkningar.
+**Kan jag använda Aspose.Cells för att hantera stora Excel-filer effektivt?**  
+Ja, den är utformad för att hantera omfattande datamängder med optimerad minnesanvändning.
 
-4. **Hur hanterar jag dolda rader/kolumner när jag exporterar datatabeller?**
-   - Använd `PlotVisibleColumns` alternativ för att exkludera dem från din export.
+**Finns det stöd för att läsa och skriva Excel-formler med Aspose.Cells?**  
+Absolut! Aspose.Cells stöder ett brett utbud av Excel-funktioner, inklusive formelberäkningar.
 
-5. **Vilka typer av licenser finns tillgängliga för Aspose.Cells .NET?**
-   - Du kan välja mellan en tillfällig licens, en gratis provperiod eller köpa en fullständig licens för kommersiellt bruk.
+**Hur hanterar jag dolda rader/kolumner när jag exporterar datatabeller?**  
+Använd `PlotVisibleColumns` alternativ för att exkludera dem från din export.
+
+**Vilka typer av licenser finns tillgängliga för Aspose.Cells .NET?**  
+Du kan välja mellan en tillfällig licens, en gratis provperiod eller köpa en fullständig licens för kommersiellt bruk.
 
 ## Resurser
 

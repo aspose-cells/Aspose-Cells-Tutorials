@@ -135,20 +135,20 @@ Kami mendorong Anda untuk menerapkan strategi ini dan melihat perbedaan dalam me
 
 ## GYIK szekció
 
-1. **Mi az `OutOfMemoryException`?** 
-   Kesalahan yang terjadi saat program kehabisan memori sistem yang tersedia selama pemuatan atau pemrosesan data.
+**Mi az `OutOfMemoryException`?**  
+Kesalahan yang terjadi saat program kehabisan memori sistem yang tersedia selama pemuatan atau pemrosesan data.
 
-2. **Bagaimana Aspose.Cells membantu mengatasi masalah ini?**
-   Dengan mengonfigurasi pengaturan memori, ia mengoptimalkan bagaimana memori digunakan selama operasi file.
+**Bagaimana Aspose.Cells membantu mengatasi masalah ini?**  
+Dengan mengonfigurasi pengaturan memori, ia mengoptimalkan bagaimana memori digunakan selama operasi file.
 
-3. **Ingyenesen használhatom az Aspose.Cells-t?**
-   Ya, uji coba gratis tersedia [itt](https://releases.aspose.com/cells/net/).
+**Ingyenesen használhatom az Aspose.Cells-t?**  
+Ya, uji coba gratis tersedia [itt](https://releases.aspose.com/cells/net/).
 
-4. **Apa yang harus saya lakukan jika saya masih mengalami masalah memori setelah pengaturan? `MemoryPreference`?**
-   Periksa ketersediaan RAM sistem Anda dan pertimbangkan untuk memproses data dalam potongan yang lebih kecil.
+**Apa yang harus saya lakukan jika saya masih mengalami masalah memori setelah pengaturan? `MemoryPreference`?**  
+Periksa ketersediaan RAM sistem Anda dan pertimbangkan untuk memproses data dalam potongan yang lebih kecil.
 
-5. **Hol kaphatok támogatást az Aspose.Cells-hez?**
-   Bergabunglah dengan [Aspose Fórum](https://forum.aspose.com/c/cells/9) untuk mengajukan pertanyaan dan berbagi wawasan dengan pengguna lain.
+**Hol kaphatok támogatást az Aspose.Cells-hez?**  
+Bergabunglah dengan [Aspose Fórum](https://forum.aspose.com/c/cells/9) untuk mengajukan pertanyaan dan berbagi wawasan dengan pengguna lain.
 
 ## Erőforrás
 - **Dokumentáció**:Jelajahi panduan di [Aspose dokumentáció](https://reference.aspose.com/cells/net/)

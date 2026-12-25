@@ -158,20 +158,20 @@ Bạn đã sẵn sàng triển khai giải pháp này chưa? Hãy dùng thử ng
 
 ## Phần Câu hỏi thường gặp
 
-1. **Lợi ích chính của việc sử dụng Aspose.Cells cho .NET là gì?**
-   - Nó cung cấp khả năng hỗ trợ mạnh mẽ cho nhiều định dạng tệp, lý tưởng cho việc chia sẻ dữ liệu đa nền tảng.
+**Lợi ích chính của việc sử dụng Aspose.Cells cho .NET là gì?**  
+Nó cung cấp khả năng hỗ trợ mạnh mẽ cho nhiều định dạng tệp, lý tưởng cho việc chia sẻ dữ liệu đa nền tảng.
 
-2. **Làm thế nào để xử lý các bảng tính lớn mà không gặp vấn đề về hiệu suất?**
-   - Tối ưu hóa việc sử dụng bộ nhớ bằng cách loại bỏ các đối tượng và xử lý tệp theo từng đợt.
+**Làm thế nào để xử lý các bảng tính lớn mà không gặp vấn đề về hiệu suất?**  
+Tối ưu hóa việc sử dụng bộ nhớ bằng cách loại bỏ các đối tượng và xử lý tệp theo từng đợt.
 
-3. **Aspose.Cells có thể chuyển đổi tệp Excel sang định dạng hình ảnh không?**
-   - Có, nó hỗ trợ chuyển đổi sang nhiều định dạng hình ảnh khác nhau như PNG và JPEG.
+**Aspose.Cells có thể chuyển đổi tệp Excel sang định dạng hình ảnh không?**  
+Có, nó hỗ trợ chuyển đổi sang nhiều định dạng hình ảnh khác nhau như PNG và JPEG.
 
-4. **Có cách nào để tự động lưu tệp ở nhiều định dạng khác nhau không?**
-   - Bạn có thể lập trình quy trình bằng C# để chuyển đổi hàng loạt tệp theo chương trình.
+**Có cách nào để tự động lưu tệp ở nhiều định dạng khác nhau không?**  
+Bạn có thể lập trình quy trình bằng C# để chuyển đổi hàng loạt tệp theo chương trình.
 
-5. **Tôi phải làm gì nếu giấy phép của tôi hết hạn trong quá trình phát triển?**
-   - Nộp đơn xin giấy phép tạm thời để tiếp tục thử nghiệm mà không bị gián đoạn.
+**Tôi phải làm gì nếu giấy phép của tôi hết hạn trong quá trình phát triển?**  
+Nộp đơn xin giấy phép tạm thời để tiếp tục thử nghiệm mà không bị gián đoạn.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/)

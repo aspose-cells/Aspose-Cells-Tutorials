@@ -136,20 +136,20 @@ Optimizar la reutilización de estilos en archivos de Excel con Aspose.Cells par
 
 ## Sección de preguntas frecuentes
 
-1. **¿Puedo utilizar Aspose.Cells sin comprar una licencia?**  
-   Sí, puedes comenzar con una prueba gratuita o solicitar una licencia temporal para fines de evaluación.
-   
-2. **¿Cómo afecta la reutilización de estilos al rendimiento de los archivos?**  
-   La reutilización de estilos reduce la redundancia y mejora los tiempos de carga al minimizar el uso de recursos.
+**¿Puedo utilizar Aspose.Cells sin comprar una licencia?**  
+Sí, puedes comenzar con una prueba gratuita o solicitar una licencia temporal para fines de evaluación.
 
-3. **¿Cuáles son algunos problemas comunes al aplicar estilos?**  
-   Asegúrese de que las referencias de celda sean correctas y verifique que `Style` El objeto está configurado correctamente antes de la aplicación.
+**¿Cómo afecta la reutilización de estilos al rendimiento de los archivos?**  
+La reutilización de estilos reduce la redundancia y mejora los tiempos de carga al minimizar el uso de recursos.
 
-4. **¿Puedo aplicar estilos a varias hojas de trabajo a la vez?**  
-   Sí, itere a través de cada hoja de trabajo y aplique estilos según sea necesario para lograr coherencia en todos los documentos.
+**¿Cuáles son algunos problemas comunes al aplicar estilos?**  
+Asegúrese de que las referencias de celda sean correctas y verifique que `Style` El objeto está configurado correctamente antes de la aplicación.
 
-5. **¿Es posible revertir los estilos aplicados?**  
-   Puede eliminar o anular estilos aplicando nuevas configuraciones a las celdas deseadas.
+**¿Puedo aplicar estilos a varias hojas de trabajo a la vez?**  
+Sí, itere a través de cada hoja de trabajo y aplique estilos según sea necesario para lograr coherencia en todos los documentos.
+
+**¿Es posible revertir los estilos aplicados?**  
+Puede eliminar o anular estilos aplicando nuevas configuraciones a las celdas deseadas.
 
 ## Recursos
 

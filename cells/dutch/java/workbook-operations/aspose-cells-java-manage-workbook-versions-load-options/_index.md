@@ -146,16 +146,21 @@ In deze tutorial hebben we onderzocht hoe je werkmapversies kunt beheren en spec
 Volgende stappen zijn onder meer het experimenteren met verschillende configuraties of het integreren van deze functies in grotere projecten. Ontdek de [Aspose-documentatie](https://reference.aspose.com/cells/java/) voor meer geavanceerde mogelijkheden.
 
 ## FAQ-sectie
-1. **Hoe controleer ik of mijn Aspose.Cells-licentie geldig is?**
-   - Zorg ervoor dat het pad naar uw licentiebestand correct is ingesteld en bel `license.setLicense()` valideren.
-2. **Kan ik meerdere werkmappen met verschillende filters tegelijkertijd laden?**
-   - Ja, apart configureren `LoadOptions` instanties voor elke werkmap indien nodig.
-3. **Wat moet ik doen als de werkmap niet kan worden opgeslagen?**
-   - Controleer de bestandsrechten in de uitvoermap en zorg dat er voldoende schijfruimte is.
-4. **Hoe kan ik andere elementen, zoals opmerkingen of werkbladen, uitsluiten tijdens het laden?**
-   - Gebruik extra filters zoals `LoadDataFilterOptions.COMMENTS` binnenin `LoadFilter`.
-5. **Wat zijn de voordelen van het gebruik van Aspose.Cells voor versiebeheer?**
-   - Het vereenvoudigt het bijhouden en garanderen van compatibiliteit in verschillende omgevingen.
+
+**Hoe controleer ik of mijn Aspose.Cells-licentie geldig is?**  
+Zorg ervoor dat het pad naar uw licentiebestand correct is ingesteld en bel `license.setLicense()` valideren.
+
+**Kan ik meerdere werkmappen met verschillende filters tegelijkertijd laden?**  
+Ja, apart configureren `LoadOptions` instanties voor elke werkmap indien nodig.
+
+**Wat moet ik doen als de werkmap niet kan worden opgeslagen?**  
+Controleer de bestandsrechten in de uitvoermap en zorg dat er voldoende schijfruimte is.
+
+**Hoe kan ik andere elementen, zoals opmerkingen of werkbladen, uitsluiten tijdens het laden?**  
+Gebruik extra filters zoals `LoadDataFilterOptions.COMMENTS` binnenin `LoadFilter`.
+
+**Wat zijn de voordelen van het gebruik van Aspose.Cells voor versiebeheer?**  
+Het vereenvoudigt het bijhouden en garanderen van compatibiliteit in verschillende omgevingen.
 
 ## Bronnen
 - [Aspose Cells-documentatie](https://reference.aspose.com/cells/java/)

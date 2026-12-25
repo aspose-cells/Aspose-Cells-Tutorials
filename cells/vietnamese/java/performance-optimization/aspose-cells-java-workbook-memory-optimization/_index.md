@@ -112,16 +112,21 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách tạo và c�
 **Hãy thử áp dụng những kỹ thuật này** trong các dự án của bạn ngay hôm nay và khai thác toàn bộ tiềm năng xử lý các tập dữ liệu lớn một cách dễ dàng!
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để quản lý cài đặt bộ nhớ cho nhiều trang tính?**
-   - Áp dụng `MEMORY_PREFERENCE` riêng lẻ vào từng ô trong bảng tính như được hiển thị ở trên.
-2. **Phương pháp tốt nhất để xử lý các bảng tính rất lớn là gì?**
-   - Sử dụng API phát trực tuyến và đặt tùy chọn bộ nhớ của sổ làm việc để tối ưu hóa việc sử dụng tài nguyên.
-3. **Tôi có thể chuyển đổi giữa các cài đặt bộ nhớ khác nhau một cách linh hoạt không?**
-   - Vâng, điều chỉnh `MemorySetting` dựa trên nhu cầu xử lý dữ liệu hiện tại của ứng dụng của bạn.
-4. **Nếu ứng dụng của tôi vẫn gặp sự cố về hiệu suất thì sao?**
-   - Xem xét lại việc phân bổ tài nguyên, hợp lý hóa hoạt động dữ liệu và cân nhắc nâng cấp phần cứng để có hiệu suất tốt hơn.
-5. **Tôi có thể tìm tài liệu chi tiết hơn về các tính năng của Aspose.Cells ở đâu?**
-   - Thăm nom [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/java/) để có hướng dẫn toàn diện và tài liệu tham khảo API.
+
+**Làm thế nào để quản lý cài đặt bộ nhớ cho nhiều trang tính?**  
+Áp dụng `MEMORY_PREFERENCE` riêng lẻ vào từng ô trong bảng tính như được hiển thị ở trên.
+
+**Phương pháp tốt nhất để xử lý các bảng tính rất lớn là gì?**  
+Sử dụng API phát trực tuyến và đặt tùy chọn bộ nhớ của sổ làm việc để tối ưu hóa việc sử dụng tài nguyên.
+
+**Tôi có thể chuyển đổi giữa các cài đặt bộ nhớ khác nhau một cách linh hoạt không?**  
+Vâng, điều chỉnh `MemorySetting` dựa trên nhu cầu xử lý dữ liệu hiện tại của ứng dụng của bạn.
+
+**Nếu ứng dụng của tôi vẫn gặp sự cố về hiệu suất thì sao?**  
+Xem xét lại việc phân bổ tài nguyên, hợp lý hóa hoạt động dữ liệu và cân nhắc nâng cấp phần cứng để có hiệu suất tốt hơn.
+
+**Tôi có thể tìm tài liệu chi tiết hơn về các tính năng của Aspose.Cells ở đâu?**  
+Thăm nom [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/java/) để có hướng dẫn toàn diện và tài liệu tham khảo API.
 
 ## Tài nguyên
 - **Tài liệu:** [Hướng dẫn toàn diện](https://reference.aspose.com/cells/java/)

@@ -135,20 +135,21 @@ Deze tutorial heeft je begeleid bij het instellen van Aspose.Cells voor Java, he
 Als u uw vaardigheden verder wilt ontwikkelen, kunt u de geavanceerdere functies van Aspose.Cells verkennen en overwegen hoe deze van toepassing kunnen zijn op andere aspecten van uw projecten.
 
 ## FAQ-sectie
-1. **Hoe werk ik met grote Excel-bestanden met Aspose.Cells?**
-   - Verdeel de verwerking in kleinere taken en maak gebruik van de geheugenbeheermogelijkheden van Java.
-  
-2. **Kan ik Aspose.Cells gebruiken zonder licentie voor productie?**
-   - U kunt een gratis proefversie gebruiken, maar voor commerciële toepassingen is het aanschaffen van een licentie noodzakelijk om evaluatiebeperkingen te verwijderen.
 
-3. **Wat zijn enkele veelvoorkomende fouten bij het instellen van benoemde bereiken?**
-   - Zorg ervoor dat de syntaxis van de formule overeenkomt met de gewenste landinstellingen en controleer of bereiknamen niet conflicteren met bestaande namen.
+**Hoe werk ik met grote Excel-bestanden met Aspose.Cells?**  
+Verdeel de verwerking in kleinere taken en maak gebruik van de geheugenbeheermogelijkheden van Java.
 
-4. **Hoe gaat Aspose.Cells om met verschillende Excel-bestandsindelingen?**
-   - Het ondersteunt een groot aantal formaten, waaronder XLSX, XLSM, CSV en meer, waardoor flexibele gegevensverwerking mogelijk is.
+**Kan ik Aspose.Cells gebruiken zonder licentie voor productie?**  
+U kunt een gratis proefversie gebruiken, maar voor commerciële toepassingen is het aanschaffen van een licentie noodzakelijk om evaluatiebeperkingen te verwijderen.
 
-5. **Is het mogelijk om Excel-taken te automatiseren zonder de applicatie te openen?**
-   - Ja, Aspose.Cells kan alle bewerkingen op de achtergrond uitvoeren, waardoor u geen Microsoft Excel meer nodig hebt op uw server of clientcomputer.
+**Wat zijn enkele veelvoorkomende fouten bij het instellen van benoemde bereiken?**  
+Zorg ervoor dat de syntaxis van de formule overeenkomt met de gewenste landinstellingen en controleer of bereiknamen niet conflicteren met bestaande namen.
+
+**Hoe gaat Aspose.Cells om met verschillende Excel-bestandsindelingen?**  
+Het ondersteunt een groot aantal formaten, waaronder XLSX, XLSM, CSV en meer, waardoor flexibele gegevensverwerking mogelijk is.
+
+**Is het mogelijk om Excel-taken te automatiseren zonder de applicatie te openen?**  
+Ja, Aspose.Cells kan alle bewerkingen op de achtergrond uitvoeren, waardoor u geen Microsoft Excel meer nodig hebt op uw server of clientcomputer.
 
 ## Bronnen
 - **Documentatie**: Ontdek gedetailleerde gidsen op [Aspose-documentatie](https://reference.aspose.com/cells/java/).

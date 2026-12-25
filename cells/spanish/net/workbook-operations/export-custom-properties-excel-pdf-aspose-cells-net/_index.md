@@ -179,20 +179,20 @@ En este tutorial, aprendió a exportar propiedades personalizadas de Excel a PDF
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué son las propiedades personalizadas en Excel?**
-   - Las propiedades personalizadas son elementos de metadatos que se agregan a un archivo de Excel para almacenar información adicional más allá de los datos estándar.
-   
-2. **¿Puedo exportar sólo propiedades personalizadas específicas?**
-   - Sí, puedes configurar qué propiedades incluir usando `PdfSaveOptions`.
-   
-3. **¿Aspose.Cells se puede utilizar de forma gratuita indefinidamente?**
-   - Hay una versión de prueba disponible, pero para acceder de forma completa se requiere la compra de una licencia o una solicitud de licencia temporal.
+**¿Qué son las propiedades personalizadas en Excel?**  
+Las propiedades personalizadas son elementos de metadatos que se agregan a un archivo de Excel para almacenar información adicional más allá de los datos estándar.
 
-4. **¿Cómo puedo manejar archivos grandes de Excel de manera eficiente con Aspose.Cells?**
-   - Utilice técnicas de transmisión y optimice la configuración de PdfSaveOptions para obtener un mejor rendimiento.
+**¿Puedo exportar sólo propiedades personalizadas específicas?**  
+Sí, puedes configurar qué propiedades incluir usando `PdfSaveOptions`.
 
-5. **¿Dónde puedo encontrar ayuda si tengo problemas?**
-   - Visita el [Foro de Aspose](https://forum.aspose.com/c/cells/9) para asistencia comunitaria y profesional.
+**¿Aspose.Cells se puede utilizar de forma gratuita indefinidamente?**  
+Hay una versión de prueba disponible, pero para acceder de forma completa se requiere la compra de una licencia o una solicitud de licencia temporal.
+
+**¿Cómo puedo manejar archivos grandes de Excel de manera eficiente con Aspose.Cells?**  
+Utilice técnicas de transmisión y optimice la configuración de PdfSaveOptions para obtener un mejor rendimiento.
+
+**¿Dónde puedo encontrar ayuda si tengo problemas?**  
+Visita el [Foro de Aspose](https://forum.aspose.com/c/cells/9) para asistencia comunitaria y profesional.
 
 ## Recursos
 

@@ -215,20 +215,20 @@ Bây giờ bạn đã nắm vững những điều cơ bản về thiết lập 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Cells là gì?**
-   - Một thư viện cho phép các nhà phát triển tạo, sửa đổi và chuyển đổi các tệp Excel trong Java.
-   
-2. **Làm thế nào để bắt đầu sử dụng Aspose.Cells cho Java?**
-   - Cài đặt thư viện thông qua Maven hoặc Gradle như hiển thị ở trên và lấy giấy phép từ trang web Aspose.
+**Aspose.Cells là gì?**  
+Một thư viện cho phép các nhà phát triển tạo, sửa đổi và chuyển đổi các tệp Excel trong Java.
 
-3. **Tôi có thể sử dụng Aspose.Cells mà không cần giấy phép không?**
-   - Có, nhưng sẽ có giới hạn về chức năng và hình mờ đánh giá trong tài liệu của bạn.
-   
-4. **Làm thế nào để làm mới dữ liệu bảng trục?**
-   - Sử dụng `pvtTable.refreshData()` theo sau bởi `pvtTable.calculateData()` để cập nhật dữ liệu.
+**Làm thế nào để bắt đầu sử dụng Aspose.Cells cho Java?**  
+Cài đặt thư viện thông qua Maven hoặc Gradle như hiển thị ở trên và lấy giấy phép từ trang web Aspose.
 
-5. **Một số vấn đề thường gặp với Aspose.Cells là gì?**
-   - Hiệu suất có thể giảm khi xử lý các tệp lớn; hãy đảm bảo quản lý bộ nhớ hiệu quả và tối ưu hóa cấu trúc sổ làm việc của bạn.
+**Tôi có thể sử dụng Aspose.Cells mà không cần giấy phép không?**  
+Có, nhưng sẽ có giới hạn về chức năng và hình mờ đánh giá trong tài liệu của bạn.
+
+**Làm thế nào để làm mới dữ liệu bảng trục?**  
+Sử dụng `pvtTable.refreshData()` theo sau bởi `pvtTable.calculateData()` để cập nhật dữ liệu.
+
+**Một số vấn đề thường gặp với Aspose.Cells là gì?**  
+Hiệu suất có thể giảm khi xử lý các tệp lớn; hãy đảm bảo quản lý bộ nhớ hiệu quả và tối ưu hóa cấu trúc sổ làm việc của bạn.
 
 ## Tài nguyên
 

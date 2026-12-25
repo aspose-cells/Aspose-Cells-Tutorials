@@ -158,20 +158,20 @@ Pour développer davantage vos compétences :
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Cells Java ?**
-   - C'est une bibliothèque puissante pour manipuler des fichiers Excel sans avoir besoin d'installer Microsoft Office.
-   
-2. **Puis-je modifier le format du papier après avoir créé un fichier Excel ?**
-   - Oui, vous pouvez modifier le format du papier à tout moment en accédant à la `PageSetup` objet.
-   
-3. **Quels autres formats de papier sont pris en charge ?**
-   - Aspose.Cells prend en charge divers papiers de tailles standard et personnalisées.
-   
-4. **Comment puis-je garantir que mon code s’exécute efficacement avec des fichiers volumineux ?**
-   - Utilisez des techniques d’optimisation des performances telles que la gestion de la mémoire et la mise à jour vers la dernière version de la bibliothèque.
-   
-5. **Où puis-je obtenir plus d’aide si nécessaire ?**
-   - Visitez le forum d'assistance Aspose pour obtenir l'aide des experts et des développeurs de la communauté.
+**Qu'est-ce qu'Aspose.Cells Java ?**  
+C'est une bibliothèque puissante pour manipuler des fichiers Excel sans avoir besoin d'installer Microsoft Office.
+
+**Puis-je modifier le format du papier après avoir créé un fichier Excel ?**  
+Oui, vous pouvez modifier le format du papier à tout moment en accédant à la `PageSetup` objet.
+
+**Quels autres formats de papier sont pris en charge ?**  
+Aspose.Cells prend en charge divers papiers de tailles standard et personnalisées.
+
+**Comment puis-je garantir que mon code s’exécute efficacement avec des fichiers volumineux ?**  
+Utilisez des techniques d’optimisation des performances telles que la gestion de la mémoire et la mise à jour vers la dernière version de la bibliothèque.
+
+**Où puis-je obtenir plus d’aide si nécessaire ?**  
+Visitez le forum d'assistance Aspose pour obtenir l'aide des experts et des développeurs de la communauté.
 
 ## Ressources
 - [Documentation Java d'Aspose.Cells](https://reference.aspose.com/cells/java/)

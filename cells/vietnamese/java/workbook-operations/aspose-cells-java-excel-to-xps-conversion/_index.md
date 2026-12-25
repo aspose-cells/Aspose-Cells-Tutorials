@@ -119,16 +119,20 @@ Bây giờ bạn đã thành thạo việc chuyển đổi tệp Excel sang XPS 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Sự khác biệt giữa XPS và PDF là gì?**
-   - Cả hai đều là định dạng có bố cục cố định, nhưng XPS được Microsoft phát triển trong khi PDF được Adobe phát triển.
-2. **Tôi có thể chuyển đổi nhiều trang tính trong một tệp Excel thành một tài liệu XPS không?**
-   - Có, Aspose.Cells xử lý tất cả các trang tính trong bảng tính trong quá trình chuyển đổi.
-3. **Làm thế nào để đảm bảo XPS đã chuyển đổi vẫn giữ nguyên định dạng từ Excel?**
-   - Aspose.Cells được thiết kế để giữ nguyên hầu hết các tính năng định dạng trong quá trình chuyển đổi.
-4. **Có cách nào để chuyển đổi hàng loạt nhiều tệp cùng lúc không?**
-   - Triển khai vòng lặp trong ứng dụng Java của bạn để xử lý nhiều tệp theo trình tự.
-5. **Tôi có thể sử dụng phương pháp này cho các tập dữ liệu lớn mà không gặp vấn đề về hiệu suất không?**
-   - Có, việc tối ưu hóa việc sử dụng bộ nhớ và áp dụng các biện pháp xử lý dữ liệu hiệu quả có thể giảm thiểu các lo ngại về hiệu suất.
+**Sự khác biệt giữa XPS và PDF là gì?**  
+Cả hai đều là định dạng có bố cục cố định, nhưng XPS được Microsoft phát triển trong khi PDF được Adobe phát triển.
+
+**Tôi có thể chuyển đổi nhiều trang tính trong một tệp Excel thành một tài liệu XPS không?**  
+Có, Aspose.Cells xử lý tất cả các trang tính trong bảng tính trong quá trình chuyển đổi.
+
+**Làm thế nào để đảm bảo XPS đã chuyển đổi vẫn giữ nguyên định dạng từ Excel?**  
+Aspose.Cells được thiết kế để giữ nguyên hầu hết các tính năng định dạng trong quá trình chuyển đổi.
+
+**Có cách nào để chuyển đổi hàng loạt nhiều tệp cùng lúc không?**  
+Triển khai vòng lặp trong ứng dụng Java của bạn để xử lý nhiều tệp theo trình tự.
+
+**Tôi có thể sử dụng phương pháp này cho các tập dữ liệu lớn mà không gặp vấn đề về hiệu suất không?**  
+Có, việc tối ưu hóa việc sử dụng bộ nhớ và áp dụng các biện pháp xử lý dữ liệu hiệu quả có thể giảm thiểu các lo ngại về hiệu suất.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/java/)

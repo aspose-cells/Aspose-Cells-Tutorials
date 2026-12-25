@@ -120,16 +120,20 @@ Bu eğitimde, .NET için Aspose.Cells kullanarak Excel dosyalarındaki tek tek h
 
 ## SSS Bölümü
 
-1. **Aspose.Cells'te kilitli bir hücreyi nasıl açabilirim?**
-   - Ayarlamak `IsLocked` ile `false` belirli hücrenin stili için.
-2. **Şifre olmadan koruma uygulayabilir miyim?**
-   - Evet, ancak kullanmaktan daha az güvenlidir.
-3. **Ne yapar? `ProtectionType.All` Yapmak?**
-   - Bir parola ile geçersiz kılınmadığı sürece tüm değişiklikleri engeller.
-4. **Bir çalışma sayfasının tamamını nasıl açabilirim?**
-   - Kullanın `Unprotect()` çalışma sayfası nesnesindeki yöntem.
-5. **Ücretsiz deneme lisansının herhangi bir sınırlaması var mı?**
-   - Ücretsiz deneme, 30 gün boyunca tüm özelliklere erişim sağlar.
+**Aspose.Cells'te kilitli bir hücreyi nasıl açabilirim?**  
+Ayarlamak `IsLocked` ile `false` belirli hücrenin stili için.
+
+**Şifre olmadan koruma uygulayabilir miyim?**  
+Evet, ancak kullanmaktan daha az güvenlidir.
+
+**Ne yapar? `ProtectionType.All` Yapmak?**  
+Bir parola ile geçersiz kılınmadığı sürece tüm değişiklikleri engeller.
+
+**Bir çalışma sayfasının tamamını nasıl açabilirim?**  
+Kullanın `Unprotect()` çalışma sayfası nesnesindeki yöntem.
+
+**Ücretsiz deneme lisansının herhangi bir sınırlaması var mı?**  
+Ücretsiz deneme, 30 gün boyunca tüm özelliklere erişim sağlar.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/cells/net/)

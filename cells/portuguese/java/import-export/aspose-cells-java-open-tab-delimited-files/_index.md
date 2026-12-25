@@ -109,16 +109,21 @@ Ao seguir este tutorial, você aprendeu como aproveitar o poder de **Aspose.Cell
 Os próximos passos incluem explorar recursos mais avançados do Aspose.Cells ou integrá-lo com outras ferramentas para soluções de dados abrangentes.
 
 ## Seção de perguntas frequentes
-1. **Posso usar o Aspose.Cells sem uma licença?**
-   - Sim, mas com limitações. Considere solicitar uma licença temporária para acesso total.
-2. **O Aspose.Cells suporta todos os formatos do Excel?**
-   - Ele suporta os formatos mais populares, como XLSX e CSV, quando configurado corretamente.
-3. **Como lidar com erros durante o carregamento de arquivos?**
-   - Use blocos try-catch para gerenciar exceções como `FileNotFoundException`.
-4. **O Aspose.Cells pode ser usado em um ambiente de nuvem?**
-   - Sim, ele pode ser integrado a vários ambientes, incluindo AWS ou Azure.
-5. **Qual é a melhor maneira de aprender mais sobre os recursos do Aspose.Cells?**
-   - Explore seus [documentação oficial](https://reference.aspose.com/cells/java/) para guias e exemplos abrangentes.
+
+**Posso usar o Aspose.Cells sem uma licença?**  
+Sim, mas com limitações. Considere solicitar uma licença temporária para acesso total.
+
+**O Aspose.Cells suporta todos os formatos do Excel?**  
+Ele suporta os formatos mais populares, como XLSX e CSV, quando configurado corretamente.
+
+**Como lidar com erros durante o carregamento de arquivos?**  
+Use blocos try-catch para gerenciar exceções como `FileNotFoundException`.
+
+**O Aspose.Cells pode ser usado em um ambiente de nuvem?**  
+Sim, ele pode ser integrado a vários ambientes, incluindo AWS ou Azure.
+
+**Qual é a melhor maneira de aprender mais sobre os recursos do Aspose.Cells?**  
+Explore seus [documentação oficial](https://reference.aspose.com/cells/java/) para guias e exemplos abrangentes.
 
 ## Recursos
 - **Documentação:** Guias completos estão disponíveis em [Documentação Java do Aspose Cells](https://reference.aspose.com/cells/java/).

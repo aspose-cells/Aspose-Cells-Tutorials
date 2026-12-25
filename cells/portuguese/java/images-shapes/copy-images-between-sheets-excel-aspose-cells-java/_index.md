@@ -176,16 +176,20 @@ Para aprofundar seu conhecimento, explore mais recursos do Aspose.Cells ou integ
 
 ## Seção de perguntas frequentes
 
-1. **Como atualizo a escala de uma imagem copiada?**
-   - Você pode ajustar o `WidthScale` e `HeightScale` parâmetros no `add` método para alterar o tamanho proporcionalmente.
-2. **Posso copiar várias fotos de uma vez?**
-   - Sim, faça um loop pela coleção usando `getPictures().size()` e aplique a lógica de cópia para cada imagem.
-3. **E se a planilha não existir?**
-   - Aspose.Cells lançará uma exceção; trate-a verificando se a planilha existe antes de tentar acessá-la.
-4. **Existe uma maneira de automatizar esse processo para várias pastas de trabalho?**
-   - Implemente um loop que itere por todos os arquivos em um diretório, aplicando essas etapas a cada arquivo.
-5. **Como posso resolver erros relacionados à licença?**
-   - Certifique-se de que o caminho do arquivo de licença esteja correto e que você o inicializou antes de criar qualquer objeto da pasta de trabalho.
+**Como atualizo a escala de uma imagem copiada?**  
+Você pode ajustar o `WidthScale` e `HeightScale` parâmetros no `add` método para alterar o tamanho proporcionalmente.
+
+**Posso copiar várias fotos de uma vez?**  
+Sim, faça um loop pela coleção usando `getPictures().size()` e aplique a lógica de cópia para cada imagem.
+
+**E se a planilha não existir?**  
+Aspose.Cells lançará uma exceção; trate-a verificando se a planilha existe antes de tentar acessá-la.
+
+**Existe uma maneira de automatizar esse processo para várias pastas de trabalho?**  
+Implemente um loop que itere por todos os arquivos em um diretório, aplicando essas etapas a cada arquivo.
+
+**Como posso resolver erros relacionados à licença?**  
+Certifique-se de que o caminho do arquivo de licença esteja correto e que você o inicializou antes de criar qualquer objeto da pasta de trabalho.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/cells/java/)

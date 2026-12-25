@@ -156,20 +156,20 @@ Gotowy, aby wykorzystać te umiejętności w praktyce? Spróbuj wdrożyć je w s
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Cells dla Java?**
-   - Potężna biblioteka do pracy z plikami arkuszy kalkulacyjnych w Javie.
-   
-2. **Jak sprawdzić, czy plik jest zaszyfrowany za pomocą Aspose.Cells?**
-   - Użyj `isEncrypted` metoda z `FileFormatInfo` obiekt.
+**Czym jest Aspose.Cells dla Java?**  
+Potężna biblioteka do pracy z plikami arkuszy kalkulacyjnych w Javie.
 
-3. **Czy mogę wykryć wiele formatów plików jednocześnie?**
-   - Tak, przejrzyj katalog, aby zastosować wykrywanie formatu do każdego pliku.
+**Jak sprawdzić, czy plik jest zaszyfrowany za pomocą Aspose.Cells?**  
+Użyj `isEncrypted` metoda z `FileFormatInfo` obiekt.
 
-4. **Jakie są najczęstsze problemy przy wykrywaniu formatów plików?**
-   - Sprawdź poprawność ścieżki i typów plików; sprawdź, czy nie występują wyjątki związane z uprawnieniami dostępu do plików.
+**Czy mogę wykryć wiele formatów plików jednocześnie?**  
+Tak, przejrzyj katalog, aby zastosować wykrywanie formatu do każdego pliku.
 
-5. **Czy Aspose.Cells jest kompatybilny ze wszystkimi wersjami Java?**
-   - Obsługuje Javę 8 i nowsze wersje, co zapewnia szeroką kompatybilność.
+**Jakie są najczęstsze problemy przy wykrywaniu formatów plików?**  
+Sprawdź poprawność ścieżki i typów plików; sprawdź, czy nie występują wyjątki związane z uprawnieniami dostępu do plików.
+
+**Czy Aspose.Cells jest kompatybilny ze wszystkimi wersjami Java?**  
+Obsługuje Javę 8 i nowsze wersje, co zapewnia szeroką kompatybilność.
 
 ## Zasoby
 

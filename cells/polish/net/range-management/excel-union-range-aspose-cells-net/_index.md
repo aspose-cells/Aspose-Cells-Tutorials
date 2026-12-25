@@ -181,20 +181,20 @@ W tym samouczku omówiliśmy tworzenie i używanie zakresów unii w skoroszytach
 
 ## Sekcja FAQ
 
-1. **Czym jest zakres unii w programie Excel?**
-   - Zakres unii umożliwia traktowanie wielu nieprzylegających do siebie zakresów komórek jako jednego, co upraszcza zadania związane z manipulacją danymi w różnych kolumnach.
+**Czym jest zakres unii w programie Excel?**  
+Zakres unii umożliwia traktowanie wielu nieprzylegających do siebie zakresów komórek jako jednego, co upraszcza zadania związane z manipulacją danymi w różnych kolumnach.
 
-2. **Jak zainstalować Aspose.Cells dla .NET?**
-   - Użyj udostępnionych poleceń instalacyjnych za pośrednictwem interfejsu .NET CLI lub konsoli NuGet Package Manager.
+**Jak zainstalować Aspose.Cells dla .NET?**  
+Użyj udostępnionych poleceń instalacyjnych za pośrednictwem interfejsu .NET CLI lub konsoli NuGet Package Manager.
 
-3. **Czy mogę używać Aspose.Cells w przypadku dużych zestawów danych?**
-   - Tak, ale warto rozważyć przetwarzanie w blokach, aby skutecznie zarządzać wykorzystaniem pamięci.
+**Czy mogę używać Aspose.Cells w przypadku dużych zestawów danych?**  
+Tak, ale warto rozważyć przetwarzanie w blokach, aby skutecznie zarządzać wykorzystaniem pamięci.
 
-4. **Co się stanie, jeśli zakres mojej unii obejmuje wiele arkuszy?**
-   - Obecnie zakresy union są ograniczone do komórek w tym samym arkuszu kalkulacyjnym. W przypadku operacji na wielu arkuszach należy rozważyć alternatywne strategie lub metody ręczne.
+**Co się stanie, jeśli zakres mojej unii obejmuje wiele arkuszy?**  
+Obecnie zakresy union są ograniczone do komórek w tym samym arkuszu kalkulacyjnym. W przypadku operacji na wielu arkuszach należy rozważyć alternatywne strategie lub metody ręczne.
 
-5. **Czy istnieje ograniczenie liczby zakresów, które mogę uwzględnić w unii?**
-   - Chociaż Aspose.Cells nie ogranicza wprost liczby zakresów, wydajność może się pogorszyć przy zbyt dużej liczbie dużych i złożonych unii.
+**Czy istnieje ograniczenie liczby zakresów, które mogę uwzględnić w unii?**  
+Chociaż Aspose.Cells nie ogranicza wprost liczby zakresów, wydajność może się pogorszyć przy zbyt dużej liczbie dużych i złożonych unii.
 
 ## Zasoby
 

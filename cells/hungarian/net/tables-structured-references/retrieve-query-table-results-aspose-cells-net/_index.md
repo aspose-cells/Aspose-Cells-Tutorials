@@ -136,16 +136,20 @@ Készen állsz a tanultak alkalmazására? Próbálj meg létrehozni egy kisebb 
 
 ## GYIK szekció
 
-1. **Használhatom az Aspose.Cells for .NET-et Linuxon?**
-   - Igen, kompatibilis a .NET Core-ral, így Linuxon is használható.
-2. **Milyen rendszerkövetelmények szükségesek az Aspose.Cells futtatásához?**
-   - A .NET Framework vagy a .NET Core és a Visual Studio kompatibilis verziója (vagy bármilyen C# IDE).
-3. **Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**
-   - Optimalizálja az olvasási/írási műveleteket, és vegye figyelembe a memóriakezelési technikákat.
-4. **Van közösségi vagy támogatói fórum az Aspose.Cells felhasználók számára?**
-   - Igen, látogassa meg [Aspose fórumai](https://forum.aspose.com/c/cells/9) támogatásért és megbeszélésekért.
-5. **Testreszabhatom tovább az adatlekérési folyamatot?**
-   - Természetesen! Fedezze fel az Aspose.Cells haladó funkcióit, hogy a megoldást az Ön igényeire szabhassa.
+**Használhatom az Aspose.Cells for .NET-et Linuxon?**  
+Igen, kompatibilis a .NET Core-ral, így Linuxon is használható.
+
+**Milyen rendszerkövetelmények szükségesek az Aspose.Cells futtatásához?**  
+A .NET Framework vagy a .NET Core és a Visual Studio kompatibilis verziója (vagy bármilyen C# IDE).
+
+**Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**  
+Optimalizálja az olvasási/írási műveleteket, és vegye figyelembe a memóriakezelési technikákat.
+
+**Van közösségi vagy támogatói fórum az Aspose.Cells felhasználók számára?**  
+Igen, látogassa meg [Aspose fórumai](https://forum.aspose.com/c/cells/9) támogatásért és megbeszélésekért.
+
+**Testreszabhatom tovább az adatlekérési folyamatot?**  
+Természetesen! Fedezze fel az Aspose.Cells haladó funkcióit, hogy a megoldást az Ön igényeire szabhassa.
 
 ## Erőforrás
 - **Dokumentáció**Átfogó útmutatók a következő címen: [Aspose dokumentáció](https://reference.aspose.com/cells/net/)

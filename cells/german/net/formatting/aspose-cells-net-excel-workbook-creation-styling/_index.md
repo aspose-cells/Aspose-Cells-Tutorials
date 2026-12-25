@@ -147,16 +147,20 @@ In diesem Tutorial haben Sie gelernt, wie Sie Excel-Arbeitsmappen mit Aspose.Cel
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Cells für .NET?**
-   - Eine umfassende Bibliothek zur programmgesteuerten Verwaltung von Excel-Dateien in .NET-Umgebungen.
-2. **Wie installiere ich Aspose.Cells für .NET?**
-   - Verwenden Sie die .NET-CLI oder den NuGet-Paket-Manager, um es als Abhängigkeit zu Ihrem Projekt hinzuzufügen.
-3. **Kann ich Aspose.Cells ohne Lizenz verwenden?**
-   - Ja, allerdings mit eingeschränkter Funktionalität. Erwägen Sie den Erwerb einer temporären oder kostenpflichtigen Lizenz für den vollen Funktionsumfang.
-4. **Welche Probleme treten häufig bei der Verwendung von Aspose.Cells auf?**
-   - Stellen Sie sicher, dass Sie über die richtige Version von .NET verfügen und dass die Bibliothek für den vollständigen Funktionsumfang ordnungsgemäß lizenziert ist.
-5. **Wo finde ich Unterstützung, wenn ich auf Probleme stoße?**
-   - Besuchen Sie die [Aspose-Forum](https://forum.aspose.com/c/cells/9) für die Unterstützung durch die Community und von offizieller Seite.
+**Was ist Aspose.Cells für .NET?**  
+Eine umfassende Bibliothek zur programmgesteuerten Verwaltung von Excel-Dateien in .NET-Umgebungen.
+
+**Wie installiere ich Aspose.Cells für .NET?**  
+Verwenden Sie die .NET-CLI oder den NuGet-Paket-Manager, um es als Abhängigkeit zu Ihrem Projekt hinzuzufügen.
+
+**Kann ich Aspose.Cells ohne Lizenz verwenden?**  
+Ja, allerdings mit eingeschränkter Funktionalität. Erwägen Sie den Erwerb einer temporären oder kostenpflichtigen Lizenz für den vollen Funktionsumfang.
+
+**Welche Probleme treten häufig bei der Verwendung von Aspose.Cells auf?**  
+Stellen Sie sicher, dass Sie über die richtige Version von .NET verfügen und dass die Bibliothek für den vollständigen Funktionsumfang ordnungsgemäß lizenziert ist.
+
+**Wo finde ich Unterstützung, wenn ich auf Probleme stoße?**  
+Besuchen Sie die [Aspose-Forum](https://forum.aspose.com/c/cells/9) für die Unterstützung durch die Community und von offizieller Seite.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/cells/net/)

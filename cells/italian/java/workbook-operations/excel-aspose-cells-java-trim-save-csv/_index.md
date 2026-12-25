@@ -129,16 +129,21 @@ Abbiamo esplorato come sfruttare le potenti funzionalità di Aspose.Cells per Ja
 Per approfondire ulteriormente, si consiglia di approfondire le funzionalità più avanzate offerte da Aspose.Cells.
 
 ## Sezione FAQ
-1. **Quali sono i requisiti di sistema per utilizzare Aspose.Cells in Java?**
-   - JDK 8 o superiore e qualsiasi IDE moderno come IntelliJ IDEA o Eclipse.
-2. **Come posso ottenere una prova gratuita di Aspose.Cells per Java?**
-   - Scaricalo direttamente da [Pagina delle release di Aspose](https://releases.aspose.com/cells/java/).
-3. **Aspose.Cells è in grado di gestire in modo efficiente file Excel di grandi dimensioni?**
-   - Sì, ma monitorare l'utilizzo della memoria e ottimizzare i percorsi del codice sono fondamentali.
-4. **In quali formati posso convertire Excel utilizzando Aspose.Cells?**
-   - Oltre al formato CSV, puoi salvare anche in formato XLSX, PDF, HTML e altro ancora.
-5. **Come posso gestire le righe e le colonne vuote quando salvo in formato CSV?**
-   - Utilizzo `TxtSaveOptions` con `setTrimLeadingBlankRowAndColumn(true)` per le opzioni di rifinitura.
+
+**Quali sono i requisiti di sistema per utilizzare Aspose.Cells in Java?**  
+JDK 8 o superiore e qualsiasi IDE moderno come IntelliJ IDEA o Eclipse.
+
+**Come posso ottenere una prova gratuita di Aspose.Cells per Java?**  
+Scaricalo direttamente da [Pagina delle release di Aspose](https://releases.aspose.com/cells/java/).
+
+**Aspose.Cells è in grado di gestire in modo efficiente file Excel di grandi dimensioni?**  
+Sì, ma monitorare l'utilizzo della memoria e ottimizzare i percorsi del codice sono fondamentali.
+
+**In quali formati posso convertire Excel utilizzando Aspose.Cells?**  
+Oltre al formato CSV, puoi salvare anche in formato XLSX, PDF, HTML e altro ancora.
+
+**Come posso gestire le righe e le colonne vuote quando salvo in formato CSV?**  
+Utilizzo `TxtSaveOptions` con `setTrimLeadingBlankRowAndColumn(true)` per le opzioni di rifinitura.
 
 ## Risorse
 - [Documentazione](https://reference.aspose.com/cells/java/)

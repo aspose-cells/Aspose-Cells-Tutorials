@@ -156,16 +156,21 @@ Você aprendeu a abrir um arquivo do Excel, configurar opções de salvamento de
 Pronto para colocar essas habilidades em prática? Experimente implementar a solução e veja como ela agiliza seu processo de gerenciamento de documentos!
 
 ## Seção de perguntas frequentes
-1. **O que é Aspose.Cells para .NET?**
-   - É uma biblioteca poderosa para gerenciar planilhas no .NET, incluindo abrir, modificar e salvar arquivos do Excel.
-2. **Como escolho quais páginas salvar como PDF?**
-   - Use o `PageIndex` e `PageCount` propriedades de `PdfSaveOptions`.
-3. **O Aspose.Cells pode manipular arquivos grandes do Excel com eficiência?**
-   - Sim, mas otimizar o uso de recursos é crucial para lidar com documentos maiores de forma eficaz.
-4. **Existe um limite para o número de páginas que posso converter para PDF?**
-   - A biblioteca suporta a conversão de qualquer intervalo dentro dos limites de páginas do documento.
-5. **Como posso começar a usar o Aspose.Cells se sou novo em programação .NET?**
-   - Comece instalando a biblioteca e explorando sua documentação para tutoriais e exemplos.
+
+**O que é Aspose.Cells para .NET?**  
+É uma biblioteca poderosa para gerenciar planilhas no .NET, incluindo abrir, modificar e salvar arquivos do Excel.
+
+**Como escolho quais páginas salvar como PDF?**  
+Use o `PageIndex` e `PageCount` propriedades de `PdfSaveOptions`.
+
+**O Aspose.Cells pode manipular arquivos grandes do Excel com eficiência?**  
+Sim, mas otimizar o uso de recursos é crucial para lidar com documentos maiores de forma eficaz.
+
+**Existe um limite para o número de páginas que posso converter para PDF?**  
+A biblioteca suporta a conversão de qualquer intervalo dentro dos limites de páginas do documento.
+
+**Como posso começar a usar o Aspose.Cells se sou novo em programação .NET?**  
+Comece instalando a biblioteca e explorando sua documentação para tutoriais e exemplos.
 
 ## Recursos
 - [Documentação do Aspose.Cells](https://reference.aspose.com/cells/net/)

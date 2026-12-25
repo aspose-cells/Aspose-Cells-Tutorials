@@ -146,16 +146,21 @@ Optimaliseer de prestaties bij het gebruik van Aspose.Cells in .NET:
 U hebt geleerd hoe u benoemde bereiken kunt maken, comboboxen kunt toevoegen die aan deze bereiken zijn gekoppeld, cellen kunt vullen met gegevens, dynamische formules kunt maken en grafieken kunt configureren met Aspose.Cells voor .NET. Deze functies verbeteren de interactiviteit en efficiëntie van uw Excel-rapporten. Ontdek extra functionaliteiten zoals voorwaardelijke opmaak of draaitabellen om uw applicaties verder te verrijken.
 
 ## FAQ-sectie
-1. **Wat is Aspose.Cells voor .NET?** 
-   Een bibliotheek waarmee ontwikkelaars programmatisch Excel-bestanden kunnen maken, wijzigen en beheren.
-2. **Hoe installeer ik Aspose.Cells voor .NET?**
-   Gebruik de .NET CLI of Package Manager zoals hierboven weergegeven.
-3. **Kan ik Aspose.Cells gebruiken zonder licentie?**
-   Ja, maar met beperkingen. Neem een tijdelijke licentie voor volledige functionaliteit.
-4. **Wat zijn dynamische formules?**
-   Formules die automatisch worden aangepast op basis van gebruikersinvoer of wijzigingen in de gegevens.
-5. **Hoe koppel ik een ComboBox aan een benoemd bereik in Excel met behulp van Aspose.Cells?**
-   Stel de `InputRange` eigenschap van de ComboBox aan de naam van uw bereik toevoegen, zoals hierboven gedemonstreerd.
+
+**Wat is Aspose.Cells voor .NET?**  
+Een bibliotheek waarmee ontwikkelaars programmatisch Excel-bestanden kunnen maken, wijzigen en beheren.
+
+**Hoe installeer ik Aspose.Cells voor .NET?**  
+Gebruik de .NET CLI of Package Manager zoals hierboven weergegeven.
+
+**Kan ik Aspose.Cells gebruiken zonder licentie?**  
+Ja, maar met beperkingen. Neem een tijdelijke licentie voor volledige functionaliteit.
+
+**Wat zijn dynamische formules?**  
+Formules die automatisch worden aangepast op basis van gebruikersinvoer of wijzigingen in de gegevens.
+
+**Hoe koppel ik een ComboBox aan een benoemd bereik in Excel met behulp van Aspose.Cells?**  
+Stel de `InputRange` eigenschap van de ComboBox aan de naam van uw bereik toevoegen, zoals hierboven gedemonstreerd.
 
 ## Bronnen
 - [Aspose.Cells voor .NET-documentatie](https://reference.aspose.com/cells/net/)

@@ -129,16 +129,21 @@ Ebben az oktatóanyagban megtanultad, hogyan tölthetsz be egy Excel-munkafüzet
 Fontolja meg további funkciók felfedezését, például az Excel-fájlok különböző formátumokban történő olvasását, módosítását vagy mentését az Aspose.Cells segítségével.
 
 ## GYIK szekció
-1. **Használhatom az Aspose.Cells-t Java-ban licenc nélkül?**
-   - Igen, elkezdheted egy ingyenes próbaverzióval, de ennek lehetnek korlátai. Fontold meg egy ideiglenes vagy kereskedelmi licenc beszerzését a teljes funkcionalitás érdekében.
-2. **Milyen más fájlformátumokat támogat az Aspose.Cells?**
-   - Az Excel fájlok mellett az Aspose.Cells támogatja a CSV, ODS és más fájlokat is. Lásd a [dokumentáció](https://reference.aspose.com/cells/java/) a részletekért.
-3. **Hogyan kezelhetek hatékonyan nagy adathalmazokat Java-ban az Aspose.Cells használatával?**
-   - Foglaljon le elegendő memóriát, és fontolja meg az adatok kisebb részletekben vagy kötegekben történő feldolgozását.
-4. **Támogatott az egyéni XML struktúrák használata az adatok exportálásakor?**
-   - Igen, az XML-kimenetet szükség szerint testreszabhatja a munkafüzet és annak tartalmának exportálás előtti módosításával.
-5. **Hol kérhetek segítséget, ha problémákba ütközöm?**
-   - Segítségért látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9) ahol kérdéseket tehet fel, vagy megoldásokat találhat más felhasználóktól.
+
+**Használhatom az Aspose.Cells-t Java-ban licenc nélkül?**  
+Igen, elkezdheted egy ingyenes próbaverzióval, de ennek lehetnek korlátai. Fontold meg egy ideiglenes vagy kereskedelmi licenc beszerzését a teljes funkcionalitás érdekében.
+
+**Milyen más fájlformátumokat támogat az Aspose.Cells?**  
+Az Excel fájlok mellett az Aspose.Cells támogatja a CSV, ODS és más fájlokat is. Lásd a [dokumentáció](https://reference.aspose.com/cells/java/) a részletekért.
+
+**Hogyan kezelhetek hatékonyan nagy adathalmazokat Java-ban az Aspose.Cells használatával?**  
+Foglaljon le elegendő memóriát, és fontolja meg az adatok kisebb részletekben vagy kötegekben történő feldolgozását.
+
+**Támogatott az egyéni XML struktúrák használata az adatok exportálásakor?**  
+Igen, az XML-kimenetet szükség szerint testreszabhatja a munkafüzet és annak tartalmának exportálás előtti módosításával.
+
+**Hol kérhetek segítséget, ha problémákba ütközöm?**  
+Segítségért látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9) ahol kérdéseket tehet fel, vagy megoldásokat találhat más felhasználóktól.
 
 ## Erőforrás
 - **Dokumentáció**Részletes útmutatókat és API-referenciákat itt talál: [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/).

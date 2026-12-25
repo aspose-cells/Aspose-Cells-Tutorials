@@ -112,16 +112,21 @@ Door deze tutorial te volgen, hebt u geleerd hoe u werkmappen met geoptimaliseer
 **Probeer deze technieken te implementeren** in uw projecten en ontgrendel het volledige potentieel van het eenvoudig verwerken van grote datasets!
 
 ## FAQ-sectie
-1. **Hoe beheer ik geheugeninstellingen voor meerdere werkbladen?**
-   - Toepassen `MEMORY_PREFERENCE` afzonderlijk aan de cellenverzameling van elk werkblad toevoegen, zoals hierboven weergegeven.
-2. **Wat is de beste manier om met zeer grote spreadsheets te werken?**
-   - Gebruik streaming-API's en stel de geheugenvoorkeur van de werkmap in om het resourcegebruik te optimaliseren.
-3. **Kan ik dynamisch schakelen tussen verschillende geheugeninstellingen?**
-   - Ja, pas de `MemorySetting` op basis van de huidige gegevensverwerkingsbehoeften van uw toepassing.
-4. **Wat als mijn applicatie nog steeds prestatieproblemen ondervindt?**
-   - Bekijk de toewijzing van bronnen, stroomlijn gegevensverwerking en overweeg om uw hardware te upgraden voor betere prestaties.
-5. **Waar kan ik meer gedetailleerde documentatie over Aspose.Cells-functies vinden?**
-   - Bezoek [Aspose.Cells-documentatie](https://reference.aspose.com/cells/java/) voor uitgebreide handleidingen en API-referenties.
+
+**Hoe beheer ik geheugeninstellingen voor meerdere werkbladen?**  
+Toepassen `MEMORY_PREFERENCE` afzonderlijk aan de cellenverzameling van elk werkblad toevoegen, zoals hierboven weergegeven.
+
+**Wat is de beste manier om met zeer grote spreadsheets te werken?**  
+Gebruik streaming-API's en stel de geheugenvoorkeur van de werkmap in om het resourcegebruik te optimaliseren.
+
+**Kan ik dynamisch schakelen tussen verschillende geheugeninstellingen?**  
+Ja, pas de `MemorySetting` op basis van de huidige gegevensverwerkingsbehoeften van uw toepassing.
+
+**Wat als mijn applicatie nog steeds prestatieproblemen ondervindt?**  
+Bekijk de toewijzing van bronnen, stroomlijn gegevensverwerking en overweeg om uw hardware te upgraden voor betere prestaties.
+
+**Waar kan ik meer gedetailleerde documentatie over Aspose.Cells-functies vinden?**  
+Bezoek [Aspose.Cells-documentatie](https://reference.aspose.com/cells/java/) voor uitgebreide handleidingen en API-referenties.
 
 ## Bronnen
 - **Documentatie:** [Uitgebreide gids](https://reference.aspose.com/cells/java/)

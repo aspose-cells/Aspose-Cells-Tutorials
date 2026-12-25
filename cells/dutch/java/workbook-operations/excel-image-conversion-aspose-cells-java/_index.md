@@ -114,16 +114,21 @@ Met Aspose.Cells voor Java is het converteren van Excel-werkbladen naar afbeeldi
 **Volgende stappen:** Probeer extra functies te implementeren, zoals batchverwerking van meerdere vellen of aangepaste uitvoerformaten om de functionaliteit van uw project uit te breiden.
 
 ## FAQ-sectie
-1. **Wat is Aspose.Cells voor Java?**
-   - Het is een bibliotheek waarmee u Excel-bestanden in Java-toepassingen kunt beheren en converteren.
-2. **Hoe werk ik met grote Excel-bestanden met Aspose.Cells?**
-   - Optimaliseer het geheugengebruik door de levenscycli van objecten te beheren en indien beschikbaar streaming-API's te gebruiken.
-3. **Kan ik de afmetingen van afbeeldingen aanpassen bij het converteren van vellen naar afbeeldingen?**
-   - Ja, u kunt de renderopties aanpassen of afbeeldingen nabewerken indien nodig voor specifieke afmetingsvereisten.
-4. **Wat zijn enkele veelvoorkomende fouten tijdens de conversie?**
-   - Zorg ervoor dat de paden juist zijn en controleer of er voldoende machtigingen zijn voor de mappen die betrokken zijn bij het lezen/schrijven van bestanden.
-5. **Hoe kan ik de beeldkwaliteit verbeteren?**
-   - Verhoog DPI-instellingen in `ImageOrPrintOptions` maar wees u bewust van de mogelijke compromissen ten aanzien van prestaties.
+
+**Wat is Aspose.Cells voor Java?**  
+Het is een bibliotheek waarmee u Excel-bestanden in Java-toepassingen kunt beheren en converteren.
+
+**Hoe werk ik met grote Excel-bestanden met Aspose.Cells?**  
+Optimaliseer het geheugengebruik door de levenscycli van objecten te beheren en indien beschikbaar streaming-API's te gebruiken.
+
+**Kan ik de afmetingen van afbeeldingen aanpassen bij het converteren van vellen naar afbeeldingen?**  
+Ja, u kunt de renderopties aanpassen of afbeeldingen nabewerken indien nodig voor specifieke afmetingsvereisten.
+
+**Wat zijn enkele veelvoorkomende fouten tijdens de conversie?**  
+Zorg ervoor dat de paden juist zijn en controleer of er voldoende machtigingen zijn voor de mappen die betrokken zijn bij het lezen/schrijven van bestanden.
+
+**Hoe kan ik de beeldkwaliteit verbeteren?**  
+Verhoog DPI-instellingen in `ImageOrPrintOptions` maar wees u bewust van de mogelijke compromissen ten aanzien van prestaties.
 
 ## Bronnen
 - [Aspose.Cells-documentatie](https://reference.aspose.com/cells/java/)

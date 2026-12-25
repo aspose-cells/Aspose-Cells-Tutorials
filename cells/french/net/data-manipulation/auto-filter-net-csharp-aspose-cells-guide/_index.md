@@ -124,16 +124,20 @@ Prêt à mettre vos compétences à l'épreuve ? Essayez de mettre en pratique 
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Cells pour .NET ?**
-   - Une bibliothèque permettant de gérer les fichiers Excel par programmation, offrant des fonctionnalités telles que le filtre automatique sans avoir besoin d'installer Microsoft Office.
-2. **Comment appliquer des filtres à plusieurs colonnes à la fois ?**
-   - Réglez le `AutoFilter.Range` propriété avec une plage qui inclut toutes les colonnes souhaitées.
-3. **Puis-je utiliser Aspose.Cells dans des projets commerciaux ?**
-   - Oui, mais vous aurez besoin d'une licence valide pour une utilisation commerciale.
-4. **Quels sont les problèmes courants lors de l’utilisation d’Aspose.Cells ?**
-   - Les erreurs de chemin de fichier et les problèmes d’autorisation sont fréquents ; assurez-vous que les chemins sont corrects et accessibles.
-5. **Existe-t-il une assistance disponible si je rencontre des problèmes ?**
-   - Oui, visitez le [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9) pour obtenir l'aide des experts de la communauté et du personnel d'Aspose.
+**Qu'est-ce qu'Aspose.Cells pour .NET ?**  
+Une bibliothèque permettant de gérer les fichiers Excel par programmation, offrant des fonctionnalités telles que le filtre automatique sans avoir besoin d'installer Microsoft Office.
+
+**Comment appliquer des filtres à plusieurs colonnes à la fois ?**  
+Réglez le `AutoFilter.Range` propriété avec une plage qui inclut toutes les colonnes souhaitées.
+
+**Puis-je utiliser Aspose.Cells dans des projets commerciaux ?**  
+Oui, mais vous aurez besoin d'une licence valide pour une utilisation commerciale.
+
+**Quels sont les problèmes courants lors de l’utilisation d’Aspose.Cells ?**  
+Les erreurs de chemin de fichier et les problèmes d’autorisation sont fréquents ; assurez-vous que les chemins sont corrects et accessibles.
+
+**Existe-t-il une assistance disponible si je rencontre des problèmes ?**  
+Oui, visitez le [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9) pour obtenir l'aide des experts de la communauté et du personnel d'Aspose.
 
 ## Ressources
 - **Documentation:** [Documentation Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

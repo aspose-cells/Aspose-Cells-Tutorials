@@ -121,20 +121,20 @@ Prêt à sécuriser vos classeurs Excel ? Commencez à mettre en œuvre ces tec
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'une signature de projet VBA ?**
-   - Une signature numérique qui confirme l’authenticité et l’intégrité d’un classeur prenant en charge les macros.
+**Qu'est-ce qu'une signature de projet VBA ?**  
+Une signature numérique qui confirme l’authenticité et l’intégrité d’un classeur prenant en charge les macros.
 
-2. **Puis-je utiliser Aspose.Cells à des fins non commerciales ?**
-   - Oui, vous pouvez commencer par un essai gratuit pour explorer ses capacités pour des projets personnels ou éducatifs.
+**Puis-je utiliser Aspose.Cells à des fins non commerciales ?**  
+Oui, vous pouvez commencer par un essai gratuit pour explorer ses capacités pour des projets personnels ou éducatifs.
 
-3. **Comment gérer des fichiers Excel volumineux avec Aspose.Cells ?**
-   - Optimisez l'utilisation de la mémoire en supprimant les objets de manière appropriée et envisagez de traiter les fichiers par morceaux si nécessaire.
+**Comment gérer des fichiers Excel volumineux avec Aspose.Cells ?**  
+Optimisez l'utilisation de la mémoire en supprimant les objets de manière appropriée et envisagez de traiter les fichiers par morceaux si nécessaire.
 
-4. **Existe-t-il une assistance disponible si je rencontre des problèmes ?**
-   - Absolument, consultez les forums Aspose pour obtenir une assistance communautaire ou contactez leur service client.
+**Existe-t-il une assistance disponible si je rencontre des problèmes ?**  
+Absolument, consultez les forums Aspose pour obtenir une assistance communautaire ou contactez leur service client.
 
-5. **Quels autres formats de documents Aspose.Cells peut-il gérer ?**
-   - Au-delà des classeurs Excel, il prend en charge divers formats de fichiers tels que CSV, ODS et PDF.
+**Quels autres formats de documents Aspose.Cells peut-il gérer ?**  
+Au-delà des classeurs Excel, il prend en charge divers formats de fichiers tels que CSV, ODS et PDF.
 
 ## Ressources
 

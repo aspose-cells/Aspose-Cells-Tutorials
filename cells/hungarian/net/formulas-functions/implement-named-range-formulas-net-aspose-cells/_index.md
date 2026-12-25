@@ -146,16 +146,20 @@ Most már megtanultad, hogyan implementálhatsz névvel ellátott tartománykép
 
 ## GYIK szekció
 
-1. **Hogyan kezelhetem a különböző területi beállításokat Excelben az Aspose.Cells segítségével?**
-   - Képletek testreszabása olyan függvényekkel, mint a `INDIRECT` amelyek alkalmazkodnak a helyi beállításokhoz.
-2. **Automatizálhatok egyszerre több munkafüzetet?**
-   - Igen, a munkafüzet-gyűjteményeken való végighaladva, ugyanazon logika alkalmazásával.
-3. **Mi van, ha a képletem nem értékelődik ki helyesen németül?**
-   - Ellenőrizd a területi beállításokra jellemző szintaxisvariációkat, vagy használd az Aspose.Cells beépített függvényeit a lokalizációhoz.
-4. **Van-e teljesítménybeli költsége a képletekkel elnevezett tartományok használatának?**
-   - Általában minimális, de biztosítja a hatékony memóriahasználatot és a felesleges újraszámítások elkerülését.
-5. **Hogyan terjeszthetem ki ezt a megoldást a német nyelven kívül más nyelvekre is?**
-   - Igazítsa a képleteket az egyes területi beállítások konkrét követelményeihez.
+**Hogyan kezelhetem a különböző területi beállításokat Excelben az Aspose.Cells segítségével?**  
+Képletek testreszabása olyan függvényekkel, mint a `INDIRECT` amelyek alkalmazkodnak a helyi beállításokhoz.
+
+**Automatizálhatok egyszerre több munkafüzetet?**  
+Igen, a munkafüzet-gyűjteményeken való végighaladva, ugyanazon logika alkalmazásával.
+
+**Mi van, ha a képletem nem értékelődik ki helyesen németül?**  
+Ellenőrizd a területi beállításokra jellemző szintaxisvariációkat, vagy használd az Aspose.Cells beépített függvényeit a lokalizációhoz.
+
+**Van-e teljesítménybeli költsége a képletekkel elnevezett tartományok használatának?**  
+Általában minimális, de biztosítja a hatékony memóriahasználatot és a felesleges újraszámítások elkerülését.
+
+**Hogyan terjeszthetem ki ezt a megoldást a német nyelven kívül más nyelvekre is?**  
+Igazítsa a képleteket az egyes területi beállítások konkrét követelményeihez.
 
 ## Erőforrás
 

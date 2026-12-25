@@ -129,16 +129,22 @@ Implementando um costume `IStreamProvider` Com o Aspose.Cells para Java, você g
 - Explore recursos adicionais do Aspose.Cells para obter recursos mais avançados de manuseio de documentos.
 Pronto para começar a implementar? Explore nossos recursos abaixo para obter mais orientação e suporte!
 ## Seção de perguntas frequentes
-1. **Para que é usado o Aspose.Cells para Java?**
-   - É uma biblioteca que permite a manipulação de arquivos do Excel, incluindo conversões para PDF com gerenciamento de recursos personalizado.
-2. **Como lidar com imagens grandes na minha conversão de Excel para PDF?**
-   - Otimize o tamanho das imagens antes de incorporá-las usando o `IStreamProvider`.
-3. **Posso usar o Aspose.Cells sem comprar uma licença imediatamente?**
-   - Sim, você pode começar com um teste gratuito para avaliar seus recursos.
-4. **Quais são alguns problemas comuns ao converter arquivos do Excel para PDF?**
-   - Má gestão de recursos, caminhos de arquivo incorretos e alocação de memória insuficiente são armadilhas comuns.
-5. **Como integro o Aspose.Cells aos meus projetos Java existentes?**
-   - Use Maven ou Gradle para gerenciamento de dependências, conforme descrito na seção de configuração.
+
+**Para que é usado o Aspose.Cells para Java?**  
+É uma biblioteca que permite a manipulação de arquivos do Excel, incluindo conversões para PDF com gerenciamento de recursos personalizado.
+
+**Como lidar com imagens grandes na minha conversão de Excel para PDF?**  
+Otimize o tamanho das imagens antes de incorporá-las usando o `IStreamProvider`.
+
+**Posso usar o Aspose.Cells sem comprar uma licença imediatamente?**  
+Sim, você pode começar com um teste gratuito para avaliar seus recursos.
+
+**Quais são alguns problemas comuns ao converter arquivos do Excel para PDF?**  
+Má gestão de recursos, caminhos de arquivo incorretos e alocação de memória insuficiente são armadilhas comuns.
+
+**Como integro o Aspose.Cells aos meus projetos Java existentes?**  
+Use Maven ou Gradle para gerenciamento de dependências, conforme descrito na seção de configuração.
+
 ## Recursos
 - **Documentação:** [Documentação do Aspose.Cells](https://reference.aspose.com/cells/java/)
 - **Download:** [Lançamentos do Aspose.Cells](https://releases.aspose.com/cells/java/)

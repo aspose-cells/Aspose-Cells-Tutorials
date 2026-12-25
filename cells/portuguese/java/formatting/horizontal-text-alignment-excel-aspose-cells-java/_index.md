@@ -162,16 +162,20 @@ Pronto para dar um passo adiante? Implemente essas técnicas no seu próximo pro
 
 ## Seção de perguntas frequentes
 
-1. **Como instalo o Aspose.Cells para Java?**
-   - Use dependências do Maven ou Gradle, conforme mostrado acima.
-2. **Posso alinhar texto verticalmente usando Aspose.Cells?**
-   - Sim, use o `setVerticalAlignment` método com tipos de alinhamento apropriados.
-3. **E se o arquivo do Excel não for salvo corretamente?**
-   - Certifique-se de ter permissões de gravação e verifique se há exceções no seu código.
-4. **Existe um limite para o número de planilhas que posso criar?**
-   - O Aspose.Cells suporta até 1.048.576 planilhas por pasta de trabalho.
-5. **Como lidar com grandes conjuntos de dados com o Aspose.Cells?**
-   - Use o processamento em lote e otimize as configurações de memória para melhor desempenho.
+**Como instalo o Aspose.Cells para Java?**  
+Use dependências do Maven ou Gradle, conforme mostrado acima.
+
+**Posso alinhar texto verticalmente usando Aspose.Cells?**  
+Sim, use o `setVerticalAlignment` método com tipos de alinhamento apropriados.
+
+**E se o arquivo do Excel não for salvo corretamente?**  
+Certifique-se de ter permissões de gravação e verifique se há exceções no seu código.
+
+**Existe um limite para o número de planilhas que posso criar?**  
+O Aspose.Cells suporta até 1.048.576 planilhas por pasta de trabalho.
+
+**Como lidar com grandes conjuntos de dados com o Aspose.Cells?**  
+Use o processamento em lote e otimize as configurações de memória para melhor desempenho.
 
 ## Recursos
 

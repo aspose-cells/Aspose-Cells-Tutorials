@@ -121,16 +121,21 @@ Ontdek de extra functies van Aspose.Cells, zoals het maken van dynamische grafie
 Klaar om je vaardigheden verder te ontwikkelen? Implementeer deze technieken vandaag nog in je projecten!
 
 ## FAQ-sectie
-1. **Wat is Aspose.Cells?**
-   - Een bibliotheek voor het programmatisch beheren van Excel-bestanden.
-2. **Hoe ga ik om met grote datasets met externe links?**
-   - Optimaliseer geheugeninstellingen en verwerk gegevens in delen.
-3. **Kan ik Aspose.Cells gebruiken in .NET Core-projecten?**
-   - Ja, zowel .NET Framework als .NET Core worden ondersteund.
-4. **Wat zijn veelvoorkomende fouten bij het werken met externe links?**
-   - Ontbrekende bestanden of onjuiste paden kunnen problemen veroorzaken.
-5. **Hoe vraag ik een tijdelijke ontwikkelingsvergunning aan?**
-   - Vraag er een aan op de Aspose-website om tijdens het testen alle functies te ontgrendelen.
+
+**Wat is Aspose.Cells?**  
+Een bibliotheek voor het programmatisch beheren van Excel-bestanden.
+
+**Hoe ga ik om met grote datasets met externe links?**  
+Optimaliseer geheugeninstellingen en verwerk gegevens in delen.
+
+**Kan ik Aspose.Cells gebruiken in .NET Core-projecten?**  
+Ja, zowel .NET Framework als .NET Core worden ondersteund.
+
+**Wat zijn veelvoorkomende fouten bij het werken met externe links?**  
+Ontbrekende bestanden of onjuiste paden kunnen problemen veroorzaken.
+
+**Hoe vraag ik een tijdelijke ontwikkelingsvergunning aan?**  
+Vraag er een aan op de Aspose-website om tijdens het testen alle functies te ontgrendelen.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/cells/net/)

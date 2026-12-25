@@ -171,20 +171,20 @@ Für weitere Informationen können Sie sich mit den erweiterten Funktionen von A
 
 ## FAQ-Bereich
 
-1. **Welche Java-Version ist für Aspose.Cells mindestens erforderlich?**
-   - Aspose.Cells unterstützt Java 8 und spätere Versionen.
+**Welche Java-Version ist für Aspose.Cells mindestens erforderlich?**  
+Aspose.Cells unterstützt Java 8 und spätere Versionen.
 
-2. **Kann ich Aspose.Cells verwenden, um Excel-Dateien von Grund auf neu zu erstellen?**
-   - Ja, Sie können eine neue `Workbook` Objekt, ohne eine vorhandene Datei zu laden.
+**Kann ich Aspose.Cells verwenden, um Excel-Dateien von Grund auf neu zu erstellen?**  
+Ja, Sie können eine neue `Workbook` Objekt, ohne eine vorhandene Datei zu laden.
 
-3. **Wie verarbeite ich große Excel-Dateien effizient mit Aspose.Cells?**
-   - Verarbeiten Sie Daten in kleineren Segmenten und optimieren Sie die Speichereinstellungen für eine bessere Leistung.
+**Wie verarbeite ich große Excel-Dateien effizient mit Aspose.Cells?**  
+Verarbeiten Sie Daten in kleineren Segmenten und optimieren Sie die Speichereinstellungen für eine bessere Leistung.
 
-4. **Gibt es Unterstützung für verschiedene Excel-Formate wie .xlsx oder .xlsm?**
-   - Ja, Aspose.Cells unterstützt verschiedene Excel-Formate, darunter `.xls`, `.xlsx`, Und `.xlsm`.
+**Gibt es Unterstützung für verschiedene Excel-Formate wie .xlsx oder .xlsm?**  
+Ja, Aspose.Cells unterstützt verschiedene Excel-Formate, darunter `.xls`, `.xlsx`, Und `.xlsm`.
 
-5. **Kann ich Operationen auf mehreren Arbeitsblättern gleichzeitig durchführen?**
-   - Während direkte Multi-Sheet-Operationen nicht verfügbar sind, iteriert man durch die `WorksheetCollection` ermöglicht Stapelverarbeitung.
+**Kann ich Operationen auf mehreren Arbeitsblättern gleichzeitig durchführen?**  
+Während direkte Multi-Sheet-Operationen nicht verfügbar sind, iteriert man durch die `WorksheetCollection` ermöglicht Stapelverarbeitung.
 
 ## Ressourcen
 

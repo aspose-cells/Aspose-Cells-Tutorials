@@ -185,17 +185,17 @@ Ebben az oktatóanyagban azt vizsgáltuk meg, hogyan használható az Aspose.Cel
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells Java-ban való használatának fő előnye?**
-   - Excel feladatok automatizálása Java környezetekben, a termelékenység növelése és a manuális hibák csökkentése.
+**Mi az Aspose.Cells Java-ban való használatának fő előnye?**  
+Excel feladatok automatizálása Java környezetekben, a termelékenység növelése és a manuális hibák csökkentése.
 
-2. **Hogyan telepíthetem az Aspose.Cells-t, ha nem Mavent vagy Gradle-t használok?**
-   - Töltsd le a JAR fájlokat közvetlenül innen [Aspose letöltések](https://releases.aspose.com/cells/java/) és vedd fel őket a projekted osztályútvonalába.
+**Hogyan telepíthetem az Aspose.Cells-t, ha nem Mavent vagy Gradle-t használok?**  
+Töltsd le a JAR fájlokat közvetlenül innen [Aspose letöltések](https://releases.aspose.com/cells/java/) és vedd fel őket a projekted osztályútvonalába.
 
-3. **Alkalmazhatok több feltételes formázási szabályt egyetlen cellatartományra?**
-   - Igen, az Aspose.Cells lehetővé teszi az összetett szabályok konfigurálását megadott tartományokon.
+**Alkalmazhatok több feltételes formázási szabályt egyetlen cellatartományra?**  
+Igen, az Aspose.Cells lehetővé teszi az összetett szabályok konfigurálását megadott tartományokon.
 
-4. **Hogyan tudom a feltétel típusát BETWEEN-ről GREATER_THAN-ra módosítani?**
-   - Módosítsa a `addCondition` módszer paraméterei:
-     ```java
-     fcs.addCondition(FormatConditionType.CELL_VALUE, OperatorType.GREATER, "100", null);
-     ```
+**Hogyan tudom a feltétel típusát BETWEEN-ről GREATER_THAN-ra módosítani?**  
+Módosítsa a `addCondition` módszer paraméterei:
+ ```java
+ fcs.addCondition(FormatConditionType.CELL_VALUE, OperatorType.GREATER, "100", null);
+ ```

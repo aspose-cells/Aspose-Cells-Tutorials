@@ -171,16 +171,20 @@ class TestPageSavingCallback implements IPageSavingCallback {
 
 ## قسم الأسئلة الشائعة
 
-1. **كيف أقوم بإعداد نسخة تجريبية من Aspose.Cells Java؟**
-   - تنزيل من [صفحة التجربة المجانية لـ Aspose](https://releases.aspose.com/cells/java/).
-2. **هل يمكنني حفظ صفحات محددة في PDF باستخدام Aspose.Cells لـ Java؟**
-   - نعم، من خلال تنفيذ `IPageSavingCallback` واجهة.
-3. **ما هي المشكلات الشائعة عند حفظ المصنفات بتنسيق PDF؟**
-   - أخطاء مسار الملف وقيود الترخيص هي الأسباب المتكررة.
-4. **كيف أتعامل مع ملفات Excel الكبيرة باستخدام Aspose.Cells؟**
-   - تحسين استخدام الذاكرة وتكوين إعدادات JVM وفقًا لذلك.
-5. **أين يمكنني الحصول على الدعم لـ Aspose.Cells Java؟**
-   - قم بزيارة [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9) للحصول على المساعدة.
+**كيف أقوم بإعداد نسخة تجريبية من Aspose.Cells Java؟**  
+تنزيل من [صفحة التجربة المجانية لـ Aspose](https://releases.aspose.com/cells/java/).
+
+**هل يمكنني حفظ صفحات محددة في PDF باستخدام Aspose.Cells لـ Java؟**  
+نعم، من خلال تنفيذ `IPageSavingCallback` واجهة.
+
+**ما هي المشكلات الشائعة عند حفظ المصنفات بتنسيق PDF؟**  
+أخطاء مسار الملف وقيود الترخيص هي الأسباب المتكررة.
+
+**كيف أتعامل مع ملفات Excel الكبيرة باستخدام Aspose.Cells؟**  
+تحسين استخدام الذاكرة وتكوين إعدادات JVM وفقًا لذلك.
+
+**أين يمكنني الحصول على الدعم لـ Aspose.Cells Java؟**  
+قم بزيارة [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9) للحصول على المساعدة.
 
 ## موارد
 - **التوثيق:** دليل شامل في [توثيق Aspose.Cells](https://reference.aspose.com/cells/java)

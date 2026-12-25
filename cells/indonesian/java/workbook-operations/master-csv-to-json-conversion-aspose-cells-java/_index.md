@@ -152,16 +152,21 @@ Dengan mengikuti panduan ini, Anda telah menguasai cara mengonversi CSV ke JSON 
 Jangan ragu untuk bereksperimen dan mengembangkan fondasi ini untuk memenuhi kebutuhan spesifik Anda!
 
 ## GYIK szekció
-1. **Apa manfaat utama menggunakan Aspose.Cells untuk konversi CSV ke JSON?**
-   - Ini menyederhanakan transformasi data dengan dukungan kuat untuk berbagai tugas terkait Excel, meningkatkan produktivitas dan kompatibilitas.
-2. **Bisakah saya mengonversi file CSV berukuran besar tanpa mengalami masalah memori?**
-   - Ya, dengan mengoptimalkan penggunaan memori melalui pemrosesan batch dan teknik manajemen sumber daya yang efisien.
-3. **Apakah mungkin untuk menyesuaikan format keluaran JSON?**
-   - Abszolút, használva `ExportRangeToJsonOptions` memungkinkan konfigurasi struktur JSON yang disesuaikan.
-4. **Bagaimana cara menangani file CSV dengan pembatas yang berbeda?**
-   - Sesuaikan `LoadOptions` untuk menentukan pembatas khusus sebagaimana diperlukan selama pemuatan berkas.
-5. **Bagaimana jika lingkungan Java saya tidak mendukung versi pustaka tertentu?**
-   - Pastikan kompatibilitas dengan berkonsultasi dokumentasi Aspose dan pertimbangkan untuk memperbarui JDK Anda atau menggunakan versi pustaka yang kompatibel.
+
+**Apa manfaat utama menggunakan Aspose.Cells untuk konversi CSV ke JSON?**  
+Ini menyederhanakan transformasi data dengan dukungan kuat untuk berbagai tugas terkait Excel, meningkatkan produktivitas dan kompatibilitas.
+
+**Bisakah saya mengonversi file CSV berukuran besar tanpa mengalami masalah memori?**  
+Ya, dengan mengoptimalkan penggunaan memori melalui pemrosesan batch dan teknik manajemen sumber daya yang efisien.
+
+**Apakah mungkin untuk menyesuaikan format keluaran JSON?**  
+Abszolút, használva `ExportRangeToJsonOptions` memungkinkan konfigurasi struktur JSON yang disesuaikan.
+
+**Bagaimana cara menangani file CSV dengan pembatas yang berbeda?**  
+Sesuaikan `LoadOptions` untuk menentukan pembatas khusus sebagaimana diperlukan selama pemuatan berkas.
+
+**Bagaimana jika lingkungan Java saya tidak mendukung versi pustaka tertentu?**  
+Pastikan kompatibilitas dengan berkonsultasi dokumentasi Aspose dan pertimbangkan untuk memperbarui JDK Anda atau menggunakan versi pustaka yang kompatibel.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

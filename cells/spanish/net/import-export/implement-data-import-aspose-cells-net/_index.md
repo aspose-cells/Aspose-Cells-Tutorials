@@ -174,20 +174,20 @@ Ya domina la importación de DataTables a Excel con Aspose.Cells para .NET. Este
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo instalo Aspose.Cells para .NET en mi máquina?**
-   - Utilice los comandos CLI o del Administrador de paquetes proporcionados para agregar Aspose.Cells a las dependencias de su proyecto.
+**¿Cómo instalo Aspose.Cells para .NET en mi máquina?**  
+Utilice los comandos CLI o del Administrador de paquetes proporcionados para agregar Aspose.Cells a las dependencias de su proyecto.
 
-2. **¿Puedo utilizar este método con conjuntos de datos grandes?**
-   - Sí, pero considere optimizaciones de rendimiento como procesamiento por lotes y métodos asincrónicos para un funcionamiento más fluido.
+**¿Puedo utilizar este método con conjuntos de datos grandes?**  
+Sí, pero considere optimizaciones de rendimiento como procesamiento por lotes y métodos asincrónicos para un funcionamiento más fluido.
 
-3. **Qué es `ImportTableOptions` ¿Se utiliza en Aspose.Cells?**
-   - Le permite personalizar cómo se importan los datos de una DataTable a Excel, como mostrar los nombres de los campos o seleccionar columnas específicas.
+**Qué es `ImportTableOptions` ¿Se utiliza en Aspose.Cells?**  
+Le permite personalizar cómo se importan los datos de una DataTable a Excel, como mostrar los nombres de los campos o seleccionar columnas específicas.
 
-4. **¿Es posible guardar el libro de trabajo en formatos distintos a... `.xls`?**
-   - ¡Por supuesto! Puedes guardar tu libro de trabajo en varios formatos, como `.xlsx`, `.csv`, etc., cambiando la extensión del archivo en el `Save` método.
+**¿Es posible guardar el libro de trabajo en formatos distintos a... `.xls`?**  
+¡Por supuesto! Puedes guardar tu libro de trabajo en varios formatos, como `.xlsx`, `.csv`, etc., cambiando la extensión del archivo en el `Save` método.
 
-5. **¿Qué debo hacer si no existe un directorio al intentar guardar mi libro de trabajo?**
-   - Utilice los métodos Directory.Exists y Directory.CreateDirectory para asegurarse de que la ruta de salida exista antes de guardar el archivo.
+**¿Qué debo hacer si no existe un directorio al intentar guardar mi libro de trabajo?**  
+Utilice los métodos Directory.Exists y Directory.CreateDirectory para asegurarse de que la ruta de salida exista antes de guardar el archivo.
 
 ## Recursos
 - [Documentación de Aspose.Cells](https://reference.aspose.com/cells/net/)

@@ -198,20 +198,20 @@ Klaar om deze oplossingen te implementeren? Duik in de documentatie van [Aspose]
 
 ## FAQ-sectie
 
-1. **Hoe werk ik met grote Excel-bestanden met Aspose.Cells?**  
-   Gebruik streaming API's of verwerk gegevens in delen om het geheugen efficiënt te beheren.
+**Hoe werk ik met grote Excel-bestanden met Aspose.Cells?**  
+Gebruik streaming API's of verwerk gegevens in delen om het geheugen efficiënt te beheren.
 
-2. **Kan ik meerdere werkbladen tegelijk exporteren?**  
-   Ja, herhaal de `WorksheetCollection` en instellingen afzonderlijk toepassen.
+**Kan ik meerdere werkbladen tegelijk exporteren?**  
+Ja, herhaal de `WorksheetCollection` en instellingen afzonderlijk toepassen.
 
-3. **Wat moet ik doen als mijn afdrukgebied verkeerd wordt geëxporteerd?**  
-   Controleer de syntaxis van uw bereik nogmaals en zorg ervoor dat deze correct is ingesteld voordat u het bestand opslaat.
+**Wat moet ik doen als mijn afdrukgebied verkeerd wordt geëxporteerd?**  
+Controleer de syntaxis van uw bereik nogmaals en zorg ervoor dat deze correct is ingesteld voordat u het bestand opslaat.
 
-4. **Is Aspose.Cells compatibel met alle Excel-formaten?**  
-   Ja, het ondersteunt verschillende formaten zoals XLS, XLSX, CSV en meer.
+**Is Aspose.Cells compatibel met alle Excel-formaten?**  
+Ja, het ondersteunt verschillende formaten zoals XLS, XLSX, CSV en meer.
 
-5. **Waar kan ik extra voorbeelden vinden voor Aspose.Cells Java?**  
-   Bezoek de [officiële documentatie](https://reference.aspose.com/cells/java/) of verken de codevoorbeelden op hun [GitHub-repository](https://github.com/aspose-cells/Aspose.Cells-for-Java).
+**Waar kan ik extra voorbeelden vinden voor Aspose.Cells Java?**  
+Bezoek de [officiële documentatie](https://reference.aspose.com/cells/java/) of verken de codevoorbeelden op hun [GitHub-repository](https://github.com/aspose-cells/Aspose.Cells-for-Java).
 
 ## Bronnen
 

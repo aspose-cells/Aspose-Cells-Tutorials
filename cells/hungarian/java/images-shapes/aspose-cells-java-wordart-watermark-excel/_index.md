@@ -209,16 +209,20 @@ Fedezze fel az Aspose.Cells további funkcióit más rendszerekkel való integr�
 
 ## GYIK szekció
 
-1. **Mi a legjobb módja a vízjelek több munkalapon történő alkalmazásának?**
-   - Menj végig minden munkalapon egy ciklus segítségével, a vízjelet a bemutatott módon alkalmazva.
-2. **Módosíthatom a betűtípust vagy -méretet a WordArt-ban?**
-   - Igen, módosítsa a paramétereket a `addTextEffect` egyedi betűtípusokhoz és méretekhez.
-3. **Hogyan kezeljem a kivételeket fájlok mentésekor?**
-   - A mentési műveletek során felmerülő fájl I/O hibák kezelésére try-catch blokkokat használhat.
-4. **Lehetséges-e vízjeleket használni kiértékelési korlátozások nélkül?**
-   - Igen, érvényes licencet kell alkalmazni a beállítási részben leírtak szerint.
-5. **Hol találok további példákat az Aspose.Cells funkcióira?**
-   - Látogatás [Aspose dokumentációja](https://reference.aspose.com/cells/java/) átfogó útmutatókért és API-referenciákért.
+**Mi a legjobb módja a vízjelek több munkalapon történő alkalmazásának?**  
+Menj végig minden munkalapon egy ciklus segítségével, a vízjelet a bemutatott módon alkalmazva.
+
+**Módosíthatom a betűtípust vagy -méretet a WordArt-ban?**  
+Igen, módosítsa a paramétereket a `addTextEffect` egyedi betűtípusokhoz és méretekhez.
+
+**Hogyan kezeljem a kivételeket fájlok mentésekor?**  
+A mentési műveletek során felmerülő fájl I/O hibák kezelésére try-catch blokkokat használhat.
+
+**Lehetséges-e vízjeleket használni kiértékelési korlátozások nélkül?**  
+Igen, érvényes licencet kell alkalmazni a beállítási részben leírtak szerint.
+
+**Hol találok további példákat az Aspose.Cells funkcióira?**  
+Látogatás [Aspose dokumentációja](https://reference.aspose.com/cells/java/) átfogó útmutatókért és API-referenciákért.
 
 ## Erőforrás
 

@@ -143,16 +143,21 @@ else
 立即尝试实施这些技术并亲身体验自动化 Excel 处理的强大功能！
 
 ## 常见问题解答部分
-1. **什么是 Aspose.Cells for .NET？**
-   - 一个强大的库，允许您在 .NET 环境中以编程方式处理 Excel 文件。
-2. **如何安装 Aspose.Cells for .NET？**
-   - 使用上面详述的 .NET CLI 或 NuGet 包管理器。
-3. **我可以使用 Aspose.Cells 查找公式吗？**
-   - 是的，您可以配置搜索选项来定位 Excel 文件中的特定公式。
-4. **大型数据集有哪些常见的性能问题？**
-   - 搜索范围过大以及内存管理效率低下会减慢处理时间。
-5. **如何购买 Aspose.Cells 的许可证？**
-   - 访问 [Aspose 购买](https://purchase.aspose.com/buy) 页面来了解有关许可选项的更多信息。
+
+**什么是 Aspose.Cells for .NET？**  
+一个强大的库，允许您在 .NET 环境中以编程方式处理 Excel 文件。
+
+**如何安装 Aspose.Cells for .NET？**  
+使用上面详述的 .NET CLI 或 NuGet 包管理器。
+
+**我可以使用 Aspose.Cells 查找公式吗？**  
+是的，您可以配置搜索选项来定位 Excel 文件中的特定公式。
+
+**大型数据集有哪些常见的性能问题？**  
+搜索范围过大以及内存管理效率低下会减慢处理时间。
+
+**如何购买 Aspose.Cells 的许可证？**  
+访问 [Aspose 购买](https://purchase.aspose.com/buy) 页面来了解有关许可选项的更多信息。
 
 ## 资源
 - **文档：** 详细指南请见 [Aspose 文档](https://reference。aspose.com/cells/net/).

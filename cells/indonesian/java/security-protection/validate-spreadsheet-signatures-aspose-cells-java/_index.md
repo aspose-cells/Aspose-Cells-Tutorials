@@ -180,16 +180,20 @@ Untuk penjelajahan lebih jauh, pertimbangkan untuk mendalami lebih jauh fungsi l
 
 ## GYIK szekció
 
-1. **Használhatom az Aspose.Cells-t licenc nélkül?**
-   - Ya, tetapi versi evaluasi memiliki keterbatasan pada fungsionalitas dan ukuran file.
-2. **Bagaimana cara menangani beberapa tanda tangan digital dalam satu lembar kerja?**
-   - Használd a `DigitalSignatureCollection` untuk mengulangi setiap tanda tangan untuk validasi.
-3. **Bagaimana jika tanda tangan saya tidak valid?**
-   - Selidiki lebih lanjut dengan memeriksa rincian sertifikat atau berkonsultasi dengan departemen TI Anda.
-4. **Bisakah Aspose.Cells memvalidasi file Excel di server?**
-   - Tentu saja, ini dirancang untuk aplikasi desktop dan sisi server.
-5. **Apakah ada dukungan untuk format lembar kerja lain selain Excel?**
-   - Igen, az Aspose.Cells különféle formátumokat támogat, beleértve az XLSX-et, a CSV-t és egyebeket.
+**Használhatom az Aspose.Cells-t licenc nélkül?**  
+Ya, tetapi versi evaluasi memiliki keterbatasan pada fungsionalitas dan ukuran file.
+
+**Bagaimana cara menangani beberapa tanda tangan digital dalam satu lembar kerja?**  
+Használd a `DigitalSignatureCollection` untuk mengulangi setiap tanda tangan untuk validasi.
+
+**Bagaimana jika tanda tangan saya tidak valid?**  
+Selidiki lebih lanjut dengan memeriksa rincian sertifikat atau berkonsultasi dengan departemen TI Anda.
+
+**Bisakah Aspose.Cells memvalidasi file Excel di server?**  
+Tentu saja, ini dirancang untuk aplikasi desktop dan sisi server.
+
+**Apakah ada dukungan untuk format lembar kerja lain selain Excel?**  
+Igen, az Aspose.Cells különféle formátumokat támogat, beleértve az XLSX-et, a CSV-t és egyebeket.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

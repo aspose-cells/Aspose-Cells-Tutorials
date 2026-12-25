@@ -144,20 +144,20 @@ Daha fazla keşif için Aspose.Cells'in daha gelişmiş özelliklerini denemeyi 
 
 ## SSS Bölümü
 
-1. **Aspose.Cells Nedir?**
-   - Aspose.Cells, Java uygulamalarının Excel dosyalarını programlı bir şekilde okumasına, yazmasına ve düzenlemesine olanak sağlayan bir kütüphanedir.
+**Aspose.Cells Nedir?**  
+Aspose.Cells, Java uygulamalarının Excel dosyalarını programlı bir şekilde okumasına, yazmasına ve düzenlemesine olanak sağlayan bir kütüphanedir.
 
-2. **Verileri birden fazla çalışma sayfasına aktarabilir miyim?**
-   - Evet, herhangi bir çalışma sayfasına dizinine veya adına göre erişebilir ve `importArrayList` Yöntemi buna göre belirleyin.
+**Verileri birden fazla çalışma sayfasına aktarabilir miyim?**  
+Evet, herhangi bir çalışma sayfasına dizinine veya adına göre erişebilir ve `importArrayList` Yöntemi buna göre belirleyin.
 
-3. **ArrayList dışında başka koleksiyonlar için destek var mı?**
-   - Aspose.Cells, Liste, Vektör vb. gibi çeşitli Java koleksiyonlarından içe aktarmayı destekler.
+**ArrayList dışında başka koleksiyonlar için destek var mı?**  
+Aspose.Cells, Liste, Vektör vb. gibi çeşitli Java koleksiyonlarından içe aktarmayı destekler.
 
-4. **Aspose.Cells ile büyük veri kümelerini nasıl işlerim?**
-   - Belleği verimli bir şekilde yönetmek için JVM ayarlarını optimize edin ve verileri toplu olarak işleyin.
+**Aspose.Cells ile büyük veri kümelerini nasıl işlerim?**  
+Belleği verimli bir şekilde yönetmek için JVM ayarlarını optimize edin ve verileri toplu olarak işleyin.
 
-5. **Sorun yaşarsam nereden yardım alabilirim?**
-   - Ziyaret edin [Aspose destek forumu](https://forum.aspose.com/c/cells/9) Topluluk üyelerinden ve uzmanlardan yardım isteyin.
+**Sorun yaşarsam nereden yardım alabilirim?**  
+Ziyaret edin [Aspose destek forumu](https://forum.aspose.com/c/cells/9) Topluluk üyelerinden ve uzmanlardan yardım isteyin.
 
 ## Kaynaklar
 

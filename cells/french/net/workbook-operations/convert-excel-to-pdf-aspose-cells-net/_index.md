@@ -156,20 +156,21 @@ Ce tutoriel vous a guidé dans la création et la mise en forme de classeurs Exc
 **Appel à l'action**:Mettez en œuvre ces techniques dans votre prochain projet pour voir la différence qu’elles font !
 
 ## Section FAQ
-1. **Comment gérer les polices manquantes lors de la conversion en PDF ?**
-   - Assurez-vous que les polices requises sont installées sur votre système et utilisez les paramètres de substitution de police si nécessaire.
-  
-2. **Puis-je convertir plusieurs classeurs à la fois ?**
-   - Oui, parcourez une collection de chemins de classeur et appliquez la même logique de conversion pour le traitement par lots.
 
-3. **Qu'est-ce que l'utilisation du trait d'union insécable dans les cellules Excel ?**
-   - Un trait d'union insécable empêche les sauts de ligne à cet endroit du texte, ce qui est utile pour maintenir l'intégrité des données lors des conversions.
+**Comment gérer les polices manquantes lors de la conversion en PDF ?**  
+Assurez-vous que les polices requises sont installées sur votre système et utilisez les paramètres de substitution de police si nécessaire.
 
-4. **Comment acquérir une licence temporaire Aspose.Cells ?**
-   - Demandez un permis temporaire par l'intermédiaire de leur [portail d'achat](https://purchase.aspose.com/temporary-license/).
+**Puis-je convertir plusieurs classeurs à la fois ?**  
+Oui, parcourez une collection de chemins de classeur et appliquez la même logique de conversion pour le traitement par lots.
 
-5. **Quels sont les avantages de l’utilisation de PdfSaveOptions avec Aspose.Cells ?**
-   - Il permet la personnalisation de l'enregistrement des documents, y compris la substitution des polices et les options de rendu.
+**Qu'est-ce que l'utilisation du trait d'union insécable dans les cellules Excel ?**  
+Un trait d'union insécable empêche les sauts de ligne à cet endroit du texte, ce qui est utile pour maintenir l'intégrité des données lors des conversions.
+
+**Comment acquérir une licence temporaire Aspose.Cells ?**  
+Demandez un permis temporaire par l'intermédiaire de leur [portail d'achat](https://purchase.aspose.com/temporary-license/).
+
+**Quels sont les avantages de l’utilisation de PdfSaveOptions avec Aspose.Cells ?**  
+Il permet la personnalisation de l'enregistrement des documents, y compris la substitution des polices et les options de rendu.
 
 ## Ressources
 - **Documentation**: Explorez les guides d'utilisation détaillés sur [Documentation Aspose](https://docs.aspose.com/cells/net/)

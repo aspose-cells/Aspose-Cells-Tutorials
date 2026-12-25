@@ -138,16 +138,21 @@ workbook.save(outDir + "HideTabs_out.xls");
 准备好迈出下一步了吗？探索 Aspose.Cells 的更多功能并将其集成到您的项目中！
 
 ## 常见问题解答部分
-1. **如何在非 Maven 环境中安装 Aspose.Cells for Java？**
-   - 您可以直接从 Aspose 的网站下载 JAR 文件并将其添加到项目的类路径中。
-2. **我可以将 Aspose.Cells 与其他编程语言一起使用吗？**
-   - 是的，Aspose 提供 .NET、C++、Android 等库。请查看他们的文档了解详情。
-3. **免费试用许可证有哪些限制？**
-   - 免费试用版通常会在文档上带有评估水印，或者仅处理有限数量的文档页面。
-4. **如何处理大型 Excel 文件而不耗尽内存？**
-   - 使用高效的数据结构并定期释放未使用的资源来有效管理Java的堆空间。
-5. **是否支持旧版本的 Excel 文件（例如 .xls）？**
-   - 是的，Aspose.Cells 支持各种格式，包括 .xls 等传统格式。
+
+**如何在非 Maven 环境中安装 Aspose.Cells for Java？**  
+您可以直接从 Aspose 的网站下载 JAR 文件并将其添加到项目的类路径中。
+
+**我可以将 Aspose.Cells 与其他编程语言一起使用吗？**  
+是的，Aspose 提供 .NET、C++、Android 等库。请查看他们的文档了解详情。
+
+**免费试用许可证有哪些限制？**  
+免费试用版通常会在文档上带有评估水印，或者仅处理有限数量的文档页面。
+
+**如何处理大型 Excel 文件而不耗尽内存？**  
+使用高效的数据结构并定期释放未使用的资源来有效管理Java的堆空间。
+
+**是否支持旧版本的 Excel 文件（例如 .xls）？**  
+是的，Aspose.Cells 支持各种格式，包括 .xls 等传统格式。
 
 ## 资源
 - [文档](https://reference.aspose.com/cells/java/)

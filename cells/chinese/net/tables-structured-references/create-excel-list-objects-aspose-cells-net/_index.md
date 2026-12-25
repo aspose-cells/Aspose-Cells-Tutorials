@@ -142,16 +142,21 @@ workbook.Save(dataDir + "output.xls");
 **号召性用语：** 尝试在您的下一个项目中实施此解决方案以简化您的 Excel 工作流程！
 
 ## 常见问题解答部分
-1. **如何安装 Aspose.Cells for .NET？**
-   - 使用 NuGet 包管理器或 .NET CLI 命令 `dotnet add package Aspose。Cells`.
-2. **除了总和以外，我还能计算总计吗？**
-   - 是的，您可以通过设置使用不同类型，如平均值、计数、最小值、最大值等 `TotalsCalculation` 按照您想要的方法。
-3. **使用 Aspose.Cells 在 Excel 中使用列表对象有哪些好处？**
-   - 它们提供过滤和排序等内置功能，使数据管理更加高效。
-4. **我是否需要 Aspose.Cells 所有功能的许可证？**
-   - 需要临时或购买的许可证才能解锁试用限制之外的全部功能。
-5. **我可以将 Aspose.Cells 与其他系统集成吗？**
-   - 是的，它支持与数据库和各种数据源的集成，以增强 .NET 应用程序的自动化。
+
+**如何安装 Aspose.Cells for .NET？**  
+使用 NuGet 包管理器或 .NET CLI 命令 `dotnet add package Aspose。Cells`.
+
+**除了总和以外，我还能计算总计吗？**  
+是的，您可以通过设置使用不同类型，如平均值、计数、最小值、最大值等 `TotalsCalculation` 按照您想要的方法。
+
+**使用 Aspose.Cells 在 Excel 中使用列表对象有哪些好处？**  
+它们提供过滤和排序等内置功能，使数据管理更加高效。
+
+**我是否需要 Aspose.Cells 所有功能的许可证？**  
+需要临时或购买的许可证才能解锁试用限制之外的全部功能。
+
+**我可以将 Aspose.Cells 与其他系统集成吗？**  
+是的，它支持与数据库和各种数据源的集成，以增强 .NET 应用程序的自动化。
 
 ## 资源
 - [Aspose.Cells文档](https://reference.aspose.com/cells/net/)

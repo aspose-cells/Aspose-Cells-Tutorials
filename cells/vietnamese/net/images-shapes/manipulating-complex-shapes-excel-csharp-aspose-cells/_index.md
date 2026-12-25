@@ -142,16 +142,21 @@ Bây giờ bạn đã thành thạo việc truy cập các hình dạng không n
 Sẵn sàng để tìm hiểu sâu hơn? Hãy thử triển khai các giải pháp này vào dự án của bạn ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp
-1. **Hình dạng không nguyên thủy trong Excel là gì?**
-   - Các hình dạng phi nguyên thủy là đồ họa phức tạp vượt ra ngoài các dạng hình học cơ bản, cho phép tạo ra các thiết kế phức tạp.
-2. **Làm thế nào để xử lý các tệp Excel lớn có nhiều hình dạng bằng Aspose.Cells?**
-   - Tối ưu hóa bằng cách xử lý hình dạng theo từng đợt và tận dụng tính năng lưu trữ đệm của Aspose.
-3. **Có thể chỉnh sửa các hình dạng không nguyên thủy sau khi truy cập thông qua Aspose.Cells không?**
-   - Có, bạn có thể sửa đổi các thuộc tính như kích thước và vị trí sau khi truy cập vào chúng.
-4. **Tôi phải làm gì nếu hình dạng của tôi không được công nhận là không nguyên thủy?**
-   - Xác minh loại hình dạng bằng cách sử dụng `AutoShapeType` và đảm bảo nó được định nghĩa chính xác trong Excel.
-5. **Có bất kỳ hạn chế nào khi truy cập hình dạng bằng Aspose.Cells không?**
-   - Mặc dù toàn diện, Aspose.Cells có thể có hỗ trợ hạn chế cho đồ họa rất phức tạp hoặc tùy chỉnh được tạo bên ngoài các công cụ tiêu chuẩn.
+
+**Hình dạng không nguyên thủy trong Excel là gì?**  
+Các hình dạng phi nguyên thủy là đồ họa phức tạp vượt ra ngoài các dạng hình học cơ bản, cho phép tạo ra các thiết kế phức tạp.
+
+**Làm thế nào để xử lý các tệp Excel lớn có nhiều hình dạng bằng Aspose.Cells?**  
+Tối ưu hóa bằng cách xử lý hình dạng theo từng đợt và tận dụng tính năng lưu trữ đệm của Aspose.
+
+**Có thể chỉnh sửa các hình dạng không nguyên thủy sau khi truy cập thông qua Aspose.Cells không?**  
+Có, bạn có thể sửa đổi các thuộc tính như kích thước và vị trí sau khi truy cập vào chúng.
+
+**Tôi phải làm gì nếu hình dạng của tôi không được công nhận là không nguyên thủy?**  
+Xác minh loại hình dạng bằng cách sử dụng `AutoShapeType` và đảm bảo nó được định nghĩa chính xác trong Excel.
+
+**Có bất kỳ hạn chế nào khi truy cập hình dạng bằng Aspose.Cells không?**  
+Mặc dù toàn diện, Aspose.Cells có thể có hỗ trợ hạn chế cho đồ họa rất phức tạp hoặc tùy chỉnh được tạo bên ngoài các công cụ tiêu chuẩn.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/)

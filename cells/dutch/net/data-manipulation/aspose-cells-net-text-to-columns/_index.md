@@ -134,16 +134,21 @@ Je zou nu een goed begrip moeten hebben van het splitsen van tekstkolommen met A
 Probeer het eens uit en ontdek hoe deze functionaliteit uw gegevensverwerkingstaken kan stroomlijnen!
 
 ## FAQ-sectie
-1. **Kan ik een komma als scheidingsteken gebruiken?**
-   - Ja, gewoon instellen `opts.Separator = ',';` om te splitsen door komma's.
-2. **Wat gebeurt er als mijn tekst geen scheidingsteken heeft?**
-   - De methode maakt geen extra kolommen aan voor rijen waar het scheidingsteken ontbreekt.
-3. **Is het mogelijk om in andere formaten dan XLSX op te slaan?**
-   - Ja, Aspose.Cells ondersteunt meerdere bestandsformaten; pas de `Save` methode dienovereenkomstig.
-4. **Hoe ga ik om met fouten tijdens de conversie?**
-   - Implementeer try-catch-blokken in uw code om uitzonderingen op een elegante manier te beheren.
-5. **Kan deze functie worden gebruikt voor realtime gegevensverwerking?**
-   - Hoewel het mogelijk is, moet er bij grote hoeveelheden data rekening worden gehouden met prestatieoverwegingen.
+
+**Kan ik een komma als scheidingsteken gebruiken?**  
+Ja, gewoon instellen `opts.Separator = ',';` om te splitsen door komma's.
+
+**Wat gebeurt er als mijn tekst geen scheidingsteken heeft?**  
+De methode maakt geen extra kolommen aan voor rijen waar het scheidingsteken ontbreekt.
+
+**Is het mogelijk om in andere formaten dan XLSX op te slaan?**  
+Ja, Aspose.Cells ondersteunt meerdere bestandsformaten; pas de `Save` methode dienovereenkomstig.
+
+**Hoe ga ik om met fouten tijdens de conversie?**  
+Implementeer try-catch-blokken in uw code om uitzonderingen op een elegante manier te beheren.
+
+**Kan deze functie worden gebruikt voor realtime gegevensverwerking?**  
+Hoewel het mogelijk is, moet er bij grote hoeveelheden data rekening worden gehouden met prestatieoverwegingen.
 
 ## Bronnen
 - [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/)

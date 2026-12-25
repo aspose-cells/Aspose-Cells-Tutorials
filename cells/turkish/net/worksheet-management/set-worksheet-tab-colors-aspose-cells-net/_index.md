@@ -134,20 +134,20 @@ Aspose.Cells for .NET kullanarak Excel çalışma kitaplarını nasıl açacağ�
 
 ## SSS Bölümü
 
-1. **S: Birden fazla çalışma sayfası için sekme renklerini nasıl ayarlarım?**
-   - A: Döngü boyunca `Worksheets` Renkleri tek tek indeks veya isimlerini kullanarak toplayın ve uygulayın.
+**Birden fazla çalışma sayfası için sekme renklerini nasıl ayarlarım?**  
+Döngü boyunca `Worksheets` Renkleri tek tek indeks veya isimlerini kullanarak toplayın ve uygulayın.
 
-2. **S: Herhangi bir renk kullanabilir miyim, yoksa sınırlamalar var mı?**
-   - A: Mevcut herhangi bir rengi kullanabilirsiniz. `System.Drawing.Color`, ancak okunabilirlik açısından iyi bir kontrast oluşturduğundan emin olun.
+**Herhangi bir renk kullanabilir miyim, yoksa sınırlamalar var mı?**  
+Mevcut herhangi bir rengi kullanabilirsiniz. `System.Drawing.Color`, ancak okunabilirlik açısından iyi bir kontrast oluşturduğundan emin olun.
 
-3. **S: Excel dosyam parola korumalıysa ne olur?**
-   - A: İşlemleri gerçekleştirmeden önce çalışma kitabını açmak için Aspose.Cells'in şifre çözme yöntemlerini kullanın.
+**Excel dosyam parola korumalıysa ne olur?**  
+İşlemleri gerçekleştirmeden önce çalışma kitabını açmak için Aspose.Cells'in şifre çözme yöntemlerini kullanın.
 
-4. **S: Büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**
-   - A: Bellek kullanımını etkili bir şekilde yönetmek için yalnızca gerekli çalışma sayfalarını yükleyin ve nesneleri hemen ortadan kaldırın.
+**Büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**  
+Bellek kullanımını etkili bir şekilde yönetmek için yalnızca gerekli çalışma sayfalarını yükleyin ve nesneleri hemen ortadan kaldırın.
 
-5. **S: Sekme renklerini manuel olarak ayarlamaya alternatifler var mı?**
-   - C: Aspose.Cells bunu otomatikleştirmese de, çalışma kitabınızdaki belirli ölçütlere veya meta verilere göre renk ayarlarını komut dosyası haline getirebilirsiniz.
+**Sekme renklerini manuel olarak ayarlamaya alternatifler var mı?**  
+Aspose.Cells bunu otomatikleştirmese de, çalışma kitabınızdaki belirli ölçütlere veya meta verilere göre renk ayarlarını komut dosyası haline getirebilirsiniz.
 
 ## Kaynaklar
 - **Belgeler:** [Aspose.Cells for .NET Referansı](https://reference.aspose.com/cells/net/)

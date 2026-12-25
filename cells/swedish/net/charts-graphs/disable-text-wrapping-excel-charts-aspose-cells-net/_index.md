@@ -116,16 +116,21 @@ Nu vet du hur du inaktiverar textbrytning för dataetiketter i Excel-diagram med
 Utforska vidare med [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/) och experimentera med andra funktioner. Försök att implementera den här lösningen i dina projekt idag!
 
 ## FAQ-sektion
-1. **Vilka är fördelarna med att använda Aspose.Cells för .NET?**
-   - Det möjliggör sömlösa manipulationer av Excel-filer utan att Microsoft Office behöver installeras.
-2. **Hur uppdaterar jag till en nyare version av Aspose.Cells?**
-   - Använd NuGet eller ladda ner från den officiella webbplatsen.
-3. **Kan jag använda Aspose.Cells i mina kommersiella projekt?**
-   - Ja, med lämplig licens; se [Aspose-köp](https://purchase.aspose.com/buy) för detaljer.
-4. **Vad händer om textbrytning fortfarande syns efter inställningen `IsTextWrapped` till falskt?**
-   - Se till att diagramserierna är uppdaterade och sparade korrekt. Kontrollera även din kodlogik.
-5. **Var kan jag hitta fler exempel på Aspose.Cells-funktioner?**
-   - Utforska [Asposes officiella dokumentation](https://reference.aspose.com/cells/net/) för olika användningsfall och kodexempel.
+
+**Vilka är fördelarna med att använda Aspose.Cells för .NET?**  
+Det möjliggör sömlösa manipulationer av Excel-filer utan att Microsoft Office behöver installeras.
+
+**Hur uppdaterar jag till en nyare version av Aspose.Cells?**  
+Använd NuGet eller ladda ner från den officiella webbplatsen.
+
+**Kan jag använda Aspose.Cells i mina kommersiella projekt?**  
+Ja, med lämplig licens; se [Aspose-köp](https://purchase.aspose.com/buy) för detaljer.
+
+**Vad händer om textbrytning fortfarande syns efter inställningen `IsTextWrapped` till falskt?**  
+Se till att diagramserierna är uppdaterade och sparade korrekt. Kontrollera även din kodlogik.
+
+**Var kan jag hitta fler exempel på Aspose.Cells-funktioner?**  
+Utforska [Asposes officiella dokumentation](https://reference.aspose.com/cells/net/) för olika användningsfall och kodexempel.
 
 ## Resurser
 - **Dokumentation:** [Aspose.Cells .NET-dokumentation](https://reference.aspose.com/cells/net/)

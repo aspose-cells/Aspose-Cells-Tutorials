@@ -208,14 +208,14 @@ Az Aspose.Cells képességeinek további felfedezéséhez vegye figyelembe a kö
 
 ## GYIK szekció
 
-1. **Használhatom az Aspose.Cells for .NET-et licenc nélkül?**
-   - Igen, próbaverzióban korlátozásokkal használhatja, vagy ideiglenes licencet szerezhet a teljes funkcionalitás eléréséhez.
+**Használhatom az Aspose.Cells for .NET-et licenc nélkül?**  
+Igen, próbaverzióban korlátozásokkal használhatja, vagy ideiglenes licencet szerezhet a teljes funkcionalitás eléréséhez.
 
-2. **Hogyan kezeljem hatékonyan a nagy adathalmazokat?**
-   - Használjon kötegelt feldolgozást és optimalizálja az adattábla struktúráját a memóriahasználat hatékony kezelése érdekében.
+**Hogyan kezeljem hatékonyan a nagy adathalmazokat?**  
+Használjon kötegelt feldolgozást és optimalizálja az adattábla struktúráját a memóriahasználat hatékony kezelése érdekében.
 
-3. **Az Aspose.Cells kompatibilis az összes .NET verzióval?**
-   - Igen, támogatja mind a .NET Framework, mind a .NET Core/5+ verziókat.
+**Az Aspose.Cells kompatibilis az összes .NET verzióval?**  
+Igen, támogatja mind a .NET Framework, mind a .NET Core/5+ verziókat.
 
-4. **Testreszabhatom a jelentéseim kimeneti formátumát?**
-   - Abszolút! Az Aspose.Cells kiterjedt formázási lehetőségeket kínál a jelentések igény szerinti testreszabásához.
+**Testreszabhatom a jelentéseim kimeneti formátumát?**  
+Abszolút! Az Aspose.Cells kiterjedt formázási lehetőségeket kínál a jelentések igény szerinti testreszabásához.

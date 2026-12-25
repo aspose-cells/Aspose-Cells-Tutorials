@@ -164,20 +164,20 @@ W kolejnym kroku rozważ zagłębienie się w bardziej zaawansowane funkcjonalno
 
 ## Sekcja FAQ
 
-1. **Do czego służy Aspose.Cells for Java?**  
-   To potężna biblioteka umożliwiająca programowe manipulowanie arkuszami kalkulacyjnymi Excela w aplikacjach Java.
+**Do czego służy Aspose.Cells for Java?**  
+To potężna biblioteka umożliwiająca programowe manipulowanie arkuszami kalkulacyjnymi Excela w aplikacjach Java.
 
-2. **Jak uzyskać tymczasową licencję na Aspose.Cells?**  
-   Odwiedź [Strona internetowa Aspose](https://purchase.aspose.com/temporary-license/) i postępuj zgodnie z instrukcjami, aby poprosić o tymczasową licencję.
+**Jak uzyskać tymczasową licencję na Aspose.Cells?**  
+Odwiedź [Strona internetowa Aspose](https://purchase.aspose.com/temporary-license/) i postępuj zgodnie z instrukcjami, aby poprosić o tymczasową licencję.
 
-3. **Czy Aspose.Cells może wydajnie obsługiwać duże pliki Excela?**  
-   Tak, jest przeznaczony do zarządzania dużymi zbiorami danych przy zoptymalizowanej wydajności.
+**Czy Aspose.Cells może wydajnie obsługiwać duże pliki Excela?**  
+Tak, jest przeznaczony do zarządzania dużymi zbiorami danych przy zoptymalizowanej wydajności.
 
-4. **Które wersje Javy są zgodne z Aspose.Cells dla Java 25.3?**  
-   Aby zapewnić kompatybilność i optymalną wydajność, zaleca się korzystanie z wersji Java 8 lub nowszej.
+**Które wersje Javy są zgodne z Aspose.Cells dla Java 25.3?**  
+Aby zapewnić kompatybilność i optymalną wydajność, zaleca się korzystanie z wersji Java 8 lub nowszej.
 
-5. **Gdzie mogę znaleźć więcej przykładów wykorzystania Aspose.Cells w Javie?**  
-   Ten [Dokumentacja Aspose](https://reference.aspose.com/cells/java/) zawiera kompleksowe przewodniki i przykłady kodu.
+**Gdzie mogę znaleźć więcej przykładów wykorzystania Aspose.Cells w Javie?**  
+Ten [Dokumentacja Aspose](https://reference.aspose.com/cells/java/) zawiera kompleksowe przewodniki i przykłady kodu.
 
 ## Zasoby
 

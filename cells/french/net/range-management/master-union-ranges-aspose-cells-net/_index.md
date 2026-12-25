@@ -132,16 +132,21 @@ Félicitations ! Vous maîtrisez désormais l'exécution et le style des opéra
 Prêt à passer à l'étape suivante ? Mettez en œuvre ces techniques dans vos projets dès aujourd'hui !
 
 ## Section FAQ
-1. **Comment puis-je appliquer un style à plusieurs plages non contiguës ?**
-   - Utilisez le `Union` méthode pour les combiner puis appliquer des styles comme démontré ci-dessus.
-2. **Que se passe-t-il si mon opération d’union renvoie des plages qui se chevauchent ?**
-   - Le `Union` la méthode gère les chevauchements en les fusionnant en blocs contigus.
-3. **Puis-je appliquer une mise en forme conditionnelle à l’aide d’Aspose.Cells ?**
-   - Oui, explorez le `ConditionalFormatting` classe pour un style avancé basé sur les valeurs des cellules.
-4. **Comment gérer des fichiers Excel très volumineux avec Aspose.Cells ?**
-   - Envisagez de traiter par lots et d’optimiser votre code pour améliorer les performances.
-5. **Est-il possible d'intégrer les opérations Aspose.Cells dans une application Web ?**
-   - Absolument, tant que l’environnement serveur prend en charge les applications .NET.
+
+**Comment puis-je appliquer un style à plusieurs plages non contiguës ?**  
+Utilisez le `Union` méthode pour les combiner puis appliquer des styles comme démontré ci-dessus.
+
+**Que se passe-t-il si mon opération d’union renvoie des plages qui se chevauchent ?**  
+Le `Union` la méthode gère les chevauchements en les fusionnant en blocs contigus.
+
+**Puis-je appliquer une mise en forme conditionnelle à l’aide d’Aspose.Cells ?**  
+Oui, explorez le `ConditionalFormatting` classe pour un style avancé basé sur les valeurs des cellules.
+
+**Comment gérer des fichiers Excel très volumineux avec Aspose.Cells ?**  
+Envisagez de traiter par lots et d’optimiser votre code pour améliorer les performances.
+
+**Est-il possible d'intégrer les opérations Aspose.Cells dans une application Web ?**  
+Absolument, tant que l’environnement serveur prend en charge les applications .NET.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/cells/net/)

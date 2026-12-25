@@ -147,20 +147,20 @@ wb.save(outDir + "outputSampleSingleSheet.htm", options);
 
 ## 常見問題部分
 
-1. **如何在非 Maven/Gradle 專案中安裝 Aspose.Cells？**
-   - 從下載 JAR [Aspose.Cells下載頁面](https://releases.aspose.com/cells/java/) 並將其添加到您的類路徑。
+**如何在非 Maven/Gradle 專案中安裝 Aspose.Cells？**  
+從下載 JAR [Aspose.Cells下載頁面](https://releases.aspose.com/cells/java/) 並將其添加到您的類路徑。
 
-2. **匯出為 HTML 時，除了選項卡名稱之外，我還可以自訂其他內容嗎？**
-   - 是的， `HtmlSaveOptions` 提供許多自訂選項，例如編碼、圖像匯出格式和 CSS 樣式控制。
+**匯出為 HTML 時，除了選項卡名稱之外，我還可以自訂其他內容嗎？**  
+是的， `HtmlSaveOptions` 提供許多自訂選項，例如編碼、圖像匯出格式和 CSS 樣式控制。
 
-3. **如果我的 Excel 檔案有多張工作表怎麼辦？**
-   - 目前設定側重於單頁文件；但是，您可以遍歷多表工作簿中的每個工作表來執行類似的操作。
+**如果我的 Excel 檔案有多張工作表怎麼辦？**  
+目前設定側重於單頁文件；但是，您可以遍歷多表工作簿中的每個工作表來執行類似的操作。
 
-4. **我可以匯出的 Excel 檔案的大小有限制嗎？**
-   - Aspose.Cells 可以有效處理大型文件，但效能可能會根據系統資源和特定配置而有所不同。
+**我可以匯出的 Excel 檔案的大小有限制嗎？**  
+Aspose.Cells 可以有效處理大型文件，但效能可能會根據系統資源和特定配置而有所不同。
 
-5. **如果需要的話，我可以在哪裡找到更多範例或支援？**
-   - 探索更多 [這裡](https://reference.aspose.com/cells/java/) 在他們的文檔中，並參與社區討論 [Aspose 論壇](https://forum。aspose.com/c/cells/9).
+**如果需要的話，我可以在哪裡找到更多範例或支援？**  
+探索更多 [這裡](https://reference.aspose.com/cells/java/) 在他們的文檔中，並參與社區討論 [Aspose 論壇](https://forum。aspose.com/c/cells/9).
 
 ## 資源
 

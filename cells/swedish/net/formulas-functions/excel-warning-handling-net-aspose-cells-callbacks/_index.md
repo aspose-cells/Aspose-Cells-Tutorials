@@ -147,20 +147,20 @@ Redo att förbättra din applikation? Fördjupa dig i Aspose.Cells-dokumentation
 
 ## FAQ-sektion
 
-1. **Vad är det primära användningsfallet för IWarningCallback i Aspose.Cells?**
-   - Den används för att fånga och hantera varningar under arbetsboksåtgärder, till exempel att läsa in filer med dubbletter av namn.
+**Vad är det primära användningsfallet för IWarningCallback i Aspose.Cells?**  
+Den används för att fånga och hantera varningar under arbetsboksåtgärder, till exempel att läsa in filer med dubbletter av namn.
 
-2. **Kan jag hantera flera typer av varningar?**
-   - Ja, du kan utöka din `Warning` metod för att hantera olika varningstyper genom att kontrollera mot olika `WarningType` värden.
+**Kan jag hantera flera typer av varningar?**  
+Ja, du kan utöka din `Warning` metod för att hantera olika varningstyper genom att kontrollera mot olika `WarningType` värden.
 
-3. **Hur får jag en tillfällig licens för Aspose.Cells?**
-   - Besök [sida för tillfällig licens](https://purchase.aspose.com/temporary-license/) och följ de angivna instruktionerna.
+**Hur får jag en tillfällig licens för Aspose.Cells?**  
+Besök [sida för tillfällig licens](https://purchase.aspose.com/temporary-license/) och följ de angivna instruktionerna.
 
-4. **Vad bör jag tänka på när jag integrerar den här lösningen i en befintlig applikation?**
-   - Se till att programmets felhanterings- och loggningsmekanismer är kompatibla med Aspose.Cells varningshantering.
+**Vad bör jag tänka på när jag integrerar den här lösningen i en befintlig applikation?**  
+Se till att programmets felhanterings- och loggningsmekanismer är kompatibla med Aspose.Cells varningshantering.
 
-5. **Finns det en gräns för hur många Excel-filer som kan bearbetas samtidigt med Aspose.Cells?**
-   - Även om det inte finns någon inneboende gräns, kommer prestandan att bero på systemresurser och minneshanteringsmetoder.
+**Finns det en gräns för hur många Excel-filer som kan bearbetas samtidigt med Aspose.Cells?**  
+Även om det inte finns någon inneboende gräns, kommer prestandan att bero på systemresurser och minneshanteringsmetoder.
 
 ## Resurser
 

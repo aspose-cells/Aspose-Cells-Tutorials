@@ -136,16 +136,21 @@ Erwägen Sie zur weiteren Erkundung die Integration von Aspose.Cells mit anderen
 - Entdecken Sie die erweiterten Funktionen von Aspose.Cells für komplexere Projekte.
 
 ## FAQ-Bereich
-1. **Was ist ein benannter Bereich mit Arbeitsmappenbereich?**
-   Ein benannter Bereich, auf den über alle Blätter einer Excel-Arbeitsmappe zugegriffen werden kann, wodurch konsistente Datenreferenzen ermöglicht werden.
-2. **Kann ich benannte Bereiche in Formeln und Diagrammen verwenden?**
-   Ja, benannte Bereiche vereinfachen die Formelsyntax und können in Diagrammen für dynamische Aktualisierungen referenziert werden.
-3. **Wie löse ich Konflikte mit vorhandenen benannten Bereichen?**
-   Stellen Sie sicher, dass Ihr neuer Bereich einen eindeutigen Namen hat, oder aktualisieren Sie vorhandene Namen, um Konflikte zu vermeiden.
-4. **Ist Aspose.Cells kostenlos?**
-   Zum Testen steht eine temporäre Lizenz zur Verfügung, für eine längere Nutzung ist jedoch ein Kauf erforderlich.
-5. **Wo finde ich weitere Ressourcen zu Aspose.Cells?**
-   Besuchen Sie die [Aspose-Dokumentation](https://reference.aspose.com/cells/net/) für umfassende Anleitungen und API-Referenzen.
+
+**Was ist ein benannter Bereich mit Arbeitsmappenbereich?**  
+Ein benannter Bereich, auf den über alle Blätter einer Excel-Arbeitsmappe zugegriffen werden kann, wodurch konsistente Datenreferenzen ermöglicht werden.
+
+**Kann ich benannte Bereiche in Formeln und Diagrammen verwenden?**  
+Ja, benannte Bereiche vereinfachen die Formelsyntax und können in Diagrammen für dynamische Aktualisierungen referenziert werden.
+
+**Wie löse ich Konflikte mit vorhandenen benannten Bereichen?**  
+Stellen Sie sicher, dass Ihr neuer Bereich einen eindeutigen Namen hat, oder aktualisieren Sie vorhandene Namen, um Konflikte zu vermeiden.
+
+**Ist Aspose.Cells kostenlos?**  
+Zum Testen steht eine temporäre Lizenz zur Verfügung, für eine längere Nutzung ist jedoch ein Kauf erforderlich.
+
+**Wo finde ich weitere Ressourcen zu Aspose.Cells?**  
+Besuchen Sie die [Aspose-Dokumentation](https://reference.aspose.com/cells/net/) für umfassende Anleitungen und API-Referenzen.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose.Cells .NET-Dokumentation](https://reference.aspose.com/cells/net/)

@@ -163,16 +163,21 @@ Bu kılavuzu takip ederek, Aspose.Cells for .NET kullanarak sütunların kilidin
 Aspose.Cells yeteneklerini daha fazla keşfetmek için grafik oluşturma veya PDF dönüştürme gibi daha gelişmiş işlevlere dalmayı düşünün. Bu çözümleri bugün projelerinize uygulayın!
 
 ## SSS Bölümü
-1. **Tüm sütunlar yerine belirli bir sütunu nasıl açabilirim?**
-   - Döngü koşulunu, belirli sütunları endekslerine göre hedefleyecek şekilde ayarlayın.
-2. **Hücrelerin kilidini açarken koşullu biçimlendirmeyi uygulayabilir miyim?**
-   - Evet, hücre kilidini açma özelliğinin yanı sıra Aspose.Cells'in zengin stil seçeneklerini kullanın.
-3. **Aradaki farklar nelerdir? `ProtectionType` Ayarlar?**
-   - Her tür farklı eylemleri (örneğin, içerik düzenleme ve satır ekleme) kısıtlar.
-4. **Büyük çalışma kitaplarında bellek kullanımını nasıl optimize edebilirim?**
-   - Tembel yükleme tekniklerini uygulayın ve kullanmadığınız nesneleri atın.
-5. **Hücre stillerini değiştirmeden koruma uygulamanın bir yolu var mı?**
-   - Kullanın `Protect` Yöntemi doğrudan çalışma sayfası nesnelerine uygulayın, stil değişikliklerini atlayın.
+
+**Tüm sütunlar yerine belirli bir sütunu nasıl açabilirim?**  
+Döngü koşulunu, belirli sütunları endekslerine göre hedefleyecek şekilde ayarlayın.
+
+**Hücrelerin kilidini açarken koşullu biçimlendirmeyi uygulayabilir miyim?**  
+Evet, hücre kilidini açma özelliğinin yanı sıra Aspose.Cells'in zengin stil seçeneklerini kullanın.
+
+**Aradaki farklar nelerdir? `ProtectionType` Ayarlar?**  
+Her tür farklı eylemleri (örneğin, içerik düzenleme ve satır ekleme) kısıtlar.
+
+**Büyük çalışma kitaplarında bellek kullanımını nasıl optimize edebilirim?**  
+Tembel yükleme tekniklerini uygulayın ve kullanmadığınız nesneleri atın.
+
+**Hücre stillerini değiştirmeden koruma uygulamanın bir yolu var mı?**  
+Kullanın `Protect` Yöntemi doğrudan çalışma sayfası nesnelerine uygulayın, stil değişikliklerini atlayın.
 
 ## Kaynaklar
 Daha fazla okuma ve kaynak için:

@@ -184,16 +184,20 @@ Con Aspose.Cells, puede transformar la forma en que gestiona datos de Excel en J
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo puedo aplicar estilos a múltiples celdas de manera eficiente?**
-   - Cree y reutilice objetos de estilo en lugar de definir unos nuevos para cada celda.
-2. **¿Puede Aspose.Cells manejar archivos grandes de Excel sin problemas?**
-   - Sí, pero considere optimizar su código y utilizar prácticas de administración de memoria eficientes.
-3. **¿Es posible automatizar la validación de datos en varias hojas?**
-   - ¡Por supuesto! Utilice los métodos de validación de datos para todo el libro que ofrece Aspose.Cells.
-4. **¿Cómo puedo asegurarme de que mi aplicación sea escalable con Aspose.Cells?**
-   - Utilice el procesamiento por lotes y evite la creación de objetos redundantes en bucles.
-5. **¿Cuáles son algunos errores comunes al formatear archivos de Excel usando Java?**
-   - Pasar por alto la reutilización de estilos, el manejo inadecuado de errores y descuidar las optimizaciones de rendimiento.
+**¿Cómo puedo aplicar estilos a múltiples celdas de manera eficiente?**  
+Cree y reutilice objetos de estilo en lugar de definir unos nuevos para cada celda.
+
+**¿Puede Aspose.Cells manejar archivos grandes de Excel sin problemas?**  
+Sí, pero considere optimizar su código y utilizar prácticas de administración de memoria eficientes.
+
+**¿Es posible automatizar la validación de datos en varias hojas?**  
+¡Por supuesto! Utilice los métodos de validación de datos para todo el libro que ofrece Aspose.Cells.
+
+**¿Cómo puedo asegurarme de que mi aplicación sea escalable con Aspose.Cells?**  
+Utilice el procesamiento por lotes y evite la creación de objetos redundantes en bucles.
+
+**¿Cuáles son algunos errores comunes al formatear archivos de Excel usando Java?**  
+Pasar por alto la reutilización de estilos, el manejo inadecuado de errores y descuidar las optimizaciones de rendimiento.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/cells/java/)

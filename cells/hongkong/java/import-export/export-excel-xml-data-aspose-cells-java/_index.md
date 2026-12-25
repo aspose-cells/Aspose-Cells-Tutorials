@@ -129,16 +129,21 @@ for (int i = 0; i < wb.getWorksheets().getXmlMaps().getCount(); i++) {
 考慮探索其他功能，例如使用 Aspose.Cells 讀取、修改或儲存各種格式的 Excel 檔案。
 
 ## 常見問題部分
-1. **我可以在沒有許可證的情況下使用 Aspose.Cells for Java 嗎？**
-   - 是的，您可以先免費試用，但可能會有限制。考慮獲取臨時或商業許可證以獲得完整功能。
-2. **Aspose.Cells 支援哪些其他檔案格式？**
-   - 除了 Excel 文件，Aspose.Cells 也支援 CSV、ODS 等。請參閱 [文件](https://reference.aspose.com/cells/java/) 了解詳情。
-3. **如何使用 Aspose.Cells 在 Java 中高效處理大型資料集？**
-   - 分配足夠的記憶體並考慮以較小的區塊或批次處理資料。
-4. **匯出資料時是否支援自訂 XML 結構？**
-   - 是的，您可以在匯出之前操作工作簿及其內容，並根據需要自訂 XML 輸出。
-5. **如果我遇到問題，我可以在哪裡獲得協助？**
-   - 如需協助，請訪問 [Aspose 支援論壇](https://forum.aspose.com/c/cells/9) 您可以在這裡提問或向其他用戶尋求解決方案。
+
+**我可以在沒有許可證的情況下使用 Aspose.Cells for Java 嗎？**  
+是的，您可以先免費試用，但可能會有限制。考慮獲取臨時或商業許可證以獲得完整功能。
+
+**Aspose.Cells 支援哪些其他檔案格式？**  
+除了 Excel 文件，Aspose.Cells 也支援 CSV、ODS 等。請參閱 [文件](https://reference.aspose.com/cells/java/) 了解詳情。
+
+**如何使用 Aspose.Cells 在 Java 中高效處理大型資料集？**  
+分配足夠的記憶體並考慮以較小的區塊或批次處理資料。
+
+**匯出資料時是否支援自訂 XML 結構？**  
+是的，您可以在匯出之前操作工作簿及其內容，並根據需要自訂 XML 輸出。
+
+**如果我遇到問題，我可以在哪裡獲得協助？**  
+如需協助，請訪問 [Aspose 支援論壇](https://forum.aspose.com/c/cells/9) 您可以在這裡提問或向其他用戶尋求解決方案。
 
 ## 資源
 - **文件**：查看詳細指南和 API 參考 [Aspose.Cells文檔](https://reference。aspose.com/cells/java/).

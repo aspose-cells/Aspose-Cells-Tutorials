@@ -173,16 +173,21 @@ den här handledningen har du lärt dig hur du automatiserar konverteringen av E
 **Nästa steg**Försök att integrera dessa tekniker i dina applikationer eller experimentera med ytterligare anpassningsalternativ som erbjuds av Aspose.Cells.
 
 ## FAQ-sektion
-1. **Hur hanterar jag stora Excel-filer?**
-   - Använd effektiv minneshantering och överväg att dela upp mycket stora arbetsböcker över flera sessioner.
-2. **Kan jag konvertera specifika ark till endast PDF?**
-   - Ja, ange de ark du vill bearbeta i din loop med deras index eller namn.
-3. **Vad händer om min utdatakatalog inte finns?**
-   - Se till att katalogen skapas innan du sparar filer för att undvika undantag.
-4. **Hur kan jag anpassa PDF-utdata?**
-   - Aspose.Cells erbjuder olika inställningar för att anpassa sidlayout, orientering och kvalitet i PDF-konverteringsprocessen.
-5. **Finns det stöd för andra filformat förutom Excel och PDF?**
-   - Ja, Aspose.Cells stöder en rad olika kalkylbladsformat, inklusive XLSX, CSV, HTML och mer.
+
+**Hur hanterar jag stora Excel-filer?**  
+Använd effektiv minneshantering och överväg att dela upp mycket stora arbetsböcker över flera sessioner.
+
+**Kan jag konvertera specifika ark till endast PDF?**  
+Ja, ange de ark du vill bearbeta i din loop med deras index eller namn.
+
+**Vad händer om min utdatakatalog inte finns?**  
+Se till att katalogen skapas innan du sparar filer för att undvika undantag.
+
+**Hur kan jag anpassa PDF-utdata?**  
+Aspose.Cells erbjuder olika inställningar för att anpassa sidlayout, orientering och kvalitet i PDF-konverteringsprocessen.
+
+**Finns det stöd för andra filformat förutom Excel och PDF?**  
+Ja, Aspose.Cells stöder en rad olika kalkylbladsformat, inklusive XLSX, CSV, HTML och mer.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/cells/net/)

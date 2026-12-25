@@ -137,16 +137,21 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách tải tệp H
 **Các bước tiếp theo**:Thử nghiệm với các cấu hình khác nhau của `HtmlLoadOptions` để điều chỉnh quy trình phân tích cú pháp HTML theo nhu cầu cụ thể của bạn. Tìm hiểu sâu hơn về tài liệu của Aspose để biết các chức năng nâng cao.
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để xử lý các tệp HTML lớn bằng Aspose.Cells?**
-   - Chia nhỏ các tài liệu HTML lớn hoặc tăng kích thước heap Java để có hiệu suất tốt hơn.
-2. **Tôi có thể phân tích các thẻ HTML không chuẩn bằng Aspose.Cells không?**
-   - Tùy chỉnh HtmlLoadOptions để đáp ứng các yêu cầu phân tích cú pháp cụ thể.
-3. **Có thể chuyển đổi nhiều tệp HTML cùng lúc không?**
-   - Triển khai xử lý hàng loạt bằng cách lặp lại danh sách các tệp và áp dụng cùng một thao tác tải và lưu.
-4. **Làm thế nào để quản lý giấy phép cho Aspose.Cells trong ứng dụng của tôi?**
-   - Làm theo tài liệu cấp phép của Aspose để nhúng hoặc áp dụng giấy phép theo chương trình vào dự án Java của bạn.
-5. **Một số vấn đề thường gặp khi tải HTML bằng Aspose.Cells là gì?**
-   - Thẻ không khớp và thuộc tính không được hỗ trợ có thể gây ra lỗi phân tích cú pháp; hãy đảm bảo HTML của bạn được định dạng tốt trước khi chuyển đổi.
+
+**Làm thế nào để xử lý các tệp HTML lớn bằng Aspose.Cells?**  
+Chia nhỏ các tài liệu HTML lớn hoặc tăng kích thước heap Java để có hiệu suất tốt hơn.
+
+**Tôi có thể phân tích các thẻ HTML không chuẩn bằng Aspose.Cells không?**  
+Tùy chỉnh HtmlLoadOptions để đáp ứng các yêu cầu phân tích cú pháp cụ thể.
+
+**Có thể chuyển đổi nhiều tệp HTML cùng lúc không?**  
+Triển khai xử lý hàng loạt bằng cách lặp lại danh sách các tệp và áp dụng cùng một thao tác tải và lưu.
+
+**Làm thế nào để quản lý giấy phép cho Aspose.Cells trong ứng dụng của tôi?**  
+Làm theo tài liệu cấp phép của Aspose để nhúng hoặc áp dụng giấy phép theo chương trình vào dự án Java của bạn.
+
+**Một số vấn đề thường gặp khi tải HTML bằng Aspose.Cells là gì?**  
+Thẻ không khớp và thuộc tính không được hỗ trợ có thể gây ra lỗi phân tích cú pháp; hãy đảm bảo HTML của bạn được định dạng tốt trước khi chuyển đổi.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/java/)

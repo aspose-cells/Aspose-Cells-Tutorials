@@ -138,16 +138,20 @@ Siguiendo esta guía, ha aprendido a usar Aspose.Cells para aplicar franjas diag
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Cells para .NET?**
-   - Es una potente API de manipulación de hojas de cálculo que permite a los desarrolladores crear, modificar, convertir y renderizar archivos de Excel sin necesidad de tener instalado Microsoft Office.
-2. **¿Puedo utilizar Aspose.Cells en proyectos comerciales?**
-   - Sí, puedes usarlo comercialmente después de obtener la licencia correspondiente.
-3. **¿Cómo aplico múltiples condiciones en un rango?**
-   - Agregar varios `FormatCondition` objetos al mismo `FormatConditionCollection`.
-4. **¿Existe un límite en la cantidad de formatos condicionales que puedo agregar?**
-   - El límite está determinado principalmente por la memoria y las capacidades de rendimiento de su sistema.
-5. **¿Dónde puedo encontrar más ejemplos de las características de Aspose.Cells?**
-   - Verificar [Documentación de Aspose](https://reference.aspose.com/cells/net/) para guías completas y ejemplos.
+**¿Qué es Aspose.Cells para .NET?**  
+Es una potente API de manipulación de hojas de cálculo que permite a los desarrolladores crear, modificar, convertir y renderizar archivos de Excel sin necesidad de tener instalado Microsoft Office.
+
+**¿Puedo utilizar Aspose.Cells en proyectos comerciales?**  
+Sí, puedes usarlo comercialmente después de obtener la licencia correspondiente.
+
+**¿Cómo aplico múltiples condiciones en un rango?**  
+Agregar varios `FormatCondition` objetos al mismo `FormatConditionCollection`.
+
+**¿Existe un límite en la cantidad de formatos condicionales que puedo agregar?**  
+El límite está determinado principalmente por la memoria y las capacidades de rendimiento de su sistema.
+
+**¿Dónde puedo encontrar más ejemplos de las características de Aspose.Cells?**  
+Verificar [Documentación de Aspose](https://reference.aspose.com/cells/net/) para guías completas y ejemplos.
 
 ## Recursos
 

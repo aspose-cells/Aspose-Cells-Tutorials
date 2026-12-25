@@ -153,16 +153,21 @@ Artık Aspose.Cells for .NET'i özel TIFF seçenekleriyle kullanarak Excel çal�
 Bu çözümleri bugün uygulamaya çalışın ve veri işleme süreçlerinizde nasıl devrim yaratabileceklerini görün!
 
 ## SSS Bölümü
-1. **Aspose.Cells için geçici lisansı nasıl alabilirim?**
-   - Ziyaret edin [Geçici Lisans sayfası](https://purchase.aspose.com/temporary-license/), formu doldurun ve talimatları izleyin.
-2. **Aspose.Cells kullanarak farklı yazıcılara yazdırabilir miyim?**
-   - Evet, yüklü herhangi bir yazıcı adını belirtin `ToPrinter` yöntem.
-3. **Aspose.Cells yazdırma için hangi görüntü formatlarını destekliyor?**
-   - PNG, JPEG, BMP ve TIFF gibi formatlar şu şekilde desteklenmektedir: `ImageOrPrintOptions`.
-4. **Projemdeki dosya yolu sorunlarını nasıl giderebilirim?**
-   - Kaynak dizininizin doğru şekilde ayarlandığını ve uygulamanızdan erişilebilir olduğunu doğrulayın.
-5. **Aspose.Cells'i bulut servisleriyle entegre etmek mümkün mü?**
-   - Evet, daha ölçeklenebilir çözümler için Aspose'un bulut API'lerini kullanarak entegrasyon olanaklarını keşfedin.
+
+**Aspose.Cells için geçici lisansı nasıl alabilirim?**  
+Ziyaret edin [Geçici Lisans sayfası](https://purchase.aspose.com/temporary-license/), formu doldurun ve talimatları izleyin.
+
+**Aspose.Cells kullanarak farklı yazıcılara yazdırabilir miyim?**  
+Evet, yüklü herhangi bir yazıcı adını belirtin `ToPrinter` yöntem.
+
+**Aspose.Cells yazdırma için hangi görüntü formatlarını destekliyor?**  
+PNG, JPEG, BMP ve TIFF gibi formatlar şu şekilde desteklenmektedir: `ImageOrPrintOptions`.
+
+**Projemdeki dosya yolu sorunlarını nasıl giderebilirim?**  
+Kaynak dizininizin doğru şekilde ayarlandığını ve uygulamanızdan erişilebilir olduğunu doğrulayın.
+
+**Aspose.Cells'i bulut servisleriyle entegre etmek mümkün mü?**  
+Evet, daha ölçeklenebilir çözümler için Aspose'un bulut API'lerini kullanarak entegrasyon olanaklarını keşfedin.
 
 ## Kaynaklar
 - [Aspose Belgeleri](https://reference.aspose.com/cells/net/)

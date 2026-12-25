@@ -145,16 +145,21 @@ Je hebt met succes geleerd hoe je beperkte opeenvolgende pagina's uit een Excel-
 - Ontdek andere mogelijkheden van Aspose.Cells, zoals gegevensmanipulatie en diagramgeneratie.
 
 ## FAQ-sectie
-1. **Hoe kan ik niet-sequentiële pagina's renderen?**
-   - Gebruik meerdere `ImageOrPrintOptions` configuraties en loop er doorheen om niet-sequentiële rendering te bereiken.
-2. **Kan ik deze methode gebruiken met grote Excel-bestanden?**
-   - Ja, maar zorg ervoor dat uw systeembronnen voldoende zijn om grotere werkmappen efficiënt te kunnen verwerken.
-3. **Is het mogelijk om naar andere formaten dan PNG te renderen?**
-   - Absoluut! Aspose.Cells ondersteunt meerdere afbeeldingformaten zoals JPEG en BMP.
-4. **Wat moet ik doen als er een renderingfout optreedt?**
-   - Controleer de pagina-indelingsinstellingen van de werkmap en zorg ervoor dat deze overeenkomen met uw weergaveopties.
-5. **Hoe kan ik de prestaties verder optimaliseren?**
-   - Experimenteer met JVM-geheugenparameters en overweeg om grote werkmappen op te splitsen in kleinere delen voor verwerking.
+
+**Hoe kan ik niet-sequentiële pagina's renderen?**  
+Gebruik meerdere `ImageOrPrintOptions` configuraties en loop er doorheen om niet-sequentiële rendering te bereiken.
+
+**Kan ik deze methode gebruiken met grote Excel-bestanden?**  
+Ja, maar zorg ervoor dat uw systeembronnen voldoende zijn om grotere werkmappen efficiënt te kunnen verwerken.
+
+**Is het mogelijk om naar andere formaten dan PNG te renderen?**  
+Absoluut! Aspose.Cells ondersteunt meerdere afbeeldingformaten zoals JPEG en BMP.
+
+**Wat moet ik doen als er een renderingfout optreedt?**  
+Controleer de pagina-indelingsinstellingen van de werkmap en zorg ervoor dat deze overeenkomen met uw weergaveopties.
+
+**Hoe kan ik de prestaties verder optimaliseren?**  
+Experimenteer met JVM-geheugenparameters en overweeg om grote werkmappen op te splitsen in kleinere delen voor verwerking.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/cells/java/)

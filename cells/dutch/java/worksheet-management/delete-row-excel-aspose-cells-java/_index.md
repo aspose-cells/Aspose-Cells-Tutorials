@@ -136,16 +136,20 @@ Als u de mogelijkheden van Aspose.Cells voor Java verder wilt verkennen, kunt u 
 
 ## FAQ-sectie
 
-1. **Hoe installeer ik Aspose.Cells voor Java?**
-   - Gebruik Maven/Gradle-afhankelijkheidsbeheer zoals beschreven in het installatiegedeelte.
-2. **Kan ik meerdere rijen tegelijk verwijderen?**
-   - Ja, door een hogere waarde te specificeren `totalRows` parameter in de `deleteRows()` methode.
-3. **Wat is de impact van het instellen `updateReference` naar onwaar?**
-   - Celverwijzingen worden niet bijgewerkt. Als u dit niet zorgvuldig doet, kan dit leiden tot kapotte formules.
-4. **Hoe ga ik om met uitzonderingen tijdens bestandsbewerkingen?**
-   - Gebruik try-catch-blokken om mogelijke fouten bij het laden/opslaan van bestanden te beheren.
-5. **Is Aspose.Cells voor Java geschikt voor grote Excel-bestanden?**
-   - Ja, met het juiste geheugenbeheer en de juiste prestaties.
+**Hoe installeer ik Aspose.Cells voor Java?**  
+Gebruik Maven/Gradle-afhankelijkheidsbeheer zoals beschreven in het installatiegedeelte.
+
+**Kan ik meerdere rijen tegelijk verwijderen?**  
+Ja, door een hogere waarde te specificeren `totalRows` parameter in de `deleteRows()` methode.
+
+**Wat is de impact van het instellen `updateReference` naar onwaar?**  
+Celverwijzingen worden niet bijgewerkt. Als u dit niet zorgvuldig doet, kan dit leiden tot kapotte formules.
+
+**Hoe ga ik om met uitzonderingen tijdens bestandsbewerkingen?**  
+Gebruik try-catch-blokken om mogelijke fouten bij het laden/opslaan van bestanden te beheren.
+
+**Is Aspose.Cells voor Java geschikt voor grote Excel-bestanden?**  
+Ja, met het juiste geheugenbeheer en de juiste prestaties.
 
 ## Bronnen
 - [Aspose.Cells voor Java-documentatie](https://reference.aspose.com/cells/java/)

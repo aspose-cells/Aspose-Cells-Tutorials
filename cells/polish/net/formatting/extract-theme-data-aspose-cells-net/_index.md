@@ -143,16 +143,21 @@ Teraz powinieneś mieć dobre zrozumienie, jak wyodrębnić dane motywu z skoros
 Spróbuj wdrożyć te techniki w małym projekcie, aby utrwalić swoje zrozumienie. Eksperymentuj z różnymi plikami Excel, aby poznać pełen zakres opcji stylizacji dostępnych w Aspose.Cells dla .NET.
 
 ## Sekcja FAQ
-1. **Czy mogę wyodrębnić dane tematyczne z wielu skoroszytów jednocześnie?**
-   - Tak, można iterować po zbiorze obiektów skoroszytu i stosować podobną logikę wyodrębniania.
-2. **Co zrobić, jeśli do mojego pliku nie zastosowano żadnego motywu?**
-   - Kod wskaże brak informacji o motywie, wyświetlając domyślne komunikaty, takie jak „Motyw nie ma zdefiniowanego koloru pierwszego planu”.
-3. **Czy Aspose.Cells dla .NET jest kompatybilny ze wszystkimi wersjami plików Excel?**
-   - Tak, obsługuje szeroką gamę formatów Excel, w tym XLSX i XLSB.
-4. **Jak poradzić sobie z błędami podczas wyodrębniania motywu?**
-   - Zaimplementuj w kodzie bloki try-catch, aby sprawnie zarządzać wyjątkami.
-5. **Gdzie mogę znaleźć więcej informacji na temat Aspose.Cells dla .NET?**
-   - Sprawdź oficjalną dokumentację: [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/).
+
+**Czy mogę wyodrębnić dane tematyczne z wielu skoroszytów jednocześnie?**  
+Tak, można iterować po zbiorze obiektów skoroszytu i stosować podobną logikę wyodrębniania.
+
+**Co zrobić, jeśli do mojego pliku nie zastosowano żadnego motywu?**  
+Kod wskaże brak informacji o motywie, wyświetlając domyślne komunikaty, takie jak „Motyw nie ma zdefiniowanego koloru pierwszego planu”.
+
+**Czy Aspose.Cells dla .NET jest kompatybilny ze wszystkimi wersjami plików Excel?**  
+Tak, obsługuje szeroką gamę formatów Excel, w tym XLSX i XLSB.
+
+**Jak poradzić sobie z błędami podczas wyodrębniania motywu?**  
+Zaimplementuj w kodzie bloki try-catch, aby sprawnie zarządzać wyjątkami.
+
+**Gdzie mogę znaleźć więcej informacji na temat Aspose.Cells dla .NET?**  
+Sprawdź oficjalną dokumentację: [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/).
 
 ## Zasoby
 - **Dokumentacja:** [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/)

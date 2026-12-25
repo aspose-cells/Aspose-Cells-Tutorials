@@ -139,16 +139,22 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách nhập các �
 - Khám phá các chức năng bổ sung của Aspose.Cells như tạo biểu đồ và đánh giá công thức.
 Sẵn sàng để tiến xa hơn? Hãy thử áp dụng các kỹ thuật này vào dự án của bạn!
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Cells for Java được sử dụng để làm gì?**
-   - Aspose.Cells for Java là một thư viện được thiết kế để tạo, thao tác và chuyển đổi các tệp Excel theo cách lập trình.
-2. **Tôi có thể sử dụng Aspose.Cells với các ngôn ngữ lập trình khác không?**
-   - Có, nó hỗ trợ nhiều ngôn ngữ như C#, .NET, Python, v.v.
-3. **Làm thế nào để xử lý các tập dữ liệu lớn một cách hiệu quả?**
-   - Sử dụng phương pháp xử lý khối và tiết kiệm bộ nhớ do Aspose.Cells cung cấp.
-4. **Tôi phải làm gì nếu dữ liệu của tôi không căn chỉnh đúng trong các ô được hợp nhất?**
-   - Đảm bảo `setCheckMergedCells(true)` được kích hoạt để tôn trọng việc hợp nhất ô trong quá trình nhập.
-5. **Tôi có thể tìm thêm tài nguyên về Aspose.Cells cho Java ở đâu?**
-   - Truy cập tài liệu chính thức và diễn đàn hỗ trợ được liên kết bên dưới để biết hướng dẫn chi tiết và sự hỗ trợ của cộng đồng.
+
+**Aspose.Cells for Java được sử dụng để làm gì?**  
+Aspose.Cells for Java là một thư viện được thiết kế để tạo, thao tác và chuyển đổi các tệp Excel theo cách lập trình.
+
+**Tôi có thể sử dụng Aspose.Cells với các ngôn ngữ lập trình khác không?**  
+Có, nó hỗ trợ nhiều ngôn ngữ như C#, .NET, Python, v.v.
+
+**Làm thế nào để xử lý các tập dữ liệu lớn một cách hiệu quả?**  
+Sử dụng phương pháp xử lý khối và tiết kiệm bộ nhớ do Aspose.Cells cung cấp.
+
+**Tôi phải làm gì nếu dữ liệu của tôi không căn chỉnh đúng trong các ô được hợp nhất?**  
+Đảm bảo `setCheckMergedCells(true)` được kích hoạt để tôn trọng việc hợp nhất ô trong quá trình nhập.
+
+**Tôi có thể tìm thêm tài nguyên về Aspose.Cells cho Java ở đâu?**  
+Truy cập tài liệu chính thức và diễn đàn hỗ trợ được liên kết bên dưới để biết hướng dẫn chi tiết và sự hỗ trợ của cộng đồng.
+
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu Aspose.Cells cho Java](https://reference.aspose.com/cells/java/)
 - **Tải xuống:** [Aspose.Cells phát hành](https://releases.aspose.com/cells/java/)

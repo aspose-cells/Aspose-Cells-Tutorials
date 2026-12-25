@@ -130,16 +130,21 @@ Ebben az oktatóanyagban megtanultad, hogyan hozhatsz létre és kezelhetsz Exce
 **Következő lépések**Próbáljon meg egy kisebb projektet megvalósítani, amely automatizálja jelenlegi munkafolyamatának egy aspektusát az Aspose.Cells for .NET használatával. Fedezzen fel további funkciókat, például diagramkészítést vagy adatellenőrzést az eszköztár bővítéséhez.
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells .NET-hez?**
-   - Ez egy robusztus függvénytár Excel-fájlok .NET-alkalmazásokban történő kezeléséhez, olyan funkciókat kínálva, mint a munkafüzetek létrehozása, a képletek kiszámítása és a munkalapok kezelése.
-2. **Hogyan telepíthetem az Aspose.Cells for .NET-et?**
-   - Használd a NuGet csomagkezelőt vagy a .NET CLI-t a korábban bemutatott módon, hogy hozzáadd a projektedhez.
-3. **Használhatom az Aspose.Cells-t licenc vásárlása nélkül?**
-   - Igen, ingyenes próbaverzióval kezdheti, és szükség esetén ideiglenes licencet kérhet.
-4. **Hogyan frissíthetem a hivatkozásokat sorok/oszlopok törlésekor Excelben az Aspose.Cells használatával?**
-   - Használat `DeleteOptions` a `UpdateReference` tulajdonság igaz értékre van állítva.
-5. **Hol találok további dokumentációt az Aspose.Cells for .NET-ről?**
-   - Látogatás [Az Aspose hivatalos dokumentációja](https://reference.aspose.com/cells/net/) átfogó útmutatókért és példákért.
+
+**Mi az Aspose.Cells .NET-hez?**  
+Ez egy robusztus függvénytár Excel-fájlok .NET-alkalmazásokban történő kezeléséhez, olyan funkciókat kínálva, mint a munkafüzetek létrehozása, a képletek kiszámítása és a munkalapok kezelése.
+
+**Hogyan telepíthetem az Aspose.Cells for .NET-et?**  
+Használd a NuGet csomagkezelőt vagy a .NET CLI-t a korábban bemutatott módon, hogy hozzáadd a projektedhez.
+
+**Használhatom az Aspose.Cells-t licenc vásárlása nélkül?**  
+Igen, ingyenes próbaverzióval kezdheti, és szükség esetén ideiglenes licencet kérhet.
+
+**Hogyan frissíthetem a hivatkozásokat sorok/oszlopok törlésekor Excelben az Aspose.Cells használatával?**  
+Használat `DeleteOptions` a `UpdateReference` tulajdonság igaz értékre van állítva.
+
+**Hol találok további dokumentációt az Aspose.Cells for .NET-ről?**  
+Látogatás [Az Aspose hivatalos dokumentációja](https://reference.aspose.com/cells/net/) átfogó útmutatókért és példákért.
 
 ## Erőforrás
 - **Dokumentáció**Részletes útmutatók itt: [Aspose dokumentáció](https://reference.aspose.com/cells/net/)

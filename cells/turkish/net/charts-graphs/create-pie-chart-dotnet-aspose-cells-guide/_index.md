@@ -232,20 +232,20 @@ Veri görselleştirme becerilerinizi bir üst seviyeye taşımaya hazır mısın
 
 ## SSS Bölümü
 
-1. **Aspose.Cells ne için kullanılır?**
-   - Excel dosyalarını programlı olarak yönetmenizi sağlayan, elektronik tablolar oluşturmanıza, değiştirmenize ve analiz etmenize olanak tanıyan bir kütüphanedir.
+**Aspose.Cells ne için kullanılır?**  
+Excel dosyalarını programlı olarak yönetmenizi sağlayan, elektronik tablolar oluşturmanıza, değiştirmenize ve analiz etmenize olanak tanıyan bir kütüphanedir.
 
-2. **Lisans olmadan Aspose.Cells'i kullanabilir miyim?**
-   - Evet, ancak sınırlamalarla. Ücretsiz deneme veya geçici lisans, özelliklere tam erişim sağlar.
+**Lisans olmadan Aspose.Cells'i kullanabilir miyim?**  
+Evet, ancak sınırlamalarla. Ücretsiz deneme veya geçici lisans, özelliklere tam erişim sağlar.
 
-3. **Pasta grafiğimin görünümünü nasıl daha fazla özelleştirebilirim?**
-   - Şu gibi ek özellikler kullanın: `pie.NSeries[0].Area.Formatting` Estetik açıdan daha fazla kontrol için.
+**Pasta grafiğimin görünümünü nasıl daha fazla özelleştirebilirim?**  
+Şu gibi ek özellikler kullanın: `pie.NSeries[0].Area.Formatting` Estetik açıdan daha fazla kontrol için.
 
-4. **Aspose.Cells'te grafik oluştururken karşılaşılan yaygın sorunlar nelerdir?**
-   - İşleme başlamadan önce veri aralıklarının doğru şekilde belirtildiğinden ve gerekli tüm grafik özelliklerini yapılandırdığınızdan emin olun.
+**Aspose.Cells'te grafik oluştururken karşılaşılan yaygın sorunlar nelerdir?**  
+İşleme başlamadan önce veri aralıklarının doğru şekilde belirtildiğinden ve gerekli tüm grafik özelliklerini yapılandırdığınızdan emin olun.
 
-5. **Aspose.Cells'i diğer .NET kütüphaneleriyle nasıl entegre edebilirim?**
-   - Aspose.Cells'i daha büyük bir .NET çözümünün parçası olarak kullanın ve kapsamlı uygulamalar için diğer kütüphanelerle birlikte yeteneklerini kullanın.
+**Aspose.Cells'i diğer .NET kütüphaneleriyle nasıl entegre edebilirim?**  
+Aspose.Cells'i daha büyük bir .NET çözümünün parçası olarak kullanın ve kapsamlı uygulamalar için diğer kütüphanelerle birlikte yeteneklerini kullanın.
 
 ## Kaynaklar
 

@@ -123,16 +123,20 @@ workbook.save(outDir + "/HidingRowsandColumns_out.xls");
 
 ## 常见问题解答部分
 
-1. **我可以一次隐藏多行或多列吗？**
-   - 是的，你可以循环索引并调用 `hideRow()` 或者 `hideColumn()` 对于每一个。
-2. **隐藏行/列中的数据会发生什么情况？**
-   - 数据保持完整，但在取消隐藏之前将变得不可见。
-3. **如何取消隐藏行或列？**
-   - 使用 `unHideRow(index)` 和 `unHideColumn(index)` 方法。
-4. **使用 Aspose.Cells 处理大文件时有什么限制吗？**
-   - 虽然效率很高，但性能可能会根据系统资源和文件大小而有所不同。
-5. **我可以在 Web 应用程序中应用此方法吗？**
-   - 当然！Aspose.Cells 可以无缝集成到基于 Java 的服务器端应用程序中。
+**我可以一次隐藏多行或多列吗？**  
+是的，你可以循环索引并调用 `hideRow()` 或者 `hideColumn()` 对于每一个。
+
+**隐藏行/列中的数据会发生什么情况？**  
+数据保持完整，但在取消隐藏之前将变得不可见。
+
+**如何取消隐藏行或列？**  
+使用 `unHideRow(index)` 和 `unHideColumn(index)` 方法。
+
+**使用 Aspose.Cells 处理大文件时有什么限制吗？**  
+虽然效率很高，但性能可能会根据系统资源和文件大小而有所不同。
+
+**我可以在 Web 应用程序中应用此方法吗？**  
+当然！Aspose.Cells 可以无缝集成到基于 Java 的服务器端应用程序中。
 
 ## 资源
 - [Aspose.Cells for Java文档](https://reference.aspose.com/cells/java/)

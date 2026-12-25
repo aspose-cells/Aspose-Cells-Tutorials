@@ -171,20 +171,20 @@ Az Aspose.Cells funkcióinak további felfedezéséhez tekintse meg a következ�
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells Java-hoz?**
-   - Az Aspose.Cells for Java egy olyan könyvtár, amely lehetővé teszi a fejlesztők számára, hogy Excel fájlokat hozzanak létre, módosítsanak és konvertáljanak Microsoft Office nélkül.
+**Mi az Aspose.Cells Java-hoz?**  
+Az Aspose.Cells for Java egy olyan könyvtár, amely lehetővé teszi a fejlesztők számára, hogy Excel fájlokat hozzanak létre, módosítsanak és konvertáljanak Microsoft Office nélkül.
 
-2. **Hogyan telepíthetem az Aspose.Cells-t Maven vagy Gradle használatával?**
-   - Adja hozzá a függőséget a fenti „Beállítás” részben látható módon.
+**Hogyan telepíthetem az Aspose.Cells-t Maven vagy Gradle használatával?**  
+Adja hozzá a függőséget a fenti „Beállítás” részben látható módon.
 
-3. **Testreszabhatom a részösszeg-címkéket?**
-   - Igen, a globalizációs beállítások megadásával a részösszegek alkalmazása előtt.
+**Testreszabhatom a részösszeg-címkéket?**  
+Igen, a globalizációs beállítások megadásával a részösszegek alkalmazása előtt.
 
-4. **Hol tudom letölteni az Aspose.Cells ingyenes próbaverzióját?**
-   - Látogatás [Aspose kiadások](https://releases.aspose.com/cells/java/).
+**Hol tudom letölteni az Aspose.Cells ingyenes próbaverzióját?**  
+Látogatás [Aspose kiadások](https://releases.aspose.com/cells/java/).
 
-5. **Mi van, ha az alkalmazásomnak nagy Excel-fájlokat kell kezelnie?**
-   - Optimalizálja Java memóriakezelését és használja az Aspose.Cells által biztosított hatékony adatfeldolgozási módszereket.
+**Mi van, ha az alkalmazásomnak nagy Excel-fájlokat kell kezelnie?**  
+Optimalizálja Java memóriakezelését és használja az Aspose.Cells által biztosított hatékony adatfeldolgozási módszereket.
 
 ## Erőforrás
 

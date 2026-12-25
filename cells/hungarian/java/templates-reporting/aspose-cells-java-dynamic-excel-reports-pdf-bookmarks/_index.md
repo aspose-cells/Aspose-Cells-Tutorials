@@ -175,16 +175,21 @@ Ez az oktatóanyag az Excel-munkafüzetek kezelésének és a PDF-könyvjelzők 
 További felfedezéshez érdemes lehet belemerülni az Aspose.Cells fejlettebb funkcióiba, mint például a diagramkezelés vagy az egyéni stílusok. Készen állsz a következő lépésre? Alkalmazd ezeket a technikákat a projektjeidben még ma!
 
 ## GYIK szekció
-1. **Hogyan tudom beállítani az Aspose.Cells-t Java-hoz Gradle-lel?**
-   - Tartalmazza `implementation 'com.aspose:aspose-cells:25.3'` a te `build.gradle`.
-2. **Használhatom az Aspose.Cells-t licenc nélkül?**
-   - Igen, de a kimenet értékelési korlátozásokkal fog rendelkezni. Szerezzen be ideiglenes vagy teljes licencet a korlátlan funkcionalitás érdekében.
-3. **Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**
-   - Az adatokat kisebb darabokban dolgozza fel, és használja ki a Java szemétgyűjtését a memóriahasználat hatékony kezeléséhez.
-4. **Melyek a munkalapok kezelésének legjobb gyakorlatai?**
-   - Használjon értelmes neveket, és rendszerezze logikusan a munkalapokat az olvashatóság és a hozzáférhetőség javítása érdekében.
-5. **Lehetséges csak bizonyos oldalakat PDF formátumban exportálni?**
-   - Igen, konfigurálás `PdfSaveOptions` oldaltartományok vagy könyvjelzők megadásához, amelyek a munkafüzet adott szakaszaira mutatnak.
+
+**Hogyan tudom beállítani az Aspose.Cells-t Java-hoz Gradle-lel?**  
+Tartalmazza `implementation 'com.aspose:aspose-cells:25.3'` a te `build.gradle`.
+
+**Használhatom az Aspose.Cells-t licenc nélkül?**  
+Igen, de a kimenet értékelési korlátozásokkal fog rendelkezni. Szerezzen be ideiglenes vagy teljes licencet a korlátlan funkcionalitás érdekében.
+
+**Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**  
+Az adatokat kisebb darabokban dolgozza fel, és használja ki a Java szemétgyűjtését a memóriahasználat hatékony kezeléséhez.
+
+**Melyek a munkalapok kezelésének legjobb gyakorlatai?**  
+Használjon értelmes neveket, és rendszerezze logikusan a munkalapokat az olvashatóság és a hozzáférhetőség javítása érdekében.
+
+**Lehetséges csak bizonyos oldalakat PDF formátumban exportálni?**  
+Igen, konfigurálás `PdfSaveOptions` oldaltartományok vagy könyvjelzők megadásához, amelyek a munkafüzet adott szakaszaira mutatnak.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

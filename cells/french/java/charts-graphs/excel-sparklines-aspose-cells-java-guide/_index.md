@@ -139,16 +139,21 @@ En suivant ce guide, vous avez appris à exploiter la puissance d'Aspose.Cells p
 **Prochaines étapes**: Expérimentez différentes configurations, explorez des fonctionnalités supplémentaires d'Aspose.Cells et envisagez d'intégrer cette solution dans des flux de travail plus importants.
 
 ## Section FAQ
-1. **Qu'est-ce qu'un graphique sparkline dans Excel ?**
-   - Les sparklines sont de minuscules graphiques dans une cellule qui montrent les tendances des données en un coup d'œil.
-2. **Puis-je utiliser Aspose.Cells pour Java sans licence ?**
-   - Oui, mais avec certaines limitations. Une version d'essai gratuite ou une licence temporaire vous offre temporairement toutes les fonctionnalités.
-3. **Comment mettre à jour la plage de graphiques sparkline dans un classeur existant ?**
-   - Accéder au `SparklineGroup` et modifier les plages de données à l'aide de méthodes telles que `add`.
-4. **Quels sont les problèmes courants lors du démarrage avec Aspose.Cells pour Java ?**
-   - Assurez-vous que toutes les dépendances sont correctement configurées et que les chemins d’accès aux fichiers sont précis.
-5. **Où puis-je trouver plus de ressources sur Aspose.Cells pour Java ?**
-   - Visitez le [documentation officielle](https://reference.aspose.com/cells/java/) et consultez les forums communautaires pour obtenir de l'aide.
+
+**Qu'est-ce qu'un graphique sparkline dans Excel ?**  
+Les sparklines sont de minuscules graphiques dans une cellule qui montrent les tendances des données en un coup d'œil.
+
+**Puis-je utiliser Aspose.Cells pour Java sans licence ?**  
+Oui, mais avec certaines limitations. Une version d'essai gratuite ou une licence temporaire vous offre temporairement toutes les fonctionnalités.
+
+**Comment mettre à jour la plage de graphiques sparkline dans un classeur existant ?**  
+Accéder au `SparklineGroup` et modifier les plages de données à l'aide de méthodes telles que `add`.
+
+**Quels sont les problèmes courants lors du démarrage avec Aspose.Cells pour Java ?**  
+Assurez-vous que toutes les dépendances sont correctement configurées et que les chemins d’accès aux fichiers sont précis.
+
+**Où puis-je trouver plus de ressources sur Aspose.Cells pour Java ?**  
+Visitez le [documentation officielle](https://reference.aspose.com/cells/java/) et consultez les forums communautaires pour obtenir de l'aide.
 
 ## Ressources
 - Documentation: [Documentation Aspose.Cells pour Java](https://reference.aspose.com/cells/java/)

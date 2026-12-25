@@ -162,20 +162,20 @@ Considere explorar outros recursos do Aspose.Cells para aprimorar ainda mais seu
 
 ## Seção de perguntas frequentes
 
-1. **O que é um intervalo não sequenciado?**
-   - Um intervalo não sequenciado refere-se a vários grupos de células separados dentro de uma planilha do Excel que são logicamente agrupados, mas não adjacentes.
-   
-2. **Como lidar com erros com Aspose.Cells?**
-   - Verifique se há exceções durante a execução e certifique-se de que suas referências estejam corretas.
+**O que é um intervalo não sequenciado?**  
+Um intervalo não sequenciado refere-se a vários grupos de células separados dentro de uma planilha do Excel que são logicamente agrupados, mas não adjacentes.
 
-3. **Posso usar intervalos não sequenciados em fórmulas?**
-   - Sim, eles podem ser usados em fórmulas do Excel para cálculos dinâmicos.
+**Como lidar com erros com Aspose.Cells?**  
+Verifique se há exceções durante a execução e certifique-se de que suas referências estejam corretas.
 
-4. **Quais são as limitações do teste gratuito?**
-   - O teste gratuito pode impor restrições em recursos ou tamanhos de arquivos de saída.
+**Posso usar intervalos não sequenciados em fórmulas?**  
+Sim, eles podem ser usados em fórmulas do Excel para cálculos dinâmicos.
 
-5. **Como posso estender o período da licença temporária?**
-   - Visite a página de licenciamento da Aspose para solicitar um período de avaliação estendido, se necessário.
+**Quais são as limitações do teste gratuito?**  
+O teste gratuito pode impor restrições em recursos ou tamanhos de arquivos de saída.
+
+**Como posso estender o período da licença temporária?**  
+Visite a página de licenciamento da Aspose para solicitar um período de avaliação estendido, se necessário.
 
 ## Recursos
 

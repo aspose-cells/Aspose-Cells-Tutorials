@@ -145,20 +145,20 @@ Siap untuk mengendalikan tampilan dokumen Excel Anda? Cobalah hari ini!
 
 ## GYIK szekció (H2)
 
-1. **Mi az Aspose.Cells .NET-hez?**
-   - Ini adalah pustaka yang hebat untuk mengelola dan memanipulasi berkas Excel secara terprogram menggunakan C#.
-   
-2. **Bagaimana cara mengubah urutan Z pada beberapa bentuk sekaligus?**
-   - Ulangi koleksi bentuk Anda dan terapkan `ToFrontOrBack()` secara individual untuk masing-masing.
+**Mi az Aspose.Cells .NET-hez?**  
+Ini adalah pustaka yang hebat untuk mengelola dan memanipulasi berkas Excel secara terprogram menggunakan C#.
 
-3. **Dapatkah saya menggunakan Aspose.Cells untuk .NET dengan bahasa pemrograman lain?**
-   - Ya, ini mendukung berbagai platform termasuk Java, Python, dan banyak lagi.
+**Bagaimana cara mengubah urutan Z pada beberapa bentuk sekaligus?**  
+Ulangi koleksi bentuk Anda dan terapkan `ToFrontOrBack()` secara individual untuk masing-masing.
 
-4. **Bagaimana jika perubahan saya tidak terlihat setelah menyimpan file?**
-   - Periksa kembali apakah Anda mengakses dan memodifikasi bentuk yang benar.
+**Dapatkah saya menggunakan Aspose.Cells untuk .NET dengan bahasa pemrograman lain?**  
+Ya, ini mendukung berbagai platform termasuk Java, Python, dan banyak lagi.
 
-5. **Bagaimana cara memperoleh lisensi sementara untuk pengujian lanjutan?**
-   - Látogatás [Az Aspose ideiglenes engedély oldala](https://purchase.aspose.com/temporary-license/) hogy kérjen egyet.
+**Bagaimana jika perubahan saya tidak terlihat setelah menyimpan file?**  
+Periksa kembali apakah Anda mengakses dan memodifikasi bentuk yang benar.
+
+**Bagaimana cara memperoleh lisensi sementara untuk pengujian lanjutan?**  
+Látogatás [Az Aspose ideiglenes engedély oldala](https://purchase.aspose.com/temporary-license/) hogy kérjen egyet.
 
 ## Erőforrás
 

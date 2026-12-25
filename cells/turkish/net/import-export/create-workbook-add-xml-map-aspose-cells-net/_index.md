@@ -153,20 +153,20 @@ Bu öğreticiyi takip ederek, Aspose.Cells for .NET kullanarak yeni bir Excel ç
 
 ## SSS Bölümü (H2)
 
-1. **Aspose.Cells ile büyük XML dosyalarını nasıl işlerim?**
-   - Daha büyük XML dosyalarını daha küçük parçalara ayırmayı veya belleği verimli bir şekilde yönetmek için yükleme sürecini optimize etmeyi düşünün.
+**Aspose.Cells ile büyük XML dosyalarını nasıl işlerim?**  
+Daha büyük XML dosyalarını daha küçük parçalara ayırmayı veya belleği verimli bir şekilde yönetmek için yükleme sürecini optimize etmeyi düşünün.
 
-2. **Aspose.Cells kullanarak mevcut bir çalışma kitabını değiştirebilir miyim?**
-   - Evet, çalışma kitaplarını yükleyerek açabilir ve düzenleyebilirsiniz. `Workbook.Load()` Herhangi bir yeni veri eklemeden önce yöntemi kullanın.
+**Aspose.Cells kullanarak mevcut bir çalışma kitabını değiştirebilir miyim?**  
+Evet, çalışma kitaplarını yükleyerek açabilir ve düzenleyebilirsiniz. `Workbook.Load()` Herhangi bir yeni veri eklemeden önce yöntemi kullanın.
 
-3. **Birden fazla XML dosyasını tek bir çalışma kitabına eşlemek mümkün müdür?**
-   - Kesinlikle! İhtiyacınız olduğu kadar XML haritası ekleyebilirsiniz. `XmlMaps.Add()` her dosya için bir yöntem.
+**Birden fazla XML dosyasını tek bir çalışma kitabına eşlemek mümkün müdür?**  
+Kesinlikle! İhtiyacınız olduğu kadar XML haritası ekleyebilirsiniz. `XmlMaps.Add()` her dosya için bir yöntem.
 
-4. **XML dosya yolum yanlışsa ne olur?**
-   - Kütüphane bir istisna fırlatacaktır, bu yüzden kodunuzu çalıştırmadan önce yolların doğru ve erişilebilir olduğundan emin olun.
+**XML dosya yolum yanlışsa ne olur?**  
+Kütüphane bir istisna fırlatacaktır, bu yüzden kodunuzu çalıştırmadan önce yolların doğru ve erişilebilir olduğundan emin olun.
 
-5. **Lisans olmadan Aspose.Cells'i kullanabilir miyim?**
-   - Kütüphaneyi belirli sınırlamalarla değerlendirme modunda çalıştırabilirsiniz; geçici lisans başvurusunda bulunmak veya lisans satın almak bu sınırlamaları ortadan kaldırır.
+**Lisans olmadan Aspose.Cells'i kullanabilir miyim?**  
+Kütüphaneyi belirli sınırlamalarla değerlendirme modunda çalıştırabilirsiniz; geçici lisans başvurusunda bulunmak veya lisans satın almak bu sınırlamaları ortadan kaldırır.
 
 ## Kaynaklar
 

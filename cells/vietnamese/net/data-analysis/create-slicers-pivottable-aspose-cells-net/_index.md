@@ -162,20 +162,20 @@ Sẵn sàng triển khai những gì bạn đã học? Hãy bắt đầu bằng 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Slicer trong Excel là gì?**
-   - Công cụ cắt cung cấp một phương pháp tương tác để lọc dữ liệu trong các bảng tổng hợp, cho phép người dùng phân đoạn tập dữ liệu một cách trực quan.
+**Slicer trong Excel là gì?**  
+Công cụ cắt cung cấp một phương pháp tương tác để lọc dữ liệu trong các bảng tổng hợp, cho phép người dùng phân đoạn tập dữ liệu một cách trực quan.
 
-2. **Tôi có thể sử dụng Aspose.Cells với .NET Core không?**
-   - Có, Aspose.Cells hỗ trợ cả môi trường .NET Framework và .NET Core.
+**Tôi có thể sử dụng Aspose.Cells với .NET Core không?**  
+Có, Aspose.Cells hỗ trợ cả môi trường .NET Framework và .NET Core.
 
-3. **Làm thế nào để tôi có được giấy phép dùng thử miễn phí cho Aspose.Cells?**
-   - Ghé thăm [Trang web Aspose](https://releases.aspose.com/cells/net/) để tải xuống phiên bản dùng thử hoặc yêu cầu giấy phép tạm thời.
+**Làm thế nào để tôi có được giấy phép dùng thử miễn phí cho Aspose.Cells?**  
+Ghé thăm [Trang web Aspose](https://releases.aspose.com/cells/net/) để tải xuống phiên bản dùng thử hoặc yêu cầu giấy phép tạm thời.
 
-4. **Một số hạn chế khi sử dụng bản dùng thử miễn phí là gì?**
-   - Bản dùng thử miễn phí có thể có những hạn chế về tính năng và kích thước tệp, có thể được mở khóa bằng giấy phép đã mua.
+**Một số hạn chế khi sử dụng bản dùng thử miễn phí là gì?**  
+Bản dùng thử miễn phí có thể có những hạn chế về tính năng và kích thước tệp, có thể được mở khóa bằng giấy phép đã mua.
 
-5. **Liệu các bộ lọc có thể xử lý hiệu quả các tập dữ liệu lớn trong Aspose.Cells không?**
-   - Có, nhưng hiệu suất phụ thuộc vào độ phức tạp của tập dữ liệu của bạn. Tối ưu hóa phạm vi dữ liệu để có kết quả tốt nhất.
+**Liệu các bộ lọc có thể xử lý hiệu quả các tập dữ liệu lớn trong Aspose.Cells không?**  
+Có, nhưng hiệu suất phụ thuộc vào độ phức tạp của tập dữ liệu của bạn. Tối ưu hóa phạm vi dữ liệu để có kết quả tốt nhất.
 
 ## Tài nguyên
 

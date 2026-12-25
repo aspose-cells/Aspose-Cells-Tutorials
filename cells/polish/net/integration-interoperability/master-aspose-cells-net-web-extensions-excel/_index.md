@@ -150,20 +150,20 @@ Gotowy na udoskonalenie swoich aplikacji Excel? Spróbuj wdrożyć to rozwiązan
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Cells dla .NET?**
-   Aspose.Cells for .NET to biblioteka umożliwiająca programistom tworzenie, modyfikowanie i zarządzanie plikami Excela programowo w środowisku .NET.
+**Czym jest Aspose.Cells dla .NET?**  
+Aspose.Cells for .NET to biblioteka umożliwiająca programistom tworzenie, modyfikowanie i zarządzanie plikami Excela programowo w środowisku .NET.
 
-2. **Czy mogę uzyskać dostęp do rozszerzeń internetowych w starszych wersjach programu Excel za pomocą Aspose.Cells?**
-   Aby uzyskać dostęp do rozszerzeń internetowych, wymagana jest wersja 22.3 lub nowsza Aspose.Cells for .NET.
+**Czy mogę uzyskać dostęp do rozszerzeń internetowych w starszych wersjach programu Excel za pomocą Aspose.Cells?**  
+Aby uzyskać dostęp do rozszerzeń internetowych, wymagana jest wersja 22.3 lub nowsza Aspose.Cells for .NET.
 
-3. **Jak skonfigurować tymczasową licencję dla Aspose.Cells?**
-   Odwiedzać [Licencja tymczasowa Aspose](https://purchase.aspose.com/temporary-license/) poprosić o jeden.
+**Jak skonfigurować tymczasową licencję dla Aspose.Cells?**  
+Odwiedzać [Licencja tymczasowa Aspose](https://purchase.aspose.com/temporary-license/) poprosić o jeden.
 
-4. **Jakie są najczęstsze problemy występujące podczas uzyskiwania dostępu do paneli zadań?**
-   Upewnij się, że plik Excel zawiera prawidłowe rozszerzenia internetowe i ścieżki w kodzie są poprawnie skonfigurowane.
+**Jakie są najczęstsze problemy występujące podczas uzyskiwania dostępu do paneli zadań?**  
+Upewnij się, że plik Excel zawiera prawidłowe rozszerzenia internetowe i ścieżki w kodzie są poprawnie skonfigurowane.
 
-5. **Gdzie mogę znaleźć więcej materiałów na temat Aspose.Cells dla .NET?**
-   Odwiedzać [Dokumentacja Aspose](https://reference.aspose.com/cells/net/) aby uzyskać kompleksowe przewodniki i odniesienia do API.
+**Gdzie mogę znaleźć więcej materiałów na temat Aspose.Cells dla .NET?**  
+Odwiedzać [Dokumentacja Aspose](https://reference.aspose.com/cells/net/) aby uzyskać kompleksowe przewodniki i odniesienia do API.
 
 ## Zasoby
 - **Dokumentacja**:Przeglądaj szczegółowe przewodniki na [Dokumentacja Aspose](https://reference.aspose.com/cells/net/).

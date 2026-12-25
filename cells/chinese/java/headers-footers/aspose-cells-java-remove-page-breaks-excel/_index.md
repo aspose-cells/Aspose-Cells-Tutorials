@@ -119,16 +119,21 @@ vPageBreaks.removeAt(0); // 删除第一个垂直分页符
 在本教程中，您学习了如何使用 Aspose.Cells Java 高效地管理和移除 Excel 文件中的分页符。按照概述的步骤，您可以无缝地自动化文档处理流程。如需进一步探索，您可以考虑深入研究 Aspose.Cells 的更多高级功能，或将其与其他系统集成，以获得更强大的解决方案。
 
 ## 常见问题解答部分
-1. **什么是 Aspose.Cells for Java？**
-   - 一个使用 Java 以编程方式管理和操作 Excel 文件的综合库。
-2. **如何一次性删除多个分页符？**
-   - 迭代 `H或者izontalPageBreakCollection` or `VerticalPageBreakCollection`，调用 `removeAt()` 对于您想要删除的每个索引。
-3. **Aspose.Cells 能有效处理大型 Excel 文件吗？**
-   - 是的，它是为性能而设计的，并且可以通过适当的优化技术有效地管理相当大的工作簿。
-4. **在哪里可以找到有关 Aspose.Cells 功能的更多文档？**
-   - 访问 [Aspose.Cells Java文档](https://reference.aspose.com/cells/java/) 以获取详细指南和 API 参考。
-5. **Aspose 产品有社区支持论坛吗？**
-   - 是的，您可以通过以下方式获得支持 [Aspose 论坛](https://forum。aspose.com/c/cells/9).
+
+**什么是 Aspose.Cells for Java？**  
+一个使用 Java 以编程方式管理和操作 Excel 文件的综合库。
+
+**如何一次性删除多个分页符？**  
+迭代 `H或者izontalPageBreakCollection` or `VerticalPageBreakCollection`，调用 `removeAt()` 对于您想要删除的每个索引。
+
+**Aspose.Cells 能有效处理大型 Excel 文件吗？**  
+是的，它是为性能而设计的，并且可以通过适当的优化技术有效地管理相当大的工作簿。
+
+**在哪里可以找到有关 Aspose.Cells 功能的更多文档？**  
+访问 [Aspose.Cells Java文档](https://reference.aspose.com/cells/java/) 以获取详细指南和 API 参考。
+
+**Aspose 产品有社区支持论坛吗？**  
+是的，您可以通过以下方式获得支持 [Aspose 论坛](https://forum。aspose.com/c/cells/9).
 
 ## 资源
 - **文档**： [Aspose.Cells Java文档](https://reference.aspose.com/cells/java/)

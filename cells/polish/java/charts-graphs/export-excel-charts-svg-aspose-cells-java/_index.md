@@ -129,16 +129,21 @@ W tym samouczku omówiliśmy, jak eksportować wykresy Excela do SVG przy użyci
 Wypróbuj tę funkcję już dziś i zwiększ swoje możliwości obsługi danych w Javie!
 
 ## Sekcja FAQ
-1. **Czym jest format SVG i dlaczego warto go używać do tworzenia wykresów?**
-   - Format SVG (Scalable Vector Graphics) gwarantuje, że obrazy pozostają wyraźne w dowolnej skali, dzięki czemu idealnie nadają się do wyświetlania wykresów na różnych urządzeniach lub w formatach drukowanych.
-2. **Czy mogę eksportować wiele wykresów z jednego pliku Excela za pomocą Aspose.Cells?**
-   - Tak, przejrzyj kolekcję wykresów w arkuszu kalkulacyjnym, aby wyeksportować każdy z nich osobno.
-3. **Jak radzić sobie z dużymi zbiorami danych podczas eksportowania wykresów?**
-   - Zoptymalizuj przetwarzanie poprzez przetwarzanie tylko niezbędnych danych i wykorzystaj metody zarządzania pamięcią Javy w celu zwiększenia wydajności.
-4. **Czy korzystanie z Aspose.Cells jest bezpłatne?**
-   - Dostępna jest licencja próbna, jednak do użytku komercyjnego wymagany jest zakup pełnej licencji.
-5. **Czy tę metodę można stosować w aplikacjach internetowych?**
-   - Oczywiście! Eksportowane pliki SVG można łatwo zintegrować ze stronami HTML lub innymi technologiami internetowymi.
+
+**Czym jest format SVG i dlaczego warto go używać do tworzenia wykresów?**  
+Format SVG (Scalable Vector Graphics) gwarantuje, że obrazy pozostają wyraźne w dowolnej skali, dzięki czemu idealnie nadają się do wyświetlania wykresów na różnych urządzeniach lub w formatach drukowanych.
+
+**Czy mogę eksportować wiele wykresów z jednego pliku Excela za pomocą Aspose.Cells?**  
+Tak, przejrzyj kolekcję wykresów w arkuszu kalkulacyjnym, aby wyeksportować każdy z nich osobno.
+
+**Jak radzić sobie z dużymi zbiorami danych podczas eksportowania wykresów?**  
+Zoptymalizuj przetwarzanie poprzez przetwarzanie tylko niezbędnych danych i wykorzystaj metody zarządzania pamięcią Javy w celu zwiększenia wydajności.
+
+**Czy korzystanie z Aspose.Cells jest bezpłatne?**  
+Dostępna jest licencja próbna, jednak do użytku komercyjnego wymagany jest zakup pełnej licencji.
+
+**Czy tę metodę można stosować w aplikacjach internetowych?**  
+Oczywiście! Eksportowane pliki SVG można łatwo zintegrować ze stronami HTML lub innymi technologiami internetowymi.
 
 ## Zasoby
 - **Dokumentacja:** [Aspose.Cells Dokumentacja Java](https://reference.aspose.com/cells/java/)

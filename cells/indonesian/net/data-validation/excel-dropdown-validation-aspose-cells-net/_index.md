@@ -150,20 +150,20 @@ Siap untuk menerapkan solusi ini? Mulailah dengan mengunduh file yang diperlukan
 
 ## GYIK szekció
 
-1. **Bagaimana cara memvalidasi sel tanpa dropdown menggunakan Aspose.Cells?**
-   - Anda dapat memeriksa jenis validasi lainnya seperti format tanggal atau angka dalam properti sel.
+**Bagaimana cara memvalidasi sel tanpa dropdown menggunakan Aspose.Cells?**  
+Anda dapat memeriksa jenis validasi lainnya seperti format tanggal atau angka dalam properti sel.
 
-2. **Apa yang harus saya lakukan jika nama lembar kerja salah?**
-   - Periksa ulang buku kerja Anda untuk memastikan bahwa Anda merujuk pada nama lembar kerja yang benar.
+**Apa yang harus saya lakukan jika nama lembar kerja salah?**  
+Periksa ulang buku kerja Anda untuk memastikan bahwa Anda merujuk pada nama lembar kerja yang benar.
 
-3. **Az Aspose.Cells hatékonyan tudja kezelni a nagy Excel fájlokat?**
-   - Ya, gunakan fitur seperti `LoadOptions` untuk memuat hanya data yang diperlukan dan mengoptimalkan kinerja.
+**Az Aspose.Cells hatékonyan tudja kezelni a nagy Excel fájlokat?**  
+Ya, gunakan fitur seperti `LoadOptions` untuk memuat hanya data yang diperlukan dan mengoptimalkan kinerja.
 
-4. **Apakah lisensi komersial diperlukan untuk penggunaan produksi?**
-   - Lisensi sementara atau uji coba memadai untuk pengembangan; belilah lisensi untuk penerapan produksi.
+**Apakah lisensi komersial diperlukan untuk penggunaan produksi?**  
+Lisensi sementara atau uji coba memadai untuk pengembangan; belilah lisensi untuk penerapan produksi.
 
-5. **Hogyan integrálhatom az Aspose.Cells-t más rendszerekkel?**
-   - Jelajahi API dan pustaka yang memungkinkan pengeksporan data dari Excel ke format lain, seperti JSON atau XML, yang memfasilitasi integrasi.
+**Hogyan integrálhatom az Aspose.Cells-t más rendszerekkel?**  
+Jelajahi API dan pustaka yang memungkinkan pengeksporan data dari Excel ke format lain, seperti JSON atau XML, yang memfasilitasi integrasi.
 
 ## Erőforrás
 

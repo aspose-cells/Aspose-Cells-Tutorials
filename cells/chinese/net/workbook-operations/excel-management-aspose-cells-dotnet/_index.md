@@ -128,16 +128,21 @@ Aspose.Cells for .NET 可用于各种实际场景，例如：
 立即尝试实施该解决方案，看看它如何简化您的 Excel 文件管理任务！
 
 ## 常见问题解答部分
-1. **什么是 Aspose.Cells for .NET？**
-   - 它是一个强大的库，使开发人员能够在 .NET 应用程序中无缝地处理 Excel 文件。
-2. **我可以在不购买许可证的情况下使用 Aspose.Cells 吗？**
-   - 是的，您可以先免费试用并评估其功能，然后再做出购买决定。
-3. **如何隐藏多行或多列？**
-   - 使用循环来迭代您想要隐藏的行/列的索引。
-4. **Aspose.Cells 支持哪些文件格式？**
-   - 它支持各种 Excel 格式，包括 XLS、XLSX 等。
-5. **是否有任何关于高级功能的文档？**
-   - 是的，他们的官方网站上提供了全面的文档： [Aspose.Cells文档](https://reference。aspose.com/cells/net/).
+
+**什么是 Aspose.Cells for .NET？**  
+它是一个强大的库，使开发人员能够在 .NET 应用程序中无缝地处理 Excel 文件。
+
+**我可以在不购买许可证的情况下使用 Aspose.Cells 吗？**  
+是的，您可以先免费试用并评估其功能，然后再做出购买决定。
+
+**如何隐藏多行或多列？**  
+使用循环来迭代您想要隐藏的行/列的索引。
+
+**Aspose.Cells 支持哪些文件格式？**  
+它支持各种 Excel 格式，包括 XLS、XLSX 等。
+
+**是否有任何关于高级功能的文档？**  
+是的，他们的官方网站上提供了全面的文档： [Aspose.Cells文档](https://reference。aspose.com/cells/net/).
 
 ## 资源
 - **文档**：了解更多信息 [Aspose.Cells文档](https://reference.aspose.com/cells/net/)

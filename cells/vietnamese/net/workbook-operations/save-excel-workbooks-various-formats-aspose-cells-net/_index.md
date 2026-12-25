@@ -158,16 +158,22 @@ Hướng dẫn này đã chỉ cho bạn cách tận dụng Aspose.Cells cho .NE
 - Khám phá các thao tác tệp khác có trong Aspose.Cells cho .NET.
 **Kêu gọi hành động:** Hãy thử triển khai các giải pháp này vào dự án tiếp theo của bạn để hợp lý hóa quy trình xử lý dữ liệu!
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể lưu sổ làm việc Excel ở định dạng nào khi sử dụng Aspose.Cells?**
-   - XLS, XLSX, XLSB, ODS, PDF, HTML và SpreadsheetML.
-2. **Có mất phí khi sử dụng Aspose.Cells cho .NET không?**
-   - Có, mặc dù cung cấp bản dùng thử miễn phí, bạn có thể cần mua giấy phép để sử dụng lâu dài.
-3. **Tôi có thể lưu bảng tính có công thức phức tạp ở những định dạng này không?**
-   - Hầu hết các định dạng đều giữ nguyên công thức; tuy nhiên, một số định dạng như PDF không hỗ trợ các thành phần tương tác.
-4. **Làm thế nào tôi có thể quản lý các tệp Excel lớn một cách hiệu quả?**
-   - Tối ưu hóa mã của bạn bằng cách sử dụng các tính năng của Aspose.Cells được thiết kế để nâng cao hiệu suất.
-5. **Tôi phải làm gì nếu tệp đã lưu của tôi không hiển thị đúng ở định dạng khác?**
-   - Xác minh rằng tất cả dữ liệu đều tương thích với định dạng đích và điều chỉnh cài đặt nếu cần.
+
+**Tôi có thể lưu sổ làm việc Excel ở định dạng nào khi sử dụng Aspose.Cells?**  
+XLS, XLSX, XLSB, ODS, PDF, HTML và SpreadsheetML.
+
+**Có mất phí khi sử dụng Aspose.Cells cho .NET không?**  
+Có, mặc dù cung cấp bản dùng thử miễn phí, bạn có thể cần mua giấy phép để sử dụng lâu dài.
+
+**Tôi có thể lưu bảng tính có công thức phức tạp ở những định dạng này không?**  
+Hầu hết các định dạng đều giữ nguyên công thức; tuy nhiên, một số định dạng như PDF không hỗ trợ các thành phần tương tác.
+
+**Làm thế nào tôi có thể quản lý các tệp Excel lớn một cách hiệu quả?**  
+Tối ưu hóa mã của bạn bằng cách sử dụng các tính năng của Aspose.Cells được thiết kế để nâng cao hiệu suất.
+
+**Tôi phải làm gì nếu tệp đã lưu của tôi không hiển thị đúng ở định dạng khác?**  
+Xác minh rằng tất cả dữ liệu đều tương thích với định dạng đích và điều chỉnh cài đặt nếu cần.
+
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu Aspose.Cells .NET](https://reference.aspose.com/cells/net/)
 - **Tải xuống:** [Aspose.Cells phát hành](https://releases.aspose.com/cells/net/)

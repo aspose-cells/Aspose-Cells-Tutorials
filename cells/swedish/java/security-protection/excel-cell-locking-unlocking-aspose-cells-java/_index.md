@@ -170,16 +170,21 @@ Du har nu bemästrat hur man skapar, låser upp och låser celler i Excel-arbets
 Utforska ytterligare funktioner i Aspose.Cells-biblioteket för att förbättra dina datahanteringsmöjligheter i Java.
 
 ## FAQ-sektion
-1. **Vad är Aspose.Cells för Java?**
-   - Ett kraftfullt bibliotek för att skapa och manipulera Excel-filer programmatiskt med hjälp av Java.
-2. **Hur låser jag upp alla celler i ett ark?**
-   - Iterera genom kolumner eller rader, tillämpa `style.setLocked(false)` till var och en.
-3. **Kan jag låsa specifika cellområden istället för enskilda cellområden?**
-   - Ja, genom att komma åt intervallet och ställa in stilar på samma sätt som att låsa enskilda celler.
-4. **Var kan jag hitta dokumentation för Aspose.Cells Java-bibliotek?**
-   - Besök [Aspose Cells-dokumentation](https://reference.aspose.com/cells/java/).
-5. **Hur hanterar jag stora Excel-filer effektivt med Aspose.Cells?**
-   - Använd minneshanteringstekniker som att kassera arbetsboksobjekt när de inte längre behövs.
+
+**Vad är Aspose.Cells för Java?**  
+Ett kraftfullt bibliotek för att skapa och manipulera Excel-filer programmatiskt med hjälp av Java.
+
+**Hur låser jag upp alla celler i ett ark?**  
+Iterera genom kolumner eller rader, tillämpa `style.setLocked(false)` till var och en.
+
+**Kan jag låsa specifika cellområden istället för enskilda cellområden?**  
+Ja, genom att komma åt intervallet och ställa in stilar på samma sätt som att låsa enskilda celler.
+
+**Var kan jag hitta dokumentation för Aspose.Cells Java-bibliotek?**  
+Besök [Aspose Cells-dokumentation](https://reference.aspose.com/cells/java/).
+
+**Hur hanterar jag stora Excel-filer effektivt med Aspose.Cells?**  
+Använd minneshanteringstekniker som att kassera arbetsboksobjekt när de inte längre behövs.
 
 ## Resurser
 - **Dokumentation**: [Aspose Cells Java-referens](https://reference.aspose.com/cells/java/)

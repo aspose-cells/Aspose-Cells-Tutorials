@@ -155,16 +155,21 @@ I den här handledningen har du lärt dig hur du effektivt använder Aspose.Cell
 Som nästa steg, överväg att utforska ytterligare funktioner i Aspose.Cells, som att skapa diagram eller utvärdera formeln, vilket ytterligare utökar dess användbarhet i databehandlingsprogram.
 
 ## FAQ-sektion
-1. **Vad är Aspose.Cells för Java?**
-   - Det är ett bibliotek som låter dig programmatiskt skapa, manipulera och spara Excel-filer i Java-applikationer.
-2. **Hur kommer jag igång med att använda Aspose.Cells för Java?**
-   - Lägg till Aspose.Cells-beroendet till ditt projekt via Maven eller Gradle och ladda ner nödvändiga bibliotek från deras [nedladdningssida](https://releases.aspose.com/cells/java/).
-3. **Kan jag använda Aspose.Cells utan licens?**
-   - Ja, du kan börja med en gratis provperiod men du kommer att stöta på begränsningar som vattenstämpel på utdatafiler.
-4. **Hur ändrar jag andra egenskaper i pivottabeller med hjälp av Aspose.Cells?**
-   - Utforska `PivotTable` klass i [Aspose-dokumentation](https://reference.aspose.com/cells/java/) för metoder för att anpassa olika aspekter som radfält, kolumnfält med mera.
-5. **Vilka är några vanliga problem när man arbetar med Excel-filer programmatiskt?**
-   - Vanliga utmaningar inkluderar hantering av fil-I/O-undantag, hantering av stora datamängder utan att minnet får slut och att säkerställa kompatibilitet mellan olika versioner av Excel-format.
+
+**Vad är Aspose.Cells för Java?**  
+Det är ett bibliotek som låter dig programmatiskt skapa, manipulera och spara Excel-filer i Java-applikationer.
+
+**Hur kommer jag igång med att använda Aspose.Cells för Java?**  
+Lägg till Aspose.Cells-beroendet till ditt projekt via Maven eller Gradle och ladda ner nödvändiga bibliotek från deras [nedladdningssida](https://releases.aspose.com/cells/java/).
+
+**Kan jag använda Aspose.Cells utan licens?**  
+Ja, du kan börja med en gratis provperiod men du kommer att stöta på begränsningar som vattenstämpel på utdatafiler.
+
+**Hur ändrar jag andra egenskaper i pivottabeller med hjälp av Aspose.Cells?**  
+Utforska `PivotTable` klass i [Aspose-dokumentation](https://reference.aspose.com/cells/java/) för metoder för att anpassa olika aspekter som radfält, kolumnfält med mera.
+
+**Vilka är några vanliga problem när man arbetar med Excel-filer programmatiskt?**  
+Vanliga utmaningar inkluderar hantering av fil-I/O-undantag, hantering av stora datamängder utan att minnet får slut och att säkerställa kompatibilitet mellan olika versioner av Excel-format.
 
 ## Resurser
 - [Aspose.Cells för Java-dokumentation](https://reference.aspose.com/cells/java/)

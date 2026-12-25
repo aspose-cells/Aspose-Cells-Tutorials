@@ -193,20 +193,20 @@ Prêt à essayer ? Commencez dès aujourd'hui à mettre en œuvre ces technique
 
 ## Section FAQ
 
-1. **Comment gérer les formats d’objet OLE non pris en charge ?**
-   - Pour les formats inconnus ou non pris en charge, utilisez le `FileFormatType.Unknown` cas et implémenter une logique personnalisée selon les besoins.
+**Comment gérer les formats d’objet OLE non pris en charge ?**  
+Pour les formats inconnus ou non pris en charge, utilisez le `FileFormatType.Unknown` cas et implémenter une logique personnalisée selon les besoins.
 
-2. **Aspose.Cells peut-il gérer efficacement les fichiers Excel volumineux ?**
-   - Oui, il est optimisé pour les performances. Envisagez le traitement par lots pour les très grands ensembles de données afin de préserver l'efficacité.
+**Aspose.Cells peut-il gérer efficacement les fichiers Excel volumineux ?**  
+Oui, il est optimisé pour les performances. Envisagez le traitement par lots pour les très grands ensembles de données afin de préserver l'efficacité.
 
-3. **Que faire si le format de mon fichier extrait est incorrect ?**
-   - Vérifiez à nouveau le `FileFormatType` dans votre instruction switch et assurez-vous du mappage correct des formats.
+**Que faire si le format de mon fichier extrait est incorrect ?**  
+Vérifiez à nouveau le `FileFormatType` dans votre instruction switch et assurez-vous du mappage correct des formats.
 
-4. **Aspose.Cells .NET est-il gratuit à utiliser ?**
-   - Vous pouvez commencer par un essai gratuit de 30 jours et acheter des licences pour une utilisation prolongée.
+**Aspose.Cells .NET est-il gratuit à utiliser ?**  
+Vous pouvez commencer par un essai gratuit de 30 jours et acheter des licences pour une utilisation prolongée.
 
-5. **Comment intégrer des objets OLE extraits dans d’autres systèmes ?**
-   - Utilisez des opérations d’E/S de fichiers standard ou des outils d’intégration pour déplacer des fichiers vers le système souhaité.
+**Comment intégrer des objets OLE extraits dans d’autres systèmes ?**  
+Utilisez des opérations d’E/S de fichiers standard ou des outils d’intégration pour déplacer des fichiers vers le système souhaité.
 
 ## Ressources
 - **Documentation:** [Documentation Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

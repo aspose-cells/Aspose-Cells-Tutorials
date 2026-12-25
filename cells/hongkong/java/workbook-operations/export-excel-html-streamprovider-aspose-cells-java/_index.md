@@ -175,16 +175,20 @@ public class AsposeInit {
 
 ## 常見問題部分
 
-1. **IStreamProvider 用於什麼？**
-   - 它用於處理文件匯出期間的自訂流處理，控制資料的寫入方式和位置。
-2. **如何在 Maven 專案中安裝 Aspose.Cells？**
-   - 將上面提供的依賴片段添加到您的 `pom。xml`.
-3. **我可以將 Excel 檔案匯出為 HTML 以外的格式嗎？**
-   - 是的，Aspose.Cells 支援多種文件格式，如 PDF、CSV 等。
-4. **使用 Aspose.Cells for Java 有哪些好處？**
-   - 它提供了廣泛的功能、高效能和易用性，可用於在 Java 應用程式中處理 Excel 檔案。
-5. **如何有效率地處理大型 Excel 文件？**
-   - 優化流提供者實作以有效管理記憶體使用情況，並在必要時考慮分塊處理資料。
+**IStreamProvider 用於什麼？**  
+它用於處理文件匯出期間的自訂流處理，控制資料的寫入方式和位置。
+
+**如何在 Maven 專案中安裝 Aspose.Cells？**  
+將上面提供的依賴片段添加到您的 `pom。xml`.
+
+**我可以將 Excel 檔案匯出為 HTML 以外的格式嗎？**  
+是的，Aspose.Cells 支援多種文件格式，如 PDF、CSV 等。
+
+**使用 Aspose.Cells for Java 有哪些好處？**  
+它提供了廣泛的功能、高效能和易用性，可用於在 Java 應用程式中處理 Excel 檔案。
+
+**如何有效率地處理大型 Excel 文件？**  
+優化流提供者實作以有效管理記憶體使用情況，並在必要時考慮分塊處理資料。
 
 ## 資源
 

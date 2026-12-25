@@ -139,20 +139,20 @@ Durch die Beherrschung dieser Funktionen von Aspose.Cells .NET mit Java können 
 
 ## FAQ-Bereich
 
-1. **Wie gehe ich mit Ausnahmen beim Entfernen eines Arbeitsblatts um?**
-   - Umschließen Sie Ihren Code mit Try-Catch-Blöcken, um Fehler ordnungsgemäß zu verarbeiten und informative Meldungen bereitzustellen.
-   
-2. **Kann ich Aspose.Cells mit großen Excel-Dateien verwenden?**
-   - Ja, es verwaltet die Speichernutzung effizient, aber ziehen Sie in Erwägung, sehr große Dateien bei Bedarf aufzuteilen.
+**Wie gehe ich mit Ausnahmen beim Entfernen eines Arbeitsblatts um?**  
+Umschließen Sie Ihren Code mit Try-Catch-Blöcken, um Fehler ordnungsgemäß zu verarbeiten und informative Meldungen bereitzustellen.
 
-3. **Welche Vorteile bietet die Verwendung von Dateistreams mit Aspose.Cells?**
-   - Streams ermöglichen eine effiziente Verarbeitung von Daten, ohne dass ganze Dateien in den Speicher geladen werden müssen, wodurch der Ressourcenverbrauch reduziert wird.
-   
-4. **Ist Aspose.Cells für alle Excel-Versionen geeignet?**
-   - Ja, es unterstützt eine Vielzahl von Excel-Formaten und gewährleistet so die Kompatibilität zwischen verschiedenen Versionen.
+**Kann ich Aspose.Cells mit großen Excel-Dateien verwenden?**  
+Ja, es verwaltet die Speichernutzung effizient, aber ziehen Sie in Erwägung, sehr große Dateien bei Bedarf aufzuteilen.
 
-5. **Wie erhalte ich Unterstützung, wenn Probleme auftreten?**
-   - Besuchen Sie die [Aspose-Forum](https://forum.aspose.com/c/cells/9) für gemeinschaftliche und professionelle Unterstützung.
+**Welche Vorteile bietet die Verwendung von Dateistreams mit Aspose.Cells?**  
+Streams ermöglichen eine effiziente Verarbeitung von Daten, ohne dass ganze Dateien in den Speicher geladen werden müssen, wodurch der Ressourcenverbrauch reduziert wird.
+
+**Ist Aspose.Cells für alle Excel-Versionen geeignet?**  
+Ja, es unterstützt eine Vielzahl von Excel-Formaten und gewährleistet so die Kompatibilität zwischen verschiedenen Versionen.
+
+**Wie erhalte ich Unterstützung, wenn Probleme auftreten?**  
+Besuchen Sie die [Aspose-Forum](https://forum.aspose.com/c/cells/9) für gemeinschaftliche und professionelle Unterstützung.
 
 ## Ressourcen
 

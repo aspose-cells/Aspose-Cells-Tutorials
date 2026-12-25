@@ -158,20 +158,20 @@ Gotowy do wdrożenia tych rozwiązań? Zacznij od wypróbowania prostego projekt
 
 ## Sekcja FAQ
 
-1. **Czy mogę używać Aspose.Cells bez Javy?**
-   - Nie, ten przewodnik dotyczy wyłącznie implementacji Java wykorzystujących Aspose.Cells dla Java.
+**Czy mogę używać Aspose.Cells bez Javy?**  
+Nie, ten przewodnik dotyczy wyłącznie implementacji Java wykorzystujących Aspose.Cells dla Java.
 
-2. **Jak zaktualizować wersję biblioteki Aspose.Cells w Maven?**
-   - Zaktualizuj `<version>` oznacz w swoim `pom.xml` plik z żądanym numerem wersji.
+**Jak zaktualizować wersję biblioteki Aspose.Cells w Maven?**  
+Zaktualizuj `<version>` oznacz w swoim `pom.xml` plik z żądanym numerem wersji.
 
-3. **Jakie są najczęstsze problemy występujące podczas eksportowania plików PDF?**
-   - Przed zapisaniem sprawdź, czy wszystkie dane zostały obliczone i czy wszystkie ustawienia są zgodne z potrzebami eksportu.
+**Jakie są najczęstsze problemy występujące podczas eksportowania plików PDF?**  
+Przed zapisaniem sprawdź, czy wszystkie dane zostały obliczone i czy wszystkie ustawienia są zgodne z potrzebami eksportu.
 
-4. **Czy istnieje limit liczby tabel przestawnych, które mogę dostosować w jednym skoroszycie?**
-   - Nie ma znaczących ograniczeń, ale aby uzyskać optymalną wydajność, należy efektywnie zarządzać zasobami.
+**Czy istnieje limit liczby tabel przestawnych, które mogę dostosować w jednym skoroszycie?**  
+Nie ma znaczących ograniczeń, ale aby uzyskać optymalną wydajność, należy efektywnie zarządzać zasobami.
 
-5. **Jak rozwiązywać błędy związane z dostosowywaniem etykiet?**
-   - Metoda podwójnego sprawdzania zastępuje w Twoim `GlobalizationSettings` rozszerzenie i upewnij się, że są one zgodne z oczekiwanym formatem Aspose.Cells.
+**Jak rozwiązywać błędy związane z dostosowywaniem etykiet?**  
+Metoda podwójnego sprawdzania zastępuje w Twoim `GlobalizationSettings` rozszerzenie i upewnij się, że są one zgodne z oczekiwanym formatem Aspose.Cells.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/java/)

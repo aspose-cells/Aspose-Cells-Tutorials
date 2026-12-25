@@ -110,16 +110,21 @@ Ezzel az útmutatóval felfedted az Excel-fájlok Aspose.Cells használatával t
 **Következő lépések**Fedezze fel az Aspose.Cells további funkcióit a kiterjedt dokumentációjának áttekintésével és a különböző fájlformátumokkal való kísérletezéssel.
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells?**
-   - Átfogó függvénykönyvtár az Excel feldolgozásához .NET alkalmazásokon belül.
-2. **Hogyan kezeljem a nagy Excel fájlokat?**
-   - Használjon streamelést az adatok darabokban történő feldolgozásához, csökkentve a memóriaigényt.
-3. **Betölthetek jelszóval védett Excel fájlokat?**
-   - Igen, használd a `Workbook` konstruktor egy `LoadOptions` jelszót megadó objektum.
-4. **Vannak-e támogatások más fájlformátumokhoz is a HTML-en kívül?**
-   - Az Aspose.Cells különféle formátumokat támogat, például PDF, CSV és képfájlokat.
-5. **Mi van, ha licenchibába ütközöm tesztelés közben?**
-   - Győződjön meg arról, hogy helyesen állította be a próba- vagy ideiglenes licencet a projektben.
+
+**Mi az Aspose.Cells?**  
+Átfogó függvénykönyvtár az Excel feldolgozásához .NET alkalmazásokon belül.
+
+**Hogyan kezeljem a nagy Excel fájlokat?**  
+Használjon streamelést az adatok darabokban történő feldolgozásához, csökkentve a memóriaigényt.
+
+**Betölthetek jelszóval védett Excel fájlokat?**  
+Igen, használd a `Workbook` konstruktor egy `LoadOptions` jelszót megadó objektum.
+
+**Vannak-e támogatások más fájlformátumokhoz is a HTML-en kívül?**  
+Az Aspose.Cells különféle formátumokat támogat, például PDF, CSV és képfájlokat.
+
+**Mi van, ha licenchibába ütközöm tesztelés közben?**  
+Győződjön meg arról, hogy helyesen állította be a próba- vagy ideiglenes licencet a projektben.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells .NET dokumentációhoz](https://reference.aspose.com/cells/net/)

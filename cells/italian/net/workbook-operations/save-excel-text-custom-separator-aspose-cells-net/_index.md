@@ -149,20 +149,20 @@ Pronti a implementare questa soluzione nei vostri progetti? Iniziate oggi stesso
 
 ## Sezione FAQ
 
-1. **Come faccio a installare Aspose.Cells per .NET?**
-   - Utilizzare NuGet Package Manager o .NET CLI come descritto sopra.
+**Come faccio a installare Aspose.Cells per .NET?**  
+Utilizzare NuGet Package Manager o .NET CLI come descritto sopra.
 
-2. **Posso utilizzare Aspose.Cells sia con .NET Framework che con .NET Core?**
-   - Sì, supporta più framework, tra cui .NET Core e .NET 5/6+.
+**Posso utilizzare Aspose.Cells sia con .NET Framework che con .NET Core?**  
+Sì, supporta più framework, tra cui .NET Core e .NET 5/6+.
 
-3. **Quali separatori posso utilizzare quando salvo i file di testo?**
-   - I separatori comuni includono le virgole (`,`), punto e virgola (`;`), schede (`\t`), ecc.
+**Quali separatori posso utilizzare quando salvo i file di testo?**  
+I separatori comuni includono le virgole (`,`), punto e virgola (`;`), schede (`\t`), ecc.
 
-4. **Esiste una versione gratuita di Aspose.Cells per i test?**
-   - È disponibile una versione di prova ed è anche possibile richiedere una licenza temporanea.
+**Esiste una versione gratuita di Aspose.Cells per i test?**  
+È disponibile una versione di prova ed è anche possibile richiedere una licenza temporanea.
 
-5. **Cosa devo fare se riscontro degli errori durante la conversione del file?**
-   - Controllare i percorsi delle directory, assicurarsi che il file Excel sia accessibile e verificare che il carattere separatore sia valido.
+**Cosa devo fare se riscontro degli errori durante la conversione del file?**  
+Controllare i percorsi delle directory, assicurarsi che il file Excel sia accessibile e verificare che il carattere separatore sia valido.
 
 ## Risorse
 

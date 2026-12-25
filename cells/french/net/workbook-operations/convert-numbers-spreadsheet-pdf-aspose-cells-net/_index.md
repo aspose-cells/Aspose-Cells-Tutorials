@@ -126,16 +126,21 @@ Explorez d'autres fonctionnalités d'Aspose.Cells, comme la manipulation de feui
 Prêt à implémenter cette solution dans votre prochain projet ? Essayez-la et découvrez comment elle transforme votre flux de travail !
 
 ## Section FAQ
-1. **Puis-je utiliser Aspose.Cells gratuitement ?**
-   - Oui, vous pouvez commencer avec un essai gratuit disponible sur leur [page de sortie](https://releases.aspose.com/cells/net/).
-2. **Quels formats de fichiers Aspose.Cells prend-il en charge ?**
-   - Il prend en charge divers formats de feuille de calcul tels que XLSX, CSV et Numbers.
-3. **Comment gérer efficacement les fichiers volumineux ?**
-   - Optimisez les performances en gérant efficacement les ressources et en traitant par lots.
-4. **Est-il compatible avec toutes les versions de .NET ?**
-   - Oui, Aspose.Cells est compatible avec .NET Core et .NET Framework.
-5. **Où puis-je trouver plus d’exemples d’utilisation d’Aspose.Cells ?**
-   - L'officiel [Documentation Aspose](https://reference.aspose.com/cells/net/) propose des guides et des échantillons complets.
+
+**Puis-je utiliser Aspose.Cells gratuitement ?**  
+Oui, vous pouvez commencer avec un essai gratuit disponible sur leur [page de sortie](https://releases.aspose.com/cells/net/).
+
+**Quels formats de fichiers Aspose.Cells prend-il en charge ?**  
+Il prend en charge divers formats de feuille de calcul tels que XLSX, CSV et Numbers.
+
+**Comment gérer efficacement les fichiers volumineux ?**  
+Optimisez les performances en gérant efficacement les ressources et en traitant par lots.
+
+**Est-il compatible avec toutes les versions de .NET ?**  
+Oui, Aspose.Cells est compatible avec .NET Core et .NET Framework.
+
+**Où puis-je trouver plus d’exemples d’utilisation d’Aspose.Cells ?**  
+L'officiel [Documentation Aspose](https://reference.aspose.com/cells/net/) propose des guides et des échantillons complets.
 
 ## Ressources
 - **Documentation:** [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/)

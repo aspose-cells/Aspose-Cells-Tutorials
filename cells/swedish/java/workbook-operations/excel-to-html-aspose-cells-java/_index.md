@@ -114,16 +114,21 @@ Genom att använda Aspose.Cells för Java kan du enkelt konvertera Excel-kalkylb
 Redo att konvertera dina egna kalkylblad? Börja med att integrera stegen som beskrivs ovan i ditt projekt idag!
 
 ## FAQ-sektion
-1. **Vad används Aspose.Cells för Java till?**
-   - Det är ett bibliotek som underlättar skapande, manipulering och konvertering av Excel-filer i Java-applikationer.
-2. **Hur säkerställer jag att min HTML-utdata bibehåller formateringen?**
-   - Använda `HtmlSaveOptions` med `setPresentationPreference(true)` för att förbättra den visuella presentationen av din HTML-fil.
-3. **Kan Aspose.Cells hantera stora Excel-filer effektivt?**
-   - Ja, genom att använda streaming-API:er och optimera minneshanteringen i Java.
-4. **Är det möjligt att konvertera flera ark till separata HTML-sidor?**
-   - Även om det inte direkt tas upp här, kan du iterera igenom varje kalkylblad och spara dem individuellt med deras specifika alternativ.
-5. **Hur felsöker jag vanliga problem med Aspose.Cells?**
-   - Kontrollera [Aspose supportforum](https://forum.aspose.com/c/cells/9) för lösningar eller kontakta deras supportteam.
+
+**Vad används Aspose.Cells för Java till?**  
+Det är ett bibliotek som underlättar skapande, manipulering och konvertering av Excel-filer i Java-applikationer.
+
+**Hur säkerställer jag att min HTML-utdata bibehåller formateringen?**  
+Använda `HtmlSaveOptions` med `setPresentationPreference(true)` för att förbättra den visuella presentationen av din HTML-fil.
+
+**Kan Aspose.Cells hantera stora Excel-filer effektivt?**  
+Ja, genom att använda streaming-API:er och optimera minneshanteringen i Java.
+
+**Är det möjligt att konvertera flera ark till separata HTML-sidor?**  
+Även om det inte direkt tas upp här, kan du iterera igenom varje kalkylblad och spara dem individuellt med deras specifika alternativ.
+
+**Hur felsöker jag vanliga problem med Aspose.Cells?**  
+Kontrollera [Aspose supportforum](https://forum.aspose.com/c/cells/9) för lösningar eller kontakta deras supportteam.
 
 ## Resurser
 - **Dokumentation**: [Aspose.Cells Java-referens](https://reference.aspose.com/cells/java/)

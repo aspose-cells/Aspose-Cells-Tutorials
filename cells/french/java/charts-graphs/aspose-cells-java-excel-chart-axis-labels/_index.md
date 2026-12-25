@@ -134,18 +134,6 @@ ArrayList<String> lstLabels = ch.getCategoryAxis().getAxisLabels();
 ## Conclusion
 Vous disposez maintenant d’une méthode complète, prête pour la production, pour **gérer de gros fichiers Excel** et extraire leurs libellés d’axe de graphique en utilisant Aspose.Cells for Java. Du chargement du classeur à la lecture des libellés après le calcul du graphique, chaque étape est couverte. N’hésitez pas à expérimenter avec d’autres types de graphiques, des axes secondaires ou un formatage personnalisé lors de l’intégration dans vos applications.
 
-## Section FAQ
-1. **Comment gérer efficacement de gros fichiers Excel ?**  
-   - Envisagez de diviser le traitement en tâches plus petites, utilisez les API de streaming et libérez explicitement les objets.  
-2. **Puis‑je utiliser Aspose.Cells avec d’autres langages de programmation ?**  
-   - Oui, Aspose fournit des bibliothèques pour .NET, C++, Python, etc.  
-3. **Que faire si mon graphique possède plusieurs axes ?**  
-   - Accédez à chaque axe via des méthodes comme `getSecondaryCategoryAxis()`.  
-4. **Comment formater les libellés récupérés ?**  
-   - Utilisez les API de formatage d’Aspose.Cells après avoir obtenu les chaînes de libellés.  
-5. **Existe‑t‑il une prise en charge des graphiques 3D ?**  
-   - Oui, Aspose.Cells prend en charge les types de graphiques 3D ; l’extraction des axes fonctionne de manière similaire.
-
 ## Questions fréquemment posées
 **Q : Cette approche fonctionne‑t‑elle avec des classeurs protégés par mot de passe ?**  
 A : Oui. Ouvrez le classeur avec un objet `LoadOptions` incluant le mot de passe.
@@ -161,6 +149,21 @@ A : Oui, une licence permanente supprime les limites d’évaluation et fourni
 
 **Q : Où puis‑je trouver plus d’exemples de manipulation de graphiques ?**  
 A : La documentation officielle et les projets d’exemple contiennent de nombreux scénarios supplémentaires.
+
+**Q: Comment gérer efficacement de gros fichiers Excel ?**  
+A: Envisagez de diviser le traitement en tâches plus petites, utilisez les API de streaming et libérez explicitement les objets.  
+
+**Q: Puis‑je utiliser Aspose.Cells avec d’autres langages de programmation ?**  
+A: Oui, Aspose fournit des bibliothèques pour .NET, C++, Python, etc.  
+
+**Q: Que faire si mon graphique possède plusieurs axes ?**  
+A: Accédez à chaque axe via des méthodes comme `getSecondaryCategoryAxis()`.  
+
+**Q: Comment formater les libellés récupérés ?**  
+A: Utilisez les API de formatage d’Aspose.Cells après avoir obtenu les chaînes de libellés.  
+
+**Q: Existe‑t‑il une prise en charge des graphiques 3D ?**  
+A: Oui, Aspose.Cells prend en charge les types de graphiques 3D ; l’extraction des axes fonctionne de manière similaire.
 
 ## Ressources
 - **Documentation :** [Aspose.Cells Java Reference](https://reference.aspose.com/cells/java/)  

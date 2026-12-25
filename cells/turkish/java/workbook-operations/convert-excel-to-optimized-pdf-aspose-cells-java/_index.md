@@ -127,16 +127,21 @@ Bu adım optimize edilmiş PDF dosyanızı belirtilen dizine yazar.
 Bu kılavuzu takip ederek bir Excel dosyasını bir Excel dosyasına nasıl yükleyeceğinizi öğrendiniz. `Workbook` nesneyi oluşturun ve Aspose.Cells for Java kullanarak optimize edilmiş bir PDF olarak kaydedin. Bu beceriler, verimliliğin ve kalitenin en önemli olduğu birçok profesyonel senaryoda paha biçilmezdir. Becerilerinizi daha da ileri götürmeye hazır mısınız? Aspose.Cells'in daha gelişmiş özelliklerini keşfedin!
 
 ## SSS Bölümü
-1. **Aspose.Cells için gereken minimum JDK sürümü nedir?**
-   - JDK 8 veya üzeri.
-2. **Aspose.Cells kullanarak PDF dosya boyutunu nasıl küçültebilirim?**
-   - Kullanmak `PdfSaveOptions` optimizasyon türleri gibi `MINIMUM_SIZE`.
-3. **Aspose.Cells makro içeren karmaşık Excel dosyalarını işleyebilir mi?**
-   - Evet, ancak bazı özelliklerin tam işlevselliğe sahip olması için ücretli lisans gerekebilir.
-4. **PDF'ye dönüştürebileceğim çalışma sayfası sayısında bir sınırlama var mı?**
-   - Doğal bir sınır yoktur, ancak performans sistem kaynaklarına bağlı olarak değişebilir.
-5. **Aspose.Cells'de dosya yolu sorunlarını nasıl giderebilirim?**
-   - Tüm dizinlerin doğru şekilde belirtildiğinden ve Java uygulamanız tarafından erişilebilir olduğundan emin olun.
+
+**Aspose.Cells için gereken minimum JDK sürümü nedir?**  
+JDK 8 veya üzeri.
+
+**Aspose.Cells kullanarak PDF dosya boyutunu nasıl küçültebilirim?**  
+Kullanmak `PdfSaveOptions` optimizasyon türleri gibi `MINIMUM_SIZE`.
+
+**Aspose.Cells makro içeren karmaşık Excel dosyalarını işleyebilir mi?**  
+Evet, ancak bazı özelliklerin tam işlevselliğe sahip olması için ücretli lisans gerekebilir.
+
+**PDF'ye dönüştürebileceğim çalışma sayfası sayısında bir sınırlama var mı?**  
+Doğal bir sınır yoktur, ancak performans sistem kaynaklarına bağlı olarak değişebilir.
+
+**Aspose.Cells'de dosya yolu sorunlarını nasıl giderebilirim?**  
+Tüm dizinlerin doğru şekilde belirtildiğinden ve Java uygulamanız tarafından erişilebilir olduğundan emin olun.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/cells/java/)

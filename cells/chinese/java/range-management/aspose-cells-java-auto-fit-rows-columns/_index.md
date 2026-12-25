@@ -141,16 +141,20 @@ workbook.save(outDir + "AutoFitRowsandColumns_out.xls");
 
 ## 常见问题解答部分
 
-1. **如何在我的项目中安装 Aspose.Cells for Java？**
-   - 使用前面所示的 Maven 或 Gradle 依赖项。
-2. **我可以一次自动适应多行/列吗？**
-   - 是的，循环遍历行和列索引来应用 `autoFitRow` 和 `autoFitColumn`。
-3. **如果在保存工作簿时遇到错误怎么办？**
-   - 确保您具有输出目录的写权限。
-4. **Aspose.Cells Java 可以免费使用吗？**
-   - 有试用版可用；购买或获取临时许可证以获得完全访问权限。
-5. **Aspose.Cells 如何高效处理大型 Excel 文件？**
-   - 它提供了优化的方法和内存管理技术。
+**如何在我的项目中安装 Aspose.Cells for Java？**  
+使用前面所示的 Maven 或 Gradle 依赖项。
+
+**我可以一次自动适应多行/列吗？**  
+是的，循环遍历行和列索引来应用 `autoFitRow` 和 `autoFitColumn`。
+
+**如果在保存工作簿时遇到错误怎么办？**  
+确保您具有输出目录的写权限。
+
+**Aspose.Cells Java 可以免费使用吗？**  
+有试用版可用；购买或获取临时许可证以获得完全访问权限。
+
+**Aspose.Cells 如何高效处理大型 Excel 文件？**  
+它提供了优化的方法和内存管理技术。
 
 ## 资源
 

@@ -117,16 +117,21 @@ Mit diesem Tutorial verfügen Sie nun über die Tools zum Erstellen und Speicher
 Sind Sie bereit, diese Lösung in die Tat umzusetzen? Experimentieren Sie mit der Erstellung verschiedener Arten und Formate von Arbeitsmappen!
 
 ## FAQ-Bereich
-1. **Was ist der Hauptvorteil beim Speichern einer Arbeitsmappe als ODS?**
-   - Es bietet plattformübergreifende Kompatibilität und einfache Formatoptionen.
-2. **Kann ich vorhandene Excel-Dateien mit Aspose.Cells in ODS konvertieren?**
-   - Ja, Sie können eine vorhandene XLSX-Datei laden und als ODS speichern.
-3. **Fallen für die Verwendung von Aspose.Cells für .NET Kosten an?**
-   - Es ist zwar eine kostenlose Testversion verfügbar, für den vollen Funktionsumfang ist jedoch der Kauf einer Lizenz oder die Beantragung einer temporären Lizenz erforderlich.
-4. **Wie gehe ich mit großen Datensätzen in Aspose.Cells um, um Leistungsprobleme zu vermeiden?**
-   - Nutzen Sie effiziente Datenverarbeitungsmethoden und sorgen Sie für eine ordnungsgemäße Ressourcenentsorgung.
-5. **Kann ich den Inhalt einer ODS-Datei mit Aspose.Cells anpassen?**
-   - Absolut! Sie können Tabellen, Zellen, Stile und mehr vor dem Speichern bearbeiten.
+
+**Was ist der Hauptvorteil beim Speichern einer Arbeitsmappe als ODS?**  
+Es bietet plattformübergreifende Kompatibilität und einfache Formatoptionen.
+
+**Kann ich vorhandene Excel-Dateien mit Aspose.Cells in ODS konvertieren?**  
+Ja, Sie können eine vorhandene XLSX-Datei laden und als ODS speichern.
+
+**Fallen für die Verwendung von Aspose.Cells für .NET Kosten an?**  
+Es ist zwar eine kostenlose Testversion verfügbar, für den vollen Funktionsumfang ist jedoch der Kauf einer Lizenz oder die Beantragung einer temporären Lizenz erforderlich.
+
+**Wie gehe ich mit großen Datensätzen in Aspose.Cells um, um Leistungsprobleme zu vermeiden?**  
+Nutzen Sie effiziente Datenverarbeitungsmethoden und sorgen Sie für eine ordnungsgemäße Ressourcenentsorgung.
+
+**Kann ich den Inhalt einer ODS-Datei mit Aspose.Cells anpassen?**  
+Absolut! Sie können Tabellen, Zellen, Stile und mehr vor dem Speichern bearbeiten.
 
 ## Ressourcen
 - [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/)

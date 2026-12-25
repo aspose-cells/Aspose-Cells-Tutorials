@@ -137,20 +137,20 @@ Versuchen Sie noch heute, diese Extraktionsfunktion zu implementieren und bringe
 
 ## FAQ-Bereich (H2)
 
-1. **Kann ich mit Aspose.Cells andere Dateien als .mol extrahieren?**
-   - Ja, Sie können verschiedene Dateitypen extrahieren, die als OLE-Objekte in Excel-Arbeitsmappen eingebettet sind.
+**Kann ich mit Aspose.Cells andere Dateien als .mol extrahieren?**  
+Ja, Sie können verschiedene Dateitypen extrahieren, die als OLE-Objekte in Excel-Arbeitsmappen eingebettet sind.
 
-2. **Was passiert, wenn meine Arbeitsmappe mehrere Blätter mit eingebetteten Objekten enthält?**
-   - Der Code durchläuft jedes Blatt und verarbeitet alle eingebetteten OLE-Objekte.
+**Was passiert, wenn meine Arbeitsmappe mehrere Blätter mit eingebetteten Objekten enthält?**  
+Der Code durchläuft jedes Blatt und verarbeitet alle eingebetteten OLE-Objekte.
 
-3. **Wie gehe ich effizient mit großen Dateien um?**
-   - Verarbeiten Sie Daten in Blöcken oder optimieren Sie Ihre Umgebung für eine bessere Speicherverwaltung.
+**Wie gehe ich effizient mit großen Dateien um?**  
+Verarbeiten Sie Daten in Blöcken oder optimieren Sie Ihre Umgebung für eine bessere Speicherverwaltung.
 
-4. **Ist die Nutzung von Aspose.Cells kostenlos?**
-   - Eine kostenlose Testversion ist verfügbar, für die weitere Nutzung nach Ablauf des Testzeitraums ist jedoch möglicherweise der Erwerb einer Lizenz erforderlich.
+**Ist die Nutzung von Aspose.Cells kostenlos?**  
+Eine kostenlose Testversion ist verfügbar, für die weitere Nutzung nach Ablauf des Testzeitraums ist jedoch möglicherweise der Erwerb einer Lizenz erforderlich.
 
-5. **Kann diese Methode in andere Programmiersprachen integriert werden?**
-   - Ja, ähnliche Funktionen können mit Aspose.Cells in .NET- oder C++-Umgebungen erreicht werden.
+**Kann diese Methode in andere Programmiersprachen integriert werden?**  
+Ja, ähnliche Funktionen können mit Aspose.Cells in .NET- oder C++-Umgebungen erreicht werden.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose.Cells Java-Dokumentation](https://reference.aspose.com/cells/java/)

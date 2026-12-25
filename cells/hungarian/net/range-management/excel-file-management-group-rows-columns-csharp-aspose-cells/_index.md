@@ -166,16 +166,20 @@ Az Aspose.Cells sor- és oszlopcsoportosításának elsajátításával jelentő
 
 ## GYIK szekció
 
-1. **Hogyan kezeljem a kivételeket a FileStream használatakor?**
-   - Használj try-catch blokkokat a fájlműveletek körül a kivételek szabályos kezeléséhez.
-2. **Csoportosíthatom a sorokat és oszlopokat egyetlen művelettel?**
-   - Igen, de az olvashatóság érdekében gyakran egyértelműbb ezeket a műveleteket külön végrehajtani.
-3. **Mi van, ha a fájlom túl nagy ahhoz, hogy gyorsan megnyíljon?**
-   - Fontold meg az Aspose.Cells streamelési betöltési lehetőségeinek használatát a nagy fájlok hatékonyabb kezelése érdekében.
-4. **Hogyan tudom visszaállítani a rejtett sorokat/oszlopokat?** 
-   - Használat `wvagyksheet.Cells.UngroupRows` or `worksheet.Cells.UngroupColumns`.
-5. **Milyen engedélyezési követelmények vonatkoznak a kereskedelmi célú felhasználásra?**
-   - kereskedelmi alkalmazásokhoz megvásárolt licenc szükséges; lásd: [Aspose vásárlás](https://purchase.aspose.com/buy).
+**Hogyan kezeljem a kivételeket a FileStream használatakor?**  
+Használj try-catch blokkokat a fájlműveletek körül a kivételek szabályos kezeléséhez.
+
+**Csoportosíthatom a sorokat és oszlopokat egyetlen művelettel?**  
+Igen, de az olvashatóság érdekében gyakran egyértelműbb ezeket a műveleteket külön végrehajtani.
+
+**Mi van, ha a fájlom túl nagy ahhoz, hogy gyorsan megnyíljon?**  
+Fontold meg az Aspose.Cells streamelési betöltési lehetőségeinek használatát a nagy fájlok hatékonyabb kezelése érdekében.
+
+**Hogyan tudom visszaállítani a rejtett sorokat/oszlopokat?**  
+Használat `wvagyksheet.Cells.UngroupRows` or `worksheet.Cells.UngroupColumns`.
+
+**Milyen engedélyezési követelmények vonatkoznak a kereskedelmi célú felhasználásra?**  
+kereskedelmi alkalmazásokhoz megvásárolt licenc szükséges; lásd: [Aspose vásárlás](https://purchase.aspose.com/buy).
 
 ## Erőforrás
 

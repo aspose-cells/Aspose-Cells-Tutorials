@@ -122,16 +122,21 @@ In this tutorial, you’ve learned how to add registered references to a VBA pro
 **Call-to-action**: Implement these steps in your project today!
 
 ## FAQ Section
-1. **What is the primary benefit of using Aspose.Cells for .NET?**
-   - It simplifies complex tasks like adding references to VBA projects and enhances automation capabilities.
-2. **Can I use Aspose.Cells for free?**
-   - Yes, you can start with a free trial. For extended features, consider acquiring a temporary or permanent license.
-3. **What are the common issues when adding registered references?**
-   - Incorrect paths to DLLs or TLBs and mismatched GUIDs are frequent challenges.
-4. **How does Aspose.Cells for .NET improve Excel automation?**
-   - It provides robust tools for integrating external libraries, automating tasks, and handling complex data efficiently.
-5. **Where can I find more resources on Aspose.Cells?**
-   - Visit the [Aspose documentation](https://reference.aspose.com/cells/net/) or explore additional downloads and support forums.
+
+**What is the primary benefit of using Aspose.Cells for .NET?**  
+It simplifies complex tasks like adding references to VBA projects and enhances automation capabilities.
+
+**Can I use Aspose.Cells for free?**  
+Yes, you can start with a free trial. For extended features, consider acquiring a temporary or permanent license.
+
+**What are the common issues when adding registered references?**  
+Incorrect paths to DLLs or TLBs and mismatched GUIDs are frequent challenges.
+
+**How does Aspose.Cells for .NET improve Excel automation?**  
+It provides robust tools for integrating external libraries, automating tasks, and handling complex data efficiently.
+
+**Where can I find more resources on Aspose.Cells?**  
+Visit the [Aspose documentation](https://reference.aspose.com/cells/net/) or explore additional downloads and support forums.
 
 ## Resources
 - Documentation: [Aspose.Cells for .NET Docs](https://reference.aspose.com/cells/net/)

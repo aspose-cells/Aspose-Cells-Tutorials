@@ -165,16 +165,20 @@ Thử nghiệm với các khác nhau `ImageOrPrintOptions` cài đặt hoặc t�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi có thể sử dụng Aspose.Cells cho .NET trong các dự án thương mại không?**
-   Có, nhưng bạn sẽ cần phải mua giấy phép. Bạn có thể bắt đầu bằng giấy phép tạm thời để đánh giá.
-2. **Aspose.Cells hỗ trợ những định dạng hình ảnh nào?**
-   JPEG, PNG, BMP và nhiều hơn nữa. Kiểm tra `ImageType` bất động sản để biết thêm chi tiết.
-3. **Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả?**
-   Hãy cân nhắc xử lý dữ liệu theo từng phần hoặc sử dụng các hoạt động không đồng bộ để quản lý việc sử dụng bộ nhớ một cách hiệu quả.
-4. **Phương pháp này có thể chuyển đổi nhiều trang tính cùng lúc không?**
-   Có, bạn có thể lặp qua tất cả các trang tính trong một bảng tính và áp dụng cùng một quy trình kết xuất.
-5. **Một số mẹo khắc phục sự cố phổ biến cho các sự cố Aspose.Cells .NET là gì?**
-   Đảm bảo phiên bản thư viện của bạn được cập nhật và xác minh đường dẫn tệp được chỉ định chính xác.
+**Tôi có thể sử dụng Aspose.Cells cho .NET trong các dự án thương mại không?**  
+Có, nhưng bạn sẽ cần phải mua giấy phép. Bạn có thể bắt đầu bằng giấy phép tạm thời để đánh giá.
+
+**Aspose.Cells hỗ trợ những định dạng hình ảnh nào?**  
+JPEG, PNG, BMP và nhiều hơn nữa. Kiểm tra `ImageType` bất động sản để biết thêm chi tiết.
+
+**Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả?**  
+Hãy cân nhắc xử lý dữ liệu theo từng phần hoặc sử dụng các hoạt động không đồng bộ để quản lý việc sử dụng bộ nhớ một cách hiệu quả.
+
+**Phương pháp này có thể chuyển đổi nhiều trang tính cùng lúc không?**  
+Có, bạn có thể lặp qua tất cả các trang tính trong một bảng tính và áp dụng cùng một quy trình kết xuất.
+
+**Một số mẹo khắc phục sự cố phổ biến cho các sự cố Aspose.Cells .NET là gì?**  
+Đảm bảo phiên bản thư viện của bạn được cập nhật và xác minh đường dẫn tệp được chỉ định chính xác.
 
 ## Tài nguyên
 - [Tài liệu Aspose](https://reference.aspose.com/cells/net/)

@@ -153,16 +153,21 @@ Dans ce tutoriel, nous avons exploré l'initialisation d'un fournisseur de flux 
 Prêt à implémenter cette solution ? Essayez dès aujourd'hui de configurer le fournisseur de flux dans votre projet !
 
 ## Section FAQ
-1. **Qu'est-ce qu'un fournisseur de streaming et pourquoi en ai-je besoin ?**
-   - Un fournisseur de flux gère les chemins de sortie des fichiers de manière dynamique, ce qui est essentiel pour les applications gérant de nombreux fichiers.
-2. **Comment puis-je résoudre les problèmes liés aux chemins de fichiers qui ne sont pas créés ?**
-   - Vérifiez les autorisations du répertoire et assurez-vous que le chemin fourni à `FileOutputStream` est valide.
-3. **Est-il nécessaire de fermer les flux manuellement en Java ?**
-   - Oui, la fermeture des flux permet d’éviter les fuites de ressources et de garantir l’intégrité des données.
-4. **Cette implémentation peut-elle être utilisée pour d’autres formats de fichiers en plus d’Excel ?**
-   - Aspose.Cells gère spécifiquement les fichiers Excel, mais des concepts similaires s'appliquent à d'autres bibliothèques.
-5. **Comment l’utilisation d’un fournisseur de flux personnalisé améliore-t-elle les performances ?**
-   - Il optimise la manière et l'emplacement d'enregistrement des fichiers, réduisant ainsi les opérations d'E/S sur disque et améliorant l'efficacité.
+
+**Qu'est-ce qu'un fournisseur de streaming et pourquoi en ai-je besoin ?**  
+Un fournisseur de flux gère les chemins de sortie des fichiers de manière dynamique, ce qui est essentiel pour les applications gérant de nombreux fichiers.
+
+**Comment puis-je résoudre les problèmes liés aux chemins de fichiers qui ne sont pas créés ?**  
+Vérifiez les autorisations du répertoire et assurez-vous que le chemin fourni à `FileOutputStream` est valide.
+
+**Est-il nécessaire de fermer les flux manuellement en Java ?**  
+Oui, la fermeture des flux permet d’éviter les fuites de ressources et de garantir l’intégrité des données.
+
+**Cette implémentation peut-elle être utilisée pour d’autres formats de fichiers en plus d’Excel ?**  
+Aspose.Cells gère spécifiquement les fichiers Excel, mais des concepts similaires s'appliquent à d'autres bibliothèques.
+
+**Comment l’utilisation d’un fournisseur de flux personnalisé améliore-t-elle les performances ?**  
+Il optimise la manière et l'emplacement d'enregistrement des fichiers, réduisant ainsi les opérations d'E/S sur disque et améliorant l'efficacité.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/cells/java/)

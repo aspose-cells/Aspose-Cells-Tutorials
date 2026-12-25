@@ -123,16 +123,20 @@ Excel dosyasındaki belirli satırları ve sütunları gizlemek için Java ile A
 
 ## SSS Bölümü
 
-1. **Birden fazla satırı veya sütunu aynı anda gizleyebilir miyim?**
-   - Evet, endeksler arasında döngüye girebilir ve şunu çağırabilirsiniz: `hideRow()` veya `hideColumn()` Her biri için.
-2. **Gizli satır/sütunlardaki verilere ne olur?**
-   - Veriler bozulmadan kalır ancak gizliliği kaldırılana kadar görünmez hale gelir.
-3. **Bir satırı veya sütunu nasıl gizlerim?**
-   - Kullanın `unHideRow(index)` Ve `unHideColumn(index)` sırasıyla yöntemler.
-4. **Aspose.Cells'i büyük dosyalarla kullanırken herhangi bir sınırlama var mı?**
-   - Verimli olmakla birlikte, performans sistem kaynaklarına ve dosya boyutuna bağlı olarak değişebilir.
-5. **Bu yöntemi bir web uygulamasında uygulayabilir miyim?**
-   - Kesinlikle! Aspose.Cells, Java tabanlı sunucu tarafı uygulamalarına sorunsuz bir şekilde entegre edilebilir.
+**Birden fazla satırı veya sütunu aynı anda gizleyebilir miyim?**  
+Evet, endeksler arasında döngüye girebilir ve şunu çağırabilirsiniz: `hideRow()` veya `hideColumn()` Her biri için.
+
+**Gizli satır/sütunlardaki verilere ne olur?**  
+Veriler bozulmadan kalır ancak gizliliği kaldırılana kadar görünmez hale gelir.
+
+**Bir satırı veya sütunu nasıl gizlerim?**  
+Kullanın `unHideRow(index)` Ve `unHideColumn(index)` sırasıyla yöntemler.
+
+**Aspose.Cells'i büyük dosyalarla kullanırken herhangi bir sınırlama var mı?**  
+Verimli olmakla birlikte, performans sistem kaynaklarına ve dosya boyutuna bağlı olarak değişebilir.
+
+**Bu yöntemi bir web uygulamasında uygulayabilir miyim?**  
+Kesinlikle! Aspose.Cells, Java tabanlı sunucu tarafı uygulamalarına sorunsuz bir şekilde entegre edilebilir.
 
 ## Kaynaklar
 - [Java için Aspose.Cells Belgeleri](https://reference.aspose.com/cells/java/)

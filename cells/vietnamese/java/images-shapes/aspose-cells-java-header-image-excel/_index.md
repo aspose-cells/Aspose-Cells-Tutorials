@@ -138,16 +138,21 @@ Bằng cách làm theo hướng dẫn này, bạn đã biết cách cải thiệ
 **Các bước tiếp theo:** Thử nghiệm với nhiều thiết lập trang khác nhau hoặc tích hợp chức năng này vào các dự án lớn hơn để có hiểu biết toàn diện.
 
 ## Phần Câu hỏi thường gặp
-1. **Mục đích của việc sử dụng "&G" trong tiêu đề là gì?**
-   - Nó được sử dụng để chèn hình ảnh vào tiêu đề Excel, tăng tính thẩm mỹ cho tài liệu.
-2. **Làm thế nào để đảm bảo sổ làm việc của tôi được lưu đúng cách?**
-   - Xác minh đường dẫn thư mục đầu ra và quyền; lưu các tệp có phần mở rộng được Aspose.Cells hỗ trợ (ví dụ: `.xls`, `.xlsx`).
-3. **Tôi có thể sử dụng mã này cho các tập dữ liệu lớn trong Excel không?**
-   - Có, nhưng hãy cân nhắc việc tối ưu hóa hình ảnh và quản lý việc sử dụng bộ nhớ để duy trì hiệu suất.
-4. **Nếu hình ảnh của tôi không hiển thị sau khi lưu thì sao?**
-   - Đảm bảo đường dẫn hình ảnh là chính xác và định dạng của hình ảnh được Excel hỗ trợ.
-5. **Aspose.Cells Java có tương thích với mọi hệ điều hành không?**
-   - Aspose.Cells for Java chạy trên mọi nền tảng hỗ trợ Java, bao gồm Windows, macOS và Linux.
+
+**Mục đích của việc sử dụng "&G" trong tiêu đề là gì?**  
+Nó được sử dụng để chèn hình ảnh vào tiêu đề Excel, tăng tính thẩm mỹ cho tài liệu.
+
+**Làm thế nào để đảm bảo sổ làm việc của tôi được lưu đúng cách?**  
+Xác minh đường dẫn thư mục đầu ra và quyền; lưu các tệp có phần mở rộng được Aspose.Cells hỗ trợ (ví dụ: `.xls`, `.xlsx`).
+
+**Tôi có thể sử dụng mã này cho các tập dữ liệu lớn trong Excel không?**  
+Có, nhưng hãy cân nhắc việc tối ưu hóa hình ảnh và quản lý việc sử dụng bộ nhớ để duy trì hiệu suất.
+
+**Nếu hình ảnh của tôi không hiển thị sau khi lưu thì sao?**  
+Đảm bảo đường dẫn hình ảnh là chính xác và định dạng của hình ảnh được Excel hỗ trợ.
+
+**Aspose.Cells Java có tương thích với mọi hệ điều hành không?**  
+Aspose.Cells for Java chạy trên mọi nền tảng hỗ trợ Java, bao gồm Windows, macOS và Linux.
 
 ## Tài nguyên
 - [Tài liệu Aspose](https://reference.aspose.com/cells/java/)

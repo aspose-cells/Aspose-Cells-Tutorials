@@ -92,16 +92,21 @@ Vous avez appris à utiliser Aspose.Cells pour .NET pour rechercher des cellules
 **Prochaines étapes**: Découvrez d'autres fonctionnalités d'Aspose.Cells, comme la création ou la modification de fichiers Excel par programmation. Consultez la documentation pour plus d'informations.
 
 ## Section FAQ
-1. **Puis-je utiliser Aspose.Cells pour de grands ensembles de données ?**
-   - Oui, il est optimisé pour les performances. Pensez à gérer la mémoire avec des fichiers très volumineux.
-2. **L’utilisation d’Aspose.Cells a-t-elle un coût ?**
-   - Une licence d'essai gratuite est disponible. Achetez-en une pour une utilisation continue.
-3. **Comment résoudre les problèmes courants ?**
-   - Se référer à la [Forum Aspose](https://forum.aspose.com/c/cells/9) pour le support communautaire et les conseils de dépannage.
-4. **Aspose.Cells peut-il être utilisé avec d’autres langages de programmation ?**
-   - Il prend en charge plusieurs plates-formes, notamment Java, C++, Python, etc., mais ce guide se concentre spécifiquement sur .NET.
-5. **Que faire si je ne trouve pas une cellule de formule spécifique ?**
-   - Assurez-vous que la chaîne de recherche correspond exactement et vérifiez que la feuille de calcul contient la formule que vous recherchez.
+
+**Puis-je utiliser Aspose.Cells pour de grands ensembles de données ?**  
+Oui, il est optimisé pour les performances. Pensez à gérer la mémoire avec des fichiers très volumineux.
+
+**L’utilisation d’Aspose.Cells a-t-elle un coût ?**  
+Une licence d'essai gratuite est disponible. Achetez-en une pour une utilisation continue.
+
+**Comment résoudre les problèmes courants ?**  
+Se référer à la [Forum Aspose](https://forum.aspose.com/c/cells/9) pour le support communautaire et les conseils de dépannage.
+
+**Aspose.Cells peut-il être utilisé avec d’autres langages de programmation ?**  
+Il prend en charge plusieurs plates-formes, notamment Java, C++, Python, etc., mais ce guide se concentre spécifiquement sur .NET.
+
+**Que faire si je ne trouve pas une cellule de formule spécifique ?**  
+Assurez-vous que la chaîne de recherche correspond exactement et vérifiez que la feuille de calcul contient la formule que vous recherchez.
 
 ## Ressources
 Pour une exploration plus approfondie :

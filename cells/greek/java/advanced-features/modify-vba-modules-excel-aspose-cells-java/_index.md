@@ -185,20 +185,20 @@ workbook.save(outDir + "/MVBAorMacroCode_out.xlsm");
 
 ## FAQ Section (H2)
 
-1. **How do I handle Excel files without VBA modules?**  
-   Αν το βιβλίο εργασίας σας δεν περιέχει έργα VBA, η κλήση `getVbaProject()` θα επιστρέψει `null`.
+**How do I handle Excel files without VBA modules?**  
+Αν το βιβλίο εργασίας σας δεν περιέχει έργα VBA, η κλήση `getVbaProject()` θα επιστρέψει `null`.
 
-2. **Can I modify multiple workbooks simultaneously using this approach?**  
-   Ναι, επαναλάβετε τη λογική για μια συλλογή διαδρομών αρχείων και εφαρμόστε την σε κάθε βιβλίο εργασίας.
+**Can I modify multiple workbooks simultaneously using this approach?**  
+Ναι, επαναλάβετε τη λογική για μια συλλογή διαδρομών αρχείων και εφαρμόστε την σε κάθε βιβλίο εργασίας.
 
-3. **What versions of Java are compatible with Aspose.Cells for Java?**  
-   Συνιστάται JDK 8 ή νεότερο για βέλτιστη απόδοση και συμβατότητα.
+**What versions of Java are compatible with Aspose.Cells for Java?**  
+Συνιστάται JDK 8 ή νεότερο για βέλτιστη απόδοση και συμβατότητα.
 
-4. **Is it possible to create VBA modules if none exist in my workbook?**  
-   Απόλυτα. Χρησιμοποιήστε `workbook.getVbaProject().addModule("ModuleName")` για να δημιουργήσετε νέα μονάδα.
+**Is it possible to create VBA modules if none exist in my workbook?**  
+Απόλυτα. Χρησιμοποιήστε `workbook.getVbaProject().addModule("ModuleName")` για να δημιουργήσετε νέα μονάδα.
 
-5. **How do I handle file permissions when accessing Excel files programmatically?**  
-   Βεβαιωθείτε ότι η εφαρμογή σας έχει δικαιώματα ανάγνωσης/εγγραφής στους στόχους φακέλους και ότι τα αρχεία δεν είναι κλειδωμένα από άλλη διεργασία.
+**How do I handle file permissions when accessing Excel files programmatically?**  
+Βεβαιωθείτε ότι η εφαρμογή σας έχει δικαιώματα ανάγνωσης/εγγραφής στους στόχους φακέλους και ότι τα αρχεία δεν είναι κλειδωμένα από άλλη διεργασία.
 
 ## Resources
 - [Aspose.Cells Java Documentation](https://reference.aspose.com/cells/java/)

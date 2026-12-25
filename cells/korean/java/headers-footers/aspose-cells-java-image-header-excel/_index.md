@@ -138,16 +138,21 @@ Aspose.Cells for Java를 사용하여 Excel에 이미지 헤더를 추가하는 
 추가 자료 및 지원을 받으려면 다음을 방문하세요. [Aspose의 문서](https://reference.aspose.com/cells/java/).
 
 ## FAQ 섹션
-1. **다른 이미지 형식을 사용할 수 있나요?**
-   - 네, JPEG, PNG, BMP와 같은 형식이 지원됩니다.
-2. **모든 페이지에 헤더를 적용하는 방법은?**
-   - 제거하다 `setHFDiffFirst(true)` 그리고 글로벌하게 구성하세요.
-3. **온라인 이미지는 어떤가요?**
-   - 위에 표시된 대로 사용하기 전에 이미지를 다운로드하세요.
-4. **대용량 파일을 효율적으로 처리하시나요?**
-   - 네, 적절한 메모리 관리 관행을 적용하면 가능합니다.
-5. **Aspose.Cells 기능의 다른 예는?**
-   - 확인하다 [Aspose의 공식 예제](https://reference.aspose.com/cells/java/).
+
+**다른 이미지 형식을 사용할 수 있나요?**  
+네, JPEG, PNG, BMP와 같은 형식이 지원됩니다.
+
+**모든 페이지에 헤더를 적용하는 방법은?**  
+제거하다 `setHFDiffFirst(true)` 그리고 글로벌하게 구성하세요.
+
+**온라인 이미지는 어떤가요?**  
+위에 표시된 대로 사용하기 전에 이미지를 다운로드하세요.
+
+**대용량 파일을 효율적으로 처리하시나요?**  
+네, 적절한 메모리 관리 관행을 적용하면 가능합니다.
+
+**Aspose.Cells 기능의 다른 예는?**  
+확인하다 [Aspose의 공식 예제](https://reference.aspose.com/cells/java/).
 
 ## 자원
 - 선적 서류 비치: [Java용 Aspose.Cells 문서](https://reference.aspose.com/cells/java/)

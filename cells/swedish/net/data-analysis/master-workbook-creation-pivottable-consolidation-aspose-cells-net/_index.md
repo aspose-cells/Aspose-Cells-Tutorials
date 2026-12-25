@@ -169,20 +169,20 @@ Redo att ta din Excel-automatisering till nästa nivå? Testa att implementera d
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Cells för .NET?**
-   - Ett kraftfullt bibliotek för att hantera och automatisera Excel-filer i .NET-applikationer.
+**Vad är Aspose.Cells för .NET?**  
+Ett kraftfullt bibliotek för att hantera och automatisera Excel-filer i .NET-applikationer.
 
-2. **Hur använder jag olika konsolideringsfunktioner i en pivottabell?**
-   - Åtkomst till `DataFields` samling av din pivottabell och ställ in önskad funktion, till exempel `ConsolidationFunction.Average`.
+**Hur använder jag olika konsolideringsfunktioner i en pivottabell?**  
+Åtkomst till `DataFields` samling av din pivottabell och ställ in önskad funktion, till exempel `ConsolidationFunction.Average`.
 
-3. **Kan jag använda Aspose.Cells för .NET med andra programmeringsspråk?**
-   - Ja, även om den här handledningen fokuserar på C#, är Aspose.Cells även tillgängligt för Java, Python med mera.
+**Kan jag använda Aspose.Cells för .NET med andra programmeringsspråk?**  
+Ja, även om den här handledningen fokuserar på C#, är Aspose.Cells även tillgängligt för Java, Python med mera.
 
-4. **Vilka är några vanliga problem när man skapar arbetsböcker?**
-   - Se till att filsökvägarna är korrekta och hantera undantag relaterade till filåtkomstbehörigheter.
+**Vilka är några vanliga problem när man skapar arbetsböcker?**  
+Se till att filsökvägarna är korrekta och hantera undantag relaterade till filåtkomstbehörigheter.
 
-5. **Hur optimerar jag prestandan för Aspose.Cells i mina applikationer?**
-   - Hantera minne effektivt genom att kassera objekt på rätt sätt och bearbeta data i hanterbara omgångar.
+**Hur optimerar jag prestandan för Aspose.Cells i mina applikationer?**  
+Hantera minne effektivt genom att kassera objekt på rätt sätt och bearbeta data i hanterbara omgångar.
 
 ## Resurser
 - **Dokumentation:** [Aspose.Cells .NET-dokumentation](https://reference.aspose.com/cells/net/)

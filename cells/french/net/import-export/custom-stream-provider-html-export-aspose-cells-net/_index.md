@@ -171,16 +171,20 @@ Nous vous encourageons à essayer d'implémenter cette solution dans vos projets
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'un fournisseur de flux personnalisé ?**
-   - Un composant gérant les flux de fichiers pendant les processus d'exportation de données, permettant la personnalisation des chemins et la gestion du cycle de vie.
-2. **Comment configurer Aspose.Cells pour .NET ?**
-   - Installez via NuGet Package Manager ou .NET CLI, puis configurez votre projet avec la licence nécessaire.
-3. **Puis-je utiliser Aspose.Cells pour exporter des formats autres que HTML ?**
-   - Oui, il prend en charge plusieurs formats tels que PDF et CSV.
-4. **Quels sont les problèmes courants lors de l’utilisation de fournisseurs de flux personnalisés ?**
-   - Des erreurs telles que `DirectoryNotFoundException` ou des exceptions d'accès aux fichiers peuvent se produire si les chemins ne sont pas correctement configurés.
-5. **Où puis-je trouver d'autres ressources sur Aspose.Cells .NET ?**
-   - Vérifiez le [documentation officielle](https://reference.aspose.com/cells/net/) et des forums de soutien pour des guides complets et une assistance communautaire.
+**Qu'est-ce qu'un fournisseur de flux personnalisé ?**  
+Un composant gérant les flux de fichiers pendant les processus d'exportation de données, permettant la personnalisation des chemins et la gestion du cycle de vie.
+
+**Comment configurer Aspose.Cells pour .NET ?**  
+Installez via NuGet Package Manager ou .NET CLI, puis configurez votre projet avec la licence nécessaire.
+
+**Puis-je utiliser Aspose.Cells pour exporter des formats autres que HTML ?**  
+Oui, il prend en charge plusieurs formats tels que PDF et CSV.
+
+**Quels sont les problèmes courants lors de l’utilisation de fournisseurs de flux personnalisés ?**  
+Des erreurs telles que `DirectoryNotFoundException` ou des exceptions d'accès aux fichiers peuvent se produire si les chemins ne sont pas correctement configurés.
+
+**Où puis-je trouver d'autres ressources sur Aspose.Cells .NET ?**  
+Vérifiez le [documentation officielle](https://reference.aspose.com/cells/net/) et des forums de soutien pour des guides complets et une assistance communautaire.
 
 ## Ressources
 

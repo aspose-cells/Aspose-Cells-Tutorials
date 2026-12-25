@@ -125,12 +125,14 @@ Az útmutató követésével megtanultad, hogyan kell megvalósítani egy `Teach
 
 ## GYIK szekció
 
-1. **Hogyan biztosíthatom a JDK verziók és az Aspose.Cells közötti kompatibilitást?**
-   - Mindig ellenőrizd a könyvtár dokumentációját a kompatibilis JDK verziókért.
-2. **Kezelhetek több diákosztályt (pl. különböző évfolyamokat) ezzel a struktúrával?**
-   - Igen, a kiterjesztésével `Teacher` osztály további attribútumok vagy metódusok hozzáadásához.
-3. **Milyen gyakori buktatók vannak az Aspose.Cells integrálásakor?**
-   - Győződjön meg arról, hogy minden függőség megfelelően hozzáadva van, és a licencek megfelelően vannak konfigurálva.
+**Hogyan biztosíthatom a JDK verziók és az Aspose.Cells közötti kompatibilitást?**  
+Mindig ellenőrizd a könyvtár dokumentációját a kompatibilis JDK verziókért.
+
+**Kezelhetek több diákosztályt (pl. különböző évfolyamokat) ezzel a struktúrával?**  
+Igen, a kiterjesztésével `Teacher` osztály további attribútumok vagy metódusok hozzáadásához.
+
+**Milyen gyakori buktatók vannak az Aspose.Cells integrálásakor?**  
+Győződjön meg arról, hogy minden függőség megfelelően hozzáadva van, és a licencek megfelelően vannak konfigurálva.
 
 ## Erőforrás
 - [Aspose.Cells Java-dokumentációhoz](https://reference.aspose.com/cells/java/)

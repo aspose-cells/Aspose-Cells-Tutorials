@@ -125,16 +125,21 @@ För att fortsätta din resa med Aspose.Cells, utforska [officiell dokumentation
 Redo att tillämpa dessa färdigheter i ditt nästa projekt? Testa att implementera dem och upplev skillnaden!
 
 ## FAQ-sektion
-1. **Vad används Aspose.Cells för Java till?**
-   - Det är ett robust bibliotek för att hantera Excel-filer, perfekt för att hantera stora datamängder effektivt.
-2. **Hur optimerar jag minnesanvändningen när jag läser stora Excel-filer?**
-   - Använda `MemorySetting.MEMORY_PREFERENCE` i dina laddningsalternativ för att hantera minnet effektivt.
-3. **Kan Aspose.Cells hantera olika Excel-format?**
-   - Ja, den stöder olika Excel-filformat, inklusive XLSX och CSV.
-4. **Kostar det något att använda Aspose.Cells för Java?**
-   - En gratis provperiod är tillgänglig; det krävs att man köper en licens för att få alla funktioner efter provperioden.
-5. **Var kan jag hitta fler resurser om Aspose.Cells?**
-   - Kolla in [officiell dokumentation](https://reference.aspose.com/cells/java/) och andra resurser som listas nedan.
+
+**Vad används Aspose.Cells för Java till?**  
+Det är ett robust bibliotek för att hantera Excel-filer, perfekt för att hantera stora datamängder effektivt.
+
+**Hur optimerar jag minnesanvändningen när jag läser stora Excel-filer?**  
+Använda `MemorySetting.MEMORY_PREFERENCE` i dina laddningsalternativ för att hantera minnet effektivt.
+
+**Kan Aspose.Cells hantera olika Excel-format?**  
+Ja, den stöder olika Excel-filformat, inklusive XLSX och CSV.
+
+**Kostar det något att använda Aspose.Cells för Java?**  
+En gratis provperiod är tillgänglig; det krävs att man köper en licens för att få alla funktioner efter provperioden.
+
+**Var kan jag hitta fler resurser om Aspose.Cells?**  
+Kolla in [officiell dokumentation](https://reference.aspose.com/cells/java/) och andra resurser som listas nedan.
 
 ## Resurser
 - Dokumentation: [Aspose.Cells för Java](https://reference.aspose.com/cells/java/)

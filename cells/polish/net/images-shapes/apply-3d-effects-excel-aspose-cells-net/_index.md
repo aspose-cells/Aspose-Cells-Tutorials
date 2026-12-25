@@ -159,20 +159,20 @@ Gotowy, aby spróbować? Pobierz najnowszą wersję Aspose.Cells i zacznij uleps
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Cells dla .NET?**
-   - Biblioteka umożliwiająca programistom zarządzanie i manipulowanie plikami Excela programowo w aplikacjach .NET.
+**Czym jest Aspose.Cells dla .NET?**  
+Biblioteka umożliwiająca programistom zarządzanie i manipulowanie plikami Excela programowo w aplikacjach .NET.
 
-2. **Czy mogę zastosować efekty 3D do wszystkich kształtów w pliku Excel?**
-   - Tak, możesz uzyskać dostęp do dowolnego kształtu w skoroszycie i modyfikować go, korzystając z tej samej metody, którą opisano powyżej.
+**Czy mogę zastosować efekty 3D do wszystkich kształtów w pliku Excel?**  
+Tak, możesz uzyskać dostęp do dowolnego kształtu w skoroszycie i modyfikować go, korzystając z tej samej metody, którą opisano powyżej.
 
-3. **Czy stosowanie efektów 3D ma wpływ na wydajność?**
-   - Choć dodawanie efektów może nieznacznie wydłużyć czas przetwarzania, Aspose.Cells jest zoptymalizowany pod kątem wydajnej obsługi dużych plików.
+**Czy stosowanie efektów 3D ma wpływ na wydajność?**  
+Choć dodawanie efektów może nieznacznie wydłużyć czas przetwarzania, Aspose.Cells jest zoptymalizowany pod kątem wydajnej obsługi dużych plików.
 
-4. **Jak uzyskać licencję Aspose.Cells?**
-   - Odwiedź ich stronę internetową, aby zakupić lub nabyć tymczasową licencję do celów testowych.
+**Jak uzyskać licencję Aspose.Cells?**  
+Odwiedź ich stronę internetową, aby zakupić lub nabyć tymczasową licencję do celów testowych.
 
-5. **Czy Aspose.Cells można zintegrować z innym oprogramowaniem?**
-   - Tak, można go zintegrować z różnymi środowiskami i systemami obsługującymi rozwój .NET.
+**Czy Aspose.Cells można zintegrować z innym oprogramowaniem?**  
+Tak, można go zintegrować z różnymi środowiskami i systemami obsługującymi rozwój .NET.
 
 ## Zasoby
 

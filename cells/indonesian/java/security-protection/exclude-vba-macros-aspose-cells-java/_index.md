@@ -183,11 +183,12 @@ Dalam panduan ini, Anda telah mempelajari cara mengecualikan makro VBA dari buku
 Siap menerapkan solusi ini? Mulailah dengan uji coba gratis hari ini!
 
 ## GYIK szekció
-1. **Bagaimana cara mengatur Aspose.Cells tanpa Maven atau Gradle?**
-   - Unduh JAR dari [Aspose letöltések](https://releases.aspose.com/cells/java/), dan menambahkannya ke jalur pembuatan proyek Anda secara manual.
 
-2. **Bisakah saya mengecualikan komponen lain selain makro VBA?**
-   - Ya, sesuaikan `LoadFilter` pilihan yang sesuai untuk memfilter komponen buku kerja yang berbeda.
+**Bagaimana cara mengatur Aspose.Cells tanpa Maven atau Gradle?**  
+Unduh JAR dari [Aspose letöltések](https://releases.aspose.com/cells/java/), dan menambahkannya ke jalur pembuatan proyek Anda secara manual.
 
-3. **Bagaimana jika buku kerja saya masih menyertakan VBA setelah pemfilteran?**
-   - Pastikan jalur file yang benar dan verifikasi bahwa `LoadOptions` dikonfigurasikan dengan benar.
+**Bisakah saya mengecualikan komponen lain selain makro VBA?**  
+Ya, sesuaikan `LoadFilter` pilihan yang sesuai untuk memfilter komponen buku kerja yang berbeda.
+
+**Bagaimana jika buku kerja saya masih menyertakan VBA setelah pemfilteran?**  
+Pastikan jalur file yang benar dan verifikasi bahwa `LoadOptions` dikonfigurasikan dengan benar.

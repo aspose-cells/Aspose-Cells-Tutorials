@@ -165,9 +165,12 @@ För att optimera prestanda:
 Genom att följa den här guiden har du lärt dig att skapa, konfigurera och anpassa cirkeldiagram i Excel med hjälp av Aspose.Cells för Java. Detta kraftfulla bibliotek ger utvecklare möjlighet att integrera avancerade kalkylbladsfunktioner i sina Java-applikationer sömlöst.
 För ytterligare utforskning kan du överväga att fördjupa dig i andra diagramtyper eller utöka dina databehandlingsmöjligheter med ytterligare funktioner som erbjuds av Aspose.Cells.
 ## FAQ-sektion
-1. **Kan jag använda Aspose.Cells gratis?**
-   - Ja, en gratis provperiod är tillgänglig. För åtkomst till alla funktioner utan begränsningar kan du ansöka om en tillfällig licens.
-2. **Är det möjligt att skapa andra diagramtyper med Aspose.Cells?**
-   - Absolut! Du kan skapa stapeldiagram, linjediagram och mer genom att justera `ChartType`.
-3. **Hur hanterar jag stora datamängder i Excel med Java?**
-   - Använd effektiva tekniker för datainläsning och överväg strömning för mycket stora filer.
+
+**Kan jag använda Aspose.Cells gratis?**  
+Ja, en gratis provperiod är tillgänglig. För åtkomst till alla funktioner utan begränsningar kan du ansöka om en tillfällig licens.
+
+**Är det möjligt att skapa andra diagramtyper med Aspose.Cells?**  
+Absolut! Du kan skapa stapeldiagram, linjediagram och mer genom att justera `ChartType`.
+
+**Hur hanterar jag stora datamängder i Excel med Java?**  
+Använd effektiva tekniker för datainläsning och överväg strömning för mycket stora filer.

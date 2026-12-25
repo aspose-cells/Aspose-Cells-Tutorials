@@ -169,16 +169,21 @@ Wer sein Wissen erweitern möchte, kann zusätzliche Funktionen der Aspose.Cells
 Bereit, Ihre HTML-Dateien in Excel-Arbeitsmappen zu konvertieren? Gehen Sie zu [Asposes Website](https://purchase.aspose.com/buy) und erhalten Sie noch heute eine temporäre Lizenz, um Aspose.Cells auszuprobieren!
 
 ## FAQ-Bereich
-1. **Was ist Aspose.Cells für .NET?**  
-   Eine robuste Bibliothek, mit der Sie Excel-Dateien in .NET-Anwendungen erstellen, ändern und konvertieren können.
-2. **Kann ich dies mit anderen Datenformaten außer HTML verwenden?**  
-   Ja, Aspose.Cells unterstützt eine Vielzahl von Dateiformaten, darunter CSV, PDF, JSON und mehr.
-3. **Fallen für die Verwendung von Aspose.Cells für .NET Kosten an?**  
-   Es ist zwar eine kostenlose Testversion verfügbar, für die langfristige Nutzung ist jedoch der Kauf einer Lizenz erforderlich.
-4. **Wie gehe ich mit großen HTML-Dateien um?**  
-   Optimieren Sie Ihren Code, um den Speicher effizient zu verwalten, und ziehen Sie in Erwägung, die Datei bei Bedarf in Blöcken zu verarbeiten.
-5. **Kann ich anpassen, wie Daten aus einer HTML-Datei geladen werden?**  
-   Ja, durch die Verwendung `HtmlLoadOptions`können Sie den Ladevorgang individuell an Ihre Bedürfnisse anpassen.
+
+**Was ist Aspose.Cells für .NET?**  
+Eine robuste Bibliothek, mit der Sie Excel-Dateien in .NET-Anwendungen erstellen, ändern und konvertieren können.
+
+**Kann ich dies mit anderen Datenformaten außer HTML verwenden?**  
+Ja, Aspose.Cells unterstützt eine Vielzahl von Dateiformaten, darunter CSV, PDF, JSON und mehr.
+
+**Fallen für die Verwendung von Aspose.Cells für .NET Kosten an?**  
+Es ist zwar eine kostenlose Testversion verfügbar, für die langfristige Nutzung ist jedoch der Kauf einer Lizenz erforderlich.
+
+**Wie gehe ich mit großen HTML-Dateien um?**  
+Optimieren Sie Ihren Code, um den Speicher effizient zu verwalten, und ziehen Sie in Erwägung, die Datei bei Bedarf in Blöcken zu verarbeiten.
+
+**Kann ich anpassen, wie Daten aus einer HTML-Datei geladen werden?**  
+Ja, durch die Verwendung `HtmlLoadOptions`können Sie den Ladevorgang individuell an Ihre Bedürfnisse anpassen.
 
 ## Ressourcen
 - [Aspose.Cells .NET-Dokumentation](https://reference.aspose.com/cells/net/)

@@ -130,16 +130,21 @@ Przestrzeganie najlepszych praktyk .NET zapewni płynną pracę i efektywne wyko
 Dzięki temu przewodnikowi nauczyłeś się, jak skutecznie usuwać kontrolki ActiveX z skoroszytów programu Excel za pomocą Aspose.Cells dla .NET. Ta możliwość może znacznie uprościć Twój przepływ pracy podczas pracy ze złożonymi arkuszami kalkulacyjnymi. Aby jeszcze bardziej rozwinąć swoje umiejętności, poznaj więcej funkcji biblioteki Aspose.Cells i zintegruj je ze swoimi projektami.
 
 ## Sekcja FAQ
-1. **Czym jest kontrolka ActiveX?**
-   - Kontrolka ActiveX to składnik oprogramowania służący do dodawania interaktywnych elementów, takich jak przyciski lub pola kombi, do plików programu Excel.
-2. **Czy mogę używać Aspose.Cells z .NET Core?**
-   - Tak, Aspose.Cells dla .NET obsługuje platformę .NET Core i nowsze wersje.
-3. **Czy korzystanie z Aspose.Cells wiąże się z jakimiś kosztami?**
-   - Dostępna jest bezpłatna wersja próbna, jednak do długoterminowego użytkowania wymagany jest zakup licencji lub uzyskanie licencji tymczasowej.
-4. **Jak poradzić sobie z błędami podczas usuwania kontrolek ActiveX?**
-   - Użyj bloków try-catch do płynnego zarządzania wyjątkami i rejestrowania błędów w celu rozwiązywania problemów.
-5. **Czy mogę usunąć wiele kontrolek ActiveX jednocześnie?**
-   - Tak, powtórz `Shapes` zbieranie i stosowanie logiki usuwania w razie potrzeby.
+
+**Czym jest kontrolka ActiveX?**  
+Kontrolka ActiveX to składnik oprogramowania służący do dodawania interaktywnych elementów, takich jak przyciski lub pola kombi, do plików programu Excel.
+
+**Czy mogę używać Aspose.Cells z .NET Core?**  
+Tak, Aspose.Cells dla .NET obsługuje platformę .NET Core i nowsze wersje.
+
+**Czy korzystanie z Aspose.Cells wiąże się z jakimiś kosztami?**  
+Dostępna jest bezpłatna wersja próbna, jednak do długoterminowego użytkowania wymagany jest zakup licencji lub uzyskanie licencji tymczasowej.
+
+**Jak poradzić sobie z błędami podczas usuwania kontrolek ActiveX?**  
+Użyj bloków try-catch do płynnego zarządzania wyjątkami i rejestrowania błędów w celu rozwiązywania problemów.
+
+**Czy mogę usunąć wiele kontrolek ActiveX jednocześnie?**  
+Tak, powtórz `Shapes` zbieranie i stosowanie logiki usuwania w razie potrzeby.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/)

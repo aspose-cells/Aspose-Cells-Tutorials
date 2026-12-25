@@ -110,16 +110,21 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách chuyển đ�
 Để khám phá thêm, hãy xem [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/).
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi phải xử lý các tệp Excel lớn như thế nào?**
-   - Tối ưu hóa bộ nhớ bằng cách xử lý theo từng phần và loại bỏ các đối tượng kịp thời.
-2. **Tôi có thể chuyển đổi sang định dạng khác ngoài TIFF không?**
-   - Có, Aspose.Cells hỗ trợ nhiều loại hình ảnh. Điều chỉnh `ImageType` theo đó.
-3. **Những vấn đề thường gặp khi chuyển đổi hình ảnh là gì?**
-   - Đảm bảo tất cả các bảng tính được tải đúng cách; kiểm tra đường dẫn tệp và quyền.
-4. **Làm thế nào để cải thiện tốc độ chuyển đổi?**
-   - Giảm độ phân giải hình ảnh nếu chất lượng cao không phải là yếu tố quan trọng, giúp giảm thời gian xử lý.
-5. **Tôi có thể nhận hỗ trợ cho Aspose.Cells ở đâu?**
-   - Ghé thăm [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9) để được cộng đồng và chuyên gia hỗ trợ.
+
+**Tôi phải xử lý các tệp Excel lớn như thế nào?**  
+Tối ưu hóa bộ nhớ bằng cách xử lý theo từng phần và loại bỏ các đối tượng kịp thời.
+
+**Tôi có thể chuyển đổi sang định dạng khác ngoài TIFF không?**  
+Có, Aspose.Cells hỗ trợ nhiều loại hình ảnh. Điều chỉnh `ImageType` theo đó.
+
+**Những vấn đề thường gặp khi chuyển đổi hình ảnh là gì?**  
+Đảm bảo tất cả các bảng tính được tải đúng cách; kiểm tra đường dẫn tệp và quyền.
+
+**Làm thế nào để cải thiện tốc độ chuyển đổi?**  
+Giảm độ phân giải hình ảnh nếu chất lượng cao không phải là yếu tố quan trọng, giúp giảm thời gian xử lý.
+
+**Tôi có thể nhận hỗ trợ cho Aspose.Cells ở đâu?**  
+Ghé thăm [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9) để được cộng đồng và chuyên gia hỗ trợ.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/)

@@ -174,20 +174,20 @@ Kini Anda tahu cara memperkaya buku kerja Excel dengan ekstensi web dan panel tu
 
 ## GYIK szekció
 
-1. **Apa itu ekstensi web di Excel?**
-   - Ekstensi web mengintegrasikan situs web atau aplikasi eksternal ke dalam buku kerja Excel, yang memungkinkan pengguna mengakses fungsionalitas tambahan tanpa meninggalkan Excel.
+**Apa itu ekstensi web di Excel?**  
+Ekstensi web mengintegrasikan situs web atau aplikasi eksternal ke dalam buku kerja Excel, yang memungkinkan pengguna mengakses fungsionalitas tambahan tanpa meninggalkan Excel.
 
-2. **Bagaimana cara mendapatkan lisensi untuk Aspose.Cells?**
-   - Minta lisensi sementara melalui [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/) halaman. Untuk membeli lisensi penuh, kunjungi [Beli Aspose](https://purchase.aspose.com/buy).
+**Bagaimana cara mendapatkan lisensi untuk Aspose.Cells?**  
+Minta lisensi sementara melalui [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/) halaman. Untuk membeli lisensi penuh, kunjungi [Beli Aspose](https://purchase.aspose.com/buy).
 
-3. **Bisakah saya menambahkan beberapa panel tugas ke buku kerja?**
-   - Ya, Anda dapat menambahkan beberapa panel tugas dan mengonfigurasinya secara independen untuk ekstensi web yang berbeda.
+**Bisakah saya menambahkan beberapa panel tugas ke buku kerja?**  
+Ya, Anda dapat menambahkan beberapa panel tugas dan mengonfigurasinya secara independen untuk ekstensi web yang berbeda.
 
-4. **Apakah ada batasan menggunakan Aspose.Cells untuk .NET?**
-   - Meskipun Aspose.Cells menawarkan fitur yang luas, namun diperlukan lisensi yang tepat untuk fungsionalitas penuh di luar masa uji coba.
+**Apakah ada batasan menggunakan Aspose.Cells untuk .NET?**  
+Meskipun Aspose.Cells menawarkan fitur yang luas, namun diperlukan lisensi yang tepat untuk fungsionalitas penuh di luar masa uji coba.
 
-5. **Bagaimana cara memecahkan masalah dengan visibilitas panel tugas?**
-   - Biztosítsa `IsVisible` diatur ke benar dan verifikasi versi Excel Anda mendukung panel tugas.
+**Bagaimana cara memecahkan masalah dengan visibilitas panel tugas?**  
+Biztosítsa `IsVisible` diatur ke benar dan verifikasi versi Excel Anda mendukung panel tugas.
 
 ## Erőforrás
 

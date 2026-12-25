@@ -146,16 +146,21 @@ document.Save("HeaderAndFooterMargins_out.xls");
 為什麼不嘗試呢？立即開始在您自己的應用程式中實施這些解決方案！
 
 ## 常見問題部分
-1. **我可以將 Aspose.Cells 與 .NET Core 一起使用嗎？**
-   - 是的，Aspose.Cells 同時支援 .NET Framework 和 .NET Core 應用程式。
-2. **設定頁邊距時如何處理異常？**
-   - 將您的程式碼包裝在 try-catch 區塊中，以便優雅地管理潛在錯誤。
-3. **是否可以為邊距設定除英吋以外的自訂單位？**
-   - 是的，Aspose.Cells 支援各種測量單位；請參閱文件以了解更多詳細資訊。
-4. **如果設定邊距後文件的版面意外發生變化，該怎麼辦？**
-   - 驗證所有邊距設定是否正確套用，並檢查是否有任何衝突的樣式或格式。
-5. **如何使用 Aspose.Cells 自動產生 Excel 報表？**
-   - 使用 Aspose.Cells 的 API 根據您的資料要求以程式設計方式建立、修改和儲存 Excel 檔案。
+
+**我可以將 Aspose.Cells 與 .NET Core 一起使用嗎？**  
+是的，Aspose.Cells 同時支援 .NET Framework 和 .NET Core 應用程式。
+
+**設定頁邊距時如何處理異常？**  
+將您的程式碼包裝在 try-catch 區塊中，以便優雅地管理潛在錯誤。
+
+**是否可以為邊距設定除英吋以外的自訂單位？**  
+是的，Aspose.Cells 支援各種測量單位；請參閱文件以了解更多詳細資訊。
+
+**如果設定邊距後文件的版面意外發生變化，該怎麼辦？**  
+驗證所有邊距設定是否正確套用，並檢查是否有任何衝突的樣式或格式。
+
+**如何使用 Aspose.Cells 自動產生 Excel 報表？**  
+使用 Aspose.Cells 的 API 根據您的資料要求以程式設計方式建立、修改和儲存 Excel 檔案。
 
 ## 資源
 - [Aspose.Cells文檔](https://reference.aspose.com/cells/net/)

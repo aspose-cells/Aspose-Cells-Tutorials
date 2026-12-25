@@ -171,20 +171,20 @@ Daha fazla keşif için, Aspose.Cells tarafından sunulan formül değerlendirme
 
 ## SSS Bölümü
 
-1. **Aspose.Cells için gereken minimum Java sürümü nedir?**
-   - Aspose.Cells Java 8 ve üzeri sürümleri destekler.
+**Aspose.Cells için gereken minimum Java sürümü nedir?**  
+Aspose.Cells Java 8 ve üzeri sürümleri destekler.
 
-2. **Aspose.Cells'i sıfırdan Excel dosyaları oluşturmak için kullanabilir miyim?**
-   - Evet, yeni bir tane başlatabilirsiniz `Workbook` Mevcut bir dosyayı yüklemeden nesne.
+**Aspose.Cells'i sıfırdan Excel dosyaları oluşturmak için kullanabilir miyim?**  
+Evet, yeni bir tane başlatabilirsiniz `Workbook` Mevcut bir dosyayı yüklemeden nesne.
 
-3. **Aspose.Cells ile büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**
-   - Daha iyi performans için verileri daha küçük segmentlerde işleyin ve bellek ayarlarını optimize edin.
+**Aspose.Cells ile büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**  
+Daha iyi performans için verileri daha küçük segmentlerde işleyin ve bellek ayarlarını optimize edin.
 
-4. **.xlsx veya .xlsm gibi farklı Excel formatları için destek var mı?**
-   - Evet, Aspose.Cells aşağıdakiler de dahil olmak üzere çeşitli Excel formatlarını destekler: `.xls`, `.xlsx`, Ve `.xlsm`.
+**.xlsx veya .xlsm gibi farklı Excel formatları için destek var mı?**  
+Evet, Aspose.Cells aşağıdakiler de dahil olmak üzere çeşitli Excel formatlarını destekler: `.xls`, `.xlsx`, Ve `.xlsm`.
 
-5. **Birden fazla çalışma sayfasında aynı anda işlem yapabilir miyim?**
-   - Doğrudan çok sayfalı işlemler mevcut olmasa da, yineleme yoluyla `WorksheetCollection` toplu işleme olanak sağlar.
+**Birden fazla çalışma sayfasında aynı anda işlem yapabilir miyim?**  
+Doğrudan çok sayfalı işlemler mevcut olmasa da, yineleme yoluyla `WorksheetCollection` toplu işleme olanak sağlar.
 
 ## Kaynaklar
 

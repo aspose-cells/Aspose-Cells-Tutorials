@@ -156,16 +156,21 @@ Büyük Excel dosyalarıyla çalışırken performansı optimize etmek önemlidi
 Java için Aspose.Cells'te ustalaşarak Excel dosya düzenleme için güçlü bir araç setinin kilidini açtınız. İster raporları otomatikleştirmek ister verileri birleştirmek olsun, bu beceriler iş akışınızı önemli ölçüde kolaylaştırabilir. Aspose.Cells yeteneklerini daha fazla keşfetmek için, [resmi belgeler](https://reference.aspose.com/cells/java/).
 
 ## SSS Bölümü
-1. **Dosyaları yüklerken oluşan hataları nasıl çözebilirim?**
-   - Aşağıdaki gibi istisnaları yönetmek için try-catch bloklarını kullanın: `FileNotFoundException`.
-2. **Aspose.Cells kullanarak Excel dosyalarını diğer formatlara dönüştürebilir miyim?**
-   - Evet, Aspose.Cells çalışma kitaplarını PDF ve CSV gibi çeşitli formatlara aktarmayı destekler.
-3. **Çalışma sayfalarımın adları boşluk içeriyorsa ne yapmalıyım?**
-   - Yöntemleri çağırırken sayfa adının etrafında tırnak işareti kullanın `addCopy`.
-4. **Excel dosyalarını diske kaydetmeden düzenlemek mümkün müdür?**
-   - Evet, Aspose.Cells'in bellek içi dosya işleme desteğini kullanarak doğrudan akışlarla çalışabilirsiniz.
-5. **Uygulamamın büyük Excel dosyalarıyla verimli bir şekilde ölçeklenmesini nasıl sağlayabilirim?**
-   - Gereksiz işlemleri azaltarak ve toplu işleme tekniklerinden yararlanarak optimizasyon yapın.
+
+**Dosyaları yüklerken oluşan hataları nasıl çözebilirim?**  
+Aşağıdaki gibi istisnaları yönetmek için try-catch bloklarını kullanın: `FileNotFoundException`.
+
+**Aspose.Cells kullanarak Excel dosyalarını diğer formatlara dönüştürebilir miyim?**  
+Evet, Aspose.Cells çalışma kitaplarını PDF ve CSV gibi çeşitli formatlara aktarmayı destekler.
+
+**Çalışma sayfalarımın adları boşluk içeriyorsa ne yapmalıyım?**  
+Yöntemleri çağırırken sayfa adının etrafında tırnak işareti kullanın `addCopy`.
+
+**Excel dosyalarını diske kaydetmeden düzenlemek mümkün müdür?**  
+Evet, Aspose.Cells'in bellek içi dosya işleme desteğini kullanarak doğrudan akışlarla çalışabilirsiniz.
+
+**Uygulamamın büyük Excel dosyalarıyla verimli bir şekilde ölçeklenmesini nasıl sağlayabilirim?**  
+Gereksiz işlemleri azaltarak ve toplu işleme tekniklerinden yararlanarak optimizasyon yapın.
 
 ## Kaynaklar
 Daha detaylı bilgi için:

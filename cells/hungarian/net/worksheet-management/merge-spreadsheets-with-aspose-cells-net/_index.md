@@ -138,20 +138,20 @@ Készen állsz arra, hogy továbbfejlesszed automatizálási készségeidet? Pr�
 
 ## GYIK szekció
 
-1. **Hogyan kezeljem a nagy adathalmazokat munkalapok egyesítésekor?**
-   - Használjon hatékony tartományszámításokat, és vegye figyelembe az aszinkron feldolgozást a nagy adathalmazok hatékony kezelése érdekében.
+**Hogyan kezeljem a nagy adathalmazokat munkalapok egyesítésekor?**  
+Használjon hatékony tartományszámításokat, és vegye figyelembe az aszinkron feldolgozást a nagy adathalmazok hatékony kezelése érdekében.
 
-2. **Egyesíthetek adott tartományokat az egyes munkalapokon a teljes munkalap helyett?**
-   - Igen, módosítsa a sourceRange kiválasztási logikát adott cellatartományok megcélzásához.
+**Egyesíthetek adott tartományokat az egyes munkalapokon a teljes munkalap helyett?**  
+Igen, módosítsa a sourceRange kiválasztási logikát adott cellatartományok megcélzásához.
 
-3. **Milyen gyakori problémák merülnek fel az Aspose.Cells használatakor munkalapok egyesítéséhez?**
-   - Gyakori problémák lehetnek a fájlelérési útvonalak hibái és a tartományeltérések; ellenőrizze az elérési utakat és a számításokat.
+**Milyen gyakori problémák merülnek fel az Aspose.Cells használatakor munkalapok egyesítéséhez?**  
+Gyakori problémák lehetnek a fájlelérési útvonalak hibái és a tartományeltérések; ellenőrizze az elérési utakat és a számításokat.
 
-4. **Van-e korlátozás az egyesíthető munkalapok számára?**
-   - A gyakorlati korlát a memória rendelkezésre állásától és a rendszer teljesítményétől függ, de az Aspose.Cells hatékonyan kezeli a nagy számokat.
+**Van-e korlátozás az egyesíthető munkalapok számára?**  
+A gyakorlati korlát a memória rendelkezésre állásától és a rendszer teljesítményétől függ, de az Aspose.Cells hatékonyan kezeli a nagy számokat.
 
-5. **Automatizálhatom ezt a folyamatot egy könyvtárban lévő több Excel-fájl esetében?**
-   - Igen, menj végig a könyvtáradban lévő összes fájlon, és alkalmazd ugyanazt az egyesítési logikát a feldolgozás automatizálásához.
+**Automatizálhatom ezt a folyamatot egy könyvtárban lévő több Excel-fájl esetében?**  
+Igen, menj végig a könyvtáradban lévő összes fájlon, és alkalmazd ugyanazt az egyesítési logikát a feldolgozás automatizálásához.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

@@ -129,20 +129,20 @@ else
 
 ## 常見問題部分
 
-1. **Aspose.Cells for .NET 用於什麼？**
-   - 它是一個用於管理 Excel 文件的庫，包括以程式設計方式建立、修改和提取資料。
+**Aspose.Cells for .NET 用於什麼？**  
+它是一個用於管理 Excel 文件的庫，包括以程式設計方式建立、修改和提取資料。
 
-2. **如何在我的.NET專案中安裝Aspose.Cells？**
-   - 使用上面提供的 .NET CLI 或套件管理器控制台命令將其新增為相依性。
+**如何在我的.NET專案中安裝Aspose.Cells？**  
+使用上面提供的 .NET CLI 或套件管理器控制台命令將其新增為相依性。
 
-3. **我可以使用部分字串搜尋單元格嗎？**
-   - 是的，透過設定 `opts.LookAtType` 到 `LookAtType。Contains`.
+**我可以使用部分字串搜尋單元格嗎？**  
+是的，透過設定 `opts.LookAtType` 到 `LookAtType。Contains`.
 
-4. **如果我的搜尋沒有結果，我該怎麼辦？**
-   - 仔細檢查您要搜尋的資料類型和值；確保它們存在於您的資料集中。
+**如果我的搜尋沒有結果，我該怎麼辦？**  
+仔細檢查您要搜尋的資料類型和值；確保它們存在於您的資料集中。
 
-5. **Aspose.Cells 僅適用於 .NET 應用程式嗎？**
-   - 雖然本教學重點介紹 .NET，但 Aspose 也為 Java 和 Python 等其他平台提供了函式庫。
+**Aspose.Cells 僅適用於 .NET 應用程式嗎？**  
+雖然本教學重點介紹 .NET，但 Aspose 也為 Java 和 Python 等其他平台提供了函式庫。
 
 ## 資源
 - [Aspose.Cells文檔](https://reference.aspose.com/cells/net/)

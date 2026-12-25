@@ -127,20 +127,20 @@ Nie zapomnij pobrać [bezpłatny okres próbny](https://releases.aspose.com/cell
 
 ## Sekcja FAQ (H2)
 
-1. **P: Jak mam obsługiwać wartości null w tablicy podczas importowania?**
-   - A: Aspose.Cells pozostawi komórki puste, jeśli odpowiadająca im wartość jest `null`.
+**Jak mam obsługiwać wartości null w tablicy podczas importowania?**  
+Aspose.Cells pozostawi komórki puste, jeśli odpowiadająca im wartość jest `null`.
 
-2. **P: Czy mogę importować tablice do konkretnych arkuszy innych niż „Arkusz1”?**
-   - A: Tak, utwórz lub uzyskaj dostęp do dowolnego arkusza za pomocą `workbook.getWorksheets().add("SheetName")`.
+**Czy mogę importować tablice do konkretnych arkuszy innych niż „Arkusz1”?**  
+Tak, utwórz lub uzyskaj dostęp do dowolnego arkusza za pomocą `workbook.getWorksheets().add("SheetName")`.
 
-3. **P: Jakie są najczęstsze problemy występujące przy importowaniu dużych zbiorów danych?**
-   - A: Zużycie pamięci to częsty problem. Należy zadbać o odpowiednią alokację pamięci dla maszyny wirtualnej Java (JVM).
+**Jakie są najczęstsze problemy występujące przy importowaniu dużych zbiorów danych?**  
+Zużycie pamięci to częsty problem. Należy zadbać o odpowiednią alokację pamięci dla maszyny wirtualnej Java (JVM).
 
-4. **P: Czy tablice obsługują typy danych inne niż ciągi znaków?**
-   - O: Tak, Aspose.Cells obsługuje różne typy danych, takie jak liczby całkowite i daty.
+**Czy tablice obsługują typy danych inne niż ciągi znaków?**  
+Tak, Aspose.Cells obsługuje różne typy danych, takie jak liczby całkowite i daty.
 
-5. **P: Jak sformatować komórki po zaimportowaniu tablicy?**
-   - A: Użyj `Style` obiekt do zastosowania formatowania po imporcie za pomocą `cells.get(rowIndex, colIndex).setStyle(style)`.
+**Jak sformatować komórki po zaimportowaniu tablicy?**  
+Użyj `Style` obiekt do zastosowania formatowania po imporcie za pomocą `cells.get(rowIndex, colIndex).setStyle(style)`.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells Java](https://reference.aspose.com/cells/java/)

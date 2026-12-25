@@ -207,11 +207,12 @@ In diesem Tutorial haben wir untersucht, wie Java effektiv in Aspose.Cells für 
 **Handlungsaufforderung:** Versuchen Sie noch heute, diese Lösungen in Ihrem Projekt zu implementieren!
 
 ## FAQ-Bereich
-1. **Wie stelle ich die Kompatibilität zwischen Java und .NET sicher, wenn ich Aspose.Cells verwende?**
-   - Stellen Sie sicher, dass Sie beide Umgebungen richtig eingerichtet haben, und konzentrieren Sie sich dabei auf Abhängigkeiten und Bibliotheksversionen.
 
-2. **Welche Probleme treten häufig beim Erstellen von Verzeichnissen in Java auf?**
-   - Suchen Sie nach Berechtigungsfehlern und überprüfen Sie die Pfadkorrektheit, um Ausnahmen zu vermeiden.
+**Wie stelle ich die Kompatibilität zwischen Java und .NET sicher, wenn ich Aspose.Cells verwende?**  
+Stellen Sie sicher, dass Sie beide Umgebungen richtig eingerichtet haben, und konzentrieren Sie sich dabei auf Abhängigkeiten und Bibliotheksversionen.
 
-3. **Kann ich den Strichstil über die vordefinierten Optionen in Aspose.Cells hinaus anpassen?**
-   - Obwohl es Standardstile wie „durchgezogen“ oder „gestrichelt“ gibt, erfordern Anpassungen möglicherweise zusätzliche Logik außerhalb der integrierten Methoden.
+**Welche Probleme treten häufig beim Erstellen von Verzeichnissen in Java auf?**  
+Suchen Sie nach Berechtigungsfehlern und überprüfen Sie die Pfadkorrektheit, um Ausnahmen zu vermeiden.
+
+**Kann ich den Strichstil über die vordefinierten Optionen in Aspose.Cells hinaus anpassen?**  
+Obwohl es Standardstile wie „durchgezogen“ oder „gestrichelt“ gibt, erfordern Anpassungen möglicherweise zusätzliche Logik außerhalb der integrierten Methoden.

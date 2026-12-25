@@ -145,20 +145,20 @@ Prêt à améliorer vos compétences en gestion Excel ? Adoptez ces solutions d
 
 ## Section FAQ
 
-1. **Comment installer Aspose.Cells dans mon projet ?**  
-   Utilisez .NET CLI ou Package Manager comme indiqué dans la section de configuration.
+**Comment installer Aspose.Cells dans mon projet ?**  
+Utilisez .NET CLI ou Package Manager comme indiqué dans la section de configuration.
 
-2. **Puis-je appliquer des styles à des lignes ou des colonnes entières ?**  
-   Oui, en définissant des plages qui couvrent des lignes ou des colonnes entières et en appliquant des styles de la même manière aux cellules.
+**Puis-je appliquer des styles à des lignes ou des colonnes entières ?**  
+Oui, en définissant des plages qui couvrent des lignes ou des colonnes entières et en appliquant des styles de la même manière aux cellules.
 
-3. **Que faire si mes changements de style ne se reflètent pas ?**  
-   Assurez-vous de sauvegarder votre classeur après avoir apporté des modifications à l'aide de `workbook.Save()` méthode.
+**Que faire si mes changements de style ne se reflètent pas ?**  
+Assurez-vous de sauvegarder votre classeur après avoir apporté des modifications à l'aide de `workbook.Save()` méthode.
 
-4. **Comment gérer des fichiers Excel volumineux avec Aspose.Cells ?**  
-   Optimisez les performances en appliquant des styles uniquement lorsque cela est nécessaire et en gérant efficacement la mémoire.
+**Comment gérer des fichiers Excel volumineux avec Aspose.Cells ?**  
+Optimisez les performances en appliquant des styles uniquement lorsque cela est nécessaire et en gérant efficacement la mémoire.
 
-5. **Existe-t-il une limite au nombre de styles personnalisés que je peux créer ?**  
-   Il n'y a pas de limite stricte, mais gérez les styles judicieusement pour maintenir la clarté dans vos feuilles de calcul.
+**Existe-t-il une limite au nombre de styles personnalisés que je peux créer ?**  
+Il n'y a pas de limite stricte, mais gérez les styles judicieusement pour maintenir la clarté dans vos feuilles de calcul.
 
 ## Ressources
 

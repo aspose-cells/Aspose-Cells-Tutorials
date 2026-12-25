@@ -155,20 +155,20 @@ Bu kılavuzu takip ederek, Aspose.Cells for .NET kullanarak birleştirilmiş hü
 
 ## SSS Bölümü
 
-1. **Birleştirilmemiş hücrelere nesne aktarabilir miyim?**
-   - Evet, ayarla `ImportTableOptions` buna göre birleştirilmiş hücre kontrollerini atlamak için.
-   
-2. **Aspose.Cells ile büyük veri kümelerini nasıl işlerim?**
-   - Büyük Excel dosyalarını verimli bir şekilde yönetmek için akış API'sini kullanın.
+**Birleştirilmemiş hücrelere nesne aktarabilir miyim?**  
+Evet, ayarla `ImportTableOptions` buna göre birleştirilmiş hücre kontrollerini atlamak için.
 
-3. **Veri türlerim şablon sütunlarıyla uyuşmuyorsa ne olur?**
-   - Özel nesne özelliklerinizin Excel'deki beklenen veri biçimleriyle uyumlu olduğundan emin olun.
+**Aspose.Cells ile büyük veri kümelerini nasıl işlerim?**  
+Büyük Excel dosyalarını verimli bir şekilde yönetmek için akış API'sini kullanın.
 
-4. **İçe aktarabileceğim nesne sayısında bir sınırlama var mı?**
-   - Performans sistem kaynaklarına bağlı olarak değişiklik gösterebilir; öncelikle örnek veri kümeleriyle test edin.
+**Veri türlerim şablon sütunlarıyla uyuşmuyorsa ne olur?**  
+Özel nesne özelliklerinizin Excel'deki beklenen veri biçimleriyle uyumlu olduğundan emin olun.
 
-5. **İçe aktarma sırasında oluşan hataları nasıl giderebilirim?**
-   - Şablon bütünlüğünü kontrol edin ve uygun yapılandırmayı sağlayın `ImportTableOptions`.
+**İçe aktarabileceğim nesne sayısında bir sınırlama var mı?**  
+Performans sistem kaynaklarına bağlı olarak değişiklik gösterebilir; öncelikle örnek veri kümeleriyle test edin.
+
+**İçe aktarma sırasında oluşan hataları nasıl giderebilirim?**  
+Şablon bütünlüğünü kontrol edin ve uygun yapılandırmayı sağlayın `ImportTableOptions`.
 
 ## Kaynaklar
 

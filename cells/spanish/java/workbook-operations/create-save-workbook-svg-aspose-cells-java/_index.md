@@ -139,16 +139,21 @@ Este tutorial explicó cómo crear y manipular libros de trabajo con Aspose.Cell
 - Explore la documentación de Aspose.Cells para conocer funcionalidades avanzadas como cálculos de fórmulas y tablas dinámicas.
 
 ## Sección de preguntas frecuentes
-1. **¿Puedo utilizar Aspose.Cells sin una licencia?**
-   - Sí, puedes usarlo en modo de prueba, que tiene limitaciones en las capacidades de procesamiento.
-2. **¿Cómo manejo conjuntos de datos grandes con Aspose.Cells?**
-   - Considere optimizar su estructura de datos y utilizar prácticas de gestión de memoria eficientes.
-3. **¿Es posible crear gráficos en el libro de trabajo?**
-   - ¡Por supuesto! Aspose.Cells permite crear gráficos, lo que permite visualizar datos eficazmente.
-4. **¿Se pueden guardar varias hojas como SVG simultáneamente?**
-   - Cada hoja debe configurarse individualmente como activa antes de guardarla en formato SVG.
-5. **¿Cuáles son algunos errores comunes al utilizar Aspose.Cells para Java?**
-   - Olvidar administrar la memoria puede provocar fugas de recursos; asegúrese de desechar los objetos del libro de trabajo de forma adecuada.
+
+**¿Puedo utilizar Aspose.Cells sin una licencia?**  
+Sí, puedes usarlo en modo de prueba, que tiene limitaciones en las capacidades de procesamiento.
+
+**¿Cómo manejo conjuntos de datos grandes con Aspose.Cells?**  
+Considere optimizar su estructura de datos y utilizar prácticas de gestión de memoria eficientes.
+
+**¿Es posible crear gráficos en el libro de trabajo?**  
+¡Por supuesto! Aspose.Cells permite crear gráficos, lo que permite visualizar datos eficazmente.
+
+**¿Se pueden guardar varias hojas como SVG simultáneamente?**  
+Cada hoja debe configurarse individualmente como activa antes de guardarla en formato SVG.
+
+**¿Cuáles son algunos errores comunes al utilizar Aspose.Cells para Java?**  
+Olvidar administrar la memoria puede provocar fugas de recursos; asegúrese de desechar los objetos del libro de trabajo de forma adecuada.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/cells/java/)

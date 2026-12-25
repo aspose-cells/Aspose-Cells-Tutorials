@@ -135,16 +135,21 @@ In this tutorial, you've learned how to create and manage Excel workbooks using 
 **Next Steps**: Try implementing a small project that automates an aspect of your current workflow using Aspose.Cells for .NET. Explore additional features like chart creation or data validation to expand your toolkit.
 
 ## FAQ Section
-1. **What is Aspose.Cells for .NET?**
-   - It's a robust library for managing Excel files in .NET applications, offering functionalities like workbook creation, formula calculation, and sheet management.
-2. **How do I install Aspose.Cells for .NET?**
-   - Use NuGet package manager or the .NET CLI as demonstrated earlier to add it to your project.
-3. **Can I use Aspose.Cells without purchasing a license?**
-   - Yes, you can start with a free trial and request a temporary license if needed.
-4. **How do I update references when deleting rows/columns in Excel using Aspose.Cells?**
-   - Use `DeleteOptions` with the `UpdateReference` property set to true.
-5. **Where can I find more documentation on Aspose.Cells for .NET?**
-   - Visit [Aspose's official documentation](https://reference.aspose.com/cells/net/) for comprehensive guides and examples.
+
+**What is Aspose.Cells for .NET?**  
+It's a robust library for managing Excel files in .NET applications, offering functionalities like workbook creation, formula calculation, and sheet management.
+
+**How do I install Aspose.Cells for .NET?**  
+Use NuGet package manager or the .NET CLI as demonstrated earlier to add it to your project.
+
+**Can I use Aspose.Cells without purchasing a license?**  
+Yes, you can start with a free trial and request a temporary license if needed.
+
+**How do I update references when deleting rows/columns in Excel using Aspose.Cells?**  
+Use `DeleteOptions` with the `UpdateReference` property set to true.
+
+**Where can I find more documentation on Aspose.Cells for .NET?**  
+Visit [Aspose's official documentation](https://reference.aspose.com/cells/net/) for comprehensive guides and examples.
 
 ## Resources
 - **Documentation**: Explore detailed guides at [Aspose Documentation](https://reference.aspose.com/cells/net/)

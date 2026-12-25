@@ -158,16 +158,21 @@ Aprendió a establecer una fuente predeterminada al convertir archivos de Excel 
 **Próximos pasos**Intente implementar esta solución en sus proyectos y personalícela para adaptarla a sus necesidades específicas.
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.Cells para .NET?**
-   - Una biblioteca que permite la manipulación y conversión de archivos Excel dentro de aplicaciones .NET.
-2. **¿Cómo instalo Aspose.Cells?**
-   - Utilice el Administrador de paquetes NuGet o la CLI de .NET como se muestra arriba.
-3. **¿Puedo utilizar esta función con versiones anteriores de .NET?**
-   - Asegúrese la compatibilidad comprobando los requisitos del sistema de la biblioteca.
-4. **¿Qué pasa si mi fuente predeterminada no es compatible con todos los sistemas?**
-   - Se utilizará la fuente predeterminada especificada, lo que garantiza la coherencia entre plataformas.
-5. **¿Dónde puedo encontrar más recursos y soporte para Aspose.Cells?**
-   - Referirse a [Documentación de Aspose](https://reference.aspose.com/cells/net/) o el [Foro de soporte](https://forum.aspose.com/c/cells/9).
+
+**¿Qué es Aspose.Cells para .NET?**  
+Una biblioteca que permite la manipulación y conversión de archivos Excel dentro de aplicaciones .NET.
+
+**¿Cómo instalo Aspose.Cells?**  
+Utilice el Administrador de paquetes NuGet o la CLI de .NET como se muestra arriba.
+
+**¿Puedo utilizar esta función con versiones anteriores de .NET?**  
+Asegúrese la compatibilidad comprobando los requisitos del sistema de la biblioteca.
+
+**¿Qué pasa si mi fuente predeterminada no es compatible con todos los sistemas?**  
+Se utilizará la fuente predeterminada especificada, lo que garantiza la coherencia entre plataformas.
+
+**¿Dónde puedo encontrar más recursos y soporte para Aspose.Cells?**  
+Referirse a [Documentación de Aspose](https://reference.aspose.com/cells/net/) o el [Foro de soporte](https://forum.aspose.com/c/cells/9).
 
 ## Recursos
 - **Documentación**: [Referencia de Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

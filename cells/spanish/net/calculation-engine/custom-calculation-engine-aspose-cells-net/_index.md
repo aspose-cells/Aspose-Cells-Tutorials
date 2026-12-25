@@ -152,20 +152,20 @@ Ahora sabe cómo crear y usar un motor de cálculo personalizado con Aspose.Cell
 
 ## Sección de preguntas frecuentes
 
-1. **¿Puedo aplicar varios motores de cálculo personalizados a la vez?**
-   - No, un libro de trabajo solo puede usar un motor personalizado por sesión de cálculo. Sin embargo, puede cambiar entre diferentes motores según sea necesario.
+**¿Puedo aplicar varios motores de cálculo personalizados a la vez?**  
+No, un libro de trabajo solo puede usar un motor personalizado por sesión de cálculo. Sin embargo, puede cambiar entre diferentes motores según sea necesario.
 
-2. **¿Cuáles son los impactos en el rendimiento del uso de un motor de cálculo personalizado?**
-   - La lógica personalizada puede afectar el rendimiento si no se optimiza correctamente. Asegúrese de que los cálculos sean eficientes y realice pruebas con grandes conjuntos de datos para identificar posibles cuellos de botella.
+**¿Cuáles son los impactos en el rendimiento del uso de un motor de cálculo personalizado?**  
+La lógica personalizada puede afectar el rendimiento si no se optimiza correctamente. Asegúrese de que los cálculos sean eficientes y realice pruebas con grandes conjuntos de datos para identificar posibles cuellos de botella.
 
-3. **¿Cómo puedo depurar problemas en mi motor de cálculo personalizado?**
-   - Utilice el registro dentro de su `Calculate` Método para rastrear valores de datos y flujo lógico, ayudándole a identificar dónde ocurren errores.
+**¿Cómo puedo depurar problemas en mi motor de cálculo personalizado?**  
+Utilice el registro dentro de su `Calculate` Método para rastrear valores de datos y flujo lógico, ayudándole a identificar dónde ocurren errores.
 
-4. **¿Es posible ampliar otras funciones de Excel además de SUMA?**
-   - Sí, puedes anular el `Calculate` método para cualquier nombre de función marcando `data.FunctionName` contra la fórmula deseada.
+**¿Es posible ampliar otras funciones de Excel además de SUMA?**  
+Sí, puedes anular el `Calculate` método para cualquier nombre de función marcando `data.FunctionName` contra la fórmula deseada.
 
-5. **¿Dónde puedo encontrar más ejemplos de motores personalizados?**
-   - La documentación y los foros de Aspose.Cells son excelentes recursos para explorar casos de uso adicionales y soluciones comunitarias.
+**¿Dónde puedo encontrar más ejemplos de motores personalizados?**  
+La documentación y los foros de Aspose.Cells son excelentes recursos para explorar casos de uso adicionales y soluciones comunitarias.
 
 ## Recursos
 - [Documentación de Aspose.Cells](https://reference.aspose.com/cells/net/)

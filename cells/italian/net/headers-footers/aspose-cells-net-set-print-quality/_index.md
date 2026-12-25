@@ -144,20 +144,20 @@ Agisci oggi stesso e implementa questa potente funzionalità nei tuoi progetti!
 
 ## Sezione FAQ
 
-1. **Qual è la massima qualità di stampa che posso impostare?**
-   - È possibile impostare fino a 600 dpi, ottenendo output ad alta risoluzione per documenti dettagliati.
+**Qual è la massima qualità di stampa che posso impostare?**  
+È possibile impostare fino a 600 dpi, ottenendo output ad alta risoluzione per documenti dettagliati.
 
-2. **Posso utilizzare Aspose.Cells senza acquistare una licenza?**
-   - Sì, puoi iniziare con una prova gratuita o una licenza temporanea, ma ci sono delle limitazioni per quanto riguarda le funzionalità e il tempo di utilizzo.
+**Posso utilizzare Aspose.Cells senza acquistare una licenza?**  
+Sì, puoi iniziare con una prova gratuita o una licenza temporanea, ma ci sono delle limitazioni per quanto riguarda le funzionalità e il tempo di utilizzo.
 
-3. **Come posso gestire in modo efficiente file Excel di grandi dimensioni in .NET utilizzando Aspose.Cells?**
-   - Utilizzare tecniche efficienti di gestione della memoria, come l'eliminazione degli oggetti e l'elaborazione dei flussi, per ottimizzare le prestazioni.
+**Come posso gestire in modo efficiente file Excel di grandi dimensioni in .NET utilizzando Aspose.Cells?**  
+Utilizzare tecniche efficienti di gestione della memoria, come l'eliminazione degli oggetti e l'elaborazione dei flussi, per ottimizzare le prestazioni.
 
-4. **Sono supportati anche altri formati di file oltre a Excel?**
-   - Sì, Aspose.Cells supporta vari formati, tra cui CSV, JSON, PDF e altri.
+**Sono supportati anche altri formati di file oltre a Excel?**  
+Sì, Aspose.Cells supporta vari formati, tra cui CSV, JSON, PDF e altri.
 
-5. **Posso modificare le impostazioni di stampa a livello di programmazione nei file esistenti?**
-   - Assolutamente! Puoi caricare una cartella di lavoro esistente e regolarne la qualità di stampa come mostrato sopra.
+**Posso modificare le impostazioni di stampa a livello di programmazione nei file esistenti?**  
+Assolutamente! Puoi caricare una cartella di lavoro esistente e regolarne la qualità di stampa come mostrato sopra.
 
 ## Risorse
 - [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/net/)

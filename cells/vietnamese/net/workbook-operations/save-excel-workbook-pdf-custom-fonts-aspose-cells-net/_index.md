@@ -98,16 +98,21 @@ Trong hướng dẫn này, bạn đã học cách lưu sổ làm việc Excel d�
 **Các bước tiếp theo**:Hãy thử triển khai giải pháp này vào các dự án của bạn và thử nghiệm các tùy chọn tùy chỉnh khác do Aspose.Cells cung cấp.
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể sử dụng định dạng tệp nào cho phông chữ tùy chỉnh?**
-   - Các định dạng phông chữ được hỗ trợ bao gồm các tệp .ttf và .otf.
-2. **Tôi có thể áp dụng những thiết lập này cho nhiều bảng tính cùng lúc không?**
-   - Có, bạn có thể cấu hình `IndividualFontConfigs` một lần và sử dụng lại trên nhiều sổ làm việc khác nhau.
-3. **Aspose.Cells có miễn phí sử dụng không?**
-   - Có phiên bản dùng thử để đánh giá. Để có đầy đủ chức năng, cần có giấy phép.
-4. **Tôi có thể tích hợp tính năng này với các hệ thống khác không?**
-   - Có, bạn có thể dễ dàng tích hợp Aspose.Cells vào các ứng dụng và quy trình làm việc .NET hiện có của mình.
-5. **Tôi phải xử lý vấn đề cấp phép phông chữ như thế nào?**
-   - Đảm bảo rằng bạn có giấy phép cần thiết cho bất kỳ phông chữ tùy chỉnh nào được sử dụng trong tài liệu của bạn.
+
+**Tôi có thể sử dụng định dạng tệp nào cho phông chữ tùy chỉnh?**  
+Các định dạng phông chữ được hỗ trợ bao gồm các tệp .ttf và .otf.
+
+**Tôi có thể áp dụng những thiết lập này cho nhiều bảng tính cùng lúc không?**  
+Có, bạn có thể cấu hình `IndividualFontConfigs` một lần và sử dụng lại trên nhiều sổ làm việc khác nhau.
+
+**Aspose.Cells có miễn phí sử dụng không?**  
+Có phiên bản dùng thử để đánh giá. Để có đầy đủ chức năng, cần có giấy phép.
+
+**Tôi có thể tích hợp tính năng này với các hệ thống khác không?**  
+Có, bạn có thể dễ dàng tích hợp Aspose.Cells vào các ứng dụng và quy trình làm việc .NET hiện có của mình.
+
+**Tôi phải xử lý vấn đề cấp phép phông chữ như thế nào?**  
+Đảm bảo rằng bạn có giấy phép cần thiết cho bất kỳ phông chữ tùy chỉnh nào được sử dụng trong tài liệu của bạn.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/)

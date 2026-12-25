@@ -185,17 +185,17 @@ Trong hướng dẫn này, chúng tôi đã khám phá cách tận dụng Aspose
 
 ## Phần Câu hỏi thường gặp
 
-1. **Ưu điểm chính của việc sử dụng Aspose.Cells cho Java là gì?**
-   - Tự động hóa các tác vụ Excel trong môi trường Java, nâng cao năng suất và giảm lỗi thủ công.
+**Ưu điểm chính của việc sử dụng Aspose.Cells cho Java là gì?**  
+Tự động hóa các tác vụ Excel trong môi trường Java, nâng cao năng suất và giảm lỗi thủ công.
 
-2. **Làm thế nào để cài đặt Aspose.Cells nếu tôi không sử dụng Maven hoặc Gradle?**
-   - Tải xuống các tệp JAR trực tiếp từ [Tải xuống Aspose](https://releases.aspose.com/cells/java/) và đưa chúng vào classpath của dự án bạn.
+**Làm thế nào để cài đặt Aspose.Cells nếu tôi không sử dụng Maven hoặc Gradle?**  
+Tải xuống các tệp JAR trực tiếp từ [Tải xuống Aspose](https://releases.aspose.com/cells/java/) và đưa chúng vào classpath của dự án bạn.
 
-3. **Tôi có thể áp dụng nhiều quy tắc định dạng có điều kiện cho một phạm vi ô duy nhất không?**
-   - Có, Aspose.Cells cho phép cấu hình quy tắc phức tạp trên các phạm vi được chỉ định.
+**Tôi có thể áp dụng nhiều quy tắc định dạng có điều kiện cho một phạm vi ô duy nhất không?**  
+Có, Aspose.Cells cho phép cấu hình quy tắc phức tạp trên các phạm vi được chỉ định.
 
-4. **Làm thế nào để thay đổi loại điều kiện từ BETWEEN thành GREATER_THAN?**
-   - Sửa đổi `addCondition` tham số phương pháp:
-     ```java
-     fcs.addCondition(FormatConditionType.CELL_VALUE, OperatorType.GREATER, "100", null);
-     ```
+**Làm thế nào để thay đổi loại điều kiện từ BETWEEN thành GREATER_THAN?**  
+Sửa đổi `addCondition` tham số phương pháp:
+ ```java
+ fcs.addCondition(FormatConditionType.CELL_VALUE, OperatorType.GREATER, "100", null);
+ ```

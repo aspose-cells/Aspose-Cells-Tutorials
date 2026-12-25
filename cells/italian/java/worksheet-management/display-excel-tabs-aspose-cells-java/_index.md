@@ -118,16 +118,21 @@ Hai imparato a gestire la visibilità delle schede di Excel utilizzando Aspose.C
 **Prossimi passi**: Integra la funzionalità di visualizzazione delle schede in un'applicazione più grande o automatizza il processo di generazione dei report con questa nuova funzionalità!
 
 ## Sezione FAQ
-1. **Come faccio a nascondere le schede anziché mostrarle?**
-   - Impostato `showTabs` A `false`: `workbook.getSettings().setShowTabs(false);`
-2. **Quali formati di file supporta Aspose.Cells?**
-   - Supporta vari formati come XLS, XLSX, CSV e altri.
-3. **Posso usare Aspose.Cells con altre librerie Java?**
-   - Sì, si integra bene con le librerie per attività quali la connettività del database o la creazione di servizi web.
-4. **Cosa succede se la mia applicazione genera un `FileNotFoundException` quando si carica un file Excel?**
-   - Assicurarsi che il percorso del file sia corretto e che il file esista nella posizione specificata.
-5. **Come posso ottimizzare le prestazioni durante l'elaborazione di file di grandi dimensioni?**
-   - Si consiglia di utilizzare l'API di streaming di Aspose.Cells per gestire i dati in blocchi anziché caricare intere cartelle di lavoro nella memoria.
+
+**Come faccio a nascondere le schede anziché mostrarle?**  
+Impostato `showTabs` A `false`: `workbook.getSettings().setShowTabs(false);`
+
+**Quali formati di file supporta Aspose.Cells?**  
+Supporta vari formati come XLS, XLSX, CSV e altri.
+
+**Posso usare Aspose.Cells con altre librerie Java?**  
+Sì, si integra bene con le librerie per attività quali la connettività del database o la creazione di servizi web.
+
+**Cosa succede se la mia applicazione genera un `FileNotFoundException` quando si carica un file Excel?**  
+Assicurarsi che il percorso del file sia corretto e che il file esista nella posizione specificata.
+
+**Come posso ottimizzare le prestazioni durante l'elaborazione di file di grandi dimensioni?**  
+Si consiglia di utilizzare l'API di streaming di Aspose.Cells per gestire i dati in blocchi anziché caricare intere cartelle di lavoro nella memoria.
 
 ## Risorse
 - [Documentazione](https://reference.aspose.com/cells/java/)

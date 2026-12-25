@@ -147,16 +147,21 @@ Ora hai imparato a separare le celle utilizzando Aspose.Cells per Java. Questa p
 Pronti a mettere a frutto le vostre competenze? Provate a implementare questa soluzione nel vostro prossimo progetto!
 
 ## Sezione FAQ
-1. **Qual è l'utilizzo principale di Aspose.Cells per Java?**
-   - Viene utilizzato per leggere, scrivere e manipolare file Excel a livello di programmazione.
-2. **Posso dividere tutte le celle in una volta sola?**
-   - Sì, eseguendo l'iterazione su tutte le aree delle celle unite come mostrato in questa guida.
-3. **Come posso gestire in modo efficiente file Excel di grandi dimensioni?**
-   - Ottimizza l'utilizzo della memoria elaborando i dati in segmenti più piccoli.
-4. **È richiesta una licenza per utilizzare Aspose.Cells Java?**
-   - È disponibile una prova gratuita; tuttavia, per un utilizzo intensivo, si consiglia di ottenere una licenza.
-5. **Dove posso trovare altre risorse su Aspose.Cells?**
-   - Visita il [Documentazione di Aspose](https://reference.aspose.com/cells/java/) per guide ed esempi completi.
+
+**Qual è l'utilizzo principale di Aspose.Cells per Java?**  
+Viene utilizzato per leggere, scrivere e manipolare file Excel a livello di programmazione.
+
+**Posso dividere tutte le celle in una volta sola?**  
+Sì, eseguendo l'iterazione su tutte le aree delle celle unite come mostrato in questa guida.
+
+**Come posso gestire in modo efficiente file Excel di grandi dimensioni?**  
+Ottimizza l'utilizzo della memoria elaborando i dati in segmenti più piccoli.
+
+**È richiesta una licenza per utilizzare Aspose.Cells Java?**  
+È disponibile una prova gratuita; tuttavia, per un utilizzo intensivo, si consiglia di ottenere una licenza.
+
+**Dove posso trovare altre risorse su Aspose.Cells?**  
+Visita il [Documentazione di Aspose](https://reference.aspose.com/cells/java/) per guide ed esempi completi.
 
 ## Risorse
 - **Documentazione:** Esplora le guide dettagliate su [Documentazione di Aspose](https://reference.aspose.com/cells/java/).

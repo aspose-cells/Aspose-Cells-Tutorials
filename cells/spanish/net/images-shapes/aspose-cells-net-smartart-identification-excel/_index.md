@@ -130,16 +130,20 @@ Explore más funcionalidades proporcionadas por Aspose.Cells, como la creación 
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Cells .NET?**
-   - Aspose.Cells para .NET le permite administrar archivos de Excel mediante programación sin necesidad de tener instalado Microsoft Office.
-2. **¿Puedo utilizar Aspose.Cells en proyectos comerciales?**
-   - Sí, pero se requiere la compra de una licencia después del período de prueba.
-3. **¿Cómo puedo manejar archivos grandes de Excel de manera eficiente?**
-   - Optimice cargando únicamente los datos necesarios y utilizando prácticas de gestión de memoria eficientes.
-4. **¿Cuáles son algunos problemas comunes al identificar formas SmartArt?**
-   - Los problemas comunes incluyen rutas de archivos incorrectas o acceso a índices de formas inexistentes.
-5. **¿Dónde puedo encontrar más recursos sobre Aspose.Cells para .NET?**
-   - Visita el [Documentación de Aspose](https://reference.aspose.com/cells/net/) y sus [foro de soporte](https://forum.aspose.com/c/cells/9).
+**¿Qué es Aspose.Cells .NET?**  
+Aspose.Cells para .NET le permite administrar archivos de Excel mediante programación sin necesidad de tener instalado Microsoft Office.
+
+**¿Puedo utilizar Aspose.Cells en proyectos comerciales?**  
+Sí, pero se requiere la compra de una licencia después del período de prueba.
+
+**¿Cómo puedo manejar archivos grandes de Excel de manera eficiente?**  
+Optimice cargando únicamente los datos necesarios y utilizando prácticas de gestión de memoria eficientes.
+
+**¿Cuáles son algunos problemas comunes al identificar formas SmartArt?**  
+Los problemas comunes incluyen rutas de archivos incorrectas o acceso a índices de formas inexistentes.
+
+**¿Dónde puedo encontrar más recursos sobre Aspose.Cells para .NET?**  
+Visita el [Documentación de Aspose](https://reference.aspose.com/cells/net/) y sus [foro de soporte](https://forum.aspose.com/c/cells/9).
 
 ## Recursos
 - **Documentación:** [Documentación de Aspose.Cells](https://reference.aspose.com/cells/net/)

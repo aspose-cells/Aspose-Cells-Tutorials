@@ -152,16 +152,21 @@ Seguendo questa guida, imparerai a convertire CSV in JSON utilizzando Aspose.Cel
 Non esitate a sperimentare e ad ampliare questa base per soddisfare le vostre esigenze specifiche!
 
 ## Sezione FAQ
-1. **Qual è il vantaggio principale dell'utilizzo di Aspose.Cells per la conversione da CSV a JSON?**
-   - Semplifica la trasformazione dei dati grazie al solido supporto per varie attività correlate a Excel, migliorando la produttività e la compatibilità.
-2. **Posso convertire file CSV di grandi dimensioni senza avere problemi di memoria?**
-   - Sì, ottimizzando l'utilizzo della memoria tramite elaborazione batch e tecniche efficienti di gestione delle risorse.
-3. **È possibile personalizzare il formato di output JSON?**
-   - Assolutamente, usando `ExportRangeToJsonOptions` consente configurazioni personalizzate della struttura JSON.
-4. **Come gestire i file CSV con delimitatori diversi?**
-   - Regolare il `LoadOptions` per specificare delimitatori personalizzati in base alle esigenze durante il caricamento del file.
-5. **Cosa succede se il mio ambiente Java non supporta determinate versioni della libreria?**
-   - Per garantire la compatibilità, consulta la documentazione di Aspose e valuta la possibilità di aggiornare il tuo JDK o di utilizzare versioni di librerie compatibili.
+
+**Qual è il vantaggio principale dell'utilizzo di Aspose.Cells per la conversione da CSV a JSON?**  
+Semplifica la trasformazione dei dati grazie al solido supporto per varie attività correlate a Excel, migliorando la produttività e la compatibilità.
+
+**Posso convertire file CSV di grandi dimensioni senza avere problemi di memoria?**  
+Sì, ottimizzando l'utilizzo della memoria tramite elaborazione batch e tecniche efficienti di gestione delle risorse.
+
+**È possibile personalizzare il formato di output JSON?**  
+Assolutamente, usando `ExportRangeToJsonOptions` consente configurazioni personalizzate della struttura JSON.
+
+**Come gestire i file CSV con delimitatori diversi?**  
+Regolare il `LoadOptions` per specificare delimitatori personalizzati in base alle esigenze durante il caricamento del file.
+
+**Cosa succede se il mio ambiente Java non supporta determinate versioni della libreria?**  
+Per garantire la compatibilità, consulta la documentazione di Aspose e valuta la possibilità di aggiornare il tuo JDK o di utilizzare versioni di librerie compatibili.
 
 ## Risorse
 - [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/java/)

@@ -110,16 +110,20 @@ Pronto para experimentar? Visite o [Documentação Aspose](https://reference.asp
 
 ## Seção de perguntas frequentes
 
-1. **Como faço para converter apenas planilhas específicas em uma imagem?**
-   - Usar `WorkbookRender` com planilhas selecionadas indexando-as antes da renderização.
-2. **O Aspose.Cells pode manipular arquivos grandes do Excel com eficiência?**
-   - Sim, mas garanta o gerenciamento ideal de memória e possivelmente ajuste as configurações da JVM para melhor desempenho.
-3. **Para quais outros formatos de arquivo posso exportar além de TIFF?**
-   - O Aspose.Cells suporta vários tipos de imagem, incluindo PNG, JPEG e BMP.
-4. **Como soluciono problemas de renderização com o Aspose.Cells?**
-   - Verifique seu `ImageOrPrintOptions` configuração e garantir que a pasta de trabalho esteja carregada corretamente antes da renderização.
-5. **É possível automatizar esse processo para necessidades de relatórios regulares?**
-   - Com certeza! Agende scripts usando Aspose.Cells para exportar relatórios em intervalos especificados.
+**Como faço para converter apenas planilhas específicas em uma imagem?**  
+Usar `WorkbookRender` com planilhas selecionadas indexando-as antes da renderização.
+
+**O Aspose.Cells pode manipular arquivos grandes do Excel com eficiência?**  
+Sim, mas garanta o gerenciamento ideal de memória e possivelmente ajuste as configurações da JVM para melhor desempenho.
+
+**Para quais outros formatos de arquivo posso exportar além de TIFF?**  
+O Aspose.Cells suporta vários tipos de imagem, incluindo PNG, JPEG e BMP.
+
+**Como soluciono problemas de renderização com o Aspose.Cells?**  
+Verifique seu `ImageOrPrintOptions` configuração e garantir que a pasta de trabalho esteja carregada corretamente antes da renderização.
+
+**É possível automatizar esse processo para necessidades de relatórios regulares?**  
+Com certeza! Agende scripts usando Aspose.Cells para exportar relatórios em intervalos especificados.
 
 ## Recursos
 - [Documentação Aspose](https://reference.aspose.com/cells/java/)

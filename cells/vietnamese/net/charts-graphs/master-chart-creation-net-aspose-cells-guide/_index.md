@@ -178,20 +178,20 @@ Các bước tiếp theo bao gồm khám phá các tính năng nâng cao hơn nh
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để cài đặt Aspose.Cells?**
-   - Sử dụng NuGet Package Manager hoặc .NET CLI như được hiển thị trong phần thiết lập.
-   
-2. **Tôi có thể sử dụng Aspose.Cells mà không cần giấy phép không?**
-   - Có, nhưng có giới hạn. Xin giấy phép tạm thời hoặc thương mại để có đầy đủ chức năng.
+**Làm thế nào để cài đặt Aspose.Cells?**  
+Sử dụng NuGet Package Manager hoặc .NET CLI như được hiển thị trong phần thiết lập.
 
-3. **Aspose.Cells hỗ trợ những loại biểu đồ nào?**
-   - Nhiều loại khác nhau bao gồm Cột, Đường, Hình tròn và nhiều loại khác.
+**Tôi có thể sử dụng Aspose.Cells mà không cần giấy phép không?**  
+Có, nhưng có giới hạn. Xin giấy phép tạm thời hoặc thương mại để có đầy đủ chức năng.
 
-4. **Làm thế nào để thay đổi loại chuỗi trong biểu đồ?**
-   - Sửa đổi `Type` thuộc tính của đối tượng NSeries như đã trình bày.
+**Aspose.Cells hỗ trợ những loại biểu đồ nào?**  
+Nhiều loại khác nhau bao gồm Cột, Đường, Hình tròn và nhiều loại khác.
 
-5. **Tôi có thể tìm tài liệu về Aspose.Cells ở đâu?**
-   - Thăm nom [Tài liệu Aspose](https://reference.aspose.com/cells/net/) để biết hướng dẫn chi tiết và ví dụ.
+**Làm thế nào để thay đổi loại chuỗi trong biểu đồ?**  
+Sửa đổi `Type` thuộc tính của đối tượng NSeries như đã trình bày.
+
+**Tôi có thể tìm tài liệu về Aspose.Cells ở đâu?**  
+Thăm nom [Tài liệu Aspose](https://reference.aspose.com/cells/net/) để biết hướng dẫn chi tiết và ví dụ.
 
 ## Tài nguyên
 

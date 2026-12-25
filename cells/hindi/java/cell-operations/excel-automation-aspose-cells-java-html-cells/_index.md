@@ -167,23 +167,6 @@ workbook.save(outDir + "/DisplayBullets_out.xlsx");
 - **HTML Not Rendering** – सुनिश्चित करें कि HTML सही ढंग से बना है और समर्थित CSS प्रॉपर्टीज़ का उपयोग करता है; Aspose.Cells हर CSS नियम का समर्थन नहीं करता।  
 - **Bullets Not Showing** – जहाँ Excel फ़ाइल खोली जा रही है, उस मशीन पर Wingdings फ़ॉन्ट उपलब्ध होना चाहिए।
 
-## FAQ Section
-
-1. **How do I handle large datasets with Aspose.Cells for Java?**  
-   - बड़े वर्कबुक को प्रभावी रूप से प्रबंधित करने के लिए बैच प्रोसेसिंग और मेमोरी‑ऑप्टिमाइज़ेशन तकनीकों का उपयोग करें।
-
-2. **Can I customize font styles in HTML cells beyond what's shown here?**  
-   - हाँ, `setHtmlString` रिच टेक्स्ट फ़ॉर्मेटिंग के लिए CSS स्टाइलिंग विकल्पों की विस्तृत रेंज को सपोर्ट करता है।
-
-3. **What if my workbook fails to save due to permission issues?**  
-   - सुनिश्चित करें कि आपके एप्लिकेशन को निर्दिष्ट आउटपुट डायरेक्टरी के लिए लिखने की अनुमति है।
-
-4. **How can I convert Excel files between different formats using Aspose.Cells?**  
-   - इच्छित फ़ाइल एक्सटेंशन (जैसे `.csv`, `.pdf`) के साथ `save` मेथड या फ़ॉर्मेट‑स्पेसिफिक सेव ऑप्शन का उपयोग करें।
-
-5. **Is there support for scripting languages other than Java with Aspose.Cells?**  
-   - हाँ, Aspose.Cells .NET, Python और अन्य प्लेटफ़ॉर्म के लिए उपलब्ध है।
-
 ## अक्सर पूछे जाने वाले प्रश्न
 
 **Q: How do I **embed html in excel** cells without using Wingdings for bullets?**  
@@ -197,6 +180,21 @@ A: हाँ—`Cell.setValue` मेथड के साथ Unicode बुल�
 
 **Q: Does this approach work with **generate excel file java** on cloud platforms?**  
 A: बिल्कुल। लाइब्रेरी शुद्ध Java है और किसी भी वातावरण में काम करती है जहाँ JRE उपलब्ध है, जिसमें AWS Lambda, Azure Functions, और Google Cloud Run शामिल हैं।
+
+**Q: How do I handle large datasets with Aspose.Cells for Java?**  
+बड़े वर्कबुक को प्रभावी रूप से प्रबंधित करने के लिए बैच प्रोसेसिंग और मेमोरी‑ऑप्टिमाइज़ेशन तकनीकों का उपयोग करें।
+
+**Q: Can I customize font styles in HTML cells beyond what's shown here?**  
+हाँ, `setHtmlString` रिच टेक्स्ट फ़ॉर्मेटिंग के लिए CSS स्टाइलिंग विकल्पों की विस्तृत रेंज को सपोर्ट करता है।
+
+**Q: What if my workbook fails to save due to permission issues?**  
+सुनिश्चित करें कि आपके एप्लिकेशन को निर्दिष्ट आउटपुट डायरेक्टरी के लिए लिखने की अनुमति है।
+
+**Q: How can I convert Excel files between different formats using Aspose.Cells?**  
+इच्छित फ़ाइल एक्सटेंशन (जैसे `.csv`, `.pdf`) के साथ `save` मेथड या फ़ॉर्मेट‑स्पेसिफिक सेव ऑप्शन का उपयोग करें।
+
+**Q: Is there support for scripting languages other than Java with Aspose.Cells?**  
+हाँ, Aspose.Cells .NET, Python और अन्य प्लेटफ़ॉर्म के लिए उपलब्ध है।
 
 ## संसाधन
 

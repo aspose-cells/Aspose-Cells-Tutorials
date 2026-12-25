@@ -178,20 +178,20 @@ Dengan mengikuti panduan ini, Anda kini memiliki alat yang dibutuhkan untuk meng
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells?**
-   - Pustaka untuk mengelola berkas Excel secara terprogram dalam berbagai bahasa pemrograman termasuk Java.
-   
-2. **Bagaimana cara menangani beberapa tabel pivot dalam satu lembar kerja?**
-   - Gunakan struktur loop untuk mengulang koleksi yang dikembalikan oleh `getPivotTables()`.
+**Mi az Aspose.Cells?**  
+Pustaka untuk mengelola berkas Excel secara terprogram dalam berbagai bahasa pemrograman termasuk Java.
 
-3. **Bisakah saya memperbarui sumber data tabel pivot secara dinamis?**
-   - Ya, Aspose.Cells memperbolehkan pembaruan dinamis pada rentang sumber data tabel pivot.
-   
-4. **Apakah ada perbedaan kinerja antara menghapus tabel pivot berdasarkan referensi dan posisi?**
-   - Umumnya dapat diabaikan untuk buku kerja kecil; namun, penghapusan referensi objek bisa lebih intuitif.
+**Bagaimana cara menangani beberapa tabel pivot dalam satu lembar kerja?**  
+Gunakan struktur loop untuk mengulang koleksi yang dikembalikan oleh `getPivotTables()`.
 
-5. **Dapatkah saya menggunakan Aspose.Cells untuk file Excel berukuran besar secara efisien?**
-   - Ya, penerapan teknik pengoptimalan memori menjamin penanganan file berukuran besar secara efisien.
+**Bisakah saya memperbarui sumber data tabel pivot secara dinamis?**  
+Ya, Aspose.Cells memperbolehkan pembaruan dinamis pada rentang sumber data tabel pivot.
+
+**Apakah ada perbedaan kinerja antara menghapus tabel pivot berdasarkan referensi dan posisi?**  
+Umumnya dapat diabaikan untuk buku kerja kecil; namun, penghapusan referensi objek bisa lebih intuitif.
+
+**Dapatkah saya menggunakan Aspose.Cells untuk file Excel berukuran besar secara efisien?**  
+Ya, penerapan teknik pengoptimalan memori menjamin penanganan file berukuran besar secara efisien.
 
 ## Erőforrás
 

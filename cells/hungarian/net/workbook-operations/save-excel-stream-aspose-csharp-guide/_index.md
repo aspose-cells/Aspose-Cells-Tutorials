@@ -130,20 +130,20 @@ Az Aspose.Cells további funkcióinak megismeréséhez érdemes alaposabban átt
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells .NET-hez?**
-   - Ez egy olyan könyvtár, amely eszközöket biztosít Excel-fájlok létrehozásához és kezeléséhez .NET környezetekben.
+**Mi az Aspose.Cells .NET-hez?**  
+Ez egy olyan könyvtár, amely eszközöket biztosít Excel-fájlok létrehozásához és kezeléséhez .NET környezetekben.
 
-2. **Több munkalapot is el lehet menteni egyszerre?**
-   - Igen, a teljes munkafüzet, beleértve az összes munkalapot is, menthető a fent látható módon.
+**Több munkalapot is el lehet menteni egyszerre?**  
+Igen, a teljes munkafüzet, beleértve az összes munkalapot is, menthető a fent látható módon.
 
-3. **Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**
-   - Használjon adatfolyamokat a memóriahatékonyság érdekében, és fontolja meg a pufferméretek optimalizálását.
+**Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**  
+Használjon adatfolyamokat a memóriahatékonyság érdekében, és fontolja meg a pufferméretek optimalizálását.
 
-4. **Van fájlméret-korlátozás az Aspose.Cells használatakor?**
-   - Bár nincsenek szigorú korlátok, a teljesítmény a rendszer erőforrásaitól függően változhat.
+**Van fájlméret-korlátozás az Aspose.Cells használatakor?**  
+Bár nincsenek szigorú korlátok, a teljesítmény a rendszer erőforrásaitól függően változhat.
 
-5. **Milyen formátumokat lehet menteni a SaveFormat.Xlsx segítségével?**
-   - Az XLSX formátum támogatja a modern Excel-funkciókat, és kompatibilis az Excel 2007+ verziójával.
+**Milyen formátumokat lehet menteni a SaveFormat.Xlsx segítségével?**  
+Az XLSX formátum támogatja a modern Excel-funkciókat, és kompatibilis az Excel 2007+ verziójával.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

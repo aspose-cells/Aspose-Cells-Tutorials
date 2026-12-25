@@ -123,19 +123,19 @@ Készen állsz, hogy elkezdhesd? Próbáld meg megvalósítani ezeket a lépése
 
 ## GYIK szekció
 
-1. **Ingyenesen használhatom az Aspose.Cells-t?**
-   - Igen, szerezhet ideiglenes licencet, vagy kipróbálhatja a könyvtárat korlátozásokkal a próbaidőszak alatt.
+**Ingyenesen használhatom az Aspose.Cells-t?**  
+Igen, szerezhet ideiglenes licencet, vagy kipróbálhatja a könyvtárat korlátozásokkal a próbaidőszak alatt.
 
-2. **Milyen Excel formátumokat támogat az Aspose.Cells?**
-   - Többek között az .xls és .xlsx fájlokat is támogatja.
+**Milyen Excel formátumokat támogat az Aspose.Cells?**  
+Többek között az .xls és .xlsx fájlokat is támogatja.
 
-3. **Hogyan kezeljem hatékonyan a nagy adathalmazokat?**
-   - Használjon streameket a memóriahasználat hatékony kezeléséhez.
+**Hogyan kezeljem hatékonyan a nagy adathalmazokat?**  
+Használjon streameket a memóriahasználat hatékony kezeléséhez.
 
-4. **Az Aspose.Cells kompatibilis az összes Java verzióval?**
-   - JDK 8-as vagy újabb verzióval működik a legjobban.
+**Az Aspose.Cells kompatibilis az összes Java verzióval?**  
+JDK 8-as vagy újabb verzióval működik a legjobban.
 
-5. **Mi van, ha az Excel fájlom jelszóval védett?**
-   - Az Aspose.Cells a megfelelő metódushívásokkal oldhatja fel a fájlok zárolását.
+**Mi van, ha az Excel fájlom jelszóval védett?**  
+Az Aspose.Cells a megfelelő metódushívásokkal oldhatja fel a fájlok zárolását.
 
 Részletesebb információkért lásd a [Aspose dokumentáció](https://reference.aspose.com/cells/java/) és fedezzen fel további forrásokat, hogy bővítse ismereteit erről a hatékony könyvtárról.

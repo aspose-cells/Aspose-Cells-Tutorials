@@ -171,16 +171,20 @@ Du har nu bemästrat uppdatering av RTF-celler med Aspose.Cells för .NET. Den h
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Cells för .NET?**
-   - Ett bibliotek utformat för att skapa, manipulera och konvertera Excel-filer programmatiskt med hjälp av C#.
-2. **Kan jag använda Aspose.Cells utan licens?**
-   - Ja, men med begränsningar. Skaffa en tillfällig eller fullständig licens för obegränsad åtkomst till alla funktioner.
-3. **Hur installerar jag Aspose.Cells i mitt projekt?**
-   - Använd .NET CLI: `dotnet add package Aspose.Cells` eller pakethanteraren: `NuGet\Install-Package Aspose.Cells`.
-4. **Vilka är några vanliga problem när man uppdaterar RTF-celler?**
-   - Glömmer att tillämpa ändringar med hjälp av `SetCharacters()` är ett vanligt förbiseende.
-5. **Hur kan jag optimera prestandan med stora Excel-filer?**
-   - Använd batchbehandling och säkerställ korrekt resurshantering genom att kassera föremål efter användning.
+**Vad är Aspose.Cells för .NET?**  
+Ett bibliotek utformat för att skapa, manipulera och konvertera Excel-filer programmatiskt med hjälp av C#.
+
+**Kan jag använda Aspose.Cells utan licens?**  
+Ja, men med begränsningar. Skaffa en tillfällig eller fullständig licens för obegränsad åtkomst till alla funktioner.
+
+**Hur installerar jag Aspose.Cells i mitt projekt?**  
+Använd .NET CLI: `dotnet add package Aspose.Cells` eller pakethanteraren: `NuGet\Install-Package Aspose.Cells`.
+
+**Vilka är några vanliga problem när man uppdaterar RTF-celler?**  
+Glömmer att tillämpa ändringar med hjälp av `SetCharacters()` är ett vanligt förbiseende.
+
+**Hur kan jag optimera prestandan med stora Excel-filer?**  
+Använd batchbehandling och säkerställ korrekt resurshantering genom att kassera föremål efter användning.
 
 ## Resurser
 

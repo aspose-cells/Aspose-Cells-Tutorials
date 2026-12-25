@@ -142,20 +142,20 @@ As next steps, experiment with different cultures or explore additional features
 
 ## FAQ Section
 
-1. **What if I encounter errors with culture strings?**
-   - Double-check the region codes and ensure they align with .NET’s `CultureInfo` standards.
+**What if I encounter errors with culture strings?**  
+Double-check the region codes and ensure they align with .NET’s `CultureInfo` standards.
 
-2. **Can I use this method for non-numeric data?**
-   - While this guide focuses on numbers, similar principles apply to other regional formats like dates.
+**Can I use this method for non-numeric data?**  
+While this guide focuses on numbers, similar principles apply to other regional formats like dates.
 
-3. **Is there a limit to how many workbooks I can process at once?**
-   - Performance depends on system resources; however, Aspose.Cells is optimized for handling large datasets efficiently.
+**Is there a limit to how many workbooks I can process at once?**  
+Performance depends on system resources; however, Aspose.Cells is optimized for handling large datasets efficiently.
 
-4. **What are some common pitfalls when setting CultureInfo?**
-   - Misconfiguring the `NumberFormat` or `DateTimeFormat` properties can lead to incorrect data parsing.
+**What are some common pitfalls when setting CultureInfo?**  
+Misconfiguring the `NumberFormat` or `DateTimeFormat` properties can lead to incorrect data parsing.
 
-5. **How do I handle unsupported file formats?**
-   - Ensure your input files are in a format supported by Aspose.Cells, such as Excel or HTML.
+**How do I handle unsupported file formats?**  
+Ensure your input files are in a format supported by Aspose.Cells, such as Excel or HTML.
 
 ## Resources
 

@@ -151,20 +151,20 @@ Klaar voor de volgende stap? Ontdek meer functies van Aspose.Cells of integreer 
 
 ## FAQ-sectie
 
-1. **Hoe installeer ik Aspose.Cells voor .NET?**
-   - Gebruik de NuGet-pakketbeheerder of .NET CLI-opdrachten zoals beschreven in het installatiegedeelte.
+**Hoe installeer ik Aspose.Cells voor .NET?**  
+Gebruik de NuGet-pakketbeheerder of .NET CLI-opdrachten zoals beschreven in het installatiegedeelte.
 
-2. **Kan ik velden groeperen op aangepaste perioden met behulp van Aspose.Cells?**
-   - Ja, geef een tijdsperiode op door de `DateTime` lijst met bereik- en groeperingstypen.
+**Kan ik velden groeperen op aangepaste perioden met behulp van Aspose.Cells?**  
+Ja, geef een tijdsperiode op door de `DateTime` lijst met bereik- en groeperingstypen.
 
-3. **Wat moet ik doen als mijn draaitabel niet goed wordt vernieuwd?**
-   - Zorg ervoor dat `RefreshDataFlag` wordt ingesteld op true voordat de gegevens worden vernieuwd en daarna opnieuw worden berekend.
+**Wat moet ik doen als mijn draaitabel niet goed wordt vernieuwd?**  
+Zorg ervoor dat `RefreshDataFlag` wordt ingesteld op true voordat de gegevens worden vernieuwd en daarna opnieuw worden berekend.
 
-4. **Is er een manier om dit toe te passen in batchverwerkingsscenario's?**
-   - Verwerk meerdere Excel-bestanden of werkbladen iteratief binnen dezelfde toepassingslogica.
+**Is er een manier om dit toe te passen in batchverwerkingsscenario's?**  
+Verwerk meerdere Excel-bestanden of werkbladen iteratief binnen dezelfde toepassingslogica.
 
-5. **Waar kan ik ondersteuning krijgen als ik problemen ondervind?**
-   - Bezoek het officiële ondersteuningsforum van Aspose voor hulp bij eventuele technische problemen.
+**Waar kan ik ondersteuning krijgen als ik problemen ondervind?**  
+Bezoek het officiële ondersteuningsforum van Aspose voor hulp bij eventuele technische problemen.
 
 ## Bronnen
 

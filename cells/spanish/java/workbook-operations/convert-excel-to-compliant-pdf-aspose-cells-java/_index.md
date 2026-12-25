@@ -176,17 +176,17 @@ Ya aprendió a configurar y usar Aspose.Cells para Java para convertir libros de
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es la conformidad con PDF/A?**
-   - La conformidad con PDF/A garantiza que los documentos cumplan con los estándares de conservación a largo plazo, lo que los hace adecuados para el archivo.
+**¿Qué es la conformidad con PDF/A?**  
+La conformidad con PDF/A garantiza que los documentos cumplan con los estándares de conservación a largo plazo, lo que los hace adecuados para el archivo.
 
-2. **¿Puedo convertir varios archivos de Excel a la vez usando Aspose.Cells?**
-   - Sí, puede recorrer un directorio de archivos de Excel y aplicar una lógica de conversión similar a cada uno.
+**¿Puedo convertir varios archivos de Excel a la vez usando Aspose.Cells?**  
+Sí, puede recorrer un directorio de archivos de Excel y aplicar una lógica de conversión similar a cada uno.
 
-3. **¿Cuáles son los problemas comunes al guardar archivos PDF con Aspose.Cells?**
-   - Los problemas comunes incluyen rutas de archivos incorrectas u opciones de guardado mal configuradas que provocan errores durante la conversión.
+**¿Cuáles son los problemas comunes al guardar archivos PDF con Aspose.Cells?**  
+Los problemas comunes incluyen rutas de archivos incorrectas u opciones de guardado mal configuradas que provocan errores durante la conversión.
 
-4. **¿Cómo manejo conjuntos de datos grandes en Excel usando Aspose.Cells?**
-   - Utilice las API de transmisión y optimice la configuración de memoria para obtener un mejor rendimiento.
+**¿Cómo manejo conjuntos de datos grandes en Excel usando Aspose.Cells?**  
+Utilice las API de transmisión y optimice la configuración de memoria para obtener un mejor rendimiento.
 
-5. **¿Dónde puedo encontrar más información sobre los diferentes estándares PDF/A?**
-   - Puedes explorar el [Organización Internacional de Normalización (ISO)](https://www.iso.org/standards.html) Sitio web para obtener documentación detallada sobre los distintos niveles de cumplimiento de PDF/A.
+**¿Dónde puedo encontrar más información sobre los diferentes estándares PDF/A?**  
+Puedes explorar el [Organización Internacional de Normalización (ISO)](https://www.iso.org/standards.html) Sitio web para obtener documentación detallada sobre los distintos niveles de cumplimiento de PDF/A.

@@ -144,16 +144,20 @@ Megtanultad, hogyan találhatod meg hatékonyan egy XML-térkép gyökérelemén
 
 ## GYIK szekció
 
-1. **Mi az XML Map gyökérelem nevének megkeresésének elsődleges haszna?**
-   - Segít a fő csomópont azonosításában és azzal való együttműködésben, megkönnyítve az adatintegrációs és -manipulációs feladatokat.
-2. **Ki tudok nyerni több XML-megfeleltetést egyetlen Excel-fájlból?**
-   - Igen, iterálhatsz újra és újra `workbook.Worksheets.XmlMaps` hogy hozzáférjen az összes elérhető térképhez.
-3. **Az Aspose.Cells for .NET csak Windows környezetekkel kompatibilis?**
-   - Nem, támogatja a platformfüggetlen fejlesztést a .NET Core-ral, így Linuxon és macOS-en is működőképes.
-4. **Hogyan kezelhetek nagy Excel fájlokat teljesítményromlás nélkül?**
-   - Alkalmazza a memóriakezelés ajánlott gyakorlatait, és fontolja meg az adatok kisebb kötegekben történő feldolgozását.
-5. **Hol kaphatok támogatást, ha problémákba ütközöm?**
-   - Aspose's [Támogatási fórum](https://forum.aspose.com/c/cells/9) nagyszerű forrás a hibakereséshez és tanácsadáshoz.
+**Mi az XML Map gyökérelem nevének megkeresésének elsődleges haszna?**  
+Segít a fő csomópont azonosításában és azzal való együttműködésben, megkönnyítve az adatintegrációs és -manipulációs feladatokat.
+
+**Ki tudok nyerni több XML-megfeleltetést egyetlen Excel-fájlból?**  
+Igen, iterálhatsz újra és újra `workbook.Worksheets.XmlMaps` hogy hozzáférjen az összes elérhető térképhez.
+
+**Az Aspose.Cells for .NET csak Windows környezetekkel kompatibilis?**  
+Nem, támogatja a platformfüggetlen fejlesztést a .NET Core-ral, így Linuxon és macOS-en is működőképes.
+
+**Hogyan kezelhetek nagy Excel fájlokat teljesítményromlás nélkül?**  
+Alkalmazza a memóriakezelés ajánlott gyakorlatait, és fontolja meg az adatok kisebb kötegekben történő feldolgozását.
+
+**Hol kaphatok támogatást, ha problémákba ütközöm?**  
+Aspose's [Támogatási fórum](https://forum.aspose.com/c/cells/9) nagyszerű forrás a hibakereséshez és tanácsadáshoz.
 
 ## Erőforrás
 - **Dokumentáció**Részletes útmutatók itt: [Aspose dokumentáció](https://reference.aspose.com/cells/net/)

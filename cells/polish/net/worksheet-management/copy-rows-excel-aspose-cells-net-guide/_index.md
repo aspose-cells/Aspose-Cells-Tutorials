@@ -160,16 +160,20 @@ Zachęcamy do wypróbowania tego rozwiązania i sprawdzenia, jak może ono pasow
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Cells dla .NET?**
-   - Biblioteka umożliwiająca zarządzanie plikami Excel w aplikacjach .NET.
-2. **Czy mogę stosować tę metodę w przypadku dużych plików Excela?**
-   - Tak, ale weź pod uwagę omówione strategie optymalizacji wydajności.
-3. **Jak radzić sobie z wyjątkami podczas kopiowania wierszy?**
-   - Wdrożenie bloków try-catch w celu sprawnego zarządzania potencjalnymi błędami.
-4. **Czy Aspose.Cells wymaga licencji?**
-   - Dostępna jest bezpłatna wersja próbna; do użytkowania w środowisku produkcyjnym wymagany jest zakup lub licencja tymczasowa.
-5. **Czy mogę kopiować wiersze pomiędzy różnymi arkuszami kalkulacyjnymi?**
-   - Tak, poprzez określenie arkusza docelowego w kodzie.
+**Czym jest Aspose.Cells dla .NET?**  
+Biblioteka umożliwiająca zarządzanie plikami Excel w aplikacjach .NET.
+
+**Czy mogę stosować tę metodę w przypadku dużych plików Excela?**  
+Tak, ale weź pod uwagę omówione strategie optymalizacji wydajności.
+
+**Jak radzić sobie z wyjątkami podczas kopiowania wierszy?**  
+Wdrożenie bloków try-catch w celu sprawnego zarządzania potencjalnymi błędami.
+
+**Czy Aspose.Cells wymaga licencji?**  
+Dostępna jest bezpłatna wersja próbna; do użytkowania w środowisku produkcyjnym wymagany jest zakup lub licencja tymczasowa.
+
+**Czy mogę kopiować wiersze pomiędzy różnymi arkuszami kalkulacyjnymi?**  
+Tak, poprzez określenie arkusza docelowego w kodzie.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/)

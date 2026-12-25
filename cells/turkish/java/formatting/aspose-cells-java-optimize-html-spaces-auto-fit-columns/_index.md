@@ -182,16 +182,21 @@ Java için Aspose.Cells'i uygulayarak, HTML alanlarını etkili bir şekilde yö
 Java projelerinizi bir üst seviyeye taşımaya hazır mısınız? Bu çözümleri bugün uygulamaya çalışın ve veri işlemenizde yarattıkları farkı görün!
 
 ## SSS Bölümü
-1. **Java için Aspose.Cells ne için kullanılır?**
-   - Java uygulamaları içerisinde Excel dosyaları oluşturmak, değiştirmek ve dönüştürmek için tasarlanmış bir kütüphanedir.
-2. **Aspose.Cells ile büyük çalışma kitaplarını nasıl yönetebilirim?**
-   - Verileri daha küçük parçalar halinde işleyerek veya JVM yığın boyutunu artırarak bellek kullanımını optimize edin.
-3. **Lisans satın almadan Aspose.Cells'i kullanabilir miyim?**
-   - Evet, işlevselliğini keşfetmek için ücretsiz denemeyle başlayabilirsiniz, ancak uzun vadeli ticari kullanım için satın alma yapmanız gerekir.
-4. **Java kullanarak HTML'den gereksiz boşlukları nasıl kaldırabilirim?**
-   - Kullanmak `HtmlLoadOptions` ve ayarla `deleteRedundantSpaces(true)` HTML içeriğinizi bir Aspose.Cells Çalışma Kitabı'na yüklerken.
-5. **Otomatik ayarlı kolonlar performansı etkiler mi?**
-   - Otomatik uyum, büyük veri kümeleri için kaynak yoğun olabilir, bu nedenle veri boyutunuza göre bunu dikkatli kullanın.
+
+**Java için Aspose.Cells ne için kullanılır?**  
+Java uygulamaları içerisinde Excel dosyaları oluşturmak, değiştirmek ve dönüştürmek için tasarlanmış bir kütüphanedir.
+
+**Aspose.Cells ile büyük çalışma kitaplarını nasıl yönetebilirim?**  
+Verileri daha küçük parçalar halinde işleyerek veya JVM yığın boyutunu artırarak bellek kullanımını optimize edin.
+
+**Lisans satın almadan Aspose.Cells'i kullanabilir miyim?**  
+Evet, işlevselliğini keşfetmek için ücretsiz denemeyle başlayabilirsiniz, ancak uzun vadeli ticari kullanım için satın alma yapmanız gerekir.
+
+**Java kullanarak HTML'den gereksiz boşlukları nasıl kaldırabilirim?**  
+Kullanmak `HtmlLoadOptions` ve ayarla `deleteRedundantSpaces(true)` HTML içeriğinizi bir Aspose.Cells Çalışma Kitabı'na yüklerken.
+
+**Otomatik ayarlı kolonlar performansı etkiler mi?**  
+Otomatik uyum, büyük veri kümeleri için kaynak yoğun olabilir, bu nedenle veri boyutunuza göre bunu dikkatli kullanın.
 
 ## Kaynaklar
 - [Aspose.Cells Java Belgeleri](https://reference.aspose.com/cells/java/)

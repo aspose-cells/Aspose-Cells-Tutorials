@@ -169,16 +169,21 @@ Azok számára, akik tovább szeretnék bővíteni tudásukat, érdemes lehet me
 Készen állsz, hogy HTML-fájljaidat Excel-munkafüzetekké konvertáld? Látogass el ide: [Aspose weboldala](https://purchase.aspose.com/buy) és szerezz ideiglenes licencet az Aspose.Cells kipróbálásához még ma!
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells .NET-hez?**  
-   Egy robusztus függvénytár, amely lehetővé teszi Excel-fájlok létrehozását, módosítását és konvertálását .NET-alkalmazásokban.
-2. **Használhatom ezt a HTML-en kívül más adatformátumokkal is?**  
-   Igen, az Aspose.Cells számos fájlformátumot támogat, beleértve a CSV, PDF, JSON és egyebeket.
-3. **Vannak-e költségek az Aspose.Cells for .NET használatának?**  
-   Bár ingyenes próbaverzió áll rendelkezésre, a hosszú távú használathoz licenc vásárlása szükséges.
-4. **Hogyan kezeljem a nagy HTML fájlokat?**  
-   Optimalizáld a kódodat a memória hatékony kezelése érdekében, és ha szükséges, fontold meg a fájl darabokban történő feldolgozását.
-5. **Testreszabhatom az adatok HTML-fájlból való betöltésének módját?**  
-   Igen, a használatával `HtmlLoadOptions`, a betöltési folyamatot az igényeidhez igazíthatod.
+
+**Mi az Aspose.Cells .NET-hez?**  
+Egy robusztus függvénytár, amely lehetővé teszi Excel-fájlok létrehozását, módosítását és konvertálását .NET-alkalmazásokban.
+
+**Használhatom ezt a HTML-en kívül más adatformátumokkal is?**  
+Igen, az Aspose.Cells számos fájlformátumot támogat, beleértve a CSV, PDF, JSON és egyebeket.
+
+**Vannak-e költségek az Aspose.Cells for .NET használatának?**  
+Bár ingyenes próbaverzió áll rendelkezésre, a hosszú távú használathoz licenc vásárlása szükséges.
+
+**Hogyan kezeljem a nagy HTML fájlokat?**  
+Optimalizáld a kódodat a memória hatékony kezelése érdekében, és ha szükséges, fontold meg a fájl darabokban történő feldolgozását.
+
+**Testreszabhatom az adatok HTML-fájlból való betöltésének módját?**  
+Igen, a használatával `HtmlLoadOptions`, a betöltési folyamatot az igényeidhez igazíthatod.
 
 ## Erőforrás
 - [Aspose.Cells .NET dokumentáció](https://reference.aspose.com/cells/net/)

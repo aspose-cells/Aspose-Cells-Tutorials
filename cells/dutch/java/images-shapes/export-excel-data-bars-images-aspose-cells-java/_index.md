@@ -181,20 +181,20 @@ In deze tutorial heb je geleerd hoe je Aspose.Cells voor Java kunt gebruiken om 
 
 ## FAQ-sectie
 
-1. **Hoe installeer ik Aspose.Cells voor een ander projecttype?**
-   - Raadpleeg de installatiehandleidingen van Maven/Gradle en pas deze aan op basis van uw buildtool.
+**Hoe installeer ik Aspose.Cells voor een ander projecttype?**  
+Raadpleeg de installatiehandleidingen van Maven/Gradle en pas deze aan op basis van uw buildtool.
 
-2. **Kan ik gegevensbalken exporteren naar andere formaten dan PNG?**
-   - Ja, aanpassen `ImageOrPrintOptions` om andere ondersteunde afbeeldingstypen te gebruiken, zoals JPEG of BMP.
+**Kan ik gegevensbalken exporteren naar andere formaten dan PNG?**  
+Ja, aanpassen `ImageOrPrintOptions` om andere ondersteunde afbeeldingstypen te gebruiken, zoals JPEG of BMP.
 
-3. **Wat zijn alternatieven als Aspose.Cells te duur is?**
-   - Overweeg opensourcebibliotheken zoals Apache POI voor basisbewerkingen van Excel.
+**Wat zijn alternatieven als Aspose.Cells te duur is?**  
+Overweeg opensourcebibliotheken zoals Apache POI voor basisbewerkingen van Excel.
 
-4. **Hoe los ik problemen met de zichtbaarheid van de gegevensbalk op?**
-   - Zorg ervoor dat het celbereik dat is opgegeven voor voorwaardelijke opmaak, correct is uitgelijnd en numerieke waarden bevat.
+**Hoe los ik problemen met de zichtbaarheid van de gegevensbalk op?**  
+Zorg ervoor dat het celbereik dat is opgegeven voor voorwaardelijke opmaak, correct is uitgelijnd en numerieke waarden bevat.
 
-5. **Kan ik meerdere soorten voorwaardelijke opmaak toepassen?**
-   - Absoluut, Aspose.Cells ondersteunt het stapelen van verschillende formaten op dezelfde cel of hetzelfde bereik.
+**Kan ik meerdere soorten voorwaardelijke opmaak toepassen?**  
+Absoluut, Aspose.Cells ondersteunt het stapelen van verschillende formaten op dezelfde cel of hetzelfde bereik.
 
 ## Bronnen
 

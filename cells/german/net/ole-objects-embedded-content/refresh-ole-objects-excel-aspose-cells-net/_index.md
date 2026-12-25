@@ -136,20 +136,20 @@ Sind Sie bereit, diese Lösung in die Tat umzusetzen? Setzen Sie sie in Ihrem n�
 
 ## FAQ-Bereich (H2)
 
-1. **Was ist Aspose.Cells für .NET?**
-   - Es handelt sich um eine Bibliothek, die umfangreiche Funktionen zur programmgesteuerten Bearbeitung von Excel-Dateien bietet.
+**Was ist Aspose.Cells für .NET?**  
+Es handelt sich um eine Bibliothek, die umfangreiche Funktionen zur programmgesteuerten Bearbeitung von Excel-Dateien bietet.
 
-2. **Kann ich mehrere OLE-Objekte gleichzeitig aktualisieren?**
-   - Ja, Sie können iterieren über die `OleObjects` Sammlung zum Festlegen der `AutoLoad` Eigenschaft für jedes Objekt einzeln.
+**Kann ich mehrere OLE-Objekte gleichzeitig aktualisieren?**  
+Ja, Sie können iterieren über die `OleObjects` Sammlung zum Festlegen der `AutoLoad` Eigenschaft für jedes Objekt einzeln.
 
-3. **Ist Aspose.Cells mit allen Excel-Versionen kompatibel?**
-   - Es unterstützt eine Vielzahl von Excel-Formaten. Überprüfen Sie jedoch immer die Kompatibilität mit Ihrer spezifischen Version.
+**Ist Aspose.Cells mit allen Excel-Versionen kompatibel?**  
+Es unterstützt eine Vielzahl von Excel-Formaten. Überprüfen Sie jedoch immer die Kompatibilität mit Ihrer spezifischen Version.
 
-4. **Wie gehe ich mit Fehlern bei der Arbeit mit OLE-Objekten um?**
-   - Implementieren Sie eine robuste Fehlerbehandlung mithilfe von Try-Catch-Blöcken, um Ausnahmen ordnungsgemäß zu verwalten.
+**Wie gehe ich mit Fehlern bei der Arbeit mit OLE-Objekten um?**  
+Implementieren Sie eine robuste Fehlerbehandlung mithilfe von Try-Catch-Blöcken, um Ausnahmen ordnungsgemäß zu verwalten.
 
-5. **Welche Probleme treten häufig beim Aktualisieren von OLE-Objekten auf?**
-   - Zu den häufigsten Problemen zählen falsche Dateipfade und Berechtigungen, die durch gründliche Validierungsprüfungen behoben werden können.
+**Welche Probleme treten häufig beim Aktualisieren von OLE-Objekten auf?**  
+Zu den häufigsten Problemen zählen falsche Dateipfade und Berechtigungen, die durch gründliche Validierungsprüfungen behoben werden können.
 
 ## Ressourcen
 

@@ -163,16 +163,20 @@ Rozważ skorzystanie z bardziej zaawansowanych opcji filtrowania lub zintegrowan
 
 ## Sekcja FAQ
 
-1. **Jak zainstalować Aspose.Cells dla .NET?**
-   - Użyj Menedżera pakietów NuGet lub interfejsu wiersza poleceń .NET, jak pokazano powyżej.
-2. **Czy mogę filtrować dane w wielu kolumnach jednocześnie?**
-   - Tak, możesz stosować filtry w różnych kolumnach, określając ich odpowiednie zakresy i warunki.
-3. **Co się stanie, jeśli mój zakres przekroczy liczbę dostępnych wierszy arkusza kalkulacyjnego?**
-   - Aby uniknąć błędów, upewnij się, że podany zakres mieści się w wymiarach bieżącego arkusza kalkulacyjnego.
-4. **Jak uzyskać bezpłatną licencję próbną na Aspose.Cells?**
-   - Wejdź na oficjalną stronę internetową i poproś o tymczasową licencję w celach ewaluacyjnych.
-5. **Czy można cofnąć zmiany, jeśli coś pójdzie nie tak?**
-   - Tak, wykonuj kopie zapasowe skoroszytów przed zastosowaniem filtrów lub innych modyfikacji.
+**Jak zainstalować Aspose.Cells dla .NET?**  
+Użyj Menedżera pakietów NuGet lub interfejsu wiersza poleceń .NET, jak pokazano powyżej.
+
+**Czy mogę filtrować dane w wielu kolumnach jednocześnie?**  
+Tak, możesz stosować filtry w różnych kolumnach, określając ich odpowiednie zakresy i warunki.
+
+**Co się stanie, jeśli mój zakres przekroczy liczbę dostępnych wierszy arkusza kalkulacyjnego?**  
+Aby uniknąć błędów, upewnij się, że podany zakres mieści się w wymiarach bieżącego arkusza kalkulacyjnego.
+
+**Jak uzyskać bezpłatną licencję próbną na Aspose.Cells?**  
+Wejdź na oficjalną stronę internetową i poproś o tymczasową licencję w celach ewaluacyjnych.
+
+**Czy można cofnąć zmiany, jeśli coś pójdzie nie tak?**  
+Tak, wykonuj kopie zapasowe skoroszytów przed zastosowaniem filtrów lub innych modyfikacji.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/cells/net/)

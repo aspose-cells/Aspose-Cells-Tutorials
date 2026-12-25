@@ -144,22 +144,20 @@ Puede agregar más series llamando a `chart.getNSeries().add("C2:C6", true)` y c
 ### ¿Dónde puedo encontrar más recursos y ejemplos para Aspose.Cells for Java?
 Explore la documentación completa en la referencia de la API de Aspose.Cells Java: [Aspose.Cells Java API reference](https://reference.aspose.com/cells/java/).
 
-## Preguntas frecuentes
+### ¿Cómo establezco el rango de datos del gráfico para un gráfico de cascada financiero?
+Use el método `add` en la serie del gráfico, pasando el rango de celdas que contiene sus valores, por ejemplo, `"B2:B6"`.
 
-**Q: ¿Cómo establezco el rango de datos del gráfico para un gráfico de cascada financiero?**  
-A: Use el método `add` en la serie del gráfico, pasando el rango de celdas que contiene sus valores, por ejemplo, `"B2:B6"`.
+### ¿Puedo exportar el libro de trabajo a PDF en lugar de XLSX?
+Sí, llame a `workbook.save("WaterfallChart.pdf", SaveFormat.PDF);` para generar una versión PDF.
 
-**Q: ¿Puedo exportar el libro de trabajo a PDF en lugar de XLSX?**  
-A: Sí, llame a `workbook.save("WaterfallChart.pdf", SaveFormat.PDF);` para generar una versión PDF.
+### ¿Qué pasa si necesito crear un gráfico de cascada con más categorías?
+Amplíe el rango de datos tanto en la columna de valores como en la columna de categorías, luego actualice las llamadas `add` y `setCategoryData` en consecuencia.
 
-**Q: ¿Qué pasa si necesito crear un gráfico de cascada con más categorías?**  
-A: Amplíe el rango de datos tanto en la columna de valores como en la columna de categorías, luego actualice las llamadas `add` y `setCategoryData` en consecuencia.
+### ¿Hay una forma de formatear automáticamente las barras positivas y negativas?
+Itere a través de la colección `Series` y establezca el color `FillFormat` según el signo de cada valor; Aspose.Cells le permite aplicar formato condicional programáticamente.
 
-**Q: ¿Hay una forma de formatear automáticamente las barras positivas y negativas?**  
-A: Itere a través de la colección `Series` y establezca el color `FillFormat` según el signo de cada valor; Aspose.Cells le permite aplicar formato condicional programáticamente.
-
-**Q: ¿Aspose.Cells admite actualizaciones dinámicas de datos para los gráficos?**  
-A: Sí. Después de modificar los valores de las celdas, simplemente vuelva a guardar el libro de trabajo; el gráfico reflejará los nuevos datos automáticamente.
+### ¿Aspose.Cells admite actualizaciones dinámicas de datos para los gráficos?
+Sí. Después de modificar los valores de las celdas, simplemente vuelva a guardar el libro de trabajo; el gráfico reflejará los nuevos datos automáticamente.
 
 ---
 

@@ -162,16 +162,20 @@ workbook.save("TAHorizontal_out.xls");
 
 ## 常見問題部分
 
-1. **如何安裝 Aspose.Cells for Java？**
-   - 使用 Maven 或 Gradle 依賴項，如上所示。
-2. **我可以使用 Aspose.Cells 垂直對齊文字嗎？**
-   - 是的，使用 `setVerticalAlignment` 方法與適當的對齊類型。
-3. **如果 Excel 檔案無法正確儲存怎麼辦？**
-   - 確保您具有寫入權限並檢查程式碼中是否存在任何異常。
-4. **我可以建立的工作表數量有限制嗎？**
-   - Aspose.Cells 每個工作簿最多支援 1,048,576 張工作表。
-5. **如何使用 Aspose.Cells 處理大型資料集？**
-   - 使用批次並優化記憶體設定以獲得更好的效能。
+**如何安裝 Aspose.Cells for Java？**  
+使用 Maven 或 Gradle 依賴項，如上所示。
+
+**我可以使用 Aspose.Cells 垂直對齊文字嗎？**  
+是的，使用 `setVerticalAlignment` 方法與適當的對齊類型。
+
+**如果 Excel 檔案無法正確儲存怎麼辦？**  
+確保您具有寫入權限並檢查程式碼中是否存在任何異常。
+
+**我可以建立的工作表數量有限制嗎？**  
+Aspose.Cells 每個工作簿最多支援 1,048,576 張工作表。
+
+**如何使用 Aspose.Cells 處理大型資料集？**  
+使用批次並優化記憶體設定以獲得更好的效能。
 
 ## 資源
 

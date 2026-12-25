@@ -141,16 +141,21 @@ Ebben az oktatóanyagban megtanultad, hogyan tölthetsz be egy Excel-fájlt, hog
 **Következő lépések**Próbálja meg integrálni ezeket a funkciókat egy nagyobb alkalmazásba, vagy fedezze fel az Aspose.Cells által kínált további lehetőségeket.
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells .NET-hez?**
-   - Hatékony függvénykönyvtár Excel-fájlok kezeléséhez .NET alkalmazásokban.
-2. **Használhatom az Aspose.Cells-t Javával?**
-   - Ez az oktatóanyag az Aspose.Cells .NET-hez való használatára összpontosít, de a könyvtár Javát is támogatja.
-3. **Hogyan kezeljem a nagy Excel fájlokat?**
-   - Használjon adatfolyamokat és optimalizálja a memóriahasználatot a teljesítményszempontok részben leírtak szerint.
-4. **Van az Aspose.Cells ingyenes verziója?**
-   - Korlátozásokkal rendelkező próbaverzió érhető el. Fontolja meg ideiglenes vagy teljes licenc beszerzését a hosszabb használat érdekében.
-5. **Hol kaphatok támogatást, ha problémákba ütközöm?**
-   - Látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9) segítségért.
+
+**Mi az Aspose.Cells .NET-hez?**  
+Hatékony függvénykönyvtár Excel-fájlok kezeléséhez .NET alkalmazásokban.
+
+**Használhatom az Aspose.Cells-t Javával?**  
+Ez az oktatóanyag az Aspose.Cells .NET-hez való használatára összpontosít, de a könyvtár Javát is támogatja.
+
+**Hogyan kezeljem a nagy Excel fájlokat?**  
+Használjon adatfolyamokat és optimalizálja a memóriahasználatot a teljesítményszempontok részben leírtak szerint.
+
+**Van az Aspose.Cells ingyenes verziója?**  
+Korlátozásokkal rendelkező próbaverzió érhető el. Fontolja meg ideiglenes vagy teljes licenc beszerzését a hosszabb használat érdekében.
+
+**Hol kaphatok támogatást, ha problémákba ütközöm?**  
+Látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9) segítségért.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells .NET dokumentáció](https://reference.aspose.com/cells/net/)

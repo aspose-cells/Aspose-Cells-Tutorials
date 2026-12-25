@@ -198,20 +198,20 @@ Gotowy do wdrożenia tych rozwiązań? Zanurz się w dokumentacji dostarczonej p
 
 ## Sekcja FAQ
 
-1. **Jak obsługiwać duże pliki Excela za pomocą Aspose.Cells?**  
-   Korzystaj z interfejsów API przesyłania strumieniowego lub przetwarzaj dane w blokach, aby efektywnie zarządzać pamięcią.
+**Jak obsługiwać duże pliki Excela za pomocą Aspose.Cells?**  
+Korzystaj z interfejsów API przesyłania strumieniowego lub przetwarzaj dane w blokach, aby efektywnie zarządzać pamięcią.
 
-2. **Czy mogę eksportować wiele arkuszy kalkulacyjnych jednocześnie?**  
-   Tak, powtórz `WorksheetCollection` i zastosuj ustawienia indywidualnie.
+**Czy mogę eksportować wiele arkuszy kalkulacyjnych jednocześnie?**  
+Tak, powtórz `WorksheetCollection` i zastosuj ustawienia indywidualnie.
 
-3. **Co zrobić, jeśli obszar wydruku zostanie wyeksportowany nieprawidłowo?**  
-   Przed zapisaniem sprawdź jeszcze raz składnię zakresu i upewnij się, że jest ona poprawnie ustawiona.
+**Co zrobić, jeśli obszar wydruku zostanie wyeksportowany nieprawidłowo?**  
+Przed zapisaniem sprawdź jeszcze raz składnię zakresu i upewnij się, że jest ona poprawnie ustawiona.
 
-4. **Czy Aspose.Cells jest kompatybilny ze wszystkimi formatami Excela?**  
-   Tak, obsługuje różne formaty, takie jak XLS, XLSX, CSV i inne.
+**Czy Aspose.Cells jest kompatybilny ze wszystkimi formatami Excela?**  
+Tak, obsługuje różne formaty, takie jak XLS, XLSX, CSV i inne.
 
-5. **Gdzie mogę znaleźć dodatkowe przykłady dla Aspose.Cells Java?**  
-   Odwiedź [oficjalna dokumentacja](https://reference.aspose.com/cells/java/) lub przejrzyj przykłady kodu na ich stronie [Repozytorium GitHub](https://github.com/aspose-cells/Aspose.Cells-for-Java).
+**Gdzie mogę znaleźć dodatkowe przykłady dla Aspose.Cells Java?**  
+Odwiedź [oficjalna dokumentacja](https://reference.aspose.com/cells/java/) lub przejrzyj przykłady kodu na ich stronie [Repozytorium GitHub](https://github.com/aspose-cells/Aspose.Cells-for-Java).
 
 ## Zasoby
 

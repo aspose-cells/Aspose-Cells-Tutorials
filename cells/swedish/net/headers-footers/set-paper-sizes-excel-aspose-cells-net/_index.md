@@ -177,16 +177,21 @@ den här handledningen har du lärt dig hur du ställer in och visar olika pappe
 **Uppmaning till handling**Försök att implementera den här lösningen i ditt nästa projekt och upplev den sömlösa integrationen av anpassning av pappersstorlek!
 
 ## FAQ-sektion
-1. **Vad är Aspose.Cells?**
-   - Ett bibliotek för att hantera Excel-filer programmatiskt, med avancerade hanteringsmöjligheter.
-2. **Kan jag ställa in anpassade pappersstorlekar som inte listas här?**
-   - Ja, genom att använda `CustomPaperSize` i `PageSetup`.
-3. **Hur hanterar jag stora arbetsböcker effektivt?**
-   - Ladda endast nödvändiga arbetsblad och använd Asposes minneshanteringsfunktioner.
-4. **Vilka är fördelarna med att använda Aspose.Cells för .NET?**
-   - Det förenklar hanteringen av Excel-filer, stöder flera format och säkerställer hög prestanda.
-5. **Var kan jag hitta mer dokumentation om Aspose.Cells?**
-   - Besök [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/) för omfattande guider och exempel.
+
+**Vad är Aspose.Cells?**  
+Ett bibliotek för att hantera Excel-filer programmatiskt, med avancerade hanteringsmöjligheter.
+
+**Kan jag ställa in anpassade pappersstorlekar som inte listas här?**  
+Ja, genom att använda `CustomPaperSize` i `PageSetup`.
+
+**Hur hanterar jag stora arbetsböcker effektivt?**  
+Ladda endast nödvändiga arbetsblad och använd Asposes minneshanteringsfunktioner.
+
+**Vilka är fördelarna med att använda Aspose.Cells för .NET?**  
+Det förenklar hanteringen av Excel-filer, stöder flera format och säkerställer hög prestanda.
+
+**Var kan jag hitta mer dokumentation om Aspose.Cells?**  
+Besök [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/) för omfattande guider och exempel.
 
 ## Resurser
 - **Dokumentation**: [Aspose.Cells .NET-referens](https://reference.aspose.com/cells/net/)

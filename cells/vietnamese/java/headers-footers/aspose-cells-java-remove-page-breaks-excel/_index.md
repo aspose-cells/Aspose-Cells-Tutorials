@@ -119,16 +119,21 @@ vPageBreaks.removeAt(0); // Xóa ngắt trang dọc đầu tiên
 Trong hướng dẫn này, bạn đã học cách quản lý và xóa ngắt trang hiệu quả khỏi các tệp Excel bằng Aspose.Cells Java. Bằng cách làm theo các bước được nêu, bạn có thể tự động hóa các quy trình xử lý tài liệu của mình một cách liền mạch. Để khám phá thêm, hãy cân nhắc tìm hiểu sâu hơn về các tính năng nâng cao hơn của Aspose.Cells hoặc tích hợp nó với các hệ thống khác để có giải pháp mạnh mẽ.
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Cells dành cho Java là gì?**
-   - Một thư viện toàn diện để quản lý và thao tác các tệp Excel theo chương trình trong Java.
-2. **Làm thế nào để xóa nhiều ngắt trang cùng lúc?**
-   - Lặp lại qua `HhoặcizontalPageBreakCollection` or `VerticalPageBreakCollection`, gọi `removeAt()` cho mỗi chỉ mục bạn muốn xóa.
-3. **Aspose.Cells có thể xử lý các tệp Excel lớn một cách hiệu quả không?**
-   - Có, nó được thiết kế để tăng hiệu suất và có thể quản lý hiệu quả các bảng tính có kích thước lớn với các kỹ thuật tối ưu hóa phù hợp.
-4. **Tôi có thể tìm thêm tài liệu về các tính năng của Aspose.Cells ở đâu?**
-   - Ghé thăm [Tài liệu Java Aspose.Cells](https://reference.aspose.com/cells/java/) để biết hướng dẫn chi tiết và tài liệu tham khảo API.
-5. **Có diễn đàn hỗ trợ cộng đồng nào cho các sản phẩm Aspose không?**
-   - Có, bạn có thể truy cập hỗ trợ thông qua [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9).
+
+**Aspose.Cells dành cho Java là gì?**  
+Một thư viện toàn diện để quản lý và thao tác các tệp Excel theo chương trình trong Java.
+
+**Làm thế nào để xóa nhiều ngắt trang cùng lúc?**  
+Lặp lại qua `HhoặcizontalPageBreakCollection` or `VerticalPageBreakCollection`, gọi `removeAt()` cho mỗi chỉ mục bạn muốn xóa.
+
+**Aspose.Cells có thể xử lý các tệp Excel lớn một cách hiệu quả không?**  
+Có, nó được thiết kế để tăng hiệu suất và có thể quản lý hiệu quả các bảng tính có kích thước lớn với các kỹ thuật tối ưu hóa phù hợp.
+
+**Tôi có thể tìm thêm tài liệu về các tính năng của Aspose.Cells ở đâu?**  
+Ghé thăm [Tài liệu Java Aspose.Cells](https://reference.aspose.com/cells/java/) để biết hướng dẫn chi tiết và tài liệu tham khảo API.
+
+**Có diễn đàn hỗ trợ cộng đồng nào cho các sản phẩm Aspose không?**  
+Có, bạn có thể truy cập hỗ trợ thông qua [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9).
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Java Aspose.Cells](https://reference.aspose.com/cells/java/)

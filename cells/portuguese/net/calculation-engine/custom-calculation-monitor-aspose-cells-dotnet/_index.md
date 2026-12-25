@@ -154,20 +154,20 @@ Seguindo este guia, você agora tem as ferramentas para criar uma classe de moni
 
 ## Seção de perguntas frequentes
 
-1. **O que é um monitor de cálculo?**
-   - Uma ferramenta para controlar quando as fórmulas do Excel são recalculadas, permitindo otimizações para células ou planilhas específicas.
+**O que é um monitor de cálculo?**  
+Uma ferramenta para controlar quando as fórmulas do Excel são recalculadas, permitindo otimizações para células ou planilhas específicas.
 
-2. **Como lidar com múltiplas interrupções de celular?**
-   - Estender o `if` condição em `BeforeCalculate` para corresponder células adicionais usando operadores lógicos como `||`.
+**Como lidar com múltiplas interrupções de celular?**  
+Estender o `if` condição em `BeforeCalculate` para corresponder células adicionais usando operadores lógicos como `||`.
 
-3. **O Aspose.Cells pode manipular pastas de trabalho grandes com eficiência?**
-   - Sim, com técnicas adequadas de gerenciamento e otimização de memória.
+**O Aspose.Cells pode manipular pastas de trabalho grandes com eficiência?**  
+Sim, com técnicas adequadas de gerenciamento e otimização de memória.
 
-4. **Onde posso encontrar mais exemplos de uso do Aspose.Cells?**
-   - O [Documentação Aspose](https://reference.aspose.com/cells/net/) fornece guias abrangentes e exemplos de código.
+**Onde posso encontrar mais exemplos de uso do Aspose.Cells?**  
+O [Documentação Aspose](https://reference.aspose.com/cells/net/) fornece guias abrangentes e exemplos de código.
 
-5. **E se minha licença não estiver configurada corretamente?**
-   - Certifique-se de que seu arquivo de licença esteja referenciado corretamente em seu projeto ou solicite uma licença temporária para testes.
+**E se minha licença não estiver configurada corretamente?**  
+Certifique-se de que seu arquivo de licença esteja referenciado corretamente em seu projeto ou solicite uma licença temporária para testes.
 
 ## Recursos
 - **Documentação**: [Documentação do Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

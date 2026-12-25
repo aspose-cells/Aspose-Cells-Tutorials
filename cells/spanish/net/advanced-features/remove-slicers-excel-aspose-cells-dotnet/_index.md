@@ -138,20 +138,20 @@ Explore otras características de Aspose.Cells, como la creación de gráficos d
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es una segmentación de datos en Excel?**
-   - Una segmentación de datos es un filtro visual que permite a los usuarios filtrar datos fácilmente dentro de tablas dinámicas haciendo clic en los elementos que desean incluir o excluir.
+**¿Qué es una segmentación de datos en Excel?**  
+Una segmentación de datos es un filtro visual que permite a los usuarios filtrar datos fácilmente dentro de tablas dinámicas haciendo clic en los elementos que desean incluir o excluir.
 
-2. **¿Puedo eliminar varias segmentaciones de datos a la vez con Aspose.Cells para .NET?**
-   - Sí, iterar sobre el `Slicers` Recopilación y uso de la `Remove` método en un bucle.
+**¿Puedo eliminar varias segmentaciones de datos a la vez con Aspose.Cells para .NET?**  
+Sí, iterar sobre el `Slicers` Recopilación y uso de la `Remove` método en un bucle.
 
-3. **¿Existe algún costo de licencia para utilizar Aspose.Cells para .NET?**
-   - Hay una prueba gratuita disponible; sin embargo, considere adquirir una licencia temporal o completa para obtener funciones ampliadas.
+**¿Existe algún costo de licencia para utilizar Aspose.Cells para .NET?**  
+Hay una prueba gratuita disponible; sin embargo, considere adquirir una licencia temporal o completa para obtener funciones ampliadas.
 
-4. **¿Cómo manejo los errores al eliminar segmentaciones de datos?**
-   - Asegúrese de que las rutas del libro y de la hoja de trabajo sean correctas y verifique que existan segmentaciones de datos antes de intentar eliminarlas.
+**¿Cómo manejo los errores al eliminar segmentaciones de datos?**  
+Asegúrese de que las rutas del libro y de la hoja de trabajo sean correctas y verifique que existan segmentaciones de datos antes de intentar eliminarlas.
 
-5. **¿Se puede utilizar Aspose.Cells en entornos que no sean .NET?**
-   - Aspose.Cells está diseñado para aplicaciones .NET, pero existen bibliotecas equivalentes para otras plataformas como Java o Python.
+**¿Se puede utilizar Aspose.Cells en entornos que no sean .NET?**  
+Aspose.Cells está diseñado para aplicaciones .NET, pero existen bibliotecas equivalentes para otras plataformas como Java o Python.
 
 ## Recursos
 - **Documentación**: [Documentación de Aspose.Cells](https://reference.aspose.com/cells/net/)

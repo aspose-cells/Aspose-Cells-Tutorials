@@ -173,16 +173,21 @@ Ebben az oktatóanyagban megtanultad, hogyan konvertálhatsz HTML-tartalmat Exce
 **Készen állsz a következő lépésre?** Alkalmazd ezeket a technikákat a projektjeidben még ma!
 
 ## GYIK szekció
-1. **Hogyan őrizhetem meg a számpontosságot HTML Excelbe konvertáláskor?**
-   - Használat `HtmlLoadOptions` -vel `KeepPrecision = true`.
-2. **Az Aspose.Cells hatékonyan tudja kezelni a nagy HTML fájlokat?**
-   - Igen, teljesítményre van optimalizálva, és nagy adathalmazokat is képes feldolgozni.
-3. **Szükségem van licencre a teljes funkcionalitáshoz?**
-   - Egy ideiglenes vagy megvásárolt licenc korlátozás nélkül feloldja az összes funkciót.
-4. **Kompatibilis ez a megoldás a .NET Core projektekkel?**
-   - Az Aspose.Cells természetesen támogatja mind a .NET Framework, mind a .NET Core rendszereket.
-5. **Milyen gyakori problémák merülhetnek fel az átalakítás során?**
-   - Győződjön meg róla, hogy a HTML-kódja helyesen van formázva; ellenkező esetben fontolja meg az előfeldolgozását a konvertálás előtt.
+
+**Hogyan őrizhetem meg a számpontosságot HTML Excelbe konvertáláskor?**  
+Használat `HtmlLoadOptions` -vel `KeepPrecision = true`.
+
+**Az Aspose.Cells hatékonyan tudja kezelni a nagy HTML fájlokat?**  
+Igen, teljesítményre van optimalizálva, és nagy adathalmazokat is képes feldolgozni.
+
+**Szükségem van licencre a teljes funkcionalitáshoz?**  
+Egy ideiglenes vagy megvásárolt licenc korlátozás nélkül feloldja az összes funkciót.
+
+**Kompatibilis ez a megoldás a .NET Core projektekkel?**  
+Az Aspose.Cells természetesen támogatja mind a .NET Framework, mind a .NET Core rendszereket.
+
+**Milyen gyakori problémák merülhetnek fel az átalakítás során?**  
+Győződjön meg róla, hogy a HTML-kódja helyesen van formázva; ellenkező esetben fontolja meg az előfeldolgozását a konvertálás előtt.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

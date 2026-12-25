@@ -215,9 +215,11 @@ In deze handleiding hebt u geleerd hoe u Excel-werkmappen maakt en configureert,
 
 ## FAQ-sectie
 
-1. **Hoe stel ik Aspose.Cells in mijn project in?**
-   - Gebruik Maven- of Gradle-afhankelijkheden zoals beschreven in deze handleiding.
-2. **Kan ik hele rijen of kolommen stylen met Aspose.Cells?**
-   - Ja, u kunt stijlen toepassen op bereiken met behulp van de `StyleFlag` klas.
-3. **Welke bestandsindelingen ondersteunt Aspose.Cells voor Java?**
-   - Het ondersteunt verschillende Excel-formaten, waaronder XLSX en CSV.
+**Hoe stel ik Aspose.Cells in mijn project in?**  
+Gebruik Maven- of Gradle-afhankelijkheden zoals beschreven in deze handleiding.
+
+**Kan ik hele rijen of kolommen stylen met Aspose.Cells?**  
+Ja, u kunt stijlen toepassen op bereiken met behulp van de `StyleFlag` klas.
+
+**Welke bestandsindelingen ondersteunt Aspose.Cells voor Java?**  
+Het ondersteunt verschillende Excel-formaten, waaronder XLSX en CSV.

@@ -155,16 +155,21 @@ Dieses Tutorial zeigt, wie Sie mit Aspose.Cells für Java Arbeitsmappenzellen fo
 - Entdecken Sie zusätzliche Aspose.Cells-Funktionen, um die Ausgaben weiter anzupassen.
 
 ## FAQ-Bereich
-1. **Was ist Aspose.Cells für Java?** 
-   Eine Bibliothek, die es Entwicklern ermöglicht, Excel-Dateien in Java-Anwendungen zu verwalten und zu konvertieren.
-2. **Wie füge ich meinen Zellen weitere Stile hinzu?**
-   Verwenden Sie die `Style` Klasse zum Anpassen von Formatierungsoptionen wie Schriftgröße, Hintergrundfarbe, Rahmen usw.
-3. **Kann ich für jede Tabelle in einer Arbeitsmappe unterschiedliche CSS-IDs anwenden?**
-   Ja, legen Sie eindeutige CSS-IDs fest mit `setTableCssId` für einzelne Blätter oder Tabellen nach Bedarf.
-4. **Was ist, wenn mein Java-Projekt weder Maven noch Gradle verwendet?**
-   Laden Sie die JAR-Dateien direkt von Aspose herunter [Download-Seite](https://releases.aspose.com/cells/java/) und fügen Sie sie in den Build-Pfad Ihres Projekts ein.
-5. **Wie gehe ich effizient mit großen Excel-Dateien um?**
-   Optimieren Sie, indem Sie Streams verwenden, Daten in Blöcken verarbeiten oder, wo möglich, die parallele Verarbeitung nutzen.
+
+**Was ist Aspose.Cells für Java?**  
+Eine Bibliothek, die es Entwicklern ermöglicht, Excel-Dateien in Java-Anwendungen zu verwalten und zu konvertieren.
+
+**Wie füge ich meinen Zellen weitere Stile hinzu?**  
+Verwenden Sie die `Style` Klasse zum Anpassen von Formatierungsoptionen wie Schriftgröße, Hintergrundfarbe, Rahmen usw.
+
+**Kann ich für jede Tabelle in einer Arbeitsmappe unterschiedliche CSS-IDs anwenden?**  
+Ja, legen Sie eindeutige CSS-IDs fest mit `setTableCssId` für einzelne Blätter oder Tabellen nach Bedarf.
+
+**Was ist, wenn mein Java-Projekt weder Maven noch Gradle verwendet?**  
+Laden Sie die JAR-Dateien direkt von Aspose herunter [Download-Seite](https://releases.aspose.com/cells/java/) und fügen Sie sie in den Build-Pfad Ihres Projekts ein.
+
+**Wie gehe ich effizient mit großen Excel-Dateien um?**  
+Optimieren Sie, indem Sie Streams verwenden, Daten in Blöcken verarbeiten oder, wo möglich, die parallele Verarbeitung nutzen.
 
 ## Ressourcen
 - **Dokumentation:** [Aspose.Cells Java-Referenz](https://reference.aspose.com/cells/java/)

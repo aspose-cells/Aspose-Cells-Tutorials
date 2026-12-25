@@ -126,16 +126,21 @@ Lorsque vous travaillez avec Aspose.Cells et Java, tenez compte de ces conseils�
 En suivant ce guide, vous avez appris à manipuler l'orientation du texte dans les commentaires Excel avec Aspose.Cells pour Java. Cette fonctionnalité améliore considérablement la clarté des documents, notamment dans les environnements multilingues. Découvrez d'autres fonctionnalités d'Aspose.Cells ou intégrez votre solution à des systèmes plus importants !
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Cells pour Java ?**
-   - Une bibliothèque qui fournit des fonctionnalités pour travailler avec des fichiers Excel dans des applications Java.
-2. **Puis-je modifier la direction du texte dans les commentaires existants ?**
-   - Oui, vous pouvez modifier les propriétés des commentaires existants comme démontré ci-dessus.
-3. **Comment gérer efficacement les fichiers Excel volumineux ?**
-   - Utilisez les fonctionnalités de streaming d'Aspose.Cells et chargez uniquement les parties nécessaires du fichier pour économiser de la mémoire.
-4. **Que faire si l’alignement de mon texte ne fonctionne pas comme prévu ?**
-   - Vérifiez vos paramètres d'alignement, assurez-vous que vous utilisez les énumérations correctes et vérifiez que l'objet de commentaire est correctement référencé.
-5. **Existe-t-il un moyen d’automatiser ce processus pour plusieurs fichiers ?**
-   - Oui, en parcourant une collection de fichiers en Java, appliquez ces modifications par programmation à tous les documents.
+
+**Qu'est-ce qu'Aspose.Cells pour Java ?**  
+Une bibliothèque qui fournit des fonctionnalités pour travailler avec des fichiers Excel dans des applications Java.
+
+**Puis-je modifier la direction du texte dans les commentaires existants ?**  
+Oui, vous pouvez modifier les propriétés des commentaires existants comme démontré ci-dessus.
+
+**Comment gérer efficacement les fichiers Excel volumineux ?**  
+Utilisez les fonctionnalités de streaming d'Aspose.Cells et chargez uniquement les parties nécessaires du fichier pour économiser de la mémoire.
+
+**Que faire si l’alignement de mon texte ne fonctionne pas comme prévu ?**  
+Vérifiez vos paramètres d'alignement, assurez-vous que vous utilisez les énumérations correctes et vérifiez que l'objet de commentaire est correctement référencé.
+
+**Existe-t-il un moyen d’automatiser ce processus pour plusieurs fichiers ?**  
+Oui, en parcourant une collection de fichiers en Java, appliquez ces modifications par programmation à tous les documents.
 
 ## Ressources
 Pour des informations plus détaillées, visitez la documentation officielle d'Aspose et explorez des fonctionnalités supplémentaires :

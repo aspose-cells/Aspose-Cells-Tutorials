@@ -144,20 +144,20 @@ Hãy thử triển khai giải pháp này vào dự án tiếp theo của bạn 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Cells dành cho Java là gì?**
-   - Đây là một thư viện mạnh mẽ cho phép chuyển đổi định dạng tệp, bao gồm Excel sang PDF, với các tùy chọn nâng cao như tuân thủ khả năng truy cập.
+**Aspose.Cells dành cho Java là gì?**  
+Đây là một thư viện mạnh mẽ cho phép chuyển đổi định dạng tệp, bao gồm Excel sang PDF, với các tùy chọn nâng cao như tuân thủ khả năng truy cập.
 
-2. **Làm thế nào để xử lý các tệp lớn một cách hiệu quả bằng Aspose.Cells?**
-   - Tăng khả năng phân bổ bộ nhớ của JVM và sử dụng các cấu trúc dữ liệu hiệu quả để quản lý tài nguyên hiệu quả.
+**Làm thế nào để xử lý các tệp lớn một cách hiệu quả bằng Aspose.Cells?**  
+Tăng khả năng phân bổ bộ nhớ của JVM và sử dụng các cấu trúc dữ liệu hiệu quả để quản lý tài nguyên hiệu quả.
 
-3. **Tôi có thể tùy chỉnh thêm tệp PDF đầu ra không?**
-   - Đúng, `PdfSaveOptions` cung cấp nhiều cài đặt để điều chỉnh đầu ra, từ mức độ tuân thủ đến tùy chọn mã hóa.
+**Tôi có thể tùy chỉnh thêm tệp PDF đầu ra không?**  
+Đúng, `PdfSaveOptions` cung cấp nhiều cài đặt để điều chỉnh đầu ra, từ mức độ tuân thủ đến tùy chọn mã hóa.
 
-4. **Có hỗ trợ nào nếu tôi gặp vấn đề trong quá trình triển khai không?**
-   - Aspose cung cấp tài liệu mở rộng và diễn đàn cộng đồng để khắc phục sự cố và tư vấn.
+**Có hỗ trợ nào nếu tôi gặp vấn đề trong quá trình triển khai không?**  
+Aspose cung cấp tài liệu mở rộng và diễn đàn cộng đồng để khắc phục sự cố và tư vấn.
 
-5. **Có bất kỳ chi phí nào liên quan đến việc sử dụng Aspose.Cells không?**
-   - Mặc dù cung cấp bản dùng thử miễn phí, nhưng để tiếp tục sử dụng, bạn cần phải mua giấy phép hoặc xin giấy phép tạm thời để đánh giá.
+**Có bất kỳ chi phí nào liên quan đến việc sử dụng Aspose.Cells không?**  
+Mặc dù cung cấp bản dùng thử miễn phí, nhưng để tiếp tục sử dụng, bạn cần phải mua giấy phép hoặc xin giấy phép tạm thời để đánh giá.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/java/)

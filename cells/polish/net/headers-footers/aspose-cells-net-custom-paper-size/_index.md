@@ -119,16 +119,22 @@ Ustawianie niestandardowego rozmiaru papieru za pomocą Aspose.Cells jest proste
 
 Gotowy, aby spróbować samemu? Zacznij wdrażać swoje ustawienia rozmiaru papieru już dziś!
 ## Sekcja FAQ
-1. **Jak ustawić niestandardowy rozmiar papieru w calach?**
-   - Użyj `PageSetup.CustomPaperSize` metoda, określająca wymiary jako parametry.
-2. **Czy Aspose.Cells obsługuje inne formaty plików niż PDF?**
-   - Tak, obsługuje różne formaty, takie jak Excel, CSV i inne.
-3. **Co się stanie, jeśli moje dokumenty przekroczą limit pamięci?**
-   - Rozważ optymalizację kodu lub skorzystanie z tymczasowej licencji w celu uzyskania większej pojemności.
-4. **Gdzie mogę znaleźć pomoc, jeśli napotkam problemy?**
-   - Odwiedź [Forum Aspose](https://forum.aspose.com/c/cells/9) w celu uzyskania pomocy społecznej i zawodowej.
-5. **Czy istnieje możliwość przetestowania funkcji Aspose.Cells przed zakupem?**
-   - Tak, możesz zacząć od bezpłatnego okresu próbnego lub poprosić o licencję tymczasową.
+
+**Jak ustawić niestandardowy rozmiar papieru w calach?**  
+Użyj `PageSetup.CustomPaperSize` metoda, określająca wymiary jako parametry.
+
+**Czy Aspose.Cells obsługuje inne formaty plików niż PDF?**  
+Tak, obsługuje różne formaty, takie jak Excel, CSV i inne.
+
+**Co się stanie, jeśli moje dokumenty przekroczą limit pamięci?**  
+Rozważ optymalizację kodu lub skorzystanie z tymczasowej licencji w celu uzyskania większej pojemności.
+
+**Gdzie mogę znaleźć pomoc, jeśli napotkam problemy?**  
+Odwiedź [Forum Aspose](https://forum.aspose.com/c/cells/9) w celu uzyskania pomocy społecznej i zawodowej.
+
+**Czy istnieje możliwość przetestowania funkcji Aspose.Cells przed zakupem?**  
+Tak, możesz zacząć od bezpłatnego okresu próbnego lub poprosić o licencję tymczasową.
+
 ## Zasoby
 - **Dokumentacja**: [Aspose.Cells .NET Dokumentacja](https://reference.aspose.com/cells/net/)
 - **Pobierać**: [Aspose wydaje wersję dla .NET](https://releases.aspose.com/cells/net/)

@@ -170,20 +170,20 @@ passaggi successivi includono la sperimentazione di diversi tipi di file, l'inte
 
 ## Sezione FAQ (H2)
 
-1. **Come faccio a gestire le password errate?**
-   - Utilizzare la gestione delle eccezioni in tutto il `detectFileFormat` metodo per gestire gli errori in modo elegante.
+**Come faccio a gestire le password errate?**  
+Utilizzare la gestione delle eccezioni in tutto il `detectFileFormat` metodo per gestire gli errori in modo elegante.
 
-2. **Aspose.Cells può rilevare tutti i formati di file?**
-   - Supporta numerosi formati, ma è sempre consigliabile controllare gli aggiornamenti o la documentazione per eventuali limitazioni.
+**Aspose.Cells può rilevare tutti i formati di file?**  
+Supporta numerosi formati, ma è sempre consigliabile controllare gli aggiornamenti o la documentazione per eventuali limitazioni.
 
-3. **Qual è il modo migliore per gestire file di grandi dimensioni con Aspose.Cells?**
-   - Elaborare i file in blocchi e utilizzare tecniche efficienti di gestione della memoria.
+**Qual è il modo migliore per gestire file di grandi dimensioni con Aspose.Cells?**  
+Elaborare i file in blocchi e utilizzare tecniche efficienti di gestione della memoria.
 
-4. **È possibile automatizzare questo processo su più file?**
-   - Sì, eseguendo un'iterazione su una directory di file e applicando la logica di rilevamento a livello di programmazione.
+**È possibile automatizzare questo processo su più file?**  
+Sì, eseguendo un'iterazione su una directory di file e applicando la logica di rilevamento a livello di programmazione.
 
-5. **Cosa succede se ho bisogno di supporto per formati di file aggiuntivi?**
-   - Esplora le altre librerie di Aspose o contatta il loro [forum di supporto](https://forum.aspose.com/c/cells/9) per avere indicazioni.
+**Cosa succede se ho bisogno di supporto per formati di file aggiuntivi?**  
+Esplora le altre librerie di Aspose o contatta il loro [forum di supporto](https://forum.aspose.com/c/cells/9) per avere indicazioni.
 
 ## Risorse
 

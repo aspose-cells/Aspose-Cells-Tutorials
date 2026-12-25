@@ -162,16 +162,21 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách khởi tạo 
 Các bước tiếp theo có thể bao gồm khám phá các loại xác thực dữ liệu khác do Aspose.Cells cung cấp hoặc tích hợp các chức năng này vào các dự án lớn hơn.
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Cells dành cho Java là gì?**
-   - Đây là thư viện mạnh mẽ để quản lý các tệp Excel theo chương trình mà không cần cài đặt Microsoft Office.
-2. **Tôi có thể kiểm tra các tính năng của Aspose.Cells như thế nào?**
-   - Sử dụng phiên bản dùng thử miễn phí để khám phá và kiểm tra các chức năng của nó một cách toàn diện.
-3. **Tôi có thể áp dụng các loại xác thực khác nhau bằng Aspose.Cells không?**
-   - Có, ngoài việc xác thực số nguyên, bạn có thể sử dụng ngày, danh sách, độ dài văn bản và công thức tùy chỉnh để xác thực dữ liệu.
-4. **Một số vấn đề thường gặp khi thiết lập Aspose.Cells là gì?**
-   - Đảm bảo phiên bản thư viện chính xác được bao gồm trong các phụ thuộc của dự án. Xác minh rằng tệp giấy phép của bạn (nếu có) được cấu hình đúng.
-5. **Tôi có thể tìm tài liệu chi tiết hơn về Aspose.Cells ở đâu?**
-   - Ghé thăm [Tài liệu Aspose.Cells cho Java](https://reference.aspose.com/cells/java/) để có hướng dẫn toàn diện và tài liệu tham khảo API.
+
+**Aspose.Cells dành cho Java là gì?**  
+Đây là thư viện mạnh mẽ để quản lý các tệp Excel theo chương trình mà không cần cài đặt Microsoft Office.
+
+**Tôi có thể kiểm tra các tính năng của Aspose.Cells như thế nào?**  
+Sử dụng phiên bản dùng thử miễn phí để khám phá và kiểm tra các chức năng của nó một cách toàn diện.
+
+**Tôi có thể áp dụng các loại xác thực khác nhau bằng Aspose.Cells không?**  
+Có, ngoài việc xác thực số nguyên, bạn có thể sử dụng ngày, danh sách, độ dài văn bản và công thức tùy chỉnh để xác thực dữ liệu.
+
+**Một số vấn đề thường gặp khi thiết lập Aspose.Cells là gì?**  
+Đảm bảo phiên bản thư viện chính xác được bao gồm trong các phụ thuộc của dự án. Xác minh rằng tệp giấy phép của bạn (nếu có) được cấu hình đúng.
+
+**Tôi có thể tìm tài liệu chi tiết hơn về Aspose.Cells ở đâu?**  
+Ghé thăm [Tài liệu Aspose.Cells cho Java](https://reference.aspose.com/cells/java/) để có hướng dẫn toàn diện và tài liệu tham khảo API.
 
 ## Tài nguyên
 - **Tài liệu:** https://reference.aspose.com/cells/java/

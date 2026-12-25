@@ -119,16 +119,20 @@ Pour approfondir vos recherches, envisagez d'expérimenter d'autres formats de c
 
 ## Section FAQ
 
-1. **Quelle est la différence entre XPS et PDF ?**
-   - Les deux sont des formats à mise en page fixe, mais XPS a été développé par Microsoft tandis que PDF par Adobe.
-2. **Puis-je convertir plusieurs feuilles d’un fichier Excel en un seul document XPS ?**
-   - Oui, Aspose.Cells gère toutes les feuilles du classeur lors de la conversion.
-3. **Comment puis-je m'assurer que le fichier XPS converti conserve la mise en forme d'Excel ?**
-   - Aspose.Cells est conçu pour préserver la plupart des fonctionnalités de formatage lors de la conversion.
-4. **Existe-t-il un moyen de convertir par lots plusieurs fichiers à la fois ?**
-   - Implémentez une boucle dans votre application Java pour traiter plusieurs fichiers de manière séquentielle.
-5. **Puis-je utiliser cette méthode pour de grands ensembles de données sans problèmes de performances ?**
-   - Oui, l’optimisation de l’utilisation de la mémoire et l’utilisation de pratiques efficaces de gestion des données peuvent atténuer les problèmes de performances.
+**Quelle est la différence entre XPS et PDF ?**  
+Les deux sont des formats à mise en page fixe, mais XPS a été développé par Microsoft tandis que PDF par Adobe.
+
+**Puis-je convertir plusieurs feuilles d’un fichier Excel en un seul document XPS ?**  
+Oui, Aspose.Cells gère toutes les feuilles du classeur lors de la conversion.
+
+**Comment puis-je m'assurer que le fichier XPS converti conserve la mise en forme d'Excel ?**  
+Aspose.Cells est conçu pour préserver la plupart des fonctionnalités de formatage lors de la conversion.
+
+**Existe-t-il un moyen de convertir par lots plusieurs fichiers à la fois ?**  
+Implémentez une boucle dans votre application Java pour traiter plusieurs fichiers de manière séquentielle.
+
+**Puis-je utiliser cette méthode pour de grands ensembles de données sans problèmes de performances ?**  
+Oui, l’optimisation de l’utilisation de la mémoire et l’utilisation de pratiques efficaces de gestion des données peuvent atténuer les problèmes de performances.
 
 ## Ressources
 - [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/java/)

@@ -179,11 +179,21 @@ I den här guiden har du lärt dig hur du implementerar `LightCellsDataHandler` 
 - Engagera dig med gemenskapen på [Asposes forum](https://forum.aspose.com/c/cells/9) att dela insikter eller söka råd.
 
 ## FAQ-sektion
-1. **Hur hanterar jag fel under bearbetningen?** Implementera undantagshantering runt dina kodblock och se Asposes dokumentation för specifika felkoder.
-2. **Kan jag bearbeta Excel-filer från en databas?** Ja, ladda ner filen till minnet eller disklagringen innan du laddar den med Aspose.Cells.
-3. **Vilka är fördelarna med att använda `LightCellsDataHandler`?** Det möjliggör effektiv bearbetning med minimal minnesanvändning, idealiskt för stora datamängder.
-4. **Är Aspose.Cells kompatibelt med alla Excel-format?** Ja, den stöder ett brett utbud av Excel-format, inklusive XLS, XLSX och fler.
-5. **Hur kan jag utöka funktionaliteten utöver grundläggande cellräkning?** Utforska Aspose.Cells API för att utnyttja avancerade funktioner som formelberäkning eller styling.
+
+**Hur hanterar jag fel under bearbetningen?**  
+Implementera undantagshantering runt dina kodblock och se Asposes dokumentation för specifika felkoder.
+
+**Kan jag bearbeta Excel-filer från en databas?**  
+Ja, ladda ner filen till minnet eller disklagringen innan du laddar den med Aspose.Cells.
+
+**Vilka är fördelarna med att använda `LightCellsDataHandler`?**  
+Det möjliggör effektiv bearbetning med minimal minnesanvändning, idealiskt för stora datamängder.
+
+**Är Aspose.Cells kompatibelt med alla Excel-format?**  
+Ja, den stöder ett brett utbud av Excel-format, inklusive XLS, XLSX och fler.
+
+**Hur kan jag utöka funktionaliteten utöver grundläggande cellräkning?**  
+Utforska Aspose.Cells API för att utnyttja avancerade funktioner som formelberäkning eller styling.
 
 ## Resurser
 - [Aspose.Cells Java-dokumentation](https://reference.aspose.com/cells/java/)

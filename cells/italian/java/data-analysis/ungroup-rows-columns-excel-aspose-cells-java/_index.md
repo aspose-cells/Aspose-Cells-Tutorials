@@ -136,20 +136,20 @@ Per esplorare ulteriormente le funzionalità di Aspose.Cells o integrare funzion
 
 ## Sezione FAQ
 
-1. **Posso utilizzare Aspose.Cells per Java con altri linguaggi di programmazione?**
-   - Sebbene questa guida si concentri su Java, Aspose fornisce librerie per .NET, C++, Python, tra gli altri.
+**Posso utilizzare Aspose.Cells per Java con altri linguaggi di programmazione?**  
+Sebbene questa guida si concentri su Java, Aspose fornisce librerie per .NET, C++, Python, tra gli altri.
 
-2. **Cosa devo fare se l'operazione di annullamento del raggruppamento non riesce?**
-   - Verifica il percorso del file e assicurati di disporre delle autorizzazioni necessarie per leggere/scrivere i file.
+**Cosa devo fare se l'operazione di annullamento del raggruppamento non riesce?**  
+Verifica il percorso del file e assicurati di disporre delle autorizzazioni necessarie per leggere/scrivere i file.
 
-3. **In che modo Aspose.Cells gestisce in modo efficiente i file Excel di grandi dimensioni?**
-   - Utilizzare metodi efficienti in termini di memoria forniti dalla libreria per gestire meglio le risorse.
+**In che modo Aspose.Cells gestisce in modo efficiente i file Excel di grandi dimensioni?**  
+Utilizzare metodi efficienti in termini di memoria forniti dalla libreria per gestire meglio le risorse.
 
-4. **Esiste un limite al numero di righe o colonne che posso separare contemporaneamente?**
-   - L'API supporta la separazione all'interno di intervalli definiti, ma per le prestazioni è sempre consigliabile testare il risultato con il proprio set di dati specifico.
+**Esiste un limite al numero di righe o colonne che posso separare contemporaneamente?**  
+L'API supporta la separazione all'interno di intervalli definiti, ma per le prestazioni è sempre consigliabile testare il risultato con il proprio set di dati specifico.
 
-5. **Quali sono le funzionalità avanzate di Aspose.Cells oltre al raggruppamento e alla separazione?**
-   - Esplora funzionalità come il calcolo delle formule, la creazione di grafici e la conversione in PDF attraverso la documentazione ufficiale.
+**Quali sono le funzionalità avanzate di Aspose.Cells oltre al raggruppamento e alla separazione?**  
+Esplora funzionalità come il calcolo delle formule, la creazione di grafici e la conversione in PDF attraverso la documentazione ufficiale.
 
 ## Risorse
 

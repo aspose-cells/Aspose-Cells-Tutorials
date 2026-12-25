@@ -169,16 +169,21 @@ Pour ceux qui cherchent à approfondir leurs connaissances, envisagez d'explorer
 Prêt à convertir vos fichiers HTML en classeurs Excel ? Rendez-vous sur [Site Web d'Aspose](https://purchase.aspose.com/buy) et obtenez une licence temporaire pour essayer Aspose.Cells dès aujourd'hui !
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Cells pour .NET ?**  
-   Une bibliothèque robuste qui vous permet de créer, modifier et convertir des fichiers Excel dans des applications .NET.
-2. **Puis-je l'utiliser avec d'autres formats de données en plus du HTML ?**  
-   Oui, Aspose.Cells prend en charge une variété de formats de fichiers, notamment CSV, PDF, JSON, etc.
-3. **Y a-t-il un coût associé à l’utilisation d’Aspose.Cells pour .NET ?**  
-   Bien qu'un essai gratuit soit disponible, une utilisation à long terme nécessite l'achat d'une licence.
-4. **Comment gérer les fichiers HTML volumineux ?**  
-   Optimisez votre code pour gérer efficacement la mémoire et envisagez de traiter le fichier par morceaux si nécessaire.
-5. **Puis-je personnaliser la manière dont les données sont chargées à partir d’un fichier HTML ?**  
-   Oui, en utilisant `HtmlLoadOptions`, vous pouvez personnaliser le processus de chargement en fonction de vos besoins.
+
+**Qu'est-ce qu'Aspose.Cells pour .NET ?**  
+Une bibliothèque robuste qui vous permet de créer, modifier et convertir des fichiers Excel dans des applications .NET.
+
+**Puis-je l'utiliser avec d'autres formats de données en plus du HTML ?**  
+Oui, Aspose.Cells prend en charge une variété de formats de fichiers, notamment CSV, PDF, JSON, etc.
+
+**Y a-t-il un coût associé à l’utilisation d’Aspose.Cells pour .NET ?**  
+Bien qu'un essai gratuit soit disponible, une utilisation à long terme nécessite l'achat d'une licence.
+
+**Comment gérer les fichiers HTML volumineux ?**  
+Optimisez votre code pour gérer efficacement la mémoire et envisagez de traiter le fichier par morceaux si nécessaire.
+
+**Puis-je personnaliser la manière dont les données sont chargées à partir d’un fichier HTML ?**  
+Oui, en utilisant `HtmlLoadOptions`, vous pouvez personnaliser le processus de chargement en fonction de vos besoins.
 
 ## Ressources
 - [Documentation Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

@@ -153,16 +153,22 @@ Ebben az oktatóanyagban azt vizsgáltuk meg, hogy az Aspose.Cells for Java hogy
 - Az Aspose.Cells integrálása nagyobb projektekbe
 Készen állsz kipróbálni? Merülj el a [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/) további információkért!
 ## GYIK szekció (H2)
-1. **Hogyan telepíthetem az Aspose.Cells-t a Java projektembe?**
-   - Használja a Maven vagy Gradle függőséget a fent látható módon.
-2. **Több cellát is formázhatok egyszerre?**
-   - Igen, iteráljon a cellagyűjteményeken, és alkalmazzon stílusokat ciklusok segítségével.
-3. **Milyen gyakori problémák merülhetnek fel a pivot táblák elérésekor?**
-   - Mielőtt megpróbálná elérni a munkafüzetet, győződjön meg róla, hogy tartalmaz pivottáblákat, hogy elkerülje a `NullPointerException`.
-4. **Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**
-   - Fontolja meg az adatok darabokban történő olvasását és feldolgozását, vagy a memóriahasználat optimalizálását az objektumok azonnali eltávolításával.
-5. **Hol kaphatok támogatást, ha problémákba ütközöm?**
-   - Látogatás [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9) segítségért a közösségtől és a szakértőktől.
+
+**Hogyan telepíthetem az Aspose.Cells-t a Java projektembe?**  
+Használja a Maven vagy Gradle függőséget a fent látható módon.
+
+**Több cellát is formázhatok egyszerre?**  
+Igen, iteráljon a cellagyűjteményeken, és alkalmazzon stílusokat ciklusok segítségével.
+
+**Milyen gyakori problémák merülhetnek fel a pivot táblák elérésekor?**  
+Mielőtt megpróbálná elérni a munkafüzetet, győződjön meg róla, hogy tartalmaz pivottáblákat, hogy elkerülje a `NullPointerException`.
+
+**Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**  
+Fontolja meg az adatok darabokban történő olvasását és feldolgozását, vagy a memóriahasználat optimalizálását az objektumok azonnali eltávolításával.
+
+**Hol kaphatok támogatást, ha problémákba ütközöm?**  
+Látogatás [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9) segítségért a közösségtől és a szakértőktől.
+
 ## Erőforrás
 - **Dokumentáció:** Fedezzen fel többet itt: [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)
 - **Letöltés:** Szerezd meg a legújabb verziót [itt](https://releases.aspose.com/cells/java/)

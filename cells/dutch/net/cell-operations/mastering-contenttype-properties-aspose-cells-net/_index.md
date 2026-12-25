@@ -141,16 +141,21 @@ Je beheerst nu het toevoegen en beheren van ContentType-eigenschappen met Aspose
 Klaar om uw Excel-oplossingen te verbeteren? Implementeer deze oplossing in uw volgende project en zie het verschil!
 
 ## FAQ-sectie
-1. **Wat is een ContentType-eigenschap in Aspose.Cells voor .NET?**
-   - Het is een aangepaste eigenschap die u aan een Excel-werkmap kunt toevoegen voor metagegevens of aanvullend informatiebeheer.
-2. **Kan ik ContentType-eigenschappen gebruiken met andere programmeertalen die door Aspose.Cells worden ondersteund?**
-   - Ja, vergelijkbare functionaliteiten zijn beschikbaar in verschillende programmeertalen, zoals Java en C++.
-3. **Hoe ga ik om met fouten bij het toevoegen van ContentType-eigenschappen?**
-   - Omhul uw code met try-catch-blokken om uitzonderingen op een elegante manier te beheren.
-4. **Wat is het maximale aantal ContentType-eigenschappen dat per werkmap is toegestaan?**
-   - Er is geen specifieke limiet, maar zorg ervoor dat ze verstandig worden gebruikt om de prestaties te verbeteren.
-5. **Kan ik ContentType-eigenschappen uit een bestaande werkmap verwijderen?**
-   - Ja, u kunt de methoden van Aspose.Cells gebruiken om deze eigenschappen te verwijderen of te wijzigen.
+
+**Wat is een ContentType-eigenschap in Aspose.Cells voor .NET?**  
+Het is een aangepaste eigenschap die u aan een Excel-werkmap kunt toevoegen voor metagegevens of aanvullend informatiebeheer.
+
+**Kan ik ContentType-eigenschappen gebruiken met andere programmeertalen die door Aspose.Cells worden ondersteund?**  
+Ja, vergelijkbare functionaliteiten zijn beschikbaar in verschillende programmeertalen, zoals Java en C++.
+
+**Hoe ga ik om met fouten bij het toevoegen van ContentType-eigenschappen?**  
+Omhul uw code met try-catch-blokken om uitzonderingen op een elegante manier te beheren.
+
+**Wat is het maximale aantal ContentType-eigenschappen dat per werkmap is toegestaan?**  
+Er is geen specifieke limiet, maar zorg ervoor dat ze verstandig worden gebruikt om de prestaties te verbeteren.
+
+**Kan ik ContentType-eigenschappen uit een bestaande werkmap verwijderen?**  
+Ja, u kunt de methoden van Aspose.Cells gebruiken om deze eigenschappen te verwijderen of te wijzigen.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/cells/net/)

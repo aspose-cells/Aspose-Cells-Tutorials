@@ -196,13 +196,18 @@ Dengan menguasai fitur-fitur penting Aspose.Cells untuk Java ini, Anda dapat men
 Jelajahi lebih jauh dengan menyelami Aspose.Cells yang luas [dokumentáció](https://reference.aspose.com/cells/java/) atau coba mengintegrasikannya dengan sistem Java lain untuk meningkatkan fungsionalitas.
 
 ## GYIK szekció
-1. **Apa itu Aspose.Cells untuk Java?**
-   - Ini adalah pustaka yang hebat untuk mengelola berkas Excel dalam aplikasi Java, memfasilitasi manipulasi data dan tugas-tugas otomatisasi.
-2. **Bagaimana cara mengatur judul cetak menggunakan Aspose.Cells?**
-   - Használd a `PageSetup.setPrintTitleColumns()` és `setPrintTitleRows()` metode untuk menentukan kolom dan baris sebagai judul cetak.
-3. **Az Aspose.Cells hatékonyan tudja kezelni a nagy Excel fájlokat?**
-   - Ya, dengan manajemen sumber daya yang tepat dan dengan mengikuti praktik terbaik untuk penggunaan memori.
-4. **Apa sajakah kasus penggunaan umum untuk Aspose.Cells di Java?**
-   - Pelaporan keuangan, ekspor data, dan pembuatan templat dinamis adalah aplikasi yang populer.
-5. **Hogyan tudom elhárítani az Aspose.Cells hibáit?**
-   - Konsultasikan dengan [hivatalos dokumentáció](https://reference.aspose.com/cells/java/) atau mencari dukungan dari forum komunitas.
+
+**Apa itu Aspose.Cells untuk Java?**  
+Ini adalah pustaka yang hebat untuk mengelola berkas Excel dalam aplikasi Java, memfasilitasi manipulasi data dan tugas-tugas otomatisasi.
+
+**Bagaimana cara mengatur judul cetak menggunakan Aspose.Cells?**  
+Használd a `PageSetup.setPrintTitleColumns()` és `setPrintTitleRows()` metode untuk menentukan kolom dan baris sebagai judul cetak.
+
+**Az Aspose.Cells hatékonyan tudja kezelni a nagy Excel fájlokat?**  
+Ya, dengan manajemen sumber daya yang tepat dan dengan mengikuti praktik terbaik untuk penggunaan memori.
+
+**Apa sajakah kasus penggunaan umum untuk Aspose.Cells di Java?**  
+Pelaporan keuangan, ekspor data, dan pembuatan templat dinamis adalah aplikasi yang populer.
+
+**Hogyan tudom elhárítani az Aspose.Cells hibáit?**  
+Konsultasikan dengan [hivatalos dokumentáció](https://reference.aspose.com/cells/java/) atau mencari dukungan dari forum komunitas.

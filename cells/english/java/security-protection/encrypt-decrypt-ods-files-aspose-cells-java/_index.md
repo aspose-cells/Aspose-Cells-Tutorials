@@ -150,16 +150,21 @@ You've now learned how to encrypt and decrypt ODS files using Aspose.Cells for J
 **Next Steps**: Experiment with different configurations and integrate these features into your projects.
 
 ## FAQ Section
-1. **Can I use this with Excel files?**
-   - Yes, Aspose.Cells supports both ODS and Excel formats.
-2. **What if the password is lost during decryption?**
-   - Without the correct password, you can't decrypt the file. Always store passwords securely.
-3. **How does encryption affect file size?**
-   - Encryption might slightly increase file size due to added security layers.
-4. **Is Aspose.Cells free?**
-   - A trial version is available, but for full features, consider purchasing a license.
-5. **What are the system requirements?**
-   - Ensure you have Java and an IDE compatible with your project needs.
+
+**Can I use this with Excel files?**  
+Yes, Aspose.Cells supports both ODS and Excel formats.
+
+**What if the password is lost during decryption?**  
+Without the correct password, you can't decrypt the file. Always store passwords securely.
+
+**How does encryption affect file size?**  
+Encryption might slightly increase file size due to added security layers.
+
+**Is Aspose.Cells free?**  
+A trial version is available, but for full features, consider purchasing a license.
+
+**What are the system requirements?**  
+Ensure you have Java and an IDE compatible with your project needs.
 
 ## Resources
 - **Documentation**: [Aspose.Cells Documentation](https://reference.aspose.com/cells/java/)

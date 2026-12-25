@@ -136,16 +136,21 @@ In dieser Anleitung haben Sie gelernt, wie Sie mit Aspose.Cells für Java eine A
 **Nächste Schritte**Experimentieren Sie mit zusätzlichen Styling-Optionen oder integrieren Sie Aspose.Cells in größere Anwendungen, um zu sehen, was es sonst noch kann!
 
 ## FAQ-Bereich
-1. **Was ist die Hauptverwendung von Aspose.Cells für Java?**
-   - Es ermöglicht die umfassende Bearbeitung und Verwaltung von Excel-Dateien in Java-Anwendungen.
-2. **Wie kann ich mehrere Zellen gleichzeitig formatieren?**
-   - Durchlaufen Sie Zellbereiche und wenden Sie Stile programmgesteuert an.
-3. **Kann ich die Schriftgröße mit Aspose.Cells ändern?**
-   - Ja, Zugriff auf die `Font` Objekteigenschaften, um die Größe nach Bedarf anzupassen.
-4. **Was passiert, wenn meine Excel-Datei nicht richtig geladen wird?**
-   - Überprüfen Sie Ihren Dateipfad und stellen Sie sicher, dass Sie die Abhängigkeiten richtig eingerichtet haben.
-5. **Gibt es eine Möglichkeit, Stile bedingt anzuwenden?**
-   - Nutzen Sie Java-Logik, um Bedingungen zu bestimmen, unter denen Stile angewendet werden sollen.
+
+**Was ist die Hauptverwendung von Aspose.Cells für Java?**  
+Es ermöglicht die umfassende Bearbeitung und Verwaltung von Excel-Dateien in Java-Anwendungen.
+
+**Wie kann ich mehrere Zellen gleichzeitig formatieren?**  
+Durchlaufen Sie Zellbereiche und wenden Sie Stile programmgesteuert an.
+
+**Kann ich die Schriftgröße mit Aspose.Cells ändern?**  
+Ja, Zugriff auf die `Font` Objekteigenschaften, um die Größe nach Bedarf anzupassen.
+
+**Was passiert, wenn meine Excel-Datei nicht richtig geladen wird?**  
+Überprüfen Sie Ihren Dateipfad und stellen Sie sicher, dass Sie die Abhängigkeiten richtig eingerichtet haben.
+
+**Gibt es eine Möglichkeit, Stile bedingt anzuwenden?**  
+Nutzen Sie Java-Logik, um Bedingungen zu bestimmen, unter denen Stile angewendet werden sollen.
 
 ## Ressourcen
 Weitere Informationen finden Sie in diesen Ressourcen:

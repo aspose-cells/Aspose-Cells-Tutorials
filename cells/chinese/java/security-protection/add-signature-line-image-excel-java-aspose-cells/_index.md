@@ -153,16 +153,21 @@ workbook.save(dataDir + "CSignatureLine_out.xlsx");
 我们鼓励您尝试实施这些解决方案，并了解它们如何简化您的工作流程。如需进一步帮助，请随时联系 Aspose 社区或查看其全面的文档。
 
 ## 常见问题解答部分
-1. **如何设置临时测试许可证？**
-   - 访问 [Aspose临时许可证](https://purchase.aspose.com/temporary-license/) 并按照提供的说明进行操作。
-2. **我可以在一张图片上添加多行签名吗？**
-   - 目前，Aspose.Cells 支持每个图片对象添加单个签名行。
-3. **Aspose.Cells 支持哪些文件格式？**
-   - 它支持各种 Excel 格式，包括 XLSX、XLSM 和 CSV。
-4. **是否可以在 Excel 中操作现有图像？**
-   - 是的，您可以使用 `getPictures()` 方法。
-5. **在哪里可以找到 Aspose.Cells 的详细 API 文档？**
-   - 访问 [Aspose 文档](https://reference.aspose.com/cells/java/) 以获得全面的指南和参考。
+
+**如何设置临时测试许可证？**  
+访问 [Aspose临时许可证](https://purchase.aspose.com/temporary-license/) 并按照提供的说明进行操作。
+
+**我可以在一张图片上添加多行签名吗？**  
+目前，Aspose.Cells 支持每个图片对象添加单个签名行。
+
+**Aspose.Cells 支持哪些文件格式？**  
+它支持各种 Excel 格式，包括 XLSX、XLSM 和 CSV。
+
+**是否可以在 Excel 中操作现有图像？**  
+是的，您可以使用 `getPictures()` 方法。
+
+**在哪里可以找到 Aspose.Cells 的详细 API 文档？**  
+访问 [Aspose 文档](https://reference.aspose.com/cells/java/) 以获得全面的指南和参考。
 
 ## 资源
 - **文档：** 详细指南请见 [Aspose 参考](https://reference。aspose.com/cells/java/).

@@ -136,16 +136,21 @@ workbook.Save(outputDir + "ValidationsSample_out.xlsx");
 準備好將您的 Excel 自動化技能提升到一個新的水平嗎？今天就嘗試實施這些解決方案吧！
 
 ## 常見問題部分
-1. **如何獲得延長測試的臨時許可證？**  
-   訪問 [Aspose臨時許可證](https://purchase.aspose.com/temporary-license/) 有關獲取免費臨時許可證的更多資訊。
-2. **Aspose.Cells 能有效處理大型 Excel 檔案嗎？**  
-   是的，透過優化的記憶體管理技術和高效的資料處理實踐，Aspose.Cells 可以有效地處理大量 Excel 工作簿。
-3. **修改驗證時有哪些常見錯誤？**  
-   確保工作表和驗證索引存在，以避免 `IndexOutOfRangeException`。始終驗證來源目錄和輸出目錄的路徑。
-4. **如何解決儲存檔案時出現的問題？**  
-   檢查檔案路徑權限並確保您的應用程式對指定目錄具有寫入權限。
-5. **Aspose.Cells 支援的 Excel 版本有限制嗎？**  
-   Aspose.Cells 支援多種 Excel 格式，包括 Excel 97-2003 等舊版本和 XLSX 和 XLSM 等新版本。
+
+**如何獲得延長測試的臨時許可證？**  
+訪問 [Aspose臨時許可證](https://purchase.aspose.com/temporary-license/) 有關獲取免費臨時許可證的更多資訊。
+
+**Aspose.Cells 能有效處理大型 Excel 檔案嗎？**  
+是的，透過優化的記憶體管理技術和高效的資料處理實踐，Aspose.Cells 可以有效地處理大量 Excel 工作簿。
+
+**修改驗證時有哪些常見錯誤？**  
+確保工作表和驗證索引存在，以避免 `IndexOutOfRangeException`。始終驗證來源目錄和輸出目錄的路徑。
+
+**如何解決儲存檔案時出現的問題？**  
+檢查檔案路徑權限並確保您的應用程式對指定目錄具有寫入權限。
+
+**Aspose.Cells 支援的 Excel 版本有限制嗎？**  
+Aspose.Cells 支援多種 Excel 格式，包括 Excel 97-2003 等舊版本和 XLSX 和 XLSM 等新版本。
 
 ## 資源
 利用這些寶貴的資源進一步探索：

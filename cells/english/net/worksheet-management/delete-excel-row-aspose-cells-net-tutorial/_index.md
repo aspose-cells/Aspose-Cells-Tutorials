@@ -163,28 +163,23 @@ To further explore Aspose.Cells capabilities, consider delving into its extensiv
 
 ## FAQ Section
 
-1. **How do I delete multiple rows at once?**
-   
-   Use the `DeleteRows` method, specifying the start index and number of rows to delete:
-   ```csharp
+**How do I delete multiple rows at once?**  
+Use the `DeleteRows` method, specifying the start index and number of rows to delete:
+```csharp
    worksheet.Cells.DeleteRows(2, 3); // Deletes 3 rows starting from row index 2
    ```
 
-2. **Can Aspose.Cells handle large Excel files efficiently?**
-   
-   Yes, it's designed for performance with efficient memory management techniques.
+**Can Aspose.Cells handle large Excel files efficiently?**  
+Yes, it's designed for performance with efficient memory management techniques.
 
-3. **What are the licensing options for Aspose.Cells?**
-   
-   You can start with a free trial and purchase licenses based on your needs.
+**What are the licensing options for Aspose.Cells?**  
+You can start with a free trial and purchase licenses based on your needs.
 
-4. **Is there support available if I encounter issues?**
-   
-   The [Aspose forum](https://forum.aspose.com/c/cells/9) is an excellent resource for support and community assistance.
+**Is there support available if I encounter issues?**  
+The [Aspose forum](https://forum.aspose.com/c/cells/9) is an excellent resource for support and community assistance.
 
-5. **How do I format cells after deleting rows?**
-   
-   Use the `Cells` property to access and style your worksheet's cells as needed.
+**How do I format cells after deleting rows?**  
+Use the `Cells` property to access and style your worksheet's cells as needed.
 
 ## Resources
 

@@ -160,16 +160,20 @@ Sẵn sàng thực hiện nhiều hơn? Hãy thử triển khai giải pháp nà
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để cài đặt Aspose.Cells cho Java bằng Maven?**  
-   Thêm đoạn mã phụ thuộc được cung cấp ở trên vào `pom.xml`.
-2. **'ListObject' trong Aspose.Cells là gì?**  
-   ListObject biểu thị một bảng hoặc danh sách trong bảng tính Excel.
-3. **Tôi có thể sửa đổi nhiều bảng trong một bảng tính không?**  
-   Vâng, lặp lại qua `worksheet.getListObjects()` để truy cập và sửa đổi từng bảng.
-4. **Làm thế nào để xử lý hiệu quả các bảng tính lớn?**  
-   Sử dụng chức năng thu gom rác của Java và xử lý dữ liệu thành từng phần khi có thể.
-5. **Tôi có thể tìm thêm tài liệu về Aspose.Cells cho Java ở đâu?**  
-   Ghé thăm [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/java/) để có hướng dẫn toàn diện và tài liệu tham khảo API.
+**Làm thế nào để cài đặt Aspose.Cells cho Java bằng Maven?**  
+Thêm đoạn mã phụ thuộc được cung cấp ở trên vào `pom.xml`.
+
+**'ListObject' trong Aspose.Cells là gì?**  
+ListObject biểu thị một bảng hoặc danh sách trong bảng tính Excel.
+
+**Tôi có thể sửa đổi nhiều bảng trong một bảng tính không?**  
+Vâng, lặp lại qua `worksheet.getListObjects()` để truy cập và sửa đổi từng bảng.
+
+**Làm thế nào để xử lý hiệu quả các bảng tính lớn?**  
+Sử dụng chức năng thu gom rác của Java và xử lý dữ liệu thành từng phần khi có thể.
+
+**Tôi có thể tìm thêm tài liệu về Aspose.Cells cho Java ở đâu?**  
+Ghé thăm [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/java/) để có hướng dẫn toàn diện và tài liệu tham khảo API.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/cells/java/)

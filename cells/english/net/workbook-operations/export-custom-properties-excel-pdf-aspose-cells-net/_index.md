@@ -187,20 +187,20 @@ Ready to take your skills to the next level? Try implementing these techniques i
 
 ## FAQ Section
 
-1. **What are custom properties in Excel?**
-   - Custom properties are metadata elements added to an Excel file for additional information storage beyond standard data.
-   
-2. **Can I export only specific custom properties?**
-   - Yes, you can configure which properties to include using `PdfSaveOptions`.
-   
-3. **Is Aspose.Cells free to use indefinitely?**
-   - A trial version is available, but full access requires a license purchase or temporary license application.
+**What are custom properties in Excel?**  
+Custom properties are metadata elements added to an Excel file for additional information storage beyond standard data.
 
-4. **How do I handle large Excel files efficiently with Aspose.Cells?**
-   - Use streaming techniques and optimize your PdfSaveOptions settings for better performance.
+**Can I export only specific custom properties?**  
+Yes, you can configure which properties to include using `PdfSaveOptions`.
 
-5. **Where can I find support if I encounter issues?**
-   - Visit the [Aspose forum](https://forum.aspose.com/c/cells/9) for community and professional assistance.
+**Is Aspose.Cells free to use indefinitely?**  
+A trial version is available, but full access requires a license purchase or temporary license application.
+
+**How do I handle large Excel files efficiently with Aspose.Cells?**  
+Use streaming techniques and optimize your PdfSaveOptions settings for better performance.
+
+**Where can I find support if I encounter issues?**  
+Visit the [Aspose forum](https://forum.aspose.com/c/cells/9) for community and professional assistance.
 
 ## Resources
 

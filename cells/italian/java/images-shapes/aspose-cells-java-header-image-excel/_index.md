@@ -138,16 +138,21 @@ Seguendo questa guida, hai imparato a migliorare le tue cartelle di lavoro Excel
 **Prossimi passi:** Per una comprensione più completa, sperimenta diverse impostazioni di pagina o integra questa funzionalità in progetti più ampi.
 
 ## Sezione FAQ
-1. **Qual è lo scopo dell'utilizzo di "&G" nelle intestazioni?**
-   - Viene utilizzato per inserire immagini nelle intestazioni di Excel, migliorando l'estetica del documento.
-2. **Come posso assicurarmi che la mia cartella di lavoro venga salvata correttamente?**
-   - Verificare il percorso e le autorizzazioni della directory di output; salvare i file con estensioni supportate da Aspose.Cells (ad esempio, `.xls`, `.xlsx`).
-3. **Posso usare questo codice per set di dati di grandi dimensioni in Excel?**
-   - Sì, ma è consigliabile ottimizzare le immagini e gestire l'utilizzo della memoria per mantenere le prestazioni.
-4. **Cosa succede se la mia immagine non viene visualizzata dopo il salvataggio?**
-   - Assicurarsi che il percorso dell'immagine sia corretto e che il suo formato sia supportato da Excel.
-5. **Aspose.Cells Java è compatibile con tutti i sistemi operativi?**
-   - Aspose.Cells per Java può essere eseguito su qualsiasi piattaforma che supporti Java, inclusi Windows, macOS e Linux.
+
+**Qual è lo scopo dell'utilizzo di "&G" nelle intestazioni?**  
+Viene utilizzato per inserire immagini nelle intestazioni di Excel, migliorando l'estetica del documento.
+
+**Come posso assicurarmi che la mia cartella di lavoro venga salvata correttamente?**  
+Verificare il percorso e le autorizzazioni della directory di output; salvare i file con estensioni supportate da Aspose.Cells (ad esempio, `.xls`, `.xlsx`).
+
+**Posso usare questo codice per set di dati di grandi dimensioni in Excel?**  
+Sì, ma è consigliabile ottimizzare le immagini e gestire l'utilizzo della memoria per mantenere le prestazioni.
+
+**Cosa succede se la mia immagine non viene visualizzata dopo il salvataggio?**  
+Assicurarsi che il percorso dell'immagine sia corretto e che il suo formato sia supportato da Excel.
+
+**Aspose.Cells Java è compatibile con tutti i sistemi operativi?**  
+Aspose.Cells per Java può essere eseguito su qualsiasi piattaforma che supporti Java, inclusi Windows, macOS e Linux.
 
 ## Risorse
 - [Documentazione di Aspose](https://reference.aspose.com/cells/java/)

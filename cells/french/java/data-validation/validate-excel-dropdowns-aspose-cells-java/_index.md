@@ -169,16 +169,21 @@ Vous savez maintenant valider les listes déroulantes Excel avec Aspose.Cells po
 **Appel à l'action :** Implémentez ces solutions dans votre prochain projet et constatez la différence que cela fait dans la gestion efficace des fichiers Excel !
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Cells pour Java ?**
-   - Une bibliothèque puissante pour manipuler des fichiers Excel par programmation, prenant en charge diverses fonctionnalités telles que la création, l'édition et la validation de documents Excel.
-2. **Comment installer Aspose.Cells pour mon projet ?**
-   - Utilisez Maven ou Gradle comme indiqué ci-dessus pour ajouter Aspose.Cells en tant que dépendance dans votre fichier de configuration de projet.
-3. **Puis-je utiliser Aspose.Cells sans acheter de licence ?**
-   - Oui, vous pouvez l'essayer avec un essai gratuit, mais certaines fonctionnalités peuvent être limitées jusqu'à ce que vous obteniez une licence temporaire ou achetée.
-4. **Quels sont les principaux avantages de l’utilisation des validations déroulantes dans les fichiers Excel ?**
-   - Les listes déroulantes permettent de garantir une saisie de données cohérente et précise en limitant les entrées aux options prédéfinies.
-5. **Comment résoudre les problèmes lors de la validation des listes déroulantes ?**
-   - Vérifiez l'exactitude des chemins d'accès aux fichiers, des noms de feuilles de calcul et des références de cellules ; reportez-vous à la documentation d'Aspose.Cells pour obtenir des conseils de dépannage avancés.
+
+**Qu'est-ce qu'Aspose.Cells pour Java ?**  
+Une bibliothèque puissante pour manipuler des fichiers Excel par programmation, prenant en charge diverses fonctionnalités telles que la création, l'édition et la validation de documents Excel.
+
+**Comment installer Aspose.Cells pour mon projet ?**  
+Utilisez Maven ou Gradle comme indiqué ci-dessus pour ajouter Aspose.Cells en tant que dépendance dans votre fichier de configuration de projet.
+
+**Puis-je utiliser Aspose.Cells sans acheter de licence ?**  
+Oui, vous pouvez l'essayer avec un essai gratuit, mais certaines fonctionnalités peuvent être limitées jusqu'à ce que vous obteniez une licence temporaire ou achetée.
+
+**Quels sont les principaux avantages de l’utilisation des validations déroulantes dans les fichiers Excel ?**  
+Les listes déroulantes permettent de garantir une saisie de données cohérente et précise en limitant les entrées aux options prédéfinies.
+
+**Comment résoudre les problèmes lors de la validation des listes déroulantes ?**  
+Vérifiez l'exactitude des chemins d'accès aux fichiers, des noms de feuilles de calcul et des références de cellules ; reportez-vous à la documentation d'Aspose.Cells pour obtenir des conseils de dépannage avancés.
 
 ## Ressources
 - [Documentation Java d'Aspose.Cells](https://reference.aspose.com/cells/java/)

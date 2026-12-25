@@ -215,9 +215,11 @@ Aspose.Cells for Java提供了大量實際應用程式：
 
 ## 常見問題部分
 
-1. **如何在我的專案中設定 Aspose.Cells？**
-   - 按照本指南中概述的方式使用 Maven 或 Gradle 依賴項。
-2. **我可以使用 Aspose.Cells 設定整行或整列的樣式嗎？**
-   - 是的，您可以使用 `StyleFlag` 班級。
-3. **Aspose.Cells 支援 Java 的哪些檔案格式？**
-   - 它支援各種 Excel 格式，包括 XLSX 和 CSV。
+**如何在我的專案中設定 Aspose.Cells？**  
+按照本指南中概述的方式使用 Maven 或 Gradle 依賴項。
+
+**我可以使用 Aspose.Cells 設定整行或整列的樣式嗎？**  
+是的，您可以使用 `StyleFlag` 班級。
+
+**Aspose.Cells 支援 Java 的哪些檔案格式？**  
+它支援各種 Excel 格式，包括 XLSX 和 CSV。

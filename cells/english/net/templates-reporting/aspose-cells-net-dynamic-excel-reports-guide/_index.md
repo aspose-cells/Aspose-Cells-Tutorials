@@ -160,20 +160,21 @@ Explore additional features such as conditional formatting rules or exporting re
 Try implementing these steps to enhance your Excel reporting capabilities today!
 
 ## FAQ Section
-1. **How do I install Aspose.Cells for .NET?**
-   - Install via NuGet package manager using `dotnet add package Aspose.Cells`.
 
-2. **Can I use Aspose.Cells without a license?**
-   - Yes, you can start with a free trial, but there are limitations on functionality.
+**How do I install Aspose.Cells for .NET?**  
+Install via NuGet package manager using `dotnet add package Aspose.Cells`.
 
-3. **What types of icons can I add to cells?**
-   - Traffic lights, arrows, stars, symbols, and flags using `ConditionalFormattingIcon`.
+**Can I use Aspose.Cells without a license?**  
+Yes, you can start with a free trial, but there are limitations on functionality.
 
-4. **How do I manage large datasets in Aspose.Cells?**
-   - Use efficient memory management practices and optimize your workbook.
+**What types of icons can I add to cells?**  
+Traffic lights, arrows, stars, symbols, and flags using `ConditionalFormattingIcon`.
 
-5. **Is it possible to integrate Aspose.Cells with other systems?**
-   - Yes, Aspose.Cells can be integrated with various platforms for enhanced data processing.
+**How do I manage large datasets in Aspose.Cells?**  
+Use efficient memory management practices and optimize your workbook.
+
+**Is it possible to integrate Aspose.Cells with other systems?**  
+Yes, Aspose.Cells can be integrated with various platforms for enhanced data processing.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/cells/net/)

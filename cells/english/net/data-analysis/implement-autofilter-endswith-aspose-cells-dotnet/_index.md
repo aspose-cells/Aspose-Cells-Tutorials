@@ -135,16 +135,21 @@ You've now learned how to implement Excel Autofilter "EndsWith" using Aspose.Cel
 As next steps, experiment with different filter criteria or integrate this functionality into larger applications to see how it can streamline your workflows.
 
 ## FAQ Section
-1. **Can I use Autofilter for columns other than the first one?**
-   - Yes! Adjust the column index in `worksheet.AutoFilter.Custom(0,...)` accordingly.
-2. **How do I apply multiple filter criteria simultaneously?**
-   - Use the `Add` method to combine different filters using logical operators like AND/OR.
-3. **What if my dataset is exceptionally large?**
-   - Consider processing data in chunks or optimizing your filter logic for performance.
-4. **Is Aspose.Cells free to use?**
-   - There's a free trial available, but full feature access requires a license.
-5. **Can I apply filters without knowing the exact string length?**
-   - Autofilter is designed to work with specific criteria such as "EndsWith", so ensure your criteria match expected data patterns.
+
+**Can I use Autofilter for columns other than the first one?**  
+Yes! Adjust the column index in `worksheet.AutoFilter.Custom(0,...)` accordingly.
+
+**How do I apply multiple filter criteria simultaneously?**  
+Use the `Add` method to combine different filters using logical operators like AND/OR.
+
+**What if my dataset is exceptionally large?**  
+Consider processing data in chunks or optimizing your filter logic for performance.
+
+**Is Aspose.Cells free to use?**  
+There's a free trial available, but full feature access requires a license.
+
+**Can I apply filters without knowing the exact string length?**  
+Autofilter is designed to work with specific criteria such as "EndsWith", so ensure your criteria match expected data patterns.
 
 ## Resources
 For further exploration and support:

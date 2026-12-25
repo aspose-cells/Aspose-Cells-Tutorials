@@ -148,20 +148,20 @@ Ya aprendió a convertir libros de Excel a formato HTML con opciones personaliza
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Cells para .NET?**
-   - Una biblioteca que permite el procesamiento de archivos de Excel, incluida la lectura, escritura y conversión a varios formatos.
+**¿Qué es Aspose.Cells para .NET?**  
+Una biblioteca que permite el procesamiento de archivos de Excel, incluida la lectura, escritura y conversión a varios formatos.
 
-2. **¿Cómo manejo archivos grandes de Excel con Aspose.Cells?**
-   - Procese los datos en fragmentos o utilice métodos que ahorren memoria proporcionados por la biblioteca.
+**¿Cómo manejo archivos grandes de Excel con Aspose.Cells?**  
+Procese los datos en fragmentos o utilice métodos que ahorren memoria proporcionados por la biblioteca.
 
-3. **¿Puedo personalizar aún más la salida HTML?**
-   - Sí, explorar `HtmlSaveOptions` para una mayor personalización, como configurar tipos de codificación e incrustar recursos.
+**¿Puedo personalizar aún más la salida HTML?**  
+Sí, explorar `HtmlSaveOptions` para una mayor personalización, como configurar tipos de codificación e incrustar recursos.
 
-4. **¿Cuáles son algunas alternativas a Aspose.Cells para la conversión de Excel?**
-   - Las bibliotecas de código abierto como EPPlus o ClosedXML ofrecen funcionalidades similares con características variables.
+**¿Cuáles son algunas alternativas a Aspose.Cells para la conversión de Excel?**  
+Las bibliotecas de código abierto como EPPlus o ClosedXML ofrecen funcionalidades similares con características variables.
 
-5. **¿Se requiere una licencia para el uso comercial de Aspose.Cells?**
-   - Sí, es necesaria una licencia comercial para implementaciones de producción sin limitaciones de prueba.
+**¿Se requiere una licencia para el uso comercial de Aspose.Cells?**  
+Sí, es necesaria una licencia comercial para implementaciones de producción sin limitaciones de prueba.
 
 ## Recursos
 - [Documentación de Aspose.Cells](https://reference.aspose.com/cells/net/)

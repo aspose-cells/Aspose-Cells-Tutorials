@@ -142,20 +142,20 @@ I prossimi passi includono l'esplorazione di funzionalità più avanzate, come l
 
 ## Sezione FAQ
 
-1. **Cosa succede se il foglio di lavoro è ancora protetto dopo l'esecuzione `Unprotect()`?**
-   - Assicurarsi che non vi siano protezioni aggiuntive, come password a livello di cartella di lavoro.
-   
-2. **Posso salvare i file Excel in formati diversi da Excel 97-2003?**
-   - Sì, Aspose.Cells supporta vari formati, tra cui XLSX, CSV e altri.
+**Cosa succede se il foglio di lavoro è ancora protetto dopo l'esecuzione `Unprotect()`?**  
+Assicurarsi che non vi siano protezioni aggiuntive, come password a livello di cartella di lavoro.
 
-3. **Come posso gestire in modo efficiente file Excel di grandi dimensioni con Aspose.Cells?**
-   - Utilizzare pratiche che consentono di utilizzare in modo efficiente la memoria, come lo streaming dei dati, anziché caricare intere cartelle di lavoro nella memoria.
+**Posso salvare i file Excel in formati diversi da Excel 97-2003?**  
+Sì, Aspose.Cells supporta vari formati, tra cui XLSX, CSV e altri.
 
-4. **È necessaria una licenza per tutte le funzionalità?**
-   - Alcune funzionalità avanzate richiedono una licenza valida, ma le operazioni di base possono essere testate utilizzando la versione di prova gratuita.
+**Come posso gestire in modo efficiente file Excel di grandi dimensioni con Aspose.Cells?**  
+Utilizzare pratiche che consentono di utilizzare in modo efficiente la memoria, come lo streaming dei dati, anziché caricare intere cartelle di lavoro nella memoria.
 
-5. **Cosa succede se riscontro degli errori durante la manipolazione della cartella di lavoro?**
-   - Controllare i messaggi di errore per indizi e fare riferimento a [Documentazione di Aspose](https://reference.aspose.com/cells/net/) O [forum di supporto](https://forum.aspose.com/c/cells/9).
+**È necessaria una licenza per tutte le funzionalità?**  
+Alcune funzionalità avanzate richiedono una licenza valida, ma le operazioni di base possono essere testate utilizzando la versione di prova gratuita.
+
+**Cosa succede se riscontro degli errori durante la manipolazione della cartella di lavoro?**  
+Controllare i messaggi di errore per indizi e fare riferimento a [Documentazione di Aspose](https://reference.aspose.com/cells/net/) O [forum di supporto](https://forum.aspose.com/c/cells/9).
 
 ## Risorse
 

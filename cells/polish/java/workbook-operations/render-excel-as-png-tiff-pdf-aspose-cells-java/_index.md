@@ -158,16 +158,21 @@ W tej sekcji pokażemy, jak renderować pliki Excela do formatów PNG, TIFF i PD
 Nauczyłeś się już, jak konwertować pliki Excel do formatów PNG, TIFF i PDF za pomocą Aspose.Cells for Java. Te umiejętności znacznie poprawią Twoje możliwości prezentacji danych. Aby poznać więcej funkcji Aspose.Cells, zapoznaj się z ich [dokumentacja](https://reference.aspose.com/cells/java/) lub wypróbuj bezpłatną wersję próbną.
 
 ## Sekcja FAQ
-1. **Jak radzić sobie z dużymi plikami Excela?**
-   - Aby zwiększyć wydajność przetwarzania, warto podzielić duże skoroszyty na mniejsze.
-2. **Czy mogę dostosować rozdzielczość obrazu podczas renderowania?**
-   - Tak, dostosuj ustawienia DPI w `ImageOrPrintOptions`.
-3. **Co zrobić, jeśli moja domyślna czcionka nie jest dostępna we wszystkich systemach?**
-   - Upewnij się, że wybrana domyślna czcionka jest zainstalowana we wszystkich systemach docelowych.
-4. **Jak ubiegać się o tymczasową licencję?**
-   - Odwiedzać [Strona tymczasowej licencji Aspose](https://purchase.aspose.com/temporary-license/) Aby uzyskać instrukcje.
-5. **Gdzie mogę znaleźć pomoc, jeśli napotkam problemy?**
-   - Użyj [Fora Aspose](https://forum.aspose.com/c/cells/9) aby zwrócić się o pomoc do społeczności i ekspertów Aspose.
+
+**Jak radzić sobie z dużymi plikami Excela?**  
+Aby zwiększyć wydajność przetwarzania, warto podzielić duże skoroszyty na mniejsze.
+
+**Czy mogę dostosować rozdzielczość obrazu podczas renderowania?**  
+Tak, dostosuj ustawienia DPI w `ImageOrPrintOptions`.
+
+**Co zrobić, jeśli moja domyślna czcionka nie jest dostępna we wszystkich systemach?**  
+Upewnij się, że wybrana domyślna czcionka jest zainstalowana we wszystkich systemach docelowych.
+
+**Jak ubiegać się o tymczasową licencję?**  
+Odwiedzać [Strona tymczasowej licencji Aspose](https://purchase.aspose.com/temporary-license/) Aby uzyskać instrukcje.
+
+**Gdzie mogę znaleźć pomoc, jeśli napotkam problemy?**  
+Użyj [Fora Aspose](https://forum.aspose.com/c/cells/9) aby zwrócić się o pomoc do społeczności i ekspertów Aspose.
 
 ## Zasoby
 - **Dokumentacja:** [Dokumentacja Aspose.Cells Java](https://reference.aspose.com/cells/java/)

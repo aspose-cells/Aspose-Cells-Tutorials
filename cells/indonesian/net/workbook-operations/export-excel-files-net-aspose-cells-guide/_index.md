@@ -133,20 +133,21 @@ Az útmutató követésével megtanultad, hogyan exportálhatsz Excel fájlokat 
 **Cselekvésre ösztönzés:** Próbáld ki ezt a megoldást a következő projektedben, hogy első kézből tapasztald meg az előnyeit!
 
 ## GYIK szekció (H2)
-1. **Hogyan kezelhetek nagy Excel fájlokat az Aspose.Cells segítségével?**
-   - Használj streamelési funkciókat és optimalizáld a memóriabeállításokat a jobb teljesítmény érdekében.
 
-2. **Exportálhatok adatokat egy adatbázisból közvetlenül egy Excel fájlba az Aspose.Cells használatával?**
-   - Igen, integrálja az adatbázis-lekérdezéseit a munkafüzet létrehozási folyamatába.
+**Hogyan kezelhetek nagy Excel fájlokat az Aspose.Cells segítségével?**  
+Használj streamelési funkciókat és optimalizáld a memóriabeállításokat a jobb teljesítmény érdekében.
 
-3. **Milyen formátumokban tud az Aspose.Cells fájlokat menteni?**
-   - Különböző formátumokat támogat, például XLSX, CSV, PDF és egyebeket.
+**Exportálhatok adatokat egy adatbázisból közvetlenül egy Excel fájlba az Aspose.Cells használatával?**  
+Igen, integrálja az adatbázis-lekérdezéseit a munkafüzet létrehozási folyamatába.
 
-4. **Van támogatás az egyéni formázáshoz az exportált Excel fájlokban?**
-   - Természetesen használd az Aspose.Cells által biztosított formázási lehetőségeket a táblázataid testreszabásához.
+**Milyen formátumokban tud az Aspose.Cells fájlokat menteni?**  
+Különböző formátumokat támogat, például XLSX, CSV, PDF és egyebeket.
 
-5. **Hogyan oldhatom meg a fájlexportálási hibákat?**
-   - Ellenőrizze a szerver jogosultságait, gondoskodjon a megfelelő inicializálásról `HttpResponse` objektumot, és tekintse át a hibanaplókat a részletes üzenetekért.
+**Van támogatás az egyéni formázáshoz az exportált Excel fájlokban?**  
+Természetesen használd az Aspose.Cells által biztosított formázási lehetőségeket a táblázataid testreszabásához.
+
+**Hogyan oldhatom meg a fájlexportálási hibákat?**  
+Ellenőrizze a szerver jogosultságait, gondoskodjon a megfelelő inicializálásról `HttpResponse` objektumot, és tekintse át a hibanaplókat a részletes üzenetekért.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

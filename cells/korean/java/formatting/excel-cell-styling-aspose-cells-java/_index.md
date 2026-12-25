@@ -168,20 +168,20 @@ Excel 워크플로를 개선할 준비가 되셨나요? 이 기술들을 직접 
 
 ## FAQ 섹션
 
-1. **Java용 Aspose.Cells의 최신 버전은 무엇입니까?**
-   - 현재 안정적인 릴리스는 25.3이지만 항상 확인하세요. [Aspose 웹사이트](https://releases.aspose.com/cells/java/) 업데이트를 확인하세요.
+**Java용 Aspose.Cells의 최신 버전은 무엇입니까?**  
+현재 안정적인 릴리스는 25.3이지만 항상 확인하세요. [Aspose 웹사이트](https://releases.aspose.com/cells/java/) 업데이트를 확인하세요.
 
-2. **Aspose.Cells의 라이선스 문제를 어떻게 해결하나요?**
-   - 프로젝트에서 라이선스 파일이 올바르게 구성되었는지 확인하세요. [라이센스 페이지](https://purchase.aspose.com/temporary-license/) 일시적 또는 영구적 해결책이 필요한 경우.
+**Aspose.Cells의 라이선스 문제를 어떻게 해결하나요?**  
+프로젝트에서 라이선스 파일이 올바르게 구성되었는지 확인하세요. [라이센스 페이지](https://purchase.aspose.com/temporary-license/) 일시적 또는 영구적 해결책이 필요한 경우.
 
-3. **하나의 셀 범위에 여러 스타일을 적용할 수 있나요?**
-   - 예, 추가적으로 생성하고 구성합니다. `Style` 적용하기 전에 필요에 따라 객체를 사용하십시오. `applyStyle()`.
+**하나의 셀 범위에 여러 스타일을 적용할 수 있나요?**  
+예, 추가적으로 생성하고 구성합니다. `Style` 적용하기 전에 필요에 따라 객체를 사용하십시오. `applyStyle()`.
 
-4. **대용량 Excel 파일에 스타일을 지정하면 성능에 어떤 영향이 있나요?**
-   - 메모리 사용량에 주의하세요. 대용량 데이터 세트를 청크로 처리하거나 다음과 같은 방법을 사용하여 리소스 관리를 최적화하는 것을 고려하세요. `Workbook.dispose()`.
+**대용량 Excel 파일에 스타일을 지정하면 성능에 어떤 영향이 있나요?**  
+메모리 사용량에 주의하세요. 대용량 데이터 세트를 청크로 처리하거나 다음과 같은 방법을 사용하여 리소스 관리를 최적화하는 것을 고려하세요. `Workbook.dispose()`.
 
-5. **Aspose.Cells Java는 상업용 애플리케이션에 적합합니까?**
-   - 물론입니다. 강력한 기능과 안정적인 성능 덕분에 기업 환경에서 널리 사용되고 있습니다. 라이선스 관련 자세한 내용은 다음 링크를 참조하세요. [Aspose 구매 페이지](https://purchase.aspose.com/buy).
+**Aspose.Cells Java는 상업용 애플리케이션에 적합합니까?**  
+물론입니다. 강력한 기능과 안정적인 성능 덕분에 기업 환경에서 널리 사용되고 있습니다. 라이선스 관련 자세한 내용은 다음 링크를 참조하세요. [Aspose 구매 페이지](https://purchase.aspose.com/buy).
 
 ## 자원
 - **선적 서류 비치**: [Aspose Cells 문서](https://reference.aspose.com/cells/java/)

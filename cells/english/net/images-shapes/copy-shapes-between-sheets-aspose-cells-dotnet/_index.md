@@ -121,20 +121,20 @@ Ready to apply what you've learned? Try implementing these techniques in your ne
 
 ## FAQ Section
 
-1. **How do I install Aspose.Cells for .NET if I don't use .NET CLI?** 
-   You can use the Package Manager Console within Visual Studio: `PM> NuGet\Install-Package Aspose.Cells`.
+**How do I install Aspose.Cells for .NET if I don't use .NET CLI?**  
+You can use the Package Manager Console within Visual Studio: `PM> NuGet\Install-Package Aspose.Cells`.
 
-2. **Can I copy other types of shapes besides textboxes and ovals?**
-   Absolutely! Explore different indices in the shape collection to find and copy various shape types.
+**Can I copy other types of shapes besides textboxes and ovals?**  
+Absolutely! Explore different indices in the shape collection to find and copy various shape types.
 
-3. **What if my worksheet names differ from "Sheet1" and "Result"?**
-   Replace these strings with your actual sheet names within the code.
+**What if my worksheet names differ from "Sheet1" and "Result"?**  
+Replace these strings with your actual sheet names within the code.
 
-4. **How can I get help if I encounter issues?**
-   Visit the [Aspose.Cells Forum](https://forum.aspose.com/c/cells/9) for support.
+**How can I get help if I encounter issues?**  
+Visit the [Aspose.Cells Forum](https://forum.aspose.com/c/cells/9) for support.
 
-5. **Is there a limit to how many shapes I can copy at once?**
-   Generally, performance may degrade with very large files and numerous operations; consider optimizing as needed.
+**Is there a limit to how many shapes I can copy at once?**  
+Generally, performance may degrade with very large files and numerous operations; consider optimizing as needed.
 
 ## Resources
 - **Documentation**: [Aspose.Cells Documentation](https://reference.aspose.com/cells/net/)

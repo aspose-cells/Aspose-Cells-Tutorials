@@ -114,16 +114,21 @@ Dengan Aspose.Cells untuk Java, mengonversi lembar kerja Excel menjadi gambar me
 **Következő lépések:** Cobalah menerapkan fitur tambahan seperti pemrosesan batch beberapa lembar atau menyesuaikan format keluaran untuk memperluas fungsionalitas proyek Anda.
 
 ## GYIK szekció
-1. **Apa itu Aspose.Cells untuk Java?**
-   - Ini adalah pustaka yang memungkinkan Anda mengelola dan mengonversi berkas Excel dalam aplikasi Java.
-2. **Hogyan kezelhetek nagy Excel fájlokat az Aspose.Cells segítségével?**
-   - Optimalkan penggunaan memori dengan mengelola siklus hidup objek dan menggunakan API streaming jika tersedia.
-3. **Dapatkah saya menyesuaikan dimensi gambar saat mengubah lembaran menjadi gambar?**
-   - Ya, sesuaikan opsi rendering atau gambar pasca-proses sesuai kebutuhan untuk persyaratan dimensi tertentu.
-4. **Apa saja kesalahan umum selama konversi?**
-   - Pastikan jalur sudah benar dan periksa izin yang memadai pada direktori yang terlibat dalam membaca/menulis berkas.
-5. **Bagaimana cara meningkatkan kualitas gambar?**
-   - Meningkatkan pengaturan DPI di `ImageOrPrintOptions` Namun, perlu diingat juga adanya trade-off antara kinerja.
+
+**Apa itu Aspose.Cells untuk Java?**  
+Ini adalah pustaka yang memungkinkan Anda mengelola dan mengonversi berkas Excel dalam aplikasi Java.
+
+**Hogyan kezelhetek nagy Excel fájlokat az Aspose.Cells segítségével?**  
+Optimalkan penggunaan memori dengan mengelola siklus hidup objek dan menggunakan API streaming jika tersedia.
+
+**Dapatkah saya menyesuaikan dimensi gambar saat mengubah lembaran menjadi gambar?**  
+Ya, sesuaikan opsi rendering atau gambar pasca-proses sesuai kebutuhan untuk persyaratan dimensi tertentu.
+
+**Apa saja kesalahan umum selama konversi?**  
+Pastikan jalur sudah benar dan periksa izin yang memadai pada direktori yang terlibat dalam membaca/menulis berkas.
+
+**Bagaimana cara meningkatkan kualitas gambar?**  
+Meningkatkan pengaturan DPI di `ImageOrPrintOptions` Namun, perlu diingat juga adanya trade-off antara kinerja.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

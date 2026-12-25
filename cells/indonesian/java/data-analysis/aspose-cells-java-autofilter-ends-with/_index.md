@@ -132,16 +132,20 @@ Siap untuk mengembangkan keterampilan otomatisasi Anda lebih jauh? Pelajari lebi
 
 ## GYIK szekció
 
-1. **Bagaimana cara memulai dengan Aspose.Cells untuk Java?** 
-   Tambahkan dependensi pustaka menggunakan Maven atau Gradle, lalu dapatkan lisensi dari Aspose.
-2. **Bisakah saya menerapkan beberapa filter sekaligus?**
-   Ya, gunakan kriteria filter yang berbeda untuk menyempurnakan kumpulan data Anda lebih lanjut.
-3. **Bagaimana jika data saya tidak tersaring seperti yang diharapkan?**
-   Pastikan rentang Anda diatur dengan benar dan teks sama persis dengan memperhatikan huruf besar/kecil.
-4. **Apakah Aspose.Cells cocok untuk aplikasi berskala besar?**
-   Tentu saja! Dirancang untuk ketahanan, sehingga ideal untuk solusi perusahaan.
-5. **Di mana saya dapat menemukan lebih banyak contoh penggunaan autofilter?**
-   Jelajahi dokumentasi resmi dan forum komunitas untuk kasus penggunaan lanjutan dan contoh kode.
+**Bagaimana cara memulai dengan Aspose.Cells untuk Java?**  
+Tambahkan dependensi pustaka menggunakan Maven atau Gradle, lalu dapatkan lisensi dari Aspose.
+
+**Bisakah saya menerapkan beberapa filter sekaligus?**  
+Ya, gunakan kriteria filter yang berbeda untuk menyempurnakan kumpulan data Anda lebih lanjut.
+
+**Bagaimana jika data saya tidak tersaring seperti yang diharapkan?**  
+Pastikan rentang Anda diatur dengan benar dan teks sama persis dengan memperhatikan huruf besar/kecil.
+
+**Apakah Aspose.Cells cocok untuk aplikasi berskala besar?**  
+Tentu saja! Dirancang untuk ketahanan, sehingga ideal untuk solusi perusahaan.
+
+**Di mana saya dapat menemukan lebih banyak contoh penggunaan autofilter?**  
+Jelajahi dokumentasi resmi dan forum komunitas untuk kasus penggunaan lanjutan dan contoh kode.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

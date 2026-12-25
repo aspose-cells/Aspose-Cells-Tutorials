@@ -155,20 +155,20 @@ Az útmutató követésével megtanultad, hogyan importálhatsz hatékonyan egy�
 
 ## GYIK szekció
 
-1. **Importálhatok objektumokat nem egyesített cellákba?**
-   - Igen, állítsa be `ImportTableOptions` ennek megfelelően kihagyja az egyesített cellaellenőrzéseket.
-   
-2. **Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells segítségével?**
-   - Használja a streaming API-t a hatalmas Excel-fájlok hatékony kezeléséhez.
+**Importálhatok objektumokat nem egyesített cellákba?**  
+Igen, állítsa be `ImportTableOptions` ennek megfelelően kihagyja az egyesített cellaellenőrzéseket.
 
-3. **Mi van, ha az adattípusaim nem egyeznek a sablon oszlopaival?**
-   - Győződjön meg arról, hogy az egyéni objektum tulajdonságai összhangban vannak az Excelben várt adatformátumokkal.
+**Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells segítségével?**  
+Használja a streaming API-t a hatalmas Excel-fájlok hatékony kezeléséhez.
 
-4. **Van-e korlátozás az importálható objektumok számára?**
-   - teljesítmény a rendszer erőforrásaitól függően változhat; először minta adatkészletekkel tesztelje.
+**Mi van, ha az adattípusaim nem egyeznek a sablon oszlopaival?**  
+Győződjön meg arról, hogy az egyéni objektum tulajdonságai összhangban vannak az Excelben várt adatformátumokkal.
 
-5. **Hogyan javíthatom ki az importálás során felmerülő hibákat?**
-   - Ellenőrizze a sablon integritását és biztosítsa a megfelelő konfigurációt `ImportTableOptions`.
+**Van-e korlátozás az importálható objektumok számára?**  
+teljesítmény a rendszer erőforrásaitól függően változhat; először minta adatkészletekkel tesztelje.
+
+**Hogyan javíthatom ki az importálás során felmerülő hibákat?**  
+Ellenőrizze a sablon integritását és biztosítsa a megfelelő konfigurációt `ImportTableOptions`.
 
 ## Erőforrás
 

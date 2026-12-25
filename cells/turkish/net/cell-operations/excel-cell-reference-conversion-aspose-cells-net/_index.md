@@ -123,20 +123,20 @@ Uygulamaya hazır mısınız? Bugün kendi hücre dizinlerinizi dönüştürmeyi
 
 ## SSS Bölümü
 
-1. **Birincil kullanım amacı nedir? `CellsHelper.CellIndexToName` Aspose.Cells for .NET'te mi?**
-   - Sıfır tabanlı satır ve sütun indekslerini Excel'in "A1" gibi okunabilir hücre referanslarına dönüştürür.
+**Birincil kullanım amacı nedir? `CellsHelper.CellIndexToName` Aspose.Cells for .NET'te mi?**  
+Sıfır tabanlı satır ve sütun indekslerini Excel'in "A1" gibi okunabilir hücre referanslarına dönüştürür.
 
-2. **Bu özelliği büyük veri kümelerinde performans sorunu yaşamadan kullanabilir miyim?**
-   - Evet, ancak kaynak kullanımını optimize etmek için toplu işlemleri göz önünde bulundurun.
+**Bu özelliği büyük veri kümelerinde performans sorunu yaşamadan kullanabilir miyim?**  
+Evet, ancak kaynak kullanımını optimize etmek için toplu işlemleri göz önünde bulundurun.
 
-3. **Aspose.Cells için geçici lisansı nasıl alabilirim?**
-   - Ziyaret edin [Aspose web sitesi](https://purchase.aspose.com/temporary-license/) ve geçici lisans almak için talimatları izleyin.
+**Aspose.Cells için geçici lisansı nasıl alabilirim?**  
+Ziyaret edin [Aspose web sitesi](https://purchase.aspose.com/temporary-license/) ve geçici lisans almak için talimatları izleyin.
 
-4. **Geçersiz endeksleri zarif bir şekilde ele almanın bir yolu var mı?**
-   - Aramadan önce kontrolleri uygulayın `CellIndexToName` endekslerin geçerli aralıklarda olduğundan emin olmak için.
+**Geçersiz endeksleri zarif bir şekilde ele almanın bir yolu var mı?**  
+Aramadan önce kontrolleri uygulayın `CellIndexToName` endekslerin geçerli aralıklarda olduğundan emin olmak için.
 
-5. **Bu özellik mevcut .NET uygulamalarına entegre edilebilir mi?**
-   - Kesinlikle! Aspose.Cells herhangi bir .NET projesiyle kusursuz bir şekilde entegre olacak şekilde tasarlanmıştır.
+**Bu özellik mevcut .NET uygulamalarına entegre edilebilir mi?**  
+Kesinlikle! Aspose.Cells herhangi bir .NET projesiyle kusursuz bir şekilde entegre olacak şekilde tasarlanmıştır.
 
 ## Kaynaklar
 

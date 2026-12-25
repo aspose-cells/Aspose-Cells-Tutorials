@@ -160,20 +160,20 @@ Gotowy, aby to wypróbować? Wdrażaj to, czego nauczyłeś się dzisiaj, w swoi
 
 ## Sekcja FAQ
 
-1. **Jaki jest najlepszy sposób instalacji Aspose.Cells dla Java?**
-   - Użyj zależności Maven lub Gradle, aby zapewnić bezproblemową integrację z procesem kompilacji.
+**Jaki jest najlepszy sposób instalacji Aspose.Cells dla Java?**  
+Użyj zależności Maven lub Gradle, aby zapewnić bezproblemową integrację z procesem kompilacji.
 
-2. **Czy mogę ustawić wysokość wierszy dynamicznie na podstawie zawartości?**
-   - Tak, wysokość wierszy można obliczyć i dostosować programowo, analizując rozmiar treści.
+**Czy mogę ustawić wysokość wierszy dynamicznie na podstawie zawartości?**  
+Tak, wysokość wierszy można obliczyć i dostosować programowo, analizując rozmiar treści.
 
-3. **Co zrobić, jeśli mój plik Excel jest za duży, aby móc go wydajnie obsłużyć?**
-   - Rozważ optymalizację struktury skoroszytu lub przetwarzanie danych w blokach.
+**Co zrobić, jeśli mój plik Excel jest za duży, aby móc go wydajnie obsłużyć?**  
+Rozważ optymalizację struktury skoroszytu lub przetwarzanie danych w blokach.
 
-4. **Jak mogę nabyć tymczasową licencję na Aspose.Cells?**
-   - Odwiedź [Strona licencji tymczasowej](https://purchase.aspose.com/temporary-license/) na ich stronie internetowej.
+**Jak mogę nabyć tymczasową licencję na Aspose.Cells?**  
+Odwiedź [Strona licencji tymczasowej](https://purchase.aspose.com/temporary-license/) na ich stronie internetowej.
 
-5. **Gdzie mogę znaleźć więcej przykładów wykorzystania Aspose.Cells w Javie?**
-   - Ten [Dokumentacja Aspose](https://reference.aspose.com/cells/java/) jest świetnym źródłem szczegółowych przewodników i przykładów kodu.
+**Gdzie mogę znaleźć więcej przykładów wykorzystania Aspose.Cells w Javie?**  
+Ten [Dokumentacja Aspose](https://reference.aspose.com/cells/java/) jest świetnym źródłem szczegółowych przewodników i przykładów kodu.
 
 ## Zasoby
 

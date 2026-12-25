@@ -176,20 +176,20 @@ Trong suốt hướng dẫn này, bạn đã học cách sử dụng hiệu qu�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Sự khác biệt giữa XPS và PDF là gì?**
-   - Cả hai đều là định dạng tài liệu có bố cục cố định, nhưng XPS phù hợp hơn với kiến trúc in của Windows.
+**Sự khác biệt giữa XPS và PDF là gì?**  
+Cả hai đều là định dạng tài liệu có bố cục cố định, nhưng XPS phù hợp hơn với kiến trúc in của Windows.
 
-2. **Tôi có thể chuyển đổi Excel sang các định dạng hình ảnh khác bằng Aspose.Cells không?**
-   - Có, bạn có thể cấu hình `ImageOrPrintOptions` để lưu ở nhiều định dạng hình ảnh khác nhau như PNG hoặc JPEG.
+**Tôi có thể chuyển đổi Excel sang các định dạng hình ảnh khác bằng Aspose.Cells không?**  
+Có, bạn có thể cấu hình `ImageOrPrintOptions` để lưu ở nhiều định dạng hình ảnh khác nhau như PNG hoặc JPEG.
 
-3. **Tôi phải xử lý việc cấp phép cho các ứng dụng quy mô lớn như thế nào?**
-   - Đối với mục đích sử dụng của doanh nghiệp, hãy cân nhắc mua giấy phép thương mại từ [Đặt ra](https://purchase.aspose.com/buy).
+**Tôi phải xử lý việc cấp phép cho các ứng dụng quy mô lớn như thế nào?**  
+Đối với mục đích sử dụng của doanh nghiệp, hãy cân nhắc mua giấy phép thương mại từ [Đặt ra](https://purchase.aspose.com/buy).
 
-4. **Có bất kỳ hạn chế nào khi kết xuất bảng tính lớn không?**
-   - Việc hiển thị các bảng tính rất lớn có thể yêu cầu tối ưu hóa để quản lý việc sử dụng bộ nhớ hiệu quả.
+**Có bất kỳ hạn chế nào khi kết xuất bảng tính lớn không?**  
+Việc hiển thị các bảng tính rất lớn có thể yêu cầu tối ưu hóa để quản lý việc sử dụng bộ nhớ hiệu quả.
 
-5. **Làm thế nào tôi có thể khắc phục sự cố với Aspose.Cells?**
-   - Tham khảo tài liệu toàn diện hoặc tham gia với [Diễn đàn cộng đồng Aspose](https://forum.aspose.com/c/cells/9) để được hỗ trợ.
+**Làm thế nào tôi có thể khắc phục sự cố với Aspose.Cells?**  
+Tham khảo tài liệu toàn diện hoặc tham gia với [Diễn đàn cộng đồng Aspose](https://forum.aspose.com/c/cells/9) để được hỗ trợ.
 
 ## Tài nguyên
 

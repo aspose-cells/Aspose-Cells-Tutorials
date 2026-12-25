@@ -111,16 +111,21 @@ Ya aprendió a extraer fuentes de un libro de Excel con Aspose.Cells para .NET. 
 **Próximos pasos**¡Intenta aplicar este conocimiento en un proyecto propio para ver los beneficios de primera mano!
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.Cells para .NET?**
-   - Una biblioteca completa para manipular archivos Excel mediante programación dentro de aplicaciones .NET.
-2. **¿Puedo utilizar Aspose.Cells con otros lenguajes de programación?**
-   - Sí, Aspose ofrece bibliotecas para Java, Python y más. Consulta su documentación para más detalles.
-3. **¿Cuáles son los requisitos del sistema para utilizar Aspose.Cells?**
-   - Requiere un entorno .NET compatible (Framework o Core) instalado en su máquina.
-4. **¿Cómo puedo manejar archivos grandes de Excel de manera eficiente con Aspose.Cells?**
-   - Utilice métodos que hagan un uso eficiente de la memoria y deseche los objetos cuando no sean necesarios para optimizar el rendimiento.
-5. **¿Existe soporte para extraer imágenes junto con fuentes?**
-   - Sí, Aspose.Cells ofrece amplias funciones para administrar todos los elementos del libro de trabajo, incluidas las imágenes.
+
+**¿Qué es Aspose.Cells para .NET?**  
+Una biblioteca completa para manipular archivos Excel mediante programación dentro de aplicaciones .NET.
+
+**¿Puedo utilizar Aspose.Cells con otros lenguajes de programación?**  
+Sí, Aspose ofrece bibliotecas para Java, Python y más. Consulta su documentación para más detalles.
+
+**¿Cuáles son los requisitos del sistema para utilizar Aspose.Cells?**  
+Requiere un entorno .NET compatible (Framework o Core) instalado en su máquina.
+
+**¿Cómo puedo manejar archivos grandes de Excel de manera eficiente con Aspose.Cells?**  
+Utilice métodos que hagan un uso eficiente de la memoria y deseche los objetos cuando no sean necesarios para optimizar el rendimiento.
+
+**¿Existe soporte para extraer imágenes junto con fuentes?**  
+Sí, Aspose.Cells ofrece amplias funciones para administrar todos los elementos del libro de trabajo, incluidas las imágenes.
 
 ## Recursos
 - [Documentación de Aspose.Cells](https://reference.aspose.com/cells/net/)

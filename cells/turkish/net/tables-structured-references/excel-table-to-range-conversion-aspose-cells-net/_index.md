@@ -160,20 +160,20 @@ Aspose.Cells'in ek özelliklerini keşfetmek için dokümanları inceleyin veya 
 
 ## SSS Bölümü
 
-1. **Aspose.Cells for .NET nedir?**
-   - .NET uygulamalarında Excel dosya düzenleme için tasarlanmış güçlü bir kütüphane.
+**Aspose.Cells for .NET nedir?**  
+.NET uygulamalarında Excel dosya düzenleme için tasarlanmış güçlü bir kütüphane.
 
-2. **Aspose.Cells'i projeme nasıl yüklerim?**
-   - Daha önce gösterildiği gibi .NET CLI veya Paket Yöneticisini kullanın.
+**Aspose.Cells'i projeme nasıl yüklerim?**  
+Daha önce gösterildiği gibi .NET CLI veya Paket Yöneticisini kullanın.
 
-3. **Excel tablosunun yalnızca bir kısmını aralığa dönüştürebilir miyim?**
-   - Evet, kullanarak `TableToRangeOptions` özel yapılandırmaları belirtmek için.
+**Excel tablosunun yalnızca bir kısmını aralığa dönüştürebilir miyim?**  
+Evet, kullanarak `TableToRangeOptions` özel yapılandırmaları belirtmek için.
 
-4. **Dizin yollarım yanlışsa ne yapmalıyım?**
-   - Kodunuzu yürütmeden önce yolları doğrulayın ve düzeltin.
+**Dizin yollarım yanlışsa ne yapmalıyım?**  
+Kodunuzu yürütmeden önce yolları doğrulayın ve düzeltin.
 
-5. **Tabloları aralıklara dönüştürürken herhangi bir sınırlama var mı?**
-   - Dönüştürme sonrasında tablo yapılarının değişebileceğinden, bunları anladığınızdan emin olun.
+**Tabloları aralıklara dönüştürürken herhangi bir sınırlama var mı?**  
+Dönüştürme sonrasında tablo yapılarının değişebileceğinden, bunları anladığınızdan emin olun.
 
 ## Kaynaklar
 

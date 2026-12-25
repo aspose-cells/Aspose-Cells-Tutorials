@@ -146,16 +146,21 @@ In questo tutorial, abbiamo esplorato come gestire le versioni delle cartelle di
 I prossimi passi includono la sperimentazione di diverse configurazioni o l'integrazione di queste funzionalità in progetti più ampi. Esplora [Documentazione di Aspose](https://reference.aspose.com/cells/java/) per funzionalità più avanzate.
 
 ## Sezione FAQ
-1. **Come posso verificare se la mia licenza Aspose.Cells è valida?**
-   - Assicurati che il percorso del file di licenza sia impostato correttamente e chiama `license.setLicense()` per convalidare.
-2. **Posso caricare contemporaneamente più cartelle di lavoro con filtri diversi?**
-   - Sì, configura separatamente `LoadOptions` istanze per ogni cartella di lavoro, secondo necessità.
-3. **Cosa devo fare se la cartella di lavoro non riesce a salvare?**
-   - Verifica i permessi dei file nella directory di output e assicurati che ci sia abbastanza spazio su disco.
-4. **Come posso escludere altri elementi come commenti o fogli di lavoro durante il caricamento?**
-   - Utilizza filtri aggiuntivi come `LoadDataFilterOptions.COMMENTS` entro `LoadFilter`.
-5. **Quali sono i vantaggi dell'utilizzo di Aspose.Cells per la gestione delle versioni?**
-   - Semplifica il monitoraggio e garantisce la compatibilità tra diversi ambienti.
+
+**Come posso verificare se la mia licenza Aspose.Cells è valida?**  
+Assicurati che il percorso del file di licenza sia impostato correttamente e chiama `license.setLicense()` per convalidare.
+
+**Posso caricare contemporaneamente più cartelle di lavoro con filtri diversi?**  
+Sì, configura separatamente `LoadOptions` istanze per ogni cartella di lavoro, secondo necessità.
+
+**Cosa devo fare se la cartella di lavoro non riesce a salvare?**  
+Verifica i permessi dei file nella directory di output e assicurati che ci sia abbastanza spazio su disco.
+
+**Come posso escludere altri elementi come commenti o fogli di lavoro durante il caricamento?**  
+Utilizza filtri aggiuntivi come `LoadDataFilterOptions.COMMENTS` entro `LoadFilter`.
+
+**Quali sono i vantaggi dell'utilizzo di Aspose.Cells per la gestione delle versioni?**  
+Semplifica il monitoraggio e garantisce la compatibilità tra diversi ambienti.
 
 ## Risorse
 - [Documentazione di Aspose Cells](https://reference.aspose.com/cells/java/)

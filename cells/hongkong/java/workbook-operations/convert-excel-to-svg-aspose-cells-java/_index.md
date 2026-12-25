@@ -168,13 +168,18 @@ for (int i = 0; i < sheetCount; i++) {
 嘗試使用您自己專案中的範例工作簿來執行這些步驟！透過將 SVG 輸出整合到 Web 應用程式或設計工具中來進一步探索。
 
 ## 常見問題部分
-1. **什麼是 Aspose.Cells for Java？**
-   - 使用 Java 以程式設計方式讀取、寫入和操作 Excel 檔案的函式庫。
-2. **如何取得 Aspose.Cells 授權？**
-   - 您可以免費試用或購買許可證 [Aspose的網站](https://purchase。aspose.com/buy).
-3. **SVG 可以在不損失品質的情況下縮放嗎？**
-   - 是的，SVG 是基於向量的，並且在任何比例下都能保持影像清晰度。
-4. **Aspose.Cells 支援哪些格式的輸出？**
-   - 除了 SVG，它還支援各種其他影像格式，如 PNG、JPEG 和 PDF。
-5. **如何使用 Java 處理大型 Excel 檔案？**
-   - 優化記憶體管理並考慮批次處理以有效處理大檔案。
+
+**什麼是 Aspose.Cells for Java？**  
+使用 Java 以程式設計方式讀取、寫入和操作 Excel 檔案的函式庫。
+
+**如何取得 Aspose.Cells 授權？**  
+您可以免費試用或購買許可證 [Aspose的網站](https://purchase。aspose.com/buy).
+
+**SVG 可以在不損失品質的情況下縮放嗎？**  
+是的，SVG 是基於向量的，並且在任何比例下都能保持影像清晰度。
+
+**Aspose.Cells 支援哪些格式的輸出？**  
+除了 SVG，它還支援各種其他影像格式，如 PNG、JPEG 和 PDF。
+
+**如何使用 Java 處理大型 Excel 檔案？**  
+優化記憶體管理並考慮批次處理以有效處理大檔案。

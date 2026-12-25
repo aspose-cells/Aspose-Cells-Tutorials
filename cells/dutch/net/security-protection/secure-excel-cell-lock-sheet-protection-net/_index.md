@@ -120,16 +120,20 @@ In deze tutorial hebben we uitgelegd hoe je individuele cellen kunt vergrendelen
 
 ## FAQ-sectie
 
-1. **Hoe ontgrendel ik een vergrendelde cel in Aspose.Cells?**
-   - Set `IsLocked` naar `false` voor de specifieke celstijl.
-2. **Kan ik beveiliging toepassen zonder wachtwoord?**
-   - Ja, maar het is minder veilig dan het daadwerkelijk gebruiken van een dergelijke app.
-3. **Wat betekent `ProtectionType.All` Doen?**
-   - Hiermee worden alle wijzigingen geblokkeerd, tenzij deze worden overschreven met een wachtwoord.
-4. **Hoe kan ik een heel werkblad ontgrendelen?**
-   - Gebruik de `Unprotect()` methode op het werkbladobject.
-5. **Zijn er beperkingen aan de gratis proeflicentie?**
-   - Met de gratis proefperiode heeft u 30 dagen lang toegang tot alle functies.
+**Hoe ontgrendel ik een vergrendelde cel in Aspose.Cells?**  
+Set `IsLocked` naar `false` voor de specifieke celstijl.
+
+**Kan ik beveiliging toepassen zonder wachtwoord?**  
+Ja, maar het is minder veilig dan het daadwerkelijk gebruiken van een dergelijke app.
+
+**Wat betekent `ProtectionType.All` Doen?**  
+Hiermee worden alle wijzigingen geblokkeerd, tenzij deze worden overschreven met een wachtwoord.
+
+**Hoe kan ik een heel werkblad ontgrendelen?**  
+Gebruik de `Unprotect()` methode op het werkbladobject.
+
+**Zijn er beperkingen aan de gratis proeflicentie?**  
+Met de gratis proefperiode heeft u 30 dagen lang toegang tot alle functies.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/cells/net/)

@@ -136,20 +136,21 @@ Chúng tôi đã khám phá cách sao chép hình ảnh giữa các trang tính 
 Bạn đã sẵn sàng thử chưa? Hãy triển khai giải pháp này vào dự án tiếp theo của bạn và xem nó hợp lý hóa quy trình làm việc của bạn như thế nào!
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để xử lý nhiều hình ảnh cùng một lúc?**
-   - Lặp lại qua `Pictures` bộ sưu tập bảng tính để quản lý từng hình ảnh riêng lẻ.
 
-2. **Nếu không tìm thấy ảnh gốc của tôi thì sao?**
-   - Đảm bảo rằng bảng tính và mục lục đã chỉ định tồn tại trong sổ làm việc của bạn.
+**Làm thế nào để xử lý nhiều hình ảnh cùng một lúc?**  
+Lặp lại qua `Pictures` bộ sưu tập bảng tính để quản lý từng hình ảnh riêng lẻ.
 
-3. **Phương pháp này có thể áp dụng với các dự án .NET Core không?**
-   - Có, Aspose.Cells cho .NET hỗ trợ cả .NET Framework và .NET Core/5+.
+**Nếu không tìm thấy ảnh gốc của tôi thì sao?**  
+Đảm bảo rằng bảng tính và mục lục đã chỉ định tồn tại trong sổ làm việc của bạn.
 
-4. **Có thể sao chép hình ảnh mà không cần thay đổi kích thước không?**
-   - Bộ `WidthScale` Và `HeightScale` tham số thành 100% nếu bạn muốn kích thước hình ảnh không thay đổi.
+**Phương pháp này có thể áp dụng với các dự án .NET Core không?**  
+Có, Aspose.Cells cho .NET hỗ trợ cả .NET Framework và .NET Core/5+.
 
-5. **Làm thế nào để tích hợp chức năng này với các hệ thống khác?**
-   - Aspose.Cells có thể được sử dụng cùng với API hoặc cơ sở dữ liệu để tự động hóa các tác vụ Excel dựa trên dữ liệu.
+**Có thể sao chép hình ảnh mà không cần thay đổi kích thước không?**  
+Bộ `WidthScale` Và `HeightScale` tham số thành 100% nếu bạn muốn kích thước hình ảnh không thay đổi.
+
+**Làm thế nào để tích hợp chức năng này với các hệ thống khác?**  
+Aspose.Cells có thể được sử dụng cùng với API hoặc cơ sở dữ liệu để tự động hóa các tác vụ Excel dựa trên dữ liệu.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/)

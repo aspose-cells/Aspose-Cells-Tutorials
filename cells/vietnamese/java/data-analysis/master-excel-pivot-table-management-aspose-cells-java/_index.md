@@ -178,20 +178,20 @@ Bằng cách làm theo hướng dẫn này, giờ đây bạn đã có các côn
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Cells là gì?**
-   - Một thư viện để quản lý các tệp Excel theo chương trình bằng nhiều ngôn ngữ lập trình khác nhau bao gồm cả Java.
-   
-2. **Làm thế nào để xử lý nhiều bảng trục trong một bảng tính?**
-   - Sử dụng cấu trúc vòng lặp để lặp lại bộ sưu tập được trả về bởi `getPivotTables()`.
+**Aspose.Cells là gì?**  
+Một thư viện để quản lý các tệp Excel theo chương trình bằng nhiều ngôn ngữ lập trình khác nhau bao gồm cả Java.
 
-3. **Tôi có thể cập nhật nguồn dữ liệu của bảng trục một cách động không?**
-   - Có, Aspose.Cells cho phép cập nhật động vào phạm vi nguồn dữ liệu của bảng tổng hợp.
-   
-4. **Có sự khác biệt nào về hiệu suất giữa việc xóa bảng trục theo tham chiếu và vị trí không?**
-   - Nhìn chung không đáng kể đối với các sổ làm việc nhỏ; tuy nhiên, việc xóa tham chiếu đối tượng có thể trực quan hơn.
+**Làm thế nào để xử lý nhiều bảng trục trong một bảng tính?**  
+Sử dụng cấu trúc vòng lặp để lặp lại bộ sưu tập được trả về bởi `getPivotTables()`.
 
-5. **Tôi có thể sử dụng Aspose.Cells cho các tệp Excel lớn một cách hiệu quả không?**
-   - Có, việc sử dụng các kỹ thuật tối ưu hóa bộ nhớ đảm bảo xử lý hiệu quả các tệp lớn hơn.
+**Tôi có thể cập nhật nguồn dữ liệu của bảng trục một cách động không?**  
+Có, Aspose.Cells cho phép cập nhật động vào phạm vi nguồn dữ liệu của bảng tổng hợp.
+
+**Có sự khác biệt nào về hiệu suất giữa việc xóa bảng trục theo tham chiếu và vị trí không?**  
+Nhìn chung không đáng kể đối với các sổ làm việc nhỏ; tuy nhiên, việc xóa tham chiếu đối tượng có thể trực quan hơn.
+
+**Tôi có thể sử dụng Aspose.Cells cho các tệp Excel lớn một cách hiệu quả không?**  
+Có, việc sử dụng các kỹ thuật tối ưu hóa bộ nhớ đảm bảo xử lý hiệu quả các tệp lớn hơn.
 
 ## Tài nguyên
 

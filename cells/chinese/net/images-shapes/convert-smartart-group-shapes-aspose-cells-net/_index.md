@@ -130,16 +130,21 @@ Console.WriteLine("Is Group Shape After Conversion: " + sh.GetResultOfSmartArt()
 尝试在您的项目中实施这些技术，看看它们如何简化您的工作流程！
 
 ## 常见问题解答部分
-1. **如何安装 Aspose.Cells for .NET？**
-   - 使用 NuGet 包管理器或 .NET CLI，如上所示。
-2. **我可以一次转换多个 SmartArt 形状吗？**
-   - 是的，循环 `Worksheet.Shapes` 集合来单独处理每个形状。
-3. **Excel 中的组形状是什么？**
-   - 组形状允许您将多个元素视为一个单元，以便于操作。
-4. **如何将样式应用于转换后的组形状？**
-   - 转换后使用 Aspose.Cells 的样式方法来定制外观。
-5. **如果我遇到问题，可以得到支持吗？**
-   - 是的，请访问 [Aspose 支持论坛](https://forum.aspose.com/c/cells/9) 寻求帮助。
+
+**如何安装 Aspose.Cells for .NET？**  
+使用 NuGet 包管理器或 .NET CLI，如上所示。
+
+**我可以一次转换多个 SmartArt 形状吗？**  
+是的，循环 `Worksheet.Shapes` 集合来单独处理每个形状。
+
+**Excel 中的组形状是什么？**  
+组形状允许您将多个元素视为一个单元，以便于操作。
+
+**如何将样式应用于转换后的组形状？**  
+转换后使用 Aspose.Cells 的样式方法来定制外观。
+
+**如果我遇到问题，可以得到支持吗？**  
+是的，请访问 [Aspose 支持论坛](https://forum.aspose.com/c/cells/9) 寻求帮助。
 
 ## 资源
 - 文档： [Aspose.Cells .NET参考](https://reference.aspose.com/cells/net/)

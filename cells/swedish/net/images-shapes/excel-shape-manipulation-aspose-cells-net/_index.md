@@ -145,20 +145,20 @@ Redo att ta kontroll över ditt Excel-dokuments visuella element? Testa det idag
 
 ## Vanliga frågor (H2)
 
-1. **Vad är Aspose.Cells för .NET?**
-   - Det är ett kraftfullt bibliotek för att hantera och manipulera Excel-filer programmatiskt med hjälp av C#.
-   
-2. **Hur ändrar jag Z-ordningen för flera former samtidigt?**
-   - Iterera igenom din formsamling och tillämpa `ToFrontOrBack()` individuellt till var och en.
+**Vad är Aspose.Cells för .NET?**  
+Det är ett kraftfullt bibliotek för att hantera och manipulera Excel-filer programmatiskt med hjälp av C#.
 
-3. **Kan jag använda Aspose.Cells för .NET med andra programmeringsspråk?**
-   - Ja, den stöder olika plattformar inklusive Java, Python och mer.
+**Hur ändrar jag Z-ordningen för flera former samtidigt?**  
+Iterera igenom din formsamling och tillämpa `ToFrontOrBack()` individuellt till var och en.
 
-4. **Vad händer om mina ändringar inte återspeglas efter att jag sparat filen?**
-   - Dubbelkolla att du använder och ändrar rätt former.
+**Kan jag använda Aspose.Cells för .NET med andra programmeringsspråk?**  
+Ja, den stöder olika plattformar inklusive Java, Python och mer.
 
-5. **Hur får jag en tillfällig licens för utökad provkörning?**
-   - Besök [Asposes sida om tillfällig licens](https://purchase.aspose.com/temporary-license/) att begära en.
+**Vad händer om mina ändringar inte återspeglas efter att jag sparat filen?**  
+Dubbelkolla att du använder och ändrar rätt former.
+
+**Hur får jag en tillfällig licens för utökad provkörning?**  
+Besök [Asposes sida om tillfällig licens](https://purchase.aspose.com/temporary-license/) att begära en.
 
 ## Resurser
 

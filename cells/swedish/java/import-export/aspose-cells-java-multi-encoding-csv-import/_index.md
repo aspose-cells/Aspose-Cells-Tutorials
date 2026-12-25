@@ -123,16 +123,21 @@ Vi har utforskat hur Aspose.Cells Java förenklar hanteringen av multikodade CSV
 Testa att implementera den här lösningen idag och effektivisera dina dataimportprocesser!
 
 ## FAQ-sektion
-1. **Vad händer om min CSV-fil inte laddas korrekt?**
-   - Säkerställa `setMultiEncoded(true)` används om filen innehåller flera kodningar.
-2. **Kan jag hantera olika filformat med Aspose.Cells?**
-   - Ja, Aspose.Cells stöder en mängd olika format, inklusive XLSX, CSV och mer.
-3. **Finns det någon prestandaskillnad mellan att använda TxtLoadOptions för filer med en kodning kontra filer med flera kodningar?**
-   - Multikodade alternativ kan öka bearbetningstiden något på grund av ytterligare kodningsdetektering, men är nödvändiga för korrekt datatolkning.
-4. **Kan jag använda Aspose.Cells utan licens?**
-   - En gratis provperiod är tillgänglig, och du kan också ansöka om en tillfällig licens.
-5. **Var kan jag hitta fler exempel på hur man använder Aspose.Cells med Java?**
-   - Besök [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/java/) och utforska olika kodexempel.
+
+**Vad händer om min CSV-fil inte laddas korrekt?**  
+Säkerställa `setMultiEncoded(true)` används om filen innehåller flera kodningar.
+
+**Kan jag hantera olika filformat med Aspose.Cells?**  
+Ja, Aspose.Cells stöder en mängd olika format, inklusive XLSX, CSV och mer.
+
+**Finns det någon prestandaskillnad mellan att använda TxtLoadOptions för filer med en kodning kontra filer med flera kodningar?**  
+Multikodade alternativ kan öka bearbetningstiden något på grund av ytterligare kodningsdetektering, men är nödvändiga för korrekt datatolkning.
+
+**Kan jag använda Aspose.Cells utan licens?**  
+En gratis provperiod är tillgänglig, och du kan också ansöka om en tillfällig licens.
+
+**Var kan jag hitta fler exempel på hur man använder Aspose.Cells med Java?**  
+Besök [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/java/) och utforska olika kodexempel.
 
 ## Resurser
 - **Dokumentation**: [Aspose.Cells Java API-referens](https://reference.aspose.com/cells/java/)

@@ -155,13 +155,18 @@ W tym samouczku zbadano użycie Aspose.Cells for Java do efektywnego zarządzani
 - Poznaj szczegółowo kwestie dostrajania wydajności przetwarzania na dużą skalę w programie Excel.
 **Wezwanie do działania:** Spróbuj wdrożyć to rozwiązanie w swoim kolejnym projekcie Java i zobacz, jak zwiększy ono Twoją produktywność!
 ## Sekcja FAQ
-1. **Jak poradzić sobie z błędami podczas ładowania skoroszytu?**
-   - Upewnij się, że ścieżka do pliku jest prawidłowa i użyj bloków try-catch, aby sprawnie zarządzać wyjątkami.
-2. **Czy Aspose.Cells współpracuje z plikami Excel w chmurze?**
-   - Tak, poprzez integrację z rozwiązaniami do przechowywania danych w chmurze, takimi jak AWS S3 lub Azure Blob Storage.
-3. **Co zrobić, jeśli muszę usunąć wszystkie komentarze z arkusza kalkulacyjnego?**
-   - Iteruj po `CommentCollection` i użyj `removeAt(index)` za każdy komentarz.
-4. **Czy można programowo dodawać nowe wątki komentarzy?**
-   - Tak, stosując metody takie jak `addThreadedComment(String cellName, String text)` na `CommentCollection`.
-5. **Jak wydajnie obsługiwać duże skoroszyty?**
-   - Ładuj tylko niezbędne arkusze i optymalizuj wykorzystanie pamięci, przetwarzając dane w blokach.
+
+**Jak poradzić sobie z błędami podczas ładowania skoroszytu?**  
+Upewnij się, że ścieżka do pliku jest prawidłowa i użyj bloków try-catch, aby sprawnie zarządzać wyjątkami.
+
+**Czy Aspose.Cells współpracuje z plikami Excel w chmurze?**  
+Tak, poprzez integrację z rozwiązaniami do przechowywania danych w chmurze, takimi jak AWS S3 lub Azure Blob Storage.
+
+**Co zrobić, jeśli muszę usunąć wszystkie komentarze z arkusza kalkulacyjnego?**  
+Iteruj po `CommentCollection` i użyj `removeAt(index)` za każdy komentarz.
+
+**Czy można programowo dodawać nowe wątki komentarzy?**  
+Tak, stosując metody takie jak `addThreadedComment(String cellName, String text)` na `CommentCollection`.
+
+**Jak wydajnie obsługiwać duże skoroszyty?**  
+Ładuj tylko niezbędne arkusze i optymalizuj wykorzystanie pamięci, przetwarzając dane w blokach.

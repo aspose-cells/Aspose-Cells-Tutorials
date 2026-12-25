@@ -144,16 +144,21 @@ Throughout this tutorial, you have learned how to load workbooks from a director
 To further explore Aspose.Cells, consider diving into its extensive documentation or experimenting with more advanced features like data manipulation and charting. Your next step could be integrating these skills into a larger application or optimizing existing workflows.
 
 ## FAQ Section
-1. **What is Aspose.Cells for Java?**
-   - A powerful library to manage Excel files programmatically in Java applications.
-2. **How do I set up Aspose.Cells in my project?**
-   - Use Maven or Gradle to include the dependency, and configure your project accordingly.
-3. **Can I use Aspose.Cells without purchasing a license?**
-   - Yes, you can start with a free trial license available on their website.
-4. **How do I check if a worksheet's paper size is automatic?**
-   - Use the `isAutomaticPaperSize()` method from the `PageSetup` class of a `Worksheet`.
-5. **What are common issues when using Aspose.Cells for Java?**
-   - Incorrect file paths, missing dependencies, and not managing resources properly.
+
+**What is Aspose.Cells for Java?**  
+A powerful library to manage Excel files programmatically in Java applications.
+
+**How do I set up Aspose.Cells in my project?**  
+Use Maven or Gradle to include the dependency, and configure your project accordingly.
+
+**Can I use Aspose.Cells without purchasing a license?**  
+Yes, you can start with a free trial license available on their website.
+
+**How do I check if a worksheet's paper size is automatic?**  
+Use the `isAutomaticPaperSize()` method from the `PageSetup` class of a `Worksheet`.
+
+**What are common issues when using Aspose.Cells for Java?**  
+Incorrect file paths, missing dependencies, and not managing resources properly.
 
 ## Resources
 For further information, explore these resources:

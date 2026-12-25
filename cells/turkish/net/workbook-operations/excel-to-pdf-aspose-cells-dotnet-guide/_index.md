@@ -127,20 +127,20 @@ Denemeye hazır mısınız? Aspose.Cells'i bir sonraki projenize entegre ederek 
 
 ## SSS Bölümü
 
-1. **Aspose.Cells'in birincil kullanım durumu nedir?**
-   - Excel dosyalarını PDF dahil çeşitli formatlara dönüştürme.
-   
-2. **Bir çalışma kitabındaki birden fazla sayfayı ayrı PDF dosyalarına dönüştürebilir miyim?**
-   - Evet, her sayfayı tek tek inceleyerek ve kaydederek.
+**Aspose.Cells'in birincil kullanım durumu nedir?**  
+Excel dosyalarını PDF dahil çeşitli formatlara dönüştürme.
 
-3. **PDF çıktısını özelleştirmek (örneğin filigran eklemek) mümkün mü?**
-   - Aspose.Cells, dönüştürmeden önce sayfa kurulum özelliklerini ayarlama gibi özelleştirme seçenekleri sunar.
+**Bir çalışma kitabındaki birden fazla sayfayı ayrı PDF dosyalarına dönüştürebilir miyim?**  
+Evet, her sayfayı tek tek inceleyerek ve kaydederek.
 
-4. **Aspose.Cells büyük Excel dosyalarını nasıl işler?**
-   - Bellek kullanımını etkin bir şekilde yönetir, ancak mümkün olduğunca Excel belgelerinizi basitleştirerek performansı optimize edebilirsiniz.
+**PDF çıktısını özelleştirmek (örneğin filigran eklemek) mümkün mü?**  
+Aspose.Cells, dönüştürmeden önce sayfa kurulum özelliklerini ayarlama gibi özelleştirme seçenekleri sunar.
 
-5. **Ücretsiz deneme lisansını kullanmanın sınırlamaları nelerdir?**
-   - Deneme sürümünde dosya boyutu veya dönüştürme özellikleri konusunda kısıtlamalar olabilir; test sırasında tam işlevsellik için geçici bir lisans edinmeyi düşünün.
+**Aspose.Cells büyük Excel dosyalarını nasıl işler?**  
+Bellek kullanımını etkin bir şekilde yönetir, ancak mümkün olduğunca Excel belgelerinizi basitleştirerek performansı optimize edebilirsiniz.
+
+**Ücretsiz deneme lisansını kullanmanın sınırlamaları nelerdir?**  
+Deneme sürümünde dosya boyutu veya dönüştürme özellikleri konusunda kısıtlamalar olabilir; test sırasında tam işlevsellik için geçici bir lisans edinmeyi düşünün.
 
 ## Kaynaklar
 

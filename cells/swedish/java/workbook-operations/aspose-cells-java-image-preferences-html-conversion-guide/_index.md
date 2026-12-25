@@ -134,17 +134,22 @@ Genom att följa den här guiden har du lärt dig hur du ställer in bildinstäl
 För ytterligare utforskning kan du överväga att dyka in i andra konverteringsalternativ som Aspose.Cells erbjuder eller utforska dess möjligheter med PDF-filer och kalkylblad.
 
 ## FAQ-sektion
-1. **Vilka är vanliga problem när man konverterar Excel till HTML?**
-   - Se till att alla filsökvägar är korrekta.
-   - Kontrollera att Base64-kodning är aktiverad för bilder.
-2. **Kan jag använda den här metoden för stora datamängder?**
-   - Ja, men överväg att optimera minnesanvändningen och bearbetningstiderna.
-3. **Hur bäddar jag in diagram som bilder i HTML-utdata?**
-   - Använda `setExportImagesAsBase64(true)` för att säkerställa att diagrammen är korrekt inbäddade.
-4. **Vad händer om min konverterade HTML-fil inte visas korrekt i webbläsare?**
-   - Kontrollera att dina HtmlSaveOptions-inställningar överensstämmer med din webbläsares krav.
-5. **Finns det något sätt att anpassa utseendet på bilder i HTML-koden?**
-   - Anpassa med hjälp av CSS i den genererade HTML-filen för stil- och layoutjusteringar.
+
+**Vilka är vanliga problem när man konverterar Excel till HTML?**  
+Se till att alla filsökvägar är korrekta.
+- Kontrollera att Base64-kodning är aktiverad för bilder.
+
+**Kan jag använda den här metoden för stora datamängder?**  
+Ja, men överväg att optimera minnesanvändningen och bearbetningstiderna.
+
+**Hur bäddar jag in diagram som bilder i HTML-utdata?**  
+Använda `setExportImagesAsBase64(true)` för att säkerställa att diagrammen är korrekt inbäddade.
+
+**Vad händer om min konverterade HTML-fil inte visas korrekt i webbläsare?**  
+Kontrollera att dina HtmlSaveOptions-inställningar överensstämmer med din webbläsares krav.
+
+**Finns det något sätt att anpassa utseendet på bilder i HTML-koden?**  
+Anpassa med hjälp av CSS i den genererade HTML-filen för stil- och layoutjusteringar.
 
 ## Resurser
 - **Dokumentation**: [Aspose.Cells Java-referens](https://reference.aspose.com/cells/java/)

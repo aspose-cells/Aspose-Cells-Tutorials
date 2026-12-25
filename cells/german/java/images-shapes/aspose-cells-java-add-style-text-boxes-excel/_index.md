@@ -168,16 +168,21 @@ Entdecken Sie zusätzliche Funktionen von Aspose.Cells, indem Sie in die offizie
 Versuchen Sie noch heute, diese Techniken in Ihren Projekten zu implementieren und erleben Sie die erweiterte Funktionalität, die sie bieten!
 
 ## FAQ-Bereich
-1. **Wie installiere ich Aspose.Cells für Java?**
-   - Verwenden Sie Maven oder Gradle, um es als Abhängigkeit in Ihr Projekt einzubinden, und stellen Sie sicher, dass Sie über Version 25.3 oder höher verfügen.
-2. **Können Textfelder programmgesteuert hinzugefügt werden, ohne dass Excel installiert ist?**
-   - Ja, Aspose.Cells verarbeitet alle Vorgänge intern und erfordert keine Excel-Installation auf dem Server.
-3. **Gibt es eine Begrenzung für die Anzahl der Textfelder, die hinzugefügt werden können?**
-   - Es gibt keine inhärente Grenze, aber die Leistung kann bei einer großen Anzahl komplexer Formen variieren.
-4. **Wie verwalte ich Stile für mehrere Textfelder effizient?**
-   - Verwenden Sie Stilobjekte und wenden Sie sie auf mehrere Textfelder an, um die Konsistenz zu wahren und Redundanz zu reduzieren.
-5. **Was sind die Best Practices für die Speicherverwaltung bei der Verwendung von Aspose.Cells?**
-   - Entsorgen Sie Arbeitsmappen und Ressourcen umgehend nach der Verwendung und überwachen Sie die Speichernutzung während der Verarbeitung.
+
+**Wie installiere ich Aspose.Cells für Java?**  
+Verwenden Sie Maven oder Gradle, um es als Abhängigkeit in Ihr Projekt einzubinden, und stellen Sie sicher, dass Sie über Version 25.3 oder höher verfügen.
+
+**Können Textfelder programmgesteuert hinzugefügt werden, ohne dass Excel installiert ist?**  
+Ja, Aspose.Cells verarbeitet alle Vorgänge intern und erfordert keine Excel-Installation auf dem Server.
+
+**Gibt es eine Begrenzung für die Anzahl der Textfelder, die hinzugefügt werden können?**  
+Es gibt keine inhärente Grenze, aber die Leistung kann bei einer großen Anzahl komplexer Formen variieren.
+
+**Wie verwalte ich Stile für mehrere Textfelder effizient?**  
+Verwenden Sie Stilobjekte und wenden Sie sie auf mehrere Textfelder an, um die Konsistenz zu wahren und Redundanz zu reduzieren.
+
+**Was sind die Best Practices für die Speicherverwaltung bei der Verwendung von Aspose.Cells?**  
+Entsorgen Sie Arbeitsmappen und Ressourcen umgehend nach der Verwendung und überwachen Sie die Speichernutzung während der Verarbeitung.
 
 ## Ressourcen
 - [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/java/)

@@ -184,20 +184,20 @@ Ebben az oktatóanyagban az Aspose.Cells for Java használatával létrehozott m
 
 ## GYIK szekció
 
-1. **Mely Java verziók kompatibilisek az Aspose.Cells-szel?**
-   - Az Aspose.Cells kompatibilis a Java 8-as és újabb verzióival.
-   
-2. **Használhatom az Aspose.Cells-t kereskedelmi projektekben?**
-   - Igen, de kereskedelmi célú felhasználáshoz licencet kell vásárolnia.
+**Mely Java verziók kompatibilisek az Aspose.Cells-szel?**  
+Az Aspose.Cells kompatibilis a Java 8-as és újabb verzióival.
 
-3. **Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**
-   - Az Aspose streamelési funkcióival nagy adathalmazokat kezelhetsz anélkül, hogy azok teljesen a memóriába töltődnének.
+**Használhatom az Aspose.Cells-t kereskedelmi projektekben?**  
+Igen, de kereskedelmi célú felhasználáshoz licencet kell vásárolnia.
 
-4. **Lehetséges feltételes formázást alkalmazni az Aspose.Cells segítségével?**
-   - Igen, az Aspose.Cells különféle formázási lehetőségeket támogat, beleértve a feltételes formázást is.
-   
-5. **Az Aspose.Cells tud diagramokat generálni Excel fájlokban?**
-   - Abszolút! Átfogó támogatást nyújt diagramok létrehozásához és testreszabásához.
+**Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**  
+Az Aspose streamelési funkcióival nagy adathalmazokat kezelhetsz anélkül, hogy azok teljesen a memóriába töltődnének.
+
+**Lehetséges feltételes formázást alkalmazni az Aspose.Cells segítségével?**  
+Igen, az Aspose.Cells különféle formázási lehetőségeket támogat, beleértve a feltételes formázást is.
+
+**Az Aspose.Cells tud diagramokat generálni Excel fájlokban?**  
+Abszolút! Átfogó támogatást nyújt diagramok létrehozásához és testreszabásához.
 
 ## Erőforrás
 

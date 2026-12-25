@@ -178,20 +178,20 @@ Siguiendo esta guía, ahora cuenta con las herramientas necesarias para administ
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Cells?**
-   - Una biblioteca para administrar archivos de Excel mediante programación en varios lenguajes de programación, incluido Java.
-   
-2. **¿Cómo manejo varias tablas dinámicas en una hoja de cálculo?**
-   - Utilice estructuras de bucle para iterar sobre la colección devuelta por `getPivotTables()`.
+**¿Qué es Aspose.Cells?**  
+Una biblioteca para administrar archivos de Excel mediante programación en varios lenguajes de programación, incluido Java.
 
-3. **¿Puedo actualizar dinámicamente las fuentes de datos de las tablas dinámicas?**
-   - Sí, Aspose.Cells permite actualizaciones dinámicas del rango de fuentes de datos de las tablas dinámicas.
-   
-4. **¿Existe alguna diferencia de rendimiento entre eliminar tablas dinámicas por referencia y posición?**
-   - Generalmente es insignificante para libros de trabajo pequeños; sin embargo, la eliminación de referencias de objetos puede ser más intuitiva.
+**¿Cómo manejo varias tablas dinámicas en una hoja de cálculo?**  
+Utilice estructuras de bucle para iterar sobre la colección devuelta por `getPivotTables()`.
 
-5. **¿Puedo utilizar Aspose.Cells para archivos grandes de Excel de manera eficiente?**
-   - Sí, el empleo de técnicas de optimización de memoria garantiza un manejo eficiente de archivos más grandes.
+**¿Puedo actualizar dinámicamente las fuentes de datos de las tablas dinámicas?**  
+Sí, Aspose.Cells permite actualizaciones dinámicas del rango de fuentes de datos de las tablas dinámicas.
+
+**¿Existe alguna diferencia de rendimiento entre eliminar tablas dinámicas por referencia y posición?**  
+Generalmente es insignificante para libros de trabajo pequeños; sin embargo, la eliminación de referencias de objetos puede ser más intuitiva.
+
+**¿Puedo utilizar Aspose.Cells para archivos grandes de Excel de manera eficiente?**  
+Sí, el empleo de técnicas de optimización de memoria garantiza un manejo eficiente de archivos más grandes.
 
 ## Recursos
 

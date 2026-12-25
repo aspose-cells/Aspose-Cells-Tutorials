@@ -125,16 +125,20 @@ Bu kılavuzda, mevcut bir Excel dosyasına çalışma sayfaları eklemek için A
 
 ## SSS Bölümü
 
-1. **Aspose.Cells for .NET'i nasıl kurarım?**
-   - Bunu projenize eklemek için .NET CLI veya NuGet Paket Yöneticisini kullanın.
-2. **Mevcut çalışma sayfalarını da değiştirebilir miyim?**
-   - Evet, Aspose.Cells'i kullanarak herhangi bir çalışma sayfasını düzenleyebilirsiniz.
-3. **Aspose.Cells for .NET kullanmanın bir maliyeti var mı?**
-   - Ücretsiz deneme sürümü mevcut; uzun süreli kullanım için lisans satın almayı düşünebilirsiniz.
-4. **Çalışma sayfalarını eklerken hatalarla karşılaşırsam ne olur?**
-   - Dosya yollarının doğru olduğundan ve dosyaları okumak/yazmak için gerekli izinlere sahip olduğunuzdan emin olun.
-5. **Büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**
-   - Aspose.Cells tarafından sağlanan akış özelliklerini kullanın ve bellek yönetimi için .NET en iyi uygulamalarını takip edin.
+**Aspose.Cells for .NET'i nasıl kurarım?**  
+Bunu projenize eklemek için .NET CLI veya NuGet Paket Yöneticisini kullanın.
+
+**Mevcut çalışma sayfalarını da değiştirebilir miyim?**  
+Evet, Aspose.Cells'i kullanarak herhangi bir çalışma sayfasını düzenleyebilirsiniz.
+
+**Aspose.Cells for .NET kullanmanın bir maliyeti var mı?**  
+Ücretsiz deneme sürümü mevcut; uzun süreli kullanım için lisans satın almayı düşünebilirsiniz.
+
+**Çalışma sayfalarını eklerken hatalarla karşılaşırsam ne olur?**  
+Dosya yollarının doğru olduğundan ve dosyaları okumak/yazmak için gerekli izinlere sahip olduğunuzdan emin olun.
+
+**Büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**  
+Aspose.Cells tarafından sağlanan akış özelliklerini kullanın ve bellek yönetimi için .NET en iyi uygulamalarını takip edin.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/)

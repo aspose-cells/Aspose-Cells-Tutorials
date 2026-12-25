@@ -133,16 +133,21 @@ Most már rendelkezik a fájlformátumok felismerésének és a titkosítási á
 Próbáld ki ezeket a technikákat a mai projektjeidben, és nézd meg, milyen változást hozhatnak!
 
 ## GYIK szekció
-1. **Hogyan kezeljem a nem támogatott fájlformátumokat?**
-   - Az Aspose.Cells dokumentációjában talál frissítéseket a támogatott formátumokról, vagy konvertálhatja a fájlokat kompatibilis formátumba harmadik féltől származó eszközökkel.
-2. **Automatizálhatom a titkosítási ellenőrzéseket kötegelt folyamatokban?**
-   - Igen, ciklusok és gyűjtemények használatával több fájlt lehet egyszerre feldolgozni, ügyelve arra, hogy mindegyik titkosítási állapota ellenőrizve legyen.
-3. **Mi van, ha az alkalmazásom összeomlik a fájlformátumok észlelésekor?**
-   - Győződjön meg róla, hogy az Aspose.Cells legújabb verzióját használja. Tekintse át a hibanaplókat a fájlelérési útvonalakkal vagy nem támogatott formátumokkal kapcsolatos konkrét problémákkal kapcsolatban.
-4. **Lehetséges az Aspose.Cells integrálása más adatszolgáltatásokkal?**
-   - Feltétlenül! Használjon olyan szolgáltatások által biztosított API-kat és SDK-kat, mint az Azure, az AWS vagy a Google Cloud, a funkciók bővítéséhez.
-5. **Meddig érvényes az Aspose.Cells ingyenes próbaverziója?**
-   - Az ingyenes próbaidőszak korlátozott ideig, jellemzően 30 napig biztosít teljes hozzáférést a funkciókhoz. Utána érdemes lehet ideiglenes licencet vásárolni a hosszabbított kipróbáláshoz.
+
+**Hogyan kezeljem a nem támogatott fájlformátumokat?**  
+Az Aspose.Cells dokumentációjában talál frissítéseket a támogatott formátumokról, vagy konvertálhatja a fájlokat kompatibilis formátumba harmadik féltől származó eszközökkel.
+
+**Automatizálhatom a titkosítási ellenőrzéseket kötegelt folyamatokban?**  
+Igen, ciklusok és gyűjtemények használatával több fájlt lehet egyszerre feldolgozni, ügyelve arra, hogy mindegyik titkosítási állapota ellenőrizve legyen.
+
+**Mi van, ha az alkalmazásom összeomlik a fájlformátumok észlelésekor?**  
+Győződjön meg róla, hogy az Aspose.Cells legújabb verzióját használja. Tekintse át a hibanaplókat a fájlelérési útvonalakkal vagy nem támogatott formátumokkal kapcsolatos konkrét problémákkal kapcsolatban.
+
+**Lehetséges az Aspose.Cells integrálása más adatszolgáltatásokkal?**  
+Feltétlenül! Használjon olyan szolgáltatások által biztosított API-kat és SDK-kat, mint az Azure, az AWS vagy a Google Cloud, a funkciók bővítéséhez.
+
+**Meddig érvényes az Aspose.Cells ingyenes próbaverziója?**  
+Az ingyenes próbaidőszak korlátozott ideig, jellemzően 30 napig biztosít teljes hozzáférést a funkciókhoz. Utána érdemes lehet ideiglenes licencet vásárolni a hosszabbított kipróbáláshoz.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

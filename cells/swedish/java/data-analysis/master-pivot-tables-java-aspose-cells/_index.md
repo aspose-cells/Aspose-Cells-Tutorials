@@ -215,20 +215,20 @@ Du har nu bemästrat grunderna i att konfigurera och manipulera pivottabeller i 
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Cells?**
-   - Ett bibliotek som låter utvecklare skapa, modifiera och konvertera Excel-filer i Java.
-   
-2. **Hur kommer jag igång med Aspose.Cells för Java?**
-   - Installera biblioteket via Maven eller Gradle som visas ovan och hämta en licens från Asposes webbplats.
+**Vad är Aspose.Cells?**  
+Ett bibliotek som låter utvecklare skapa, modifiera och konvertera Excel-filer i Java.
 
-3. **Kan jag använda Aspose.Cells utan licens?**
-   - Ja, men det kommer att finnas begränsningar i funktionaliteten och en utvärderingsvattenstämpel i dina dokument.
-   
-4. **Hur uppdaterar jag data i en pivottabell?**
-   - Använda `pvtTable.refreshData()` följt av `pvtTable.calculateData()` för att uppdatera informationen.
+**Hur kommer jag igång med Aspose.Cells för Java?**  
+Installera biblioteket via Maven eller Gradle som visas ovan och hämta en licens från Asposes webbplats.
 
-5. **Vilka är några vanliga problem med Aspose.Cells?**
-   - Prestandan kan försämras med stora filer; säkerställ effektiv minneshantering och optimera din arbetsboks struktur.
+**Kan jag använda Aspose.Cells utan licens?**  
+Ja, men det kommer att finnas begränsningar i funktionaliteten och en utvärderingsvattenstämpel i dina dokument.
+
+**Hur uppdaterar jag data i en pivottabell?**  
+Använda `pvtTable.refreshData()` följt av `pvtTable.calculateData()` för att uppdatera informationen.
+
+**Vilka är några vanliga problem med Aspose.Cells?**  
+Prestandan kan försämras med stora filer; säkerställ effektiv minneshantering och optimera din arbetsboks struktur.
 
 ## Resurser
 

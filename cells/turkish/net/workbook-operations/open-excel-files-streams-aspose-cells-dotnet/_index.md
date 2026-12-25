@@ -113,16 +113,20 @@ Daha derinlere dalmaya hazır mısınız? Bu çözümü bir sonraki projenizde u
 
 ## SSS Bölümü
 
-1. **Büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**
-   - Büyük dosyaları işlerken bellek kullanımını etkili bir şekilde yönetmek için akışları kullanın.
-2. **Aspose.Cells'i ticari projelerde kullanabilir miyim?**
-   - Evet, ancak ticari uygulamalarda tüm özelliklerden yararlanabilmeniz için satın alınmış bir lisansa ihtiyacınız olacak.
-3. **Aspose.Cells ile akışları kullanmanın faydaları nelerdir?**
-   - Akışlar, tüm içeriğin aynı anda belleğe yüklenmesine gerek kalmadan verimli dosya işleme olanağı sağlar.
-4. **.NET Core'da Aspose.Cells'i kullanmak için özel yapılandırmalara ihtiyacım var mı?**
-   - Uyumluluğu sağlayın, ancak genel olarak Aspose.Cells .NET Framework ve .NET Core ortamlarında sorunsuz bir şekilde çalışır.
-5. **Aspose.Cells kullanımına dair daha fazla örneği nerede bulabilirim?**
-   - Ziyaret edin [Aspose belgeleri](https://reference.aspose.com/cells/net/) Kapsamlı kılavuzlar ve kod örnekleri için.
+**Büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**  
+Büyük dosyaları işlerken bellek kullanımını etkili bir şekilde yönetmek için akışları kullanın.
+
+**Aspose.Cells'i ticari projelerde kullanabilir miyim?**  
+Evet, ancak ticari uygulamalarda tüm özelliklerden yararlanabilmeniz için satın alınmış bir lisansa ihtiyacınız olacak.
+
+**Aspose.Cells ile akışları kullanmanın faydaları nelerdir?**  
+Akışlar, tüm içeriğin aynı anda belleğe yüklenmesine gerek kalmadan verimli dosya işleme olanağı sağlar.
+
+**.NET Core'da Aspose.Cells'i kullanmak için özel yapılandırmalara ihtiyacım var mı?**  
+Uyumluluğu sağlayın, ancak genel olarak Aspose.Cells .NET Framework ve .NET Core ortamlarında sorunsuz bir şekilde çalışır.
+
+**Aspose.Cells kullanımına dair daha fazla örneği nerede bulabilirim?**  
+Ziyaret edin [Aspose belgeleri](https://reference.aspose.com/cells/net/) Kapsamlı kılavuzlar ve kod örnekleri için.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/cells/net/)

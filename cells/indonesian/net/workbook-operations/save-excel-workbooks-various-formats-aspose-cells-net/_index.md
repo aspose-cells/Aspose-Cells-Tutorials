@@ -158,16 +158,22 @@ Ez az oktatóanyag bemutatta, hogyan használhatod az Aspose.Cells for .NET-et E
 - Fedezze fel az Aspose.Cells for .NET programban elérhető egyéb fájlműveleteket.
 **Cselekvésre ösztönzés:** Próbálja meg ezeket a megoldásokat megvalósítani a következő projektjében az adatkezelési folyamatok egyszerűsítése érdekében!
 ## GYIK szekció
-1. **Milyen formátumokban menthetem el az Excel munkafüzeteket az Aspose.Cells használatával?**
-   - XLS, XLSX, XLSB, ODS, PDF, HTML és SpreadsheetML.
-2. **Vannak-e költségek az Aspose.Cells for .NET használatának?**
-   - Igen, bár ingyenes próbaverziót kínál, előfordulhat, hogy hosszabb használathoz licencet kell vásárolnia.
-3. **Menthetek összetett képleteket tartalmazó munkafüzeteket ezekben a formátumokban?**
-   - legtöbb formátum megőrzi a képleteket; azonban néhány, például a PDF, nem támogatja az interaktív elemeket.
-4. **Hogyan kezelhetem hatékonyan a nagyméretű Excel fájlokat?**
-   - Optimalizáld a kódodat az Aspose.Cells teljesítménynövelésre tervezett funkcióival.
-5. **Mit tegyek, ha a mentett fájlom nem jelenik meg megfelelően egy másik formátumban?**
-   - Ellenőrizze, hogy az összes adat kompatibilis-e a célformátummal, és szükség szerint módosítsa a beállításokat.
+
+**Milyen formátumokban menthetem el az Excel munkafüzeteket az Aspose.Cells használatával?**  
+XLS, XLSX, XLSB, ODS, PDF, HTML és SpreadsheetML.
+
+**Vannak-e költségek az Aspose.Cells for .NET használatának?**  
+Igen, bár ingyenes próbaverziót kínál, előfordulhat, hogy hosszabb használathoz licencet kell vásárolnia.
+
+**Menthetek összetett képleteket tartalmazó munkafüzeteket ezekben a formátumokban?**  
+legtöbb formátum megőrzi a képleteket; azonban néhány, például a PDF, nem támogatja az interaktív elemeket.
+
+**Hogyan kezelhetem hatékonyan a nagyméretű Excel fájlokat?**  
+Optimalizáld a kódodat az Aspose.Cells teljesítménynövelésre tervezett funkcióival.
+
+**Mit tegyek, ha a mentett fájlom nem jelenik meg megfelelően egy másik formátumban?**  
+Ellenőrizze, hogy az összes adat kompatibilis-e a célformátummal, és szükség szerint módosítsa a beállításokat.
+
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Cells .NET dokumentáció](https://reference.aspose.com/cells/net/)
 - **Letöltés:** [Aspose.Cells kiadások](https://releases.aspose.com/cells/net/)

@@ -152,20 +152,20 @@ Hãy thử triển khai giải pháp này vào các dự án của bạn và xem
 
 ## Phần Câu hỏi thường gặp (H2)
 
-1. **Làm thế nào để chuyển đổi tệp Excel 97-2003 sang định dạng mới hơn?**
-   - Sử dụng `Workbook.Save` phương pháp với định dạng tệp khác, như `SaveFormat.Xlsx`.
+**Làm thế nào để chuyển đổi tệp Excel 97-2003 sang định dạng mới hơn?**  
+Sử dụng `Workbook.Save` phương pháp với định dạng tệp khác, như `SaveFormat.Xlsx`.
 
-2. **Aspose.Cells có xử lý được các tệp Excel bị hỏng không?**
-   - Nó cung cấp khả năng xử lý lỗi mạnh mẽ nhưng luôn đảm bảo tính toàn vẹn của dữ liệu trước khi xử lý.
+**Aspose.Cells có xử lý được các tệp Excel bị hỏng không?**  
+Nó cung cấp khả năng xử lý lỗi mạnh mẽ nhưng luôn đảm bảo tính toàn vẹn của dữ liệu trước khi xử lý.
 
-3. **Aspose.Cells có hỗ trợ đa luồng không?**
-   - Mặc dù Aspose.Cells an toàn với luồng, các thao tác trên cùng một phiên bản sổ làm việc vẫn phải được quản lý cẩn thận.
+**Aspose.Cells có hỗ trợ đa luồng không?**  
+Mặc dù Aspose.Cells an toàn với luồng, các thao tác trên cùng một phiên bản sổ làm việc vẫn phải được quản lý cẩn thận.
 
-4. **Những vấn đề thường gặp khi mở tệp Excel bằng Aspose.Cells là gì?**
-   - Đường dẫn tệp không chính xác và định dạng không được hỗ trợ có thể gây ra lỗi; đảm bảo đúng `LoadOptions` được sử dụng.
+**Những vấn đề thường gặp khi mở tệp Excel bằng Aspose.Cells là gì?**  
+Đường dẫn tệp không chính xác và định dạng không được hỗ trợ có thể gây ra lỗi; đảm bảo đúng `LoadOptions` được sử dụng.
 
-5. **Làm thế nào để nâng cấp giấy phép dùng thử lên phiên bản đầy đủ?**
-   - Thăm nom [Trang mua hàng của Aspose](https://purchase.aspose.com/buy) để mua giấy phép hoặc liên hệ với bộ phận bán hàng để biết thêm chi tiết.
+**Làm thế nào để nâng cấp giấy phép dùng thử lên phiên bản đầy đủ?**  
+Thăm nom [Trang mua hàng của Aspose](https://purchase.aspose.com/buy) để mua giấy phép hoặc liên hệ với bộ phận bán hàng để biết thêm chi tiết.
 
 ## Tài nguyên
 

@@ -150,20 +150,21 @@ Bir sonraki adım olarak, uygulamalarınızı daha da geliştirmek için Aspose.
 **Deneyin:** Bu çözümü bir sonraki projenizde uygulayın ve faydalarını ilk elden deneyimleyin!
 
 ## SSS Bölümü (H2)
-1. **Aspose.Cells Nedir?**
-   - Aspose.Cells for Java, Microsoft Office'in kurulmasına gerek kalmadan Excel dosyalarını program aracılığıyla yönetmeye yarayan bir kütüphanedir.
 
-2. **Çalışma kitapları arasında sayfa düzenlerini kopyalayabilir miyim?**
-   - Evet, benzer yöntemler farklı çalışma kitabı örnekleri arasında ayarları aktarmak için kullanılabilir.
+**Aspose.Cells Nedir?**  
+Aspose.Cells for Java, Microsoft Office'in kurulmasına gerek kalmadan Excel dosyalarını program aracılığıyla yönetmeye yarayan bir kütüphanedir.
 
-3. **Bu özellik diğer programlama dillerinde de mevcut mu?**
-   - Aspose.Cells, .NET, C++ ve daha fazlasında benzer işlevler sunar.
+**Çalışma kitapları arasında sayfa düzenlerini kopyalayabilir miyim?**  
+Evet, benzer yöntemler farklı çalışma kitabı örnekleri arasında ayarları aktarmak için kullanılabilir.
 
-4. **Aspose.Cells Java'yı kullanmak için sistem gereksinimleri nelerdir?**
-   - JDK 8 veya üzeri gerektirir; Java'yı destekleyen herhangi bir platformda çalıştığı için belirli bir işletim sistemi bağımlılığı yoktur.
+**Bu özellik diğer programlama dillerinde de mevcut mu?**  
+Aspose.Cells, .NET, C++ ve daha fazlasında benzer işlevler sunar.
 
-5. **Sayfa düzeni kopyalama sırasında oluşan hataları nasıl çözerim?**
-   - Potansiyel sorunları zarif bir şekilde yönetmek için önemli işlemler etrafında istisna işleme uygulayın.
+**Aspose.Cells Java'yı kullanmak için sistem gereksinimleri nelerdir?**  
+JDK 8 veya üzeri gerektirir; Java'yı destekleyen herhangi bir platformda çalıştığı için belirli bir işletim sistemi bağımlılığı yoktur.
+
+**Sayfa düzeni kopyalama sırasında oluşan hataları nasıl çözerim?**  
+Potansiyel sorunları zarif bir şekilde yönetmek için önemli işlemler etrafında istisna işleme uygulayın.
 
 ## Kaynaklar
 - **Belgeler:** [Aspose.Cells Java Referansı](https://reference.aspose.com/cells/java/)

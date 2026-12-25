@@ -169,20 +169,20 @@ Prêt à vous lancer ? Plongez en toute confiance dans l'univers des fichiers E
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Cells pour .NET ?**
-   - Une bibliothèque qui permet aux applications .NET de lire, d’écrire et de manipuler des fichiers Excel.
-   
-2. **Puis-je utiliser Aspose.Cells dans des projets commerciaux ?**
-   - Oui, mais une licence achetée est requise pour une utilisation en production.
+**Qu'est-ce qu'Aspose.Cells pour .NET ?**  
+Une bibliothèque qui permet aux applications .NET de lire, d’écrire et de manipuler des fichiers Excel.
 
-3. **Comment appliquer des styles personnalisés aux cellules ?**
-   - Utilisez le `Style` méthodes d'objet pour personnaliser les polices, les couleurs et d'autres attributs.
+**Puis-je utiliser Aspose.Cells dans des projets commerciaux ?**  
+Oui, mais une licence achetée est requise pour une utilisation en production.
 
-4. **Est-il possible de gérer des fichiers Excel volumineux avec Aspose.Cells ?**
-   - Absolument. Il est conçu pour gérer efficacement de grands ensembles de données.
+**Comment appliquer des styles personnalisés aux cellules ?**  
+Utilisez le `Style` méthodes d'objet pour personnaliser les polices, les couleurs et d'autres attributs.
 
-5. **Quels sont les problèmes courants lors de l’enregistrement de fichiers Excel ?**
-   - Assurez-vous que les répertoires existent, vérifiez les chemins de fichiers pour les erreurs et vérifiez que les autorisations nécessaires sont définies.
+**Est-il possible de gérer des fichiers Excel volumineux avec Aspose.Cells ?**  
+Absolument. Il est conçu pour gérer efficacement de grands ensembles de données.
+
+**Quels sont les problèmes courants lors de l’enregistrement de fichiers Excel ?**  
+Assurez-vous que les répertoires existent, vérifiez les chemins de fichiers pour les erreurs et vérifiez que les autorisations nécessaires sont définies.
 
 ## Ressources
 

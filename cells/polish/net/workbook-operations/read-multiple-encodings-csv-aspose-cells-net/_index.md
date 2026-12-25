@@ -175,20 +175,20 @@ Aby rozwinąć tę ideę, warto rozważyć zapoznanie się z innymi funkcjami pa
 
 ## Sekcja FAQ
 
-1. **Co zrobić, jeśli w pliku CSV nadal występują problemy z kodowaniem?**
-   - Upewnij się, że wszystkie kodowania znaków są prawidłowo zidentyfikowane i obsługiwane przez ustawienia TxtLoadOptions.
-   
-2. **Czy mogę efektywnie przetwarzać duże pliki CSV za pomocą Aspose.Cells?**
-   - Tak, stosowanie strategii takich jak przetwarzanie fragmentów lub optymalizacja wykorzystania pamięci może pomóc w efektywnym zarządzaniu większymi zbiorami danych.
+**Co zrobić, jeśli w pliku CSV nadal występują problemy z kodowaniem?**  
+Upewnij się, że wszystkie kodowania znaków są prawidłowo zidentyfikowane i obsługiwane przez ustawienia TxtLoadOptions.
 
-3. **Czy można obsługiwać inne formaty plików oprócz CSV?**
-   - Oczywiście! Aspose.Cells obsługuje różne typy plików, w tym skoroszyty programu Excel, i można je bezproblemowo konwertować.
+**Czy mogę efektywnie przetwarzać duże pliki CSV za pomocą Aspose.Cells?**  
+Tak, stosowanie strategii takich jak przetwarzanie fragmentów lub optymalizacja wykorzystania pamięci może pomóc w efektywnym zarządzaniu większymi zbiorami danych.
 
-4. **jaki sposób mogę zintegrować to rozwiązanie z istniejącymi procesami przetwarzania danych?**
-   - Aspose.Cells może stanowić część procesu ETL. Upewnij się, że logika Twojej aplikacji obsługuje możliwości biblioteki, co pozwoli na bezproblemową integrację.
+**Czy można obsługiwać inne formaty plików oprócz CSV?**  
+Oczywiście! Aspose.Cells obsługuje różne typy plików, w tym skoroszyty programu Excel, i można je bezproblemowo konwertować.
 
-5. **Jakie są najczęstsze pułapki przy korzystaniu z Aspose.Cells dla .NET?**
-   - Do typowych problemów zalicza się nieprawidłową obsługę ścieżki i zaniedbanie ustawienia odpowiednich opcji kodowania, co może prowadzić do uszkodzenia danych lub błędów.
+**jaki sposób mogę zintegrować to rozwiązanie z istniejącymi procesami przetwarzania danych?**  
+Aspose.Cells może stanowić część procesu ETL. Upewnij się, że logika Twojej aplikacji obsługuje możliwości biblioteki, co pozwoli na bezproblemową integrację.
+
+**Jakie są najczęstsze pułapki przy korzystaniu z Aspose.Cells dla .NET?**  
+Do typowych problemów zalicza się nieprawidłową obsługę ścieżki i zaniedbanie ustawienia odpowiednich opcji kodowania, co może prowadzić do uszkodzenia danych lub błędów.
 
 ## Zasoby
 

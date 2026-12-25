@@ -130,20 +130,21 @@ Du har nu lärt dig hur du formaterar pivottabeller med Aspose.Cells för .NET. 
 Redo att omsätta detta i praktiken? Testa det och se hur det kan förvandla dina Excel-baserade applikationer!
 
 ## Vanliga frågor (H2)
-1. **Vad är Aspose.Cells för .NET?**
-   - Ett bibliotek som möjliggör manipulation av Excel-filer i .NET-applikationer, med funktioner som formatering av pivottabeller.
 
-2. **Hur börjar jag med en gratis provperiod av Aspose.Cells?**
-   - Besök [gratis provsida](https://releases.aspose.com/cells/net/) för att ladda ner och börja experimentera med Aspose.Cells.
+**Vad är Aspose.Cells för .NET?**  
+Ett bibliotek som möjliggör manipulation av Excel-filer i .NET-applikationer, med funktioner som formatering av pivottabeller.
 
-3. **Kan jag formatera andra element i Excel med hjälp av Aspose.Cells?**
-   - Ja, du kan formatera kalkylblad, celler, diagram och mer, vilket ger omfattande kontroll över dina Excel-filer.
+**Hur börjar jag med en gratis provperiod av Aspose.Cells?**  
+Besök [gratis provsida](https://releases.aspose.com/cells/net/) för att ladda ner och börja experimentera med Aspose.Cells.
 
-4. **Vilka är några vanliga fallgropar när man formaterar pivottabeller?**
-   - Se till att stilar inte står i konflikt med befintliga format; spara alltid ändringar för att bevara formateringen.
+**Kan jag formatera andra element i Excel med hjälp av Aspose.Cells?**  
+Ja, du kan formatera kalkylblad, celler, diagram och mer, vilket ger omfattande kontroll över dina Excel-filer.
 
-5. **Är Aspose.Cells kompatibelt med alla versioner av .NET?**
-   - Aspose.Cells stöder både .NET Framework och .NET Core, vilket säkerställer kompatibilitet i olika miljöer.
+**Vilka är några vanliga fallgropar när man formaterar pivottabeller?**  
+Se till att stilar inte står i konflikt med befintliga format; spara alltid ändringar för att bevara formateringen.
+
+**Är Aspose.Cells kompatibelt med alla versioner av .NET?**  
+Aspose.Cells stöder både .NET Framework och .NET Core, vilket säkerställer kompatibilitet i olika miljöer.
 
 ## Resurser
 - [Aspose.Cells för .NET-dokumentation](https://reference.aspose.com/cells/net/)

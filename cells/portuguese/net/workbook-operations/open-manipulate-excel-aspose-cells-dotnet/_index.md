@@ -130,16 +130,21 @@ Você aprendeu a usar o Aspose.Cells para .NET para abrir arquivos do Excel e re
 **Tente implementar esta solução no seu próximo projeto!**
 
 ## Seção de perguntas frequentes
-1. **Qual é a diferença entre ler arquivos Excel e arquivos de texto usando C#?**
-   - A leitura de arquivos do Excel envolve a análise de dados de células e fórmulas, enquanto arquivos de texto são processados como sequências de caracteres simples.
-2. **O Aspose.Cells pode manipular arquivos grandes do Excel com eficiência?**
-   - Sim, ele é otimizado para desempenho com opções para trabalhar com planilhas ou células específicas.
-3. **O que preciso para começar a usar o Aspose.Cells no meu projeto?**
-   - Instale o pacote via NuGet e certifique-se de ter um ambiente .NET configurado.
-4. **Existe algum custo associado ao uso do Aspose.Cells?**
-   - Uma avaliação gratuita está disponível, mas os recursos completos exigem a compra de uma licença ou a obtenção de uma temporária.
-5. **Como posso lidar com erros ao abrir arquivos com Aspose.Cells?**
-   - Use blocos try-catch para gerenciar exceções e garantir que seu aplicativo possa lidar com problemas de acesso a arquivos.
+
+**Qual é a diferença entre ler arquivos Excel e arquivos de texto usando C#?**  
+A leitura de arquivos do Excel envolve a análise de dados de células e fórmulas, enquanto arquivos de texto são processados como sequências de caracteres simples.
+
+**O Aspose.Cells pode manipular arquivos grandes do Excel com eficiência?**  
+Sim, ele é otimizado para desempenho com opções para trabalhar com planilhas ou células específicas.
+
+**O que preciso para começar a usar o Aspose.Cells no meu projeto?**  
+Instale o pacote via NuGet e certifique-se de ter um ambiente .NET configurado.
+
+**Existe algum custo associado ao uso do Aspose.Cells?**  
+Uma avaliação gratuita está disponível, mas os recursos completos exigem a compra de uma licença ou a obtenção de uma temporária.
+
+**Como posso lidar com erros ao abrir arquivos com Aspose.Cells?**  
+Use blocos try-catch para gerenciar exceções e garantir que seu aplicativo possa lidar com problemas de acesso a arquivos.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/cells/net/)

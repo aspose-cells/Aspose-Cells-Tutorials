@@ -134,20 +134,21 @@ Anda telah mempelajari cara mengotomatiskan pembaruan teks SmartArt dalam buku k
 Langkah selanjutnya termasuk menjelajahi lebih banyak fitur Aspose.Cells dan mengintegrasikannya ke dalam proyek Anda untuk efisiensi yang lebih baik.
 
 ## GYIK szekció
-1. **Használhatom az Aspose.Cells-t más programozási nyelvekkel?**
-   Ya, Aspose menawarkan pustaka untuk beberapa bahasa termasuk Java, C++, dan Python.
 
-2. **Apakah ada batasan jumlah lembar kerja atau bentuk yang dapat saya proses?**
-   Pustaka ini dirancang untuk menangani berkas besar secara efisien, tetapi kinerjanya dapat bervariasi berdasarkan sumber daya sistem.
+**Használhatom az Aspose.Cells-t más programozási nyelvekkel?**  
+Ya, Aspose menawarkan pustaka untuk beberapa bahasa termasuk Java, C++, dan Python.
 
-3. **Bagaimana cara memecahkan masalah pembaruan SmartArt yang tidak muncul?**
-   Biztosítsa `UpdateSmartArt` diatur ke benar dalam opsi penyimpanan Anda dan verifikasi bahwa jalur ke berkas sumber Anda sudah benar.
+**Apakah ada batasan jumlah lembar kerja atau bentuk yang dapat saya proses?**  
+Pustaka ini dirancang untuk menangani berkas besar secara efisien, tetapi kinerjanya dapat bervariasi berdasarkan sumber daya sistem.
 
-4. **Bisakah saya mengubah properti bentuk lainnya selain teks?**
-   Ya, Aspose.Cells memungkinkan Anda menyesuaikan berbagai atribut bentuk seperti ukuran, warna, dan posisi.
+**Bagaimana cara memecahkan masalah pembaruan SmartArt yang tidak muncul?**  
+Biztosítsa `UpdateSmartArt` diatur ke benar dalam opsi penyimpanan Anda dan verifikasi bahwa jalur ke berkas sumber Anda sudah benar.
 
-5. **Apa sajakah kasus penggunaan umum untuk menggunakan Aspose.Cells dalam aplikasi .NET?**
-   Selain pembaruan SmartArt, ini digunakan untuk otomatisasi analisis data, pembuatan laporan, dan mengintegrasikan fungsi Excel ke dalam aplikasi web atau desktop.
+**Bisakah saya mengubah properti bentuk lainnya selain teks?**  
+Ya, Aspose.Cells memungkinkan Anda menyesuaikan berbagai atribut bentuk seperti ukuran, warna, dan posisi.
+
+**Apa sajakah kasus penggunaan umum untuk menggunakan Aspose.Cells dalam aplikasi .NET?**  
+Selain pembaruan SmartArt, ini digunakan untuk otomatisasi analisis data, pembuatan laporan, dan mengintegrasikan fungsi Excel ke dalam aplikasi web atau desktop.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

@@ -172,20 +172,21 @@ Most már elsajátítottad a dinamikus listaadatok ellenőrzésének létrehozá
 Készen áll a megoldás megvalósítására? Merüljön el a dokumentációban [itt](https://reference.aspose.com/cells/net/) További részletekért és az Aspose.Cells képességeinek felfedezéséért látogasson el még ma!
 
 ## GYIK szekció
-1. **Hogyan frissíthetek dinamikusan egy elnevezett tartományt?**
-   - Használat `worksheet.Cells.RemoveRange()` a meglévő nevek törlése az újradefiniálásuk előtt.
 
-2. **Alkalmazhatok listaérvényesítést több munkalapon is?**
-   - Igen, ismételje meg a folyamatot minden olyan munkalapnál, ahol érvényesítésre van szükség.
+**Hogyan frissíthetek dinamikusan egy elnevezett tartományt?**  
+Használat `worksheet.Cells.RemoveRange()` a meglévő nevek törlése az újradefiniálásuk előtt.
 
-3. **Mi van, ha nagy a legördülő listám?**
-   - A jobb teljesítmény érdekében érdemes lehet kategóriákba bontani vagy hierarchikus listákat használni.
+**Alkalmazhatok listaérvényesítést több munkalapon is?**  
+Igen, ismételje meg a folyamatot minden olyan munkalapnál, ahol érvényesítésre van szükség.
 
-4. **Hogyan kezeljem a hibákat az érvényesítések alkalmazásakor?**
-   - Implementáljon try-catch blokkokat a kivételek kezelésére és a felhasználói visszajelzések biztosítására.
+**Mi van, ha nagy a legördülő listám?**  
+A jobb teljesítmény érdekében érdemes lehet kategóriákba bontani vagy hierarchikus listákat használni.
 
-5. **Az Aspose.Cells működik más fájlformátumokkal?**
-   - Abszolút! Különböző formátumokat támogat, beleértve az XLSX-et, CSV-t, PDF-et és egyebeket.
+**Hogyan kezeljem a hibákat az érvényesítések alkalmazásakor?**  
+Implementáljon try-catch blokkokat a kivételek kezelésére és a felhasználói visszajelzések biztosítására.
+
+**Az Aspose.Cells működik más fájlformátumokkal?**  
+Abszolút! Különböző formátumokat támogat, beleértve az XLSX-et, CSV-t, PDF-et és egyebeket.
 
 További segítségért csatlakozzon a [Aspose Közösségi Fórum](https://forum.aspose.com/c/cells/9)Jó kódolást!
 

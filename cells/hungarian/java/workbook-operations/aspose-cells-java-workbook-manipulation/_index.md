@@ -158,16 +158,21 @@ Most már elsajátítottad az Excel-munkafüzetek létrehozásának és kezelés
 Segítségért vagy visszajelzésért csatlakozzon a [Aspose Fórum](https://forum.aspose.com/c/cells/9).
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells Java-hoz?**
-   - Ez egy hatékony könyvtár az Excel fájlok programozott kezeléséhez Java alkalmazásokban.
-2. **Hogyan kezelhetek nagy Excel fájlokat az Aspose.Cells segítségével?**
-   - Optimalizálja a memóriabeállításokat és használja a könyvtár által biztosított hatékony adatfeldolgozási módszereket.
-3. **Formázhatom a cellákat az Aspose.Cells segítségével?**
-   - Igen, különféle formázási beállításokat alkalmazhat a munkafüzet megjelenésének javítása érdekében.
-4. **Lehetséges képleteket hozzáadni cellákhoz?**
-   - Abszolút! Az Aspose.Cells támogatja az Excel-képletek hozzáadását és kiszámítását a munkafüzetekben.
-5. **Mit tegyek, ha a könyvtáram verziója elavult?**
-   - Ellenőrizze a [Aspose letöltési oldal](https://releases.aspose.com/cells/java/) frissítésekért, és ennek megfelelően frissítse a függőségeit.
+
+**Mi az Aspose.Cells Java-hoz?**  
+Ez egy hatékony könyvtár az Excel fájlok programozott kezeléséhez Java alkalmazásokban.
+
+**Hogyan kezelhetek nagy Excel fájlokat az Aspose.Cells segítségével?**  
+Optimalizálja a memóriabeállításokat és használja a könyvtár által biztosított hatékony adatfeldolgozási módszereket.
+
+**Formázhatom a cellákat az Aspose.Cells segítségével?**  
+Igen, különféle formázási beállításokat alkalmazhat a munkafüzet megjelenésének javítása érdekében.
+
+**Lehetséges képleteket hozzáadni cellákhoz?**  
+Abszolút! Az Aspose.Cells támogatja az Excel-képletek hozzáadását és kiszámítását a munkafüzetekben.
+
+**Mit tegyek, ha a könyvtáram verziója elavult?**  
+Ellenőrizze a [Aspose letöltési oldal](https://releases.aspose.com/cells/java/) frissítésekért, és ennek megfelelően frissítse a függőségeit.
 
 ## Erőforrás
 - **Dokumentáció**Részletes útmutatók itt: [Aspose.Cells Java dokumentáció](https://reference.aspose.com/cells/java/).

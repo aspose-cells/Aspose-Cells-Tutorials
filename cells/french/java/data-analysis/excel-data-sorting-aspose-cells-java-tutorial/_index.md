@@ -180,20 +180,20 @@ Nous vous encourageons à essayer d'implémenter la solution présentée ici dan
 
 ## Section FAQ
 
-1. **Quelle est la version Java minimale requise pour Aspose.Cells ?**  
-   - Java 8 ou supérieur est recommandé.
+**Quelle est la version Java minimale requise pour Aspose.Cells ?**  
+Java 8 ou supérieur est recommandé.
 
-2. **Puis-je trier les données sur plusieurs colonnes ?**  
-   - Oui, en ajoutant des clés supplémentaires au trieur avec `sorter.addKey()`.
+**Puis-je trier les données sur plusieurs colonnes ?**  
+Oui, en ajoutant des clés supplémentaires au trieur avec `sorter.addKey()`.
 
-3. **Comment gérer efficacement les fichiers Excel volumineux ?**  
-   - Utilisez les capacités de streaming d'Aspose.Cells et gérez l'utilisation de la mémoire avec diligence.
+**Comment gérer efficacement les fichiers Excel volumineux ?**  
+Utilisez les capacités de streaming d'Aspose.Cells et gérez l'utilisation de la mémoire avec diligence.
 
-4. **Est-il possible d'effectuer des opérations de tri sur des données provenant de sources externes ?**  
-   - Absolument, en chargeant ou en important d’abord les données externes dans un classeur.
+**Est-il possible d'effectuer des opérations de tri sur des données provenant de sources externes ?**  
+Absolument, en chargeant ou en important d’abord les données externes dans un classeur.
 
-5. **Quelles sont les erreurs courantes lors de l’utilisation d’Aspose.Cells pour Java ?**  
-   - Les problèmes courants incluent les erreurs de chemin d'accès aux fichiers et les références de cellules incorrectes. Assurez-vous que les chemins d'accès sont corrects et que les plages sont définies avec précision.
+**Quelles sont les erreurs courantes lors de l’utilisation d’Aspose.Cells pour Java ?**  
+Les problèmes courants incluent les erreurs de chemin d'accès aux fichiers et les références de cellules incorrectes. Assurez-vous que les chemins d'accès sont corrects et que les plages sont définies avec précision.
 
 ## Ressources
 

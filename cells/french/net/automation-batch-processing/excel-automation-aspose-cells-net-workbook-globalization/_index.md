@@ -159,16 +159,21 @@ Vous avez appris à exploiter Aspose.Cells pour .NET pour automatiser les opéra
 Les prochaines étapes pourraient inclure l’intégration de ces tâches d’automatisation dans des flux de travail plus vastes ou l’exploration d’autres opérations Excel avancées prises en charge par la bibliothèque.
 
 ## Section FAQ
-1. **Quelle est l’utilisation principale d’Aspose.Cells pour .NET ?**
-   - Il est utilisé pour automatiser et manipuler les fichiers Excel par programmation, améliorant ainsi la productivité dans les tâches de gestion des données.
-2. **Comment puis-je personnaliser les noms des sous-totaux dans différentes langues ?**
-   - Mettre en œuvre une coutume `GlobalizationSettings` classe et méthodes de substitution comme `GetTotalName`.
-3. **Quelles considérations de performance dois-je garder à l’esprit ?**
-   - Une gestion efficace de la mémoire et des opérations minimales sont essentielles lors de la gestion de fichiers Excel volumineux.
-4. **Aspose.Cells peut-il gérer des calculs complexes dans les classeurs ?**
-   - Oui, il prend en charge une large gamme de fonctions, notamment les calculs de sous-totaux et les formules personnalisées.
-5. **Où puis-je trouver des ressources supplémentaires pour en savoir plus sur Aspose.Cells ?**
-   - Visitez le [Documentation Aspose.Cells .NET](https://reference.aspose.com/cells/net/) et explorer les options disponibles [téléchargements](https://releases.aspose.com/cells/net/).
+
+**Quelle est l’utilisation principale d’Aspose.Cells pour .NET ?**  
+Il est utilisé pour automatiser et manipuler les fichiers Excel par programmation, améliorant ainsi la productivité dans les tâches de gestion des données.
+
+**Comment puis-je personnaliser les noms des sous-totaux dans différentes langues ?**  
+Mettre en œuvre une coutume `GlobalizationSettings` classe et méthodes de substitution comme `GetTotalName`.
+
+**Quelles considérations de performance dois-je garder à l’esprit ?**  
+Une gestion efficace de la mémoire et des opérations minimales sont essentielles lors de la gestion de fichiers Excel volumineux.
+
+**Aspose.Cells peut-il gérer des calculs complexes dans les classeurs ?**  
+Oui, il prend en charge une large gamme de fonctions, notamment les calculs de sous-totaux et les formules personnalisées.
+
+**Où puis-je trouver des ressources supplémentaires pour en savoir plus sur Aspose.Cells ?**  
+Visitez le [Documentation Aspose.Cells .NET](https://reference.aspose.com/cells/net/) et explorer les options disponibles [téléchargements](https://releases.aspose.com/cells/net/).
 
 ## Ressources
 - Documentation: [Documentation Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

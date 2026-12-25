@@ -156,13 +156,17 @@ Questa guida ti ha fornito le conoscenze necessarie per impostare i margini di p
 
 ## Sezione FAQ
 
-1. **Qual è l'utilizzo principale di Aspose.Cells per Java?**
-   - Consente la manipolazione programmatica dei file Excel, inclusa la creazione, la modifica e la formattazione delle cartelle di lavoro.
-2. **Come faccio a impostare i margini in centimetri anziché in pollici?**
-   - Converti i tuoi valori da centimetri a pollici utilizzando il fattore di conversione (1 pollice = 2,54 cm) prima di impostarli con `PageSetup`.
-3. **Aspose.Cells è in grado di gestire in modo efficiente file Excel di grandi dimensioni?**
-   - Sì, è progettato per gestire efficacemente file di grandi dimensioni; tuttavia, per set di dati molto grandi si consiglia di ottimizzare l'utilizzo della memoria.
-4. **Quali sono i vantaggi dell'utilizzo di Aspose.Cells rispetto ad altre librerie?**
-   - Offre funzionalità complete con elevate prestazioni e supporto per vari formati Excel, rendendolo versatile per diverse esigenze.
-5. **Come posso risolvere gli errori relativi alle dipendenze mancanti nel mio progetto?**
-   - Assicurati che la configurazione della build (Maven o Gradle) includa la voce di dipendenza corretta per Aspose.Cells.
+**Qual è l'utilizzo principale di Aspose.Cells per Java?**  
+Consente la manipolazione programmatica dei file Excel, inclusa la creazione, la modifica e la formattazione delle cartelle di lavoro.
+
+**Come faccio a impostare i margini in centimetri anziché in pollici?**  
+Converti i tuoi valori da centimetri a pollici utilizzando il fattore di conversione (1 pollice = 2,54 cm) prima di impostarli con `PageSetup`.
+
+**Aspose.Cells è in grado di gestire in modo efficiente file Excel di grandi dimensioni?**  
+Sì, è progettato per gestire efficacemente file di grandi dimensioni; tuttavia, per set di dati molto grandi si consiglia di ottimizzare l'utilizzo della memoria.
+
+**Quali sono i vantaggi dell'utilizzo di Aspose.Cells rispetto ad altre librerie?**  
+Offre funzionalità complete con elevate prestazioni e supporto per vari formati Excel, rendendolo versatile per diverse esigenze.
+
+**Come posso risolvere gli errori relativi alle dipendenze mancanti nel mio progetto?**  
+Assicurati che la configurazione della build (Maven o Gradle) includa la voce di dipendenza corretta per Aspose.Cells.

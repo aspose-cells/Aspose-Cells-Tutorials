@@ -141,20 +141,20 @@ Envisagez d'explorer davantage de fonctionnalités d'Aspose.Cells, telles que la
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'une plage nommée dans Excel ?**  
-   Une plage nommée est un nom défini par l'utilisateur pour une cellule ou un groupe de cellules, ce qui facilite le référencement dans les formules et les scripts.
-   
-2. **Puis-je utiliser Aspose.Cells avec des applications .NET Core ?**  
-   Oui, Aspose.Cells prend en charge les applications .NET Core/.NET 5+ de manière transparente.
-   
-3. **Comment gérer des fichiers Excel volumineux avec Aspose.Cells ?**  
-   Utilisez des pratiques de gestion des données efficaces, telles que la réduction de l’utilisation de la mémoire et l’optimisation des lectures/écritures de fichiers.
-   
-4. **Est-il possible de modifier les propriétés d'une plage nommée à l'aide d'Aspose.Cells ?**  
-   Oui, vous pouvez créer et mettre à jour des plages nommées par programmation.
-   
-5. **Où puis-je trouver plus de ressources sur Aspose.Cells pour .NET ?**  
-   Visitez le [Documentation Aspose](https://reference.aspose.com/cells/net/) ou leurs forums de support pour des guides complets et une assistance communautaire.
+**Qu'est-ce qu'une plage nommée dans Excel ?**  
+Une plage nommée est un nom défini par l'utilisateur pour une cellule ou un groupe de cellules, ce qui facilite le référencement dans les formules et les scripts.
+
+**Puis-je utiliser Aspose.Cells avec des applications .NET Core ?**  
+Oui, Aspose.Cells prend en charge les applications .NET Core/.NET 5+ de manière transparente.
+
+**Comment gérer des fichiers Excel volumineux avec Aspose.Cells ?**  
+Utilisez des pratiques de gestion des données efficaces, telles que la réduction de l’utilisation de la mémoire et l’optimisation des lectures/écritures de fichiers.
+
+**Est-il possible de modifier les propriétés d'une plage nommée à l'aide d'Aspose.Cells ?**  
+Oui, vous pouvez créer et mettre à jour des plages nommées par programmation.
+
+**Où puis-je trouver plus de ressources sur Aspose.Cells pour .NET ?**  
+Visitez le [Documentation Aspose](https://reference.aspose.com/cells/net/) ou leurs forums de support pour des guides complets et une assistance communautaire.
 
 ## Ressources
 

@@ -170,18 +170,6 @@ Most már elsajátította a **diagram másolását** munkalapok között az Aspo
 
 Készen áll a tudás alkalmazására? [Próbálja ki a megoldás megvalósítását most](https://reference.aspose.com/cells/java/).
 
-## GyIK szekció
-1. **Miért használják az Aspose.Cells for Java-t?**  
-   - Ez egy könyvtár, amely lehetővé teszi Excel fájlok programozott létrehozását, módosítását és konvertálását.  
-2. **Használhatom az Aspose.Cells-t kereskedelmi alkalmazásokban?**  
-   - Igen, de győződjön meg róla, hogy megfelelő licencet rendelkezik.  
-3. **Hogyan kezeljek nagy Excel fájlokat az Aspose.Cells-szel?**  
-   - Használjon memóriakezelési technikákat, például a nem használt objektumok felszabadítását.  
-4. **Lehetséges diagramokat másolni munkafüzetek között?**  
-   - Bár ez az útmutató a munkafüzeten belüli másolást tárgyalja, hasonló módszerek alkalmazhatók a munkafüzetek közötti műveletekre.  
-5. **Mik a rendszerkövetelmények az Aspose.Cells használatához?**  
-   - Kompatibilis Java SDK és egy Java fejlesztést támogató IDE.  
-
 ## Gyakran Ismételt Kérdések
 
 **Q: Megőrzi az `addCopy` metódus a diagram formázását?**  
@@ -198,6 +186,21 @@ A: Exportálja a diagramot képként a `chart.toImage()` segítségével, majd i
 
 **Q: Mely Java verziók támogatottak?**  
 A: Az Aspose.Cells for Java támogatja a JDK 8 és újabb verziókat.
+
+**Q: Miért használják az Aspose.Cells for Java-t?**  
+A: Ez egy könyvtár, amely lehetővé teszi Excel fájlok programozott létrehozását, módosítását és konvertálását.  
+
+**Q: Használhatom az Aspose.Cells-t kereskedelmi alkalmazásokban?**  
+A: Igen, de győződjön meg róla, hogy megfelelő licencet rendelkezik.  
+
+**Q: Hogyan kezeljek nagy Excel fájlokat az Aspose.Cells-szel?**  
+A: Használjon memóriakezelési technikákat, például a nem használt objektumok felszabadítását.  
+
+**Q: Lehetséges diagramokat másolni munkafüzetek között?**  
+A: Bár ez az útmutató a munkafüzeten belüli másolást tárgyalja, hasonló módszerek alkalmazhatók a munkafüzetek közötti műveletekre.  
+
+**Q: Mik a rendszerkövetelmények az Aspose.Cells használatához?**  
+A: Kompatibilis Java SDK és egy Java fejlesztést támogató IDE.  
 
 ## Források
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

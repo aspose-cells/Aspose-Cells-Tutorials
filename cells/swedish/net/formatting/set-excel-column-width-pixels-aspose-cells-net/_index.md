@@ -153,20 +153,20 @@ Redo att fördjupa dig i Excel-automatisering? Försök att implementera dessa s
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Cells för .NET?**  
-   Ett kraftfullt bibliotek för att skapa, modifiera och konvertera Excel-filer programmatiskt.
+**Vad är Aspose.Cells för .NET?**  
+Ett kraftfullt bibliotek för att skapa, modifiera och konvertera Excel-filer programmatiskt.
 
-2. **Kan jag ange kolumnbredd utan licens?**  
-   Ja, men med begränsningar. Överväg att skaffa en tillfällig eller permanent licens för fullständig åtkomst.
+**Kan jag ange kolumnbredd utan licens?**  
+Ja, men med begränsningar. Överväg att skaffa en tillfällig eller permanent licens för fullständig åtkomst.
 
-3. **Hur säkerställer jag att mina ändringar sparas korrekt?**  
-   Ring alltid `Save` metod på ditt arbetsboksobjekt för att bevara ändringarna.
+**Hur säkerställer jag att mina ändringar sparas korrekt?**  
+Ring alltid `Save` metod på ditt arbetsboksobjekt för att bevara ändringarna.
 
-4. **Vad händer om det inte fungerar att ange kolumnbredder i pixlar?**  
-   Dubbelkolla dina kolumnindex- och pixelvärden och se till att de ligger inom giltiga intervall för ditt dokument.
+**Vad händer om det inte fungerar att ange kolumnbredder i pixlar?**  
+Dubbelkolla dina kolumnindex- och pixelvärden och se till att de ligger inom giltiga intervall för ditt dokument.
 
-5. **Kan jag använda Aspose.Cells med andra programmeringsspråk?**  
-   Ja, Aspose.Cells stöder flera språk, inklusive Java, Python och fler.
+**Kan jag använda Aspose.Cells med andra programmeringsspråk?**  
+Ja, Aspose.Cells stöder flera språk, inklusive Java, Python och fler.
 
 ## Resurser
 

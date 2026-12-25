@@ -177,16 +177,20 @@ Como próximos pasos, considere explorar otras funciones avanzadas que ofrece As
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo manejo archivos grandes de Excel con Aspose.Cells?**
-   - Considere utilizar API de transmisión y procesamiento en lotes para obtener un mejor rendimiento.
-2. **¿Puedo modificar sólo hojas de trabajo específicas?**
-   - Sí, acceda a hojas de trabajo individuales por su índice o nombre dentro del libro de trabajo. `Worksheets` recopilación.
-3. **¿Qué pasa si encuentro problemas de licencia durante el desarrollo?**
-   - Asegúrese de que su licencia temporal esté configurada correctamente y sea válida durante la fase de prueba de su proyecto.
-4. **¿Puede Aspose.Cells manejar fórmulas complejas de Excel?**
-   - Por supuesto, admite una amplia gama de tipos de fórmulas, incluidas funciones personalizadas.
-5. **¿Cómo puedo solucionar errores con las modificaciones de configuración de página?**
-   - Verificar que el `PageSetup` El objeto no es nulo antes de intentar modificar sus propiedades.
+**¿Cómo manejo archivos grandes de Excel con Aspose.Cells?**  
+Considere utilizar API de transmisión y procesamiento en lotes para obtener un mejor rendimiento.
+
+**¿Puedo modificar sólo hojas de trabajo específicas?**  
+Sí, acceda a hojas de trabajo individuales por su índice o nombre dentro del libro de trabajo. `Worksheets` recopilación.
+
+**¿Qué pasa si encuentro problemas de licencia durante el desarrollo?**  
+Asegúrese de que su licencia temporal esté configurada correctamente y sea válida durante la fase de prueba de su proyecto.
+
+**¿Puede Aspose.Cells manejar fórmulas complejas de Excel?**  
+Por supuesto, admite una amplia gama de tipos de fórmulas, incluidas funciones personalizadas.
+
+**¿Cómo puedo solucionar errores con las modificaciones de configuración de página?**  
+Verificar que el `PageSetup` El objeto no es nulo antes de intentar modificar sus propiedades.
 
 ## Recursos
 

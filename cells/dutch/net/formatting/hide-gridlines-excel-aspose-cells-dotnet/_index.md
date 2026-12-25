@@ -123,16 +123,21 @@ Door deze tutorial te volgen, heb je geleerd hoe je Aspose.Cells voor .NET kunt 
 **Volgende stappen**Experimenteer met andere functies van Aspose.Cells, zoals gegevensmanipulatie of diagrammen, om uw Excel-bestanden verder te verbeteren.
 
 ## FAQ-sectie
-1. **Wat is Aspose.Cells voor .NET?**
-   - Het is een bibliotheek waarmee ontwikkelaars Excel-bestanden programmatisch kunnen bewerken in C#- en .NET-toepassingen.
-2. **Heb ik een licentie nodig om Aspose.Cells te gebruiken?**
-   - U kunt beginnen met een gratis proefperiode, maar voor voortgezet of geavanceerd gebruik is een licentie vereist.
-3. **Hoe stel ik Aspose.Cells in mijn project in?**
-   - Installeer het via de .NET CLI of Package Manager Console zoals hierboven weergegeven.
-4. **Kan ik de rasterlijnen van alle werkbladen tegelijk verbergen?**
-   - Momenteel moet u elk werkblad afzonderlijk openen en instellen `IsGridlinesVisible` naar vals.
-5. **Welke andere aanpassingsopties zijn er in Aspose.Cells?**
-   - U kunt cellen opmaken, grafieken maken, formules toepassen en nog veel meer.
+
+**Wat is Aspose.Cells voor .NET?**  
+Het is een bibliotheek waarmee ontwikkelaars Excel-bestanden programmatisch kunnen bewerken in C#- en .NET-toepassingen.
+
+**Heb ik een licentie nodig om Aspose.Cells te gebruiken?**  
+U kunt beginnen met een gratis proefperiode, maar voor voortgezet of geavanceerd gebruik is een licentie vereist.
+
+**Hoe stel ik Aspose.Cells in mijn project in?**  
+Installeer het via de .NET CLI of Package Manager Console zoals hierboven weergegeven.
+
+**Kan ik de rasterlijnen van alle werkbladen tegelijk verbergen?**  
+Momenteel moet u elk werkblad afzonderlijk openen en instellen `IsGridlinesVisible` naar vals.
+
+**Welke andere aanpassingsopties zijn er in Aspose.Cells?**  
+U kunt cellen opmaken, grafieken maken, formules toepassen en nog veel meer.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/cells/net/)

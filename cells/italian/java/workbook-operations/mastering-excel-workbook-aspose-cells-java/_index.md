@@ -232,16 +232,20 @@ Per approfondire ulteriormente, valuta l'idea di approfondire funzionalità più
 
 ## Sezione FAQ
 
-1. **Come faccio a installare Aspose.Cells per Java?**
-   - Puoi includerlo nel tuo progetto utilizzando Maven o Gradle come spiegato sopra.
-2. **Posso applicare uno stile a più celle contemporaneamente?**
-   - Sì, è possibile scorrere un intervallo di celle e applicare gli stili a livello di programmazione.
-3. **Cosa succede se la mia cartella di lavoro è troppo grande per essere gestita in modo efficiente?**
-   - Utilizzare metodi di streaming e assicurarsi di gestire la memoria in modo appropriato.
-4. **Aspose.Cells è compatibile con tutte le versioni di Java?**
-   - È stato testato su JDK 8 e versioni successive; tuttavia, verifica sempre la compatibilità con la tua configurazione specifica.
-5. **Posso utilizzare questa libreria in applicazioni commerciali?**
-   - Sì, ma assicurati di ottenere la licenza appropriata da Aspose.
+**Come faccio a installare Aspose.Cells per Java?**  
+Puoi includerlo nel tuo progetto utilizzando Maven o Gradle come spiegato sopra.
+
+**Posso applicare uno stile a più celle contemporaneamente?**  
+Sì, è possibile scorrere un intervallo di celle e applicare gli stili a livello di programmazione.
+
+**Cosa succede se la mia cartella di lavoro è troppo grande per essere gestita in modo efficiente?**  
+Utilizzare metodi di streaming e assicurarsi di gestire la memoria in modo appropriato.
+
+**Aspose.Cells è compatibile con tutte le versioni di Java?**  
+È stato testato su JDK 8 e versioni successive; tuttavia, verifica sempre la compatibilità con la tua configurazione specifica.
+
+**Posso utilizzare questa libreria in applicazioni commerciali?**  
+Sì, ma assicurati di ottenere la licenza appropriata da Aspose.
 
 ## Consigli per le parole chiave
 - Parola chiave primaria: "Aspose.Cells Java"

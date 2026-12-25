@@ -129,16 +129,21 @@ Seguindo este guia, você aprendeu a desabilitar scripts de quadros e propriedad
 Explore mais recursos do Aspose.Cells verificando o [documentação oficial](https://reference.aspose.com/cells/java/) ou experimentar diferentes manipulações de pastas de trabalho.
 
 ## Seção de perguntas frequentes
-1. **O que são scripts de quadro?**
-   - Os scripts de quadro são segmentos de código JavaScript incorporados em arquivos HTML que podem executar várias funções quando carregados em um navegador.
-2. **Ainda posso manipular pastas de trabalho depois de desabilitar as exportações de script?**
-   - Sim, a manipulação da pasta de trabalho é independente das configurações de exportação do script.
-3. **Preciso comprar o Aspose.Cells para todos os recursos?**
-   - Embora muitos recursos estejam disponíveis no modo de teste, alguns recursos avançados exigem uma licença.
-4. **O Aspose.Cells é adequado para grandes conjuntos de dados?**
-   - Com certeza. Ele lida com pastas de trabalho grandes de forma eficiente, com práticas adequadas de gerenciamento de recursos.
-5. **Onde posso obter suporte se tiver problemas?**
-   - Visite o [Fórum Aspose](https://forum.aspose.com/c/cells/9) para apoio comunitário e profissional.
+
+**O que são scripts de quadro?**  
+Os scripts de quadro são segmentos de código JavaScript incorporados em arquivos HTML que podem executar várias funções quando carregados em um navegador.
+
+**Ainda posso manipular pastas de trabalho depois de desabilitar as exportações de script?**  
+Sim, a manipulação da pasta de trabalho é independente das configurações de exportação do script.
+
+**Preciso comprar o Aspose.Cells para todos os recursos?**  
+Embora muitos recursos estejam disponíveis no modo de teste, alguns recursos avançados exigem uma licença.
+
+**O Aspose.Cells é adequado para grandes conjuntos de dados?**  
+Com certeza. Ele lida com pastas de trabalho grandes de forma eficiente, com práticas adequadas de gerenciamento de recursos.
+
+**Onde posso obter suporte se tiver problemas?**  
+Visite o [Fórum Aspose](https://forum.aspose.com/c/cells/9) para apoio comunitário e profissional.
 
 ## Recursos
 - **Documentação**: [Referência Java Aspose.Cells](https://reference.aspose.com/cells/java/)

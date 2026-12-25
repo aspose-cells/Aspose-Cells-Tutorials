@@ -137,20 +137,20 @@ Probeer deze extractiefunctie vandaag nog uit en til uw vaardigheden op het gebi
 
 ## FAQ-sectie (H2)
 
-1. **Kan ik met Aspose.Cells andere bestanden dan .mol extraheren?**
-   - Ja, u kunt verschillende bestandstypen extraheren die zijn ingesloten als OLE-objecten in Excel-werkmappen.
+**Kan ik met Aspose.Cells andere bestanden dan .mol extraheren?**  
+Ja, u kunt verschillende bestandstypen extraheren die zijn ingesloten als OLE-objecten in Excel-werkmappen.
 
-2. **Wat als mijn werkmap meerdere bladen met ingesloten objecten bevat?**
-   - De code doorloopt elk werkblad en verwerkt alle ingesloten OLE-objecten.
+**Wat als mijn werkmap meerdere bladen met ingesloten objecten bevat?**  
+De code doorloopt elk werkblad en verwerkt alle ingesloten OLE-objecten.
 
-3. **Hoe kan ik grote bestanden efficiënt verwerken?**
-   - Verwerk gegevens in delen of optimaliseer uw omgeving voor beter geheugenbeheer.
+**Hoe kan ik grote bestanden efficiënt verwerken?**  
+Verwerk gegevens in delen of optimaliseer uw omgeving voor beter geheugenbeheer.
 
-4. **Is Aspose.Cells gratis te gebruiken?**
-   - Er is een gratis proefversie beschikbaar, maar als u het programma na de proefperiode wilt blijven gebruiken, dient u mogelijk een licentie aan te schaffen.
+**Is Aspose.Cells gratis te gebruiken?**  
+Er is een gratis proefversie beschikbaar, maar als u het programma na de proefperiode wilt blijven gebruiken, dient u mogelijk een licentie aan te schaffen.
 
-5. **Kan deze methode worden geïntegreerd met andere programmeertalen?**
-   - Ja, vergelijkbare functionaliteit kan worden bereikt met Aspose.Cells in .NET- of C++-omgevingen.
+**Kan deze methode worden geïntegreerd met andere programmeertalen?**  
+Ja, vergelijkbare functionaliteit kan worden bereikt met Aspose.Cells in .NET- of C++-omgevingen.
 
 ## Bronnen
 - **Documentatie**: [Aspose.Cells Java-documentatie](https://reference.aspose.com/cells/java/)

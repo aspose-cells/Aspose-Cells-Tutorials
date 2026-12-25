@@ -119,16 +119,21 @@ PM> NuGet\Install-Package Aspose.Cells
 准备好尝试了吗？赶紧在下一个项目中实现这个解决方案吧！
 
 ## 常见问题解答部分
-1. **如何有效地处理大型 CSV 文件？**
-   - 使用流选项并通过分块处理数据来管理内存。
-2. **Aspose.Cells 除了处理 CSV 之外还能处理其他文件格式吗？**
-   - 是的，它支持多种电子表格格式，包括 XLSX、XLS、ODS 等。
-3. **使用 Aspose.Cells 打开的 CSV 文件大小有限制吗？**
-   - 虽然 Aspose.Cells 效率很高，但请确保您的系统有足够的资源来处理非常大的文件。
-4. **打开 CSV 文件时有哪些常见问题？**
-   - 不正确的文件路径和不兼容的分隔符是常见问题；请始终验证文件完整性。
-5. **在哪里可以找到更多在 C# 中使用 Aspose.Cells 的示例？**
-   - 查看官方 [Aspose 文档](https://reference.aspose.com/cells/net/) 以获得详细的指南和代码示例。
+
+**如何有效地处理大型 CSV 文件？**  
+使用流选项并通过分块处理数据来管理内存。
+
+**Aspose.Cells 除了处理 CSV 之外还能处理其他文件格式吗？**  
+是的，它支持多种电子表格格式，包括 XLSX、XLS、ODS 等。
+
+**使用 Aspose.Cells 打开的 CSV 文件大小有限制吗？**  
+虽然 Aspose.Cells 效率很高，但请确保您的系统有足够的资源来处理非常大的文件。
+
+**打开 CSV 文件时有哪些常见问题？**  
+不正确的文件路径和不兼容的分隔符是常见问题；请始终验证文件完整性。
+
+**在哪里可以找到更多在 C# 中使用 Aspose.Cells 的示例？**  
+查看官方 [Aspose 文档](https://reference.aspose.com/cells/net/) 以获得详细的指南和代码示例。
 
 ## 资源
 - **文档**： [Aspose.Cells .NET文档](https://reference.aspose.com/cells/net/)

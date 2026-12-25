@@ -120,20 +120,20 @@ workbook.Save(outputDir + "AddTooltipToHtmlSample_out.html", options);
 
 ## 常见问题解答部分
 
-1. **HTML 转换中工具提示的主要用途是什么？**
-   - 工具提示提供额外的背景和信息，增强用户交互而不会扰乱视觉空间。
+**HTML 转换中工具提示的主要用途是什么？**  
+工具提示提供额外的背景和信息，增强用户交互而不会扰乱视觉空间。
 
-2. **如何解决 Aspose.Cells 安装问题？**
-   - 确保您安装了正确的 .NET 版本并且您的项目引用是最新的。
+**如何解决 Aspose.Cells 安装问题？**  
+确保您安装了正确的 .NET 版本并且您的项目引用是最新的。
 
-3. **我可以有效地将大型 Excel 文件转换为 HTML 吗？**
-   - 是的，通过优化资源使用和有效管理内存，如性能考虑中所述。
+**我可以有效地将大型 Excel 文件转换为 HTML 吗？**  
+是的，通过优化资源使用和有效管理内存，如性能考虑中所述。
 
-4. **转换的文件大小有限制吗？**
-   - Aspose.Cells 支持大文件，但性能可能因系统资源而异。
+**转换的文件大小有限制吗？**  
+Aspose.Cells 支持大文件，但性能可能因系统资源而异。
 
-5. **如何申请临时驾照？**
-   - 访问 [Aspose 网站](https://purchase.aspose.com/temporary-license/) 申请临时执照。
+**如何申请临时驾照？**  
+访问 [Aspose 网站](https://purchase.aspose.com/temporary-license/) 申请临时执照。
 
 ## 资源
 - **文档**：查看详细指南和 API 参考 [Aspose 文档](https://reference。aspose.com/cells/net/).

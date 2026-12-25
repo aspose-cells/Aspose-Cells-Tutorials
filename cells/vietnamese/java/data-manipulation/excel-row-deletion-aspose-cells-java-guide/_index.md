@@ -153,16 +153,21 @@ Hướng dẫn này sẽ chỉ cho bạn cách xóa nhiều hàng khỏi bảng 
 - Tích hợp các hoạt động này vào các ứng dụng lớn hơn để xử lý các tập dữ liệu phức tạp.
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để thiết lập Aspose.Cells cho một dự án không phải Maven/Gradle?**
-   - Tải xuống tệp JAR từ [Trang tải xuống của Aspose](https://releases.aspose.com/cells/java/) và bao gồm nó vào classpath của bạn.
-2. **Tôi có thể xóa các hàng dựa trên các điều kiện cụ thể bằng Aspose.Cells không?**
-   - Có, lặp lại qua các ô để kiểm tra điều kiện trước khi xóa các hàng theo chương trình.
-3. **Có giới hạn số hàng tôi có thể xóa cùng lúc không?**
-   - Giới hạn thực tế phụ thuộc vào tài nguyên máy của bạn; Aspose.Cells xử lý các tập dữ liệu lớn một cách hiệu quả với khả năng quản lý bộ nhớ phù hợp.
-4. **Làm thế nào để xử lý các tệp Excel có nhiều trang tính bằng Aspose.Cells?**
-   - Truy cập từng trang tính theo chỉ mục hoặc tên và thực hiện các thao tác khi cần, tương tự như các phương pháp được trình bày ở trên.
-5. **Một số vấn đề phổ biến khi xóa hàng trong tệp Excel theo chương trình là gì?**
-   - Các vấn đề bao gồm chỉ mục hàng không chính xác, quyền truy cập tệp và hạn chế bộ nhớ trong các hoạt động quy mô lớn.
+
+**Làm thế nào để thiết lập Aspose.Cells cho một dự án không phải Maven/Gradle?**  
+Tải xuống tệp JAR từ [Trang tải xuống của Aspose](https://releases.aspose.com/cells/java/) và bao gồm nó vào classpath của bạn.
+
+**Tôi có thể xóa các hàng dựa trên các điều kiện cụ thể bằng Aspose.Cells không?**  
+Có, lặp lại qua các ô để kiểm tra điều kiện trước khi xóa các hàng theo chương trình.
+
+**Có giới hạn số hàng tôi có thể xóa cùng lúc không?**  
+Giới hạn thực tế phụ thuộc vào tài nguyên máy của bạn; Aspose.Cells xử lý các tập dữ liệu lớn một cách hiệu quả với khả năng quản lý bộ nhớ phù hợp.
+
+**Làm thế nào để xử lý các tệp Excel có nhiều trang tính bằng Aspose.Cells?**  
+Truy cập từng trang tính theo chỉ mục hoặc tên và thực hiện các thao tác khi cần, tương tự như các phương pháp được trình bày ở trên.
+
+**Một số vấn đề phổ biến khi xóa hàng trong tệp Excel theo chương trình là gì?**  
+Các vấn đề bao gồm chỉ mục hàng không chính xác, quyền truy cập tệp và hạn chế bộ nhớ trong các hoạt động quy mô lớn.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells cho Java](https://reference.aspose.com/cells/java/)

@@ -138,16 +138,21 @@ Bu kılavuzu takip ederek, Excel sekmelerini yönetmek ve çalışma kitapların
 Bir sonraki adımı atmaya hazır mısınız? Aspose.Cells'in daha fazla özelliğini keşfedin ve bunları projelerinize entegre edin!
 
 ## SSS Bölümü
-1. **Maven dışındaki bir ortamda Java için Aspose.Cells'i nasıl kurarım?**
-   - JAR dosyalarını doğrudan Aspose'un web sitesinden indirebilir ve projenizin sınıf yoluna ekleyebilirsiniz.
-2. **Aspose.Cells'i diğer programlama dilleriyle birlikte kullanabilir miyim?**
-   - Evet, Aspose .NET, C++, Android ve daha fazlası için kütüphaneler sunar. Ayrıntılar için belgelerine bakın.
-3. **Ücretsiz deneme lisansının sınırlamaları nelerdir?**
-   - Ücretsiz denemelerde genellikle belgelerde değerlendirme filigranları bulunur veya sınırlı sayıda belge sayfası işlenir.
-4. **Büyük Excel dosyalarını hafızam dolmadan nasıl yönetebilirim?**
-   - Java'nın yığın alanını etkili bir şekilde yönetmek için verimli veri yapıları kullanın ve kullanılmayan kaynakları düzenli olarak serbest bırakın.
-5. **Excel dosyalarının eski sürümleri (örneğin .xls) için destek var mı?**
-   - Evet, Aspose.Cells .xls gibi eski formatlar da dahil olmak üzere çeşitli formatları destekler.
+
+**Maven dışındaki bir ortamda Java için Aspose.Cells'i nasıl kurarım?**  
+JAR dosyalarını doğrudan Aspose'un web sitesinden indirebilir ve projenizin sınıf yoluna ekleyebilirsiniz.
+
+**Aspose.Cells'i diğer programlama dilleriyle birlikte kullanabilir miyim?**  
+Evet, Aspose .NET, C++, Android ve daha fazlası için kütüphaneler sunar. Ayrıntılar için belgelerine bakın.
+
+**Ücretsiz deneme lisansının sınırlamaları nelerdir?**  
+Ücretsiz denemelerde genellikle belgelerde değerlendirme filigranları bulunur veya sınırlı sayıda belge sayfası işlenir.
+
+**Büyük Excel dosyalarını hafızam dolmadan nasıl yönetebilirim?**  
+Java'nın yığın alanını etkili bir şekilde yönetmek için verimli veri yapıları kullanın ve kullanılmayan kaynakları düzenli olarak serbest bırakın.
+
+**Excel dosyalarının eski sürümleri (örneğin .xls) için destek var mı?**  
+Evet, Aspose.Cells .xls gibi eski formatlar da dahil olmak üzere çeşitli formatları destekler.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/cells/java/)

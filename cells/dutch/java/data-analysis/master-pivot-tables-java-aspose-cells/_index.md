@@ -215,20 +215,20 @@ Je beheerst nu de basisprincipes van het opzetten en bewerken van draaitabellen 
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Cells?**
-   - Een bibliotheek waarmee ontwikkelaars Excel-bestanden in Java kunnen maken, wijzigen en converteren.
-   
-2. **Hoe ga ik aan de slag met Aspose.Cells voor Java?**
-   - Installeer de bibliotheek via Maven of Gradle zoals hierboven weergegeven en verkrijg een licentie van de Aspose-website.
+**Wat is Aspose.Cells?**  
+Een bibliotheek waarmee ontwikkelaars Excel-bestanden in Java kunnen maken, wijzigen en converteren.
 
-3. **Kan ik Aspose.Cells gebruiken zonder licentie?**
-   - Ja, maar er zijn beperkingen qua functionaliteit en er verschijnt een evaluatiewatermerk in uw documenten.
-   
-4. **Hoe vernieuw ik draaitabelgegevens?**
-   - Gebruik `pvtTable.refreshData()` gevolgd door `pvtTable.calculateData()` om de gegevens bij te werken.
+**Hoe ga ik aan de slag met Aspose.Cells voor Java?**  
+Installeer de bibliotheek via Maven of Gradle zoals hierboven weergegeven en verkrijg een licentie van de Aspose-website.
 
-5. **Wat zijn enkele veelvoorkomende problemen met Aspose.Cells?**
-   - De prestaties kunnen afnemen bij grote bestanden. Zorg voor efficiënt geheugenbeheer en optimaliseer de structuur van uw werkmap.
+**Kan ik Aspose.Cells gebruiken zonder licentie?**  
+Ja, maar er zijn beperkingen qua functionaliteit en er verschijnt een evaluatiewatermerk in uw documenten.
+
+**Hoe vernieuw ik draaitabelgegevens?**  
+Gebruik `pvtTable.refreshData()` gevolgd door `pvtTable.calculateData()` om de gegevens bij te werken.
+
+**Wat zijn enkele veelvoorkomende problemen met Aspose.Cells?**  
+De prestaties kunnen afnemen bij grote bestanden. Zorg voor efficiënt geheugenbeheer en optimaliseer de structuur van uw werkmap.
 
 ## Bronnen
 

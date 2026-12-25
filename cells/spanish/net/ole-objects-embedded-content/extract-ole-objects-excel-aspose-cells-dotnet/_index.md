@@ -164,20 +164,20 @@ Para explorar más a fondo las capacidades de Aspose.Cells, considere experiment
 
 ## Sección de preguntas frecuentes (H2)
 
-1. **¿Qué formatos de archivos puedo extraer como objetos OLE?**
-   - Los formatos comúnmente admitidos incluyen DOC, XLSX, PPT y PDF. Los formatos no reconocidos se guardan como JPG por defecto.
-   
-2. **¿Cómo manejo archivos grandes de Excel con muchos objetos incrustados?**
-   - Optimice el rendimiento procesando en fragmentos o lotes manejables.
+**¿Qué formatos de archivos puedo extraer como objetos OLE?**  
+Los formatos comúnmente admitidos incluyen DOC, XLSX, PPT y PDF. Los formatos no reconocidos se guardan como JPG por defecto.
 
-3. **¿Puede este método extraer imágenes de hojas de Excel?**
-   - Sí, las imágenes se pueden extraer y guardar por separado utilizando las capacidades de Aspose.Cells.
+**¿Cómo manejo archivos grandes de Excel con muchos objetos incrustados?**  
+Optimice el rendimiento procesando en fragmentos o lotes manejables.
 
-4. **¿Existe un límite en la cantidad de objetos OLE que se pueden extraer a la vez?**
-   - No hay un límite específico, pero las limitaciones de recursos pueden requerir el procesamiento por lotes para grandes cantidades.
+**¿Puede este método extraer imágenes de hojas de Excel?**  
+Sí, las imágenes se pueden extraer y guardar por separado utilizando las capacidades de Aspose.Cells.
 
-5. **¿Cómo manejo los errores durante la extracción?**
-   - Implemente bloques try-catch alrededor de su código para administrar excepciones y garantizar una ejecución sin problemas.
+**¿Existe un límite en la cantidad de objetos OLE que se pueden extraer a la vez?**  
+No hay un límite específico, pero las limitaciones de recursos pueden requerir el procesamiento por lotes para grandes cantidades.
+
+**¿Cómo manejo los errores durante la extracción?**  
+Implemente bloques try-catch alrededor de su código para administrar excepciones y garantizar una ejecución sin problemas.
 
 ## Recursos
 

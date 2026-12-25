@@ -158,16 +158,21 @@ I den här handledningen har du lärt dig hur du använder Aspose.Cells Java fö
 Utforska mer genom att fördjupa dig i andra funktioner i Aspose.Cells-biblioteket eller integrera det med olika system för omfattande datahanteringslösningar. Testa den här implementeringen idag för att se hur Aspose.Cells Java kan förändra dina datahanteringsuppgifter!
 
 ## FAQ-sektion
-1. **Hur hanterar jag stora datamängder med Aspose.Cells?**
-   - Använd batchbehandling och optimera minnesanvändningen genom att endast ladda nödvändiga komponenter.
-2. **Kan jag använda Aspose.Cells med andra programmeringsspråk?**
-   - Ja, Aspose erbjuder bibliotek för .NET, Python, C++ och mer.
-3. **Vilka är de största fördelarna med att använda Aspose.Cells Java jämfört med manuell Excel-manipulation?**
-   - Automatisering sparar tid, minskar fel och förbättrar skalbarheten i databehandlingsuppgifter.
-4. **Kostar det något att använda Aspose.Cells Java?**
-   - En gratis provperiod finns tillgänglig för utvärdering. För längre tids användning kan du köpa eller förvärva en tillfällig licens.
-5. **Hur felsöker jag problem när jag grupperar pivotfält?**
-   - Säkerställ korrekta datumformat och giltiga kalkylbladsindex. Kontrollera API-dokumentationen för vanliga fel.
+
+**Hur hanterar jag stora datamängder med Aspose.Cells?**  
+Använd batchbehandling och optimera minnesanvändningen genom att endast ladda nödvändiga komponenter.
+
+**Kan jag använda Aspose.Cells med andra programmeringsspråk?**  
+Ja, Aspose erbjuder bibliotek för .NET, Python, C++ och mer.
+
+**Vilka är de största fördelarna med att använda Aspose.Cells Java jämfört med manuell Excel-manipulation?**  
+Automatisering sparar tid, minskar fel och förbättrar skalbarheten i databehandlingsuppgifter.
+
+**Kostar det något att använda Aspose.Cells Java?**  
+En gratis provperiod finns tillgänglig för utvärdering. För längre tids användning kan du köpa eller förvärva en tillfällig licens.
+
+**Hur felsöker jag problem när jag grupperar pivotfält?**  
+Säkerställ korrekta datumformat och giltiga kalkylbladsindex. Kontrollera API-dokumentationen för vanliga fel.
 
 ## Resurser
 - [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/java/)

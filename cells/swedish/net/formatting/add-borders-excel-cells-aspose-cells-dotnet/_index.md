@@ -124,16 +124,22 @@ Att lägga till ramar runt celler med Aspose.Cells för .NET är en enkel proces
 - Utforska ytterligare Aspose.Cells-funktioner som diagram eller formler.
 **Redo att förbättra dina kalkylblad? Försök att lägga till ramar med Aspose.Cells idag!**
 ## FAQ-sektion
-1. **Vad är Aspose.Cells för .NET?**
-   - Ett bibliotek som möjliggör manipulering av Excel-filer i .NET-applikationer utan att Microsoft Office behöver installeras.
-2. **Hur lägger jag till anpassade kantstilar?**
-   - Använda `LineStyle` och `Color` fastigheter inom `Style.Borders` array för att anpassa gränser.
-3. **Kan Aspose.Cells hantera stora Excel-filer effektivt?**
-   - Ja, det erbjuder olika alternativ för att optimera prestanda med stora datamängder.
-4. **Var kan jag hitta ytterligare resurser om Aspose.Cells?**
-   - Besök [Aspose-dokumentation](https://reference.aspose.com/cells/net/) för omfattande guider och API-referenser.
-5. **Finns det support tillgänglig om jag stöter på problem?**
-   - Ja, du kan söka hjälp på [Aspose-forumet](https://forum.aspose.com/c/cells/9).
+
+**Vad är Aspose.Cells för .NET?**  
+Ett bibliotek som möjliggör manipulering av Excel-filer i .NET-applikationer utan att Microsoft Office behöver installeras.
+
+**Hur lägger jag till anpassade kantstilar?**  
+Använda `LineStyle` och `Color` fastigheter inom `Style.Borders` array för att anpassa gränser.
+
+**Kan Aspose.Cells hantera stora Excel-filer effektivt?**  
+Ja, det erbjuder olika alternativ för att optimera prestanda med stora datamängder.
+
+**Var kan jag hitta ytterligare resurser om Aspose.Cells?**  
+Besök [Aspose-dokumentation](https://reference.aspose.com/cells/net/) för omfattande guider och API-referenser.
+
+**Finns det support tillgänglig om jag stöter på problem?**  
+Ja, du kan söka hjälp på [Aspose-forumet](https://forum.aspose.com/c/cells/9).
+
 ## Resurser
 - **Dokumentation**Utforska detaljerade guider på [Aspose-dokumentation](https://reference.aspose.com/cells/net/)
 - **Ladda ner**Kom igång med Aspose.Cells från [här](https://releases.aspose.com/cells/net/)

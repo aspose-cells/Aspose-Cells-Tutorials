@@ -127,16 +127,21 @@ Sie beherrschen nun die Anpassung von Diagrammbeschriftungen in Excel-Dateien mi
 Nächste Schritte? Entdecken Sie mehr über die Funktionen von Aspose.Cells, indem Sie in die umfassende Dokumentation eintauchen oder mit anderen Funktionen wie Diagrammtypen und erweiterter Formatierung experimentieren.
 
 ## FAQ-Bereich
-1. **Wofür wird Aspose.Cells für .NET verwendet?**
-   - Es handelt sich um eine Bibliothek zum Automatisieren von Excel-Aufgaben in .NET-Anwendungen, einschließlich Erstellen, Ändern und Exportieren von Tabellenkalkulationen.
-2. **Kann ich andere Diagramme als Kreisdiagramme anpassen?**
-   - Ja, der Ansatz kann für Balken-, Linien- und komplexere Diagrammtypen angepasst werden.
-3. **Wie funktioniert die Lokalisierung mit Aspose.Cells?**
-   - Durch die Verwendung `GlobalizationSettings`können Sie Inhalte basierend auf kulturellen Einstellungen anpassen, die durch Gebietsschemakennungen (LCIDs) definiert sind.
-4. **Ist es möglich, große Excel-Dateien effizient zu verarbeiten?**
-   - Absolut, Aspose.Cells unterstützt verschiedene Optimierungstechniken für die Verarbeitung großer Datensätze.
-5. **Was soll ich tun, wenn sich die Diagrammbeschriftungen nicht wie erwartet ändern?**
-   - Überprüfen Sie Ihre `GetOtherName` Methodenlogik und stellen Sie sicher, dass das Systemgebietsschema der Arbeitsmappe Ihren Erwartungen entspricht.
+
+**Wofür wird Aspose.Cells für .NET verwendet?**  
+Es handelt sich um eine Bibliothek zum Automatisieren von Excel-Aufgaben in .NET-Anwendungen, einschließlich Erstellen, Ändern und Exportieren von Tabellenkalkulationen.
+
+**Kann ich andere Diagramme als Kreisdiagramme anpassen?**  
+Ja, der Ansatz kann für Balken-, Linien- und komplexere Diagrammtypen angepasst werden.
+
+**Wie funktioniert die Lokalisierung mit Aspose.Cells?**  
+Durch die Verwendung `GlobalizationSettings`können Sie Inhalte basierend auf kulturellen Einstellungen anpassen, die durch Gebietsschemakennungen (LCIDs) definiert sind.
+
+**Ist es möglich, große Excel-Dateien effizient zu verarbeiten?**  
+Absolut, Aspose.Cells unterstützt verschiedene Optimierungstechniken für die Verarbeitung großer Datensätze.
+
+**Was soll ich tun, wenn sich die Diagrammbeschriftungen nicht wie erwartet ändern?**  
+Überprüfen Sie Ihre `GetOtherName` Methodenlogik und stellen Sie sicher, dass das Systemgebietsschema der Arbeitsmappe Ihren Erwartungen entspricht.
 
 ## Ressourcen
 - [Aspose.Cells .NET-Dokumentation](https://reference.aspose.com/cells/net/)

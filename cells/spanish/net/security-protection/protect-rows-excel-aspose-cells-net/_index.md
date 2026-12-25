@@ -130,16 +130,21 @@ En esta guía, aprendió a usar Aspose.Cells para .NET para proteger filas en un
 Para explorar más a fondo las funciones de Aspose.Cells, considere explorar funciones más avanzadas como el formato condicional y la manipulación de gráficos. ¡Intente implementar estas habilidades en su próximo proyecto y observe cómo optimizan su flujo de trabajo!
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo aplico protección a varias filas?**
-   - Usar `ApplyRowStyle` dentro de un bucle para cada fila que desee bloquear.
-2. **¿Puedo proteger filas y columnas simultáneamente?**
-   - Sí, combine las técnicas que se muestran aquí para asegurar tanto las filas como las columnas según sea necesario.
-3. **¿Es posible desbloquear selectivamente ciertas celdas en una fila bloqueada?**
-   - Por supuesto, aplique estilos directamente a celdas específicas incluso dentro de filas protegidas.
-4. **¿Cuáles son algunos problemas comunes al configurar la protección?**
-   - Asegúrese de que todas las licencias y permisos necesarios estén configurados correctamente; de lo contrario, la protección podría no aplicarse como se espera.
-5. **¿Cómo puedo asegurarme de que mi aplicación gestione archivos grandes de Excel de manera eficiente con Aspose.Cells?**
-   - Utilice las mejores prácticas de gestión de memoria, como desechar rápidamente los objetos no utilizados.
+
+**¿Cómo aplico protección a varias filas?**  
+Usar `ApplyRowStyle` dentro de un bucle para cada fila que desee bloquear.
+
+**¿Puedo proteger filas y columnas simultáneamente?**  
+Sí, combine las técnicas que se muestran aquí para asegurar tanto las filas como las columnas según sea necesario.
+
+**¿Es posible desbloquear selectivamente ciertas celdas en una fila bloqueada?**  
+Por supuesto, aplique estilos directamente a celdas específicas incluso dentro de filas protegidas.
+
+**¿Cuáles son algunos problemas comunes al configurar la protección?**  
+Asegúrese de que todas las licencias y permisos necesarios estén configurados correctamente; de lo contrario, la protección podría no aplicarse como se espera.
+
+**¿Cómo puedo asegurarme de que mi aplicación gestione archivos grandes de Excel de manera eficiente con Aspose.Cells?**  
+Utilice las mejores prácticas de gestión de memoria, como desechar rápidamente los objetos no utilizados.
 
 ## Recursos
 - [Documentación de Aspose.Cells](https://reference.aspose.com/cells/net/)

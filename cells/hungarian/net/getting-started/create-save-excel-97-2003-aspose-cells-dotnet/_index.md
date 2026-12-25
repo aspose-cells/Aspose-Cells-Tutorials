@@ -209,21 +209,21 @@ Fedezze fel az Aspose.Cells további funkcióit a következő linken keresztül:
 
 ### Gyakori kérdések
 
-1. **Menthetek munkafüzeteket más formátumban is, mint a `.xls`?**
-   - Igen, az Aspose.Cells különféle formátumokat támogat, beleértve a következőket: `.xlsx`, `.csv`, `.pdf`, és még sok más.
+**Menthetek munkafüzeteket más formátumban is, mint a `.xls`?**  
+Igen, az Aspose.Cells különféle formátumokat támogat, beleértve a következőket: `.xlsx`, `.csv`, `.pdf`, és még sok más.
 
-2. **Milyen rendszerkövetelmények szükségesek az Aspose.Cells használatához?**
-   - Bármely .NET környezetben (Windows, Linux, macOS) fut, támogatva a .NET Core, a .NET Framework vagy a .NET Standard rendszereket.
+**Milyen rendszerkövetelmények szükségesek az Aspose.Cells használatához?**  
+Bármely .NET környezetben (Windows, Linux, macOS) fut, támogatva a .NET Core, a .NET Framework vagy a .NET Standard rendszereket.
 
-3. **Hogyan kezelhetem a nagy adathalmazokat az Excel fájlokban?**
-   - Használjon hatékony memóriakezelési technikákat, és vegye figyelembe az aszinkron feldolgozást nagy fájlok esetén.
+**Hogyan kezelhetem a nagy adathalmazokat az Excel fájlokban?**  
+Használjon hatékony memóriakezelési technikákat, és vegye figyelembe az aszinkron feldolgozást nagy fájlok esetén.
 
-4. **Van-e korlátozás a létrehozható lapok számára?**
-   - Nincs szigorú korlát, de a teljesítmény romolhat a túlzott számú munkalap vagy adatmennyiség esetén.
+**Van-e korlátozás a létrehozható lapok számára?**  
+Nincs szigorú korlát, de a teljesítmény romolhat a túlzott számú munkalap vagy adatmennyiség esetén.
 
-5. **Mit tegyek, ha a mentett fájlom nem nyílik meg az Excel 97-2003-as verziójában?**
-   - Győződjön meg róla, hogy használja `SaveFormat.Excel97To2003` és ellenőrizze a rendszer kompatibilitási beállításait.
-   - Ellenőrizd, hogy nem használsz-e olyan funkciókat, amelyeket a 97-2003 formátum nem támogat.
+**Mit tegyek, ha a mentett fájlom nem nyílik meg az Excel 97-2003-as verziójában?**  
+Győződjön meg róla, hogy használja `SaveFormat.Excel97To2003` és ellenőrizze a rendszer kompatibilitási beállításait.
+- Ellenőrizd, hogy nem használsz-e olyan funkciókat, amelyeket a 97-2003 formátum nem támogat.
 
 Fedezd fel ezeket az erőforrásokat az Aspose.Cells-szel kapcsolatos ismereteid elmélyítéséhez:
 

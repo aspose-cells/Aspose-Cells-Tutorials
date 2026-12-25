@@ -140,16 +140,21 @@ Při používání Aspose.Cells zvažte:
 Nyní máte funkční pochopení **jak přidat důvěrný vodoznak do Excel** grafu pomocí Aspose.Cells pro Java. Tato funkce zvyšuje vizuální atraktivitu a přidává vrstvu zabezpečení vašim dokumentům. Pro další zkoumání experimentujte s různými textovými efekty nebo tuto funkci integrujte do větších aplikací.
 
 ## Sekce FAQ
-1. **Co je Aspose.Cells?**  
-   - Výkonná knihovna pro správu souborů Excel v Javě.  
-2. **Jak začít s Aspose.Cells?**  
-   - Nainstalujte ji pomocí Maven/Gradle a nastavte licenci, pokud je potřeba.  
-3. **Mohu přidat různé textové efekty do vodoznaku?**  
-   - Ano, prozkoumejte možnosti `MsoPresetTextEffect` pro různé styly.  
-4. **Jaké jsou běžné problémy při nastavování průhlednosti?**  
-   - Ujistěte se, že úroveň průhlednosti je mezi 0 (neprůhledná) a 1 (zcela průhledná).  
-5. **Kde najdu další zdroje o Aspose.Cells?**  
-   - Navštivte jejich [documentation](https://reference.aspose.com/cells/java/) pro komplexní návody.
+
+**Co je Aspose.Cells?**  
+Výkonná knihovna pro správu souborů Excel v Javě.  
+
+**Jak začít s Aspose.Cells?**  
+Nainstalujte ji pomocí Maven/Gradle a nastavte licenci, pokud je potřeba.  
+
+**Mohu přidat různé textové efekty do vodoznaku?**  
+Ano, prozkoumejte možnosti `MsoPresetTextEffect` pro různé styly.  
+
+**Jaké jsou běžné problémy při nastavování průhlednosti?**  
+Ujistěte se, že úroveň průhlednosti je mezi 0 (neprůhledná) a 1 (zcela průhledná).  
+
+**Kde najdu další zdroje o Aspose.Cells?**  
+Navštivte jejich [documentation](https://reference.aspose.com/cells/java/) pro komplexní návody.
 
 ## Zdroje
 - [Documentation](https://reference.aspose.com/cells/java/)

@@ -188,20 +188,20 @@ Készen állsz kipróbálni? Kezdd el megvalósítani ezt a megoldást a projekt
 
 ## GYIK szekció
 
-1. **Használhatom az Aspose.Cells-t licenc nélkül?**
-   - Igen, de korlátozásokkal. Az ingyenes próbaverzió vagy az ideiglenes licenc teljes hozzáférést biztosít értékelési célokra.
+**Használhatom az Aspose.Cells-t licenc nélkül?**  
+Igen, de korlátozásokkal. Az ingyenes próbaverzió vagy az ideiglenes licenc teljes hozzáférést biztosít értékelési célokra.
 
-2. **Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**
-   - A munkalapok egyenkénti feldolgozása és a memóriakezelési technikák optimalizálása Java nyelven a zökkenőmentes működés biztosítása érdekében.
+**Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**  
+A munkalapok egyenkénti feldolgozása és a memóriakezelési technikák optimalizálása Java nyelven a zökkenőmentes működés biztosítása érdekében.
 
-3. **Milyen képformátumokat támogat az Aspose.Cells?**
-   - A PNG mellett JPEG, BMP, GIF, TIFF és más formátumokat is használhat.
+**Milyen képformátumokat támogat az Aspose.Cells?**  
+A PNG mellett JPEG, BMP, GIF, TIFF és más formátumokat is használhat.
 
-4. **Lehetséges csak egy munkalap bizonyos részeit megjeleníteni?**
-   - Igen, konfigurálja a `ImageOrPrintOptions` szükség esetén meghatározott cellatartományok megcélzására.
+**Lehetséges csak egy munkalap bizonyos részeit megjeleníteni?**  
+Igen, konfigurálja a `ImageOrPrintOptions` szükség esetén meghatározott cellatartományok megcélzására.
 
-5. **Mit tegyek, ha a renderelt képeim nem tiszták?**
-   - Növelje a felbontási beállításokat, vagy ellenőrizze a Java környezettel való kompatibilitási problémákat.
+**Mit tegyek, ha a renderelt képeim nem tiszták?**  
+Növelje a felbontási beállításokat, vagy ellenőrizze a Java környezettel való kompatibilitási problémákat.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/java/)

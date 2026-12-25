@@ -163,16 +163,20 @@ Hãy cân nhắc khám phá các tùy chọn lọc nâng cao hơn hoặc tích h
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để cài đặt Aspose.Cells cho .NET?**
-   - Sử dụng NuGet Package Manager hoặc .NET CLI như đã trình bày ở trên.
-2. **Tôi có thể lọc dữ liệu ở nhiều cột cùng một lúc không?**
-   - Có, bạn có thể áp dụng bộ lọc trên nhiều cột khác nhau bằng cách chỉ định phạm vi và điều kiện tương ứng.
-3. **Nếu phạm vi của tôi vượt quá số hàng có sẵn trong bảng tính thì sao?**
-   - Đảm bảo phạm vi bạn chỉ định nằm trong kích thước của bảng tính hiện tại để tránh lỗi.
-4. **Làm thế nào để tôi có được giấy phép dùng thử miễn phí cho Aspose.Cells?**
-   - Truy cập trang web chính thức và yêu cầu cấp giấy phép tạm thời để đánh giá.
-5. **Có thể hoàn tác thay đổi nếu có sự cố xảy ra không?**
-   - Có, hãy sao lưu sổ làm việc của bạn trước khi áp dụng bộ lọc hoặc các sửa đổi khác.
+**Làm thế nào để cài đặt Aspose.Cells cho .NET?**  
+Sử dụng NuGet Package Manager hoặc .NET CLI như đã trình bày ở trên.
+
+**Tôi có thể lọc dữ liệu ở nhiều cột cùng một lúc không?**  
+Có, bạn có thể áp dụng bộ lọc trên nhiều cột khác nhau bằng cách chỉ định phạm vi và điều kiện tương ứng.
+
+**Nếu phạm vi của tôi vượt quá số hàng có sẵn trong bảng tính thì sao?**  
+Đảm bảo phạm vi bạn chỉ định nằm trong kích thước của bảng tính hiện tại để tránh lỗi.
+
+**Làm thế nào để tôi có được giấy phép dùng thử miễn phí cho Aspose.Cells?**  
+Truy cập trang web chính thức và yêu cầu cấp giấy phép tạm thời để đánh giá.
+
+**Có thể hoàn tác thay đổi nếu có sự cố xảy ra không?**  
+Có, hãy sao lưu sổ làm việc của bạn trước khi áp dụng bộ lọc hoặc các sửa đổi khác.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/cells/net/)

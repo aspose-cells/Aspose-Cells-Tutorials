@@ -142,16 +142,21 @@ Vous avez appris à configurer et à utiliser Aspose.Cells pour Java afin d'ouvr
 Prêt à vous lancer ? Mettez en œuvre ces étapes dans votre projet et découvrez comment Aspose.Cells optimise vos capacités de traitement de données !
 
 ## Section FAQ
-1. **Qu'est-ce qu'un fichier FODS et pourquoi utiliser Aspose.Cells pour Java pour l'ouvrir ?**
-   - Un fichier FODS est un format utilisé pour stocker des données structurées. Aspose.Cells offre une prise en charge robuste pour l'ouverture de ces fichiers en Java.
-2. **Puis-je traiter efficacement des fichiers FODS volumineux avec Aspose.Cells ?**
-   - Oui, en suivant les meilleures pratiques de gestion de la mémoire et d’options de chargement efficaces.
-3. **Dois-je acheter Aspose.Cells pour l'utiliser pendant une période d'essai ?**
-   - Non, vous pouvez télécharger une version d'essai gratuite sur le site Web d'Aspose.
-4. **Comment gérer les erreurs lors de l'ouverture des fichiers FODS ?**
-   - Vérifiez vos chemins de fichiers et assurez-vous que vous utilisez des versions de bibliothèque compatibles.
-5. **Quelles autres fonctionnalités Aspose.Cells offre-t-il aux développeurs Java ?**
-   - Au-delà de l'ouverture de fichiers, il prend en charge la manipulation de données, la conversion vers divers formats et bien plus encore.
+
+**Qu'est-ce qu'un fichier FODS et pourquoi utiliser Aspose.Cells pour Java pour l'ouvrir ?**  
+Un fichier FODS est un format utilisé pour stocker des données structurées. Aspose.Cells offre une prise en charge robuste pour l'ouverture de ces fichiers en Java.
+
+**Puis-je traiter efficacement des fichiers FODS volumineux avec Aspose.Cells ?**  
+Oui, en suivant les meilleures pratiques de gestion de la mémoire et d’options de chargement efficaces.
+
+**Dois-je acheter Aspose.Cells pour l'utiliser pendant une période d'essai ?**  
+Non, vous pouvez télécharger une version d'essai gratuite sur le site Web d'Aspose.
+
+**Comment gérer les erreurs lors de l'ouverture des fichiers FODS ?**  
+Vérifiez vos chemins de fichiers et assurez-vous que vous utilisez des versions de bibliothèque compatibles.
+
+**Quelles autres fonctionnalités Aspose.Cells offre-t-il aux développeurs Java ?**  
+Au-delà de l'ouverture de fichiers, il prend en charge la manipulation de données, la conversion vers divers formats et bien plus encore.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/cells/java/)

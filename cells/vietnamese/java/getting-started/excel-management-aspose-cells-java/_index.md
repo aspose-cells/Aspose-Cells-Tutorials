@@ -176,16 +176,21 @@ Thử nghiệm các chức năng bổ sung như xác thực dữ liệu hoặc t
 Hãy thử triển khai giải pháp ngay hôm nay và khám phá thêm về những gì Aspose.Cells for Java mang lại!
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Cells dành cho Java là gì?**
-   - Một thư viện cho phép bạn đọc, ghi và thao tác các tệp Excel trong các ứng dụng Java.
-2. **Làm thế nào để bắt đầu sử dụng Aspose.Cells?**
-   - Tải xuống thư viện từ [Tải xuống Aspose](https://releases.aspose.com/cells/java/), thêm nó vào như một phần phụ thuộc và làm theo hướng dẫn này để thiết lập ban đầu.
-3. **Tôi có thể sử dụng Aspose.Cells mà không cần giấy phép không?**
-   - Có, nhưng có giới hạn. Nhận giấy phép tạm thời hoặc vĩnh viễn để mở khóa đầy đủ tính năng.
-4. **Aspose.Cells hỗ trợ những định dạng tệp nào?**
-   - Nó hỗ trợ nhiều định dạng Excel khác nhau bao gồm XLS, XLSX, CSV, v.v.
-5. **Tôi có thể tìm tài liệu về Aspose.Cells Java ở đâu?**
-   - Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/cells/java/) để có hướng dẫn toàn diện và tài liệu tham khảo API.
+
+**Aspose.Cells dành cho Java là gì?**  
+Một thư viện cho phép bạn đọc, ghi và thao tác các tệp Excel trong các ứng dụng Java.
+
+**Làm thế nào để bắt đầu sử dụng Aspose.Cells?**  
+Tải xuống thư viện từ [Tải xuống Aspose](https://releases.aspose.com/cells/java/), thêm nó vào như một phần phụ thuộc và làm theo hướng dẫn này để thiết lập ban đầu.
+
+**Tôi có thể sử dụng Aspose.Cells mà không cần giấy phép không?**  
+Có, nhưng có giới hạn. Nhận giấy phép tạm thời hoặc vĩnh viễn để mở khóa đầy đủ tính năng.
+
+**Aspose.Cells hỗ trợ những định dạng tệp nào?**  
+Nó hỗ trợ nhiều định dạng Excel khác nhau bao gồm XLS, XLSX, CSV, v.v.
+
+**Tôi có thể tìm tài liệu về Aspose.Cells Java ở đâu?**  
+Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/cells/java/) để có hướng dẫn toàn diện và tài liệu tham khảo API.
 
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu tham khảo Java Aspose Cells](https://reference.aspose.com/cells/java/)

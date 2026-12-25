@@ -132,16 +132,21 @@ Ten przewodnik umożliwia renderowanie arkuszy kalkulacyjnych z niestandardowymi
 **Następne kroki:** Wdróż te metody w realnym scenariuszu w swojej organizacji, aby osobiście przekonać się o ich korzyściach.
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.Cells .NET?**
-   - Potężna biblioteka do zarządzania arkuszami kalkulacyjnymi, umożliwiająca programistom programowe odczytywanie, zapisywanie i manipulowanie plikami Excel.
-2. **Jak poradzić sobie z brakującymi czcionkami w renderowaniu arkusza kalkulacyjnego?**
-   - Ustaw domyślną czcionkę za pomocą `DefaultFont` nieruchomość w `ImageOrPrintOptions`, zapewniając spójny sposób wyświetlania tekstu.
-3. **Czy Aspose.Cells może renderować również pliki PDF?**
-   - Tak, obsługuje różne formaty wyjściowe, w tym pliki PDF, pliki Excel i obrazy.
-4. **Jakie są najlepsze praktyki optymalizacji wydajności przy użyciu Aspose.Cells?**
-   - Stosuj efektywne metody zarządzania pamięcią i dostosowuj opcje renderowania, aby zrównoważyć jakość i wydajność.
-5. **Gdzie mogę znaleźć więcej materiałów na temat korzystania z Aspose.Cells .NET?**
-   - Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/cells/net/) aby uzyskać kompleksowe przewodniki i przykłady.
+
+**Czym jest Aspose.Cells .NET?**  
+Potężna biblioteka do zarządzania arkuszami kalkulacyjnymi, umożliwiająca programistom programowe odczytywanie, zapisywanie i manipulowanie plikami Excel.
+
+**Jak poradzić sobie z brakującymi czcionkami w renderowaniu arkusza kalkulacyjnego?**  
+Ustaw domyślną czcionkę za pomocą `DefaultFont` nieruchomość w `ImageOrPrintOptions`, zapewniając spójny sposób wyświetlania tekstu.
+
+**Czy Aspose.Cells może renderować również pliki PDF?**  
+Tak, obsługuje różne formaty wyjściowe, w tym pliki PDF, pliki Excel i obrazy.
+
+**Jakie są najlepsze praktyki optymalizacji wydajności przy użyciu Aspose.Cells?**  
+Stosuj efektywne metody zarządzania pamięcią i dostosowuj opcje renderowania, aby zrównoważyć jakość i wydajność.
+
+**Gdzie mogę znaleźć więcej materiałów na temat korzystania z Aspose.Cells .NET?**  
+Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/cells/net/) aby uzyskać kompleksowe przewodniki i przykłady.
 
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja Aspose.Cells dla .NET](https://reference.aspose.com/cells/net/)

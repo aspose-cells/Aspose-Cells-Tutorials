@@ -174,16 +174,21 @@ La modifica dei dati sorgente della tabella pivot con Aspose.Cells può essere u
 In questa guida hai imparato come modificare i dati di origine di una tabella pivot utilizzando **Aspose.Cells per Java**Questo approccio garantisce che tutte le configurazioni rimangano intatte durante l'aggiornamento del dataset sottostante. Per ulteriori approfondimenti, si consiglia di sperimentare altre funzionalità offerte da Aspose.Cells per sfruttarne appieno le potenzialità nei propri progetti.
 
 ## Sezione FAQ
-1. **Che cosa è Aspose.Cells?**
-   - Aspose.Cells per Java è una libreria per la gestione programmatica dei file Excel, senza dover installare Microsoft Office.
-2. **Posso aggiornare più tabelle pivot contemporaneamente?**
-   - Sì, è possibile scorrere i fogli di lavoro e applicare le modifiche a ciascuna tabella pivot in base alle esigenze.
-3. **Come gestisco le eccezioni durante il salvataggio del file?**
-   - Utilizzare blocchi try-catch per gestire eventuali eccezioni relative a I/O o al formato durante l'operazione di salvataggio.
-4. **Cosa sono gli intervalli denominati in Excel?**
-   - Gli intervalli denominati consentono di definire un'etichetta per una cella specifica o per un intervallo di celle, rendendo le formule e le funzioni più leggibili.
-5. **Aspose.Cells è gratuito?**
-   - Sebbene sia disponibile una prova gratuita, per usufruire di tutte le funzionalità è necessario acquistare una licenza.
+
+**Che cosa è Aspose.Cells?**  
+Aspose.Cells per Java è una libreria per la gestione programmatica dei file Excel, senza dover installare Microsoft Office.
+
+**Posso aggiornare più tabelle pivot contemporaneamente?**  
+Sì, è possibile scorrere i fogli di lavoro e applicare le modifiche a ciascuna tabella pivot in base alle esigenze.
+
+**Come gestisco le eccezioni durante il salvataggio del file?**  
+Utilizzare blocchi try-catch per gestire eventuali eccezioni relative a I/O o al formato durante l'operazione di salvataggio.
+
+**Cosa sono gli intervalli denominati in Excel?**  
+Gli intervalli denominati consentono di definire un'etichetta per una cella specifica o per un intervallo di celle, rendendo le formule e le funzioni più leggibili.
+
+**Aspose.Cells è gratuito?**  
+Sebbene sia disponibile una prova gratuita, per usufruire di tutte le funzionalità è necessario acquistare una licenza.
 
 ## Risorse
 - [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/java/)

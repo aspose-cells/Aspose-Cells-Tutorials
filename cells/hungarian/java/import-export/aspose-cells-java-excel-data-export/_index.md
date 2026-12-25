@@ -144,16 +144,21 @@ További felfedezéshez érdemes lehet belemerülni az Aspose.Cells által kín�
 Készen állsz arra, hogy a következő szintre emeld a képességeidet? Próbáld ki ezeket a technikákat a projektjeidben még ma!
 
 ## GYIK szekció
-1. **Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**
-   - Használjon memóriahatékony módszereket, például az Aspose.Cells által biztosított streamelt adatfeldolgozást.
-2. **Exportálhatok bizonyos cellaformátumokat az adatokkal együtt?**
-   - Igen, az Aspose.Cells lehetővé teszi a formázás megőrzését az adatok exportálásakor.
-3. **Lehetséges az Aspose.Cells integrálása más Java keretrendszerekkel?**
-   - Abszolút! Zökkenőmentesen integrálható a Spring Boot, a Hibernate és más alkalmazásokkal.
-4. **Mi van, ha a fájl elérési útja dinamikus?**
-   - Változók vagy konfigurációs fájlok használatával dinamikusan kezelheti a fájlelérési utakat a kódban.
-5. **Hogyan oldhatom meg az Aspose.Cells gyakori problémáit?**
-   - Ellenőrizze a [Aspose fórumok](https://forum.aspose.com/c/cells/9) más felhasználók által megosztott megoldásokért és bevált gyakorlatokért.
+
+**Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**  
+Használjon memóriahatékony módszereket, például az Aspose.Cells által biztosított streamelt adatfeldolgozást.
+
+**Exportálhatok bizonyos cellaformátumokat az adatokkal együtt?**  
+Igen, az Aspose.Cells lehetővé teszi a formázás megőrzését az adatok exportálásakor.
+
+**Lehetséges az Aspose.Cells integrálása más Java keretrendszerekkel?**  
+Abszolút! Zökkenőmentesen integrálható a Spring Boot, a Hibernate és más alkalmazásokkal.
+
+**Mi van, ha a fájl elérési útja dinamikus?**  
+Változók vagy konfigurációs fájlok használatával dinamikusan kezelheti a fájlelérési utakat a kódban.
+
+**Hogyan oldhatom meg az Aspose.Cells gyakori problémáit?**  
+Ellenőrizze a [Aspose fórumok](https://forum.aspose.com/c/cells/9) más felhasználók által megosztott megoldásokért és bevált gyakorlatokért.
 
 ## Erőforrás
 További információkért tekintse meg ezeket az értékes forrásokat:

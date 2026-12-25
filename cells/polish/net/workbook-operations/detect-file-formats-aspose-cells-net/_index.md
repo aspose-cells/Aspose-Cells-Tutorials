@@ -163,20 +163,20 @@ Gotowy na podniesienie poziomu swoich aplikacji .NET? Spróbuj wdrożyć te tech
 
 ## Sekcja FAQ
 
-1. **Czy mogę wykrywać formaty plików dokumentów innych niż dokumenty pakietu Microsoft Office za pomocą Aspose.Cells?**
-   - Choć Aspose.Cells został zaprojektowany przede wszystkim dla dokumentów pakietu Microsoft Office, może obsługiwać ograniczoną funkcjonalność w przypadku innych formatów za pośrednictwem powiązanych bibliotek, takich jak Aspose.Cells lub Aspose.Slides.
+**Czy mogę wykrywać formaty plików dokumentów innych niż dokumenty pakietu Microsoft Office za pomocą Aspose.Cells?**  
+Choć Aspose.Cells został zaprojektowany przede wszystkim dla dokumentów pakietu Microsoft Office, może obsługiwać ograniczoną funkcjonalność w przypadku innych formatów za pośrednictwem powiązanych bibliotek, takich jak Aspose.Cells lub Aspose.Slides.
 
-2. **Czy jest różnica w wydajności podczas wykrywania zaszyfrowanych plików?**
-   - Wykrywanie formatów plików zaszyfrowanych dokumentów może potrwać nieco dłużej ze względu na proces odszyfrowywania, ale ogólnie rzecz biorąc pozostaje wydajne.
+**Czy jest różnica w wydajności podczas wykrywania zaszyfrowanych plików?**  
+Wykrywanie formatów plików zaszyfrowanych dokumentów może potrwać nieco dłużej ze względu na proces odszyfrowywania, ale ogólnie rzecz biorąc pozostaje wydajne.
 
-3. **Jak postępować z nieobsługiwanymi formatami plików?**
-   - Ten `DetectFileFormat` Metoda zwraca odpowiedni błąd lub status, jeśli napotka nieobsługiwany format.
+**Jak postępować z nieobsługiwanymi formatami plików?**  
+Ten `DetectFileFormat` Metoda zwraca odpowiedni błąd lub status, jeśli napotka nieobsługiwany format.
 
-4. **Jakie są najczęstsze problemy przy wykrywaniu formatów plików i jak można je rozwiązać?**
-   - Upewnij się, że biblioteka Aspose.Cells jest aktualna, aby uniknąć problemów ze zgodnością. Zawsze sprawdzaj, czy masz wystarczające uprawnienia, uzyskując dostęp do zaszyfrowanych plików.
+**Jakie są najczęstsze problemy przy wykrywaniu formatów plików i jak można je rozwiązać?**  
+Upewnij się, że biblioteka Aspose.Cells jest aktualna, aby uniknąć problemów ze zgodnością. Zawsze sprawdzaj, czy masz wystarczające uprawnienia, uzyskując dostęp do zaszyfrowanych plików.
 
-5. **Czy mogę używać Aspose.Cells w środowisku serwera WWW?**
-   - Tak, Aspose.Cells można wdrożyć w różnych środowiskach, w tym na serwerach WWW, o ile spełnione są wymagania .NET Framework.
+**Czy mogę używać Aspose.Cells w środowisku serwera WWW?**  
+Tak, Aspose.Cells można wdrożyć w różnych środowiskach, w tym na serwerach WWW, o ile spełnione są wymagania .NET Framework.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/)

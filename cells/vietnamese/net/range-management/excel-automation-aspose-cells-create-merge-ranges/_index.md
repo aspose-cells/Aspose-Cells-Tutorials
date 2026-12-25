@@ -149,20 +149,20 @@ Bằng cách thành thạo việc tạo sổ làm việc và hợp nhất phạm
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để cài đặt Aspose.Cells cho .NET?**  
-   Sử dụng NuGet CLI hoặc Package Manager Console như minh họa ở trên.
+**Làm thế nào để cài đặt Aspose.Cells cho .NET?**  
+Sử dụng NuGet CLI hoặc Package Manager Console như minh họa ở trên.
 
-2. **Tôi có thể hợp nhất nhiều phạm vi cùng một lúc không?**  
-   Có, bằng cách tạo ra riêng biệt `Range` đối tượng cho mỗi phần bạn muốn hợp nhất.
+**Tôi có thể hợp nhất nhiều phạm vi cùng một lúc không?**  
+Có, bằng cách tạo ra riêng biệt `Range` đối tượng cho mỗi phần bạn muốn hợp nhất.
 
-3. **Điều gì xảy ra nếu thư mục được chỉ định không tồn tại?**  
-   Thao tác lưu sẽ thất bại; hãy đảm bảo đường dẫn thư mục của bạn là chính xác và có thể truy cập được.
+**Điều gì xảy ra nếu thư mục được chỉ định không tồn tại?**  
+Thao tác lưu sẽ thất bại; hãy đảm bảo đường dẫn thư mục của bạn là chính xác và có thể truy cập được.
 
-4. **Có giới hạn số lượng ô tôi có thể gộp không?**  
-   Aspose.Cells hỗ trợ nhiều phạm vi, nhưng hiệu suất có thể thay đổi tùy theo tài nguyên hệ thống.
+**Có giới hạn số lượng ô tôi có thể gộp không?**  
+Aspose.Cells hỗ trợ nhiều phạm vi, nhưng hiệu suất có thể thay đổi tùy theo tài nguyên hệ thống.
 
-5. **Làm thế nào để áp dụng định dạng cho các ô đã hợp nhất?**  
-   Sử dụng `Style` các đối tượng có sẵn trong Aspose.Cells để tùy chỉnh sau khi hợp nhất.
+**Làm thế nào để áp dụng định dạng cho các ô đã hợp nhất?**  
+Sử dụng `Style` các đối tượng có sẵn trong Aspose.Cells để tùy chỉnh sau khi hợp nhất.
 
 ## Tài nguyên
 

@@ -176,16 +176,21 @@ workbook.Save(Path.Combine(outputDir, "styled_output.xlsx"));
 准备好尝试了吗？立即在您的项目中实施这些解决方案！
 
 ## 常见问题解答部分
-1. **什么是 Aspose.Cells for .NET？**
-   - 用于以编程方式管理 Excel 文件的库。
-2. **如何安装 Aspose.Cells？**
-   - 使用 NuGet 或包管理器控制台，如前所述。
-3. **我可以在 Web 应用程序中使用 Aspose.Cells 吗？**
-   - 是的，它支持集成到各种基于 .NET 的应用程序中。
-4. **使用 Aspose.Cells 是否需要付费？**
-   - 可以免费试用；需要购买才能使用全部功能。
-5. **我如何申请许可证？**
-   - 按照上面“许可证获取”部分中的步骤进行操作。
+
+**什么是 Aspose.Cells for .NET？**  
+用于以编程方式管理 Excel 文件的库。
+
+**如何安装 Aspose.Cells？**  
+使用 NuGet 或包管理器控制台，如前所述。
+
+**我可以在 Web 应用程序中使用 Aspose.Cells 吗？**  
+是的，它支持集成到各种基于 .NET 的应用程序中。
+
+**使用 Aspose.Cells 是否需要付费？**  
+可以免费试用；需要购买才能使用全部功能。
+
+**我如何申请许可证？**  
+按照上面“许可证获取”部分中的步骤进行操作。
 
 ## 资源
 - [Aspose.Cells文档](https://reference.aspose.com/cells/net/)

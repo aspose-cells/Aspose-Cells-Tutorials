@@ -160,20 +160,20 @@ Al implementar el filtrado personalizado de hojas de cálculo con Aspose.Cells, 
 
 ## Sección de preguntas frecuentes
 
-1. **¿Para qué se utiliza Aspose.Cells para Java?**
-   - Es una potente biblioteca para administrar y manipular archivos de Excel mediante programación, que ofrece funciones como leer, escribir y convertir datos de Excel.
+**¿Para qué se utiliza Aspose.Cells para Java?**  
+Es una potente biblioteca para administrar y manipular archivos de Excel mediante programación, que ofrece funciones como leer, escribir y convertir datos de Excel.
 
-2. **¿Cómo instalo Aspose.Cells en mi proyecto Java?**
-   - Utilice Maven o Gradle para incluir la dependencia como se muestra arriba, asegurándose de tener la versión correcta especificada.
+**¿Cómo instalo Aspose.Cells en mi proyecto Java?**  
+Utilice Maven o Gradle para incluir la dependencia como se muestra arriba, asegurándose de tener la versión correcta especificada.
 
-3. **¿Puedo cargar sólo rangos específicos dentro de una hoja de cálculo?**
-   - Si bien este tutorial se centra en la carga de hojas enteras, Aspose.Cells también admite la carga de rangos de celdas específicos si es necesario.
+**¿Puedo cargar sólo rangos específicos dentro de una hoja de cálculo?**  
+Si bien este tutorial se centra en la carga de hojas enteras, Aspose.Cells también admite la carga de rangos de celdas específicos si es necesario.
 
-4. **¿Qué debo hacer si mi aplicación falla debido a problemas de memoria?**
-   - Considere usar filtros personalizados para reducir la cantidad de datos cargados a la vez y ajustar la configuración de memoria JVM en consecuencia.
+**¿Qué debo hacer si mi aplicación falla debido a problemas de memoria?**  
+Considere usar filtros personalizados para reducir la cantidad de datos cargados a la vez y ajustar la configuración de memoria JVM en consecuencia.
 
-5. **¿Dónde puedo encontrar más recursos sobre Aspose.Cells para Java?**
-   - Visita [Documentación de Aspose](https://reference.aspose.com/cells/java/) para guías completas y ejemplos.
+**¿Dónde puedo encontrar más recursos sobre Aspose.Cells para Java?**  
+Visita [Documentación de Aspose](https://reference.aspose.com/cells/java/) para guías completas y ejemplos.
 
 ## Recursos
 

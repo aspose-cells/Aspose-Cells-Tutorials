@@ -155,16 +155,21 @@ In questo tutorial, hai imparato come utilizzare efficacemente Aspose.Cells per 
 Come passo successivo, valuta l'opportunità di esplorare funzionalità aggiuntive di Aspose.Cells, come la creazione di grafici o la valutazione di formule, che ne ampliano ulteriormente l'utilità nelle applicazioni di elaborazione dati.
 
 ## Sezione FAQ
-1. **Che cos'è Aspose.Cells per Java?**
-   - È una libreria che consente di creare, manipolare e salvare programmaticamente file Excel all'interno di applicazioni Java.
-2. **Come posso iniziare a usare Aspose.Cells per Java?**
-   - Aggiungi la dipendenza Aspose.Cells al tuo progetto tramite Maven o Gradle e scarica le librerie necessarie da loro [pagina di download](https://releases.aspose.com/cells/java/).
-3. **Posso usare Aspose.Cells senza licenza?**
-   - Sì, puoi iniziare con una prova gratuita, ma incontrerai delle limitazioni, come la filigrana sui file di output.
-4. **Come posso modificare altre proprietà delle tabelle pivot utilizzando Aspose.Cells?**
-   - Esplora il `PivotTable` classe nella [Documentazione di Aspose](https://reference.aspose.com/cells/java/) per metodi che consentono di personalizzare diversi aspetti come campi riga, campi colonna e altro ancora.
-5. **Quali sono alcuni problemi comuni quando si lavora con file Excel a livello di programmazione?**
-   - Le sfide più comuni includono la gestione delle eccezioni I/O dei file, la gestione di grandi set di dati senza esaurire la memoria e la garanzia della compatibilità tra diverse versioni dei formati Excel.
+
+**Che cos'è Aspose.Cells per Java?**  
+È una libreria che consente di creare, manipolare e salvare programmaticamente file Excel all'interno di applicazioni Java.
+
+**Come posso iniziare a usare Aspose.Cells per Java?**  
+Aggiungi la dipendenza Aspose.Cells al tuo progetto tramite Maven o Gradle e scarica le librerie necessarie da loro [pagina di download](https://releases.aspose.com/cells/java/).
+
+**Posso usare Aspose.Cells senza licenza?**  
+Sì, puoi iniziare con una prova gratuita, ma incontrerai delle limitazioni, come la filigrana sui file di output.
+
+**Come posso modificare altre proprietà delle tabelle pivot utilizzando Aspose.Cells?**  
+Esplora il `PivotTable` classe nella [Documentazione di Aspose](https://reference.aspose.com/cells/java/) per metodi che consentono di personalizzare diversi aspetti come campi riga, campi colonna e altro ancora.
+
+**Quali sono alcuni problemi comuni quando si lavora con file Excel a livello di programmazione?**  
+Le sfide più comuni includono la gestione delle eccezioni I/O dei file, la gestione di grandi set di dati senza esaurire la memoria e la garanzia della compatibilità tra diverse versioni dei formati Excel.
 
 ## Risorse
 - [Documentazione di Aspose.Cells per Java](https://reference.aspose.com/cells/java/)

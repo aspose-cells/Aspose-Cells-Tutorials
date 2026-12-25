@@ -170,20 +170,20 @@ Langkah selanjutnya termasuk bereksperimen dengan berbagai jenis file, menginteg
 
 ## GYIK szekció (H2)
 
-1. **Bagaimana cara menangani kata sandi yang salah?**
-   - Gunakan penanganan pengecualian di sekitar `detectFileFormat` metode untuk mengelola kesalahan dengan baik.
+**Bagaimana cara menangani kata sandi yang salah?**  
+Gunakan penanganan pengecualian di sekitar `detectFileFormat` metode untuk mengelola kesalahan dengan baik.
 
-2. **Bisakah Aspose.Cells mendeteksi semua format file?**
-   - Mendukung banyak format, tetapi selalu periksa pembaruan atau dokumentasi untuk mengetahui batasan apa pun.
+**Bisakah Aspose.Cells mendeteksi semua format file?**  
+Mendukung banyak format, tetapi selalu periksa pembaruan atau dokumentasi untuk mengetahui batasan apa pun.
 
-3. **Apa cara terbaik untuk mengelola file besar dengan Aspose.Cells?**
-   - Memproses berkas dalam potongan-potongan dan memanfaatkan teknik manajemen memori yang efisien.
+**Apa cara terbaik untuk mengelola file besar dengan Aspose.Cells?**  
+Memproses berkas dalam potongan-potongan dan memanfaatkan teknik manajemen memori yang efisien.
 
-4. **Apakah mungkin untuk mengotomatiskan proses ini di beberapa file?**
-   - Ya, dengan mengulangi direktori file dan menerapkan logika deteksi secara terprogram.
+**Apakah mungkin untuk mengotomatiskan proses ini di beberapa file?**  
+Ya, dengan mengulangi direktori file dan menerapkan logika deteksi secara terprogram.
 
-5. **Bagaimana jika saya memerlukan dukungan untuk format file tambahan?**
-   - Jelajahi perpustakaan Aspose lainnya atau hubungi mereka [támogató fórum](https://forum.aspose.com/c/cells/9) útmutatásért.
+**Bagaimana jika saya memerlukan dukungan untuk format file tambahan?**  
+Jelajahi perpustakaan Aspose lainnya atau hubungi mereka [támogató fórum](https://forum.aspose.com/c/cells/9) útmutatásért.
 
 ## Erőforrás
 

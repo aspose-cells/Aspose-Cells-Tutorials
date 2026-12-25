@@ -159,20 +159,21 @@ book.Save(outputFilePath);
 이 가이드를 따라 하면 Aspose.Cells for .NET을 사용하여 디렉터리 설정, 통합 문서 생성, 보호된 범위 관리, 파일 저장 등에 대한 통찰력을 얻을 수 있습니다. 이러한 기술은 .NET 환경에서 Excel을 사용하는 모든 개발자에게 매우 중요합니다. Aspose.Cells의 기능을 더 자세히 알아보려면 다음 내용을 살펴보세요. [선적 서류 비치](https://reference.aspose.com/cells/net/) 또는 다른 기능을 실험해 보세요.
 
 ## FAQ 섹션
-1. **.NET용 Aspose.Cells를 어떻게 설치하나요?**
-   - .NET CLI 명령을 사용하세요 `dotnet add package Aspose.Cells` 또는 패키지 관리자의 `Install-Package Aspose.Cells`.
-   
-2. **워크시트뿐만 아니라 전체 워크북을 보호할 수 있나요?**
-   - 네, 비슷한 방법을 사용하여 워크시트와 워크북 수준 모두에 보호를 적용할 수 있습니다.
-   
-3. **디렉토리를 설정할 때 흔히 발생하는 문제는 무엇입니까?**
-   - 경로가 올바르게 정의되어 있고 애플리케이션의 실행 환경에서 접근 가능한지 확인하세요.
-   
-4. **Aspose.Cells의 무료 평가판 라이선스를 받으려면 어떻게 해야 하나요?**
-   - 방문하세요 [임시 면허](https://purchase.aspose.com/temporary-license/) 임시 라이센스를 요청하는 페이지입니다.
-   
-5. **Aspose.Cells를 웹 애플리케이션에서 사용할 수 있나요?**
-   - 물론입니다! Aspose.Cells는 웹 애플리케이션 개발을 위한 ASP.NET을 비롯한 다양한 .NET 환경과 호환됩니다.
+
+**.NET용 Aspose.Cells를 어떻게 설치하나요?**  
+.NET CLI 명령을 사용하세요 `dotnet add package Aspose.Cells` 또는 패키지 관리자의 `Install-Package Aspose.Cells`.
+
+**워크시트뿐만 아니라 전체 워크북을 보호할 수 있나요?**  
+네, 비슷한 방법을 사용하여 워크시트와 워크북 수준 모두에 보호를 적용할 수 있습니다.
+
+**디렉토리를 설정할 때 흔히 발생하는 문제는 무엇입니까?**  
+경로가 올바르게 정의되어 있고 애플리케이션의 실행 환경에서 접근 가능한지 확인하세요.
+
+**Aspose.Cells의 무료 평가판 라이선스를 받으려면 어떻게 해야 하나요?**  
+방문하세요 [임시 면허](https://purchase.aspose.com/temporary-license/) 임시 라이센스를 요청하는 페이지입니다.
+
+**Aspose.Cells를 웹 애플리케이션에서 사용할 수 있나요?**  
+물론입니다! Aspose.Cells는 웹 애플리케이션 개발을 위한 ASP.NET을 비롯한 다양한 .NET 환경과 호환됩니다.
 
 ## 자원
 - **선적 서류 비치**: [.NET용 Aspose.Cells 문서](https://reference.aspose.com/cells/net/)

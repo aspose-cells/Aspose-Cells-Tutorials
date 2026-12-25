@@ -144,20 +144,20 @@ Den här handledningen har guidat dig genom att automatisera kolumnkopiering i E
 
 ## FAQ-sektion
 
-1. **Hur hanterar jag fel när jag kopierar kolumner?**
-   - Säkerställ korrekt undantagshantering i din kod för problem som att filen inte hittades eller ogiltiga kolumnindex.
+**Hur hanterar jag fel när jag kopierar kolumner?**  
+Säkerställ korrekt undantagshantering i din kod för problem som att filen inte hittades eller ogiltiga kolumnindex.
 
-2. **Kan jag kopiera flera kolumner samtidigt?**
-   - Ja, iterera över de obligatoriska kolumnindexen och använd `copyColumn` metod för var och en.
+**Kan jag kopiera flera kolumner samtidigt?**  
+Ja, iterera över de obligatoriska kolumnindexen och använd `copyColumn` metod för var och en.
 
-3. **Vilka är systemkraven för att köra Aspose.Cells?**
-   - En kompatibel Java-miljö (JDK 8+) och tillräckligt med minne för att hantera dina Excel-arbetsböcker behövs.
+**Vilka är systemkraven för att köra Aspose.Cells?**  
+En kompatibel Java-miljö (JDK 8+) och tillräckligt med minne för att hantera dina Excel-arbetsböcker behövs.
 
-4. **Finns det en gräns för hur många kolumner jag kan kopiera?**
-   - Nej, men prestandan kan variera beroende på arbetsbokens storlek och systemresurser.
+**Finns det en gräns för hur många kolumner jag kan kopiera?**  
+Nej, men prestandan kan variera beroende på arbetsbokens storlek och systemresurser.
 
-5. **Kan Aspose.Cells integreras med andra databehandlingsbibliotek i Java?**
-   - Ja, det är kompatibelt med olika Java-ramverk för datamanipulation och analys.
+**Kan Aspose.Cells integreras med andra databehandlingsbibliotek i Java?**  
+Ja, det är kompatibelt med olika Java-ramverk för datamanipulation och analys.
 
 ## Resurser
 

@@ -208,20 +208,20 @@ Aspose.Cells for .NET kullanarak pasta grafikleriyle Excel çalışma kitapları
 
 ## SSS Bölümü
 
-1. **Aspose.Cells for .NET'i nasıl kurarım?**
-   - Kurulum bölümünde anlatıldığı gibi .NET CLI veya Paket Yöneticisini kullanın.
+**Aspose.Cells for .NET'i nasıl kurarım?**  
+Kurulum bölümünde anlatıldığı gibi .NET CLI veya Paket Yöneticisini kullanın.
 
-2. **Aspose.Cells'i ücretsiz kullanabilir miyim?**
-   - Ücretsiz deneme sürümü mevcut ancak genişletilmiş özellikler ve ticari kullanım için lisans gerekiyor.
+**Aspose.Cells'i ücretsiz kullanabilir miyim?**  
+Ücretsiz deneme sürümü mevcut ancak genişletilmiş özellikler ve ticari kullanım için lisans gerekiyor.
 
-3. **Aspose.Cells ile hangi grafik türlerini oluşturabilirim?**
-   - Aspose.Cells'i kullanarak pasta grafiklerinin yanı sıra çubuk, çizgi, dağılım, alan ve daha fazlasını oluşturabilirsiniz.
+**Aspose.Cells ile hangi grafik türlerini oluşturabilirim?**  
+Aspose.Cells'i kullanarak pasta grafiklerinin yanı sıra çubuk, çizgi, dağılım, alan ve daha fazlasını oluşturabilirsiniz.
 
-4. **Aspose.Cells ile Excel'de büyük veri kümelerini nasıl işlerim?**
-   - Büyük veri kümelerini etkili bir şekilde yönetmek ve işlemek için kütüphanenin verimli veri işleme özelliklerini kullanın.
+**Aspose.Cells ile Excel'de büyük veri kümelerini nasıl işlerim?**  
+Büyük veri kümelerini etkili bir şekilde yönetmek ve işlemek için kütüphanenin verimli veri işleme özelliklerini kullanın.
 
-5. **Aspose.Cells .NET'in tüm sürümleriyle uyumlu mudur?**
-   - Evet, .NET Framework ve .NET Core sürümlerinin geniş bir yelpazesiyle uyumludur.
+**Aspose.Cells .NET'in tüm sürümleriyle uyumlu mudur?**  
+Evet, .NET Framework ve .NET Core sürümlerinin geniş bir yelpazesiyle uyumludur.
 
 ## Anahtar Kelime Önerileri
 - ".NET için Aspose.Cells"

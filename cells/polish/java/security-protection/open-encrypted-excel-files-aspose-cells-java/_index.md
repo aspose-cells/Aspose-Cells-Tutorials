@@ -140,20 +140,20 @@ Zachęcamy do wdrożenia tego, czego nauczyłeś się dzisiaj i zobaczenia, jak 
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Cells dla Java?**
-   - Jest to biblioteka umożliwiająca programistom zarządzanie plikami Excela programowo w aplikacjach Java.
+**Czym jest Aspose.Cells dla Java?**  
+Jest to biblioteka umożliwiająca programistom zarządzanie plikami Excela programowo w aplikacjach Java.
 
-2. **Jak skonfigurować bezpłatny okres próbny Aspose.Cells?**
-   - Pobierz z [Strona bezpłatnej wersji próbnej Aspose](https://releases.aspose.com/cells/java/).
+**Jak skonfigurować bezpłatny okres próbny Aspose.Cells?**  
+Pobierz z [Strona bezpłatnej wersji próbnej Aspose](https://releases.aspose.com/cells/java/).
 
-3. **Czy mogę używać Aspose.Cells z innymi językami programowania?**
-   - Tak, Aspose oferuje podobne biblioteki dla .NET, C++ i innych.
+**Czy mogę używać Aspose.Cells z innymi językami programowania?**  
+Tak, Aspose oferuje podobne biblioteki dla .NET, C++ i innych.
 
-4. **Czy szyfrowanie plików Excela wiąże się z obniżeniem wydajności?**
-   - Szyfrowanie nieznacznie zwiększa rozmiar pliku i wydłuża czas ładowania, ale zapewnia podstawową ochronę danych.
+**Czy szyfrowanie plików Excela wiąże się z obniżeniem wydajności?**  
+Szyfrowanie nieznacznie zwiększa rozmiar pliku i wydłuża czas ładowania, ale zapewnia podstawową ochronę danych.
 
-5. **Gdzie mogę znaleźć więcej przykładów użycia Aspose.Cells?**
-   - Sprawdź [Dokumentacja Aspose](https://reference.aspose.com/cells/java/) aby uzyskać kompleksowe przewodniki i przykłady kodu.
+**Gdzie mogę znaleźć więcej przykładów użycia Aspose.Cells?**  
+Sprawdź [Dokumentacja Aspose](https://reference.aspose.com/cells/java/) aby uzyskać kompleksowe przewodniki i przykłady kodu.
 
 ## Zasoby
 

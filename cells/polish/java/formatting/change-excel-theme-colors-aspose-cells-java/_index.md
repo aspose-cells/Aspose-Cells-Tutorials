@@ -170,16 +170,21 @@ W tym samouczku przyjrzeliśmy się, jak zmienić kolory motywu w programie Exce
 Następne kroki obejmują eksperymentowanie z innymi funkcjami Aspose.Cells lub integrację tych zmian z istniejącymi projektami. Rozważ zbadanie dodatkowych funkcjonalności, takich jak manipulacja wykresami lub obliczenia formuł.
 
 ## Sekcja FAQ
-1. **Które wersje Javy są kompatybilne z Aspose.Cells?**
-   - Aspose.Cells for Java jest kompatybilny z JDK 8 i nowszymi.
-2. **Jak uzyskać tymczasową licencję na Aspose.Cells?**
-   - Złóż wniosek o tymczasową licencję [Tutaj](https://purchase.aspose.com/temporary-license/).
-3. **Czy kolory motywu można zmienić na wielu arkuszach jednocześnie?**
-   - Tak, poprzez iteracyjne przeglądanie każdego arkusza i stosowanie zmian.
-4. **Jakie są najczęstsze problemy występujące podczas programowej modyfikacji plików Excela?**
-   - Do typowych problemów zalicza się uszkodzenie pliku, jeśli skoroszyt nie został poprawnie zapisany, lub błędy pamięci w przypadku dużych plików.
-5. **Czy istnieje możliwość podglądu zmian motywu przed zapisaniem dokumentu?**
-   - Chociaż Aspose.Cells nie oferuje funkcji bezpośredniego podglądu, możesz zapisać tymczasowe wersje pliku Excel w celach testowych.
+
+**Które wersje Javy są kompatybilne z Aspose.Cells?**  
+Aspose.Cells for Java jest kompatybilny z JDK 8 i nowszymi.
+
+**Jak uzyskać tymczasową licencję na Aspose.Cells?**  
+Złóż wniosek o tymczasową licencję [Tutaj](https://purchase.aspose.com/temporary-license/).
+
+**Czy kolory motywu można zmienić na wielu arkuszach jednocześnie?**  
+Tak, poprzez iteracyjne przeglądanie każdego arkusza i stosowanie zmian.
+
+**Jakie są najczęstsze problemy występujące podczas programowej modyfikacji plików Excela?**  
+Do typowych problemów zalicza się uszkodzenie pliku, jeśli skoroszyt nie został poprawnie zapisany, lub błędy pamięci w przypadku dużych plików.
+
+**Czy istnieje możliwość podglądu zmian motywu przed zapisaniem dokumentu?**  
+Chociaż Aspose.Cells nie oferuje funkcji bezpośredniego podglądu, możesz zapisać tymczasowe wersje pliku Excel w celach testowych.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/java/)

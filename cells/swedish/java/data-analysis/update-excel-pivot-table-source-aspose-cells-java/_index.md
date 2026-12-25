@@ -174,16 +174,21 @@ Att ändra källdata för pivottabeller med Aspose.Cells kan användas i olika v
 I den här guiden har du lärt dig hur du ändrar källdata för en pivottabell med hjälp av **Aspose.Cells för Java**Denna metod säkerställer att alla konfigurationer förblir intakta medan den underliggande datamängden uppdateras. För ytterligare utforskning, överväg att experimentera med andra funktioner som erbjuds av Aspose.Cells för att fullt utnyttja dess möjligheter i dina projekt.
 
 ## FAQ-sektion
-1. **Vad är Aspose.Cells?**
-   - Aspose.Cells för Java är ett bibliotek för att hantera Excel-filer programmatiskt utan att Microsoft Office behöver installeras.
-2. **Kan jag uppdatera flera pivottabeller samtidigt?**
-   - Ja, iterera över kalkylblad och tillämpa ändringar i varje pivottabell efter behov.
-3. **Hur hanterar jag undantag när jag sparar filen?**
-   - Använd try-catch-block för att hantera eventuella IO- eller formatrelaterade undantag under sparningsåtgärden.
-4. **Vad är namngivna områden i Excel?**
-   - Med namngivna områden kan du definiera en etikett för en specifik cell eller ett specifikt cellområde, vilket gör dina formler och funktioner mer läsbara.
-5. **Är Aspose.Cells gratis att använda?**
-   - Även om det finns en gratis provperiod tillgänglig, kräver alla funktioner att man köper en licens.
+
+**Vad är Aspose.Cells?**  
+Aspose.Cells för Java är ett bibliotek för att hantera Excel-filer programmatiskt utan att Microsoft Office behöver installeras.
+
+**Kan jag uppdatera flera pivottabeller samtidigt?**  
+Ja, iterera över kalkylblad och tillämpa ändringar i varje pivottabell efter behov.
+
+**Hur hanterar jag undantag när jag sparar filen?**  
+Använd try-catch-block för att hantera eventuella IO- eller formatrelaterade undantag under sparningsåtgärden.
+
+**Vad är namngivna områden i Excel?**  
+Med namngivna områden kan du definiera en etikett för en specifik cell eller ett specifikt cellområde, vilket gör dina formler och funktioner mer läsbara.
+
+**Är Aspose.Cells gratis att använda?**  
+Även om det finns en gratis provperiod tillgänglig, kräver alla funktioner att man köper en licens.
 
 ## Resurser
 - [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/java/)

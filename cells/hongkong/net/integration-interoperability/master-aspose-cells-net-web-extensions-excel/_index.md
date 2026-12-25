@@ -150,20 +150,20 @@ foreach (WebExtensionTaskPane taskPane in taskPanes)
 
 ## 常見問題部分
 
-1. **什麼是 Aspose.Cells for .NET？**
-   Aspose.Cells for .NET 是一個函式庫，可讓開發人員在 .NET 環境中以程式設計方式建立、修改和管理 Excel 檔案。
+**什麼是 Aspose.Cells for .NET？**  
+Aspose.Cells for .NET 是一個函式庫，可讓開發人員在 .NET 環境中以程式設計方式建立、修改和管理 Excel 檔案。
 
-2. **我可以使用 Aspose.Cells 存取舊版 Excel 中的 Web 擴充功能嗎？**
-   存取 Web 擴充功能需要 Aspose.Cells for .NET 22.3 或更高版本。
+**我可以使用 Aspose.Cells 存取舊版 Excel 中的 Web 擴充功能嗎？**  
+存取 Web 擴充功能需要 Aspose.Cells for .NET 22.3 或更高版本。
 
-3. **如何為 Aspose.Cells 設定臨時許可證？**
-   訪問 [Aspose臨時許可證](https://purchase.aspose.com/temporary-license/) 請求一個。
+**如何為 Aspose.Cells 設定臨時許可證？**  
+訪問 [Aspose臨時許可證](https://purchase.aspose.com/temporary-license/) 請求一個。
 
-4. **存取任務窗格時有哪些常見問題？**
-   確保您的 Excel 檔案包含有效的 Web 擴展，並且程式碼中的路徑配置正確。
+**存取任務窗格時有哪些常見問題？**  
+確保您的 Excel 檔案包含有效的 Web 擴展，並且程式碼中的路徑配置正確。
 
-5. **在哪裡可以找到更多關於 Aspose.Cells for .NET 的資源？**
-   訪問 [Aspose 文檔](https://reference.aspose.com/cells/net/) 以獲得全面的指南和 API 參考。
+**在哪裡可以找到更多關於 Aspose.Cells for .NET 的資源？**  
+訪問 [Aspose 文檔](https://reference.aspose.com/cells/net/) 以獲得全面的指南和 API 參考。
 
 ## 資源
 - **文件**：查看詳細指南 [Aspose 文檔](https://reference。aspose.com/cells/net/).

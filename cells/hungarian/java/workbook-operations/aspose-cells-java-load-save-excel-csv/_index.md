@@ -100,16 +100,22 @@ Most már érti, hogyan tölthet be, konfigurálhat és menthet Excel-munkafüze
 **Következő lépések:**
 Fedezze fel az Aspose.Cells további funkcióit, például az adatkezelést és a speciális formázást a funkcionalitás bővítése érdekében.
 ## GYIK szekció
-1. **Hogyan kezelhetek nagy fájlokat az Aspose.Cells segítségével?**
-   - Használjon streamelési API-kat és optimalizálja a memóriahasználatot az erőforrások gyors elosztásával.
-2. **Használhatom az Aspose.Cells-t licenc nélkül éles környezetben?**
-   - gyártáshoz kereskedelmi licenc szükséges; kezdje egy próbaverzióval a képességek feltárása érdekében.
-3. **Hogyan kezelhetem a különböző CSV-elválasztókat?**
-   - Konfigurálás `TxtSaveOptions` olyan módszerek használatával, mint `setSeparator(';')`.
-4. **Mi van, ha a munkafüzetem képleteket tartalmaz?**
-   - Az Aspose.Cells kiszámítja és exportálja a képletek eredményeit szöveges formátumba mentéskor.
-5. **Testreszabhatom a cellaformázást a konvertálás során?**
-   - Igen, fedezze fel az Aspose.Cells további formázási és adatmegjelenítési lehetőségeit.
+
+**Hogyan kezelhetek nagy fájlokat az Aspose.Cells segítségével?**  
+Használjon streamelési API-kat és optimalizálja a memóriahasználatot az erőforrások gyors elosztásával.
+
+**Használhatom az Aspose.Cells-t licenc nélkül éles környezetben?**  
+gyártáshoz kereskedelmi licenc szükséges; kezdje egy próbaverzióval a képességek feltárása érdekében.
+
+**Hogyan kezelhetem a különböző CSV-elválasztókat?**  
+Konfigurálás `TxtSaveOptions` olyan módszerek használatával, mint `setSeparator(';')`.
+
+**Mi van, ha a munkafüzetem képleteket tartalmaz?**  
+Az Aspose.Cells kiszámítja és exportálja a képletek eredményeit szöveges formátumba mentéskor.
+
+**Testreszabhatom a cellaformázást a konvertálás során?**  
+Igen, fedezze fel az Aspose.Cells további formázási és adatmegjelenítési lehetőségeit.
+
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)
 - [Aspose.Cells letöltése](https://releases.aspose.com/cells/java/)

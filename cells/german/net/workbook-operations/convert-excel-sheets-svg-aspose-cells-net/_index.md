@@ -151,20 +151,20 @@ Sie beherrschen nun die Konvertierung von Excel-Tabellen in das SVG-Format mit A
 
 ## FAQ-Bereich
 
-1. **Kann ich mehrere Excel-Dateien gleichzeitig konvertieren?**
-   - Ja, durchlaufen Sie die Dateien und wenden Sie dieselbe Logik an.
+**Kann ich mehrere Excel-Dateien gleichzeitig konvertieren?**  
+Ja, durchlaufen Sie die Dateien und wenden Sie dieselbe Logik an.
 
-2. **Was passiert, wenn mein SVG auf einer Website nicht richtig angezeigt wird?**
-   - Überprüfen Sie, ob CSS- oder HTML-Einschränkungen vorliegen, die sich auf die Darstellung auswirken könnten.
+**Was passiert, wenn mein SVG auf einer Website nicht richtig angezeigt wird?**  
+Überprüfen Sie, ob CSS- oder HTML-Einschränkungen vorliegen, die sich auf die Darstellung auswirken könnten.
 
-3. **Wie gehe ich effizient mit großen Arbeitsmappen um?**
-   - Verarbeiten Sie Blätter einzeln, um die Speichernutzung effektiv zu verwalten.
+**Wie gehe ich effizient mit großen Arbeitsmappen um?**  
+Verarbeiten Sie Blätter einzeln, um die Speichernutzung effektiv zu verwalten.
 
-4. **Ist die Nutzung von Aspose.Cells kostenlos?**
-   - Es ist eine Testversion verfügbar, für den produktiven Einsatz benötigen Sie jedoch möglicherweise eine Lizenz.
+**Ist die Nutzung von Aspose.Cells kostenlos?**  
+Es ist eine Testversion verfügbar, für den produktiven Einsatz benötigen Sie jedoch möglicherweise eine Lizenz.
 
-5. **In welche anderen Formate kann Aspose.Cells exportieren?**
-   - Neben SVG unterstützt es PDF, HTML und viele weitere Formate.
+**In welche anderen Formate kann Aspose.Cells exportieren?**  
+Neben SVG unterstützt es PDF, HTML und viele weitere Formate.
 
 ## Ressourcen
 

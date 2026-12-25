@@ -172,20 +172,20 @@ Pour explorer davantage les possibilités d'Aspose.Cells, explorez des fonctionn
 
 ## Section FAQ
 
-1. **Puis-je utiliser le formatage HTML pour des lignes ou des colonnes entières ?**
-   - Bien que les cellules individuelles prennent en charge le HTML, vous pouvez appliquer des styles à plusieurs cellules à l'aide de plages de cellules.
+**Puis-je utiliser le formatage HTML pour des lignes ou des colonnes entières ?**  
+Bien que les cellules individuelles prennent en charge le HTML, vous pouvez appliquer des styles à plusieurs cellules à l'aide de plages de cellules.
 
-2. **Quels types de balises HTML sont pris en charge par Aspose.Cells ?**
-   - Le style de texte de base et les propriétés de police telles que le gras, l'italique, le soulignement, la couleur et la famille sont pris en charge.
+**Quels types de balises HTML sont pris en charge par Aspose.Cells ?**  
+Le style de texte de base et les propriétés de police telles que le gras, l'italique, le soulignement, la couleur et la famille sont pris en charge.
 
-3. **Est-il possible de fusionner des cellules avec une mise en forme riche dans Excel ?**
-   - Oui, vous pouvez fusionner des cellules en utilisant le `Merge` méthode sur une plage de cellules avant d'appliquer les styles HTML.
+**Est-il possible de fusionner des cellules avec une mise en forme riche dans Excel ?**  
+Oui, vous pouvez fusionner des cellules en utilisant le `Merge` méthode sur une plage de cellules avant d'appliquer les styles HTML.
 
-4. **Comment gérer efficacement les fichiers Excel volumineux avec Aspose.Cells ?**
-   - Utilisez des techniques de traitement de données efficaces et exploitez les fonctionnalités d'optimisation de la mémoire d'Aspose.Cells pour les classeurs volumineux.
+**Comment gérer efficacement les fichiers Excel volumineux avec Aspose.Cells ?**  
+Utilisez des techniques de traitement de données efficaces et exploitez les fonctionnalités d'optimisation de la mémoire d'Aspose.Cells pour les classeurs volumineux.
 
-5. **Puis-je appliquer une mise en forme conditionnelle avec du texte HTML dans les cellules ?**
-   - La mise en forme conditionnelle peut être appliquée séparément des styles HTML, ce qui vous permet d'utiliser les deux efficacement.
+**Puis-je appliquer une mise en forme conditionnelle avec du texte HTML dans les cellules ?**  
+La mise en forme conditionnelle peut être appliquée séparément des styles HTML, ce qui vous permet d'utiliser les deux efficacement.
 
 ## Ressources
 

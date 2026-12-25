@@ -139,20 +139,20 @@ Poznaj więcej funkcji oferowanych przez Aspose.Cells, takich jak manipulacja da
 
 ## Sekcja FAQ
 
-1. **Jak mogę mieć pewność, że mój plik PDF spełnia określone standardy zgodności?**
-   - Używać `PdfSaveOptions` aby ustawić pożądany poziom zgodności, taki jak: `PdfA1b`.
+**Jak mogę mieć pewność, że mój plik PDF spełnia określone standardy zgodności?**  
+Używać `PdfSaveOptions` aby ustawić pożądany poziom zgodności, taki jak: `PdfA1b`.
 
-2. **Czy Aspose.Cells może wydajnie obsługiwać duże pliki Excela?**
-   - Tak, Aspose.Cells jest zoptymalizowany pod kątem wydajności i może skutecznie zarządzać dużymi plikami.
+**Czy Aspose.Cells może wydajnie obsługiwać duże pliki Excela?**  
+Tak, Aspose.Cells jest zoptymalizowany pod kątem wydajności i może skutecznie zarządzać dużymi plikami.
 
-3. **Czy do korzystania z Aspose.Cells wymagana jest licencja?**
-   - Choć możesz zacząć od bezpłatnego okresu próbnego, do korzystania z pełnej funkcjonalności bez ograniczeń potrzebna jest licencja.
+**Czy do korzystania z Aspose.Cells wymagana jest licencja?**  
+Choć możesz zacząć od bezpłatnego okresu próbnego, do korzystania z pełnej funkcjonalności bez ograniczeń potrzebna jest licencja.
 
-4. **Jakie są korzyści ze stosowania zgodności ze standardem PDF/A?**
-   - Zapewnia długoterminową dostępność i ochronę dzięki przestrzeganiu standardów archiwalnych.
+**Jakie są korzyści ze stosowania zgodności ze standardem PDF/A?**  
+Zapewnia długoterminową dostępność i ochronę dzięki przestrzeganiu standardów archiwalnych.
 
-5. **Jak rozwiązywać problemy z zapisywaniem podczas konwersji do formatu PDF?**
-   - Sprawdź ścieżki plików i upewnij się, że inicjalizacja jest prawidłowa `Workbook` I `PdfSaveOptions`i sprawdź zgodność ze środowiskiem .NET.
+**Jak rozwiązywać problemy z zapisywaniem podczas konwersji do formatu PDF?**  
+Sprawdź ścieżki plików i upewnij się, że inicjalizacja jest prawidłowa `Workbook` I `PdfSaveOptions`i sprawdź zgodność ze środowiskiem .NET.
 
 ## Zasoby
 

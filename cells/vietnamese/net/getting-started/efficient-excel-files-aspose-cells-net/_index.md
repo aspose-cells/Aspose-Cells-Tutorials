@@ -142,20 +142,20 @@ Bạn đã sẵn sàng đưa việc tạo tệp Excel của mình lên một t�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi có thể sử dụng Aspose.Cells miễn phí không?**  
-   Bạn có thể dùng thử miễn phí, nhưng để sử dụng đầy đủ tính năng thì cần phải có giấy phép.
+**Tôi có thể sử dụng Aspose.Cells miễn phí không?**  
+Bạn có thể dùng thử miễn phí, nhưng để sử dụng đầy đủ tính năng thì cần phải có giấy phép.
 
-2. **Làm thế nào để xử lý các tập dữ liệu lớn một cách hiệu quả?**  
-   Tối ưu hóa bằng cách quản lý việc sử dụng bộ nhớ và tận dụng xử lý song song khi có thể.
+**Làm thế nào để xử lý các tập dữ liệu lớn một cách hiệu quả?**  
+Tối ưu hóa bằng cách quản lý việc sử dụng bộ nhớ và tận dụng xử lý song song khi có thể.
 
-3. **Nó có tương thích với tất cả các phiên bản .NET không?**  
-   Có, Aspose.Cells hỗ trợ cả .NET Framework và .NET Core.
+**Nó có tương thích với tất cả các phiên bản .NET không?**  
+Có, Aspose.Cells hỗ trợ cả .NET Framework và .NET Core.
 
-4. **Tôi có thể tạo biểu đồ trong tệp Excel bằng Aspose.Cells không?**  
-   Chắc chắn rồi! Aspose.Cells cung cấp hỗ trợ mạnh mẽ cho việc thêm nhiều loại biểu đồ khác nhau.
+**Tôi có thể tạo biểu đồ trong tệp Excel bằng Aspose.Cells không?**  
+Chắc chắn rồi! Aspose.Cells cung cấp hỗ trợ mạnh mẽ cho việc thêm nhiều loại biểu đồ khác nhau.
 
-5. **Nếu đường dẫn tệp của tôi không đúng trong khi lưu thì sao?**  
-   Kiểm tra lại thư mục nguồn và thư mục đầu ra trong mã của bạn để đảm bảo chúng được thiết lập chính xác.
+**Nếu đường dẫn tệp của tôi không đúng trong khi lưu thì sao?**  
+Kiểm tra lại thư mục nguồn và thư mục đầu ra trong mã của bạn để đảm bảo chúng được thiết lập chính xác.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/)

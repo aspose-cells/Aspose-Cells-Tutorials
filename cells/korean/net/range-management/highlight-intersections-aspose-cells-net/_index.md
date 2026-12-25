@@ -139,16 +139,20 @@ workbook.Save("outputIntersectionOfRanges.xlsx");
 
 ## FAQ 섹션
 
-1. **Aspose.Cells란 무엇인가요?**
-   - .NET 환경에서 Excel 파일을 프로그래밍 방식으로 관리하기 위한 라이브러리입니다.
-2. **Aspose.Cells를 어떻게 설치하나요?**
-   - 시연된 대로 NuGet 패키지 관리자나 .NET CLI를 사용하세요.
-3. **이 방법으로 큰 Excel 시트를 처리할 수 있나요?**
-   - 네, 적절한 메모리 관리와 효율적인 범위 처리를 통해 가능합니다.
-4. **어떤 스타일링 옵션이 있나요?**
-   - 다음과 같은 다양한 속성을 사용하여 사용자 정의 `ForegroundColor`, `PatternType`, 등.
-5. **Aspose.Cells는 무료로 사용할 수 있나요?**
-   - 체험판이 제공되며, 장기간 사용하려면 라이선스를 구매해야 합니다.
+**Aspose.Cells란 무엇인가요?**  
+.NET 환경에서 Excel 파일을 프로그래밍 방식으로 관리하기 위한 라이브러리입니다.
+
+**Aspose.Cells를 어떻게 설치하나요?**  
+시연된 대로 NuGet 패키지 관리자나 .NET CLI를 사용하세요.
+
+**이 방법으로 큰 Excel 시트를 처리할 수 있나요?**  
+네, 적절한 메모리 관리와 효율적인 범위 처리를 통해 가능합니다.
+
+**어떤 스타일링 옵션이 있나요?**  
+다음과 같은 다양한 속성을 사용하여 사용자 정의 `ForegroundColor`, `PatternType`, 등.
+
+**Aspose.Cells는 무료로 사용할 수 있나요?**  
+체험판이 제공되며, 장기간 사용하려면 라이선스를 구매해야 합니다.
 
 ## 자원
 - [Aspose.Cells 문서](https://reference.aspose.com/cells/net/)

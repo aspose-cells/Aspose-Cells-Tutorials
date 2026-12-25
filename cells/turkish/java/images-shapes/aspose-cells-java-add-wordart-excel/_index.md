@@ -133,16 +133,21 @@ Aspose.Cells ile çalışırken optimum performansı sağlamak için:
 Bu öğreticiyi takip ederek, Aspose.Cells for Java kullanarak Excel dosyalarına WordArt metni eklemeyi öğrendiniz. Bu özellik, elektronik tablolarınızın görsel çekiciliğini önemli ölçüde artırabilir, onları daha ilgi çekici ve bilgilendirici hale getirebilir. Aspose.Cells'in sunduklarını daha fazla keşfetmek için kapsamlı belgelerine göz atmayı düşünün.
 
 ## SSS Bölümü
-1. **WordArt'ta yazı tipi boyutunu nasıl değiştirebilirim?**
-   - Şu anda, ön ayarlı stiller stili belirliyor; özel yazı tipleri, şekil özelliklerini kullanarak manuel ayarlamalar gerektiriyor.
-2. **Aspose.Cells'i diğer sistemlerle entegre edebilir miyim?**
-   - Evet! Aspose.Cells çeşitli Java uygulamalarına ve veri işleme hatlarına entegre edilebilir.
-3. **Excel dosyam makrolar içeriyorsa ne olur? WordArt ekledikten sonra çalışırlar mı?**
-   - WordArt öğelerinin eklenmesiyle makrolar etkilenmez ve tam işlevsellik sağlanır.
-4. **Excel çalışma sayfasına ekleyebileceğim şekil sayısında bir sınırlama var mı?**
-   - Açık bir sınır yoktur, ancak aşırı karmaşık şekiller performansı düşürebilir.
-5. **Aspose.Cells'i ticari amaçlarla ücretsiz kullanabilir miyim?**
-   - Ücretsiz deneme sürümü mevcut, ancak ticari kullanım için lisans satın almanız gerekiyor.
+
+**WordArt'ta yazı tipi boyutunu nasıl değiştirebilirim?**  
+Şu anda, ön ayarlı stiller stili belirliyor; özel yazı tipleri, şekil özelliklerini kullanarak manuel ayarlamalar gerektiriyor.
+
+**Aspose.Cells'i diğer sistemlerle entegre edebilir miyim?**  
+Evet! Aspose.Cells çeşitli Java uygulamalarına ve veri işleme hatlarına entegre edilebilir.
+
+**Excel dosyam makrolar içeriyorsa ne olur? WordArt ekledikten sonra çalışırlar mı?**  
+WordArt öğelerinin eklenmesiyle makrolar etkilenmez ve tam işlevsellik sağlanır.
+
+**Excel çalışma sayfasına ekleyebileceğim şekil sayısında bir sınırlama var mı?**  
+Açık bir sınır yoktur, ancak aşırı karmaşık şekiller performansı düşürebilir.
+
+**Aspose.Cells'i ticari amaçlarla ücretsiz kullanabilir miyim?**  
+Ücretsiz deneme sürümü mevcut, ancak ticari kullanım için lisans satın almanız gerekiyor.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/java/)

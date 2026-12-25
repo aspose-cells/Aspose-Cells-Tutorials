@@ -140,16 +140,21 @@ Explorez d'autres fonctionnalités d'Aspose.Cells, telles que les capacités de 
 Prêt à mettre en œuvre ces techniques dans vos projets ? Expérimentez avec différents jeux de données et formats conditionnels pour découvrir tout le potentiel des barres de données !
 
 ## Section FAQ
-1. **À quoi sert Aspose.Cells pour .NET ?**
-   - Il s'agit d'une bibliothèque permettant de gérer les fichiers Excel par programmation, permettant aux développeurs de créer, modifier et visualiser facilement les données.
-2. **Puis-je générer des images à partir d’autres types de formatage conditionnel ?**
-   - Oui, Aspose.Cells prend en charge divers formats tels que les échelles de couleurs et les icônes, qui peuvent également être convertis en images.
-3. **Comment les barres de données améliorent-elles la visualisation des données ?**
-   - Les barres de données fournissent une référence visuelle rapide pour comparer les valeurs dans une plage, ce qui facilite l'identification des tendances ou des valeurs aberrantes en un coup d'œil.
-4. **Aspose.Cells est-il compatible avec toutes les versions de .NET ?**
-   - Oui, il prend en charge plusieurs versions de .NET Framework, garantissant une large compatibilité dans différents environnements.
-5. **Quels sont les problèmes courants lors de l’utilisation d’Aspose.Cells pour la génération de barres de données ?**
-   - Les problèmes courants incluent des références de cellules incorrectes et des limitations de licence pendant les périodes d'essai. Assurez-vous que votre configuration est précise pour éviter ces écueils.
+
+**À quoi sert Aspose.Cells pour .NET ?**  
+Il s'agit d'une bibliothèque permettant de gérer les fichiers Excel par programmation, permettant aux développeurs de créer, modifier et visualiser facilement les données.
+
+**Puis-je générer des images à partir d’autres types de formatage conditionnel ?**  
+Oui, Aspose.Cells prend en charge divers formats tels que les échelles de couleurs et les icônes, qui peuvent également être convertis en images.
+
+**Comment les barres de données améliorent-elles la visualisation des données ?**  
+Les barres de données fournissent une référence visuelle rapide pour comparer les valeurs dans une plage, ce qui facilite l'identification des tendances ou des valeurs aberrantes en un coup d'œil.
+
+**Aspose.Cells est-il compatible avec toutes les versions de .NET ?**  
+Oui, il prend en charge plusieurs versions de .NET Framework, garantissant une large compatibilité dans différents environnements.
+
+**Quels sont les problèmes courants lors de l’utilisation d’Aspose.Cells pour la génération de barres de données ?**  
+Les problèmes courants incluent des références de cellules incorrectes et des limitations de licence pendant les périodes d'essai. Assurez-vous que votre configuration est précise pour éviter ces écueils.
 
 ## Ressources
 Pour des informations plus détaillées, visitez les ressources suivantes :

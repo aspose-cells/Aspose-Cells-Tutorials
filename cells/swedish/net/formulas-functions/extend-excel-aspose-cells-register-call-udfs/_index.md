@@ -121,16 +121,21 @@ För att optimera prestanda:
 Du är nu utrustad för att utöka Excels funktioner med Aspose.Cells för att registrera och anropa UDF:er från tillägg. Utforska mer avancerade funktioner som villkorsstyrd formatering eller dataimport/export med Aspose.Cells för ytterligare förbättringar.
 
 ## FAQ-sektion
-1. **Hur hanterar jag fel i min UDF?**
-   - Implementera felhantering i själva funktionen för att hantera undantag på ett smidigt sätt.
-2. **Kan jag använda dessa UDF:er i olika Excel-versioner?**
-   - Ja, så länge de är kompatibla med din målversion av Excel.
-3. **Vilket är det bästa sättet att felsöka UDF:er i Aspose.Cells?**
-   - Använd loggnings- eller utdataceller i din arbetsbok för mellanliggande resultat under testning.
-4. **Kan jag registrera flera tillägg samtidigt?**
-   - Ja, ring `RegisterAddInFunction` flera gånger med olika sökvägar och namn.
-5. **Hur säkerställer jag att mina UDF:er är säkra?**
-   - Följ bästa praxis för kodningssäkerhet inom dina funktioner för att förhindra sårbarheter.
+
+**Hur hanterar jag fel i min UDF?**  
+Implementera felhantering i själva funktionen för att hantera undantag på ett smidigt sätt.
+
+**Kan jag använda dessa UDF:er i olika Excel-versioner?**  
+Ja, så länge de är kompatibla med din målversion av Excel.
+
+**Vilket är det bästa sättet att felsöka UDF:er i Aspose.Cells?**  
+Använd loggnings- eller utdataceller i din arbetsbok för mellanliggande resultat under testning.
+
+**Kan jag registrera flera tillägg samtidigt?**  
+Ja, ring `RegisterAddInFunction` flera gånger med olika sökvägar och namn.
+
+**Hur säkerställer jag att mina UDF:er är säkra?**  
+Följ bästa praxis för kodningssäkerhet inom dina funktioner för att förhindra sårbarheter.
 
 ## Resurser
 - [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/)

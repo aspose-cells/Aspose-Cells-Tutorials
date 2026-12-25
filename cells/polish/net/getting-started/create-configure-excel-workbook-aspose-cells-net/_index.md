@@ -132,16 +132,21 @@ Nauczyłeś się, jak tworzyć i konfigurować skoroszyt programu Excel przy uż
 - Zapoznaj się z dokumentacją Aspose.Cells, aby poznać dodatkowe funkcje.
 
 ## Sekcja FAQ
-1. **Jak zainstalować Aspose.Cells w programie Visual Studio?**
-   - Użyj interfejsu wiersza poleceń .NET CLI lub Menedżera pakietów, jak pokazano powyżej.
-2. **Czy mogę modyfikować istniejące pliki Excel?**
-   - Tak, załaduj istniejący plik za pomocą `new Workbook("path_to_file.xlsx")`.
-3. **Jakie są główne funkcje Aspose.Cells dla .NET?**
-   - Umożliwia programowe tworzenie, modyfikowanie i zapisywanie arkuszy kalkulacyjnych Excel.
-4. **Jak efektywnie obsługiwać duże zbiory danych?**
-   - Wykorzystuj strumienie i operacje wsadowe do efektywnego zarządzania wykorzystaniem pamięci.
-5. **Czy korzystanie z Aspose.Cells jest bezpłatne?**
-   - Dostępna jest wersja próbna, ale do użytku komercyjnego wymagana jest licencja.
+
+**Jak zainstalować Aspose.Cells w programie Visual Studio?**  
+Użyj interfejsu wiersza poleceń .NET CLI lub Menedżera pakietów, jak pokazano powyżej.
+
+**Czy mogę modyfikować istniejące pliki Excel?**  
+Tak, załaduj istniejący plik za pomocą `new Workbook("path_to_file.xlsx")`.
+
+**Jakie są główne funkcje Aspose.Cells dla .NET?**  
+Umożliwia programowe tworzenie, modyfikowanie i zapisywanie arkuszy kalkulacyjnych Excel.
+
+**Jak efektywnie obsługiwać duże zbiory danych?**  
+Wykorzystuj strumienie i operacje wsadowe do efektywnego zarządzania wykorzystaniem pamięci.
+
+**Czy korzystanie z Aspose.Cells jest bezpłatne?**  
+Dostępna jest wersja próbna, ale do użytku komercyjnego wymagana jest licencja.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/)

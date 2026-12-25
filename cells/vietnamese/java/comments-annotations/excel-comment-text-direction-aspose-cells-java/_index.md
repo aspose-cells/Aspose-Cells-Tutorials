@@ -126,16 +126,21 @@ Khi làm việc với Aspose.Cells và Java, hãy cân nhắc những mẹo sau:
 Bằng cách làm theo hướng dẫn này, bạn đã học cách thao tác hướng văn bản trong chú thích Excel bằng Aspose.Cells for Java. Tính năng này cải thiện đáng kể độ rõ ràng của tài liệu, đặc biệt là trong môi trường đa ngôn ngữ. Khám phá các chức năng khác của Aspose.Cells hoặc tích hợp giải pháp của bạn với các hệ thống lớn hơn tiếp theo!
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Cells dành cho Java là gì?**
-   - Một thư viện cung cấp khả năng làm việc với các tệp Excel trong các ứng dụng Java.
-2. **Tôi có thể thay đổi hướng văn bản trong các bình luận hiện có không?**
-   - Có, bạn có thể sửa đổi thuộc tính của các bình luận hiện có như đã trình bày ở trên.
-3. **Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả?**
-   - Sử dụng tính năng phát trực tuyến của Aspose.Cells và chỉ tải những phần cần thiết của tệp để tiết kiệm bộ nhớ.
-4. **Nếu việc căn chỉnh văn bản của tôi không hoạt động như mong đợi thì sao?**
-   - Kiểm tra lại cài đặt căn chỉnh, đảm bảo bạn đang sử dụng đúng enum và xác minh rằng đối tượng chú thích được tham chiếu chính xác.
-5. **Có cách nào để tự động hóa quá trình này cho nhiều tệp không?**
-   - Có, bằng cách lặp lại một tập hợp các tệp trong Java, hãy áp dụng những thay đổi này theo cách lập trình trên tất cả các tài liệu.
+
+**Aspose.Cells dành cho Java là gì?**  
+Một thư viện cung cấp khả năng làm việc với các tệp Excel trong các ứng dụng Java.
+
+**Tôi có thể thay đổi hướng văn bản trong các bình luận hiện có không?**  
+Có, bạn có thể sửa đổi thuộc tính của các bình luận hiện có như đã trình bày ở trên.
+
+**Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả?**  
+Sử dụng tính năng phát trực tuyến của Aspose.Cells và chỉ tải những phần cần thiết của tệp để tiết kiệm bộ nhớ.
+
+**Nếu việc căn chỉnh văn bản của tôi không hoạt động như mong đợi thì sao?**  
+Kiểm tra lại cài đặt căn chỉnh, đảm bảo bạn đang sử dụng đúng enum và xác minh rằng đối tượng chú thích được tham chiếu chính xác.
+
+**Có cách nào để tự động hóa quá trình này cho nhiều tệp không?**  
+Có, bằng cách lặp lại một tập hợp các tệp trong Java, hãy áp dụng những thay đổi này theo cách lập trình trên tất cả các tài liệu.
 
 ## Tài nguyên
 Để biết thông tin chi tiết hơn, hãy truy cập tài liệu chính thức của Aspose và khám phá các tính năng bổ sung:

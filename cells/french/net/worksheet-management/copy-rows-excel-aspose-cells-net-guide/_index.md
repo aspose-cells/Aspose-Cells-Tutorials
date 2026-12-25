@@ -160,16 +160,20 @@ Nous vous encourageons à tester cette solution et à voir comment elle s'intèg
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Cells pour .NET ?**
-   - Une bibliothèque pour la gestion des fichiers Excel dans les applications .NET.
-2. **Puis-je utiliser cette méthode avec des fichiers Excel volumineux ?**
-   - Oui, mais tenez compte des stratégies d’optimisation des performances évoquées.
-3. **Comment gérer les exceptions lors de la copie de lignes ?**
-   - Implémentez des blocs try-catch pour gérer avec élégance les erreurs potentielles.
-4. **Une licence est-elle requise pour Aspose.Cells ?**
-   - Un essai gratuit est disponible ; un achat ou des licences temporaires sont nécessaires pour une utilisation en production.
-5. **Puis-je copier des lignes sur différentes feuilles de calcul ?**
-   - Oui, en spécifiant la feuille de calcul cible dans votre code.
+**Qu'est-ce qu'Aspose.Cells pour .NET ?**  
+Une bibliothèque pour la gestion des fichiers Excel dans les applications .NET.
+
+**Puis-je utiliser cette méthode avec des fichiers Excel volumineux ?**  
+Oui, mais tenez compte des stratégies d’optimisation des performances évoquées.
+
+**Comment gérer les exceptions lors de la copie de lignes ?**  
+Implémentez des blocs try-catch pour gérer avec élégance les erreurs potentielles.
+
+**Une licence est-elle requise pour Aspose.Cells ?**  
+Un essai gratuit est disponible ; un achat ou des licences temporaires sont nécessaires pour une utilisation en production.
+
+**Puis-je copier des lignes sur différentes feuilles de calcul ?**  
+Oui, en spécifiant la feuille de calcul cible dans votre code.
 
 ## Ressources
 - [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/)

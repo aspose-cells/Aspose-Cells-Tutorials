@@ -147,20 +147,20 @@ Consider exploring additional features of Aspose.Cells, such as charting and for
 
 ## FAQ Section
 
-1. **How do I handle errors when loading an Excel file?**
-   - Ensure the file path is correct and the file format is supported by Aspose.Cells.
+**How do I handle errors when loading an Excel file?**  
+Ensure the file path is correct and the file format is supported by Aspose.Cells.
 
-2. **Can I modify query tables with other data sources besides web queries?**
-   - Yes, as long as they are recognized as `TableDataSourceType.QueryTable`.
+**Can I modify query tables with other data sources besides web queries?**  
+Yes, as long as they are recognized as `TableDataSourceType.QueryTable`.
 
-3. **What if my table doesn’t have a QueryTable DataSource?**
-   - Check the source of your Excel file and convert it to use a query-based source.
+**What if my table doesn’t have a QueryTable DataSource?**  
+Check the source of your Excel file and convert it to use a query-based source.
 
-4. **How do I ensure compatibility across different versions of Aspose.Cells?**
-   - Always refer to the [official documentation](https://reference.aspose.com/cells/net/) for version-specific features.
+**How do I ensure compatibility across different versions of Aspose.Cells?**  
+Always refer to the [official documentation](https://reference.aspose.com/cells/net/) for version-specific features.
 
-5. **Can I use Aspose.Cells for .NET with other programming languages?**
-   - While this guide focuses on C#, Aspose.Cells also offers libraries for Java, Python, and others.
+**Can I use Aspose.Cells for .NET with other programming languages?**  
+While this guide focuses on C#, Aspose.Cells also offers libraries for Java, Python, and others.
 
 ## Resources
 

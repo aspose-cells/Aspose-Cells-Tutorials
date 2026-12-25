@@ -145,16 +145,21 @@ Udało Ci się nauczyć, jak ładować i iterować wiersze w pliku Excela przy u
 - Poznaj funkcje formatowania warunkowego i sprawdzania poprawności danych w Aspose.Cells.
 
 ## Sekcja FAQ
-1. **Jak zainstalować Aspose.Cells dla Java?**
-   - Użyj Maven lub Gradle, aby dodać zależność, jak opisano powyżej.
-2. **Czy mogę używać Aspose.Cells bez licencji?**
-   - Tak, ale istnieją ograniczenia w postaci znaków wodnych oceniających i ograniczonych funkcji.
-3. **Jakie są główne korzyści ze stosowania Aspose.Cells?**
-   - Oferuje zaawansowane możliwości obsługi programu Excel przy minimalnym nakładzie pracy związanym z kodowaniem.
-4. **Jak efektywnie obsługiwać duże zbiory danych?**
-   - Przetwarzaj dane w partiach i ostrożnie zarządzaj wykorzystaniem pamięci.
-5. **Czy można zintegrować Aspose.Cells z innymi bibliotekami Java?**
-   - Oczywiście, ponieważ jest kompatybilny z większością środowisk i narzędzi programistycznych Java.
+
+**Jak zainstalować Aspose.Cells dla Java?**  
+Użyj Maven lub Gradle, aby dodać zależność, jak opisano powyżej.
+
+**Czy mogę używać Aspose.Cells bez licencji?**  
+Tak, ale istnieją ograniczenia w postaci znaków wodnych oceniających i ograniczonych funkcji.
+
+**Jakie są główne korzyści ze stosowania Aspose.Cells?**  
+Oferuje zaawansowane możliwości obsługi programu Excel przy minimalnym nakładzie pracy związanym z kodowaniem.
+
+**Jak efektywnie obsługiwać duże zbiory danych?**  
+Przetwarzaj dane w partiach i ostrożnie zarządzaj wykorzystaniem pamięci.
+
+**Czy można zintegrować Aspose.Cells z innymi bibliotekami Java?**  
+Oczywiście, ponieważ jest kompatybilny z większością środowisk i narzędzi programistycznych Java.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/java/)

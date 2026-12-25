@@ -204,18 +204,14 @@ Workbook workbook = new Workbook("sampleCopyShapesBetweenWorksheets.xlsx");
 
 ## 常見問題部分
 
-1. **在我的 .NET 專案中安裝 Aspose.Cells 需要什麼？**
-   
-   使用提供的 .NET CLI 或套件管理器控制台命令將 Aspose.Cells 新增至您的專案中。
+**在我的 .NET 專案中安裝 Aspose.Cells 需要什麼？**  
+使用提供的 .NET CLI 或套件管理器控制台命令將 Aspose.Cells 新增至您的專案中。
 
-2. **我可以將 Aspose.Cells 與舊版的 Visual Studio 一起使用嗎？**
-   
-   是的，它與大多數最新版本的 Visual Studio 相容；在其文件頁面上檢查特定版本的兼容性。
+**我可以將 Aspose.Cells 與舊版的 Visual Studio 一起使用嗎？**  
+是的，它與大多數最新版本的 Visual Studio 相容；在其文件頁面上檢查特定版本的兼容性。
 
-3. **在 .NET 中處理大型 Excel 檔案時如何有效管理記憶體使用量？**
-   
-   使用後處置物件並關閉串流。如果效能是一個問題，請考慮分塊處理資料。
+**在 .NET 中處理大型 Excel 檔案時如何有效管理記憶體使用量？**  
+使用後處置物件並關閉串流。如果效能是一個問題，請考慮分塊處理資料。
 
-4. **Aspose.Cells 可以處理圖像和圖表等複雜形狀嗎？**
-   
-   是的，它支援複製各種形狀，包括圖像、圖表和文字方塊。
+**Aspose.Cells 可以處理圖像和圖表等複雜形狀嗎？**  
+是的，它支援複製各種形狀，包括圖像、圖表和文字方塊。

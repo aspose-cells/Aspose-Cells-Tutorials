@@ -122,16 +122,21 @@ Agora, você já deve ter uma sólida compreensão de como ocultar cabeçalhos d
 Para continuar explorando o Aspose.Cells, considere explorar outros recursos, como validação de dados ou manipulação de gráficos. Experimentar mais ajudará você a aproveitar todo o potencial desta ferramenta em seus projetos.
 
 ## Seção de perguntas frequentes
-1. **O que é Aspose.Cells .NET?**
-   - Uma biblioteca para gerenciar arquivos do Excel programaticamente, oferecendo uma ampla gama de funcionalidades, incluindo criação, edição e formatação de arquivos.
-2. **Como instalo o Aspose.Cells no meu projeto?**
-   - Use o Gerenciador de Pacotes NuGet com `Install-Package Aspose.Cells` ou por meio do .NET CLI.
-3. **Posso usar o Aspose.Cells sem comprar uma licença?**
-   - Sim, você pode experimentar gratuitamente, com limitações, usando a versão de teste.
-4. **Quais formatos de arquivo o Aspose.Cells suporta?**
-   - Ele suporta vários formatos do Excel, incluindo XLS e XLSX.
-5. **Como gerenciar arquivos grandes com eficiência no Aspose.Cells?**
-   - Otimize o desempenho minimizando o uso de recursos e aproveitando métodos eficientes de processamento de dados fornecidos pela biblioteca.
+
+**O que é Aspose.Cells .NET?**  
+Uma biblioteca para gerenciar arquivos do Excel programaticamente, oferecendo uma ampla gama de funcionalidades, incluindo criação, edição e formatação de arquivos.
+
+**Como instalo o Aspose.Cells no meu projeto?**  
+Use o Gerenciador de Pacotes NuGet com `Install-Package Aspose.Cells` ou por meio do .NET CLI.
+
+**Posso usar o Aspose.Cells sem comprar uma licença?**  
+Sim, você pode experimentar gratuitamente, com limitações, usando a versão de teste.
+
+**Quais formatos de arquivo o Aspose.Cells suporta?**  
+Ele suporta vários formatos do Excel, incluindo XLS e XLSX.
+
+**Como gerenciar arquivos grandes com eficiência no Aspose.Cells?**  
+Otimize o desempenho minimizando o uso de recursos e aproveitando métodos eficientes de processamento de dados fornecidos pela biblioteca.
 
 ## Recursos
 - [Documentação do Aspose.Cells](https://reference.aspose.com/cells/net/)

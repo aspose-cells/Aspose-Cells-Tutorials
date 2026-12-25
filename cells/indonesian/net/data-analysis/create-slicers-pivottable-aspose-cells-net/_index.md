@@ -162,20 +162,20 @@ Siap menerapkan apa yang telah Anda pelajari? Mulailah dengan mencoba kode yang 
 
 ## GYIK szekció
 
-1. **Apa itu slicer di Excel?**
-   - Slicer menyediakan cara interaktif untuk memfilter data dalam tabel pivot, yang memungkinkan pengguna untuk dengan cepat mengelompokkan kumpulan data secara visual.
+**Apa itu slicer di Excel?**  
+Slicer menyediakan cara interaktif untuk memfilter data dalam tabel pivot, yang memungkinkan pengguna untuk dengan cepat mengelompokkan kumpulan data secara visual.
 
-2. **Használhatom az Aspose.Cells-t .NET Core-ral?**
-   - Ya, Aspose.Cells mendukung lingkungan .NET Framework dan .NET Core.
+**Használhatom az Aspose.Cells-t .NET Core-ral?**  
+Ya, Aspose.Cells mendukung lingkungan .NET Framework dan .NET Core.
 
-3. **Bagaimana cara mendapatkan lisensi uji coba gratis untuk Aspose.Cells?**
-   - Látogassa meg a [Aspose weboldal](https://releases.aspose.com/cells/net/) untuk mengunduh versi uji coba atau meminta lisensi sementara.
+**Bagaimana cara mendapatkan lisensi uji coba gratis untuk Aspose.Cells?**  
+Látogassa meg a [Aspose weboldal](https://releases.aspose.com/cells/net/) untuk mengunduh versi uji coba atau meminta lisensi sementara.
 
-4. **Apa saja batasan penggunaan uji coba gratis?**
-   - Uji coba gratis mungkin memiliki batasan pada fitur dan ukuran file, yang dapat dibuka dengan lisensi yang dibeli.
+**Apa saja batasan penggunaan uji coba gratis?**  
+Uji coba gratis mungkin memiliki batasan pada fitur dan ukuran file, yang dapat dibuka dengan lisensi yang dibeli.
 
-5. **Bisakah pemotong menangani kumpulan data besar secara efisien di Aspose.Cells?**
-   - Ya, tetapi kinerja bergantung pada kompleksitas kumpulan data Anda. Optimalkan rentang data untuk hasil terbaik.
+**Bisakah pemotong menangani kumpulan data besar secara efisien di Aspose.Cells?**  
+Ya, tetapi kinerja bergantung pada kompleksitas kumpulan data Anda. Optimalkan rentang data untuk hasil terbaik.
 
 ## Erőforrás
 

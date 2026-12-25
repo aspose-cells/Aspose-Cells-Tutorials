@@ -158,20 +158,20 @@ Thử nghiệm các tính năng bổ sung của Aspose.Cells như chuyển đổ
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để cập nhật Aspose.Cells cho Java?**
-   - Cập nhật bằng cách thay đổi số phiên bản trong cấu hình công cụ xây dựng và nhập lại các phụ thuộc.
+**Làm thế nào để cập nhật Aspose.Cells cho Java?**  
+Cập nhật bằng cách thay đổi số phiên bản trong cấu hình công cụ xây dựng và nhập lại các phụ thuộc.
 
-2. **Tôi có thể chuyển đổi nhiều trang tính Excel thành một tệp PDF không?**
-   - Có, hãy cấu hình tùy chọn lưu PDF để kết hợp tất cả các bảng tính thành một tài liệu.
+**Tôi có thể chuyển đổi nhiều trang tính Excel thành một tệp PDF không?**  
+Có, hãy cấu hình tùy chọn lưu PDF để kết hợp tất cả các bảng tính thành một tài liệu.
 
-3. **Cách tốt nhất để xử lý các tệp Excel lớn là gì?**
-   - Sử dụng tính năng tối ưu hóa bộ nhớ của Aspose.Cells và cân nhắc xử lý thành nhiều phần nhỏ hơn.
+**Cách tốt nhất để xử lý các tệp Excel lớn là gì?**  
+Sử dụng tính năng tối ưu hóa bộ nhớ của Aspose.Cells và cân nhắc xử lý thành nhiều phần nhỏ hơn.
 
-4. **Có giới hạn về kích thước tập tin khi chuyển đổi không?**
-   - Không có giới hạn cố hữu, nhưng hiệu suất có thể giảm với các tệp rất lớn; hãy tối ưu hóa cách tiếp cận của bạn cho phù hợp.
+**Có giới hạn về kích thước tập tin khi chuyển đổi không?**  
+Không có giới hạn cố hữu, nhưng hiệu suất có thể giảm với các tệp rất lớn; hãy tối ưu hóa cách tiếp cận của bạn cho phù hợp.
 
-5. **Tôi có thể nhận được hỗ trợ như thế nào nếu gặp vấn đề?**
-   - Thăm nom [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9) hoặc kiểm tra [tài liệu](https://reference.aspose.com/cells/java/) để biết mẹo khắc phục sự cố.
+**Tôi có thể nhận được hỗ trợ như thế nào nếu gặp vấn đề?**  
+Thăm nom [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9) hoặc kiểm tra [tài liệu](https://reference.aspose.com/cells/java/) để biết mẹo khắc phục sự cố.
 
 ## Tài nguyên
 

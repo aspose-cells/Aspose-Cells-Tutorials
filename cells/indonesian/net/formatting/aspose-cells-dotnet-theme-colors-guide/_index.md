@@ -127,20 +127,21 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara menggunakan Aspose.Cel
 Jelajahi lebih jauh fitur-fitur Aspose.Cells dengan mempelajari dokumentasinya yang luas dan bereksperimen dengan opsi gaya yang lebih kompleks.
 
 ## GYIK szekció (H2)
-1. **Apa warna tema?**
-   - Warna tema adalah palet warna yang telah ditentukan sebelumnya yang memastikan konsistensi visual di berbagai versi dokumen Excel.
 
-2. **Bagaimana cara menerapkan beberapa gaya ke sel?**
-   - Properti gaya rantai bersama-sama sebelum menerapkannya menggunakan `SetStyle()`.
+**Apa warna tema?**  
+Warna tema adalah palet warna yang telah ditentukan sebelumnya yang memastikan konsistensi visual di berbagai versi dokumen Excel.
 
-3. **Használhatom az Aspose.Cells-t .NET Core-ral?**
-   - Igen, az Aspose.Cells kompatibilis mind a .NET Framework, mind a .NET Core alkalmazásokkal.
+**Bagaimana cara menerapkan beberapa gaya ke sel?**  
+Properti gaya rantai bersama-sama sebelum menerapkannya menggunakan `SetStyle()`.
 
-4. **Bagaimana jika berkas saya tidak tersimpan dengan benar?**
-   - Pastikan Anda memiliki izin yang benar untuk menulis berkas ke disk dan tidak ada kesalahan sintaksis dalam kode Anda.
+**Használhatom az Aspose.Cells-t .NET Core-ral?**  
+Igen, az Aspose.Cells kompatibilis mind a .NET Framework, mind a .NET Core alkalmazásokkal.
 
-5. **Apakah mungkin untuk mengotomatisasi pembuatan laporan Excel menggunakan Aspose.Cells?**
-   - Tentu saja! Aspose.Cells menyediakan kerangka kerja yang tangguh untuk mengotomatiskan berbagai tugas di Excel, termasuk pembuatan laporan.
+**Bagaimana jika berkas saya tidak tersimpan dengan benar?**  
+Pastikan Anda memiliki izin yang benar untuk menulis berkas ke disk dan tidak ada kesalahan sintaksis dalam kode Anda.
+
+**Apakah mungkin untuk mengotomatisasi pembuatan laporan Excel menggunakan Aspose.Cells?**  
+Tentu saja! Aspose.Cells menyediakan kerangka kerja yang tangguh untuk mengotomatiskan berbagai tugas di Excel, termasuk pembuatan laporan.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/net/)

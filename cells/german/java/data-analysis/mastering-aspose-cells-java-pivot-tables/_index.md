@@ -170,16 +170,21 @@ Sie haben nun erfahren, wie Sie mit Aspose.Cells Java bestimmte Zeilen einer Piv
 Bereit zum Ausprobieren? Implementieren Sie diese Lösungen und übernehmen Sie die Kontrolle über Ihr Excel-Datenmanagement!
 
 ## FAQ-Bereich
-1. **Wofür wird Aspose.Cells Java verwendet?**
-   - Es handelt sich um eine Bibliothek zur programmgesteuerten Verwaltung von Excel-Dateien, ideal für die Automatisierung von Datenaufgaben.
-2. **Wie verarbeite ich große Datensätze mit Aspose.Cells?**
-   - Optimieren Sie, indem Sie nicht verwendete Daten löschen und die JVM-Speichereinstellungen konfigurieren.
-3. **Kann ich Aspose.Cells in Nicht-Java-Umgebungen verwenden?**
-   - Es ist für .NET und andere Plattformen verfügbar; dieses Tutorial konzentriert sich jedoch auf Java.
-4. **Was soll ich tun, wenn meine Pivot-Tabelle nicht richtig aktualisiert wird?**
-   - Stellen Sie sicher, dass Ihre Quelldaten aktualisiert sind, und überprüfen Sie die Verbindungseinstellungen der Pivot-Tabelle.
-5. **Wie kann ich die Sortierung der Pivot-Tabelle weiter anpassen?**
-   - Erkunden `PivotField` Methoden zum Festlegen bestimmter Felder und Sortierreihenfolgen entsprechend Ihren Anforderungen.
+
+**Wofür wird Aspose.Cells Java verwendet?**  
+Es handelt sich um eine Bibliothek zur programmgesteuerten Verwaltung von Excel-Dateien, ideal für die Automatisierung von Datenaufgaben.
+
+**Wie verarbeite ich große Datensätze mit Aspose.Cells?**  
+Optimieren Sie, indem Sie nicht verwendete Daten löschen und die JVM-Speichereinstellungen konfigurieren.
+
+**Kann ich Aspose.Cells in Nicht-Java-Umgebungen verwenden?**  
+Es ist für .NET und andere Plattformen verfügbar; dieses Tutorial konzentriert sich jedoch auf Java.
+
+**Was soll ich tun, wenn meine Pivot-Tabelle nicht richtig aktualisiert wird?**  
+Stellen Sie sicher, dass Ihre Quelldaten aktualisiert sind, und überprüfen Sie die Verbindungseinstellungen der Pivot-Tabelle.
+
+**Wie kann ich die Sortierung der Pivot-Tabelle weiter anpassen?**  
+Erkunden `PivotField` Methoden zum Festlegen bestimmter Felder und Sortierreihenfolgen entsprechend Ihren Anforderungen.
 
 ## Ressourcen
 - **Dokumentation:** Zugriff auf ausführliche Anleitungen unter [Asposes Referenz](https://reference.aspose.com/cells/java/).

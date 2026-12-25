@@ -93,16 +93,22 @@ fstream.Close();
 现在您已经学习了如何使用 Aspose.Cells for .NET 高效地将行插入 Excel 工作表。本指南涵盖了库的设置、行插入的实现，并提供了实际应用和性能考量方面的见解。
 **后续步骤：** 探索 Aspose.Cells 的其他功能，例如单元格格式化或数据验证，以进一步增强您的 Excel 自动化功能。
 ## 常见问题解答部分（H2）
-1. **如何使用 Aspose.Cells 处理大型 Excel 文件？**
-   - 使用流技术和批处理操作来有效地管理内存。
-2. **我可以使用 Aspose.Cells 一次插入多行吗？**
-   - 是的，使用 `InsertRows` 同时插入多行的方法。
-3. **如果我的 Excel 文件格式不同（例如 .xlsx）怎么办？**
-   - Aspose.Cells 支持多种格式；只需相应地调整文件路径扩展名和初始化即可。
-4. **我可以插入的行数有限制吗？**
-   - 限制通常取决于系统内存，但 Aspose.Cells 可以通过适当的资源管理有效地处理大文件。
-5. **Excel操作过程中出现异常如何处理？**
-   - 在代码周围实现 try-catch 块以优雅地管理错误并确保正确释放资源。
+
+**如何使用 Aspose.Cells 处理大型 Excel 文件？**  
+使用流技术和批处理操作来有效地管理内存。
+
+**我可以使用 Aspose.Cells 一次插入多行吗？**  
+是的，使用 `InsertRows` 同时插入多行的方法。
+
+**如果我的 Excel 文件格式不同（例如 .xlsx）怎么办？**  
+Aspose.Cells 支持多种格式；只需相应地调整文件路径扩展名和初始化即可。
+
+**我可以插入的行数有限制吗？**  
+限制通常取决于系统内存，但 Aspose.Cells 可以通过适当的资源管理有效地处理大文件。
+
+**Excel操作过程中出现异常如何处理？**  
+在代码周围实现 try-catch 块以优雅地管理错误并确保正确释放资源。
+
 ## 资源
 - [Aspose.Cells for .NET文档](https://reference.aspose.com/cells/net/)
 - [下载 Aspose.Cells for .NET](https://releases.aspose.com/cells/net/)

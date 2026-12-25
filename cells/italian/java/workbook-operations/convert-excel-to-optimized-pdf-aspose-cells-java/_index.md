@@ -127,16 +127,21 @@ Questo passaggio scrive il file PDF ottimizzato nella directory specificata.
 Seguendo questa guida, hai imparato come caricare un file Excel in un `Workbook` e salvalo come PDF ottimizzato utilizzando Aspose.Cells per Java. Queste competenze sono preziose in molti scenari professionali in cui efficienza e qualità sono fondamentali. Pronto a migliorare ulteriormente le tue competenze? Esplora le funzionalità più avanzate di Aspose.Cells!
 
 ## Sezione FAQ
-1. **Qual è la versione minima di JDK richiesta per Aspose.Cells?**
-   - JDK 8 o superiore.
-2. **Come posso ridurre le dimensioni del file PDF utilizzando Aspose.Cells?**
-   - Utilizzo `PdfSaveOptions` con tipi di ottimizzazione come `MINIMUM_SIZE`.
-3. **Aspose.Cells può gestire file Excel complessi con macro?**
-   - Sì, ma per usufruire di tutte le funzionalità potrebbe essere necessaria una licenza a pagamento.
-4. **Esiste un limite al numero di fogli di lavoro che posso convertire in PDF?**
-   - Nessun limite intrinseco, ma le prestazioni possono variare in base alle risorse del sistema.
-5. **Come posso risolvere i problemi relativi al percorso dei file in Aspose.Cells?**
-   - Assicurati che tutte le directory siano specificate correttamente e accessibili dalla tua applicazione Java.
+
+**Qual è la versione minima di JDK richiesta per Aspose.Cells?**  
+JDK 8 o superiore.
+
+**Come posso ridurre le dimensioni del file PDF utilizzando Aspose.Cells?**  
+Utilizzo `PdfSaveOptions` con tipi di ottimizzazione come `MINIMUM_SIZE`.
+
+**Aspose.Cells può gestire file Excel complessi con macro?**  
+Sì, ma per usufruire di tutte le funzionalità potrebbe essere necessaria una licenza a pagamento.
+
+**Esiste un limite al numero di fogli di lavoro che posso convertire in PDF?**  
+Nessun limite intrinseco, ma le prestazioni possono variare in base alle risorse del sistema.
+
+**Come posso risolvere i problemi relativi al percorso dei file in Aspose.Cells?**  
+Assicurati che tutte le directory siano specificate correttamente e accessibili dalla tua applicazione Java.
 
 ## Risorse
 - [Documentazione](https://reference.aspose.com/cells/java/)

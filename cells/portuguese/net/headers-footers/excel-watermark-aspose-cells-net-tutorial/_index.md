@@ -144,16 +144,21 @@ Ao dominar o uso do Aspose.Cells para .NET para adicionar marcas d'água e bloqu
 Explore mais opções de personalização no [Documentação do Aspose.Cells](https://reference.aspose.com/cells/net/) ou tente integrar essas funcionalidades em sistemas maiores que exigem um gerenciamento robusto de documentos.
 
 ## Seção de perguntas frequentes
-1. **Como altero o texto da marca d'água?**
-   - Modifique o segundo parâmetro de `AddTextEffect()` método com o texto desejado.
-2. **Posso usar fontes diferentes para minha marca d'água?**
-   - Sim, especifique qualquer fonte alterando o terceiro parâmetro em `AddTextEffect()`.
-3. **E se meu arquivo do Excel for grande e o carregamento for lento?**
-   - Considere otimizar seu código para carregar apenas partes necessárias da pasta de trabalho ou usar opções de ajuste de desempenho disponíveis no Aspose.Cells.
-4. **É possível remover uma marca d'água mais tarde?**
-   - Sim, você pode excluir formas da coleção de planilhas onde elas residem.
-5. **Como aplico esta solução no processamento em lote?**
-   - Repita em várias pastas de trabalho, aplicando lógica semelhante dentro de loops ou tarefas assíncronas para obter eficiência.
+
+**Como altero o texto da marca d'água?**  
+Modifique o segundo parâmetro de `AddTextEffect()` método com o texto desejado.
+
+**Posso usar fontes diferentes para minha marca d'água?**  
+Sim, especifique qualquer fonte alterando o terceiro parâmetro em `AddTextEffect()`.
+
+**E se meu arquivo do Excel for grande e o carregamento for lento?**  
+Considere otimizar seu código para carregar apenas partes necessárias da pasta de trabalho ou usar opções de ajuste de desempenho disponíveis no Aspose.Cells.
+
+**É possível remover uma marca d'água mais tarde?**  
+Sim, você pode excluir formas da coleção de planilhas onde elas residem.
+
+**Como aplico esta solução no processamento em lote?**  
+Repita em várias pastas de trabalho, aplicando lógica semelhante dentro de loops ou tarefas assíncronas para obter eficiência.
 
 ## Recursos
 - [Documentação do Aspose.Cells](https://reference.aspose.com/cells/net/)

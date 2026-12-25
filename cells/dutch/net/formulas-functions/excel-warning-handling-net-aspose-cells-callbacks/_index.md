@@ -147,20 +147,20 @@ Klaar om je applicatie te verbeteren? Duik dieper in de documentatie van Aspose.
 
 ## FAQ-sectie
 
-1. **Wat is het primaire gebruiksscenario voor IWarningCallback in Aspose.Cells?**
-   - Het wordt gebruikt voor het opvangen en verwerken van waarschuwingen tijdens werkmapbewerkingen, zoals het laden van bestanden met dubbele namen.
+**Wat is het primaire gebruiksscenario voor IWarningCallback in Aspose.Cells?**  
+Het wordt gebruikt voor het opvangen en verwerken van waarschuwingen tijdens werkmapbewerkingen, zoals het laden van bestanden met dubbele namen.
 
-2. **Kan ik meerdere soorten waarschuwingen verwerken?**
-   - Ja, u kunt uw `Warning` methode om verschillende waarschuwingstypen te beheren door controle op verschillende `WarningType` waarden.
+**Kan ik meerdere soorten waarschuwingen verwerken?**  
+Ja, u kunt uw `Warning` methode om verschillende waarschuwingstypen te beheren door controle op verschillende `WarningType` waarden.
 
-3. **Hoe verkrijg ik een tijdelijke licentie voor Aspose.Cells?**
-   - Bezoek de [tijdelijke licentiepagina](https://purchase.aspose.com/temporary-license/) en volg de instructies.
+**Hoe verkrijg ik een tijdelijke licentie voor Aspose.Cells?**  
+Bezoek de [tijdelijke licentiepagina](https://purchase.aspose.com/temporary-license/) en volg de instructies.
 
-4. **Waar moet ik rekening mee houden bij het integreren van deze oplossing in een bestaande applicatie?**
-   - Zorg ervoor dat de foutverwerkings- en registratiemechanismen van uw toepassing compatibel zijn met het waarschuwingsbeheer van Aspose.Cells.
+**Waar moet ik rekening mee houden bij het integreren van deze oplossing in een bestaande applicatie?**  
+Zorg ervoor dat de foutverwerkings- en registratiemechanismen van uw toepassing compatibel zijn met het waarschuwingsbeheer van Aspose.Cells.
 
-5. **Bestaat er een limiet aan het aantal Excel-bestanden dat tegelijkertijd kan worden verwerkt met Aspose.Cells?**
-   - Hoewel er geen inherente limiet is, zijn de prestaties afhankelijk van de systeembronnen en geheugenbeheerpraktijken.
+**Bestaat er een limiet aan het aantal Excel-bestanden dat tegelijkertijd kan worden verwerkt met Aspose.Cells?**  
+Hoewel er geen inherente limiet is, zijn de prestaties afhankelijk van de systeembronnen en geheugenbeheerpraktijken.
 
 ## Bronnen
 

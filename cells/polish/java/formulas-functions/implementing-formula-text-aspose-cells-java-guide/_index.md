@@ -155,20 +155,20 @@ Gotowy, aby przenieść swoje umiejętności automatyzacji arkuszy kalkulacyjnyc
 
 ## Sekcja FAQ
 
-1. **Jak efektywnie obsługiwać duże pliki Excela za pomocą Aspose.Cells?**
-   Zoptymalizuj proces, ładując tylko niezbędne arkusze kalkulacyjne i wykorzystując struktury danych oszczędzające pamięć.
+**Jak efektywnie obsługiwać duże pliki Excela za pomocą Aspose.Cells?**  
+Zoptymalizuj proces, ładując tylko niezbędne arkusze kalkulacyjne i wykorzystując struktury danych oszczędzające pamięć.
 
-2. **Czy mogę użyć `FormulaText` dla komórek zawierających formuły tablicowe?**
-   Tak, `FormulaText` można wyodrębnić tekst zarówno z formuł jednokomórkowych, jak i tablicowych.
+**Czy mogę użyć `FormulaText` dla komórek zawierających formuły tablicowe?**  
+Tak, `FormulaText` można wyodrębnić tekst zarówno z formuł jednokomórkowych, jak i tablicowych.
 
-3. **Jakie są ograniczenia stosowania Aspose.Cells w Javie?**
-   Mimo że jest to potężne narzędzie, należy pamiętać o ograniczeniach licencyjnych, jeśli wdraża się je na dużą skalę bez zakupu pełnej licencji.
+**Jakie są ograniczenia stosowania Aspose.Cells w Javie?**  
+Mimo że jest to potężne narzędzie, należy pamiętać o ograniczeniach licencyjnych, jeśli wdraża się je na dużą skalę bez zakupu pełnej licencji.
 
-4. **Czy można programowo modyfikować tekst formuły?**
-   Tak, możesz ustawić formuły jako ciągi znaków, co umożliwi dynamiczne generowanie i modyfikowanie.
+**Czy można programowo modyfikować tekst formuły?**  
+Tak, możesz ustawić formuły jako ciągi znaków, co umożliwi dynamiczne generowanie i modyfikowanie.
 
-5. **Jak zapewnić zgodność z różnymi wersjami programu Excel?**
-   Aspose.Cells obsługuje wiele formatów Excela; sprawdź obsługę konkretnej wersji w dokumentacji.
+**Jak zapewnić zgodność z różnymi wersjami programu Excel?**  
+Aspose.Cells obsługuje wiele formatów Excela; sprawdź obsługę konkretnej wersji w dokumentacji.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells Java](https://reference.aspose.com/cells/java/)

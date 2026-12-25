@@ -133,20 +133,20 @@ Hãy thử áp dụng các kỹ thuật này vào dự án của bạn để xem
 
 ## Phần Câu hỏi thường gặp
 
-1. **Mục đích của việc đọc hiệu ứng phát sáng từ các hình dạng trong Excel là gì?**
-   - Hiệu ứng phát sáng khi đọc cho phép thao tác theo chương trình, đảm bảo kiểu dáng nhất quán trên các tài liệu.
+**Mục đích của việc đọc hiệu ứng phát sáng từ các hình dạng trong Excel là gì?**  
+Hiệu ứng phát sáng khi đọc cho phép thao tác theo chương trình, đảm bảo kiểu dáng nhất quán trên các tài liệu.
 
-2. **Tôi có thể sử dụng Aspose.Cells mà không cần giấy phép không?**
-   - Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí hoặc giấy phép tạm thời để đánh giá các tính năng của nó.
+**Tôi có thể sử dụng Aspose.Cells mà không cần giấy phép không?**  
+Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí hoặc giấy phép tạm thời để đánh giá các tính năng của nó.
 
-3. **Làm thế nào để xử lý nhiều hình dạng trong một tệp Excel?**
-   - Lặp lại qua `Shapes` bộ sưu tập bài tập và áp dụng logic của bạn vào từng hình dạng.
+**Làm thế nào để xử lý nhiều hình dạng trong một tệp Excel?**  
+Lặp lại qua `Shapes` bộ sưu tập bài tập và áp dụng logic của bạn vào từng hình dạng.
 
-4. **Một số vấn đề thường gặp khi làm việc với Aspose.Cells là gì?**
-   - Đảm bảo rằng bạn đã tham chiếu đúng phiên bản thư viện vì có thể có những thay đổi đột ngột giữa các phiên bản.
+**Một số vấn đề thường gặp khi làm việc với Aspose.Cells là gì?**  
+Đảm bảo rằng bạn đã tham chiếu đúng phiên bản thư viện vì có thể có những thay đổi đột ngột giữa các phiên bản.
 
-5. **Có thể thay đổi hiệu ứng phát sáng sau khi đọc chúng không?**
-   - Có, Aspose.Cells cho phép sửa đổi các thuộc tính hình dạng hiện có, bao gồm cả hiệu ứng phát sáng.
+**Có thể thay đổi hiệu ứng phát sáng sau khi đọc chúng không?**  
+Có, Aspose.Cells cho phép sửa đổi các thuộc tính hình dạng hiện có, bao gồm cả hiệu ứng phát sáng.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/)

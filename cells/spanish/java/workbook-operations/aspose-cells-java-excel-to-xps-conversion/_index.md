@@ -119,16 +119,20 @@ Para explorar más a fondo, considere experimentar con otros formatos de convers
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cuál es la diferencia entre XPS y PDF?**
-   - Ambos son formatos de diseño fijo, pero XPS fue desarrollado por Microsoft mientras que PDF por Adobe.
-2. **¿Puedo convertir varias hojas de un archivo Excel en un solo documento XPS?**
-   - Sí, Aspose.Cells maneja todas las hojas del libro durante la conversión.
-3. **¿Cómo puedo asegurarme de que el XPS convertido mantenga el formato de Excel?**
-   - Aspose.Cells está diseñado para preservar la mayoría de las características de formato durante la conversión.
-4. **¿Hay alguna manera de convertir varios archivos a la vez?**
-   - Implemente un bucle en su aplicación Java para procesar múltiples archivos secuencialmente.
-5. **¿Puedo utilizar este método para grandes conjuntos de datos sin problemas de rendimiento?**
-   - Sí, optimizar el uso de la memoria y utilizar prácticas eficientes de manejo de datos pueden mitigar los problemas de rendimiento.
+**¿Cuál es la diferencia entre XPS y PDF?**  
+Ambos son formatos de diseño fijo, pero XPS fue desarrollado por Microsoft mientras que PDF por Adobe.
+
+**¿Puedo convertir varias hojas de un archivo Excel en un solo documento XPS?**  
+Sí, Aspose.Cells maneja todas las hojas del libro durante la conversión.
+
+**¿Cómo puedo asegurarme de que el XPS convertido mantenga el formato de Excel?**  
+Aspose.Cells está diseñado para preservar la mayoría de las características de formato durante la conversión.
+
+**¿Hay alguna manera de convertir varios archivos a la vez?**  
+Implemente un bucle en su aplicación Java para procesar múltiples archivos secuencialmente.
+
+**¿Puedo utilizar este método para grandes conjuntos de datos sin problemas de rendimiento?**  
+Sí, optimizar el uso de la memoria y utilizar prácticas eficientes de manejo de datos pueden mitigar los problemas de rendimiento.
 
 ## Recursos
 - [Documentación de Aspose.Cells](https://reference.aspose.com/cells/java/)

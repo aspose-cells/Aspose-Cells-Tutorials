@@ -134,16 +134,21 @@ Ora hai imparato come implementare gli avvisi di sostituzione dei font in Aspose
 Pronti a iniziare? Provate a implementare questa soluzione nel vostro prossimo progetto!
 
 ## Sezione FAQ
-1. **Che cos'è un avviso di sostituzione del font?**
-   - Notifica che si verifica quando un font specificato non è disponibile e al suo posto viene utilizzata un'alternativa.
-2. **Perché utilizzare Aspose.Cells per .NET?**
-   - Fornisce strumenti efficaci per manipolare i file Excel e convertirli in altri formati con elevata precisione.
-3. **Posso gestire avvisi diversi dalla sostituzione del font?**
-   - Sì, Aspose.Cells supporta vari tipi di avviso; è possibile estendere il metodo di callback per gestirli in base alle esigenze.
-4. **Come posso ottenere una licenza temporanea per l'accesso completo?**
-   - Richiedi una licenza temporanea su [Il sito web di Aspose](https://purchase.aspose.com/temporary-license/).
-5. **Aspose.Cells è compatibile con tutte le versioni di .NET?**
-   - Sì, supporta vari ambienti .NET; consultare la documentazione per i dettagli specifici sulla compatibilità.
+
+**Che cos'è un avviso di sostituzione del font?**  
+Notifica che si verifica quando un font specificato non è disponibile e al suo posto viene utilizzata un'alternativa.
+
+**Perché utilizzare Aspose.Cells per .NET?**  
+Fornisce strumenti efficaci per manipolare i file Excel e convertirli in altri formati con elevata precisione.
+
+**Posso gestire avvisi diversi dalla sostituzione del font?**  
+Sì, Aspose.Cells supporta vari tipi di avviso; è possibile estendere il metodo di callback per gestirli in base alle esigenze.
+
+**Come posso ottenere una licenza temporanea per l'accesso completo?**  
+Richiedi una licenza temporanea su [Il sito web di Aspose](https://purchase.aspose.com/temporary-license/).
+
+**Aspose.Cells è compatibile con tutte le versioni di .NET?**  
+Sì, supporta vari ambienti .NET; consultare la documentazione per i dettagli specifici sulla compatibilità.
 
 ## Risorse
 - **Documentazione:** [Riferimento Aspose.Cells per .NET](https://reference.aspose.com/cells/net/)

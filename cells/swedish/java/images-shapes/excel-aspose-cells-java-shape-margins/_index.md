@@ -183,20 +183,21 @@ Som nästa steg, överväg att utforska mer avancerade funktioner i Aspose.Cells
 **Agera**Försök att implementera dessa tekniker i dina projekt idag!
 
 ## Vanliga frågor (H2)
-1. **Hur kontrollerar jag vilken version av Aspose.Cells som är installerad?**
-   - Använda `CellsHelper.getVersion()` för att visa den aktuella biblioteksversionen.
 
-2. **Kan jag justera marginaler för alla former i en arbetsbok samtidigt?**
-   - Ja, iterera igenom varje kalkylblad och få åtkomst till dess former med hjälp av loopar.
+**Hur kontrollerar jag vilken version av Aspose.Cells som är installerad?**  
+Använda `CellsHelper.getVersion()` för att visa den aktuella biblioteksversionen.
 
-3. **Vilka är några vanliga problem när man ställer in formmarginaler?**
-   - Se till att sökvägarna är korrekta och att arbetsboken är korrekt laddad för att undvika `FileNotFoundException`.
+**Kan jag justera marginaler för alla former i en arbetsbok samtidigt?**  
+Ja, iterera igenom varje kalkylblad och få åtkomst till dess former med hjälp av loopar.
 
-4. **Är det möjligt att automatisera den här processen för flera filer?**
-   - Använd absolut Javas fil-I/O-funktioner för att iterera genom kataloger med Excel-filer.
+**Vilka är några vanliga problem när man ställer in formmarginaler?**  
+Se till att sökvägarna är korrekta och att arbetsboken är korrekt laddad för att undvika `FileNotFoundException`.
 
-5. **Hur kan jag bidra till Aspose.Cells utveckling eller få hjälp?**
-   - Engagera dig i samhället på deras [supportforum](https://forum.aspose.com/c/cells/9) för hjälp och bidrag.
+**Är det möjligt att automatisera den här processen för flera filer?**  
+Använd absolut Javas fil-I/O-funktioner för att iterera genom kataloger med Excel-filer.
+
+**Hur kan jag bidra till Aspose.Cells utveckling eller få hjälp?**  
+Engagera dig i samhället på deras [supportforum](https://forum.aspose.com/c/cells/9) för hjälp och bidrag.
 
 ## Resurser
 - **Dokumentation**Utforska detaljerade guider på [Aspose.Cells Java-dokumentation](https://reference.aspose.com/cells/java/)

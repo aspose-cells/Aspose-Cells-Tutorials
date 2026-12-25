@@ -157,16 +157,21 @@ Dengan mengintegrasikan fitur-fitur ini, Anda telah meningkatkan kemampuan aplik
 **Következő lépések:** Pelajari lebih dalam dokumentasi API yang luas dan bereksperimen dengan fitur lain seperti pembuatan bagan atau alat analisis data.
 
 ## GYIK szekció
-1. **Untuk apa Aspose.Cells for Java digunakan?**
-   - Ini terutama digunakan untuk membuat, memodifikasi, dan mengonversi file Excel dalam aplikasi Java.
-2. **Bagaimana cara menghindari halaman kosong saat menyimpan sebagai PDF?**
-   - Használd a `setOutputBlankPageWhenNothingToPrint(false)` pilihan di `PdfSaveOptions`.
-3. **Bisakah Aspose.Cells menangani kumpulan data besar secara efisien?**
-   - Ya, ini dioptimalkan untuk kinerja, tetapi selalu pertimbangkan praktik manajemen memori.
-4. **Apakah ada biaya untuk menggunakan Aspose.Cells untuk Java?**
-   - Uji coba gratis tersedia; pembelian atau lisensi sementara dapat diperoleh dari situs web Aspose.
-5. **Bagaimana cara mengintegrasikan Aspose.Cells dengan sistem lain?**
-   - Anda dapat menggunakan fitur API yang luas untuk terhubung dengan basis data, layanan web, dan banyak lagi.
+
+**Untuk apa Aspose.Cells for Java digunakan?**  
+Ini terutama digunakan untuk membuat, memodifikasi, dan mengonversi file Excel dalam aplikasi Java.
+
+**Bagaimana cara menghindari halaman kosong saat menyimpan sebagai PDF?**  
+Használd a `setOutputBlankPageWhenNothingToPrint(false)` pilihan di `PdfSaveOptions`.
+
+**Bisakah Aspose.Cells menangani kumpulan data besar secara efisien?**  
+Ya, ini dioptimalkan untuk kinerja, tetapi selalu pertimbangkan praktik manajemen memori.
+
+**Apakah ada biaya untuk menggunakan Aspose.Cells untuk Java?**  
+Uji coba gratis tersedia; pembelian atau lisensi sementara dapat diperoleh dari situs web Aspose.
+
+**Bagaimana cara mengintegrasikan Aspose.Cells dengan sistem lain?**  
+Anda dapat menggunakan fitur API yang luas untuk terhubung dengan basis data, layanan web, dan banyak lagi.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

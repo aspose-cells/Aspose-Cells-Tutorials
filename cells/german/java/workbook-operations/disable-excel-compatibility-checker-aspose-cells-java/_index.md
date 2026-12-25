@@ -109,16 +109,21 @@ In dieser Anleitung haben Sie gelernt, wie Sie die Kompatibilitätsprüfung mit 
 - Integrieren Sie Aspose.Cells in ein größeres Java-Projekt, um Excel-Vorgänge zu automatisieren.
 
 ## FAQ-Bereich
-1. **Was ist der Kompatibilitätsprüfer in Excel?**
-   - Es warnt Benutzer vor möglichen Problemen, wenn eine in neueren Versionen erstellte Excel-Datei in älteren Versionen geöffnet wird.
-2. **Welche Auswirkungen hat die Deaktivierung auf meine Dateien?**
-   - Durch die Deaktivierung werden Warnungen verhindert, nicht unterstützte Funktionen werden jedoch nicht entfernt, was bei Verwendung zu Fehlern führen kann.
-3. **Kann ich nach dem Deaktivieren der Kompatibilitätsprüfung weiterhin andere Aspose.Cells-Funktionen verwenden?**
-   - Ja, diese Einstellung wirkt sich nur auf Kompatibilitätsprüfungen aus und nicht auf den Zugriff auf andere Funktionen.
-4. **Gibt es einen Leistungsunterschied, wenn die Kompatibilitätsprüfung deaktiviert ist?**
-   - Durch Deaktivieren kann die Leistung leicht verbessert werden, indem zusätzliche Prüfungen beim Speichern/Laden von Dateien übersprungen werden.
-5. **Benötige ich eine Lizenz für alle Aspose.Cells-Funktionen?**
-   - Um erweiterte Funktionen ohne Einschränkungen nutzen zu können, ist eine temporäre oder Volllizenz erforderlich.
+
+**Was ist der Kompatibilitätsprüfer in Excel?**  
+Es warnt Benutzer vor möglichen Problemen, wenn eine in neueren Versionen erstellte Excel-Datei in älteren Versionen geöffnet wird.
+
+**Welche Auswirkungen hat die Deaktivierung auf meine Dateien?**  
+Durch die Deaktivierung werden Warnungen verhindert, nicht unterstützte Funktionen werden jedoch nicht entfernt, was bei Verwendung zu Fehlern führen kann.
+
+**Kann ich nach dem Deaktivieren der Kompatibilitätsprüfung weiterhin andere Aspose.Cells-Funktionen verwenden?**  
+Ja, diese Einstellung wirkt sich nur auf Kompatibilitätsprüfungen aus und nicht auf den Zugriff auf andere Funktionen.
+
+**Gibt es einen Leistungsunterschied, wenn die Kompatibilitätsprüfung deaktiviert ist?**  
+Durch Deaktivieren kann die Leistung leicht verbessert werden, indem zusätzliche Prüfungen beim Speichern/Laden von Dateien übersprungen werden.
+
+**Benötige ich eine Lizenz für alle Aspose.Cells-Funktionen?**  
+Um erweiterte Funktionen ohne Einschränkungen nutzen zu können, ist eine temporäre oder Volllizenz erforderlich.
 
 ## Ressourcen
 - [Aspose.Cells Java-Dokumentation](https://reference.aspose.com/cells/java/)

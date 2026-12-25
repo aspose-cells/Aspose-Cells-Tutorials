@@ -157,16 +157,22 @@ wb.save(outDir + "/ModifyPivotTableQuickStyle_out.xlsx");
 通过本指南，您学习了如何使用 Aspose.Cells for Java 增强您的 Excel 报表。这些技术可以提升您的数据演示的清晰度和视觉吸引力，使其更具洞察力和专业性。
 **后续步骤：** 通过将这些样式集成到您自己的项目中或使用 Aspose.Cells 库中提供的其他自定义功能进行扩展来进行实验。
 ## 常见问题解答部分
-1. **我怎样才能更改字体大小和颜色？**
-   - 利用 `style.getFont().setSize(int size)` 调整字体大小以及设置颜色。
-2. **我可以一次将这些样式应用于多个数据透视表吗？**
-   - 是的，遍历工作表中的所有数据透视表并以编程方式应用所需的样式。
-3. **使用 Aspose.Cells 管理大型 Excel 文件有哪些最佳实践？**
-   - 仅将必要的数据加载到内存中，如果可用则使用流式 API，并定期清除未使用的对象。
-4. **是否可以将样式化的 Excel 文件导出为 PDF 或图像？**
-   - 当然，Aspose.Cells 支持将样式文档直接导出为 PDF 和图像文件等格式。
-5. **我可以在批处理过程中自动进行造型吗？**
-   - 是的，使用 Aspose.Cells 可以高效地编写跨多个文件的样式脚本，从而提高工作效率。
+
+**我怎样才能更改字体大小和颜色？**  
+利用 `style.getFont().setSize(int size)` 调整字体大小以及设置颜色。
+
+**我可以一次将这些样式应用于多个数据透视表吗？**  
+是的，遍历工作表中的所有数据透视表并以编程方式应用所需的样式。
+
+**使用 Aspose.Cells 管理大型 Excel 文件有哪些最佳实践？**  
+仅将必要的数据加载到内存中，如果可用则使用流式 API，并定期清除未使用的对象。
+
+**是否可以将样式化的 Excel 文件导出为 PDF 或图像？**  
+当然，Aspose.Cells 支持将样式文档直接导出为 PDF 和图像文件等格式。
+
+**我可以在批处理过程中自动进行造型吗？**  
+是的，使用 Aspose.Cells 可以高效地编写跨多个文件的样式脚本，从而提高工作效率。
+
 ## 资源
 - [Aspose.Cells文档](https://reference.aspose.com/cells/java/)
 - [下载 Aspose.Cells for Java](https://releases.aspose.com/cells/java)

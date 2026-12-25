@@ -172,20 +172,20 @@ Para seguir explorando lo que ofrece Aspose.Cells, considere explorar funciones 
 
 ## Sección de preguntas frecuentes
 
-1. **¿Puedo utilizar formato HTML para filas o columnas enteras?**
-   - Si bien las celdas individuales admiten HTML, puedes aplicar estilos a varias celdas usando rangos de celdas.
+**¿Puedo utilizar formato HTML para filas o columnas enteras?**  
+Si bien las celdas individuales admiten HTML, puedes aplicar estilos a varias celdas usando rangos de celdas.
 
-2. **¿Qué tipos de etiquetas HTML admite Aspose.Cells?**
-   - Se admiten estilos de texto básicos y propiedades de fuente, como negrita, cursiva, subrayado, color y familia.
+**¿Qué tipos de etiquetas HTML admite Aspose.Cells?**  
+Se admiten estilos de texto básicos y propiedades de fuente, como negrita, cursiva, subrayado, color y familia.
 
-3. **¿Es posible fusionar celdas con formato enriquecido en Excel?**
-   - Sí, puedes fusionar celdas usando el `Merge` método en un rango de celdas antes de aplicar estilos HTML.
+**¿Es posible fusionar celdas con formato enriquecido en Excel?**  
+Sí, puedes fusionar celdas usando el `Merge` método en un rango de celdas antes de aplicar estilos HTML.
 
-4. **¿Cómo puedo manejar archivos grandes de Excel de manera eficiente con Aspose.Cells?**
-   - Utilice técnicas de procesamiento de datos eficientes y aproveche las funciones de optimización de memoria de Aspose.Cells para libros de trabajo grandes.
+**¿Cómo puedo manejar archivos grandes de Excel de manera eficiente con Aspose.Cells?**  
+Utilice técnicas de procesamiento de datos eficientes y aproveche las funciones de optimización de memoria de Aspose.Cells para libros de trabajo grandes.
 
-5. **¿Puedo aplicar formato condicional junto con texto HTML en las celdas?**
-   - El formato condicional se puede aplicar por separado de los estilos HTML, lo que permite utilizar ambos de manera efectiva.
+**¿Puedo aplicar formato condicional junto con texto HTML en las celdas?**  
+El formato condicional se puede aplicar por separado de los estilos HTML, lo que permite utilizar ambos de manera efectiva.
 
 ## Recursos
 

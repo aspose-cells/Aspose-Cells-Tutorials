@@ -142,16 +142,21 @@ Anda telah mempelajari cara menyiapkan dan menggunakan Aspose.Cells untuk Java g
 Siap untuk memulai? Terapkan langkah-langkah ini dalam proyek Anda dan lihat bagaimana Aspose.Cells meningkatkan kemampuan pemrosesan data Anda!
 
 ## GYIK szekció
-1. **Apa itu file FODS, dan mengapa menggunakan Aspose.Cells untuk Java untuk membukanya?**
-   - File FODS adalah format yang digunakan untuk menyimpan data terstruktur. Aspose.Cells menyediakan dukungan yang kuat untuk membuka file-file ini dalam Java.
-2. **Bisakah saya memproses file FODS besar secara efisien dengan Aspose.Cells?**
-   - Ya, dengan mengikuti praktik terbaik untuk manajemen memori dan opsi pemuatan yang efisien.
-3. **Apakah saya perlu membeli Aspose.Cells untuk menggunakannya selama masa uji coba?**
-   - Tidak, Anda dapat mengunduh uji coba gratis dari situs web Aspose.
-4. **Bagaimana cara menangani kesalahan saat membuka berkas FODS?**
-   - Periksa jalur berkas Anda dan pastikan Anda menggunakan versi pustaka yang kompatibel.
-5. **Fitur lain apa yang ditawarkan Aspose.Cells untuk pengembang Java?**
-   - Selain membuka berkas, ia mendukung manipulasi data, konversi ke berbagai format, dan banyak lagi.
+
+**Apa itu file FODS, dan mengapa menggunakan Aspose.Cells untuk Java untuk membukanya?**  
+File FODS adalah format yang digunakan untuk menyimpan data terstruktur. Aspose.Cells menyediakan dukungan yang kuat untuk membuka file-file ini dalam Java.
+
+**Bisakah saya memproses file FODS besar secara efisien dengan Aspose.Cells?**  
+Ya, dengan mengikuti praktik terbaik untuk manajemen memori dan opsi pemuatan yang efisien.
+
+**Apakah saya perlu membeli Aspose.Cells untuk menggunakannya selama masa uji coba?**  
+Tidak, Anda dapat mengunduh uji coba gratis dari situs web Aspose.
+
+**Bagaimana cara menangani kesalahan saat membuka berkas FODS?**  
+Periksa jalur berkas Anda dan pastikan Anda menggunakan versi pustaka yang kompatibel.
+
+**Fitur lain apa yang ditawarkan Aspose.Cells untuk pengembang Java?**  
+Selain membuka berkas, ia mendukung manipulasi data, konversi ke berbagai format, dan banyak lagi.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/java/)

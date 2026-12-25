@@ -181,20 +181,20 @@ I den här handledningen har du lärt dig hur du använder Aspose.Cells för Jav
 
 ## FAQ-sektion
 
-1. **Hur installerar jag Aspose.Cells för en annan projekttyp?**
-   - Se installationsguiderna för Maven/Gradle och justera enligt ditt byggverktyg.
+**Hur installerar jag Aspose.Cells för en annan projekttyp?**  
+Se installationsguiderna för Maven/Gradle och justera enligt ditt byggverktyg.
 
-2. **Kan jag exportera datastaplar till andra format än PNG?**
-   - Ja, ändra `ImageOrPrintOptions` för att använda andra bildtyper som stöds, som JPEG eller BMP.
+**Kan jag exportera datastaplar till andra format än PNG?**  
+Ja, ändra `ImageOrPrintOptions` för att använda andra bildtyper som stöds, som JPEG eller BMP.
 
-3. **Vilka alternativ finns det om Aspose.Cells är för dyrt?**
-   - Överväg öppen källkodsbibliotek som Apache POI för grundläggande Excel-manipulationsbehov.
+**Vilka alternativ finns det om Aspose.Cells är för dyrt?**  
+Överväg öppen källkodsbibliotek som Apache POI för grundläggande Excel-manipulationsbehov.
 
-4. **Hur felsöker jag problem med synligheten av datafältet?**
-   - Se till att cellområdet som anges för villkorsstyrd formatering är korrekt justerat och innehåller numeriska värden.
+**Hur felsöker jag problem med synligheten av datafältet?**  
+Se till att cellområdet som anges för villkorsstyrd formatering är korrekt justerat och innehåller numeriska värden.
 
-5. **Kan jag använda flera typer av villkorsstyrd formatering?**
-   - Absolut, Aspose.Cells stöder stapling av olika format på samma cell eller område.
+**Kan jag använda flera typer av villkorsstyrd formatering?**  
+Absolut, Aspose.Cells stöder stapling av olika format på samma cell eller område.
 
 ## Resurser
 

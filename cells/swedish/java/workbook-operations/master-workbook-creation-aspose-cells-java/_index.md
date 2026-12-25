@@ -138,16 +138,21 @@ När du arbetar med stora datamängder, tänk på följande:
 Du har nu bemästrat hur du skapar och utformar Excel-arbetsböcker med Aspose.Cells för Java. Genom att följa dessa steg kan du automatisera och förbättra dina Excel-filhanteringsuppgifter effektivt. För att utforska mer om vad Aspose.Cells har att erbjuda, dyk ner i dokumentationen eller prova några avancerade funktioner som att skapa diagram och pivottabeller.
 
 ## FAQ-sektion
-1. **Hur ställer jag in upphöjd text istället för nedsänkt?**
-   - Använda `font.setSuperscript(true);` i stället för `setSubscript()`.
-2. **Kan Aspose.Cells hantera stora Excel-filer effektivt?**
-   - Ja, den är optimerad för att hantera stora datamängder med minimalt minnesutrymme.
-3. **Finns det ett sätt att tillämpa villkorsstyrd formatering med Aspose.Cells Java?**
-   - Ja, Aspose.Cells stöder villkorsstyrd formatering, vilket gör att du kan dynamiskt formatera celler baserat på deras värden.
-4. **Hur kan jag spara arbetsboken i olika format?**
-   - Använda `workbook.save("path/to/file", SaveFormat.XLSX);` där `SaveFormat` anger önskat format.
-5. **Kan Aspose.Cells integreras med Java-ramverk som Spring eller Hibernate?**
-   - Absolut, den integreras sömlöst i alla Java-baserade applikationsmiljöer.
+
+**Hur ställer jag in upphöjd text istället för nedsänkt?**  
+Använda `font.setSuperscript(true);` i stället för `setSubscript()`.
+
+**Kan Aspose.Cells hantera stora Excel-filer effektivt?**  
+Ja, den är optimerad för att hantera stora datamängder med minimalt minnesutrymme.
+
+**Finns det ett sätt att tillämpa villkorsstyrd formatering med Aspose.Cells Java?**  
+Ja, Aspose.Cells stöder villkorsstyrd formatering, vilket gör att du kan dynamiskt formatera celler baserat på deras värden.
+
+**Hur kan jag spara arbetsboken i olika format?**  
+Använda `workbook.save("path/to/file", SaveFormat.XLSX);` där `SaveFormat` anger önskat format.
+
+**Kan Aspose.Cells integreras med Java-ramverk som Spring eller Hibernate?**  
+Absolut, den integreras sömlöst i alla Java-baserade applikationsmiljöer.
 
 ## Resurser
 - **Dokumentation**: [Aspose.Cells för Java-referens](https://reference.aspose.com/cells/java/)

@@ -130,16 +130,21 @@ Megtanultad, hogyan használhatod az Aspose.Cells for .NET-et Excel-fájlok megn
 **Próbáld meg megvalósítani ezt a megoldást a következő projektedben!**
 
 ## GYIK szekció
-1. **Mi a különbség az Excel fájlok és a szövegfájlok C#-ban történő olvasása között?**
-   - Az Excel-fájlok olvasása cellaadatok és képletek elemzését foglalja magában, míg a szövegfájlok egyszerű karakterláncokként kerülnek feldolgozásra.
-2. **Az Aspose.Cells hatékonyan tudja kezelni a nagy Excel fájlokat?**
-   - Igen, teljesítményre van optimalizálva, és lehetőség van adott munkalapokkal vagy cellákkal való munkára.
-3. **Mire van szükségem ahhoz, hogy elkezdhessem használni az Aspose.Cells-t a projektemben?**
-   - Telepítse a csomagot a NuGet segítségével, és győződjön meg arról, hogy van beállítva egy .NET környezet.
-4. **Vannak-e költségek az Aspose.Cells használatának?**
-   - Ingyenes próbaverzió érhető el, de a teljes funkciók használatához licenc vásárlása vagy ideiglenes licenc beszerzése szükséges.
-5. **Hogyan kezelhetem a hibákat fájlok Aspose.Cells segítségével történő megnyitásakor?**
-   - Használj try-catch blokkokat a kivételek kezelésére, és biztosítsd, hogy az alkalmazásod szabályosan tudja kezelni a fájlhozzáférési problémákat.
+
+**Mi a különbség az Excel fájlok és a szövegfájlok C#-ban történő olvasása között?**  
+Az Excel-fájlok olvasása cellaadatok és képletek elemzését foglalja magában, míg a szövegfájlok egyszerű karakterláncokként kerülnek feldolgozásra.
+
+**Az Aspose.Cells hatékonyan tudja kezelni a nagy Excel fájlokat?**  
+Igen, teljesítményre van optimalizálva, és lehetőség van adott munkalapokkal vagy cellákkal való munkára.
+
+**Mire van szükségem ahhoz, hogy elkezdhessem használni az Aspose.Cells-t a projektemben?**  
+Telepítse a csomagot a NuGet segítségével, és győződjön meg arról, hogy van beállítva egy .NET környezet.
+
+**Vannak-e költségek az Aspose.Cells használatának?**  
+Ingyenes próbaverzió érhető el, de a teljes funkciók használatához licenc vásárlása vagy ideiglenes licenc beszerzése szükséges.
+
+**Hogyan kezelhetem a hibákat fájlok Aspose.Cells segítségével történő megnyitásakor?**  
+Használj try-catch blokkokat a kivételek kezelésére, és biztosítsd, hogy az alkalmazásod szabályosan tudja kezelni a fájlhozzáférési problémákat.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/net/)

@@ -209,16 +209,20 @@ Ontdek de extra mogelijkheden van Aspose.Cells door het te integreren met andere
 
 ## FAQ-sectie
 
-1. **Wat is de beste manier om watermerken op meerdere werkbladen toe te passen?**
-   - Herhaal elk werkblad met behulp van een lus en pas het watermerk toe zoals in de afbeelding is weergegeven.
-2. **Kan ik het lettertype of de lettergrootte in WordArt wijzigen?**
-   - Ja, pas de parameters aan in `addTextEffect` voor aangepaste lettertypen en -grootten.
-3. **Hoe ga ik om met uitzonderingen bij het opslaan van bestanden?**
-   - Gebruik try-catch-blokken om mogelijke I/O-fouten in bestanden te beheren tijdens opslagbewerkingen.
-4. **Is het mogelijk om watermerken te gebruiken zonder evaluatiebeperkingen?**
-   - Ja, u moet een geldige licentie gebruiken zoals beschreven in het installatiegedeelte.
-5. **Waar kan ik meer voorbeelden van Aspose.Cells-functies vinden?**
-   - Bezoek [Aspose's documentatie](https://reference.aspose.com/cells/java/) voor uitgebreide handleidingen en API-referenties.
+**Wat is de beste manier om watermerken op meerdere werkbladen toe te passen?**  
+Herhaal elk werkblad met behulp van een lus en pas het watermerk toe zoals in de afbeelding is weergegeven.
+
+**Kan ik het lettertype of de lettergrootte in WordArt wijzigen?**  
+Ja, pas de parameters aan in `addTextEffect` voor aangepaste lettertypen en -grootten.
+
+**Hoe ga ik om met uitzonderingen bij het opslaan van bestanden?**  
+Gebruik try-catch-blokken om mogelijke I/O-fouten in bestanden te beheren tijdens opslagbewerkingen.
+
+**Is het mogelijk om watermerken te gebruiken zonder evaluatiebeperkingen?**  
+Ja, u moet een geldige licentie gebruiken zoals beschreven in het installatiegedeelte.
+
+**Waar kan ik meer voorbeelden van Aspose.Cells-functies vinden?**  
+Bezoek [Aspose's documentatie](https://reference.aspose.com/cells/java/) voor uitgebreide handleidingen en API-referenties.
 
 ## Bronnen
 

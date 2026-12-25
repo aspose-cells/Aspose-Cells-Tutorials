@@ -143,16 +143,21 @@ Como próximos pasos, considere explorar las funciones adicionales que ofrece As
 **Llamada a la acción**¡Pruebe implementar esta solución en sus proyectos hoy y vea cómo mejora sus capacidades de presentación de datos!
 
 ## Sección de preguntas frecuentes
-1. **¿Qué versiones de Java son compatibles con Aspose.Cells?**
-   - Se recomienda JDK 8 o posterior para un rendimiento óptimo.
-2. **¿Puedo aplicar formato 3D a todos los tipos de formas?**
-   - Sí, la mayoría de las formas en Excel admiten efectos tridimensionales.
-3. **¿Cómo puedo manejar archivos grandes de Excel sin tener problemas de memoria?**
-   - Utilice la API de transmisión y garantice una gestión eficiente de objetos.
-4. **¿Hay alguna manera de revertir los cambios de formato 3D fácilmente?**
-   - Puede restablecer las propiedades o cargar un archivo de respaldo original para una reversión rápida.
-5. **¿Puede Aspose.Cells integrarse con otras bibliotecas Java?**
-   - Sí, funciona perfectamente con varios marcos y bibliotecas de Java.
+
+**¿Qué versiones de Java son compatibles con Aspose.Cells?**  
+Se recomienda JDK 8 o posterior para un rendimiento óptimo.
+
+**¿Puedo aplicar formato 3D a todos los tipos de formas?**  
+Sí, la mayoría de las formas en Excel admiten efectos tridimensionales.
+
+**¿Cómo puedo manejar archivos grandes de Excel sin tener problemas de memoria?**  
+Utilice la API de transmisión y garantice una gestión eficiente de objetos.
+
+**¿Hay alguna manera de revertir los cambios de formato 3D fácilmente?**  
+Puede restablecer las propiedades o cargar un archivo de respaldo original para una reversión rápida.
+
+**¿Puede Aspose.Cells integrarse con otras bibliotecas Java?**  
+Sí, funciona perfectamente con varios marcos y bibliotecas de Java.
 
 ## Recursos
 - [Documentación de Aspose.Cells](https://reference.aspose.com/cells/java/)

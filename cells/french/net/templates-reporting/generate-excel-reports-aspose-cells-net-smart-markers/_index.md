@@ -190,16 +190,21 @@ Dans ce tutoriel, vous avez appris à exploiter Aspose.Cells pour .NET avec des 
 **Prochaines étapes :** Explorez des fonctionnalités plus avancées comme la création de graphiques et de tableaux croisés dynamiques avec Aspose.Cells. Expérimentez en intégrant la solution à des projets plus vastes pour voir comment elle s'intègre à vos workflows de traitement de données.
 
 ## Section FAQ
-1. **Que sont les marqueurs intelligents ?**
-   - Les marqueurs intelligents sont des espaces réservés dans les feuilles Excel qui se lient automatiquement aux sources de données, simplifiant ainsi la génération de rapports.
-2. **Puis-je utiliser Aspose.Cells gratuitement ?**
-   - Vous pouvez commencer avec un essai gratuit, mais vous aurez besoin d'une licence pour une utilisation à long terme et des fonctionnalités supplémentaires.
-3. **Comment mettre à jour ma bibliothèque Aspose.Cells ?**
-   - Utilisez NuGet Package Manager pour mettre à jour votre package vers la dernière version.
-4. **Que dois-je prendre en compte lorsque je travaille avec de grands ensembles de données ?**
-   - Optimisez l'utilisation de la mémoire en traitant les données par blocs et en supprimant les objets du classeur après utilisation.
-5. **Les marqueurs intelligents peuvent-ils être utilisés avec d’autres langages de programmation ?**
-   - Oui, Aspose.Cells prend en charge plusieurs plates-formes, notamment Java et Python, pour des fonctionnalités similaires.
+
+**Que sont les marqueurs intelligents ?**  
+Les marqueurs intelligents sont des espaces réservés dans les feuilles Excel qui se lient automatiquement aux sources de données, simplifiant ainsi la génération de rapports.
+
+**Puis-je utiliser Aspose.Cells gratuitement ?**  
+Vous pouvez commencer avec un essai gratuit, mais vous aurez besoin d'une licence pour une utilisation à long terme et des fonctionnalités supplémentaires.
+
+**Comment mettre à jour ma bibliothèque Aspose.Cells ?**  
+Utilisez NuGet Package Manager pour mettre à jour votre package vers la dernière version.
+
+**Que dois-je prendre en compte lorsque je travaille avec de grands ensembles de données ?**  
+Optimisez l'utilisation de la mémoire en traitant les données par blocs et en supprimant les objets du classeur après utilisation.
+
+**Les marqueurs intelligents peuvent-ils être utilisés avec d’autres langages de programmation ?**  
+Oui, Aspose.Cells prend en charge plusieurs plates-formes, notamment Java et Python, pour des fonctionnalités similaires.
 
 ## Ressources
 - [Documentation Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

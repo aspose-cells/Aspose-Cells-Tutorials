@@ -116,16 +116,21 @@ You've now learned how to extract fonts from an Excel workbook using Aspose.Cell
 **Next Steps**: Try applying this knowledge in a project of your own to see the benefits firsthand!
 
 ## FAQ Section
-1. **What is Aspose.Cells for .NET?**
-   - A comprehensive library to manipulate Excel files programmatically within .NET applications.
-2. **Can I use Aspose.Cells with other programming languages?**
-   - Yes, Aspose offers libraries for Java, Python, and more. Check their documentation for details.
-3. **What are the system requirements for using Aspose.Cells?**
-   - Requires a compatible .NET environment (Framework or Core) installed on your machine.
-4. **How can I handle large Excel files efficiently with Aspose.Cells?**
-   - Utilize memory-efficient methods and dispose of objects when not needed to optimize performance.
-5. **Is there support for extracting images along with fonts?**
-   - Yes, Aspose.Cells provides extensive features for managing all workbook elements, including images.
+
+**What is Aspose.Cells for .NET?**  
+A comprehensive library to manipulate Excel files programmatically within .NET applications.
+
+**Can I use Aspose.Cells with other programming languages?**  
+Yes, Aspose offers libraries for Java, Python, and more. Check their documentation for details.
+
+**What are the system requirements for using Aspose.Cells?**  
+Requires a compatible .NET environment (Framework or Core) installed on your machine.
+
+**How can I handle large Excel files efficiently with Aspose.Cells?**  
+Utilize memory-efficient methods and dispose of objects when not needed to optimize performance.
+
+**Is there support for extracting images along with fonts?**  
+Yes, Aspose.Cells provides extensive features for managing all workbook elements, including images.
 
 ## Resources
 - [Aspose.Cells Documentation](https://reference.aspose.com/cells/net/)

@@ -158,16 +158,21 @@ cell.SetStyle(st);
 **后续步骤**：尝试在您的项目中实施此解决方案并对其进行定制以满足您的特定需求。
 
 ## 常见问题解答部分
-1. **什么是 Aspose.Cells for .NET？**
-   - 允许在 .NET 应用程序内操作和转换 Excel 文件的库。
-2. **如何安装 Aspose.Cells？**
-   - 使用 NuGet 包管理器或 .NET CLI，如上所示。
-3. **我可以将此功能与旧版本的 .NET 一起使用吗？**
-   - 通过检查库的系统要求来确保兼容性。
-4. **如果我的默认字体不受所有系统支持怎么办？**
-   - 将使用指定的默认字体，确保跨平台的一致性。
-5. **在哪里可以找到有关 Aspose.Cells 的更多资源和支持？**
-   - 参考 [Aspose 文档](https://reference.aspose.com/cells/net/) 或 [支持论坛](https://forum。aspose.com/c/cells/9).
+
+**什么是 Aspose.Cells for .NET？**  
+允许在 .NET 应用程序内操作和转换 Excel 文件的库。
+
+**如何安装 Aspose.Cells？**  
+使用 NuGet 包管理器或 .NET CLI，如上所示。
+
+**我可以将此功能与旧版本的 .NET 一起使用吗？**  
+通过检查库的系统要求来确保兼容性。
+
+**如果我的默认字体不受所有系统支持怎么办？**  
+将使用指定的默认字体，确保跨平台的一致性。
+
+**在哪里可以找到有关 Aspose.Cells 的更多资源和支持？**  
+参考 [Aspose 文档](https://reference.aspose.com/cells/net/) 或 [支持论坛](https://forum。aspose.com/c/cells/9).
 
 ## 资源
 - **文档**： [Aspose.Cells .NET参考](https://reference.aspose.com/cells/net/)

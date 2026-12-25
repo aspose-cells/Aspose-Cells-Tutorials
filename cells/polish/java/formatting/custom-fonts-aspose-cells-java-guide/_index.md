@@ -182,14 +182,14 @@ Zachęcamy do wypróbowania tych rozwiązań w swoich projektach. Jeśli masz ja
 
 ## Sekcja FAQ
 
-1. **Jak uzyskać tymczasową licencję?**
-   - Odwiedzać [Strona tymczasowej licencji Aspose](https://purchase.aspose.com/temporary-license/) i postępuj zgodnie z instrukcjami, aby poprosić o bezpłatny okres próbny.
+**Jak uzyskać tymczasową licencję?**  
+Odwiedzać [Strona tymczasowej licencji Aspose](https://purchase.aspose.com/temporary-license/) i postępuj zgodnie z instrukcjami, aby poprosić o bezpłatny okres próbny.
 
-2. **Czy mogę używać niestandardowych czcionek w plikach Excela bez zapisywania ich w formacie PDF?**
-   - Tak, niestandardowych czcionek można używać bezpośrednio w skoroszytach programu Excel w celu renderowania.
+**Czy mogę używać niestandardowych czcionek w plikach Excela bez zapisywania ich w formacie PDF?**  
+Tak, niestandardowych czcionek można używać bezpośrednio w skoroszytach programu Excel w celu renderowania.
 
-3. **Co zrobić, jeśli katalog moich niestandardowych czcionek jest niepoprawny?**
-   - Upewnij się, że ścieżka jest prawidłowa; w przeciwnym razie mogą zostać użyte domyślne czcionki, co może prowadzić do niespójności.
+**Co zrobić, jeśli katalog moich niestandardowych czcionek jest niepoprawny?**  
+Upewnij się, że ścieżka jest prawidłowa; w przeciwnym razie mogą zostać użyte domyślne czcionki, co może prowadzić do niespójności.
 
-4. **Jak zaktualizować Aspose.Cells w Maven?**
-   - Zmień numer wersji w swoim `pom.xml` plik do najnowszej wersji i odśwież zależności.
+**Jak zaktualizować Aspose.Cells w Maven?**  
+Zmień numer wersji w swoim `pom.xml` plik do najnowszej wersji i odśwież zależności.

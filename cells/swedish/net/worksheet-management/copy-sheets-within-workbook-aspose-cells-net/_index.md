@@ -104,16 +104,22 @@ Att optimera programmets prestanda när du använder Aspose.Cells är avgörande
 I den här handledningen har du lärt dig hur du använder Aspose.Cells för .NET för att kopiera ark i en arbetsbok med hjälp av C#. Den här kraftfulla funktionen kan avsevärt förbättra dina automatiseringsuppgifter i Excel. För att utforska Aspose.Cells funktioner ytterligare, överväg att utforska mer avancerade funktioner eller integrera dem med andra system i din teknikstack.
 **Nästa steg**Försök att implementera den här lösningen i dina projekt och observera effektivitetsförbättringarna på nära håll!
 ## FAQ-sektion
-1. **Kan jag kopiera flera ark samtidigt?**
-   - Ja, iterera över en lista med arknamn och använd `AddCopy` för var och en.
-2. **Är Aspose.Cells bara kompatibelt med .NET Core?**
-   - Nej, den stöder både .NET Framework- och .NET Core-applikationer.
-3. **Hur hanterar jag stora arbetsböcker effektivt?**
-   - Överväg att bearbeta ark i omgångar för att hantera minnesanvändningen bättre.
-4. **Vad händer om det ursprungliga arket innehåller formler som refererar till andra ark?**
-   - Se till att referenserna uppdateras korrekt när du kopierar ark.
-5. **Var kan jag hitta fler exempel på användning av Aspose.Cells?**
-   - Kolla in den officiella [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/).
+
+**Kan jag kopiera flera ark samtidigt?**  
+Ja, iterera över en lista med arknamn och använd `AddCopy` för var och en.
+
+**Är Aspose.Cells bara kompatibelt med .NET Core?**  
+Nej, den stöder både .NET Framework- och .NET Core-applikationer.
+
+**Hur hanterar jag stora arbetsböcker effektivt?**  
+Överväg att bearbeta ark i omgångar för att hantera minnesanvändningen bättre.
+
+**Vad händer om det ursprungliga arket innehåller formler som refererar till andra ark?**  
+Se till att referenserna uppdateras korrekt när du kopierar ark.
+
+**Var kan jag hitta fler exempel på användning av Aspose.Cells?**  
+Kolla in den officiella [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/).
+
 ## Resurser
 - **Dokumentation**Utforska guider och API-referenser på [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/).
 - **Ladda ner**Hämta den senaste versionen från [Aspose-utgåvor](https://releases.aspose.com/cells/net/).

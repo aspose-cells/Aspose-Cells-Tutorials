@@ -199,5 +199,6 @@ Chúng tôi đã khám phá cách tạo sổ làm việc Excel động bằng As
 Đừng ngần ngại thử nghiệm và khám phá những khả năng mở rộng mà Aspose.Cells cung cấp. Chúc bạn viết mã vui vẻ!
 
 ## Phần Câu hỏi thường gặp
-1. **Công thức lan truyền trong Excel là gì?**
-   Công thức lan truyền tự động cập nhật khi có hàng dữ liệu mới được thêm vào, đảm bảo độ chính xác liên tục mà không cần can thiệp thủ công.
+
+**Công thức lan truyền trong Excel là gì?**  
+Công thức lan truyền tự động cập nhật khi có hàng dữ liệu mới được thêm vào, đảm bảo độ chính xác liên tục mà không cần can thiệp thủ công.

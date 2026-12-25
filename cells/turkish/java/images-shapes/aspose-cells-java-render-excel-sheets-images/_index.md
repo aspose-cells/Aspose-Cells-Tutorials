@@ -150,16 +150,20 @@ Java için Aspose.Cells'te ustalaşarak, Excel sayfalarını görüntü olarak i
 
 ## SSS Bölümü
 
-1. **Çalışma sayfalarını resim olarak dışa aktarmak için en iyi format hangisidir?**
-   - JPEG, kalite ve dosya boyutu arasındaki denge nedeniyle yaygın olarak kullanılır.
-2. **Çıktı görüntüsünün çözünürlüğünü ayarlayabilir miyim?**
-   - Evet, kullan `setHorizontalResolution` Ve `setVerticalResolution` yöntemler `ImageOrPrintOptions`.
-3. **Sadece belirli sayfaları işlemek mümkün müdür?**
-   - Kesinlikle, yineleme sırasında sayfaları dizine veya isme göre seçin.
-4. **Render ile ilgili yaygın sorunları nasıl giderebilirim?**
-   - Tüm bağımlılıkların doğru şekilde yüklendiğinden emin olun ve yürütme sırasında herhangi bir istisna oluşup oluşmadığını kontrol edin.
-5. **Aspose.Cells büyük Excel dosyalarını verimli bir şekilde yönetebilir mi?**
-   - Evet, performans için optimize edilmiştir ancak yeterli sistem kaynaklarına sahip olduğundan emin olun.
+**Çalışma sayfalarını resim olarak dışa aktarmak için en iyi format hangisidir?**  
+JPEG, kalite ve dosya boyutu arasındaki denge nedeniyle yaygın olarak kullanılır.
+
+**Çıktı görüntüsünün çözünürlüğünü ayarlayabilir miyim?**  
+Evet, kullan `setHorizontalResolution` Ve `setVerticalResolution` yöntemler `ImageOrPrintOptions`.
+
+**Sadece belirli sayfaları işlemek mümkün müdür?**  
+Kesinlikle, yineleme sırasında sayfaları dizine veya isme göre seçin.
+
+**Render ile ilgili yaygın sorunları nasıl giderebilirim?**  
+Tüm bağımlılıkların doğru şekilde yüklendiğinden emin olun ve yürütme sırasında herhangi bir istisna oluşup oluşmadığını kontrol edin.
+
+**Aspose.Cells büyük Excel dosyalarını verimli bir şekilde yönetebilir mi?**  
+Evet, performans için optimize edilmiştir ancak yeterli sistem kaynaklarına sahip olduğundan emin olun.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/cells/java/)

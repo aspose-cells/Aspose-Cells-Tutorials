@@ -109,16 +109,21 @@ Genom att följa den här guiden har du lärt dig hur du inaktiverar kompatibili
 - Integrera Aspose.Cells i ett större Java-projekt för att automatisera Excel-operationer.
 
 ## FAQ-sektion
-1. **Vad är kompatibilitetskontrollen i Excel?**
-   - Den varnar användare om potentiella problem när en Excel-fil som skapats i nyare versioner öppnas i äldre versioner.
-2. **Hur påverkas mina filer av att inaktivera det?**
-   - Att inaktivera den förhindrar varningar men tar inte bort funktioner som inte stöds, vilka kan orsaka fel om de används.
-3. **Kan jag fortfarande använda andra Aspose.Cells-funktioner efter att jag har inaktiverat kompatibilitetskontrollen?**
-   - Ja, den här inställningen påverkar endast kompatibilitetskontroller och inte åtkomst till andra funktioner.
-4. **Finns det någon prestandaskillnad när kompatibilitetskontrollen är inaktiverad?**
-   - Att inaktivera den kan förbättra prestandan något genom att hoppa över ytterligare kontroller när filer sparas/laddas.
-5. **Behöver jag en licens för alla Aspose.Cells-funktioner?**
-   - En tillfällig eller fullständig licens krävs för att använda avancerade funktioner utan begränsningar.
+
+**Vad är kompatibilitetskontrollen i Excel?**  
+Den varnar användare om potentiella problem när en Excel-fil som skapats i nyare versioner öppnas i äldre versioner.
+
+**Hur påverkas mina filer av att inaktivera det?**  
+Att inaktivera den förhindrar varningar men tar inte bort funktioner som inte stöds, vilka kan orsaka fel om de används.
+
+**Kan jag fortfarande använda andra Aspose.Cells-funktioner efter att jag har inaktiverat kompatibilitetskontrollen?**  
+Ja, den här inställningen påverkar endast kompatibilitetskontroller och inte åtkomst till andra funktioner.
+
+**Finns det någon prestandaskillnad när kompatibilitetskontrollen är inaktiverad?**  
+Att inaktivera den kan förbättra prestandan något genom att hoppa över ytterligare kontroller när filer sparas/laddas.
+
+**Behöver jag en licens för alla Aspose.Cells-funktioner?**  
+En tillfällig eller fullständig licens krävs för att använda avancerade funktioner utan begränsningar.
 
 ## Resurser
 - [Aspose.Cells Java-dokumentation](https://reference.aspose.com/cells/java/)

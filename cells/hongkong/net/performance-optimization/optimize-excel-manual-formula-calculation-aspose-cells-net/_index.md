@@ -128,16 +128,21 @@ workbook.Save(outputDir + "new_workbook.xlsx", SaveFormat.Xlsx);
 **後續步驟**：嘗試不同的工作簿並探索 Aspose.Cells 的附加功能，以進一步優化您的 Excel 自動化專案。
 
 ## 常見問題部分
-1. **什麼是 Aspose.Cells for .NET？**
-   - 它是一個強大的庫，允許開發人員以程式設計方式建立、操作和轉換 Excel 文件，而無需安裝 Microsoft Office。
-2. **設定手動計算如何提高效能？**
-   - 透過防止每次變更時自動重新計算，它可以減少處理時間並提高效率。
-3. **如果需要的話，我可以切換回自動計算嗎？**
-   - 是的，您可以設定 `CalculationMode` 財產歸還 `Automatic`。
-4. **Aspose.Cells 可以免費使用嗎？**
-   - 試用版可供測試目的使用。要使用全部功能，必須獲得許可證。
-5. **在哪裡可以找到有關使用 Aspose.Cells for .NET 的更多資源？**
-   - 訪問 [Aspose 文檔](https://reference.aspose.com/cells/net/) 並探索本指南中提供的其他連結以獲取更多支援和下載。
+
+**什麼是 Aspose.Cells for .NET？**  
+它是一個強大的庫，允許開發人員以程式設計方式建立、操作和轉換 Excel 文件，而無需安裝 Microsoft Office。
+
+**設定手動計算如何提高效能？**  
+透過防止每次變更時自動重新計算，它可以減少處理時間並提高效率。
+
+**如果需要的話，我可以切換回自動計算嗎？**  
+是的，您可以設定 `CalculationMode` 財產歸還 `Automatic`。
+
+**Aspose.Cells 可以免費使用嗎？**  
+試用版可供測試目的使用。要使用全部功能，必須獲得許可證。
+
+**在哪裡可以找到有關使用 Aspose.Cells for .NET 的更多資源？**  
+訪問 [Aspose 文檔](https://reference.aspose.com/cells/net/) 並探索本指南中提供的其他連結以獲取更多支援和下載。
 
 ## 資源
 - [Aspose.Cells文檔](https://reference.aspose.com/cells/net/)

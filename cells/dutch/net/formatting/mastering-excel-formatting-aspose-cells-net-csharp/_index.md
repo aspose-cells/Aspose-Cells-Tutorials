@@ -164,20 +164,20 @@ Voor verdere verkenning kunt u overwegen Aspose.Cells te integreren met andere g
 
 ## FAQ-sectie
 
-1. **Hoe installeer ik Aspose.Cells voor .NET?**
-   - Gebruik de .NET CLI of Package Manager zoals beschreven in het gedeelte Vereisten.
+**Hoe installeer ik Aspose.Cells voor .NET?**  
+Gebruik de .NET CLI of Package Manager zoals beschreven in het gedeelte Vereisten.
 
-2. **Kan ik meerdere stijlen toepassen op een cellenbereik?**
-   - Ja, gebruik `Range.ApplyStyle` met een `StyleFlag` object om aan te geven welke stijlkenmerken moeten worden toegepast.
+**Kan ik meerdere stijlen toepassen op een cellenbereik?**  
+Ja, gebruik `Range.ApplyStyle` met een `StyleFlag` object om aan te geven welke stijlkenmerken moeten worden toegepast.
 
-3. **Wat is voorwaardelijke opmaak?**
-   - Met voorwaardelijke opmaak worden stijlen dynamisch toegepast op basis van celwaarden of voorwaarden.
+**Wat is voorwaardelijke opmaak?**  
+Met voorwaardelijke opmaak worden stijlen dynamisch toegepast op basis van celwaarden of voorwaarden.
 
-4. **Hoe ga ik efficiënt om met grote datasets?**
-   - Groepeer stylingbewerkingen en beheer middelen zorgvuldig om de prestaties te optimaliseren.
+**Hoe ga ik efficiënt om met grote datasets?**  
+Groepeer stylingbewerkingen en beheer middelen zorgvuldig om de prestaties te optimaliseren.
 
-5. **Waar kan ik meer voorbeelden vinden van het gebruik van Aspose.Cells?**
-   - Bezoek de [Aspose-documentatie](https://reference.aspose.com/cells/net/) voor uitgebreide handleidingen en codevoorbeelden.
+**Waar kan ik meer voorbeelden vinden van het gebruik van Aspose.Cells?**  
+Bezoek de [Aspose-documentatie](https://reference.aspose.com/cells/net/) voor uitgebreide handleidingen en codevoorbeelden.
 
 ## Bronnen
 

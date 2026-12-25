@@ -147,16 +147,21 @@ Java için Aspose.Cells'i kullanarak bir web adresinden Excel dosyasına bağlan
 Daha ileri gitmeye hazır mısınız? Bu çözümleri bugün projelerinize uygulayın!
 
 ## SSS Bölümü
-1. **Excel'de bağlantılı resim nedir?**
-   - Bağlantılı resim, Excel dosyasının dışında saklanan bir resmi görüntüler ve harici resim değiştiğinde otomatik olarak güncellenir.
-2. **JPEG ve GIF dışında başka resim formatları kullanabilir miyim?**
-   - Evet, Aspose.Cells PNG ve BMP dahil olmak üzere çeşitli resim formatlarını destekler.
-3. **Harici bağlantılar kullanırken çalışma kitabımın güvenli olduğundan nasıl emin olabilirim?**
-   - Güvenlik risklerini önlemek için URL'leri doğrulayın ve güvenilir kaynakları kullanın.
-4. **Bağlantılı resim yüklenemezse ne yapmalıyım?**
-   - Ağ bağlantınızı, URL geçerliliğini ve Aspose.Cells sürüm uyumluluğunu kontrol edin.
-5. **Bu yöntem büyük veri kümeleri için otomatikleştirilebilir mi?**
-   - Evet, Java'da döngüler veya toplu işleme kullanarak resim eklemeyi otomatikleştirebilirsiniz.
+
+**Excel'de bağlantılı resim nedir?**  
+Bağlantılı resim, Excel dosyasının dışında saklanan bir resmi görüntüler ve harici resim değiştiğinde otomatik olarak güncellenir.
+
+**JPEG ve GIF dışında başka resim formatları kullanabilir miyim?**  
+Evet, Aspose.Cells PNG ve BMP dahil olmak üzere çeşitli resim formatlarını destekler.
+
+**Harici bağlantılar kullanırken çalışma kitabımın güvenli olduğundan nasıl emin olabilirim?**  
+Güvenlik risklerini önlemek için URL'leri doğrulayın ve güvenilir kaynakları kullanın.
+
+**Bağlantılı resim yüklenemezse ne yapmalıyım?**  
+Ağ bağlantınızı, URL geçerliliğini ve Aspose.Cells sürüm uyumluluğunu kontrol edin.
+
+**Bu yöntem büyük veri kümeleri için otomatikleştirilebilir mi?**  
+Evet, Java'da döngüler veya toplu işleme kullanarak resim eklemeyi otomatikleştirebilirsiniz.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/java/)

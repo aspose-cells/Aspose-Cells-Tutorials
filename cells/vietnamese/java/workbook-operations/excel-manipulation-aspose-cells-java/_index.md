@@ -145,16 +145,21 @@ Bạn đã học thành công cách tải và lặp qua các hàng trong tệp E
 - Khám phá chức năng định dạng có điều kiện hoặc xác thực dữ liệu trong Aspose.Cells.
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để cài đặt Aspose.Cells cho Java?**
-   - Sử dụng Maven hoặc Gradle để thêm phần phụ thuộc như đã nêu chi tiết ở trên.
-2. **Tôi có thể sử dụng Aspose.Cells mà không cần giấy phép không?**
-   - Có, nhưng có những hạn chế như hình mờ đánh giá và tính năng bị hạn chế.
-3. **Những lợi ích chính của việc sử dụng Aspose.Cells là gì?**
-   - Nó cung cấp khả năng thao tác Excel mạnh mẽ với công sức viết mã tối thiểu.
-4. **Làm thế nào để xử lý các tập dữ liệu lớn một cách hiệu quả?**
-   - Xử lý dữ liệu theo từng đợt và quản lý việc sử dụng bộ nhớ một cách cẩn thận.
-5. **Có thể tích hợp Aspose.Cells với các thư viện Java khác không?**
-   - Hoàn toàn có thể, vì nó tương thích với hầu hết các công cụ và môi trường phát triển Java.
+
+**Làm thế nào để cài đặt Aspose.Cells cho Java?**  
+Sử dụng Maven hoặc Gradle để thêm phần phụ thuộc như đã nêu chi tiết ở trên.
+
+**Tôi có thể sử dụng Aspose.Cells mà không cần giấy phép không?**  
+Có, nhưng có những hạn chế như hình mờ đánh giá và tính năng bị hạn chế.
+
+**Những lợi ích chính của việc sử dụng Aspose.Cells là gì?**  
+Nó cung cấp khả năng thao tác Excel mạnh mẽ với công sức viết mã tối thiểu.
+
+**Làm thế nào để xử lý các tập dữ liệu lớn một cách hiệu quả?**  
+Xử lý dữ liệu theo từng đợt và quản lý việc sử dụng bộ nhớ một cách cẩn thận.
+
+**Có thể tích hợp Aspose.Cells với các thư viện Java khác không?**  
+Hoàn toàn có thể, vì nó tương thích với hầu hết các công cụ và môi trường phát triển Java.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/java/)

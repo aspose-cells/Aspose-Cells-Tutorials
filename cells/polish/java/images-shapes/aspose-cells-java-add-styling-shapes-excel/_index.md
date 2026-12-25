@@ -149,20 +149,20 @@ Eksperymentuj z różnymi typami i stylami kształtów lub zintegruj bibliotekę
 
 ## Sekcja FAQ
 
-1. **Które wersje Aspose.Cells są zgodne z Java 11?**
-   - Wersja 25.3 i nowsze powinny być zgodne, jednak zawsze należy sprawdzić informacje o wydaniu, aby zapoznać się ze szczególnymi wymaganiami.
-   
-2. **Jak zastosować wypełnienie gradientowe do innych kształtów niż prostokąty?**
-   - Metoda `setOneColorGradient` można stosować w podobny sposób do różnych typów kształtów obsługujących wypełnienia.
+**Które wersje Aspose.Cells są zgodne z Java 11?**  
+Wersja 25.3 i nowsze powinny być zgodne, jednak zawsze należy sprawdzić informacje o wydaniu, aby zapoznać się ze szczególnymi wymaganiami.
 
-3. **Czy Aspose.Cells może wydajnie obsługiwać duże pliki Excela?**
-   - Tak, przy odpowiednim zarządzaniu pamięcią i aktualizowaniu bibliotek, radzi sobie dobrze z dużymi plikami.
+**Jak zastosować wypełnienie gradientowe do innych kształtów niż prostokąty?**  
+Metoda `setOneColorGradient` można stosować w podobny sposób do różnych typów kształtów obsługujących wypełnienia.
 
-4. **Jakie są najczęstsze problemy przy stylizowaniu kształtów w Aspose.Cells?**
-   - Do typowych błędów zalicza się nieprawidłowe ustawienia współrzędnych lub niezastosowanie stylów przed zapisaniem skoroszytu.
+**Czy Aspose.Cells może wydajnie obsługiwać duże pliki Excela?**  
+Tak, przy odpowiednim zarządzaniu pamięcią i aktualizowaniu bibliotek, radzi sobie dobrze z dużymi plikami.
 
-5. **W jaki sposób mogę przyczynić się do udoskonalenia dokumentacji i funkcji Aspose.Cells?**
-   - Współpracuj ze społecznością na ich [forum wsparcia](https://forum.aspose.com/c/cells/9) i podziel się swoją opinią lub sugestiami dotyczącymi ulepszeń.
+**Jakie są najczęstsze problemy przy stylizowaniu kształtów w Aspose.Cells?**  
+Do typowych błędów zalicza się nieprawidłowe ustawienia współrzędnych lub niezastosowanie stylów przed zapisaniem skoroszytu.
+
+**W jaki sposób mogę przyczynić się do udoskonalenia dokumentacji i funkcji Aspose.Cells?**  
+Współpracuj ze społecznością na ich [forum wsparcia](https://forum.aspose.com/c/cells/9) i podziel się swoją opinią lub sugestiami dotyczącymi ulepszeń.
 
 ## Zasoby
 - **Dokumentacja:** Przeglądaj szczegółowe przewodniki na stronie [Dokumentacja Aspose](https://reference.aspose.com/cells/java/).

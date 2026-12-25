@@ -152,16 +152,21 @@ Per prestazioni ottimali quando si utilizza Aspose.Cells:
 Questo tutorial ha illustrato come utilizzare intervalli denominati con le funzioni SUM in Aspose.Cells per Java. Hai imparato a configurare il tuo progetto, a creare cartelle di lavoro, a gestire fogli di lavoro, ad aggiungere intervalli denominati e a salvare i file in modo efficiente. Per ulteriori approfondimenti, ti consigliamo di approfondire altre funzionalità di Aspose.Cells, come la creazione di grafici o la convalida dei dati. Sperimenta diverse formule e configurazioni per trovare quella più adatta alle tue esigenze.
 
 ## Sezione FAQ
-1. **Come faccio a installare Aspose.Cells per Java?**
-   - Utilizzare Maven o Gradle come mostrato nella sezione di configurazione.
-2. **Cosa sono gli intervalli denominati e perché utilizzarli?**
-   - Gli intervalli denominati forniscono nomi significativi ai riferimenti di cella, migliorando la chiarezza e riducendo gli errori.
-3. **Posso sommare i valori di più di due fogli?**
-   - Sì, modifica il `RefersTo` proprietà dell'oggetto Nome per includere riferimenti a fogli aggiuntivi.
-4. **Cosa succede se durante il calcolo non viene trovato un intervallo denominato?**
-   - Aspose.Cells genererà un errore; assicurarsi che tutti i nomi siano definiti correttamente prima di effettuare il calcolo.
-5. **Come posso gestire in modo efficiente set di dati di grandi dimensioni con Aspose.Cells?**
-   - Utilizzare strutture dati ottimali e gestire la memoria in modo efficace eliminando gli oggetti quando non sono più necessari.
+
+**Come faccio a installare Aspose.Cells per Java?**  
+Utilizzare Maven o Gradle come mostrato nella sezione di configurazione.
+
+**Cosa sono gli intervalli denominati e perché utilizzarli?**  
+Gli intervalli denominati forniscono nomi significativi ai riferimenti di cella, migliorando la chiarezza e riducendo gli errori.
+
+**Posso sommare i valori di più di due fogli?**  
+Sì, modifica il `RefersTo` proprietà dell'oggetto Nome per includere riferimenti a fogli aggiuntivi.
+
+**Cosa succede se durante il calcolo non viene trovato un intervallo denominato?**  
+Aspose.Cells genererà un errore; assicurarsi che tutti i nomi siano definiti correttamente prima di effettuare il calcolo.
+
+**Come posso gestire in modo efficiente set di dati di grandi dimensioni con Aspose.Cells?**  
+Utilizzare strutture dati ottimali e gestire la memoria in modo efficace eliminando gli oggetti quando non sono più necessari.
 
 ## Risorse
 - [Documentazione di Aspose.Cells per Java](https://reference.aspose.com/cells/java/)

@@ -137,20 +137,20 @@ Most már elsajátítottad a nyomtatási címek beállítását az Excel munkala
 
 ## GYIK szekció
 
-1. **Beállíthatok nyomtatási címeket több munkalaphoz is?**
-   - Igen, menj végig minden munkalapon, és alkalmazd a `PrintTitleColumns` és `PrintTitleRows` beállítások egyenként.
+**Beállíthatok nyomtatási címeket több munkalaphoz is?**  
+Igen, menj végig minden munkalapon, és alkalmazd a `PrintTitleColumns` és `PrintTitleRows` beállítások egyenként.
 
-2. **Mi van, ha a munkafüzetem egynél több lapból áll?**
-   - A kódon belül minden egyes munkalaphoz index vagy név alapján férhet hozzá, hogy szükség szerint konfigurálhassa a nyomtatási címeket.
+**Mi van, ha a munkafüzetem egynél több lapból áll?**  
+A kódon belül minden egyes munkalaphoz index vagy név alapján férhet hozzá, hogy szükség szerint konfigurálhassa a nyomtatási címeket.
 
-3. **Hogyan kezeljem a kivételeket az Aspose.Cells műveletekben?**
-   - Használjon try-catch blokkokat a kritikus műveletek körül a hibák hatékony kezeléséhez és naplózásához.
+**Hogyan kezeljem a kivételeket az Aspose.Cells műveletekben?**  
+Használjon try-catch blokkokat a kritikus műveletek körül a hibák hatékony kezeléséhez és naplózásához.
 
-4. **Az Aspose.Cells kompatibilis az összes .NET verzióval?**
-   - Számos .NET Framework és Core verziót támogat; ellenőrizze a [dokumentáció](https://reference.aspose.com/cells/net/) a részletekért.
+**Az Aspose.Cells kompatibilis az összes .NET verzióval?**  
+Számos .NET Framework és Core verziót támogat; ellenőrizze a [dokumentáció](https://reference.aspose.com/cells/net/) a részletekért.
 
-5. **Tudok közvetlenül az alkalmazásomból nyomtatni az Aspose.Cells használatával?**
-   - Míg az Aspose.Cells elsősorban Excel fájlok kezelését végzi, más könyvtárakkal együtt használható közvetlen nyomtatási feladatok kezelésére is.
+**Tudok közvetlenül az alkalmazásomból nyomtatni az Aspose.Cells használatával?**  
+Míg az Aspose.Cells elsősorban Excel fájlok kezelését végzi, más könyvtárakkal együtt használható közvetlen nyomtatási feladatok kezelésére is.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Cells .NET referencia](https://reference.aspose.com/cells/net/)

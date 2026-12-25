@@ -153,16 +153,20 @@ Kami menganjurkan Anda untuk mencoba menerapkan solusi ini dalam proyek Anda! Un
 
 ## GYIK szekció
 
-1. **Bagaimana cara mengatur Aspose.Cells untuk Java menggunakan alat pembangun lainnya?**
-   - Anda dapat menggunakan Ivy atau mengunduh JAR secara manual dan menambahkannya ke classpath proyek Anda.
-2. **Bisakah saya mencari rumus di beberapa lembar kerja sekaligus?**
-   - Ya, ulangi semua lembar kerja dan terapkan operasi pencarian di setiap lembar kerja.
-3. **Bagaimana jika sintaks rumus dalam berkas Excel saya salah?**
-   - Pastikan file Excel Anda bebas kesalahan sebelum menjalankan kode untuk menghindari hasil yang tidak diharapkan.
-4. **Hogyan kezelhetek nagy adathalmazokat hatékonyan az Aspose.Cells segítségével?**
-   - Memanfaatkan API streaming dan mengoptimalkan teknik pemuatan buku kerja.
-5. **Apakah mungkin menemukan rumus di beberapa buku kerja?**
-   - Ya, ulangi koleksi buku kerja Anda dengan cara yang sama seperti Anda memproses lembar kerja.
+**Bagaimana cara mengatur Aspose.Cells untuk Java menggunakan alat pembangun lainnya?**  
+Anda dapat menggunakan Ivy atau mengunduh JAR secara manual dan menambahkannya ke classpath proyek Anda.
+
+**Bisakah saya mencari rumus di beberapa lembar kerja sekaligus?**  
+Ya, ulangi semua lembar kerja dan terapkan operasi pencarian di setiap lembar kerja.
+
+**Bagaimana jika sintaks rumus dalam berkas Excel saya salah?**  
+Pastikan file Excel Anda bebas kesalahan sebelum menjalankan kode untuk menghindari hasil yang tidak diharapkan.
+
+**Hogyan kezelhetek nagy adathalmazokat hatékonyan az Aspose.Cells segítségével?**  
+Memanfaatkan API streaming dan mengoptimalkan teknik pemuatan buku kerja.
+
+**Apakah mungkin menemukan rumus di beberapa buku kerja?**  
+Ya, ulangi koleksi buku kerja Anda dengan cara yang sama seperti Anda memproses lembar kerja.
 
 ## Erőforrás
 - [Dokumentasi Java Aspose.Cells](https://reference.aspose.com/cells/java/)

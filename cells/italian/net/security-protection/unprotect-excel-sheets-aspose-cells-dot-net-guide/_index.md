@@ -148,16 +148,20 @@ Seguendo questa guida, hai imparato come rimuovere in modo efficiente la protezi
 
 ## Sezione FAQ
 
-1. **Che cosa è Aspose.Cells?**
-   - Una libreria completa per la manipolazione di file Excel in ambienti .NET.
-2. **Posso proteggere un foglio di lavoro dopo averlo rimosso dalla protezione?**
-   - Sì, puoi riapplicare la protezione utilizzando `Protect` metodo con i parametri desiderati.
-3. **Devo specificare una password quando rimuovo la protezione da un foglio?**
-   - Se non è impostata alcuna password, non è necessario fornirne una quando si chiama `Unprotect()`.
-4. **Quali formati di file supporta Aspose.Cells?**
-   - Supporta numerosi formati Excel, tra cui XLS e XLSX.
-5. **Dove posso trovare la documentazione per le funzionalità avanzate?**
-   - Visita il [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/net/) per guide dettagliate sulle funzionalità aggiuntive.
+**Che cosa è Aspose.Cells?**  
+Una libreria completa per la manipolazione di file Excel in ambienti .NET.
+
+**Posso proteggere un foglio di lavoro dopo averlo rimosso dalla protezione?**  
+Sì, puoi riapplicare la protezione utilizzando `Protect` metodo con i parametri desiderati.
+
+**Devo specificare una password quando rimuovo la protezione da un foglio?**  
+Se non è impostata alcuna password, non è necessario fornirne una quando si chiama `Unprotect()`.
+
+**Quali formati di file supporta Aspose.Cells?**  
+Supporta numerosi formati Excel, tra cui XLS e XLSX.
+
+**Dove posso trovare la documentazione per le funzionalità avanzate?**  
+Visita il [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/net/) per guide dettagliate sulle funzionalità aggiuntive.
 
 ## Risorse
 - **Documentazione:** [Visita qui](https://reference.aspose.com/cells/net/)

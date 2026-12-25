@@ -183,20 +183,21 @@ public class SaveExcelFile {
 **采取行动**：今天就尝试在您的项目中实施这些技术！
 
 ## 常见问题解答部分（H2）
-1. **如何检查已安装的 Aspose.Cells 版本？**
-   - 使用 `CellsHelper.getVersion()` 显示当前库版本。
 
-2. **我可以一次调整工作簿中所有形状的边距吗？**
-   - 是的，遍历每个工作表并使用循环访问其形状。
+**如何检查已安装的 Aspose.Cells 版本？**  
+使用 `CellsHelper.getVersion()` 显示当前库版本。
 
-3. **设置形状边距时有哪些常见问题？**
-   - 确保路径正确且工作簿已正确加载，以避免 `FileNotFoundException`。
+**我可以一次调整工作簿中所有形状的边距吗？**  
+是的，遍历每个工作表并使用循环访问其形状。
 
-4. **是否可以针对多个文件自动执行此过程？**
-   - 当然，使用 Java 的文件 I/O 功能来遍历 Excel 文件的目录。
+**设置形状边距时有哪些常见问题？**  
+确保路径正确且工作簿已正确加载，以避免 `FileNotFoundException`。
 
-5. **我如何为 Aspose.Cells 开发做出贡献或获得帮助？**
-   - 与社区互动 [支持论坛](https://forum.aspose.com/c/cells/9) 寻求帮助和贡献。
+**是否可以针对多个文件自动执行此过程？**  
+当然，使用 Java 的文件 I/O 功能来遍历 Excel 文件的目录。
+
+**我如何为 Aspose.Cells 开发做出贡献或获得帮助？**  
+与社区互动 [支持论坛](https://forum.aspose.com/c/cells/9) 寻求帮助和贡献。
 
 ## 资源
 - **文档**：查看详细指南 [Aspose.Cells Java文档](https://reference.aspose.com/cells/java/)

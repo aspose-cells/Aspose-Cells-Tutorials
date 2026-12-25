@@ -139,20 +139,20 @@ En maîtrisant ces fonctionnalités d'Aspose.Cells .NET avec Java, vous pourrez 
 
 ## Section FAQ
 
-1. **Comment gérer les exceptions lors de la suppression d’une feuille de calcul ?**
-   - Enveloppez votre code dans des blocs try-catch pour gérer les erreurs avec élégance et fournir des messages informatifs.
-   
-2. **Puis-je utiliser Aspose.Cells avec des fichiers Excel volumineux ?**
-   - Oui, il gère efficacement l'utilisation de la mémoire, mais pensez à diviser les fichiers très volumineux si nécessaire.
+**Comment gérer les exceptions lors de la suppression d’une feuille de calcul ?**  
+Enveloppez votre code dans des blocs try-catch pour gérer les erreurs avec élégance et fournir des messages informatifs.
 
-3. **Quels sont les avantages de l’utilisation de flux de fichiers avec Aspose.Cells ?**
-   - Les flux permettent une gestion efficace des données sans charger des fichiers entiers en mémoire, réduisant ainsi la consommation de ressources.
-   
-4. **Aspose.Cells est-il adapté à toutes les versions d'Excel ?**
-   - Oui, il prend en charge une large gamme de formats Excel, garantissant la compatibilité entre différentes versions.
+**Puis-je utiliser Aspose.Cells avec des fichiers Excel volumineux ?**  
+Oui, il gère efficacement l'utilisation de la mémoire, mais pensez à diviser les fichiers très volumineux si nécessaire.
 
-5. **Comment puis-je obtenir de l’aide si je rencontre des problèmes ?**
-   - Visitez le [Forum Aspose](https://forum.aspose.com/c/cells/9) pour le soutien communautaire et professionnel.
+**Quels sont les avantages de l’utilisation de flux de fichiers avec Aspose.Cells ?**  
+Les flux permettent une gestion efficace des données sans charger des fichiers entiers en mémoire, réduisant ainsi la consommation de ressources.
+
+**Aspose.Cells est-il adapté à toutes les versions d'Excel ?**  
+Oui, il prend en charge une large gamme de formats Excel, garantissant la compatibilité entre différentes versions.
+
+**Comment puis-je obtenir de l’aide si je rencontre des problèmes ?**  
+Visitez le [Forum Aspose](https://forum.aspose.com/c/cells/9) pour le soutien communautaire et professionnel.
 
 ## Ressources
 

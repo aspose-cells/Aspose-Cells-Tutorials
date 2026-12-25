@@ -140,13 +140,18 @@ Bei Verwendung von Aspose.Cells für Java:
 In diesem Tutorial haben Sie gelernt, wie Sie Ihre Excel-Arbeitsmappen mit Aspose.Cells für Java sichern. Durch Passwortschutz und Verschlüsselung können Sie vertrauliche Informationen effektiv schützen. Experimentieren Sie zur weiteren Erkundung mit anderen Funktionen von Aspose.Cells oder integrieren Sie es in größere Anwendungen. Viel Spaß beim Programmieren!
 
 ## FAQ-Bereich
-1. **Welchen Zweck hat das Festlegen eines Kennworts für eine Excel-Arbeitsmappe?**
-   - Durch das Festlegen eines Kennworts wird der Zugriff auf die Arbeitsmappe eingeschränkt und sichergestellt, dass nur autorisierte Benutzer deren Inhalte öffnen und anzeigen können.
-2. **Wie verbessert die Verschlüsselung die Sicherheit von Arbeitsmappen?**
-   - Durch die Verschlüsselung werden Daten in ein Format umgewandelt, das ohne Entschlüsselungsschlüssel unlesbar ist. Dadurch sind sie vor unbefugtem Zugriff geschützt, selbst wenn die Dateien abgefangen oder gestohlen werden.
-3. **Kann ich Aspose.Cells für Java in kommerziellen Projekten verwenden?**
-   - Ja, Aspose.Cells kann kommerziell genutzt werden, wenn die entsprechende Lizenz erworben wurde von [Aspose](https://purchase.aspose.com/buy).
-4. **Was soll ich tun, wenn meine Arbeitsmappe nach der Verschlüsselung nicht gespeichert wird?**
-   - Stellen Sie sicher, dass alle Pfade korrekt angegeben sind und Sie über Schreibberechtigungen für Ihr Ausgabeverzeichnis verfügen.
-5. **Ist Aspose.Cells mit verschiedenen Versionen von Excel-Dateien kompatibel?**
-   - Ja, Aspose.Cells unterstützt eine breite Palette von Excel-Dateiformaten, einschließlich älterer Versionen wie `.xls` und neuere wie `.xlsx`.
+
+**Welchen Zweck hat das Festlegen eines Kennworts für eine Excel-Arbeitsmappe?**  
+Durch das Festlegen eines Kennworts wird der Zugriff auf die Arbeitsmappe eingeschränkt und sichergestellt, dass nur autorisierte Benutzer deren Inhalte öffnen und anzeigen können.
+
+**Wie verbessert die Verschlüsselung die Sicherheit von Arbeitsmappen?**  
+Durch die Verschlüsselung werden Daten in ein Format umgewandelt, das ohne Entschlüsselungsschlüssel unlesbar ist. Dadurch sind sie vor unbefugtem Zugriff geschützt, selbst wenn die Dateien abgefangen oder gestohlen werden.
+
+**Kann ich Aspose.Cells für Java in kommerziellen Projekten verwenden?**  
+Ja, Aspose.Cells kann kommerziell genutzt werden, wenn die entsprechende Lizenz erworben wurde von [Aspose](https://purchase.aspose.com/buy).
+
+**Was soll ich tun, wenn meine Arbeitsmappe nach der Verschlüsselung nicht gespeichert wird?**  
+Stellen Sie sicher, dass alle Pfade korrekt angegeben sind und Sie über Schreibberechtigungen für Ihr Ausgabeverzeichnis verfügen.
+
+**Ist Aspose.Cells mit verschiedenen Versionen von Excel-Dateien kompatibel?**  
+Ja, Aspose.Cells unterstützt eine breite Palette von Excel-Dateiformaten, einschließlich älterer Versionen wie `.xls` und neuere wie `.xlsx`.

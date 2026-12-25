@@ -161,20 +161,20 @@ Expérimentez en intégrant ces techniques dans vos projets ou explorez davantag
 
 ## Section FAQ
 
-1. **Puis-je ajouter plusieurs zones de texte ?**
-   - Oui, utilisez `sheet.TextBoxes.Add()` à plusieurs reprises avec des positions et des noms différents.
-   
-2. **Comment modifier les propriétés de la zone de texte ?**
-   - Accédez à la zone de texte via l'index ou le nom et modifiez les propriétés comme `.Text`, `.Width`, `.Height`.
-   
-3. **Y a-t-il une limite au nombre de zones de texte que je peux ajouter ?**
-   - En pratique, il est limité par les ressources système et les considérations de performances.
+**Puis-je ajouter plusieurs zones de texte ?**  
+Oui, utilisez `sheet.TextBoxes.Add()` à plusieurs reprises avec des positions et des noms différents.
 
-4. **Que faire si ma zone de texte nommée n'est pas trouvée ?**
-   - Assurez-vous que le nom est correctement orthographié et qu'il a été défini avant d'essayer d'y accéder.
+**Comment modifier les propriétés de la zone de texte ?**  
+Accédez à la zone de texte via l'index ou le nom et modifiez les propriétés comme `.Text`, `.Width`, `.Height`.
 
-5. **Puis-je l'utiliser dans une application Web ?**
-   - Oui, Aspose.Cells pour .NET peut être intégré dans des applications côté serveur pour la génération dynamique de fichiers Excel.
+**Y a-t-il une limite au nombre de zones de texte que je peux ajouter ?**  
+En pratique, il est limité par les ressources système et les considérations de performances.
+
+**Que faire si ma zone de texte nommée n'est pas trouvée ?**  
+Assurez-vous que le nom est correctement orthographié et qu'il a été défini avant d'essayer d'y accéder.
+
+**Puis-je l'utiliser dans une application Web ?**  
+Oui, Aspose.Cells pour .NET peut être intégré dans des applications côté serveur pour la génération dynamique de fichiers Excel.
 
 ## Ressources
 

@@ -81,16 +81,22 @@ Aspose.Cells를 사용하여 FODS 파일을 처리할 때 애플리케이션의 
 - Aspose.Cells를 다른 시스템과 통합하여 애플리케이션의 기능을 향상시키세요.
 실력을 한 단계 더 발전시킬 준비가 되셨나요? 오늘 바로 여러분의 프로젝트에 이 기술들을 적용해 보세요!
 ## FAQ 섹션(H2)
-1. **FODS 파일이란 무엇이고, 왜 사용해야 하나요?**
-   - FODS 파일은 산업 환경에서 데이터 교환에 사용되는 플랫 OPC 문서 구조입니다. 다양한 시스템과의 호환성과 단순성으로 인해 선호됩니다.
-2. **대용량 FODS 파일을 효율적으로 처리하려면 어떻게 해야 하나요?**
-   - 파일을 청크로 처리하고 효율적인 I/O 작업을 사용하여 메모리 사용량을 최적화합니다.
-3. **Aspose.Cells는 다른 파일 형식을 처리할 수 있나요?**
-   - 네, Aspose.Cells는 Excel, CSV 등 다양한 파일 형식을 지원합니다.
-4. **Aspose.Cells를 사용하기 위한 시스템 요구 사항은 무엇입니까?**
-   - Visual Studio나 이와 동등한 IDE와 함께 .NET Framework 4.6.1 이상 또는 .NET Core 2.0 이상과 호환됩니다.
-5. **문제가 발생하면 지원을 받을 수 있나요?**
-   - 네, 다음에서 도움을 받을 수 있습니다. [Aspose 포럼](https://forum.aspose.com/c/cells/9).
+
+**FODS 파일이란 무엇이고, 왜 사용해야 하나요?**  
+FODS 파일은 산업 환경에서 데이터 교환에 사용되는 플랫 OPC 문서 구조입니다. 다양한 시스템과의 호환성과 단순성으로 인해 선호됩니다.
+
+**대용량 FODS 파일을 효율적으로 처리하려면 어떻게 해야 하나요?**  
+파일을 청크로 처리하고 효율적인 I/O 작업을 사용하여 메모리 사용량을 최적화합니다.
+
+**Aspose.Cells는 다른 파일 형식을 처리할 수 있나요?**  
+네, Aspose.Cells는 Excel, CSV 등 다양한 파일 형식을 지원합니다.
+
+**Aspose.Cells를 사용하기 위한 시스템 요구 사항은 무엇입니까?**  
+Visual Studio나 이와 동등한 IDE와 함께 .NET Framework 4.6.1 이상 또는 .NET Core 2.0 이상과 호환됩니다.
+
+**문제가 발생하면 지원을 받을 수 있나요?**  
+네, 다음에서 도움을 받을 수 있습니다. [Aspose 포럼](https://forum.aspose.com/c/cells/9).
+
 ## 자원
 - **선적 서류 비치**: [Aspose.Cells .NET 설명서](https://reference.aspose.com/cells/net/)
 - **다운로드**: [Aspose.Cells 다운로드](https://releases.aspose.com/cells/net/)

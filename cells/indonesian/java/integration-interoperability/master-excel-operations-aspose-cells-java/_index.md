@@ -200,20 +200,20 @@ Dalam tutorial ini, Anda telah mempelajari cara memanfaatkan Aspose.Cells untuk 
 
 ## GYIK szekció (H2)
 
-1. **Bagaimana cara menginstal Aspose.Cells untuk Java?**
-   Tambahkan ketergantungan pada konfigurasi alat pembangunan proyek Anda.
+**Bagaimana cara menginstal Aspose.Cells untuk Java?**  
+Tambahkan ketergantungan pada konfigurasi alat pembangunan proyek Anda.
 
-2. **Dapatkah saya menggunakan Aspose.Cells dengan file Excel yang berisi makro?**
-   Ya, tetapi ingat bahwa fungsionalitas makro tidak diproses oleh Aspose.Cells.
+**Dapatkah saya menggunakan Aspose.Cells dengan file Excel yang berisi makro?**  
+Ya, tetapi ingat bahwa fungsionalitas makro tidak diproses oleh Aspose.Cells.
 
-3. **Apa manfaat utama menggunakan Aspose.Cells untuk Java?**
-   Menawarkan dukungan menyeluruh untuk membaca, menulis, dan memanipulasi file Excel secara terprogram.
+**Apa manfaat utama menggunakan Aspose.Cells untuk Java?**  
+Menawarkan dukungan menyeluruh untuk membaca, menulis, dan memanipulasi file Excel secara terprogram.
 
-4. **Hogyan kezelhetek nagyméretű Excel fájlokat hatékonyan az Aspose.Cells segítségével?**
-   Memproses data dalam potongan yang lebih kecil untuk mengelola penggunaan memori secara efektif.
+**Hogyan kezelhetek nagyméretű Excel fájlokat hatékonyan az Aspose.Cells segítségével?**  
+Memproses data dalam potongan yang lebih kecil untuk mengelola penggunaan memori secara efektif.
 
-5. **Apa yang perlu saya pertimbangkan saat menetapkan pengaturan globalisasi?**
-   Pahami persyaratan lokal kumpulan data Anda untuk memastikan pemformatan yang benar.
+**Apa yang perlu saya pertimbangkan saat menetapkan pengaturan globalisasi?**  
+Pahami persyaratan lokal kumpulan data Anda untuk memastikan pemformatan yang benar.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java)

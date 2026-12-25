@@ -176,16 +176,21 @@ Dzięki temu przewodnikowi nauczyłeś się, jak skutecznie odblokować wszystki
 W kolejnym kroku zapoznaj się z bardziej zaawansowanymi funkcjami Aspose.Cells lub zintegruj te techniki z większymi aplikacjami, aby zwiększyć swoją produktywność.
 
 ## Sekcja FAQ
-1. **Jak rozpocząć korzystanie z Aspose.Cells?**
-   - Pobierz bibliotekę za pomocą NuGet i skonfiguruj podstawowy projekt zgodnie z opisem w tym przewodniku.
-2. **Czy mogę odblokować kolumny bez wpływu na inne ustawienia?**
-   - Tak, poprzez dostosowanie tylko `IsLocked` właściwość w obrębie stylu każdej kolumny.
-3. **Co zrobić, jeśli mój skoroszyt nie zapisuje się prawidłowo po zastosowaniu stylów?**
-   - Upewnij się, że dzwonisz `Save` metoda z prawidłowymi parametrami i formatem.
-4. **Czy istnieją ograniczenia blokowania kolumn w Aspose.Cells?**
-   - Blokowanie dotyczy wyłącznie interakcji użytkownika. Nie szyfruje ani nie zabezpiecza danych.
-5. **W jaki sposób mogę jeszcze lepiej chronić swoje arkusze kalkulacyjne?**
-   - Połącz ochronę na poziomie kolumny z ochroną hasłem na poziomie arkusza, używając `Protect` metoda.
+
+**Jak rozpocząć korzystanie z Aspose.Cells?**  
+Pobierz bibliotekę za pomocą NuGet i skonfiguruj podstawowy projekt zgodnie z opisem w tym przewodniku.
+
+**Czy mogę odblokować kolumny bez wpływu na inne ustawienia?**  
+Tak, poprzez dostosowanie tylko `IsLocked` właściwość w obrębie stylu każdej kolumny.
+
+**Co zrobić, jeśli mój skoroszyt nie zapisuje się prawidłowo po zastosowaniu stylów?**  
+Upewnij się, że dzwonisz `Save` metoda z prawidłowymi parametrami i formatem.
+
+**Czy istnieją ograniczenia blokowania kolumn w Aspose.Cells?**  
+Blokowanie dotyczy wyłącznie interakcji użytkownika. Nie szyfruje ani nie zabezpiecza danych.
+
+**W jaki sposób mogę jeszcze lepiej chronić swoje arkusze kalkulacyjne?**  
+Połącz ochronę na poziomie kolumny z ochroną hasłem na poziomie arkusza, używając `Protect` metoda.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/)

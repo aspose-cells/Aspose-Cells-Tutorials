@@ -152,20 +152,20 @@ Klaar om je vaardigheden in spreadsheetbeheer te transformeren? Begin vandaag no
 
 ## FAQ-sectie
 
-1. **Hoe installeer ik Aspose.Cells voor .NET in mijn project?**
-   - Gebruik de NuGet-pakketbeheerder of CLI zoals eerder getoond.
+**Hoe installeer ik Aspose.Cells voor .NET in mijn project?**  
+Gebruik de NuGet-pakketbeheerder of CLI zoals eerder getoond.
 
-2. **Kan ik meerdere lettertypes tegelijk toepassen?**
-   - Ja, configureer elke stijleigenschap zoals `IsBold`, `IsItalic` binnen dezelfde omstandigheden.
+**Kan ik meerdere lettertypes tegelijk toepassen?**  
+Ja, configureer elke stijleigenschap zoals `IsBold`, `IsItalic` binnen dezelfde omstandigheden.
 
-3. **Wat moet ik doen als mijn voorwaardelijke opmaak niet correct wordt toegepast?**
-   - Controleer de bereikinstellingen en zorg ervoor dat alle voorwaarden correct zijn gedefinieerd.
+**Wat moet ik doen als mijn voorwaardelijke opmaak niet correct wordt toegepast?**  
+Controleer de bereikinstellingen en zorg ervoor dat alle voorwaarden correct zijn gedefinieerd.
 
-4. **Zijn er beperkingen voor het gebruik van Aspose.Cells voor .NET met Excel-bestanden?**
-   - Hoewel dit een krachtig programma is, moet u rekening houden met beperkingen qua bestandsgrootte en geheugengebruik.
+**Zijn er beperkingen voor het gebruik van Aspose.Cells voor .NET met Excel-bestanden?**  
+Hoewel dit een krachtig programma is, moet u rekening houden met beperkingen qua bestandsgrootte en geheugengebruik.
 
-5. **Hoe kan ik meer te weten komen over andere opmaakopties in Aspose.Cells?**
-   - Bezoek de [officiële documentatie](https://reference.aspose.com/cells/net/) voor uitgebreide handleidingen en voorbeelden.
+**Hoe kan ik meer te weten komen over andere opmaakopties in Aspose.Cells?**  
+Bezoek de [officiële documentatie](https://reference.aspose.com/cells/net/) voor uitgebreide handleidingen en voorbeelden.
 
 ## Bronnen
 

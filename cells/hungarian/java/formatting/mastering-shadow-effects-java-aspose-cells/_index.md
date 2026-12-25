@@ -137,16 +137,20 @@ Most már tudod, hogyan alkalmazhatsz árnyékeffektusokat az Aspose.Cells for J
 
 ## GYIK szekció
 
-1. **Hogyan alkalmazhatok árnyékeffektusokat több alakzatra?**
-   - Végigmegy az alakzatgyűjteményen, és alkalmazza a `ShadowEffect` minden egyes alakzathoz.
-2. **Be tudom állítani az árnyékok színeit az Aspose.Cells-ben?**
-   - Igen, használd a `setColor()` módszer bekapcsolva `ShadowEffect`.
-3. **Mi van, ha a munkafüzetem nem menti el megfelelően az effektusok alkalmazása után?**
-   - Győződjön meg arról, hogy a fájl elérési útja helyes, és hogy rendelkezik írási jogosultsággal.
-4. **Hogyan kezelhetek nagyméretű Excel fájlokat hatékonyan az Aspose.Cells segítségével?**
-   - Használjon memóriahatékony technikákat, például a folyamatos adatfeldolgozást.
-5. **Lehetséges más vizuális effekteket alkalmazni az Aspose.Cells használatával?**
-   - Természetesen! Fedezze fel a színátmenetes kitöltéseket, a 3D effekteket és egyebeket a [Aspose dokumentáció](https://reference.aspose.com/cells/java/).
+**Hogyan alkalmazhatok árnyékeffektusokat több alakzatra?**  
+Végigmegy az alakzatgyűjteményen, és alkalmazza a `ShadowEffect` minden egyes alakzathoz.
+
+**Be tudom állítani az árnyékok színeit az Aspose.Cells-ben?**  
+Igen, használd a `setColor()` módszer bekapcsolva `ShadowEffect`.
+
+**Mi van, ha a munkafüzetem nem menti el megfelelően az effektusok alkalmazása után?**  
+Győződjön meg arról, hogy a fájl elérési útja helyes, és hogy rendelkezik írási jogosultsággal.
+
+**Hogyan kezelhetek nagyméretű Excel fájlokat hatékonyan az Aspose.Cells segítségével?**  
+Használjon memóriahatékony technikákat, például a folyamatos adatfeldolgozást.
+
+**Lehetséges más vizuális effekteket alkalmazni az Aspose.Cells használatával?**  
+Természetesen! Fedezze fel a színátmenetes kitöltéseket, a 3D effekteket és egyebeket a [Aspose dokumentáció](https://reference.aspose.com/cells/java/).
 
 ## Erőforrás
 

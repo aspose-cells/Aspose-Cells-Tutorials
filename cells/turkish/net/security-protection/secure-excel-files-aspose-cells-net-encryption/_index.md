@@ -137,20 +137,21 @@ Bu eğitimde, Aspose.Cells for .NET ile güçlü şifreleme ve parola koruması 
 Daha sonra Aspose.Cells'in diğer özelliklerini keşfedin veya gelişmiş belge yönetimi yetenekleri için uygulamalarınıza entegre edin.
 
 ## SSS Bölümü (H2)
-1. **Güçlü şifreleme nedir?**
-   - Güçlü şifreleme, verileri korumak için karmaşık algoritmalar ve anahtar uzunlukları kullanarak yetkisiz kişilerin içeriği deşifre etmesini zorlaştırmak anlamına gelir.
 
-2. **Aspose.Cells için geçici lisansı nasıl alabilirim?**
-   - Ziyaret etmek [Aspose'nin geçici lisans sayfası](https://purchase.aspose.com/temporary-license/) Tüm özelliklere erişim sağlayan deneme sürümüne başvurmak için.
+**Güçlü şifreleme nedir?**  
+Güçlü şifreleme, verileri korumak için karmaşık algoritmalar ve anahtar uzunlukları kullanarak yetkisiz kişilerin içeriği deşifre etmesini zorlaştırmak anlamına gelir.
 
-3. **Aspose.Cells'i .NET Core projelerinde kullanabilir miyim?**
-   - Evet, Aspose.Cells hem .NET Framework hem de .NET Core uygulamalarıyla uyumludur.
+**Aspose.Cells için geçici lisansı nasıl alabilirim?**  
+Ziyaret etmek [Aspose'nin geçici lisans sayfası](https://purchase.aspose.com/temporary-license/) Tüm özelliklere erişim sağlayan deneme sürümüne başvurmak için.
 
-4. **Aspose.Cells ile şifreleme kullanırken karşılaşılan yaygın hatalar nelerdir?**
-   - Yaygın sorunlar arasında yanlış dosya yolları veya eksik DLL başvuruları bulunur; proje kurulumunuzun doğru olduğundan emin olun.
+**Aspose.Cells'i .NET Core projelerinde kullanabilir miyim?**  
+Evet, Aspose.Cells hem .NET Framework hem de .NET Core uygulamalarıyla uyumludur.
 
-5. **Parola belirlemek Excel dosya güvenliğini nasıl artırır?**
-   - Parola, dosyaya erişimi kısıtlar ve dosyanın açılması veya değiştirilmesi için kimlik doğrulaması gerektirir.
+**Aspose.Cells ile şifreleme kullanırken karşılaşılan yaygın hatalar nelerdir?**  
+Yaygın sorunlar arasında yanlış dosya yolları veya eksik DLL başvuruları bulunur; proje kurulumunuzun doğru olduğundan emin olun.
+
+**Parola belirlemek Excel dosya güvenliğini nasıl artırır?**  
+Parola, dosyaya erişimi kısıtlar ve dosyanın açılması veya değiştirilmesi için kimlik doğrulaması gerektirir.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/)

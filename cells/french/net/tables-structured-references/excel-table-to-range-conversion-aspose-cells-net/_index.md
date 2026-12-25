@@ -160,20 +160,20 @@ Explorez les fonctionnalités supplémentaires d'Aspose.Cells en plongeant dans 
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Cells pour .NET ?**
-   - Une bibliothèque puissante conçue pour la manipulation de fichiers Excel dans les applications .NET.
+**Qu'est-ce qu'Aspose.Cells pour .NET ?**  
+Une bibliothèque puissante conçue pour la manipulation de fichiers Excel dans les applications .NET.
 
-2. **Comment installer Aspose.Cells dans mon projet ?**
-   - Utilisez l’interface de ligne de commande .NET ou le gestionnaire de packages comme indiqué précédemment.
+**Comment installer Aspose.Cells dans mon projet ?**  
+Utilisez l’interface de ligne de commande .NET ou le gestionnaire de packages comme indiqué précédemment.
 
-3. **Puis-je convertir seulement une partie d’un tableau Excel en plage ?**
-   - Oui, en utilisant `TableToRangeOptions` pour spécifier des configurations personnalisées.
+**Puis-je convertir seulement une partie d’un tableau Excel en plage ?**  
+Oui, en utilisant `TableToRangeOptions` pour spécifier des configurations personnalisées.
 
-4. **Que dois-je faire si mes chemins de répertoire sont incorrects ?**
-   - Vérifiez et corrigez les chemins dans votre code avant l’exécution.
+**Que dois-je faire si mes chemins de répertoire sont incorrects ?**  
+Vérifiez et corrigez les chemins dans votre code avant l’exécution.
 
-5. **Existe-t-il des limitations lors de la conversion de tableaux en plages ?**
-   - Assurez-vous de bien comprendre les structures des tables, car elles peuvent changer après la conversion.
+**Existe-t-il des limitations lors de la conversion de tableaux en plages ?**  
+Assurez-vous de bien comprendre les structures des tables, car elles peuvent changer après la conversion.
 
 ## Ressources
 

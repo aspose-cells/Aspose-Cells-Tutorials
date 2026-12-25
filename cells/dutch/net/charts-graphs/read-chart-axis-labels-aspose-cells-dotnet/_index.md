@@ -137,16 +137,20 @@ Voor verdere verkenning kunt u de geavanceerdere functies van Aspose.Cells verke
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Cells voor .NET?**
-   - Een bibliotheek die is ontworpen om Excel-bestanden programmatisch te bewerken in .NET-toepassingen.
-2. **Hoe werk ik met grote Excel-bestanden met Aspose.Cells?**
-   - Verwerk gegevens in stukjes en zorg ervoor dat er efficiënt geheugenbeheer wordt toegepast.
-3. **Kan ik Aspose.Cells gebruiken zonder licentie voor productie?**
-   - Voor commercieel gebruik na de proefperiode is een tijdelijke of gekochte licentie vereist.
-4. **Wat als mijn grafiekindex niet bestaat?**
-   - Zorg ervoor dat uw code controleert of het diagram bestaat voordat u het opent, om runtime-fouten te voorkomen.
-5. **Hoe kan ik aslabels verder aanpassen?**
-   - Raadpleeg de documentatie van Aspose.Cells voor methoden waarmee u grafiekelementen gedetailleerd kunt aanpassen.
+**Wat is Aspose.Cells voor .NET?**  
+Een bibliotheek die is ontworpen om Excel-bestanden programmatisch te bewerken in .NET-toepassingen.
+
+**Hoe werk ik met grote Excel-bestanden met Aspose.Cells?**  
+Verwerk gegevens in stukjes en zorg ervoor dat er efficiënt geheugenbeheer wordt toegepast.
+
+**Kan ik Aspose.Cells gebruiken zonder licentie voor productie?**  
+Voor commercieel gebruik na de proefperiode is een tijdelijke of gekochte licentie vereist.
+
+**Wat als mijn grafiekindex niet bestaat?**  
+Zorg ervoor dat uw code controleert of het diagram bestaat voordat u het opent, om runtime-fouten te voorkomen.
+
+**Hoe kan ik aslabels verder aanpassen?**  
+Raadpleeg de documentatie van Aspose.Cells voor methoden waarmee u grafiekelementen gedetailleerd kunt aanpassen.
 
 ## Bronnen
 - [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/)

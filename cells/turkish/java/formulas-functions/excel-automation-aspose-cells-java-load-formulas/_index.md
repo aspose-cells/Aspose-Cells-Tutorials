@@ -144,16 +144,21 @@ Bu öğreticiyi takip ederek, bir Excel çalışma kitabını nasıl yükleyece�
 Bu becerileri pratiğe dökmeye hazır mısınız? Bu çözümü projelerinize uygulayın ve Excel otomasyonunun gücünü deneyimleyin!
 
 ## SSS Bölümü
-1. **Java için Aspose.Cells nedir?**
-   - Java uygulamalarında Excel dosyalarının programlı olarak işlenmesini sağlayan güçlü bir kütüphane.
-2. **Maven veya Gradle kullanarak Aspose.Cells'i nasıl kurarım?**
-   - Bağımlılık yapılandırmaları için yukarıdaki kurulum bölümüne bakın.
-3. **Paylaşımlı formüller her büyüklükteki aralığa uygulanabilir mi?**
-   - Evet, ancak sistem kaynaklarınızın geniş aralıklar için yeterli olduğundan emin olun.
-4. **Aspose.Cells hangi dosya formatlarını destekler?**
-   - XLSX, CSV ve daha fazlası dahil olmak üzere çok çeşitli Excel formatlarını destekler.
-5. **Aspose.Cells hakkında daha fazla dokümanı nerede bulabilirim?**
-   - Ziyaret edin [Aspose belgeleri](https://reference.aspose.com/cells/java/) kapsamlı kılavuzlar ve API referansları için.
+
+**Java için Aspose.Cells nedir?**  
+Java uygulamalarında Excel dosyalarının programlı olarak işlenmesini sağlayan güçlü bir kütüphane.
+
+**Maven veya Gradle kullanarak Aspose.Cells'i nasıl kurarım?**  
+Bağımlılık yapılandırmaları için yukarıdaki kurulum bölümüne bakın.
+
+**Paylaşımlı formüller her büyüklükteki aralığa uygulanabilir mi?**  
+Evet, ancak sistem kaynaklarınızın geniş aralıklar için yeterli olduğundan emin olun.
+
+**Aspose.Cells hangi dosya formatlarını destekler?**  
+XLSX, CSV ve daha fazlası dahil olmak üzere çok çeşitli Excel formatlarını destekler.
+
+**Aspose.Cells hakkında daha fazla dokümanı nerede bulabilirim?**  
+Ziyaret edin [Aspose belgeleri](https://reference.aspose.com/cells/java/) kapsamlı kılavuzlar ve API referansları için.
 
 ## Kaynaklar
 - **Belgeler:** [Aspose.Cells Java Referansı](https://reference.aspose.com/cells/java/)

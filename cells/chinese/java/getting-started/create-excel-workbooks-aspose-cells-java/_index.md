@@ -172,16 +172,20 @@ Aspose.Cells for Java 功能多样，可以集成到各种实际场景中：
 
 ## 常见问题解答部分
 
-1. **如何开始使用 Aspose.Cells for Java？**
-   - 首先使用 Maven 或 Gradle 在您的项目中设置库，如上所示。
-2. **我可以对一个单元格应用多种样式吗？**
-   - 是的，您可以在 `Style` 对象，然后再将其应用到单元格。
-3. **如果我的工作簿太大而内存不够用，我该怎么办？**
-   - 考虑以更小的块处理数据或根据上面概述的性能考虑优化资源使用。
-4. **有没有办法无需购买许可证即可测试 Aspose.Cells 功能？**
-   - 您可以从 [Aspose 网站](https://purchase.aspose.com/temporary-license/) 评估其全部能力。
-5. **我可以将 Aspose.Cells 与其他 Java 库或框架集成吗？**
-   - 是的，它是为兼容性而设计的，可以无缝集成到各种基于 Java 的应用程序中。
+**如何开始使用 Aspose.Cells for Java？**  
+首先使用 Maven 或 Gradle 在您的项目中设置库，如上所示。
+
+**我可以对一个单元格应用多种样式吗？**  
+是的，您可以在 `Style` 对象，然后再将其应用到单元格。
+
+**如果我的工作簿太大而内存不够用，我该怎么办？**  
+考虑以更小的块处理数据或根据上面概述的性能考虑优化资源使用。
+
+**有没有办法无需购买许可证即可测试 Aspose.Cells 功能？**  
+您可以从 [Aspose 网站](https://purchase.aspose.com/temporary-license/) 评估其全部能力。
+
+**我可以将 Aspose.Cells 与其他 Java 库或框架集成吗？**  
+是的，它是为兼容性而设计的，可以无缝集成到各种基于 Java 的应用程序中。
 
 ## 资源
 - **文档：** [Aspose.Cells Java文档](https://reference.aspose.com/cells/java/)

@@ -166,20 +166,20 @@ Fontolja meg további funkciók, például a diagramkezelés vagy a pivot tábla
 
 ## GYIK szekció
 
-1. **Hogyan telepíthetem az Aspose.Cells-t Java-hoz?** 
-   Add hozzá függőségként Maven vagy Gradle használatával a megadott verzió hozzáadásával a build konfigurációs fájlodhoz.
+**Hogyan telepíthetem az Aspose.Cells-t Java-hoz?**  
+Add hozzá függőségként Maven vagy Gradle használatával a megadott verzió hozzáadásával a build konfigurációs fájlodhoz.
 
-2. **Használhatom az Aspose.Cells-t licenc vásárlása nélkül?**
-   Igen, kezdj egy ingyenes próbaverzióval, de vedd figyelembe az értékelési korlátokat. A teljes funkciók eléréséhez vásárolj licencet, vagy kérj ideigleneset.
+**Használhatom az Aspose.Cells-t licenc vásárlása nélkül?**  
+Igen, kezdj egy ingyenes próbaverzióval, de vedd figyelembe az értékelési korlátokat. A teljes funkciók eléréséhez vásárolj licencet, vagy kérj ideigleneset.
 
-3. **Milyen gyakori problémák merülnek fel, amikor Java-val kezelem a szövegdobozokat az Excelben?**
-   Gyakori problémák közé tartozik a munkafüzetekre mutató helytelen elérési úthivatkozások, valamint a módosítások mentésének elfelejtése a munkafüzet módosítása után.
+**Milyen gyakori problémák merülnek fel, amikor Java-val kezelem a szövegdobozokat az Excelben?**  
+Gyakori problémák közé tartozik a munkafüzetekre mutató helytelen elérési úthivatkozások, valamint a módosítások mentésének elfelejtése a munkafüzet módosítása után.
 
-4. **Hogyan kezelhetek több munkalapot egy Excel fájlon belül az Aspose.Cells használatával?**
-   Használat `Workbook.getWorksheets()` az összes munkalap eléréséhez, majd szükség szerint ismételje meg őket.
+**Hogyan kezelhetek több munkalapot egy Excel fájlon belül az Aspose.Cells használatával?**  
+Használat `Workbook.getWorksheets()` az összes munkalap eléréséhez, majd szükség szerint ismételje meg őket.
 
-5. **Lehetséges új szövegdobozokat létrehozni Excelben Java használatával?**
-   Igen, használd a `addTextBox` metódus egy munkalapon új szövegmező-vezérlők programozott hozzáadásához.
+**Lehetséges új szövegdobozokat létrehozni Excelben Java használatával?**  
+Igen, használd a `addTextBox` metódus egy munkalapon új szövegmező-vezérlők programozott hozzáadásához.
 
 ## Erőforrás
 - **Dokumentáció**: Részletes útmutatók és 

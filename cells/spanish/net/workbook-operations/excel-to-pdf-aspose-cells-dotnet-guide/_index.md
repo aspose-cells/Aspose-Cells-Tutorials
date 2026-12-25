@@ -127,20 +127,20 @@ Para explorar más a fondo las capacidades de Aspose.Cells, considere profundiza
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cuál es el caso de uso principal de Aspose.Cells?**
-   - Conversión de archivos de Excel a varios formatos, incluido PDF.
-   
-2. **¿Puedo convertir varias hojas de un libro en archivos PDF separados?**
-   - Sí, iterando a través de cada hoja y guardándolas individualmente.
+**¿Cuál es el caso de uso principal de Aspose.Cells?**  
+Conversión de archivos de Excel a varios formatos, incluido PDF.
 
-3. **¿Es posible personalizar la salida PDF (por ejemplo, agregando marcas de agua)?**
-   - Aspose.Cells ofrece opciones de personalización como la configuración de las propiedades de la página antes de la conversión.
+**¿Puedo convertir varias hojas de un libro en archivos PDF separados?**  
+Sí, iterando a través de cada hoja y guardándolas individualmente.
 
-4. **¿Cómo maneja Aspose.Cells archivos grandes de Excel?**
-   - Administra eficientemente el uso de la memoria, pero el rendimiento se puede optimizar simplificando los documentos de Excel siempre que sea posible.
+**¿Es posible personalizar la salida PDF (por ejemplo, agregando marcas de agua)?**  
+Aspose.Cells ofrece opciones de personalización como la configuración de las propiedades de la página antes de la conversión.
 
-5. **¿Cuáles son las limitaciones del uso de una licencia de prueba gratuita?**
-   - La versión de prueba puede tener restricciones en el tamaño del archivo o en las funciones de conversión; considere obtener una licencia temporal para obtener la funcionalidad completa durante la prueba.
+**¿Cómo maneja Aspose.Cells archivos grandes de Excel?**  
+Administra eficientemente el uso de la memoria, pero el rendimiento se puede optimizar simplificando los documentos de Excel siempre que sea posible.
+
+**¿Cuáles son las limitaciones del uso de una licencia de prueba gratuita?**  
+La versión de prueba puede tener restricciones en el tamaño del archivo o en las funciones de conversión; considere obtener una licencia temporal para obtener la funcionalidad completa durante la prueba.
 
 ## Recursos
 

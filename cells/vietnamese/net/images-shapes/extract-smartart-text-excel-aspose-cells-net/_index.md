@@ -141,16 +141,21 @@ Trong hướng dẫn này, bạn đã học cách tải tệp Excel, truy cập 
 **Các bước tiếp theo**:Hãy thử tích hợp các tính năng này vào một ứng dụng lớn hơn hoặc khám phá các chức năng bổ sung do Aspose.Cells cung cấp.
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Cells dành cho .NET là gì?**
-   - Một thư viện mạnh mẽ để quản lý các tệp Excel trong các ứng dụng .NET.
-2. **Tôi có thể sử dụng Aspose.Cells với Java không?**
-   - Hướng dẫn này tập trung vào việc sử dụng Aspose.Cells cho .NET, nhưng thư viện này cũng hỗ trợ Java.
-3. **Tôi phải xử lý các tệp Excel lớn như thế nào?**
-   - Sử dụng luồng và tối ưu hóa việc sử dụng bộ nhớ như đã nêu trong phần cân nhắc về hiệu suất.
-4. **Có phiên bản miễn phí của Aspose.Cells không?**
-   - Có phiên bản dùng thử với một số hạn chế. Hãy cân nhắc việc xin giấy phép tạm thời hoặc đầy đủ để sử dụng lâu dài.
-5. **Tôi có thể nhận được hỗ trợ ở đâu nếu gặp vấn đề?**
-   - Ghé thăm [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9) để được hỗ trợ.
+
+**Aspose.Cells dành cho .NET là gì?**  
+Một thư viện mạnh mẽ để quản lý các tệp Excel trong các ứng dụng .NET.
+
+**Tôi có thể sử dụng Aspose.Cells với Java không?**  
+Hướng dẫn này tập trung vào việc sử dụng Aspose.Cells cho .NET, nhưng thư viện này cũng hỗ trợ Java.
+
+**Tôi phải xử lý các tệp Excel lớn như thế nào?**  
+Sử dụng luồng và tối ưu hóa việc sử dụng bộ nhớ như đã nêu trong phần cân nhắc về hiệu suất.
+
+**Có phiên bản miễn phí của Aspose.Cells không?**  
+Có phiên bản dùng thử với một số hạn chế. Hãy cân nhắc việc xin giấy phép tạm thời hoặc đầy đủ để sử dụng lâu dài.
+
+**Tôi có thể nhận được hỗ trợ ở đâu nếu gặp vấn đề?**  
+Ghé thăm [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9) để được hỗ trợ.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

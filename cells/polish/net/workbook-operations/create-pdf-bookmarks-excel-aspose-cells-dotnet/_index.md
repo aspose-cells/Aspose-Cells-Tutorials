@@ -183,20 +183,20 @@ Warto rozważyć pójście o krok dalej i zintegrowanie systemu z innymi systema
 
 ## Sekcja FAQ
 
-1. **Jaki jest główny sposób wykorzystania zakładek PDF w plikach Excela?**
-   - Aby usprawnić nawigację w złożonych dokumentach, umożliwiając użytkownikom przechodzenie bezpośrednio do określonych sekcji lub punktów danych.
+**Jaki jest główny sposób wykorzystania zakładek PDF w plikach Excela?**  
+Aby usprawnić nawigację w złożonych dokumentach, umożliwiając użytkownikom przechodzenie bezpośrednio do określonych sekcji lub punktów danych.
 
-2. **Czy mogę tworzyć zakładki bez pisania kodu?**
-   - Aspose.Cells wymaga dostępu programistycznego, jednak dzięki swojemu API upraszcza ten proces w porównaniu do metod ręcznych.
+**Czy mogę tworzyć zakładki bez pisania kodu?**  
+Aspose.Cells wymaga dostępu programistycznego, jednak dzięki swojemu API upraszcza ten proces w porównaniu do metod ręcznych.
 
-3. **Jak radzić sobie z dużymi plikami Excela podczas tworzenia plików PDF z zakładkami?**
-   - Ładuj tylko niezbędne arkusze kalkulacyjne i optymalizuj przetwarzanie danych, aby efektywnie zarządzać pamięcią.
+**Jak radzić sobie z dużymi plikami Excela podczas tworzenia plików PDF z zakładkami?**  
+Ładuj tylko niezbędne arkusze kalkulacyjne i optymalizuj przetwarzanie danych, aby efektywnie zarządzać pamięcią.
 
-4. **Czy istnieją jakieś ograniczenia dotyczące poziomów zagnieżdżania zakładek w Aspose.Cells dla platformy .NET?**
-   - Chociaż nie ma tu wyraźnych ograniczeń, przy projektowaniu głęboko zagnieżdżonych struktur należy brać pod uwagę wrażenia użytkownika i czytelność dokumentu.
+**Czy istnieją jakieś ograniczenia dotyczące poziomów zagnieżdżania zakładek w Aspose.Cells dla platformy .NET?**  
+Chociaż nie ma tu wyraźnych ograniczeń, przy projektowaniu głęboko zagnieżdżonych struktur należy brać pod uwagę wrażenia użytkownika i czytelność dokumentu.
 
-5. **Jakie inne funkcje oferuje Aspose.Cells w zakresie konwersji plików PDF?**
-   - Obsługuje różne opcje, takie jak dostosowywanie ustawień strony, osadzanie czcionek i dodawanie znaków wodnych do plików PDF.
+**Jakie inne funkcje oferuje Aspose.Cells w zakresie konwersji plików PDF?**  
+Obsługuje różne opcje, takie jak dostosowywanie ustawień strony, osadzanie czcionek i dodawanie znaków wodnych do plików PDF.
 
 ## Zasoby
 

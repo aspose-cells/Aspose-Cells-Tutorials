@@ -147,16 +147,21 @@ Artık Aspose.Cells for Java kullanarak hücreleri ayırma sürecinde ustalaşt�
 Becerilerinizi daha da ileri götürmeye hazır mısınız? Bu çözümü bir sonraki projenizde uygulamaya çalışın!
 
 ## SSS Bölümü
-1. **Java için Aspose.Cells'in birincil kullanımı nedir?**
-   - Excel dosyalarını programlı olarak okumak, yazmak ve düzenlemek için kullanılır.
-2. **Tüm hücreleri aynı anda ayırabilir miyim?**
-   - Evet, bu kılavuzda gösterildiği gibi birleştirilmiş tüm hücre alanları üzerinde yineleme yaparak.
-3. **Büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**
-   - Verileri daha küçük segmentlerde işleyerek bellek kullanımını optimize edin.
-4. **Aspose.Cells Java'yı kullanmak için lisans gerekli mi?**
-   - Ücretsiz deneme sürümü mevcut; ancak kapsamlı kullanım için lisans alınması önerilir.
-5. **Aspose.Cells hakkında daha fazla kaynağı nerede bulabilirim?**
-   - Ziyaret edin [Aspose belgeleri](https://reference.aspose.com/cells/java/) Kapsamlı kılavuzlar ve örnekler için.
+
+**Java için Aspose.Cells'in birincil kullanımı nedir?**  
+Excel dosyalarını programlı olarak okumak, yazmak ve düzenlemek için kullanılır.
+
+**Tüm hücreleri aynı anda ayırabilir miyim?**  
+Evet, bu kılavuzda gösterildiği gibi birleştirilmiş tüm hücre alanları üzerinde yineleme yaparak.
+
+**Büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**  
+Verileri daha küçük segmentlerde işleyerek bellek kullanımını optimize edin.
+
+**Aspose.Cells Java'yı kullanmak için lisans gerekli mi?**  
+Ücretsiz deneme sürümü mevcut; ancak kapsamlı kullanım için lisans alınması önerilir.
+
+**Aspose.Cells hakkında daha fazla kaynağı nerede bulabilirim?**  
+Ziyaret edin [Aspose belgeleri](https://reference.aspose.com/cells/java/) Kapsamlı kılavuzlar ve örnekler için.
 
 ## Kaynaklar
 - **Belgeler:** Ayrıntılı kılavuzları keşfedin [Aspose Belgeleri](https://reference.aspose.com/cells/java/).

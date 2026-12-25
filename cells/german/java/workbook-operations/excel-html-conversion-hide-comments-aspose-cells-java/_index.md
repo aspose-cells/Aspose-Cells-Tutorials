@@ -135,16 +135,20 @@ Um das Potenzial der Bibliothek weiter zu erkunden, können Sie mit zusätzliche
 
 ## FAQ-Bereich
 
-1. **Wie verarbeite ich große Excel-Arbeitsmappen mit Aspose.Cells?**
-   - Verwenden Sie effiziente Speicherverwaltungstechniken, z. B. das Entsorgen von Objekten nach der Verwendung.
-2. **Kann ich weitere HTML-Speicheroptionen anpassen?**
-   - Ja, erkunden `HtmlSaveOptions` für zusätzliche Konfigurationen wie CSS-Styling und Meta-Tags.
-3. **Was ist, wenn meine Excel-Datei Formeln enthält, die in HTML beibehalten werden müssen?**
-   - Stellen Sie sicher, dass die Formelergebnisse sichtbar sind, indem Sie die Arbeitsmappe vor der Konvertierung auswerten.
-4. **Wie kann ich eine dauerhafte Lizenz für Aspose.Cells erhalten?**
-   - Besuchen [Asposes Kaufseite](https://purchase.aspose.com/buy) um Lizenzierungsoptionen zu erkunden.
-5. **Was passiert, wenn meine HTML-Ausgabedatei in Browsern nicht richtig angezeigt wird?**
-   - Überprüfen Sie die Browserkompatibilität und stellen Sie sicher, dass Ihre HTML-Speicheroptionen entsprechend eingestellt sind.
+**Wie verarbeite ich große Excel-Arbeitsmappen mit Aspose.Cells?**  
+Verwenden Sie effiziente Speicherverwaltungstechniken, z. B. das Entsorgen von Objekten nach der Verwendung.
+
+**Kann ich weitere HTML-Speicheroptionen anpassen?**  
+Ja, erkunden `HtmlSaveOptions` für zusätzliche Konfigurationen wie CSS-Styling und Meta-Tags.
+
+**Was ist, wenn meine Excel-Datei Formeln enthält, die in HTML beibehalten werden müssen?**  
+Stellen Sie sicher, dass die Formelergebnisse sichtbar sind, indem Sie die Arbeitsmappe vor der Konvertierung auswerten.
+
+**Wie kann ich eine dauerhafte Lizenz für Aspose.Cells erhalten?**  
+Besuchen [Asposes Kaufseite](https://purchase.aspose.com/buy) um Lizenzierungsoptionen zu erkunden.
+
+**Was passiert, wenn meine HTML-Ausgabedatei in Browsern nicht richtig angezeigt wird?**  
+Überprüfen Sie die Browserkompatibilität und stellen Sie sicher, dass Ihre HTML-Speicheroptionen entsprechend eingestellt sind.
 
 ## Ressourcen
 

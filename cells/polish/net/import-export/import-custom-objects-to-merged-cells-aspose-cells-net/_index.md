@@ -155,20 +155,20 @@ Dzięki temu przewodnikowi nauczyłeś się, jak skutecznie importować niestand
 
 ## Sekcja FAQ
 
-1. **Czy mogę importować obiekty do niescalonych komórek?**
-   - Tak, dostosuj `ImportTableOptions` odpowiednio, aby pominąć sprawdzanie scalonych komórek.
-   
-2. **Jak obsługiwać duże zbiory danych za pomocą Aspose.Cells?**
-   - Wykorzystaj interfejs API przesyłania strumieniowego do wydajnej obsługi dużych plików Excela.
+**Czy mogę importować obiekty do niescalonych komórek?**  
+Tak, dostosuj `ImportTableOptions` odpowiednio, aby pominąć sprawdzanie scalonych komórek.
 
-3. **Co się stanie, jeśli moje typy danych nie będą pasować do kolumn szablonu?**
-   - Upewnij się, że właściwości Twojego obiektu niestandardowego są zgodne z oczekiwanymi formatami danych w programie Excel.
+**Jak obsługiwać duże zbiory danych za pomocą Aspose.Cells?**  
+Wykorzystaj interfejs API przesyłania strumieniowego do wydajnej obsługi dużych plików Excela.
 
-4. **Czy liczba obiektów, które mogę zaimportować, jest ograniczona?**
-   - Wydajność może się różnić w zależności od zasobów systemowych. Najpierw należy przeprowadzić test na przykładowych zestawach danych.
+**Co się stanie, jeśli moje typy danych nie będą pasować do kolumn szablonu?**  
+Upewnij się, że właściwości Twojego obiektu niestandardowego są zgodne z oczekiwanymi formatami danych w programie Excel.
 
-5. **Jak rozwiązywać problemy występujące podczas importowania?**
-   - Sprawdź integralność szablonu i upewnij się, że konfiguracja jest prawidłowa `ImportTableOptions`.
+**Czy liczba obiektów, które mogę zaimportować, jest ograniczona?**  
+Wydajność może się różnić w zależności od zasobów systemowych. Najpierw należy przeprowadzić test na przykładowych zestawach danych.
+
+**Jak rozwiązywać problemy występujące podczas importowania?**  
+Sprawdź integralność szablonu i upewnij się, że konfiguracja jest prawidłowa `ImportTableOptions`.
 
 ## Zasoby
 

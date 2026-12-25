@@ -165,25 +165,20 @@ Sẵn sàng thử chưa? Hãy triển khai giải pháp này ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp
 
-1. **Công dụng chính của việc xuất bình luận từ Excel sang HTML là gì?**
+**Công dụng chính của việc xuất bình luận từ Excel sang HTML là gì?**  
+Việc xuất bình luận có thể nâng cao khả năng hiểu dữ liệu bằng cách cung cấp ngữ cảnh trực tiếp trong các ứng dụng dựa trên web.
 
-   Việc xuất bình luận có thể nâng cao khả năng hiểu dữ liệu bằng cách cung cấp ngữ cảnh trực tiếp trong các ứng dụng dựa trên web.
+**Tôi có thể tùy chỉnh những bình luận nào được xuất ra không?**  
+Có, bằng cách sửa đổi sổ làm việc trước khi lưu hoặc sử dụng các tính năng bổ sung của Aspose.Cells để lọc dữ liệu.
 
-2. **Tôi có thể tùy chỉnh những bình luận nào được xuất ra không?**
+**Aspose.Cells có miễn phí để sử dụng cho các dự án thương mại không?**  
+Bạn sẽ cần mua giấy phép để có đầy đủ chức năng trong cài đặt thương mại, mặc dù có phiên bản dùng thử.
 
-   Có, bằng cách sửa đổi sổ làm việc trước khi lưu hoặc sử dụng các tính năng bổ sung của Aspose.Cells để lọc dữ liệu.
+**Làm thế nào để xử lý các tệp Excel lớn có nhiều bình luận?**  
+Sử dụng các phương pháp phát trực tuyến và tối ưu hóa các hoạt động quản lý bộ nhớ như mô tả trong phần hiệu suất.
 
-3. **Aspose.Cells có miễn phí để sử dụng cho các dự án thương mại không?**
-
-   Bạn sẽ cần mua giấy phép để có đầy đủ chức năng trong cài đặt thương mại, mặc dù có phiên bản dùng thử.
-
-4. **Làm thế nào để xử lý các tệp Excel lớn có nhiều bình luận?**
-
-   Sử dụng các phương pháp phát trực tuyến và tối ưu hóa các hoạt động quản lý bộ nhớ như mô tả trong phần hiệu suất.
-
-5. **Tôi có thể tìm thêm tài nguyên về Aspose.Cells cho Java ở đâu?**
-
-   Ghé thăm [tài liệu chính thức](https://reference.aspose.com/cells/java/) hoặc khám phá các diễn đàn cộng đồng để được hỗ trợ.
+**Tôi có thể tìm thêm tài nguyên về Aspose.Cells cho Java ở đâu?**  
+Ghé thăm [tài liệu chính thức](https://reference.aspose.com/cells/java/) hoặc khám phá các diễn đàn cộng đồng để được hỗ trợ.
 
 ## Tài nguyên
 

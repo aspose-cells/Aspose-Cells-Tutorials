@@ -146,16 +146,21 @@ In deze tutorial hebben we besproken hoe je werkmappen kunt maken, papierformate
 Om de functies van Aspose.Cells verder te verkennen, verdiep je je in de [documentatie](https://reference.aspose.com/cells/java/) of experimenteer met verschillende configuraties die bij uw behoeften passen.
 
 ## FAQ-sectie
-1. **Hoe verander ik het standaardpapierformaat?**
-   - Gebruik `customPaperSize()` methode in de klasse PageSetup.
-2. **Kan Aspose.Cells grote Excel-bestanden efficiënt verwerken?**
-   - Ja, het is ontworpen voor het verwerken van grote datasets met geoptimaliseerde prestaties.
-3. **Is er een licentie vereist om Aspose.Cells te gebruiken?**
-   - Er is een gratis proefversie beschikbaar. Voor commercieel gebruik is echter een licentie vereist.
-4. **Hoe converteer ik een Excel-bestand naar PDF met behulp van Java?**
-   - Gebruik de `save()` methode met `SaveFormat.PDF`.
-5. **Wat zijn enkele veelvoorkomende problemen bij het instellen van aangepaste papierformaten?**
-   - Zorg ervoor dat de afmetingen overeenkomen met de mogelijkheden van de printer en controleer de instellingen van uw omgeving.
+
+**Hoe verander ik het standaardpapierformaat?**  
+Gebruik `customPaperSize()` methode in de klasse PageSetup.
+
+**Kan Aspose.Cells grote Excel-bestanden efficiënt verwerken?**  
+Ja, het is ontworpen voor het verwerken van grote datasets met geoptimaliseerde prestaties.
+
+**Is er een licentie vereist om Aspose.Cells te gebruiken?**  
+Er is een gratis proefversie beschikbaar. Voor commercieel gebruik is echter een licentie vereist.
+
+**Hoe converteer ik een Excel-bestand naar PDF met behulp van Java?**  
+Gebruik de `save()` methode met `SaveFormat.PDF`.
+
+**Wat zijn enkele veelvoorkomende problemen bij het instellen van aangepaste papierformaten?**  
+Zorg ervoor dat de afmetingen overeenkomen met de mogelijkheden van de printer en controleer de instellingen van uw omgeving.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/cells/java/)

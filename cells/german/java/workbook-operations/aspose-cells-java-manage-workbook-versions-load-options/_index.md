@@ -146,16 +146,21 @@ In diesem Tutorial haben wir untersucht, wie Sie Arbeitsmappenversionen verwalte
 Die nächsten Schritte umfassen das Experimentieren mit verschiedenen Konfigurationen oder die Integration dieser Funktionen in größere Projekte. Entdecken Sie die [Aspose-Dokumentation](https://reference.aspose.com/cells/java/) für erweiterte Funktionen.
 
 ## FAQ-Bereich
-1. **Wie überprüfe ich, ob meine Aspose.Cells-Lizenz gültig ist?**
-   - Stellen Sie sicher, dass der Pfad Ihrer Lizenzdatei richtig eingestellt ist, und rufen Sie `license.setLicense()` zu validieren.
-2. **Kann ich mehrere Arbeitsmappen mit unterschiedlichen Filtern gleichzeitig laden?**
-   - Ja, separate Konfiguration `LoadOptions` Instanzen für jede Arbeitsmappe nach Bedarf.
-3. **Was soll ich tun, wenn das Speichern der Arbeitsmappe fehlschlägt?**
-   - Überprüfen Sie die Dateiberechtigungen in Ihrem Ausgabeverzeichnis und stellen Sie sicher, dass genügend Speicherplatz vorhanden ist.
-4. **Wie kann ich andere Elemente wie Kommentare oder Arbeitsblätter beim Laden ausschließen?**
-   - Verwenden Sie zusätzliche Filter wie `LoadDataFilterOptions.COMMENTS` innerhalb `LoadFilter`.
-5. **Welche Vorteile bietet die Verwendung von Aspose.Cells für die Versionsverwaltung?**
-   - Es vereinfacht die Nachverfolgung und stellt die Kompatibilität zwischen verschiedenen Umgebungen sicher.
+
+**Wie überprüfe ich, ob meine Aspose.Cells-Lizenz gültig ist?**  
+Stellen Sie sicher, dass der Pfad Ihrer Lizenzdatei richtig eingestellt ist, und rufen Sie `license.setLicense()` zu validieren.
+
+**Kann ich mehrere Arbeitsmappen mit unterschiedlichen Filtern gleichzeitig laden?**  
+Ja, separate Konfiguration `LoadOptions` Instanzen für jede Arbeitsmappe nach Bedarf.
+
+**Was soll ich tun, wenn das Speichern der Arbeitsmappe fehlschlägt?**  
+Überprüfen Sie die Dateiberechtigungen in Ihrem Ausgabeverzeichnis und stellen Sie sicher, dass genügend Speicherplatz vorhanden ist.
+
+**Wie kann ich andere Elemente wie Kommentare oder Arbeitsblätter beim Laden ausschließen?**  
+Verwenden Sie zusätzliche Filter wie `LoadDataFilterOptions.COMMENTS` innerhalb `LoadFilter`.
+
+**Welche Vorteile bietet die Verwendung von Aspose.Cells für die Versionsverwaltung?**  
+Es vereinfacht die Nachverfolgung und stellt die Kompatibilität zwischen verschiedenen Umgebungen sicher.
 
 ## Ressourcen
 - [Aspose Cells Dokumentation](https://reference.aspose.com/cells/java/)

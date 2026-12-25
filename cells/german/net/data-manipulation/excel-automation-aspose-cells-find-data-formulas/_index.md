@@ -143,16 +143,21 @@ In dieser Anleitung haben Sie gelernt, wie Sie Aspose.Cells für .NET nutzen, um
 Versuchen Sie noch heute, diese Techniken zu implementieren und erleben Sie die Leistungsfähigkeit der automatisierten Excel-Verarbeitung aus erster Hand!
 
 ## FAQ-Bereich
-1. **Was ist Aspose.Cells für .NET?**
-   - Eine leistungsstarke Bibliothek, die Ihnen die programmgesteuerte Arbeit mit Excel-Dateien in einer .NET-Umgebung ermöglicht.
-2. **Wie installiere ich Aspose.Cells für .NET?**
-   - Verwenden Sie entweder die .NET-CLI oder den NuGet-Paket-Manager, wie oben beschrieben.
-3. **Kann ich mit Aspose.Cells Formeln finden?**
-   - Ja, Sie können Suchoptionen konfigurieren, um bestimmte Formeln in Ihren Excel-Dateien zu finden.
-4. **Welche Leistungsprobleme treten bei großen Datensätzen häufig auf?**
-   - Das Durchsuchen großer Bereiche und eine ineffiziente Speicherverwaltung können die Verarbeitungszeiten verlangsamen.
-5. **Wie erwerbe ich eine Lizenz für Aspose.Cells?**
-   - Besuchen Sie die [Aspose Kauf](https://purchase.aspose.com/buy) Seite, um mehr über Lizenzierungsoptionen zu erfahren.
+
+**Was ist Aspose.Cells für .NET?**  
+Eine leistungsstarke Bibliothek, die Ihnen die programmgesteuerte Arbeit mit Excel-Dateien in einer .NET-Umgebung ermöglicht.
+
+**Wie installiere ich Aspose.Cells für .NET?**  
+Verwenden Sie entweder die .NET-CLI oder den NuGet-Paket-Manager, wie oben beschrieben.
+
+**Kann ich mit Aspose.Cells Formeln finden?**  
+Ja, Sie können Suchoptionen konfigurieren, um bestimmte Formeln in Ihren Excel-Dateien zu finden.
+
+**Welche Leistungsprobleme treten bei großen Datensätzen häufig auf?**  
+Das Durchsuchen großer Bereiche und eine ineffiziente Speicherverwaltung können die Verarbeitungszeiten verlangsamen.
+
+**Wie erwerbe ich eine Lizenz für Aspose.Cells?**  
+Besuchen Sie die [Aspose Kauf](https://purchase.aspose.com/buy) Seite, um mehr über Lizenzierungsoptionen zu erfahren.
 
 ## Ressourcen
 - **Dokumentation:** Entdecken Sie detaillierte Anleitungen unter [Aspose-Dokumentation](https://reference.aspose.com/cells/net/).

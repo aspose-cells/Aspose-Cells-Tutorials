@@ -156,20 +156,20 @@ Du har lärt dig hur du tillämpar teman på en diagramserie med Aspose.Cells f�
 
 ## FAQ-sektion
 
-1. **Vad är skillnaden mellan Accent_6 och andra ThemeColors?**
-   - Accent_6 är en av flera fördefinierade temafärger i Aspose.Cells, där var och en har en distinkt färgpalett som kan anpassas för transparens och intensitet.
+**Vad är skillnaden mellan Accent_6 och andra ThemeColors?**  
+Accent_6 är en av flera fördefinierade temafärger i Aspose.Cells, där var och en har en distinkt färgpalett som kan anpassas för transparens och intensitet.
 
-2. **Kan jag tillämpa teman på flera diagramserier samtidigt?**
-   - Ja, du kan iterera genom seriesamlingen och tillämpa teman på samma sätt som demonstrerats med den första serien.
+**Kan jag tillämpa teman på flera diagramserier samtidigt?**  
+Ja, du kan iterera genom seriesamlingen och tillämpa teman på samma sätt som demonstrerats med den första serien.
 
-3. **Hur ändrar jag fyllningstypen för ett diagramområde?**
-   - Använda `setFillType(FillType)` metod för att ange olika fyllningsstilar som övertoning eller mönsterfyllningar.
+**Hur ändrar jag fyllningstypen för ett diagramområde?**  
+Använda `setFillType(FillType)` metod för att ange olika fyllningsstilar som övertoning eller mönsterfyllningar.
 
-4. **Är Aspose.Cells för Java kompatibelt med alla versioner av Excel-filer?**
-   - Ja, Aspose.Cells stöder olika versioner av Excel-format, inklusive XLS och XLSX.
+**Är Aspose.Cells för Java kompatibelt med alla versioner av Excel-filer?**  
+Ja, Aspose.Cells stöder olika versioner av Excel-format, inklusive XLS och XLSX.
 
-5. **Vilka är några vanliga problem som uppstår när man ställer in teman?**
-   - Problem kan uppstå på grund av felaktiga sökvägar eller fyllningstyper som inte stöds; se till att sökvägarna är korrekta och använd fyllningskonfigurationer som stöds.
+**Vilka är några vanliga problem som uppstår när man ställer in teman?**  
+Problem kan uppstå på grund av felaktiga sökvägar eller fyllningstyper som inte stöds; se till att sökvägarna är korrekta och använd fyllningskonfigurationer som stöds.
 
 ## Resurser
 - **Dokumentation:** [Aspose Cells Java-referens](https://reference.aspose.com/cells/java/)

@@ -133,16 +133,20 @@ Explorez les fonctionnalités d'Aspose.Cells pour optimiser vos projets. Testez 
 
 ## Section FAQ
 
-1. **Comment gérer efficacement les fichiers TSV volumineux ?**
-   - Utilisez les techniques de streaming fournies par Aspose.Cells pour traiter les données de manière incrémentielle.
-2. **Puis-je convertir des fichiers TSV dans un autre format à l'aide d'Aspose.Cells ?**
-   - Oui, vous pouvez facilement exporter votre classeur dans différents formats tels que XLSX ou CSV.
-3. **Quelles sont les limites d’une licence d’essai gratuite ?**
-   - Des avertissements d’évaluation peuvent apparaître dans les documents créés avec une licence d’essai gratuite.
-4. **Aspose.Cells Java est-il adapté au traitement de données en temps réel ?**
-   - Bien qu'il excelle dans le traitement par lots, envisagez des optimisations supplémentaires pour les applications en temps réel.
-5. **Comment résoudre les erreurs de format de fichier lors de l'ouverture de fichiers TSV ?**
-   - Assurez-vous que les options de chargement sont correctement définies pour correspondre au format de votre fichier.
+**Comment gérer efficacement les fichiers TSV volumineux ?**  
+Utilisez les techniques de streaming fournies par Aspose.Cells pour traiter les données de manière incrémentielle.
+
+**Puis-je convertir des fichiers TSV dans un autre format à l'aide d'Aspose.Cells ?**  
+Oui, vous pouvez facilement exporter votre classeur dans différents formats tels que XLSX ou CSV.
+
+**Quelles sont les limites d’une licence d’essai gratuite ?**  
+Des avertissements d’évaluation peuvent apparaître dans les documents créés avec une licence d’essai gratuite.
+
+**Aspose.Cells Java est-il adapté au traitement de données en temps réel ?**  
+Bien qu'il excelle dans le traitement par lots, envisagez des optimisations supplémentaires pour les applications en temps réel.
+
+**Comment résoudre les erreurs de format de fichier lors de l'ouverture de fichiers TSV ?**  
+Assurez-vous que les options de chargement sont correctement définies pour correspondre au format de votre fichier.
 
 ## Ressources
 - [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/java/)

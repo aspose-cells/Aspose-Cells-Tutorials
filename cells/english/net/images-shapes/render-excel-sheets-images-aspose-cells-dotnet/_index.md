@@ -151,16 +151,21 @@ By following this guide, you can effectively render Excel sheets as images using
 Next steps could include integrating these capabilities into larger applications or automating image generation processes.
 
 ## FAQ Section
-1. **How do I handle large Excel files when rendering images?**
-   - Consider processing sheets individually to manage memory usage effectively.
-2. **Can I render specific cells instead of an entire sheet?**
-   - Yes, you can specify cell ranges using the `SheetRender` options for more targeted outputs.
-3. **What image formats are supported by Aspose.Cells?**
-   - Formats like PNG, JPEG, and BMP are commonly used; refer to documentation for a full list.
-4. **How do I troubleshoot rendering errors?**
-   - Check file paths, ensure the workbook is correctly loaded, and validate your render options.
-5. **Is it possible to automate this process in batch mode?**
-   - Yes, by scripting the logic and using .NET’s task automation capabilities.
+
+**How do I handle large Excel files when rendering images?**  
+Consider processing sheets individually to manage memory usage effectively.
+
+**Can I render specific cells instead of an entire sheet?**  
+Yes, you can specify cell ranges using the `SheetRender` options for more targeted outputs.
+
+**What image formats are supported by Aspose.Cells?**  
+Formats like PNG, JPEG, and BMP are commonly used; refer to documentation for a full list.
+
+**How do I troubleshoot rendering errors?**  
+Check file paths, ensure the workbook is correctly loaded, and validate your render options.
+
+**Is it possible to automate this process in batch mode?**  
+Yes, by scripting the logic and using .NET’s task automation capabilities.
 
 ## Resources
 - [Aspose.Cells Documentation](https://reference.aspose.com/cells/net/)

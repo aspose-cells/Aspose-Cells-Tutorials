@@ -180,20 +180,20 @@ Burada tartışılan çözümü projelerinizde uygulamaya çalışmanızı öner
 
 ## SSS Bölümü
 
-1. **Aspose.Cells için gereken minimum Java sürümü nedir?**  
-   - Java 8 veya üzeri önerilir.
+**Aspose.Cells için gereken minimum Java sürümü nedir?**  
+Java 8 veya üzeri önerilir.
 
-2. **Verileri birden fazla sütuna göre sıralayabilir miyim?**  
-   - Evet, sıralayıcıya ek anahtarlar ekleyerek `sorter.addKey()`.
+**Verileri birden fazla sütuna göre sıralayabilir miyim?**  
+Evet, sıralayıcıya ek anahtarlar ekleyerek `sorter.addKey()`.
 
-3. **Büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**  
-   - Aspose.Cells'in akış yeteneklerini kullanın ve bellek kullanımını dikkatli bir şekilde yönetin.
+**Büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**  
+Aspose.Cells'in akış yeteneklerini kullanın ve bellek kullanımını dikkatli bir şekilde yönetin.
 
-4. **Harici kaynaklardan gelen veriler üzerinde sıralama işlemi yapmak mümkün müdür?**  
-   - Kesinlikle, öncelikle harici verileri bir çalışma kitabına yükleyerek veya içe aktararak.
+**Harici kaynaklardan gelen veriler üzerinde sıralama işlemi yapmak mümkün müdür?**  
+Kesinlikle, öncelikle harici verileri bir çalışma kitabına yükleyerek veya içe aktararak.
 
-5. **Java için Aspose.Cells kullanırken karşılaşılan yaygın hatalar nelerdir?**  
-   - Yaygın sorunlar arasında dosya yolu hataları ve yanlış hücre başvuruları bulunur. Yolların doğru olduğundan ve aralıkların doğru şekilde tanımlandığından emin olun.
+**Java için Aspose.Cells kullanırken karşılaşılan yaygın hatalar nelerdir?**  
+Yaygın sorunlar arasında dosya yolu hataları ve yanlış hücre başvuruları bulunur. Yolların doğru olduğundan ve aralıkların doğru şekilde tanımlandığından emin olun.
 
 ## Kaynaklar
 

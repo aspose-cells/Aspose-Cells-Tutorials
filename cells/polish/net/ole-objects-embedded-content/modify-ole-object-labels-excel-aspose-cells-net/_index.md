@@ -112,20 +112,21 @@ Podczas pracy z dużymi plikami lub wieloma obiektami OLE:
 Teraz wiesz, jak uzyskać dostęp i modyfikować etykiety obiektów OLE za pomocą Aspose.Cells dla .NET. Ta możliwość może znacznie zwiększyć Twoją zdolność do automatyzacji i usprawnienia zarządzania plikami Excel w Twoich aplikacjach. Aby uzyskać dalsze informacje, rozważ zagłębienie się w inne funkcje oferowane przez Aspose.Cells, takie jak manipulacja wykresami lub funkcje importu/eksportu danych.
 
 ## Sekcja FAQ
-1. **Czym jest obiekt OLE w programie Excel?**
-   Obiekt OLE (Object Linking and Embedding) umożliwia osadzanie plików z różnych aplikacji w arkuszach Excela.
 
-2. **Czy mogę modyfikować wiele obiektów OLE jednocześnie za pomocą Aspose.Cells?**
-   Tak, możesz iterować przez `OleObjects` kolekcja umożliwiająca dostęp i modyfikację każdego obiektu indywidualnie.
+**Czym jest obiekt OLE w programie Excel?**  
+Obiekt OLE (Object Linking and Embedding) umożliwia osadzanie plików z różnych aplikacji w arkuszach Excela.
 
-3. **Czy istnieje ograniczenie liczby obiektów OLE, które mogę obsłużyć w pliku Excel za pomocą Aspose.Cells?**
-   Chociaż Aspose.Cells sprawnie obsługuje duże pliki, wydajność może się różnić w zależności od zasobów systemowych.
+**Czy mogę modyfikować wiele obiektów OLE jednocześnie za pomocą Aspose.Cells?**  
+Tak, możesz iterować przez `OleObjects` kolekcja umożliwiająca dostęp i modyfikację każdego obiektu indywidualnie.
 
-4. **Jak radzić sobie z błędami podczas dostępu do obiektów OLE?**
-   Wdrożenie bloków try-catch w celu sprawnego zarządzania wyjątkami, które mogą wystąpić podczas manipulowania plikami.
+**Czy istnieje ograniczenie liczby obiektów OLE, które mogę obsłużyć w pliku Excel za pomocą Aspose.Cells?**  
+Chociaż Aspose.Cells sprawnie obsługuje duże pliki, wydajność może się różnić w zależności od zasobów systemowych.
 
-5. **Czy mogę używać Aspose.Cells dla .NET w środowisku innym niż .NET?**
-   Mimo że biblioteka Aspose została zaprojektowana przede wszystkim dla platformy .NET, oferuje ona wersje przeznaczone dla innych środowisk, takich jak Java i C++.
+**Jak radzić sobie z błędami podczas dostępu do obiektów OLE?**  
+Wdrożenie bloków try-catch w celu sprawnego zarządzania wyjątkami, które mogą wystąpić podczas manipulowania plikami.
+
+**Czy mogę używać Aspose.Cells dla .NET w środowisku innym niż .NET?**  
+Mimo że biblioteka Aspose została zaprojektowana przede wszystkim dla platformy .NET, oferuje ona wersje przeznaczone dla innych środowisk, takich jak Java i C++.
 
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/)

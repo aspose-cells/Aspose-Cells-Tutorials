@@ -147,16 +147,21 @@ Sie können nun einzelne Seiten aus Excel-Arbeitsmappen und -Arbeitsblättern mi
 - Integrieren Sie diese Funktionen in größere Projekte, um Dokumenten-Workflows zu automatisieren.
 
 ## FAQ-Bereich
-1. **Was sind die Systemanforderungen für die Verwendung von Aspose.Cells für .NET?**
-   - Kompatibel mit .NET Framework Version 4.6 oder höher und .NET Core/Standard-Anwendungen.
-2. **Wie kann ich Druckerfehler bei der Verwendung von Aspose.Cells beheben?**
-   - Überprüfen Sie die Druckerkonnektivität, stellen Sie sicher, dass der Druckername korrekt angegeben ist, und überprüfen Sie die Gültigkeit des Seitenbereichs in Ihrem Code.
-3. **Kann ich in eine PDF-Datei drucken, anstatt einen physischen Drucker zu verwenden?**
-   - Ja, konfigurieren `ImageOrPrintOptions` um die Ausgabe zur weiteren Verteilung oder Archivierung als PDF zu speichern.
-4. **Was soll ich tun, wenn ich Lizenzprobleme mit Aspose.Cells habe?**
-   - Überprüfen Sie Ihre Lizenzkonfiguration und kontaktieren Sie [Aspose-Unterstützung](https://forum.aspose.com/c/cells/9) falls erforderlich.
-5. **Gibt es Einschränkungen beim Drucken großer Arbeitsmappen?**
-   - Die Leistung kann je nach Systemressourcen variieren. Erwägen Sie für eine optimale Verarbeitung das Aufteilen sehr großer Dokumente.
+
+**Was sind die Systemanforderungen für die Verwendung von Aspose.Cells für .NET?**  
+Kompatibel mit .NET Framework Version 4.6 oder höher und .NET Core/Standard-Anwendungen.
+
+**Wie kann ich Druckerfehler bei der Verwendung von Aspose.Cells beheben?**  
+Überprüfen Sie die Druckerkonnektivität, stellen Sie sicher, dass der Druckername korrekt angegeben ist, und überprüfen Sie die Gültigkeit des Seitenbereichs in Ihrem Code.
+
+**Kann ich in eine PDF-Datei drucken, anstatt einen physischen Drucker zu verwenden?**  
+Ja, konfigurieren `ImageOrPrintOptions` um die Ausgabe zur weiteren Verteilung oder Archivierung als PDF zu speichern.
+
+**Was soll ich tun, wenn ich Lizenzprobleme mit Aspose.Cells habe?**  
+Überprüfen Sie Ihre Lizenzkonfiguration und kontaktieren Sie [Aspose-Unterstützung](https://forum.aspose.com/c/cells/9) falls erforderlich.
+
+**Gibt es Einschränkungen beim Drucken großer Arbeitsmappen?**  
+Die Leistung kann je nach Systemressourcen variieren. Erwägen Sie für eine optimale Verarbeitung das Aufteilen sehr großer Dokumente.
 
 ## Ressourcen
 - **Dokumentation**: Entdecken Sie umfassende Anleitungen auf der [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/).

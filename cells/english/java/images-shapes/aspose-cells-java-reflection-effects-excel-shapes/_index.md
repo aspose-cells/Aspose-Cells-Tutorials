@@ -164,16 +164,21 @@ You've successfully learned how to implement reflection effects in Excel shapes 
 Try implementing this solution in your next project to see how it elevates your Excel files!
 
 ## FAQ Section
-1. **Can I apply multiple reflection effects on a single shape?**
-   - Yes, you can modify the same shape instance with different settings as needed.
-2. **What are the limitations of using Aspose.Cells for Java?**
-   - While powerful, Aspose.Cells may require a license for full functionality and support advanced features.
-3. **How do I handle errors in my reflection code?**
-   - Use try-catch blocks to manage exceptions and ensure your file paths and indices are correct.
-4. **Is it possible to automate the application of reflection effects to multiple shapes?**
-   - Yes, loop through shape collections and apply settings programmatically.
-5. **Where can I find more examples for Aspose.Cells?**
-   - Explore [Aspose documentation](https://reference.aspose.com/cells/java/) and community forums for additional resources and support.
+
+**Can I apply multiple reflection effects on a single shape?**  
+Yes, you can modify the same shape instance with different settings as needed.
+
+**What are the limitations of using Aspose.Cells for Java?**  
+While powerful, Aspose.Cells may require a license for full functionality and support advanced features.
+
+**How do I handle errors in my reflection code?**  
+Use try-catch blocks to manage exceptions and ensure your file paths and indices are correct.
+
+**Is it possible to automate the application of reflection effects to multiple shapes?**  
+Yes, loop through shape collections and apply settings programmatically.
+
+**Where can I find more examples for Aspose.Cells?**  
+Explore [Aspose documentation](https://reference.aspose.com/cells/java/) and community forums for additional resources and support.
 
 ## Resources
 - **Documentation:** [Aspose.Cells for Java Documentation](https://reference.aspose.com/cells/java/)

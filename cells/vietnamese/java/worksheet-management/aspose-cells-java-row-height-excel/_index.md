@@ -160,20 +160,20 @@ Bạn đã sẵn sàng thử chưa? Hãy áp dụng những gì bạn đã học
 
 ## Phần Câu hỏi thường gặp
 
-1. **Cách tốt nhất để cài đặt Aspose.Cells cho Java là gì?**
-   - Sử dụng các phụ thuộc của Maven hoặc Gradle để tích hợp liền mạch vào quy trình xây dựng của bạn.
+**Cách tốt nhất để cài đặt Aspose.Cells cho Java là gì?**  
+Sử dụng các phụ thuộc của Maven hoặc Gradle để tích hợp liền mạch vào quy trình xây dựng của bạn.
 
-2. **Tôi có thể thiết lập chiều cao hàng động dựa trên nội dung không?**
-   - Có, bạn có thể tính toán và điều chỉnh chiều cao hàng theo chương trình bằng cách phân tích kích thước nội dung.
+**Tôi có thể thiết lập chiều cao hàng động dựa trên nội dung không?**  
+Có, bạn có thể tính toán và điều chỉnh chiều cao hàng theo chương trình bằng cách phân tích kích thước nội dung.
 
-3. **Phải làm sao nếu tệp Excel của tôi quá lớn và không thể xử lý hiệu quả?**
-   - Hãy cân nhắc việc tối ưu hóa cấu trúc sổ làm việc hoặc xử lý dữ liệu theo từng phần.
+**Phải làm sao nếu tệp Excel của tôi quá lớn và không thể xử lý hiệu quả?**  
+Hãy cân nhắc việc tối ưu hóa cấu trúc sổ làm việc hoặc xử lý dữ liệu theo từng phần.
 
-4. **Làm thế nào để tôi có được giấy phép tạm thời cho Aspose.Cells?**
-   - Ghé thăm [Trang Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/) trên trang web của họ.
+**Làm thế nào để tôi có được giấy phép tạm thời cho Aspose.Cells?**  
+Ghé thăm [Trang Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/) trên trang web của họ.
 
-5. **Tôi có thể tìm thêm ví dụ về cách sử dụng Aspose.Cells cho Java ở đâu?**
-   - Các [Tài liệu Aspose](https://reference.aspose.com/cells/java/) là nguồn tài nguyên tuyệt vời cung cấp hướng dẫn chi tiết và mẫu mã.
+**Tôi có thể tìm thêm ví dụ về cách sử dụng Aspose.Cells cho Java ở đâu?**  
+Các [Tài liệu Aspose](https://reference.aspose.com/cells/java/) là nguồn tài nguyên tuyệt vời cung cấp hướng dẫn chi tiết và mẫu mã.
 
 ## Tài nguyên
 

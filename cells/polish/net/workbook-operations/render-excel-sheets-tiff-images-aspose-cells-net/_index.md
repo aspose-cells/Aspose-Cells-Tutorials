@@ -167,16 +167,21 @@ Postępując zgodnie z tym przewodnikiem, nauczyłeś się, jak używać Aspose.
 Gotowy na głębsze zanurzenie? Spróbuj wdrożyć rozwiązanie w swoich projektach już dziś!
 
 ## Sekcja FAQ
-1. **Jak obsługiwać wiele arkuszy?**
-   - Powtórz `book.Worksheets` kolekcja umożliwiająca indywidualny dostęp do każdego arkusza.
-2. **Czy mogę renderować w obrazie tylko określone komórki?**
-   - Tak, poprzez określenie zakresu w arkuszu kalkulacyjnym za pomocą `SheetRender` opcje.
-3. **Czy Aspose.Cells jest darmowy do użytku komercyjnego?**
-   - Dostępna jest licencja próbna, jednak w przypadku środowisk produkcyjnych konieczne jest zakupienie licencji.
-4. **Jakie są alternatywy dla kompresji TIFF?**
-   - Rozważ inne formaty obsługiwane przez Aspose, takie jak PNG lub JPEG, w zależności od swoich potrzeb.
-5. **Jak rozwiązywać problemy z renderowaniem?**
-   - Dokładnie sprawdź komunikaty o błędach i upewnij się, że wszystkie ścieżki i indeksy są poprawne; zapoznaj się z [Dokumentacja Aspose](https://reference.aspose.com/cells/net/) aby uzyskać wskazówki dotyczące rozwiązywania problemów.
+
+**Jak obsługiwać wiele arkuszy?**  
+Powtórz `book.Worksheets` kolekcja umożliwiająca indywidualny dostęp do każdego arkusza.
+
+**Czy mogę renderować w obrazie tylko określone komórki?**  
+Tak, poprzez określenie zakresu w arkuszu kalkulacyjnym za pomocą `SheetRender` opcje.
+
+**Czy Aspose.Cells jest darmowy do użytku komercyjnego?**  
+Dostępna jest licencja próbna, jednak w przypadku środowisk produkcyjnych konieczne jest zakupienie licencji.
+
+**Jakie są alternatywy dla kompresji TIFF?**  
+Rozważ inne formaty obsługiwane przez Aspose, takie jak PNG lub JPEG, w zależności od swoich potrzeb.
+
+**Jak rozwiązywać problemy z renderowaniem?**  
+Dokładnie sprawdź komunikaty o błędach i upewnij się, że wszystkie ścieżki i indeksy są poprawne; zapoznaj się z [Dokumentacja Aspose](https://reference.aspose.com/cells/net/) aby uzyskać wskazówki dotyczące rozwiązywania problemów.
 
 ## Zasoby
 - **Dokumentacja**:Przeglądaj kompleksowe przewodniki na [Dokumentacja Aspose.Cells](https://docs.aspose.com/cells/net/).

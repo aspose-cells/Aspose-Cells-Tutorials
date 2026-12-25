@@ -164,23 +164,6 @@ workbook.save(outDir + "/DisplayBullets_out.xlsx");
 - **HTML Not Rendering** – Ensure the HTML is well‑formed and uses supported CSS properties; Aspose.Cells does not support every CSS rule.  
 - **Bullets Not Showing** – The Wingdings font must be available on the machine where the Excel file is opened.
 
-## FAQ Section
-
-1. **How do I handle large datasets with Aspose.Cells for Java?**  
-   - Use batch processing and memory‑optimization techniques to manage large workbooks effectively.
-
-2. **Can I customize font styles in HTML cells beyond what's shown here?**  
-   - Yes, `setHtmlString` supports a wide range of CSS styling options for rich text formatting.
-
-3. **What if my workbook fails to save due to permission issues?**  
-   - Ensure your application has write permissions for the specified output directory.
-
-4. **How can I convert Excel files between different formats using Aspose.Cells?**  
-   - Use the `save` method with the desired file extension (e.g., `.csv`, `.pdf`) or format‑specific save options.
-
-5. **Is there support for scripting languages other than Java with Aspose.Cells?**  
-   - Yes, Aspose.Cells is available for .NET, Python, and other platforms.
-
 ## Frequently asked questions
 
 **Q: How do I **embed html in excel** cells without using Wingdings for bullets?**  
@@ -194,6 +177,21 @@ A: Yes—use the `Cell.setValue` method with Unicode bullets or apply a custom n
 
 **Q: Does this approach work with **generate excel file java** on cloud platforms?**  
 A: Absolutely. The library is pure Java and works in any environment where the JRE is available, including AWS Lambda, Azure Functions, and Google Cloud Run.
+
+**Q: How do I handle large datasets with Aspose.Cells for Java?**  
+Use batch processing and memory‑optimization techniques to manage large workbooks effectively.
+
+**Q: Can I customize font styles in HTML cells beyond what's shown here?**  
+Yes, `setHtmlString` supports a wide range of CSS styling options for rich text formatting.
+
+**Q: What if my workbook fails to save due to permission issues?**  
+Ensure your application has write permissions for the specified output directory.
+
+**Q: How can I convert Excel files between different formats using Aspose.Cells?**  
+Use the `save` method with the desired file extension (e.g., `.csv`, `.pdf`) or format‑specific save options.
+
+**Q: Is there support for scripting languages other than Java with Aspose.Cells?**  
+Yes, Aspose.Cells is available for .NET, Python, and other platforms.
 
 ## Resources
 

@@ -160,20 +160,21 @@ Aspose.Cells for .NET'i entegre ederek Excel'de metin kutularını kolayca oluş
 **Harekete Geçirici Mesaj**: Bu çözümleri projelerinize uygulamayı deneyin ve Aspose.Cells aracılığıyla Excel'in gelişmiş yeteneklerini deneyimleyin!
 
 ## SSS Bölümü (H2)
-1. **Aspose.Cells for .NET'i nasıl kurarım?**
-   - Yukarıda gösterildiği gibi .NET CLI'yi veya Paket Yöneticisini kullanarak projenize ekleyin.
 
-2. **Aspose.Cells kullanarak metin kutusu yazı tiplerini özelleştirebilir miyim?**
-   - Evet, renk, boyut ve stil gibi yazı tipi özelliklerini program aracılığıyla ayarlayabilirsiniz.
+**Aspose.Cells for .NET'i nasıl kurarım?**  
+Yukarıda gösterildiği gibi .NET CLI'yi veya Paket Yöneticisini kullanarak projenize ekleyin.
 
-3. **Aspose.Cells'de PlacementType nedir?**
-   - Bir metin kutusunun çalışma sayfasına göre nasıl davranacağını tanımlar, örneğin FREE_FLOATING veya MOVE_AND_SIZE.
+**Aspose.Cells kullanarak metin kutusu yazı tiplerini özelleştirebilir miyim?**  
+Evet, renk, boyut ve stil gibi yazı tipi özelliklerini program aracılığıyla ayarlayabilirsiniz.
 
-4. **Metin kutularına köprü metinleri nasıl eklerim?**
-   - Kullanmak `addHyperlink` İstenilen URL'ye sahip TextBox nesnesindeki yöntem.
+**Aspose.Cells'de PlacementType nedir?**  
+Bir metin kutusunun çalışma sayfasına göre nasıl davranacağını tanımlar, örneğin FREE_FLOATING veya MOVE_AND_SIZE.
 
-5. **Aspose.Cells for .NET kullanımına ilişkin daha fazla örneği nerede bulabilirim?**
-   - Ziyaret edin [Aspose belgeleri](https://reference.aspose.com/cells/net/) ve çeşitli eğitimleri ve API referanslarını keşfedin.
+**Metin kutularına köprü metinleri nasıl eklerim?**  
+Kullanmak `addHyperlink` İstenilen URL'ye sahip TextBox nesnesindeki yöntem.
+
+**Aspose.Cells for .NET kullanımına ilişkin daha fazla örneği nerede bulabilirim?**  
+Ziyaret edin [Aspose belgeleri](https://reference.aspose.com/cells/net/) ve çeşitli eğitimleri ve API referanslarını keşfedin.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/)

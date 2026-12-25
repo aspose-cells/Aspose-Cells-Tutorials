@@ -207,11 +207,12 @@ In questo tutorial, abbiamo esplorato come Java possa essere efficacemente integ
 **Invito all'azione:** Prova a implementare queste soluzioni nel tuo progetto oggi stesso!
 
 ## Sezione FAQ
-1. **Come posso garantire la compatibilità tra Java e .NET quando utilizzo Aspose.Cells?**
-   - Assicurati di aver configurato correttamente entrambi gli ambienti, concentrandoti sulle dipendenze e sulle versioni delle librerie.
 
-2. **Quali sono alcuni problemi comuni durante la creazione di directory in Java?**
-   - Controllare eventuali errori di autorizzazione e verificare la correttezza del percorso per evitare eccezioni.
+**Come posso garantire la compatibilità tra Java e .NET quando utilizzo Aspose.Cells?**  
+Assicurati di aver configurato correttamente entrambi gli ambienti, concentrandoti sulle dipendenze e sulle versioni delle librerie.
 
-3. **Posso personalizzare lo stile del trattino oltre alle opzioni predefinite in Aspose.Cells?**
-   - Sebbene esistano stili standard come continuo o tratteggiato, le personalizzazioni potrebbero richiedere una logica aggiuntiva esterna ai metodi integrati.
+**Quali sono alcuni problemi comuni durante la creazione di directory in Java?**  
+Controllare eventuali errori di autorizzazione e verificare la correttezza del percorso per evitare eccezioni.
+
+**Posso personalizzare lo stile del trattino oltre alle opzioni predefinite in Aspose.Cells?**  
+Sebbene esistano stili standard come continuo o tratteggiato, le personalizzazioni potrebbero richiedere una logica aggiuntiva esterna ai metodi integrati.

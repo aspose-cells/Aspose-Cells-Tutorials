@@ -211,16 +211,21 @@ Je beheerst nu het instellen van matrixformules, het toepassen van getalstijlen,
 Klaar voor de volgende stap? Duik in meer geavanceerde onderwerpen of integreer deze oplossingen in uw huidige projecten!
 
 ## FAQ-sectie
-1. **Wat is een matrixformule in Excel?**
-   - Met matrixformules worden meerdere berekeningen uitgevoerd op één of meer items in een bereik.
-2. **Hoe pas ik nummerstijlen toe met Aspose.Cells?**
-   - Gebruik de `setNumber` methode op het stijlobject van een cel om deze te formatteren.
-3. **Kan ik de berekeningslogica met Aspose.Cells aanpassen?**
-   - Ja, door aangepaste functies in te stellen en te gebruiken `CalculationOptions`.
-4. **Wat zijn de voordelen van de handmatige berekeningsmodus?**
-   - Het verbetert de prestaties door onnodige herberekeningen te voorkomen.
-5. **Hoe sla ik een werkmap op als PDF met Aspose.Cells?**
-   - Gebruik de `save` methode met de juiste bestandsextensie (`.pdf`).
+
+**Wat is een matrixformule in Excel?**  
+Met matrixformules worden meerdere berekeningen uitgevoerd op één of meer items in een bereik.
+
+**Hoe pas ik nummerstijlen toe met Aspose.Cells?**  
+Gebruik de `setNumber` methode op het stijlobject van een cel om deze te formatteren.
+
+**Kan ik de berekeningslogica met Aspose.Cells aanpassen?**  
+Ja, door aangepaste functies in te stellen en te gebruiken `CalculationOptions`.
+
+**Wat zijn de voordelen van de handmatige berekeningsmodus?**  
+Het verbetert de prestaties door onnodige herberekeningen te voorkomen.
+
+**Hoe sla ik een werkmap op als PDF met Aspose.Cells?**  
+Gebruik de `save` methode met de juiste bestandsextensie (`.pdf`).
 
 ## Bronnen
 - [Aspose.Cells-documentatie](https://reference.aspose.com/cells/java/)

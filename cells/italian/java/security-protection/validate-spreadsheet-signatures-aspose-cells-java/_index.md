@@ -180,16 +180,20 @@ Per approfondire ulteriormente, ti consigliamo di approfondire altre funzionalit
 
 ## Sezione FAQ
 
-1. **Posso usare Aspose.Cells senza licenza?**
-   - Sì, ma la versione di valutazione presenta delle limitazioni in termini di funzionalità e dimensioni dei file.
-2. **Come posso gestire più firme digitali in un unico foglio di calcolo?**
-   - Utilizzare il `DigitalSignatureCollection` per scorrere ogni firma per la convalida.
-3. **Cosa succede se la mia firma non è valida?**
-   - Per ulteriori accertamenti, controlla i dettagli del certificato o consulta il tuo reparto IT.
-4. **Aspose.Cells può convalidare i file Excel su un server?**
-   - Assolutamente sì, è progettato sia per applicazioni desktop che lato server.
-5. **Sono supportati anche altri formati di fogli di calcolo oltre a Excel?**
-   - Sì, Aspose.Cells supporta vari formati, tra cui XLSX, CSV e altri.
+**Posso usare Aspose.Cells senza licenza?**  
+Sì, ma la versione di valutazione presenta delle limitazioni in termini di funzionalità e dimensioni dei file.
+
+**Come posso gestire più firme digitali in un unico foglio di calcolo?**  
+Utilizzare il `DigitalSignatureCollection` per scorrere ogni firma per la convalida.
+
+**Cosa succede se la mia firma non è valida?**  
+Per ulteriori accertamenti, controlla i dettagli del certificato o consulta il tuo reparto IT.
+
+**Aspose.Cells può convalidare i file Excel su un server?**  
+Assolutamente sì, è progettato sia per applicazioni desktop che lato server.
+
+**Sono supportati anche altri formati di fogli di calcolo oltre a Excel?**  
+Sì, Aspose.Cells supporta vari formati, tra cui XLSX, CSV e altri.
 
 ## Risorse
 - [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/java/)

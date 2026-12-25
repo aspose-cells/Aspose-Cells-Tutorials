@@ -163,16 +163,21 @@ You now possess the knowledge to add VBA modules to Excel files using Aspose.Cel
 **Next Steps**: Experiment with more complex VBA scripts or explore additional Aspose.Cells features like chart manipulation or data analysis tools.
 
 ## FAQ Section
-1. **What is the minimum Java version required for Aspose.Cells?**
-   - Ensure you are using a compatible JDK version (Java 8 or newer) to avoid compatibility issues.
-2. **How can I troubleshoot if my VBA code doesn't run as expected?**
-   - Check for syntax errors in your VBA script and ensure the workbook is saved with the `.xlsm` extension.
-3. **Can Aspose.Cells handle large Excel files efficiently?**
-   - Yes, it's designed to manage large datasets effectively, though performance can vary based on system resources.
-4. **Is there a limit to the number of VBA modules I can add?**
-   - There is no hard limit imposed by Aspose.Cells; however, keep in mind practical limitations based on your specific use case and Excel version.
-5. **Where can I find more examples or documentation for Aspose.Cells?**
-   - Visit [Aspose Documentation](https://reference.aspose.com/cells/java/) to explore detailed guides and code samples.
+
+**What is the minimum Java version required for Aspose.Cells?**  
+Ensure you are using a compatible JDK version (Java 8 or newer) to avoid compatibility issues.
+
+**How can I troubleshoot if my VBA code doesn't run as expected?**  
+Check for syntax errors in your VBA script and ensure the workbook is saved with the `.xlsm` extension.
+
+**Can Aspose.Cells handle large Excel files efficiently?**  
+Yes, it's designed to manage large datasets effectively, though performance can vary based on system resources.
+
+**Is there a limit to the number of VBA modules I can add?**  
+There is no hard limit imposed by Aspose.Cells; however, keep in mind practical limitations based on your specific use case and Excel version.
+
+**Where can I find more examples or documentation for Aspose.Cells?**  
+Visit [Aspose Documentation](https://reference.aspose.com/cells/java/) to explore detailed guides and code samples.
 
 ## Resources
 - **Documentation**: Dive into comprehensive guides at [Aspose.Cells Java Reference](https://reference.aspose.com/cells/java/).

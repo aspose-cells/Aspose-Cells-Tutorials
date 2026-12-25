@@ -175,16 +175,21 @@ Este tutorial abordó aspectos clave de la gestión de libros de Excel y la conf
 Para explorar más, considere explorar funciones más avanzadas como la manipulación de gráficos o los estilos personalizados en Aspose.Cells. ¿Listo para dar el siguiente paso? ¡Implemente estas técnicas en sus proyectos hoy mismo!
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo configuro Aspose.Cells para Java con Gradle?**
-   - Incluir `implementation 'com.aspose:aspose-cells:25.3'` En tu `build.gradle`.
-2. **¿Puedo utilizar Aspose.Cells sin una licencia?**
-   - Sí, pero el resultado tendrá limitaciones de evaluación. Obtenga una licencia temporal o completa para disfrutar de funcionalidad sin restricciones.
-3. **¿Cómo puedo manejar archivos grandes de Excel de manera eficiente?**
-   - Procese datos en fragmentos más pequeños y aproveche la recolección de basura de Java para administrar el uso de la memoria de manera efectiva.
-4. **¿Cuáles son las mejores prácticas para gestionar hojas de trabajo?**
-   - Utilice nombres significativos y organice sus hojas de forma lógica para mejorar la legibilidad y la accesibilidad.
-5. **¿Es posible exportar sólo páginas específicas como PDF?**
-   - Sí, configurar `PdfSaveOptions` para especificar rangos de páginas o marcadores que dirijan a secciones particulares de su libro de trabajo.
+
+**¿Cómo configuro Aspose.Cells para Java con Gradle?**  
+Incluir `implementation 'com.aspose:aspose-cells:25.3'` En tu `build.gradle`.
+
+**¿Puedo utilizar Aspose.Cells sin una licencia?**  
+Sí, pero el resultado tendrá limitaciones de evaluación. Obtenga una licencia temporal o completa para disfrutar de funcionalidad sin restricciones.
+
+**¿Cómo puedo manejar archivos grandes de Excel de manera eficiente?**  
+Procese datos en fragmentos más pequeños y aproveche la recolección de basura de Java para administrar el uso de la memoria de manera efectiva.
+
+**¿Cuáles son las mejores prácticas para gestionar hojas de trabajo?**  
+Utilice nombres significativos y organice sus hojas de forma lógica para mejorar la legibilidad y la accesibilidad.
+
+**¿Es posible exportar sólo páginas específicas como PDF?**  
+Sí, configurar `PdfSaveOptions` para especificar rangos de páginas o marcadores que dirijan a secciones particulares de su libro de trabajo.
 
 ## Recursos
 - [Documentación de Aspose.Cells](https://reference.aspose.com/cells/java/)

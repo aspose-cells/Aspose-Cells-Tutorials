@@ -135,16 +135,20 @@ Si ce tutoriel vous a été utile, essayez d'appliquer ces techniques à vos pro
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Cells ?**
-   - Une bibliothèque pour gérer les fichiers Excel par programmation.
-2. **Comment gérer les erreurs lors de la modification des commentaires ?**
-   - Assurez-vous que vos chemins de fichiers sont corrects et que la feuille de calcul/les index existent.
-3. **Puis-je utiliser Aspose.Cells sans licence ?**
-   - Oui, avec certaines limitations. Envisagez d'obtenir une licence temporaire ou complète pour bénéficier de fonctionnalités étendues.
-4. **Est-il possible de modifier d’autres éléments Excel à l’aide d’Aspose.Cells ?**
-   - Absolument ! Aspose.Cells prend en charge la manipulation complète de divers composants Excel.
-5. **Quelles sont les meilleures pratiques de gestion de la mémoire avec Aspose.Cells ?**
-   - Allouez une mémoire JVM adéquate et traitez les classeurs efficacement.
+**Qu'est-ce qu'Aspose.Cells ?**  
+Une bibliothèque pour gérer les fichiers Excel par programmation.
+
+**Comment gérer les erreurs lors de la modification des commentaires ?**  
+Assurez-vous que vos chemins de fichiers sont corrects et que la feuille de calcul/les index existent.
+
+**Puis-je utiliser Aspose.Cells sans licence ?**  
+Oui, avec certaines limitations. Envisagez d'obtenir une licence temporaire ou complète pour bénéficier de fonctionnalités étendues.
+
+**Est-il possible de modifier d’autres éléments Excel à l’aide d’Aspose.Cells ?**  
+Absolument ! Aspose.Cells prend en charge la manipulation complète de divers composants Excel.
+
+**Quelles sont les meilleures pratiques de gestion de la mémoire avec Aspose.Cells ?**  
+Allouez une mémoire JVM adéquate et traitez les classeurs efficacement.
 
 ## Ressources
 

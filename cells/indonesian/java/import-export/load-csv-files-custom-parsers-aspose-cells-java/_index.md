@@ -221,17 +221,17 @@ Untuk terus menjelajahi apa yang ditawarkan Aspose.Cells, pertimbangkan untuk me
 
 ## GYIK szekció
 
-1. **Versi Aspose.Cells apa yang harus saya gunakan?**
-   - Rilis stabil terbaru direkomendasikan untuk memastikan Anda memiliki fitur terkini dan perbaikan bug.
+**Versi Aspose.Cells apa yang harus saya gunakan?**  
+Rilis stabil terbaru direkomendasikan untuk memastikan Anda memiliki fitur terkini dan perbaikan bug.
 
-2. **Bisakah saya mengurai format tanggal yang berbeda dengan pengurai khusus?**
-   - Ya, dengan menyesuaikan `SimpleDateFormat` a te `DateParser`.
+**Bisakah saya mengurai format tanggal yang berbeda dengan pengurai khusus?**  
+Ya, dengan menyesuaikan `SimpleDateFormat` a te `DateParser`.
 
-3. **Bagaimana cara menangani kesalahan selama penguraian?**
-   - Terapkan penanganan kesalahan dalam metode parser khusus Anda untuk mengelola pengecualian dengan baik.
+**Bagaimana cara menangani kesalahan selama penguraian?**  
+Terapkan penanganan kesalahan dalam metode parser khusus Anda untuk mengelola pengecualian dengan baik.
 
-4. **Apakah mungkin memuat format file lain menggunakan Aspose.Cells?**
-   - Tentu saja! Aspose.Cells mendukung berbagai format file termasuk XLS, XLSX, dan banyak lagi.
+**Apakah mungkin memuat format file lain menggunakan Aspose.Cells?**  
+Tentu saja! Aspose.Cells mendukung berbagai format file termasuk XLS, XLSX, dan banyak lagi.
 
-5. **Hol találok támogatást, ha problémákba ütközöm?**
-   - Látogassa meg a [Aspose Fórum](https://forum.aspose.com/) untuk bantuan dari pakar komunitas.
+**Hol találok támogatást, ha problémákba ütközöm?**  
+Látogassa meg a [Aspose Fórum](https://forum.aspose.com/) untuk bantuan dari pakar komunitas.

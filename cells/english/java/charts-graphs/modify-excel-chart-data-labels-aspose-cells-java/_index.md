@@ -177,20 +177,20 @@ Explore additional features provided by Aspose.Cells, such as creating charts fr
 
 ## FAQ Section
 
-1. **How do I handle large workbooks with Aspose.Cells?**
-   - Use streaming and optimize memory usage by processing one worksheet at a time.
-   
-2. **Can I modify charts in Excel files without opening them?**
-   - Yes, Aspose.Cells allows you to manipulate Excel content programmatically.
+**How do I handle large workbooks with Aspose.Cells?**  
+Use streaming and optimize memory usage by processing one worksheet at a time.
 
-3. **What if my data labels exceed the chart size?**
-   - Adjust label formatting options or consider alternative visualization methods.
+**Can I modify charts in Excel files without opening them?**  
+Yes, Aspose.Cells allows you to manipulate Excel content programmatically.
 
-4. **Is there support for other file formats besides XLS and XLSX?**
-   - Yes, Aspose.Cells supports a wide range of spreadsheet formats.
+**What if my data labels exceed the chart size?**  
+Adjust label formatting options or consider alternative visualization methods.
 
-5. **How do I manage licenses in production environments?**
-   - Use a purchased license to ensure uninterrupted access to all features.
+**Is there support for other file formats besides XLS and XLSX?**  
+Yes, Aspose.Cells supports a wide range of spreadsheet formats.
+
+**How do I manage licenses in production environments?**  
+Use a purchased license to ensure uninterrupted access to all features.
 
 ## Resources
 

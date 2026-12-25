@@ -161,16 +161,20 @@ Denemeye hazır mısınız? Çözümü bir sonraki projenizde uygulayın ve ne k
 
 ## SSS Bölümü
 
-1. **Aspose.Cells kullanarak biçimlendirilmiş hücreleri kopyalayabilir miyim?**
-   - Evet, çalışma sayfaları kopyalanırken hücre biçimlendirmesi korunur.
-2. **Dosya yükleme sırasında oluşan hataları nasıl çözebilirim?**
-   - Dosya yollarınızın doğru olduğundan emin olun ve istisnaları yönetmek için try-catch bloklarını kullanın.
-3. **Koşullu biçimlendirme kurallarını kopyalamak mümkün müdür?**
-   - Kesinlikle! Aspose.Cells, koşullu biçimler de dahil olmak üzere tüm çalışma sayfası öğelerinin kopyalanmasını destekler.
-4. **Bu işlemi birden fazla dosya için otomatikleştirebilir miyim?**
-   - Evet, çalışma kitaplarının bulunduğu bir dizinde dolaşabilir ve aynı mantığı programlı olarak uygulayabilirsiniz.
-5. **Çalışma kitabımda kopyalanacak birden fazla sayfa varsa ne yapmalıyım?**
-   - Üzerinde yineleme yapın `Worksheets` toplama ve kullanma `Copy` Gerektiğinde her çalışma kağıdına yöntemi uygulayın.
+**Aspose.Cells kullanarak biçimlendirilmiş hücreleri kopyalayabilir miyim?**  
+Evet, çalışma sayfaları kopyalanırken hücre biçimlendirmesi korunur.
+
+**Dosya yükleme sırasında oluşan hataları nasıl çözebilirim?**  
+Dosya yollarınızın doğru olduğundan emin olun ve istisnaları yönetmek için try-catch bloklarını kullanın.
+
+**Koşullu biçimlendirme kurallarını kopyalamak mümkün müdür?**  
+Kesinlikle! Aspose.Cells, koşullu biçimler de dahil olmak üzere tüm çalışma sayfası öğelerinin kopyalanmasını destekler.
+
+**Bu işlemi birden fazla dosya için otomatikleştirebilir miyim?**  
+Evet, çalışma kitaplarının bulunduğu bir dizinde dolaşabilir ve aynı mantığı programlı olarak uygulayabilirsiniz.
+
+**Çalışma kitabımda kopyalanacak birden fazla sayfa varsa ne yapmalıyım?**  
+Üzerinde yineleme yapın `Worksheets` toplama ve kullanma `Copy` Gerektiğinde her çalışma kağıdına yöntemi uygulayın.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/)

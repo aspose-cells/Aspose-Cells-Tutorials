@@ -196,13 +196,18 @@ Al dominar estas funciones esenciales de Aspose.Cells para Java, podrá automati
 Explore más a fondo sumergiéndose en el extenso catálogo de Aspose.Cells. [documentación](https://reference.aspose.com/cells/java/) o intente integrarlo con otros sistemas Java para mejorar la funcionalidad.
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.Cells para Java?**
-   - Es una potente biblioteca para gestionar archivos Excel en aplicaciones Java, facilitando la manipulación de datos y las tareas de automatización.
-2. **¿Cómo configuro títulos de impresión usando Aspose.Cells?**
-   - Utilice el `PageSetup.setPrintTitleColumns()` y `setPrintTitleRows()` métodos para definir columnas y filas como títulos de impresión.
-3. **¿Puede Aspose.Cells manejar archivos grandes de Excel de manera eficiente?**
-   - Sí, con una gestión adecuada de los recursos y siguiendo las mejores prácticas para el uso de la memoria.
-4. **¿Cuáles son algunos casos de uso comunes de Aspose.Cells en Java?**
-   - Los informes financieros, la exportación de datos y la generación de plantillas dinámicas son aplicaciones populares.
-5. **¿Cómo puedo solucionar problemas con Aspose.Cells?**
-   - Consultar el [documentación oficial](https://reference.aspose.com/cells/java/) o buscar apoyo en los foros de la comunidad.
+
+**¿Qué es Aspose.Cells para Java?**  
+Es una potente biblioteca para gestionar archivos Excel en aplicaciones Java, facilitando la manipulación de datos y las tareas de automatización.
+
+**¿Cómo configuro títulos de impresión usando Aspose.Cells?**  
+Utilice el `PageSetup.setPrintTitleColumns()` y `setPrintTitleRows()` métodos para definir columnas y filas como títulos de impresión.
+
+**¿Puede Aspose.Cells manejar archivos grandes de Excel de manera eficiente?**  
+Sí, con una gestión adecuada de los recursos y siguiendo las mejores prácticas para el uso de la memoria.
+
+**¿Cuáles son algunos casos de uso comunes de Aspose.Cells en Java?**  
+Los informes financieros, la exportación de datos y la generación de plantillas dinámicas son aplicaciones populares.
+
+**¿Cómo puedo solucionar problemas con Aspose.Cells?**  
+Consultar el [documentación oficial](https://reference.aspose.com/cells/java/) o buscar apoyo en los foros de la comunidad.

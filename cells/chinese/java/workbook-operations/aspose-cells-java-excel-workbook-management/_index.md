@@ -185,20 +185,20 @@ public class GetNamedRanges {
 
 ## 常见问题解答部分
 
-1. **Aspose.Cells for Java 用于什么？**
-   - 它是一个强大的库，无需安装 Microsoft Office 即可以编程方式创建、修改和分析 Excel 文件。
-   
-2. **如何开始使用 Aspose.Cells for Java？**
-   - 使用 Maven 或 Gradle 将库添加为项目中的依赖项，下载许可证，然后按照本教程开始。
+**Aspose.Cells for Java 用于什么？**  
+它是一个强大的库，无需安装 Microsoft Office 即可以编程方式创建、修改和分析 Excel 文件。
 
-3. **我可以使用 Aspose.Cells 操作现有的 Excel 文件吗？**
-   - 是的，您可以轻松打开、修改和保存现有的 Excel 工作簿。
+**如何开始使用 Aspose.Cells for Java？**  
+使用 Maven 或 Gradle 将库添加为项目中的依赖项，下载许可证，然后按照本教程开始。
 
-4. **什么是命名范围？为什么它们很重要？**
-   - 命名范围允许轻松引用工作簿中的特定单元格或区域，从而简化数据操作任务。
+**我可以使用 Aspose.Cells 操作现有的 Excel 文件吗？**  
+是的，您可以轻松打开、修改和保存现有的 Excel 工作簿。
 
-5. **如何解决 Aspose.Cells for Java 的常见问题？**
-   - 确保文件路径正确，检查库版本，并参考官方文档和论坛寻求支持。
+**什么是命名范围？为什么它们很重要？**  
+命名范围允许轻松引用工作簿中的特定单元格或区域，从而简化数据操作任务。
+
+**如何解决 Aspose.Cells for Java 的常见问题？**  
+确保文件路径正确，检查库版本，并参考官方文档和论坛寻求支持。
 
 ## 资源
 

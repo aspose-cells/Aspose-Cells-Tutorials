@@ -153,20 +153,20 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách tạo một s
 
 ## Phần Câu hỏi thường gặp (H2)
 
-1. **Làm thế nào để xử lý các tệp XML lớn bằng Aspose.Cells?**
-   - Hãy cân nhắc việc chia nhỏ các tệp XML lớn thành các phần nhỏ hơn hoặc tối ưu hóa quá trình tải để quản lý bộ nhớ hiệu quả.
+**Làm thế nào để xử lý các tệp XML lớn bằng Aspose.Cells?**  
+Hãy cân nhắc việc chia nhỏ các tệp XML lớn thành các phần nhỏ hơn hoặc tối ưu hóa quá trình tải để quản lý bộ nhớ hiệu quả.
 
-2. **Tôi có thể sửa đổi bảng tính hiện có bằng Aspose.Cells không?**
-   - Có, bạn có thể mở và chỉnh sửa sổ làm việc bằng cách tải chúng bằng `Workbook.Load()` phương pháp trước khi thêm bất kỳ dữ liệu mới nào.
+**Tôi có thể sửa đổi bảng tính hiện có bằng Aspose.Cells không?**  
+Có, bạn có thể mở và chỉnh sửa sổ làm việc bằng cách tải chúng bằng `Workbook.Load()` phương pháp trước khi thêm bất kỳ dữ liệu mới nào.
 
-3. **Có thể ánh xạ nhiều tệp XML vào một bảng tính không?**
-   - Chắc chắn rồi! Bạn có thể thêm nhiều bản đồ XML tùy theo nhu cầu bằng cách sử dụng `XmlMaps.Add()` phương pháp cho từng tập tin.
+**Có thể ánh xạ nhiều tệp XML vào một bảng tính không?**  
+Chắc chắn rồi! Bạn có thể thêm nhiều bản đồ XML tùy theo nhu cầu bằng cách sử dụng `XmlMaps.Add()` phương pháp cho từng tập tin.
 
-4. **Điều gì xảy ra nếu đường dẫn tệp XML của tôi không chính xác?**
-   - Thư viện sẽ đưa ra một ngoại lệ, vì vậy hãy đảm bảo đường dẫn chính xác và có thể truy cập được trước khi chạy mã của bạn.
+**Điều gì xảy ra nếu đường dẫn tệp XML của tôi không chính xác?**  
+Thư viện sẽ đưa ra một ngoại lệ, vì vậy hãy đảm bảo đường dẫn chính xác và có thể truy cập được trước khi chạy mã của bạn.
 
-5. **Tôi có thể sử dụng Aspose.Cells mà không cần giấy phép không?**
-   - Bạn có thể chạy thư viện ở chế độ đánh giá với một số hạn chế nhất định; việc xin cấp giấy phép tạm thời hoặc mua giấy phép sẽ loại bỏ những hạn chế này.
+**Tôi có thể sử dụng Aspose.Cells mà không cần giấy phép không?**  
+Bạn có thể chạy thư viện ở chế độ đánh giá với một số hạn chế nhất định; việc xin cấp giấy phép tạm thời hoặc mua giấy phép sẽ loại bỏ những hạn chế này.
 
 ## Tài nguyên
 

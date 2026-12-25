@@ -140,20 +140,20 @@ Testa att implementera den här lösningen idag och se hur mycket tid du kan spa
 
 ## Vanliga frågor (H2)
 
-1. **Hur hanterar jag stora Excel-filer med Aspose.Cells?** 
-   Överväg att använda minneseffektiva metoder som att strömma data eller optimera cellåtkomstmönster.
-   
-2. **Kan jag använda Aspose.Cells för .NET utan att köpa en licens?**
-   Ja, du kan börja med en gratis provperiod och senare skaffa en tillfällig eller fullständig licens efter behov.
+**Hur hanterar jag stora Excel-filer med Aspose.Cells?**  
+Överväg att använda minneseffektiva metoder som att strömma data eller optimera cellåtkomstmönster.
 
-3. **Vilka är vanliga fel när man tillämpar delsummor?**
-   Se till att din `CellArea` är korrekt definierad för att undvika undantag utanför gränserna.
+**Kan jag använda Aspose.Cells för .NET utan att köpa en licens?**  
+Ja, du kan börja med en gratis provperiod och senare skaffa en tillfällig eller fullständig licens efter behov.
 
-4. **Är Aspose.Cells kompatibelt med alla Excel-versioner?**
-   Ja, den stöder olika format inklusive XLS, XLSX och CSV.
+**Vilka är vanliga fel när man tillämpar delsummor?**  
+Se till att din `CellArea` är korrekt definierad för att undvika undantag utanför gränserna.
 
-5. **Hur kan jag bidra till Aspose-communityn eller få stöd?**
-   Besök [Aspose Supportforum](https://forum.aspose.com/c/cells/9) för hjälp eller för att dela dina insikter med andra användare.
+**Är Aspose.Cells kompatibelt med alla Excel-versioner?**  
+Ja, den stöder olika format inklusive XLS, XLSX och CSV.
+
+**Hur kan jag bidra till Aspose-communityn eller få stöd?**  
+Besök [Aspose Supportforum](https://forum.aspose.com/c/cells/9) för hjälp eller för att dela dina insikter med andra användare.
 
 ## Resurser
 

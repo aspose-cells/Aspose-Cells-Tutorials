@@ -157,16 +157,22 @@ wb.save(outDir + "/ModifyPivotTableQuickStyle_out.xlsx");
 Bu kılavuzu takip ederek, Aspose.Cells for Java kullanarak Excel raporlarınızı nasıl geliştireceğinizi öğrendiniz. Bu teknikler, veri sunumlarınıza netlik ve görsel çekicilik sağlayarak onları daha içgörülü ve profesyonel hale getirir.
 **Sonraki Adımlar:** Bu stilleri kendi projelerinize entegre ederek veya Aspose.Cells kitaplığında bulunan ek özelleştirmelerle işlevselliği genişleterek deneyler yapın.
 ## SSS Bölümü
-1. **Yazı tipi boyutunu ve rengini nasıl değiştirebilirim?**
-   - Faydalanmak `style.getFont().setSize(int size)` Renkleri ayarlamanın yanı sıra yazı tipi boyutunu da ayarlamak için.
-2. **Bu stilleri aynı anda birden fazla pivot tabloya uygulayabilir miyim?**
-   - Evet, çalışma sayfasındaki tüm pivot tabloları üzerinde yineleme yapın ve istediğiniz stili programlı olarak uygulayın.
-3. **Aspose.Cells ile büyük Excel dosyalarını yönetmek için en iyi uygulamalar nelerdir?**
-   - Yalnızca gerekli verileri belleğe yükleyin, mümkünse akış API'lerini kullanın ve kullanılmayan nesneleri düzenli olarak temizleyin.
-4. **Excel formatındaki dosyaları PDF veya resim olarak dışarı aktarmak mümkün müdür?**
-   - Kesinlikle, Aspose.Cells biçimlendirilmiş belgelerin doğrudan PDF ve resim dosyaları gibi formatlara aktarılmasını destekler.
-5. **Toplu işlemlerde şekillendirmeyi otomatikleştirebilir miyim?**
-   - Evet, Aspose.Cells ile birden fazla dosyaya stil uygulamasının komut dosyası haline getirilmesi verimlidir ve üretkenliği artırır.
+
+**Yazı tipi boyutunu ve rengini nasıl değiştirebilirim?**  
+Faydalanmak `style.getFont().setSize(int size)` Renkleri ayarlamanın yanı sıra yazı tipi boyutunu da ayarlamak için.
+
+**Bu stilleri aynı anda birden fazla pivot tabloya uygulayabilir miyim?**  
+Evet, çalışma sayfasındaki tüm pivot tabloları üzerinde yineleme yapın ve istediğiniz stili programlı olarak uygulayın.
+
+**Aspose.Cells ile büyük Excel dosyalarını yönetmek için en iyi uygulamalar nelerdir?**  
+Yalnızca gerekli verileri belleğe yükleyin, mümkünse akış API'lerini kullanın ve kullanılmayan nesneleri düzenli olarak temizleyin.
+
+**Excel formatındaki dosyaları PDF veya resim olarak dışarı aktarmak mümkün müdür?**  
+Kesinlikle, Aspose.Cells biçimlendirilmiş belgelerin doğrudan PDF ve resim dosyaları gibi formatlara aktarılmasını destekler.
+
+**Toplu işlemlerde şekillendirmeyi otomatikleştirebilir miyim?**  
+Evet, Aspose.Cells ile birden fazla dosyaya stil uygulamasının komut dosyası haline getirilmesi verimlidir ve üretkenliği artırır.
+
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/java/)
 - [Java için Aspose.Cells'i indirin](https://releases.aspose.com/cells/java)

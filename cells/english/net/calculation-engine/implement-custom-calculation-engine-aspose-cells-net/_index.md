@@ -160,20 +160,20 @@ This tutorial has guided you through implementing a custom calculation engine in
 
 ## FAQ Section
 
-1. **How do I install Aspose.Cells for .NET?**
-   - Use the .NET CLI or Package Manager as detailed in the Setup section.
+**How do I install Aspose.Cells for .NET?**  
+Use the .NET CLI or Package Manager as detailed in the Setup section.
 
-2. **Can I use a free trial of Aspose.Cells?**
-   - Yes, download and explore limited functionalities with a free trial.
+**Can I use a free trial of Aspose.Cells?**  
+Yes, download and explore limited functionalities with a free trial.
 
-3. **What is `CalcModeType.Manual` used for?**
-   - It sets the workbook to manual calculation mode, allowing control over when formulas are recalculated.
+**What is `CalcModeType.Manual` used for?**  
+It sets the workbook to manual calculation mode, allowing control over when formulas are recalculated.
 
-4. **How do I save my workbook in different formats?**
-   - Use the `Save` method of the Workbook class and specify the desired file format.
+**How do I save my workbook in different formats?**  
+Use the `Save` method of the Workbook class and specify the desired file format.
 
-5. **Can this feature be integrated with other .NET applications?**
-   - Absolutely! Aspose.Cells can be incorporated into any application that supports .NET libraries.
+**Can this feature be integrated with other .NET applications?**  
+Absolutely! Aspose.Cells can be incorporated into any application that supports .NET libraries.
 
 ## Resources
 - [Aspose.Cells Documentation](https://reference.aspose.com/cells/net/)

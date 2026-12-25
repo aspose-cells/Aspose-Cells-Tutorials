@@ -153,16 +153,21 @@ Neste tutorial, exploramos como adicionar uma linha de assinatura a uma imagem e
 Recomendamos que você experimente implementar essas soluções e veja como elas podem otimizar seus fluxos de trabalho. Para obter mais ajuda, entre em contato com a comunidade Aspose ou consulte a documentação completa.
 
 ## Seção de perguntas frequentes
-1. **Como configuro uma licença temporária para testes?**
-   - Visita [Licença Temporária Aspose](https://purchase.aspose.com/temporary-license/) e siga as instruções fornecidas.
-2. **Posso adicionar várias linhas de assinatura a uma imagem?**
-   - Atualmente, o Aspose.Cells suporta a adição de uma única linha de assinatura por objeto de imagem.
-3. **Quais formatos de arquivo o Aspose.Cells suporta?**
-   - Ele suporta vários formatos do Excel, incluindo XLSX, XLSM e CSV.
-4. **É possível manipular imagens existentes no Excel?**
-   - Sim, você pode modificar imagens usando o `getPictures()` método após acessá-los.
-5. **Onde posso encontrar documentação detalhada da API para Aspose.Cells?**
-   - Visita [Documentação Aspose](https://reference.aspose.com/cells/java/) para guias e referências abrangentes.
+
+**Como configuro uma licença temporária para testes?**  
+Visita [Licença Temporária Aspose](https://purchase.aspose.com/temporary-license/) e siga as instruções fornecidas.
+
+**Posso adicionar várias linhas de assinatura a uma imagem?**  
+Atualmente, o Aspose.Cells suporta a adição de uma única linha de assinatura por objeto de imagem.
+
+**Quais formatos de arquivo o Aspose.Cells suporta?**  
+Ele suporta vários formatos do Excel, incluindo XLSX, XLSM e CSV.
+
+**É possível manipular imagens existentes no Excel?**  
+Sim, você pode modificar imagens usando o `getPictures()` método após acessá-los.
+
+**Onde posso encontrar documentação detalhada da API para Aspose.Cells?**  
+Visita [Documentação Aspose](https://reference.aspose.com/cells/java/) para guias e referências abrangentes.
 
 ## Recursos
 - **Documentação:** Explore guias detalhados em [Referência Aspose](https://reference.aspose.com/cells/java/).

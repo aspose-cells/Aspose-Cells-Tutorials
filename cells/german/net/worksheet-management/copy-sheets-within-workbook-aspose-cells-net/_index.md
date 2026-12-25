@@ -104,16 +104,22 @@ Die Optimierung der Leistung Ihrer Anwendung bei der Verwendung von Aspose.Cells
 In diesem Tutorial haben Sie gelernt, wie Sie mit Aspose.Cells für .NET Tabellenblätter in einer Arbeitsmappe mit C# kopieren. Diese leistungsstarke Funktion kann Ihre Excel-Automatisierungsaufgaben erheblich verbessern. Um die Möglichkeiten von Aspose.Cells weiter zu erkunden, sollten Sie sich mit erweiterten Funktionen befassen oder sie in andere Systeme Ihres Technologie-Stacks integrieren.
 **Nächste Schritte**Versuchen Sie, diese Lösung in Ihren Projekten zu implementieren und beobachten Sie die Effizienzsteigerungen aus erster Hand!
 ## FAQ-Bereich
-1. **Kann ich mehrere Blätter gleichzeitig kopieren?**
-   - Ja, iterieren Sie über eine Liste von Blattnamen und verwenden Sie `AddCopy` für jeden.
-2. **Ist Aspose.Cells nur mit .NET Core kompatibel?**
-   - Nein, es unterstützt sowohl .NET Framework- als auch .NET Core-Anwendungen.
-3. **Wie gehe ich effizient mit großen Arbeitsmappen um?**
-   - Erwägen Sie die Stapelverarbeitung von Blättern, um die Speichernutzung besser zu verwalten.
-4. **Was ist, wenn das Originalblatt Formeln enthält, die auf andere Blätter verweisen?**
-   - Stellen Sie sicher, dass die Referenzen beim Kopieren von Blättern korrekt aktualisiert werden.
-5. **Wo finde ich weitere Beispiele zur Verwendung von Aspose.Cells?**
-   - Schauen Sie sich die offizielle [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/).
+
+**Kann ich mehrere Blätter gleichzeitig kopieren?**  
+Ja, iterieren Sie über eine Liste von Blattnamen und verwenden Sie `AddCopy` für jeden.
+
+**Ist Aspose.Cells nur mit .NET Core kompatibel?**  
+Nein, es unterstützt sowohl .NET Framework- als auch .NET Core-Anwendungen.
+
+**Wie gehe ich effizient mit großen Arbeitsmappen um?**  
+Erwägen Sie die Stapelverarbeitung von Blättern, um die Speichernutzung besser zu verwalten.
+
+**Was ist, wenn das Originalblatt Formeln enthält, die auf andere Blätter verweisen?**  
+Stellen Sie sicher, dass die Referenzen beim Kopieren von Blättern korrekt aktualisiert werden.
+
+**Wo finde ich weitere Beispiele zur Verwendung von Aspose.Cells?**  
+Schauen Sie sich die offizielle [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/).
+
 ## Ressourcen
 - **Dokumentation**: Entdecken Sie Anleitungen und API-Referenzen unter [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/).
 - **Herunterladen**: Holen Sie sich die neueste Version von [Aspose-Veröffentlichungen](https://releases.aspose.com/cells/net/).

@@ -154,20 +154,20 @@ Sonraki adımlar arasında Aspose.Cells'in yeni çalışma kitapları oluşturma
 
 ## SSS Bölümü
 
-1. **Aspose.Cells ile büyük Excel dosyalarını nasıl işlerim?**
-   - Verimli bellek yönetim tekniklerini kullanın ve mümkünse verileri parçalar halinde işleyin.
+**Aspose.Cells ile büyük Excel dosyalarını nasıl işlerim?**  
+Verimli bellek yönetim tekniklerini kullanın ve mümkünse verileri parçalar halinde işleyin.
 
-2. **Aspose.Cells'i kullanarak grafik özelliklerini değiştirebilir miyim?**
-   - Evet, Aspose.Cells kapsamlı grafik düzenleme yetenekleri sağlar.
+**Aspose.Cells'i kullanarak grafik özelliklerini değiştirebilir miyim?**  
+Evet, Aspose.Cells kapsamlı grafik düzenleme yetenekleri sağlar.
 
-3. **Aspose.Cells'i kullanmak için Microsoft Office kurulumu gerekli mi?**
-   - Hayır, Aspose.Cells Microsoft Office'ten bağımsız olarak çalışır.
+**Aspose.Cells'i kullanmak için Microsoft Office kurulumu gerekli mi?**  
+Hayır, Aspose.Cells Microsoft Office'ten bağımsız olarak çalışır.
 
-4. **Aspose.Cells için lisanslama seçenekleri nelerdir?**
-   - Ücretsiz deneme, geçici lisans veya tam lisans satın alma seçeneklerinden birini seçebilirsiniz.
+**Aspose.Cells için lisanslama seçenekleri nelerdir?**  
+Ücretsiz deneme, geçici lisans veya tam lisans satın alma seçeneklerinden birini seçebilirsiniz.
 
-5. **Çalışma kitaplarını yüklemeyle ilgili sorunları nasıl giderebilirim?**
-   - Dosya yollarının doğru olduğundan emin olun ve yükleme işlemi sırasında herhangi bir istisna oluşup oluşmadığını kontrol edin.
+**Çalışma kitaplarını yüklemeyle ilgili sorunları nasıl giderebilirim?**  
+Dosya yollarının doğru olduğundan emin olun ve yükleme işlemi sırasında herhangi bir istisna oluşup oluşmadığını kontrol edin.
 
 ## Kaynaklar
 

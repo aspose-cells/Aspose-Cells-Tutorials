@@ -132,18 +132,6 @@ ArrayList<String> lstLabels = ch.getCategoryAxis().getAxisLabels();
 ## 结论
 现在，您已经掌握了一套完整的、可用于生产环境的 **处理大型 Excel 文件** 并使用 Aspose.Cells for Java 提取图表轴标签的方法。从加载工作簿到在图表计算后读取标签，每一步都已覆盖。欢迎在集成到您的应用时尝试更多图表类型、次要轴或自定义格式。
 
-## FAQ 部分
-1. **如何高效处理大型 Excel 文件？**  
-   - 将处理拆分为更小的任务，使用流式 API，并显式释放对象。  
-2. **Aspose.Cells 能否与其他编程语言一起使用？**  
-   - 可以，Aspose 提供 .NET、C++、Python 等语言的库。  
-3. **如果我的图表有多个轴怎么办？**  
-   - 可通过 `getSecondaryCategoryAxis()` 等方法访问每个轴。  
-4. **如何格式化获取的标签？**  
-   - 在获得标签字符串后，使用 Aspose.Cells 的格式化 API。  
-5. **是否支持 3D 图表？**  
-   - 支持，3D 图表的轴提取方式类似。
-
 ## 常见问题
 **问：此方法能处理受密码保护的工作簿吗？**  
 答：能。使用包含密码的 `LoadOptions` 对象打开工作簿即可。
@@ -159,6 +147,21 @@ ArrayList<String> lstLabels = ch.getCategoryAxis().getAxisLabels();
 
 **问：在哪里可以找到更多图表操作示例？**  
 答：官方文档和示例项目中提供了大量场景示例。
+
+**问: 如何高效处理大型 Excel 文件？**  
+答: 将处理拆分为更小的任务，使用流式 API，并显式释放对象。  
+
+**问: Aspose.Cells 能否与其他编程语言一起使用？**  
+答: 可以，Aspose 提供 .NET、C++、Python 等语言的库。  
+
+**问: 如果我的图表有多个轴怎么办？**  
+答: 可通过 `getSecondaryCategoryAxis()` 等方法访问每个轴。  
+
+**问: 如何格式化获取的标签？**  
+答: 在获得标签字符串后，使用 Aspose.Cells 的格式化 API。  
+
+**问: 是否支持 3D 图表？**  
+答: 支持，3D 图表的轴提取方式类似。
 
 ## 资源
 - **文档：** [Aspose.Cells Java Reference](https://reference.aspose.com/cells/java/)  

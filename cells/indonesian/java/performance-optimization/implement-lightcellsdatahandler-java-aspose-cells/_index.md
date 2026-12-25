@@ -179,11 +179,21 @@ Dalam panduan ini, Anda telah mempelajari cara menerapkan `LightCellsDataHandler
 - Berinteraksi dengan komunitas di [Forum Aspose](https://forum.aspose.com/c/cells/9) untuk berbagi wawasan atau mencari saran.
 
 ## GYIK szekció
-1. **Bagaimana cara menangani kesalahan selama pemrosesan?** Terapkan penanganan pengecualian di sekitar blok kode Anda dan lihat dokumentasi Aspose untuk kode kesalahan tertentu.
-2. **Bisakah saya memproses file Excel dari database?** Ya, unduh berkas ke dalam memori atau penyimpanan disk sebelum memuatnya dengan Aspose.Cells.
-3. **Apa manfaat menggunakan `LightCellsDataHandler`?** Memungkinkan pemrosesan efisien dengan penggunaan memori minimal, ideal untuk kumpulan data besar.
-4. **Apakah Aspose.Cells kompatibel dengan semua format Excel?** Ya, ini mendukung berbagai format Excel termasuk XLS, XLSX, dan banyak lagi.
-5. **Bagaimana saya dapat memperluas fungsionalitas di luar penghitungan sel dasar?** Jelajahi API Aspose.Cells untuk memanfaatkan fitur-fitur canggih seperti kalkulasi atau penataan rumus.
+
+**Bagaimana cara menangani kesalahan selama pemrosesan?**  
+Terapkan penanganan pengecualian di sekitar blok kode Anda dan lihat dokumentasi Aspose untuk kode kesalahan tertentu.
+
+**Bisakah saya memproses file Excel dari database?**  
+Ya, unduh berkas ke dalam memori atau penyimpanan disk sebelum memuatnya dengan Aspose.Cells.
+
+**Apa manfaat menggunakan `LightCellsDataHandler`?**  
+Memungkinkan pemrosesan efisien dengan penggunaan memori minimal, ideal untuk kumpulan data besar.
+
+**Apakah Aspose.Cells kompatibel dengan semua format Excel?**  
+Ya, ini mendukung berbagai format Excel termasuk XLS, XLSX, dan banyak lagi.
+
+**Bagaimana saya dapat memperluas fungsionalitas di luar penghitungan sel dasar?**  
+Jelajahi API Aspose.Cells untuk memanfaatkan fitur-fitur canggih seperti kalkulasi atau penataan rumus.
 
 ## Erőforrás
 - [Dokumentasi Java Aspose.Cells](https://reference.aspose.com/cells/java/)

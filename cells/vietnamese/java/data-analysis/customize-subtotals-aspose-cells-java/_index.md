@@ -131,16 +131,21 @@ Khám phá thêm nhiều tính năng của Aspose.Cells, chẳng hạn như xác
 Hãy thử triển khai các giải pháp này vào dự án tiếp theo của bạn để xem chúng có thể hợp lý hóa quy trình báo cáo của bạn như thế nào!
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để thay đổi ngôn ngữ cho tổng số?**
-   - Mở rộng `GlobalizationSettings` và ghi đè các phương pháp như `getTotalName`.
-2. **Aspose.Cells được sử dụng để làm gì?**
-   - Đây là thư viện mạnh mẽ để quản lý các tệp Excel trong Java, cung cấp các tính năng như đọc, viết và tùy chỉnh bảng tính.
-3. **Tôi có thể sử dụng Aspose.Cells với các ngôn ngữ JVM khác không?**
-   - Có, nó có thể được tích hợp vào các dự án bằng Kotlin hoặc Scala.
-4. **Lợi ích của việc sử dụng Aspose.Cells so với Apache POI là gì?**
-   - Aspose.Cells cung cấp các tính năng nâng cao như hiệu suất tốt hơn và bộ chức năng mở rộng hơn cho các thao tác phức tạp trong Excel.
-5. **Làm thế nào để khắc phục sự cố với Aspose.Cells?**
-   - Kiểm tra thiết lập giấy phép của bạn, đảm bảo bạn đang sử dụng phiên bản chính xác và tham khảo [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9) để được hỗ trợ.
+
+**Làm thế nào để thay đổi ngôn ngữ cho tổng số?**  
+Mở rộng `GlobalizationSettings` và ghi đè các phương pháp như `getTotalName`.
+
+**Aspose.Cells được sử dụng để làm gì?**  
+Đây là thư viện mạnh mẽ để quản lý các tệp Excel trong Java, cung cấp các tính năng như đọc, viết và tùy chỉnh bảng tính.
+
+**Tôi có thể sử dụng Aspose.Cells với các ngôn ngữ JVM khác không?**  
+Có, nó có thể được tích hợp vào các dự án bằng Kotlin hoặc Scala.
+
+**Lợi ích của việc sử dụng Aspose.Cells so với Apache POI là gì?**  
+Aspose.Cells cung cấp các tính năng nâng cao như hiệu suất tốt hơn và bộ chức năng mở rộng hơn cho các thao tác phức tạp trong Excel.
+
+**Làm thế nào để khắc phục sự cố với Aspose.Cells?**  
+Kiểm tra thiết lập giấy phép của bạn, đảm bảo bạn đang sử dụng phiên bản chính xác và tham khảo [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9) để được hỗ trợ.
 
 ## Tài nguyên
 - **Tài liệu**: https://reference.aspose.com/cells/java/

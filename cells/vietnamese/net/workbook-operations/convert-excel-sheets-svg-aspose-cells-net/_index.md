@@ -151,20 +151,20 @@ Bây giờ bạn đã thành thạo việc chuyển đổi các bảng tính Exc
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi có thể chuyển đổi nhiều tệp Excel cùng lúc không?**
-   - Có, hãy lặp qua các tệp và áp dụng cùng một logic.
+**Tôi có thể chuyển đổi nhiều tệp Excel cùng lúc không?**  
+Có, hãy lặp qua các tệp và áp dụng cùng một logic.
 
-2. **Phải làm sao nếu SVG của tôi không hiển thị đúng trên trang web?**
-   - Kiểm tra bất kỳ ràng buộc CSS hoặc HTML nào có thể ảnh hưởng đến việc hiển thị.
+**Phải làm sao nếu SVG của tôi không hiển thị đúng trên trang web?**  
+Kiểm tra bất kỳ ràng buộc CSS hoặc HTML nào có thể ảnh hưởng đến việc hiển thị.
 
-3. **Làm thế nào để xử lý hiệu quả các bảng tính lớn?**
-   - Xử lý từng trang tính riêng biệt để quản lý việc sử dụng bộ nhớ hiệu quả.
+**Làm thế nào để xử lý hiệu quả các bảng tính lớn?**  
+Xử lý từng trang tính riêng biệt để quản lý việc sử dụng bộ nhớ hiệu quả.
 
-4. **Aspose.Cells có miễn phí sử dụng không?**
-   - Có phiên bản dùng thử nhưng bạn có thể cần giấy phép để sử dụng chính thức.
+**Aspose.Cells có miễn phí sử dụng không?**  
+Có phiên bản dùng thử nhưng bạn có thể cần giấy phép để sử dụng chính thức.
 
-5. **Aspose.Cells có thể xuất sang những định dạng nào khác?**
-   - Bên cạnh SVG, nó còn hỗ trợ PDF, HTML và nhiều định dạng khác nữa.
+**Aspose.Cells có thể xuất sang những định dạng nào khác?**  
+Bên cạnh SVG, nó còn hỗ trợ PDF, HTML và nhiều định dạng khác nữa.
 
 ## Tài nguyên
 

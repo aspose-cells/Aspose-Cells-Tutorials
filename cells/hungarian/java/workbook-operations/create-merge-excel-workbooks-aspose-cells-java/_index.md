@@ -138,20 +138,21 @@ Gratulálunk az Excel-munkafüzetek létrehozásának és egyesítésének elsaj
 Készen állsz a következő lépésre? Alkalmazd ezeket a technikákat a projektjeidben, és nézd meg a különbséget!
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells Java-hoz?**
-   - Egy könyvtár, amely kiterjedt lehetőségeket kínál az Excel-fájlok programozott kezelésére Java-ban, lehetővé téve a fejlesztők számára Excel-fájlok létrehozását, módosítását és konvertálását.
 
-2. **Hogyan optimalizálhatom a teljesítményt nagyméretű munkafüzetek használatakor?**
-   - Használja ki az Aspose.Cells által biztosított streamelési lehetőségeket, kezelje hatékonyan a memóriát, és rendszeresen készítsen profilt az alkalmazásáról a fejlesztések érdekében.
+**Mi az Aspose.Cells Java-hoz?**  
+Egy könyvtár, amely kiterjedt lehetőségeket kínál az Excel-fájlok programozott kezelésére Java-ban, lehetővé téve a fejlesztők számára Excel-fájlok létrehozását, módosítását és konvertálását.
 
-3. **Integrálhatom az Aspose.Cells funkcióit a meglévő Java alkalmazásaimba?**
-   - Abszolút! Zökkenőmentesen integrálható Java projektekkel, lehetővé téve az Excel képességeinek kiterjesztését a szoftvermegoldásain belül.
+**Hogyan optimalizálhatom a teljesítményt nagyméretű munkafüzetek használatakor?**  
+Használja ki az Aspose.Cells által biztosított streamelési lehetőségeket, kezelje hatékonyan a memóriát, és rendszeresen készítsen profilt az alkalmazásáról a fejlesztések érdekében.
 
-4. **Milyen gyakori problémák merülnek fel az Aspose.Cells használatakor?**
-   - Győződjön meg a megfelelő könyvtárverzió-kompatibilitásról, és ellenőrizze, hogy minden függőség megfelelően szerepel-e a projekt beállításaiban.
+**Integrálhatom az Aspose.Cells funkcióit a meglévő Java alkalmazásaimba?**  
+Abszolút! Zökkenőmentesen integrálható Java projektekkel, lehetővé téve az Excel képességeinek kiterjesztését a szoftvermegoldásain belül.
 
-5. **Hol találok további forrásokat az Aspose.Cells Java-ban való használatáról?**
-   - Látogatás [Az Aspose dokumentációja](https://reference.aspose.com/cells/java/) átfogó útmutatókért, vagy fedezze fel a [fórumok](https://forum.aspose.com/c/cells/9) közösségi támogatásért.
+**Milyen gyakori problémák merülnek fel az Aspose.Cells használatakor?**  
+Győződjön meg a megfelelő könyvtárverzió-kompatibilitásról, és ellenőrizze, hogy minden függőség megfelelően szerepel-e a projekt beállításaiban.
+
+**Hol találok további forrásokat az Aspose.Cells Java-ban való használatáról?**  
+Látogatás [Az Aspose dokumentációja](https://reference.aspose.com/cells/java/) átfogó útmutatókért, vagy fedezze fel a [fórumok](https://forum.aspose.com/c/cells/9) közösségi támogatásért.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

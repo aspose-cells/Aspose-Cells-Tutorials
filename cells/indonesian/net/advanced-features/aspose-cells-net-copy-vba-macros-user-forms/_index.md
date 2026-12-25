@@ -172,20 +172,21 @@ Jelajahi lebih lanjut fungsionalitas yang ditawarkan oleh Aspose.Cells, seperti 
 Siap untuk membawa proyek Excel Anda ke tingkat berikutnya? Cobalah menerapkan solusi ini di lingkungan Anda hari ini!
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells .NET-hez?**
-   - Egy könyvtár Excel-fájlok programozott kezeléséhez.
 
-2. **Bagaimana cara mendapatkan lisensi untuk Aspose.Cells?**
-   - Látogatás [Az Aspose vásárlási oldala](https://purchase.aspose.com/buy) atau mengajukan permohonan lisensi sementara.
+**Mi az Aspose.Cells .NET-hez?**  
+Egy könyvtár Excel-fájlok programozott kezeléséhez.
 
-3. **Bisakah saya menyalin hanya makro tertentu dari buku kerja sumber?**
-   - Ya, dengan mengulangi modul dan memilih modul yang ingin Anda transfer.
+**Bagaimana cara mendapatkan lisensi untuk Aspose.Cells?**  
+Látogatás [Az Aspose vásárlási oldala](https://purchase.aspose.com/buy) atau mengajukan permohonan lisensi sementara.
 
-4. **Apa yang terjadi jika buku kerja target saya sudah berisi kode VBA?**
-   - Kode yang ada akan ditimpa kecuali dikelola secara khusus dalam logika implementasi Anda.
+**Bisakah saya menyalin hanya makro tertentu dari buku kerja sumber?**  
+Ya, dengan mengulangi modul dan memilih modul yang ingin Anda transfer.
 
-5. **Bagaimana cara menangani kesalahan selama proses penyalinan?**
-   - Gunakan blok try-catch untuk penanganan kesalahan dan pesan debugging untuk pemecahan masalah.
+**Apa yang terjadi jika buku kerja target saya sudah berisi kode VBA?**  
+Kode yang ada akan ditimpa kecuali dikelola secara khusus dalam logika implementasi Anda.
+
+**Bagaimana cara menangani kesalahan selama proses penyalinan?**  
+Gunakan blok try-catch untuk penanganan kesalahan dan pesan debugging untuk pemecahan masalah.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

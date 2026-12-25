@@ -199,17 +199,17 @@ Aspose.Cells를 사용할 때 최적의 성능을 보장하려면:
 
 ## FAQ 섹션
 
-1. **.NET용 Aspose.Cells를 어떻게 설치하나요?**
-   - NuGet 패키지 관리자를 사용하세요: `Install-Package Aspose.Cells`.
+**.NET용 Aspose.Cells를 어떻게 설치하나요?**  
+NuGet 패키지 관리자를 사용하세요: `Install-Package Aspose.Cells`.
 
-2. **라이선스 없이 Aspose.Cells를 사용할 수 있나요?**
-   - 네, 하지만 평가 워터마크와 같은 제한이 있습니다.
+**라이선스 없이 Aspose.Cells를 사용할 수 있나요?**  
+네, 하지만 평가 워터마크와 같은 제한이 있습니다.
 
-3. **Aspose.Cells를 사용하여 어떤 유형의 차트를 만들 수 있나요?**
-   - 선형, 막대형, 원형, 분산형 등 다양한 차트 유형이 있습니다.
+**Aspose.Cells를 사용하여 어떤 유형의 차트를 만들 수 있나요?**  
+선형, 막대형, 원형, 분산형 등 다양한 차트 유형이 있습니다.
 
-4. **Aspose.Cells에서 대용량 데이터 세트를 효율적으로 관리하려면 어떻게 해야 하나요?**
-   - 필요한 데이터 범위만 로드하고 효율적인 메모리 관리 방법을 사용합니다.
+**Aspose.Cells에서 대용량 데이터 세트를 효율적으로 관리하려면 어떻게 해야 하나요?**  
+필요한 데이터 범위만 로드하고 효율적인 메모리 관리 방법을 사용합니다.
 
-5. **Aspose.Cells를 배우기 위한 추가 자료는 어디에서 찾을 수 있나요?**
-   - 방문하세요 [공식 문서](https://reference.aspose.com/cells/net/).
+**Aspose.Cells를 배우기 위한 추가 자료는 어디에서 찾을 수 있나요?**  
+방문하세요 [공식 문서](https://reference.aspose.com/cells/net/).

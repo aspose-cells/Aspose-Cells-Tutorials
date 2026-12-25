@@ -182,20 +182,20 @@ Tudásod elmélyítéséhez érdemes lehet felfedezni a fejlettebb funkciókat, 
 
 ## GYIK szekció
 
-1. **Hogyan kezeljem a hibákat Excel fájl mentésekor?**
-   - Győződjön meg arról, hogy rendelkezik írási jogosultsággal a célkönyvtárhoz, és hogy a fájl nincs megnyitva másik alkalmazásban.
+**Hogyan kezeljem a hibákat Excel fájl mentésekor?**  
+Győződjön meg arról, hogy rendelkezik írási jogosultsággal a célkönyvtárhoz, és hogy a fájl nincs megnyitva másik alkalmazásban.
 
-2. **Az Aspose.Cells működik az Excel fájlok régebbi verzióival (.xls)?**
-   - Igen, számos formátumot támogat, beleértve az .xls fájlokat is, de a fejlettebb funkciók érdekében érdemes lehet .xlsx formátumban is használni.
+**Az Aspose.Cells működik az Excel fájlok régebbi verzióival (.xls)?**  
+Igen, számos formátumot támogat, beleértve az .xls fájlokat is, de a fejlettebb funkciók érdekében érdemes lehet .xlsx formátumban is használni.
 
-3. **Van-e korlátozás arra vonatkozóan, hogy hány munkalapot adhatok hozzá?**
-   - gyakorlati korlátot a rendszer memóriája és az Aspose.Cells kezelési képességei határozzák meg.
+**Van-e korlátozás arra vonatkozóan, hogy hány munkalapot adhatok hozzá?**  
+gyakorlati korlátot a rendszer memóriája és az Aspose.Cells kezelési képességei határozzák meg.
 
-4. **Mi van, ha a dátumformázás nem jelenik meg helyesen?**
-   - Ellenőrizd a stílusbeállításokat; a helytelen formátumkódok váratlan eredményekhez vezethetnek.
+**Mi van, ha a dátumformázás nem jelenik meg helyesen?**  
+Ellenőrizd a stílusbeállításokat; a helytelen formátumkódok váratlan eredményekhez vezethetnek.
 
-5. **Hol találok további példákat az Aspose.Cells Java-ban való használatára?**
-   - A [Aspose.Cells GitHub adattár](https://github.com/aspose-cells) nagyszerű forrás kódmintákhoz és projektötletekhez.
+**Hol találok további példákat az Aspose.Cells Java-ban való használatára?**  
+A [Aspose.Cells GitHub adattár](https://github.com/aspose-cells) nagyszerű forrás kódmintákhoz és projektötletekhez.
 
 ## Erőforrás
 

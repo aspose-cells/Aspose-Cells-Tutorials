@@ -146,16 +146,21 @@ Khi làm việc với các tập dữ liệu lớn hoặc nhiều tệp, hãy c�
 Bây giờ bạn đã thành thạo việc kiểm soát khả năng hiển thị thanh cuộn trong Excel bằng Aspose.Cells cho .NET. Các kỹ thuật này nâng cao khả năng sử dụng tệp Excel của bạn đồng thời tối ưu hóa việc quản lý tài nguyên trong quá trình xử lý tệp. Hãy thử tích hợp các tính năng này vào dự án của bạn hoặc khám phá thêm các chức năng khác do Aspose.Cells cung cấp. Thử nghiệm và điều chỉnh các đoạn mã được cung cấp ở đây để phù hợp với nhu cầu của bạn!
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để tôi có được giấy phép sử dụng Aspose.Cells?**
-   - Thăm nom [Trang mua hàng của Aspose](https://purchase.aspose.com/buy) để có thêm lựa chọn về việc xin giấy phép.
-2. **Tôi có thể ẩn thanh cuộn trong tệp Excel mà không cần lưu chúng không?**
-   - Có, nhưng những thay đổi sẽ không được lưu lại trừ khi được lưu vào đĩa.
-3. **Lợi ích của việc sử dụng Aspose.Cells so với các thư viện khác là gì?**
-   - Nó cung cấp các tính năng toàn diện và không yêu cầu cài đặt Microsoft Office.
-4. **Có thể tự động xử lý tệp Excel bằng Aspose.Cells không?**
-   - Chắc chắn rồi! API mạnh mẽ của nó hỗ trợ tự động hóa nhiều tác vụ khác nhau.
-5. **Làm thế nào để quản lý tài nguyên hiệu quả khi làm việc với các tệp lớn?**
-   - Sử dụng `using` các câu lệnh cho luồng và đóng chúng ngay khi các hoạt động hoàn tất.
+
+**Làm thế nào để tôi có được giấy phép sử dụng Aspose.Cells?**  
+Thăm nom [Trang mua hàng của Aspose](https://purchase.aspose.com/buy) để có thêm lựa chọn về việc xin giấy phép.
+
+**Tôi có thể ẩn thanh cuộn trong tệp Excel mà không cần lưu chúng không?**  
+Có, nhưng những thay đổi sẽ không được lưu lại trừ khi được lưu vào đĩa.
+
+**Lợi ích của việc sử dụng Aspose.Cells so với các thư viện khác là gì?**  
+Nó cung cấp các tính năng toàn diện và không yêu cầu cài đặt Microsoft Office.
+
+**Có thể tự động xử lý tệp Excel bằng Aspose.Cells không?**  
+Chắc chắn rồi! API mạnh mẽ của nó hỗ trợ tự động hóa nhiều tác vụ khác nhau.
+
+**Làm thế nào để quản lý tài nguyên hiệu quả khi làm việc với các tệp lớn?**  
+Sử dụng `using` các câu lệnh cho luồng và đóng chúng ngay khi các hoạt động hoàn tất.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/)

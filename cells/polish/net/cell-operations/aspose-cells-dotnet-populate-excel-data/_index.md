@@ -148,20 +148,20 @@ Zachęcamy do wdrożenia tych rozwiązań w swoich projektach. Wypróbuj je i po
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Cells dla .NET?**
-   - Jest to biblioteka przeznaczona do programistycznego manipulowania plikami Excela w aplikacjach .NET.
+**Czym jest Aspose.Cells dla .NET?**  
+Jest to biblioteka przeznaczona do programistycznego manipulowania plikami Excela w aplikacjach .NET.
 
-2. **Czy mogę używać Aspose.Cells bez licencji?**
-   - Tak, możesz zacząć od bezpłatnego okresu próbnego, a później zakupić pełną licencję do użytku produkcyjnego.
+**Czy mogę używać Aspose.Cells bez licencji?**  
+Tak, możesz zacząć od bezpłatnego okresu próbnego, a później zakupić pełną licencję do użytku produkcyjnego.
 
-3. **Jak efektywnie obsługiwać duże zbiory danych?**
-   - Stosuj operacje wsadowe i zapewnij właściwe zarządzanie pamięcią, usuwając obiekty, gdy nie są już potrzebne.
+**Jak efektywnie obsługiwać duże zbiory danych?**  
+Stosuj operacje wsadowe i zapewnij właściwe zarządzanie pamięcią, usuwając obiekty, gdy nie są już potrzebne.
 
-4. **Czy można formatować komórki za pomocą Aspose.Cells?**
-   - Tak, Aspose.Cells oferuje rozbudowane opcje formatowania i stylizacji komórek.
+**Czy można formatować komórki za pomocą Aspose.Cells?**  
+Tak, Aspose.Cells oferuje rozbudowane opcje formatowania i stylizacji komórek.
 
-5. **Czy mogę zintegrować Aspose.Cells z innymi bibliotekami lub usługami .NET?**
-   - Oczywiście! Można go bezproblemowo zintegrować z różnymi aplikacjami i usługami .NET.
+**Czy mogę zintegrować Aspose.Cells z innymi bibliotekami lub usługami .NET?**  
+Oczywiście! Można go bezproblemowo zintegrować z różnymi aplikacjami i usługami .NET.
 
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja Aspose.Cells dla .NET](https://reference.aspose.com/cells/net/)

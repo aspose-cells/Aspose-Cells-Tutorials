@@ -164,20 +164,20 @@ Bây giờ bạn đã học cách sử dụng Aspose.Cells cho .NET để địn
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để cài đặt Aspose.Cells cho .NET?**
-   - Sử dụng .NET CLI hoặc Package Manager như được hiển thị trong phần điều kiện tiên quyết.
+**Làm thế nào để cài đặt Aspose.Cells cho .NET?**  
+Sử dụng .NET CLI hoặc Package Manager như được hiển thị trong phần điều kiện tiên quyết.
 
-2. **Tôi có thể áp dụng nhiều kiểu cho một phạm vi ô không?**
-   - Có, sử dụng `Range.ApplyStyle` với một `StyleFlag` đối tượng để chỉ định thuộc tính kiểu nào sẽ được áp dụng.
+**Tôi có thể áp dụng nhiều kiểu cho một phạm vi ô không?**  
+Có, sử dụng `Range.ApplyStyle` với một `StyleFlag` đối tượng để chỉ định thuộc tính kiểu nào sẽ được áp dụng.
 
-3. **Định dạng có điều kiện là gì?**
-   - Định dạng có điều kiện áp dụng các kiểu động dựa trên giá trị hoặc điều kiện của ô.
+**Định dạng có điều kiện là gì?**  
+Định dạng có điều kiện áp dụng các kiểu động dựa trên giá trị hoặc điều kiện của ô.
 
-4. **Làm thế nào để xử lý các tập dữ liệu lớn một cách hiệu quả?**
-   - Nhóm các hoạt động tạo kiểu và quản lý tài nguyên cẩn thận để tối ưu hóa hiệu suất.
+**Làm thế nào để xử lý các tập dữ liệu lớn một cách hiệu quả?**  
+Nhóm các hoạt động tạo kiểu và quản lý tài nguyên cẩn thận để tối ưu hóa hiệu suất.
 
-5. **Tôi có thể tìm thêm ví dụ về cách sử dụng Aspose.Cells ở đâu?**
-   - Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/cells/net/) để có hướng dẫn toàn diện và mẫu mã.
+**Tôi có thể tìm thêm ví dụ về cách sử dụng Aspose.Cells ở đâu?**  
+Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/cells/net/) để có hướng dẫn toàn diện và mẫu mã.
 
 ## Tài nguyên
 

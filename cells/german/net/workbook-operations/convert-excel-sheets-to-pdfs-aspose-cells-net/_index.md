@@ -173,16 +173,21 @@ In diesem Tutorial haben Sie gelernt, wie Sie die Konvertierung von Excel-Arbeit
 **Nächste Schritte**: Versuchen Sie, diese Techniken in Ihre Anwendungen zu integrieren, oder experimentieren Sie mit den zusätzlichen Anpassungsoptionen, die Aspose.Cells bietet.
 
 ## FAQ-Bereich
-1. **Wie gehe ich mit großen Excel-Dateien um?**
-   - Verwenden Sie eine effiziente Speicherverwaltung und erwägen Sie die Aufteilung sehr großer Arbeitsmappen auf mehrere Sitzungen.
-2. **Kann ich nur bestimmte Blätter in PDF konvertieren?**
-   - Ja, geben Sie die Blätter, die Sie in Ihrer Schleife verarbeiten möchten, anhand ihrer Indizes oder Namen an.
-3. **Was ist, wenn mein Ausgabeverzeichnis nicht existiert?**
-   - Stellen Sie sicher, dass das Verzeichnis vor dem Speichern von Dateien erstellt wird, um Ausnahmen zu vermeiden.
-4. **Wie kann ich die PDF-Ausgabe anpassen?**
-   - Aspose.Cells bietet verschiedene Einstellungen zum Anpassen des Seitenlayouts, der Ausrichtung und der Qualität im PDF-Konvertierungsprozess.
-5. **Gibt es Unterstützung für andere Dateiformate außer Excel und PDF?**
-   - Ja, Aspose.Cells unterstützt eine Reihe von Tabellenkalkulationsformaten, darunter XLSX, CSV, HTML und mehr.
+
+**Wie gehe ich mit großen Excel-Dateien um?**  
+Verwenden Sie eine effiziente Speicherverwaltung und erwägen Sie die Aufteilung sehr großer Arbeitsmappen auf mehrere Sitzungen.
+
+**Kann ich nur bestimmte Blätter in PDF konvertieren?**  
+Ja, geben Sie die Blätter, die Sie in Ihrer Schleife verarbeiten möchten, anhand ihrer Indizes oder Namen an.
+
+**Was ist, wenn mein Ausgabeverzeichnis nicht existiert?**  
+Stellen Sie sicher, dass das Verzeichnis vor dem Speichern von Dateien erstellt wird, um Ausnahmen zu vermeiden.
+
+**Wie kann ich die PDF-Ausgabe anpassen?**  
+Aspose.Cells bietet verschiedene Einstellungen zum Anpassen des Seitenlayouts, der Ausrichtung und der Qualität im PDF-Konvertierungsprozess.
+
+**Gibt es Unterstützung für andere Dateiformate außer Excel und PDF?**  
+Ja, Aspose.Cells unterstützt eine Reihe von Tabellenkalkulationsformaten, darunter XLSX, CSV, HTML und mehr.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/cells/net/)

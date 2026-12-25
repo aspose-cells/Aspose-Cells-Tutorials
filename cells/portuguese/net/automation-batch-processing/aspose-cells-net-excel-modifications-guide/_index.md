@@ -115,16 +115,21 @@ Neste guia, exploramos como o Aspose.Cells para .NET pode ser usado para carrega
 Pronto para começar a automatizar suas tarefas do Excel? Mergulhe no mundo do Aspose.Cells para .NET hoje mesmo e revolucione a maneira como você lida com planilhas!
 
 ## Seção de perguntas frequentes
-1. **O que é Aspose.Cells para .NET?**
-   - Uma biblioteca poderosa que permite aos desenvolvedores criar, manipular e converter arquivos do Excel programaticamente.
-2. **Posso usar o Aspose.Cells sem uma licença?**
-   - Sim, mas com limitações. Considere adquirir uma licença temporária ou completa para uso irrestrito.
-3. **É possível inserir várias colunas de uma só vez?**
-   - Sim, você pode especificar o número de colunas e suas posições usando `Cells.InsertColumn`.
-4. **Como lidar com arquivos grandes do Excel de forma eficiente?**
-   - Otimize o gerenciamento de recursos descartando objetos quando concluído e processando dados em blocos gerenciáveis.
-5. **Quais são alguns recursos avançados do Aspose.Cells para .NET?**
-   - Além de modificações básicas, ele suporta criação de gráficos, tabelas dinâmicas e formatação condicional, entre outros recursos.
+
+**O que é Aspose.Cells para .NET?**  
+Uma biblioteca poderosa que permite aos desenvolvedores criar, manipular e converter arquivos do Excel programaticamente.
+
+**Posso usar o Aspose.Cells sem uma licença?**  
+Sim, mas com limitações. Considere adquirir uma licença temporária ou completa para uso irrestrito.
+
+**É possível inserir várias colunas de uma só vez?**  
+Sim, você pode especificar o número de colunas e suas posições usando `Cells.InsertColumn`.
+
+**Como lidar com arquivos grandes do Excel de forma eficiente?**  
+Otimize o gerenciamento de recursos descartando objetos quando concluído e processando dados em blocos gerenciáveis.
+
+**Quais são alguns recursos avançados do Aspose.Cells para .NET?**  
+Além de modificações básicas, ele suporta criação de gráficos, tabelas dinâmicas e formatação condicional, entre outros recursos.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/cells/net/)

@@ -153,16 +153,20 @@ Készen állsz kipróbálni? Implementáld a megoldást a projektjeidbe, és né
 
 ## GYIK szekció
 
-1. **Mi az a hozzászóláslánc?**
-   - Egy olyan funkció, amely lehetővé teszi több válaszadást egyetlen megjegyzésre, megkönnyítve a közvetlen megbeszéléseket az Excel cellákon belül.
-2. **Hogyan kezelhetek hatékonyan nagy munkafüzeteket az Aspose.Cells segítségével?**
-   - Használjon erőforrás-gazdálkodási technikákat, mint például a darabokban történő feldolgozás és az objektumok megfelelő megsemmisítése.
-3. **Eltávolíthatom az összes hozzászólást egyszerre?**
-   - Igen, ismételje meg a `CommentCollection` és használja `RemoveAt` minden egyes megjegyzéshivatkozáshoz.
-4. **Mi van, ha a licencem lejár fejlesztés közben?**
-   - Használjon ideiglenes licencet a megszakítások nélküli munkavégzéshez, amíg meg nem vásárol egy teljes licencet.
-5. **Hogyan integrálhatom az Aspose.Cells-t más rendszerekkel?**
-   - Használja ki a robusztus API-támogatást a zökkenőmentes integrációhoz, akár webszolgáltatásokon, akár közvetlen fájlkezelésen keresztül.
+**Mi az a hozzászóláslánc?**  
+Egy olyan funkció, amely lehetővé teszi több válaszadást egyetlen megjegyzésre, megkönnyítve a közvetlen megbeszéléseket az Excel cellákon belül.
+
+**Hogyan kezelhetek hatékonyan nagy munkafüzeteket az Aspose.Cells segítségével?**  
+Használjon erőforrás-gazdálkodási technikákat, mint például a darabokban történő feldolgozás és az objektumok megfelelő megsemmisítése.
+
+**Eltávolíthatom az összes hozzászólást egyszerre?**  
+Igen, ismételje meg a `CommentCollection` és használja `RemoveAt` minden egyes megjegyzéshivatkozáshoz.
+
+**Mi van, ha a licencem lejár fejlesztés közben?**  
+Használjon ideiglenes licencet a megszakítások nélküli munkavégzéshez, amíg meg nem vásárol egy teljes licencet.
+
+**Hogyan integrálhatom az Aspose.Cells-t más rendszerekkel?**  
+Használja ki a robusztus API-támogatást a zökkenőmentes integrációhoz, akár webszolgáltatásokon, akár közvetlen fájlkezelésen keresztül.
 
 ## Erőforrás
 

@@ -166,20 +166,20 @@ Probeer de oplossing in een testproject uit om te zien of het binnen uw workflow
 
 ## FAQ-sectie
 
-1. **Wat is ODS?**
-   - ODS (OpenDocument Spreadsheet) is een open XML-bestandsformaat dat wordt gebruikt door spreadsheet-toepassingen, met name die gebaseerd op LibreOffice en OpenOffice.
+**Wat is ODS?**  
+ODS (OpenDocument Spreadsheet) is een open XML-bestandsformaat dat wordt gebruikt door spreadsheet-toepassingen, met name die gebaseerd op LibreOffice en OpenOffice.
 
-2. **Hoe installeer ik Aspose.Cells voor .NET?**
-   - Gebruik de NuGet Package Manager of .NET CLI zoals getoond in deze tutorial.
+**Hoe installeer ik Aspose.Cells voor .NET?**  
+Gebruik de NuGet Package Manager of .NET CLI zoals getoond in deze tutorial.
 
-3. **Wat zijn ODF-specificaties?**
-   - ODF (OpenDocument Format) is een standaard voor documentbestanden, zoals spreadsheets, tekstdocumenten en presentaties.
+**Wat zijn ODF-specificaties?**  
+ODF (OpenDocument Format) is een standaard voor documentbestanden, zoals spreadsheets, tekstdocumenten en presentaties.
 
-4. **Kan ik Aspose.Cells gebruiken met andere spreadsheetformaten?**
-   - Ja, Aspose.Cells ondersteunt meerdere formaten zoals XLSX, CSV, PDF, etc.
+**Kan ik Aspose.Cells gebruiken met andere spreadsheetformaten?**  
+Ja, Aspose.Cells ondersteunt meerdere formaten zoals XLSX, CSV, PDF, etc.
 
-5. **Wat moet ik doen als mijn ODS-bestand niet correct wordt opgeslagen?**
-   - Zorg ervoor dat de directorypaden correct zijn en dat u de benodigde schrijfrechten hebt. Controleer of er uitzonderingen in uw code staan.
+**Wat moet ik doen als mijn ODS-bestand niet correct wordt opgeslagen?**  
+Zorg ervoor dat de directorypaden correct zijn en dat u de benodigde schrijfrechten hebt. Controleer of er uitzonderingen in uw code staan.
 
 ## Bronnen
 

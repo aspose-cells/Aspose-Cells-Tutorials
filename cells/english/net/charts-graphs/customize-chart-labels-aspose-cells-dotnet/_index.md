@@ -132,16 +132,21 @@ You've now mastered how to customize chart labels in Excel files using Aspose.Ce
 Next steps? Explore more of what Aspose.Cells offers by diving into its comprehensive documentation or experimenting with other features like chart types and advanced formatting.
 
 ## FAQ Section
-1. **What is Aspose.Cells for .NET used for?**
-   - It’s a library for automating Excel tasks in .NET applications, including creating, modifying, and exporting spreadsheets.
-2. **Can I customize charts other than pie charts?**
-   - Yes, the approach can be adapted for bar, line, and more complex chart types.
-3. **How does localization work with Aspose.Cells?**
-   - By using `GlobalizationSettings`, you can tailor content based on cultural settings defined by locale identifiers (LCID).
-4. **Is it possible to handle large Excel files efficiently?**
-   - Absolutely, Aspose.Cells supports various optimization techniques for handling large datasets.
-5. **What should I do if the chart labels don’t change as expected?**
-   - Double-check your `GetOtherName` method logic and ensure the workbook’s system locale matches your expectations.
+
+**What is Aspose.Cells for .NET used for?**  
+It’s a library for automating Excel tasks in .NET applications, including creating, modifying, and exporting spreadsheets.
+
+**Can I customize charts other than pie charts?**  
+Yes, the approach can be adapted for bar, line, and more complex chart types.
+
+**How does localization work with Aspose.Cells?**  
+By using `GlobalizationSettings`, you can tailor content based on cultural settings defined by locale identifiers (LCID).
+
+**Is it possible to handle large Excel files efficiently?**  
+Absolutely, Aspose.Cells supports various optimization techniques for handling large datasets.
+
+**What should I do if the chart labels don’t change as expected?**  
+Double-check your `GetOtherName` method logic and ensure the workbook’s system locale matches your expectations.
 
 ## Resources
 - [Aspose.Cells .NET Documentation](https://reference.aspose.com/cells/net/)

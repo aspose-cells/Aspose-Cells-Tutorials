@@ -122,16 +122,21 @@ Ya domina el acceso a todos los rangos con nombre en Excel con Aspose.Cells para
 - Únase a los foros de la comunidad de Aspose para compartir conocimientos y obtener apoyo.
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.Cells para .NET?**
-   - Una biblioteca que permite la manipulación de archivos Excel mediante programación utilizando .NET.
-2. **¿Puedo utilizar Aspose.Cells sin una licencia?**
-   - Sí, pero con limitaciones. Considere adquirir una licencia temporal o completa para tener acceso completo.
-3. **¿Cómo puedo manejar archivos grandes de Excel de manera eficiente?**
-   - Optimice el uso de la memoria y descarte objetos cuando ya no sean necesarios.
-4. **¿Cuáles son algunos problemas comunes al acceder a rangos con nombre?**
-   - Las rutas de archivos incorrectas o las licencias faltantes pueden provocar errores.
-5. **¿Aspose.Cells es compatible con todas las versiones de .NET?**
-   - Sí, es compatible con una amplia gama de marcos .NET.
+
+**¿Qué es Aspose.Cells para .NET?**  
+Una biblioteca que permite la manipulación de archivos Excel mediante programación utilizando .NET.
+
+**¿Puedo utilizar Aspose.Cells sin una licencia?**  
+Sí, pero con limitaciones. Considere adquirir una licencia temporal o completa para tener acceso completo.
+
+**¿Cómo puedo manejar archivos grandes de Excel de manera eficiente?**  
+Optimice el uso de la memoria y descarte objetos cuando ya no sean necesarios.
+
+**¿Cuáles son algunos problemas comunes al acceder a rangos con nombre?**  
+Las rutas de archivos incorrectas o las licencias faltantes pueden provocar errores.
+
+**¿Aspose.Cells es compatible con todas las versiones de .NET?**  
+Sí, es compatible con una amplia gama de marcos .NET.
 
 ## Recursos
 - [Documentación de Aspose.Cells](https://reference.aspose.com/cells/net/)

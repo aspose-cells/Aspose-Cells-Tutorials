@@ -153,16 +153,21 @@ Vous savez maintenant comment charger, configurer et imprimer des classeurs Exce
 Essayez de mettre en œuvre ces solutions dès aujourd’hui et voyez comment elles peuvent révolutionner vos processus de traitement des données !
 
 ## Section FAQ
-1. **Comment obtenir une licence temporaire pour Aspose.Cells ?**
-   - Visitez le [Page de licence temporaire](https://purchase.aspose.com/temporary-license/), remplissez le formulaire et suivez les instructions.
-2. **Puis-je imprimer sur différentes imprimantes à l'aide d'Aspose.Cells ?**
-   - Oui, spécifiez le nom de n'importe quelle imprimante installée dans le `ToPrinter` méthode.
-3. **Quels formats d'image sont pris en charge par Aspose.Cells pour l'impression ?**
-   - Les formats tels que PNG, JPEG, BMP et TIFF sont pris en charge via `ImageOrPrintOptions`.
-4. **Comment résoudre les problèmes de chemin de fichier dans mon projet ?**
-   - Vérifiez que votre répertoire source est correctement défini et accessible depuis votre application.
-5. **Est-il possible d'intégrer Aspose.Cells avec des services cloud ?**
-   - Oui, explorez les possibilités d'intégration à l'aide des API cloud d'Aspose pour des solutions plus évolutives.
+
+**Comment obtenir une licence temporaire pour Aspose.Cells ?**  
+Visitez le [Page de licence temporaire](https://purchase.aspose.com/temporary-license/), remplissez le formulaire et suivez les instructions.
+
+**Puis-je imprimer sur différentes imprimantes à l'aide d'Aspose.Cells ?**  
+Oui, spécifiez le nom de n'importe quelle imprimante installée dans le `ToPrinter` méthode.
+
+**Quels formats d'image sont pris en charge par Aspose.Cells pour l'impression ?**  
+Les formats tels que PNG, JPEG, BMP et TIFF sont pris en charge via `ImageOrPrintOptions`.
+
+**Comment résoudre les problèmes de chemin de fichier dans mon projet ?**  
+Vérifiez que votre répertoire source est correctement défini et accessible depuis votre application.
+
+**Est-il possible d'intégrer Aspose.Cells avec des services cloud ?**  
+Oui, explorez les possibilités d'intégration à l'aide des API cloud d'Aspose pour des solutions plus évolutives.
 
 ## Ressources
 - [Documentation Aspose](https://reference.aspose.com/cells/net/)

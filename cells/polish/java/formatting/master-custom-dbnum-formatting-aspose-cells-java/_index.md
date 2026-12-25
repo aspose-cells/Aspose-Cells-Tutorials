@@ -152,16 +152,21 @@ Opanowałeś już implementację niestandardowego formatowania liczb dziesiętny
 Gotowy na kolejny krok? Spróbuj wdrożyć te funkcje w swoich projektach i zobacz, jak usprawniają obsługę danych!
 
 ## Sekcja FAQ
-1. **Do czego służy Aspose.Cells for Java?**
-   - To potężna biblioteka do zarządzania plikami Excela, umożliwiająca złożone formatowanie i manipulację bezpośrednio z aplikacji Java.
-2. **Jak dostosować formaty liczb za pomocą Aspose.Cells?**
-   - Użyj `setCustom` metoda stylów komórek umożliwiająca zastosowanie określonych wzorców formatowania podobnych do tych stosowanych w programie Excel.
-3. **Czy mogę zapisać sformatowane dane w formacie PDF za pomocą Aspose.Cells?**
-   - Tak, zapisując skoroszyt za pomocą `SaveFormat.PDF`.
-4. **Jakie są najczęstsze problemy podczas korzystania z Aspose.Cells?**
-   - Do typowych problemów należą nieprawidłowa konfiguracja zależności i niepoprawna składnia w formatach niestandardowych.
-5. **Gdzie mogę znaleźć więcej informacji na temat Aspose.Cells?**
-   - Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/cells/java/) aby uzyskać kompleksowe przewodniki i odniesienia do API.
+
+**Do czego służy Aspose.Cells for Java?**  
+To potężna biblioteka do zarządzania plikami Excela, umożliwiająca złożone formatowanie i manipulację bezpośrednio z aplikacji Java.
+
+**Jak dostosować formaty liczb za pomocą Aspose.Cells?**  
+Użyj `setCustom` metoda stylów komórek umożliwiająca zastosowanie określonych wzorców formatowania podobnych do tych stosowanych w programie Excel.
+
+**Czy mogę zapisać sformatowane dane w formacie PDF za pomocą Aspose.Cells?**  
+Tak, zapisując skoroszyt za pomocą `SaveFormat.PDF`.
+
+**Jakie są najczęstsze problemy podczas korzystania z Aspose.Cells?**  
+Do typowych problemów należą nieprawidłowa konfiguracja zależności i niepoprawna składnia w formatach niestandardowych.
+
+**Gdzie mogę znaleźć więcej informacji na temat Aspose.Cells?**  
+Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/cells/java/) aby uzyskać kompleksowe przewodniki i odniesienia do API.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/cells/java/)

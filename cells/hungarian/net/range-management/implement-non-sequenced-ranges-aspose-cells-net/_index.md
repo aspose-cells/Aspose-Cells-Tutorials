@@ -162,20 +162,20 @@ Fontold meg az Aspose.Cells további funkcióinak felfedezését az Excel automa
 
 ## GYIK szekció
 
-1. **Mi az a nem szekvenált tartomány?**
-   - A nem sorba rendezett tartomány egy Excel-táblázaton belüli több, különálló cellacsoportra utal, amelyek logikailag csoportosítva vannak, de nem szomszédosak.
-   
-2. **Hogyan kezeljem a hibákat az Aspose.Cells-szel?**
-   - Ellenőrizd a végrehajtás során a kivételeket, és győződj meg a hivatkozások helyességéről.
+**Mi az a nem szekvenált tartomány?**  
+A nem sorba rendezett tartomány egy Excel-táblázaton belüli több, különálló cellacsoportra utal, amelyek logikailag csoportosítva vannak, de nem szomszédosak.
 
-3. **Használhatok nem sorozatos tartományokat a képletekben?**
-   - Igen, használhatók az Excel-képleteken belül dinamikus számításokhoz.
+**Hogyan kezeljem a hibákat az Aspose.Cells-szel?**  
+Ellenőrizd a végrehajtás során a kivételeket, és győződj meg a hivatkozások helyességéről.
 
-4. **Milyen korlátai vannak az ingyenes próbaverziónak?**
-   - Az ingyenes próbaverzió korlátozásokat tartalmazhat a funkciókra vagy a kimeneti fájlméretekre vonatkozóan.
+**Használhatok nem sorozatos tartományokat a képletekben?**  
+Igen, használhatók az Excel-képleteken belül dinamikus számításokhoz.
 
-5. **Hogyan tudom meghosszabbítani az ideiglenes engedély érvényességi idejét?**
-   - Szükség esetén az Aspose licencelési oldalán kérhet hosszabbított próbaidőszakot.
+**Milyen korlátai vannak az ingyenes próbaverziónak?**  
+Az ingyenes próbaverzió korlátozásokat tartalmazhat a funkciókra vagy a kimeneti fájlméretekre vonatkozóan.
+
+**Hogyan tudom meghosszabbítani az ideiglenes engedély érvényességi idejét?**  
+Szükség esetén az Aspose licencelési oldalán kérhet hosszabbított próbaidőszakot.
 
 ## Erőforrás
 

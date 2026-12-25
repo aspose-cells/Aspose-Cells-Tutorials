@@ -112,20 +112,21 @@ Megtanultad, hogyan nyithatsz meg és kezelhetsz TSV fájlokat az Aspose.Cells f
 Készen állsz arra, hogy fejleszd adatkezelési készségeidet? Próbáld ki ezt a megoldást még ma!
 
 ## GYIK szekció
-1. **Mi a legjobb módja a nagy TSV fájlok kezelésének az Aspose.Cells segítségével?**
-   - Használjon stream-alapú betöltést és kirakodást a memória hatékony kezeléséhez.
 
-2. **Átalakíthatok egy TSV fájlt más formátumba az Aspose.Cells segítségével?**
-   - Igen, betöltés után különféle formátumokban, például XLSX vagy CSV formátumban mentheti el.
+**Mi a legjobb módja a nagy TSV fájlok kezelésének az Aspose.Cells segítségével?**  
+Használjon stream-alapú betöltést és kirakodást a memória hatékony kezeléséhez.
 
-3. **Szükségem van licencre az Aspose.Cells összes funkciójához?**
-   - Az ideiglenes licenc a próbaidőszak alatt a teljes funkcionalitást lefedi; a folyamatos használathoz vásárlás szükséges.
+**Átalakíthatok egy TSV fájlt más formátumba az Aspose.Cells segítségével?**  
+Igen, betöltés után különféle formátumokban, például XLSX vagy CSV formátumban mentheti el.
 
-4. **Van elérhető támogatás, ha problémákba ütközöm?**
-   - Igen, látogassa meg [Aspose támogatás](https://forum.aspose.com/c/cells/9) segítségért.
+**Szükségem van licencre az Aspose.Cells összes funkciójához?**  
+Az ideiglenes licenc a próbaidőszak alatt a teljes funkcionalitást lefedi; a folyamatos használathoz vásárlás szükséges.
 
-5. **Hogyan kezelhetem a speciális karaktereket a TSV fájlokban az Aspose.Cells használatával?**
-   - Győződjön meg arról, hogy a betöltési beállítások helyesen vannak konfigurálva a karakterkódolás értelmezéséhez.
+**Van elérhető támogatás, ha problémákba ütközöm?**  
+Igen, látogassa meg [Aspose támogatás](https://forum.aspose.com/c/cells/9) segítségért.
+
+**Hogyan kezelhetem a speciális karaktereket a TSV fájlokban az Aspose.Cells használatával?**  
+Győződjön meg arról, hogy a betöltési beállítások helyesen vannak konfigurálva a karakterkódolás értelmezéséhez.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

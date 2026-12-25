@@ -123,20 +123,20 @@ Siap untuk menerapkannya? Cobalah mengonversi indeks sel Anda sendiri hari ini!
 
 ## GYIK szekció
 
-1. **Apa kegunaan utama dari `CellsHelper.CellIndexToName` di Aspose.Cells untuk .NET?**
-   - Ia mengubah indeks baris dan kolom berbasis nol menjadi referensi sel Excel yang dapat dibaca manusia seperti "A1".
+**Apa kegunaan utama dari `CellsHelper.CellIndexToName` di Aspose.Cells untuk .NET?**  
+Ia mengubah indeks baris dan kolom berbasis nol menjadi referensi sel Excel yang dapat dibaca manusia seperti "A1".
 
-2. **Dapatkah saya menggunakan fitur ini dengan kumpulan data besar tanpa masalah kinerja?**
-   - Ya, tetapi pertimbangkan operasi batch untuk mengoptimalkan penggunaan sumber daya.
+**Dapatkah saya menggunakan fitur ini dengan kumpulan data besar tanpa masalah kinerja?**  
+Ya, tetapi pertimbangkan operasi batch untuk mengoptimalkan penggunaan sumber daya.
 
-3. **Hogyan szerezhetek ideiglenes licencet az Aspose.Cells-hez?**
-   - Látogassa meg a [Aspose weboldal](https://purchase.aspose.com/temporary-license/) dan ikuti petunjuk untuk memperoleh lisensi sementara.
+**Hogyan szerezhetek ideiglenes licencet az Aspose.Cells-hez?**  
+Látogassa meg a [Aspose weboldal](https://purchase.aspose.com/temporary-license/) dan ikuti petunjuk untuk memperoleh lisensi sementara.
 
-4. **Apakah ada cara untuk menangani indeks yang tidak valid dengan baik?**
-   - Terapkan pemeriksaan sebelum menelepon `CellIndexToName` untuk memastikan indeks berada dalam rentang yang valid.
+**Apakah ada cara untuk menangani indeks yang tidak valid dengan baik?**  
+Terapkan pemeriksaan sebelum menelepon `CellIndexToName` untuk memastikan indeks berada dalam rentang yang valid.
 
-5. **Bisakah fitur ini diintegrasikan ke aplikasi .NET yang ada?**
-   - Tentu saja! Aspose.Cells dirancang untuk terintegrasi secara mulus dengan proyek .NET mana pun.
+**Bisakah fitur ini diintegrasikan ke aplikasi .NET yang ada?**  
+Tentu saja! Aspose.Cells dirancang untuk terintegrasi secara mulus dengan proyek .NET mana pun.
 
 ## Erőforrás
 

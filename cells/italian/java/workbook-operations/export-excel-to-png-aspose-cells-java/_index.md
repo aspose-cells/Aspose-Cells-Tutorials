@@ -143,16 +143,21 @@ Esplora le funzionalità aggiuntive di Aspose.Cells, come la conversione in PDF 
 **Invito all'azione:** Prova a implementare la soluzione oggi stesso e scopri come può trasformare i tuoi processi di gestione dei dati!
 
 ## Sezione FAQ
-1. **Che cos'è Aspose.Cells per Java?**
-   - Si tratta di una libreria progettata per creare, manipolare e visualizzare fogli di calcolo Excel a livello di programmazione.
-2. **Posso esportare più fogli contemporaneamente?**
-   - Sì, fai un giro attraverso il `getWorksheets()` raccolta per rendere ogni foglio singolarmente.
-3. **È possibile modificare dinamicamente le dimensioni di un'immagine?**
-   - Assolutamente! Regolare `setDesiredSize(width, height)` in base alle vostre esigenze.
-4. **Come posso gestire in modo efficiente file Excel di grandi dimensioni?**
-   - Utilizzare i metodi di Aspose.Cells a basso consumo di memoria e gestire in modo efficace la garbage collection di Java.
-5. **Dove posso trovare altre risorse su Aspose.Cells per Java?**
-   - Visita il [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/java/) ed esplorare i loro forum per ottenere supporto dalla comunità.
+
+**Che cos'è Aspose.Cells per Java?**  
+Si tratta di una libreria progettata per creare, manipolare e visualizzare fogli di calcolo Excel a livello di programmazione.
+
+**Posso esportare più fogli contemporaneamente?**  
+Sì, fai un giro attraverso il `getWorksheets()` raccolta per rendere ogni foglio singolarmente.
+
+**È possibile modificare dinamicamente le dimensioni di un'immagine?**  
+Assolutamente! Regolare `setDesiredSize(width, height)` in base alle vostre esigenze.
+
+**Come posso gestire in modo efficiente file Excel di grandi dimensioni?**  
+Utilizzare i metodi di Aspose.Cells a basso consumo di memoria e gestire in modo efficace la garbage collection di Java.
+
+**Dove posso trovare altre risorse su Aspose.Cells per Java?**  
+Visita il [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/java/) ed esplorare i loro forum per ottenere supporto dalla comunità.
 
 ## Risorse
 - **Documentazione:** [Riferimento ad Aspose.Cells per Java](https://reference.aspose.com/cells/java/)

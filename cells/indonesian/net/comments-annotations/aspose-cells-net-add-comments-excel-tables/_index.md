@@ -110,16 +110,21 @@ Selamat! Anda telah berhasil menambahkan komentar ke tabel atau objek daftar men
 Bereksperimenlah dengan konsep-konsep ini untuk melihat bagaimana konsep tersebut sesuai dengan proyek Anda.
 
 ## GYIK szekció
-1. **Hogyan telepítsem az Aspose.Cells-t?** 
-   Instal melalui NuGet menggunakan `dotnet add package Aspose.Cells` atau melalui Konsol Manajer Paket.
-2. **Dapatkah saya menggunakan pustaka ini dalam aplikasi .NET Core?**
-   Ya, Aspose.Cells mendukung aplikasi .NET Framework dan .NET Core.
-3. **Bagaimana jika file Excel saya memiliki beberapa objek daftar?**
-   Akses mereka menggunakan indeks mereka seperti `worksheet.ListObjects[index]`.
-4. **Apakah ada biaya yang terlibat saat menggunakan Aspose.Cells?**
-   Uji coba gratis tersedia, tetapi untuk penggunaan produksi, pembelian lisensi atau aplikasi lisensi sementara mungkin diperlukan.
-5. **Bagaimana saya dapat menyesuaikan teks komentar lebih lanjut?**
-   Jelajahi properti tambahan dari `ListObject.Comment` untuk memformat dan memberi gaya pada komentar Anda sesuai kebutuhan.
+
+**Hogyan telepítsem az Aspose.Cells-t?**  
+Instal melalui NuGet menggunakan `dotnet add package Aspose.Cells` atau melalui Konsol Manajer Paket.
+
+**Dapatkah saya menggunakan pustaka ini dalam aplikasi .NET Core?**  
+Ya, Aspose.Cells mendukung aplikasi .NET Framework dan .NET Core.
+
+**Bagaimana jika file Excel saya memiliki beberapa objek daftar?**  
+Akses mereka menggunakan indeks mereka seperti `worksheet.ListObjects[index]`.
+
+**Apakah ada biaya yang terlibat saat menggunakan Aspose.Cells?**  
+Uji coba gratis tersedia, tetapi untuk penggunaan produksi, pembelian lisensi atau aplikasi lisensi sementara mungkin diperlukan.
+
+**Bagaimana saya dapat menyesuaikan teks komentar lebih lanjut?**  
+Jelajahi properti tambahan dari `ListObject.Comment` untuk memformat dan memberi gaya pada komentar Anda sesuai kebutuhan.
 
 ## Erőforrás
 - [Aspose.Cells .NET dokumentáció](https://reference.aspose.com/cells/net/)

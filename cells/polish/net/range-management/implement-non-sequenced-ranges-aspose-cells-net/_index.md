@@ -162,20 +162,20 @@ Rozważ zbadanie innych funkcji Aspose.Cells, aby jeszcze bardziej udoskonalić 
 
 ## Sekcja FAQ
 
-1. **Czym jest zakres niesekwencjonowany?**
-   - Zakres niesekwencjonowany odnosi się do wielu oddzielnych grup komórek w arkuszu Excela, które są logicznie zgrupowane razem, ale nie sąsiadują ze sobą.
-   
-2. **Jak radzić sobie z błędami w Aspose.Cells?**
-   - Sprawdź, czy podczas wykonywania programu nie występują wyjątki i upewnij się, że odwołania są poprawne.
+**Czym jest zakres niesekwencjonowany?**  
+Zakres niesekwencjonowany odnosi się do wielu oddzielnych grup komórek w arkuszu Excela, które są logicznie zgrupowane razem, ale nie sąsiadują ze sobą.
 
-3. **Czy mogę używać w formułach zakresów niesekwencyjnych?**
-   - Tak, można ich używać w formułach programu Excel do obliczeń dynamicznych.
+**Jak radzić sobie z błędami w Aspose.Cells?**  
+Sprawdź, czy podczas wykonywania programu nie występują wyjątki i upewnij się, że odwołania są poprawne.
 
-4. **Jakie są ograniczenia bezpłatnego okresu próbnego?**
-   - Bezpłatna wersja próbna może nakładać ograniczenia na funkcje lub rozmiary plików wyjściowych.
+**Czy mogę używać w formułach zakresów niesekwencyjnych?**  
+Tak, można ich używać w formułach programu Excel do obliczeń dynamicznych.
 
-5. **Jak przedłużyć okres obowiązywania licencji tymczasowej?**
-   - W razie potrzeby odwiedź stronę licencyjną Aspose, aby złożyć wniosek o wydłużony okres próbny.
+**Jakie są ograniczenia bezpłatnego okresu próbnego?**  
+Bezpłatna wersja próbna może nakładać ograniczenia na funkcje lub rozmiary plików wyjściowych.
+
+**Jak przedłużyć okres obowiązywania licencji tymczasowej?**  
+W razie potrzeby odwiedź stronę licencyjną Aspose, aby złożyć wniosek o wydłużony okres próbny.
 
 ## Zasoby
 

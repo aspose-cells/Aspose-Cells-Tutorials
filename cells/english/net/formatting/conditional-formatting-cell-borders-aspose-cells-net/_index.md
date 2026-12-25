@@ -130,16 +130,21 @@ You've learned how to apply conditional formatting with dashed borders in Excel 
 - Experiment with different border styles and colors for your projects.
 
 ## FAQ Section
-1. **What is Aspose.Cells?**
-   - A library allowing developers to create, manipulate, and format Excel files programmatically.
-2. **How do I install Aspose.Cells for .NET?**
-   - Use the .NET CLI or Package Manager Console as shown above.
-3. **Can I apply multiple conditions in a single range?**
-   - Yes, add multiple conditional formats to different areas within the same sheet.
-4. **What are common issues with conditional formatting?**
-   - Incorrect ranges and misconfigured conditions are frequent. Double-check these settings.
-5. **How does Aspose.Cells handle large datasets?**
-   - Designed for efficient memory management, but monitor performance with extensive data.
+
+**What is Aspose.Cells?**  
+A library allowing developers to create, manipulate, and format Excel files programmatically.
+
+**How do I install Aspose.Cells for .NET?**  
+Use the .NET CLI or Package Manager Console as shown above.
+
+**Can I apply multiple conditions in a single range?**  
+Yes, add multiple conditional formats to different areas within the same sheet.
+
+**What are common issues with conditional formatting?**  
+Incorrect ranges and misconfigured conditions are frequent. Double-check these settings.
+
+**How does Aspose.Cells handle large datasets?**  
+Designed for efficient memory management, but monitor performance with extensive data.
 
 ## Resources
 - **Documentation**: [Aspose.Cells Documentation](https://reference.aspose.com/cells/net/)

@@ -121,16 +121,21 @@ Most már megtanultad, hogyan észlelheted a cellaértékeket aposztróf előtag
 **Cselekvésre való felhívás:** Próbáld meg ezt a megoldást megvalósítani a következő projektedben, hogy zökkenőmentesen kezelhesd az előtaggal ellátott cellaértékeket!
 
 ## GYIK szekció
-1. **Mi az az aposztróf előtag?**
-   - Az Excelben a szöveg elején lévő egyetlen idézőjel megakadályozza, hogy a program képletként ismerje fel azt.
-2. **Hogyan érzékeli az Aspose.Cells ezeket az előtagokat?**
-   - A `QuotePrefix` tulajdonság a cella stílusán belül az előtaggal ellátott értékek azonosításához.
-3. **Használhatom ezt a módszert numerikus adatokhoz?**
-   - Bár ellenőrizheti, az aposztrófokat általában szöveggel használják, hogy megakadályozzák, hogy az Excel képletként értelmezze azt.
-4. **Mi van, ha az Aspose.Cells verzióm elavult?**
-   - Keressen frissítéseket a NuGet segítségével, és győződjön meg arról, hogy kompatibilis a projekt beállításaival.
-5. **Hol találok további példákat?**
-   - Látogatás [Aspose dokumentáció](https://reference.aspose.com/cells/net/) átfogó útmutatókért és oktatóanyagokért.
+
+**Mi az az aposztróf előtag?**  
+Az Excelben a szöveg elején lévő egyetlen idézőjel megakadályozza, hogy a program képletként ismerje fel azt.
+
+**Hogyan érzékeli az Aspose.Cells ezeket az előtagokat?**  
+A `QuotePrefix` tulajdonság a cella stílusán belül az előtaggal ellátott értékek azonosításához.
+
+**Használhatom ezt a módszert numerikus adatokhoz?**  
+Bár ellenőrizheti, az aposztrófokat általában szöveggel használják, hogy megakadályozzák, hogy az Excel képletként értelmezze azt.
+
+**Mi van, ha az Aspose.Cells verzióm elavult?**  
+Keressen frissítéseket a NuGet segítségével, és győződjön meg arról, hogy kompatibilis a projekt beállításaival.
+
+**Hol találok további példákat?**  
+Látogatás [Aspose dokumentáció](https://reference.aspose.com/cells/net/) átfogó útmutatókért és oktatóanyagokért.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/net/)

@@ -135,16 +135,21 @@ Parabéns! Você dominou a configuração de uma pasta de trabalho Aspose.Cells,
 Pronto para levar suas habilidades de gerenciamento do Excel para o próximo nível? Experimente implementar essas técnicas em seus projetos hoje mesmo!
 
 ## Seção de perguntas frequentes
-1. **O que é um marcador inteligente?**
-   - Marcadores inteligentes são marcadores de posição em um arquivo do Excel que podem ser substituídos dinamicamente por dados reais durante o processamento.
-2. **Como lidar com grandes conjuntos de dados com o Aspose.Cells?**
-   - Processe dados em pedaços menores e utilize práticas eficientes de gerenciamento de memória.
-3. **Posso usar o Aspose.Cells para projetos comerciais?**
-   - Sim, mas você precisará comprar uma licença para ambientes de produção.
-4. **E se a pasta de trabalho não for salva?**
-   - Certifique-se de que o caminho de saída seja válido e verifique as permissões do arquivo.
-5. **Há suporte para outros formatos de arquivo além do Excel?**
-   - O Aspose.Cells suporta vários formatos de planilha, incluindo XLSX, XLSB, CSV, etc.
+
+**O que é um marcador inteligente?**  
+Marcadores inteligentes são marcadores de posição em um arquivo do Excel que podem ser substituídos dinamicamente por dados reais durante o processamento.
+
+**Como lidar com grandes conjuntos de dados com o Aspose.Cells?**  
+Processe dados em pedaços menores e utilize práticas eficientes de gerenciamento de memória.
+
+**Posso usar o Aspose.Cells para projetos comerciais?**  
+Sim, mas você precisará comprar uma licença para ambientes de produção.
+
+**E se a pasta de trabalho não for salva?**  
+Certifique-se de que o caminho de saída seja válido e verifique as permissões do arquivo.
+
+**Há suporte para outros formatos de arquivo além do Excel?**  
+O Aspose.Cells suporta vários formatos de planilha, incluindo XLSX, XLSB, CSV, etc.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/cells/java/)

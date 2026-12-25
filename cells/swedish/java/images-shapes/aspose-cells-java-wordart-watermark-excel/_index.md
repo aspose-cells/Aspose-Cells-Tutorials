@@ -209,16 +209,20 @@ Utforska ytterligare funktioner i Aspose.Cells genom att integrera det med andra
 
 ## FAQ-sektion
 
-1. **Vilket är det bästa sättet att applicera vattenstämplar på flera kalkylblad?**
-   - Iterera igenom varje arbetsblad med hjälp av en loop och applicera vattenstämpeln på samma sätt som visas.
-2. **Kan jag ändra teckensnittsstil eller storlek i WordArt-objektet?**
-   - Ja, justera parametrarna i `addTextEffect` för anpassade teckensnitt och storlekar.
-3. **Hur hanterar jag undantag när jag sparar filer?**
-   - Använd try-catch-block för att hantera potentiella fil-I/O-fel under sparningsåtgärder.
-4. **Är det möjligt att använda vattenstämplar utan utvärderingsbegränsningar?**
-   - Ja, använd en giltig licens enligt beskrivningen i installationsavsnittet.
-5. **Var kan jag hitta fler exempel på Aspose.Cells-funktioner?**
-   - Besök [Asposes dokumentation](https://reference.aspose.com/cells/java/) för omfattande guider och API-referenser.
+**Vilket är det bästa sättet att applicera vattenstämplar på flera kalkylblad?**  
+Iterera igenom varje arbetsblad med hjälp av en loop och applicera vattenstämpeln på samma sätt som visas.
+
+**Kan jag ändra teckensnittsstil eller storlek i WordArt-objektet?**  
+Ja, justera parametrarna i `addTextEffect` för anpassade teckensnitt och storlekar.
+
+**Hur hanterar jag undantag när jag sparar filer?**  
+Använd try-catch-block för att hantera potentiella fil-I/O-fel under sparningsåtgärder.
+
+**Är det möjligt att använda vattenstämplar utan utvärderingsbegränsningar?**  
+Ja, använd en giltig licens enligt beskrivningen i installationsavsnittet.
+
+**Var kan jag hitta fler exempel på Aspose.Cells-funktioner?**  
+Besök [Asposes dokumentation](https://reference.aspose.com/cells/java/) för omfattande guider och API-referenser.
 
 ## Resurser
 

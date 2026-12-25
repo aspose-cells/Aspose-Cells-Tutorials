@@ -133,16 +133,21 @@ En este tutorial, exploramos cómo exportar archivos de Excel a HTML sin scripts
 ## Sección de preguntas frecuentes
 
 ### Preguntas frecuentes
-1. **¿Cómo puedo obtener una licencia temporal para Aspose.Cells?**
-   - Visita el [Página de licencia temporal](https://purchase.aspose.com/temporary-license/) en el sitio web de Aspose.
-2. **¿Puedo exportar varios archivos Excel a la vez?**
-   - Sí, recorra su colección de archivos y aplique la misma lógica a cada libro de trabajo.
-3. **¿Qué debo hacer si mi HTML de salida no es el esperado?**
-   - Verificar que `ExportFrameScriptsAndProperties` se establece en falso y verifica las rutas de directorio en busca de errores.
-4. **¿Existen limitaciones en el uso de Aspose.Cells para .NET?**
-   - Si bien es potente, asegúrese de revisar la documentación de la biblioteca para conocer las limitaciones de funciones específicas.
-5. **¿Cómo puedo integrar esta solución en una aplicación más grande?**
-   - Considere encapsular su lógica dentro de una clase de servicio e integrarla mediante inyección de dependencia.
+
+**¿Cómo puedo obtener una licencia temporal para Aspose.Cells?**  
+Visita el [Página de licencia temporal](https://purchase.aspose.com/temporary-license/) en el sitio web de Aspose.
+
+**¿Puedo exportar varios archivos Excel a la vez?**  
+Sí, recorra su colección de archivos y aplique la misma lógica a cada libro de trabajo.
+
+**¿Qué debo hacer si mi HTML de salida no es el esperado?**  
+Verificar que `ExportFrameScriptsAndProperties` se establece en falso y verifica las rutas de directorio en busca de errores.
+
+**¿Existen limitaciones en el uso de Aspose.Cells para .NET?**  
+Si bien es potente, asegúrese de revisar la documentación de la biblioteca para conocer las limitaciones de funciones específicas.
+
+**¿Cómo puedo integrar esta solución en una aplicación más grande?**  
+Considere encapsular su lógica dentro de una clase de servicio e integrarla mediante inyección de dependencia.
 
 ## Recursos
 - [Documentación de Aspose.Cells](https://reference.aspose.com/cells/net/)

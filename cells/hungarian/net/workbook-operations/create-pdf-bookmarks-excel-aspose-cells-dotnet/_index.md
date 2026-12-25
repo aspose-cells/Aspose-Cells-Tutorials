@@ -183,20 +183,20 @@ Fontolja meg ezt egy lépéssel továbbvitelét más rendszerekkel való integr�
 
 ## GYIK szekció
 
-1. **Mi a PDF-könyvjelzők elsődleges felhasználási esete az Excel-fájlokban?**
-   - Az összetett dokumentumokon belüli navigáció javítása érdekében, lehetővé téve a felhasználók számára, hogy közvetlenül adott szakaszokra vagy adatpontokra ugorjanak.
+**Mi a PDF-könyvjelzők elsődleges felhasználási esete az Excel-fájlokban?**  
+Az összetett dokumentumokon belüli navigáció javítása érdekében, lehetővé téve a felhasználók számára, hogy közvetlenül adott szakaszokra vagy adatpontokra ugorjanak.
 
-2. **Létrehozhatok könyvjelzőket kód írása nélkül?**
-   - Az Aspose.Cells programozott hozzáférést igényel; azonban az API-ján keresztül leegyszerűsíti a folyamatot a manuális metódusokhoz képest.
+**Létrehozhatok könyvjelzőket kód írása nélkül?**  
+Az Aspose.Cells programozott hozzáférést igényel; azonban az API-ján keresztül leegyszerűsíti a folyamatot a manuális metódusokhoz képest.
 
-3. **Hogyan kezeljem a nagyméretű Excel-fájlokat könyvjelzőket tartalmazó PDF-ek létrehozásakor?**
-   - Csak a szükséges munkalapokat töltse be, és optimalizálja az adatfeldolgozást a memória hatékony kezelése érdekében.
+**Hogyan kezeljem a nagyméretű Excel-fájlokat könyvjelzőket tartalmazó PDF-ek létrehozásakor?**  
+Csak a szükséges munkalapokat töltse be, és optimalizálja az adatfeldolgozást a memória hatékony kezelése érdekében.
 
-4. **Vannak-e korlátozások a könyvjelzők beágyazási szintjeire vonatkozóan az Aspose.Cells for .NET-ben?**
-   - Bár nincsenek explicit korlátok, a mélyen beágyazott struktúrák tervezésekor vegye figyelembe a felhasználói élményt és a dokumentum olvashatóságát.
+**Vannak-e korlátozások a könyvjelzők beágyazási szintjeire vonatkozóan az Aspose.Cells for .NET-ben?**  
+Bár nincsenek explicit korlátok, a mélyen beágyazott struktúrák tervezésekor vegye figyelembe a felhasználói élményt és a dokumentum olvashatóságát.
 
-5. **Milyen egyéb funkciókat kínál az Aspose.Cells a PDF konvertáláshoz?**
-   - Különféle lehetőségeket támogat, mint például az oldalbeállítások testreszabása, betűtípusok beágyazása és vízjelek hozzáadása a PDF-fájlokhoz.
+**Milyen egyéb funkciókat kínál az Aspose.Cells a PDF konvertáláshoz?**  
+Különféle lehetőségeket támogat, mint például az oldalbeállítások testreszabása, betűtípusok beágyazása és vízjelek hozzáadása a PDF-fájlokhoz.
 
 ## Erőforrás
 

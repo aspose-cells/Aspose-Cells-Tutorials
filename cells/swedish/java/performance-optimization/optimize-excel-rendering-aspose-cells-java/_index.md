@@ -191,20 +191,20 @@ Redo att utveckla dina kunskaper ytterligare? Försök att implementera dessa te
 
 ## FAQ-sektion
 
-1. **Kan jag rendera flera ark till en bild?**
-   - Ja, du kan konfigurera `SheetRender` objekt för att kombinera flera ark om det behövs.
+**Kan jag rendera flera ark till en bild?**  
+Ja, du kan konfigurera `SheetRender` objekt för att kombinera flera ark om det behövs.
 
-2. **Hur hanterar jag stora Excel-filer?**
-   - Använd effektiva minneshanteringsmetoder och överväg att dela upp stora filer i mindre avsnitt för bearbetning.
+**Hur hanterar jag stora Excel-filer?**  
+Använd effektiva minneshanteringsmetoder och överväg att dela upp stora filer i mindre avsnitt för bearbetning.
 
-3. **Är Aspose.Cells gratis att använda?**
-   - En testversion finns tillgänglig, men en licens krävs för full funktionalitet utan begränsningar.
+**Är Aspose.Cells gratis att använda?**  
+En testversion finns tillgänglig, men en licens krävs för full funktionalitet utan begränsningar.
 
-4. **Vilka bildformat stöds?**
-   - Aspose.Cells stöder olika format som PNG, JPEG och BMP.
+**Vilka bildformat stöds?**  
+Aspose.Cells stöder olika format som PNG, JPEG och BMP.
 
-5. **Hur åtgärdar jag renderingsfel?**
-   - Kontrollera dina konfigurationsalternativ och se till att sökvägen till Excel-filen är korrekt. Kontakta Asposes supportforum om problemen kvarstår.
+**Hur åtgärdar jag renderingsfel?**  
+Kontrollera dina konfigurationsalternativ och se till att sökvägen till Excel-filen är korrekt. Kontakta Asposes supportforum om problemen kvarstår.
 
 ## Resurser
 - Dokumentation: [Aspose.Cells Java-referens](https://reference.aspose.com/cells/java/)

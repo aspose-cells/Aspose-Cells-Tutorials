@@ -141,16 +141,21 @@ Du har nu bemästrat hur du lägger till och hanterar ContentType-egenskaper med
 Redo att förbättra dina Excel-lösningar? Implementera den här lösningen i ditt nästa projekt och se skillnaden den gör!
 
 ## FAQ-sektion
-1. **Vad är en ContentType-egenskap i Aspose.Cells för .NET?**
-   - Det är en anpassad egenskap som du kan lägga till i en Excel-arbetsbok för metadata eller ytterligare informationshantering.
-2. **Kan jag använda ContentType-egenskaper med andra programmeringsspråk som stöds av Aspose.Cells?**
-   - Ja, liknande funktioner finns tillgängliga i olika programmeringsspråk som Java och C++.
-3. **Hur hanterar jag fel när jag lägger till ContentType-egenskaper?**
-   - Slå in din kod i try-catch-block för att hantera undantag på ett smidigt sätt.
-4. **Vilket är det maximala antalet ContentType-egenskaper som tillåts per arbetsbok?**
-   - Det finns ingen specifik gräns, men se till att de används medvetet av prestandaskäl.
-5. **Kan jag ta bort ContentType-egenskaper från en befintlig arbetsbok?**
-   - Ja, du kan använda metoder som tillhandahålls av Aspose.Cells för att ta bort eller ändra dessa egenskaper.
+
+**Vad är en ContentType-egenskap i Aspose.Cells för .NET?**  
+Det är en anpassad egenskap som du kan lägga till i en Excel-arbetsbok för metadata eller ytterligare informationshantering.
+
+**Kan jag använda ContentType-egenskaper med andra programmeringsspråk som stöds av Aspose.Cells?**  
+Ja, liknande funktioner finns tillgängliga i olika programmeringsspråk som Java och C++.
+
+**Hur hanterar jag fel när jag lägger till ContentType-egenskaper?**  
+Slå in din kod i try-catch-block för att hantera undantag på ett smidigt sätt.
+
+**Vilket är det maximala antalet ContentType-egenskaper som tillåts per arbetsbok?**  
+Det finns ingen specifik gräns, men se till att de används medvetet av prestandaskäl.
+
+**Kan jag ta bort ContentType-egenskaper från en befintlig arbetsbok?**  
+Ja, du kan använda metoder som tillhandahålls av Aspose.Cells för att ta bort eller ändra dessa egenskaper.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/cells/net/)

@@ -135,16 +135,20 @@ För att ytterligare utforska bibliotekets potential kan du experimentera med yt
 
 ## FAQ-sektion
 
-1. **Hur hanterar jag stora Excel-arbetsböcker med Aspose.Cells?**
-   - Använd effektiva minneshanteringstekniker, som att kassera föremål efter användning.
-2. **Kan jag anpassa fler HTML-sparalternativ?**
-   - Ja, utforska `HtmlSaveOptions` för ytterligare konfigurationer som CSS-stil och metataggar.
-3. **Vad händer om min Excel-fil innehåller formler som måste bevaras i HTML?**
-   - Se till att formelresultaten är synliga genom att utvärdera arbetsboken före konvertering.
-4. **Hur kan jag få en permanent licens för Aspose.Cells?**
-   - Besök [Asposes köpsida](https://purchase.aspose.com/buy) att utforska licensalternativ.
-5. **Vad händer om min HTML-utdatafil inte visas korrekt i webbläsare?**
-   - Kontrollera webbläsarkompatibiliteten och se till att dina HTML-sparinställningar är korrekt inställda.
+**Hur hanterar jag stora Excel-arbetsböcker med Aspose.Cells?**  
+Använd effektiva minneshanteringstekniker, som att kassera föremål efter användning.
+
+**Kan jag anpassa fler HTML-sparalternativ?**  
+Ja, utforska `HtmlSaveOptions` för ytterligare konfigurationer som CSS-stil och metataggar.
+
+**Vad händer om min Excel-fil innehåller formler som måste bevaras i HTML?**  
+Se till att formelresultaten är synliga genom att utvärdera arbetsboken före konvertering.
+
+**Hur kan jag få en permanent licens för Aspose.Cells?**  
+Besök [Asposes köpsida](https://purchase.aspose.com/buy) att utforska licensalternativ.
+
+**Vad händer om min HTML-utdatafil inte visas korrekt i webbläsare?**  
+Kontrollera webbläsarkompatibiliteten och se till att dina HTML-sparinställningar är korrekt inställda.
 
 ## Resurser
 

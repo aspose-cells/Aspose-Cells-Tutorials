@@ -180,16 +180,21 @@ Saat bekerja dengan Aspose.Cells untuk Java, pertimbangkan kiat berikut:
 Dalam tutorial ini, kami mengeksplorasi cara membuat dan menata lembar kerja, menambahkan tombol radio interaktif, dan menyimpan file Excel menggunakan Aspose.Cells untuk Java. Keterampilan ini memungkinkan Anda untuk menghasilkan dokumen Excel yang dinamis dan menarik secara visual secara terprogram. Untuk lebih meningkatkan keahlian Anda, jelajahi lebih banyak fitur yang disediakan oleh Aspose.Cells dan pertimbangkan untuk mengintegrasikannya ke dalam proyek yang lebih besar.
 
 ## GYIK szekció
-1. **Berapa versi Java minimum yang diperlukan untuk Aspose.Cells?**
-   - Direkomendasikan menggunakan Java 8 atau yang lebih tinggi.
-2. **Használhatom az Aspose.Cells-t más programozási nyelvekkel?**
-   - Ya, Aspose menawarkan pustaka untuk .NET, C++, dan banyak lagi.
-3. **Bagaimana cara menangani file Excel berukuran besar secara efisien di Java?**
-   - Gunakan API streaming dan optimalkan pengaturan memori.
-4. **Apakah mungkin untuk menerapkan pemformatan bersyarat menggunakan Aspose.Cells?**
-   - Igen, használhatod a `Style` kelas untuk mengimplementasikan aturan pemformatan yang rumit.
-5. **Pilihan dukungan apa yang tersedia untuk memecahkan masalah dengan Aspose.Cells?**
-   - Akses [Aspose fórum](https://forum.aspose.com/c/cells/9) atau menghubungi dukungan mereka secara langsung.
+
+**Berapa versi Java minimum yang diperlukan untuk Aspose.Cells?**  
+Direkomendasikan menggunakan Java 8 atau yang lebih tinggi.
+
+**Használhatom az Aspose.Cells-t más programozási nyelvekkel?**  
+Ya, Aspose menawarkan pustaka untuk .NET, C++, dan banyak lagi.
+
+**Bagaimana cara menangani file Excel berukuran besar secara efisien di Java?**  
+Gunakan API streaming dan optimalkan pengaturan memori.
+
+**Apakah mungkin untuk menerapkan pemformatan bersyarat menggunakan Aspose.Cells?**  
+Igen, használhatod a `Style` kelas untuk mengimplementasikan aturan pemformatan yang rumit.
+
+**Pilihan dukungan apa yang tersedia untuk memecahkan masalah dengan Aspose.Cells?**  
+Akses [Aspose fórum](https://forum.aspose.com/c/cells/9) atau menghubungi dukungan mereka secara langsung.
 
 ## Erőforrás
 - **Dokumentáció**:Panduan lengkap dan referensi API dapat ditemukan di [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

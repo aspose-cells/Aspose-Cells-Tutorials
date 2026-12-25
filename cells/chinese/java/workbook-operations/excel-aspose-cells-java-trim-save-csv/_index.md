@@ -129,16 +129,21 @@ wb.save(outDir + "outputTrimBlankColumns.csv", opts);
 为了进一步探索，请考虑深入了解 Aspose.Cells 提供的更高级的功能。
 
 ## 常见问题解答部分
-1. **在 Java 中使用 Aspose.Cells 的系统要求是什么？**
-   - JDK 8 或更高版本以及任何现代 IDE，如 IntelliJ IDEA 或 Eclipse。
-2. **如何获得 Aspose.Cells for Java 的免费试用版？**
-   - 直接从下载 [Aspose 的发布页面](https://releases。aspose.com/cells/java/).
-3. **Aspose.Cells 能有效处理大型 Excel 文件吗？**
-   - 是的，但是监控内存使用情况和优化代码路径至关重要。
-4. **使用 Aspose.Cells 我可以将 Excel 转换为哪些格式？**
-   - 除了 CSV，您还可以保存为 XLSX、PDF、HTML 等。
-5. **保存为 CSV 时如何处理空白行和空白列？**
-   - 使用 `TxtSaveOptions` 和 `setTrimLeadingBlankRowAndColumn(true)` 用于修剪选项。
+
+**在 Java 中使用 Aspose.Cells 的系统要求是什么？**  
+JDK 8 或更高版本以及任何现代 IDE，如 IntelliJ IDEA 或 Eclipse。
+
+**如何获得 Aspose.Cells for Java 的免费试用版？**  
+直接从下载 [Aspose 的发布页面](https://releases。aspose.com/cells/java/).
+
+**Aspose.Cells 能有效处理大型 Excel 文件吗？**  
+是的，但是监控内存使用情况和优化代码路径至关重要。
+
+**使用 Aspose.Cells 我可以将 Excel 转换为哪些格式？**  
+除了 CSV，您还可以保存为 XLSX、PDF、HTML 等。
+
+**保存为 CSV 时如何处理空白行和空白列？**  
+使用 `TxtSaveOptions` 和 `setTrimLeadingBlankRowAndColumn(true)` 用于修剪选项。
 
 ## 资源
 - [文档](https://reference.aspose.com/cells/java/)

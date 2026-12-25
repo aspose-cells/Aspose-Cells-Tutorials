@@ -209,16 +209,20 @@ Poznaj więcej funkcji pakietu Aspose.Cells, integrując go z innymi systemami l
 
 ## Sekcja FAQ
 
-1. **Jaki jest najlepszy sposób stosowania znaków wodnych w wielu arkuszach kalkulacyjnych?**
-   - Powtórz każdy arkusz roboczy za pomocą pętli, stosując znak wodny w sposób pokazany na ilustracji.
-2. **Czy mogę zmienić styl lub rozmiar czcionki w obiekcie WordArt?**
-   - Tak, dostosuj parametry w `addTextEffect` dla niestandardowych czcionek i rozmiarów.
-3. **Jak radzić sobie z wyjątkami podczas zapisywania plików?**
-   - Użyj bloków try-catch do zarządzania potencjalnymi błędami wejścia/wyjścia plików podczas operacji zapisywania.
-4. **Czy możliwe jest używanie znaków wodnych bez ograniczeń oceny?**
-   - Tak, zastosuj ważną licencję, zgodnie z opisem w sekcji dotyczącej konfiguracji.
-5. **Gdzie mogę znaleźć więcej przykładów funkcji Aspose.Cells?**
-   - Odwiedzać [Dokumentacja Aspose](https://reference.aspose.com/cells/java/) aby uzyskać kompleksowe przewodniki i odniesienia do API.
+**Jaki jest najlepszy sposób stosowania znaków wodnych w wielu arkuszach kalkulacyjnych?**  
+Powtórz każdy arkusz roboczy za pomocą pętli, stosując znak wodny w sposób pokazany na ilustracji.
+
+**Czy mogę zmienić styl lub rozmiar czcionki w obiekcie WordArt?**  
+Tak, dostosuj parametry w `addTextEffect` dla niestandardowych czcionek i rozmiarów.
+
+**Jak radzić sobie z wyjątkami podczas zapisywania plików?**  
+Użyj bloków try-catch do zarządzania potencjalnymi błędami wejścia/wyjścia plików podczas operacji zapisywania.
+
+**Czy możliwe jest używanie znaków wodnych bez ograniczeń oceny?**  
+Tak, zastosuj ważną licencję, zgodnie z opisem w sekcji dotyczącej konfiguracji.
+
+**Gdzie mogę znaleźć więcej przykładów funkcji Aspose.Cells?**  
+Odwiedzać [Dokumentacja Aspose](https://reference.aspose.com/cells/java/) aby uzyskać kompleksowe przewodniki i odniesienia do API.
 
 ## Zasoby
 

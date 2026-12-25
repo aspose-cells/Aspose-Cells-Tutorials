@@ -146,16 +146,21 @@ Siguiendo esta guía, podrá renderizar hojas de Excel como imágenes eficazment
 Los próximos pasos podrían incluir la integración de estas capacidades en aplicaciones más grandes o la automatización de los procesos de generación de imágenes.
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo manejo archivos grandes de Excel al renderizar imágenes?**
-   - Considere procesar las hojas individualmente para administrar el uso de la memoria de manera efectiva.
-2. **¿Puedo renderizar celdas específicas en lugar de una hoja entera?**
-   - Sí, puede especificar rangos de celdas utilizando el `SheetRender` Opciones para obtener resultados más específicos.
-3. **¿Qué formatos de imagen admite Aspose.Cells?**
-   - Formatos como PNG, JPEG y BMP son los más utilizados; consulte la documentación para obtener una lista completa.
-4. **¿Cómo puedo solucionar errores de renderizado?**
-   - Verifique las rutas de archivos, asegúrese de que el libro de trabajo esté cargado correctamente y valide sus opciones de renderizado.
-5. **¿Es posible automatizar este proceso en modo batch?**
-   - Sí, mediante la creación de scripts de la lógica y el uso de las capacidades de automatización de tareas de .NET.
+
+**¿Cómo manejo archivos grandes de Excel al renderizar imágenes?**  
+Considere procesar las hojas individualmente para administrar el uso de la memoria de manera efectiva.
+
+**¿Puedo renderizar celdas específicas en lugar de una hoja entera?**  
+Sí, puede especificar rangos de celdas utilizando el `SheetRender` Opciones para obtener resultados más específicos.
+
+**¿Qué formatos de imagen admite Aspose.Cells?**  
+Formatos como PNG, JPEG y BMP son los más utilizados; consulte la documentación para obtener una lista completa.
+
+**¿Cómo puedo solucionar errores de renderizado?**  
+Verifique las rutas de archivos, asegúrese de que el libro de trabajo esté cargado correctamente y valide sus opciones de renderizado.
+
+**¿Es posible automatizar este proceso en modo batch?**  
+Sí, mediante la creación de scripts de la lógica y el uso de las capacidades de automatización de tareas de .NET.
 
 ## Recursos
 - [Documentación de Aspose.Cells](https://reference.aspose.com/cells/net/)

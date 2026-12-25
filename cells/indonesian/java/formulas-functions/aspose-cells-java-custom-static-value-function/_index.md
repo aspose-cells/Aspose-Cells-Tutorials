@@ -170,5 +170,6 @@ Dalam tutorial ini, kami telah menjelajahi cara memperluas `AbstractCalculationE
 **Cselekvésre ösztönzés:** Cobalah menerapkan solusi ini dalam proyek Anda berikutnya dan lihat bagaimana solusi ini dapat menyederhanakan tugas pemrosesan Excel Anda!
 
 ## GYIK szekció
-1. **Apa itu Aspose.Cells untuk Java?**
-   - Pustaka yang memungkinkan pengembang untuk membuat, memodifikasi, dan mengonversi file Excel secara terprogram.
+
+**Apa itu Aspose.Cells untuk Java?**  
+Pustaka yang memungkinkan pengembang untuk membuat, memodifikasi, dan mengonversi file Excel secara terprogram.

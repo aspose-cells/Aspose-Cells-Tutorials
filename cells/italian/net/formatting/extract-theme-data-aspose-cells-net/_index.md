@@ -143,16 +143,21 @@ A questo punto, dovresti avere una buona comprensione di come estrarre i dati de
 Prova a implementare queste tecniche in un piccolo progetto per consolidare la tua comprensione. Sperimenta con diversi file Excel per esplorare l'intera gamma di opzioni di stile disponibili tramite Aspose.Cells per .NET.
 
 ## Sezione FAQ
-1. **Posso estrarre i dati del tema da più cartelle di lavoro contemporaneamente?**
-   - Sì, è possibile scorrere una raccolta di oggetti della cartella di lavoro e applicare una logica di estrazione simile.
-2. **Cosa succede se al mio file non è applicato alcun tema?**
-   - Il codice indicherà l'assenza di informazioni sul tema visualizzando messaggi predefiniti come "Il tema non ha un colore di primo piano definito".
-3. **Aspose.Cells per .NET è compatibile con tutte le versioni dei file Excel?**
-   - Sì, supporta un'ampia gamma di formati Excel, inclusi XLSX e XLSB.
-4. **Come gestisco gli errori durante l'estrazione del tema?**
-   - Implementa blocchi try-catch nel tuo codice per gestire in modo efficiente le eccezioni.
-5. **Dove posso trovare maggiori informazioni su Aspose.Cells per .NET?**
-   - Consulta la documentazione ufficiale: [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/net/).
+
+**Posso estrarre i dati del tema da più cartelle di lavoro contemporaneamente?**  
+Sì, è possibile scorrere una raccolta di oggetti della cartella di lavoro e applicare una logica di estrazione simile.
+
+**Cosa succede se al mio file non è applicato alcun tema?**  
+Il codice indicherà l'assenza di informazioni sul tema visualizzando messaggi predefiniti come "Il tema non ha un colore di primo piano definito".
+
+**Aspose.Cells per .NET è compatibile con tutte le versioni dei file Excel?**  
+Sì, supporta un'ampia gamma di formati Excel, inclusi XLSX e XLSB.
+
+**Come gestisco gli errori durante l'estrazione del tema?**  
+Implementa blocchi try-catch nel tuo codice per gestire in modo efficiente le eccezioni.
+
+**Dove posso trovare maggiori informazioni su Aspose.Cells per .NET?**  
+Consulta la documentazione ufficiale: [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/net/).
 
 ## Risorse
 - **Documentazione:** [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/net/)

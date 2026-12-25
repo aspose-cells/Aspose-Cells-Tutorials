@@ -123,16 +123,20 @@ Fedezze fel az Aspose.Cells további funkcióit az átfogó dokumentációjának
 
 ## GYIK szekció
 
-1. **Mi a különbség a Dispose és a 'using' utasítások között?**
-   - `Dispose` manuálisan felszabadítja az erőforrásokat, míg a „using” a hatókör végén automatikusan kezeli a selejtezést.
-2. **Használhatom az Aspose.Cells-t licenc nélkül?**
-   - Igen, de korlátozásokkal. Fontolja meg egy ingyenes próbaverzió vagy egy ideiglenes licenc beszerzését a teljes hozzáférés érdekében.
-3. **Hogyan befolyásolja az erőforrás-gazdálkodás a teljesítményt?**
-   - A megfelelő kezelés megakadályozza a memóriaszivárgásokat, biztosítva az alkalmazások hatékony és zökkenőmentes működését.
-4. **Milyen gyakori problémák merülnek fel az Aspose.Cells erőforrásainak kezelésekor?**
-   - Az objektumok manuális eltávolításának elfelejtése memóriaszivárgást okozhat; a „using” utasítások használata csökkenti ezt a kockázatot.
-5. **Hol találok további példákat az Aspose.Cells használatára?**
-   - A hivatalos dokumentáció és a GitHub tárházak számos kódmintát és használati esetet tartalmaznak.
+**Mi a különbség a Dispose és a 'using' utasítások között?**  
+`Dispose` manuálisan felszabadítja az erőforrásokat, míg a „using” a hatókör végén automatikusan kezeli a selejtezést.
+
+**Használhatom az Aspose.Cells-t licenc nélkül?**  
+Igen, de korlátozásokkal. Fontolja meg egy ingyenes próbaverzió vagy egy ideiglenes licenc beszerzését a teljes hozzáférés érdekében.
+
+**Hogyan befolyásolja az erőforrás-gazdálkodás a teljesítményt?**  
+A megfelelő kezelés megakadályozza a memóriaszivárgásokat, biztosítva az alkalmazások hatékony és zökkenőmentes működését.
+
+**Milyen gyakori problémák merülnek fel az Aspose.Cells erőforrásainak kezelésekor?**  
+Az objektumok manuális eltávolításának elfelejtése memóriaszivárgást okozhat; a „using” utasítások használata csökkenti ezt a kockázatot.
+
+**Hol találok további példákat az Aspose.Cells használatára?**  
+A hivatalos dokumentáció és a GitHub tárházak számos kódmintát és használati esetet tartalmaznak.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

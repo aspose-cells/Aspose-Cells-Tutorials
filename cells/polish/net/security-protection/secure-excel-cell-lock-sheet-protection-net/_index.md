@@ -120,16 +120,20 @@ W tym samouczku sprawdziliśmy, jak blokować poszczególne komórki i chronić 
 
 ## Sekcja FAQ
 
-1. **Jak odblokować zablokowaną komórkę w Aspose.Cells?**
-   - Ustawić `IsLocked` Do `false` dla konkretnego stylu komórki.
-2. **Czy mogę zastosować ochronę bez hasła?**
-   - Tak, choć jest to mniej bezpieczne niż korzystanie z niego.
-3. **Co robi `ProtectionType.All` Do?**
-   - Uniemożliwia wszelkie modyfikacje, chyba że zostaną zabezpieczone hasłem.
-4. **Jak odblokować cały arkusz kalkulacyjny?**
-   - Użyj `Unprotect()` metodę na obiekcie arkusza kalkulacyjnego.
-5. **Czy licencja próbna ma jakieś ograniczenia?**
-   - Bezpłatny okres próbny umożliwia dostęp do wszystkich funkcji przez 30 dni.
+**Jak odblokować zablokowaną komórkę w Aspose.Cells?**  
+Ustawić `IsLocked` Do `false` dla konkretnego stylu komórki.
+
+**Czy mogę zastosować ochronę bez hasła?**  
+Tak, choć jest to mniej bezpieczne niż korzystanie z niego.
+
+**Co robi `ProtectionType.All` Do?**  
+Uniemożliwia wszelkie modyfikacje, chyba że zostaną zabezpieczone hasłem.
+
+**Jak odblokować cały arkusz kalkulacyjny?**  
+Użyj `Unprotect()` metodę na obiekcie arkusza kalkulacyjnego.
+
+**Czy licencja próbna ma jakieś ograniczenia?**  
+Bezpłatny okres próbny umożliwia dostęp do wszystkich funkcji przez 30 dni.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/cells/net/)

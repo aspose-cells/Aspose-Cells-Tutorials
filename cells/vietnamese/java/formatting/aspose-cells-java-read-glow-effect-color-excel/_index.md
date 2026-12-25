@@ -128,20 +128,21 @@ Chúng tôi đã khám phá cách đọc các thuộc tính màu hiệu ứng ph
 **Các bước tiếp theo**:Thử nghiệm các hiệu ứng hình ảnh khác nhau trong tệp Excel của bạn và xem Aspose.Cells có thể hợp lý hóa quy trình làm việc của bạn như thế nào.
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để thiết lập Aspose.Cells cho Java?**
-   - Sử dụng các phụ thuộc Maven hoặc Gradle như được hiển thị ở trên và đảm bảo bạn đã thiết lập môi trường chính xác.
-   
-2. **Tôi có thể đọc các hiệu ứng hình ảnh khác ngoài hiệu ứng phát sáng trong tệp Excel bằng Aspose.Cells không?**
-   - Có, Aspose.Cells hỗ trợ nhiều hiệu ứng hình dạng như bóng đổ, phản chiếu, v.v.
 
-3. **Nếu tệp Excel của tôi không chứa các hình dạng có hiệu ứng phát sáng thì sao?**
-   - Mã này sẽ không báo lỗi; nó chỉ không tìm thấy bất kỳ thuộc tính nào để đọc.
+**Làm thế nào để thiết lập Aspose.Cells cho Java?**  
+Sử dụng các phụ thuộc Maven hoặc Gradle như được hiển thị ở trên và đảm bảo bạn đã thiết lập môi trường chính xác.
 
-4. **Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả?**
-   - Sử dụng các tính năng tối ưu hóa bộ nhớ của Aspose.Cells và cân nhắc xử lý sổ làm việc thành các phân đoạn nhỏ hơn nếu có thể.
+**Tôi có thể đọc các hiệu ứng hình ảnh khác ngoài hiệu ứng phát sáng trong tệp Excel bằng Aspose.Cells không?**  
+Có, Aspose.Cells hỗ trợ nhiều hiệu ứng hình dạng như bóng đổ, phản chiếu, v.v.
 
-5. **Tôi có thể nhận trợ giúp ở đâu nếu gặp sự cố với Aspose.Cells?**
-   - Ghé thăm [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9) để được hướng dẫn từ các chuyên gia cộng đồng và nhân viên Aspose.
+**Nếu tệp Excel của tôi không chứa các hình dạng có hiệu ứng phát sáng thì sao?**  
+Mã này sẽ không báo lỗi; nó chỉ không tìm thấy bất kỳ thuộc tính nào để đọc.
+
+**Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả?**  
+Sử dụng các tính năng tối ưu hóa bộ nhớ của Aspose.Cells và cân nhắc xử lý sổ làm việc thành các phân đoạn nhỏ hơn nếu có thể.
+
+**Tôi có thể nhận trợ giúp ở đâu nếu gặp sự cố với Aspose.Cells?**  
+Ghé thăm [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9) để được hướng dẫn từ các chuyên gia cộng đồng và nhân viên Aspose.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Java Aspose.Cells](https://reference.aspose.com/cells/java/)

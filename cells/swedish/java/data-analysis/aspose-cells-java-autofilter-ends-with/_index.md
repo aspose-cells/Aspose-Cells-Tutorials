@@ -132,16 +132,20 @@ Redo att ta dina automatiseringsfärdigheter vidare? Fördjupa dig i dokumentati
 
 ## FAQ-sektion
 
-1. **Hur kommer jag igång med Aspose.Cells för Java?** 
-   Lägg till biblioteksberoendet med hjälp av Maven eller Gradle och hämta sedan en licens från Aspose.
-2. **Kan jag använda flera filter samtidigt?**
-   Ja, kedja olika filterkriterier för att ytterligare förfina din datauppsättning.
-3. **Vad händer om mina data inte filtreras som förväntat?**
-   Se till att ditt intervall är korrekt inställt och att texten matchar exakt med skiftlägeskänslighet.
-4. **Är Aspose.Cells lämplig för storskaliga tillämpningar?**
-   Absolut! Den är utformad för robusthet, vilket gör den idealisk för företagslösningar.
-5. **Var kan jag hitta fler exempel på hur man använder autofilter?**
-   Utforska den officiella dokumentationen och communityforumen för avancerade användningsområden och kodexempel.
+**Hur kommer jag igång med Aspose.Cells för Java?**  
+Lägg till biblioteksberoendet med hjälp av Maven eller Gradle och hämta sedan en licens från Aspose.
+
+**Kan jag använda flera filter samtidigt?**  
+Ja, kedja olika filterkriterier för att ytterligare förfina din datauppsättning.
+
+**Vad händer om mina data inte filtreras som förväntat?**  
+Se till att ditt intervall är korrekt inställt och att texten matchar exakt med skiftlägeskänslighet.
+
+**Är Aspose.Cells lämplig för storskaliga tillämpningar?**  
+Absolut! Den är utformad för robusthet, vilket gör den idealisk för företagslösningar.
+
+**Var kan jag hitta fler exempel på hur man använder autofilter?**  
+Utforska den officiella dokumentationen och communityforumen för avancerade användningsområden och kodexempel.
 
 ## Resurser
 - [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/java/)

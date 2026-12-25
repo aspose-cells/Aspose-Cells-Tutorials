@@ -150,20 +150,20 @@ Prêt à mettre en œuvre ces solutions ? Commencez par télécharger les fichi
 
 ## Section FAQ
 
-1. **Comment valider des cellules sans listes déroulantes à l'aide d'Aspose.Cells ?**
-   - Vous pouvez vérifier d’autres types de validation tels que les formats de date ou de nombre dans les propriétés de cellule.
+**Comment valider des cellules sans listes déroulantes à l'aide d'Aspose.Cells ?**  
+Vous pouvez vérifier d’autres types de validation tels que les formats de date ou de nombre dans les propriétés de cellule.
 
-2. **Que dois-je faire si le nom de la feuille de calcul est incorrect ?**
-   - Vérifiez votre classeur pour vous assurer que vous référencez les noms de feuille de calcul corrects.
+**Que dois-je faire si le nom de la feuille de calcul est incorrect ?**  
+Vérifiez votre classeur pour vous assurer que vous référencez les noms de feuille de calcul corrects.
 
-3. **Aspose.Cells peut-il gérer efficacement les fichiers Excel volumineux ?**
-   - Oui, utilisez des fonctionnalités telles que `LoadOptions` pour charger uniquement les données nécessaires, optimisant ainsi les performances.
+**Aspose.Cells peut-il gérer efficacement les fichiers Excel volumineux ?**  
+Oui, utilisez des fonctionnalités telles que `LoadOptions` pour charger uniquement les données nécessaires, optimisant ainsi les performances.
 
-4. **Une licence commerciale est-elle requise pour une utilisation en production ?**
-   - Une licence temporaire ou d’essai est suffisante pour le développement ; achetez une licence pour le déploiement en production.
+**Une licence commerciale est-elle requise pour une utilisation en production ?**  
+Une licence temporaire ou d’essai est suffisante pour le développement ; achetez une licence pour le déploiement en production.
 
-5. **Comment puis-je intégrer Aspose.Cells avec d’autres systèmes ?**
-   - Explorez les API et les bibliothèques qui permettent d’exporter des données d’Excel vers d’autres formats, tels que JSON ou XML, facilitant ainsi l’intégration.
+**Comment puis-je intégrer Aspose.Cells avec d’autres systèmes ?**  
+Explorez les API et les bibliothèques qui permettent d’exporter des données d’Excel vers d’autres formats, tels que JSON ou XML, facilitant ainsi l’intégration.
 
 ## Ressources
 

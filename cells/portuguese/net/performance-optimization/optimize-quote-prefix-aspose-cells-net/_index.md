@@ -149,16 +149,20 @@ Considere experimentar outras propriedades de estilo e explorar possibilidades d
 
 ## Seção de perguntas frequentes
 
-1. **O que é um prefixo de aspas em planilhas?**
-   - Um prefixo de aspas é usado para colocar texto entre aspas, afetando como os dados são interpretados por aplicativos como o Excel.
-2. **Posso aplicar vários estilos de uma só vez usando o Aspose.Cells?**
-   - Sim, use `StyleFlag` para controlar quais propriedades de estilo são aplicadas durante atualizações.
-3. **Como gerencio memória ao trabalhar com planilhas grandes no .NET?**
-   - Descarte objetos de pasta de trabalho e planilha corretamente após o uso para liberar recursos.
-4. **Onde posso encontrar mais exemplos de uso do Aspose.Cells para formatação avançada?**
-   - O [Documentação Aspose](https://reference.aspose.com/cells/net/) fornece guias abrangentes e exemplos de código.
-5. **Quais são os benefícios de usar uma licença temporária para o Aspose.Cells?**
-   - Uma licença temporária permite que você avalie todos os recursos sem limitações, ajudando você a decidir sobre uma compra.
+**O que é um prefixo de aspas em planilhas?**  
+Um prefixo de aspas é usado para colocar texto entre aspas, afetando como os dados são interpretados por aplicativos como o Excel.
+
+**Posso aplicar vários estilos de uma só vez usando o Aspose.Cells?**  
+Sim, use `StyleFlag` para controlar quais propriedades de estilo são aplicadas durante atualizações.
+
+**Como gerencio memória ao trabalhar com planilhas grandes no .NET?**  
+Descarte objetos de pasta de trabalho e planilha corretamente após o uso para liberar recursos.
+
+**Onde posso encontrar mais exemplos de uso do Aspose.Cells para formatação avançada?**  
+O [Documentação Aspose](https://reference.aspose.com/cells/net/) fornece guias abrangentes e exemplos de código.
+
+**Quais são os benefícios de usar uma licença temporária para o Aspose.Cells?**  
+Uma licença temporária permite que você avalie todos os recursos sem limitações, ajudando você a decidir sobre uma compra.
 
 ## Recursos
 - [Documentação do Aspose.Cells](https://reference.aspose.com/cells/net/)

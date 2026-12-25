@@ -166,20 +166,20 @@ Para explorar ainda mais os recursos do Aspose.Cells, considere experimentar out
 
 ## Seção de perguntas frequentes
 
-1. **Posso vincular várias propriedades ao mesmo intervalo?**
-   - Sim, você pode associar várias propriedades a uma única área de conteúdo dentro do seu arquivo Excel.
+**Posso vincular várias propriedades ao mesmo intervalo?**  
+Sim, você pode associar várias propriedades a uma única área de conteúdo dentro do seu arquivo Excel.
 
-2. **se meu intervalo vinculado for excluído?**
-   - A propriedade permanecerá no local, mas perderá sua vinculação dinâmica até ser revinculada a um intervalo existente.
+**se meu intervalo vinculado for excluído?**  
+A propriedade permanecerá no local, mas perderá sua vinculação dinâmica até ser revinculada a um intervalo existente.
 
-3. **Como faço para remover um link de uma propriedade de documento?**
-   - Basta definir a propriedade `IsLinkedToContent` atribuir a `false`.
+**Como faço para remover um link de uma propriedade de documento?**  
+Basta definir a propriedade `IsLinkedToContent` atribuir a `false`.
 
-4. **Isso pode ser automatizado para vários arquivos de uma só vez?**
-   - Sim, iterando sobre um diretório de arquivos do Excel e aplicando a mesma lógica de vinculação.
+**Isso pode ser automatizado para vários arquivos de uma só vez?**  
+Sim, iterando sobre um diretório de arquivos do Excel e aplicando a mesma lógica de vinculação.
 
-5. **Quais são algumas palavras-chave de cauda longa relacionadas às propriedades de vinculação do Aspose.Cells .NET?**
-   - "Vinculação de propriedades de documentos dinâmicos Aspose.Cells", "Automação de propriedades de intervalo de conteúdo do Excel com Aspose."
+**Quais são algumas palavras-chave de cauda longa relacionadas às propriedades de vinculação do Aspose.Cells .NET?**  
+"Vinculação de propriedades de documentos dinâmicos Aspose.Cells", "Automação de propriedades de intervalo de conteúdo do Excel com Aspose."
 
 ## Recursos
 

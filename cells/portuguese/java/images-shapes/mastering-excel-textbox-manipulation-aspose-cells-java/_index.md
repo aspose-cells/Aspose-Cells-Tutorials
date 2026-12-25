@@ -166,20 +166,20 @@ Considere explorar funcionalidades adicionais, como manipulação de gráficos o
 
 ## Seção de perguntas frequentes
 
-1. **Como instalo o Aspose.Cells para Java?** 
-   Adicione-o como uma dependência usando Maven ou Gradle, incluindo a versão especificada no seu arquivo de configuração de compilação.
+**Como instalo o Aspose.Cells para Java?**  
+Adicione-o como uma dependência usando Maven ou Gradle, incluindo a versão especificada no seu arquivo de configuração de compilação.
 
-2. **Posso usar o Aspose.Cells sem comprar uma licença?**
-   Sim, comece com um teste gratuito, mas esteja ciente das limitações da avaliação. Para obter todos os recursos, compre uma licença ou solicite uma temporária.
+**Posso usar o Aspose.Cells sem comprar uma licença?**  
+Sim, comece com um teste gratuito, mas esteja ciente das limitações da avaliação. Para obter todos os recursos, compre uma licença ou solicite uma temporária.
 
-3. **Quais são os problemas comuns ao manipular caixas de texto no Excel com Java?**
-   Problemas comuns incluem referências de caminho incorretas para pastas de trabalho e esquecimento de salvar alterações após modificar a pasta de trabalho.
+**Quais são os problemas comuns ao manipular caixas de texto no Excel com Java?**  
+Problemas comuns incluem referências de caminho incorretas para pastas de trabalho e esquecimento de salvar alterações após modificar a pasta de trabalho.
 
-4. **Como posso lidar com várias planilhas em um arquivo Excel usando o Aspose.Cells?**
-   Usar `Workbook.getWorksheets()` para acessar todas as planilhas e, em seguida, iterar por elas conforme necessário.
+**Como posso lidar com várias planilhas em um arquivo Excel usando o Aspose.Cells?**  
+Usar `Workbook.getWorksheets()` para acessar todas as planilhas e, em seguida, iterar por elas conforme necessário.
 
-5. **É possível criar novas caixas de texto no Excel usando Java?**
-   Sim, use o `addTextBox` método em uma planilha para adicionar novos controles de caixa de texto programaticamente.
+**É possível criar novas caixas de texto no Excel usando Java?**  
+Sim, use o `addTextBox` método em uma planilha para adicionar novos controles de caixa de texto programaticamente.
 
 ## Recursos
 - **Documentação**: Explore guias detalhados e 

@@ -144,20 +144,20 @@ Cobalah menerapkan solusi ini dalam proyek Anda berikutnya dan tingkatkan aksesi
 
 ## GYIK szekció
 
-1. **Apa itu Aspose.Cells untuk Java?**
-   - Ini adalah pustaka hebat yang memungkinkan konversi format file, termasuk Excel ke PDF, dengan opsi lanjutan seperti kepatuhan aksesibilitas.
+**Apa itu Aspose.Cells untuk Java?**  
+Ini adalah pustaka hebat yang memungkinkan konversi format file, termasuk Excel ke PDF, dengan opsi lanjutan seperti kepatuhan aksesibilitas.
 
-2. **Bagaimana cara menangani file besar secara efisien dengan Aspose.Cells?**
-   - Tingkatkan alokasi memori JVM Anda dan gunakan struktur data yang efisien untuk mengelola sumber daya secara efektif.
+**Bagaimana cara menangani file besar secara efisien dengan Aspose.Cells?**  
+Tingkatkan alokasi memori JVM Anda dan gunakan struktur data yang efisien untuk mengelola sumber daya secara efektif.
 
-3. **Bisakah saya menyesuaikan keluaran PDF lebih lanjut?**
-   - Ya, `PdfSaveOptions` menawarkan berbagai pengaturan untuk mengubah output, dari tingkat kepatuhan hingga opsi enkripsi.
+**Bisakah saya menyesuaikan keluaran PDF lebih lanjut?**  
+Ya, `PdfSaveOptions` menawarkan berbagai pengaturan untuk mengubah output, dari tingkat kepatuhan hingga opsi enkripsi.
 
-4. **Apakah ada dukungan jika saya menemui masalah selama implementasi?**
-   - Aspose menyediakan dokumentasi yang lengkap dan forum komunitas untuk pemecahan masalah dan saran.
+**Apakah ada dukungan jika saya menemui masalah selama implementasi?**  
+Aspose menyediakan dokumentasi yang lengkap dan forum komunitas untuk pemecahan masalah dan saran.
 
-5. **Apakah ada biaya yang terkait dengan penggunaan Aspose.Cells?**
-   - Meskipun menawarkan uji coba gratis, penggunaan lanjutan memerlukan pembelian lisensi atau memperoleh lisensi sementara untuk tujuan evaluasi.
+**Apakah ada biaya yang terkait dengan penggunaan Aspose.Cells?**  
+Meskipun menawarkan uji coba gratis, penggunaan lanjutan memerlukan pembelian lisensi atau memperoleh lisensi sementara untuk tujuan evaluasi.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

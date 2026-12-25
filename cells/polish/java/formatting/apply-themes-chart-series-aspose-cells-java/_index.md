@@ -156,20 +156,20 @@ Nauczyłeś się, jak stosować motywy do serii wykresów za pomocą Aspose.Cell
 
 ## Sekcja FAQ
 
-1. **Jaka jest różnica między Accent_6 a innymi ThemeColors?**
-   - Accent_6 to jeden z kilku predefiniowanych kolorów motywu w Aspose.Cells, z których każdy zapewnia odrębną paletę kolorów, którą można dostosować pod kątem przezroczystości i intensywności.
+**Jaka jest różnica między Accent_6 a innymi ThemeColors?**  
+Accent_6 to jeden z kilku predefiniowanych kolorów motywu w Aspose.Cells, z których każdy zapewnia odrębną paletę kolorów, którą można dostosować pod kątem przezroczystości i intensywności.
 
-2. **Czy mogę zastosować motywy do wielu serii wykresów jednocześnie?**
-   - Tak, możesz przeglądać kolekcję serii i stosować motywy w podobny sposób, jak pokazano na przykładzie pierwszej serii.
+**Czy mogę zastosować motywy do wielu serii wykresów jednocześnie?**  
+Tak, możesz przeglądać kolekcję serii i stosować motywy w podobny sposób, jak pokazano na przykładzie pierwszej serii.
 
-3. **Jak zmienić typ wypełnienia obszaru wykresu?**
-   - Używać `setFillType(FillType)` metoda umożliwiająca określenie różnych stylów wypełnienia, takich jak wypełnienie gradientowe lub wypełnienie wzorem.
+**Jak zmienić typ wypełnienia obszaru wykresu?**  
+Używać `setFillType(FillType)` metoda umożliwiająca określenie różnych stylów wypełnienia, takich jak wypełnienie gradientowe lub wypełnienie wzorem.
 
-4. **Czy Aspose.Cells for Java jest kompatybilny ze wszystkimi wersjami plików Excel?**
-   - Tak, Aspose.Cells obsługuje różne wersje formatów Excel, w tym XLS i XLSX.
+**Czy Aspose.Cells for Java jest kompatybilny ze wszystkimi wersjami plików Excel?**  
+Tak, Aspose.Cells obsługuje różne wersje formatów Excel, w tym XLS i XLSX.
 
-5. **Jakie problemy można często napotkać podczas ustawiania motywów?**
-   - Problemy mogą wynikać z nieprawidłowych ścieżek plików lub nieobsługiwanych typów wypełnień. Upewnij się, że ścieżki są prawidłowe i używaj obsługiwanych konfiguracji wypełnień.
+**Jakie problemy można często napotkać podczas ustawiania motywów?**  
+Problemy mogą wynikać z nieprawidłowych ścieżek plików lub nieobsługiwanych typów wypełnień. Upewnij się, że ścieżki są prawidłowe i używaj obsługiwanych konfiguracji wypełnień.
 
 ## Zasoby
 - **Dokumentacja:** [Aspose Cells Java Reference](https://reference.aspose.com/cells/java/)

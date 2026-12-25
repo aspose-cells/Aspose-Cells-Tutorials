@@ -221,17 +221,17 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách tải tệp C
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi nên sử dụng phiên bản Aspose.Cells nào?**
-   - Phiên bản ổn định mới nhất được khuyến nghị để đảm bảo bạn có các tính năng và bản sửa lỗi mới nhất.
+**Tôi nên sử dụng phiên bản Aspose.Cells nào?**  
+Phiên bản ổn định mới nhất được khuyến nghị để đảm bảo bạn có các tính năng và bản sửa lỗi mới nhất.
 
-2. **Tôi có thể phân tích các định dạng ngày tháng khác nhau bằng trình phân tích tùy chỉnh không?**
-   - Có, bằng cách điều chỉnh `SimpleDateFormat` trong bạn `DateParser`.
+**Tôi có thể phân tích các định dạng ngày tháng khác nhau bằng trình phân tích tùy chỉnh không?**  
+Có, bằng cách điều chỉnh `SimpleDateFormat` trong bạn `DateParser`.
 
-3. **Tôi xử lý lỗi trong quá trình phân tích cú pháp như thế nào?**
-   - Triển khai xử lý lỗi trong các phương thức phân tích cú pháp tùy chỉnh của bạn để quản lý các ngoại lệ một cách hiệu quả.
+**Tôi xử lý lỗi trong quá trình phân tích cú pháp như thế nào?**  
+Triển khai xử lý lỗi trong các phương thức phân tích cú pháp tùy chỉnh của bạn để quản lý các ngoại lệ một cách hiệu quả.
 
-4. **Có thể tải các định dạng tệp khác bằng Aspose.Cells không?**
-   - Chắc chắn rồi! Aspose.Cells hỗ trợ nhiều định dạng tệp khác nhau bao gồm XLS, XLSX, v.v.
+**Có thể tải các định dạng tệp khác bằng Aspose.Cells không?**  
+Chắc chắn rồi! Aspose.Cells hỗ trợ nhiều định dạng tệp khác nhau bao gồm XLS, XLSX, v.v.
 
-5. **Tôi có thể tìm sự hỗ trợ ở đâu nếu gặp vấn đề?**
-   - Ghé thăm [Diễn đàn Aspose](https://forum.aspose.com/) để được hỗ trợ từ các chuyên gia cộng đồng.
+**Tôi có thể tìm sự hỗ trợ ở đâu nếu gặp vấn đề?**  
+Ghé thăm [Diễn đàn Aspose](https://forum.aspose.com/) để được hỗ trợ từ các chuyên gia cộng đồng.

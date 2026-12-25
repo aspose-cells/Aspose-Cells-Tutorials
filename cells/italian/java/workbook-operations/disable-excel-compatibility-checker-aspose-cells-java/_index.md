@@ -109,16 +109,21 @@ Seguendo questa guida, hai imparato a disabilitare il controllo di compatibilit�
 - Integrare Aspose.Cells in un progetto Java più ampio per automatizzare le operazioni di Excel.
 
 ## Sezione FAQ
-1. **Cos'è il verificatore di compatibilità in Excel?**
-   - Avvisa gli utenti di potenziali problemi quando un file Excel creato con versioni più recenti viene aperto in versioni più vecchie.
-2. **In che modo la disattivazione influisce sui miei file?**
-   - Disabilitandola si evitano gli avvisi ma non si rimuovono le funzionalità non supportate, che potrebbero causare errori se utilizzate.
-3. **Posso continuare a utilizzare altre funzionalità di Aspose.Cells dopo aver disabilitato il controllo di compatibilità?**
-   - Sì, questa impostazione riguarda solo i controlli di compatibilità e non l'accesso ad altre funzionalità.
-4. **C'è una differenza di prestazioni quando il verificatore di compatibilità è disabilitato?**
-   - Disattivandola si possono migliorare leggermente le prestazioni saltando controlli aggiuntivi durante il salvataggio/caricamento dei file.
-5. **Ho bisogno di una licenza per tutte le funzionalità di Aspose.Cells?**
-   - Per utilizzare le funzionalità avanzate senza limitazioni è necessaria una licenza temporanea o completa.
+
+**Cos'è il verificatore di compatibilità in Excel?**  
+Avvisa gli utenti di potenziali problemi quando un file Excel creato con versioni più recenti viene aperto in versioni più vecchie.
+
+**In che modo la disattivazione influisce sui miei file?**  
+Disabilitandola si evitano gli avvisi ma non si rimuovono le funzionalità non supportate, che potrebbero causare errori se utilizzate.
+
+**Posso continuare a utilizzare altre funzionalità di Aspose.Cells dopo aver disabilitato il controllo di compatibilità?**  
+Sì, questa impostazione riguarda solo i controlli di compatibilità e non l'accesso ad altre funzionalità.
+
+**C'è una differenza di prestazioni quando il verificatore di compatibilità è disabilitato?**  
+Disattivandola si possono migliorare leggermente le prestazioni saltando controlli aggiuntivi durante il salvataggio/caricamento dei file.
+
+**Ho bisogno di una licenza per tutte le funzionalità di Aspose.Cells?**  
+Per utilizzare le funzionalità avanzate senza limitazioni è necessaria una licenza temporanea o completa.
 
 ## Risorse
 - [Documentazione Java di Aspose.Cells](https://reference.aspose.com/cells/java/)

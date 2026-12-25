@@ -138,20 +138,20 @@ Prêt à développer vos compétences en automatisation ? Essayez cette solutio
 
 ## Section FAQ
 
-1. **Comment gérer de grands ensembles de données lors de la fusion de feuilles de calcul ?**
-   - Utilisez des calculs de portée efficaces et envisagez un traitement asynchrone pour une gestion efficace des grands ensembles de données.
+**Comment gérer de grands ensembles de données lors de la fusion de feuilles de calcul ?**  
+Utilisez des calculs de portée efficaces et envisagez un traitement asynchrone pour une gestion efficace des grands ensembles de données.
 
-2. **Puis-je fusionner des plages spécifiques de chaque feuille de calcul au lieu de la feuille entière ?**
-   - Oui, modifiez la logique de sélection sourceRange pour cibler des plages de cellules spécifiques.
+**Puis-je fusionner des plages spécifiques de chaque feuille de calcul au lieu de la feuille entière ?**  
+Oui, modifiez la logique de sélection sourceRange pour cibler des plages de cellules spécifiques.
 
-3. **Quels sont les problèmes courants lors de l’utilisation d’Aspose.Cells pour fusionner des feuilles de calcul ?**
-   - Les problèmes courants incluent les erreurs de chemin de fichier et les incohérences de plage ; vérifiez à nouveau les chemins et les calculs.
+**Quels sont les problèmes courants lors de l’utilisation d’Aspose.Cells pour fusionner des feuilles de calcul ?**  
+Les problèmes courants incluent les erreurs de chemin de fichier et les incohérences de plage ; vérifiez à nouveau les chemins et les calculs.
 
-4. **Existe-t-il une limite au nombre de feuilles de calcul que je peux fusionner ?**
-   - La limite pratique dépend de la disponibilité de la mémoire et des performances du système, mais Aspose.Cells gère efficacement les grands nombres.
+**Existe-t-il une limite au nombre de feuilles de calcul que je peux fusionner ?**  
+La limite pratique dépend de la disponibilité de la mémoire et des performances du système, mais Aspose.Cells gère efficacement les grands nombres.
 
-5. **Puis-je automatiser ce processus pour plusieurs fichiers Excel dans un répertoire ?**
-   - Oui, parcourez chaque fichier de votre répertoire et appliquez la même logique de fusion pour automatiser le traitement.
+**Puis-je automatiser ce processus pour plusieurs fichiers Excel dans un répertoire ?**  
+Oui, parcourez chaque fichier de votre répertoire et appliquez la même logique de fusion pour automatiser le traitement.
 
 ## Ressources
 - [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/)

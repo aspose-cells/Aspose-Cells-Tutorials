@@ -141,16 +141,20 @@ Artık, Excel çalışma kitaplarında satırları ve sütunları otomatik olara
 
 ## SSS Bölümü
 
-1. **Projemde Java için Aspose.Cells'i nasıl kurarım?**
-   - Daha önce gösterildiği gibi Maven veya Gradle bağımlılıklarını kullanın.
-2. **Birden fazla satır/sütunu aynı anda otomatik olarak sığdırabilir miyim?**
-   - Evet, uygulamak için satır ve sütun dizinleri arasında döngü yapın `autoFitRow` Ve `autoFitColumn`.
-3. **Çalışma kitabını kaydederken bir hatayla karşılaşırsam ne olur?**
-   - Çıktı dizini için yazma izinlerinizin olduğundan emin olun.
-4. **Aspose.Cells Java'yı kullanmak ücretsiz mi?**
-   - Deneme sürümü mevcuttur; tam erişim için satın alabilir veya geçici lisans edinebilirsiniz.
-5. **Aspose.Cells büyük Excel dosyalarını nasıl verimli bir şekilde işler?**
-   - Optimize edilmiş yöntemler ve bellek yönetim teknikleri sağlar.
+**Projemde Java için Aspose.Cells'i nasıl kurarım?**  
+Daha önce gösterildiği gibi Maven veya Gradle bağımlılıklarını kullanın.
+
+**Birden fazla satır/sütunu aynı anda otomatik olarak sığdırabilir miyim?**  
+Evet, uygulamak için satır ve sütun dizinleri arasında döngü yapın `autoFitRow` Ve `autoFitColumn`.
+
+**Çalışma kitabını kaydederken bir hatayla karşılaşırsam ne olur?**  
+Çıktı dizini için yazma izinlerinizin olduğundan emin olun.
+
+**Aspose.Cells Java'yı kullanmak ücretsiz mi?**  
+Deneme sürümü mevcuttur; tam erişim için satın alabilir veya geçici lisans edinebilirsiniz.
+
+**Aspose.Cells büyük Excel dosyalarını nasıl verimli bir şekilde işler?**  
+Optimize edilmiş yöntemler ve bellek yönetim teknikleri sağlar.
 
 ## Kaynaklar
 

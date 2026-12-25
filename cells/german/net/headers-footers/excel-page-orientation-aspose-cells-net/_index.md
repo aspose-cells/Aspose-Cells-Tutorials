@@ -159,16 +159,21 @@ Um die Möglichkeiten von Aspose.Cells weiter zu erkunden, sollten Sie sich mit 
 **Nächste Schritte:** Experimentieren Sie mit verschiedenen Seiteneinstellungen und erkunden Sie andere Funktionen von Aspose.Cells für .NET.
 
 ## FAQ-Bereich
-1. **Kann ich die Ausrichtung mehrerer Arbeitsblätter gleichzeitig ändern?**
-   - Ja, iterieren Sie über die `Worksheets` Sammlung, um jedes Blatt einzeln zu ändern.
-2. **Was passiert, wenn während der Einrichtung ein Fehler auftritt?**
-   - Überprüfen Sie Ihre Umgebung und Paketinstallationen. Schritte zur Fehlerbehebung finden Sie in der Aspose-Dokumentation.
-3. **Wie stelle ich die Kompatibilität mit verschiedenen Excel-Versionen sicher?**
-   - Aspose.Cells unterstützt eine Vielzahl von Excel-Formaten. Testen Sie Ihre Dateien zur Sicherheit in mehreren Versionen.
-4. **Gibt es Support, wenn ich auf Probleme stoße?**
-   - Ja, besuchen Sie die [Aspose Support Forum](https://forum.aspose.com/c/cells/9) für Unterstützung durch Community-Experten und Aspose-Mitarbeiter.
-5. **Kann Aspose.Cells große Excel-Dateien effizient verarbeiten?**
-   - Es ist auf Leistung optimiert. Um jedoch optimale Verarbeitungsgeschwindigkeiten zu erzielen, sollten Sie in Erwägung ziehen, extrem große Dateien aufzuteilen.
+
+**Kann ich die Ausrichtung mehrerer Arbeitsblätter gleichzeitig ändern?**  
+Ja, iterieren Sie über die `Worksheets` Sammlung, um jedes Blatt einzeln zu ändern.
+
+**Was passiert, wenn während der Einrichtung ein Fehler auftritt?**  
+Überprüfen Sie Ihre Umgebung und Paketinstallationen. Schritte zur Fehlerbehebung finden Sie in der Aspose-Dokumentation.
+
+**Wie stelle ich die Kompatibilität mit verschiedenen Excel-Versionen sicher?**  
+Aspose.Cells unterstützt eine Vielzahl von Excel-Formaten. Testen Sie Ihre Dateien zur Sicherheit in mehreren Versionen.
+
+**Gibt es Support, wenn ich auf Probleme stoße?**  
+Ja, besuchen Sie die [Aspose Support Forum](https://forum.aspose.com/c/cells/9) für Unterstützung durch Community-Experten und Aspose-Mitarbeiter.
+
+**Kann Aspose.Cells große Excel-Dateien effizient verarbeiten?**  
+Es ist auf Leistung optimiert. Um jedoch optimale Verarbeitungsgeschwindigkeiten zu erzielen, sollten Sie in Erwägung ziehen, extrem große Dateien aufzuteilen.
 
 ## Ressourcen
 Weitere Informationen zur Verwendung von Aspose.Cells für .NET:

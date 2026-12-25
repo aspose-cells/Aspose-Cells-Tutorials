@@ -145,16 +145,20 @@ Siguiendo esta guía, ha aprendido a cargar un libro de Excel sin nombres predef
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Cells para .NET?**
-   - Una potente biblioteca para gestionar archivos de Excel mediante programación.
-2. **¿Cómo puedo excluir rangos con nombre al cargar un archivo de Excel?**
-   - Usar `LoadFilter` con `DefinedNames` Establecer en falso.
-3. **¿Puedo utilizar Aspose.Cells en un proyecto comercial?**
-   - Sí, pero necesitas una licencia válida para uso en producción.
-4. **¿Cuáles son los beneficios de excluir nombres definidos de los libros de trabajo?**
-   - Reduce posibles conflictos y agiliza las tareas de procesamiento de datos.
-5. **¿Cómo optimizo el rendimiento al cargar archivos grandes de Excel?**
-   - Utilice opciones de carga específicas para limitar los datos cargados y administrar los recursos de manera eficiente.
+**¿Qué es Aspose.Cells para .NET?**  
+Una potente biblioteca para gestionar archivos de Excel mediante programación.
+
+**¿Cómo puedo excluir rangos con nombre al cargar un archivo de Excel?**  
+Usar `LoadFilter` con `DefinedNames` Establecer en falso.
+
+**¿Puedo utilizar Aspose.Cells en un proyecto comercial?**  
+Sí, pero necesitas una licencia válida para uso en producción.
+
+**¿Cuáles son los beneficios de excluir nombres definidos de los libros de trabajo?**  
+Reduce posibles conflictos y agiliza las tareas de procesamiento de datos.
+
+**¿Cómo optimizo el rendimiento al cargar archivos grandes de Excel?**  
+Utilice opciones de carga específicas para limitar los datos cargados y administrar los recursos de manera eficiente.
 
 ## Recursos
 

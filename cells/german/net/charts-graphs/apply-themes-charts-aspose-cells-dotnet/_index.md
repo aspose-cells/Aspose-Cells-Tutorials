@@ -131,16 +131,21 @@ In diesem Handbuch haben Sie gelernt, wie Sie Aspose.Cells für .NET nutzen, um 
 Beginnen Sie noch heute mit der Umsetzung dieser Techniken!
 
 ## FAQ-Bereich
-1. **Wie beginne ich mit Aspose.Cells für .NET?**
-   - Installieren Sie es wie oben beschrieben über NuGet und beginnen Sie mit der Erkundung der umfassenden Dokumentation.
-2. **Kann ich Themen auf alle Diagrammreihen gleichzeitig anwenden?**
-   - Ja, iterieren über `chart.NSeries` um Designfarben auf mehrere Serien anzuwenden.
-3. **Welche Dateiformate unterstützt Aspose.Cells für Designanwendungen?**
-   - Hauptsächlich Excel-Dateien (.xlsx), aber es werden auch verschiedene andere Formate unterstützt.
-4. **Wie kann ich Probleme mit der Diagrammdarstellung beheben?**
-   - Überprüfen Sie die Konsolenausgabe auf Fehler, stellen Sie sicher, dass Ihre Pfade korrekt sind, und lesen Sie die Aspose.Cells-Dokumentation zur Anleitung.
-5. **Gibt es eine Community oder ein Support-Forum, das Ihnen weiterhilft?**
-   - Besuchen [Aspose Support Forum](https://forum.aspose.com/c/cells/9) um mit anderen Benutzern in Kontakt zu treten und Lösungen zu finden.
+
+**Wie beginne ich mit Aspose.Cells für .NET?**  
+Installieren Sie es wie oben beschrieben über NuGet und beginnen Sie mit der Erkundung der umfassenden Dokumentation.
+
+**Kann ich Themen auf alle Diagrammreihen gleichzeitig anwenden?**  
+Ja, iterieren über `chart.NSeries` um Designfarben auf mehrere Serien anzuwenden.
+
+**Welche Dateiformate unterstützt Aspose.Cells für Designanwendungen?**  
+Hauptsächlich Excel-Dateien (.xlsx), aber es werden auch verschiedene andere Formate unterstützt.
+
+**Wie kann ich Probleme mit der Diagrammdarstellung beheben?**  
+Überprüfen Sie die Konsolenausgabe auf Fehler, stellen Sie sicher, dass Ihre Pfade korrekt sind, und lesen Sie die Aspose.Cells-Dokumentation zur Anleitung.
+
+**Gibt es eine Community oder ein Support-Forum, das Ihnen weiterhilft?**  
+Besuchen [Aspose Support Forum](https://forum.aspose.com/c/cells/9) um mit anderen Benutzern in Kontakt zu treten und Lösungen zu finden.
 
 ## Ressourcen
 - **Dokumentation**: Entdecken Sie die vollen Möglichkeiten von Aspose.Cells unter [Aspose-Dokumentation](https://reference.aspose.com/cells/net/).

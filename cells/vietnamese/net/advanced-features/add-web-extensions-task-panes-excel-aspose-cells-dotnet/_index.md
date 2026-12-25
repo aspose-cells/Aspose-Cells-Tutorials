@@ -174,20 +174,20 @@ Bây giờ bạn đã biết cách làm phong phú sổ làm việc Excel bằng
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tiện ích mở rộng web trong Excel là gì?**
-   - Tiện ích mở rộng web tích hợp một trang web hoặc ứng dụng bên ngoài vào bảng tính Excel, cho phép người dùng truy cập các chức năng bổ sung mà không cần thoát khỏi Excel.
+**Tiện ích mở rộng web trong Excel là gì?**  
+Tiện ích mở rộng web tích hợp một trang web hoặc ứng dụng bên ngoài vào bảng tính Excel, cho phép người dùng truy cập các chức năng bổ sung mà không cần thoát khỏi Excel.
 
-2. **Làm thế nào để tôi có được giấy phép sử dụng Aspose.Cells?**
-   - Yêu cầu cấp giấy phép tạm thời thông qua [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/) trang. Để mua giấy phép đầy đủ, hãy truy cập [Mua Aspose](https://purchase.aspose.com/buy).
+**Làm thế nào để tôi có được giấy phép sử dụng Aspose.Cells?**  
+Yêu cầu cấp giấy phép tạm thời thông qua [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/) trang. Để mua giấy phép đầy đủ, hãy truy cập [Mua Aspose](https://purchase.aspose.com/buy).
 
-3. **Tôi có thể thêm nhiều ngăn tác vụ vào một bảng tính không?**
-   - Có, bạn có thể thêm nhiều ngăn tác vụ và cấu hình chúng độc lập cho các tiện ích mở rộng web khác nhau.
+**Tôi có thể thêm nhiều ngăn tác vụ vào một bảng tính không?**  
+Có, bạn có thể thêm nhiều ngăn tác vụ và cấu hình chúng độc lập cho các tiện ích mở rộng web khác nhau.
 
-4. **Có bất kỳ hạn chế nào khi sử dụng Aspose.Cells cho .NET không?**
-   - Mặc dù Aspose.Cells cung cấp nhiều tính năng mở rộng, nhưng bạn vẫn cần phải có giấy phép phù hợp để sử dụng đầy đủ chức năng sau thời gian dùng thử.
+**Có bất kỳ hạn chế nào khi sử dụng Aspose.Cells cho .NET không?**  
+Mặc dù Aspose.Cells cung cấp nhiều tính năng mở rộng, nhưng bạn vẫn cần phải có giấy phép phù hợp để sử dụng đầy đủ chức năng sau thời gian dùng thử.
 
-5. **Làm thế nào để khắc phục sự cố liên quan đến khả năng hiển thị của ngăn tác vụ?**
-   - Đảm bảo `IsVisible` được đặt thành đúng và xác minh phiên bản Excel của bạn có hỗ trợ ngăn tác vụ hay không.
+**Làm thế nào để khắc phục sự cố liên quan đến khả năng hiển thị của ngăn tác vụ?**  
+Đảm bảo `IsVisible` được đặt thành đúng và xác minh phiên bản Excel của bạn có hỗ trợ ngăn tác vụ hay không.
 
 ## Tài nguyên
 

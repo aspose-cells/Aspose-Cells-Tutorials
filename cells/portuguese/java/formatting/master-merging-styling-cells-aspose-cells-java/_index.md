@@ -144,16 +144,21 @@ Neste guia, abordamos como mesclar e estilizar células de forma eficaz usando o
 **Próximos passos:** Explore funcionalidades adicionais, como manipulação de gráficos, formatação condicional e validação de dados com o Aspose.Cells para elevar seus recursos de processamento do Excel.
 
 ## Seção de perguntas frequentes
-1. **Posso mesclar células de várias planilhas?**
-   - Sim, mas você precisa manipular cada planilha separadamente dentro da mesma pasta de trabalho.
-2. **O ajuste de texto está disponível para todos os tipos de células?**
-   - ajuste de texto foi projetado principalmente para células baseadas em texto e pode não afetar células de fórmula ou imagem.
-3. **Como o ajuste automático afeta o desempenho com grandes conjuntos de dados?**
-   - Embora o ajuste automático melhore a legibilidade, ele pode aumentar o tempo de processamento de dados extensos; otimize usando-o seletivamente.
-4. **Posso desfazer uma operação de mesclagem no código?**
-   - Sim, você pode desfazer a mesclagem de células usando `range.unMerge()` se necessário.
-5. **Quais são alguns problemas comuns ao estilizar células mescladas?**
-   - Garanta que os estilos sejam aplicados após a mesclagem para evitar desalinhamento ou formatação incorreta.
+
+**Posso mesclar células de várias planilhas?**  
+Sim, mas você precisa manipular cada planilha separadamente dentro da mesma pasta de trabalho.
+
+**O ajuste de texto está disponível para todos os tipos de células?**  
+ajuste de texto foi projetado principalmente para células baseadas em texto e pode não afetar células de fórmula ou imagem.
+
+**Como o ajuste automático afeta o desempenho com grandes conjuntos de dados?**  
+Embora o ajuste automático melhore a legibilidade, ele pode aumentar o tempo de processamento de dados extensos; otimize usando-o seletivamente.
+
+**Posso desfazer uma operação de mesclagem no código?**  
+Sim, você pode desfazer a mesclagem de células usando `range.unMerge()` se necessário.
+
+**Quais são alguns problemas comuns ao estilizar células mescladas?**  
+Garanta que os estilos sejam aplicados após a mesclagem para evitar desalinhamento ou formatação incorreta.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/cells/java/)

@@ -144,16 +144,21 @@ Gefeliciteerd! Je hebt geleerd hoe je opmerkingen kunt toevoegen aan Excel-lijst
 **Volgende stappen:** Probeer deze functies in uw projecten te implementeren om uw gegevensbeheerprocessen te stroomlijnen.
 
 ## FAQ-sectie
-1. **Hoe vraag ik een licentie aan voor Aspose.Cells?**
-   - Download het licentiebestand en gebruik de `License` klasse zoals eerder getoond.
-2. **Kan ik opmerkingen op meerdere lijstobjecten tegelijk plaatsen?**
-   - Ja, u kunt met behulp van een lus over alle lijstobjecten in uw werkblad itereren.
-3. **Wat zijn veelvoorkomende problemen bij het instellen van opmerkingen?**
-   - Controleer of de werkmap niet alleen-lezen is en controleer of er geldige gegevensmappen aanwezig zijn.
-4. **Is Aspose.Cells compatibel met andere Java-frameworks?**
-   - Absoluut! Het integreert goed met Maven, Gradle en verschillende IDE's.
-5. **Hoe ga ik efficiënt om met grote datasets?**
-   - Maak gebruik van batchverwerking en beheer de geheugeninstellingen op de juiste manier.
+
+**Hoe vraag ik een licentie aan voor Aspose.Cells?**  
+Download het licentiebestand en gebruik de `License` klasse zoals eerder getoond.
+
+**Kan ik opmerkingen op meerdere lijstobjecten tegelijk plaatsen?**  
+Ja, u kunt met behulp van een lus over alle lijstobjecten in uw werkblad itereren.
+
+**Wat zijn veelvoorkomende problemen bij het instellen van opmerkingen?**  
+Controleer of de werkmap niet alleen-lezen is en controleer of er geldige gegevensmappen aanwezig zijn.
+
+**Is Aspose.Cells compatibel met andere Java-frameworks?**  
+Absoluut! Het integreert goed met Maven, Gradle en verschillende IDE's.
+
+**Hoe ga ik efficiënt om met grote datasets?**  
+Maak gebruik van batchverwerking en beheer de geheugeninstellingen op de juiste manier.
 
 ## Bronnen
 - [Aspose.Cells-documentatie](https://reference.aspose.com/cells/java/)

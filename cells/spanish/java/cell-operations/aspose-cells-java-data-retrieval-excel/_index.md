@@ -186,14 +186,6 @@ Ha dominado la recuperación de datos de celdas de Excel usando Aspose.Cells par
 
 **Next Steps:** Construya un proyecto pequeño que combine **retrieve excel data java** con persistencia en base de datos, o experimente escribiendo fórmulas de vuelta al libro.
 
-## Sección de preguntas frecuentes
-
-1. **¿Cómo manejo archivos Excel grandes?** Use APIs de streaming proporcionadas por Aspose.Cells para un procesamiento eficiente en memoria.  
-2. **¿Puedo recuperar fórmulas junto con los valores?** Sí, use el método `getFormula()` en una celda para obtener su fórmula.  
-3. **¿Qué pasa si mis datos están formateados como cadena pero representan una fecha?** Use técnicas de análisis apropiadas o utilidades de Aspose.Cells para interpretarlos correctamente.  
-4. **¿Puedo integrar esta solución con bases de datos?** Sí, recupere datos de Excel y use Java Database Connectivity (JDBC) para almacenar o manipular la información.  
-5. **¿Hay soporte para operaciones multihilo?** Aunque Aspose.Cells es thread‑safe, asegúrese de que su implementación gestione el acceso concurrente correctamente.
-
 ## Preguntas frecuentes
 
 **Q: ¿Cuál es la mejor manera de **read date excel** celdas sin perder la información de zona horaria?**  
@@ -210,6 +202,21 @@ A: La biblioteca puede manejar archivos grandes, pero debe usar la API de stream
 
 **Q: ¿Cómo mejoro el **aspose cells performance** al leer solo unas pocas columnas de una hoja masiva?**  
 A: Use `LoadOptions.setLoadFilter(new LoadFilter())` para especificar las filas/columnas que necesita, reduciendo la I/O y la sobrecarga de memoria.
+
+**Q: ¿Cómo manejo archivos Excel grandes?**  
+Use APIs de streaming proporcionadas por Aspose.Cells para un procesamiento eficiente en memoria.
+
+**Q: ¿Puedo recuperar fórmulas junto con los valores?**  
+Sí, use el método `getFormula()` en una celda para obtener su fórmula.
+
+**Q: ¿Qué pasa si mis datos están formateados como cadena pero representan una fecha?**  
+Use técnicas de análisis apropiadas o utilidades de Aspose.Cells para interpretarlos correctamente.
+
+**Q: ¿Puedo integrar esta solución con bases de datos?**  
+Sí, recupere datos de Excel y use Java Database Connectivity (JDBC) para almacenar o manipular la información.
+
+**Q: ¿Hay soporte para operaciones multihilo?**  
+Aunque Aspose.Cells es thread‑safe, asegúrese de que su implementación gestione el acceso concurrente correctamente.
 
 ## Recursos
 

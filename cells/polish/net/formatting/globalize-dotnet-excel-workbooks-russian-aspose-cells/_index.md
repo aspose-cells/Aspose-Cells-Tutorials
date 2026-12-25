@@ -184,17 +184,18 @@ W tym samouczku nauczyłeś się, jak wdrożyć ustawienia globalizacji skoroszy
 Gotowy do wdrożenia? Wypróbuj to rozwiązanie w swoim kolejnym projekcie i zobacz, jak zmienia interakcje użytkowników!
 
 ## Sekcja FAQ
-1. **Jak zastosować ustawienia globalizacji do innych języków niż rosyjski?**
-   Utwórz nowe klasy podobne do `RussianGlobalization` w przypadku innych języków, zastępując niezbędne metody tłumaczeniami.
 
-2. **Czy mogę dostosować komunikaty o błędach poza tym, co pokazano w tym samouczku?**
-   Tak, rozszerz instrukcję switch w `GetErrorValueString` aby w razie potrzeby poradzić sobie z dodatkowymi błędami w programie Excel.
+**Jak zastosować ustawienia globalizacji do innych języków niż rosyjski?**  
+Utwórz nowe klasy podobne do `RussianGlobalization` w przypadku innych języków, zastępując niezbędne metody tłumaczeniami.
 
-3. **Co zrobić, jeśli skoroszyt nie zapisuje się prawidłowo po zastosowaniu ustawień?**
-   Sprawdź, czy wszystkie ścieżki są poprawnie określone i czy podczas operacji zapisywania nie wystąpiły żadne wyjątki.
+**Czy mogę dostosować komunikaty o błędach poza tym, co pokazano w tym samouczku?**  
+Tak, rozszerz instrukcję switch w `GetErrorValueString` aby w razie potrzeby poradzić sobie z dodatkowymi błędami w programie Excel.
 
-4. **Jak mogę przetestować te zmiany bez wpływu na dane na żywo?**
-   Przed wdrożeniem sprawdź poprawność zmian, korzystając z kopii skoroszytu lub pracując w środowisku programistycznym.
+**Co zrobić, jeśli skoroszyt nie zapisuje się prawidłowo po zastosowaniu ustawień?**  
+Sprawdź, czy wszystkie ścieżki są poprawnie określone i czy podczas operacji zapisywania nie wystąpiły żadne wyjątki.
 
-5. **Gdzie mogę uzyskać pomoc, jeśli napotkam problemy z Aspose.Cells?**
-   Odwiedź [Forum Aspose](https://forum.aspose.com/c/cells/9) o wsparcie społeczności i profesjonalistów w rozwiązywaniu wspólnych problemów.
+**Jak mogę przetestować te zmiany bez wpływu na dane na żywo?**  
+Przed wdrożeniem sprawdź poprawność zmian, korzystając z kopii skoroszytu lub pracując w środowisku programistycznym.
+
+**Gdzie mogę uzyskać pomoc, jeśli napotkam problemy z Aspose.Cells?**  
+Odwiedź [Forum Aspose](https://forum.aspose.com/c/cells/9) o wsparcie społeczności i profesjonalistów w rozwiązywaniu wspólnych problemów.

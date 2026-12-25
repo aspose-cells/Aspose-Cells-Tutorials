@@ -141,20 +141,20 @@ Nauczyłeś się, jak zainicjować skoroszyt i zastosować styl indeksu dolnego 
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Cells dla .NET?**
-   - Biblioteka umożliwiająca programistom odczytywanie, zapisywanie i manipulowanie plikami Excela programowo w aplikacjach .NET.
+**Czym jest Aspose.Cells dla .NET?**  
+Biblioteka umożliwiająca programistom odczytywanie, zapisywanie i manipulowanie plikami Excela programowo w aplikacjach .NET.
 
-2. **Jak zastosować styl indeksu górnego zamiast dolnego?**
-   - Ustaw `style.Font.IsSuperscript` nieruchomość do `true`.
+**Jak zastosować styl indeksu górnego zamiast dolnego?**  
+Ustaw `style.Font.IsSuperscript` nieruchomość do `true`.
 
-3. **Czy Aspose.Cells może wydajnie obsługiwać duże pliki Excela?**
-   - Tak, przy odpowiednim zarządzaniu pamięcią i zastosowaniu technik przetwarzania wsadowego.
+**Czy Aspose.Cells może wydajnie obsługiwać duże pliki Excela?**  
+Tak, przy odpowiednim zarządzaniu pamięcią i zastosowaniu technik przetwarzania wsadowego.
 
-4. **Czy istnieje bezpłatna wersja Aspose.Cells dla .NET?**
-   - Dostępna jest ograniczona licencja próbna, jednak do uzyskania pełnej funkcjonalności w środowiskach produkcyjnych wymagana jest licencja płatna.
+**Czy istnieje bezpłatna wersja Aspose.Cells dla .NET?**  
+Dostępna jest ograniczona licencja próbna, jednak do uzyskania pełnej funkcjonalności w środowiskach produkcyjnych wymagana jest licencja płatna.
 
-5. **Jak przekonwertować plik Excela na inny format za pomocą Aspose.Cells?**
-   - Użyj `Workbook.Save()` metodę z określonym pożądanym formatem wyjściowym.
+**Jak przekonwertować plik Excela na inny format za pomocą Aspose.Cells?**  
+Użyj `Workbook.Save()` metodę z określonym pożądanym formatem wyjściowym.
 
 ## Zasoby
 

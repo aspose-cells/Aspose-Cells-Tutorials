@@ -136,20 +136,21 @@ En suivant ce guide, vous avez appris à intégrer des boutons interactifs dans 
 Prêt à l'essayer ? Mettez en œuvre ces techniques dans vos projets et découvrez la puissance des fonctionnalités automatisées d'Excel !
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Cells pour .NET ?** 
-   Une bibliothèque qui permet aux développeurs de créer, modifier et convertir des fichiers Excel par programmation.
 
-2. **Comment installer Aspose.Cells pour .NET ?**
-   Utilisez le gestionnaire de packages NuGet ou l’interface de ligne de commande .NET comme indiqué dans ce didacticiel.
+**Qu'est-ce qu'Aspose.Cells pour .NET ?**  
+Une bibliothèque qui permet aux développeurs de créer, modifier et convertir des fichiers Excel par programmation.
 
-3. **Puis-je utiliser des boutons dans Excel sans compétences en programmation ?**
-   Bien qu'Aspose.Cells nécessite un peu de codage, il permet une automatisation puissante qui peut être utilisée par toute personne souhaitant apprendre les concepts de base de C#.
+**Comment installer Aspose.Cells pour .NET ?**  
+Utilisez le gestionnaire de packages NuGet ou l’interface de ligne de commande .NET comme indiqué dans ce didacticiel.
 
-4. **Quels sont les problèmes courants lors de l’ajout de commandes de boutons ?**
-   Assurez-vous que le chemin d’enregistrement des fichiers est correct et que les polices ou les ressources sont disponibles sur votre système.
+**Puis-je utiliser des boutons dans Excel sans compétences en programmation ?**  
+Bien qu'Aspose.Cells nécessite un peu de codage, il permet une automatisation puissante qui peut être utilisée par toute personne souhaitant apprendre les concepts de base de C#.
 
-5. **Où puis-je trouver plus de ressources sur Aspose.Cells ?**
-   Visitez le [Documentation Aspose](https://reference.aspose.com/cells/net/) pour des guides détaillés et des références API.
+**Quels sont les problèmes courants lors de l’ajout de commandes de boutons ?**  
+Assurez-vous que le chemin d’enregistrement des fichiers est correct et que les polices ou les ressources sont disponibles sur votre système.
+
+**Où puis-je trouver plus de ressources sur Aspose.Cells ?**  
+Visitez le [Documentation Aspose](https://reference.aspose.com/cells/net/) pour des guides détaillés et des références API.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/cells/net/)

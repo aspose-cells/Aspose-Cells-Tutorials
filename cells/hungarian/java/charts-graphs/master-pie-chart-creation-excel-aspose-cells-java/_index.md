@@ -165,9 +165,12 @@ A teljesítmény optimalizálása érdekében:
 Az útmutató követésével megtanultad, hogyan hozhatsz létre, konfigurálhatsz és testreszabhatsz kördiagramokat Excelben az Aspose.Cells for Java segítségével. Ez a hatékony függvénytár lehetővé teszi a fejlesztők számára, hogy zökkenőmentesen integrálják a fejlett táblázatkezelő funkciókat Java-alkalmazásaikba.
 További kutatás céljából érdemes lehet más diagramtípusokat is megvizsgálni, vagy az Aspose.Cells által kínált további funkciókkal bővíteni az adatkezelési képességeket.
 ## GYIK szekció
-1. **Ingyenesen használhatom az Aspose.Cells-t?**
-   - Igen, ingyenes próbaverzió érhető el. A korlátozások nélküli teljes funkcionalitás eléréséhez ideiglenes licencet igényelhet.
-2. **Lehetséges más diagramtípusokat létrehozni az Aspose.Cells használatával?**
-   - Természetesen! Létrehozhatsz oszlopdiagramokat, vonaldiagramokat és egyebeket a `ChartType`.
-3. **Hogyan kezelhetek nagy adathalmazokat Excelben Java segítségével?**
-   - Használjon hatékony adatbetöltési technikákat, és fontolja meg a streamelést nagyon nagy fájlok esetén.
+
+**Ingyenesen használhatom az Aspose.Cells-t?**  
+Igen, ingyenes próbaverzió érhető el. A korlátozások nélküli teljes funkcionalitás eléréséhez ideiglenes licencet igényelhet.
+
+**Lehetséges más diagramtípusokat létrehozni az Aspose.Cells használatával?**  
+Természetesen! Létrehozhatsz oszlopdiagramokat, vonaldiagramokat és egyebeket a `ChartType`.
+
+**Hogyan kezelhetek nagy adathalmazokat Excelben Java segítségével?**  
+Használjon hatékony adatbetöltési technikákat, és fontolja meg a streamelést nagyon nagy fájlok esetén.

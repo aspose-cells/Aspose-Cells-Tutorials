@@ -180,16 +180,21 @@ Bu eğitimde, Aspose.Cells for Java kullanarak yeni bir Excel çalışma kitabı
 Becerilerinizi daha da geliştirmek için Aspose.Cells kütüphanesinin formül hesaplama veya grafik oluşturma gibi ek özelliklerini keşfetmeyi düşünün.
 
 ## SSS Bölümü
-1. **Aspose.Cells Nedir?**
-   - Excel dosyalarıyla programlı olarak çalışmak üzere tasarlanmış, gelişmiş elektronik tablo düzenleme için sağlam bir Java kütüphanesi.
-2. **Aspose.Cells'te büyük veri kümelerini nasıl işlerim?**
-   - En iyi performans için kütüphanenin sunduğu çalışma sayfası önbelleğe alma ve bellek optimizasyon tekniklerini kullanın.
-3. **Aspose.Cells for Java'yı kullanarak mevcut Excel dosyalarında değişiklik yapabilir miyim?**
-   - Evet, mevcut çalışma kitaplarını açın ve düzenleyin; böylece oluşturma ve değiştirme görevleri için çok yönlü hale getirin.
-4. **Aspose.Cells'te değerlendirme sınırlamalarıyla karşılaşırsam ne olur?**
-   - Test aşamasında kısıtlama olmaksızın tüm özellikleri keşfetmek için geçici lisans başvurusunda bulunun.
-5. **Java için Aspose.Cells hakkında daha fazla dokümanı nerede bulabilirim?**
-   - Ziyaret etmek [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/java/) Kapsamlı kılavuzlar ve örnekler için.
+
+**Aspose.Cells Nedir?**  
+Excel dosyalarıyla programlı olarak çalışmak üzere tasarlanmış, gelişmiş elektronik tablo düzenleme için sağlam bir Java kütüphanesi.
+
+**Aspose.Cells'te büyük veri kümelerini nasıl işlerim?**  
+En iyi performans için kütüphanenin sunduğu çalışma sayfası önbelleğe alma ve bellek optimizasyon tekniklerini kullanın.
+
+**Aspose.Cells for Java'yı kullanarak mevcut Excel dosyalarında değişiklik yapabilir miyim?**  
+Evet, mevcut çalışma kitaplarını açın ve düzenleyin; böylece oluşturma ve değiştirme görevleri için çok yönlü hale getirin.
+
+**Aspose.Cells'te değerlendirme sınırlamalarıyla karşılaşırsam ne olur?**  
+Test aşamasında kısıtlama olmaksızın tüm özellikleri keşfetmek için geçici lisans başvurusunda bulunun.
+
+**Java için Aspose.Cells hakkında daha fazla dokümanı nerede bulabilirim?**  
+Ziyaret etmek [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/java/) Kapsamlı kılavuzlar ve örnekler için.
 
 ## Kaynaklar
 - **Belgeler:** Ayrıntılı kılavuzları keşfedin [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/java/).

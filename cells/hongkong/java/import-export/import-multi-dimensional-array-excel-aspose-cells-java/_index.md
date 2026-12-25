@@ -127,20 +127,20 @@ workbook.save("YOUR_OUTPUT_DIRECTORY/IFMDA_out.xlsx");
 
 ## 常見問題部分（H2）
 
-1. **Q：導入時如何處理陣列中的空值？**
-   - 答：如果對應的值為 `null`。
+**導入時如何處理陣列中的空值？**  
+如果對應的值為 `null`。
 
-2. **Q：我可以將陣列匯入「Sheet1」以外的特定工作表嗎？**
-   - 答：是的，使用以下方式建立或存取任何工作表 `workbook。getWorksheets().add("SheetName")`.
+**我可以將陣列匯入「Sheet1」以外的特定工作表嗎？**  
+是的，使用以下方式建立或存取任何工作表 `workbook。getWorksheets().add("SheetName")`.
 
-3. **Q：匯入大型資料集時有哪些常見問題？**
-   - A：記憶體消耗是一個經常出現的問題；確保為 JVM 分配足夠的記憶體。
+**匯入大型資料集時有哪些常見問題？**  
+記憶體消耗是一個經常出現的問題；確保為 JVM 分配足夠的記憶體。
 
-4. **Q：數組是否支援非字串資料類型？**
-   - 答：是的，Aspose.Cells 支援各種資料類型，如整數和日期。
+**數組是否支援非字串資料類型？**  
+是的，Aspose.Cells 支援各種資料類型，如整數和日期。
 
-5. **Q：導入陣列後如何格式化儲存格？**
-   - 答：使用 `Style` 導入後套用格式的對象 `cells。get(rowIndex, colIndex).setStyle(style)`.
+**導入陣列後如何格式化儲存格？**  
+使用 `Style` 導入後套用格式的對象 `cells。get(rowIndex, colIndex).setStyle(style)`.
 
 ## 資源
 - [Aspose.Cells Java文檔](https://reference.aspose.com/cells/java/)

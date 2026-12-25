@@ -136,20 +136,21 @@ Megvizsgáltuk, hogyan másolhatunk képeket Excel-munkafüzetek között az Asp
 Készen állsz kipróbálni? Alkalmazd ezt a megoldást a következő projektedben, és nézd meg, hogyan egyszerűsíti a munkafolyamatodat!
 
 ## GYIK szekció
-1. **Hogyan tudok egyszerre több képet kezelni?**
-   - Ismételje át a `Pictures` egy munkalapgyűjtemény az egyes képek egyenkénti kezeléséhez.
 
-2. **Mi van, ha a forrásképem nem található?**
-   - Győződjön meg arról, hogy a megadott munkalap és index létezik a munkafüzetben.
+**Hogyan tudok egyszerre több képet kezelni?**  
+Ismételje át a `Pictures` egy munkalapgyűjtemény az egyes képek egyenkénti kezeléséhez.
 
-3. **Működhet ez a módszer .NET Core projektekkel?**
-   - Igen, az Aspose.Cells for .NET támogatja mind a .NET Framework, mind a .NET Core/5+ verziókat.
+**Mi van, ha a forrásképem nem található?**  
+Győződjön meg arról, hogy a megadott munkalap és index létezik a munkafüzetben.
 
-4. **Lehetséges képeket másolni átméretezés nélkül?**
-   - Készlet `WidthScale` és `HeightScale` paramétereket 100%-ra, ha a képméretet változatlanul szeretné hagyni.
+**Működhet ez a módszer .NET Core projektekkel?**  
+Igen, az Aspose.Cells for .NET támogatja mind a .NET Framework, mind a .NET Core/5+ verziókat.
 
-5. **Hogyan integrálhatom ezt a funkciót más rendszerekkel?**
-   - Az Aspose.Cells API-kkal vagy adatbázisokkal együtt használható az adatvezérelt Excel-feladatok automatizálására.
+**Lehetséges képeket másolni átméretezés nélkül?**  
+Készlet `WidthScale` és `HeightScale` paramétereket 100%-ra, ha a képméretet változatlanul szeretné hagyni.
+
+**Hogyan integrálhatom ezt a funkciót más rendszerekkel?**  
+Az Aspose.Cells API-kkal vagy adatbázisokkal együtt használható az adatvezérelt Excel-feladatok automatizálására.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

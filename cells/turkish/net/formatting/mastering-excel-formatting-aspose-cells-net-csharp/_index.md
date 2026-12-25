@@ -164,20 +164,20 @@ Daha detaylı araştırma için Aspose.Cells'i diğer veri kaynaklarıyla entegr
 
 ## SSS Bölümü
 
-1. **Aspose.Cells for .NET'i nasıl kurarım?**
-   - Ön koşullar bölümünde gösterildiği gibi .NET CLI veya Paket Yöneticisini kullanın.
+**Aspose.Cells for .NET'i nasıl kurarım?**  
+Ön koşullar bölümünde gösterildiği gibi .NET CLI veya Paket Yöneticisini kullanın.
 
-2. **Bir hücre aralığına birden fazla stil uygulayabilir miyim?**
-   - Evet, kullan `Range.ApplyStyle` bir ile `StyleFlag` Hangi stil özelliklerinin uygulanacağını belirten nesne.
+**Bir hücre aralığına birden fazla stil uygulayabilir miyim?**  
+Evet, kullan `Range.ApplyStyle` bir ile `StyleFlag` Hangi stil özelliklerinin uygulanacağını belirten nesne.
 
-3. **Koşullu biçimlendirme nedir?**
-   - Koşullu biçimlendirme, hücre değerlerine veya koşullara göre stilleri dinamik olarak uygular.
+**Koşullu biçimlendirme nedir?**  
+Koşullu biçimlendirme, hücre değerlerine veya koşullara göre stilleri dinamik olarak uygular.
 
-4. **Büyük veri kümelerini nasıl verimli bir şekilde yönetebilirim?**
-   - Performansı optimize etmek için grup şekillendirme işlemlerini gerçekleştirin ve kaynakları dikkatli bir şekilde yönetin.
+**Büyük veri kümelerini nasıl verimli bir şekilde yönetebilirim?**  
+Performansı optimize etmek için grup şekillendirme işlemlerini gerçekleştirin ve kaynakları dikkatli bir şekilde yönetin.
 
-5. **Aspose.Cells kullanımına dair daha fazla örneği nerede bulabilirim?**
-   - Ziyaret edin [Aspose Belgeleri](https://reference.aspose.com/cells/net/) Kapsamlı kılavuzlar ve kod örnekleri için.
+**Aspose.Cells kullanımına dair daha fazla örneği nerede bulabilirim?**  
+Ziyaret edin [Aspose Belgeleri](https://reference.aspose.com/cells/net/) Kapsamlı kılavuzlar ve kod örnekleri için.
 
 ## Kaynaklar
 

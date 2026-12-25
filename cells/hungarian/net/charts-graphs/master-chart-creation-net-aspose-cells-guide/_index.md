@@ -178,20 +178,20 @@ következő lépések közé tartozik a fejlettebb funkciók, például a felté
 
 ## GYIK szekció
 
-1. **Hogyan telepítsem az Aspose.Cells-t?**
-   - Használja a NuGet csomagkezelőt vagy a .NET parancssori felületet a beállítási részben látható módon.
-   
-2. **Használhatom az Aspose.Cells-t licenc nélkül?**
-   - Igen, de korlátozásokkal. A teljes funkcionalitás eléréséhez szerezzen be ideiglenes vagy kereskedelmi licencet.
+**Hogyan telepítsem az Aspose.Cells-t?**  
+Használja a NuGet csomagkezelőt vagy a .NET parancssori felületet a beállítási részben látható módon.
 
-3. **Milyen diagramtípusokat támogat az Aspose.Cells?**
-   - Különböző típusok, beleértve az oszlopot, a vonalat, a kört és egyebeket.
+**Használhatom az Aspose.Cells-t licenc nélkül?**  
+Igen, de korlátozásokkal. A teljes funkcionalitás eléréséhez szerezzen be ideiglenes vagy kereskedelmi licencet.
 
-4. **Hogyan tudom megváltoztatni a sorozat típusát egy diagramban?**
-   - Módosítsa a `Type` egy NSeries objektum tulajdonsága, ahogy az bemutatásra került.
+**Milyen diagramtípusokat támogat az Aspose.Cells?**  
+Különböző típusok, beleértve az oszlopot, a vonalat, a kört és egyebeket.
 
-5. **Hol találok dokumentációt az Aspose.Cells-hez?**
-   - Látogatás [Aspose dokumentáció](https://reference.aspose.com/cells/net/) részletes útmutatókért és példákért.
+**Hogyan tudom megváltoztatni a sorozat típusát egy diagramban?**  
+Módosítsa a `Type` egy NSeries objektum tulajdonsága, ahogy az bemutatásra került.
+
+**Hol találok dokumentációt az Aspose.Cells-hez?**  
+Látogatás [Aspose dokumentáció](https://reference.aspose.com/cells/net/) részletes útmutatókért és példákért.
 
 ## Erőforrás
 

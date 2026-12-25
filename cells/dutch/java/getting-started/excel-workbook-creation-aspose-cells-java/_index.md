@@ -143,16 +143,21 @@ Je beheerst nu het maken, opslaan en stylen van Excel-werkmappen met Aspose.Cell
 U kunt deze technieken eventueel verder integreren in grotere toepassingen of de aanvullende functies van Aspose.Cells verkennen.
 
 ## FAQ-sectie
-1. **Wat is Aspose.Cells voor Java?**
-   - Een robuuste bibliotheek voor het programmatisch beheren van Excel-bestanden met Java.
-2. **Hoe pas ik een WordArt-stijl toe op tekst in een Excel-cel?**
-   - Haal de `FontSetting` van uw tekst, gebruik dan de `setWordArtStyle()` methode.
-3. **Kan ik de grootte en positie van mijn tekstvak aanpassen?**
-   - Ja, u kunt de afmetingen instellen met behulp van coördinaten (x, y) en grootteparameters (breedte, hoogte).
-4. **Wat zijn enkele use cases voor Aspose.Cells in bedrijfsomgevingen?**
-   - Automatiseer financiële rapportages, genereer facturen en maak dynamische dashboards.
-5. **Hoe ga ik om met grote datasets met Aspose.Cells?**
-   - Optimaliseer het geheugengebruik door gegevens in batches te verwerken en efficiënte technieken voor resourcebeheer te gebruiken.
+
+**Wat is Aspose.Cells voor Java?**  
+Een robuuste bibliotheek voor het programmatisch beheren van Excel-bestanden met Java.
+
+**Hoe pas ik een WordArt-stijl toe op tekst in een Excel-cel?**  
+Haal de `FontSetting` van uw tekst, gebruik dan de `setWordArtStyle()` methode.
+
+**Kan ik de grootte en positie van mijn tekstvak aanpassen?**  
+Ja, u kunt de afmetingen instellen met behulp van coördinaten (x, y) en grootteparameters (breedte, hoogte).
+
+**Wat zijn enkele use cases voor Aspose.Cells in bedrijfsomgevingen?**  
+Automatiseer financiële rapportages, genereer facturen en maak dynamische dashboards.
+
+**Hoe ga ik om met grote datasets met Aspose.Cells?**  
+Optimaliseer het geheugengebruik door gegevens in batches te verwerken en efficiënte technieken voor resourcebeheer te gebruiken.
 
 ## Bronnen
 - **Documentatie**: [Aspose.Cells Java-referentie](https://reference.aspose.com/cells/java/)

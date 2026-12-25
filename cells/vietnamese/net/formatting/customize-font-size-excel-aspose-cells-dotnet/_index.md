@@ -106,16 +106,22 @@ Các bước tiếp theo:
 - Thử nghiệm với các tùy chọn kiểu dáng khác như phông chữ màu, đậm hoặc nghiêng
 Sẵn sàng để tìm hiểu sâu hơn? Hãy thử triển khai các giải pháp này vào dự án của bạn ngay hôm nay!
 ## Phần Câu hỏi thường gặp (H2)
-1. **Làm thế nào để thay đổi kiểu phông chữ ngoài kích thước?**
-   - Sử dụng `style.Font.Bold`, `style.Font.Italic` dành cho kiểu chữ in đậm và in nghiêng.
-2. **Nếu việc tạo thư mục không thành công thì sao?**
-   - Kiểm tra quyền truy cập tệp hoặc vấn đề về dung lượng đĩa.
-3. **Aspose.Cells có thể xử lý các tệp Excel lớn một cách hiệu quả không?**
-   - Có, nó được tối ưu hóa để xử lý các bảng tính phức tạp với hiệu suất cao.
-4. **Có hỗ trợ cho ngôn ngữ lập trình nào khác ngoài C# không?**
-   - Aspose.Cells hỗ trợ nhiều ngôn ngữ tương thích với .NET và cũng có thư viện cho Java, Python, v.v.
-5. **Làm thế nào để áp dụng kiểu cho nhiều ô cùng một lúc?**
-   - Sử dụng vòng lặp hoặc phạm vi lựa chọn để áp dụng kiểu cho nhiều ô cùng lúc.
+
+**Làm thế nào để thay đổi kiểu phông chữ ngoài kích thước?**  
+Sử dụng `style.Font.Bold`, `style.Font.Italic` dành cho kiểu chữ in đậm và in nghiêng.
+
+**Nếu việc tạo thư mục không thành công thì sao?**  
+Kiểm tra quyền truy cập tệp hoặc vấn đề về dung lượng đĩa.
+
+**Aspose.Cells có thể xử lý các tệp Excel lớn một cách hiệu quả không?**  
+Có, nó được tối ưu hóa để xử lý các bảng tính phức tạp với hiệu suất cao.
+
+**Có hỗ trợ cho ngôn ngữ lập trình nào khác ngoài C# không?**  
+Aspose.Cells hỗ trợ nhiều ngôn ngữ tương thích với .NET và cũng có thư viện cho Java, Python, v.v.
+
+**Làm thế nào để áp dụng kiểu cho nhiều ô cùng một lúc?**  
+Sử dụng vòng lặp hoặc phạm vi lựa chọn để áp dụng kiểu cho nhiều ô cùng lúc.
+
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/)
 - [Tải xuống Aspose.Cells](https://releases.aspose.com/cells/net/)

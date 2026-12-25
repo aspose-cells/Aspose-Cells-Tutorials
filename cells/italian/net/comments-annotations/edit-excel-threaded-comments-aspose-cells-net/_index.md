@@ -162,20 +162,20 @@ La modifica dei commenti in thread in Excel con Aspose.Cells semplifica la colla
 
 ## Sezione FAQ
 
-1. **Qual è il vantaggio di utilizzare Aspose.Cells per modificare i commenti concatenati?**
-   - Automatizza le attività ripetitive, risparmiando tempo e riducendo gli errori rispetto alle modifiche manuali.
-   
-2. **Posso modificare più commenti contemporaneamente?**
-   - Sebbene questo tutorial si concentri sui commenti a celle singole, è possibile scorrere celle o fogli di lavoro per applicare una logica simile.
+**Qual è il vantaggio di utilizzare Aspose.Cells per modificare i commenti concatenati?**  
+Automatizza le attività ripetitive, risparmiando tempo e riducendo gli errori rispetto alle modifiche manuali.
 
-3. **Aspose.Cells .NET è compatibile con tutti i formati di file Excel?**
-   - Sì, supporta vari formati come XLSX, XLS e CSV.
-   
-4. **Come posso gestire la licenza per un'applicazione commerciale?**
-   - Acquista una licenza completa tramite [Pagina di acquisto di Aspose](https://purchase.aspose.com/buy).
+**Posso modificare più commenti contemporaneamente?**  
+Sebbene questo tutorial si concentri sui commenti a celle singole, è possibile scorrere celle o fogli di lavoro per applicare una logica simile.
 
-5. **Cosa succede se i miei commenti raggruppati devono essere accessibili ad utenti con versioni diverse di Excel?**
-   - Aspose.Cells garantisce la compatibilità tra le varie versioni di Excel, offrendo funzionalità coerenti.
+**Aspose.Cells .NET è compatibile con tutti i formati di file Excel?**  
+Sì, supporta vari formati come XLSX, XLS e CSV.
+
+**Come posso gestire la licenza per un'applicazione commerciale?**  
+Acquista una licenza completa tramite [Pagina di acquisto di Aspose](https://purchase.aspose.com/buy).
+
+**Cosa succede se i miei commenti raggruppati devono essere accessibili ad utenti con versioni diverse di Excel?**  
+Aspose.Cells garantisce la compatibilità tra le varie versioni di Excel, offrendo funzionalità coerenti.
 
 ## Risorse
 

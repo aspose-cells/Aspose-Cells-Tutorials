@@ -173,16 +173,20 @@ Dalam tutorial ini, Anda mempelajari cara memuat buku kerja Excel menggunakan As
 
 ## GYIK szekció
 
-1. **Hogyan kezelhetek nagy Excel fájlokat az Aspose.Cells segítségével?**
-   - Gunakan teknik manajemen memori yang efisien dan optimalkan operasi baca/tulis.
-2. **Bisakah saya memodifikasi berkas Excel yang ada menggunakan Aspose.Cells Java?**
-   - Ya, Anda dapat memuat berkas, membuat perubahan, dan menyimpannya kembali ke disk dengan mudah.
-3. **Apa persyaratan sistem untuk menjalankan Aspose.Cells Java?**
-   - JDK versi 8 atau yang lebih tinggi direkomendasikan bersama IDE pilihan Anda.
-4. **Apakah ada cara untuk menangani kesalahan saat memuat buku kerja?**
-   - Terapkan penanganan pengecualian di sekitar kode Anda untuk menangkap dan mengelola masalah secara efektif.
-5. **Bagaimana saya dapat memeriksa apakah suatu rentang bernama memiliki tautan eksternal?**
-   - Használd a `getReferredAreas(true)` metode dan memeriksa masing-masing `ReferredArea` untuk tautan eksternal.
+**Hogyan kezelhetek nagy Excel fájlokat az Aspose.Cells segítségével?**  
+Gunakan teknik manajemen memori yang efisien dan optimalkan operasi baca/tulis.
+
+**Bisakah saya memodifikasi berkas Excel yang ada menggunakan Aspose.Cells Java?**  
+Ya, Anda dapat memuat berkas, membuat perubahan, dan menyimpannya kembali ke disk dengan mudah.
+
+**Apa persyaratan sistem untuk menjalankan Aspose.Cells Java?**  
+JDK versi 8 atau yang lebih tinggi direkomendasikan bersama IDE pilihan Anda.
+
+**Apakah ada cara untuk menangani kesalahan saat memuat buku kerja?**  
+Terapkan penanganan pengecualian di sekitar kode Anda untuk menangkap dan mengelola masalah secara efektif.
+
+**Bagaimana saya dapat memeriksa apakah suatu rentang bernama memiliki tautan eksternal?**  
+Használd a `getReferredAreas(true)` metode dan memeriksa masing-masing `ReferredArea` untuk tautan eksternal.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java)

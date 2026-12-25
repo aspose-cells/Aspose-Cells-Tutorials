@@ -148,20 +148,20 @@ Langkah selanjutnya dapat melibatkan penjelajahan fungsionalitas Aspose.Cells ta
 
 ## GYIK szekció
 
-1. **Apa itu Aspose.Cells untuk Java?**
-   - Ini adalah pustaka hebat yang memungkinkan Anda mengelola berkas Excel secara terprogram dalam aplikasi Java.
+**Apa itu Aspose.Cells untuk Java?**  
+Ini adalah pustaka hebat yang memungkinkan Anda mengelola berkas Excel secara terprogram dalam aplikasi Java.
 
-2. **Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells segítségével?**
-   - Tingkatkan alokasi memori dan gunakan fitur streaming untuk meningkatkan kinerja.
+**Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells segítségével?**  
+Tingkatkan alokasi memori dan gunakan fitur streaming untuk meningkatkan kinerja.
 
-3. **Bisakah saya menyesuaikan metode perhitungan total?**
-   - Ya, Anda dapat mengatur berbagai perhitungan seperti SUM, AVERAGE, dsb., untuk kolom yang berbeda.
+**Bisakah saya menyesuaikan metode perhitungan total?**  
+Ya, Anda dapat mengatur berbagai perhitungan seperti SUM, AVERAGE, dsb., untuk kolom yang berbeda.
 
-4. **Apa saja masalah umum saat menyiapkan Aspose.Cells di proyek saya?**
-   - Pastikan versi dan jalur pustaka yang benar; periksa adanya konflik ketergantungan.
+**Apa saja masalah umum saat menyiapkan Aspose.Cells di proyek saya?**  
+Pastikan versi dan jalur pustaka yang benar; periksa adanya konflik ketergantungan.
 
-5. **Di mana saya dapat menemukan lebih banyak contoh penggunaan objek daftar dengan Aspose.Cells?**
-   - Látogassa meg a [Dokumentasi Java Aspose.Cells](https://reference.aspose.com/cells/java/) untuk panduan dan contoh terperinci.
+**Di mana saya dapat menemukan lebih banyak contoh penggunaan objek daftar dengan Aspose.Cells?**  
+Látogassa meg a [Dokumentasi Java Aspose.Cells](https://reference.aspose.com/cells/java/) untuk panduan dan contoh terperinci.
 
 ## Erőforrás
 - **Dokumentáció:** [Dokumentasi Java Aspose.Cells](https://reference.aspose.com/cells/java/)

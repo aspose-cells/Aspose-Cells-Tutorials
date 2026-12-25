@@ -155,16 +155,21 @@ To take it further, explore additional sorting features offered by Aspose.Cells 
 Ready to enhance your Excel processing capabilities? Give this solution a try today!
 
 ## FAQ Section
-1. **How do I sort by multiple columns in different orders?**
-   - Use the `addKey` method multiple times with different parameters to define each sorting criterion.
-2. **Can I use Aspose.Cells for Java without a license?**
-   - Yes, but it operates in evaluation mode with limitations on the number of rows and cells processed.
-3. **What are some common errors when setting up Aspose.Cells with Maven/Gradle?**
-   - Ensure that your `pom.xml` or `build.gradle` file has the correct version specified for dependencies.
-4. **How do I apply a temporary license to my project?**
-   - Download the temporary license from the [Aspose website](https://purchase.aspose.com/temporary-license/) and use the `setLicense` method as shown in the setup guide.
-5. **Is it possible to sort data based on other cell properties?**
-   - Yes, Aspose.Cells supports sorting by values, fonts, and even custom criteria through its versatile API.
+
+**How do I sort by multiple columns in different orders?**  
+Use the `addKey` method multiple times with different parameters to define each sorting criterion.
+
+**Can I use Aspose.Cells for Java without a license?**  
+Yes, but it operates in evaluation mode with limitations on the number of rows and cells processed.
+
+**What are some common errors when setting up Aspose.Cells with Maven/Gradle?**  
+Ensure that your `pom.xml` or `build.gradle` file has the correct version specified for dependencies.
+
+**How do I apply a temporary license to my project?**  
+Download the temporary license from the [Aspose website](https://purchase.aspose.com/temporary-license/) and use the `setLicense` method as shown in the setup guide.
+
+**Is it possible to sort data based on other cell properties?**  
+Yes, Aspose.Cells supports sorting by values, fonts, and even custom criteria through its versatile API.
 
 ## Resources
 - [Aspose.Cells Java Documentation](https://reference.aspose.com/cells/java/)

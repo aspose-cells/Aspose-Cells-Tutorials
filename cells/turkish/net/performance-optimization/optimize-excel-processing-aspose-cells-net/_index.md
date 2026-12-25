@@ -134,20 +134,20 @@ Excel işleme yeteneklerinizi bir üst seviyeye taşımaya hazır mısınız? Bu
 
 ## SSS Bölümü
 
-1. **Aspose.Cells for .NET nedir?**
-   - .NET uygulamalarında Excel dosyalarını yönetmek ve düzenlemek için güçlü bir kütüphane.
+**Aspose.Cells for .NET nedir?**  
+.NET uygulamalarında Excel dosyalarını yönetmek ve düzenlemek için güçlü bir kütüphane.
 
-2. **Aspose.Cells'i kullanmaya nasıl başlarım?**
-   - Yukarıda gösterildiği gibi NuGet Paket Yöneticisi veya .NET CLI aracılığıyla yükleyin.
+**Aspose.Cells'i kullanmaya nasıl başlarım?**  
+Yukarıda gösterildiği gibi NuGet Paket Yöneticisi veya .NET CLI aracılığıyla yükleyin.
 
-3. **Hesaplama zincirini etkinleştirmeden formülleri hesaplayabilir miyim?**
-   - Evet, devre dışı bırakmak belirli kullanım durumları için performansı optimize edebilir.
+**Hesaplama zincirini etkinleştirmeden formülleri hesaplayabilir miyim?**  
+Evet, devre dışı bırakmak belirli kullanım durumları için performansı optimize edebilir.
 
-4. **Aspose.Cells'i kullanmak için en iyi uygulamalar nelerdir?**
-   - Formül hesaplamalarını optimize edin ve bellek kullanımını etkin bir şekilde yönetin.
+**Aspose.Cells'i kullanmak için en iyi uygulamalar nelerdir?**  
+Formül hesaplamalarını optimize edin ve bellek kullanımını etkin bir şekilde yönetin.
 
-5. **Aspose.Cells hakkında daha fazla kaynağı nerede bulabilirim?**
-   - Ziyaret etmek [Aspose Belgeleri](https://reference.aspose.com/cells/net/) Kapsamlı kılavuzlar ve örnekler için.
+**Aspose.Cells hakkında daha fazla kaynağı nerede bulabilirim?**  
+Ziyaret etmek [Aspose Belgeleri](https://reference.aspose.com/cells/net/) Kapsamlı kılavuzlar ve örnekler için.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/cells/net/)

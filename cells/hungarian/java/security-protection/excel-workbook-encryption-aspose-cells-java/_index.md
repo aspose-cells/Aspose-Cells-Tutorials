@@ -166,9 +166,11 @@ Ezután próbáld meg alkalmazni ezeket a technikákat a projektjeidben, vagy me
 
 ## GYIK szekció
 
-1. **Hogyan biztosíthatom a titkosított Excel-fájlom biztonságát?**
-   - Használjon erős jelszavakat és titkosítási beállításokat. Rendszeresen frissítse őket a biztonsági szabályzatainak megfelelően.
-2. **Mi van, ha a felhasználók nem férnek hozzá a védett Excel-fájlhoz?**
-   - Győződjön meg róla, hogy a jelszó helyes, és ellenőrizze, hogy szükség van-e további engedélyek beállítására.
-3. **Használhatom az Aspose.Cells-t fájlok kötegelt feldolgozására?**
-   - Igen, támogatja a kötegelt műveleteket, amelyek jelentősen növelhetik a termelékenységet több fájl kezelésekor.
+**Hogyan biztosíthatom a titkosított Excel-fájlom biztonságát?**  
+Használjon erős jelszavakat és titkosítási beállításokat. Rendszeresen frissítse őket a biztonsági szabályzatainak megfelelően.
+
+**Mi van, ha a felhasználók nem férnek hozzá a védett Excel-fájlhoz?**  
+Győződjön meg róla, hogy a jelszó helyes, és ellenőrizze, hogy szükség van-e további engedélyek beállítására.
+
+**Használhatom az Aspose.Cells-t fájlok kötegelt feldolgozására?**  
+Igen, támogatja a kötegelt műveleteket, amelyek jelentősen növelhetik a termelékenységet több fájl kezelésekor.

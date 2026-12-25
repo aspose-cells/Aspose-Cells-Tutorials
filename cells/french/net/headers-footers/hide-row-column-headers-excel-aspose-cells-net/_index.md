@@ -122,16 +122,21 @@ Vous devriez maintenant maîtriser parfaitement le masquage des en-têtes de lig
 Pour poursuivre l'exploration d'Aspose.Cells, explorez d'autres fonctionnalités comme la validation des données ou la manipulation de graphiques. En expérimentant davantage, vous pourrez exploiter pleinement le potentiel de cet outil dans vos projets.
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Cells .NET ?**
-   - Une bibliothèque permettant de gérer des fichiers Excel par programmation, offrant une large gamme de fonctionnalités, notamment la création, l'édition et le formatage de fichiers.
-2. **Comment installer Aspose.Cells pour mon projet ?**
-   - Utilisez le gestionnaire de packages NuGet avec `Install-Package Aspose.Cells` ou via la CLI .NET.
-3. **Puis-je utiliser Aspose.Cells sans acheter de licence ?**
-   - Oui, vous pouvez l'essayer gratuitement avec des limitations en utilisant leur version d'essai.
-4. **Quels formats de fichiers Aspose.Cells prend-il en charge ?**
-   - Il prend en charge divers formats Excel, notamment XLS et XLSX.
-5. **Comment gérer efficacement les fichiers volumineux dans Aspose.Cells ?**
-   - Optimisez les performances en minimisant l’utilisation des ressources et en tirant parti des méthodes efficaces de traitement des données fournies par la bibliothèque.
+
+**Qu'est-ce qu'Aspose.Cells .NET ?**  
+Une bibliothèque permettant de gérer des fichiers Excel par programmation, offrant une large gamme de fonctionnalités, notamment la création, l'édition et le formatage de fichiers.
+
+**Comment installer Aspose.Cells pour mon projet ?**  
+Utilisez le gestionnaire de packages NuGet avec `Install-Package Aspose.Cells` ou via la CLI .NET.
+
+**Puis-je utiliser Aspose.Cells sans acheter de licence ?**  
+Oui, vous pouvez l'essayer gratuitement avec des limitations en utilisant leur version d'essai.
+
+**Quels formats de fichiers Aspose.Cells prend-il en charge ?**  
+Il prend en charge divers formats Excel, notamment XLS et XLSX.
+
+**Comment gérer efficacement les fichiers volumineux dans Aspose.Cells ?**  
+Optimisez les performances en minimisant l’utilisation des ressources et en tirant parti des méthodes efficaces de traitement des données fournies par la bibliothèque.
 
 ## Ressources
 - [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/)

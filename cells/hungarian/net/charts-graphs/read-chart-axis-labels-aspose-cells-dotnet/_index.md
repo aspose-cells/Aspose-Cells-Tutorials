@@ -137,16 +137,20 @@ További felfedezéshez érdemes lehet az Aspose.Cells fejlettebb funkcióinak m
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells .NET-hez?**
-   - Egy olyan függvénytár, amely Excel-fájlok programozott kezelését teszi lehetővé .NET-alkalmazásokban.
-2. **Hogyan kezelhetek nagy Excel fájlokat az Aspose.Cells segítségével?**
-   - Az adatokat darabokban dolgozza fel, és biztosítsa a hatékony memóriakezelési gyakorlatok betartását.
-3. **Használhatom az Aspose.Cells-t licenc nélkül éles környezetben?**
-   - A próbaidőszakon túli kereskedelmi célú felhasználáshoz ideiglenes vagy megvásárolt licenc szükséges.
-4. **Mi van, ha a diagramindexem nem létezik?**
-   - futásidejű hibák elkerülése érdekében győződjön meg arról, hogy a kód ellenőrzi, hogy létezik-e a diagram, mielőtt hozzáférne hozzá.
-5. **Hogyan tudom tovább testreszabni a tengelyfeliratokat?**
-   - Az Aspose.Cells dokumentációjában olyan metódusokat találsz, amelyek lehetővé teszik a diagramelemek részletes testreszabását.
+**Mi az Aspose.Cells .NET-hez?**  
+Egy olyan függvénytár, amely Excel-fájlok programozott kezelését teszi lehetővé .NET-alkalmazásokban.
+
+**Hogyan kezelhetek nagy Excel fájlokat az Aspose.Cells segítségével?**  
+Az adatokat darabokban dolgozza fel, és biztosítsa a hatékony memóriakezelési gyakorlatok betartását.
+
+**Használhatom az Aspose.Cells-t licenc nélkül éles környezetben?**  
+A próbaidőszakon túli kereskedelmi célú felhasználáshoz ideiglenes vagy megvásárolt licenc szükséges.
+
+**Mi van, ha a diagramindexem nem létezik?**  
+futásidejű hibák elkerülése érdekében győződjön meg arról, hogy a kód ellenőrzi, hogy létezik-e a diagram, mielőtt hozzáférne hozzá.
+
+**Hogyan tudom tovább testreszabni a tengelyfeliratokat?**  
+Az Aspose.Cells dokumentációjában olyan metódusokat találsz, amelyek lehetővé teszik a diagramelemek részletes testreszabását.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

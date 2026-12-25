@@ -176,16 +176,21 @@ Bu kılavuzu takip ederek, .NET'te Aspose.Cells kullanarak tüm sütunların kil
 Sonraki adımlarda Aspose.Cells'in daha gelişmiş özelliklerini keşfedin veya bu teknikleri daha büyük uygulamalara entegre ederek üretkenliğinizi artırın.
 
 ## SSS Bölümü
-1. **Aspose.Cells'i kullanmaya nasıl başlarım?**
-   - Kütüphaneyi NuGet üzerinden indirin ve bu kılavuzda anlatıldığı gibi basit bir proje kurun.
-2. **Diğer ayarları etkilemeden sütunların kilidini açabilir miyim?**
-   - Evet, yalnızca ayarlayarak `IsLocked` Her sütunun stilindeki özellik.
-3. **Stilleri uyguladıktan sonra çalışma kitabım doğru şekilde kaydedilmezse ne olur?**
-   - Aradığınızdan emin olun `Save` Doğru parametrelere ve formata sahip yöntem.
-4. **Aspose.Cells'de sütunları kilitleme konusunda sınırlamalar var mı?**
-   - Kilitleme yalnızca kullanıcı etkileşimlerini etkiler; verileri doğası gereği şifrelemez veya güvence altına almaz.
-5. **Çalışma sayfalarımı nasıl daha fazla koruyabilirim?**
-   - Sütun düzeyindeki korumayı sayfa düzeyindeki parola korumasıyla birleştirin `Protect` yöntem.
+
+**Aspose.Cells'i kullanmaya nasıl başlarım?**  
+Kütüphaneyi NuGet üzerinden indirin ve bu kılavuzda anlatıldığı gibi basit bir proje kurun.
+
+**Diğer ayarları etkilemeden sütunların kilidini açabilir miyim?**  
+Evet, yalnızca ayarlayarak `IsLocked` Her sütunun stilindeki özellik.
+
+**Stilleri uyguladıktan sonra çalışma kitabım doğru şekilde kaydedilmezse ne olur?**  
+Aradığınızdan emin olun `Save` Doğru parametrelere ve formata sahip yöntem.
+
+**Aspose.Cells'de sütunları kilitleme konusunda sınırlamalar var mı?**  
+Kilitleme yalnızca kullanıcı etkileşimlerini etkiler; verileri doğası gereği şifrelemez veya güvence altına almaz.
+
+**Çalışma sayfalarımı nasıl daha fazla koruyabilirim?**  
+Sütun düzeyindeki korumayı sayfa düzeyindeki parola korumasıyla birleştirin `Protect` yöntem.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/)

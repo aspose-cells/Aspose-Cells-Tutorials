@@ -100,16 +100,22 @@ Vous savez maintenant comment charger, configurer et enregistrer des classeurs E
 **Prochaines étapes :**
 Découvrez d'autres fonctionnalités d'Aspose.Cells telles que la manipulation des données et le formatage avancé pour améliorer les fonctionnalités.
 ## Section FAQ
-1. **Comment gérer des fichiers volumineux avec Aspose.Cells ?**
-   - Utilisez les API de streaming et optimisez l’utilisation de la mémoire en éliminant rapidement les ressources.
-2. **Puis-je utiliser Aspose.Cells sans licence pour la production ?**
-   - Une licence commerciale est requise pour la production ; commencez par un essai pour explorer les capacités.
-3. **Comment gérer les différents délimiteurs CSV ?**
-   - Configure `TxtSaveOptions` en utilisant des méthodes telles que `setSeparator(';')`.
-4. **Que faire si mon classeur contient des formules ?**
-   - Aspose.Cells calculera et exportera les résultats de la formule lors de l'enregistrement au format texte.
-5. **Puis-je personnaliser la mise en forme des cellules pendant la conversion ?**
-   - Oui, explorez des options supplémentaires dans Aspose.Cells pour le style et la présentation des données.
+
+**Comment gérer des fichiers volumineux avec Aspose.Cells ?**  
+Utilisez les API de streaming et optimisez l’utilisation de la mémoire en éliminant rapidement les ressources.
+
+**Puis-je utiliser Aspose.Cells sans licence pour la production ?**  
+Une licence commerciale est requise pour la production ; commencez par un essai pour explorer les capacités.
+
+**Comment gérer les différents délimiteurs CSV ?**  
+Configure `TxtSaveOptions` en utilisant des méthodes telles que `setSeparator(';')`.
+
+**Que faire si mon classeur contient des formules ?**  
+Aspose.Cells calculera et exportera les résultats de la formule lors de l'enregistrement au format texte.
+
+**Puis-je personnaliser la mise en forme des cellules pendant la conversion ?**  
+Oui, explorez des options supplémentaires dans Aspose.Cells pour le style et la présentation des données.
+
 ## Ressources
 - [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/java/)
 - [Télécharger Aspose.Cells](https://releases.aspose.com/cells/java/)

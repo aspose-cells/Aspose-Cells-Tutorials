@@ -172,20 +172,20 @@ En este tutorial, aprendió a crear directorios, configurar un nuevo libro de Ex
 
 ## Sección de preguntas frecuentes
 
-1. **¿Puedo aplicar múltiples reglas de validación a una sola celda?**
-   - Sí, puedes agregar diferentes validaciones usando métodos separados. `Validation` objetos dentro de la misma hoja de cálculo.
-   
-2. **¿Es posible validar datos en varias hojas de trabajo en un libro?**
-   - ¡Por supuesto! Acceda a cada hoja por su índice o nombre y aplique las validaciones necesarias individualmente.
+**¿Puedo aplicar múltiples reglas de validación a una sola celda?**  
+Sí, puedes agregar diferentes validaciones usando métodos separados. `Validation` objetos dentro de la misma hoja de cálculo.
 
-3. **¿Cómo manejo las excepciones cuando se viola una regla de validación?**
-   - Utilice bloques try-catch alrededor de su código para capturar excepciones específicas de Aspose.Cells y brindar comentarios al usuario en consecuencia.
-   
-4. **¿Qué debo hacer si mi libro de trabajo no se guarda correctamente?**
-   - Asegúrese de que todas las rutas sean válidas y verifique si hay problemas de permisos. Si el problema persiste, verifique que esté usando un formato de archivo compatible.
+**¿Es posible validar datos en varias hojas de trabajo en un libro?**  
+¡Por supuesto! Acceda a cada hoja por su índice o nombre y aplique las validaciones necesarias individualmente.
 
-5. **¿Puede Aspose.Cells manejar archivos Excel con fórmulas complejas?**
-   - Sí, admite totalmente la evaluación y manipulación de fórmulas dentro de los libros de Excel.
+**¿Cómo manejo las excepciones cuando se viola una regla de validación?**  
+Utilice bloques try-catch alrededor de su código para capturar excepciones específicas de Aspose.Cells y brindar comentarios al usuario en consecuencia.
+
+**¿Qué debo hacer si mi libro de trabajo no se guarda correctamente?**  
+Asegúrese de que todas las rutas sean válidas y verifique si hay problemas de permisos. Si el problema persiste, verifique que esté usando un formato de archivo compatible.
+
+**¿Puede Aspose.Cells manejar archivos Excel con fórmulas complejas?**  
+Sí, admite totalmente la evaluación y manipulación de fórmulas dentro de los libros de Excel.
 
 ## Recursos
 

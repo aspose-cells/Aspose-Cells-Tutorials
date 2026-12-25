@@ -126,16 +126,21 @@ You've now learned how to detect cell values with a single quote prefix using As
 **Call to Action:** Try implementing this solution in your next project to handle prefixed cell values seamlessly!
 
 ## FAQ Section
-1. **What is a single quote prefix?**
-   - A single quote at the beginning of text in Excel prevents it from being recognized as a formula.
-2. **How does Aspose.Cells detect these prefixes?**
-   - It uses the `QuotePrefix` property within the cell's style to identify prefixed values.
-3. **Can I use this method for numerical data?**
-   - While you can check, single quotes are typically used with text to prevent Excel from interpreting it as a formula.
-4. **What if my Aspose.Cells version is outdated?**
-   - Check for updates through NuGet and ensure compatibility with your project setup.
-5. **Where can I find more examples?**
-   - Visit [Aspose Documentation](https://reference.aspose.com/cells/net/) for comprehensive guides and tutorials.
+
+**What is a single quote prefix?**  
+A single quote at the beginning of text in Excel prevents it from being recognized as a formula.
+
+**How does Aspose.Cells detect these prefixes?**  
+It uses the `QuotePrefix` property within the cell's style to identify prefixed values.
+
+**Can I use this method for numerical data?**  
+While you can check, single quotes are typically used with text to prevent Excel from interpreting it as a formula.
+
+**What if my Aspose.Cells version is outdated?**  
+Check for updates through NuGet and ensure compatibility with your project setup.
+
+**Where can I find more examples?**  
+Visit [Aspose Documentation](https://reference.aspose.com/cells/net/) for comprehensive guides and tutorials.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/cells/net/)

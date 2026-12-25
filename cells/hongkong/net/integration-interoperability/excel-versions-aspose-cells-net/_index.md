@@ -148,16 +148,21 @@ namespace AsposeCellsExamples
 準備好進行下一步了嗎？在您的專案中實施此解決方案並探索 [Aspose 文檔](https://reference。aspose.com/cells/net/).
 
 ## 常見問題部分
-1. **Aspose.Cells 支援哪些格式的版本檢索？**
-   - XLS 和 XLSX 格式。
-2. **我可以在 Web 應用程式中使用此功能嗎？**
-   - 是的，它可以整合到 ASP.NET 應用程式中以線上管理 Excel 文件。
-3. **我是否需要生產使用許可證？**
-   - 生產環境中的完整功能需要有效的許可證。
-4. **如果 Excel 文件中缺少版本資訊怎麼辦？**
-   - `BuiltInDocumentProperties.Version` 可能會傳回空值或預設值。
-5. **如何處理版本字串中的不同語言環境？**
-   - 使用 .NET 的全球化功能來適當地格式化和解釋版本號。
+
+**Aspose.Cells 支援哪些格式的版本檢索？**  
+XLS 和 XLSX 格式。
+
+**我可以在 Web 應用程式中使用此功能嗎？**  
+是的，它可以整合到 ASP.NET 應用程式中以線上管理 Excel 文件。
+
+**我是否需要生產使用許可證？**  
+生產環境中的完整功能需要有效的許可證。
+
+**如果 Excel 文件中缺少版本資訊怎麼辦？**  
+`BuiltInDocumentProperties.Version` 可能會傳回空值或預設值。
+
+**如何處理版本字串中的不同語言環境？**  
+使用 .NET 的全球化功能來適當地格式化和解釋版本號。
 
 ## 資源
 - [Aspose.Cells文檔](https://reference.aspose.com/cells/net/)

@@ -135,20 +135,21 @@ In dieser Anleitung haben Sie gelernt, wie Sie die Farben von Arbeitsblattregist
 Als Nächstes experimentieren Sie mit weiteren Funktionen von Aspose.Cells oder integrieren es in größere Datenverarbeitungs-Workflows. Setzen Sie diese Konzepte in Ihren Projekten um und überzeugen Sie sich vom Unterschied!
 
 ## FAQ-Bereich
-1. **Kann ich diese Methode für alle Excel-Versionen verwenden?**
-   - Ja, Aspose.Cells unterstützt verschiedene Excel-Formate.
 
-2. **Wie ändere ich die Registerkartenfarben für mehrere Arbeitsblätter gleichzeitig?**
-   - Durchlaufen Sie jedes Arbeitsblatt mit `workbook.getWorksheets()` und wenden Sie die Farbeinstellungen einzeln an.
+**Kann ich diese Methode für alle Excel-Versionen verwenden?**  
+Ja, Aspose.Cells unterstützt verschiedene Excel-Formate.
 
-3. **Gibt es eine Begrenzung für die Anzahl der Registerkarten, die ich einfärben kann?**
-   - Die Einschränkung hängt in erster Linie von den Ressourcen Ihres Systems und nicht von Aspose.Cells selbst ab.
+**Wie ändere ich die Registerkartenfarben für mehrere Arbeitsblätter gleichzeitig?**  
+Durchlaufen Sie jedes Arbeitsblatt mit `workbook.getWorksheets()` und wenden Sie die Farbeinstellungen einzeln an.
 
-4. **Welche weiteren Anpassungsmöglichkeiten gibt es für Arbeitsblätter?**
-   - Neben Registerkartenfarben können Sie mit Aspose.Cells auch Schriftarten, Stile und mehr anpassen.
+**Gibt es eine Begrenzung für die Anzahl der Registerkarten, die ich einfärben kann?**  
+Die Einschränkung hängt in erster Linie von den Ressourcen Ihres Systems und nicht von Aspose.Cells selbst ab.
 
-5. **Wie gehe ich mit Ausnahmen während Dateivorgängen um?**
-   - Implementieren Sie Try-Catch-Blöcke um Ihren Code, um potenzielle Fehler elegant zu bewältigen.
+**Welche weiteren Anpassungsmöglichkeiten gibt es für Arbeitsblätter?**  
+Neben Registerkartenfarben können Sie mit Aspose.Cells auch Schriftarten, Stile und mehr anpassen.
+
+**Wie gehe ich mit Ausnahmen während Dateivorgängen um?**  
+Implementieren Sie Try-Catch-Blöcke um Ihren Code, um potenzielle Fehler elegant zu bewältigen.
 
 ## Ressourcen
 - [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/java/)

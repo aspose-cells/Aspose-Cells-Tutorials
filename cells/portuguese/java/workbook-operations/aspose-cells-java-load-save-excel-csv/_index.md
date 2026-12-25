@@ -100,16 +100,22 @@ Agora você sabe como carregar, configurar e salvar pastas de trabalho do Excel 
 **Próximos passos:**
 Explore outros recursos do Aspose.Cells, como manipulação de dados e formatação avançada para melhorar a funcionalidade.
 ## Seção de perguntas frequentes
-1. **Como lidar com arquivos grandes com o Aspose.Cells?**
-   - Use APIs de streaming e otimize o uso de memória descartando recursos prontamente.
-2. **Posso usar o Aspose.Cells sem uma licença para produção?**
-   - Uma licença comercial é necessária para produção; comece com um teste para explorar os recursos.
-3. **Como lidar com diferentes delimitadores CSV?**
-   - Configurar `TxtSaveOptions` usando métodos como `setSeparator(';')`.
-4. **E se minha pasta de trabalho contiver fórmulas?**
-   - O Aspose.Cells calculará e exportará os resultados das fórmulas ao salvá-las em formatos de texto.
-5. **Posso personalizar a formatação das células durante a conversão?**
-   - Sim, explore opções adicionais no Aspose.Cells para estilo e apresentação de dados.
+
+**Como lidar com arquivos grandes com o Aspose.Cells?**  
+Use APIs de streaming e otimize o uso de memória descartando recursos prontamente.
+
+**Posso usar o Aspose.Cells sem uma licença para produção?**  
+Uma licença comercial é necessária para produção; comece com um teste para explorar os recursos.
+
+**Como lidar com diferentes delimitadores CSV?**  
+Configurar `TxtSaveOptions` usando métodos como `setSeparator(';')`.
+
+**E se minha pasta de trabalho contiver fórmulas?**  
+O Aspose.Cells calculará e exportará os resultados das fórmulas ao salvá-las em formatos de texto.
+
+**Posso personalizar a formatação das células durante a conversão?**  
+Sim, explore opções adicionais no Aspose.Cells para estilo e apresentação de dados.
+
 ## Recursos
 - [Documentação do Aspose.Cells](https://reference.aspose.com/cells/java/)
 - [Baixar Aspose.Cells](https://releases.aspose.com/cells/java/)

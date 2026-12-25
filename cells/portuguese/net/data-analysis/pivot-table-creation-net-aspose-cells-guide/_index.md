@@ -145,16 +145,21 @@ Neste guia, você aprendeu a criar uma Tabela Dinâmica usando Aspose.Cells no .
 Pronto para aprimorar suas habilidades? Experimente implementar uma solução usando o Aspose.Cells e veja como ele transforma suas capacidades de visualização de dados!
 
 ## Seção de perguntas frequentes
-1. **Qual é o uso principal do Aspose.Cells em aplicativos .NET?**
-   - Ele é usado principalmente para criar, modificar e exportar arquivos do Excel sem precisar instalar o Microsoft Office.
-2. **Posso criar tabelas dinâmicas complexas com vários campos?**
-   - Sim, você pode arrastar vários campos para áreas diferentes (linha, coluna, dados) para criar tabelas dinâmicas abrangentes.
-3. **Como gerencio licenças para Aspose.Cells no meu projeto?**
-   - Você precisa de um arquivo de licença válido incluído no diretório do seu projeto e carregado em tempo de execução.
-4. **Quais são alguns problemas comuns ao configurar uma tabela dinâmica?**
-   - Problemas comuns incluem referências incorretas de intervalo de dados e índices de campo mal configurados.
-5. **Há alguma limitação no teste gratuito do Aspose.Cells?**
-   - teste gratuito permite que você teste recursos, mas pode limitar a funcionalidade ou adicionar marcas d'água em seus documentos.
+
+**Qual é o uso principal do Aspose.Cells em aplicativos .NET?**  
+Ele é usado principalmente para criar, modificar e exportar arquivos do Excel sem precisar instalar o Microsoft Office.
+
+**Posso criar tabelas dinâmicas complexas com vários campos?**  
+Sim, você pode arrastar vários campos para áreas diferentes (linha, coluna, dados) para criar tabelas dinâmicas abrangentes.
+
+**Como gerencio licenças para Aspose.Cells no meu projeto?**  
+Você precisa de um arquivo de licença válido incluído no diretório do seu projeto e carregado em tempo de execução.
+
+**Quais são alguns problemas comuns ao configurar uma tabela dinâmica?**  
+Problemas comuns incluem referências incorretas de intervalo de dados e índices de campo mal configurados.
+
+**Há alguma limitação no teste gratuito do Aspose.Cells?**  
+teste gratuito permite que você teste recursos, mas pode limitar a funcionalidade ou adicionar marcas d'água em seus documentos.
 
 ## Recursos
 Para mais exploração e suporte:

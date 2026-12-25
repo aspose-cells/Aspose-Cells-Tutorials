@@ -110,16 +110,21 @@ Door gebruik te maken van de aangepaste laadopties van Aspose.Cells kunt u grote
 Ontdek de geavanceerdere functies van Aspose.Cells of integreer het in uw projecten voor verbeterde gegevensverwerkingsmogelijkheden.
 
 ## FAQ-sectie
-1. **Hoe werkt `LightCellsDataHandler` prestaties verbeteren?**
-   - Het maakt aangepaste logica voor celbezoeken mogelijk, waardoor het geheugengebruik tijdens de verwerking van grote datasets wordt verminderd.
-2. **Kan ik Aspose.Cells gebruiken in een commercieel project?**
-   - Ja, nadat u de juiste licentie hebt aangeschaft.
-3. **Wat zijn veelvoorkomende problemen bij het gebruik van LoadOptions?**
-   - Zorg voor de juiste paden en configuraties. Onjuiste instellingen kunnen ertoe leiden dat gegevens niet correct worden verwerkt.
-4. **Hoe kan ik grote datasets verwerken zonder dat het geheugen vol raakt?**
-   - Gebruik `LightCellsDataHandler` voor efficiënte celverwerking en een goed beheer van de bronnen.
-5. **Is Aspose.Cells Java geschikt voor realtimetoepassingen?**
-   - Ja, als het is geconfigureerd met optimale instellingen, kan het gegevens efficiënt verwerken in realtimescenario's.
+
+**Hoe werkt `LightCellsDataHandler` prestaties verbeteren?**  
+Het maakt aangepaste logica voor celbezoeken mogelijk, waardoor het geheugengebruik tijdens de verwerking van grote datasets wordt verminderd.
+
+**Kan ik Aspose.Cells gebruiken in een commercieel project?**  
+Ja, nadat u de juiste licentie hebt aangeschaft.
+
+**Wat zijn veelvoorkomende problemen bij het gebruik van LoadOptions?**  
+Zorg voor de juiste paden en configuraties. Onjuiste instellingen kunnen ertoe leiden dat gegevens niet correct worden verwerkt.
+
+**Hoe kan ik grote datasets verwerken zonder dat het geheugen vol raakt?**  
+Gebruik `LightCellsDataHandler` voor efficiënte celverwerking en een goed beheer van de bronnen.
+
+**Is Aspose.Cells Java geschikt voor realtimetoepassingen?**  
+Ja, als het is geconfigureerd met optimale instellingen, kan het gegevens efficiënt verwerken in realtimescenario's.
 
 ## Bronnen
 - [Aspose.Cells-documentatie](https://reference.aspose.com/cells/java/)

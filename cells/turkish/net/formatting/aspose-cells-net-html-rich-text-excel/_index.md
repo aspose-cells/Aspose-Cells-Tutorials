@@ -172,20 +172,20 @@ Aspose.Cells'in sunduklarını keşfetmeye devam etmek için, grafik manipülasy
 
 ## SSS Bölümü
 
-1. **Tüm satırlar veya sütunlar için HTML biçimlendirmesini kullanabilir miyim?**
-   - Tek tek hücreler HTML'yi desteklerken, hücre aralıklarını kullanarak birden fazla hücreye stil uygulayabilirsiniz.
+**Tüm satırlar veya sütunlar için HTML biçimlendirmesini kullanabilir miyim?**  
+Tek tek hücreler HTML'yi desteklerken, hücre aralıklarını kullanarak birden fazla hücreye stil uygulayabilirsiniz.
 
-2. **Aspose.Cells hangi tür HTML etiketlerini destekliyor?**
-   - Kalın, italik, altı çizili, renk ve aile gibi temel metin stili ve yazı tipi özellikleri desteklenir.
+**Aspose.Cells hangi tür HTML etiketlerini destekliyor?**  
+Kalın, italik, altı çizili, renk ve aile gibi temel metin stili ve yazı tipi özellikleri desteklenir.
 
-3. **Excel'de zengin biçimlendirmeye sahip hücreleri birleştirmek mümkün müdür?**
-   - Evet, hücreleri şu şekilde birleştirebilirsiniz: `Merge` HTML stilleri uygulanmadan önce bir hücre aralığındaki yöntem.
+**Excel'de zengin biçimlendirmeye sahip hücreleri birleştirmek mümkün müdür?**  
+Evet, hücreleri şu şekilde birleştirebilirsiniz: `Merge` HTML stilleri uygulanmadan önce bir hücre aralığındaki yöntem.
 
-4. **Aspose.Cells ile büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**
-   - Verimli veri işleme tekniklerini kullanın ve büyük çalışma kitapları için Aspose.Cells'in bellek optimizasyon özelliklerinden yararlanın.
+**Aspose.Cells ile büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**  
+Verimli veri işleme tekniklerini kullanın ve büyük çalışma kitapları için Aspose.Cells'in bellek optimizasyon özelliklerinden yararlanın.
 
-5. **Hücrelerdeki HTML metniyle birlikte koşullu biçimlendirmeyi uygulayabilir miyim?**
-   - Koşullu biçimlendirme, HTML stillerinden ayrı olarak uygulanabilir, böylece her ikisini de etkili bir şekilde kullanabilirsiniz.
+**Hücrelerdeki HTML metniyle birlikte koşullu biçimlendirmeyi uygulayabilir miyim?**  
+Koşullu biçimlendirme, HTML stillerinden ayrı olarak uygulanabilir, böylece her ikisini de etkili bir şekilde kullanabilirsiniz.
 
 ## Kaynaklar
 

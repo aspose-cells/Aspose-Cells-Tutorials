@@ -110,16 +110,22 @@ Masz teraz solidne podstawy do używania Aspose.Cells for Java do tworzenia dyna
 **Wezwanie do działania:**
 Spróbuj wdrożyć te rozwiązania w swoich projektach i zobacz, jak mogą one zmienić Twoje możliwości przetwarzania danych i raportowania!
 ## Sekcja FAQ
-1. **Jakie jest główne zastosowanie Aspose.Cells w Javie?**
-   - Służy do tworzenia, modyfikowania i zarządzania plikami Excela programowo w języku Java.
-2. **Czy mogę dostosować styl komórek poza pogrubionym tekstem?**
-   - Tak, możesz zastosować różne opcje stylizacji, takie jak rozmiar czcionki, kolor, wyrównanie itp.
-3. **Jak działają pola kombi z połączonymi komórkami?**
-   - Połączone komórki pobierają wybrane wartości z pola kombi do wykorzystania w innym miejscu arkusza kalkulacyjnego.
-4. **Czy można zmodyfikować istniejący plik Excel za pomocą Aspose.Cells?**
-   - Oczywiście! Możesz ładować i manipulować istniejącymi plikami tak samo, jak tworzyłbyś nowe.
-5. **Jak efektywnie obsługiwać duże zbiory danych za pomocą Aspose.Cells?**
-   - Zoptymalizuj zadania, dzieląc je na mniejsze operacje, ostrożnie zarządzając stylami komórek i wykorzystując wydajne struktury danych.
+
+**Jakie jest główne zastosowanie Aspose.Cells w Javie?**  
+Służy do tworzenia, modyfikowania i zarządzania plikami Excela programowo w języku Java.
+
+**Czy mogę dostosować styl komórek poza pogrubionym tekstem?**  
+Tak, możesz zastosować różne opcje stylizacji, takie jak rozmiar czcionki, kolor, wyrównanie itp.
+
+**Jak działają pola kombi z połączonymi komórkami?**  
+Połączone komórki pobierają wybrane wartości z pola kombi do wykorzystania w innym miejscu arkusza kalkulacyjnego.
+
+**Czy można zmodyfikować istniejący plik Excel za pomocą Aspose.Cells?**  
+Oczywiście! Możesz ładować i manipulować istniejącymi plikami tak samo, jak tworzyłbyś nowe.
+
+**Jak efektywnie obsługiwać duże zbiory danych za pomocą Aspose.Cells?**  
+Zoptymalizuj zadania, dzieląc je na mniejsze operacje, ostrożnie zarządzając stylami komórek i wykorzystując wydajne struktury danych.
+
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/java/)
 - [Pobierz Aspose.Cells dla Java](https://releases.aspose.com/cells/java/)

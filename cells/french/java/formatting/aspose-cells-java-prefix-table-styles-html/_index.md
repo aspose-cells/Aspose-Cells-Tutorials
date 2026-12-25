@@ -155,16 +155,21 @@ Ce tutoriel explique comment utiliser Aspose.Cells pour Java pour formater les c
 - Explorez les fonctionnalités supplémentaires d'Aspose.Cells pour personnaliser davantage les sorties.
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Cells pour Java ?** 
-   Une bibliothèque permettant aux développeurs de gérer et de convertir des fichiers Excel dans des applications Java.
-2. **Comment ajouter plus de styles à mes cellules ?**
-   Utilisez le `Style` classe pour ajuster les options de formatage comme la taille de la police, la couleur d'arrière-plan, les bordures, etc.
-3. **Puis-je appliquer des identifiants CSS différents pour chaque tableau d’un classeur ?**
-   Oui, définissez des identifiants CSS uniques à l'aide de `setTableCssId` pour des feuilles ou des tableaux individuels selon les besoins.
-4. **Que faire si mon projet Java n’utilise pas Maven ou Gradle ?**
-   Téléchargez les fichiers JAR directement depuis Aspose [page de téléchargement](https://releases.aspose.com/cells/java/) et les inclure dans le chemin de construction de votre projet.
-5. **Comment gérer efficacement les fichiers Excel volumineux ?**
-   Optimisez en utilisant des flux, en traitant les données par morceaux ou en tirant parti du traitement parallèle lorsque cela est possible.
+
+**Qu'est-ce qu'Aspose.Cells pour Java ?**  
+Une bibliothèque permettant aux développeurs de gérer et de convertir des fichiers Excel dans des applications Java.
+
+**Comment ajouter plus de styles à mes cellules ?**  
+Utilisez le `Style` classe pour ajuster les options de formatage comme la taille de la police, la couleur d'arrière-plan, les bordures, etc.
+
+**Puis-je appliquer des identifiants CSS différents pour chaque tableau d’un classeur ?**  
+Oui, définissez des identifiants CSS uniques à l'aide de `setTableCssId` pour des feuilles ou des tableaux individuels selon les besoins.
+
+**Que faire si mon projet Java n’utilise pas Maven ou Gradle ?**  
+Téléchargez les fichiers JAR directement depuis Aspose [page de téléchargement](https://releases.aspose.com/cells/java/) et les inclure dans le chemin de construction de votre projet.
+
+**Comment gérer efficacement les fichiers Excel volumineux ?**  
+Optimisez en utilisant des flux, en traitant les données par morceaux ou en tirant parti du traitement parallèle lorsque cela est possible.
 
 ## Ressources
 - **Documentation:** [Référence Java Aspose.Cells](https://reference.aspose.com/cells/java/)

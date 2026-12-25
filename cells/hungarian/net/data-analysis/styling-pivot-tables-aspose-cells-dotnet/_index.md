@@ -154,20 +154,20 @@ Próbáld ki ezt a megoldást a következő projektedben, és nézd meg, hogyan 
 
 ## GYIK szekció (H2)
 
-1. **Hogyan alkalmazhatok feltételes formázást?**
-   - A feltételes formázás az Aspose.Cells beépített metódusaival alkalmazható a feltételek dinamikus kiértékeléséhez.
+**Hogyan alkalmazhatok feltételes formázást?**  
+A feltételes formázás az Aspose.Cells beépített metódusaival alkalmazható a feltételek dinamikus kiértékeléséhez.
 
-2. **Több pivot táblát is lehet egyszerre formázni?**
-   - Igen, végigmehetek a munkafüzet összes kimutatástábláján, és szükség szerint alkalmazhatok stílusokat.
+**Több pivot táblát is lehet egyszerre formázni?**  
+Igen, végigmehetek a munkafüzet összes kimutatástábláján, és szükség szerint alkalmazhatok stílusokat.
 
-3. **Milyen előnyei vannak az Aspose.Cells használatának a pivot táblák formázásához?**
-   - Robusztus API-támogatást nyújt, zökkenőmentesen integrálódik a .NET alkalmazásokkal, és széleskörű testreszabási lehetőségeket kínál.
+**Milyen előnyei vannak az Aspose.Cells használatának a pivot táblák formázásához?**  
+Robusztus API-támogatást nyújt, zökkenőmentesen integrálódik a .NET alkalmazásokkal, és széleskörű testreszabási lehetőségeket kínál.
 
-4. **Lehetséges a cella betűtípusainak vagy szegélyeinek módosítása?**
-   - Természetesen! A betűtípus tulajdonságait és a szegélystílusokat a következővel szabhatja testre: `Font` és `Borders` osztályok az Aspose.Cells-ben.
+**Lehetséges a cella betűtípusainak vagy szegélyeinek módosítása?**  
+Természetesen! A betűtípus tulajdonságait és a szegélystílusokat a következővel szabhatja testre: `Font` és `Borders` osztályok az Aspose.Cells-ben.
 
-5. **Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**
-   - Használja az Aspose optimalizált memóriakezelési technikáit, például a nagyon nagy fájlok streamelt adatfeldolgozását.
+**Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**  
+Használja az Aspose optimalizált memóriakezelési technikáit, például a nagyon nagy fájlok streamelt adatfeldolgozását.
 
 ## Erőforrás
 

@@ -146,16 +146,21 @@ using (FileStream fstream = new FileStream(SourceDir + "/book1.xls", FileMode.Op
 現在，您已經掌握了使用 Aspose.Cells for .NET 控制 Excel 中捲軸可見性的方法。這些技術增強了 Excel 檔案的可用性，同時優化了文件操作期間的資源管理。嘗試將這些功能整合到您的專案中或探索 Aspose.Cells 提供的更多功能。試驗並調整此處提供的程式碼片段以滿足您的需求！
 
 ## 常見問題部分
-1. **如何取得 Aspose.Cells 的授權？**
-   - 訪問 [Aspose的購買頁面](https://purchase.aspose.com/buy) 了解獲取許可證的選項。
-2. **我可以隱藏 Excel 文件中的捲軸而不保存它們嗎？**
-   - 是的，但是除非儲存到磁碟，否則變更不會持久。
-3. **與其他函式庫相比，使用 Aspose.Cells 有哪些好處？**
-   - 它提供全面的功能並且不需要安裝 Microsoft Office。
-4. **是否可以使用 Aspose.Cells 自動處理 Excel 檔案？**
-   - 絕對地！其強大的 API 支援各種任務的自動化。
-5. **處理大文件時如何有效管理資源？**
-   - 使用 `using` 流的語句，並在操作完成後立即關閉它們。
+
+**如何取得 Aspose.Cells 的授權？**  
+訪問 [Aspose的購買頁面](https://purchase.aspose.com/buy) 了解獲取許可證的選項。
+
+**我可以隱藏 Excel 文件中的捲軸而不保存它們嗎？**  
+是的，但是除非儲存到磁碟，否則變更不會持久。
+
+**與其他函式庫相比，使用 Aspose.Cells 有哪些好處？**  
+它提供全面的功能並且不需要安裝 Microsoft Office。
+
+**是否可以使用 Aspose.Cells 自動處理 Excel 檔案？**  
+絕對地！其強大的 API 支援各種任務的自動化。
+
+**處理大文件時如何有效管理資源？**  
+使用 `using` 流的語句，並在操作完成後立即關閉它們。
 
 ## 資源
 - [Aspose.Cells文檔](https://reference.aspose.com/cells/net/)

@@ -139,20 +139,20 @@ Je hebt nu geleerd hoe je Excel-bestanden naar XPS-formaat kunt converteren met 
 
 ## FAQ-sectie
 
-1. **Wat is het voordeel van overstappen op XPS?**
-   - XPS is een formaat met een vaste lay-out dat ideaal is voor het behouden van de documentgetrouwheid op verschillende platforms.
-   
-2. **Kan ik meerdere vellen tegelijk converteren?**
-   - Ja, u kunt een hele werkmap opslaan, want XPS verwerkt alle werkbladen tegelijk.
+**Wat is het voordeel van overstappen op XPS?**  
+XPS is een formaat met een vaste lay-out dat ideaal is voor het behouden van de documentgetrouwheid op verschillende platforms.
 
-3. **Hoe kan ik grote bestanden efficiënt verwerken?**
-   - Gebruik geheugenbeheertechnieken en optimaliseer de beeldinstellingen om de juiste balans te vinden tussen kwaliteit en prestaties.
+**Kan ik meerdere vellen tegelijk converteren?**  
+Ja, u kunt een hele werkmap opslaan, want XPS verwerkt alle werkbladen tegelijk.
 
-4. **Is Aspose.Cells compatibel met .NET?**
-   - Hoewel deze tutorial zich richt op Java, ondersteunt Aspose.Cells ook naadloos .NET-toepassingen.
+**Hoe kan ik grote bestanden efficiënt verwerken?**  
+Gebruik geheugenbeheertechnieken en optimaliseer de beeldinstellingen om de juiste balans te vinden tussen kwaliteit en prestaties.
 
-5. **Wat moet ik doen als mijn XPS-uitvoerbestand te groot is?**
-   - Pas de resolutie en compressie aan in `ImageOrPrintOptions` om de bestandsgrootte te verkleinen zonder dat dit ten koste gaat van de kwaliteit.
+**Is Aspose.Cells compatibel met .NET?**  
+Hoewel deze tutorial zich richt op Java, ondersteunt Aspose.Cells ook naadloos .NET-toepassingen.
+
+**Wat moet ik doen als mijn XPS-uitvoerbestand te groot is?**  
+Pas de resolutie en compressie aan in `ImageOrPrintOptions` om de bestandsgrootte te verkleinen zonder dat dit ten koste gaat van de kwaliteit.
 
 ## Bronnen
 

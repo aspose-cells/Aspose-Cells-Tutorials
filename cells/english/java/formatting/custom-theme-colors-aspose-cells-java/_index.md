@@ -115,16 +115,22 @@ When working with Aspose.Cells in Java, consider the following for optimal perfo
 In this tutorial, you've learned how to implement custom theme colors in Aspose.Cells with Java. By following these steps, you can create visually appealing Excel reports tailored to your needs. For further exploration, consider experimenting with different color combinations or integrating Aspose.Cells into larger data processing workflows.
 **Next Steps:** Explore the [Aspose documentation](https://reference.aspose.com/cells/java/) for more advanced features and functionalities of Aspose.Cells.
 ## FAQ Section
-1. **How do I set up Aspose.Cells for a new project?**
-   - Use Maven or Gradle to include the dependency, then initialize your `Workbook` object as shown in this tutorial.
-2. **Can I use custom themes across multiple workbooks?**
-   - Yes, once defined, you can apply a custom theme array to any workbook instance.
-3. **What should I do if my colors don't appear correctly?**
-   - Ensure that the color assignments match the thematic element positions as specified by Aspose.Cells documentation.
-4. **Is there a limit on the number of custom themes I can define?**
-   - While you can create numerous themes, managing them efficiently within your application is crucial for performance.
-5. **Where can I find more resources or support if needed?**
-   - Visit [Aspose Support](https://forum.aspose.com/c/cells/9) for assistance and additional resources like documentation and community forums.
+
+**How do I set up Aspose.Cells for a new project?**  
+Use Maven or Gradle to include the dependency, then initialize your `Workbook` object as shown in this tutorial.
+
+**Can I use custom themes across multiple workbooks?**  
+Yes, once defined, you can apply a custom theme array to any workbook instance.
+
+**What should I do if my colors don't appear correctly?**  
+Ensure that the color assignments match the thematic element positions as specified by Aspose.Cells documentation.
+
+**Is there a limit on the number of custom themes I can define?**  
+While you can create numerous themes, managing them efficiently within your application is crucial for performance.
+
+**Where can I find more resources or support if needed?**  
+Visit [Aspose Support](https://forum.aspose.com/c/cells/9) for assistance and additional resources like documentation and community forums.
+
 ## Resources
 - Documentation: [Aspose.Cells Java Reference](https://reference.aspose.com/cells/java/)
 - Download Aspose.Cells: [Releases Page](https://releases.aspose.com/cells/java/)

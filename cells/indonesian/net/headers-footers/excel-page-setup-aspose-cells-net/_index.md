@@ -137,20 +137,20 @@ Siap untuk mempraktikkan pengetahuan ini? Terapkan teknik ini dalam proyek Anda 
 
 ## GYIK szekció
 
-1. **Apa saja prasyarat untuk menggunakan Aspose.Cells?**
-   - Anda perlu menginstal .NET dan memiliki pengetahuan dasar C#.
+**Apa saja prasyarat untuk menggunakan Aspose.Cells?**  
+Anda perlu menginstal .NET dan memiliki pengetahuan dasar C#.
 
-2. **Bagaimana cara mendapatkan lisensi uji coba gratis untuk Aspose.Cells?**
-   - Látogatás [Az Aspose ingyenes próbaoldala](https://releases.aspose.com/cells/net/).
+**Bagaimana cara mendapatkan lisensi uji coba gratis untuk Aspose.Cells?**  
+Látogatás [Az Aspose ingyenes próbaoldala](https://releases.aspose.com/cells/net/).
 
-3. **Bisakah saya mengatur ukuran kertas khusus dengan Aspose.Cells?**
-   - Ya, dengan menentukan dimensi khusus di `PageSetup` tulajdonságok.
+**Bisakah saya mengatur ukuran kertas khusus dengan Aspose.Cells?**  
+Ya, dengan menentukan dimensi khusus di `PageSetup` tulajdonságok.
 
-4. **Apa saja masalah umum saat mengatur dimensi halaman?**
-   - Pastikan buku kerja Anda tidak terkunci atau rusak dan Anda memiliki lisensi yang valid.
+**Apa saja masalah umum saat mengatur dimensi halaman?**  
+Pastikan buku kerja Anda tidak terkunci atau rusak dan Anda memiliki lisensi yang valid.
 
-5. **Hogyan kezeli az Aspose.Cells a nagy Excel fájlokat?**
-   - Ia mengelola memori secara efisien, memungkinkan pemrosesan dokumen berukuran besar dengan lancar.
+**Hogyan kezeli az Aspose.Cells a nagy Excel fájlokat?**  
+Ia mengelola memori secara efisien, memungkinkan pemrosesan dokumen berukuran besar dengan lancar.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

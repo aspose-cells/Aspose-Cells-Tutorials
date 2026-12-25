@@ -120,16 +120,20 @@ További felfedezéshez érdemes lehet belemerülni az Aspose.Cells fejlettebb f
 
 ## GYIK szekció
 
-1. **Használhatom az Aspose.Cells-t licenc nélkül?**
-   - Igen, de bizonyos korlátozásokkal. A teljes funkcionalitás érdekében érdemes lehet ideiglenes vagy teljes licencet igényelni.
-2. **Melyek a hozzászólásláncok használatának legfontosabb előnyei?**
-   - A hozzászólásláncok lehetővé teszik, hogy több felhasználó jegyzeteket és visszajelzéseket fűzzön adott cellákhoz anélkül, hogy felülírnák egymás bemenetét.
-3. **Hogyan kezelhetek nagy Excel fájlokat az Aspose.Cells segítségével?**
-   - Kötegelési és memóriakezelési stratégiák alkalmazása az erőforrás-felhasználás hatékony kezeléséhez.
-4. **Vannak alternatívái az Aspose.Cells for .NET-nek?**
-   - Bár vannak más könyvtárak is, az Aspose.Cells a kiterjedt funkciókészletéről és a robusztus teljesítményéről ismert.
-5. **Testreszabhatom a hozzászólások megjelenését?**
-   - Igen, az Aspose.Cells további funkcióit is használhatod a megjegyzések formázásához és stílusozásához, szükség szerint.
+**Használhatom az Aspose.Cells-t licenc nélkül?**  
+Igen, de bizonyos korlátozásokkal. A teljes funkcionalitás érdekében érdemes lehet ideiglenes vagy teljes licencet igényelni.
+
+**Melyek a hozzászólásláncok használatának legfontosabb előnyei?**  
+A hozzászólásláncok lehetővé teszik, hogy több felhasználó jegyzeteket és visszajelzéseket fűzzön adott cellákhoz anélkül, hogy felülírnák egymás bemenetét.
+
+**Hogyan kezelhetek nagy Excel fájlokat az Aspose.Cells segítségével?**  
+Kötegelési és memóriakezelési stratégiák alkalmazása az erőforrás-felhasználás hatékony kezeléséhez.
+
+**Vannak alternatívái az Aspose.Cells for .NET-nek?**  
+Bár vannak más könyvtárak is, az Aspose.Cells a kiterjedt funkciókészletéről és a robusztus teljesítményéről ismert.
+
+**Testreszabhatom a hozzászólások megjelenését?**  
+Igen, az Aspose.Cells további funkcióit is használhatod a megjegyzések formázásához és stílusozásához, szükség szerint.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

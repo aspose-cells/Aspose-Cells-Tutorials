@@ -221,11 +221,14 @@ Alkalmazd ezeket a technikákat a következő projektedben, és nézd meg, hogya
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells .NET-hez?**
-   - Ez egy olyan könyvtár, amely lehetővé teszi a fejlesztők számára, hogy programozottan, a Microsoft Office telepítése nélkül manipulálják az Excel dokumentumokat.
-2. **Használhatom az Aspose.Cells-t kereskedelmi projektekhez?**
-   - Igen, de licencet kell vásárolnia, vagy ideiglenes licencet kell igényelnie az Aspose weboldalán.
-3. **Az Aspose.Cells támogatja az összes Excel diagramtípust?**
-   - Igen, a diagramtípusok széles skáláját támogatja, beleértve az oszlop-, vonal-, kördiagramokat és egyebeket.
-4. **Milyen programozási nyelveken használható az Aspose.Cells?**
-   - Elsősorban a C# és a VB.NET nyelveket támogatja, de API-kat is kínál Java, Python és más nyelvekhez.
+**Mi az Aspose.Cells .NET-hez?**  
+Ez egy olyan könyvtár, amely lehetővé teszi a fejlesztők számára, hogy programozottan, a Microsoft Office telepítése nélkül manipulálják az Excel dokumentumokat.
+
+**Használhatom az Aspose.Cells-t kereskedelmi projektekhez?**  
+Igen, de licencet kell vásárolnia, vagy ideiglenes licencet kell igényelnie az Aspose weboldalán.
+
+**Az Aspose.Cells támogatja az összes Excel diagramtípust?**  
+Igen, a diagramtípusok széles skáláját támogatja, beleértve az oszlop-, vonal-, kördiagramokat és egyebeket.
+
+**Milyen programozási nyelveken használható az Aspose.Cells?**  
+Elsősorban a C# és a VB.NET nyelveket támogatja, de API-kat is kínál Java, Python és más nyelvekhez.

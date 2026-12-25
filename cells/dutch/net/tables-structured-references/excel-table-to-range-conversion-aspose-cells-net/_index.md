@@ -160,20 +160,20 @@ Ontdek de extra functies van Aspose.Cells door de documentatie in te duiken of d
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Cells voor .NET?**
-   - Een krachtige bibliotheek, ontworpen voor het bewerken van Excel-bestanden in .NET-toepassingen.
+**Wat is Aspose.Cells voor .NET?**  
+Een krachtige bibliotheek, ontworpen voor het bewerken van Excel-bestanden in .NET-toepassingen.
 
-2. **Hoe installeer ik Aspose.Cells in mijn project?**
-   - Gebruik de .NET CLI of Package Manager zoals eerder getoond.
+**Hoe installeer ik Aspose.Cells in mijn project?**  
+Gebruik de .NET CLI of Package Manager zoals eerder getoond.
 
-3. **Kan ik slechts een deel van een Excel-tabel naar een bereik converteren?**
-   - Ja, door gebruik te maken van `TableToRangeOptions` om aangepaste configuraties te specificeren.
+**Kan ik slechts een deel van een Excel-tabel naar een bereik converteren?**  
+Ja, door gebruik te maken van `TableToRangeOptions` om aangepaste configuraties te specificeren.
 
-4. **Wat moet ik doen als mijn directorypaden onjuist zijn?**
-   - Controleer en corrigeer de paden in uw code voordat u deze uitvoert.
+**Wat moet ik doen als mijn directorypaden onjuist zijn?**  
+Controleer en corrigeer de paden in uw code voordat u deze uitvoert.
 
-5. **Zijn er beperkingen bij het converteren van tabellen naar bereiken?**
-   - Zorg ervoor dat u de tabelstructuren begrijpt, aangezien deze na de conversie kunnen veranderen.
+**Zijn er beperkingen bij het converteren van tabellen naar bereiken?**  
+Zorg ervoor dat u de tabelstructuren begrijpt, aangezien deze na de conversie kunnen veranderen.
 
 ## Bronnen
 

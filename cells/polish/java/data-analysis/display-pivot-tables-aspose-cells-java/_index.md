@@ -155,20 +155,20 @@ Poznaj bardziej zaawansowane funkcje Aspose.Cells, zagłębiając się w jego ko
 
 ## Sekcja FAQ
 
-1. **Jak zainstalować Aspose.Cells dla Java?**
-   - Użyj Maven lub Gradle, aby dodać zależność i upewnić się, że środowisko jest skonfigurowane poprawnie.
+**Jak zainstalować Aspose.Cells dla Java?**  
+Użyj Maven lub Gradle, aby dodać zależność i upewnić się, że środowisko jest skonfigurowane poprawnie.
 
-2. **Czy mogę używać Aspose.Cells bez licencji?**
-   - Tak, ale z ograniczeniami. Rozważ złożenie wniosku o tymczasową licencję na pełny dostęp.
+**Czy mogę używać Aspose.Cells bez licencji?**  
+Tak, ale z ograniczeniami. Rozważ złożenie wniosku o tymczasową licencję na pełny dostęp.
 
-3. **W jakich formularzach można wyświetlać tabele przestawne przy użyciu Aspose.Cells Java?**
-   - Obsługiwane są formy: kompaktowa, konturowa i tabelaryczna.
+**W jakich formularzach można wyświetlać tabele przestawne przy użyciu Aspose.Cells Java?**  
+Obsługiwane są formy: kompaktowa, konturowa i tabelaryczna.
 
-4. **Jak rozwiązywać typowe problemy z Aspose.Cells?**
-   - Sprawdź [forum wsparcia](https://forum.aspose.com/c/cells/9) w celu znalezienia rozwiązań typowych problemów.
+**Jak rozwiązywać typowe problemy z Aspose.Cells?**  
+Sprawdź [forum wsparcia](https://forum.aspose.com/c/cells/9) w celu znalezienia rozwiązań typowych problemów.
 
-5. **Czy Aspose.Cells Java nadaje się do dużych zbiorów danych?**
-   - Tak, ale upewnij się, że Twój system ma wystarczające zasoby i stosuje najlepsze praktyki, aby zapewnić optymalną wydajność.
+**Czy Aspose.Cells Java nadaje się do dużych zbiorów danych?**  
+Tak, ale upewnij się, że Twój system ma wystarczające zasoby i stosuje najlepsze praktyki, aby zapewnić optymalną wydajność.
 
 ## Zasoby
 - **Dokumentacja:** [Dokumentacja Aspose.Cells dla Java](https://reference.aspose.com/cells/java/)

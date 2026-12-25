@@ -123,16 +123,21 @@ En suivant ce guide, vous avez appris à convertir efficacement des feuilles de 
 Les prochaines étapes incluent l'expérimentation de différentes options de rendu et l'exploration de fonctionnalités supplémentaires d'Aspose.Cells. Pour plus d'informations, consultez le [Documentation Aspose](https://reference.aspose.com/cells/net/).
 
 ## Section FAQ
-1. **Puis-je convertir des feuilles Excel en d’autres formats d’image ?**
-   - Oui, en ajustant `ImageType` dans `ImageOrPrintOptions`, vous pouvez générer des fichiers PNG, BMP, GIF et plus encore.
-2. **Comment gérer des fichiers Excel volumineux ?**
-   - Envisagez de traiter les feuilles individuellement ou d’optimiser les données avant la conversion pour gérer efficacement l’utilisation de la mémoire.
-3. **Une licence est-elle requise pour Aspose.Cells ?**
-   - Bien qu'un essai gratuit soit disponible, l'utilisation commerciale nécessite l'achat d'une licence.
-4. **Ce processus peut-il être automatisé dans les applications .NET ?**
-   - Absolument ! Intégrez ces étapes à la logique de votre application pour le traitement par lots ou les conversions pilotées par événements.
-5. **Où puis-je trouver de l’aide si je rencontre des problèmes ?**
-   - Le [Forums Aspose](https://forum.aspose.com/c/cells/9) sont un excellent endroit pour demander de l'aide à la communauté et au personnel d'Aspose.
+
+**Puis-je convertir des feuilles Excel en d’autres formats d’image ?**  
+Oui, en ajustant `ImageType` dans `ImageOrPrintOptions`, vous pouvez générer des fichiers PNG, BMP, GIF et plus encore.
+
+**Comment gérer des fichiers Excel volumineux ?**  
+Envisagez de traiter les feuilles individuellement ou d’optimiser les données avant la conversion pour gérer efficacement l’utilisation de la mémoire.
+
+**Une licence est-elle requise pour Aspose.Cells ?**  
+Bien qu'un essai gratuit soit disponible, l'utilisation commerciale nécessite l'achat d'une licence.
+
+**Ce processus peut-il être automatisé dans les applications .NET ?**  
+Absolument ! Intégrez ces étapes à la logique de votre application pour le traitement par lots ou les conversions pilotées par événements.
+
+**Où puis-je trouver de l’aide si je rencontre des problèmes ?**  
+Le [Forums Aspose](https://forum.aspose.com/c/cells/9) sont un excellent endroit pour demander de l'aide à la communauté et au personnel d'Aspose.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/cells/net/)

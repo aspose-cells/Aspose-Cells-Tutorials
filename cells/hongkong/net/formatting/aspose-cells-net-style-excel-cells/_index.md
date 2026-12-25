@@ -160,20 +160,20 @@ workbook.Save(outputDir + "/outputSetBorderAroundEachCell.xlsx");
 
 ## 常見問題部分
 
-1. **什麼是 Aspose.Cells for .NET？**
-   - 一個允許您使用 C# 以程式設計方式建立、修改和設定 Excel 檔案的樣式的庫。
+**什麼是 Aspose.Cells for .NET？**  
+一個允許您使用 C# 以程式設計方式建立、修改和設定 Excel 檔案的樣式的庫。
 
-2. **如何安裝 Aspose.Cells？**
-   - 使用 .NET CLI 或套件管理器，如設定部分所述。
+**如何安裝 Aspose.Cells？**  
+使用 .NET CLI 或套件管理器，如設定部分所述。
 
-3. **我可以將不同的樣式套用到不同的儲存格嗎？**
-   - 是的，透過創建多個 `Style` 對象並單獨應用它們。
+**我可以將不同的樣式套用到不同的儲存格嗎？**  
+是的，透過創建多個 `Style` 對象並單獨應用它們。
 
-4. **使用 Aspose.Cells 設定 Excel 儲存格樣式時有哪些常見問題？**
-   - 常見問題包括範圍定義不正確或缺少特定屬性的樣式標誌。
+**使用 Aspose.Cells 設定 Excel 儲存格樣式時有哪些常見問題？**  
+常見問題包括範圍定義不正確或缺少特定屬性的樣式標誌。
 
-5. **如果需要的話我可以在哪裡獲得更多幫助？**
-   - 訪問 [Aspose 論壇](https://forum.aspose.com/c/cells/9) 尋求支持和進一步解答問題。
+**如果需要的話我可以在哪裡獲得更多幫助？**  
+訪問 [Aspose 論壇](https://forum.aspose.com/c/cells/9) 尋求支持和進一步解答問題。
 
 ## 資源
 

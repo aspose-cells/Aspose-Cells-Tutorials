@@ -137,16 +137,21 @@ Erwägen Sie die Erkundung weiterer Funktionen wie Diagrammbearbeitung oder Form
 **Handlungsaufforderung:** Versuchen Sie, diese Lösung in Ihrem nächsten Projekt zu implementieren und sehen Sie, wie sie Ihren Arbeitsablauf verbessert!
 
 ## FAQ-Bereich
-1. **Was ist Aspose.Cells?**
-   - Eine leistungsstarke Java-Bibliothek zum Verwalten von Excel-Dateien mit Funktionen wie Lesen, Schreiben und Ändern von Tabellen.
-2. **Kann ich Aspose.Cells mit anderen Dateiformaten außer XLSB verwenden?**
-   - Ja, es unterstützt mehrere Excel-Formate, einschließlich XLSX, CSV usw.
-3. **Was ist der Unterschied zwischen SaveFormat.AUTO und anderen Speicherformaten?**
-   - SaveFormat.AUTO ermittelt beim Speichern einer Arbeitsmappe automatisch das beste Format basierend auf dem ursprünglichen Dateityp.
-4. **Wie gehe ich mit großen Datensätzen in Aspose.Cells um?**
-   - Teilen Sie den Datensatz in kleinere Teile auf oder optimieren Sie Ihre Java-Speichereinstellungen für eine bessere Leistung.
-5. **Fallen für die Nutzung von Aspose.Cells Kosten an?**
-   - Obwohl eine kostenlose Testversion verfügbar ist, ist für die weitere Nutzung der Erwerb einer Lizenz oder der Erwerb einer temporären Lizenz zu Evaluierungszwecken erforderlich.
+
+**Was ist Aspose.Cells?**  
+Eine leistungsstarke Java-Bibliothek zum Verwalten von Excel-Dateien mit Funktionen wie Lesen, Schreiben und Ändern von Tabellen.
+
+**Kann ich Aspose.Cells mit anderen Dateiformaten außer XLSB verwenden?**  
+Ja, es unterstützt mehrere Excel-Formate, einschließlich XLSX, CSV usw.
+
+**Was ist der Unterschied zwischen SaveFormat.AUTO und anderen Speicherformaten?**  
+SaveFormat.AUTO ermittelt beim Speichern einer Arbeitsmappe automatisch das beste Format basierend auf dem ursprünglichen Dateityp.
+
+**Wie gehe ich mit großen Datensätzen in Aspose.Cells um?**  
+Teilen Sie den Datensatz in kleinere Teile auf oder optimieren Sie Ihre Java-Speichereinstellungen für eine bessere Leistung.
+
+**Fallen für die Nutzung von Aspose.Cells Kosten an?**  
+Obwohl eine kostenlose Testversion verfügbar ist, ist für die weitere Nutzung der Erwerb einer Lizenz oder der Erwerb einer temporären Lizenz zu Evaluierungszwecken erforderlich.
 
 ## Ressourcen
 - [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/java/)

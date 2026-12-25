@@ -190,16 +190,21 @@ En este tutorial, aprendió a aprovechar Aspose.Cells para .NET con marcadores i
 **Próximos pasos:** Explore funciones más avanzadas, como gráficos y tablas dinámicas, con Aspose.Cells. Experimente integrando la solución en proyectos más grandes para ver cómo se integra en sus flujos de trabajo de procesamiento de datos.
 
 ## Sección de preguntas frecuentes
-1. **¿Qué son los marcadores inteligentes?**
-   - Los marcadores inteligentes son marcadores de posición en las hojas de Excel que se vinculan automáticamente a las fuentes de datos, lo que simplifica la generación de informes.
-2. **¿Puedo utilizar Aspose.Cells gratis?**
-   - Puede comenzar con una prueba gratuita, pero necesitará una licencia para el uso a largo plazo y funciones adicionales.
-3. **¿Cómo actualizo mi biblioteca Aspose.Cells?**
-   - Utilice el Administrador de paquetes NuGet para actualizar su paquete a la última versión.
-4. **¿Qué debo tener en cuenta al trabajar con grandes conjuntos de datos?**
-   - Optimice el uso de la memoria procesando datos en fragmentos y eliminando objetos del libro de trabajo después de su uso.
-5. **¿Se pueden utilizar los marcadores inteligentes con otros lenguajes de programación?**
-   - Sí, Aspose.Cells admite múltiples plataformas, incluidas Java y Python, para funcionalidades similares.
+
+**¿Qué son los marcadores inteligentes?**  
+Los marcadores inteligentes son marcadores de posición en las hojas de Excel que se vinculan automáticamente a las fuentes de datos, lo que simplifica la generación de informes.
+
+**¿Puedo utilizar Aspose.Cells gratis?**  
+Puede comenzar con una prueba gratuita, pero necesitará una licencia para el uso a largo plazo y funciones adicionales.
+
+**¿Cómo actualizo mi biblioteca Aspose.Cells?**  
+Utilice el Administrador de paquetes NuGet para actualizar su paquete a la última versión.
+
+**¿Qué debo tener en cuenta al trabajar con grandes conjuntos de datos?**  
+Optimice el uso de la memoria procesando datos en fragmentos y eliminando objetos del libro de trabajo después de su uso.
+
+**¿Se pueden utilizar los marcadores inteligentes con otros lenguajes de programación?**  
+Sí, Aspose.Cells admite múltiples plataformas, incluidas Java y Python, para funcionalidades similares.
 
 ## Recursos
 - [Documentación de Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

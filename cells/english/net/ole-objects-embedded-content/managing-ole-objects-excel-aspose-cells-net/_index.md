@@ -134,20 +134,20 @@ By following this guide, you've learned how to efficiently manage embedded OLE o
 
 ## FAQ Section
 
-1. **What is an OLE Object?**
-   - An OLE (Object Linking and Embedding) object allows embedding content from applications such as PowerPoint into Excel documents.
+**What is an OLE Object?**  
+An OLE (Object Linking and Embedding) object allows embedding content from applications such as PowerPoint into Excel documents.
 
-2. **How can I handle multiple OLE objects in a worksheet?**
-   - Iterate over the `ws.OleObjects` collection to manage each embedded item individually.
+**How can I handle multiple OLE objects in a worksheet?**  
+Iterate over the `ws.OleObjects` collection to manage each embedded item individually.
 
-3. **What if my GUID is incorrect or not recognized?**
-   - Ensure that your GUID format adheres to standard conventions and corresponds to valid application identifiers.
+**What if my GUID is incorrect or not recognized?**  
+Ensure that your GUID format adheres to standard conventions and corresponds to valid application identifiers.
 
-4. **Can I use Aspose.Cells in a commercial project?**
-   - Yes, after purchasing the necessary license from [Aspose Purchase](https://purchase.aspose.com/buy).
+**Can I use Aspose.Cells in a commercial project?**  
+Yes, after purchasing the necessary license from [Aspose Purchase](https://purchase.aspose.com/buy).
 
-5. **How do I report issues or seek support?**
-   - Visit the [Aspose Support Forum](https://forum.aspose.com/c/cells/9) for assistance.
+**How do I report issues or seek support?**  
+Visit the [Aspose Support Forum](https://forum.aspose.com/c/cells/9) for assistance.
 
 ## Resources
 - **Documentation**: Comprehensive guides and API references are available at [Aspose Documentation](https://reference.aspose.com/cells/net/).

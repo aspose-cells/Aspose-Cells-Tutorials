@@ -152,16 +152,21 @@ Aspose.Cells kullanırken en iyi performansı elde etmek için:
 Bu eğitim, Java için Aspose.Cells'de SUM işlevleriyle adlandırılmış aralıkların nasıl kullanılacağını gösterdi. Projenizi kurmayı, çalışma kitapları oluşturmayı, çalışma sayfalarını yönetmeyi, adlandırılmış aralıklar eklemeyi ve dosyaları verimli bir şekilde kaydetmeyi öğrendiniz. Daha fazla araştırma için, grafik oluşturma veya veri doğrulama gibi Aspose.Cells'in diğer özelliklerine daha derinlemesine dalmayı düşünün. İhtiyaçlarınız için en iyi neyin işe yaradığını görmek için farklı formüller ve yapılandırmalarla denemeler yapın.
 
 ## SSS Bölümü
-1. **Java için Aspose.Cells'i nasıl yüklerim?**
-   - Kurulum bölümünde gösterildiği gibi Maven veya Gradle kullanın.
-2. **Adlandırılmış aralıklar nelerdir ve neden kullanılırlar?**
-   - Adlandırılmış aralıklar, hücre referanslarına anlamlı adlar sağlayarak netliği artırır ve hataları azaltır.
-3. **İki sayfadan fazla sayfadaki değerleri toplayabilir miyim?**
-   - Evet, değiştirin `RefersTo` Ek sayfa referanslarını eklemek için Name nesnesinin özelliği.
-4. **Hesaplama sırasında adlandırılmış bir aralık bulunamazsa ne olur?**
-   - Aspose.Cells bir hata verecektir; hesaplamadan önce tüm adların doğru tanımlandığından emin olun.
-5. **Aspose.Cells ile büyük veri kümelerini nasıl verimli bir şekilde yönetebilirim?**
-   - Artık ihtiyaç duyulmadığında nesnelerden kurtularak en uygun veri yapılarını kullanın ve belleği etkili bir şekilde yönetin.
+
+**Java için Aspose.Cells'i nasıl yüklerim?**  
+Kurulum bölümünde gösterildiği gibi Maven veya Gradle kullanın.
+
+**Adlandırılmış aralıklar nelerdir ve neden kullanılırlar?**  
+Adlandırılmış aralıklar, hücre referanslarına anlamlı adlar sağlayarak netliği artırır ve hataları azaltır.
+
+**İki sayfadan fazla sayfadaki değerleri toplayabilir miyim?**  
+Evet, değiştirin `RefersTo` Ek sayfa referanslarını eklemek için Name nesnesinin özelliği.
+
+**Hesaplama sırasında adlandırılmış bir aralık bulunamazsa ne olur?**  
+Aspose.Cells bir hata verecektir; hesaplamadan önce tüm adların doğru tanımlandığından emin olun.
+
+**Aspose.Cells ile büyük veri kümelerini nasıl verimli bir şekilde yönetebilirim?**  
+Artık ihtiyaç duyulmadığında nesnelerden kurtularak en uygun veri yapılarını kullanın ve belleği etkili bir şekilde yönetin.
 
 ## Kaynaklar
 - [Java için Aspose.Cells Belgeleri](https://reference.aspose.com/cells/java/)

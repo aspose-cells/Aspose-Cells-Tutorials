@@ -154,20 +154,20 @@ Wir ermutigen Sie, diese Lösungen in Ihren eigenen Projekten zu implementieren 
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Cells für .NET?**
-   - Eine umfassende Bibliothek zur programmgesteuerten Verwaltung von Excel-Dateien, die über die Anpassung der Tabulatorbreite hinaus eine breite Palette an Funktionen bietet.
+**Was ist Aspose.Cells für .NET?**  
+Eine umfassende Bibliothek zur programmgesteuerten Verwaltung von Excel-Dateien, die über die Anpassung der Tabulatorbreite hinaus eine breite Palette an Funktionen bietet.
 
-2. **Kann ich die Breite der Tab-Leiste auf jede beliebige Größe einstellen?**
-   - Ja, Sie können jeden Pixelwert angeben mit `SheetTabBarWidth`, obwohl extrem große Größen die Benutzerfreundlichkeit beeinträchtigen können.
+**Kann ich die Breite der Tab-Leiste auf jede beliebige Größe einstellen?**  
+Ja, Sie können jeden Pixelwert angeben mit `SheetTabBarWidth`, obwohl extrem große Größen die Benutzerfreundlichkeit beeinträchtigen können.
 
-3. **Ist es möglich, bestimmte Registerkarten auszublenden?**
-   - Während Aspose.Cells die Sichtbarkeitskontrolle für alle Registerkarten ermöglicht durch `ShowTabs`, das Ausblenden einzelner Registerkarten erfordert individuelle Lösungen.
+**Ist es möglich, bestimmte Registerkarten auszublenden?**  
+Während Aspose.Cells die Sichtbarkeitskontrolle für alle Registerkarten ermöglicht durch `ShowTabs`, das Ausblenden einzelner Registerkarten erfordert individuelle Lösungen.
 
-4. **Welche Auswirkungen hat die Anpassung der Tab-Leistenbreite auf die Leistung?**
-   - Durch die ordnungsgemäße Verwaltung der Registerkartenbreiten kann die Benutzerfreundlichkeit ohne nennenswerte Leistungseinbußen verbessert werden. Berücksichtigen Sie jedoch die Gesamtkomplexität und -größe der Arbeitsmappe.
+**Welche Auswirkungen hat die Anpassung der Tab-Leistenbreite auf die Leistung?**  
+Durch die ordnungsgemäße Verwaltung der Registerkartenbreiten kann die Benutzerfreundlichkeit ohne nennenswerte Leistungseinbußen verbessert werden. Berücksichtigen Sie jedoch die Gesamtkomplexität und -größe der Arbeitsmappe.
 
-5. **Welche weiteren Funktionen bietet Aspose.Cells zur Excel-Bearbeitung?**
-   - Zu den Funktionen gehören Datenimport/-export, Formatieren von Zellen, Erstellen von Diagrammen und vieles mehr.
+**Welche weiteren Funktionen bietet Aspose.Cells zur Excel-Bearbeitung?**  
+Zu den Funktionen gehören Datenimport/-export, Formatieren von Zellen, Erstellen von Diagrammen und vieles mehr.
 
 ## Ressourcen
 

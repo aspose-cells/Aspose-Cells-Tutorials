@@ -181,20 +181,20 @@ W tym samouczku dowiedziałeś się, jak wykorzystać Aspose.Cells for Java do e
 
 ## Sekcja FAQ
 
-1. **Jak zainstalować Aspose.Cells dla innego typu projektu?**
-   - Zapoznaj się z przewodnikami konfiguracji Maven/Gradle i dostosuj je zgodnie z narzędziem do kompilacji.
+**Jak zainstalować Aspose.Cells dla innego typu projektu?**  
+Zapoznaj się z przewodnikami konfiguracji Maven/Gradle i dostosuj je zgodnie z narzędziem do kompilacji.
 
-2. **Czy mogę eksportować paski danych do formatów innych niż PNG?**
-   - Tak, modyfikuj `ImageOrPrintOptions` aby używać innych obsługiwanych typów obrazów, takich jak JPEG lub BMP.
+**Czy mogę eksportować paski danych do formatów innych niż PNG?**  
+Tak, modyfikuj `ImageOrPrintOptions` aby używać innych obsługiwanych typów obrazów, takich jak JPEG lub BMP.
 
-3. **Jakie są alternatywy, jeśli Aspose.Cells jest zbyt drogie?**
-   - Rozważ wykorzystanie bibliotek typu open source, takich jak Apache POI, w celu zaspokojenia podstawowych potrzeb związanych z pracą w programie Excel.
+**Jakie są alternatywy, jeśli Aspose.Cells jest zbyt drogie?**  
+Rozważ wykorzystanie bibliotek typu open source, takich jak Apache POI, w celu zaspokojenia podstawowych potrzeb związanych z pracą w programie Excel.
 
-4. **Jak rozwiązywać problemy z widocznością paska danych?**
-   - Sprawdź, czy zakres komórek określony dla formatowania warunkowego jest prawidłowo wyrównany i zawiera wartości liczbowe.
+**Jak rozwiązywać problemy z widocznością paska danych?**  
+Sprawdź, czy zakres komórek określony dla formatowania warunkowego jest prawidłowo wyrównany i zawiera wartości liczbowe.
 
-5. **Czy mogę zastosować różne typy formatowania warunkowego?**
-   - Oczywiście, Aspose.Cells obsługuje układanie różnych formatów w tej samej komórce lub zakresie.
+**Czy mogę zastosować różne typy formatowania warunkowego?**  
+Oczywiście, Aspose.Cells obsługuje układanie różnych formatów w tej samej komórce lub zakresie.
 
 ## Zasoby
 

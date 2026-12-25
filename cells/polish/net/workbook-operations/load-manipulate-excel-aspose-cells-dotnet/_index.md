@@ -227,5 +227,5 @@ Poznaj więcej możliwości Aspose.Cells, sprawdzając [dokumentacja](https://re
 
 ## Sekcja FAQ
 
-1. **Jak radzić sobie z dużymi plikami Excela?**
-   - Wykorzystuj przetwarzanie wsadowe i metody asynchroniczne w celu wydajnego zarządzania dużymi zbiorami danych.
+**Jak radzić sobie z dużymi plikami Excela?**  
+Wykorzystuj przetwarzanie wsadowe i metody asynchroniczne w celu wydajnego zarządzania dużymi zbiorami danych.

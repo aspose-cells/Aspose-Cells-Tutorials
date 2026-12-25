@@ -151,16 +151,20 @@ You've now seen how to use Aspose.Cells .NET to set row heights across an entire
 
 ## FAQ Section
 
-1. **Can I set different heights for specific rows using Aspose.Cells?**
-   - Yes, use the `SetRowHeight()` method for individual row adjustments.
-2. **Is there any cost associated with using Aspose.Cells for .NET in a commercial application?**
-   - A license is required for commercial usage beyond the trial period.
-3. **What file formats does Aspose.Cells support?**
-   - It supports various Excel formats, including XLS and XLSX.
-4. **How can I troubleshoot errors with Aspose.Cells?**
-   - Check the official documentation and forums for common issues and solutions.
-5. **Can Aspose.Cells work offline?**
-   - Yes, once installed, you do not require an internet connection to use its features.
+**Can I set different heights for specific rows using Aspose.Cells?**  
+Yes, use the `SetRowHeight()` method for individual row adjustments.
+
+**Is there any cost associated with using Aspose.Cells for .NET in a commercial application?**  
+A license is required for commercial usage beyond the trial period.
+
+**What file formats does Aspose.Cells support?**  
+It supports various Excel formats, including XLS and XLSX.
+
+**How can I troubleshoot errors with Aspose.Cells?**  
+Check the official documentation and forums for common issues and solutions.
+
+**Can Aspose.Cells work offline?**  
+Yes, once installed, you do not require an internet connection to use its features.
 
 ## Resources
 - [Aspose.Cells Documentation](https://reference.aspose.com/cells/net/)

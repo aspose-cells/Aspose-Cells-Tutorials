@@ -199,17 +199,17 @@ Bước tiếp theo, hãy cân nhắc khám phá các loại biểu đồ nâng 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để cài đặt Aspose.Cells cho .NET?**
-   - Sử dụng NuGet Package Manager: `Install-Package Aspose.Cells`.
+**Làm thế nào để cài đặt Aspose.Cells cho .NET?**  
+Sử dụng NuGet Package Manager: `Install-Package Aspose.Cells`.
 
-2. **Tôi có thể sử dụng Aspose.Cells mà không cần giấy phép không?**
-   - Có, nhưng có một số hạn chế như hình mờ đánh giá.
+**Tôi có thể sử dụng Aspose.Cells mà không cần giấy phép không?**  
+Có, nhưng có một số hạn chế như hình mờ đánh giá.
 
-3. **Có thể tạo những loại biểu đồ nào bằng Aspose.Cells?**
-   - Nhiều loại biểu đồ bao gồm biểu đồ đường, biểu đồ thanh, biểu đồ tròn, biểu đồ phân tán, v.v.
+**Có thể tạo những loại biểu đồ nào bằng Aspose.Cells?**  
+Nhiều loại biểu đồ bao gồm biểu đồ đường, biểu đồ thanh, biểu đồ tròn, biểu đồ phân tán, v.v.
 
-4. **Làm thế nào để quản lý hiệu quả các tập dữ liệu lớn trong Aspose.Cells?**
-   - Chỉ tải các phạm vi dữ liệu cần thiết và sử dụng các biện pháp quản lý bộ nhớ hiệu quả.
+**Làm thế nào để quản lý hiệu quả các tập dữ liệu lớn trong Aspose.Cells?**  
+Chỉ tải các phạm vi dữ liệu cần thiết và sử dụng các biện pháp quản lý bộ nhớ hiệu quả.
 
-5. **Tôi có thể tìm thêm tài nguyên để học Aspose.Cells ở đâu?**
-   - Ghé thăm [tài liệu chính thức](https://reference.aspose.com/cells/net/).
+**Tôi có thể tìm thêm tài nguyên để học Aspose.Cells ở đâu?**  
+Ghé thăm [tài liệu chính thức](https://reference.aspose.com/cells/net/).

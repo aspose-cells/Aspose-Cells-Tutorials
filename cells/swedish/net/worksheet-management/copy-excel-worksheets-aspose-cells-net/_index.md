@@ -161,16 +161,20 @@ Redo att testa det? Implementera lösningen i ditt nästa projekt och se hur myc
 
 ## FAQ-sektion
 
-1. **Kan jag kopiera formaterade celler med Aspose.Cells?**
-   - Ja, cellformateringen bevaras när man kopierar kalkylblad.
-2. **Hur hanterar jag fel vid filinläsning?**
-   - Se till att dina filsökvägar är korrekta och använd try-catch-block för att hantera undantag.
-3. **Är det möjligt att kopiera villkorsstyrda formateringsregler?**
-   - Absolut! Aspose.Cells stöder kopiering av alla element i kalkylbladet, inklusive villkorsstyrda format.
-4. **Kan jag automatisera den här processen för flera filer?**
-   - Ja, du kan loopa igenom en katalog med arbetsböcker och tillämpa samma logik programmatiskt.
-5. **Vad händer om min arbetsbok har mer än ett ark att kopiera?**
-   - Iterera över `Worksheets` insamling och användning av `Copy` metod på varje arbetsblad efter behov.
+**Kan jag kopiera formaterade celler med Aspose.Cells?**  
+Ja, cellformateringen bevaras när man kopierar kalkylblad.
+
+**Hur hanterar jag fel vid filinläsning?**  
+Se till att dina filsökvägar är korrekta och använd try-catch-block för att hantera undantag.
+
+**Är det möjligt att kopiera villkorsstyrda formateringsregler?**  
+Absolut! Aspose.Cells stöder kopiering av alla element i kalkylbladet, inklusive villkorsstyrda format.
+
+**Kan jag automatisera den här processen för flera filer?**  
+Ja, du kan loopa igenom en katalog med arbetsböcker och tillämpa samma logik programmatiskt.
+
+**Vad händer om min arbetsbok har mer än ett ark att kopiera?**  
+Iterera över `Worksheets` insamling och användning av `Copy` metod på varje arbetsblad efter behov.
 
 ## Resurser
 - [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/)

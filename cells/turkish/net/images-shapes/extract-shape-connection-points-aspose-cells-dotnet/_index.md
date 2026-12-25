@@ -94,16 +94,22 @@ Excel otomasyonunda sayısız olasılık açan güçlü bir araç olan Aspose.Ce
 - Diğer çizim nesneleri ve özellikleriyle deneyler yapın.
 - Veri odaklı iş akışlarını otomatikleştirmek için veritabanı sistemleriyle entegrasyonu keşfedin.
 ## SSS Bölümü
-1. **Bağlantı noktaları nelerdir?**
-   Bağlantı noktaları, akış şemaları ve diyagramlarda önemli olan, çizgileri veya okları birbirine bağlamak için kullanılan şekil üzerindeki belirli yerlerdir.
-2. **Birden fazla şekli aynı anda nasıl işleyebilirim?**
-   Üzerinde yineleme yapın `Shapes` Her şekli ayrı ayrı işlemek için çalışma sayfanızın koleksiyonunu oluşturun.
-3. **Aspose.Cells'i kullanmak ücretsiz mi?**
-   Ücretsiz denemeyle başlayabilirsiniz, ancak uzun süreli kullanım için lisans almanız gerekecektir.
-4. **Aspose.Cells'i kullanarak diğer Excel öğelerini düzenleyebilir miyim?**
-   Evet, Aspose.Cells şekillerin ötesinde hücreler, çalışma sayfaları ve veri işleme gibi kapsamlı işlevler sunar.
-5. **Bir hatayla karşılaşırsam ne yapmalıyım?**
-   Sözdizimini kontrol edin ve kütüphane sürümünüzün güncel olduğundan emin olun. Belirli sorunlar için Aspose'un belgelerine veya forumlarına bakın.
+
+**Bağlantı noktaları nelerdir?**  
+Bağlantı noktaları, akış şemaları ve diyagramlarda önemli olan, çizgileri veya okları birbirine bağlamak için kullanılan şekil üzerindeki belirli yerlerdir.
+
+**Birden fazla şekli aynı anda nasıl işleyebilirim?**  
+Üzerinde yineleme yapın `Shapes` Her şekli ayrı ayrı işlemek için çalışma sayfanızın koleksiyonunu oluşturun.
+
+**Aspose.Cells'i kullanmak ücretsiz mi?**  
+Ücretsiz denemeyle başlayabilirsiniz, ancak uzun süreli kullanım için lisans almanız gerekecektir.
+
+**Aspose.Cells'i kullanarak diğer Excel öğelerini düzenleyebilir miyim?**  
+Evet, Aspose.Cells şekillerin ötesinde hücreler, çalışma sayfaları ve veri işleme gibi kapsamlı işlevler sunar.
+
+**Bir hatayla karşılaşırsam ne yapmalıyım?**  
+Sözdizimini kontrol edin ve kütüphane sürümünüzün güncel olduğundan emin olun. Belirli sorunlar için Aspose'un belgelerine veya forumlarına bakın.
+
 ## Kaynaklar
 - [Aspose.Cells .NET Belgeleri](https://reference.aspose.com/cells/net/)
 - [Aspose.Cells .NET'i indirin](https://releases.aspose.com/cells/net/)

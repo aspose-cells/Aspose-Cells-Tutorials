@@ -126,16 +126,21 @@ Ao trabalhar com Aspose.Cells e Java, considere estas dicas:
 Seguindo este guia, você aprendeu a manipular a direção do texto em comentários do Excel usando o Aspose.Cells para Java. Este recurso melhora significativamente a clareza do documento, especialmente em ambientes multilíngues. Explore outras funcionalidades do Aspose.Cells ou integre sua solução com sistemas maiores!
 
 ## Seção de perguntas frequentes
-1. **O que é Aspose.Cells para Java?**
-   - Uma biblioteca que fornece recursos para trabalhar com arquivos do Excel em aplicativos Java.
-2. **Posso alterar a direção do texto em comentários existentes?**
-   - Sim, você pode modificar propriedades de comentários existentes, conforme demonstrado acima.
-3. **Como lidar com arquivos grandes do Excel de forma eficiente?**
-   - Use os recursos de streaming do Aspose.Cells e carregue apenas as partes necessárias do arquivo para economizar memória.
-4. **E se o alinhamento do meu texto não estiver funcionando como esperado?**
-   - Verifique novamente suas configurações de alinhamento, certifique-se de que está usando enumerações corretas e verifique se o objeto de comentário está referenciado corretamente.
-5. **Existe uma maneira de automatizar esse processo para vários arquivos?**
-   - Sim, ao iterar sobre uma coleção de arquivos em Java, aplique essas alterações programaticamente em todos os documentos.
+
+**O que é Aspose.Cells para Java?**  
+Uma biblioteca que fornece recursos para trabalhar com arquivos do Excel em aplicativos Java.
+
+**Posso alterar a direção do texto em comentários existentes?**  
+Sim, você pode modificar propriedades de comentários existentes, conforme demonstrado acima.
+
+**Como lidar com arquivos grandes do Excel de forma eficiente?**  
+Use os recursos de streaming do Aspose.Cells e carregue apenas as partes necessárias do arquivo para economizar memória.
+
+**E se o alinhamento do meu texto não estiver funcionando como esperado?**  
+Verifique novamente suas configurações de alinhamento, certifique-se de que está usando enumerações corretas e verifique se o objeto de comentário está referenciado corretamente.
+
+**Existe uma maneira de automatizar esse processo para vários arquivos?**  
+Sim, ao iterar sobre uma coleção de arquivos em Java, aplique essas alterações programaticamente em todos os documentos.
 
 ## Recursos
 Para obter informações mais detalhadas, visite a documentação oficial do Aspose e explore recursos adicionais:

@@ -126,16 +126,21 @@ Hãy cân nhắc khám phá các tính năng bổ sung như định dạng ô ho
 Sẵn sàng để nâng cao kỹ năng của bạn hơn nữa? Hãy khám phá sâu hơn [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/java/) và hãy thử áp dụng những kỹ thuật này vào dự án của bạn ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Cells for Java được sử dụng để làm gì?**
-   - Đây là một thư viện mạnh mẽ để thao tác với tệp Excel, cho phép các nhà phát triển tạo, sửa đổi và quản lý sổ làm việc theo chương trình.
-2. **Tôi có thể sử dụng Aspose.Cells mà không cần giấy phép không?**
-   - Có, nhưng khả năng có hạn. Cần có giấy phép tạm thời hoặc vĩnh viễn để có quyền truy cập đầy đủ.
-3. **Làm thế nào để thêm dữ liệu vào bảng tính sau khi đã tạo?**
-   - Sử dụng `Worksheet` Và `Cells` các lớp để nhập và xử lý dữ liệu trong trang tính của bạn.
-4. **Aspose.Cells có tương thích với tất cả các phiên bản Excel không?**
-   - Nó hỗ trợ nhiều định dạng Excel, đảm bảo khả năng tương thích giữa các phiên bản khác nhau.
-5. **Một số vấn đề thường gặp khi sử dụng Aspose.Cells là gì?**
-   - Những thách thức phổ biến bao gồm quản lý hiệu quả các tập dữ liệu lớn và cấu hình thiết lập trang chính xác—hãy tham khảo tài liệu để biết mẹo khắc phục sự cố.
+
+**Aspose.Cells for Java được sử dụng để làm gì?**  
+Đây là một thư viện mạnh mẽ để thao tác với tệp Excel, cho phép các nhà phát triển tạo, sửa đổi và quản lý sổ làm việc theo chương trình.
+
+**Tôi có thể sử dụng Aspose.Cells mà không cần giấy phép không?**  
+Có, nhưng khả năng có hạn. Cần có giấy phép tạm thời hoặc vĩnh viễn để có quyền truy cập đầy đủ.
+
+**Làm thế nào để thêm dữ liệu vào bảng tính sau khi đã tạo?**  
+Sử dụng `Worksheet` Và `Cells` các lớp để nhập và xử lý dữ liệu trong trang tính của bạn.
+
+**Aspose.Cells có tương thích với tất cả các phiên bản Excel không?**  
+Nó hỗ trợ nhiều định dạng Excel, đảm bảo khả năng tương thích giữa các phiên bản khác nhau.
+
+**Một số vấn đề thường gặp khi sử dụng Aspose.Cells là gì?**  
+Những thách thức phổ biến bao gồm quản lý hiệu quả các tập dữ liệu lớn và cấu hình thiết lập trang chính xác—hãy tham khảo tài liệu để biết mẹo khắc phục sự cố.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/java/)

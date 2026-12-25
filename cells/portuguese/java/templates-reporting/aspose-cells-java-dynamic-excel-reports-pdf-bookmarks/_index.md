@@ -175,16 +175,21 @@ Este tutorial abordou os principais aspectos do gerenciamento de pastas de traba
 Para explorar mais a fundo, considere explorar recursos mais avançados, como manipulação de gráficos ou estilos personalizados no Aspose.Cells. Pronto para dar o próximo passo? Implemente essas técnicas em seus projetos hoje mesmo!
 
 ## Seção de perguntas frequentes
-1. **Como configuro o Aspose.Cells para Java com Gradle?**
-   - Incluir `implementation 'com.aspose:aspose-cells:25.3'` em seu `build.gradle`.
-2. **Posso usar o Aspose.Cells sem uma licença?**
-   - Sim, mas a saída terá limitações de avaliação. Obtenha uma licença temporária ou completa para funcionalidade irrestrita.
-3. **Como lidar com arquivos grandes do Excel de forma eficiente?**
-   - Processe dados em pedaços menores e aproveite a coleta de lixo do Java para gerenciar o uso de memória de forma eficaz.
-4. **Quais são as melhores práticas para gerenciar planilhas?**
-   - Use nomes significativos e organize suas planilhas logicamente para melhorar a legibilidade e a acessibilidade.
-5. **É possível exportar apenas páginas específicas como PDFs?**
-   - Sim, configurar `PdfSaveOptions` para especificar intervalos de páginas ou marcadores que direcionam para seções específicas da sua pasta de trabalho.
+
+**Como configuro o Aspose.Cells para Java com Gradle?**  
+Incluir `implementation 'com.aspose:aspose-cells:25.3'` em seu `build.gradle`.
+
+**Posso usar o Aspose.Cells sem uma licença?**  
+Sim, mas a saída terá limitações de avaliação. Obtenha uma licença temporária ou completa para funcionalidade irrestrita.
+
+**Como lidar com arquivos grandes do Excel de forma eficiente?**  
+Processe dados em pedaços menores e aproveite a coleta de lixo do Java para gerenciar o uso de memória de forma eficaz.
+
+**Quais são as melhores práticas para gerenciar planilhas?**  
+Use nomes significativos e organize suas planilhas logicamente para melhorar a legibilidade e a acessibilidade.
+
+**É possível exportar apenas páginas específicas como PDFs?**  
+Sim, configurar `PdfSaveOptions` para especificar intervalos de páginas ou marcadores que direcionam para seções específicas da sua pasta de trabalho.
 
 ## Recursos
 - [Documentação do Aspose.Cells](https://reference.aspose.com/cells/java/)

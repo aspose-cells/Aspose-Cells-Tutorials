@@ -179,20 +179,20 @@ Pronti a portare le vostre competenze al livello successivo? Provate a implement
 
 ## Sezione FAQ
 
-1. **Cosa sono le proprietà personalizzate in Excel?**
-   - Le proprietà personalizzate sono elementi di metadati aggiunti a un file Excel per archiviare informazioni aggiuntive rispetto ai dati standard.
-   
-2. **Posso esportare solo proprietà personalizzate specifiche?**
-   - Sì, puoi configurare quali proprietà includere utilizzando `PdfSaveOptions`.
-   
-3. **Aspose.Cells può essere utilizzato gratuitamente a tempo indeterminato?**
-   - È disponibile una versione di prova, ma per ottenere l'accesso completo è necessario acquistare una licenza o richiedere una licenza temporanea.
+**Cosa sono le proprietà personalizzate in Excel?**  
+Le proprietà personalizzate sono elementi di metadati aggiunti a un file Excel per archiviare informazioni aggiuntive rispetto ai dati standard.
 
-4. **Come posso gestire in modo efficiente file Excel di grandi dimensioni con Aspose.Cells?**
-   - Utilizza tecniche di streaming e ottimizza le impostazioni PdfSaveOptions per ottenere prestazioni migliori.
+**Posso esportare solo proprietà personalizzate specifiche?**  
+Sì, puoi configurare quali proprietà includere utilizzando `PdfSaveOptions`.
 
-5. **Dove posso trovare supporto se riscontro problemi?**
-   - Visita il [Forum di Aspose](https://forum.aspose.com/c/cells/9) per l'assistenza alla comunità e ai professionisti.
+**Aspose.Cells può essere utilizzato gratuitamente a tempo indeterminato?**  
+È disponibile una versione di prova, ma per ottenere l'accesso completo è necessario acquistare una licenza o richiedere una licenza temporanea.
+
+**Come posso gestire in modo efficiente file Excel di grandi dimensioni con Aspose.Cells?**  
+Utilizza tecniche di streaming e ottimizza le impostazioni PdfSaveOptions per ottenere prestazioni migliori.
+
+**Dove posso trovare supporto se riscontro problemi?**  
+Visita il [Forum di Aspose](https://forum.aspose.com/c/cells/9) per l'assistenza alla comunità e ai professionisti.
 
 ## Risorse
 

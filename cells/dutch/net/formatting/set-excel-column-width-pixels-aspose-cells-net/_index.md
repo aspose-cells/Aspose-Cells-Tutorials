@@ -153,20 +153,20 @@ Klaar om dieper in Excel-automatisering te duiken? Probeer deze stappen eens in 
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Cells voor .NET?**  
-   Een krachtige bibliotheek voor het programmatisch maken, wijzigen en converteren van Excel-bestanden.
+**Wat is Aspose.Cells voor .NET?**  
+Een krachtige bibliotheek voor het programmatisch maken, wijzigen en converteren van Excel-bestanden.
 
-2. **Kan ik de kolombreedte instellen zonder licentie?**  
-   Ja, maar met beperkingen. Overweeg een tijdelijke of permanente licentie aan te schaffen voor volledige toegang.
+**Kan ik de kolombreedte instellen zonder licentie?**  
+Ja, maar met beperkingen. Overweeg een tijdelijke of permanente licentie aan te schaffen voor volledige toegang.
 
-3. **Hoe zorg ik ervoor dat mijn wijzigingen correct worden opgeslagen?**  
-   Bel altijd de `Save` op uw werkmapobject om wijzigingen te behouden.
+**Hoe zorg ik ervoor dat mijn wijzigingen correct worden opgeslagen?**  
+Bel altijd de `Save` op uw werkmapobject om wijzigingen te behouden.
 
-4. **Wat als het instellen van kolombreedtes in pixels niet werkt?**  
-   Controleer de kolomindex en pixelwaarden nogmaals en zorg ervoor dat ze binnen de geldige bereiken voor uw document vallen.
+**Wat als het instellen van kolombreedtes in pixels niet werkt?**  
+Controleer de kolomindex en pixelwaarden nogmaals en zorg ervoor dat ze binnen de geldige bereiken voor uw document vallen.
 
-5. **Kan ik Aspose.Cells gebruiken met andere programmeertalen?**  
-   Ja, Aspose.Cells ondersteunt meerdere talen, waaronder Java, Python en meer.
+**Kan ik Aspose.Cells gebruiken met andere programmeertalen?**  
+Ja, Aspose.Cells ondersteunt meerdere talen, waaronder Java, Python en meer.
 
 ## Bronnen
 

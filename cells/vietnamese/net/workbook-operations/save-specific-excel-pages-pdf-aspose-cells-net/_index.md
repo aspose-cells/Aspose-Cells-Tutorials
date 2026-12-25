@@ -156,16 +156,21 @@ Bạn đã học cách mở tệp Excel, cấu hình tùy chọn lưu PDF cho c�
 Sẵn sàng áp dụng những kỹ năng này vào thực tế? Hãy thử triển khai giải pháp và xem nó hợp lý hóa quy trình quản lý tài liệu của bạn như thế nào!
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Cells dành cho .NET là gì?**
-   - Đây là thư viện mạnh mẽ để quản lý bảng tính trong .NET, bao gồm mở, sửa đổi và lưu tệp Excel.
-2. **Làm thế nào để chọn trang muốn lưu dưới dạng PDF?**
-   - Sử dụng `PageIndex` Và `PageCount` tính chất của `PdfSaveOptions`.
-3. **Aspose.Cells có thể xử lý các tệp Excel lớn một cách hiệu quả không?**
-   - Có, nhưng việc tối ưu hóa việc sử dụng tài nguyên là rất quan trọng để xử lý hiệu quả các tài liệu lớn.
-4. **Có giới hạn số trang tôi có thể chuyển đổi sang PDF không?**
-   - Thư viện hỗ trợ chuyển đổi bất kỳ phạm vi nào trong giới hạn trang của tài liệu.
-5. **Làm thế nào để bắt đầu sử dụng Aspose.Cells nếu tôi mới làm quen với lập trình .NET?**
-   - Bắt đầu bằng cách cài đặt thư viện và khám phá tài liệu hướng dẫn và ví dụ.
+
+**Aspose.Cells dành cho .NET là gì?**  
+Đây là thư viện mạnh mẽ để quản lý bảng tính trong .NET, bao gồm mở, sửa đổi và lưu tệp Excel.
+
+**Làm thế nào để chọn trang muốn lưu dưới dạng PDF?**  
+Sử dụng `PageIndex` Và `PageCount` tính chất của `PdfSaveOptions`.
+
+**Aspose.Cells có thể xử lý các tệp Excel lớn một cách hiệu quả không?**  
+Có, nhưng việc tối ưu hóa việc sử dụng tài nguyên là rất quan trọng để xử lý hiệu quả các tài liệu lớn.
+
+**Có giới hạn số trang tôi có thể chuyển đổi sang PDF không?**  
+Thư viện hỗ trợ chuyển đổi bất kỳ phạm vi nào trong giới hạn trang của tài liệu.
+
+**Làm thế nào để bắt đầu sử dụng Aspose.Cells nếu tôi mới làm quen với lập trình .NET?**  
+Bắt đầu bằng cách cài đặt thư viện và khám phá tài liệu hướng dẫn và ví dụ.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/)

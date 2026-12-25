@@ -148,16 +148,20 @@ Siap menghadapi tantangan yang lebih besar? Terapkan solusi ini dan lihat bagaim
 
 ## GYIK szekció
 
-1. **Bisakah saya membuka proteksi beberapa lembar sekaligus?**
-   - Ya, lewati saja `WorksheetCollection` untuk mengakses dan membuka perlindungan setiap lembar satu per satu.
-2. **Apa yang terjadi jika kata sandinya salah?**
-   - Pengecualian akan terjadi; tangani skenario ini dengan logika penanganan kesalahan yang tepat.
-3. **Dapatkah saya melindungi lembar kerja lagi setelah proteksinya dihilangkan?**
-   - Tentu saja! Gunakan `worksheet.protect("password")` untuk menerapkan kembali perlindungan.
-4. **Dapatkah saya menggunakan Aspose.Cells tanpa membeli lisensi untuk tujuan komersial?**
-   - Lisensi sementara atau yang dibeli diperlukan untuk penggunaan komersial di luar periode evaluasi.
-5. **Apa saja tantangan integrasi umum dengan Aspose.Cells?**
-   - Menangani file besar secara efisien dan memastikan kompatibilitas di berbagai versi Excel dapat menjadi tantangan, tetapi dapat dikelola dengan praktik terbaik yang diterapkan.
+**Bisakah saya membuka proteksi beberapa lembar sekaligus?**  
+Ya, lewati saja `WorksheetCollection` untuk mengakses dan membuka perlindungan setiap lembar satu per satu.
+
+**Apa yang terjadi jika kata sandinya salah?**  
+Pengecualian akan terjadi; tangani skenario ini dengan logika penanganan kesalahan yang tepat.
+
+**Dapatkah saya melindungi lembar kerja lagi setelah proteksinya dihilangkan?**  
+Tentu saja! Gunakan `worksheet.protect("password")` untuk menerapkan kembali perlindungan.
+
+**Dapatkah saya menggunakan Aspose.Cells tanpa membeli lisensi untuk tujuan komersial?**  
+Lisensi sementara atau yang dibeli diperlukan untuk penggunaan komersial di luar periode evaluasi.
+
+**Apa saja tantangan integrasi umum dengan Aspose.Cells?**  
+Menangani file besar secara efisien dan memastikan kompatibilitas di berbagai versi Excel dapat menjadi tantangan, tetapi dapat dikelola dengan praktik terbaik yang diterapkan.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

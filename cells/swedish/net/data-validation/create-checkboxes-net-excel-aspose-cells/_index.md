@@ -113,16 +113,21 @@ den här guiden utforskade vi hur du kan förbättra dina Excel-filer med intera
 **Nästa steg**Experimentera genom att lägga till andra typer av kontroller eller utforska avancerade funktioner i Aspose.Cells för att ytterligare förbättra dina projekt.
 
 ## FAQ-sektion
-1. **Hur installerar jag Aspose.Cells för ett .NET Core-projekt?**
-   - Använd `.NET CLI` kommando: `dotnet add package Aspose.Cells`.
-2. **Kan jag länka flera celler till en kryssruta?**
-   - Även om du inte kan länka flera celler direkt kan du använda VBA eller skript för att uppnå liknande funktionalitet.
-3. **Vad händer om min kryssruta inte visas i Excel?**
-   - Kontrollera att ditt kalkylbladsindex är korrekt och se till att måtten är synliga inom kalkylbladets synliga område.
-4. **Finns det en gräns för hur många kryssrutor jag kan lägga till?**
-   - Det finns inga uttryckliga gränser, men prestandan kan försämras med överdrivna kontroller; hantera resurser klokt.
-5. **Kan Aspose.Cells för .NET fungera offline?**
-   - Ja, när det är installerat och licensierat kan du använda det utan internetanslutning.
+
+**Hur installerar jag Aspose.Cells för ett .NET Core-projekt?**  
+Använd `.NET CLI` kommando: `dotnet add package Aspose.Cells`.
+
+**Kan jag länka flera celler till en kryssruta?**  
+Även om du inte kan länka flera celler direkt kan du använda VBA eller skript för att uppnå liknande funktionalitet.
+
+**Vad händer om min kryssruta inte visas i Excel?**  
+Kontrollera att ditt kalkylbladsindex är korrekt och se till att måtten är synliga inom kalkylbladets synliga område.
+
+**Finns det en gräns för hur många kryssrutor jag kan lägga till?**  
+Det finns inga uttryckliga gränser, men prestandan kan försämras med överdrivna kontroller; hantera resurser klokt.
+
+**Kan Aspose.Cells för .NET fungera offline?**  
+Ja, när det är installerat och licensierat kan du använda det utan internetanslutning.
 
 ## Resurser
 - [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/)

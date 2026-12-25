@@ -166,20 +166,20 @@ Bu çözümleri projelerinize uygulamaktan çekinmeyin ve otomatik veri doğrula
 
 ## SSS Bölümü
 
-1. **Aspose.Cells for .NET'i nasıl kurarım?**
-   - Yukarıda gösterildiği gibi .NET CLI veya Paket Yöneticisini kullanın.
+**Aspose.Cells for .NET'i nasıl kurarım?**  
+Yukarıda gösterildiği gibi .NET CLI veya Paket Yöneticisini kullanın.
 
-2. **Aspose.Cells için lisanslama seçenekleri nelerdir?**
-   - Seçenekler arasında ücretsiz deneme, geçici lisans ve uzun süreli kullanım için satın alma yer alıyor.
+**Aspose.Cells için lisanslama seçenekleri nelerdir?**  
+Seçenekler arasında ücretsiz deneme, geçici lisans ve uzun süreli kullanım için satın alma yer alıyor.
 
-3. **Başka bir yazılımla oluşturulan Excel dosyalarındaki verileri doğrulayabilir miyim?**
-   - Evet, Aspose.Cells çeşitli Excel formatlarını destekler.
+**Başka bir yazılımla oluşturulan Excel dosyalarındaki verileri doğrulayabilir miyim?**  
+Evet, Aspose.Cells çeşitli Excel formatlarını destekler.
 
-4. **Birden fazla hücre için doğrulama kontrollerini aynı anda otomatikleştirmek mümkün müdür?**
-   - Bu eğitim tek hücrelere odaklansa da, mantığı birden fazla hücreyi ve doğrulamayı işleyecek şekilde genişletebilirsiniz.
+**Birden fazla hücre için doğrulama kontrollerini aynı anda otomatikleştirmek mümkün müdür?**  
+Bu eğitim tek hücrelere odaklansa da, mantığı birden fazla hücreyi ve doğrulamayı işleyecek şekilde genişletebilirsiniz.
 
-5. **Veri doğrulamasındaki hataları nasıl giderebilirim?**
-   - Excel dosyanızda doğru doğrulama kurallarının ayarlandığından emin olun ve kodunuzun mantıksal tutarlılığını iki kez kontrol edin.
+**Veri doğrulamasındaki hataları nasıl giderebilirim?**  
+Excel dosyanızda doğru doğrulama kurallarının ayarlandığından emin olun ve kodunuzun mantıksal tutarlılığını iki kez kontrol edin.
 
 ## Kaynaklar
 

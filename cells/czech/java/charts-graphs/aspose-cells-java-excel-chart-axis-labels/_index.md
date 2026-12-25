@@ -135,16 +135,21 @@ ArrayList<String> lstLabels = ch.getCategoryAxis().getAxisLabels();
 Nyní máte kompletní, připravenou metodu pro **zpracování velkých souborů Excel** a extrahování popisků os grafů pomocí Aspose.Cells pro Java. Od načtení sešitu po čtení popisků po výpočtu grafu jsou pokryty všechny kroky. Klidně experimentujte s dalšími typy grafů, sekundárními osami nebo vlastním formátováním při integraci do vašich aplikací.
 
 ## Sekce FAQ
-1. **Jak efektivně zpracovávat velké soubory Excel?**  
-   - Zvažte rozdělení zpracování na menší úkoly, použijte streamingové API a explicitně uvolňujte objekty.  
-2. **Mohu použít Aspose.Cells s jinými programovacími jazyky?**  
-   - Ano, Aspose poskytuje knihovny pro .NET, C++, Python a další.  
-3. **Co když má můj graf více os?**  
-   - Přistupujte k jednotlivým osám pomocí metod jako `getSecondaryCategoryAxis()`.  
-4. **Jak mohu formátovat získané popisky?**  
-   - Použijte formátovací API Aspose.Cells po získání řetězců popisků.  
-5. **Existuje podpora 3D grafů?**  
-   - Ano, Aspose.Cells podporuje typy 3D grafů; extrahování os funguje podobně.
+
+**Jak efektivně zpracovávat velké soubory Excel?**  
+Zvažte rozdělení zpracování na menší úkoly, použijte streamingové API a explicitně uvolňujte objekty.  
+
+**Mohu použít Aspose.Cells s jinými programovacími jazyky?**  
+Ano, Aspose poskytuje knihovny pro .NET, C++, Python a další.  
+
+**Co když má můj graf více os?**  
+Přistupujte k jednotlivým osám pomocí metod jako `getSecondaryCategoryAxis()`.  
+
+**Jak mohu formátovat získané popisky?**  
+Použijte formátovací API Aspose.Cells po získání řetězců popisků.  
+
+**Existuje podpora 3D grafů?**  
+Ano, Aspose.Cells podporuje typy 3D grafů; extrahování os funguje podobně.
 
 ## Často kladené otázky
 **Q: Funguje tento přístup s pracovněmi sešity chráněnými heslem?**  

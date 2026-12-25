@@ -135,20 +135,21 @@ In deze handleiding hebt u geleerd hoe u de kleuren van werkbladtabbladen instel
 De volgende stappen omvatten het experimenteren met andere functies van Aspose.Cells of het integreren ervan in grotere dataverwerkingsworkflows. Probeer deze concepten in uw projecten te implementeren en zie het verschil dat ze maken!
 
 ## FAQ-sectie
-1. **Kan ik deze methode op alle versies van Excel gebruiken?**
-   - Ja, Aspose.Cells ondersteunt verschillende Excel-formaten.
 
-2. **Hoe wijzig ik de tabbladkleuren van meerdere werkbladen tegelijk?**
-   - Loop door elk werkblad met behulp van `workbook.getWorksheets()` en de kleurinstellingen individueel toepassen.
+**Kan ik deze methode op alle versies van Excel gebruiken?**  
+Ja, Aspose.Cells ondersteunt verschillende Excel-formaten.
 
-3. **Zit er een limiet aan het aantal tabbladen dat ik kan inkleuren?**
-   - De beperking hangt vooral af van de bronnen van uw systeem en niet zozeer van Aspose.Cells zelf.
+**Hoe wijzig ik de tabbladkleuren van meerdere werkbladen tegelijk?**  
+Loop door elk werkblad met behulp van `workbook.getWorksheets()` en de kleurinstellingen individueel toepassen.
 
-4. **Welke andere aanpassingsopties zijn er beschikbaar voor werkbladen?**
-   - Naast tabbladkleuren kunt u met Aspose.Cells ook lettertypen, stijlen en meer aanpassen.
+**Zit er een limiet aan het aantal tabbladen dat ik kan inkleuren?**  
+De beperking hangt vooral af van de bronnen van uw systeem en niet zozeer van Aspose.Cells zelf.
 
-5. **Hoe ga ik om met uitzonderingen tijdens bestandsbewerkingen?**
-   - Implementeer try-catch-blokken in uw code om potentiële fouten op een elegante manier te beheren.
+**Welke andere aanpassingsopties zijn er beschikbaar voor werkbladen?**  
+Naast tabbladkleuren kunt u met Aspose.Cells ook lettertypen, stijlen en meer aanpassen.
+
+**Hoe ga ik om met uitzonderingen tijdens bestandsbewerkingen?**  
+Implementeer try-catch-blokken in uw code om potentiële fouten op een elegante manier te beheren.
 
 ## Bronnen
 - [Aspose.Cells-documentatie](https://reference.aspose.com/cells/java/)

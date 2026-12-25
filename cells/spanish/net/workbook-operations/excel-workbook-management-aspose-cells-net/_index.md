@@ -127,16 +127,21 @@ En este tutorial, aprendió a administrar directorios y a crear, manipular y gua
 **Próximos pasos**:Experimente con funcionalidades adicionales como la creación de gráficos o tablas dinámicas para mejorar aún más sus soluciones de automatización de Excel.
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo manejo conjuntos de datos grandes con Aspose.Cells?**
-   - Utilice API de transmisión y optimice el uso de la memoria cargando datos en fragmentos cuando sea posible.
-2. **¿Puedo personalizar ampliamente el formato de celda?**
-   - Sí, Aspose.Cells ofrece un conjunto completo de opciones de estilo para adaptar sus hojas de Excel.
-3. **¿Es necesario tener instalado Microsoft Office para Aspose.Cells?**
-   - No, Aspose.Cells es independiente y no requiere que Microsoft Office esté instalado en la máquina.
-4. **¿Cómo puedo aportar comentarios o informar errores?**
-   - Visita el [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9) Para asistencia y solicitudes de funciones.
-5. **¿Cuáles son algunos errores comunes al guardar archivos de Excel?**
-   - Asegúrese de que las rutas de archivos sean válidas y maneje las excepciones relacionadas con el espacio en disco o los permisos durante la operación de guardado.
+
+**¿Cómo manejo conjuntos de datos grandes con Aspose.Cells?**  
+Utilice API de transmisión y optimice el uso de la memoria cargando datos en fragmentos cuando sea posible.
+
+**¿Puedo personalizar ampliamente el formato de celda?**  
+Sí, Aspose.Cells ofrece un conjunto completo de opciones de estilo para adaptar sus hojas de Excel.
+
+**¿Es necesario tener instalado Microsoft Office para Aspose.Cells?**  
+No, Aspose.Cells es independiente y no requiere que Microsoft Office esté instalado en la máquina.
+
+**¿Cómo puedo aportar comentarios o informar errores?**  
+Visita el [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9) Para asistencia y solicitudes de funciones.
+
+**¿Cuáles son algunos errores comunes al guardar archivos de Excel?**  
+Asegúrese de que las rutas de archivos sean válidas y maneje las excepciones relacionadas con el espacio en disco o los permisos durante la operación de guardado.
 
 ## Recursos
 - **Documentación**: [Documentación de Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

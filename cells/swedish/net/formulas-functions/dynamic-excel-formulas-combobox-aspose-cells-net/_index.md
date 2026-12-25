@@ -146,16 +146,21 @@ Optimera prestandan när du använder Aspose.Cells i .NET:
 Du har lärt dig hur du skapar namngivna områden, lägger till kombinationsrutor länkade till dessa områden, fyller celler med data, skapar dynamiska formler och konfigurerar diagram med Aspose.Cells för .NET. Dessa funktioner förbättrar interaktiviteten och effektiviteten i dina Excel-rapporter. Utforska ytterligare funktioner som villkorsstyrd formatering eller pivottabeller för att ytterligare berika dina applikationer.
 
 ## FAQ-sektion
-1. **Vad är Aspose.Cells för .NET?** 
-   Ett bibliotek som gör det möjligt för utvecklare att skapa, ändra och hantera Excel-filer programmatiskt.
-2. **Hur installerar jag Aspose.Cells för .NET?**
-   Använd .NET CLI eller pakethanteraren som visas ovan.
-3. **Kan jag använda Aspose.Cells utan licens?**
-   Ja, men med begränsningar. Skaffa en tillfällig licens för full funktionalitet.
-4. **Vad är dynamiska formler?**
-   Formler som justeras automatiskt baserat på användarinmatningar eller dataändringar.
-5. **Hur länkar jag en ComboBox till ett namngivet område i Excel med hjälp av Aspose.Cells?**
-   Ställ in `InputRange` egenskapen för ComboBox till namnet på ditt intervall, som visas ovan.
+
+**Vad är Aspose.Cells för .NET?**  
+Ett bibliotek som gör det möjligt för utvecklare att skapa, ändra och hantera Excel-filer programmatiskt.
+
+**Hur installerar jag Aspose.Cells för .NET?**  
+Använd .NET CLI eller pakethanteraren som visas ovan.
+
+**Kan jag använda Aspose.Cells utan licens?**  
+Ja, men med begränsningar. Skaffa en tillfällig licens för full funktionalitet.
+
+**Vad är dynamiska formler?**  
+Formler som justeras automatiskt baserat på användarinmatningar eller dataändringar.
+
+**Hur länkar jag en ComboBox till ett namngivet område i Excel med hjälp av Aspose.Cells?**  
+Ställ in `InputRange` egenskapen för ComboBox till namnet på ditt intervall, som visas ovan.
 
 ## Resurser
 - [Aspose.Cells för .NET-dokumentation](https://reference.aspose.com/cells/net/)

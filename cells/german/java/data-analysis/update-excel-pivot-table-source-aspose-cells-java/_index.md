@@ -174,16 +174,21 @@ Das Ändern von PivotTable-Quelldaten mit Aspose.Cells kann in verschiedenen rea
 In dieser Anleitung haben Sie gelernt, wie Sie die Quelldaten einer Pivot-Tabelle ändern können mit **Aspose.Cells für Java**Dieser Ansatz stellt sicher, dass alle Konfigurationen beim Aktualisieren des zugrunde liegenden Datensatzes erhalten bleiben. Experimentieren Sie zur weiteren Erkundung mit anderen Funktionen von Aspose.Cells, um dessen Möglichkeiten in Ihren Projekten voll auszuschöpfen.
 
 ## FAQ-Bereich
-1. **Was ist Aspose.Cells?**
-   - Aspose.Cells für Java ist eine Bibliothek zum programmgesteuerten Verwalten von Excel-Dateien, ohne dass Microsoft Office installiert sein muss.
-2. **Kann ich mehrere Pivot-Tabellen gleichzeitig aktualisieren?**
-   - Ja, iterieren Sie über Arbeitsblätter und wenden Sie bei Bedarf Änderungen auf jede Pivot-Tabelle an.
-3. **Wie gehe ich mit Ausnahmen beim Speichern der Datei um?**
-   - Verwenden Sie Try-Catch-Blöcke, um alle E/A- oder formatbezogenen Ausnahmen während des Speichervorgangs zu verwalten.
-4. **Was sind benannte Bereiche in Excel?**
-   - Mit benannten Bereichen können Sie eine Beschriftung für eine bestimmte Zelle oder einen Zellbereich definieren, wodurch Ihre Formeln und Funktionen lesbarer werden.
-5. **Ist die Nutzung von Aspose.Cells kostenlos?**
-   - Es steht zwar eine kostenlose Testversion zur Verfügung, für den vollen Funktionsumfang ist jedoch der Kauf einer Lizenz erforderlich.
+
+**Was ist Aspose.Cells?**  
+Aspose.Cells für Java ist eine Bibliothek zum programmgesteuerten Verwalten von Excel-Dateien, ohne dass Microsoft Office installiert sein muss.
+
+**Kann ich mehrere Pivot-Tabellen gleichzeitig aktualisieren?**  
+Ja, iterieren Sie über Arbeitsblätter und wenden Sie bei Bedarf Änderungen auf jede Pivot-Tabelle an.
+
+**Wie gehe ich mit Ausnahmen beim Speichern der Datei um?**  
+Verwenden Sie Try-Catch-Blöcke, um alle E/A- oder formatbezogenen Ausnahmen während des Speichervorgangs zu verwalten.
+
+**Was sind benannte Bereiche in Excel?**  
+Mit benannten Bereichen können Sie eine Beschriftung für eine bestimmte Zelle oder einen Zellbereich definieren, wodurch Ihre Formeln und Funktionen lesbarer werden.
+
+**Ist die Nutzung von Aspose.Cells kostenlos?**  
+Es steht zwar eine kostenlose Testversion zur Verfügung, für den vollen Funktionsumfang ist jedoch der Kauf einer Lizenz erforderlich.
 
 ## Ressourcen
 - [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/java/)

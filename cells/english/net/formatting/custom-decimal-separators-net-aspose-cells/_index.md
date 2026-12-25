@@ -128,16 +128,20 @@ Customizing decimal and group separators using Aspose.Cells for .NET is a powerf
 
 ## FAQ Section
 
-1. **Can I change separators after creating a workbook?**
-   - Yes, settings can be modified at any time before saving the file.
-2. **What formats are supported for decimal and group separators?**
-   - Most common characters like periods, commas, and spaces are supported, depending on regional requirements.
-3. **How do I handle large Excel files efficiently?**
-   - Utilize Aspose.Cells' memory optimization features and process data in chunks if necessary.
-4. **Are there limitations to using a temporary license for development?**
-   - Temporary licenses allow full feature access but expire after 30 days; renewal or purchase is required for continued use.
-5. **Can I integrate this solution with other .NET applications?**
-   - Absolutely, Aspose.Cells integrates seamlessly within any .NET-based application.
+**Can I change separators after creating a workbook?**  
+Yes, settings can be modified at any time before saving the file.
+
+**What formats are supported for decimal and group separators?**  
+Most common characters like periods, commas, and spaces are supported, depending on regional requirements.
+
+**How do I handle large Excel files efficiently?**  
+Utilize Aspose.Cells' memory optimization features and process data in chunks if necessary.
+
+**Are there limitations to using a temporary license for development?**  
+Temporary licenses allow full feature access but expire after 30 days; renewal or purchase is required for continued use.
+
+**Can I integrate this solution with other .NET applications?**  
+Absolutely, Aspose.Cells integrates seamlessly within any .NET-based application.
 
 ## Resources
 - [Aspose.Cells Documentation](https://reference.aspose.com/cells/net/)

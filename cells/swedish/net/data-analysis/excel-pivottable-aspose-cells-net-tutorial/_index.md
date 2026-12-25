@@ -161,16 +161,21 @@ Du har lärt dig hur du använder Aspose.Cells för .NET för att hantera pivott
 **Uppmaning till handling:** Implementera den här lösningen i ditt nästa projekt och omvandla dina Excel-arbetsflöden!
 
 ## FAQ-sektion
-1. **Hur installerar jag Aspose.Cells för .NET?**
-   - Använd NuGet-pakethanteraren eller .NET CLI-kommandot enligt beskrivningen ovan.
-2. **Kan jag använda Aspose.Cells utan licens?**
-   - Ja, börja med en gratis provperiod för att utvärdera funktioner.
-3. **Vad är skillnaden mellan totalsummor och delsummor i pivottabeller?**
-   - Totalsummor ger en övergripande sammanfattning för alla datarader, medan delsummor ger sammanfattningar på olika nivåer inom din datahierarki.
-4. **Är det möjligt att automatisera Excel-uppgifter med hjälp av Aspose.Cells?**
-   - Absolut! Aspose.Cells erbjuder omfattande automatiseringsfunktioner i Excel-arbetsböcker.
-5. **Var kan jag hitta fler resurser om Aspose.Cells?**
-   - Utforska [officiell dokumentation](https://reference.aspose.com/cells/net/) och stödforum för vidare vägledning.
+
+**Hur installerar jag Aspose.Cells för .NET?**  
+Använd NuGet-pakethanteraren eller .NET CLI-kommandot enligt beskrivningen ovan.
+
+**Kan jag använda Aspose.Cells utan licens?**  
+Ja, börja med en gratis provperiod för att utvärdera funktioner.
+
+**Vad är skillnaden mellan totalsummor och delsummor i pivottabeller?**  
+Totalsummor ger en övergripande sammanfattning för alla datarader, medan delsummor ger sammanfattningar på olika nivåer inom din datahierarki.
+
+**Är det möjligt att automatisera Excel-uppgifter med hjälp av Aspose.Cells?**  
+Absolut! Aspose.Cells erbjuder omfattande automatiseringsfunktioner i Excel-arbetsböcker.
+
+**Var kan jag hitta fler resurser om Aspose.Cells?**  
+Utforska [officiell dokumentation](https://reference.aspose.com/cells/net/) och stödforum för vidare vägledning.
 
 ## Resurser
 - Dokumentation: [Aspose.Cells .NET API-referens](https://reference.aspose.com/cells/net/)

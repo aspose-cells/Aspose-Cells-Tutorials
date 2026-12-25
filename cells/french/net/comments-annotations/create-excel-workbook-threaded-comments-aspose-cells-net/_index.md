@@ -120,16 +120,20 @@ Pour une exploration plus approfondie, explorez les fonctionnalités plus avanc�
 
 ## Section FAQ
 
-1. **Puis-je utiliser Aspose.Cells sans licence ?**
-   - Oui, mais avec certaines limitations. Envisagez de demander une licence temporaire ou complète pour bénéficier de toutes les fonctionnalités.
-2. **Quels sont les principaux avantages de l’utilisation de commentaires en fil de discussion ?**
-   - Les commentaires en fil de discussion permettent à plusieurs utilisateurs d'ajouter des notes et des commentaires sur des cellules spécifiques sans écraser les entrées des autres.
-3. **Comment gérer des fichiers Excel volumineux avec Aspose.Cells ?**
-   - Utilisez des stratégies de traitement par lots et de gestion de la mémoire pour gérer efficacement l’utilisation des ressources.
-4. **Existe-t-il des alternatives à Aspose.Cells pour .NET ?**
-   - Bien qu'il existe d'autres bibliothèques, Aspose.Cells est connue pour son vaste ensemble de fonctionnalités et ses performances robustes.
-5. **Puis-je personnaliser l’apparence des commentaires ?**
-   - Oui, vous pouvez utiliser des fonctionnalités supplémentaires dans Aspose.Cells pour formater et styliser les commentaires selon vos besoins.
+**Puis-je utiliser Aspose.Cells sans licence ?**  
+Oui, mais avec certaines limitations. Envisagez de demander une licence temporaire ou complète pour bénéficier de toutes les fonctionnalités.
+
+**Quels sont les principaux avantages de l’utilisation de commentaires en fil de discussion ?**  
+Les commentaires en fil de discussion permettent à plusieurs utilisateurs d'ajouter des notes et des commentaires sur des cellules spécifiques sans écraser les entrées des autres.
+
+**Comment gérer des fichiers Excel volumineux avec Aspose.Cells ?**  
+Utilisez des stratégies de traitement par lots et de gestion de la mémoire pour gérer efficacement l’utilisation des ressources.
+
+**Existe-t-il des alternatives à Aspose.Cells pour .NET ?**  
+Bien qu'il existe d'autres bibliothèques, Aspose.Cells est connue pour son vaste ensemble de fonctionnalités et ses performances robustes.
+
+**Puis-je personnaliser l’apparence des commentaires ?**  
+Oui, vous pouvez utiliser des fonctionnalités supplémentaires dans Aspose.Cells pour formater et styliser les commentaires selon vos besoins.
 
 ## Ressources
 - **Documentation**: [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/)

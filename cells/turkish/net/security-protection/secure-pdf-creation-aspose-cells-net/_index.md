@@ -121,16 +121,22 @@ Bu eğitimde, parola koruması ayarlayarak ve güvenlik izinlerini yapılandıra
 Sonraki adımlar arasında Aspose.Cells'in diğer özelliklerini keşfetmek veya mevcut belge yönetim sistemlerinize entegre etmek yer alıyor.
 **Harekete Geçme Çağrısı:** PDF belgelerinizin güvenliğini artırmak için bugün bu teknikleri uygulamaya başlayın!
 ## SSS Bölümü
-1. **Aspose.Cells için geçici lisans nasıl ayarlarım?**
-   - Ziyaret etmek [Aspose'nin geçici lisans sayfası](https://purchase.aspose.com/temporary-license/) ve verilen talimatları izleyin.
-2. **Lisans satın almadan Aspose.Cells'i kullanabilir miyim?**
-   - Evet, ücretsiz deneme sürümüyle deneyebilirsiniz. [yayın sayfası](https://releases.aspose.com/cells/net/).
-3. **.NET sürümleriyle uyumluluk sorunlarıyla karşılaşırsam ne olur?**
-   - Aspose.Cells'in en son sürümünü yüklediğinizden emin olun ve kontrol edin [Aspose belgeleri](https://reference.aspose.com/cells/net/) Belirli uyumluluk notları için.
-4. **Aspose.Cells kullanırken belge boyutunda herhangi bir sınırlama var mı?**
-   - Aspose.Cells büyük dosyaları desteklese de "Performans Hususları" bölümünde tartışıldığı gibi performans hususlarını göz önünde bulundurun.
-5. **Aspose.Cells'i CRM gibi diğer sistemlerle nasıl entegre edebilirim?**
-   - Sorunsuz veri işleme için güvenli belge oluşturmayı otomatikleştirmek ve mevcut iş akışlarınıza entegre etmek amacıyla Aspose.Cells API'sini kullanın.
+
+**Aspose.Cells için geçici lisans nasıl ayarlarım?**  
+Ziyaret etmek [Aspose'nin geçici lisans sayfası](https://purchase.aspose.com/temporary-license/) ve verilen talimatları izleyin.
+
+**Lisans satın almadan Aspose.Cells'i kullanabilir miyim?**  
+Evet, ücretsiz deneme sürümüyle deneyebilirsiniz. [yayın sayfası](https://releases.aspose.com/cells/net/).
+
+**.NET sürümleriyle uyumluluk sorunlarıyla karşılaşırsam ne olur?**  
+Aspose.Cells'in en son sürümünü yüklediğinizden emin olun ve kontrol edin [Aspose belgeleri](https://reference.aspose.com/cells/net/) Belirli uyumluluk notları için.
+
+**Aspose.Cells kullanırken belge boyutunda herhangi bir sınırlama var mı?**  
+Aspose.Cells büyük dosyaları desteklese de "Performans Hususları" bölümünde tartışıldığı gibi performans hususlarını göz önünde bulundurun.
+
+**Aspose.Cells'i CRM gibi diğer sistemlerle nasıl entegre edebilirim?**  
+Sorunsuz veri işleme için güvenli belge oluşturmayı otomatikleştirmek ve mevcut iş akışlarınıza entegre etmek amacıyla Aspose.Cells API'sini kullanın.
+
 ## Kaynaklar
 - **Belgeler:** [Aspose.Cells .NET Belgeleri](https://reference.aspose.com/cells/net/)
 - **İndirmek:** [Aspose.Cells Sürümleri](https://releases.aspose.com/cells/net/)

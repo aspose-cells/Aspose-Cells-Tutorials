@@ -123,16 +123,21 @@ Kami telah mempelajari bagaimana Java Aspose.Cells menyederhanakan penanganan fi
 Cobalah menerapkan solusi ini hari ini dan sederhanakan proses impor data Anda!
 
 ## GYIK szekció
-1. **Bagaimana jika berkas CSV saya tidak dimuat dengan benar?**
-   - Biztosítsa `setMultiEncoded(true)` digunakan jika berkas berisi beberapa penyandian.
-2. **Bisakah saya menangani format file yang berbeda dengan Aspose.Cells?**
-   - Ya, Aspose.Cells mendukung berbagai format termasuk XLSX, CSV, dan banyak lagi.
-3. **Apakah ada perbedaan kinerja antara penggunaan TxtLoadOptions untuk file penyandian tunggal vs. multi-pengodean?**
-   - Opsi multi-kode mungkin sedikit meningkatkan waktu pemrosesan karena deteksi pengkodean tambahan tetapi diperlukan untuk interpretasi data yang benar.
-4. **Használhatom az Aspose.Cells-t licenc nélkül?**
-   - Uji coba gratis tersedia, dan Anda juga dapat mengajukan permohonan lisensi sementara.
-5. **Di mana saya dapat menemukan lebih banyak contoh penggunaan Aspose.Cells dengan Java?**
-   - Látogassa meg a [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/) dan menjelajahi berbagai contoh kode.
+
+**Bagaimana jika berkas CSV saya tidak dimuat dengan benar?**  
+Biztosítsa `setMultiEncoded(true)` digunakan jika berkas berisi beberapa penyandian.
+
+**Bisakah saya menangani format file yang berbeda dengan Aspose.Cells?**  
+Ya, Aspose.Cells mendukung berbagai format termasuk XLSX, CSV, dan banyak lagi.
+
+**Apakah ada perbedaan kinerja antara penggunaan TxtLoadOptions untuk file penyandian tunggal vs. multi-pengodean?**  
+Opsi multi-kode mungkin sedikit meningkatkan waktu pemrosesan karena deteksi pengkodean tambahan tetapi diperlukan untuk interpretasi data yang benar.
+
+**Használhatom az Aspose.Cells-t licenc nélkül?**  
+Uji coba gratis tersedia, dan Anda juga dapat mengajukan permohonan lisensi sementara.
+
+**Di mana saya dapat menemukan lebih banyak contoh penggunaan Aspose.Cells dengan Java?**  
+Látogassa meg a [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/) dan menjelajahi berbagai contoh kode.
 
 ## Erőforrás
 - **Dokumentáció**: [Referensi API Java Aspose.Cells](https://reference.aspose.com/cells/java/)

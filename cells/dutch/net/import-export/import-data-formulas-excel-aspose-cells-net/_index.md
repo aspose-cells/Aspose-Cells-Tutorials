@@ -178,16 +178,20 @@ Je hebt nu geleerd hoe je gegevens met formules kunt importeren in Excel-werkbla
 
 ## FAQ-sectie
 
-1. **Hoe ga ik om met grote datasets?**
-   - Gebruik batchverwerking om het geheugengebruik efficiënt te beheren.
-2. **Kunnen formules dynamisch worden toegepast op meerdere bladen?**
-   - Ja, zorg voor de juiste referenties bij het definiëren van formules.
-3. **Wat moet ik doen als de syntaxis van mijn formule na het importeren onjuist is?**
-   - Verifieer uw `ImportTableOptions` instellingen en formulereeksen op fouten.
-4. **Zit er een limiet aan het aantal formules dat ik kan importeren?**
-   - De prestaties kunnen afnemen bij overmatige formules. Optimaliseer waar mogelijk.
-5. **Hoe los ik importproblemen op?**
-   - Controleer de logboeken en zorg ervoor dat de gegevenstypen overeenkomen met de verwachte indelingen in Aspose.Cells.
+**Hoe ga ik om met grote datasets?**  
+Gebruik batchverwerking om het geheugengebruik efficiënt te beheren.
+
+**Kunnen formules dynamisch worden toegepast op meerdere bladen?**  
+Ja, zorg voor de juiste referenties bij het definiëren van formules.
+
+**Wat moet ik doen als de syntaxis van mijn formule na het importeren onjuist is?**  
+Verifieer uw `ImportTableOptions` instellingen en formulereeksen op fouten.
+
+**Zit er een limiet aan het aantal formules dat ik kan importeren?**  
+De prestaties kunnen afnemen bij overmatige formules. Optimaliseer waar mogelijk.
+
+**Hoe los ik importproblemen op?**  
+Controleer de logboeken en zorg ervoor dat de gegevenstypen overeenkomen met de verwachte indelingen in Aspose.Cells.
 
 ## Bronnen
 

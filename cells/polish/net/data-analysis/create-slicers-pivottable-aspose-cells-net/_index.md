@@ -162,20 +162,20 @@ Gotowy do wdrożenia tego, czego się nauczyłeś? Zacznij od wypróbowania dost
 
 ## Sekcja FAQ
 
-1. **Czym jest slicer w programie Excel?**
-   - Narzędzie do filtrowania danych zapewnia interaktywny sposób filtrowania danych w tabelach przestawnych, umożliwiając użytkownikom szybką segmentację zestawów danych wizualnie.
+**Czym jest slicer w programie Excel?**  
+Narzędzie do filtrowania danych zapewnia interaktywny sposób filtrowania danych w tabelach przestawnych, umożliwiając użytkownikom szybką segmentację zestawów danych wizualnie.
 
-2. **Czy mogę używać Aspose.Cells z .NET Core?**
-   - Tak, Aspose.Cells obsługuje zarówno środowiska .NET Framework, jak i .NET Core.
+**Czy mogę używać Aspose.Cells z .NET Core?**  
+Tak, Aspose.Cells obsługuje zarówno środowiska .NET Framework, jak i .NET Core.
 
-3. **Jak uzyskać bezpłatną licencję próbną na Aspose.Cells?**
-   - Odwiedź [Strona internetowa Aspose](https://releases.aspose.com/cells/net/) aby pobrać wersję próbną lub poprosić o licencję tymczasową.
+**Jak uzyskać bezpłatną licencję próbną na Aspose.Cells?**  
+Odwiedź [Strona internetowa Aspose](https://releases.aspose.com/cells/net/) aby pobrać wersję próbną lub poprosić o licencję tymczasową.
 
-4. **Jakie są ograniczenia korzystania z bezpłatnego okresu próbnego?**
-   - Bezpłatna wersja próbna może mieć ograniczenia dotyczące funkcji i rozmiaru pliku, które można odblokować po zakupieniu licencji.
+**Jakie są ograniczenia korzystania z bezpłatnego okresu próbnego?**  
+Bezpłatna wersja próbna może mieć ograniczenia dotyczące funkcji i rozmiaru pliku, które można odblokować po zakupieniu licencji.
 
-5. **Czy slicery mogą wydajnie obsługiwać duże zbiory danych w Aspose.Cells?**
-   - Tak, ale wydajność zależy od złożoności zestawu danych. Zoptymalizuj zakresy danych, aby uzyskać najlepsze wyniki.
+**Czy slicery mogą wydajnie obsługiwać duże zbiory danych w Aspose.Cells?**  
+Tak, ale wydajność zależy od złożoności zestawu danych. Zoptymalizuj zakresy danych, aby uzyskać najlepsze wyniki.
 
 ## Zasoby
 

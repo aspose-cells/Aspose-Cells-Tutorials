@@ -141,16 +141,21 @@ Az Aspose.Cells használatakor optimalizálja a teljesítményt:
 Készen állsz egy lépéssel továbbmenni? Próbáld ki ezeket a megoldásokat a projektjeidben még ma!
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells .NET-hez?**
-   - Egy átfogó könyvtár, amely lehetővé teszi a fejlesztők számára, hogy programozottan kezeljék az Excel-fájlokat a .NET-alkalmazásokon belül.
-2. **Használhatom az Aspose.Cells-t vásárlás nélkül, ha korlátozottak az igényeim?**
-   - Igen, elkezdheti az ingyenes próbaverzióval, és kiértékelheti a funkcióit, mielőtt teljes licencet vásárolna.
-3. **Lehetséges a nyomtatási beállítások testreszabása az Aspose.Cells-ben?**
-   - Természetesen! A segítségével különféle beállításokat módosíthat. `ImageOrPrintOptions` osztály, amely megfelel az Ön egyedi igényeinek.
-4. **Hogyan kezelhetek nagy Excel fájlokat az Aspose.Cells segítségével?**
-   - Használjon hatékony memóriakezelési gyakorlatokat, és szükség esetén fontolja meg a nagy fájlok kisebb szegmensekre bontását.
-5. **Vannak-e korlátozások a nyomtatási előnézetek generálásakor?**
-   - Bár az Aspose.Cells hatékony, a kereskedelmi felhasználáshoz mindenképpen tartsd be a licencfeltételeket a teljes funkcionalitás kihasználásához.
+
+**Mi az Aspose.Cells .NET-hez?**  
+Egy átfogó könyvtár, amely lehetővé teszi a fejlesztők számára, hogy programozottan kezeljék az Excel-fájlokat a .NET-alkalmazásokon belül.
+
+**Használhatom az Aspose.Cells-t vásárlás nélkül, ha korlátozottak az igényeim?**  
+Igen, elkezdheti az ingyenes próbaverzióval, és kiértékelheti a funkcióit, mielőtt teljes licencet vásárolna.
+
+**Lehetséges a nyomtatási beállítások testreszabása az Aspose.Cells-ben?**  
+Természetesen! A segítségével különféle beállításokat módosíthat. `ImageOrPrintOptions` osztály, amely megfelel az Ön egyedi igényeinek.
+
+**Hogyan kezelhetek nagy Excel fájlokat az Aspose.Cells segítségével?**  
+Használjon hatékony memóriakezelési gyakorlatokat, és szükség esetén fontolja meg a nagy fájlok kisebb szegmensekre bontását.
+
+**Vannak-e korlátozások a nyomtatási előnézetek generálásakor?**  
+Bár az Aspose.Cells hatékony, a kereskedelmi felhasználáshoz mindenképpen tartsd be a licencfeltételeket a teljes funkcionalitás kihasználásához.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/net/)

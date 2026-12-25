@@ -122,16 +122,21 @@ Seguindo este guia, você aprendeu a limpar todas as quebras de página em uma p
 Incentivamos você a experimentar esta solução e explorar os amplos recursos do Aspose.Cells. Boa programação!
 
 ## Seção de perguntas frequentes
-1. **O que é Aspose.Cells para .NET?**
-   - Uma biblioteca poderosa para manipular programaticamente arquivos do Excel usando C#.
-2. **Como instalo o Aspose.Cells no meu projeto?**
-   - Use o .NET CLI ou o Gerenciador de Pacotes para adicioná-lo como uma dependência.
-3. **Posso usar o Aspose.Cells sem comprar uma licença?**
-   - Sim, comece com um teste gratuito ou obtenha uma licença temporária para acesso estendido.
-4. **Este método é compatível com todas as versões de arquivos do Excel?**
-   - Sim, o Aspose.Cells suporta vários formatos, incluindo .xls e .xlsx.
-5. **E se eu encontrar erros ao salvar o arquivo?**
-   - Certifique-se de que os caminhos do diretório estejam corretos e verifique se há permissões de gravação suficientes.
+
+**O que é Aspose.Cells para .NET?**  
+Uma biblioteca poderosa para manipular programaticamente arquivos do Excel usando C#.
+
+**Como instalo o Aspose.Cells no meu projeto?**  
+Use o .NET CLI ou o Gerenciador de Pacotes para adicioná-lo como uma dependência.
+
+**Posso usar o Aspose.Cells sem comprar uma licença?**  
+Sim, comece com um teste gratuito ou obtenha uma licença temporária para acesso estendido.
+
+**Este método é compatível com todas as versões de arquivos do Excel?**  
+Sim, o Aspose.Cells suporta vários formatos, incluindo .xls e .xlsx.
+
+**E se eu encontrar erros ao salvar o arquivo?**  
+Certifique-se de que os caminhos do diretório estejam corretos e verifique se há permissões de gravação suficientes.
 
 ## Recursos
 - **Documentação:** [Documentação do Aspose.Cells](https://reference.aspose.com/cells/net/)

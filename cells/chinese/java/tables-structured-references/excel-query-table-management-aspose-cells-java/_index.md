@@ -169,20 +169,20 @@ System.out.println("Preserve Formatting: " + preserveFormatting);
 
 ## 常见问题解答部分
 
-1. **什么是 Aspose.Cells for Java？**
-   - 一个允许您使用 Java 处理 Excel 文件的库，无需安装 Microsoft Office 即可创建、修改和转换。
+**什么是 Aspose.Cells for Java？**  
+一个允许您使用 Java 处理 Excel 文件的库，无需安装 Microsoft Office 即可创建、修改和转换。
 
-2. **如何使用 Maven 安装 Aspose.Cells for Java？**
-   - 将依赖项添加到您的 `pom.xml` 如上面的设置部分所示。
+**如何使用 Maven 安装 Aspose.Cells for Java？**  
+将依赖项添加到您的 `pom.xml` 如上面的设置部分所示。
 
-3. **我可以一次修改多个查询表吗？**
-   - 是的，您可以遍历工作表中的所有查询表并以编程方式应用更改。
+**我可以一次修改多个查询表吗？**  
+是的，您可以遍历工作表中的所有查询表并以编程方式应用更改。
 
-4. **使用 Aspose.Cells 时有哪些常见问题？**
-   - 常见问题包括文件路径错误或许可问题。请确保路径正确且许可证设置正确。
+**使用 Aspose.Cells 时有哪些常见问题？**  
+常见问题包括文件路径错误或许可问题。请确保路径正确且许可证设置正确。
 
-5. **如何获得 Aspose.Cells 的支持？**
-   - 访问 [Aspose 支持论坛](https://forum.aspose.com/c/cells/9) 提出问题或搜索现有讨论。
+**如何获得 Aspose.Cells 的支持？**  
+访问 [Aspose 支持论坛](https://forum.aspose.com/c/cells/9) 提出问题或搜索现有讨论。
 
 ## 资源
 - **文档：** 详细指南请见 [Aspose Cells 文档](https://reference.aspose.com/cells/java/)

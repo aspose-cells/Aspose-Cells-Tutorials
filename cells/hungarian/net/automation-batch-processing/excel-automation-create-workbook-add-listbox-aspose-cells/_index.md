@@ -176,20 +176,20 @@ Készen állsz mélyebbre merülni? Próbáld meg alkalmazni ezeket a koncepció
 
 ## GYIK szekció
 
-1. **Mire használják az Aspose.Cells for .NET-et?**
-   - Automatizálja az Excel-feladatokat, lehetővé téve a táblázatok programozott létrehozását és kezelését.
+**Mire használják az Aspose.Cells for .NET-et?**  
+Automatizálja az Excel-feladatokat, lehetővé téve a táblázatok programozott létrehozását és kezelését.
 
-2. **Hogyan telepíthetem az Aspose.Cells-t a projektembe?**
-   - NuGet vagy .NET CLI parancsok használatával adhatod hozzá a csomagot a projektedhez.
+**Hogyan telepíthetem az Aspose.Cells-t a projektembe?**  
+NuGet vagy .NET CLI parancsok használatával adhatod hozzá a csomagot a projektedhez.
 
-3. **Használhatom az Aspose.Cells-t licenc nélkül?**
-   - Igen, ingyenes próbaverzióval is elkezdheted, de a teljes funkciók használatához megvásárolt vagy ideiglenes licenc szükséges.
+**Használhatom az Aspose.Cells-t licenc nélkül?**  
+Igen, ingyenes próbaverzióval is elkezdheted, de a teljes funkciók használatához megvásárolt vagy ideiglenes licenc szükséges.
 
-4. **Milyen előnyei vannak a ListBoxok használatának az Excelben?**
-   - Lehetővé teszik a felhasználók számára, hogy egy előre definiált listából válasszanak, ami fokozza az interaktivitást és a felhasználói élményt.
+**Milyen előnyei vannak a ListBoxok használatának az Excelben?**  
+Lehetővé teszik a felhasználók számára, hogy egy előre definiált listából válasszanak, ami fokozza az interaktivitást és a felhasználói élményt.
 
-5. **Hogyan menthetem el a munkafüzetemet a módosítások után?**
-   - Használd a `Workbook.save()` metódust a kívánt fájlelérési úttal a módosítások tárolásához.
+**Hogyan menthetem el a munkafüzetemet a módosítások után?**  
+Használd a `Workbook.save()` metódust a kívánt fájlelérési úttal a módosítások tárolásához.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

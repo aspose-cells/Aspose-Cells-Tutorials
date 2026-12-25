@@ -182,20 +182,20 @@ Om uw kennis te verdiepen, kunt u overwegen om meer geavanceerde functies te ver
 
 ## FAQ-sectie
 
-1. **Hoe ga ik om met fouten bij het opslaan van een Excel-bestand?**
-   - Zorg ervoor dat u schrijfrechten hebt voor de doelmap en dat het bestand niet in een andere toepassing is geopend.
+**Hoe ga ik om met fouten bij het opslaan van een Excel-bestand?**  
+Zorg ervoor dat u schrijfrechten hebt voor de doelmap en dat het bestand niet in een andere toepassing is geopend.
 
-2. **Kan Aspose.Cells werken met oudere versies van Excel-bestanden (.xls)?**
-   - Ja, het ondersteunt een breed scala aan formaten, waaronder .xls, maar overweeg om .xlsx te gebruiken voor uitgebreidere functies.
+**Kan Aspose.Cells werken met oudere versies van Excel-bestanden (.xls)?**  
+Ja, het ondersteunt een breed scala aan formaten, waaronder .xls, maar overweeg om .xlsx te gebruiken voor uitgebreidere functies.
 
-3. **Zit er een limiet aan het aantal werkbladen dat ik kan toevoegen?**
-   - De praktische limiet wordt bepaald door het geheugen van uw systeem en de verwerkingscapaciteiten van Aspose.Cells.
+**Zit er een limiet aan het aantal werkbladen dat ik kan toevoegen?**  
+De praktische limiet wordt bepaald door het geheugen van uw systeem en de verwerkingscapaciteiten van Aspose.Cells.
 
-4. **Wat moet ik doen als de datumnotatie niet correct wordt weergegeven?**
-   - Controleer de stijlinstellingen nogmaals; onjuiste opmaakcodes kunnen tot onverwachte resultaten leiden.
+**Wat moet ik doen als de datumnotatie niet correct wordt weergegeven?**  
+Controleer de stijlinstellingen nogmaals; onjuiste opmaakcodes kunnen tot onverwachte resultaten leiden.
 
-5. **Waar kan ik meer voorbeelden vinden van het gebruik van Aspose.Cells voor Java?**
-   - De [Aspose.Cells GitHub-repository](https://github.com/aspose-cells) is een geweldige bron voor codevoorbeelden en projectideeën.
+**Waar kan ik meer voorbeelden vinden van het gebruik van Aspose.Cells voor Java?**  
+De [Aspose.Cells GitHub-repository](https://github.com/aspose-cells) is een geweldige bron voor codevoorbeelden en projectideeën.
 
 ## Bronnen
 

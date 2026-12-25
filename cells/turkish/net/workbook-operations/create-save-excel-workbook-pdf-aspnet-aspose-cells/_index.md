@@ -140,16 +140,21 @@ Artık, bir ASP.NET bağlamında Aspose.Cells çalışma kitaplarını PDF dosya
 Bu çözümleri projelerinizde uygulamaya çalışmanızı, daha fazla işlevselliği keşfetmenizi ve katılmanızı öneririz. [Aspose Forum](https://forum.aspose.com/c/cells/9) Topluluk desteği ve tartışmaları için.
 
 ## SSS Bölümü
-1. **Aspose.Cells ile büyük veri kümelerini nasıl işlerim?**
-   - Verimli veri işleme tekniklerini kullanın ve belleği etkili bir şekilde yönetmek için görevleri daha küçük işlemlere bölmeyi düşünün.
-2. **Aspose.Cells web uygulamalarında kullanılabilir mi?**
-   - Kesinlikle, sağlam sunucu tarafı Excel dosyası yönetimi için ASP.NET ortamlarıyla kusursuz bir şekilde bütünleşir.
-3. **Aspose.Cells için lisanslama seçenekleri nelerdir?**
-   - Seçenekler ücretsiz deneme lisansından geçici ve tam ticari lisanslara kadar uzanır. Ziyaret edin [Aspose Lisanslama](https://purchase.aspose.com/buy) Daha fazla bilgi için.
-4. **Aspose.Cells ile ilgili sorunlarla karşılaşırsam destek alabileceğim bir yer var mı?**
-   - Evet, ayrıntılı belgelere şu adresten erişebilirsiniz: [Aspose Belgeleri](https://reference.aspose.com/cells/net/) ve topluluk forumunda soru sorabilirsiniz.
-5. **Aspose.Cells'i PDF oluşturmada kullanırken en iyi uygulamalar nelerdir?**
-   - Kullanmak `PdfSaveOptions` Kaynakları etkin bir şekilde yöneterek çıktı ayarlarınızı ince ayarlayabilir ve optimum performansı garantileyebilirsiniz.
+
+**Aspose.Cells ile büyük veri kümelerini nasıl işlerim?**  
+Verimli veri işleme tekniklerini kullanın ve belleği etkili bir şekilde yönetmek için görevleri daha küçük işlemlere bölmeyi düşünün.
+
+**Aspose.Cells web uygulamalarında kullanılabilir mi?**  
+Kesinlikle, sağlam sunucu tarafı Excel dosyası yönetimi için ASP.NET ortamlarıyla kusursuz bir şekilde bütünleşir.
+
+**Aspose.Cells için lisanslama seçenekleri nelerdir?**  
+Seçenekler ücretsiz deneme lisansından geçici ve tam ticari lisanslara kadar uzanır. Ziyaret edin [Aspose Lisanslama](https://purchase.aspose.com/buy) Daha fazla bilgi için.
+
+**Aspose.Cells ile ilgili sorunlarla karşılaşırsam destek alabileceğim bir yer var mı?**  
+Evet, ayrıntılı belgelere şu adresten erişebilirsiniz: [Aspose Belgeleri](https://reference.aspose.com/cells/net/) ve topluluk forumunda soru sorabilirsiniz.
+
+**Aspose.Cells'i PDF oluşturmada kullanırken en iyi uygulamalar nelerdir?**  
+Kullanmak `PdfSaveOptions` Kaynakları etkin bir şekilde yöneterek çıktı ayarlarınızı ince ayarlayabilir ve optimum performansı garantileyebilirsiniz.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/cells/net/)

@@ -163,16 +163,20 @@ Siguiendo esta guía, ha aprendido a convertir gráficos de Excel a PDF con Aspo
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cuál es la mejor manera de manejar archivos grandes de Excel?**
-   - Utilice prácticas de gestión de memoria eficientes, como desechar los objetos de forma adecuada y optimizar la lógica del procesamiento de datos.
-2. **¿Puedo convertir varios gráficos a la vez?**
-   - Sí, itere sobre todos los gráficos en una hoja de cálculo usando bucles y aplique la `ToPdf` método individualmente.
-3. **¿Cómo manejo las excepciones durante la conversión?**
-   - Implemente bloques try-catch para gestionar posibles errores como problemas de acceso a archivos o desajustes de formato.
-4. **¿Aspose.Cells es compatible con otros lenguajes de programación además de C#?**
-   - Sí, admite varios idiomas a través de sus bibliotecas .NET y Java.
-5. **¿Qué pasa si encuentro cuellos de botella en el rendimiento?**
-   - Perfile su aplicación para identificar secciones lentas y optimícelas actualizando la biblioteca o ajustando el uso de recursos.
+**¿Cuál es la mejor manera de manejar archivos grandes de Excel?**  
+Utilice prácticas de gestión de memoria eficientes, como desechar los objetos de forma adecuada y optimizar la lógica del procesamiento de datos.
+
+**¿Puedo convertir varios gráficos a la vez?**  
+Sí, itere sobre todos los gráficos en una hoja de cálculo usando bucles y aplique la `ToPdf` método individualmente.
+
+**¿Cómo manejo las excepciones durante la conversión?**  
+Implemente bloques try-catch para gestionar posibles errores como problemas de acceso a archivos o desajustes de formato.
+
+**¿Aspose.Cells es compatible con otros lenguajes de programación además de C#?**  
+Sí, admite varios idiomas a través de sus bibliotecas .NET y Java.
+
+**¿Qué pasa si encuentro cuellos de botella en el rendimiento?**  
+Perfile su aplicación para identificar secciones lentas y optimícelas actualizando la biblioteca o ajustando el uso de recursos.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/cells/net/)

@@ -163,16 +163,20 @@ Bu kılavuzu takip ederek, Aspose.Cells for .NET kullanarak Excel grafiklerini P
 
 ## SSS Bölümü
 
-1. **Büyük Excel dosyalarını yönetmenin en iyi yolu nedir?**
-   - Nesneleri doğru şekilde imha etmek ve veri işleme mantığını optimize etmek gibi verimli bellek yönetimi uygulamalarını kullanın.
-2. **Birden fazla grafiği aynı anda dönüştürebilir miyim?**
-   - Evet, döngüleri kullanarak bir çalışma sayfasındaki tüm grafikler üzerinde yineleme yapın ve uygulayın `ToPdf` Yöntem bireysel olarak.
-3. **Dönüştürme sırasında istisnaları nasıl ele alırım?**
-   - Dosya erişim sorunları veya biçim uyuşmazlıkları gibi olası hataları yönetmek için try-catch bloklarını uygulayın.
-4. **Aspose.Cells, C# dışında diğer programlama dilleriyle uyumlu mudur?**
-   - Evet, .NET ve Java kütüphaneleri aracılığıyla birden fazla dili destekliyor.
-5. **Performans darboğazlarıyla karşılaşırsam ne olur?**
-   - Yavaş bölümleri belirlemek ve kütüphaneyi güncelleyerek veya kaynak kullanımını ayarlayarak bunları optimize etmek için uygulamanızın profilini çıkarın.
+**Büyük Excel dosyalarını yönetmenin en iyi yolu nedir?**  
+Nesneleri doğru şekilde imha etmek ve veri işleme mantığını optimize etmek gibi verimli bellek yönetimi uygulamalarını kullanın.
+
+**Birden fazla grafiği aynı anda dönüştürebilir miyim?**  
+Evet, döngüleri kullanarak bir çalışma sayfasındaki tüm grafikler üzerinde yineleme yapın ve uygulayın `ToPdf` Yöntem bireysel olarak.
+
+**Dönüştürme sırasında istisnaları nasıl ele alırım?**  
+Dosya erişim sorunları veya biçim uyuşmazlıkları gibi olası hataları yönetmek için try-catch bloklarını uygulayın.
+
+**Aspose.Cells, C# dışında diğer programlama dilleriyle uyumlu mudur?**  
+Evet, .NET ve Java kütüphaneleri aracılığıyla birden fazla dili destekliyor.
+
+**Performans darboğazlarıyla karşılaşırsam ne olur?**  
+Yavaş bölümleri belirlemek ve kütüphaneyi güncelleyerek veya kaynak kullanımını ayarlayarak bunları optimize etmek için uygulamanızın profilini çıkarın.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/cells/net/)

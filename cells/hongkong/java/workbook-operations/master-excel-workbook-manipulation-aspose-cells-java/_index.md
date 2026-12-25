@@ -228,5 +228,5 @@ Aspose.Cells for Java 可用於各種實際場景：
 
 ## 常見問題部分
 
-1. **如何安裝 Aspose.Cells for Java？**
-   - 使用 Maven 或 Gradle 將其直接從儲存庫包含到您的專案中。
+**如何安裝 Aspose.Cells for Java？**  
+使用 Maven 或 Gradle 將其直接從儲存庫包含到您的專案中。

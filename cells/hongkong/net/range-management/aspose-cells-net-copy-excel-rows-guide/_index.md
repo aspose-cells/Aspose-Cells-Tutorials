@@ -138,20 +138,20 @@ workbook.Save(outputDir + "/outputCopyingSingleRow.xlsx");
 
 ## 常見問題部分
 
-1. **什麼是 Aspose.Cells for .NET？**
-   - 它是一個強大的 Excel 檔案操作庫，允許以程式設計方式建立、修改和轉換電子表格。
+**什麼是 Aspose.Cells for .NET？**  
+它是一個強大的 Excel 檔案操作庫，允許以程式設計方式建立、修改和轉換電子表格。
 
-2. **我可以一次複製多行嗎？**
-   - 是的，調整循環條件來指定多行。
+**我可以一次複製多行嗎？**  
+是的，調整循環條件來指定多行。
 
-3. **如何處理執行過程中的錯誤？**
-   - 在程式碼周圍實作 try-catch 區塊以優雅地管理異常。
+**如何處理執行過程中的錯誤？**  
+在程式碼周圍實作 try-catch 區塊以優雅地管理異常。
 
-4. **這種方法適合較大的 Excel 檔案嗎？**
-   - Aspose.Cells 可以有效率地處理大文件，但始終考慮記憶體管理實務。
+**這種方法適合較大的 Excel 檔案嗎？**  
+Aspose.Cells 可以有效率地處理大文件，但始終考慮記憶體管理實務。
 
-5. **在哪裡可以找到更多有關 Aspose.Cells 的資源？**
-   - 訪問 [Aspose.Cells文檔](https://reference.aspose.com/cells/net/) 並透過他們的支援論壇進一步探索。
+**在哪裡可以找到更多有關 Aspose.Cells 的資源？**  
+訪問 [Aspose.Cells文檔](https://reference.aspose.com/cells/net/) 並透過他們的支援論壇進一步探索。
 
 ## 資源
 

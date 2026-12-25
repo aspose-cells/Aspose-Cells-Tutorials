@@ -139,20 +139,20 @@ Ontdek meer geavanceerde functies van Aspose.Cells door in de [documentatie](htt
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Cells voor .NET?**
-   - Een krachtige bibliotheek voor het bewerken van Excel-bestanden in .NET, waarmee u programmatisch Excel-bestanden kunt maken en wijzigen.
+**Wat is Aspose.Cells voor .NET?**  
+Een krachtige bibliotheek voor het bewerken van Excel-bestanden in .NET, waarmee u programmatisch Excel-bestanden kunt maken en wijzigen.
 
-2. **Hoe installeer ik Aspose.Cells met NuGet?**
-   - Gebruik `dotnet add package Aspose.Cells` of `PM> NuGet\Install-Package Aspose.Cells`.
+**Hoe installeer ik Aspose.Cells met NuGet?**  
+Gebruik `dotnet add package Aspose.Cells` of `PM> NuGet\Install-Package Aspose.Cells`.
 
-3. **Kan ik met Aspose.Cells meerdere stijlen op één cel toepassen?**
-   - Ja, u kunt verschillende opmaakopties toepassen om uw Excel-bestanden te verbeteren.
+**Kan ik met Aspose.Cells meerdere stijlen op één cel toepassen?**  
+Ja, u kunt verschillende opmaakopties toepassen om uw Excel-bestanden te verbeteren.
 
-4. **Wat moet ik doen als het aanmaken van een directory mislukt?**
-   - Controleer de rechten en zorg ervoor dat het pad correct is. Verwerk uitzonderingen netjes in je code.
+**Wat moet ik doen als het aanmaken van een directory mislukt?**  
+Controleer de rechten en zorg ervoor dat het pad correct is. Verwerk uitzonderingen netjes in je code.
 
-5. **Waar kan ik meer informatie vinden over het gebruik van Aspose.Cells voor .NET?**
-   - Bezoek de [Aspose-documentatie](https://reference.aspose.com/cells/net/) voor uitgebreide handleidingen en voorbeelden.
+**Waar kan ik meer informatie vinden over het gebruik van Aspose.Cells voor .NET?**  
+Bezoek de [Aspose-documentatie](https://reference.aspose.com/cells/net/) voor uitgebreide handleidingen en voorbeelden.
 
 ## Bronnen
 - **Documentatie:** Ontdek gedetailleerde API-referenties op [Aspose-documentatie](https://reference.aspose.com/cells/net/).

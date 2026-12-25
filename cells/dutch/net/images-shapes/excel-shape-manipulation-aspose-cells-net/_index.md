@@ -145,20 +145,20 @@ Klaar om de visuele aspecten van uw Excel-document onder controle te krijgen? Pr
 
 ## FAQ-sectie (H2)
 
-1. **Wat is Aspose.Cells voor .NET?**
-   - Het is een krachtige bibliotheek voor het programmatisch beheren en manipuleren van Excel-bestanden met behulp van C#.
-   
-2. **Hoe verander ik de Z-volgorde van meerdere vormen tegelijk?**
-   - Doorloop uw vormcollectie en pas deze toe `ToFrontOrBack()` individueel aan elk.
+**Wat is Aspose.Cells voor .NET?**  
+Het is een krachtige bibliotheek voor het programmatisch beheren en manipuleren van Excel-bestanden met behulp van C#.
 
-3. **Kan ik Aspose.Cells voor .NET gebruiken met andere programmeertalen?**
-   - Ja, het ondersteunt verschillende platforms, waaronder Java, Python en meer.
+**Hoe verander ik de Z-volgorde van meerdere vormen tegelijk?**  
+Doorloop uw vormcollectie en pas deze toe `ToFrontOrBack()` individueel aan elk.
 
-4. **Wat als mijn wijzigingen niet zichtbaar zijn nadat ik het bestand heb opgeslagen?**
-   - Controleer nogmaals of u de juiste vormen benadert en wijzigt.
+**Kan ik Aspose.Cells voor .NET gebruiken met andere programmeertalen?**  
+Ja, het ondersteunt verschillende platforms, waaronder Java, Python en meer.
 
-5. **Hoe verkrijg ik een tijdelijke licentie voor uitgebreide tests?**
-   - Bezoek [Aspose's tijdelijke licentiepagina](https://purchase.aspose.com/temporary-license/) om er een aan te vragen.
+**Wat als mijn wijzigingen niet zichtbaar zijn nadat ik het bestand heb opgeslagen?**  
+Controleer nogmaals of u de juiste vormen benadert en wijzigt.
+
+**Hoe verkrijg ik een tijdelijke licentie voor uitgebreide tests?**  
+Bezoek [Aspose's tijdelijke licentiepagina](https://purchase.aspose.com/temporary-license/) om er een aan te vragen.
 
 ## Bronnen
 

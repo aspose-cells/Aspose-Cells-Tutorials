@@ -183,20 +183,20 @@ point.getArea().setForegroundColor(Color.getCyan());
 
 ## 常见问题解答部分（H2）
 
-1. **如何安装 Aspose.Cells for Java？** 
-   按照设置部分提供的 Maven 或 Gradle 说明将其添加为依赖项。
+**如何安装 Aspose.Cells for Java？**  
+按照设置部分提供的 Maven 或 Gradle 说明将其添加为依赖项。
 
-2. **我可以不购买许可证就立即使用 Aspose.Cells 吗？**
-   是的，您可以从 Aspose 网站下载免费试用版并获得临时许可证。
+**我可以不购买许可证就立即使用 Aspose.Cells 吗？**  
+是的，您可以从 Aspose 网站下载免费试用版并获得临时许可证。
 
-3. **设置图表标题时有哪些常见问题？**
-   确保正确指定了数据范围并且正确实例化了图表对象。
+**设置图表标题时有哪些常见问题？**  
+确保正确指定了数据范围并且正确实例化了图表对象。
 
-4. **如何自定义图表中的轴标题？**
-   使用 `getCategoryAxis()` 和 `getValueAxis()` 访问和设置两个轴的标题的方法。
+**如何自定义图表中的轴标题？**  
+使用 `getCategoryAxis()` 和 `getValueAxis()` 访问和设置两个轴的标题的方法。
 
-5. **是否可以根据条件动态改变系列颜色？**
-   是的，您可以在 Java 代码中使用条件逻辑以编程方式设置系列颜色。
+**是否可以根据条件动态改变系列颜色？**  
+是的，您可以在 Java 代码中使用条件逻辑以编程方式设置系列颜色。
 
 ## 资源
 - **文档**： [Aspose.Cells Java API](https://reference.aspose.com/cells/java/)

@@ -173,16 +173,20 @@ In diesem Tutorial haben Sie gelernt, wie Sie eine Excel-Arbeitsmappe mit Aspose
 
 ## FAQ-Bereich
 
-1. **Wie verarbeite ich große Excel-Dateien mit Aspose.Cells?**
-   - Verwenden Sie effiziente Speicherverwaltungstechniken und optimieren Sie Lese-/Schreibvorgänge.
-2. **Kann ich eine vorhandene Excel-Datei mit Aspose.Cells Java ändern?**
-   - Ja, Sie können die Datei laden, Änderungen vornehmen und sie nahtlos wieder auf der Festplatte speichern.
-3. **Was sind die Systemanforderungen zum Ausführen von Aspose.Cells Java?**
-   - Neben der IDE Ihrer Wahl wird ein JDK der Version 8 oder höher empfohlen.
-4. **Gibt es eine Möglichkeit, Fehler beim Laden der Arbeitsmappe zu behandeln?**
-   - Implementieren Sie eine Ausnahmebehandlung für Ihren Code, um alle Probleme effektiv zu erkennen und zu bewältigen.
-5. **Wie kann ich überprüfen, ob ein benannter Bereich externe Links enthält?**
-   - Verwenden Sie die `getReferredAreas(true)` Methode und überprüfen Sie jede `ReferredArea` für externe Links.
+**Wie verarbeite ich große Excel-Dateien mit Aspose.Cells?**  
+Verwenden Sie effiziente Speicherverwaltungstechniken und optimieren Sie Lese-/Schreibvorgänge.
+
+**Kann ich eine vorhandene Excel-Datei mit Aspose.Cells Java ändern?**  
+Ja, Sie können die Datei laden, Änderungen vornehmen und sie nahtlos wieder auf der Festplatte speichern.
+
+**Was sind die Systemanforderungen zum Ausführen von Aspose.Cells Java?**  
+Neben der IDE Ihrer Wahl wird ein JDK der Version 8 oder höher empfohlen.
+
+**Gibt es eine Möglichkeit, Fehler beim Laden der Arbeitsmappe zu behandeln?**  
+Implementieren Sie eine Ausnahmebehandlung für Ihren Code, um alle Probleme effektiv zu erkennen und zu bewältigen.
+
+**Wie kann ich überprüfen, ob ein benannter Bereich externe Links enthält?**  
+Verwenden Sie die `getReferredAreas(true)` Methode und überprüfen Sie jede `ReferredArea` für externe Links.
 
 ## Ressourcen
 - [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/java)

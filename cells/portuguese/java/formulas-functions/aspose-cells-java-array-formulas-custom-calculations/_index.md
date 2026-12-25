@@ -211,16 +211,21 @@ Agora você domina a configuração de fórmulas de matriz, a aplicação de est
 Pronto para o próximo passo? Mergulhe em tópicos mais avançados ou integre estas soluções aos seus projetos atuais!
 
 ## Seção de perguntas frequentes
-1. **O que é uma fórmula de matriz no Excel?**
-   - Fórmulas de matriz realizam vários cálculos em um ou mais itens de um intervalo.
-2. **Como aplico estilos numéricos usando Aspose.Cells?**
-   - Use o `setNumber` método no objeto de estilo de uma célula para formatá-la.
-3. **Posso personalizar a lógica de cálculo com o Aspose.Cells?**
-   - Sim, configurando funções personalizadas e usando `CalculationOptions`.
-4. **Quais são os benefícios do modo de cálculo manual?**
-   - Melhora o desempenho evitando recálculos desnecessários.
-5. **Como faço para salvar uma pasta de trabalho como PDF usando o Aspose.Cells?**
-   - Use o `save` método com a extensão de arquivo apropriada (`.pdf`).
+
+**O que é uma fórmula de matriz no Excel?**  
+Fórmulas de matriz realizam vários cálculos em um ou mais itens de um intervalo.
+
+**Como aplico estilos numéricos usando Aspose.Cells?**  
+Use o `setNumber` método no objeto de estilo de uma célula para formatá-la.
+
+**Posso personalizar a lógica de cálculo com o Aspose.Cells?**  
+Sim, configurando funções personalizadas e usando `CalculationOptions`.
+
+**Quais são os benefícios do modo de cálculo manual?**  
+Melhora o desempenho evitando recálculos desnecessários.
+
+**Como faço para salvar uma pasta de trabalho como PDF usando o Aspose.Cells?**  
+Use o `save` método com a extensão de arquivo apropriada (`.pdf`).
 
 ## Recursos
 - [Documentação do Aspose.Cells](https://reference.aspose.com/cells/java/)

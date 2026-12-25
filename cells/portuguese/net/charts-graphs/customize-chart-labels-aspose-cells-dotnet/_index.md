@@ -127,16 +127,21 @@ Agora você domina como personalizar rótulos de gráficos em arquivos do Excel 
 Próximos passos? Explore mais o que o Aspose.Cells oferece, aprofundando-se em sua documentação abrangente ou experimentando outros recursos, como tipos de gráficos e formatação avançada.
 
 ## Seção de perguntas frequentes
-1. **Para que é usado o Aspose.Cells for .NET?**
-   - É uma biblioteca para automatizar tarefas do Excel em aplicativos .NET, incluindo criação, modificação e exportação de planilhas.
-2. **Posso personalizar outros gráficos além dos de pizza?**
-   - Sim, a abordagem pode ser adaptada para gráficos de barras, linhas e outros mais complexos.
-3. **Como a localização funciona com o Aspose.Cells?**
-   - Ao usar `GlobalizationSettings`você pode personalizar o conteúdo com base em configurações culturais definidas por identificadores de localidade (LCID).
-4. **É possível lidar com arquivos grandes do Excel com eficiência?**
-   - Com certeza, o Aspose.Cells suporta diversas técnicas de otimização para lidar com grandes conjuntos de dados.
-5. **O que devo fazer se os rótulos do gráfico não mudarem conforme o esperado?**
-   - Verifique novamente o seu `GetOtherName` lógica do método e garanta que a localidade do sistema da pasta de trabalho corresponda às suas expectativas.
+
+**Para que é usado o Aspose.Cells for .NET?**  
+É uma biblioteca para automatizar tarefas do Excel em aplicativos .NET, incluindo criação, modificação e exportação de planilhas.
+
+**Posso personalizar outros gráficos além dos de pizza?**  
+Sim, a abordagem pode ser adaptada para gráficos de barras, linhas e outros mais complexos.
+
+**Como a localização funciona com o Aspose.Cells?**  
+Ao usar `GlobalizationSettings`você pode personalizar o conteúdo com base em configurações culturais definidas por identificadores de localidade (LCID).
+
+**É possível lidar com arquivos grandes do Excel com eficiência?**  
+Com certeza, o Aspose.Cells suporta diversas técnicas de otimização para lidar com grandes conjuntos de dados.
+
+**O que devo fazer se os rótulos do gráfico não mudarem conforme o esperado?**  
+Verifique novamente o seu `GetOtherName` lógica do método e garanta que a localidade do sistema da pasta de trabalho corresponda às suas expectativas.
 
 ## Recursos
 - [Documentação do Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

@@ -141,16 +141,21 @@ Bu eğitimde, Aspose.Cells for .NET kullanarak bir Excel dosyasını nasıl yük
 **Sonraki Adımlar**: Bu özellikleri daha büyük bir uygulamaya entegre etmeyi deneyin veya Aspose.Cells tarafından sunulan ek işlevleri keşfedin.
 
 ## SSS Bölümü
-1. **Aspose.Cells for .NET nedir?**
-   - .NET uygulamalarında Excel dosyalarını yönetmek için güçlü bir kütüphane.
-2. **Aspose.Cells'i Java ile kullanabilir miyim?**
-   - Bu eğitimde .NET için Aspose.Cells'in kullanımına odaklanılmıştır ancak kütüphane Java'yı da desteklemektedir.
-3. **Büyük Excel dosyalarını nasıl idare edebilirim?**
-   - Performans değerlendirmeleri bölümünde belirtildiği gibi akışları kullanın ve bellek kullanımını optimize edin.
-4. **Aspose.Cells'in ücretsiz bir versiyonu var mı?**
-   - Sınırlamalarla bir deneme sürümü mevcuttur. Genişletilmiş kullanım için geçici veya tam lisans edinmeyi düşünün.
-5. **Sorun yaşarsam nereden destek alabilirim?**
-   - Ziyaret edin [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9) yardım için.
+
+**Aspose.Cells for .NET nedir?**  
+.NET uygulamalarında Excel dosyalarını yönetmek için güçlü bir kütüphane.
+
+**Aspose.Cells'i Java ile kullanabilir miyim?**  
+Bu eğitimde .NET için Aspose.Cells'in kullanımına odaklanılmıştır ancak kütüphane Java'yı da desteklemektedir.
+
+**Büyük Excel dosyalarını nasıl idare edebilirim?**  
+Performans değerlendirmeleri bölümünde belirtildiği gibi akışları kullanın ve bellek kullanımını optimize edin.
+
+**Aspose.Cells'in ücretsiz bir versiyonu var mı?**  
+Sınırlamalarla bir deneme sürümü mevcuttur. Genişletilmiş kullanım için geçici veya tam lisans edinmeyi düşünün.
+
+**Sorun yaşarsam nereden destek alabilirim?**  
+Ziyaret edin [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9) yardım için.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Cells .NET Belgeleri](https://reference.aspose.com/cells/net/)

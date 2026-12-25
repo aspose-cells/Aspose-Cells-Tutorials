@@ -121,16 +121,21 @@ A teljesítmény optimalizálása érdekében:
 Most már kibővítheti az Excel képességeit az Aspose.Cells segítségével, regisztrálhatja és meghívhatja az UDF-eket bővítményekből. További fejlesztésekért fedezze fel a fejlettebb funkciókat, mint például a feltételes formázást vagy az adatok importálását/exportálását az Aspose.Cells segítségével.
 
 ## GYIK szekció
-1. **Hogyan kezelhetem a hibákat az UDF-ben?**
-   - A kivételek szabályos kezelése érdekében implementáljon hibakezelést magában a függvényben.
-2. **Használhatom ezeket az UDF-eket különböző Excel-verziókban?**
-   - Igen, amennyiben kompatibilisek a célként megadott Excel verzióval.
-3. **Mi a legjobb módja az UDF-ek hibakeresésének az Aspose.Cells-ben?**
-   - A tesztelés során a köztes eredményekhez használjon naplózást vagy kimeneti cellákat a munkafüzetben.
-4. **Regisztrálhatok egyszerre több bővítményt is?**
-   - Igen, hívj `RegisterAddInFunction` többször, különböző utakon és nevekkel.
-5. **Hogyan biztosíthatom az UDF-jeim biztonságát?**
-   - A sebezhetőségek megelőzése érdekében kövesd a függvényeiden belüli kódolási biztonságra vonatkozó ajánlott gyakorlatokat.
+
+**Hogyan kezelhetem a hibákat az UDF-ben?**  
+A kivételek szabályos kezelése érdekében implementáljon hibakezelést magában a függvényben.
+
+**Használhatom ezeket az UDF-eket különböző Excel-verziókban?**  
+Igen, amennyiben kompatibilisek a célként megadott Excel verzióval.
+
+**Mi a legjobb módja az UDF-ek hibakeresésének az Aspose.Cells-ben?**  
+A tesztelés során a köztes eredményekhez használjon naplózást vagy kimeneti cellákat a munkafüzetben.
+
+**Regisztrálhatok egyszerre több bővítményt is?**  
+Igen, hívj `RegisterAddInFunction` többször, különböző utakon és nevekkel.
+
+**Hogyan biztosíthatom az UDF-jeim biztonságát?**  
+A sebezhetőségek megelőzése érdekében kövesd a függvényeiden belüli kódolási biztonságra vonatkozó ajánlott gyakorlatokat.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

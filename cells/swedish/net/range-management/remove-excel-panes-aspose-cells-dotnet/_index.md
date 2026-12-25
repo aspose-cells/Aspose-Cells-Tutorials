@@ -146,16 +146,20 @@ Genom att följa den här guiden har du lärt dig hur du tar bort rutor från Ex
 
 ## FAQ-sektion
 
-1. **Hur installerar jag Aspose.Cells för .NET?**
-   - Använd .NET CLI-kommandot `dotnet add package Aspose.Cells` eller pakethanterarkonsolen med `Install-Package Aspose.Cells`.
-2. **Kan jag ta bort rutor från flera kalkylblad samtidigt?**
-   - Ja, loopa igenom varje arbetsblad med `Workbook.Worksheets` och tillämpa `RemoveSplit()` till var och en.
-3. **Vad händer om min Excel-fil är lösenordsskyddad?**
-   - Du måste ange lösenordet när du laddar arbetsboken: `new Workbook("path", new LoadOptions { Password = "yourpassword" });`.
-4. **Hur hanterar jag stora datamängder effektivt med Aspose.Cells?**
-   - Optimera din kod genom att hantera minnesanvändning, batchbearbeta data och minimera filoperationer.
-5. **Finns det ett sätt att automatisera borttagning av rutor över flera filer?**
-   - Ja, implementera en loop i din C#-applikation som itererar över en katalog med Excel-filer, med tillämpning av `RemoveSplit()` metod för var och en.
+**Hur installerar jag Aspose.Cells för .NET?**  
+Använd .NET CLI-kommandot `dotnet add package Aspose.Cells` eller pakethanterarkonsolen med `Install-Package Aspose.Cells`.
+
+**Kan jag ta bort rutor från flera kalkylblad samtidigt?**  
+Ja, loopa igenom varje arbetsblad med `Workbook.Worksheets` och tillämpa `RemoveSplit()` till var och en.
+
+**Vad händer om min Excel-fil är lösenordsskyddad?**  
+Du måste ange lösenordet när du laddar arbetsboken: `new Workbook("path", new LoadOptions { Password = "yourpassword" });`.
+
+**Hur hanterar jag stora datamängder effektivt med Aspose.Cells?**  
+Optimera din kod genom att hantera minnesanvändning, batchbearbeta data och minimera filoperationer.
+
+**Finns det ett sätt att automatisera borttagning av rutor över flera filer?**  
+Ja, implementera en loop i din C#-applikation som itererar över en katalog med Excel-filer, med tillämpning av `RemoveSplit()` metod för var och en.
 
 ## Resurser
 - [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/)

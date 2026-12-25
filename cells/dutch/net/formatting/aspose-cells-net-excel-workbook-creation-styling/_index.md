@@ -147,16 +147,20 @@ In deze tutorial heb je geleerd hoe je Excel-werkmappen kunt instantiëren en st
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Cells voor .NET?**
-   - Een uitgebreide bibliotheek voor het programmatisch beheren van Excel-bestanden in .NET-omgevingen.
-2. **Hoe installeer ik Aspose.Cells voor .NET?**
-   - Gebruik de .NET CLI of NuGet Package Manager om het als afhankelijkheid aan uw project toe te voegen.
-3. **Kan ik Aspose.Cells gebruiken zonder licentie?**
-   - Ja, maar met beperkte functionaliteit. Overweeg een tijdelijke of gekochte licentie aan te schaffen voor volledige functionaliteit.
-4. **Wat zijn veelvoorkomende problemen bij het gebruik van Aspose.Cells?**
-   - Zorg ervoor dat u de juiste versie van .NET hebt en dat de bibliotheek over de juiste licentie beschikt voor alle functies.
-5. **Waar kan ik ondersteuning vinden als ik problemen ondervind?**
-   - Bezoek de [Aspose-forum](https://forum.aspose.com/c/cells/9) voor steun van de gemeenschap en de overheid.
+**Wat is Aspose.Cells voor .NET?**  
+Een uitgebreide bibliotheek voor het programmatisch beheren van Excel-bestanden in .NET-omgevingen.
+
+**Hoe installeer ik Aspose.Cells voor .NET?**  
+Gebruik de .NET CLI of NuGet Package Manager om het als afhankelijkheid aan uw project toe te voegen.
+
+**Kan ik Aspose.Cells gebruiken zonder licentie?**  
+Ja, maar met beperkte functionaliteit. Overweeg een tijdelijke of gekochte licentie aan te schaffen voor volledige functionaliteit.
+
+**Wat zijn veelvoorkomende problemen bij het gebruik van Aspose.Cells?**  
+Zorg ervoor dat u de juiste versie van .NET hebt en dat de bibliotheek over de juiste licentie beschikt voor alle functies.
+
+**Waar kan ik ondersteuning vinden als ik problemen ondervind?**  
+Bezoek de [Aspose-forum](https://forum.aspose.com/c/cells/9) voor steun van de gemeenschap en de overheid.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/cells/net/)

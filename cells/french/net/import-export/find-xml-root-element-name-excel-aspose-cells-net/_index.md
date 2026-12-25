@@ -144,16 +144,20 @@ Vous avez appris à trouver efficacement le nom de l'élément racine d'une cart
 
 ## Section FAQ
 
-1. **Quelle est l’utilité principale de la recherche du nom de l’élément racine d’une carte XML ?**
-   - Il permet d'identifier et de travailler avec le nœud principal, facilitant ainsi les tâches d'intégration et de manipulation des données.
-2. **Puis-je extraire plusieurs cartes XML à partir d’un seul fichier Excel ?**
-   - Oui, vous pouvez itérer sur `workbook.Worksheets.XmlMaps` pour accéder à toutes les cartes disponibles.
-3. **Aspose.Cells pour .NET est-il uniquement compatible avec les environnements Windows ?**
-   - Non, il prend en charge le développement multiplateforme avec .NET Core, ce qui le rend également viable sur Linux et macOS.
-4. **Comment gérer des fichiers Excel volumineux sans dégradation des performances ?**
-   - Mettez en œuvre les meilleures pratiques de gestion de la mémoire et envisagez de traiter les données par lots plus petits.
-5. **Où puis-je obtenir de l’aide si je rencontre des problèmes ?**
-   - Aspose's [Forum d'assistance](https://forum.aspose.com/c/cells/9) est une excellente ressource pour le dépannage et les conseils.
+**Quelle est l’utilité principale de la recherche du nom de l’élément racine d’une carte XML ?**  
+Il permet d'identifier et de travailler avec le nœud principal, facilitant ainsi les tâches d'intégration et de manipulation des données.
+
+**Puis-je extraire plusieurs cartes XML à partir d’un seul fichier Excel ?**  
+Oui, vous pouvez itérer sur `workbook.Worksheets.XmlMaps` pour accéder à toutes les cartes disponibles.
+
+**Aspose.Cells pour .NET est-il uniquement compatible avec les environnements Windows ?**  
+Non, il prend en charge le développement multiplateforme avec .NET Core, ce qui le rend également viable sur Linux et macOS.
+
+**Comment gérer des fichiers Excel volumineux sans dégradation des performances ?**  
+Mettez en œuvre les meilleures pratiques de gestion de la mémoire et envisagez de traiter les données par lots plus petits.
+
+**Où puis-je obtenir de l’aide si je rencontre des problèmes ?**  
+Aspose's [Forum d'assistance](https://forum.aspose.com/c/cells/9) est une excellente ressource pour le dépannage et les conseils.
 
 ## Ressources
 - **Documentation**: Explorez des guides détaillés sur [Documentation Aspose](https://reference.aspose.com/cells/net/)

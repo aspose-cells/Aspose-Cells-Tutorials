@@ -160,20 +160,21 @@ Dzięki integracji Aspose.Cells dla .NET możesz łatwo tworzyć i dostosowywać
 **Wezwanie do działania**:Spróbuj wdrożyć te rozwiązania w swoich projektach i poznaj rozszerzone możliwości programu Excel dzięki Aspose.Cells!
 
 ## Sekcja FAQ (H2)
-1. **Jak zainstalować Aspose.Cells dla .NET?**
-   - Aby dodać go do projektu, użyj interfejsu wiersza poleceń .NET CLI lub Menedżera pakietów, jak pokazano powyżej.
 
-2. **Czy mogę dostosować czcionki pól tekstowych za pomocą Aspose.Cells?**
-   - Tak, właściwości czcionki, takie jak kolor, rozmiar i styl, można ustawić programowo.
+**Jak zainstalować Aspose.Cells dla .NET?**  
+Aby dodać go do projektu, użyj interfejsu wiersza poleceń .NET CLI lub Menedżera pakietów, jak pokazano powyżej.
 
-3. **Czym jest PlacementType w Aspose.Cells?**
-   - Definiuje sposób zachowania pola tekstowego względem arkusza kalkulacyjnego, np. FREE_FLOATING lub MOVE_AND_SIZE.
+**Czy mogę dostosować czcionki pól tekstowych za pomocą Aspose.Cells?**  
+Tak, właściwości czcionki, takie jak kolor, rozmiar i styl, można ustawić programowo.
 
-4. **Jak dodać hiperłącza do pól tekstowych?**
-   - Używać `addHyperlink` metodę na obiekcie TextBox z żądanym adresem URL.
+**Czym jest PlacementType w Aspose.Cells?**  
+Definiuje sposób zachowania pola tekstowego względem arkusza kalkulacyjnego, np. FREE_FLOATING lub MOVE_AND_SIZE.
 
-5. **Gdzie mogę znaleźć więcej przykładów wykorzystania Aspose.Cells w środowisku .NET?**
-   - Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/cells/net/) i zapoznaj się z różnymi samouczkami i materiałami referencyjnymi dotyczącymi interfejsu API.
+**Jak dodać hiperłącza do pól tekstowych?**  
+Używać `addHyperlink` metodę na obiekcie TextBox z żądanym adresem URL.
+
+**Gdzie mogę znaleźć więcej przykładów wykorzystania Aspose.Cells w środowisku .NET?**  
+Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/cells/net/) i zapoznaj się z różnymi samouczkami i materiałami referencyjnymi dotyczącymi interfejsu API.
 
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/)

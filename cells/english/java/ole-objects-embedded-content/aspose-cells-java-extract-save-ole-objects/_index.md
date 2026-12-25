@@ -176,16 +176,20 @@ Consider exploring additional features of Aspose.Cells like chart manipulation o
 
 ## FAQ Section
 
-1. **How do I handle unsupported OLE object formats?**
-   - Use a default format (like JPG) for unknown objects.
-2. **Can I extract OLE objects from multiple sheets?**
-   - Yes, iterate over each worksheet in the workbook and repeat the extraction process.
-3. **What if an OLE object fails to save correctly?**
-   - Check file permissions and ensure output directory paths are correct.
-4. **Does Aspose.Cells support all Excel versions?**
-   - Aspose.Cells supports a wide range of Excel formats, including legacy ones like XLS.
-5. **How do I optimize performance when dealing with large files?**
-   - Consider processing in chunks or using file streaming techniques to manage memory usage effectively.
+**How do I handle unsupported OLE object formats?**  
+Use a default format (like JPG) for unknown objects.
+
+**Can I extract OLE objects from multiple sheets?**  
+Yes, iterate over each worksheet in the workbook and repeat the extraction process.
+
+**What if an OLE object fails to save correctly?**  
+Check file permissions and ensure output directory paths are correct.
+
+**Does Aspose.Cells support all Excel versions?**  
+Aspose.Cells supports a wide range of Excel formats, including legacy ones like XLS.
+
+**How do I optimize performance when dealing with large files?**  
+Consider processing in chunks or using file streaming techniques to manage memory usage effectively.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/cells/java/)

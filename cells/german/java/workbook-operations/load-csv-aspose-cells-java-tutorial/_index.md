@@ -150,16 +150,20 @@ Bereit zum Ausprobieren? Implementieren Sie diese Lösung in Ihrem nächsten Pro
 
 ## FAQ-Bereich
 
-1. **Wie verarbeite ich große CSV-Dateien, ohne dass der Speicher ausgeht?**
-   - Überwachen Sie die JVM-Heap-Größe und passen Sie die Konfigurationen nach Bedarf an.
-2. **Kann Aspose.Cells CSV-Dateien mit nicht standardmäßigen Trennzeichen laden?**
-   - Ja, konfigurieren `LoadOptions` um benutzerdefinierte Trennzeichen anzugeben.
-3. **Was ist, wenn meine CSV-Datei komplexe Datentypen enthält?**
-   - Nutzen Sie die erweiterten Analysefunktionen von Aspose für eine genaue Datendarstellung.
-4. **Wie konvertiere ich eine geladene CSV in ein Excel-Format?**
-   - Nach dem Laden verwenden Sie die `Workbook.save()` Methode mit einem geeigneten Speicherformat.
-5. **Ist die Nutzung von Aspose.Cells kostenlos?**
-   - Zur Evaluierung steht eine temporäre Lizenz zur Verfügung. Für die kommerzielle Nutzung können Sie Lizenzen erwerben.
+**Wie verarbeite ich große CSV-Dateien, ohne dass der Speicher ausgeht?**  
+Überwachen Sie die JVM-Heap-Größe und passen Sie die Konfigurationen nach Bedarf an.
+
+**Kann Aspose.Cells CSV-Dateien mit nicht standardmäßigen Trennzeichen laden?**  
+Ja, konfigurieren `LoadOptions` um benutzerdefinierte Trennzeichen anzugeben.
+
+**Was ist, wenn meine CSV-Datei komplexe Datentypen enthält?**  
+Nutzen Sie die erweiterten Analysefunktionen von Aspose für eine genaue Datendarstellung.
+
+**Wie konvertiere ich eine geladene CSV in ein Excel-Format?**  
+Nach dem Laden verwenden Sie die `Workbook.save()` Methode mit einem geeigneten Speicherformat.
+
+**Ist die Nutzung von Aspose.Cells kostenlos?**  
+Zur Evaluierung steht eine temporäre Lizenz zur Verfügung. Für die kommerzielle Nutzung können Sie Lizenzen erwerben.
 
 ## Ressourcen
 

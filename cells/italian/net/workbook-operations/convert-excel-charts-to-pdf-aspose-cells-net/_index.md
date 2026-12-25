@@ -163,16 +163,20 @@ Seguendo questa guida, hai imparato a convertire i grafici Excel in PDF utilizza
 
 ## Sezione FAQ
 
-1. **Qual è il modo migliore per gestire file Excel di grandi dimensioni?**
-   - Utilizzare pratiche efficienti di gestione della memoria, ad esempio eliminando correttamente gli oggetti e ottimizzando la logica di elaborazione dei dati.
-2. **Posso convertire più grafici contemporaneamente?**
-   - Sì, itera su tutti i grafici in un foglio di lavoro utilizzando i cicli e applica il `ToPdf` metodo individualmente.
-3. **Come gestisco le eccezioni durante la conversione?**
-   - Implementare blocchi try-catch per gestire potenziali errori come problemi di accesso ai file o mancate corrispondenze di formato.
-4. **Aspose.Cells è compatibile con altri linguaggi di programmazione oltre a C#?**
-   - Sì, supporta più linguaggi tramite le sue librerie .NET e Java.
-5. **Cosa succede se riscontro dei colli di bottiglia nelle prestazioni?**
-   - Profila la tua applicazione per identificare le sezioni lente e ottimizzarle aggiornando la libreria o regolando l'utilizzo delle risorse.
+**Qual è il modo migliore per gestire file Excel di grandi dimensioni?**  
+Utilizzare pratiche efficienti di gestione della memoria, ad esempio eliminando correttamente gli oggetti e ottimizzando la logica di elaborazione dei dati.
+
+**Posso convertire più grafici contemporaneamente?**  
+Sì, itera su tutti i grafici in un foglio di lavoro utilizzando i cicli e applica il `ToPdf` metodo individualmente.
+
+**Come gestisco le eccezioni durante la conversione?**  
+Implementare blocchi try-catch per gestire potenziali errori come problemi di accesso ai file o mancate corrispondenze di formato.
+
+**Aspose.Cells è compatibile con altri linguaggi di programmazione oltre a C#?**  
+Sì, supporta più linguaggi tramite le sue librerie .NET e Java.
+
+**Cosa succede se riscontro dei colli di bottiglia nelle prestazioni?**  
+Profila la tua applicazione per identificare le sezioni lente e ottimizzarle aggiornando la libreria o regolando l'utilizzo delle risorse.
 
 ## Risorse
 - [Documentazione](https://reference.aspose.com/cells/net/)

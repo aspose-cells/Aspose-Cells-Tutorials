@@ -144,16 +144,21 @@ Bu kılavuzda, Aspose.Cells for Java kullanarak hücreleri etkili bir şekilde b
 **Sonraki Adımlar:** Excel işleme yeteneklerinizi bir üst seviyeye taşımak için Aspose.Cells ile grafik düzenleme, koşullu biçimlendirme ve veri doğrulama gibi ek işlevleri keşfedin.
 
 ## SSS Bölümü
-1. **Birden fazla çalışma sayfasındaki hücreleri birleştirebilir miyim?**
-   - Evet, ancak aynı çalışma kitabının içinde her çalışma sayfasını ayrı ayrı ele almanız gerekir.
-2. **Metin kaydırma tüm hücre tipleri için kullanılabilir mi?**
-   - Metin kaydırma, öncelikle metin tabanlı hücreler için tasarlanmıştır ve formül veya resim hücrelerini etkilemeyebilir.
-3. **Otomatik uyumlama büyük veri kümelerinde performansı nasıl etkiler?**
-   - Otomatik uyum okunabilirliği artırırken, kapsamlı veriler için işleme süresini artırabilir; seçici kullanarak optimize edin.
-4. **Kodda yapılan birleştirme işlemini geri alabilir miyim?**
-   - Evet, hücreleri kullanarak ayırabilirsiniz `range.unMerge()` eğer gerekirse.
-5. **Birleştirilmiş hücrelerin stiliyle ilgili bazı yaygın sorunlar nelerdir?**
-   - Yanlış hizalama veya yanlış biçimlendirmeyi önlemek için stillerin birleştirmeden sonra uygulandığından emin olun.
+
+**Birden fazla çalışma sayfasındaki hücreleri birleştirebilir miyim?**  
+Evet, ancak aynı çalışma kitabının içinde her çalışma sayfasını ayrı ayrı ele almanız gerekir.
+
+**Metin kaydırma tüm hücre tipleri için kullanılabilir mi?**  
+Metin kaydırma, öncelikle metin tabanlı hücreler için tasarlanmıştır ve formül veya resim hücrelerini etkilemeyebilir.
+
+**Otomatik uyumlama büyük veri kümelerinde performansı nasıl etkiler?**  
+Otomatik uyum okunabilirliği artırırken, kapsamlı veriler için işleme süresini artırabilir; seçici kullanarak optimize edin.
+
+**Kodda yapılan birleştirme işlemini geri alabilir miyim?**  
+Evet, hücreleri kullanarak ayırabilirsiniz `range.unMerge()` eğer gerekirse.
+
+**Birleştirilmiş hücrelerin stiliyle ilgili bazı yaygın sorunlar nelerdir?**  
+Yanlış hizalama veya yanlış biçimlendirmeyi önlemek için stillerin birleştirmeden sonra uygulandığından emin olun.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/cells/java/)

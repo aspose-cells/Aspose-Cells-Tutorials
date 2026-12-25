@@ -136,16 +136,21 @@ För vidare utforskning kan du överväga att integrera Aspose.Cells med andra .
 - Utforska avancerade funktioner i Aspose.Cells för mer komplexa projekt.
 
 ## FAQ-sektion
-1. **Vad är ett namngivet område med arbetsboksomfattning?**
-   Ett namngivet område som är åtkomligt för alla blad i en Excel-arbetsbok, vilket underlättar konsekventa datareferenser.
-2. **Kan jag använda namngivna områden i formler och diagram?**
-   Ja, namngivna områden förenklar formelsyntax och kan refereras till i diagram för dynamiska uppdateringar.
-3. **Hur löser jag konflikter med befintliga namngivna områden?**
-   Se till att ditt nya intervall har ett unikt namn eller uppdatera befintliga namn för att undvika konflikter.
-4. **Är Aspose.Cells gratis?**
-   En tillfällig licens är tillgänglig för provperiod, men köp krävs för längre användning.
-5. **Var kan jag hitta fler resurser om Aspose.Cells?**
-   Besök [Aspose-dokumentation](https://reference.aspose.com/cells/net/) för omfattande guider och API-referenser.
+
+**Vad är ett namngivet område med arbetsboksomfattning?**  
+Ett namngivet område som är åtkomligt för alla blad i en Excel-arbetsbok, vilket underlättar konsekventa datareferenser.
+
+**Kan jag använda namngivna områden i formler och diagram?**  
+Ja, namngivna områden förenklar formelsyntax och kan refereras till i diagram för dynamiska uppdateringar.
+
+**Hur löser jag konflikter med befintliga namngivna områden?**  
+Se till att ditt nya intervall har ett unikt namn eller uppdatera befintliga namn för att undvika konflikter.
+
+**Är Aspose.Cells gratis?**  
+En tillfällig licens är tillgänglig för provperiod, men köp krävs för längre användning.
+
+**Var kan jag hitta fler resurser om Aspose.Cells?**  
+Besök [Aspose-dokumentation](https://reference.aspose.com/cells/net/) för omfattande guider och API-referenser.
 
 ## Resurser
 - **Dokumentation**: [Aspose.Cells .NET-dokumentation](https://reference.aspose.com/cells/net/)

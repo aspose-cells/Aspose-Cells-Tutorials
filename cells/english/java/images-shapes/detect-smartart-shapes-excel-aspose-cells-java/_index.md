@@ -154,20 +154,20 @@ In this tutorial, you’ve learned how to detect SmartArt shapes in Excel files 
 
 ## FAQ Section
 
-1. **How do I handle multiple shapes in a worksheet?**
-   - Iterate over the collection of shapes using `ws.getShapes().toArray()` to process each one individually.
+**How do I handle multiple shapes in a worksheet?**  
+Iterate over the collection of shapes using `ws.getShapes().toArray()` to process each one individually.
 
-2. **Can I detect other types of shapes as well?**
-   - Yes, Aspose.Cells provides methods like `isChart()`, `isTextBox()`, etc., for detecting various shape types.
+**Can I detect other types of shapes as well?**  
+Yes, Aspose.Cells provides methods like `isChart()`, `isTextBox()`, etc., for detecting various shape types.
 
-3. **What if my Excel file doesn't contain any SmartArt shapes?**
-   - The method will return false, indicating no SmartArt is present in the inspected shape collection.
+**What if my Excel file doesn't contain any SmartArt shapes?**  
+The method will return false, indicating no SmartArt is present in the inspected shape collection.
 
-4. **How can I integrate Aspose.Cells with other Java applications?**
-   - Use Aspose’s comprehensive API to handle Excel operations within your application seamlessly.
+**How can I integrate Aspose.Cells with other Java applications?**  
+Use Aspose’s comprehensive API to handle Excel operations within your application seamlessly.
 
-5. **Is there a limit to the size of Excel files I can process?**
-   - While there's no explicit file size limit, processing large files may require additional memory management strategies.
+**Is there a limit to the size of Excel files I can process?**  
+While there's no explicit file size limit, processing large files may require additional memory management strategies.
 
 ## Resources
 

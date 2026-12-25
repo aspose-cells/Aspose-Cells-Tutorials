@@ -143,16 +143,21 @@ Grâce à Aspose.Cells pour Java, vous pouvez facilement personnaliser les param
 - Rejoignez le [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9) pour l'assistance et les mises à jour de la communauté
 
 ## Section FAQ
-1. **Comment configurer Aspose.Cells dans mon projet Java ?**
-   - Utilisez les dépendances Maven ou Gradle pour ajouter Aspose.Cells, en vous assurant que votre `pom.xml` ou `build.gradle` est mis à jour en conséquence.
-2. **Puis-je utiliser cette fonctionnalité avec d’autres versions de fichiers Excel (par exemple, .xlsx) ?**
-   - Oui, Aspose.Cells prend en charge plusieurs formats de fichiers, notamment `.xls` et `.xlsx`.
-3. **Que faire si les barres de défilement ne se cachent pas comme prévu ?**
-   - Vérifiez le chemin de votre classeur, assurez-vous que les dépendances sont correctement configurées et consultez la documentation Aspose pour le dépannage.
-4. **L’utilisation d’Aspose.Cells a-t-elle un coût ?**
-   - Un essai gratuit est disponible ; vous pouvez également obtenir une licence temporaire ou acheter un accès complet en fonction de vos besoins.
-5. **Comment intégrer ces paramètres dans mon application Java existante ?**
-   - Incorporez l’exemple de code fourni, en ajustant les chemins de fichiers et les paramètres selon les besoins pour une intégration transparente.
+
+**Comment configurer Aspose.Cells dans mon projet Java ?**  
+Utilisez les dépendances Maven ou Gradle pour ajouter Aspose.Cells, en vous assurant que votre `pom.xml` ou `build.gradle` est mis à jour en conséquence.
+
+**Puis-je utiliser cette fonctionnalité avec d’autres versions de fichiers Excel (par exemple, .xlsx) ?**  
+Oui, Aspose.Cells prend en charge plusieurs formats de fichiers, notamment `.xls` et `.xlsx`.
+
+**Que faire si les barres de défilement ne se cachent pas comme prévu ?**  
+Vérifiez le chemin de votre classeur, assurez-vous que les dépendances sont correctement configurées et consultez la documentation Aspose pour le dépannage.
+
+**L’utilisation d’Aspose.Cells a-t-elle un coût ?**  
+Un essai gratuit est disponible ; vous pouvez également obtenir une licence temporaire ou acheter un accès complet en fonction de vos besoins.
+
+**Comment intégrer ces paramètres dans mon application Java existante ?**  
+Incorporez l’exemple de code fourni, en ajustant les chemins de fichiers et les paramètres selon les besoins pour une intégration transparente.
 
 ## Ressources
 - [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/java/)

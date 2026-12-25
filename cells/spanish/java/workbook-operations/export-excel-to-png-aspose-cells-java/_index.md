@@ -143,16 +143,21 @@ Explore características adicionales de Aspose.Cells, como la conversión de PDF
 **Llamada a la acción:** ¡Pruebe implementar la solución hoy y vea cómo puede transformar sus procesos de manejo de datos!
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.Cells para Java?**
-   - Es una biblioteca diseñada para crear, manipular y renderizar hojas de cálculo de Excel mediante programación.
-2. **¿Puedo exportar varias hojas a la vez?**
-   - Sí, recorre el `getWorksheets()` Colección para renderizar cada hoja individualmente.
-3. **¿Es posible cambiar las dimensiones de la imagen dinámicamente?**
-   - ¡Por supuesto! Ajustar `setDesiredSize(width, height)` basado en sus necesidades
-4. **¿Cómo puedo manejar archivos grandes de Excel de manera eficiente?**
-   - Utilice los métodos de uso eficiente de la memoria de Aspose.Cells y administre la recolección de basura de Java de manera efectiva.
-5. **¿Dónde puedo encontrar más recursos sobre Aspose.Cells para Java?**
-   - Visita el [Documentación de Aspose.Cells](https://reference.aspose.com/cells/java/) y explorar sus foros para obtener apoyo de la comunidad.
+
+**¿Qué es Aspose.Cells para Java?**  
+Es una biblioteca diseñada para crear, manipular y renderizar hojas de cálculo de Excel mediante programación.
+
+**¿Puedo exportar varias hojas a la vez?**  
+Sí, recorre el `getWorksheets()` Colección para renderizar cada hoja individualmente.
+
+**¿Es posible cambiar las dimensiones de la imagen dinámicamente?**  
+¡Por supuesto! Ajustar `setDesiredSize(width, height)` basado en sus necesidades
+
+**¿Cómo puedo manejar archivos grandes de Excel de manera eficiente?**  
+Utilice los métodos de uso eficiente de la memoria de Aspose.Cells y administre la recolección de basura de Java de manera efectiva.
+
+**¿Dónde puedo encontrar más recursos sobre Aspose.Cells para Java?**  
+Visita el [Documentación de Aspose.Cells](https://reference.aspose.com/cells/java/) y explorar sus foros para obtener apoyo de la comunidad.
 
 ## Recursos
 - **Documentación:** [Referencia de Aspose.Cells para Java](https://reference.aspose.com/cells/java/)

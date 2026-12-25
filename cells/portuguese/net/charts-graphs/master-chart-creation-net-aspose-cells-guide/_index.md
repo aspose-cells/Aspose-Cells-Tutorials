@@ -178,20 +178,20 @@ Os próximos passos incluem explorar recursos mais avançados, como formatação
 
 ## Seção de perguntas frequentes
 
-1. **Como instalo o Aspose.Cells?**
-   - Use o Gerenciador de Pacotes NuGet ou o .NET CLI, conforme mostrado na seção de configuração.
-   
-2. **Posso usar o Aspose.Cells sem uma licença?**
-   - Sim, mas com limitações. Obtenha uma licença temporária ou comercial para funcionalidade completa.
+**Como instalo o Aspose.Cells?**  
+Use o Gerenciador de Pacotes NuGet ou o .NET CLI, conforme mostrado na seção de configuração.
 
-3. **Quais tipos de gráficos são suportados pelo Aspose.Cells?**
-   - Vários tipos, incluindo coluna, linha, pizza e muito mais.
+**Posso usar o Aspose.Cells sem uma licença?**  
+Sim, mas com limitações. Obtenha uma licença temporária ou comercial para funcionalidade completa.
 
-4. **Como altero o tipo de série em um gráfico?**
-   - Modificar o `Type` propriedade de um objeto NSeries conforme demonstrado.
+**Quais tipos de gráficos são suportados pelo Aspose.Cells?**  
+Vários tipos, incluindo coluna, linha, pizza e muito mais.
 
-5. **Onde posso encontrar documentação para Aspose.Cells?**
-   - Visita [Documentação Aspose](https://reference.aspose.com/cells/net/) para guias e exemplos detalhados.
+**Como altero o tipo de série em um gráfico?**  
+Modificar o `Type` propriedade de um objeto NSeries conforme demonstrado.
+
+**Onde posso encontrar documentação para Aspose.Cells?**  
+Visita [Documentação Aspose](https://reference.aspose.com/cells/net/) para guias e exemplos detalhados.
 
 ## Recursos
 

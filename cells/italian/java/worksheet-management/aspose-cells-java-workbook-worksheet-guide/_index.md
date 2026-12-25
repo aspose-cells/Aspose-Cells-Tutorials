@@ -196,13 +196,18 @@ Padroneggiando queste funzionalità essenziali di Aspose.Cells per Java, è poss
 Esplora ulteriormente immergendoti nell'ampio spettro di Aspose.Cells [documentazione](https://reference.aspose.com/cells/java/) oppure provare a integrarlo con altri sistemi Java per migliorarne le funzionalità.
 
 ## Sezione FAQ
-1. **Che cos'è Aspose.Cells per Java?**
-   - Si tratta di una potente libreria per la gestione di file Excel nelle applicazioni Java, che semplifica le attività di manipolazione e automazione dei dati.
-2. **Come posso impostare i titoli di stampa utilizzando Aspose.Cells?**
-   - Utilizzare il `PageSetup.setPrintTitleColumns()` E `setPrintTitleRows()` metodi per definire colonne e righe come titoli di stampa.
-3. **Aspose.Cells è in grado di gestire in modo efficiente file Excel di grandi dimensioni?**
-   - Sì, con una corretta gestione delle risorse e seguendo le best practice per l'utilizzo della memoria.
-4. **Quali sono alcuni casi d'uso comuni per Aspose.Cells in Java?**
-   - Le applicazioni più diffuse sono la rendicontazione finanziaria, l'esportazione di dati e la generazione di modelli dinamici.
-5. **Come posso risolvere i problemi con Aspose.Cells?**
-   - Consultare il [documentazione ufficiale](https://reference.aspose.com/cells/java/) oppure cercare supporto nei forum della comunità.
+
+**Che cos'è Aspose.Cells per Java?**  
+Si tratta di una potente libreria per la gestione di file Excel nelle applicazioni Java, che semplifica le attività di manipolazione e automazione dei dati.
+
+**Come posso impostare i titoli di stampa utilizzando Aspose.Cells?**  
+Utilizzare il `PageSetup.setPrintTitleColumns()` E `setPrintTitleRows()` metodi per definire colonne e righe come titoli di stampa.
+
+**Aspose.Cells è in grado di gestire in modo efficiente file Excel di grandi dimensioni?**  
+Sì, con una corretta gestione delle risorse e seguendo le best practice per l'utilizzo della memoria.
+
+**Quali sono alcuni casi d'uso comuni per Aspose.Cells in Java?**  
+Le applicazioni più diffuse sono la rendicontazione finanziaria, l'esportazione di dati e la generazione di modelli dinamici.
+
+**Come posso risolvere i problemi con Aspose.Cells?**  
+Consultare il [documentazione ufficiale](https://reference.aspose.com/cells/java/) oppure cercare supporto nei forum della comunità.

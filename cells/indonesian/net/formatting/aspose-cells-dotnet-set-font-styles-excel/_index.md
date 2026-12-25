@@ -144,20 +144,20 @@ Siap untuk meningkatkan file Excel Anda? Mulailah bereksperimen dengan Aspose.Ce
 
 ## GYIK szekció
 
-1. **Mire használják az Aspose.Cells for .NET-et?**
-   - Ini adalah pustaka yang dirancang untuk membuat, memodifikasi, dan mengonversi lembar kerja Excel secara terprogram.
+**Mire használják az Aspose.Cells for .NET-et?**  
+Ini adalah pustaka yang dirancang untuk membuat, memodifikasi, dan mengonversi lembar kerja Excel secara terprogram.
 
-2. **Bisakah saya mengubah gaya font selain tebal?**
-   - Ya! Anda dapat mengubah berbagai aspek seperti warna, ukuran, dan huruf miring menggunakan metode yang sama.
+**Bisakah saya mengubah gaya font selain tebal?**  
+Ya! Anda dapat mengubah berbagai aspek seperti warna, ukuran, dan huruf miring menggunakan metode yang sama.
 
-3. **Bagaimana cara menerapkan beberapa gaya ke sel yang berbeda sekaligus?**
-   - Ulangi rentang sel yang diinginkan dan terapkan pengaturan gaya Anda secara individual atau massal.
+**Bagaimana cara menerapkan beberapa gaya ke sel yang berbeda sekaligus?**  
+Ulangi rentang sel yang diinginkan dan terapkan pengaturan gaya Anda secara individual atau massal.
 
-4. **Az Aspose.Cells kompatibilis az Excel összes verziójával?**
-   - Mendukung berbagai format, dari Excel 97/2000 hingga format yang lebih baru seperti XLSX.
+**Az Aspose.Cells kompatibilis az Excel összes verziójával?**  
+Mendukung berbagai format, dari Excel 97/2000 hingga format yang lebih baru seperti XLSX.
 
-5. **Hol találok további forrásokat az Aspose.Cells for .NET-tel kapcsolatban?**
-   - Nézd meg a [hivatalos dokumentáció](https://reference.aspose.com/cells/net/) dan forum komunitas untuk panduan dan dukungan terperinci.
+**Hol találok további forrásokat az Aspose.Cells for .NET-tel kapcsolatban?**  
+Nézd meg a [hivatalos dokumentáció](https://reference.aspose.com/cells/net/) dan forum komunitas untuk panduan dan dukungan terperinci.
 
 ## Erőforrás
 - **Dokumentáció**: Panduan lengkap untuk menggunakan fitur Aspose.Cells. [Látogasson el ide](https://reference.aspose.com/cells/net/)

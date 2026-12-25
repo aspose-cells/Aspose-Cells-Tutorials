@@ -181,20 +181,20 @@ En este tutorial, hemos explicado la creación y el uso de rangos de unión en l
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es un rango de unión en Excel?**
-   - Un rango de unión le permite tratar múltiples rangos de celdas no contiguos como uno solo, simplificando las tareas de manipulación de datos en diferentes columnas.
+**¿Qué es un rango de unión en Excel?**  
+Un rango de unión le permite tratar múltiples rangos de celdas no contiguos como uno solo, simplificando las tareas de manipulación de datos en diferentes columnas.
 
-2. **¿Cómo instalo Aspose.Cells para .NET?**
-   - Utilice los comandos de instalación proporcionados a través de .NET CLI o la consola del administrador de paquetes NuGet.
+**¿Cómo instalo Aspose.Cells para .NET?**  
+Utilice los comandos de instalación proporcionados a través de .NET CLI o la consola del administrador de paquetes NuGet.
 
-3. **¿Puedo utilizar Aspose.Cells con conjuntos de datos grandes?**
-   - Sí, pero considere procesar en fragmentos para administrar el uso de memoria de manera efectiva.
+**¿Puedo utilizar Aspose.Cells con conjuntos de datos grandes?**  
+Sí, pero considere procesar en fragmentos para administrar el uso de memoria de manera efectiva.
 
-4. **¿Qué pasa si mi rango de unión abarca varias hojas?**
-   - Actualmente, los rangos de unión se limitan a celdas dentro de la misma hoja de cálculo. Para operaciones con varias hojas, considere estrategias alternativas o métodos manuales.
+**¿Qué pasa si mi rango de unión abarca varias hojas?**  
+Actualmente, los rangos de unión se limitan a celdas dentro de la misma hoja de cálculo. Para operaciones con varias hojas, considere estrategias alternativas o métodos manuales.
 
-5. **¿Existe un límite en la cantidad de rangos que puedo incluir en una unión?**
-   - Si bien Aspose.Cells no limita explícitamente la cantidad de rangos, el rendimiento puede degradarse con una cantidad excesiva de uniones grandes y complejas.
+**¿Existe un límite en la cantidad de rangos que puedo incluir en una unión?**  
+Si bien Aspose.Cells no limita explícitamente la cantidad de rangos, el rendimiento puede degradarse con una cantidad excesiva de uniones grandes y complejas.
 
 ## Recursos
 

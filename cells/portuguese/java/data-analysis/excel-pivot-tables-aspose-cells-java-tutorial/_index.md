@@ -155,16 +155,21 @@ Neste tutorial, você aprendeu a usar o Aspose.Cells para Java de forma eficaz p
 Como próximo passo, considere explorar recursos adicionais do Aspose.Cells, como criação de gráficos ou avaliação de fórmulas, que ampliam ainda mais sua utilidade em aplicativos de processamento de dados.
 
 ## Seção de perguntas frequentes
-1. **O que é Aspose.Cells para Java?**
-   - É uma biblioteca que permite criar, manipular e salvar programaticamente arquivos do Excel em aplicativos Java.
-2. **Como começo a usar o Aspose.Cells para Java?**
-   - Adicione a dependência Aspose.Cells ao seu projeto via Maven ou Gradle e baixe as bibliotecas necessárias de seus [página de download](https://releases.aspose.com/cells/java/).
-3. **Posso usar o Aspose.Cells sem uma licença?**
-   - Sim, você pode começar com uma avaliação gratuita, mas encontrará limitações, como marcas d'água nos arquivos de saída.
-4. **Como modifico outras propriedades de tabelas dinâmicas usando Aspose.Cells?**
-   - Explorar o `PivotTable` classe na [Documentação Aspose](https://reference.aspose.com/cells/java/) para métodos para personalizar diferentes aspectos, como campos de linha, campos de coluna e muito mais.
-5. **Quais são alguns problemas comuns ao trabalhar com arquivos do Excel programaticamente?**
-   - Os desafios comuns incluem lidar com exceções de E/S de arquivo, gerenciar grandes conjuntos de dados sem ficar sem memória e garantir a compatibilidade entre diferentes versões de formatos do Excel.
+
+**O que é Aspose.Cells para Java?**  
+É uma biblioteca que permite criar, manipular e salvar programaticamente arquivos do Excel em aplicativos Java.
+
+**Como começo a usar o Aspose.Cells para Java?**  
+Adicione a dependência Aspose.Cells ao seu projeto via Maven ou Gradle e baixe as bibliotecas necessárias de seus [página de download](https://releases.aspose.com/cells/java/).
+
+**Posso usar o Aspose.Cells sem uma licença?**  
+Sim, você pode começar com uma avaliação gratuita, mas encontrará limitações, como marcas d'água nos arquivos de saída.
+
+**Como modifico outras propriedades de tabelas dinâmicas usando Aspose.Cells?**  
+Explorar o `PivotTable` classe na [Documentação Aspose](https://reference.aspose.com/cells/java/) para métodos para personalizar diferentes aspectos, como campos de linha, campos de coluna e muito mais.
+
+**Quais são alguns problemas comuns ao trabalhar com arquivos do Excel programaticamente?**  
+Os desafios comuns incluem lidar com exceções de E/S de arquivo, gerenciar grandes conjuntos de dados sem ficar sem memória e garantir a compatibilidade entre diferentes versões de formatos do Excel.
 
 ## Recursos
 - [Documentação do Aspose.Cells para Java](https://reference.aspose.com/cells/java/)

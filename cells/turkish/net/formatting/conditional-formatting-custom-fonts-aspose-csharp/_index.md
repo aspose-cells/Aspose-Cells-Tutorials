@@ -152,20 +152,20 @@ E-tablo yönetim becerilerinizi dönüştürmeye hazır mısınız? Yukarıda ö
 
 ## SSS Bölümü
 
-1. **Projemde .NET için Aspose.Cells'i nasıl kurarım?**
-   - Daha önce gösterildiği gibi NuGet paket yöneticisini veya CLI'yi kullanın.
+**Projemde .NET için Aspose.Cells'i nasıl kurarım?**  
+Daha önce gösterildiği gibi NuGet paket yöneticisini veya CLI'yi kullanın.
 
-2. **Birden fazla yazı tipi stilini aynı anda uygulayabilir miyim?**
-   - Evet, her stil özelliğini şu şekilde yapılandırın: `IsBold`, `IsItalic` aynı şartlarda.
+**Birden fazla yazı tipi stilini aynı anda uygulayabilir miyim?**  
+Evet, her stil özelliğini şu şekilde yapılandırın: `IsBold`, `IsItalic` aynı şartlarda.
 
-3. **Koşullu biçimlendirmem doğru uygulanmıyorsa ne yapmalıyım?**
-   - Aralık ayarlarınızı kontrol edin ve tüm koşulların doğru şekilde tanımlandığından emin olun.
+**Koşullu biçimlendirmem doğru uygulanmıyorsa ne yapmalıyım?**  
+Aralık ayarlarınızı kontrol edin ve tüm koşulların doğru şekilde tanımlandığından emin olun.
 
-4. **Aspose.Cells for .NET'i Excel dosyalarıyla kullanmanın herhangi bir sınırlaması var mı?**
-   - Güçlü olmasına rağmen dosya boyutu sınırlamalarına ve bellek kullanımı hususlarına dikkat edin.
+**Aspose.Cells for .NET'i Excel dosyalarıyla kullanmanın herhangi bir sınırlaması var mı?**  
+Güçlü olmasına rağmen dosya boyutu sınırlamalarına ve bellek kullanımı hususlarına dikkat edin.
 
-5. **Aspose.Cells'deki diğer biçimlendirme seçenekleri hakkında daha fazla bilgi nasıl edinebilirim?**
-   - Ziyaret edin [resmi belgeler](https://reference.aspose.com/cells/net/) Kapsamlı kılavuzlar ve örnekler için.
+**Aspose.Cells'deki diğer biçimlendirme seçenekleri hakkında daha fazla bilgi nasıl edinebilirim?**  
+Ziyaret edin [resmi belgeler](https://reference.aspose.com/cells/net/) Kapsamlı kılavuzlar ve örnekler için.
 
 ## Kaynaklar
 

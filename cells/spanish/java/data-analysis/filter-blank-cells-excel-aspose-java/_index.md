@@ -161,20 +161,20 @@ Te animamos a que [Intente implementar esta solución](https://releases.aspose.c
 
 ## Sección de preguntas frecuentes (H2)
 
-1. **¿Cómo puedo filtrar las celdas que no están en blanco?**
-   - Usar `matchNonBlanks` Método para apuntar a celdas no vacías.
+**¿Cómo puedo filtrar las celdas que no están en blanco?**  
+Usar `matchNonBlanks` Método para apuntar a celdas no vacías.
 
-2. **¿Qué pasa si quiero aplicar filtros en varias columnas?**
-   - Llamar `matchBlanks` o `matchNonBlanks` para cada índice de columna que desee filtrar.
+**¿Qué pasa si quiero aplicar filtros en varias columnas?**  
+Llamar `matchBlanks` o `matchNonBlanks` para cada índice de columna que desee filtrar.
 
-3. **¿Puede Aspose.Cells manejar archivos grandes de Excel de manera eficiente?**
-   - Sí, está diseñado para trabajar con grandes conjuntos de datos de manera eficiente.
+**¿Puede Aspose.Cells manejar archivos grandes de Excel de manera eficiente?**  
+Sí, está diseñado para trabajar con grandes conjuntos de datos de manera eficiente.
 
-4. **¿Qué pasa si encuentro un error de licencia durante la configuración?**
-   - Asegúrese de que la ruta del archivo de licencia sea correcta y que la versión de la biblioteca coincida con su licencia.
+**¿Qué pasa si encuentro un error de licencia durante la configuración?**  
+Asegúrese de que la ruta del archivo de licencia sea correcta y que la versión de la biblioteca coincida con su licencia.
 
-5. **¿Hay soporte para otros formatos de hojas de cálculo?**
-   - Aspose.Cells admite varios formatos como XLSX, CSV, ODS, etc.
+**¿Hay soporte para otros formatos de hojas de cálculo?**  
+Aspose.Cells admite varios formatos como XLSX, CSV, ODS, etc.
 
 ## Recursos
 - [Documentación de Aspose.Cells](https://reference.aspose.com/cells/java/)

@@ -137,16 +137,21 @@ Az útmutató követésével megtanultad, hogyan valósíthatsz meg egyéni szá
 **Következő lépések**Kísérletezz az Aspose.Cells-en belül elérhető egyéb formázási lehetőségekkel, például a feltételes formázással vagy a diagrambővítésekkel.
 
 ## GYIK szekció
-1. **Hogyan szerezhetek ideiglenes licencet az Aspose.Cells-hez?**
-   - Jelentkezzen a [Ideiglenes licencoldal](https://purchase.aspose.com/temporary-license/).
-2. **Milyen formátumok támogatottak az egyéni számstílusokhoz az Aspose.Cells-ben?**
-   - Dátum, százalék, pénznem és egyebek, szabványos Excel formátumú karakterláncok használatával.
-3. **Használhatom az Aspose.Cells-t más .NET nyelvekkel, például a VB.NET-tel?**
-   - Igen, a függvénytár kompatibilis az összes .NET által támogatott nyelven.
-4. **Mit tegyek, ha a formázott számaim nem jelennek meg megfelelően?**
-   - Ellenőrizd az egyéni számformátum-karakterláncot elgépelések vagy szintaktikai hibák szempontjából.
-5. **Hol találok további példákat az Aspose.Cells használatára?**
-   - Részletes dokumentációt és mintakódokat itt tekinthet meg: [Aspose dokumentáció](https://reference.aspose.com/cells/net/).
+
+**Hogyan szerezhetek ideiglenes licencet az Aspose.Cells-hez?**  
+Jelentkezzen a [Ideiglenes licencoldal](https://purchase.aspose.com/temporary-license/).
+
+**Milyen formátumok támogatottak az egyéni számstílusokhoz az Aspose.Cells-ben?**  
+Dátum, százalék, pénznem és egyebek, szabványos Excel formátumú karakterláncok használatával.
+
+**Használhatom az Aspose.Cells-t más .NET nyelvekkel, például a VB.NET-tel?**  
+Igen, a függvénytár kompatibilis az összes .NET által támogatott nyelven.
+
+**Mit tegyek, ha a formázott számaim nem jelennek meg megfelelően?**  
+Ellenőrizd az egyéni számformátum-karakterláncot elgépelések vagy szintaktikai hibák szempontjából.
+
+**Hol találok további példákat az Aspose.Cells használatára?**  
+Részletes dokumentációt és mintakódokat itt tekinthet meg: [Aspose dokumentáció](https://reference.aspose.com/cells/net/).
 
 ## Erőforrás
 - [Aspose.Cells .NET dokumentációhoz](https://reference.aspose.com/cells/net/)

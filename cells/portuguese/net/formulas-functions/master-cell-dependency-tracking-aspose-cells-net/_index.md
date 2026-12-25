@@ -126,16 +126,21 @@ Você aprendeu a usar o Aspose.Cells .NET para rastrear células dependentes no 
 Explore a integração dessas técnicas em aplicativos maiores ou aprofunde-se nos recursos do Aspose.Cells, como manipulação de gráficos ou formatação avançada.
 
 ## Seção de perguntas frequentes
-1. **Qual é o uso principal do rastreamento de dependências de células?**
-   - Entendendo as interconexões de dados que afetam os cálculos em uma pasta de trabalho do Excel.
-2. **Posso rastrear dependências para várias células de uma só vez?**
-   - Sim, itere em um intervalo e aplique verificações de dependência a cada célula.
-3. **O que devo fazer se a biblioteca Aspose.Cells não for reconhecida?**
-   - Garanta a instalação correta via NuGet e referências de projeto adequadas.
-4. **Existe algum custo associado ao uso do Aspose.Cells para .NET?**
-   - Um teste gratuito está disponível, mas é necessário comprar uma licença para uso a longo prazo.
-5. **Como lidar com erros ao rastrear dependências?**
-   - Implemente blocos try-catch para gerenciar exceções e garantir uma execução suave.
+
+**Qual é o uso principal do rastreamento de dependências de células?**  
+Entendendo as interconexões de dados que afetam os cálculos em uma pasta de trabalho do Excel.
+
+**Posso rastrear dependências para várias células de uma só vez?**  
+Sim, itere em um intervalo e aplique verificações de dependência a cada célula.
+
+**O que devo fazer se a biblioteca Aspose.Cells não for reconhecida?**  
+Garanta a instalação correta via NuGet e referências de projeto adequadas.
+
+**Existe algum custo associado ao uso do Aspose.Cells para .NET?**  
+Um teste gratuito está disponível, mas é necessário comprar uma licença para uso a longo prazo.
+
+**Como lidar com erros ao rastrear dependências?**  
+Implemente blocos try-catch para gerenciar exceções e garantir uma execução suave.
 
 ## Recursos
 - [Documentação do Aspose.Cells](https://reference.aspose.com/cells/net/)

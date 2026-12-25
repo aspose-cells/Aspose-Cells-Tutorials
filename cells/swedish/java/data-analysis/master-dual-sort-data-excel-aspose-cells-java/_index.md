@@ -163,20 +163,21 @@ den här guiden utforskade vi hur man implementerar masterfunktionalitet för du
 För ytterligare utforskning av Aspose.Cells funktioner, överväg att fördjupa dig i dess omfattande dokumentation eller experimentera med ytterligare funktioner.
 
 ## FAQ-sektion
-1. **Vilket är det bästa sättet att hantera mycket stora Excel-filer med Aspose.Cells för Java?**
-   - Överväg att använda strömmande API:er för att minimera minnesanvändningen.
 
-2. **Kan jag sortera data i olika kalkylblad inom samma arbetsbok?**
-   - Ja, ange målarbetsbladet när du anropar `sort` metod.
+**Vilket är det bästa sättet att hantera mycket stora Excel-filer med Aspose.Cells för Java?**  
+Överväg att använda strömmande API:er för att minimera minnesanvändningen.
 
-3. **Hur felsöker jag sorteringsfel?**
-   - Se till att dina cellindex och områdesdefinitioner är korrekta.
+**Kan jag sortera data i olika kalkylblad inom samma arbetsbok?**  
+Ja, ange målarbetsbladet när du anropar `sort` metod.
 
-4. **Är Aspose.Cells kompatibelt med andra Java-ramverk eller bibliotek?**
-   - Den integreras väl med olika Java-byggverktyg som Maven och Gradle.
+**Hur felsöker jag sorteringsfel?**  
+Se till att dina cellindex och områdesdefinitioner är korrekta.
 
-5. **Vilka licensalternativ finns det för Aspose.Cells?**
-   - Skaffa en tillfällig licens för att utforska funktioner utan begränsningar, eller köp en permanent licens för långvarig användning.
+**Är Aspose.Cells kompatibelt med andra Java-ramverk eller bibliotek?**  
+Den integreras väl med olika Java-byggverktyg som Maven och Gradle.
+
+**Vilka licensalternativ finns det för Aspose.Cells?**  
+Skaffa en tillfällig licens för att utforska funktioner utan begränsningar, eller köp en permanent licens för långvarig användning.
 
 ## Resurser
 - [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/java/)

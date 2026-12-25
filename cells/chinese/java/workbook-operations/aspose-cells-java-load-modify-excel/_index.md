@@ -160,16 +160,20 @@ Aspose.Cells for Java 可以在许多实际场景中使用，例如：
 
 ## 常见问题解答部分
 
-1. **如何使用 Maven 安装 Aspose.Cells for Java？**  
-   将上面提供的依赖片段添加到您的 `pom。xml`.
-2. **Aspose.Cells 中的“ListObject”是什么？**  
-   ListObject 表示 Excel 工作表中的表或列表。
-3. **我可以修改工作簿中的多个表吗？**  
-   是的，迭代 `worksheet.getListObjects()` 访问和修改每个表。
-4. **如何高效地处理大型工作簿？**  
-   尽可能使用 Java 的垃圾收集并分块处理数据。
-5. **在哪里可以找到有关 Aspose.Cells for Java 的更多文档？**  
-   访问 [Aspose.Cells文档](https://reference.aspose.com/cells/java/) 以获得全面的指南和 API 参考。
+**如何使用 Maven 安装 Aspose.Cells for Java？**  
+将上面提供的依赖片段添加到您的 `pom。xml`.
+
+**Aspose.Cells 中的“ListObject”是什么？**  
+ListObject 表示 Excel 工作表中的表或列表。
+
+**我可以修改工作簿中的多个表吗？**  
+是的，迭代 `worksheet.getListObjects()` 访问和修改每个表。
+
+**如何高效地处理大型工作簿？**  
+尽可能使用 Java 的垃圾收集并分块处理数据。
+
+**在哪里可以找到有关 Aspose.Cells for Java 的更多文档？**  
+访问 [Aspose.Cells文档](https://reference.aspose.com/cells/java/) 以获得全面的指南和 API 参考。
 
 ## 资源
 - [文档](https://reference.aspose.com/cells/java/)

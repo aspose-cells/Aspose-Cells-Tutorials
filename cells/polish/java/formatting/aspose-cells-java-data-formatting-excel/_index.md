@@ -148,16 +148,20 @@ Teraz nauczyłeś się, jak stosować formaty liczb i niestandardowych dat za po
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Cells dla Java?**
-   - Biblioteka umożliwiająca programowe zarządzanie plikami Excela w języku Java.
-2. **Jak sformatować wiele wierszy przy użyciu tego samego stylu?**
-   - Przeciągnij pętlę przez każdy rząd i zastosuj styl za pomocą `applyStyle` metoda.
-3. **Czy mogę korzystać z tej biblioteki bez zakupu licencji?**
-   - Tak, możesz zacząć od bezpłatnego okresu próbnego, aby poznać jego funkcje.
-4. **Czy można sformatować całe arkusze na raz?**
-   - Mimo że ta opcja nie jest bezpośrednio obsługiwana dla całych arkuszy, można efektywnie stosować style do wierszy i kolumn.
-5. **Jakie są wymagania systemowe dla korzystania z Aspose.Cells?**
-   - Zgodne środowisko Java (JDK 8+) i środowisko IDE, np. IntelliJ IDEA lub Eclipse.
+**Czym jest Aspose.Cells dla Java?**  
+Biblioteka umożliwiająca programowe zarządzanie plikami Excela w języku Java.
+
+**Jak sformatować wiele wierszy przy użyciu tego samego stylu?**  
+Przeciągnij pętlę przez każdy rząd i zastosuj styl za pomocą `applyStyle` metoda.
+
+**Czy mogę korzystać z tej biblioteki bez zakupu licencji?**  
+Tak, możesz zacząć od bezpłatnego okresu próbnego, aby poznać jego funkcje.
+
+**Czy można sformatować całe arkusze na raz?**  
+Mimo że ta opcja nie jest bezpośrednio obsługiwana dla całych arkuszy, można efektywnie stosować style do wierszy i kolumn.
+
+**Jakie są wymagania systemowe dla korzystania z Aspose.Cells?**  
+Zgodne środowisko Java (JDK 8+) i środowisko IDE, np. IntelliJ IDEA lub Eclipse.
 
 ## Zasoby
 

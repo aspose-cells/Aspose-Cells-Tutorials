@@ -143,20 +143,20 @@ DataTable dt = worksheet.Cells.ExportDataTable(0, 0, totalRows, totalColumns, op
 
 ## FAQ 섹션
 
-1. **Aspose.Cells .NET을 사용하기 위한 시스템 요구 사항은 무엇입니까?**
-   - .NET Framework 또는 .NET Core가 설치된 Windows 환경.
-   
-2. **Aspose.Cells를 사용하면 대용량 Excel 파일을 효율적으로 처리할 수 있나요?**
-   - 네, 최적화된 메모리 사용으로 방대한 데이터 세트를 관리하도록 설계되었습니다.
+**Aspose.Cells .NET을 사용하기 위한 시스템 요구 사항은 무엇입니까?**  
+.NET Framework 또는 .NET Core가 설치된 Windows 환경.
 
-3. **Aspose.Cells를 사용하여 Excel 수식을 읽고 쓰는 데 대한 지원이 있나요?**
-   - 물론입니다! Aspose.Cells는 수식 계산을 포함한 다양한 Excel 기능을 지원합니다.
+**Aspose.Cells를 사용하면 대용량 Excel 파일을 효율적으로 처리할 수 있나요?**  
+네, 최적화된 메모리 사용으로 방대한 데이터 세트를 관리하도록 설계되었습니다.
 
-4. **데이터 표를 내보낼 때 숨겨진 행/열을 어떻게 처리합니까?**
-   - 사용하세요 `PlotVisibleColumns` 내보내기에서 제외할 수 있는 옵션입니다.
+**Aspose.Cells를 사용하여 Excel 수식을 읽고 쓰는 데 대한 지원이 있나요?**  
+물론입니다! Aspose.Cells는 수식 계산을 포함한 다양한 Excel 기능을 지원합니다.
 
-5. **Aspose.Cells .NET에는 어떤 유형의 라이선스가 제공됩니까?**
-   - 임시 라이선스, 무료 평가판 중에서 선택하거나 상업적 용도로 사용할 경우 전체 라이선스를 구매할 수 있습니다.
+**데이터 표를 내보낼 때 숨겨진 행/열을 어떻게 처리합니까?**  
+사용하세요 `PlotVisibleColumns` 내보내기에서 제외할 수 있는 옵션입니다.
+
+**Aspose.Cells .NET에는 어떤 유형의 라이선스가 제공됩니까?**  
+임시 라이선스, 무료 평가판 중에서 선택하거나 상업적 용도로 사용할 경우 전체 라이선스를 구매할 수 있습니다.
 
 ## 자원
 

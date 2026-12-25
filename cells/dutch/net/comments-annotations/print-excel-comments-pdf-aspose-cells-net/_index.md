@@ -114,20 +114,21 @@ Door deze handleiding te volgen, hebt u geleerd hoe u opmerkingen uit een Excel-
 **Volgende stappen**: Ontdek de extra functies van Aspose.Cells, zoals gegevensmanipulatie of het genereren van grafieken, om uw toepassingen verder te verrijken.
 
 ## FAQ-sectie
-1. **Hoe installeer ik Aspose.Cells voor .NET op mijn systeem?**
-   - Gebruik de .NET CLI of Package Manager zoals hierboven weergegeven.
 
-2. **Kan ik opmerkingen binnen het werkblad afdrukken in plaats van aan het einde?**
-   - Ja, gebruik `PrintCommentsType.PrintInPlace` om dit effect te bereiken.
+**Hoe installeer ik Aspose.Cells voor .NET op mijn systeem?**  
+Gebruik de .NET CLI of Package Manager zoals hierboven weergegeven.
 
-3. **Is Aspose.Cells gratis te gebruiken?**
-   - Er is een proefversie beschikbaar, maar voor uitgebreid gebruik is een licentie nodig.
+**Kan ik opmerkingen binnen het werkblad afdrukken in plaats van aan het einde?**  
+Ja, gebruik `PrintCommentsType.PrintInPlace` om dit effect te bereiken.
 
-4. **Welke bestandsindelingen kan ik exporteren vanuit Excel met Aspose.Cells?**
-   - Het ondersteunt meerdere formaten, waaronder PDF, XLSX, CSV en meer.
+**Is Aspose.Cells gratis te gebruiken?**  
+Er is een proefversie beschikbaar, maar voor uitgebreid gebruik is een licentie nodig.
 
-5. **Waar kan ik ondersteuning vinden als ik problemen ondervind?**
-   - Bezoek het officiële Aspose-forum voor community- en professionele ondersteuning.
+**Welke bestandsindelingen kan ik exporteren vanuit Excel met Aspose.Cells?**  
+Het ondersteunt meerdere formaten, waaronder PDF, XLSX, CSV en meer.
+
+**Waar kan ik ondersteuning vinden als ik problemen ondervind?**  
+Bezoek het officiële Aspose-forum voor community- en professionele ondersteuning.
 
 ## Bronnen
 - [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/)

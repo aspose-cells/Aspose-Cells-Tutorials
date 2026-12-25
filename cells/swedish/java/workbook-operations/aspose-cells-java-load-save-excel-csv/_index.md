@@ -100,16 +100,22 @@ Nu förstår du hur du laddar, konfigurerar och sparar Excel-arbetsböcker som C
 **Nästa steg:**
 Utforska ytterligare funktioner i Aspose.Cells, såsom datamanipulation och avancerad formatering för att förbättra funktionaliteten.
 ## FAQ-sektion
-1. **Hur hanterar jag stora filer med Aspose.Cells?**
-   - Använd strömmande API:er och optimera minnesanvändningen genom att snabbt kassera resurser.
-2. **Kan jag använda Aspose.Cells utan produktionslicens?**
-   - En kommersiell licens krävs för produktion; börja med en testperiod för att utforska möjligheterna.
-3. **Hur hanterar jag olika CSV-avgränsare?**
-   - Konfigurera `TxtSaveOptions` med hjälp av metoder som `setSeparator(';')`.
-4. **Vad händer om min arbetsbok innehåller formler?**
-   - Aspose.Cells beräknar och exporterar formelresultat när de sparas till textformat.
-5. **Kan jag anpassa cellformateringen under konverteringen?**
-   - Ja, utforska ytterligare alternativ i Aspose.Cells för stilisering och datapresentation.
+
+**Hur hanterar jag stora filer med Aspose.Cells?**  
+Använd strömmande API:er och optimera minnesanvändningen genom att snabbt kassera resurser.
+
+**Kan jag använda Aspose.Cells utan produktionslicens?**  
+En kommersiell licens krävs för produktion; börja med en testperiod för att utforska möjligheterna.
+
+**Hur hanterar jag olika CSV-avgränsare?**  
+Konfigurera `TxtSaveOptions` med hjälp av metoder som `setSeparator(';')`.
+
+**Vad händer om min arbetsbok innehåller formler?**  
+Aspose.Cells beräknar och exporterar formelresultat när de sparas till textformat.
+
+**Kan jag anpassa cellformateringen under konverteringen?**  
+Ja, utforska ytterligare alternativ i Aspose.Cells för stilisering och datapresentation.
+
 ## Resurser
 - [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/java/)
 - [Ladda ner Aspose.Cells](https://releases.aspose.com/cells/java/)

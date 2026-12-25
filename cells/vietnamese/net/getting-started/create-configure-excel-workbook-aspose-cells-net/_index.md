@@ -132,16 +132,21 @@ Bạn đã học cách tạo và cấu hình sổ làm việc Excel bằng Aspos
 - Khám phá tài liệu Aspose.Cells để biết thêm các tính năng.
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để cài đặt Aspose.Cells trong Visual Studio?**
-   - Sử dụng .NET CLI hoặc Package Manager như được hiển thị ở trên.
-2. **Tôi có thể sửa đổi các tệp Excel hiện có không?**
-   - Có, tải một tập tin hiện có với `new Workbook("path_to_file.xlsx")`.
-3. **Chức năng chính của Aspose.Cells dành cho .NET là gì?**
-   - Nó cho phép tạo, sửa đổi và lưu bảng tính Excel theo chương trình.
-4. **Làm thế nào để xử lý các tập dữ liệu lớn một cách hiệu quả?**
-   - Sử dụng luồng và hoạt động hàng loạt để quản lý việc sử dụng bộ nhớ hiệu quả.
-5. **Aspose.Cells có miễn phí sử dụng không?**
-   - Có phiên bản dùng thử nhưng cần phải có giấy phép để sử dụng cho mục đích thương mại.
+
+**Làm thế nào để cài đặt Aspose.Cells trong Visual Studio?**  
+Sử dụng .NET CLI hoặc Package Manager như được hiển thị ở trên.
+
+**Tôi có thể sửa đổi các tệp Excel hiện có không?**  
+Có, tải một tập tin hiện có với `new Workbook("path_to_file.xlsx")`.
+
+**Chức năng chính của Aspose.Cells dành cho .NET là gì?**  
+Nó cho phép tạo, sửa đổi và lưu bảng tính Excel theo chương trình.
+
+**Làm thế nào để xử lý các tập dữ liệu lớn một cách hiệu quả?**  
+Sử dụng luồng và hoạt động hàng loạt để quản lý việc sử dụng bộ nhớ hiệu quả.
+
+**Aspose.Cells có miễn phí sử dụng không?**  
+Có phiên bản dùng thử nhưng cần phải có giấy phép để sử dụng cho mục đích thương mại.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/)

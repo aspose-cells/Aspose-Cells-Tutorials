@@ -143,16 +143,21 @@ Sie sollten nun gut verstehen, wie Sie mit Aspose.Cells für .NET Designdaten au
 Versuchen Sie, diese Techniken in einem kleinen Projekt zu implementieren, um Ihr Verständnis zu festigen. Experimentieren Sie mit verschiedenen Excel-Dateien, um die gesamte Bandbreite der Gestaltungsmöglichkeiten von Aspose.Cells für .NET zu erkunden.
 
 ## FAQ-Bereich
-1. **Kann ich Designdaten aus mehreren Arbeitsmappen gleichzeitig extrahieren?**
-   - Ja, Sie können über eine Sammlung von Arbeitsmappenobjekten iterieren und eine ähnliche Extraktionslogik anwenden.
-2. **Was passiert, wenn auf meine Datei kein Design angewendet wurde?**
-   - Der Code zeigt das Fehlen von Designinformationen an, indem er Standardmeldungen wie „Für das Design ist keine Vordergrundfarbe definiert“ ausgibt.
-3. **Ist Aspose.Cells für .NET mit allen Versionen von Excel-Dateien kompatibel?**
-   - Ja, es unterstützt eine Vielzahl von Excel-Formaten, einschließlich XLSX und XLSB.
-4. **Wie gehe ich mit Fehlern bei der Themenextraktion um?**
-   - Implementieren Sie Try-Catch-Blöcke um Ihren Code, um Ausnahmen elegant zu verwalten.
-5. **Wo finde ich weitere Informationen zu Aspose.Cells für .NET?**
-   - Überprüfen Sie die offizielle Dokumentation: [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/).
+
+**Kann ich Designdaten aus mehreren Arbeitsmappen gleichzeitig extrahieren?**  
+Ja, Sie können über eine Sammlung von Arbeitsmappenobjekten iterieren und eine ähnliche Extraktionslogik anwenden.
+
+**Was passiert, wenn auf meine Datei kein Design angewendet wurde?**  
+Der Code zeigt das Fehlen von Designinformationen an, indem er Standardmeldungen wie „Für das Design ist keine Vordergrundfarbe definiert“ ausgibt.
+
+**Ist Aspose.Cells für .NET mit allen Versionen von Excel-Dateien kompatibel?**  
+Ja, es unterstützt eine Vielzahl von Excel-Formaten, einschließlich XLSX und XLSB.
+
+**Wie gehe ich mit Fehlern bei der Themenextraktion um?**  
+Implementieren Sie Try-Catch-Blöcke um Ihren Code, um Ausnahmen elegant zu verwalten.
+
+**Wo finde ich weitere Informationen zu Aspose.Cells für .NET?**  
+Überprüfen Sie die offizielle Dokumentation: [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/).
 
 ## Ressourcen
 - **Dokumentation:** [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/)

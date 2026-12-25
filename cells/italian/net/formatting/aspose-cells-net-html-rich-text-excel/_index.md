@@ -172,20 +172,20 @@ Per continuare a esplorare le potenzialità di Aspose.Cells, valuta la possibili
 
 ## Sezione FAQ
 
-1. **Posso usare la formattazione HTML per intere righe o colonne?**
-   - Sebbene le singole celle supportino l'HTML, è possibile applicare stili a più celle utilizzando intervalli di celle.
+**Posso usare la formattazione HTML per intere righe o colonne?**  
+Sebbene le singole celle supportino l'HTML, è possibile applicare stili a più celle utilizzando intervalli di celle.
 
-2. **Quali tipi di tag HTML sono supportati da Aspose.Cells?**
-   - Sono supportati stili di testo di base e proprietà dei caratteri quali grassetto, corsivo, sottolineato, colore e famiglia.
+**Quali tipi di tag HTML sono supportati da Aspose.Cells?**  
+Sono supportati stili di testo di base e proprietà dei caratteri quali grassetto, corsivo, sottolineato, colore e famiglia.
 
-3. **È possibile unire celle con formattazione avanzata in Excel?**
-   - Sì, puoi unire le celle utilizzando `Merge` su un intervallo di celle prima di applicare gli stili HTML.
+**È possibile unire celle con formattazione avanzata in Excel?**  
+Sì, puoi unire le celle utilizzando `Merge` su un intervallo di celle prima di applicare gli stili HTML.
 
-4. **Come posso gestire in modo efficiente file Excel di grandi dimensioni con Aspose.Cells?**
-   - Utilizza tecniche di elaborazione dati efficienti e sfrutta le funzionalità di ottimizzazione della memoria di Aspose.Cells per cartelle di lavoro di grandi dimensioni.
+**Come posso gestire in modo efficiente file Excel di grandi dimensioni con Aspose.Cells?**  
+Utilizza tecniche di elaborazione dati efficienti e sfrutta le funzionalità di ottimizzazione della memoria di Aspose.Cells per cartelle di lavoro di grandi dimensioni.
 
-5. **Posso applicare la formattazione condizionale al testo HTML nelle celle?**
-   - La formattazione condizionale può essere applicata separatamente dagli stili HTML, consentendo di utilizzare entrambi in modo efficace.
+**Posso applicare la formattazione condizionale al testo HTML nelle celle?**  
+La formattazione condizionale può essere applicata separatamente dagli stili HTML, consentendo di utilizzare entrambi in modo efficace.
 
 ## Risorse
 

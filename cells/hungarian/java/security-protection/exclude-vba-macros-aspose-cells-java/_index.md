@@ -183,11 +183,12 @@ Ebben az útmutatóban megtanulta, hogyan zárhat ki VBA-makrókat az Excel-munk
 Készen áll a megoldás bevezetésére? Kezdje el egy ingyenes próbaverzióval még ma!
 
 ## GYIK szekció
-1. **Hogyan tudom beállítani az Aspose.Cells-t Maven vagy Gradle nélkül?**
-   - Töltsd le a JAR fájlt innen [Aspose letöltések](https://releases.aspose.com/cells/java/), és manuálisan adja hozzá a projekt építési útvonalához.
 
-2. **Kizárhatok más komponenseket is a VBA makrókon kívül?**
-   - Igen, állítsa be `LoadFilter` beállítások ennek megfelelően a különböző munkafüzet-összetevők szűréséhez.
+**Hogyan tudom beállítani az Aspose.Cells-t Maven vagy Gradle nélkül?**  
+Töltsd le a JAR fájlt innen [Aspose letöltések](https://releases.aspose.com/cells/java/), és manuálisan adja hozzá a projekt építési útvonalához.
 
-3. **Mi van, ha a munkafüzetem a szűrés után is tartalmaz VBA-t?**
-   - Győződjön meg a fájl elérési útjáról, és ellenőrizze, hogy `LoadOptions` megfelelően vannak konfigurálva.
+**Kizárhatok más komponenseket is a VBA makrókon kívül?**  
+Igen, állítsa be `LoadFilter` beállítások ennek megfelelően a különböző munkafüzet-összetevők szűréséhez.
+
+**Mi van, ha a munkafüzetem a szűrés után is tartalmaz VBA-t?**  
+Győződjön meg a fájl elérési útjáról, és ellenőrizze, hogy `LoadOptions` megfelelően vannak konfigurálva.

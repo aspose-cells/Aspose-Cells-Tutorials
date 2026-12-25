@@ -150,16 +150,21 @@ Daha da ileri gitmek için Aspose.Cells tarafından sunulan ek sıralama özelli
 Excel işleme yeteneklerinizi geliştirmeye hazır mısınız? Bu çözümü bugün deneyin!
 
 ## SSS Bölümü
-1. **Birden fazla sütunu farklı sıralarda nasıl sıralayabilirim?**
-   - Kullanın `addKey` Her sıralama kriterini tanımlamak için farklı parametrelerle yöntemi birden fazla kez deneyin.
-2. **Lisans olmadan Aspose.Cells for Java'yı kullanabilir miyim?**
-   - Evet, ancak işlenen satır ve hücre sayısında sınırlamalarla değerlendirme modunda çalışır.
-3. **Maven/Gradle ile Aspose.Cells kurulumunda karşılaşılan yaygın hatalar nelerdir?**
-   - Emin olun ki `pom.xml` veya `build.gradle` dosya bağımlılıklar için belirtilen doğru sürüme sahip.
-4. **Projeme geçici lisansı nasıl uygulayabilirim?**
-   - Geçici lisansı şuradan indirin: [Aspose web sitesi](https://purchase.aspose.com/temporary-license/) ve kullan `setLicense` Kurulum kılavuzunda gösterildiği gibi bir yöntem kullanın.
-5. **Verileri diğer hücre özelliklerine göre sıralamak mümkün müdür?**
-   - Evet, Aspose.Cells çok yönlü API'si aracılığıyla değerlere, yazı tiplerine ve hatta özel ölçütlere göre sıralamayı destekler.
+
+**Birden fazla sütunu farklı sıralarda nasıl sıralayabilirim?**  
+Kullanın `addKey` Her sıralama kriterini tanımlamak için farklı parametrelerle yöntemi birden fazla kez deneyin.
+
+**Lisans olmadan Aspose.Cells for Java'yı kullanabilir miyim?**  
+Evet, ancak işlenen satır ve hücre sayısında sınırlamalarla değerlendirme modunda çalışır.
+
+**Maven/Gradle ile Aspose.Cells kurulumunda karşılaşılan yaygın hatalar nelerdir?**  
+Emin olun ki `pom.xml` veya `build.gradle` dosya bağımlılıklar için belirtilen doğru sürüme sahip.
+
+**Projeme geçici lisansı nasıl uygulayabilirim?**  
+Geçici lisansı şuradan indirin: [Aspose web sitesi](https://purchase.aspose.com/temporary-license/) ve kullan `setLicense` Kurulum kılavuzunda gösterildiği gibi bir yöntem kullanın.
+
+**Verileri diğer hücre özelliklerine göre sıralamak mümkün müdür?**  
+Evet, Aspose.Cells çok yönlü API'si aracılığıyla değerlere, yazı tiplerine ve hatta özel ölçütlere göre sıralamayı destekler.
 
 ## Kaynaklar
 - [Aspose.Cells Java Belgeleri](https://reference.aspose.com/cells/java/)

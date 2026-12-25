@@ -126,16 +126,21 @@ Sekarang, Anda seharusnya sudah merasa nyaman dalam menyesuaikan legenda bagan m
 **Következő lépések**:Coba terapkan solusi ini di proyek Anda berikutnya atau jelajahi opsi penyesuaian lebih lanjut yang tersedia di Aspose.Cells.
 
 ## GYIK szekció
-1. **Bagaimana cara mengajukan lisensi sementara?**
-   - Látogassa meg a [Aspose ideiglenes engedély](https://purchase.aspose.com/temporary-license/) halaman dan ikuti petunjuk untuk menerapkannya dalam kode Anda.
-2. **Dapatkah saya menggunakan fitur ini dengan file Excel dari versi yang berbeda?**
-   - Ya, Aspose.Cells mendukung berbagai format Excel termasuk XLSX, XLS, dll.
-3. **Apa yang harus saya lakukan jika indeks grafik saya salah?**
-   - Periksa ulang buku kerja untuk memastikan Anda mengakses bagan yang benar berdasarkan indeksnya.
-4. **Bagaimana saya dapat mengoptimalkan kinerja untuk kumpulan data besar?**
-   - Pertimbangkan untuk menggunakan opsi streaming Aspose.Cells dan muat hanya bagian data yang diperlukan.
-5. **Hol találok további dokumentációt az Aspose.Cells-ről?**
-   - Látogatás [Aspose dokumentáció](https://reference.aspose.com/cells/java/) átfogó útmutatókért és API-referenciákért.
+
+**Bagaimana cara mengajukan lisensi sementara?**  
+Látogassa meg a [Aspose ideiglenes engedély](https://purchase.aspose.com/temporary-license/) halaman dan ikuti petunjuk untuk menerapkannya dalam kode Anda.
+
+**Dapatkah saya menggunakan fitur ini dengan file Excel dari versi yang berbeda?**  
+Ya, Aspose.Cells mendukung berbagai format Excel termasuk XLSX, XLS, dll.
+
+**Apa yang harus saya lakukan jika indeks grafik saya salah?**  
+Periksa ulang buku kerja untuk memastikan Anda mengakses bagan yang benar berdasarkan indeksnya.
+
+**Bagaimana saya dapat mengoptimalkan kinerja untuk kumpulan data besar?**  
+Pertimbangkan untuk menggunakan opsi streaming Aspose.Cells dan muat hanya bagian data yang diperlukan.
+
+**Hol találok további dokumentációt az Aspose.Cells-ről?**  
+Látogatás [Aspose dokumentáció](https://reference.aspose.com/cells/java/) átfogó útmutatókért és API-referenciákért.
 
 ## Erőforrás
 - **Dokumentáció**:Jelajahi kemampuan penuh di [Referensi Java Aspose Sel](https://reference.aspose.com/cells/java/).

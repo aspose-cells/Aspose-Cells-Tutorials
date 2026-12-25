@@ -176,16 +176,21 @@ Kísérletezz további funkciókkal, például adatérvényesítéssel vagy diag
 Próbáld ki a megoldás megvalósítását még ma, és fedezd fel jobban, mit kínál az Aspose.Cells for Java!
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells Java-hoz?**
-   - Egy olyan könyvtár, amely lehetővé teszi Excel fájlok olvasását, írását és kezelését Java alkalmazásokban.
-2. **Hogyan kezdjem el az Aspose.Cells használatát?**
-   - Töltsd le a könyvtárat innen [Aspose letöltések](https://releases.aspose.com/cells/java/), add hozzá függőségként, és kövesd ezt az oktatóanyagot a kezdeti beállításhoz.
-3. **Használhatom az Aspose.Cells-t licenc nélkül?**
-   - Igen, de korlátozásokkal. Szerezzen be ideiglenes vagy állandó licencet a teljes funkciók feloldásához.
-4. **Milyen fájlformátumokat támogat az Aspose.Cells?**
-   - Különböző Excel formátumokat támogat, beleértve az XLS, XLSX, CSV és egyebeket.
-5. **Hol találok dokumentációt az Aspose.Cells Java-hoz?**
-   - Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/java/) átfogó útmutatókért és API-referenciákért.
+
+**Mi az Aspose.Cells Java-hoz?**  
+Egy olyan könyvtár, amely lehetővé teszi Excel fájlok olvasását, írását és kezelését Java alkalmazásokban.
+
+**Hogyan kezdjem el az Aspose.Cells használatát?**  
+Töltsd le a könyvtárat innen [Aspose letöltések](https://releases.aspose.com/cells/java/), add hozzá függőségként, és kövesd ezt az oktatóanyagot a kezdeti beállításhoz.
+
+**Használhatom az Aspose.Cells-t licenc nélkül?**  
+Igen, de korlátozásokkal. Szerezzen be ideiglenes vagy állandó licencet a teljes funkciók feloldásához.
+
+**Milyen fájlformátumokat támogat az Aspose.Cells?**  
+Különböző Excel formátumokat támogat, beleértve az XLS, XLSX, CSV és egyebeket.
+
+**Hol találok dokumentációt az Aspose.Cells Java-hoz?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/java/) átfogó útmutatókért és API-referenciákért.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose Cells Java referencia](https://reference.aspose.com/cells/java/)

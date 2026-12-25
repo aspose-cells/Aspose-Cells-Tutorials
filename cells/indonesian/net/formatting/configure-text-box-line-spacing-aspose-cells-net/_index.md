@@ -136,17 +136,18 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara memanipulasi file Exce
 Langkah selanjutnya dapat mencakup mengintegrasikan teknik ini ke dalam alur kerja pemrosesan data yang lebih besar atau mengeksplorasi pustaka Aspose lainnya untuk solusi manajemen dokumen yang komprehensif.
 
 ## GYIK szekció
-1. **Hogyan telepítsem az Aspose.Cells-t?**
-   - Gunakan NuGet Package Manager atau .NET CLI seperti yang ditunjukkan di bagian pengaturan.
-   
-2. **Dapatkah saya menggunakan versi uji coba gratis Aspose.Cells?**
-   - Ya, Anda dapat memulai dengan uji coba gratis untuk mengevaluasi kemampuannya.
 
-3. **Jenis dokumen apa yang dapat saya manipulasi dengan Aspose.Cells?**
-   - Terutama file Excel (.xlsx), tetapi mendukung berbagai format untuk konversi dan manipulasi.
+**Hogyan telepítsem az Aspose.Cells-t?**  
+Gunakan NuGet Package Manager atau .NET CLI seperti yang ditunjukkan di bagian pengaturan.
 
-4. **Apakah ada dukungan untuk .NET Core atau .NET Framework?**
-   - Aspose.Cells kompatibel dengan proyek .NET Core dan .NET Framework.
+**Dapatkah saya menggunakan versi uji coba gratis Aspose.Cells?**  
+Ya, Anda dapat memulai dengan uji coba gratis untuk mengevaluasi kemampuannya.
 
-5. **Bagaimana cara memformat teks dalam suatu bentuk?**
-   - Akses `TextBody` properti bentuk untuk mengubah properti teks seperti spasi baris, seperti yang ditunjukkan dalam tutorial ini.
+**Jenis dokumen apa yang dapat saya manipulasi dengan Aspose.Cells?**  
+Terutama file Excel (.xlsx), tetapi mendukung berbagai format untuk konversi dan manipulasi.
+
+**Apakah ada dukungan untuk .NET Core atau .NET Framework?**  
+Aspose.Cells kompatibel dengan proyek .NET Core dan .NET Framework.
+
+**Bagaimana cara memformat teks dalam suatu bentuk?**  
+Akses `TextBody` properti bentuk untuk mengubah properti teks seperti spasi baris, seperti yang ditunjukkan dalam tutorial ini.

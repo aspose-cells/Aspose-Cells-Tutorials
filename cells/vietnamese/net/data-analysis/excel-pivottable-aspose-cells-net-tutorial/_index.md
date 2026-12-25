@@ -161,16 +161,21 @@ Bạn đã học cách sử dụng Aspose.Cells cho .NET để quản lý PivotT
 **Kêu gọi hành động:** Triển khai giải pháp này vào dự án tiếp theo của bạn và chuyển đổi quy trình làm việc Excel của bạn!
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để cài đặt Aspose.Cells cho .NET?**
-   - Sử dụng trình quản lý gói NuGet hoặc lệnh .NET CLI như mô tả ở trên.
-2. **Tôi có thể sử dụng Aspose.Cells mà không cần giấy phép không?**
-   - Có, hãy bắt đầu bằng bản dùng thử miễn phí để đánh giá các tính năng.
-3. **Sự khác biệt giữa tổng cộng và tổng phụ trong PivotTable là gì?**
-   - Tổng cộng cung cấp bản tóm tắt chung cho tất cả các hàng dữ liệu, trong khi tổng phụ cung cấp bản tóm tắt ở các cấp độ khác nhau trong phân cấp dữ liệu của bạn.
-4. **Có thể tự động hóa các tác vụ Excel bằng Aspose.Cells không?**
-   - Chắc chắn rồi! Aspose.Cells cho phép khả năng tự động hóa mở rộng trong sổ làm việc Excel.
-5. **Tôi có thể tìm thêm tài nguyên về Aspose.Cells ở đâu?**
-   - Khám phá [tài liệu chính thức](https://reference.aspose.com/cells/net/) và diễn đàn hỗ trợ cộng đồng để được hướng dẫn thêm.
+
+**Làm thế nào để cài đặt Aspose.Cells cho .NET?**  
+Sử dụng trình quản lý gói NuGet hoặc lệnh .NET CLI như mô tả ở trên.
+
+**Tôi có thể sử dụng Aspose.Cells mà không cần giấy phép không?**  
+Có, hãy bắt đầu bằng bản dùng thử miễn phí để đánh giá các tính năng.
+
+**Sự khác biệt giữa tổng cộng và tổng phụ trong PivotTable là gì?**  
+Tổng cộng cung cấp bản tóm tắt chung cho tất cả các hàng dữ liệu, trong khi tổng phụ cung cấp bản tóm tắt ở các cấp độ khác nhau trong phân cấp dữ liệu của bạn.
+
+**Có thể tự động hóa các tác vụ Excel bằng Aspose.Cells không?**  
+Chắc chắn rồi! Aspose.Cells cho phép khả năng tự động hóa mở rộng trong sổ làm việc Excel.
+
+**Tôi có thể tìm thêm tài nguyên về Aspose.Cells ở đâu?**  
+Khám phá [tài liệu chính thức](https://reference.aspose.com/cells/net/) và diễn đàn hỗ trợ cộng đồng để được hướng dẫn thêm.
 
 ## Tài nguyên
 - Tài liệu: [Tài liệu tham khảo API Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

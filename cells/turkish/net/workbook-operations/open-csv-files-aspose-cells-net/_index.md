@@ -119,16 +119,21 @@ Bu eğitimde, Aspose.Cells for .NET'i kullanarak CSV dosyalarını nasıl etkili
 Denemeye hazır mısınız? Bu çözümü bir sonraki projenizde uygulayın!
 
 ## SSS Bölümü
-1. **Büyük CSV dosyalarını nasıl verimli bir şekilde kullanabilirim?**
-   - Akış seçeneklerini kullanın ve verileri parçalar halinde işleyerek belleği yönetin.
-2. **Aspose.Cells CSV dışında başka dosya formatlarını da işleyebilir mi?**
-   - Evet, XLSX, XLS, ODS ve daha fazlası dahil olmak üzere çok çeşitli elektronik tablo formatlarını destekler.
-3. **Aspose.Cells ile açabileceğim CSV dosyalarının boyutunda bir sınır var mı?**
-   - Aspose.Cells oldukça verimli olsa da, sisteminizin çok büyük dosyalar için yeterli kaynaklara sahip olduğundan emin olun.
-4. **CSV dosyalarını açarken karşılaşılan yaygın sorunlar nelerdir?**
-   - Hatalı dosya yolları ve uyumsuz sınırlayıcılar sık karşılaşılan sorunlardır; dosya bütünlüğünü her zaman doğrulayın.
-5. **C# dilinde Aspose.Cells kullanımına dair daha fazla örneği nerede bulabilirim?**
-   - Resmi kontrol edin [Aspose belgeleri](https://reference.aspose.com/cells/net/) Ayrıntılı kılavuzlar ve kod örnekleri için.
+
+**Büyük CSV dosyalarını nasıl verimli bir şekilde kullanabilirim?**  
+Akış seçeneklerini kullanın ve verileri parçalar halinde işleyerek belleği yönetin.
+
+**Aspose.Cells CSV dışında başka dosya formatlarını da işleyebilir mi?**  
+Evet, XLSX, XLS, ODS ve daha fazlası dahil olmak üzere çok çeşitli elektronik tablo formatlarını destekler.
+
+**Aspose.Cells ile açabileceğim CSV dosyalarının boyutunda bir sınır var mı?**  
+Aspose.Cells oldukça verimli olsa da, sisteminizin çok büyük dosyalar için yeterli kaynaklara sahip olduğundan emin olun.
+
+**CSV dosyalarını açarken karşılaşılan yaygın sorunlar nelerdir?**  
+Hatalı dosya yolları ve uyumsuz sınırlayıcılar sık karşılaşılan sorunlardır; dosya bütünlüğünü her zaman doğrulayın.
+
+**C# dilinde Aspose.Cells kullanımına dair daha fazla örneği nerede bulabilirim?**  
+Resmi kontrol edin [Aspose belgeleri](https://reference.aspose.com/cells/net/) Ayrıntılı kılavuzlar ve kod örnekleri için.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Cells .NET Belgeleri](https://reference.aspose.com/cells/net/)

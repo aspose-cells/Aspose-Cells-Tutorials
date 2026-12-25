@@ -122,16 +122,22 @@ Nous avons exploré comment détecter le format des fichiers Excel chiffrés ave
 - Explorez d’autres fonctionnalités d’Aspose.Cells pour améliorer encore les capacités de votre application.
 **Appel à l'action**:Essayez d’implémenter cette solution dans votre prochain projet : vos processus de traitement des données vous remercieront !
 ## Section FAQ
-1. **Quels formats de fichiers Aspose.Cells peut-il détecter ?**
-   - Aspose.Cells peut détecter divers formats de fichiers Excel, notamment XLSX, XLS et CSV.
-2. **Puis-je utiliser Aspose.Cells pour .NET avec des fichiers cryptés autres qu'Excel ?**
-   - Ce didacticiel couvre spécifiquement les fichiers Excel chiffrés à l'aide d'Aspose.Cells pour .NET.
-3. **Une licence est-elle requise pour utiliser Aspose.Cells pour détecter les formats de fichiers ?**
-   - Une licence est recommandée pour bénéficier de toutes les fonctionnalités et pour supprimer les limitations d'essai, mais les fonctionnalités de base sont disponibles dans la version gratuite.
-4. **Comment gérer les erreurs lors de la détection du format ?**
-   - Assurez-vous que votre mot de passe est correct. Utilisez des blocs try-catch pour gérer les exceptions efficacement.
-5. **Puis-je intégrer Aspose.Cells avec d’autres bibliothèques de gestion de fichiers ?**
-   - Oui, Aspose.Cells peut fonctionner avec d’autres bibliothèques pour améliorer les capacités de traitement des documents.
+
+**Quels formats de fichiers Aspose.Cells peut-il détecter ?**  
+Aspose.Cells peut détecter divers formats de fichiers Excel, notamment XLSX, XLS et CSV.
+
+**Puis-je utiliser Aspose.Cells pour .NET avec des fichiers cryptés autres qu'Excel ?**  
+Ce didacticiel couvre spécifiquement les fichiers Excel chiffrés à l'aide d'Aspose.Cells pour .NET.
+
+**Une licence est-elle requise pour utiliser Aspose.Cells pour détecter les formats de fichiers ?**  
+Une licence est recommandée pour bénéficier de toutes les fonctionnalités et pour supprimer les limitations d'essai, mais les fonctionnalités de base sont disponibles dans la version gratuite.
+
+**Comment gérer les erreurs lors de la détection du format ?**  
+Assurez-vous que votre mot de passe est correct. Utilisez des blocs try-catch pour gérer les exceptions efficacement.
+
+**Puis-je intégrer Aspose.Cells avec d’autres bibliothèques de gestion de fichiers ?**  
+Oui, Aspose.Cells peut fonctionner avec d’autres bibliothèques pour améliorer les capacités de traitement des documents.
+
 ## Ressources
 - [Documentation](https://reference.aspose.com/cells/net/)
 - [Télécharger](https://releases.aspose.com/cells/net/)

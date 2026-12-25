@@ -136,20 +136,20 @@ Aspose.Cells for .NET kullanarak Excel çalışma kitaplarındaki VBA projelerin
 
 ## SSS Bölümü
 
-1. **Aspose.Cells için geçici lisansı nasıl alabilirim?**
-   - Ziyaret etmek [bu bağlantı](https://purchase.aspose.com/temporary-license/) geçici lisans talebinde bulunmak.
+**Aspose.Cells için geçici lisansı nasıl alabilirim?**  
+Ziyaret etmek [bu bağlantı](https://purchase.aspose.com/temporary-license/) geçici lisans talebinde bulunmak.
 
-2. **Aspose.Cells'i herhangi bir .NET uygulamasında kullanabilir miyim?**
-   - Evet, web ve masaüstü projeleri de dahil olmak üzere çeşitli .NET uygulamalarını destekler.
+**Aspose.Cells'i herhangi bir .NET uygulamasında kullanabilir miyim?**  
+Evet, web ve masaüstü projeleri de dahil olmak üzere çeşitli .NET uygulamalarını destekler.
 
-3. **Hem 32-bit hem de 64-bit platformlar için destek var mı?**
-   - Kesinlikle! Aspose.Cells farklı platform mimarilerinde sorunsuz bir şekilde çalışır.
+**Hem 32-bit hem de 64-bit platformlar için destek var mı?**  
+Kesinlikle! Aspose.Cells farklı platform mimarilerinde sorunsuz bir şekilde çalışır.
 
-4. **Bir VBA projesini korumanın faydaları nelerdir?**
-   - Yetkisiz değişikliklerin önüne geçerek veri bütünlüğünü ve güvenliğini sağlar.
+**Bir VBA projesini korumanın faydaları nelerdir?**  
+Yetkisiz değişikliklerin önüne geçerek veri bütünlüğünü ve güvenliğini sağlar.
 
-5. **Büyük Excel dosyalarını kullanırken performansı nasıl optimize edebilirim?**
-   - Kullanılmayan nesneleri derhal elden çıkarmak gibi en iyi bellek yönetimi uygulamalarını uygulayın.
+**Büyük Excel dosyalarını kullanırken performansı nasıl optimize edebilirim?**  
+Kullanılmayan nesneleri derhal elden çıkarmak gibi en iyi bellek yönetimi uygulamalarını uygulayın.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/)

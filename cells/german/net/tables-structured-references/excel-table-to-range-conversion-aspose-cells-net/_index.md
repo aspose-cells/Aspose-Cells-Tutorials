@@ -160,20 +160,20 @@ Entdecken Sie zusätzliche Funktionen von Aspose.Cells, indem Sie in die Dokumen
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Cells für .NET?**
-   - Eine leistungsstarke Bibliothek für die Bearbeitung von Excel-Dateien in .NET-Anwendungen.
+**Was ist Aspose.Cells für .NET?**  
+Eine leistungsstarke Bibliothek für die Bearbeitung von Excel-Dateien in .NET-Anwendungen.
 
-2. **Wie installiere ich Aspose.Cells in meinem Projekt?**
-   - Verwenden Sie die .NET-CLI oder den Paket-Manager, wie zuvor gezeigt.
+**Wie installiere ich Aspose.Cells in meinem Projekt?**  
+Verwenden Sie die .NET-CLI oder den Paket-Manager, wie zuvor gezeigt.
 
-3. **Kann ich nur einen Teil einer Excel-Tabelle in einen Bereich umwandeln?**
-   - Ja, durch die Verwendung `TableToRangeOptions` um benutzerdefinierte Konfigurationen anzugeben.
+**Kann ich nur einen Teil einer Excel-Tabelle in einen Bereich umwandeln?**  
+Ja, durch die Verwendung `TableToRangeOptions` um benutzerdefinierte Konfigurationen anzugeben.
 
-4. **Was soll ich tun, wenn meine Verzeichnispfade falsch sind?**
-   - Überprüfen und korrigieren Sie die Pfade in Ihrem Code vor der Ausführung.
+**Was soll ich tun, wenn meine Verzeichnispfade falsch sind?**  
+Überprüfen und korrigieren Sie die Pfade in Ihrem Code vor der Ausführung.
 
-5. **Gibt es Einschränkungen bei der Konvertierung von Tabellen in Bereiche?**
-   - Stellen Sie sicher, dass Sie die Tabellenstrukturen verstehen, da sich diese nach der Konvertierung ändern können.
+**Gibt es Einschränkungen bei der Konvertierung von Tabellen in Bereiche?**  
+Stellen Sie sicher, dass Sie die Tabellenstrukturen verstehen, da sich diese nach der Konvertierung ändern können.
 
 ## Ressourcen
 

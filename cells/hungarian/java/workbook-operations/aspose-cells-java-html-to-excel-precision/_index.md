@@ -137,16 +137,21 @@ Az útmutató követésével megtanultad, hogyan tölthetsz be hatékonyan és p
 **Következő lépések**Kísérletezzen a különböző konfigurációkkal `HtmlLoadOptions` hogy a HTML-elemzési folyamatot az Ön igényeihez igazítsa. Merüljön el mélyebben az Aspose dokumentációjában a speciális funkciókért.
 
 ## GYIK szekció
-1. **Hogyan kezelhetek nagy HTML fájlokat az Aspose.Cells segítségével?**
-   - A jobb teljesítmény érdekében bontsd le a nagy HTML dokumentumokat, vagy növeld a Java heap méretét.
-2. **Elemezhetek nem szabványos HTML-címkéket az Aspose.Cells segítségével?**
-   - A HtmlLoadOptions paramétereket testreszabhatja az adott elemzési követelményeknek megfelelően.
-3. **Lehetséges egyszerre több HTML fájlt konvertálni?**
-   - Kötegelt feldolgozás megvalósítása fájlok listájának iterálásával, és ugyanazon betöltési és mentési műveletek alkalmazásával.
-4. **Hogyan kezelhetem az Aspose.Cells licenceit az alkalmazásomban?**
-   - Kövesd az Aspose licencelési dokumentációját, hogy programozottan beágyazd vagy alkalmazd a licencedet a Java projektedben.
-5. **Milyen gyakori problémák merülnek fel HTML Aspose.Cells-szel történő betöltésekor?**
-   - A nem egyező címkék és a nem támogatott attribútumok elemzési hibákat okozhatnak; a konvertálás előtt győződjön meg arról, hogy a HTML-kód helyesen van formázva.
+
+**Hogyan kezelhetek nagy HTML fájlokat az Aspose.Cells segítségével?**  
+A jobb teljesítmény érdekében bontsd le a nagy HTML dokumentumokat, vagy növeld a Java heap méretét.
+
+**Elemezhetek nem szabványos HTML-címkéket az Aspose.Cells segítségével?**  
+A HtmlLoadOptions paramétereket testreszabhatja az adott elemzési követelményeknek megfelelően.
+
+**Lehetséges egyszerre több HTML fájlt konvertálni?**  
+Kötegelt feldolgozás megvalósítása fájlok listájának iterálásával, és ugyanazon betöltési és mentési műveletek alkalmazásával.
+
+**Hogyan kezelhetem az Aspose.Cells licenceit az alkalmazásomban?**  
+Kövesd az Aspose licencelési dokumentációját, hogy programozottan beágyazd vagy alkalmazd a licencedet a Java projektedben.
+
+**Milyen gyakori problémák merülnek fel HTML Aspose.Cells-szel történő betöltésekor?**  
+A nem egyező címkék és a nem támogatott attribútumok elemzési hibákat okozhatnak; a konvertálás előtt győződjön meg arról, hogy a HTML-kód helyesen van formázva.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

@@ -132,20 +132,20 @@ Essayez de mettre en œuvre ces techniques et voyez comment elles peuvent améli
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Cells pour .NET ?**
-   - Une bibliothèque puissante pour gérer et manipuler des fichiers Excel par programmation avec prise en charge de diverses fonctionnalités, notamment la personnalisation des graphiques.
+**Qu'est-ce qu'Aspose.Cells pour .NET ?**  
+Une bibliothèque puissante pour gérer et manipuler des fichiers Excel par programmation avec prise en charge de diverses fonctionnalités, notamment la personnalisation des graphiques.
 
-2. **Comment configurer une licence temporaire pour Aspose.Cells ?**
-   - Vous pouvez demander un permis temporaire via le [Site Web d'Aspose](https://purchase.aspose.com/temporary-license/).
+**Comment configurer une licence temporaire pour Aspose.Cells ?**  
+Vous pouvez demander un permis temporaire via le [Site Web d'Aspose](https://purchase.aspose.com/temporary-license/).
 
-3. **Puis-je utiliser Aspose.Cells pour créer des graphiques à partir de zéro ?**
-   - Oui, vous pouvez créer et manipuler par programmation des graphiques Excel à l’aide d’Aspose.Cells.
+**Puis-je utiliser Aspose.Cells pour créer des graphiques à partir de zéro ?**  
+Oui, vous pouvez créer et manipuler par programmation des graphiques Excel à l’aide d’Aspose.Cells.
 
-4. **Quels sont les problèmes de performances courants avec Aspose.Cells ?**
-   - La gestion des fichiers volumineux et l'utilisation de la mémoire peuvent affecter les performances ; il est recommandé d'optimiser votre code pour plus d'efficacité.
+**Quels sont les problèmes de performances courants avec Aspose.Cells ?**  
+La gestion des fichiers volumineux et l'utilisation de la mémoire peuvent affecter les performances ; il est recommandé d'optimiser votre code pour plus d'efficacité.
 
-5. **Comment résoudre les problèmes d’affichage des étiquettes de données dans mon graphique ?**
-   - Assurez-vous que la plage de cellules spécifiée est correcte, vérifiez que `ShowCellRange` est défini sur vrai et vérifiez le nom de la feuille utilisé dans le `LinkedSource`.
+**Comment résoudre les problèmes d’affichage des étiquettes de données dans mon graphique ?**  
+Assurez-vous que la plage de cellules spécifiée est correcte, vérifiez que `ShowCellRange` est défini sur vrai et vérifiez le nom de la feuille utilisé dans le `LinkedSource`.
 
 ## Ressources
 

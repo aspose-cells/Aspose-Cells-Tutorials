@@ -171,20 +171,20 @@ Gotowy, aby wykorzystać nową wiedzę w praktyce? Spróbuj wdrożyć rozwiązan
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Cells dla .NET?**
-   - Biblioteka umożliwiająca programistom tworzenie, edytowanie i konwertowanie plików Excel w języku C# bez konieczności instalowania pakietu Microsoft Office.
+**Czym jest Aspose.Cells dla .NET?**  
+Biblioteka umożliwiająca programistom tworzenie, edytowanie i konwertowanie plików Excel w języku C# bez konieczności instalowania pakietu Microsoft Office.
 
-2. **Jak mogę rozpocząć korzystanie z Aspose.Cells?**
-   - Zainstaluj go za pomocą menedżera pakietów NuGet lub .NET CLI, jak opisano wcześniej. Zacznij od utworzenia prostego skoroszytu, aby zapoznać się z jego funkcjami.
+**Jak mogę rozpocząć korzystanie z Aspose.Cells?**  
+Zainstaluj go za pomocą menedżera pakietów NuGet lub .NET CLI, jak opisano wcześniej. Zacznij od utworzenia prostego skoroszytu, aby zapoznać się z jego funkcjami.
 
-3. **Czy mogę używać Aspose.Cells w przypadku dużych zbiorów danych?**
-   - Tak, jest zoptymalizowany pod kątem wydajności i może wydajnie obsługiwać duże zbiory danych, jeśli jest używany prawidłowo.
+**Czy mogę używać Aspose.Cells w przypadku dużych zbiorów danych?**  
+Tak, jest zoptymalizowany pod kątem wydajności i może wydajnie obsługiwać duże zbiory danych, jeśli jest używany prawidłowo.
 
-4. **Czy mogę liczyć na pomoc, jeśli wystąpią jakieś problemy?**
-   - Oczywiście! Odwiedź [Forum Aspose](https://forum.aspose.com/c/cells/9) o wsparcie społeczności i władz.
+**Czy mogę liczyć na pomoc, jeśli wystąpią jakieś problemy?**  
+Oczywiście! Odwiedź [Forum Aspose](https://forum.aspose.com/c/cells/9) o wsparcie społeczności i władz.
 
-5. **Jak działają formuły w Aspose.Cells?**
-   - Formuły można przypisywać do komórek programowo, co umożliwia dynamiczne obliczenia w plikach Excela.
+**Jak działają formuły w Aspose.Cells?**  
+Formuły można przypisywać do komórek programowo, co umożliwia dynamiczne obliczenia w plikach Excela.
 
 ## Zasoby
 

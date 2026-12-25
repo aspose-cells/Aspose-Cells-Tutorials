@@ -162,20 +162,20 @@ Pertimbangkan untuk menjelajahi fitur-fitur Aspose.Cells lainnya untuk lebih men
 
 ## GYIK szekció
 
-1. **Apa itu rentang tak berurutan?**
-   - Rentang yang tidak berurutan merujuk pada beberapa grup sel terpisah dalam lembar Excel yang dikelompokkan secara logis bersama-sama tetapi tidak berdekatan.
-   
-2. **Bagaimana cara menangani kesalahan dengan Aspose.Cells?**
-   - Periksa pengecualian selama eksekusi dan pastikan referensi Anda benar.
+**Apa itu rentang tak berurutan?**  
+Rentang yang tidak berurutan merujuk pada beberapa grup sel terpisah dalam lembar Excel yang dikelompokkan secara logis bersama-sama tetapi tidak berdekatan.
 
-3. **Bisakah saya menggunakan rentang yang tidak berurutan dalam rumus?**
-   - Ya, mereka dapat digunakan dalam rumus Excel untuk perhitungan dinamis.
+**Bagaimana cara menangani kesalahan dengan Aspose.Cells?**  
+Periksa pengecualian selama eksekusi dan pastikan referensi Anda benar.
 
-4. **Apa batasan uji coba gratis?**
-   - Uji coba gratis dapat memberlakukan pembatasan pada fitur atau ukuran file keluaran.
+**Bisakah saya menggunakan rentang yang tidak berurutan dalam rumus?**  
+Ya, mereka dapat digunakan dalam rumus Excel untuk perhitungan dinamis.
 
-5. **Bagaimana cara memperpanjang masa berlaku lisensi sementara?**
-   - Kunjungi halaman lisensi Aspose untuk mengajukan periode evaluasi tambahan jika diperlukan.
+**Apa batasan uji coba gratis?**  
+Uji coba gratis dapat memberlakukan pembatasan pada fitur atau ukuran file keluaran.
+
+**Bagaimana cara memperpanjang masa berlaku lisensi sementara?**  
+Kunjungi halaman lisensi Aspose untuk mengajukan periode evaluasi tambahan jika diperlukan.
 
 ## Erőforrás
 

@@ -139,16 +139,20 @@ Anda kini telah menguasai cara mendeteksi dan menyorot rentang yang berpotongan 
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells?**
-   - Pustaka untuk mengelola berkas Excel secara terprogram dalam lingkungan .NET.
-2. **Hogyan telepítsem az Aspose.Cells-t?**
-   - Gunakan NuGet Package Manager atau .NET CLI seperti yang ditunjukkan.
-3. **Bisakah metode ini menangani lembar Excel yang besar?**
-   - Ya, dengan manajemen memori yang tepat dan penanganan jangkauan yang efisien.
-4. **Apa saja pilihan gaya yang tersedia?**
-   - Sesuaikan menggunakan berbagai properti seperti `ForegroundColor`, `PatternType`, stb.
-5. **Ingyenesen használható az Aspose.Cells?**
-   - Versi uji coba tersedia; untuk penggunaan jangka panjang, pembelian lisensi diperlukan.
+**Mi az Aspose.Cells?**  
+Pustaka untuk mengelola berkas Excel secara terprogram dalam lingkungan .NET.
+
+**Hogyan telepítsem az Aspose.Cells-t?**  
+Gunakan NuGet Package Manager atau .NET CLI seperti yang ditunjukkan.
+
+**Bisakah metode ini menangani lembar Excel yang besar?**  
+Ya, dengan manajemen memori yang tepat dan penanganan jangkauan yang efisien.
+
+**Apa saja pilihan gaya yang tersedia?**  
+Sesuaikan menggunakan berbagai properti seperti `ForegroundColor`, `PatternType`, stb.
+
+**Ingyenesen használható az Aspose.Cells?**  
+Versi uji coba tersedia; untuk penggunaan jangka panjang, pembelian lisensi diperlukan.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

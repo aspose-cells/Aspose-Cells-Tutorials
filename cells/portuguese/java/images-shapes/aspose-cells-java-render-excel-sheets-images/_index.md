@@ -150,16 +150,20 @@ Ao dominar o Aspose.Cells para Java, você pode aprimorar sua visualização de 
 
 ## Seção de perguntas frequentes
 
-1. **Qual é o melhor formato para exportar planilhas como imagens?**
-   - JPEG é comumente usado devido ao seu equilíbrio entre qualidade e tamanho de arquivo.
-2. **Posso ajustar a resolução da imagem de saída?**
-   - Sim, use `setHorizontalResolution` e `setVerticalResolution` métodos em `ImageOrPrintOptions`.
-3. **É possível renderizar apenas planilhas específicas?**
-   - Claro, selecione as planilhas por índice ou nome durante a iteração.
-4. **Como soluciono problemas comuns de renderização?**
-   - Certifique-se de que todas as dependências estejam instaladas corretamente e verifique se há exceções geradas durante a execução.
-5. **O Aspose.Cells pode manipular arquivos grandes do Excel com eficiência?**
-   - Sim, ele é otimizado para desempenho, mas garante recursos de sistema adequados.
+**Qual é o melhor formato para exportar planilhas como imagens?**  
+JPEG é comumente usado devido ao seu equilíbrio entre qualidade e tamanho de arquivo.
+
+**Posso ajustar a resolução da imagem de saída?**  
+Sim, use `setHorizontalResolution` e `setVerticalResolution` métodos em `ImageOrPrintOptions`.
+
+**É possível renderizar apenas planilhas específicas?**  
+Claro, selecione as planilhas por índice ou nome durante a iteração.
+
+**Como soluciono problemas comuns de renderização?**  
+Certifique-se de que todas as dependências estejam instaladas corretamente e verifique se há exceções geradas durante a execução.
+
+**O Aspose.Cells pode manipular arquivos grandes do Excel com eficiência?**  
+Sim, ele é otimizado para desempenho, mas garante recursos de sistema adequados.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/cells/java/)

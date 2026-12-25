@@ -172,20 +172,21 @@ Poznaj inne funkcjonalności oferowane przez Aspose.Cells, takie jak zaawansowan
 Gotowy, aby przenieść swoje projekty Excel na wyższy poziom? Spróbuj wdrożyć to rozwiązanie w swoim środowisku już dziś!
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.Cells dla .NET?**
-   - Biblioteka umożliwiająca programowe zarządzanie plikami Excela.
 
-2. **Jak uzyskać licencję na Aspose.Cells?**
-   - Odwiedzać [Strona zakupu Aspose](https://purchase.aspose.com/buy) lub ubiegać się o tymczasową licencję.
+**Czym jest Aspose.Cells dla .NET?**  
+Biblioteka umożliwiająca programowe zarządzanie plikami Excela.
 
-3. **Czy mogę skopiować tylko określone makra ze skoroszytu źródłowego?**
-   - Tak, poprzez iterowanie modułów i wybieranie tych, które chcesz przenieść.
+**Jak uzyskać licencję na Aspose.Cells?**  
+Odwiedzać [Strona zakupu Aspose](https://purchase.aspose.com/buy) lub ubiegać się o tymczasową licencję.
 
-4. **Co się stanie, jeśli mój skoroszyt docelowy zawiera już kod VBA?**
-   - Istniejący kod zostanie nadpisany, chyba że w logice implementacji zastosowano inne środki ostrożności.
+**Czy mogę skopiować tylko określone makra ze skoroszytu źródłowego?**  
+Tak, poprzez iterowanie modułów i wybieranie tych, które chcesz przenieść.
 
-5. **Jak radzić sobie z błędami w procesie kopiowania?**
-   - Użyj bloków try-catch do obsługi błędów i komunikatów debugowania w celu rozwiązywania problemów.
+**Co się stanie, jeśli mój skoroszyt docelowy zawiera już kod VBA?**  
+Istniejący kod zostanie nadpisany, chyba że w logice implementacji zastosowano inne środki ostrożności.
+
+**Jak radzić sobie z błędami w procesie kopiowania?**  
+Użyj bloków try-catch do obsługi błędów i komunikatów debugowania w celu rozwiązywania problemów.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/)

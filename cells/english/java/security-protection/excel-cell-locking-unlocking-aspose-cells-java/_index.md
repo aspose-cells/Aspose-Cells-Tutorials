@@ -175,16 +175,21 @@ You've now mastered creating, unlocking, and locking cells within Excel workbook
 Explore further functionalities of the Aspose.Cells library to enhance your data handling capabilities in Java.
 
 ## FAQ Section
-1. **What is Aspose.Cells for Java?**
-   - A powerful library for creating and manipulating Excel files programmatically using Java.
-2. **How do I unlock all cells in a sheet?**
-   - Iterate through columns or rows, applying `style.setLocked(false)` to each.
-3. **Can I lock specific ranges of cells instead of individual ones?**
-   - Yes, by accessing the range and setting styles similarly to locking single cells.
-4. **Where can I find documentation for Aspose.Cells Java library?**
-   - Visit [Aspose Cells Documentation](https://reference.aspose.com/cells/java/).
-5. **How do I handle large Excel files efficiently with Aspose.Cells?**
-   - Use memory management techniques like disposing of workbook objects when they're no longer needed.
+
+**What is Aspose.Cells for Java?**  
+A powerful library for creating and manipulating Excel files programmatically using Java.
+
+**How do I unlock all cells in a sheet?**  
+Iterate through columns or rows, applying `style.setLocked(false)` to each.
+
+**Can I lock specific ranges of cells instead of individual ones?**  
+Yes, by accessing the range and setting styles similarly to locking single cells.
+
+**Where can I find documentation for Aspose.Cells Java library?**  
+Visit [Aspose Cells Documentation](https://reference.aspose.com/cells/java/).
+
+**How do I handle large Excel files efficiently with Aspose.Cells?**  
+Use memory management techniques like disposing of workbook objects when they're no longer needed.
 
 ## Resources
 - **Documentation**: [Aspose Cells Java Reference](https://reference.aspose.com/cells/java/)

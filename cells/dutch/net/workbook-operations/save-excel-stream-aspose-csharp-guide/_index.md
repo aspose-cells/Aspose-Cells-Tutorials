@@ -130,20 +130,20 @@ Als u nog meer wilt weten over wat Aspose.Cells te bieden heeft, kunt u de docum
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Cells voor .NET?**
-   - Het is een bibliotheek met hulpmiddelen waarmee u Excel-bestanden in .NET-omgevingen kunt maken en bewerken.
+**Wat is Aspose.Cells voor .NET?**  
+Het is een bibliotheek met hulpmiddelen waarmee u Excel-bestanden in .NET-omgevingen kunt maken en bewerken.
 
-2. **Kan ik meerdere vellen tegelijk opslaan?**
-   - Ja, de volledige werkmap, inclusief alle bladen, kan worden opgeslagen zoals hierboven weergegeven.
+**Kan ik meerdere vellen tegelijk opslaan?**  
+Ja, de volledige werkmap, inclusief alle bladen, kan worden opgeslagen zoals hierboven weergegeven.
 
-3. **Hoe kan ik grote Excel-bestanden efficiënt verwerken?**
-   - Gebruik streams voor geheugenefficiëntie en overweeg om buffergroottes te optimaliseren.
+**Hoe kan ik grote Excel-bestanden efficiënt verwerken?**  
+Gebruik streams voor geheugenefficiëntie en overweeg om buffergroottes te optimaliseren.
 
-4. **Is er een limiet aan de bestandsgrootte bij gebruik van Aspose.Cells?**
-   - Hoewel er geen vaste limieten zijn, kunnen de prestaties variëren afhankelijk van de systeembronnen.
+**Is er een limiet aan de bestandsgrootte bij gebruik van Aspose.Cells?**  
+Hoewel er geen vaste limieten zijn, kunnen de prestaties variëren afhankelijk van de systeembronnen.
 
-5. **Welke formaten kunnen worden opgeslagen met SaveFormat.Xlsx?**
-   - Het XLSX-formaat ondersteunt moderne Excel-functies en is geschikt voor compatibiliteit met Excel 2007 en hoger.
+**Welke formaten kunnen worden opgeslagen met SaveFormat.Xlsx?**  
+Het XLSX-formaat ondersteunt moderne Excel-functies en is geschikt voor compatibiliteit met Excel 2007 en hoger.
 
 ## Bronnen
 - [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/)

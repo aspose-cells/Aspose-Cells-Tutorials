@@ -156,20 +156,21 @@ Este tutorial guiou você na criação e estilização de pastas de trabalho do 
 **Chamada para ação**: Implemente essas técnicas em seu próximo projeto e veja a diferença que elas fazem!
 
 ## Seção de perguntas frequentes
-1. **Como lidar com fontes ausentes ao converter para PDF?**
-   - Certifique-se de que as fontes necessárias estejam instaladas no seu sistema e use as configurações de substituição de fontes, se necessário.
-  
-2. **Posso converter várias pastas de trabalho de uma só vez?**
-   - Sim, itere por uma coleção de caminhos de pasta de trabalho e aplique a mesma lógica de conversão para processamento em lote.
 
-3. **Qual é o uso do hífen não separável em células do Excel?**
-   - Um hífen inseparável evita quebras de linha naquele ponto do texto, útil para manter a integridade dos dados durante conversões.
+**Como lidar com fontes ausentes ao converter para PDF?**  
+Certifique-se de que as fontes necessárias estejam instaladas no seu sistema e use as configurações de substituição de fontes, se necessário.
 
-4. **Como adquiro uma licença temporária do Aspose.Cells?**
-   - Solicite uma licença temporária por meio de [portal de compras](https://purchase.aspose.com/temporary-license/).
+**Posso converter várias pastas de trabalho de uma só vez?**  
+Sim, itere por uma coleção de caminhos de pasta de trabalho e aplique a mesma lógica de conversão para processamento em lote.
 
-5. **Quais são os benefícios de usar PdfSaveOptions com Aspose.Cells?**
-   - Permite a personalização do salvamento de documentos, incluindo substituição de fontes e opções de renderização.
+**Qual é o uso do hífen não separável em células do Excel?**  
+Um hífen inseparável evita quebras de linha naquele ponto do texto, útil para manter a integridade dos dados durante conversões.
+
+**Como adquiro uma licença temporária do Aspose.Cells?**  
+Solicite uma licença temporária por meio de [portal de compras](https://purchase.aspose.com/temporary-license/).
+
+**Quais são os benefícios de usar PdfSaveOptions com Aspose.Cells?**  
+Permite a personalização do salvamento de documentos, incluindo substituição de fontes e opções de renderização.
 
 ## Recursos
 - **Documentação**: Explore guias de uso detalhados em [Documentação Aspose](https://docs.aspose.com/cells/net/)

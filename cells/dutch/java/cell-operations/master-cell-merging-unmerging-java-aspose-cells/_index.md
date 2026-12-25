@@ -186,23 +186,6 @@ In deze tutorial heeft u geleerd hoe u **java merge excel cells** kunt gebruiken
 
 ## Veelgestelde vragen
 
-1. **Kan ik niet‑aangrenzende cellen samenvoegen met Aspose.Cells?**  
-   - Nee, alleen aaneengesloten celbereiken kunnen worden samengevoegd.
-
-2. **Hoe ga ik om met uitzonderingen tijdens het samenvoegen of splitsen?**  
-   - Gebruik try‑catch‑blokken om mogelijke fouten af te handelen en de bestandsintegriteit te waarborgen.
-
-3. **Is het mogelijk de samenvoegbewerking ongedaan te maken zonder het bestand op te slaan?**  
-   - Wijzigingen zijn direct in het geheugen, maar moeten worden opgeslagen om ze in het Excel‑bestand te behouden.
-
-4. **Wat als ik prestatieproblemen ondervind met grote bestanden?**  
-   - Overweeg het gebruik van streams of het bijwerken van uw Aspose.Cells‑versie voor verbeterde efficiëntie.
-
-5. **Waar kan ik meer bronnen vinden over de functionaliteiten van Aspose.Cells?**  
-   - Bezoek de [Aspose documentation](https://reference.aspose.com/cells/java/) en verken de community‑forums voor ondersteuning.
-
-## Veelgestelde vragen
-
 **V: Ondersteunt Aspose.Cells het samenvoegen van cellen in met een wachtwoord beveiligde werkmappen?**  
 A: Ja, u kunt een beveiligde werkmap openen door het wachtwoord op te geven, waarna u samenvoeg‑ of splitsbewerkingen kunt uitvoeren.
 
@@ -217,6 +200,21 @@ A: Gebruik de `isMerged()`‑methode op een `Cell`‑object om te controleren of
 
 **V: Hoe stel ik de uitlijning van tekst in een samengevoegde header in?**  
 A: Na het samenvoegen haalt u de linkerbovenste cel op en wijzigt u de `Style`‑eigenschap (bijv. `setHorizontalAlignment(HorizontalAlignmentType.CENTER)`).
+
+**V: Kan ik niet‑aangrenzende cellen samenvoegen met Aspose.Cells?**  
+A: Nee, alleen aaneengesloten celbereiken kunnen worden samengevoegd.
+
+**V: Hoe ga ik om met uitzonderingen tijdens het samenvoegen of splitsen?**  
+A: Gebruik try‑catch‑blokken om mogelijke fouten af te handelen en de bestandsintegriteit te waarborgen.
+
+**V: Is het mogelijk de samenvoegbewerking ongedaan te maken zonder het bestand op te slaan?**  
+A: Wijzigingen zijn direct in het geheugen, maar moeten worden opgeslagen om ze in het Excel‑bestand te behouden.
+
+**V: Wat als ik prestatieproblemen ondervind met grote bestanden?**  
+A: Overweeg het gebruik van streams of het bijwerken van uw Aspose.Cells‑versie voor verbeterde efficiëntie.
+
+**V: Waar kan ik meer bronnen vinden over de functionaliteiten van Aspose.Cells?**  
+A: Bezoek de [Aspose documentation](https://reference.aspose.com/cells/java/) en verken de community‑forums voor ondersteuning.
 
 ## Bronnen
 - **Documentatie:** Verken gedetailleerde handleidingen op [Aspose Documentation](https://reference.aspose.com/cells/java/).

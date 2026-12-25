@@ -127,20 +127,20 @@ Klaar om het uit te proberen? Integreer Aspose.Cells in je volgende project en e
 
 ## FAQ-sectie
 
-1. **Wat is het primaire gebruiksscenario voor Aspose.Cells?**
-   - Excel-bestanden converteren naar verschillende formaten, waaronder PDF.
-   
-2. **Kan ik meerdere werkbladen in een werkmap converteren naar afzonderlijke PDF-bestanden?**
-   - Ja, door elk blad te doorlopen en ze individueel op te slaan.
+**Wat is het primaire gebruiksscenario voor Aspose.Cells?**  
+Excel-bestanden converteren naar verschillende formaten, waaronder PDF.
 
-3. **Is het mogelijk om de PDF-uitvoer aan te passen (bijvoorbeeld door watermerken toe te voegen)?**
-   - Aspose.Cells biedt aanpassingsopties, zoals het instellen van pagina-instellingen vóór de conversie.
+**Kan ik meerdere werkbladen in een werkmap converteren naar afzonderlijke PDF-bestanden?**  
+Ja, door elk blad te doorlopen en ze individueel op te slaan.
 
-4. **Hoe verwerkt Aspose.Cells grote Excel-bestanden?**
-   - Het geheugengebruik wordt efficiënt beheerd, maar de prestaties kunnen worden geoptimaliseerd door uw Excel-documenten waar mogelijk te vereenvoudigen.
+**Is het mogelijk om de PDF-uitvoer aan te passen (bijvoorbeeld door watermerken toe te voegen)?**  
+Aspose.Cells biedt aanpassingsopties, zoals het instellen van pagina-instellingen vóór de conversie.
 
-5. **Wat zijn de beperkingen bij het gebruik van een gratis proeflicentie?**
-   - De proefversie kan beperkingen hebben wat betreft de bestandsgrootte of conversiefuncties. Overweeg een tijdelijke licentie aan te schaffen om tijdens het testen volledige functionaliteit te kunnen gebruiken.
+**Hoe verwerkt Aspose.Cells grote Excel-bestanden?**  
+Het geheugengebruik wordt efficiënt beheerd, maar de prestaties kunnen worden geoptimaliseerd door uw Excel-documenten waar mogelijk te vereenvoudigen.
+
+**Wat zijn de beperkingen bij het gebruik van een gratis proeflicentie?**  
+De proefversie kan beperkingen hebben wat betreft de bestandsgrootte of conversiefuncties. Overweeg een tijdelijke licentie aan te schaffen om tijdens het testen volledige functionaliteit te kunnen gebruiken.
 
 ## Bronnen
 

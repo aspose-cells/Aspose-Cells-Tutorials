@@ -157,16 +157,21 @@ Integrując te funkcje, zwiększyłeś możliwości swoich aplikacji Java w zakr
 **Następne kroki:** Zapoznaj się szczegółowo z dokumentacją API i poeksperymentuj z innymi funkcjami, takimi jak tworzenie wykresów lub narzędzia do analizy danych.
 
 ## Sekcja FAQ
-1. **Do czego służy Aspose.Cells for Java?**
-   - Służy głównie do tworzenia, modyfikowania i konwertowania plików Excel w aplikacjach Java.
-2. **Jak uniknąć pustych stron podczas zapisywania w formacie PDF?**
-   - Użyj `setOutputBlankPageWhenNothingToPrint(false)` opcja w `PdfSaveOptions`.
-3. **Czy Aspose.Cells może wydajnie obsługiwać duże zbiory danych?**
-   - Tak, jest zoptymalizowany pod kątem wydajności, ale zawsze należy wziąć pod uwagę praktyki zarządzania pamięcią.
-4. **Czy korzystanie z Aspose.Cells dla Java wiąże się z kosztami?**
-   - Dostępna jest bezpłatna wersja próbna; licencje tymczasowe lub zakup można uzyskać na stronie internetowej Aspose.
-5. **Jak zintegrować Aspose.Cells z innymi systemami?**
-   - Za pomocą rozbudowanych funkcji API można łączyć się z bazami danych, usługami sieciowymi i innymi elementami.
+
+**Do czego służy Aspose.Cells for Java?**  
+Służy głównie do tworzenia, modyfikowania i konwertowania plików Excel w aplikacjach Java.
+
+**Jak uniknąć pustych stron podczas zapisywania w formacie PDF?**  
+Użyj `setOutputBlankPageWhenNothingToPrint(false)` opcja w `PdfSaveOptions`.
+
+**Czy Aspose.Cells może wydajnie obsługiwać duże zbiory danych?**  
+Tak, jest zoptymalizowany pod kątem wydajności, ale zawsze należy wziąć pod uwagę praktyki zarządzania pamięcią.
+
+**Czy korzystanie z Aspose.Cells dla Java wiąże się z kosztami?**  
+Dostępna jest bezpłatna wersja próbna; licencje tymczasowe lub zakup można uzyskać na stronie internetowej Aspose.
+
+**Jak zintegrować Aspose.Cells z innymi systemami?**  
+Za pomocą rozbudowanych funkcji API można łączyć się z bazami danych, usługami sieciowymi i innymi elementami.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/java/)

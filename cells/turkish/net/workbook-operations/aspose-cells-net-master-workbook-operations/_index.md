@@ -123,16 +123,21 @@ Bu kılavuz boyunca, Aspose.Cells for .NET'in çalışma kitabı yükleme ve hü
 **Sonraki Adımlar:** Aspose.Cells'in gücünden daha fazla yararlanmak için veri dışa aktarma seçenekleri veya stil düzenleme gibi ek özellikleri keşfedin.
 
 ## SSS Bölümü
-1. **Geçici lisans ile tam satın alma arasındaki fark nedir?**
-   - Geçici bir lisans, tüm özelliklere erişimle genişletilmiş test olanağı sağlarken, satın alınan bir lisans, zaman sınırlaması olmaksızın üretim kullanımını destekler.
-2. **Birden fazla çalışma kitabını aynı anda yükleyebilir miyim?**
-   - Evet, ancak bellek kullanımına dikkat edin. Her `Workbook` örnek kaynakları tüketir.
-3. **Tek bir hücre yerine tüm bir aralık için emsalleri nasıl izleyebilirim?**
-   - Kullanın `GetPrecedents()` İstediğiniz aralıktaki her hücre üzerinde yöntemi kullanın veya hücreler üzerinde programlı olarak yineleme yapın.
-4. **Çalışma kitabım düzgün yüklenmiyorsa ne yapmalıyım?**
-   - Dosya yollarının doğru olduğundan ve dosyaları okumak için yeterli izinlere sahip olduğunuzdan emin olun. Ayrıca Excel sürümleriyle uyumluluk sorunlarını kontrol edin.
-5. **Aspose.Cells .NET büyük ölçekli kurumsal uygulamalar için uygun mudur?**
-   - Evet, performans iyileştirmeleri ve zengin özellik seti, onu güçlü veri işleme yetenekleri gerektiren kurumsal düzeydeki projeler için ideal hale getiriyor.
+
+**Geçici lisans ile tam satın alma arasındaki fark nedir?**  
+Geçici bir lisans, tüm özelliklere erişimle genişletilmiş test olanağı sağlarken, satın alınan bir lisans, zaman sınırlaması olmaksızın üretim kullanımını destekler.
+
+**Birden fazla çalışma kitabını aynı anda yükleyebilir miyim?**  
+Evet, ancak bellek kullanımına dikkat edin. Her `Workbook` örnek kaynakları tüketir.
+
+**Tek bir hücre yerine tüm bir aralık için emsalleri nasıl izleyebilirim?**  
+Kullanın `GetPrecedents()` İstediğiniz aralıktaki her hücre üzerinde yöntemi kullanın veya hücreler üzerinde programlı olarak yineleme yapın.
+
+**Çalışma kitabım düzgün yüklenmiyorsa ne yapmalıyım?**  
+Dosya yollarının doğru olduğundan ve dosyaları okumak için yeterli izinlere sahip olduğunuzdan emin olun. Ayrıca Excel sürümleriyle uyumluluk sorunlarını kontrol edin.
+
+**Aspose.Cells .NET büyük ölçekli kurumsal uygulamalar için uygun mudur?**  
+Evet, performans iyileştirmeleri ve zengin özellik seti, onu güçlü veri işleme yetenekleri gerektiren kurumsal düzeydeki projeler için ideal hale getiriyor.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/)

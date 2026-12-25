@@ -166,16 +166,20 @@ In diesem Tutorial haben wir gezeigt, wie Sie mit Aspose.Cells .NET WordArt-Wass
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Cells für .NET?**
-   - Eine Bibliothek, die es Entwicklern ermöglicht, Excel-Dateien in .NET-Anwendungen zu erstellen, zu bearbeiten und zu konvertieren.
-2. **Wie kann ich eine temporäre Lizenz für Aspose.Cells erhalten?**
-   - Besuchen Sie die [Aspose-Website](https://purchase.aspose.com/temporary-license/) um eine vorläufige Lizenz anzufordern.
-3. **Kann ich mehreren Diagrammen gleichzeitig Wasserzeichen hinzufügen?**
-   - Ja, durchlaufen Sie die Diagramme in Ihrem Arbeitsblatt und wenden Sie auf jedes Diagramm ähnliche Codeausschnitte an.
-4. **Welche Formate unterstützt Aspose.Cells zum Speichern von Dateien?**
-   - Es unterstützt verschiedene Excel-Dateiformate wie unter anderem XLSX, XLS und CSV.
-5. **Wie stelle ich sicher, dass mein Wasserzeichen sichtbar, aber nicht aufdringlich ist?**
-   - Passen Sie die Transparenz und Schriftgröße des WordArt-Objekts an, um ein Gleichgewicht zwischen Sichtbarkeit und Subtilität zu erreichen.
+**Was ist Aspose.Cells für .NET?**  
+Eine Bibliothek, die es Entwicklern ermöglicht, Excel-Dateien in .NET-Anwendungen zu erstellen, zu bearbeiten und zu konvertieren.
+
+**Wie kann ich eine temporäre Lizenz für Aspose.Cells erhalten?**  
+Besuchen Sie die [Aspose-Website](https://purchase.aspose.com/temporary-license/) um eine vorläufige Lizenz anzufordern.
+
+**Kann ich mehreren Diagrammen gleichzeitig Wasserzeichen hinzufügen?**  
+Ja, durchlaufen Sie die Diagramme in Ihrem Arbeitsblatt und wenden Sie auf jedes Diagramm ähnliche Codeausschnitte an.
+
+**Welche Formate unterstützt Aspose.Cells zum Speichern von Dateien?**  
+Es unterstützt verschiedene Excel-Dateiformate wie unter anderem XLSX, XLS und CSV.
+
+**Wie stelle ich sicher, dass mein Wasserzeichen sichtbar, aber nicht aufdringlich ist?**  
+Passen Sie die Transparenz und Schriftgröße des WordArt-Objekts an, um ein Gleichgewicht zwischen Sichtbarkeit und Subtilität zu erreichen.
 
 ## Ressourcen
 - [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/)

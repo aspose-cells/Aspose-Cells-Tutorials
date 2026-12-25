@@ -218,20 +218,20 @@ Al dominar Aspose.Cells para Java, descubrirá potentes funciones de automatizac
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo puedo gestionar archivos grandes de Excel de manera eficiente?**
-   - Utilice técnicas de gestión de memoria Java y considere dividir las tareas en partes más pequeñas si es necesario.
+**¿Cómo puedo gestionar archivos grandes de Excel de manera eficiente?**  
+Utilice técnicas de gestión de memoria Java y considere dividir las tareas en partes más pequeñas si es necesario.
 
-2. **¿Puede Aspose.Cells manejar fórmulas complejas durante la conversión a PDF?**
-   - Sí, conserva los cálculos de fórmulas en el PDF resultante.
+**¿Puede Aspose.Cells manejar fórmulas complejas durante la conversión a PDF?**  
+Sí, conserva los cálculos de fórmulas en el PDF resultante.
 
-3. **¿Cuáles son algunos problemas comunes al reemplazar texto en encabezados y pies de página?**
-   - Asegúrese de que los delimitadores en las etiquetas y los reemplazos no entren en conflicto con el contenido real.
+**¿Cuáles son algunos problemas comunes al reemplazar texto en encabezados y pies de página?**  
+Asegúrese de que los delimitadores en las etiquetas y los reemplazos no entren en conflicto con el contenido real.
 
-4. **¿Hay alguna manera de automatizar la creación de archivos de Excel desde cero usando Aspose.Cells?**
-   - Por supuesto, puedes crear nuevos libros de trabajo mediante programación y rellenarlos con datos.
+**¿Hay alguna manera de automatizar la creación de archivos de Excel desde cero usando Aspose.Cells?**  
+Por supuesto, puedes crear nuevos libros de trabajo mediante programación y rellenarlos con datos.
 
-5. **¿Cómo puedo solucionar errores durante la conversión de PDF?**
-   - Verifique si hay discrepancias en las rutas de archivos o permisos y asegúrese de que todas las dependencias estén configuradas correctamente.
+**¿Cómo puedo solucionar errores durante la conversión de PDF?**  
+Verifique si hay discrepancias en las rutas de archivos o permisos y asegúrese de que todas las dependencias estén configuradas correctamente.
 
 ## Recursos
 

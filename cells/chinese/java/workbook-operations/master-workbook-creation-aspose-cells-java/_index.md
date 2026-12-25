@@ -138,16 +138,21 @@ Aspose.Cells for Java 功能多样，可用于各种场景：
 现在，您已经掌握了使用 Aspose.Cells for Java 创建和设置 Excel 工作簿的技巧。按照以下步骤操作，您可以高效地自动化和增强 Excel 文件管理任务。如需进一步了解 Aspose.Cells 的功能，请查阅文档或尝试一些高级功能，例如图表创建和数据透视表。
 
 ## 常见问题解答部分
-1. **如何设置上标文本而不是下标？**
-   - 使用 `font.setSuperscript(true);` 代替 `setSubscript()`。
-2. **Aspose.Cells 能有效处理大型 Excel 文件吗？**
-   - 是的，它针对以最小的内存占用处理大型数据集进行了优化。
-3. **有没有办法使用 Aspose.Cells Java 应用条件格式？**
-   - 是的，Aspose.Cells 支持条件格式，允许您根据单元格的值动态地设置单元格样式。
-4. **如何以不同的格式保存工作簿？**
-   - 使用 `workbook.save("path/to/file", SaveFormat.XLSX);` 在哪里 `SaveFormat` 指定所需的格式。
-5. **Aspose.Cells 可以与 Spring 或 Hibernate 等 Java 框架集成吗？**
-   - 当然，它可以无缝集成到任何基于 Java 的应用程序环境中。
+
+**如何设置上标文本而不是下标？**  
+使用 `font.setSuperscript(true);` 代替 `setSubscript()`。
+
+**Aspose.Cells 能有效处理大型 Excel 文件吗？**  
+是的，它针对以最小的内存占用处理大型数据集进行了优化。
+
+**有没有办法使用 Aspose.Cells Java 应用条件格式？**  
+是的，Aspose.Cells 支持条件格式，允许您根据单元格的值动态地设置单元格样式。
+
+**如何以不同的格式保存工作簿？**  
+使用 `workbook.save("path/to/file", SaveFormat.XLSX);` 在哪里 `SaveFormat` 指定所需的格式。
+
+**Aspose.Cells 可以与 Spring 或 Hibernate 等 Java 框架集成吗？**  
+当然，它可以无缝集成到任何基于 Java 的应用程序环境中。
 
 ## 资源
 - **文档**： [Aspose.Cells for Java参考](https://reference.aspose.com/cells/java/)

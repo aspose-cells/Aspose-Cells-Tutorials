@@ -133,16 +133,20 @@ Khám phá thêm nhiều tính năng của Aspose.Cells để nâng cao hơn n�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để xử lý các tệp TSV lớn một cách hiệu quả?**
-   - Sử dụng các kỹ thuật phát trực tuyến do Aspose.Cells cung cấp để xử lý dữ liệu theo từng bước.
-2. **Tôi có thể chuyển đổi tệp TSV sang định dạng khác bằng Aspose.Cells không?**
-   - Có, bạn có thể dễ dàng xuất Workbook của mình sang nhiều định dạng khác nhau như XLSX hoặc CSV.
-3. **Giấy phép dùng thử miễn phí có những hạn chế gì?**
-   - Cảnh báo đánh giá có thể xuất hiện trong các tài liệu được tạo bằng giấy phép dùng thử miễn phí.
-4. **Aspose.Cells Java có phù hợp để xử lý dữ liệu thời gian thực không?**
-   - Mặc dù có khả năng xử lý hàng loạt tốt, hãy cân nhắc thêm các tối ưu hóa cho các ứng dụng thời gian thực.
-5. **Làm thế nào để giải quyết lỗi định dạng tệp khi mở tệp TSV?**
-   - Đảm bảo LoadOptions được thiết lập chính xác để phù hợp với định dạng tệp của bạn.
+**Làm thế nào để xử lý các tệp TSV lớn một cách hiệu quả?**  
+Sử dụng các kỹ thuật phát trực tuyến do Aspose.Cells cung cấp để xử lý dữ liệu theo từng bước.
+
+**Tôi có thể chuyển đổi tệp TSV sang định dạng khác bằng Aspose.Cells không?**  
+Có, bạn có thể dễ dàng xuất Workbook của mình sang nhiều định dạng khác nhau như XLSX hoặc CSV.
+
+**Giấy phép dùng thử miễn phí có những hạn chế gì?**  
+Cảnh báo đánh giá có thể xuất hiện trong các tài liệu được tạo bằng giấy phép dùng thử miễn phí.
+
+**Aspose.Cells Java có phù hợp để xử lý dữ liệu thời gian thực không?**  
+Mặc dù có khả năng xử lý hàng loạt tốt, hãy cân nhắc thêm các tối ưu hóa cho các ứng dụng thời gian thực.
+
+**Làm thế nào để giải quyết lỗi định dạng tệp khi mở tệp TSV?**  
+Đảm bảo LoadOptions được thiết lập chính xác để phù hợp với định dạng tệp của bạn.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/java/)

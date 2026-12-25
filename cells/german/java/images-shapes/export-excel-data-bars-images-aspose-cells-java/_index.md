@@ -181,20 +181,20 @@ In diesem Tutorial haben Sie gelernt, wie Sie Aspose.Cells für Java nutzen, um 
 
 ## FAQ-Bereich
 
-1. **Wie installiere ich Aspose.Cells für einen anderen Projekttyp?**
-   - Beachten Sie die Einrichtungsanleitungen für Maven/Gradle und passen Sie die Einstellungen entsprechend Ihrem Build-Tool an.
+**Wie installiere ich Aspose.Cells für einen anderen Projekttyp?**  
+Beachten Sie die Einrichtungsanleitungen für Maven/Gradle und passen Sie die Einstellungen entsprechend Ihrem Build-Tool an.
 
-2. **Kann ich Datenbalken in andere Formate als PNG exportieren?**
-   - Ja, ändern `ImageOrPrintOptions` um andere unterstützte Bildtypen wie JPEG oder BMP zu verwenden.
+**Kann ich Datenbalken in andere Formate als PNG exportieren?**  
+Ja, ändern `ImageOrPrintOptions` um andere unterstützte Bildtypen wie JPEG oder BMP zu verwenden.
 
-3. **Welche Alternativen gibt es, wenn Aspose.Cells zu teuer ist?**
-   - Ziehen Sie für grundlegende Excel-Bearbeitungsanforderungen Open-Source-Bibliotheken wie Apache POI in Betracht.
+**Welche Alternativen gibt es, wenn Aspose.Cells zu teuer ist?**  
+Ziehen Sie für grundlegende Excel-Bearbeitungsanforderungen Open-Source-Bibliotheken wie Apache POI in Betracht.
 
-4. **Wie behebe ich Probleme mit der Sichtbarkeit der Datenleiste?**
-   - Stellen Sie sicher, dass der für die bedingte Formatierung angegebene Zellbereich richtig ausgerichtet ist und numerische Werte enthält.
+**Wie behebe ich Probleme mit der Sichtbarkeit der Datenleiste?**  
+Stellen Sie sicher, dass der für die bedingte Formatierung angegebene Zellbereich richtig ausgerichtet ist und numerische Werte enthält.
 
-5. **Kann ich mehrere Arten der bedingten Formatierung anwenden?**
-   - Absolut, Aspose.Cells unterstützt das Stapeln verschiedener Formate in derselben Zelle oder im selben Bereich.
+**Kann ich mehrere Arten der bedingten Formatierung anwenden?**  
+Absolut, Aspose.Cells unterstützt das Stapeln verschiedener Formate in derselben Zelle oder im selben Bereich.
 
 ## Ressourcen
 

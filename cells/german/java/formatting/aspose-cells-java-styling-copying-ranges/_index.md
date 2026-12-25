@@ -149,20 +149,20 @@ Sie haben gelernt, wie Sie mit Aspose.Cells Java Bereiche erstellen und formatie
 
 ## FAQ-Bereich
 
-1. **Wie erhalte ich eine temporäre Lizenz für Aspose.Cells?**
-   - Besuchen Sie die [Seite „Temporäre Lizenz“](https://purchase.aspose.com/temporary-license/) bewerben.
+**Wie erhalte ich eine temporäre Lizenz für Aspose.Cells?**  
+Besuchen Sie die [Seite „Temporäre Lizenz“](https://purchase.aspose.com/temporary-license/) bewerben.
 
-2. **Kann ich Aspose.Cells mit anderen Programmiersprachen verwenden?**
-   - Ja, es ist für .NET und C++ verfügbar. Lesen Sie die Dokumentation.
+**Kann ich Aspose.Cells mit anderen Programmiersprachen verwenden?**  
+Ja, es ist für .NET und C++ verfügbar. Lesen Sie die Dokumentation.
 
-3. **Was ist, wenn meine Stile nicht richtig angewendet werden?**
-   - Sicherstellen `StyleFlag` Einstellungen passen zu Ihren Styling-Optionen.
+**Was ist, wenn meine Stile nicht richtig angewendet werden?**  
+Sicherstellen `StyleFlag` Einstellungen passen zu Ihren Styling-Optionen.
 
-4. **Ist es möglich, Bereiche mit Formatierung in Java zu kopieren?**
-   - Ja, die `copyData()` Die Methode kopiert standardmäßig sowohl Daten als auch Formatierung.
+**Ist es möglich, Bereiche mit Formatierung in Java zu kopieren?**  
+Ja, die `copyData()` Die Methode kopiert standardmäßig sowohl Daten als auch Formatierung.
 
-5. **Wie behebe ich Leistungsprobleme?**
-   - Überprüfen Sie die Speicherverwaltungspraktiken und ziehen Sie Streaming-APIs für große Dateien in Betracht.
+**Wie behebe ich Leistungsprobleme?**  
+Überprüfen Sie die Speicherverwaltungspraktiken und ziehen Sie Streaming-APIs für große Dateien in Betracht.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/cells/java/)

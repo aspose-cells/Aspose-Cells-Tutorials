@@ -190,16 +190,21 @@ In diesem Tutorial haben Sie gelernt, wie Sie Aspose.Cells für .NET mit Smart M
 **Nächste Schritte:** Entdecken Sie erweiterte Funktionen wie Diagramme und Pivot-Tabellen mit Aspose.Cells. Experimentieren Sie mit der Integration der Lösung in größere Projekte, um zu sehen, wie sie in Ihre Datenverarbeitungs-Workflows passt.
 
 ## FAQ-Bereich
-1. **Was sind Smart Marker?**
-   - Intelligente Markierungen sind Platzhalter in Excel-Tabellen, die automatisch an Datenquellen gebunden werden und so die Berichterstellung vereinfachen.
-2. **Kann ich Aspose.Cells kostenlos nutzen?**
-   - Sie können mit einer kostenlosen Testversion beginnen, benötigen aber für die langfristige Nutzung und zusätzliche Funktionen eine Lizenz.
-3. **Wie aktualisiere ich meine Aspose.Cells-Bibliothek?**
-   - Verwenden Sie den NuGet-Paket-Manager, um Ihr Paket auf die neueste Version zu aktualisieren.
-4. **Was muss ich bei der Arbeit mit großen Datensätzen beachten?**
-   - Optimieren Sie die Speichernutzung, indem Sie Daten in Blöcken verarbeiten und Arbeitsmappenobjekte nach der Verwendung entsorgen.
-5. **Können Smart Markers mit anderen Programmiersprachen verwendet werden?**
-   - Ja, Aspose.Cells unterstützt mehrere Plattformen, darunter Java und Python, für ähnliche Funktionen.
+
+**Was sind Smart Marker?**  
+Intelligente Markierungen sind Platzhalter in Excel-Tabellen, die automatisch an Datenquellen gebunden werden und so die Berichterstellung vereinfachen.
+
+**Kann ich Aspose.Cells kostenlos nutzen?**  
+Sie können mit einer kostenlosen Testversion beginnen, benötigen aber für die langfristige Nutzung und zusätzliche Funktionen eine Lizenz.
+
+**Wie aktualisiere ich meine Aspose.Cells-Bibliothek?**  
+Verwenden Sie den NuGet-Paket-Manager, um Ihr Paket auf die neueste Version zu aktualisieren.
+
+**Was muss ich bei der Arbeit mit großen Datensätzen beachten?**  
+Optimieren Sie die Speichernutzung, indem Sie Daten in Blöcken verarbeiten und Arbeitsmappenobjekte nach der Verwendung entsorgen.
+
+**Können Smart Markers mit anderen Programmiersprachen verwendet werden?**  
+Ja, Aspose.Cells unterstützt mehrere Plattformen, darunter Java und Python, für ähnliche Funktionen.
 
 ## Ressourcen
 - [Aspose.Cells .NET-Dokumentation](https://reference.aspose.com/cells/net/)

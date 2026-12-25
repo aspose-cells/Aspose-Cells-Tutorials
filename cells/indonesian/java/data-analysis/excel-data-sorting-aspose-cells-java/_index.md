@@ -205,16 +205,20 @@ Cobalah memperluas fungsionalitas ini dengan mengintegrasikannya ke dalam sistem
 
 ## GYIK szekció
 
-1. **Apa itu Aspose.Cells untuk Java?**
-   - Pustaka yang memungkinkan manipulasi terprogram berkas Excel dalam aplikasi Java.
-2. **Hogyan tudom beállítani az Aspose.Cells-t a projektemben?**
-   - Tambahkan dependensi ke konfigurasi build Maven atau Gradle Anda dan unduh JAR dari situs Aspose.
-3. **Bisakah saya mengurutkan data berdasarkan beberapa kriteria?**
-   - Ya, dengan mengatur beberapa kunci dan pesanan menggunakan `DataSorter`.
-4. **Apa lisensi sementara untuk Aspose.Cells?**
-   - Lisensi sementara menyediakan akses penuh ke semua fitur tanpa batasan untuk tujuan evaluasi.
-5. **Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**
-   - Kelola memori dengan hati-hati dan pertimbangkan untuk menambah ukuran tumpukan Java jika perlu.
+**Apa itu Aspose.Cells untuk Java?**  
+Pustaka yang memungkinkan manipulasi terprogram berkas Excel dalam aplikasi Java.
+
+**Hogyan tudom beállítani az Aspose.Cells-t a projektemben?**  
+Tambahkan dependensi ke konfigurasi build Maven atau Gradle Anda dan unduh JAR dari situs Aspose.
+
+**Bisakah saya mengurutkan data berdasarkan beberapa kriteria?**  
+Ya, dengan mengatur beberapa kunci dan pesanan menggunakan `DataSorter`.
+
+**Apa lisensi sementara untuk Aspose.Cells?**  
+Lisensi sementara menyediakan akses penuh ke semua fitur tanpa batasan untuk tujuan evaluasi.
+
+**Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**  
+Kelola memori dengan hati-hati dan pertimbangkan untuk menambah ukuran tumpukan Java jika perlu.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

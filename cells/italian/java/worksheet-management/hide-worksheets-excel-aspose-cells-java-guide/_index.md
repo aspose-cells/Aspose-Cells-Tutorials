@@ -120,16 +120,21 @@ Ora hai imparato come nascondere i fogli di lavoro nei file Excel utilizzando As
 - Esplora la documentazione di Aspose.Cells per scoprire maggiori potenzialità.
 
 ## Sezione FAQ
-1. **Come faccio a installare Aspose.Cells per Java?**
-   - Utilizzare Maven o Gradle per aggiungere dipendenze o scaricare il file JAR da [Download di Aspose](https://releases.aspose.com/cells/java/).
-2. **Posso nascondere più fogli di lavoro contemporaneamente?**
-   - Sì, fai un giro attraverso il `WorksheetCollection` e applicare `setVisible(false)` a ciascuno.
-3. **In quali formati posso salvare la mia cartella di lavoro?**
-   - Aspose.Cells supporta vari formati come XLSX, PDF, CSV, ecc.
-4. **Ho bisogno di una licenza per tutte le funzionalità?**
-   - Una prova gratuita o una licenza temporanea consente l'accesso alla maggior parte delle funzionalità; tuttavia, alcune funzioni avanzate richiedono una licenza a pagamento.
-5. **Come posso risolvere i problemi di caricamento delle cartelle di lavoro?**
-   - Assicurati che il percorso del file sia corretto e accessibile. Controlla i permessi di lettura sul tuo sistema.
+
+**Come faccio a installare Aspose.Cells per Java?**  
+Utilizzare Maven o Gradle per aggiungere dipendenze o scaricare il file JAR da [Download di Aspose](https://releases.aspose.com/cells/java/).
+
+**Posso nascondere più fogli di lavoro contemporaneamente?**  
+Sì, fai un giro attraverso il `WorksheetCollection` e applicare `setVisible(false)` a ciascuno.
+
+**In quali formati posso salvare la mia cartella di lavoro?**  
+Aspose.Cells supporta vari formati come XLSX, PDF, CSV, ecc.
+
+**Ho bisogno di una licenza per tutte le funzionalità?**  
+Una prova gratuita o una licenza temporanea consente l'accesso alla maggior parte delle funzionalità; tuttavia, alcune funzioni avanzate richiedono una licenza a pagamento.
+
+**Come posso risolvere i problemi di caricamento delle cartelle di lavoro?**  
+Assicurati che il percorso del file sia corretto e accessibile. Controlla i permessi di lettura sul tuo sistema.
 
 ## Risorse
 - [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/java/)

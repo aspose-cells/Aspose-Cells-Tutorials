@@ -167,16 +167,21 @@ Les prochaines étapes incluent l’exploration de fonctionnalités plus avancé
 **Prêt à essayer de mettre en œuvre ces techniques ?** Rendez-vous sur le [Documentation Aspose](https://reference.aspose.com/cells/java/) pour en savoir plus et télécharger la bibliothèque à partir de leur [site officiel](https://releases.aspose.com/cells/java/).
 
 ## Section FAQ
-1. **À quoi sert Aspose.Cells pour Java ?**
-   - C'est une bibliothèque puissante pour créer, modifier et convertir des fichiers Excel dans des applications Java.
-2. **Puis-je utiliser Aspose.Cells sans acheter de licence ?**
-   - Oui, vous pouvez l'utiliser avec des fonctionnalités limitées en utilisant un essai gratuit ou une licence temporaire.
-3. **Comment appliquer des styles à plusieurs cellules à la fois ?**
-   - Utilisez des boucles ou des objets de plage pour appliquer efficacement des styles sur une plage de cellules.
-4. **Existe-t-il un support pour d’autres formats de fichiers en plus d’Excel ?**
-   - Aspose.Cells prend en charge divers formats tels que CSV, ODS, etc.
-5. **Quels sont les avantages de la fusion de cellules dans des fichiers Excel ?**
-   - La fusion améliore la lisibilité en consolidant les informations dans des cellules uniques, idéales pour les en-têtes ou les champs de données combinés.
+
+**À quoi sert Aspose.Cells pour Java ?**  
+C'est une bibliothèque puissante pour créer, modifier et convertir des fichiers Excel dans des applications Java.
+
+**Puis-je utiliser Aspose.Cells sans acheter de licence ?**  
+Oui, vous pouvez l'utiliser avec des fonctionnalités limitées en utilisant un essai gratuit ou une licence temporaire.
+
+**Comment appliquer des styles à plusieurs cellules à la fois ?**  
+Utilisez des boucles ou des objets de plage pour appliquer efficacement des styles sur une plage de cellules.
+
+**Existe-t-il un support pour d’autres formats de fichiers en plus d’Excel ?**  
+Aspose.Cells prend en charge divers formats tels que CSV, ODS, etc.
+
+**Quels sont les avantages de la fusion de cellules dans des fichiers Excel ?**  
+La fusion améliore la lisibilité en consolidant les informations dans des cellules uniques, idéales pour les en-têtes ou les champs de données combinés.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/cells/java/)

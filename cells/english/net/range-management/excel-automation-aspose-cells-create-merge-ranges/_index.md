@@ -156,20 +156,20 @@ By mastering workbook creation and range merging with **Aspose.Cells for .NET**,
 
 ## FAQ Section
 
-1. **How do I install Aspose.Cells for .NET?**  
-   Use NuGet CLI or Package Manager Console as shown above.
+**How do I install Aspose.Cells for .NET?**  
+Use NuGet CLI or Package Manager Console as shown above.
 
-2. **Can I merge multiple ranges at once?**  
-   Yes, by creating separate `Range` objects for each section you wish to merge.
+**Can I merge multiple ranges at once?**  
+Yes, by creating separate `Range` objects for each section you wish to merge.
 
-3. **What happens if the specified directory does not exist?**  
-   The save operation will fail; ensure your directory path is correct and accessible.
+**What happens if the specified directory does not exist?**  
+The save operation will fail; ensure your directory path is correct and accessible.
 
-4. **Is there a limit to how many cells I can merge?**  
-   Aspose.Cells supports large ranges, but performance may vary based on system resources.
+**Is there a limit to how many cells I can merge?**  
+Aspose.Cells supports large ranges, but performance may vary based on system resources.
 
-5. **How do I apply formatting to merged cells?**  
-   Use `Style` objects available in Aspose.Cells for customization after merging.
+**How do I apply formatting to merged cells?**  
+Use `Style` objects available in Aspose.Cells for customization after merging.
 
 ## Resources
 

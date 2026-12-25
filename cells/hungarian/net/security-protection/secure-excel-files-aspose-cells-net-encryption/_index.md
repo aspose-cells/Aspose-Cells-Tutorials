@@ -137,20 +137,21 @@ Ebben az oktatóanyagban megtanultad, hogyan védheted meg Excel-fájljaidat er�
 Ezután fedezze fel az Aspose.Cells további funkcióit, vagy integrálja jobban az alkalmazásaiba a továbbfejlesztett dokumentumkezelési képességek érdekében.
 
 ## GYIK szekció (H2)
-1. **Mi az erős titkosítás?**
-   - Az erős titkosítás összetett algoritmusok és kulcshosszúságok használatát jelenti az adatok biztonságossá tételéhez, ami megnehezíti a jogosulatlan felek számára a tartalom megfejtését.
 
-2. **Hogyan szerezhetek ideiglenes licencet az Aspose.Cells-hez?**
-   - Látogatás [Az Aspose ideiglenes licencoldala](https://purchase.aspose.com/temporary-license/) próbaverzió igényléséhez, teljes funkcionalitású hozzáféréssel.
+**Mi az erős titkosítás?**  
+Az erős titkosítás összetett algoritmusok és kulcshosszúságok használatát jelenti az adatok biztonságossá tételéhez, ami megnehezíti a jogosulatlan felek számára a tartalom megfejtését.
 
-3. **Használhatom az Aspose.Cells-t .NET Core projektekben?**
-   - Igen, az Aspose.Cells kompatibilis mind a .NET Framework, mind a .NET Core alkalmazásokkal.
+**Hogyan szerezhetek ideiglenes licencet az Aspose.Cells-hez?**  
+Látogatás [Az Aspose ideiglenes licencoldala](https://purchase.aspose.com/temporary-license/) próbaverzió igényléséhez, teljes funkcionalitású hozzáféréssel.
 
-4. **Milyen gyakori hibák fordulnak elő az Aspose.Cells titkosításának használatakor?**
-   - Gyakori problémák lehetnek a helytelen fájlelérési utak vagy a hiányzó DLL-hivatkozások – győződjön meg róla, hogy a projekt beállításai megfelelőek.
+**Használhatom az Aspose.Cells-t .NET Core projektekben?**  
+Igen, az Aspose.Cells kompatibilis mind a .NET Framework, mind a .NET Core alkalmazásokkal.
 
-5. **Hogyan javítja a jelszó beállítása az Excel-fájlok biztonságát?**
-   - jelszó korlátozza a fájlhoz való hozzáférést, és hitelesítést igényel a megnyitása vagy módosítása előtt.
+**Milyen gyakori hibák fordulnak elő az Aspose.Cells titkosításának használatakor?**  
+Gyakori problémák lehetnek a helytelen fájlelérési utak vagy a hiányzó DLL-hivatkozások – győződjön meg róla, hogy a projekt beállításai megfelelőek.
+
+**Hogyan javítja a jelszó beállítása az Excel-fájlok biztonságát?**  
+jelszó korlátozza a fájlhoz való hozzáférést, és hitelesítést igényel a megnyitása vagy módosítása előtt.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

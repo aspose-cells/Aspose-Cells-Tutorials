@@ -211,20 +211,20 @@ Bu kılavuzu takip ederek, Aspose.Cells for .NET kullanarak Excel dosyalarını 
 
 ## SSS Bölümü
 
-1. **Aspose.Cells for .NET nedir?**
-   - Programlı Excel dosyası düzenlemeye olanak tanıyan, okuma, yazma, düzenleme ve farklı formatlar arasında dönüştürme gibi özellikler sunan güçlü bir kütüphanedir.
+**Aspose.Cells for .NET nedir?**  
+Programlı Excel dosyası düzenlemeye olanak tanıyan, okuma, yazma, düzenleme ve farklı formatlar arasında dönüştürme gibi özellikler sunan güçlü bir kütüphanedir.
 
-2. **Aspose.Cells'i projeme nasıl yüklerim?**
-   - Daha önce açıklandığı gibi eklemek için NuGet Paket Yöneticisi'ni veya .NET CLI'yi kullanın.
+**Aspose.Cells'i projeme nasıl yüklerim?**  
+Daha önce açıklandığı gibi eklemek için NuGet Paket Yöneticisi'ni veya .NET CLI'yi kullanın.
 
-3. **Aspose.Cells'i ticari amaçlarla kullanabilir miyim?**
-   - Evet, ancak ticari kullanım için bir lisans satın almanız gerekir. Özelliklerini değerlendirmek için ücretsiz deneme veya geçici lisans satın alabilirsiniz.
+**Aspose.Cells'i ticari amaçlarla kullanabilir miyim?**  
+Evet, ancak ticari kullanım için bir lisans satın almanız gerekir. Özelliklerini değerlendirmek için ücretsiz deneme veya geçici lisans satın alabilirsiniz.
 
-4. **Aspose.Cells tüm Excel sürümleriyle uyumlu mudur?**
-   - Aspose.Cells, XLSX, XLS ve CSV dahil olmak üzere çok çeşitli Excel formatlarını destekler.
+**Aspose.Cells tüm Excel sürümleriyle uyumlu mudur?**  
+Aspose.Cells, XLSX, XLS ve CSV dahil olmak üzere çok çeşitli Excel formatlarını destekler.
 
-5. **Performans sorunlarıyla karşılaşırsam ne yapmalıyım?**
-   - Verimli bellek kullanımı için kodunuzu inceleyin, sıralama mantığını optimize etmeyi düşünün veya şuraya danışın: [Aspose belgeleri](https://reference.aspose.com/cells/net/) En iyi uygulamalar için.
+**Performans sorunlarıyla karşılaşırsam ne yapmalıyım?**  
+Verimli bellek kullanımı için kodunuzu inceleyin, sıralama mantığını optimize etmeyi düşünün veya şuraya danışın: [Aspose belgeleri](https://reference.aspose.com/cells/net/) En iyi uygulamalar için.
 
 ## Kaynaklar
 

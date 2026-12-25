@@ -123,16 +123,21 @@ Seguendo questo tutorial, hai imparato a usare Aspose.Cells per .NET per nascond
 **Prossimi passi**Sperimenta altre funzionalità offerte da Aspose.Cells, come la manipolazione dei dati o la creazione di grafici, per migliorare ulteriormente i tuoi file Excel.
 
 ## Sezione FAQ
-1. **Che cos'è Aspose.Cells per .NET?**
-   - È una libreria che consente agli sviluppatori di manipolare i file Excel a livello di programmazione nelle applicazioni C# e .NET.
-2. **Ho bisogno di una licenza per utilizzare Aspose.Cells?**
-   - Sebbene sia possibile iniziare con una prova gratuita, per un utilizzo continuato o avanzato è richiesta una licenza.
-3. **Come posso impostare Aspose.Cells nel mio progetto?**
-   - Installarlo tramite la CLI .NET o la console di gestione pacchetti come mostrato sopra.
-4. **Posso nascondere le linee della griglia da tutti i fogli contemporaneamente?**
-   - Attualmente, è necessario accedere a ciascun foglio di lavoro individualmente e impostare `IsGridlinesVisible` a falso.
-5. **Quali altre opzioni di personalizzazione sono disponibili in Aspose.Cells?**
-   - Puoi formattare celle, creare grafici, applicare formule e molto altro ancora.
+
+**Che cos'è Aspose.Cells per .NET?**  
+È una libreria che consente agli sviluppatori di manipolare i file Excel a livello di programmazione nelle applicazioni C# e .NET.
+
+**Ho bisogno di una licenza per utilizzare Aspose.Cells?**  
+Sebbene sia possibile iniziare con una prova gratuita, per un utilizzo continuato o avanzato è richiesta una licenza.
+
+**Come posso impostare Aspose.Cells nel mio progetto?**  
+Installarlo tramite la CLI .NET o la console di gestione pacchetti come mostrato sopra.
+
+**Posso nascondere le linee della griglia da tutti i fogli contemporaneamente?**  
+Attualmente, è necessario accedere a ciascun foglio di lavoro individualmente e impostare `IsGridlinesVisible` a falso.
+
+**Quali altre opzioni di personalizzazione sono disponibili in Aspose.Cells?**  
+Puoi formattare celle, creare grafici, applicare formule e molto altro ancora.
 
 ## Risorse
 - [Documentazione](https://reference.aspose.com/cells/net/)

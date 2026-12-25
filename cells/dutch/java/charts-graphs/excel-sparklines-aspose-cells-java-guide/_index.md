@@ -139,16 +139,21 @@ Door deze handleiding te volgen, hebt u geleerd hoe u de kracht van Aspose.Cells
 **Volgende stappen**Experimenteer met verschillende configuraties, verken extra Aspose.Cells-functies en overweeg om deze oplossing in grotere workflows te integreren.
 
 ## FAQ-sectie
-1. **Wat is een sparkline in Excel?**
-   - Sparklines zijn kleine diagrammen in een cel waarmee u in één oogopslag gegevenstrends kunt zien.
-2. **Kan ik Aspose.Cells voor Java gebruiken zonder licentie?**
-   - Ja, maar met beperkingen. Een gratis proefversie of tijdelijke licentie biedt tijdelijk volledige functionaliteit.
-3. **Hoe werk ik het sparkline-bereik in een bestaande werkmap bij?**
-   - Toegang tot de `SparklineGroup` en wijzig de gegevensbereiken met behulp van methoden zoals `add`.
-4. **Wat zijn enkele veelvoorkomende problemen bij het starten met Aspose.Cells voor Java?**
-   - Zorg ervoor dat alle afhankelijkheden correct zijn ingesteld en dat de paden naar de bestanden kloppen.
-5. **Waar kan ik meer informatie vinden over Aspose.Cells voor Java?**
-   - Bezoek de [officiële documentatie](https://reference.aspose.com/cells/java/) en raadpleeg communityforums voor ondersteuning.
+
+**Wat is een sparkline in Excel?**  
+Sparklines zijn kleine diagrammen in een cel waarmee u in één oogopslag gegevenstrends kunt zien.
+
+**Kan ik Aspose.Cells voor Java gebruiken zonder licentie?**  
+Ja, maar met beperkingen. Een gratis proefversie of tijdelijke licentie biedt tijdelijk volledige functionaliteit.
+
+**Hoe werk ik het sparkline-bereik in een bestaande werkmap bij?**  
+Toegang tot de `SparklineGroup` en wijzig de gegevensbereiken met behulp van methoden zoals `add`.
+
+**Wat zijn enkele veelvoorkomende problemen bij het starten met Aspose.Cells voor Java?**  
+Zorg ervoor dat alle afhankelijkheden correct zijn ingesteld en dat de paden naar de bestanden kloppen.
+
+**Waar kan ik meer informatie vinden over Aspose.Cells voor Java?**  
+Bezoek de [officiële documentatie](https://reference.aspose.com/cells/java/) en raadpleeg communityforums voor ondersteuning.
 
 ## Bronnen
 - Documentatie: [Aspose.Cells voor Java-documentatie](https://reference.aspose.com/cells/java/)

@@ -160,16 +160,21 @@ In diesem Tutorial haben Sie gelernt, wie Sie Aspose.Cells für Java nutzen, um 
 Zu den nächsten Schritten gehört das Experimentieren mit anderen Funktionen von Aspose.Cells oder die Integration in Ihre vorhandenen Projekte für eine nahtlose Datenverarbeitung.
 
 ## FAQ-Bereich
-1. **Was ist ein benutzerdefinierter Lastfilter?**
-   - Mit einem benutzerdefinierten Ladefilter können Sie steuern, welche Teile einer Excel-Arbeitsmappe geladen werden, und so die Effizienz verbessern.
-2. **Kann ich Arbeitsblätter in anderen Formaten als PNG exportieren?**
-   - Ja, Aspose.Cells unterstützt verschiedene Bildtypen. Passen Sie die `setImageType` Parameter entsprechend.
-3. **Wie gehe ich effizient mit großen Excel-Dateien um?**
-   - Verwenden Sie benutzerdefinierte Ladefilter, um nur die erforderlichen Daten zu laden und die Speichereinstellungen effektiv zu verwalten.
-4. **Ist es möglich, mehrere Filter gleichzeitig anzuwenden?**
-   - Konfigurieren Sie unbedingt mehrere Bedingungen innerhalb der `startSheet` Methode zur umfassenden Kontrolle.
-5. **Was soll ich tun, wenn meine Arbeitsmappe nicht richtig geladen wird?**
-   - Überprüfen Sie Ihre Filterkonfigurationen noch einmal und stellen Sie sicher, dass die Dateipfade korrekt sind.
+
+**Was ist ein benutzerdefinierter Lastfilter?**  
+Mit einem benutzerdefinierten Ladefilter können Sie steuern, welche Teile einer Excel-Arbeitsmappe geladen werden, und so die Effizienz verbessern.
+
+**Kann ich Arbeitsblätter in anderen Formaten als PNG exportieren?**  
+Ja, Aspose.Cells unterstützt verschiedene Bildtypen. Passen Sie die `setImageType` Parameter entsprechend.
+
+**Wie gehe ich effizient mit großen Excel-Dateien um?**  
+Verwenden Sie benutzerdefinierte Ladefilter, um nur die erforderlichen Daten zu laden und die Speichereinstellungen effektiv zu verwalten.
+
+**Ist es möglich, mehrere Filter gleichzeitig anzuwenden?**  
+Konfigurieren Sie unbedingt mehrere Bedingungen innerhalb der `startSheet` Methode zur umfassenden Kontrolle.
+
+**Was soll ich tun, wenn meine Arbeitsmappe nicht richtig geladen wird?**  
+Überprüfen Sie Ihre Filterkonfigurationen noch einmal und stellen Sie sicher, dass die Dateipfade korrekt sind.
 
 ## Ressourcen
 - [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/java/)

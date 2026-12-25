@@ -145,16 +145,21 @@ Dalam tutorial ini, Anda telah mempelajari cara membuat dan menata file Excel/OD
 Jelajahi fitur-fitur Aspose.Cells yang lebih canggih seperti pembuatan bagan, perhitungan rumus, dan teknik perlindungan buku kerja. Bergabunglah dengan [Aspose Fórum](https://forum.aspose.com/c/cells/9) untuk dukungan komunitas dan diskusi tentang praktik terbaik.
 
 ## GYIK szekció
-1. **Apa itu Aspose.Cells untuk Java?**
-   - Pustaka yang memungkinkan pembuatan, manipulasi, dan penataan gaya file Excel dalam aplikasi Java.
-2. **Hogyan kezdjem el az Aspose.Cells használatát?**
-   - Unduh dari [Halaman Unduhan Aspose](https://releases.aspose.com/cells/java/), atur lingkungan Anda menggunakan Maven atau Gradle, dan dapatkan lisensi sementara untuk akses penuh.
-3. **Bisakah Aspose.Cells menangani kumpulan data besar secara efisien?**
-   - Ya, dengan penyetelan JVM dan teknik manajemen memori yang tepat.
-4. **Format file apa yang dapat saya gunakan menggunakan Aspose.Cells?**
-   - Excel (XLS/XLSX) dan OpenDocument Spreadsheet (ODS), antara lain.
-5. **Bagaimana cara memberi gaya pada sel dalam berkas ODS?**
-   - Gunakan metode seperti `OdsPageBackground` untuk mengatur warna, font, dan batas secara terprogram.
+
+**Apa itu Aspose.Cells untuk Java?**  
+Pustaka yang memungkinkan pembuatan, manipulasi, dan penataan gaya file Excel dalam aplikasi Java.
+
+**Hogyan kezdjem el az Aspose.Cells használatát?**  
+Unduh dari [Halaman Unduhan Aspose](https://releases.aspose.com/cells/java/), atur lingkungan Anda menggunakan Maven atau Gradle, dan dapatkan lisensi sementara untuk akses penuh.
+
+**Bisakah Aspose.Cells menangani kumpulan data besar secara efisien?**  
+Ya, dengan penyetelan JVM dan teknik manajemen memori yang tepat.
+
+**Format file apa yang dapat saya gunakan menggunakan Aspose.Cells?**  
+Excel (XLS/XLSX) dan OpenDocument Spreadsheet (ODS), antara lain.
+
+**Bagaimana cara memberi gaya pada sel dalam berkas ODS?**  
+Gunakan metode seperti `OdsPageBackground` untuk mengatur warna, font, dan batas secara terprogram.
 
 ## Erőforrás
 - **Dokumentáció**: [Dokumentasi Java Aspose.Cells](https://reference.aspose.com/cells/java/)

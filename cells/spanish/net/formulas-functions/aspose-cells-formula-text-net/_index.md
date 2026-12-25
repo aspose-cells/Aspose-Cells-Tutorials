@@ -152,16 +152,20 @@ Aprendió a extraer texto de fórmulas de libros de Excel con Aspose.Cells para 
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cuáles son algunos usos comunes para extraer texto de fórmula?**
-   - Auditoría, documentación y depuración de archivos Excel.
-2. **¿Cómo puedo manejar archivos grandes de Excel de manera eficiente con Aspose.Cells?**
-   - Utilice secuencias en lugar de operaciones de archivos para ahorrar memoria.
-3. **¿Puedo integrar Aspose.Cells con otros lenguajes de programación?**
-   - Sí, Aspose proporciona bibliotecas para Java, C++ y más.
-4. **¿Qué debo hacer si mi fórmula no se calcula correctamente?**
-   - Asegúrese de que la sintaxis sea correcta y las referencias sean precisas.
-5. **¿Dónde puedo encontrar ayuda si tengo problemas?**
-   - Visita el foro de Aspose o consulta su documentación oficial para obtener orientación.
+**¿Cuáles son algunos usos comunes para extraer texto de fórmula?**  
+Auditoría, documentación y depuración de archivos Excel.
+
+**¿Cómo puedo manejar archivos grandes de Excel de manera eficiente con Aspose.Cells?**  
+Utilice secuencias en lugar de operaciones de archivos para ahorrar memoria.
+
+**¿Puedo integrar Aspose.Cells con otros lenguajes de programación?**  
+Sí, Aspose proporciona bibliotecas para Java, C++ y más.
+
+**¿Qué debo hacer si mi fórmula no se calcula correctamente?**  
+Asegúrese de que la sintaxis sea correcta y las referencias sean precisas.
+
+**¿Dónde puedo encontrar ayuda si tengo problemas?**  
+Visita el foro de Aspose o consulta su documentación oficial para obtener orientación.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/cells/net/)

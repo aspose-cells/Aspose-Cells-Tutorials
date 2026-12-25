@@ -130,16 +130,20 @@ Kami mendorong Anda untuk menerapkan solusi ini dan melihat bagaimana solusi ini
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells .NET?**
-   - Aspose.Cells untuk .NET memungkinkan Anda mengelola file Excel secara terprogram tanpa perlu menginstal Microsoft Office.
-2. **Dapatkah saya menggunakan Aspose.Cells dalam proyek komersial?**
-   - Ya, tetapi pembelian lisensi diperlukan setelah masa uji coba.
-3. **Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**
-   - Optimalkan dengan memuat hanya data yang diperlukan dan menggunakan praktik manajemen memori yang efisien.
-4. **Apa saja masalah umum saat mengidentifikasi bentuk SmartArt?**
-   - Masalah umum mencakup jalur berkas yang salah atau mengakses indeks bentuk yang tidak ada.
-5. **Hol találok további forrásokat az Aspose.Cells for .NET-tel kapcsolatban?**
-   - Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/net/) és az ő [támogató fórum](https://forum.aspose.com/c/cells/9).
+**Mi az Aspose.Cells .NET?**  
+Aspose.Cells untuk .NET memungkinkan Anda mengelola file Excel secara terprogram tanpa perlu menginstal Microsoft Office.
+
+**Dapatkah saya menggunakan Aspose.Cells dalam proyek komersial?**  
+Ya, tetapi pembelian lisensi diperlukan setelah masa uji coba.
+
+**Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**  
+Optimalkan dengan memuat hanya data yang diperlukan dan menggunakan praktik manajemen memori yang efisien.
+
+**Apa saja masalah umum saat mengidentifikasi bentuk SmartArt?**  
+Masalah umum mencakup jalur berkas yang salah atau mengakses indeks bentuk yang tidak ada.
+
+**Hol találok további forrásokat az Aspose.Cells for .NET-tel kapcsolatban?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/net/) és az ő [támogató fórum](https://forum.aspose.com/c/cells/9).
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

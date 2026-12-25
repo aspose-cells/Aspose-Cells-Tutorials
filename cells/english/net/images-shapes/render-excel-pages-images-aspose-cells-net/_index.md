@@ -144,20 +144,21 @@ You've learned how to leverage Aspose.Cells for .NET to convert Excel sheets int
 Ready to get started? Implement these steps and see how they can streamline your data presentation tasks!
 
 ## FAQ Section
-1. **What is Aspose.Cells for .NET used for?**
-   - It's a powerful library for managing Excel files programmatically, allowing you to perform complex operations like rendering sheets as images.
 
-2. **How do I obtain a temporary license for Aspose.Cells?**
-   - You can request a [temporary license](https://purchase.aspose.com/temporary-license/) to unlock full features for trial purposes.
+**What is Aspose.Cells for .NET used for?**  
+It's a powerful library for managing Excel files programmatically, allowing you to perform complex operations like rendering sheets as images.
 
-3. **Can I render specific pages of an Excel file into images?**
-   - Yes, by setting `PageIndex` and `PageCount` in the `ImageOrPrintOptions`.
+**How do I obtain a temporary license for Aspose.Cells?**  
+You can request a [temporary license](https://purchase.aspose.com/temporary-license/) to unlock full features for trial purposes.
 
-4. **What image formats are supported for rendering?**
-   - Aspose.Cells supports various formats like PNG, JPEG, BMP, etc.
+**Can I render specific pages of an Excel file into images?**  
+Yes, by setting `PageIndex` and `PageCount` in the `ImageOrPrintOptions`.
 
-5. **How do I ensure optimal performance when using Aspose.Cells?**
-   - Manage memory by disposing of objects and processing large files in manageable chunks.
+**What image formats are supported for rendering?**  
+Aspose.Cells supports various formats like PNG, JPEG, BMP, etc.
+
+**How do I ensure optimal performance when using Aspose.Cells?**  
+Manage memory by disposing of objects and processing large files in manageable chunks.
 
 ### Resources
 - [Aspose.Cells .NET Documentation](https://reference.aspose.com/cells/net/)

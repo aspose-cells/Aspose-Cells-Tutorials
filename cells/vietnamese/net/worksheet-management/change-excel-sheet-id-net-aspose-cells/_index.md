@@ -109,20 +109,21 @@ Trong hướng dẫn này, bạn đã học cách sử dụng Aspose.Cells cho .
 Sẵn sàng thực hiện bước tiếp theo? Hãy triển khai các kỹ thuật này vào ứng dụng của bạn!
 
 ## Phần Câu hỏi thường gặp
-1. **TabId trong Excel là gì?**
-   - `TabId` là mã định danh duy nhất được gán cho mỗi bảng tính, giúp tham chiếu nhất quán giữa các môi trường khác nhau.
 
-2. **Tôi có thể thay đổi TabId cho nhiều trang tính cùng một lúc không?**
-   - Có, lặp lại bộ sưu tập bảng tính và sửa đổi từng bảng tính `TabId` khi cần thiết.
+**TabId trong Excel là gì?**  
+`TabId` là mã định danh duy nhất được gán cho mỗi bảng tính, giúp tham chiếu nhất quán giữa các môi trường khác nhau.
 
-3. **Có giới hạn số lần tôi có thể thay đổi ID của một trang tính không?**
-   - Không có giới hạn cứng nào, nhưng hãy đảm bảo ID là duy nhất trong sổ làm việc để tránh xung đột.
+**Tôi có thể thay đổi TabId cho nhiều trang tính cùng một lúc không?**  
+Có, lặp lại bộ sưu tập bảng tính và sửa đổi từng bảng tính `TabId` khi cần thiết.
 
-4. **Tôi phải làm sao nếu gặp lỗi khi thay đổi TabId?**
-   - Kiểm tra các giá trị không hợp lệ hoặc sự cố đường dẫn tệp và đảm bảo môi trường của bạn được thiết lập chính xác với các phụ thuộc cần thiết.
+**Có giới hạn số lần tôi có thể thay đổi ID của một trang tính không?**  
+Không có giới hạn cứng nào, nhưng hãy đảm bảo ID là duy nhất trong sổ làm việc để tránh xung đột.
 
-5. **Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả bằng Aspose.Cells?**
-   - Sử dụng các phương pháp tiết kiệm bộ nhớ do Aspose.Cells cung cấp và tránh mở nhiều sổ làm việc cùng lúc.
+**Tôi phải làm sao nếu gặp lỗi khi thay đổi TabId?**  
+Kiểm tra các giá trị không hợp lệ hoặc sự cố đường dẫn tệp và đảm bảo môi trường của bạn được thiết lập chính xác với các phụ thuộc cần thiết.
+
+**Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả bằng Aspose.Cells?**  
+Sử dụng các phương pháp tiết kiệm bộ nhớ do Aspose.Cells cung cấp và tránh mở nhiều sổ làm việc cùng lúc.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/)

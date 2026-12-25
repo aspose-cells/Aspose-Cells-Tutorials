@@ -134,16 +134,21 @@ En este tutorial, exploramos cómo aprovechar Aspose.Cells para Java para realiz
 **Próximos pasos**:Experimente con otras funciones de Aspose.Cells, como la manipulación de gráficos o la validación de datos, para profundizar su comprensión.
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo puedo gestionar archivos grandes de Excel de manera eficiente?**
-   - Utilice técnicas de gestión de memoria y transmisión proporcionadas por Aspose.Cells.
-2. **¿Puedo usar Aspose.Cells para Java en una aplicación web?**
-   - Sí, se integra perfectamente con la mayoría de las tecnologías del lado del servidor.
-3. **¿En qué formatos puedo guardar un libro de trabajo Aspose.Cells?**
-   - Los formatos incluyen PDF, XLSX, CSV y más.
-4. **¿Cómo manejo las fórmulas que dependen de fuentes de datos externas?**
-   - Asegúrese de que las referencias externas sean accesibles o proporcione valores ficticios para realizar pruebas.
-5. **¿Existe una versión gratuita de Aspose.Cells Java disponible?**
-   - Hay una versión de prueba disponible con funcionalidad limitada. Las opciones de compra ofrecen acceso completo.
+
+**¿Cómo puedo gestionar archivos grandes de Excel de manera eficiente?**  
+Utilice técnicas de gestión de memoria y transmisión proporcionadas por Aspose.Cells.
+
+**¿Puedo usar Aspose.Cells para Java en una aplicación web?**  
+Sí, se integra perfectamente con la mayoría de las tecnologías del lado del servidor.
+
+**¿En qué formatos puedo guardar un libro de trabajo Aspose.Cells?**  
+Los formatos incluyen PDF, XLSX, CSV y más.
+
+**¿Cómo manejo las fórmulas que dependen de fuentes de datos externas?**  
+Asegúrese de que las referencias externas sean accesibles o proporcione valores ficticios para realizar pruebas.
+
+**¿Existe una versión gratuita de Aspose.Cells Java disponible?**  
+Hay una versión de prueba disponible con funcionalidad limitada. Las opciones de compra ofrecen acceso completo.
 
 ## Recursos
 - **Documentación**: [Documentación de Aspose Cells](https://reference.aspose.com/cells/java/)

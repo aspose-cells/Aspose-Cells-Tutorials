@@ -163,20 +163,20 @@ Sẵn sàng nâng cao ứng dụng .NET của bạn? Hãy thử triển khai cá
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi có thể phát hiện định dạng tệp cho các tài liệu không phải của Microsoft Office bằng Aspose.Cells không?**
-   - Mặc dù chủ yếu được thiết kế cho các tài liệu Microsoft Office, Aspose.Cells có thể hỗ trợ chức năng hạn chế với các định dạng khác thông qua các thư viện liên quan như Aspose.Cells hoặc Aspose.Slides.
+**Tôi có thể phát hiện định dạng tệp cho các tài liệu không phải của Microsoft Office bằng Aspose.Cells không?**  
+Mặc dù chủ yếu được thiết kế cho các tài liệu Microsoft Office, Aspose.Cells có thể hỗ trợ chức năng hạn chế với các định dạng khác thông qua các thư viện liên quan như Aspose.Cells hoặc Aspose.Slides.
 
-2. **Có sự khác biệt về hiệu suất khi phát hiện các tệp được mã hóa không?**
-   - Việc phát hiện định dạng tệp của tài liệu được mã hóa có thể mất nhiều thời gian hơn một chút do quá trình giải mã nhưng nhìn chung vẫn hiệu quả.
+**Có sự khác biệt về hiệu suất khi phát hiện các tệp được mã hóa không?**  
+Việc phát hiện định dạng tệp của tài liệu được mã hóa có thể mất nhiều thời gian hơn một chút do quá trình giải mã nhưng nhìn chung vẫn hiệu quả.
 
-3. **Tôi phải xử lý các định dạng tệp không được hỗ trợ như thế nào?**
-   - Các `DetectFileFormat` phương pháp này trả về lỗi hoặc trạng thái thích hợp nếu gặp phải định dạng không được hỗ trợ.
+**Tôi phải xử lý các định dạng tệp không được hỗ trợ như thế nào?**  
+Các `DetectFileFormat` phương pháp này trả về lỗi hoặc trạng thái thích hợp nếu gặp phải định dạng không được hỗ trợ.
 
-4. **Một số vấn đề phổ biến khi phát hiện định dạng tệp là gì và làm thế nào để giải quyết chúng?**
-   - Đảm bảo thư viện Aspose.Cells của bạn được cập nhật để tránh các vấn đề về khả năng tương thích. Luôn kiểm tra xem có đủ quyền khi truy cập các tệp được mã hóa hay không.
+**Một số vấn đề phổ biến khi phát hiện định dạng tệp là gì và làm thế nào để giải quyết chúng?**  
+Đảm bảo thư viện Aspose.Cells của bạn được cập nhật để tránh các vấn đề về khả năng tương thích. Luôn kiểm tra xem có đủ quyền khi truy cập các tệp được mã hóa hay không.
 
-5. **Tôi có thể sử dụng Aspose.Cells trên môi trường máy chủ web không?**
-   - Có, Aspose.Cells có thể được triển khai trong nhiều môi trường khác nhau, bao gồm cả máy chủ web, miễn là đáp ứng được các yêu cầu của .NET framework.
+**Tôi có thể sử dụng Aspose.Cells trên môi trường máy chủ web không?**  
+Có, Aspose.Cells có thể được triển khai trong nhiều môi trường khác nhau, bao gồm cả máy chủ web, miễn là đáp ứng được các yêu cầu của .NET framework.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/)

@@ -170,20 +170,20 @@ Experimente con las funciones adicionales de Aspose.Cells para crear aplicacione
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cuáles son los beneficios de utilizar Aspose.Cells para Java?**
-   - Automatiza las tareas de Excel, mejora la productividad al reducir el trabajo manual y se integra perfectamente en las aplicaciones Java.
+**¿Cuáles son los beneficios de utilizar Aspose.Cells para Java?**  
+Automatiza las tareas de Excel, mejora la productividad al reducir el trabajo manual y se integra perfectamente en las aplicaciones Java.
 
-2. **¿Puedo utilizar Aspose.Cells sin una licencia?**
-   - Sí, puedes comenzar con una prueba gratuita para evaluar sus funciones antes de comprar una licencia completa.
+**¿Puedo utilizar Aspose.Cells sin una licencia?**  
+Sí, puedes comenzar con una prueba gratuita para evaluar sus funciones antes de comprar una licencia completa.
 
-3. **¿Cómo manejo conjuntos de datos grandes en Aspose.Cells?**
-   - Utilice API de transmisión para un procesamiento y una gestión de memoria eficientes.
+**¿Cómo manejo conjuntos de datos grandes en Aspose.Cells?**  
+Utilice API de transmisión para un procesamiento y una gestión de memoria eficientes.
 
-4. **¿Es posible manipular archivos de Excel almacenados en la nube?**
-   - Sí, integre soluciones de almacenamiento en la nube con Aspose.Cells usando su API para una manipulación de archivos fluida.
+**¿Es posible manipular archivos de Excel almacenados en la nube?**  
+Sí, integre soluciones de almacenamiento en la nube con Aspose.Cells usando su API para una manipulación de archivos fluida.
 
-5. **¿Qué tipos de formatos de archivos admite Aspose.Cells?**
-   - Admite una amplia gama de formatos de Excel, incluidos XLS, XLSX y CSV, entre otros.
+**¿Qué tipos de formatos de archivos admite Aspose.Cells?**  
+Admite una amplia gama de formatos de Excel, incluidos XLS, XLSX y CSV, entre otros.
 
 ## Recursos
 - [Documentación de Aspose.Cells](https://reference.aspose.com/cells/java/)

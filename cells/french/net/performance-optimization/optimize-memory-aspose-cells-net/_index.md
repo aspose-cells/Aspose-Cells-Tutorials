@@ -131,20 +131,21 @@ Ce tutoriel explore l'optimisation de l'utilisation de la mémoire dans les clas
 **Appel à l'action :** Essayez de mettre en œuvre ces solutions pour constater par vous-même une efficacité améliorée !
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Cells ?**
-   - Une bibliothèque .NET pour travailler avec des fichiers Excel, offrant de puissantes fonctionnalités d'optimisation de la mémoire.
 
-2. **Comment acquérir une licence Aspose.Cells ?**
-   - Obtenez un essai gratuit ou une licence temporaire auprès de [Achat Aspose](https://purchase.aspose.com/temporary-license/).
+**Qu'est-ce qu'Aspose.Cells ?**  
+Une bibliothèque .NET pour travailler avec des fichiers Excel, offrant de puissantes fonctionnalités d'optimisation de la mémoire.
 
-3. **Puis-je utiliser Aspose.Cells dans des projets commerciaux ?**
-   - Oui, mais vous devez acheter une licence pour une utilisation commerciale.
+**Comment acquérir une licence Aspose.Cells ?**  
+Obtenez un essai gratuit ou une licence temporaire auprès de [Achat Aspose](https://purchase.aspose.com/temporary-license/).
 
-4. **Quels sont les problèmes courants lors de la définition des préférences de mémoire ?**
-   - Assurez-vous que la configuration de la bibliothèque est correcte et vérifiez les chemins d'accès aux répertoires.
+**Puis-je utiliser Aspose.Cells dans des projets commerciaux ?**  
+Oui, mais vous devez acheter une licence pour une utilisation commerciale.
 
-5. **Où puis-je trouver plus de ressources sur l’utilisation d’Aspose.Cells ?**
-   - Visite [Documentation Aspose](https://reference.aspose.com/cells/net/) pour des guides et des exemples complets.
+**Quels sont les problèmes courants lors de la définition des préférences de mémoire ?**  
+Assurez-vous que la configuration de la bibliothèque est correcte et vérifiez les chemins d'accès aux répertoires.
+
+**Où puis-je trouver plus de ressources sur l’utilisation d’Aspose.Cells ?**  
+Visite [Documentation Aspose](https://reference.aspose.com/cells/net/) pour des guides et des exemples complets.
 
 ## Ressources
 - **Documentation:** Guides complets et références API sur [Documentation Aspose](https://reference.aspose.com/cells/net/).

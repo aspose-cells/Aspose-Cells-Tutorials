@@ -138,16 +138,21 @@ Beachten Sie beim Arbeiten mit großen Datensätzen Folgendes:
 Sie beherrschen nun das Erstellen und Gestalten von Excel-Arbeitsmappen mit Aspose.Cells für Java. Mit diesen Schritten können Sie Ihre Excel-Dateiverwaltung effizient automatisieren und optimieren. Um die Funktionen von Aspose.Cells noch weiter zu erkunden, lesen Sie die Dokumentation oder probieren Sie erweiterte Funktionen wie Diagrammerstellung und Pivot-Tabellen aus.
 
 ## FAQ-Bereich
-1. **Wie lege ich hochgestellten Text anstelle von tiefgestelltem fest?**
-   - Verwenden `font.setSuperscript(true);` anstelle `setSubscript()`.
-2. **Kann Aspose.Cells große Excel-Dateien effizient verarbeiten?**
-   - Ja, es ist für die Verarbeitung großer Datensätze mit minimalem Speicherbedarf optimiert.
-3. **Gibt es eine Möglichkeit, mit Aspose.Cells Java eine bedingte Formatierung anzuwenden?**
-   - Ja, Aspose.Cells unterstützt bedingte Formatierung, sodass Sie Zellen dynamisch basierend auf ihren Werten formatieren können.
-4. **Wie kann ich die Arbeitsmappe in verschiedenen Formaten speichern?**
-   - Verwenden `workbook.save("path/to/file", SaveFormat.XLSX);` Wo `SaveFormat` gibt das gewünschte Format an.
-5. **Kann Aspose.Cells in Java-Frameworks wie Spring oder Hibernate integriert werden?**
-   - Absolut, es lässt sich nahtlos in jede Java-basierte Anwendungsumgebung integrieren.
+
+**Wie lege ich hochgestellten Text anstelle von tiefgestelltem fest?**  
+Verwenden `font.setSuperscript(true);` anstelle `setSubscript()`.
+
+**Kann Aspose.Cells große Excel-Dateien effizient verarbeiten?**  
+Ja, es ist für die Verarbeitung großer Datensätze mit minimalem Speicherbedarf optimiert.
+
+**Gibt es eine Möglichkeit, mit Aspose.Cells Java eine bedingte Formatierung anzuwenden?**  
+Ja, Aspose.Cells unterstützt bedingte Formatierung, sodass Sie Zellen dynamisch basierend auf ihren Werten formatieren können.
+
+**Wie kann ich die Arbeitsmappe in verschiedenen Formaten speichern?**  
+Verwenden `workbook.save("path/to/file", SaveFormat.XLSX);` Wo `SaveFormat` gibt das gewünschte Format an.
+
+**Kann Aspose.Cells in Java-Frameworks wie Spring oder Hibernate integriert werden?**  
+Absolut, es lässt sich nahtlos in jede Java-basierte Anwendungsumgebung integrieren.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose.Cells für Java-Referenz](https://reference.aspose.com/cells/java/)

@@ -122,16 +122,22 @@ Megtanultad, hogyan tölthetsz be Excel-munkafüzeteket, hogyan érhetsz el munk
 - Kísérletezzen különböző érvényesítési szabályokkal, hogy megértse azok hatását az adatintegritásra.
 **Cselekvésre ösztönzés:** Próbáld ki ezeket a megoldásokat a projektjeidben az Excel-feladatok egyszerűsítése érdekében!
 ## GYIK szekció
-1. **Mi az Aspose.Cells Java-hoz?**
-   - Ez egy olyan könyvtár, amely lehetővé teszi a Java alkalmazások számára, hogy programozottan olvassanak, írjanak és manipuláljanak Excel fájlokat.
-2. **Használhatom az Aspose.Cells-t nagy munkafüzetekkel?**
-   - Igen, de érdemes megfontolni a teljesítményoptimalizálást, például csak a szükséges munkalapok betöltését és a hatékony memóriakezelést.
-3. **Hogyan alkalmazhatok több érvényesítést egyetlen cellaterületre?**
-   - Hozzáférés a munkalapon belüli különböző érvényesítési objektumokhoz `Validations` gyűjteményt, és szükség szerint konfigurálja azokat.
-4. **Milyen típusú Excel fájlokat támogat az Aspose.Cells for Java?**
-   - Különböző formátumokat támogat, beleértve az XLSX-et, XLSM-et, CSV-t és egyebeket.
-5. **Van mód az ellenőrzési frissítések automatizálására több munkafüzetben?**
-   - Igen, szkripteld ezeket a műveleteket az alkalmazáslogikádban, hogy tömegesen alkalmazhasd őket.
+
+**Mi az Aspose.Cells Java-hoz?**  
+Ez egy olyan könyvtár, amely lehetővé teszi a Java alkalmazások számára, hogy programozottan olvassanak, írjanak és manipuláljanak Excel fájlokat.
+
+**Használhatom az Aspose.Cells-t nagy munkafüzetekkel?**  
+Igen, de érdemes megfontolni a teljesítményoptimalizálást, például csak a szükséges munkalapok betöltését és a hatékony memóriakezelést.
+
+**Hogyan alkalmazhatok több érvényesítést egyetlen cellaterületre?**  
+Hozzáférés a munkalapon belüli különböző érvényesítési objektumokhoz `Validations` gyűjteményt, és szükség szerint konfigurálja azokat.
+
+**Milyen típusú Excel fájlokat támogat az Aspose.Cells for Java?**  
+Különböző formátumokat támogat, beleértve az XLSX-et, XLSM-et, CSV-t és egyebeket.
+
+**Van mód az ellenőrzési frissítések automatizálására több munkafüzetben?**  
+Igen, szkripteld ezeket a műveleteket az alkalmazáslogikádban, hogy tömegesen alkalmazhasd őket.
+
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Cells Java-dokumentációhoz](https://reference.aspose.com/cells/java/)
 - **Könyvtár letöltése:** [Aspose.Cells letöltések](https://releases.aspose.com/cells/java/)

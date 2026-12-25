@@ -153,16 +153,21 @@ Den här handledningen har visat dig hur du effektivt tar bort flera rader från
 - Integrera dessa operationer i större applikationer för att hantera komplexa datamängder.
 
 ## FAQ-sektion
-1. **Hur konfigurerar jag Aspose.Cells för ett projekt som inte är Maven/Gradle?**
-   - Ladda ner JAR-filen från [Asposes nedladdningssida](https://releases.aspose.com/cells/java/) och inkludera den i din klassväg.
-2. **Kan jag ta bort rader baserat på specifika villkor med Aspose.Cells?**
-   - Ja, iterera genom celler för att kontrollera villkor innan rader raderas programmatiskt.
-3. **Finns det en gräns för hur många rader jag kan ta bort samtidigt?**
-   - Praktiska begränsningar beror på din maskins resurser; Aspose.Cells hanterar stora datamängder effektivt med korrekt minneshantering.
-4. **Hur hanterar jag Excel-filer med flera ark med hjälp av Aspose.Cells?**
-   - Få åtkomst till varje ark via index eller namn och utför åtgärder efter behov, liknande metoderna som demonstrerats ovan.
-5. **Vilka är några vanliga problem när man tar bort rader i Excel-filer programmatiskt?**
-   - Problemen inkluderar felaktiga radindex, filåtkomstbehörigheter och minnesbegränsningar under storskaliga operationer.
+
+**Hur konfigurerar jag Aspose.Cells för ett projekt som inte är Maven/Gradle?**  
+Ladda ner JAR-filen från [Asposes nedladdningssida](https://releases.aspose.com/cells/java/) och inkludera den i din klassväg.
+
+**Kan jag ta bort rader baserat på specifika villkor med Aspose.Cells?**  
+Ja, iterera genom celler för att kontrollera villkor innan rader raderas programmatiskt.
+
+**Finns det en gräns för hur många rader jag kan ta bort samtidigt?**  
+Praktiska begränsningar beror på din maskins resurser; Aspose.Cells hanterar stora datamängder effektivt med korrekt minneshantering.
+
+**Hur hanterar jag Excel-filer med flera ark med hjälp av Aspose.Cells?**  
+Få åtkomst till varje ark via index eller namn och utför åtgärder efter behov, liknande metoderna som demonstrerats ovan.
+
+**Vilka är några vanliga problem när man tar bort rader i Excel-filer programmatiskt?**  
+Problemen inkluderar felaktiga radindex, filåtkomstbehörigheter och minnesbegränsningar under storskaliga operationer.
 
 ## Resurser
 - [Aspose.Cells för Java-dokumentation](https://reference.aspose.com/cells/java/)

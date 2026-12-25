@@ -180,16 +180,20 @@ För vidare utforskning, överväg att fördjupa dig i andra funktioner som erbj
 
 ## FAQ-sektion
 
-1. **Kan jag använda Aspose.Cells utan licens?**
-   - Ja, men utvärderingsversionen har begränsningar vad gäller funktionalitet och filstorlek.
-2. **Hur hanterar jag flera digitala signaturer i ett kalkylblad?**
-   - Använd `DigitalSignatureCollection` att iterera igenom varje signatur för validering.
-3. **Vad händer om min signatur är ogiltig?**
-   - Undersök saken vidare genom att kontrollera certifikatinformationen eller rådfråga din IT-avdelning.
-4. **Kan Aspose.Cells validera Excel-filer på en server?**
-   - Absolut, den är designad för både skrivbords- och serverapplikationer.
-5. **Finns det stöd för andra kalkylbladsformat förutom Excel?**
-   - Ja, Aspose.Cells stöder olika format, inklusive XLSX, CSV och mer.
+**Kan jag använda Aspose.Cells utan licens?**  
+Ja, men utvärderingsversionen har begränsningar vad gäller funktionalitet och filstorlek.
+
+**Hur hanterar jag flera digitala signaturer i ett kalkylblad?**  
+Använd `DigitalSignatureCollection` att iterera igenom varje signatur för validering.
+
+**Vad händer om min signatur är ogiltig?**  
+Undersök saken vidare genom att kontrollera certifikatinformationen eller rådfråga din IT-avdelning.
+
+**Kan Aspose.Cells validera Excel-filer på en server?**  
+Absolut, den är designad för både skrivbords- och serverapplikationer.
+
+**Finns det stöd för andra kalkylbladsformat förutom Excel?**  
+Ja, Aspose.Cells stöder olika format, inklusive XLSX, CSV och mer.
 
 ## Resurser
 - [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/java/)

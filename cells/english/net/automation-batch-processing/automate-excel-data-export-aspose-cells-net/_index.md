@@ -140,20 +140,20 @@ Ready to dive deeper? Implement this solution in your project today!
 
 ## FAQ Section
 
-1. **How do I handle exceptions when loading workbooks?** 
-   Use try-catch blocks around workbook loading code to manage file not found or corrupted file errors gracefully.
+**How do I handle exceptions when loading workbooks?**  
+Use try-catch blocks around workbook loading code to manage file not found or corrupted file errors gracefully.
 
-2. **Can I export data to formats other than DataTables?**
-   Yes, Aspose.Cells supports exporting to various formats such as CSV, JSON, and XML using different methods available in the library.
+**Can I export data to formats other than DataTables?**  
+Yes, Aspose.Cells supports exporting to various formats such as CSV, JSON, and XML using different methods available in the library.
 
-3. **What if my named range doesn't exist in the workbook?**
-   Always check for null values after attempting to retrieve a named range to avoid runtime errors.
+**What if my named range doesn't exist in the workbook?**  
+Always check for null values after attempting to retrieve a named range to avoid runtime errors.
 
-4. **How do I apply a temporary license?**
-   Follow the steps outlined under "License Acquisition" and ensure your application path points to the correct license file location.
+**How do I apply a temporary license?**  
+Follow the steps outlined under "License Acquisition" and ensure your application path points to the correct license file location.
 
-5. **What are some common pitfalls when using Aspose.Cells for .NET?**
-   Common issues include not setting the license correctly, neglecting to handle exceptions, or forgetting to dispose of objects which can lead to memory leaks.
+**What are some common pitfalls when using Aspose.Cells for .NET?**  
+Common issues include not setting the license correctly, neglecting to handle exceptions, or forgetting to dispose of objects which can lead to memory leaks.
 
 ## Resources
 

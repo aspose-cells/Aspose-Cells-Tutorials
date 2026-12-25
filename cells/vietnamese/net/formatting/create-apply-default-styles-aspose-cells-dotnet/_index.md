@@ -150,20 +150,20 @@ Các bước tiếp theo bao gồm khám phá các tính năng nâng cao hơn c�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để tôi chỉ áp dụng kiểu cho các ô cụ thể?**
-   - Bạn có thể sử dụng `StyleFlag` để chỉ định thuộc tính kiểu nào sẽ được áp dụng khi thiết lập kiểu của ô.
+**Làm thế nào để tôi chỉ áp dụng kiểu cho các ô cụ thể?**  
+Bạn có thể sử dụng `StyleFlag` để chỉ định thuộc tính kiểu nào sẽ được áp dụng khi thiết lập kiểu của ô.
 
-2. **Tôi có thể thay đổi phông chữ mặc định bằng Aspose.Cells không?**
-   - Có, bạn có thể tùy chỉnh phông chữ bằng cách sửa đổi `Font` thuộc tính trong đối tượng Style.
+**Tôi có thể thay đổi phông chữ mặc định bằng Aspose.Cells không?**  
+Có, bạn có thể tùy chỉnh phông chữ bằng cách sửa đổi `Font` thuộc tính trong đối tượng Style.
 
-3. **Phải làm sao nếu kiểu dáng của tôi không áp dụng sau khi lưu?**
-   - Đảm bảo rằng sổ làm việc được lưu sau khi tất cả thay đổi và kiểu được áp dụng.
+**Phải làm sao nếu kiểu dáng của tôi không áp dụng sau khi lưu?**  
+Đảm bảo rằng sổ làm việc được lưu sau khi tất cả thay đổi và kiểu được áp dụng.
 
-4. **Aspose.Cells xử lý các tệp Excel lớn như thế nào?**
-   - Nó quản lý tài nguyên hiệu quả, nhưng hãy cân nhắc sử dụng phát trực tuyến cho các tập dữ liệu rất lớn để tối ưu hóa hiệu suất.
+**Aspose.Cells xử lý các tệp Excel lớn như thế nào?**  
+Nó quản lý tài nguyên hiệu quả, nhưng hãy cân nhắc sử dụng phát trực tuyến cho các tập dữ liệu rất lớn để tối ưu hóa hiệu suất.
 
-5. **Có thể tạo kiểu có điều kiện bằng Aspose.Cells không?**
-   - Có, bạn có thể sử dụng `ConditionalFormatting` tính năng áp dụng kiểu dựa trên các điều kiện cụ thể.
+**Có thể tạo kiểu có điều kiện bằng Aspose.Cells không?**  
+Có, bạn có thể sử dụng `ConditionalFormatting` tính năng áp dụng kiểu dựa trên các điều kiện cụ thể.
 
 ## Tài nguyên
 

@@ -109,16 +109,22 @@ När du arbetar med Aspose.Cells, tänk på dessa tips för att optimera prestan
 Du har nu bemästrat hur du skapar och tillämpar anpassade stilar med Aspose.Cells för Java. Detta öppnar upp oändliga möjligheter för att förbättra dina Excel-filer programmatiskt, vilket gör dem mer professionella och användarvänliga.
 Nästa steg inkluderar att utforska andra funktioner i Aspose.Cells eller integrera det i större system för att automatisera dina arbetsflöden ytterligare. Experimentera med olika stilar och konfigurationer för att se vad som fungerar bäst för dina behov.
 ## FAQ-sektion
-1. **Vilka versioner av Java är kompatibla med Aspose.Cells?**
-   - JDK 8 eller högre rekommenderas för optimal prestanda.
-2. **Hur kan jag ändra bakgrundsfärgen på en cell?**
-   - Använda `style.setForegroundColor(Color.getYourChoice());` för att ställa in specifika färger.
-3. **Kan jag använda flera stilar i en arbetsbok?**
-   - Ja, du kan skapa och tillämpa olika stilobjekt efter behov.
-4. **Är Aspose.Cells lämplig för stora datamängder?**
-   - Absolut, med korrekt minneshantering.
-5. **Var kan jag få stöd om jag stöter på problem?**
-   - Besök [Aspose.Cells Forum](https://forum.aspose.com/c/cells/9) för samhälls- och professionell hjälp.
+
+**Vilka versioner av Java är kompatibla med Aspose.Cells?**  
+JDK 8 eller högre rekommenderas för optimal prestanda.
+
+**Hur kan jag ändra bakgrundsfärgen på en cell?**  
+Använda `style.setForegroundColor(Color.getYourChoice());` för att ställa in specifika färger.
+
+**Kan jag använda flera stilar i en arbetsbok?**  
+Ja, du kan skapa och tillämpa olika stilobjekt efter behov.
+
+**Är Aspose.Cells lämplig för stora datamängder?**  
+Absolut, med korrekt minneshantering.
+
+**Var kan jag få stöd om jag stöter på problem?**  
+Besök [Aspose.Cells Forum](https://forum.aspose.com/c/cells/9) för samhälls- och professionell hjälp.
+
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/cells/java/)
 - [Ladda ner Aspose.Cells](https://releases.aspose.com/cells/java/)

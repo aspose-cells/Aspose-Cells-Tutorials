@@ -207,11 +207,12 @@ Ebben az oktatóanyagban azt vizsgáltuk meg, hogyan integrálható hatékonyan 
 **Cselekvésre ösztönzés:** Próbáld meg megvalósítani ezeket a megoldásokat a projektedben még ma!
 
 ## GYIK szekció
-1. **Hogyan biztosíthatom a Java és a .NET kompatibilitását az Aspose.Cells használatakor?**
-   - Győződjön meg arról, hogy mindkét környezet megfelelően van beállítva, különös tekintettel a függőségekre és a függvénytár verzióira.
 
-2. **Milyen gyakori problémák merülhetnek fel könyvtárak létrehozásakor Java nyelven?**
-   - Ellenőrizze az engedélyezési hibákat, és ellenőrizze az elérési út helyességét a kivételek elkerülése érdekében.
+**Hogyan biztosíthatom a Java és a .NET kompatibilitását az Aspose.Cells használatakor?**  
+Győződjön meg arról, hogy mindkét környezet megfelelően van beállítva, különös tekintettel a függőségekre és a függvénytár verzióira.
 
-3. **Testreszabhatom a kötőjel stílusát az Aspose.Cells előre definiált beállításain túl?**
-   - Bár léteznek szabványos stílusok, mint például a folytonos vagy a szaggatott, a testreszabásokhoz a beépített metódusokon kívül további logika szükséges lehet.
+**Milyen gyakori problémák merülhetnek fel könyvtárak létrehozásakor Java nyelven?**  
+Ellenőrizze az engedélyezési hibákat, és ellenőrizze az elérési út helyességét a kivételek elkerülése érdekében.
+
+**Testreszabhatom a kötőjel stílusát az Aspose.Cells előre definiált beállításain túl?**  
+Bár léteznek szabványos stílusok, mint például a folytonos vagy a szaggatott, a testreszabásokhoz a beépített metódusokon kívül további logika szükséges lehet.

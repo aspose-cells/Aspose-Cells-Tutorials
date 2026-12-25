@@ -149,16 +149,21 @@ By mastering the use of Aspose.Cells for .NET to add watermarks and lock shapes 
 Explore further customization options in the [Aspose.Cells documentation](https://reference.aspose.com/cells/net/) or try integrating these functionalities into larger systems requiring robust document management.
 
 ## FAQ Section
-1. **How do I change the watermark text?**
-   - Modify the second parameter of `AddTextEffect()` method with your desired text.
-2. **Can I use different fonts for my watermark?**
-   - Yes, specify any font by changing the third parameter in `AddTextEffect()`.
-3. **What if my Excel file is large and loading is slow?**
-   - Consider optimizing your code to load only necessary parts of the workbook or using performance tuning options available in Aspose.Cells.
-4. **Is it possible to remove a watermark later?**
-   - Yes, you can delete shapes from the worksheet collection where they reside.
-5. **How do I apply this solution in batch processing?**
-   - Iterate over multiple workbooks, applying similar logic within loops or asynchronous tasks for efficiency.
+
+**How do I change the watermark text?**  
+Modify the second parameter of `AddTextEffect()` method with your desired text.
+
+**Can I use different fonts for my watermark?**  
+Yes, specify any font by changing the third parameter in `AddTextEffect()`.
+
+**What if my Excel file is large and loading is slow?**  
+Consider optimizing your code to load only necessary parts of the workbook or using performance tuning options available in Aspose.Cells.
+
+**Is it possible to remove a watermark later?**  
+Yes, you can delete shapes from the worksheet collection where they reside.
+
+**How do I apply this solution in batch processing?**  
+Iterate over multiple workbooks, applying similar logic within loops or asynchronous tasks for efficiency.
 
 ## Resources
 - [Aspose.Cells Documentation](https://reference.aspose.com/cells/net/)

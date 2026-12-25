@@ -128,16 +128,21 @@ En este tutorial, aprendiste a abrir y modificar archivos de Excel con Aspose.Ce
 ¡Pruebe implementar la solución hoy para ver cómo simplifica sus tareas de administración de archivos de Excel!
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.Cells para .NET?**
-   - Es una potente biblioteca que permite a los desarrolladores trabajar con archivos Excel en aplicaciones .NET sin problemas.
-2. **¿Puedo utilizar Aspose.Cells sin comprar una licencia?**
-   - Sí, puedes comenzar con una prueba gratuita y evaluar sus características antes de tomar una decisión de compra.
-3. **¿Cómo puedo ocultar varias filas o columnas?**
-   - Utilice bucles para iterar sobre los índices de las filas/columnas que desea ocultar.
-4. **¿Qué formatos de archivos admite Aspose.Cells?**
-   - Admite varios formatos de Excel, incluidos XLS, XLSX y más.
-5. **¿Hay alguna documentación disponible para las funciones avanzadas?**
-   - Sí, la documentación completa está disponible en su sitio oficial: [Documentación de Aspose.Cells](https://reference.aspose.com/cells/net/).
+
+**¿Qué es Aspose.Cells para .NET?**  
+Es una potente biblioteca que permite a los desarrolladores trabajar con archivos Excel en aplicaciones .NET sin problemas.
+
+**¿Puedo utilizar Aspose.Cells sin comprar una licencia?**  
+Sí, puedes comenzar con una prueba gratuita y evaluar sus características antes de tomar una decisión de compra.
+
+**¿Cómo puedo ocultar varias filas o columnas?**  
+Utilice bucles para iterar sobre los índices de las filas/columnas que desea ocultar.
+
+**¿Qué formatos de archivos admite Aspose.Cells?**  
+Admite varios formatos de Excel, incluidos XLS, XLSX y más.
+
+**¿Hay alguna documentación disponible para las funciones avanzadas?**  
+Sí, la documentación completa está disponible en su sitio oficial: [Documentación de Aspose.Cells](https://reference.aspose.com/cells/net/).
 
 ## Recursos
 - **Documentación**:Obtenga más información en [Documentación de Aspose.Cells](https://reference.aspose.com/cells/net/)

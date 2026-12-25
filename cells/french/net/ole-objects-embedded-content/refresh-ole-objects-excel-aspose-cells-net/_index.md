@@ -136,20 +136,20 @@ Prêt à mettre cette solution en pratique ? Essayez-la dans votre prochain pro
 
 ## Section FAQ (H2)
 
-1. **Qu'est-ce qu'Aspose.Cells pour .NET ?**
-   - Il s'agit d'une bibliothèque qui fournit des fonctionnalités étendues pour manipuler des fichiers Excel par programmation.
+**Qu'est-ce qu'Aspose.Cells pour .NET ?**  
+Il s'agit d'une bibliothèque qui fournit des fonctionnalités étendues pour manipuler des fichiers Excel par programmation.
 
-2. **Puis-je actualiser plusieurs objets OLE à la fois ?**
-   - Oui, vous pouvez itérer sur le `OleObjects` collection pour définir le `AutoLoad` propriété pour chaque objet individuellement.
+**Puis-je actualiser plusieurs objets OLE à la fois ?**  
+Oui, vous pouvez itérer sur le `OleObjects` collection pour définir le `AutoLoad` propriété pour chaque objet individuellement.
 
-3. **Aspose.Cells est-il compatible avec toutes les versions d'Excel ?**
-   - Il prend en charge une large gamme de formats Excel, mais vérifiez toujours la compatibilité avec votre version spécifique.
+**Aspose.Cells est-il compatible avec toutes les versions d'Excel ?**  
+Il prend en charge une large gamme de formats Excel, mais vérifiez toujours la compatibilité avec votre version spécifique.
 
-4. **Comment gérer les erreurs lorsque je travaille avec des objets OLE ?**
-   - Implémentez une gestion robuste des erreurs à l’aide de blocs try-catch pour gérer les exceptions avec élégance.
+**Comment gérer les erreurs lorsque je travaille avec des objets OLE ?**  
+Implémentez une gestion robuste des erreurs à l’aide de blocs try-catch pour gérer les exceptions avec élégance.
 
-5. **Quels sont les problèmes courants lors de l’actualisation des objets OLE ?**
-   - Les défis courants incluent des chemins de fichiers et des autorisations incorrects, qui peuvent être atténués par des contrôles de validation approfondis.
+**Quels sont les problèmes courants lors de l’actualisation des objets OLE ?**  
+Les défis courants incluent des chemins de fichiers et des autorisations incorrects, qui peuvent être atténués par des contrôles de validation approfondis.
 
 ## Ressources
 

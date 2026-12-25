@@ -232,20 +232,20 @@ Ya aprendió a crear un gráfico circular en .NET con Aspose.Cells. Esta potente
 
 ## Sección de preguntas frecuentes
 
-1. **¿Para qué se utiliza Aspose.Cells?**
-   - Es una biblioteca para administrar archivos de Excel mediante programación, que le permite crear, modificar y analizar hojas de cálculo.
+**¿Para qué se utiliza Aspose.Cells?**  
+Es una biblioteca para administrar archivos de Excel mediante programación, que le permite crear, modificar y analizar hojas de cálculo.
 
-2. **¿Puedo utilizar Aspose.Cells sin una licencia?**
-   - Sí, pero con limitaciones. Una prueba gratuita o una licencia temporal permite el acceso completo a las funciones.
+**¿Puedo utilizar Aspose.Cells sin una licencia?**  
+Sí, pero con limitaciones. Una prueba gratuita o una licencia temporal permite el acceso completo a las funciones.
 
-3. **¿Cómo puedo personalizar aún más la apariencia de mi gráfico circular?**
-   - Utilice propiedades adicionales como `pie.NSeries[0].Area.Formatting` para un mayor control sobre la estética.
+**¿Cómo puedo personalizar aún más la apariencia de mi gráfico circular?**  
+Utilice propiedades adicionales como `pie.NSeries[0].Area.Formatting` para un mayor control sobre la estética.
 
-4. **¿Cuáles son algunos problemas comunes al crear gráficos en Aspose.Cells?**
-   - Asegúrese de que los rangos de datos estén correctamente especificados y de que haya configurado todas las propiedades de gráfico necesarias antes de renderizar.
+**¿Cuáles son algunos problemas comunes al crear gráficos en Aspose.Cells?**  
+Asegúrese de que los rangos de datos estén correctamente especificados y de que haya configurado todas las propiedades de gráfico necesarias antes de renderizar.
 
-5. **¿Cómo puedo integrar Aspose.Cells con otras bibliotecas .NET?**
-   - Utilice Aspose.Cells como parte de una solución .NET más grande, aprovechando sus capacidades junto con otras bibliotecas para aplicaciones integrales.
+**¿Cómo puedo integrar Aspose.Cells con otras bibliotecas .NET?**  
+Utilice Aspose.Cells como parte de una solución .NET más grande, aprovechando sus capacidades junto con otras bibliotecas para aplicaciones integrales.
 
 ## Recursos
 

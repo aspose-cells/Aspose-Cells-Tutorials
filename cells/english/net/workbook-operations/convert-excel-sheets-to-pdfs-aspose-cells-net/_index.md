@@ -178,16 +178,21 @@ In this tutorial, you've learned how to automate the conversion of Excel workshe
 **Next Steps**: Try integrating these techniques into your applications or experiment with additional customization options offered by Aspose.Cells.
 
 ## FAQ Section
-1. **How do I handle large Excel files?**
-   - Use efficient memory handling and consider splitting very large workbooks across multiple sessions.
-2. **Can I convert specific sheets to PDF only?**
-   - Yes, specify the sheets you want to process in your loop by their indices or names.
-3. **What if my output directory doesn't exist?**
-   - Ensure the directory is created before saving files to avoid exceptions.
-4. **How can I customize the PDF output?**
-   - Aspose.Cells offers various settings for customizing page layout, orientation, and quality in the PDF conversion process.
-5. **Is there support for other file formats besides Excel and PDF?**
-   - Yes, Aspose.Cells supports a range of spreadsheet formats including XLSX, CSV, HTML, and more.
+
+**How do I handle large Excel files?**  
+Use efficient memory handling and consider splitting very large workbooks across multiple sessions.
+
+**Can I convert specific sheets to PDF only?**  
+Yes, specify the sheets you want to process in your loop by their indices or names.
+
+**What if my output directory doesn't exist?**  
+Ensure the directory is created before saving files to avoid exceptions.
+
+**How can I customize the PDF output?**  
+Aspose.Cells offers various settings for customizing page layout, orientation, and quality in the PDF conversion process.
+
+**Is there support for other file formats besides Excel and PDF?**  
+Yes, Aspose.Cells supports a range of spreadsheet formats including XLSX, CSV, HTML, and more.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/cells/net/)

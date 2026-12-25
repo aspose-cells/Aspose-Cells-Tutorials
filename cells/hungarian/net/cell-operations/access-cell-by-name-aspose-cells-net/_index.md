@@ -135,20 +135,20 @@ Fedezze fel az Aspose.Cells fejlettebb funkcióit, vagy integrálja a könyvtár
 
 ## GYIK szekció (H2)
 
-1. **Hozzáférhetek egyszerre több cellához név szerint?**
-   - Igen, használjon olyan módszereket, mint `Cells.GetByName("CellName")` elnevezett cellák gyűjteményének lekéréséhez.
+**Hozzáférhetek egyszerre több cellához név szerint?**  
+Igen, használjon olyan módszereket, mint `Cells.GetByName("CellName")` elnevezett cellák gyűjteményének lekéréséhez.
 
-2. **Mi van, ha a cella neve nem létezik?**
-   - A futásidejű hibák elkerülése érdekében kezelje a kivételeket, vagy ellenőrizze a null értékeket.
+**Mi van, ha a cella neve nem létezik?**  
+A futásidejű hibák elkerülése érdekében kezelje a kivételeket, vagy ellenőrizze a null értékeket.
 
-3. **Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**
-   - Használja a teljesítményszempontok részben ismertetett folyamatos feldolgozási és kötegelt feldolgozási technikákat.
+**Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**  
+Használja a teljesítményszempontok részben ismertetett folyamatos feldolgozási és kötegelt feldolgozási technikákat.
 
-4. **Az Aspose.Cells korlátlanul szabadon használható?**
-   - Létezik próbaverzió, de a korlátozások nélküli hosszú távú használathoz licenc szükséges.
+**Az Aspose.Cells korlátlanul szabadon használható?**  
+Létezik próbaverzió, de a korlátozások nélküli hosszú távú használathoz licenc szükséges.
 
-5. **Használható az Aspose.Cells más programozási nyelvekkel?**
-   - Igen, több platformot és nyelvet támogat, beleértve a Java, C++ és Python programozási nyelveket.
+**Használható az Aspose.Cells más programozási nyelvekkel?**  
+Igen, több platformot és nyelvet támogat, beleértve a Java, C++ és Python programozási nyelveket.
 
 ## Erőforrás
 

@@ -130,16 +130,21 @@ Most már sikeresen megtanultad, hogyan azonosíthatod és konvertálhatod a Sma
 Próbáld ki ezeket a technikákat a projektjeidben, és figyeld meg, hogyan egyszerűsítik a munkafolyamatodat!
 
 ## GYIK szekció
-1. **Hogyan telepíthetem az Aspose.Cells for .NET-et?**
-   - Használja a NuGet csomagkezelőt vagy a .NET parancssori felületet a fent látható módon.
-2. **Konvertálhatok egyszerre több SmartArt alakzatot?**
-   - Igen, ismételje meg a `Worksheet.Shapes` gyűjtemény az egyes alakzatok egyenkénti feldolgozásához.
-3. **Mi az a csoportos alakzat az Excelben?**
-   - A Csoportos alakzat lehetővé teszi több elem egyetlen egységként való kezelését a könnyebb manipuláció érdekében.
-4. **Hogyan alkalmazhatok stílusokat konvertált csoportos alakzatokra?**
-   - Az Aspose.Cells formázási metódusait használhatod a konvertálás után a megjelenés testreszabásához.
-5. **Van támogatás, ha problémákba ütközöm?**
-   - Igen, látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9) segítségért.
+
+**Hogyan telepíthetem az Aspose.Cells for .NET-et?**  
+Használja a NuGet csomagkezelőt vagy a .NET parancssori felületet a fent látható módon.
+
+**Konvertálhatok egyszerre több SmartArt alakzatot?**  
+Igen, ismételje meg a `Worksheet.Shapes` gyűjtemény az egyes alakzatok egyenkénti feldolgozásához.
+
+**Mi az a csoportos alakzat az Excelben?**  
+A Csoportos alakzat lehetővé teszi több elem egyetlen egységként való kezelését a könnyebb manipuláció érdekében.
+
+**Hogyan alkalmazhatok stílusokat konvertált csoportos alakzatokra?**  
+Az Aspose.Cells formázási metódusait használhatod a konvertálás után a megjelenés testreszabásához.
+
+**Van támogatás, ha problémákba ütközöm?**  
+Igen, látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9) segítségért.
 
 ## Erőforrás
 - Dokumentáció: [Aspose.Cells .NET referencia](https://reference.aspose.com/cells/net/)

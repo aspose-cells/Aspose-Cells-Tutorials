@@ -136,16 +136,21 @@ In questo tutorial abbiamo spiegato come impostare un'immagine di sfondo per un 
 **Prossimi passi**: Esplora ulteriori opzioni di personalizzazione con Aspose.Cells o prova a integrare questa funzionalità nei tuoi progetti esistenti.
 
 ## Sezione FAQ
-1. **Come posso utilizzare Aspose.Cells per file Excel di grandi dimensioni?**
-   - Ottimizza l'utilizzo della memoria utilizzando `Workbook` oggetti in modo efficiente e riducendo al minimo le dimensioni delle immagini.
-2. **Posso impostare un'immagine di sfondo su più fogli di lavoro contemporaneamente?**
-   - Sì, è possibile scorrere la raccolta di fogli di lavoro e applicare le immagini secondo necessità.
-3. **Quali formati sono supportati per le immagini di sfondo?**
-   - Sono supportati i formati immagine più comuni, come PNG, JPEG e BMP.
-4. **Come posso risolvere gli errori in Aspose.Cells Java?**
-   - Controlla i registri e assicurati che l'ambiente soddisfi tutti i requisiti di configurazione.
-5. **Esiste un limite alla dimensione del file Excel quando si utilizza Aspose.Cells?**
-   - Sebbene le prestazioni possano peggiorare con file di grandi dimensioni, non esiste un limite massimo; ottimizzateli per ottenere risultati migliori.
+
+**Come posso utilizzare Aspose.Cells per file Excel di grandi dimensioni?**  
+Ottimizza l'utilizzo della memoria utilizzando `Workbook` oggetti in modo efficiente e riducendo al minimo le dimensioni delle immagini.
+
+**Posso impostare un'immagine di sfondo su più fogli di lavoro contemporaneamente?**  
+Sì, è possibile scorrere la raccolta di fogli di lavoro e applicare le immagini secondo necessità.
+
+**Quali formati sono supportati per le immagini di sfondo?**  
+Sono supportati i formati immagine più comuni, come PNG, JPEG e BMP.
+
+**Come posso risolvere gli errori in Aspose.Cells Java?**  
+Controlla i registri e assicurati che l'ambiente soddisfi tutti i requisiti di configurazione.
+
+**Esiste un limite alla dimensione del file Excel quando si utilizza Aspose.Cells?**  
+Sebbene le prestazioni possano peggiorare con file di grandi dimensioni, non esiste un limite massimo; ottimizzateli per ottenere risultati migliori.
 
 ## Risorse
 - [Documentazione Java di Aspose.Cells](https://reference.aspose.com/cells/java/)

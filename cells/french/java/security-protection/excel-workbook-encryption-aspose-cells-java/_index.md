@@ -166,9 +166,11 @@ Ensuite, essayez d’implémenter ces techniques dans vos projets ou approfondis
 
 ## Section FAQ
 
-1. **Comment puis-je garantir que mon fichier Excel crypté reste sécurisé ?**
-   - Utilisez des mots de passe et des paramètres de chiffrement forts. Mettez-les à jour régulièrement conformément à vos politiques de sécurité.
-2. **Que faire si les utilisateurs ne peuvent pas accéder au fichier Excel protégé ?**
-   - Assurez-vous qu'ils disposent du mot de passe correct et vérifiez si des autorisations supplémentaires doivent être définies.
-3. **Puis-je utiliser Aspose.Cells pour le traitement par lots de fichiers ?**
-   - Oui, il prend en charge les opérations par lots qui peuvent améliorer considérablement la productivité lors de la gestion de plusieurs fichiers.
+**Comment puis-je garantir que mon fichier Excel crypté reste sécurisé ?**  
+Utilisez des mots de passe et des paramètres de chiffrement forts. Mettez-les à jour régulièrement conformément à vos politiques de sécurité.
+
+**Que faire si les utilisateurs ne peuvent pas accéder au fichier Excel protégé ?**  
+Assurez-vous qu'ils disposent du mot de passe correct et vérifiez si des autorisations supplémentaires doivent être définies.
+
+**Puis-je utiliser Aspose.Cells pour le traitement par lots de fichiers ?**  
+Oui, il prend en charge les opérations par lots qui peuvent améliorer considérablement la productivité lors de la gestion de plusieurs fichiers.

@@ -156,16 +156,21 @@ Aprendió a abrir un archivo de Excel, configurar las opciones de guardado de PD
 ¿Listo para poner en práctica estas habilidades? ¡Prueba la solución y descubre cómo optimiza tu proceso de gestión documental!
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.Cells para .NET?**
-   - Es una potente biblioteca para administrar hojas de cálculo en .NET, que incluye abrir, modificar y guardar archivos de Excel.
-2. **¿Cómo elijo qué páginas guardar como PDF?**
-   - Utilice el `PageIndex` y `PageCount` propiedades de `PdfSaveOptions`.
-3. **¿Puede Aspose.Cells manejar archivos grandes de Excel de manera eficiente?**
-   - Sí, pero optimizar el uso de recursos es crucial para gestionar documentos más grandes de manera eficaz.
-4. **¿Existe un límite en la cantidad de páginas que puedo convertir a PDF?**
-   - La biblioteca admite la conversión de cualquier rango dentro de los límites de páginas del documento.
-5. **¿Cómo puedo empezar a utilizar Aspose.Cells si soy nuevo en la programación .NET?**
-   - Comience instalando la biblioteca y explorando su documentación para encontrar tutoriales y ejemplos.
+
+**¿Qué es Aspose.Cells para .NET?**  
+Es una potente biblioteca para administrar hojas de cálculo en .NET, que incluye abrir, modificar y guardar archivos de Excel.
+
+**¿Cómo elijo qué páginas guardar como PDF?**  
+Utilice el `PageIndex` y `PageCount` propiedades de `PdfSaveOptions`.
+
+**¿Puede Aspose.Cells manejar archivos grandes de Excel de manera eficiente?**  
+Sí, pero optimizar el uso de recursos es crucial para gestionar documentos más grandes de manera eficaz.
+
+**¿Existe un límite en la cantidad de páginas que puedo convertir a PDF?**  
+La biblioteca admite la conversión de cualquier rango dentro de los límites de páginas del documento.
+
+**¿Cómo puedo empezar a utilizar Aspose.Cells si soy nuevo en la programación .NET?**  
+Comience instalando la biblioteca y explorando su documentación para encontrar tutoriales y ejemplos.
 
 ## Recursos
 - [Documentación de Aspose.Cells](https://reference.aspose.com/cells/net/)

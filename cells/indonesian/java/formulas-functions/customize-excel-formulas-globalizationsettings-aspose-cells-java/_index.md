@@ -122,16 +122,22 @@ public class WorkbookFormulaLocalization {
 Sekarang, Anda harus memiliki pemahaman yang kuat tentang cara menyesuaikan rumus Excel menggunakan `GlobalizationSettings` di Aspose.Cells untuk Java. Fitur ini meningkatkan kemampuan adaptasi perangkat lunak di berbagai wilayah dengan memungkinkan nama rumus disesuaikan dengan bahasa setempat. Untuk lebih mengeksplorasi kemampuan Aspose.Cells, pertimbangkan untuk mempelajari dokumentasinya yang lengkap dan bereksperimen dengan fitur yang lebih canggih.
 **Következő lépések**:Coba integrasikan solusi ini ke dalam proyek Anda yang sudah ada atau kembangkan aplikasi kecil yang memanfaatkan rumus lokal untuk keterlibatan pengguna yang lebih baik.
 ## GYIK szekció
-1. **Mi az `GlobalizationSettings` az Aspose.Cells-ben?**
-   - Ini memungkinkan penyesuaian nama fungsi berdasarkan persyaratan lokalisasi, meningkatkan kemampuan beradaptasi perangkat lunak di berbagai wilayah.
-2. **Bagaimana cara mengatur Aspose.Cells dengan Maven?**
-   - Tambahkan ketergantungan `<artifactId>aspose-cells</artifactId>` a tiédhez `pom.xml` file di bawah dependensi.
-3. **Ingyenesen használhatom az Aspose.Cells-t?**
-   - Ya, Anda dapat mengunduh versi uji coba gratis dari situs web Aspose dan mendapatkan lisensi sementara untuk tujuan evaluasi.
-4. **Apa sajakah tips kinerja saat menggunakan Aspose.Cells?**
-   - Optimalkan waktu muat buku kerja, kelola memori secara efisien dengan praktik terbaik Java, dan simpan hasil rumus dalam cache untuk meningkatkan kinerja.
-5. **Bagaimana penyesuaian rumus membantu dalam aplikasi dunia nyata?**
-   - Memastikan bahwa perangkat lunak mudah digunakan di berbagai lokal dengan menyelaraskan nama fungsi dengan bahasa lokal, meningkatkan kegunaan dan pemahaman.
+
+**Mi az `GlobalizationSettings` az Aspose.Cells-ben?**  
+Ini memungkinkan penyesuaian nama fungsi berdasarkan persyaratan lokalisasi, meningkatkan kemampuan beradaptasi perangkat lunak di berbagai wilayah.
+
+**Bagaimana cara mengatur Aspose.Cells dengan Maven?**  
+Tambahkan ketergantungan `<artifactId>aspose-cells</artifactId>` a tiédhez `pom.xml` file di bawah dependensi.
+
+**Ingyenesen használhatom az Aspose.Cells-t?**  
+Ya, Anda dapat mengunduh versi uji coba gratis dari situs web Aspose dan mendapatkan lisensi sementara untuk tujuan evaluasi.
+
+**Apa sajakah tips kinerja saat menggunakan Aspose.Cells?**  
+Optimalkan waktu muat buku kerja, kelola memori secara efisien dengan praktik terbaik Java, dan simpan hasil rumus dalam cache untuk meningkatkan kinerja.
+
+**Bagaimana penyesuaian rumus membantu dalam aplikasi dunia nyata?**  
+Memastikan bahwa perangkat lunak mudah digunakan di berbagai lokal dengan menyelaraskan nama fungsi dengan bahasa lokal, meningkatkan kegunaan dan pemahaman.
+
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/java/)
 - [Unduh Aspose.Cells untuk Java](https://releases.aspose.com/cells/java/)

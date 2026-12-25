@@ -117,16 +117,21 @@ Anda kini telah mempelajari cara mengelola tautan eksternal secara efektif di Ex
 **Következő lépések**Bereksperimenlah dengan berbagai skenario manajemen tautan atau pelajari lebih dalam dokumentasi Aspose.Cells yang komprehensif untuk membuka fitur yang lebih canggih.
 
 ## GYIK szekció
-1. **Bagaimana cara menangani beberapa tautan eksternal dalam buku kerja?**
-   - Gunakan loop untuk mengulang `Worksheets.ExternalLinks`.
-2. **Bisakah saya mengubah sumber data semua tautan eksternal sekaligus?**
-   - Ya, gunakan loop untuk modifikasi batch.
-3. **Bagaimana jika buku kerja saya tidak memiliki tautan eksternal?**
-   - Periksa jumlahnya sebelum mengakses; tangani pengecualian dengan tepat.
-4. **Bagaimana cara memastikan kode saya menangani file besar secara efisien?**
-   - Optimalkan penggunaan memori dan pertimbangkan pemrosesan asinkron.
-5. **Apakah Aspose.Cells .NET cocok untuk aplikasi tingkat perusahaan?**
-   - Ya, ini dirancang untuk mendukung solusi yang kuat dan terukur.
+
+**Bagaimana cara menangani beberapa tautan eksternal dalam buku kerja?**  
+Gunakan loop untuk mengulang `Worksheets.ExternalLinks`.
+
+**Bisakah saya mengubah sumber data semua tautan eksternal sekaligus?**  
+Ya, gunakan loop untuk modifikasi batch.
+
+**Bagaimana jika buku kerja saya tidak memiliki tautan eksternal?**  
+Periksa jumlahnya sebelum mengakses; tangani pengecualian dengan tepat.
+
+**Bagaimana cara memastikan kode saya menangani file besar secara efisien?**  
+Optimalkan penggunaan memori dan pertimbangkan pemrosesan asinkron.
+
+**Apakah Aspose.Cells .NET cocok untuk aplikasi tingkat perusahaan?**  
+Ya, ini dirancang untuk mendukung solusi yang kuat dan terukur.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/net/)

@@ -151,20 +151,20 @@ Redo att ta nästa steg? Utforska fler funktioner i Aspose.Cells eller börja in
 
 ## FAQ-sektion
 
-1. **Hur installerar jag Aspose.Cells för .NET?**
-   - Använd NuGet-pakethanteraren eller .NET CLI-kommandona enligt beskrivningen i installationsavsnittet.
+**Hur installerar jag Aspose.Cells för .NET?**  
+Använd NuGet-pakethanteraren eller .NET CLI-kommandona enligt beskrivningen i installationsavsnittet.
 
-2. **Kan jag gruppera fält efter anpassade punkter med hjälp av Aspose.Cells?**
-   - Ja, ange valfri tidsperiod genom att justera `DateTime` lista över intervall och grupperingstyper.
+**Kan jag gruppera fält efter anpassade punkter med hjälp av Aspose.Cells?**  
+Ja, ange valfri tidsperiod genom att justera `DateTime` lista över intervall och grupperingstyper.
 
-3. **Vad ska jag göra om min pivottabell inte uppdateras korrekt?**
-   - Se till att `RefreshDataFlag` är satt till sant innan data uppdateras och beräknas om efteråt.
+**Vad ska jag göra om min pivottabell inte uppdateras korrekt?**  
+Se till att `RefreshDataFlag` är satt till sant innan data uppdateras och beräknas om efteråt.
 
-4. **Finns det något sätt att tillämpa detta i batchbehandlingsscenarier?**
-   - Bearbeta flera Excel-filer eller kalkylblad iterativt inom samma applikationslogik.
+**Finns det något sätt att tillämpa detta i batchbehandlingsscenarier?**  
+Bearbeta flera Excel-filer eller kalkylblad iterativt inom samma applikationslogik.
 
-5. **Var kan jag få stöd om jag stöter på problem?**
-   - Besök Asposes officiella supportforum för hjälp med eventuella tekniska problem du stöter på.
+**Var kan jag få stöd om jag stöter på problem?**  
+Besök Asposes officiella supportforum för hjälp med eventuella tekniska problem du stöter på.
 
 ## Resurser
 

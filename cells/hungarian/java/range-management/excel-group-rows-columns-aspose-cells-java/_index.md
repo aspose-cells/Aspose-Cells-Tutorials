@@ -175,16 +175,20 @@ Most már rendelkezik a sorok és oszlopok csoportosításának, valamint az ös
 
 ## GYIK szekció
 
-1. **Hogyan telepíthetem az Aspose.Cells-t Java-hoz?**
-   - A függőség hozzáadásához használd a Mavent vagy a Gradle-t a fenti beállítási részben látható módon.
-2. **Használhatom az Aspose.Cells-t licenc nélkül?**
-   - Igen, de korlátozásokkal. Szerezzen be egy ideiglenes licencet a teljes hozzáféréshez.
-3. **Mi van, ha a csoportosított soraim/oszlopaim alapértelmezés szerint nem jelennek meg rejtve?**
-   - Biztosítsa a `hidden` paraméter híváskor igaz értékre van állítva `groupRows()` vagy `groupColumns()`.
-4. **Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**
-   - Használj streameket, és optimalizáld a kódodat a memóriahasználathoz a teljesítményről szóló részben részletezettek szerint.
-5. **Hol találok támogatást, ha problémákba ütközöm?**
-   - Látogassa meg az Aspose's-t [támogató fórum](https://forum.aspose.com/c/cells/9) segítségért a közösségüktől és a szakértőktől.
+**Hogyan telepíthetem az Aspose.Cells-t Java-hoz?**  
+A függőség hozzáadásához használd a Mavent vagy a Gradle-t a fenti beállítási részben látható módon.
+
+**Használhatom az Aspose.Cells-t licenc nélkül?**  
+Igen, de korlátozásokkal. Szerezzen be egy ideiglenes licencet a teljes hozzáféréshez.
+
+**Mi van, ha a csoportosított soraim/oszlopaim alapértelmezés szerint nem jelennek meg rejtve?**  
+Biztosítsa a `hidden` paraméter híváskor igaz értékre van állítva `groupRows()` vagy `groupColumns()`.
+
+**Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**  
+Használj streameket, és optimalizáld a kódodat a memóriahasználathoz a teljesítményről szóló részben részletezettek szerint.
+
+**Hol találok támogatást, ha problémákba ütközöm?**  
+Látogassa meg az Aspose's-t [támogató fórum](https://forum.aspose.com/c/cells/9) segítségért a közösségüktől és a szakértőktől.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells Java dokumentáció](https://reference.aspose.com/cells/java/)

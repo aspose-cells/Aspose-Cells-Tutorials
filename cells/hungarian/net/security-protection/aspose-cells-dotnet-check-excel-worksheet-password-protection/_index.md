@@ -131,20 +131,20 @@ Készen állsz a kezdésre? Próbáld ki ezt a megoldást a következő projekte
 
 ## GYIK szekció
 
-1. **Mire használják az Aspose.Cells for .NET-et?** 
-   Az Aspose.Cells for .NET egy Excel fájlok kezelésére tervezett könyvtár, beleértve a táblázatok programozott olvasását, írását és módosítását.
+**Mire használják az Aspose.Cells for .NET-et?**  
+Az Aspose.Cells for .NET egy Excel fájlok kezelésére tervezett könyvtár, beleértve a táblázatok programozott olvasását, írását és módosítását.
 
-2. **Hogyan ellenőrizhetem, hogy egy teljes munkafüzet jelszóval védett-e?**
-   Használhatod `Workbook.Settings.Password` annak ellenőrzésére, hogy a munkafüzethez van-e beállítva jelszó.
+**Hogyan ellenőrizhetem, hogy egy teljes munkafüzet jelszóval védett-e?**  
+Használhatod `Workbook.Settings.Password` annak ellenőrzésére, hogy a munkafüzethez van-e beállítva jelszó.
 
-3. **Az Aspose.Cells hatékonyan tudja kezelni a nagy Excel fájlokat?**
-   Igen, támogatja a nagy fájlok kezelését optimalizált teljesítménytechnikákkal.
+**Az Aspose.Cells hatékonyan tudja kezelni a nagy Excel fájlokat?**  
+Igen, támogatja a nagy fájlok kezelését optimalizált teljesítménytechnikákkal.
 
-4. **Van támogatás a különböző .NET verziókhoz?**
-   Az Aspose.Cells több .NET keretrendszerrel kompatibilis, beleértve a .NET Core-t és a .NET Frameworköt.
+**Van támogatás a különböző .NET verziókhoz?**  
+Az Aspose.Cells több .NET keretrendszerrel kompatibilis, beleértve a .NET Core-t és a .NET Frameworköt.
 
-5. **Hol találok további példákat az Aspose.Cells használatára?**
-   Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/net/) további felhasználási esetek és funkciók feltárása érdekében.
+**Hol találok további példákat az Aspose.Cells használatára?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/net/) további felhasználási esetek és funkciók feltárása érdekében.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells .NET dokumentációhoz](https://reference.aspose.com/cells/net/)

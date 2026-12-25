@@ -159,20 +159,21 @@ Udało Ci się nauczyć, jak cyfrowo podpisywać projekty VBA w plikach Excela p
 Gotowy do wdrożenia tego rozwiązania? Przejdź do oficjalnych zasobów poniżej, aby uzyskać więcej szczegółów!
 
 ## Sekcja FAQ
-1. **Czym jest podpis cyfrowy w projektach Excel VBA?**
-   - Podpis cyfrowy potwierdza, że projekt VBA pliku Excel nie został zmieniony od momentu podpisania, co gwarantuje integralność i autentyczność danych.
 
-2. **Czy mogę używać Aspose.Cells do cyfrowego podpisywania wielu plików jednocześnie?**
-   - Tak, możesz zautomatyzować proces, korzystając ze skryptów wsadowych lub zintegrować go z istniejącymi systemami w celu przetwarzania zbiorczego.
+**Czym jest podpis cyfrowy w projektach Excel VBA?**  
+Podpis cyfrowy potwierdza, że projekt VBA pliku Excel nie został zmieniony od momentu podpisania, co gwarantuje integralność i autentyczność danych.
 
-3. **Co zrobić, jeśli zgubię hasło do certyfikatu?**
-   - Jeżeli to możliwe, skontaktuj się z wydającym certyfikat Urzędem Certyfikacji (CA); w przeciwnym razie wygeneruj nowy certyfikat i ponownie podpisz pliki.
+**Czy mogę używać Aspose.Cells do cyfrowego podpisywania wielu plików jednocześnie?**  
+Tak, możesz zautomatyzować proces, korzystając ze skryptów wsadowych lub zintegrować go z istniejącymi systemami w celu przetwarzania zbiorczego.
 
-4. **Jak podpisywanie cyfrowe wpływa na wydajność plików Excel?**
-   - Podpisy cyfrowe mają minimalny wpływ na wydajność, ale zapewniają niezbędną warstwę bezpieczeństwa, nie wpływając na użyteczność.
+**Co zrobić, jeśli zgubię hasło do certyfikatu?**  
+Jeżeli to możliwe, skontaktuj się z wydającym certyfikat Urzędem Certyfikacji (CA); w przeciwnym razie wygeneruj nowy certyfikat i ponownie podpisz pliki.
 
-5. **Czy istnieją jakieś ograniczenia dotyczące projektów VBA podpisywanych cyfrowo?**
-   - Po podpisaniu kodu VBA nie można go zmienić, chyba że zostanie podpisany nowym podpisem, co nie zawsze jest wykonalne w przypadku częstych aktualizacji.
+**Jak podpisywanie cyfrowe wpływa na wydajność plików Excel?**  
+Podpisy cyfrowe mają minimalny wpływ na wydajność, ale zapewniają niezbędną warstwę bezpieczeństwa, nie wpływając na użyteczność.
+
+**Czy istnieją jakieś ograniczenia dotyczące projektów VBA podpisywanych cyfrowo?**  
+Po podpisaniu kodu VBA nie można go zmienić, chyba że zostanie podpisany nowym podpisem, co nie zawsze jest wykonalne w przypadku częstych aktualizacji.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://docs.aspose.com/cells/net/)

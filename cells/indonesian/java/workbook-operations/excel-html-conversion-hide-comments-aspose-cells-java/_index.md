@@ -135,16 +135,20 @@ Untuk mengeksplorasi potensi perpustakaan lebih jauh, pertimbangkan untuk bereks
 
 ## GYIK szekció
 
-1. **Bagaimana cara menangani buku kerja Excel yang besar dengan Aspose.Cells?**
-   - Gunakan teknik manajemen memori yang efisien, seperti membuang benda setelah digunakan.
-2. **Bisakah saya menyesuaikan lebih banyak opsi penyimpanan HTML?**
-   - Igen, fedezd fel `HtmlSaveOptions` untuk konfigurasi tambahan seperti gaya CSS dan tag meta.
-3. **Bagaimana jika file Excel saya memiliki rumus yang perlu dipertahankan dalam HTML?**
-   - Pastikan bahwa hasil rumus terlihat dengan mengevaluasi buku kerja sebelum konversi.
-4. **Bagaimana saya bisa mendapatkan lisensi permanen untuk Aspose.Cells?**
-   - Látogatás [Az Aspose vásárlási oldala](https://purchase.aspose.com/buy) hogy felmérje a licencelési lehetőségeket.
-5. **Bagaimana jika berkas HTML keluaran saya tidak ditampilkan dengan benar di browser?**
-   - Periksa kompatibilitas browser dan pastikan opsi penyimpanan HTML Anda diatur dengan tepat.
+**Bagaimana cara menangani buku kerja Excel yang besar dengan Aspose.Cells?**  
+Gunakan teknik manajemen memori yang efisien, seperti membuang benda setelah digunakan.
+
+**Bisakah saya menyesuaikan lebih banyak opsi penyimpanan HTML?**  
+Igen, fedezd fel `HtmlSaveOptions` untuk konfigurasi tambahan seperti gaya CSS dan tag meta.
+
+**Bagaimana jika file Excel saya memiliki rumus yang perlu dipertahankan dalam HTML?**  
+Pastikan bahwa hasil rumus terlihat dengan mengevaluasi buku kerja sebelum konversi.
+
+**Bagaimana saya bisa mendapatkan lisensi permanen untuk Aspose.Cells?**  
+Látogatás [Az Aspose vásárlási oldala](https://purchase.aspose.com/buy) hogy felmérje a licencelési lehetőségeket.
+
+**Bagaimana jika berkas HTML keluaran saya tidak ditampilkan dengan benar di browser?**  
+Periksa kompatibilitas browser dan pastikan opsi penyimpanan HTML Anda diatur dengan tepat.
 
 ## Erőforrás
 

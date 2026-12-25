@@ -159,20 +159,20 @@ Trong hướng dẫn này, bạn đã học cách tối ưu hóa các slicer Exc
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Cells dành cho .NET là gì?**
-   - Một thư viện mạnh mẽ để quản lý các tệp Excel theo chương trình trong môi trường .NET.
+**Aspose.Cells dành cho .NET là gì?**  
+Một thư viện mạnh mẽ để quản lý các tệp Excel theo chương trình trong môi trường .NET.
 
-2. **Làm thế nào để cài đặt Aspose.Cells cho dự án của tôi?**
-   - Sử dụng .NET CLI hoặc Package Manager để thêm nó dưới dạng phần phụ thuộc.
+**Làm thế nào để cài đặt Aspose.Cells cho dự án của tôi?**  
+Sử dụng .NET CLI hoặc Package Manager để thêm nó dưới dạng phần phụ thuộc.
 
-3. **Tôi có thể xử lý các bảng tính lớn một cách hiệu quả bằng Aspose.Cells không?**
-   - Có, bằng cách tuân theo các biện pháp tốt nhất để quản lý bộ nhớ và sử dụng tài nguyên.
+**Tôi có thể xử lý các bảng tính lớn một cách hiệu quả bằng Aspose.Cells không?**  
+Có, bằng cách tuân theo các biện pháp tốt nhất để quản lý bộ nhớ và sử dụng tài nguyên.
 
-4. **Tôi có thể tìm thêm ví dụ về cách sử dụng Aspose.Cells ở đâu?**
-   - Kiểm tra tài liệu chính thức và mẫu mã trên trang web của họ.
+**Tôi có thể tìm thêm ví dụ về cách sử dụng Aspose.Cells ở đâu?**  
+Kiểm tra tài liệu chính thức và mẫu mã trên trang web của họ.
 
-5. **Tôi phải làm sao nếu gặp sự cố khi cấu hình bộ lọc?**
-   - Tham khảo Câu hỏi thường gặp hoặc tìm kiếm sự hỗ trợ từ diễn đàn cộng đồng.
+**Tôi phải làm sao nếu gặp sự cố khi cấu hình bộ lọc?**  
+Tham khảo Câu hỏi thường gặp hoặc tìm kiếm sự hỗ trợ từ diễn đàn cộng đồng.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/cells/net/)

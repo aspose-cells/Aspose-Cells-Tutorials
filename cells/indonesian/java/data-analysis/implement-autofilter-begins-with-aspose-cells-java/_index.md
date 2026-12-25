@@ -154,20 +154,20 @@ Siap untuk menyelami lebih dalam? Cobalah menerapkan solusi ini dalam proyek And
 
 ## GYIK szekció
 
-1. **Untuk apa Aspose.Cells for Java digunakan?**
-   - Ini adalah pustaka hebat yang digunakan untuk membuat, memodifikasi, dan mengonversi file Excel secara terprogram.
+**Untuk apa Aspose.Cells for Java digunakan?**  
+Ini adalah pustaka hebat yang digunakan untuk membuat, memodifikasi, dan mengonversi file Excel secara terprogram.
 
-2. **Bagaimana cara menerapkan jenis filter lain dengan Aspose.Cells?**
-   - Használd a `custom` metode dengan berbeda `FilterOperatorType` nilai seperti `CONTAINS`, `ENDS_WITH`, stb.
+**Bagaimana cara menerapkan jenis filter lain dengan Aspose.Cells?**  
+Használd a `custom` metode dengan berbeda `FilterOperatorType` nilai seperti `CONTAINS`, `ENDS_WITH`, stb.
 
-3. **Dapatkah saya menggunakan Aspose.Cells untuk Java di lingkungan cloud?**
-   - Ya, ini dapat diintegrasikan ke dalam aplikasi berbasis cloud menggunakan mesin virtual atau kontainer yang mendukung Java.
+**Dapatkah saya menggunakan Aspose.Cells untuk Java di lingkungan cloud?**  
+Ya, ini dapat diintegrasikan ke dalam aplikasi berbasis cloud menggunakan mesin virtual atau kontainer yang mendukung Java.
 
-4. **Apa saja masalah umum saat menyiapkan filter dan bagaimana cara mengatasinya?**
-   - Pastikan rentang sel yang benar telah ditentukan. Periksa kembali kriteria filter untuk mencocokkan tipe data secara akurat.
+**Apa saja masalah umum saat menyiapkan filter dan bagaimana cara mengatasinya?**  
+Pastikan rentang sel yang benar telah ditentukan. Periksa kembali kriteria filter untuk mencocokkan tipe data secara akurat.
 
-5. **Apakah Aspose.Cells untuk Java tersedia gratis?**
-   - Versi uji coba dengan batasan tersedia, tetapi lisensi harus dibeli untuk fungsionalitas penuh.
+**Apakah Aspose.Cells untuk Java tersedia gratis?**  
+Versi uji coba dengan batasan tersedia, tetapi lisensi harus dibeli untuk fungsionalitas penuh.
 
 ## Erőforrás
 

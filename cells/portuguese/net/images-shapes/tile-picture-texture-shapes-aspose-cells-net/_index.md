@@ -126,16 +126,21 @@ Neste tutorial, exploramos como usar o Aspose.Cells para .NET para aplicar textu
 **Chamada para ação:** Experimente implementar esta solução em seu próximo projeto para ver como ela transforma seus relatórios do Excel!
 
 ## Seção de perguntas frequentes
-1. **Qual é o uso principal de aplicar textura a uma imagem?**
-   - Para aumentar o apelo visual e o reconhecimento da marca repetindo padrões dentro de formas.
-2. **Posso usar qualquer formato de imagem para texturas?**
-   - Sim, o Aspose.Cells suporta vários formatos como PNG, JPEG, BMP, etc., com suporte a transparência em PNGs.
-3. **Como lidar com arquivos grandes do Excel de forma eficiente?**
-   - Utilize recursos como configurações de otimização de memória e processamento em lote para gerenciar o uso de recursos de forma eficaz.
-4. **Quais são as opções de licenciamento para o Aspose.Cells?**
-   - As opções incluem um teste gratuito, uma licença temporária para testes ou a compra de uma licença completa para uso em produção.
-5. **Onde posso encontrar mais recursos no Aspose.Cells?**
-   - Visite o [Documentação Aspose](https://reference.aspose.com/cells/net/) e fóruns da comunidade para guias detalhados e suporte.
+
+**Qual é o uso principal de aplicar textura a uma imagem?**  
+Para aumentar o apelo visual e o reconhecimento da marca repetindo padrões dentro de formas.
+
+**Posso usar qualquer formato de imagem para texturas?**  
+Sim, o Aspose.Cells suporta vários formatos como PNG, JPEG, BMP, etc., com suporte a transparência em PNGs.
+
+**Como lidar com arquivos grandes do Excel de forma eficiente?**  
+Utilize recursos como configurações de otimização de memória e processamento em lote para gerenciar o uso de recursos de forma eficaz.
+
+**Quais são as opções de licenciamento para o Aspose.Cells?**  
+As opções incluem um teste gratuito, uma licença temporária para testes ou a compra de uma licença completa para uso em produção.
+
+**Onde posso encontrar mais recursos no Aspose.Cells?**  
+Visite o [Documentação Aspose](https://reference.aspose.com/cells/net/) e fóruns da comunidade para guias detalhados e suporte.
 
 ## Recursos
 - **Documentação:** [Referência Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

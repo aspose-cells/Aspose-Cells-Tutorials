@@ -120,16 +120,20 @@ In diesem Tutorial haben wir untersucht, wie Sie mit Aspose.Cells für .NET einz
 
 ## FAQ-Bereich
 
-1. **Wie entsperre ich eine gesperrte Zelle in Aspose.Cells?**
-   - Satz `IsLocked` Zu `false` für den Stil der jeweiligen Zelle.
-2. **Kann ich einen Schutz ohne Passwort anwenden?**
-   - Ja, allerdings ist es weniger sicher, als eines zu verwenden.
-3. **Was bedeutet `ProtectionType.All` Tun?**
-   - Es verhindert alle Änderungen, sofern sie nicht durch ein Kennwort überschrieben werden.
-4. **Wie kann ich ein ganzes Arbeitsblatt entsperren?**
-   - Verwenden Sie die `Unprotect()` -Methode für das Arbeitsblattobjekt.
-5. **Gibt es Einschränkungen bei der kostenlosen Testlizenz?**
-   - Die kostenlose Testversion ermöglicht 30 Tage lang Zugriff auf alle Funktionen.
+**Wie entsperre ich eine gesperrte Zelle in Aspose.Cells?**  
+Satz `IsLocked` Zu `false` für den Stil der jeweiligen Zelle.
+
+**Kann ich einen Schutz ohne Passwort anwenden?**  
+Ja, allerdings ist es weniger sicher, als eines zu verwenden.
+
+**Was bedeutet `ProtectionType.All` Tun?**  
+Es verhindert alle Änderungen, sofern sie nicht durch ein Kennwort überschrieben werden.
+
+**Wie kann ich ein ganzes Arbeitsblatt entsperren?**  
+Verwenden Sie die `Unprotect()` -Methode für das Arbeitsblattobjekt.
+
+**Gibt es Einschränkungen bei der kostenlosen Testlizenz?**  
+Die kostenlose Testversion ermöglicht 30 Tage lang Zugriff auf alle Funktionen.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/cells/net/)

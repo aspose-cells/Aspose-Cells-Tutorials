@@ -129,16 +129,21 @@ Trong hướng dẫn này, chúng tôi đã đề cập đến cách xuất bi�
 Hãy thử triển khai tính năng này ngay hôm nay và nâng cao khả năng xử lý dữ liệu dựa trên Java của bạn!
 
 ## Phần Câu hỏi thường gặp
-1. **SVG là gì và tại sao lại sử dụng nó cho biểu đồ?**
-   - SVG (Đồ họa vectơ có thể mở rộng) đảm bảo hình ảnh luôn rõ nét ở mọi tỷ lệ, lý tưởng cho các biểu đồ được xem trên nhiều thiết bị hoặc phương tiện in khác nhau.
-2. **Tôi có thể xuất nhiều biểu đồ từ một tệp Excel bằng Aspose.Cells không?**
-   - Có, hãy lặp lại bộ sưu tập biểu đồ trong một bảng tính để xuất từng biểu đồ riêng lẻ.
-3. **Tôi phải xử lý các tập dữ liệu lớn khi xuất biểu đồ như thế nào?**
-   - Tối ưu hóa bằng cách chỉ xử lý dữ liệu cần thiết và sử dụng các phương pháp quản lý bộ nhớ của Java để đạt hiệu quả.
-4. **Aspose.Cells có miễn phí sử dụng không?**
-   - Có sẵn giấy phép dùng thử, nhưng nếu muốn sử dụng cho mục đích thương mại thì cần phải mua giấy phép đầy đủ.
-5. **Phương pháp này có thể sử dụng trong ứng dụng web không?**
-   - Hoàn toàn có thể! SVG được xuất ra có thể dễ dàng tích hợp vào các trang HTML hoặc các công nghệ web khác.
+
+**SVG là gì và tại sao lại sử dụng nó cho biểu đồ?**  
+SVG (Đồ họa vectơ có thể mở rộng) đảm bảo hình ảnh luôn rõ nét ở mọi tỷ lệ, lý tưởng cho các biểu đồ được xem trên nhiều thiết bị hoặc phương tiện in khác nhau.
+
+**Tôi có thể xuất nhiều biểu đồ từ một tệp Excel bằng Aspose.Cells không?**  
+Có, hãy lặp lại bộ sưu tập biểu đồ trong một bảng tính để xuất từng biểu đồ riêng lẻ.
+
+**Tôi phải xử lý các tập dữ liệu lớn khi xuất biểu đồ như thế nào?**  
+Tối ưu hóa bằng cách chỉ xử lý dữ liệu cần thiết và sử dụng các phương pháp quản lý bộ nhớ của Java để đạt hiệu quả.
+
+**Aspose.Cells có miễn phí sử dụng không?**  
+Có sẵn giấy phép dùng thử, nhưng nếu muốn sử dụng cho mục đích thương mại thì cần phải mua giấy phép đầy đủ.
+
+**Phương pháp này có thể sử dụng trong ứng dụng web không?**  
+Hoàn toàn có thể! SVG được xuất ra có thể dễ dàng tích hợp vào các trang HTML hoặc các công nghệ web khác.
 
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu tham khảo Java Aspose.Cells](https://reference.aspose.com/cells/java/)

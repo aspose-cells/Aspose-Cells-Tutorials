@@ -160,20 +160,20 @@ Ready to take your spreadsheet automation skills to the next level? Start implem
 
 ## FAQ Section
 
-1. **How do I handle large Excel files efficiently with Aspose.Cells?**
-   Optimize by only loading necessary worksheets and using memory-efficient data structures.
+**How do I handle large Excel files efficiently with Aspose.Cells?**  
+Optimize by only loading necessary worksheets and using memory-efficient data structures.
 
-2. **Can I use `FormulaText` for cells containing array formulas?**
-   Yes, `FormulaText` can extract text from both single-cell and array formulas.
+**Can I use `FormulaText` for cells containing array formulas?**  
+Yes, `FormulaText` can extract text from both single-cell and array formulas.
 
-3. **What are the limitations of using Aspose.Cells in Java?**
-   While powerful, be aware of licensing restrictions if deploying on a large scale without purchasing a full license.
+**What are the limitations of using Aspose.Cells in Java?**  
+While powerful, be aware of licensing restrictions if deploying on a large scale without purchasing a full license.
 
-4. **Is it possible to modify formula text programmatically?**
-   Yes, you can set formulas as strings, allowing dynamic generation and modification.
+**Is it possible to modify formula text programmatically?**  
+Yes, you can set formulas as strings, allowing dynamic generation and modification.
 
-5. **How do I ensure compatibility with different Excel versions?**
-   Aspose.Cells supports multiple Excel formats; verify specific version support through the documentation.
+**How do I ensure compatibility with different Excel versions?**  
+Aspose.Cells supports multiple Excel formats; verify specific version support through the documentation.
 
 ## Resources
 - [Aspose.Cells Java Documentation](https://reference.aspose.com/cells/java/)

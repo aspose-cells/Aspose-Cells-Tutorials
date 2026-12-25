@@ -158,16 +158,21 @@ Ten samouczek poprowadził Cię przez czytanie i otwieranie plików Excela, a ta
 Poznaj zaawansowane funkcje, takie jak manipulacja danymi, formatowanie komórek lub integracja bazy danych. Sprawdź kompleksową dokumentację, aby odkryć dodatkowe funkcjonalności, które mogą jeszcze bardziej usprawnić Twoje projekty.
 
 ## Sekcja FAQ
-1. **Jak wydajnie obsługiwać duże pliki Excela?**
-   - Użyj technik strumieniowych i zoptymalizuj wykorzystanie pamięci poprzez odpowiednią utylizację obiektów.
-2. **Czy mogę używać Aspose.Cells zarówno w aplikacjach .NET Framework, jak i Core?**
-   - Tak, obsługuje wiele wersji .NET, w tym aplikacje Core i Framework.
-3. **Jaka jest różnica między licencją tymczasową a zakupem pełnym?**
-   - Tymczasowa licencja umożliwia przetestowanie funkcji bez ograniczeń przez ograniczony czas, natomiast zakup licencji zapewnia stały dostęp z oficjalnym wsparciem.
-4. **Czy istnieje sposób na sformatowanie komórek przy dodawaniu nowych arkuszy?**
-   - Aspose.Cells udostępnia kompleksowe opcje stylizacji opisane szczegółowo w dokumentacji.
-5. **Jak mogę mieć pewność, że moja aplikacja prawidłowo obsługuje uprawnienia plików?**
-   - Wdrożenie obsługi wyjątków w operacjach na plikach i sprawdzenie uprawnień do katalogów podczas konfiguracji.
+
+**Jak wydajnie obsługiwać duże pliki Excela?**  
+Użyj technik strumieniowych i zoptymalizuj wykorzystanie pamięci poprzez odpowiednią utylizację obiektów.
+
+**Czy mogę używać Aspose.Cells zarówno w aplikacjach .NET Framework, jak i Core?**  
+Tak, obsługuje wiele wersji .NET, w tym aplikacje Core i Framework.
+
+**Jaka jest różnica między licencją tymczasową a zakupem pełnym?**  
+Tymczasowa licencja umożliwia przetestowanie funkcji bez ograniczeń przez ograniczony czas, natomiast zakup licencji zapewnia stały dostęp z oficjalnym wsparciem.
+
+**Czy istnieje sposób na sformatowanie komórek przy dodawaniu nowych arkuszy?**  
+Aspose.Cells udostępnia kompleksowe opcje stylizacji opisane szczegółowo w dokumentacji.
+
+**Jak mogę mieć pewność, że moja aplikacja prawidłowo obsługuje uprawnienia plików?**  
+Wdrożenie obsługi wyjątków w operacjach na plikach i sprawdzenie uprawnień do katalogów podczas konfiguracji.
 
 ## Zasoby
 W celu dalszych poszukiwań i uzyskania wsparcia:

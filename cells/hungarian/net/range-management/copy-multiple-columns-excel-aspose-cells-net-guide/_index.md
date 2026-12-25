@@ -135,20 +135,21 @@ Fontolja meg az Aspose.Cells által kínált további funkciók felfedezését, 
 **Cselekvésre ösztönzés**Próbáld meg megvalósítani a megoldást, és vizsgáld meg, hogyan illeszkedik a projektjeidbe!
 
 ## GYIK szekció
-1. **Hogyan telepíthetem az Aspose.Cells for .NET-et?**
-   - A projekthez való hozzáadáshoz használd a .NET CLI-t vagy a Visual Studio csomagkezelőjét.
 
-2. **Használhatom ezt a könyvtárat nagyméretű Excel-fájlokhoz?**
-   - Igen, de érdemes lehet optimalizálni a memóriahasználatot az adatok darabokban történő feldolgozásával.
+**Hogyan telepíthetem az Aspose.Cells for .NET-et?**  
+A projekthez való hozzáadáshoz használd a .NET CLI-t vagy a Visual Studio csomagkezelőjét.
 
-3. **Milyen gyakori problémák merülhetnek fel az oszlopmásolással kapcsolatban?**
-   - A kivételek elkerülése érdekében győződjön meg arról, hogy az oszlopindexek és a munkafüzet elérési útjai helyesen vannak beállítva.
+**Használhatom ezt a könyvtárat nagyméretű Excel-fájlokhoz?**  
+Igen, de érdemes lehet optimalizálni a memóriahasználatot az adatok darabokban történő feldolgozásával.
 
-4. **Van-e korlátozás az oszlopok számára, amelyeket másolhatok?**
-   - Elméletileg nem; azonban a teljesítmény a rendszer képességeitől függően változhat.
+**Milyen gyakori problémák merülhetnek fel az oszlopmásolással kapcsolatban?**  
+A kivételek elkerülése érdekében győződjön meg arról, hogy az oszlopindexek és a munkafüzet elérési útjai helyesen vannak beállítva.
 
-5. **Hogyan kezeljem a működés közbeni hibákat?**
-   - Implementáljon try-catch blokkokat a kivételek kezeléséhez és a hatékony hibakereséshez.
+**Van-e korlátozás az oszlopok számára, amelyeket másolhatok?**  
+Elméletileg nem; azonban a teljesítmény a rendszer képességeitől függően változhat.
+
+**Hogyan kezeljem a működés közbeni hibákat?**  
+Implementáljon try-catch blokkokat a kivételek kezeléséhez és a hatékony hibakereséshez.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

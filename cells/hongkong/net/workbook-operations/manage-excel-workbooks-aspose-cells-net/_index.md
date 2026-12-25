@@ -130,16 +130,22 @@ Aspose.Cells for .NET 可用於各種實際場景：
 - 嘗試實施根據您的業務需求量身定制的解決方案。
 準備好將您的 Excel 管理技能提升到新的水平了嗎？立即開始嘗試 Aspose.Cells！
 ## 常見問題部分
-1. **Aspose.Cells for .NET 用於什麼？**
-   - 它是一個強大的程式庫，用於在 .NET 應用程式中以程式設計方式建立、修改和保存 Excel 檔案。
-2. **我可以免費使用 Aspose.Cells 嗎？**
-   - 你可以從 [免費試用](https://releases.aspose.com/cells/net/)，其中包括對所有功能的臨時存取權限。
-3. **如何使用 Aspose.Cells 將 Excel 檔案儲存為 SVG？**
-   - 使用 `Save` 方法 `.svg` 格式，僅指定要渲染的活動工作表。
-4. **Aspose.Cells 在商業應用上有哪些常見用例？**
-   - 自動資料報告、基於動態輸入的電子表格產生以及大規模資料轉換。
-5. **如果遇到問題，我可以在哪裡找到支援？**
-   - 查看 [Aspose 論壇](https://forum.aspose.com/c/cells/9) 尋求社區支持或直接聯繫 Aspose 支援。
+
+**Aspose.Cells for .NET 用於什麼？**  
+它是一個強大的程式庫，用於在 .NET 應用程式中以程式設計方式建立、修改和保存 Excel 檔案。
+
+**我可以免費使用 Aspose.Cells 嗎？**  
+你可以從 [免費試用](https://releases.aspose.com/cells/net/)，其中包括對所有功能的臨時存取權限。
+
+**如何使用 Aspose.Cells 將 Excel 檔案儲存為 SVG？**  
+使用 `Save` 方法 `.svg` 格式，僅指定要渲染的活動工作表。
+
+**Aspose.Cells 在商業應用上有哪些常見用例？**  
+自動資料報告、基於動態輸入的電子表格產生以及大規模資料轉換。
+
+**如果遇到問題，我可以在哪裡找到支援？**  
+查看 [Aspose 論壇](https://forum.aspose.com/c/cells/9) 尋求社區支持或直接聯繫 Aspose 支援。
+
 ## 資源
 - **文件:** [Aspose.Cells文檔](https://reference.aspose.com/cells/net/)
 - **下載庫：** [Aspose 版本](https://releases.aspose.com/cells/net/)

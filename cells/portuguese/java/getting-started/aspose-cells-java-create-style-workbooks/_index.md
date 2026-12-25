@@ -120,16 +120,21 @@ Agora você domina os conceitos básicos de criação e estilização de pastas 
 - Explore outros formatos de arquivo suportados pelo Aspose.Cells.
 Pronto para o próximo desafio? Experimente implementar uma solução no seu projeto hoje mesmo!
 ## Seção de perguntas frequentes
-1. **Como instalo o Aspose.Cells para Java?**
-   - Use o gerenciamento de dependências Maven ou Gradle conforme descrito acima.
-2. **Posso estilizar células programaticamente com Aspose.Cells?**
-   - Sim, você pode aplicar vários estilos, incluindo fontes, cores e bordas para melhorar a aparência da sua pasta de trabalho.
-3. **É possível salvar arquivos do Excel em outros formatos além de PDF?**
-   - Com certeza! O Aspose.Cells suporta vários formatos de arquivo, como XLSX, CSV, HTML e muito mais.
-4. **Como lidar com grandes conjuntos de dados com o Aspose.Cells?**
-   - Considere usar APIs de streaming ou processar dados em lotes para um gerenciamento de memória eficiente.
-5. **Quais são algumas armadilhas comuns ao estilizar células?**
-   - Certifique-se de que os objetos de estilo sejam clonados corretamente antes de aplicá-los a várias células para evitar alterações não intencionais.
+
+**Como instalo o Aspose.Cells para Java?**  
+Use o gerenciamento de dependências Maven ou Gradle conforme descrito acima.
+
+**Posso estilizar células programaticamente com Aspose.Cells?**  
+Sim, você pode aplicar vários estilos, incluindo fontes, cores e bordas para melhorar a aparência da sua pasta de trabalho.
+
+**É possível salvar arquivos do Excel em outros formatos além de PDF?**  
+Com certeza! O Aspose.Cells suporta vários formatos de arquivo, como XLSX, CSV, HTML e muito mais.
+
+**Como lidar com grandes conjuntos de dados com o Aspose.Cells?**  
+Considere usar APIs de streaming ou processar dados em lotes para um gerenciamento de memória eficiente.
+
+**Quais são algumas armadilhas comuns ao estilizar células?**  
+Certifique-se de que os objetos de estilo sejam clonados corretamente antes de aplicá-los a várias células para evitar alterações não intencionais.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/cells/java/)

@@ -179,20 +179,20 @@ Ready to implement this solution? Give it a try in your next project!
 
 ## FAQ Section
 
-1. **How do I install Aspose.Cells for .NET on my machine?**
-   - Use the provided CLI or Package Manager commands to add Aspose.Cells to your project dependencies.
+**How do I install Aspose.Cells for .NET on my machine?**  
+Use the provided CLI or Package Manager commands to add Aspose.Cells to your project dependencies.
 
-2. **Can I use this method with large datasets?**
-   - Yes, but consider performance optimizations like batching and async methods for smoother operation.
+**Can I use this method with large datasets?**  
+Yes, but consider performance optimizations like batching and async methods for smoother operation.
 
-3. **What is `ImportTableOptions` used for in Aspose.Cells?**
-   - It allows you to customize how data from a DataTable is imported into Excel, such as showing field names or selecting specific columns.
+**What is `ImportTableOptions` used for in Aspose.Cells?**  
+It allows you to customize how data from a DataTable is imported into Excel, such as showing field names or selecting specific columns.
 
-4. **Is it possible to save the workbook in formats other than `.xls`?**
-   - Absolutely! You can save your workbook in various formats like `.xlsx`, `.csv`, etc., by changing the file extension in the `Save` method.
+**Is it possible to save the workbook in formats other than `.xls`?**  
+Absolutely! You can save your workbook in various formats like `.xlsx`, `.csv`, etc., by changing the file extension in the `Save` method.
 
-5. **What should I do if a directory doesn't exist when trying to save my workbook?**
-   - Use the Directory.Exists and Directory.CreateDirectory methods to ensure the output path exists before saving your file.
+**What should I do if a directory doesn't exist when trying to save my workbook?**  
+Use the Directory.Exists and Directory.CreateDirectory methods to ensure the output path exists before saving your file.
 
 ## Resources
 - [Aspose.Cells Documentation](https://reference.aspose.com/cells/net/)

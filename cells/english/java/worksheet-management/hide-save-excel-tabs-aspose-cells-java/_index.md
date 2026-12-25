@@ -143,16 +143,21 @@ By following this guide, you've learned how to effectively use Aspose.Cells Java
 Ready to take the next step? Explore more features of Aspose.Cells and integrate them into your projects!
 
 ## FAQ Section
-1. **How do I install Aspose.Cells for Java in a non-Maven environment?**
-   - You can download the JAR files directly from Aspose's website and add them to your project's classpath.
-2. **Can I use Aspose.Cells with other programming languages?**
-   - Yes, Aspose offers libraries for .NET, C++, Android, and more. Check their documentation for specifics.
-3. **What are the limitations of a free trial license?**
-   - Free trials often have evaluation watermarks on documents or a limited number of document pages processed.
-4. **How do I handle large Excel files without running out of memory?**
-   - Use efficient data structures and periodically release unused resources to manage Java's heap space effectively.
-5. **Is there support for older versions of Excel files (e.g., .xls)?**
-   - Yes, Aspose.Cells supports various formats, including legacy ones like .xls.
+
+**How do I install Aspose.Cells for Java in a non-Maven environment?**  
+You can download the JAR files directly from Aspose's website and add them to your project's classpath.
+
+**Can I use Aspose.Cells with other programming languages?**  
+Yes, Aspose offers libraries for .NET, C++, Android, and more. Check their documentation for specifics.
+
+**What are the limitations of a free trial license?**  
+Free trials often have evaluation watermarks on documents or a limited number of document pages processed.
+
+**How do I handle large Excel files without running out of memory?**  
+Use efficient data structures and periodically release unused resources to manage Java's heap space effectively.
+
+**Is there support for older versions of Excel files (e.g., .xls)?**  
+Yes, Aspose.Cells supports various formats, including legacy ones like .xls.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/cells/java/)

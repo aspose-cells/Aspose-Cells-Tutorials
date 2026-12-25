@@ -178,20 +178,20 @@ Pertimbangkan untuk menjelajah lebih jauh dengan mempelajari fitur yang lebih ca
 
 ## GYIK szekció
 
-1. **Hogyan telepíthetem az Aspose.Cells for .NET-et?**
-   - Gunakan .NET CLI atau Manajer Paket seperti yang ditunjukkan di bagian pengaturan.
-   
-2. **Dapatkah saya menggunakan uji coba gratis Aspose.Cells?**
-   - Ya, unduh dan jelajahi fitur-fiturnya tanpa batasan.
+**Hogyan telepíthetem az Aspose.Cells for .NET-et?**  
+Gunakan .NET CLI atau Manajer Paket seperti yang ditunjukkan di bagian pengaturan.
 
-3. **Milyen típusú diagramokat hozhatok létre az Aspose.Cells segítségével?**
-   - Selain bagan kolom, Anda dapat membuat bagan garis, bagan pai, bagan sebar, dan lainnya menggunakan enumerasi ChartType.
-   
-4. **Bagaimana cara menangani kumpulan data besar secara efisien di Excel menggunakan Aspose.Cells?**
-   - Optimalkan dengan hanya memperbarui sel yang dimodifikasi dan memanfaatkan operasi batch.
+**Dapatkah saya menggunakan uji coba gratis Aspose.Cells?**  
+Ya, unduh dan jelajahi fitur-fiturnya tanpa batasan.
 
-5. **Bagaimana jika saya menemukan kesalahan saat menyimpan buku kerja saya?**
-   - Pastikan jalur berkas Anda benar dan Anda memiliki izin menulis ke direktori yang ditentukan.
+**Milyen típusú diagramokat hozhatok létre az Aspose.Cells segítségével?**  
+Selain bagan kolom, Anda dapat membuat bagan garis, bagan pai, bagan sebar, dan lainnya menggunakan enumerasi ChartType.
+
+**Bagaimana cara menangani kumpulan data besar secara efisien di Excel menggunakan Aspose.Cells?**  
+Optimalkan dengan hanya memperbarui sel yang dimodifikasi dan memanfaatkan operasi batch.
+
+**Bagaimana jika saya menemukan kesalahan saat menyimpan buku kerja saya?**  
+Pastikan jalur berkas Anda benar dan Anda memiliki izin menulis ke direktori yang ditentukan.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/net/)

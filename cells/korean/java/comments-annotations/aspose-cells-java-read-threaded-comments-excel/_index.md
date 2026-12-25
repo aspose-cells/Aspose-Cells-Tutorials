@@ -123,16 +123,21 @@ Aspose.Cells의 다른 기능(예: 주석 생성 또는 수정)을 살펴보고,
 더 깊이 파고들 준비가 되셨나요? 이 솔루션을 여러분의 프로젝트에 직접 구현해 보세요!
 
 ## FAQ 섹션
-1. **스레드 댓글에 여러 개의 워크시트를 어떻게 처리하나요?**
-   - 각 워크시트를 사용하여 반복합니다. `workbook.getWorksheets().forEach()` 그리고 같은 논리를 적용합니다.
-2. **Aspose.Cells는 .xlsx 외의 Excel 파일을 관리할 수 있나요?**
-   - 네, 다음을 포함한 다양한 형식을 지원합니다. `.xls`, `.xlsm`, 그리고 더 많은 것들.
-3. **댓글을 읽는 중에 오류가 발생하면 어떻게 해야 하나요?**
-   - 파일 경로가 올바른지, 파일을 읽을 수 있는 권한이 있는지 확인하세요.
-4. **Aspose.Cells를 사용하여 스레드 댓글을 업데이트하거나 삭제하려면 어떻게 해야 하나요?**
-   - 사용 `worksheet.getComments().add()` 업데이트 및 `worksheet.getComments().removeAt(index)` 삭제를 위해.
-5. **Java 외에 다른 프로그래밍 언어도 지원되나요?**
-   - 네, Aspose.Cells는 C#, .NET, Python 등에서 사용할 수 있습니다.
+
+**스레드 댓글에 여러 개의 워크시트를 어떻게 처리하나요?**  
+각 워크시트를 사용하여 반복합니다. `workbook.getWorksheets().forEach()` 그리고 같은 논리를 적용합니다.
+
+**Aspose.Cells는 .xlsx 외의 Excel 파일을 관리할 수 있나요?**  
+네, 다음을 포함한 다양한 형식을 지원합니다. `.xls`, `.xlsm`, 그리고 더 많은 것들.
+
+**댓글을 읽는 중에 오류가 발생하면 어떻게 해야 하나요?**  
+파일 경로가 올바른지, 파일을 읽을 수 있는 권한이 있는지 확인하세요.
+
+**Aspose.Cells를 사용하여 스레드 댓글을 업데이트하거나 삭제하려면 어떻게 해야 하나요?**  
+사용 `worksheet.getComments().add()` 업데이트 및 `worksheet.getComments().removeAt(index)` 삭제를 위해.
+
+**Java 외에 다른 프로그래밍 언어도 지원되나요?**  
+네, Aspose.Cells는 C#, .NET, Python 등에서 사용할 수 있습니다.
 
 ## 자원
 - [Aspose.Cells 문서](https://reference.aspose.com/cells/java/)

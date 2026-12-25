@@ -120,16 +120,21 @@ Artık Aspose.Cells for Java kullanarak Excel çalışma kitapları oluşturma v
 - Aspose.Cells tarafından desteklenen diğer dosya biçimlerini keşfedin.
 Bir sonraki zorluğa hazır mısınız? Bugün projenizde bir çözüm uygulamaya çalışın!
 ## SSS Bölümü
-1. **Java için Aspose.Cells'i nasıl yüklerim?**
-   - Yukarıda belirtilen şekilde Maven veya Gradle bağımlılık yönetimini kullanın.
-2. **Aspose.Cells ile hücreleri programlı olarak biçimlendirebilir miyim?**
-   - Evet, çalışma kitabınızın görünümünü geliştirmek için yazı tipleri, renkler ve kenarlıklar gibi çeşitli stiller uygulayabilirsiniz.
-3. **Excel dosyalarını PDF dışındaki formatlarda kaydetmek mümkün müdür?**
-   - Kesinlikle! Aspose.Cells, XLSX, CSV, HTML ve daha fazlası gibi birden fazla dosya formatını destekler.
-4. **Aspose.Cells ile büyük veri kümelerini nasıl işlerim?**
-   - Verimli bellek yönetimi için akış API'lerini kullanmayı veya verileri toplu olarak işlemeyi düşünün.
-5. **Hücreleri şekillendirirken sık karşılaşılan hatalar nelerdir?**
-   - İstenmeyen değişiklikleri önlemek için, stil nesnelerinin birden fazla hücreye uygulanmadan önce düzgün bir şekilde klonlandığından emin olun.
+
+**Java için Aspose.Cells'i nasıl yüklerim?**  
+Yukarıda belirtilen şekilde Maven veya Gradle bağımlılık yönetimini kullanın.
+
+**Aspose.Cells ile hücreleri programlı olarak biçimlendirebilir miyim?**  
+Evet, çalışma kitabınızın görünümünü geliştirmek için yazı tipleri, renkler ve kenarlıklar gibi çeşitli stiller uygulayabilirsiniz.
+
+**Excel dosyalarını PDF dışındaki formatlarda kaydetmek mümkün müdür?**  
+Kesinlikle! Aspose.Cells, XLSX, CSV, HTML ve daha fazlası gibi birden fazla dosya formatını destekler.
+
+**Aspose.Cells ile büyük veri kümelerini nasıl işlerim?**  
+Verimli bellek yönetimi için akış API'lerini kullanmayı veya verileri toplu olarak işlemeyi düşünün.
+
+**Hücreleri şekillendirirken sık karşılaşılan hatalar nelerdir?**  
+İstenmeyen değişiklikleri önlemek için, stil nesnelerinin birden fazla hücreye uygulanmadan önce düzgün bir şekilde klonlandığından emin olun.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/cells/java/)

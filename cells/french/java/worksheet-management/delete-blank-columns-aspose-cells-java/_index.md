@@ -137,16 +137,21 @@ Vous devriez maintenant maîtriser l'utilisation d'Aspose.Cells pour Java pour s
 **Appel à l'action :** Essayez d’implémenter cette solution avec vos ensembles de données dès aujourd’hui et voyez la différence que cela fait !
 
 ## Section FAQ
-1. **Comment gérer des fichiers Excel volumineux sans manquer de mémoire ?** 
-   - Utilisez le traitement par lots et optimisez les paramètres de mémoire de Java pour gérer efficacement les ressources.
-2. **Puis-je également supprimer des lignes vides à l'aide d'Aspose.Cells ?**
-   - Oui, utilisez le `deleteBlankRows()` méthode similaire à `deleteBlankColumns()` pour la gestion des lignes.
-3. **Que dois-je faire si je rencontre des erreurs lors de la mise en œuvre ?**
-   - Vérifiez les dépendances, les chemins d'accès aux fichiers et assurez-vous que les versions correctes des bibliothèques sont utilisées. Consultez le [Documentation Aspose](https://reference.aspose.com/cells/java/) à titre indicatif.
-4. **Aspose.Cells est-il compatible avec tous les formats Excel ?**
-   - Oui, il prend en charge divers formats, notamment XLSX, XLS, CSV, etc.
-5. **Où puis-je trouver du soutien si j’ai besoin d’aide ?**
-   - Visitez le [Forums Aspose](https://forum.aspose.com/c/cells/9) pour obtenir de l'aide auprès de la communauté ou contactez directement le support Aspose.
+
+**Comment gérer des fichiers Excel volumineux sans manquer de mémoire ?**  
+Utilisez le traitement par lots et optimisez les paramètres de mémoire de Java pour gérer efficacement les ressources.
+
+**Puis-je également supprimer des lignes vides à l'aide d'Aspose.Cells ?**  
+Oui, utilisez le `deleteBlankRows()` méthode similaire à `deleteBlankColumns()` pour la gestion des lignes.
+
+**Que dois-je faire si je rencontre des erreurs lors de la mise en œuvre ?**  
+Vérifiez les dépendances, les chemins d'accès aux fichiers et assurez-vous que les versions correctes des bibliothèques sont utilisées. Consultez le [Documentation Aspose](https://reference.aspose.com/cells/java/) à titre indicatif.
+
+**Aspose.Cells est-il compatible avec tous les formats Excel ?**  
+Oui, il prend en charge divers formats, notamment XLSX, XLS, CSV, etc.
+
+**Où puis-je trouver du soutien si j’ai besoin d’aide ?**  
+Visitez le [Forums Aspose](https://forum.aspose.com/c/cells/9) pour obtenir de l'aide auprès de la communauté ou contactez directement le support Aspose.
 
 ## Ressources
 - **Documentation:** Explorez des guides détaillés sur [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/java/)

@@ -135,16 +135,21 @@ using Aspose.Cells;
 準備好將新學到的知識付諸實踐了嗎？深入了解 Aspose.Cells 並了解它如何改變您的 Excel 處理能力！
 
 ## 常見問題部分
-1. **什麼是 Aspose.Cells for .NET？**
-   - 一個強大的程式庫，允許開發人員以程式設計方式處理 Excel 文件，而無需安裝 Microsoft Office。
-2. **如何在我的專案中應用臨時許可證？**
-   - 按照 [Aspose 網站](https://purchase.aspose.com/temporary-license/) 取得並套用臨時許可證文件。
-3. **Aspose.Cells 能有效處理大型 Excel 檔案嗎？**
-   - 是的，它是為高效能而設計的，但始終確保透過在不需要時處置物件來有效地管理記憶體。
-4. **在 Aspose.Cells 中使用 PageSetup 屬性的主要好處是什麼？**
-   - 它們可以精確控製文件在列印或在螢幕上查看時的外觀，使其成為專業報告和簡報的理想選擇。
-5. **使用 Aspose.Cells 時如何優化資源使用？**
-   - 利用記憶體管理技術，僅載入必要的工作簿，並策略性地存取屬性以最大限度地減少開銷。
+
+**什麼是 Aspose.Cells for .NET？**  
+一個強大的程式庫，允許開發人員以程式設計方式處理 Excel 文件，而無需安裝 Microsoft Office。
+
+**如何在我的專案中應用臨時許可證？**  
+按照 [Aspose 網站](https://purchase.aspose.com/temporary-license/) 取得並套用臨時許可證文件。
+
+**Aspose.Cells 能有效處理大型 Excel 檔案嗎？**  
+是的，它是為高效能而設計的，但始終確保透過在不需要時處置物件來有效地管理記憶體。
+
+**在 Aspose.Cells 中使用 PageSetup 屬性的主要好處是什麼？**  
+它們可以精確控製文件在列印或在螢幕上查看時的外觀，使其成為專業報告和簡報的理想選擇。
+
+**使用 Aspose.Cells 時如何優化資源使用？**  
+利用記憶體管理技術，僅載入必要的工作簿，並策略性地存取屬性以最大限度地減少開銷。
 
 ## 資源
 - [Aspose.Cells文檔](https://reference.aspose.com/cells/net/)

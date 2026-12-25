@@ -153,16 +153,21 @@ Du har nu lärt dig hur du laddar, konfigurerar och skriver ut Excel-arbetsböck
 Testa att implementera dessa lösningar idag och se hur de kan revolutionera dina datahanteringsprocesser!
 
 ## FAQ-sektion
-1. **Hur får jag en tillfällig licens för Aspose.Cells?**
-   - Besök [Sida för tillfällig licens](https://purchase.aspose.com/temporary-license/), fyll i formuläret och följ instruktionerna.
-2. **Kan jag skriva ut till olika skrivare med Aspose.Cells?**
-   - Ja, ange namn på valfritt installerat skrivare i `ToPrinter` metod.
-3. **Vilka bildformat stöds av Aspose.Cells för utskrift?**
-   - Format som PNG, JPEG, BMP och TIFF stöds via `ImageOrPrintOptions`.
-4. **Hur felsöker jag problem med filsökvägar i mitt projekt?**
-   - Kontrollera att din källkatalog är korrekt inställd och tillgänglig från ditt program.
-5. **Är det möjligt att integrera Aspose.Cells med molntjänster?**
-   - Ja, utforska integrationsmöjligheter med Asposes moln-API:er för mer skalbara lösningar.
+
+**Hur får jag en tillfällig licens för Aspose.Cells?**  
+Besök [Sida för tillfällig licens](https://purchase.aspose.com/temporary-license/), fyll i formuläret och följ instruktionerna.
+
+**Kan jag skriva ut till olika skrivare med Aspose.Cells?**  
+Ja, ange namn på valfritt installerat skrivare i `ToPrinter` metod.
+
+**Vilka bildformat stöds av Aspose.Cells för utskrift?**  
+Format som PNG, JPEG, BMP och TIFF stöds via `ImageOrPrintOptions`.
+
+**Hur felsöker jag problem med filsökvägar i mitt projekt?**  
+Kontrollera att din källkatalog är korrekt inställd och tillgänglig från ditt program.
+
+**Är det möjligt att integrera Aspose.Cells med molntjänster?**  
+Ja, utforska integrationsmöjligheter med Asposes moln-API:er för mer skalbara lösningar.
 
 ## Resurser
 - [Aspose-dokumentation](https://reference.aspose.com/cells/net/)

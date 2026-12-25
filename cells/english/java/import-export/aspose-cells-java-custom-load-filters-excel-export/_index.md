@@ -165,16 +165,21 @@ In this tutorial, you've learned how to leverage Aspose.Cells for Java to implem
 Next steps include experimenting with other features of Aspose.Cells or integrating it into your existing projects for seamless data handling.
 
 ## FAQ Section
-1. **What is a custom load filter?**
-   - A custom load filter allows you to control which parts of an Excel workbook are loaded, improving efficiency.
-2. **Can I export worksheets in formats other than PNG?**
-   - Yes, Aspose.Cells supports various image types; adjust the `setImageType` parameter accordingly.
-3. **How do I handle large Excel files efficiently?**
-   - Use custom load filters to load only necessary data and manage memory settings effectively.
-4. **Is it possible to apply multiple filters simultaneously?**
-   - Absolutely, configure multiple conditions within the `startSheet` method for comprehensive control.
-5. **What should I do if my workbook isn't loading correctly?**
-   - Double-check your filter configurations and ensure that file paths are correct.
+
+**What is a custom load filter?**  
+A custom load filter allows you to control which parts of an Excel workbook are loaded, improving efficiency.
+
+**Can I export worksheets in formats other than PNG?**  
+Yes, Aspose.Cells supports various image types; adjust the `setImageType` parameter accordingly.
+
+**How do I handle large Excel files efficiently?**  
+Use custom load filters to load only necessary data and manage memory settings effectively.
+
+**Is it possible to apply multiple filters simultaneously?**  
+Absolutely, configure multiple conditions within the `startSheet` method for comprehensive control.
+
+**What should I do if my workbook isn't loading correctly?**  
+Double-check your filter configurations and ensure that file paths are correct.
 
 ## Resources
 - [Aspose.Cells Documentation](https://reference.aspose.com/cells/java/)

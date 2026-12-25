@@ -169,20 +169,20 @@ for (int idx = 0; idx < ptChildren.length; idx++) {
 
 ## 常見問題部分
 
-1. **什麼是 Aspose.Cells for Java？**
-   - 一個允許 Java 開發人員以程式設計方式建立、操作和轉換 Excel 檔案的程式庫。
-   
-2. **如何確保我的資料透視表在 Java 中自動刷新？**
-   - 使用 `refreshData()` 在所有子資料透視表的循環中的方法。
-   
-3. **Aspose.Cells 能否有效處理非常大的 Excel 檔案？**
-   - 是的，透過適當的記憶體管理並以較小的區塊處理資料。
+**什麼是 Aspose.Cells for Java？**  
+一個允許 Java 開發人員以程式設計方式建立、操作和轉換 Excel 檔案的程式庫。
 
-4. **是否可以將 Aspose.Cells 與其他 Java 框架整合？**
-   - 絕對地！它可以與 Spring Boot、JPA 等無縫整合。
+**如何確保我的資料透視表在 Java 中自動刷新？**  
+使用 `refreshData()` 在所有子資料透視表的循環中的方法。
 
-5. **如何解決資料透視表無法更新的問題？**
-   - 確保同時調用 `refreshData()` 和 `calculateData()` 每個子資料透視表上的方法。
+**Aspose.Cells 能否有效處理非常大的 Excel 檔案？**  
+是的，透過適當的記憶體管理並以較小的區塊處理資料。
+
+**是否可以將 Aspose.Cells 與其他 Java 框架整合？**  
+絕對地！它可以與 Spring Boot、JPA 等無縫整合。
+
+**如何解決資料透視表無法更新的問題？**  
+確保同時調用 `refreshData()` 和 `calculateData()` 每個子資料透視表上的方法。
 
 ## 資源
 

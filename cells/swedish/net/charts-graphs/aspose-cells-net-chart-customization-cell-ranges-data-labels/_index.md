@@ -132,20 +132,20 @@ Testa att implementera dessa tekniker och se hur de kan förbättra dina Excel-b
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Cells för .NET?**
-   - Ett kraftfullt bibliotek för att hantera och manipulera Excel-filer programmatiskt med stöd för olika funktioner, inklusive anpassning av diagram.
+**Vad är Aspose.Cells för .NET?**  
+Ett kraftfullt bibliotek för att hantera och manipulera Excel-filer programmatiskt med stöd för olika funktioner, inklusive anpassning av diagram.
 
-2. **Hur skapar jag en tillfällig licens för Aspose.Cells?**
-   - Du kan ansöka om ett tillfälligt körkort via [Aspose webbplats](https://purchase.aspose.com/temporary-license/).
+**Hur skapar jag en tillfällig licens för Aspose.Cells?**  
+Du kan ansöka om ett tillfälligt körkort via [Aspose webbplats](https://purchase.aspose.com/temporary-license/).
 
-3. **Kan jag använda Aspose.Cells för att skapa diagram från grunden?**
-   - Ja, du kan programmatiskt skapa och manipulera Excel-diagram med Aspose.Cells.
+**Kan jag använda Aspose.Cells för att skapa diagram från grunden?**  
+Ja, du kan programmatiskt skapa och manipulera Excel-diagram med Aspose.Cells.
 
-4. **Vilka är några vanliga prestandaproblem med Aspose.Cells?**
-   - Hantering av stora filer och minnesanvändning kan påverka prestandan; det rekommenderas att optimera din kod för effektivitet.
+**Vilka är några vanliga prestandaproblem med Aspose.Cells?**  
+Hantering av stora filer och minnesanvändning kan påverka prestandan; det rekommenderas att optimera din kod för effektivitet.
 
-5. **Hur felsöker jag problem med visning av dataetiketter i mitt diagram?**
-   - Se till att det angivna cellintervallet är korrekt, kontrollera att `ShowCellRange` är satt till sant, och verifiera arknamnet som används i `LinkedSource`.
+**Hur felsöker jag problem med visning av dataetiketter i mitt diagram?**  
+Se till att det angivna cellintervallet är korrekt, kontrollera att `ShowCellRange` är satt till sant, och verifiera arknamnet som används i `LinkedSource`.
 
 ## Resurser
 

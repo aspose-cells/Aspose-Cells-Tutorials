@@ -164,20 +164,20 @@ Az Aspose.Cells képességeinek további felfedezéséhez érdemes lehet más fu
 
 ## GYIK szekció (H2)
 
-1. **Milyen fájlformátumokat tudok OLE objektumként kinyerni?**
-   - A gyakran támogatott formátumok közé tartozik a DOC, XLSX, PPT és PDF. A fel nem ismert formátumokat a rendszer alapértelmezés szerint JPG formátumban menti.
-   
-2. **Hogyan kezelhetem a sok beágyazott objektumot tartalmazó nagy Excel fájlokat?**
-   - Optimalizálja a teljesítményt kezelhető adatcsomagokban vagy kötegekben történő feldolgozással.
+**Milyen fájlformátumokat tudok OLE objektumként kinyerni?**  
+A gyakran támogatott formátumok közé tartozik a DOC, XLSX, PPT és PDF. A fel nem ismert formátumokat a rendszer alapértelmezés szerint JPG formátumban menti.
 
-3. **Ez a módszer képes képeket kinyerni Excel táblázatokból?**
-   - Igen, a képek külön-külön kinyerhetők és menthetők az Aspose.Cells képességeivel.
+**Hogyan kezelhetem a sok beágyazott objektumot tartalmazó nagy Excel fájlokat?**  
+Optimalizálja a teljesítményt kezelhető adatcsomagokban vagy kötegekben történő feldolgozással.
 
-4. **Van-e korlátja az egyszerre kinyerhető OLE objektumok számának?**
-   - Nincs konkrét korlát, de az erőforrás-korlátok szükségessé tehetik a nagyszámú adat kötegelt feldolgozását.
+**Ez a módszer képes képeket kinyerni Excel táblázatokból?**  
+Igen, a képek külön-külön kinyerhetők és menthetők az Aspose.Cells képességeivel.
 
-5. **Hogyan kezeljem a hibákat a kivonás során?**
-   - Implementálj try-catch blokkokat a kódod köré a kivételek kezelése és a zökkenőmentes végrehajtás biztosítása érdekében.
+**Van-e korlátja az egyszerre kinyerhető OLE objektumok számának?**  
+Nincs konkrét korlát, de az erőforrás-korlátok szükségessé tehetik a nagyszámú adat kötegelt feldolgozását.
+
+**Hogyan kezeljem a hibákat a kivonás során?**  
+Implementálj try-catch blokkokat a kódod köré a kivételek kezelése és a zökkenőmentes végrehajtás biztosítása érdekében.
 
 ## Erőforrás
 

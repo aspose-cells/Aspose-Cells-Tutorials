@@ -130,20 +130,21 @@ Anda kini telah mempelajari cara memformat tabel pivot menggunakan Aspose.Cells 
 Siap untuk mempraktikkannya? Cobalah dan lihat bagaimana ia dapat mengubah aplikasi berbasis Excel Anda!
 
 ## GYIK szekció (H2)
-1. **Mi az Aspose.Cells .NET-hez?**
-   - Pustaka yang memungkinkan manipulasi file Excel dalam aplikasi .NET, menawarkan fitur seperti pemformatan tabel pivot.
 
-2. **Bagaimana cara memulai uji coba gratis Aspose.Cells?**
-   - Látogassa meg a [ingyenes próbaoldal](https://releases.aspose.com/cells/net/) untuk mengunduh dan mulai bereksperimen dengan Aspose.Cells.
+**Mi az Aspose.Cells .NET-hez?**  
+Pustaka yang memungkinkan manipulasi file Excel dalam aplikasi .NET, menawarkan fitur seperti pemformatan tabel pivot.
 
-3. **Bisakah saya memformat elemen lain di Excel menggunakan Aspose.Cells?**
-   - Ya, Anda dapat memformat lembar kerja, sel, bagan, dan lainnya, yang menawarkan kontrol ekstensif atas file Excel Anda.
+**Bagaimana cara memulai uji coba gratis Aspose.Cells?**  
+Látogassa meg a [ingyenes próbaoldal](https://releases.aspose.com/cells/net/) untuk mengunduh dan mulai bereksperimen dengan Aspose.Cells.
 
-4. **Apa saja kesalahan umum saat memformat tabel pivot?**
-   - Pastikan gaya tidak bertentangan dengan format yang ada; selalu simpan perubahan untuk mempertahankan format.
+**Bisakah saya memformat elemen lain di Excel menggunakan Aspose.Cells?**  
+Ya, Anda dapat memformat lembar kerja, sel, bagan, dan lainnya, yang menawarkan kontrol ekstensif atas file Excel Anda.
 
-5. **Az Aspose.Cells kompatibilis a .NET összes verziójával?**
-   - Aspose.Cells mendukung .NET Framework dan .NET Core, memastikan kompatibilitas di berbagai lingkungan.
+**Apa saja kesalahan umum saat memformat tabel pivot?**  
+Pastikan gaya tidak bertentangan dengan format yang ada; selalu simpan perubahan untuk mempertahankan format.
+
+**Az Aspose.Cells kompatibilis a .NET összes verziójával?**  
+Aspose.Cells mendukung .NET Framework dan .NET Core, memastikan kompatibilitas di berbagai lingkungan.
 
 ## Erőforrás
 - [Aspose.Cells .NET dokumentációhoz](https://reference.aspose.com/cells/net/)

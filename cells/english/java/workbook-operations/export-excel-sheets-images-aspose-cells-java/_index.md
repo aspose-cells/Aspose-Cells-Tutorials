@@ -131,16 +131,22 @@ When dealing with large datasets, consider these tips:
 You've now mastered exporting Excel sheets as images using Aspose.Cells for Java. This skill allows you to transform complex spreadsheets into visually appealing images, suitable for presentations or reports. Continue exploring other features of Aspose.Cells and consider integrating it with other systems for enhanced data management capabilities.
 Ready to implement these solutions in your projects? Try the code snippets provided and explore further documentation at [Aspose's Documentation Page](https://reference.aspose.com/cells/java/).
 ## FAQ Section
-1. **How do I change the image format from JPEG to PNG?**
-   - Modify `setImageType(ImageType.PNG);` in the image options configuration.
-2. **Can I export multiple worksheets into separate images?**
-   - Yes, loop through each worksheet using `getWorksheets().toArray()` and render them individually.
-3. **What if my exported images are low quality?**
-   - Increase the resolution settings for better clarity.
-4. **How do I handle large Excel files efficiently with Aspose.Cells?**
-   - Consider loading sheets one at a time or utilizing streaming features to manage memory usage.
-5. **Can this process be automated in batch scripts?**
-   - Yes, wrap your Java code within shell or batch scripts for automation purposes.
+
+**How do I change the image format from JPEG to PNG?**  
+Modify `setImageType(ImageType.PNG);` in the image options configuration.
+
+**Can I export multiple worksheets into separate images?**  
+Yes, loop through each worksheet using `getWorksheets().toArray()` and render them individually.
+
+**What if my exported images are low quality?**  
+Increase the resolution settings for better clarity.
+
+**How do I handle large Excel files efficiently with Aspose.Cells?**  
+Consider loading sheets one at a time or utilizing streaming features to manage memory usage.
+
+**Can this process be automated in batch scripts?**  
+Yes, wrap your Java code within shell or batch scripts for automation purposes.
+
 ## Resources
 - [Documentation](https://reference.aspose.com/cells/java/)
 - [Download Aspose.Cells](https://releases.aspose.com/cells/java/)

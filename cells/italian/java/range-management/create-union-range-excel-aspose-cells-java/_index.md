@@ -140,20 +140,20 @@ Per approfondire ulteriormente, prendi in considerazione l'idea di approfondire 
 
 ## Sezione FAQ
 
-1. **Come gestisco le eccezioni durante la creazione di un intervallo di unione?**
-   - Utilizza blocchi try-catch nel tuo codice per gestire in modo efficiente i potenziali errori.
+**Come gestisco le eccezioni durante la creazione di un intervallo di unione?**  
+Utilizza blocchi try-catch nel tuo codice per gestire in modo efficiente i potenziali errori.
 
-2. **Posso unire intervalli di fogli diversi utilizzando Aspose.Cells?**
-   - No, gli intervalli di unione devono trovarsi all'interno dello stesso foglio di lavoro.
+**Posso unire intervalli di fogli diversi utilizzando Aspose.Cells?**  
+No, gli intervalli di unione devono trovarsi all'interno dello stesso foglio di lavoro.
 
-3. **Cosa succede se gli intervalli specificati si sovrappongono in un'unione?**
-   - Le celle sovrapposte conterranno il valore impostato per l'intervallo di unione.
+**Cosa succede se gli intervalli specificati si sovrappongono in un'unione?**  
+Le celle sovrapposte conterranno il valore impostato per l'intervallo di unione.
 
-4. **Esiste il supporto per l'unione di forme non rettangolari?**
-   - Sì, Aspose.Cells gestisce in modo fluido le unioni di forme complesse.
+**Esiste il supporto per l'unione di forme non rettangolari?**  
+Sì, Aspose.Cells gestisce in modo fluido le unioni di forme complesse.
 
-5. **Come posso aggiornare dinamicamente gli intervalli di unione esistenti?**
-   - Ricrea o modifica il tuo `UnionRange` oggetto secondo necessità e salvare le modifiche utilizzando la cartella di lavoro `save` metodo.
+**Come posso aggiornare dinamicamente gli intervalli di unione esistenti?**  
+Ricrea o modifica il tuo `UnionRange` oggetto secondo necessità e salvare le modifiche utilizzando la cartella di lavoro `save` metodo.
 
 ## Risorse
 

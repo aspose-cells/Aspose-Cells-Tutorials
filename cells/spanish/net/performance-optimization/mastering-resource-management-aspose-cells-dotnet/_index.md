@@ -123,16 +123,20 @@ Explore más funcionalidades de Aspose.Cells profundizando en su documentación 
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cuál es la diferencia entre las declaraciones 'Dispose' y 'using'?**
-   - `Dispose` libera recursos manualmente, mientras que 'usar' maneja la eliminación automáticamente cuando finaliza el alcance.
-2. **¿Puedo utilizar Aspose.Cells sin una licencia?**
-   - Sí, pero con limitaciones. Considere obtener una prueba gratuita o una licencia temporal para tener acceso completo.
-3. **¿Cómo impacta la gestión de recursos en el rendimiento?**
-   - Una gestión adecuada evita fugas de memoria, garantizando que las aplicaciones se ejecuten de manera eficiente y sin problemas.
-4. **¿Cuáles son los problemas comunes al administrar recursos en Aspose.Cells?**
-   - Olvidar desechar objetos manualmente puede provocar pérdidas de memoria; el uso de declaraciones 'using' mitiga este riesgo.
-5. **¿Dónde puedo encontrar más ejemplos del uso de Aspose.Cells?**
-   - La documentación oficial y los repositorios de GitHub proporcionan numerosos ejemplos de código y casos de uso.
+**¿Cuál es la diferencia entre las declaraciones 'Dispose' y 'using'?**  
+`Dispose` libera recursos manualmente, mientras que 'usar' maneja la eliminación automáticamente cuando finaliza el alcance.
+
+**¿Puedo utilizar Aspose.Cells sin una licencia?**  
+Sí, pero con limitaciones. Considere obtener una prueba gratuita o una licencia temporal para tener acceso completo.
+
+**¿Cómo impacta la gestión de recursos en el rendimiento?**  
+Una gestión adecuada evita fugas de memoria, garantizando que las aplicaciones se ejecuten de manera eficiente y sin problemas.
+
+**¿Cuáles son los problemas comunes al administrar recursos en Aspose.Cells?**  
+Olvidar desechar objetos manualmente puede provocar pérdidas de memoria; el uso de declaraciones 'using' mitiga este riesgo.
+
+**¿Dónde puedo encontrar más ejemplos del uso de Aspose.Cells?**  
+La documentación oficial y los repositorios de GitHub proporcionan numerosos ejemplos de código y casos de uso.
 
 ## Recursos
 - [Documentación de Aspose.Cells](https://reference.aspose.com/cells/net/)

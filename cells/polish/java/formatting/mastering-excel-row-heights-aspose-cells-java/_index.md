@@ -135,16 +135,21 @@ W tym samouczku nauczyłeś się, jak ustawić wysokość wiersza w arkuszu kalk
 Eksperymentuj z innymi funkcjami Aspose.Cells, aby jeszcze bardziej zautomatyzować i zoptymalizować zadania arkusza kalkulacyjnego. Zanurz się głębiej w ich dokumentacji, aby poznać bardziej zaawansowane funkcjonalności!
 
 ## Sekcja FAQ
-1. **Jak ustawić wysokość poszczególnych wierszy?**
-   - Używać `getCells().setRowHeight(row, height)` metoda gdzie `row` jest indeksem i `height` w punktach.
-2. **Czy mogę w podobny sposób dostosować szerokość kolumn?**
-   - Tak, użyj `setColumnWidth(columnIndex, widthInPoints)` dla kolumn.
-3. **Co zrobić, jeśli moja wersja Aspose.Cells jest nieaktualna?**
-   - Zaktualizuj zależności do najnowszej stabilnej wersji, aby uzyskać dostęp do nowych funkcji i poprawek błędów.
-4. **Jak obsługiwać wyjątki podczas operacji na plikach?**
-   - Zaimplementuj bloki try-catch wokół operacji na plikach, aby sprawnie zarządzać błędami.
-5. **Gdzie mogę znaleźć więcej przykładów użycia Aspose.Cells?**
-   - Odkryj oficjalne [Aspose.Cells Dokumentacja Java](https://reference.aspose.com/cells/java/) aby uzyskać kompleksowe przewodniki i przykłady kodu.
+
+**Jak ustawić wysokość poszczególnych wierszy?**  
+Używać `getCells().setRowHeight(row, height)` metoda gdzie `row` jest indeksem i `height` w punktach.
+
+**Czy mogę w podobny sposób dostosować szerokość kolumn?**  
+Tak, użyj `setColumnWidth(columnIndex, widthInPoints)` dla kolumn.
+
+**Co zrobić, jeśli moja wersja Aspose.Cells jest nieaktualna?**  
+Zaktualizuj zależności do najnowszej stabilnej wersji, aby uzyskać dostęp do nowych funkcji i poprawek błędów.
+
+**Jak obsługiwać wyjątki podczas operacji na plikach?**  
+Zaimplementuj bloki try-catch wokół operacji na plikach, aby sprawnie zarządzać błędami.
+
+**Gdzie mogę znaleźć więcej przykładów użycia Aspose.Cells?**  
+Odkryj oficjalne [Aspose.Cells Dokumentacja Java](https://reference.aspose.com/cells/java/) aby uzyskać kompleksowe przewodniki i przykłady kodu.
 
 ## Zasoby
 - **Dokumentacja**: [Aspose.Cells Dokumentacja Java](https://reference.aspose.com/cells/java/)

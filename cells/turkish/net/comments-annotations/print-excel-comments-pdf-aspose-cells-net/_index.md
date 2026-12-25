@@ -114,20 +114,21 @@ Bu kılavuzu izleyerek, Aspose.Cells for .NET kullanarak bir Excel çalışma sa
 **Sonraki Adımlar**:Uygulamalarınızı daha da zenginleştirmek için Aspose.Cells'in veri işleme veya grafik oluşturma gibi ek özelliklerini keşfedin.
 
 ## SSS Bölümü
-1. **Aspose.Cells for .NET'i sistemime nasıl yüklerim?**
-   - Yukarıda gösterildiği gibi .NET CLI'yi veya Paket Yöneticisini kullanın.
 
-2. **Yorumları sayfanın sonuna değil de sayfanın içine yazdırabilir miyim?**
-   - Evet, kullan `PrintCommentsType.PrintInPlace` Bu etkiyi elde etmek için.
+**Aspose.Cells for .NET'i sistemime nasıl yüklerim?**  
+Yukarıda gösterildiği gibi .NET CLI'yi veya Paket Yöneticisini kullanın.
 
-3. **Aspose.Cells'i kullanmak ücretsiz mi?**
-   - Deneme sürümü mevcut ancak uzun süreli kullanım için lisans gerekiyor.
+**Yorumları sayfanın sonuna değil de sayfanın içine yazdırabilir miyim?**  
+Evet, kullan `PrintCommentsType.PrintInPlace` Bu etkiyi elde etmek için.
 
-4. **Aspose.Cells'i kullanarak Excel'den hangi dosya biçimlerini dışa aktarabilirim?**
-   - PDF, XLSX, CSV ve daha fazlası dahil olmak üzere birden fazla formatı destekler.
+**Aspose.Cells'i kullanmak ücretsiz mi?**  
+Deneme sürümü mevcut ancak uzun süreli kullanım için lisans gerekiyor.
 
-5. **Sorun yaşarsam nereden destek alabilirim?**
-   - Topluluk ve profesyonel destek için resmi Aspose forumunu ziyaret edin.
+**Aspose.Cells'i kullanarak Excel'den hangi dosya biçimlerini dışa aktarabilirim?**  
+PDF, XLSX, CSV ve daha fazlası dahil olmak üzere birden fazla formatı destekler.
+
+**Sorun yaşarsam nereden destek alabilirim?**  
+Topluluk ve profesyonel destek için resmi Aspose forumunu ziyaret edin.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/)

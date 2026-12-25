@@ -146,20 +146,20 @@ Ready to start converting? Implement this solution in your project today!
 
 ## FAQ Section
 
-1. **How do I ensure all Unicode characters are rendered correctly?**
-   - Verify the encoding in your source Excel file and use the latest version of Aspose.Cells.
+**How do I ensure all Unicode characters are rendered correctly?**  
+Verify the encoding in your source Excel file and use the latest version of Aspose.Cells.
 
-2. **Can Aspose.Cells handle large files efficiently?**
-   - Yes, but consider optimizing memory usage as described above for best performance.
+**Can Aspose.Cells handle large files efficiently?**  
+Yes, but consider optimizing memory usage as described above for best performance.
 
-3. **Is a license required to use Aspose.Cells for .NET?**
-   - A license is recommended for full functionality without limitations; however, a free trial or temporary license can be obtained.
+**Is a license required to use Aspose.Cells for .NET?**  
+A license is recommended for full functionality without limitations; however, a free trial or temporary license can be obtained.
 
-4. **Can I integrate Aspose.Cells with other systems like CRM or ERP?**
-   - Absolutely! It offers seamless integration possibilities.
+**Can I integrate Aspose.Cells with other systems like CRM or ERP?**  
+Absolutely! It offers seamless integration possibilities.
 
-5. **What should I do if my Unicode characters are not appearing in the PDF output?**
-   - Check for encoding issues in your Excel file and ensure your Aspose.Cells library is up-to-date.
+**What should I do if my Unicode characters are not appearing in the PDF output?**  
+Check for encoding issues in your Excel file and ensure your Aspose.Cells library is up-to-date.
 
 ## Resources
 - [Aspose.Cells Documentation](https://reference.aspose.com/cells/net/)

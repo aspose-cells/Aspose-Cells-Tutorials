@@ -171,20 +171,20 @@ To further explore the capabilities of Aspose.Cells, consider experimenting with
 
 ## FAQ Section (H2)
 
-1. **What file formats can I extract as OLE objects?**
-   - Commonly supported formats include DOC, XLSX, PPT, and PDF. Unrecognized formats are saved as JPG by default.
-   
-2. **How do I handle large Excel files with many embedded objects?**
-   - Optimize performance by processing in manageable chunks or batches.
+**What file formats can I extract as OLE objects?**  
+Commonly supported formats include DOC, XLSX, PPT, and PDF. Unrecognized formats are saved as JPG by default.
 
-3. **Can this method extract images from Excel sheets?**
-   - Yes, images can be extracted and saved separately using Aspose.Cells' capabilities.
+**How do I handle large Excel files with many embedded objects?**  
+Optimize performance by processing in manageable chunks or batches.
 
-4. **Is there a limit to the number of OLE objects that can be extracted at once?**
-   - There isn’t a specific limit, but resource constraints may necessitate batch processing for large numbers.
+**Can this method extract images from Excel sheets?**  
+Yes, images can be extracted and saved separately using Aspose.Cells' capabilities.
 
-5. **How do I handle errors during extraction?**
-   - Implement try-catch blocks around your code to manage exceptions and ensure smooth execution.
+**Is there a limit to the number of OLE objects that can be extracted at once?**  
+There isn’t a specific limit, but resource constraints may necessitate batch processing for large numbers.
+
+**How do I handle errors during extraction?**  
+Implement try-catch blocks around your code to manage exceptions and ensure smooth execution.
 
 ## Resources
 

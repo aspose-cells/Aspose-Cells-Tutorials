@@ -148,16 +148,21 @@ További kutatáshoz érdemes lehet mélyebben belemerülni az Aspose kiterjedt 
 - Lépj kapcsolatba a közösséggel támogatásért és új ötletekért fórumokon keresztül.
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells?**
-   - Egy nagy teljesítményű .NET könyvtár Excel-fájlok programozott kezeléséhez, amely az Excelben elérhető funkciókon túlmutató funkciókat kínál.
-2. **Hogyan alkalmazhatok különböző vizuális effektusokat az alakzatokra?**
-   - A ragyogáson túl olyan tulajdonságokat is felfedezhet, mint az árnyék és a visszaverődés a fény alatt `Shape` osztály.
-3. **Az Aspose.Cells hatékonyan tudja kezelni a nagy Excel fájlokat?**
-   - Igen, megfelelő memóriakezelési gyakorlatokkal hatékonyan kezeli a nagy fájlokat.
-4. **Mi a teendő, ha hibákba ütközöm egy munkafüzet mentése közben?**
-   - Győződjön meg arról, hogy a fájlelérési utak helyesek, és hogy rendelkezik írási jogosultsággal a megadott könyvtárhoz.
-5. **Van mód feltételes effektusok alkalmazására?**
-   - A C# logika segítségével feltételeket alkalmazhat az alakzat tulajdonságainak módosítása előtt, ami fokozza a testreszabhatóságot.
+
+**Mi az Aspose.Cells?**  
+Egy nagy teljesítményű .NET könyvtár Excel-fájlok programozott kezeléséhez, amely az Excelben elérhető funkciókon túlmutató funkciókat kínál.
+
+**Hogyan alkalmazhatok különböző vizuális effektusokat az alakzatokra?**  
+A ragyogáson túl olyan tulajdonságokat is felfedezhet, mint az árnyék és a visszaverődés a fény alatt `Shape` osztály.
+
+**Az Aspose.Cells hatékonyan tudja kezelni a nagy Excel fájlokat?**  
+Igen, megfelelő memóriakezelési gyakorlatokkal hatékonyan kezeli a nagy fájlokat.
+
+**Mi a teendő, ha hibákba ütközöm egy munkafüzet mentése közben?**  
+Győződjön meg arról, hogy a fájlelérési utak helyesek, és hogy rendelkezik írási jogosultsággal a megadott könyvtárhoz.
+
+**Van mód feltételes effektusok alkalmazására?**  
+A C# logika segítségével feltételeket alkalmazhat az alakzat tulajdonságainak módosítása előtt, ami fokozza a testreszabhatóságot.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/net/)

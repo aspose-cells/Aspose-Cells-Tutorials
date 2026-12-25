@@ -153,16 +153,20 @@ Klaar om het uit te proberen? Implementeer de oplossing in uw projecten en ontde
 
 ## FAQ-sectie
 
-1. **Wat is een threaded comment?**
-   - Een functie waarmee u meerdere keren op één opmerking kunt reageren, waardoor discussies rechtstreeks in Excel-cellen mogelijk worden.
-2. **Hoe kan ik grote werkmappen efficiënt verwerken met Aspose.Cells?**
-   - Maak gebruik van technieken voor resourcebeheer, zoals het in delen verwerken en op de juiste manier afvoeren van objecten.
-3. **Kan ik alle reacties in één keer verwijderen?**
-   - Ja, herhaal de `CommentCollection` en gebruik `RemoveAt` voor elke commentaarreferentie.
-4. **Wat als mijn licentie tijdens de ontwikkeling verloopt?**
-   - Gebruik een tijdelijke licentie om zonder onderbrekingen te kunnen blijven werken totdat u een volledige licentie aanschaft.
-5. **Hoe integreer ik Aspose.Cells met andere systemen?**
-   - Maak gebruik van de robuuste API-ondersteuning voor naadloze integratie, via webservices of directe bestandsmanipulatie.
+**Wat is een threaded comment?**  
+Een functie waarmee u meerdere keren op één opmerking kunt reageren, waardoor discussies rechtstreeks in Excel-cellen mogelijk worden.
+
+**Hoe kan ik grote werkmappen efficiënt verwerken met Aspose.Cells?**  
+Maak gebruik van technieken voor resourcebeheer, zoals het in delen verwerken en op de juiste manier afvoeren van objecten.
+
+**Kan ik alle reacties in één keer verwijderen?**  
+Ja, herhaal de `CommentCollection` en gebruik `RemoveAt` voor elke commentaarreferentie.
+
+**Wat als mijn licentie tijdens de ontwikkeling verloopt?**  
+Gebruik een tijdelijke licentie om zonder onderbrekingen te kunnen blijven werken totdat u een volledige licentie aanschaft.
+
+**Hoe integreer ik Aspose.Cells met andere systemen?**  
+Maak gebruik van de robuuste API-ondersteuning voor naadloze integratie, via webservices of directe bestandsmanipulatie.
 
 ## Bronnen
 

@@ -134,16 +134,21 @@ Trong hướng dẫn này, chúng tôi đã khám phá cách tận dụng Aspose
 **Các bước tiếp theo**:Thử nghiệm các tính năng khác của Aspose.Cells, chẳng hạn như thao tác biểu đồ hoặc xác thực dữ liệu, để hiểu sâu hơn.
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào tôi có thể xử lý các tệp Excel lớn một cách hiệu quả?**
-   - Sử dụng các kỹ thuật quản lý bộ nhớ và phát trực tuyến do Aspose.Cells cung cấp.
-2. **Tôi có thể sử dụng Aspose.Cells cho Java trong ứng dụng web không?**
-   - Có, nó tích hợp liền mạch với hầu hết các công nghệ phía máy chủ.
-3. **Tôi có thể lưu Workbook Aspose.Cells dưới định dạng nào?**
-   - Các định dạng bao gồm PDF, XLSX, CSV và nhiều định dạng khác.
-4. **Tôi phải xử lý các công thức phụ thuộc vào nguồn dữ liệu bên ngoài như thế nào?**
-   - Đảm bảo có thể truy cập được các tham chiếu bên ngoài hoặc cung cấp các giá trị giả để thử nghiệm.
-5. **Có phiên bản miễn phí nào của Aspose.Cells Java không?**
-   - Phiên bản dùng thử có chức năng hạn chế. Tùy chọn mua cung cấp quyền truy cập đầy đủ.
+
+**Làm thế nào tôi có thể xử lý các tệp Excel lớn một cách hiệu quả?**  
+Sử dụng các kỹ thuật quản lý bộ nhớ và phát trực tuyến do Aspose.Cells cung cấp.
+
+**Tôi có thể sử dụng Aspose.Cells cho Java trong ứng dụng web không?**  
+Có, nó tích hợp liền mạch với hầu hết các công nghệ phía máy chủ.
+
+**Tôi có thể lưu Workbook Aspose.Cells dưới định dạng nào?**  
+Các định dạng bao gồm PDF, XLSX, CSV và nhiều định dạng khác.
+
+**Tôi phải xử lý các công thức phụ thuộc vào nguồn dữ liệu bên ngoài như thế nào?**  
+Đảm bảo có thể truy cập được các tham chiếu bên ngoài hoặc cung cấp các giá trị giả để thử nghiệm.
+
+**Có phiên bản miễn phí nào của Aspose.Cells Java không?**  
+Phiên bản dùng thử có chức năng hạn chế. Tùy chọn mua cung cấp quyền truy cập đầy đủ.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu về Aspose Cells](https://reference.aspose.com/cells/java/)

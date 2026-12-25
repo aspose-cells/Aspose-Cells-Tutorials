@@ -128,16 +128,20 @@ You've learned how to use Aspose.Cells with Java to hide specific rows and colum
 
 ## FAQ Section
 
-1. **Can I hide multiple rows or columns at once?**
-   - Yes, you can loop through indices and call `hideRow()` or `hideColumn()` for each.
-2. **What happens to the data in hidden rows/columns?**
-   - The data remains intact but becomes non-visible until unhidden.
-3. **How do I unhide a row or column?**
-   - Use the `unHideRow(index)` and `unHideColumn(index)` methods, respectively.
-4. **Are there any limitations when using Aspose.Cells with large files?**
-   - While efficient, performance may vary based on system resources and file size.
-5. **Can I apply this method in a web application?**
-   - Absolutely! Aspose.Cells can be integrated into Java-based server-side applications seamlessly.
+**Can I hide multiple rows or columns at once?**  
+Yes, you can loop through indices and call `hideRow()` or `hideColumn()` for each.
+
+**What happens to the data in hidden rows/columns?**  
+The data remains intact but becomes non-visible until unhidden.
+
+**How do I unhide a row or column?**  
+Use the `unHideRow(index)` and `unHideColumn(index)` methods, respectively.
+
+**Are there any limitations when using Aspose.Cells with large files?**  
+While efficient, performance may vary based on system resources and file size.
+
+**Can I apply this method in a web application?**  
+Absolutely! Aspose.Cells can be integrated into Java-based server-side applications seamlessly.
 
 ## Resources
 - [Aspose.Cells for Java Documentation](https://reference.aspose.com/cells/java/)

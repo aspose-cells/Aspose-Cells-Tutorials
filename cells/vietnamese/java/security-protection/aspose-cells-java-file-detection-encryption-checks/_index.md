@@ -156,20 +156,20 @@ Sẵn sàng áp dụng những kỹ năng này vào thực tế? Hãy thử áp 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Cells dành cho Java là gì?**
-   - Một thư viện mạnh mẽ để làm việc với các tệp bảng tính trong Java.
-   
-2. **Làm thế nào để kiểm tra xem tệp có được mã hóa bằng Aspose.Cells không?**
-   - Sử dụng `isEncrypted` phương pháp từ `FileFormatInfo` sự vật.
+**Aspose.Cells dành cho Java là gì?**  
+Một thư viện mạnh mẽ để làm việc với các tệp bảng tính trong Java.
 
-3. **Tôi có thể phát hiện nhiều định dạng tệp cùng một lúc không?**
-   - Có, lặp lại qua một thư mục để áp dụng tính năng phát hiện định dạng cho từng tệp.
+**Làm thế nào để kiểm tra xem tệp có được mã hóa bằng Aspose.Cells không?**  
+Sử dụng `isEncrypted` phương pháp từ `FileFormatInfo` sự vật.
 
-4. **Những vấn đề thường gặp khi phát hiện định dạng tệp là gì?**
-   - Đảm bảo đường dẫn đúng và loại tệp hợp lệ; kiểm tra các ngoại lệ liên quan đến quyền truy cập tệp.
+**Tôi có thể phát hiện nhiều định dạng tệp cùng một lúc không?**  
+Có, lặp lại qua một thư mục để áp dụng tính năng phát hiện định dạng cho từng tệp.
 
-5. **Aspose.Cells có tương thích với tất cả các phiên bản Java không?**
-   - Nó hỗ trợ Java 8 và các phiên bản mới hơn, đảm bảo khả năng tương thích rộng rãi.
+**Những vấn đề thường gặp khi phát hiện định dạng tệp là gì?**  
+Đảm bảo đường dẫn đúng và loại tệp hợp lệ; kiểm tra các ngoại lệ liên quan đến quyền truy cập tệp.
+
+**Aspose.Cells có tương thích với tất cả các phiên bản Java không?**  
+Nó hỗ trợ Java 8 và các phiên bản mới hơn, đảm bảo khả năng tương thích rộng rãi.
 
 ## Tài nguyên
 

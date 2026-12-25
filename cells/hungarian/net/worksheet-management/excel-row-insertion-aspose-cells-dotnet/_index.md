@@ -147,16 +147,20 @@ Az útmutató követésével megtanultad, hogyan kezelheted hatékonyan az Excel
 
 ## GYIK szekció
 
-1. **Hogyan kezelhetek nagyon nagy Excel fájlokat az Aspose.Cells segítségével?**
-   - Használjon streamelési API-kat nagy adathalmazok memóriahatékony feldolgozásához.
-2. **Az Aspose.Cells működik mind .xls, mind .xlsx formátumokkal?**
-   - Igen, több Excel fájlformátumot is támogat, beleértve az .xls és .xlsx fájlokat.
-3. **Van-e költsége az Aspose.Cells éles környezetben történő használatának?**
-   - Éles használathoz kereskedelmi licenc szükséges, de ingyenes próbaverzió érhető el.
-4. **Lehet diagramokat manipulálni az Aspose.Cells segítségével?**
-   - Abszolút! A könyvtár átfogó diagrammanipulációs lehetőségeket kínál.
-5. **Mi van, ha hibákat tapasztalok sorok beszúrása közben?**
-   - Győződjön meg arról, hogy a fájl nem sérült, és hogy rendelkezik a módosításához szükséges jogosultságokkal.
+**Hogyan kezelhetek nagyon nagy Excel fájlokat az Aspose.Cells segítségével?**  
+Használjon streamelési API-kat nagy adathalmazok memóriahatékony feldolgozásához.
+
+**Az Aspose.Cells működik mind .xls, mind .xlsx formátumokkal?**  
+Igen, több Excel fájlformátumot is támogat, beleértve az .xls és .xlsx fájlokat.
+
+**Van-e költsége az Aspose.Cells éles környezetben történő használatának?**  
+Éles használathoz kereskedelmi licenc szükséges, de ingyenes próbaverzió érhető el.
+
+**Lehet diagramokat manipulálni az Aspose.Cells segítségével?**  
+Abszolút! A könyvtár átfogó diagrammanipulációs lehetőségeket kínál.
+
+**Mi van, ha hibákat tapasztalok sorok beszúrása közben?**  
+Győződjön meg arról, hogy a fájl nem sérült, és hogy rendelkezik a módosításához szükséges jogosultságokkal.
 
 ## Erőforrás
 

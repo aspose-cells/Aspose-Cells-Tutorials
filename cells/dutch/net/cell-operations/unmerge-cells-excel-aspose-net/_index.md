@@ -127,20 +127,20 @@ In deze handleiding hebt u geleerd hoe u Aspose.Cells voor .NET kunt gebruiken o
 
 ## FAQ-sectie
 
-1. **Welke versies van .NET ondersteunt Aspose.Cells?**
-   - Aspose.Cells ondersteunt verschillende .NET Framework- en .NET Core-versies. Bekijk de [documentatie](https://reference.aspose.com/cells/net/) voor details.
+**Welke versies van .NET ondersteunt Aspose.Cells?**  
+Aspose.Cells ondersteunt verschillende .NET Framework- en .NET Core-versies. Bekijk de [documentatie](https://reference.aspose.com/cells/net/) voor details.
 
-2. **Hoe kan ik een tijdelijke licentie voor Aspose.Cells krijgen?**
-   - Vraag een tijdelijke vergunning aan via de [aankooppagina](https://purchase.aspose.com/temporary-license/).
+**Hoe kan ik een tijdelijke licentie voor Aspose.Cells krijgen?**  
+Vraag een tijdelijke vergunning aan via de [aankooppagina](https://purchase.aspose.com/temporary-license/).
 
-3. **Kan ik cellen in grote Excel-bestanden samenvoegen zonder dat dit prestatieproblemen oplevert?**
-   - Ja, door het geheugengebruik te optimaliseren en alleen de noodzakelijke onderdelen van de werkmap te verwerken.
+**Kan ik cellen in grote Excel-bestanden samenvoegen zonder dat dit prestatieproblemen oplevert?**  
+Ja, door het geheugengebruik te optimaliseren en alleen de noodzakelijke onderdelen van de werkmap te verwerken.
 
-4. **Is Aspose.Cells compatibel met cloudgebaseerde applicaties?**
-   - Jazeker, het kan worden geïntegreerd in verschillende omgevingen, waaronder cloudservices.
+**Is Aspose.Cells compatibel met cloudgebaseerde applicaties?**  
+Jazeker, het kan worden geïntegreerd in verschillende omgevingen, waaronder cloudservices.
 
-5. **Waar kan ik meer geavanceerde functies van Aspose.Cells vinden?**
-   - Duik dieper in [Aspose's documentatie](https://reference.aspose.com/cells/net/) voor een volledig begrip van de mogelijkheden ervan.
+**Waar kan ik meer geavanceerde functies van Aspose.Cells vinden?**  
+Duik dieper in [Aspose's documentatie](https://reference.aspose.com/cells/net/) voor een volledig begrip van de mogelijkheden ervan.
 
 ## Bronnen
 - **Documentatie**: [Aspose.Cells .NET-referentie](https://reference.aspose.com/cells/net/)

@@ -119,16 +119,22 @@ Esta seção demonstra como estilizar uma célula usando várias opções de est
 Seguindo este guia, você agora tem as ferramentas para estilizar células com eficiência em arquivos do Excel usando o Aspose.Cells para Java. Isso não só aprimora a apresentação dos dados, como também economiza tempo em comparação com ajustes manuais. Explore mais recursos do Aspose.Cells visitando seu [documentação](https://reference.aspose.com/cells/java/).
 Pronto para começar a estilizar suas planilhas do Excel? Experimente e explore as possibilidades!
 ## Seção de perguntas frequentes
-1. **Como defino fontes personalizadas nas células?**
-   - Usar `Font` métodos de classe como `setFontName()` e `setBold()`.
-2. **Posso aplicar estilos condicionalmente com base nos valores das células?**
-   - Sim, use a lógica Java para determinar condições antes de aplicar estilos.
-3. **E se minha pasta de trabalho contiver várias planilhas?**
-   - Acesse-os usando o `getWorksheets().get(index)` método.
-4. **Como lidar com arquivos grandes do Excel de forma eficiente?**
-   - Processe dados em blocos e otimize o uso de memória com os recursos de streaming do Aspose.
-5. **Onde posso encontrar opções de estilo adicionais?**
-   - Consulte o [Documentação do Aspose.Cells para Java](https://reference.aspose.com/cells/java/).
+
+**Como defino fontes personalizadas nas células?**  
+Usar `Font` métodos de classe como `setFontName()` e `setBold()`.
+
+**Posso aplicar estilos condicionalmente com base nos valores das células?**  
+Sim, use a lógica Java para determinar condições antes de aplicar estilos.
+
+**E se minha pasta de trabalho contiver várias planilhas?**  
+Acesse-os usando o `getWorksheets().get(index)` método.
+
+**Como lidar com arquivos grandes do Excel de forma eficiente?**  
+Processe dados em blocos e otimize o uso de memória com os recursos de streaming do Aspose.
+
+**Onde posso encontrar opções de estilo adicionais?**  
+Consulte o [Documentação do Aspose.Cells para Java](https://reference.aspose.com/cells/java/).
+
 ## Recursos
 - [Documentação](https://reference.aspose.com/cells/java/)
 - [Baixar Biblioteca](https://releases.aspose.com/cells/java/)

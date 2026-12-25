@@ -207,11 +207,12 @@ I den här handledningen har vi utforskat hur Java effektivt kan integreras med 
 **Uppmaning till handling:** Försök att implementera dessa lösningar i ditt projekt idag!
 
 ## FAQ-sektion
-1. **Hur säkerställer jag kompatibilitet mellan Java och .NET när jag använder Aspose.Cells?**
-   - Se till att båda miljöerna är korrekt konfigurerade, med fokus på beroenden och biblioteksversioner.
 
-2. **Vilka är några vanliga problem när man skapar kataloger i Java?**
-   - Kontrollera om det finns behörighetsfel och verifiera att sökvägen är korrekt för att undvika undantag.
+**Hur säkerställer jag kompatibilitet mellan Java och .NET när jag använder Aspose.Cells?**  
+Se till att båda miljöerna är korrekt konfigurerade, med fokus på beroenden och biblioteksversioner.
 
-3. **Kan jag anpassa streckstilen utöver fördefinierade alternativ i Aspose.Cells?**
-   - Även om det finns standardstilar som heldragna eller streckade linjer, kan anpassningar kräva ytterligare logik utöver inbyggda metoder.
+**Vilka är några vanliga problem när man skapar kataloger i Java?**  
+Kontrollera om det finns behörighetsfel och verifiera att sökvägen är korrekt för att undvika undantag.
+
+**Kan jag anpassa streckstilen utöver fördefinierade alternativ i Aspose.Cells?**  
+Även om det finns standardstilar som heldragna eller streckade linjer, kan anpassningar kräva ytterligare logik utöver inbyggda metoder.

@@ -205,16 +205,20 @@ Hãy thử mở rộng chức năng này bằng cách tích hợp nó vào các 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Cells dành cho Java là gì?**
-   - Một thư viện cho phép thao tác theo chương trình các tệp Excel trong các ứng dụng Java.
-2. **Làm thế nào để thiết lập Aspose.Cells trong dự án của tôi?**
-   - Thêm phần phụ thuộc vào cấu hình xây dựng Maven hoặc Gradle của bạn và tải xuống JAR từ trang web của Aspose.
-3. **Tôi có thể sắp xếp dữ liệu dựa trên nhiều tiêu chí không?**
-   - Có, bằng cách thiết lập nhiều khóa và lệnh bằng cách sử dụng `DataSorter`.
-4. **Giấy phép tạm thời cho Aspose.Cells là gì?**
-   - Giấy phép tạm thời cung cấp quyền truy cập đầy đủ vào tất cả các tính năng mà không có giới hạn cho mục đích đánh giá.
-5. **Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả?**
-   - Quản lý bộ nhớ cẩn thận và cân nhắc tăng kích thước heap của Java nếu cần thiết.
+**Aspose.Cells dành cho Java là gì?**  
+Một thư viện cho phép thao tác theo chương trình các tệp Excel trong các ứng dụng Java.
+
+**Làm thế nào để thiết lập Aspose.Cells trong dự án của tôi?**  
+Thêm phần phụ thuộc vào cấu hình xây dựng Maven hoặc Gradle của bạn và tải xuống JAR từ trang web của Aspose.
+
+**Tôi có thể sắp xếp dữ liệu dựa trên nhiều tiêu chí không?**  
+Có, bằng cách thiết lập nhiều khóa và lệnh bằng cách sử dụng `DataSorter`.
+
+**Giấy phép tạm thời cho Aspose.Cells là gì?**  
+Giấy phép tạm thời cung cấp quyền truy cập đầy đủ vào tất cả các tính năng mà không có giới hạn cho mục đích đánh giá.
+
+**Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả?**  
+Quản lý bộ nhớ cẩn thận và cân nhắc tăng kích thước heap của Java nếu cần thiết.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/java/)

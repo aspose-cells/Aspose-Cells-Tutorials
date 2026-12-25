@@ -131,20 +131,20 @@ Siap untuk memulai? Coba terapkan solusi ini di proyek Anda berikutnya!
 
 ## GYIK szekció
 
-1. **Mire használják az Aspose.Cells for .NET-et?** 
-   Aspose.Cells untuk .NET adalah pustaka yang dirancang untuk manipulasi file Excel, termasuk membaca, menulis, dan memodifikasi spreadsheet secara terprogram.
+**Mire használják az Aspose.Cells for .NET-et?**  
+Aspose.Cells untuk .NET adalah pustaka yang dirancang untuk manipulasi file Excel, termasuk membaca, menulis, dan memodifikasi spreadsheet secara terprogram.
 
-2. **Bagaimana cara memeriksa apakah seluruh buku kerja dilindungi kata sandi?**
-   Használhatod `Workbook.Settings.Password` untuk memverifikasi apakah buku kerja itu sendiri memiliki kata sandi yang ditetapkan.
+**Bagaimana cara memeriksa apakah seluruh buku kerja dilindungi kata sandi?**  
+Használhatod `Workbook.Settings.Password` untuk memverifikasi apakah buku kerja itu sendiri memiliki kata sandi yang ditetapkan.
 
-3. **Az Aspose.Cells hatékonyan tudja kezelni a nagy Excel fájlokat?**
-   Ya, ini mendukung penanganan berkas besar dengan teknik kinerja yang dioptimalkan.
+**Az Aspose.Cells hatékonyan tudja kezelni a nagy Excel fájlokat?**  
+Ya, ini mendukung penanganan berkas besar dengan teknik kinerja yang dioptimalkan.
 
-4. **Apakah ada dukungan untuk versi .NET yang berbeda?**
-   Aspose.Cells kompatibel dengan beberapa kerangka kerja .NET termasuk .NET Core dan .NET Framework.
+**Apakah ada dukungan untuk versi .NET yang berbeda?**  
+Aspose.Cells kompatibel dengan beberapa kerangka kerja .NET termasuk .NET Core dan .NET Framework.
 
-5. **Hol találok további példákat az Aspose.Cells használatára?**
-   Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/net/) untuk menjelajahi lebih lanjut kasus penggunaan dan fitur.
+**Hol találok további példákat az Aspose.Cells használatára?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/net/) untuk menjelajahi lebih lanjut kasus penggunaan dan fitur.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells .NET dokumentációhoz](https://reference.aspose.com/cells/net/)

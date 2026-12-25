@@ -110,16 +110,21 @@ Ya aprendió a implementar fórmulas de cálculo directo en Excel con Aspose.Cel
 **Próximos pasos**:Explore otras funciones de Aspose.Cells, como la importación/exportación de datos o la generación de gráficos, para mejorar aún más sus aplicaciones.
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.Cells para .NET?**
-   - Es una biblioteca versátil que permite a los desarrolladores trabajar con archivos Excel mediante programación en entornos .NET.
-2. **¿Puedo utilizar Aspose.Cells sin comprar una licencia?**
-   - Sí, puedes comenzar con una prueba gratuita para explorar sus capacidades.
-3. **¿Cómo puedo manejar grandes conjuntos de datos de manera eficiente con Aspose.Cells?**
-   - Utilice prácticas de gestión de memoria y optimice sus fórmulas para mejorar el rendimiento.
-4. **¿Es posible integrar Aspose.Cells con otros sistemas?**
-   - Por supuesto, Aspose.Cells admite varias integraciones, mejorando su funcionalidad en diversas aplicaciones.
-5. **¿Qué debo hacer si mi fórmula no se calcula correctamente?**
-   - Verifique nuevamente las referencias de celda y asegúrese de que estén dentro del alcance del rango de datos de su hoja de cálculo.
+
+**¿Qué es Aspose.Cells para .NET?**  
+Es una biblioteca versátil que permite a los desarrolladores trabajar con archivos Excel mediante programación en entornos .NET.
+
+**¿Puedo utilizar Aspose.Cells sin comprar una licencia?**  
+Sí, puedes comenzar con una prueba gratuita para explorar sus capacidades.
+
+**¿Cómo puedo manejar grandes conjuntos de datos de manera eficiente con Aspose.Cells?**  
+Utilice prácticas de gestión de memoria y optimice sus fórmulas para mejorar el rendimiento.
+
+**¿Es posible integrar Aspose.Cells con otros sistemas?**  
+Por supuesto, Aspose.Cells admite varias integraciones, mejorando su funcionalidad en diversas aplicaciones.
+
+**¿Qué debo hacer si mi fórmula no se calcula correctamente?**  
+Verifique nuevamente las referencias de celda y asegúrese de que estén dentro del alcance del rango de datos de su hoja de cálculo.
 
 ## Recursos
 Para obtener más información y recursos, consulte:

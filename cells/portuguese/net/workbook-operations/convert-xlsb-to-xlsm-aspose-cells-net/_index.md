@@ -135,16 +135,20 @@ Para obter orientações mais detalhadas, visite nosso [Documentação do Aspose
 
 ## Seção de perguntas frequentes
 
-1. **Qual é a diferença entre XLSB e XLSM?**
-   - XLSB é um formato binário otimizado para tamanho; XLSM suporta macros para automação.
-2. **O Aspose.Cells lida com arquivos grandes de forma eficiente?**
-   - Sim, ele gerencia pastas de trabalho grandes com recursos de otimização de desempenho.
-3. **É necessária uma licença paga para todos os recursos do Aspose.Cells?**
-   - Recursos avançados exigem uma licença válida, embora a biblioteca possa ser usada em modo de teste.
-4. **Como o Aspose.Cells garante a integridade dos dados durante a conversão?**
-   - Ele mantém a formatação e a estrutura originais para garantir alta fidelidade entre os formatos.
-5. **Quais são os problemas comuns ao converter formatos de arquivo com o Aspose.Cells?**
-   - Problemas como configurações de caminho incorretas ou erros de gerenciamento de memória podem ser atenuados seguindo as práticas recomendadas descritas aqui.
+**Qual é a diferença entre XLSB e XLSM?**  
+XLSB é um formato binário otimizado para tamanho; XLSM suporta macros para automação.
+
+**O Aspose.Cells lida com arquivos grandes de forma eficiente?**  
+Sim, ele gerencia pastas de trabalho grandes com recursos de otimização de desempenho.
+
+**É necessária uma licença paga para todos os recursos do Aspose.Cells?**  
+Recursos avançados exigem uma licença válida, embora a biblioteca possa ser usada em modo de teste.
+
+**Como o Aspose.Cells garante a integridade dos dados durante a conversão?**  
+Ele mantém a formatação e a estrutura originais para garantir alta fidelidade entre os formatos.
+
+**Quais são os problemas comuns ao converter formatos de arquivo com o Aspose.Cells?**  
+Problemas como configurações de caminho incorretas ou erros de gerenciamento de memória podem ser atenuados seguindo as práticas recomendadas descritas aqui.
 
 ## Recursos
 - [Documentação do Aspose.Cells](https://reference.aspose.com/cells/net/)

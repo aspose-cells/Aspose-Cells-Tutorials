@@ -139,20 +139,21 @@ for (int i = opts.PageIndex; i < opts.PageIndex + opts.PageCount; i++)
 准备好开始了吗？执行以下步骤，看看它们如何简化你的数据呈现任务！
 
 ## 常见问题解答部分
-1. **Aspose.Cells for .NET 用于什么？**
-   - 它是一个功能强大的库，用于以编程方式管理 Excel 文件，允许您执行复杂的操作，例如将工作表渲染为图像。
 
-2. **如何获得 Aspose.Cells 的临时许可证？**
-   - 您可以请求 [临时执照](https://purchase.aspose.com/temporary-license/) 解锁全部功能以供试用。
+**Aspose.Cells for .NET 用于什么？**  
+它是一个功能强大的库，用于以编程方式管理 Excel 文件，允许您执行复杂的操作，例如将工作表渲染为图像。
 
-3. **我可以将 Excel 文件的特定页面渲染为图像吗？**
-   - 是的，通过设置 `PageIndex` 和 `PageCount` 在 `ImageOrPrintOptions`。
+**如何获得 Aspose.Cells 的临时许可证？**  
+您可以请求 [临时执照](https://purchase.aspose.com/temporary-license/) 解锁全部功能以供试用。
 
-4. **支持渲染哪些图像格式？**
-   - Aspose.Cells 支持各种格式，如 PNG、JPEG、BMP 等。
+**我可以将 Excel 文件的特定页面渲染为图像吗？**  
+是的，通过设置 `PageIndex` 和 `PageCount` 在 `ImageOrPrintOptions`。
 
-5. **如何确保使用 Aspose.Cells 时获得最佳性能？**
-   - 通过处理对象并以可管理的块形式处理大文件来管理内存。
+**支持渲染哪些图像格式？**  
+Aspose.Cells 支持各种格式，如 PNG、JPEG、BMP 等。
+
+**如何确保使用 Aspose.Cells 时获得最佳性能？**  
+通过处理对象并以可管理的块形式处理大文件来管理内存。
 
 ### 资源
 - [Aspose.Cells .NET文档](https://reference.aspose.com/cells/net/)

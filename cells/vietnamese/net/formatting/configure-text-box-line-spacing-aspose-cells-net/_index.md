@@ -136,17 +136,18 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách thao tác cá
 Các bước tiếp theo có thể bao gồm tích hợp các kỹ thuật này vào quy trình xử lý dữ liệu lớn hơn hoặc khám phá các thư viện Aspose khác để tìm ra giải pháp quản lý tài liệu toàn diện.
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để cài đặt Aspose.Cells?**
-   - Sử dụng NuGet Package Manager hoặc .NET CLI như được hiển thị trong phần thiết lập.
-   
-2. **Tôi có thể sử dụng phiên bản dùng thử miễn phí của Aspose.Cells không?**
-   - Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí để đánh giá khả năng của nó.
 
-3. **Tôi có thể xử lý những loại tài liệu nào bằng Aspose.Cells?**
-   - Chủ yếu là các tệp Excel (.xlsx), nhưng nó hỗ trợ nhiều định dạng để chuyển đổi và thao tác.
+**Làm thế nào để cài đặt Aspose.Cells?**  
+Sử dụng NuGet Package Manager hoặc .NET CLI như được hiển thị trong phần thiết lập.
 
-4. **Có hỗ trợ cho .NET Core hoặc .NET Framework không?**
-   - Aspose.Cells tương thích với cả dự án .NET Core và .NET Framework.
+**Tôi có thể sử dụng phiên bản dùng thử miễn phí của Aspose.Cells không?**  
+Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí để đánh giá khả năng của nó.
 
-5. **Làm thế nào để định dạng văn bản trong hình dạng?**
-   - Truy cập vào `TextBody` thuộc tính của hình dạng để sửa đổi các thuộc tính văn bản như khoảng cách dòng, như được trình bày trong hướng dẫn này.
+**Tôi có thể xử lý những loại tài liệu nào bằng Aspose.Cells?**  
+Chủ yếu là các tệp Excel (.xlsx), nhưng nó hỗ trợ nhiều định dạng để chuyển đổi và thao tác.
+
+**Có hỗ trợ cho .NET Core hoặc .NET Framework không?**  
+Aspose.Cells tương thích với cả dự án .NET Core và .NET Framework.
+
+**Làm thế nào để định dạng văn bản trong hình dạng?**  
+Truy cập vào `TextBody` thuộc tính của hình dạng để sửa đổi các thuộc tính văn bản như khoảng cách dòng, như được trình bày trong hướng dẫn này.

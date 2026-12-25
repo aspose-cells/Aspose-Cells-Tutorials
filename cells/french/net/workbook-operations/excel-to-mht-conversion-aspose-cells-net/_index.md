@@ -108,16 +108,21 @@ Vous maîtrisez la conversion de fichiers Excel au format MHT grâce à Aspose.C
 Prêt à améliorer les fonctionnalités de votre application ? Essayez d'implémenter cette solution dans votre prochain projet !
 
 ## Section FAQ
-1. **Qu'est-ce que le format MHT et pourquoi l'utiliser ?**
-   - MHT (MIME HTML) combine toutes les ressources d'une page Web dans un seul fichier pour un partage et une visualisation hors ligne faciles.
-2. **Puis-je convertir des fichiers Excel vers d’autres formats à l’aide d’Aspose.Cells ?**
-   - Oui ! Aspose.Cells prend en charge divers formats tels que PDF, CSV, etc.
-3. **Existe-t-il une limitation quant à la taille des fichiers Excel que je peux convertir ?**
-   - Bien qu'Aspose.Cells gère efficacement les fichiers volumineux, les performances peuvent varier en fonction des ressources système.
-4. **Comment gérer les images dans les conversions MHT ?**
-   - Les images sont automatiquement intégrées dans le fichier MHT, préservant ainsi leur qualité d'origine.
-5. **Que dois-je faire si ma conversion échoue ?**
-   - Consultez les messages d'erreur pour plus de détails, assurez-vous que les chemins et les licences sont corrects et consultez le forum d'assistance d'Aspose pour obtenir de l'aide.
+
+**Qu'est-ce que le format MHT et pourquoi l'utiliser ?**  
+MHT (MIME HTML) combine toutes les ressources d'une page Web dans un seul fichier pour un partage et une visualisation hors ligne faciles.
+
+**Puis-je convertir des fichiers Excel vers d’autres formats à l’aide d’Aspose.Cells ?**  
+Oui ! Aspose.Cells prend en charge divers formats tels que PDF, CSV, etc.
+
+**Existe-t-il une limitation quant à la taille des fichiers Excel que je peux convertir ?**  
+Bien qu'Aspose.Cells gère efficacement les fichiers volumineux, les performances peuvent varier en fonction des ressources système.
+
+**Comment gérer les images dans les conversions MHT ?**  
+Les images sont automatiquement intégrées dans le fichier MHT, préservant ainsi leur qualité d'origine.
+
+**Que dois-je faire si ma conversion échoue ?**  
+Consultez les messages d'erreur pour plus de détails, assurez-vous que les chemins et les licences sont corrects et consultez le forum d'assistance d'Aspose pour obtenir de l'aide.
 
 ## Ressources
 - [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/)

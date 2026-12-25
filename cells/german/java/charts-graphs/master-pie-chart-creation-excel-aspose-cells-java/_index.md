@@ -165,9 +165,12 @@ So optimieren Sie die Leistung:
 In dieser Anleitung haben Sie gelernt, Kreisdiagramme in Excel mit Aspose.Cells für Java zu erstellen, zu konfigurieren und anzupassen. Diese leistungsstarke Bibliothek ermöglicht Entwicklern die nahtlose Integration erweiterter Tabellenkalkulationsfunktionen in ihre Java-Anwendungen.
 Um die Möglichkeiten noch weiter zu erkunden, können Sie sich auch mit anderen Diagrammtypen befassen oder Ihre Möglichkeiten zur Datenbearbeitung mit den zusätzlichen Funktionen von Aspose.Cells erweitern.
 ## FAQ-Bereich
-1. **Kann ich Aspose.Cells kostenlos nutzen?**
-   - Ja, eine kostenlose Testversion ist verfügbar. Für den uneingeschränkten Zugriff auf alle Funktionen können Sie eine temporäre Lizenz beantragen.
-2. **Ist es möglich, mit Aspose.Cells andere Diagrammtypen zu erstellen?**
-   - Absolut! Sie können Balkendiagramme, Liniendiagramme und mehr erstellen, indem Sie die `ChartType`.
-3. **Wie verarbeite ich große Datensätze in Excel mit Java?**
-   - Verwenden Sie effiziente Datenladetechniken und ziehen Sie Streaming für sehr große Dateien in Betracht.
+
+**Kann ich Aspose.Cells kostenlos nutzen?**  
+Ja, eine kostenlose Testversion ist verfügbar. Für den uneingeschränkten Zugriff auf alle Funktionen können Sie eine temporäre Lizenz beantragen.
+
+**Ist es möglich, mit Aspose.Cells andere Diagrammtypen zu erstellen?**  
+Absolut! Sie können Balkendiagramme, Liniendiagramme und mehr erstellen, indem Sie die `ChartType`.
+
+**Wie verarbeite ich große Datensätze in Excel mit Java?**  
+Verwenden Sie effiziente Datenladetechniken und ziehen Sie Streaming für sehr große Dateien in Betracht.

@@ -160,20 +160,20 @@ Ya ha aprendido a crear y aplicar estilo a un rango de celdas con Aspose.Cells p
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Cells para .NET?**
-   - Una biblioteca que le permite crear, modificar y diseñar archivos de Excel mediante programación usando C#.
+**¿Qué es Aspose.Cells para .NET?**  
+Una biblioteca que le permite crear, modificar y diseñar archivos de Excel mediante programación usando C#.
 
-2. **¿Cómo instalo Aspose.Cells?**
-   - Utilice la CLI de .NET o el Administrador de paquetes como se detalla en la sección de configuración.
+**¿Cómo instalo Aspose.Cells?**  
+Utilice la CLI de .NET o el Administrador de paquetes como se detalla en la sección de configuración.
 
-3. **¿Puedo aplicar diferentes estilos a diferentes celdas?**
-   - Sí, creando múltiples `Style` objetos y aplicarlos individualmente.
+**¿Puedo aplicar diferentes estilos a diferentes celdas?**  
+Sí, creando múltiples `Style` objetos y aplicarlos individualmente.
 
-4. **¿Cuáles son algunos problemas comunes al aplicar estilo a celdas de Excel con Aspose.Cells?**
-   - Los problemas comunes incluyen definiciones de rango incorrectas o indicadores de estilo faltantes para atributos específicos.
+**¿Cuáles son algunos problemas comunes al aplicar estilo a celdas de Excel con Aspose.Cells?**  
+Los problemas comunes incluyen definiciones de rango incorrectas o indicadores de estilo faltantes para atributos específicos.
 
-5. **¿Dónde puedo obtener más ayuda si la necesito?**
-   - Visita el [Foro de Aspose](https://forum.aspose.com/c/cells/9) Para soporte y más preguntas.
+**¿Dónde puedo obtener más ayuda si la necesito?**  
+Visita el [Foro de Aspose](https://forum.aspose.com/c/cells/9) Para soporte y más preguntas.
 
 ## Recursos
 

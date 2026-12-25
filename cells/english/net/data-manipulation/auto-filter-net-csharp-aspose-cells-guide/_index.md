@@ -129,16 +129,20 @@ Ready to put your skills to the test? Try implementing these steps in a sample p
 
 ## FAQ Section
 
-1. **What is Aspose.Cells for .NET?**
-   - A library for managing Excel files programmatically, offering features like AutoFilter without needing Microsoft Office installed.
-2. **How do I apply filters to multiple columns at once?**
-   - Set the `AutoFilter.Range` property with a range that includes all desired columns.
-3. **Can I use Aspose.Cells in commercial projects?**
-   - Yes, but you’ll need a valid license for commercial usage.
-4. **What are some common issues when using Aspose.Cells?**
-   - File path errors and permission issues are frequent; ensure paths are correct and accessible.
-5. **Is there support available if I encounter problems?**
-   - Yes, visit the [Aspose Support Forum](https://forum.aspose.com/c/cells/9) for assistance from community experts and Aspose staff.
+**What is Aspose.Cells for .NET?**  
+A library for managing Excel files programmatically, offering features like AutoFilter without needing Microsoft Office installed.
+
+**How do I apply filters to multiple columns at once?**  
+Set the `AutoFilter.Range` property with a range that includes all desired columns.
+
+**Can I use Aspose.Cells in commercial projects?**  
+Yes, but you’ll need a valid license for commercial usage.
+
+**What are some common issues when using Aspose.Cells?**  
+File path errors and permission issues are frequent; ensure paths are correct and accessible.
+
+**Is there support available if I encounter problems?**  
+Yes, visit the [Aspose Support Forum](https://forum.aspose.com/c/cells/9) for assistance from community experts and Aspose staff.
 
 ## Resources
 - **Documentation:** [Aspose.Cells .NET Documentation](https://reference.aspose.com/cells/net/)

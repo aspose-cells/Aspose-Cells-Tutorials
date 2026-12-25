@@ -159,16 +159,21 @@ Has aprendido a implementar efectos de reflejo en formas de Excel con Aspose.Cel
 ¡Pruebe implementar esta solución en su próximo proyecto para ver cómo mejora sus archivos de Excel!
 
 ## Sección de preguntas frecuentes
-1. **¿Puedo aplicar múltiples efectos de reflexión en una sola forma?**
-   - Sí, puedes modificar la misma instancia de forma con diferentes configuraciones según sea necesario.
-2. **¿Cuáles son las limitaciones del uso de Aspose.Cells para Java?**
-   - Si bien es potente, Aspose.Cells puede requerir una licencia para funcionar por completo y admitir funciones avanzadas.
-3. **¿Cómo manejo los errores en mi código de reflexión?**
-   - Utilice bloques try-catch para administrar excepciones y garantizar que las rutas y los índices de sus archivos sean correctos.
-4. **¿Es posible automatizar la aplicación de efectos de reflexión a múltiples formas?**
-   - Sí, recorra las colecciones de formas y aplique las configuraciones mediante programación.
-5. **¿Dónde puedo encontrar más ejemplos de Aspose.Cells?**
-   - Explorar [Documentación de Aspose](https://reference.aspose.com/cells/java/) y foros comunitarios para obtener recursos y apoyo adicionales.
+
+**¿Puedo aplicar múltiples efectos de reflexión en una sola forma?**  
+Sí, puedes modificar la misma instancia de forma con diferentes configuraciones según sea necesario.
+
+**¿Cuáles son las limitaciones del uso de Aspose.Cells para Java?**  
+Si bien es potente, Aspose.Cells puede requerir una licencia para funcionar por completo y admitir funciones avanzadas.
+
+**¿Cómo manejo los errores en mi código de reflexión?**  
+Utilice bloques try-catch para administrar excepciones y garantizar que las rutas y los índices de sus archivos sean correctos.
+
+**¿Es posible automatizar la aplicación de efectos de reflexión a múltiples formas?**  
+Sí, recorra las colecciones de formas y aplique las configuraciones mediante programación.
+
+**¿Dónde puedo encontrar más ejemplos de Aspose.Cells?**  
+Explorar [Documentación de Aspose](https://reference.aspose.com/cells/java/) y foros comunitarios para obtener recursos y apoyo adicionales.
 
 ## Recursos
 - **Documentación:** [Documentación de Aspose.Cells para Java](https://reference.aspose.com/cells/java/)

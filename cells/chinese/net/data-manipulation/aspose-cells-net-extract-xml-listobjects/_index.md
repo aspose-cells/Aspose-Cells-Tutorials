@@ -130,16 +130,21 @@ Console.WriteLine(url);
 准备好将新技能付诸实践了吗？不妨在下一个项目中尝试一下这个解决方案！
 
 ## 常见问题解答部分
-1. **Aspose.Cells 中的 ListObject 是什么？**
-   - ListObject 表示充当结构化数据集合的 Excel 表或单元格区域。
-2. **我可以一次从多个 ListObject 中提取 XML 路径吗？**
-   - 是的，遍历工作表中的所有 ListObjects 并应用相同的逻辑。
-3. **Aspose.Cells 可以免费使用吗？**
-   - 试用版仅供测试目的；完整功能需要购买许可证。
-4. **如何有效地处理具有许多 ListObjects 的大型 Excel 文件？**
-   - 仅加载必要的工作表，并使用特定索引而不是遍历所有对象。
-5. **在哪里可以找到更多使用 Aspose.Cells 的示例？**
-   - 访问 [Aspose 文档](https://reference.aspose.com/cells/net/) 以获得全面的指南和代码示例。
+
+**Aspose.Cells 中的 ListObject 是什么？**  
+ListObject 表示充当结构化数据集合的 Excel 表或单元格区域。
+
+**我可以一次从多个 ListObject 中提取 XML 路径吗？**  
+是的，遍历工作表中的所有 ListObjects 并应用相同的逻辑。
+
+**Aspose.Cells 可以免费使用吗？**  
+试用版仅供测试目的；完整功能需要购买许可证。
+
+**如何有效地处理具有许多 ListObjects 的大型 Excel 文件？**  
+仅加载必要的工作表，并使用特定索引而不是遍历所有对象。
+
+**在哪里可以找到更多使用 Aspose.Cells 的示例？**  
+访问 [Aspose 文档](https://reference.aspose.com/cells/net/) 以获得全面的指南和代码示例。
 
 ## 资源
 - **文档**： [Aspose Cells .NET API 参考](https://reference.aspose.com/cells/net/)

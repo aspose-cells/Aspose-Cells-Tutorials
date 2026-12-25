@@ -132,20 +132,20 @@ Prova a implementare queste tecniche e scopri come possono migliorare le tue app
 
 ## Sezione FAQ
 
-1. **Che cos'è Aspose.Cells per .NET?**
-   - Una potente libreria per gestire e manipolare i file Excel a livello di programmazione, con supporto per varie funzionalità, tra cui la personalizzazione dei grafici.
+**Che cos'è Aspose.Cells per .NET?**  
+Una potente libreria per gestire e manipolare i file Excel a livello di programmazione, con supporto per varie funzionalità, tra cui la personalizzazione dei grafici.
 
-2. **Come posso impostare una licenza temporanea per Aspose.Cells?**
-   - È possibile richiedere una licenza temporanea tramite [Sito web di Aspose](https://purchase.aspose.com/temporary-license/).
+**Come posso impostare una licenza temporanea per Aspose.Cells?**  
+È possibile richiedere una licenza temporanea tramite [Sito web di Aspose](https://purchase.aspose.com/temporary-license/).
 
-3. **Posso usare Aspose.Cells per creare grafici da zero?**
-   - Sì, è possibile creare e manipolare a livello di programmazione grafici Excel utilizzando Aspose.Cells.
+**Posso usare Aspose.Cells per creare grafici da zero?**  
+Sì, è possibile creare e manipolare a livello di programmazione grafici Excel utilizzando Aspose.Cells.
 
-4. **Quali sono alcuni problemi di prestazioni comuni con Aspose.Cells?**
-   - La gestione di file di grandi dimensioni e l'utilizzo di memoria potrebbero influire sulle prestazioni; si consiglia di ottimizzare il codice per aumentarne l'efficienza.
+**Quali sono alcuni problemi di prestazioni comuni con Aspose.Cells?**  
+La gestione di file di grandi dimensioni e l'utilizzo di memoria potrebbero influire sulle prestazioni; si consiglia di ottimizzare il codice per aumentarne l'efficienza.
 
-5. **Come posso risolvere i problemi di visualizzazione delle etichette dati nel mio grafico?**
-   - Assicurarsi che l'intervallo di celle specificato sia corretto, controllare che `ShowCellRange` è impostato su true e verifica il nome del foglio utilizzato in `LinkedSource`.
+**Come posso risolvere i problemi di visualizzazione delle etichette dati nel mio grafico?**  
+Assicurarsi che l'intervallo di celle specificato sia corretto, controllare che `ShowCellRange` è impostato su true e verifica il nome del foglio utilizzato in `LinkedSource`.
 
 ## Risorse
 

@@ -152,20 +152,20 @@ Excel entegrasyon becerilerinizi bir üst seviyeye taşımaya hazır mısınız?
 
 ## SSS Bölümü
 
-1. **Birden fazla özel hesaplama motorunu aynı anda uygulayabilir miyim?**
-   - Hayır, bir çalışma kitabı hesaplama oturumu başına yalnızca bir özel motor kullanabilir. Ancak, ihtiyaç duyduğunuzda farklı motorlar arasında geçiş yapabilirsiniz.
+**Birden fazla özel hesaplama motorunu aynı anda uygulayabilir miyim?**  
+Hayır, bir çalışma kitabı hesaplama oturumu başına yalnızca bir özel motor kullanabilir. Ancak, ihtiyaç duyduğunuzda farklı motorlar arasında geçiş yapabilirsiniz.
 
-2. **Özel bir hesaplama motoru kullanmanın performans üzerindeki etkileri nelerdir?**
-   - Özel mantık düzgün bir şekilde optimize edilmezse performansı etkileyebilir. Hesaplamaların verimli olduğundan emin olun ve olası darboğazları belirlemek için büyük veri kümeleriyle test edin.
+**Özel bir hesaplama motoru kullanmanın performans üzerindeki etkileri nelerdir?**  
+Özel mantık düzgün bir şekilde optimize edilmezse performansı etkileyebilir. Hesaplamaların verimli olduğundan emin olun ve olası darboğazları belirlemek için büyük veri kümeleriyle test edin.
 
-3. **Özel hesaplama motorumda sorunları nasıl giderebilirim?**
-   - Günlük kaydını kendi sisteminizde kullanın `Calculate` Veri değerlerini ve mantık akışını izlemenize, hataların nerede oluştuğunu belirlemenize yardımcı olan bir yöntem.
+**Özel hesaplama motorumda sorunları nasıl giderebilirim?**  
+Günlük kaydını kendi sisteminizde kullanın `Calculate` Veri değerlerini ve mantık akışını izlemenize, hataların nerede oluştuğunu belirlemenize yardımcı olan bir yöntem.
 
-4. **SUM dışında diğer Excel fonksiyonlarını genişletmek mümkün müdür?**
-   - Evet, geçersiz kılabilirsiniz `Calculate` herhangi bir fonksiyon adı için kontrol ederek yöntem `data.FunctionName` İstenilen formüle aykırı.
+**SUM dışında diğer Excel fonksiyonlarını genişletmek mümkün müdür?**  
+Evet, geçersiz kılabilirsiniz `Calculate` herhangi bir fonksiyon adı için kontrol ederek yöntem `data.FunctionName` İstenilen formüle aykırı.
 
-5. **Özel motorların daha fazla örneğini nerede bulabilirim?**
-   - Aspose.Cells belgeleri ve forumları ek kullanım durumlarını ve topluluk çözümlerini keşfetmek için harika kaynaklardır.
+**Özel motorların daha fazla örneğini nerede bulabilirim?**  
+Aspose.Cells belgeleri ve forumları ek kullanım durumlarını ve topluluk çözümlerini keşfetmek için harika kaynaklardır.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/)

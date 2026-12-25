@@ -120,16 +120,20 @@ Du har nu lärt dig hur du kontrollerar versionen av Aspose.Cells-biblioteket i 
 
 ## FAQ-sektion
 
-1. **Vad händer om `CellsHelper.getVersion()` returnerar null?**
-   - Se till att Aspose.Cells-biblioteket har lagts till korrekt i projektets beroenden och att det inte finns några konflikter med andra bibliotek.
-2. **Kan jag använda den här metoden i en produktionsmiljö?**
-   - Ja, att kontrollera versionen kan vara en del av programmets diagnostik- eller loggningsrutiner.
-3. **Hur ofta ska jag kontrollera om det finns uppdateringar till Aspose.Cells?**
-   - Att regelbundet granska nya utgåvor rekommenderas för att dra nytta av förbättringar och nya funktioner.
-4. **Är det nödvändigt att hantera undantag när biblioteksversionen hämtas?**
-   - Det är en bra idé att implementera felhantering för att göra din applikation mer robust.
-5. **Vad är long-tail-nyckelord för Aspose.Cells i Java?**
-   - Tänk på fraser som "implementera Aspose.Cells versionskontroll" eller "Aspose.Cells kompatibilitetshantering".
+**Vad händer om `CellsHelper.getVersion()` returnerar null?**  
+Se till att Aspose.Cells-biblioteket har lagts till korrekt i projektets beroenden och att det inte finns några konflikter med andra bibliotek.
+
+**Kan jag använda den här metoden i en produktionsmiljö?**  
+Ja, att kontrollera versionen kan vara en del av programmets diagnostik- eller loggningsrutiner.
+
+**Hur ofta ska jag kontrollera om det finns uppdateringar till Aspose.Cells?**  
+Att regelbundet granska nya utgåvor rekommenderas för att dra nytta av förbättringar och nya funktioner.
+
+**Är det nödvändigt att hantera undantag när biblioteksversionen hämtas?**  
+Det är en bra idé att implementera felhantering för att göra din applikation mer robust.
+
+**Vad är long-tail-nyckelord för Aspose.Cells i Java?**  
+Tänk på fraser som "implementera Aspose.Cells versionskontroll" eller "Aspose.Cells kompatibilitetshantering".
 
 ## Resurser
 

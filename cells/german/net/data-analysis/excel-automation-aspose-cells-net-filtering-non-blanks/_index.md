@@ -108,16 +108,21 @@ Sie beherrschen die Grundlagen der Verwendung von Aspose.Cells für .NET zur Aut
 **Handlungsaufforderung:** Versuchen Sie, diese Lösung noch heute zu implementieren, um die Produktivität und Genauigkeit zu steigern!
 
 ## FAQ-Bereich
-1. **Beste Möglichkeit, große Excel-Dateien mit Aspose.Cells zu verarbeiten?**
-   - Verwenden Sie effiziente Speicherverwaltungstechniken, beispielsweise das sofortige Entsorgen von Objekten.
-2. **Kann ich Autofilter gleichzeitig auf mehrere Spalten anwenden?**
-   - Ja, geben Sie in Ihrem Code die Indizes für verschiedene Spalten an.
-3. **Wie behandle ich Ausnahmen mit Aspose.Cells?**
-   - Implementieren Sie Try-Catch-Blöcke, um Fehler bei Dateivorgängen oder Datenmanipulationen ordnungsgemäß zu verwalten.
-4. **Ist es möglich, Aspose.Cells ohne Lizenz zu verwenden?**
-   - Dies ist zwar möglich, allerdings weist die Testversion Einschränkungen auf, beispielsweise Wasserzeichen in den Ausgabedateien.
-5. **Kann ich neben dem Filtern auch andere Aufgaben in Excel automatisieren?**
-   - Absolut! Aspose.Cells bietet umfangreiche Funktionen zum programmgesteuerten Lesen, Schreiben und Bearbeiten von Excel-Daten.
+
+**Beste Möglichkeit, große Excel-Dateien mit Aspose.Cells zu verarbeiten?**  
+Verwenden Sie effiziente Speicherverwaltungstechniken, beispielsweise das sofortige Entsorgen von Objekten.
+
+**Kann ich Autofilter gleichzeitig auf mehrere Spalten anwenden?**  
+Ja, geben Sie in Ihrem Code die Indizes für verschiedene Spalten an.
+
+**Wie behandle ich Ausnahmen mit Aspose.Cells?**  
+Implementieren Sie Try-Catch-Blöcke, um Fehler bei Dateivorgängen oder Datenmanipulationen ordnungsgemäß zu verwalten.
+
+**Ist es möglich, Aspose.Cells ohne Lizenz zu verwenden?**  
+Dies ist zwar möglich, allerdings weist die Testversion Einschränkungen auf, beispielsweise Wasserzeichen in den Ausgabedateien.
+
+**Kann ich neben dem Filtern auch andere Aufgaben in Excel automatisieren?**  
+Absolut! Aspose.Cells bietet umfangreiche Funktionen zum programmgesteuerten Lesen, Schreiben und Bearbeiten von Excel-Daten.
 
 ## Ressourcen
 - [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/)

@@ -146,16 +146,20 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara menghapus panel dari l
 
 ## GYIK szekció
 
-1. **Hogyan telepíthetem az Aspose.Cells for .NET-et?**
-   - Gunakan perintah .NET CLI `dotnet add package Aspose.Cells` atau Konsol Manajer Paket dengan `Install-Package Aspose.Cells`.
-2. **Bisakah saya menghapus panel dari beberapa lembar kerja sekaligus?**
-   - Ya, ulangi setiap lembar kerja menggunakan `Workbook.Worksheets` dan terapkan `RemoveSplit()` untuk masing-masing.
-3. **Bagaimana jika berkas Excel saya dilindungi kata sandi?**
-   - Anda perlu memberikan kata sandi saat memuat buku kerja: `new Workbook("path", new LoadOptions { Password = "yourpassword" });`.
-4. **Hogyan kezelhetek nagy adathalmazokat hatékonyan az Aspose.Cells segítségével?**
-   - Optimalkan kode Anda dengan mengelola penggunaan memori, pemrosesan data batch, dan meminimalkan operasi file.
-5. **Apakah ada cara untuk mengotomatiskan penghapusan panel di beberapa file?**
-   - Ya, terapkan loop di aplikasi C# Anda yang mengulangi direktori file Excel, menerapkan `RemoveSplit()` metode untuk masing-masing.
+**Hogyan telepíthetem az Aspose.Cells for .NET-et?**  
+Gunakan perintah .NET CLI `dotnet add package Aspose.Cells` atau Konsol Manajer Paket dengan `Install-Package Aspose.Cells`.
+
+**Bisakah saya menghapus panel dari beberapa lembar kerja sekaligus?**  
+Ya, ulangi setiap lembar kerja menggunakan `Workbook.Worksheets` dan terapkan `RemoveSplit()` untuk masing-masing.
+
+**Bagaimana jika berkas Excel saya dilindungi kata sandi?**  
+Anda perlu memberikan kata sandi saat memuat buku kerja: `new Workbook("path", new LoadOptions { Password = "yourpassword" });`.
+
+**Hogyan kezelhetek nagy adathalmazokat hatékonyan az Aspose.Cells segítségével?**  
+Optimalkan kode Anda dengan mengelola penggunaan memori, pemrosesan data batch, dan meminimalkan operasi file.
+
+**Apakah ada cara untuk mengotomatiskan penghapusan panel di beberapa file?**  
+Ya, terapkan loop di aplikasi C# Anda yang mengulangi direktori file Excel, menerapkan `RemoveSplit()` metode untuk masing-masing.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

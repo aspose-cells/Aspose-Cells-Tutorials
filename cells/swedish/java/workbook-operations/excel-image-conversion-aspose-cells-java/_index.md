@@ -114,16 +114,21 @@ Med Aspose.Cells för Java är det enkelt att konvertera Excel-kalkylblad till b
 **Nästa steg:** Försök att implementera ytterligare funktioner som batchbearbetning av flera ark eller anpassa utdataformat för att utöka projektets funktionalitet.
 
 ## FAQ-sektion
-1. **Vad är Aspose.Cells för Java?**
-   - Det är ett bibliotek som låter dig hantera och konvertera Excel-filer i Java-applikationer.
-2. **Hur hanterar jag stora Excel-filer med Aspose.Cells?**
-   - Optimera minnesanvändningen genom att hantera objektlivscykler och använda streaming-API:er om sådana finns.
-3. **Kan jag anpassa bilddimensioner när jag konverterar ark till bilder?**
-   - Ja, justera renderingsalternativen eller efterbehandlingsbilderna efter behov för specifika dimensionskrav.
-4. **Vilka är några vanliga fel vid konvertering?**
-   - Se till att sökvägarna är korrekta och kontrollera att det finns tillräckliga behörigheter för kataloger som är involverade i läsning/skrivning av filer.
-5. **Hur kan jag förbättra bildkvaliteten?**
-   - Öka DPI-inställningarna i `ImageOrPrintOptions` men var uppmärksam på prestandaavvägningar.
+
+**Vad är Aspose.Cells för Java?**  
+Det är ett bibliotek som låter dig hantera och konvertera Excel-filer i Java-applikationer.
+
+**Hur hanterar jag stora Excel-filer med Aspose.Cells?**  
+Optimera minnesanvändningen genom att hantera objektlivscykler och använda streaming-API:er om sådana finns.
+
+**Kan jag anpassa bilddimensioner när jag konverterar ark till bilder?**  
+Ja, justera renderingsalternativen eller efterbehandlingsbilderna efter behov för specifika dimensionskrav.
+
+**Vilka är några vanliga fel vid konvertering?**  
+Se till att sökvägarna är korrekta och kontrollera att det finns tillräckliga behörigheter för kataloger som är involverade i läsning/skrivning av filer.
+
+**Hur kan jag förbättra bildkvaliteten?**  
+Öka DPI-inställningarna i `ImageOrPrintOptions` men var uppmärksam på prestandaavvägningar.
 
 ## Resurser
 - [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/java/)

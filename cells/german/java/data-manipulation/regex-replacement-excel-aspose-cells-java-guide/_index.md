@@ -146,16 +146,20 @@ Erwägen Sie die Erkundung weiterer Funktionen von Aspose.Cells, wie etwa Datenv
 
 ## FAQ-Bereich
 
-1. **Wie konfiguriere ich Regex-Optionen für die Groß-/Kleinschreibung?**
-   - Verwenden `replace.setCaseSensitive(true);` um Groß- und Kleinschreibung berücksichtigende Ersetzungen zu ermöglichen.
-2. **Kann ich Text über mehrere Blätter einer Arbeitsmappe hinweg ersetzen?**
-   - Ja, der bereitgestellte Codeausschnitt ersetzt Text in allen zugänglichen Zellen der gesamten Arbeitsmappe.
-3. **Was passiert, wenn mein Regex-Muster nicht wie erwartet funktioniert?**
-   - Überprüfen Sie Ihre Mustersyntax noch einmal und stellen Sie sicher, dass sie für die Regex-Engine von Java korrekt maskiert ist.
-4. **Wo finde ich zusätzliche Ressourcen zu Aspose.Cells?**
-   - Besuchen [Aspose-Dokumentation](https://reference.aspose.com/cells/java/) für umfassende Anleitungen und Beispiele.
-5. **Gibt es eine Möglichkeit, meine Implementierung zu testen, ohne eine Lizenz zu erwerben?**
-   - Ja, starten Sie mit der kostenlosen Testversion unter [Kostenlose Testversion](https://releases.aspose.com/cells/java/).
+**Wie konfiguriere ich Regex-Optionen für die Groß-/Kleinschreibung?**  
+Verwenden `replace.setCaseSensitive(true);` um Groß- und Kleinschreibung berücksichtigende Ersetzungen zu ermöglichen.
+
+**Kann ich Text über mehrere Blätter einer Arbeitsmappe hinweg ersetzen?**  
+Ja, der bereitgestellte Codeausschnitt ersetzt Text in allen zugänglichen Zellen der gesamten Arbeitsmappe.
+
+**Was passiert, wenn mein Regex-Muster nicht wie erwartet funktioniert?**  
+Überprüfen Sie Ihre Mustersyntax noch einmal und stellen Sie sicher, dass sie für die Regex-Engine von Java korrekt maskiert ist.
+
+**Wo finde ich zusätzliche Ressourcen zu Aspose.Cells?**  
+Besuchen [Aspose-Dokumentation](https://reference.aspose.com/cells/java/) für umfassende Anleitungen und Beispiele.
+
+**Gibt es eine Möglichkeit, meine Implementierung zu testen, ohne eine Lizenz zu erwerben?**  
+Ja, starten Sie mit der kostenlosen Testversion unter [Kostenlose Testversion](https://releases.aspose.com/cells/java/).
 
 ## Ressourcen
 - Dokumentation: [Aspose.Cells Java-Dokumentation](https://reference.aspose.com/cells/java/)

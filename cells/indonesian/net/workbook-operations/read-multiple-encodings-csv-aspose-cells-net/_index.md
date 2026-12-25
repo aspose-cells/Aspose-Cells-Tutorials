@@ -175,20 +175,20 @@ Ennek további fejlesztéséhez érdemes lehet az Aspose.Cells egyéb funkcióit
 
 ## GYIK szekció
 
-1. **Mi van, ha a CSV-fájlom továbbra is kódolási problémákat mutat?**
-   - Győződjön meg arról, hogy a TxtLoadOptions beállítások minden karakterkódolást helyesen azonosítanak és támogatnak.
-   
-2. **Hatékonyan tudok nagy CSV fájlokat feldolgozni az Aspose.Cells segítségével?**
-   - Igen, olyan stratégiák, mint a darabfeldolgozás vagy a memóriahasználat optimalizálása, segíthetnek a nagyobb adathalmazok hatékony kezelésében.
+**Mi van, ha a CSV-fájlom továbbra is kódolási problémákat mutat?**  
+Győződjön meg arról, hogy a TxtLoadOptions beállítások minden karakterkódolást helyesen azonosítanak és támogatnak.
 
-3. **Lehetséges a CSV-n kívül más fájlformátumokat is kezelni?**
-   - Abszolút! Az Aspose.Cells különféle fájltípusokat támogat, beleértve az Excel-munkafüzeteket is, és zökkenőmentesen konvertálhatsz közöttük.
+**Hatékonyan tudok nagy CSV fájlokat feldolgozni az Aspose.Cells segítségével?**  
+Igen, olyan stratégiák, mint a darabfeldolgozás vagy a memóriahasználat optimalizálása, segíthetnek a nagyobb adathalmazok hatékony kezelésében.
 
-4. **Hogyan integrálhatom ezt a megoldást a meglévő adatfolyamatokkal?**
-   - Az Aspose.Cells az ETL folyamat része lehet; győződjön meg arról, hogy az alkalmazás logikája alkalmazkodik a könyvtár zökkenőmentes integrációhoz szükséges képességeihez.
+**Lehetséges a CSV-n kívül más fájlformátumokat is kezelni?**  
+Abszolút! Az Aspose.Cells különféle fájltípusokat támogat, beleértve az Excel-munkafüzeteket is, és zökkenőmentesen konvertálhatsz közöttük.
 
-5. **Milyen gyakori buktatók vannak az Aspose.Cells .NET-hez való használatakor?**
-   - Gyakori problémák közé tartozik a helytelen elérési útkezelés és a megfelelő kódolási beállítások elmulasztása, ami adatvesztéshez vagy hibákhoz vezethet.
+**Hogyan integrálhatom ezt a megoldást a meglévő adatfolyamatokkal?**  
+Az Aspose.Cells az ETL folyamat része lehet; győződjön meg arról, hogy az alkalmazás logikája alkalmazkodik a könyvtár zökkenőmentes integrációhoz szükséges képességeihez.
+
+**Milyen gyakori buktatók vannak az Aspose.Cells .NET-hez való használatakor?**  
+Gyakori problémák közé tartozik a helytelen elérési útkezelés és a megfelelő kódolási beállítások elmulasztása, ami adatvesztéshez vagy hibákhoz vezethet.
 
 ## Erőforrás
 

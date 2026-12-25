@@ -182,16 +182,21 @@ Dengan menerapkan Aspose.Cells untuk Java, Anda dapat mengelola spasi HTML dan m
 Siap untuk membawa proyek Java Anda ke tingkat berikutnya? Cobalah menerapkan solusi ini hari ini dan lihat perbedaan yang dihasilkannya dalam penanganan data Anda!
 
 ## GYIK szekció
-1. **Untuk apa Aspose.Cells for Java digunakan?**
-   - Ini adalah pustaka yang dirancang untuk membuat, memodifikasi, dan mengonversi file Excel dalam aplikasi Java.
-2. **Bagaimana cara menangani buku kerja besar dengan Aspose.Cells?**
-   - Optimalkan penggunaan memori dengan memproses data dalam potongan yang lebih kecil atau meningkatkan ukuran tumpukan JVM.
-3. **Használhatom az Aspose.Cells-t licenc vásárlása nélkül?**
-   - Ya, Anda dapat memulai dengan uji coba gratis untuk menjelajahi fungsinya, tetapi pembelian diperlukan untuk penggunaan komersial jangka panjang.
-4. **Bagaimana cara menghapus spasi yang berlebihan dari HTML menggunakan Java?**
-   - Használat `HtmlLoadOptions` dan mengatur `deleteRedundantSpaces(true)` saat memuat konten HTML Anda ke dalam Buku Kerja Aspose.Cells.
-5. **Apakah pemasangan kolom otomatis mempengaruhi kinerja?**
-   - Penyesuaian otomatis dapat memakan banyak sumber daya untuk kumpulan data besar, jadi gunakanlah dengan bijaksana berdasarkan ukuran data Anda.
+
+**Untuk apa Aspose.Cells for Java digunakan?**  
+Ini adalah pustaka yang dirancang untuk membuat, memodifikasi, dan mengonversi file Excel dalam aplikasi Java.
+
+**Bagaimana cara menangani buku kerja besar dengan Aspose.Cells?**  
+Optimalkan penggunaan memori dengan memproses data dalam potongan yang lebih kecil atau meningkatkan ukuran tumpukan JVM.
+
+**Használhatom az Aspose.Cells-t licenc vásárlása nélkül?**  
+Ya, Anda dapat memulai dengan uji coba gratis untuk menjelajahi fungsinya, tetapi pembelian diperlukan untuk penggunaan komersial jangka panjang.
+
+**Bagaimana cara menghapus spasi yang berlebihan dari HTML menggunakan Java?**  
+Használat `HtmlLoadOptions` dan mengatur `deleteRedundantSpaces(true)` saat memuat konten HTML Anda ke dalam Buku Kerja Aspose.Cells.
+
+**Apakah pemasangan kolom otomatis mempengaruhi kinerja?**  
+Penyesuaian otomatis dapat memakan banyak sumber daya untuk kumpulan data besar, jadi gunakanlah dengan bijaksana berdasarkan ukuran data Anda.
 
 ## Erőforrás
 - [Dokumentasi Java Aspose.Cells](https://reference.aspose.com/cells/java/)

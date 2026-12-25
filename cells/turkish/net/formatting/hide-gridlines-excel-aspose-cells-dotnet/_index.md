@@ -123,16 +123,21 @@ Bu öğreticiyi takip ederek, C# kullanarak Excel sayfalarındaki kılavuz çizg
 **Sonraki Adımlar**:Excel dosyalarınızı daha da geliştirmek için Aspose.Cells'in sunduğu veri işleme veya grafik oluşturma gibi diğer özellikleri deneyin.
 
 ## SSS Bölümü
-1. **Aspose.Cells for .NET nedir?**
-   - Geliştiricilerin Excel dosyalarını C# ve .NET uygulamalarında programlı olarak düzenlemelerine olanak sağlayan bir kütüphanedir.
-2. **Aspose.Cells'i kullanmak için lisansa ihtiyacım var mı?**
-   - Ücretsiz denemeyle başlayabilirsiniz ancak sürekli veya ileri düzey kullanım için lisans gereklidir.
-3. **Projemde Aspose.Cells'i nasıl kurarım?**
-   - Yukarıda gösterildiği gibi .NET CLI veya Paket Yöneticisi Konsolu aracılığıyla yükleyin.
-4. **Tüm sayfalardaki kılavuz çizgilerini aynı anda gizleyebilir miyim?**
-   - Şu anda her çalışma sayfasına ayrı ayrı erişmeniz ve ayarlamanız gerekiyor `IsGridlinesVisible` yanlışa.
-5. **Aspose.Cells'de başka özelleştirme seçenekleri nelerdir?**
-   - Hücreleri biçimlendirebilir, grafikler oluşturabilir, formüller uygulayabilir ve çok daha fazlasını yapabilirsiniz.
+
+**Aspose.Cells for .NET nedir?**  
+Geliştiricilerin Excel dosyalarını C# ve .NET uygulamalarında programlı olarak düzenlemelerine olanak sağlayan bir kütüphanedir.
+
+**Aspose.Cells'i kullanmak için lisansa ihtiyacım var mı?**  
+Ücretsiz denemeyle başlayabilirsiniz ancak sürekli veya ileri düzey kullanım için lisans gereklidir.
+
+**Projemde Aspose.Cells'i nasıl kurarım?**  
+Yukarıda gösterildiği gibi .NET CLI veya Paket Yöneticisi Konsolu aracılığıyla yükleyin.
+
+**Tüm sayfalardaki kılavuz çizgilerini aynı anda gizleyebilir miyim?**  
+Şu anda her çalışma sayfasına ayrı ayrı erişmeniz ve ayarlamanız gerekiyor `IsGridlinesVisible` yanlışa.
+
+**Aspose.Cells'de başka özelleştirme seçenekleri nelerdir?**  
+Hücreleri biçimlendirebilir, grafikler oluşturabilir, formüller uygulayabilir ve çok daha fazlasını yapabilirsiniz.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/cells/net/)

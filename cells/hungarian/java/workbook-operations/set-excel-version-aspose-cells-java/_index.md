@@ -142,16 +142,21 @@ Megtanultad, hogyan állíthatod be a dokumentum verzióját egy Excel fájlban 
 - Fedezze fel az átfogó [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/) további funkciókért.
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells Java-hoz?**
-   - Robusztus függvénytár Excel fájlok Java alkalmazásokban történő kezeléséhez, amely számos formátumot és funkciót támogat.
-2. **Használhatom az Aspose.Cells-t internetkapcsolat nélkül?**
-   - Igen, telepítés után helyben fut a rendszereden.
-3. **Hogyan kezelhetek nagy Excel fájlokat az Aspose.Cells segítségével?**
-   - Optimalizálja a memóriahasználatot az adatok darabokban történő feldolgozásával vagy az újabb verziókban elérhető streamelési API-k használatával.
-4. **Milyen előnyei vannak a dokumentumtulajdonságok, például a verziókezelés beállításának?**
-   - Segít fenntartani a konzisztenciát és a nyomon követhetőséget több dokumentum között, ami különösen hasznos az együttműködésen alapuló projektek esetében.
-5. **Van-e költsége az Aspose.Cells Java-ban való használatának?**
-   - Ingyenes próbaverzió érhető el, de éles használathoz licenc szükséges.
+
+**Mi az Aspose.Cells Java-hoz?**  
+Robusztus függvénytár Excel fájlok Java alkalmazásokban történő kezeléséhez, amely számos formátumot és funkciót támogat.
+
+**Használhatom az Aspose.Cells-t internetkapcsolat nélkül?**  
+Igen, telepítés után helyben fut a rendszereden.
+
+**Hogyan kezelhetek nagy Excel fájlokat az Aspose.Cells segítségével?**  
+Optimalizálja a memóriahasználatot az adatok darabokban történő feldolgozásával vagy az újabb verziókban elérhető streamelési API-k használatával.
+
+**Milyen előnyei vannak a dokumentumtulajdonságok, például a verziókezelés beállításának?**  
+Segít fenntartani a konzisztenciát és a nyomon követhetőséget több dokumentum között, ami különösen hasznos az együttműködésen alapuló projektek esetében.
+
+**Van-e költsége az Aspose.Cells Java-ban való használatának?**  
+Ingyenes próbaverzió érhető el, de éles használathoz licenc szükséges.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

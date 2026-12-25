@@ -134,20 +134,20 @@ Nauczyłeś się otwierać, uzyskiwać dostęp i modyfikować skoroszyty program
 
 ## Sekcja FAQ
 
-1. **P: Jak ustawić kolory zakładek dla wielu arkuszy kalkulacyjnych?**
-   - A: Przejrzyj pętlę `Worksheets` kolekcję i stosować kolory indywidualnie, używając ich indeksu lub nazwy.
+**Jak ustawić kolory zakładek dla wielu arkuszy kalkulacyjnych?**  
+Przejrzyj pętlę `Worksheets` kolekcję i stosować kolory indywidualnie, używając ich indeksu lub nazwy.
 
-2. **P: Czy mogę użyć dowolnego koloru, czy są jakieś ograniczenia?**
-   - A: Możesz użyć dowolnego koloru dostępnego w `System.Drawing.Color`ale upewnij się, że dobrze kontrastuje, by było czytelne.
+**Czy mogę użyć dowolnego koloru, czy są jakieś ograniczenia?**  
+Możesz użyć dowolnego koloru dostępnego w `System.Drawing.Color`ale upewnij się, że dobrze kontrastuje, by było czytelne.
 
-3. **P: Co zrobić, jeśli mój plik Excel jest chroniony hasłem?**
-   - A: Przed wykonaniem operacji należy otworzyć skoroszyt za pomocą metod deszyfrowania Aspose.Cells.
+**Co zrobić, jeśli mój plik Excel jest chroniony hasłem?**  
+Przed wykonaniem operacji należy otworzyć skoroszyt za pomocą metod deszyfrowania Aspose.Cells.
 
-4. **P: Jak wydajnie obsługiwać duże pliki Excela?**
-   - A: Wczytuj tylko niezbędne arkusze kalkulacyjne i szybko pozbywaj się obiektów, aby efektywnie zarządzać wykorzystaniem pamięci.
+**Jak wydajnie obsługiwać duże pliki Excela?**  
+Wczytuj tylko niezbędne arkusze kalkulacyjne i szybko pozbywaj się obiektów, aby efektywnie zarządzać wykorzystaniem pamięci.
 
-5. **P: Czy istnieją alternatywy dla ręcznego ustawiania kolorów zakładek?**
-   - O: Mimo że Aspose.Cells nie automatyzuje tej operacji, możesz skonfigurować skrypt, który określi ustawienia kolorów na podstawie określonych kryteriów lub metadanych w skoroszycie.
+**Czy istnieją alternatywy dla ręcznego ustawiania kolorów zakładek?**  
+Mimo że Aspose.Cells nie automatyzuje tej operacji, możesz skonfigurować skrypt, który określi ustawienia kolorów na podstawie określonych kryteriów lub metadanych w skoroszycie.
 
 ## Zasoby
 - **Dokumentacja:** [Aspose.Cells dla .NET Odniesienie](https://reference.aspose.com/cells/net/)

@@ -146,20 +146,20 @@ Készen állsz alkalmazni ezeket a technikákat? Vágj bele magabiztosan a proje
 
 ## GYIK szekció
 
-1. **Mi a különbség a ... és ... között? `setColumnWidth` és `setViewColumnWidthPixel` az Aspose.Cells-ben?**
-   - `setColumnWidth` karakterek alapján állítja be a szélességet, miközben `setViewColumnWidthPixel` egy adott pixelértékre állítja be.
+**Mi a különbség a ... és ... között? `setColumnWidth` és `setViewColumnWidthPixel` az Aspose.Cells-ben?**  
+`setColumnWidth` karakterek alapján állítja be a szélességet, miközben `setViewColumnWidthPixel` egy adott pixelértékre állítja be.
 
-2. **Beállíthatom egyszerre több oszlop szélességét?**
-   - Igen, ismételje meg a kívánt oszlopokat, és alkalmazza `setViewColumnWidthPixel` egyenként, vagy tömeges műveleteket használjon, ha az újabb verziókban elérhetők.
+**Beállíthatom egyszerre több oszlop szélességét?**  
+Igen, ismételje meg a kívánt oszlopokat, és alkalmazza `setViewColumnWidthPixel` egyenként, vagy tömeges műveleteket használjon, ha az újabb verziókban elérhetők.
 
-3. **Hogyan kezelhetem a kivételeket fájlok Aspose.Cells-szel történő mentése közben?**
-   - A mentési műveletet egy try-catch blokkba kell csomagolni az IOExceptions hatékony kezelése érdekében.
+**Hogyan kezelhetem a kivételeket fájlok Aspose.Cells-szel történő mentése közben?**  
+A mentési műveletet egy try-catch blokkba kell csomagolni az IOExceptions hatékony kezelése érdekében.
 
-4. **Mi a maximális oszlopszélesség, amit pixelek használatával beállíthatok?**
-   - Nincs explicit korlátozás, de ügyeljen az olvashatóság megőrzésére és a nagyon nagy szélességű fájlok teljesítményproblémáinak elkerülésére.
+**Mi a maximális oszlopszélesség, amit pixelek használatával beállíthatok?**  
+Nincs explicit korlátozás, de ügyeljen az olvashatóság megőrzésére és a nagyon nagy szélességű fájlok teljesítményproblémáinak elkerülésére.
 
-5. **Használhatom az Aspose.Cells-t Java-ban webes alkalmazásokban?**
-   - Igen, integráld az Aspose.Cells-t a szerveroldali logikádba, hogy Excel-fájlokat dolgozhass fel egy webes alkalmazáskörnyezetben.
+**Használhatom az Aspose.Cells-t Java-ban webes alkalmazásokban?**  
+Igen, integráld az Aspose.Cells-t a szerveroldali logikádba, hogy Excel-fájlokat dolgozhass fel egy webes alkalmazáskörnyezetben.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

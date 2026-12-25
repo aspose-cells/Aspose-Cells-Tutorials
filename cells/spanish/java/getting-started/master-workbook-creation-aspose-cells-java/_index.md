@@ -184,20 +184,20 @@ En este tutorial, hemos explorado la creación de un libro de trabajo con Aspose
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué versiones de Java son compatibles con Aspose.Cells?**
-   - Aspose.Cells es compatible con Java 8 y superior.
-   
-2. **¿Puedo utilizar Aspose.Cells en proyectos comerciales?**
-   - Sí, pero necesitarás comprar una licencia para uso comercial.
+**¿Qué versiones de Java son compatibles con Aspose.Cells?**  
+Aspose.Cells es compatible con Java 8 y superior.
 
-3. **¿Cómo puedo manejar archivos grandes de Excel de manera eficiente?**
-   - Utilice las funciones de transmisión de Aspose para administrar grandes conjuntos de datos sin cargarlos completamente en la memoria.
+**¿Puedo utilizar Aspose.Cells en proyectos comerciales?**  
+Sí, pero necesitarás comprar una licencia para uso comercial.
 
-4. **¿Es posible aplicar formato condicional utilizando Aspose.Cells?**
-   - Sí, Aspose.Cells admite varias opciones de estilo, incluido el formato condicional.
-   
-5. **¿Puede Aspose.Cells generar gráficos en archivos Excel?**
-   - ¡Por supuesto! Ofrece soporte completo para crear y personalizar gráficos.
+**¿Cómo puedo manejar archivos grandes de Excel de manera eficiente?**  
+Utilice las funciones de transmisión de Aspose para administrar grandes conjuntos de datos sin cargarlos completamente en la memoria.
+
+**¿Es posible aplicar formato condicional utilizando Aspose.Cells?**  
+Sí, Aspose.Cells admite varias opciones de estilo, incluido el formato condicional.
+
+**¿Puede Aspose.Cells generar gráficos en archivos Excel?**  
+¡Por supuesto! Ofrece soporte completo para crear y personalizar gráficos.
 
 ## Recursos
 

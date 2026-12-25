@@ -126,16 +126,20 @@ Aprendió a personalizar las formas de las etiquetas de datos en gráficos de Ex
 
 ## Sección de preguntas frecuentes (H2)
 
-1. **¿Qué es Aspose.Cells para .NET?**
-   - Una biblioteca para manipular archivos de Excel sin necesidad de Microsoft Office.
-2. **¿Puedo utilizar Aspose.Cells con otros lenguajes de programación?**
-   - Sí, es compatible con Java, C++ y Python, entre otros.
-3. **¿Cómo puedo manejar archivos grandes de Excel de manera eficiente?**
-   - Utilice métodos optimizados para una gestión eficaz de la memoria.
-4. **¿Existe soporte para la personalización de gráficos más allá de las etiquetas de datos?**
-   - ¡Por supuesto! Explora las distintas opciones de formato de gráficos disponibles en Aspose.Cells.
-5. **¿Dónde puedo encontrar más ejemplos del uso de Aspose.Cells?**
-   - Visita el [Documentación de Aspose](https://reference.aspose.com/cells/net/) y explorar proyectos de muestra en su repositorio de GitHub.
+**¿Qué es Aspose.Cells para .NET?**  
+Una biblioteca para manipular archivos de Excel sin necesidad de Microsoft Office.
+
+**¿Puedo utilizar Aspose.Cells con otros lenguajes de programación?**  
+Sí, es compatible con Java, C++ y Python, entre otros.
+
+**¿Cómo puedo manejar archivos grandes de Excel de manera eficiente?**  
+Utilice métodos optimizados para una gestión eficaz de la memoria.
+
+**¿Existe soporte para la personalización de gráficos más allá de las etiquetas de datos?**  
+¡Por supuesto! Explora las distintas opciones de formato de gráficos disponibles en Aspose.Cells.
+
+**¿Dónde puedo encontrar más ejemplos del uso de Aspose.Cells?**  
+Visita el [Documentación de Aspose](https://reference.aspose.com/cells/net/) y explorar proyectos de muestra en su repositorio de GitHub.
 
 ## Recursos
 - **Documentación**:Obtenga más información en [Referencia de Aspose.Cells .NET](https://reference.aspose.com/cells/net/).

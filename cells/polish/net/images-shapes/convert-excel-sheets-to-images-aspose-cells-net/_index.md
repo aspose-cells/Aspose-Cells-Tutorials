@@ -165,16 +165,20 @@ Eksperymentuj z różnymi `ImageOrPrintOptions` ustawienia lub zintegrować tę 
 
 ## Sekcja FAQ
 
-1. **Czy mogę używać Aspose.Cells dla .NET w projektach komercyjnych?**
-   Tak, ale będziesz musiał kupić licencję. Możesz zacząć od tymczasowej licencji do oceny.
-2. **Jakie formaty obrazów są obsługiwane przez Aspose.Cells?**
-   JPEG, PNG, BMP i inne. Sprawdź `ImageType` Więcej szczegółów w zakładce nieruchomość.
-3. **Jak wydajnie obsługiwać duże pliki Excela?**
-   Rozważ przetwarzanie danych w blokach lub skorzystanie z operacji asynchronicznych, aby efektywnie zarządzać wykorzystaniem pamięci.
-4. **Czy tą metodą można konwertować wiele arkuszy jednocześnie?**
-   Tak, można przejść przez wszystkie arkusze w skoroszycie i zastosować ten sam proces renderowania.
-5. **Jakie są najczęstsze wskazówki dotyczące rozwiązywania problemów z Aspose.Cells .NET?**
-   Upewnij się, że wersja Twojej biblioteki jest aktualna i sprawdź, czy ścieżki plików są poprawnie określone.
+**Czy mogę używać Aspose.Cells dla .NET w projektach komercyjnych?**  
+Tak, ale będziesz musiał kupić licencję. Możesz zacząć od tymczasowej licencji do oceny.
+
+**Jakie formaty obrazów są obsługiwane przez Aspose.Cells?**  
+JPEG, PNG, BMP i inne. Sprawdź `ImageType` Więcej szczegółów w zakładce nieruchomość.
+
+**Jak wydajnie obsługiwać duże pliki Excela?**  
+Rozważ przetwarzanie danych w blokach lub skorzystanie z operacji asynchronicznych, aby efektywnie zarządzać wykorzystaniem pamięci.
+
+**Czy tą metodą można konwertować wiele arkuszy jednocześnie?**  
+Tak, można przejść przez wszystkie arkusze w skoroszycie i zastosować ten sam proces renderowania.
+
+**Jakie są najczęstsze wskazówki dotyczące rozwiązywania problemów z Aspose.Cells .NET?**  
+Upewnij się, że wersja Twojej biblioteki jest aktualna i sprawdź, czy ścieżki plików są poprawnie określone.
 
 ## Zasoby
 - [Dokumentacja Aspose](https://reference.aspose.com/cells/net/)

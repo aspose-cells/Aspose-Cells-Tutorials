@@ -118,16 +118,21 @@ Du har nu bemästrat hur man effektivt kopierar en enda kolumn över flera kolum
 Nästa steg kan innefatta att utforska mer avancerade funktioner i Aspose.Cells eller integrera denna funktionalitet i större applikationer. Överväg att testa olika användningsfall för att fullt ut utnyttja kraften i programmatisk Excel-hantering med Aspose.Cells.
 
 ## FAQ-sektion
-1. **Kan jag kopiera flera kolumner samtidigt?**
-   - Ja, du kan gå igenom en rad källindex och tillämpa `copyColumn` i varje iteration.
-2. **Vad händer om mitt kalkylbladsnamn är annorlunda?**
-   - Ersätta `"Columns"` med ditt specifika arknamn när du öppnar `Cells` samling.
-3. **Hur hanterar jag stora Excel-filer effektivt?**
-   - Optimera minnesanvändningen genom att bearbeta data i bitar och säkerställa tillräckligt med JVM-heaputrymme.
-4. **Är Aspose.Cells Java kompatibelt med nyare versioner av Excel?**
-   - Ja, den stöder ett brett utbud av Excel-filformat, inklusive de senaste versionerna.
-5. **Hur kan jag få support för Aspose.Cells?**
-   - Besök [Aspose Supportforum](https://forum.aspose.com/c/cells/9) för hjälp från samhället och supportteamet.
+
+**Kan jag kopiera flera kolumner samtidigt?**  
+Ja, du kan gå igenom en rad källindex och tillämpa `copyColumn` i varje iteration.
+
+**Vad händer om mitt kalkylbladsnamn är annorlunda?**  
+Ersätta `"Columns"` med ditt specifika arknamn när du öppnar `Cells` samling.
+
+**Hur hanterar jag stora Excel-filer effektivt?**  
+Optimera minnesanvändningen genom att bearbeta data i bitar och säkerställa tillräckligt med JVM-heaputrymme.
+
+**Är Aspose.Cells Java kompatibelt med nyare versioner av Excel?**  
+Ja, den stöder ett brett utbud av Excel-filformat, inklusive de senaste versionerna.
+
+**Hur kan jag få support för Aspose.Cells?**  
+Besök [Aspose Supportforum](https://forum.aspose.com/c/cells/9) för hjälp från samhället och supportteamet.
 
 ## Resurser
 - Dokumentation: [Aspose.Cells Java-referens](https://reference.aspose.com/cells/java/)

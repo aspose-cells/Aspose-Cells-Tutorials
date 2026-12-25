@@ -135,16 +135,21 @@ Siguiendo este tutorial, aprendió a cargar libros de Excel con configuraciones 
 ¿Listo para poner en práctica tus nuevos conocimientos? ¡Sumérgete en Aspose.Cells y descubre cómo puede transformar tu experiencia con Excel!
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.Cells para .NET?**
-   - Una potente biblioteca que permite a los desarrolladores trabajar con archivos de Excel mediante programación sin necesidad de tener instalado Microsoft Office.
-2. **¿Cómo aplico una licencia temporal en mi proyecto?**
-   - Siga las instrucciones en el [Sitio web de Aspose](https://purchase.aspose.com/temporary-license/) para obtener y solicitar un expediente de licencia temporal.
-3. **¿Puede Aspose.Cells trabajar con archivos grandes de Excel de manera eficiente?**
-   - Sí, está diseñado para un alto rendimiento, pero asegúrese siempre de administrar la memoria de manera efectiva desechando objetos cuando no sean necesarios.
-4. **¿Cuáles son los principales beneficios de utilizar las propiedades PageSetup en Aspose.Cells?**
-   - Permiten un control preciso sobre cómo se ven los documentos cuando se imprimen o se visualizan en pantalla, lo que los hace ideales para informes y presentaciones profesionales.
-5. **¿Cómo puedo optimizar el uso de recursos mientras trabajo con Aspose.Cells?**
-   - Utilice técnicas de administración de memoria, cargue sólo los libros esenciales y acceda a las propiedades de forma estratégica para minimizar la sobrecarga.
+
+**¿Qué es Aspose.Cells para .NET?**  
+Una potente biblioteca que permite a los desarrolladores trabajar con archivos de Excel mediante programación sin necesidad de tener instalado Microsoft Office.
+
+**¿Cómo aplico una licencia temporal en mi proyecto?**  
+Siga las instrucciones en el [Sitio web de Aspose](https://purchase.aspose.com/temporary-license/) para obtener y solicitar un expediente de licencia temporal.
+
+**¿Puede Aspose.Cells trabajar con archivos grandes de Excel de manera eficiente?**  
+Sí, está diseñado para un alto rendimiento, pero asegúrese siempre de administrar la memoria de manera efectiva desechando objetos cuando no sean necesarios.
+
+**¿Cuáles son los principales beneficios de utilizar las propiedades PageSetup en Aspose.Cells?**  
+Permiten un control preciso sobre cómo se ven los documentos cuando se imprimen o se visualizan en pantalla, lo que los hace ideales para informes y presentaciones profesionales.
+
+**¿Cómo puedo optimizar el uso de recursos mientras trabajo con Aspose.Cells?**  
+Utilice técnicas de administración de memoria, cargue sólo los libros esenciales y acceda a las propiedades de forma estratégica para minimizar la sobrecarga.
 
 ## Recursos
 - [Documentación de Aspose.Cells](https://reference.aspose.com/cells/net/)

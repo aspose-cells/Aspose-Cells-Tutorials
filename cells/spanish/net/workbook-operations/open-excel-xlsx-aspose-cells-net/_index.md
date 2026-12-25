@@ -137,20 +137,20 @@ Ya aprendió a abrir y manipular archivos XLSX de Microsoft Excel 2007 con Aspos
 
 ## Sección de preguntas frecuentes
 
-1. **¿Puedo utilizar Aspose.Cells gratis?**
-   - Sí, hay una versión de prueba gratuita disponible. [aquí](https://releases.aspose.com/cells/net/).
+**¿Puedo utilizar Aspose.Cells gratis?**  
+Sí, hay una versión de prueba gratuita disponible. [aquí](https://releases.aspose.com/cells/net/).
 
-2. **¿Qué formatos puede manejar Aspose.Cells además de XLSX?**
-   - Admite varios formatos, incluidos CSV, PDF y más.
+**¿Qué formatos puede manejar Aspose.Cells además de XLSX?**  
+Admite varios formatos, incluidos CSV, PDF y más.
 
-3. **¿Aspose.Cells es compatible con todas las versiones .NET?**
-   - Sí, es compatible con .NET Framework y .NET Core.
+**¿Aspose.Cells es compatible con todas las versiones .NET?**  
+Sí, es compatible con .NET Framework y .NET Core.
 
-4. **¿Cómo puedo solucionar errores de carga de archivos en Aspose.Cells?**
-   - Asegúrese de que la ruta del archivo sea correcta, verifique si hay funciones no compatibles en sus archivos de Excel y verifique que tenga los permisos adecuados para acceder al archivo.
+**¿Cómo puedo solucionar errores de carga de archivos en Aspose.Cells?**  
+Asegúrese de que la ruta del archivo sea correcta, verifique si hay funciones no compatibles en sus archivos de Excel y verifique que tenga los permisos adecuados para acceder al archivo.
 
-5. **¿Cuáles son algunas características avanzadas de Aspose.Cells?**
-   - Incluye funcionalidades como creación de gráficos, cálculo de fórmulas y validación de datos.
+**¿Cuáles son algunas características avanzadas de Aspose.Cells?**  
+Incluye funcionalidades como creación de gráficos, cálculo de fórmulas y validación de datos.
 
 ## Recursos
 

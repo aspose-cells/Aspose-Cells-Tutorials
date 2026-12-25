@@ -170,20 +170,20 @@ Zu den nächsten Schritten gehören das Experimentieren mit verschiedenen Dateit
 
 ## FAQ-Bereich (H2)
 
-1. **Wie gehe ich mit falschen Passwörtern um?**
-   - Verwenden Sie Ausnahmebehandlung um die `detectFileFormat` Methode zur ordnungsgemäßen Fehlerverwaltung.
+**Wie gehe ich mit falschen Passwörtern um?**  
+Verwenden Sie Ausnahmebehandlung um die `detectFileFormat` Methode zur ordnungsgemäßen Fehlerverwaltung.
 
-2. **Kann Aspose.Cells alle Dateiformate erkennen?**
-   - Es werden zahlreiche Formate unterstützt. Prüfen Sie jedoch immer, ob Updates oder die Dokumentation etwaige Einschränkungen enthält.
+**Kann Aspose.Cells alle Dateiformate erkennen?**  
+Es werden zahlreiche Formate unterstützt. Prüfen Sie jedoch immer, ob Updates oder die Dokumentation etwaige Einschränkungen enthält.
 
-3. **Wie lassen sich große Dateien mit Aspose.Cells am besten verwalten?**
-   - Verarbeiten Sie Dateien in Blöcken und nutzen Sie effiziente Speicherverwaltungstechniken.
+**Wie lassen sich große Dateien mit Aspose.Cells am besten verwalten?**  
+Verarbeiten Sie Dateien in Blöcken und nutzen Sie effiziente Speicherverwaltungstechniken.
 
-4. **Ist es möglich, diesen Prozess für mehrere Dateien zu automatisieren?**
-   - Ja, indem Sie über ein Dateiverzeichnis iterieren und die Erkennungslogik programmgesteuert anwenden.
+**Ist es möglich, diesen Prozess für mehrere Dateien zu automatisieren?**  
+Ja, indem Sie über ein Dateiverzeichnis iterieren und die Erkennungslogik programmgesteuert anwenden.
 
-5. **Was ist, wenn ich Unterstützung für zusätzliche Dateiformate benötige?**
-   - Entdecken Sie die anderen Bibliotheken von Aspose oder wenden Sie sich an deren [Support-Forum](https://forum.aspose.com/c/cells/9) zur Orientierung.
+**Was ist, wenn ich Unterstützung für zusätzliche Dateiformate benötige?**  
+Entdecken Sie die anderen Bibliotheken von Aspose oder wenden Sie sich an deren [Support-Forum](https://forum.aspose.com/c/cells/9) zur Orientierung.
 
 ## Ressourcen
 

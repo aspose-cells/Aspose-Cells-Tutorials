@@ -131,16 +131,21 @@ Ezzel az oktatóanyaggal megtanultad, hogyan szabhatod testre az Excel témákat
 
 ## GYIK szekció
 ### Gyakori kérdések
-1. **Legfeljebb hány színt használhatok egy egyéni témában?**
-   - Egy téma legfeljebb 12 adott színt használhat, az Excel témastruktúrája által meghatározottak szerint.
-2. **Alkalmazhatok témákat több munkalapra egy Excel-fájlon belül?**
-   - Igen, a munkafüzet összes munkalapján definiálhat és alkalmazhat témákat.
-3. **Hogyan frissíthetek egy meglévő témát új színekkel?**
-   - Definiálja újra a színskáláját, és hívja meg a `CustomTheme` újra a munkafüzetedben.
-4. **Vannak-e korlátozások az Aspose.Cells for .NET használatára vonatkozóan?**
-   - Bár nagy teljesítményű, a teljesítmény a rendszer erőforrásaitól és a fájlok összetettségétől függően változhat.
-5. **Hol kaphatok támogatást, ha problémákba ütközöm?**
-   - Látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9) segítségért.
+
+**Legfeljebb hány színt használhatok egy egyéni témában?**  
+Egy téma legfeljebb 12 adott színt használhat, az Excel témastruktúrája által meghatározottak szerint.
+
+**Alkalmazhatok témákat több munkalapra egy Excel-fájlon belül?**  
+Igen, a munkafüzet összes munkalapján definiálhat és alkalmazhat témákat.
+
+**Hogyan frissíthetek egy meglévő témát új színekkel?**  
+Definiálja újra a színskáláját, és hívja meg a `CustomTheme` újra a munkafüzetedben.
+
+**Vannak-e korlátozások az Aspose.Cells for .NET használatára vonatkozóan?**  
+Bár nagy teljesítményű, a teljesítmény a rendszer erőforrásaitól és a fájlok összetettségétől függően változhat.
+
+**Hol kaphatok támogatást, ha problémákba ütközöm?**  
+Látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9) segítségért.
 
 ## Erőforrás
 - **Dokumentáció:** Részletes útmutatók megtekintése itt: [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

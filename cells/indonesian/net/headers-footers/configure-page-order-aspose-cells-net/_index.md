@@ -139,16 +139,20 @@ Cobalah menerapkan solusi ini di proyek Anda berikutnya dan buka potensi baru un
 
 ## GYIK szekció
 
-1. **Hogyan telepíthetem az Aspose.Cells for .NET-et?**
-   - Instal melalui NuGet menggunakan perintah yang disediakan.
-2. **Dapatkah saya menyesuaikan pengaturan cetak di luar urutan halaman?**
-   - Ya, Aspose.Cells menawarkan opsi penyesuaian yang luas termasuk margin, orientasi, dan penskalaan.
-3. **Apa saja masalah umum saat mengatur urutan halaman?**
-   - Pastikan jalur berkas dan instalasi pustaka yang benar untuk mencegah kesalahan.
-4. **Apakah ada dampak kinerja menggunakan Aspose.Cells untuk file besar?**
-   - Manajemen sumber daya yang tepat dapat meminimalkan potensi dampak kinerja.
-5. **Di mana saya dapat menemukan lebih banyak sumber daya tentang fitur Aspose.Cells?**
-   - Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/net/) részletes útmutatókért és API-referenciákért.
+**Hogyan telepíthetem az Aspose.Cells for .NET-et?**  
+Instal melalui NuGet menggunakan perintah yang disediakan.
+
+**Dapatkah saya menyesuaikan pengaturan cetak di luar urutan halaman?**  
+Ya, Aspose.Cells menawarkan opsi penyesuaian yang luas termasuk margin, orientasi, dan penskalaan.
+
+**Apa saja masalah umum saat mengatur urutan halaman?**  
+Pastikan jalur berkas dan instalasi pustaka yang benar untuk mencegah kesalahan.
+
+**Apakah ada dampak kinerja menggunakan Aspose.Cells untuk file besar?**  
+Manajemen sumber daya yang tepat dapat meminimalkan potensi dampak kinerja.
+
+**Di mana saya dapat menemukan lebih banyak sumber daya tentang fitur Aspose.Cells?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/net/) részletes útmutatókért és API-referenciákért.
 
 ## Erőforrás
 - **Dokumentáció**: [Jelajahi Dokumen Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

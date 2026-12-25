@@ -186,20 +186,20 @@ Explore further functionalities of Aspose.Cells by diving into its extensive doc
 
 ## FAQ Section
 
-1. **How do I install Aspose.Cells for Java?**
-   - Use Maven or Gradle as shown above to add the dependency to your project.
+**How do I install Aspose.Cells for Java?**  
+Use Maven or Gradle as shown above to add the dependency to your project.
 
-2. **What is a merged cell?**
-   - A merged cell combines two or more cells into one, useful for headings and titles.
+**What is a merged cell?**  
+A merged cell combines two or more cells into one, useful for headings and titles.
 
-3. **Can I style merged cells differently from others?**
-   - Yes, apply styles specifically to merged cells using the Style object.
+**Can I style merged cells differently from others?**  
+Yes, apply styles specifically to merged cells using the Style object.
 
-4. **How do I handle large Excel files with Aspose.Cells?**
-   - Use batch processing techniques and optimize memory management as suggested.
+**How do I handle large Excel files with Aspose.Cells?**  
+Use batch processing techniques and optimize memory management as suggested.
 
-5. **Where can I get a free trial of Aspose.Cells for Java?**
-   - Download it from [Aspose's release page](https://releases.aspose.com/cells/java/).
+**Where can I get a free trial of Aspose.Cells for Java?**  
+Download it from [Aspose's release page](https://releases.aspose.com/cells/java/).
 
 ## Resources
 - **Documentation**: Explore more about the library at [Aspose Cells Documentation](https://reference.aspose.com/cells/java)

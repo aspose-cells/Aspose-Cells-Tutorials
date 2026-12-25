@@ -187,20 +187,20 @@ Ebben az oktatóanyagban bemutattuk, hogyan tölthet be egy Excel-munkafüzetet,
 
 ## GYIK szekció
 
-1. **Mi az a VBA-projekt?**
-   - A VBA-projekt makrók, modulok és eljárások gyűjteménye, amelyek Excel-fájlokban lévő feladatok automatizálására szolgálnak.
+**Mi az a VBA-projekt?**  
+A VBA-projekt makrók, modulok és eljárások gyűjteménye, amelyek Excel-fájlokban lévő feladatok automatizálására szolgálnak.
 
-2. **Hogyan védhetem meg a munkafüzetemet Aspose.Cells nélkül?**
-   - Bár léteznek natív védelmi funkciók, az Aspose.Cells fejlett vezérlést kínál a biztonsági beállítások felett.
+**Hogyan védhetem meg a munkafüzetemet Aspose.Cells nélkül?**  
+Bár léteznek natív védelmi funkciók, az Aspose.Cells fejlett vezérlést kínál a biztonsági beállítások felett.
 
-3. **Használhatom az Aspose.Cells for Java fájlt más táblázatkezelő formátumokkal?**
-   - Igen, az Aspose.Cells több formátumot is támogat, beleértve az XLS-t, az XLSX-et és egyebeket.
+**Használhatom az Aspose.Cells for Java fájlt más táblázatkezelő formátumokkal?**  
+Igen, az Aspose.Cells több formátumot is támogat, beleértve az XLS-t, az XLSX-et és egyebeket.
 
-4. **Milyen előnyei vannak az Aspose.Cells ideiglenes licencének használatának?**
-   - Egy ideiglenes licenc lehetővé teszi a teljes funkciók korlátozás nélküli felfedezését a próbaverzió alatt.
+**Milyen előnyei vannak az Aspose.Cells ideiglenes licencének használatának?**  
+Egy ideiglenes licenc lehetővé teszi a teljes funkciók korlátozás nélküli felfedezését a próbaverzió alatt.
 
-5. **Hol találok további támogatást, ha szükségem van rá?**
-   - Látogassa meg a [Aspose.Cells Fórum](https://forum.aspose.com/c/cells/9) a közösségi és hivatalos támogatásért.
+**Hol találok további támogatást, ha szükségem van rá?**  
+Látogassa meg a [Aspose.Cells Fórum](https://forum.aspose.com/c/cells/9) a közösségi és hivatalos támogatásért.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells Java dokumentáció](https://docs.aspose.com/cells/java/)

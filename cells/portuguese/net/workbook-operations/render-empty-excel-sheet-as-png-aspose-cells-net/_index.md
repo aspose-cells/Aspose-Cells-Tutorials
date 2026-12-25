@@ -129,20 +129,20 @@ Pronto para tentar implementar a solução? Explore mais recursos do Aspose.Cell
 
 ## Seção de perguntas frequentes
 
-1. **E se eu quiser renderizar várias planilhas como imagens?**
-   - Basta percorrer cada planilha em sua pasta de trabalho e aplicar o `SheetRender` processar individualmente.
+**E se eu quiser renderizar várias planilhas como imagens?**  
+Basta percorrer cada planilha em sua pasta de trabalho e aplicar o `SheetRender` processar individualmente.
 
-2. **Posso personalizar o tamanho da imagem de saída?**
-   - Sim, ajuste as dimensões usando propriedades como `HorizontalResolution` e `VerticalResolution`.
+**Posso personalizar o tamanho da imagem de saída?**  
+Sim, ajuste as dimensões usando propriedades como `HorizontalResolution` e `VerticalResolution`.
 
-3. **Existe um limite para o número de folhas que posso renderizar?**
-   - Não há limite inerente, mas certifique-se de que seu sistema tenha recursos suficientes para lidar com pastas de trabalho grandes.
+**Existe um limite para o número de folhas que posso renderizar?**  
+Não há limite inerente, mas certifique-se de que seu sistema tenha recursos suficientes para lidar com pastas de trabalho grandes.
 
-4. **Como soluciono erros de renderização com o Aspose.Cells?**
-   - Verifique as mensagens de exceção para obter pistas e consulte a documentação oficial ou os fóruns de suporte, se necessário.
+**Como soluciono erros de renderização com o Aspose.Cells?**  
+Verifique as mensagens de exceção para obter pistas e consulte a documentação oficial ou os fóruns de suporte, se necessário.
 
-5. **Posso usar esse método em uma aplicação web?**
-   - Com certeza! Garanta um gerenciamento de recursos adequado para evitar vazamentos de memória.
+**Posso usar esse método em uma aplicação web?**  
+Com certeza! Garanta um gerenciamento de recursos adequado para evitar vazamentos de memória.
 
 ## Recursos
 - [Documentação do Aspose.Cells](https://reference.aspose.com/cells/net/)

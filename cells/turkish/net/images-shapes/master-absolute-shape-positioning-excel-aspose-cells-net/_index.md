@@ -109,16 +109,21 @@ Artık Aspose.Cells for .NET kullanarak Excel çalışma sayfalarındaki şekill
 Becerilerinizi daha da ileriye taşımaya hazır mısınız? Bu çözümleri bir sonraki projenizde uygulayın ve yarattıkları farkı görün!
 
 ## SSS Bölümü
-1. **Aspose.Cells for .NET nedir?**
-   - .NET uygulamalarında Excel dosyalarını yönetmek için şekil konumlandırma da dahil olmak üzere çok çeşitli özellikler sunan kapsamlı bir kütüphane.
-2. **Aspose.Cells'i .NET Core ile kullanabilir miyim?**
-   - Evet, Aspose.Cells hem .NET Framework hem de .NET Core projelerini destekler.
-3. **Birden fazla şeklin pozisyonunu aynı anda nasıl ayarlayabilirim?**
-   - Toplu işleme için bir çalışma sayfasındaki şekiller koleksiyonunda yineleme yapmak amacıyla döngüleri kullanın.
-4. **Excel dosyalarında şekil konumlandırmanın bazı yaygın kullanımları nelerdir?**
-   - Şablon tasarlamak, raporları özelleştirmek ve veri görselleştirmelerini geliştirmek.
-5. **Sorunla karşılaşırsam destek alabileceğim bir yer var mı?**
-   - Evet, Aspose sorun giderme ve ipuçları için ayrıntılı dokümantasyon ve aktif bir kullanıcı forumu sunuyor.
+
+**Aspose.Cells for .NET nedir?**  
+.NET uygulamalarında Excel dosyalarını yönetmek için şekil konumlandırma da dahil olmak üzere çok çeşitli özellikler sunan kapsamlı bir kütüphane.
+
+**Aspose.Cells'i .NET Core ile kullanabilir miyim?**  
+Evet, Aspose.Cells hem .NET Framework hem de .NET Core projelerini destekler.
+
+**Birden fazla şeklin pozisyonunu aynı anda nasıl ayarlayabilirim?**  
+Toplu işleme için bir çalışma sayfasındaki şekiller koleksiyonunda yineleme yapmak amacıyla döngüleri kullanın.
+
+**Excel dosyalarında şekil konumlandırmanın bazı yaygın kullanımları nelerdir?**  
+Şablon tasarlamak, raporları özelleştirmek ve veri görselleştirmelerini geliştirmek.
+
+**Sorunla karşılaşırsam destek alabileceğim bir yer var mı?**  
+Evet, Aspose sorun giderme ve ipuçları için ayrıntılı dokümantasyon ve aktif bir kullanıcı forumu sunuyor.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/cells/net/)

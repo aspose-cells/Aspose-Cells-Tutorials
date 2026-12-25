@@ -147,20 +147,20 @@ Pertimbangkan untuk mencoba solusi ini untuk melihat bagaimana solusi ini dapat 
 
 ## GYIK szekció
 
-1. **Bagaimana cara menginstal Aspose.Cells dalam proyek non-Maven/Gradle?**
-   - Unduh JAR dari [Aspose.Cells letöltési oldal](https://releases.aspose.com/cells/java/) dan menambahkannya ke classpath Anda.
+**Bagaimana cara menginstal Aspose.Cells dalam proyek non-Maven/Gradle?**  
+Unduh JAR dari [Aspose.Cells letöltési oldal](https://releases.aspose.com/cells/java/) dan menambahkannya ke classpath Anda.
 
-2. **Dapatkah saya menyesuaikan lebih dari sekadar nama tab saat mengekspor ke HTML?**
-   - Ya, `HtmlSaveOptions` menawarkan berbagai pilihan penyesuaian seperti pengkodean, format ekspor gambar, dan kontrol gaya CSS.
+**Dapatkah saya menyesuaikan lebih dari sekadar nama tab saat mengekspor ke HTML?**  
+Ya, `HtmlSaveOptions` menawarkan berbagai pilihan penyesuaian seperti pengkodean, format ekspor gambar, dan kontrol gaya CSS.
 
-3. **Bagaimana jika file Excel saya memiliki beberapa lembar?**
-   - Pengaturan saat ini berfokus pada file lembar tunggal; namun, Anda dapat mengulangi setiap lembar dalam buku kerja multi-lembar untuk operasi serupa.
+**Bagaimana jika file Excel saya memiliki beberapa lembar?**  
+Pengaturan saat ini berfokus pada file lembar tunggal; namun, Anda dapat mengulangi setiap lembar dalam buku kerja multi-lembar untuk operasi serupa.
 
-4. **Apakah ada batasan ukuran file Excel yang dapat saya ekspor?**
-   - Aspose.Cells menangani file besar secara efisien, tetapi kinerjanya dapat bervariasi berdasarkan sumber daya sistem dan konfigurasi spesifik.
+**Apakah ada batasan ukuran file Excel yang dapat saya ekspor?**  
+Aspose.Cells menangani file besar secara efisien, tetapi kinerjanya dapat bervariasi berdasarkan sumber daya sistem dan konfigurasi spesifik.
 
-5. **Di mana saya dapat menemukan contoh atau dukungan tambahan jika diperlukan?**
-   - Jelajahi lebih lanjut [itt](https://reference.aspose.com/cells/java/) dalam dokumentasi mereka dan berpartisipasi dalam diskusi komunitas tentang [Aspose Fórum](https://forum.aspose.com/c/cells/9).
+**Di mana saya dapat menemukan contoh atau dukungan tambahan jika diperlukan?**  
+Jelajahi lebih lanjut [itt](https://reference.aspose.com/cells/java/) dalam dokumentasi mereka dan berpartisipasi dalam diskusi komunitas tentang [Aspose Fórum](https://forum.aspose.com/c/cells/9).
 
 ## Erőforrás
 

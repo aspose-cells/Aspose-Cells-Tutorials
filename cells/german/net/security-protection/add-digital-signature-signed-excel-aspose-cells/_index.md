@@ -137,16 +137,21 @@ Sie wissen nun, wie Sie mit Aspose.Cells für .NET einer bereits signierten Exce
 Bereit, Ihre Fähigkeiten zu erweitern? Versuchen Sie, diese Lösung in Ihrem nächsten Projekt zu implementieren!
 
 ## FAQ-Bereich
-1. **Was ist eine digitale Signatur in Excel-Dateien?**
-   - Eine digitale Signatur bestätigt die Authentizität und Integrität einer Excel-Datei, ähnlich wie das digitale Unterzeichnen von Dokumenten.
-2. **Kann ich mit Aspose.Cells vorhandene Signaturen entfernen oder bearbeiten?**
-   - Mit Aspose.Cells können Sie Signaturen verwalten, aber nicht direkt entfernen. Stattdessen können Sie das Dokument bei Bedarf erneut signieren.
-3. **Wie sicher ist der digitale Signaturprozess in Aspose.Cells?**
-   - Es verwendet branchenübliche Verschlüsselungsmethoden, um hohe Sicherheit zu gewährleisten.
-4. **Welche Probleme treten häufig beim Hinzufügen digitaler Signaturen auf?**
-   - Falsche Zertifikatspfade oder Passwörter können zu Authentifizierungsfehlern führen.
-5. **Kann ich Aspose.Cells kostenlos nutzen?**
-   - Ja, es ist eine kostenlose Testversion verfügbar. Für die kommerzielle Nutzung ist jedoch eine Lizenz erforderlich.
+
+**Was ist eine digitale Signatur in Excel-Dateien?**  
+Eine digitale Signatur bestätigt die Authentizität und Integrität einer Excel-Datei, ähnlich wie das digitale Unterzeichnen von Dokumenten.
+
+**Kann ich mit Aspose.Cells vorhandene Signaturen entfernen oder bearbeiten?**  
+Mit Aspose.Cells können Sie Signaturen verwalten, aber nicht direkt entfernen. Stattdessen können Sie das Dokument bei Bedarf erneut signieren.
+
+**Wie sicher ist der digitale Signaturprozess in Aspose.Cells?**  
+Es verwendet branchenübliche Verschlüsselungsmethoden, um hohe Sicherheit zu gewährleisten.
+
+**Welche Probleme treten häufig beim Hinzufügen digitaler Signaturen auf?**  
+Falsche Zertifikatspfade oder Passwörter können zu Authentifizierungsfehlern führen.
+
+**Kann ich Aspose.Cells kostenlos nutzen?**  
+Ja, es ist eine kostenlose Testversion verfügbar. Für die kommerzielle Nutzung ist jedoch eine Lizenz erforderlich.
 
 ## Ressourcen
 - [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/)

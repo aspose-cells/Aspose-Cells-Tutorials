@@ -147,16 +147,21 @@ Végigmentünk az Excel-fájlok megnyitásán, módosításán és mentésén az
 **Következő lépések:** Próbáljon meg egyéni funkciókat megvalósítani, vagy integrálja az Aspose.Cells-t jelenlegi alkalmazásaival, hogy valós előnyöket tapasztaljon.
 
 ## GYIK szekció
-1. **K: Mi az Aspose.Cells?**
-   A: Az Aspose.Cells egy hatékony .NET könyvtár Excel fájlok programozott kezeléséhez, amely kiterjedt automatizálási és manipulációs funkciókat kínál.
-2. **K: Használhatom az Aspose.Cells-t .NET Core-ral?**
-   V: Igen, az Aspose.Cells mind a .NET Framework, mind a .NET Core alkalmazásokat támogatja.
-3. **K: Hogyan kezelhetem hatékonyan a nagyméretű Excel fájlokat?**
-   A: A FileStream segítségével adatokat olvashat/írhat darabokban, csökkentve ezzel a memória-terhelést.
-4. **K: Milyen gyakori problémák merülnek fel a feltételes formázás másolásakor?**
-   A: Győződjön meg arról, hogy a forrás- és céltartományok kompatibilis cellaszerkezettel rendelkeznek, hogy elkerülje a másolási folyamat során előforduló hibákat.
-5. **K: Hol találok további forrásokat az Aspose.Cells-szel kapcsolatban?**
-   V: Látogatás [Az Aspose hivatalos dokumentációja](https://reference.aspose.com/cells/net/) részletes útmutatókért és oktatóanyagokért.
+
+**Mi az Aspose.Cells?**  
+Az Aspose.Cells egy hatékony .NET könyvtár Excel fájlok programozott kezeléséhez, amely kiterjedt automatizálási és manipulációs funkciókat kínál.
+
+**Használhatom az Aspose.Cells-t .NET Core-ral?**  
+Igen, az Aspose.Cells mind a .NET Framework, mind a .NET Core alkalmazásokat támogatja.
+
+**Hogyan kezelhetem hatékonyan a nagyméretű Excel fájlokat?**  
+A FileStream segítségével adatokat olvashat/írhat darabokban, csökkentve ezzel a memória-terhelést.
+
+**Milyen gyakori problémák merülnek fel a feltételes formázás másolásakor?**  
+Győződjön meg arról, hogy a forrás- és céltartományok kompatibilis cellaszerkezettel rendelkeznek, hogy elkerülje a másolási folyamat során előforduló hibákat.
+
+**Hol találok további forrásokat az Aspose.Cells-szel kapcsolatban?**  
+Látogatás [Az Aspose hivatalos dokumentációja](https://reference.aspose.com/cells/net/) részletes útmutatókért és oktatóanyagokért.
 
 ## Erőforrás
 - **Dokumentáció:** Részletes API-referenciákat itt talál: [Aspose dokumentáció](https://reference.aspose.com/cells/net/)

@@ -138,16 +138,21 @@ Aspose.Cells for Java는 다재다능하여 다양한 시나리오에서 사용�
 이제 Aspose.Cells for Java를 사용하여 Excel 통합 문서를 만들고 스타일을 지정하는 방법을 완벽하게 익혔습니다. 다음 단계를 따라 하면 Excel 파일 관리 작업을 효율적으로 자동화하고 향상시킬 수 있습니다. Aspose.Cells의 기능을 더 자세히 알아보려면 설명서를 살펴보거나 차트 생성 및 피벗 테이블과 같은 고급 기능을 사용해 보세요.
 
 ## FAQ 섹션
-1. **아래 첨자 대신 위 첨자 텍스트를 설정하려면 어떻게 해야 하나요?**
-   - 사용 `font.setSuperscript(true);` 대신에 `setSubscript()`.
-2. **Aspose.Cells는 대용량 Excel 파일을 효율적으로 처리할 수 있나요?**
-   - 네, 최소한의 메모리 사용량으로 대용량 데이터 세트를 처리하도록 최적화되었습니다.
-3. **Aspose.Cells Java를 사용하여 조건부 서식을 적용할 수 있는 방법이 있나요?**
-   - 네, Aspose.Cells는 조건부 서식을 지원하므로 셀 값에 따라 동적으로 셀 스타일을 지정할 수 있습니다.
-4. **통합 문서를 다른 형식으로 저장하려면 어떻게 해야 하나요?**
-   - 사용 `workbook.save("path/to/file", SaveFormat.XLSX);` 어디 `SaveFormat` 원하는 형식을 지정합니다.
-5. **Aspose.Cells는 Spring이나 Hibernate 같은 Java 프레임워크와 통합될 수 있나요?**
-   - 물론입니다. 모든 Java 기반 애플리케이션 환경에 완벽하게 통합됩니다.
+
+**아래 첨자 대신 위 첨자 텍스트를 설정하려면 어떻게 해야 하나요?**  
+사용 `font.setSuperscript(true);` 대신에 `setSubscript()`.
+
+**Aspose.Cells는 대용량 Excel 파일을 효율적으로 처리할 수 있나요?**  
+네, 최소한의 메모리 사용량으로 대용량 데이터 세트를 처리하도록 최적화되었습니다.
+
+**Aspose.Cells Java를 사용하여 조건부 서식을 적용할 수 있는 방법이 있나요?**  
+네, Aspose.Cells는 조건부 서식을 지원하므로 셀 값에 따라 동적으로 셀 스타일을 지정할 수 있습니다.
+
+**통합 문서를 다른 형식으로 저장하려면 어떻게 해야 하나요?**  
+사용 `workbook.save("path/to/file", SaveFormat.XLSX);` 어디 `SaveFormat` 원하는 형식을 지정합니다.
+
+**Aspose.Cells는 Spring이나 Hibernate 같은 Java 프레임워크와 통합될 수 있나요?**  
+물론입니다. 모든 Java 기반 애플리케이션 환경에 완벽하게 통합됩니다.
 
 ## 자원
 - **선적 서류 비치**: [Java용 Aspose.Cells 참조](https://reference.aspose.com/cells/java/)

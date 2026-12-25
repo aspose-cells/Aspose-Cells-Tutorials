@@ -140,20 +140,20 @@ Os próximos passos podem incluir explorar recursos mais avançados do Aspose.Ce
 
 ## Seção de perguntas frequentes
 
-1. **Qual é o propósito da validação de células?**
-   - Para garantir que os dados inseridos nas células atendam a critérios específicos, mantendo a integridade dos dados.
-   
-2. **Posso validar valores não decimais usando Aspose.Cells?**
-   - Sim, você pode aplicar e verificar diferentes tipos de validações, como comprimento de texto ou formatos de data.
+**Qual é o propósito da validação de células?**  
+Para garantir que os dados inseridos nas células atendam a critérios específicos, mantendo a integridade dos dados.
 
-3. **Como lidar com várias regras de validação em uma única célula?**
-   - Use o `ValidationCollection` para gerenciar múltiplas regras para uma determinada célula.
+**Posso validar valores não decimais usando Aspose.Cells?**  
+Sim, você pode aplicar e verificar diferentes tipos de validações, como comprimento de texto ou formatos de data.
 
-4. **Quais são as opções de licenciamento disponíveis para o Aspose.Cells?**
-   - As opções incluem testes gratuitos, licenças temporárias para fins de avaliação e compras comerciais para uso contínuo.
+**Como lidar com várias regras de validação em uma única célula?**  
+Use o `ValidationCollection` para gerenciar múltiplas regras para uma determinada célula.
 
-5. **Como otimizo o desempenho ao trabalhar com arquivos grandes do Excel?**
-   - Limite o acesso aos dados necessários, gerencie a memória com eficiência e utilize os métodos otimizados do Aspose.
+**Quais são as opções de licenciamento disponíveis para o Aspose.Cells?**  
+As opções incluem testes gratuitos, licenças temporárias para fins de avaliação e compras comerciais para uso contínuo.
+
+**Como otimizo o desempenho ao trabalhar com arquivos grandes do Excel?**  
+Limite o acesso aos dados necessários, gerencie a memória com eficiência e utilize os métodos otimizados do Aspose.
 
 ## Recursos
 

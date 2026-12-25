@@ -146,16 +146,21 @@ Tối ưu hóa hiệu suất khi sử dụng Aspose.Cells trong .NET:
 Bạn đã học cách tạo các phạm vi được đặt tên, thêm ComboBox được liên kết với các phạm vi này, điền dữ liệu vào ô, tạo công thức động và định cấu hình biểu đồ bằng Aspose.Cells for .NET. Các tính năng này nâng cao tính tương tác và hiệu quả của báo cáo Excel của bạn. Khám phá các chức năng bổ sung như định dạng có điều kiện hoặc bảng trục để làm phong phú thêm các ứng dụng của bạn.
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Cells dành cho .NET là gì?** 
-   Một thư viện cho phép các nhà phát triển tạo, sửa đổi và quản lý các tệp Excel theo chương trình.
-2. **Làm thế nào để cài đặt Aspose.Cells cho .NET?**
-   Sử dụng .NET CLI hoặc Package Manager như được hiển thị ở trên.
-3. **Tôi có thể sử dụng Aspose.Cells mà không cần giấy phép không?**
-   Có, nhưng có giới hạn. Hãy xin giấy phép tạm thời để có đầy đủ chức năng.
-4. **Công thức động là gì?**
-   Công thức tự động điều chỉnh dựa trên dữ liệu đầu vào của người dùng hoặc dữ liệu thay đổi.
-5. **Làm thế nào để liên kết ComboBox với một phạm vi được đặt tên trong Excel bằng Aspose.Cells?**
-   Đặt `InputRange` thuộc tính của ComboBox thành tên phạm vi của bạn, như đã trình bày ở trên.
+
+**Aspose.Cells dành cho .NET là gì?**  
+Một thư viện cho phép các nhà phát triển tạo, sửa đổi và quản lý các tệp Excel theo chương trình.
+
+**Làm thế nào để cài đặt Aspose.Cells cho .NET?**  
+Sử dụng .NET CLI hoặc Package Manager như được hiển thị ở trên.
+
+**Tôi có thể sử dụng Aspose.Cells mà không cần giấy phép không?**  
+Có, nhưng có giới hạn. Hãy xin giấy phép tạm thời để có đầy đủ chức năng.
+
+**Công thức động là gì?**  
+Công thức tự động điều chỉnh dựa trên dữ liệu đầu vào của người dùng hoặc dữ liệu thay đổi.
+
+**Làm thế nào để liên kết ComboBox với một phạm vi được đặt tên trong Excel bằng Aspose.Cells?**  
+Đặt `InputRange` thuộc tính của ComboBox thành tên phạm vi của bạn, như đã trình bày ở trên.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells cho .NET](https://reference.aspose.com/cells/net/)

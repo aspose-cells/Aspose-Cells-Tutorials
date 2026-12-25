@@ -153,16 +153,21 @@ Panduan ini menunjukkan cara membuat dan mengisi DataTable menggunakan C# dan me
 Untuk eksplorasi lebih lanjut, pertimbangkan untuk bereksperimen dengan templat yang lebih kompleks atau mengintegrasikan fitur tambahan yang ditawarkan oleh Aspose.Cells, yang memungkinkan Anda menyesuaikan solusi untuk kebutuhan bisnis tertentu.
 
 ## GYIK szekció
-1. **Apa itu Smart Marker?**
-   - Placeholder dalam templat Excel yang otomatis diisi dengan data menggunakan Aspose.Cells.
-2. **Bagaimana cara menangani kumpulan data besar dengan DataTables dan Aspose.Cells?**
-   - Gunakan praktik manajemen memori seperti membuang objek dan pertimbangkan pemrosesan batch untuk efisiensi.
-3. **Használhatom az Aspose.Cells-t licenc nélkül?**
-   - Ya, tetapi berjalan dalam mode evaluasi dengan batasan. Pertimbangkan untuk memperoleh lisensi sementara atau penuh untuk fungsionalitas lengkap.
-4. **Apa keuntungan menggunakan Smart Markers dibandingkan entri data manual?**
-   - Menghemat waktu dan mengurangi kesalahan dengan mengotomatiskan pengisian data berdasarkan templat.
-5. **Bagaimana cara mengintegrasikan Aspose.Cells ke dalam aplikasi .NET yang ada?**
-   - Instal melalui NuGet, sertakan namespace yang diperlukan, dan inisialisasi dalam kode Anda seperti yang ditunjukkan.
+
+**Apa itu Smart Marker?**  
+Placeholder dalam templat Excel yang otomatis diisi dengan data menggunakan Aspose.Cells.
+
+**Bagaimana cara menangani kumpulan data besar dengan DataTables dan Aspose.Cells?**  
+Gunakan praktik manajemen memori seperti membuang objek dan pertimbangkan pemrosesan batch untuk efisiensi.
+
+**Használhatom az Aspose.Cells-t licenc nélkül?**  
+Ya, tetapi berjalan dalam mode evaluasi dengan batasan. Pertimbangkan untuk memperoleh lisensi sementara atau penuh untuk fungsionalitas lengkap.
+
+**Apa keuntungan menggunakan Smart Markers dibandingkan entri data manual?**  
+Menghemat waktu dan mengurangi kesalahan dengan mengotomatiskan pengisian data berdasarkan templat.
+
+**Bagaimana cara mengintegrasikan Aspose.Cells ke dalam aplikasi .NET yang ada?**  
+Instal melalui NuGet, sertakan namespace yang diperlukan, dan inisialisasi dalam kode Anda seperti yang ditunjukkan.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

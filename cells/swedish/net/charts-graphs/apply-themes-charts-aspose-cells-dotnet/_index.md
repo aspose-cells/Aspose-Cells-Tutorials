@@ -131,16 +131,21 @@ I den här guiden har du lärt dig hur du använder Aspose.Cells för .NET för 
 Börja implementera dessa tekniker idag!
 
 ## FAQ-sektion
-1. **Hur kommer jag igång med Aspose.Cells för .NET?**
-   - Installera det via NuGet, som beskrivs ovan, och börja med att utforska dess omfattande dokumentation.
-2. **Kan jag tillämpa teman på alla diagramserier samtidigt?**
-   - Ja, upprepa `chart.NSeries` för att tillämpa temafärger över flera serier.
-3. **Vilka filformat stöder Aspose.Cells för temaapplikationer?**
-   - Främst Excel-filer (.xlsx), men den stöder även olika andra format.
-4. **Hur kan jag felsöka problem med diagramrendering?**
-   - Kontrollera konsolens utdata för fel, se till att dina sökvägar är korrekta och granska Aspose.Cells-dokumentationen för vägledning.
-5. **Finns det en community eller ett supportforum för hjälp?**
-   - Besök [Aspose Supportforum](https://forum.aspose.com/c/cells/9) att interagera med andra användare och hitta lösningar.
+
+**Hur kommer jag igång med Aspose.Cells för .NET?**  
+Installera det via NuGet, som beskrivs ovan, och börja med att utforska dess omfattande dokumentation.
+
+**Kan jag tillämpa teman på alla diagramserier samtidigt?**  
+Ja, upprepa `chart.NSeries` för att tillämpa temafärger över flera serier.
+
+**Vilka filformat stöder Aspose.Cells för temaapplikationer?**  
+Främst Excel-filer (.xlsx), men den stöder även olika andra format.
+
+**Hur kan jag felsöka problem med diagramrendering?**  
+Kontrollera konsolens utdata för fel, se till att dina sökvägar är korrekta och granska Aspose.Cells-dokumentationen för vägledning.
+
+**Finns det en community eller ett supportforum för hjälp?**  
+Besök [Aspose Supportforum](https://forum.aspose.com/c/cells/9) att interagera med andra användare och hitta lösningar.
 
 ## Resurser
 - **Dokumentation**Utforska Aspose.Cells fulla möjligheter på [Aspose-dokumentation](https://reference.aspose.com/cells/net/).

@@ -156,20 +156,20 @@ Ready to take the next step? Explore more features of Aspose.Cells or start inte
 
 ## FAQ Section
 
-1. **How do I install Aspose.Cells for .NET?**
-   - Use the NuGet package manager or .NET CLI commands as outlined in the setup section.
+**How do I install Aspose.Cells for .NET?**  
+Use the NuGet package manager or .NET CLI commands as outlined in the setup section.
 
-2. **Can I group fields by custom periods using Aspose.Cells?**
-   - Yes, specify any time period by adjusting the `DateTime` range and grouping type list.
+**Can I group fields by custom periods using Aspose.Cells?**  
+Yes, specify any time period by adjusting the `DateTime` range and grouping type list.
 
-3. **What should I do if my pivot table doesn't refresh properly?**
-   - Ensure that `RefreshDataFlag` is set to true before refreshing data and recalculating it afterward.
+**What should I do if my pivot table doesn't refresh properly?**  
+Ensure that `RefreshDataFlag` is set to true before refreshing data and recalculating it afterward.
 
-4. **Is there a way to apply this in batch processing scenarios?**
-   - Process multiple Excel files or worksheets iteratively within the same application logic.
+**Is there a way to apply this in batch processing scenarios?**  
+Process multiple Excel files or worksheets iteratively within the same application logic.
 
-5. **Where can I get support if I run into issues?**
-   - Visit Aspose's official support forum for assistance with any technical challenges you encounter.
+**Where can I get support if I run into issues?**  
+Visit Aspose's official support forum for assistance with any technical challenges you encounter.
 
 ## Resources
 

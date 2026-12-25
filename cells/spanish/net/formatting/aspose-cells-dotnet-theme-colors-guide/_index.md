@@ -127,20 +127,21 @@ Siguiendo esta guía, ha aprendido a usar Aspose.Cells para .NET eficazmente par
 Explore más características de Aspose.Cells profundizando en su extensa documentación y experimentando con opciones de estilo más complejas.
 
 ## Sección de preguntas frecuentes (H2)
-1. **¿Qué son los colores temáticos?**
-   - Los colores del tema son paletas de colores predefinidas que garantizan la coherencia visual en las diferentes versiones de los documentos de Excel.
 
-2. **¿Cómo aplico múltiples estilos a una celda?**
-   - Encadenar las propiedades de estilo antes de aplicarlas usando `SetStyle()`.
+**¿Qué son los colores temáticos?**  
+Los colores del tema son paletas de colores predefinidas que garantizan la coherencia visual en las diferentes versiones de los documentos de Excel.
 
-3. **¿Puedo usar Aspose.Cells con .NET Core?**
-   - Sí, Aspose.Cells es compatible con aplicaciones .NET Framework y .NET Core.
+**¿Cómo aplico múltiples estilos a una celda?**  
+Encadenar las propiedades de estilo antes de aplicarlas usando `SetStyle()`.
 
-4. **¿Qué pasa si mi archivo no se guarda correctamente?**
-   - Asegúrese de tener los permisos correctos para escribir archivos en el disco y de que no haya errores de sintaxis en su código.
+**¿Puedo usar Aspose.Cells con .NET Core?**  
+Sí, Aspose.Cells es compatible con aplicaciones .NET Framework y .NET Core.
 
-5. **¿Es posible automatizar la generación de informes de Excel utilizando Aspose.Cells?**
-   - ¡Por supuesto! Aspose.Cells ofrece un marco robusto para automatizar diversas tareas en Excel, incluida la generación de informes.
+**¿Qué pasa si mi archivo no se guarda correctamente?**  
+Asegúrese de tener los permisos correctos para escribir archivos en el disco y de que no haya errores de sintaxis en su código.
+
+**¿Es posible automatizar la generación de informes de Excel utilizando Aspose.Cells?**  
+¡Por supuesto! Aspose.Cells ofrece un marco robusto para automatizar diversas tareas en Excel, incluida la generación de informes.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/cells/net/)

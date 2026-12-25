@@ -139,20 +139,20 @@ Khám phá các tính năng nâng cao hơn của Aspose.Cells bằng cách tìm 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Cells dành cho .NET là gì?**
-   - Một thư viện mạnh mẽ để thao tác với tệp Excel trong .NET, cho phép bạn tạo và sửa đổi tệp Excel theo cách lập trình.
+**Aspose.Cells dành cho .NET là gì?**  
+Một thư viện mạnh mẽ để thao tác với tệp Excel trong .NET, cho phép bạn tạo và sửa đổi tệp Excel theo cách lập trình.
 
-2. **Làm thế nào để cài đặt Aspose.Cells bằng NuGet?**
-   - Sử dụng `dotnet add package Aspose.Cells` hoặc `PM> NuGet\Install-Package Aspose.Cells`.
+**Làm thế nào để cài đặt Aspose.Cells bằng NuGet?**  
+Sử dụng `dotnet add package Aspose.Cells` hoặc `PM> NuGet\Install-Package Aspose.Cells`.
 
-3. **Tôi có thể áp dụng nhiều kiểu cho một ô duy nhất bằng Aspose.Cells không?**
-   - Có, bạn có thể áp dụng nhiều tùy chọn định dạng khác nhau để cải thiện tệp Excel của mình.
+**Tôi có thể áp dụng nhiều kiểu cho một ô duy nhất bằng Aspose.Cells không?**  
+Có, bạn có thể áp dụng nhiều tùy chọn định dạng khác nhau để cải thiện tệp Excel của mình.
 
-4. **Tôi phải làm gì nếu việc tạo thư mục không thành công?**
-   - Kiểm tra quyền và đảm bảo đường dẫn là đúng. Xử lý ngoại lệ một cách khéo léo trong mã của bạn.
+**Tôi phải làm gì nếu việc tạo thư mục không thành công?**  
+Kiểm tra quyền và đảm bảo đường dẫn là đúng. Xử lý ngoại lệ một cách khéo léo trong mã của bạn.
 
-5. **Tôi có thể tìm thêm tài nguyên về cách sử dụng Aspose.Cells cho .NET ở đâu?**
-   - Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/cells/net/) để có hướng dẫn và ví dụ toàn diện.
+**Tôi có thể tìm thêm tài nguyên về cách sử dụng Aspose.Cells cho .NET ở đâu?**  
+Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/cells/net/) để có hướng dẫn và ví dụ toàn diện.
 
 ## Tài nguyên
 - **Tài liệu:** Khám phá các tham chiếu API chi tiết tại [Tài liệu Aspose](https://reference.aspose.com/cells/net/).

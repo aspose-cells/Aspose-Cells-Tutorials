@@ -193,20 +193,20 @@ Denemeye hazır mısınız? Bu teknikleri bugün projelerinizde uygulamaya başl
 
 ## SSS Bölümü
 
-1. **Desteklenmeyen OLE nesne biçimlerini nasıl işlerim?**
-   - Bilinmeyen veya desteklenmeyen biçimler için şunu kullanın: `FileFormatType.Unknown` Duruma göre özel mantığı uygulayın ve gerektiği gibi uygulayın.
+**Desteklenmeyen OLE nesne biçimlerini nasıl işlerim?**  
+Bilinmeyen veya desteklenmeyen biçimler için şunu kullanın: `FileFormatType.Unknown` Duruma göre özel mantığı uygulayın ve gerektiği gibi uygulayın.
 
-2. **Aspose.Cells büyük Excel dosyalarını verimli bir şekilde yönetebilir mi?**
-   - Evet, performans için optimize edilmiştir. Verimliliği korumak için çok büyük veri kümeleri için toplu işlemeyi göz önünde bulundurun.
+**Aspose.Cells büyük Excel dosyalarını verimli bir şekilde yönetebilir mi?**  
+Evet, performans için optimize edilmiştir. Verimliliği korumak için çok büyük veri kümeleri için toplu işlemeyi göz önünde bulundurun.
 
-3. **Çıkardığım dosyanın formatı yanlışsa ne olur?**
-   - İki kez kontrol edin `FileFormatType` switch ifadenizde ve formatların doğru eşleştirilmesini sağlayın.
+**Çıkardığım dosyanın formatı yanlışsa ne olur?**  
+İki kez kontrol edin `FileFormatType` switch ifadenizde ve formatların doğru eşleştirilmesini sağlayın.
 
-4. **Aspose.Cells .NET'i kullanmak ücretsiz mi?**
-   - 30 günlük ücretsiz denemeyle başlayabilir, daha uzun süreli kullanım için lisans satın alabilirsiniz.
+**Aspose.Cells .NET'i kullanmak ücretsiz mi?**  
+30 günlük ücretsiz denemeyle başlayabilir, daha uzun süreli kullanım için lisans satın alabilirsiniz.
 
-5. **Çıkarılan OLE nesnelerini diğer sistemlere nasıl entegre edebilirim?**
-   - Dosyaları istediğiniz sisteme taşımak için standart dosya G/Ç işlemlerini veya entegrasyon araçlarını kullanın.
+**Çıkarılan OLE nesnelerini diğer sistemlere nasıl entegre edebilirim?**  
+Dosyaları istediğiniz sisteme taşımak için standart dosya G/Ç işlemlerini veya entegrasyon araçlarını kullanın.
 
 ## Kaynaklar
 - **Belgeler:** [Aspose.Cells .NET Belgeleri](https://reference.aspose.com/cells/net/)

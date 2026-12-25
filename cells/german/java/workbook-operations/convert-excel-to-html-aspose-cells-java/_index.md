@@ -144,20 +144,20 @@ Bereit zum Ausprobieren? Implementieren Sie diese Lösung noch heute in Ihren Pr
 
 ## FAQ-Bereich
 
-1. **Wofür wird Aspose.Cells für Java verwendet?**
-   - Es handelt sich um eine Bibliothek zur Verarbeitung von Excel-Dateien, die Funktionen wie das Lesen, Schreiben und Konvertieren in verschiedene Formate, einschließlich HTML, bietet.
+**Wofür wird Aspose.Cells für Java verwendet?**  
+Es handelt sich um eine Bibliothek zur Verarbeitung von Excel-Dateien, die Funktionen wie das Lesen, Schreiben und Konvertieren in verschiedene Formate, einschließlich HTML, bietet.
 
-2. **Kann ich mehrere Arbeitsblätter gleichzeitig konvertieren?**
-   - Ja, durch die Konfiguration von HtmlSaveOptions können Sie verwalten, wie jedes Blatt in HTML exportiert wird.
+**Kann ich mehrere Arbeitsblätter gleichzeitig konvertieren?**  
+Ja, durch die Konfiguration von HtmlSaveOptions können Sie verwalten, wie jedes Blatt in HTML exportiert wird.
 
-3. **Wie gehe ich effizient mit großen Excel-Dateien um?**
-   - Nutzen Sie Speicherverwaltungsstrategien und berücksichtigen Sie Streaming-Daten, wenn Sie mit umfangreichen Datensätzen arbeiten.
+**Wie gehe ich effizient mit großen Excel-Dateien um?**  
+Nutzen Sie Speicherverwaltungsstrategien und berücksichtigen Sie Streaming-Daten, wenn Sie mit umfangreichen Datensätzen arbeiten.
 
-4. **Was passiert, wenn mein Konvertierungsprozess fehlschlägt?**
-   - Stellen Sie sicher, dass alle Dateipfade korrekt sind und prüfen Sie, ob die Berechtigungen ausreichend sind. Überprüfen Sie die Fehlerprotokolle auf spezifische Probleme.
+**Was passiert, wenn mein Konvertierungsprozess fehlschlägt?**  
+Stellen Sie sicher, dass alle Dateipfade korrekt sind und prüfen Sie, ob die Berechtigungen ausreichend sind. Überprüfen Sie die Fehlerprotokolle auf spezifische Probleme.
 
-5. **Gibt es eine Möglichkeit, die HTML-Ausgabe zu formatieren?**
-   - Ja, verwenden Sie CSS in Ihren HTML-Dateien oder manipulieren Sie HtmlSaveOptions, um mehr Kontrolle über das Erscheinungsbild zu erhalten.
+**Gibt es eine Möglichkeit, die HTML-Ausgabe zu formatieren?**  
+Ja, verwenden Sie CSS in Ihren HTML-Dateien oder manipulieren Sie HtmlSaveOptions, um mehr Kontrolle über das Erscheinungsbild zu erhalten.
 
 ## Ressourcen
 

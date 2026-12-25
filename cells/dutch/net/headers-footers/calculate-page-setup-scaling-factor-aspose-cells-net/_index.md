@@ -134,20 +134,20 @@ Probeer de oplossing zelf te implementeren en zie hoe het uw documentvoorbereidi
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Cells voor .NET?**
-   - Een krachtige bibliotheek voor het programmatisch beheren van Excel-bestanden, waarmee ontwikkelaars werkbladen in .NET-toepassingen kunnen maken, bewerken en weergeven.
+**Wat is Aspose.Cells voor .NET?**  
+Een krachtige bibliotheek voor het programmatisch beheren van Excel-bestanden, waarmee ontwikkelaars werkbladen in .NET-toepassingen kunnen maken, bewerken en weergeven.
 
-2. **Hoe zorg ik ervoor dat mijn werkblad perfect op een pagina past?**
-   - Gebruik de `FitToPagesWide` eigenschap naast schaalberekeningen om de inhoud op de juiste manier aan te passen.
+**Hoe zorg ik ervoor dat mijn werkblad perfect op een pagina past?**  
+Gebruik de `FitToPagesWide` eigenschap naast schaalberekeningen om de inhoud op de juiste manier aan te passen.
 
-3. **Kan Aspose.Cells grote Excel-bestanden efficiënt verwerken?**
-   - Ja, het is geoptimaliseerd voor prestaties en beschikt over functies waarmee u taken die veel bronnen vereisen, effectief kunt beheren.
+**Kan Aspose.Cells grote Excel-bestanden efficiënt verwerken?**  
+Ja, het is geoptimaliseerd voor prestaties en beschikt over functies waarmee u taken die veel bronnen vereisen, effectief kunt beheren.
 
-4. **Welke licentieopties zijn beschikbaar voor Aspose.Cells?**
-   - U kunt beginnen met een gratis proefversie en indien nodig upgraden naar een tijdelijke of volledige licentie.
+**Welke licentieopties zijn beschikbaar voor Aspose.Cells?**  
+U kunt beginnen met een gratis proefversie en indien nodig upgraden naar een tijdelijke of volledige licentie.
 
-5. **Waar kan ik meer informatie over Aspose.Cells vinden?**
-   - Bezoek de [officiële documentatie](https://reference.aspose.com/cells/net/) voor uitgebreide handleidingen en voorbeelden.
+**Waar kan ik meer informatie over Aspose.Cells vinden?**  
+Bezoek de [officiële documentatie](https://reference.aspose.com/cells/net/) voor uitgebreide handleidingen en voorbeelden.
 
 ## Bronnen
 - **Documentatie**: Ontdek gedetailleerde gidsen op [Aspose-documentatie](https://reference.aspose.com/cells/net/).

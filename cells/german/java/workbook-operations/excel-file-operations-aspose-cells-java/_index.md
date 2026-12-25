@@ -165,16 +165,20 @@ Versuchen Sie, diese Lösungen in Ihren Projekten zu implementieren und sehen Si
 
 ## FAQ-Bereich
 
-1. **Welchen Vorteil bietet die Verwendung von Aspose.Cells für Java für Excel-Operationen?**
-   - Es bietet eine robuste API für die effiziente Handhabung komplexer Tabellenkalkulationsaufgaben.
-2. **Kann ich Dateien mit anderen Trennzeichen als „;“ speichern?**
-   - Ja, `TxtSaveOptions` ermöglicht die Anpassung jedes beliebigen Zeichens als Trennzeichen.
-3. **Was soll ich tun, wenn meine Arbeitsmappe langsam geladen wird?**
-   - Überprüfen Sie die Größe Ihrer Excel-Datei und überlegen Sie, ob Sie die Speichernutzung in Ihrer Anwendung optimieren können.
-4. **Wie erhalte ich Support für Aspose.Cells Java?**
-   - Besuchen Sie die [Aspose Support Forum](https://forum.aspose.com/c/cells/9) um Hilfe.
-5. **Gibt es eine Möglichkeit, große Excel-Dateien zu verarbeiten, ohne dass es zu Speicherproblemen kommt?**
-   - Nutzen Sie Streaming-APIs und verwalten Sie Ressourcen effizient, um größere Datensätze zu verarbeiten.
+**Welchen Vorteil bietet die Verwendung von Aspose.Cells für Java für Excel-Operationen?**  
+Es bietet eine robuste API für die effiziente Handhabung komplexer Tabellenkalkulationsaufgaben.
+
+**Kann ich Dateien mit anderen Trennzeichen als „;“ speichern?**  
+Ja, `TxtSaveOptions` ermöglicht die Anpassung jedes beliebigen Zeichens als Trennzeichen.
+
+**Was soll ich tun, wenn meine Arbeitsmappe langsam geladen wird?**  
+Überprüfen Sie die Größe Ihrer Excel-Datei und überlegen Sie, ob Sie die Speichernutzung in Ihrer Anwendung optimieren können.
+
+**Wie erhalte ich Support für Aspose.Cells Java?**  
+Besuchen Sie die [Aspose Support Forum](https://forum.aspose.com/c/cells/9) um Hilfe.
+
+**Gibt es eine Möglichkeit, große Excel-Dateien zu verarbeiten, ohne dass es zu Speicherproblemen kommt?**  
+Nutzen Sie Streaming-APIs und verwalten Sie Ressourcen effizient, um größere Datensätze zu verarbeiten.
 
 ## Ressourcen
 

@@ -182,20 +182,20 @@ Para aprofundar seus conhecimentos, considere explorar recursos mais avançados,
 
 ## Seção de perguntas frequentes
 
-1. **Como lidar com erros ao salvar um arquivo do Excel?**
-   - Certifique-se de ter permissões de gravação no diretório de destino e que o arquivo não esteja aberto em outro aplicativo.
+**Como lidar com erros ao salvar um arquivo do Excel?**  
+Certifique-se de ter permissões de gravação no diretório de destino e que o arquivo não esteja aberto em outro aplicativo.
 
-2. **O Aspose.Cells pode funcionar com versões mais antigas de arquivos do Excel (.xls)?**
-   - Sim, ele suporta uma ampla variedade de formatos, incluindo .xls, mas considere usar .xlsx para recursos aprimorados.
+**O Aspose.Cells pode funcionar com versões mais antigas de arquivos do Excel (.xls)?**  
+Sim, ele suporta uma ampla variedade de formatos, incluindo .xls, mas considere usar .xlsx para recursos aprimorados.
 
-3. **Existe um limite para quantas planilhas posso adicionar?**
-   - limite prático é determinado pela memória do seu sistema e pela capacidade de processamento do Aspose.Cells.
+**Existe um limite para quantas planilhas posso adicionar?**  
+limite prático é determinado pela memória do seu sistema e pela capacidade de processamento do Aspose.Cells.
 
-4. **E se a formatação da minha data não for exibida corretamente?**
-   - Verifique novamente as configurações de estilo; códigos de formato incorretos podem levar a resultados inesperados.
+**E se a formatação da minha data não for exibida corretamente?**  
+Verifique novamente as configurações de estilo; códigos de formato incorretos podem levar a resultados inesperados.
 
-5. **Onde posso encontrar mais exemplos de uso do Aspose.Cells para Java?**
-   - O [Repositório GitHub Aspose.Cells](https://github.com/aspose-cells) é um ótimo recurso para exemplos de código e ideias de projetos.
+**Onde posso encontrar mais exemplos de uso do Aspose.Cells para Java?**  
+O [Repositório GitHub Aspose.Cells](https://github.com/aspose-cells) é um ótimo recurso para exemplos de código e ideias de projetos.
 
 ## Recursos
 

@@ -165,16 +165,20 @@ Experimente com diferentes `ImageOrPrintOptions` configurações ou integrar ess
 
 ## Seção de perguntas frequentes
 
-1. **Posso usar o Aspose.Cells para .NET em projetos comerciais?**
-   Sim, mas você precisará comprar uma licença. Você pode começar com uma licença temporária para avaliação.
-2. **Quais formatos de imagem são suportados pelo Aspose.Cells?**
-   JPEG, PNG, BMP e muito mais. Confira o `ImageType` propriedade para mais detalhes.
-3. **Como lidar com arquivos grandes do Excel de forma eficiente?**
-   Considere processar dados em blocos ou usar operações assíncronas para gerenciar o uso de memória de forma eficaz.
-4. **Este método pode converter várias planilhas de uma só vez?**
-   Sim, você pode percorrer todas as planilhas em uma pasta de trabalho e aplicar o mesmo processo de renderização.
-5. **Quais são algumas dicas comuns de solução de problemas para problemas do Aspose.Cells .NET?**
-   Certifique-se de que a versão da sua biblioteca esteja atualizada e verifique se os caminhos dos arquivos estão especificados corretamente.
+**Posso usar o Aspose.Cells para .NET em projetos comerciais?**  
+Sim, mas você precisará comprar uma licença. Você pode começar com uma licença temporária para avaliação.
+
+**Quais formatos de imagem são suportados pelo Aspose.Cells?**  
+JPEG, PNG, BMP e muito mais. Confira o `ImageType` propriedade para mais detalhes.
+
+**Como lidar com arquivos grandes do Excel de forma eficiente?**  
+Considere processar dados em blocos ou usar operações assíncronas para gerenciar o uso de memória de forma eficaz.
+
+**Este método pode converter várias planilhas de uma só vez?**  
+Sim, você pode percorrer todas as planilhas em uma pasta de trabalho e aplicar o mesmo processo de renderização.
+
+**Quais são algumas dicas comuns de solução de problemas para problemas do Aspose.Cells .NET?**  
+Certifique-se de que a versão da sua biblioteca esteja atualizada e verifique se os caminhos dos arquivos estão especificados corretamente.
 
 ## Recursos
 - [Documentação Aspose](https://reference.aspose.com/cells/net/)

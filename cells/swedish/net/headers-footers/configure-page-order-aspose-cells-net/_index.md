@@ -139,16 +139,20 @@ Försök att implementera lösningen i ditt nästa projekt och lås upp nya möj
 
 ## FAQ-sektion
 
-1. **Hur installerar jag Aspose.Cells för .NET?**
-   - Installera via NuGet med hjälp av de angivna kommandona.
-2. **Kan jag anpassa utskriftsinställningar utöver sidordningen?**
-   - Ja, Aspose.Cells erbjuder omfattande anpassningsalternativ, inklusive marginaler, orientering och skalning.
-3. **Vilka är några vanliga problem när man konfigurerar sidordningar?**
-   - Säkerställ korrekta sökvägar och biblioteksinstallation för att förhindra fel.
-4. **Finns det någon prestandapåverkan vid användning av Aspose.Cells för stora filer?**
-   - Korrekt resurshantering kan minimera potentiella prestandapåverkan.
-5. **Var kan jag hitta fler resurser om Aspose.Cells-funktioner?**
-   - Besök [Aspose-dokumentation](https://reference.aspose.com/cells/net/) för detaljerade guider och API-referenser.
+**Hur installerar jag Aspose.Cells för .NET?**  
+Installera via NuGet med hjälp av de angivna kommandona.
+
+**Kan jag anpassa utskriftsinställningar utöver sidordningen?**  
+Ja, Aspose.Cells erbjuder omfattande anpassningsalternativ, inklusive marginaler, orientering och skalning.
+
+**Vilka är några vanliga problem när man konfigurerar sidordningar?**  
+Säkerställ korrekta sökvägar och biblioteksinstallation för att förhindra fel.
+
+**Finns det någon prestandapåverkan vid användning av Aspose.Cells för stora filer?**  
+Korrekt resurshantering kan minimera potentiella prestandapåverkan.
+
+**Var kan jag hitta fler resurser om Aspose.Cells-funktioner?**  
+Besök [Aspose-dokumentation](https://reference.aspose.com/cells/net/) för detaljerade guider och API-referenser.
 
 ## Resurser
 - **Dokumentation**: [Utforska Aspose.Cells .NET-dokumentation](https://reference.aspose.com/cells/net/)

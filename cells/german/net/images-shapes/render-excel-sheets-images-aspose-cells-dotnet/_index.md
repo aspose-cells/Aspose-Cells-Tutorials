@@ -146,16 +146,21 @@ Mit dieser Anleitung können Sie Excel-Tabellen mit Aspose.Cells für .NET effek
 Zu den nächsten Schritten könnte die Integration dieser Funktionen in größere Anwendungen oder die Automatisierung von Bilderzeugungsprozessen gehören.
 
 ## FAQ-Bereich
-1. **Wie gehe ich beim Rendern von Bildern mit großen Excel-Dateien um?**
-   - Um die Speichernutzung effektiv zu verwalten, sollten Sie die Blätter einzeln verarbeiten.
-2. **Kann ich bestimmte Zellen statt eines ganzen Blattes rendern?**
-   - Ja, Sie können Zellbereiche angeben mit dem `SheetRender` Optionen für gezieltere Ausgaben.
-3. **Welche Bildformate werden von Aspose.Cells unterstützt?**
-   - Häufig verwendete Formate sind PNG, JPEG und BMP. Eine vollständige Liste finden Sie in der Dokumentation.
-4. **Wie behebe ich Rendering-Fehler?**
-   - Überprüfen Sie die Dateipfade, stellen Sie sicher, dass die Arbeitsmappe korrekt geladen wurde, und validieren Sie Ihre Renderoptionen.
-5. **Ist es möglich, diesen Prozess im Batchmodus zu automatisieren?**
-   - Ja, indem Sie die Logik skripten und die Aufgabenautomatisierungsfunktionen von .NET verwenden.
+
+**Wie gehe ich beim Rendern von Bildern mit großen Excel-Dateien um?**  
+Um die Speichernutzung effektiv zu verwalten, sollten Sie die Blätter einzeln verarbeiten.
+
+**Kann ich bestimmte Zellen statt eines ganzen Blattes rendern?**  
+Ja, Sie können Zellbereiche angeben mit dem `SheetRender` Optionen für gezieltere Ausgaben.
+
+**Welche Bildformate werden von Aspose.Cells unterstützt?**  
+Häufig verwendete Formate sind PNG, JPEG und BMP. Eine vollständige Liste finden Sie in der Dokumentation.
+
+**Wie behebe ich Rendering-Fehler?**  
+Überprüfen Sie die Dateipfade, stellen Sie sicher, dass die Arbeitsmappe korrekt geladen wurde, und validieren Sie Ihre Renderoptionen.
+
+**Ist es möglich, diesen Prozess im Batchmodus zu automatisieren?**  
+Ja, indem Sie die Logik skripten und die Aufgabenautomatisierungsfunktionen von .NET verwenden.
 
 ## Ressourcen
 - [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/)

@@ -121,16 +121,22 @@ I den här handledningen lärde du dig hur du säkrar PDF-dokument med Aspose.Ce
 Nästa steg inkluderar att utforska andra funktioner i Aspose.Cells eller integrera det i dina befintliga dokumenthanteringssystem.
 **Uppmaning till handling:** Börja implementera dessa tekniker idag för att förbättra säkerheten för dina PDF-dokument!
 ## FAQ-sektion
-1. **Hur skapar jag en tillfällig licens för Aspose.Cells?**
-   - Besök [Asposes tillfälliga licenssida](https://purchase.aspose.com/temporary-license/) och följ de angivna instruktionerna.
-2. **Kan jag använda Aspose.Cells utan att köpa en licens?**
-   - Ja, du kan prova det med deras gratis testversion som finns tillgänglig på [släppsida](https://releases.aspose.com/cells/net/).
-3. **Vad händer om jag stöter på kompatibilitetsproblem med .NET-versioner?**
-   - Se till att du har installerat den senaste versionen av Aspose.Cells och kontrollera [Aspose-dokumentation](https://reference.aspose.com/cells/net/) för specifika kompatibilitetsanmärkningar.
-4. **Finns det några begränsningar för dokumentstorleken när man använder Aspose.Cells?**
-   - Även om Aspose.Cells stöder stora filer, var uppmärksam på prestandaaspekter som diskuteras i avsnittet "Prestandaaspekter".
-5. **Hur integrerar jag Aspose.Cells med andra system, som ett CRM?**
-   - Använd Aspose.Cells API för att automatisera säker dokumentgenerering och integrera det i dina befintliga arbetsflöden för sömlös datahantering.
+
+**Hur skapar jag en tillfällig licens för Aspose.Cells?**  
+Besök [Asposes tillfälliga licenssida](https://purchase.aspose.com/temporary-license/) och följ de angivna instruktionerna.
+
+**Kan jag använda Aspose.Cells utan att köpa en licens?**  
+Ja, du kan prova det med deras gratis testversion som finns tillgänglig på [släppsida](https://releases.aspose.com/cells/net/).
+
+**Vad händer om jag stöter på kompatibilitetsproblem med .NET-versioner?**  
+Se till att du har installerat den senaste versionen av Aspose.Cells och kontrollera [Aspose-dokumentation](https://reference.aspose.com/cells/net/) för specifika kompatibilitetsanmärkningar.
+
+**Finns det några begränsningar för dokumentstorleken när man använder Aspose.Cells?**  
+Även om Aspose.Cells stöder stora filer, var uppmärksam på prestandaaspekter som diskuteras i avsnittet "Prestandaaspekter".
+
+**Hur integrerar jag Aspose.Cells med andra system, som ett CRM?**  
+Använd Aspose.Cells API för att automatisera säker dokumentgenerering och integrera det i dina befintliga arbetsflöden för sömlös datahantering.
+
 ## Resurser
 - **Dokumentation:** [Aspose.Cells .NET-dokumentation](https://reference.aspose.com/cells/net/)
 - **Ladda ner:** [Aspose.Cells-utgåvor](https://releases.aspose.com/cells/net/)

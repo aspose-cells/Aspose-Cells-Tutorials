@@ -153,16 +153,20 @@ Ready to take on more challenges? Implement this solution and see how it improve
 
 ## FAQ Section
 
-1. **Can I unprotect multiple sheets at once?**
-   - Yes, loop through `WorksheetCollection` to access and unprotect each sheet individually.
-2. **What happens if the password is incorrect?**
-   - An exception will be thrown; handle this scenario with appropriate error handling logic.
-3. **Is it possible to protect a worksheet again after removing protection?**
-   - Absolutely! Use `worksheet.protect("password")` to reapply protection.
-4. **Can I use Aspose.Cells without purchasing a license for commercial purposes?**
-   - A temporary or purchased license is required for commercial usage beyond the evaluation period.
-5. **What are some common integration challenges with Aspose.Cells?**
-   - Handling large files efficiently and ensuring compatibility across different Excel versions can be challenging but manageable with best practices in place.
+**Can I unprotect multiple sheets at once?**  
+Yes, loop through `WorksheetCollection` to access and unprotect each sheet individually.
+
+**What happens if the password is incorrect?**  
+An exception will be thrown; handle this scenario with appropriate error handling logic.
+
+**Is it possible to protect a worksheet again after removing protection?**  
+Absolutely! Use `worksheet.protect("password")` to reapply protection.
+
+**Can I use Aspose.Cells without purchasing a license for commercial purposes?**  
+A temporary or purchased license is required for commercial usage beyond the evaluation period.
+
+**What are some common integration challenges with Aspose.Cells?**  
+Handling large files efficiently and ensuring compatibility across different Excel versions can be challenging but manageable with best practices in place.
 
 ## Resources
 - [Aspose.Cells Documentation](https://reference.aspose.com/cells/java/)

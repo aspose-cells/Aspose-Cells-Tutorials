@@ -127,20 +127,20 @@ Prêt à l'essayer ? Commencez par intégrer Aspose.Cells à votre prochain pro
 
 ## Section FAQ
 
-1. **Quel est le cas d’utilisation principal d’Aspose.Cells ?**
-   - Conversion de fichiers Excel en différents formats, y compris PDF.
-   
-2. **Puis-je convertir plusieurs feuilles d’un classeur en fichiers PDF séparés ?**
-   - Oui, en parcourant chaque feuille et en les enregistrant individuellement.
+**Quel est le cas d’utilisation principal d’Aspose.Cells ?**  
+Conversion de fichiers Excel en différents formats, y compris PDF.
 
-3. **Est-il possible de personnaliser la sortie PDF (par exemple, en ajoutant des filigranes) ?**
-   - Aspose.Cells propose des options de personnalisation telles que la définition des propriétés de configuration de la page avant la conversion.
+**Puis-je convertir plusieurs feuilles d’un classeur en fichiers PDF séparés ?**  
+Oui, en parcourant chaque feuille et en les enregistrant individuellement.
 
-4. **Comment Aspose.Cells gère-t-il les fichiers Excel volumineux ?**
-   - Il gère efficacement l'utilisation de la mémoire, mais les performances peuvent être optimisées en simplifiant vos documents Excel lorsque cela est possible.
+**Est-il possible de personnaliser la sortie PDF (par exemple, en ajoutant des filigranes) ?**  
+Aspose.Cells propose des options de personnalisation telles que la définition des propriétés de configuration de la page avant la conversion.
 
-5. **Quelles sont les limites de l’utilisation d’une licence d’essai gratuite ?**
-   - La version d'essai peut avoir des restrictions sur la taille du fichier ou les fonctionnalités de conversion ; envisagez d'obtenir une licence temporaire pour bénéficier de toutes les fonctionnalités pendant les tests.
+**Comment Aspose.Cells gère-t-il les fichiers Excel volumineux ?**  
+Il gère efficacement l'utilisation de la mémoire, mais les performances peuvent être optimisées en simplifiant vos documents Excel lorsque cela est possible.
+
+**Quelles sont les limites de l’utilisation d’une licence d’essai gratuite ?**  
+La version d'essai peut avoir des restrictions sur la taille du fichier ou les fonctionnalités de conversion ; envisagez d'obtenir une licence temporaire pour bénéficier de toutes les fonctionnalités pendant les tests.
 
 ## Ressources
 

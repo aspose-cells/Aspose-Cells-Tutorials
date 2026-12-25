@@ -199,5 +199,6 @@ Wir haben untersucht, wie Sie mit Aspose.Cells für Java eine dynamische Excel-A
 Zögern Sie nicht, zu experimentieren und die umfangreichen Möglichkeiten von Aspose.Cells zu erkunden. Viel Spaß beim Programmieren!
 
 ## FAQ-Bereich
-1. **Was ist eine Ausbreitungsformel in Excel?**
-   Eine sich verbreitende Formel wird automatisch aktualisiert, wenn neue Datenzeilen hinzugefügt werden, und gewährleistet so kontinuierliche Genauigkeit ohne manuelles Eingreifen.
+
+**Was ist eine Ausbreitungsformel in Excel?**  
+Eine sich verbreitende Formel wird automatisch aktualisiert, wenn neue Datenzeilen hinzugefügt werden, und gewährleistet so kontinuierliche Genauigkeit ohne manuelles Eingreifen.

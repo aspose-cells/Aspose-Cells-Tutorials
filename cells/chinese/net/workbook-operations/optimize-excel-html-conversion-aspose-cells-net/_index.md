@@ -146,20 +146,20 @@ Aspose.Cells for .NET 可用于各种场景：
 
 ## 常见问题解答部分
 
-1. **Aspose.Cells for .NET 用于什么？**
-   - 它是一个强大的库，用于管理和转换各种格式的电子表格文件，包括 HTML。
-   
-2. **如何开始使用 Aspose.Cells？**
-   - 通过 NuGet 或 CLI 安装包并按照说明设置您的环境。
+**Aspose.Cells for .NET 用于什么？**  
+它是一个强大的库，用于管理和转换各种格式的电子表格文件，包括 HTML。
 
-3. **我可以将大型 Excel 文件转换为 HTML 而不会出现性能问题吗？**
-   - 是的，通过遵循内存管理和批处理的最佳实践。
+**如何开始使用 Aspose.Cells？**  
+通过 NuGet 或 CLI 安装包并按照说明设置您的环境。
 
-4. **HTML 输出中的可扩展列是什么？**
-   - 可扩展的列确保数据动态适应不同的屏幕尺寸。
+**我可以将大型 Excel 文件转换为 HTML 而不会出现性能问题吗？**  
+是的，通过遵循内存管理和批处理的最佳实践。
 
-5. **如何将图像以 Base64 格式嵌入到我的 HTML 输出中？**
-   - 放 `ExportImagesAsBase64` 在您的 HtmlSaveOptions 配置中将其设置为 true。
+**HTML 输出中的可扩展列是什么？**  
+可扩展的列确保数据动态适应不同的屏幕尺寸。
+
+**如何将图像以 Base64 格式嵌入到我的 HTML 输出中？**  
+放 `ExportImagesAsBase64` 在您的 HtmlSaveOptions 配置中将其设置为 true。
 
 ## 资源
 

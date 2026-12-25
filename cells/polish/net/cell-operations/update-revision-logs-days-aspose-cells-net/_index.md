@@ -141,20 +141,20 @@ Dzięki temu przewodnikowi nauczyłeś się, jak skutecznie zarządzać dziennik
 
 ## Sekcja FAQ
 
-1. **Co zrobić, jeśli podczas zapisywania skoroszytu wystąpią błędy?**
-   - Sprawdź, czy wszystkie ścieżki są ustawione poprawnie i czy uprawnienia pozwalają na zapisywanie plików.
+**Co zrobić, jeśli podczas zapisywania skoroszytu wystąpią błędy?**  
+Sprawdź, czy wszystkie ścieżki są ustawione poprawnie i czy uprawnienia pozwalają na zapisywanie plików.
 
-2. **Jak mogę dynamicznie dostosować liczbę dni?**
-   - Modyfikować `DaysPreservingHistory` na podstawie danych wprowadzonych przez użytkownika lub wstępnie zdefiniowanych warunków.
+**Jak mogę dynamicznie dostosować liczbę dni?**  
+Modyfikować `DaysPreservingHistory` na podstawie danych wprowadzonych przez użytkownika lub wstępnie zdefiniowanych warunków.
 
-3. **Czy można całkowicie wyłączyć rejestry rewizji?**
-   - Tak, poprzez ustawienie `DaysPreservingHistory` na 0, de facto wyłączasz zachowywanie dziennika.
+**Czy można całkowicie wyłączyć rejestry rewizji?**  
+Tak, poprzez ustawienie `DaysPreservingHistory` na 0, de facto wyłączasz zachowywanie dziennika.
 
-4. **Czy mogę zastosować tę funkcję w procesach wsadowych?**
-   - Oczywiście! Można to zintegrować ze skryptami do przetwarzania wielu skoroszytów.
+**Czy mogę zastosować tę funkcję w procesach wsadowych?**  
+Oczywiście! Można to zintegrować ze skryptami do przetwarzania wielu skoroszytów.
 
-5. **Jak wydajnie obsługiwać duże pliki Excela?**
-   - Wykorzystaj funkcje Aspose.Cells przeznaczone do optymalizacji wydajności przy użyciu obszernych zestawów danych.
+**Jak wydajnie obsługiwać duże pliki Excela?**  
+Wykorzystaj funkcje Aspose.Cells przeznaczone do optymalizacji wydajności przy użyciu obszernych zestawów danych.
 
 ## Zasoby
 

@@ -130,16 +130,21 @@ tym samouczku nauczyłeś się, jak tworzyć i zarządzać skoroszytami programu
 **Następne kroki**: Spróbuj wdrożyć mały projekt, który automatyzuje aspekt Twojego bieżącego przepływu pracy przy użyciu Aspose.Cells dla .NET. Poznaj dodatkowe funkcje, takie jak tworzenie wykresów lub walidacja danych, aby rozszerzyć swój zestaw narzędzi.
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.Cells dla .NET?**
-   - Jest to rozbudowana biblioteka do zarządzania plikami Excela w aplikacjach .NET, oferująca takie funkcjonalności, jak tworzenie skoroszytów, obliczanie formuł i zarządzanie arkuszami.
-2. **Jak zainstalować Aspose.Cells dla .NET?**
-   - Aby dodać pakiet do projektu, użyj menedżera pakietów NuGet lub interfejsu wiersza poleceń .NET, jak pokazano wcześniej.
-3. **Czy mogę używać Aspose.Cells bez zakupu licencji?**
-   - Tak, możesz zacząć od bezpłatnego okresu próbnego, a następnie, jeśli zajdzie taka potrzeba, poprosić o tymczasową licencję.
-4. **Jak aktualizować odwołania podczas usuwania wierszy/kolumn w programie Excel za pomocą Aspose.Cells?**
-   - Używać `DeleteOptions` z `UpdateReference` właściwość ustawiona na true.
-5. **Gdzie mogę znaleźć więcej dokumentacji na temat Aspose.Cells dla .NET?**
-   - Odwiedzać [Oficjalna dokumentacja Aspose](https://reference.aspose.com/cells/net/) aby uzyskać kompleksowe przewodniki i przykłady.
+
+**Czym jest Aspose.Cells dla .NET?**  
+Jest to rozbudowana biblioteka do zarządzania plikami Excela w aplikacjach .NET, oferująca takie funkcjonalności, jak tworzenie skoroszytów, obliczanie formuł i zarządzanie arkuszami.
+
+**Jak zainstalować Aspose.Cells dla .NET?**  
+Aby dodać pakiet do projektu, użyj menedżera pakietów NuGet lub interfejsu wiersza poleceń .NET, jak pokazano wcześniej.
+
+**Czy mogę używać Aspose.Cells bez zakupu licencji?**  
+Tak, możesz zacząć od bezpłatnego okresu próbnego, a następnie, jeśli zajdzie taka potrzeba, poprosić o tymczasową licencję.
+
+**Jak aktualizować odwołania podczas usuwania wierszy/kolumn w programie Excel za pomocą Aspose.Cells?**  
+Używać `DeleteOptions` z `UpdateReference` właściwość ustawiona na true.
+
+**Gdzie mogę znaleźć więcej dokumentacji na temat Aspose.Cells dla .NET?**  
+Odwiedzać [Oficjalna dokumentacja Aspose](https://reference.aspose.com/cells/net/) aby uzyskać kompleksowe przewodniki i przykłady.
 
 ## Zasoby
 - **Dokumentacja**:Przeglądaj szczegółowe przewodniki na [Dokumentacja Aspose](https://reference.aspose.com/cells/net/)

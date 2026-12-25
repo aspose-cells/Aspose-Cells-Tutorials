@@ -139,20 +139,20 @@ Explore recursos mais avançados do Aspose.Cells mergulhando no [documentação]
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.Cells para .NET?**
-   - Uma biblioteca poderosa para manipulação de arquivos do Excel no .NET, permitindo que você crie e modifique arquivos do Excel programaticamente.
+**O que é Aspose.Cells para .NET?**  
+Uma biblioteca poderosa para manipulação de arquivos do Excel no .NET, permitindo que você crie e modifique arquivos do Excel programaticamente.
 
-2. **Como instalo o Aspose.Cells usando o NuGet?**
-   - Usar `dotnet add package Aspose.Cells` ou `PM> NuGet\Install-Package Aspose.Cells`.
+**Como instalo o Aspose.Cells usando o NuGet?**  
+Usar `dotnet add package Aspose.Cells` ou `PM> NuGet\Install-Package Aspose.Cells`.
 
-3. **Posso aplicar vários estilos a uma única célula com o Aspose.Cells?**
-   - Sim, você pode aplicar várias opções de formatação para aprimorar seus arquivos do Excel.
+**Posso aplicar vários estilos a uma única célula com o Aspose.Cells?**  
+Sim, você pode aplicar várias opções de formatação para aprimorar seus arquivos do Excel.
 
-4. **O que devo fazer se a criação do diretório falhar?**
-   - Verifique as permissões e certifique-se de que o caminho esteja correto. Trate exceções com elegância no seu código.
+**O que devo fazer se a criação do diretório falhar?**  
+Verifique as permissões e certifique-se de que o caminho esteja correto. Trate exceções com elegância no seu código.
 
-5. **Onde posso encontrar mais recursos sobre como usar o Aspose.Cells para .NET?**
-   - Visite o [Documentação Aspose](https://reference.aspose.com/cells/net/) para guias e exemplos abrangentes.
+**Onde posso encontrar mais recursos sobre como usar o Aspose.Cells para .NET?**  
+Visite o [Documentação Aspose](https://reference.aspose.com/cells/net/) para guias e exemplos abrangentes.
 
 ## Recursos
 - **Documentação:** Explore referências detalhadas de API em [Documentação Aspose](https://reference.aspose.com/cells/net/).

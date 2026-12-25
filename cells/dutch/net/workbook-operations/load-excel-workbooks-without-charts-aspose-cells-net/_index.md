@@ -133,20 +133,20 @@ Klaar om het uit te proberen? Implementeer deze oplossing en zie hoe het uw data
 
 ## FAQ-sectie
 
-1. **Wat is LoadDataFilterOptions?**
-   - Het is een opsomming waarmee u kunt opgeven welke onderdelen van de werkmap moeten worden geladen, bijvoorbeeld werkbladen of grafieken.
-   
-2. **Kan ik werkmappen laden vanuit een database met behulp van Aspose.Cells?**
-   - Ja, nadat u de gegevens in het geheugen hebt opgeslagen, kunt u Aspose.Cells gebruiken om deze op een vergelijkbare manier te verwerken.
+**Wat is LoadDataFilterOptions?**  
+Het is een opsomming waarmee u kunt opgeven welke onderdelen van de werkmap moeten worden geladen, bijvoorbeeld werkbladen of grafieken.
 
-3. **Hoe kan ik grote Excel-bestanden efficiënt verwerken met Aspose.Cells?**
-   - Gebruik maken `LoadFilter` opties om onnodige elementen uit te sluiten en overweeg om grote bestanden, indien mogelijk, op te splitsen in kleinere bestanden.
+**Kan ik werkmappen laden vanuit een database met behulp van Aspose.Cells?**  
+Ja, nadat u de gegevens in het geheugen hebt opgeslagen, kunt u Aspose.Cells gebruiken om deze op een vergelijkbare manier te verwerken.
 
-4. **In welke formaten kan ik een werkmap opslaan met Aspose.Cells?**
-   - Naast PDF kunt u werkmappen opslaan in verschillende formaten, waaronder Excel, CSV, HTML en meer.
+**Hoe kan ik grote Excel-bestanden efficiënt verwerken met Aspose.Cells?**  
+Gebruik maken `LoadFilter` opties om onnodige elementen uit te sluiten en overweeg om grote bestanden, indien mogelijk, op te splitsen in kleinere bestanden.
 
-5. **Is er ondersteuning voor diagrammanipulatie met Aspose.Cells?**
-   - Hoewel deze tutorial zich richt op het uitsluiten van grafieken, biedt Aspose.Cells uitgebreide functies om grafiekgegevens te manipuleren wanneer dat nodig is.
+**In welke formaten kan ik een werkmap opslaan met Aspose.Cells?**  
+Naast PDF kunt u werkmappen opslaan in verschillende formaten, waaronder Excel, CSV, HTML en meer.
+
+**Is er ondersteuning voor diagrammanipulatie met Aspose.Cells?**  
+Hoewel deze tutorial zich richt op het uitsluiten van grafieken, biedt Aspose.Cells uitgebreide functies om grafiekgegevens te manipuleren wanneer dat nodig is.
 
 ## Bronnen
 

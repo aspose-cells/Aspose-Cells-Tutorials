@@ -119,16 +119,22 @@ Cette section montre comment styliser une cellule à l’aide de diverses option
 En suivant ce guide, vous disposez désormais des outils nécessaires pour styliser efficacement les cellules de vos fichiers Excel avec Aspose.Cells pour Java. Cela améliore non seulement la présentation de vos données, mais vous fait également gagner du temps par rapport aux ajustements manuels. Découvrez d'autres fonctionnalités d'Aspose.Cells en visitant leur site. [documentation](https://reference.aspose.com/cells/java/).
 Prêt à personnaliser vos feuilles Excel ? Essayez-le et explorez les possibilités !
 ## Section FAQ
-1. **Comment définir des polices personnalisées dans les cellules ?**
-   - Utiliser `Font` méthodes de classe comme `setFontName()` et `setBold()`.
-2. **Puis-je appliquer des styles de manière conditionnelle en fonction des valeurs des cellules ?**
-   - Oui, utilisez la logique Java pour déterminer les conditions avant d’appliquer les styles.
-3. **Que faire si mon classeur contient plusieurs feuilles ?**
-   - Accédez-y en utilisant le `getWorksheets().get(index)` méthode.
-4. **Comment gérer efficacement les fichiers Excel volumineux ?**
-   - Traitez les données par blocs et optimisez l'utilisation de la mémoire avec les fonctionnalités de streaming d'Aspose.
-5. **Où puis-je trouver des options de style supplémentaires ?**
-   - Consultez le [Documentation d'Aspose.Cells pour Java](https://reference.aspose.com/cells/java/).
+
+**Comment définir des polices personnalisées dans les cellules ?**  
+Utiliser `Font` méthodes de classe comme `setFontName()` et `setBold()`.
+
+**Puis-je appliquer des styles de manière conditionnelle en fonction des valeurs des cellules ?**  
+Oui, utilisez la logique Java pour déterminer les conditions avant d’appliquer les styles.
+
+**Que faire si mon classeur contient plusieurs feuilles ?**  
+Accédez-y en utilisant le `getWorksheets().get(index)` méthode.
+
+**Comment gérer efficacement les fichiers Excel volumineux ?**  
+Traitez les données par blocs et optimisez l'utilisation de la mémoire avec les fonctionnalités de streaming d'Aspose.
+
+**Où puis-je trouver des options de style supplémentaires ?**  
+Consultez le [Documentation d'Aspose.Cells pour Java](https://reference.aspose.com/cells/java/).
+
 ## Ressources
 - [Documentation](https://reference.aspose.com/cells/java/)
 - [Télécharger la bibliothèque](https://releases.aspose.com/cells/java/)

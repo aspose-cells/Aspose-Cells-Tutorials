@@ -171,20 +171,20 @@ Aspose.Cells for Java 简化了各种实际任务：
 
 ## 常见问题解答部分
 
-1. **Aspose.Cells 所需的最低 Java 版本是多少？**
-   - Aspose.Cells 支持 Java 8 及更高版本。
+**Aspose.Cells 所需的最低 Java 版本是多少？**  
+Aspose.Cells 支持 Java 8 及更高版本。
 
-2. **我可以使用 Aspose.Cells 从头开始创建 Excel 文件吗？**
-   - 是的，你可以发起新的 `Workbook` 对象而不加载现有文件。
+**我可以使用 Aspose.Cells 从头开始创建 Excel 文件吗？**  
+是的，你可以发起新的 `Workbook` 对象而不加载现有文件。
 
-3. **如何使用 Aspose.Cells 高效处理大型 Excel 文件？**
-   - 以更小的段处理数据并优化内存设置以获得更好的性能。
+**如何使用 Aspose.Cells 高效处理大型 Excel 文件？**  
+以更小的段处理数据并优化内存设置以获得更好的性能。
 
-4. **是否支持不同的 Excel 格式，如 .xlsx 或 .xlsm？**
-   - 是的，Aspose.Cells 支持各种 Excel 格式，包括 `.xls`， `.xlsx`， 和 `。xlsm`.
+**是否支持不同的 Excel 格式，如 .xlsx 或 .xlsm？**  
+是的，Aspose.Cells 支持各种 Excel 格式，包括 `.xls`， `.xlsx`， 和 `。xlsm`.
 
-5. **我可以同时对多个工作表执行操作吗？**
-   - 虽然无法直接进行多页操作，但可以迭代 `WorksheetCollection` 允许批处理。
+**我可以同时对多个工作表执行操作吗？**  
+虽然无法直接进行多页操作，但可以迭代 `WorksheetCollection` 允许批处理。
 
 ## 资源
 

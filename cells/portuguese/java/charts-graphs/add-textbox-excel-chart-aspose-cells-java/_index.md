@@ -195,19 +195,6 @@ Percorremos a adição de um TextBox a um gráfico Excel usando Aspose.Cells par
 
 **Próximos Passos:** Experimente aplicando estilos diferentes ou explorando outros tipos de gráficos disponíveis no Aspose.Cells. Consulte a documentação em [Aspose Reference](https://reference.aspose.com/cells/java/) para funcionalidades mais avançadas.
 
-## Seção de Perguntas Frequentes
-
-1. **Posso adicionar múltiplos TextBoxes a um gráfico?**
-   - Sim, você pode repetir o método `addTextBoxInChart` conforme necessário com coordenadas diferentes.
-2. **O que acontece se meu arquivo Excel não contiver gráficos?**
-   - Tentar acessar um gráfico inexistente resultará em uma exceção. Certifique‑se de que sua pasta de trabalho contém ao menos um gráfico antes de prosseguir.
-3. **É possível salvar arquivos em formatos diferentes de .xls?**
-   - Sim, você pode usar diferentes opções de `SaveFormat` como `XLSX`, conforme suas necessidades.
-4. **Como tratar exceções durante operações de arquivo?**
-   - Implemente blocos try‑catch ao redor das operações de carregamento e gravação de arquivos para gerenciar erros de forma elegante.
-5. **Aspose.Cells para Java pode ser usado com outras linguagens de programação?**
-   - Embora este guia foque em Java, Aspose.Cells também está disponível para .NET, C++ e mais. Consulte a [documentação](https://reference.aspose.com/cells/java/) para guias específicos de linguagem.
-
 ## Perguntas Frequentes
 
 **P: A adição de um TextBox afeta o desempenho do gráfico?**  
@@ -224,6 +211,21 @@ R: Uma licença comprada do Aspose.Cells remove todas as restrições de avalia�
 
 **P: Onde posso encontrar mais exemplos de manipulação de gráficos?**  
 R: A documentação oficial do Aspose.Cells e o repositório de exemplos contêm diversos cenários, incluindo séries dinâmicas, tipos de gráficos e estilização.
+
+**P: Posso adicionar múltiplos TextBoxes a um gráfico?**  
+R: Sim, você pode repetir o método `addTextBoxInChart` conforme necessário com coordenadas diferentes.
+
+**P: O que acontece se meu arquivo Excel não contiver gráficos?**  
+R: Tentar acessar um gráfico inexistente resultará em uma exceção. Certifique‑se de que sua pasta de trabalho contém ao menos um gráfico antes de prosseguir.
+
+**P: É possível salvar arquivos em formatos diferentes de .xls?**  
+R: Sim, você pode usar diferentes opções de `SaveFormat` como `XLSX`, conforme suas necessidades.
+
+**P: Como tratar exceções durante operações de arquivo?**  
+R: Implemente blocos try‑catch ao redor das operações de carregamento e gravação de arquivos para gerenciar erros de forma elegante.
+
+**P: Aspose.Cells para Java pode ser usado com outras linguagens de programação?**  
+R: Embora este guia foque em Java, Aspose.Cells também está disponível para .NET, C++ e mais. Consulte a [documentação](https://reference.aspose.com/cells/java/) para guias específicos de linguagem.
 
 ## Recursos
 

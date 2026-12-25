@@ -156,16 +156,21 @@ Optymalizacja wydajności jest kluczowa podczas pracy z dużymi plikami programu
 Opanowując Aspose.Cells for Java, odblokowałeś potężny zestaw narzędzi do manipulacji plikami Excela. Niezależnie od tego, czy automatyzujesz raporty, czy konsolidujesz dane, te umiejętności mogą znacznie usprawnić Twój przepływ pracy. Aby lepiej poznać możliwości Aspose.Cells, rozważ zanurzenie się w [oficjalna dokumentacja](https://reference.aspose.com/cells/java/).
 
 ## Sekcja FAQ
-1. **Jak radzić sobie z błędami podczas ładowania plików?**
-   - Użyj bloków try-catch do zarządzania wyjątkami, takimi jak `FileNotFoundException`.
-2. **Czy mogę konwertować pliki Excel do innych formatów za pomocą Aspose.Cells?**
-   - Tak, Aspose.Cells obsługuje eksportowanie skoroszytów do różnych formatów, takich jak PDF i CSV.
-3. **Co zrobić, jeśli nazwy arkuszy roboczych zawierają spacje?**
-   - Podczas wywoływania metod takich jak `addCopy`.
-4. **Czy można manipulować plikami Excela bez ich wcześniejszego zapisania na dysku?**
-   - Tak, możesz pracować ze strumieniami bezpośrednio, korzystając z obsługi plików w pamięci przez Aspose.Cells.
-5. **Jak mogę mieć pewność, że moja aplikacja będzie skalować się wydajnie w przypadku dużych plików Excela?**
-   - Zoptymalizuj, redukując zbędne operacje i wykorzystując techniki przetwarzania wsadowego.
+
+**Jak radzić sobie z błędami podczas ładowania plików?**  
+Użyj bloków try-catch do zarządzania wyjątkami, takimi jak `FileNotFoundException`.
+
+**Czy mogę konwertować pliki Excel do innych formatów za pomocą Aspose.Cells?**  
+Tak, Aspose.Cells obsługuje eksportowanie skoroszytów do różnych formatów, takich jak PDF i CSV.
+
+**Co zrobić, jeśli nazwy arkuszy roboczych zawierają spacje?**  
+Podczas wywoływania metod takich jak `addCopy`.
+
+**Czy można manipulować plikami Excela bez ich wcześniejszego zapisania na dysku?**  
+Tak, możesz pracować ze strumieniami bezpośrednio, korzystając z obsługi plików w pamięci przez Aspose.Cells.
+
+**Jak mogę mieć pewność, że moja aplikacja będzie skalować się wydajnie w przypadku dużych plików Excela?**  
+Zoptymalizuj, redukując zbędne operacje i wykorzystując techniki przetwarzania wsadowego.
 
 ## Zasoby
 W celu dalszych eksploracji:

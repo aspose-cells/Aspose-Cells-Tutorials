@@ -159,20 +159,20 @@ Ya aprendió a eliminar eficazmente los controles ActiveX de los libros de Excel
 
 ## Sección de preguntas frecuentes (H2)
 
-1. **¿Qué es un control ActiveX en Excel?**
-   - Un control ActiveX es un componente que amplía la funcionalidad de Excel al proporcionar elementos interactivos como botones y formularios.
-   
-2. **¿Puedo eliminar otros tipos de formas además de los controles ActiveX?**
-   - Sí, Aspose.Cells le permite acceder y manipular varios tipos de formas dentro de un libro de Excel.
+**¿Qué es un control ActiveX en Excel?**  
+Un control ActiveX es un componente que amplía la funcionalidad de Excel al proporcionar elementos interactivos como botones y formularios.
 
-3. **¿Es posible automatizar este proceso para múltiples archivos?**
-   - ¡Claro! Puedes escribir un script para iterar sobre varios libros de trabajo y aplicar la misma lógica programáticamente.
+**¿Puedo eliminar otros tipos de formas además de los controles ActiveX?**  
+Sí, Aspose.Cells le permite acceder y manipular varios tipos de formas dentro de un libro de Excel.
 
-4. **¿Cuáles son algunos problemas comunes al utilizar Aspose.Cells?**
-   - Los problemas comunes incluyen dependencias faltantes o rutas de archivos incorrectas, que puedes resolver verificando la configuración y las configuraciones de tu proyecto.
+**¿Es posible automatizar este proceso para múltiples archivos?**  
+¡Claro! Puedes escribir un script para iterar sobre varios libros de trabajo y aplicar la misma lógica programáticamente.
 
-5. **¿Cómo manejo archivos grandes de Excel con Aspose.Cells?**
-   - Para gestionar archivos grandes de manera eficiente, considere optimizar el uso de la memoria aprovechando los métodos de transmisión proporcionados por Aspose.Cells.
+**¿Cuáles son algunos problemas comunes al utilizar Aspose.Cells?**  
+Los problemas comunes incluyen dependencias faltantes o rutas de archivos incorrectas, que puedes resolver verificando la configuración y las configuraciones de tu proyecto.
+
+**¿Cómo manejo archivos grandes de Excel con Aspose.Cells?**  
+Para gestionar archivos grandes de manera eficiente, considere optimizar el uso de la memoria aprovechando los métodos de transmisión proporcionados por Aspose.Cells.
 
 ## Recursos
 

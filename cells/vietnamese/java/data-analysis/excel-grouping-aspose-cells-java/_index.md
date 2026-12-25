@@ -154,16 +154,21 @@ Trong hướng dẫn này, chúng tôi đã hướng dẫn các bước nhóm v�
 **Các bước tiếp theo:** Thử nghiệm với các nhóm khác nhau hoặc tích hợp các tính năng này vào các ứng dụng Java hiện có của bạn.
 
 ## Phần Câu hỏi thường gặp
-1. **Mục đích của việc nhóm các hàng/cột là gì?**
-   - Nhóm sẽ sắp xếp dữ liệu để dễ đọc và phân tích hơn.
-2. **Tôi có thể hủy nhóm các hàng sau khi chúng được nhóm lại không?**
-   - Có, bạn có thể sử dụng `cells.ungroupRows()` hoặc `cells.ungroupColumns()` để đảo ngược nhóm.
-3. **Điều gì xảy ra nếu tôi thử nhóm các hàng/cột không liền kề?**
-   - Việc nhóm chỉ áp dụng cho các phạm vi liền kề; việc cố gắng nhóm các phạm vi không liền kề sẽ dẫn đến lỗi.
-4. **Làm sao tôi có thể đảm bảo giấy phép của mình được thiết lập đúng cho Aspose.Cells?**
-   - Làm theo hướng dẫn trên trang web Aspose để tải xuống và áp dụng tệp giấy phép của bạn một cách chính xác.
-5. **Có thể nhóm các hàng/cột trên nhiều trang tính không?**
-   - Mặc dù bạn có thể lặp lại nhiều trang tính, việc nhóm sẽ được thực hiện theo từng phiên bản trang tính.
+
+**Mục đích của việc nhóm các hàng/cột là gì?**  
+Nhóm sẽ sắp xếp dữ liệu để dễ đọc và phân tích hơn.
+
+**Tôi có thể hủy nhóm các hàng sau khi chúng được nhóm lại không?**  
+Có, bạn có thể sử dụng `cells.ungroupRows()` hoặc `cells.ungroupColumns()` để đảo ngược nhóm.
+
+**Điều gì xảy ra nếu tôi thử nhóm các hàng/cột không liền kề?**  
+Việc nhóm chỉ áp dụng cho các phạm vi liền kề; việc cố gắng nhóm các phạm vi không liền kề sẽ dẫn đến lỗi.
+
+**Làm sao tôi có thể đảm bảo giấy phép của mình được thiết lập đúng cho Aspose.Cells?**  
+Làm theo hướng dẫn trên trang web Aspose để tải xuống và áp dụng tệp giấy phép của bạn một cách chính xác.
+
+**Có thể nhóm các hàng/cột trên nhiều trang tính không?**  
+Mặc dù bạn có thể lặp lại nhiều trang tính, việc nhóm sẽ được thực hiện theo từng phiên bản trang tính.
 
 ## Tài nguyên
 - [Tài liệu Java Aspose.Cells](https://reference.aspose.com/cells/java/)

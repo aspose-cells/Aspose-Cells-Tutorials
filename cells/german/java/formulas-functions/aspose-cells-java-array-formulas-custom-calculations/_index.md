@@ -211,16 +211,21 @@ Sie beherrschen nun das Festlegen von Array-Formeln, das Anwenden von Zahlenform
 Bereit für den nächsten Schritt? Tauchen Sie ein in fortgeschrittenere Themen oder integrieren Sie diese Lösungen in Ihre aktuellen Projekte!
 
 ## FAQ-Bereich
-1. **Was ist eine Array-Formel in Excel?**
-   - Arrayformeln führen mehrere Berechnungen für ein oder mehrere Elemente in einem Bereich durch.
-2. **Wie wende ich Zahlenstile mit Aspose.Cells an?**
-   - Verwenden Sie die `setNumber` -Methode auf dem Stilobjekt einer Zelle, um es zu formatieren.
-3. **Kann ich die Berechnungslogik mit Aspose.Cells anpassen?**
-   - Ja, durch die Einrichtung benutzerdefinierter Funktionen und die Verwendung `CalculationOptions`.
-4. **Welche Vorteile bietet der manuelle Berechnungsmodus?**
-   - Es verbessert die Leistung, indem unnötige Neuberechnungen verhindert werden.
-5. **Wie speichere ich eine Arbeitsmappe mit Aspose.Cells als PDF?**
-   - Verwenden Sie die `save` Methode mit der entsprechenden Dateierweiterung (`.pdf`).
+
+**Was ist eine Array-Formel in Excel?**  
+Arrayformeln führen mehrere Berechnungen für ein oder mehrere Elemente in einem Bereich durch.
+
+**Wie wende ich Zahlenstile mit Aspose.Cells an?**  
+Verwenden Sie die `setNumber` -Methode auf dem Stilobjekt einer Zelle, um es zu formatieren.
+
+**Kann ich die Berechnungslogik mit Aspose.Cells anpassen?**  
+Ja, durch die Einrichtung benutzerdefinierter Funktionen und die Verwendung `CalculationOptions`.
+
+**Welche Vorteile bietet der manuelle Berechnungsmodus?**  
+Es verbessert die Leistung, indem unnötige Neuberechnungen verhindert werden.
+
+**Wie speichere ich eine Arbeitsmappe mit Aspose.Cells als PDF?**  
+Verwenden Sie die `save` Methode mit der entsprechenden Dateierweiterung (`.pdf`).
 
 ## Ressourcen
 - [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/java/)

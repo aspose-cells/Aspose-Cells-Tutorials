@@ -162,20 +162,20 @@ I den här handledningen har du lärt dig hur du skyddar dina Excel-kalkylblad m
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Cells?**
-   - Ett kraftfullt bibliotek för att hantera Excel-filer i .NET-miljöer, som erbjuder ett brett utbud av funktioner inklusive arkskydd.
+**Vad är Aspose.Cells?**  
+Ett kraftfullt bibliotek för att hantera Excel-filer i .NET-miljöer, som erbjuder ett brett utbud av funktioner inklusive arkskydd.
 
-2. **Hur hanterar jag fel när jag använder lösenordsskydd?**
-   - Se till att du har rätt sökvägar för filer och att din licens (om det behövs) är korrekt konfigurerad.
+**Hur hanterar jag fel när jag använder lösenordsskydd?**  
+Se till att du har rätt sökvägar för filer och att din licens (om det behövs) är korrekt konfigurerad.
 
-3. **Kan jag bara skydda specifika delar av ett kalkylblad?**
-   - Ja, Aspose.Cells tillåter detaljerad kontroll över vilka element som skyddas i ett kalkylblad.
+**Kan jag bara skydda specifika delar av ett kalkylblad?**  
+Ja, Aspose.Cells tillåter detaljerad kontroll över vilka element som skyddas i ett kalkylblad.
 
-4. **Är det möjligt att ta bort skyddet från ett kalkylblad?**
-   - Absolut. Använd `Unprotect` metod med rätt lösenord.
+**Är det möjligt att ta bort skyddet från ett kalkylblad?**  
+Absolut. Använd `Unprotect` metod med rätt lösenord.
 
-5. **Vilka filformat stöder Aspose.Cells för att skydda ark?**
-   - Den stöder olika Excel-format inklusive XLS, XLSX och fler.
+**Vilka filformat stöder Aspose.Cells för att skydda ark?**  
+Den stöder olika Excel-format inklusive XLS, XLSX och fler.
 
 ## Resurser
 

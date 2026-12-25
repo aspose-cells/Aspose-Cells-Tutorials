@@ -140,20 +140,21 @@ I den här guiden har du lärt dig hur du använder Aspose.Cells för .NET för 
 Försök att implementera den här lösningen i dina projekt idag!
 
 ## FAQ-sektion
-1. **Vad är en XLSB-fil?**
-   - En XLSB-fil (Excel Binary Workbook) är en binär version av de traditionella .xls- eller .xlsx-formaten, optimerad för prestanda.
 
-2. **Kan Aspose.Cells hantera andra Excel-filtyper?**
-   - Ja, den stöder olika Excel-format, inklusive .xls, .xlsx och .xlsm.
+**Vad är en XLSB-fil?**  
+En XLSB-fil (Excel Binary Workbook) är en binär version av de traditionella .xls- eller .xlsx-formaten, optimerad för prestanda.
 
-3. **Hur felsöker jag anslutningsproblem i XLSB-filer?**
-   - Kontrollera att dina databasanslutningssträngar är korrekta och se till att alla nödvändiga drivrutiner är installerade.
+**Kan Aspose.Cells hantera andra Excel-filtyper?**  
+Ja, den stöder olika Excel-format, inklusive .xls, .xlsx och .xlsm.
 
-4. **Vad händer om mina ändringar inte sparas korrekt?**
-   - Kontrollera skrivbehörigheterna i utdatakatalogen och validera filsökvägarna.
+**Hur felsöker jag anslutningsproblem i XLSB-filer?**  
+Kontrollera att dina databasanslutningssträngar är korrekta och se till att alla nödvändiga drivrutiner är installerade.
 
-5. **Finns det stöd för att modifiera flera anslutningar samtidigt?**
-   - Ja, du kan iterera över `wb.DataConnections` för att ändra flera poster i en loop.
+**Vad händer om mina ändringar inte sparas korrekt?**  
+Kontrollera skrivbehörigheterna i utdatakatalogen och validera filsökvägarna.
+
+**Finns det stöd för att modifiera flera anslutningar samtidigt?**  
+Ja, du kan iterera över `wb.DataConnections` för att ändra flera poster i en loop.
 
 ## Resurser
 - [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/)

@@ -102,16 +102,22 @@ So gewährleisten Sie eine optimale Leistung bei der Verwendung von Aspose.Cells
 Diese Anleitung beschreibt das Kopieren mehrerer Spalten innerhalb eines Arbeitsblatts mit Aspose.Cells Java, von der Einrichtung Ihrer Umgebung bis zur Implementierung des Codes. Automatisieren Sie wiederkehrende Aufgaben in Excel und optimieren Sie Ihre Datenverwaltungsprozesse.
 **Nächste Schritte**: Entdecken Sie weitere Funktionen von Aspose.Cells für Java, wie z. B. bedingte Formatierung oder Diagrammerstellung, um Ihre Excel-Automatisierungskenntnisse weiter zu verbessern.
 ## FAQ-Bereich
-1. **Wie behebe ich Fehler beim Kopieren von Spalten?**
-   - Stellen Sie sicher, dass die Quell- und Zielindizes korrekt sind und innerhalb der Grenzen der verfügbaren Daten liegen.
-2. **Kann ich mit Aspose.Cells Spalten zwischen verschiedenen Arbeitsblättern kopieren?**
-   - Ja, durch Zugriff auf ein anderes Arbeitsblatt `Cells` Sammlung auf ähnliche Weise, wie wir auf das Blatt „Spalten“ zugegriffen haben.
-3. **Was soll ich tun, wenn meine kopierten Spalten Formeln enthalten, die aktualisiert werden müssen?**
-   - Berechnen oder aktualisieren Sie abhängige Zellen nach dem Kopieren mit Arbeitsmappenmethoden wie `calculateFormula()`.
-4. **Gibt es eine Begrenzung für die Anzahl der Spalten, die ich kopieren kann?**
-   - Im Allgemeinen gibt es keine feste Grenze, außer Speicherbeschränkungen und den Spaltengrenzen von Excel (z. B. 16.384 in modernen Versionen).
-5. **Wie integriere ich diese Funktionalität in eine vorhandene Java-Anwendung?**
-   - Importieren Sie Aspose.Cells-Klassen, initialisieren Sie eine `Workbook` Objekt durch Ihren Dateipfad und wenden Sie die Methoden wie gezeigt an.
+
+**Wie behebe ich Fehler beim Kopieren von Spalten?**  
+Stellen Sie sicher, dass die Quell- und Zielindizes korrekt sind und innerhalb der Grenzen der verfügbaren Daten liegen.
+
+**Kann ich mit Aspose.Cells Spalten zwischen verschiedenen Arbeitsblättern kopieren?**  
+Ja, durch Zugriff auf ein anderes Arbeitsblatt `Cells` Sammlung auf ähnliche Weise, wie wir auf das Blatt „Spalten“ zugegriffen haben.
+
+**Was soll ich tun, wenn meine kopierten Spalten Formeln enthalten, die aktualisiert werden müssen?**  
+Berechnen oder aktualisieren Sie abhängige Zellen nach dem Kopieren mit Arbeitsmappenmethoden wie `calculateFormula()`.
+
+**Gibt es eine Begrenzung für die Anzahl der Spalten, die ich kopieren kann?**  
+Im Allgemeinen gibt es keine feste Grenze, außer Speicherbeschränkungen und den Spaltengrenzen von Excel (z. B. 16.384 in modernen Versionen).
+
+**Wie integriere ich diese Funktionalität in eine vorhandene Java-Anwendung?**  
+Importieren Sie Aspose.Cells-Klassen, initialisieren Sie eine `Workbook` Objekt durch Ihren Dateipfad und wenden Sie die Methoden wie gezeigt an.
+
 ## Ressourcen
 - [Aspose.Cells für Java-Dokumentation](https://reference.aspose.com/cells/java/)
 - [Neueste Version herunterladen](https://releases.aspose.com/cells/java/)

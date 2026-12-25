@@ -171,16 +171,20 @@ Zachęcamy do wypróbowania tego rozwiązania w swoich projektach. W przypadku j
 
 ## Sekcja FAQ
 
-1. **Czym jest niestandardowy dostawca strumieni?**
-   - Komponent zarządzający strumieniami plików podczas procesów eksportu danych, umożliwiający dostosowywanie ścieżek i zarządzanie cyklem życia.
-2. **Jak skonfigurować Aspose.Cells dla platformy .NET?**
-   - Zainstaluj za pomocą Menedżera pakietów NuGet lub .NET CLI, a następnie skonfiguruj projekt przy użyciu niezbędnej licencji.
-3. **Czy mogę użyć Aspose.Cells do eksportowania formatów innych niż HTML?**
-   - Tak, obsługuje wiele formatów, takich jak PDF i CSV.
-4. **Jakie są najczęstsze problemy występujące podczas korzystania z niestandardowych dostawców strumieni?**
-   - Błędy takie jak `DirectoryNotFoundException` lub wyjątki dostępu do plików mogą wystąpić, jeśli ścieżki nie są poprawnie skonfigurowane.
-5. **Gdzie mogę znaleźć więcej materiałów na temat Aspose.Cells .NET?**
-   - Sprawdź [oficjalna dokumentacja](https://reference.aspose.com/cells/net/) oraz fora wsparcia oferujące kompleksowe przewodniki i pomoc społeczności.
+**Czym jest niestandardowy dostawca strumieni?**  
+Komponent zarządzający strumieniami plików podczas procesów eksportu danych, umożliwiający dostosowywanie ścieżek i zarządzanie cyklem życia.
+
+**Jak skonfigurować Aspose.Cells dla platformy .NET?**  
+Zainstaluj za pomocą Menedżera pakietów NuGet lub .NET CLI, a następnie skonfiguruj projekt przy użyciu niezbędnej licencji.
+
+**Czy mogę użyć Aspose.Cells do eksportowania formatów innych niż HTML?**  
+Tak, obsługuje wiele formatów, takich jak PDF i CSV.
+
+**Jakie są najczęstsze problemy występujące podczas korzystania z niestandardowych dostawców strumieni?**  
+Błędy takie jak `DirectoryNotFoundException` lub wyjątki dostępu do plików mogą wystąpić, jeśli ścieżki nie są poprawnie skonfigurowane.
+
+**Gdzie mogę znaleźć więcej materiałów na temat Aspose.Cells .NET?**  
+Sprawdź [oficjalna dokumentacja](https://reference.aspose.com/cells/net/) oraz fora wsparcia oferujące kompleksowe przewodniki i pomoc społeczności.
 
 ## Zasoby
 

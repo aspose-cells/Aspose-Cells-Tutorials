@@ -144,16 +144,21 @@ Gratulacje! Nauczyłeś się, jak ustawiać komentarze na obiektach listy Excela
 **Następne kroki:** Spróbuj wdrożyć te funkcje w swoich projektach, aby usprawnić procesy zarządzania danymi.
 
 ## Sekcja FAQ
-1. **Jak uzyskać licencję na Aspose.Cells?**
-   - Pobierz plik licencji i użyj `License` klasa jak pokazano wcześniej.
-2. **Czy mogę dodawać komentarze do wielu obiektów listy jednocześnie?**
-   - Tak, powtórz wszystkie obiekty listy w arkuszu za pomocą pętli.
-3. **Jakie są najczęstsze problemy przy ustawianiu komentarzy?**
-   - Upewnij się, że skoroszyt nie jest przeznaczony tylko do odczytu i sprawdź, czy istnieją prawidłowe katalogi danych.
-4. **Czy Aspose.Cells jest kompatybilny z innymi frameworkami Java?**
-   - Oczywiście! Dobrze integruje się z Maven, Gradle i różnymi IDE.
-5. **Jak efektywnie obsługiwać duże zbiory danych?**
-   - Wykorzystaj przetwarzanie wsadowe i odpowiednio zarządzaj ustawieniami pamięci.
+
+**Jak uzyskać licencję na Aspose.Cells?**  
+Pobierz plik licencji i użyj `License` klasa jak pokazano wcześniej.
+
+**Czy mogę dodawać komentarze do wielu obiektów listy jednocześnie?**  
+Tak, powtórz wszystkie obiekty listy w arkuszu za pomocą pętli.
+
+**Jakie są najczęstsze problemy przy ustawianiu komentarzy?**  
+Upewnij się, że skoroszyt nie jest przeznaczony tylko do odczytu i sprawdź, czy istnieją prawidłowe katalogi danych.
+
+**Czy Aspose.Cells jest kompatybilny z innymi frameworkami Java?**  
+Oczywiście! Dobrze integruje się z Maven, Gradle i różnymi IDE.
+
+**Jak efektywnie obsługiwać duże zbiory danych?**  
+Wykorzystaj przetwarzanie wsadowe i odpowiednio zarządzaj ustawieniami pamięci.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/java/)

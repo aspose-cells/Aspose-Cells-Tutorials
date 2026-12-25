@@ -146,20 +146,20 @@ Deleting a column from an Excel worksheet using Aspose.Cells in C# is efficient 
 
 ## FAQ Section
 
-1. **How do I apply a license in Aspose.Cells?**
-   - Obtain a temporary or full license from [Aspose](https://purchase.aspose.com/buy) and set it using the `License` class before creating the `Workbook` object.
+**How do I apply a license in Aspose.Cells?**  
+Obtain a temporary or full license from [Aspose](https://purchase.aspose.com/buy) and set it using the `License` class before creating the `Workbook` object.
 
-2. **Can I delete multiple columns at once?**
-   - Yes, use the overloaded method `DeleteColumns(startIndex, totalColumns, updateReference)` to remove multiple contiguous columns.
+**Can I delete multiple columns at once?**  
+Yes, use the overloaded method `DeleteColumns(startIndex, totalColumns, updateReference)` to remove multiple contiguous columns.
 
-3. **What happens if the column index is out of range?**
-   - Aspose.Cells will throw an exception; ensure valid indices before deletion.
+**What happens if the column index is out of range?**  
+Aspose.Cells will throw an exception; ensure valid indices before deletion.
 
-4. **Is there a way to preview changes before saving?**
-   - While direct previews aren't available, you can use temporary file paths for intermediate saves and review them manually.
+**Is there a way to preview changes before saving?**  
+While direct previews aren't available, you can use temporary file paths for intermediate saves and review them manually.
 
-5. **How do I handle large Excel files efficiently?**
-   - Use Aspose's memory optimization features and close all streams promptly after processing.
+**How do I handle large Excel files efficiently?**  
+Use Aspose's memory optimization features and close all streams promptly after processing.
 
 ## Resources
 

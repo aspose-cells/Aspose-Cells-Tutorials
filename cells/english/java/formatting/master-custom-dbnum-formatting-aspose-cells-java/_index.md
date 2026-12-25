@@ -157,16 +157,21 @@ You've now mastered implementing custom Decimal Number formatting in Java using 
 Ready to take the next step? Try implementing these features in your projects and see how they improve data handling!
 
 ## FAQ Section
-1. **What is Aspose.Cells for Java used for?**
-   - It's a powerful library for managing Excel files, allowing complex formatting and manipulation directly from Java applications.
-2. **How do I customize number formats using Aspose.Cells?**
-   - Use the `setCustom` method on cell styles to apply specific Excel-like formatting patterns.
-3. **Can I save formatted data in PDF format with Aspose.Cells?**
-   - Yes, by saving the workbook with `SaveFormat.PDF`.
-4. **What are some common issues when using Aspose.Cells?**
-   - Common issues include dependency misconfiguration and incorrect syntax in custom formats.
-5. **Where can I find more information on Aspose.Cells?**
-   - Visit the [Aspose Documentation](https://reference.aspose.com/cells/java/) for comprehensive guides and API references.
+
+**What is Aspose.Cells for Java used for?**  
+It's a powerful library for managing Excel files, allowing complex formatting and manipulation directly from Java applications.
+
+**How do I customize number formats using Aspose.Cells?**  
+Use the `setCustom` method on cell styles to apply specific Excel-like formatting patterns.
+
+**Can I save formatted data in PDF format with Aspose.Cells?**  
+Yes, by saving the workbook with `SaveFormat.PDF`.
+
+**What are some common issues when using Aspose.Cells?**  
+Common issues include dependency misconfiguration and incorrect syntax in custom formats.
+
+**Where can I find more information on Aspose.Cells?**  
+Visit the [Aspose Documentation](https://reference.aspose.com/cells/java/) for comprehensive guides and API references.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/cells/java/)

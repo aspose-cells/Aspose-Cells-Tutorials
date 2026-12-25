@@ -165,16 +165,20 @@ Prova a implementare queste soluzioni nei tuoi progetti e scopri come semplifica
 
 ## Sezione FAQ
 
-1. **Qual è il vantaggio di utilizzare Aspose.Cells per Java per le operazioni di Excel?**
-   - Fornisce una API affidabile per gestire in modo efficiente attività complesse sui fogli di calcolo.
-2. **Posso salvare i file con separatori diversi da ';'?**
-   - SÌ, `TxtSaveOptions` consente di personalizzare qualsiasi carattere come separatore.
-3. **Cosa devo fare se la mia cartella di lavoro si carica lentamente?**
-   - Controlla le dimensioni del tuo file Excel e valuta la possibilità di ottimizzare l'utilizzo della memoria nella tua applicazione.
-4. **Come posso ottenere supporto per Aspose.Cells Java?**
-   - Visita il [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9) per assistenza.
-5. **Esiste un modo per gestire file Excel di grandi dimensioni senza incorrere in problemi di memoria?**
-   - Utilizza le API di streaming e gestisci le risorse in modo efficiente per gestire set di dati più grandi.
+**Qual è il vantaggio di utilizzare Aspose.Cells per Java per le operazioni di Excel?**  
+Fornisce una API affidabile per gestire in modo efficiente attività complesse sui fogli di calcolo.
+
+**Posso salvare i file con separatori diversi da ';'?**  
+SÌ, `TxtSaveOptions` consente di personalizzare qualsiasi carattere come separatore.
+
+**Cosa devo fare se la mia cartella di lavoro si carica lentamente?**  
+Controlla le dimensioni del tuo file Excel e valuta la possibilità di ottimizzare l'utilizzo della memoria nella tua applicazione.
+
+**Come posso ottenere supporto per Aspose.Cells Java?**  
+Visita il [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9) per assistenza.
+
+**Esiste un modo per gestire file Excel di grandi dimensioni senza incorrere in problemi di memoria?**  
+Utilizza le API di streaming e gestisci le risorse in modo efficiente per gestire set di dati più grandi.
 
 ## Risorse
 

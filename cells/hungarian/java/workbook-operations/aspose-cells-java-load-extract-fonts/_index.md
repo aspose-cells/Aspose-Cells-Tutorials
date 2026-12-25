@@ -137,16 +137,21 @@ Gyakori problémák lehetnek a helytelen fájlelérési utak vagy a hiányzó f�
 Most már elsajátítottad a használat alapjait **Aspose.Cells Java-hoz** munkafüzetek betöltéséhez és betűtípusok kinyeréséhez. Ezek a készségek jelentősen leegyszerűsíthetik az adatkezelési folyamatokat, és biztosíthatják az Excel-dokumentumok közötti konzisztenciát. Mi a következő lépés? Érdemes lehet megfontolni az Aspose.Cells fejlett funkcióit, például a diagramkezelést, a képletszámításokat, vagy ezen funkciók integrálását egy nagyobb alkalmazásba.
 
 ## GYIK szekció
-1. **Hogyan kezelhetem a különböző fájlformátumokat az Aspose.Cells segítségével?**
-   - Az Aspose.Cells számos formátumot támogat, beleértve az XLSX, XLS és CSV formátumokat. Lásd a [dokumentáció](https://reference.aspose.com/cells/java/) az egyes formátumokhoz kapcsolódó specifikus metódusokhoz.
-2. **Milyen gyakori hibák fordulhatnak elő munkafüzetek betöltésekor?**
-   - Gyakori problémák lehetnek a fájlútvonalakkal kapcsolatos hibák vagy a hiányzó függőségek. Mindig ellenőrizze az elérési utakat, és győződjön meg arról, hogy a projekt build tartalmazza az Aspose.Cells fájlt.
-3. **Ki tudom nyerni a betűtípus-információkat védett Excel-fájlokból?**
-   - Igen, az Aspose.Cells képes jelszóval védett fájlok kezelésére. A munkafüzetek kibontás előtti feloldásának módjairól a dokumentációban olvashat.
-4. **Hogyan szabhatom testre a betűtípus kimeneti részleteit?**
-   - A Font objektumok specifikus tulajdonságainak elérése a cikluson belül az olyan testreszabott kimenetekhez, mint a név és a stílus.
-5. **Mi van, ha teljesítményproblémákat tapasztalok nagy fájlok esetén?**
-   - Optimalizálj a szükséges munkalapok vagy adattartományok szelektív betöltésével, és fontold meg az Aspose.Cells memóriahatékony funkcióinak használatát.
+
+**Hogyan kezelhetem a különböző fájlformátumokat az Aspose.Cells segítségével?**  
+Az Aspose.Cells számos formátumot támogat, beleértve az XLSX, XLS és CSV formátumokat. Lásd a [dokumentáció](https://reference.aspose.com/cells/java/) az egyes formátumokhoz kapcsolódó specifikus metódusokhoz.
+
+**Milyen gyakori hibák fordulhatnak elő munkafüzetek betöltésekor?**  
+Gyakori problémák lehetnek a fájlútvonalakkal kapcsolatos hibák vagy a hiányzó függőségek. Mindig ellenőrizze az elérési utakat, és győződjön meg arról, hogy a projekt build tartalmazza az Aspose.Cells fájlt.
+
+**Ki tudom nyerni a betűtípus-információkat védett Excel-fájlokból?**  
+Igen, az Aspose.Cells képes jelszóval védett fájlok kezelésére. A munkafüzetek kibontás előtti feloldásának módjairól a dokumentációban olvashat.
+
+**Hogyan szabhatom testre a betűtípus kimeneti részleteit?**  
+A Font objektumok specifikus tulajdonságainak elérése a cikluson belül az olyan testreszabott kimenetekhez, mint a név és a stílus.
+
+**Mi van, ha teljesítményproblémákat tapasztalok nagy fájlok esetén?**  
+Optimalizálj a szükséges munkalapok vagy adattartományok szelektív betöltésével, és fontold meg az Aspose.Cells memóriahatékony funkcióinak használatát.
 
 ## Erőforrás
 - [Aspose.Cells Java dokumentáció](https://reference.aspose.com/cells/java/)

@@ -122,16 +122,21 @@ Most már elsajátítottad a tömbképletek kiszámítását az Aspose.Cells for
 Készen állsz arra, hogy a következő szintre emeld a képességeidet? Próbáld ki ezeket a megoldásokat a projektjeidben!
 
 ## GYIK szekció
-1. **Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells segítségével?**
-   - Használjon memóriakezelési technikákat és optimalizálja a képletszámításokat.
-2. **Van-e korlátja a kiszámítható képletek számának?**
-   - Az Aspose.Cells számos képletet hatékonyan kezel, de a teljesítmény a rendszer erőforrásaitól függően változhat.
-3. **Integrálhatom az Aspose.Cells-t más nyelvekkel is a C#-on kívül?**
-   - Igen, az Aspose.Cells különféle programozási környezeteket és platformokat támogat.
-4. **Mit tegyek, ha a képletekkel végzett számításaim lassúak?**
-   - Győződj meg róla, hogy az Aspose.Cells legújabb verzióját használod, és optimalizáld az adatfeldolgozási logikádat.
-5. **Hol találok további dokumentációt az Aspose.Cells funkcióiról?**
-   - Látogatás [Az Aspose hivatalos dokumentációja](https://reference.aspose.com/cells/net/) részletes útmutatókért és példákért.
+
+**Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells segítségével?**  
+Használjon memóriakezelési technikákat és optimalizálja a képletszámításokat.
+
+**Van-e korlátja a kiszámítható képletek számának?**  
+Az Aspose.Cells számos képletet hatékonyan kezel, de a teljesítmény a rendszer erőforrásaitól függően változhat.
+
+**Integrálhatom az Aspose.Cells-t más nyelvekkel is a C#-on kívül?**  
+Igen, az Aspose.Cells különféle programozási környezeteket és platformokat támogat.
+
+**Mit tegyek, ha a képletekkel végzett számításaim lassúak?**  
+Győződj meg róla, hogy az Aspose.Cells legújabb verzióját használod, és optimalizáld az adatfeldolgozási logikádat.
+
+**Hol találok további dokumentációt az Aspose.Cells funkcióiról?**  
+Látogatás [Az Aspose hivatalos dokumentációja](https://reference.aspose.com/cells/net/) részletes útmutatókért és példákért.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells .NET dokumentáció](https://reference.aspose.com/cells/net/)

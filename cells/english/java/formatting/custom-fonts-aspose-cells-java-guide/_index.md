@@ -187,14 +187,14 @@ We encourage you to try implementing these solutions in your projects. If you ha
 
 ## FAQ Section
 
-1. **How do I obtain a temporary license?**
-   - Visit [Aspose's Temporary License page](https://purchase.aspose.com/temporary-license/) and follow the instructions to request a free trial.
+**How do I obtain a temporary license?**  
+Visit [Aspose's Temporary License page](https://purchase.aspose.com/temporary-license/) and follow the instructions to request a free trial.
 
-2. **Can I use custom fonts in Excel files without saving them as PDFs?**
-   - Yes, custom fonts can be used directly within Excel workbooks for rendering purposes.
+**Can I use custom fonts in Excel files without saving them as PDFs?**  
+Yes, custom fonts can be used directly within Excel workbooks for rendering purposes.
 
-3. **What if my custom fonts directory is incorrect?**
-   - Ensure the path is accurate; otherwise, default fonts may be used, leading to inconsistencies.
+**What if my custom fonts directory is incorrect?**  
+Ensure the path is accurate; otherwise, default fonts may be used, leading to inconsistencies.
 
-4. **How do I update Aspose.Cells in Maven?**
-   - Change the version number in your `pom.xml` file to the latest release and refresh dependencies.
+**How do I update Aspose.Cells in Maven?**  
+Change the version number in your `pom.xml` file to the latest release and refresh dependencies.

@@ -166,16 +166,20 @@ Opanowując grupowanie wierszy i kolumn w Aspose.Cells, możesz znacznie zwięks
 
 ## Sekcja FAQ
 
-1. **Jak obsługiwać wyjątki podczas korzystania z FileStream?**
-   - Użyj bloków try-catch wokół operacji na plikach, aby sprawnie zarządzać wyjątkami.
-2. **Czy mogę grupować wiersze i kolumny w jednej operacji?**
-   - Tak, ale często wygodniej jest wykonać te czynności osobno, aby zwiększyć czytelność.
-3. **Co zrobić, jeśli mój plik jest za duży, aby szybko go otworzyć?**
-   - Rozważ użycie opcji przesyłania strumieniowego Aspose.Cells, aby wydajniej obsługiwać duże pliki.
-4. **Jak przywrócić ukryte wiersze/kolumny?** 
-   - Używać `wLubksheet.Cells.UngroupRows` or `worksheet.Cells.UngroupColumns`.
-5. **Jakie są wymagania licencyjne dla zastosowań komercyjnych?**
-   - Do zastosowań komercyjnych wymagana jest zakupiona licencja; patrz [Zakup Aspose](https://purchase.aspose.com/buy).
+**Jak obsługiwać wyjątki podczas korzystania z FileStream?**  
+Użyj bloków try-catch wokół operacji na plikach, aby sprawnie zarządzać wyjątkami.
+
+**Czy mogę grupować wiersze i kolumny w jednej operacji?**  
+Tak, ale często wygodniej jest wykonać te czynności osobno, aby zwiększyć czytelność.
+
+**Co zrobić, jeśli mój plik jest za duży, aby szybko go otworzyć?**  
+Rozważ użycie opcji przesyłania strumieniowego Aspose.Cells, aby wydajniej obsługiwać duże pliki.
+
+**Jak przywrócić ukryte wiersze/kolumny?**  
+Używać `wLubksheet.Cells.UngroupRows` or `worksheet.Cells.UngroupColumns`.
+
+**Jakie są wymagania licencyjne dla zastosowań komercyjnych?**  
+Do zastosowań komercyjnych wymagana jest zakupiona licencja; patrz [Zakup Aspose](https://purchase.aspose.com/buy).
 
 ## Zasoby
 

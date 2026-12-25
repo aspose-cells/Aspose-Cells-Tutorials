@@ -172,20 +172,20 @@ För att fortsätta utforska, överväg att integrera Aspose.Cells med andra sys
 
 ## FAQ-sektion
 
-1. **Hur hanterar jag stora arbetsböcker med Aspose.Cells?**
-   - Använd strömmande API:er för att bearbeta data i bitar, vilket minskar minnesanvändningen.
+**Hur hanterar jag stora arbetsböcker med Aspose.Cells?**  
+Använd strömmande API:er för att bearbeta data i bitar, vilket minskar minnesanvändningen.
 
-2. **Kan jag formatera celler utan att det påverkar prestandan?**
-   - Ja, batchuppdateringar kan minimera prestandapåverkan vid styling av flera celler.
+**Kan jag formatera celler utan att det påverkar prestandan?**  
+Ja, batchuppdateringar kan minimera prestandapåverkan vid styling av flera celler.
 
-3. **Vad ska jag göra om min arbetsbok inte sparas korrekt?**
-   - Se till att du har skrivbehörighet för din målkatalog och kontrollera om det finns några undantag som genereras under sparandet.
+**Vad ska jag göra om min arbetsbok inte sparas korrekt?**  
+Se till att du har skrivbehörighet för din målkatalog och kontrollera om det finns några undantag som genereras under sparandet.
 
-4. **Är det möjligt att använda Aspose.Cells utan en fullständig licens?**
-   - Ja, biblioteket kan användas med en tillfällig licens eller testlicens för teständamål.
+**Är det möjligt att använda Aspose.Cells utan en fullständig licens?**  
+Ja, biblioteket kan användas med en tillfällig licens eller testlicens för teständamål.
 
-5. **Hur integrerar jag Aspose.Cells med Java-ramverk som Spring Boot?**
-   - Använd verktyg för beroendehantering som Maven eller Gradle för att inkludera Aspose.Cells i ditt projekt och hantera beroenden effektivt.
+**Hur integrerar jag Aspose.Cells med Java-ramverk som Spring Boot?**  
+Använd verktyg för beroendehantering som Maven eller Gradle för att inkludera Aspose.Cells i ditt projekt och hantera beroenden effektivt.
 
 ## Resurser
 - [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/java/)

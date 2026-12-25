@@ -155,20 +155,21 @@ Utforska ytterligare funktioner som villkorsstyrda formateringsregler eller expo
 Försök att implementera dessa steg för att förbättra dina Excel-rapporteringsfunktioner idag!
 
 ## FAQ-sektion
-1. **Hur installerar jag Aspose.Cells för .NET?**
-   - Installera via NuGet-pakethanteraren med `dotnet add package Aspose.Cells`.
 
-2. **Kan jag använda Aspose.Cells utan licens?**
-   - Ja, du kan börja med en gratis provperiod, men det finns begränsningar i funktionaliteten.
+**Hur installerar jag Aspose.Cells för .NET?**  
+Installera via NuGet-pakethanteraren med `dotnet add package Aspose.Cells`.
 
-3. **Vilka typer av ikoner kan jag lägga till i celler?**
-   - Trafikljus, pilar, stjärnor, symboler och flaggor med hjälp av `ConditionalFormattingIcon`.
+**Kan jag använda Aspose.Cells utan licens?**  
+Ja, du kan börja med en gratis provperiod, men det finns begränsningar i funktionaliteten.
 
-4. **Hur hanterar jag stora datamängder i Aspose.Cells?**
-   - Använd effektiva metoder för minneshantering och optimera din arbetsbok.
+**Vilka typer av ikoner kan jag lägga till i celler?**  
+Trafikljus, pilar, stjärnor, symboler och flaggor med hjälp av `ConditionalFormattingIcon`.
 
-5. **Är det möjligt att integrera Aspose.Cells med andra system?**
-   - Ja, Aspose.Cells kan integreras med olika plattformar för förbättrad databehandling.
+**Hur hanterar jag stora datamängder i Aspose.Cells?**  
+Använd effektiva metoder för minneshantering och optimera din arbetsbok.
+
+**Är det möjligt att integrera Aspose.Cells med andra system?**  
+Ja, Aspose.Cells kan integreras med olika plattformar för förbättrad databehandling.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/cells/net/)

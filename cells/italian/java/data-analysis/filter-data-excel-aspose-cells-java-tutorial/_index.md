@@ -128,16 +128,21 @@ A questo punto, dovresti avere una solida conoscenza di come filtrare i dati di 
 **Prossimi passi**: Prova a implementare questa soluzione nel tuo progetto per vederne i vantaggi in prima persona!
 
 ## Sezione FAQ
-1. **Posso caricare file Excel senza grafici utilizzando Aspose.Cells?**
-   Sì, impostando opportunamente `LoadDataFilterOptions`.
-2. **In quali formati posso salvare la mia cartella di lavoro?**
-   Sono supportati formati come PDF, XLSX e CSV.
-3. **Aspose.Cells è gratuito?**
-   Offre un periodo di prova; per l'accesso completo è richiesto l'acquisto.
-4. **Come posso gestire in modo efficiente file Excel di grandi dimensioni?**
-   Utilizzare i filtri per caricare solo le parti necessarie della cartella di lavoro.
-5. **Questo approccio può essere utilizzato nelle applicazioni web?**
-   Assolutamente! È ideale per caricare selettivamente i dati prima di visualizzarli sulle pagine web.
+
+**Posso caricare file Excel senza grafici utilizzando Aspose.Cells?**  
+Sì, impostando opportunamente `LoadDataFilterOptions`.
+
+**In quali formati posso salvare la mia cartella di lavoro?**  
+Sono supportati formati come PDF, XLSX e CSV.
+
+**Aspose.Cells è gratuito?**  
+Offre un periodo di prova; per l'accesso completo è richiesto l'acquisto.
+
+**Come posso gestire in modo efficiente file Excel di grandi dimensioni?**  
+Utilizzare i filtri per caricare solo le parti necessarie della cartella di lavoro.
+
+**Questo approccio può essere utilizzato nelle applicazioni web?**  
+Assolutamente! È ideale per caricare selettivamente i dati prima di visualizzarli sulle pagine web.
 
 ## Risorse
 - [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/java/)

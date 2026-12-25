@@ -160,20 +160,21 @@ Integrando Aspose.Cells per .NET, puoi creare e personalizzare facilmente casell
 **invito all'azione**: Prova a implementare queste soluzioni nei tuoi progetti e scopri le funzionalità avanzate di Excel tramite Aspose.Cells!
 
 ## Sezione FAQ (H2)
-1. **Come faccio a installare Aspose.Cells per .NET?**
-   - Per aggiungerlo al progetto, utilizzare la CLI .NET o Package Manager, come mostrato sopra.
 
-2. **Posso personalizzare i caratteri delle caselle di testo utilizzando Aspose.Cells?**
-   - Sì, puoi impostare le proprietà del font come colore, dimensione e stile a livello di programmazione.
+**Come faccio a installare Aspose.Cells per .NET?**  
+Per aggiungerlo al progetto, utilizzare la CLI .NET o Package Manager, come mostrato sopra.
 
-3. **Che cos'è PlacementType in Aspose.Cells?**
-   - Definisce il comportamento di una casella di testo rispetto al foglio di lavoro, ad esempio FREE_FLOATING o MOVE_AND_SIZE.
+**Posso personalizzare i caratteri delle caselle di testo utilizzando Aspose.Cells?**  
+Sì, puoi impostare le proprietà del font come colore, dimensione e stile a livello di programmazione.
 
-4. **Come faccio ad aggiungere collegamenti ipertestuali alle caselle di testo?**
-   - Utilizzo `addHyperlink` sull'oggetto TextBox con l'URL desiderato.
+**Che cos'è PlacementType in Aspose.Cells?**  
+Definisce il comportamento di una casella di testo rispetto al foglio di lavoro, ad esempio FREE_FLOATING o MOVE_AND_SIZE.
 
-5. **Dove posso trovare altri esempi di utilizzo di Aspose.Cells per .NET?**
-   - Visita il [Documentazione di Aspose](https://reference.aspose.com/cells/net/) ed esplora vari tutorial e riferimenti API.
+**Come faccio ad aggiungere collegamenti ipertestuali alle caselle di testo?**  
+Utilizzo `addHyperlink` sull'oggetto TextBox con l'URL desiderato.
+
+**Dove posso trovare altri esempi di utilizzo di Aspose.Cells per .NET?**  
+Visita il [Documentazione di Aspose](https://reference.aspose.com/cells/net/) ed esplora vari tutorial e riferimenti API.
 
 ## Risorse
 - **Documentazione**: [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/net/)

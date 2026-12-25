@@ -206,20 +206,20 @@ Bu eğitimde, Aspose.Cells for .NET ile özel ayrıştırıcıları nasıl uygul
 
 ## SSS Bölümü
 
-1. **Aspose.Cells Nedir?**
-   - Geliştiricilerin Excel dosyalarını programlı olarak okuyup yazmasına olanak tanıyan, elektronik tablo düzenleme için sağlam bir .NET kütüphanesi.
+**Aspose.Cells Nedir?**  
+Geliştiricilerin Excel dosyalarını programlı olarak okuyup yazmasına olanak tanıyan, elektronik tablo düzenleme için sağlam bir .NET kütüphanesi.
 
-2. **CSV dışındaki diğer veri formatlarıyla özel ayrıştırıcıları kullanabilir miyim?**
-   - Evet, Aspose.Cells birden fazla dosya formatını destekler ve bunlar için benzer ayrıştırma mantığını uygulayabilirsiniz.
+**CSV dışındaki diğer veri formatlarıyla özel ayrıştırıcıları kullanabilir miyim?**  
+Evet, Aspose.Cells birden fazla dosya formatını destekler ve bunlar için benzer ayrıştırma mantığını uygulayabilirsiniz.
 
-3. **Aspose.Cells'i yerel .NET kütüphanelerine göre kullanmanın avantajları nelerdir?**
-   - Standart .NET kitaplıklarında bulunanların ötesine geçen gelişmiş biçimlendirme, grafik oluşturma ve veri işleme yetenekleri de dahil olmak üzere geniş bir özellik yelpazesi sunar.
+**Aspose.Cells'i yerel .NET kütüphanelerine göre kullanmanın avantajları nelerdir?**  
+Standart .NET kitaplıklarında bulunanların ötesine geçen gelişmiş biçimlendirme, grafik oluşturma ve veri işleme yetenekleri de dahil olmak üzere geniş bir özellik yelpazesi sunar.
 
-4. **Özel ayrıştırıcılarla CSV ayrıştırma sırasında oluşan hataları nasıl çözerim?**
-   - Ayrıştırma hatalarını yakalamak ve bunları inceleme veya kullanıcı bildirimi için günlüğe kaydetmek için istisna işlemeyi uygulayın.
+**Özel ayrıştırıcılarla CSV ayrıştırma sırasında oluşan hataları nasıl çözerim?**  
+Ayrıştırma hatalarını yakalamak ve bunları inceleme veya kullanıcı bildirimi için günlüğe kaydetmek için istisna işlemeyi uygulayın.
 
-5. **Aspose.Cells büyük ölçekli kurumsal uygulamalar için uygun mudur?**
-   - Evet, karmaşık veri işleme görevlerini etkin bir şekilde ele alacak şekilde tasarlanmıştır ve bu da onu kurumsal düzeydeki projeler için ideal hale getirir.
+**Aspose.Cells büyük ölçekli kurumsal uygulamalar için uygun mudur?**  
+Evet, karmaşık veri işleme görevlerini etkin bir şekilde ele alacak şekilde tasarlanmıştır ve bu da onu kurumsal düzeydeki projeler için ideal hale getirir.
 
 ## Kaynaklar
 

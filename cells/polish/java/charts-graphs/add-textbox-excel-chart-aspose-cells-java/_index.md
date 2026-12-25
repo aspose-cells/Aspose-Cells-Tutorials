@@ -195,19 +195,6 @@ Przeszliśmy przez proces dodawania TextBox do wykresu Excel przy użyciu Aspose
 
 **Kolejne kroki:** Eksperymentuj dalej, stosując różne style lub odkrywając inne typy wykresów dostępne w Aspose.Cells. Zapoznaj się z ich dokumentacją pod adresem [Aspose Reference](https://reference.aspose.com/cells/java/) aby poznać bardziej zaawansowane funkcje.
 
-## Sekcja FAQ
-
-1. **Czy mogę dodać wiele TextBoxów do wykresu?**
-   - Tak, możesz powtarzać metodę `addTextBoxInChart` w razie potrzeby, używając różnych współrzędnych.
-2. **Co się stanie, jeśli mój plik Excel nie zawiera wykresów?**
-   - Próba dostępu do nieistniejącego wykresu spowoduje wyjątek. Upewnij się, że skoroszyt zawiera przynajmniej jeden wykres przed kontynuacją.
-3. **Czy można zapisywać pliki w formatach innych niż .xls?**
-   - Tak, możesz używać różnych opcji `SaveFormat`, takich jak `XLSX`, w zależności od potrzeb.
-4. **Jak obsłużyć wyjątki podczas operacji na plikach?**
-   - Zaimplementuj bloki try‑catch wokół operacji ładowania i zapisu plików, aby elegancko obsługiwać błędy.
-5. **Czy Aspose.Cells for Java może być używany z innymi językami programowania?**
-   - Choć ten przewodnik koncentruje się na Javie, Aspose.Cells jest dostępny także dla .NET, C++ i innych. Sprawdź ich [dokumentację](https://reference.aspose.com/cells/java/) dotyczącą konkretnych języków.
-
 ## Najczęściej zadawane pytania
 
 **Q: Czy dodanie TextBox wpływa na wydajność wykresu?**  
@@ -224,6 +211,21 @@ A: Zakupiona licencja Aspose.Cells usuwa wszystkie ograniczenia wersji próbnej 
 
 **Q: Gdzie mogę znaleźć więcej przykładów manipulacji wykresami?**  
 A: Oficjalna dokumentacja Aspose.Cells oraz repozytorium przykładów zawierają wiele scenariuszy, w tym dynamiczne serie, typy wykresów i stylizację.
+
+**Q: Czy mogę dodać wiele TextBoxów do wykresu?**  
+A: Tak, możesz powtarzać metodę `addTextBoxInChart` w razie potrzeby, używając różnych współrzędnych.
+
+**Q: Co się stanie, jeśli mój plik Excel nie zawiera wykresów?**  
+A: Próba dostępu do nieistniejącego wykresu spowoduje wyjątek. Upewnij się, że skoroszyt zawiera przynajmniej jeden wykres przed kontynuacją.
+
+**Q: Czy można zapisywać pliki w formatach innych niż .xls?**  
+A: Tak, możesz używać różnych opcji `SaveFormat`, takich jak `XLSX`, w zależności od potrzeb.
+
+**Q: Jak obsłużyć wyjątki podczas operacji na plikach?**  
+A: Zaimplementuj bloki try‑catch wokół operacji ładowania i zapisu plików, aby elegancko obsługiwać błędy.
+
+**Q: Czy Aspose.Cells for Java może być używany z innymi językami programowania?**  
+A: Choć ten przewodnik koncentruje się na Javie, Aspose.Cells jest dostępny także dla .NET, C++ i innych. Sprawdź ich [dokumentację](https://reference.aspose.com/cells/java/) dotyczącą konkretnych języków.
 
 ## Zasoby
 

@@ -137,20 +137,21 @@ Dans ce tutoriel, vous avez appris à sécuriser vos fichiers Excel grâce à un
 Ensuite, explorez davantage de fonctionnalités d’Aspose.Cells ou intégrez-le davantage dans vos applications pour des capacités de gestion de documents améliorées.
 
 ## Section FAQ (H2)
-1. **Qu'est-ce qu'un cryptage fort ?**
-   - Un cryptage fort fait référence à l’utilisation d’algorithmes et de longueurs de clés complexes pour sécuriser les données, ce qui rend difficile pour les parties non autorisées de déchiffrer le contenu.
 
-2. **Comment obtenir une licence temporaire pour Aspose.Cells ?**
-   - Visite [Page de licence temporaire d'Aspose](https://purchase.aspose.com/temporary-license/) pour demander une version d'essai avec accès à toutes les fonctionnalités.
+**Qu'est-ce qu'un cryptage fort ?**  
+Un cryptage fort fait référence à l’utilisation d’algorithmes et de longueurs de clés complexes pour sécuriser les données, ce qui rend difficile pour les parties non autorisées de déchiffrer le contenu.
 
-3. **Puis-je utiliser Aspose.Cells dans les projets .NET Core ?**
-   - Oui, Aspose.Cells est compatible avec les applications .NET Framework et .NET Core.
+**Comment obtenir une licence temporaire pour Aspose.Cells ?**  
+Visite [Page de licence temporaire d'Aspose](https://purchase.aspose.com/temporary-license/) pour demander une version d'essai avec accès à toutes les fonctionnalités.
 
-4. **Quelles sont les erreurs courantes lors de l’utilisation du cryptage avec Aspose.Cells ?**
-   - Les problèmes courants incluent des chemins de fichiers incorrects ou des références DLL manquantes. Assurez-vous que la configuration de votre projet est correcte.
+**Puis-je utiliser Aspose.Cells dans les projets .NET Core ?**  
+Oui, Aspose.Cells est compatible avec les applications .NET Framework et .NET Core.
 
-5. **Comment la définition d’un mot de passe améliore-t-elle la sécurité des fichiers Excel ?**
-   - Un mot de passe restreint l'accès au fichier, nécessitant une authentification avant de pouvoir l'ouvrir ou le modifier.
+**Quelles sont les erreurs courantes lors de l’utilisation du cryptage avec Aspose.Cells ?**  
+Les problèmes courants incluent des chemins de fichiers incorrects ou des références DLL manquantes. Assurez-vous que la configuration de votre projet est correcte.
+
+**Comment la définition d’un mot de passe améliore-t-elle la sécurité des fichiers Excel ?**  
+Un mot de passe restreint l'accès au fichier, nécessitant une authentification avant de pouvoir l'ouvrir ou le modifier.
 
 ## Ressources
 - [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/)

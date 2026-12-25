@@ -171,20 +171,20 @@ Aby uzyskać dalsze informacje, rozważ zagłębienie się w zaawansowane funkcj
 
 ## Sekcja FAQ
 
-1. **Jaka jest minimalna wersja Java wymagana dla Aspose.Cells?**
-   - Aspose.Cells obsługuje Javę 8 i nowsze wersje.
+**Jaka jest minimalna wersja Java wymagana dla Aspose.Cells?**  
+Aspose.Cells obsługuje Javę 8 i nowsze wersje.
 
-2. **Czy mogę używać Aspose.Cells do tworzenia plików Excela od podstaw?**
-   - Tak, możesz zainicjować nowy `Workbook` obiekt bez ładowania istniejącego pliku.
+**Czy mogę używać Aspose.Cells do tworzenia plików Excela od podstaw?**  
+Tak, możesz zainicjować nowy `Workbook` obiekt bez ładowania istniejącego pliku.
 
-3. **Jak efektywnie obsługiwać duże pliki Excela za pomocą Aspose.Cells?**
-   - Przetwarzaj dane w mniejszych segmentach i optymalizuj ustawienia pamięci, aby uzyskać lepszą wydajność.
+**Jak efektywnie obsługiwać duże pliki Excela za pomocą Aspose.Cells?**  
+Przetwarzaj dane w mniejszych segmentach i optymalizuj ustawienia pamięci, aby uzyskać lepszą wydajność.
 
-4. **Czy są obsługiwane różne formaty plików Excel, takie jak .xlsx lub .xlsm?**
-   - Tak, Aspose.Cells obsługuje różne formaty Excela, w tym: `.xls`, `.xlsx`, I `.xlsm`.
+**Czy są obsługiwane różne formaty plików Excel, takie jak .xlsx lub .xlsm?**  
+Tak, Aspose.Cells obsługuje różne formaty Excela, w tym: `.xls`, `.xlsx`, I `.xlsm`.
 
-5. **Czy mogę wykonywać operacje na wielu arkuszach kalkulacyjnych jednocześnie?**
-   - Chociaż bezpośrednie operacje na wielu arkuszach nie są dostępne, iterowanie po nich `WorksheetCollection` umożliwia przetwarzanie wsadowe.
+**Czy mogę wykonywać operacje na wielu arkuszach kalkulacyjnych jednocześnie?**  
+Chociaż bezpośrednie operacje na wielu arkuszach nie są dostępne, iterowanie po nich `WorksheetCollection` umożliwia przetwarzanie wsadowe.
 
 ## Zasoby
 

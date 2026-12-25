@@ -140,20 +140,20 @@ Bugün öğrendiklerinizi uygulamanızı ve veri yönetimi iş akışlarınızı
 
 ## SSS Bölümü
 
-1. **Java için Aspose.Cells nedir?**
-   - Geliştiricilerin Java uygulamalarında Excel dosyalarını programlı bir şekilde yönetmelerine olanak sağlayan bir kütüphanedir.
+**Java için Aspose.Cells nedir?**  
+Geliştiricilerin Java uygulamalarında Excel dosyalarını programlı bir şekilde yönetmelerine olanak sağlayan bir kütüphanedir.
 
-2. **Aspose.Cells'in ücretsiz deneme sürümünü nasıl kurarım?**
-   - Buradan indirin [Aspose'un Ücretsiz Deneme sayfası](https://releases.aspose.com/cells/java/).
+**Aspose.Cells'in ücretsiz deneme sürümünü nasıl kurarım?**  
+Buradan indirin [Aspose'un Ücretsiz Deneme sayfası](https://releases.aspose.com/cells/java/).
 
-3. **Aspose.Cells'i diğer programlama dilleriyle birlikte kullanabilir miyim?**
-   - Evet, Aspose .NET, C++ ve daha fazlası için benzer kütüphaneler sunuyor.
+**Aspose.Cells'i diğer programlama dilleriyle birlikte kullanabilir miyim?**  
+Evet, Aspose .NET, C++ ve daha fazlası için benzer kütüphaneler sunuyor.
 
-4. **Excel dosyalarında şifreleme kullanmanın bir performans maliyeti var mıdır?**
-   - Şifreleme dosya boyutunu ve yükleme sürelerini biraz artırır ancak temel veri koruması sağlar.
+**Excel dosyalarında şifreleme kullanmanın bir performans maliyeti var mıdır?**  
+Şifreleme dosya boyutunu ve yükleme sürelerini biraz artırır ancak temel veri koruması sağlar.
 
-5. **Aspose.Cells kullanımına dair daha fazla örneği nerede bulabilirim?**
-   - Kontrol et [Aspose belgeleri](https://reference.aspose.com/cells/java/) Kapsamlı kılavuzlar ve kod örnekleri için.
+**Aspose.Cells kullanımına dair daha fazla örneği nerede bulabilirim?**  
+Kontrol et [Aspose belgeleri](https://reference.aspose.com/cells/java/) Kapsamlı kılavuzlar ve kod örnekleri için.
 
 ## Kaynaklar
 

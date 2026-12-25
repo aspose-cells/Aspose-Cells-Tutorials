@@ -208,20 +208,20 @@ Das Erstellen von Excel-Arbeitsmappen mit Kreisdiagrammen mithilfe von Aspose.Ce
 
 ## FAQ-Bereich
 
-1. **Wie installiere ich Aspose.Cells für .NET?**
-   - Verwenden Sie die .NET-CLI oder den Paket-Manager, wie im Abschnitt „Setup“ beschrieben.
+**Wie installiere ich Aspose.Cells für .NET?**  
+Verwenden Sie die .NET-CLI oder den Paket-Manager, wie im Abschnitt „Setup“ beschrieben.
 
-2. **Kann ich Aspose.Cells kostenlos nutzen?**
-   - Eine kostenlose Testversion ist verfügbar, für erweiterte Funktionen und die kommerzielle Nutzung ist jedoch eine Lizenz erforderlich.
+**Kann ich Aspose.Cells kostenlos nutzen?**  
+Eine kostenlose Testversion ist verfügbar, für erweiterte Funktionen und die kommerzielle Nutzung ist jedoch eine Lizenz erforderlich.
 
-3. **Welche Diagrammtypen kann ich mit Aspose.Cells erstellen?**
-   - Neben Kreisdiagrammen können Sie mit Aspose.Cells auch Balken-, Linien-, Streu-, Flächendiagramme und mehr erstellen.
+**Welche Diagrammtypen kann ich mit Aspose.Cells erstellen?**  
+Neben Kreisdiagrammen können Sie mit Aspose.Cells auch Balken-, Linien-, Streu-, Flächendiagramme und mehr erstellen.
 
-4. **Wie verarbeite ich große Datensätze in Excel mit Aspose.Cells?**
-   - Nutzen Sie die effizienten Datenverarbeitungsfunktionen der Bibliothek, um große Datensätze effektiv zu verwalten und zu verarbeiten.
+**Wie verarbeite ich große Datensätze in Excel mit Aspose.Cells?**  
+Nutzen Sie die effizienten Datenverarbeitungsfunktionen der Bibliothek, um große Datensätze effektiv zu verwalten und zu verarbeiten.
 
-5. **Ist Aspose.Cells mit allen Versionen von .NET kompatibel?**
-   - Ja, es ist mit einer Vielzahl von .NET Frameworks und .NET Core-Versionen kompatibel.
+**Ist Aspose.Cells mit allen Versionen von .NET kompatibel?**  
+Ja, es ist mit einer Vielzahl von .NET Frameworks und .NET Core-Versionen kompatibel.
 
 ## Keyword-Empfehlungen
 - „Aspose.Cells für .NET“

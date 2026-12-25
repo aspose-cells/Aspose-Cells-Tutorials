@@ -181,20 +181,20 @@ Zu den nächsten Schritten gehören das Experimentieren mit verschiedenen Datens
 
 ## FAQ-Bereich
 
-1. **Kann ich Aspose.Cells für Java ohne Lizenz verwenden?**
-   - Ja, aber mit einigen Einschränkungen, wie z. B. Auswertungswasserzeichen auf generierten Dokumenten.
+**Kann ich Aspose.Cells für Java ohne Lizenz verwenden?**  
+Ja, aber mit einigen Einschränkungen, wie z. B. Auswertungswasserzeichen auf generierten Dokumenten.
 
-2. **Wie verarbeite ich große Datensätze in Excel mit Aspose.Cells?**
-   - Nutzen Sie effiziente Datenladetechniken und optimieren Sie die Speicherverwaltung Ihrer Java-Anwendung.
+**Wie verarbeite ich große Datensätze in Excel mit Aspose.Cells?**  
+Nutzen Sie effiziente Datenladetechniken und optimieren Sie die Speicherverwaltung Ihrer Java-Anwendung.
 
-3. **Ist es möglich, mehrere Pivot-Tabellen in einer Arbeitsmappe zu erstellen?**
-   - Natürlich können Sie innerhalb einer einzigen Arbeitsmappe mehrere Pivot-Tabellen über verschiedene Arbeitsblätter hinweg hinzufügen.
+**Ist es möglich, mehrere Pivot-Tabellen in einer Arbeitsmappe zu erstellen?**  
+Natürlich können Sie innerhalb einer einzigen Arbeitsmappe mehrere Pivot-Tabellen über verschiedene Arbeitsblätter hinweg hinzufügen.
 
-4. **Was sind die Best Practices zum Formatieren von PivotTable-Feldern?**
-   - Verwenden Sie die integrierten Stile und Formate von Aspose.Cells, um Konsistenz und Lesbarkeit zu gewährleisten.
+**Was sind die Best Practices zum Formatieren von PivotTable-Feldern?**  
+Verwenden Sie die integrierten Stile und Formate von Aspose.Cells, um Konsistenz und Lesbarkeit zu gewährleisten.
 
-5. **Wie aktualisiere ich eine vorhandene Pivot-Tabelle in Excel mit Aspose.Cells?**
-   - Greifen Sie auf das PivotTable-Objekt zu, ändern Sie seine Eigenschaften oder Datenquellen und speichern Sie die Arbeitsmappe erneut.
+**Wie aktualisiere ich eine vorhandene Pivot-Tabelle in Excel mit Aspose.Cells?**  
+Greifen Sie auf das PivotTable-Objekt zu, ändern Sie seine Eigenschaften oder Datenquellen und speichern Sie die Arbeitsmappe erneut.
 
 ## Ressourcen
 

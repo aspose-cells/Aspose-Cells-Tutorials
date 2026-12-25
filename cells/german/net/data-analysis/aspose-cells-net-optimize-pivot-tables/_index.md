@@ -129,20 +129,20 @@ Sind Sie bereit, Ihre Datenanalysefähigkeiten zu verbessern? Implementieren Sie
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Cells für .NET?**
-   - Es handelt sich um eine Bibliothek, die es Entwicklern ermöglicht, programmgesteuert mit Excel-Dateien zu arbeiten.
+**Was ist Aspose.Cells für .NET?**  
+Es handelt sich um eine Bibliothek, die es Entwicklern ermöglicht, programmgesteuert mit Excel-Dateien zu arbeiten.
 
-2. **Wie verarbeite ich große Datensätze effizient mit Aspose.Cells?**
-   - Optimieren Sie die Datenverarbeitung und befolgen Sie die Best Practices für die Speicherverwaltung.
+**Wie verarbeite ich große Datensätze effizient mit Aspose.Cells?**  
+Optimieren Sie die Datenverarbeitung und befolgen Sie die Best Practices für die Speicherverwaltung.
 
-3. **Kann ich in Pivot-Tabellen mehr als nur Nullzeichenfolgen anpassen?**
-   - Ja, erkunden Sie verschiedene Eigenschaften wie `DisplayNullString` zur weiteren Anpassung.
+**Kann ich in Pivot-Tabellen mehr als nur Nullzeichenfolgen anpassen?**  
+Ja, erkunden Sie verschiedene Eigenschaften wie `DisplayNullString` zur weiteren Anpassung.
 
-4. **Ist für die Nutzung von Aspose.Cells eine Lizenz erforderlich?**
-   - Eine kostenlose Testversion ist verfügbar. Für die weitere Nutzung nach Ablauf des Testzeitraums ist jedoch eine Lizenz erforderlich.
+**Ist für die Nutzung von Aspose.Cells eine Lizenz erforderlich?**  
+Eine kostenlose Testversion ist verfügbar. Für die weitere Nutzung nach Ablauf des Testzeitraums ist jedoch eine Lizenz erforderlich.
 
-5. **Wo finde ich weitere Ressourcen zur Verwendung von Aspose.Cells für .NET?**
-   - Besuchen Sie ihre [Dokumentation](https://reference.aspose.com/cells/net/) und erkunden Sie andere Links in diesem Handbuch.
+**Wo finde ich weitere Ressourcen zur Verwendung von Aspose.Cells für .NET?**  
+Besuchen Sie ihre [Dokumentation](https://reference.aspose.com/cells/net/) und erkunden Sie andere Links in diesem Handbuch.
 
 ## Ressourcen
 

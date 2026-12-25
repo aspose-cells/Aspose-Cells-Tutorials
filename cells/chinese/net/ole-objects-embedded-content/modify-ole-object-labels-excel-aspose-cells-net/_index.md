@@ -112,20 +112,21 @@ Console.WriteLine("Ole Object Label - After: " + oleObject.Label);
 现在您已经学习了如何使用 Aspose.Cells for .NET 访问和修改 OLE 对象的标签。此功能可以显著增强您在应用程序中自动化和简化 Excel 文件管理的能力。如需进一步探索，请考虑深入了解 Aspose.Cells 提供的其他功能，例如图表操作或数据导入/导出功能。
 
 ## 常见问题解答部分
-1. **Excel 中的 OLE 对象是什么？**
-   OLE（对象链接和嵌入）对象允许将来自不同应用程序的文件嵌入到 Excel 表中。
 
-2. **我可以使用 Aspose.Cells 一次修改多个 OLE 对象吗？**
-   是的，你可以迭代 `OleObjects` 集合来单独访问和修改每个对象。
+**Excel 中的 OLE 对象是什么？**  
+OLE（对象链接和嵌入）对象允许将来自不同应用程序的文件嵌入到 Excel 表中。
 
-3. **使用 Aspose.Cells 在 Excel 文件中处理的 OLE 对象数量是否有限制？**
-   虽然 Aspose.Cells 可以有效处理大文件，但性能可能会因系统资源而异。
+**我可以使用 Aspose.Cells 一次修改多个 OLE 对象吗？**  
+是的，你可以迭代 `OleObjects` 集合来单独访问和修改每个对象。
 
-4. **访问 OLE 对象时如何处理错误？**
-   实现 try-catch 块来优雅地管理文件操作期间可能发生的异常。
+**使用 Aspose.Cells 在 Excel 文件中处理的 OLE 对象数量是否有限制？**  
+虽然 Aspose.Cells 可以有效处理大文件，但性能可能会因系统资源而异。
 
-5. **我可以在非 .NET 环境中使用 Aspose.Cells for .NET 吗？**
-   虽然 Aspose 主要为 .NET 设计，但它也为 Java 和 C++ 等其他环境提供了其库的版本。
+**访问 OLE 对象时如何处理错误？**  
+实现 try-catch 块来优雅地管理文件操作期间可能发生的异常。
+
+**我可以在非 .NET 环境中使用 Aspose.Cells for .NET 吗？**  
+虽然 Aspose 主要为 .NET 设计，但它也为 Java 和 C++ 等其他环境提供了其库的版本。
 
 ## 资源
 - **文档**： [Aspose.Cells文档](https://reference.aspose.com/cells/net/)

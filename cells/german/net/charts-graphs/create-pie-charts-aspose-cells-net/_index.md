@@ -149,20 +149,21 @@ Sie haben gelernt, wie Sie mit Aspose.Cells für .NET Kreisdiagramme mit Führun
 Erkunden Sie weitere Anpassungsmöglichkeiten für das Erscheinungsbild von Diagrammen oder experimentieren Sie mit anderen in Aspose.Cells verfügbaren Diagrammtypen.
 
 ## FAQ-Bereich
-1. **Was ist eine Führungslinie in einem Kreisdiagramm?**
-   Führungslinien verbinden Datenbeschriftungen mit ihren jeweiligen Segmenten und verbessern so die Lesbarkeit.
 
-2. **Kann ich Aspose.Cells kostenlos nutzen?**
-   Ja, Sie können mit einer kostenlosen Testversion beginnen, für den vollen Funktionsumfang ist jedoch eine Lizenz erforderlich.
+**Was ist eine Führungslinie in einem Kreisdiagramm?**  
+Führungslinien verbinden Datenbeschriftungen mit ihren jeweiligen Segmenten und verbessern so die Lesbarkeit.
 
-3. **Ist es möglich, Diagramme als Bilder zu exportieren?**
-   Absolut! Verwenden `ImageOrPrintOptions` um Ihr Diagramm in Bildformaten wie PNG oder JPEG zu speichern.
+**Kann ich Aspose.Cells kostenlos nutzen?**  
+Ja, Sie können mit einer kostenlosen Testversion beginnen, für den vollen Funktionsumfang ist jedoch eine Lizenz erforderlich.
 
-4. **Wie passe ich die Positionen der Datenbeschriftungen manuell an?**
-   Ändern Sie die X- und Y-Koordinaten der Datenbeschriftungen innerhalb der Serienpunktschleife.
+**Ist es möglich, Diagramme als Bilder zu exportieren?**  
+Absolut! Verwenden `ImageOrPrintOptions` um Ihr Diagramm in Bildformaten wie PNG oder JPEG zu speichern.
 
-5. **Kann Aspose.Cells in andere Systeme integriert werden?**
-   Ja, es kann in Verbindung mit Datenbanken, Webdiensten und mehr für automatisierte Berichtslösungen verwendet werden.
+**Wie passe ich die Positionen der Datenbeschriftungen manuell an?**  
+Ändern Sie die X- und Y-Koordinaten der Datenbeschriftungen innerhalb der Serienpunktschleife.
+
+**Kann Aspose.Cells in andere Systeme integriert werden?**  
+Ja, es kann in Verbindung mit Datenbanken, Webdiensten und mehr für automatisierte Berichtslösungen verwendet werden.
 
 ## Ressourcen
 - [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/)

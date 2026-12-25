@@ -137,16 +137,21 @@ Teraz powinieneś mieć solidne zrozumienie, jak używać Aspose.Cells for Java 
 **Wezwanie do działania:** Wypróbuj to rozwiązanie już dziś w swoich zbiorach danych i zobacz, jaką różnicę to zrobi!
 
 ## Sekcja FAQ
-1. **Jak obsługiwać duże pliki programu Excel, aby nie zabrakło mi pamięci?** 
-   - Korzystaj z przetwarzania wsadowego i optymalizuj ustawienia pamięci Java, aby efektywnie zarządzać zasobami.
-2. **Czy mogę usuwać również puste wiersze za pomocą Aspose.Cells?**
-   - Tak, użyj `deleteBlankRows()` metoda podobna do `deleteBlankColumns()` do zarządzania wierszami.
-3. **Co powinienem zrobić, jeśli podczas wdrażania wystąpią błędy?**
-   - Sprawdź zależności, ścieżki plików i upewnij się, że używane są prawidłowe wersje bibliotek. Zapoznaj się z [Dokumentacja Aspose](https://reference.aspose.com/cells/java/) w celu uzyskania wskazówek.
-4. **Czy Aspose.Cells jest kompatybilny ze wszystkimi formatami Excela?**
-   - Tak, obsługuje różne formaty, w tym XLSX, XLS, CSV i inne.
-5. **Gdzie mogę znaleźć wsparcie, jeśli potrzebuję pomocy?**
-   - Odwiedź [Fora Aspose](https://forum.aspose.com/c/cells/9) Jeśli potrzebujesz pomocy społeczności, skontaktuj się bezpośrednio z pomocą techniczną Aspose.
+
+**Jak obsługiwać duże pliki programu Excel, aby nie zabrakło mi pamięci?**  
+Korzystaj z przetwarzania wsadowego i optymalizuj ustawienia pamięci Java, aby efektywnie zarządzać zasobami.
+
+**Czy mogę usuwać również puste wiersze za pomocą Aspose.Cells?**  
+Tak, użyj `deleteBlankRows()` metoda podobna do `deleteBlankColumns()` do zarządzania wierszami.
+
+**Co powinienem zrobić, jeśli podczas wdrażania wystąpią błędy?**  
+Sprawdź zależności, ścieżki plików i upewnij się, że używane są prawidłowe wersje bibliotek. Zapoznaj się z [Dokumentacja Aspose](https://reference.aspose.com/cells/java/) w celu uzyskania wskazówek.
+
+**Czy Aspose.Cells jest kompatybilny ze wszystkimi formatami Excela?**  
+Tak, obsługuje różne formaty, w tym XLSX, XLS, CSV i inne.
+
+**Gdzie mogę znaleźć wsparcie, jeśli potrzebuję pomocy?**  
+Odwiedź [Fora Aspose](https://forum.aspose.com/c/cells/9) Jeśli potrzebujesz pomocy społeczności, skontaktuj się bezpośrednio z pomocą techniczną Aspose.
 
 ## Zasoby
 - **Dokumentacja:** Przeglądaj szczegółowe przewodniki na stronie [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/java/)

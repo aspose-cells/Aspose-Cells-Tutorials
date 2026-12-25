@@ -163,16 +163,20 @@ Prendi in considerazione l'esplorazione di opzioni di filtraggio più avanzate o
 
 ## Sezione FAQ
 
-1. **Come faccio a installare Aspose.Cells per .NET?**
-   - Utilizzare NuGet Package Manager o .NET CLI come illustrato sopra.
-2. **Posso filtrare i dati in più colonne contemporaneamente?**
-   - Sì, puoi applicare filtri a colonne diverse specificandone i rispettivi intervalli e condizioni.
-3. **Cosa succede se il mio intervallo supera le righe disponibili nel foglio di lavoro?**
-   - Per evitare errori, assicurarsi che l'intervallo specificato rientri nelle dimensioni del foglio di lavoro corrente.
-4. **Come posso ottenere una licenza di prova gratuita per Aspose.Cells?**
-   - Visita il sito web ufficiale e richiedi una licenza temporanea per scopi di valutazione.
-5. **È possibile annullare le modifiche se qualcosa va storto?**
-   - Sì, conserva copie di backup delle tue cartelle di lavoro prima di applicare filtri o altre modifiche.
+**Come faccio a installare Aspose.Cells per .NET?**  
+Utilizzare NuGet Package Manager o .NET CLI come illustrato sopra.
+
+**Posso filtrare i dati in più colonne contemporaneamente?**  
+Sì, puoi applicare filtri a colonne diverse specificandone i rispettivi intervalli e condizioni.
+
+**Cosa succede se il mio intervallo supera le righe disponibili nel foglio di lavoro?**  
+Per evitare errori, assicurarsi che l'intervallo specificato rientri nelle dimensioni del foglio di lavoro corrente.
+
+**Come posso ottenere una licenza di prova gratuita per Aspose.Cells?**  
+Visita il sito web ufficiale e richiedi una licenza temporanea per scopi di valutazione.
+
+**È possibile annullare le modifiche se qualcosa va storto?**  
+Sì, conserva copie di backup delle tue cartelle di lavoro prima di applicare filtri o altre modifiche.
 
 ## Risorse
 - [Documentazione](https://reference.aspose.com/cells/net/)

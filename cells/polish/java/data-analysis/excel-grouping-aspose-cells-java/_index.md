@@ -154,16 +154,21 @@ tym samouczku przeprowadziliśmy przez kroki grupowania i ukrywania wierszy i ko
 **Następne kroki:** Eksperymentuj z różnymi grupami lub zintegruj te funkcje z istniejącymi aplikacjami Java.
 
 ## Sekcja FAQ
-1. **Jaki jest cel grupowania wierszy/kolumn?**
-   - Grupowanie pozwala uporządkować dane, zapewniając lepszą czytelność i analizę.
-2. **Czy mogę rozgrupować wiersze po ich zgrupowaniu?**
-   - Tak, możesz użyć `cells.ungroupRows()` Lub `cells.ungroupColumns()` aby odwrócić grupowanie.
-3. **Co się stanie, jeśli spróbuję grupować niesąsiadujące ze sobą wiersze/kolumny?**
-   - Grupowanie ma zastosowanie wyłącznie do zakresów sąsiadujących ze sobą. Próba grupowania zakresów niesąsiadujących zakończy się błędem.
-4. **Jak mogę mieć pewność, że moja licencja jest poprawnie skonfigurowana dla Aspose.Cells?**
-   - Aby poprawnie pobrać i zastosować plik licencji, postępuj zgodnie z instrukcjami na stronie internetowej Aspose.
-5. **Czy można grupować wiersze/kolumny w wielu arkuszach kalkulacyjnych?**
-   - Choć można iterować po wielu arkuszach, grupowanie jest wykonywane dla każdej instancji arkusza.
+
+**Jaki jest cel grupowania wierszy/kolumn?**  
+Grupowanie pozwala uporządkować dane, zapewniając lepszą czytelność i analizę.
+
+**Czy mogę rozgrupować wiersze po ich zgrupowaniu?**  
+Tak, możesz użyć `cells.ungroupRows()` Lub `cells.ungroupColumns()` aby odwrócić grupowanie.
+
+**Co się stanie, jeśli spróbuję grupować niesąsiadujące ze sobą wiersze/kolumny?**  
+Grupowanie ma zastosowanie wyłącznie do zakresów sąsiadujących ze sobą. Próba grupowania zakresów niesąsiadujących zakończy się błędem.
+
+**Jak mogę mieć pewność, że moja licencja jest poprawnie skonfigurowana dla Aspose.Cells?**  
+Aby poprawnie pobrać i zastosować plik licencji, postępuj zgodnie z instrukcjami na stronie internetowej Aspose.
+
+**Czy można grupować wiersze/kolumny w wielu arkuszach kalkulacyjnych?**  
+Choć można iterować po wielu arkuszach, grupowanie jest wykonywane dla każdej instancji arkusza.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells Java](https://reference.aspose.com/cells/java/)

@@ -114,16 +114,22 @@ wr.ToImage("DocumentConversionProgressForTiff_out.tiff");
 Aspose.Cells for .NET을 활용하여 Excel 문서를 TIFF 이미지로 변환하고 진행 상황을 추적하는 방법을 성공적으로 익혔습니다. 콜백을 사용하면 렌더링되는 페이지를 제어하고 변환 과정에 대한 실시간 정보를 얻을 수 있습니다.
 새로운 기술을 실제로 활용할 준비가 되셨나요? 다양한 구성을 실험하고 Aspose.Cells가 제공하는 추가 기능을 살펴보세요. 즐거운 코딩 되세요!
 ## FAQ 섹션
-1. **Aspose.Cells for .NET은 무엇에 사용되나요?**
-   - 다양한 형식의 Excel 파일을 만들고, 수정하고, 렌더링하기 위해 설계된 라이브러리입니다.
-2. **Aspose.Cells를 사용하여 대용량 Excel 문서를 처리하려면 어떻게 해야 하나요?**
-   - 더 이상 필요하지 않은 객체를 삭제하고 선택적으로 페이지를 렌더링하여 메모리 사용을 최적화합니다.
-3. **TIFF 이외의 형식으로 변환할 수 있나요?**
-   - 네, Aspose.Cells는 PNG, JPEG, BMP 등 다양한 이미지 유형을 지원합니다.
-4. **문서 변환에 콜백을 사용하면 어떤 이점이 있나요?**
-   - 콜백은 어떤 페이지가 변환되는지에 대한 실시간 모니터링과 제어를 제공하여 성능과 유연성을 향상시킵니다.
-5. **Aspose.Cells에서 문제가 발생하면 어디에서 도움을 받을 수 있나요?**
-   - 방문하세요 [Aspose 포럼](https://forum.aspose.com/c/cells/9) 지원을 받으려면 또는 포괄적인 정보를 참조하세요. [선적 서류 비치](https://reference.aspose.com/cells/net/).
+
+**Aspose.Cells for .NET은 무엇에 사용되나요?**  
+다양한 형식의 Excel 파일을 만들고, 수정하고, 렌더링하기 위해 설계된 라이브러리입니다.
+
+**Aspose.Cells를 사용하여 대용량 Excel 문서를 처리하려면 어떻게 해야 하나요?**  
+더 이상 필요하지 않은 객체를 삭제하고 선택적으로 페이지를 렌더링하여 메모리 사용을 최적화합니다.
+
+**TIFF 이외의 형식으로 변환할 수 있나요?**  
+네, Aspose.Cells는 PNG, JPEG, BMP 등 다양한 이미지 유형을 지원합니다.
+
+**문서 변환에 콜백을 사용하면 어떤 이점이 있나요?**  
+콜백은 어떤 페이지가 변환되는지에 대한 실시간 모니터링과 제어를 제공하여 성능과 유연성을 향상시킵니다.
+
+**Aspose.Cells에서 문제가 발생하면 어디에서 도움을 받을 수 있나요?**  
+방문하세요 [Aspose 포럼](https://forum.aspose.com/c/cells/9) 지원을 받으려면 또는 포괄적인 정보를 참조하세요. [선적 서류 비치](https://reference.aspose.com/cells/net/).
+
 ## 자원
 - **선적 서류 비치**: 자세한 가이드와 API 참조를 살펴보세요. [Aspose 문서](https://reference.aspose.com/cells/net/)
 - **다운로드**: 최신 버전을 받으세요 [출시](https://releases.aspose.com/cells/net/)

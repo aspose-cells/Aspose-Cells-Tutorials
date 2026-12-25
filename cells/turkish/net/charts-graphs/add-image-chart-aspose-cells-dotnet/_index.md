@@ -125,16 +125,21 @@ Daha sonra sunumlarınızı daha da iyileştirmek için Aspose.Cells tarafından
 Denemeye hazır mısınız? Dalın [Aspose belgeleri](https://reference.aspose.com/cells/net/) Daha detaylı bilgi için!
 
 ## SSS Bölümü
-1. **Aspose.Cells for .NET nedir?**
-   - .NET uygulamalarında Excel dosyalarının düzenlenmesine olanak sağlayan, grafik oluşturma ve resim ekleme gibi özellikler sağlayan bir kütüphane.
-2. **Tek bir grafiğe birden fazla resim ekleyebilir miyim?**
-   - Evet, üzerinde yineleme yapın `chart.Shapes` İhtiyaç duyduğunuz kadar resim eklemek için koleksiyon.
-3. **Büyük görselleri nasıl verimli bir şekilde kullanabilirim?**
-   - Görüntülerinizi eklemeden önce optimize edin ve bellek sızıntılarını önlemek için akış kaynaklarını etkili bir şekilde yönetin.
-4. **Aspose.Cells tüm .NET sürümleriyle uyumlu mudur?**
-   - Çeşitli .NET çerçevelerini destekler; kontrol edin [belgeleme](https://reference.aspose.com/cells/net/) Belirli uyumluluk ayrıntıları için.
-5. **Resim eklerken karşılaşılan yaygın sorunlar nelerdir?**
-   - Yaygın hatalar arasında yanlış yol referansları ve akışların düzgün kapatılmamasından kaynaklanan bellek sızıntıları yer alır.
+
+**Aspose.Cells for .NET nedir?**  
+.NET uygulamalarında Excel dosyalarının düzenlenmesine olanak sağlayan, grafik oluşturma ve resim ekleme gibi özellikler sağlayan bir kütüphane.
+
+**Tek bir grafiğe birden fazla resim ekleyebilir miyim?**  
+Evet, üzerinde yineleme yapın `chart.Shapes` İhtiyaç duyduğunuz kadar resim eklemek için koleksiyon.
+
+**Büyük görselleri nasıl verimli bir şekilde kullanabilirim?**  
+Görüntülerinizi eklemeden önce optimize edin ve bellek sızıntılarını önlemek için akış kaynaklarını etkili bir şekilde yönetin.
+
+**Aspose.Cells tüm .NET sürümleriyle uyumlu mudur?**  
+Çeşitli .NET çerçevelerini destekler; kontrol edin [belgeleme](https://reference.aspose.com/cells/net/) Belirli uyumluluk ayrıntıları için.
+
+**Resim eklerken karşılaşılan yaygın sorunlar nelerdir?**  
+Yaygın hatalar arasında yanlış yol referansları ve akışların düzgün kapatılmamasından kaynaklanan bellek sızıntıları yer alır.
 
 ## Kaynaklar
 - **Belgeler:** [Aspose.Cells .NET Başvurusu](https://reference.aspose.com/cells/net/)

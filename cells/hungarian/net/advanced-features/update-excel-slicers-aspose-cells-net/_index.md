@@ -178,16 +178,20 @@ Az Aspose.Cells funkcióinak további felfedezéséhez vagy a képességeinek m�
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells?**
-   - Az Aspose.Cells for .NET egy olyan függvénytár, amely lehetővé teszi a fejlesztők számára, hogy programozottan dolgozzanak Excel-fájlokkal.
-2. **Hogyan telepíthetem az Aspose.Cells-t a projektembe?**
-   - A korábban látható módon hozzáadhatod a .NET CLI-n vagy a NuGet csomagkezelőn keresztül.
-3. **Ingyenesen használhatom az Aspose.Cells-t?**
-   - Igen, letölthet egy próbaverziót a funkciók teszteléséhez a licenc megvásárlása előtt.
-4. **Mik azok a szeletelők az Excelben?**
-   - A szeletelők interaktív szűrővezérlőket biztosítanak, amelyek megkönnyítik az adatok szűrését a kimutatástáblázatokban és diagramokban.
-5. **Van elérhető támogatás, ha problémákba ütközöm?**
-   - Igen, az Aspose támogatást nyújt a következőn keresztül: [fórum](https://forum.aspose.com/c/cells/9).
+**Mi az Aspose.Cells?**  
+Az Aspose.Cells for .NET egy olyan függvénytár, amely lehetővé teszi a fejlesztők számára, hogy programozottan dolgozzanak Excel-fájlokkal.
+
+**Hogyan telepíthetem az Aspose.Cells-t a projektembe?**  
+A korábban látható módon hozzáadhatod a .NET CLI-n vagy a NuGet csomagkezelőn keresztül.
+
+**Ingyenesen használhatom az Aspose.Cells-t?**  
+Igen, letölthet egy próbaverziót a funkciók teszteléséhez a licenc megvásárlása előtt.
+
+**Mik azok a szeletelők az Excelben?**  
+A szeletelők interaktív szűrővezérlőket biztosítanak, amelyek megkönnyítik az adatok szűrését a kimutatástáblázatokban és diagramokban.
+
+**Van elérhető támogatás, ha problémákba ütközöm?**  
+Igen, az Aspose támogatást nyújt a következőn keresztül: [fórum](https://forum.aspose.com/c/cells/9).
 
 ## Erőforrás
 

@@ -178,16 +178,20 @@ Java Excel kullanma becerilerinizi bir üst seviyeye taşımaya hazır mısını
 
 ## SSS Bölümü
 
-1. **Java için Aspose.Cells nedir?**
-   - Excel dosyalarını programlı olarak yönetmek için güçlü bir kütüphane, dosya yönetimi ve veri yönetimi için kapsamlı özellikler sunuyor.
-2. **Aspose.Cells ile büyük Excel dosyalarını nasıl işlerim?**
-   - Bellek kullanımını optimize etmek için belirli sayfalara veya hücrelere odaklanmak üzere seçici yükleme tekniklerini kullanın.
-3. **Aspose.Cells diğer yazılım sistemleriyle entegre olabilir mi?**
-   - Evet, gelişmiş işlevsellik için veritabanları, web uygulamaları ve veri görselleştirme araçlarıyla entegre edilebilir.
-4. **Aspose.Cells kullanırken karşılaşılan yaygın sorunlar nelerdir?**
-   - Yaygın sorunlar arasında yanlış dosya yolları veya biçimleri bulunur; yapılandırmalarınızın çalışma kitabı özelliklerine uyduğundan emin olun.
-5. **Aspose.Cells hakkında daha fazla kaynağı nerede bulabilirim?**
-   - Ziyaret etmek [Aspose Belgeleri](https://reference.aspose.com/cells/java/) Ayrıntılı kılavuzlar ve örnekler için.
+**Java için Aspose.Cells nedir?**  
+Excel dosyalarını programlı olarak yönetmek için güçlü bir kütüphane, dosya yönetimi ve veri yönetimi için kapsamlı özellikler sunuyor.
+
+**Aspose.Cells ile büyük Excel dosyalarını nasıl işlerim?**  
+Bellek kullanımını optimize etmek için belirli sayfalara veya hücrelere odaklanmak üzere seçici yükleme tekniklerini kullanın.
+
+**Aspose.Cells diğer yazılım sistemleriyle entegre olabilir mi?**  
+Evet, gelişmiş işlevsellik için veritabanları, web uygulamaları ve veri görselleştirme araçlarıyla entegre edilebilir.
+
+**Aspose.Cells kullanırken karşılaşılan yaygın sorunlar nelerdir?**  
+Yaygın sorunlar arasında yanlış dosya yolları veya biçimleri bulunur; yapılandırmalarınızın çalışma kitabı özelliklerine uyduğundan emin olun.
+
+**Aspose.Cells hakkında daha fazla kaynağı nerede bulabilirim?**  
+Ziyaret etmek [Aspose Belgeleri](https://reference.aspose.com/cells/java/) Ayrıntılı kılavuzlar ve örnekler için.
 
 ## Kaynaklar
 - **Belgeleme**: [Daha fazla bilgi edin](https://reference.aspose.com/cells/java/)

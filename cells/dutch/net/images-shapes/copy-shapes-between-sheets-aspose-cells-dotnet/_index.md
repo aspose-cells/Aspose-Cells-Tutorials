@@ -116,20 +116,20 @@ Klaar om toe te passen wat je hebt geleerd? Probeer deze technieken eens in je v
 
 ## FAQ-sectie
 
-1. **Hoe installeer ik Aspose.Cells voor .NET als ik geen .NET CLI gebruik?** 
-   U kunt de Package Manager Console in Visual Studio gebruiken: `PM> NuGet\Install-Package Aspose.Cells`.
+**Hoe installeer ik Aspose.Cells voor .NET als ik geen .NET CLI gebruik?**  
+U kunt de Package Manager Console in Visual Studio gebruiken: `PM> NuGet\Install-Package Aspose.Cells`.
 
-2. **Kan ik andere soorten vormen kopiëren dan tekstvakken en ovalen?**
-   Absoluut! Ontdek verschillende indices in de vormcollectie om verschillende vormtypen te vinden en te kopiëren.
+**Kan ik andere soorten vormen kopiëren dan tekstvakken en ovalen?**  
+Absoluut! Ontdek verschillende indices in de vormcollectie om verschillende vormtypen te vinden en te kopiëren.
 
-3. **Wat moet ik doen als de namen van mijn werkbladen verschillen van 'Sheet1' en 'Resultaat'?**
-   Vervang deze tekenreeksen met de namen van uw werkbladen in de code.
+**Wat moet ik doen als de namen van mijn werkbladen verschillen van 'Sheet1' en 'Resultaat'?**  
+Vervang deze tekenreeksen met de namen van uw werkbladen in de code.
 
-4. **Hoe kan ik hulp krijgen als ik problemen ondervind?**
-   Bezoek de [Aspose.Cells Forum](https://forum.aspose.com/c/cells/9) voor ondersteuning.
+**Hoe kan ik hulp krijgen als ik problemen ondervind?**  
+Bezoek de [Aspose.Cells Forum](https://forum.aspose.com/c/cells/9) voor ondersteuning.
 
-5. **Zit er een limiet aan het aantal vormen dat ik tegelijk kan kopiëren?**
-   Over het algemeen kunnen de prestaties afnemen bij zeer grote bestanden en een groot aantal bewerkingen. Overweeg indien nodig optimalisatie.
+**Zit er een limiet aan het aantal vormen dat ik tegelijk kan kopiëren?**  
+Over het algemeen kunnen de prestaties afnemen bij zeer grote bestanden en een groot aantal bewerkingen. Overweeg indien nodig optimalisatie.
 
 ## Bronnen
 - **Documentatie**: [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/)

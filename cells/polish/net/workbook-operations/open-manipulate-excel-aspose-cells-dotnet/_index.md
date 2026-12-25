@@ -130,16 +130,21 @@ Nauczyłeś się, jak używać Aspose.Cells dla .NET do otwierania plików Excel
 **Spróbuj zastosować to rozwiązanie w swoim kolejnym projekcie!**
 
 ## Sekcja FAQ
-1. **Jaka jest różnica między odczytem plików Excela a plików tekstowych za pomocą języka C#?**
-   - Odczyt plików Excela polega na analizie danych komórek i formuł, natomiast pliki tekstowe są przetwarzane jako zwykłe ciągi znaków.
-2. **Czy Aspose.Cells może wydajnie obsługiwać duże pliki Excela?**
-   - Tak, jest zoptymalizowany pod kątem wydajności i posiada opcje pracy z określonymi arkuszami lub komórkami.
-3. **Czego potrzebuję, aby zacząć używać Aspose.Cells w moim projekcie?**
-   - Zainstaluj pakiet za pomocą NuGet i upewnij się, że masz skonfigurowane środowisko .NET.
-4. **Czy korzystanie z Aspose.Cells wiąże się z jakimiś kosztami?**
-   - Dostępna jest bezpłatna wersja próbna, jednak pełny dostęp do funkcji wymaga zakupu licencji lub uzyskania licencji tymczasowej.
-5. **Jak poradzić sobie z błędami występującymi przy otwieraniu plików za pomocą Aspose.Cells?**
-   - Użyj bloków try-catch do zarządzania wyjątkami i upewnij się, że Twoja aplikacja może płynnie obsługiwać problemy z dostępem do plików.
+
+**Jaka jest różnica między odczytem plików Excela a plików tekstowych za pomocą języka C#?**  
+Odczyt plików Excela polega na analizie danych komórek i formuł, natomiast pliki tekstowe są przetwarzane jako zwykłe ciągi znaków.
+
+**Czy Aspose.Cells może wydajnie obsługiwać duże pliki Excela?**  
+Tak, jest zoptymalizowany pod kątem wydajności i posiada opcje pracy z określonymi arkuszami lub komórkami.
+
+**Czego potrzebuję, aby zacząć używać Aspose.Cells w moim projekcie?**  
+Zainstaluj pakiet za pomocą NuGet i upewnij się, że masz skonfigurowane środowisko .NET.
+
+**Czy korzystanie z Aspose.Cells wiąże się z jakimiś kosztami?**  
+Dostępna jest bezpłatna wersja próbna, jednak pełny dostęp do funkcji wymaga zakupu licencji lub uzyskania licencji tymczasowej.
+
+**Jak poradzić sobie z błędami występującymi przy otwieraniu plików za pomocą Aspose.Cells?**  
+Użyj bloków try-catch do zarządzania wyjątkami i upewnij się, że Twoja aplikacja może płynnie obsługiwać problemy z dostępem do plików.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/cells/net/)

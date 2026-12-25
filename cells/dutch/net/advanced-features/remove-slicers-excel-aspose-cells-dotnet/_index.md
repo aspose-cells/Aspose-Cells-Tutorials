@@ -138,20 +138,20 @@ Ontdek andere functies van Aspose.Cells, zoals het maken van dynamische grafieke
 
 ## FAQ-sectie
 
-1. **Wat is een slicer in Excel?**
-   - Een slicer is een visueel filter waarmee gebruikers eenvoudig gegevens in draaitabellen kunnen filteren door te klikken op items die ze willen opnemen of uitsluiten.
+**Wat is een slicer in Excel?**  
+Een slicer is een visueel filter waarmee gebruikers eenvoudig gegevens in draaitabellen kunnen filteren door te klikken op items die ze willen opnemen of uitsluiten.
 
-2. **Kan ik meerdere slicers tegelijk verwijderen met Aspose.Cells voor .NET?**
-   - Ja, herhaal de `Slicers` verzameling en gebruik van de `Remove` methode in een lus.
+**Kan ik meerdere slicers tegelijk verwijderen met Aspose.Cells voor .NET?**  
+Ja, herhaal de `Slicers` verzameling en gebruik van de `Remove` methode in een lus.
 
-3. **Zijn er licentiekosten verbonden aan het gebruik van Aspose.Cells voor .NET?**
-   - Er is een gratis proefversie beschikbaar, maar voor uitgebreidere functies kunt u overwegen een tijdelijke of volledige licentie aan te schaffen.
+**Zijn er licentiekosten verbonden aan het gebruik van Aspose.Cells voor .NET?**  
+Er is een gratis proefversie beschikbaar, maar voor uitgebreidere functies kunt u overwegen een tijdelijke of volledige licentie aan te schaffen.
 
-4. **Hoe ga ik om met fouten bij het verwijderen van slicers?**
-   - Zorg ervoor dat de werkmap- en werkbladpaden correct zijn en controleer of de slicers aanwezig zijn voordat u ze probeert te verwijderen.
+**Hoe ga ik om met fouten bij het verwijderen van slicers?**  
+Zorg ervoor dat de werkmap- en werkbladpaden correct zijn en controleer of de slicers aanwezig zijn voordat u ze probeert te verwijderen.
 
-5. **Kan Aspose.Cells worden gebruikt in niet-.NET-omgevingen?**
-   - Aspose.Cells is ontworpen voor .NET-toepassingen, maar er bestaan gelijkwaardige bibliotheken voor andere platforms, zoals Java of Python.
+**Kan Aspose.Cells worden gebruikt in niet-.NET-omgevingen?**  
+Aspose.Cells is ontworpen voor .NET-toepassingen, maar er bestaan gelijkwaardige bibliotheken voor andere platforms, zoals Java of Python.
 
 ## Bronnen
 - **Documentatie**: [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/)

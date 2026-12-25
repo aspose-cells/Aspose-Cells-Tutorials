@@ -153,16 +153,21 @@ Este tutorial mostrou como excluir com eficiência várias linhas de uma planilh
 - Integre essas operações em aplicativos maiores para lidar com conjuntos de dados complexos.
 
 ## Seção de perguntas frequentes
-1. **Como configuro o Aspose.Cells para um projeto que não seja Maven/Gradle?**
-   - Baixe o arquivo JAR de [Página de download do Aspose](https://releases.aspose.com/cells/java/) e incluí-lo no seu classpath.
-2. **Posso excluir linhas com base em condições específicas com Aspose.Cells?**
-   - Sim, itere pelas células para verificar as condições antes de excluir linhas programaticamente.
-3. **Existe um limite para o número de linhas que posso excluir de uma vez?**
-   - Os limites práticos dependem dos recursos da sua máquina; o Aspose.Cells manipula grandes conjuntos de dados de forma eficiente com gerenciamento de memória adequado.
-4. **Como lidar com arquivos do Excel com várias planilhas usando o Aspose.Cells?**
-   - Acesse cada planilha por índice ou nome e execute as operações conforme necessário, semelhantes aos métodos demonstrados acima.
-5. **Quais são alguns problemas comuns ao excluir linhas em arquivos do Excel programaticamente?**
-   - Os problemas incluem índices de linha incorretos, permissões de acesso a arquivos e restrições de memória durante operações de grande escala.
+
+**Como configuro o Aspose.Cells para um projeto que não seja Maven/Gradle?**  
+Baixe o arquivo JAR de [Página de download do Aspose](https://releases.aspose.com/cells/java/) e incluí-lo no seu classpath.
+
+**Posso excluir linhas com base em condições específicas com Aspose.Cells?**  
+Sim, itere pelas células para verificar as condições antes de excluir linhas programaticamente.
+
+**Existe um limite para o número de linhas que posso excluir de uma vez?**  
+Os limites práticos dependem dos recursos da sua máquina; o Aspose.Cells manipula grandes conjuntos de dados de forma eficiente com gerenciamento de memória adequado.
+
+**Como lidar com arquivos do Excel com várias planilhas usando o Aspose.Cells?**  
+Acesse cada planilha por índice ou nome e execute as operações conforme necessário, semelhantes aos métodos demonstrados acima.
+
+**Quais são alguns problemas comuns ao excluir linhas em arquivos do Excel programaticamente?**  
+Os problemas incluem índices de linha incorretos, permissões de acesso a arquivos e restrições de memória durante operações de grande escala.
 
 ## Recursos
 - [Documentação do Aspose.Cells para Java](https://reference.aspose.com/cells/java/)

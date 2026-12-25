@@ -113,16 +113,22 @@ Az Aspose.Cells for .NET különféle forgatókönyvekben használható:
 Dalam tutorial ini, kami mengeksplorasi bagaimana Aspose.Cells for .NET dapat menyederhanakan pembuatan buku kerja dan manajemen data dalam file Excel sekaligus menangani kolom duplikat secara efisien. Baik Anda mengotomatiskan laporan atau mengintegrasikan dengan sistem lain, alat-alat ini sangat berharga.
 **Következő lépések**: Bereksperimenlah dengan fitur-fitur Aspose.Cells yang lebih canggih untuk lebih meningkatkan tugas-tugas otomatisasi Excel Anda. Cobalah menerapkan solusi yang dibahas di sini dan jelajahi fungsi-fungsi tambahan.
 ## GYIK szekció
-1. **Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells segítségével?**
-   - Optimalkan penggunaan memori dengan membuang objek segera dan menggunakan struktur data yang efisien.
-2. **Dapatkah saya menggunakan Aspose.Cells untuk .NET di lingkungan cloud?**
-   - Ya, ini dirancang untuk bekerja lancar di berbagai platform.
-3. **Apa batasan lisensi uji coba gratis?**
-   - Uji coba gratis mungkin memiliki tanda air evaluasi atau batasan penggunaan.
-4. **Bagaimana cara menangani kesalahan selama ekspor data?**
-   - Terapkan mekanisme penanganan kesalahan dan tinjau `ExportTableOptions` konfigurációk.
-5. **Az Aspose.Cells kompatibilis az Excel összes verziójával?**
-   - Mendukung berbagai format Excel, tetapi selalu periksa pembaruan kompatibilitas terkini.
+
+**Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells segítségével?**  
+Optimalkan penggunaan memori dengan membuang objek segera dan menggunakan struktur data yang efisien.
+
+**Dapatkah saya menggunakan Aspose.Cells untuk .NET di lingkungan cloud?**  
+Ya, ini dirancang untuk bekerja lancar di berbagai platform.
+
+**Apa batasan lisensi uji coba gratis?**  
+Uji coba gratis mungkin memiliki tanda air evaluasi atau batasan penggunaan.
+
+**Bagaimana cara menangani kesalahan selama ekspor data?**  
+Terapkan mekanisme penanganan kesalahan dan tinjau `ExportTableOptions` konfigurációk.
+
+**Az Aspose.Cells kompatibilis az Excel összes verziójával?**  
+Mendukung berbagai format Excel, tetapi selalu periksa pembaruan kompatibilitas terkini.
+
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/net/)
 - [Letöltés](https://releases.aspose.com/cells/net/)

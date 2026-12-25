@@ -146,20 +146,20 @@ Készen állsz kipróbálni? Ezeknek a lépéseknek a megvalósítása jelentős
 
 ## GYIK szekció
 
-1. **Mire használják az Aspose.Cells for .NET-et?**
-   - Ez egy hatékony könyvtár táblázatkezelő fájlok kezeléséhez és konvertálásához különböző formátumokban, beleértve a HTML-t is.
-   
-2. **Hogyan kezdjem el az Aspose.Cells használatát?**
-   - Telepítse a csomagot NuGet vagy CLI segítségével, és állítsa be a környezetet a leírtak szerint.
+**Mire használják az Aspose.Cells for .NET-et?**  
+Ez egy hatékony könyvtár táblázatkezelő fájlok kezeléséhez és konvertálásához különböző formátumokban, beleértve a HTML-t is.
 
-3. **Átalakíthatok nagy Excel fájlokat HTML-be teljesítményproblémák nélkül?**
-   - Igen, a memóriakezelés és a kötegelt feldolgozás legjobb gyakorlatainak követésével.
+**Hogyan kezdjem el az Aspose.Cells használatát?**  
+Telepítse a csomagot NuGet vagy CLI segítségével, és állítsa be a környezetet a leírtak szerint.
 
-4. **Mik a skálázható oszlopok a HTML kimenetben?**
-   - skálázható oszlopok biztosítják, hogy az adatok dinamikusan illeszkedjenek a különböző képernyőméretekhez.
+**Átalakíthatok nagy Excel fájlokat HTML-be teljesítményproblémák nélkül?**  
+Igen, a memóriakezelés és a kötegelt feldolgozás legjobb gyakorlatainak követésével.
 
-5. **Hogyan ágyazhatok be képeket Base64 formátumban a HTML kimenetembe?**
-   - Készlet `ExportImagesAsBase64` értékre állítsd a HtmlSaveOptions konfigurációdban.
+**Mik a skálázható oszlopok a HTML kimenetben?**  
+skálázható oszlopok biztosítják, hogy az adatok dinamikusan illeszkedjenek a különböző képernyőméretekhez.
+
+**Hogyan ágyazhatok be képeket Base64 formátumban a HTML kimenetembe?**  
+Készlet `ExportImagesAsBase64` értékre állítsd a HtmlSaveOptions konfigurációdban.
 
 ## Erőforrás
 

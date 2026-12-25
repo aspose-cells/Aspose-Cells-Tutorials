@@ -133,16 +133,21 @@ Pronti a provarlo? Implementate questi passaggi nel vostro progetto e vedrete la
 ## Sezione FAQ
 
 ### Domande frequenti
-1. **Come posso ottenere una licenza temporanea per Aspose.Cells?**
-   - Visita il [Pagina della licenza temporanea](https://purchase.aspose.com/temporary-license/) sul sito web di Aspose.
-2. **Posso esportare più file Excel contemporaneamente?**
-   - Sì, esegui un ciclo nella raccolta dei file e applica la stessa logica a ogni cartella di lavoro.
-3. **Cosa devo fare se il mio output HTML non è come previsto?**
-   - Verificare che `ExportFrameScriptsAndProperties` è impostato su falso e controlla i percorsi delle directory per eventuali errori.
-4. **Ci sono limitazioni nell'utilizzo di Aspose.Cells per .NET?**
-   - Sebbene sia potente, assicurati di consultare la documentazione della libreria per conoscere le limitazioni specifiche delle funzionalità.
-5. **Come posso integrare questa soluzione in un'applicazione più ampia?**
-   - Si consiglia di incapsulare la logica all'interno di una classe di servizio e di integrarla tramite iniezione di dipendenza.
+
+**Come posso ottenere una licenza temporanea per Aspose.Cells?**  
+Visita il [Pagina della licenza temporanea](https://purchase.aspose.com/temporary-license/) sul sito web di Aspose.
+
+**Posso esportare più file Excel contemporaneamente?**  
+Sì, esegui un ciclo nella raccolta dei file e applica la stessa logica a ogni cartella di lavoro.
+
+**Cosa devo fare se il mio output HTML non è come previsto?**  
+Verificare che `ExportFrameScriptsAndProperties` è impostato su falso e controlla i percorsi delle directory per eventuali errori.
+
+**Ci sono limitazioni nell'utilizzo di Aspose.Cells per .NET?**  
+Sebbene sia potente, assicurati di consultare la documentazione della libreria per conoscere le limitazioni specifiche delle funzionalità.
+
+**Come posso integrare questa soluzione in un'applicazione più ampia?**  
+Si consiglia di incapsulare la logica all'interno di una classe di servizio e di integrarla tramite iniezione di dipendenza.
 
 ## Risorse
 - [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/net/)

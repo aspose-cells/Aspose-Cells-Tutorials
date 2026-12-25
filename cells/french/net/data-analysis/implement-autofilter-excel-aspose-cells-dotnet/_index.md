@@ -163,16 +163,20 @@ Envisagez d'explorer des options de filtrage plus avancées ou d'intégrer Aspos
 
 ## Section FAQ
 
-1. **Comment installer Aspose.Cells pour .NET ?**
-   - Utilisez le gestionnaire de packages NuGet ou l’interface de ligne de commande .NET comme indiqué ci-dessus.
-2. **Puis-je filtrer les données dans plusieurs colonnes à la fois ?**
-   - Oui, vous pouvez appliquer des filtres sur différentes colonnes en spécifiant leurs plages et conditions respectives.
-3. **Que se passe-t-il si ma plage dépasse les lignes de feuille de calcul disponibles ?**
-   - Assurez-vous que la plage spécifiée est dans les dimensions de la feuille de calcul actuelle pour éviter les erreurs.
-4. **Comment obtenir une licence d'essai gratuite pour Aspose.Cells ?**
-   - Visitez le site officiel et demandez une licence temporaire à des fins d'évaluation.
-5. **Est-il possible d’annuler les modifications si quelque chose ne va pas ?**
-   - Oui, conservez des copies de sauvegarde de vos classeurs avant d’appliquer des filtres ou d’autres modifications.
+**Comment installer Aspose.Cells pour .NET ?**  
+Utilisez le gestionnaire de packages NuGet ou l’interface de ligne de commande .NET comme indiqué ci-dessus.
+
+**Puis-je filtrer les données dans plusieurs colonnes à la fois ?**  
+Oui, vous pouvez appliquer des filtres sur différentes colonnes en spécifiant leurs plages et conditions respectives.
+
+**Que se passe-t-il si ma plage dépasse les lignes de feuille de calcul disponibles ?**  
+Assurez-vous que la plage spécifiée est dans les dimensions de la feuille de calcul actuelle pour éviter les erreurs.
+
+**Comment obtenir une licence d'essai gratuite pour Aspose.Cells ?**  
+Visitez le site officiel et demandez une licence temporaire à des fins d'évaluation.
+
+**Est-il possible d’annuler les modifications si quelque chose ne va pas ?**  
+Oui, conservez des copies de sauvegarde de vos classeurs avant d’appliquer des filtres ou d’autres modifications.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/cells/net/)

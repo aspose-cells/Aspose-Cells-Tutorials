@@ -144,16 +144,20 @@ Ha aprendido a encontrar eficazmente el nombre del elemento raíz de un mapa XML
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cuál es el uso principal de encontrar el nombre del elemento raíz de un mapa XML?**
-   - Ayuda a identificar y trabajar con el nodo principal, facilitando las tareas de integración y manipulación de datos.
-2. **¿Puedo extraer varios mapas XML de un solo archivo Excel?**
-   - Sí, puedes iterar sobre `workbook.Worksheets.XmlMaps` para acceder a todos los mapas disponibles.
-3. **¿Aspose.Cells para .NET sólo es compatible con entornos Windows?**
-   - No, admite el desarrollo multiplataforma con .NET Core, lo que lo hace viable también en Linux y macOS.
-4. **¿Cómo puedo manejar archivos grandes de Excel sin degradar el rendimiento?**
-   - Implemente las mejores prácticas de gestión de memoria y considere procesar datos en lotes más pequeños.
-5. **¿Dónde puedo obtener ayuda si tengo problemas?**
-   - De Aspose [Foro de soporte](https://forum.aspose.com/c/cells/9) Es un gran recurso para la resolución de problemas y el asesoramiento.
+**¿Cuál es el uso principal de encontrar el nombre del elemento raíz de un mapa XML?**  
+Ayuda a identificar y trabajar con el nodo principal, facilitando las tareas de integración y manipulación de datos.
+
+**¿Puedo extraer varios mapas XML de un solo archivo Excel?**  
+Sí, puedes iterar sobre `workbook.Worksheets.XmlMaps` para acceder a todos los mapas disponibles.
+
+**¿Aspose.Cells para .NET sólo es compatible con entornos Windows?**  
+No, admite el desarrollo multiplataforma con .NET Core, lo que lo hace viable también en Linux y macOS.
+
+**¿Cómo puedo manejar archivos grandes de Excel sin degradar el rendimiento?**  
+Implemente las mejores prácticas de gestión de memoria y considere procesar datos en lotes más pequeños.
+
+**¿Dónde puedo obtener ayuda si tengo problemas?**  
+De Aspose [Foro de soporte](https://forum.aspose.com/c/cells/9) Es un gran recurso para la resolución de problemas y el asesoramiento.
 
 ## Recursos
 - **Documentación**:Explora guías detalladas en [Documentación de Aspose](https://reference.aspose.com/cells/net/)

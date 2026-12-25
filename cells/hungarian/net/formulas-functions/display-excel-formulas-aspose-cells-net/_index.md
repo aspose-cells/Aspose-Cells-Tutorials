@@ -145,20 +145,21 @@ Ebben az oktatóanyagban megtanultad, hogyan használhatod ki az Aspose.Cells .N
 Készen állsz arra, hogy Excel-kezelési készségeidet a következő szintre emeld? Próbáld ki ezeket a megoldásokat a projektjeidben még ma!
 
 ## GYIK szekció (H2)
-1. **Mire használják az Aspose.Cells for .NET-et?**
-   - Ez egy könyvtár Excel-fájlok programozott kezeléséhez és manipulálásához.
 
-2. **Megjeleníthetem a képleteket csak bizonyos cellákhoz a teljes munkalap helyett?**
-   - Igen, beállítással `ShowFormulas` a munkalap objektumon belüli egyes cellatartományokon.
+**Mire használják az Aspose.Cells for .NET-et?**  
+Ez egy könyvtár Excel-fájlok programozott kezeléséhez és manipulálásához.
 
-3. **Hogyan kezelhetek nagy Excel fájlokat az Aspose.Cells segítségével?**
-   - Optimalizálja a memóriahasználatot az adatok darabokban történő feldolgozásával és az erőforrások gyors felszabadításával.
+**Megjeleníthetem a képleteket csak bizonyos cellákhoz a teljes munkalap helyett?**  
+Igen, beállítással `ShowFormulas` a munkalap objektumon belüli egyes cellatartományokon.
 
-4. **Van mód arra, hogy a képletek láthatóságát visszaállítsuk az értékekre?**
-   - Egyszerűen beállítható `worksheet.ShowFormulas = false;` hogy újra elrejtsem őket.
+**Hogyan kezelhetek nagy Excel fájlokat az Aspose.Cells segítségével?**  
+Optimalizálja a memóriahasználatot az adatok darabokban történő feldolgozásával és az erőforrások gyors felszabadításával.
 
-5. **Milyen gyakori problémák merülhetnek fel a munkafüzetek betöltésekor?**
-   - Győződjön meg a fájlelérési utak helyességéről, és kezelje a kivételeket, például a `FileNotFoundException`.
+**Van mód arra, hogy a képletek láthatóságát visszaállítsuk az értékekre?**  
+Egyszerűen beállítható `worksheet.ShowFormulas = false;` hogy újra elrejtsem őket.
+
+**Milyen gyakori problémák merülhetnek fel a munkafüzetek betöltésekor?**  
+Győződjön meg a fájlelérési utak helyességéről, és kezelje a kivételeket, például a `FileNotFoundException`.
 
 ## Erőforrás
 - [Aspose.Cells .NET dokumentáció](https://reference.aspose.com/cells/net/)

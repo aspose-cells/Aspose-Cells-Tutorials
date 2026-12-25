@@ -128,20 +128,20 @@ Prêt à mettre vos nouvelles connaissances en pratique ? Commencez dès aujour
 
 ## Section FAQ
 
-1. **Puis-je convertir plusieurs tables à la fois ?**
-   - Oui, parcourez le `ListObjects` collecte et application `ConvertToRange()` sur chaque table.
-   
-2. **La conversion d’un tableau en plage affecte-t-elle les formules existantes ?**
-   - Les formules restent intactes car elles sont recalculées en fonction de la nouvelle structure de plage.
+**Puis-je convertir plusieurs tables à la fois ?**  
+Oui, parcourez le `ListObjects` collecte et application `ConvertToRange()` sur chaque table.
 
-3. **Comment gérer efficacement les fichiers Excel volumineux avec Aspose.Cells ?**
-   - Utilisez des techniques de streaming et de traitement par lots pour gérer efficacement l’utilisation de la mémoire.
+**La conversion d’un tableau en plage affecte-t-elle les formules existantes ?**  
+Les formules restent intactes car elles sont recalculées en fonction de la nouvelle structure de plage.
 
-4. **Est-il possible de reconvertir une plage en tableau à l'aide d'Aspose.Cells ?**
-   - Bien que cela ne soit pas directement pris en charge, vous pouvez recréer par programmation la structure de la table à l'aide des méthodes disponibles.
+**Comment gérer efficacement les fichiers Excel volumineux avec Aspose.Cells ?**  
+Utilisez des techniques de streaming et de traitement par lots pour gérer efficacement l’utilisation de la mémoire.
 
-5. **Quels sont les problèmes courants lors de la conversion de tableaux en plages ?**
-   - Assurez-vous que toutes les données du tableau sont formatées de manière cohérente avant la conversion pour éviter des résultats inattendus.
+**Est-il possible de reconvertir une plage en tableau à l'aide d'Aspose.Cells ?**  
+Bien que cela ne soit pas directement pris en charge, vous pouvez recréer par programmation la structure de la table à l'aide des méthodes disponibles.
+
+**Quels sont les problèmes courants lors de la conversion de tableaux en plages ?**  
+Assurez-vous que toutes les données du tableau sont formatées de manière cohérente avant la conversion pour éviter des résultats inattendus.
 
 ## Ressources
 

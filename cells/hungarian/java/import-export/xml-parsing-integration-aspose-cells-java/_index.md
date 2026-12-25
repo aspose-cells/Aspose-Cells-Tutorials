@@ -177,16 +177,20 @@ Kísérletezzen összetettebb XML struktúrákkal vagy az Aspose.Cells által t�
 
 ## GYIK szekció
 
-1. **Hogyan kezeljem a nagy XML fájlokat?**
-   - A hatékonyság érdekében használjon streaming elemzőket, például a SAX-ot.
-2. **Integrálhatok más adatformátumokat az Aspose.Cells-szel?**
-   - Igen, támogatja többek között a CSV-t és a JSON-t.
-3. **Mi van, ha az XML karakterlánc hibásan formázott?**
-   - Hibakezelés implementálása az elemzési kivételek észlelésére.
-4. **Hogyan frissíthetem az Aspose.Cells könyvtáramat?**
-   - Keress frissítéseket a függőségkezelő eszközödben (Maven/Gradle).
-5. **Alkalmas az Aspose.Cells vállalati alkalmazásokhoz?**
-   - Abszolút, a teljesítményt és a skálázhatóságot szem előtt tartva tervezték.
+**Hogyan kezeljem a nagy XML fájlokat?**  
+A hatékonyság érdekében használjon streaming elemzőket, például a SAX-ot.
+
+**Integrálhatok más adatformátumokat az Aspose.Cells-szel?**  
+Igen, támogatja többek között a CSV-t és a JSON-t.
+
+**Mi van, ha az XML karakterlánc hibásan formázott?**  
+Hibakezelés implementálása az elemzési kivételek észlelésére.
+
+**Hogyan frissíthetem az Aspose.Cells könyvtáramat?**  
+Keress frissítéseket a függőségkezelő eszközödben (Maven/Gradle).
+
+**Alkalmas az Aspose.Cells vállalati alkalmazásokhoz?**  
+Abszolút, a teljesítményt és a skálázhatóságot szem előtt tartva tervezték.
 
 ## Erőforrás
 

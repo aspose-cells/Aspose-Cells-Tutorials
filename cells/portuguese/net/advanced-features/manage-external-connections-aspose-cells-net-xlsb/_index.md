@@ -140,20 +140,21 @@ Neste guia, você aprendeu como utilizar o Aspose.Cells para .NET para gerenciar
 Experimente implementar esta solução em seus projetos hoje mesmo!
 
 ## Seção de perguntas frequentes
-1. **O que é um arquivo XLSB?**
-   - Um arquivo XLSB (Excel Binary Workbook) é uma versão binária dos formatos tradicionais .xls ou .xlsx, otimizado para desempenho.
 
-2. **O Aspose.Cells pode manipular outros tipos de arquivos do Excel?**
-   - Sim, ele suporta vários formatos do Excel, incluindo .xls, .xlsx e .xlsm.
+**O que é um arquivo XLSB?**  
+Um arquivo XLSB (Excel Binary Workbook) é uma versão binária dos formatos tradicionais .xls ou .xlsx, otimizado para desempenho.
 
-3. **Como soluciono problemas de conexão em arquivos XLSB?**
-   - Verifique a exatidão das strings de conexão do seu banco de dados e certifique-se de que todos os drivers necessários estejam instalados.
+**O Aspose.Cells pode manipular outros tipos de arquivos do Excel?**  
+Sim, ele suporta vários formatos do Excel, incluindo .xls, .xlsx e .xlsm.
 
-4. **E se minhas modificações não forem salvas corretamente?**
-   - Verifique as permissões de gravação no diretório de saída e valide os caminhos dos arquivos.
+**Como soluciono problemas de conexão em arquivos XLSB?**  
+Verifique a exatidão das strings de conexão do seu banco de dados e certifique-se de que todos os drivers necessários estejam instalados.
 
-5. **Há suporte para modificar várias conexões de uma só vez?**
-   - Sim, você pode iterar sobre `wb.DataConnections` para modificar múltiplas entradas em um loop.
+**E se minhas modificações não forem salvas corretamente?**  
+Verifique as permissões de gravação no diretório de saída e valide os caminhos dos arquivos.
+
+**Há suporte para modificar várias conexões de uma só vez?**  
+Sim, você pode iterar sobre `wb.DataConnections` para modificar múltiplas entradas em um loop.
 
 ## Recursos
 - [Documentação do Aspose.Cells](https://reference.aspose.com/cells/net/)

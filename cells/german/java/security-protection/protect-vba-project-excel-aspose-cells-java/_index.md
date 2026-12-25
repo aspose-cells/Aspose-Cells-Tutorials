@@ -144,20 +144,20 @@ Handeln Sie jetzt und versuchen Sie, diese Lösung in Ihren Projekten zu impleme
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Cells?**
-   - Es handelt sich um eine leistungsstarke Java-Bibliothek zur Verwaltung von Excel-Dateien, einschließlich VBA-Projektschutz.
+**Was ist Aspose.Cells?**  
+Es handelt sich um eine leistungsstarke Java-Bibliothek zur Verwaltung von Excel-Dateien, einschließlich VBA-Projektschutz.
 
-2. **Wie erhalte ich eine Lizenz für Aspose.Cells?**
-   - Besuchen Sie die [Kaufseite](https://purchase.aspose.com/buy) oder beantragen Sie eine temporäre Lizenz, um alle Funktionen nutzen zu können.
+**Wie erhalte ich eine Lizenz für Aspose.Cells?**  
+Besuchen Sie die [Kaufseite](https://purchase.aspose.com/buy) oder beantragen Sie eine temporäre Lizenz, um alle Funktionen nutzen zu können.
 
-3. **Kann ich Aspose.Cells mit anderen Java-Frameworks verwenden?**
-   - Ja, es lässt sich nahtlos in Maven- und Gradle-Projekte integrieren und ist daher in verschiedenen Umgebungen vielseitig einsetzbar.
+**Kann ich Aspose.Cells mit anderen Java-Frameworks verwenden?**  
+Ja, es lässt sich nahtlos in Maven- und Gradle-Projekte integrieren und ist daher in verschiedenen Umgebungen vielseitig einsetzbar.
 
-4. **Was ist, wenn mein VBA-Projekt bereits geschützt ist?**
-   - Sie können weiterhin auf die Eigenschaften zugreifen. Stellen Sie beim Einrichten des Schutzes einfach sicher, dass Sie das richtige Kennwort verwenden.
+**Was ist, wenn mein VBA-Projekt bereits geschützt ist?**  
+Sie können weiterhin auf die Eigenschaften zugreifen. Stellen Sie beim Einrichten des Schutzes einfach sicher, dass Sie das richtige Kennwort verwenden.
 
-5. **Wie gehe ich effizient mit großen Excel-Dateien um?**
-   - Nutzen Sie die Speicherverwaltungsfunktionen und Java-Best Practices von Aspose.Cells, um die Leistung zu optimieren.
+**Wie gehe ich effizient mit großen Excel-Dateien um?**  
+Nutzen Sie die Speicherverwaltungsfunktionen und Java-Best Practices von Aspose.Cells, um die Leistung zu optimieren.
 
 ## Ressourcen
 

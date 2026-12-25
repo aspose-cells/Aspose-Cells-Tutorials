@@ -180,16 +180,21 @@ Houd bij het werken met Aspose.Cells voor Java rekening met de volgende tips:
 In deze tutorial hebben we uitgelegd hoe je een werkblad kunt maken en vormgeven, interactieve keuzerondjes kunt toevoegen en een Excel-bestand kunt opslaan met Aspose.Cells voor Java. Deze vaardigheden stellen je in staat om programmatisch dynamische en visueel aantrekkelijke Excel-documenten te produceren. Om je expertise verder te vergroten, kun je meer functies van Aspose.Cells verkennen en overwegen deze te integreren in grotere projecten.
 
 ## FAQ-sectie
-1. **Wat is de minimale Java-versie die vereist is voor Aspose.Cells?**
-   - Java 8 of hoger wordt aanbevolen.
-2. **Kan ik Aspose.Cells gebruiken met andere programmeertalen?**
-   - Ja, Aspose biedt bibliotheken voor .NET, C++ en meer.
-3. **Hoe verwerk ik grote Excel-bestanden efficiënt in Java?**
-   - Gebruik streaming-API's en optimaliseer geheugeninstellingen.
-4. **Is het mogelijk om voorwaardelijke opmaak toe te passen met Aspose.Cells?**
-   - Ja, u kunt de `Style` klasse om complexe opmaakregels te implementeren.
-5. **Welke ondersteuningsopties zijn beschikbaar voor het oplossen van problemen met Aspose.Cells?**
-   - Toegang tot de [Aspose-forum](https://forum.aspose.com/c/cells/9) of neem direct contact op met hun support.
+
+**Wat is de minimale Java-versie die vereist is voor Aspose.Cells?**  
+Java 8 of hoger wordt aanbevolen.
+
+**Kan ik Aspose.Cells gebruiken met andere programmeertalen?**  
+Ja, Aspose biedt bibliotheken voor .NET, C++ en meer.
+
+**Hoe verwerk ik grote Excel-bestanden efficiënt in Java?**  
+Gebruik streaming-API's en optimaliseer geheugeninstellingen.
+
+**Is het mogelijk om voorwaardelijke opmaak toe te passen met Aspose.Cells?**  
+Ja, u kunt de `Style` klasse om complexe opmaakregels te implementeren.
+
+**Welke ondersteuningsopties zijn beschikbaar voor het oplossen van problemen met Aspose.Cells?**  
+Toegang tot de [Aspose-forum](https://forum.aspose.com/c/cells/9) of neem direct contact op met hun support.
 
 ## Bronnen
 - **Documentatie**: Uitgebreide handleidingen en API-referenties vindt u op [Aspose.Cells-documentatie](https://reference.aspose.com/cells/java/)

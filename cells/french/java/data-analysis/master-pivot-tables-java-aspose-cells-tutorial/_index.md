@@ -158,16 +158,21 @@ En maîtrisant Aspose.Cells pour Java, vous pouvez automatiser des tâches compl
 **Appel à l'action :** Essayez d’implémenter ces techniques dans vos projets dès aujourd’hui et constatez une amélioration significative dans la gestion des données des feuilles de calcul !
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Cells pour Java ?**
-   - C'est une bibliothèque puissante qui vous permet de manipuler des fichiers Excel par programmation en Java, offrant des fonctionnalités étendues pour travailler avec des feuilles de calcul.
-2. **Comment installer Aspose.Cells dans mon projet ?**
-   - Utilisez Maven ou Gradle comme indiqué ci-dessus pour ajouter la dépendance et vous assurer que votre environnement est correctement configuré.
-3. **Puis-je utiliser Aspose.Cells sans acheter de licence ?**
-   - Oui, vous pouvez commencer avec une licence d'essai gratuite pour explorer ses fonctionnalités avant de procéder à un achat.
-4. **Quels sont les problèmes de performances courants lors de l’utilisation de fichiers Excel volumineux ?**
-   - Les problèmes potentiels incluent les fuites de mémoire et les temps de traitement lents ; ceux-ci peuvent être atténués en optimisant le code et en gérant efficacement les ressources.
-5. **Comment enregistrer les modifications apportées à un fichier Excel ?**
-   - Utilisez le `save` méthode sur un `Workbook` objet, en spécifiant le chemin de sortie et le nom de fichier souhaités.
+
+**Qu'est-ce qu'Aspose.Cells pour Java ?**  
+C'est une bibliothèque puissante qui vous permet de manipuler des fichiers Excel par programmation en Java, offrant des fonctionnalités étendues pour travailler avec des feuilles de calcul.
+
+**Comment installer Aspose.Cells dans mon projet ?**  
+Utilisez Maven ou Gradle comme indiqué ci-dessus pour ajouter la dépendance et vous assurer que votre environnement est correctement configuré.
+
+**Puis-je utiliser Aspose.Cells sans acheter de licence ?**  
+Oui, vous pouvez commencer avec une licence d'essai gratuite pour explorer ses fonctionnalités avant de procéder à un achat.
+
+**Quels sont les problèmes de performances courants lors de l’utilisation de fichiers Excel volumineux ?**  
+Les problèmes potentiels incluent les fuites de mémoire et les temps de traitement lents ; ceux-ci peuvent être atténués en optimisant le code et en gérant efficacement les ressources.
+
+**Comment enregistrer les modifications apportées à un fichier Excel ?**  
+Utilisez le `save` méthode sur un `Workbook` objet, en spécifiant le chemin de sortie et le nom de fichier souhaités.
 
 ## Ressources
 - **Documentation:** [Référence Aspose.Cells pour Java](https://reference.aspose.com/cells/java/)

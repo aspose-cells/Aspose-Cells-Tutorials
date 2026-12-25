@@ -129,16 +129,20 @@ Anda telah mempelajari cara memanipulasi file Excel dan menggunakan sumber data 
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells?**
-   - Pustaka yang canggih untuk bekerja dengan berkas Excel dalam aplikasi .NET.
-2. **Bisakah saya menggunakannya tanpa membeli lisensi?**
-   - Ya, Anda dapat memulai dengan uji coba gratis dan kemudian memperoleh lisensi sementara atau penuh.
-3. **Bagaimana cara memproses kumpulan data besar secara efisien?**
-   - Gunakan kemampuan streaming Aspose.Cells untuk mengelola memori dengan lebih baik.
-4. **Apa saja masalah umum saat bekerja dengan Aspose.Cells?**
-   - Pastikan pembuangan objek dilakukan dengan benar dan tangani pengecualian demi kelancaran operasi.
-5. **Integrálhatom az Aspose.Cells-t más rendszerekkel?**
-   - Tentu saja, ia mendukung berbagai format impor/ekspor data seperti CSV, JSON, dll.
+**Mi az Aspose.Cells?**  
+Pustaka yang canggih untuk bekerja dengan berkas Excel dalam aplikasi .NET.
+
+**Bisakah saya menggunakannya tanpa membeli lisensi?**  
+Ya, Anda dapat memulai dengan uji coba gratis dan kemudian memperoleh lisensi sementara atau penuh.
+
+**Bagaimana cara memproses kumpulan data besar secara efisien?**  
+Gunakan kemampuan streaming Aspose.Cells untuk mengelola memori dengan lebih baik.
+
+**Apa saja masalah umum saat bekerja dengan Aspose.Cells?**  
+Pastikan pembuangan objek dilakukan dengan benar dan tangani pengecualian demi kelancaran operasi.
+
+**Integrálhatom az Aspose.Cells-t más rendszerekkel?**  
+Tentu saja, ia mendukung berbagai format impor/ekspor data seperti CSV, JSON, dll.
 
 ## Erőforrás
 - [Aspose.Cells .NET dokumentáció](https://reference.aspose.com/cells/net/)

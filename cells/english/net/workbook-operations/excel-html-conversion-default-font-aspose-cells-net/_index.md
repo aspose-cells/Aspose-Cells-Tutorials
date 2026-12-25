@@ -163,16 +163,21 @@ You've learned how to set a default font while converting Excel files to HTML us
 **Next Steps**: Try implementing this solution in your projects and customize it to fit your specific needs.
 
 ## FAQ Section
-1. **What is Aspose.Cells for .NET?**
-   - A library that allows manipulation and conversion of Excel files within .NET applications.
-2. **How do I install Aspose.Cells?**
-   - Use NuGet Package Manager or the .NET CLI as shown above.
-3. **Can I use this feature with older versions of .NET?**
-   - Ensure compatibility by checking the library's system requirements.
-4. **What if my default font isn't supported on all systems?**
-   - The specified default font will be used, ensuring consistency across platforms.
-5. **Where can I find more resources and support for Aspose.Cells?**
-   - Refer to [Aspose Documentation](https://reference.aspose.com/cells/net/) or the [Support Forum](https://forum.aspose.com/c/cells/9).
+
+**What is Aspose.Cells for .NET?**  
+A library that allows manipulation and conversion of Excel files within .NET applications.
+
+**How do I install Aspose.Cells?**  
+Use NuGet Package Manager or the .NET CLI as shown above.
+
+**Can I use this feature with older versions of .NET?**  
+Ensure compatibility by checking the library's system requirements.
+
+**What if my default font isn't supported on all systems?**  
+The specified default font will be used, ensuring consistency across platforms.
+
+**Where can I find more resources and support for Aspose.Cells?**  
+Refer to [Aspose Documentation](https://reference.aspose.com/cells/net/) or the [Support Forum](https://forum.aspose.com/c/cells/9).
 
 ## Resources
 - **Documentation**: [Aspose.Cells .NET Reference](https://reference.aspose.com/cells/net/)

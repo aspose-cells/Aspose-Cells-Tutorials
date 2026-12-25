@@ -158,16 +158,21 @@ Você aprendeu a definir uma fonte padrão ao converter arquivos do Excel para H
 **Próximos passos**: Experimente implementar esta solução em seus projetos e personalize-a para atender às suas necessidades específicas.
 
 ## Seção de perguntas frequentes
-1. **O que é Aspose.Cells para .NET?**
-   - Uma biblioteca que permite a manipulação e conversão de arquivos do Excel em aplicativos .NET.
-2. **Como instalo o Aspose.Cells?**
-   - Use o Gerenciador de Pacotes NuGet ou o .NET CLI, conforme mostrado acima.
-3. **Posso usar esse recurso com versões mais antigas do .NET?**
-   - Garanta a compatibilidade verificando os requisitos de sistema da biblioteca.
-4. **E se minha fonte padrão não for suportada em todos os sistemas?**
-   - A fonte padrão especificada será usada, garantindo consistência em todas as plataformas.
-5. **Onde posso encontrar mais recursos e suporte para o Aspose.Cells?**
-   - Consulte [Documentação Aspose](https://reference.aspose.com/cells/net/) ou o [Fórum de Suporte](https://forum.aspose.com/c/cells/9).
+
+**O que é Aspose.Cells para .NET?**  
+Uma biblioteca que permite a manipulação e conversão de arquivos do Excel em aplicativos .NET.
+
+**Como instalo o Aspose.Cells?**  
+Use o Gerenciador de Pacotes NuGet ou o .NET CLI, conforme mostrado acima.
+
+**Posso usar esse recurso com versões mais antigas do .NET?**  
+Garanta a compatibilidade verificando os requisitos de sistema da biblioteca.
+
+**E se minha fonte padrão não for suportada em todos os sistemas?**  
+A fonte padrão especificada será usada, garantindo consistência em todas as plataformas.
+
+**Onde posso encontrar mais recursos e suporte para o Aspose.Cells?**  
+Consulte [Documentação Aspose](https://reference.aspose.com/cells/net/) ou o [Fórum de Suporte](https://forum.aspose.com/c/cells/9).
 
 ## Recursos
 - **Documentação**: [Referência Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

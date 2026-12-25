@@ -111,16 +111,21 @@ Neste tutorial, você aprendeu a usar o Aspose.Cells para .NET para excluir vár
 - Explore a integração do Aspose.Cells com outros aplicativos .NET para obter funcionalidade aprimorada.
 
 ## Seção de perguntas frequentes
-1. **Como instalo o Aspose.Cells no meu sistema?**
-   - Use o Gerenciador de Pacotes NuGet com o comando `dotnet add package Aspose.Cells`.
-2. **Posso usar o Aspose.Cells sem uma licença?**
-   - Sim, mas com recursos limitados disponíveis no modo de teste.
-3. **Qual é a melhor maneira de lidar com arquivos grandes do Excel?**
-   - Utilize operações em lote e otimize o uso de memória descartando objetos corretamente.
-4. **Como faço para excluir linhas com base em condições específicas?**
-   - Implementar lógica antes de chamar `DeleteRows` para selecionar quais linhas atendem aos seus critérios.
-5. **O Aspose.Cells é compatível com todas as versões do .NET?**
-   - Sim, ele suporta uma ampla variedade de frameworks .NET, incluindo Core e Framework.
+
+**Como instalo o Aspose.Cells no meu sistema?**  
+Use o Gerenciador de Pacotes NuGet com o comando `dotnet add package Aspose.Cells`.
+
+**Posso usar o Aspose.Cells sem uma licença?**  
+Sim, mas com recursos limitados disponíveis no modo de teste.
+
+**Qual é a melhor maneira de lidar com arquivos grandes do Excel?**  
+Utilize operações em lote e otimize o uso de memória descartando objetos corretamente.
+
+**Como faço para excluir linhas com base em condições específicas?**  
+Implementar lógica antes de chamar `DeleteRows` para selecionar quais linhas atendem aos seus critérios.
+
+**O Aspose.Cells é compatível com todas as versões do .NET?**  
+Sim, ele suporta uma ampla variedade de frameworks .NET, incluindo Core e Framework.
 
 ## Recursos
 Para leitura e exploração adicionais:

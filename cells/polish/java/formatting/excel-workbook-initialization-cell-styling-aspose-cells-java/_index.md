@@ -167,16 +167,21 @@ W przypadku dużych zbiorów danych optymalizacja wydajności ma kluczowe znacze
 Udało Ci się pomyślnie przejść przez proces inicjowania skoroszytu programu Excel, dodawania arkusza kalkulacyjnego i dostosowywania stylów komórek za pomocą Aspose.Cells for Java. Ta biblioteka umożliwia zaawansowane manipulacje arkuszami kalkulacyjnymi bezpośrednio z aplikacji Java bez konieczności korzystania z pakietu Microsoft Office. Dowiedz się więcej, zagłębiając się w [Dokumentacja Aspose](https://reference.aspose.com/cells/java/) Więcej funkcji.
 
 ## Sekcja FAQ
-1. **Czy mogę używać Aspose.Cells z innymi językami programowania?**
-   Tak, jest dostępny dla .NET, C++, Python i innych.
-2. **Czy do używania Aspose.Cells for Java w środowisku produkcyjnym wymagana jest licencja?**
-   W przypadku zastosowań komercyjnych bez ograniczeń dotyczących oceny konieczna jest zakupiona licencja.
-3. **Czy mogę modyfikować istniejące pliki Excel za pomocą Aspose.Cells?**
-   Oczywiście! Możesz otwierać i edytować istniejące pliki tak samo, jak tworzysz nowe.
-4. **Czy Aspose.Cells obsługuje wszystkie formaty Excela?**
-   Tak, obsługuje formaty XLS, XLSX, CSV i inne, co pozwala na bezproblemową konwersję plików.
-5. **Jak obsługiwać duże zbiory danych za pomocą Aspose.Cells?**
-   Korzystaj z metod przesyłania strumieniowego i optymalizuj zarządzanie pamięcią, aby wydajnie przetwarzać duże pliki.
+
+**Czy mogę używać Aspose.Cells z innymi językami programowania?**  
+Tak, jest dostępny dla .NET, C++, Python i innych.
+
+**Czy do używania Aspose.Cells for Java w środowisku produkcyjnym wymagana jest licencja?**  
+W przypadku zastosowań komercyjnych bez ograniczeń dotyczących oceny konieczna jest zakupiona licencja.
+
+**Czy mogę modyfikować istniejące pliki Excel za pomocą Aspose.Cells?**  
+Oczywiście! Możesz otwierać i edytować istniejące pliki tak samo, jak tworzysz nowe.
+
+**Czy Aspose.Cells obsługuje wszystkie formaty Excela?**  
+Tak, obsługuje formaty XLS, XLSX, CSV i inne, co pozwala na bezproblemową konwersję plików.
+
+**Jak obsługiwać duże zbiory danych za pomocą Aspose.Cells?**  
+Korzystaj z metod przesyłania strumieniowego i optymalizuj zarządzanie pamięcią, aby wydajnie przetwarzać duże pliki.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/java/)

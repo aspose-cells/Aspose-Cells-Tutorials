@@ -191,16 +191,21 @@ Seguir essas práticas recomendadas garante que seu aplicativo permaneça respon
 Você aprendeu a configurar e usar o Aspose.Cells para Java para criar, formatar e aprimorar ListObjects no Excel. Esta ferramenta poderosa não apenas automatiza tarefas rotineiras, mas também aprimora a apresentação dos seus dados. Continue explorando a documentação do Aspose.Cells para descobrir recursos mais avançados e integrá-los aos seus projetos.
 
 ## Seção de perguntas frequentes
-1. **Como lidar com grandes conjuntos de dados com o Aspose.Cells?**
-   - Utilize técnicas de gerenciamento de intervalo de células e processamento em lote para otimizar o desempenho.
-2. **Posso personalizar estilos de tabela além das opções predefinidas?**
-   - Sim, você pode criar estilos personalizados definindo atributos de formatação específicos.
-3. **É possível integrar ListObjects com outras fontes de dados?**
-   - Com certeza. O Aspose.Cells suporta vários formatos de importação/exportação de dados para uma integração perfeita.
-4. **O que devo fazer se meu objeto de lista não estiver atualizando os totais conforme o esperado?**
-   - Certifique-se de que o tipo de cálculo esteja definido corretamente e verifique se o intervalo de dados é preciso.
-5. **Posso usar o Aspose.Cells em um aplicativo comercial?**
-   - Sim, mas certifique-se de ter uma licença apropriada para uso comercial.
+
+**Como lidar com grandes conjuntos de dados com o Aspose.Cells?**  
+Utilize técnicas de gerenciamento de intervalo de células e processamento em lote para otimizar o desempenho.
+
+**Posso personalizar estilos de tabela além das opções predefinidas?**  
+Sim, você pode criar estilos personalizados definindo atributos de formatação específicos.
+
+**É possível integrar ListObjects com outras fontes de dados?**  
+Com certeza. O Aspose.Cells suporta vários formatos de importação/exportação de dados para uma integração perfeita.
+
+**O que devo fazer se meu objeto de lista não estiver atualizando os totais conforme o esperado?**  
+Certifique-se de que o tipo de cálculo esteja definido corretamente e verifique se o intervalo de dados é preciso.
+
+**Posso usar o Aspose.Cells em um aplicativo comercial?**  
+Sim, mas certifique-se de ter uma licença apropriada para uso comercial.
 
 ## Recursos
 - [Documentação Java do Aspose.Cells](https://reference.aspose.com/cells/java/)

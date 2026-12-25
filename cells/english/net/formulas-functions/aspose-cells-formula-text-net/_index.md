@@ -157,16 +157,20 @@ Ready to try it out? Implementing the FORMULA TEXT function in your projects is 
 
 ## FAQ Section
 
-1. **What are some common uses for extracting formula text?**
-   - Auditing, documentation, and debugging of Excel files.
-2. **How do I handle large Excel files efficiently with Aspose.Cells?**
-   - Use streams instead of file operations to save on memory.
-3. **Can I integrate Aspose.Cells with other programming languages?**
-   - Yes, Aspose provides libraries for Java, C++, and more.
-4. **What should I do if my formula isn't calculating correctly?**
-   - Ensure syntax is correct and references are accurate.
-5. **Where can I find support if I run into issues?**
-   - Visit the Aspose forum or check their official documentation for guidance.
+**What are some common uses for extracting formula text?**  
+Auditing, documentation, and debugging of Excel files.
+
+**How do I handle large Excel files efficiently with Aspose.Cells?**  
+Use streams instead of file operations to save on memory.
+
+**Can I integrate Aspose.Cells with other programming languages?**  
+Yes, Aspose provides libraries for Java, C++, and more.
+
+**What should I do if my formula isn't calculating correctly?**  
+Ensure syntax is correct and references are accurate.
+
+**Where can I find support if I run into issues?**  
+Visit the Aspose forum or check their official documentation for guidance.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/cells/net/)

@@ -147,16 +147,21 @@ Het openen van Excel 95/5.0 XLS-bestanden met Aspose.Cells Java is een eenvoudig
 **Oproep tot actie:** Probeer deze oplossing vandaag nog uit en profiteer optimaal van de mogelijkheden van de verwerking van oude Excel-bestanden in uw Java-applicaties!
 
 ## FAQ-sectie
-1. **Kan ik Aspose.Cells gebruiken met andere bestandsformaten?**
-   - Ja, Aspose.Cells ondersteunt een breed scala aan bestandsformaten, waaronder XLSX, CSV en meer.
-2. **Wat zijn enkele veelvoorkomende problemen bij het openen van XLS-bestanden?**
-   - Padfouten of ontbrekende afhankelijkheden kunnen fouten bij het laden van bestanden veroorzaken.
-3. **Zijn er prestatieverminderingen bij het gebruik van Aspose.Cells voor grote datasets?**
-   - Hoewel Aspose.Cells is geoptimaliseerd voor prestaties, kunt u voor zeer grote datasets batchverwerking overwegen om het resourcegebruik effectief te beheren.
-4. **Hoe ga ik om met uitzonderingen bij het openen van een Excel-bestand?**
-   - Gebruik try-catch-blokken in uw code om eventuele fouten tijdens bestandsbewerkingen op een elegante manier af te handelen.
-5. **Waar kan ik meer documentatie over Aspose.Cells-functies vinden?**
-   - Gedetailleerde documentatie is beschikbaar op [Aspose-documentatie](https://reference.aspose.com/cells/java/).
+
+**Kan ik Aspose.Cells gebruiken met andere bestandsformaten?**  
+Ja, Aspose.Cells ondersteunt een breed scala aan bestandsformaten, waaronder XLSX, CSV en meer.
+
+**Wat zijn enkele veelvoorkomende problemen bij het openen van XLS-bestanden?**  
+Padfouten of ontbrekende afhankelijkheden kunnen fouten bij het laden van bestanden veroorzaken.
+
+**Zijn er prestatieverminderingen bij het gebruik van Aspose.Cells voor grote datasets?**  
+Hoewel Aspose.Cells is geoptimaliseerd voor prestaties, kunt u voor zeer grote datasets batchverwerking overwegen om het resourcegebruik effectief te beheren.
+
+**Hoe ga ik om met uitzonderingen bij het openen van een Excel-bestand?**  
+Gebruik try-catch-blokken in uw code om eventuele fouten tijdens bestandsbewerkingen op een elegante manier af te handelen.
+
+**Waar kan ik meer documentatie over Aspose.Cells-functies vinden?**  
+Gedetailleerde documentatie is beschikbaar op [Aspose-documentatie](https://reference.aspose.com/cells/java/).
 
 ## Bronnen
 - **Documentatie**: Ontdek uitgebreide handleidingen en API-referenties [hier](https://reference.aspose.com/cells/java/).

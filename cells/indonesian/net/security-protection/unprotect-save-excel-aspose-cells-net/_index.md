@@ -142,20 +142,20 @@ A következő lépések közé tartozik a fejlettebb funkciók, például a cell
 
 ## GYIK szekció
 
-1. **Mi van, ha a munkalap futtatása után is védett? `Unprotect()`?**
-   - Győződjön meg arról, hogy nincsenek további védelmek, például munkafüzet-szintű jelszavak.
-   
-2. **Menthetek Excel fájlokat az Excel 97-2003-tól eltérő formátumban?**
-   - Igen, az Aspose.Cells különféle formátumokat támogat, beleértve az XLSX-et, a CSV-t és egyebeket.
+**Mi van, ha a munkalap futtatása után is védett? `Unprotect()`?**  
+Győződjön meg arról, hogy nincsenek további védelmek, például munkafüzet-szintű jelszavak.
 
-3. **Hogyan kezelhetek nagyméretű Excel fájlokat hatékonyan az Aspose.Cells segítségével?**
-   - Használjon memóriahatékony gyakorlatokat, például adatfolyamot a teljes munkafüzetek memóriába töltése helyett.
+**Menthetek Excel fájlokat az Excel 97-2003-tól eltérő formátumban?**  
+Igen, az Aspose.Cells különféle formátumokat támogat, beleértve az XLSX-et, a CSV-t és egyebeket.
 
-4. **Szükséges licenc az összes funkcióhoz?**
-   - Néhány speciális funkcióhoz érvényes licenc szükséges, de az alapvető műveletek kipróbálhatók az ingyenes próbaverzióval.
+**Hogyan kezelhetek nagyméretű Excel fájlokat hatékonyan az Aspose.Cells segítségével?**  
+Használjon memóriahatékony gyakorlatokat, például adatfolyamot a teljes munkafüzetek memóriába töltése helyett.
 
-5. **Mi van, ha hibákba ütközöm a munkafüzet kezelése során?**
-   - Ellenőrizze a hibaüzeneteket a lehetséges jelekért, és tekintse meg a [Az Aspose dokumentációja](https://reference.aspose.com/cells/net/) vagy [támogató fórum](https://forum.aspose.com/c/cells/9).
+**Szükséges licenc az összes funkcióhoz?**  
+Néhány speciális funkcióhoz érvényes licenc szükséges, de az alapvető műveletek kipróbálhatók az ingyenes próbaverzióval.
+
+**Mi van, ha hibákba ütközöm a munkafüzet kezelése során?**  
+Ellenőrizze a hibaüzeneteket a lehetséges jelekért, és tekintse meg a [Az Aspose dokumentációja](https://reference.aspose.com/cells/net/) vagy [támogató fórum](https://forum.aspose.com/c/cells/9).
 
 ## Erőforrás
 

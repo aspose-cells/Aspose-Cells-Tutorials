@@ -204,18 +204,14 @@ Daha fazla araştırma için, belgelerini ziyaret edin [resmi web sitesi](https:
 
 ## SSS Bölümü
 
-1. **.NET projeme Aspose.Cells'i kurmak için neye ihtiyacım var?**
-   
-   Projenize Aspose.Cells eklemek için sağlanan .NET CLI veya Paket Yöneticisi Konsolu komutlarını kullanın.
+**.NET projeme Aspose.Cells'i kurmak için neye ihtiyacım var?**  
+Projenize Aspose.Cells eklemek için sağlanan .NET CLI veya Paket Yöneticisi Konsolu komutlarını kullanın.
 
-2. **Aspose.Cells'i Visual Studio'nun eski sürümlerinde kullanabilir miyim?**
-   
-   Evet, Visual Studio'nun en son sürümleriyle uyumludur; belirli sürüm uyumluluğunu belgeler sayfasından kontrol edebilirsiniz.
+**Aspose.Cells'i Visual Studio'nun eski sürümlerinde kullanabilir miyim?**  
+Evet, Visual Studio'nun en son sürümleriyle uyumludur; belirli sürüm uyumluluğunu belgeler sayfasından kontrol edebilirsiniz.
 
-3. **.NET'te büyük Excel dosyalarıyla çalışırken bellek kullanımını etkili bir şekilde nasıl yönetebilirim?**
-   
-   Kullanımdan sonra nesneleri elden çıkarın ve akışları kapatın. Performans sorunsa verileri parçalar halinde işlemeyi düşünün.
+**.NET'te büyük Excel dosyalarıyla çalışırken bellek kullanımını etkili bir şekilde nasıl yönetebilirim?**  
+Kullanımdan sonra nesneleri elden çıkarın ve akışları kapatın. Performans sorunsa verileri parçalar halinde işlemeyi düşünün.
 
-4. **Aspose.Cells resim ve grafik gibi karmaşık şekilleri işleyebilir mi?**
-   
-   Evet, resimler, grafikler ve metin kutuları dahil olmak üzere çok çeşitli şekillerin kopyalanmasını destekler.
+**Aspose.Cells resim ve grafik gibi karmaşık şekilleri işleyebilir mi?**  
+Evet, resimler, grafikler ve metin kutuları dahil olmak üzere çok çeşitli şekillerin kopyalanmasını destekler.

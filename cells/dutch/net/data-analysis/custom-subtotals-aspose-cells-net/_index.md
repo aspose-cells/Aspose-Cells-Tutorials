@@ -139,16 +139,21 @@ In deze tutorial hebben we uitgelegd hoe je aangepaste subtotalen kunt implement
 **Volgende stappen:** Experimenteer verder door andere consolidatiefuncties toe te voegen of door deze functionaliteiten te integreren in grotere toepassingen.
 
 ## FAQ-sectie
-1. **Wat is Aspose.Cells voor .NET?**
-   - Het is een bibliotheek waarmee ontwikkelaars programmatisch met Excel-bestanden kunnen werken zonder dat Microsoft Office geïnstalleerd hoeft te worden.
-2. **Hoe ga ik om met fouten bij het berekenen van formules?**
-   - Zorg ervoor dat alle celbereiken correct zijn gespecificeerd en controleer of er circulaire verwijzingen in uw werkmap staan.
-3. **Kan ik aangepaste subtotaallabels voor verschillende functies toepassen?**
-   - Ja, verleng de `GetTotalName` Methode om verschillende typen consolidatiefuncties te verwerken die verder gaan dan alleen gemiddelden.
-4. **Is Aspose.Cells gratis te gebruiken?**
-   - Er is een proefversie beschikbaar met 30 dagen volledige toegang tot de functies. Voor voortgezet gebruik is een licentie vereist.
-5. **Kan ik met deze bibliotheek meerdere werkmappen tegelijk verwerken?**
-   - Ja, door in een lus over elke werkmap te itereren en soortgelijke bewerkingen toe te passen als hierboven gedemonstreerd.
+
+**Wat is Aspose.Cells voor .NET?**  
+Het is een bibliotheek waarmee ontwikkelaars programmatisch met Excel-bestanden kunnen werken zonder dat Microsoft Office geïnstalleerd hoeft te worden.
+
+**Hoe ga ik om met fouten bij het berekenen van formules?**  
+Zorg ervoor dat alle celbereiken correct zijn gespecificeerd en controleer of er circulaire verwijzingen in uw werkmap staan.
+
+**Kan ik aangepaste subtotaallabels voor verschillende functies toepassen?**  
+Ja, verleng de `GetTotalName` Methode om verschillende typen consolidatiefuncties te verwerken die verder gaan dan alleen gemiddelden.
+
+**Is Aspose.Cells gratis te gebruiken?**  
+Er is een proefversie beschikbaar met 30 dagen volledige toegang tot de functies. Voor voortgezet gebruik is een licentie vereist.
+
+**Kan ik met deze bibliotheek meerdere werkmappen tegelijk verwerken?**  
+Ja, door in een lus over elke werkmap te itereren en soortgelijke bewerkingen toe te passen als hierboven gedemonstreerd.
 
 ## Bronnen
 - [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/)

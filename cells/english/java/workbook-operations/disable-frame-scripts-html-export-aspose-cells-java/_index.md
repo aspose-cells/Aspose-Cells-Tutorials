@@ -134,16 +134,21 @@ By following this guide, you’ve learned how to effectively disable frame scrip
 Explore more features of Aspose.Cells by checking the [official documentation](https://reference.aspose.com/cells/java/) or experimenting with different workbook manipulations.
 
 ## FAQ Section
-1. **What are frame scripts?**
-   - Frame scripts are JavaScript code segments embedded within HTML files that can execute various functions when loaded in a browser.
-2. **Can I still manipulate workbooks after disabling script exports?**
-   - Yes, workbook manipulation is independent of the script export settings.
-3. **Do I need to purchase Aspose.Cells for all features?**
-   - While many features are available in trial mode, some advanced capabilities require a license.
-4. **Is Aspose.Cells suitable for large datasets?**
-   - Absolutely. It handles large workbooks efficiently with proper resource management practices.
-5. **Where can I get support if I encounter issues?**
-   - Visit the [Aspose forum](https://forum.aspose.com/c/cells/9) for community and professional support.
+
+**What are frame scripts?**  
+Frame scripts are JavaScript code segments embedded within HTML files that can execute various functions when loaded in a browser.
+
+**Can I still manipulate workbooks after disabling script exports?**  
+Yes, workbook manipulation is independent of the script export settings.
+
+**Do I need to purchase Aspose.Cells for all features?**  
+While many features are available in trial mode, some advanced capabilities require a license.
+
+**Is Aspose.Cells suitable for large datasets?**  
+Absolutely. It handles large workbooks efficiently with proper resource management practices.
+
+**Where can I get support if I encounter issues?**  
+Visit the [Aspose forum](https://forum.aspose.com/c/cells/9) for community and professional support.
 
 ## Resources
 - **Documentation**: [Aspose.Cells Java Reference](https://reference.aspose.com/cells/java/)

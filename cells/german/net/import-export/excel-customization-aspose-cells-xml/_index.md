@@ -146,20 +146,20 @@ In dieser Anleitung haben Sie gelernt, wie Sie XML-Dateien lesen und Excel-Menü
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Cells?**
-   - Eine .NET-Bibliothek zum Arbeiten mit Excel-Dateien, die Funktionen wie das programmgesteuerte Lesen, Schreiben und Anpassen von Excel-Dokumenten bietet.
+**Was ist Aspose.Cells?**  
+Eine .NET-Bibliothek zum Arbeiten mit Excel-Dateien, die Funktionen wie das programmgesteuerte Lesen, Schreiben und Anpassen von Excel-Dokumenten bietet.
 
-2. **Wie beginne ich mit einer kostenlosen Testversion von Aspose.Cells?**
-   - Laden Sie eine [kostenlose Testversion](https://releases.aspose.com/cells/net/) von der offiziellen Website, um die Funktionen vor dem Kauf zu erkunden.
+**Wie beginne ich mit einer kostenlosen Testversion von Aspose.Cells?**  
+Laden Sie eine [kostenlose Testversion](https://releases.aspose.com/cells/net/) von der offiziellen Website, um die Funktionen vor dem Kauf zu erkunden.
 
-3. **Kann ich neben dem Menüband auch andere Teile von Excel anpassen?**
-   - Ja, mit Aspose.Cells können Sie verschiedene Aspekte von Excel-Dateien bearbeiten, einschließlich der Zellenformatierung und Datenverarbeitung.
+**Kann ich neben dem Menüband auch andere Teile von Excel anpassen?**  
+Ja, mit Aspose.Cells können Sie verschiedene Aspekte von Excel-Dateien bearbeiten, einschließlich der Zellenformatierung und Datenverarbeitung.
 
-4. **Ist es möglich, diesen Prozess für mehrere Arbeitsmappen zu automatisieren?**
-   - Absolut! Verwenden Sie Schleifen oder Stapelverarbeitungstechniken in Ihrem Code, um XML-Anpassungen effizient auf mehrere Excel-Dateien anzuwenden.
+**Ist es möglich, diesen Prozess für mehrere Arbeitsmappen zu automatisieren?**  
+Absolut! Verwenden Sie Schleifen oder Stapelverarbeitungstechniken in Ihrem Code, um XML-Anpassungen effizient auf mehrere Excel-Dateien anzuwenden.
 
-5. **Was soll ich tun, wenn meine XML-Datei nicht richtig angewendet wird?**
-   - Überprüfen Sie die XML-Struktur und stellen Sie sicher, dass die Pfade korrekt sind. Siehe Aspose.Cells [Support-Foren](https://forum.aspose.com/c/cells/9) für Unterstützung bei bestimmten Problemen.
+**Was soll ich tun, wenn meine XML-Datei nicht richtig angewendet wird?**  
+Überprüfen Sie die XML-Struktur und stellen Sie sicher, dass die Pfade korrekt sind. Siehe Aspose.Cells [Support-Foren](https://forum.aspose.com/c/cells/9) für Unterstützung bei bestimmten Problemen.
 
 ## Ressourcen
 

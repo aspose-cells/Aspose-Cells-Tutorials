@@ -117,16 +117,21 @@ Po wykonaniu tego samouczka masz teraz narzędzia do tworzenia i zapisywania sko
 Gotowy, aby wdrożyć to rozwiązanie? Eksperymentuj z tworzeniem różnych typów skoroszytów i formatów!
 
 ## Sekcja FAQ
-1. **Jaka jest główna zaleta zapisywania skoroszytu w formacie ODS?**
-   - Oferuje kompatybilność międzyplatformową i opcje lekkiego formatu.
-2. **Czy mogę przekonwertować istniejące pliki Excela do formatu ODS przy użyciu Aspose.Cells?**
-   - Tak, możesz załadować istniejący plik XLSX i zapisać go jako ODS.
-3. **Czy korzystanie z Aspose.Cells dla .NET wiąże się z jakimiś kosztami?**
-   - Dostępna jest bezpłatna wersja próbna, jednak pełny dostęp do funkcji wymaga zakupu licencji lub ubiegania się o licencję tymczasową.
-4. **Jak obsługiwać duże zbiory danych w Aspose.Cells, aby uniknąć problemów z wydajnością?**
-   - Stosuj efektywne metody przetwarzania danych i dbaj o właściwą utylizację zasobów.
-5. **Czy mogę dostosować zawartość pliku ODS za pomocą Aspose.Cells?**
-   - Oczywiście! Możesz manipulować arkuszami, komórkami, stylami i innymi rzeczami przed zapisaniem.
+
+**Jaka jest główna zaleta zapisywania skoroszytu w formacie ODS?**  
+Oferuje kompatybilność międzyplatformową i opcje lekkiego formatu.
+
+**Czy mogę przekonwertować istniejące pliki Excela do formatu ODS przy użyciu Aspose.Cells?**  
+Tak, możesz załadować istniejący plik XLSX i zapisać go jako ODS.
+
+**Czy korzystanie z Aspose.Cells dla .NET wiąże się z jakimiś kosztami?**  
+Dostępna jest bezpłatna wersja próbna, jednak pełny dostęp do funkcji wymaga zakupu licencji lub ubiegania się o licencję tymczasową.
+
+**Jak obsługiwać duże zbiory danych w Aspose.Cells, aby uniknąć problemów z wydajnością?**  
+Stosuj efektywne metody przetwarzania danych i dbaj o właściwą utylizację zasobów.
+
+**Czy mogę dostosować zawartość pliku ODS za pomocą Aspose.Cells?**  
+Oczywiście! Możesz manipulować arkuszami, komórkami, stylami i innymi rzeczami przed zapisaniem.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/)

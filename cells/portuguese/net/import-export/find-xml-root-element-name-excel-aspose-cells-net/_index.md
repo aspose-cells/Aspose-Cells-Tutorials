@@ -144,16 +144,20 @@ Você aprendeu a encontrar com eficiência o nome do elemento raiz de um mapa XM
 
 ## Seção de perguntas frequentes
 
-1. **Qual é o uso principal de encontrar o nome do elemento raiz de um mapa XML?**
-   - Ajuda a identificar e trabalhar com o nó principal, facilitando tarefas de integração e manipulação de dados.
-2. **Posso extrair vários mapas XML de um único arquivo Excel?**
-   - Sim, você pode iterar sobre `workbook.Worksheets.XmlMaps` para acessar todos os mapas disponíveis.
-3. **O Aspose.Cells para .NET é compatível apenas com ambientes Windows?**
-   - Não, ele suporta desenvolvimento multiplataforma com .NET Core, tornando-o viável também no Linux e no macOS.
-4. **Como lidar com arquivos grandes do Excel sem prejudicar o desempenho?**
-   - Implemente as melhores práticas de gerenciamento de memória e considere processar dados em lotes menores.
-5. **Onde posso obter suporte se tiver problemas?**
-   - Aspose's [Fórum de Suporte](https://forum.aspose.com/c/cells/9) é um ótimo recurso para solução de problemas e aconselhamento.
+**Qual é o uso principal de encontrar o nome do elemento raiz de um mapa XML?**  
+Ajuda a identificar e trabalhar com o nó principal, facilitando tarefas de integração e manipulação de dados.
+
+**Posso extrair vários mapas XML de um único arquivo Excel?**  
+Sim, você pode iterar sobre `workbook.Worksheets.XmlMaps` para acessar todos os mapas disponíveis.
+
+**O Aspose.Cells para .NET é compatível apenas com ambientes Windows?**  
+Não, ele suporta desenvolvimento multiplataforma com .NET Core, tornando-o viável também no Linux e no macOS.
+
+**Como lidar com arquivos grandes do Excel sem prejudicar o desempenho?**  
+Implemente as melhores práticas de gerenciamento de memória e considere processar dados em lotes menores.
+
+**Onde posso obter suporte se tiver problemas?**  
+Aspose's [Fórum de Suporte](https://forum.aspose.com/c/cells/9) é um ótimo recurso para solução de problemas e aconselhamento.
 
 ## Recursos
 - **Documentação**: Explore guias detalhados em [Documentação Aspose](https://reference.aspose.com/cells/net/)

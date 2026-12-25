@@ -144,20 +144,20 @@ Cselekedj még ma, és alkalmazd ezt a hatékony funkciót a projektjeidben!
 
 ## GYIK szekció
 
-1. **Mi a maximálisan beállítható nyomtatási minőség?**
-   - Akár 600 dpi felbontást is beállíthat, ami nagy felbontású kimenetet biztosít a részletes dokumentumokhoz.
+**Mi a maximálisan beállítható nyomtatási minőség?**  
+Akár 600 dpi felbontást is beállíthat, ami nagy felbontású kimenetet biztosít a részletes dokumentumokhoz.
 
-2. **Használhatom az Aspose.Cells-t licenc vásárlása nélkül?**
-   - Igen, elkezdheted egy ingyenes próbaverzióval vagy ideiglenes licenccel, de ennek vannak korlátai a funkciók és a használati idő tekintetében.
+**Használhatom az Aspose.Cells-t licenc vásárlása nélkül?**  
+Igen, elkezdheted egy ingyenes próbaverzióval vagy ideiglenes licenccel, de ennek vannak korlátai a funkciók és a használati idő tekintetében.
 
-3. **Hogyan kezelhetek hatékonyan nagy Excel fájlokat .NET-ben az Aspose.Cells használatával?**
-   - Használjon hatékony memóriakezelési technikákat, mint például az objektumeldobás és a folyamfeldolgozás, a teljesítmény optimalizálása érdekében.
+**Hogyan kezelhetek hatékonyan nagy Excel fájlokat .NET-ben az Aspose.Cells használatával?**  
+Használjon hatékony memóriakezelési technikákat, mint például az objektumeldobás és a folyamfeldolgozás, a teljesítmény optimalizálása érdekében.
 
-4. **Vannak-e támogatások más fájlformátumokhoz az Excelen kívül?**
-   - Igen, az Aspose.Cells különféle formátumokat támogat, beleértve a CSV-t, JSON-t, PDF-et és egyebeket.
+**Vannak-e támogatások más fájlformátumokhoz az Excelen kívül?**  
+Igen, az Aspose.Cells különféle formátumokat támogat, beleértve a CSV-t, JSON-t, PDF-et és egyebeket.
 
-5. **Módosíthatom programozottan a nyomtatási beállításokat a meglévő fájlokban?**
-   - Természetesen! Betölthet egy meglévő munkafüzetet, és a fent bemutatott módon beállíthatja a nyomtatási minőségét.
+**Módosíthatom programozottan a nyomtatási beállításokat a meglévő fájlokban?**  
+Természetesen! Betölthet egy meglévő munkafüzetet, és a fent bemutatott módon beállíthatja a nyomtatási minőségét.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

@@ -178,20 +178,20 @@ Bu kılavuzu takip ederek artık Aspose.Cells for Java kullanarak Excel pivot ta
 
 ## SSS Bölümü
 
-1. **Aspose.Cells Nedir?**
-   - Java dahil çeşitli programlama dillerinde Excel dosyalarını programlı olarak yönetmek için bir kütüphane.
-   
-2. **Bir çalışma sayfasında birden fazla pivot tabloyu nasıl yönetebilirim?**
-   - Döndürülen koleksiyon üzerinde yineleme yapmak için döngü yapılarını kullanın `getPivotTables()`.
+**Aspose.Cells Nedir?**  
+Java dahil çeşitli programlama dillerinde Excel dosyalarını programlı olarak yönetmek için bir kütüphane.
 
-3. **Pivot tabloların veri kaynaklarını dinamik olarak güncelleyebilir miyim?**
-   - Evet, Aspose.Cells pivot tabloların veri kaynağı aralığında dinamik güncellemelere izin verir.
-   
-4. **Pivot tabloları referansa göre ve pozisyona göre kaldırma arasında performans farkı var mıdır?**
-   - Küçük çalışma kitapları için genellikle önemsizdir; ancak nesne referansının kaldırılması daha sezgisel olabilir.
+**Bir çalışma sayfasında birden fazla pivot tabloyu nasıl yönetebilirim?**  
+Döndürülen koleksiyon üzerinde yineleme yapmak için döngü yapılarını kullanın `getPivotTables()`.
 
-5. **Aspose.Cells'i büyük Excel dosyalarında verimli bir şekilde kullanabilir miyim?**
-   - Evet, bellek optimizasyon tekniklerinin kullanılması daha büyük dosyaların verimli bir şekilde işlenmesini sağlar.
+**Pivot tabloların veri kaynaklarını dinamik olarak güncelleyebilir miyim?**  
+Evet, Aspose.Cells pivot tabloların veri kaynağı aralığında dinamik güncellemelere izin verir.
+
+**Pivot tabloları referansa göre ve pozisyona göre kaldırma arasında performans farkı var mıdır?**  
+Küçük çalışma kitapları için genellikle önemsizdir; ancak nesne referansının kaldırılması daha sezgisel olabilir.
+
+**Aspose.Cells'i büyük Excel dosyalarında verimli bir şekilde kullanabilir miyim?**  
+Evet, bellek optimizasyon tekniklerinin kullanılması daha büyük dosyaların verimli bir şekilde işlenmesini sağlar.
 
 ## Kaynaklar
 

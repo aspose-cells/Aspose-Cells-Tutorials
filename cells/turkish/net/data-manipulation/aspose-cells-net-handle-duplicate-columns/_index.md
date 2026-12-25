@@ -113,16 +113,22 @@ DataTable dataTable = ws.Cells.ExportDataTable(0, 0, 4, 3, opts);
 Bu eğitimde, Aspose.Cells for .NET'in Excel dosyalarında çalışma kitabı oluşturmayı ve veri yönetimini basitleştirirken yinelenen sütunları verimli bir şekilde nasıl işleyebileceğini inceledik. İster raporları otomatikleştirin, ister diğer sistemlerle bütünleştirin, bu araçlar paha biçilmezdir.
 **Sonraki Adımlar**: Excel otomasyon görevlerinizi daha da geliştirmek için Aspose.Cells'in daha gelişmiş özelliklerini deneyin. Burada tartışılan çözümü uygulamaya çalışın ve ek işlevleri keşfedin.
 ## SSS Bölümü
-1. **Aspose.Cells ile büyük veri kümelerini nasıl işlerim?**
-   - Nesneleri hızlı bir şekilde elden çıkararak ve verimli veri yapıları kullanarak bellek kullanımını optimize edin.
-2. **Aspose.Cells for .NET'i bulut ortamlarında kullanabilir miyim?**
-   - Evet, farklı platformlarda sorunsuz çalışacak şekilde tasarlanmıştır.
-3. **Ücretsiz deneme lisansının sınırlamaları nelerdir?**
-   - Ücretsiz denemelerde değerlendirme filigranları veya kullanım kısıtlamaları olabilir.
-4. **Veri aktarımı sırasında oluşan hataları nasıl çözerim?**
-   - Hata işleme mekanizmalarını uygulayın ve gözden geçirin `ExportTableOptions` yapılandırmalar.
-5. **Aspose.Cells Excel'in tüm sürümleriyle uyumlu mudur?**
-   - Birçok Excel formatını destekler, ancak her zaman en son uyumluluk güncellemelerini kontrol edin.
+
+**Aspose.Cells ile büyük veri kümelerini nasıl işlerim?**  
+Nesneleri hızlı bir şekilde elden çıkararak ve verimli veri yapıları kullanarak bellek kullanımını optimize edin.
+
+**Aspose.Cells for .NET'i bulut ortamlarında kullanabilir miyim?**  
+Evet, farklı platformlarda sorunsuz çalışacak şekilde tasarlanmıştır.
+
+**Ücretsiz deneme lisansının sınırlamaları nelerdir?**  
+Ücretsiz denemelerde değerlendirme filigranları veya kullanım kısıtlamaları olabilir.
+
+**Veri aktarımı sırasında oluşan hataları nasıl çözerim?**  
+Hata işleme mekanizmalarını uygulayın ve gözden geçirin `ExportTableOptions` yapılandırmalar.
+
+**Aspose.Cells Excel'in tüm sürümleriyle uyumlu mudur?**  
+Birçok Excel formatını destekler, ancak her zaman en son uyumluluk güncellemelerini kontrol edin.
+
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/cells/net/)
 - [İndirmek](https://releases.aspose.com/cells/net/)

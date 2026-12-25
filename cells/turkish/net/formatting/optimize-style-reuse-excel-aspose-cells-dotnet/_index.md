@@ -136,20 +136,20 @@ Excel stilinizi bir üst seviyeye taşımaya hazır mısınız? Bu teknikleri bu
 
 ## SSS Bölümü
 
-1. **Lisans satın almadan Aspose.Cells'i kullanabilir miyim?**  
-   Evet, ücretsiz denemeyle başlayabilir veya değerlendirme amaçlı geçici lisans talebinde bulunabilirsiniz.
-   
-2. **Stilin yeniden kullanılması dosya performansını nasıl etkiler?**  
-   Stillerin yeniden kullanılması, kaynak kullanımını en aza indirerek yedekliliği azaltır ve yükleme sürelerini iyileştirir.
+**Lisans satın almadan Aspose.Cells'i kullanabilir miyim?**  
+Evet, ücretsiz denemeyle başlayabilir veya değerlendirme amaçlı geçici lisans talebinde bulunabilirsiniz.
 
-3. **Stilleri uygularken karşılaşılan yaygın sorunlar nelerdir?**  
-   Doğru hücre başvurularını sağlayın ve şunu doğrulayın: `Style` Uygulama öncesinde nesnenin düzgün bir şekilde yapılandırılması gerekir.
+**Stilin yeniden kullanılması dosya performansını nasıl etkiler?**  
+Stillerin yeniden kullanılması, kaynak kullanımını en aza indirerek yedekliliği azaltır ve yükleme sürelerini iyileştirir.
 
-4. **Birden fazla çalışma sayfasına aynı anda stil uygulayabilir miyim?**  
-   Evet, her çalışma sayfasını yineleyin ve belgeler arasında tutarlılık sağlamak için gerektiği şekilde stiller uygulayın.
+**Stilleri uygularken karşılaşılan yaygın sorunlar nelerdir?**  
+Doğru hücre başvurularını sağlayın ve şunu doğrulayın: `Style` Uygulama öncesinde nesnenin düzgün bir şekilde yapılandırılması gerekir.
 
-5. **Uygulanan stilleri geri almak mümkün müdür?**  
-   İstediğiniz hücrelere yeni yapılandırmalar uygulayarak stilleri kaldırabilir veya geçersiz kılabilirsiniz.
+**Birden fazla çalışma sayfasına aynı anda stil uygulayabilir miyim?**  
+Evet, her çalışma sayfasını yineleyin ve belgeler arasında tutarlılık sağlamak için gerektiği şekilde stiller uygulayın.
+
+**Uygulanan stilleri geri almak mümkün müdür?**  
+İstediğiniz hücrelere yeni yapılandırmalar uygulayarak stilleri kaldırabilir veya geçersiz kılabilirsiniz.
 
 ## Kaynaklar
 

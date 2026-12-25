@@ -174,18 +174,6 @@ workbook.save(temporaryFile);
 
 Ready to put your knowledge into action? [Try implementing the solution now](https://reference.aspose.com/cells/java/).
 
-## Раздел FAQ
-1. **What is Aspose.Cells for Java used for?**
-   - It's a library that allows you to create, modify, and convert Excel files programmatically.
-2. **Can I use Aspose.Cells in commercial applications?**
-   - Yes, but ensure you have the appropriate license.
-3. **How do I handle large Excel files with Aspose.Cells?**
-   - Use memory management techniques like disposing of unused objects.
-4. **Is it possible to copy charts between workbooks?**
-   - While this tutorial covers copying within a workbook, similar methods apply for inter‑workbook operations.
-5. **What are the system requirements for using Aspose.Cells?**
-   - A compatible Java SDK and an IDE that supports Java development.
-
 ## Часто задаваемые вопросы
 
 **Q: Does the `addCopy` method preserve chart formatting?**  
@@ -202,6 +190,21 @@ A: Export the chart as an image using `chart.toImage()` and then insert it into 
 
 **Q: What Java versions are supported?**  
 A: Aspose.Cells for Java supports JDK 8 and later.
+
+**Q: What is Aspose.Cells for Java used for?**  
+A: It's a library that allows you to create, modify, and convert Excel files programmatically.
+
+**Q: Can I use Aspose.Cells in commercial applications?**  
+A: Yes, but ensure you have the appropriate license.
+
+**Q: How do I handle large Excel files with Aspose.Cells?**  
+A: Use memory management techniques like disposing of unused objects.
+
+**Q: Is it possible to copy charts between workbooks?**  
+A: While this tutorial covers copying within a workbook, similar methods apply for inter‑workbook operations.
+
+**Q: What are the system requirements for using Aspose.Cells?**  
+A: A compatible Java SDK and an IDE that supports Java development.
 
 ## Ресурсы
 - [Документация Aspose.Cells](https://reference.aspose.com/cells/java/)

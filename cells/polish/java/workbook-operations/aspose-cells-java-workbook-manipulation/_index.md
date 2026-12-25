@@ -158,16 +158,21 @@ Opanowałeś już podstawy tworzenia i manipulowania skoroszytami programu Excel
 Aby uzyskać pomoc lub opinię, dołącz do [Forum Aspose](https://forum.aspose.com/c/cells/9).
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.Cells dla Java?**
-   - Jest to potężna biblioteka umożliwiająca programowe manipulowanie plikami Excela w aplikacjach Java.
-2. **Jak obsługiwać duże pliki Excela za pomocą Aspose.Cells?**
-   - Optymalizacja ustawień pamięci i wykorzystanie wydajnych metod przetwarzania danych udostępnionych przez bibliotekę.
-3. **Czy mogę formatować komórki za pomocą Aspose.Cells?**
-   - Tak, możesz zastosować różne opcje formatowania w celu poprawienia wyglądu skoroszytu.
-4. **Czy można dodawać formuły do komórek?**
-   - Oczywiście! Aspose.Cells obsługuje dodawanie i obliczanie formuł Excela w skoroszytach.
-5. **Co powinienem zrobić, jeśli wersja mojej biblioteki jest nieaktualna?**
-   - Sprawdź [Strona pobierania Aspose](https://releases.aspose.com/cells/java/) aby uzyskać aktualizacje i odpowiednio uaktualnić zależności.
+
+**Czym jest Aspose.Cells dla Java?**  
+Jest to potężna biblioteka umożliwiająca programowe manipulowanie plikami Excela w aplikacjach Java.
+
+**Jak obsługiwać duże pliki Excela za pomocą Aspose.Cells?**  
+Optymalizacja ustawień pamięci i wykorzystanie wydajnych metod przetwarzania danych udostępnionych przez bibliotekę.
+
+**Czy mogę formatować komórki za pomocą Aspose.Cells?**  
+Tak, możesz zastosować różne opcje formatowania w celu poprawienia wyglądu skoroszytu.
+
+**Czy można dodawać formuły do komórek?**  
+Oczywiście! Aspose.Cells obsługuje dodawanie i obliczanie formuł Excela w skoroszytach.
+
+**Co powinienem zrobić, jeśli wersja mojej biblioteki jest nieaktualna?**  
+Sprawdź [Strona pobierania Aspose](https://releases.aspose.com/cells/java/) aby uzyskać aktualizacje i odpowiednio uaktualnić zależności.
 
 ## Zasoby
 - **Dokumentacja**:Przeglądaj szczegółowe przewodniki na [Dokumentacja Aspose.Cells Java](https://reference.aspose.com/cells/java/).

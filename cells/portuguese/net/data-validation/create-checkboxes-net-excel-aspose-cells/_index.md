@@ -113,16 +113,21 @@ Neste guia, exploramos como aprimorar seus arquivos do Excel com caixas de sele�
 **Próximos passos**: Experimente adicionar outros tipos de controles ou explore recursos avançados do Aspose.Cells para melhorar ainda mais seus projetos.
 
 ## Seção de perguntas frequentes
-1. **Como instalo o Aspose.Cells para um projeto .NET Core?**
-   - Use o `.NET CLI` comando: `dotnet add package Aspose.Cells`.
-2. **Posso vincular várias células a uma caixa de seleção?**
-   - Embora não seja possível vincular várias células diretamente, você pode usar VBA ou scripts para obter uma funcionalidade semelhante.
-3. **E se minha caixa de seleção não aparecer no Excel?**
-   - Verifique se o índice da sua planilha está correto e certifique-se de que as dimensões permitam visibilidade dentro do intervalo visível da planilha.
-4. **Existe um limite para quantas caixas de seleção posso adicionar?**
-   - Não há limites explícitos, mas o desempenho pode diminuir com controles excessivos; gerencie os recursos com sabedoria.
-5. **Aspose.Cells para .NET pode funcionar offline?**
-   - Sim, uma vez instalado e licenciado, você pode usá-lo sem conexão com a internet.
+
+**Como instalo o Aspose.Cells para um projeto .NET Core?**  
+Use o `.NET CLI` comando: `dotnet add package Aspose.Cells`.
+
+**Posso vincular várias células a uma caixa de seleção?**  
+Embora não seja possível vincular várias células diretamente, você pode usar VBA ou scripts para obter uma funcionalidade semelhante.
+
+**E se minha caixa de seleção não aparecer no Excel?**  
+Verifique se o índice da sua planilha está correto e certifique-se de que as dimensões permitam visibilidade dentro do intervalo visível da planilha.
+
+**Existe um limite para quantas caixas de seleção posso adicionar?**  
+Não há limites explícitos, mas o desempenho pode diminuir com controles excessivos; gerencie os recursos com sabedoria.
+
+**Aspose.Cells para .NET pode funcionar offline?**  
+Sim, uma vez instalado e licenciado, você pode usá-lo sem conexão com a internet.
 
 ## Recursos
 - [Documentação do Aspose.Cells](https://reference.aspose.com/cells/net/)

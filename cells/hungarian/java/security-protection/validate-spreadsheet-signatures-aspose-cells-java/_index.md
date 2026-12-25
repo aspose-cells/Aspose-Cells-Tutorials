@@ -180,16 +180,20 @@ További kutatáshoz érdemes lehet mélyebben is elmélyülni az Aspose.Cells �
 
 ## GYIK szekció
 
-1. **Használhatom az Aspose.Cells-t licenc nélkül?**
-   - Igen, de a próbaverziónak vannak korlátai a funkcionalitás és a fájlméret tekintetében.
-2. **Hogyan kezelhetek több digitális aláírást egyetlen táblázatban?**
-   - Használd a `DigitalSignatureCollection` hogy minden aláíráson végigmenjen az érvényesítés érdekében.
-3. **Mi van, ha az aláírásom érvénytelen?**
-   - További vizsgálatokat végezzen a tanúsítvány adatainak ellenőrzésével vagy az informatikai részleggel való konzultációval.
-4. **Az Aspose.Cells képes validálni az Excel fájlokat egy szerveren?**
-   - Abszolút, asztali és szerveroldali alkalmazásokhoz egyaránt tervezték.
-5. **Vannak-e támogatások más táblázatkezelő formátumokhoz az Excelen kívül?**
-   - Igen, az Aspose.Cells különféle formátumokat támogat, beleértve az XLSX-et, a CSV-t és egyebeket.
+**Használhatom az Aspose.Cells-t licenc nélkül?**  
+Igen, de a próbaverziónak vannak korlátai a funkcionalitás és a fájlméret tekintetében.
+
+**Hogyan kezelhetek több digitális aláírást egyetlen táblázatban?**  
+Használd a `DigitalSignatureCollection` hogy minden aláíráson végigmenjen az érvényesítés érdekében.
+
+**Mi van, ha az aláírásom érvénytelen?**  
+További vizsgálatokat végezzen a tanúsítvány adatainak ellenőrzésével vagy az informatikai részleggel való konzultációval.
+
+**Az Aspose.Cells képes validálni az Excel fájlokat egy szerveren?**  
+Abszolút, asztali és szerveroldali alkalmazásokhoz egyaránt tervezték.
+
+**Vannak-e támogatások más táblázatkezelő formátumokhoz az Excelen kívül?**  
+Igen, az Aspose.Cells különféle formátumokat támogat, beleértve az XLSX-et, a CSV-t és egyebeket.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

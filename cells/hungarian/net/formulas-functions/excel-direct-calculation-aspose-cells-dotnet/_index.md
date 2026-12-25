@@ -110,16 +110,21 @@ Most már megtanultad, hogyan implementálhatsz közvetlen számítási képlete
 **Következő lépések**Fedezze fel az Aspose.Cells további funkcióit, például az adatimportálást/exportálást vagy a diagramgenerálást az alkalmazásai további fejlesztéséhez.
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells .NET-hez?**
-   - Ez egy sokoldalú könyvtár, amely lehetővé teszi a fejlesztők számára, hogy programozottan dolgozzanak Excel-fájlokkal .NET környezetekben.
-2. **Használhatom az Aspose.Cells-t licenc vásárlása nélkül?**
-   - Igen, ingyenes próbaverzióval felfedezheted a funkcióit.
-3. **Hogyan kezelhetek nagy adathalmazokat hatékonyan az Aspose.Cells segítségével?**
-   - Használjon memóriakezelési gyakorlatokat, és optimalizálja a képleteit a teljesítmény érdekében.
-4. **Lehetséges az Aspose.Cells integrálása más rendszerekkel?**
-   - Természetesen az Aspose.Cells különféle integrációkat támogat, ezáltal javítva funkcionalitását a különféle alkalmazásokban.
-5. **Mit tegyek, ha a képletem nem számolja ki helyesen?**
-   - Ellenőrizze a cellahivatkozásokat, és győződjön meg arról, hogy azok a munkalap adattartományán belül vannak.
+
+**Mi az Aspose.Cells .NET-hez?**  
+Ez egy sokoldalú könyvtár, amely lehetővé teszi a fejlesztők számára, hogy programozottan dolgozzanak Excel-fájlokkal .NET környezetekben.
+
+**Használhatom az Aspose.Cells-t licenc vásárlása nélkül?**  
+Igen, ingyenes próbaverzióval felfedezheted a funkcióit.
+
+**Hogyan kezelhetek nagy adathalmazokat hatékonyan az Aspose.Cells segítségével?**  
+Használjon memóriakezelési gyakorlatokat, és optimalizálja a képleteit a teljesítmény érdekében.
+
+**Lehetséges az Aspose.Cells integrálása más rendszerekkel?**  
+Természetesen az Aspose.Cells különféle integrációkat támogat, ezáltal javítva funkcionalitását a különféle alkalmazásokban.
+
+**Mit tegyek, ha a képletem nem számolja ki helyesen?**  
+Ellenőrizze a cellahivatkozásokat, és győződjön meg arról, hogy azok a munkalap adattartományán belül vannak.
 
 ## Erőforrás
 További olvasmányokért és forrásokért tekintse meg:

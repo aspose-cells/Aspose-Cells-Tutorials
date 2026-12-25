@@ -199,20 +199,20 @@ Készen állsz a megoldások bevezetésére? Próbáld ki, és nézd meg, hogyan
 
 ## GYIK szekció
 
-1. **Hogyan szerezhetek ideiglenes licencet az Aspose.Cells-hez?**
-   - Látogassa meg a [Ideiglenes licencoldal](https://purchase.aspose.com/temporary-license/) és kövesse az utasításokat a jelentkezéshez.
+**Hogyan szerezhetek ideiglenes licencet az Aspose.Cells-hez?**  
+Látogassa meg a [Ideiglenes licencoldal](https://purchase.aspose.com/temporary-license/) és kövesse az utasításokat a jelentkezéshez.
 
-2. **Zárolhatok csak bizonyos sorokat a teljes oszlopok helyett?**
-   - Igen, használom `sheet.Cells.Rows[index].SetStyle(lockStyle);` az egyes sorok zárolásához.
+**Zárolhatok csak bizonyos sorokat a teljes oszlopok helyett?**  
+Igen, használom `sheet.Cells.Rows[index].SetStyle(lockStyle);` az egyes sorok zárolásához.
 
-3. **Mi történik, ha megpróbálok feloldani egy már feloldott cellát?**
-   - A műtétnek nincs káros hatása; egyszerűen csak megerősíti a sejt állapotát.
+**Mi történik, ha megpróbálok feloldani egy már feloldott cellát?**  
+A műtétnek nincs káros hatása; egyszerűen csak megerősíti a sejt állapotát.
 
-4. **Van-e korlátozás arra vonatkozóan, hogy hány cellát zárolhatok egy munkalapon?**
-   - Az Aspose.Cells nem szab meg konkrét korlátozásokat, de figyelembe veszi a teljesítményre gyakorolt hatásokat számos cella zárolásakor.
+**Van-e korlátozás arra vonatkozóan, hogy hány cellát zárolhatok egy munkalapon?**  
+Az Aspose.Cells nem szab meg konkrét korlátozásokat, de figyelembe veszi a teljesítményre gyakorolt hatásokat számos cella zárolásakor.
 
-5. **Integrálhatom az Aspose.Cells-t más programozási nyelvekkel vagy platformokkal?**
-   - Igen, az Aspose.Cells számos platformon elérhető, beleértve a Java-t, a Python-t és egyebeket.
+**Integrálhatom az Aspose.Cells-t más programozási nyelvekkel vagy platformokkal?**  
+Igen, az Aspose.Cells számos platformon elérhető, beleértve a Java-t, a Python-t és egyebeket.
 
 ## Erőforrás
 

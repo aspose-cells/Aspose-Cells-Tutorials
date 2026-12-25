@@ -138,20 +138,20 @@ Möchten Sie Ihre Automatisierungskompetenzen erweitern? Versuchen Sie noch heut
 
 ## FAQ-Bereich
 
-1. **Wie gehe ich beim Zusammenführen von Arbeitsblättern mit großen Datensätzen um?**
-   - Verwenden Sie effiziente Bereichsberechnungen und ziehen Sie die asynchrone Verarbeitung für die effektive Verwaltung großer Datensätze in Betracht.
+**Wie gehe ich beim Zusammenführen von Arbeitsblättern mit großen Datensätzen um?**  
+Verwenden Sie effiziente Bereichsberechnungen und ziehen Sie die asynchrone Verarbeitung für die effektive Verwaltung großer Datensätze in Betracht.
 
-2. **Kann ich bestimmte Bereiche aus jedem Arbeitsblatt zusammenführen, anstatt das gesamte Blatt?**
-   - Ja, ändern Sie die Auswahllogik des Quellbereichs, um bestimmte Zellbereiche anzusprechen.
+**Kann ich bestimmte Bereiche aus jedem Arbeitsblatt zusammenführen, anstatt das gesamte Blatt?**  
+Ja, ändern Sie die Auswahllogik des Quellbereichs, um bestimmte Zellbereiche anzusprechen.
 
-3. **Welche Probleme treten häufig bei der Verwendung von Aspose.Cells zum Zusammenführen von Arbeitsblättern auf?**
-   - Zu den häufigen Problemen zählen Dateipfadfehler und Bereichskonflikte. Überprüfen Sie Pfade und Berechnungen doppelt.
+**Welche Probleme treten häufig bei der Verwendung von Aspose.Cells zum Zusammenführen von Arbeitsblättern auf?**  
+Zu den häufigen Problemen zählen Dateipfadfehler und Bereichskonflikte. Überprüfen Sie Pfade und Berechnungen doppelt.
 
-4. **Gibt es eine Begrenzung für die Anzahl der Arbeitsblätter, die ich zusammenführen kann?**
-   - Die praktische Grenze hängt von der Speicherverfügbarkeit und der Systemleistung ab, aber Aspose.Cells verarbeitet große Zahlen effizient.
+**Gibt es eine Begrenzung für die Anzahl der Arbeitsblätter, die ich zusammenführen kann?**  
+Die praktische Grenze hängt von der Speicherverfügbarkeit und der Systemleistung ab, aber Aspose.Cells verarbeitet große Zahlen effizient.
 
-5. **Kann ich diesen Vorgang für mehrere Excel-Dateien in einem Verzeichnis automatisieren?**
-   - Ja, durchlaufen Sie jede Datei in Ihrem Verzeichnis und wenden Sie dieselbe Zusammenführungslogik an, um die Verarbeitung zu automatisieren.
+**Kann ich diesen Vorgang für mehrere Excel-Dateien in einem Verzeichnis automatisieren?**  
+Ja, durchlaufen Sie jede Datei in Ihrem Verzeichnis und wenden Sie dieselbe Zusammenführungslogik an, um die Verarbeitung zu automatisieren.
 
 ## Ressourcen
 - [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/)

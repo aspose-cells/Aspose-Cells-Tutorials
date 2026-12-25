@@ -101,16 +101,21 @@ Door deze handleiding te volgen, hebt u geleerd hoe u Excel-grafieken als SVG ku
 Als u nog meer wilt weten over wat Aspose.Cells te bieden heeft, kunt u hun documentatie raadplegen of experimenteren met extra grafiekfuncties.
 
 ## FAQ-sectie
-1. **Kan ik meerdere grafieken uit één werkblad exporteren?**
-   - Ja, herhaal de `Charts` verzameling om individueel toegang te krijgen tot elke grafiek.
-2. **Waarvoor wordt SVGFitToViewPort gebruikt?**
-   - Hiermee wordt gegarandeerd dat uw geëxporteerde SVG binnen de viewportafmetingen past, waarbij de beeldverhoudingen behouden blijven.
-3. **Hoe kan ik grote Excel-bestanden efficiënt verwerken?**
-   - Gebruik streams en geheugenefficiënte methoden bij het verwerken van grotere datasets.
-4. **Is Aspose.Cells compatibel met alle .NET-versies?**
-   - Ja, het ondersteunt verschillende .NET Frameworks en .NET Core-versies.
-5. **Wat zijn de voordelen van SVG ten opzichte van andere formaten zoals PNG?**
-   - SVG-bestanden zijn schaalbaar zonder dat dit ten koste gaat van de kwaliteit. Bovendien zijn ze meestal kleiner in vergelijking met vectorafbeeldingen.
+
+**Kan ik meerdere grafieken uit één werkblad exporteren?**  
+Ja, herhaal de `Charts` verzameling om individueel toegang te krijgen tot elke grafiek.
+
+**Waarvoor wordt SVGFitToViewPort gebruikt?**  
+Hiermee wordt gegarandeerd dat uw geëxporteerde SVG binnen de viewportafmetingen past, waarbij de beeldverhoudingen behouden blijven.
+
+**Hoe kan ik grote Excel-bestanden efficiënt verwerken?**  
+Gebruik streams en geheugenefficiënte methoden bij het verwerken van grotere datasets.
+
+**Is Aspose.Cells compatibel met alle .NET-versies?**  
+Ja, het ondersteunt verschillende .NET Frameworks en .NET Core-versies.
+
+**Wat zijn de voordelen van SVG ten opzichte van andere formaten zoals PNG?**  
+SVG-bestanden zijn schaalbaar zonder dat dit ten koste gaat van de kwaliteit. Bovendien zijn ze meestal kleiner in vergelijking met vectorafbeeldingen.
 
 ## Bronnen
 - [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/)

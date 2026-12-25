@@ -103,16 +103,21 @@ Az útmutató követésével megtanultad, hogyan automatizálhatod az adatok bev
 Készen állsz kipróbálni? Alkalmazd ezeket a technikákat még ma, és tapasztald meg az automatizálás erejét az Aspose.Cells .NET segítségével!
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells?**
-   - Egy hatékony függvénykönyvtár, amelyet táblázatkezeléshez használnak .NET alkalmazásokban.
-2. **Használhatom az Aspose.Cells-t licenc vásárlása nélkül?**
-   - Igen, kezdje egy ingyenes próbaverzióval, hogy felfedezhesse a funkcióit.
-3. **Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**
-   - Optimalizálja a memóriahasználatot, és a jobb teljesítmény érdekében vegye figyelembe az aszinkron feldolgozást.
-4. **Melyek az Aspose.Cells néhány gyakori felhasználási módja az üzleti életben?**
-   - Jelentéskészítés automatizálása, pénzügyi adatok kezelése, készletnyilvántartás korszerűsítése.
-5. **Van elérhető támogatás, ha problémákba ütközöm az Aspose.Cells használatával?**
-   - Igen, látogassa meg a [Aspose Fórum](https://forum.aspose.com/c/cells/9) közösségi támogatásért, vagy vegye fel a kapcsolatot közvetlenül az ügyfélszolgálatukkal.
+
+**Mi az Aspose.Cells?**  
+Egy hatékony függvénykönyvtár, amelyet táblázatkezeléshez használnak .NET alkalmazásokban.
+
+**Használhatom az Aspose.Cells-t licenc vásárlása nélkül?**  
+Igen, kezdje egy ingyenes próbaverzióval, hogy felfedezhesse a funkcióit.
+
+**Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**  
+Optimalizálja a memóriahasználatot, és a jobb teljesítmény érdekében vegye figyelembe az aszinkron feldolgozást.
+
+**Melyek az Aspose.Cells néhány gyakori felhasználási módja az üzleti életben?**  
+Jelentéskészítés automatizálása, pénzügyi adatok kezelése, készletnyilvántartás korszerűsítése.
+
+**Van elérhető támogatás, ha problémákba ütközöm az Aspose.Cells használatával?**  
+Igen, látogassa meg a [Aspose Fórum](https://forum.aspose.com/c/cells/9) közösségi támogatásért, vagy vegye fel a kapcsolatot közvetlenül az ügyfélszolgálatukkal.
 
 ## Erőforrás
 - Dokumentáció: [Aspose Cells .NET referencia](https://reference.aspose.com/cells/net/)

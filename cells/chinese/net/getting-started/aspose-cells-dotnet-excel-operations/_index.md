@@ -173,16 +173,20 @@ else
 
 ## 常见问题解答部分
 
-1. **我可以使用 Aspose.Cells 处理大型 Excel 文件吗？**
-   - 是的，Aspose.Cells 经过优化，可以高效处理大文件。
-2. **使用 Aspose.Cells 是否需要付费？**
-   - 有免费和付费选项可供选择，包括试用许可证。
-3. **如何在我的项目中更新 Aspose.Cells？**
-   - 使用 NuGet 包管理器将您的包更新到最新版本。
-4. **Aspose.Cells 除了可以与 C# 一起使用之外，还可以与其他编程语言一起使用吗？**
-   - 是的，它支持多种平台和语言，例如 Java、Python 等。
-5. **如果我遇到问题，有哪些支持选项？**
-   - 查看 [Aspose 支持论坛](https://forum.aspose.com/c/cells/9) 寻求帮助。
+**我可以使用 Aspose.Cells 处理大型 Excel 文件吗？**  
+是的，Aspose.Cells 经过优化，可以高效处理大文件。
+
+**使用 Aspose.Cells 是否需要付费？**  
+有免费和付费选项可供选择，包括试用许可证。
+
+**如何在我的项目中更新 Aspose.Cells？**  
+使用 NuGet 包管理器将您的包更新到最新版本。
+
+**Aspose.Cells 除了可以与 C# 一起使用之外，还可以与其他编程语言一起使用吗？**  
+是的，它支持多种平台和语言，例如 Java、Python 等。
+
+**如果我遇到问题，有哪些支持选项？**  
+查看 [Aspose 支持论坛](https://forum.aspose.com/c/cells/9) 寻求帮助。
 
 ## 资源
 

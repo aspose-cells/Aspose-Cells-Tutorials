@@ -117,16 +117,21 @@ Bằng cách làm theo hướng dẫn này, bạn đã biết cách bảo mật 
 Hãy cân nhắc khám phá các tính năng bổ sung của Aspose.Cells như thao tác dữ liệu, khả năng định dạng và các tùy chọn bảo mật mạnh mẽ hơn. Điều này sẽ giúp bạn tạo ra các giải pháp tinh vi dựa trên Excel với khả năng bảo vệ và chức năng được nâng cao.
 
 ## Phần Câu hỏi thường gặp
-1. **Trường hợp sử dụng chính để bảo vệ các dự án VBA trong Excel là gì?**
-   - Bảo mật logic kinh doanh và tính toán độc quyền để ngăn chặn truy cập hoặc sửa đổi trái phép.
-2. **Tôi có thể xóa bảo vệ bằng mật khẩu khỏi dự án VBA sau này không?**
-   - Có, bạn có thể sửa đổi mã để loại bỏ tính năng bảo vệ nếu cần.
-3. **Aspose.Cells có hỗ trợ các định dạng tệp khác ngoài Excel không?**
-   - Có, nó hỗ trợ nhiều định dạng bảng tính khác nhau như bảng tính CSV và OpenOffice.
-4. **Có giới hạn số lượng sổ làm việc mà tôi có thể xử lý bằng Aspose.Cells không?**
-   - Thư viện được tối ưu hóa để xử lý nhiều tệp một cách hiệu quả; tuy nhiên, hiệu suất có thể thay đổi tùy theo tài nguyên hệ thống.
-5. **Làm thế nào để khắc phục sự cố cài đặt với Aspose.Cells?**
-   - Đảm bảo bạn đã cài đặt .NET framework mới nhất và xác minh quyền truy cập mạng vào kho lưu trữ NuGet nếu sử dụng Trình quản lý gói.
+
+**Trường hợp sử dụng chính để bảo vệ các dự án VBA trong Excel là gì?**  
+Bảo mật logic kinh doanh và tính toán độc quyền để ngăn chặn truy cập hoặc sửa đổi trái phép.
+
+**Tôi có thể xóa bảo vệ bằng mật khẩu khỏi dự án VBA sau này không?**  
+Có, bạn có thể sửa đổi mã để loại bỏ tính năng bảo vệ nếu cần.
+
+**Aspose.Cells có hỗ trợ các định dạng tệp khác ngoài Excel không?**  
+Có, nó hỗ trợ nhiều định dạng bảng tính khác nhau như bảng tính CSV và OpenOffice.
+
+**Có giới hạn số lượng sổ làm việc mà tôi có thể xử lý bằng Aspose.Cells không?**  
+Thư viện được tối ưu hóa để xử lý nhiều tệp một cách hiệu quả; tuy nhiên, hiệu suất có thể thay đổi tùy theo tài nguyên hệ thống.
+
+**Làm thế nào để khắc phục sự cố cài đặt với Aspose.Cells?**  
+Đảm bảo bạn đã cài đặt .NET framework mới nhất và xác minh quyền truy cập mạng vào kho lưu trữ NuGet nếu sử dụng Trình quản lý gói.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/)

@@ -167,20 +167,20 @@ Fedezze fel az Aspose.Cells további funkcióit, vagy integrálja ezt a megoldá
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells .NET-hez?**
-   - Egy könyvtár Excel fájlok kezeléséhez .NET alkalmazásokban.
+**Mi az Aspose.Cells .NET-hez?**  
+Egy könyvtár Excel fájlok kezeléséhez .NET alkalmazásokban.
 
-2. **Hogyan adhatok hozzá hiperhivatkozásokat cellákhoz az Aspose.Cells használatával?**
-   - Használd a `Hyperlinks.Add` cella helyét és URL-címét meghatározó metódus.
+**Hogyan adhatok hozzá hiperhivatkozásokat cellákhoz az Aspose.Cells használatával?**  
+Használd a `Hyperlinks.Add` cella helyét és URL-címét meghatározó metódus.
 
-3. **Meg tudom változtatni a hiperhivatkozások színét az Aspose.Cells segítségével?**
-   - Igen, a cellában lévő hivatkozott szöveg betűszínének módosításával.
+**Meg tudom változtatni a hiperhivatkozások színét az Aspose.Cells segítségével?**  
+Igen, a cellában lévő hivatkozott szöveg betűszínének módosításával.
 
-4. **Milyen gyakori problémák merülhetnek fel munkafüzetek mentésekor?**
-   - Győződjön meg arról, hogy az elérési utak helyesek, és hogy a fájlok írásához engedélyek vannak beállítva.
+**Milyen gyakori problémák merülhetnek fel munkafüzetek mentésekor?**  
+Győződjön meg arról, hogy az elérési utak helyesek, és hogy a fájlok írásához engedélyek vannak beállítva.
 
-5. **Hol találok további forrásokat az Aspose.Cells-szel kapcsolatban?**
-   - Látogatás [Aspose dokumentáció](https://reference.aspose.com/cells/net/).
+**Hol találok további forrásokat az Aspose.Cells-szel kapcsolatban?**  
+Látogatás [Aspose dokumentáció](https://reference.aspose.com/cells/net/).
 
 ## Erőforrás
 

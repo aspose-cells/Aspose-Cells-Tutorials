@@ -181,20 +181,20 @@ Langkah selanjutnya termasuk bereksperimen dengan kumpulan data yang berbeda dan
 
 ## GYIK szekció
 
-1. **Dapatkah saya menggunakan Aspose.Cells untuk Java tanpa lisensi?**
-   - Ya, tetapi dengan beberapa batasan seperti tanda air evaluasi pada dokumen yang dihasilkan.
+**Dapatkah saya menggunakan Aspose.Cells untuk Java tanpa lisensi?**  
+Ya, tetapi dengan beberapa batasan seperti tanda air evaluasi pada dokumen yang dihasilkan.
 
-2. **Bagaimana cara menangani kumpulan data besar di Excel menggunakan Aspose.Cells?**
-   - Memanfaatkan teknik pemuatan data yang efisien dan mengoptimalkan manajemen memori aplikasi Java Anda.
+**Bagaimana cara menangani kumpulan data besar di Excel menggunakan Aspose.Cells?**  
+Memanfaatkan teknik pemuatan data yang efisien dan mengoptimalkan manajemen memori aplikasi Java Anda.
 
-3. **Apakah mungkin untuk membuat beberapa tabel pivot dalam satu buku kerja?**
-   - Tentu saja, Anda dapat menambahkan beberapa tabel pivot di beberapa lembar kerja dalam satu buku kerja.
+**Apakah mungkin untuk membuat beberapa tabel pivot dalam satu buku kerja?**  
+Tentu saja, Anda dapat menambahkan beberapa tabel pivot di beberapa lembar kerja dalam satu buku kerja.
 
-4. **Apa praktik terbaik untuk memformat bidang tabel pivot?**
-   - Gunakan gaya dan format bawaan Aspose.Cells untuk menjaga konsistensi dan keterbacaan.
+**Apa praktik terbaik untuk memformat bidang tabel pivot?**  
+Gunakan gaya dan format bawaan Aspose.Cells untuk menjaga konsistensi dan keterbacaan.
 
-5. **Bagaimana cara memperbarui tabel pivot yang ada di Excel menggunakan Aspose.Cells?**
-   - Akses objek tabel pivot, ubah properti atau sumber datanya, lalu simpan kembali buku kerja.
+**Bagaimana cara memperbarui tabel pivot yang ada di Excel menggunakan Aspose.Cells?**  
+Akses objek tabel pivot, ubah properti atau sumber datanya, lalu simpan kembali buku kerja.
 
 ## Erőforrás
 

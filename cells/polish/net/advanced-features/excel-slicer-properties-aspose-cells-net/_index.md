@@ -174,20 +174,20 @@ tym samouczku dowiedziałeś się, jak optymalizować właściwości fragmentato
 
 ## Sekcja FAQ
 
-1. **Jaka jest różnica pomiędzy slicerami swobodnymi i stałymi?**
-   - Swobodnie poruszające się fragmentatory można przesuwać po arkuszu, natomiast stałe fragmentatory pozostają zakotwiczone w określonych komórkach.
+**Jaka jest różnica pomiędzy slicerami swobodnymi i stałymi?**  
+Swobodnie poruszające się fragmentatory można przesuwać po arkuszu, natomiast stałe fragmentatory pozostają zakotwiczone w określonych komórkach.
 
-2. **Czy mogę używać slicerów w plikach Excela utworzonych bez tabel?**
-   - Slicery są zazwyczaj połączone z tabelami lub tabelami przestawnymi. Być może najpierw będziesz musiał przekonwertować swoje dane do formatu tabeli.
+**Czy mogę używać slicerów w plikach Excela utworzonych bez tabel?**  
+Slicery są zazwyczaj połączone z tabelami lub tabelami przestawnymi. Być może najpierw będziesz musiał przekonwertować swoje dane do formatu tabeli.
 
-3. **Jak uzyskać tymczasową licencję na Aspose.Cells?**
-   - Odwiedzać [Strona tymczasowej licencji Aspose](https://purchase.aspose.com/temporary-license/) i postępuj zgodnie z wyświetlanymi instrukcjami.
+**Jak uzyskać tymczasową licencję na Aspose.Cells?**  
+Odwiedzać [Strona tymczasowej licencji Aspose](https://purchase.aspose.com/temporary-license/) i postępuj zgodnie z wyświetlanymi instrukcjami.
 
-4. **Jakie są najczęstsze błędy występujące przy programowym dodawaniu fragmentatorów?**
-   - Upewnij się, że plik Excel zawiera prawidłowe tabele lub tabele przestawne. Nieprawidłowe odwołania do tabel mogą prowadzić do wyjątków w czasie wykonywania.
+**Jakie są najczęstsze błędy występujące przy programowym dodawaniu fragmentatorów?**  
+Upewnij się, że plik Excel zawiera prawidłowe tabele lub tabele przestawne. Nieprawidłowe odwołania do tabel mogą prowadzić do wyjątków w czasie wykonywania.
 
-5. **Czy mogę programowo zmieniać style slicera?**
-   - Tak, Aspose.Cells pozwala na dostosowywanie stylów fragmentatora za pomocą różnych właściwości i metod.
+**Czy mogę programowo zmieniać style slicera?**  
+Tak, Aspose.Cells pozwala na dostosowywanie stylów fragmentatora za pomocą różnych właściwości i metod.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/)

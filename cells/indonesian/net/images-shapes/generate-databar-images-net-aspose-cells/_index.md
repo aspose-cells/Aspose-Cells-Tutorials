@@ -140,16 +140,21 @@ Jelajahi fitur Aspose.Cells lebih lanjut, seperti kemampuan pembuatan grafik ata
 Siap menerapkan teknik ini dalam proyek Anda? Bereksperimenlah dengan berbagai kumpulan data dan format kondisional untuk menemukan potensi penuh dari bilah data!
 
 ## GYIK szekció
-1. **Mire használják az Aspose.Cells for .NET-et?**
-   - Ini adalah pustaka untuk mengelola file Excel secara terprogram, yang memungkinkan pengembang untuk membuat, memodifikasi, dan memvisualisasikan data dengan mudah.
-2. **Bisakah saya membuat gambar dari jenis pemformatan bersyarat lainnya?**
-   - Ya, Aspose.Cells mendukung berbagai format seperti skala warna dan ikon, yang juga dapat diubah menjadi gambar.
-3. **Bagaimana bilah data meningkatkan visualisasi data?**
-   - Databar menyediakan referensi visual cepat untuk membandingkan nilai dalam suatu rentang, sehingga memudahkan pengenalan tren atau outlier secara sekilas.
-4. **Az Aspose.Cells kompatibilis az összes .NET verzióval?**
-   - Ya, ia mendukung berbagai versi kerangka kerja .NET, yang menjamin kompatibilitas luas di berbagai lingkungan.
-5. **Apa saja masalah umum saat menggunakan Aspose.Cells untuk pembuatan bilah data?**
-   - Tantangan umum meliputi referensi sel yang salah dan batasan lisensi selama periode uji coba. Pastikan pengaturan Anda akurat untuk menghindari kendala ini.
+
+**Mire használják az Aspose.Cells for .NET-et?**  
+Ini adalah pustaka untuk mengelola file Excel secara terprogram, yang memungkinkan pengembang untuk membuat, memodifikasi, dan memvisualisasikan data dengan mudah.
+
+**Bisakah saya membuat gambar dari jenis pemformatan bersyarat lainnya?**  
+Ya, Aspose.Cells mendukung berbagai format seperti skala warna dan ikon, yang juga dapat diubah menjadi gambar.
+
+**Bagaimana bilah data meningkatkan visualisasi data?**  
+Databar menyediakan referensi visual cepat untuk membandingkan nilai dalam suatu rentang, sehingga memudahkan pengenalan tren atau outlier secara sekilas.
+
+**Az Aspose.Cells kompatibilis az összes .NET verzióval?**  
+Ya, ia mendukung berbagai versi kerangka kerja .NET, yang menjamin kompatibilitas luas di berbagai lingkungan.
+
+**Apa saja masalah umum saat menggunakan Aspose.Cells untuk pembuatan bilah data?**  
+Tantangan umum meliputi referensi sel yang salah dan batasan lisensi selama periode uji coba. Pastikan pengaturan Anda akurat untuk menghindari kendala ini.
 
 ## Erőforrás
 Untuk informasi lebih rinci, kunjungi sumber daya berikut:

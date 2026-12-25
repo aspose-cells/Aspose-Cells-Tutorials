@@ -93,16 +93,22 @@ Pracując z dużymi zbiorami danych, należy wziąć pod uwagę następujące ws
 Teraz wiesz, jak sprawnie wstawiać wiersze do arkusza kalkulacyjnego programu Excel za pomocą Aspose.Cells dla .NET. Ten przewodnik obejmuje konfigurację biblioteki, implementację wstawiania wierszy i zawiera informacje na temat praktycznych zastosowań i zagadnień wydajnościowych.
 **Następne kroki:** Poznaj inne funkcje Aspose.Cells, takie jak formatowanie komórek i sprawdzanie poprawności danych, aby jeszcze bardziej zwiększyć możliwości automatyzacji w programie Excel.
 ## Sekcja FAQ (H2)
-1. **Jak obsługiwać duże pliki Excela za pomocą Aspose.Cells?**
-   - Wykorzystuj techniki przesyłania strumieniowego i operacje wsadowe do efektywnego zarządzania pamięcią.
-2. **Czy mogę wstawić wiele wierszy jednocześnie używając Aspose.Cells?**
-   - Tak, użyj `InsertRows` metoda umożliwiająca wstawianie więcej niż jednego wiersza jednocześnie.
-3. **Co zrobić, jeśli format mojego pliku Excel jest inny (np. .xlsx)?**
-   - Aspose.Cells obsługuje różne formaty; wystarczy odpowiednio dostosować rozszerzenie ścieżki pliku i inicjalizację.
-4. **Czy istnieje limit liczby wierszy, które mogę wstawić?**
-   - Limit ten zależy zazwyczaj od ilości pamięci systemowej, jednak Aspose.Cells efektywnie obsługuje duże pliki przy odpowiednim zarządzaniu zasobami.
-5. **Jak obsługiwać wyjątki podczas operacji w programie Excel?**
-   - Zaimplementuj w kodzie bloki try-catch, aby sprawnie zarządzać błędami i mieć pewność, że zasoby są zwalniane poprawnie.
+
+**Jak obsługiwać duże pliki Excela za pomocą Aspose.Cells?**  
+Wykorzystuj techniki przesyłania strumieniowego i operacje wsadowe do efektywnego zarządzania pamięcią.
+
+**Czy mogę wstawić wiele wierszy jednocześnie używając Aspose.Cells?**  
+Tak, użyj `InsertRows` metoda umożliwiająca wstawianie więcej niż jednego wiersza jednocześnie.
+
+**Co zrobić, jeśli format mojego pliku Excel jest inny (np. .xlsx)?**  
+Aspose.Cells obsługuje różne formaty; wystarczy odpowiednio dostosować rozszerzenie ścieżki pliku i inicjalizację.
+
+**Czy istnieje limit liczby wierszy, które mogę wstawić?**  
+Limit ten zależy zazwyczaj od ilości pamięci systemowej, jednak Aspose.Cells efektywnie obsługuje duże pliki przy odpowiednim zarządzaniu zasobami.
+
+**Jak obsługiwać wyjątki podczas operacji w programie Excel?**  
+Zaimplementuj w kodzie bloki try-catch, aby sprawnie zarządzać błędami i mieć pewność, że zasoby są zwalniane poprawnie.
+
 ## Zasoby
 - [Dokumentacja Aspose.Cells dla .NET](https://reference.aspose.com/cells/net/)
 - [Pobierz Aspose.Cells dla .NET](https://releases.aspose.com/cells/net/)

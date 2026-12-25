@@ -140,20 +140,21 @@ wb.Save(outputDir + "outputExternalConnection_XLSB.xlsb");
 今天就尝试在您的项目中实施此解决方案！
 
 ## 常见问题解答部分
-1. **什么是 XLSB 文件？**
-   - XLSB（Excel 二进制工作簿）文件是传统 .xls 或 .xlsx 格式的二进制版本，针对性能进行了优化。
 
-2. **Aspose.Cells 可以处理其他 Excel 文件类型吗？**
-   - 是的，它支持各种 Excel 格式，包括 .xls、.xlsx 和 .xlsm。
+**什么是 XLSB 文件？**  
+XLSB（Excel 二进制工作簿）文件是传统 .xls 或 .xlsx 格式的二进制版本，针对性能进行了优化。
 
-3. **如何解决 XLSB 文件中的连接问题？**
-   - 验证数据库连接字符串的正确性并确保安装了所有必要的驱动程序。
+**Aspose.Cells 可以处理其他 Excel 文件类型吗？**  
+是的，它支持各种 Excel 格式，包括 .xls、.xlsx 和 .xlsm。
 
-4. **如果我的修改无法正确保存怎么办？**
-   - 检查输出目录的写入权限并验证文件路径。
+**如何解决 XLSB 文件中的连接问题？**  
+验证数据库连接字符串的正确性并确保安装了所有必要的驱动程序。
 
-5. **是否支持一次修改多个连接？**
-   - 是的，你可以迭代 `wb.DataConnections` 循环修改多个条目。
+**如果我的修改无法正确保存怎么办？**  
+检查输出目录的写入权限并验证文件路径。
+
+**是否支持一次修改多个连接？**  
+是的，你可以迭代 `wb.DataConnections` 循环修改多个条目。
 
 ## 资源
 - [Aspose.Cells文档](https://reference.aspose.com/cells/net/)

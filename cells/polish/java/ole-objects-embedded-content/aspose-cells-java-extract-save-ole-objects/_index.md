@@ -171,16 +171,20 @@ Rozważ zapoznanie się z dodatkowymi funkcjami pakietu Aspose.Cells, takimi jak
 
 ## Sekcja FAQ
 
-1. **Jak radzić sobie z nieobsługiwanymi formatami obiektów OLE?**
-   - W przypadku nieznanych obiektów użyj domyślnego formatu (np. JPG).
-2. **Czy mogę wyodrębnić obiekty OLE z wielu arkuszy?**
-   - Tak, przejrzyj każdy arkusz w skoroszycie i powtórz proces wyodrębniania.
-3. **Co się stanie, jeśli obiekt OLE nie zostanie zapisany poprawnie?**
-   - Sprawdź uprawnienia pliku i upewnij się, że ścieżki do katalogów wyjściowych są prawidłowe.
-4. **Czy Aspose.Cells obsługuje wszystkie wersje programu Excel?**
-   - Aspose.Cells obsługuje szeroką gamę formatów Excela, w tym starsze formaty, takie jak XLS.
-5. **Jak zoptymalizować wydajność podczas pracy z dużymi plikami?**
-   - Rozważ przetwarzanie w blokach lub skorzystanie z technik przesyłania strumieniowego plików, aby efektywnie zarządzać wykorzystaniem pamięci.
+**Jak radzić sobie z nieobsługiwanymi formatami obiektów OLE?**  
+W przypadku nieznanych obiektów użyj domyślnego formatu (np. JPG).
+
+**Czy mogę wyodrębnić obiekty OLE z wielu arkuszy?**  
+Tak, przejrzyj każdy arkusz w skoroszycie i powtórz proces wyodrębniania.
+
+**Co się stanie, jeśli obiekt OLE nie zostanie zapisany poprawnie?**  
+Sprawdź uprawnienia pliku i upewnij się, że ścieżki do katalogów wyjściowych są prawidłowe.
+
+**Czy Aspose.Cells obsługuje wszystkie wersje programu Excel?**  
+Aspose.Cells obsługuje szeroką gamę formatów Excela, w tym starsze formaty, takie jak XLS.
+
+**Jak zoptymalizować wydajność podczas pracy z dużymi plikami?**  
+Rozważ przetwarzanie w blokach lub skorzystanie z technik przesyłania strumieniowego plików, aby efektywnie zarządzać wykorzystaniem pamięci.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/cells/java/)

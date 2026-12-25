@@ -152,20 +152,20 @@ Siap mengotomatiskan tugas Excel Anda? Terapkan Aspose.Cells dalam proyek Anda h
 
 ## GYIK szekció
 
-1. **Apa keuntungan menggunakan Aspose.Cells untuk .NET?**
-   - Mengotomatiskan operasi Excel, mengurangi beban kerja manual, dan menyediakan kemampuan manipulasi data yang kuat.
+**Apa keuntungan menggunakan Aspose.Cells untuk .NET?**  
+Mengotomatiskan operasi Excel, mengurangi beban kerja manual, dan menyediakan kemampuan manipulasi data yang kuat.
 
-2. **Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells segítségével?**
-   - Memanfaatkan fitur manajemen memori dan mengoptimalkan sumber data untuk memproses data bervolume besar secara efisien.
+**Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells segítségével?**  
+Memanfaatkan fitur manajemen memori dan mengoptimalkan sumber data untuk memproses data bervolume besar secara efisien.
 
-3. **Bisakah Aspose.Cells terintegrasi dengan aplikasi lain?**
-   - Ya, ini dapat diintegrasikan ke dalam aplikasi .NET atau digunakan bersama basis data dan sistem CRM untuk aliran data yang lancar.
+**Bisakah Aspose.Cells terintegrasi dengan aplikasi lain?**  
+Ya, ini dapat diintegrasikan ke dalam aplikasi .NET atau digunakan bersama basis data dan sistem CRM untuk aliran data yang lancar.
 
-4. **Dukungan apa yang tersedia jika saya mengalami masalah?**
-   - Akses forum komunitas, dokumentasi terperinci, dan opsi dukungan langsung melalui situs web Aspose.
+**Dukungan apa yang tersedia jika saya mengalami masalah?**  
+Akses forum komunitas, dokumentasi terperinci, dan opsi dukungan langsung melalui situs web Aspose.
 
-5. **Apakah ada biaya untuk menggunakan Aspose.Cells?**
-   - Uji coba gratis tersedia, dengan pilihan lisensi sementara atau penuh berdasarkan kebutuhan Anda.
+**Apakah ada biaya untuk menggunakan Aspose.Cells?**  
+Uji coba gratis tersedia, dengan pilihan lisensi sementara atau penuh berdasarkan kebutuhan Anda.
 
 ## Erőforrás
 

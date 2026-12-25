@@ -184,20 +184,21 @@ Hemos demostrado cómo **aspose cells vba** te permite cargar un libro de Excel,
 **Llamado a la acción:** ¡Descarga una versión de prueba gratuita de Aspose.Cells para Java hoy mismo y comienza a automatizar tus flujos de trabajo VBA!
 
 ## Sección de preguntas frecuentes (H2)
-1. **¿Cómo manejo archivos Excel sin módulos VBA?**  
-   Si tu libro no contiene proyectos VBA, la llamada a `getVbaProject()` devolverá `null`.
 
-2. **¿Puedo modificar varios libros de trabajo simultáneamente usando este enfoque?**  
-   Sí, itera sobre una colección de rutas de archivo y aplica la misma lógica a cada libro.
+**¿Cómo manejo archivos Excel sin módulos VBA?**  
+Si tu libro no contiene proyectos VBA, la llamada a `getVbaProject()` devolverá `null`.
 
-3. **¿Qué versiones de Java son compatibles con Aspose.Cells for Java?**  
-   Se recomienda JDK 8 o posterior para un rendimiento y compatibilidad óptimos.
+**¿Puedo modificar varios libros de trabajo simultáneamente usando este enfoque?**  
+Sí, itera sobre una colección de rutas de archivo y aplica la misma lógica a cada libro.
 
-4. **¿Es posible crear módulos VBA si no existen en mi libro?**  
-   Absolutamente. Usa `workbook.getVbaProject().addModule("ModuleName")` para crear un nuevo módulo.
+**¿Qué versiones de Java son compatibles con Aspose.Cells for Java?**  
+Se recomienda JDK 8 o posterior para un rendimiento y compatibilidad óptimos.
 
-5. **¿Cómo manejo los permisos de archivo al acceder a archivos Excel programáticamente?**  
-   Asegúrate de que tu aplicación tenga permisos de lectura/escritura en los directorios objetivo y que los archivos no estén bloqueados por otro proceso.
+**¿Es posible crear módulos VBA si no existen en mi libro?**  
+Absolutamente. Usa `workbook.getVbaProject().addModule("ModuleName")` para crear un nuevo módulo.
+
+**¿Cómo manejo los permisos de archivo al acceder a archivos Excel programáticamente?**  
+Asegúrate de que tu aplicación tenga permisos de lectura/escritura en los directorios objetivo y que los archivos no estén bloqueados por otro proceso.
 
 ## Recursos
 - [Documentación de Aspose.Cells Java](https://reference.aspose.com/cells/java/)

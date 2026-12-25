@@ -160,20 +160,20 @@ workbook.save(outDir + "SettingHeightOfRow_out.xls");
 
 ## FAQ 섹션
 
-1. **Java에 Aspose.Cells를 설치하는 가장 좋은 방법은 무엇입니까?**
-   - 빌드 프로세스에 원활하게 통합하려면 Maven이나 Gradle 종속성을 사용하세요.
+**Java에 Aspose.Cells를 설치하는 가장 좋은 방법은 무엇입니까?**  
+빌드 프로세스에 원활하게 통합하려면 Maven이나 Gradle 종속성을 사용하세요.
 
-2. **콘텐츠에 따라 행 높이를 동적으로 설정할 수 있나요?**
-   - 네, 콘텐츠 크기를 분석하여 프로그래밍 방식으로 행 높이를 계산하고 조정할 수 있습니다.
+**콘텐츠에 따라 행 높이를 동적으로 설정할 수 있나요?**  
+네, 콘텐츠 크기를 분석하여 프로그래밍 방식으로 행 높이를 계산하고 조정할 수 있습니다.
 
-3. **Excel 파일이 너무 커서 효율적으로 처리할 수 없다면 어떻게 해야 하나요?**
-   - 통합 문서 구조를 최적화하거나 데이터를 청크로 처리하는 것을 고려하세요.
+**Excel 파일이 너무 커서 효율적으로 처리할 수 없다면 어떻게 해야 하나요?**  
+통합 문서 구조를 최적화하거나 데이터를 청크로 처리하는 것을 고려하세요.
 
-4. **Aspose.Cells에 대한 임시 라이선스를 어떻게 얻을 수 있나요?**
-   - 방문하세요 [임시 면허 페이지](https://purchase.aspose.com/temporary-license/) 웹사이트에서.
+**Aspose.Cells에 대한 임시 라이선스를 어떻게 얻을 수 있나요?**  
+방문하세요 [임시 면허 페이지](https://purchase.aspose.com/temporary-license/) 웹사이트에서.
 
-5. **Java에서 Aspose.Cells를 사용하는 더 많은 예제는 어디에서 볼 수 있나요?**
-   - 그만큼 [Aspose 문서](https://reference.aspose.com/cells/java/) 자세한 가이드와 코드 샘플을 제공하는 훌륭한 리소스입니다.
+**Java에서 Aspose.Cells를 사용하는 더 많은 예제는 어디에서 볼 수 있나요?**  
+그만큼 [Aspose 문서](https://reference.aspose.com/cells/java/) 자세한 가이드와 코드 샘플을 제공하는 훌륭한 리소스입니다.
 
 ## 자원
 

@@ -130,16 +130,20 @@ using Aspose.Cells;
 
 ## 常見問題部分
 
-1. **什麼是 Aspose.Cells .NET？**
-   - Aspose.Cells for .NET 可讓您以程式設計方式管理 Excel 文件，而無需安裝 Microsoft Office。
-2. **我可以在商業專案中使用 Aspose.Cells 嗎？**
-   - 是的，但試用期結束後需要購買許可證。
-3. **如何有效率地處理大型 Excel 文件？**
-   - 透過僅載入必要的數據並使用高效的記憶體管理實踐進行最佳化。
-4. **辨識 SmartArt 造型時有哪些常見問題？**
-   - 常見問題包括不正確的檔案路徑或存取不存在的形狀索引。
-5. **在哪裡可以找到更多關於 Aspose.Cells for .NET 的資源？**
-   - 訪問 [Aspose 文檔](https://reference.aspose.com/cells/net/) 和他們的 [支援論壇](https://forum。aspose.com/c/cells/9).
+**什麼是 Aspose.Cells .NET？**  
+Aspose.Cells for .NET 可讓您以程式設計方式管理 Excel 文件，而無需安裝 Microsoft Office。
+
+**我可以在商業專案中使用 Aspose.Cells 嗎？**  
+是的，但試用期結束後需要購買許可證。
+
+**如何有效率地處理大型 Excel 文件？**  
+透過僅載入必要的數據並使用高效的記憶體管理實踐進行最佳化。
+
+**辨識 SmartArt 造型時有哪些常見問題？**  
+常見問題包括不正確的檔案路徑或存取不存在的形狀索引。
+
+**在哪裡可以找到更多關於 Aspose.Cells for .NET 的資源？**  
+訪問 [Aspose 文檔](https://reference.aspose.com/cells/net/) 和他們的 [支援論壇](https://forum。aspose.com/c/cells/9).
 
 ## 資源
 - **文件:** [Aspose.Cells文檔](https://reference.aspose.com/cells/net/)

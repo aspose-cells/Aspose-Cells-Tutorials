@@ -117,16 +117,21 @@ Jeśli chcesz dowiedzieć się więcej, warto zapoznać się z innymi funkcjami 
 Wypróbuj to rozwiązanie już dziś w swoich projektach i odkryj nowe możliwości w obsłudze plików SpreadsheetML!
 
 ## Sekcja FAQ
-1. **Czym jest plik SpreadsheetML?**
-   - Format pliku opracowany przez firmę Microsoft dla arkuszy kalkulacyjnych opartych na formacie XML, obsługujący wymianę danych między różnymi systemami.
-2. **Czy mogę używać Aspose.Cells z innymi wersjami .NET?**
-   - Tak, obsługuje wiele struktur .NET; zapewnij kompatybilność z Twoim projektem.
-3. **Jak wydajnie obsługiwać duże pliki SpreadsheetML?**
-   - Aby zoptymalizować wydajność, stosuj techniki zarządzania pamięcią i przetwarzaj pliki partiami.
-4. **Jakie są opcje licencjonowania Aspose.Cells?**
-   - Możesz zdecydować się na bezpłatny okres próbny, licencję tymczasową lub zakupić licencję komercyjną, zależnie od swoich potrzeb.
-5. **Gdzie mogę znaleźć dodatkowe materiały, w których dowiem się więcej na temat Aspose.Cells?**
-   - Odwiedzać [Dokumentacja Aspose](https://reference.aspose.com/cells/net/) i ich [forum](https://forum.aspose.com/c/cells/9) o wsparcie.
+
+**Czym jest plik SpreadsheetML?**  
+Format pliku opracowany przez firmę Microsoft dla arkuszy kalkulacyjnych opartych na formacie XML, obsługujący wymianę danych między różnymi systemami.
+
+**Czy mogę używać Aspose.Cells z innymi wersjami .NET?**  
+Tak, obsługuje wiele struktur .NET; zapewnij kompatybilność z Twoim projektem.
+
+**Jak wydajnie obsługiwać duże pliki SpreadsheetML?**  
+Aby zoptymalizować wydajność, stosuj techniki zarządzania pamięcią i przetwarzaj pliki partiami.
+
+**Jakie są opcje licencjonowania Aspose.Cells?**  
+Możesz zdecydować się na bezpłatny okres próbny, licencję tymczasową lub zakupić licencję komercyjną, zależnie od swoich potrzeb.
+
+**Gdzie mogę znaleźć dodatkowe materiały, w których dowiem się więcej na temat Aspose.Cells?**  
+Odwiedzać [Dokumentacja Aspose](https://reference.aspose.com/cells/net/) i ich [forum](https://forum.aspose.com/c/cells/9) o wsparcie.
 
 ## Zasoby
 - **Dokumentacja**: [Aspose Cells .NET Dokumentacja](https://reference.aspose.com/cells/net/)

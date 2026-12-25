@@ -136,20 +136,21 @@ Aspose.Cells 可以與其他企業系統（例如資料庫或 Web 服務）集�
 準備好嘗試了嗎？在您的下一個專案中實施此解決方案，看看它如何簡化您的工作流程！
 
 ## 常見問題部分
-1. **如何一次處理多張影像？**
-   - 迭代 `Pictures` 收集工作表來單獨管理每個影像。
 
-2. **如果找不到我的來源圖片怎麼辦？**
-   - 確保您的工作簿中存在指定的工作表和索引。
+**如何一次處理多張影像？**  
+迭代 `Pictures` 收集工作表來單獨管理每個影像。
 
-3. **此方法可以用於 .NET Core 專案嗎？**
-   - 是的，Aspose.Cells for .NET 同時支援 .NET Framework 和 .NET Core/5+。
+**如果找不到我的來源圖片怎麼辦？**  
+確保您的工作簿中存在指定的工作表和索引。
 
-4. **是否可以複製圖像而不縮放它們？**
-   - 放 `WidthScale` 和 `HeightScale` 如果您希望影像大小不變，請將參數設為 100%。
+**此方法可以用於 .NET Core 專案嗎？**  
+是的，Aspose.Cells for .NET 同時支援 .NET Framework 和 .NET Core/5+。
 
-5. **如何將此功能與其他系統整合？**
-   - Aspose.Cells 可以與 API 或資料庫一起使用來自動執行資料驅動的 Excel 任務。
+**是否可以複製圖像而不縮放它們？**  
+放 `WidthScale` 和 `HeightScale` 如果您希望影像大小不變，請將參數設為 100%。
+
+**如何將此功能與其他系統整合？**  
+Aspose.Cells 可以與 API 或資料庫一起使用來自動執行資料驅動的 Excel 任務。
 
 ## 資源
 - [Aspose.Cells文檔](https://reference.aspose.com/cells/net/)

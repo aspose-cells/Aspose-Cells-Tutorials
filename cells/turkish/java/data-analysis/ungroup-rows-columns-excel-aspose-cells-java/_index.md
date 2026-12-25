@@ -136,20 +136,20 @@ Aspose.Cells'in yeteneklerini daha fazla keşfetmek veya projelerinize daha geli
 
 ## SSS Bölümü
 
-1. **Aspose.Cells for Java'yı diğer programlama dilleriyle birlikte kullanabilir miyim?**
-   - Bu kılavuz Java'ya odaklanırken, Aspose .NET, C++, Python gibi diller için de kütüphaneler sunmaktadır.
+**Aspose.Cells for Java'yı diğer programlama dilleriyle birlikte kullanabilir miyim?**  
+Bu kılavuz Java'ya odaklanırken, Aspose .NET, C++, Python gibi diller için de kütüphaneler sunmaktadır.
 
-2. **Gruplandırma işlemim başarısız olursa ne yapmalıyım?**
-   - Dosya yolunuzu doğrulayın ve dosyaları okumak/yazmak için gerekli izinlere sahip olduğunuzdan emin olun.
+**Gruplandırma işlemim başarısız olursa ne yapmalıyım?**  
+Dosya yolunuzu doğrulayın ve dosyaları okumak/yazmak için gerekli izinlere sahip olduğunuzdan emin olun.
 
-3. **Aspose.Cells büyük Excel dosyalarını nasıl verimli bir şekilde işler?**
-   - Kaynakları daha iyi yönetmek için kütüphanenin sağladığı bellek açısından verimli yöntemleri kullanın.
+**Aspose.Cells büyük Excel dosyalarını nasıl verimli bir şekilde işler?**  
+Kaynakları daha iyi yönetmek için kütüphanenin sağladığı bellek açısından verimli yöntemleri kullanın.
 
-4. **Aynı anda çözebileceğim satır veya sütun sayısında bir sınır var mı?**
-   - API, tanımlanmış aralıklar içinde gruplandırmayı kaldırmayı destekler, ancak performans için her zaman kendi özel veri kümenizle test edin.
+**Aynı anda çözebileceğim satır veya sütun sayısında bir sınır var mı?**  
+API, tanımlanmış aralıklar içinde gruplandırmayı kaldırmayı destekler, ancak performans için her zaman kendi özel veri kümenizle test edin.
 
-5. **Aspose.Cells'in gruplama ve gruplandırmayı kaldırmanın ötesinde gelişmiş özellikleri nelerdir?**
-   - Formül hesaplama, grafik oluşturma ve PDF dönüştürme gibi işlevleri resmi belgeler aracılığıyla keşfedin.
+**Aspose.Cells'in gruplama ve gruplandırmayı kaldırmanın ötesinde gelişmiş özellikleri nelerdir?**  
+Formül hesaplama, grafik oluşturma ve PDF dönüştürme gibi işlevleri resmi belgeler aracılığıyla keşfedin.
 
 ## Kaynaklar
 

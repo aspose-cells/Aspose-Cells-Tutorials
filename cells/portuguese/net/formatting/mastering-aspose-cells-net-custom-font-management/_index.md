@@ -148,16 +148,20 @@ Você aprendeu a definir pastas de fontes personalizadas e a lidar com a substit
 
 ## Seção de perguntas frequentes
 
-1. **E se minhas fontes personalizadas não estiverem carregando?**
-   - Certifique-se de que os diretórios de fontes estejam especificados corretamente e acessíveis.
-2. **Posso substituir várias fontes de uma só vez?**
-   - Sim, use `SetFontSubstitutes` com uma variedade de alternativas.
-3. **Há algum impacto no desempenho ao usar muitas pastas de fontes?**
-   - Minimize o número de diretórios para obter um desempenho ideal.
-4. **Como lidar com problemas de licenciamento durante o desenvolvimento?**
-   - Solicite uma licença temporária para utilizar totalmente os recursos do Aspose.Cells.
-5. **Posso gerenciar fontes em aplicativos que usam somente memória?**
-   - Sim, use `MemoryFontSource` para carregar fontes diretamente da memória.
+**E se minhas fontes personalizadas não estiverem carregando?**  
+Certifique-se de que os diretórios de fontes estejam especificados corretamente e acessíveis.
+
+**Posso substituir várias fontes de uma só vez?**  
+Sim, use `SetFontSubstitutes` com uma variedade de alternativas.
+
+**Há algum impacto no desempenho ao usar muitas pastas de fontes?**  
+Minimize o número de diretórios para obter um desempenho ideal.
+
+**Como lidar com problemas de licenciamento durante o desenvolvimento?**  
+Solicite uma licença temporária para utilizar totalmente os recursos do Aspose.Cells.
+
+**Posso gerenciar fontes em aplicativos que usam somente memória?**  
+Sim, use `MemoryFontSource` para carregar fontes diretamente da memória.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/cells/net/)

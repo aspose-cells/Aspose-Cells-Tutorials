@@ -139,20 +139,20 @@ Trong hướng dẫn này, chúng tôi đã đề cập đến cách mở sổ l
 
 ## Phần Câu hỏi thường gặp
 
-1. **Ưu điểm chính của việc sử dụng Aspose.Cells cho Java là gì?**
-   - Nó cung cấp API toàn diện để thao tác với tệp Excel, hỗ trợ cả định dạng cũ và hiện đại một cách liền mạch.
+**Ưu điểm chính của việc sử dụng Aspose.Cells cho Java là gì?**  
+Nó cung cấp API toàn diện để thao tác với tệp Excel, hỗ trợ cả định dạng cũ và hiện đại một cách liền mạch.
 
-2. **Tôi có thể xử lý tệp Excel mà không cần lưu vào đĩa trước không?**
-   - Có, bạn có thể tải tệp trực tiếp từ các luồng, lý tưởng để xử lý dữ liệu qua mạng hoặc các ứng dụng trong bộ nhớ.
+**Tôi có thể xử lý tệp Excel mà không cần lưu vào đĩa trước không?**  
+Có, bạn có thể tải tệp trực tiếp từ các luồng, lý tưởng để xử lý dữ liệu qua mạng hoặc các ứng dụng trong bộ nhớ.
 
-3. **Một số vấn đề thường gặp khi làm việc với luồng là gì?**
-   - Quên đóng luồng là một lỗi thường gặp có thể dẫn đến rò rỉ tài nguyên.
+**Một số vấn đề thường gặp khi làm việc với luồng là gì?**  
+Quên đóng luồng là một lỗi thường gặp có thể dẫn đến rò rỉ tài nguyên.
 
-4. **Tôi phải xử lý các trường hợp ngoại lệ trong quá trình truyền phát như thế nào?**
-   - Sử dụng try-with-resources hoặc rõ ràng `try-catch-finally` khối để đảm bảo tài nguyên được đóng đúng cách trong trường hợp có lỗi.
+**Tôi phải xử lý các trường hợp ngoại lệ trong quá trình truyền phát như thế nào?**  
+Sử dụng try-with-resources hoặc rõ ràng `try-catch-finally` khối để đảm bảo tài nguyên được đóng đúng cách trong trường hợp có lỗi.
 
-5. **Aspose.Cells Java có phù hợp để xử lý dữ liệu quy mô lớn không?**
-   - Có, khả năng xử lý và quản lý bộ nhớ hiệu quả khiến nó trở nên lý tưởng cho các ứng dụng cấp doanh nghiệp.
+**Aspose.Cells Java có phù hợp để xử lý dữ liệu quy mô lớn không?**  
+Có, khả năng xử lý và quản lý bộ nhớ hiệu quả khiến nó trở nên lý tưởng cho các ứng dụng cấp doanh nghiệp.
 
 ## Tài nguyên
 

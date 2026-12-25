@@ -156,16 +156,21 @@ Nauczyłeś się, jak otwierać plik Excel, konfigurować opcje zapisywania PDF 
 Gotowy, aby wykorzystać te umiejętności w praktyce? Spróbuj wdrożyć rozwiązanie i zobacz, jak usprawnia ono proces zarządzania dokumentami!
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.Cells dla .NET?**
-   - To potężna biblioteka do zarządzania arkuszami kalkulacyjnymi w środowisku .NET, umożliwiająca otwieranie, modyfikowanie i zapisywanie plików programu Excel.
-2. **Jak wybrać strony, które mają zostać zapisane w formacie PDF?**
-   - Użyj `PageIndex` I `PageCount` właściwości `PdfSaveOptions`.
-3. **Czy Aspose.Cells może wydajnie obsługiwać duże pliki Excela?**
-   - Tak, ale optymalizacja wykorzystania zasobów jest kluczowa dla efektywnego radzenia sobie z większymi dokumentami.
-4. **Czy liczba stron, które mogę przekonwertować do formatu PDF, jest ograniczona?**
-   - Biblioteka obsługuje konwersję dowolnego zakresu mieszczącego się w granicach stron dokumentu.
-5. **Jak rozpocząć pracę z Aspose.Cells, jeśli dopiero zaczynam programować w środowisku .NET?**
-   - Zacznij od zainstalowania biblioteki i zapoznania się z jej dokumentacją w celu znalezienia samouczków i przykładów.
+
+**Czym jest Aspose.Cells dla .NET?**  
+To potężna biblioteka do zarządzania arkuszami kalkulacyjnymi w środowisku .NET, umożliwiająca otwieranie, modyfikowanie i zapisywanie plików programu Excel.
+
+**Jak wybrać strony, które mają zostać zapisane w formacie PDF?**  
+Użyj `PageIndex` I `PageCount` właściwości `PdfSaveOptions`.
+
+**Czy Aspose.Cells może wydajnie obsługiwać duże pliki Excela?**  
+Tak, ale optymalizacja wykorzystania zasobów jest kluczowa dla efektywnego radzenia sobie z większymi dokumentami.
+
+**Czy liczba stron, które mogę przekonwertować do formatu PDF, jest ograniczona?**  
+Biblioteka obsługuje konwersję dowolnego zakresu mieszczącego się w granicach stron dokumentu.
+
+**Jak rozpocząć pracę z Aspose.Cells, jeśli dopiero zaczynam programować w środowisku .NET?**  
+Zacznij od zainstalowania biblioteki i zapoznania się z jej dokumentacją w celu znalezienia samouczków i przykładów.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/)

@@ -153,16 +153,21 @@ En este tutorial, exploramos la inicialización de un proveedor de flujo persona
 ¿Listo para implementar esta solución? ¡Prueba a configurar el proveedor de streaming en tu proyecto hoy mismo!
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es un proveedor de transmisión y por qué necesito uno?**
-   - Un proveedor de transmisión administra las rutas de salida de archivos de forma dinámica, lo cual es esencial para las aplicaciones que manejan numerosos archivos.
-2. **¿Cómo puedo solucionar problemas con rutas de archivos que no se crean?**
-   - Verifique los permisos del directorio y asegúrese de que la ruta proporcionada sea la correcta. `FileOutputStream` es válido.
-3. **¿Es necesario cerrar streams manualmente en Java?**
-   - Sí, cerrar transmisiones ayuda a prevenir fugas de recursos y garantiza la integridad de los datos.
-4. **¿Se puede utilizar esta implementación para otros formatos de archivos además de Excel?**
-   - Aspose.Cells maneja específicamente archivos Excel, pero se aplican conceptos similares a otras bibliotecas.
-5. **¿Cómo mejora el rendimiento el uso de un proveedor de transmisión personalizado?**
-   - Optimiza cómo y dónde se guardan los archivos, reduciendo las operaciones de E/S de disco y mejorando la eficiencia.
+
+**¿Qué es un proveedor de transmisión y por qué necesito uno?**  
+Un proveedor de transmisión administra las rutas de salida de archivos de forma dinámica, lo cual es esencial para las aplicaciones que manejan numerosos archivos.
+
+**¿Cómo puedo solucionar problemas con rutas de archivos que no se crean?**  
+Verifique los permisos del directorio y asegúrese de que la ruta proporcionada sea la correcta. `FileOutputStream` es válido.
+
+**¿Es necesario cerrar streams manualmente en Java?**  
+Sí, cerrar transmisiones ayuda a prevenir fugas de recursos y garantiza la integridad de los datos.
+
+**¿Se puede utilizar esta implementación para otros formatos de archivos además de Excel?**  
+Aspose.Cells maneja específicamente archivos Excel, pero se aplican conceptos similares a otras bibliotecas.
+
+**¿Cómo mejora el rendimiento el uso de un proveedor de transmisión personalizado?**  
+Optimiza cómo y dónde se guardan los archivos, reduciendo las operaciones de E/S de disco y mejorando la eficiencia.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/cells/java/)

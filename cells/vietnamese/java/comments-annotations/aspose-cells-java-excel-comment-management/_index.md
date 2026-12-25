@@ -155,13 +155,18 @@ Hướng dẫn này khám phá cách sử dụng Aspose.Cells for Java để qu�
 - Đi sâu hơn vào việc điều chỉnh hiệu suất để xử lý Excel quy mô lớn.
 **Kêu gọi hành động:** Hãy thử triển khai giải pháp này vào dự án Java tiếp theo của bạn và xem nó giúp tăng năng suất như thế nào!
 ## Phần Câu hỏi thường gặp
-1. **Tôi phải xử lý lỗi như thế nào khi tải bảng tính?**
-   - Đảm bảo đường dẫn tệp là chính xác và sử dụng khối try-catch để quản lý ngoại lệ một cách hợp lý.
-2. **Aspose.Cells có thể hoạt động với các tệp Excel trên nền tảng đám mây không?**
-   - Có, bằng cách tích hợp với các giải pháp lưu trữ đám mây như AWS S3 hoặc Azure Blob Storage.
-3. **Tôi phải làm sao nếu muốn xóa toàn bộ bình luận khỏi bảng tính?**
-   - Lặp lại qua `CommentCollection` và sử dụng `removeAt(index)` cho mỗi bình luận.
-4. **Có thể thêm bình luận theo luồng mới theo chương trình được không?**
-   - Có, sử dụng các phương pháp như `addThreadedComment(String cellName, String text)` trên `CommentCollection`.
-5. **Làm thế nào để xử lý hiệu quả các bảng tính lớn?**
-   - Chỉ tải những trang tính cần thiết và tối ưu hóa việc sử dụng bộ nhớ bằng cách xử lý dữ liệu theo từng phần.
+
+**Tôi phải xử lý lỗi như thế nào khi tải bảng tính?**  
+Đảm bảo đường dẫn tệp là chính xác và sử dụng khối try-catch để quản lý ngoại lệ một cách hợp lý.
+
+**Aspose.Cells có thể hoạt động với các tệp Excel trên nền tảng đám mây không?**  
+Có, bằng cách tích hợp với các giải pháp lưu trữ đám mây như AWS S3 hoặc Azure Blob Storage.
+
+**Tôi phải làm sao nếu muốn xóa toàn bộ bình luận khỏi bảng tính?**  
+Lặp lại qua `CommentCollection` và sử dụng `removeAt(index)` cho mỗi bình luận.
+
+**Có thể thêm bình luận theo luồng mới theo chương trình được không?**  
+Có, sử dụng các phương pháp như `addThreadedComment(String cellName, String text)` trên `CommentCollection`.
+
+**Làm thế nào để xử lý hiệu quả các bảng tính lớn?**  
+Chỉ tải những trang tính cần thiết và tối ưu hóa việc sử dụng bộ nhớ bằng cách xử lý dữ liệu theo từng phần.

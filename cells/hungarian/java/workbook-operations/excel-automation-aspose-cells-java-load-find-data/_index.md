@@ -131,20 +131,21 @@ Mostanra már magabiztosan kell tudnod Excel-fájlokat betölteni munkafüzetekb
 **Következő lépések:** Fedezze fel az Aspose.Cells teljes képességeit mélyebbre ásva [dokumentáció](https://reference.aspose.com/cells/java/)Fontolja meg a fejlettebb funkciók kipróbálását az automatizálási eszköztár bővítése érdekében.
 
 ## GYIK szekció (H2)
-1. **Hogyan használhatom az Aspose.Cells-t egy nem Maven projektben?**
-   - Töltsd le a JAR fájlt innen: [Aspose letöltési oldal](https://releases.aspose.com/cells/java/) és manuálisan is beillesztheted az osztályútvonalba.
 
-2. **Mi van, ha a keresési feltételek egyetlen cellában sem egyeznek?**
-   - A `find` A metódus null értéket ad vissza, ha nincs találat. A visszaadott cellaobjektum használata előtt mindig ellenőrizze a null értéket.
+**Hogyan használhatom az Aspose.Cells-t egy nem Maven projektben?**  
+Töltsd le a JAR fájlt innen: [Aspose letöltési oldal](https://releases.aspose.com/cells/java/) és manuálisan is beillesztheted az osztályútvonalba.
 
-3. **Használhatom az Aspose.Cells-t más táblázatformátumokhoz, például XLSX-hez?**
-   - Igen, az Aspose.Cells számos Excel fájlformátumot támogat, beleértve a következőket: `.xls`, `.xlsx`, és még sok más.
+**Mi van, ha a keresési feltételek egyetlen cellában sem egyeznek?**  
+A `find` A metódus null értéket ad vissza, ha nincs találat. A visszaadott cellaobjektum használata előtt mindig ellenőrizze a null értéket.
 
-4. **Hogyan kezelhetek nagy fájlokat hatékonyan az Aspose.Cells segítségével?**
-   - Optimalizálja a memóriahasználatot az adatok darabokban történő feldolgozásával vagy az Aspose streaming API használatával, ha elérhető.
+**Használhatom az Aspose.Cells-t más táblázatformátumokhoz, például XLSX-hez?**  
+Igen, az Aspose.Cells számos Excel fájlformátumot támogat, beleértve a következőket: `.xls`, `.xlsx`, és még sok más.
 
-5. **Milyen hibaelhárítási lépéseket kell tennem, ha hibákba ütközöm a beállítás során?**
-   - Győződjön meg arról, hogy minden függőség helyesen van hozzáadva, az elérési utak pontosak, és a licencek megfelelően vannak konfigurálva.
+**Hogyan kezelhetek nagy fájlokat hatékonyan az Aspose.Cells segítségével?**  
+Optimalizálja a memóriahasználatot az adatok darabokban történő feldolgozásával vagy az Aspose streaming API használatával, ha elérhető.
+
+**Milyen hibaelhárítási lépéseket kell tennem, ha hibákba ütközöm a beállítás során?**  
+Győződjön meg arról, hogy minden függőség helyesen van hozzáadva, az elérési utak pontosak, és a licencek megfelelően vannak konfigurálva.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/java/)

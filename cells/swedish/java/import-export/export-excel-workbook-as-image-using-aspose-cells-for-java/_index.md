@@ -110,16 +110,20 @@ Redo att prova det? Besök [Aspose-dokumentation](https://reference.aspose.com/c
 
 ## FAQ-sektion
 
-1. **Hur konverterar jag bara specifika ark till en bild?**
-   - Använda `WorkbookRender` med valda kalkylblad genom att indexera dem innan rendering.
-2. **Kan Aspose.Cells hantera stora Excel-filer effektivt?**
-   - Ja, men se till att minneshanteringen är optimal och justera eventuellt JVM-inställningarna för bättre prestanda.
-3. **Vilka andra filformat kan jag exportera till förutom TIFF?**
-   - Aspose.Cells stöder flera bildtyper, inklusive PNG, JPEG och BMP.
-4. **Hur felsöker jag renderingsproblem med Aspose.Cells?**
-   - Kontrollera din `ImageOrPrintOptions` konfigurationen och se till att arbetsboken är korrekt laddad innan rendering.
-5. **Är det möjligt att automatisera den här processen för regelbundna rapporteringsbehov?**
-   - Absolut! Schemalägg skript med Aspose.Cells för att exportera rapporter med angivna intervall.
+**Hur konverterar jag bara specifika ark till en bild?**  
+Använda `WorkbookRender` med valda kalkylblad genom att indexera dem innan rendering.
+
+**Kan Aspose.Cells hantera stora Excel-filer effektivt?**  
+Ja, men se till att minneshanteringen är optimal och justera eventuellt JVM-inställningarna för bättre prestanda.
+
+**Vilka andra filformat kan jag exportera till förutom TIFF?**  
+Aspose.Cells stöder flera bildtyper, inklusive PNG, JPEG och BMP.
+
+**Hur felsöker jag renderingsproblem med Aspose.Cells?**  
+Kontrollera din `ImageOrPrintOptions` konfigurationen och se till att arbetsboken är korrekt laddad innan rendering.
+
+**Är det möjligt att automatisera den här processen för regelbundna rapporteringsbehov?**  
+Absolut! Schemalägg skript med Aspose.Cells för att exportera rapporter med angivna intervall.
 
 ## Resurser
 - [Aspose-dokumentation](https://reference.aspose.com/cells/java/)

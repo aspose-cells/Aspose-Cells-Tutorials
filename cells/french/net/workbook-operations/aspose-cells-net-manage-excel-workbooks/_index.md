@@ -130,16 +130,21 @@ Dans ce tutoriel, vous avez appris à créer et gérer des classeurs Excel avec 
 **Prochaines étapes**: Essayez de mettre en œuvre un petit projet qui automatise un aspect de votre flux de travail actuel avec Aspose.Cells pour .NET. Explorez des fonctionnalités supplémentaires comme la création de graphiques ou la validation de données pour élargir votre palette d'outils.
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Cells pour .NET ?**
-   - Il s'agit d'une bibliothèque robuste pour la gestion des fichiers Excel dans les applications .NET, offrant des fonctionnalités telles que la création de classeurs, le calcul de formules et la gestion de feuilles.
-2. **Comment installer Aspose.Cells pour .NET ?**
-   - Utilisez le gestionnaire de packages NuGet ou l’interface de ligne de commande .NET comme démontré précédemment pour l’ajouter à votre projet.
-3. **Puis-je utiliser Aspose.Cells sans acheter de licence ?**
-   - Oui, vous pouvez commencer par un essai gratuit et demander une licence temporaire si nécessaire.
-4. **Comment mettre à jour les références lors de la suppression de lignes/colonnes dans Excel à l'aide d'Aspose.Cells ?**
-   - Utiliser `DeleteOptions` avec le `UpdateReference` propriété définie sur true.
-5. **Où puis-je trouver plus de documentation sur Aspose.Cells pour .NET ?**
-   - Visite [Documentation officielle d'Aspose](https://reference.aspose.com/cells/net/) pour des guides et des exemples complets.
+
+**Qu'est-ce qu'Aspose.Cells pour .NET ?**  
+Il s'agit d'une bibliothèque robuste pour la gestion des fichiers Excel dans les applications .NET, offrant des fonctionnalités telles que la création de classeurs, le calcul de formules et la gestion de feuilles.
+
+**Comment installer Aspose.Cells pour .NET ?**  
+Utilisez le gestionnaire de packages NuGet ou l’interface de ligne de commande .NET comme démontré précédemment pour l’ajouter à votre projet.
+
+**Puis-je utiliser Aspose.Cells sans acheter de licence ?**  
+Oui, vous pouvez commencer par un essai gratuit et demander une licence temporaire si nécessaire.
+
+**Comment mettre à jour les références lors de la suppression de lignes/colonnes dans Excel à l'aide d'Aspose.Cells ?**  
+Utiliser `DeleteOptions` avec le `UpdateReference` propriété définie sur true.
+
+**Où puis-je trouver plus de documentation sur Aspose.Cells pour .NET ?**  
+Visite [Documentation officielle d'Aspose](https://reference.aspose.com/cells/net/) pour des guides et des exemples complets.
 
 ## Ressources
 - **Documentation**: Explorez des guides détaillés sur [Documentation Aspose](https://reference.aspose.com/cells/net/)

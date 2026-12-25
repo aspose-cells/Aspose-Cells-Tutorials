@@ -128,20 +128,21 @@ system.out.println("Glow Color: " + color);
 **後續步驟**：在您的 Excel 檔案中嘗試不同的視覺效果，看看 Aspose.Cells 如何簡化您的工作流程。
 
 ## 常見問題部分
-1. **如何設定 Aspose.Cells for Java？**
-   - 使用 Maven 或 Gradle 依賴項，如上所示，並確保您具有正確的環境設定。
-   
-2. **我可以使用 Aspose.Cells 在 Excel 檔案中讀取除輝光之外的其他視覺效果嗎？**
-   - 是的，Aspose.Cells 支援各種形狀效果，如陰影、反射等。
 
-3. **如果我的 Excel 檔案不包含具有發光效果的形狀呢？**
-   - 程式碼不會拋出錯誤；它根本找不到任何要讀取的屬性。
+**如何設定 Aspose.Cells for Java？**  
+使用 Maven 或 Gradle 依賴項，如上所示，並確保您具有正確的環境設定。
 
-4. **如何有效率地處理大型 Excel 文件？**
-   - 利用 Aspose.Cells 的記憶體優化功能，並考慮以較小的段來處理工作簿（如果可能）。
+**我可以使用 Aspose.Cells 在 Excel 檔案中讀取除輝光之外的其他視覺效果嗎？**  
+是的，Aspose.Cells 支援各種形狀效果，如陰影、反射等。
 
-5. **如果我遇到 Aspose.Cells 問題，我可以在哪裡獲得協助？**
-   - 訪問 [Aspose 支援論壇](https://forum.aspose.com/c/cells/9) 尋求社區專家和 Aspose 員工的指導。
+**如果我的 Excel 檔案不包含具有發光效果的形狀呢？**  
+程式碼不會拋出錯誤；它根本找不到任何要讀取的屬性。
+
+**如何有效率地處理大型 Excel 文件？**  
+利用 Aspose.Cells 的記憶體優化功能，並考慮以較小的段來處理工作簿（如果可能）。
+
+**如果我遇到 Aspose.Cells 問題，我可以在哪裡獲得協助？**  
+訪問 [Aspose 支援論壇](https://forum.aspose.com/c/cells/9) 尋求社區專家和 Aspose 員工的指導。
 
 ## 資源
 - **文件**： [Aspose.Cells Java文檔](https://reference.aspose.com/cells/java/)

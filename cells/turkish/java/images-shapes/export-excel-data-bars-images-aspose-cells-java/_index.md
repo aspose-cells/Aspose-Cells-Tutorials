@@ -181,20 +181,20 @@ Bu eğitimde, Excel veri çubuklarını resim olarak dışa aktarmak için Aspos
 
 ## SSS Bölümü
 
-1. **Farklı bir proje türü için Aspose.Cells'i nasıl kurarım?**
-   - Maven/Gradle kurulum kılavuzlarına bakın ve kendi yapı aracınıza göre ayarlayın.
+**Farklı bir proje türü için Aspose.Cells'i nasıl kurarım?**  
+Maven/Gradle kurulum kılavuzlarına bakın ve kendi yapı aracınıza göre ayarlayın.
 
-2. **Veri çubuklarını PNG dışındaki formatlara aktarabilir miyim?**
-   - Evet, değiştir `ImageOrPrintOptions` JPEG veya BMP gibi desteklenen diğer görüntü türlerini kullanmak için.
+**Veri çubuklarını PNG dışındaki formatlara aktarabilir miyim?**  
+Evet, değiştir `ImageOrPrintOptions` JPEG veya BMP gibi desteklenen diğer görüntü türlerini kullanmak için.
 
-3. **Aspose.Cells çok pahalıysa alternatifler nelerdir?**
-   - Temel Excel düzenleme ihtiyaçlarınız için Apache POI gibi açık kaynaklı kütüphaneleri değerlendirin.
+**Aspose.Cells çok pahalıysa alternatifler nelerdir?**  
+Temel Excel düzenleme ihtiyaçlarınız için Apache POI gibi açık kaynaklı kütüphaneleri değerlendirin.
 
-4. **Veri çubuğu görünürlüğüyle ilgili sorunları nasıl giderebilirim?**
-   - Koşullu biçimlendirme için belirtilen hücre aralığının doğru hizalandığından ve sayısal değerler içerdiğinden emin olun.
+**Veri çubuğu görünürlüğüyle ilgili sorunları nasıl giderebilirim?**  
+Koşullu biçimlendirme için belirtilen hücre aralığının doğru hizalandığından ve sayısal değerler içerdiğinden emin olun.
 
-5. **Birden fazla koşullu biçimlendirme türünü uygulayabilir miyim?**
-   - Kesinlikle, Aspose.Cells aynı hücre veya aralıkta farklı formatların istiflenmesini destekler.
+**Birden fazla koşullu biçimlendirme türünü uygulayabilir miyim?**  
+Kesinlikle, Aspose.Cells aynı hücre veya aralıkta farklı formatların istiflenmesini destekler.
 
 ## Kaynaklar
 

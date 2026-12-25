@@ -131,20 +131,21 @@ Vous avez appris à exporter des propriétés personnalisées d'un fichier Excel
 **Prochaines étapes**: Expérimentez d'autres fonctionnalités d'Aspose.Cells pour étendre les capacités de vos applications Java.
 
 ## Section FAQ
-1. **Quelle est la différence entre les propriétés personnalisées dans Excel et les propriétés standard ?**
-   - Les propriétés personnalisées sont des champs de métadonnées définis par l'utilisateur ajoutés pour des informations spécifiques, tandis que les propriétés standard incluent des détails intégrés tels que l'auteur et le titre.
-   
-2. **Comment puis-je gérer efficacement des fichiers Excel volumineux avec Aspose.Cells ?**
-   - Utilisez des techniques de gestion de la mémoire telles que l’élimination rapide des objets pour éviter une utilisation excessive de la mémoire.
 
-3. **Puis-je exporter des propriétés personnalisées à l’aide d’une version d’essai d’Aspose.Cells ?**
-   - Oui, mais certaines fonctionnalités peuvent être limitées sans appliquer un fichier de licence valide.
+**Quelle est la différence entre les propriétés personnalisées dans Excel et les propriétés standard ?**  
+Les propriétés personnalisées sont des champs de métadonnées définis par l'utilisateur ajoutés pour des informations spécifiques, tandis que les propriétés standard incluent des détails intégrés tels que l'auteur et le titre.
 
-4. **Quels sont les avantages de l’exportation de métadonnées Excel vers PDF ?**
-   - Il fournit un format non modifiable pour le partage et l'archivage des métadonnées, garantissant la cohérence sur différentes plates-formes.
+**Comment puis-je gérer efficacement des fichiers Excel volumineux avec Aspose.Cells ?**  
+Utilisez des techniques de gestion de la mémoire telles que l’élimination rapide des objets pour éviter une utilisation excessive de la mémoire.
 
-5. **Est-il possible d'automatiser ce processus en mode batch ?**
-   - Absolument ! Vous pouvez écrire ces étapes en Java pour gérer plusieurs fichiers par programmation.
+**Puis-je exporter des propriétés personnalisées à l’aide d’une version d’essai d’Aspose.Cells ?**  
+Oui, mais certaines fonctionnalités peuvent être limitées sans appliquer un fichier de licence valide.
+
+**Quels sont les avantages de l’exportation de métadonnées Excel vers PDF ?**  
+Il fournit un format non modifiable pour le partage et l'archivage des métadonnées, garantissant la cohérence sur différentes plates-formes.
+
+**Est-il possible d'automatiser ce processus en mode batch ?**  
+Absolument ! Vous pouvez écrire ces étapes en Java pour gérer plusieurs fichiers par programmation.
 
 ## Ressources
 - [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/java/)

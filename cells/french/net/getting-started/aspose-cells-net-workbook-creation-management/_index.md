@@ -166,16 +166,20 @@ Les prochaines étapes pourraient inclure l’exploration de fonctionnalités av
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Cells ?**
-   - Une bibliothèque .NET pour gérer les fichiers Excel sans avoir besoin d'installer Microsoft Office.
-2. **Comment gérer de grands ensembles de données dans Aspose.Cells ?**
-   - Utilisez les fonctionnalités de streaming et de traitement de blocs disponibles dans la bibliothèque.
-3. **Puis-je modifier des classeurs Excel existants avec Aspose.Cells ?**
-   - Oui, vous pouvez charger et modifier n’importe quel aspect d’un classeur existant par programmation.
-4. **Existe-t-il un support pour différents formats de fichiers Excel ?**
-   - Absolument ! Aspose.Cells prend en charge une large gamme de formats, notamment `.xls`, `.xlsx`, et plus encore.
-5. **Où puis-je trouver une documentation avancée sur Aspose.Cells ?**
-   - Des références et des guides API détaillés sont disponibles [ici](https://reference.aspose.com/cells/net/).
+**Qu'est-ce qu'Aspose.Cells ?**  
+Une bibliothèque .NET pour gérer les fichiers Excel sans avoir besoin d'installer Microsoft Office.
+
+**Comment gérer de grands ensembles de données dans Aspose.Cells ?**  
+Utilisez les fonctionnalités de streaming et de traitement de blocs disponibles dans la bibliothèque.
+
+**Puis-je modifier des classeurs Excel existants avec Aspose.Cells ?**  
+Oui, vous pouvez charger et modifier n’importe quel aspect d’un classeur existant par programmation.
+
+**Existe-t-il un support pour différents formats de fichiers Excel ?**  
+Absolument ! Aspose.Cells prend en charge une large gamme de formats, notamment `.xls`, `.xlsx`, et plus encore.
+
+**Où puis-je trouver une documentation avancée sur Aspose.Cells ?**  
+Des références et des guides API détaillés sont disponibles [ici](https://reference.aspose.com/cells/net/).
 
 ## Ressources
 - **Documentation**:Des détails complets peuvent être trouvés sur le [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/).

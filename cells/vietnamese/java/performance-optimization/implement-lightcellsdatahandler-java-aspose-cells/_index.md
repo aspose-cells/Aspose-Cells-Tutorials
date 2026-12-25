@@ -179,11 +179,21 @@ Trong hướng dẫn này, bạn đã học cách thực hiện `LightCellsDataH
 - Tham gia cộng đồng trên [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9) để chia sẻ hiểu biết hoặc tìm lời khuyên.
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi phải xử lý lỗi trong quá trình xử lý như thế nào?** Triển khai xử lý ngoại lệ xung quanh các khối mã của bạn và tham khảo tài liệu Aspose để biết mã lỗi cụ thể.
-2. **Tôi có thể xử lý tệp Excel từ cơ sở dữ liệu không?** Có, hãy tải tệp xuống bộ nhớ hoặc ổ đĩa trước khi tải tệp đó vào Aspose.Cells.
-3. **Lợi ích của việc sử dụng là gì? `LightCellsDataHandler`?** Nó cho phép xử lý hiệu quả với mức sử dụng bộ nhớ tối thiểu, lý tưởng cho các tập dữ liệu lớn.
-4. **Aspose.Cells có tương thích với tất cả các định dạng Excel không?** Có, nó hỗ trợ nhiều định dạng Excel bao gồm XLS, XLSX, v.v.
-5. **Làm thế nào tôi có thể mở rộng chức năng vượt ra ngoài chức năng đếm tế bào cơ bản?** Khám phá API Aspose.Cells để tận dụng các tính năng nâng cao như tính toán công thức hoặc tạo kiểu.
+
+**Tôi phải xử lý lỗi trong quá trình xử lý như thế nào?**  
+Triển khai xử lý ngoại lệ xung quanh các khối mã của bạn và tham khảo tài liệu Aspose để biết mã lỗi cụ thể.
+
+**Tôi có thể xử lý tệp Excel từ cơ sở dữ liệu không?**  
+Có, hãy tải tệp xuống bộ nhớ hoặc ổ đĩa trước khi tải tệp đó vào Aspose.Cells.
+
+**Lợi ích của việc sử dụng là gì? `LightCellsDataHandler`?**  
+Nó cho phép xử lý hiệu quả với mức sử dụng bộ nhớ tối thiểu, lý tưởng cho các tập dữ liệu lớn.
+
+**Aspose.Cells có tương thích với tất cả các định dạng Excel không?**  
+Có, nó hỗ trợ nhiều định dạng Excel bao gồm XLS, XLSX, v.v.
+
+**Làm thế nào tôi có thể mở rộng chức năng vượt ra ngoài chức năng đếm tế bào cơ bản?**  
+Khám phá API Aspose.Cells để tận dụng các tính năng nâng cao như tính toán công thức hoặc tạo kiểu.
 
 ## Tài nguyên
 - [Tài liệu Java Aspose.Cells](https://reference.aspose.com/cells/java/)

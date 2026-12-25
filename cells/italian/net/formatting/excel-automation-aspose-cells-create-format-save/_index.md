@@ -172,20 +172,20 @@ Per esplorare ulteriormente le funzionalità di Aspose.Cells, prendi in consider
 
 ## Sezione FAQ
 
-1. **Come posso ottenere una licenza temporanea per Aspose.Cells?**
-   Visita il [pagina della licenza temporanea](https://purchase.aspose.com/temporary-license/) per candidarsi.
+**Come posso ottenere una licenza temporanea per Aspose.Cells?**  
+Visita il [pagina della licenza temporanea](https://purchase.aspose.com/temporary-license/) per candidarsi.
 
-2. **Posso usare Aspose.Cells con .NET Core o .NET 5/6?**
-   Sì, Aspose.Cells supporta .NET Standard, rendendolo compatibile con .NET Core e versioni più recenti.
+**Posso usare Aspose.Cells con .NET Core o .NET 5/6?**  
+Sì, Aspose.Cells supporta .NET Standard, rendendolo compatibile con .NET Core e versioni più recenti.
 
-3. **Qual è la differenza tra scale a due e a tre colori nella formattazione condizionale?**
-   Le scale a due colori utilizzano un gradiente tra due colori, mentre le scale a tre colori includono un colore intermedio per rappresentare i valori mediani.
+**Qual è la differenza tra scale a due e a tre colori nella formattazione condizionale?**  
+Le scale a due colori utilizzano un gradiente tra due colori, mentre le scale a tre colori includono un colore intermedio per rappresentare i valori mediani.
 
-4. **Come posso risolvere gli errori durante il salvataggio della cartella di lavoro?**
-   Assicurati che i percorsi dei file siano corretti, controlla le autorizzazioni di scrittura sulla directory di output e verifica che la licenza Aspose.Cells sia valida.
+**Come posso risolvere gli errori durante il salvataggio della cartella di lavoro?**  
+Assicurati che i percorsi dei file siano corretti, controlla le autorizzazioni di scrittura sulla directory di output e verifica che la licenza Aspose.Cells sia valida.
 
-5. **Dove posso trovare supporto dalla community se riscontro problemi con Aspose.Cells?**
-   IL [Forum di Aspose](https://forum.aspose.com/c/cells/9) rappresentano un'ottima risorsa per la risoluzione dei problemi e per i suggerimenti forniti sia dagli sviluppatori che dal team di Aspose.
+**Dove posso trovare supporto dalla community se riscontro problemi con Aspose.Cells?**  
+IL [Forum di Aspose](https://forum.aspose.com/c/cells/9) rappresentano un'ottima risorsa per la risoluzione dei problemi e per i suggerimenti forniti sia dagli sviluppatori che dal team di Aspose.
 
 ## Risorse
 - **Documentazione**: Guide complete e riferimenti API su [Documentazione di Aspose](https://reference.aspose.com/cells/net/)

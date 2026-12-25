@@ -122,16 +122,21 @@ Bu kılavuzu izleyerek, Aspose.Cells for .NET kullanarak bir Excel çalışma sa
 Bu çözümü denemenizi ve Aspose.Cells'in kapsamlı yeteneklerini keşfetmenizi öneririz. İyi kodlamalar!
 
 ## SSS Bölümü
-1. **Aspose.Cells for .NET nedir?**
-   - C# kullanarak Excel dosyalarını programlı olarak düzenlemek için güçlü bir kütüphane.
-2. **Aspose.Cells'i projeme nasıl yüklerim?**
-   - Bağımlılık olarak eklemek için .NET CLI veya Paket Yöneticisini kullanın.
-3. **Lisans satın almadan Aspose.Cells'i kullanabilir miyim?**
-   - Evet, ücretsiz denemeyle başlayın veya genişletilmiş erişim için geçici bir lisans edinin.
-4. **Bu yöntem Excel dosyalarının tüm sürümleriyle uyumlu mudur?**
-   - Evet, Aspose.Cells .xls ve .xlsx dahil olmak üzere çeşitli formatları destekler.
-5. **Dosyayı kaydederken hatalarla karşılaşırsam ne olur?**
-   - Dizin yollarının doğru olduğundan emin olun ve yeterli yazma izinlerini kontrol edin.
+
+**Aspose.Cells for .NET nedir?**  
+C# kullanarak Excel dosyalarını programlı olarak düzenlemek için güçlü bir kütüphane.
+
+**Aspose.Cells'i projeme nasıl yüklerim?**  
+Bağımlılık olarak eklemek için .NET CLI veya Paket Yöneticisini kullanın.
+
+**Lisans satın almadan Aspose.Cells'i kullanabilir miyim?**  
+Evet, ücretsiz denemeyle başlayın veya genişletilmiş erişim için geçici bir lisans edinin.
+
+**Bu yöntem Excel dosyalarının tüm sürümleriyle uyumlu mudur?**  
+Evet, Aspose.Cells .xls ve .xlsx dahil olmak üzere çeşitli formatları destekler.
+
+**Dosyayı kaydederken hatalarla karşılaşırsam ne olur?**  
+Dizin yollarının doğru olduğundan emin olun ve yeterli yazma izinlerini kontrol edin.
 
 ## Kaynaklar
 - **Belgeler:** [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/)

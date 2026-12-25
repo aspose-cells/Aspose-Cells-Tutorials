@@ -125,16 +125,20 @@ tym przewodniku dowiedziałeś się, jak używać Aspose.Cells dla .NET, aby dod
 
 ## Sekcja FAQ
 
-1. **Jak zainstalować Aspose.Cells dla .NET?**
-   - Aby dodać go do projektu, użyj interfejsu wiersza poleceń .NET CLI lub Menedżera pakietów NuGet.
-2. **Czy mogę również modyfikować istniejące arkusze kalkulacyjne?**
-   - Tak, możesz edytować dowolny arkusz kalkulacyjny za pomocą Aspose.Cells.
-3. **Czy korzystanie z Aspose.Cells dla .NET wiąże się z jakimiś kosztami?**
-   - Dostępna jest bezpłatna wersja próbna; warto jednak rozważyć zakup licencji w celu długoterminowego użytkowania.
-4. **Co zrobić, jeśli podczas dodawania arkuszy kalkulacyjnych wystąpią błędy?**
-   - Sprawdź, czy ścieżki do plików są poprawne i czy masz niezbędne uprawnienia do odczytu i zapisu plików.
-5. **Jak wydajnie obsługiwać duże pliki Excela?**
-   - Wykorzystaj funkcje przesyłania strumieniowego udostępniane przez Aspose.Cells i postępuj zgodnie z najlepszymi praktykami .NET dotyczącymi zarządzania pamięcią.
+**Jak zainstalować Aspose.Cells dla .NET?**  
+Aby dodać go do projektu, użyj interfejsu wiersza poleceń .NET CLI lub Menedżera pakietów NuGet.
+
+**Czy mogę również modyfikować istniejące arkusze kalkulacyjne?**  
+Tak, możesz edytować dowolny arkusz kalkulacyjny za pomocą Aspose.Cells.
+
+**Czy korzystanie z Aspose.Cells dla .NET wiąże się z jakimiś kosztami?**  
+Dostępna jest bezpłatna wersja próbna; warto jednak rozważyć zakup licencji w celu długoterminowego użytkowania.
+
+**Co zrobić, jeśli podczas dodawania arkuszy kalkulacyjnych wystąpią błędy?**  
+Sprawdź, czy ścieżki do plików są poprawne i czy masz niezbędne uprawnienia do odczytu i zapisu plików.
+
+**Jak wydajnie obsługiwać duże pliki Excela?**  
+Wykorzystaj funkcje przesyłania strumieniowego udostępniane przez Aspose.Cells i postępuj zgodnie z najlepszymi praktykami .NET dotyczącymi zarządzania pamięcią.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/)

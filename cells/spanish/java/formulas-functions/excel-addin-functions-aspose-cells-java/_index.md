@@ -178,20 +178,20 @@ Explore más funciones que ofrece Aspose.Cells o intégrelo con otros sistemas c
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cuáles son los requisitos previos para utilizar Aspose.Cells?**
-   - Se requiere un entorno Java funcional y conocimientos básicos de operaciones de Excel.
+**¿Cuáles son los requisitos previos para utilizar Aspose.Cells?**  
+Se requiere un entorno Java funcional y conocimientos básicos de operaciones de Excel.
 
-2. **¿Cómo manejo los errores al registrar una función de complemento?**
-   - Asegúrese de que la ruta del archivo sea correcta y que los nombres de las funciones coincidan exactamente con los de su complemento.
+**¿Cómo manejo los errores al registrar una función de complemento?**  
+Asegúrese de que la ruta del archivo sea correcta y que los nombres de las funciones coincidan exactamente con los de su complemento.
 
-3. **¿Puedo utilizar esta función también para proyectos .NET?**
-   - Este tutorial se centra en Aspose.Cells para Java; sin embargo, existe una funcionalidad similar en Aspose.Cells para .NET.
+**¿Puedo utilizar esta función también para proyectos .NET?**  
+Este tutorial se centra en Aspose.Cells para Java; sin embargo, existe una funcionalidad similar en Aspose.Cells para .NET.
 
-4. **¿Dónde puedo encontrar más ejemplos del uso de funciones de Excel en Java?**
-   - El [Documentación de Aspose](https://reference.aspose.com/cells/java/) Ofrece guías detalladas y ejemplos de código.
+**¿Dónde puedo encontrar más ejemplos del uso de funciones de Excel en Java?**  
+El [Documentación de Aspose](https://reference.aspose.com/cells/java/) Ofrece guías detalladas y ejemplos de código.
 
-5. **¿Qué debo hacer si la función no se ejecuta como se esperaba?**
-   - Verifique nuevamente la sintaxis de su fórmula, asegúrese de que el complemento esté cargado correctamente y verifique cualquier dependencia que pueda tener.
+**¿Qué debo hacer si la función no se ejecuta como se esperaba?**  
+Verifique nuevamente la sintaxis de su fórmula, asegúrese de que el complemento esté cargado correctamente y verifique cualquier dependencia que pueda tener.
 
 ## Recursos
 

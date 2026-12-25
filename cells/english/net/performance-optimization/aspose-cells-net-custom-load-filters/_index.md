@@ -187,20 +187,20 @@ Next Steps:
 
 ## FAQ Section
 
-1. **What is Aspose.Cells?**  
-   Aspose.Cells is a library that allows developers to create, manipulate, and convert Excel files programmatically in .NET applications.
+**What is Aspose.Cells?**  
+Aspose.Cells is a library that allows developers to create, manipulate, and convert Excel files programmatically in .NET applications.
 
-2. **How do I apply custom filters to an entire workbook?**  
-   Use the `LoadOptions` class with your defined `CustomLoadFilter`.
+**How do I apply custom filters to an entire workbook?**  
+Use the `LoadOptions` class with your defined `CustomLoadFilter`.
 
-3. **Can I exclude other components like data validation from loading?**  
-   Yes, by adjusting `LoadDataFilterOptions` in your custom filter logic.
+**Can I exclude other components like data validation from loading?**  
+Yes, by adjusting `LoadDataFilterOptions` in your custom filter logic.
 
-4. **What are some common issues when rendering Excel sheets as images?**  
-   Ensure directories exist and handle any exceptions during the rendering process to troubleshoot efficiently.
+**What are some common issues when rendering Excel sheets as images?**  
+Ensure directories exist and handle any exceptions during the rendering process to troubleshoot efficiently.
 
-5. **How can I optimize workbook loading time further?**  
-   Use custom load filters strategically, and manage memory resources diligently.
+**How can I optimize workbook loading time further?**  
+Use custom load filters strategically, and manage memory resources diligently.
 
 ## Resources
 

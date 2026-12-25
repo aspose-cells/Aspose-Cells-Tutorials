@@ -172,16 +172,21 @@ När du arbetar med Aspose.Cells, tänk på följande:
 Den här handledningen visar hur man använder Aspose.Cells för Java för att läsa in Excel-filer, komma åt kalkylblad, skapa PDF-bokmärken och spara arbetsboken som en navigerbar PDF. Dessa steg möjliggör effektiv datahantering och förbättrar användarinteraktion med komplexa kalkylblad. Utforska fler funktioner i Aspose.Cells genom att experimentera ytterligare.
 
 ## FAQ-sektion
-1. **Hur hanterar jag stora Excel-filer?**
-   - Dela upp operationer i mindre uppgifter och använd effektiva minnesmetoder.
-2. **Kan jag anpassa bokmärkens utseende i PDF-filer?**
-   - Justera utseendet via tillgängliga alternativ i `PdfSaveOptions`.
-3. **Är Aspose.Cells Java kompatibelt med alla versioner av Excel?**
-   - Ja, den stöder olika versioner inklusive äldre format som `.xls` och nyare sådana som `.xlsx`.
-4. **Vad händer om jag stöter på fel under PDF-konverteringen?**
-   - Kontrollera om det finns undantag som utlöses av metoder och se till att din biblioteksversion är uppdaterad.
-5. **Hur kan jag få tillgång till Aspose.Cells-support?**
-   - Besök [Asposes supportforum](https://forum.aspose.com/c/cells/9) för hjälp med problem eller frågor.
+
+**Hur hanterar jag stora Excel-filer?**  
+Dela upp operationer i mindre uppgifter och använd effektiva minnesmetoder.
+
+**Kan jag anpassa bokmärkens utseende i PDF-filer?**  
+Justera utseendet via tillgängliga alternativ i `PdfSaveOptions`.
+
+**Är Aspose.Cells Java kompatibelt med alla versioner av Excel?**  
+Ja, den stöder olika versioner inklusive äldre format som `.xls` och nyare sådana som `.xlsx`.
+
+**Vad händer om jag stöter på fel under PDF-konverteringen?**  
+Kontrollera om det finns undantag som utlöses av metoder och se till att din biblioteksversion är uppdaterad.
+
+**Hur kan jag få tillgång till Aspose.Cells-support?**  
+Besök [Asposes supportforum](https://forum.aspose.com/c/cells/9) för hjälp med problem eller frågor.
 
 ## Resurser
 - Dokumentation: [Aspose.Cells Java-referens](https://reference.aspose.com/cells/java/)

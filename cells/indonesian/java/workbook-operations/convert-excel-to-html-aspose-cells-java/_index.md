@@ -144,20 +144,20 @@ Siap untuk mencobanya? Terapkan solusi ini dalam proyek Anda hari ini!
 
 ## GYIK szekció
 
-1. **Untuk apa Aspose.Cells for Java digunakan?**
-   - Ini adalah pustaka untuk memproses berkas Excel, menawarkan fungsionalitas seperti membaca, menulis, dan mengonversinya ke dalam berbagai format termasuk HTML.
+**Untuk apa Aspose.Cells for Java digunakan?**  
+Ini adalah pustaka untuk memproses berkas Excel, menawarkan fungsionalitas seperti membaca, menulis, dan mengonversinya ke dalam berbagai format termasuk HTML.
 
-2. **Bisakah saya mengonversi beberapa lembar kerja sekaligus?**
-   - Ya, dengan mengonfigurasi HtmlSaveOptions, Anda dapat mengelola bagaimana setiap lembar diekspor ke HTML.
+**Bisakah saya mengonversi beberapa lembar kerja sekaligus?**  
+Ya, dengan mengonfigurasi HtmlSaveOptions, Anda dapat mengelola bagaimana setiap lembar diekspor ke HTML.
 
-3. **Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**
-   - Manfaatkan strategi manajemen memori dan pertimbangkan streaming data saat menangani kumpulan data yang besar.
+**Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**  
+Manfaatkan strategi manajemen memori dan pertimbangkan streaming data saat menangani kumpulan data yang besar.
 
-4. **Mi van, ha a konverziós folyamatom sikertelen?**
-   - Pastikan semua jalur berkas sudah benar dan periksa apakah izin sudah memadai. Tinjau log kesalahan untuk masalah tertentu.
+**Mi van, ha a konverziós folyamatom sikertelen?**  
+Pastikan semua jalur berkas sudah benar dan periksa apakah izin sudah memadai. Tinjau log kesalahan untuk masalah tertentu.
 
-5. **Apakah ada cara untuk memberi gaya pada keluaran HTML?**
-   - Ya, gunakan CSS pada berkas HTML Anda atau manipulasi HtmlSaveOptions untuk kontrol lebih besar terhadap tampilan.
+**Apakah ada cara untuk memberi gaya pada keluaran HTML?**  
+Ya, gunakan CSS pada berkas HTML Anda atau manipulasi HtmlSaveOptions untuk kontrol lebih besar terhadap tampilan.
 
 ## Erőforrás
 

@@ -100,16 +100,22 @@ Artık Aspose.Cells for Java kullanarak Excel çalışma kitaplarını CSV dosya
 **Sonraki Adımlar:**
 İşlevselliği artırmak için Aspose.Cells'in veri işleme ve gelişmiş biçimlendirme gibi diğer özelliklerini keşfedin.
 ## SSS Bölümü
-1. **Aspose.Cells ile büyük dosyaları nasıl işlerim?**
-   - Akış API'lerini kullanın ve kaynakları hızlı bir şekilde elden çıkararak bellek kullanımını optimize edin.
-2. **Lisans olmadan Aspose.Cells'i üretim amaçlı kullanabilir miyim?**
-   - Üretim için ticari lisans gereklidir; yetenekleri keşfetmek için öncelikle deneme sürümüyle başlayın.
-3. **Farklı CSV sınırlayıcılarını nasıl kullanırım?**
-   - Yapılandır `TxtSaveOptions` gibi yöntemler kullanarak `setSeparator(';')`.
-4. **Çalışma kitabım formüller içeriyorsa ne olur?**
-   - Aspose.Cells, metin biçiminde kaydederken formül sonuçlarını hesaplayacak ve dışa aktaracaktır.
-5. **Dönüştürme sırasında hücre biçimlendirmesini özelleştirebilir miyim?**
-   - Evet, Aspose.Cells içindeki stil ve veri sunumu için ek seçenekleri keşfedin.
+
+**Aspose.Cells ile büyük dosyaları nasıl işlerim?**  
+Akış API'lerini kullanın ve kaynakları hızlı bir şekilde elden çıkararak bellek kullanımını optimize edin.
+
+**Lisans olmadan Aspose.Cells'i üretim amaçlı kullanabilir miyim?**  
+Üretim için ticari lisans gereklidir; yetenekleri keşfetmek için öncelikle deneme sürümüyle başlayın.
+
+**Farklı CSV sınırlayıcılarını nasıl kullanırım?**  
+Yapılandır `TxtSaveOptions` gibi yöntemler kullanarak `setSeparator(';')`.
+
+**Çalışma kitabım formüller içeriyorsa ne olur?**  
+Aspose.Cells, metin biçiminde kaydederken formül sonuçlarını hesaplayacak ve dışa aktaracaktır.
+
+**Dönüştürme sırasında hücre biçimlendirmesini özelleştirebilir miyim?**  
+Evet, Aspose.Cells içindeki stil ve veri sunumu için ek seçenekleri keşfedin.
+
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/java/)
 - [Aspose.Cells'i indirin](https://releases.aspose.com/cells/java/)

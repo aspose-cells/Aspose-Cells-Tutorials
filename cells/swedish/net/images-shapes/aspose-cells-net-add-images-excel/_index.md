@@ -131,13 +131,18 @@ Genom att följa den här guiden har du lärt dig hur du använder Aspose.Cells 
 - Utforska andra Aspose-bibliotek för omfattande dokumenthanteringslösningar.
 
 ## FAQ-sektion
-1. **Hur installerar jag Aspose.Cells i en Linux-miljö?**
-   - Du kan använda .NET Core för att köra C#-applikationer, inklusive de med Aspose.Cells-paketet.
-2. **Kan jag lägga till flera bilder i ett enda arbetsblad?**
-   - Ja, du kan ringa `worksheet.Pictures.Add` flera gånger för olika bilder och positioner.
-3. **Vilka bildformat stöds av Aspose.Cells?**
-   - Vanliga format som JPEG, PNG, BMP etc. stöds.
-4. **Hur säkerställer jag att min arbetsbok sparas korrekt?**
-   - Kontrollera att sökvägen till utdatakatalogen är korrekt och har skrivbehörighet.
-5. **Kan jag ändra en bilds storlek programmatiskt?**
-   - Ja, använd egenskaper som `picture.WidthScale` och `picture.HeightScale`.
+
+**Hur installerar jag Aspose.Cells i en Linux-miljö?**  
+Du kan använda .NET Core för att köra C#-applikationer, inklusive de med Aspose.Cells-paketet.
+
+**Kan jag lägga till flera bilder i ett enda arbetsblad?**  
+Ja, du kan ringa `worksheet.Pictures.Add` flera gånger för olika bilder och positioner.
+
+**Vilka bildformat stöds av Aspose.Cells?**  
+Vanliga format som JPEG, PNG, BMP etc. stöds.
+
+**Hur säkerställer jag att min arbetsbok sparas korrekt?**  
+Kontrollera att sökvägen till utdatakatalogen är korrekt och har skrivbehörighet.
+
+**Kan jag ändra en bilds storlek programmatiskt?**  
+Ja, använd egenskaper som `picture.WidthScale` och `picture.HeightScale`.

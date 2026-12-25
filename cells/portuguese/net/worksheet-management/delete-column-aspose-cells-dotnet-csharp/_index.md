@@ -141,20 +141,20 @@ Excluir uma coluna de uma planilha do Excel usando o Aspose.Cells em C# é efici
 
 ## Seção de perguntas frequentes
 
-1. **Como aplico uma licença no Aspose.Cells?**
-   - Obtenha uma licença temporária ou completa de [Aspose](https://purchase.aspose.com/buy) e configure-o usando o `License` classe antes de criar a `Workbook` objeto.
+**Como aplico uma licença no Aspose.Cells?**  
+Obtenha uma licença temporária ou completa de [Aspose](https://purchase.aspose.com/buy) e configure-o usando o `License` classe antes de criar a `Workbook` objeto.
 
-2. **Posso excluir várias colunas de uma vez?**
-   - Sim, use o método sobrecarregado `DeleteColumns(startIndex, totalColumns, updateReference)` para remover várias colunas contíguas.
+**Posso excluir várias colunas de uma vez?**  
+Sim, use o método sobrecarregado `DeleteColumns(startIndex, totalColumns, updateReference)` para remover várias colunas contíguas.
 
-3. **O que acontece se o índice da coluna estiver fora do intervalo?**
-   - Aspose.Cells lançará uma exceção; garanta índices válidos antes da exclusão.
+**O que acontece se o índice da coluna estiver fora do intervalo?**  
+Aspose.Cells lançará uma exceção; garanta índices válidos antes da exclusão.
 
-4. **Existe uma maneira de visualizar as alterações antes de salvar?**
-   - Embora as visualizações diretas não estejam disponíveis, você pode usar caminhos de arquivo temporários para salvamentos intermediários e revisá-los manualmente.
+**Existe uma maneira de visualizar as alterações antes de salvar?**  
+Embora as visualizações diretas não estejam disponíveis, você pode usar caminhos de arquivo temporários para salvamentos intermediários e revisá-los manualmente.
 
-5. **Como lidar com arquivos grandes do Excel de forma eficiente?**
-   - Use os recursos de otimização de memória do Aspose e feche todos os fluxos imediatamente após o processamento.
+**Como lidar com arquivos grandes do Excel de forma eficiente?**  
+Use os recursos de otimização de memória do Aspose e feche todos os fluxos imediatamente após o processamento.
 
 ## Recursos
 

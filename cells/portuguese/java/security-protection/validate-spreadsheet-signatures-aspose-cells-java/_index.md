@@ -180,16 +180,20 @@ Para uma exploração mais aprofundada, considere se aprofundar em outras funcio
 
 ## Seção de perguntas frequentes
 
-1. **Posso usar o Aspose.Cells sem uma licença?**
-   - Sim, mas a versão de avaliação tem limitações de funcionalidade e tamanho de arquivo.
-2. **Como lidar com várias assinaturas digitais em uma planilha?**
-   - Use o `DigitalSignatureCollection` para iterar por cada assinatura para validação.
-3. **E se minha assinatura for inválida?**
-   - Investigue mais a fundo verificando os detalhes do certificado ou consultando seu departamento de TI.
-4. **O Aspose.Cells pode validar arquivos do Excel em um servidor?**
-   - Com certeza, ele foi projetado tanto para aplicações desktop quanto para aplicações server-side.
-5. **Há suporte para outros formatos de planilha além do Excel?**
-   - Sim, o Aspose.Cells suporta vários formatos, incluindo XLSX, CSV e mais.
+**Posso usar o Aspose.Cells sem uma licença?**  
+Sim, mas a versão de avaliação tem limitações de funcionalidade e tamanho de arquivo.
+
+**Como lidar com várias assinaturas digitais em uma planilha?**  
+Use o `DigitalSignatureCollection` para iterar por cada assinatura para validação.
+
+**E se minha assinatura for inválida?**  
+Investigue mais a fundo verificando os detalhes do certificado ou consultando seu departamento de TI.
+
+**O Aspose.Cells pode validar arquivos do Excel em um servidor?**  
+Com certeza, ele foi projetado tanto para aplicações desktop quanto para aplicações server-side.
+
+**Há suporte para outros formatos de planilha além do Excel?**  
+Sim, o Aspose.Cells suporta vários formatos, incluindo XLSX, CSV e mais.
 
 ## Recursos
 - [Documentação do Aspose.Cells](https://reference.aspose.com/cells/java/)

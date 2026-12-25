@@ -137,20 +137,20 @@ Hãy thử triển khai tính năng trích xuất này ngay hôm nay và nâng c
 
 ## Phần Câu hỏi thường gặp (H2)
 
-1. **Tôi có thể trích xuất các file khác ngoài .mol bằng Aspose.Cells không?**
-   - Có, bạn có thể trích xuất nhiều loại tệp khác nhau được nhúng dưới dạng đối tượng OLE trong sổ làm việc Excel.
+**Tôi có thể trích xuất các file khác ngoài .mol bằng Aspose.Cells không?**  
+Có, bạn có thể trích xuất nhiều loại tệp khác nhau được nhúng dưới dạng đối tượng OLE trong sổ làm việc Excel.
 
-2. **Nếu bảng tính của tôi chứa nhiều trang tính có đối tượng nhúng thì sao?**
-   - Mã này lặp qua từng trang tính và xử lý tất cả các đối tượng OLE được nhúng.
+**Nếu bảng tính của tôi chứa nhiều trang tính có đối tượng nhúng thì sao?**  
+Mã này lặp qua từng trang tính và xử lý tất cả các đối tượng OLE được nhúng.
 
-3. **Làm thế nào để xử lý các tập tin lớn một cách hiệu quả?**
-   - Xử lý dữ liệu theo từng phần hoặc tối ưu hóa môi trường của bạn để quản lý bộ nhớ tốt hơn.
+**Làm thế nào để xử lý các tập tin lớn một cách hiệu quả?**  
+Xử lý dữ liệu theo từng phần hoặc tối ưu hóa môi trường của bạn để quản lý bộ nhớ tốt hơn.
 
-4. **Aspose.Cells có miễn phí sử dụng không?**
-   - Có bản dùng thử miễn phí, nhưng có thể cần mua giấy phép để tiếp tục sử dụng sau thời gian dùng thử.
+**Aspose.Cells có miễn phí sử dụng không?**  
+Có bản dùng thử miễn phí, nhưng có thể cần mua giấy phép để tiếp tục sử dụng sau thời gian dùng thử.
 
-5. **Phương pháp này có thể tích hợp với các ngôn ngữ lập trình khác không?**
-   - Có, chức năng tương tự có thể đạt được khi sử dụng Aspose.Cells trong môi trường .NET hoặc C++.
+**Phương pháp này có thể tích hợp với các ngôn ngữ lập trình khác không?**  
+Có, chức năng tương tự có thể đạt được khi sử dụng Aspose.Cells trong môi trường .NET hoặc C++.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Java Aspose.Cells](https://reference.aspose.com/cells/java/)

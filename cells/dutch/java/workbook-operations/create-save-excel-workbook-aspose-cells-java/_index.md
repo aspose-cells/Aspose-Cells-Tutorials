@@ -110,16 +110,22 @@ Bij het gebruik van Aspose.Cells is het optimaliseren van de prestaties cruciaal
 Je hebt nu een basiskennis van het maken en opslaan van Excel-werkmappen met Aspose.Cells in Java. Om je vaardigheden verder te verbeteren, kun je extra functies verkennen, zoals formuleberekeningen, het maken van grafieken en stylingopties die beschikbaar zijn in de bibliotheek.
 Volgende stappen kunnen bestaan uit het integreren van deze functionaliteiten in grotere projecten of het verkennen van andere bibliotheken voor uitgebreide oplossingen voor gegevensbeheer.
 ## FAQ-sectie
-1. **Wat is Aspose.Cells voor Java?**
-   - Het is een bibliotheek waarmee u Excel-bestanden kunt bewerken in Java-toepassingen.
-2. **Hoe installeer ik Aspose.Cells met Gradle?**
-   - Voeg de `aspose-cells` afhankelijkheid van uw `build.gradle`.
-3. **Kan ik grafieken maken met Aspose.Cells?**
-   - Ja, het maken en aanpassen van grafieken wordt ondersteund.
-4. **Bestaat er een gratis versie van Aspose.Cells?**
-   - Er is een proeflicentie beschikbaar waarmee u de volledige functies zonder beperkingen kunt testen.
-5. **Hoe ga ik om met fouten bij het opslaan van werkmappen?**
-   - Zorg ervoor dat het pad naar de uitvoermap correct is en dat u schrijfrechten hebt.
+
+**Wat is Aspose.Cells voor Java?**  
+Het is een bibliotheek waarmee u Excel-bestanden kunt bewerken in Java-toepassingen.
+
+**Hoe installeer ik Aspose.Cells met Gradle?**  
+Voeg de `aspose-cells` afhankelijkheid van uw `build.gradle`.
+
+**Kan ik grafieken maken met Aspose.Cells?**  
+Ja, het maken en aanpassen van grafieken wordt ondersteund.
+
+**Bestaat er een gratis versie van Aspose.Cells?**  
+Er is een proeflicentie beschikbaar waarmee u de volledige functies zonder beperkingen kunt testen.
+
+**Hoe ga ik om met fouten bij het opslaan van werkmappen?**  
+Zorg ervoor dat het pad naar de uitvoermap correct is en dat u schrijfrechten hebt.
+
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/cells/java/)
 - [Download](https://releases.aspose.com/cells/java/)

@@ -129,16 +129,21 @@ Excel çalışma kitaplarını verimli bir şekilde işlemek için Java için As
 Daha fazla keşif için Aspose.Cells tarafından sunulan daha gelişmiş işlevlere göz atmayı düşünün.
 
 ## SSS Bölümü
-1. **Java'da Aspose.Cells'i kullanmak için sistem gereksinimleri nelerdir?**
-   - JDK 8 veya üzeri ve IntelliJ IDEA veya Eclipse gibi herhangi bir modern IDE.
-2. **Aspose.Cells for Java'nın ücretsiz deneme sürümünü nasıl edinebilirim?**
-   - Doğrudan şuradan indirin: [Aspose'un sürüm sayfası](https://releases.aspose.com/cells/java/).
-3. **Aspose.Cells büyük Excel dosyalarını verimli bir şekilde yönetebilir mi?**
-   - Evet, ancak bellek kullanımını izlemek ve kod yollarını optimize etmek çok önemlidir.
-4. **Aspose.Cells kullanarak Excel'i hangi formatlara dönüştürebilirim?**
-   - CSV'nin yanı sıra XLSX, PDF, HTML ve daha birçok formatta kaydedebilirsiniz.
-5. **CSV'ye kaydederken boş satır ve sütunları nasıl adreslerim?**
-   - Kullanmak `TxtSaveOptions` ile `setTrimLeadingBlankRowAndColumn(true)` kırpma seçenekleri için.
+
+**Java'da Aspose.Cells'i kullanmak için sistem gereksinimleri nelerdir?**  
+JDK 8 veya üzeri ve IntelliJ IDEA veya Eclipse gibi herhangi bir modern IDE.
+
+**Aspose.Cells for Java'nın ücretsiz deneme sürümünü nasıl edinebilirim?**  
+Doğrudan şuradan indirin: [Aspose'un sürüm sayfası](https://releases.aspose.com/cells/java/).
+
+**Aspose.Cells büyük Excel dosyalarını verimli bir şekilde yönetebilir mi?**  
+Evet, ancak bellek kullanımını izlemek ve kod yollarını optimize etmek çok önemlidir.
+
+**Aspose.Cells kullanarak Excel'i hangi formatlara dönüştürebilirim?**  
+CSV'nin yanı sıra XLSX, PDF, HTML ve daha birçok formatta kaydedebilirsiniz.
+
+**CSV'ye kaydederken boş satır ve sütunları nasıl adreslerim?**  
+Kullanmak `TxtSaveOptions` ile `setTrimLeadingBlankRowAndColumn(true)` kırpma seçenekleri için.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/cells/java/)

@@ -173,20 +173,20 @@ To further explore the capabilities of Aspose.Cells, consider experimenting with
 
 ## FAQ Section
 
-1. **Can I link multiple properties to the same range?**
-   - Yes, you can associate several properties with a single content area within your Excel file.
+**Can I link multiple properties to the same range?**  
+Yes, you can associate several properties with a single content area within your Excel file.
 
-2. **What if my linked range is deleted?**
-   - The property will remain in place but lose its dynamic linkage until re-linked to an existing range.
+**What if my linked range is deleted?**  
+The property will remain in place but lose its dynamic linkage until re-linked to an existing range.
 
-3. **How do I remove a link from a document property?**
-   - Simply set the property's `IsLinkedToContent` attribute to `false`.
+**How do I remove a link from a document property?**  
+Simply set the property's `IsLinkedToContent` attribute to `false`.
 
-4. **Can this be automated for multiple files at once?**
-   - Yes, by iterating over a directory of Excel files and applying the same linking logic.
+**Can this be automated for multiple files at once?**  
+Yes, by iterating over a directory of Excel files and applying the same linking logic.
 
-5. **What are some long-tail keywords related to Aspose.Cells .NET linking properties?**
-   - "Aspose.Cells dynamic document property linkage," "Excel content range property automation with Aspose."
+**What are some long-tail keywords related to Aspose.Cells .NET linking properties?**  
+"Aspose.Cells dynamic document property linkage," "Excel content range property automation with Aspose."
 
 ## Resources
 

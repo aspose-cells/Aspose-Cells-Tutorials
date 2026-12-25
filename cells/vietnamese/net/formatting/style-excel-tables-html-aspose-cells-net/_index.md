@@ -108,16 +108,21 @@ Hướng dẫn này chỉ cho bạn cách sử dụng Aspose.Cells cho .NET đ�
 - Khám phá các chức năng khác như biểu đồ hoặc bảng tổng hợp.
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để thay đổi kiểu bảng cho nhiều ô?**
-   - Sử dụng vòng lặp để lặp lại phạm vi ô mong muốn và áp dụng kiểu theo chương trình.
-2. **Tôi có thể sử dụng Aspose.Cells mà không cần mua giấy phép không?**
-   - Có, bạn có thể dùng thử các tính năng của nó với giấy phép dùng thử tạm thời.
-3. **Aspose.Cells hỗ trợ chuyển đổi những định dạng tệp nào?**
-   - Nó hỗ trợ các định dạng Excel như XLSX, XLS và CSV cùng nhiều định dạng khác.
-4. **Làm thế nào để xử lý hiệu quả các tập dữ liệu lớn trong Aspose.Cells?**
-   - Sử dụng các kỹ thuật quản lý bộ nhớ và tối ưu hóa logic xử lý dữ liệu.
-5. **Tôi có thể tìm thêm tài nguyên về Aspose.Cells ở đâu?**
-   - Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/cells/net/) để có hướng dẫn và ví dụ toàn diện.
+
+**Làm thế nào để thay đổi kiểu bảng cho nhiều ô?**  
+Sử dụng vòng lặp để lặp lại phạm vi ô mong muốn và áp dụng kiểu theo chương trình.
+
+**Tôi có thể sử dụng Aspose.Cells mà không cần mua giấy phép không?**  
+Có, bạn có thể dùng thử các tính năng của nó với giấy phép dùng thử tạm thời.
+
+**Aspose.Cells hỗ trợ chuyển đổi những định dạng tệp nào?**  
+Nó hỗ trợ các định dạng Excel như XLSX, XLS và CSV cùng nhiều định dạng khác.
+
+**Làm thế nào để xử lý hiệu quả các tập dữ liệu lớn trong Aspose.Cells?**  
+Sử dụng các kỹ thuật quản lý bộ nhớ và tối ưu hóa logic xử lý dữ liệu.
+
+**Tôi có thể tìm thêm tài nguyên về Aspose.Cells ở đâu?**  
+Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/cells/net/) để có hướng dẫn và ví dụ toàn diện.
 
 ## Tài nguyên
 - Tài liệu: [Tài liệu tham khảo Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

@@ -171,20 +171,20 @@ Per approfondire ulteriormente, valuta le funzionalità avanzate di Aspose.Cells
 
 ## Sezione FAQ
 
-1. **Qual è la versione minima di Java richiesta per Aspose.Cells?**
-   - Aspose.Cells supporta Java 8 e versioni successive.
+**Qual è la versione minima di Java richiesta per Aspose.Cells?**  
+Aspose.Cells supporta Java 8 e versioni successive.
 
-2. **Posso usare Aspose.Cells per creare file Excel da zero?**
-   - Sì, puoi avviare una nuova `Workbook` oggetto senza caricare un file esistente.
+**Posso usare Aspose.Cells per creare file Excel da zero?**  
+Sì, puoi avviare una nuova `Workbook` oggetto senza caricare un file esistente.
 
-3. **Come posso gestire in modo efficiente file Excel di grandi dimensioni con Aspose.Cells?**
-   - Elaborare i dati in segmenti più piccoli e ottimizzare le impostazioni di memoria per ottenere prestazioni migliori.
+**Come posso gestire in modo efficiente file Excel di grandi dimensioni con Aspose.Cells?**  
+Elaborare i dati in segmenti più piccoli e ottimizzare le impostazioni di memoria per ottenere prestazioni migliori.
 
-4. **Sono supportati diversi formati Excel come .xlsx o .xlsm?**
-   - Sì, Aspose.Cells supporta vari formati Excel tra cui `.xls`, `.xlsx`, E `.xlsm`.
+**Sono supportati diversi formati Excel come .xlsx o .xlsm?**  
+Sì, Aspose.Cells supporta vari formati Excel tra cui `.xls`, `.xlsx`, E `.xlsm`.
 
-5. **Posso eseguire operazioni su più fogli di lavoro contemporaneamente?**
-   - Sebbene le operazioni multi-foglio dirette non siano disponibili, l'iterazione attraverso il `WorksheetCollection` consente l'elaborazione in batch.
+**Posso eseguire operazioni su più fogli di lavoro contemporaneamente?**  
+Sebbene le operazioni multi-foglio dirette non siano disponibili, l'iterazione attraverso il `WorksheetCollection` consente l'elaborazione in batch.
 
 ## Risorse
 

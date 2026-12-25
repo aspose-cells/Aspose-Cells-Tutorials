@@ -108,16 +108,21 @@ Bạn đã thành thạo việc chuyển đổi các tệp Excel sang định d�
 Sẵn sàng nâng cao khả năng của ứng dụng? Hãy thử triển khai giải pháp này vào dự án tiếp theo của bạn!
 
 ## Phần Câu hỏi thường gặp
-1. **Định dạng MHT là gì và tại sao lại sử dụng định dạng này?**
-   - MHT (MIME HTML) kết hợp tất cả tài nguyên của một trang web thành một tệp duy nhất để dễ dàng chia sẻ và xem ngoại tuyến.
-2. **Tôi có thể chuyển đổi tệp Excel sang các định dạng khác bằng Aspose.Cells không?**
-   - Có! Aspose.Cells hỗ trợ nhiều định dạng khác nhau như PDF, CSV, v.v.
-3. **Có giới hạn nào về kích thước tệp Excel mà tôi có thể chuyển đổi không?**
-   - Mặc dù Aspose.Cells xử lý các tệp lớn một cách hiệu quả, hiệu suất có thể thay đổi tùy theo tài nguyên hệ thống.
-4. **Tôi phải xử lý hình ảnh trong chuyển đổi MHT như thế nào?**
-   - Hình ảnh được nhúng tự động vào tệp MHT, giữ nguyên chất lượng gốc.
-5. **Tôi phải làm gì nếu chuyển đổi của tôi không thành công?**
-   - Kiểm tra thông báo lỗi để biết chi tiết, đảm bảo đường dẫn và giấy phép chính xác và tham khảo diễn đàn hỗ trợ của Aspose để được trợ giúp.
+
+**Định dạng MHT là gì và tại sao lại sử dụng định dạng này?**  
+MHT (MIME HTML) kết hợp tất cả tài nguyên của một trang web thành một tệp duy nhất để dễ dàng chia sẻ và xem ngoại tuyến.
+
+**Tôi có thể chuyển đổi tệp Excel sang các định dạng khác bằng Aspose.Cells không?**  
+Có! Aspose.Cells hỗ trợ nhiều định dạng khác nhau như PDF, CSV, v.v.
+
+**Có giới hạn nào về kích thước tệp Excel mà tôi có thể chuyển đổi không?**  
+Mặc dù Aspose.Cells xử lý các tệp lớn một cách hiệu quả, hiệu suất có thể thay đổi tùy theo tài nguyên hệ thống.
+
+**Tôi phải xử lý hình ảnh trong chuyển đổi MHT như thế nào?**  
+Hình ảnh được nhúng tự động vào tệp MHT, giữ nguyên chất lượng gốc.
+
+**Tôi phải làm gì nếu chuyển đổi của tôi không thành công?**  
+Kiểm tra thông báo lỗi để biết chi tiết, đảm bảo đường dẫn và giấy phép chính xác và tham khảo diễn đàn hỗ trợ của Aspose để được trợ giúp.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/)

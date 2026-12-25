@@ -149,20 +149,20 @@ Você aprendeu a criar e estilizar intervalos, copiar dados e salvar pastas de t
 
 ## Seção de perguntas frequentes
 
-1. **Como obtenho uma licença temporária para o Aspose.Cells?**
-   - Visite o [Página de Licença Temporária](https://purchase.aspose.com/temporary-license/) para aplicar.
+**Como obtenho uma licença temporária para o Aspose.Cells?**  
+Visite o [Página de Licença Temporária](https://purchase.aspose.com/temporary-license/) para aplicar.
 
-2. **Posso usar o Aspose.Cells com outras linguagens de programação?**
-   - Sim, está disponível para .NET e C++. Consulte a documentação.
+**Posso usar o Aspose.Cells com outras linguagens de programação?**  
+Sim, está disponível para .NET e C++. Consulte a documentação.
 
-3. **E se meus estilos não forem aplicados corretamente?**
-   - Garantir `StyleFlag` as configurações correspondem às suas opções de estilo.
+**E se meus estilos não forem aplicados corretamente?**  
+Garantir `StyleFlag` as configurações correspondem às suas opções de estilo.
 
-4. **É possível copiar intervalos com formatação em Java?**
-   - Sim, o `copyData()` O método copia dados e formatação por padrão.
+**É possível copiar intervalos com formatação em Java?**  
+Sim, o `copyData()` O método copia dados e formatação por padrão.
 
-5. **Como soluciono problemas de desempenho?**
-   - Revise as práticas de gerenciamento de memória e considere APIs de streaming para arquivos grandes.
+**Como soluciono problemas de desempenho?**  
+Revise as práticas de gerenciamento de memória e considere APIs de streaming para arquivos grandes.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/cells/java/)

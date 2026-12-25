@@ -125,16 +125,21 @@ Hai imparato ad applicare la formattazione condizionale con bordi tratteggiati i
 - Sperimenta diversi stili e colori di bordi per i tuoi progetti.
 
 ## Sezione FAQ
-1. **Che cosa è Aspose.Cells?**
-   - Una libreria che consente agli sviluppatori di creare, manipolare e formattare file Excel a livello di programmazione.
-2. **Come faccio a installare Aspose.Cells per .NET?**
-   - Utilizzare la CLI .NET o la console di Gestione pacchetti come mostrato sopra.
-3. **Posso applicare più condizioni in un singolo intervallo?**
-   - Sì, è possibile aggiungere più formati condizionali in aree diverse all'interno dello stesso foglio.
-4. **Quali sono i problemi più comuni con la formattazione condizionale?**
-   - Intervalli errati e condizioni non configurate correttamente sono frequenti. Ricontrolla queste impostazioni.
-5. **In che modo Aspose.Cells gestisce set di dati di grandi dimensioni?**
-   - Progettato per una gestione efficiente della memoria, ma monitora le prestazioni con dati estesi.
+
+**Che cosa è Aspose.Cells?**  
+Una libreria che consente agli sviluppatori di creare, manipolare e formattare file Excel a livello di programmazione.
+
+**Come faccio a installare Aspose.Cells per .NET?**  
+Utilizzare la CLI .NET o la console di Gestione pacchetti come mostrato sopra.
+
+**Posso applicare più condizioni in un singolo intervallo?**  
+Sì, è possibile aggiungere più formati condizionali in aree diverse all'interno dello stesso foglio.
+
+**Quali sono i problemi più comuni con la formattazione condizionale?**  
+Intervalli errati e condizioni non configurate correttamente sono frequenti. Ricontrolla queste impostazioni.
+
+**In che modo Aspose.Cells gestisce set di dati di grandi dimensioni?**  
+Progettato per una gestione efficiente della memoria, ma monitora le prestazioni con dati estesi.
 
 ## Risorse
 - **Documentazione**: [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/net/)

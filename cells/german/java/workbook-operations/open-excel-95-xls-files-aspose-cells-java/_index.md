@@ -147,16 +147,21 @@ Das Öffnen von Excel 95/5.0 XLS-Dateien mit Aspose.Cells Java ist unkompliziert
 **Handlungsaufforderung:** Versuchen Sie noch heute, diese Lösung zu implementieren, um das volle Potenzial der Verarbeitung älterer Excel-Dateien in Ihren Java-Anwendungen auszuschöpfen!
 
 ## FAQ-Bereich
-1. **Kann ich Aspose.Cells mit anderen Dateiformaten verwenden?**
-   - Ja, Aspose.Cells unterstützt eine Vielzahl von Dateiformaten, darunter XLSX, CSV und mehr.
-2. **Welche häufigen Probleme treten beim Öffnen von XLS-Dateien auf?**
-   - Pfadfehler oder fehlende Abhängigkeiten können zu Fehlern beim Laden von Dateien führen.
-3. **Gibt es Leistungseinbußen bei der Verwendung von Aspose.Cells für große Datensätze?**
-   - Obwohl Aspose.Cells auf Leistung optimiert ist, sollten Sie bei sehr großen Datensätzen die Stapelverarbeitung in Betracht ziehen, um die Ressourcennutzung effektiv zu verwalten.
-4. **Wie gehe ich mit Ausnahmen beim Öffnen einer Excel-Datei um?**
-   - Verwenden Sie Try-Catch-Blöcke um Ihren Code, um mögliche Fehler bei Dateivorgängen ordnungsgemäß zu behandeln.
-5. **Wo finde ich weitere Dokumentation zu den Funktionen von Aspose.Cells?**
-   - Eine ausführliche Dokumentation finden Sie unter [Aspose-Dokumentation](https://reference.aspose.com/cells/java/).
+
+**Kann ich Aspose.Cells mit anderen Dateiformaten verwenden?**  
+Ja, Aspose.Cells unterstützt eine Vielzahl von Dateiformaten, darunter XLSX, CSV und mehr.
+
+**Welche häufigen Probleme treten beim Öffnen von XLS-Dateien auf?**  
+Pfadfehler oder fehlende Abhängigkeiten können zu Fehlern beim Laden von Dateien führen.
+
+**Gibt es Leistungseinbußen bei der Verwendung von Aspose.Cells für große Datensätze?**  
+Obwohl Aspose.Cells auf Leistung optimiert ist, sollten Sie bei sehr großen Datensätzen die Stapelverarbeitung in Betracht ziehen, um die Ressourcennutzung effektiv zu verwalten.
+
+**Wie gehe ich mit Ausnahmen beim Öffnen einer Excel-Datei um?**  
+Verwenden Sie Try-Catch-Blöcke um Ihren Code, um mögliche Fehler bei Dateivorgängen ordnungsgemäß zu behandeln.
+
+**Wo finde ich weitere Dokumentation zu den Funktionen von Aspose.Cells?**  
+Eine ausführliche Dokumentation finden Sie unter [Aspose-Dokumentation](https://reference.aspose.com/cells/java/).
 
 ## Ressourcen
 - **Dokumentation**: Entdecken Sie umfassende Anleitungen und API-Referenzen [Hier](https://reference.aspose.com/cells/java/).

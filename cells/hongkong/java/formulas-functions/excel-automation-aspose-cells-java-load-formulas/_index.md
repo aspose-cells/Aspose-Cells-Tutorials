@@ -144,16 +144,21 @@ workbook.save(outDir + "/SSharedFormula_out.xlsx", SaveFormat.XLSX);
 準備好將這些技能付諸實踐了嗎？在您的專案中實施此解決方案並體驗 Excel 自動化的強大功能！
 
 ## 常見問題部分
-1. **什麼是 Aspose.Cells for Java？**
-   - 一個強大的函式庫，支援在 Java 應用程式中以程式設計方式操作 Excel 檔案。
-2. **如何使用 Maven 或 Gradle 安裝 Aspose.Cells？**
-   - 有關依賴項配置，請參閱上面的設定部分。
-3. **共享公式可以應用於任何範圍大小嗎？**
-   - 是的，但請確保您的系統資源足以滿足大範圍的需求。
-4. **Aspose.Cells 支援哪些檔案格式？**
-   - 支援多種 Excel 格式，包括 XLSX、CSV 等。
-5. **在哪裡可以找到有關 Aspose.Cells 的更多文件？**
-   - 訪問 [Aspose 文檔](https://reference.aspose.com/cells/java/) 以獲得全面的指南和 API 參考。
+
+**什麼是 Aspose.Cells for Java？**  
+一個強大的函式庫，支援在 Java 應用程式中以程式設計方式操作 Excel 檔案。
+
+**如何使用 Maven 或 Gradle 安裝 Aspose.Cells？**  
+有關依賴項配置，請參閱上面的設定部分。
+
+**共享公式可以應用於任何範圍大小嗎？**  
+是的，但請確保您的系統資源足以滿足大範圍的需求。
+
+**Aspose.Cells 支援哪些檔案格式？**  
+支援多種 Excel 格式，包括 XLSX、CSV 等。
+
+**在哪裡可以找到有關 Aspose.Cells 的更多文件？**  
+訪問 [Aspose 文檔](https://reference.aspose.com/cells/java/) 以獲得全面的指南和 API 參考。
 
 ## 資源
 - **文件:** [Aspose.Cells Java參考](https://reference.aspose.com/cells/java/)

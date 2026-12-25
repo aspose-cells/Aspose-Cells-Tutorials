@@ -123,16 +123,21 @@ Esplora altre funzionalità di Aspose.Cells, come la creazione o la modifica di 
 Pronti ad approfondire? Provate a implementare questa soluzione nei vostri progetti!
 
 ## Sezione FAQ
-1. **Come posso gestire più fogli di lavoro per i commenti concatenati?**
-   - Passa attraverso ogni foglio di lavoro utilizzando `workbook.getWorksheets().forEach()` e applicare la stessa logica.
-2. **Aspose.Cells può gestire file Excel diversi da .xlsx?**
-   - Sì, supporta vari formati tra cui `.xls`, `.xlsm`e altro ancora.
-3. **Cosa succede se riscontro degli errori durante la lettura dei commenti?**
-   - Assicurati che i percorsi dei file siano corretti e di disporre delle autorizzazioni necessarie per leggere i file.
-4. **Come posso aggiornare o eliminare un commento concatenato utilizzando Aspose.Cells?**
-   - Utilizzo `worksheet.getComments().add()` per aggiornamenti e `worksheet.getComments().removeAt(index)` per le eliminazioni.
-5. **Oltre a Java, sono supportati anche altri linguaggi di programmazione?**
-   - Sì, Aspose.Cells è disponibile in C#, .NET, Python e altri.
+
+**Come posso gestire più fogli di lavoro per i commenti concatenati?**  
+Passa attraverso ogni foglio di lavoro utilizzando `workbook.getWorksheets().forEach()` e applicare la stessa logica.
+
+**Aspose.Cells può gestire file Excel diversi da .xlsx?**  
+Sì, supporta vari formati tra cui `.xls`, `.xlsm`e altro ancora.
+
+**Cosa succede se riscontro degli errori durante la lettura dei commenti?**  
+Assicurati che i percorsi dei file siano corretti e di disporre delle autorizzazioni necessarie per leggere i file.
+
+**Come posso aggiornare o eliminare un commento concatenato utilizzando Aspose.Cells?**  
+Utilizzo `worksheet.getComments().add()` per aggiornamenti e `worksheet.getComments().removeAt(index)` per le eliminazioni.
+
+**Oltre a Java, sono supportati anche altri linguaggi di programmazione?**  
+Sì, Aspose.Cells è disponibile in C#, .NET, Python e altri.
 
 ## Risorse
 - [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/java/)

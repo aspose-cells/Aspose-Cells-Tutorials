@@ -166,16 +166,20 @@ workbook.Save(outputDir + "/ScalingFactor_out.xls");
 
 ## FAQ 섹션
 
-1. **Aspose.Cells란 무엇인가요?**
-   - Microsoft Office를 설치하지 않고도 Excel 파일을 관리할 수 있는 .NET 라이브러리입니다.
-2. **Aspose.Cells에서 대용량 데이터 세트를 어떻게 처리하나요?**
-   - 라이브러리 내에서 제공되는 스트리밍 및 청크 처리 기능을 활용합니다.
-3. **Aspose.Cells를 사용하여 기존 Excel 통합 문서를 편집할 수 있나요?**
-   - 네, 기존 통합 문서의 모든 측면을 프로그래밍 방식으로 로드하고 수정할 수 있습니다.
-4. **다양한 Excel 파일 형식을 지원합니까?**
-   - 물론입니다! Aspose.Cells는 다음을 포함한 다양한 형식을 지원합니다. `.xls`, `.xlsx`, 그리고 더 많은 것들.
-5. **Aspose.Cells에 대한 고급 문서는 어디에서 찾을 수 있나요?**
-   - 자세한 API 참조 및 가이드를 사용할 수 있습니다. [여기](https://reference.aspose.com/cells/net/).
+**Aspose.Cells란 무엇인가요?**  
+Microsoft Office를 설치하지 않고도 Excel 파일을 관리할 수 있는 .NET 라이브러리입니다.
+
+**Aspose.Cells에서 대용량 데이터 세트를 어떻게 처리하나요?**  
+라이브러리 내에서 제공되는 스트리밍 및 청크 처리 기능을 활용합니다.
+
+**Aspose.Cells를 사용하여 기존 Excel 통합 문서를 편집할 수 있나요?**  
+네, 기존 통합 문서의 모든 측면을 프로그래밍 방식으로 로드하고 수정할 수 있습니다.
+
+**다양한 Excel 파일 형식을 지원합니까?**  
+물론입니다! Aspose.Cells는 다음을 포함한 다양한 형식을 지원합니다. `.xls`, `.xlsx`, 그리고 더 많은 것들.
+
+**Aspose.Cells에 대한 고급 문서는 어디에서 찾을 수 있나요?**  
+자세한 API 참조 및 가이드를 사용할 수 있습니다. [여기](https://reference.aspose.com/cells/net/).
 
 ## 자원
 - **선적 서류 비치**: 자세한 내용은 다음에서 확인할 수 있습니다. [Aspose.Cells 문서](https://reference.aspose.com/cells/net/).

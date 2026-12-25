@@ -177,20 +177,20 @@ Aspose.Cells 可用于各种场景：
 
 ## 常见问题解答部分
 
-1. **Aspose.Cells for Java 用于什么？**  
-   它是一个用于在 Java 应用程序中以编程方式创建、编辑和转换 Excel 文件的库。
+**Aspose.Cells for Java 用于什么？**  
+它是一个用于在 Java 应用程序中以编程方式创建、编辑和转换 Excel 文件的库。
 
-2. **如何使用 Aspose.Cells 向 Excel 工作表添加不同的形状？**  
-   使用类似方法 `addTextBox()`， `addChart()`， 或者 `addPicture()` 在工作表的形状集合上。
+**如何使用 Aspose.Cells 向 Excel 工作表添加不同的形状？**  
+使用类似方法 `addTextBox()`， `addChart()`， 或者 `addPicture()` 在工作表的形状集合上。
 
-3. **我可以使用 Aspose.Cells 处理大型 Excel 文件吗？**  
-   是的，但为了获得最佳性能，请有效管理内存并考虑分块处理。
+**我可以使用 Aspose.Cells 处理大型 Excel 文件吗？**  
+是的，但为了获得最佳性能，请有效管理内存并考虑分块处理。
 
-4. **如果我遇到 Aspose.Cells 问题，可以获得支持吗？**  
-   当然！访问 [Aspose 论坛](https://forum.aspose.com/c/cells/9) 寻求社区帮助或联系他们的支持团队。
+**如果我遇到 Aspose.Cells 问题，可以获得支持吗？**  
+当然！访问 [Aspose 论坛](https://forum.aspose.com/c/cells/9) 寻求社区帮助或联系他们的支持团队。
 
-5. **Aspose.Cells 在企业应用程序中有哪些常见用途？**  
-   它通常用于需要 Excel 文件操作的报告生成、数据分析和系统集成。
+**Aspose.Cells 在企业应用程序中有哪些常见用途？**  
+它通常用于需要 Excel 文件操作的报告生成、数据分析和系统集成。
 
 ## 资源
 - [Aspose.Cells文档](https://reference.aspose.com/cells/java/)

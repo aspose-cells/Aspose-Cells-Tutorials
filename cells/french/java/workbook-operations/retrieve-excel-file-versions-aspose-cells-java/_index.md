@@ -212,9 +212,11 @@ Prêt à implémenter cette solution dans vos projets ? Essayez-la dès aujourd
 
 ## Section FAQ
 
-1. **Comment gérer les erreurs lors de la récupération des versions de fichiers Excel ?**
-   - Assurez une gestion appropriée des exceptions autour du code qui accède aux propriétés du classeur.
-2. **Aspose.Cells pour Java peut-il récupérer des informations à partir de fichiers protégés par mot de passe ?**
-   - Oui, vous pouvez utiliser `Workbook` avec un `LoadOptions` objet pour spécifier les mots de passe.
-3. **Quels sont les pièges courants lorsque l’on travaille avec différentes versions d’Excel ?**
-   - Soyez conscient des différences dans les spécifications de format de fichier entre les versions, telles que la gestion des projets VBA ou des macros.
+**Comment gérer les erreurs lors de la récupération des versions de fichiers Excel ?**  
+Assurez une gestion appropriée des exceptions autour du code qui accède aux propriétés du classeur.
+
+**Aspose.Cells pour Java peut-il récupérer des informations à partir de fichiers protégés par mot de passe ?**  
+Oui, vous pouvez utiliser `Workbook` avec un `LoadOptions` objet pour spécifier les mots de passe.
+
+**Quels sont les pièges courants lorsque l’on travaille avec différentes versions d’Excel ?**  
+Soyez conscient des différences dans les spécifications de format de fichier entre les versions, telles que la gestion des projets VBA ou des macros.

@@ -119,16 +119,20 @@ Als u dit verder wilt onderzoeken, kunt u experimenteren met andere conversiefor
 
 ## FAQ-sectie
 
-1. **Wat is het verschil tussen XPS en PDF?**
-   - Beide formaten hebben een vaste lay-out, maar XPS is ontwikkeld door Microsoft en PDF door Adobe.
-2. **Kan ik meerdere werkbladen in een Excel-bestand naar één XPS-document converteren?**
-   - Ja, Aspose.Cells verwerkt alle werkmapbladen tijdens de conversie.
-3. **Hoe zorg ik ervoor dat de geconverteerde XPS de opmaak van Excel behoudt?**
-   - Aspose.Cells is zo ontworpen dat de meeste opmaakkenmerken behouden blijven tijdens de conversie.
-4. **Is er een manier om meerdere bestanden tegelijk te converteren?**
-   - Implementeer een lus in uw Java-toepassing om meerdere bestanden sequentieel te verwerken.
-5. **Kan ik deze methode gebruiken voor grote datasets zonder prestatieproblemen?**
-   - Ja, door het geheugengebruik te optimaliseren en efficiënte gegevensverwerkingspraktijken te gebruiken, kunt u prestatieproblemen verminderen.
+**Wat is het verschil tussen XPS en PDF?**  
+Beide formaten hebben een vaste lay-out, maar XPS is ontwikkeld door Microsoft en PDF door Adobe.
+
+**Kan ik meerdere werkbladen in een Excel-bestand naar één XPS-document converteren?**  
+Ja, Aspose.Cells verwerkt alle werkmapbladen tijdens de conversie.
+
+**Hoe zorg ik ervoor dat de geconverteerde XPS de opmaak van Excel behoudt?**  
+Aspose.Cells is zo ontworpen dat de meeste opmaakkenmerken behouden blijven tijdens de conversie.
+
+**Is er een manier om meerdere bestanden tegelijk te converteren?**  
+Implementeer een lus in uw Java-toepassing om meerdere bestanden sequentieel te verwerken.
+
+**Kan ik deze methode gebruiken voor grote datasets zonder prestatieproblemen?**  
+Ja, door het geheugengebruik te optimaliseren en efficiënte gegevensverwerkingspraktijken te gebruiken, kunt u prestatieproblemen verminderen.
 
 ## Bronnen
 - [Aspose.Cells-documentatie](https://reference.aspose.com/cells/java/)

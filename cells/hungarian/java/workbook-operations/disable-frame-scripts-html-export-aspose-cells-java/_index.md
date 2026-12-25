@@ -129,16 +129,21 @@ Az útmutató követésével megtanultad, hogyan tilthatod le hatékonyan a kere
 Fedezze fel az Aspose.Cells további funkcióit a következő ellenőrzéssel: [hivatalos dokumentáció](https://reference.aspose.com/cells/java/) vagy különböző munkafüzet-manipulációkkal kísérletezik.
 
 ## GYIK szekció
-1. **Mik azok a keretszkriptek?**
-   - keretszkriptek HTML fájlokba ágyazott JavaScript kódszegmensek, amelyek böngészőbe töltve különféle funkciókat hajthatnak végre.
-2. **Továbbra is módosíthatom a munkafüzeteket a szkriptexportálás letiltása után?**
-   - Igen, a munkafüzet-kezelés független a szkript exportálási beállításaitól.
-3. **Meg kell vásárolnom az Aspose.Cells-t az összes funkcióhoz?**
-   - Bár számos funkció elérhető próbaverzióban, egyes speciális funkciókhoz licenc szükséges.
-4. **Alkalmas az Aspose.Cells nagy adathalmazokhoz?**
-   - Abszolút. Megfelelő erőforrás-gazdálkodási gyakorlatokkal hatékonyan kezeli a nagy munkafüzeteket.
-5. **Hol kaphatok támogatást, ha problémákba ütközöm?**
-   - Látogassa meg a [Aspose fórum](https://forum.aspose.com/c/cells/9) közösségi és szakmai támogatásért.
+
+**Mik azok a keretszkriptek?**  
+keretszkriptek HTML fájlokba ágyazott JavaScript kódszegmensek, amelyek böngészőbe töltve különféle funkciókat hajthatnak végre.
+
+**Továbbra is módosíthatom a munkafüzeteket a szkriptexportálás letiltása után?**  
+Igen, a munkafüzet-kezelés független a szkript exportálási beállításaitól.
+
+**Meg kell vásárolnom az Aspose.Cells-t az összes funkcióhoz?**  
+Bár számos funkció elérhető próbaverzióban, egyes speciális funkciókhoz licenc szükséges.
+
+**Alkalmas az Aspose.Cells nagy adathalmazokhoz?**  
+Abszolút. Megfelelő erőforrás-gazdálkodási gyakorlatokkal hatékonyan kezeli a nagy munkafüzeteket.
+
+**Hol kaphatok támogatást, ha problémákba ütközöm?**  
+Látogassa meg a [Aspose fórum](https://forum.aspose.com/c/cells/9) közösségi és szakmai támogatásért.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells Java referencia](https://reference.aspose.com/cells/java/)

@@ -232,20 +232,20 @@ Redo att ta dina datavisualiseringsfärdigheter till nästa nivå? Fördjupa dig
 
 ## FAQ-sektion
 
-1. **Vad används Aspose.Cells till?**
-   - Det är ett bibliotek för att hantera Excel-filer programmatiskt, vilket gör att du kan skapa, ändra och analysera kalkylblad.
+**Vad används Aspose.Cells till?**  
+Det är ett bibliotek för att hantera Excel-filer programmatiskt, vilket gör att du kan skapa, ändra och analysera kalkylblad.
 
-2. **Kan jag använda Aspose.Cells utan licens?**
-   - Ja, men med begränsningar. En gratis provperiod eller tillfällig licens ger fullständig åtkomst till funktionerna.
+**Kan jag använda Aspose.Cells utan licens?**  
+Ja, men med begränsningar. En gratis provperiod eller tillfällig licens ger fullständig åtkomst till funktionerna.
 
-3. **Hur kan jag anpassa utseendet på mitt cirkeldiagram ytterligare?**
-   - Använd ytterligare egenskaper som `pie.NSeries[0].Area.Formatting` för mer kontroll över estetiken.
+**Hur kan jag anpassa utseendet på mitt cirkeldiagram ytterligare?**  
+Använd ytterligare egenskaper som `pie.NSeries[0].Area.Formatting` för mer kontroll över estetiken.
 
-4. **Vilka är några vanliga problem när man skapar diagram i Aspose.Cells?**
-   - Se till att dataintervallen är korrekt angivna och att du har konfigurerat alla nödvändiga diagramegenskaper innan rendering.
+**Vilka är några vanliga problem när man skapar diagram i Aspose.Cells?**  
+Se till att dataintervallen är korrekt angivna och att du har konfigurerat alla nödvändiga diagramegenskaper innan rendering.
 
-5. **Hur kan jag integrera Aspose.Cells med andra .NET-bibliotek?**
-   - Använd Aspose.Cells som en del av en större .NET-lösning och utnyttja dess funktioner tillsammans med andra bibliotek för heltäckande applikationer.
+**Hur kan jag integrera Aspose.Cells med andra .NET-bibliotek?**  
+Använd Aspose.Cells som en del av en större .NET-lösning och utnyttja dess funktioner tillsammans med andra bibliotek för heltäckande applikationer.
 
 ## Resurser
 

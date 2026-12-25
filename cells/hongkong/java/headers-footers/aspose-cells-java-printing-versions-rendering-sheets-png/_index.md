@@ -146,20 +146,20 @@ sr.toImage(0, outDir + "OutputBlankPageWhenNothingToPrint.png");
 
 ## 常見問題部分
 
-1. **如何取得 Aspose.Cells 授權？**
-   - 訪問 [Aspose的購買頁面](https://purchase.aspose.com/buy) 以獲得許可選項。
-   
-2. **我可以在沒有許可證的情況下使用 Aspose.Cells 嗎？**
-   - 是的，但有限制。考慮從免費試用開始。
+**如何取得 Aspose.Cells 授權？**  
+訪問 [Aspose的購買頁面](https://purchase.aspose.com/buy) 以獲得許可選項。
 
-3. **如果我渲染的 PNG 是空白的怎麼辦？**
-   - 確保 `opts.setOutputBlankPageWhenNothingToPrint(true);` 在您的配置中設定為 true。
+**我可以在沒有許可證的情況下使用 Aspose.Cells 嗎？**  
+是的，但有限制。考慮從免費試用開始。
 
-4. **如何解決庫版本問題？**
-   - 驗證在專案的依賴管理器（Maven/Gradle）中指定了正確的 Aspose.Cells 版本。
+**如果我渲染的 PNG 是空白的怎麼辦？**  
+確保 `opts.setOutputBlankPageWhenNothingToPrint(true);` 在您的配置中設定為 true。
 
-5. **有沒有什麼針對大型 Excel 檔案的效能技巧？**
-   - 透過單獨處理工作表並有效管理記憶體進行最佳化。
+**如何解決庫版本問題？**  
+驗證在專案的依賴管理器（Maven/Gradle）中指定了正確的 Aspose.Cells 版本。
+
+**有沒有什麼針對大型 Excel 檔案的效能技巧？**  
+透過單獨處理工作表並有效管理記憶體進行最佳化。
 
 ## 資源
 

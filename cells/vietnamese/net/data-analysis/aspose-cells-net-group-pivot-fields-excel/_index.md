@@ -151,20 +151,20 @@ Sẵn sàng thực hiện bước tiếp theo? Khám phá thêm các tính năng
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để cài đặt Aspose.Cells cho .NET?**
-   - Sử dụng trình quản lý gói NuGet hoặc lệnh .NET CLI như được nêu trong phần thiết lập.
+**Làm thế nào để cài đặt Aspose.Cells cho .NET?**  
+Sử dụng trình quản lý gói NuGet hoặc lệnh .NET CLI như được nêu trong phần thiết lập.
 
-2. **Tôi có thể nhóm các trường theo khoảng thời gian tùy chỉnh bằng Aspose.Cells không?**
-   - Có, chỉ định bất kỳ khoảng thời gian nào bằng cách điều chỉnh `DateTime` danh sách loại phạm vi và nhóm.
+**Tôi có thể nhóm các trường theo khoảng thời gian tùy chỉnh bằng Aspose.Cells không?**  
+Có, chỉ định bất kỳ khoảng thời gian nào bằng cách điều chỉnh `DateTime` danh sách loại phạm vi và nhóm.
 
-3. **Tôi phải làm gì nếu bảng trục của tôi không làm mới đúng cách?**
-   - Đảm bảo rằng `RefreshDataFlag` được đặt thành đúng trước khi làm mới dữ liệu và tính toán lại sau đó.
+**Tôi phải làm gì nếu bảng trục của tôi không làm mới đúng cách?**  
+Đảm bảo rằng `RefreshDataFlag` được đặt thành đúng trước khi làm mới dữ liệu và tính toán lại sau đó.
 
-4. **Có cách nào để áp dụng điều này vào các tình huống xử lý hàng loạt không?**
-   - Xử lý nhiều tệp Excel hoặc bảng tính theo cách lặp đi lặp lại trong cùng một logic ứng dụng.
+**Có cách nào để áp dụng điều này vào các tình huống xử lý hàng loạt không?**  
+Xử lý nhiều tệp Excel hoặc bảng tính theo cách lặp đi lặp lại trong cùng một logic ứng dụng.
 
-5. **Tôi có thể nhận được hỗ trợ ở đâu nếu gặp vấn đề?**
-   - Truy cập diễn đàn hỗ trợ chính thức của Aspose để được trợ giúp về mọi thách thức kỹ thuật mà bạn gặp phải.
+**Tôi có thể nhận được hỗ trợ ở đâu nếu gặp vấn đề?**  
+Truy cập diễn đàn hỗ trợ chính thức của Aspose để được trợ giúp về mọi thách thức kỹ thuật mà bạn gặp phải.
 
 ## Tài nguyên
 

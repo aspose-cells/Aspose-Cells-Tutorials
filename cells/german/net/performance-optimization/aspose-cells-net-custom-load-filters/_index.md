@@ -179,20 +179,20 @@ Nächste Schritte:
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Cells?**  
-   Aspose.Cells ist eine Bibliothek, die es Entwicklern ermöglicht, Excel-Dateien programmgesteuert in .NET-Anwendungen zu erstellen, zu bearbeiten und zu konvertieren.
+**Was ist Aspose.Cells?**  
+Aspose.Cells ist eine Bibliothek, die es Entwicklern ermöglicht, Excel-Dateien programmgesteuert in .NET-Anwendungen zu erstellen, zu bearbeiten und zu konvertieren.
 
-2. **Wie wende ich benutzerdefinierte Filter auf eine gesamte Arbeitsmappe an?**  
-   Verwenden Sie die `LoadOptions` Klasse mit Ihrem definierten `CustomLoadFilter`.
+**Wie wende ich benutzerdefinierte Filter auf eine gesamte Arbeitsmappe an?**  
+Verwenden Sie die `LoadOptions` Klasse mit Ihrem definierten `CustomLoadFilter`.
 
-3. **Kann ich andere Komponenten wie die Datenvalidierung vom Laden ausschließen?**  
-   Ja, durch Anpassung `LoadDataFilterOptions` in Ihrer benutzerdefinierten Filterlogik.
+**Kann ich andere Komponenten wie die Datenvalidierung vom Laden ausschließen?**  
+Ja, durch Anpassung `LoadDataFilterOptions` in Ihrer benutzerdefinierten Filterlogik.
 
-4. **Welche häufigen Probleme treten beim Rendern von Excel-Tabellen als Bilder auf?**  
-   Stellen Sie sicher, dass Verzeichnisse vorhanden sind, und behandeln Sie alle Ausnahmen während des Rendering-Prozesses, um die Fehlerbehebung effizient zu gestalten.
+**Welche häufigen Probleme treten beim Rendern von Excel-Tabellen als Bilder auf?**  
+Stellen Sie sicher, dass Verzeichnisse vorhanden sind, und behandeln Sie alle Ausnahmen während des Rendering-Prozesses, um die Fehlerbehebung effizient zu gestalten.
 
-5. **Wie kann ich die Ladezeit der Arbeitsmappe weiter optimieren?**  
-   Setzen Sie benutzerdefinierte Lastfilter strategisch ein und verwalten Sie die Speicherressourcen sorgfältig.
+**Wie kann ich die Ladezeit der Arbeitsmappe weiter optimieren?**  
+Setzen Sie benutzerdefinierte Lastfilter strategisch ein und verwalten Sie die Speicherressourcen sorgfältig.
 
 ## Ressourcen
 

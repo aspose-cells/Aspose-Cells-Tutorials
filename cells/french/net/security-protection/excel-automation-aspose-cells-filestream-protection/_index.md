@@ -133,16 +133,21 @@ Dans ce tutoriel, nous avons exploré comment Aspose.Cells pour .NET peut simpli
 **Prochaines étapes**: Expérimentez d'autres fonctionnalités d'Aspose.Cells ou explorez des fonctionnalités plus avancées telles que la manipulation de données et la génération de graphiques.
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Cells pour .NET ?**
-   - Une bibliothèque qui permet aux développeurs de créer, modifier et convertir des fichiers Excel par programmation.
-2. **Comment appliquer les paramètres de protection à un classeur entier ?**
-   - Protégez les feuilles individuelles à l'aide de `worksheet.Protection` propriétés comme indiqué ci-dessus.
-3. **Puis-je utiliser Aspose.Cells avec d’autres langages de programmation ?**
-   - Oui, Aspose propose des versions pour Java, C++ et plus encore.
-4. **Quels formats de fichiers Aspose.Cells prend-il en charge ?**
-   - Il prend en charge XLS, XLSX, CSV, HTML, PDF et bien d'autres.
-5. **Comment gérer efficacement les fichiers Excel volumineux ?**
-   - Utilisez FileStreams pour gérer efficacement l’utilisation de la mémoire pendant le traitement.
+
+**Qu'est-ce qu'Aspose.Cells pour .NET ?**  
+Une bibliothèque qui permet aux développeurs de créer, modifier et convertir des fichiers Excel par programmation.
+
+**Comment appliquer les paramètres de protection à un classeur entier ?**  
+Protégez les feuilles individuelles à l'aide de `worksheet.Protection` propriétés comme indiqué ci-dessus.
+
+**Puis-je utiliser Aspose.Cells avec d’autres langages de programmation ?**  
+Oui, Aspose propose des versions pour Java, C++ et plus encore.
+
+**Quels formats de fichiers Aspose.Cells prend-il en charge ?**  
+Il prend en charge XLS, XLSX, CSV, HTML, PDF et bien d'autres.
+
+**Comment gérer efficacement les fichiers Excel volumineux ?**  
+Utilisez FileStreams pour gérer efficacement l’utilisation de la mémoire pendant le traitement.
 
 ## Ressources
 - **Documentation**: [Documentation d'Aspose.Cells pour .NET](https://reference.aspose.com/cells/net/)

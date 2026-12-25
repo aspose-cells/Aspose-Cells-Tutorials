@@ -148,20 +148,20 @@ Pronto a mettere in pratica ciò che hai imparato? Inizia subito a creare report
 
 ## Sezione FAQ
 
-1. **Come posso gestire le dipendenze quando utilizzo Aspose.Cells per Java?**
-   - Utilizzare Maven o Gradle per gestire in modo efficiente le dipendenze delle librerie.
+**Come posso gestire le dipendenze quando utilizzo Aspose.Cells per Java?**  
+Utilizzare Maven o Gradle per gestire in modo efficiente le dipendenze delle librerie.
 
-2. **Cosa devo fare se la formula dell'intervallo denominato non funziona?**
-   - Controlla attentamente i riferimenti di cella e i nomi dei fogli nelle tue formule.
+**Cosa devo fare se la formula dell'intervallo denominato non funziona?**  
+Controlla attentamente i riferimenti di cella e i nomi dei fogli nelle tue formule.
 
-3. **Aspose.Cells può gestire file Excel di grandi dimensioni?**
-   - Sì, con una corretta gestione della memoria e pratiche di codifica efficienti.
+**Aspose.Cells può gestire file Excel di grandi dimensioni?**  
+Sì, con una corretta gestione della memoria e pratiche di codifica efficienti.
 
-4. **È possibile utilizzare Aspose.Cells gratuitamente?**
-   - È possibile scaricare una versione di prova o ottenere una licenza temporanea per scopi di valutazione.
+**È possibile utilizzare Aspose.Cells gratuitamente?**  
+È possibile scaricare una versione di prova o ottenere una licenza temporanea per scopi di valutazione.
 
-5. **Dove posso trovare altre risorse sull'uso di Aspose.Cells?**
-   - Visita la documentazione ufficiale e il forum di supporto su [Documentazione di Aspose](https://reference.aspose.com/cells/java/).
+**Dove posso trovare altre risorse sull'uso di Aspose.Cells?**  
+Visita la documentazione ufficiale e il forum di supporto su [Documentazione di Aspose](https://reference.aspose.com/cells/java/).
 
 ## Risorse
 - **Documentazione:** [Visita qui](https://reference.aspose.com/cells/java/)

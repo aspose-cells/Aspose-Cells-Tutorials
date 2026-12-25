@@ -160,20 +160,20 @@ Je beheerst nu het maken en gebruiken van benoemde bereiken met Aspose.Cells voo
 
 ## FAQ-sectie
 
-1. **Hoe werk ik een benoemd bereik bij?**
-   - Toegang tot de `Name` object met behulp van `getNames().get(index)` en zijn `RefersTo` eigendom.
-   
-2. **Kunnen benoemde bereiken meerdere cellen beslaan?**
-   - Ja, u kunt instellen `RefersTo` naar een celbereik zoals `"=Sheet1!$A$3:$B$10"`.
+**Hoe werk ik een benoemd bereik bij?**  
+Toegang tot de `Name` object met behulp van `getNames().get(index)` en zijn `RefersTo` eigendom.
 
-3. **Wat als mijn formule niet automatisch wordt bijgewerkt?**
-   - Zorg ervoor dat u belt `book.calculateFormula()` na het instellen van waarden of formules.
+**Kunnen benoemde bereiken meerdere cellen beslaan?**  
+Ja, u kunt instellen `RefersTo` naar een celbereik zoals `"=Sheet1!$A$3:$B$10"`.
 
-4. **Hoe verwijder ik een benoemd bereik?**
-   - Gebruik `worksheets.getNames().remove(index)` waar `index` is de positie van het genoemde bereik in de verzameling.
+**Wat als mijn formule niet automatisch wordt bijgewerkt?**  
+Zorg ervoor dat u belt `book.calculateFormula()` na het instellen van waarden of formules.
 
-5. **Is er een limiet aan het aantal benoemde bereiken?**
-   - Hoewel de technische beperkingen beperkt zijn, hangen de praktische beperkingen af van de complexiteit en de grootte van uw werkmap.
+**Hoe verwijder ik een benoemd bereik?**  
+Gebruik `worksheets.getNames().remove(index)` waar `index` is de positie van het genoemde bereik in de verzameling.
+
+**Is er een limiet aan het aantal benoemde bereiken?**  
+Hoewel de technische beperkingen beperkt zijn, hangen de praktische beperkingen af van de complexiteit en de grootte van uw werkmap.
 
 ## Bronnen
 

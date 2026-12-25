@@ -184,20 +184,21 @@ Demonstramos como **aspose cells vba** permite carregar uma pasta de trabalho Ex
 **Chamada à Ação:** Baixe uma versão de avaliação gratuita do Aspose.Cells para Java hoje e comece a automatizar seus fluxos de trabalho VBA!
 
 ## Seção de Perguntas Frequentes (H2)
-1. **Como lidar com arquivos Excel sem módulos VBA?**  
-   Se sua pasta de trabalho não contiver nenhum projeto VBA, chamar `getVbaProject()` retornará `null`.
 
-2. **Posso modificar várias pastas de trabalho simultaneamente usando esta abordagem?**  
-   Sim, itere sobre uma coleção de caminhos de arquivos e aplique a mesma lógica a cada pasta de trabalho.
+**Como lidar com arquivos Excel sem módulos VBA?**  
+Se sua pasta de trabalho não contiver nenhum projeto VBA, chamar `getVbaProject()` retornará `null`.
 
-3. **Quais versões do Java são compatíveis com Aspose.Cells para Java?**  
-   JDK 8 ou posterior é recomendado para desempenho e compatibilidade ideais.
+**Posso modificar várias pastas de trabalho simultaneamente usando esta abordagem?**  
+Sim, itere sobre uma coleção de caminhos de arquivos e aplique a mesma lógica a cada pasta de trabalho.
 
-4. **É possível criar módulos VBA se nenhum existir na minha pasta de trabalho?**  
-   Absolutamente. Use `workbook.getVbaProject().addModule("ModuleName")` para criar um novo módulo.
+**Quais versões do Java são compatíveis com Aspose.Cells para Java?**  
+JDK 8 ou posterior é recomendado para desempenho e compatibilidade ideais.
 
-5. **Como lidar com permissões de arquivo ao acessar arquivos Excel programaticamente?**  
-   Certifique‑se de que sua aplicação tenha permissões de leitura/escrita nos diretórios de destino e que os arquivos não estejam bloqueados por outro processo.
+**É possível criar módulos VBA se nenhum existir na minha pasta de trabalho?**  
+Absolutamente. Use `workbook.getVbaProject().addModule("ModuleName")` para criar um novo módulo.
+
+**Como lidar com permissões de arquivo ao acessar arquivos Excel programaticamente?**  
+Certifique‑se de que sua aplicação tenha permissões de leitura/escrita nos diretórios de destino e que os arquivos não estejam bloqueados por outro processo.
 
 ## Recursos
 - [Aspose.Cells Java Documentation](https://reference.aspose.com/cells/java/)

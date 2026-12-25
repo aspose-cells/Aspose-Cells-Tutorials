@@ -122,16 +122,21 @@ Vous maîtrisez désormais l'accès à toutes les plages nommées dans Excel gr�
 - Rejoignez les forums de la communauté Aspose pour partager des idées et obtenir de l'aide.
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Cells pour .NET ?**
-   - Une bibliothèque qui permet la manipulation de fichiers Excel par programmation à l'aide de .NET.
-2. **Puis-je utiliser Aspose.Cells sans licence ?**
-   - Oui, mais avec des limitations. Envisagez d'acquérir une licence temporaire ou complète pour un accès complet.
-3. **Comment gérer efficacement les fichiers Excel volumineux ?**
-   - Optimisez l'utilisation de la mémoire et supprimez les objets lorsqu'ils ne sont plus nécessaires.
-4. **Quels sont les problèmes courants lors de l’accès aux plages nommées ?**
-   - Des chemins de fichiers incorrects ou des licences manquantes peuvent provoquer des erreurs.
-5. **Aspose.Cells est-il compatible avec toutes les versions de .NET ?**
-   - Oui, il prend en charge une large gamme de frameworks .NET.
+
+**Qu'est-ce qu'Aspose.Cells pour .NET ?**  
+Une bibliothèque qui permet la manipulation de fichiers Excel par programmation à l'aide de .NET.
+
+**Puis-je utiliser Aspose.Cells sans licence ?**  
+Oui, mais avec des limitations. Envisagez d'acquérir une licence temporaire ou complète pour un accès complet.
+
+**Comment gérer efficacement les fichiers Excel volumineux ?**  
+Optimisez l'utilisation de la mémoire et supprimez les objets lorsqu'ils ne sont plus nécessaires.
+
+**Quels sont les problèmes courants lors de l’accès aux plages nommées ?**  
+Des chemins de fichiers incorrects ou des licences manquantes peuvent provoquer des erreurs.
+
+**Aspose.Cells est-il compatible avec toutes les versions de .NET ?**  
+Oui, il prend en charge une large gamme de frameworks .NET.
 
 ## Ressources
 - [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/)

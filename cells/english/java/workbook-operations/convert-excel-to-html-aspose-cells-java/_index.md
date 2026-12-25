@@ -149,20 +149,20 @@ Ready to try it out? Implement this solution in your projects today!
 
 ## FAQ Section
 
-1. **What is Aspose.Cells for Java used for?**
-   - It's a library for processing Excel files, offering functionalities such as reading, writing, and converting them into various formats including HTML.
+**What is Aspose.Cells for Java used for?**  
+It's a library for processing Excel files, offering functionalities such as reading, writing, and converting them into various formats including HTML.
 
-2. **Can I convert multiple worksheets at once?**
-   - Yes, by configuring HtmlSaveOptions, you can manage how each sheet is exported to HTML.
+**Can I convert multiple worksheets at once?**  
+Yes, by configuring HtmlSaveOptions, you can manage how each sheet is exported to HTML.
 
-3. **How do I handle large Excel files efficiently?**
-   - Utilize memory management strategies and consider streaming data when dealing with extensive datasets.
+**How do I handle large Excel files efficiently?**  
+Utilize memory management strategies and consider streaming data when dealing with extensive datasets.
 
-4. **What if my conversion process fails?**
-   - Ensure all file paths are correct and check for sufficient permissions. Review error logs for specific issues.
+**What if my conversion process fails?**  
+Ensure all file paths are correct and check for sufficient permissions. Review error logs for specific issues.
 
-5. **Is there a way to style the HTML output?**
-   - Yes, use CSS in your HTML files or manipulate HtmlSaveOptions for more control over appearance.
+**Is there a way to style the HTML output?**  
+Yes, use CSS in your HTML files or manipulate HtmlSaveOptions for more control over appearance.
 
 ## Resources
 

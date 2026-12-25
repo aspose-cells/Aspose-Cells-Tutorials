@@ -133,20 +133,20 @@ Essayez d’implémenter ces techniques dans vos projets pour voir comment elles
 
 ## Section FAQ
 
-1. **Quel est le but de la lecture des effets de lueur à partir de formes Excel ?**
-   - La lecture des effets de lueur permet une manipulation programmatique, garantissant un style cohérent dans tous les documents.
+**Quel est le but de la lecture des effets de lueur à partir de formes Excel ?**  
+La lecture des effets de lueur permet une manipulation programmatique, garantissant un style cohérent dans tous les documents.
 
-2. **Puis-je utiliser Aspose.Cells sans licence ?**
-   - Oui, vous pouvez commencer avec un essai gratuit ou une licence temporaire pour évaluer ses fonctionnalités.
+**Puis-je utiliser Aspose.Cells sans licence ?**  
+Oui, vous pouvez commencer avec un essai gratuit ou une licence temporaire pour évaluer ses fonctionnalités.
 
-3. **Comment gérer plusieurs formes dans un fichier Excel ?**
-   - Boucle à travers le `Shapes` collectionnez la feuille de travail et appliquez votre logique à chaque forme.
+**Comment gérer plusieurs formes dans un fichier Excel ?**  
+Boucle à travers le `Shapes` collectionnez la feuille de travail et appliquez votre logique à chaque forme.
 
-4. **Quels sont les problèmes courants rencontrés lors de l’utilisation d’Aspose.Cells ?**
-   - Assurez-vous d'avoir référencé la bonne version de la bibliothèque, car il peut y avoir des changements importants entre les versions.
+**Quels sont les problèmes courants rencontrés lors de l’utilisation d’Aspose.Cells ?**  
+Assurez-vous d'avoir référencé la bonne version de la bibliothèque, car il peut y avoir des changements importants entre les versions.
 
-5. **Est-il possible de modifier les effets de lueur après les avoir lus ?**
-   - Oui, Aspose.Cells permet de modifier les propriétés de forme existantes, y compris les effets de lueur.
+**Est-il possible de modifier les effets de lueur après les avoir lus ?**  
+Oui, Aspose.Cells permet de modifier les propriétés de forme existantes, y compris les effets de lueur.
 
 ## Ressources
 - [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/)

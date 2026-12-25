@@ -168,18 +168,6 @@ workbook.save(temporaryFile);
 
 準備好將所學付諸實踐了嗎？[立即實作解決方案](https://reference.aspose.com/cells/java/)。
 
-## 常見問答
-1. **Aspose.Cells for Java 的主要用途是什麼？**  
-   - 它是一個程式庫，可讓您以程式方式建立、修改與轉換 Excel 檔案。  
-2. **可以在商業應用中使用 Aspose.Cells 嗎？**  
-   - 可以，但必須取得相應的授權。  
-3. **如何使用 Aspose.Cells 處理大型 Excel 檔案？**  
-   - 採用記憶體管理技巧，例如釋放不再使用的物件。  
-4. **是否可以在活頁簿之間複製圖表？**  
-   - 本教學聚焦於同一本活頁簿內的複製，跨活頁簿的作法類似。  
-5. **使用 Aspose.Cells 的系統需求為何？**  
-   - 需要相容的 Java SDK 與支援 Java 開發的 IDE。
-
 ## Frequently Asked Questions
 
 **Q: `addCopy` 方法會保留圖表的格式嗎？**  
@@ -196,6 +184,21 @@ A: 可使用 `chart.toImage()` 將圖表匯出為圖片，再插入目標活頁�
 
 **Q: 支援哪些 Java 版本？**  
 A: Aspose.Cells for Java 支援 JDK 8 及以上版本。
+
+**Q: Aspose.Cells for Java 的主要用途是什麼？**  
+A: 它是一個程式庫，可讓您以程式方式建立、修改與轉換 Excel 檔案。  
+
+**Q: 可以在商業應用中使用 Aspose.Cells 嗎？**  
+A: 可以，但必須取得相應的授權。  
+
+**Q: 如何使用 Aspose.Cells 處理大型 Excel 檔案？**  
+A: 採用記憶體管理技巧，例如釋放不再使用的物件。  
+
+**Q: 是否可以在活頁簿之間複製圖表？**  
+A: 本教學聚焦於同一本活頁簿內的複製，跨活頁簿的作法類似。  
+
+**Q: 使用 Aspose.Cells 的系統需求為何？**  
+A: 需要相容的 Java SDK 與支援 Java 開發的 IDE。
 
 ## 資源
 - [Aspose.Cells 文件](https://reference.aspose.com/cells/java/)

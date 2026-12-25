@@ -164,20 +164,20 @@ Para una mayor exploración, considere integrar Aspose.Cells con otras fuentes d
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo instalo Aspose.Cells para .NET?**
-   - Utilice la CLI de .NET o el Administrador de paquetes como se muestra en la sección de requisitos previos.
+**¿Cómo instalo Aspose.Cells para .NET?**  
+Utilice la CLI de .NET o el Administrador de paquetes como se muestra en la sección de requisitos previos.
 
-2. **¿Puedo aplicar múltiples estilos a un rango de celdas?**
-   - Sí, usar `Range.ApplyStyle` con un `StyleFlag` objeto para especificar qué propiedades de estilo aplicar.
+**¿Puedo aplicar múltiples estilos a un rango de celdas?**  
+Sí, usar `Range.ApplyStyle` con un `StyleFlag` objeto para especificar qué propiedades de estilo aplicar.
 
-3. **¿Qué es el formato condicional?**
-   - El formato condicional aplica estilos dinámicamente según los valores de celda o las condiciones.
+**¿Qué es el formato condicional?**  
+El formato condicional aplica estilos dinámicamente según los valores de celda o las condiciones.
 
-4. **¿Cómo puedo manejar grandes conjuntos de datos de manera eficiente?**
-   - Agrupe las operaciones de diseño y administre los recursos con cuidado para optimizar el rendimiento.
+**¿Cómo puedo manejar grandes conjuntos de datos de manera eficiente?**  
+Agrupe las operaciones de diseño y administre los recursos con cuidado para optimizar el rendimiento.
 
-5. **¿Dónde puedo encontrar más ejemplos del uso de Aspose.Cells?**
-   - Visita el [Documentación de Aspose](https://reference.aspose.com/cells/net/) para guías completas y ejemplos de código.
+**¿Dónde puedo encontrar más ejemplos del uso de Aspose.Cells?**  
+Visita el [Documentación de Aspose](https://reference.aspose.com/cells/net/) para guías completas y ejemplos de código.
 
 ## Recursos
 

@@ -144,20 +144,20 @@ Pronto para aprimorar seus arquivos do Excel? Comece a experimentar o Aspose.Cel
 
 ## Seção de perguntas frequentes
 
-1. **Para que é usado o Aspose.Cells for .NET?**
-   - É uma biblioteca projetada para criar, modificar e converter planilhas do Excel programaticamente.
+**Para que é usado o Aspose.Cells for .NET?**  
+É uma biblioteca projetada para criar, modificar e converter planilhas do Excel programaticamente.
 
-2. **Posso alterar estilos de fonte além de negrito?**
-   - Sim! Você pode modificar vários aspectos, como cor, tamanho e itálico, usando métodos semelhantes.
+**Posso alterar estilos de fonte além de negrito?**  
+Sim! Você pode modificar vários aspectos, como cor, tamanho e itálico, usando métodos semelhantes.
 
-3. **Como aplico vários estilos a células diferentes ao mesmo tempo?**
-   - Percorra o intervalo desejado de células e aplique suas configurações de estilo individualmente ou em massa.
+**Como aplico vários estilos a células diferentes ao mesmo tempo?**  
+Percorra o intervalo desejado de células e aplique suas configurações de estilo individualmente ou em massa.
 
-4. **O Aspose.Cells é compatível com todas as versões do Excel?**
-   - Ele suporta uma ampla variedade de formatos, do Excel 97/2000 até formatos mais recentes, como XLSX.
+**O Aspose.Cells é compatível com todas as versões do Excel?**  
+Ele suporta uma ampla variedade de formatos, do Excel 97/2000 até formatos mais recentes, como XLSX.
 
-5. **Onde posso encontrar mais recursos sobre Aspose.Cells para .NET?**
-   - Confira o [documentação oficial](https://reference.aspose.com/cells/net/) e fóruns da comunidade para guias detalhados e suporte.
+**Onde posso encontrar mais recursos sobre Aspose.Cells para .NET?**  
+Confira o [documentação oficial](https://reference.aspose.com/cells/net/) e fóruns da comunidade para guias detalhados e suporte.
 
 ## Recursos
 - **Documentação**: Guia completo para usar os recursos do Aspose.Cells. [Visite aqui](https://reference.aspose.com/cells/net/)

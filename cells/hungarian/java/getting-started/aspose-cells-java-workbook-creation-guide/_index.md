@@ -162,16 +162,21 @@ Ebben az oktatóanyagban azt vizsgáltuk meg, hogyan hozhat létre, érhet el é
 Az Aspose.Cells megismerésének elmélyítéséhez fedezd fel a következőt: [hivatalos dokumentáció](https://reference.aspose.com/cells/java/) vagy próbáljon meg összetettebb forgatókönyveket önállóan megvalósítani. Ne habozzon csatlakozni [Aspose fórum](https://forum.aspose.com/c/cells/9) közösségi támogatásért és további információkért.
 
 ## GYIK szekció
-1. **Hogyan telepíthetem az Aspose.Cells-t a Java projektembe?**
-   - Használj Maven vagy Gradle függőségeket a korábban leírtak szerint.
-2. **Formázhatom a cellákat stílusok használata nélkül?**
-   - Bár a közvetlen formázás lehetséges, a stílusok használata biztosítja a munkafüzet egységességét.
-3. **Milyen előnyei vannak az ideiglenes jogosítvány használatának?**
-   - Az ideiglenes licenc megszünteti az értékelési korlátozásokat, és tesztelési célokra teljes hozzáférést biztosít a funkciókhoz.
-4. **Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells segítségével?**
-   - Optimalizálja a memóriahasználatot, és használjon lapozási technikákat a teljesítmény hatékony kezelése érdekében.
-5. **Van támogatás a többszálú működéshez az Aspose.Cells-szel?**
-   - Bár az Aspose.Cells műveletek szálbiztosak, a megvalósítástól függően speciális tervezési mintákra lehet szükség.
+
+**Hogyan telepíthetem az Aspose.Cells-t a Java projektembe?**  
+Használj Maven vagy Gradle függőségeket a korábban leírtak szerint.
+
+**Formázhatom a cellákat stílusok használata nélkül?**  
+Bár a közvetlen formázás lehetséges, a stílusok használata biztosítja a munkafüzet egységességét.
+
+**Milyen előnyei vannak az ideiglenes jogosítvány használatának?**  
+Az ideiglenes licenc megszünteti az értékelési korlátozásokat, és tesztelési célokra teljes hozzáférést biztosít a funkciókhoz.
+
+**Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells segítségével?**  
+Optimalizálja a memóriahasználatot, és használjon lapozási technikákat a teljesítmény hatékony kezelése érdekében.
+
+**Van támogatás a többszálú működéshez az Aspose.Cells-szel?**  
+Bár az Aspose.Cells műveletek szálbiztosak, a megvalósítástól függően speciális tervezési mintákra lehet szükség.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/java/)

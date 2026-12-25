@@ -142,20 +142,20 @@ Trong hướng dẫn này, bạn đã học cách sử dụng **Aspose.Cells cho
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm sao để đảm bảo chỉ tải những tờ giấy cụ thể?** 
-   Sử dụng một tùy chỉnh `LoadFilter` để chỉ định những trang tính nào sẽ được xử lý dựa trên tên của chúng hoặc các tiêu chí khác.
+**Làm sao để đảm bảo chỉ tải những tờ giấy cụ thể?**  
+Sử dụng một tùy chỉnh `LoadFilter` để chỉ định những trang tính nào sẽ được xử lý dựa trên tên của chúng hoặc các tiêu chí khác.
 
-2. **Tôi có thể tải nhiều trang tính cụ thể bằng Aspose.Cells không?**
-   Có, sửa đổi `StartSheet` phương pháp trong bộ lọc tùy chỉnh của bạn để bao gồm các điều kiện bổ sung cho việc tải nhiều trang tính.
+**Tôi có thể tải nhiều trang tính cụ thể bằng Aspose.Cells không?**  
+Có, sửa đổi `StartSheet` phương pháp trong bộ lọc tùy chỉnh của bạn để bao gồm các điều kiện bổ sung cho việc tải nhiều trang tính.
 
-3. **Điều gì xảy ra nếu một trang tính không tồn tại khi được chỉ định trong LoadFilter?**
-   Sổ làm việc vẫn sẽ được tải thành công, nhưng trang tính không tồn tại sẽ không được đưa vào quá trình xử lý.
+**Điều gì xảy ra nếu một trang tính không tồn tại khi được chỉ định trong LoadFilter?**  
+Sổ làm việc vẫn sẽ được tải thành công, nhưng trang tính không tồn tại sẽ không được đưa vào quá trình xử lý.
 
-4. **Có thể tải dữ liệu từ các phạm vi cụ thể trong một bảng tính không?**
-   Vâng, bạn có thể mở rộng `LoadFilter` logic để chỉ định các tùy chọn tải cho các phạm vi ô cụ thể.
+**Có thể tải dữ liệu từ các phạm vi cụ thể trong một bảng tính không?**  
+Vâng, bạn có thể mở rộng `LoadFilter` logic để chỉ định các tùy chọn tải cho các phạm vi ô cụ thể.
 
-5. **Tôi phải xử lý việc cấp phép với Aspose.Cells như thế nào?**
-   Nhận giấy phép dùng thử miễn phí hoặc mua một giấy phép thông qua [Trang web Aspose](https://purchase.aspose.com/buy) để loại bỏ những hạn chế trong việc đánh giá.
+**Tôi phải xử lý việc cấp phép với Aspose.Cells như thế nào?**  
+Nhận giấy phép dùng thử miễn phí hoặc mua một giấy phép thông qua [Trang web Aspose](https://purchase.aspose.com/buy) để loại bỏ những hạn chế trong việc đánh giá.
 
 ## Tài nguyên
 

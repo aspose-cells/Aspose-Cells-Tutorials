@@ -128,16 +128,21 @@ Dalam tutorial ini, Anda telah mempelajari cara memanfaatkan kekuatan Aspose.Cel
 Langkah selanjutnya termasuk mendalami lebih jauh fungsi Aspose.Cells lainnya atau mengintegrasikan solusi ini ke dalam proyek yang lebih besar.
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells .NET-hez?**
-   - Pustaka tangguh untuk memanipulasi file Excel secara terprogram, menawarkan berbagai fitur seperti pembuatan buku kerja, manajemen data, dan pemformatan.
-2. **Hogyan telepíthetem az Aspose.Cells-t a projektembe?**
-   - Gunakan .NET CLI atau Konsol Manajer Paket seperti yang dijelaskan dalam bagian pengaturan di atas.
-3. **Bisakah saya menambahkan komentar ke beberapa sel sekaligus?**
-   - Ya, ulangi melalui rentang sel dan gunakan `Comments.Add` untuk setiap sel target.
-4. **Pilihan penyesuaian apa yang tersedia untuk komentar?**
-   - Anda dapat menyesuaikan perataan teks, warna font, warna latar belakang, dan banyak lagi menggunakan API Aspose.Cells yang kaya.
-5. **Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**
-   - Memanfaatkan fitur streaming dan mengelola memori secara efektif dengan membuang objek saat tidak lagi diperlukan.
+
+**Mi az Aspose.Cells .NET-hez?**  
+Pustaka tangguh untuk memanipulasi file Excel secara terprogram, menawarkan berbagai fitur seperti pembuatan buku kerja, manajemen data, dan pemformatan.
+
+**Hogyan telepíthetem az Aspose.Cells-t a projektembe?**  
+Gunakan .NET CLI atau Konsol Manajer Paket seperti yang dijelaskan dalam bagian pengaturan di atas.
+
+**Bisakah saya menambahkan komentar ke beberapa sel sekaligus?**  
+Ya, ulangi melalui rentang sel dan gunakan `Comments.Add` untuk setiap sel target.
+
+**Pilihan penyesuaian apa yang tersedia untuk komentar?**  
+Anda dapat menyesuaikan perataan teks, warna font, warna latar belakang, dan banyak lagi menggunakan API Aspose.Cells yang kaya.
+
+**Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**  
+Memanfaatkan fitur streaming dan mengelola memori secara efektif dengan membuang objek saat tidak lagi diperlukan.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

@@ -195,20 +195,20 @@ Agora, você já deve ter uma sólida compreensão de como criar e manipular pas
 
 ## Seção de perguntas frequentes
 
-1. **Como começar a usar o Aspose.Cells para Java?**
-   - Comece adicionando a biblioteca ao seu projeto via Maven ou Gradle e explorando a [Documentação Aspose](https://reference.aspose.com/cells/java/).
+**Como começar a usar o Aspose.Cells para Java?**  
+Comece adicionando a biblioteca ao seu projeto via Maven ou Gradle e explorando a [Documentação Aspose](https://reference.aspose.com/cells/java/).
 
-2. **Posso usar o Aspose.Cells em um aplicativo comercial?**
-   - Sim, mas você precisará comprar uma licença para uso a longo prazo.
+**Posso usar o Aspose.Cells em um aplicativo comercial?**  
+Sim, mas você precisará comprar uma licença para uso a longo prazo.
 
-3. **Quais são alguns problemas comuns ao usar o Aspose.Cells?**
-   - Problemas comuns incluem versões incorretas da biblioteca ou inicialização incorreta. Certifique-se de que sua configuração esteja de acordo com as diretrizes da documentação.
+**Quais são alguns problemas comuns ao usar o Aspose.Cells?**  
+Problemas comuns incluem versões incorretas da biblioteca ou inicialização incorreta. Certifique-se de que sua configuração esteja de acordo com as diretrizes da documentação.
 
-4. **Como posso otimizar o desempenho com arquivos grandes do Excel?**
-   - Utilize APIs de streaming e gerencie a memória descartando objetos corretamente.
+**Como posso otimizar o desempenho com arquivos grandes do Excel?**  
+Utilize APIs de streaming e gerencie a memória descartando objetos corretamente.
 
-5. **Há suporte disponível para solução de problemas?**
-   - A Aspose oferece uma [fórum de suporte](https://forum.aspose.com/c/cells/9) onde você pode fazer perguntas e obter assistência da comunidade e dos desenvolvedores.
+**Há suporte disponível para solução de problemas?**  
+A Aspose oferece uma [fórum de suporte](https://forum.aspose.com/c/cells/9) onde você pode fazer perguntas e obter assistência da comunidade e dos desenvolvedores.
 
 ## Recursos
 - [Documentação do Aspose.Cells](https://reference.aspose.com/cells/java/)

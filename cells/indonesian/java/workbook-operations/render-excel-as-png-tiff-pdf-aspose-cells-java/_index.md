@@ -158,16 +158,21 @@ Di bagian ini, kita akan menjelajahi cara merender file Excel ke dalam format PN
 Anda sekarang telah mempelajari cara mengonversi file Excel ke format PNG, TIFF, dan PDF menggunakan Aspose.Cells untuk Java. Keterampilan ini akan meningkatkan kemampuan presentasi data Anda secara signifikan. Untuk menjelajahi lebih banyak fungsi Aspose.Cells, lihat [dokumentáció](https://reference.aspose.com/cells/java/) atau coba uji coba gratis.
 
 ## GYIK szekció
-1. **Hogyan kezeljem a nagy Excel fájlokat?**
-   - Pertimbangkan untuk memecah buku kerja besar menjadi buku-buku kerja yang lebih kecil demi efisiensi pemrosesan.
-2. **Bisakah saya menyesuaikan resolusi gambar saat melakukan rendering?**
-   - Ya, sesuaikan pengaturan DPI di `ImageOrPrintOptions`.
-3. **Bagaimana jika font default saya tidak tersedia di semua sistem?**
-   - Pastikan font default yang dipilih diinstal di semua sistem target.
-4. **Hogyan igényelhetek ideiglenes jogosítványt?**
-   - Látogatás [Az Aspose ideiglenes licencoldala](https://purchase.aspose.com/temporary-license/) untuk instruksi.
-5. **Hol találok támogatást, ha problémákba ütközöm?**
-   - Használd a [Aspose fórumok](https://forum.aspose.com/c/cells/9) untuk mencari bantuan dari komunitas dan pakar Aspose.
+
+**Hogyan kezeljem a nagy Excel fájlokat?**  
+Pertimbangkan untuk memecah buku kerja besar menjadi buku-buku kerja yang lebih kecil demi efisiensi pemrosesan.
+
+**Bisakah saya menyesuaikan resolusi gambar saat melakukan rendering?**  
+Ya, sesuaikan pengaturan DPI di `ImageOrPrintOptions`.
+
+**Bagaimana jika font default saya tidak tersedia di semua sistem?**  
+Pastikan font default yang dipilih diinstal di semua sistem target.
+
+**Hogyan igényelhetek ideiglenes jogosítványt?**  
+Látogatás [Az Aspose ideiglenes licencoldala](https://purchase.aspose.com/temporary-license/) untuk instruksi.
+
+**Hol találok támogatást, ha problémákba ütközöm?**  
+Használd a [Aspose fórumok](https://forum.aspose.com/c/cells/9) untuk mencari bantuan dari komunitas dan pakar Aspose.
 
 ## Erőforrás
 - **Dokumentáció:** [Dokumentasi Java Aspose.Cells](https://reference.aspose.com/cells/java/)

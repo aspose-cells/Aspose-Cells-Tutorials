@@ -132,16 +132,21 @@ Megtanultad, hogyan hozhatsz létre és konfigurálhatsz Excel-munkafüzetet az 
 - További funkciókért tekintse meg az Aspose.Cells dokumentációját.
 
 ## GYIK szekció
-1. **Hogyan telepíthetem az Aspose.Cells-t a Visual Studio-ban?**
-   - Használja a .NET CLI-t vagy a csomagkezelőt a fent látható módon.
-2. **Módosíthatom a meglévő Excel fájlokat?**
-   - Igen, töltsön be egy meglévő fájlt a következővel: `new Workbook("path_to_file.xlsx")`.
-3. **Melyek az Aspose.Cells for .NET fő funkciói?**
-   - Lehetővé teszi az Excel táblázatok programozott létrehozását, módosítását és mentését.
-4. **Hogyan kezeljem hatékonyan a nagy adathalmazokat?**
-   - Használjon streameket és kötegelt műveleteket a memóriahasználat hatékony kezeléséhez.
-5. **Ingyenesen használható az Aspose.Cells?**
-   - Létezik próbaverzió, de kereskedelmi használathoz licenc szükséges.
+
+**Hogyan telepíthetem az Aspose.Cells-t a Visual Studio-ban?**  
+Használja a .NET CLI-t vagy a csomagkezelőt a fent látható módon.
+
+**Módosíthatom a meglévő Excel fájlokat?**  
+Igen, töltsön be egy meglévő fájlt a következővel: `new Workbook("path_to_file.xlsx")`.
+
+**Melyek az Aspose.Cells for .NET fő funkciói?**  
+Lehetővé teszi az Excel táblázatok programozott létrehozását, módosítását és mentését.
+
+**Hogyan kezeljem hatékonyan a nagy adathalmazokat?**  
+Használjon streameket és kötegelt műveleteket a memóriahasználat hatékony kezeléséhez.
+
+**Ingyenesen használható az Aspose.Cells?**  
+Létezik próbaverzió, de kereskedelmi használathoz licenc szükséges.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

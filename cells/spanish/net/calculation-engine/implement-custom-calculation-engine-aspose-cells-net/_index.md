@@ -155,20 +155,20 @@ Este tutorial le ha guiado en la implementación de un motor de cálculo persona
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo instalo Aspose.Cells para .NET?**
-   - Utilice la CLI de .NET o el Administrador de paquetes como se detalla en la sección Configuración.
+**¿Cómo instalo Aspose.Cells para .NET?**  
+Utilice la CLI de .NET o el Administrador de paquetes como se detalla en la sección Configuración.
 
-2. **¿Puedo utilizar una prueba gratuita de Aspose.Cells?**
-   - Sí, descargue y explore funcionalidades limitadas con una prueba gratuita.
+**¿Puedo utilizar una prueba gratuita de Aspose.Cells?**  
+Sí, descargue y explore funcionalidades limitadas con una prueba gratuita.
 
-3. **Qué es `CalcModeType.Manual` ¿Para qué se utiliza?**
-   - Establece el libro de trabajo en modo de cálculo manual, lo que permite controlar cuándo se recalculan las fórmulas.
+**Qué es `CalcModeType.Manual` ¿Para qué se utiliza?**  
+Establece el libro de trabajo en modo de cálculo manual, lo que permite controlar cuándo se recalculan las fórmulas.
 
-4. **¿Cómo guardo mi libro de trabajo en diferentes formatos?**
-   - Utilice el `Save` método de la clase Workbook y especifique el formato de archivo deseado.
+**¿Cómo guardo mi libro de trabajo en diferentes formatos?**  
+Utilice el `Save` método de la clase Workbook y especifique el formato de archivo deseado.
 
-5. **¿Puede esta función integrarse con otras aplicaciones .NET?**
-   - ¡Por supuesto! Aspose.Cells se puede incorporar a cualquier aplicación compatible con bibliotecas .NET.
+**¿Puede esta función integrarse con otras aplicaciones .NET?**  
+¡Por supuesto! Aspose.Cells se puede incorporar a cualquier aplicación compatible con bibliotecas .NET.
 
 ## Recursos
 - [Documentación de Aspose.Cells](https://reference.aspose.com/cells/net/)

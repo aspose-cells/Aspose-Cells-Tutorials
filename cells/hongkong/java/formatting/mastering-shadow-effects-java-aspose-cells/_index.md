@@ -137,16 +137,20 @@ workbook.save(dataDir + "WorkingWithShadowEffect_out.xlsx");
 
 ## 常見問題部分
 
-1. **如何將陰影效果套用於多種形狀？**
-   - 循環遍歷形狀集合並應用 `ShadowEffect` 每種形狀。
-2. **我可以在 Aspose.Cells 中調整陰影顏色嗎？**
-   - 是的，使用 `setColor()` 方法 `ShadowEffect`。
-3. **如果我的工作簿在應用效果後無法正確儲存怎麼辦？**
-   - 確保您的檔案路徑正確並且您具有寫入權限。
-4. **如何使用 Aspose.Cells 高效處理大型 Excel 檔案？**
-   - 使用串流資料處理等節省記憶體的技術。
-5. **是否可以使用 Aspose.Cells 應用其他視覺效果？**
-   - 絕對地！探索漸層填充、3D 效果等 [Aspose 文檔](https://reference。aspose.com/cells/java/).
+**如何將陰影效果套用於多種形狀？**  
+循環遍歷形狀集合並應用 `ShadowEffect` 每種形狀。
+
+**我可以在 Aspose.Cells 中調整陰影顏色嗎？**  
+是的，使用 `setColor()` 方法 `ShadowEffect`。
+
+**如果我的工作簿在應用效果後無法正確儲存怎麼辦？**  
+確保您的檔案路徑正確並且您具有寫入權限。
+
+**如何使用 Aspose.Cells 高效處理大型 Excel 檔案？**  
+使用串流資料處理等節省記憶體的技術。
+
+**是否可以使用 Aspose.Cells 應用其他視覺效果？**  
+絕對地！探索漸層填充、3D 效果等 [Aspose 文檔](https://reference。aspose.com/cells/java/).
 
 ## 資源
 

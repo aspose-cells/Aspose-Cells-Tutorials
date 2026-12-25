@@ -175,20 +175,20 @@ Les prochaines étapes pourraient inclure l’exploration d’autres fonctionnal
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Cells ?**
-   - Aspose.Cells est une bibliothèque qui permet aux développeurs de travailler avec des fichiers Excel par programmation dans divers langages de programmation, dont Java.
-   
-2. **Comment installer Aspose.Cells pour Java ?**
-   - Utilisez les outils de gestion des dépendances Maven ou Gradle comme indiqué ci-dessus.
+**Qu'est-ce qu'Aspose.Cells ?**  
+Aspose.Cells est une bibliothèque qui permet aux développeurs de travailler avec des fichiers Excel par programmation dans divers langages de programmation, dont Java.
 
-3. **Puis-je utiliser cette solution dans des applications commerciales ?**
-   - Oui, mais vous aurez besoin d’une licence valide d’Aspose pour éviter les limitations d’évaluation.
+**Comment installer Aspose.Cells pour Java ?**  
+Utilisez les outils de gestion des dépendances Maven ou Gradle comme indiqué ci-dessus.
 
-4. **Pourquoi les largeurs de colonnes évolutives sont-elles importantes ?**
-   - Ils garantissent que vos exportations HTML s'adaptent bien à différentes tailles et résolutions d'écran.
+**Puis-je utiliser cette solution dans des applications commerciales ?**  
+Oui, mais vous aurez besoin d’une licence valide d’Aspose pour éviter les limitations d’évaluation.
 
-5. **Quels autres formats Aspose.Cells peut-il gérer en plus d'Excel ?**
-   - Outre les fichiers Excel (XLS, XLSX), il prend en charge les formats CSV, PDF et bien plus encore.
+**Pourquoi les largeurs de colonnes évolutives sont-elles importantes ?**  
+Ils garantissent que vos exportations HTML s'adaptent bien à différentes tailles et résolutions d'écran.
+
+**Quels autres formats Aspose.Cells peut-il gérer en plus d'Excel ?**  
+Outre les fichiers Excel (XLS, XLSX), il prend en charge les formats CSV, PDF et bien plus encore.
 
 Pour une exploration et une documentation plus approfondies, visitez le [Documentation d'Aspose.Cells pour Java](https://reference.aspose.com/cells/java/).
 

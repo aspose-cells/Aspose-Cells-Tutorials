@@ -166,20 +166,20 @@ En este tutorial, aprendió a crear y guardar archivos ODS con Aspose.Cells en .
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es ODS?**
-   - ODS (OpenDocument Spreadsheet) es un formato de archivo XML abierto utilizado por aplicaciones de hojas de cálculo, especialmente aquellas basadas en LibreOffice y OpenOffice.
+**¿Qué es ODS?**  
+ODS (OpenDocument Spreadsheet) es un formato de archivo XML abierto utilizado por aplicaciones de hojas de cálculo, especialmente aquellas basadas en LibreOffice y OpenOffice.
 
-2. **¿Cómo instalo Aspose.Cells para .NET?**
-   - Utilice el Administrador de paquetes NuGet o la CLI de .NET como se muestra en este tutorial.
+**¿Cómo instalo Aspose.Cells para .NET?**  
+Utilice el Administrador de paquetes NuGet o la CLI de .NET como se muestra en este tutorial.
 
-3. **¿Qué son las especificaciones ODF?**
-   - ODF (OpenDocument Format) es un estándar para archivos de documentos, incluidas hojas de cálculo, documentos de texto y presentaciones.
+**¿Qué son las especificaciones ODF?**  
+ODF (OpenDocument Format) es un estándar para archivos de documentos, incluidas hojas de cálculo, documentos de texto y presentaciones.
 
-4. **¿Puedo utilizar Aspose.Cells con otros formatos de hojas de cálculo?**
-   - Sí, Aspose.Cells admite múltiples formatos como XLSX, CSV, PDF, etc.
+**¿Puedo utilizar Aspose.Cells con otros formatos de hojas de cálculo?**  
+Sí, Aspose.Cells admite múltiples formatos como XLSX, CSV, PDF, etc.
 
-5. **¿Qué pasa si mi archivo ODS no se guarda correctamente?**
-   - Asegúrese de que las rutas de directorio sean correctas y de tener los permisos de escritura necesarios. Compruebe si hay excepciones en su código.
+**¿Qué pasa si mi archivo ODS no se guarda correctamente?**  
+Asegúrese de que las rutas de directorio sean correctas y de tener los permisos de escritura necesarios. Compruebe si hay excepciones en su código.
 
 ## Recursos
 

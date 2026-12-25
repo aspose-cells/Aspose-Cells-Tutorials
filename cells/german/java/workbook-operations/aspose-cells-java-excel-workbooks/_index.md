@@ -199,11 +199,11 @@ Sie beherrschen nun die Erstellung und Verwaltung von Excel-Arbeitsmappen mit As
 
 ## FAQ-Bereich
 
-1. **Wie installiere ich Aspose.Cells für Java in meinem Projekt?**
-   - Fügen Sie es als Abhängigkeit mit Maven oder Gradle hinzu, wie in diesem Tutorial gezeigt.
+**Wie installiere ich Aspose.Cells für Java in meinem Projekt?**  
+Fügen Sie es als Abhängigkeit mit Maven oder Gradle hinzu, wie in diesem Tutorial gezeigt.
 
-2. **Kann ich Zellenformate zusammen mit Zeilenhöhen kopieren?**
-   - Ja, verwenden `PasteType.FORMATS` um Formatierungsattribute beim Kopieren beizubehalten.
+**Kann ich Zellenformate zusammen mit Zeilenhöhen kopieren?**  
+Ja, verwenden `PasteType.FORMATS` um Formatierungsattribute beim Kopieren beizubehalten.
 
-3. **Gibt es Unterstützung für andere Excel-Dateiformate außer XLSX?**
-   - Absolut! Aspose.Cells unterstützt verschiedene Formate, darunter XLS und CSV.
+**Gibt es Unterstützung für andere Excel-Dateiformate außer XLSX?**  
+Absolut! Aspose.Cells unterstützt verschiedene Formate, darunter XLS und CSV.

@@ -212,9 +212,11 @@ Bu çözümü projelerinizde uygulamaya başlamaya hazır mısınız? Bugün den
 
 ## SSS Bölümü
 
-1. **Excel dosya sürümlerini alırken oluşan hataları nasıl düzeltebilirim?**
-   - Çalışma kitabı özelliklerine erişen kod etrafında uygun istisna işlemeyi sağlayın.
-2. **Java için Aspose.Cells parola korumalı dosyalardan bilgi alabilir mi?**
-   - Evet, kullanabilirsiniz `Workbook` bir ile `LoadOptions` şifreleri belirtmek için nesne.
-3. **Farklı Excel sürümleriyle çalışırken karşılaşılan yaygın tuzaklar nelerdir?**
-   - VBA projeleri veya makroların işlenmesi gibi sürümler arasındaki dosya formatı özelliklerindeki farklılıkların farkında olun.
+**Excel dosya sürümlerini alırken oluşan hataları nasıl düzeltebilirim?**  
+Çalışma kitabı özelliklerine erişen kod etrafında uygun istisna işlemeyi sağlayın.
+
+**Java için Aspose.Cells parola korumalı dosyalardan bilgi alabilir mi?**  
+Evet, kullanabilirsiniz `Workbook` bir ile `LoadOptions` şifreleri belirtmek için nesne.
+
+**Farklı Excel sürümleriyle çalışırken karşılaşılan yaygın tuzaklar nelerdir?**  
+VBA projeleri veya makroların işlenmesi gibi sürümler arasındaki dosya formatı özelliklerindeki farklılıkların farkında olun.

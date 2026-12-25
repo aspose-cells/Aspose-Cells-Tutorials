@@ -161,20 +161,20 @@ Sizi teşvik ediyoruz [bu çözümü uygulamaya çalışın](https://releases.as
 
 ## SSS Bölümü (H2)
 
-1. **Bunun yerine boş olmayan hücreleri nasıl filtreleyebilirim?**
-   - Kullanmak `matchNonBlanks` boş olmayan hücreleri hedefleme yöntemi.
+**Bunun yerine boş olmayan hücreleri nasıl filtreleyebilirim?**  
+Kullanmak `matchNonBlanks` boş olmayan hücreleri hedefleme yöntemi.
 
-2. **Birden fazla sütuna filtre uygulamak istersem ne olur?**
-   - Arama `matchBlanks` veya `matchNonBlanks` filtrelemek istediğiniz her sütun dizini için.
+**Birden fazla sütuna filtre uygulamak istersem ne olur?**  
+Arama `matchBlanks` veya `matchNonBlanks` filtrelemek istediğiniz her sütun dizini için.
 
-3. **Aspose.Cells büyük Excel dosyalarını verimli bir şekilde yönetebilir mi?**
-   - Evet, geniş veri kümeleriyle verimli bir şekilde çalışmak üzere tasarlanmıştır.
+**Aspose.Cells büyük Excel dosyalarını verimli bir şekilde yönetebilir mi?**  
+Evet, geniş veri kümeleriyle verimli bir şekilde çalışmak üzere tasarlanmıştır.
 
-4. **Kurulum sırasında lisanslama hatasıyla karşılaşırsam ne olur?**
-   - Lisans dosya yolunuzun doğru olduğundan ve kütüphane sürümünün lisansınızla eşleştiğinden emin olun.
+**Kurulum sırasında lisanslama hatasıyla karşılaşırsam ne olur?**  
+Lisans dosya yolunuzun doğru olduğundan ve kütüphane sürümünün lisansınızla eşleştiğinden emin olun.
 
-5. **Diğer elektronik tablo formatları için destek var mı?**
-   - Aspose.Cells, XLSX, CSV, ODS gibi çeşitli formatları destekler.
+**Diğer elektronik tablo formatları için destek var mı?**  
+Aspose.Cells, XLSX, CSV, ODS gibi çeşitli formatları destekler.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/java/)

@@ -150,16 +150,20 @@ Az Aspose.Cells Java-beli elsajátításával az Excel-táblázatok képként va
 
 ## GYIK szekció
 
-1. **Mi a legjobb formátum a munkalapok képként történő exportálásához?**
-   - A JPEG formátumot általában a minőség és a fájlméret közötti egyensúly miatt használják.
-2. **Be tudom állítani a kimeneti kép felbontását?**
-   - Igen, használom `setHorizontalResolution` és `setVerticalResolution` módszerek `ImageOrPrintOptions`.
-3. **Lehetséges csak bizonyos lapokat megjeleníteni?**
-   - Természetesen, index vagy név alapján válaszd ki a lapokat az iteráció során.
-4. **Hogyan oldhatom meg a rendereléssel kapcsolatos gyakori problémákat?**
-   - Győződjön meg arról, hogy az összes függőség megfelelően telepítve van, és ellenőrizze, hogy nem keletkezik-e kivétel a végrehajtás során.
-5. **Az Aspose.Cells hatékonyan tudja kezelni a nagy Excel fájlokat?**
-   - Igen, teljesítményre van optimalizálva, de biztosítson megfelelő rendszererőforrásokat.
+**Mi a legjobb formátum a munkalapok képként történő exportálásához?**  
+A JPEG formátumot általában a minőség és a fájlméret közötti egyensúly miatt használják.
+
+**Be tudom állítani a kimeneti kép felbontását?**  
+Igen, használom `setHorizontalResolution` és `setVerticalResolution` módszerek `ImageOrPrintOptions`.
+
+**Lehetséges csak bizonyos lapokat megjeleníteni?**  
+Természetesen, index vagy név alapján válaszd ki a lapokat az iteráció során.
+
+**Hogyan oldhatom meg a rendereléssel kapcsolatos gyakori problémákat?**  
+Győződjön meg arról, hogy az összes függőség megfelelően telepítve van, és ellenőrizze, hogy nem keletkezik-e kivétel a végrehajtás során.
+
+**Az Aspose.Cells hatékonyan tudja kezelni a nagy Excel fájlokat?**  
+Igen, teljesítményre van optimalizálva, de biztosítson megfelelő rendszererőforrásokat.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/java/)

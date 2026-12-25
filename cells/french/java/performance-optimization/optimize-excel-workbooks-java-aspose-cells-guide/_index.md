@@ -185,10 +185,13 @@ En suivant ce guide, vous avez appris à gérer et optimiser efficacement vos cl
 Prêt à vous lancer ? Implémentez cette solution dans votre prochain projet et découvrez la puissance d'une gestion optimisée d'Excel !
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Cells pour Java ?**
-   - Une bibliothèque puissante pour gérer les fichiers Excel par programmation, offrant des fonctionnalités étendues pour la création, la modification et l'enregistrement de classeurs.
-2. **Comment LightCellsDataProvider améliore-t-il les performances ?**
-   - Il fournit un moyen efficace en termes de mémoire pour gérer de grands ensembles de données en diffusant les données au lieu de tout charger en mémoire en une seule fois.
-3. **Puis-je utiliser Aspose.Cells gratuitement ?**
-   - Oui, vous pouvez télécharger une licence temporaire à des fins d’évaluation ou acheter une licence complète pour une utilisation commerciale.
+
+**Qu'est-ce qu'Aspose.Cells pour Java ?**  
+Une bibliothèque puissante pour gérer les fichiers Excel par programmation, offrant des fonctionnalités étendues pour la création, la modification et l'enregistrement de classeurs.
+
+**Comment LightCellsDataProvider améliore-t-il les performances ?**  
+Il fournit un moyen efficace en termes de mémoire pour gérer de grands ensembles de données en diffusant les données au lieu de tout charger en mémoire en une seule fois.
+
+**Puis-je utiliser Aspose.Cells gratuitement ?**  
+Oui, vous pouvez télécharger une licence temporaire à des fins d’évaluation ou acheter une licence complète pour une utilisation commerciale.
 4. **Quels sont les principaux avantages

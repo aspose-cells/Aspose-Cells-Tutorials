@@ -136,20 +136,20 @@ Trong hướng dẫn này, bạn đã học cách tải tệp HTML chính xác b
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Cells là gì?**
-   - Một thư viện mạnh mẽ để quản lý bảng tính Excel theo chương trình.
+**Aspose.Cells là gì?**  
+Một thư viện mạnh mẽ để quản lý bảng tính Excel theo chương trình.
 
-2. **Làm thế nào để xử lý các tệp HTML lớn trong Aspose.Cells?**
-   - Sử dụng xử lý khối và quản lý cài đặt bộ nhớ để cải thiện hiệu suất.
+**Làm thế nào để xử lý các tệp HTML lớn trong Aspose.Cells?**  
+Sử dụng xử lý khối và quản lý cài đặt bộ nhớ để cải thiện hiệu suất.
 
-3. **Tôi có thể chuyển đổi nhiều tệp HTML cùng lúc không?**
-   - Có, lặp lại các tệp bằng vòng lặp trong khi áp dụng cùng một cấu hình.
+**Tôi có thể chuyển đổi nhiều tệp HTML cùng lúc không?**  
+Có, lặp lại các tệp bằng vòng lặp trong khi áp dụng cùng một cấu hình.
 
-4. **Tôi phải làm gì nếu kết quả chuyển đổi của tôi không chính xác?**
-   - Xác minh các tùy chọn tải và tính toàn vẹn của tệp; cân nhắc điều chỉnh `HtmlLoadOptions` cài đặt.
+**Tôi phải làm gì nếu kết quả chuyển đổi của tôi không chính xác?**  
+Xác minh các tùy chọn tải và tính toàn vẹn của tệp; cân nhắc điều chỉnh `HtmlLoadOptions` cài đặt.
 
-5. **Có hỗ trợ cho các ngôn ngữ lập trình khác không?**
-   - Aspose.Cells hỗ trợ Java, C++ và nhiều ngôn ngữ khác—hãy kiểm tra tài liệu của họ để biết thông tin chi tiết.
+**Có hỗ trợ cho các ngôn ngữ lập trình khác không?**  
+Aspose.Cells hỗ trợ Java, C++ và nhiều ngôn ngữ khác—hãy kiểm tra tài liệu của họ để biết thông tin chi tiết.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/cells/net/)

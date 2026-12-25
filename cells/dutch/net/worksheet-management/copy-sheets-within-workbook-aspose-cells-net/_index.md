@@ -104,16 +104,22 @@ Het is cruciaal om de prestaties van uw applicatie te optimaliseren bij het gebr
 In deze tutorial heb je geleerd hoe je Aspose.Cells voor .NET kunt gebruiken om werkbladen binnen een werkmap te kopiëren met C#. Deze krachtige functie kan je Excel-automatiseringstaken aanzienlijk verbeteren. Om de mogelijkheden van Aspose.Cells verder te verkennen, kun je je verdiepen in meer geavanceerde functies of deze integreren met andere systemen in je tech-stack.
 **Volgende stappen**Probeer deze oplossing eens in uw projecten toe te passen en ervaar zelf de verbeteringen in efficiëntie!
 ## FAQ-sectie
-1. **Kan ik meerdere vellen tegelijk kopiëren?**
-   - Ja, herhaal een lijst met werkbladnamen en gebruik `AddCopy` voor elk van hen.
-2. **Is Aspose.Cells alleen compatibel met .NET Core?**
-   - Nee, zowel .NET Framework als .NET Core-toepassingen worden ondersteund.
-3. **Hoe werk ik efficiënt met grote werkmappen?**
-   - Overweeg om werkbladen in batches te verwerken om het geheugengebruik beter te beheren.
-4. **Wat als het originele blad formules bevat die verwijzen naar andere bladen?**
-   - Zorg ervoor dat de referenties correct worden bijgewerkt wanneer u vellen kopieert.
-5. **Waar kan ik meer voorbeelden vinden van het gebruik van Aspose.Cells?**
-   - Bekijk de officiële [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/).
+
+**Kan ik meerdere vellen tegelijk kopiëren?**  
+Ja, herhaal een lijst met werkbladnamen en gebruik `AddCopy` voor elk van hen.
+
+**Is Aspose.Cells alleen compatibel met .NET Core?**  
+Nee, zowel .NET Framework als .NET Core-toepassingen worden ondersteund.
+
+**Hoe werk ik efficiënt met grote werkmappen?**  
+Overweeg om werkbladen in batches te verwerken om het geheugengebruik beter te beheren.
+
+**Wat als het originele blad formules bevat die verwijzen naar andere bladen?**  
+Zorg ervoor dat de referenties correct worden bijgewerkt wanneer u vellen kopieert.
+
+**Waar kan ik meer voorbeelden vinden van het gebruik van Aspose.Cells?**  
+Bekijk de officiële [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/).
+
 ## Bronnen
 - **Documentatie**: Ontdek handleidingen en API-referenties op [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/).
 - **Download**: Download de nieuwste versie van [Aspose-releases](https://releases.aspose.com/cells/net/).

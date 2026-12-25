@@ -181,20 +181,20 @@ Los próximos pasos incluyen experimentar con diferentes conjuntos de datos y ex
 
 ## Sección de preguntas frecuentes
 
-1. **¿Puedo usar Aspose.Cells para Java sin una licencia?**
-   - Sí, pero con algunas limitaciones como las marcas de agua de evaluación en los documentos generados.
+**¿Puedo usar Aspose.Cells para Java sin una licencia?**  
+Sí, pero con algunas limitaciones como las marcas de agua de evaluación en los documentos generados.
 
-2. **¿Cómo manejo conjuntos de datos grandes en Excel usando Aspose.Cells?**
-   - Utilice técnicas de carga de datos eficientes y optimice la gestión de memoria de su aplicación Java.
+**¿Cómo manejo conjuntos de datos grandes en Excel usando Aspose.Cells?**  
+Utilice técnicas de carga de datos eficientes y optimice la gestión de memoria de su aplicación Java.
 
-3. **¿Es posible crear varias tablas dinámicas en un libro de trabajo?**
-   - Por supuesto, puedes agregar varias tablas dinámicas en diferentes hojas de trabajo dentro de un solo libro.
+**¿Es posible crear varias tablas dinámicas en un libro de trabajo?**  
+Por supuesto, puedes agregar varias tablas dinámicas en diferentes hojas de trabajo dentro de un solo libro.
 
-4. **¿Cuáles son las mejores prácticas para formatear los campos de la tabla dinámica?**
-   - Utilice los estilos y formatos integrados de Aspose.Cells para mantener la coherencia y la legibilidad.
+**¿Cuáles son las mejores prácticas para formatear los campos de la tabla dinámica?**  
+Utilice los estilos y formatos integrados de Aspose.Cells para mantener la coherencia y la legibilidad.
 
-5. **¿Cómo actualizo una tabla dinámica existente en Excel usando Aspose.Cells?**
-   - Acceda al objeto de tabla dinámica, modifique sus propiedades o fuentes de datos y guarde el libro nuevamente.
+**¿Cómo actualizo una tabla dinámica existente en Excel usando Aspose.Cells?**  
+Acceda al objeto de tabla dinámica, modifique sus propiedades o fuentes de datos y guarde el libro nuevamente.
 
 ## Recursos
 

@@ -154,16 +154,21 @@ Ebben az oktatóanyagban végigvezettük az Excel-fájlok sorainak és oszlopain
 **Következő lépések:** Kísérletezzen különböző csoportosításokkal, vagy integrálja ezeket a funkciókat meglévő Java alkalmazásaiba.
 
 ## GYIK szekció
-1. **Mi a sorok/oszlopok csoportosításának célja?**
-   - A csoportosítás a jobb olvashatóság és elemzés érdekében rendszerezi az adatokat.
-2. **Szétbonthatom a sorok csoportosítását a csoportosítás után?**
-   - Igen, használhatod `cells.ungroupRows()` vagy `cells.ungroupColumns()` a csoportosítás megfordításához.
-3. **Mi történik, ha nem szomszédos sorokat/oszlopokat próbálok csoportosítani?**
-   - A csoportosítás csak összefüggő tartományokra vonatkozik; a nem szomszédos tartományok csoportosítására tett kísérlet hibát eredményez.
-4. **Hogyan biztosíthatom, hogy a licencem megfelelően legyen beállítva az Aspose.Cells használatához?**
-   - Kövesd az Aspose weboldalán található utasításokat a licencfájl letöltéséhez és helyes alkalmazásához.
-5. **Lehetséges sorokat/oszlopokat csoportosítani több munkalapon keresztül?**
-   - Bár több munkalapon is végighaladhat, a csoportosítás munkalappéldányonként történik.
+
+**Mi a sorok/oszlopok csoportosításának célja?**  
+A csoportosítás a jobb olvashatóság és elemzés érdekében rendszerezi az adatokat.
+
+**Szétbonthatom a sorok csoportosítását a csoportosítás után?**  
+Igen, használhatod `cells.ungroupRows()` vagy `cells.ungroupColumns()` a csoportosítás megfordításához.
+
+**Mi történik, ha nem szomszédos sorokat/oszlopokat próbálok csoportosítani?**  
+A csoportosítás csak összefüggő tartományokra vonatkozik; a nem szomszédos tartományok csoportosítására tett kísérlet hibát eredményez.
+
+**Hogyan biztosíthatom, hogy a licencem megfelelően legyen beállítva az Aspose.Cells használatához?**  
+Kövesd az Aspose weboldalán található utasításokat a licencfájl letöltéséhez és helyes alkalmazásához.
+
+**Lehetséges sorokat/oszlopokat csoportosítani több munkalapon keresztül?**  
+Bár több munkalapon is végighaladhat, a csoportosítás munkalappéldányonként történik.
 
 ## Erőforrás
 - [Aspose.Cells Java dokumentáció](https://reference.aspose.com/cells/java/)

@@ -139,16 +139,21 @@ Bu eğitim boyunca, çalışma kitaplarını bir dizinden nasıl yükleyeceğini
 Aspose.Cells'i daha fazla keşfetmek için kapsamlı belgelerine dalmayı veya veri işleme ve grafikleme gibi daha gelişmiş özelliklerle denemeler yapmayı düşünün. Bir sonraki adımınız bu becerileri daha büyük bir uygulamaya entegre etmek veya mevcut iş akışlarını optimize etmek olabilir.
 
 ## SSS Bölümü
-1. **Java için Aspose.Cells nedir?**
-   - Java uygulamalarında Excel dosyalarını programlı olarak yönetmek için güçlü bir kütüphane.
-2. **Projemde Aspose.Cells'i nasıl kurarım?**
-   - Bağımlılığı eklemek için Maven veya Gradle'ı kullanın ve projenizi buna göre yapılandırın.
-3. **Lisans satın almadan Aspose.Cells'i kullanabilir miyim?**
-   - Evet, web sitelerinde bulunan ücretsiz deneme lisansıyla başlayabilirsiniz.
-4. **Bir çalışma sayfasının kağıt boyutunun otomatik olup olmadığını nasıl kontrol edebilirim?**
-   - Kullanın `isAutomaticPaperSize()` yöntemden `PageSetup` bir sınıf `Worksheet`.
-5. **Java için Aspose.Cells kullanırken karşılaşılan yaygın sorunlar nelerdir?**
-   - Hatalı dosya yolları, eksik bağımlılıklar ve kaynakların düzgün yönetilmemesi.
+
+**Java için Aspose.Cells nedir?**  
+Java uygulamalarında Excel dosyalarını programlı olarak yönetmek için güçlü bir kütüphane.
+
+**Projemde Aspose.Cells'i nasıl kurarım?**  
+Bağımlılığı eklemek için Maven veya Gradle'ı kullanın ve projenizi buna göre yapılandırın.
+
+**Lisans satın almadan Aspose.Cells'i kullanabilir miyim?**  
+Evet, web sitelerinde bulunan ücretsiz deneme lisansıyla başlayabilirsiniz.
+
+**Bir çalışma sayfasının kağıt boyutunun otomatik olup olmadığını nasıl kontrol edebilirim?**  
+Kullanın `isAutomaticPaperSize()` yöntemden `PageSetup` bir sınıf `Worksheet`.
+
+**Java için Aspose.Cells kullanırken karşılaşılan yaygın sorunlar nelerdir?**  
+Hatalı dosya yolları, eksik bağımlılıklar ve kaynakların düzgün yönetilmemesi.
 
 ## Kaynaklar
 Daha fazla bilgi için şu kaynakları inceleyin:

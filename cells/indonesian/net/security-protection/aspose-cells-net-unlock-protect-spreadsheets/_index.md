@@ -163,16 +163,21 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara membuka kolom, mengunc
 Untuk lebih mengeksplorasi kemampuan Aspose.Cells, pertimbangkan untuk mempelajari fungsi yang lebih canggih seperti pembuatan bagan atau konversi PDF. Terapkan solusi ini dalam proyek Anda hari ini!
 
 ## GYIK szekció
-1. **Bagaimana cara membuka kunci kolom tertentu dan bukan semuanya?**
-   - Sesuaikan kondisi loop untuk menargetkan kolom tertentu berdasarkan indeksnya.
-2. **Dapatkah saya menerapkan pemformatan bersyarat saat membuka kunci sel?**
-   - Ya, gunakan opsi gaya Aspose.Cells yang kaya bersamaan dengan pembukaan kunci sel.
-3. **Apa perbedaan antara `ProtectionType` pengaturan?**
-   - Masing-masing jenis membatasi tindakan yang berbeda (misalnya, mengedit konten vs. menyisipkan baris).
-4. **Bagaimana saya dapat mengoptimalkan penggunaan memori dengan buku kerja yang besar?**
-   - Terapkan teknik pemuatan lambat dan buang objek saat tidak digunakan.
-5. **Apakah ada cara untuk menerapkan perlindungan tanpa mengubah gaya sel?**
-   - Használd a `Protect` metode langsung pada objek lembar kerja, melewati perubahan gaya.
+
+**Bagaimana cara membuka kunci kolom tertentu dan bukan semuanya?**  
+Sesuaikan kondisi loop untuk menargetkan kolom tertentu berdasarkan indeksnya.
+
+**Dapatkah saya menerapkan pemformatan bersyarat saat membuka kunci sel?**  
+Ya, gunakan opsi gaya Aspose.Cells yang kaya bersamaan dengan pembukaan kunci sel.
+
+**Apa perbedaan antara `ProtectionType` pengaturan?**  
+Masing-masing jenis membatasi tindakan yang berbeda (misalnya, mengedit konten vs. menyisipkan baris).
+
+**Bagaimana saya dapat mengoptimalkan penggunaan memori dengan buku kerja yang besar?**  
+Terapkan teknik pemuatan lambat dan buang objek saat tidak digunakan.
+
+**Apakah ada cara untuk menerapkan perlindungan tanpa mengubah gaya sel?**  
+Használd a `Protect` metode langsung pada objek lembar kerja, melewati perubahan gaya.
 
 ## Erőforrás
 Untuk bacaan dan sumber daya lebih lanjut:

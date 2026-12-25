@@ -162,20 +162,20 @@ In diesem Tutorial haben Sie gelernt, wie Sie Ihre Excel-Arbeitsblätter mit Asp
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Cells?**
-   - Eine leistungsstarke Bibliothek zum Verwalten von Excel-Dateien in .NET-Umgebungen, die eine breite Palette an Funktionen einschließlich Blattschutz bietet.
+**Was ist Aspose.Cells?**  
+Eine leistungsstarke Bibliothek zum Verwalten von Excel-Dateien in .NET-Umgebungen, die eine breite Palette an Funktionen einschließlich Blattschutz bietet.
 
-2. **Wie gehe ich mit Fehlern bei der Anwendung des Kennwortschutzes um?**
-   - Stellen Sie sicher, dass Sie die richtigen Dateipfade haben und dass Ihre Lizenz (falls erforderlich) richtig eingerichtet ist.
+**Wie gehe ich mit Fehlern bei der Anwendung des Kennwortschutzes um?**  
+Stellen Sie sicher, dass Sie die richtigen Dateipfade haben und dass Ihre Lizenz (falls erforderlich) richtig eingerichtet ist.
 
-3. **Kann ich nur bestimmte Teile eines Arbeitsblatts schützen?**
-   - Ja, Aspose.Cells ermöglicht eine detaillierte Kontrolle darüber, welche Elemente in einem Arbeitsblatt geschützt sind.
+**Kann ich nur bestimmte Teile eines Arbeitsblatts schützen?**  
+Ja, Aspose.Cells ermöglicht eine detaillierte Kontrolle darüber, welche Elemente in einem Arbeitsblatt geschützt sind.
 
-4. **Ist es möglich, den Schutz eines Arbeitsblatts aufzuheben?**
-   - Absolut. Nutzen Sie die `Unprotect` Methode mit dem richtigen Passwort.
+**Ist es möglich, den Schutz eines Arbeitsblatts aufzuheben?**  
+Absolut. Nutzen Sie die `Unprotect` Methode mit dem richtigen Passwort.
 
-5. **Welche Dateiformate unterstützt Aspose.Cells zum Schutz von Blättern?**
-   - Es unterstützt verschiedene Excel-Formate, darunter XLS, XLSX und mehr.
+**Welche Dateiformate unterstützt Aspose.Cells zum Schutz von Blättern?**  
+Es unterstützt verschiedene Excel-Formate, darunter XLS, XLSX und mehr.
 
 ## Ressourcen
 

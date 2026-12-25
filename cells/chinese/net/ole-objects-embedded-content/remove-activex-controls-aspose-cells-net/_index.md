@@ -130,16 +130,21 @@ wb.Save(outputDir + "RemoveActiveXControl_our.xlsx");
 通过本指南，您学习了如何使用 Aspose.Cells for .NET 从 Excel 工作簿中有效地移除 ActiveX 控件。此功能可以显著简化您处理复杂电子表格时的工作流程。为了进一步提升您的技能，您可以探索 Aspose.Cells 库的更多功能并将其集成到您的项目中。
 
 ## 常见问题解答部分
-1. **什么是 ActiveX 控件？**
-   - ActiveX 控件是一种软件组件，用于向 Excel 文件添加按钮或组合框等交互元素。
-2. **我可以将 Aspose.Cells 与 .NET Core 一起使用吗？**
-   - 是的，Aspose.Cells for .NET 支持 .NET Core 及更高版本。
-3. **使用 Aspose.Cells 是否需要付费？**
-   - 可以免费试用，但长期使用需要购买许可证或获取临时许可证。
-4. **删除 ActiveX 控件时如何处理错误？**
-   - 使用 try-catch 块来优雅地管理异常并记录错误以进行故障排除。
-5. **我可以一次删除多个 ActiveX 控件吗？**
-   - 是的，迭代 `Shapes` 根据需要收集并应用删除逻辑。
+
+**什么是 ActiveX 控件？**  
+ActiveX 控件是一种软件组件，用于向 Excel 文件添加按钮或组合框等交互元素。
+
+**我可以将 Aspose.Cells 与 .NET Core 一起使用吗？**  
+是的，Aspose.Cells for .NET 支持 .NET Core 及更高版本。
+
+**使用 Aspose.Cells 是否需要付费？**  
+可以免费试用，但长期使用需要购买许可证或获取临时许可证。
+
+**删除 ActiveX 控件时如何处理错误？**  
+使用 try-catch 块来优雅地管理异常并记录错误以进行故障排除。
+
+**我可以一次删除多个 ActiveX 控件吗？**  
+是的，迭代 `Shapes` 根据需要收集并应用删除逻辑。
 
 ## 资源
 - [Aspose.Cells文档](https://reference.aspose.com/cells/net/)

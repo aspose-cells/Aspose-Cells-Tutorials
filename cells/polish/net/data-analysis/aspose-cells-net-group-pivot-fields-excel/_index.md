@@ -151,20 +151,20 @@ Gotowy na kolejny krok? Odkryj więcej funkcji Aspose.Cells lub zacznij integrow
 
 ## Sekcja FAQ
 
-1. **Jak zainstalować Aspose.Cells dla .NET?**
-   - Użyj menedżera pakietów NuGet lub poleceń .NET CLI zgodnie z opisem w sekcji dotyczącej konfiguracji.
+**Jak zainstalować Aspose.Cells dla .NET?**  
+Użyj menedżera pakietów NuGet lub poleceń .NET CLI zgodnie z opisem w sekcji dotyczącej konfiguracji.
 
-2. **Czy mogę grupować pola według niestandardowych okresów przy użyciu Aspose.Cells?**
-   - Tak, określ dowolny okres czasu, dostosowując `DateTime` lista typów zakresów i grupowań.
+**Czy mogę grupować pola według niestandardowych okresów przy użyciu Aspose.Cells?**  
+Tak, określ dowolny okres czasu, dostosowując `DateTime` lista typów zakresów i grupowań.
 
-3. **Co zrobić, jeśli tabela przestawna nie odświeża się prawidłowo?**
-   - Upewnij się, że `RefreshDataFlag` jest ustawiane na true przed odświeżeniem danych i ponownym ich obliczeniem.
+**Co zrobić, jeśli tabela przestawna nie odświeża się prawidłowo?**  
+Upewnij się, że `RefreshDataFlag` jest ustawiane na true przed odświeżeniem danych i ponownym ich obliczeniem.
 
-4. **Czy istnieje sposób na zastosowanie tego w scenariuszach przetwarzania wsadowego?**
-   - Przetwarzaj wiele plików Excela lub arkuszy kalkulacyjnych iteracyjnie w ramach tej samej logiki aplikacji.
+**Czy istnieje sposób na zastosowanie tego w scenariuszach przetwarzania wsadowego?**  
+Przetwarzaj wiele plików Excela lub arkuszy kalkulacyjnych iteracyjnie w ramach tej samej logiki aplikacji.
 
-5. **Gdzie mogę uzyskać pomoc, jeśli wystąpią problemy?**
-   - Odwiedź oficjalne forum wsparcia Aspose, aby uzyskać pomoc w rozwiązaniu wszelkich problemów technicznych.
+**Gdzie mogę uzyskać pomoc, jeśli wystąpią problemy?**  
+Odwiedź oficjalne forum wsparcia Aspose, aby uzyskać pomoc w rozwiązaniu wszelkich problemów technicznych.
 
 ## Zasoby
 

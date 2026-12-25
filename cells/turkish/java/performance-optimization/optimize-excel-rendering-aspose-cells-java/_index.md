@@ -191,20 +191,20 @@ Becerilerinizi daha da ileri götürmeye hazır mısınız? Bu teknikleri gerçe
 
 ## SSS Bölümü
 
-1. **Birden fazla sayfayı tek bir görüntüye dönüştürebilir miyim?**
-   - Evet, yapılandırabilirsiniz `SheetRender` gerektiğinde birden fazla sayfayı birleştirme nesnesi.
+**Birden fazla sayfayı tek bir görüntüye dönüştürebilir miyim?**  
+Evet, yapılandırabilirsiniz `SheetRender` gerektiğinde birden fazla sayfayı birleştirme nesnesi.
 
-2. **Büyük Excel dosyalarını nasıl idare edebilirim?**
-   - Verimli bellek yönetimi uygulamalarını kullanın ve büyük dosyaları işleme için daha küçük bölümlere ayırmayı düşünün.
+**Büyük Excel dosyalarını nasıl idare edebilirim?**  
+Verimli bellek yönetimi uygulamalarını kullanın ve büyük dosyaları işleme için daha küçük bölümlere ayırmayı düşünün.
 
-3. **Aspose.Cells'i kullanmak ücretsiz mi?**
-   - Deneme sürümü mevcut ancak tüm fonksiyonları sınırsız kullanabilmek için lisans gerekiyor.
+**Aspose.Cells'i kullanmak ücretsiz mi?**  
+Deneme sürümü mevcut ancak tüm fonksiyonları sınırsız kullanabilmek için lisans gerekiyor.
 
-4. **Desteklenen resim formatları nelerdir?**
-   - Aspose.Cells PNG, JPEG ve BMP gibi çeşitli formatları destekler.
+**Desteklenen resim formatları nelerdir?**  
+Aspose.Cells PNG, JPEG ve BMP gibi çeşitli formatları destekler.
 
-5. **İşleme hatalarını nasıl çözebilirim?**
-   - Yapılandırma seçeneklerinizi kontrol edin ve Excel dosya yolunun doğru olduğundan emin olun. Sorunlar devam ederse Aspose destek forumlarına danışın.
+**İşleme hatalarını nasıl çözebilirim?**  
+Yapılandırma seçeneklerinizi kontrol edin ve Excel dosya yolunun doğru olduğundan emin olun. Sorunlar devam ederse Aspose destek forumlarına danışın.
 
 ## Kaynaklar
 - Belgeler: [Aspose.Cells Java Referansı](https://reference.aspose.com/cells/java/)

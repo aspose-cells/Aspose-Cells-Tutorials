@@ -126,16 +126,21 @@ Um eine optimale Leistung bei der Arbeit mit Aspose.Cells und großen Datensätz
 Sie haben nun gelernt, wie Sie Aspose.Cells für .NET einrichten und nutzen, um XML-Map-Abfragen in Excel mit C# durchzuführen. Mit diesem Wissen können Sie Ihre Anwendungen durch die effiziente Integration komplexer Datenstrukturen verbessern. Experimentieren Sie zur weiteren Erkundung mit verschiedenen Abfragepfaden oder integrieren Sie diese Funktionen in größere Systeme.
 
 ## FAQ-Bereich
-1. **Was ist eine XML-Map in Excel?**
-   - Eine XML-Zuordnung ermöglicht die Zuordnung von XML-Datenelementen zu bestimmten Zellen innerhalb eines Excel-Arbeitsblatts.
-2. **Kann ich Aspose.Cells für .NET verwenden, ohne sofort eine Lizenz zu erwerben?**
-   - Ja, Sie können mit einer kostenlosen Testversion oder einer temporären Lizenz zu Evaluierungszwecken beginnen.
-3. **Wie gehe ich effizient mit großen XML-Dateien um?**
-   - Optimieren Sie, indem Sie präzise Pfade abfragen und den Speicher während der Verarbeitung effektiv verwalten.
-4. **Ist es möglich, Excel-Daten aus einer XML-Quelle automatisch zu aktualisieren?**
-   - Auf jeden Fall. Durch die Nutzung der XML-Map-Funktion sind dynamische Aktualisierungen auf Grundlage von XML-Datenänderungen möglich.
-5. **Wo finde ich weitere Ressourcen oder Support für Aspose.Cells?**
-   - Besuchen [Aspose-Dokumentation](https://reference.aspose.com/cells/net/) und ihre [Support-Forum](https://forum.aspose.com/c/cells/9) für ausführliche Anleitungen und Community-Hilfe.
+
+**Was ist eine XML-Map in Excel?**  
+Eine XML-Zuordnung ermöglicht die Zuordnung von XML-Datenelementen zu bestimmten Zellen innerhalb eines Excel-Arbeitsblatts.
+
+**Kann ich Aspose.Cells für .NET verwenden, ohne sofort eine Lizenz zu erwerben?**  
+Ja, Sie können mit einer kostenlosen Testversion oder einer temporären Lizenz zu Evaluierungszwecken beginnen.
+
+**Wie gehe ich effizient mit großen XML-Dateien um?**  
+Optimieren Sie, indem Sie präzise Pfade abfragen und den Speicher während der Verarbeitung effektiv verwalten.
+
+**Ist es möglich, Excel-Daten aus einer XML-Quelle automatisch zu aktualisieren?**  
+Auf jeden Fall. Durch die Nutzung der XML-Map-Funktion sind dynamische Aktualisierungen auf Grundlage von XML-Datenänderungen möglich.
+
+**Wo finde ich weitere Ressourcen oder Support für Aspose.Cells?**  
+Besuchen [Aspose-Dokumentation](https://reference.aspose.com/cells/net/) und ihre [Support-Forum](https://forum.aspose.com/c/cells/9) für ausführliche Anleitungen und Community-Hilfe.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose.Cells .NET-Referenz](https://reference.aspose.com/cells/net/)

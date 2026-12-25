@@ -171,16 +171,20 @@ Siguiendo esta guía, ha aprendido a aprovechar Aspose.Cells Java para optimizar
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo configuro una versión de prueba de Aspose.Cells Java?**
-   - Descargar desde [Página de prueba gratuita de Aspose](https://releases.aspose.com/cells/java/).
-2. **¿Puedo guardar páginas específicas en PDF usando Aspose.Cells para Java?**
-   - Sí, al implementar la `IPageSavingCallback` interfaz.
-3. **¿Cuáles son los problemas comunes al guardar libros de trabajo como PDF?**
-   - Los errores de ruta de archivo y las restricciones de licencia son culpables frecuentes.
-4. **¿Cómo manejo archivos grandes de Excel con Aspose.Cells?**
-   - Optimice el uso de la memoria y configure los ajustes de JVM en consecuencia.
-5. **¿Dónde puedo obtener soporte para Aspose.Cells Java?**
-   - Visita el [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9) para obtener ayuda.
+**¿Cómo configuro una versión de prueba de Aspose.Cells Java?**  
+Descargar desde [Página de prueba gratuita de Aspose](https://releases.aspose.com/cells/java/).
+
+**¿Puedo guardar páginas específicas en PDF usando Aspose.Cells para Java?**  
+Sí, al implementar la `IPageSavingCallback` interfaz.
+
+**¿Cuáles son los problemas comunes al guardar libros de trabajo como PDF?**  
+Los errores de ruta de archivo y las restricciones de licencia son culpables frecuentes.
+
+**¿Cómo manejo archivos grandes de Excel con Aspose.Cells?**  
+Optimice el uso de la memoria y configure los ajustes de JVM en consecuencia.
+
+**¿Dónde puedo obtener soporte para Aspose.Cells Java?**  
+Visita el [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9) para obtener ayuda.
 
 ## Recursos
 - **Documentación:** Guía completa en [Documentación de Aspose.Cells](https://reference.aspose.com/cells/java)

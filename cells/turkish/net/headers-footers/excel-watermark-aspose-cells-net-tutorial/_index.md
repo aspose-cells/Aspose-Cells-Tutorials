@@ -144,16 +144,21 @@ Excel sayfalarında filigran eklemek ve şekilleri kilitlemek için Aspose.Cells
 Daha fazla özelleştirme seçeneğini keşfedin [Aspose.Cells belgeleri](https://reference.aspose.com/cells/net/) veya bu işlevleri, güçlü belge yönetimi gerektiren daha büyük sistemlere entegre etmeyi deneyin.
 
 ## SSS Bölümü
-1. **Filigran metnini nasıl değiştirebilirim?**
-   - İkinci parametreyi değiştirin `AddTextEffect()` İstediğiniz metinle yöntemi kullanın.
-2. **Filigranımda farklı yazı tipleri kullanabilir miyim?**
-   - Evet, üçüncü parametreyi değiştirerek herhangi bir yazı tipini belirtin `AddTextEffect()`.
-3. **Excel dosyam büyükse ve yüklemesi yavaşsa ne yapmalıyım?**
-   - Kodunuzu yalnızca çalışma kitabının gerekli kısımlarını yükleyecek şekilde optimize etmeyi veya Aspose.Cells'te bulunan performans ayarlama seçeneklerini kullanmayı düşünün.
-4. **Filigranı sonradan kaldırmak mümkün müdür?**
-   - Evet, şekilleri bulundukları çalışma sayfası koleksiyonundan silebilirsiniz.
-5. **Bu çözümü toplu işlemede nasıl uygularım?**
-   - Verimlilik için benzer mantığı döngüler veya eşzamansız görevler içerisinde uygulayarak birden fazla çalışma kitabı üzerinde yineleme yapın.
+
+**Filigran metnini nasıl değiştirebilirim?**  
+İkinci parametreyi değiştirin `AddTextEffect()` İstediğiniz metinle yöntemi kullanın.
+
+**Filigranımda farklı yazı tipleri kullanabilir miyim?**  
+Evet, üçüncü parametreyi değiştirerek herhangi bir yazı tipini belirtin `AddTextEffect()`.
+
+**Excel dosyam büyükse ve yüklemesi yavaşsa ne yapmalıyım?**  
+Kodunuzu yalnızca çalışma kitabının gerekli kısımlarını yükleyecek şekilde optimize etmeyi veya Aspose.Cells'te bulunan performans ayarlama seçeneklerini kullanmayı düşünün.
+
+**Filigranı sonradan kaldırmak mümkün müdür?**  
+Evet, şekilleri bulundukları çalışma sayfası koleksiyonundan silebilirsiniz.
+
+**Bu çözümü toplu işlemede nasıl uygularım?**  
+Verimlilik için benzer mantığı döngüler veya eşzamansız görevler içerisinde uygulayarak birden fazla çalışma kitabı üzerinde yineleme yapın.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/)

@@ -183,20 +183,20 @@ Considere llevar esto un paso más allá integrándolo con otros sistemas o auto
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cuál es el uso principal de los marcadores PDF en archivos Excel?**
-   - Para mejorar la navegación dentro de documentos complejos, permitiendo a los usuarios saltar directamente a secciones o puntos de datos específicos.
+**¿Cuál es el uso principal de los marcadores PDF en archivos Excel?**  
+Para mejorar la navegación dentro de documentos complejos, permitiendo a los usuarios saltar directamente a secciones o puntos de datos específicos.
 
-2. **¿Puedo crear marcadores sin escribir código?**
-   - Aspose.Cells requiere acceso programático; sin embargo, simplifica el proceso a través de su API en comparación con los métodos manuales.
+**¿Puedo crear marcadores sin escribir código?**  
+Aspose.Cells requiere acceso programático; sin embargo, simplifica el proceso a través de su API en comparación con los métodos manuales.
 
-3. **¿Cómo manejo archivos grandes de Excel al crear PDF con marcadores?**
-   - Cargue únicamente las hojas de trabajo necesarias y optimice el procesamiento de datos para administrar la memoria de manera eficiente.
+**¿Cómo manejo archivos grandes de Excel al crear PDF con marcadores?**  
+Cargue únicamente las hojas de trabajo necesarias y optimice el procesamiento de datos para administrar la memoria de manera eficiente.
 
-4. **¿Existen limitaciones en los niveles de anidamiento de marcadores en Aspose.Cells para .NET?**
-   - Si bien no existen límites explícitos, tenga en cuenta la experiencia del usuario y la legibilidad del documento al diseñar estructuras profundamente anidadas.
+**¿Existen limitaciones en los niveles de anidamiento de marcadores en Aspose.Cells para .NET?**  
+Si bien no existen límites explícitos, tenga en cuenta la experiencia del usuario y la legibilidad del documento al diseñar estructuras profundamente anidadas.
 
-5. **¿Qué otras características ofrece Aspose.Cells para la conversión de PDF?**
-   - Admite varias opciones como personalizar la configuración de la página, incrustar fuentes y agregar marcas de agua a sus PDF.
+**¿Qué otras características ofrece Aspose.Cells para la conversión de PDF?**  
+Admite varias opciones como personalizar la configuración de la página, incrustar fuentes y agregar marcas de agua a sus PDF.
 
 ## Recursos
 

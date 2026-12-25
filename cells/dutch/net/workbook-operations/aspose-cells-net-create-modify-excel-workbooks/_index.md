@@ -150,16 +150,21 @@ Door de functies en technieken die in deze handleiding worden beschreven onder d
 - Ontdek de integratiemogelijkheden door uw applicaties te verbinden met andere systemen met behulp van de robuuste API van Aspose.Cells.
 
 ## FAQ-sectie
-1. **Hoe kan ik verschillende teksteffecten toepassen in Excel-cellen?**
-   - Gebruik de `Style` object om de eigenschappen van het lettertype te wijzigen, zoals superscript, subscript, vet, cursief, etc.
-2. **Is het mogelijk om met bestaande Excel-bestanden te werken met Aspose.Cells?**
-   - Ja, u kunt elk bestaand Excel-bestand laden en bewerken door het pad ervan door te geven aan de `Workbook` constructeur.
-3. **Wat zijn enkele veelvoorkomende problemen bij het opslaan van een werkmap?**
-   - Zorg ervoor dat alle paden geldig zijn en dat u schrijfrechten hebt voor de opgegeven directory.
-4. **Kan ik Aspose.Cells gebruiken met niet-.NET-talen?**
-   - Ja, Aspose biedt versies van zijn bibliotheken aan voor Java, C++ en meer. Raadpleeg hun documentatie voor meer informatie.
-5. **Hoe kan ik grote Excel-bestanden efficiënt verwerken?**
-   - Gebruik streaming-API's en optimaliseer de gegevensverwerking om het geheugengebruik effectief te beheren.
+
+**Hoe kan ik verschillende teksteffecten toepassen in Excel-cellen?**  
+Gebruik de `Style` object om de eigenschappen van het lettertype te wijzigen, zoals superscript, subscript, vet, cursief, etc.
+
+**Is het mogelijk om met bestaande Excel-bestanden te werken met Aspose.Cells?**  
+Ja, u kunt elk bestaand Excel-bestand laden en bewerken door het pad ervan door te geven aan de `Workbook` constructeur.
+
+**Wat zijn enkele veelvoorkomende problemen bij het opslaan van een werkmap?**  
+Zorg ervoor dat alle paden geldig zijn en dat u schrijfrechten hebt voor de opgegeven directory.
+
+**Kan ik Aspose.Cells gebruiken met niet-.NET-talen?**  
+Ja, Aspose biedt versies van zijn bibliotheken aan voor Java, C++ en meer. Raadpleeg hun documentatie voor meer informatie.
+
+**Hoe kan ik grote Excel-bestanden efficiënt verwerken?**  
+Gebruik streaming-API's en optimaliseer de gegevensverwerking om het geheugengebruik effectief te beheren.
 
 ## Bronnen
 - [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/)

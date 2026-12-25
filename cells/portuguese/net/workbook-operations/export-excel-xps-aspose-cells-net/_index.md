@@ -176,20 +176,20 @@ Ao longo deste guia, você aprendeu a usar o Aspose.Cells para .NET de forma efi
 
 ## Seção de perguntas frequentes
 
-1. **Qual é a diferença entre XPS e PDF?**
-   - Ambos são formatos de documento de layout fixo, mas o XPS está mais alinhado com a arquitetura de impressão do Windows.
+**Qual é a diferença entre XPS e PDF?**  
+Ambos são formatos de documento de layout fixo, mas o XPS está mais alinhado com a arquitetura de impressão do Windows.
 
-2. **Posso converter o Excel para outros formatos de imagem usando o Aspose.Cells?**
-   - Sim, você pode configurar `ImageOrPrintOptions` para salvar em vários formatos de imagem, como PNG ou JPEG.
+**Posso converter o Excel para outros formatos de imagem usando o Aspose.Cells?**  
+Sim, você pode configurar `ImageOrPrintOptions` para salvar em vários formatos de imagem, como PNG ou JPEG.
 
-3. **Como lidar com o licenciamento para aplicações de larga escala?**
-   - Para uso empresarial, considere adquirir uma licença comercial de [Aspose](https://purchase.aspose.com/buy).
+**Como lidar com o licenciamento para aplicações de larga escala?**  
+Para uso empresarial, considere adquirir uma licença comercial de [Aspose](https://purchase.aspose.com/buy).
 
-4. **Há alguma limitação ao renderizar pastas de trabalho grandes?**
-   - A renderização de pastas de trabalho muito grandes pode exigir otimizações para gerenciar o uso de memória de forma eficaz.
+**Há alguma limitação ao renderizar pastas de trabalho grandes?**  
+A renderização de pastas de trabalho muito grandes pode exigir otimizações para gerenciar o uso de memória de forma eficaz.
 
-5. **Como posso solucionar problemas com o Aspose.Cells?**
-   - Consulte a documentação completa ou entre em contato com o [Fórum da comunidade Aspose](https://forum.aspose.com/c/cells/9) para suporte.
+**Como posso solucionar problemas com o Aspose.Cells?**  
+Consulte a documentação completa ou entre em contato com o [Fórum da comunidade Aspose](https://forum.aspose.com/c/cells/9) para suporte.
 
 ## Recursos
 

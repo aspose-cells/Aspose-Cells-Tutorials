@@ -161,16 +161,21 @@ Anda telah mempelajari cara menggunakan Aspose.Cells for .NET untuk mengelola Pi
 **Cselekvésre ösztönzés:** Terapkan solusi ini dalam proyek Anda berikutnya dan ubah alur kerja Excel Anda!
 
 ## GYIK szekció
-1. **Hogyan telepíthetem az Aspose.Cells for .NET-et?**
-   - Gunakan manajer paket NuGet atau perintah .NET CLI seperti yang dijelaskan di atas.
-2. **Használhatom az Aspose.Cells-t licenc nélkül?**
-   - Ya, mulailah dengan uji coba gratis untuk mengevaluasi fitur.
-3. **Apa perbedaan antara total keseluruhan dan subtotal di PivotTable?**
-   - Total keseluruhan memberikan ringkasan keseluruhan untuk semua baris data, sementara subtotal menawarkan ringkasan pada berbagai tingkat dalam hierarki data Anda.
-4. **Apakah mungkin untuk mengotomatisasi tugas Excel menggunakan Aspose.Cells?**
-   - Tentu saja! Aspose.Cells memungkinkan kemampuan otomatisasi yang luas dalam buku kerja Excel.
-5. **Hol találok további forrásokat az Aspose.Cells-szel kapcsolatban?**
-   - Fedezze fel a [hivatalos dokumentáció](https://reference.aspose.com/cells/net/) dan forum dukungan komunitas untuk panduan lebih lanjut.
+
+**Hogyan telepíthetem az Aspose.Cells for .NET-et?**  
+Gunakan manajer paket NuGet atau perintah .NET CLI seperti yang dijelaskan di atas.
+
+**Használhatom az Aspose.Cells-t licenc nélkül?**  
+Ya, mulailah dengan uji coba gratis untuk mengevaluasi fitur.
+
+**Apa perbedaan antara total keseluruhan dan subtotal di PivotTable?**  
+Total keseluruhan memberikan ringkasan keseluruhan untuk semua baris data, sementara subtotal menawarkan ringkasan pada berbagai tingkat dalam hierarki data Anda.
+
+**Apakah mungkin untuk mengotomatisasi tugas Excel menggunakan Aspose.Cells?**  
+Tentu saja! Aspose.Cells memungkinkan kemampuan otomatisasi yang luas dalam buku kerja Excel.
+
+**Hol találok további forrásokat az Aspose.Cells-szel kapcsolatban?**  
+Fedezze fel a [hivatalos dokumentáció](https://reference.aspose.com/cells/net/) dan forum dukungan komunitas untuk panduan lebih lanjut.
 
 ## Erőforrás
 - Dokumentáció: [Aspose.Cells .NET API referencia](https://reference.aspose.com/cells/net/)

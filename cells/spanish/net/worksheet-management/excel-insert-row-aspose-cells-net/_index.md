@@ -93,16 +93,22 @@ Al trabajar con grandes conjuntos de datos, tenga en cuenta los siguientes conse
 Ya aprendió a insertar filas eficientemente en una hoja de cálculo de Excel con Aspose.Cells para .NET. Esta guía abordó la configuración de la biblioteca, la implementación de la inserción de filas y brindó información sobre aplicaciones prácticas y consideraciones de rendimiento.
 **Próximos pasos:** Explore otras funciones de Aspose.Cells, como el formato de celdas o la validación de datos, para mejorar aún más sus capacidades de automatización de Excel.
 ## Sección de preguntas frecuentes (H2)
-1. **¿Cómo manejo archivos grandes de Excel con Aspose.Cells?**
-   - Utilice técnicas de transmisión y operaciones por lotes para administrar la memoria de manera eficiente.
-2. **¿Puedo insertar varias filas a la vez usando Aspose.Cells?**
-   - Sí, usa el `InsertRows` método para insertar más de una fila simultáneamente.
-3. **¿Qué pasa si mi formato de archivo de Excel es diferente (por ejemplo, .xlsx)?**
-   - Aspose.Cells admite varios formatos; simplemente ajuste la extensión y la inicialización de la ruta de archivo según corresponda.
-4. **¿Existe un límite en la cantidad de filas que puedo insertar?**
-   - El límite generalmente depende de la memoria del sistema, pero Aspose.Cells maneja archivos grandes de manera efectiva con una gestión adecuada de los recursos.
-5. **¿Cómo manejo las excepciones durante las operaciones de Excel?**
-   - Implemente bloques try-catch alrededor de su código para administrar con elegancia los errores y garantizar que los recursos se liberen correctamente.
+
+**¿Cómo manejo archivos grandes de Excel con Aspose.Cells?**  
+Utilice técnicas de transmisión y operaciones por lotes para administrar la memoria de manera eficiente.
+
+**¿Puedo insertar varias filas a la vez usando Aspose.Cells?**  
+Sí, usa el `InsertRows` método para insertar más de una fila simultáneamente.
+
+**¿Qué pasa si mi formato de archivo de Excel es diferente (por ejemplo, .xlsx)?**  
+Aspose.Cells admite varios formatos; simplemente ajuste la extensión y la inicialización de la ruta de archivo según corresponda.
+
+**¿Existe un límite en la cantidad de filas que puedo insertar?**  
+El límite generalmente depende de la memoria del sistema, pero Aspose.Cells maneja archivos grandes de manera efectiva con una gestión adecuada de los recursos.
+
+**¿Cómo manejo las excepciones durante las operaciones de Excel?**  
+Implemente bloques try-catch alrededor de su código para administrar con elegancia los errores y garantizar que los recursos se liberen correctamente.
+
 ## Recursos
 - [Documentación de Aspose.Cells para .NET](https://reference.aspose.com/cells/net/)
 - [Descargar Aspose.Cells para .NET](https://releases.aspose.com/cells/net/)

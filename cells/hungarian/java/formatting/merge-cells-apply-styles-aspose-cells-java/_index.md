@@ -167,16 +167,21 @@ A következő lépések közé tartozik az Aspose.Cells fejlettebb funkcióinak 
 **Készen állsz kipróbálni ezeket a technikákat?** Menj át a [Aspose dokumentáció](https://reference.aspose.com/cells/java/) további olvasmányokért és letöltésért a könyvtárból [hivatalos oldal](https://releases.aspose.com/cells/java/).
 
 ## GYIK szekció
-1. **Mire használják az Aspose.Cells for Java-t?**
-   - Ez egy hatékony könyvtár Excel fájlok létrehozásához, módosításához és konvertálásához Java alkalmazásokban.
-2. **Használhatom az Aspose.Cells-t licenc vásárlása nélkül?**
-   - Igen, korlátozott funkciókkal használhatod ingyenes próbaverzióval vagy ideiglenes licenccel.
-3. **Hogyan alkalmazhatok stílusokat egyszerre több cellára?**
-   - Használjon ciklusokat vagy tartományobjektumokat a stílusok hatékony alkalmazásához egy cellatartományon.
-4. **Vannak-e támogatások más fájlformátumokhoz az Excelen kívül?**
-   - Az Aspose.Cells különféle formátumokat támogat, például CSV-t, ODS-t és egyebeket.
-5. **Milyen előnyei vannak a cellák egyesítésének az Excel fájlokban?**
-   - Az egyesítés javítja az olvashatóságot azáltal, hogy egyetlen cellába vonja össze az információkat, ami ideális fejlécekhez vagy kombinált adatmezőkhöz.
+
+**Mire használják az Aspose.Cells for Java-t?**  
+Ez egy hatékony könyvtár Excel fájlok létrehozásához, módosításához és konvertálásához Java alkalmazásokban.
+
+**Használhatom az Aspose.Cells-t licenc vásárlása nélkül?**  
+Igen, korlátozott funkciókkal használhatod ingyenes próbaverzióval vagy ideiglenes licenccel.
+
+**Hogyan alkalmazhatok stílusokat egyszerre több cellára?**  
+Használjon ciklusokat vagy tartományobjektumokat a stílusok hatékony alkalmazásához egy cellatartományon.
+
+**Vannak-e támogatások más fájlformátumokhoz az Excelen kívül?**  
+Az Aspose.Cells különféle formátumokat támogat, például CSV-t, ODS-t és egyebeket.
+
+**Milyen előnyei vannak a cellák egyesítésének az Excel fájlokban?**  
+Az egyesítés javítja az olvashatóságot azáltal, hogy egyetlen cellába vonja össze az információkat, ami ideális fejlécekhez vagy kombinált adatmezőkhöz.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/java/)

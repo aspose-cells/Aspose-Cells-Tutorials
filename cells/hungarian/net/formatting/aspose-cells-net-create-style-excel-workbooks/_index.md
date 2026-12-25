@@ -164,16 +164,21 @@ Képességeid fejlesztéséhez:
 - Integrálja az Aspose.Cells-t szélesebb körű alkalmazásokba a benne rejlő összes lehetőség kihasználása érdekében.
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells .NET-hez?**
-   - Robusztus függvénytár Excel-fájlok .NET-alkalmazásokban történő kezeléséhez, amely lehetővé teszi a munkafüzetek programozott létrehozását és formázását.
-2. **Hogyan telepíthetem az Aspose.Cells for .NET-et?**
-   - Használja a NuGet csomagkezelőt vagy a .NET CLI-t a korábban bemutatott módon, hogy hozzáadja a projekthez.
-3. **Alkalmazhatok stílusokat egyszerre több cellára?**
-   - Igen, egy stílusobjektum létrehozásával és annak az egyes cellákra való alkalmazásával.
-4. **Milyen gyakori felhasználási módjai vannak az Aspose.Cells üzleti alkalmazásokban?**
-   - A pénzügyi jelentéskészítés, az adatelemzés és a készletgazdálkodás népszerű felhasználási esetek.
-5. **Hogyan menthetek el egy Excel fájlt az Aspose.Cells segítségével?**
-   - Használd a `Save` a Workbook objektum metódusa a munkafüzet kívánt helyen való megőrzéséhez.
+
+**Mi az Aspose.Cells .NET-hez?**  
+Robusztus függvénytár Excel-fájlok .NET-alkalmazásokban történő kezeléséhez, amely lehetővé teszi a munkafüzetek programozott létrehozását és formázását.
+
+**Hogyan telepíthetem az Aspose.Cells for .NET-et?**  
+Használja a NuGet csomagkezelőt vagy a .NET CLI-t a korábban bemutatott módon, hogy hozzáadja a projekthez.
+
+**Alkalmazhatok stílusokat egyszerre több cellára?**  
+Igen, egy stílusobjektum létrehozásával és annak az egyes cellákra való alkalmazásával.
+
+**Milyen gyakori felhasználási módjai vannak az Aspose.Cells üzleti alkalmazásokban?**  
+A pénzügyi jelentéskészítés, az adatelemzés és a készletgazdálkodás népszerű felhasználási esetek.
+
+**Hogyan menthetek el egy Excel fájlt az Aspose.Cells segítségével?**  
+Használd a `Save` a Workbook objektum metódusa a munkafüzet kívánt helyen való megőrzéséhez.
 
 ## Erőforrás
 További információért:

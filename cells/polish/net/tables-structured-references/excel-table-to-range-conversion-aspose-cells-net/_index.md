@@ -160,20 +160,20 @@ Poznaj dodatkowe funkcje pakietu Aspose.Cells, zagłębiając się w dokumentacj
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Cells dla .NET?**
-   - Potężna biblioteka przeznaczona do obróbki plików Excel w aplikacjach .NET.
+**Czym jest Aspose.Cells dla .NET?**  
+Potężna biblioteka przeznaczona do obróbki plików Excel w aplikacjach .NET.
 
-2. **Jak zainstalować Aspose.Cells w moim projekcie?**
-   - Użyj interfejsu wiersza poleceń .NET CLI lub Menedżera pakietów, jak pokazano wcześniej.
+**Jak zainstalować Aspose.Cells w moim projekcie?**  
+Użyj interfejsu wiersza poleceń .NET CLI lub Menedżera pakietów, jak pokazano wcześniej.
 
-3. **Czy mogę przekonwertować tylko część tabeli programu Excel na zakres?**
-   - Tak, za pomocą `TableToRangeOptions` aby określić konfiguracje niestandardowe.
+**Czy mogę przekonwertować tylko część tabeli programu Excel na zakres?**  
+Tak, za pomocą `TableToRangeOptions` aby określić konfiguracje niestandardowe.
 
-4. **Co powinienem zrobić, jeśli ścieżki katalogów są nieprawidłowe?**
-   - Przed wykonaniem kodu sprawdź i popraw ścieżki w nim zawarte.
+**Co powinienem zrobić, jeśli ścieżki katalogów są nieprawidłowe?**  
+Przed wykonaniem kodu sprawdź i popraw ścieżki w nim zawarte.
 
-5. **Czy istnieją jakieś ograniczenia przy konwersji tabel na zakresy?**
-   - Upewnij się, że rozumiesz strukturę tabel, ponieważ może ona ulec zmianie po konwersji.
+**Czy istnieją jakieś ograniczenia przy konwersji tabel na zakresy?**  
+Upewnij się, że rozumiesz strukturę tabel, ponieważ może ona ulec zmianie po konwersji.
 
 ## Zasoby
 

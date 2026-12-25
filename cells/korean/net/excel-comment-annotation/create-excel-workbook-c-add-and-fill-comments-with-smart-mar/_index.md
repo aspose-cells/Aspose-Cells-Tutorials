@@ -277,21 +277,22 @@ Run the program, open the generated file, and you’ll see the dynamic comment i
 
 프로그램을 실행하고 생성된 파일을 열면 **B2** 셀에 동적 주석이 표시됩니다. 쉽죠?
 
-## Frequently Asked Questions (FAQ)
-
 ## 자주 묻는 질문 (FAQ)
 
 **Q: Does this work with .NET Framework 4.7?**  
+
 **Q: .NET Framework 4.7에서도 작동하나요?**  
 A: Absolutely. Aspose.Cells supports .NET Framework 4.0+ and .NET Core/5/6/7. Just reference the appropriate DLL or NuGet package.  
 A: 물론입니다. Aspose.Cells는 .NET Framework 4.0 이상 및 .NET Core/5/6/7을 지원합니다. 해당 DLL이나 NuGet 패키지를 참조하면 됩니다.
 
 **Q: Can I use this approach for data validation or conditional formatting?**  
+
 **Q: 이 방법을 데이터 검증이나 조건부 서식에 사용할 수 있나요?**  
 A: Smart Markers are primarily for inserting values into cells, comments, headers, and footers. For conditional formatting you’d still use the normal `Style` APIs.  
 A: 스마트 마커는 주로 셀, 주석, 헤더, 푸터에 값을 삽입하는 데 사용됩니다. 조건부 서식은 여전히 일반 `Style` API를 사용해야 합니다.
 
 **Q: What if I need to add a comment to a **different** worksheet?**  
+
 **Q: **다른** 워크시트에 주석을 추가하려면 어떻게 해야 하나요?**  
 A: Retrieve the target worksheet (`workbook.Worksheets["MySheet"]`) and repeat **Step 2** on that sheet’s cells.  
 A: 대상 워크시트(`workbook.Worksheets["MySheet"]`)를 가져온 뒤 해당 시트의 셀에 **Step 2**를 반복하면 됩니다.

@@ -156,20 +156,20 @@ Untuk terus menjelajahi fitur-fitur Aspose.Cells, pertimbangkan untuk mempelajar
 
 ## GYIK szekció
 
-1. **Mik azok az intelligens jelölők?**
-   - Penanda Cerdas di Aspose.Cells untuk .NET berfungsi seperti tempat penampung dalam templat Excel yang dapat secara otomatis diganti dengan data aktual selama pemrosesan.
+**Mik azok az intelligens jelölők?**  
+Penanda Cerdas di Aspose.Cells untuk .NET berfungsi seperti tempat penampung dalam templat Excel yang dapat secara otomatis diganti dengan data aktual selama pemrosesan.
 
-2. **Bagaimana cara menangani kumpulan data besar secara efisien?**
-   - Pisahkan kumpulan data Anda ke dalam potongan-potongan yang lebih kecil dan proses secara bertahap untuk mencegah kelebihan memori.
+**Bagaimana cara menangani kumpulan data besar secara efisien?**  
+Pisahkan kumpulan data Anda ke dalam potongan-potongan yang lebih kecil dan proses secara bertahap untuk mencegah kelebihan memori.
 
-3. **Dapatkah saya mengintegrasikan Aspose.Cells dengan aplikasi lain?**
-   - Ya, Aspose.Cells untuk .NET dapat diintegrasikan dengan berbagai sistem seperti CRM atau ERP untuk mengotomatiskan alur kerja data.
+**Dapatkah saya mengintegrasikan Aspose.Cells dengan aplikasi lain?**  
+Ya, Aspose.Cells untuk .NET dapat diintegrasikan dengan berbagai sistem seperti CRM atau ERP untuk mengotomatiskan alur kerja data.
 
-4. **Van az Aspose.Cells ingyenes verziója?**
-   - Versi uji coba tersedia yang memungkinkan Anda menguji fitur-fiturnya, meskipun memiliki keterbatasan dibandingkan dengan versi berlisensi penuh.
+**Van az Aspose.Cells ingyenes verziója?**  
+Versi uji coba tersedia yang memungkinkan Anda menguji fitur-fiturnya, meskipun memiliki keterbatasan dibandingkan dengan versi berlisensi penuh.
 
-5. **Apa yang harus saya lakukan jika Penanda Cerdas tidak diproses dengan benar?**
-   - Periksa kembali sintaksis placeholder templat Anda dan pastikan sintaks tersebut cocok dengan struktur sumber data Anda secara akurat.
+**Apa yang harus saya lakukan jika Penanda Cerdas tidak diproses dengan benar?**  
+Periksa kembali sintaksis placeholder templat Anda dan pastikan sintaks tersebut cocok dengan struktur sumber data Anda secara akurat.
 
 ## Erőforrás
 

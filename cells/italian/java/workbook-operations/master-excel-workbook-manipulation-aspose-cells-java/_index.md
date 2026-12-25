@@ -228,5 +228,5 @@ In questa guida abbiamo esplorato gli elementi essenziali dell'utilizzo di Aspos
 
 ## Sezione FAQ
 
-1. **Come faccio a installare Aspose.Cells per Java?**
-   - Utilizza Maven o Gradle per includerlo nel tuo progetto direttamente dal repository.
+**Come faccio a installare Aspose.Cells per Java?**  
+Utilizza Maven o Gradle per includerlo nel tuo progetto direttamente dal repository.

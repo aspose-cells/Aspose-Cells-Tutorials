@@ -152,16 +152,21 @@ workbook.save(outDir + "/CCPosition_out.xls");
 **后续步骤：** 尝试 Aspose.Cells 提供的其他图表操作功能或探索其在不同场景中的功能，例如处理多张工作表或自动化整个工作流程。
 
 ## 常见问题解答部分
-1. **如何为非 Maven/Gradle 项目安装 Aspose.Cells？**
-   - 从以下位置下载 JAR [Aspose 下载](https://releases.aspose.com/cells/java/) 并将其手动添加到项目的构建路径中。
-2. **我可以在一个工作簿中重新定位多个图表吗？**
-   - 是的，迭代 `worksheet.getCharts()` 单独访问和修改每个图表。
-3. **如果我的 Excel 文件受密码保护怎么办？**
-   - 在加载文件之前，使用 Aspose.Cells 的解密功能解锁文件。
-4. **是否支持其他文件格式，如 CSV 或 XLSX？**
-   - 是的，Aspose.Cells 支持各种文件格式；确保您对每种类型使用正确的加载选项。
-5. **在哪里可以找到更高级的图表操作技术？**
-   - 查看 [Aspose 的全面文档](https://reference.aspose.com/cells/java/) 并探索他们的社区论坛以获得更多见解。
+
+**如何为非 Maven/Gradle 项目安装 Aspose.Cells？**  
+从以下位置下载 JAR [Aspose 下载](https://releases.aspose.com/cells/java/) 并将其手动添加到项目的构建路径中。
+
+**我可以在一个工作簿中重新定位多个图表吗？**  
+是的，迭代 `worksheet.getCharts()` 单独访问和修改每个图表。
+
+**如果我的 Excel 文件受密码保护怎么办？**  
+在加载文件之前，使用 Aspose.Cells 的解密功能解锁文件。
+
+**是否支持其他文件格式，如 CSV 或 XLSX？**  
+是的，Aspose.Cells 支持各种文件格式；确保您对每种类型使用正确的加载选项。
+
+**在哪里可以找到更高级的图表操作技术？**  
+查看 [Aspose 的全面文档](https://reference.aspose.com/cells/java/) 并探索他们的社区论坛以获得更多见解。
 
 ## 资源
 - **文档**：探索深入指南 [Aspose 文档](https://reference。aspose.com/cells/java/).

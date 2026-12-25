@@ -176,16 +176,21 @@ In dieser Anleitung haben Sie gelernt, wie Sie mit Aspose.Cells in .NET effizien
 Erkunden Sie als nächste Schritte erweiterte Funktionen von Aspose.Cells oder integrieren Sie diese Techniken in größere Anwendungen, um Ihre Produktivität zu steigern.
 
 ## FAQ-Bereich
-1. **Wie beginne ich mit Aspose.Cells?**
-   - Laden Sie die Bibliothek über NuGet herunter und richten Sie ein Basisprojekt ein, wie in diesem Handbuch beschrieben.
-2. **Kann ich Spalten entsperren, ohne andere Einstellungen zu beeinflussen?**
-   - Ja, indem Sie nur die `IsLocked` Eigenschaft innerhalb des Stils jeder Spalte.
-3. **Was ist, wenn meine Arbeitsmappe nach dem Anwenden von Stilen nicht richtig gespeichert wird?**
-   - Stellen Sie sicher, dass Sie den `Save` Methode mit korrekten Parametern und Format.
-4. **Gibt es Einschränkungen beim Sperren von Spalten in Aspose.Cells?**
-   - Das Sperren betrifft nur Benutzerinteraktionen; es verschlüsselt oder sichert die Daten nicht grundsätzlich.
-5. **Wie kann ich meine Arbeitsblätter zusätzlich schützen?**
-   - Kombinieren Sie den Schutz auf Spaltenebene mit dem Kennwortschutz auf Blattebene mithilfe der `Protect` Verfahren.
+
+**Wie beginne ich mit Aspose.Cells?**  
+Laden Sie die Bibliothek über NuGet herunter und richten Sie ein Basisprojekt ein, wie in diesem Handbuch beschrieben.
+
+**Kann ich Spalten entsperren, ohne andere Einstellungen zu beeinflussen?**  
+Ja, indem Sie nur die `IsLocked` Eigenschaft innerhalb des Stils jeder Spalte.
+
+**Was ist, wenn meine Arbeitsmappe nach dem Anwenden von Stilen nicht richtig gespeichert wird?**  
+Stellen Sie sicher, dass Sie den `Save` Methode mit korrekten Parametern und Format.
+
+**Gibt es Einschränkungen beim Sperren von Spalten in Aspose.Cells?**  
+Das Sperren betrifft nur Benutzerinteraktionen; es verschlüsselt oder sichert die Daten nicht grundsätzlich.
+
+**Wie kann ich meine Arbeitsblätter zusätzlich schützen?**  
+Kombinieren Sie den Schutz auf Spaltenebene mit dem Kennwortschutz auf Blattebene mithilfe der `Protect` Verfahren.
 
 ## Ressourcen
 - [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/)

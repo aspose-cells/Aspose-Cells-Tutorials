@@ -145,16 +145,20 @@ Seguindo este guia, você aprendeu a carregar uma pasta de trabalho do Excel sem
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.Cells para .NET?**
-   - Uma biblioteca poderosa para gerenciar arquivos do Excel programaticamente.
-2. **Como excluo intervalos nomeados ao carregar um arquivo do Excel?**
-   - Usar `LoadFilter` com `DefinedNames` definido como falso.
-3. **Posso usar o Aspose.Cells em um projeto comercial?**
-   - Sim, mas você precisa de uma licença válida para uso em produção.
-4. **Quais são os benefícios de excluir nomes definidos de pastas de trabalho?**
-   - Reduz potenciais conflitos e agiliza as tarefas de processamento de dados.
-5. **Como otimizo o desempenho ao carregar arquivos grandes do Excel?**
-   - Utilize opções de carga específicas para limitar os dados carregados e gerenciar recursos com eficiência.
+**O que é Aspose.Cells para .NET?**  
+Uma biblioteca poderosa para gerenciar arquivos do Excel programaticamente.
+
+**Como excluo intervalos nomeados ao carregar um arquivo do Excel?**  
+Usar `LoadFilter` com `DefinedNames` definido como falso.
+
+**Posso usar o Aspose.Cells em um projeto comercial?**  
+Sim, mas você precisa de uma licença válida para uso em produção.
+
+**Quais são os benefícios de excluir nomes definidos de pastas de trabalho?**  
+Reduz potenciais conflitos e agiliza as tarefas de processamento de dados.
+
+**Como otimizo o desempenho ao carregar arquivos grandes do Excel?**  
+Utilize opções de carga específicas para limitar os dados carregados e gerenciar recursos com eficiência.
 
 ## Recursos
 

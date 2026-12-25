@@ -125,12 +125,14 @@ Dengan mengikuti panduan ini, Anda telah belajar menerapkan `Teacher` kelas yang
 
 ## GYIK szekció
 
-1. **Bagaimana cara memastikan kompatibilitas antara versi JDK dan Aspose.Cells?**
-   - Selalu periksa dokumentasi pustaka untuk versi JDK yang kompatibel.
-2. **Dapatkah saya mengelola beberapa kelas siswa (misalnya, tingkatan yang berbeda) menggunakan struktur ini?**
-   - Ya, dengan memperluas `Teacher` kelas untuk menyertakan atribut atau metode tambahan.
-3. **Apa saja kendala umum saat mengintegrasikan Aspose.Cells?**
-   - Pastikan semua dependensi ditambahkan dengan benar dan lisensi dikonfigurasi dengan benar.
+**Bagaimana cara memastikan kompatibilitas antara versi JDK dan Aspose.Cells?**  
+Selalu periksa dokumentasi pustaka untuk versi JDK yang kompatibel.
+
+**Dapatkah saya mengelola beberapa kelas siswa (misalnya, tingkatan yang berbeda) menggunakan struktur ini?**  
+Ya, dengan memperluas `Teacher` kelas untuk menyertakan atribut atau metode tambahan.
+
+**Apa saja kendala umum saat mengintegrasikan Aspose.Cells?**  
+Pastikan semua dependensi ditambahkan dengan benar dan lisensi dikonfigurasi dengan benar.
 
 ## Erőforrás
 - [Dokumentasi Aspose.Cells untuk Java](https://reference.aspose.com/cells/java/)

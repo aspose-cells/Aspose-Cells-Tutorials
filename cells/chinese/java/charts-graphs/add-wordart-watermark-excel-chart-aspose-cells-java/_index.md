@@ -139,26 +139,6 @@ workbook.save(dataDir + "AWArtWToC_out.xlsx");
 ## 结论
 现在，您已经掌握了 **如何使用 Aspose.Cells for Java 为 Excel 图表添加机密水印**。此功能不仅提升了视觉效果，还为文档增添了一层安全保障。进一步探索时，可尝试不同的文字效果或将此功能集成到更大的应用程序中。
 
-## 常见问题解答
-1. **什么是 Aspose.Cells？**  
-   - 用于在 Java 中管理 Excel 文件的强大库。  
-2. **如何开始使用 Aspose.Cells？**  
-   - 通过 Maven/Gradle 安装，并在需要时设置许可证。  
-3. **我可以为水印添加不同的文字效果吗？**  
-   - 可以，探索 `MsoPresetTextEffect` 选项以获得多种样式。  
-4. **设置透明度时常见问题有哪些？**  
-   - 确保透明度值在 0（不透明）到 1（完全透明）之间。  
-5. **在哪里可以找到更多 Aspose.Cells 资源？**  
-   - 访问他们的[文档](https://reference.aspose.com/cells/java/)获取完整指南。
-
-## 资源
-- [文档](https://reference.aspose.com/cells/java/)
-- [下载最新版本](https://releases.aspose.com/cells/java/)
-- [购买许可证](https://purchase.aspose.com/buy)
-- [免费试用](https://releases.aspose.com/cells/java/)
-- [临时许可证](https://purchase.aspose.com/temporary-license/)
-- [支持论坛](https://forum.aspose.com/c/cells/9)
-
 ## 常见问答
 
 **问：水印会出现在打印的 Excel 表格中吗？**  
@@ -175,6 +155,29 @@ workbook.save(dataDir + "AWArtWToC_out.xlsx");
 
 **问：以后如何删除水印？**  
 答：在 `chart.getShapes()` 中通过名称或索引定位该形状，然后调用 `shape.delete()` 即可。
+
+**问: 什么是 Aspose.Cells？**  
+答: 用于在 Java 中管理 Excel 文件的强大库。  
+
+**问: 如何开始使用 Aspose.Cells？**  
+答: 通过 Maven/Gradle 安装，并在需要时设置许可证。  
+
+**问: 我可以为水印添加不同的文字效果吗？**  
+答: 可以，探索 `MsoPresetTextEffect` 选项以获得多种样式。  
+
+**问: 设置透明度时常见问题有哪些？**  
+答: 确保透明度值在 0（不透明）到 1（完全透明）之间。  
+
+**问: 在哪里可以找到更多 Aspose.Cells 资源？**  
+答: 访问他们的[文档](https://reference.aspose.com/cells/java/)获取完整指南。
+
+## 资源
+- [文档](https://reference.aspose.com/cells/java/)
+- [下载最新版本](https://releases.aspose.com/cells/java/)
+- [购买许可证](https://purchase.aspose.com/buy)
+- [免费试用](https://releases.aspose.com/cells/java/)
+- [临时许可证](https://purchase.aspose.com/temporary-license/)
+- [支持论坛](https://forum.aspose.com/c/cells/9)
 
 ---
 

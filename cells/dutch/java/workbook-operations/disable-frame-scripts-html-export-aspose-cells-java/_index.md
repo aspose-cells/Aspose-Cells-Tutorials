@@ -129,16 +129,21 @@ Door deze handleiding te volgen, hebt u geleerd hoe u framescripts en documentei
 Ontdek meer functies van Aspose.Cells door de [officiële documentatie](https://reference.aspose.com/cells/java/) of experimenteren met verschillende werkboekmanipulaties.
 
 ## FAQ-sectie
-1. **Wat zijn framescripts?**
-   - Framescripts zijn JavaScript-codesegmenten die zijn ingebed in HTML-bestanden en die verschillende functies kunnen uitvoeren wanneer ze in een browser worden geladen.
-2. **Kan ik nog steeds werkmappen bewerken nadat ik het exporteren van scripts heb uitgeschakeld?**
-   - Ja, het bewerken van werkmappen is onafhankelijk van de scriptexportinstellingen.
-3. **Moet ik Aspose.Cells kopen voor alle functies?**
-   - Hoewel veel functies beschikbaar zijn in de proefmodus, is voor sommige geavanceerde mogelijkheden een licentie vereist.
-4. **Is Aspose.Cells geschikt voor grote datasets?**
-   - Absoluut. Het verwerkt grote werkmappen efficiënt met de juiste resourcemanagementpraktijken.
-5. **Waar kan ik ondersteuning krijgen als ik problemen ondervind?**
-   - Bezoek de [Aspose-forum](https://forum.aspose.com/c/cells/9) voor gemeenschaps- en professionele ondersteuning.
+
+**Wat zijn framescripts?**  
+Framescripts zijn JavaScript-codesegmenten die zijn ingebed in HTML-bestanden en die verschillende functies kunnen uitvoeren wanneer ze in een browser worden geladen.
+
+**Kan ik nog steeds werkmappen bewerken nadat ik het exporteren van scripts heb uitgeschakeld?**  
+Ja, het bewerken van werkmappen is onafhankelijk van de scriptexportinstellingen.
+
+**Moet ik Aspose.Cells kopen voor alle functies?**  
+Hoewel veel functies beschikbaar zijn in de proefmodus, is voor sommige geavanceerde mogelijkheden een licentie vereist.
+
+**Is Aspose.Cells geschikt voor grote datasets?**  
+Absoluut. Het verwerkt grote werkmappen efficiënt met de juiste resourcemanagementpraktijken.
+
+**Waar kan ik ondersteuning krijgen als ik problemen ondervind?**  
+Bezoek de [Aspose-forum](https://forum.aspose.com/c/cells/9) voor gemeenschaps- en professionele ondersteuning.
 
 ## Bronnen
 - **Documentatie**: [Aspose.Cells Java-referentie](https://reference.aspose.com/cells/java/)

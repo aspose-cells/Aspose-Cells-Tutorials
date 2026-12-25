@@ -119,16 +119,21 @@ vPageBreaks.removeAt(0); // Hapus pemisah halaman vertikal pertama
 Dalam tutorial ini, Anda telah mempelajari cara mengelola dan menghapus pemisah halaman dari file Excel secara efisien menggunakan Java Aspose.Cells. Dengan mengikuti langkah-langkah yang diuraikan, Anda dapat mengotomatiskan proses penanganan dokumen dengan lancar. Untuk eksplorasi lebih lanjut, pertimbangkan untuk mempelajari fitur-fitur Aspose.Cells yang lebih canggih atau mengintegrasikannya dengan sistem lain untuk mendapatkan solusi yang tangguh.
 
 ## GYIK szekció
-1. **Apa itu Aspose.Cells untuk Java?**
-   - Pustaka lengkap untuk mengelola dan memanipulasi file Excel secara terprogram dalam Java.
-2. **Bagaimana cara menghapus beberapa jeda halaman sekaligus?**
-   - Ismételje át a `HvagyizontalPageBreakCollection` or `VerticalPageBreakCollection`, memanggil `removeAt()` untuk setiap indeks yang ingin Anda hapus.
-3. **Az Aspose.Cells hatékonyan tudja kezelni a nagy Excel fájlokat?**
-   - Ya, ini dirancang untuk kinerja dan dapat mengelola buku kerja berukuran besar secara efektif dengan teknik pengoptimalan yang tepat.
-4. **Di mana saya dapat menemukan dokumentasi lebih lanjut tentang fitur Aspose.Cells?**
-   - Látogassa meg a [Dokumentasi Java Aspose.Cells](https://reference.aspose.com/cells/java/) részletes útmutatókért és API-referenciákért.
-5. **Apakah ada forum dukungan komunitas untuk produk Aspose?**
-   - Ya, Anda dapat mengakses dukungan melalui [Aspose Fórum](https://forum.aspose.com/c/cells/9).
+
+**Apa itu Aspose.Cells untuk Java?**  
+Pustaka lengkap untuk mengelola dan memanipulasi file Excel secara terprogram dalam Java.
+
+**Bagaimana cara menghapus beberapa jeda halaman sekaligus?**  
+Ismételje át a `HvagyizontalPageBreakCollection` or `VerticalPageBreakCollection`, memanggil `removeAt()` untuk setiap indeks yang ingin Anda hapus.
+
+**Az Aspose.Cells hatékonyan tudja kezelni a nagy Excel fájlokat?**  
+Ya, ini dirancang untuk kinerja dan dapat mengelola buku kerja berukuran besar secara efektif dengan teknik pengoptimalan yang tepat.
+
+**Di mana saya dapat menemukan dokumentasi lebih lanjut tentang fitur Aspose.Cells?**  
+Látogassa meg a [Dokumentasi Java Aspose.Cells](https://reference.aspose.com/cells/java/) részletes útmutatókért és API-referenciákért.
+
+**Apakah ada forum dukungan komunitas untuk produk Aspose?**  
+Ya, Anda dapat mengakses dukungan melalui [Aspose Fórum](https://forum.aspose.com/c/cells/9).
 
 ## Erőforrás
 - **Dokumentáció**: [Dokumentasi Java Aspose.Cells](https://reference.aspose.com/cells/java/)

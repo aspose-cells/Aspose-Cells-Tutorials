@@ -156,20 +156,20 @@ Bạn đã học cách áp dụng chủ đề cho một loạt biểu đồ bằ
 
 ## Phần Câu hỏi thường gặp
 
-1. **Sự khác biệt giữa Accent_6 và các ThemeColor khác là gì?**
-   - Accent_6 là một trong số nhiều màu chủ đề được xác định trước trong Aspose.Cells, mỗi màu cung cấp bảng màu riêng biệt có thể tùy chỉnh về độ trong suốt và cường độ.
+**Sự khác biệt giữa Accent_6 và các ThemeColor khác là gì?**  
+Accent_6 là một trong số nhiều màu chủ đề được xác định trước trong Aspose.Cells, mỗi màu cung cấp bảng màu riêng biệt có thể tùy chỉnh về độ trong suốt và cường độ.
 
-2. **Tôi có thể áp dụng chủ đề cho nhiều chuỗi biểu đồ cùng một lúc không?**
-   - Có, bạn có thể lặp lại bộ sưu tập và áp dụng các chủ đề tương tự như đã trình bày ở bộ đầu tiên.
+**Tôi có thể áp dụng chủ đề cho nhiều chuỗi biểu đồ cùng một lúc không?**  
+Có, bạn có thể lặp lại bộ sưu tập và áp dụng các chủ đề tương tự như đã trình bày ở bộ đầu tiên.
 
-3. **Làm thế nào để thay đổi kiểu tô của vùng biểu đồ?**
-   - Sử dụng `setFillType(FillType)` phương pháp để chỉ định các kiểu tô khác nhau như tô theo Gradient hoặc theo Hoa văn.
+**Làm thế nào để thay đổi kiểu tô của vùng biểu đồ?**  
+Sử dụng `setFillType(FillType)` phương pháp để chỉ định các kiểu tô khác nhau như tô theo Gradient hoặc theo Hoa văn.
 
-4. **Aspose.Cells for Java có tương thích với mọi phiên bản tệp Excel không?**
-   - Có, Aspose.Cells hỗ trợ nhiều phiên bản định dạng Excel khác nhau, bao gồm XLS và XLSX.
+**Aspose.Cells for Java có tương thích với mọi phiên bản tệp Excel không?**  
+Có, Aspose.Cells hỗ trợ nhiều phiên bản định dạng Excel khác nhau, bao gồm XLS và XLSX.
 
-5. **Một số vấn đề thường gặp khi thiết lập chủ đề là gì?**
-   - Sự cố có thể phát sinh do đường dẫn tệp không chính xác hoặc kiểu điền không được hỗ trợ; hãy đảm bảo đường dẫn chính xác và sử dụng cấu hình điền được hỗ trợ.
+**Một số vấn đề thường gặp khi thiết lập chủ đề là gì?**  
+Sự cố có thể phát sinh do đường dẫn tệp không chính xác hoặc kiểu điền không được hỗ trợ; hãy đảm bảo đường dẫn chính xác và sử dụng cấu hình điền được hỗ trợ.
 
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu tham khảo Java Aspose Cells](https://reference.aspose.com/cells/java/)

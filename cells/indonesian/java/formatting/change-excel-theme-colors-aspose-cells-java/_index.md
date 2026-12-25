@@ -170,16 +170,21 @@ Dalam tutorial ini, kami mengeksplorasi cara mengubah warna tema di Excel menggu
 Langkah selanjutnya termasuk bereksperimen dengan fitur Aspose.Cells lainnya atau mengintegrasikan perubahan ini ke dalam proyek yang sudah ada. Pertimbangkan untuk mengeksplorasi fungsi tambahan seperti manipulasi bagan atau kalkulasi rumus.
 
 ## GYIK szekció
-1. **Versi Java apa yang kompatibel dengan Aspose.Cells?**
-   - Aspose.Cells untuk Java kompatibel dengan JDK 8 dan di atasnya.
-2. **Hogyan szerezhetek ideiglenes licencet az Aspose.Cells-hez?**
-   - Ajukan permohonan lisensi sementara [itt](https://purchase.aspose.com/temporary-license/).
-3. **Bisakah warna tema diubah di beberapa lembar sekaligus?**
-   - Ya, dengan mengulangi setiap lembar kerja dan menerapkan perubahan.
-4. **Apa saja masalah umum saat memodifikasi file Excel secara terprogram?**
-   - Masalah umum meliputi kerusakan berkas jika buku kerja tidak disimpan dengan benar atau kesalahan memori dengan berkas besar.
-5. **Apakah ada cara untuk melihat perubahan tema sebelum menyimpan dokumen?**
-   - Meskipun Aspose.Cells tidak menyediakan fitur pratinjau langsung, Anda dapat menyimpan versi sementara file Excel Anda untuk tujuan pengujian.
+
+**Versi Java apa yang kompatibel dengan Aspose.Cells?**  
+Aspose.Cells untuk Java kompatibel dengan JDK 8 dan di atasnya.
+
+**Hogyan szerezhetek ideiglenes licencet az Aspose.Cells-hez?**  
+Ajukan permohonan lisensi sementara [itt](https://purchase.aspose.com/temporary-license/).
+
+**Bisakah warna tema diubah di beberapa lembar sekaligus?**  
+Ya, dengan mengulangi setiap lembar kerja dan menerapkan perubahan.
+
+**Apa saja masalah umum saat memodifikasi file Excel secara terprogram?**  
+Masalah umum meliputi kerusakan berkas jika buku kerja tidak disimpan dengan benar atau kesalahan memori dengan berkas besar.
+
+**Apakah ada cara untuk melihat perubahan tema sebelum menyimpan dokumen?**  
+Meskipun Aspose.Cells tidak menyediakan fitur pratinjau langsung, Anda dapat menyimpan versi sementara file Excel Anda untuk tujuan pengujian.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

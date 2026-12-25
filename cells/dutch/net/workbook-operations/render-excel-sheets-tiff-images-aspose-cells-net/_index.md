@@ -167,16 +167,21 @@ Door deze handleiding te volgen, hebt u geleerd hoe u Aspose.Cells voor .NET kun
 Klaar om dieper te duiken? Probeer de oplossing vandaag nog in uw projecten te implementeren!
 
 ## FAQ-sectie
-1. **Hoe ga ik om met meerdere vellen?**
-   - Herhaal over `book.Worksheets` verzameling om elk blad afzonderlijk te kunnen openen.
-2. **Kan ik alleen specifieke cellen in een afbeelding weergeven?**
-   - Ja, door een bereik in het werkblad op te geven met behulp van `SheetRender` opties.
-3. **Is Aspose.Cells gratis voor commercieel gebruik?**
-   - Er is een proeflicentie beschikbaar. Voor productieomgevingen hebt u echter een aangeschafte licentie nodig.
-4. **Wat zijn alternatieven voor TIFF-compressie?**
-   - Overweeg andere formaten die Aspose ondersteunt, zoals PNG of JPEG, afhankelijk van uw behoeften.
-5. **Hoe los ik renderingfouten op?**
-   - Controleer de foutmeldingen zorgvuldig en zorg ervoor dat alle paden en indexen correct zijn; raadpleeg de [Aspose-documentatie](https://reference.aspose.com/cells/net/) voor tips voor probleemoplossing.
+
+**Hoe ga ik om met meerdere vellen?**  
+Herhaal over `book.Worksheets` verzameling om elk blad afzonderlijk te kunnen openen.
+
+**Kan ik alleen specifieke cellen in een afbeelding weergeven?**  
+Ja, door een bereik in het werkblad op te geven met behulp van `SheetRender` opties.
+
+**Is Aspose.Cells gratis voor commercieel gebruik?**  
+Er is een proeflicentie beschikbaar. Voor productieomgevingen hebt u echter een aangeschafte licentie nodig.
+
+**Wat zijn alternatieven voor TIFF-compressie?**  
+Overweeg andere formaten die Aspose ondersteunt, zoals PNG of JPEG, afhankelijk van uw behoeften.
+
+**Hoe los ik renderingfouten op?**  
+Controleer de foutmeldingen zorgvuldig en zorg ervoor dat alle paden en indexen correct zijn; raadpleeg de [Aspose-documentatie](https://reference.aspose.com/cells/net/) voor tips voor probleemoplossing.
 
 ## Bronnen
 - **Documentatie**: Ontdek uitgebreide gidsen op [Aspose.Cells-documentatie](https://docs.aspose.com/cells/net/).

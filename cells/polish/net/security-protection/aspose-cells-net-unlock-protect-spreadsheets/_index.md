@@ -163,16 +163,21 @@ Dzięki temu przewodnikowi nauczyłeś się odblokowywać kolumny, blokować wie
 Aby lepiej poznać możliwości Aspose.Cells, rozważ zagłębienie się w bardziej zaawansowane funkcjonalności, takie jak tworzenie wykresów lub konwersje PDF. Wdróż te rozwiązania w swoich projektach już dziś!
 
 ## Sekcja FAQ
-1. **Jak odblokować konkretną kolumnę zamiast wszystkich?**
-   - Dostosuj warunek pętli, aby kierować go do konkretnych kolumn według ich indeksów.
-2. **Czy mogę zastosować formatowanie warunkowe podczas odblokowywania komórek?**
-   - Tak, możesz używać bogatych opcji stylizacji Aspose.Cells wraz z odblokowywaniem komórek.
-3. **Jakie są różnice między `ProtectionType` Ustawienia?**
-   - Każdy typ ogranicza inne działania (np. edytowanie zawartości lub wstawianie wierszy).
-4. **Jak mogę zoptymalizować wykorzystanie pamięci w przypadku dużych skoroszytów?**
-   - Wdrażaj techniki leniwego ładowania i pozbywaj się obiektów, których nie używasz.
-5. **Czy istnieje sposób na zastosowanie ochrony bez zmiany stylów komórek?**
-   - Użyj `Protect` metodę bezpośrednio na obiektach arkusza kalkulacyjnego, omijając zmiany stylu.
+
+**Jak odblokować konkretną kolumnę zamiast wszystkich?**  
+Dostosuj warunek pętli, aby kierować go do konkretnych kolumn według ich indeksów.
+
+**Czy mogę zastosować formatowanie warunkowe podczas odblokowywania komórek?**  
+Tak, możesz używać bogatych opcji stylizacji Aspose.Cells wraz z odblokowywaniem komórek.
+
+**Jakie są różnice między `ProtectionType` Ustawienia?**  
+Każdy typ ogranicza inne działania (np. edytowanie zawartości lub wstawianie wierszy).
+
+**Jak mogę zoptymalizować wykorzystanie pamięci w przypadku dużych skoroszytów?**  
+Wdrażaj techniki leniwego ładowania i pozbywaj się obiektów, których nie używasz.
+
+**Czy istnieje sposób na zastosowanie ochrony bez zmiany stylów komórek?**  
+Użyj `Protect` metodę bezpośrednio na obiektach arkusza kalkulacyjnego, omijając zmiany stylu.
 
 ## Zasoby
 Dalsze informacje i zasoby:

@@ -146,16 +146,21 @@ Beachten Sie beim Arbeiten mit großen Datensätzen oder zahlreichen Dateien die
 Sie beherrschen nun die Steuerung der Scrollleisten-Sichtbarkeit in Excel mit Aspose.Cells für .NET. Diese Techniken verbessern die Benutzerfreundlichkeit Ihrer Excel-Dateien und optimieren gleichzeitig die Ressourcenverwaltung bei Dateioperationen. Integrieren Sie diese Funktionen in Ihre Projekte oder entdecken Sie weitere Funktionen von Aspose.Cells. Experimentieren Sie und passen Sie die hier bereitgestellten Code-Snippets an Ihre Bedürfnisse an!
 
 ## FAQ-Bereich
-1. **Wie erhalte ich eine Lizenz für Aspose.Cells?**
-   - Besuchen [Asposes Kaufseite](https://purchase.aspose.com/buy) für Optionen zum Erwerb von Lizenzen.
-2. **Kann ich Bildlaufleisten in Excel-Dateien ausblenden, ohne sie zu speichern?**
-   - Ja, aber die Änderungen bleiben nicht bestehen, sofern sie nicht auf der Festplatte gespeichert werden.
-3. **Welche Vorteile bietet die Verwendung von Aspose.Cells gegenüber anderen Bibliotheken?**
-   - Es bietet umfassende Funktionen und erfordert keine Microsoft Office-Installation.
-4. **Ist es möglich, die Excel-Dateiverarbeitung mit Aspose.Cells zu automatisieren?**
-   - Absolut! Die robuste API unterstützt die Automatisierung verschiedener Aufgaben.
-5. **Wie verwalte ich Ressourcen effizient, wenn ich mit großen Dateien arbeite?**
-   - Verwenden `using` Anweisungen für Streams und schließen Sie sie, sobald die Vorgänge abgeschlossen sind.
+
+**Wie erhalte ich eine Lizenz für Aspose.Cells?**  
+Besuchen [Asposes Kaufseite](https://purchase.aspose.com/buy) für Optionen zum Erwerb von Lizenzen.
+
+**Kann ich Bildlaufleisten in Excel-Dateien ausblenden, ohne sie zu speichern?**  
+Ja, aber die Änderungen bleiben nicht bestehen, sofern sie nicht auf der Festplatte gespeichert werden.
+
+**Welche Vorteile bietet die Verwendung von Aspose.Cells gegenüber anderen Bibliotheken?**  
+Es bietet umfassende Funktionen und erfordert keine Microsoft Office-Installation.
+
+**Ist es möglich, die Excel-Dateiverarbeitung mit Aspose.Cells zu automatisieren?**  
+Absolut! Die robuste API unterstützt die Automatisierung verschiedener Aufgaben.
+
+**Wie verwalte ich Ressourcen effizient, wenn ich mit großen Dateien arbeite?**  
+Verwenden `using` Anweisungen für Streams und schließen Sie sie, sobald die Vorgänge abgeschlossen sind.
 
 ## Ressourcen
 - [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/)

@@ -146,16 +146,20 @@ namespace Aspose.Cells.Examples.CSharp.RowsColumns.HeightAndWidth
 
 ## 常見問題部分
 
-1. **我可以使用 Aspose.Cells 為特定行設定不同的高度嗎？**
-   - 是的，使用 `SetRowHeight()` 單獨行調整的方法。
-2. **在商業應用程式中使用 Aspose.Cells for .NET 是否需要付費？**
-   - 試用期結束後，若要進行商業使用則需要取得許可證。
-3. **Aspose.Cells 支援哪些檔案格式？**
-   - 它支援各種 Excel 格式，包括 XLS 和 XLSX。
-4. **如何解決 Aspose.Cells 的錯誤？**
-   - 查看官方文件和論壇以了解常見問題和解決方案。
-5. **Aspose.Cells 可以離線工作嗎？**
-   - 是的，一旦安裝，您不需要網路連線即可使用其功能。
+**我可以使用 Aspose.Cells 為特定行設定不同的高度嗎？**  
+是的，使用 `SetRowHeight()` 單獨行調整的方法。
+
+**在商業應用程式中使用 Aspose.Cells for .NET 是否需要付費？**  
+試用期結束後，若要進行商業使用則需要取得許可證。
+
+**Aspose.Cells 支援哪些檔案格式？**  
+它支援各種 Excel 格式，包括 XLS 和 XLSX。
+
+**如何解決 Aspose.Cells 的錯誤？**  
+查看官方文件和論壇以了解常見問題和解決方案。
+
+**Aspose.Cells 可以離線工作嗎？**  
+是的，一旦安裝，您不需要網路連線即可使用其功能。
 
 ## 資源
 - [Aspose.Cells文檔](https://reference.aspose.com/cells/net/)

@@ -133,20 +133,20 @@ Gotowy, aby spróbować? Wdróż to rozwiązanie i zobacz, jak optymalizuje ono 
 
 ## Sekcja FAQ
 
-1. **Czym jest LoadDataFilterOptions?**
-   - Jest to wyliczenie pozwalające określić, które części skoroszytu powinny zostać załadowane, np. arkusze kalkulacyjne lub wykresy.
-   
-2. **Czy mogę ładować skoroszyty z bazy danych za pomocą Aspose.Cells?**
-   - Tak, po pobraniu danych do pamięci można użyć Aspose.Cells do ich przetworzenia w podobny sposób.
+**Czym jest LoadDataFilterOptions?**  
+Jest to wyliczenie pozwalające określić, które części skoroszytu powinny zostać załadowane, np. arkusze kalkulacyjne lub wykresy.
 
-3. **Jak efektywnie obsługiwać duże pliki Excela za pomocą Aspose.Cells?**
-   - Wykorzystać `LoadFilter` opcje wykluczania niepotrzebnych elementów oraz, jeśli to możliwe, rozważenie podziału dużych plików na mniejsze.
+**Czy mogę ładować skoroszyty z bazy danych za pomocą Aspose.Cells?**  
+Tak, po pobraniu danych do pamięci można użyć Aspose.Cells do ich przetworzenia w podobny sposób.
 
-4. **W jakich formatach mogę zapisać skoroszyt, używając Aspose.Cells?**
-   - Oprócz formatu PDF możesz zapisywać skoroszyty w różnych formatach, w tym Excel, CSV, HTML i innych.
+**Jak efektywnie obsługiwać duże pliki Excela za pomocą Aspose.Cells?**  
+Wykorzystać `LoadFilter` opcje wykluczania niepotrzebnych elementów oraz, jeśli to możliwe, rozważenie podziału dużych plików na mniejsze.
 
-5. **Czy Aspose.Cells umożliwia manipulację wykresami?**
-   - Choć w tym samouczku skupiono się na wykluczaniu wykresów, Aspose.Cells udostępnia rozbudowane funkcje umożliwiające manipulowanie danymi wykresu, gdy jest to potrzebne.
+**W jakich formatach mogę zapisać skoroszyt, używając Aspose.Cells?**  
+Oprócz formatu PDF możesz zapisywać skoroszyty w różnych formatach, w tym Excel, CSV, HTML i innych.
+
+**Czy Aspose.Cells umożliwia manipulację wykresami?**  
+Choć w tym samouczku skupiono się na wykluczaniu wykresów, Aspose.Cells udostępnia rozbudowane funkcje umożliwiające manipulowanie danymi wykresu, gdy jest to potrzebne.
 
 ## Zasoby
 

@@ -168,18 +168,6 @@ workbook.save(temporaryFile);
 
 知識を実践に移す準備はできましたか？ [今すぐソリューションを実装してみましょう](https://reference.aspose.com/cells/java/)。
 
-## FAQ セクション
-1. **What is Aspose.Cells for Java used for?**  
-   - Excel ファイルをプログラムで作成、変更、変換できるライブラリです。  
-2. **Can I use Aspose.Cells in commercial applications?**  
-   - はい、ただし適切なライセンスが必要です。  
-3. **How do I handle large Excel files with Aspose.Cells?**  
-   - 未使用オブジェクトの破棄など、メモリ管理技術を使用します。  
-4. **Is it possible to copy charts between workbooks?**  
-   - 本チュートリアルはブック内のコピーを対象としていますが、ブック間でも類似の手法が適用できます。  
-5. **What are the system requirements for using Aspose.Cells?**  
-   - 互換性のある Java SDK と、Java 開発をサポートする IDE が必要です。
-
 ## よくある質問
 
 **Q: `addCopy` メソッドはチャートの書式設定を保持しますか？**  
@@ -196,6 +184,21 @@ A: `chart.toImage()` でチャートを画像としてエクスポートし、�
 
 **Q: サポートされている Java バージョンは何ですか？**  
 A: Aspose.Cells for Java は JDK 8 以降をサポートしています。
+
+**Q: What is Aspose.Cells for Java used for?**  
+A: Excel ファイルをプログラムで作成、変更、変換できるライブラリです。  
+
+**Q: Can I use Aspose.Cells in commercial applications?**  
+A: はい、ただし適切なライセンスが必要です。  
+
+**Q: How do I handle large Excel files with Aspose.Cells?**  
+A: 未使用オブジェクトの破棄など、メモリ管理技術を使用します。  
+
+**Q: Is it possible to copy charts between workbooks?**  
+A: 本チュートリアルはブック内のコピーを対象としていますが、ブック間でも類似の手法が適用できます。  
+
+**Q: What are the system requirements for using Aspose.Cells?**  
+A: 互換性のある Java SDK と、Java 開発をサポートする IDE が必要です。
 
 ## リソース
 - [Aspose.Cells ドキュメント](https://reference.aspose.com/cells/java/)

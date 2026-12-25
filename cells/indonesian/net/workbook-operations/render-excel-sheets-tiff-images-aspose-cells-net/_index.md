@@ -167,16 +167,21 @@ Az útmutató követésével megtanultad, hogyan használhatod az Aspose.Cells f
 Készen állsz a mélyebb elmélyülésre? Próbáld ki a megoldást a projektjeidben még ma!
 
 ## GYIK szekció
-1. **Hogyan kezelhetek több lapot?**
-   - Ismételje át `book.Worksheets` gyűjtemény, hogy minden egyes lapot külön-külön elérhessen.
-2. **Csak bizonyos cellákat jeleníthetek meg egy képen?**
-   - Igen, a munkalapon belüli tartomány megadásával a következő használatával: `SheetRender` opciók.
-3. **Ingyenes az Aspose.Cells kereskedelmi célú felhasználása?**
-   - Próbaverzió elérhető; éles környezetekhez azonban licencet kell vásárolni.
-4. **Milyen alternatívái vannak a TIFF tömörítésnek?**
-   - Az igényeidnek megfelelően fontold meg az Aspose által támogatott más formátumokat is, mint például a PNG vagy a JPEG.
-5. **Hogyan javíthatom ki a renderelési hibákat?**
-   - Gondosan ellenőrizze a hibaüzeneteket, és győződjön meg arról, hogy minden elérési út és index helyes; tekintse meg a következőt: [Aspose dokumentáció](https://reference.aspose.com/cells/net/) hibaelhárítási tippekért.
+
+**Hogyan kezelhetek több lapot?**  
+Ismételje át `book.Worksheets` gyűjtemény, hogy minden egyes lapot külön-külön elérhessen.
+
+**Csak bizonyos cellákat jeleníthetek meg egy képen?**  
+Igen, a munkalapon belüli tartomány megadásával a következő használatával: `SheetRender` opciók.
+
+**Ingyenes az Aspose.Cells kereskedelmi célú felhasználása?**  
+Próbaverzió elérhető; éles környezetekhez azonban licencet kell vásárolni.
+
+**Milyen alternatívái vannak a TIFF tömörítésnek?**  
+Az igényeidnek megfelelően fontold meg az Aspose által támogatott más formátumokat is, mint például a PNG vagy a JPEG.
+
+**Hogyan javíthatom ki a renderelési hibákat?**  
+Gondosan ellenőrizze a hibaüzeneteket, és győződjön meg arról, hogy minden elérési út és index helyes; tekintse meg a következőt: [Aspose dokumentáció](https://reference.aspose.com/cells/net/) hibaelhárítási tippekért.
 
 ## Erőforrás
 - **Dokumentáció**Fedezze fel az átfogó útmutatókat a következő címen: [Aspose.Cells dokumentáció](https://docs.aspose.com/cells/net/).

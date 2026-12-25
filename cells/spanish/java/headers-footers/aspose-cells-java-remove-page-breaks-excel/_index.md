@@ -119,16 +119,21 @@ vPageBreaks.removeAt(0); // Eliminar el primer salto de página vertical
 En este tutorial, aprendió a administrar y eliminar eficientemente los saltos de página de archivos de Excel con Aspose.Cells Java. Siguiendo los pasos descritos, podrá automatizar la gestión de documentos sin problemas. Para profundizar en el tema, considere explorar las funciones más avanzadas de Aspose.Cells o integrarlo con otros sistemas para obtener una solución robusta.
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.Cells para Java?**
-   - Una biblioteca completa para administrar y manipular archivos Excel mediante programación en Java.
-2. **¿Cómo puedo eliminar varios saltos de página a la vez?**
-   - Iterar sobre el `HoizontalPageBreakCollection` or `VerticalPageBreakCollection`, llamando `removeAt()` para cada índice que desee eliminar.
-3. **¿Puede Aspose.Cells manejar archivos grandes de Excel de manera eficiente?**
-   - Sí, está diseñado para el rendimiento y puede administrar libros de trabajo de gran tamaño de manera efectiva con técnicas de optimización adecuadas.
-4. **¿Dónde puedo encontrar más documentación sobre las características de Aspose.Cells?**
-   - Visita el [Documentación de Java de Aspose.Cells](https://reference.aspose.com/cells/java/) para guías detalladas y referencias API.
-5. **¿Existe un foro de soporte comunitario para los productos Aspose?**
-   - Sí, puedes acceder al soporte a través de [Foro de Aspose](https://forum.aspose.com/c/cells/9).
+
+**¿Qué es Aspose.Cells para Java?**  
+Una biblioteca completa para administrar y manipular archivos Excel mediante programación en Java.
+
+**¿Cómo puedo eliminar varios saltos de página a la vez?**  
+Iterar sobre el `HoizontalPageBreakCollection` or `VerticalPageBreakCollection`, llamando `removeAt()` para cada índice que desee eliminar.
+
+**¿Puede Aspose.Cells manejar archivos grandes de Excel de manera eficiente?**  
+Sí, está diseñado para el rendimiento y puede administrar libros de trabajo de gran tamaño de manera efectiva con técnicas de optimización adecuadas.
+
+**¿Dónde puedo encontrar más documentación sobre las características de Aspose.Cells?**  
+Visita el [Documentación de Java de Aspose.Cells](https://reference.aspose.com/cells/java/) para guías detalladas y referencias API.
+
+**¿Existe un foro de soporte comunitario para los productos Aspose?**  
+Sí, puedes acceder al soporte a través de [Foro de Aspose](https://forum.aspose.com/c/cells/9).
 
 ## Recursos
 - **Documentación**: [Documentación de Java de Aspose.Cells](https://reference.aspose.com/cells/java/)

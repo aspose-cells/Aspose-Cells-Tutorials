@@ -209,16 +209,20 @@ Esplora ulteriori funzionalità di Aspose.Cells integrandolo con altri sistemi o
 
 ## Sezione FAQ
 
-1. **Qual è il modo migliore per applicare filigrane su più fogli di lavoro?**
-   - Eseguire un'iterazione su ogni foglio di lavoro utilizzando un ciclo, applicando la filigrana in modo simile a quanto mostrato in figura.
-2. **Posso cambiare lo stile o la dimensione del carattere in WordArt?**
-   - Sì, regola i parametri in `addTextEffect` per caratteri e dimensioni personalizzati.
-3. **Come gestisco le eccezioni durante il salvataggio dei file?**
-   - Utilizzare blocchi try-catch per gestire potenziali errori di I/O sui file durante le operazioni di salvataggio.
-4. **È possibile utilizzare filigrane senza limitazioni di valutazione?**
-   - Sì, applica una licenza valida come spiegato nella sezione di configurazione.
-5. **Dove posso trovare altri esempi delle funzionalità di Aspose.Cells?**
-   - Visita [Documentazione di Aspose](https://reference.aspose.com/cells/java/) per guide complete e riferimenti API.
+**Qual è il modo migliore per applicare filigrane su più fogli di lavoro?**  
+Eseguire un'iterazione su ogni foglio di lavoro utilizzando un ciclo, applicando la filigrana in modo simile a quanto mostrato in figura.
+
+**Posso cambiare lo stile o la dimensione del carattere in WordArt?**  
+Sì, regola i parametri in `addTextEffect` per caratteri e dimensioni personalizzati.
+
+**Come gestisco le eccezioni durante il salvataggio dei file?**  
+Utilizzare blocchi try-catch per gestire potenziali errori di I/O sui file durante le operazioni di salvataggio.
+
+**È possibile utilizzare filigrane senza limitazioni di valutazione?**  
+Sì, applica una licenza valida come spiegato nella sezione di configurazione.
+
+**Dove posso trovare altri esempi delle funzionalità di Aspose.Cells?**  
+Visita [Documentazione di Aspose](https://reference.aspose.com/cells/java/) per guide complete e riferimenti API.
 
 ## Risorse
 

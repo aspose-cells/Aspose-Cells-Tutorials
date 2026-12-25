@@ -136,20 +136,20 @@ U hebt geleerd hoe u met Aspose.Cells voor .NET toegang krijgt tot VBA-projecten
 
 ## FAQ-sectie
 
-1. **Hoe verkrijg ik een tijdelijke licentie voor Aspose.Cells?**
-   - Bezoek [deze link](https://purchase.aspose.com/temporary-license/) om een tijdelijke vergunning aan te vragen.
+**Hoe verkrijg ik een tijdelijke licentie voor Aspose.Cells?**  
+Bezoek [deze link](https://purchase.aspose.com/temporary-license/) om een tijdelijke vergunning aan te vragen.
 
-2. **Kan ik Aspose.Cells in elke .NET-toepassing gebruiken?**
-   - Ja, het ondersteunt verschillende .NET-toepassingen, waaronder web- en desktopprojecten.
+**Kan ik Aspose.Cells in elke .NET-toepassing gebruiken?**  
+Ja, het ondersteunt verschillende .NET-toepassingen, waaronder web- en desktopprojecten.
 
-3. **Wordt er ondersteuning geboden voor zowel 32-bits als 64-bits platforms?**
-   - Absoluut! Aspose.Cells werkt naadloos op verschillende platformarchitecturen.
+**Wordt er ondersteuning geboden voor zowel 32-bits als 64-bits platforms?**  
+Absoluut! Aspose.Cells werkt naadloos op verschillende platformarchitecturen.
 
-4. **Wat zijn de voordelen van het beveiligen van een VBA-project?**
-   - Het voorkomt ongeautoriseerde wijzigingen en zorgt voor de integriteit en veiligheid van de gegevens.
+**Wat zijn de voordelen van het beveiligen van een VBA-project?**  
+Het voorkomt ongeautoriseerde wijzigingen en zorgt voor de integriteit en veiligheid van de gegevens.
 
-5. **Hoe kan ik de prestaties optimaliseren bij het gebruik van grote Excel-bestanden?**
-   - Pas best practices voor geheugenbeheer toe, zoals het zo snel mogelijk verwijderen van ongebruikte objecten.
+**Hoe kan ik de prestaties optimaliseren bij het gebruik van grote Excel-bestanden?**  
+Pas best practices voor geheugenbeheer toe, zoals het zo snel mogelijk verwijderen van ongebruikte objecten.
 
 ## Bronnen
 - [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/)

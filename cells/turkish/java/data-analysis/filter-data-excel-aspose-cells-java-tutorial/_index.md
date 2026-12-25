@@ -128,16 +128,21 @@ Artık, Java için Aspose.Cells kullanarak çalışma kitaplarını yüklerken E
 **Sonraki Adımlar**: Bu çözümü kendi projenizde uygulamayı deneyin ve faydalarını ilk elden görün!
 
 ## SSS Bölümü
-1. **Aspose.Cells kullanarak grafik içermeyen Excel dosyalarını yükleyebilir miyim?**
-   Evet, uygun şekilde ayarlayarak `LoadDataFilterOptions`.
-2. **Çalışma kitabımı hangi formatlarda kaydedebilirim?**
-   PDF, XLSX ve CSV gibi formatlar desteklenmektedir.
-3. **Aspose.Cells'i kullanmak ücretsiz mi?**
-   Deneme süresi sunuluyor; tam erişim için satın alma gerekiyor.
-4. **Büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**
-   Çalışma kitabının yalnızca gerekli kısımlarını yüklemek için filtreleri kullanın.
-5. **Bu yaklaşım web uygulamalarında kullanılabilir mi?**
-   Kesinlikle! Web sayfalarında görüntülenmeden önce seçici olarak veri yüklemek için idealdir.
+
+**Aspose.Cells kullanarak grafik içermeyen Excel dosyalarını yükleyebilir miyim?**  
+Evet, uygun şekilde ayarlayarak `LoadDataFilterOptions`.
+
+**Çalışma kitabımı hangi formatlarda kaydedebilirim?**  
+PDF, XLSX ve CSV gibi formatlar desteklenmektedir.
+
+**Aspose.Cells'i kullanmak ücretsiz mi?**  
+Deneme süresi sunuluyor; tam erişim için satın alma gerekiyor.
+
+**Büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**  
+Çalışma kitabının yalnızca gerekli kısımlarını yüklemek için filtreleri kullanın.
+
+**Bu yaklaşım web uygulamalarında kullanılabilir mi?**  
+Kesinlikle! Web sayfalarında görüntülenmeden önce seçici olarak veri yüklemek için idealdir.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/java/)

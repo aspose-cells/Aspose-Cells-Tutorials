@@ -136,16 +136,21 @@ További kutatás céljából érdemes lehet az Aspose.Cells-t más .NET könyvt
 - Fedezze fel az Aspose.Cells speciális funkcióit összetettebb projektekhez.
 
 ## GYIK szekció
-1. **Mi az a munkafüzet hatókörű névvel ellátott tartomány?**
-   Egy névvel ellátott tartomány, amely egy Excel-munkafüzet összes munkalapján elérhető, így biztosítva az egységes adathivatkozásokat.
-2. **Használhatok elnevezett tartományokat képletekben és diagramokban?**
-   Igen, az elnevezett tartományok leegyszerűsítik a képletek szintaxisát, és a diagramokban dinamikus frissítésekhez hivatkozhatók.
-3. **Hogyan oldhatom fel az ütközéseket a meglévő elnevezett tartományokkal?**
-   Győződjön meg arról, hogy az új tartománynak egyedi neve van, vagy frissítse a meglévő neveket az ütközések elkerülése érdekében.
-4. **Ingyenes az Aspose.Cells?**
-   Ideiglenes próbaverzió igényelhető, de hosszabb távú használathoz vásárlás szükséges.
-5. **Hol találok további forrásokat az Aspose.Cells-szel kapcsolatban?**
-   Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/net/) átfogó útmutatókért és API-referenciákért.
+
+**Mi az a munkafüzet hatókörű névvel ellátott tartomány?**  
+Egy névvel ellátott tartomány, amely egy Excel-munkafüzet összes munkalapján elérhető, így biztosítva az egységes adathivatkozásokat.
+
+**Használhatok elnevezett tartományokat képletekben és diagramokban?**  
+Igen, az elnevezett tartományok leegyszerűsítik a képletek szintaxisát, és a diagramokban dinamikus frissítésekhez hivatkozhatók.
+
+**Hogyan oldhatom fel az ütközéseket a meglévő elnevezett tartományokkal?**  
+Győződjön meg arról, hogy az új tartománynak egyedi neve van, vagy frissítse a meglévő neveket az ütközések elkerülése érdekében.
+
+**Ingyenes az Aspose.Cells?**  
+Ideiglenes próbaverzió igényelhető, de hosszabb távú használathoz vásárlás szükséges.
+
+**Hol találok további forrásokat az Aspose.Cells-szel kapcsolatban?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/net/) átfogó útmutatókért és API-referenciákért.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells .NET dokumentáció](https://reference.aspose.com/cells/net/)

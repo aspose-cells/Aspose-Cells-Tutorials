@@ -199,20 +199,20 @@ Bu çözümleri uygulamaya hazır mısınız? Deneyin ve Aspose.Cells for .NET'i
 
 ## SSS Bölümü
 
-1. **Aspose.Cells için geçici lisansı nasıl alabilirim?**
-   - Ziyaret edin [Geçici Lisans Sayfası](https://purchase.aspose.com/temporary-license/) ve başvurunuzu yapmak için talimatları izleyin.
+**Aspose.Cells için geçici lisansı nasıl alabilirim?**  
+Ziyaret edin [Geçici Lisans Sayfası](https://purchase.aspose.com/temporary-license/) ve başvurunuzu yapmak için talimatları izleyin.
 
-2. **Tüm sütunlar yerine yalnızca belirli satırları kilitleyebilir miyim?**
-   - Evet, kullan `sheet.Cells.Rows[index].SetStyle(lockStyle);` bireysel satırları kilitlemek için.
+**Tüm sütunlar yerine yalnızca belirli satırları kilitleyebilir miyim?**  
+Evet, kullan `sheet.Cells.Rows[index].SetStyle(lockStyle);` bireysel satırları kilitlemek için.
 
-3. **Zaten kilidi açılmış bir hücrenin kilidini açmaya çalışırsam ne olur?**
-   - İşlemin hiçbir olumsuz etkisi yoktur; sadece hücrenin durumunu teyit eder.
+**Zaten kilidi açılmış bir hücrenin kilidini açmaya çalışırsam ne olur?**  
+İşlemin hiçbir olumsuz etkisi yoktur; sadece hücrenin durumunu teyit eder.
 
-4. **Bir çalışma sayfasında kilitleyebileceğim hücre sayısının bir sınırı var mı?**
-   - Aspose.Cells belirli sınırlamalar getirmez, ancak çok sayıda hücreyi kilitlerken performans etkilerini göz önünde bulundurur.
+**Bir çalışma sayfasında kilitleyebileceğim hücre sayısının bir sınırı var mı?**  
+Aspose.Cells belirli sınırlamalar getirmez, ancak çok sayıda hücreyi kilitlerken performans etkilerini göz önünde bulundurur.
 
-5. **Aspose.Cells'i diğer programlama dilleri veya platformlarla entegre edebilir miyim?**
-   - Evet, Aspose.Cells Java, Python ve daha fazlası dahil olmak üzere çeşitli platformlar için mevcuttur.
+**Aspose.Cells'i diğer programlama dilleri veya platformlarla entegre edebilir miyim?**  
+Evet, Aspose.Cells Java, Python ve daha fazlası dahil olmak üzere çeşitli platformlar için mevcuttur.
 
 ## Kaynaklar
 

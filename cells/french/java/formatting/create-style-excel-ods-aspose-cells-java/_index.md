@@ -145,16 +145,21 @@ Dans ce tutoriel, vous avez appris à créer et à styliser des fichiers Excel/O
 Découvrez des fonctionnalités plus avancées d'Aspose.Cells, telles que la création de graphiques, le calcul de formules et les techniques de protection des classeurs. Rejoignez-nous [Forum Aspose](https://forum.aspose.com/c/cells/9) pour le soutien de la communauté et les discussions sur les meilleures pratiques.
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Cells pour Java ?**
-   - Une bibliothèque qui permet la création, la manipulation et le style de fichiers Excel dans les applications Java.
-2. **Comment démarrer avec Aspose.Cells ?**
-   - Télécharger à partir du [Page de téléchargement d'Aspose](https://releases.aspose.com/cells/java/), configurez votre environnement à l'aide de Maven ou Gradle et obtenez une licence temporaire pour un accès complet.
-3. **Aspose.Cells peut-il gérer efficacement de grands ensembles de données ?**
-   - Oui, avec des techniques de réglage JVM et de gestion de la mémoire appropriées.
-4. **Avec quels formats de fichiers puis-je travailler en utilisant Aspose.Cells ?**
-   - Excel (XLS/XLSX) et OpenDocument Spreadsheet (ODS), entre autres.
-5. **Comment styliser les cellules dans un fichier ODS ?**
-   - Utiliser des méthodes comme `OdsPageBackground` pour définir les couleurs, les polices et les bordures par programmation.
+
+**Qu'est-ce qu'Aspose.Cells pour Java ?**  
+Une bibliothèque qui permet la création, la manipulation et le style de fichiers Excel dans les applications Java.
+
+**Comment démarrer avec Aspose.Cells ?**  
+Télécharger à partir du [Page de téléchargement d'Aspose](https://releases.aspose.com/cells/java/), configurez votre environnement à l'aide de Maven ou Gradle et obtenez une licence temporaire pour un accès complet.
+
+**Aspose.Cells peut-il gérer efficacement de grands ensembles de données ?**  
+Oui, avec des techniques de réglage JVM et de gestion de la mémoire appropriées.
+
+**Avec quels formats de fichiers puis-je travailler en utilisant Aspose.Cells ?**  
+Excel (XLS/XLSX) et OpenDocument Spreadsheet (ODS), entre autres.
+
+**Comment styliser les cellules dans un fichier ODS ?**  
+Utiliser des méthodes comme `OdsPageBackground` pour définir les couleurs, les polices et les bordures par programmation.
 
 ## Ressources
 - **Documentation**: [Documentation Java d'Aspose.Cells](https://reference.aspose.com/cells/java/)

@@ -158,16 +158,21 @@ Workbook workbook = new Workbook(dataDir + "/sample.xlsx");
 現在您已經了解如何使用 Aspose.Cells for Java 將 Excel 檔案轉換為 PNG、TIFF 和 PDF 格式。這些技能將大大增強您的數據呈現能力。若要探索 Aspose.Cells 的更多功能，請參閱其 [文件](https://reference.aspose.com/cells/java/) 或嘗試免費試用。
 
 ## 常見問題部分
-1. **如何處理大型 Excel 文件？**
-   - 考慮將大型工作簿分解為較小的工作簿以提高處理效率。
-2. **我可以在渲染時自訂影像解析度嗎？**
-   - 是的，調整 DPI 設定 `ImageOrPrintOptions`。
-3. **如果我的預設字體並非在所有系統上都可用，該怎麼辦？**
-   - 確保所選的預設字型安裝在所有目標系統中。
-4. **如何申請臨時駕照？**
-   - 訪問 [Aspose 的臨時許可證頁面](https://purchase.aspose.com/temporary-license/) 以取得說明。
-5. **如果遇到問題，我可以在哪裡找到支援？**
-   - 使用 [Aspose 論壇](https://forum.aspose.com/c/cells/9) 尋求社區和 Aspose 專家的幫助。
+
+**如何處理大型 Excel 文件？**  
+考慮將大型工作簿分解為較小的工作簿以提高處理效率。
+
+**我可以在渲染時自訂影像解析度嗎？**  
+是的，調整 DPI 設定 `ImageOrPrintOptions`。
+
+**如果我的預設字體並非在所有系統上都可用，該怎麼辦？**  
+確保所選的預設字型安裝在所有目標系統中。
+
+**如何申請臨時駕照？**  
+訪問 [Aspose 的臨時許可證頁面](https://purchase.aspose.com/temporary-license/) 以取得說明。
+
+**如果遇到問題，我可以在哪裡找到支援？**  
+使用 [Aspose 論壇](https://forum.aspose.com/c/cells/9) 尋求社區和 Aspose 專家的幫助。
 
 ## 資源
 - **文件:** [Aspose.Cells Java文檔](https://reference.aspose.com/cells/java/)

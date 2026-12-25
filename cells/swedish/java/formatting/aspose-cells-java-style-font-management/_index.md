@@ -136,16 +136,21 @@ Genom att följa den här guiden har du lärt dig hur du initierar en arbetsbok,
 **Nästa steg**Experimentera med ytterligare stilalternativ eller integrera Aspose.Cells i större applikationer för att se vad mer det kan göra!
 
 ## FAQ-sektion
-1. **Vad är den primära användningen av Aspose.Cells för Java?**
-   - Det möjliggör omfattande manipulation och hantering av Excel-filer i Java-applikationer.
-2. **Hur kan jag formatera flera celler samtidigt?**
-   - Iterera genom cellområden och tillämpa stilar programmatiskt.
-3. **Kan jag ändra teckenstorlek med Aspose.Cells?**
-   - Ja, få åtkomst till `Font` objektets egenskaper för att justera storleken efter behov.
-4. **Vad händer om min Excel-fil inte laddas korrekt?**
-   - Kontrollera din filsökväg och se till att du har konfigurerat beroenden korrekt.
-5. **Finns det något sätt att tillämpa stilar villkorligt?**
-   - Använd Java-logik för att bestämma villkoren under vilka stilar ska tillämpas.
+
+**Vad är den primära användningen av Aspose.Cells för Java?**  
+Det möjliggör omfattande manipulation och hantering av Excel-filer i Java-applikationer.
+
+**Hur kan jag formatera flera celler samtidigt?**  
+Iterera genom cellområden och tillämpa stilar programmatiskt.
+
+**Kan jag ändra teckenstorlek med Aspose.Cells?**  
+Ja, få åtkomst till `Font` objektets egenskaper för att justera storleken efter behov.
+
+**Vad händer om min Excel-fil inte laddas korrekt?**  
+Kontrollera din filsökväg och se till att du har konfigurerat beroenden korrekt.
+
+**Finns det något sätt att tillämpa stilar villkorligt?**  
+Använd Java-logik för att bestämma villkoren under vilka stilar ska tillämpas.
 
 ## Resurser
 För mer information, se dessa resurser:

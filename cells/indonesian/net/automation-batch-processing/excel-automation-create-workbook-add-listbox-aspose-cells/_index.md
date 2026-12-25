@@ -176,20 +176,20 @@ Siap untuk menyelami lebih dalam? Cobalah menerapkan konsep-konsep ini dalam pro
 
 ## GYIK szekció
 
-1. **Mire használják az Aspose.Cells for .NET-et?**
-   - Program ini mengotomatiskan tugas-tugas Excel, memungkinkan pembuatan dan manipulasi lembar kerja secara terprogram.
+**Mire használják az Aspose.Cells for .NET-et?**  
+Program ini mengotomatiskan tugas-tugas Excel, memungkinkan pembuatan dan manipulasi lembar kerja secara terprogram.
 
-2. **Hogyan telepíthetem az Aspose.Cells-t a projektembe?**
-   - Gunakan perintah NuGet atau .NET CLI untuk menambahkan paket ke proyek Anda.
+**Hogyan telepíthetem az Aspose.Cells-t a projektembe?**  
+Gunakan perintah NuGet atau .NET CLI untuk menambahkan paket ke proyek Anda.
 
-3. **Használhatom az Aspose.Cells-t licenc nélkül?**
-   - Ya, Anda dapat memulai dengan uji coba gratis, tetapi fitur lengkap memerlukan lisensi yang dibeli atau sementara.
+**Használhatom az Aspose.Cells-t licenc nélkül?**  
+Ya, Anda dapat memulai dengan uji coba gratis, tetapi fitur lengkap memerlukan lisensi yang dibeli atau sementara.
 
-4. **Apa keuntungan menggunakan ListBox di Excel?**
-   - Mereka memungkinkan pengguna untuk memilih dari daftar yang telah ditentukan sebelumnya, meningkatkan interaktivitas dan pengalaman pengguna.
+**Apa keuntungan menggunakan ListBox di Excel?**  
+Mereka memungkinkan pengguna untuk memilih dari daftar yang telah ditentukan sebelumnya, meningkatkan interaktivitas dan pengalaman pengguna.
 
-5. **Bagaimana cara menyimpan buku kerja saya setelah modifikasi?**
-   - Használd a `Workbook.save()` metode dengan jalur berkas yang Anda inginkan untuk menyimpan perubahan.
+**Bagaimana cara menyimpan buku kerja saya setelah modifikasi?**  
+Használd a `Workbook.save()` metode dengan jalur berkas yang Anda inginkan untuk menyimpan perubahan.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

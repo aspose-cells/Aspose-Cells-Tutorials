@@ -143,16 +143,21 @@ Agora você domina a criação, o salvamento e o estilo de pastas de trabalho do
 Para explorar mais, considere integrar essas técnicas em aplicativos maiores ou explorar recursos adicionais oferecidos pelo Aspose.Cells.
 
 ## Seção de perguntas frequentes
-1. **O que é Aspose.Cells para Java?**
-   - Uma biblioteca robusta para gerenciar arquivos do Excel programaticamente com Java.
-2. **Como aplico um estilo de WordArt ao texto em uma célula do Excel?**
-   - Recuperar o `FontSetting` do seu texto, então use o `setWordArtStyle()` método.
-3. **Posso personalizar o tamanho e a posição da minha caixa de texto?**
-   - Sim, você pode definir as dimensões usando coordenadas (x, y) e parâmetros de tamanho (largura, altura).
-4. **Quais são alguns casos de uso do Aspose.Cells em ambientes corporativos?**
-   - Automatizar relatórios financeiros, gerar faturas e criar painéis dinâmicos.
-5. **Como lidar com grandes conjuntos de dados com o Aspose.Cells?**
-   - Otimize o uso de memória processando dados em lotes e usando técnicas eficientes de gerenciamento de recursos.
+
+**O que é Aspose.Cells para Java?**  
+Uma biblioteca robusta para gerenciar arquivos do Excel programaticamente com Java.
+
+**Como aplico um estilo de WordArt ao texto em uma célula do Excel?**  
+Recuperar o `FontSetting` do seu texto, então use o `setWordArtStyle()` método.
+
+**Posso personalizar o tamanho e a posição da minha caixa de texto?**  
+Sim, você pode definir as dimensões usando coordenadas (x, y) e parâmetros de tamanho (largura, altura).
+
+**Quais são alguns casos de uso do Aspose.Cells em ambientes corporativos?**  
+Automatizar relatórios financeiros, gerar faturas e criar painéis dinâmicos.
+
+**Como lidar com grandes conjuntos de dados com o Aspose.Cells?**  
+Otimize o uso de memória processando dados em lotes e usando técnicas eficientes de gerenciamento de recursos.
 
 ## Recursos
 - **Documentação**: [Referência Java Aspose.Cells](https://reference.aspose.com/cells/java/)

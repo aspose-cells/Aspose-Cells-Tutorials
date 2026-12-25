@@ -158,20 +158,20 @@ Készen állsz a megoldás bevezetésére? Próbáld ki még ma, és nézd meg, 
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells .NET-hez való használatának fő előnye?**
-   - Robusztus támogatást nyújt több fájlformátumhoz, így ideális platformfüggetlen adatmegosztáshoz.
+**Mi az Aspose.Cells .NET-hez való használatának fő előnye?**  
+Robusztus támogatást nyújt több fájlformátumhoz, így ideális platformfüggetlen adatmegosztáshoz.
 
-2. **Hogyan kezelhetek nagyméretű munkafüzeteket teljesítményproblémák nélkül?**
-   - Optimalizálja a memóriahasználatot objektumok törlésével és fájlok kötegelt feldolgozásával.
+**Hogyan kezelhetek nagyméretű munkafüzeteket teljesítményproblémák nélkül?**  
+Optimalizálja a memóriahasználatot objektumok törlésével és fájlok kötegelt feldolgozásával.
 
-3. **Az Aspose.Cells képes Excel fájlokat képformátumokká konvertálni?**
-   - Igen, támogatja a konverziót különféle képformátumokba, például PNG és JPEG.
+**Az Aspose.Cells képes Excel fájlokat képformátumokká konvertálni?**  
+Igen, támogatja a konverziót különféle képformátumokba, például PNG és JPEG.
 
-4. **Van mód arra, hogy automatizáljam a fájlok különböző formátumokban történő mentését?**
-   - A folyamatot C# használatával szkriptelheted a fájlok programozott, kötegelt konvertálásához.
+**Van mód arra, hogy automatizáljam a fájlok különböző formátumokban történő mentését?**  
+A folyamatot C# használatával szkriptelheted a fájlok programozott, kötegelt konvertálásához.
 
-5. **Mit tegyek, ha a licencem lejár fejlesztés közben?**
-   - Igényeljen ideiglenes engedélyt a tesztelés megszakítás nélküli folytatásához.
+**Mit tegyek, ha a licencem lejár fejlesztés közben?**  
+Igényeljen ideiglenes engedélyt a tesztelés megszakítás nélküli folytatásához.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

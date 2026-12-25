@@ -127,16 +127,21 @@ Je beheerst nu hoe je grafieklabels in Excel-bestanden kunt aanpassen met Aspose
 Volgende stappen? Ontdek meer van wat Aspose.Cells te bieden heeft door de uitgebreide documentatie te bestuderen of te experimenteren met andere functies, zoals grafiektypen en geavanceerde opmaak.
 
 ## FAQ-sectie
-1. **Waarvoor wordt Aspose.Cells voor .NET gebruikt?**
-   - Het is een bibliotheek voor het automatiseren van Excel-taken in .NET-toepassingen, waaronder het maken, wijzigen en exporteren van spreadsheets.
-2. **Kan ik andere grafieken dan cirkeldiagrammen aanpassen?**
-   - Ja, de aanpak kan worden aangepast voor staafdiagrammen, lijndiagrammen en complexere diagrammen.
-3. **Hoe werkt lokalisatie met Aspose.Cells?**
-   - Door gebruik te maken van `GlobalizationSettings`kunt u de inhoud afstemmen op de culturele instellingen die zijn vastgelegd door lokale identificatiegegevens (LCID).
-4. **Is het mogelijk om grote Excel-bestanden efficiënt te verwerken?**
-   - Absoluut. Aspose.Cells ondersteunt verschillende optimalisatietechnieken voor het verwerken van grote datasets.
-5. **Wat moet ik doen als de labels in het diagram niet veranderen zoals verwacht?**
-   - Controleer uw `GetOtherName` methodelogica en zorg ervoor dat de systeemlandinstellingen van de werkmap aan uw verwachtingen voldoen.
+
+**Waarvoor wordt Aspose.Cells voor .NET gebruikt?**  
+Het is een bibliotheek voor het automatiseren van Excel-taken in .NET-toepassingen, waaronder het maken, wijzigen en exporteren van spreadsheets.
+
+**Kan ik andere grafieken dan cirkeldiagrammen aanpassen?**  
+Ja, de aanpak kan worden aangepast voor staafdiagrammen, lijndiagrammen en complexere diagrammen.
+
+**Hoe werkt lokalisatie met Aspose.Cells?**  
+Door gebruik te maken van `GlobalizationSettings`kunt u de inhoud afstemmen op de culturele instellingen die zijn vastgelegd door lokale identificatiegegevens (LCID).
+
+**Is het mogelijk om grote Excel-bestanden efficiënt te verwerken?**  
+Absoluut. Aspose.Cells ondersteunt verschillende optimalisatietechnieken voor het verwerken van grote datasets.
+
+**Wat moet ik doen als de labels in het diagram niet veranderen zoals verwacht?**  
+Controleer uw `GetOtherName` methodelogica en zorg ervoor dat de systeemlandinstellingen van de werkmap aan uw verwachtingen voldoen.
 
 ## Bronnen
 - [Aspose.Cells .NET-documentatie](https://reference.aspose.com/cells/net/)

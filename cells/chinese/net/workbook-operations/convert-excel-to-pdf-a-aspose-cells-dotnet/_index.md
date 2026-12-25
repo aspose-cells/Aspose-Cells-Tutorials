@@ -139,20 +139,20 @@ workbook.Save(outputDir + "/output.pdf", pdfSaveOptions);
 
 ## 常见问题解答部分
 
-1. **如何确保我的 PDF 符合特定的合规标准？**
-   - 使用 `PdfSaveOptions` 设置所需的合规级别，例如 `PdfA1b`。
+**如何确保我的 PDF 符合特定的合规标准？**  
+使用 `PdfSaveOptions` 设置所需的合规级别，例如 `PdfA1b`。
 
-2. **Aspose.Cells 能有效处理大型 Excel 文件吗？**
-   - 是的，Aspose.Cells 针对性能进行了优化，可以有效地管理大文件。
+**Aspose.Cells 能有效处理大型 Excel 文件吗？**  
+是的，Aspose.Cells 针对性能进行了优化，可以有效地管理大文件。
 
-3. **使用 Aspose.Cells 是否需要许可证？**
-   - 虽然您可以从免费试用开始，但需要许可证才能不受限制地使用全部功能。
+**使用 Aspose.Cells 是否需要许可证？**  
+虽然您可以从免费试用开始，但需要许可证才能不受限制地使用全部功能。
 
-4. **使用 PDF/A 合规性有哪些好处？**
-   - 遵守档案标准，确保长期可访问性和保存性。
+**使用 PDF/A 合规性有哪些好处？**  
+遵守档案标准，确保长期可访问性和保存性。
 
-5. **转换为 PDF 时如何解决保存错误？**
-   - 检查文件路径，确保正确初始化 `Workbook` 和 `PdfSaveOptions`，并验证.NET环境兼容性。
+**转换为 PDF 时如何解决保存错误？**  
+检查文件路径，确保正确初始化 `Workbook` 和 `PdfSaveOptions`，并验证.NET环境兼容性。
 
 ## 资源
 

@@ -139,20 +139,20 @@ Explore más funciones de Aspose.Cells, como la manipulación de datos y la gene
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo puedo asegurarme de que mi PDF cumple con estándares de cumplimiento específicos?**
-   - Usar `PdfSaveOptions` para establecer el nivel de cumplimiento deseado, como por ejemplo `PdfA1b`.
+**¿Cómo puedo asegurarme de que mi PDF cumple con estándares de cumplimiento específicos?**  
+Usar `PdfSaveOptions` para establecer el nivel de cumplimiento deseado, como por ejemplo `PdfA1b`.
 
-2. **¿Puede Aspose.Cells manejar archivos grandes de Excel de manera eficiente?**
-   - Sí, Aspose.Cells está optimizado para el rendimiento y puede administrar archivos grandes de manera efectiva.
+**¿Puede Aspose.Cells manejar archivos grandes de Excel de manera eficiente?**  
+Sí, Aspose.Cells está optimizado para el rendimiento y puede administrar archivos grandes de manera efectiva.
 
-3. **¿Se requiere una licencia para utilizar Aspose.Cells?**
-   - Si bien puedes comenzar con una prueba gratuita, se necesita una licencia para obtener una funcionalidad completa sin limitaciones.
+**¿Se requiere una licencia para utilizar Aspose.Cells?**  
+Si bien puedes comenzar con una prueba gratuita, se necesita una licencia para obtener una funcionalidad completa sin limitaciones.
 
-4. **¿Cuáles son los beneficios de utilizar la compatibilidad PDF/A?**
-   - Garantiza la accesibilidad y conservación a largo plazo cumpliendo los estándares de archivo.
+**¿Cuáles son los beneficios de utilizar la compatibilidad PDF/A?**  
+Garantiza la accesibilidad y conservación a largo plazo cumpliendo los estándares de archivo.
 
-5. **¿Cómo puedo solucionar errores de guardado al convertir a PDF?**
-   - Verifique las rutas de archivos, asegúrese de la inicialización correcta de `Workbook` y `PdfSaveOptions`y verificar la compatibilidad del entorno .NET.
+**¿Cómo puedo solucionar errores de guardado al convertir a PDF?**  
+Verifique las rutas de archivos, asegúrese de la inicialización correcta de `Workbook` y `PdfSaveOptions`y verificar la compatibilidad del entorno .NET.
 
 ## Recursos
 

@@ -173,16 +173,20 @@ Vous savez maintenant comment utiliser Aspose.Cells pour .NET pour rechercher de
 
 ## Section FAQ
 
-1. **Puis-je utiliser Aspose.Cells pour les fichiers Excel volumineux ?**
-   - Oui, Aspose.Cells est optimisé pour gérer efficacement les fichiers volumineux.
-2. **Y a-t-il un coût associé à l’utilisation d’Aspose.Cells ?**
-   - Des options gratuites et payantes sont disponibles, y compris des licences d'essai.
-3. **Comment mettre à jour Aspose.Cells dans mon projet ?**
-   - Utilisez le gestionnaire de packages NuGet pour mettre à jour votre package vers la dernière version.
-4. **Aspose.Cells peut-il fonctionner avec d’autres langages de programmation en plus de C# ?**
-   - Oui, il prend en charge plusieurs plates-formes et langages tels que Java, Python, etc.
-5. **Quelles options d’assistance sont disponibles si je rencontre des problèmes ?**
-   - Découvrez le [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9) pour obtenir de l'aide.
+**Puis-je utiliser Aspose.Cells pour les fichiers Excel volumineux ?**  
+Oui, Aspose.Cells est optimisé pour gérer efficacement les fichiers volumineux.
+
+**Y a-t-il un coût associé à l’utilisation d’Aspose.Cells ?**  
+Des options gratuites et payantes sont disponibles, y compris des licences d'essai.
+
+**Comment mettre à jour Aspose.Cells dans mon projet ?**  
+Utilisez le gestionnaire de packages NuGet pour mettre à jour votre package vers la dernière version.
+
+**Aspose.Cells peut-il fonctionner avec d’autres langages de programmation en plus de C# ?**  
+Oui, il prend en charge plusieurs plates-formes et langages tels que Java, Python, etc.
+
+**Quelles options d’assistance sont disponibles si je rencontre des problèmes ?**  
+Découvrez le [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9) pour obtenir de l'aide.
 
 ## Ressources
 

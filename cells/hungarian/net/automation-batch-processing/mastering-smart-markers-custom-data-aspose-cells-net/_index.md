@@ -172,16 +172,20 @@ Elsajátítottad az intelligens jelölők használatát egyéni adatforrással a
 
 ## GYIK szekció
 
-1. **Hogyan oldhatom meg az intelligens jelölők hibáit?**
-   - Ellenőrizze a jelölők nevében található elgépeléseket, és győződjön meg arról, hogy az összes adatmező helyesen van leképezve.
-2. **Használhatok más adatforrásokat intelligens jelölőkkel?**
-   - Igen, ezt a megközelítést alkalmazza tömbökkel, adatbázisokkal vagy webes API-kkal való használatra.
-3. **Van-e korlátozás az intelligens jelölők számára munkalaponként?**
-   - A gyakorlati korlátok a rendszer erőforrásaitól függenek; az Aspose.Cells hatékonyan kezeli a nagy adathalmazokat.
-4. **Mi van, ha PDF formátumban kell jelentéseket generálnom Excel helyett?**
-   - Az Aspose.Cells támogatja a dokumentumok mentését különféle formátumokban, beleértve a PDF-et is. A konvertálási lehetőségekért tekintse meg a dokumentációt.
-5. **Hogyan tudom továbbfejleszteni a jelentések testreszabását az Aspose.Cells segítségével?**
-   - Fedezze fel a feltételes formázás, a képletek és a diagramintegráció funkcióit a jelentések gazdagítása érdekében.
+**Hogyan oldhatom meg az intelligens jelölők hibáit?**  
+Ellenőrizze a jelölők nevében található elgépeléseket, és győződjön meg arról, hogy az összes adatmező helyesen van leképezve.
+
+**Használhatok más adatforrásokat intelligens jelölőkkel?**  
+Igen, ezt a megközelítést alkalmazza tömbökkel, adatbázisokkal vagy webes API-kkal való használatra.
+
+**Van-e korlátozás az intelligens jelölők számára munkalaponként?**  
+A gyakorlati korlátok a rendszer erőforrásaitól függenek; az Aspose.Cells hatékonyan kezeli a nagy adathalmazokat.
+
+**Mi van, ha PDF formátumban kell jelentéseket generálnom Excel helyett?**  
+Az Aspose.Cells támogatja a dokumentumok mentését különféle formátumokban, beleértve a PDF-et is. A konvertálási lehetőségekért tekintse meg a dokumentációt.
+
+**Hogyan tudom továbbfejleszteni a jelentések testreszabását az Aspose.Cells segítségével?**  
+Fedezze fel a feltételes formázás, a képletek és a diagramintegráció funkcióit a jelentések gazdagítása érdekében.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/net/)

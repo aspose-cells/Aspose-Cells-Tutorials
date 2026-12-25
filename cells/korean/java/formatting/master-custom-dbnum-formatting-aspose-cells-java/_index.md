@@ -152,16 +152,21 @@ Aspose.Cells를 사용할 때 성능을 최적화하려면:
 다음 단계로 나아갈 준비가 되셨나요? 이 기능들을 프로젝트에 구현하여 데이터 처리가 얼마나 개선되는지 확인해 보세요!
 
 ## FAQ 섹션
-1. **Aspose.Cells for Java는 무엇에 사용되나요?**
-   - Excel 파일을 관리하기 위한 강력한 라이브러리로, Java 애플리케이션에서 직접 복잡한 서식을 지정하고 조작할 수 있습니다.
-2. **Aspose.Cells를 사용하여 숫자 형식을 사용자 지정하려면 어떻게 해야 하나요?**
-   - 사용하세요 `setCustom` Excel과 유사한 특정 서식 패턴을 적용하기 위한 셀 스타일 방법입니다.
-3. **Aspose.Cells를 사용하여 서식이 지정된 데이터를 PDF 형식으로 저장할 수 있나요?**
-   - 네, 통합 문서를 저장하여 `SaveFormat.PDF`.
-4. **Aspose.Cells를 사용할 때 흔히 발생하는 문제는 무엇인가요?**
-   - 일반적인 문제로는 종속성 구성 오류와 사용자 정의 형식의 잘못된 구문 등이 있습니다.
-5. **Aspose.Cells에 대한 자세한 정보는 어디에서 찾을 수 있나요?**
-   - 방문하세요 [Aspose 문서](https://reference.aspose.com/cells/java/) 포괄적인 가이드와 API 참조를 확인하세요.
+
+**Aspose.Cells for Java는 무엇에 사용되나요?**  
+Excel 파일을 관리하기 위한 강력한 라이브러리로, Java 애플리케이션에서 직접 복잡한 서식을 지정하고 조작할 수 있습니다.
+
+**Aspose.Cells를 사용하여 숫자 형식을 사용자 지정하려면 어떻게 해야 하나요?**  
+사용하세요 `setCustom` Excel과 유사한 특정 서식 패턴을 적용하기 위한 셀 스타일 방법입니다.
+
+**Aspose.Cells를 사용하여 서식이 지정된 데이터를 PDF 형식으로 저장할 수 있나요?**  
+네, 통합 문서를 저장하여 `SaveFormat.PDF`.
+
+**Aspose.Cells를 사용할 때 흔히 발생하는 문제는 무엇인가요?**  
+일반적인 문제로는 종속성 구성 오류와 사용자 정의 형식의 잘못된 구문 등이 있습니다.
+
+**Aspose.Cells에 대한 자세한 정보는 어디에서 찾을 수 있나요?**  
+방문하세요 [Aspose 문서](https://reference.aspose.com/cells/java/) 포괄적인 가이드와 API 참조를 확인하세요.
 
 ## 자원
 - [선적 서류 비치](https://reference.aspose.com/cells/java/)

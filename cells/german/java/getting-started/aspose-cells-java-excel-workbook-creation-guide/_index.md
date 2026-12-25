@@ -129,16 +129,21 @@ In dieser Anleitung haben Sie gelernt, wie Sie Excel-Arbeitsmappen mit Aspose.Ce
 **Nächste Schritte:** Experimentieren Sie mit verschiedenen Funktionen von Aspose.Cells, um Ihre Anwendungen weiter zu verbessern.
 
 ## FAQ-Bereich (H2)
-1. **Wie behebe ich Fehler beim Speichern von Arbeitsmappen?**
-   - Stellen Sie sicher, dass das Ausgabeverzeichnis vorhanden ist und über Schreibberechtigungen verfügt.
-2. **Kann ich benannte Bereiche über mehrere Blätter hinweg verwenden?**
-   - Ja, definieren Sie den Bereich mithilfe der Blattnamen im `setRefersTo` Verfahren.
-3. **Wie lassen sich große Excel-Dateien mit Aspose.Cells am besten verarbeiten?**
-   - Verwenden Sie Streaming-APIs oder verarbeiten Sie Daten in Blöcken, um den Speicherverbrauch zu minimieren.
-4. **Gibt es eine Begrenzung für die Anzahl benannter Bereiche, die ich erstellen kann?**
-   - Obwohl es keine feste Grenze gibt, ist es aus Leistungsgründen ratsam, sie effizient zu verwalten.
-5. **Wie aktualisiere ich eine vorhandene Arbeitsmappe mit Aspose.Cells?**
-   - Laden Sie die Arbeitsmappe in ein `Workbook` Objekt und wenden Sie die Änderungen vor dem Speichern an.
+
+**Wie behebe ich Fehler beim Speichern von Arbeitsmappen?**  
+Stellen Sie sicher, dass das Ausgabeverzeichnis vorhanden ist und über Schreibberechtigungen verfügt.
+
+**Kann ich benannte Bereiche über mehrere Blätter hinweg verwenden?**  
+Ja, definieren Sie den Bereich mithilfe der Blattnamen im `setRefersTo` Verfahren.
+
+**Wie lassen sich große Excel-Dateien mit Aspose.Cells am besten verarbeiten?**  
+Verwenden Sie Streaming-APIs oder verarbeiten Sie Daten in Blöcken, um den Speicherverbrauch zu minimieren.
+
+**Gibt es eine Begrenzung für die Anzahl benannter Bereiche, die ich erstellen kann?**  
+Obwohl es keine feste Grenze gibt, ist es aus Leistungsgründen ratsam, sie effizient zu verwalten.
+
+**Wie aktualisiere ich eine vorhandene Arbeitsmappe mit Aspose.Cells?**  
+Laden Sie die Arbeitsmappe in ein `Workbook` Objekt und wenden Sie die Änderungen vor dem Speichern an.
 
 ## Ressourcen
 - [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/java/)

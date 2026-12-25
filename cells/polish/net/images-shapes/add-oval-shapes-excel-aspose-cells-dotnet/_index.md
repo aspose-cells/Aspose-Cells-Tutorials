@@ -215,16 +215,20 @@ W tym samouczku przyjrzeliśmy się sposobowi dodawania i konfigurowania kształ
 
 ## Sekcja FAQ
 
-1. **Czy mogę używać Aspose.Cells bez licencji?**
-   - Tak, ale z pewnymi ograniczeniami. Wersja próbna jest dostępna do celów testowych.
-2. **Jak zmienić kolor kształtu owalnego?**
-   - Użyj `FillFormat` właściwość umożliwiająca dostosowanie koloru i stylu wypełnienia.
-3. **Czy można dodać tekst do wnętrza owalu?**
-   - Tak, możesz wstawiać kształty tekstowe wewnątrz owali, korzystając z interfejsu API Aspose.Cells.
-4. **Czy mogę zautomatyzować ten proces dla wielu plików?**
-   - Oczywiście, przejrzyj zestaw plików i zastosuj te metody programowo.
-5. **Jakie są wymagania systemowe do uruchomienia Aspose.Cells?**
-   - Obsługuje platformę .NET Framework 2.0 i nowsze, w tym .NET Core i .NET 5/6.
+**Czy mogę używać Aspose.Cells bez licencji?**  
+Tak, ale z pewnymi ograniczeniami. Wersja próbna jest dostępna do celów testowych.
+
+**Jak zmienić kolor kształtu owalnego?**  
+Użyj `FillFormat` właściwość umożliwiająca dostosowanie koloru i stylu wypełnienia.
+
+**Czy można dodać tekst do wnętrza owalu?**  
+Tak, możesz wstawiać kształty tekstowe wewnątrz owali, korzystając z interfejsu API Aspose.Cells.
+
+**Czy mogę zautomatyzować ten proces dla wielu plików?**  
+Oczywiście, przejrzyj zestaw plików i zastosuj te metody programowo.
+
+**Jakie są wymagania systemowe do uruchomienia Aspose.Cells?**  
+Obsługuje platformę .NET Framework 2.0 i nowsze, w tym .NET Core i .NET 5/6.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/)

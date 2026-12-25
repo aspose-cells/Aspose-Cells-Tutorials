@@ -149,20 +149,20 @@ Next steps could include exploring other warning types or integrating Aspose.Cel
 
 ## FAQ Section
 
-1. **What is a font substitution warning?**
-   - It alerts you when a specified font isn’t available during conversion, and a substitute is used instead.
+**What is a font substitution warning?**  
+It alerts you when a specified font isn’t available during conversion, and a substitute is used instead.
 
-2. **How do I apply a temporary license for Aspose.Cells?**
-   - Obtain your temporary license from [Aspose Temporary License](https://purchase.aspose.com/temporary-license/) and include it in your project setup.
+**How do I apply a temporary license for Aspose.Cells?**  
+Obtain your temporary license from [Aspose Temporary License](https://purchase.aspose.com/temporary-license/) and include it in your project setup.
 
-3. **Can I use this feature with other file formats besides PDF?**
-   - Yes, similar callbacks can be used for different output formats supported by Aspose.Cells.
+**Can I use this feature with other file formats besides PDF?**  
+Yes, similar callbacks can be used for different output formats supported by Aspose.Cells.
 
-4. **What should I do if no warnings are displayed during conversion?**
-   - Ensure that the `WarningCallback` is correctly set in your save options and verify that there are indeed font substitutions occurring.
+**What should I do if no warnings are displayed during conversion?**  
+Ensure that the `WarningCallback` is correctly set in your save options and verify that there are indeed font substitutions occurring.
 
-5. **Where can I find more examples of using Aspose.Cells for Java?**
-   - Check out [Aspose Documentation](https://reference.aspose.com/cells/java/) for comprehensive guides and code samples.
+**Where can I find more examples of using Aspose.Cells for Java?**  
+Check out [Aspose Documentation](https://reference.aspose.com/cells/java/) for comprehensive guides and code samples.
 
 ## Resources
 

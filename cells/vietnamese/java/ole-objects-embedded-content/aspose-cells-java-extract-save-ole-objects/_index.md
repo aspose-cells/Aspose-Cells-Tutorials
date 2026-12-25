@@ -171,16 +171,20 @@ Hãy cân nhắc khám phá các tính năng bổ sung của Aspose.Cells như t
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi phải xử lý các định dạng đối tượng OLE không được hỗ trợ như thế nào?**
-   - Sử dụng định dạng mặc định (như JPG) cho các đối tượng không xác định.
-2. **Tôi có thể trích xuất các đối tượng OLE từ nhiều trang tính không?**
-   - Có, hãy lặp lại từng bảng tính trong sổ làm việc và lặp lại quy trình trích xuất.
-3. **Nếu đối tượng OLE không lưu đúng cách thì sao?**
-   - Kiểm tra quyền của tệp và đảm bảo đường dẫn thư mục đầu ra là chính xác.
-4. **Aspose.Cells có hỗ trợ tất cả các phiên bản Excel không?**
-   - Aspose.Cells hỗ trợ nhiều định dạng Excel, bao gồm cả những định dạng cũ như XLS.
-5. **Làm thế nào để tối ưu hóa hiệu suất khi xử lý các tệp lớn?**
-   - Hãy cân nhắc xử lý theo từng phần hoặc sử dụng kỹ thuật truyền phát tệp để quản lý việc sử dụng bộ nhớ hiệu quả.
+**Tôi phải xử lý các định dạng đối tượng OLE không được hỗ trợ như thế nào?**  
+Sử dụng định dạng mặc định (như JPG) cho các đối tượng không xác định.
+
+**Tôi có thể trích xuất các đối tượng OLE từ nhiều trang tính không?**  
+Có, hãy lặp lại từng bảng tính trong sổ làm việc và lặp lại quy trình trích xuất.
+
+**Nếu đối tượng OLE không lưu đúng cách thì sao?**  
+Kiểm tra quyền của tệp và đảm bảo đường dẫn thư mục đầu ra là chính xác.
+
+**Aspose.Cells có hỗ trợ tất cả các phiên bản Excel không?**  
+Aspose.Cells hỗ trợ nhiều định dạng Excel, bao gồm cả những định dạng cũ như XLS.
+
+**Làm thế nào để tối ưu hóa hiệu suất khi xử lý các tệp lớn?**  
+Hãy cân nhắc xử lý theo từng phần hoặc sử dụng kỹ thuật truyền phát tệp để quản lý việc sử dụng bộ nhớ hiệu quả.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/cells/java/)

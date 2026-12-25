@@ -152,20 +152,20 @@ Bu çözümü projelerinize uygulamayı deneyin ve eski Excel verileriyle çalı
 
 ## SSS Bölümü (H2)
 
-1. **Excel 97-2003 dosyasını daha yeni bir biçime nasıl dönüştürebilirim?**
-   - Kullanın `Workbook.Save` farklı bir dosya biçimine sahip yöntem, örneğin `SaveFormat.Xlsx`.
+**Excel 97-2003 dosyasını daha yeni bir biçime nasıl dönüştürebilirim?**  
+Kullanın `Workbook.Save` farklı bir dosya biçimine sahip yöntem, örneğin `SaveFormat.Xlsx`.
 
-2. **Aspose.Cells bozuk Excel dosyalarını işleyebilir mi?**
-   - Sağlam bir hata işleme sağlar ancak işleme başlamadan önce her zaman veri bütünlüğünün sağlanması gerekir.
+**Aspose.Cells bozuk Excel dosyalarını işleyebilir mi?**  
+Sağlam bir hata işleme sağlar ancak işleme başlamadan önce her zaman veri bütünlüğünün sağlanması gerekir.
 
-3. **Aspose.Cells'de çoklu iş parçacığı desteği var mı?**
-   - Aspose.Cells iş parçacığı güvenli olsa da, aynı çalışma kitabı örneği üzerindeki işlemler dikkatli bir şekilde yönetilmelidir.
+**Aspose.Cells'de çoklu iş parçacığı desteği var mı?**  
+Aspose.Cells iş parçacığı güvenli olsa da, aynı çalışma kitabı örneği üzerindeki işlemler dikkatli bir şekilde yönetilmelidir.
 
-4. **Excel dosyalarını Aspose.Cells ile açarken karşılaşılan yaygın sorunlar nelerdir?**
-   - Yanlış dosya yolları ve desteklenmeyen formatlar hatalara neden olabilir; doğru olduğundan emin olun `LoadOptions` kullanılır.
+**Excel dosyalarını Aspose.Cells ile açarken karşılaşılan yaygın sorunlar nelerdir?**  
+Yanlış dosya yolları ve desteklenmeyen formatlar hatalara neden olabilir; doğru olduğundan emin olun `LoadOptions` kullanılır.
 
-5. **Deneme lisansımı tam sürüme nasıl yükseltebilirim?**
-   - Ziyaret etmek [Aspose'un Satın Alma Sayfası](https://purchase.aspose.com/buy) Lisans satın almak veya daha fazla bilgi için satış departmanıyla iletişime geçmek için.
+**Deneme lisansımı tam sürüme nasıl yükseltebilirim?**  
+Ziyaret etmek [Aspose'un Satın Alma Sayfası](https://purchase.aspose.com/buy) Lisans satın almak veya daha fazla bilgi için satış departmanıyla iletişime geçmek için.
 
 ## Kaynaklar
 

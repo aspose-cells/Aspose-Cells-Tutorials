@@ -196,20 +196,20 @@ En maîtrisant Aspose.Cells pour Java, vous avez appris à déverrouiller et ver
 
 ## Section FAQ
 
-1. **Quel est le nombre maximum de colonnes que je peux débloquer ?**
-   - Vous pouvez déverrouiller jusqu'à 256 colonnes en utilisant une boucle de 0 à 255.
+**Quel est le nombre maximum de colonnes que je peux débloquer ?**  
+Vous pouvez déverrouiller jusqu'à 256 colonnes en utilisant une boucle de 0 à 255.
 
-2. **Comment appliquer des styles à plusieurs feuilles de calcul à la fois ?**
-   - Parcourez chaque feuille de calcul de votre classeur et appliquez les styles souhaités individuellement.
+**Comment appliquer des styles à plusieurs feuilles de calcul à la fois ?**  
+Parcourez chaque feuille de calcul de votre classeur et appliquez les styles souhaités individuellement.
 
-3. **Aspose.Cells peut-il protéger simultanément les lignes et les colonnes ?**
-   - Oui, vous pouvez définir une protection sur les deux dimensions en utilisant des méthodes appropriées pour les lignes et les colonnes.
+**Aspose.Cells peut-il protéger simultanément les lignes et les colonnes ?**  
+Oui, vous pouvez définir une protection sur les deux dimensions en utilisant des méthodes appropriées pour les lignes et les colonnes.
 
-4. **Quels sont les pièges courants lors de la protection des feuilles de calcul ?**
-   - Assurez-vous que la protection par mot de passe n'est pas désactivée si vous souhaitez restreindre davantage l'accès.
+**Quels sont les pièges courants lors de la protection des feuilles de calcul ?**  
+Assurez-vous que la protection par mot de passe n'est pas désactivée si vous souhaitez restreindre davantage l'accès.
 
-5. **Comment Aspose.Cells gère-t-il les fichiers Excel volumineux dans les applications Java ?**
-   - Il gère efficacement la mémoire, mais pensez à optimiser votre code pour réduire le temps de traitement sur de très grands ensembles de données.
+**Comment Aspose.Cells gère-t-il les fichiers Excel volumineux dans les applications Java ?**  
+Il gère efficacement la mémoire, mais pensez à optimiser votre code pour réduire le temps de traitement sur de très grands ensembles de données.
 
 ## Ressources
 - [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/java/)

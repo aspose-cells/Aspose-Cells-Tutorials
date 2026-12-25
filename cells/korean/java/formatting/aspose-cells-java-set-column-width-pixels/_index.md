@@ -146,20 +146,20 @@ workbook.save("YOUR_OUTPUT_DIRECTORY/SetColumnViewWidthInPixels_Out.xlsx");
 
 ## FAQ 섹션
 
-1. **차이점은 무엇입니까? `setColumnWidth` 그리고 `setViewColumnWidthPixel` Aspose.Cells에 있나요?**
-   - `setColumnWidth` 문자에 따라 너비를 조정합니다. `setViewColumnWidthPixel` 특정 픽셀 값으로 설정합니다.
+**차이점은 무엇입니까? `setColumnWidth` 그리고 `setViewColumnWidthPixel` Aspose.Cells에 있나요?**  
+`setColumnWidth` 문자에 따라 너비를 조정합니다. `setViewColumnWidthPixel` 특정 픽셀 값으로 설정합니다.
 
-2. **여러 열의 열 너비를 한 번에 설정할 수 있나요?**
-   - 예, 원하는 열을 반복하고 적용합니다. `setViewColumnWidthPixel` 개별적으로 사용하거나 최신 버전에서 사용 가능한 경우 대량 작업을 사용합니다.
+**여러 열의 열 너비를 한 번에 설정할 수 있나요?**  
+예, 원하는 열을 반복하고 적용합니다. `setViewColumnWidthPixel` 개별적으로 사용하거나 최신 버전에서 사용 가능한 경우 대량 작업을 사용합니다.
 
-3. **Aspose.Cells를 사용하여 파일을 저장하는 동안 예외를 어떻게 처리합니까?**
-   - IOException을 효과적으로 관리하려면 저장 작업을 try-catch 블록으로 감싸세요.
+**Aspose.Cells를 사용하여 파일을 저장하는 동안 예외를 어떻게 처리합니까?**  
+IOException을 효과적으로 관리하려면 저장 작업을 try-catch 블록으로 감싸세요.
 
-4. **픽셀을 사용하여 설정할 수 있는 최대 열 너비는 얼마입니까?**
-   - 명시적인 제한은 없지만, 가독성을 유지하고 너비가 매우 넓어서 성능 문제가 발생하지 않도록 합니다.
+**픽셀을 사용하여 설정할 수 있는 최대 열 너비는 얼마입니까?**  
+명시적인 제한은 없지만, 가독성을 유지하고 너비가 매우 넓어서 성능 문제가 발생하지 않도록 합니다.
 
-5. **웹 애플리케이션에서 Aspose.Cells for Java를 사용할 수 있나요?**
-   - 네, Aspose.Cells를 서버 측 로직에 통합하여 웹 애플리케이션 컨텍스트 내에서 Excel 파일을 처리할 수 있습니다.
+**웹 애플리케이션에서 Aspose.Cells for Java를 사용할 수 있나요?**  
+네, Aspose.Cells를 서버 측 로직에 통합하여 웹 애플리케이션 컨텍스트 내에서 Excel 파일을 처리할 수 있습니다.
 
 ## 자원
 - [Aspose.Cells 문서](https://reference.aspose.com/cells/java/)

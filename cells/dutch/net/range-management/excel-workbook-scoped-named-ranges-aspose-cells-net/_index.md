@@ -136,16 +136,21 @@ Voor verdere verkenning kunt u overwegen om Aspose.Cells te integreren met ander
 - Ontdek de geavanceerde functies van Aspose.Cells voor complexere projecten.
 
 ## FAQ-sectie
-1. **Wat is een benoemd bereik met werkmapbereik?**
-   Een benoemd bereik dat vanuit alle werkbladen in een Excel-werkmap toegankelijk is, waardoor consistente gegevensverwijzingen mogelijk zijn.
-2. **Kan ik benoemde bereiken gebruiken in formules en grafieken?**
-   Ja, benoemde bereiken vereenvoudigen de formulesyntaxis en kunnen in grafieken worden gebruikt voor dynamische updates.
-3. **Hoe los ik conflicten met bestaande benoemde bereiken op?**
-   Zorg ervoor dat uw nieuwe assortiment een unieke naam heeft of werk bestaande namen bij om conflicten te voorkomen.
-4. **Is Aspose.Cells gratis?**
-   U kunt een tijdelijke licentie uitproberen, maar voor langer gebruik dient u een aankoop te doen.
-5. **Waar kan ik meer informatie over Aspose.Cells vinden?**
-   Bezoek de [Aspose-documentatie](https://reference.aspose.com/cells/net/) voor uitgebreide handleidingen en API-referenties.
+
+**Wat is een benoemd bereik met werkmapbereik?**  
+Een benoemd bereik dat vanuit alle werkbladen in een Excel-werkmap toegankelijk is, waardoor consistente gegevensverwijzingen mogelijk zijn.
+
+**Kan ik benoemde bereiken gebruiken in formules en grafieken?**  
+Ja, benoemde bereiken vereenvoudigen de formulesyntaxis en kunnen in grafieken worden gebruikt voor dynamische updates.
+
+**Hoe los ik conflicten met bestaande benoemde bereiken op?**  
+Zorg ervoor dat uw nieuwe assortiment een unieke naam heeft of werk bestaande namen bij om conflicten te voorkomen.
+
+**Is Aspose.Cells gratis?**  
+U kunt een tijdelijke licentie uitproberen, maar voor langer gebruik dient u een aankoop te doen.
+
+**Waar kan ik meer informatie over Aspose.Cells vinden?**  
+Bezoek de [Aspose-documentatie](https://reference.aspose.com/cells/net/) voor uitgebreide handleidingen en API-referenties.
 
 ## Bronnen
 - **Documentatie**: [Aspose.Cells .NET-documentatie](https://reference.aspose.com/cells/net/)

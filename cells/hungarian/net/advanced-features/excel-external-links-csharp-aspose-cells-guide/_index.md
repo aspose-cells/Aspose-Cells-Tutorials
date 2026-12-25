@@ -121,16 +121,21 @@ Fedezze fel az Aspose.Cells további funkcióit, például a dinamikus diagramok
 Készen állsz arra, hogy továbbfejleszd a képességeidet? Alkalmazd ezeket a technikákat a projektjeidben még ma!
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells?**
-   - Egy könyvtár Excel-fájlok programozott kezeléséhez.
-2. **Hogyan kezelhetem a külső hivatkozásokkal rendelkező nagy adathalmazokat?**
-   - Optimalizálja a memóriabeállításokat és dolgozza fel az adatokat darabokban.
-3. **Használhatom az Aspose.Cells-t .NET Core projektekben?**
-   - Igen, támogatja mind a .NET Frameworköt, mind a .NET Core-t.
-4. **Milyen gyakori hibák fordulnak elő külső linkekkel való munka során?**
-   - A hiányzó fájlok vagy a helytelen elérési utak problémákat okozhatnak.
-5. **Hogyan igényelhetek ideiglenes fejlesztési engedélyt?**
-   - Igényeljen egyet az Aspose weboldaláról, hogy a tesztelés során hozzáférhessen az összes funkcióhoz.
+
+**Mi az Aspose.Cells?**  
+Egy könyvtár Excel-fájlok programozott kezeléséhez.
+
+**Hogyan kezelhetem a külső hivatkozásokkal rendelkező nagy adathalmazokat?**  
+Optimalizálja a memóriabeállításokat és dolgozza fel az adatokat darabokban.
+
+**Használhatom az Aspose.Cells-t .NET Core projektekben?**  
+Igen, támogatja mind a .NET Frameworköt, mind a .NET Core-t.
+
+**Milyen gyakori hibák fordulnak elő külső linkekkel való munka során?**  
+A hiányzó fájlok vagy a helytelen elérési utak problémákat okozhatnak.
+
+**Hogyan igényelhetek ideiglenes fejlesztési engedélyt?**  
+Igényeljen egyet az Aspose weboldaláról, hogy a tesztelés során hozzáférhessen az összes funkcióhoz.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/net/)

@@ -149,16 +149,20 @@ Sẵn sàng triển khai các chiến lược này vào dự án của bạn? H�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Cells for Java được sử dụng để làm gì?**
-   - Đây là thư viện mạnh mẽ để quản lý các tệp Excel theo chương trình, hoàn hảo để tự động hóa các tác vụ và tích hợp với các ứng dụng khác.
-2. **Tôi quản lý bộ nhớ như thế nào khi sử dụng Aspose.Cells?**
-   - Luôn luôn gọi `dispose()` phương pháp sau khi hoàn tất các hoạt động trong sổ làm việc để giải phóng tài nguyên.
-3. **Tôi có thể sử dụng Aspose.Cells mà không cần mua giấy phép không?**
-   - Vâng, bạn có thể bắt đầu với một [dùng thử miễn phí](https://releases.aspose.com/cells/java/) cho mục đích đánh giá.
-4. **Một số vấn đề thường gặp khi sử dụng Aspose.Cells là gì?**
-   - Những thách thức phổ biến bao gồm quản lý bộ nhớ và rò rỉ tài nguyên, có thể được giảm thiểu bằng cách xử lý đúng cách các phiên bản sổ làm việc.
-5. **Làm thế nào để tích hợp Aspose.Cells với các ứng dụng Java khác?**
-   - Sử dụng Maven hoặc Gradle để thêm các phụ thuộc và làm theo các bước khởi tạo được nêu trong hướng dẫn này.
+**Aspose.Cells for Java được sử dụng để làm gì?**  
+Đây là thư viện mạnh mẽ để quản lý các tệp Excel theo chương trình, hoàn hảo để tự động hóa các tác vụ và tích hợp với các ứng dụng khác.
+
+**Tôi quản lý bộ nhớ như thế nào khi sử dụng Aspose.Cells?**  
+Luôn luôn gọi `dispose()` phương pháp sau khi hoàn tất các hoạt động trong sổ làm việc để giải phóng tài nguyên.
+
+**Tôi có thể sử dụng Aspose.Cells mà không cần mua giấy phép không?**  
+Vâng, bạn có thể bắt đầu với một [dùng thử miễn phí](https://releases.aspose.com/cells/java/) cho mục đích đánh giá.
+
+**Một số vấn đề thường gặp khi sử dụng Aspose.Cells là gì?**  
+Những thách thức phổ biến bao gồm quản lý bộ nhớ và rò rỉ tài nguyên, có thể được giảm thiểu bằng cách xử lý đúng cách các phiên bản sổ làm việc.
+
+**Làm thế nào để tích hợp Aspose.Cells với các ứng dụng Java khác?**  
+Sử dụng Maven hoặc Gradle để thêm các phụ thuộc và làm theo các bước khởi tạo được nêu trong hướng dẫn này.
 
 ## Tài nguyên
 

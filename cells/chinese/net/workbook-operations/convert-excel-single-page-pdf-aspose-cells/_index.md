@@ -134,16 +134,20 @@ workbook.Save(outputDir + pdfFileName, pdfSaveOptions);
 
 ## 常见问题解答部分
 
-1. **我可以在没有许可证的情况下使用 Aspose.Cells 吗？** 
-   是的，但免费试用版有限制。您可以考虑购买临时许可证，以获得完整功能。
-2. **如何处理大型 Excel 文件？**
-   通过单独处理工作表并仔细管理内存使用来优化性能。
-3. **如果我的 PDF 输出仍然是每张纸多页怎么办？**
-   再检查一下 `OnePagePerSheet` 在你的 `PdfSaveOptions` 设置为 true。
-4. **我可以将 Aspose.Cells 与其他系统集成吗？**
-   是的，它的 API 允许无缝集成到各种应用程序和工作流程中。
-5. **Aspose.Cells 的系统要求是什么？**
-   确保您拥有兼容的 .NET 环境。有关详细信息，请参阅 [Aspose 文档](https://reference。aspose.com/cells/net/).
+**我可以在没有许可证的情况下使用 Aspose.Cells 吗？**  
+是的，但免费试用版有限制。您可以考虑购买临时许可证，以获得完整功能。
+
+**如何处理大型 Excel 文件？**  
+通过单独处理工作表并仔细管理内存使用来优化性能。
+
+**如果我的 PDF 输出仍然是每张纸多页怎么办？**  
+再检查一下 `OnePagePerSheet` 在你的 `PdfSaveOptions` 设置为 true。
+
+**我可以将 Aspose.Cells 与其他系统集成吗？**  
+是的，它的 API 允许无缝集成到各种应用程序和工作流程中。
+
+**Aspose.Cells 的系统要求是什么？**  
+确保您拥有兼容的 .NET 环境。有关详细信息，请参阅 [Aspose 文档](https://reference。aspose.com/cells/net/).
 
 ## 资源
 

@@ -186,16 +186,20 @@ Con este tutorial, ha aprendido a crear, cargar y manipular archivos de Excel ef
 
 ## Sección de preguntas frecuentes
 
-1. **¿Puedo aplicar estilo a varias tablas dinámicas a la vez?**
-   - Sí, itere a través de todas las tablas dinámicas en una hoja de cálculo y aplique estilos según sea necesario.
-2. **¿Cómo puedo manejar libros de trabajo grandes sin problemas de rendimiento?**
-   - Optimice procesando datos en segmentos más pequeños o utilizando funciones como la transmisión para reducir el uso de memoria.
-3. **¿Es posible personalizar los estilos de fuente junto con los colores de fondo?**
-   - Por supuesto, Aspose.Cells permite un estilo integral, incluidas fuentes, bordes y más.
-4. **¿Qué pasa si el nombre de la hoja de trabajo contiene caracteres especiales?**
-   - Asegúrese de que su código maneje correctamente estos casos mediante el uso de técnicas adecuadas de codificación o escape de cadenas.
-5. **¿Puedo revertir una tabla dinámica a su estilo original después de aplicar cambios?**
-   - Para revertir estilos es necesario almacenar el estado original antes de realizar cambios y luego restaurarlo según sea necesario.
+**¿Puedo aplicar estilo a varias tablas dinámicas a la vez?**  
+Sí, itere a través de todas las tablas dinámicas en una hoja de cálculo y aplique estilos según sea necesario.
+
+**¿Cómo puedo manejar libros de trabajo grandes sin problemas de rendimiento?**  
+Optimice procesando datos en segmentos más pequeños o utilizando funciones como la transmisión para reducir el uso de memoria.
+
+**¿Es posible personalizar los estilos de fuente junto con los colores de fondo?**  
+Por supuesto, Aspose.Cells permite un estilo integral, incluidas fuentes, bordes y más.
+
+**¿Qué pasa si el nombre de la hoja de trabajo contiene caracteres especiales?**  
+Asegúrese de que su código maneje correctamente estos casos mediante el uso de técnicas adecuadas de codificación o escape de cadenas.
+
+**¿Puedo revertir una tabla dinámica a su estilo original después de aplicar cambios?**  
+Para revertir estilos es necesario almacenar el estado original antes de realizar cambios y luego restaurarlo según sea necesario.
 
 ## Recursos
 - [Documentación de Java de Aspose.Cells](https://reference.aspose.com/cells/java/)

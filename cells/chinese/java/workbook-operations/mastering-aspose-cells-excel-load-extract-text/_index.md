@@ -170,16 +170,20 @@ Aspose.Cells for Java可以集成到各种应用程序中：
 
 ## 常见问题解答部分
 
-1. **如何高效地处理大型 Excel 文件？**
-   - 使用流式 API 并有效管理内存。
-2. **Aspose.Cells 可以与两者兼容吗？ `.xls` 和 `.xlsx` 文件？**
-   - 是的，它无缝支持多种 Excel 格式。
-3. **如果我的许可证在试用期内到期怎么办？**
-   - 您的应用程序将继续运行，但会在文档中添加水印。
-4. **如何从非 SmartArt 形状中提取文本？**
-   - 直接通过索引访问形状，无需使用 `getResultOfSmartArt()`。
-5. **Aspose.Cells 是否与所有 Java IDE 兼容？**
-   - 是的，它与 IntelliJ IDEA 和 Eclipse 等流行的 IDE 很好地集成。
+**如何高效地处理大型 Excel 文件？**  
+使用流式 API 并有效管理内存。
+
+**Aspose.Cells 可以与两者兼容吗？ `.xls` 和 `.xlsx` 文件？**  
+是的，它无缝支持多种 Excel 格式。
+
+**如果我的许可证在试用期内到期怎么办？**  
+您的应用程序将继续运行，但会在文档中添加水印。
+
+**如何从非 SmartArt 形状中提取文本？**  
+直接通过索引访问形状，无需使用 `getResultOfSmartArt()`。
+
+**Aspose.Cells 是否与所有 Java IDE 兼容？**  
+是的，它与 IntelliJ IDEA 和 Eclipse 等流行的 IDE 很好地集成。
 
 ## 资源
 

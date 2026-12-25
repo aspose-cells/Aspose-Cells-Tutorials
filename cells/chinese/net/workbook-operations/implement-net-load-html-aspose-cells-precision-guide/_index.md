@@ -136,20 +136,20 @@ HtmlLoadOptions loadOptions = new HtmlLoadOptions(LoadFormat.Html);
 
 ## 常见问题解答部分
 
-1. **什么是 Aspose.Cells？**
-   - 一个用于以编程方式管理 Excel 电子表格的强大库。
+**什么是 Aspose.Cells？**  
+一个用于以编程方式管理 Excel 电子表格的强大库。
 
-2. **如何在 Aspose.Cells 中处理大型 HTML 文件？**
-   - 使用块处理并管理内存设置来提高性能。
+**如何在 Aspose.Cells 中处理大型 HTML 文件？**  
+使用块处理并管理内存设置来提高性能。
 
-3. **我可以一次转换多个 HTML 文件吗？**
-   - 是的，在应用相同配置的同时使用循环迭代文件。
+**我可以一次转换多个 HTML 文件吗？**  
+是的，在应用相同配置的同时使用循环迭代文件。
 
-4. **如果我的转换不准确，我该怎么办？**
-   - 验证加载选项和文件完整性；考虑调整 `HtmlLoadOptions` 设置。
+**如果我的转换不准确，我该怎么办？**  
+验证加载选项和文件完整性；考虑调整 `HtmlLoadOptions` 设置。
 
-5. **是否支持其他编程语言？**
-   - Aspose.Cells 支持 Java、C++ 等 - 有关详细信息，请查看其文档。
+**是否支持其他编程语言？**  
+Aspose.Cells 支持 Java、C++ 等 - 有关详细信息，请查看其文档。
 
 ## 资源
 - [文档](https://reference.aspose.com/cells/net/)

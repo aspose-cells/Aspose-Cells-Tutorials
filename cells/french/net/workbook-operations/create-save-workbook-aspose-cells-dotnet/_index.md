@@ -136,16 +136,21 @@ Vous savez maintenant comment créer, personnaliser et enregistrer un classeur E
 Pour améliorer davantage vos compétences, explorez les fonctionnalités supplémentaires d'Aspose.Cells telles que la création de graphiques, l'importation/exportation de données et les options de formatage avancées.
 
 ## Section FAQ
-1. **Comment puis-je ajouter plusieurs étiquettes ?**
-   - Utilisez une boucle pour créer et configurer chaque étiquette individuellement.
-2. **Puis-je modifier le format du classeur (par exemple, XLSX) ?**
-   - Oui, spécifiez le format souhaité dans la méthode de sauvegarde comme `workbook.Save(OutputDir + "/book1.xlsx");`.
-3. **Que faire si mon classeur n’est pas enregistré correctement ?**
-   - Vérifiez les autorisations des fichiers et assurez-vous que les chemins sont corrects.
-4. **Comment gérer les erreurs lors de la création d'un classeur ?**
-   - Implémentez des blocs try-catch pour gérer les exceptions avec élégance.
-5. **Aspose.Cells est-il disponible pour d’autres langages que C# ?**
-   - Oui, il prend en charge plusieurs langages compatibles .NET.
+
+**Comment puis-je ajouter plusieurs étiquettes ?**  
+Utilisez une boucle pour créer et configurer chaque étiquette individuellement.
+
+**Puis-je modifier le format du classeur (par exemple, XLSX) ?**  
+Oui, spécifiez le format souhaité dans la méthode de sauvegarde comme `workbook.Save(OutputDir + "/book1.xlsx");`.
+
+**Que faire si mon classeur n’est pas enregistré correctement ?**  
+Vérifiez les autorisations des fichiers et assurez-vous que les chemins sont corrects.
+
+**Comment gérer les erreurs lors de la création d'un classeur ?**  
+Implémentez des blocs try-catch pour gérer les exceptions avec élégance.
+
+**Aspose.Cells est-il disponible pour d’autres langages que C# ?**  
+Oui, il prend en charge plusieurs langages compatibles .NET.
 
 ## Ressources
 - [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/)

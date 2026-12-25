@@ -166,16 +166,20 @@ workbook.Save(outputDir + "/ScalingFactor_out.xls");
 
 ## 常見問題部分
 
-1. **什麼是 Aspose.Cells？**
-   - 一個用於管理 Excel 檔案的 .NET 程式庫，無需安裝 Microsoft Office。
-2. **如何在 Aspose.Cells 中處理大型資料集？**
-   - 利用庫中提供的流和區塊處理功能。
-3. **我可以使用 Aspose.Cells 編輯現有的 Excel 工作簿嗎？**
-   - 是的，您可以透過程式設計方式載入和修改現有工作簿的任何方面。
-4. **是否支援不同的 Excel 文件格式？**
-   - 絕對地！ Aspose.Cells 支援多種格式，包括 `.xls`， `.xlsx`等等。
-5. **在哪裡可以找到有關 Aspose.Cells 的高級文件？**
-   - 提供詳細的 API 參考和指南 [這裡](https://reference。aspose.com/cells/net/).
+**什麼是 Aspose.Cells？**  
+一個用於管理 Excel 檔案的 .NET 程式庫，無需安裝 Microsoft Office。
+
+**如何在 Aspose.Cells 中處理大型資料集？**  
+利用庫中提供的流和區塊處理功能。
+
+**我可以使用 Aspose.Cells 編輯現有的 Excel 工作簿嗎？**  
+是的，您可以透過程式設計方式載入和修改現有工作簿的任何方面。
+
+**是否支援不同的 Excel 文件格式？**  
+絕對地！ Aspose.Cells 支援多種格式，包括 `.xls`， `.xlsx`等等。
+
+**在哪裡可以找到有關 Aspose.Cells 的高級文件？**  
+提供詳細的 API 參考和指南 [這裡](https://reference。aspose.com/cells/net/).
 
 ## 資源
 - **文件**：詳細資訊請參閱 [Aspose.Cells文檔](https://reference。aspose.com/cells/net/).

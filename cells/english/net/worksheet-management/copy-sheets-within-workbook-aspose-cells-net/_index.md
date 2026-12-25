@@ -109,16 +109,22 @@ Optimizing your application’s performance when using Aspose.Cells is crucial:
 In this tutorial, you've learned how to use Aspose.Cells for .NET to copy sheets within a workbook using C#. This powerful feature can significantly enhance your Excel automation tasks. To further explore Aspose.Cells capabilities, consider diving into more advanced features or integrating them with other systems in your tech stack.
 **Next Steps**: Try implementing this solution in your projects and observe the efficiency improvements firsthand!
 ## FAQ Section
-1. **Can I copy multiple sheets at once?**
-   - Yes, iterate over a list of sheet names and use `AddCopy` for each one.
-2. **Is Aspose.Cells only compatible with .NET Core?**
-   - No, it supports both .NET Framework and .NET Core applications.
-3. **How do I handle large workbooks efficiently?**
-   - Consider processing sheets in batches to manage memory usage better.
-4. **What if the original sheet has formulas referencing other sheets?**
-   - Ensure references are updated correctly when copying sheets.
-5. **Where can I find more examples of Aspose.Cells usage?**
-   - Check out the official [Aspose.Cells Documentation](https://reference.aspose.com/cells/net/).
+
+**Can I copy multiple sheets at once?**  
+Yes, iterate over a list of sheet names and use `AddCopy` for each one.
+
+**Is Aspose.Cells only compatible with .NET Core?**  
+No, it supports both .NET Framework and .NET Core applications.
+
+**How do I handle large workbooks efficiently?**  
+Consider processing sheets in batches to manage memory usage better.
+
+**What if the original sheet has formulas referencing other sheets?**  
+Ensure references are updated correctly when copying sheets.
+
+**Where can I find more examples of Aspose.Cells usage?**  
+Check out the official [Aspose.Cells Documentation](https://reference.aspose.com/cells/net/).
+
 ## Resources
 - **Documentation**: Explore guides and API references at [Aspose.Cells Documentation](https://reference.aspose.com/cells/net/).
 - **Download**: Get the latest version from [Aspose Releases](https://releases.aspose.com/cells/net/).

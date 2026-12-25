@@ -135,20 +135,20 @@ Next steps include exploring additional features of Aspose.Cells or integrating 
 
 ## FAQ Section
 
-1. **How do I install Aspose.Cells?**
-   - Use the .NET CLI or Package Manager to add Aspose.Cells to your project.
+**How do I install Aspose.Cells?**  
+Use the .NET CLI or Package Manager to add Aspose.Cells to your project.
 
-2. **What is `SmoothingMode` for?**
-   - It improves image quality by reducing jagged edges in graphics and text.
+**What is `SmoothingMode` for?**  
+It improves image quality by reducing jagged edges in graphics and text.
 
-3. **Can I convert multiple spreadsheets at once?**
-   - Yes, iterate over files in a directory using loops for batch processing.
+**Can I convert multiple spreadsheets at once?**  
+Yes, iterate over files in a directory using loops for batch processing.
 
-4. **What if my images still look pixelated?**
-   - Ensure `TextRenderingHint` is set to `AntiAlias`.
+**What if my images still look pixelated?**  
+Ensure `TextRenderingHint` is set to `AntiAlias`.
 
-5. **Is Aspose.Cells free to use?**
-   - It offers a trial version; purchase or temporary licenses are available for extended usage.
+**Is Aspose.Cells free to use?**  
+It offers a trial version; purchase or temporary licenses are available for extended usage.
 
 ## Resources
 

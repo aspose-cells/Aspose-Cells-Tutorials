@@ -144,20 +144,20 @@ Deze tutorial heeft je begeleid bij het automatiseren van het kopiëren van kolo
 
 ## FAQ-sectie
 
-1. **Hoe ga ik om met fouten bij het kopiëren van kolommen?**
-   - Zorg voor een goede afhandeling van uitzonderingen in uw code voor problemen zoals een bestand dat niet gevonden is of ongeldige kolomindices.
+**Hoe ga ik om met fouten bij het kopiëren van kolommen?**  
+Zorg voor een goede afhandeling van uitzonderingen in uw code voor problemen zoals een bestand dat niet gevonden is of ongeldige kolomindices.
 
-2. **Kan ik meerdere kolommen tegelijk kopiëren?**
-   - Ja, herhaal de vereiste kolomindices en gebruik de `copyColumn` Methode voor elk.
+**Kan ik meerdere kolommen tegelijk kopiëren?**  
+Ja, herhaal de vereiste kolomindices en gebruik de `copyColumn` Methode voor elk.
 
-3. **Wat zijn de systeemvereisten voor het uitvoeren van Aspose.Cells?**
-   - Er zijn een compatibele Java-omgeving (JDK 8+) en voldoende geheugen nodig om uw Excel-werkmappen te verwerken.
+**Wat zijn de systeemvereisten voor het uitvoeren van Aspose.Cells?**  
+Er zijn een compatibele Java-omgeving (JDK 8+) en voldoende geheugen nodig om uw Excel-werkmappen te verwerken.
 
-4. **Zit er een limiet aan het aantal kolommen dat ik kan kopiëren?**
-   - Nee, maar de prestaties kunnen variëren afhankelijk van de grootte van de werkmap en de systeembronnen.
+**Zit er een limiet aan het aantal kolommen dat ik kan kopiëren?**  
+Nee, maar de prestaties kunnen variëren afhankelijk van de grootte van de werkmap en de systeembronnen.
 
-5. **Kan Aspose.Cells worden geïntegreerd met andere gegevensverwerkingsbibliotheken in Java?**
-   - Ja, het is compatibel met verschillende Java-frameworks voor gegevensmanipulatie en -analyse.
+**Kan Aspose.Cells worden geïntegreerd met andere gegevensverwerkingsbibliotheken in Java?**  
+Ja, het is compatibel met verschillende Java-frameworks voor gegevensmanipulatie en -analyse.
 
 ## Bronnen
 

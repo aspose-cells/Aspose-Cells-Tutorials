@@ -154,20 +154,20 @@ Prêt à aller plus loin ? Essayez d'implémenter ces solutions dans vos projet
 
 ## Section FAQ
 
-1. **À quoi sert Aspose.Cells pour Java ?**
-   - C'est une bibliothèque puissante utilisée pour créer, modifier et convertir des fichiers Excel par programmation.
+**À quoi sert Aspose.Cells pour Java ?**  
+C'est une bibliothèque puissante utilisée pour créer, modifier et convertir des fichiers Excel par programmation.
 
-2. **Comment appliquer d’autres types de filtres avec Aspose.Cells ?**
-   - Utilisez le `custom` méthode avec différents `FilterOperatorType` des valeurs comme `CONTAINS`, `ENDS_WITH`, etc.
+**Comment appliquer d’autres types de filtres avec Aspose.Cells ?**  
+Utilisez le `custom` méthode avec différents `FilterOperatorType` des valeurs comme `CONTAINS`, `ENDS_WITH`, etc.
 
-3. **Puis-je utiliser Aspose.Cells pour Java dans un environnement cloud ?**
-   - Oui, il peut être intégré dans des applications basées sur le cloud à l’aide de machines virtuelles ou de conteneurs prenant en charge Java.
+**Puis-je utiliser Aspose.Cells pour Java dans un environnement cloud ?**  
+Oui, il peut être intégré dans des applications basées sur le cloud à l’aide de machines virtuelles ou de conteneurs prenant en charge Java.
 
-4. **Quels sont les problèmes courants lors de la configuration des filtres et comment puis-je les résoudre ?**
-   - Assurez-vous que la plage de cellules spécifiée est correcte. Vérifiez les critères de filtrage pour une correspondance précise des types de données.
+**Quels sont les problèmes courants lors de la configuration des filtres et comment puis-je les résoudre ?**  
+Assurez-vous que la plage de cellules spécifiée est correcte. Vérifiez les critères de filtrage pour une correspondance précise des types de données.
 
-5. **Aspose.Cells pour Java est-il disponible gratuitement ?**
-   - Une version d'essai avec limitations est disponible, mais une licence doit être achetée pour bénéficier de toutes les fonctionnalités.
+**Aspose.Cells pour Java est-il disponible gratuitement ?**  
+Une version d'essai avec limitations est disponible, mais une licence doit être achetée pour bénéficier de toutes les fonctionnalités.
 
 ## Ressources
 

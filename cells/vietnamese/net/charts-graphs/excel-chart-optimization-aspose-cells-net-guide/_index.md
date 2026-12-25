@@ -136,16 +136,21 @@ Thông qua hướng dẫn này, bạn đã có được những hiểu biết c�
 Các bước tiếp theo bao gồm khám phá các chức năng nâng cao hơn của Aspose.Cells hoặc tích hợp giải pháp này với các hệ thống kinh doanh khác để nâng cao khả năng trực quan hóa dữ liệu.
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Cells .NET là gì?**
-   - Một thư viện mạnh mẽ để quản lý và thao tác các tệp Excel trong các ứng dụng .NET, cung cấp các tính năng mở rộng vượt xa các thao tác Excel cơ bản.
-2. **Tôi có thể thay đổi kích thước biểu đồ một cách linh hoạt dựa trên kích thước nội dung không?**
-   - Có, bạn có thể cấu hình các thành phần biểu đồ như nhãn dữ liệu để phù hợp với nội dung một cách linh hoạt bằng cách sử dụng `IsResizeShapeToFitText` tài sản.
-3. **Làm thế nào để xử lý các tập dữ liệu lớn bằng Aspose.Cells?**
-   - Hãy cân nhắc việc xử lý dữ liệu thành từng phần và sử dụng các cấu trúc dữ liệu hiệu quả để quản lý việc sử dụng bộ nhớ một cách hiệu quả.
-4. **Có giới hạn nào khi lưu bảng tính với biểu đồ được tối ưu hóa không?**
-   - Đảm bảo thư mục đầu ra của bạn có quyền ghi cần thiết; nếu không, bạn có thể gặp phải sự cố truy cập tệp.
-5. **Tôi có những lựa chọn hỗ trợ nào nếu gặp phải thách thức?**
-   - Aspose cung cấp tài liệu toàn diện và diễn đàn cộng đồng hỗ trợ để khắc phục sự cố ([Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)).
+
+**Aspose.Cells .NET là gì?**  
+Một thư viện mạnh mẽ để quản lý và thao tác các tệp Excel trong các ứng dụng .NET, cung cấp các tính năng mở rộng vượt xa các thao tác Excel cơ bản.
+
+**Tôi có thể thay đổi kích thước biểu đồ một cách linh hoạt dựa trên kích thước nội dung không?**  
+Có, bạn có thể cấu hình các thành phần biểu đồ như nhãn dữ liệu để phù hợp với nội dung một cách linh hoạt bằng cách sử dụng `IsResizeShapeToFitText` tài sản.
+
+**Làm thế nào để xử lý các tập dữ liệu lớn bằng Aspose.Cells?**  
+Hãy cân nhắc việc xử lý dữ liệu thành từng phần và sử dụng các cấu trúc dữ liệu hiệu quả để quản lý việc sử dụng bộ nhớ một cách hiệu quả.
+
+**Có giới hạn nào khi lưu bảng tính với biểu đồ được tối ưu hóa không?**  
+Đảm bảo thư mục đầu ra của bạn có quyền ghi cần thiết; nếu không, bạn có thể gặp phải sự cố truy cập tệp.
+
+**Tôi có những lựa chọn hỗ trợ nào nếu gặp phải thách thức?**  
+Aspose cung cấp tài liệu toàn diện và diễn đàn cộng đồng hỗ trợ để khắc phục sự cố ([Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)).
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/cells/net/)

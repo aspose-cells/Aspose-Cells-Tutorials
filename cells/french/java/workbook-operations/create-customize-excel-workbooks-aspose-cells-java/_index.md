@@ -159,16 +159,21 @@ Nous avons expliqué comment créer, enregistrer et personnaliser des classeurs 
 Prêt à mettre en œuvre votre solution ? Obtenez dès aujourd'hui un essai gratuit ou une licence temporaire !
 
 ## Section FAQ
-1. **Quelle est la meilleure façon d’installer Aspose.Cells pour Java dans mon projet ?**
-   - Utilisez la gestion des dépendances Maven ou Gradle comme indiqué précédemment.
-2. **Puis-je personnaliser des propriétés supplémentaires dans un classeur à l’aide d’Aspose.Cells ?**
-   - Oui, au-delà des propriétés intégrées, vous pouvez également définir des propriétés de document personnalisées.
-3. **Existe-t-il une limite au nombre de classeurs que je peux créer à la fois ?**
-   - Il n'existe aucune limite inhérente ; gérez les ressources en fonction de la capacité de votre système.
-4. **Comment gérer de grands ensembles de données dans Aspose.Cells ?**
-   - Optimisez la gestion de la mémoire et envisagez d’utiliser des flux pour traiter des fichiers volumineux.
-5. **Où puis-je trouver des exemples plus avancés d’utilisation d’Aspose.Cells ?**
-   - Visitez le [Documentation Aspose](https://reference.aspose.com/cells/java/) pour des guides et des tutoriels complets.
+
+**Quelle est la meilleure façon d’installer Aspose.Cells pour Java dans mon projet ?**  
+Utilisez la gestion des dépendances Maven ou Gradle comme indiqué précédemment.
+
+**Puis-je personnaliser des propriétés supplémentaires dans un classeur à l’aide d’Aspose.Cells ?**  
+Oui, au-delà des propriétés intégrées, vous pouvez également définir des propriétés de document personnalisées.
+
+**Existe-t-il une limite au nombre de classeurs que je peux créer à la fois ?**  
+Il n'existe aucune limite inhérente ; gérez les ressources en fonction de la capacité de votre système.
+
+**Comment gérer de grands ensembles de données dans Aspose.Cells ?**  
+Optimisez la gestion de la mémoire et envisagez d’utiliser des flux pour traiter des fichiers volumineux.
+
+**Où puis-je trouver des exemples plus avancés d’utilisation d’Aspose.Cells ?**  
+Visitez le [Documentation Aspose](https://reference.aspose.com/cells/java/) pour des guides et des tutoriels complets.
 
 ## Ressources
 - **Documentation**: [Référence Java Aspose.Cells](https://reference.aspose.com/cells/java/)

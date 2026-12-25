@@ -171,16 +171,20 @@ Recomendamos que você tente implementar esta solução em seus projetos. Para q
 
 ## Seção de perguntas frequentes
 
-1. **O que é um provedor de fluxo personalizado?**
-   - Um componente que gerencia fluxos de arquivos durante processos de exportação de dados, permitindo a personalização de caminhos e gerenciamento do ciclo de vida.
-2. **Como configuro o Aspose.Cells para .NET?**
-   - Instale via Gerenciador de Pacotes NuGet ou .NET CLI e configure seu projeto com a licença necessária.
-3. **Posso usar o Aspose.Cells para exportar formatos diferentes de HTML?**
-   - Sim, ele suporta vários formatos como PDF e CSV.
-4. **Quais são alguns problemas comuns ao usar provedores de fluxo personalizados?**
-   - Erros como `DirectoryNotFoundException` ou exceções de acesso a arquivos podem ocorrer se os caminhos não forem configurados corretamente.
-5. **Onde posso encontrar mais recursos no Aspose.Cells .NET?**
-   - Verifique o [documentação oficial](https://reference.aspose.com/cells/net/) e fóruns de suporte para guias abrangentes e assistência comunitária.
+**O que é um provedor de fluxo personalizado?**  
+Um componente que gerencia fluxos de arquivos durante processos de exportação de dados, permitindo a personalização de caminhos e gerenciamento do ciclo de vida.
+
+**Como configuro o Aspose.Cells para .NET?**  
+Instale via Gerenciador de Pacotes NuGet ou .NET CLI e configure seu projeto com a licença necessária.
+
+**Posso usar o Aspose.Cells para exportar formatos diferentes de HTML?**  
+Sim, ele suporta vários formatos como PDF e CSV.
+
+**Quais são alguns problemas comuns ao usar provedores de fluxo personalizados?**  
+Erros como `DirectoryNotFoundException` ou exceções de acesso a arquivos podem ocorrer se os caminhos não forem configurados corretamente.
+
+**Onde posso encontrar mais recursos no Aspose.Cells .NET?**  
+Verifique o [documentação oficial](https://reference.aspose.com/cells/net/) e fóruns de suporte para guias abrangentes e assistência comunitária.
 
 ## Recursos
 

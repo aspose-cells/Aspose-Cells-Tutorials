@@ -146,20 +146,20 @@ En este tutorial, exploramos cómo usar Aspose.Cells para .NET para convertir ar
 
 ## Sección de preguntas frecuentes
 
-1. **¿Para qué se utiliza Aspose.Cells para .NET?**
-   - Es una potente biblioteca para administrar y convertir archivos de hojas de cálculo en varios formatos, incluido HTML.
-   
-2. **¿Cómo puedo empezar a utilizar Aspose.Cells?**
-   - Instale el paquete a través de NuGet o CLI y configure su entorno como se describe.
+**¿Para qué se utiliza Aspose.Cells para .NET?**  
+Es una potente biblioteca para administrar y convertir archivos de hojas de cálculo en varios formatos, incluido HTML.
 
-3. **¿Puedo convertir archivos grandes de Excel a HTML sin problemas de rendimiento?**
-   - Sí, siguiendo las mejores prácticas para la gestión de memoria y el procesamiento por lotes.
+**¿Cómo puedo empezar a utilizar Aspose.Cells?**  
+Instale el paquete a través de NuGet o CLI y configure su entorno como se describe.
 
-4. **¿Qué son las columnas escalables en la salida HTML?**
-   - Las columnas escalables garantizan que los datos se ajusten a diferentes tamaños de pantalla de forma dinámica.
+**¿Puedo convertir archivos grandes de Excel a HTML sin problemas de rendimiento?**  
+Sí, siguiendo las mejores prácticas para la gestión de memoria y el procesamiento por lotes.
 
-5. **¿Cómo puedo integrar imágenes como Base64 en mi salida HTML?**
-   - Colocar `ExportImagesAsBase64` en verdadero en su configuración HtmlSaveOptions.
+**¿Qué son las columnas escalables en la salida HTML?**  
+Las columnas escalables garantizan que los datos se ajusten a diferentes tamaños de pantalla de forma dinámica.
+
+**¿Cómo puedo integrar imágenes como Base64 en mi salida HTML?**  
+Colocar `ExportImagesAsBase64` en verdadero en su configuración HtmlSaveOptions.
 
 ## Recursos
 

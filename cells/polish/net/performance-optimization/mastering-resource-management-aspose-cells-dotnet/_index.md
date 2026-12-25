@@ -123,16 +123,20 @@ Poznaj więcej funkcji pakietu Aspose.Cells, zagłębiając się w jego kompleks
 
 ## Sekcja FAQ
 
-1. **Jaka jest różnica między poleceniami Dispose i using?**
-   - `Dispose` ręcznie zwalnia zasoby, podczas gdy „using” automatycznie zajmuje się ich utylizacją po zakończeniu zakresu.
-2. **Czy mogę używać Aspose.Cells bez licencji?**
-   - Tak, ale z ograniczeniami. Rozważ uzyskanie bezpłatnej wersji próbnej lub tymczasowej licencji na pełny dostęp.
-3. **Jak zarządzanie zasobami wpływa na wydajność?**
-   - Odpowiednie zarządzanie zapobiega wyciekom pamięci, zapewniając wydajną i płynną pracę aplikacji.
-4. **Jakie są najczęstsze problemy przy zarządzaniu zasobami w Aspose.Cells?**
-   - Zapomnienie o ręcznym usunięciu obiektów może prowadzić do wycieków pamięci; użycie poleceń „using” ogranicza to ryzyko.
-5. **Gdzie mogę znaleźć więcej przykładów użycia Aspose.Cells?**
-   - Oficjalna dokumentacja i repozytoria GitHub zawierają liczne przykłady kodu i przypadki użycia.
+**Jaka jest różnica między poleceniami Dispose i using?**  
+`Dispose` ręcznie zwalnia zasoby, podczas gdy „using” automatycznie zajmuje się ich utylizacją po zakończeniu zakresu.
+
+**Czy mogę używać Aspose.Cells bez licencji?**  
+Tak, ale z ograniczeniami. Rozważ uzyskanie bezpłatnej wersji próbnej lub tymczasowej licencji na pełny dostęp.
+
+**Jak zarządzanie zasobami wpływa na wydajność?**  
+Odpowiednie zarządzanie zapobiega wyciekom pamięci, zapewniając wydajną i płynną pracę aplikacji.
+
+**Jakie są najczęstsze problemy przy zarządzaniu zasobami w Aspose.Cells?**  
+Zapomnienie o ręcznym usunięciu obiektów może prowadzić do wycieków pamięci; użycie poleceń „using” ogranicza to ryzyko.
+
+**Gdzie mogę znaleźć więcej przykładów użycia Aspose.Cells?**  
+Oficjalna dokumentacja i repozytoria GitHub zawierają liczne przykłady kodu i przypadki użycia.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/)

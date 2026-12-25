@@ -147,20 +147,20 @@ Gotowy na ulepszenie swojej aplikacji? Zanurz się głębiej w dokumentacji Aspo
 
 ## Sekcja FAQ
 
-1. **Jaki jest główny przypadek użycia IWarningCallback w Aspose.Cells?**
-   - Służy do wychwytywania i obsługi ostrzeżeń podczas operacji na skoroszycie, takich jak ładowanie plików o zduplikowanych nazwach.
+**Jaki jest główny przypadek użycia IWarningCallback w Aspose.Cells?**  
+Służy do wychwytywania i obsługi ostrzeżeń podczas operacji na skoroszycie, takich jak ładowanie plików o zduplikowanych nazwach.
 
-2. **Czy mogę obsługiwać wiele typów ostrzeżeń?**
-   - Tak, możesz rozszerzyć swoje `Warning` metoda zarządzania różnymi typami ostrzeżeń poprzez sprawdzanie różnych `WarningType` wartości.
+**Czy mogę obsługiwać wiele typów ostrzeżeń?**  
+Tak, możesz rozszerzyć swoje `Warning` metoda zarządzania różnymi typami ostrzeżeń poprzez sprawdzanie różnych `WarningType` wartości.
 
-3. **Jak uzyskać tymczasową licencję na Aspose.Cells?**
-   - Odwiedź [tymczasowa strona licencji](https://purchase.aspose.com/temporary-license/) i postępuj zgodnie z wyświetlanymi instrukcjami.
+**Jak uzyskać tymczasową licencję na Aspose.Cells?**  
+Odwiedź [tymczasowa strona licencji](https://purchase.aspose.com/temporary-license/) i postępuj zgodnie z wyświetlanymi instrukcjami.
 
-4. **Co powinienem wziąć pod uwagę integrując to rozwiązanie z istniejącą aplikacją?**
-   - Upewnij się, że mechanizmy obsługi błędów i rejestrowania błędów w Twojej aplikacji są zgodne z zarządzaniem ostrzeżeniami Aspose.Cells.
+**Co powinienem wziąć pod uwagę integrując to rozwiązanie z istniejącą aplikacją?**  
+Upewnij się, że mechanizmy obsługi błędów i rejestrowania błędów w Twojej aplikacji są zgodne z zarządzaniem ostrzeżeniami Aspose.Cells.
 
-5. **Czy istnieje ograniczenie liczby plików Excela, które można przetwarzać jednocześnie za pomocą Aspose.Cells?**
-   - Choć nie ma tu żadnych ograniczeń, wydajność będzie zależeć od zasobów systemowych i praktyk zarządzania pamięcią.
+**Czy istnieje ograniczenie liczby plików Excela, które można przetwarzać jednocześnie za pomocą Aspose.Cells?**  
+Choć nie ma tu żadnych ograniczeń, wydajność będzie zależeć od zasobów systemowych i praktyk zarządzania pamięcią.
 
 ## Zasoby
 

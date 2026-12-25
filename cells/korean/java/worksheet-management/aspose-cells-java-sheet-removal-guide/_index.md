@@ -163,20 +163,20 @@ Aspose.Cells for Java를 사용하여 워크시트를 이름으로 제거하는 
 
 ## FAQ 섹션
 
-1. **Java용 Aspose.Cells의 최신 버전은 무엇입니까?**
-   - 현재 버전 25.3 확인 [아스포제](https://reference.aspose.com/cells/java/) 업데이트를 확인하세요.
+**Java용 Aspose.Cells의 최신 버전은 무엇입니까?**  
+현재 버전 25.3 확인 [아스포제](https://reference.aspose.com/cells/java/) 업데이트를 확인하세요.
 
-2. **워크시트를 제거할 때 예외를 어떻게 처리합니까?**
-   - try-catch 블록을 사용하여 관리하세요 `IOException` 및 기타 잠재적 오류.
+**워크시트를 제거할 때 예외를 어떻게 처리합니까?**  
+try-catch 블록을 사용하여 관리하세요 `IOException` 및 기타 잠재적 오류.
 
-3. **한 번의 작업으로 여러 장의 시트를 제거할 수 있나요?**
-   - 예, 워크시트 컬렉션을 반복하고 적용합니다. `removeAt()` 필요에 따라.
+**한 번의 작업으로 여러 장의 시트를 제거할 수 있나요?**  
+예, 워크시트 컬렉션을 반복하고 적용합니다. `removeAt()` 필요에 따라.
 
-4. **Aspose.Cells는 상업적 용도로 무료로 사용할 수 있나요?**
-   - 체험판이 제공되며, 상업적으로 사용하려면 라이센스가 필요합니다.
+**Aspose.Cells는 상업적 용도로 무료로 사용할 수 있나요?**  
+체험판이 제공되며, 상업적으로 사용하려면 라이센스가 필요합니다.
 
-5. **Aspose.Cells에 대한 추가 리소스는 어디에서 찾을 수 있나요?**
-   - 방문하다 [Aspose 문서](https://reference.aspose.com/cells/java/) 그리고 위에 링크된 다른 리소스도 있습니다.
+**Aspose.Cells에 대한 추가 리소스는 어디에서 찾을 수 있나요?**  
+방문하다 [Aspose 문서](https://reference.aspose.com/cells/java/) 그리고 위에 링크된 다른 리소스도 있습니다.
 
 ## 자원
 

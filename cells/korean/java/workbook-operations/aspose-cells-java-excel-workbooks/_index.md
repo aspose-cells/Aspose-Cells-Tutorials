@@ -199,11 +199,11 @@ Java에서 Aspose.Cells를 사용할 때 성능을 최적화하려면:
 
 ## FAQ 섹션
 
-1. **내 프로젝트에 Aspose.Cells for Java를 어떻게 설치합니까?**
-   - 이 튜토리얼에서 보여준 것처럼 Maven이나 Gradle을 사용하여 종속성으로 추가합니다.
+**내 프로젝트에 Aspose.Cells for Java를 어떻게 설치합니까?**  
+이 튜토리얼에서 보여준 것처럼 Maven이나 Gradle을 사용하여 종속성으로 추가합니다.
 
-2. **행 높이와 함께 셀 서식을 복사할 수 있나요?**
-   - 네, 사용하세요 `PasteType.FORMATS` 복사하는 동안 서식 속성을 유지합니다.
+**행 높이와 함께 셀 서식을 복사할 수 있나요?**  
+네, 사용하세요 `PasteType.FORMATS` 복사하는 동안 서식 속성을 유지합니다.
 
-3. **XLSX 외에 다른 Excel 파일 형식도 지원되나요?**
-   - 물론입니다! Aspose.Cells는 XLS, CSV 등 다양한 형식을 지원합니다.
+**XLSX 외에 다른 Excel 파일 형식도 지원되나요?**  
+물론입니다! Aspose.Cells는 XLS, CSV 등 다양한 형식을 지원합니다.

@@ -131,16 +131,21 @@ Je beheerst het automatiseren van Excel-filtertaken met Aspose.Cells voor Java. 
 **Volgende stappen**: Ontdek meer functies zoals grafieken en draaitabellen om uw applicaties te verrijken. Probeer de volgende keer extra functionaliteiten te implementeren!
 
 ## FAQ-sectie
-1. **Wat is Aspose.Cells voor Java?**
-   - Een krachtige bibliotheek om met Excel-bestanden in Java te werken, waarmee u bestanden kunt maken, bewerken en converteren.
-2. **Hoe kan ik grote datasets efficiënt verwerken met Aspose.Cells?**
-   - Maak gebruik van geheugenbeheertechnieken, zoals het direct sluiten van werkmappen en het indien nodig in delen verwerken van gegevens.
-3. **Kan ik filters op meerdere kolommen tegelijk toepassen?**
-   - Ja, u kunt automatische filters voor verschillende kolommen instellen door hun indices op te geven.
-4. **Wat is het verschil tussen `matchBlanks` en andere filtertypen?**
-   - `matchBlanks` richt zich op niet-lege cellen, terwijl andere methoden zich richten op specifieke waarden of voorwaarden.
-5. **Waar kan ik meer voorbeelden vinden van het gebruik van Aspose.Cells?**
-   - Bezoek [Aspose-documentatie](https://reference.aspose.com/cells/java/) voor gedetailleerde handleidingen en codevoorbeelden.
+
+**Wat is Aspose.Cells voor Java?**  
+Een krachtige bibliotheek om met Excel-bestanden in Java te werken, waarmee u bestanden kunt maken, bewerken en converteren.
+
+**Hoe kan ik grote datasets efficiënt verwerken met Aspose.Cells?**  
+Maak gebruik van geheugenbeheertechnieken, zoals het direct sluiten van werkmappen en het indien nodig in delen verwerken van gegevens.
+
+**Kan ik filters op meerdere kolommen tegelijk toepassen?**  
+Ja, u kunt automatische filters voor verschillende kolommen instellen door hun indices op te geven.
+
+**Wat is het verschil tussen `matchBlanks` en andere filtertypen?**  
+`matchBlanks` richt zich op niet-lege cellen, terwijl andere methoden zich richten op specifieke waarden of voorwaarden.
+
+**Waar kan ik meer voorbeelden vinden van het gebruik van Aspose.Cells?**  
+Bezoek [Aspose-documentatie](https://reference.aspose.com/cells/java/) voor gedetailleerde handleidingen en codevoorbeelden.
 
 ## Bronnen
 - **Documentatie**: Ontdek uitgebreide gidsen op [Aspose-documentatie](https://reference.aspose.com/cells/java/).

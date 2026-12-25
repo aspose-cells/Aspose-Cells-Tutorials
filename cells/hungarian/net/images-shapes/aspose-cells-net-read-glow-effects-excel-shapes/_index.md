@@ -133,20 +133,20 @@ Próbáld ki ezeket a technikákat a projektjeidben, hogy lásd, hogyan egyszer�
 
 ## GYIK szekció
 
-1. **Mi a célja az Excel alakzatokból származó ragyogáseffektusok kiolvasásának?**
-   - A ragyogáseffektusok leolvasása lehetővé teszi a programozott manipulációt, biztosítva a dokumentumok egységes stílusát.
+**Mi a célja az Excel alakzatokból származó ragyogáseffektusok kiolvasásának?**  
+A ragyogáseffektusok leolvasása lehetővé teszi a programozott manipulációt, biztosítva a dokumentumok egységes stílusát.
 
-2. **Használhatom az Aspose.Cells-t licenc nélkül?**
-   - Igen, ingyenes próbaverzióval vagy ideiglenes licenccel kezdheti a funkciók kiértékelését.
+**Használhatom az Aspose.Cells-t licenc nélkül?**  
+Igen, ingyenes próbaverzióval vagy ideiglenes licenccel kezdheti a funkciók kiértékelését.
 
-3. **Hogyan kezelhetek több alakzatot egy Excel fájlban?**
-   - Hurok végig a `Shapes` Készítsd elő a munkalap gyűjteményét, és alkalmazd a logikádat minden alakzatra.
+**Hogyan kezelhetek több alakzatot egy Excel fájlban?**  
+Hurok végig a `Shapes` Készítsd elő a munkalap gyűjteményét, és alkalmazd a logikádat minden alakzatra.
 
-4. **Milyen gyakori problémák merülnek fel az Aspose.Cells használatakor?**
-   - Győződjön meg róla, hogy a könyvtár megfelelő verziójára hivatkozott, mivel előfordulhatnak hibás változások a verziók között.
+**Milyen gyakori problémák merülnek fel az Aspose.Cells használatakor?**  
+Győződjön meg róla, hogy a könyvtár megfelelő verziójára hivatkozott, mivel előfordulhatnak hibás változások a verziók között.
 
-5. **Lehetséges módosítani a fényhatásokat az elolvasásuk után?**
-   - Igen, az Aspose.Cells lehetővé teszi a meglévő alakzattulajdonságok módosítását, beleértve a ragyogás effektusokat is.
+**Lehetséges módosítani a fényhatásokat az elolvasásuk után?**  
+Igen, az Aspose.Cells lehetővé teszi a meglévő alakzattulajdonságok módosítását, beleértve a ragyogás effektusokat is.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

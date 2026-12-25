@@ -156,20 +156,20 @@ Hai imparato come applicare temi a una serie di grafici utilizzando Aspose.Cells
 
 ## Sezione FAQ
 
-1. **Qual è la differenza tra Accent_6 e gli altri ThemeColors?**
-   - Accent_6 è uno dei numerosi colori di tema predefiniti in Aspose.Cells, ognuno dei quali offre una tavolozza di colori distinta che può essere personalizzata in termini di trasparenza e intensità.
+**Qual è la differenza tra Accent_6 e gli altri ThemeColors?**  
+Accent_6 è uno dei numerosi colori di tema predefiniti in Aspose.Cells, ognuno dei quali offre una tavolozza di colori distinta che può essere personalizzata in termini di trasparenza e intensità.
 
-2. **Posso applicare temi a più serie di grafici contemporaneamente?**
-   - Sì, è possibile scorrere la raccolta della serie e applicare i temi in modo simile a quanto dimostrato con la prima serie.
+**Posso applicare temi a più serie di grafici contemporaneamente?**  
+Sì, è possibile scorrere la raccolta della serie e applicare i temi in modo simile a quanto dimostrato con la prima serie.
 
-3. **Come faccio a modificare il tipo di riempimento di un'area del grafico?**
-   - Utilizzo `setFillType(FillType)` Metodo per specificare diversi stili di riempimento, come il riempimento sfumato o a motivo.
+**Come faccio a modificare il tipo di riempimento di un'area del grafico?**  
+Utilizzo `setFillType(FillType)` Metodo per specificare diversi stili di riempimento, come il riempimento sfumato o a motivo.
 
-4. **Aspose.Cells per Java è compatibile con tutte le versioni dei file Excel?**
-   - Sì, Aspose.Cells supporta varie versioni dei formati Excel, inclusi XLS e XLSX.
+**Aspose.Cells per Java è compatibile con tutte le versioni dei file Excel?**  
+Sì, Aspose.Cells supporta varie versioni dei formati Excel, inclusi XLS e XLSX.
 
-5. **Quali sono i problemi più comuni che si riscontrano durante l'impostazione dei temi?**
-   - Potrebbero sorgere problemi dovuti a percorsi di file errati o tipi di riempimento non supportati; assicurarsi che i percorsi siano accurati e utilizzare configurazioni di riempimento supportate.
+**Quali sono i problemi più comuni che si riscontrano durante l'impostazione dei temi?**  
+Potrebbero sorgere problemi dovuti a percorsi di file errati o tipi di riempimento non supportati; assicurarsi che i percorsi siano accurati e utilizzare configurazioni di riempimento supportate.
 
 ## Risorse
 - **Documentazione:** [Riferimento Java per Aspose Cells](https://reference.aspose.com/cells/java/)

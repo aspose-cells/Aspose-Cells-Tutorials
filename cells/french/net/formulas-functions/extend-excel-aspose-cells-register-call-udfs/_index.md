@@ -121,16 +121,21 @@ Pour optimiser les performances :
 Vous êtes désormais équipé pour étendre les fonctionnalités d'Excel grâce à Aspose.Cells afin d'enregistrer et d'appeler des fonctions définies par l'utilisateur (UDF) à partir de modules complémentaires. Explorez des fonctionnalités plus avancées comme la mise en forme conditionnelle ou l'importation/exportation de données avec Aspose.Cells pour des améliorations supplémentaires.
 
 ## Section FAQ
-1. **Comment gérer les erreurs dans mon UDF ?**
-   - Implémentez la gestion des erreurs au sein de la fonction elle-même pour gérer les exceptions avec élégance.
-2. **Puis-je utiliser ces UDF dans différentes versions d’Excel ?**
-   - Oui, à condition qu'ils soient compatibles avec votre version Excel cible.
-3. **Quelle est la meilleure façon de déboguer les UDF dans Aspose.Cells ?**
-   - Utilisez des cellules de journalisation ou de sortie dans votre classeur pour obtenir des résultats intermédiaires pendant les tests.
-4. **Puis-je enregistrer plusieurs modules complémentaires à la fois ?**
-   - Oui, appelez `RegisterAddInFunction` plusieurs fois avec des chemins et des noms différents.
-5. **Comment puis-je m'assurer que mes UDF sont sécurisés ?**
-   - Suivez les meilleures pratiques de codage de sécurité au sein de vos fonctions pour éviter les vulnérabilités.
+
+**Comment gérer les erreurs dans mon UDF ?**  
+Implémentez la gestion des erreurs au sein de la fonction elle-même pour gérer les exceptions avec élégance.
+
+**Puis-je utiliser ces UDF dans différentes versions d’Excel ?**  
+Oui, à condition qu'ils soient compatibles avec votre version Excel cible.
+
+**Quelle est la meilleure façon de déboguer les UDF dans Aspose.Cells ?**  
+Utilisez des cellules de journalisation ou de sortie dans votre classeur pour obtenir des résultats intermédiaires pendant les tests.
+
+**Puis-je enregistrer plusieurs modules complémentaires à la fois ?**  
+Oui, appelez `RegisterAddInFunction` plusieurs fois avec des chemins et des noms différents.
+
+**Comment puis-je m'assurer que mes UDF sont sécurisés ?**  
+Suivez les meilleures pratiques de codage de sécurité au sein de vos fonctions pour éviter les vulnérabilités.
 
 ## Ressources
 - [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/)

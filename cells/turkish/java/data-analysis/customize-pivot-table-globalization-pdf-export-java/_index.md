@@ -158,20 +158,20 @@ Bu çözümleri uygulamaya hazır mısınız? Bugün basit bir projeyi deneyerek
 
 ## SSS Bölümü
 
-1. **Java olmadan Aspose.Cells'i kullanabilir miyim?**
-   - Hayır, bu kılavuz Java için Aspose.Cells kullanan Java uygulamalarına özeldir.
+**Java olmadan Aspose.Cells'i kullanabilir miyim?**  
+Hayır, bu kılavuz Java için Aspose.Cells kullanan Java uygulamalarına özeldir.
 
-2. **Maven'da Aspose.Cells kütüphanesinin sürümünü nasıl güncellerim?**
-   - Güncelle `<version>` etiketini ekle `pom.xml` İstenilen sürüm numarasına sahip dosyayı seçin.
+**Maven'da Aspose.Cells kütüphanesinin sürümünü nasıl güncellerim?**  
+Güncelle `<version>` etiketini ekle `pom.xml` İstenilen sürüm numarasına sahip dosyayı seçin.
 
-3. **PDF'leri dışa aktarırken karşılaşılan yaygın sorunlar nelerdir?**
-   - Kaydetmeden önce tüm verilerin hesaplandığından emin olun ve tüm ayarların dışa aktarma ihtiyaçlarınızla uyumlu olduğundan emin olun.
+**PDF'leri dışa aktarırken karşılaşılan yaygın sorunlar nelerdir?**  
+Kaydetmeden önce tüm verilerin hesaplandığından emin olun ve tüm ayarların dışa aktarma ihtiyaçlarınızla uyumlu olduğundan emin olun.
 
-4. **Çalışma kitabı başına özelleştirebileceğim pivot tablo sayısının bir sınırı var mı?**
-   - Önemli bir sınırlama yoktur, ancak optimum performans için kaynakları verimli bir şekilde yönetin.
+**Çalışma kitabı başına özelleştirebileceğim pivot tablo sayısının bir sınırı var mı?**  
+Önemli bir sınırlama yoktur, ancak optimum performans için kaynakları verimli bir şekilde yönetin.
 
-5. **Etiket özelleştirme hatalarını nasıl giderebilirim?**
-   - Yöntem geçersiz kılmalarını iki kez kontrol edin `GlobalizationSettings` uzantısını kullanın ve Aspose.Cells'in beklenen biçimiyle eşleştiğinden emin olun.
+**Etiket özelleştirme hatalarını nasıl giderebilirim?**  
+Yöntem geçersiz kılmalarını iki kez kontrol edin `GlobalizationSettings` uzantısını kullanın ve Aspose.Cells'in beklenen biçimiyle eşleştiğinden emin olun.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/java/)

@@ -155,16 +155,20 @@ wb.save(outDir + "/outputNumbersByAppleInc.pdf", com.aspose.cells.SaveFormat.PDF
 
 ## 常見問題部分
 
-1. **什麼是 Aspose.Cells for Java？**
-   - 它是一個強大的庫，支援在 Java 應用程式中處理電子表格。
-2. **我也可以使用 Aspose.Cells 來轉換 Excel 檔案嗎？**
-   - 是的，它支援各種格式，包括 Excel 和 Numbers。
-3. **使用 Aspose.Cells 是否需要付費？**
-   - 可免費試用；對於擴充功能，需要購買許可證。
-4. **如何處理載入電子表格時的錯誤？**
-   - 確保檔案路徑正確並且您使用的是支援的格式。
-5. **運行 Aspose.Cells 的系統需求是什麼？**
-   - 建議使用Java 8或更高版本；除了典型的應用需求之外，沒有特定的硬體限制。
+**什麼是 Aspose.Cells for Java？**  
+它是一個強大的庫，支援在 Java 應用程式中處理電子表格。
+
+**我也可以使用 Aspose.Cells 來轉換 Excel 檔案嗎？**  
+是的，它支援各種格式，包括 Excel 和 Numbers。
+
+**使用 Aspose.Cells 是否需要付費？**  
+可免費試用；對於擴充功能，需要購買許可證。
+
+**如何處理載入電子表格時的錯誤？**  
+確保檔案路徑正確並且您使用的是支援的格式。
+
+**運行 Aspose.Cells 的系統需求是什麼？**  
+建議使用Java 8或更高版本；除了典型的應用需求之外，沒有特定的硬體限制。
 
 ## 資源
 

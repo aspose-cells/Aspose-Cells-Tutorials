@@ -137,20 +137,20 @@ Bu bilgiyi pratiğe dökmeye hazır mısınız? Bu teknikleri bugün projelerini
 
 ## SSS Bölümü
 
-1. **Aspose.Cells'i kullanmak için ön koşullar nelerdir?**
-   - .NET yüklü olması ve temel C# bilgisine sahip olmanız gerekiyor.
+**Aspose.Cells'i kullanmak için ön koşullar nelerdir?**  
+.NET yüklü olması ve temel C# bilgisine sahip olmanız gerekiyor.
 
-2. **Aspose.Cells için ücretsiz deneme lisansını nasıl alabilirim?**
-   - Ziyaret etmek [Aspose'un Ücretsiz Deneme Sayfası](https://releases.aspose.com/cells/net/).
+**Aspose.Cells için ücretsiz deneme lisansını nasıl alabilirim?**  
+Ziyaret etmek [Aspose'un Ücretsiz Deneme Sayfası](https://releases.aspose.com/cells/net/).
 
-3. **Aspose.Cells ile özel kağıt boyutları ayarlayabilir miyim?**
-   - Evet, özel boyutları belirterek `PageSetup` özellikler.
+**Aspose.Cells ile özel kağıt boyutları ayarlayabilir miyim?**  
+Evet, özel boyutları belirterek `PageSetup` özellikler.
 
-4. **Sayfa boyutlarını ayarlarken karşılaşılan yaygın sorunlar nelerdir?**
-   - Çalışma kitabınızın kilitli veya bozuk olmadığından ve geçerli bir lisansa sahip olduğunuzdan emin olun.
+**Sayfa boyutlarını ayarlarken karşılaşılan yaygın sorunlar nelerdir?**  
+Çalışma kitabınızın kilitli veya bozuk olmadığından ve geçerli bir lisansa sahip olduğunuzdan emin olun.
 
-5. **Aspose.Cells büyük Excel dosyalarını nasıl işler?**
-   - Belleği etkin bir şekilde yöneterek, büyük boyutlu belgelerin sorunsuz bir şekilde işlenmesini sağlar.
+**Aspose.Cells büyük Excel dosyalarını nasıl işler?**  
+Belleği etkin bir şekilde yöneterek, büyük boyutlu belgelerin sorunsuz bir şekilde işlenmesini sağlar.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/)

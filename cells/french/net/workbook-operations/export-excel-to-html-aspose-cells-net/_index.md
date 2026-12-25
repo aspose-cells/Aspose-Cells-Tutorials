@@ -133,16 +133,21 @@ Prêt à essayer ? Mettez en œuvre ces étapes dans votre projet et constatez 
 ## Section FAQ
 
 ### Questions fréquemment posées
-1. **Comment puis-je obtenir une licence temporaire pour Aspose.Cells ?**
-   - Visitez le [Page de licence temporaire](https://purchase.aspose.com/temporary-license/) sur le site d'Aspose.
-2. **Puis-je exporter plusieurs fichiers Excel à la fois ?**
-   - Oui, parcourez votre collection de fichiers et appliquez la même logique à chaque classeur.
-3. **Que dois-je faire si mon HTML de sortie n’est pas celui attendu ?**
-   - Vérifiez que `ExportFrameScriptsAndProperties` est défini sur false et vérifie les chemins de répertoire pour les erreurs.
-4. **Existe-t-il des limitations dans l’utilisation d’Aspose.Cells pour .NET ?**
-   - Bien que puissant, assurez-vous de consulter la documentation de la bibliothèque pour connaître les limitations spécifiques des fonctionnalités.
-5. **Comment puis-je intégrer cette solution dans une application plus vaste ?**
-   - Envisagez d’encapsuler votre logique dans une classe de service et de l’intégrer via l’injection de dépendances.
+
+**Comment puis-je obtenir une licence temporaire pour Aspose.Cells ?**  
+Visitez le [Page de licence temporaire](https://purchase.aspose.com/temporary-license/) sur le site d'Aspose.
+
+**Puis-je exporter plusieurs fichiers Excel à la fois ?**  
+Oui, parcourez votre collection de fichiers et appliquez la même logique à chaque classeur.
+
+**Que dois-je faire si mon HTML de sortie n’est pas celui attendu ?**  
+Vérifiez que `ExportFrameScriptsAndProperties` est défini sur false et vérifie les chemins de répertoire pour les erreurs.
+
+**Existe-t-il des limitations dans l’utilisation d’Aspose.Cells pour .NET ?**  
+Bien que puissant, assurez-vous de consulter la documentation de la bibliothèque pour connaître les limitations spécifiques des fonctionnalités.
+
+**Comment puis-je intégrer cette solution dans une application plus vaste ?**  
+Envisagez d’encapsuler votre logique dans une classe de service et de l’intégrer via l’injection de dépendances.
 
 ## Ressources
 - [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/)

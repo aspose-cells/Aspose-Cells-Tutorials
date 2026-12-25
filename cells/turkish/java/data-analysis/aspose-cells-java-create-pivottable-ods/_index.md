@@ -130,16 +130,21 @@ Artık Aspose.Cells for Java kullanarak bir PivotTable oluşturma ve kaydetme ko
 - Grafik oluşturma ve biçimlendirme gibi ek Aspose.Cells özelliklerini keşfedin.
 
 ## SSS Bölümü
-1. **Java için Aspose.Cells'i nasıl yüklerim?**
-   - Kurulum bölümünde gösterildiği gibi bağımlılıkları eklemek için Maven veya Gradle'ı kullanın.
-2. **Aspose.Cells'in ücretsiz sürümünü kullanabilir miyim?**
-   - Evet, sınırlı işlevselliğe sahip bir deneme sürümü mevcut.
-3. **Aspose.Cells hangi dosya formatlarını destekler?**
-   - XLSX, CSV ve ODS dahil olmak üzere çeşitli formatları destekler.
-4. **Aspose.Cells'te grafik oluşturmak mümkün müdür?**
-   - Kesinlikle, Aspose.Cells kapsamlı grafik oluşturma yeteneklerine olanak tanır.
-5. **Büyük veri kümelerinde performansı nasıl optimize edebilirim?**
-   - Nesne yaşam döngülerini yöneterek ve verimli veri yapıları kullanarak bellek kullanımını optimize edin.
+
+**Java için Aspose.Cells'i nasıl yüklerim?**  
+Kurulum bölümünde gösterildiği gibi bağımlılıkları eklemek için Maven veya Gradle'ı kullanın.
+
+**Aspose.Cells'in ücretsiz sürümünü kullanabilir miyim?**  
+Evet, sınırlı işlevselliğe sahip bir deneme sürümü mevcut.
+
+**Aspose.Cells hangi dosya formatlarını destekler?**  
+XLSX, CSV ve ODS dahil olmak üzere çeşitli formatları destekler.
+
+**Aspose.Cells'te grafik oluşturmak mümkün müdür?**  
+Kesinlikle, Aspose.Cells kapsamlı grafik oluşturma yeteneklerine olanak tanır.
+
+**Büyük veri kümelerinde performansı nasıl optimize edebilirim?**  
+Nesne yaşam döngülerini yöneterek ve verimli veri yapıları kullanarak bellek kullanımını optimize edin.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/java/)

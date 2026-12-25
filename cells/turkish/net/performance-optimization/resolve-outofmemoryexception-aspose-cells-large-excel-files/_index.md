@@ -135,20 +135,20 @@ Bu stratejileri uygulamanızı ve büyük Excel dosyalarını yönetmedeki fark�
 
 ## SSS Bölümü
 
-1. **Nedir? `OutOfMemoryException`?** 
-   Veri yükleme veya işleme sırasında bir programın kullanılabilir sistem belleğinin tükenmesi durumunda oluşan bir hatadır.
+**Nedir? `OutOfMemoryException`?**  
+Veri yükleme veya işleme sırasında bir programın kullanılabilir sistem belleğinin tükenmesi durumunda oluşan bir hatadır.
 
-2. **Aspose.Cells bu soruna nasıl yardımcı oluyor?**
-   Bellek ayarlarını yapılandırarak dosya işlemleri sırasında belleğin nasıl kullanılacağını optimize eder.
+**Aspose.Cells bu soruna nasıl yardımcı oluyor?**  
+Bellek ayarlarını yapılandırarak dosya işlemleri sırasında belleğin nasıl kullanılacağını optimize eder.
 
-3. **Aspose.Cells'i ücretsiz kullanabilir miyim?**
-   Evet, ücretsiz deneme mevcuttur [Burada](https://releases.aspose.com/cells/net/).
+**Aspose.Cells'i ücretsiz kullanabilir miyim?**  
+Evet, ücretsiz deneme mevcuttur [Burada](https://releases.aspose.com/cells/net/).
 
-4. **Ayarladıktan sonra hala bellek sorunlarıyla karşılaşırsam ne yapmalıyım? `MemoryPreference`?**
-   Sisteminizin RAM kullanılabilirliğini kontrol edin ve verileri daha küçük parçalar halinde işlemeyi düşünün.
+**Ayarladıktan sonra hala bellek sorunlarıyla karşılaşırsam ne yapmalıyım? `MemoryPreference`?**  
+Sisteminizin RAM kullanılabilirliğini kontrol edin ve verileri daha küçük parçalar halinde işlemeyi düşünün.
 
-5. **Aspose.Cells için desteği nereden alabilirim?**
-   Katıl [Aspose Forum](https://forum.aspose.com/c/cells/9) Diğer kullanıcılarla soru sormak ve fikir paylaşmak.
+**Aspose.Cells için desteği nereden alabilirim?**  
+Katıl [Aspose Forum](https://forum.aspose.com/c/cells/9) Diğer kullanıcılarla soru sormak ve fikir paylaşmak.
 
 ## Kaynaklar
 - **Belgeleme**: Rehberleri keşfedin [Aspose Belgeleri](https://reference.aspose.com/cells/net/)

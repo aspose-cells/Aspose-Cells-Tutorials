@@ -182,20 +182,20 @@ Bilginizi derinleştirmek için grafik oluşturma veya özel formüller gibi dah
 
 ## SSS Bölümü
 
-1. **Excel dosyasını kaydederken oluşan hataları nasıl düzeltebilirim?**
-   - Hedef dizine yazma izinlerinizin olduğundan ve dosyanın başka bir uygulamada açık olmadığından emin olun.
+**Excel dosyasını kaydederken oluşan hataları nasıl düzeltebilirim?**  
+Hedef dizine yazma izinlerinizin olduğundan ve dosyanın başka bir uygulamada açık olmadığından emin olun.
 
-2. **Aspose.Cells, Excel dosyalarının (.xls) eski sürümleriyle çalışabilir mi?**
-   - Evet, .xls dahil olmak üzere çok çeşitli formatları destekler, ancak gelişmiş özellikler için .xlsx kullanmayı düşünün.
+**Aspose.Cells, Excel dosyalarının (.xls) eski sürümleriyle çalışabilir mi?**  
+Evet, .xls dahil olmak üzere çok çeşitli formatları destekler, ancak gelişmiş özellikler için .xlsx kullanmayı düşünün.
 
-3. **Ekleyebileceğim çalışma sayfası sayısında bir sınır var mı?**
-   - Pratik sınır, sisteminizin belleği ve Aspose.Cells'in işleme yetenekleri tarafından belirlenir.
+**Ekleyebileceğim çalışma sayfası sayısında bir sınır var mı?**  
+Pratik sınır, sisteminizin belleği ve Aspose.Cells'in işleme yetenekleri tarafından belirlenir.
 
-4. **Tarih biçimlendirmem doğru görüntülenmezse ne olur?**
-   - Stil ayarlarınızı iki kez kontrol edin; yanlış format kodları beklenmeyen sonuçlara yol açabilir.
+**Tarih biçimlendirmem doğru görüntülenmezse ne olur?**  
+Stil ayarlarınızı iki kez kontrol edin; yanlış format kodları beklenmeyen sonuçlara yol açabilir.
 
-5. **Java için Aspose.Cells kullanımına ilişkin daha fazla örneği nerede bulabilirim?**
-   - The [Aspose.Cells GitHub Deposu](https://github.com/aspose-cells) kod örnekleri ve proje fikirleri için harika bir kaynaktır.
+**Java için Aspose.Cells kullanımına ilişkin daha fazla örneği nerede bulabilirim?**  
+The [Aspose.Cells GitHub Deposu](https://github.com/aspose-cells) kod örnekleri ve proje fikirleri için harika bir kaynaktır.
 
 ## Kaynaklar
 

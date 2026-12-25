@@ -120,16 +120,20 @@ Artık bir Java uygulamasında Aspose.Cells kütüphanesinin sürümünü nasıl
 
 ## SSS Bölümü
 
-1. **Farzedelim `CellsHelper.getVersion()` null döndürür mü?**
-   - Aspose.Cells kütüphanesinin projenizin bağımlılıklarına doğru şekilde eklendiğinden ve diğer kütüphanelerle herhangi bir çakışma olmadığından emin olun.
-2. **Bu yöntemi üretim ortamında kullanabilir miyim?**
-   - Evet, sürümü kontrol etmek uygulamanızın tanılama veya günlükleme rutinlerinin bir parçası olabilir.
-3. **Aspose.Cells güncellemelerini ne sıklıkla kontrol etmeliyim?**
-   - Geliştirmelerden ve yeni özelliklerden faydalanmak için yeni sürümleri düzenli olarak incelemeniz önerilir.
-4. **Kütüphane sürümünü alırken istisnaları ele almak gerekli midir?**
-   - Uygulamanızı daha sağlam hale getirmek için hata işlemeyi uygulamak iyi bir uygulamadır.
-5. **Java'da Aspose.Cells için uzun kuyruklu anahtar kelimeler nelerdir?**
-   - "Aspose.Cells sürüm denetimi uygulanıyor" veya "Aspose.Cells uyumluluk yönetimi" gibi ifadeleri düşünün.
+**Farzedelim `CellsHelper.getVersion()` null döndürür mü?**  
+Aspose.Cells kütüphanesinin projenizin bağımlılıklarına doğru şekilde eklendiğinden ve diğer kütüphanelerle herhangi bir çakışma olmadığından emin olun.
+
+**Bu yöntemi üretim ortamında kullanabilir miyim?**  
+Evet, sürümü kontrol etmek uygulamanızın tanılama veya günlükleme rutinlerinin bir parçası olabilir.
+
+**Aspose.Cells güncellemelerini ne sıklıkla kontrol etmeliyim?**  
+Geliştirmelerden ve yeni özelliklerden faydalanmak için yeni sürümleri düzenli olarak incelemeniz önerilir.
+
+**Kütüphane sürümünü alırken istisnaları ele almak gerekli midir?**  
+Uygulamanızı daha sağlam hale getirmek için hata işlemeyi uygulamak iyi bir uygulamadır.
+
+**Java'da Aspose.Cells için uzun kuyruklu anahtar kelimeler nelerdir?**  
+"Aspose.Cells sürüm denetimi uygulanıyor" veya "Aspose.Cells uyumluluk yönetimi" gibi ifadeleri düşünün.
 
 ## Kaynaklar
 

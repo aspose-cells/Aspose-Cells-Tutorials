@@ -108,16 +108,21 @@ Vous savez maintenant comment convertir des graphiques à secteurs Excel en imag
 **Prochaines étapes**: Essayez d’intégrer cette solution dans vos projets existants ou d’explorer des techniques de manipulation de graphiques plus avancées avec Aspose.Cells.
 
 ## Section FAQ
-1. **Quel est le meilleur format d’image en termes de qualité ?**
-   - EMF fournit des images vectorielles de haute qualité adaptées à l'impression.
-2. **Puis-je convertir des graphiques autres que des graphiques à secteurs ?**
-   - Oui, Aspose.Cells prend en charge différents types de graphiques, notamment les graphiques à barres, à courbes et à aires.
-3. **Comment gérer efficacement les fichiers Excel volumineux ?**
-   - Optimisez les performances en traitant uniquement les données nécessaires et en utilisant des techniques de gestion de la mémoire efficaces.
-4. **Que faire si je rencontre des erreurs avec les chemins de fichiers ?**
-   - Vérifiez les autorisations du répertoire et l’exactitude du chemin dans votre code.
-5. **Aspose.Cells est-il compatible avec toutes les versions de .NET ?**
-   - Il prend en charge divers frameworks .NET ; vérifiez la compatibilité sur le [Site Web d'Aspose](https://reference.aspose.com/cells/net/).
+
+**Quel est le meilleur format d’image en termes de qualité ?**  
+EMF fournit des images vectorielles de haute qualité adaptées à l'impression.
+
+**Puis-je convertir des graphiques autres que des graphiques à secteurs ?**  
+Oui, Aspose.Cells prend en charge différents types de graphiques, notamment les graphiques à barres, à courbes et à aires.
+
+**Comment gérer efficacement les fichiers Excel volumineux ?**  
+Optimisez les performances en traitant uniquement les données nécessaires et en utilisant des techniques de gestion de la mémoire efficaces.
+
+**Que faire si je rencontre des erreurs avec les chemins de fichiers ?**  
+Vérifiez les autorisations du répertoire et l’exactitude du chemin dans votre code.
+
+**Aspose.Cells est-il compatible avec toutes les versions de .NET ?**  
+Il prend en charge divers frameworks .NET ; vérifiez la compatibilité sur le [Site Web d'Aspose](https://reference.aspose.com/cells/net/).
 
 ## Ressources
 - **Documentation**: [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/)

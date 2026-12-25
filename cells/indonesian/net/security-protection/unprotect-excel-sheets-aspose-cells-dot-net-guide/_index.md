@@ -148,16 +148,20 @@ Az útmutató követésével megtanultad, hogyan oldhatod fel hatékonyan az Exc
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells?**
-   - Átfogó könyvtár Excel fájlok kezeléséhez .NET környezetekben.
-2. **Védelemmel elláthatok egy munkalapot a védelem feloldása után?**
-   - Igen, újra alkalmazhatja a védelmet a következő használatával: `Protect` metódust a kívánt paraméterekkel.
-3. **Kell jelszót megadnom egy munkalap védelmének feloldásakor?**
-   - Ha nincs beállítva jelszó, akkor híváskor nem kell megadnia. `Unprotect()`.
-4. **Milyen fájlformátumokat támogat az Aspose.Cells?**
-   - Több Excel formátumot is támogat, beleértve az XLS-t és az XLSX-et.
-5. **Hol találok dokumentációt a speciális funkciókról?**
-   - Látogassa meg a [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/) a további funkciókkal kapcsolatos részletes útmutatókért.
+**Mi az Aspose.Cells?**  
+Átfogó könyvtár Excel fájlok kezeléséhez .NET környezetekben.
+
+**Védelemmel elláthatok egy munkalapot a védelem feloldása után?**  
+Igen, újra alkalmazhatja a védelmet a következő használatával: `Protect` metódust a kívánt paraméterekkel.
+
+**Kell jelszót megadnom egy munkalap védelmének feloldásakor?**  
+Ha nincs beállítva jelszó, akkor híváskor nem kell megadnia. `Unprotect()`.
+
+**Milyen fájlformátumokat támogat az Aspose.Cells?**  
+Több Excel formátumot is támogat, beleértve az XLS-t és az XLSX-et.
+
+**Hol találok dokumentációt a speciális funkciókról?**  
+Látogassa meg a [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/) a további funkciókkal kapcsolatos részletes útmutatókért.
 
 ## Erőforrás
 - **Dokumentáció:** [Látogasson el ide](https://reference.aspose.com/cells/net/)

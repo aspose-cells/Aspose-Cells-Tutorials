@@ -149,20 +149,21 @@ Megtanultad, hogyan készíthetsz kördiagramokat vezető vonalakkal az Aspose.C
 Fedezze fel a diagramok megjelenésének további testreszabási lehetőségeit, vagy kísérletezzen az Aspose.Cells-ben elérhető más diagramtípusokkal.
 
 ## GYIK szekció
-1. **Mi a vezető vonal a kördiagramban?**
-   vezetővonalak az adatfeliratokat a megfelelő szegmensekhez kötik, javítva az olvashatóságot.
 
-2. **Ingyenesen használhatom az Aspose.Cells-t?**
-   Igen, ingyenes próbaverzióval is elkezdheted, de a teljes funkciók használatához licenc szükséges.
+**Mi a vezető vonal a kördiagramban?**  
+vezetővonalak az adatfeliratokat a megfelelő szegmensekhez kötik, javítva az olvashatóságot.
 
-3. **Lehetséges diagramokat képként exportálni?**
-   Feltétlenül! Használd `ImageOrPrintOptions` a diagram PNG vagy JPEG formátumban történő mentéséhez.
+**Ingyenesen használhatom az Aspose.Cells-t?**  
+Igen, ingyenes próbaverzióval is elkezdheted, de a teljes funkciók használatához licenc szükséges.
 
-4. **Hogyan tudom manuálisan beállítani az adatcímkék pozícióját?**
-   Módosítsa az adatcímkék X és Y koordinátáit a sorozatpont-hurkon belül.
+**Lehetséges diagramokat képként exportálni?**  
+Feltétlenül! Használd `ImageOrPrintOptions` a diagram PNG vagy JPEG formátumban történő mentéséhez.
 
-5. **Integrálható-e az Aspose.Cells más rendszerekkel?**
-   Igen, adatbázisokkal, webszolgáltatásokkal és egyebekkel együtt használható automatizált jelentéskészítési megoldásokhoz.
+**Hogyan tudom manuálisan beállítani az adatcímkék pozícióját?**  
+Módosítsa az adatcímkék X és Y koordinátáit a sorozatpont-hurkon belül.
+
+**Integrálható-e az Aspose.Cells más rendszerekkel?**  
+Igen, adatbázisokkal, webszolgáltatásokkal és egyebekkel együtt használható automatizált jelentéskészítési megoldásokhoz.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

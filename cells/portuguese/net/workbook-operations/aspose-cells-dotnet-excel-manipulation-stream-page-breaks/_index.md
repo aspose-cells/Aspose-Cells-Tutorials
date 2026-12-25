@@ -122,16 +122,21 @@ Seguindo este guia, você aprendeu a abrir e manipular arquivos do Excel com efi
 Para aprimorar ainda mais suas capacidades, explore recursos adicionais do Aspose.Cells ou integre-o a outros sistemas, como bancos de dados ou aplicativos web. As possibilidades são imensas!
 
 ## Seção de perguntas frequentes
-1. **Como lidar com arquivos grandes do Excel?** 
-   Considere processar o arquivo em pedaços e utilizar os métodos otimizados do Aspose para lidar com grandes conjuntos de dados.
-2. **Posso usar esse método também para arquivos .xlsx?**
-   Sim, o Aspose.Cells suporta ambos `.xls` e `.xlsx` formatos perfeitamente.
-3. **O que acontece se meu arquivo do Excel for bloqueado por outro processo?**
-   Certifique-se de que nenhum outro aplicativo ou processo esteja usando o arquivo simultaneamente para evitar erros de fluxo.
-4. **Existe uma maneira de visualizar quebras de página diretamente em aplicativos .NET?**
-   Embora o Aspose.Cells não forneça visualização direta, você pode habilitar `IsPageBreakPreview` para renderização do Excel em visualizadores compatíveis.
-5. **Onde posso encontrar mais recursos no Aspose.Cells?**
-   Visite o [Documentação do Aspose.Cells](https://reference.aspose.com/cells/net/) e fórum de suporte para orientação adicional.
+
+**Como lidar com arquivos grandes do Excel?**  
+Considere processar o arquivo em pedaços e utilizar os métodos otimizados do Aspose para lidar com grandes conjuntos de dados.
+
+**Posso usar esse método também para arquivos .xlsx?**  
+Sim, o Aspose.Cells suporta ambos `.xls` e `.xlsx` formatos perfeitamente.
+
+**O que acontece se meu arquivo do Excel for bloqueado por outro processo?**  
+Certifique-se de que nenhum outro aplicativo ou processo esteja usando o arquivo simultaneamente para evitar erros de fluxo.
+
+**Existe uma maneira de visualizar quebras de página diretamente em aplicativos .NET?**  
+Embora o Aspose.Cells não forneça visualização direta, você pode habilitar `IsPageBreakPreview` para renderização do Excel em visualizadores compatíveis.
+
+**Onde posso encontrar mais recursos no Aspose.Cells?**  
+Visite o [Documentação do Aspose.Cells](https://reference.aspose.com/cells/net/) e fórum de suporte para orientação adicional.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/cells/net/)

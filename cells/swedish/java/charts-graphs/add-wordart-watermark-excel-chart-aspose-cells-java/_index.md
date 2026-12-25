@@ -139,26 +139,6 @@ Att lägga till ett WordArt‑vattenmärke kan vara fördelaktigt i följande sc
 ## Slutsats
 Nu har du en funktionell förståelse för **hur man lägger till ett konfidentiellt vattenmärke i Excel**‑diagram med Aspose.Cells för Java. Denna funktion förbättrar det visuella intrycket och lägger till ett säkerhetslager i dina dokument. För vidare utforskning, experimentera med olika texteffekter eller integrera denna funktion i större applikationer.
 
-## FAQ‑sektion
-1. **Vad är Aspose.Cells?**  
-   - Ett kraftfullt bibliotek för att hantera Excel‑filer i Java.  
-2. **Hur kommer jag igång med Aspose.Cells?**  
-   - Installera det via Maven/Gradle och konfigurera en licens om det behövs.  
-3. **Kan jag lägga till olika texteffekter på vattenmärket?**  
-   - Ja, utforska `MsoPresetTextEffect`‑alternativ för olika stilar.  
-4. **Vilka är vanliga problem vid inställning av transparens?**  
-   - Se till att transparensnivån är mellan 0 (opak) och 1 (helt transparent).  
-5. **Var kan jag hitta fler resurser om Aspose.Cells?**  
-   - Besök deras [dokumentation](https://reference.aspose.com/cells/java/) för omfattande guider.
-
-## Resurser
-- [Dokumentation](https://reference.aspose.com/cells/java/)
-- [Ladda ner senaste versionen](https://releases.aspose.com/cells/java/)
-- [Köp licens](https://purchase.aspose.com/buy)
-- [Gratis provversion](https://releases.aspose.com/cells/java/)
-- [Tillfällig licens](https://purchase.aspose.com/temporary-license/)
-- [Supportforum](https://forum.aspose.com/c/cells/9)
-
 ## Vanliga frågor
 
 **Q: Visas vattenmärket i utskrivna Excel‑ark?**  
@@ -175,6 +155,29 @@ A: Ökningen är minimal, eftersom endast ett enda formobjekt läggs till.
 
 **Q: Hur tar jag bort vattenmärket senare?**  
 A: Lokalisera formen efter dess namn eller index i `chart.getShapes()` och anropa `shape.delete()`.
+
+**Q: Vad är Aspose.Cells?**  
+A: Ett kraftfullt bibliotek för att hantera Excel‑filer i Java.  
+
+**Q: Hur kommer jag igång med Aspose.Cells?**  
+A: Installera det via Maven/Gradle och konfigurera en licens om det behövs.  
+
+**Q: Kan jag lägga till olika texteffekter på vattenmärket?**  
+A: Ja, utforska `MsoPresetTextEffect`‑alternativ för olika stilar.  
+
+**Q: Vilka är vanliga problem vid inställning av transparens?**  
+A: Se till att transparensnivån är mellan 0 (opak) och 1 (helt transparent).  
+
+**Q: Var kan jag hitta fler resurser om Aspose.Cells?**  
+A: Besök deras [dokumentation](https://reference.aspose.com/cells/java/) för omfattande guider.
+
+## Resurser
+- [Dokumentation](https://reference.aspose.com/cells/java/)
+- [Ladda ner senaste versionen](https://releases.aspose.com/cells/java/)
+- [Köp licens](https://purchase.aspose.com/buy)
+- [Gratis provversion](https://releases.aspose.com/cells/java/)
+- [Tillfällig licens](https://purchase.aspose.com/temporary-license/)
+- [Supportforum](https://forum.aspose.com/c/cells/9)
 
 ---
 

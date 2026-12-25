@@ -156,20 +156,20 @@ Próbáld ki, és nézd meg, hogyan javíthatják az adatfeldolgozási munkafoly
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells?**  
-   Az Aspose.Cells egy hatékony függvénykönyvtár, amely lehetővé teszi a fejlesztők számára, hogy programozottan dolgozzanak Excel fájlokkal anélkül, hogy telepíteniük kellene a Microsoft Office-t.
+**Mi az Aspose.Cells?**  
+Az Aspose.Cells egy hatékony függvénykönyvtár, amely lehetővé teszi a fejlesztők számára, hogy programozottan dolgozzanak Excel fájlokkal anélkül, hogy telepíteniük kellene a Microsoft Office-t.
 
-2. **Testreszabhatom a többi függvény nevét?**  
-   Igen, meghosszabbíthatod a `GlobalizationSettings` tovább osztályozhatja a további funkciókat szükség szerint.
+**Testreszabhatom a többi függvény nevét?**  
+Igen, meghosszabbíthatod a `GlobalizationSettings` tovább osztályozhatja a további funkciókat szükség szerint.
 
-3. **Hogyan kezeljem hatékonyan a nagy adathalmazokat?**  
-   Figyelemmel kísérheti a memóriahasználatot, és a JVM beállításait optimalizálhatja a nagyméretű Excel-fájlok feldolgozásakor.
+**Hogyan kezeljem hatékonyan a nagy adathalmazokat?**  
+Figyelemmel kísérheti a memóriahasználatot, és a JVM beállításait optimalizálhatja a nagyméretű Excel-fájlok feldolgozásakor.
 
-4. **Van-e korlátozás a nevek testreszabására az Aspose.Cells-ben?**  
-   A testreszabások a rendelkezésre álló módszerek függvényében érhetők el. `GlobalizationSettings`Mindig ellenőrizze a legújabb dokumentációt a frissítésekért.
+**Van-e korlátozás a nevek testreszabására az Aspose.Cells-ben?**  
+A testreszabások a rendelkezésre álló módszerek függvényében érhetők el. `GlobalizationSettings`Mindig ellenőrizze a legújabb dokumentációt a frissítésekért.
 
-5. **Mi van, ha a jogosítványom nem érvényes azonnal?**  
-   Győződjön meg arról, hogy a licencfájl megfelelően található és elérhető az alkalmazás futási környezete számára.
+**Mi van, ha a jogosítványom nem érvényes azonnal?**  
+Győződjön meg arról, hogy a licencfájl megfelelően található és elérhető az alkalmazás futási környezete számára.
 
 ## Erőforrás
 

@@ -193,20 +193,20 @@ Bạn đã sẵn sàng nâng cao kỹ năng tự động hóa Excel chưa? Hãy 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Cells dành cho .NET là gì?**
-   - Một thư viện mạnh mẽ để quản lý các tệp Excel trong các ứng dụng .NET, cung cấp nhiều chức năng.
+**Aspose.Cells dành cho .NET là gì?**  
+Một thư viện mạnh mẽ để quản lý các tệp Excel trong các ứng dụng .NET, cung cấp nhiều chức năng.
 
-2. **Làm thế nào để cài đặt Aspose.Cells cho .NET?**
-   - Sử dụng .NET CLI hoặc Package Manager như được hiển thị trong phần thiết lập ở trên.
+**Làm thế nào để cài đặt Aspose.Cells cho .NET?**  
+Sử dụng .NET CLI hoặc Package Manager như được hiển thị trong phần thiết lập ở trên.
 
-3. **Tôi có thể sử dụng Aspose.Cells miễn phí không?**
-   - Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí để khám phá các tính năng của nó.
+**Tôi có thể sử dụng Aspose.Cells miễn phí không?**  
+Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí để khám phá các tính năng của nó.
 
-4. **ListObjects trong Aspose.Cells là gì?**
-   - Chúng biểu diễn các bảng trong trang tính Excel mà bạn có thể thao tác theo chương trình.
+**ListObjects trong Aspose.Cells là gì?**  
+Chúng biểu diễn các bảng trong trang tính Excel mà bạn có thể thao tác theo chương trình.
 
-5. **Làm thế nào để tối ưu hóa hiệu suất khi làm việc với sổ làm việc lớn?**
-   - Thực hiện các biện pháp tốt nhất được nêu trong mục Cân nhắc về hiệu suất để quản lý bộ nhớ hiệu quả.
+**Làm thế nào để tối ưu hóa hiệu suất khi làm việc với sổ làm việc lớn?**  
+Thực hiện các biện pháp tốt nhất được nêu trong mục Cân nhắc về hiệu suất để quản lý bộ nhớ hiệu quả.
 
 ## Tài nguyên
 

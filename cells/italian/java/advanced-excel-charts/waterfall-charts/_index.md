@@ -144,22 +144,20 @@ Puoi aggiungere altre serie chiamando `chart.getNSeries().add("C2:C6", true)` e 
 ### Dove posso trovare più risorse ed esempi per Aspose.Cells per Java?
 Esplora la documentazione completa al riferimento API di Aspose.Cells Java: [Aspose.Cells Java API reference](https://reference.aspose.com/cells/java/).
 
-## FAQ
+### Come imposto l'intervallo dati del grafico per un grafico a cascata finanziario?
+Usa il metodo `add` sulla serie del grafico, passando l'intervallo di celle che contiene i tuoi valori, ad esempio `"B2:B6"`.
 
-**D: Come imposto l'intervallo dati del grafico per un grafico a cascata finanziario?**  
-R: Usa il metodo `add` sulla serie del grafico, passando l'intervallo di celle che contiene i tuoi valori, ad esempio `"B2:B6"`.
+### Posso esportare il workbook in PDF invece di XLSX?
+Sì, chiama `workbook.save("WaterfallChart.pdf", SaveFormat.PDF);` per generare una versione PDF.
 
-**D: Posso esportare il workbook in PDF invece di XLSX?**  
-R: Sì, chiama `workbook.save("WaterfallChart.pdf", SaveFormat.PDF);` per generare una versione PDF.
+### Cosa fare se devo creare un grafico a cascata con più categorie?
+Estendi l'intervallo dati sia nella colonna dei valori sia nella colonna delle categorie, quindi aggiorna le chiamate `add` e `setCategoryData` di conseguenza.
 
-**D: Cosa fare se devo creare un grafico a cascata con più categorie?**  
-R: Estendi l'intervallo dati sia nella colonna dei valori sia nella colonna delle categorie, quindi aggiorna le chiamate `add` e `setCategoryData` di conseguenza.
+### Esiste un modo per formattare automaticamente le barre positive e negative?
+Itera attraverso la collezione `Series` e imposta il colore `FillFormat` in base al segno di ciascun valore; Aspose.Cells consente di applicare formattazione condizionale programmaticamente.
 
-**D: Esiste un modo per formattare automaticamente le barre positive e negative?**  
-R: Itera attraverso la collezione `Series` e imposta il colore `FillFormat` in base al segno di ciascun valore; Aspose.Cells consente di applicare formattazione condizionale programmaticamente.
-
-**D: Aspose.Cells supporta aggiornamenti dinamici dei dati per i grafici?**  
-R: Sì. Dopo aver modificato i valori delle celle, basta risalvare il workbook—il grafico rifletterà automaticamente i nuovi dati.
+### Aspose.Cells supporta aggiornamenti dinamici dei dati per i grafici?
+Sì. Dopo aver modificato i valori delle celle, basta risalvare il workbook—il grafico rifletterà automaticamente i nuovi dati.
 
 ---
 

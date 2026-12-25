@@ -170,20 +170,20 @@ Poznaj dodatkowe funkcje udostępniane przez Aspose.Cells, takie jak tworzenie w
 
 ## Sekcja FAQ
 
-1. **Jak obsługiwać duże skoroszyty za pomocą Aspose.Cells?**
-   - Korzystaj ze strumieniowania i optymalizuj wykorzystanie pamięci, przetwarzając jeden arkusz kalkulacyjny na raz.
-   
-2. **Czy mogę modyfikować wykresy w plikach Excela bez ich otwierania?**
-   - Tak, Aspose.Cells pozwala na programowe manipulowanie zawartością Excela.
+**Jak obsługiwać duże skoroszyty za pomocą Aspose.Cells?**  
+Korzystaj ze strumieniowania i optymalizuj wykorzystanie pamięci, przetwarzając jeden arkusz kalkulacyjny na raz.
 
-3. **Co się stanie, jeśli etykiety danych przekroczą rozmiar wykresu?**
-   - Dostosuj opcje formatowania etykiet lub rozważ alternatywne metody wizualizacji.
+**Czy mogę modyfikować wykresy w plikach Excela bez ich otwierania?**  
+Tak, Aspose.Cells pozwala na programowe manipulowanie zawartością Excela.
 
-4. **Czy są obsługiwane inne formaty plików oprócz XLS i XLSX?**
-   - Tak, Aspose.Cells obsługuje szeroką gamę formatów arkuszy kalkulacyjnych.
+**Co się stanie, jeśli etykiety danych przekroczą rozmiar wykresu?**  
+Dostosuj opcje formatowania etykiet lub rozważ alternatywne metody wizualizacji.
 
-5. **Jak zarządzać licencjami w środowiskach produkcyjnych?**
-   - Aby zapewnić sobie nieprzerwany dostęp do wszystkich funkcji, skorzystaj z zakupionej licencji.
+**Czy są obsługiwane inne formaty plików oprócz XLS i XLSX?**  
+Tak, Aspose.Cells obsługuje szeroką gamę formatów arkuszy kalkulacyjnych.
+
+**Jak zarządzać licencjami w środowiskach produkcyjnych?**  
+Aby zapewnić sobie nieprzerwany dostęp do wszystkich funkcji, skorzystaj z zakupionej licencji.
 
 ## Zasoby
 

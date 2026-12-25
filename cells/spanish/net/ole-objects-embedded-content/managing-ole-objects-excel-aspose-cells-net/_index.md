@@ -129,20 +129,20 @@ Siguiendo esta guía, ha aprendido a administrar eficientemente objetos OLE incr
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es un objeto OLE?**
-   - Un objeto OLE (vinculación e incrustación de objetos) permite incrustar contenido de aplicaciones como PowerPoint en documentos de Excel.
+**¿Qué es un objeto OLE?**  
+Un objeto OLE (vinculación e incrustación de objetos) permite incrustar contenido de aplicaciones como PowerPoint en documentos de Excel.
 
-2. **¿Cómo puedo manejar múltiples objetos OLE en una hoja de cálculo?**
-   - Iterar sobre el `ws.OleObjects` Colección para gestionar cada elemento incrustado individualmente.
+**¿Cómo puedo manejar múltiples objetos OLE en una hoja de cálculo?**  
+Iterar sobre el `ws.OleObjects` Colección para gestionar cada elemento incrustado individualmente.
 
-3. **¿Qué pasa si mi GUID es incorrecto o no se reconoce?**
-   - Asegúrese de que su formato GUID cumpla con las convenciones estándar y corresponda a identificadores de aplicación válidos.
+**¿Qué pasa si mi GUID es incorrecto o no se reconoce?**  
+Asegúrese de que su formato GUID cumpla con las convenciones estándar y corresponda a identificadores de aplicación válidos.
 
-4. **¿Puedo utilizar Aspose.Cells en un proyecto comercial?**
-   - Sí, después de comprar la licencia necesaria de [Compra de Aspose](https://purchase.aspose.com/buy).
+**¿Puedo utilizar Aspose.Cells en un proyecto comercial?**  
+Sí, después de comprar la licencia necesaria de [Compra de Aspose](https://purchase.aspose.com/buy).
 
-5. **¿Cómo puedo informar problemas o solicitar ayuda?**
-   - Visita el [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9) para obtener ayuda.
+**¿Cómo puedo informar problemas o solicitar ayuda?**  
+Visita el [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9) para obtener ayuda.
 
 ## Recursos
 - **Documentación**:Las guías completas y las referencias de API están disponibles en [Documentación de Aspose](https://reference.aspose.com/cells/net/).

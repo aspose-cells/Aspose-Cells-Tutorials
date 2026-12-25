@@ -130,16 +130,21 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách chuyển đ�
 Để khám phá thêm các khả năng của Aspose.Cells, hãy cân nhắc tìm hiểu các định dạng tệp khác và các tính năng nâng cao như lập biểu đồ và đánh giá công thức.
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể chuyển đổi nhiều tệp cùng lúc không?**
-   - Có, hãy lặp qua thư mục tệp của bạn và áp dụng quy trình chuyển đổi cho từng tệp.
-2. **Làm thế nào để đảm bảo hình ảnh chất lượng cao trong HTML?**
-   - Sử dụng `options.setExportImagesAsBase64(true);` để nhúng hình ảnh trực tiếp vào tệp HTML.
-3. **Nếu tệp Excel của tôi có macro thì sao?**
-   - Aspose.Cells tập trung vào dữ liệu và cấu trúc, do đó macro không được chuyển đổi thành HTML.
-4. **Có cách nào để tùy chỉnh kiểu bảng trong đầu ra HTML không?**
-   - Có, thông qua kiểu CSS bổ sung được nhúng vào tệp HTML của bạn sau khi chuyển đổi.
-5. **Tôi có thể chuyển đổi tệp Excel mà không cần mở chúng trước không?**
-   - Hoàn toàn có thể, miễn là chúng có thể truy cập được qua đường dẫn hoặc URL, Aspose.Cells có thể xử lý chúng trực tiếp.
+
+**Tôi có thể chuyển đổi nhiều tệp cùng lúc không?**  
+Có, hãy lặp qua thư mục tệp của bạn và áp dụng quy trình chuyển đổi cho từng tệp.
+
+**Làm thế nào để đảm bảo hình ảnh chất lượng cao trong HTML?**  
+Sử dụng `options.setExportImagesAsBase64(true);` để nhúng hình ảnh trực tiếp vào tệp HTML.
+
+**Nếu tệp Excel của tôi có macro thì sao?**  
+Aspose.Cells tập trung vào dữ liệu và cấu trúc, do đó macro không được chuyển đổi thành HTML.
+
+**Có cách nào để tùy chỉnh kiểu bảng trong đầu ra HTML không?**  
+Có, thông qua kiểu CSS bổ sung được nhúng vào tệp HTML của bạn sau khi chuyển đổi.
+
+**Tôi có thể chuyển đổi tệp Excel mà không cần mở chúng trước không?**  
+Hoàn toàn có thể, miễn là chúng có thể truy cập được qua đường dẫn hoặc URL, Aspose.Cells có thể xử lý chúng trực tiếp.
 
 ## Tài nguyên
 Để biết thêm thông tin và tài nguyên, hãy truy cập các liên kết sau:

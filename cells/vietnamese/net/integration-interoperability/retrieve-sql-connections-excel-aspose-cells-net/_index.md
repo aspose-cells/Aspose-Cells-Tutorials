@@ -154,20 +154,20 @@ Sẵn sàng thực hiện bước tiếp theo? Hãy áp dụng các kỹ thuật
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả?**
-   - Sử dụng các tùy chọn phát trực tuyến do Aspose.Cells cung cấp để xử lý các tập dữ liệu lớn theo từng bước.
+**Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả?**  
+Sử dụng các tùy chọn phát trực tuyến do Aspose.Cells cung cấp để xử lý các tập dữ liệu lớn theo từng bước.
 
-2. **Tôi có thể sử dụng Aspose.Cells cho các ứng dụng đa nền tảng không?**
-   - Có, miễn là nền tảng hỗ trợ môi trường thời gian chạy .NET như .NET Core hoặc Mono.
+**Tôi có thể sử dụng Aspose.Cells cho các ứng dụng đa nền tảng không?**  
+Có, miễn là nền tảng hỗ trợ môi trường thời gian chạy .NET như .NET Core hoặc Mono.
 
-3. **Một số vấn đề phổ biến khi truy xuất kết nối SQL là gì?**
-   - Đảm bảo mọi kết nối trong Excel được xác định đúng và tương thích với thiết lập cơ sở dữ liệu của bạn.
+**Một số vấn đề phổ biến khi truy xuất kết nối SQL là gì?**  
+Đảm bảo mọi kết nối trong Excel được xác định đúng và tương thích với thiết lập cơ sở dữ liệu của bạn.
 
-4. **Làm thế nào để khắc phục lỗi liên quan đến giấy phép?**
-   - Xác minh rằng đường dẫn tệp giấy phép là chính xác và có thể truy cập được trong thời gian chạy.
+**Làm thế nào để khắc phục lỗi liên quan đến giấy phép?**  
+Xác minh rằng đường dẫn tệp giấy phép là chính xác và có thể truy cập được trong thời gian chạy.
 
-5. **Có thể cập nhật các kết nối dữ liệu hiện có theo chương trình không?**
-   - Có, bạn có thể sửa đổi thông tin chi tiết kết nối bằng phương pháp API Aspose.Cells.
+**Có thể cập nhật các kết nối dữ liệu hiện có theo chương trình không?**  
+Có, bạn có thể sửa đổi thông tin chi tiết kết nối bằng phương pháp API Aspose.Cells.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Aspose.Cells cho .NET](https://reference.aspose.com/cells/net/)

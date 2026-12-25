@@ -153,16 +153,21 @@ Ebben az útmutatóban megtanultad, hogyan tölthetsz be, rendezhetsz szín szer
 Fedezze fel az Aspose.Cells további funkcióit, például az adatszűrést és a diagramgenerálást, hogy továbbfejlessze alkalmazásait.
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells?**
-   - Egy hatékony könyvtár Excel fájlok Java nyelven történő kezeléséhez.
-2. **Rendezhetek más kritériumok alapján is, mint a szín?**
-   - Igen, rendezhet szöveg, számok, dátumok stb. alapján.
-3. **Hogyan kezeljem hatékonyan a nagy adathalmazokat?**
-   - Optimalizálja a rendezési tartományokat és hatékonyan kezelje a memóriahasználatot.
-4. **Mi van, ha a cellaszínek nem egységesek az adataimban?**
-   - színalapú rendezés alkalmazása előtt győződjön meg az adathalmaz egységességéről.
-5. **Van-e korlátozás arra vonatkozóan, hogy hány fájlt dolgozhatok fel az Aspose.Cells-szel?**
-   - A feldolgozási kapacitás a rendszer erőforrásaitól függ; optimalizáljon nagy adathalmazokhoz.
+
+**Mi az Aspose.Cells?**  
+Egy hatékony könyvtár Excel fájlok Java nyelven történő kezeléséhez.
+
+**Rendezhetek más kritériumok alapján is, mint a szín?**  
+Igen, rendezhet szöveg, számok, dátumok stb. alapján.
+
+**Hogyan kezeljem hatékonyan a nagy adathalmazokat?**  
+Optimalizálja a rendezési tartományokat és hatékonyan kezelje a memóriahasználatot.
+
+**Mi van, ha a cellaszínek nem egységesek az adataimban?**  
+színalapú rendezés alkalmazása előtt győződjön meg az adathalmaz egységességéről.
+
+**Van-e korlátozás arra vonatkozóan, hogy hány fájlt dolgozhatok fel az Aspose.Cells-szel?**  
+A feldolgozási kapacitás a rendszer erőforrásaitól függ; optimalizáljon nagy adathalmazokhoz.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/java/)

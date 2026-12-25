@@ -158,16 +158,21 @@ Anda kini telah menguasai dasar-dasar pembuatan dan manipulasi buku kerja Excel 
 Untuk bantuan atau umpan balik, bergabunglah dengan [Aspose Fórum](https://forum.aspose.com/c/cells/9).
 
 ## GYIK szekció
-1. **Apa itu Aspose.Cells untuk Java?**
-   - Ini adalah pustaka yang ampuh untuk memanipulasi file Excel secara terprogram dalam aplikasi Java.
-2. **Hogyan kezelhetek nagy Excel fájlokat az Aspose.Cells segítségével?**
-   - Optimalkan pengaturan memori dan gunakan metode pemrosesan data efisien yang disediakan oleh perpustakaan.
-3. **Bisakah saya memformat sel menggunakan Aspose.Cells?**
-   - Ya, Anda dapat menerapkan berbagai opsi pemformatan untuk meningkatkan tampilan buku kerja Anda.
-4. **Bisakah saya menambahkan rumus ke sel?**
-   - Tentu saja! Aspose.Cells mendukung penambahan dan penghitungan rumus Excel dalam buku kerja.
-5. **Apa yang harus saya lakukan jika versi perpustakaan saya sudah kedaluwarsa?**
-   - Ellenőrizze a [Aspose letöltési oldal](https://releases.aspose.com/cells/java/) untuk pembaruan dan tingkatkan dependensi Anda sebagaimana mestinya.
+
+**Apa itu Aspose.Cells untuk Java?**  
+Ini adalah pustaka yang ampuh untuk memanipulasi file Excel secara terprogram dalam aplikasi Java.
+
+**Hogyan kezelhetek nagy Excel fájlokat az Aspose.Cells segítségével?**  
+Optimalkan pengaturan memori dan gunakan metode pemrosesan data efisien yang disediakan oleh perpustakaan.
+
+**Bisakah saya memformat sel menggunakan Aspose.Cells?**  
+Ya, Anda dapat menerapkan berbagai opsi pemformatan untuk meningkatkan tampilan buku kerja Anda.
+
+**Bisakah saya menambahkan rumus ke sel?**  
+Tentu saja! Aspose.Cells mendukung penambahan dan penghitungan rumus Excel dalam buku kerja.
+
+**Apa yang harus saya lakukan jika versi perpustakaan saya sudah kedaluwarsa?**  
+Ellenőrizze a [Aspose letöltési oldal](https://releases.aspose.com/cells/java/) untuk pembaruan dan tingkatkan dependensi Anda sebagaimana mestinya.
 
 ## Erőforrás
 - **Dokumentáció**Részletes útmutatók itt: [Dokumentasi Java Aspose.Cells](https://reference.aspose.com/cells/java/).

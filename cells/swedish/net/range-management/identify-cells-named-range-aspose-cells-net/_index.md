@@ -141,20 +141,20 @@ Du har lärt dig hur man identifierar celler i ett namngivet område med hjälp 
 
 ## FAQ-sektion
 
-1. **Vad är ett namngivet område i Excel?**  
-   Ett namngivet område är ett användardefinierat namn för en cell eller grupp av celler, vilket gör det enklare att referera till det i formler och skript.
-   
-2. **Kan jag använda Aspose.Cells med .NET Core-applikationer?**  
-   Ja, Aspose.Cells stöder .NET Core/.NET 5+ applikationer sömlöst.
-   
-3. **Hur hanterar jag stora Excel-filer med Aspose.Cells?**  
-   Använd effektiva datahanteringsmetoder, som att minimera minnesanvändning och optimera läsning/skrivning av filer.
-   
-4. **Är det möjligt att ändra egenskaperna för ett namngivet område med hjälp av Aspose.Cells?**  
-   Ja, du kan skapa och uppdatera namngivna områden programmatiskt.
-   
-5. **Var kan jag hitta fler resurser om Aspose.Cells för .NET?**  
-   Besök [Aspose-dokumentation](https://reference.aspose.com/cells/net/) eller deras supportforum för omfattande guider och stöd från communityn.
+**Vad är ett namngivet område i Excel?**  
+Ett namngivet område är ett användardefinierat namn för en cell eller grupp av celler, vilket gör det enklare att referera till det i formler och skript.
+
+**Kan jag använda Aspose.Cells med .NET Core-applikationer?**  
+Ja, Aspose.Cells stöder .NET Core/.NET 5+ applikationer sömlöst.
+
+**Hur hanterar jag stora Excel-filer med Aspose.Cells?**  
+Använd effektiva datahanteringsmetoder, som att minimera minnesanvändning och optimera läsning/skrivning av filer.
+
+**Är det möjligt att ändra egenskaperna för ett namngivet område med hjälp av Aspose.Cells?**  
+Ja, du kan skapa och uppdatera namngivna områden programmatiskt.
+
+**Var kan jag hitta fler resurser om Aspose.Cells för .NET?**  
+Besök [Aspose-dokumentation](https://reference.aspose.com/cells/net/) eller deras supportforum för omfattande guider och stöd från communityn.
 
 ## Resurser
 

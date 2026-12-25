@@ -177,20 +177,20 @@ En este tutorial, exploramos cómo usar Aspose.Cells para Java eficazmente para 
 
 ## Sección de preguntas frecuentes
 
-1. **¿Para qué se utiliza Aspose.Cells para Java?**  
-   Es una biblioteca para crear, editar y convertir archivos Excel mediante programación en aplicaciones Java.
+**¿Para qué se utiliza Aspose.Cells para Java?**  
+Es una biblioteca para crear, editar y convertir archivos Excel mediante programación en aplicaciones Java.
 
-2. **¿Cómo agrego diferentes formas a una hoja de cálculo de Excel usando Aspose.Cells?**  
-   Utilice métodos como `addTextBox()`, `addChart()`, o `addPicture()` en la colección de formas de la hoja de trabajo.
+**¿Cómo agrego diferentes formas a una hoja de cálculo de Excel usando Aspose.Cells?**  
+Utilice métodos como `addTextBox()`, `addChart()`, o `addPicture()` en la colección de formas de la hoja de trabajo.
 
-3. **¿Puedo manejar archivos grandes de Excel con Aspose.Cells?**  
-   Sí, pero para un rendimiento óptimo, administre la memoria de manera efectiva y considere procesarla en fragmentos.
+**¿Puedo manejar archivos grandes de Excel con Aspose.Cells?**  
+Sí, pero para un rendimiento óptimo, administre la memoria de manera efectiva y considere procesarla en fragmentos.
 
-4. **¿Hay soporte disponible si encuentro problemas con Aspose.Cells?**  
-   ¡Por supuesto! Visita el [Foros de Aspose](https://forum.aspose.com/c/cells/9) Para obtener ayuda de la comunidad o comunicarse con su equipo de soporte.
+**¿Hay soporte disponible si encuentro problemas con Aspose.Cells?**  
+¡Por supuesto! Visita el [Foros de Aspose](https://forum.aspose.com/c/cells/9) Para obtener ayuda de la comunidad o comunicarse con su equipo de soporte.
 
-5. **¿Cuáles son algunos usos comunes de Aspose.Cells en aplicaciones empresariales?**  
-   A menudo se utiliza para la generación de informes, análisis de datos e integraciones de sistemas que requieren manipulación de archivos Excel.
+**¿Cuáles son algunos usos comunes de Aspose.Cells en aplicaciones empresariales?**  
+A menudo se utiliza para la generación de informes, análisis de datos e integraciones de sistemas que requieren manipulación de archivos Excel.
 
 ## Recursos
 - [Documentación de Aspose.Cells](https://reference.aspose.com/cells/java/)

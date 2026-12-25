@@ -178,20 +178,20 @@ De volgende stappen omvatten het verkennen van geavanceerdere functies zoals voo
 
 ## FAQ-sectie
 
-1. **Hoe installeer ik Aspose.Cells?**
-   - Gebruik NuGet Package Manager of .NET CLI zoals beschreven in het installatiegedeelte.
-   
-2. **Kan ik Aspose.Cells gebruiken zonder licentie?**
-   - Ja, maar met beperkingen. Neem een tijdelijke of commerciële licentie voor volledige functionaliteit.
+**Hoe installeer ik Aspose.Cells?**  
+Gebruik NuGet Package Manager of .NET CLI zoals beschreven in het installatiegedeelte.
 
-3. **Welke grafiektypen worden ondersteund door Aspose.Cells?**
-   - Verschillende typen, waaronder kolom, lijn, cirkel en meer.
+**Kan ik Aspose.Cells gebruiken zonder licentie?**  
+Ja, maar met beperkingen. Neem een tijdelijke of commerciële licentie voor volledige functionaliteit.
 
-4. **Hoe verander ik het reekstype in een grafiek?**
-   - Wijzig de `Type` eigenschap van een NSeries-object zoals gedemonstreerd.
+**Welke grafiektypen worden ondersteund door Aspose.Cells?**  
+Verschillende typen, waaronder kolom, lijn, cirkel en meer.
 
-5. **Waar kan ik documentatie voor Aspose.Cells vinden?**
-   - Bezoek [Aspose-documentatie](https://reference.aspose.com/cells/net/) voor gedetailleerde handleidingen en voorbeelden.
+**Hoe verander ik het reekstype in een grafiek?**  
+Wijzig de `Type` eigenschap van een NSeries-object zoals gedemonstreerd.
+
+**Waar kan ik documentatie voor Aspose.Cells vinden?**  
+Bezoek [Aspose-documentatie](https://reference.aspose.com/cells/net/) voor gedetailleerde handleidingen en voorbeelden.
 
 ## Bronnen
 

@@ -149,20 +149,20 @@ Padroneggiando la creazione di cartelle di lavoro e l'unione di intervalli con *
 
 ## Sezione FAQ
 
-1. **Come faccio a installare Aspose.Cells per .NET?**  
-   Utilizzare NuGet CLI o Package Manager Console come mostrato sopra.
+**Come faccio a installare Aspose.Cells per .NET?**  
+Utilizzare NuGet CLI o Package Manager Console come mostrato sopra.
 
-2. **Posso unire più intervalli contemporaneamente?**  
-   Sì, creando separati `Range` oggetti per ogni sezione che desideri unire.
+**Posso unire più intervalli contemporaneamente?**  
+Sì, creando separati `Range` oggetti per ogni sezione che desideri unire.
 
-3. **Cosa succede se la directory specificata non esiste?**  
-   L'operazione di salvataggio non andrà a buon fine. Assicurarsi che il percorso della directory sia corretto e accessibile.
+**Cosa succede se la directory specificata non esiste?**  
+L'operazione di salvataggio non andrà a buon fine. Assicurarsi che il percorso della directory sia corretto e accessibile.
 
-4. **C'è un limite al numero di celle che posso unire?**  
-   Aspose.Cells supporta intervalli ampi, ma le prestazioni possono variare in base alle risorse del sistema.
+**C'è un limite al numero di celle che posso unire?**  
+Aspose.Cells supporta intervalli ampi, ma le prestazioni possono variare in base alle risorse del sistema.
 
-5. **Come faccio ad applicare la formattazione alle celle unite?**  
-   Utilizzo `Style` oggetti disponibili in Aspose.Cells per la personalizzazione dopo l'unione.
+**Come faccio ad applicare la formattazione alle celle unite?**  
+Utilizzo `Style` oggetti disponibili in Aspose.Cells per la personalizzazione dopo l'unione.
 
 ## Risorse
 

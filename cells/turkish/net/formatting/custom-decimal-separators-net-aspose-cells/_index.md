@@ -123,16 +123,20 @@ Aspose.Cells for .NET kullanarak ondalık ve grup ayırıcılarını özelleşti
 
 ## SSS Bölümü
 
-1. **Çalışma kitabını oluşturduktan sonra ayırıcıları değiştirebilir miyim?**
-   - Evet, dosyayı kaydetmeden önce ayarlar istediğiniz zaman değiştirilebilir.
-2. **Ondalık ve grup ayırıcıları için hangi formatlar destekleniyor?**
-   - Nokta, virgül ve boşluk gibi en yaygın karakterler bölgesel gereksinimlere bağlı olarak desteklenir.
-3. **Büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**
-   - Gerekirse Aspose.Cells'in bellek optimizasyon özelliklerini kullanın ve verileri parçalar halinde işleyin.
-4. **Geliştirme amaçlı geçici lisans kullanmanın herhangi bir sınırlaması var mıdır?**
-   - Geçici lisanslar tüm özelliklere erişime izin verir ancak 30 gün sonra sona erer; sürekli kullanım için yenileme veya satın alma gereklidir.
-5. **Bu çözümü diğer .NET uygulamalarıyla entegre edebilir miyim?**
-   - Kesinlikle, Aspose.Cells herhangi bir .NET tabanlı uygulamaya kusursuz bir şekilde entegre olur.
+**Çalışma kitabını oluşturduktan sonra ayırıcıları değiştirebilir miyim?**  
+Evet, dosyayı kaydetmeden önce ayarlar istediğiniz zaman değiştirilebilir.
+
+**Ondalık ve grup ayırıcıları için hangi formatlar destekleniyor?**  
+Nokta, virgül ve boşluk gibi en yaygın karakterler bölgesel gereksinimlere bağlı olarak desteklenir.
+
+**Büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**  
+Gerekirse Aspose.Cells'in bellek optimizasyon özelliklerini kullanın ve verileri parçalar halinde işleyin.
+
+**Geliştirme amaçlı geçici lisans kullanmanın herhangi bir sınırlaması var mıdır?**  
+Geçici lisanslar tüm özelliklere erişime izin verir ancak 30 gün sonra sona erer; sürekli kullanım için yenileme veya satın alma gereklidir.
+
+**Bu çözümü diğer .NET uygulamalarıyla entegre edebilir miyim?**  
+Kesinlikle, Aspose.Cells herhangi bir .NET tabanlı uygulamaya kusursuz bir şekilde entegre olur.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/)

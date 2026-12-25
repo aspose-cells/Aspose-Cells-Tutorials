@@ -146,20 +146,20 @@ Készen állsz kipróbálni az Aspose.Cells teljes potenciálját? Kezdd el a me
 
 ## GYIK szekció
 
-1. **Hogyan szerezhetek Aspose.Cells licencet?**
-   - Látogatás [Az Aspose vásárlási oldala](https://purchase.aspose.com/buy) licencelési lehetőségekért.
-   
-2. **Használhatom az Aspose.Cells-t licenc nélkül?**
-   - Igen, de korlátokkal. Érdemes lehet egy ingyenes próbaverzióval kezdeni.
+**Hogyan szerezhetek Aspose.Cells licencet?**  
+Látogatás [Az Aspose vásárlási oldala](https://purchase.aspose.com/buy) licencelési lehetőségekért.
 
-3. **Mi van, ha a renderelt PNG-m üres?**
-   - Biztosítsa `opts.setOutputBlankPageWhenNothingToPrint(true);` értékre van állítva a konfigurációban.
+**Használhatom az Aspose.Cells-t licenc nélkül?**  
+Igen, de korlátokkal. Érdemes lehet egy ingyenes próbaverzióval kezdeni.
 
-4. **Hogyan oldhatom meg a könyvtár verziójával kapcsolatos problémákat?**
-   - Ellenőrizd, hogy a helyes Aspose.Cells verzió van-e megadva a projekt függőségkezelőjében (Maven/Gradle).
+**Mi van, ha a renderelt PNG-m üres?**  
+Biztosítsa `opts.setOutputBlankPageWhenNothingToPrint(true);` értékre van állítva a konfigurációban.
 
-5. **Vannak teljesítménynövelő tippek nagyméretű Excel fájlokhoz?**
-   - Optimalizáljon a munkalapok egyenkénti feldolgozásával és a memória hatékony kezelésével.
+**Hogyan oldhatom meg a könyvtár verziójával kapcsolatos problémákat?**  
+Ellenőrizd, hogy a helyes Aspose.Cells verzió van-e megadva a projekt függőségkezelőjében (Maven/Gradle).
+
+**Vannak teljesítménynövelő tippek nagyméretű Excel fájlokhoz?**  
+Optimalizáljon a munkalapok egyenkénti feldolgozásával és a memória hatékony kezelésével.
 
 ## Erőforrás
 

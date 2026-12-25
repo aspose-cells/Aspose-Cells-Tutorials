@@ -137,16 +137,21 @@ Considere explorar otras funciones como la manipulación de gráficos o el cálc
 **Llamada a la acción:** ¡Pruebe implementar esta solución en su próximo proyecto y vea cómo mejora su flujo de trabajo!
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.Cells?**
-   - Una potente biblioteca Java para administrar archivos Excel, que ofrece funciones como leer, escribir y modificar hojas de cálculo.
-2. **¿Puedo utilizar Aspose.Cells con otros formatos de archivo además de XLSB?**
-   - Sí, admite varios formatos de Excel, incluidos XLSX, CSV, etc.
-3. **¿Cuál es la diferencia entre SaveFormat.AUTO y otros formatos de guardado?**
-   - SaveFormat.AUTO determina automáticamente el mejor formato a utilizar al guardar un libro en función de su tipo de archivo original.
-4. **¿Cómo manejo conjuntos de datos grandes en Aspose.Cells?**
-   - Divida el conjunto de datos en fragmentos más pequeños u optimice la configuración de memoria de Java para obtener un mejor rendimiento.
-5. **¿Existe algún costo asociado con el uso de Aspose.Cells?**
-   - Si bien hay una prueba gratuita, para continuar usándola es necesario comprar una licencia u obtener una temporal para fines de evaluación.
+
+**¿Qué es Aspose.Cells?**  
+Una potente biblioteca Java para administrar archivos Excel, que ofrece funciones como leer, escribir y modificar hojas de cálculo.
+
+**¿Puedo utilizar Aspose.Cells con otros formatos de archivo además de XLSB?**  
+Sí, admite varios formatos de Excel, incluidos XLSX, CSV, etc.
+
+**¿Cuál es la diferencia entre SaveFormat.AUTO y otros formatos de guardado?**  
+SaveFormat.AUTO determina automáticamente el mejor formato a utilizar al guardar un libro en función de su tipo de archivo original.
+
+**¿Cómo manejo conjuntos de datos grandes en Aspose.Cells?**  
+Divida el conjunto de datos en fragmentos más pequeños u optimice la configuración de memoria de Java para obtener un mejor rendimiento.
+
+**¿Existe algún costo asociado con el uso de Aspose.Cells?**  
+Si bien hay una prueba gratuita, para continuar usándola es necesario comprar una licencia u obtener una temporal para fines de evaluación.
 
 ## Recursos
 - [Documentación de Aspose.Cells](https://reference.aspose.com/cells/java/)

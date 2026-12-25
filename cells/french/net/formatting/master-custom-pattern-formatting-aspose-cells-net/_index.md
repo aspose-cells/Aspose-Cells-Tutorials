@@ -143,20 +143,20 @@ Envisagez d’expérimenter d’autres formats, d’explorer les options d’int
 
 ## Section FAQ (H2)
 
-1. **Comment appliquer différents formats personnalisés ?**
-   - Utiliser des codes de format spécifiques dans `st.Custom` conformément à la documentation de formatage Excel.
+**Comment appliquer différents formats personnalisés ?**  
+Utiliser des codes de format spécifiques dans `st.Custom` conformément à la documentation de formatage Excel.
 
-2. **Puis-je manipuler plusieurs feuilles de calcul à la fois ?**
-   - Oui, itérer sur le `Worksheets` collection et appliquer les modifications à chaque feuille individuellement.
+**Puis-je manipuler plusieurs feuilles de calcul à la fois ?**  
+Oui, itérer sur le `Worksheets` collection et appliquer les modifications à chaque feuille individuellement.
 
-3. **Que faire si mon motif personnalisé n'apparaît pas correctement ?**
-   - Vérifiez votre code pour détecter les erreurs de syntaxe et assurez-vous que vous utilisez des codes de format valides.
+**Que faire si mon motif personnalisé n'apparaît pas correctement ?**  
+Vérifiez votre code pour détecter les erreurs de syntaxe et assurez-vous que vous utilisez des codes de format valides.
 
-4. **Aspose.Cells est-il compatible avec toutes les versions d'Excel ?**
-   - Oui, il prend en charge une large gamme de formats de fichiers Excel, notamment XLS, XLSX, etc.
+**Aspose.Cells est-il compatible avec toutes les versions d'Excel ?**  
+Oui, il prend en charge une large gamme de formats de fichiers Excel, notamment XLS, XLSX, etc.
 
-5. **Comment gérer efficacement de grands ensembles de données ?**
-   - Utilisez des techniques de traitement de flux et optimisez l’utilisation de la mémoire en libérant rapidement les objets inutilisés.
+**Comment gérer efficacement de grands ensembles de données ?**  
+Utilisez des techniques de traitement de flux et optimisez l’utilisation de la mémoire en libérant rapidement les objets inutilisés.
 
 ## Ressources
 - [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/)

@@ -136,20 +136,20 @@ Pronti a portare il vostro stile Excel a un livello superiore? Implementate ques
 
 ## Sezione FAQ
 
-1. **Posso utilizzare Aspose.Cells senza acquistare una licenza?**  
-   Sì, puoi iniziare con una prova gratuita o richiedere una licenza temporanea a scopo di valutazione.
-   
-2. **In che modo il riutilizzo degli stili influisce sulle prestazioni dei file?**  
-   Il riutilizzo degli stili riduce la ridondanza e migliora i tempi di caricamento riducendo al minimo l'utilizzo delle risorse.
+**Posso utilizzare Aspose.Cells senza acquistare una licenza?**  
+Sì, puoi iniziare con una prova gratuita o richiedere una licenza temporanea a scopo di valutazione.
 
-3. **Quali sono alcuni problemi comuni quando si applicano gli stili?**  
-   Assicurare i riferimenti di cella corretti e verificare che `Style` l'oggetto sia configurato correttamente prima dell'applicazione.
+**In che modo il riutilizzo degli stili influisce sulle prestazioni dei file?**  
+Il riutilizzo degli stili riduce la ridondanza e migliora i tempi di caricamento riducendo al minimo l'utilizzo delle risorse.
 
-4. **Posso applicare stili a più fogli di lavoro contemporaneamente?**  
-   Sì, è possibile scorrere ogni foglio di lavoro e applicare gli stili secondo necessità per garantire la coerenza tra i documenti.
+**Quali sono alcuni problemi comuni quando si applicano gli stili?**  
+Assicurare i riferimenti di cella corretti e verificare che `Style` l'oggetto sia configurato correttamente prima dell'applicazione.
 
-5. **È possibile ripristinare gli stili applicati?**  
-   È possibile rimuovere o sovrascrivere gli stili applicando nuove configurazioni alle celle desiderate.
+**Posso applicare stili a più fogli di lavoro contemporaneamente?**  
+Sì, è possibile scorrere ogni foglio di lavoro e applicare gli stili secondo necessità per garantire la coerenza tra i documenti.
+
+**È possibile ripristinare gli stili applicati?**  
+È possibile rimuovere o sovrascrivere gli stili applicando nuove configurazioni alle celle desiderate.
 
 ## Risorse
 

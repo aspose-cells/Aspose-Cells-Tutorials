@@ -178,16 +178,20 @@ public class InitializeWorkbook {
 
 ## 常見問題部分
 
-1. **Aspose.Cells for Java 用於什麼？**
-   - 它是一個用於管理 Excel 文件的強大庫，包括以程式設計方式建立、修改和提取資料。
-2. **如何處理工作簿中的大型 XML 資料集？**
-   - 考慮將資料集分解成更小的部分或最佳化模式以提高效能。
-3. **新增後我可以修改現有的 XML 部分嗎？**
-   - 是的，您可以根據需要使用它們的唯一 ID 來檢索和更新它們。
-4. **Aspose.Cells Java 有哪些常見問題？**
-   - 試用期間的授權限制、大型資料集的記憶體管理以及版本相容性。
-5. **如果我遇到問題，如何獲得支援？**
-   - 訪問 [Aspose 支援論壇](https://forum.aspose.com/c/cells/9) 尋求 Aspose 專家和社區成員的協助。
+**Aspose.Cells for Java 用於什麼？**  
+它是一個用於管理 Excel 文件的強大庫，包括以程式設計方式建立、修改和提取資料。
+
+**如何處理工作簿中的大型 XML 資料集？**  
+考慮將資料集分解成更小的部分或最佳化模式以提高效能。
+
+**新增後我可以修改現有的 XML 部分嗎？**  
+是的，您可以根據需要使用它們的唯一 ID 來檢索和更新它們。
+
+**Aspose.Cells Java 有哪些常見問題？**  
+試用期間的授權限制、大型資料集的記憶體管理以及版本相容性。
+
+**如果我遇到問題，如何獲得支援？**  
+訪問 [Aspose 支援論壇](https://forum.aspose.com/c/cells/9) 尋求 Aspose 專家和社區成員的協助。
 
 ## 資源
 - **文件**：綜合指南和 API 參考 [Aspose.Cells文檔](https://reference.aspose.com/cells/java/)

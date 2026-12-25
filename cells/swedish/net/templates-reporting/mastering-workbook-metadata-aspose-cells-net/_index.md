@@ -146,20 +146,20 @@ Redo att dyka djupare? Kolla in [Aspose.Cells-dokumentation](https://reference.a
 
 ## FAQ-sektion
 
-1. **Vad är metadata i Excel-filer?**
-   - Metadata innehåller information om en Excel-fil, till exempel författaruppgifter, skapandedatum och anpassade egenskaper som lagts till för specifika ändamål.
+**Vad är metadata i Excel-filer?**  
+Metadata innehåller information om en Excel-fil, till exempel författaruppgifter, skapandedatum och anpassade egenskaper som lagts till för specifika ändamål.
 
-2. **Hur lägger jag till en tillfällig licens till Aspose.Cells?**
-   - Besök [sida för tillfällig licens](https://purchase.aspose.com/temporary-license/) för att begära en. Följ instruktionerna som finns där.
+**Hur lägger jag till en tillfällig licens till Aspose.Cells?**  
+Besök [sida för tillfällig licens](https://purchase.aspose.com/temporary-license/) för att begära en. Följ instruktionerna som finns där.
 
-3. **Kan jag använda Aspose.Cells med .NET Core-projekt?**
-   - Ja, Aspose.Cells är kompatibelt med både .NET Framework- och .NET Core-applikationer.
+**Kan jag använda Aspose.Cells med .NET Core-projekt?**  
+Ja, Aspose.Cells är kompatibelt med både .NET Framework- och .NET Core-applikationer.
 
-4. **Vilka är vanliga problem när man ställer in metadata?**
-   - Se till att dina filsökvägar är korrekta och att du har nödvändig behörighet att läsa/skriva filer på dessa platser.
+**Vilka är vanliga problem när man ställer in metadata?**  
+Se till att dina filsökvägar är korrekta och att du har nödvändig behörighet att läsa/skriva filer på dessa platser.
 
-5. **Hur kan jag ta bort anpassade dokumentegenskaper?**
-   - Använda `meta.CustomDocumentProperties.Remove("PropertyName")` för att ta bort specifika egenskaper.
+**Hur kan jag ta bort anpassade dokumentegenskaper?**  
+Använda `meta.CustomDocumentProperties.Remove("PropertyName")` för att ta bort specifika egenskaper.
 
 ## Resurser
 

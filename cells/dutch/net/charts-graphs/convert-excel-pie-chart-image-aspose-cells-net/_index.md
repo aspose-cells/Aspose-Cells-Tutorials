@@ -108,16 +108,21 @@ Je hebt nu geleerd hoe je cirkeldiagrammen van Excel-bestanden naar afbeeldingen
 **Volgende stappen**: Probeer deze oplossing te integreren in uw bestaande projecten of probeer geavanceerdere grafiekmanipulatietechnieken met Aspose.Cells.
 
 ## FAQ-sectie
-1. **Welk afbeeldingformaat is het beste qua kwaliteit?**
-   - EMF levert hoogwaardige vectorafbeeldingen die geschikt zijn voor afdrukdoeleinden.
-2. **Kan ik ook andere grafieken dan cirkeldiagrammen converteren?**
-   - Ja, Aspose.Cells ondersteunt verschillende grafiektypen, waaronder staaf-, lijn- en vlakdiagrammen.
-3. **Hoe kan ik grote Excel-bestanden efficiënt verwerken?**
-   - Optimaliseer de prestaties door alleen de noodzakelijke gegevens te verwerken en efficiënte geheugenbeheertechnieken te gebruiken.
-4. **Wat moet ik doen als er fouten optreden met bestandspaden?**
-   - Controleer nogmaals of de directoryrechten en het pad in uw code correct zijn.
-5. **Is Aspose.Cells compatibel met alle .NET-versies?**
-   - Het ondersteunt verschillende .NET-frameworks; controleer de compatibiliteit op de [Aspose-website](https://reference.aspose.com/cells/net/).
+
+**Welk afbeeldingformaat is het beste qua kwaliteit?**  
+EMF levert hoogwaardige vectorafbeeldingen die geschikt zijn voor afdrukdoeleinden.
+
+**Kan ik ook andere grafieken dan cirkeldiagrammen converteren?**  
+Ja, Aspose.Cells ondersteunt verschillende grafiektypen, waaronder staaf-, lijn- en vlakdiagrammen.
+
+**Hoe kan ik grote Excel-bestanden efficiënt verwerken?**  
+Optimaliseer de prestaties door alleen de noodzakelijke gegevens te verwerken en efficiënte geheugenbeheertechnieken te gebruiken.
+
+**Wat moet ik doen als er fouten optreden met bestandspaden?**  
+Controleer nogmaals of de directoryrechten en het pad in uw code correct zijn.
+
+**Is Aspose.Cells compatibel met alle .NET-versies?**  
+Het ondersteunt verschillende .NET-frameworks; controleer de compatibiliteit op de [Aspose-website](https://reference.aspose.com/cells/net/).
 
 ## Bronnen
 - **Documentatie**: [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/)

@@ -163,20 +163,21 @@ Siguiendo esta guía, ha aprendido a configurar directorios para administrar arc
 ¡Pruebe implementar estas soluciones en su próximo proyecto y vea la diferencia que hacen!
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.Cells para .NET?**
-   - Una biblioteca que le permite trabajar con archivos de Excel de forma programada y ofrece funciones como creación, manipulación y estilo de libros de trabajo.
 
-2. **¿Cómo instalo Aspose.Cells en mi proyecto?**
-   - Utilice la CLI de .NET o el Administrador de paquetes con `dotnet add package Aspose.Cells` o `PM> NuGet\Install-Package Aspose.Cells`.
+**¿Qué es Aspose.Cells para .NET?**  
+Una biblioteca que le permite trabajar con archivos de Excel de forma programada y ofrece funciones como creación, manipulación y estilo de libros de trabajo.
 
-3. **¿Puedo aplicar estilo a filas o columnas enteras?**
-   - Sí, puede aplicar estilos a filas y columnas enteras utilizando los métodos proporcionados por Aspose.Cells.
+**¿Cómo instalo Aspose.Cells en mi proyecto?**  
+Utilice la CLI de .NET o el Administrador de paquetes con `dotnet add package Aspose.Cells` o `PM> NuGet\Install-Package Aspose.Cells`.
 
-4. **¿Cuáles son algunos problemas comunes al guardar libros de trabajo?**
-   - Asegúrese de que los directorios existan antes de intentar guardar archivos y gestione las excepciones relacionadas con los permisos de archivos.
+**¿Puedo aplicar estilo a filas o columnas enteras?**  
+Sí, puede aplicar estilos a filas y columnas enteras utilizando los métodos proporcionados por Aspose.Cells.
 
-5. **¿Cómo optimizo el rendimiento con archivos grandes de Excel?**
-   - Utilice prácticas que hagan un uso eficiente de la memoria, como transmitir datos en lugar de cargar archivos completos en la memoria.
+**¿Cuáles son algunos problemas comunes al guardar libros de trabajo?**  
+Asegúrese de que los directorios existan antes de intentar guardar archivos y gestione las excepciones relacionadas con los permisos de archivos.
+
+**¿Cómo optimizo el rendimiento con archivos grandes de Excel?**  
+Utilice prácticas que hagan un uso eficiente de la memoria, como transmitir datos en lugar de cargar archivos completos en la memoria.
 
 ## Recursos
 - [Documentación de Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

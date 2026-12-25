@@ -194,20 +194,20 @@ Bu özelleştirmeleri projelerinizde uygulamayı deneyin ve veri sunumunuzu ne k
 
 ## SSS Bölümü (H2)
 
-1. **Java için Aspose.Cells'i nasıl yüklerim?**
-   - Yukarıda belirtildiği gibi Maven veya Gradle bağımlılıklarını kullanın.
-   
-2. **Aynı anda birden fazla rengi özelleştirebilir miyim?**
-   - Evet, birden fazla özel renk eklemek için dizinler arasında dolaşın.
+**Java için Aspose.Cells'i nasıl yüklerim?**  
+Yukarıda belirtildiği gibi Maven veya Gradle bağımlılıklarını kullanın.
 
-3. **Belirtilen indeks zaten doluysa ne olur?**
-   - Mevcut bir dizini seçin veya mevcut renkleri kullanarak kaldırın `removePaletteColor`.
+**Aynı anda birden fazla rengi özelleştirebilir miyim?**  
+Evet, birden fazla özel renk eklemek için dizinler arasında dolaşın.
 
-4. **Aspose.Cells diğer Java IDE'leriyle uyumlu mudur?**
-   - IntelliJ IDEA ve Eclipse gibi popüler IDE'lerle uyumludur.
-   
-5. **Hücrelere erişirken oluşan hataları nasıl halledebilirim?**
-   - İstisnaları zarif bir şekilde yönetmek için try-catch bloklarını kullanın.
+**Belirtilen indeks zaten doluysa ne olur?**  
+Mevcut bir dizini seçin veya mevcut renkleri kullanarak kaldırın `removePaletteColor`.
+
+**Aspose.Cells diğer Java IDE'leriyle uyumlu mudur?**  
+IntelliJ IDEA ve Eclipse gibi popüler IDE'lerle uyumludur.
+
+**Hücrelere erişirken oluşan hataları nasıl halledebilirim?**  
+İstisnaları zarif bir şekilde yönetmek için try-catch bloklarını kullanın.
 
 ## Kaynaklar
 

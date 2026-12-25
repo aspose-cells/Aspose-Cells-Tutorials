@@ -154,20 +154,20 @@ Consider trying out this solution to see how it can streamline your Excel-to-HTM
 
 ## FAQ Section
 
-1. **How do I install Aspose.Cells in a non-Maven/Gradle project?**
-   - Download the JAR from the [Aspose.Cells download page](https://releases.aspose.com/cells/java/) and add it to your classpath.
+**How do I install Aspose.Cells in a non-Maven/Gradle project?**  
+Download the JAR from the [Aspose.Cells download page](https://releases.aspose.com/cells/java/) and add it to your classpath.
 
-2. **Can I customize more than just the tab name when exporting to HTML?**
-   - Yes, `HtmlSaveOptions` offers numerous customization options such as encoding, image export formats, and CSS styling controls.
+**Can I customize more than just the tab name when exporting to HTML?**  
+Yes, `HtmlSaveOptions` offers numerous customization options such as encoding, image export formats, and CSS styling controls.
 
-3. **What if my Excel file has multiple sheets?**
-   - The current setup focuses on single-sheet files; however, you can iterate through each sheet in a multi-sheet workbook for similar operations.
+**What if my Excel file has multiple sheets?**  
+The current setup focuses on single-sheet files; however, you can iterate through each sheet in a multi-sheet workbook for similar operations.
 
-4. **Is there any limit to the size of the Excel file I can export?**
-   - Aspose.Cells efficiently handles large files, but performance may vary based on system resources and specific configurations.
+**Is there any limit to the size of the Excel file I can export?**  
+Aspose.Cells efficiently handles large files, but performance may vary based on system resources and specific configurations.
 
-5. **Where can I find additional examples or support if needed?**
-   - Explore more [here](https://reference.aspose.com/cells/java/) in their documentation and participate in community discussions on the [Aspose Forum](https://forum.aspose.com/c/cells/9).
+**Where can I find additional examples or support if needed?**  
+Explore more [here](https://reference.aspose.com/cells/java/) in their documentation and participate in community discussions on the [Aspose Forum](https://forum.aspose.com/c/cells/9).
 
 ## Resources
 

@@ -181,20 +181,20 @@ workbook.save(outDir + "/databar.xlsx", SaveFormat.XLSX);
 
 ## 常見問題部分
 
-1. **如何為不同類型的專案安裝 Aspose.Cells？**
-   - 請參閱 Maven/Gradle 設定指南並根據您的建置工具進行調整。
+**如何為不同類型的專案安裝 Aspose.Cells？**  
+請參閱 Maven/Gradle 設定指南並根據您的建置工具進行調整。
 
-2. **我可以將資料條匯出為 PNG 以外的格式嗎？**
-   - 是的，修改 `ImageOrPrintOptions` 使用其他支援的影像類型，如 JPEG 或 BMP。
+**我可以將資料條匯出為 PNG 以外的格式嗎？**  
+是的，修改 `ImageOrPrintOptions` 使用其他支援的影像類型，如 JPEG 或 BMP。
 
-3. **如果 Aspose.Cells 太貴，還有什麼替代方案？**
-   - 考慮使用 Apache POI 等開源函式庫來滿足基本的 Excel 操作需求。
+**如果 Aspose.Cells 太貴，還有什麼替代方案？**  
+考慮使用 Apache POI 等開源函式庫來滿足基本的 Excel 操作需求。
 
-4. **如何解決資料欄可見性問題？**
-   - 確保為條件格式指定的儲存格範圍正確對齊並包含數值。
+**如何解決資料欄可見性問題？**  
+確保為條件格式指定的儲存格範圍正確對齊並包含數值。
 
-5. **我可以套用多種類型的條件格式嗎？**
-   - 當然，Aspose.Cells 支援在同一個單元格或範圍內堆疊不同的格式。
+**我可以套用多種類型的條件格式嗎？**  
+當然，Aspose.Cells 支援在同一個單元格或範圍內堆疊不同的格式。
 
 ## 資源
 

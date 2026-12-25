@@ -128,20 +128,21 @@ Erwägen Sie zur weiteren Erkundung die Integration dieser Funktionalität in gr
 **Nächste Schritte**Experimentieren Sie mit verschiedenen visuellen Effekten in Ihren Excel-Dateien und sehen Sie, wie Aspose.Cells Ihren Arbeitsablauf optimieren kann.
 
 ## FAQ-Bereich
-1. **Wie richte ich Aspose.Cells für Java ein?**
-   - Verwenden Sie Maven- oder Gradle-Abhängigkeiten, wie oben gezeigt, und stellen Sie sicher, dass Sie die richtige Umgebungseinrichtung haben.
-   
-2. **Kann ich mit Aspose.Cells neben Leuchten auch andere visuelle Effekte in Excel-Dateien lesen?**
-   - Ja, Aspose.Cells unterstützt verschiedene Formeffekte wie Schatten, Reflexion usw.
 
-3. **Was ist, wenn meine Excel-Datei keine Formen mit Leuchteffekt enthält?**
-   - Der Code löst keinen Fehler aus, er findet einfach keine Eigenschaften zum Lesen.
+**Wie richte ich Aspose.Cells für Java ein?**  
+Verwenden Sie Maven- oder Gradle-Abhängigkeiten, wie oben gezeigt, und stellen Sie sicher, dass Sie die richtige Umgebungseinrichtung haben.
 
-4. **Wie gehe ich effizient mit großen Excel-Dateien um?**
-   - Nutzen Sie die Speicheroptimierungsfunktionen von Aspose.Cells und erwägen Sie, die Arbeitsmappe nach Möglichkeit in kleineren Segmenten zu verarbeiten.
+**Kann ich mit Aspose.Cells neben Leuchten auch andere visuelle Effekte in Excel-Dateien lesen?**  
+Ja, Aspose.Cells unterstützt verschiedene Formeffekte wie Schatten, Reflexion usw.
 
-5. **Wo bekomme ich Hilfe, wenn ich Probleme mit Aspose.Cells habe?**
-   - Besuchen Sie die [Aspose Support Forum](https://forum.aspose.com/c/cells/9) um Anleitungen von Community-Experten und Aspose-Mitarbeitern zu erhalten.
+**Was ist, wenn meine Excel-Datei keine Formen mit Leuchteffekt enthält?**  
+Der Code löst keinen Fehler aus, er findet einfach keine Eigenschaften zum Lesen.
+
+**Wie gehe ich effizient mit großen Excel-Dateien um?**  
+Nutzen Sie die Speicheroptimierungsfunktionen von Aspose.Cells und erwägen Sie, die Arbeitsmappe nach Möglichkeit in kleineren Segmenten zu verarbeiten.
+
+**Wo bekomme ich Hilfe, wenn ich Probleme mit Aspose.Cells habe?**  
+Besuchen Sie die [Aspose Support Forum](https://forum.aspose.com/c/cells/9) um Anleitungen von Community-Experten und Aspose-Mitarbeitern zu erhalten.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose.Cells Java-Dokumentation](https://reference.aspose.com/cells/java/)

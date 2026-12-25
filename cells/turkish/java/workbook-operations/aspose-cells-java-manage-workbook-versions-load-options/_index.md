@@ -146,16 +146,21 @@ Bu eğitimde, Java için Aspose.Cells kullanarak çalışma kitabı sürümlerin
 Sonraki adımlar arasında farklı yapılandırmaları denemek veya bu özellikleri daha büyük projelere entegre etmek yer alır. [Aspose belgeleri](https://reference.aspose.com/cells/java/) Daha gelişmiş yetenekler için.
 
 ## SSS Bölümü
-1. **Aspose.Cells lisansımın geçerli olup olmadığını nasıl kontrol edebilirim?**
-   - Lisans dosya yolunuzun doğru şekilde ayarlandığından emin olun ve çağırın `license.setLicense()` doğrulamak için.
-2. **Farklı filtrelere sahip birden fazla çalışma kitabını aynı anda yükleyebilir miyim?**
-   - Evet, ayrı yapılandır `LoadOptions` Her çalışma kitabı için gerektiği gibi örnekler.
-3. **Çalışma kitabı kaydedilemezse ne yapmalıyım?**
-   - Çıktı dizininizdeki dosya izinlerini doğrulayın ve yeterli disk alanı olduğundan emin olun.
-4. **Yükleme sırasında yorumlar veya çalışma sayfaları gibi diğer öğeleri nasıl hariç tutabilirim?**
-   - Şunlar gibi ek filtreler kullanın: `LoadDataFilterOptions.COMMENTS` içinde `LoadFilter`.
-5. **Sürüm yönetimi için Aspose.Cells kullanmanın faydaları nelerdir?**
-   - Farklı ortamlarda uyumluluğun sağlanmasını ve takibi kolaylaştırır.
+
+**Aspose.Cells lisansımın geçerli olup olmadığını nasıl kontrol edebilirim?**  
+Lisans dosya yolunuzun doğru şekilde ayarlandığından emin olun ve çağırın `license.setLicense()` doğrulamak için.
+
+**Farklı filtrelere sahip birden fazla çalışma kitabını aynı anda yükleyebilir miyim?**  
+Evet, ayrı yapılandır `LoadOptions` Her çalışma kitabı için gerektiği gibi örnekler.
+
+**Çalışma kitabı kaydedilemezse ne yapmalıyım?**  
+Çıktı dizininizdeki dosya izinlerini doğrulayın ve yeterli disk alanı olduğundan emin olun.
+
+**Yükleme sırasında yorumlar veya çalışma sayfaları gibi diğer öğeleri nasıl hariç tutabilirim?**  
+Şunlar gibi ek filtreler kullanın: `LoadDataFilterOptions.COMMENTS` içinde `LoadFilter`.
+
+**Sürüm yönetimi için Aspose.Cells kullanmanın faydaları nelerdir?**  
+Farklı ortamlarda uyumluluğun sağlanmasını ve takibi kolaylaştırır.
 
 ## Kaynaklar
 - [Aspose Hücreleri Belgeleri](https://reference.aspose.com/cells/java/)

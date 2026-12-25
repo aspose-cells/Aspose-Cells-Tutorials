@@ -167,16 +167,21 @@ Langkah selanjutnya termasuk mengeksplorasi fitur Aspose.Cells yang lebih canggi
 **Siap untuk mencoba menerapkan teknik ini?** Kunjungi [Aspose dokumentáció](https://reference.aspose.com/cells/java/) untuk membaca lebih lanjut dan mengunduh perpustakaan dari mereka [hivatalos oldal](https://releases.aspose.com/cells/java/).
 
 ## GYIK szekció
-1. **Untuk apa Aspose.Cells for Java digunakan?**
-   - Ini adalah pustaka yang hebat untuk membuat, memodifikasi, dan mengonversi file Excel dalam aplikasi Java.
-2. **Használhatom az Aspose.Cells-t licenc vásárlása nélkül?**
-   - Ya, Anda dapat menggunakannya dengan fungsionalitas terbatas menggunakan uji coba gratis atau lisensi sementara.
-3. **Bagaimana cara menerapkan gaya ke beberapa sel sekaligus?**
-   - Gunakan objek loop atau rentang untuk menerapkan gaya secara efisien di seluruh rentang sel.
-4. **Apakah ada dukungan untuk format file lain selain Excel?**
-   - Aspose.Cells mendukung berbagai format seperti CSV, ODS, dan banyak lagi.
-5. **Apa manfaat menggabungkan sel dalam file Excel?**
-   - Penggabungan meningkatkan keterbacaan dengan menggabungkan informasi ke dalam sel tunggal, ideal untuk tajuk atau bidang data gabungan.
+
+**Untuk apa Aspose.Cells for Java digunakan?**  
+Ini adalah pustaka yang hebat untuk membuat, memodifikasi, dan mengonversi file Excel dalam aplikasi Java.
+
+**Használhatom az Aspose.Cells-t licenc vásárlása nélkül?**  
+Ya, Anda dapat menggunakannya dengan fungsionalitas terbatas menggunakan uji coba gratis atau lisensi sementara.
+
+**Bagaimana cara menerapkan gaya ke beberapa sel sekaligus?**  
+Gunakan objek loop atau rentang untuk menerapkan gaya secara efisien di seluruh rentang sel.
+
+**Apakah ada dukungan untuk format file lain selain Excel?**  
+Aspose.Cells mendukung berbagai format seperti CSV, ODS, dan banyak lagi.
+
+**Apa manfaat menggabungkan sel dalam file Excel?**  
+Penggabungan meningkatkan keterbacaan dengan menggabungkan informasi ke dalam sel tunggal, ideal untuk tajuk atau bidang data gabungan.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/java/)

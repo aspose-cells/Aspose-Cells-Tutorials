@@ -142,16 +142,21 @@ U hebt nu geleerd hoe u Excel-grafieken kunt laden, openen en analyseren met beh
 Ontdek meer door Aspose.Cells te integreren met andere systemen of door dieper in de uitgebreide functies te duiken. Experimenteer met verschillende soorten grafieken en datasets om te zien welke inzichten u kunt ontdekken!
 
 ## FAQ-sectie
-1. **Kan ik Aspose.Cells gebruiken zonder licentie?**
-   - Ja, maar het werkt in de evaluatiemodus met bepaalde beperkingen.
-2. **Hoe ga ik om met grote Excel-bestanden?**
-   - Gebruik efficiënte patronen voor gegevenstoegang en overweeg optimalisatie van geheugengebruik.
-3. **Is Aspose.Cells compatibel met alle versies van .NET?**
-   - Het ondersteunt meerdere .NET Frameworks; controleer de compatibiliteit op de officiële website.
-4. **Kan ik grafiekstijlen manipuleren met Aspose.Cells?**
-   - Ja, u kunt de grafiekstijlen uitgebreid aanpassen via API-methoden.
-5. **Waar kan ik meer voorbeelden en documentatie vinden?**
-   - Bezoek [Aspose's documentatie](https://reference.aspose.com/cells/net/) voor gedetailleerde handleidingen en codevoorbeelden.
+
+**Kan ik Aspose.Cells gebruiken zonder licentie?**  
+Ja, maar het werkt in de evaluatiemodus met bepaalde beperkingen.
+
+**Hoe ga ik om met grote Excel-bestanden?**  
+Gebruik efficiënte patronen voor gegevenstoegang en overweeg optimalisatie van geheugengebruik.
+
+**Is Aspose.Cells compatibel met alle versies van .NET?**  
+Het ondersteunt meerdere .NET Frameworks; controleer de compatibiliteit op de officiële website.
+
+**Kan ik grafiekstijlen manipuleren met Aspose.Cells?**  
+Ja, u kunt de grafiekstijlen uitgebreid aanpassen via API-methoden.
+
+**Waar kan ik meer voorbeelden en documentatie vinden?**  
+Bezoek [Aspose's documentatie](https://reference.aspose.com/cells/net/) voor gedetailleerde handleidingen en codevoorbeelden.
 
 ## Bronnen
 - **Documentatie**: [Aspose.Cells .NET-referentie](https://reference.aspose.com/cells/net/)

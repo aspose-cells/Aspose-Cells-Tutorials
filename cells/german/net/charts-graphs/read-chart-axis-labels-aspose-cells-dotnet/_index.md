@@ -137,16 +137,20 @@ Um die Funktionen von Aspose.Cells noch weiter zu erforschen, können Sie sich m
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Cells für .NET?**
-   - Eine Bibliothek zur programmgesteuerten Bearbeitung von Excel-Dateien in .NET-Anwendungen.
-2. **Wie verarbeite ich große Excel-Dateien mit Aspose.Cells?**
-   - Verarbeiten Sie Daten in Blöcken und stellen Sie sicher, dass effiziente Speicherverwaltungsverfahren befolgt werden.
-3. **Kann ich Aspose.Cells ohne Lizenz für die Produktion verwenden?**
-   - Für die kommerzielle Nutzung nach Ablauf der Testphase ist eine temporäre oder kostenpflichtige Lizenz erforderlich.
-4. **Was ist, wenn mein Diagrammindex nicht existiert?**
-   - Stellen Sie sicher, dass Ihr Code vor dem Zugriff darauf prüft, ob das Diagramm vorhanden ist, um Laufzeitfehler zu vermeiden.
-5. **Wie kann ich Achsenbeschriftungen weiter anpassen?**
-   - Durchsuchen Sie die Aspose.Cells-Dokumentation nach Methoden, die eine detaillierte Anpassung von Diagrammelementen ermöglichen.
+**Was ist Aspose.Cells für .NET?**  
+Eine Bibliothek zur programmgesteuerten Bearbeitung von Excel-Dateien in .NET-Anwendungen.
+
+**Wie verarbeite ich große Excel-Dateien mit Aspose.Cells?**  
+Verarbeiten Sie Daten in Blöcken und stellen Sie sicher, dass effiziente Speicherverwaltungsverfahren befolgt werden.
+
+**Kann ich Aspose.Cells ohne Lizenz für die Produktion verwenden?**  
+Für die kommerzielle Nutzung nach Ablauf der Testphase ist eine temporäre oder kostenpflichtige Lizenz erforderlich.
+
+**Was ist, wenn mein Diagrammindex nicht existiert?**  
+Stellen Sie sicher, dass Ihr Code vor dem Zugriff darauf prüft, ob das Diagramm vorhanden ist, um Laufzeitfehler zu vermeiden.
+
+**Wie kann ich Achsenbeschriftungen weiter anpassen?**  
+Durchsuchen Sie die Aspose.Cells-Dokumentation nach Methoden, die eine detaillierte Anpassung von Diagrammelementen ermöglichen.
 
 ## Ressourcen
 - [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/)

@@ -142,16 +142,21 @@ Bây giờ bạn đã học cách tải, truy cập và phân tích biểu đồ
 Khám phá thêm bằng cách tích hợp Aspose.Cells với các hệ thống khác hoặc tìm hiểu sâu hơn về bộ tính năng mở rộng của nó. Thử nghiệm với các loại biểu đồ và tập dữ liệu khác nhau để xem bạn có thể khám phá ra những thông tin chi tiết nào!
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể sử dụng Aspose.Cells mà không cần giấy phép không?**
-   - Có, nhưng nó hoạt động ở chế độ đánh giá với một số hạn chế nhất định.
-2. **Tôi phải xử lý các tệp Excel lớn như thế nào?**
-   - Sử dụng các mô hình truy cập dữ liệu hiệu quả và cân nhắc tối ưu hóa việc sử dụng bộ nhớ.
-3. **Aspose.Cells có tương thích với tất cả các phiên bản .NET không?**
-   - Nó hỗ trợ nhiều .NET Framework; kiểm tra khả năng tương thích trên trang web chính thức.
-4. **Tôi có thể thao tác các kiểu biểu đồ bằng Aspose.Cells không?**
-   - Có, bạn có thể tùy chỉnh nhiều kiểu biểu đồ thông qua phương pháp API.
-5. **Tôi có thể tìm thêm ví dụ và tài liệu ở đâu?**
-   - Thăm nom [Tài liệu của Aspose](https://reference.aspose.com/cells/net/) để biết hướng dẫn chi tiết và mẫu mã.
+
+**Tôi có thể sử dụng Aspose.Cells mà không cần giấy phép không?**  
+Có, nhưng nó hoạt động ở chế độ đánh giá với một số hạn chế nhất định.
+
+**Tôi phải xử lý các tệp Excel lớn như thế nào?**  
+Sử dụng các mô hình truy cập dữ liệu hiệu quả và cân nhắc tối ưu hóa việc sử dụng bộ nhớ.
+
+**Aspose.Cells có tương thích với tất cả các phiên bản .NET không?**  
+Nó hỗ trợ nhiều .NET Framework; kiểm tra khả năng tương thích trên trang web chính thức.
+
+**Tôi có thể thao tác các kiểu biểu đồ bằng Aspose.Cells không?**  
+Có, bạn có thể tùy chỉnh nhiều kiểu biểu đồ thông qua phương pháp API.
+
+**Tôi có thể tìm thêm ví dụ và tài liệu ở đâu?**  
+Thăm nom [Tài liệu của Aspose](https://reference.aspose.com/cells/net/) để biết hướng dẫn chi tiết và mẫu mã.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu tham khảo Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

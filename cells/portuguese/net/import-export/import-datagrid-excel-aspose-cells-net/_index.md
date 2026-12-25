@@ -153,20 +153,20 @@ Para explorar mais o que o Aspose.Cells pode oferecer, considere experimentar su
 
 ## Seção de perguntas frequentes
 
-1. **Como posso garantir a compatibilidade entre projetos Java e .NET?**
-   - Use bibliotecas multiplataforma, como Aspose.Cells para .NET, que oferecem suporte à integração entre ambientes.
-   
-2. **Posso exportar tipos de dados complexos para o Excel?**
-   - Sim, o Aspose.Cells suporta vários tipos de dados e estruturas complexas.
+**Como posso garantir a compatibilidade entre projetos Java e .NET?**  
+Use bibliotecas multiplataforma, como Aspose.Cells para .NET, que oferecem suporte à integração entre ambientes.
 
-3. **E se minha DataTable tiver mais de 1000 linhas?**
-   - Considere usar o processamento em lote para gerenciar grandes conjuntos de dados de forma eficaz.
+**Posso exportar tipos de dados complexos para o Excel?**  
+Sim, o Aspose.Cells suporta vários tipos de dados e estruturas complexas.
 
-4. **Existe uma maneira de personalizar o formato de saída do Excel?**
-   - Com certeza! Você pode estilizar células, adicionar fórmulas e criar gráficos no Aspose.Cells.
+**E se minha DataTable tiver mais de 1000 linhas?**  
+Considere usar o processamento em lote para gerenciar grandes conjuntos de dados de forma eficaz.
 
-5. **Como lidar com exceções durante a exportação de dados?**
-   - Implemente blocos try-catch em seu código para gerenciar erros com elegância.
+**Existe uma maneira de personalizar o formato de saída do Excel?**  
+Com certeza! Você pode estilizar células, adicionar fórmulas e criar gráficos no Aspose.Cells.
+
+**Como lidar com exceções durante a exportação de dados?**  
+Implemente blocos try-catch em seu código para gerenciar erros com elegância.
 
 ## Recursos
 

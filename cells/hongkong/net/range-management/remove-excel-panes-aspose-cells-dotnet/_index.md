@@ -146,16 +146,20 @@ book.Save(dataDir + "output.xls");
 
 ## 常見問題部分
 
-1. **如何安裝 Aspose.Cells for .NET？**
-   - 使用 .NET CLI 指令 `dotnet add package Aspose.Cells` 或使用 `Install-Package Aspose。Cells`.
-2. **我可以一次從多個工作表中刪除窗格嗎？**
-   - 是的，使用循環遍歷每個工作表 `Workbook.Worksheets` 並申請 `RemoveSplit()` 對每個人。
-3. **如果我的 Excel 檔案受密碼保護怎麼辦？**
-   - 載入工作簿時需要提供密碼： `new Workbook("path", new LoadOptions { Password = "yourpassword" });`。
-4. **如何使用 Aspose.Cells 有效處理大型資料集？**
-   - 透過管理記憶體使用、批次資料和最小化文件操作來優化您的程式碼。
-5. **有沒有辦法自動刪除多個檔案中的窗格？**
-   - 是的，在 C# 應用程式中實作一個循環，遍歷 Excel 檔案目錄，應用 `RemoveSplit()` 方法。
+**如何安裝 Aspose.Cells for .NET？**  
+使用 .NET CLI 指令 `dotnet add package Aspose.Cells` 或使用 `Install-Package Aspose。Cells`.
+
+**我可以一次從多個工作表中刪除窗格嗎？**  
+是的，使用循環遍歷每個工作表 `Workbook.Worksheets` 並申請 `RemoveSplit()` 對每個人。
+
+**如果我的 Excel 檔案受密碼保護怎麼辦？**  
+載入工作簿時需要提供密碼： `new Workbook("path", new LoadOptions { Password = "yourpassword" });`。
+
+**如何使用 Aspose.Cells 有效處理大型資料集？**  
+透過管理記憶體使用、批次資料和最小化文件操作來優化您的程式碼。
+
+**有沒有辦法自動刪除多個檔案中的窗格？**  
+是的，在 C# 應用程式中實作一個循環，遍歷 Excel 檔案目錄，應用 `RemoveSplit()` 方法。
 
 ## 資源
 - [Aspose.Cells文檔](https://reference.aspose.com/cells/net/)

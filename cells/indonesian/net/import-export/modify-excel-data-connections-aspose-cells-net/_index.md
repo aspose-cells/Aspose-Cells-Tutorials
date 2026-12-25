@@ -144,16 +144,20 @@ Anda kini telah menguasai cara memodifikasi koneksi data Excel menggunakan Aspos
 
 ## GYIK szekció
 
-1. **Bagaimana cara menangani beberapa koneksi data?**
-   - Akses mereka menggunakan indeks, seperti `workbook.DataConnections[1]`, dan ulangi semua koneksi jika perlu.
-2. **Bisakah saya mengubah tipe sumber data secara dinamis?**
-   - Ya, dengan menyesuaikan properti seperti `ConnectionInfo` berdasarkan logika aplikasi Anda.
-3. **Apa yang terjadi jika koneksi data gagal diperbarui?**
-   - Pastikan jalur dan izin sudah benar; catat semua pengecualian untuk pemecahan masalah.
-4. **Apakah mungkin untuk mengotomatiskan modifikasi ini dalam proses batch?**
-   - Tentu saja, integrasikan kode ini ke dalam skrip batch atau tugas terjadwal untuk pembaruan otomatis.
-5. **Bagaimana cara men-debug masalah dengan Aspose.Cells?**
-   - Gunakan pencatatan secara luas dan rujuk ke [Aspose fórumok](https://forum.aspose.com/c/cells/9) közösségi támogatásért.
+**Bagaimana cara menangani beberapa koneksi data?**  
+Akses mereka menggunakan indeks, seperti `workbook.DataConnections[1]`, dan ulangi semua koneksi jika perlu.
+
+**Bisakah saya mengubah tipe sumber data secara dinamis?**  
+Ya, dengan menyesuaikan properti seperti `ConnectionInfo` berdasarkan logika aplikasi Anda.
+
+**Apa yang terjadi jika koneksi data gagal diperbarui?**  
+Pastikan jalur dan izin sudah benar; catat semua pengecualian untuk pemecahan masalah.
+
+**Apakah mungkin untuk mengotomatiskan modifikasi ini dalam proses batch?**  
+Tentu saja, integrasikan kode ini ke dalam skrip batch atau tugas terjadwal untuk pembaruan otomatis.
+
+**Bagaimana cara men-debug masalah dengan Aspose.Cells?**  
+Gunakan pencatatan secara luas dan rujuk ke [Aspose fórumok](https://forum.aspose.com/c/cells/9) közösségi támogatásért.
 
 ## Erőforrás
 

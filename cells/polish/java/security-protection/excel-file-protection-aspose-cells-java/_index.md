@@ -156,16 +156,20 @@ Poznaj bardziej zaawansowane funkcje, takie jak manipulacja wykresami lub dynami
 
 ## Sekcja FAQ
 
-1. **Jakie jest główne zastosowanie ochrony arkusza kalkulacyjnego w programie Excel?**
-   - Ochrona arkusza kalkulacyjnego zapobiega nieautoryzowanym zmianom, gwarantując integralność danych.
-2. **Jak mogę wydajnie obsługiwać duże pliki Excela za pomocą Aspose.Cells?**
-   - Przetwarzaj dane w łatwych do zarządzania blokach i wykorzystuj wielowątkowość w celu uzyskania lepszej wydajności.
-3. **Czy mogę dostosować siłę hasła podczas zabezpieczania arkusza kalkulacyjnego?**
-   - Tak, silne hasła dodatkowo zwiększają bezpieczeństwo.
-4. **Co powinienem zrobić, jeśli podczas zapisywania pliku Excel wystąpią błędy?**
-   - Upewnij się, że katalog wyjściowy jest poprawny i dostępny. Potwierdź, że Aspose.Cells obsługuje żądany format zapisu dla Twojej wersji programu Excel.
-5. **Czy istnieje ograniczenie liczby arkuszy, które mogę chronić w skoroszycie?**
-   - Nie, w razie potrzeby możesz zastosować ustawienia ochrony osobno dla każdego arkusza kalkulacyjnego.
+**Jakie jest główne zastosowanie ochrony arkusza kalkulacyjnego w programie Excel?**  
+Ochrona arkusza kalkulacyjnego zapobiega nieautoryzowanym zmianom, gwarantując integralność danych.
+
+**Jak mogę wydajnie obsługiwać duże pliki Excela za pomocą Aspose.Cells?**  
+Przetwarzaj dane w łatwych do zarządzania blokach i wykorzystuj wielowątkowość w celu uzyskania lepszej wydajności.
+
+**Czy mogę dostosować siłę hasła podczas zabezpieczania arkusza kalkulacyjnego?**  
+Tak, silne hasła dodatkowo zwiększają bezpieczeństwo.
+
+**Co powinienem zrobić, jeśli podczas zapisywania pliku Excel wystąpią błędy?**  
+Upewnij się, że katalog wyjściowy jest poprawny i dostępny. Potwierdź, że Aspose.Cells obsługuje żądany format zapisu dla Twojej wersji programu Excel.
+
+**Czy istnieje ograniczenie liczby arkuszy, które mogę chronić w skoroszycie?**  
+Nie, w razie potrzeby możesz zastosować ustawienia ochrony osobno dla każdego arkusza kalkulacyjnego.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells Java](https://reference.aspose.com/cells/java/)

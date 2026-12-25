@@ -160,20 +160,21 @@ Aspose.Cells for .NET을 통합하면 Excel에서 텍스트 상자를 쉽게 만
 **행동 촉구**: 이러한 솔루션을 여러분의 프로젝트에 구현해 보고 Aspose.Cells를 통해 Excel의 향상된 기능을 경험해 보세요!
 
 ## FAQ 섹션(H2)
-1. **.NET용 Aspose.Cells를 어떻게 설치하나요?**
-   - 위에 표시된 대로 .NET CLI나 패키지 관리자를 사용하여 프로젝트에 추가하세요.
 
-2. **Aspose.Cells를 사용하여 텍스트 상자 글꼴을 사용자 정의할 수 있나요?**
-   - 네, 색상, 크기, 스타일 등의 글꼴 속성을 프로그래밍 방식으로 설정할 수 있습니다.
+**.NET용 Aspose.Cells를 어떻게 설치하나요?**  
+위에 표시된 대로 .NET CLI나 패키지 관리자를 사용하여 프로젝트에 추가하세요.
 
-3. **Aspose.Cells의 PlacementType은 무엇인가요?**
-   - FREE_FLOATING이나 MOVE_AND_SIZE와 같이 워크시트에 대해 텍스트 상자가 어떻게 동작하는지 정의합니다.
+**Aspose.Cells를 사용하여 텍스트 상자 글꼴을 사용자 정의할 수 있나요?**  
+네, 색상, 크기, 스타일 등의 글꼴 속성을 프로그래밍 방식으로 설정할 수 있습니다.
 
-4. **텍스트 상자에 하이퍼링크를 추가하려면 어떻게 해야 하나요?**
-   - 사용 `addHyperlink` 원하는 URL을 사용하여 TextBox 개체에 대한 메서드를 호출합니다.
+**Aspose.Cells의 PlacementType은 무엇인가요?**  
+FREE_FLOATING이나 MOVE_AND_SIZE와 같이 워크시트에 대해 텍스트 상자가 어떻게 동작하는지 정의합니다.
 
-5. **.NET에서 Aspose.Cells를 사용하는 더 많은 예는 어디에서 볼 수 있나요?**
-   - 방문하세요 [Aspose 문서](https://reference.aspose.com/cells/net/) 다양한 튜토리얼과 API 참조를 살펴보세요.
+**텍스트 상자에 하이퍼링크를 추가하려면 어떻게 해야 하나요?**  
+사용 `addHyperlink` 원하는 URL을 사용하여 TextBox 개체에 대한 메서드를 호출합니다.
+
+**.NET에서 Aspose.Cells를 사용하는 더 많은 예는 어디에서 볼 수 있나요?**  
+방문하세요 [Aspose 문서](https://reference.aspose.com/cells/net/) 다양한 튜토리얼과 API 참조를 살펴보세요.
 
 ## 자원
 - **선적 서류 비치**: [Aspose.Cells 문서](https://reference.aspose.com/cells/net/)

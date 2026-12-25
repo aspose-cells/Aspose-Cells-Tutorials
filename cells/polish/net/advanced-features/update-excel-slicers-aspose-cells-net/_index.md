@@ -178,16 +178,20 @@ Aby lepiej poznać funkcje Aspose.Cells lub zagłębić się w jego możliwości
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Cells?**
-   - Aspose.Cells for .NET to biblioteka umożliwiająca programistom programową pracę z plikami Excela.
-2. **Jak zainstalować Aspose.Cells w moim projekcie?**
-   - Można go dodać za pomocą interfejsu wiersza poleceń .NET CLI lub Menedżera pakietów NuGet, jak pokazano wcześniej.
-3. **Czy mogę używać Aspose.Cells za darmo?**
-   - Tak, możesz pobrać wersję próbną, aby przetestować jej funkcje przed zakupem licencji.
-4. **Czym są fragmentatory w programie Excel?**
-   - Fragmentatory zapewniają interaktywne elementy sterujące filtrowaniem, które ułatwiają filtrowanie danych w tabelach przestawnych i wykresach.
-5. **Czy mogę liczyć na pomoc, jeśli wystąpią jakieś problemy?**
-   - Tak, Aspose oferuje wsparcie poprzez swoje [forum](https://forum.aspose.com/c/cells/9).
+**Czym jest Aspose.Cells?**  
+Aspose.Cells for .NET to biblioteka umożliwiająca programistom programową pracę z plikami Excela.
+
+**Jak zainstalować Aspose.Cells w moim projekcie?**  
+Można go dodać za pomocą interfejsu wiersza poleceń .NET CLI lub Menedżera pakietów NuGet, jak pokazano wcześniej.
+
+**Czy mogę używać Aspose.Cells za darmo?**  
+Tak, możesz pobrać wersję próbną, aby przetestować jej funkcje przed zakupem licencji.
+
+**Czym są fragmentatory w programie Excel?**  
+Fragmentatory zapewniają interaktywne elementy sterujące filtrowaniem, które ułatwiają filtrowanie danych w tabelach przestawnych i wykresach.
+
+**Czy mogę liczyć na pomoc, jeśli wystąpią jakieś problemy?**  
+Tak, Aspose oferuje wsparcie poprzez swoje [forum](https://forum.aspose.com/c/cells/9).
 
 ## Zasoby
 

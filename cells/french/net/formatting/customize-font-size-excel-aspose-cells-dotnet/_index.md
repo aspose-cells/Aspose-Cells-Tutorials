@@ -106,16 +106,22 @@ Prochaines étapes :
 - Expérimentez d'autres options de style comme la couleur, le gras ou les polices italiques
 Prêt à aller plus loin ? Essayez d'implémenter ces solutions dans vos projets dès aujourd'hui !
 ## Section FAQ (H2)
-1. **Comment puis-je modifier les styles de police en plus de la taille ?**
-   - Utiliser `style.Font.Bold`, `style.Font.Italic` pour les styles gras et italiques.
-2. **Que se passe-t-il si la création du répertoire échoue ?**
-   - Vérifiez les autorisations de fichiers ou les problèmes d’espace disque.
-3. **Aspose.Cells peut-il gérer efficacement les fichiers Excel volumineux ?**
-   - Oui, il est optimisé pour gérer des feuilles de calcul complexes avec des performances élevées.
-4. **Existe-t-il un support pour d’autres langages de programmation en plus de C# ?**
-   - Aspose.Cells prend en charge divers langages compatibles .NET et dispose également de bibliothèques pour Java, Python, etc.
-5. **Comment appliquer des styles à plusieurs cellules à la fois ?**
-   - Utilisez une sélection en boucle ou en plage pour appliquer des styles sur plusieurs cellules simultanément.
+
+**Comment puis-je modifier les styles de police en plus de la taille ?**  
+Utiliser `style.Font.Bold`, `style.Font.Italic` pour les styles gras et italiques.
+
+**Que se passe-t-il si la création du répertoire échoue ?**  
+Vérifiez les autorisations de fichiers ou les problèmes d’espace disque.
+
+**Aspose.Cells peut-il gérer efficacement les fichiers Excel volumineux ?**  
+Oui, il est optimisé pour gérer des feuilles de calcul complexes avec des performances élevées.
+
+**Existe-t-il un support pour d’autres langages de programmation en plus de C# ?**  
+Aspose.Cells prend en charge divers langages compatibles .NET et dispose également de bibliothèques pour Java, Python, etc.
+
+**Comment appliquer des styles à plusieurs cellules à la fois ?**  
+Utilisez une sélection en boucle ou en plage pour appliquer des styles sur plusieurs cellules simultanément.
+
 ## Ressources
 - [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/)
 - [Télécharger Aspose.Cells](https://releases.aspose.com/cells/net/)

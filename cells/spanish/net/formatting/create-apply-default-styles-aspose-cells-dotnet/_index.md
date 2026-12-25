@@ -150,20 +150,20 @@ Los próximos pasos incluyen explorar funciones más avanzadas de Aspose.Cells, 
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo puedo aplicar estilos solo a celdas específicas?**
-   - Puedes utilizar `StyleFlag` para especificar qué atributos de estilo se deben aplicar al establecer el estilo de una celda.
+**¿Cómo puedo aplicar estilos solo a celdas específicas?**  
+Puedes utilizar `StyleFlag` para especificar qué atributos de estilo se deben aplicar al establecer el estilo de una celda.
 
-2. **¿Puedo cambiar la fuente predeterminada usando Aspose.Cells?**
-   - Sí, puedes personalizar las fuentes modificando la `Font` propiedad dentro de un objeto de estilo.
+**¿Puedo cambiar la fuente predeterminada usando Aspose.Cells?**  
+Sí, puedes personalizar las fuentes modificando la `Font` propiedad dentro de un objeto de estilo.
 
-3. **¿Qué pasa si mis estilos no se aplican después de guardarlos?**
-   - Asegúrese de que el libro de trabajo se guarde después de aplicar todos los cambios y estilos.
+**¿Qué pasa si mis estilos no se aplican después de guardarlos?**  
+Asegúrese de que el libro de trabajo se guarde después de aplicar todos los cambios y estilos.
 
-4. **¿Cómo maneja Aspose.Cells archivos grandes de Excel?**
-   - Administra los recursos de manera eficiente, pero considere usar la transmisión para conjuntos de datos muy grandes para optimizar el rendimiento.
+**¿Cómo maneja Aspose.Cells archivos grandes de Excel?**  
+Administra los recursos de manera eficiente, pero considere usar la transmisión para conjuntos de datos muy grandes para optimizar el rendimiento.
 
-5. **¿Es posible crear estilos condicionales con Aspose.Cells?**
-   - Sí, puedes utilizar el `ConditionalFormatting` Función para aplicar estilos según condiciones específicas.
+**¿Es posible crear estilos condicionales con Aspose.Cells?**  
+Sí, puedes utilizar el `ConditionalFormatting` Función para aplicar estilos según condiciones específicas.
 
 ## Recursos
 

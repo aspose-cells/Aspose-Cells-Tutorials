@@ -172,20 +172,20 @@ Most már rendelkezik azokkal az eszközökkel, amelyekkel automatizálhatja az 
 
 ## GYIK szekció
 
-1. **Hogyan telepítsem az Aspose.Cells-t?**
-   - Használja a fent megadott .NET CLI vagy Package Manager parancsokat.
+**Hogyan telepítsem az Aspose.Cells-t?**  
+Használja a fent megadott .NET CLI vagy Package Manager parancsokat.
 
-2. **Használhatom az Aspose.Cells-t kereskedelmi célokra licenc nélkül?**
-   - Az ingyenes próbaidőszakon túli kereskedelmi célú felhasználáshoz ideiglenes licenc szükséges.
+**Használhatom az Aspose.Cells-t kereskedelmi célokra licenc nélkül?**  
+Az ingyenes próbaidőszakon túli kereskedelmi célú felhasználáshoz ideiglenes licenc szükséges.
 
-3. **Milyen gyakori problémák merülhetnek fel a munkafüzetek betöltésével kapcsolatban?**
-   - Győződjön meg arról, hogy a fájlelérési utak helyesek és elérhetők az alkalmazás környezetéből.
+**Milyen gyakori problémák merülhetnek fel a munkafüzetek betöltésével kapcsolatban?**  
+Győződjön meg arról, hogy a fájlelérési utak helyesek és elérhetők az alkalmazás környezetéből.
 
-4. **Hogyan menthetem el a feltételes formázás eredményeit képként?**
-   - Használd a `ConditionalFormattingIcon` osztály ikonkészletek kinyeréséhez és mentéséhez.
+**Hogyan menthetem el a feltételes formázás eredményeit képként?**  
+Használd a `ConditionalFormattingIcon` osztály ikonkészletek kinyeréséhez és mentéséhez.
 
-5. **Hol találom az Aspose.Cells további fejlett funkcióit?**
-   - Fedezze fel a [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/) részletes útmutatókért és példákért.
+**Hol találom az Aspose.Cells további fejlett funkcióit?**  
+Fedezze fel a [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/) részletes útmutatókért és példákért.
 
 ## Erőforrás
 

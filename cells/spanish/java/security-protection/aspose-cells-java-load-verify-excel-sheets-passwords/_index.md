@@ -133,16 +133,21 @@ Siguiendo esta guía, ha aprendido a cargar un libro de Excel, acceder a hojas e
 **Próximos pasos:** Explora las funciones adicionales que ofrece Aspose.Cells para optimizar la funcionalidad de tu aplicación. ¡Prueba a implementar esta solución en un proyecto hoy mismo!
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.Cells para Java?**
-   Una potente biblioteca que permite a los desarrolladores trabajar con archivos de Excel mediante programación sin necesidad de tener instalado Microsoft Office.
-2. **¿Cómo puedo manejar archivos grandes de Excel de manera eficiente?**
-   Utilice métodos como `Workbook.setMemorySetting()` para administrar eficazmente el uso de la memoria cuando se trabaja con archivos grandes.
-3. **¿Puede Aspose.Cells ejecutarse en cualquier plataforma Java?**
-   Sí, es compatible con todas las principales plataformas Java, incluidas JDK 8 y superiores.
-4. **¿Cuáles son los beneficios de verificar las contraseñas de las hojas de trabajo mediante programación?**
-   Mejora la seguridad de los datos al garantizar que sólo el acceso autorizado a las hojas protegidas.
-5. **¿Cómo integro Aspose.Cells con otros sistemas?**
-   Utilice su amplia API para conectarse con bases de datos o servicios web para obtener soluciones integrales de gestión de datos.
+
+**¿Qué es Aspose.Cells para Java?**  
+Una potente biblioteca que permite a los desarrolladores trabajar con archivos de Excel mediante programación sin necesidad de tener instalado Microsoft Office.
+
+**¿Cómo puedo manejar archivos grandes de Excel de manera eficiente?**  
+Utilice métodos como `Workbook.setMemorySetting()` para administrar eficazmente el uso de la memoria cuando se trabaja con archivos grandes.
+
+**¿Puede Aspose.Cells ejecutarse en cualquier plataforma Java?**  
+Sí, es compatible con todas las principales plataformas Java, incluidas JDK 8 y superiores.
+
+**¿Cuáles son los beneficios de verificar las contraseñas de las hojas de trabajo mediante programación?**  
+Mejora la seguridad de los datos al garantizar que sólo el acceso autorizado a las hojas protegidas.
+
+**¿Cómo integro Aspose.Cells con otros sistemas?**  
+Utilice su amplia API para conectarse con bases de datos o servicios web para obtener soluciones integrales de gestión de datos.
 
 ## Recursos
 - **Documentación:** [Referencia de Java de Aspose.Cells](https://reference.aspose.com/cells/java/)

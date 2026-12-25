@@ -177,20 +177,20 @@ Bạn đã học cách xuất một phạm vi ô dưới dạng hình ảnh bằ
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để cài đặt Aspose.Cells cho Java?**
-   - Thêm sự phụ thuộc thông qua Maven hoặc Gradle như được trình bày trong hướng dẫn này.
+**Làm thế nào để cài đặt Aspose.Cells cho Java?**  
+Thêm sự phụ thuộc thông qua Maven hoặc Gradle như được trình bày trong hướng dẫn này.
 
-2. **Tôi có thể xuất sang định dạng khác ngoài JPEG không?**
-   - Có, sửa đổi `setImageType()` với các định dạng như PNG hoặc BMP được Aspose.Cells hỗ trợ.
+**Tôi có thể xuất sang định dạng khác ngoài JPEG không?**  
+Có, sửa đổi `setImageType()` với các định dạng như PNG hoặc BMP được Aspose.Cells hỗ trợ.
 
-3. **Nếu vùng in của tôi không khớp với kích thước hình ảnh thì sao?**
-   - Đảm bảo phạm vi và biên độ bạn chỉ định là chính xác; điều chỉnh khi cần thiết để có kết quả mong muốn.
+**Nếu vùng in của tôi không khớp với kích thước hình ảnh thì sao?**  
+Đảm bảo phạm vi và biên độ bạn chỉ định là chính xác; điều chỉnh khi cần thiết để có kết quả mong muốn.
 
-4. **Làm thế nào để tôi có được giấy phép dùng thử miễn phí?**
-   - Thăm nom [Dùng thử miễn phí Aspose](https://releases.aspose.com/cells/java/) để bắt đầu với quyền truy cập không giới hạn.
+**Làm thế nào để tôi có được giấy phép dùng thử miễn phí?**  
+Thăm nom [Dùng thử miễn phí Aspose](https://releases.aspose.com/cells/java/) để bắt đầu với quyền truy cập không giới hạn.
 
-5. **Tôi có thể tìm thêm tài liệu về các tính năng của Aspose.Cells ở đâu?**
-   - Khám phá toàn diện [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/java/).
+**Tôi có thể tìm thêm tài liệu về các tính năng của Aspose.Cells ở đâu?**  
+Khám phá toàn diện [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/java/).
 
 ## Tài nguyên
 

@@ -143,16 +143,21 @@ Khi làm việc với Aspose.Cells cho .NET, hãy cân nhắc các mẹo sau đ�
 Hãy thử triển khai các kỹ thuật này trong một dự án nhỏ để củng cố hiểu biết của bạn. Thử nghiệm với các tệp Excel khác nhau để khám phá đầy đủ các tùy chọn kiểu dáng có sẵn thông qua Aspose.Cells cho .NET.
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể trích xuất dữ liệu chủ đề từ nhiều bảng tính cùng một lúc không?**
-   - Có, bạn có thể lặp lại một tập hợp các đối tượng sổ làm việc và áp dụng logic trích xuất tương tự.
-2. **Nếu tập tin của tôi không có chủ đề nào được áp dụng thì sao?**
-   - Mã này sẽ chỉ ra việc thiếu thông tin chủ đề bằng cách đưa ra các thông báo mặc định như "Chủ đề chưa xác định Màu nền".
-3. **Aspose.Cells for .NET có tương thích với mọi phiên bản tệp Excel không?**
-   - Có, nó hỗ trợ nhiều định dạng Excel bao gồm XLSX và XLSB.
-4. **Tôi phải xử lý lỗi như thế nào trong quá trình trích xuất chủ đề?**
-   - Triển khai các khối try-catch xung quanh mã của bạn để quản lý các ngoại lệ một cách khéo léo.
-5. **Tôi có thể tìm thêm thông tin về Aspose.Cells cho .NET ở đâu?**
-   - Kiểm tra tài liệu chính thức: [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/).
+
+**Tôi có thể trích xuất dữ liệu chủ đề từ nhiều bảng tính cùng một lúc không?**  
+Có, bạn có thể lặp lại một tập hợp các đối tượng sổ làm việc và áp dụng logic trích xuất tương tự.
+
+**Nếu tập tin của tôi không có chủ đề nào được áp dụng thì sao?**  
+Mã này sẽ chỉ ra việc thiếu thông tin chủ đề bằng cách đưa ra các thông báo mặc định như "Chủ đề chưa xác định Màu nền".
+
+**Aspose.Cells for .NET có tương thích với mọi phiên bản tệp Excel không?**  
+Có, nó hỗ trợ nhiều định dạng Excel bao gồm XLSX và XLSB.
+
+**Tôi phải xử lý lỗi như thế nào trong quá trình trích xuất chủ đề?**  
+Triển khai các khối try-catch xung quanh mã của bạn để quản lý các ngoại lệ một cách khéo léo.
+
+**Tôi có thể tìm thêm thông tin về Aspose.Cells cho .NET ở đâu?**  
+Kiểm tra tài liệu chính thức: [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/).
 
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/)

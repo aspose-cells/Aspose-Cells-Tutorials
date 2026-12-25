@@ -146,20 +146,20 @@ Prêt à l'essayer ? Ces étapes peuvent considérablement améliorer la prése
 
 ## Section FAQ
 
-1. **À quoi sert Aspose.Cells pour .NET ?**
-   - C'est une bibliothèque puissante pour gérer et convertir des fichiers de feuille de calcul dans divers formats, y compris HTML.
-   
-2. **Comment démarrer avec Aspose.Cells ?**
-   - Installez le package via NuGet ou CLI et configurez votre environnement comme décrit.
+**À quoi sert Aspose.Cells pour .NET ?**  
+C'est une bibliothèque puissante pour gérer et convertir des fichiers de feuille de calcul dans divers formats, y compris HTML.
 
-3. **Puis-je convertir de gros fichiers Excel en HTML sans problèmes de performances ?**
-   - Oui, en suivant les meilleures pratiques de gestion de la mémoire et de traitement par lots.
+**Comment démarrer avec Aspose.Cells ?**  
+Installez le package via NuGet ou CLI et configurez votre environnement comme décrit.
 
-4. **Que sont les colonnes évolutives dans la sortie HTML ?**
-   - Les colonnes évolutives garantissent que les données s'adaptent de manière dynamique à différentes tailles d'écran.
+**Puis-je convertir de gros fichiers Excel en HTML sans problèmes de performances ?**  
+Oui, en suivant les meilleures pratiques de gestion de la mémoire et de traitement par lots.
 
-5. **Comment intégrer des images en Base64 dans ma sortie HTML ?**
-   - Ensemble `ExportImagesAsBase64` à vrai dans votre configuration HtmlSaveOptions.
+**Que sont les colonnes évolutives dans la sortie HTML ?**  
+Les colonnes évolutives garantissent que les données s'adaptent de manière dynamique à différentes tailles d'écran.
+
+**Comment intégrer des images en Base64 dans ma sortie HTML ?**  
+Ensemble `ExportImagesAsBase64` à vrai dans votre configuration HtmlSaveOptions.
 
 ## Ressources
 

@@ -141,20 +141,20 @@ Per migliorare ulteriormente le capacità della tua applicazione, valuta la poss
 
 ## Sezione FAQ
 
-1. **Che cos'è un intervallo denominato in Excel?**  
-   Un intervallo denominato è un nome definito dall'utente per una cella o un gruppo di celle, che ne semplifica il riferimento in formule e script.
-   
-2. **Posso usare Aspose.Cells con le applicazioni .NET Core?**  
-   Sì, Aspose.Cells supporta senza problemi le applicazioni .NET Core/.NET 5+.
-   
-3. **Come posso gestire file Excel di grandi dimensioni con Aspose.Cells?**  
-   Utilizzare pratiche efficienti di gestione dei dati, ad esempio riducendo al minimo l'utilizzo della memoria e ottimizzando le letture/scritture dei file.
-   
-4. **È possibile modificare le proprietà di un intervallo denominato utilizzando Aspose.Cells?**  
-   Sì, è possibile creare e aggiornare intervalli denominati a livello di programmazione.
-   
-5. **Dove posso trovare altre risorse su Aspose.Cells per .NET?**  
-   Visita il [Documentazione di Aspose](https://reference.aspose.com/cells/net/) o i loro forum di supporto per guide complete e assistenza della comunità.
+**Che cos'è un intervallo denominato in Excel?**  
+Un intervallo denominato è un nome definito dall'utente per una cella o un gruppo di celle, che ne semplifica il riferimento in formule e script.
+
+**Posso usare Aspose.Cells con le applicazioni .NET Core?**  
+Sì, Aspose.Cells supporta senza problemi le applicazioni .NET Core/.NET 5+.
+
+**Come posso gestire file Excel di grandi dimensioni con Aspose.Cells?**  
+Utilizzare pratiche efficienti di gestione dei dati, ad esempio riducendo al minimo l'utilizzo della memoria e ottimizzando le letture/scritture dei file.
+
+**È possibile modificare le proprietà di un intervallo denominato utilizzando Aspose.Cells?**  
+Sì, è possibile creare e aggiornare intervalli denominati a livello di programmazione.
+
+**Dove posso trovare altre risorse su Aspose.Cells per .NET?**  
+Visita il [Documentazione di Aspose](https://reference.aspose.com/cells/net/) o i loro forum di supporto per guide complete e assistenza della comunità.
 
 ## Risorse
 

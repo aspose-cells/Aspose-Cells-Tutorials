@@ -142,16 +142,21 @@ Bạn đã học cách thiết lập và sử dụng Aspose.Cells for Java để
 Sẵn sàng bắt đầu chưa? Hãy triển khai các bước này vào dự án của bạn và xem Aspose.Cells nâng cao khả năng xử lý dữ liệu của bạn như thế nào!
 
 ## Phần Câu hỏi thường gặp
-1. **Tệp FODS là gì và tại sao nên sử dụng Aspose.Cells for Java để mở tệp này?**
-   - Tệp FODS là định dạng được sử dụng để lưu trữ dữ liệu có cấu trúc. Aspose.Cells cung cấp hỗ trợ mạnh mẽ để mở các tệp này trong Java.
-2. **Tôi có thể xử lý các tệp FODS lớn một cách hiệu quả bằng Aspose.Cells không?**
-   - Có, bằng cách tuân theo các biện pháp tốt nhất để quản lý bộ nhớ và các tùy chọn tải hiệu quả.
-3. **Tôi có cần mua Aspose.Cells để sử dụng trong thời gian dùng thử không?**
-   - Không, bạn có thể tải xuống bản dùng thử miễn phí từ trang web Aspose.
-4. **Tôi phải xử lý lỗi như thế nào khi mở tệp FODS?**
-   - Kiểm tra đường dẫn tệp và đảm bảo rằng bạn đang sử dụng phiên bản thư viện tương thích.
-5. **Aspose.Cells còn cung cấp những tính năng nào khác cho các nhà phát triển Java?**
-   - Ngoài việc mở tệp, nó còn hỗ trợ thao tác dữ liệu, chuyển đổi sang nhiều định dạng khác nhau và nhiều chức năng khác nữa.
+
+**Tệp FODS là gì và tại sao nên sử dụng Aspose.Cells for Java để mở tệp này?**  
+Tệp FODS là định dạng được sử dụng để lưu trữ dữ liệu có cấu trúc. Aspose.Cells cung cấp hỗ trợ mạnh mẽ để mở các tệp này trong Java.
+
+**Tôi có thể xử lý các tệp FODS lớn một cách hiệu quả bằng Aspose.Cells không?**  
+Có, bằng cách tuân theo các biện pháp tốt nhất để quản lý bộ nhớ và các tùy chọn tải hiệu quả.
+
+**Tôi có cần mua Aspose.Cells để sử dụng trong thời gian dùng thử không?**  
+Không, bạn có thể tải xuống bản dùng thử miễn phí từ trang web Aspose.
+
+**Tôi phải xử lý lỗi như thế nào khi mở tệp FODS?**  
+Kiểm tra đường dẫn tệp và đảm bảo rằng bạn đang sử dụng phiên bản thư viện tương thích.
+
+**Aspose.Cells còn cung cấp những tính năng nào khác cho các nhà phát triển Java?**  
+Ngoài việc mở tệp, nó còn hỗ trợ thao tác dữ liệu, chuyển đổi sang nhiều định dạng khác nhau và nhiều chức năng khác nữa.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/cells/java/)

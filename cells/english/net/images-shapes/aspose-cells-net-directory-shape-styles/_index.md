@@ -212,11 +212,12 @@ Throughout this tutorial, we've explored how Java can be effectively integrated 
 **Call-to-Action:** Try implementing these solutions in your project today!
 
 ## FAQ Section
-1. **How do I ensure compatibility between Java and .NET when using Aspose.Cells?**
-   - Ensure you have both environments correctly set up, focusing on dependencies and library versions.
 
-2. **What are some common issues when creating directories in Java?**
-   - Check for permission errors and verify path correctness to avoid exceptions.
+**How do I ensure compatibility between Java and .NET when using Aspose.Cells?**  
+Ensure you have both environments correctly set up, focusing on dependencies and library versions.
 
-3. **Can I customize the dash style beyond predefined options in Aspose.Cells?**
-   - While there are standard styles like solid or dashed, customizations might require additional logic outside of built-in methods.
+**What are some common issues when creating directories in Java?**  
+Check for permission errors and verify path correctness to avoid exceptions.
+
+**Can I customize the dash style beyond predefined options in Aspose.Cells?**  
+While there are standard styles like solid or dashed, customizations might require additional logic outside of built-in methods.

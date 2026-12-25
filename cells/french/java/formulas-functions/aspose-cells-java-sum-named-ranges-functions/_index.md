@@ -152,16 +152,21 @@ Pour des performances optimales lors de l'utilisation d'Aspose.Cells :
 Ce tutoriel a montré comment utiliser des plages nommées avec les fonctions SOMME dans Aspose.Cells pour Java. Vous avez appris à configurer votre projet, à créer des classeurs, à gérer des feuilles de calcul, à ajouter des plages nommées et à enregistrer efficacement des fichiers. Pour approfondir vos connaissances, explorez d'autres fonctionnalités d'Aspose.Cells, comme la création de graphiques ou la validation de données. Testez différentes formules et configurations pour trouver celle qui répond le mieux à vos besoins.
 
 ## Section FAQ
-1. **Comment installer Aspose.Cells pour Java ?**
-   - Utilisez Maven ou Gradle comme indiqué dans la section de configuration.
-2. **Que sont les plages nommées et pourquoi les utiliser ?**
-   - Les plages nommées fournissent des noms significatifs aux références de cellules, améliorant ainsi la clarté et réduisant les erreurs.
-3. **Puis-je additionner les valeurs de plus de deux feuilles ?**
-   - Oui, modifiez le `RefersTo` propriété de l'objet Name pour inclure des références de feuille supplémentaires.
-4. **Que se passe-t-il si une plage nommée n'est pas trouvée pendant le calcul ?**
-   - Aspose.Cells générera une erreur ; assurez-vous que tous les noms sont définis correctement avant de calculer.
-5. **Comment gérer efficacement de grands ensembles de données avec Aspose.Cells ?**
-   - Utilisez des structures de données optimales et gérez efficacement la mémoire en supprimant les objets lorsqu'ils ne sont plus nécessaires.
+
+**Comment installer Aspose.Cells pour Java ?**  
+Utilisez Maven ou Gradle comme indiqué dans la section de configuration.
+
+**Que sont les plages nommées et pourquoi les utiliser ?**  
+Les plages nommées fournissent des noms significatifs aux références de cellules, améliorant ainsi la clarté et réduisant les erreurs.
+
+**Puis-je additionner les valeurs de plus de deux feuilles ?**  
+Oui, modifiez le `RefersTo` propriété de l'objet Name pour inclure des références de feuille supplémentaires.
+
+**Que se passe-t-il si une plage nommée n'est pas trouvée pendant le calcul ?**  
+Aspose.Cells générera une erreur ; assurez-vous que tous les noms sont définis correctement avant de calculer.
+
+**Comment gérer efficacement de grands ensembles de données avec Aspose.Cells ?**  
+Utilisez des structures de données optimales et gérez efficacement la mémoire en supprimant les objets lorsqu'ils ne sont plus nécessaires.
 
 ## Ressources
 - [Documentation d'Aspose.Cells pour Java](https://reference.aspose.com/cells/java/)

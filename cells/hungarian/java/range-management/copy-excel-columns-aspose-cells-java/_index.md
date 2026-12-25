@@ -144,20 +144,20 @@ Ez az oktatóanyag végigvezetett az oszlopmásolás automatizálásán Excelben
 
 ## GYIK szekció
 
-1. **Hogyan kezeljem az oszlopok másolásakor fellépő hibákat?**
-   - Gondoskodjon a kód megfelelő kivételkezeléséről olyan problémák esetén, mint például a fájl nem található vagy az érvénytelen oszlopindexek.
+**Hogyan kezeljem az oszlopok másolásakor fellépő hibákat?**  
+Gondoskodjon a kód megfelelő kivételkezeléséről olyan problémák esetén, mint például a fájl nem található vagy az érvénytelen oszlopindexek.
 
-2. **Több oszlopot is másolhatok egyszerre?**
-   - Igen, iteráljon a szükséges oszlopindexeken, és használja a `copyColumn` módszer mindegyikhez.
+**Több oszlopot is másolhatok egyszerre?**  
+Igen, iteráljon a szükséges oszlopindexeken, és használja a `copyColumn` módszer mindegyikhez.
 
-3. **Milyen rendszerkövetelmények szükségesek az Aspose.Cells futtatásához?**
-   - Kompatibilis Java környezetre (JDK 8+) és elegendő memóriára van szükség az Excel munkafüzetek kezeléséhez.
+**Milyen rendszerkövetelmények szükségesek az Aspose.Cells futtatásához?**  
+Kompatibilis Java környezetre (JDK 8+) és elegendő memóriára van szükség az Excel munkafüzetek kezeléséhez.
 
-4. **Van-e korlátozás az oszlopok számára, amelyeket másolhatok?**
-   - Nem, de a teljesítmény a munkafüzet méretétől és a rendszer erőforrásaitól függően változhat.
+**Van-e korlátozás az oszlopok számára, amelyeket másolhatok?**  
+Nem, de a teljesítmény a munkafüzet méretétől és a rendszer erőforrásaitól függően változhat.
 
-5. **Integrálható-e az Aspose.Cells más adatfeldolgozó könyvtárakkal Java-ban?**
-   - Igen, kompatibilis a különféle Java keretrendszerekkel az adatkezeléshez és -elemzéshez.
+**Integrálható-e az Aspose.Cells más adatfeldolgozó könyvtárakkal Java-ban?**  
+Igen, kompatibilis a különféle Java keretrendszerekkel az adatkezeléshez és -elemzéshez.
 
 ## Erőforrás
 

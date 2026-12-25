@@ -173,20 +173,20 @@ By following this guide, you've learned how to harness the power of autofilters 
 
 ## FAQ Section
 
-1. **What is the primary use case for autofilters in Aspose.Cells?**  
-   Autofilters help manage large Excel datasets by dynamically hiding non-relevant rows based on specified criteria.
+**What is the primary use case for autofilters in Aspose.Cells?**  
+Autofilters help manage large Excel datasets by dynamically hiding non-relevant rows based on specified criteria.
 
-2. **How do I handle errors when applying filters?**  
-   Ensure correct column indices are used and that data types match filter criteria to avoid runtime exceptions.
+**How do I handle errors when applying filters?**  
+Ensure correct column indices are used and that data types match filter criteria to avoid runtime exceptions.
 
-3. **Can autofilter be applied to multiple columns simultaneously?**  
-   Yes, you can set up complex filters spanning several columns using the `addFilter` method with appropriate parameters.
+**Can autofilter be applied to multiple columns simultaneously?**  
+Yes, you can set up complex filters spanning several columns using the `addFilter` method with appropriate parameters.
 
-4. **What if I need to apply custom filter logic?**  
-   Aspose.Cells allows for custom filtering conditions through advanced APIs and scripting interfaces.
+**What if I need to apply custom filter logic?**  
+Aspose.Cells allows for custom filtering conditions through advanced APIs and scripting interfaces.
 
-5. **How do I ensure optimal performance while working with large Excel files?**  
-   Use batch processing, minimize memory usage by closing objects promptly, and selectively refresh filters only when necessary.
+**How do I ensure optimal performance while working with large Excel files?**  
+Use batch processing, minimize memory usage by closing objects promptly, and selectively refresh filters only when necessary.
 
 ## Resources
 

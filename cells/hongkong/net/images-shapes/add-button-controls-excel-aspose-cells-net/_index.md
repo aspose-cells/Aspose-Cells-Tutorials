@@ -136,20 +136,21 @@ Workbook workbook = new Workbook();
 準備好嘗試了嗎？在您的專案中實施這些技術並體驗自動化 Excel 功能的強大功能！
 
 ## 常見問題部分
-1. **什麼是 Aspose.Cells for .NET？** 
-   允許開發人員以程式設計方式建立、修改和轉換 Excel 檔案的程式庫。
 
-2. **如何安裝 Aspose.Cells for .NET？**
-   使用 NuGet 套件管理器或 .NET CLI，如本教學所示。
+**什麼是 Aspose.Cells for .NET？**  
+允許開發人員以程式設計方式建立、修改和轉換 Excel 檔案的程式庫。
 
-3. **我不需要程式設計技能，可以使用 Excel 中的按鈕嗎？**
-   雖然 Aspose.Cells 需要一些編碼，但它具有強大的自動化功能，任何願意學習基本 C# 概念的人都可以使用。
+**如何安裝 Aspose.Cells for .NET？**  
+使用 NuGet 套件管理器或 .NET CLI，如本教學所示。
 
-4. **新增按鈕控制時有哪些常見問題？**
-   確保已儲存檔案的路徑正確，並且系統上有可用的字體或資源。
+**我不需要程式設計技能，可以使用 Excel 中的按鈕嗎？**  
+雖然 Aspose.Cells 需要一些編碼，但它具有強大的自動化功能，任何願意學習基本 C# 概念的人都可以使用。
 
-5. **在哪裡可以找到更多有關 Aspose.Cells 的資源？**
-   訪問 [Aspose 文檔](https://reference.aspose.com/cells/net/) 以取得詳細指南和 API 參考。
+**新增按鈕控制時有哪些常見問題？**  
+確保已儲存檔案的路徑正確，並且系統上有可用的字體或資源。
+
+**在哪裡可以找到更多有關 Aspose.Cells 的資源？**  
+訪問 [Aspose 文檔](https://reference.aspose.com/cells/net/) 以取得詳細指南和 API 參考。
 
 ## 資源
 - [文件](https://reference.aspose.com/cells/net/)

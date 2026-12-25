@@ -153,16 +153,21 @@ W tym przewodniku nauczyłeś się, jak ładować, sortować według koloru i za
 Poznaj dodatkowe funkcje pakietu Aspose.Cells, takie jak filtrowanie danych i generowanie wykresów, aby jeszcze bardziej udoskonalić swoje aplikacje.
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.Cells?**
-   - Potężna biblioteka do manipulowania plikami Excel w Javie.
-2. **Czy mogę sortować według innych kryteriów niż kolor?**
-   - Tak, można sortować według tekstu, liczb, dat itp.
-3. **Jak efektywnie obsługiwać duże zbiory danych?**
-   - Optymalizacja zakresów sortowania i efektywne zarządzanie wykorzystaniem pamięci.
-4. **Co się stanie, jeśli kolory komórek w moich danych nie będą spójne?**
-   - Przed zastosowaniem sortowania według kolorów należy zadbać o spójność zestawu danych.
-5. **Czy istnieje ograniczenie liczby plików, które mogę przetworzyć za pomocą Aspose.Cells?**
-   - Wydajność przetwarzania zależy od zasobów systemowych. Należy dokonać optymalizacji w przypadku dużych zbiorów danych.
+
+**Czym jest Aspose.Cells?**  
+Potężna biblioteka do manipulowania plikami Excel w Javie.
+
+**Czy mogę sortować według innych kryteriów niż kolor?**  
+Tak, można sortować według tekstu, liczb, dat itp.
+
+**Jak efektywnie obsługiwać duże zbiory danych?**  
+Optymalizacja zakresów sortowania i efektywne zarządzanie wykorzystaniem pamięci.
+
+**Co się stanie, jeśli kolory komórek w moich danych nie będą spójne?**  
+Przed zastosowaniem sortowania według kolorów należy zadbać o spójność zestawu danych.
+
+**Czy istnieje ograniczenie liczby plików, które mogę przetworzyć za pomocą Aspose.Cells?**  
+Wydajność przetwarzania zależy od zasobów systemowych. Należy dokonać optymalizacji w przypadku dużych zbiorów danych.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/cells/java/)

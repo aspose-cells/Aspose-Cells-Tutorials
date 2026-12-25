@@ -130,16 +130,20 @@ Bu çözümü uygulamanızı ve iş akışınızı nasıl optimize edebileceğin
 
 ## SSS Bölümü
 
-1. **Aspose.Cells .NET nedir?**
-   - Aspose.Cells for .NET, Microsoft Office'in kurulmasına gerek kalmadan Excel dosyalarını program aracılığıyla yönetmenize olanak tanır.
-2. **Aspose.Cells'i ticari projelerde kullanabilir miyim?**
-   - Evet, ancak deneme süresinin ardından lisans satın alınması gerekiyor.
-3. **Büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**
-   - Yalnızca gerekli verileri yükleyerek ve etkili bellek yönetimi uygulamalarını kullanarak optimize edin.
-4. **SmartArt şekillerini tanımlarken karşılaşılan yaygın sorunlar nelerdir?**
-   - Yaygın sorunlar arasında yanlış dosya yolları veya var olmayan şekil dizinlerine erişim yer alır.
-5. **Aspose.Cells for .NET hakkında daha fazla kaynağı nerede bulabilirim?**
-   - Ziyaret edin [Aspose belgeleri](https://reference.aspose.com/cells/net/) ve onların [destek forumu](https://forum.aspose.com/c/cells/9).
+**Aspose.Cells .NET nedir?**  
+Aspose.Cells for .NET, Microsoft Office'in kurulmasına gerek kalmadan Excel dosyalarını program aracılığıyla yönetmenize olanak tanır.
+
+**Aspose.Cells'i ticari projelerde kullanabilir miyim?**  
+Evet, ancak deneme süresinin ardından lisans satın alınması gerekiyor.
+
+**Büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**  
+Yalnızca gerekli verileri yükleyerek ve etkili bellek yönetimi uygulamalarını kullanarak optimize edin.
+
+**SmartArt şekillerini tanımlarken karşılaşılan yaygın sorunlar nelerdir?**  
+Yaygın sorunlar arasında yanlış dosya yolları veya var olmayan şekil dizinlerine erişim yer alır.
+
+**Aspose.Cells for .NET hakkında daha fazla kaynağı nerede bulabilirim?**  
+Ziyaret edin [Aspose belgeleri](https://reference.aspose.com/cells/net/) ve onların [destek forumu](https://forum.aspose.com/c/cells/9).
 
 ## Kaynaklar
 - **Belgeler:** [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/)

@@ -184,20 +184,20 @@ Aspose.Cells for Java 功能多样，适用于：
 
 ## 常见问题解答部分
 
-1. **哪些版本的 Java 与 Aspose.Cells 兼容？**
-   - Aspose.Cells 与 Java 8 及更高版本兼容。
-   
-2. **我可以在商业项目中使用 Aspose.Cells 吗？**
-   - 是的，但您需要购买商业用途许可证。
+**哪些版本的 Java 与 Aspose.Cells 兼容？**  
+Aspose.Cells 与 Java 8 及更高版本兼容。
 
-3. **如何高效地处理大型 Excel 文件？**
-   - 使用 Aspose 的流功能来管理大型数据集，而无需将其完全加载到内存中。
+**我可以在商业项目中使用 Aspose.Cells 吗？**  
+是的，但您需要购买商业用途许可证。
 
-4. **是否可以使用 Aspose.Cells 应用条件格式？**
-   - 是的，Aspose.Cells 支持各种样式选项，包括条件格式。
-   
-5. **Aspose.Cells 可以在 Excel 文件中生成图表吗？**
-   - 当然！它为创建和自定义图表提供了全面的支持。
+**如何高效地处理大型 Excel 文件？**  
+使用 Aspose 的流功能来管理大型数据集，而无需将其完全加载到内存中。
+
+**是否可以使用 Aspose.Cells 应用条件格式？**  
+是的，Aspose.Cells 支持各种样式选项，包括条件格式。
+
+**Aspose.Cells 可以在 Excel 文件中生成图表吗？**  
+当然！它为创建和自定义图表提供了全面的支持。
 
 ## 资源
 

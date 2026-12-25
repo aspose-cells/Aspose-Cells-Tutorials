@@ -165,16 +165,20 @@ We encourage you to try out this solution and see how it can fit within your app
 
 ## FAQ Section
 
-1. **What is Aspose.Cells for .NET?**
-   - A library for managing Excel files in .NET applications.
-2. **Can I use this method with large Excel files?**
-   - Yes, but consider performance optimization strategies discussed.
-3. **How do I handle exceptions during row copying?**
-   - Implement try-catch blocks to gracefully manage potential errors.
-4. **Is a license required for Aspose.Cells?**
-   - A free trial is available; purchase or temporary licenses are needed for production use.
-5. **Can I copy rows across different worksheets?**
-   - Yes, by specifying the target worksheet in your code.
+**What is Aspose.Cells for .NET?**  
+A library for managing Excel files in .NET applications.
+
+**Can I use this method with large Excel files?**  
+Yes, but consider performance optimization strategies discussed.
+
+**How do I handle exceptions during row copying?**  
+Implement try-catch blocks to gracefully manage potential errors.
+
+**Is a license required for Aspose.Cells?**  
+A free trial is available; purchase or temporary licenses are needed for production use.
+
+**Can I copy rows across different worksheets?**  
+Yes, by specifying the target worksheet in your code.
 
 ## Resources
 - [Aspose.Cells Documentation](https://reference.aspose.com/cells/net/)

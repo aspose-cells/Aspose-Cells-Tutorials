@@ -133,16 +133,21 @@ Klaar om het uit te proberen? Implementeer deze stappen in uw project en zie het
 ## FAQ-sectie
 
 ### Veelgestelde vragen
-1. **Hoe kan ik een tijdelijke licentie voor Aspose.Cells verkrijgen?**
-   - Bezoek de [Tijdelijke licentiepagina](https://purchase.aspose.com/temporary-license/) op de website van Aspose.
-2. **Kan ik meerdere Excel-bestanden tegelijk exporteren?**
-   - Ja, u kunt uw hele bestandsverzameling doorlopen en dezelfde logica op elke werkmap toepassen.
-3. **Wat moet ik doen als mijn HTML-uitvoer niet aan de verwachtingen voldoet?**
-   - Controleer of `ExportFrameScriptsAndProperties` is ingesteld op false en controleert de directorypaden op fouten.
-4. **Zijn er beperkingen bij het gebruik van Aspose.Cells voor .NET?**
-   - Hoewel de bibliotheek krachtig is, moet u wel de documentatie van de bibliotheek raadplegen voor specifieke functiebeperkingen.
-5. **Hoe kan ik deze oplossing integreren in een grotere applicatie?**
-   - Overweeg om uw logica in een serviceklasse te encapsuleren en deze te integreren via dependency injection.
+
+**Hoe kan ik een tijdelijke licentie voor Aspose.Cells verkrijgen?**  
+Bezoek de [Tijdelijke licentiepagina](https://purchase.aspose.com/temporary-license/) op de website van Aspose.
+
+**Kan ik meerdere Excel-bestanden tegelijk exporteren?**  
+Ja, u kunt uw hele bestandsverzameling doorlopen en dezelfde logica op elke werkmap toepassen.
+
+**Wat moet ik doen als mijn HTML-uitvoer niet aan de verwachtingen voldoet?**  
+Controleer of `ExportFrameScriptsAndProperties` is ingesteld op false en controleert de directorypaden op fouten.
+
+**Zijn er beperkingen bij het gebruik van Aspose.Cells voor .NET?**  
+Hoewel de bibliotheek krachtig is, moet u wel de documentatie van de bibliotheek raadplegen voor specifieke functiebeperkingen.
+
+**Hoe kan ik deze oplossing integreren in een grotere applicatie?**  
+Overweeg om uw logica in een serviceklasse te encapsuleren en deze te integreren via dependency injection.
 
 ## Bronnen
 - [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/)

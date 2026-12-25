@@ -110,16 +110,20 @@ render.toImage("YOUR_OUTPUT_DIRECTORY/CWorkbooktoImage_out.tiff"); // 保存输�
 
 ## 常见问题解答部分
 
-1. **如何将特定工作表转换为图像？**
-   - 使用 `WorkbookRender` 通过在渲染之前对选定的工作表进行索引来处理它们。
-2. **Aspose.Cells 能有效处理大型 Excel 文件吗？**
-   - 是的，但要确保最佳内存管理并可能调整 JVM 设置以获得更好的性能。
-3. **除了 TIFF 之外，我还可以导出哪些其他文件格式？**
-   - Aspose.Cells 支持多种图像类型，包括 PNG、JPEG 和 BMP。
-4. **如何解决 Aspose.Cells 的渲染问题？**
-   - 检查你的 `ImageOrPrintOptions` 配置并确保工作簿在渲染之前正确加载。
-5. **是否可以自动化该过程以满足定期报告的需求？**
-   - 当然！使用 Aspose.Cells 安排脚本按指定间隔导出报告。
+**如何将特定工作表转换为图像？**  
+使用 `WorkbookRender` 通过在渲染之前对选定的工作表进行索引来处理它们。
+
+**Aspose.Cells 能有效处理大型 Excel 文件吗？**  
+是的，但要确保最佳内存管理并可能调整 JVM 设置以获得更好的性能。
+
+**除了 TIFF 之外，我还可以导出哪些其他文件格式？**  
+Aspose.Cells 支持多种图像类型，包括 PNG、JPEG 和 BMP。
+
+**如何解决 Aspose.Cells 的渲染问题？**  
+检查你的 `ImageOrPrintOptions` 配置并确保工作簿在渲染之前正确加载。
+
+**是否可以自动化该过程以满足定期报告的需求？**  
+当然！使用 Aspose.Cells 安排脚本按指定间隔导出报告。
 
 ## 资源
 - [Aspose 文档](https://reference.aspose.com/cells/java/)

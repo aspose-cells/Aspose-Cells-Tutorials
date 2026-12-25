@@ -154,20 +154,20 @@ N'hésitez pas à implémenter cette solution dans vos projets et à explorer to
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Cells pour .NET ?**
-   - Il s'agit d'une bibliothèque puissante qui permet aux développeurs de créer, manipuler et convertir des fichiers Excel dans des applications .NET.
+**Qu'est-ce qu'Aspose.Cells pour .NET ?**  
+Il s'agit d'une bibliothèque puissante qui permet aux développeurs de créer, manipuler et convertir des fichiers Excel dans des applications .NET.
 
-2. **Puis-je utiliser Aspose.Cells sans acheter de licence ?**
-   - Oui, vous pouvez commencer par un essai gratuit ou demander une licence temporaire pour accéder temporairement à toutes les fonctionnalités.
+**Puis-je utiliser Aspose.Cells sans acheter de licence ?**  
+Oui, vous pouvez commencer par un essai gratuit ou demander une licence temporaire pour accéder temporairement à toutes les fonctionnalités.
 
-3. **Est-il possible de convertir d'autres formats en utilisant Aspose.Cells ?**
-   - Absolument ! Aspose.Cells prend en charge différents formats de fichiers, notamment CSV, PDF, etc.
+**Est-il possible de convertir d'autres formats en utilisant Aspose.Cells ?**  
+Absolument ! Aspose.Cells prend en charge différents formats de fichiers, notamment CSV, PDF, etc.
 
-4. **Comment gérer les fichiers Excel volumineux dans mon application ?**
-   - Utilisez des techniques de gestion de la mémoire telles que l’élimination appropriée des objets et envisagez de traiter les données par blocs.
+**Comment gérer les fichiers Excel volumineux dans mon application ?**  
+Utilisez des techniques de gestion de la mémoire telles que l’élimination appropriée des objets et envisagez de traiter les données par blocs.
 
-5. **Ce processus de conversion peut-il être automatisé dans un flux de travail d’entreprise ?**
-   - Oui, en intégrant des systèmes tels que CRM ou des bases de données, vous pouvez automatiser la génération de présentations à partir de données en direct.
+**Ce processus de conversion peut-il être automatisé dans un flux de travail d’entreprise ?**  
+Oui, en intégrant des systèmes tels que CRM ou des bases de données, vous pouvez automatiser la génération de présentations à partir de données en direct.
 
 ## Ressources
 

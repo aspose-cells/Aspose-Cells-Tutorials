@@ -149,16 +149,20 @@ Envisagez d’expérimenter d’autres propriétés de style et d’explorer les
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'un préfixe de citation dans les feuilles de calcul ?**
-   - Un préfixe de citation est utilisé pour entourer du texte entre guillemets, ce qui affecte la manière dont les données sont interprétées par des applications comme Excel.
-2. **Puis-je appliquer plusieurs styles à la fois en utilisant Aspose.Cells ?**
-   - Oui, utilisez `StyleFlag` pour contrôler quelles propriétés de style sont appliquées lors des mises à jour.
-3. **Comment gérer la mémoire lorsque je travaille avec de grandes feuilles de calcul dans .NET ?**
-   - Éliminez correctement les objets du classeur et de la feuille de calcul après utilisation pour libérer des ressources.
-4. **Où puis-je trouver plus d’exemples d’utilisation d’Aspose.Cells pour un formatage avancé ?**
-   - Le [Documentation Aspose](https://reference.aspose.com/cells/net/) fournit des guides complets et des exemples de code.
-5. **Quels sont les avantages de l’utilisation d’une licence temporaire pour Aspose.Cells ?**
-   - Une licence temporaire vous permet d'évaluer toutes les fonctionnalités sans limitations, vous aidant ainsi à prendre une décision d'achat.
+**Qu'est-ce qu'un préfixe de citation dans les feuilles de calcul ?**  
+Un préfixe de citation est utilisé pour entourer du texte entre guillemets, ce qui affecte la manière dont les données sont interprétées par des applications comme Excel.
+
+**Puis-je appliquer plusieurs styles à la fois en utilisant Aspose.Cells ?**  
+Oui, utilisez `StyleFlag` pour contrôler quelles propriétés de style sont appliquées lors des mises à jour.
+
+**Comment gérer la mémoire lorsque je travaille avec de grandes feuilles de calcul dans .NET ?**  
+Éliminez correctement les objets du classeur et de la feuille de calcul après utilisation pour libérer des ressources.
+
+**Où puis-je trouver plus d’exemples d’utilisation d’Aspose.Cells pour un formatage avancé ?**  
+Le [Documentation Aspose](https://reference.aspose.com/cells/net/) fournit des guides complets et des exemples de code.
+
+**Quels sont les avantages de l’utilisation d’une licence temporaire pour Aspose.Cells ?**  
+Une licence temporaire vous permet d'évaluer toutes les fonctionnalités sans limitations, vous aidant ainsi à prendre une décision d'achat.
 
 ## Ressources
 - [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/)

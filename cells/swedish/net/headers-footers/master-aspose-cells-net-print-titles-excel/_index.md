@@ -137,20 +137,20 @@ Nu har du bemästrat hur du anger tryckta titlar i Excel-kalkylblad med Aspose.C
 
 ## FAQ-sektion
 
-1. **Kan jag ange utskriftstitlar för flera arbetsblad?**
-   - Ja, gå igenom varje arbetsblad och tillämpa `PrintTitleColumns` och `PrintTitleRows` inställningarna individuellt.
+**Kan jag ange utskriftstitlar för flera arbetsblad?**  
+Ja, gå igenom varje arbetsblad och tillämpa `PrintTitleColumns` och `PrintTitleRows` inställningarna individuellt.
 
-2. **Vad händer om min arbetsbok har mer än ett blad?**
-   - Kom åt varje ark via index eller namn i din kod för att konfigurera utskriftstitlar efter behov.
+**Vad händer om min arbetsbok har mer än ett blad?**  
+Kom åt varje ark via index eller namn i din kod för att konfigurera utskriftstitlar efter behov.
 
-3. **Hur hanterar jag undantag i Aspose.Cells-operationer?**
-   - Använd try-catch-block runt kritiska operationer för att hantera och logga fel effektivt.
+**Hur hanterar jag undantag i Aspose.Cells-operationer?**  
+Använd try-catch-block runt kritiska operationer för att hantera och logga fel effektivt.
 
-4. **Är Aspose.Cells kompatibelt med alla .NET-versioner?**
-   - Den stöder en rad olika .NET Framework- och Core-versioner; kontrollera [dokumentation](https://reference.aspose.com/cells/net/) för detaljer.
+**Är Aspose.Cells kompatibelt med alla .NET-versioner?**  
+Den stöder en rad olika .NET Framework- och Core-versioner; kontrollera [dokumentation](https://reference.aspose.com/cells/net/) för detaljer.
 
-5. **Kan jag skriva ut direkt från mitt program med Aspose.Cells?**
-   - Medan Aspose.Cells huvudsakligen hanterar Excel-filmanipulation, kan det användas tillsammans med andra bibliotek för att hantera direkta utskriftsuppgifter.
+**Kan jag skriva ut direkt från mitt program med Aspose.Cells?**  
+Medan Aspose.Cells huvudsakligen hanterar Excel-filmanipulation, kan det användas tillsammans med andra bibliotek för att hantera direkta utskriftsuppgifter.
 
 ## Resurser
 - **Dokumentation:** [Aspose.Cells .NET-referens](https://reference.aspose.com/cells/net/)

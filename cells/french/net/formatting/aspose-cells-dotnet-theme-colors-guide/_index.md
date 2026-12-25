@@ -127,20 +127,21 @@ En suivant ce guide, vous avez appris à utiliser efficacement Aspose.Cells pour
 Explorez d'autres fonctionnalités d'Aspose.Cells en vous plongeant dans sa documentation complète et en expérimentant des options de style plus complexes.
 
 ## Section FAQ (H2)
-1. **Quelles sont les couleurs du thème ?**
-   - Les couleurs de thème sont des palettes de couleurs prédéfinies qui garantissent la cohérence visuelle entre les différentes versions de documents Excel.
 
-2. **Comment appliquer plusieurs styles à une cellule ?**
-   - Enchaînez les propriétés de style avant de les appliquer à l'aide de `SetStyle()`.
+**Quelles sont les couleurs du thème ?**  
+Les couleurs de thème sont des palettes de couleurs prédéfinies qui garantissent la cohérence visuelle entre les différentes versions de documents Excel.
 
-3. **Puis-je utiliser Aspose.Cells avec .NET Core ?**
-   - Oui, Aspose.Cells est compatible avec les applications .NET Framework et .NET Core.
+**Comment appliquer plusieurs styles à une cellule ?**  
+Enchaînez les propriétés de style avant de les appliquer à l'aide de `SetStyle()`.
 
-4. **Que faire si mon fichier ne s'enregistre pas correctement ?**
-   - Assurez-vous que vous disposez des autorisations appropriées pour écrire des fichiers sur le disque et qu'il n'y a pas d'erreurs de syntaxe dans votre code.
+**Puis-je utiliser Aspose.Cells avec .NET Core ?**  
+Oui, Aspose.Cells est compatible avec les applications .NET Framework et .NET Core.
 
-5. **Est-il possible d'automatiser la génération de rapports Excel à l'aide d'Aspose.Cells ?**
-   - Absolument ! Aspose.Cells fournit un cadre robuste pour automatiser diverses tâches dans Excel, notamment la génération de rapports.
+**Que faire si mon fichier ne s'enregistre pas correctement ?**  
+Assurez-vous que vous disposez des autorisations appropriées pour écrire des fichiers sur le disque et qu'il n'y a pas d'erreurs de syntaxe dans votre code.
+
+**Est-il possible d'automatiser la génération de rapports Excel à l'aide d'Aspose.Cells ?**  
+Absolument ! Aspose.Cells fournit un cadre robuste pour automatiser diverses tâches dans Excel, notamment la génération de rapports.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/cells/net/)

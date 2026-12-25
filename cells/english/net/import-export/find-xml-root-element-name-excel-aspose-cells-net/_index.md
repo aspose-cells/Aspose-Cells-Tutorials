@@ -149,16 +149,20 @@ You've learned how to effectively find the root element name of an XML map using
 
 ## FAQ Section
 
-1. **What is the primary use of finding an XML Map’s root element name?**
-   - It helps identify and work with the main node, facilitating data integration and manipulation tasks.
-2. **Can I extract multiple XML Maps from a single Excel file?**
-   - Yes, you can iterate over `workbook.Worksheets.XmlMaps` to access all available maps.
-3. **Is Aspose.Cells for .NET only compatible with Windows environments?**
-   - No, it supports cross-platform development with .NET Core, making it viable on Linux and macOS too.
-4. **How do I handle large Excel files without performance degradation?**
-   - Implement memory management best practices and consider processing data in smaller batches.
-5. **Where can I get support if I encounter issues?**
-   - Aspose’s [Support Forum](https://forum.aspose.com/c/cells/9) is a great resource for troubleshooting and advice.
+**What is the primary use of finding an XML Map’s root element name?**  
+It helps identify and work with the main node, facilitating data integration and manipulation tasks.
+
+**Can I extract multiple XML Maps from a single Excel file?**  
+Yes, you can iterate over `workbook.Worksheets.XmlMaps` to access all available maps.
+
+**Is Aspose.Cells for .NET only compatible with Windows environments?**  
+No, it supports cross-platform development with .NET Core, making it viable on Linux and macOS too.
+
+**How do I handle large Excel files without performance degradation?**  
+Implement memory management best practices and consider processing data in smaller batches.
+
+**Where can I get support if I encounter issues?**  
+Aspose’s [Support Forum](https://forum.aspose.com/c/cells/9) is a great resource for troubleshooting and advice.
 
 ## Resources
 - **Documentation**: Explore detailed guides at [Aspose Documentation](https://reference.aspose.com/cells/net/)

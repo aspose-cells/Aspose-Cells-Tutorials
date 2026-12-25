@@ -147,16 +147,20 @@ Ebben az oktatóanyagban megtanultad, hogyan hozhatsz létre és formázhatsz Ex
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells .NET-hez?**
-   - Átfogó könyvtár Excel-fájlok programozott kezeléséhez .NET környezetekben.
-2. **Hogyan telepíthetem az Aspose.Cells for .NET-et?**
-   - A .NET CLI vagy a NuGet csomagkezelő segítségével adhatod hozzá függőségként a projektedhez.
-3. **Használhatom az Aspose.Cells-t licenc nélkül?**
-   - Igen, de korlátozott funkcionalitással. A teljes funkcionalitás eléréséhez érdemes lehet ideiglenes vagy megvásárolni egy licencet.
-4. **Milyen gyakori problémák merülnek fel az Aspose.Cells használatakor?**
-   - Győződjön meg arról, hogy a .NET megfelelő verziójával rendelkezik, és hogy a függvénykönyvtár rendelkezik a teljes funkcionalitás eléréséhez szükséges licenccel.
-5. **Hol találok támogatást, ha problémákba ütközöm?**
-   - Látogassa meg a [Aspose fórum](https://forum.aspose.com/c/cells/9) a közösségi és hivatalos támogatásért.
+**Mi az Aspose.Cells .NET-hez?**  
+Átfogó könyvtár Excel-fájlok programozott kezeléséhez .NET környezetekben.
+
+**Hogyan telepíthetem az Aspose.Cells for .NET-et?**  
+A .NET CLI vagy a NuGet csomagkezelő segítségével adhatod hozzá függőségként a projektedhez.
+
+**Használhatom az Aspose.Cells-t licenc nélkül?**  
+Igen, de korlátozott funkcionalitással. A teljes funkcionalitás eléréséhez érdemes lehet ideiglenes vagy megvásárolni egy licencet.
+
+**Milyen gyakori problémák merülnek fel az Aspose.Cells használatakor?**  
+Győződjön meg arról, hogy a .NET megfelelő verziójával rendelkezik, és hogy a függvénykönyvtár rendelkezik a teljes funkcionalitás eléréséhez szükséges licenccel.
+
+**Hol találok támogatást, ha problémákba ütközöm?**  
+Látogassa meg a [Aspose fórum](https://forum.aspose.com/c/cells/9) a közösségi és hivatalos támogatásért.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/net/)

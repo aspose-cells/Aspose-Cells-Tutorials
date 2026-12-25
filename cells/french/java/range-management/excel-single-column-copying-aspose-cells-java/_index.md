@@ -118,16 +118,21 @@ Vous maîtrisez désormais la copie efficace d'une colonne sur plusieurs colonne
 Les prochaines étapes pourraient inclure l'exploration de fonctionnalités plus avancées d'Aspose.Cells ou son intégration dans des applications plus vastes. Envisagez d'expérimenter différents cas d'utilisation pour exploiter pleinement la puissance de la gestion programmatique d'Excel avec Aspose.Cells.
 
 ## Section FAQ
-1. **Puis-je copier plusieurs colonnes simultanément ?**
-   - Oui, vous pouvez parcourir une plage d’indices sources et appliquer `copyColumn` à chaque itération.
-2. **Que faire si le nom de ma feuille de calcul est différent ?**
-   - Remplacer `"Columns"` avec le nom de votre feuille spécifique lors de l'accès au `Cells` collection.
-3. **Comment gérer efficacement les fichiers Excel volumineux ?**
-   - Optimisez l'utilisation de la mémoire en traitant les données par blocs et en garantissant un espace de tas JVM adéquat.
-4. **Aspose.Cells Java est-il compatible avec les versions plus récentes d'Excel ?**
-   - Oui, il prend en charge une large gamme de formats de fichiers Excel, y compris les dernières versions.
-5. **Comment puis-je obtenir de l'aide pour Aspose.Cells ?**
-   - Visitez le [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9) pour obtenir l'aide de la communauté et de l'équipe de soutien.
+
+**Puis-je copier plusieurs colonnes simultanément ?**  
+Oui, vous pouvez parcourir une plage d’indices sources et appliquer `copyColumn` à chaque itération.
+
+**Que faire si le nom de ma feuille de calcul est différent ?**  
+Remplacer `"Columns"` avec le nom de votre feuille spécifique lors de l'accès au `Cells` collection.
+
+**Comment gérer efficacement les fichiers Excel volumineux ?**  
+Optimisez l'utilisation de la mémoire en traitant les données par blocs et en garantissant un espace de tas JVM adéquat.
+
+**Aspose.Cells Java est-il compatible avec les versions plus récentes d'Excel ?**  
+Oui, il prend en charge une large gamme de formats de fichiers Excel, y compris les dernières versions.
+
+**Comment puis-je obtenir de l'aide pour Aspose.Cells ?**  
+Visitez le [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9) pour obtenir l'aide de la communauté et de l'équipe de soutien.
 
 ## Ressources
 - Documentation: [Référence Java Aspose.Cells](https://reference.aspose.com/cells/java/)

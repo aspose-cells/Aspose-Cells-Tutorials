@@ -172,9 +172,12 @@ Aspose.Cells for Java có thể được sử dụng trong nhiều tình huống
 Bạn đã học cách quản lý sổ làm việc và slicer Excel bằng Aspose.Cells for Java. Tự động hóa các tác vụ này giúp tăng năng suất và đảm bảo độ chính xác trong quy trình quản lý dữ liệu của bạn. Tiếp tục khám phá các khả năng của thư viện bằng cách tìm hiểu sâu hơn về các tính năng và tích hợp nâng cao.
 Các bước tiếp theo: Triển khai một dự án nhỏ sử dụng các chức năng này để hiểu sâu hơn.
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để cài đặt Aspose.Cells cho Java?**
-   - Sử dụng các phụ thuộc Maven hoặc Gradle như được hiển thị trong phần thiết lập.
-2. **Slicer trong Excel là gì?**
-   - Công cụ cắt cung cấp một phương pháp tương tác để lọc dữ liệu và trực quan hóa dữ liệu trong các bảng tổng hợp.
-3. **Tôi có thể sử dụng Aspose.Cells mà không cần giấy phép không?**
-   - Có, nhưng có giới hạn. Hãy cân nhắc việc xin giấy phép tạm thời hoặc vĩnh viễn để có đầy đủ tính năng.
+
+**Làm thế nào để cài đặt Aspose.Cells cho Java?**  
+Sử dụng các phụ thuộc Maven hoặc Gradle như được hiển thị trong phần thiết lập.
+
+**Slicer trong Excel là gì?**  
+Công cụ cắt cung cấp một phương pháp tương tác để lọc dữ liệu và trực quan hóa dữ liệu trong các bảng tổng hợp.
+
+**Tôi có thể sử dụng Aspose.Cells mà không cần giấy phép không?**  
+Có, nhưng có giới hạn. Hãy cân nhắc việc xin giấy phép tạm thời hoặc vĩnh viễn để có đầy đủ tính năng.

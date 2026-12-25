@@ -165,9 +165,12 @@ Para optimizar el rendimiento:
 Siguiendo esta guía, ha aprendido a crear, configurar y personalizar gráficos circulares en Excel con Aspose.Cells para Java. Esta potente biblioteca permite a los desarrolladores integrar fácilmente funciones avanzadas de hojas de cálculo en sus aplicaciones Java.
 Para explorar más a fondo, considere profundizar en otros tipos de gráficos o ampliar sus capacidades de manipulación de datos con funciones adicionales que ofrece Aspose.Cells.
 ## Sección de preguntas frecuentes
-1. **¿Puedo utilizar Aspose.Cells gratis?**
-   - Sí, hay una prueba gratuita disponible. Para acceder a todas las funciones sin limitaciones, puede solicitar una licencia temporal.
-2. **¿Es posible crear otros tipos de gráficos utilizando Aspose.Cells?**
-   - ¡Por supuesto! Puedes crear gráficos de barras, gráficos de líneas y más ajustando el `ChartType`.
-3. **¿Cómo manejo conjuntos de datos grandes en Excel con Java?**
-   - Utilice técnicas de carga de datos eficientes y considere la transmisión por secuencias para archivos muy grandes.
+
+**¿Puedo utilizar Aspose.Cells gratis?**  
+Sí, hay una prueba gratuita disponible. Para acceder a todas las funciones sin limitaciones, puede solicitar una licencia temporal.
+
+**¿Es posible crear otros tipos de gráficos utilizando Aspose.Cells?**  
+¡Por supuesto! Puedes crear gráficos de barras, gráficos de líneas y más ajustando el `ChartType`.
+
+**¿Cómo manejo conjuntos de datos grandes en Excel con Java?**  
+Utilice técnicas de carga de datos eficientes y considere la transmisión por secuencias para archivos muy grandes.

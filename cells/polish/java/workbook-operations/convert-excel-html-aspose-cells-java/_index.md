@@ -130,16 +130,21 @@ Dzięki temu przewodnikowi nauczyłeś się, jak konwertować pliki Excela do HT
 Aby jeszcze lepiej poznać możliwości Aspose.Cells, rozważ zapoznanie się z innymi formatami plików i zaawansowanymi funkcjami, takimi jak tworzenie wykresów i ocena formuł.
 
 ## Sekcja FAQ
-1. **Czy mogę konwertować wiele plików jednocześnie?**
-   - Tak, przejrzyj katalog plików i zastosuj proces konwersji do każdego z nich.
-2. **Jak mogę zagwarantować wysoką jakość obrazów w formacie HTML?**
-   - Używać `options.setExportImagesAsBase64(true);` do osadzania obrazów bezpośrednio w pliku HTML.
-3. **A co jeśli mój plik Excel zawiera makra?**
-   - Aspose.Cells koncentruje się na danych i strukturze, więc makra nie są konwertowane do HTML.
-4. **Czy istnieje sposób na dostosowanie stylów tabeli w wynikach HTML?**
-   - Tak, poprzez dodatkowe style CSS osadzone w pliku HTML po konwersji.
-5. **Czy mogę konwertować pliki Excela bez ich wcześniejszego otwierania?**
-   - Oczywiście, jeśli są dostępne poprzez ścieżkę lub adres URL, Aspose.Cells może je przetwarzać bezpośrednio.
+
+**Czy mogę konwertować wiele plików jednocześnie?**  
+Tak, przejrzyj katalog plików i zastosuj proces konwersji do każdego z nich.
+
+**Jak mogę zagwarantować wysoką jakość obrazów w formacie HTML?**  
+Używać `options.setExportImagesAsBase64(true);` do osadzania obrazów bezpośrednio w pliku HTML.
+
+**A co jeśli mój plik Excel zawiera makra?**  
+Aspose.Cells koncentruje się na danych i strukturze, więc makra nie są konwertowane do HTML.
+
+**Czy istnieje sposób na dostosowanie stylów tabeli w wynikach HTML?**  
+Tak, poprzez dodatkowe style CSS osadzone w pliku HTML po konwersji.
+
+**Czy mogę konwertować pliki Excela bez ich wcześniejszego otwierania?**  
+Oczywiście, jeśli są dostępne poprzez ścieżkę lub adres URL, Aspose.Cells może je przetwarzać bezpośrednio.
 
 ## Zasoby
 Więcej informacji i zasobów znajdziesz, klikając poniższe linki:

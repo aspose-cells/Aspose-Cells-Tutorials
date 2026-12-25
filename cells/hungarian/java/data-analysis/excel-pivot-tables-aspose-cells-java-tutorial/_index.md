@@ -155,16 +155,21 @@ Ebben az oktatóanyagban megtanultad, hogyan használhatod hatékonyan az Aspose
 Következő lépésként érdemes lehet az Aspose.Cells további funkcióit is felfedezni, mint például a diagramkészítés vagy a képletek kiértékelése, amelyek tovább bővítik a hasznosságát az adatfeldolgozó alkalmazásokban.
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells Java-hoz?**
-   - Ez egy olyan könyvtár, amely lehetővé teszi Excel fájlok programozott létrehozását, kezelését és mentését Java alkalmazásokon belül.
-2. **Hogyan kezdhetem el az Aspose.Cells használatát Java-ban?**
-   - Add hozzá az Aspose.Cells függőséget a projektedhez Maven vagy Gradle segítségével, és töltsd le a szükséges könyvtárakat a forrásukból. [letöltési oldal](https://releases.aspose.com/cells/java/).
-3. **Használhatom az Aspose.Cells-t licenc nélkül?**
-   - Igen, elkezdheti egy ingyenes próbaverzióval, de korlátozásokba ütközhet, például a vízjelezésbe a kimeneti fájlokon.
-4. **Hogyan módosíthatom a pivot táblák egyéb tulajdonságait az Aspose.Cells használatával?**
-   - Fedezze fel a `PivotTable` osztályban a [Aspose dokumentáció](https://reference.aspose.com/cells/java/) a különböző aspektusok, például a sormezők, oszlopmezők és egyebek testreszabására szolgáló metódusokhoz.
-5. **Milyen gyakori problémák merülnek fel az Excel-fájlok programozott kezelésekor?**
-   - Gyakori kihívások közé tartozik a fájl I/O kivételek kezelése, a nagy adathalmazok memória-kimerülés nélküli kezelése, valamint az Excel formátumok különböző verziói közötti kompatibilitás biztosítása.
+
+**Mi az Aspose.Cells Java-hoz?**  
+Ez egy olyan könyvtár, amely lehetővé teszi Excel fájlok programozott létrehozását, kezelését és mentését Java alkalmazásokon belül.
+
+**Hogyan kezdhetem el az Aspose.Cells használatát Java-ban?**  
+Add hozzá az Aspose.Cells függőséget a projektedhez Maven vagy Gradle segítségével, és töltsd le a szükséges könyvtárakat a forrásukból. [letöltési oldal](https://releases.aspose.com/cells/java/).
+
+**Használhatom az Aspose.Cells-t licenc nélkül?**  
+Igen, elkezdheti egy ingyenes próbaverzióval, de korlátozásokba ütközhet, például a vízjelezésbe a kimeneti fájlokon.
+
+**Hogyan módosíthatom a pivot táblák egyéb tulajdonságait az Aspose.Cells használatával?**  
+Fedezze fel a `PivotTable` osztályban a [Aspose dokumentáció](https://reference.aspose.com/cells/java/) a különböző aspektusok, például a sormezők, oszlopmezők és egyebek testreszabására szolgáló metódusokhoz.
+
+**Milyen gyakori problémák merülnek fel az Excel-fájlok programozott kezelésekor?**  
+Gyakori kihívások közé tartozik a fájl I/O kivételek kezelése, a nagy adathalmazok memória-kimerülés nélküli kezelése, valamint az Excel formátumok különböző verziói közötti kompatibilitás biztosítása.
 
 ## Erőforrás
 - [Aspose.Cells Java-dokumentációhoz](https://reference.aspose.com/cells/java/)

@@ -175,16 +175,21 @@ Experimente agregando estructuras de marcadores más complejas o integrando esta
 **Llamada a la acción**¡Pruebe implementar estas soluciones en sus proyectos y vea cómo transforman la accesibilidad a los datos!
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo instalo Aspose.Cells para Java?**
-   - Utilice Maven o Gradle para incluir la dependencia como se muestra arriba.
-2. **¿Puedo usar esto con versiones anteriores de archivos de Excel?**
-   - Sí, Aspose.Cells admite una amplia gama de formatos y versiones de archivos.
-3. **¿Qué pasa si mis marcadores no aparecen en el PDF?**
-   - Asegúrese de que sus opciones de guardado estén configuradas correctamente para incluir marcadores.
-4. **¿Cómo puedo administrar libros grandes de Excel de manera eficiente?**
-   - Optimizar la estructura de datos y utilizar técnicas de gestión de memoria.
-5. **¿Existe un límite en la cantidad de submarcadores que puedo crear?**
-   - No hay un límite estricto, pero tenga en cuenta los impactos en la legibilidad y el rendimiento.
+
+**¿Cómo instalo Aspose.Cells para Java?**  
+Utilice Maven o Gradle para incluir la dependencia como se muestra arriba.
+
+**¿Puedo usar esto con versiones anteriores de archivos de Excel?**  
+Sí, Aspose.Cells admite una amplia gama de formatos y versiones de archivos.
+
+**¿Qué pasa si mis marcadores no aparecen en el PDF?**  
+Asegúrese de que sus opciones de guardado estén configuradas correctamente para incluir marcadores.
+
+**¿Cómo puedo administrar libros grandes de Excel de manera eficiente?**  
+Optimizar la estructura de datos y utilizar técnicas de gestión de memoria.
+
+**¿Existe un límite en la cantidad de submarcadores que puedo crear?**  
+No hay un límite estricto, pero tenga en cuenta los impactos en la legibilidad y el rendimiento.
 
 ## Recursos
 - [Documentación de Aspose.Cells](https://reference.aspose.com/cells/java/)

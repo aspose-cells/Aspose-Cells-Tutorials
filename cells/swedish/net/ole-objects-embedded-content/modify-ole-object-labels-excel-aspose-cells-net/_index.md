@@ -112,20 +112,21 @@ När du arbetar med stora filer eller många OLE-objekt:
 Du har nu lärt dig hur du kommer åt och ändrar etiketterna för OLE-objekt med hjälp av Aspose.Cells för .NET. Den här funktionen kan avsevärt förbättra din förmåga att automatisera och effektivisera Excel-filhantering i dina applikationer. För ytterligare utforskning kan du överväga att utforska andra funktioner som erbjuds av Aspose.Cells, som diagrammanipulation eller dataimport/exportfunktioner.
 
 ## FAQ-sektion
-1. **Vad är ett OLE-objekt i Excel?**
-   Ett OLE-objekt (Object Linking and Embedding) gör det möjligt att bädda in filer från olika applikationer i Excel-ark.
 
-2. **Kan jag ändra flera OLE-objekt samtidigt med Aspose.Cells?**
-   Ja, du kan iterera igenom `OleObjects` samling för att komma åt och modifiera varje objekt individuellt.
+**Vad är ett OLE-objekt i Excel?**  
+Ett OLE-objekt (Object Linking and Embedding) gör det möjligt att bädda in filer från olika applikationer i Excel-ark.
 
-3. **Finns det en gräns för antalet OLE-objekt jag kan hantera i en Excel-fil med Aspose.Cells?**
-   Även om Aspose.Cells hanterar stora filer effektivt, kan prestandan variera beroende på systemresurser.
+**Kan jag ändra flera OLE-objekt samtidigt med Aspose.Cells?**  
+Ja, du kan iterera igenom `OleObjects` samling för att komma åt och modifiera varje objekt individuellt.
 
-4. **Hur hanterar jag fel vid åtkomst till OLE-objekt?**
-   Implementera try-catch-block för att smidigt hantera undantag som kan uppstå under filmanipulation.
+**Finns det en gräns för antalet OLE-objekt jag kan hantera i en Excel-fil med Aspose.Cells?**  
+Även om Aspose.Cells hanterar stora filer effektivt, kan prestandan variera beroende på systemresurser.
 
-5. **Kan jag använda Aspose.Cells för .NET i en icke-.NET-miljö?**
-   Även om Aspose främst är utformat för .NET, erbjuder versioner av sina bibliotek för andra miljöer som Java och C++.
+**Hur hanterar jag fel vid åtkomst till OLE-objekt?**  
+Implementera try-catch-block för att smidigt hantera undantag som kan uppstå under filmanipulation.
+
+**Kan jag använda Aspose.Cells för .NET i en icke-.NET-miljö?**  
+Även om Aspose främst är utformat för .NET, erbjuder versioner av sina bibliotek för andra miljöer som Java och C++.
 
 ## Resurser
 - **Dokumentation**: [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/)

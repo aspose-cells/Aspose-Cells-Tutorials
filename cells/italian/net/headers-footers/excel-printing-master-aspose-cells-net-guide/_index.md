@@ -147,16 +147,21 @@ Ora hai le competenze per stampare pagine specifiche da cartelle di lavoro e fog
 - Integrare queste funzionalità in progetti più ampi per automatizzare i flussi di lavoro dei documenti.
 
 ## Sezione FAQ
-1. **Quali sono i requisiti di sistema per utilizzare Aspose.Cells per .NET?**
-   - Compatibile con .NET Framework versione 4.6 o successive e con le applicazioni .NET Core/Standard.
-2. **Come posso gestire gli errori della stampante durante l'utilizzo di Aspose.Cells?**
-   - Controllare la connettività della stampante, accertarsi che il nome della stampante sia corretto e verificare la validità dell'intervallo di pagine nel codice.
-3. **Posso stampare su un file PDF invece che su una stampante fisica?**
-   - Sì, configura `ImageOrPrintOptions` per salvare l'output come PDF per un'ulteriore distribuzione o per scopi di archiviazione.
-4. **Cosa devo fare se riscontro problemi di licenza con Aspose.Cells?**
-   - Rivedi la configurazione della tua licenza e contattaci [Supporto Aspose](https://forum.aspose.com/c/cells/9) se necessario.
-5. **Ci sono delle limitazioni quando si stampano cartelle di lavoro di grandi dimensioni?**
-   - Le prestazioni possono variare in base alle risorse del sistema; per un'elaborazione ottimale, si consiglia di suddividere i documenti di grandi dimensioni.
+
+**Quali sono i requisiti di sistema per utilizzare Aspose.Cells per .NET?**  
+Compatibile con .NET Framework versione 4.6 o successive e con le applicazioni .NET Core/Standard.
+
+**Come posso gestire gli errori della stampante durante l'utilizzo di Aspose.Cells?**  
+Controllare la connettività della stampante, accertarsi che il nome della stampante sia corretto e verificare la validità dell'intervallo di pagine nel codice.
+
+**Posso stampare su un file PDF invece che su una stampante fisica?**  
+Sì, configura `ImageOrPrintOptions` per salvare l'output come PDF per un'ulteriore distribuzione o per scopi di archiviazione.
+
+**Cosa devo fare se riscontro problemi di licenza con Aspose.Cells?**  
+Rivedi la configurazione della tua licenza e contattaci [Supporto Aspose](https://forum.aspose.com/c/cells/9) se necessario.
+
+**Ci sono delle limitazioni quando si stampano cartelle di lavoro di grandi dimensioni?**  
+Le prestazioni possono variare in base alle risorse del sistema; per un'elaborazione ottimale, si consiglia di suddividere i documenti di grandi dimensioni.
 
 ## Risorse
 - **Documentazione**: Esplora le guide complete su [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/net/).

@@ -131,20 +131,21 @@ Anda telah mempelajari cara mengekspor properti kustom dari file Excel ke PDF me
 **Következő lépések**: Bereksperimenlah dengan fungsionalitas Aspose.Cells lainnya untuk memperluas kemampuan aplikasi Java Anda.
 
 ## GYIK szekció
-1. **Apa perbedaan antara properti kustom di Excel dan properti standar?**
-   - Properti kustom adalah bidang metadata yang ditentukan pengguna yang ditambahkan untuk informasi tertentu, sementara properti standar menyertakan detail bawaan seperti penulis dan judul.
-   
-2. **Bagaimana saya dapat menangani file Excel besar dengan Aspose.Cells secara efisien?**
-   - Gunakan teknik manajemen memori seperti membuang objek segera untuk mencegah penggunaan memori berlebihan.
 
-3. **Dapatkah saya mengekspor properti khusus menggunakan versi uji coba Aspose.Cells?**
-   - Ya, tetapi beberapa fitur mungkin terbatas tanpa menerapkan berkas lisensi yang valid.
+**Apa perbedaan antara properti kustom di Excel dan properti standar?**  
+Properti kustom adalah bidang metadata yang ditentukan pengguna yang ditambahkan untuk informasi tertentu, sementara properti standar menyertakan detail bawaan seperti penulis dan judul.
 
-4. **Apa manfaat mengekspor metadata Excel ke PDF?**
-   - Ini menyediakan format yang tidak dapat diedit untuk berbagi dan mengarsipkan metadata, memastikan konsistensi di berbagai platform.
+**Bagaimana saya dapat menangani file Excel besar dengan Aspose.Cells secara efisien?**  
+Gunakan teknik manajemen memori seperti membuang objek segera untuk mencegah penggunaan memori berlebihan.
 
-5. **Apakah mungkin untuk mengotomatiskan proses ini dalam mode batch?**
-   - Tentu saja! Anda dapat menuliskan langkah-langkah ini dalam Java untuk menangani beberapa file secara terprogram.
+**Dapatkah saya mengekspor properti khusus menggunakan versi uji coba Aspose.Cells?**  
+Ya, tetapi beberapa fitur mungkin terbatas tanpa menerapkan berkas lisensi yang valid.
+
+**Apa manfaat mengekspor metadata Excel ke PDF?**  
+Ini menyediakan format yang tidak dapat diedit untuk berbagi dan mengarsipkan metadata, memastikan konsistensi di berbagai platform.
+
+**Apakah mungkin untuk mengotomatiskan proses ini dalam mode batch?**  
+Tentu saja! Anda dapat menuliskan langkah-langkah ini dalam Java untuk menangani beberapa file secara terprogram.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

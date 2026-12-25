@@ -144,16 +144,21 @@ Dans ce tutoriel, vous avez appris à automatiser la création de classeurs Exce
 **Appel à l'action :** Mettez en œuvre ces solutions dans votre prochain projet pour constater de visu leur impact puissant !
 
 ## Section FAQ
-1. **Comment puis-je intégrer Aspose.Cells avec d’autres systèmes ?**
-   - Utilisez des API pour la connectivité à la base de données ou l’intégration du stockage cloud.
-2. **Quelle est la configuration système requise pour utiliser Aspose.Cells ?**
-   - .NET Framework 4.0+ est requis, ainsi qu'un IDE compatible comme Visual Studio.
-3. **Puis-je créer des tableaux croisés dynamiques à l’aide d’Aspose.Cells ?**
-   - Oui, les tableaux croisés dynamiques peuvent être créés et manipulés par programmation.
-4. **Comment Aspose.Cells gère-t-il les grands ensembles de données ?**
-   - Il gère efficacement l'utilisation de la mémoire, mais envisage le traitement des données en continu pour les fichiers très volumineux.
-5. **Existe-t-il un support pour les types de graphiques personnalisés ?**
-   - Les graphiques standard sont pris en charge dès leur sortie de l'emballage, avec de nombreuses options de personnalisation disponibles.
+
+**Comment puis-je intégrer Aspose.Cells avec d’autres systèmes ?**  
+Utilisez des API pour la connectivité à la base de données ou l’intégration du stockage cloud.
+
+**Quelle est la configuration système requise pour utiliser Aspose.Cells ?**  
+.NET Framework 4.0+ est requis, ainsi qu'un IDE compatible comme Visual Studio.
+
+**Puis-je créer des tableaux croisés dynamiques à l’aide d’Aspose.Cells ?**  
+Oui, les tableaux croisés dynamiques peuvent être créés et manipulés par programmation.
+
+**Comment Aspose.Cells gère-t-il les grands ensembles de données ?**  
+Il gère efficacement l'utilisation de la mémoire, mais envisage le traitement des données en continu pour les fichiers très volumineux.
+
+**Existe-t-il un support pour les types de graphiques personnalisés ?**  
+Les graphiques standard sont pris en charge dès leur sortie de l'emballage, avec de nombreuses options de personnalisation disponibles.
 
 ## Ressources
 - [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/)

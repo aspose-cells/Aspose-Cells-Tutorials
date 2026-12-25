@@ -181,20 +181,20 @@ Explore outras funcionalidades do Aspose.Cells analisando sua extensa documenta�
 
 ## Seção de perguntas frequentes
 
-1. **Como instalo o Aspose.Cells para Java?**
-   - Use Maven ou Gradle como mostrado acima para adicionar a dependência ao seu projeto.
+**Como instalo o Aspose.Cells para Java?**  
+Use Maven ou Gradle como mostrado acima para adicionar a dependência ao seu projeto.
 
-2. **O que é uma célula mesclada?**
-   - Uma célula mesclada combina duas ou mais células em uma, útil para títulos e cabeçalhos.
+**O que é uma célula mesclada?**  
+Uma célula mesclada combina duas ou mais células em uma, útil para títulos e cabeçalhos.
 
-3. **Posso estilizar células mescladas de forma diferente das outras?**
-   - Sim, aplique estilos especificamente às células mescladas usando o objeto Estilo.
+**Posso estilizar células mescladas de forma diferente das outras?**  
+Sim, aplique estilos especificamente às células mescladas usando o objeto Estilo.
 
-4. **Como lidar com arquivos grandes do Excel com o Aspose.Cells?**
-   - Use técnicas de processamento em lote e otimize o gerenciamento de memória conforme sugerido.
+**Como lidar com arquivos grandes do Excel com o Aspose.Cells?**  
+Use técnicas de processamento em lote e otimize o gerenciamento de memória conforme sugerido.
 
-5. **Onde posso obter uma avaliação gratuita do Aspose.Cells para Java?**
-   - Faça o download em [Página de lançamento da Aspose](https://releases.aspose.com/cells/java/).
+**Onde posso obter uma avaliação gratuita do Aspose.Cells para Java?**  
+Faça o download em [Página de lançamento da Aspose](https://releases.aspose.com/cells/java/).
 
 ## Recursos
 - **Documentação**: Explore mais sobre a biblioteca em [Documentação do Aspose Cells](https://reference.aspose.com/cells/java)

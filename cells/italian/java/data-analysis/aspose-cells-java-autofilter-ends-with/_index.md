@@ -132,16 +132,20 @@ Pronti a potenziare ulteriormente le vostre competenze di automazione? Approfond
 
 ## Sezione FAQ
 
-1. **Come posso iniziare a usare Aspose.Cells per Java?** 
-   Aggiungere la dipendenza della libreria utilizzando Maven o Gradle, quindi ottenere una licenza da Aspose.
-2. **Posso applicare più filtri contemporaneamente?**
-   Sì, puoi concatenare diversi criteri di filtro per perfezionare ulteriormente il tuo set di dati.
-3. **Cosa succede se i miei dati non vengono filtrati come previsto?**
-   Assicurati che l'intervallo sia impostato correttamente e che il testo corrisponda esattamente alla distinzione tra maiuscole e minuscole.
-4. **Aspose.Cells è adatto ad applicazioni su larga scala?**
-   Assolutamente sì! È progettato per essere robusto, il che lo rende ideale per le soluzioni aziendali.
-5. **Dove posso trovare altri esempi di utilizzo dei filtri automatici?**
-   Esplora la documentazione ufficiale e i forum della community per casi d'uso avanzati ed esempi di codice.
+**Come posso iniziare a usare Aspose.Cells per Java?**  
+Aggiungere la dipendenza della libreria utilizzando Maven o Gradle, quindi ottenere una licenza da Aspose.
+
+**Posso applicare più filtri contemporaneamente?**  
+Sì, puoi concatenare diversi criteri di filtro per perfezionare ulteriormente il tuo set di dati.
+
+**Cosa succede se i miei dati non vengono filtrati come previsto?**  
+Assicurati che l'intervallo sia impostato correttamente e che il testo corrisponda esattamente alla distinzione tra maiuscole e minuscole.
+
+**Aspose.Cells è adatto ad applicazioni su larga scala?**  
+Assolutamente sì! È progettato per essere robusto, il che lo rende ideale per le soluzioni aziendali.
+
+**Dove posso trovare altri esempi di utilizzo dei filtri automatici?**  
+Esplora la documentazione ufficiale e i forum della community per casi d'uso avanzati ed esempi di codice.
 
 ## Risorse
 - [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/java/)

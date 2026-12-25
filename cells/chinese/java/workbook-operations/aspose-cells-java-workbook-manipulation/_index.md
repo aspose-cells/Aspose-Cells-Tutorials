@@ -158,16 +158,21 @@ excelWorkbook1.save(outDir + "/CWBetweenWorkbooks_out.xls");
 如需帮助或反馈，请加入 [Aspose 论坛](https://forum。aspose.com/c/cells/9).
 
 ## 常见问题解答部分
-1. **什么是 Aspose.Cells for Java？**
-   - 它是一个功能强大的库，用于在 Java 应用程序中以编程方式操作 Excel 文件。
-2. **如何使用 Aspose.Cells 处理大型 Excel 文件？**
-   - 优化内存设置并使用库提供的高效数据处理方法。
-3. **我可以使用 Aspose.Cells 格式化单元格吗？**
-   - 是的，您可以应用各种格式选项来改善工作簿的外观。
-4. **可以向单元格添加公式吗？**
-   - 当然！Aspose.Cells 支持在工作簿中添加和计算 Excel 公式。
-5. **如果我的库版本过时了，我该怎么办？**
-   - 检查 [Aspose下载页面](https://releases.aspose.com/cells/java/) 进行更新并相应地升级您的依赖项。
+
+**什么是 Aspose.Cells for Java？**  
+它是一个功能强大的库，用于在 Java 应用程序中以编程方式操作 Excel 文件。
+
+**如何使用 Aspose.Cells 处理大型 Excel 文件？**  
+优化内存设置并使用库提供的高效数据处理方法。
+
+**我可以使用 Aspose.Cells 格式化单元格吗？**  
+是的，您可以应用各种格式选项来改善工作簿的外观。
+
+**可以向单元格添加公式吗？**  
+当然！Aspose.Cells 支持在工作簿中添加和计算 Excel 公式。
+
+**如果我的库版本过时了，我该怎么办？**  
+检查 [Aspose下载页面](https://releases.aspose.com/cells/java/) 进行更新并相应地升级您的依赖项。
 
 ## 资源
 - **文档**：查看详细指南 [Aspose.Cells Java文档](https://reference。aspose.com/cells/java/).

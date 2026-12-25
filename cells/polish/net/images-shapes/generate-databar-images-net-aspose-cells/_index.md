@@ -140,16 +140,21 @@ Poznaj dodatkowe funkcje pakietu Aspose.Cells, takie jak możliwości tworzenia 
 Gotowy do wdrożenia tych technik w swoich projektach? Eksperymentuj z różnymi zestawami danych i formatami warunkowymi, aby odkryć pełny potencjał pasków danych!
 
 ## Sekcja FAQ
-1. **Do czego służy Aspose.Cells for .NET?**
-   - Jest to biblioteka umożliwiająca programistyczne zarządzanie plikami Excela, umożliwiająca programistom łatwe tworzenie, modyfikowanie i wizualizację danych.
-2. **Czy mogę generować obrazy przy użyciu innych typów formatowania warunkowego?**
-   - Tak, Aspose.Cells obsługuje różne formaty, takie jak skala kolorów i ikony, które można także przekonwertować na obrazy.
-3. **W jaki sposób paski danych wzbogacają wizualizację danych?**
-   - Paski danych umożliwiają szybkie wizualne porównanie wartości w określonym zakresie, dzięki czemu łatwiej jest na pierwszy rzut oka identyfikować trendy lub wartości odstające.
-4. **Czy Aspose.Cells jest kompatybilny ze wszystkimi wersjami .NET?**
-   - Tak, obsługuje wiele wersji platformy .NET, co zapewnia szeroką kompatybilność w różnych środowiskach.
-5. **Jakie są najczęstsze problemy występujące podczas generowania pasków danych za pomocą Aspose.Cells?**
-   - Typowe wyzwania obejmują nieprawidłowe odwołania do komórek i ograniczenia licencyjne w okresach próbnych. Upewnij się, że konfiguracja jest prawidłowa, aby uniknąć tych pułapek.
+
+**Do czego służy Aspose.Cells for .NET?**  
+Jest to biblioteka umożliwiająca programistyczne zarządzanie plikami Excela, umożliwiająca programistom łatwe tworzenie, modyfikowanie i wizualizację danych.
+
+**Czy mogę generować obrazy przy użyciu innych typów formatowania warunkowego?**  
+Tak, Aspose.Cells obsługuje różne formaty, takie jak skala kolorów i ikony, które można także przekonwertować na obrazy.
+
+**W jaki sposób paski danych wzbogacają wizualizację danych?**  
+Paski danych umożliwiają szybkie wizualne porównanie wartości w określonym zakresie, dzięki czemu łatwiej jest na pierwszy rzut oka identyfikować trendy lub wartości odstające.
+
+**Czy Aspose.Cells jest kompatybilny ze wszystkimi wersjami .NET?**  
+Tak, obsługuje wiele wersji platformy .NET, co zapewnia szeroką kompatybilność w różnych środowiskach.
+
+**Jakie są najczęstsze problemy występujące podczas generowania pasków danych za pomocą Aspose.Cells?**  
+Typowe wyzwania obejmują nieprawidłowe odwołania do komórek i ograniczenia licencyjne w okresach próbnych. Upewnij się, że konfiguracja jest prawidłowa, aby uniknąć tych pułapek.
 
 ## Zasoby
 Aby uzyskać bardziej szczegółowe informacje, odwiedź następujące źródła:

@@ -144,20 +144,20 @@ Excel dosyalarınızı yükseltmeye hazır mısınız? Bugün Aspose.Cells ile d
 
 ## SSS Bölümü
 
-1. **Aspose.Cells for .NET ne için kullanılır?**
-   - Excel elektronik tablolarını programlı olarak oluşturmak, değiştirmek ve dönüştürmek için tasarlanmış bir kütüphanedir.
+**Aspose.Cells for .NET ne için kullanılır?**  
+Excel elektronik tablolarını programlı olarak oluşturmak, değiştirmek ve dönüştürmek için tasarlanmış bir kütüphanedir.
 
-2. **Kalın dışındaki yazı tiplerini değiştirebilir miyim?**
-   - Evet! Benzer yöntemleri kullanarak renk, boyut ve italik gibi çeşitli yönleri değiştirebilirsiniz.
+**Kalın dışındaki yazı tiplerini değiştirebilir miyim?**  
+Evet! Benzer yöntemleri kullanarak renk, boyut ve italik gibi çeşitli yönleri değiştirebilirsiniz.
 
-3. **Farklı hücrelere aynı anda birden fazla stili nasıl uygularım?**
-   - İstediğiniz hücre aralığında dolaşın ve stil ayarlarınızı tek tek veya toplu olarak uygulayın.
+**Farklı hücrelere aynı anda birden fazla stili nasıl uygularım?**  
+İstediğiniz hücre aralığında dolaşın ve stil ayarlarınızı tek tek veya toplu olarak uygulayın.
 
-4. **Aspose.Cells Excel'in tüm sürümleriyle uyumlu mudur?**
-   - Excel 97/2000'den XLSX gibi daha yeni formatlara kadar geniş bir yelpazeyi destekler.
+**Aspose.Cells Excel'in tüm sürümleriyle uyumlu mudur?**  
+Excel 97/2000'den XLSX gibi daha yeni formatlara kadar geniş bir yelpazeyi destekler.
 
-5. **Aspose.Cells for .NET hakkında daha fazla kaynağı nerede bulabilirim?**
-   - Şuna bir göz atın: [resmi belgeler](https://reference.aspose.com/cells/net/) ve detaylı kılavuzlar ve destek için topluluk forumları.
+**Aspose.Cells for .NET hakkında daha fazla kaynağı nerede bulabilirim?**  
+Şuna bir göz atın: [resmi belgeler](https://reference.aspose.com/cells/net/) ve detaylı kılavuzlar ve destek için topluluk forumları.
 
 ## Kaynaklar
 - **Belgeleme**: Aspose.Cells özelliklerinin kullanımına ilişkin kapsamlı kılavuz. [Burayı ziyaret edin](https://reference.aspose.com/cells/net/)

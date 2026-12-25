@@ -110,16 +110,20 @@ Készen állsz kipróbálni? Látogass el a [Aspose dokumentáció](https://refe
 
 ## GYIK szekció
 
-1. **Hogyan konvertálhatok csak bizonyos munkalapokat képpé?**
-   - Használat `WorkbookRender` a kijelölt munkalapokkal úgy, hogy renderelés előtt indexeli őket.
-2. **Az Aspose.Cells hatékonyan tudja kezelni a nagy Excel fájlokat?**
-   - Igen, de biztosítsa az optimális memóriakezelést, és esetleg módosítsa a JVM beállításait a jobb teljesítmény érdekében.
-3. **Milyen más fájlformátumokba exportálhatok a TIFF-en kívül?**
-   - Az Aspose.Cells több képtípust támogat, beleértve a PNG-t, JPEG-et és BMP-t.
-4. **Hogyan oldhatom meg az Aspose.Cells renderelési problémáit?**
-   - Ellenőrizd a `ImageOrPrintOptions` konfigurációt, és győződjön meg arról, hogy a munkafüzet megfelelően be van töltve a renderelés előtt.
-5. **Lehetséges automatizálni ezt a folyamatot a rendszeres jelentési igények kielégítésére?**
-   - Természetesen! Az Aspose.Cells segítségével szkripteket ütemezhetsz a jelentések meghatározott időközönkénti exportálásához.
+**Hogyan konvertálhatok csak bizonyos munkalapokat képpé?**  
+Használat `WorkbookRender` a kijelölt munkalapokkal úgy, hogy renderelés előtt indexeli őket.
+
+**Az Aspose.Cells hatékonyan tudja kezelni a nagy Excel fájlokat?**  
+Igen, de biztosítsa az optimális memóriakezelést, és esetleg módosítsa a JVM beállításait a jobb teljesítmény érdekében.
+
+**Milyen más fájlformátumokba exportálhatok a TIFF-en kívül?**  
+Az Aspose.Cells több képtípust támogat, beleértve a PNG-t, JPEG-et és BMP-t.
+
+**Hogyan oldhatom meg az Aspose.Cells renderelési problémáit?**  
+Ellenőrizd a `ImageOrPrintOptions` konfigurációt, és győződjön meg arról, hogy a munkafüzet megfelelően be van töltve a renderelés előtt.
+
+**Lehetséges automatizálni ezt a folyamatot a rendszeres jelentési igények kielégítésére?**  
+Természetesen! Az Aspose.Cells segítségével szkripteket ütemezhetsz a jelentések meghatározott időközönkénti exportálásához.
 
 ## Erőforrás
 - [Aspose dokumentáció](https://reference.aspose.com/cells/java/)

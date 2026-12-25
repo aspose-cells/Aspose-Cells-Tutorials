@@ -132,20 +132,20 @@ Ya domina la vinculación dinámica de rangos de celdas a etiquetas de datos de 
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Cells para .NET?**
-   - Una potente biblioteca para administrar y manipular archivos de Excel mediante programación con soporte para diversas funciones, incluida la personalización de gráficos.
+**¿Qué es Aspose.Cells para .NET?**  
+Una potente biblioteca para administrar y manipular archivos de Excel mediante programación con soporte para diversas funciones, incluida la personalización de gráficos.
 
-2. **¿Cómo configuro una licencia temporal para Aspose.Cells?**
-   - Puede solicitar una licencia temporal a través de [Sitio web de Aspose](https://purchase.aspose.com/temporary-license/).
+**¿Cómo configuro una licencia temporal para Aspose.Cells?**  
+Puede solicitar una licencia temporal a través de [Sitio web de Aspose](https://purchase.aspose.com/temporary-license/).
 
-3. **¿Puedo usar Aspose.Cells para crear gráficos desde cero?**
-   - Sí, puedes crear y manipular gráficos de Excel mediante programación utilizando Aspose.Cells.
+**¿Puedo usar Aspose.Cells para crear gráficos desde cero?**  
+Sí, puedes crear y manipular gráficos de Excel mediante programación utilizando Aspose.Cells.
 
-4. **¿Cuáles son algunos problemas de rendimiento comunes con Aspose.Cells?**
-   - El manejo de archivos grandes y el uso de memoria pueden afectar el rendimiento; se recomienda optimizar el código para lograr una mayor eficiencia.
+**¿Cuáles son algunos problemas de rendimiento comunes con Aspose.Cells?**  
+El manejo de archivos grandes y el uso de memoria pueden afectar el rendimiento; se recomienda optimizar el código para lograr una mayor eficiencia.
 
-5. **¿Cómo puedo solucionar problemas de visualización de etiquetas de datos en mi gráfico?**
-   - Asegúrese de que el rango de celdas especificado sea correcto, verifique que `ShowCellRange` se establece en verdadero y verifica el nombre de la hoja utilizada en el `LinkedSource`.
+**¿Cómo puedo solucionar problemas de visualización de etiquetas de datos en mi gráfico?**  
+Asegúrese de que el rango de celdas especificado sea correcto, verifique que `ShowCellRange` se establece en verdadero y verifica el nombre de la hoja utilizada en el `LinkedSource`.
 
 ## Recursos
 

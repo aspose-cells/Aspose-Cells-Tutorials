@@ -119,16 +119,21 @@ Az optimális teljesítmény érdekében az Aspose.Cells használatakor:
 Tutorial ini menyediakan pendekatan terperinci untuk menangani kesalahan selama konversi Excel ke PDF menggunakan Aspose.Cells untuk Java. Ini memastikan aplikasi Anda memproses file dengan lancar, bahkan saat terjadi masalah kecil pada data sumber. Jelajahi fitur-fitur yang lebih canggih yang ditawarkan oleh Aspose.Cells, seperti pemformatan dan penanganan bagan dalam PDF, sebagai langkah selanjutnya.
 
 ## GYIK szekció
-1. **Bagaimana jika saya mengalami masalah lisensi dengan Aspose.Cells?**
-   - Pastikan Anda telah mengajukan lisensi dengan benar. Kunjungi [Az Aspose vásárlási oldala](https://purchase.aspose.com/buy) untuk rincian lebih lanjut tentang cara memperoleh lisensi.
-2. **Bagaimana cara mengoptimalkan penggunaan memori saat mengonversi file Excel berukuran besar?**
-   - Memecah buku kerja menjadi bagian-bagian yang lebih kecil atau mengoptimalkan data sebelum konversi.
-3. **Bisakah saya mengonversi hanya lembar tertentu ke PDF?**
-   - Ya, tetapkan lembar tertentu untuk konversi menggunakan `PdfSaveOptions`.
-4. **Versi Java apa yang kompatibel dengan Aspose.Cells untuk Java?**
-   - Aspose.Cells mendukung sebagian besar versi Java modern. Periksa [Aspose dokumentáció](https://reference.aspose.com/cells/java/) untuk mengetahui secara spesifik.
-5. **Di mana saya dapat menemukan lebih banyak contoh dan dukungan?**
-   - Látogassa meg a [Aspose fórum](https://forum.aspose.com/c/cells/9) atau cek resminya [dokumentáció](https://reference.aspose.com/cells/java/).
+
+**Bagaimana jika saya mengalami masalah lisensi dengan Aspose.Cells?**  
+Pastikan Anda telah mengajukan lisensi dengan benar. Kunjungi [Az Aspose vásárlási oldala](https://purchase.aspose.com/buy) untuk rincian lebih lanjut tentang cara memperoleh lisensi.
+
+**Bagaimana cara mengoptimalkan penggunaan memori saat mengonversi file Excel berukuran besar?**  
+Memecah buku kerja menjadi bagian-bagian yang lebih kecil atau mengoptimalkan data sebelum konversi.
+
+**Bisakah saya mengonversi hanya lembar tertentu ke PDF?**  
+Ya, tetapkan lembar tertentu untuk konversi menggunakan `PdfSaveOptions`.
+
+**Versi Java apa yang kompatibel dengan Aspose.Cells untuk Java?**  
+Aspose.Cells mendukung sebagian besar versi Java modern. Periksa [Aspose dokumentáció](https://reference.aspose.com/cells/java/) untuk mengetahui secara spesifik.
+
+**Di mana saya dapat menemukan lebih banyak contoh dan dukungan?**  
+Látogassa meg a [Aspose fórum](https://forum.aspose.com/c/cells/9) atau cek resminya [dokumentáció](https://reference.aspose.com/cells/java/).
 
 ## Erőforrás
 - **Dokumentáció**: [Referensi Java Aspose.Cells](https://reference.aspose.com/cells/java/)

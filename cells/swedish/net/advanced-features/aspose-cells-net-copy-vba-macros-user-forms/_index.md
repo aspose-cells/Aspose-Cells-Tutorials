@@ -172,20 +172,21 @@ Utforska ytterligare funktioner som erbjuds av Aspose.Cells, såsom avancerad da
 Redo att ta dina Excel-projekt till nästa nivå? Testa att implementera den här lösningen i din miljö idag!
 
 ## FAQ-sektion
-1. **Vad är Aspose.Cells för .NET?**
-   - Ett bibliotek för att hantera Excel-filer programmatiskt.
 
-2. **Hur får jag en licens för Aspose.Cells?**
-   - Besök [Asposes köpsida](https://purchase.aspose.com/buy) eller ansöka om ett tillfälligt körkort.
+**Vad är Aspose.Cells för .NET?**  
+Ett bibliotek för att hantera Excel-filer programmatiskt.
 
-3. **Kan jag bara kopiera specifika makron från källarbetsboken?**
-   - Ja, genom att iterera över moduler och välja de du vill överföra.
+**Hur får jag en licens för Aspose.Cells?**  
+Besök [Asposes köpsida](https://purchase.aspose.com/buy) eller ansöka om ett tillfälligt körkort.
 
-4. **Vad händer om min målarbok redan innehåller VBA-kod?**
-   - Den befintliga koden kommer att skrivas över om den inte specifikt hanteras i din implementeringslogik.
+**Kan jag bara kopiera specifika makron från källarbetsboken?**  
+Ja, genom att iterera över moduler och välja de du vill överföra.
 
-5. **Hur hanterar jag fel under kopieringsprocessen?**
-   - Använd try-catch-block för felhantering och felsökningsmeddelanden.
+**Vad händer om min målarbok redan innehåller VBA-kod?**  
+Den befintliga koden kommer att skrivas över om den inte specifikt hanteras i din implementeringslogik.
+
+**Hur hanterar jag fel under kopieringsprocessen?**  
+Använd try-catch-block för felhantering och felsökningsmeddelanden.
 
 ## Resurser
 - [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/)

@@ -135,16 +135,21 @@ Bu eğitimde, Aspose.Cells for Java kullanarak bir Excel çalışma sayfasında 
 E-tablo görevlerinizi daha da otomatikleştirmek ve optimize etmek için diğer Aspose.Cells özelliklerini deneyin. Daha gelişmiş işlevler için belgelerine daha derinlemesine dalın!
 
 ## SSS Bölümü
-1. **Bireysel satır yüksekliklerini nasıl ayarlarım?**
-   - Kullanmak `getCells().setRowHeight(row, height)` yöntem nerede `row` endeks ve `height` puan olarak.
-2. **Benzer şekilde sütun genişliklerini de ayarlayabilir miyim?**
-   - Evet, kullan `setColumnWidth(columnIndex, widthInPoints)` sütunlar için.
-3. **Ya Aspose.Cells sürümüm güncel değilse?**
-   - Yeni özelliklere ve hata düzeltmelerine erişmek için bağımlılıklarınızı en son kararlı sürüme güncelleyin.
-4. **Dosya işlemleri sırasında istisnaları nasıl ele alırım?**
-   - Hataları zarif bir şekilde yönetmek için dosya işlemlerinin etrafına try-catch blokları uygulayın.
-5. **Aspose.Cells kullanımına dair daha fazla örneği nerede bulabilirim?**
-   - Resmi keşfedin [Aspose.Cells Java Referansı](https://reference.aspose.com/cells/java/) Kapsamlı kılavuzlar ve kod örnekleri için.
+
+**Bireysel satır yüksekliklerini nasıl ayarlarım?**  
+Kullanmak `getCells().setRowHeight(row, height)` yöntem nerede `row` endeks ve `height` puan olarak.
+
+**Benzer şekilde sütun genişliklerini de ayarlayabilir miyim?**  
+Evet, kullan `setColumnWidth(columnIndex, widthInPoints)` sütunlar için.
+
+**Ya Aspose.Cells sürümüm güncel değilse?**  
+Yeni özelliklere ve hata düzeltmelerine erişmek için bağımlılıklarınızı en son kararlı sürüme güncelleyin.
+
+**Dosya işlemleri sırasında istisnaları nasıl ele alırım?**  
+Hataları zarif bir şekilde yönetmek için dosya işlemlerinin etrafına try-catch blokları uygulayın.
+
+**Aspose.Cells kullanımına dair daha fazla örneği nerede bulabilirim?**  
+Resmi keşfedin [Aspose.Cells Java Referansı](https://reference.aspose.com/cells/java/) Kapsamlı kılavuzlar ve kod örnekleri için.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Cells Java Referansı](https://reference.aspose.com/cells/java/)

@@ -147,16 +147,20 @@ I den här handledningen har du lärt dig hur du instansierar och formaterar Exc
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Cells för .NET?**
-   - Ett omfattande bibliotek för att hantera Excel-filer programmatiskt i .NET-miljöer.
-2. **Hur installerar jag Aspose.Cells för .NET?**
-   - Använd .NET CLI eller NuGet Package Manager för att lägga till den som ett beroende i ditt projekt.
-3. **Kan jag använda Aspose.Cells utan licens?**
-   - Ja, men med begränsad funktionalitet. Överväg att skaffa en tillfällig eller köpt licens för att få fullständiga funktioner.
-4. **Vilka är vanliga problem när man använder Aspose.Cells?**
-   - Se till att du har rätt version av .NET och att biblioteket är korrekt licensierat för alla funktioner.
-5. **Var kan jag hitta stöd om jag stöter på problem?**
-   - Besök [Aspose-forumet](https://forum.aspose.com/c/cells/9) för stöd från samhället och myndigheterna.
+**Vad är Aspose.Cells för .NET?**  
+Ett omfattande bibliotek för att hantera Excel-filer programmatiskt i .NET-miljöer.
+
+**Hur installerar jag Aspose.Cells för .NET?**  
+Använd .NET CLI eller NuGet Package Manager för att lägga till den som ett beroende i ditt projekt.
+
+**Kan jag använda Aspose.Cells utan licens?**  
+Ja, men med begränsad funktionalitet. Överväg att skaffa en tillfällig eller köpt licens för att få fullständiga funktioner.
+
+**Vilka är vanliga problem när man använder Aspose.Cells?**  
+Se till att du har rätt version av .NET och att biblioteket är korrekt licensierat för alla funktioner.
+
+**Var kan jag hitta stöd om jag stöter på problem?**  
+Besök [Aspose-forumet](https://forum.aspose.com/c/cells/9) för stöd från samhället och myndigheterna.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/cells/net/)

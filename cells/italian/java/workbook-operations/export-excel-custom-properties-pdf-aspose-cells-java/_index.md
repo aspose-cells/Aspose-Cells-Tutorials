@@ -131,20 +131,21 @@ Hai imparato come esportare proprietà personalizzate da un file Excel in un PDF
 **Prossimi passi**: Sperimenta altre funzionalità di Aspose.Cells per espandere le capacità delle tue applicazioni Java.
 
 ## Sezione FAQ
-1. **Qual è la differenza tra le proprietà personalizzate in Excel e quelle standard?**
-   - Le proprietà personalizzate sono campi di metadati definiti dall'utente aggiunti per informazioni specifiche, mentre le proprietà standard includono dettagli integrati come autore e titolo.
-   
-2. **Come posso gestire in modo efficiente file Excel di grandi dimensioni con Aspose.Cells?**
-   - Utilizzare tecniche di gestione della memoria, come l'eliminazione tempestiva degli oggetti, per evitare un utilizzo eccessivo della memoria.
 
-3. **Posso esportare proprietà personalizzate utilizzando una versione di prova di Aspose.Cells?**
-   - Sì, ma alcune funzionalità potrebbero essere limitate se non si applica un file di licenza valido.
+**Qual è la differenza tra le proprietà personalizzate in Excel e quelle standard?**  
+Le proprietà personalizzate sono campi di metadati definiti dall'utente aggiunti per informazioni specifiche, mentre le proprietà standard includono dettagli integrati come autore e titolo.
 
-4. **Quali sono i vantaggi dell'esportazione dei metadati di Excel in PDF?**
-   - Fornisce un formato non modificabile per la condivisione e l'archiviazione dei metadati, garantendo la coerenza su diverse piattaforme.
+**Come posso gestire in modo efficiente file Excel di grandi dimensioni con Aspose.Cells?**  
+Utilizzare tecniche di gestione della memoria, come l'eliminazione tempestiva degli oggetti, per evitare un utilizzo eccessivo della memoria.
 
-5. **È possibile automatizzare questo processo in modalità batch?**
-   - Assolutamente! Puoi scrivere questi passaggi in Java per gestire più file a livello di codice.
+**Posso esportare proprietà personalizzate utilizzando una versione di prova di Aspose.Cells?**  
+Sì, ma alcune funzionalità potrebbero essere limitate se non si applica un file di licenza valido.
+
+**Quali sono i vantaggi dell'esportazione dei metadati di Excel in PDF?**  
+Fornisce un formato non modificabile per la condivisione e l'archiviazione dei metadati, garantendo la coerenza su diverse piattaforme.
+
+**È possibile automatizzare questo processo in modalità batch?**  
+Assolutamente! Puoi scrivere questi passaggi in Java per gestire più file a livello di codice.
 
 ## Risorse
 - [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/java/)

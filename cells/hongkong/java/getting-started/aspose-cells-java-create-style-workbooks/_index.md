@@ -120,16 +120,21 @@ workbook.save(outDir + "/CFOnSUCharacters2_out.pdf", opts);
 - 探索 Aspose.Cells 支援的其他檔案格式。
 準備好迎接下一個挑戰了嗎？今天就嘗試在您的專案中實施解決方案！
 ## 常見問題部分
-1. **如何安裝 Aspose.Cells for Java？**
-   - 使用如上所述的 Maven 或 Gradle 依賴管理。
-2. **我可以使用 Aspose.Cells 以程式設定儲存格樣式嗎？**
-   - 是的，您可以套用各種樣式，包括字體、顏色和邊框來增強工作簿的外觀。
-3. **是否可以將 Excel 檔案儲存為 PDF 以外的格式？**
-   - 絕對地！ Aspose.Cells 支援多種檔案格式，如 XLSX、CSV、HTML 等。
-4. **如何使用 Aspose.Cells 處理大型資料集？**
-   - 考慮使用串流 API 或批次處理資料以實現高效的記憶體管理。
-5. **設計儲存格樣式時有哪些常見的陷阱？**
-   - 確保在將樣式物件套用到多個儲存格之前正確複製樣式對象，以避免意外的變更。
+
+**如何安裝 Aspose.Cells for Java？**  
+使用如上所述的 Maven 或 Gradle 依賴管理。
+
+**我可以使用 Aspose.Cells 以程式設定儲存格樣式嗎？**  
+是的，您可以套用各種樣式，包括字體、顏色和邊框來增強工作簿的外觀。
+
+**是否可以將 Excel 檔案儲存為 PDF 以外的格式？**  
+絕對地！ Aspose.Cells 支援多種檔案格式，如 XLSX、CSV、HTML 等。
+
+**如何使用 Aspose.Cells 處理大型資料集？**  
+考慮使用串流 API 或批次處理資料以實現高效的記憶體管理。
+
+**設計儲存格樣式時有哪些常見的陷阱？**  
+確保在將樣式物件套用到多個儲存格之前正確複製樣式對象，以避免意外的變更。
 
 ## 資源
 - [文件](https://reference.aspose.com/cells/java/)

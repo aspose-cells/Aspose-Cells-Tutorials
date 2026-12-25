@@ -164,16 +164,21 @@ Pour approfondir vos compétences :
 - Intégrez Aspose.Cells dans des applications plus larges pour exploiter tout son potentiel.
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Cells pour .NET ?**
-   - Une bibliothèque robuste pour la gestion des fichiers Excel dans les applications .NET, permettant la création et le style programmatiques des classeurs.
-2. **Comment installer Aspose.Cells pour .NET ?**
-   - Utilisez le gestionnaire de packages NuGet ou l’interface de ligne de commande .NET comme indiqué précédemment pour l’ajouter à votre projet.
-3. **Puis-je appliquer des styles à plusieurs cellules à la fois ?**
-   - Oui, en créant un objet de style et en l’appliquant à des cellules individuelles.
-4. **Quelles sont les utilisations courantes d’Aspose.Cells dans les applications métier ?**
-   - Les rapports financiers, l’analyse des données et la gestion des stocks sont des cas d’utilisation courants.
-5. **Comment enregistrer un fichier Excel à l'aide d'Aspose.Cells ?**
-   - Utilisez le `Save` méthode de l'objet Workbook pour conserver votre classeur à l'emplacement souhaité.
+
+**Qu'est-ce qu'Aspose.Cells pour .NET ?**  
+Une bibliothèque robuste pour la gestion des fichiers Excel dans les applications .NET, permettant la création et le style programmatiques des classeurs.
+
+**Comment installer Aspose.Cells pour .NET ?**  
+Utilisez le gestionnaire de packages NuGet ou l’interface de ligne de commande .NET comme indiqué précédemment pour l’ajouter à votre projet.
+
+**Puis-je appliquer des styles à plusieurs cellules à la fois ?**  
+Oui, en créant un objet de style et en l’appliquant à des cellules individuelles.
+
+**Quelles sont les utilisations courantes d’Aspose.Cells dans les applications métier ?**  
+Les rapports financiers, l’analyse des données et la gestion des stocks sont des cas d’utilisation courants.
+
+**Comment enregistrer un fichier Excel à l'aide d'Aspose.Cells ?**  
+Utilisez le `Save` méthode de l'objet Workbook pour conserver votre classeur à l'emplacement souhaité.
 
 ## Ressources
 Pour plus d'informations :

@@ -162,20 +162,20 @@ Trong hướng dẫn này, bạn đã học cách bảo mật các bảng tính 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Cells là gì?**
-   - Một thư viện mạnh mẽ để quản lý các tệp Excel trong môi trường .NET, cung cấp nhiều chức năng bao gồm cả bảo vệ trang tính.
+**Aspose.Cells là gì?**  
+Một thư viện mạnh mẽ để quản lý các tệp Excel trong môi trường .NET, cung cấp nhiều chức năng bao gồm cả bảo vệ trang tính.
 
-2. **Tôi phải xử lý lỗi như thế nào khi áp dụng bảo vệ bằng mật khẩu?**
-   - Đảm bảo bạn có đường dẫn tệp chính xác và giấy phép (nếu cần) được thiết lập đúng cách.
+**Tôi phải xử lý lỗi như thế nào khi áp dụng bảo vệ bằng mật khẩu?**  
+Đảm bảo bạn có đường dẫn tệp chính xác và giấy phép (nếu cần) được thiết lập đúng cách.
 
-3. **Tôi có thể chỉ bảo vệ những phần cụ thể của bảng tính không?**
-   - Có, Aspose.Cells cho phép kiểm soát chi tiết những thành phần được bảo vệ trong bảng tính.
+**Tôi có thể chỉ bảo vệ những phần cụ thể của bảng tính không?**  
+Có, Aspose.Cells cho phép kiểm soát chi tiết những thành phần được bảo vệ trong bảng tính.
 
-4. **Có thể xóa chế độ bảo vệ khỏi bảng tính không?**
-   - Hoàn toàn. Sử dụng `Unprotect` phương pháp với mật khẩu đúng.
+**Có thể xóa chế độ bảo vệ khỏi bảng tính không?**  
+Hoàn toàn. Sử dụng `Unprotect` phương pháp với mật khẩu đúng.
 
-5. **Aspose.Cells hỗ trợ những định dạng tệp nào để bảo vệ trang tính?**
-   - Nó hỗ trợ nhiều định dạng Excel khác nhau bao gồm XLS, XLSX, v.v.
+**Aspose.Cells hỗ trợ những định dạng tệp nào để bảo vệ trang tính?**  
+Nó hỗ trợ nhiều định dạng Excel khác nhau bao gồm XLS, XLSX, v.v.
 
 ## Tài nguyên
 

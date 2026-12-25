@@ -153,16 +153,20 @@ workbook.Save(dataDir + "DataImport.out.xls");
 
 ## 常见问题解答部分
 
-1. **如何安装 Aspose.Cells for .NET？**
-   - 使用前面所示的 NuGet 或 .NET CLI 将其添加到您的项目中。
-2. **我可以将此库与其他编程语言一起使用吗？**
-   - 是的，Aspose 为 Java、C++ 等提供了类似的库。
-3. **Aspose.Cells 支持哪些文件格式？**
-   - 它支持多种格式，包括 XLSX、CSV 和 PDF。
-4. **我可以导入的数据有限制吗？**
-   - 虽然没有严格的限制，但要注意大型数据集的内存使用情况。
-5. **我可以从 Excel 导出数据吗？**
-   - 是的，Aspose.Cells 也允许读取 Excel 文件。
+**如何安装 Aspose.Cells for .NET？**  
+使用前面所示的 NuGet 或 .NET CLI 将其添加到您的项目中。
+
+**我可以将此库与其他编程语言一起使用吗？**  
+是的，Aspose 为 Java、C++ 等提供了类似的库。
+
+**Aspose.Cells 支持哪些文件格式？**  
+它支持多种格式，包括 XLSX、CSV 和 PDF。
+
+**我可以导入的数据有限制吗？**  
+虽然没有严格的限制，但要注意大型数据集的内存使用情况。
+
+**我可以从 Excel 导出数据吗？**  
+是的，Aspose.Cells 也允许读取 Excel 文件。
 
 ## 资源
 - [文档](https://reference.aspose.com/cells/net/)

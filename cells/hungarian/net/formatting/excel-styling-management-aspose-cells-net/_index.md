@@ -139,20 +139,20 @@ Fedezze fel az Aspose.Cells további fejlett funkcióit a következővel kapcsol
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells .NET-hez?**
-   - Egy hatékony függvénykönyvtár az Excel-fájlok kezeléséhez .NET-ben, amely lehetővé teszi Excel-fájlok programozott létrehozását és módosítását.
+**Mi az Aspose.Cells .NET-hez?**  
+Egy hatékony függvénykönyvtár az Excel-fájlok kezeléséhez .NET-ben, amely lehetővé teszi Excel-fájlok programozott létrehozását és módosítását.
 
-2. **Hogyan telepíthetem az Aspose.Cells-t NuGet használatával?**
-   - Használat `dotnet add package Aspose.Cells` vagy `PM> NuGet\Install-Package Aspose.Cells`.
+**Hogyan telepíthetem az Aspose.Cells-t NuGet használatával?**  
+Használat `dotnet add package Aspose.Cells` vagy `PM> NuGet\Install-Package Aspose.Cells`.
 
-3. **Alkalmazhatok több stílust egyetlen cellára az Aspose.Cells segítségével?**
-   - Igen, különféle formázási beállításokat alkalmazhat az Excel-fájlok javítására.
+**Alkalmazhatok több stílust egyetlen cellára az Aspose.Cells segítségével?**  
+Igen, különféle formázási beállításokat alkalmazhat az Excel-fájlok javítására.
 
-4. **Mit tegyek, ha a könyvtár létrehozása sikertelen?**
-   - Ellenőrizd a jogosultságokat, és győződj meg róla, hogy a kód elérési útja helyes. A kivételeket szabályosan kezeld a kódodban.
+**Mit tegyek, ha a könyvtár létrehozása sikertelen?**  
+Ellenőrizd a jogosultságokat, és győződj meg róla, hogy a kód elérési útja helyes. A kivételeket szabályosan kezeld a kódodban.
 
-5. **Hol találok további forrásokat az Aspose.Cells .NET-hez való használatáról?**
-   - Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/net/) átfogó útmutatókért és példákért.
+**Hol találok további forrásokat az Aspose.Cells .NET-hez való használatáról?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/net/) átfogó útmutatókért és példákért.
 
 ## Erőforrás
 - **Dokumentáció:** Részletes API-referenciákat itt talál: [Aspose dokumentáció](https://reference.aspose.com/cells/net/).

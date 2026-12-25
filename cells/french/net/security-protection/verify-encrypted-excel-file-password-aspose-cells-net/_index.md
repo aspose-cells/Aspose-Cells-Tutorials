@@ -169,20 +169,20 @@ Prêt à approfondir ? Essayez la solution et explorez les vastes possibilités
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Cells pour .NET ?**
-   - Il s'agit d'une bibliothèque puissante qui permet aux développeurs de gérer les fichiers Excel par programmation dans les applications .NET.
+**Qu'est-ce qu'Aspose.Cells pour .NET ?**  
+Il s'agit d'une bibliothèque puissante qui permet aux développeurs de gérer les fichiers Excel par programmation dans les applications .NET.
 
-2. **Puis-je utiliser Aspose.Cells avec n’importe quelle version de .NET ?**
-   - Oui, il prend en charge les versions .NET Framework et .NET Core à partir de 4.5.
+**Puis-je utiliser Aspose.Cells avec n’importe quelle version de .NET ?**  
+Oui, il prend en charge les versions .NET Framework et .NET Core à partir de 4.5.
 
-3. **Comment gérer les exceptions lors de la vérification des mots de passe ?**
-   - Utilisez les blocs try-catch pour gérer avec élégance les erreurs telles que les chemins incorrects ou les mots de passe non valides.
+**Comment gérer les exceptions lors de la vérification des mots de passe ?**  
+Utilisez les blocs try-catch pour gérer avec élégance les erreurs telles que les chemins incorrects ou les mots de passe non valides.
 
-4. **Quels sont les problèmes courants liés à la gestion des flux de fichiers ?**
-   - Ne pas fermer correctement les flux peut entraîner des fuites de ressources et une corruption des données.
+**Quels sont les problèmes courants liés à la gestion des flux de fichiers ?**  
+Ne pas fermer correctement les flux peut entraîner des fuites de ressources et une corruption des données.
 
-5. **Existe-t-il une limite à la taille des fichiers Excel que je peux traiter ?**
-   - Bien qu'Aspose.Cells prenne en charge les fichiers volumineux, les performances peuvent varier en fonction des ressources système.
+**Existe-t-il une limite à la taille des fichiers Excel que je peux traiter ?**  
+Bien qu'Aspose.Cells prenne en charge les fichiers volumineux, les performances peuvent varier en fonction des ressources système.
 
 ## Ressources
 

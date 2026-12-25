@@ -123,16 +123,21 @@ Teraz wiesz, jak załadować plik ODS do aplikacji .NET przy użyciu Aspose.Cell
 Aby lepiej poznać funkcje Aspose.Cells, rozważ zagłębienie się w ich [dokumentacja](https://reference.aspose.com/cells/net/) lub eksperymentując z bardziej zaawansowanymi funkcjonalnościami dostępnymi w ich bibliotece.
 
 ## Sekcja FAQ
-1. **Jak obsługiwać duże zbiory danych za pomocą Aspose.Cells?**
-   - Aby zoptymalizować wydajność, wykonuj operacje zbiorcze i ostrożnie zarządzaj zasobami.
-2. **Czy mogę używać Aspose.Cells za darmo?**
-   - Tak, dostępna jest bezpłatna wersja próbna, jednak w przypadku dłuższego użytkowania może być potrzebna licencja.
-3. **Jakie formaty plików są obsługiwane przez Aspose.Cells?**
-   - Obsługuje różne formaty, w tym XLSX, ODS i CSV.
-4. **Jak rozwiązać problemy z licencją Aspose.Cells?**
-   - Aby uzyskać tymczasową lub pełną licencję na stronie internetowej, wykonaj poniższe czynności.
-5. **Gdzie mogę znaleźć pomoc, jeśli napotkam problemy?**
-   - Odwiedź [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9) po pomoc.
+
+**Jak obsługiwać duże zbiory danych za pomocą Aspose.Cells?**  
+Aby zoptymalizować wydajność, wykonuj operacje zbiorcze i ostrożnie zarządzaj zasobami.
+
+**Czy mogę używać Aspose.Cells za darmo?**  
+Tak, dostępna jest bezpłatna wersja próbna, jednak w przypadku dłuższego użytkowania może być potrzebna licencja.
+
+**Jakie formaty plików są obsługiwane przez Aspose.Cells?**  
+Obsługuje różne formaty, w tym XLSX, ODS i CSV.
+
+**Jak rozwiązać problemy z licencją Aspose.Cells?**  
+Aby uzyskać tymczasową lub pełną licencję na stronie internetowej, wykonaj poniższe czynności.
+
+**Gdzie mogę znaleźć pomoc, jeśli napotkam problemy?**  
+Odwiedź [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9) po pomoc.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/cells/net/)

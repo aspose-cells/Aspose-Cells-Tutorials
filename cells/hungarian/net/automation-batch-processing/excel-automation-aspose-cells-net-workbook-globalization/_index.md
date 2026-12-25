@@ -159,16 +159,21 @@ Megtanultad, hogyan használhatod az Aspose.Cells for .NET-et a munkafüzetműve
 A következő lépések magukban foglalhatják ezen automatizálási feladatok integrálását nagyobb munkafolyamatokba, vagy a könyvtár által támogatott egyéb fejlett Excel-műveletek feltárását.
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells fő felhasználási módja .NET-ben?**
-   - Az Excel-fájlok programozott automatizálására és kezelésére szolgál, növelve az adatkezelési feladatok termelékenységét.
-2. **Hogyan szabhatom testre a részösszegek nevét különböző nyelveken?**
-   - Egyéni megvalósítása `GlobalizationSettings` osztály- és felülíró metódusok, mint például `GetTotalName`.
-3. **Milyen teljesítménybeli szempontokat kell szem előtt tartanom?**
-   - A hatékony memóriakezelés és a minimális műveletszám kulcsfontosságú a nagyméretű Excel-fájlok kezelésekor.
-4. **Képes az Aspose.Cells összetett számításokat kezelni a munkafüzetekben?**
-   - Igen, a függvények széles skáláját támogatja, beleértve a részösszeg-számításokat és az egyéni képleteket.
-5. **Hol találok további forrásokat az Aspose.Cells-szel kapcsolatos további információkért?**
-   - Látogassa meg a [Aspose.Cells .NET dokumentáció](https://reference.aspose.com/cells/net/) és fedezze fel az elérhető [letöltések](https://releases.aspose.com/cells/net/).
+
+**Mi az Aspose.Cells fő felhasználási módja .NET-ben?**  
+Az Excel-fájlok programozott automatizálására és kezelésére szolgál, növelve az adatkezelési feladatok termelékenységét.
+
+**Hogyan szabhatom testre a részösszegek nevét különböző nyelveken?**  
+Egyéni megvalósítása `GlobalizationSettings` osztály- és felülíró metódusok, mint például `GetTotalName`.
+
+**Milyen teljesítménybeli szempontokat kell szem előtt tartanom?**  
+A hatékony memóriakezelés és a minimális műveletszám kulcsfontosságú a nagyméretű Excel-fájlok kezelésekor.
+
+**Képes az Aspose.Cells összetett számításokat kezelni a munkafüzetekben?**  
+Igen, a függvények széles skáláját támogatja, beleértve a részösszeg-számításokat és az egyéni képleteket.
+
+**Hol találok további forrásokat az Aspose.Cells-szel kapcsolatos további információkért?**  
+Látogassa meg a [Aspose.Cells .NET dokumentáció](https://reference.aspose.com/cells/net/) és fedezze fel az elérhető [letöltések](https://releases.aspose.com/cells/net/).
 
 ## Erőforrás
 - Dokumentáció: [Aspose.Cells .NET dokumentáció](https://reference.aspose.com/cells/net/)

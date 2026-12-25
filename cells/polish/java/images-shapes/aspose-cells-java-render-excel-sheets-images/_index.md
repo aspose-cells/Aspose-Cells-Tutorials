@@ -150,16 +150,20 @@ Opanowując Aspose.Cells for Java, możesz podnieść poziom swojej wizualizacji
 
 ## Sekcja FAQ
 
-1. **Jaki jest najlepszy format eksportowania arkuszy kalkulacyjnych jako obrazów?**
-   - Format JPEG jest powszechnie używany ze względu na równowagę między jakością i rozmiarem pliku.
-2. **Czy mogę dostosować rozdzielczość obrazu wyjściowego?**
-   - Tak, użyj `setHorizontalResolution` I `setVerticalResolution` metody w `ImageOrPrintOptions`.
-3. **Czy możliwe jest renderowanie tylko określonych arkuszy?**
-   - Oczywiście, wybieraj arkusze według indeksu lub nazwy podczas iteracji.
-4. **Jak rozwiązywać typowe problemy z renderowaniem?**
-   - Sprawdź, czy wszystkie zależności zostały poprawnie zainstalowane i czy podczas wykonywania nie wystąpiły żadne wyjątki.
-5. **Czy Aspose.Cells może wydajnie obsługiwać duże pliki Excela?**
-   - Tak, jest zoptymalizowany pod kątem wydajności, ale zapewnia odpowiednie zasoby systemowe.
+**Jaki jest najlepszy format eksportowania arkuszy kalkulacyjnych jako obrazów?**  
+Format JPEG jest powszechnie używany ze względu na równowagę między jakością i rozmiarem pliku.
+
+**Czy mogę dostosować rozdzielczość obrazu wyjściowego?**  
+Tak, użyj `setHorizontalResolution` I `setVerticalResolution` metody w `ImageOrPrintOptions`.
+
+**Czy możliwe jest renderowanie tylko określonych arkuszy?**  
+Oczywiście, wybieraj arkusze według indeksu lub nazwy podczas iteracji.
+
+**Jak rozwiązywać typowe problemy z renderowaniem?**  
+Sprawdź, czy wszystkie zależności zostały poprawnie zainstalowane i czy podczas wykonywania nie wystąpiły żadne wyjątki.
+
+**Czy Aspose.Cells może wydajnie obsługiwać duże pliki Excela?**  
+Tak, jest zoptymalizowany pod kątem wydajności, ale zapewnia odpowiednie zasoby systemowe.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/cells/java/)

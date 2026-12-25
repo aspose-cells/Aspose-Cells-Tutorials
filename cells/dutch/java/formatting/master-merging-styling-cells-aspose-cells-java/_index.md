@@ -144,16 +144,21 @@ In deze handleiding hebben we behandeld hoe je cellen effectief kunt samenvoegen
 **Volgende stappen:** Ontdek extra functionaliteiten zoals grafiekmanipulatie, voorwaardelijke opmaak en gegevensvalidatie met Aspose.Cells om uw Excel-verwerkingsmogelijkheden te verbeteren.
 
 ## FAQ-sectie
-1. **Kan ik cellen uit meerdere werkbladen samenvoegen?**
-   - Ja, maar u moet elk werkblad binnen dezelfde werkmap afzonderlijk verwerken.
-2. **Is tekstomloop beschikbaar voor alle celtypen?**
-   - Tekstomloop is primair ontworpen voor tekstcellen en heeft mogelijk geen invloed op formule- of afbeeldingcellen.
-3. **Welke invloed heeft automatisch aanpassen op de prestaties bij grote datasets?**
-   - Hoewel automatisch aanpassen de leesbaarheid verbetert, kan het de verwerkingstijd voor grote hoeveelheden gegevens verlengen. Optimaliseer dit door het selectief te gebruiken.
-4. **Kan ik een samenvoegingsbewerking in de code ongedaan maken?**
-   - Ja, u kunt cellen samenvoegen met behulp van `range.unMerge()` indien nodig.
-5. **Wat zijn enkele veelvoorkomende problemen bij het stylen van samengevoegde cellen?**
-   - Zorg ervoor dat stijlen na het samenvoegen worden toegepast om verkeerde uitlijning of onjuiste opmaak te voorkomen.
+
+**Kan ik cellen uit meerdere werkbladen samenvoegen?**  
+Ja, maar u moet elk werkblad binnen dezelfde werkmap afzonderlijk verwerken.
+
+**Is tekstomloop beschikbaar voor alle celtypen?**  
+Tekstomloop is primair ontworpen voor tekstcellen en heeft mogelijk geen invloed op formule- of afbeeldingcellen.
+
+**Welke invloed heeft automatisch aanpassen op de prestaties bij grote datasets?**  
+Hoewel automatisch aanpassen de leesbaarheid verbetert, kan het de verwerkingstijd voor grote hoeveelheden gegevens verlengen. Optimaliseer dit door het selectief te gebruiken.
+
+**Kan ik een samenvoegingsbewerking in de code ongedaan maken?**  
+Ja, u kunt cellen samenvoegen met behulp van `range.unMerge()` indien nodig.
+
+**Wat zijn enkele veelvoorkomende problemen bij het stylen van samengevoegde cellen?**  
+Zorg ervoor dat stijlen na het samenvoegen worden toegepast om verkeerde uitlijning of onjuiste opmaak te voorkomen.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/cells/java/)

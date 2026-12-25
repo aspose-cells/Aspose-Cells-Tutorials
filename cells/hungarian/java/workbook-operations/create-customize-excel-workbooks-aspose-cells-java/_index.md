@@ -159,16 +159,21 @@ public class SetDocumentProperties {
 Készen állsz a megvalósításra? Szerezz be egy ingyenes próbaverziót vagy ideiglenes licencet még ma!
 
 ## GYIK szekció
-1. **Mi a legjobb módja az Aspose.Cells for Java telepítésének a projektemben?**
-   - Használja a Maven vagy a Gradle függőségkezelést a korábban bemutatott módon.
-2. **Testreszabhatom a munkafüzet további tulajdonságait az Aspose.Cells használatával?**
-   - Igen, a beépített tulajdonságokon túl egyéni dokumentumtulajdonságokat is beállíthat.
-3. **Van-e korlátozás arra vonatkozóan, hogy hány munkafüzetet hozhatok létre egyszerre?**
-   - Nincsenek inherens korlátok; a rendszer kapacitásának megfelelően kezelje az erőforrásokat.
-4. **Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells-ben?**
-   - Optimalizálja a memóriakezelést, és fontolja meg a streamek használatát nagy fájlok feldolgozásához.
-5. **Hol találok haladóbb példákat az Aspose.Cells használatára?**
-   - Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/java/) átfogó útmutatókért és oktatóanyagokért.
+
+**Mi a legjobb módja az Aspose.Cells for Java telepítésének a projektemben?**  
+Használja a Maven vagy a Gradle függőségkezelést a korábban bemutatott módon.
+
+**Testreszabhatom a munkafüzet további tulajdonságait az Aspose.Cells használatával?**  
+Igen, a beépített tulajdonságokon túl egyéni dokumentumtulajdonságokat is beállíthat.
+
+**Van-e korlátozás arra vonatkozóan, hogy hány munkafüzetet hozhatok létre egyszerre?**  
+Nincsenek inherens korlátok; a rendszer kapacitásának megfelelően kezelje az erőforrásokat.
+
+**Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells-ben?**  
+Optimalizálja a memóriakezelést, és fontolja meg a streamek használatát nagy fájlok feldolgozásához.
+
+**Hol találok haladóbb példákat az Aspose.Cells használatára?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/java/) átfogó útmutatókért és oktatóanyagokért.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells Java referencia](https://reference.aspose.com/cells/java/)

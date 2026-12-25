@@ -161,16 +161,21 @@ Você aprendeu a usar o Aspose.Cells para .NET para gerenciar Tabelas Dinâmicas
 **Chamada para ação:** Implemente esta solução em seu próximo projeto e transforme seus fluxos de trabalho do Excel!
 
 ## Seção de perguntas frequentes
-1. **Como instalo o Aspose.Cells para .NET?**
-   - Use o gerenciador de pacotes NuGet ou o comando .NET CLI conforme descrito acima.
-2. **Posso usar o Aspose.Cells sem uma licença?**
-   - Sim, comece com um teste gratuito para avaliar os recursos.
-3. **Qual é a diferença entre totais gerais e subtotais em Tabelas Dinâmicas?**
-   - Os totais gerais fornecem um resumo geral para todas as linhas de dados, enquanto os subtotais oferecem resumos em diferentes níveis dentro da hierarquia de dados.
-4. **É possível automatizar tarefas do Excel usando Aspose.Cells?**
-   - Com certeza! O Aspose.Cells permite amplos recursos de automação em pastas de trabalho do Excel.
-5. **Onde posso encontrar mais recursos no Aspose.Cells?**
-   - Explorar o [documentação oficial](https://reference.aspose.com/cells/net/) e fóruns de suporte da comunidade para obter mais orientações.
+
+**Como instalo o Aspose.Cells para .NET?**  
+Use o gerenciador de pacotes NuGet ou o comando .NET CLI conforme descrito acima.
+
+**Posso usar o Aspose.Cells sem uma licença?**  
+Sim, comece com um teste gratuito para avaliar os recursos.
+
+**Qual é a diferença entre totais gerais e subtotais em Tabelas Dinâmicas?**  
+Os totais gerais fornecem um resumo geral para todas as linhas de dados, enquanto os subtotais oferecem resumos em diferentes níveis dentro da hierarquia de dados.
+
+**É possível automatizar tarefas do Excel usando Aspose.Cells?**  
+Com certeza! O Aspose.Cells permite amplos recursos de automação em pastas de trabalho do Excel.
+
+**Onde posso encontrar mais recursos no Aspose.Cells?**  
+Explorar o [documentação oficial](https://reference.aspose.com/cells/net/) e fóruns de suporte da comunidade para obter mais orientações.
 
 ## Recursos
 - Documentação: [Referência da API Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

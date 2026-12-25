@@ -158,20 +158,25 @@ Fedezze fel a fejlett funkciókat a [Aspose dokumentáció](https://reference.as
 
 ## GYIK szekció
 
-1. **Q:** Bagaimana cara menginstal Aspose.Cells untuk Java?
-   - **V:** Tambahkannya sebagai dependensi menggunakan Maven atau Gradle seperti yang ditunjukkan di bagian pengaturan.
+****  
+Bagaimana cara menginstal Aspose.Cells untuk Java?
+- **V:** Tambahkannya sebagai dependensi menggunakan Maven atau Gradle seperti yang ditunjukkan di bagian pengaturan.
 
-2. **Q:** Használhatom az Aspose.Cells-t licenc nélkül?
-   - **V:** Ya, tetapi dengan beberapa batasan. Uji coba gratis dapat membantu mengevaluasi fitur-fiturnya secara menyeluruh.
+****  
+Használhatom az Aspose.Cells-t licenc nélkül?
+- **V:** Ya, tetapi dengan beberapa batasan. Uji coba gratis dapat membantu mengevaluasi fitur-fiturnya secara menyeluruh.
 
-3. **Q:** Dalam format apa saya dapat menyimpan file Excel?
-   - **V:** Aspose.Cells mendukung berbagai format termasuk XLS, XLSX, dan CSV.
+****  
+Dalam format apa saya dapat menyimpan file Excel?
+- **V:** Aspose.Cells mendukung berbagai format termasuk XLS, XLSX, dan CSV.
 
-4. **Q:** Bagaimana cara menyesuaikan gaya sel lebih lanjut?
-   - **V:** Fedezze fel a `Style` metode kelas untuk konfigurasi tambahan seperti ukuran font atau warna.
+****  
+Bagaimana cara menyesuaikan gaya sel lebih lanjut?
+- **V:** Fedezze fel a `Style` metode kelas untuk konfigurasi tambahan seperti ukuran font atau warna.
 
-5. **Q:** Apakah Aspose.Cells cocok untuk aplikasi berskala besar?
-   - **V:** Ya, dioptimalkan untuk kinerja dan dapat menangani kumpulan data besar secara efisien.
+****  
+Apakah Aspose.Cells cocok untuk aplikasi berskala besar?
+- **V:** Ya, dioptimalkan untuk kinerja dan dapat menangani kumpulan data besar secara efisien.
 
 ## Erőforrás
 - **Dokumentáció:** [Referensi Java Aspose.Cells](https://reference.aspose.com/cells/java/)

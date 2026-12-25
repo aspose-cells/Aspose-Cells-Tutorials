@@ -139,20 +139,20 @@ Anda kini telah mempelajari cara mengonversi file Excel ke format XPS menggunaka
 
 ## GYIK szekció
 
-1. **Apa keuntungan beralih ke XPS?**
-   - XPS adalah format tata letak tetap yang ideal untuk menjaga kesetiaan dokumen di berbagai platform.
-   
-2. **Bisakah saya mengonversi beberapa lembar sekaligus?**
-   - Ya, menyimpan seluruh buku kerja karena XPS menangani semua lembar secara kolektif.
+**Apa keuntungan beralih ke XPS?**  
+XPS adalah format tata letak tetap yang ideal untuk menjaga kesetiaan dokumen di berbagai platform.
 
-3. **Hogyan kezeljem hatékonyan a nagy fájlokat?**
-   - Gunakan teknik manajemen memori dan optimalkan pengaturan gambar untuk menyeimbangkan kualitas dan kinerja.
+**Bisakah saya mengonversi beberapa lembar sekaligus?**  
+Ya, menyimpan seluruh buku kerja karena XPS menangani semua lembar secara kolektif.
 
-4. **Apakah Aspose.Cells kompatibel dengan .NET?**
-   - Meskipun tutorial ini berfokus pada Java, Aspose.Cells juga mendukung aplikasi .NET dengan lancar.
+**Hogyan kezeljem hatékonyan a nagy fájlokat?**  
+Gunakan teknik manajemen memori dan optimalkan pengaturan gambar untuk menyeimbangkan kualitas dan kinerja.
 
-5. **Bagaimana jika berkas XPS keluaran saya terlalu besar?**
-   - Sesuaikan resolusi dan kompresi di `ImageOrPrintOptions` untuk mengurangi ukuran berkas tanpa mengurangi kualitas.
+**Apakah Aspose.Cells kompatibel dengan .NET?**  
+Meskipun tutorial ini berfokus pada Java, Aspose.Cells juga mendukung aplikasi .NET dengan lancar.
+
+**Bagaimana jika berkas XPS keluaran saya terlalu besar?**  
+Sesuaikan resolusi dan kompresi di `ImageOrPrintOptions` untuk mengurangi ukuran berkas tanpa mengurangi kualitas.
 
 ## Erőforrás
 

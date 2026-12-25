@@ -191,17 +191,17 @@ Hai imparato con successo a creare e formattare tabelle pivot utilizzando Aspose
 
 ## Sezione FAQ (H2)
 
-1. **Come posso gestire set di dati di grandi dimensioni con Aspose.Cells?**
-   - Per set di dati di grandi dimensioni, si consiglia di elaborare i dati in blocchi più piccoli per ottimizzare le prestazioni.
+**Come posso gestire set di dati di grandi dimensioni con Aspose.Cells?**  
+Per set di dati di grandi dimensioni, si consiglia di elaborare i dati in blocchi più piccoli per ottimizzare le prestazioni.
 
-2. **Posso utilizzare Aspose.Cells per .NET su piattaforme diverse?**
-   - Sì, supporta le applicazioni .NET Framework e .NET Core su vari sistemi operativi.
+**Posso utilizzare Aspose.Cells per .NET su piattaforme diverse?**  
+Sì, supporta le applicazioni .NET Framework e .NET Core su vari sistemi operativi.
 
-3. **Quali sono le opzioni di licenza per Aspose.Cells?**
-   - Puoi scegliere tra una versione di prova gratuita, richiedere una licenza temporanea per la valutazione o acquistare un abbonamento per un utilizzo a lungo termine.
+**Quali sono le opzioni di licenza per Aspose.Cells?**  
+Puoi scegliere tra una versione di prova gratuita, richiedere una licenza temporanea per la valutazione o acquistare un abbonamento per un utilizzo a lungo termine.
 
-4. **Dove posso trovare ulteriori risorse e supporto?**
-   - Esplorare [Documentazione ufficiale di Aspose](https://docs.aspose.com/cells/net/) e unisciti al forum della comunità per ulteriore assistenza.
+**Dove posso trovare ulteriori risorse e supporto?**  
+Esplorare [Documentazione ufficiale di Aspose](https://docs.aspose.com/cells/net/) e unisciti al forum della comunità per ulteriore assistenza.
 
 ## Consigli per le parole chiave
 - "Crea tabelle pivot con Aspose.Cells"

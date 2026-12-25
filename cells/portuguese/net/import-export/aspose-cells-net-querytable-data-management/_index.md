@@ -140,20 +140,20 @@ Considere explorar recursos adicionais do Aspose.Cells, como opções de gráfic
 
 ## Seção de perguntas frequentes
 
-1. **Como lidar com erros ao carregar um arquivo do Excel?**
-   - Verifique se o caminho do arquivo está correto e se o formato do arquivo é suportado pelo Aspose.Cells.
+**Como lidar com erros ao carregar um arquivo do Excel?**  
+Verifique se o caminho do arquivo está correto e se o formato do arquivo é suportado pelo Aspose.Cells.
 
-2. **Posso modificar tabelas de consulta com outras fontes de dados além de consultas na web?**
-   - Sim, desde que sejam reconhecidos como `TableDataSourceType.QueryTable`.
+**Posso modificar tabelas de consulta com outras fontes de dados além de consultas na web?**  
+Sim, desde que sejam reconhecidos como `TableDataSourceType.QueryTable`.
 
-3. **E se minha tabela não tiver um DataSource QueryTable?**
-   - Verifique a origem do seu arquivo Excel e converta-o para usar uma origem baseada em consulta.
+**E se minha tabela não tiver um DataSource QueryTable?**  
+Verifique a origem do seu arquivo Excel e converta-o para usar uma origem baseada em consulta.
 
-4. **Como posso garantir a compatibilidade entre diferentes versões do Aspose.Cells?**
-   - Consulte sempre o [documentação oficial](https://reference.aspose.com/cells/net/) para recursos específicos da versão.
+**Como posso garantir a compatibilidade entre diferentes versões do Aspose.Cells?**  
+Consulte sempre o [documentação oficial](https://reference.aspose.com/cells/net/) para recursos específicos da versão.
 
-5. **Posso usar o Aspose.Cells para .NET com outras linguagens de programação?**
-   - Embora este guia se concentre em C#, o Aspose.Cells também oferece bibliotecas para Java, Python e outros.
+**Posso usar o Aspose.Cells para .NET com outras linguagens de programação?**  
+Embora este guia se concentre em C#, o Aspose.Cells também oferece bibliotecas para Java, Python e outros.
 
 ## Recursos
 

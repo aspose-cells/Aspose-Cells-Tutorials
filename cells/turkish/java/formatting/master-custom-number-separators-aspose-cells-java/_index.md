@@ -99,16 +99,22 @@ Aspose.Cells'te büyük veri kümeleriyle çalışırken aşağıdakileri göz �
 Bu eğitimde, Java için Aspose.Cells kullanarak özel sayı ayırıcılarının nasıl uygulanacağını inceledik. Bu yetenek, çeşitli uluslararası formatlarda veri netliği ve kesinliğini sağlamak için çok önemlidir. Bu becerilerle, çeşitli bölgesel tercihlere göre uyarlanmış Excel dosyalarınızın okunabilirliğini artırabilirsiniz.
 Bir sonraki adım olarak, Aspose.Cells tarafından sağlanan diğer biçimlendirme özelliklerini keşfetmeyi veya gelişmiş elektronik tablo düzenleme yetenekleri gerektiren daha büyük projelere entegre etmeyi düşünün.
 ## SSS Bölümü
-1. **Java için Aspose.Cells'i nasıl yüklerim?**
-   - Kurulum bölümünde gösterildiği gibi Maven veya Gradle üzerinden bağımlılığı ekleyin.
-2. **Çalışma kitabını oluşturduktan sonra ayırıcıları değiştirebilir miyim?**
-   - Evet, çalışma kitabınızı kaydetmeden önce istediğiniz zaman özel ayırıcılar ayarlayabilirsiniz.
-3. **Çalışma kitabımı hangi başka formatlarda kaydedebilirim?**
-   - Aspose.Cells, XLSX, CSV ve PDF dahil olmak üzere çeşitli formatları destekler.
-4. **Aspose.Cells'in ücretsiz deneme sürümünde herhangi bir sınırlama var mı?**
-   - Ücretsiz deneme sürümünde bazı kullanım kısıtlamaları olabilir; değerlendirme sırasında tam erişim için geçici bir lisans almayı düşünün.
-5. **Excel dosyalarındaki biçimlendirme sorunlarını nasıl giderebilirim?**
-   - Özel biçim dizelerinizin doğru olduğundan emin olun ve bunların son kullanıcıların beklediği bölgesel ayarlarla uyumlu olup olmadığını kontrol edin.
+
+**Java için Aspose.Cells'i nasıl yüklerim?**  
+Kurulum bölümünde gösterildiği gibi Maven veya Gradle üzerinden bağımlılığı ekleyin.
+
+**Çalışma kitabını oluşturduktan sonra ayırıcıları değiştirebilir miyim?**  
+Evet, çalışma kitabınızı kaydetmeden önce istediğiniz zaman özel ayırıcılar ayarlayabilirsiniz.
+
+**Çalışma kitabımı hangi başka formatlarda kaydedebilirim?**  
+Aspose.Cells, XLSX, CSV ve PDF dahil olmak üzere çeşitli formatları destekler.
+
+**Aspose.Cells'in ücretsiz deneme sürümünde herhangi bir sınırlama var mı?**  
+Ücretsiz deneme sürümünde bazı kullanım kısıtlamaları olabilir; değerlendirme sırasında tam erişim için geçici bir lisans almayı düşünün.
+
+**Excel dosyalarındaki biçimlendirme sorunlarını nasıl giderebilirim?**  
+Özel biçim dizelerinizin doğru olduğundan emin olun ve bunların son kullanıcıların beklediği bölgesel ayarlarla uyumlu olup olmadığını kontrol edin.
+
 ## Kaynaklar
 Daha fazla bilgi için şu kaynakları inceleyebilirsiniz:
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/java/)

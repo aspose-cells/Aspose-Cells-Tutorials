@@ -128,16 +128,21 @@ W tym samouczku nauczyłeś się, jak otwierać i modyfikować pliki Excela za p
 Wypróbuj to rozwiązanie już dziś i zobacz, jak uprości ono Twoje zadania związane z zarządzaniem plikami w programie Excel!
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.Cells dla .NET?**
-   - To zaawansowana biblioteka umożliwiająca programistom bezproblemową pracę z plikami Excel w aplikacjach .NET.
-2. **Czy mogę używać Aspose.Cells bez zakupu licencji?**
-   - Tak, możesz zacząć od bezpłatnego okresu próbnego i ocenić jego funkcje przed podjęciem decyzji o zakupie.
-3. **Jak ukryć wiele wierszy lub kolumn?**
-   - Za pomocą pętli iteruj po indeksach wierszy/kolumn, które chcesz ukryć.
-4. **Jakie formaty plików obsługuje Aspose.Cells?**
-   - Obsługuje różne formaty plików Excel, w tym XLS, XLSX i inne.
-5. **Czy jest dostępna jakaś dokumentacja dotycząca zaawansowanych funkcji?**
-   - Tak, pełna dokumentacja jest dostępna na ich oficjalnej stronie: [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/).
+
+**Czym jest Aspose.Cells dla .NET?**  
+To zaawansowana biblioteka umożliwiająca programistom bezproblemową pracę z plikami Excel w aplikacjach .NET.
+
+**Czy mogę używać Aspose.Cells bez zakupu licencji?**  
+Tak, możesz zacząć od bezpłatnego okresu próbnego i ocenić jego funkcje przed podjęciem decyzji o zakupie.
+
+**Jak ukryć wiele wierszy lub kolumn?**  
+Za pomocą pętli iteruj po indeksach wierszy/kolumn, które chcesz ukryć.
+
+**Jakie formaty plików obsługuje Aspose.Cells?**  
+Obsługuje różne formaty plików Excel, w tym XLS, XLSX i inne.
+
+**Czy jest dostępna jakaś dokumentacja dotycząca zaawansowanych funkcji?**  
+Tak, pełna dokumentacja jest dostępna na ich oficjalnej stronie: [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/).
 
 ## Zasoby
 - **Dokumentacja**:Dowiedz się więcej na [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/)

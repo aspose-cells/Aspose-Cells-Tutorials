@@ -143,16 +143,21 @@ Opanowałeś już tworzenie, zapisywanie i stylizowanie skoroszytów programu Ex
 Aby dowiedzieć się więcej, rozważ integrację tych technik w większych aplikacjach lub zapoznaj się z dodatkowymi funkcjami oferowanymi przez Aspose.Cells.
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.Cells dla Java?**
-   - Solidna biblioteka do programowego zarządzania plikami Excel za pomocą języka Java.
-2. **Jak zastosować styl WordArt do tekstu w komórce programu Excel?**
-   - Pobierz `FontSetting` swojego tekstu, a następnie użyj `setWordArtStyle()` metoda.
-3. **Czy mogę dostosować rozmiar i położenie pola tekstowego?**
-   - Tak, możesz ustawić wymiary za pomocą współrzędnych (x, y) i parametrów rozmiaru (szerokość, wysokość).
-4. **Jakie są przypadki użycia Aspose.Cells w środowiskach korporacyjnych?**
-   - Automatyzacja raportów finansowych, generowanie faktur i tworzenie dynamicznych pulpitów nawigacyjnych.
-5. **Jak obsługiwać duże zbiory danych za pomocą Aspose.Cells?**
-   - Zoptymalizuj wykorzystanie pamięci, przetwarzając dane w partiach i stosując efektywne techniki zarządzania zasobami.
+
+**Czym jest Aspose.Cells dla Java?**  
+Solidna biblioteka do programowego zarządzania plikami Excel za pomocą języka Java.
+
+**Jak zastosować styl WordArt do tekstu w komórce programu Excel?**  
+Pobierz `FontSetting` swojego tekstu, a następnie użyj `setWordArtStyle()` metoda.
+
+**Czy mogę dostosować rozmiar i położenie pola tekstowego?**  
+Tak, możesz ustawić wymiary za pomocą współrzędnych (x, y) i parametrów rozmiaru (szerokość, wysokość).
+
+**Jakie są przypadki użycia Aspose.Cells w środowiskach korporacyjnych?**  
+Automatyzacja raportów finansowych, generowanie faktur i tworzenie dynamicznych pulpitów nawigacyjnych.
+
+**Jak obsługiwać duże zbiory danych za pomocą Aspose.Cells?**  
+Zoptymalizuj wykorzystanie pamięci, przetwarzając dane w partiach i stosując efektywne techniki zarządzania zasobami.
 
 ## Zasoby
 - **Dokumentacja**: [Aspose.Cells Dokumentacja Java](https://reference.aspose.com/cells/java/)

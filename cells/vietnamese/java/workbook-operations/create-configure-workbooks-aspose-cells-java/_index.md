@@ -219,20 +219,20 @@ Trong hướng dẫn này, chúng tôi đã đề cập đến các tính năng 
 
 ## Phần Câu hỏi thường gặp (H2)
 
-1. **Làm thế nào để cài đặt Aspose.Cells cho Java?**
-   - Sử dụng Maven hoặc Gradle để thêm phần phụ thuộc và cấu hình dự án của bạn cho phù hợp.
+**Làm thế nào để cài đặt Aspose.Cells cho Java?**  
+Sử dụng Maven hoặc Gradle để thêm phần phụ thuộc và cấu hình dự án của bạn cho phù hợp.
 
-2. **Tôi có thể áp dụng nhiều xác thực cho một phạm vi ô duy nhất không?**
-   - Có, bạn có thể xác định nhiều quy tắc xác thực trong cùng một `ValidationCollection`.
+**Tôi có thể áp dụng nhiều xác thực cho một phạm vi ô duy nhất không?**  
+Có, bạn có thể xác định nhiều quy tắc xác thực trong cùng một `ValidationCollection`.
 
-3. **Những loại dữ liệu nào có thể được xác thực bằng Aspose.Cells?**
-   - Xác thực ngày tháng, thời gian, số, danh sách, v.v. với sự hỗ trợ tích hợp cho nhiều loại xác thực khác nhau.
+**Những loại dữ liệu nào có thể được xác thực bằng Aspose.Cells?**  
+Xác thực ngày tháng, thời gian, số, danh sách, v.v. với sự hỗ trợ tích hợp cho nhiều loại xác thực khác nhau.
 
-4. **Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả trong Java?**
-   - Tối ưu hóa mã của bạn bằng cách xử lý các ô theo từng đợt và quản lý việc sử dụng bộ nhớ một cách cẩn thận.
+**Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả trong Java?**  
+Tối ưu hóa mã của bạn bằng cách xử lý các ô theo từng đợt và quản lý việc sử dụng bộ nhớ một cách cẩn thận.
 
-5. **Có hạn chế nào khi sử dụng Aspose.Cells cho Java không?**
-   - Mặc dù mạnh mẽ, nhưng hãy lưu ý đến các yêu cầu cấp phép cho mục đích thương mại và kiểm tra tài liệu của thư viện để biết tính năng hỗ trợ cụ thể.
+**Có hạn chế nào khi sử dụng Aspose.Cells cho Java không?**  
+Mặc dù mạnh mẽ, nhưng hãy lưu ý đến các yêu cầu cấp phép cho mục đích thương mại và kiểm tra tài liệu của thư viện để biết tính năng hỗ trợ cụ thể.
 
 ## Tài nguyên
 

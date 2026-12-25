@@ -153,20 +153,20 @@ Dzięki temu samouczkowi nauczyłeś się, jak utworzyć nowy skoroszyt programu
 
 ## Sekcja FAQ (H2)
 
-1. **Jak obsługiwać duże pliki XML za pomocą Aspose.Cells?**
-   - Warto podzielić większe pliki XML na mniejsze fragmenty lub zoptymalizować proces ładowania, aby efektywniej zarządzać pamięcią.
+**Jak obsługiwać duże pliki XML za pomocą Aspose.Cells?**  
+Warto podzielić większe pliki XML na mniejsze fragmenty lub zoptymalizować proces ładowania, aby efektywniej zarządzać pamięcią.
 
-2. **Czy mogę zmodyfikować istniejący skoroszyt za pomocą Aspose.Cells?**
-   - Tak, możesz otwierać i edytować skoroszyty, ładując je za pomocą `Workbook.Load()` przed dodaniem nowych danych.
+**Czy mogę zmodyfikować istniejący skoroszyt za pomocą Aspose.Cells?**  
+Tak, możesz otwierać i edytować skoroszyty, ładując je za pomocą `Workbook.Load()` przed dodaniem nowych danych.
 
-3. **Czy możliwe jest zmapowanie wielu plików XML do jednego skoroszytu?**
-   - Oczywiście! Możesz dodać tyle map XML, ile potrzebujesz, używając `XmlMaps.Add()` metoda dla każdego pliku.
+**Czy możliwe jest zmapowanie wielu plików XML do jednego skoroszytu?**  
+Oczywiście! Możesz dodać tyle map XML, ile potrzebujesz, używając `XmlMaps.Add()` metoda dla każdego pliku.
 
-4. **Co się stanie, jeśli ścieżka do mojego pliku XML będzie nieprawidłowa?**
-   - Biblioteka wyrzuci wyjątek, dlatego przed uruchomieniem kodu upewnij się, że ścieżki są dokładne i dostępne.
+**Co się stanie, jeśli ścieżka do mojego pliku XML będzie nieprawidłowa?**  
+Biblioteka wyrzuci wyjątek, dlatego przed uruchomieniem kodu upewnij się, że ścieżki są dokładne i dostępne.
 
-5. **Czy mogę używać Aspose.Cells bez licencji?**
-   - Bibliotekę można uruchomić w trybie ewaluacyjnym, ale z pewnymi ograniczeniami; ubieganie się o licencję tymczasową lub zakup licencji usuwa te ograniczenia.
+**Czy mogę używać Aspose.Cells bez licencji?**  
+Bibliotekę można uruchomić w trybie ewaluacyjnym, ale z pewnymi ograniczeniami; ubieganie się o licencję tymczasową lub zakup licencji usuwa te ograniczenia.
 
 ## Zasoby
 

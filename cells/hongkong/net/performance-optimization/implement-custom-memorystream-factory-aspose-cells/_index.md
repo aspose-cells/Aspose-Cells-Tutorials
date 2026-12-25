@@ -167,20 +167,20 @@ public class UseCustomFactoryExample
 
 ## 常見問題部分
 
-1. **客製化的目的是什麼 `MemoryStream` 工廠？**
-   - 它提供客製化的記憶體管理功能，允許在 .NET 應用程式中更有效地利用資源。
+**客製化的目的是什麼 `MemoryStream` 工廠？**  
+它提供客製化的記憶體管理功能，允許在 .NET 應用程式中更有效地利用資源。
 
-2. **如何將 Aspose.Cells 與我現有的 .NET 專案整合？**
-   - 使用 NuGet 安裝 Aspose.Cells 並按照前面所述設定您的授權。
+**如何將 Aspose.Cells 與我現有的 .NET 專案整合？**  
+使用 NuGet 安裝 Aspose.Cells 並按照前面所述設定您的授權。
 
-3. **自訂工廠可以與 Aspose.Cells 以外的其他庫一起使用嗎？**
-   - 是的，但請確保相容性並根據不同用例的需要調整實作。
+**自訂工廠可以與 Aspose.Cells 以外的其他庫一起使用嗎？**  
+是的，但請確保相容性並根據不同用例的需要調整實作。
 
-4. **實施過程中常見的問題有哪些 `MemoryStream` 工廠？**
-   - 典型的挑戰包括不當處置導致記憶體洩漏或流量容量不匹配造成效率低。
+**實施過程中常見的問題有哪些 `MemoryStream` 工廠？**  
+典型的挑戰包括不當處置導致記憶體洩漏或流量容量不匹配造成效率低。
 
-5. **在哪裡可以找到更多有關 Aspose.Cells 和 .NET 開發的資源？**
-   - 訪問 [Aspose的官方文檔](https://reference.aspose.com/cells/net/) 提供全面的指南和支援論壇。
+**在哪裡可以找到更多有關 Aspose.Cells 和 .NET 開發的資源？**  
+訪問 [Aspose的官方文檔](https://reference.aspose.com/cells/net/) 提供全面的指南和支援論壇。
 
 ## 資源
 

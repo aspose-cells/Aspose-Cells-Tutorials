@@ -130,16 +130,21 @@ A .NET legjobb gyakorlatainak betartása biztosítja a zökkenőmentes teljesít
 Az útmutató követésével megtanultad, hogyan távolíthatsz el hatékonyan ActiveX-vezérlőket az Excel-munkafüzetekből az Aspose.Cells for .NET segítségével. Ez a képesség jelentősen leegyszerűsítheti a munkafolyamatot összetett táblázatok kezelésekor. A készségeid további fejlesztéséhez fedezd fel az Aspose.Cells könyvtár további funkcióit, és integráld azokat a projektjeidbe.
 
 ## GYIK szekció
-1. **Mi az az ActiveX-vezérlő?**
-   - Az ActiveX-vezérlő egy szoftverösszetevő, amellyel interaktív elemeket, például gombokat vagy kombinált listákat adhatunk hozzá az Excel-fájlokhoz.
-2. **Használhatom az Aspose.Cells-t .NET Core-ral?**
-   - Igen, az Aspose.Cells for .NET támogatja a .NET Core-t és az újabb verziókat.
-3. **Vannak-e költségek az Aspose.Cells használatának?**
-   - Ingyenes próbaverzió érhető el, de a hosszú távú használathoz licenc vásárlása vagy ideiglenes licenc beszerzése szükséges.
-4. **Hogyan kezeljem a hibákat az ActiveX-vezérlők eltávolításakor?**
-   - A try-catch blokkok segítségével szabályosan kezelheti a kivételeket és naplózhatja a hibákat a hibaelhárításhoz.
-5. **Eltávolíthatok egyszerre több ActiveX vezérlőt?**
-   - Igen, ismételje meg a `Shapes` gyűjtés és szükség szerint eltávolítási logika alkalmazása.
+
+**Mi az az ActiveX-vezérlő?**  
+Az ActiveX-vezérlő egy szoftverösszetevő, amellyel interaktív elemeket, például gombokat vagy kombinált listákat adhatunk hozzá az Excel-fájlokhoz.
+
+**Használhatom az Aspose.Cells-t .NET Core-ral?**  
+Igen, az Aspose.Cells for .NET támogatja a .NET Core-t és az újabb verziókat.
+
+**Vannak-e költségek az Aspose.Cells használatának?**  
+Ingyenes próbaverzió érhető el, de a hosszú távú használathoz licenc vásárlása vagy ideiglenes licenc beszerzése szükséges.
+
+**Hogyan kezeljem a hibákat az ActiveX-vezérlők eltávolításakor?**  
+A try-catch blokkok segítségével szabályosan kezelheti a kivételeket és naplózhatja a hibákat a hibaelhárításhoz.
+
+**Eltávolíthatok egyszerre több ActiveX vezérlőt?**  
+Igen, ismételje meg a `Shapes` gyűjtés és szükség szerint eltávolítási logika alkalmazása.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

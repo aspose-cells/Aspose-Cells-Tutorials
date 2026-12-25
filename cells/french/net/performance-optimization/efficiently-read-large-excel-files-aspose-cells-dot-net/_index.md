@@ -124,16 +124,21 @@ En suivant ce guide, vous avez appris à lire efficacement des fichiers Excel vo
 N'hésitez pas à implémenter cette solution dans vos projets et à explorer tout le potentiel d'Aspose.Cells !
 
 ## Section FAQ
-1. **Comment Aspose.Cells gère-t-il les très gros fichiers Excel ?**
-   - Il utilise des paramètres de mémoire optimisés pour charger les données efficacement sans surcharger les ressources système.
-2. **Quels sont les problèmes courants lors de la lecture de fichiers Excel volumineux ?**
-   - Les problèmes peuvent inclure des temps de traitement lents ou des plantages d’application en raison d’une gestion insuffisante de la mémoire.
-3. **Puis-je utiliser Aspose.Cells dans un projet commercial ?**
-   - Oui, après avoir acheté la licence appropriée sur le site Web d'Aspose.
-4. **Est-il nécessaire de supprimer les objets manuellement lors de l'utilisation d'Aspose.Cells ?**
-   - Il est de bonne pratique d'appeler `Dispose()` sur les objets pour gérer efficacement la mémoire.
-5. **Comment puis-je améliorer encore les performances lorsque je travaille avec des fichiers Excel volumineux ?**
-   - Envisagez de charger uniquement les données essentielles et utilisez la dernière version d'Aspose.Cells pour des améliorations d'efficacité.
+
+**Comment Aspose.Cells gère-t-il les très gros fichiers Excel ?**  
+Il utilise des paramètres de mémoire optimisés pour charger les données efficacement sans surcharger les ressources système.
+
+**Quels sont les problèmes courants lors de la lecture de fichiers Excel volumineux ?**  
+Les problèmes peuvent inclure des temps de traitement lents ou des plantages d’application en raison d’une gestion insuffisante de la mémoire.
+
+**Puis-je utiliser Aspose.Cells dans un projet commercial ?**  
+Oui, après avoir acheté la licence appropriée sur le site Web d'Aspose.
+
+**Est-il nécessaire de supprimer les objets manuellement lors de l'utilisation d'Aspose.Cells ?**  
+Il est de bonne pratique d'appeler `Dispose()` sur les objets pour gérer efficacement la mémoire.
+
+**Comment puis-je améliorer encore les performances lorsque je travaille avec des fichiers Excel volumineux ?**  
+Envisagez de charger uniquement les données essentielles et utilisez la dernière version d'Aspose.Cells pour des améliorations d'efficacité.
 
 ## Ressources
 - **Documentation**: [Documentation Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

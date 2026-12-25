@@ -146,16 +146,21 @@ teljesítmény optimalizálása Aspose.Cells használatakor .NET-ben:
 Megtanultad, hogyan hozhatsz létre elnevezett tartományokat, hogyan adhatsz hozzájuk kapcsolódó ComboBoxokat, hogyan tölthetsz fel cellákat adatokkal, hogyan hozhatsz létre dinamikus képleteket és hogyan konfigurálhatsz diagramokat az Aspose.Cells for .NET segítségével. Ezek a funkciók fokozzák az Excel-jelentéseid interaktivitását és hatékonyságát. Fedezz fel további funkciókat, például a feltételes formázást vagy a kimutatástáblákat, hogy tovább gazdagítsd alkalmazásaidat.
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells .NET-hez?** 
-   Egy olyan könyvtár, amely lehetővé teszi a fejlesztők számára Excel-fájlok programozott létrehozását, módosítását és kezelését.
-2. **Hogyan telepíthetem az Aspose.Cells for .NET-et?**
-   Használja a .NET CLI-t vagy a csomagkezelőt a fent látható módon.
-3. **Használhatom az Aspose.Cells-t licenc nélkül?**
-   Igen, de korlátozásokkal. A teljes funkcionalitás eléréséhez ideiglenes licencet kell beszerezni.
-4. **Mik azok a dinamikus képletek?**
-   Képletek, amelyek automatikusan igazodnak a felhasználói bevitelek vagy adatváltozások alapján.
-5. **Hogyan csatolhatok egy ComboBox-ot egy elnevezett tartományhoz Excelben az Aspose.Cells használatával?**
-   Állítsa be a `InputRange` a ComboBox tulajdonságát a tartomány nevéhez, a fent látható módon.
+
+**Mi az Aspose.Cells .NET-hez?**  
+Egy olyan könyvtár, amely lehetővé teszi a fejlesztők számára Excel-fájlok programozott létrehozását, módosítását és kezelését.
+
+**Hogyan telepíthetem az Aspose.Cells for .NET-et?**  
+Használja a .NET CLI-t vagy a csomagkezelőt a fent látható módon.
+
+**Használhatom az Aspose.Cells-t licenc nélkül?**  
+Igen, de korlátozásokkal. A teljes funkcionalitás eléréséhez ideiglenes licencet kell beszerezni.
+
+**Mik azok a dinamikus képletek?**  
+Képletek, amelyek automatikusan igazodnak a felhasználói bevitelek vagy adatváltozások alapján.
+
+**Hogyan csatolhatok egy ComboBox-ot egy elnevezett tartományhoz Excelben az Aspose.Cells használatával?**  
+Állítsa be a `InputRange` a ComboBox tulajdonságát a tartomány nevéhez, a fent látható módon.
 
 ## Erőforrás
 - [Aspose.Cells .NET dokumentációhoz](https://reference.aspose.com/cells/net/)

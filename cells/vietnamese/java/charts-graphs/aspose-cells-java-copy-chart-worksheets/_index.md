@@ -170,18 +170,6 @@ Bạn đã nắm vững **cách sao chép biểu đồ** giữa các worksheet b
 
 Sẵn sàng áp dụng kiến thức? [Hãy thử triển khai giải pháp ngay](https://reference.aspose.com/cells/java/).
 
-## Phần FAQ
-1. **Aspose.Cells cho Java được dùng để làm gì?**
-   - Đây là thư viện cho phép bạn tạo, sửa đổi và chuyển đổi file Excel một cách lập trình.
-2. **Có thể dùng Aspose.Cells trong các ứng dụng thương mại không?**
-   - Có, nhưng bạn cần có giấy phép phù hợp.
-3. **Làm sao để xử lý các file Excel lớn với Aspose.Cells?**
-   - Sử dụng các kỹ thuật quản lý bộ nhớ như giải phóng các đối tượng không dùng.
-4. **Có thể sao chép biểu đồ giữa các workbook không?**
-   - Mặc dù hướng dẫn này tập trung vào sao chép trong cùng một workbook, các phương pháp tương tự cũng áp dụng cho thao tác giữa các workbook.
-5. **Yêu cầu hệ thống để sử dụng Aspose.Cells là gì?**
-   - Một Java SDK tương thích và IDE hỗ trợ phát triển Java.
-
 ## Câu hỏi thường gặp
 
 **H: Phương thức `addCopy` có giữ nguyên định dạng biểu đồ không?**  
@@ -198,6 +186,21 @@ Sẵn sàng áp dụng kiến thức? [Hãy thử triển khai giải pháp ngay
 
 **H: Các phiên bản Java nào được hỗ trợ?**  
 Đ: Aspose.Cells cho Java hỗ trợ JDK 8 trở lên.
+
+**H: Aspose.Cells cho Java được dùng để làm gì?**  
+Đ: Đây là thư viện cho phép bạn tạo, sửa đổi và chuyển đổi file Excel một cách lập trình.
+
+**H: Có thể dùng Aspose.Cells trong các ứng dụng thương mại không?**  
+Đ: Có, nhưng bạn cần có giấy phép phù hợp.
+
+**H: Làm sao để xử lý các file Excel lớn với Aspose.Cells?**  
+Đ: Sử dụng các kỹ thuật quản lý bộ nhớ như giải phóng các đối tượng không dùng.
+
+**H: Có thể sao chép biểu đồ giữa các workbook không?**  
+Đ: Mặc dù hướng dẫn này tập trung vào sao chép trong cùng một workbook, các phương pháp tương tự cũng áp dụng cho thao tác giữa các workbook.
+
+**H: Yêu cầu hệ thống để sử dụng Aspose.Cells là gì?**  
+Đ: Một Java SDK tương thích và IDE hỗ trợ phát triển Java.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/java/)

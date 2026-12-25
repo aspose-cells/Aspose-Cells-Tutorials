@@ -94,16 +94,22 @@ Anda telah mempelajari cara mengekstrak titik koneksi bentuk menggunakan Aspose.
 - Bereksperimenlah dengan objek gambar lain dan propertinya.
 - Jelajahi integrasi dengan sistem basis data untuk mengotomatiskan alur kerja berbasis data.
 ## GYIK szekció
-1. **Apa itu titik koneksi?**
-   Titik koneksi adalah lokasi spesifik pada suatu bentuk yang digunakan untuk menghubungkan garis atau panah, penting dalam diagram alir dan diagram.
-2. **Bagaimana saya bisa menangani beberapa bentuk sekaligus?**
-   Ismételje át a `Shapes` kumpulan lembar kerja Anda untuk memproses setiap bentuk secara individual.
-3. **Ingyenesen használható az Aspose.Cells?**
-   Anda dapat memulai dengan uji coba gratis, tetapi untuk penggunaan jangka panjang, Anda harus mendapatkan lisensi.
-4. **Bisakah saya memanipulasi elemen Excel lainnya menggunakan Aspose.Cells?**
-   Ya, Aspose.Cells menawarkan fungsionalitas yang luas melampaui bentuk, termasuk sel, lembar kerja, dan manipulasi data.
-5. **Apa yang harus saya lakukan jika saya menemui kesalahan?**
-   Periksa sintaksis dan pastikan versi pustaka Anda mutakhir. Lihat dokumentasi atau forum Aspose untuk masalah tertentu.
+
+**Apa itu titik koneksi?**  
+Titik koneksi adalah lokasi spesifik pada suatu bentuk yang digunakan untuk menghubungkan garis atau panah, penting dalam diagram alir dan diagram.
+
+**Bagaimana saya bisa menangani beberapa bentuk sekaligus?**  
+Ismételje át a `Shapes` kumpulan lembar kerja Anda untuk memproses setiap bentuk secara individual.
+
+**Ingyenesen használható az Aspose.Cells?**  
+Anda dapat memulai dengan uji coba gratis, tetapi untuk penggunaan jangka panjang, Anda harus mendapatkan lisensi.
+
+**Bisakah saya memanipulasi elemen Excel lainnya menggunakan Aspose.Cells?**  
+Ya, Aspose.Cells menawarkan fungsionalitas yang luas melampaui bentuk, termasuk sel, lembar kerja, dan manipulasi data.
+
+**Apa yang harus saya lakukan jika saya menemui kesalahan?**  
+Periksa sintaksis dan pastikan versi pustaka Anda mutakhir. Lihat dokumentasi atau forum Aspose untuk masalah tertentu.
+
 ## Erőforrás
 - [Aspose.Cells .NET dokumentáció](https://reference.aspose.com/cells/net/)
 - [Aspose.Cells .NET letöltése](https://releases.aspose.com/cells/net/)

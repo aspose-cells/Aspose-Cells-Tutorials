@@ -184,20 +184,21 @@ Wir haben gezeigt, wie **aspose cells vba** es Ihnen ermöglicht, eine Excel‑A
 **Handlungsaufforderung:** Laden Sie noch heute eine kostenlose Testversion von Aspose.Cells für Java herunter und beginnen Sie mit der Automatisierung Ihrer VBA‑Workflows!
 
 ## FAQ‑Abschnitt (H2)
-1. **Wie gehe ich mit Excel‑Dateien ohne VBA‑Module um?**  
-   Wenn Ihre Arbeitsmappe kein VBA‑Projekt enthält, liefert `getVbaProject()` `null`.
 
-2. **Kann ich mehrere Arbeitsmappen gleichzeitig mit diesem Ansatz bearbeiten?**  
-   Ja, iterieren Sie über eine Sammlung von Dateipfaden und wenden Sie dieselbe Logik auf jede Arbeitsmappe an.
+**Wie gehe ich mit Excel‑Dateien ohne VBA‑Module um?**  
+Wenn Ihre Arbeitsmappe kein VBA‑Projekt enthält, liefert `getVbaProject()` `null`.
 
-3. **Welche Java‑Versionen sind mit Aspose.Cells für Java kompatibel?**  
-   JDK 8 oder höher wird für optimale Leistung und Kompatibilität empfohlen.
+**Kann ich mehrere Arbeitsmappen gleichzeitig mit diesem Ansatz bearbeiten?**  
+Ja, iterieren Sie über eine Sammlung von Dateipfaden und wenden Sie dieselbe Logik auf jede Arbeitsmappe an.
 
-4. **Ist es möglich, VBA‑Module zu erstellen, wenn in meiner Arbeitsmappe keine vorhanden sind?**  
-   Absolut. Verwenden Sie `workbook.getVbaProject().addModule("ModuleName")`, um ein neues Modul zu erstellen.
+**Welche Java‑Versionen sind mit Aspose.Cells für Java kompatibel?**  
+JDK 8 oder höher wird für optimale Leistung und Kompatibilität empfohlen.
 
-5. **Wie gehe ich mit Dateiberechtigungen um, wenn ich Excel‑Dateien programmgesteuert zugreife?**  
-   Stellen Sie sicher, dass Ihre Anwendung Lese‑/Schreibrechte für die Zielverzeichnisse hat und dass die Dateien nicht von einem anderen Prozess gesperrt sind.
+**Ist es möglich, VBA‑Module zu erstellen, wenn in meiner Arbeitsmappe keine vorhanden sind?**  
+Absolut. Verwenden Sie `workbook.getVbaProject().addModule("ModuleName")`, um ein neues Modul zu erstellen.
+
+**Wie gehe ich mit Dateiberechtigungen um, wenn ich Excel‑Dateien programmgesteuert zugreife?**  
+Stellen Sie sicher, dass Ihre Anwendung Lese‑/Schreibrechte für die Zielverzeichnisse hat und dass die Dateien nicht von einem anderen Prozess gesperrt sind.
 
 ## Ressourcen
 - [Aspose.Cells Java Dokumentation](https://reference.aspose.com/cells/java/)

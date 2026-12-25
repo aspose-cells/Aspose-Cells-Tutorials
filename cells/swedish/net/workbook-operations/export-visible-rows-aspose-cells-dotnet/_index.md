@@ -125,16 +125,20 @@ Du har nu en gedigen förståelse för hur du använder Aspose.Cells för .NET f
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Cells för .NET?** 
-   Ett kraftfullt bibliotek för att skapa, modifiera och konvertera Excel-filer programmatiskt i .NET-applikationer.
-2. **Kan jag använda Aspose.Cells på prov?**
-   Ja, ladda ner en gratis provperiod för att testa funktionerna i Aspose.Cells [här](https://releases.aspose.com/cells/net/).
-3. **Hur hanterar jag stora Excel-filer effektivt med Aspose.Cells?**
-   Använd specifika intervall för dataexport och hantera minne genom att slänga objekt på rätt sätt.
-4. **Är det möjligt att exportera endast synliga rader från ett Excel-ark?**
-   Absolut, med hjälp av `ExportTableOptions` du kan ställa in `PlotVisibleRows` till sant.
-5. **Var kan jag få support om jag stöter på problem med Aspose.Cells för .NET?**
-   Besök [Aspose-forumet](https://forum.aspose.com/c/cells/9) för stöd från samhället och myndigheterna.
+**Vad är Aspose.Cells för .NET?**  
+Ett kraftfullt bibliotek för att skapa, modifiera och konvertera Excel-filer programmatiskt i .NET-applikationer.
+
+**Kan jag använda Aspose.Cells på prov?**  
+Ja, ladda ner en gratis provperiod för att testa funktionerna i Aspose.Cells [här](https://releases.aspose.com/cells/net/).
+
+**Hur hanterar jag stora Excel-filer effektivt med Aspose.Cells?**  
+Använd specifika intervall för dataexport och hantera minne genom att slänga objekt på rätt sätt.
+
+**Är det möjligt att exportera endast synliga rader från ett Excel-ark?**  
+Absolut, med hjälp av `ExportTableOptions` du kan ställa in `PlotVisibleRows` till sant.
+
+**Var kan jag få support om jag stöter på problem med Aspose.Cells för .NET?**  
+Besök [Aspose-forumet](https://forum.aspose.com/c/cells/9) för stöd från samhället och myndigheterna.
 
 ## Resurser
 

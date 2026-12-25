@@ -131,16 +131,21 @@ GlobalizationSettings.setInstance(globalizationSettings);
 다음 프로젝트에 이러한 솔루션을 구현하여 보고 프로세스를 얼마나 간소화할 수 있는지 확인해 보세요!
 
 ## FAQ 섹션
-1. **총액에 대한 언어를 어떻게 변경합니까?**
-   - 연장하다 `GlobalizationSettings` 다음과 같은 메서드를 재정의합니다. `getTotalName`.
-2. **Aspose.Cells는 무엇에 사용되나요?**
-   - Java에서 Excel 파일을 관리하기 위한 강력한 라이브러리로, 스프레드시트 읽기, 쓰기, 사용자 정의 등의 기능을 제공합니다.
-3. **Aspose.Cells를 다른 JVM 언어와 함께 사용할 수 있나요?**
-   - 네, Kotlin이나 Scala를 사용하는 프로젝트에 통합할 수 있습니다.
-4. **Apache POI 대신 Aspose.Cells를 사용하면 어떤 이점이 있나요?**
-   - Aspose.Cells는 복잡한 Excel 작업을 위해 더 나은 성능과 더 광범위한 기능 세트와 같은 고급 기능을 제공합니다.
-5. **Aspose.Cells에서 발생하는 문제를 어떻게 해결하나요?**
-   - 라이센스 설정을 확인하고 올바른 버전을 사용하고 있는지 확인하고 다음을 참조하세요. [Aspose 포럼](https://forum.aspose.com/c/cells/9) 지원을 위해.
+
+**총액에 대한 언어를 어떻게 변경합니까?**  
+연장하다 `GlobalizationSettings` 다음과 같은 메서드를 재정의합니다. `getTotalName`.
+
+**Aspose.Cells는 무엇에 사용되나요?**  
+Java에서 Excel 파일을 관리하기 위한 강력한 라이브러리로, 스프레드시트 읽기, 쓰기, 사용자 정의 등의 기능을 제공합니다.
+
+**Aspose.Cells를 다른 JVM 언어와 함께 사용할 수 있나요?**  
+네, Kotlin이나 Scala를 사용하는 프로젝트에 통합할 수 있습니다.
+
+**Apache POI 대신 Aspose.Cells를 사용하면 어떤 이점이 있나요?**  
+Aspose.Cells는 복잡한 Excel 작업을 위해 더 나은 성능과 더 광범위한 기능 세트와 같은 고급 기능을 제공합니다.
+
+**Aspose.Cells에서 발생하는 문제를 어떻게 해결하나요?**  
+라이센스 설정을 확인하고 올바른 버전을 사용하고 있는지 확인하고 다음을 참조하세요. [Aspose 포럼](https://forum.aspose.com/c/cells/9) 지원을 위해.
 
 ## 자원
 - **선적 서류 비치**: https://reference.aspose.com/cells/java/

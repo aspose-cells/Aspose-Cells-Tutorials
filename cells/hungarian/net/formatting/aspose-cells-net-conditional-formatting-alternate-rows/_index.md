@@ -161,20 +161,20 @@ Kísérletezzen különböző stílusokkal és feltételekkel az adatprezentáci
 
 ## GYIK szekció (H2)
 
-1. **Mi az Aspose.Cells .NET-hez?**
-   - Egy Excel-fájlok programozott kezeléséhez használható könyvtár, amely számos funkciót kínál, beleértve a feltételes formázást is.
+**Mi az Aspose.Cells .NET-hez?**  
+Egy Excel-fájlok programozott kezeléséhez használható könyvtár, amely számos funkciót kínál, beleértve a feltételes formázást is.
 
-2. **Hogyan telepítsem az Aspose.Cells-t?**
-   - Használja a NuGet csomagkezelőt vagy a .NET CLI-t a beállítási szakaszban leírtak szerint.
+**Hogyan telepítsem az Aspose.Cells-t?**  
+Használja a NuGet csomagkezelőt vagy a .NET CLI-t a beállítási szakaszban leírtak szerint.
 
-3. **Alkalmazhatok különböző stílusokat váltakozó sorokra?**
-   - Igen, testreszabom a `Style` objektum különféle tulajdonságokkal, például betűszínnel és mintatípussal.
+**Alkalmazhatok különböző stílusokat váltakozó sorokra?**  
+Igen, testreszabom a `Style` objektum különféle tulajdonságokkal, például betűszínnel és mintatípussal.
 
-4. **Milyen gyakori problémák merülhetnek fel a feltételes formázás alkalmazásakor?**
-   - A helytelen képletek vagy elérési utak hibákhoz vezethetnek; győződjön meg arról, hogy minden paraméter helyesen van beállítva.
+**Milyen gyakori problémák merülhetnek fel a feltételes formázás alkalmazásakor?**  
+A helytelen képletek vagy elérési utak hibákhoz vezethetnek; győződjön meg arról, hogy minden paraméter helyesen van beállítva.
 
-5. **Hogyan bővíthetem ezt a funkciót összetettebb forgatókönyvekhez?**
-   - Az Aspose.Cells dokumentációjában további funkciókat találsz, mint például az adatellenőrzés, a diagramkészítés és a pivot táblák.
+**Hogyan bővíthetem ezt a funkciót összetettebb forgatókönyvekhez?**  
+Az Aspose.Cells dokumentációjában további funkciókat találsz, mint például az adatellenőrzés, a diagramkészítés és a pivot táblák.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

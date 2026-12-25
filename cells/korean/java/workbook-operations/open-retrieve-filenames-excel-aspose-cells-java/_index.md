@@ -108,16 +108,21 @@ Aspose.Cells for Java를 사용하여 Excel 2007 XLSX 파일을 열고 파일 �
 한 단계 더 발전할 준비가 되셨나요? Aspose.Cells의 다양한 기능을 실험해 보고 Java 애플리케이션을 어떻게 향상시킬 수 있는지 확인해 보세요.
 
 ## FAQ 섹션
-1. **XLS와 XLSX 파일의 차이점은 무엇입니까?**
-   - XLS는 오래된 Excel 형식이고, XLSX는 Excel 2007에 도입된 새로운 XML 기반 형식입니다.
-2. **Aspose.Cells를 CSV나 ODS 등 다른 스프레드시트 형식과 함께 사용할 수 있나요?**
-   - 네, Aspose.Cells는 Excel 외에도 다양한 파일 형식을 지원합니다.
-3. **파일을 열 때 예외를 어떻게 처리합니까?**
-   - try-catch 블록을 사용하여 다음과 같은 예외를 관리합니다. `FileNotFoundException`.
-4. **Aspose.Cells로 처리할 수 있는 Excel 파일의 크기에 제한이 있습니까?**
-   - 이 라이브러리는 대용량 데이터 세트를 처리하도록 설계되었지만, 시스템 리소스에 따라 성능이 달라질 수 있습니다.
-5. **Aspose.Cells로 Excel 파일을 연 후 해당 파일을 수정할 수 있나요?**
-   - 물론입니다! Aspose.Cells의 다양한 기능을 사용하여 통합 문서를 편집하고 변경 사항을 저장할 수 있습니다.
+
+**XLS와 XLSX 파일의 차이점은 무엇입니까?**  
+XLS는 오래된 Excel 형식이고, XLSX는 Excel 2007에 도입된 새로운 XML 기반 형식입니다.
+
+**Aspose.Cells를 CSV나 ODS 등 다른 스프레드시트 형식과 함께 사용할 수 있나요?**  
+네, Aspose.Cells는 Excel 외에도 다양한 파일 형식을 지원합니다.
+
+**파일을 열 때 예외를 어떻게 처리합니까?**  
+try-catch 블록을 사용하여 다음과 같은 예외를 관리합니다. `FileNotFoundException`.
+
+**Aspose.Cells로 처리할 수 있는 Excel 파일의 크기에 제한이 있습니까?**  
+이 라이브러리는 대용량 데이터 세트를 처리하도록 설계되었지만, 시스템 리소스에 따라 성능이 달라질 수 있습니다.
+
+**Aspose.Cells로 Excel 파일을 연 후 해당 파일을 수정할 수 있나요?**  
+물론입니다! Aspose.Cells의 다양한 기능을 사용하여 통합 문서를 편집하고 변경 사항을 저장할 수 있습니다.
 
 ## 자원
 - [Aspose.Cells Java 문서](https://reference.aspose.com/cells/java/)

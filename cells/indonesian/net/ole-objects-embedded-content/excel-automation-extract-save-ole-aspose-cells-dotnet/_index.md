@@ -193,20 +193,20 @@ Siap untuk mencobanya? Mulailah menerapkan teknik ini dalam proyek Anda hari ini
 
 ## GYIK szekció
 
-1. **Bagaimana cara menangani format objek OLE yang tidak didukung?**
-   - Untuk format yang tidak dikenal atau tidak didukung, gunakan `FileFormatType.Unknown` kasus dan menerapkan logika khusus sesuai kebutuhan.
+**Bagaimana cara menangani format objek OLE yang tidak didukung?**  
+Untuk format yang tidak dikenal atau tidak didukung, gunakan `FileFormatType.Unknown` kasus dan menerapkan logika khusus sesuai kebutuhan.
 
-2. **Az Aspose.Cells hatékonyan tudja kezelni a nagy Excel fájlokat?**
-   - Ya, ini dioptimalkan untuk kinerja. Pertimbangkan pemrosesan batch untuk kumpulan data yang sangat besar untuk menjaga efisiensi.
+**Az Aspose.Cells hatékonyan tudja kezelni a nagy Excel fájlokat?**  
+Ya, ini dioptimalkan untuk kinerja. Pertimbangkan pemrosesan batch untuk kumpulan data yang sangat besar untuk menjaga efisiensi.
 
-3. **Bagaimana jika format file yang saya ekstrak salah?**
-   - Periksa kembali `FileFormatType` dalam pernyataan switch Anda dan pastikan pemetaan format yang benar.
+**Bagaimana jika format file yang saya ekstrak salah?**  
+Periksa kembali `FileFormatType` dalam pernyataan switch Anda dan pastikan pemetaan format yang benar.
 
-4. **Apakah Aspose.Cells .NET gratis untuk digunakan?**
-   - Anda dapat memulai dengan uji coba gratis 30 hari, dan membeli lisensi untuk penggunaan jangka panjang.
+**Apakah Aspose.Cells .NET gratis untuk digunakan?**  
+Anda dapat memulai dengan uji coba gratis 30 hari, dan membeli lisensi untuk penggunaan jangka panjang.
 
-5. **Bagaimana cara mengintegrasikan objek OLE yang diekstrak ke sistem lain?**
-   - Gunakan operasi I/O file standar atau alat integrasi untuk memindahkan file ke sistem yang Anda inginkan.
+**Bagaimana cara mengintegrasikan objek OLE yang diekstrak ke sistem lain?**  
+Gunakan operasi I/O file standar atau alat integrasi untuk memindahkan file ke sistem yang Anda inginkan.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Cells .NET dokumentáció](https://reference.aspose.com/cells/net/)

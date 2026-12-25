@@ -150,16 +150,20 @@ Klaar om het uit te proberen? Implementeer deze oplossing in uw volgende project
 
 ## FAQ-sectie
 
-1. **Hoe kan ik grote CSV-bestanden verwerken zonder dat het geheugen vol raakt?**
-   - Controleer de JVM-heapgrootte en pas configuraties indien nodig aan.
-2. **Kan Aspose.Cells CSV-bestanden laden met niet-standaard scheidingstekens?**
-   - Ja, configureren `LoadOptions` om aangepaste scheidingstekens op te geven.
-3. **Wat als mijn CSV-bestand complexe gegevenstypen bevat?**
-   - Maak gebruik van de geavanceerde parseerfuncties van Aspose voor een nauwkeurige weergave van gegevens.
-4. **Hoe converteer ik een geladen CSV-bestand naar een Excel-formaat?**
-   - Gebruik na het laden de `Workbook.save()` methode met een geschikt opslagformaat.
-5. **Is Aspose.Cells gratis te gebruiken?**
-   - Er is een tijdelijke licentie beschikbaar ter evaluatie. Voor commercieel gebruik kunt u licenties kopen.
+**Hoe kan ik grote CSV-bestanden verwerken zonder dat het geheugen vol raakt?**  
+Controleer de JVM-heapgrootte en pas configuraties indien nodig aan.
+
+**Kan Aspose.Cells CSV-bestanden laden met niet-standaard scheidingstekens?**  
+Ja, configureren `LoadOptions` om aangepaste scheidingstekens op te geven.
+
+**Wat als mijn CSV-bestand complexe gegevenstypen bevat?**  
+Maak gebruik van de geavanceerde parseerfuncties van Aspose voor een nauwkeurige weergave van gegevens.
+
+**Hoe converteer ik een geladen CSV-bestand naar een Excel-formaat?**  
+Gebruik na het laden de `Workbook.save()` methode met een geschikt opslagformaat.
+
+**Is Aspose.Cells gratis te gebruiken?**  
+Er is een tijdelijke licentie beschikbaar ter evaluatie. Voor commercieel gebruik kunt u licenties kopen.
 
 ## Bronnen
 

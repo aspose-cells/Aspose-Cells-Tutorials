@@ -134,20 +134,20 @@ Készen állsz arra, hogy Excel-feldolgozási képességeidet a következő szin
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells .NET-hez?**
-   - Egy hatékony függvénykönyvtár Excel fájlok kezeléséhez és manipulálásához .NET alkalmazásokban.
+**Mi az Aspose.Cells .NET-hez?**  
+Egy hatékony függvénykönyvtár Excel fájlok kezeléséhez és manipulálásához .NET alkalmazásokban.
 
-2. **Hogyan kezdjem el az Aspose.Cells használatát?**
-   - Telepítse a NuGet Package Manager vagy a .NET CLI segítségével a fent látható módon.
+**Hogyan kezdjem el az Aspose.Cells használatát?**  
+Telepítse a NuGet Package Manager vagy a .NET CLI segítségével a fent látható módon.
 
-3. **Kiszámíthatok képleteket a számítási lánc engedélyezése nélkül?**
-   - Igen, a letiltása optimalizálhatja a teljesítményt bizonyos felhasználási esetekben.
+**Kiszámíthatok képleteket a számítási lánc engedélyezése nélkül?**  
+Igen, a letiltása optimalizálhatja a teljesítményt bizonyos felhasználási esetekben.
 
-4. **Melyek az Aspose.Cells használatának bevált gyakorlatai?**
-   - Optimalizálja a képletszámításokat és hatékonyan kezelje a memóriahasználatot.
+**Melyek az Aspose.Cells használatának bevált gyakorlatai?**  
+Optimalizálja a képletszámításokat és hatékonyan kezelje a memóriahasználatot.
 
-5. **Hol találok további forrásokat az Aspose.Cells-szel kapcsolatban?**
-   - Látogatás [Aspose dokumentáció](https://reference.aspose.com/cells/net/) átfogó útmutatókért és példákért.
+**Hol találok további forrásokat az Aspose.Cells-szel kapcsolatban?**  
+Látogatás [Aspose dokumentáció](https://reference.aspose.com/cells/net/) átfogó útmutatókért és példákért.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/net/)

@@ -153,20 +153,20 @@ Pronto para se aprofundar na automação do Excel? Experimente implementar estas
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.Cells para .NET?**  
-   Uma biblioteca poderosa para criar, modificar e converter arquivos do Excel programaticamente.
+**O que é Aspose.Cells para .NET?**  
+Uma biblioteca poderosa para criar, modificar e converter arquivos do Excel programaticamente.
 
-2. **Posso definir a largura da coluna sem uma licença?**  
-   Sim, mas com limitações. Considere obter uma licença temporária ou permanente para acesso total.
+**Posso definir a largura da coluna sem uma licença?**  
+Sim, mas com limitações. Considere obter uma licença temporária ou permanente para acesso total.
 
-3. **Como posso garantir que minhas alterações sejam salvas corretamente?**  
-   Ligue sempre para o `Save` método no seu objeto de pasta de trabalho para persistir alterações.
+**Como posso garantir que minhas alterações sejam salvas corretamente?**  
+Ligue sempre para o `Save` método no seu objeto de pasta de trabalho para persistir alterações.
 
-4. **E se definir a largura das colunas em pixels não funcionar?**  
-   Verifique novamente o índice da coluna e os valores de pixel, garantindo que estejam dentro dos intervalos válidos para o seu documento.
+**E se definir a largura das colunas em pixels não funcionar?**  
+Verifique novamente o índice da coluna e os valores de pixel, garantindo que estejam dentro dos intervalos válidos para o seu documento.
 
-5. **Posso usar o Aspose.Cells com outras linguagens de programação?**  
-   Sim, o Aspose.Cells suporta diversas linguagens, incluindo Java, Python e mais.
+**Posso usar o Aspose.Cells com outras linguagens de programação?**  
+Sim, o Aspose.Cells suporta diversas linguagens, incluindo Java, Python e mais.
 
 ## Recursos
 

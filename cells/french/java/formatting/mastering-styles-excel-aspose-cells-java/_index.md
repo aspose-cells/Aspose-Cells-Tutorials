@@ -109,16 +109,22 @@ Lorsque vous travaillez avec Aspose.Cells, tenez compte de ces conseils pour opt
 Vous maîtrisez désormais la création et l'application de styles personnalisés avec Aspose.Cells pour Java. Cela ouvre des possibilités infinies pour améliorer vos fichiers Excel par programmation, les rendant plus professionnels et conviviaux.
 Les prochaines étapes incluent l'exploration d'autres fonctionnalités d'Aspose.Cells ou son intégration à des systèmes plus vastes pour automatiser davantage vos flux de travail. Testez différents styles et configurations pour trouver la solution la plus adaptée à vos besoins.
 ## Section FAQ
-1. **Quelles versions de Java sont compatibles avec Aspose.Cells ?**
-   - JDK 8 ou supérieur est recommandé pour des performances optimales.
-2. **Comment puis-je changer la couleur d'arrière-plan d'une cellule ?**
-   - Utiliser `style.setForegroundColor(Color.getYourChoice());` pour définir des couleurs spécifiques.
-3. **Puis-je appliquer plusieurs styles dans un même classeur ?**
-   - Oui, vous pouvez créer et appliquer différents objets de style selon vos besoins.
-4. **Aspose.Cells est-il adapté aux grands ensembles de données ?**
-   - Absolument, avec des pratiques de gestion de la mémoire appropriées.
-5. **Où puis-je obtenir de l’aide si je rencontre des problèmes ?**
-   - Visitez le [Forum Aspose.Cells](https://forum.aspose.com/c/cells/9) pour l'assistance communautaire et professionnelle.
+
+**Quelles versions de Java sont compatibles avec Aspose.Cells ?**  
+JDK 8 ou supérieur est recommandé pour des performances optimales.
+
+**Comment puis-je changer la couleur d'arrière-plan d'une cellule ?**  
+Utiliser `style.setForegroundColor(Color.getYourChoice());` pour définir des couleurs spécifiques.
+
+**Puis-je appliquer plusieurs styles dans un même classeur ?**  
+Oui, vous pouvez créer et appliquer différents objets de style selon vos besoins.
+
+**Aspose.Cells est-il adapté aux grands ensembles de données ?**  
+Absolument, avec des pratiques de gestion de la mémoire appropriées.
+
+**Où puis-je obtenir de l’aide si je rencontre des problèmes ?**  
+Visitez le [Forum Aspose.Cells](https://forum.aspose.com/c/cells/9) pour l'assistance communautaire et professionnelle.
+
 ## Ressources
 - [Documentation](https://reference.aspose.com/cells/java/)
 - [Télécharger Aspose.Cells](https://releases.aspose.com/cells/java/)

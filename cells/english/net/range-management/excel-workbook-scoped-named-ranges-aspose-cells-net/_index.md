@@ -141,16 +141,21 @@ For further exploration, consider integrating Aspose.Cells with other .NET libra
 - Explore advanced features of Aspose.Cells for more complex projects.
 
 ## FAQ Section
-1. **What is a workbook-scoped named range?**
-   A named range that can be accessed across all sheets within an Excel workbook, facilitating consistent data references.
-2. **Can I use named ranges in formulas and charts?**
-   Yes, named ranges simplify formula syntax and can be referenced in charts for dynamic updates.
-3. **How do I resolve conflicts with existing named ranges?**
-   Ensure your new range has a unique name or update existing names to avoid conflicts.
-4. **Is Aspose.Cells free?**
-   A temporary license is available for trial, but purchase is required for extended use.
-5. **Where can I find more resources on Aspose.Cells?**
-   Visit the [Aspose documentation](https://reference.aspose.com/cells/net/) for comprehensive guides and API references.
+
+**What is a workbook-scoped named range?**  
+A named range that can be accessed across all sheets within an Excel workbook, facilitating consistent data references.
+
+**Can I use named ranges in formulas and charts?**  
+Yes, named ranges simplify formula syntax and can be referenced in charts for dynamic updates.
+
+**How do I resolve conflicts with existing named ranges?**  
+Ensure your new range has a unique name or update existing names to avoid conflicts.
+
+**Is Aspose.Cells free?**  
+A temporary license is available for trial, but purchase is required for extended use.
+
+**Where can I find more resources on Aspose.Cells?**  
+Visit the [Aspose documentation](https://reference.aspose.com/cells/net/) for comprehensive guides and API references.
 
 ## Resources
 - **Documentation**: [Aspose.Cells .NET Documentation](https://reference.aspose.com/cells/net/)

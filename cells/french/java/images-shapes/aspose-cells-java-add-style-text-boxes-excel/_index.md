@@ -168,16 +168,21 @@ Explorez les fonctionnalités supplémentaires d'Aspose.Cells en plongeant dans 
 Essayez d’implémenter ces techniques dans vos projets dès aujourd’hui et découvrez les fonctionnalités améliorées qu’elles offrent !
 
 ## Section FAQ
-1. **Comment installer Aspose.Cells pour Java ?**
-   - Utilisez Maven ou Gradle pour l'inclure en tant que dépendance dans votre projet, en vous assurant d'avoir la version 25.3 ou supérieure.
-2. **Les zones de texte peuvent-elles être ajoutées par programmation sans qu'Excel soit installé ?**
-   - Oui, Aspose.Cells gère toutes les opérations en interne, ne nécessitant aucune installation d'Excel sur le serveur.
-3. **Existe-t-il une limite au nombre de zones de texte pouvant être ajoutées ?**
-   - Il n’y a pas de limite inhérente, mais les performances peuvent varier avec un grand nombre de formes complexes.
-4. **Comment gérer efficacement les styles de plusieurs zones de texte ?**
-   - Utilisez des objets de style et appliquez-les à plusieurs zones de texte pour maintenir la cohérence et réduire la redondance.
-5. **Quelles sont les meilleures pratiques de gestion de la mémoire lors de l’utilisation d’Aspose.Cells ?**
-   - Jetez rapidement les classeurs et les ressources après utilisation et surveillez l’utilisation de la mémoire pendant le traitement.
+
+**Comment installer Aspose.Cells pour Java ?**  
+Utilisez Maven ou Gradle pour l'inclure en tant que dépendance dans votre projet, en vous assurant d'avoir la version 25.3 ou supérieure.
+
+**Les zones de texte peuvent-elles être ajoutées par programmation sans qu'Excel soit installé ?**  
+Oui, Aspose.Cells gère toutes les opérations en interne, ne nécessitant aucune installation d'Excel sur le serveur.
+
+**Existe-t-il une limite au nombre de zones de texte pouvant être ajoutées ?**  
+Il n’y a pas de limite inhérente, mais les performances peuvent varier avec un grand nombre de formes complexes.
+
+**Comment gérer efficacement les styles de plusieurs zones de texte ?**  
+Utilisez des objets de style et appliquez-les à plusieurs zones de texte pour maintenir la cohérence et réduire la redondance.
+
+**Quelles sont les meilleures pratiques de gestion de la mémoire lors de l’utilisation d’Aspose.Cells ?**  
+Jetez rapidement les classeurs et les ressources après utilisation et surveillez l’utilisation de la mémoire pendant le traitement.
 
 ## Ressources
 - [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/java/)

@@ -123,16 +123,20 @@ Sie haben gelernt, wie Sie Aspose.Cells mit Java verwenden, um bestimmte Zeilen 
 
 ## FAQ-Bereich
 
-1. **Kann ich mehrere Zeilen oder Spalten gleichzeitig ausblenden?**
-   - Ja, Sie können Indizes durchlaufen und aufrufen `hideRow()` oder `hideColumn()` für jeden.
-2. **Was passiert mit den Daten in ausgeblendeten Zeilen/Spalten?**
-   - Die Daten bleiben erhalten, werden jedoch unsichtbar, bis sie wieder sichtbar gemacht werden.
-3. **Wie kann ich eine Zeile oder Spalte sichtbar machen?**
-   - Verwenden Sie die `unHideRow(index)` Und `unHideColumn(index)` Methoden bzw.
-4. **Gibt es Einschränkungen bei der Verwendung von Aspose.Cells mit großen Dateien?**
-   - Obwohl effizient, kann die Leistung je nach Systemressourcen und Dateigröße variieren.
-5. **Kann ich diese Methode in einer Webanwendung anwenden?**
-   - Absolut! Aspose.Cells lässt sich nahtlos in Java-basierte serverseitige Anwendungen integrieren.
+**Kann ich mehrere Zeilen oder Spalten gleichzeitig ausblenden?**  
+Ja, Sie können Indizes durchlaufen und aufrufen `hideRow()` oder `hideColumn()` für jeden.
+
+**Was passiert mit den Daten in ausgeblendeten Zeilen/Spalten?**  
+Die Daten bleiben erhalten, werden jedoch unsichtbar, bis sie wieder sichtbar gemacht werden.
+
+**Wie kann ich eine Zeile oder Spalte sichtbar machen?**  
+Verwenden Sie die `unHideRow(index)` Und `unHideColumn(index)` Methoden bzw.
+
+**Gibt es Einschränkungen bei der Verwendung von Aspose.Cells mit großen Dateien?**  
+Obwohl effizient, kann die Leistung je nach Systemressourcen und Dateigröße variieren.
+
+**Kann ich diese Methode in einer Webanwendung anwenden?**  
+Absolut! Aspose.Cells lässt sich nahtlos in Java-basierte serverseitige Anwendungen integrieren.
 
 ## Ressourcen
 - [Aspose.Cells für Java-Dokumentation](https://reference.aspose.com/cells/java/)

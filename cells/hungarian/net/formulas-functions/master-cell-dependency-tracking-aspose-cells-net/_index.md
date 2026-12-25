@@ -126,16 +126,21 @@ Megtanultad, hogyan használhatod az Aspose.Cells .NET-et a függő cellák Exce
 Fedezd fel ezen technikák integrálását nagyobb alkalmazásokba, vagy merülj el mélyebben az Aspose.Cells funkcióiban, mint például a diagramkezelés vagy a speciális formázás.
 
 ## GYIK szekció
-1. **Mi a cellafüggőségek nyomkövetésének elsődleges felhasználása?**
-   - Az Excel-munkafüzetben végzett számításokat befolyásoló adatösszeköttetések megértése.
-2. **Nyomon követhetem egyszerre több cella függőségeit?**
-   - Igen, iteráljon egy tartományon, és alkalmazzon függőségi ellenőrzéseket minden cellára.
-3. **Mit tegyek, ha az Aspose.Cells könyvtárat nem ismeri fel a rendszer?**
-   - Győződjön meg a helyes telepítésről a NuGet segítségével, és használja a megfelelő projekthivatkozásokat.
-4. **Vannak-e költségek az Aspose.Cells for .NET használatának?**
-   - Ingyenes próbaverzió érhető el, de hosszú távú használathoz licenc vásárlása szükséges.
-5. **Hogyan kezeljem a hibákat a függőségek nyomkövetése során?**
-   - Implementáljon try-catch blokkokat a kivételek kezelésére és a zökkenőmentes végrehajtás biztosítására.
+
+**Mi a cellafüggőségek nyomkövetésének elsődleges felhasználása?**  
+Az Excel-munkafüzetben végzett számításokat befolyásoló adatösszeköttetések megértése.
+
+**Nyomon követhetem egyszerre több cella függőségeit?**  
+Igen, iteráljon egy tartományon, és alkalmazzon függőségi ellenőrzéseket minden cellára.
+
+**Mit tegyek, ha az Aspose.Cells könyvtárat nem ismeri fel a rendszer?**  
+Győződjön meg a helyes telepítésről a NuGet segítségével, és használja a megfelelő projekthivatkozásokat.
+
+**Vannak-e költségek az Aspose.Cells for .NET használatának?**  
+Ingyenes próbaverzió érhető el, de hosszú távú használathoz licenc vásárlása szükséges.
+
+**Hogyan kezeljem a hibákat a függőségek nyomkövetése során?**  
+Implementáljon try-catch blokkokat a kivételek kezelésére és a zökkenőmentes végrehajtás biztosítására.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

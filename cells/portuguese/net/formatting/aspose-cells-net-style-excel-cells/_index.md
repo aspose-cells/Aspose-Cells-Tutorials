@@ -160,20 +160,20 @@ Agora você aprendeu a criar e estilizar um intervalo de células usando o Aspos
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.Cells para .NET?**
-   - Uma biblioteca que permite criar, modificar e estilizar arquivos do Excel programaticamente usando C#.
+**O que é Aspose.Cells para .NET?**  
+Uma biblioteca que permite criar, modificar e estilizar arquivos do Excel programaticamente usando C#.
 
-2. **Como instalo o Aspose.Cells?**
-   - Use o .NET CLI ou o Gerenciador de Pacotes, conforme detalhado na seção de configuração.
+**Como instalo o Aspose.Cells?**  
+Use o .NET CLI ou o Gerenciador de Pacotes, conforme detalhado na seção de configuração.
 
-3. **Posso aplicar estilos diferentes a células diferentes?**
-   - Sim, criando múltiplos `Style` objetos e aplicá-los individualmente.
+**Posso aplicar estilos diferentes a células diferentes?**  
+Sim, criando múltiplos `Style` objetos e aplicá-los individualmente.
 
-4. **Quais são alguns problemas comuns ao estilizar células do Excel com Aspose.Cells?**
-   - Problemas comuns incluem definições de intervalo incorretas ou sinalizadores de estilo ausentes para atributos específicos.
+**Quais são alguns problemas comuns ao estilizar células do Excel com Aspose.Cells?**  
+Problemas comuns incluem definições de intervalo incorretas ou sinalizadores de estilo ausentes para atributos específicos.
 
-5. **Onde posso obter mais ajuda, se necessário?**
-   - Visite o [Fórum Aspose](https://forum.aspose.com/c/cells/9) para suporte e outras dúvidas.
+**Onde posso obter mais ajuda, se necessário?**  
+Visite o [Fórum Aspose](https://forum.aspose.com/c/cells/9) para suporte e outras dúvidas.
 
 ## Recursos
 

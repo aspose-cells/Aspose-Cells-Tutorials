@@ -153,16 +153,21 @@ I den här handledningen utforskade vi hur man lägger till en signaturrad till 
 Vi uppmuntrar dig att prova att implementera dessa lösningar och se hur de kan effektivisera dina arbetsflöden. För ytterligare hjälp är du välkommen att kontakta Aspose-communityn eller läsa deras omfattande dokumentation.
 
 ## FAQ-sektion
-1. **Hur skapar jag en tillfällig licens för testning?**
-   - Besök [Aspose tillfällig licens](https://purchase.aspose.com/temporary-license/) och följ de angivna instruktionerna.
-2. **Kan jag lägga till flera signaturrader i en bild?**
-   - För närvarande stöder Aspose.Cells att lägga till en enda signaturrad per bildobjekt.
-3. **Vilka filformat stöder Aspose.Cells?**
-   - Den stöder olika Excel-format, inklusive XLSX, XLSM och CSV.
-4. **Är det möjligt att manipulera befintliga bilder i Excel?**
-   - Ja, du kan modifiera bilder med hjälp av `getPictures()` metod efter att ha åtkommit dem.
-5. **Var kan jag hitta detaljerad API-dokumentation för Aspose.Cells?**
-   - Besök [Aspose-dokumentation](https://reference.aspose.com/cells/java/) för omfattande guider och referenser.
+
+**Hur skapar jag en tillfällig licens för testning?**  
+Besök [Aspose tillfällig licens](https://purchase.aspose.com/temporary-license/) och följ de angivna instruktionerna.
+
+**Kan jag lägga till flera signaturrader i en bild?**  
+För närvarande stöder Aspose.Cells att lägga till en enda signaturrad per bildobjekt.
+
+**Vilka filformat stöder Aspose.Cells?**  
+Den stöder olika Excel-format, inklusive XLSX, XLSM och CSV.
+
+**Är det möjligt att manipulera befintliga bilder i Excel?**  
+Ja, du kan modifiera bilder med hjälp av `getPictures()` metod efter att ha åtkommit dem.
+
+**Var kan jag hitta detaljerad API-dokumentation för Aspose.Cells?**  
+Besök [Aspose-dokumentation](https://reference.aspose.com/cells/java/) för omfattande guider och referenser.
 
 ## Resurser
 - **Dokumentation:** Utforska detaljerade guider på [Aspose-referens](https://reference.aspose.com/cells/java/).

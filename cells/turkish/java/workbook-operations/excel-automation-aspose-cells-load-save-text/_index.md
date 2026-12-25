@@ -218,20 +218,20 @@ Java için Aspose.Cells'te ustalaşarak Excel otomasyonunda güçlü yetenekleri
 
 ## SSS Bölümü
 
-1. **Büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**
-   - Java bellek yönetimi tekniklerini kullanın ve gerekirse görevleri daha küçük parçalara bölmeyi düşünün.
+**Büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**  
+Java bellek yönetimi tekniklerini kullanın ve gerekirse görevleri daha küçük parçalara bölmeyi düşünün.
 
-2. **Aspose.Cells PDF'ye dönüştürme sırasında karmaşık formülleri işleyebilir mi?**
-   - Evet, ortaya çıkan PDF'de formül hesaplamalarını koruyor.
+**Aspose.Cells PDF'ye dönüştürme sırasında karmaşık formülleri işleyebilir mi?**  
+Evet, ortaya çıkan PDF'de formül hesaplamalarını koruyor.
 
-3. **Üstbilgi/altbilgilerdeki metinleri değiştirirken karşılaşılan yaygın sorunlar nelerdir?**
-   - Etiketlerdeki ve değiştirmelerdeki ayraçların gerçek içerikle çakışmamasına dikkat edin.
+**Üstbilgi/altbilgilerdeki metinleri değiştirirken karşılaşılan yaygın sorunlar nelerdir?**  
+Etiketlerdeki ve değiştirmelerdeki ayraçların gerçek içerikle çakışmamasına dikkat edin.
 
-4. **Aspose.Cells kullanarak Excel dosyası oluşturmayı sıfırdan otomatikleştirmenin bir yolu var mı?**
-   - Kesinlikle, programlı bir şekilde yeni çalışma kitapları oluşturabilir ve bunları verilerle doldurabilirsiniz.
+**Aspose.Cells kullanarak Excel dosyası oluşturmayı sıfırdan otomatikleştirmenin bir yolu var mı?**  
+Kesinlikle, programlı bir şekilde yeni çalışma kitapları oluşturabilir ve bunları verilerle doldurabilirsiniz.
 
-5. **PDF dönüştürme sırasında oluşan hataları nasıl giderebilirim?**
-   - Dosya yollarında veya izinlerde herhangi bir tutarsızlık olup olmadığını kontrol edin ve tüm bağımlılıkların doğru şekilde yapılandırıldığından emin olun.
+**PDF dönüştürme sırasında oluşan hataları nasıl giderebilirim?**  
+Dosya yollarında veya izinlerde herhangi bir tutarsızlık olup olmadığını kontrol edin ve tüm bağımlılıkların doğru şekilde yapılandırıldığından emin olun.
 
 ## Kaynaklar
 

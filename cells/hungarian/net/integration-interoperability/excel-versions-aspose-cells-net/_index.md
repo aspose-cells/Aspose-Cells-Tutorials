@@ -148,16 +148,21 @@ Megtanultad, hogyan kérhetsz le hatékonyan verzióinformációkat Excel-fájlo
 Készen áll a következő lépésre? Alkalmazza ezt a megoldást a projektjeiben, és fedezze fel [Aspose dokumentáció](https://reference.aspose.com/cells/net/).
 
 ## GYIK szekció
-1. **Milyen formátumokat támogat az Aspose.Cells a verziók lekéréséhez?**
-   - XLS és XLSX formátumban is.
-2. **Használhatom ezt a funkciót egy webes alkalmazásban?**
-   - Igen, integrálható ASP.NET alkalmazásokba az Excel fájlok online kezeléséhez.
-3. **Szükségem van licencre a termelési célú felhasználáshoz?**
-   - Éles környezetben a teljes funkcionalitás eléréséhez érvényes licenc szükséges.
-4. **Mi van, ha hiányzik a verzióinformáció egy Excel-fájlból?**
-   - `BuiltInDocumentProperties.Version` null vagy alapértelmezett értékeket adhat vissza.
-5. **Hogyan kezelhetem a különböző területi beállításokat a verziókarakterláncokban?**
-   - Használja a .NET globalizációs funkcióit a verziószámok megfelelő formázásához és értelmezéséhez.
+
+**Milyen formátumokat támogat az Aspose.Cells a verziók lekéréséhez?**  
+XLS és XLSX formátumban is.
+
+**Használhatom ezt a funkciót egy webes alkalmazásban?**  
+Igen, integrálható ASP.NET alkalmazásokba az Excel fájlok online kezeléséhez.
+
+**Szükségem van licencre a termelési célú felhasználáshoz?**  
+Éles környezetben a teljes funkcionalitás eléréséhez érvényes licenc szükséges.
+
+**Mi van, ha hiányzik a verzióinformáció egy Excel-fájlból?**  
+`BuiltInDocumentProperties.Version` null vagy alapértelmezett értékeket adhat vissza.
+
+**Hogyan kezelhetem a különböző területi beállításokat a verziókarakterláncokban?**  
+Használja a .NET globalizációs funkcióit a verziószámok megfelelő formázásához és értelmezéséhez.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

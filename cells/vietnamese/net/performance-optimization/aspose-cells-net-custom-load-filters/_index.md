@@ -179,20 +179,20 @@ Các bước tiếp theo:
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Cells là gì?**  
-   Aspose.Cells là một thư viện cho phép các nhà phát triển tạo, thao tác và chuyển đổi các tệp Excel theo chương trình trong các ứng dụng .NET.
+**Aspose.Cells là gì?**  
+Aspose.Cells là một thư viện cho phép các nhà phát triển tạo, thao tác và chuyển đổi các tệp Excel theo chương trình trong các ứng dụng .NET.
 
-2. **Làm thế nào để áp dụng bộ lọc tùy chỉnh cho toàn bộ bảng tính?**  
-   Sử dụng `LoadOptions` lớp với định nghĩa của bạn `CustomLoadFilter`.
+**Làm thế nào để áp dụng bộ lọc tùy chỉnh cho toàn bộ bảng tính?**  
+Sử dụng `LoadOptions` lớp với định nghĩa của bạn `CustomLoadFilter`.
 
-3. **Tôi có thể loại trừ các thành phần khác như xác thực dữ liệu khỏi quá trình tải không?**  
-   Có, bằng cách điều chỉnh `LoadDataFilterOptions` trong logic bộ lọc tùy chỉnh của bạn.
+**Tôi có thể loại trừ các thành phần khác như xác thực dữ liệu khỏi quá trình tải không?**  
+Có, bằng cách điều chỉnh `LoadDataFilterOptions` trong logic bộ lọc tùy chỉnh của bạn.
 
-4. **Một số vấn đề thường gặp khi hiển thị bảng tính Excel dưới dạng hình ảnh là gì?**  
-   Đảm bảo các thư mục tồn tại và xử lý mọi ngoại lệ trong quá trình kết xuất để khắc phục sự cố hiệu quả.
+**Một số vấn đề thường gặp khi hiển thị bảng tính Excel dưới dạng hình ảnh là gì?**  
+Đảm bảo các thư mục tồn tại và xử lý mọi ngoại lệ trong quá trình kết xuất để khắc phục sự cố hiệu quả.
 
-5. **Làm thế nào tôi có thể tối ưu hóa thời gian tải bảng tính hơn nữa?**  
-   Sử dụng bộ lọc tải tùy chỉnh một cách chiến lược và quản lý tài nguyên bộ nhớ một cách cẩn thận.
+**Làm thế nào tôi có thể tối ưu hóa thời gian tải bảng tính hơn nữa?**  
+Sử dụng bộ lọc tải tùy chỉnh một cách chiến lược và quản lý tài nguyên bộ nhớ một cách cẩn thận.
 
 ## Tài nguyên
 

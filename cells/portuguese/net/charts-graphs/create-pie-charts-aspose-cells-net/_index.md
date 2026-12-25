@@ -149,20 +149,21 @@ Você aprendeu a criar gráficos de pizza com linhas de chamada usando o Aspose.
 Explore mais personalizações na aparência dos gráficos ou experimente outros tipos de gráficos disponíveis no Aspose.Cells.
 
 ## Seção de perguntas frequentes
-1. **O que é uma linha líder em um gráfico de pizza?**
-   As linhas de liderança conectam rótulos de dados aos seus respectivos segmentos, melhorando a legibilidade.
 
-2. **Posso usar o Aspose.Cells gratuitamente?**
-   Sim, você pode começar com uma avaliação gratuita, mas os recursos completos exigem uma licença.
+**O que é uma linha líder em um gráfico de pizza?**  
+As linhas de liderança conectam rótulos de dados aos seus respectivos segmentos, melhorando a legibilidade.
 
-3. **É possível exportar gráficos como imagens?**
-   Com certeza! Use `ImageOrPrintOptions` para salvar seu gráfico em formatos de imagem como PNG ou JPEG.
+**Posso usar o Aspose.Cells gratuitamente?**  
+Sim, você pode começar com uma avaliação gratuita, mas os recursos completos exigem uma licença.
 
-4. **Como ajusto manualmente as posições dos rótulos de dados?**
-   Modifique as coordenadas X e Y dos rótulos de dados dentro do loop de pontos da série.
+**É possível exportar gráficos como imagens?**  
+Com certeza! Use `ImageOrPrintOptions` para salvar seu gráfico em formatos de imagem como PNG ou JPEG.
 
-5. **O Aspose.Cells pode ser integrado a outros sistemas?**
-   Sim, ele pode ser usado em conjunto com bancos de dados, serviços web e muito mais para soluções de relatórios automatizados.
+**Como ajusto manualmente as posições dos rótulos de dados?**  
+Modifique as coordenadas X e Y dos rótulos de dados dentro do loop de pontos da série.
+
+**O Aspose.Cells pode ser integrado a outros sistemas?**  
+Sim, ele pode ser usado em conjunto com bancos de dados, serviços web e muito mais para soluções de relatórios automatizados.
 
 ## Recursos
 - [Documentação do Aspose.Cells](https://reference.aspose.com/cells/net/)

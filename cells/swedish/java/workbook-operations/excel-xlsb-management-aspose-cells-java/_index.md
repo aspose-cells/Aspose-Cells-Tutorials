@@ -137,16 +137,21 @@ Du har nu bemästrat hanteringen av XLSB-filer med Aspose.Cells för Java. Genom
 **Uppmaning till handling:** Försök att implementera den här lösningen i ditt nästa projekt och se hur det förbättrar ditt arbetsflöde!
 
 ## FAQ-sektion
-1. **Vad är Aspose.Cells?**
-   - Ett kraftfullt Java-bibliotek för att hantera Excel-filer, med funktioner som att läsa, skriva och ändra kalkylblad.
-2. **Kan jag använda Aspose.Cells med andra filformat än XLSB?**
-   - Ja, den stöder flera Excel-format inklusive XLSX, CSV, etc.
-3. **Vad är skillnaden mellan SaveFormat.AUTO och andra sparformat?**
-   - SaveFormat.AUTO avgör automatiskt vilket format som är bäst att använda när en arbetsbok sparas baserat på dess ursprungliga filtyp.
-4. **Hur hanterar jag stora datamängder i Aspose.Cells?**
-   - Bryt ner datamängden i mindre bitar eller optimera dina Java-minnesinställningar för bättre prestanda.
-5. **Kostar det något att använda Aspose.Cells?**
-   - Även om det finns en gratis provperiod kräver fortsatt användning att man köper en licens eller anskaffar en tillfällig licens för utvärderingsändamål.
+
+**Vad är Aspose.Cells?**  
+Ett kraftfullt Java-bibliotek för att hantera Excel-filer, med funktioner som att läsa, skriva och ändra kalkylblad.
+
+**Kan jag använda Aspose.Cells med andra filformat än XLSB?**  
+Ja, den stöder flera Excel-format inklusive XLSX, CSV, etc.
+
+**Vad är skillnaden mellan SaveFormat.AUTO och andra sparformat?**  
+SaveFormat.AUTO avgör automatiskt vilket format som är bäst att använda när en arbetsbok sparas baserat på dess ursprungliga filtyp.
+
+**Hur hanterar jag stora datamängder i Aspose.Cells?**  
+Bryt ner datamängden i mindre bitar eller optimera dina Java-minnesinställningar för bättre prestanda.
+
+**Kostar det något att använda Aspose.Cells?**  
+Även om det finns en gratis provperiod kräver fortsatt användning att man köper en licens eller anskaffar en tillfällig licens för utvärderingsändamål.
 
 ## Resurser
 - [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/java/)

@@ -144,20 +144,20 @@ workbook.save("YOUR_OUTPUT_DIRECTORY/IFromArrayList_out.xls");
 
 ## 常見問題部分
 
-1. **什麼是 Aspose.Cells？**
-   - Aspose.Cells 是一個允許 Java 應用程式以程式設計方式讀取、寫入和操作 Excel 檔案的函式庫。
+**什麼是 Aspose.Cells？**  
+Aspose.Cells 是一個允許 Java 應用程式以程式設計方式讀取、寫入和操作 Excel 檔案的函式庫。
 
-2. **我可以將資料匯入多個工作表嗎？**
-   - 是的，您可以透過索引或名稱存取任何工作表，並使用 `importArrayList` 方法相應。
+**我可以將資料匯入多個工作表嗎？**  
+是的，您可以透過索引或名稱存取任何工作表，並使用 `importArrayList` 方法相應。
 
-3. **除了 ArrayList 之外還支援其他集合嗎？**
-   - Aspose.Cells 支援從各種 Java 集合（如 List、Vector 等）匯入。
+**除了 ArrayList 之外還支援其他集合嗎？**  
+Aspose.Cells 支援從各種 Java 集合（如 List、Vector 等）匯入。
 
-4. **如何使用 Aspose.Cells 處理大型資料集？**
-   - 優化JVM設置，批量處理數據，高效管理記憶體。
+**如何使用 Aspose.Cells 處理大型資料集？**  
+優化JVM設置，批量處理數據，高效管理記憶體。
 
-5. **如果我遇到問題，我可以在哪裡獲得協助？**
-   - 訪問 [Aspose 支援論壇](https://forum.aspose.com/c/cells/9) 尋求社區成員和專家的協助。
+**如果我遇到問題，我可以在哪裡獲得協助？**  
+訪問 [Aspose 支援論壇](https://forum.aspose.com/c/cells/9) 尋求社區成員和專家的協助。
 
 ## 資源
 

@@ -147,16 +147,21 @@ In diesem Tutorial haben Sie gelernt, wie Sie Excel-Arbeitsmappen mit Aspose.Cel
 Um Ihre Fähigkeiten weiter zu verbessern, erkunden Sie die zusätzlichen Funktionen von Aspose.Cells und ziehen Sie in Erwägung, diese in komplexere Systeme oder Arbeitsabläufe zu integrieren.
 
 ## FAQ-Bereich
-1. **Was ist Aspose.Cells für Java?**
-   - Eine Bibliothek, die es Entwicklern ermöglicht, Excel-Dateien mit Java zu erstellen und zu bearbeiten.
-2. **Wie füge ich in VBA eine registrierte Referenz hinzu?**
-   - Verwenden Sie die `addRegisteredReference` Methode mit entsprechenden Parametern wie GUIDs und Dateipfaden.
-3. **Kann ich Aspose.Cells ohne Lizenz verwenden?**
-   - Sie können mit einer kostenlosen Testversion beginnen, müssen jedoch mit Einschränkungen rechnen, bis Sie eine Volllizenz erwerben.
-4. **Welche Probleme treten häufig beim Speichern von Arbeitsmappen auf?**
-   - Stellen Sie die korrekten Verzeichnispfade und ausreichenden Berechtigungen zum Schreiben von Dateien sicher.
-5. **Wie verwalte ich die Speichernutzung in Aspose.Cells?**
-   - Konfigurieren Sie die Speichereinstellungen über `Workbook.setMemorySetting`.
+
+**Was ist Aspose.Cells für Java?**  
+Eine Bibliothek, die es Entwicklern ermöglicht, Excel-Dateien mit Java zu erstellen und zu bearbeiten.
+
+**Wie füge ich in VBA eine registrierte Referenz hinzu?**  
+Verwenden Sie die `addRegisteredReference` Methode mit entsprechenden Parametern wie GUIDs und Dateipfaden.
+
+**Kann ich Aspose.Cells ohne Lizenz verwenden?**  
+Sie können mit einer kostenlosen Testversion beginnen, müssen jedoch mit Einschränkungen rechnen, bis Sie eine Volllizenz erwerben.
+
+**Welche Probleme treten häufig beim Speichern von Arbeitsmappen auf?**  
+Stellen Sie die korrekten Verzeichnispfade und ausreichenden Berechtigungen zum Schreiben von Dateien sicher.
+
+**Wie verwalte ich die Speichernutzung in Aspose.Cells?**  
+Konfigurieren Sie die Speichereinstellungen über `Workbook.setMemorySetting`.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/cells/java/)

@@ -113,16 +113,22 @@ Aspose.Cells pour .NET peut être utilisé dans divers scénarios :
 Dans ce tutoriel, nous avons exploré comment Aspose.Cells pour .NET peut simplifier la création de classeurs et la gestion des données dans les fichiers Excel, tout en gérant efficacement les colonnes dupliquées. Que vous automatisiez des rapports ou que vous intégriez d'autres systèmes, ces outils sont précieux.
 **Prochaines étapes**: Expérimentez les fonctionnalités avancées d'Aspose.Cells pour optimiser vos tâches d'automatisation Excel. Essayez la solution présentée ici et explorez des fonctionnalités supplémentaires.
 ## Section FAQ
-1. **Comment gérer de grands ensembles de données avec Aspose.Cells ?**
-   - Optimisez l'utilisation de la mémoire en supprimant rapidement les objets et en utilisant des structures de données efficaces.
-2. **Puis-je utiliser Aspose.Cells pour .NET dans des environnements cloud ?**
-   - Oui, il est conçu pour fonctionner de manière transparente sur différentes plates-formes.
-3. **Quelles sont les limites d’une licence d’essai gratuite ?**
-   - Les essais gratuits peuvent comporter des filigranes d'évaluation ou des restrictions d'utilisation.
-4. **Comment gérer les erreurs lors de l’exportation des données ?**
-   - Mettre en œuvre des mécanismes de gestion des erreurs et les réviser `ExportTableOptions` configurations.
-5. **Aspose.Cells est-il compatible avec toutes les versions d'Excel ?**
-   - Il prend en charge une large gamme de formats Excel, mais vérifiez toujours les dernières mises à jour de compatibilité.
+
+**Comment gérer de grands ensembles de données avec Aspose.Cells ?**  
+Optimisez l'utilisation de la mémoire en supprimant rapidement les objets et en utilisant des structures de données efficaces.
+
+**Puis-je utiliser Aspose.Cells pour .NET dans des environnements cloud ?**  
+Oui, il est conçu pour fonctionner de manière transparente sur différentes plates-formes.
+
+**Quelles sont les limites d’une licence d’essai gratuite ?**  
+Les essais gratuits peuvent comporter des filigranes d'évaluation ou des restrictions d'utilisation.
+
+**Comment gérer les erreurs lors de l’exportation des données ?**  
+Mettre en œuvre des mécanismes de gestion des erreurs et les réviser `ExportTableOptions` configurations.
+
+**Aspose.Cells est-il compatible avec toutes les versions d'Excel ?**  
+Il prend en charge une large gamme de formats Excel, mais vérifiez toujours les dernières mises à jour de compatibilité.
+
 ## Ressources
 - [Documentation](https://reference.aspose.com/cells/net/)
 - [Télécharger](https://releases.aspose.com/cells/net/)

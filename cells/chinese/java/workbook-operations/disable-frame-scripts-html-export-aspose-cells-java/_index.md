@@ -129,16 +129,21 @@ w.save(dataDir + "ModifiedSample_out.xlsx");
 探索 Aspose.Cells 的更多功能，请查看 [官方文档](https://reference.aspose.com/cells/java/) 或尝试不同的工作簿操作。
 
 ## 常见问题解答部分
-1. **什么是框架脚本？**
-   - 框架脚本是嵌入在 HTML 文件中的 JavaScript 代码段，在浏览器中加载时可以执行各种功能。
-2. **禁用脚本导出后我还能操作工作簿吗？**
-   - 是的，工作簿操作与脚本导出设置无关。
-3. **我需要购买 Aspose.Cells 才能使用所有功能吗？**
-   - 虽然许多功能在试用模式下可用，但某些高级功能需要许可证。
-4. **Aspose.Cells 适合大型数据集吗？**
-   - 当然。它通过适当的资源管理实践有效地处理大型工作簿。
-5. **如果遇到问题，我可以在哪里获得支持？**
-   - 访问 [Aspose 论坛](https://forum.aspose.com/c/cells/9) 寻求社区和专业支持。
+
+**什么是框架脚本？**  
+框架脚本是嵌入在 HTML 文件中的 JavaScript 代码段，在浏览器中加载时可以执行各种功能。
+
+**禁用脚本导出后我还能操作工作簿吗？**  
+是的，工作簿操作与脚本导出设置无关。
+
+**我需要购买 Aspose.Cells 才能使用所有功能吗？**  
+虽然许多功能在试用模式下可用，但某些高级功能需要许可证。
+
+**Aspose.Cells 适合大型数据集吗？**  
+当然。它通过适当的资源管理实践有效地处理大型工作簿。
+
+**如果遇到问题，我可以在哪里获得支持？**  
+访问 [Aspose 论坛](https://forum.aspose.com/c/cells/9) 寻求社区和专业支持。
 
 ## 资源
 - **文档**： [Aspose.Cells Java参考](https://reference.aspose.com/cells/java/)

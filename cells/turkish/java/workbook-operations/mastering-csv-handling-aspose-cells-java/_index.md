@@ -139,16 +139,21 @@ Bu kılavuzda, Java için Aspose.Cells'i kullanarak CSV dosyalarını nasıl aç
 Daha derine dalmaya hazır mısınız? Bu çözümleri bir sonraki projenizde uygulamaya çalışın!
 
 ## SSS Bölümü
-1. **CSV dosyalarını doğrudan URL'den yükleyebilir miyim?**
-   - Evet, dosyayı bir Çalışma Kitabı nesnesine kullanarak aktarabilirsiniz `Workbook` InputStream'i kabul eden oluşturucu.
-2. **Aspose.Cells hangi karakter kodlamasını destekliyor?**
-   - UTF-8, ISO-8859-1 ve daha fazlası dahil olmak üzere çeşitli kodlamaları destekler.
-3. **Büyük CSV dosyalarını nasıl verimli bir şekilde kullanabilirim?**
-   - Bellek kullanımını optimize etmek için işlemleri parçalar halinde gerçekleştirin veya paralel işleme tekniklerini kullanın.
-4. **Aspose.Cells'in Java için ücretsiz bir sürümü var mı?**
-   - Evet, özelliklerini keşfetmek için ücretsiz denemeye başlayabilirsiniz.
-5. **Aspose.Cells CSV dışında farklı dosya formatları arasında dönüşüm yapabilir mi?**
-   - Kesinlikle! XLSX, PDF ve daha fazlası gibi çok çeşitli formatları destekler.
+
+**CSV dosyalarını doğrudan URL'den yükleyebilir miyim?**  
+Evet, dosyayı bir Çalışma Kitabı nesnesine kullanarak aktarabilirsiniz `Workbook` InputStream'i kabul eden oluşturucu.
+
+**Aspose.Cells hangi karakter kodlamasını destekliyor?**  
+UTF-8, ISO-8859-1 ve daha fazlası dahil olmak üzere çeşitli kodlamaları destekler.
+
+**Büyük CSV dosyalarını nasıl verimli bir şekilde kullanabilirim?**  
+Bellek kullanımını optimize etmek için işlemleri parçalar halinde gerçekleştirin veya paralel işleme tekniklerini kullanın.
+
+**Aspose.Cells'in Java için ücretsiz bir sürümü var mı?**  
+Evet, özelliklerini keşfetmek için ücretsiz denemeye başlayabilirsiniz.
+
+**Aspose.Cells CSV dışında farklı dosya formatları arasında dönüşüm yapabilir mi?**  
+Kesinlikle! XLSX, PDF ve daha fazlası gibi çok çeşitli formatları destekler.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/java/)

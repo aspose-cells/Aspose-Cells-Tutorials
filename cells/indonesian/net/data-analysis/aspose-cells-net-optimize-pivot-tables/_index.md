@@ -129,20 +129,20 @@ Siap untuk meningkatkan kemampuan analisis data Anda? Terapkan solusinya di proy
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells .NET-hez?**
-   - Ini adalah pustaka yang memungkinkan pengembang untuk bekerja dengan berkas Excel secara terprogram.
+**Mi az Aspose.Cells .NET-hez?**  
+Ini adalah pustaka yang memungkinkan pengembang untuk bekerja dengan berkas Excel secara terprogram.
 
-2. **Hogyan kezelhetek nagy adathalmazokat hatékonyan az Aspose.Cells segítségével?**
-   - Optimalkan pemrosesan data dan ikuti praktik terbaik manajemen memori.
+**Hogyan kezelhetek nagy adathalmazokat hatékonyan az Aspose.Cells segítségével?**  
+Optimalkan pemrosesan data dan ikuti praktik terbaik manajemen memori.
 
-3. **Bisakah saya menyesuaikan lebih dari sekadar string nol di tabel pivot?**
-   - Ya, jelajahi berbagai properti seperti `DisplayNullString` untuk penyesuaian lebih lanjut.
+**Bisakah saya menyesuaikan lebih dari sekadar string nol di tabel pivot?**  
+Ya, jelajahi berbagai properti seperti `DisplayNullString` untuk penyesuaian lebih lanjut.
 
-4. **Szükséges licenc az Aspose.Cells használatához?**
-   - Uji coba gratis tersedia; namun, lisensi diperlukan untuk penggunaan lanjutan di luar masa uji coba.
+**Szükséges licenc az Aspose.Cells használatához?**  
+Uji coba gratis tersedia; namun, lisensi diperlukan untuk penggunaan lanjutan di luar masa uji coba.
 
-5. **Di mana saya dapat menemukan lebih banyak sumber daya tentang penggunaan Aspose.Cells untuk .NET?**
-   - Kunjungi mereka [dokumentáció](https://reference.aspose.com/cells/net/) dan jelajahi tautan lain yang disediakan dalam panduan ini.
+**Di mana saya dapat menemukan lebih banyak sumber daya tentang penggunaan Aspose.Cells untuk .NET?**  
+Kunjungi mereka [dokumentáció](https://reference.aspose.com/cells/net/) dan jelajahi tautan lain yang disediakan dalam panduan ini.
 
 ## Erőforrás
 

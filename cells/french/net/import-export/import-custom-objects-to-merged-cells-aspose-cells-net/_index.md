@@ -155,20 +155,20 @@ En suivant ce guide, vous avez appris à importer efficacement des objets person
 
 ## Section FAQ
 
-1. **Puis-je importer des objets dans des cellules non fusionnées ?**
-   - Oui, ajuster `ImportTableOptions` en conséquence pour ignorer les vérifications de cellules fusionnées.
-   
-2. **Comment gérer de grands ensembles de données avec Aspose.Cells ?**
-   - Utilisez l'API de streaming pour gérer efficacement des fichiers Excel volumineux.
+**Puis-je importer des objets dans des cellules non fusionnées ?**  
+Oui, ajuster `ImportTableOptions` en conséquence pour ignorer les vérifications de cellules fusionnées.
 
-3. **Que faire si mes types de données ne correspondent pas aux colonnes du modèle ?**
-   - Assurez-vous que les propriétés de votre objet personnalisé correspondent aux formats de données attendus dans Excel.
+**Comment gérer de grands ensembles de données avec Aspose.Cells ?**  
+Utilisez l'API de streaming pour gérer efficacement des fichiers Excel volumineux.
 
-4. **Y a-t-il une limite au nombre d’objets que je peux importer ?**
-   - Les performances peuvent varier en fonction des ressources système ; testez d’abord avec des exemples d’ensembles de données.
+**Que faire si mes types de données ne correspondent pas aux colonnes du modèle ?**  
+Assurez-vous que les propriétés de votre objet personnalisé correspondent aux formats de données attendus dans Excel.
 
-5. **Comment résoudre les erreurs lors de l'importation ?**
-   - Vérifiez l'intégrité du modèle et assurez-vous de la configuration correcte de `ImportTableOptions`.
+**Y a-t-il une limite au nombre d’objets que je peux importer ?**  
+Les performances peuvent varier en fonction des ressources système ; testez d’abord avec des exemples d’ensembles de données.
+
+**Comment résoudre les erreurs lors de l'importation ?**  
+Vérifiez l'intégrité du modèle et assurez-vous de la configuration correcte de `ImportTableOptions`.
 
 ## Ressources
 

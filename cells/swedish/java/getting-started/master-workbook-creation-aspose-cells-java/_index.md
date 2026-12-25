@@ -184,20 +184,20 @@ I den här handledningen har vi utforskat hur man skapar en arbetsbok med Aspose
 
 ## FAQ-sektion
 
-1. **Vilka versioner av Java är kompatibla med Aspose.Cells?**
-   - Aspose.Cells är kompatibelt med Java 8 och senare.
-   
-2. **Kan jag använda Aspose.Cells i kommersiella projekt?**
-   - Ja, men du måste köpa en licens för kommersiellt bruk.
+**Vilka versioner av Java är kompatibla med Aspose.Cells?**  
+Aspose.Cells är kompatibelt med Java 8 och senare.
 
-3. **Hur hanterar jag stora Excel-filer effektivt?**
-   - Använd Asposes strömningsfunktioner för att hantera stora datamängder utan att ladda dem helt i minnet.
+**Kan jag använda Aspose.Cells i kommersiella projekt?**  
+Ja, men du måste köpa en licens för kommersiellt bruk.
 
-4. **Är det möjligt att tillämpa villkorsstyrd formatering med Aspose.Cells?**
-   - Ja, Aspose.Cells stöder olika stilalternativ, inklusive villkorsstyrd formatering.
-   
-5. **Kan Aspose.Cells generera diagram i Excel-filer?**
-   - Absolut! Den ger omfattande stöd för att skapa och anpassa diagram.
+**Hur hanterar jag stora Excel-filer effektivt?**  
+Använd Asposes strömningsfunktioner för att hantera stora datamängder utan att ladda dem helt i minnet.
+
+**Är det möjligt att tillämpa villkorsstyrd formatering med Aspose.Cells?**  
+Ja, Aspose.Cells stöder olika stilalternativ, inklusive villkorsstyrd formatering.
+
+**Kan Aspose.Cells generera diagram i Excel-filer?**  
+Absolut! Den ger omfattande stöd för att skapa och anpassa diagram.
 
 ## Resurser
 

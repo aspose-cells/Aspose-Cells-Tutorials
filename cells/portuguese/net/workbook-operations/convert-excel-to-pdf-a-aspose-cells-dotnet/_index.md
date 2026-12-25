@@ -139,20 +139,20 @@ Explore mais recursos oferecidos pelo Aspose.Cells, como manipulação de dados 
 
 ## Seção de perguntas frequentes
 
-1. **Como posso garantir que meu PDF atenda a padrões de conformidade específicos?**
-   - Usar `PdfSaveOptions` para definir o nível de conformidade desejado, como `PdfA1b`.
+**Como posso garantir que meu PDF atenda a padrões de conformidade específicos?**  
+Usar `PdfSaveOptions` para definir o nível de conformidade desejado, como `PdfA1b`.
 
-2. **O Aspose.Cells pode manipular arquivos grandes do Excel com eficiência?**
-   - Sim, o Aspose.Cells é otimizado para desempenho e pode gerenciar arquivos grandes de forma eficaz.
+**O Aspose.Cells pode manipular arquivos grandes do Excel com eficiência?**  
+Sim, o Aspose.Cells é otimizado para desempenho e pode gerenciar arquivos grandes de forma eficaz.
 
-3. **É necessária uma licença para usar o Aspose.Cells?**
-   - Embora você possa começar com uma avaliação gratuita, uma licença é necessária para obter funcionalidade completa sem limitações.
+**É necessária uma licença para usar o Aspose.Cells?**  
+Embora você possa começar com uma avaliação gratuita, uma licença é necessária para obter funcionalidade completa sem limitações.
 
-4. **Quais são os benefícios de usar a conformidade com PDF/A?**
-   - Garante acessibilidade e preservação a longo prazo aderindo aos padrões de arquivamento.
+**Quais são os benefícios de usar a conformidade com PDF/A?**  
+Garante acessibilidade e preservação a longo prazo aderindo aos padrões de arquivamento.
 
-5. **Como soluciono erros de salvamento ao converter para PDF?**
-   - Verifique os caminhos dos arquivos e garanta a inicialização adequada de `Workbook` e `PdfSaveOptions`e verificar a compatibilidade do ambiente .NET.
+**Como soluciono erros de salvamento ao converter para PDF?**  
+Verifique os caminhos dos arquivos e garanta a inicialização adequada de `Workbook` e `PdfSaveOptions`e verificar a compatibilidade do ambiente .NET.
 
 ## Recursos
 

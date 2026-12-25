@@ -178,16 +178,20 @@ Anda kini telah mempelajari cara mengimpor data dengan rumus ke dalam lembar ker
 
 ## GYIK szekció
 
-1. **Bagaimana cara menangani kumpulan data besar?**
-   - Gunakan pemrosesan batch untuk mengelola penggunaan memori secara efisien.
-2. **Bisakah rumus bersifat dinamis di beberapa lembar?**
-   - Ya, pastikan referensi yang tepat saat mendefinisikan rumus.
-3. **Bagaimana jika sintaks rumus saya salah setelah diimpor?**
-   - Verifikasi Anda `ImportTableOptions` pengaturan dan rangkaian rumus untuk kesalahan.
-4. **Apakah ada batasan jumlah rumus yang dapat saya impor?**
-   - Performa dapat menurun jika menggunakan formula yang berlebihan; optimalkan jika memungkinkan.
-5. **Bagaimana cara memecahkan masalah impor?**
-   - Periksa log dan pastikan bahwa tipe data sesuai dengan format yang diharapkan di Aspose.Cells.
+**Bagaimana cara menangani kumpulan data besar?**  
+Gunakan pemrosesan batch untuk mengelola penggunaan memori secara efisien.
+
+**Bisakah rumus bersifat dinamis di beberapa lembar?**  
+Ya, pastikan referensi yang tepat saat mendefinisikan rumus.
+
+**Bagaimana jika sintaks rumus saya salah setelah diimpor?**  
+Verifikasi Anda `ImportTableOptions` pengaturan dan rangkaian rumus untuk kesalahan.
+
+**Apakah ada batasan jumlah rumus yang dapat saya impor?**  
+Performa dapat menurun jika menggunakan formula yang berlebihan; optimalkan jika memungkinkan.
+
+**Bagaimana cara memecahkan masalah impor?**  
+Periksa log dan pastikan bahwa tipe data sesuai dengan format yang diharapkan di Aspose.Cells.
 
 ## Erőforrás
 

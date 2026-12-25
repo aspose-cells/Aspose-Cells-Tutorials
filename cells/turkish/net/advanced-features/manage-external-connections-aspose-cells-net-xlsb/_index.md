@@ -140,20 +140,21 @@ Bu kılavuzda, XLSB dosyalarındaki harici bağlantıları yönetmek için Aspos
 Bu çözümü bugün projelerinize uygulamayı deneyin!
 
 ## SSS Bölümü
-1. **XLSB dosyası nedir?**
-   - XLSB (Excel İkili Çalışma Kitabı) dosyası, geleneksel .xls veya .xlsx formatlarının performans için optimize edilmiş ikili sürümüdür.
 
-2. **Aspose.Cells diğer Excel dosya türlerini de işleyebilir mi?**
-   - Evet, .xls, .xlsx ve .xlsm dahil olmak üzere çeşitli Excel formatlarını destekler.
+**XLSB dosyası nedir?**  
+XLSB (Excel İkili Çalışma Kitabı) dosyası, geleneksel .xls veya .xlsx formatlarının performans için optimize edilmiş ikili sürümüdür.
 
-3. **XLSB dosyalarındaki bağlantı sorunlarını nasıl giderebilirim?**
-   - Veritabanı bağlantı dizelerinizin doğruluğunu kontrol edin ve gerekli tüm sürücülerin yüklendiğinden emin olun.
+**Aspose.Cells diğer Excel dosya türlerini de işleyebilir mi?**  
+Evet, .xls, .xlsx ve .xlsm dahil olmak üzere çeşitli Excel formatlarını destekler.
 
-4. **Değişikliklerim doğru şekilde kaydedilmezse ne olur?**
-   - Çıkış dizininde yazma izinlerini kontrol edin ve dosya yollarını doğrulayın.
+**XLSB dosyalarındaki bağlantı sorunlarını nasıl giderebilirim?**  
+Veritabanı bağlantı dizelerinizin doğruluğunu kontrol edin ve gerekli tüm sürücülerin yüklendiğinden emin olun.
 
-5. **Birden fazla bağlantıyı aynı anda değiştirme desteği var mı?**
-   - Evet, üzerinde yineleme yapabilirsiniz `wb.DataConnections` Bir döngüdeki birden fazla girişi değiştirmek için.
+**Değişikliklerim doğru şekilde kaydedilmezse ne olur?**  
+Çıkış dizininde yazma izinlerini kontrol edin ve dosya yollarını doğrulayın.
+
+**Birden fazla bağlantıyı aynı anda değiştirme desteği var mı?**  
+Evet, üzerinde yineleme yapabilirsiniz `wb.DataConnections` Bir döngüdeki birden fazla girişi değiştirmek için.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/)

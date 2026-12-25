@@ -110,16 +110,21 @@ workbook.Save(dataDir + "SetCommentOfTableOrListObject_out.xlsx", SaveFormat.Xls
 试验这些概念，看看它们如何适合您的项目。
 
 ## 常见问题解答部分
-1. **如何安装 Aspose.Cells？** 
-   通过 NuGet 安装 `dotnet add package Aspose.Cells` 或通过程序包管理器控制台。
-2. **我可以在 .NET Core 应用程序中使用这个库吗？**
-   是的，Aspose.Cells 同时支持 .NET Framework 和 .NET Core 应用程序。
-3. **如果我的 Excel 文件有多个列表对象怎么办？**
-   使用它们的索引来访问它们，例如 `worksheet。ListObjects[index]`.
-4. **使用 Aspose.Cells 是否需要付费？**
-   可以免费试用，但对于生产用途，可能需要购买许可证或申请临时许可证。
-5. **我如何进一步自定义评论文本？**
-   探索其他属性 `ListObject.Comment` 根据需要格式化和设计您的评论。
+
+**如何安装 Aspose.Cells？**  
+通过 NuGet 安装 `dotnet add package Aspose.Cells` 或通过程序包管理器控制台。
+
+**我可以在 .NET Core 应用程序中使用这个库吗？**  
+是的，Aspose.Cells 同时支持 .NET Framework 和 .NET Core 应用程序。
+
+**如果我的 Excel 文件有多个列表对象怎么办？**  
+使用它们的索引来访问它们，例如 `worksheet。ListObjects[index]`.
+
+**使用 Aspose.Cells 是否需要付费？**  
+可以免费试用，但对于生产用途，可能需要购买许可证或申请临时许可证。
+
+**我如何进一步自定义评论文本？**  
+探索其他属性 `ListObject.Comment` 根据需要格式化和设计您的评论。
 
 ## 资源
 - [Aspose.Cells .NET文档](https://reference.aspose.com/cells/net/)

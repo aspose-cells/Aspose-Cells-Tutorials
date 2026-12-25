@@ -155,13 +155,18 @@ In diesem Tutorial wurde die Verwendung von Aspose.Cells für Java zur effektive
 - Tauchen Sie tiefer in die Leistungsoptimierung für die Excel-Verarbeitung im großen Maßstab ein.
 **Handlungsaufforderung:** Versuchen Sie, diese Lösung in Ihrem nächsten Java-Projekt zu implementieren und sehen Sie, wie sie die Produktivität steigert!
 ## FAQ-Bereich
-1. **Wie gehe ich mit Fehlern beim Laden einer Arbeitsmappe um?**
-   - Stellen Sie sicher, dass der Dateipfad korrekt ist, und verwenden Sie Try-Catch-Blöcke, um Ausnahmen ordnungsgemäß zu verwalten.
-2. **Kann Aspose.Cells mit Cloud-basierten Excel-Dateien arbeiten?**
-   - Ja, durch die Integration mit Cloud-Speicherlösungen wie AWS S3 oder Azure Blob Storage.
-3. **Was passiert, wenn ich alle Kommentare aus einem Arbeitsblatt entfernen muss?**
-   - Iterieren Sie über die `CommentCollection` und verwenden `removeAt(index)` für jeden Kommentar.
-4. **Ist es möglich, neue Thread-Kommentare programmgesteuert hinzuzufügen?**
-   - Ja, mit Methoden wie `addThreadedComment(String cellName, String text)` auf der `CommentCollection`.
-5. **Wie gehe ich effizient mit großen Arbeitsmappen um?**
-   - Laden Sie nur die erforderlichen Blätter und optimieren Sie die Speichernutzung, indem Sie die Daten in Blöcken verarbeiten.
+
+**Wie gehe ich mit Fehlern beim Laden einer Arbeitsmappe um?**  
+Stellen Sie sicher, dass der Dateipfad korrekt ist, und verwenden Sie Try-Catch-Blöcke, um Ausnahmen ordnungsgemäß zu verwalten.
+
+**Kann Aspose.Cells mit Cloud-basierten Excel-Dateien arbeiten?**  
+Ja, durch die Integration mit Cloud-Speicherlösungen wie AWS S3 oder Azure Blob Storage.
+
+**Was passiert, wenn ich alle Kommentare aus einem Arbeitsblatt entfernen muss?**  
+Iterieren Sie über die `CommentCollection` und verwenden `removeAt(index)` für jeden Kommentar.
+
+**Ist es möglich, neue Thread-Kommentare programmgesteuert hinzuzufügen?**  
+Ja, mit Methoden wie `addThreadedComment(String cellName, String text)` auf der `CommentCollection`.
+
+**Wie gehe ich effizient mit großen Arbeitsmappen um?**  
+Laden Sie nur die erforderlichen Blätter und optimieren Sie die Speichernutzung, indem Sie die Daten in Blöcken verarbeiten.

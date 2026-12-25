@@ -151,20 +151,20 @@ Artık Aspose.Cells for .NET kullanarak Excel sayfalarını SVG formatına dön�
 
 ## SSS Bölümü
 
-1. **Birden fazla Excel dosyasını aynı anda dönüştürebilir miyim?**
-   - Evet, dosyalar arasında dolaşın ve aynı mantığı uygulayın.
+**Birden fazla Excel dosyasını aynı anda dönüştürebilir miyim?**  
+Evet, dosyalar arasında dolaşın ve aynı mantığı uygulayın.
 
-2. **SVG'im bir web sitesinde düzgün görüntülenmezse ne olur?**
-   - İşlemeyi etkileyebilecek herhangi bir CSS veya HTML kısıtlaması olup olmadığını kontrol edin.
+**SVG'im bir web sitesinde düzgün görüntülenmezse ne olur?**  
+İşlemeyi etkileyebilecek herhangi bir CSS veya HTML kısıtlaması olup olmadığını kontrol edin.
 
-3. **Büyük çalışma kitaplarını nasıl verimli bir şekilde yönetebilirim?**
-   - Bellek kullanımını etkili bir şekilde yönetmek için sayfaları tek tek işleyin.
+**Büyük çalışma kitaplarını nasıl verimli bir şekilde yönetebilirim?**  
+Bellek kullanımını etkili bir şekilde yönetmek için sayfaları tek tek işleyin.
 
-4. **Aspose.Cells'i kullanmak ücretsiz mi?**
-   - Deneme sürümü mevcuttur, ancak üretim amaçlı kullanım için lisansa ihtiyacınız olabilir.
+**Aspose.Cells'i kullanmak ücretsiz mi?**  
+Deneme sürümü mevcuttur, ancak üretim amaçlı kullanım için lisansa ihtiyacınız olabilir.
 
-5. **Aspose.Cells başka hangi formatlara aktarım yapabilir?**
-   - SVG'nin yanı sıra PDF, HTML ve daha birçok formatı destekler.
+**Aspose.Cells başka hangi formatlara aktarım yapabilir?**  
+SVG'nin yanı sıra PDF, HTML ve daha birçok formatı destekler.
 
 ## Kaynaklar
 

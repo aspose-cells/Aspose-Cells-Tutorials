@@ -127,20 +127,20 @@ wbk.Save(outputDir + "/outputUnMergingtheMergedCells.xlsx");
 
 ## قسم الأسئلة الشائعة
 
-1. **ما هي إصدارات .NET التي يدعمها Aspose.Cells؟**
-   - يدعم Aspose.Cells إصدارات مختلفة من .NET Framework و.NET Core. تحقق من [التوثيق](https://reference.aspose.com/cells/net/) للحصول على تفاصيل.
+**ما هي إصدارات .NET التي يدعمها Aspose.Cells؟**  
+يدعم Aspose.Cells إصدارات مختلفة من .NET Framework و.NET Core. تحقق من [التوثيق](https://reference.aspose.com/cells/net/) للحصول على تفاصيل.
 
-2. **كيف يمكنني الحصول على ترخيص مؤقت لـ Aspose.Cells؟**
-   - التقدم بطلب للحصول على رخصة مؤقتة عبر [صفحة الشراء](https://purchase.aspose.com/temporary-license/).
+**كيف يمكنني الحصول على ترخيص مؤقت لـ Aspose.Cells؟**  
+التقدم بطلب للحصول على رخصة مؤقتة عبر [صفحة الشراء](https://purchase.aspose.com/temporary-license/).
 
-3. **هل يمكنني إلغاء دمج الخلايا في ملفات Excel الكبيرة دون مشاكل في الأداء؟**
-   - نعم، عن طريق تحسين استخدام الذاكرة ومعالجة الأجزاء الضرورية فقط من المصنف.
+**هل يمكنني إلغاء دمج الخلايا في ملفات Excel الكبيرة دون مشاكل في الأداء؟**  
+نعم، عن طريق تحسين استخدام الذاكرة ومعالجة الأجزاء الضرورية فقط من المصنف.
 
-4. **هل Aspose.Cells متوافق مع التطبيقات المستندة إلى السحابة؟**
-   - بالتأكيد، يمكن دمجه في بيئات مختلفة، بما في ذلك الخدمات السحابية.
+**هل Aspose.Cells متوافق مع التطبيقات المستندة إلى السحابة؟**  
+بالتأكيد، يمكن دمجه في بيئات مختلفة، بما في ذلك الخدمات السحابية.
 
-5. **أين يمكنني العثور على ميزات أكثر تقدمًا في Aspose.Cells؟**
-   - الغوص أعمق في [توثيق Aspose](https://reference.aspose.com/cells/net/) لفهم شامل لقدراتها.
+**أين يمكنني العثور على ميزات أكثر تقدمًا في Aspose.Cells؟**  
+الغوص أعمق في [توثيق Aspose](https://reference.aspose.com/cells/net/) لفهم شامل لقدراتها.
 
 ## موارد
 - **التوثيق**: [مرجع Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

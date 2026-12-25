@@ -174,20 +174,20 @@ You've now explored how to read, modify, and write Excel Query Tables using Aspo
 
 ## FAQ Section
 
-1. **What is Aspose.Cells for Java?**
-   - A library enabling you to work with Excel files in Java, allowing creation, modification, and conversion without needing Microsoft Office installed.
+**What is Aspose.Cells for Java?**  
+A library enabling you to work with Excel files in Java, allowing creation, modification, and conversion without needing Microsoft Office installed.
 
-2. **How do I install Aspose.Cells for Java using Maven?**
-   - Add the dependency to your `pom.xml` as shown in the setup section above.
+**How do I install Aspose.Cells for Java using Maven?**  
+Add the dependency to your `pom.xml` as shown in the setup section above.
 
-3. **Can I modify multiple query tables at once?**
-   - Yes, you can iterate over all Query Tables within a worksheet and apply changes programmatically.
+**Can I modify multiple query tables at once?**  
+Yes, you can iterate over all Query Tables within a worksheet and apply changes programmatically.
 
-4. **What are some common issues when using Aspose.Cells?**
-   - Common problems include file path errors or licensing issues. Ensure paths are correct and the license is properly set.
+**What are some common issues when using Aspose.Cells?**  
+Common problems include file path errors or licensing issues. Ensure paths are correct and the license is properly set.
 
-5. **How do I get support for Aspose.Cells?**
-   - Visit the [Aspose Support Forum](https://forum.aspose.com/c/cells/9) to ask questions or search existing discussions.
+**How do I get support for Aspose.Cells?**  
+Visit the [Aspose Support Forum](https://forum.aspose.com/c/cells/9) to ask questions or search existing discussions.
 
 ## Resources
 - **Documentation:** Explore detailed guides at [Aspose Cells Documentation](https://reference.aspose.com/cells/java/)

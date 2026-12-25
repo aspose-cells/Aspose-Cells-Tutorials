@@ -175,16 +175,21 @@ Eksperymentuj, dodając bardziej złożone struktury zakładek lub integrując t
 **Wezwanie do działania**:Spróbuj wdrożyć te rozwiązania w swoich projektach i zobacz, jak zmienią one dostępność danych!
 
 ## Sekcja FAQ
-1. **Jak zainstalować Aspose.Cells dla Java?**
-   - Użyj Maven lub Gradle, aby uwzględnić zależność, jak pokazano powyżej.
-2. **Czy mogę używać tego ze starszymi wersjami plików Excel?**
-   - Tak, Aspose.Cells obsługuje szeroką gamę formatów i wersji plików.
-3. **Co zrobić, jeśli moje zakładki nie są widoczne w pliku PDF?**
-   - Upewnij się, że opcje zapisywania są prawidłowo ustawione i obejmują zakładki.
-4. **Jak mogę wydajnie zarządzać dużymi skoroszytami programu Excel?**
-   - Optymalizacja struktury danych i wykorzystanie technik zarządzania pamięcią.
-5. **Czy istnieje limit liczby podzakładek, które mogę utworzyć?**
-   - Nie ma ścisłych ograniczeń, ale należy wziąć pod uwagę wpływ na czytelność i wydajność.
+
+**Jak zainstalować Aspose.Cells dla Java?**  
+Użyj Maven lub Gradle, aby uwzględnić zależność, jak pokazano powyżej.
+
+**Czy mogę używać tego ze starszymi wersjami plików Excel?**  
+Tak, Aspose.Cells obsługuje szeroką gamę formatów i wersji plików.
+
+**Co zrobić, jeśli moje zakładki nie są widoczne w pliku PDF?**  
+Upewnij się, że opcje zapisywania są prawidłowo ustawione i obejmują zakładki.
+
+**Jak mogę wydajnie zarządzać dużymi skoroszytami programu Excel?**  
+Optymalizacja struktury danych i wykorzystanie technik zarządzania pamięcią.
+
+**Czy istnieje limit liczby podzakładek, które mogę utworzyć?**  
+Nie ma ścisłych ograniczeń, ale należy wziąć pod uwagę wpływ na czytelność i wydajność.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/java/)

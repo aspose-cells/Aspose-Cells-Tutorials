@@ -170,16 +170,20 @@ Sonraki adımlar arasında Aspose.Cells'in grafikler oluşturma veya dosyaları 
 
 ## SSS Bölümü
 
-1. **Büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**
-   - Akış API'lerini kullanın ve belleği etkili bir şekilde yönetin.
-2. **Aspose.Cells her ikisiyle de çalışabilir mi? `.xls` Ve `.xlsx` dosyalar?**
-   - Evet, birden fazla Excel formatını sorunsuz bir şekilde destekler.
-3. **Deneme süresi içerisinde lisansım sona ererse ne olur?**
-   - Uygulamanız çalışmaya devam edecek ancak belgelerinize filigran eklenecektir.
-4. **SmartArt olmayan şekillerden metni nasıl çıkarabilirim?**
-   - Şekillere, dizinleri aracılığıyla doğrudan erişin. `getResultOfSmartArt()`.
-5. **Aspose.Cells tüm Java IDE'leriyle uyumlu mudur?**
-   - Evet, IntelliJ IDEA ve Eclipse gibi popüler IDE'lerle iyi bir şekilde entegre olur.
+**Büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**  
+Akış API'lerini kullanın ve belleği etkili bir şekilde yönetin.
+
+**Aspose.Cells her ikisiyle de çalışabilir mi? `.xls` Ve `.xlsx` dosyalar?**  
+Evet, birden fazla Excel formatını sorunsuz bir şekilde destekler.
+
+**Deneme süresi içerisinde lisansım sona ererse ne olur?**  
+Uygulamanız çalışmaya devam edecek ancak belgelerinize filigran eklenecektir.
+
+**SmartArt olmayan şekillerden metni nasıl çıkarabilirim?**  
+Şekillere, dizinleri aracılığıyla doğrudan erişin. `getResultOfSmartArt()`.
+
+**Aspose.Cells tüm Java IDE'leriyle uyumlu mudur?**  
+Evet, IntelliJ IDEA ve Eclipse gibi popüler IDE'lerle iyi bir şekilde entegre olur.
 
 ## Kaynaklar
 

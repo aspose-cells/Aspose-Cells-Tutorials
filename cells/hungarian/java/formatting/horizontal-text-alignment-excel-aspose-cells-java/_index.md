@@ -162,16 +162,20 @@ Készen állsz egy lépéssel továbbmenni? Alkalmazd ezeket a technikákat a k�
 
 ## GYIK szekció
 
-1. **Hogyan telepíthetem az Aspose.Cells-t Java-hoz?**
-   - Használj Maven vagy Gradle függőségeket a fent látható módon.
-2. **Igazíthatok szöveget függőlegesen az Aspose.Cells segítségével?**
-   - Igen, használd a `setVerticalAlignment` módszer megfelelő igazítási típusokkal.
-3. **Mi van, ha az Excel fájl nem mentődik el megfelelően?**
-   - Győződjön meg arról, hogy rendelkezik írási jogosultságokkal, és ellenőrizze a kódjában található kivételeket.
-4. **Van-e korlátozás a létrehozható munkalapok számára?**
-   - Az Aspose.Cells munkafüzetenként akár 1 048 576 munkalapot is támogat.
-5. **Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells segítségével?**
-   - Használjon kötegelt feldolgozást és optimalizálja a memóriabeállításokat a jobb teljesítmény érdekében.
+**Hogyan telepíthetem az Aspose.Cells-t Java-hoz?**  
+Használj Maven vagy Gradle függőségeket a fent látható módon.
+
+**Igazíthatok szöveget függőlegesen az Aspose.Cells segítségével?**  
+Igen, használd a `setVerticalAlignment` módszer megfelelő igazítási típusokkal.
+
+**Mi van, ha az Excel fájl nem mentődik el megfelelően?**  
+Győződjön meg arról, hogy rendelkezik írási jogosultságokkal, és ellenőrizze a kódjában található kivételeket.
+
+**Van-e korlátozás a létrehozható munkalapok számára?**  
+Az Aspose.Cells munkafüzetenként akár 1 048 576 munkalapot is támogat.
+
+**Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells segítségével?**  
+Használjon kötegelt feldolgozást és optimalizálja a memóriabeállításokat a jobb teljesítmény érdekében.
 
 ## Erőforrás
 

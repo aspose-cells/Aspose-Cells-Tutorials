@@ -193,20 +193,20 @@ Gotowy, aby spróbować? Zacznij wdrażać te techniki w swoich projektach już 
 
 ## Sekcja FAQ
 
-1. **Jak radzić sobie z nieobsługiwanymi formatami obiektów OLE?**
-   - W przypadku nieznanych lub nieobsługiwanych formatów użyj `FileFormatType.Unknown` przypadku i w razie potrzeby zaimplementuj niestandardową logikę.
+**Jak radzić sobie z nieobsługiwanymi formatami obiektów OLE?**  
+W przypadku nieznanych lub nieobsługiwanych formatów użyj `FileFormatType.Unknown` przypadku i w razie potrzeby zaimplementuj niestandardową logikę.
 
-2. **Czy Aspose.Cells może wydajnie obsługiwać duże pliki Excela?**
-   - Tak, jest zoptymalizowany pod kątem wydajności. Rozważ przetwarzanie wsadowe dla bardzo dużych zestawów danych, aby utrzymać wydajność.
+**Czy Aspose.Cells może wydajnie obsługiwać duże pliki Excela?**  
+Tak, jest zoptymalizowany pod kątem wydajności. Rozważ przetwarzanie wsadowe dla bardzo dużych zestawów danych, aby utrzymać wydajność.
 
-3. **Co zrobić, jeśli format wyodrębnionego pliku jest nieprawidłowy?**
-   - Sprawdź jeszcze raz `FileFormatType` w instrukcji switch i zapewnij prawidłowe mapowanie formatów.
+**Co zrobić, jeśli format wyodrębnionego pliku jest nieprawidłowy?**  
+Sprawdź jeszcze raz `FileFormatType` w instrukcji switch i zapewnij prawidłowe mapowanie formatów.
 
-4. **Czy korzystanie z Aspose.Cells .NET jest bezpłatne?**
-   - Możesz zacząć od 30-dniowego bezpłatnego okresu próbnego, a następnie zakupić licencje na dłuższy okres użytkowania.
+**Czy korzystanie z Aspose.Cells .NET jest bezpłatne?**  
+Możesz zacząć od 30-dniowego bezpłatnego okresu próbnego, a następnie zakupić licencje na dłuższy okres użytkowania.
 
-5. **Jak zintegrować wyodrębnione obiekty OLE z innymi systemami?**
-   - Użyj standardowych operacji wejścia/wyjścia na plikach lub narzędzi integracyjnych, aby przenieść pliki do wybranego systemu.
+**Jak zintegrować wyodrębnione obiekty OLE z innymi systemami?**  
+Użyj standardowych operacji wejścia/wyjścia na plikach lub narzędzi integracyjnych, aby przenieść pliki do wybranego systemu.
 
 ## Zasoby
 - **Dokumentacja:** [Dokumentacja Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

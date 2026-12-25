@@ -141,26 +141,6 @@ Quando usi Aspose.Cells, considera:
 ## Conclusione
 Ora hai una comprensione funzionale di **come aggiungere una filigrana confidenziale a un grafico Excel** usando Aspose.Cells per Java. Questa funzionalità migliora l'appeal visivo e aggiunge un livello di sicurezza ai tuoi documenti. Per ulteriori esplorazioni, sperimenta con diversi effetti di testo o integra questa funzionalità in applicazioni più grandi.
 
-## Sezione FAQ
-1. **Cos'è Aspose.Cells?**  
-   - Una potente libreria per gestire file Excel in Java.  
-2. **Come iniziare con Aspose.Cells?**  
-   - Installa tramite Maven/Gradle e configura una licenza se necessario.  
-3. **Posso aggiungere diversi effetti di testo alla filigrana?**  
-   - Sì, esplora le opzioni `MsoPresetTextEffect` per vari stili.  
-4. **Quali sono i problemi comuni quando si imposta la trasparenza?**  
-   - Assicurati che il livello di trasparenza sia compreso tra 0 (opaco) e 1 (completamente trasparente).  
-5. **Dove posso trovare più risorse su Aspose.Cells?**  
-   - Visita la loro [documentazione](https://reference.aspose.com/cells/java/) per guide complete.
-
-## Risorse
-- [Documentation](https://reference.aspose.com/cells/java/)
-- [Download Latest Version](https://releases.aspose.com/cells/java/)
-- [Purchase License](https://purchase.aspose.com/buy)
-- [Free Trial](https://releases.aspose.com/cells/java/)
-- [Temporary License](https://purchase.aspose.com/temporary-license/)
-- [Support Forum](https://forum.aspose.com/c/cells/9)
-
 ## Domande frequenti
 
 **Q: La filigrana appare nei fogli Excel stampati?**  
@@ -177,6 +157,29 @@ A: L'aumento è minimo, poiché viene aggiunto solo un singolo oggetto forma.
 
 **Q: Come rimuovere la filigrana in seguito?**  
 A: Individua la forma per nome o indice in `chart.getShapes()` e chiama `shape.delete()`.
+
+**Q: Cos'è Aspose.Cells?**  
+A: Una potente libreria per gestire file Excel in Java.  
+
+**Q: Come iniziare con Aspose.Cells?**  
+A: Installa tramite Maven/Gradle e configura una licenza se necessario.  
+
+**Q: Posso aggiungere diversi effetti di testo alla filigrana?**  
+A: Sì, esplora le opzioni `MsoPresetTextEffect` per vari stili.  
+
+**Q: Quali sono i problemi comuni quando si imposta la trasparenza?**  
+A: Assicurati che il livello di trasparenza sia compreso tra 0 (opaco) e 1 (completamente trasparente).  
+
+**Q: Dove posso trovare più risorse su Aspose.Cells?**  
+A: Visita la loro [documentazione](https://reference.aspose.com/cells/java/) per guide complete.
+
+## Risorse
+- [Documentation](https://reference.aspose.com/cells/java/)
+- [Download Latest Version](https://releases.aspose.com/cells/java/)
+- [Purchase License](https://purchase.aspose.com/buy)
+- [Free Trial](https://releases.aspose.com/cells/java/)
+- [Temporary License](https://purchase.aspose.com/temporary-license/)
+- [Support Forum](https://forum.aspose.com/c/cells/9)
 
 ---
 

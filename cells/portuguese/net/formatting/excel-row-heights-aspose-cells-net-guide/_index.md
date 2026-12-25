@@ -146,16 +146,20 @@ Agora você viu como usar o Aspose.Cells .NET para definir alturas de linhas em 
 
 ## Seção de perguntas frequentes
 
-1. **Posso definir alturas diferentes para linhas específicas usando Aspose.Cells?**
-   - Sim, use o `SetRowHeight()` método para ajustes de linhas individuais.
-2. **Existe algum custo associado ao uso do Aspose.Cells para .NET em um aplicativo comercial?**
-   - É necessária uma licença para uso comercial além do período de teste.
-3. **Quais formatos de arquivo o Aspose.Cells suporta?**
-   - Ele suporta vários formatos do Excel, incluindo XLS e XLSX.
-4. **Como posso solucionar erros com o Aspose.Cells?**
-   - Verifique a documentação oficial e os fóruns para problemas comuns e soluções.
-5. **O Aspose.Cells pode funcionar offline?**
-   - Sim, uma vez instalado, você não precisa de conexão com a internet para usar seus recursos.
+**Posso definir alturas diferentes para linhas específicas usando Aspose.Cells?**  
+Sim, use o `SetRowHeight()` método para ajustes de linhas individuais.
+
+**Existe algum custo associado ao uso do Aspose.Cells para .NET em um aplicativo comercial?**  
+É necessária uma licença para uso comercial além do período de teste.
+
+**Quais formatos de arquivo o Aspose.Cells suporta?**  
+Ele suporta vários formatos do Excel, incluindo XLS e XLSX.
+
+**Como posso solucionar erros com o Aspose.Cells?**  
+Verifique a documentação oficial e os fóruns para problemas comuns e soluções.
+
+**O Aspose.Cells pode funcionar offline?**  
+Sim, uma vez instalado, você não precisa de conexão com a internet para usar seus recursos.
 
 ## Recursos
 - [Documentação do Aspose.Cells](https://reference.aspose.com/cells/net/)

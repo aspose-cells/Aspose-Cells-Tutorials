@@ -144,16 +144,21 @@ En suivant ce tutoriel, vous avez appris à charger un classeur Excel, à appliq
 Prêt à mettre ces compétences en pratique ? Implémentez cette solution dans vos projets et découvrez la puissance de l'automatisation Excel !
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Cells pour Java ?**
-   - Une bibliothèque puissante qui permet la manipulation programmatique des fichiers Excel dans les applications Java.
-2. **Comment installer Aspose.Cells à l'aide de Maven ou Gradle ?**
-   - Reportez-vous à la section de configuration ci-dessus pour les configurations de dépendance.
-3. **Les formules partagées peuvent-elles être appliquées à n’importe quelle taille de plage ?**
-   - Oui, mais assurez-vous que les ressources de votre système sont adéquates pour les grandes plages.
-4. **Quels formats de fichiers Aspose.Cells prend-il en charge ?**
-   - Prend en charge un large éventail de formats Excel, notamment XLSX, CSV, etc.
-5. **Où puis-je trouver plus de documentation sur Aspose.Cells ?**
-   - Visitez le [Documentation Aspose](https://reference.aspose.com/cells/java/) pour des guides complets et des références API.
+
+**Qu'est-ce qu'Aspose.Cells pour Java ?**  
+Une bibliothèque puissante qui permet la manipulation programmatique des fichiers Excel dans les applications Java.
+
+**Comment installer Aspose.Cells à l'aide de Maven ou Gradle ?**  
+Reportez-vous à la section de configuration ci-dessus pour les configurations de dépendance.
+
+**Les formules partagées peuvent-elles être appliquées à n’importe quelle taille de plage ?**  
+Oui, mais assurez-vous que les ressources de votre système sont adéquates pour les grandes plages.
+
+**Quels formats de fichiers Aspose.Cells prend-il en charge ?**  
+Prend en charge un large éventail de formats Excel, notamment XLSX, CSV, etc.
+
+**Où puis-je trouver plus de documentation sur Aspose.Cells ?**  
+Visitez le [Documentation Aspose](https://reference.aspose.com/cells/java/) pour des guides complets et des références API.
 
 ## Ressources
 - **Documentation:** [Référence Java Aspose.Cells](https://reference.aspose.com/cells/java/)

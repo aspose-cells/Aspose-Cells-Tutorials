@@ -199,5 +199,6 @@ Zbadaliśmy, jak utworzyć dynamiczny skoroszyt programu Excel przy użyciu Aspo
 Nie wahaj się eksperymentować i odkrywać rozległe możliwości, jakie oferuje Aspose.Cells. Miłego kodowania!
 
 ## Sekcja FAQ
-1. **Czym jest formuła propagacyjna w programie Excel?**
-   Formuła propagacyjna aktualizuje się automatycznie w miarę dodawania nowych wierszy danych, co gwarantuje stałą dokładność bez konieczności ręcznej interwencji.
+
+**Czym jest formuła propagacyjna w programie Excel?**  
+Formuła propagacyjna aktualizuje się automatycznie w miarę dodawania nowych wierszy danych, co gwarantuje stałą dokładność bez konieczności ręcznej interwencji.

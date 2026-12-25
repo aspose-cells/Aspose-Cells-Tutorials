@@ -120,16 +120,21 @@ Opanowałeś już podstawy tworzenia i stylizowania skoroszytów programu Excel 
 - Poznaj inne formaty plików obsługiwane przez Aspose.Cells.
 Gotowy na podjęcie kolejnego wyzwania? Spróbuj wdrożyć rozwiązanie w swoim projekcie już dziś!
 ## Sekcja FAQ
-1. **Jak zainstalować Aspose.Cells dla Java?**
-   - Użyj narzędzia Maven lub Gradle do zarządzania zależnościami, jak opisano powyżej.
-2. **Czy mogę stylizować komórki programowo za pomocą Aspose.Cells?**
-   - Tak, możesz zastosować różne style, w tym czcionki, kolory i obramowania, aby ulepszyć wygląd skoroszytu.
-3. **Czy pliki Excela można zapisywać w formatach innych niż PDF?**
-   - Oczywiście! Aspose.Cells obsługuje wiele formatów plików, takich jak XLSX, CSV, HTML i inne.
-4. **Jak obsługiwać duże zbiory danych za pomocą Aspose.Cells?**
-   - Rozważ użycie interfejsów API do przesyłania strumieniowego lub przetwarzanie danych w partiach w celu wydajnego zarządzania pamięcią.
-5. **Jakie są najczęstsze pułapki przy stylizowaniu komórek?**
-   - Przed zastosowaniem obiektów stylu do wielu komórek należy upewnić się, że są one poprawnie klonowane, aby uniknąć niezamierzonych zmian.
+
+**Jak zainstalować Aspose.Cells dla Java?**  
+Użyj narzędzia Maven lub Gradle do zarządzania zależnościami, jak opisano powyżej.
+
+**Czy mogę stylizować komórki programowo za pomocą Aspose.Cells?**  
+Tak, możesz zastosować różne style, w tym czcionki, kolory i obramowania, aby ulepszyć wygląd skoroszytu.
+
+**Czy pliki Excela można zapisywać w formatach innych niż PDF?**  
+Oczywiście! Aspose.Cells obsługuje wiele formatów plików, takich jak XLSX, CSV, HTML i inne.
+
+**Jak obsługiwać duże zbiory danych za pomocą Aspose.Cells?**  
+Rozważ użycie interfejsów API do przesyłania strumieniowego lub przetwarzanie danych w partiach w celu wydajnego zarządzania pamięcią.
+
+**Jakie są najczęstsze pułapki przy stylizowaniu komórek?**  
+Przed zastosowaniem obiektów stylu do wielu komórek należy upewnić się, że są one poprawnie klonowane, aby uniknąć niezamierzonych zmian.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/cells/java/)

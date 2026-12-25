@@ -151,20 +151,20 @@ Khám phá thêm bằng cách tìm hiểu các tính năng và khả năng bổ 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Phiên bản mới nhất của Aspose.Cells là gì?**
-   - Phiên bản ổn định mới nhất tính đến thời điểm viết bài này là phiên bản 25.3.
+**Phiên bản mới nhất của Aspose.Cells là gì?**  
+Phiên bản ổn định mới nhất tính đến thời điểm viết bài này là phiên bản 25.3.
 
-2. **Làm thế nào tôi có thể xử lý các tệp Excel lớn một cách hiệu quả bằng Aspose.Cells?**
-   - Sử dụng khả năng phát trực tuyến và đảm bảo quản lý bộ nhớ hiệu quả để xử lý các tệp lớn một cách trơn tru.
+**Làm thế nào tôi có thể xử lý các tệp Excel lớn một cách hiệu quả bằng Aspose.Cells?**  
+Sử dụng khả năng phát trực tuyến và đảm bảo quản lý bộ nhớ hiệu quả để xử lý các tệp lớn một cách trơn tru.
 
-3. **Tôi có thể truy cập bảng trục từ nhiều trang tính trong một sổ làm việc không?**
-   - Có, hãy lặp lại bộ sưu tập bảng tính và truy xuất từng bảng tổng hợp khi cần.
+**Tôi có thể truy cập bảng trục từ nhiều trang tính trong một sổ làm việc không?**  
+Có, hãy lặp lại bộ sưu tập bảng tính và truy xuất từng bảng tổng hợp khi cần.
 
-4. **Có cách nào để sửa đổi dữ liệu trong bảng trục bằng Aspose.Cells không?**
-   - Mặc dù việc sửa đổi trực tiếp cấu trúc bảng trục bị hạn chế, bạn vẫn có thể cập nhật dữ liệu nguồn để phản ánh những thay đổi trong bảng trục.
+**Có cách nào để sửa đổi dữ liệu trong bảng trục bằng Aspose.Cells không?**  
+Mặc dù việc sửa đổi trực tiếp cấu trúc bảng trục bị hạn chế, bạn vẫn có thể cập nhật dữ liệu nguồn để phản ánh những thay đổi trong bảng trục.
 
-5. **Làm thế nào để giải quyết các vấn đề cấp phép với Aspose.Cells cho Java?**
-   - Đảm bảo đường dẫn tệp giấy phép của bạn là chính xác và được thiết lập đúng như hiển thị trong phần khởi tạo.
+**Làm thế nào để giải quyết các vấn đề cấp phép với Aspose.Cells cho Java?**  
+Đảm bảo đường dẫn tệp giấy phép của bạn là chính xác và được thiết lập đúng như hiển thị trong phần khởi tạo.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/java/)

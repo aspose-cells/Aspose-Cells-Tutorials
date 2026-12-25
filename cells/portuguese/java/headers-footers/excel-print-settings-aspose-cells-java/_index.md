@@ -168,11 +168,15 @@ Ao dominar esses recursos de configuração de impressão usando o Aspose.Cells 
 **Próximos passos**: Experimente diferentes configurações para ver como elas afetam seus casos de uso específicos. Considere explorar recursos mais avançados disponíveis no Aspose.Cells para maior personalização.
 
 ## Seção de perguntas frequentes
-1. **Posso definir áreas de impressão dinamicamente com base em dados?**
-   - Sim, você pode determinar e definir programaticamente a área de impressão usando lógica orientada por dados.
-2. **Como lidar com várias planilhas com configurações de impressão diferentes?**
-   - Você pode percorrer cada planilha na sua pasta de trabalho e aplicar configurações de impressão específicas conforme necessário.
-3. **E se meu documento impresso não tiver a aparência correta?**
-   - Verifique as configurações de impressão, como tamanho da página, orientação e margens, para garantir que correspondam às suas expectativas.
-4. **O Aspose.Cells é adequado para processamento em larga escala do Excel?**
-   - Com certeza! Ele foi projetado para lidar com grandes conjuntos de dados com eficiência.
+
+**Posso definir áreas de impressão dinamicamente com base em dados?**  
+Sim, você pode determinar e definir programaticamente a área de impressão usando lógica orientada por dados.
+
+**Como lidar com várias planilhas com configurações de impressão diferentes?**  
+Você pode percorrer cada planilha na sua pasta de trabalho e aplicar configurações de impressão específicas conforme necessário.
+
+**E se meu documento impresso não tiver a aparência correta?**  
+Verifique as configurações de impressão, como tamanho da página, orientação e margens, para garantir que correspondam às suas expectativas.
+
+**O Aspose.Cells é adequado para processamento em larga escala do Excel?**  
+Com certeza! Ele foi projetado para lidar com grandes conjuntos de dados com eficiência.

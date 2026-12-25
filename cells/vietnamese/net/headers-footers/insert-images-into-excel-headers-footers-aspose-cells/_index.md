@@ -151,20 +151,20 @@ Các bước tiếp theo bao gồm thử nghiệm các cấu hình đầu trang/
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi có thể sử dụng phương pháp này trong tất cả các phiên bản .NET không?**
-   - Có, nhưng hãy đảm bảo khả năng tương thích với phiên bản Aspose.Cells của bạn.
-   
-2. **Kích thước giới hạn của hình ảnh là gì?**
-   - Không có giới hạn nghiêm ngặt, nhưng hình ảnh lớn hơn có thể ảnh hưởng đến hiệu suất.
+**Tôi có thể sử dụng phương pháp này trong tất cả các phiên bản .NET không?**  
+Có, nhưng hãy đảm bảo khả năng tương thích với phiên bản Aspose.Cells của bạn.
 
-3. **Làm thế nào để thêm hình ảnh vào chân trang thay vì đầu trang?**
-   - Sử dụng `SetFooterPicture` và các phương pháp liên quan tương tự.
+**Kích thước giới hạn của hình ảnh là gì?**  
+Không có giới hạn nghiêm ngặt, nhưng hình ảnh lớn hơn có thể ảnh hưởng đến hiệu suất.
 
-4. **Có thể tự động hóa quy trình này cho nhiều trang tính không?**
-   - Có, hãy lặp lại qua bộ sưu tập bảng tính của sổ làm việc.
+**Làm thế nào để thêm hình ảnh vào chân trang thay vì đầu trang?**  
+Sử dụng `SetFooterPicture` và các phương pháp liên quan tương tự.
 
-5. **Nếu hình ảnh của tôi không hiển thị đúng thì sao?**
-   - Kiểm tra lại đường dẫn và đảm bảo mảng byte của bạn không bị trống hoặc bị hỏng.
+**Có thể tự động hóa quy trình này cho nhiều trang tính không?**  
+Có, hãy lặp lại qua bộ sưu tập bảng tính của sổ làm việc.
+
+**Nếu hình ảnh của tôi không hiển thị đúng thì sao?**  
+Kiểm tra lại đường dẫn và đảm bảo mảng byte của bạn không bị trống hoặc bị hỏng.
 
 ## Tài nguyên
 

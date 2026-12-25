@@ -137,20 +137,20 @@ Hãy thử triển khai giải pháp này vào dự án tiếp theo của bạn 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi có thể sử dụng Aspose.Cells miễn phí không?**
-   - Có, phiên bản dùng thử miễn phí có sẵn [đây](https://releases.aspose.com/cells/net/).
+**Tôi có thể sử dụng Aspose.Cells miễn phí không?**  
+Có, phiên bản dùng thử miễn phí có sẵn [đây](https://releases.aspose.com/cells/net/).
 
-2. **Aspose.Cells có thể xử lý những định dạng nào ngoài XLSX?**
-   - Nó hỗ trợ nhiều định dạng khác nhau bao gồm CSV, PDF, v.v.
+**Aspose.Cells có thể xử lý những định dạng nào ngoài XLSX?**  
+Nó hỗ trợ nhiều định dạng khác nhau bao gồm CSV, PDF, v.v.
 
-3. **Aspose.Cells có tương thích với tất cả các phiên bản .NET không?**
-   - Có, nó tương thích với cả .NET Framework và .NET Core.
+**Aspose.Cells có tương thích với tất cả các phiên bản .NET không?**  
+Có, nó tương thích với cả .NET Framework và .NET Core.
 
-4. **Làm thế nào để khắc phục lỗi tải tệp trong Aspose.Cells?**
-   - Đảm bảo đường dẫn tệp chính xác, kiểm tra mọi tính năng không được hỗ trợ trong tệp Excel của bạn và xác minh rằng bạn có quyền thích hợp để truy cập tệp.
+**Làm thế nào để khắc phục lỗi tải tệp trong Aspose.Cells?**  
+Đảm bảo đường dẫn tệp chính xác, kiểm tra mọi tính năng không được hỗ trợ trong tệp Excel của bạn và xác minh rằng bạn có quyền thích hợp để truy cập tệp.
 
-5. **Một số tính năng nâng cao của Aspose.Cells là gì?**
-   - Nó bao gồm các chức năng như tạo biểu đồ, tính toán công thức và xác thực dữ liệu.
+**Một số tính năng nâng cao của Aspose.Cells là gì?**  
+Nó bao gồm các chức năng như tạo biểu đồ, tính toán công thức và xác thực dữ liệu.
 
 ## Tài nguyên
 

@@ -153,20 +153,20 @@ Sind Sie bereit, tiefer in die Excel-Automatisierung einzutauchen? Versuchen Sie
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Cells für .NET?**  
-   Eine leistungsstarke Bibliothek zum programmgesteuerten Erstellen, Ändern und Konvertieren von Excel-Dateien.
+**Was ist Aspose.Cells für .NET?**  
+Eine leistungsstarke Bibliothek zum programmgesteuerten Erstellen, Ändern und Konvertieren von Excel-Dateien.
 
-2. **Kann ich die Spaltenbreite ohne Lizenz festlegen?**  
-   Ja, allerdings mit Einschränkungen. Erwägen Sie den Erwerb einer temporären oder permanenten Lizenz für den vollständigen Zugriff.
+**Kann ich die Spaltenbreite ohne Lizenz festlegen?**  
+Ja, allerdings mit Einschränkungen. Erwägen Sie den Erwerb einer temporären oder permanenten Lizenz für den vollständigen Zugriff.
 
-3. **Wie stelle ich sicher, dass meine Änderungen korrekt gespeichert werden?**  
-   Rufen Sie immer die `Save` Methode für Ihr Arbeitsmappenobjekt, um Änderungen beizubehalten.
+**Wie stelle ich sicher, dass meine Änderungen korrekt gespeichert werden?**  
+Rufen Sie immer die `Save` Methode für Ihr Arbeitsmappenobjekt, um Änderungen beizubehalten.
 
-4. **Was ist, wenn das Festlegen der Spaltenbreiten in Pixeln nicht funktioniert?**  
-   Überprüfen Sie Ihren Spaltenindex und Ihre Pixelwerte noch einmal und stellen Sie sicher, dass sie innerhalb der gültigen Bereiche für Ihr Dokument liegen.
+**Was ist, wenn das Festlegen der Spaltenbreiten in Pixeln nicht funktioniert?**  
+Überprüfen Sie Ihren Spaltenindex und Ihre Pixelwerte noch einmal und stellen Sie sicher, dass sie innerhalb der gültigen Bereiche für Ihr Dokument liegen.
 
-5. **Kann ich Aspose.Cells mit anderen Programmiersprachen verwenden?**  
-   Ja, Aspose.Cells unterstützt mehrere Sprachen, darunter Java, Python und mehr.
+**Kann ich Aspose.Cells mit anderen Programmiersprachen verwenden?**  
+Ja, Aspose.Cells unterstützt mehrere Sprachen, darunter Java, Python und mehr.
 
 ## Ressourcen
 

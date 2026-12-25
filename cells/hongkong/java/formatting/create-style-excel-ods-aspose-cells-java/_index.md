@@ -145,16 +145,21 @@ workbook.save(outDir + "/ColoredBackground.ods", com.aspose.cells.SaveFormat.ODS
 探索 Aspose.Cells 的更多進階功能，如圖表建立、公式計算和工作簿保護技術。加入 [Aspose 論壇](https://forum.aspose.com/c/cells/9) 獲得社區支持和最佳實踐討論。
 
 ## 常見問題部分
-1. **什麼是 Aspose.Cells for Java？**
-   - 允許在 Java 應用程式中建立、操作和設定 Excel 檔案的樣式的庫。
-2. **如何開始使用 Aspose.Cells？**
-   - 從下載 [Aspose 下載頁面](https://releases.aspose.com/cells/java/)，使用 Maven 或 Gradle 設定您的環境，並取得臨時授權以獲得完全存取權限。
-3. **Aspose.Cells 能否有效處理大型資料集？**
-   - 是的，透過適當的 JVM 調整和記憶體管理技術。
-4. **使用 Aspose.Cells 可以處理哪些檔案格式？**
-   - Excel（XLS/XLSX）和 OpenDocument Spreadsheet（ODS）等等。
-5. **如何設定 ODS 檔案中儲存格的樣式？**
-   - 使用類似方法 `OdsPageBackground` 以程式設計方式設定顏色、字體和邊框。
+
+**什麼是 Aspose.Cells for Java？**  
+允許在 Java 應用程式中建立、操作和設定 Excel 檔案的樣式的庫。
+
+**如何開始使用 Aspose.Cells？**  
+從下載 [Aspose 下載頁面](https://releases.aspose.com/cells/java/)，使用 Maven 或 Gradle 設定您的環境，並取得臨時授權以獲得完全存取權限。
+
+**Aspose.Cells 能否有效處理大型資料集？**  
+是的，透過適當的 JVM 調整和記憶體管理技術。
+
+**使用 Aspose.Cells 可以處理哪些檔案格式？**  
+Excel（XLS/XLSX）和 OpenDocument Spreadsheet（ODS）等等。
+
+**如何設定 ODS 檔案中儲存格的樣式？**  
+使用類似方法 `OdsPageBackground` 以程式設計方式設定顏色、字體和邊框。
 
 ## 資源
 - **文件**： [Aspose.Cells Java文檔](https://reference.aspose.com/cells/java/)

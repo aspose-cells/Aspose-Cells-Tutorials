@@ -169,16 +169,21 @@ Als u uw kennis verder wilt uitbreiden, kunt u overwegen om de aanvullende funct
 Klaar om je HTML-bestanden om te zetten naar Excel-werkmappen? Ga naar [De website van Aspose](https://purchase.aspose.com/buy) en ontvang vandaag nog een tijdelijke licentie om Aspose.Cells uit te proberen!
 
 ## FAQ-sectie
-1. **Wat is Aspose.Cells voor .NET?**  
-   Een robuuste bibliotheek waarmee u Excel-bestanden in .NET-toepassingen kunt maken, wijzigen en converteren.
-2. **Kan ik dit gebruiken met andere gegevensformaten dan HTML?**  
-   Ja, Aspose.Cells ondersteunt verschillende bestandsformaten, waaronder CSV, PDF, JSON en meer.
-3. **Zijn er kosten verbonden aan het gebruik van Aspose.Cells voor .NET?**  
-   Er is een gratis proefversie beschikbaar, maar voor langdurig gebruik dient u een licentie aan te schaffen.
-4. **Hoe ga ik om met grote HTML-bestanden?**  
-   Optimaliseer uw code om het geheugen efficiënt te beheren en overweeg om het bestand indien nodig in delen te verwerken.
-5. **Kan ik aanpassen hoe gegevens uit een HTML-bestand worden geladen?**  
-   Ja, door gebruik te maken van `HtmlLoadOptions`kunt u het laadproces aanpassen aan uw behoeften.
+
+**Wat is Aspose.Cells voor .NET?**  
+Een robuuste bibliotheek waarmee u Excel-bestanden in .NET-toepassingen kunt maken, wijzigen en converteren.
+
+**Kan ik dit gebruiken met andere gegevensformaten dan HTML?**  
+Ja, Aspose.Cells ondersteunt verschillende bestandsformaten, waaronder CSV, PDF, JSON en meer.
+
+**Zijn er kosten verbonden aan het gebruik van Aspose.Cells voor .NET?**  
+Er is een gratis proefversie beschikbaar, maar voor langdurig gebruik dient u een licentie aan te schaffen.
+
+**Hoe ga ik om met grote HTML-bestanden?**  
+Optimaliseer uw code om het geheugen efficiënt te beheren en overweeg om het bestand indien nodig in delen te verwerken.
+
+**Kan ik aanpassen hoe gegevens uit een HTML-bestand worden geladen?**  
+Ja, door gebruik te maken van `HtmlLoadOptions`kunt u het laadproces aanpassen aan uw behoeften.
 
 ## Bronnen
 - [Aspose.Cells .NET-documentatie](https://reference.aspose.com/cells/net/)

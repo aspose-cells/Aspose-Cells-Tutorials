@@ -132,16 +132,21 @@ Ez az útmutató lehetővé teszi, hogy az Aspose.Cells .NET használatával egy
 **Következő lépések:** Alkalmazza ezeket a módszereket valós helyzetekben a szervezetén belül, hogy első kézből tapasztalhassa meg az előnyöket.
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells .NET?**
-   - Egy hatékony függvénykönyvtár táblázatok kezeléséhez, amely lehetővé teszi a fejlesztők számára az Excel-fájlok programozott olvasását, írását és kezelését.
-2. **Hogyan kezelhetem a hiányzó betűtípusokat a táblázatom renderelésében?**
-   - Alapértelmezett betűtípus beállítása a következővel: `DefaultFont` ingatlan `ImageOrPrintOptions`, biztosítva a szöveges megjelenítés konzisztens jellegét.
-3. **Az Aspose.Cells PDF fájlokat is tud renderelni?**
-   - Igen, támogatja a különféle kimeneti formátumokat, beleértve a PDF-et, az Excel fájlokat és a képeket.
-4. **Milyen bevált gyakorlatok vannak az Aspose.Cells teljesítményének optimalizálására?**
-   - Használjon hatékony memóriakezelési gyakorlatokat, és módosítsa a renderelési beállításokat a minőség és a teljesítmény egyensúlyban tartása érdekében.
-5. **Hol találok további forrásokat az Aspose.Cells .NET használatáról?**
-   - Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/net/) átfogó útmutatókért és példákért.
+
+**Mi az Aspose.Cells .NET?**  
+Egy hatékony függvénykönyvtár táblázatok kezeléséhez, amely lehetővé teszi a fejlesztők számára az Excel-fájlok programozott olvasását, írását és kezelését.
+
+**Hogyan kezelhetem a hiányzó betűtípusokat a táblázatom renderelésében?**  
+Alapértelmezett betűtípus beállítása a következővel: `DefaultFont` ingatlan `ImageOrPrintOptions`, biztosítva a szöveges megjelenítés konzisztens jellegét.
+
+**Az Aspose.Cells PDF fájlokat is tud renderelni?**  
+Igen, támogatja a különféle kimeneti formátumokat, beleértve a PDF-et, az Excel fájlokat és a képeket.
+
+**Milyen bevált gyakorlatok vannak az Aspose.Cells teljesítményének optimalizálására?**  
+Használjon hatékony memóriakezelési gyakorlatokat, és módosítsa a renderelési beállításokat a minőség és a teljesítmény egyensúlyban tartása érdekében.
+
+**Hol találok további forrásokat az Aspose.Cells .NET használatáról?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/net/) átfogó útmutatókért és példákért.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells .NET dokumentációhoz](https://reference.aspose.com/cells/net/)

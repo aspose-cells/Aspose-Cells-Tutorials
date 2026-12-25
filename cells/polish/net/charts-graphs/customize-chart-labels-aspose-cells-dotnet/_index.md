@@ -127,16 +127,21 @@ Opanowałeś już, jak dostosowywać etykiety wykresów w plikach Excela za pomo
 Następne kroki? Odkryj więcej tego, co oferuje Aspose.Cells, zagłębiając się w jego kompleksową dokumentację lub eksperymentując z innymi funkcjami, takimi jak typy wykresów i zaawansowane formatowanie.
 
 ## Sekcja FAQ
-1. **Do czego służy Aspose.Cells for .NET?**
-   - Jest to biblioteka umożliwiająca automatyzację zadań programu Excel w aplikacjach .NET, w tym tworzenie, modyfikowanie i eksportowanie arkuszy kalkulacyjnych.
-2. **Czy mogę dostosować inne wykresy niż kołowe?**
-   - Tak, podejście to można dostosować do wykresów słupkowych, liniowych i bardziej złożonych typów wykresów.
-3. **Jak działa lokalizacja w Aspose.Cells?**
-   - Za pomocą `GlobalizationSettings`możesz dostosowywać treść w oparciu o ustawienia kulturowe zdefiniowane przez identyfikatory regionalne (LCID).
-4. **Czy możliwe jest wydajne zarządzanie dużymi plikami Excela?**
-   - Oczywiście, Aspose.Cells obsługuje różne techniki optymalizacji służące do obsługi dużych zbiorów danych.
-5. **Co powinienem zrobić, jeśli etykiety wykresów nie zmieniają się zgodnie z oczekiwaniami?**
-   - Sprawdź dokładnie swoje `GetOtherName` logikę metody i upewnij się, że ustawienia regionalne skoroszytu odpowiadają Twoim oczekiwaniom.
+
+**Do czego służy Aspose.Cells for .NET?**  
+Jest to biblioteka umożliwiająca automatyzację zadań programu Excel w aplikacjach .NET, w tym tworzenie, modyfikowanie i eksportowanie arkuszy kalkulacyjnych.
+
+**Czy mogę dostosować inne wykresy niż kołowe?**  
+Tak, podejście to można dostosować do wykresów słupkowych, liniowych i bardziej złożonych typów wykresów.
+
+**Jak działa lokalizacja w Aspose.Cells?**  
+Za pomocą `GlobalizationSettings`możesz dostosowywać treść w oparciu o ustawienia kulturowe zdefiniowane przez identyfikatory regionalne (LCID).
+
+**Czy możliwe jest wydajne zarządzanie dużymi plikami Excela?**  
+Oczywiście, Aspose.Cells obsługuje różne techniki optymalizacji służące do obsługi dużych zbiorów danych.
+
+**Co powinienem zrobić, jeśli etykiety wykresów nie zmieniają się zgodnie z oczekiwaniami?**  
+Sprawdź dokładnie swoje `GetOtherName` logikę metody i upewnij się, że ustawienia regionalne skoroszytu odpowiadają Twoim oczekiwaniom.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

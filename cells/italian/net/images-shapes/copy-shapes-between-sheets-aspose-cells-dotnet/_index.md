@@ -116,20 +116,20 @@ Pronto ad applicare ciò che hai imparato? Prova a implementare queste tecniche 
 
 ## Sezione FAQ
 
-1. **Come faccio a installare Aspose.Cells per .NET se non utilizzo .NET CLI?** 
-   È possibile utilizzare la console di Gestione pacchetti in Visual Studio: `PM> NuGet\Install-Package Aspose.Cells`.
+**Come faccio a installare Aspose.Cells per .NET se non utilizzo .NET CLI?**  
+È possibile utilizzare la console di Gestione pacchetti in Visual Studio: `PM> NuGet\Install-Package Aspose.Cells`.
 
-2. **Posso copiare altri tipi di forme oltre alle caselle di testo e agli ovali?**
-   Assolutamente! Esplora i diversi indici nella raccolta di forme per trovare e copiare vari tipi di forme.
+**Posso copiare altri tipi di forme oltre alle caselle di testo e agli ovali?**  
+Assolutamente! Esplora i diversi indici nella raccolta di forme per trovare e copiare vari tipi di forme.
 
-3. **Cosa succede se i nomi dei miei fogli di lavoro sono diversi da "Sheet1" e "Result"?**
-   Sostituisci queste stringhe con i nomi effettivi dei tuoi fogli all'interno del codice.
+**Cosa succede se i nomi dei miei fogli di lavoro sono diversi da "Sheet1" e "Result"?**  
+Sostituisci queste stringhe con i nomi effettivi dei tuoi fogli all'interno del codice.
 
-4. **Come posso ottenere assistenza se riscontro dei problemi?**
-   Visita il [Forum Aspose.Cells](https://forum.aspose.com/c/cells/9) per supporto.
+**Come posso ottenere assistenza se riscontro dei problemi?**  
+Visita il [Forum Aspose.Cells](https://forum.aspose.com/c/cells/9) per supporto.
 
-5. **C'è un limite al numero di forme che posso copiare contemporaneamente?**
-   In genere, le prestazioni potrebbero peggiorare con file di grandi dimensioni e numerose operazioni; valutare l'ottimizzazione in base alle esigenze.
+**C'è un limite al numero di forme che posso copiare contemporaneamente?**  
+In genere, le prestazioni potrebbero peggiorare con file di grandi dimensioni e numerose operazioni; valutare l'ottimizzazione in base alle esigenze.
 
 ## Risorse
 - **Documentazione**: [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/net/)

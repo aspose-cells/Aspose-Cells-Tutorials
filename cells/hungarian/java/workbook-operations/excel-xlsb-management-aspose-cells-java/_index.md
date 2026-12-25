@@ -137,16 +137,21 @@ Most már elsajátította az XLSB fájlok kezelését az Aspose.Cells for Java s
 **Cselekvésre ösztönzés:** Próbáld ki ezt a megoldást a következő projektedben, és nézd meg, hogyan javítja a munkafolyamatodat!
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells?**
-   - Egy hatékony Java könyvtár Excel-fájlok kezeléséhez, amely olyan funkciókat kínál, mint a táblázatok olvasása, írása és módosítása.
-2. **Használhatom az Aspose.Cells fájlt az XLSB-n kívül más fájlformátumokkal is?**
-   - Igen, több Excel formátumot is támogat, beleértve az XLSX-et, CSV-t stb.
-3. **Mi a különbség a SaveFormat.AUTO és más mentési formátumok között?**
-   - A SaveFormat.AUTO függvény automatikusan meghatározza a munkafüzet mentésekor használandó legjobb formátumot az eredeti fájltípus alapján.
-4. **Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells-ben?**
-   - Bontsd le az adathalmazt kisebb darabokra, vagy optimalizáld a Java memóriabeállításaidat a jobb teljesítmény érdekében.
-5. **Vannak-e költségek az Aspose.Cells használatának?**
-   - Bár van ingyenes próbaverzió, a további használathoz licenc vásárlása vagy egy ideiglenes licenc beszerzése szükséges tesztelési célokra.
+
+**Mi az Aspose.Cells?**  
+Egy hatékony Java könyvtár Excel-fájlok kezeléséhez, amely olyan funkciókat kínál, mint a táblázatok olvasása, írása és módosítása.
+
+**Használhatom az Aspose.Cells fájlt az XLSB-n kívül más fájlformátumokkal is?**  
+Igen, több Excel formátumot is támogat, beleértve az XLSX-et, CSV-t stb.
+
+**Mi a különbség a SaveFormat.AUTO és más mentési formátumok között?**  
+A SaveFormat.AUTO függvény automatikusan meghatározza a munkafüzet mentésekor használandó legjobb formátumot az eredeti fájltípus alapján.
+
+**Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells-ben?**  
+Bontsd le az adathalmazt kisebb darabokra, vagy optimalizáld a Java memóriabeállításaidat a jobb teljesítmény érdekében.
+
+**Vannak-e költségek az Aspose.Cells használatának?**  
+Bár van ingyenes próbaverzió, a további használathoz licenc vásárlása vagy egy ideiglenes licenc beszerzése szükséges tesztelési célokra.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

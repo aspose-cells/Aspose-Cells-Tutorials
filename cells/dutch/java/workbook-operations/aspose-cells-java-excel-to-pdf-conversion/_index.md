@@ -158,20 +158,20 @@ Experimenteer met extra functies van Aspose.Cells, zoals grafiekconversie of geg
 
 ## FAQ-sectie
 
-1. **Hoe werk ik Aspose.Cells voor Java bij?**
-   - U kunt dit doen door het versienummer in de configuratie van uw buildtool te wijzigen en afhankelijkheden opnieuw te importeren.
+**Hoe werk ik Aspose.Cells voor Java bij?**  
+U kunt dit doen door het versienummer in de configuratie van uw buildtool te wijzigen en afhankelijkheden opnieuw te importeren.
 
-2. **Kan ik meerdere Excel-bestanden naar één PDF converteren?**
-   - Ja, u kunt de PDF-opslagopties zo configureren dat alle werkbladen in één document worden gecombineerd.
+**Kan ik meerdere Excel-bestanden naar één PDF converteren?**  
+Ja, u kunt de PDF-opslagopties zo configureren dat alle werkbladen in één document worden gecombineerd.
 
-3. **Wat is de beste manier om grote Excel-bestanden te verwerken?**
-   - Gebruik de geheugenoptimalisatiefuncties van Aspose.Cells en overweeg om de verwerking in kleinere delen uit te voeren.
+**Wat is de beste manier om grote Excel-bestanden te verwerken?**  
+Gebruik de geheugenoptimalisatiefuncties van Aspose.Cells en overweeg om de verwerking in kleinere delen uit te voeren.
 
-4. **Is er een limiet aan de bestandsgrootte voor conversie?**
-   - Er zijn geen inherente limieten, maar de prestaties kunnen bij zeer grote bestanden afnemen. Optimaliseer uw aanpak dienovereenkomstig.
+**Is er een limiet aan de bestandsgrootte voor conversie?**  
+Er zijn geen inherente limieten, maar de prestaties kunnen bij zeer grote bestanden afnemen. Optimaliseer uw aanpak dienovereenkomstig.
 
-5. **Hoe krijg ik ondersteuning als ik problemen ondervind?**
-   - Bezoek [Aspose's forum](https://forum.aspose.com/c/cells/9) of controleer de [documentatie](https://reference.aspose.com/cells/java/) voor tips voor probleemoplossing.
+**Hoe krijg ik ondersteuning als ik problemen ondervind?**  
+Bezoek [Aspose's forum](https://forum.aspose.com/c/cells/9) of controleer de [documentatie](https://reference.aspose.com/cells/java/) voor tips voor probleemoplossing.
 
 ## Bronnen
 

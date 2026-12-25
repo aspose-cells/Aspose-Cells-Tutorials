@@ -160,20 +160,20 @@ Artık Aspose.Cells for .NET kullanarak bir hücre aralığı oluşturmayı ve b
 
 ## SSS Bölümü
 
-1. **Aspose.Cells for .NET nedir?**
-   - C# kullanarak Excel dosyalarını programlı bir şekilde oluşturmanıza, değiştirmenize ve biçimlendirmenize olanak tanıyan bir kütüphane.
+**Aspose.Cells for .NET nedir?**  
+C# kullanarak Excel dosyalarını programlı bir şekilde oluşturmanıza, değiştirmenize ve biçimlendirmenize olanak tanıyan bir kütüphane.
 
-2. **Aspose.Cells'i nasıl kurarım?**
-   - Kurulum bölümünde ayrıntılı olarak açıklandığı gibi .NET CLI veya Paket Yöneticisini kullanın.
+**Aspose.Cells'i nasıl kurarım?**  
+Kurulum bölümünde ayrıntılı olarak açıklandığı gibi .NET CLI veya Paket Yöneticisini kullanın.
 
-3. **Farklı hücrelere farklı stiller uygulayabilir miyim?**
-   - Evet, birden fazla oluşturarak `Style` nesneleri ve bunları tek tek uygulamayı içerir.
+**Farklı hücrelere farklı stiller uygulayabilir miyim?**  
+Evet, birden fazla oluşturarak `Style` nesneleri ve bunları tek tek uygulamayı içerir.
 
-4. **Aspose.Cells ile Excel hücrelerini biçimlendirirken karşılaşılan yaygın sorunlar nelerdir?**
-   - Yaygın sorunlar arasında yanlış aralık tanımları veya belirli nitelikler için eksik stil işaretleri yer alır.
+**Aspose.Cells ile Excel hücrelerini biçimlendirirken karşılaşılan yaygın sorunlar nelerdir?**  
+Yaygın sorunlar arasında yanlış aralık tanımları veya belirli nitelikler için eksik stil işaretleri yer alır.
 
-5. **Gerektiğinde daha fazla yardıma nereden ulaşabilirim?**
-   - Ziyaret edin [Aspose forumu](https://forum.aspose.com/c/cells/9) Destek ve diğer sorularınız için.
+**Gerektiğinde daha fazla yardıma nereden ulaşabilirim?**  
+Ziyaret edin [Aspose forumu](https://forum.aspose.com/c/cells/9) Destek ve diğer sorularınız için.
 
 ## Kaynaklar
 

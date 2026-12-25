@@ -158,20 +158,20 @@ Prêt à vous lancer ? Appliquez ces étapes pour sécuriser vos documents Exce
 
 ## Section FAQ
 
-1. **Qu'est-ce que XAdES dans les signatures numériques ?**
-   - XAdES (XML Advanced Electronic Signatures) est une norme ouverte pour les signatures électroniques offrant des fonctionnalités de sécurité améliorées, notamment l'horodatage et l'identification du signataire.
+**Qu'est-ce que XAdES dans les signatures numériques ?**  
+XAdES (XML Advanced Electronic Signatures) est une norme ouverte pour les signatures électroniques offrant des fonctionnalités de sécurité améliorées, notamment l'horodatage et l'identification du signataire.
 
-2. **Comment obtenir un fichier de certificat PFX ?**
-   - Vous pouvez en générer un ou en acheter un auprès d'une autorité de certification (CA) de confiance.
+**Comment obtenir un fichier de certificat PFX ?**  
+Vous pouvez en générer un ou en acheter un auprès d'une autorité de certification (CA) de confiance.
 
-3. **Puis-je utiliser Aspose.Cells pour .NET sous Linux ?**
-   - Oui, à condition que votre environnement prenne en charge .NET Core/5+.
+**Puis-je utiliser Aspose.Cells pour .NET sous Linux ?**  
+Oui, à condition que votre environnement prenne en charge .NET Core/5+.
 
-4. **Quels sont les avantages de l’utilisation de signatures numériques dans les fichiers Excel ?**
-   - Ils garantissent l’intégrité des données, authentifient les signataires et assurent la non-répudiation.
+**Quels sont les avantages de l’utilisation de signatures numériques dans les fichiers Excel ?**  
+Ils garantissent l’intégrité des données, authentifient les signataires et assurent la non-répudiation.
 
-5. **Est-il possible de supprimer une signature numérique d’un fichier Excel ?**
-   - Une fois appliquée, la suppression d'une signature sans modifier le contenu du fichier est difficile ; envisagez de signer à nouveau avec un contenu mis à jour si nécessaire.
+**Est-il possible de supprimer une signature numérique d’un fichier Excel ?**  
+Une fois appliquée, la suppression d'une signature sans modifier le contenu du fichier est difficile ; envisagez de signer à nouveau avec un contenu mis à jour si nécessaire.
 
 ## Ressources
 

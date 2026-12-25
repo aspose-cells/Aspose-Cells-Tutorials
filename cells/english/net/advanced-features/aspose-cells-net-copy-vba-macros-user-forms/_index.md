@@ -177,20 +177,21 @@ Explore further functionalities offered by Aspose.Cells, such as advanced data m
 Ready to take your Excel projects to the next level? Try implementing this solution in your environment today!
 
 ## FAQ Section
-1. **What is Aspose.Cells for .NET?**
-   - A library for managing Excel files programmatically.
 
-2. **How do I obtain a license for Aspose.Cells?**
-   - Visit [Aspose's purchase page](https://purchase.aspose.com/buy) or apply for a temporary license.
+**What is Aspose.Cells for .NET?**  
+A library for managing Excel files programmatically.
 
-3. **Can I copy only specific macros from the source workbook?**
-   - Yes, by iterating over modules and selecting those you wish to transfer.
+**How do I obtain a license for Aspose.Cells?**  
+Visit [Aspose's purchase page](https://purchase.aspose.com/buy) or apply for a temporary license.
 
-4. **What happens if my target workbook already contains VBA code?**
-   - The existing code will be overwritten unless specifically managed in your implementation logic.
+**Can I copy only specific macros from the source workbook?**  
+Yes, by iterating over modules and selecting those you wish to transfer.
 
-5. **How do I handle errors during the copying process?**
-   - Use try-catch blocks for error handling and debugging messages for troubleshooting.
+**What happens if my target workbook already contains VBA code?**  
+The existing code will be overwritten unless specifically managed in your implementation logic.
+
+**How do I handle errors during the copying process?**  
+Use try-catch blocks for error handling and debugging messages for troubleshooting.
 
 ## Resources
 - [Aspose.Cells Documentation](https://reference.aspose.com/cells/net/)

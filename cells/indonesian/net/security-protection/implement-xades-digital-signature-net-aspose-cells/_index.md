@@ -158,20 +158,20 @@ Siap untuk memulai? Terapkan langkah-langkah ini untuk mengamankan dokumen Excel
 
 ## GYIK szekció
 
-1. **Apa itu XAdES dalam tanda tangan digital?**
-   - XAdES (XML Advanced Electronic Signatures) adalah standar terbuka untuk tanda tangan elektronik yang menyediakan fitur keamanan tingkat lanjut, termasuk pemberian cap waktu dan identifikasi penanda tangan.
+**Apa itu XAdES dalam tanda tangan digital?**  
+XAdES (XML Advanced Electronic Signatures) adalah standar terbuka untuk tanda tangan elektronik yang menyediakan fitur keamanan tingkat lanjut, termasuk pemberian cap waktu dan identifikasi penanda tangan.
 
-2. **Bagaimana cara memperoleh berkas sertifikat PFX?**
-   - Anda dapat membuat atau membelinya dari Otoritas Sertifikat (CA) tepercaya.
+**Bagaimana cara memperoleh berkas sertifikat PFX?**  
+Anda dapat membuat atau membelinya dari Otoritas Sertifikat (CA) tepercaya.
 
-3. **Használhatom az Aspose.Cells for .NET-et Linuxon?**
-   - Ya, selama lingkungan Anda mendukung .NET Core/5+.
+**Használhatom az Aspose.Cells for .NET-et Linuxon?**  
+Ya, selama lingkungan Anda mendukung .NET Core/5+.
 
-4. **Apa manfaat menggunakan tanda tangan digital dalam file Excel?**
-   - Mereka memastikan integritas data, mengautentikasi penanda tangan, dan menyediakan anti-penyangkalan.
+**Apa manfaat menggunakan tanda tangan digital dalam file Excel?**  
+Mereka memastikan integritas data, mengautentikasi penanda tangan, dan menyediakan anti-penyangkalan.
 
-5. **Apakah mungkin untuk menghapus tanda tangan digital dari berkas Excel?**
-   - Setelah diterapkan, menghapus tanda tangan tanpa mengubah konten file merupakan hal yang sulit; pertimbangkan untuk menandatangani ulang dengan konten yang diperbarui jika diperlukan.
+**Apakah mungkin untuk menghapus tanda tangan digital dari berkas Excel?**  
+Setelah diterapkan, menghapus tanda tangan tanpa mengubah konten file merupakan hal yang sulit; pertimbangkan untuk menandatangani ulang dengan konten yang diperbarui jika diperlukan.
 
 ## Erőforrás
 

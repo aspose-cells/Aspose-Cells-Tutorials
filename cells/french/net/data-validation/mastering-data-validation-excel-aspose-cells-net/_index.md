@@ -172,20 +172,20 @@ Tout au long de ce tutoriel, vous avez appris à créer des répertoires, à con
 
 ## Section FAQ
 
-1. **Puis-je appliquer plusieurs règles de validation à une seule cellule ?**
-   - Oui, vous pouvez ajouter différentes validations en utilisant des `Validation` objets dans la même feuille de calcul.
-   
-2. **Est-il possible de valider des données sur plusieurs feuilles de calcul dans un seul classeur ?**
-   - Absolument ! Accédez à chaque feuille via son index ou son nom et appliquez les validations nécessaires individuellement.
+**Puis-je appliquer plusieurs règles de validation à une seule cellule ?**  
+Oui, vous pouvez ajouter différentes validations en utilisant des `Validation` objets dans la même feuille de calcul.
 
-3. **Comment gérer les exceptions lorsqu'une règle de validation est violée ?**
-   - Utilisez des blocs try-catch autour de votre code pour intercepter des exceptions Aspose.Cells spécifiques, en fournissant des commentaires aux utilisateurs en conséquence.
-   
-4. **Que dois-je faire si mon classeur ne s'enregistre pas correctement ?**
-   - Assurez-vous que tous les chemins sont valides et vérifiez les problèmes d'autorisation. Si le problème persiste, vérifiez que vous utilisez un format de fichier compatible.
+**Est-il possible de valider des données sur plusieurs feuilles de calcul dans un seul classeur ?**  
+Absolument ! Accédez à chaque feuille via son index ou son nom et appliquez les validations nécessaires individuellement.
 
-5. **Aspose.Cells peut-il gérer des fichiers Excel avec des formules complexes ?**
-   - Oui, il prend entièrement en charge l’évaluation et la manipulation des formules dans les classeurs Excel.
+**Comment gérer les exceptions lorsqu'une règle de validation est violée ?**  
+Utilisez des blocs try-catch autour de votre code pour intercepter des exceptions Aspose.Cells spécifiques, en fournissant des commentaires aux utilisateurs en conséquence.
+
+**Que dois-je faire si mon classeur ne s'enregistre pas correctement ?**  
+Assurez-vous que tous les chemins sont valides et vérifiez les problèmes d'autorisation. Si le problème persiste, vérifiez que vous utilisez un format de fichier compatible.
+
+**Aspose.Cells peut-il gérer des fichiers Excel avec des formules complexes ?**  
+Oui, il prend entièrement en charge l’évaluation et la manipulation des formules dans les classeurs Excel.
 
 ## Ressources
 

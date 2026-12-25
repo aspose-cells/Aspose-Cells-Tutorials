@@ -169,20 +169,20 @@ Farklı şeyler deneyin `JsonLayoutOptions` çıktınızı nasıl etkilediklerin
 
 ## SSS Bölümü
 
-1. **Aspose.Cells Nedir?**
-   - .NET'te Excel elektronik tablolarıyla çalışmak için kapsamlı bir kütüphanedir; JSON'dan CSV'ye veri dönüştürme görevleri de buna dahildir.
+**Aspose.Cells Nedir?**  
+.NET'te Excel elektronik tablolarıyla çalışmak için kapsamlı bir kütüphanedir; JSON'dan CSV'ye veri dönüştürme görevleri de buna dahildir.
 
-2. **Büyük JSON dosyalarını verimli bir şekilde dönüştürebilir miyim?**
-   - Evet, segmentler halinde işleyerek ve verimli bellek yönetim tekniklerini kullanarak.
+**Büyük JSON dosyalarını verimli bir şekilde dönüştürebilir miyim?**  
+Evet, segmentler halinde işleyerek ve verimli bellek yönetim tekniklerini kullanarak.
 
-3. **İç içe JSON yapıları için destek var mı?**
-   - Aspose.Cells karmaşık, iç içe geçmiş yapıları iyi bir şekilde işler ve dönüştürme sırasında bunları uygun şekilde düzleştirir.
+**İç içe JSON yapıları için destek var mı?**  
+Aspose.Cells karmaşık, iç içe geçmiş yapıları iyi bir şekilde işler ve dönüştürme sırasında bunları uygun şekilde düzleştirir.
 
-4. **Dönüştürme sırasında farklı veri tiplerini nasıl işleyebilirim?**
-   - Kullanmak `JsonLayoutOptions` sayısal, tarih ve diğer özel biçimlerin nasıl işleneceğini belirtmek için.
+**Dönüştürme sırasında farklı veri tiplerini nasıl işleyebilirim?**  
+Kullanmak `JsonLayoutOptions` sayısal, tarih ve diğer özel biçimlerin nasıl işleneceğini belirtmek için.
 
-5. **CSV çıktımın özel bir biçimlendirmeye ihtiyacı varsa ne yapmalıyım?**
-   - Aspose.Cells'in kaydetme seçeneklerini değiştirerek CSV formatını özelleştirin veya elde edilen dosyayı sonradan işleyin.
+**CSV çıktımın özel bir biçimlendirmeye ihtiyacı varsa ne yapmalıyım?**  
+Aspose.Cells'in kaydetme seçeneklerini değiştirerek CSV formatını özelleştirin veya elde edilen dosyayı sonradan işleyin.
 
 ## Kaynaklar
 

@@ -183,20 +183,20 @@ Considere dar um passo adiante integrando-se a outros sistemas ou automatizando 
 
 ## Seção de perguntas frequentes
 
-1. **Qual é o principal caso de uso de marcadores PDF em arquivos Excel?**
-   - Para melhorar a navegação em documentos complexos, permitindo que os usuários acessem diretamente seções ou pontos de dados específicos.
+**Qual é o principal caso de uso de marcadores PDF em arquivos Excel?**  
+Para melhorar a navegação em documentos complexos, permitindo que os usuários acessem diretamente seções ou pontos de dados específicos.
 
-2. **Posso criar favoritos sem escrever código?**
-   - O Aspose.Cells requer acesso programático; no entanto, ele simplifica o processo por meio de sua API em comparação aos métodos manuais.
+**Posso criar favoritos sem escrever código?**  
+O Aspose.Cells requer acesso programático; no entanto, ele simplifica o processo por meio de sua API em comparação aos métodos manuais.
 
-3. **Como lidar com arquivos grandes do Excel ao criar PDFs com marcadores?**
-   - Carregue apenas planilhas necessárias e otimize seu processamento de dados para gerenciar a memória com eficiência.
+**Como lidar com arquivos grandes do Excel ao criar PDFs com marcadores?**  
+Carregue apenas planilhas necessárias e otimize seu processamento de dados para gerenciar a memória com eficiência.
 
-4. **Há alguma limitação nos níveis de aninhamento de marcadores no Aspose.Cells para .NET?**
-   - Embora não haja limites explícitos, considere a experiência do usuário e a legibilidade do documento ao projetar estruturas profundamente aninhadas.
+**Há alguma limitação nos níveis de aninhamento de marcadores no Aspose.Cells para .NET?**  
+Embora não haja limites explícitos, considere a experiência do usuário e a legibilidade do documento ao projetar estruturas profundamente aninhadas.
 
-5. **Quais outros recursos o Aspose.Cells oferece para conversão de PDF?**
-   - Ele suporta várias opções, como personalizar configurações de página, incorporar fontes e adicionar marcas d'água aos seus PDFs.
+**Quais outros recursos o Aspose.Cells oferece para conversão de PDF?**  
+Ele suporta várias opções, como personalizar configurações de página, incorporar fontes e adicionar marcas d'água aos seus PDFs.
 
 ## Recursos
 

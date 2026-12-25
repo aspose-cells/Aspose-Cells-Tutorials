@@ -177,20 +177,20 @@ Készen állsz arra, hogy Java-alapú Excel automatizálási készségeidet a k�
 
 ## GYIK szekció
 
-1. **Mire használják az Aspose.Cells for Java-t?**  
-   Ez egy könyvtár Excel fájlok programozott létrehozásához, szerkesztéséhez és konvertálásához Java alkalmazásokban.
+**Mire használják az Aspose.Cells for Java-t?**  
+Ez egy könyvtár Excel fájlok programozott létrehozásához, szerkesztéséhez és konvertálásához Java alkalmazásokban.
 
-2. **Hogyan adhatok hozzá különböző alakzatokat egy Excel munkalaphoz az Aspose.Cells használatával?**  
-   Használjon olyan módszereket, mint `addTextBox()`, `addChart()`, vagy `addPicture()` a munkalap alakzatgyűjteményében.
+**Hogyan adhatok hozzá különböző alakzatokat egy Excel munkalaphoz az Aspose.Cells használatával?**  
+Használjon olyan módszereket, mint `addTextBox()`, `addChart()`, vagy `addPicture()` a munkalap alakzatgyűjteményében.
 
-3. **Kezelhetek nagy Excel fájlokat az Aspose.Cells segítségével?**  
-   Igen, de az optimális teljesítmény érdekében hatékonyan kell kezelni a memóriát, és érdemes a darabokban (chunkokban) feldolgozni.
+**Kezelhetek nagy Excel fájlokat az Aspose.Cells segítségével?**  
+Igen, de az optimális teljesítmény érdekében hatékonyan kell kezelni a memóriát, és érdemes a darabokban (chunkokban) feldolgozni.
 
-4. **Van elérhető támogatás, ha problémákba ütközöm az Aspose.Cells használatával?**  
-   Feltétlenül! Látogassa meg a [Aspose fórumok](https://forum.aspose.com/c/cells/9) közösségi segítségért, vagy vegye fel a kapcsolatot a támogató csapatukkal.
+**Van elérhető támogatás, ha problémákba ütközöm az Aspose.Cells használatával?**  
+Feltétlenül! Látogassa meg a [Aspose fórumok](https://forum.aspose.com/c/cells/9) közösségi segítségért, vagy vegye fel a kapcsolatot a támogató csapatukkal.
 
-5. **Melyek az Aspose.Cells néhány gyakori felhasználási módja vállalati alkalmazásokban?**  
-   Gyakran használják jelentéskészítéshez, adatelemzéshez és olyan rendszerintegrációkhoz, amelyek Excel-fájlok kezelését igénylik.
+**Melyek az Aspose.Cells néhány gyakori felhasználási módja vállalati alkalmazásokban?**  
+Gyakran használják jelentéskészítéshez, adatelemzéshez és olyan rendszerintegrációkhoz, amelyek Excel-fájlok kezelését igénylik.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

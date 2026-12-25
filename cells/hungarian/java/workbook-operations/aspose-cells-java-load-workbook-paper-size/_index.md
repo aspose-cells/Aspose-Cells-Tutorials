@@ -139,16 +139,21 @@ Ebben az oktatóanyagban megtanultad, hogyan tölthetsz be munkafüzeteket egy k
 Az Aspose.Cells további felfedezéséhez érdemes lehet áttanulmányozni a kiterjedt dokumentációját, vagy kipróbálni a fejlettebb funkciókat, például az adatkezelést és a diagramkészítést. A következő lépés az lehet, hogy integráljuk ezeket a készségeket egy nagyobb alkalmazásba, vagy optimalizáljuk a meglévő munkafolyamatokat.
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells Java-hoz?**
-   - Egy hatékony függvénykönyvtár Excel fájlok programozott kezeléséhez Java alkalmazásokban.
-2. **Hogyan tudom beállítani az Aspose.Cells-t a projektemben?**
-   - Használj Mavent vagy Gradle-t a függőség hozzáadásához, és ennek megfelelően konfiguráld a projektedet.
-3. **Használhatom az Aspose.Cells-t licenc vásárlása nélkül?**
-   - Igen, elkezdheted egy ingyenes próbalicenccel, amely elérhető a weboldalukon.
-4. **Hogyan ellenőrizhetem, hogy egy munkalap papírmérete automatikus-e?**
-   - Használd a `isAutomaticPaperSize()` módszer a `PageSetup` egy osztályú `Worksheet`.
-5. **Milyen gyakori problémák merülnek fel az Aspose.Cells Java-ban történő használatakor?**
-   - Helytelen fájlelérési utak, hiányzó függőségek és az erőforrások nem megfelelő kezelése.
+
+**Mi az Aspose.Cells Java-hoz?**  
+Egy hatékony függvénykönyvtár Excel fájlok programozott kezeléséhez Java alkalmazásokban.
+
+**Hogyan tudom beállítani az Aspose.Cells-t a projektemben?**  
+Használj Mavent vagy Gradle-t a függőség hozzáadásához, és ennek megfelelően konfiguráld a projektedet.
+
+**Használhatom az Aspose.Cells-t licenc vásárlása nélkül?**  
+Igen, elkezdheted egy ingyenes próbalicenccel, amely elérhető a weboldalukon.
+
+**Hogyan ellenőrizhetem, hogy egy munkalap papírmérete automatikus-e?**  
+Használd a `isAutomaticPaperSize()` módszer a `PageSetup` egy osztályú `Worksheet`.
+
+**Milyen gyakori problémák merülnek fel az Aspose.Cells Java-ban történő használatakor?**  
+Helytelen fájlelérési utak, hiányzó függőségek és az erőforrások nem megfelelő kezelése.
 
 ## Erőforrás
 További információkért tekintse meg ezeket a forrásokat:

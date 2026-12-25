@@ -181,20 +181,20 @@ Aspose.Cells'in kapsamlı dokümanlarını inceleyerek ve farklı özellikleri d
 
 ## SSS Bölümü
 
-1. **Java için Aspose.Cells'i nasıl yüklerim?**
-   - Yukarıda gösterildiği gibi Maven veya Gradle'ı kullanarak projenize bağımlılık ekleyin.
+**Java için Aspose.Cells'i nasıl yüklerim?**  
+Yukarıda gösterildiği gibi Maven veya Gradle'ı kullanarak projenize bağımlılık ekleyin.
 
-2. **Birleştirilmiş hücre nedir?**
-   - Birleştirilmiş hücre, iki veya daha fazla hücreyi bir hücrede birleştirir; başlıklar ve başlıklar için kullanışlıdır.
+**Birleştirilmiş hücre nedir?**  
+Birleştirilmiş hücre, iki veya daha fazla hücreyi bir hücrede birleştirir; başlıklar ve başlıklar için kullanışlıdır.
 
-3. **Birleştirilmiş hücreleri diğerlerinden farklı şekilde biçimlendirebilir miyim?**
-   - Evet, Stil nesnesini kullanarak birleştirilmiş hücrelere özel stiller uygulayın.
+**Birleştirilmiş hücreleri diğerlerinden farklı şekilde biçimlendirebilir miyim?**  
+Evet, Stil nesnesini kullanarak birleştirilmiş hücrelere özel stiller uygulayın.
 
-4. **Aspose.Cells ile büyük Excel dosyalarını nasıl işlerim?**
-   - Önerildiği gibi toplu işlem tekniklerini kullanın ve bellek yönetimini optimize edin.
+**Aspose.Cells ile büyük Excel dosyalarını nasıl işlerim?**  
+Önerildiği gibi toplu işlem tekniklerini kullanın ve bellek yönetimini optimize edin.
 
-5. **Aspose.Cells for Java'nın ücretsiz deneme sürümünü nereden edinebilirim?**
-   - Buradan indirin [Aspose'un yayın sayfası](https://releases.aspose.com/cells/java/).
+**Aspose.Cells for Java'nın ücretsiz deneme sürümünü nereden edinebilirim?**  
+Buradan indirin [Aspose'un yayın sayfası](https://releases.aspose.com/cells/java/).
 
 ## Kaynaklar
 - **Belgeleme**: Kütüphane hakkında daha fazla bilgi edinmek için şu adresi ziyaret edin: [Aspose Hücreleri Belgeleri](https://reference.aspose.com/cells/java)

@@ -122,16 +122,21 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara menghapus semua pemisa
 Kami menganjurkan Anda untuk mencoba solusi ini dan menjelajahi berbagai kemampuan Aspose.Cells yang luas. Selamat membuat kode!
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells .NET-hez?**
-   - Pustaka yang canggih untuk memanipulasi berkas Excel secara terprogram menggunakan C#.
-2. **Hogyan telepíthetem az Aspose.Cells-t a projektembe?**
-   - Gunakan .NET CLI atau Package Manager untuk menambahkannya sebagai dependensi.
-3. **Használhatom az Aspose.Cells-t licenc vásárlása nélkül?**
-   - Ya, mulailah dengan uji coba gratis atau dapatkan lisensi sementara untuk akses lebih lama.
-4. **Apakah metode ini kompatibel dengan semua versi file Excel?**
-   - Ya, Aspose.Cells mendukung berbagai format termasuk .xls dan .xlsx.
-5. **Bagaimana jika saya mengalami kesalahan saat menyimpan berkas?**
-   - Pastikan jalur direktori sudah benar dan periksa izin penulisan yang memadai.
+
+**Mi az Aspose.Cells .NET-hez?**  
+Pustaka yang canggih untuk memanipulasi berkas Excel secara terprogram menggunakan C#.
+
+**Hogyan telepíthetem az Aspose.Cells-t a projektembe?**  
+Gunakan .NET CLI atau Package Manager untuk menambahkannya sebagai dependensi.
+
+**Használhatom az Aspose.Cells-t licenc vásárlása nélkül?**  
+Ya, mulailah dengan uji coba gratis atau dapatkan lisensi sementara untuk akses lebih lama.
+
+**Apakah metode ini kompatibel dengan semua versi file Excel?**  
+Ya, Aspose.Cells mendukung berbagai format termasuk .xls dan .xlsx.
+
+**Bagaimana jika saya mengalami kesalahan saat menyimpan berkas?**  
+Pastikan jalur direktori sudah benar dan periksa izin penulisan yang memadai.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

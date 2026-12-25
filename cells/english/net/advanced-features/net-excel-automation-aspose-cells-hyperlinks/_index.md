@@ -174,20 +174,20 @@ Explore further functionalities of Aspose.Cells or integrate this solution into 
 
 ## FAQ Section
 
-1. **What is Aspose.Cells for .NET?**
-   - A library for managing Excel files in .NET applications.
+**What is Aspose.Cells for .NET?**  
+A library for managing Excel files in .NET applications.
 
-2. **How do I add hyperlinks to cells using Aspose.Cells?**
-   - Use the `Hyperlinks.Add` method specifying cell location and URL.
+**How do I add hyperlinks to cells using Aspose.Cells?**  
+Use the `Hyperlinks.Add` method specifying cell location and URL.
 
-3. **Can I change hyperlink colors with Aspose.Cells?**
-   - Yes, by modifying the font color of the linked text in a cell.
+**Can I change hyperlink colors with Aspose.Cells?**  
+Yes, by modifying the font color of the linked text in a cell.
 
-4. **What are some common issues when saving workbooks?**
-   - Ensure paths are correct and permissions are set for writing files.
+**What are some common issues when saving workbooks?**  
+Ensure paths are correct and permissions are set for writing files.
 
-5. **Where can I find more resources on Aspose.Cells?**
-   - Visit [Aspose Documentation](https://reference.aspose.com/cells/net/).
+**Where can I find more resources on Aspose.Cells?**  
+Visit [Aspose Documentation](https://reference.aspose.com/cells/net/).
 
 ## Resources
 

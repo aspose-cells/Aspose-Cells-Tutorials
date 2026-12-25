@@ -148,16 +148,20 @@ Redo att anta fler utmaningar? Implementera den här lösningen och se hur den f
 
 ## FAQ-sektion
 
-1. **Kan jag avskydda flera ark samtidigt?**
-   - Ja, loopa igenom `WorksheetCollection` för att komma åt och avskydda varje ark individuellt.
-2. **Vad händer om lösenordet är felaktigt?**
-   - Ett undantag kommer att utlösas; hantera detta scenario med lämplig felhanteringslogik.
-3. **Är det möjligt att skydda ett kalkylblad igen efter att skyddet har tagits bort?**
-   - Absolut! Använd `worksheet.protect("password")` att återansöka om skydd.
-4. **Kan jag använda Aspose.Cells utan att köpa en licens för kommersiella ändamål?**
-   - En tillfällig eller köpt licens krävs för kommersiell användning efter utvärderingsperioden.
-5. **Vilka är några vanliga integrationsutmaningar med Aspose.Cells?**
-   - Att hantera stora filer effektivt och säkerställa kompatibilitet mellan olika Excel-versioner kan vara utmanande men hanterbart med bästa praxis på plats.
+**Kan jag avskydda flera ark samtidigt?**  
+Ja, loopa igenom `WorksheetCollection` för att komma åt och avskydda varje ark individuellt.
+
+**Vad händer om lösenordet är felaktigt?**  
+Ett undantag kommer att utlösas; hantera detta scenario med lämplig felhanteringslogik.
+
+**Är det möjligt att skydda ett kalkylblad igen efter att skyddet har tagits bort?**  
+Absolut! Använd `worksheet.protect("password")` att återansöka om skydd.
+
+**Kan jag använda Aspose.Cells utan att köpa en licens för kommersiella ändamål?**  
+En tillfällig eller köpt licens krävs för kommersiell användning efter utvärderingsperioden.
+
+**Vilka är några vanliga integrationsutmaningar med Aspose.Cells?**  
+Att hantera stora filer effektivt och säkerställa kompatibilitet mellan olika Excel-versioner kan vara utmanande men hanterbart med bästa praxis på plats.
 
 ## Resurser
 - [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/java/)

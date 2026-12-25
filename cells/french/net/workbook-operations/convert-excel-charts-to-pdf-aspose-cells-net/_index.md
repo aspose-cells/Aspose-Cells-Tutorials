@@ -163,16 +163,20 @@ En suivant ce guide, vous avez appris à convertir des graphiques Excel en PDF a
 
 ## Section FAQ
 
-1. **Quelle est la meilleure façon de gérer des fichiers Excel volumineux ?**
-   - Utilisez des pratiques efficaces de gestion de la mémoire, telles que l’élimination appropriée des objets et l’optimisation de la logique de traitement des données.
-2. **Puis-je convertir plusieurs graphiques à la fois ?**
-   - Oui, parcourez tous les graphiques d'une feuille de calcul à l'aide de boucles et appliquez les `ToPdf` méthode individuellement.
-3. **Comment gérer les exceptions lors de la conversion ?**
-   - Implémentez des blocs try-catch pour gérer les erreurs potentielles telles que les problèmes d’accès aux fichiers ou les incompatibilités de format.
-4. **Aspose.Cells est-il compatible avec d’autres langages de programmation en plus de C# ?**
-   - Oui, il prend en charge plusieurs langues via ses bibliothèques .NET et Java.
-5. **Que faire si je rencontre des goulots d’étranglement en termes de performances ?**
-   - Profilez votre application pour identifier les sections lentes et les optimiser en mettant à jour la bibliothèque ou en ajustant l'utilisation des ressources.
+**Quelle est la meilleure façon de gérer des fichiers Excel volumineux ?**  
+Utilisez des pratiques efficaces de gestion de la mémoire, telles que l’élimination appropriée des objets et l’optimisation de la logique de traitement des données.
+
+**Puis-je convertir plusieurs graphiques à la fois ?**  
+Oui, parcourez tous les graphiques d'une feuille de calcul à l'aide de boucles et appliquez les `ToPdf` méthode individuellement.
+
+**Comment gérer les exceptions lors de la conversion ?**  
+Implémentez des blocs try-catch pour gérer les erreurs potentielles telles que les problèmes d’accès aux fichiers ou les incompatibilités de format.
+
+**Aspose.Cells est-il compatible avec d’autres langages de programmation en plus de C# ?**  
+Oui, il prend en charge plusieurs langues via ses bibliothèques .NET et Java.
+
+**Que faire si je rencontre des goulots d’étranglement en termes de performances ?**  
+Profilez votre application pour identifier les sections lentes et les optimiser en mettant à jour la bibliothèque ou en ajustant l'utilisation des ressources.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/cells/net/)

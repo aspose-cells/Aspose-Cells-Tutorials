@@ -114,16 +114,22 @@ Az optimális teljesítmény érdekében:
 Sikeresen megtanultad, hogyan használhatod az Aspose.Cells for .NET-et Excel dokumentumok TIFF képekké konvertálására, folyamatkövetéssel. Visszahívások használatával szabályozhatod, hogy mely oldalak jelenjenek meg, és valós időben nyerhetsz betekintést a konvertálási folyamatba.
 Készen állsz arra, hogy új készségeidet a gyakorlatban is alkalmazd? Kísérletezz különböző konfigurációkkal, és fedezd fel az Aspose.Cells további funkcióit. Jó kódolást!
 ## GYIK szekció
-1. **Mire használják az Aspose.Cells for .NET-et?**
-   - Ez egy olyan könyvtár, amelyet Excel-fájlok létrehozására, módosítására és megjelenítésére terveztek különféle formátumokban.
-2. **Hogyan kezelhetek nagyméretű Excel dokumentumokat az Aspose.Cells segítségével?**
-   - Optimalizálja a memóriahasználatot az oldalak szelektív renderelésével és a már nem szükséges objektumok eltávolításával.
-3. **Konvertálhatok TIFF-en kívül más formátumba is?**
-   - Igen, az Aspose.Cells több képtípust is támogat, beleértve a PNG, JPEG, BMP stb. fájlokat.
-4. **Milyen előnyei vannak a visszahívások használatának a dokumentumkonverzióban?**
-   - A visszahívások valós idejű felügyeletet és szabályozást biztosítanak a konvertált oldalak felett, növelve a teljesítményt és a rugalmasságot.
-5. **Hol kaphatok segítséget, ha problémákba ütközöm az Aspose.Cells használatával?**
-   - Látogassa meg a [Aspose fórum](https://forum.aspose.com/c/cells/9) támogatásért vagy tekintse meg átfogó [dokumentáció](https://reference.aspose.com/cells/net/).
+
+**Mire használják az Aspose.Cells for .NET-et?**  
+Ez egy olyan könyvtár, amelyet Excel-fájlok létrehozására, módosítására és megjelenítésére terveztek különféle formátumokban.
+
+**Hogyan kezelhetek nagyméretű Excel dokumentumokat az Aspose.Cells segítségével?**  
+Optimalizálja a memóriahasználatot az oldalak szelektív renderelésével és a már nem szükséges objektumok eltávolításával.
+
+**Konvertálhatok TIFF-en kívül más formátumba is?**  
+Igen, az Aspose.Cells több képtípust is támogat, beleértve a PNG, JPEG, BMP stb. fájlokat.
+
+**Milyen előnyei vannak a visszahívások használatának a dokumentumkonverzióban?**  
+A visszahívások valós idejű felügyeletet és szabályozást biztosítanak a konvertált oldalak felett, növelve a teljesítményt és a rugalmasságot.
+
+**Hol kaphatok segítséget, ha problémákba ütközöm az Aspose.Cells használatával?**  
+Látogassa meg a [Aspose fórum](https://forum.aspose.com/c/cells/9) támogatásért vagy tekintse meg átfogó [dokumentáció](https://reference.aspose.com/cells/net/).
+
 ## Erőforrás
 - **Dokumentáció**Részletes útmutatókat és API-referenciákat itt talál: [Aspose dokumentáció](https://reference.aspose.com/cells/net/)
 - **Letöltés**: Szerezd meg a legújabb verziót innen: [Kiadások](https://releases.aspose.com/cells/net/)

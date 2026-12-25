@@ -136,20 +136,21 @@ Wir haben untersucht, wie Sie mit Aspose.Cells für .NET Bilder zwischen Excel-A
 Bereit zum Ausprobieren? Implementieren Sie diese Lösung in Ihrem nächsten Projekt und erleben Sie, wie sie Ihren Workflow optimiert!
 
 ## FAQ-Bereich
-1. **Wie verarbeite ich mehrere Bilder gleichzeitig?**
-   - Iterieren Sie über die `Pictures` Sammlung eines Arbeitsblatts, um jedes Bild einzeln zu verwalten.
 
-2. **Was passiert, wenn mein Quellbild nicht gefunden wird?**
-   - Stellen Sie sicher, dass das angegebene Arbeitsblatt und der Index in Ihrer Arbeitsmappe vorhanden sind.
+**Wie verarbeite ich mehrere Bilder gleichzeitig?**  
+Iterieren Sie über die `Pictures` Sammlung eines Arbeitsblatts, um jedes Bild einzeln zu verwalten.
 
-3. **Kann diese Methode mit .NET Core-Projekten funktionieren?**
-   - Ja, Aspose.Cells für .NET unterstützt sowohl .NET Framework als auch .NET Core/5+.
+**Was passiert, wenn mein Quellbild nicht gefunden wird?**  
+Stellen Sie sicher, dass das angegebene Arbeitsblatt und der Index in Ihrer Arbeitsmappe vorhanden sind.
 
-4. **Ist es möglich, Bilder zu kopieren, ohne sie zu skalieren?**
-   - Satz `WidthScale` Und `HeightScale` Parameter auf 100 %, wenn die Bildgröße unverändert bleiben soll.
+**Kann diese Methode mit .NET Core-Projekten funktionieren?**  
+Ja, Aspose.Cells für .NET unterstützt sowohl .NET Framework als auch .NET Core/5+.
 
-5. **Wie integriere ich diese Funktionalität in andere Systeme?**
-   - Aspose.Cells kann zusammen mit APIs oder Datenbanken verwendet werden, um datengesteuerte Excel-Aufgaben zu automatisieren.
+**Ist es möglich, Bilder zu kopieren, ohne sie zu skalieren?**  
+Satz `WidthScale` Und `HeightScale` Parameter auf 100 %, wenn die Bildgröße unverändert bleiben soll.
+
+**Wie integriere ich diese Funktionalität in andere Systeme?**  
+Aspose.Cells kann zusammen mit APIs oder Datenbanken verwendet werden, um datengesteuerte Excel-Aufgaben zu automatisieren.
 
 ## Ressourcen
 - [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/)

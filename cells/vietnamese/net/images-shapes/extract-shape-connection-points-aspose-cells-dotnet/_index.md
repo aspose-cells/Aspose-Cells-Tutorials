@@ -94,16 +94,22 @@ Bạn đã học cách trích xuất các điểm kết nối hình dạng bằn
 - Thử nghiệm với các đối tượng vẽ khác và tính chất của chúng.
 - Khám phá khả năng tích hợp với hệ thống cơ sở dữ liệu để tự động hóa quy trình làm việc dựa trên dữ liệu.
 ## Phần Câu hỏi thường gặp
-1. **Điểm kết nối là gì?**
-   Điểm kết nối là vị trí cụ thể trên hình dạng được sử dụng để kết nối các đường hoặc mũi tên, rất quan trọng trong sơ đồ luồng và sơ đồ.
-2. **Làm sao tôi có thể xử lý nhiều hình dạng cùng một lúc?**
-   Lặp lại qua `Shapes` bộ sưu tập bảng tính của bạn để xử lý từng hình dạng riêng lẻ.
-3. **Aspose.Cells có miễn phí sử dụng không?**
-   Bạn có thể bắt đầu bằng bản dùng thử miễn phí, nhưng để sử dụng lâu dài, bạn sẽ cần phải có giấy phép.
-4. **Tôi có thể thao tác các phần tử Excel khác bằng Aspose.Cells không?**
-   Có, Aspose.Cells cung cấp nhiều chức năng mở rộng ngoài hình dạng, bao gồm ô, bảng tính và thao tác dữ liệu.
-5. **Tôi phải làm gì nếu gặp lỗi?**
-   Kiểm tra cú pháp và đảm bảo phiên bản thư viện của bạn được cập nhật. Tham khảo tài liệu hoặc diễn đàn của Aspose để biết các vấn đề cụ thể.
+
+**Điểm kết nối là gì?**  
+Điểm kết nối là vị trí cụ thể trên hình dạng được sử dụng để kết nối các đường hoặc mũi tên, rất quan trọng trong sơ đồ luồng và sơ đồ.
+
+**Làm sao tôi có thể xử lý nhiều hình dạng cùng một lúc?**  
+Lặp lại qua `Shapes` bộ sưu tập bảng tính của bạn để xử lý từng hình dạng riêng lẻ.
+
+**Aspose.Cells có miễn phí sử dụng không?**  
+Bạn có thể bắt đầu bằng bản dùng thử miễn phí, nhưng để sử dụng lâu dài, bạn sẽ cần phải có giấy phép.
+
+**Tôi có thể thao tác các phần tử Excel khác bằng Aspose.Cells không?**  
+Có, Aspose.Cells cung cấp nhiều chức năng mở rộng ngoài hình dạng, bao gồm ô, bảng tính và thao tác dữ liệu.
+
+**Tôi phải làm gì nếu gặp lỗi?**  
+Kiểm tra cú pháp và đảm bảo phiên bản thư viện của bạn được cập nhật. Tham khảo tài liệu hoặc diễn đàn của Aspose để biết các vấn đề cụ thể.
+
 ## Tài nguyên
 - [Tài liệu Aspose.Cells .NET](https://reference.aspose.com/cells/net/)
 - [Tải xuống Aspose.Cells .NET](https://releases.aspose.com/cells/net/)

@@ -153,16 +153,20 @@ Pronti a migliorare la sicurezza dei vostri documenti? Iniziate a implementarla 
 
 ## Sezione FAQ
 
-1. **A cosa serve Aspose.Cells per Java?**
-   - Aspose.Cells per Java è una libreria progettata per creare, modificare e convertire file Excel nelle applicazioni Java.
-2. **Come posso impostare la dipendenza Maven per Aspose.Cells?**
-   - Aggiungere il pertinente `<dependency>` ingresso al tuo `pom.xml` file come mostrato sopra.
-3. **Posso firmare più documenti contemporaneamente con XAdES?**
-   - Sebbene questo tutorial riguardi un singolo documento, è possibile estenderlo per elaborare in batch più file Excel utilizzando cicli e logiche simili.
-4. **Dove posso ottenere supporto per i problemi di Aspose.Cells?**
-   - Visita il [Forum di Aspose](https://forum.aspose.com/c/cells/9) per il supporto della comunità e delle autorità.
-5. **L'utilizzo di Aspose.Cells ha un costo?**
-   - È disponibile una prova gratuita, ma per un utilizzo a lungo termine è necessario acquistare una licenza o ottenerne una temporanea.
+**A cosa serve Aspose.Cells per Java?**  
+Aspose.Cells per Java è una libreria progettata per creare, modificare e convertire file Excel nelle applicazioni Java.
+
+**Come posso impostare la dipendenza Maven per Aspose.Cells?**  
+Aggiungere il pertinente `<dependency>` ingresso al tuo `pom.xml` file come mostrato sopra.
+
+**Posso firmare più documenti contemporaneamente con XAdES?**  
+Sebbene questo tutorial riguardi un singolo documento, è possibile estenderlo per elaborare in batch più file Excel utilizzando cicli e logiche simili.
+
+**Dove posso ottenere supporto per i problemi di Aspose.Cells?**  
+Visita il [Forum di Aspose](https://forum.aspose.com/c/cells/9) per il supporto della comunità e delle autorità.
+
+**L'utilizzo di Aspose.Cells ha un costo?**  
+È disponibile una prova gratuita, ma per un utilizzo a lungo termine è necessario acquistare una licenza o ottenerne una temporanea.
 
 ## Risorse
 - Documentazione: [Riferimento Java per Aspose.Cells](https://reference.aspose.com/cells/java/)

@@ -112,16 +112,21 @@ Genom att följa den här handledningen har du lärt dig hur du skapar och konfi
 **Försök att implementera dessa tekniker** dina projekt idag och frigör den fulla potentialen av att hantera stora datamängder med lätthet!
 
 ## FAQ-sektion
-1. **Hur hanterar jag minnesinställningar för flera kalkylblad?**
-   - Tillämpas `MEMORY_PREFERENCE` individuellt till varje arbetsblads cellsamling som visas ovan.
-2. **Vilken är bästa praxis för att hantera mycket stora kalkylblad?**
-   - Använd strömmande API:er och ange arbetsbokens minnesinställning för att optimera resursanvändningen.
-3. **Kan jag växla mellan olika minnesinställningar dynamiskt?**
-   - Ja, justera `MemorySetting` baserat på din applikations nuvarande databehandlingsbehov.
-4. **Vad händer om min applikation fortfarande har prestandaproblem?**
-   - Granska resursallokering, effektivisera dataoperationer och överväg att uppgradera din hårdvara för bättre prestanda.
-5. **Var kan jag hitta mer detaljerad dokumentation om Aspose.Cells funktioner?**
-   - Besök [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/java/) för omfattande guider och API-referenser.
+
+**Hur hanterar jag minnesinställningar för flera kalkylblad?**  
+Tillämpas `MEMORY_PREFERENCE` individuellt till varje arbetsblads cellsamling som visas ovan.
+
+**Vilken är bästa praxis för att hantera mycket stora kalkylblad?**  
+Använd strömmande API:er och ange arbetsbokens minnesinställning för att optimera resursanvändningen.
+
+**Kan jag växla mellan olika minnesinställningar dynamiskt?**  
+Ja, justera `MemorySetting` baserat på din applikations nuvarande databehandlingsbehov.
+
+**Vad händer om min applikation fortfarande har prestandaproblem?**  
+Granska resursallokering, effektivisera dataoperationer och överväg att uppgradera din hårdvara för bättre prestanda.
+
+**Var kan jag hitta mer detaljerad dokumentation om Aspose.Cells funktioner?**  
+Besök [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/java/) för omfattande guider och API-referenser.
 
 ## Resurser
 - **Dokumentation:** [Omfattande guide](https://reference.aspose.com/cells/java/)

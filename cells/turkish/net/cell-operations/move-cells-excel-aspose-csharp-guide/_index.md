@@ -164,20 +164,20 @@ Formül hesaplamaları, grafikler ve daha karmaşık veri işlemleri gibi Aspose
 
 ## SSS Bölümü
 
-1. **Aspose.Cells for .NET nedir?**
-   - Excel elektronik tablolarını programlı olarak yönetmek için güçlü bir kütüphane.
-   
-2. **Aspose.Cells'i diğer programlama dilleriyle birlikte kullanabilir miyim?**
-   - Evet, Java ve Python da dahil olmak üzere birçok dili destekliyor.
+**Aspose.Cells for .NET nedir?**  
+Excel elektronik tablolarını programlı olarak yönetmek için güçlü bir kütüphane.
 
-3. **Aspose.Cells'i kullanmanın bir maliyeti var mı?**
-   - Ücretsiz deneme sürümü mevcuttur. Sürekli kullanım için bir lisans satın almanız gerekir.
+**Aspose.Cells'i diğer programlama dilleriyle birlikte kullanabilir miyim?**  
+Evet, Java ve Python da dahil olmak üzere birçok dili destekliyor.
 
-4. **Büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**
-   - En iyi performans için Aspose.Cells tarafından sağlanan toplu işleme yöntemlerini kullanın.
+**Aspose.Cells'i kullanmanın bir maliyeti var mı?**  
+Ücretsiz deneme sürümü mevcuttur. Sürekli kullanım için bir lisans satın almanız gerekir.
 
-5. **Aspose.Cells bulut servisleriyle entegre edilebilir mi?**
-   - Evet, ölçeklenebilirliği ve erişilebilirliği artırmak için çeşitli bulut platformlarıyla birlikte kullanılabilir.
+**Büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**  
+En iyi performans için Aspose.Cells tarafından sağlanan toplu işleme yöntemlerini kullanın.
+
+**Aspose.Cells bulut servisleriyle entegre edilebilir mi?**  
+Evet, ölçeklenebilirliği ve erişilebilirliği artırmak için çeşitli bulut platformlarıyla birlikte kullanılabilir.
 
 ## Kaynaklar
 

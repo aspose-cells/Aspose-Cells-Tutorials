@@ -155,16 +155,21 @@ Questo tutorial ha illustrato come utilizzare Aspose.Cells per Java per formatta
 - Esplora le funzionalità aggiuntive di Aspose.Cells per personalizzare ulteriormente gli output.
 
 ## Sezione FAQ
-1. **Che cos'è Aspose.Cells per Java?** 
-   Una libreria che consente agli sviluppatori di gestire e convertire i file Excel all'interno delle applicazioni Java.
-2. **Come posso aggiungere altri stili alle mie celle?**
-   Utilizzare il `Style` classe per regolare le opzioni di formattazione come dimensione del carattere, colore di sfondo, bordi, ecc.
-3. **Posso applicare ID CSS diversi per ogni tabella in una cartella di lavoro?**
-   Sì, imposta ID CSS univoci utilizzando `setTableCssId` per singoli fogli o tabelle, secondo necessità.
-4. **Cosa succede se il mio progetto Java non utilizza Maven o Gradle?**
-   Scarica i file JAR direttamente da Aspose [pagina di download](https://releases.aspose.com/cells/java/) e includili nel percorso di compilazione del progetto.
-5. **Come posso gestire in modo efficiente file Excel di grandi dimensioni?**
-   Ottimizzare utilizzando flussi, elaborando i dati in blocchi o sfruttando l'elaborazione parallela ove possibile.
+
+**Che cos'è Aspose.Cells per Java?**  
+Una libreria che consente agli sviluppatori di gestire e convertire i file Excel all'interno delle applicazioni Java.
+
+**Come posso aggiungere altri stili alle mie celle?**  
+Utilizzare il `Style` classe per regolare le opzioni di formattazione come dimensione del carattere, colore di sfondo, bordi, ecc.
+
+**Posso applicare ID CSS diversi per ogni tabella in una cartella di lavoro?**  
+Sì, imposta ID CSS univoci utilizzando `setTableCssId` per singoli fogli o tabelle, secondo necessità.
+
+**Cosa succede se il mio progetto Java non utilizza Maven o Gradle?**  
+Scarica i file JAR direttamente da Aspose [pagina di download](https://releases.aspose.com/cells/java/) e includili nel percorso di compilazione del progetto.
+
+**Come posso gestire in modo efficiente file Excel di grandi dimensioni?**  
+Ottimizzare utilizzando flussi, elaborando i dati in blocchi o sfruttando l'elaborazione parallela ove possibile.
 
 ## Risorse
 - **Documentazione:** [Riferimento Java per Aspose.Cells](https://reference.aspose.com/cells/java/)

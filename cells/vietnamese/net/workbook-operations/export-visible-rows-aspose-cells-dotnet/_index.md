@@ -125,16 +125,20 @@ Bây giờ bạn đã hiểu rõ cách sử dụng Aspose.Cells cho .NET để t
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Cells dành cho .NET là gì?** 
-   Một thư viện mạnh mẽ để tạo, sửa đổi và chuyển đổi các tệp Excel theo chương trình trong các ứng dụng .NET.
-2. **Tôi có thể dùng thử Aspose.Cells không?**
-   Có, hãy tải xuống bản dùng thử miễn phí để kiểm tra các tính năng của Aspose.Cells [đây](https://releases.aspose.com/cells/net/).
-3. **Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả bằng Aspose.Cells?**
-   Sử dụng các phạm vi cụ thể để xuất dữ liệu và quản lý bộ nhớ bằng cách sắp xếp các đối tượng một cách hợp lý.
-4. **Có thể chỉ xuất những hàng hiển thị từ một bảng tính Excel không?**
-   Hoàn toàn, sử dụng `ExportTableOptions` bạn có thể thiết lập `PlotVisibleRows` đến đúng.
-5. **Tôi có thể nhận hỗ trợ ở đâu nếu gặp sự cố với Aspose.Cells cho .NET?**
-   Ghé thăm [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9) để được cộng đồng và chính quyền hỗ trợ.
+**Aspose.Cells dành cho .NET là gì?**  
+Một thư viện mạnh mẽ để tạo, sửa đổi và chuyển đổi các tệp Excel theo chương trình trong các ứng dụng .NET.
+
+**Tôi có thể dùng thử Aspose.Cells không?**  
+Có, hãy tải xuống bản dùng thử miễn phí để kiểm tra các tính năng của Aspose.Cells [đây](https://releases.aspose.com/cells/net/).
+
+**Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả bằng Aspose.Cells?**  
+Sử dụng các phạm vi cụ thể để xuất dữ liệu và quản lý bộ nhớ bằng cách sắp xếp các đối tượng một cách hợp lý.
+
+**Có thể chỉ xuất những hàng hiển thị từ một bảng tính Excel không?**  
+Hoàn toàn, sử dụng `ExportTableOptions` bạn có thể thiết lập `PlotVisibleRows` đến đúng.
+
+**Tôi có thể nhận hỗ trợ ở đâu nếu gặp sự cố với Aspose.Cells cho .NET?**  
+Ghé thăm [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9) để được cộng đồng và chính quyền hỗ trợ.
 
 ## Tài nguyên
 

@@ -158,20 +158,20 @@ Workbook workbook = new Workbook("path/to/excel/file.xlsx");
 
 ## 常见问题解答部分
 
-1. **我可以在没有 Java 的情况下使用 Aspose.Cells 吗？**
-   - 不，本指南专门针对使用 Aspose.Cells for Java 的 Java 实现。
+**我可以在没有 Java 的情况下使用 Aspose.Cells 吗？**  
+不，本指南专门针对使用 Aspose.Cells for Java 的 Java 实现。
 
-2. **如何在 Maven 中更新我的 Aspose.Cells 库版本？**
-   - 更新 `<version>` 在你的标签中 `pom.xml` 具有所需版本号的文件。
+**如何在 Maven 中更新我的 Aspose.Cells 库版本？**  
+更新 `<version>` 在你的标签中 `pom.xml` 具有所需版本号的文件。
 
-3. **导出 PDF 时有哪些常见问题？**
-   - 确保在保存之前计算所有数据，并检查所有设置是否符合您的导出需求。
+**导出 PDF 时有哪些常见问题？**  
+确保在保存之前计算所有数据，并检查所有设置是否符合您的导出需求。
 
-4. **每个工作簿中我可以自定义的数据透视表数量是否有限制？**
-   - 没有明显的限制，但可以有效管理资源以获得最佳性能。
+**每个工作簿中我可以自定义的数据透视表数量是否有限制？**  
+没有明显的限制，但可以有效管理资源以获得最佳性能。
 
-5. **如何解决标签定制错误？**
-   - 仔细检查方法覆盖 `GlobalizationSettings` 扩展并确保它们符合 Aspose.Cells 的预期格式。
+**如何解决标签定制错误？**  
+仔细检查方法覆盖 `GlobalizationSettings` 扩展并确保它们符合 Aspose.Cells 的预期格式。
 
 ## 资源
 - [Aspose.Cells文档](https://reference.aspose.com/cells/java/)

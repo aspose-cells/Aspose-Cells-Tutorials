@@ -126,16 +126,22 @@ Beachten Sie beim Umgang mit großen Datensätzen die folgenden Tipps:
 Sie beherrschen nun den Export von Excel-Tabellen als Bilder mit Aspose.Cells für Java. So können Sie komplexe Tabellen in optisch ansprechende Bilder umwandeln, die sich für Präsentationen oder Berichte eignen. Entdecken Sie weitere Funktionen von Aspose.Cells und integrieren Sie es in andere Systeme für erweiterte Datenverwaltungsfunktionen.
 Sind Sie bereit, diese Lösungen in Ihren Projekten zu implementieren? Probieren Sie die bereitgestellten Code-Snippets aus und entdecken Sie weitere Dokumentation unter [Asposes Dokumentationsseite](https://reference.aspose.com/cells/java/).
 ## FAQ-Bereich
-1. **Wie ändere ich das Bildformat von JPEG in PNG?**
-   - Ändern `setImageType(ImageType.PNG);` in der Bildoptionenkonfiguration.
-2. **Kann ich mehrere Arbeitsblätter in separate Bilder exportieren?**
-   - Ja, durch jedes Arbeitsblatt schleifen mit `getWorksheets().toArray()` und rendern Sie sie einzeln.
-3. **Was ist, wenn meine exportierten Bilder eine schlechte Qualität haben?**
-   - Erhöhen Sie die Auflösungseinstellungen für eine bessere Klarheit.
-4. **Wie verarbeite ich große Excel-Dateien effizient mit Aspose.Cells?**
-   - Erwägen Sie, Blätter einzeln zu laden oder Streaming-Funktionen zu verwenden, um die Speichernutzung zu verwalten.
-5. **Kann dieser Prozess in Batch-Skripten automatisiert werden?**
-   - Ja, binden Sie Ihren Java-Code zu Automatisierungszwecken in Shell- oder Batch-Skripte ein.
+
+**Wie ändere ich das Bildformat von JPEG in PNG?**  
+Ändern `setImageType(ImageType.PNG);` in der Bildoptionenkonfiguration.
+
+**Kann ich mehrere Arbeitsblätter in separate Bilder exportieren?**  
+Ja, durch jedes Arbeitsblatt schleifen mit `getWorksheets().toArray()` und rendern Sie sie einzeln.
+
+**Was ist, wenn meine exportierten Bilder eine schlechte Qualität haben?**  
+Erhöhen Sie die Auflösungseinstellungen für eine bessere Klarheit.
+
+**Wie verarbeite ich große Excel-Dateien effizient mit Aspose.Cells?**  
+Erwägen Sie, Blätter einzeln zu laden oder Streaming-Funktionen zu verwenden, um die Speichernutzung zu verwalten.
+
+**Kann dieser Prozess in Batch-Skripten automatisiert werden?**  
+Ja, binden Sie Ihren Java-Code zu Automatisierungszwecken in Shell- oder Batch-Skripte ein.
+
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/cells/java/)
 - [Laden Sie Aspose.Cells herunter](https://releases.aspose.com/cells/java/)

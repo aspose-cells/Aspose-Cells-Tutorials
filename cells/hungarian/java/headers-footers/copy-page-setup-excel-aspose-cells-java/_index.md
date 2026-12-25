@@ -150,20 +150,21 @@ Következő lépésként érdemes lehet az Aspose.Cells egyéb funkcióit is fel
 **Próbáld ki:** Alkalmazd ezt a megoldást a következő projektedben, és tapasztald meg az előnyeit első kézből!
 
 ## GYIK szekció (H2)
-1. **Mi az Aspose.Cells?**
-   - Az Aspose.Cells for Java egy olyan könyvtár, amely lehetővé teszi az Excel fájlok programozott kezelését anélkül, hogy telepíteni kellene a Microsoft Office-t.
 
-2. **Másolhatok oldalbeállításokat munkafüzetek között?**
-   - Igen, hasonló módszerek használhatók a beállítások különböző munkafüzet-példányok közötti átvitelére.
+**Mi az Aspose.Cells?**  
+Az Aspose.Cells for Java egy olyan könyvtár, amely lehetővé teszi az Excel fájlok programozott kezelését anélkül, hogy telepíteni kellene a Microsoft Office-t.
 
-3. **Ez a funkció más programozási nyelvekben is elérhető?**
-   - Az Aspose.Cells hasonló funkciókat kínál a .NET, a C++ és más nyelveken.
+**Másolhatok oldalbeállításokat munkafüzetek között?**  
+Igen, hasonló módszerek használhatók a beállítások különböző munkafüzet-példányok közötti átvitelére.
 
-4. **Milyen rendszerkövetelmények vannak az Aspose.Cells Java használatához?**
-   - JDK 8 vagy újabb verziót igényel; nincsenek specifikus operációs rendszerfüggőségek, mivel bármilyen, Java-t támogató platformon fut.
+**Ez a funkció más programozási nyelvekben is elérhető?**  
+Az Aspose.Cells hasonló funkciókat kínál a .NET, a C++ és más nyelveken.
 
-5. **Hogyan kezeljem a hibákat az oldalbeállítás másolása során?**
-   - A kulcsfontosságú műveletek körüli kivételkezelés megvalósítása a potenciális problémák szabályos kezelése érdekében.
+**Milyen rendszerkövetelmények vannak az Aspose.Cells Java használatához?**  
+JDK 8 vagy újabb verziót igényel; nincsenek specifikus operációs rendszerfüggőségek, mivel bármilyen, Java-t támogató platformon fut.
+
+**Hogyan kezeljem a hibákat az oldalbeállítás másolása során?**  
+A kulcsfontosságú műveletek körüli kivételkezelés megvalósítása a potenciális problémák szabályos kezelése érdekében.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Cells Java referencia](https://reference.aspose.com/cells/java/)

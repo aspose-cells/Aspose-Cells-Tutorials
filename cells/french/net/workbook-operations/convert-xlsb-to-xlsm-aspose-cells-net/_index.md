@@ -135,16 +135,20 @@ Pour des conseils plus approfondis, visitez notre [Documentation d'Aspose.Cells]
 
 ## Section FAQ
 
-1. **Quelle est la différence entre XLSB et XLSM ?**
-   - XLSB est un format binaire optimisé pour la taille ; XLSM prend en charge les macros pour l'automatisation.
-2. **Aspose.Cells gère-t-il efficacement les fichiers volumineux ?**
-   - Oui, il gère de grands classeurs avec des fonctionnalités d’optimisation des performances.
-3. **Une licence payante est-elle nécessaire pour toutes les fonctionnalités d'Aspose.Cells ?**
-   - Les fonctionnalités avancées nécessitent une licence valide, bien que la bibliothèque puisse être utilisée en mode d'essai.
-4. **Comment Aspose.Cells garantit-il l'intégrité des données lors de la conversion ?**
-   - Il conserve le formatage et la structure d'origine pour garantir une haute fidélité entre les formats.
-5. **Quels sont les problèmes courants lors de la conversion de formats de fichiers avec Aspose.Cells ?**
-   - Les problèmes tels que les paramètres de chemin incorrects ou les erreurs de gestion de la mémoire peuvent être atténués en suivant les meilleures pratiques décrites ici.
+**Quelle est la différence entre XLSB et XLSM ?**  
+XLSB est un format binaire optimisé pour la taille ; XLSM prend en charge les macros pour l'automatisation.
+
+**Aspose.Cells gère-t-il efficacement les fichiers volumineux ?**  
+Oui, il gère de grands classeurs avec des fonctionnalités d’optimisation des performances.
+
+**Une licence payante est-elle nécessaire pour toutes les fonctionnalités d'Aspose.Cells ?**  
+Les fonctionnalités avancées nécessitent une licence valide, bien que la bibliothèque puisse être utilisée en mode d'essai.
+
+**Comment Aspose.Cells garantit-il l'intégrité des données lors de la conversion ?**  
+Il conserve le formatage et la structure d'origine pour garantir une haute fidélité entre les formats.
+
+**Quels sont les problèmes courants lors de la conversion de formats de fichiers avec Aspose.Cells ?**  
+Les problèmes tels que les paramètres de chemin incorrects ou les erreurs de gestion de la mémoire peuvent être atténués en suivant les meilleures pratiques décrites ici.
 
 ## Ressources
 - [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/)

@@ -161,16 +161,21 @@ Kolejne kroki mogą obejmować eksplorację bardziej zaawansowanych funkcjonalno
 Wypróbuj rozwiązanie już dziś i zobacz, jak odmieni ono Twoje metody zarządzania dokumentami!
 
 ## Sekcja FAQ
-1. **Czy mogę użyć innego stylu tekstu dla mojego znaku wodnego?**
-   - Tak, dostosuj styl, rozmiar i efekt czcionki za pomocą `MsoPresetTextEffect`.
-2. **Jak mogę mieć pewność, że znak wodny będzie widoczny na wszystkich arkuszach?**
-   - Dodaj znak wodny do każdego arkusza osobno lub skopiuj go do wszystkich arkuszy.
-3. **Czy można zmienić kolor gradientu w znaku wodnym?**
-   - Oczywiście! Użyj różnych kolorów z `setOneColorGradient` dla uzyskania różnych efektów.
-4. **Co zrobić, jeśli podczas przetwarzania dużych plików wystąpią problemy z wydajnością?**
-   - Rozważ optymalizację rozmiaru skoroszytu i zapoznaj się z możliwością asynchronicznej obsługi zadań.
-5. **Czy Aspose.Cells obsługuje zaszyfrowane pliki Excel?**
-   - Tak, obsługuje otwieranie i modyfikowanie chronionych skoroszytów przy użyciu odpowiednich licencji.
+
+**Czy mogę użyć innego stylu tekstu dla mojego znaku wodnego?**  
+Tak, dostosuj styl, rozmiar i efekt czcionki za pomocą `MsoPresetTextEffect`.
+
+**Jak mogę mieć pewność, że znak wodny będzie widoczny na wszystkich arkuszach?**  
+Dodaj znak wodny do każdego arkusza osobno lub skopiuj go do wszystkich arkuszy.
+
+**Czy można zmienić kolor gradientu w znaku wodnym?**  
+Oczywiście! Użyj różnych kolorów z `setOneColorGradient` dla uzyskania różnych efektów.
+
+**Co zrobić, jeśli podczas przetwarzania dużych plików wystąpią problemy z wydajnością?**  
+Rozważ optymalizację rozmiaru skoroszytu i zapoznaj się z możliwością asynchronicznej obsługi zadań.
+
+**Czy Aspose.Cells obsługuje zaszyfrowane pliki Excel?**  
+Tak, obsługuje otwieranie i modyfikowanie chronionych skoroszytów przy użyciu odpowiednich licencji.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells dla Java](https://reference.aspose.com/cells/java/)

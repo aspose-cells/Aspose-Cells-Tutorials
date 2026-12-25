@@ -142,20 +142,20 @@ In diesem Handbuch haben Sie gelernt, wie Sie **Aspose.Cells für .NET** um best
 
 ## FAQ-Bereich
 
-1. **Wie stelle ich sicher, dass nur bestimmte Blätter geladen werden?** 
-   Verwenden Sie eine benutzerdefinierte `LoadFilter` um anhand ihres Namens oder anderer Kriterien festzulegen, welche Blätter verarbeitet werden sollen.
+**Wie stelle ich sicher, dass nur bestimmte Blätter geladen werden?**  
+Verwenden Sie eine benutzerdefinierte `LoadFilter` um anhand ihres Namens oder anderer Kriterien festzulegen, welche Blätter verarbeitet werden sollen.
 
-2. **Kann ich mit Aspose.Cells mehrere bestimmte Blätter laden?**
-   Ja, ändern Sie die `StartSheet` Methode in Ihrem benutzerdefinierten Filter, um zusätzliche Bedingungen zum Laden mehrerer Blätter einzuschließen.
+**Kann ich mit Aspose.Cells mehrere bestimmte Blätter laden?**  
+Ja, ändern Sie die `StartSheet` Methode in Ihrem benutzerdefinierten Filter, um zusätzliche Bedingungen zum Laden mehrerer Blätter einzuschließen.
 
-3. **Was passiert, wenn ein Blatt nicht vorhanden ist, wenn es im LoadFilter angegeben ist?**
-   Die Arbeitsmappe wird zwar trotzdem erfolgreich geladen, das nicht vorhandene Blatt wird jedoch nicht in die Verarbeitung einbezogen.
+**Was passiert, wenn ein Blatt nicht vorhanden ist, wenn es im LoadFilter angegeben ist?**  
+Die Arbeitsmappe wird zwar trotzdem erfolgreich geladen, das nicht vorhandene Blatt wird jedoch nicht in die Verarbeitung einbezogen.
 
-4. **Ist es möglich, Daten aus bestimmten Bereichen innerhalb eines Arbeitsblatts zu laden?**
-   Ja, Sie können Ihre `LoadFilter` Logik zum Festlegen von Ladeoptionen für bestimmte Zellbereiche.
+**Ist es möglich, Daten aus bestimmten Bereichen innerhalb eines Arbeitsblatts zu laden?**  
+Ja, Sie können Ihre `LoadFilter` Logik zum Festlegen von Ladeoptionen für bestimmte Zellbereiche.
 
-5. **Wie handhabe ich die Lizenzierung mit Aspose.Cells?**
-   Erhalten Sie eine kostenlose Testlizenz oder kaufen Sie eine über die [Aspose-Website](https://purchase.aspose.com/buy) um Bewertungsbeschränkungen aufzuheben.
+**Wie handhabe ich die Lizenzierung mit Aspose.Cells?**  
+Erhalten Sie eine kostenlose Testlizenz oder kaufen Sie eine über die [Aspose-Website](https://purchase.aspose.com/buy) um Bewertungsbeschränkungen aufzuheben.
 
 ## Ressourcen
 

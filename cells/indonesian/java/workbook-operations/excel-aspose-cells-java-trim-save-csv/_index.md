@@ -129,16 +129,21 @@ Kami telah mempelajari cara memanfaatkan fitur-fitur canggih Aspose.Cells untuk 
 Untuk penjelajahan lebih jauh, pertimbangkan untuk mendalami fungsionalitas lebih lanjut yang ditawarkan oleh Aspose.Cells.
 
 ## GYIK szekció
-1. **Apa persyaratan sistem untuk menggunakan Aspose.Cells di Java?**
-   - JDK 8 atau lebih tinggi dan IDE modern seperti IntelliJ IDEA atau Eclipse.
-2. **Bagaimana saya bisa mendapatkan uji coba gratis Aspose.Cells untuk Java?**
-   - Unduh langsung dari [Az Aspose kiadási oldala](https://releases.aspose.com/cells/java/).
-3. **Az Aspose.Cells hatékonyan tudja kezelni a nagy Excel fájlokat?**
-   - Ya, tetapi memantau penggunaan memori dan mengoptimalkan jalur kode sangatlah penting.
-4. **Format apa yang dapat saya ubah dari Excel menggunakan Aspose.Cells?**
-   - Selain CSV, Anda dapat menyimpan sebagai XLSX, PDF, HTML, dan banyak lagi.
-5. **Bagaimana cara mengatasi baris dan kolom kosong saat menyimpan ke CSV?**
-   - Használat `TxtSaveOptions` -vel `setTrimLeadingBlankRowAndColumn(true)` untuk pilihan pemangkasan.
+
+**Apa persyaratan sistem untuk menggunakan Aspose.Cells di Java?**  
+JDK 8 atau lebih tinggi dan IDE modern seperti IntelliJ IDEA atau Eclipse.
+
+**Bagaimana saya bisa mendapatkan uji coba gratis Aspose.Cells untuk Java?**  
+Unduh langsung dari [Az Aspose kiadási oldala](https://releases.aspose.com/cells/java/).
+
+**Az Aspose.Cells hatékonyan tudja kezelni a nagy Excel fájlokat?**  
+Ya, tetapi memantau penggunaan memori dan mengoptimalkan jalur kode sangatlah penting.
+
+**Format apa yang dapat saya ubah dari Excel menggunakan Aspose.Cells?**  
+Selain CSV, Anda dapat menyimpan sebagai XLSX, PDF, HTML, dan banyak lagi.
+
+**Bagaimana cara mengatasi baris dan kolom kosong saat menyimpan ke CSV?**  
+Használat `TxtSaveOptions` -vel `setTrimLeadingBlankRowAndColumn(true)` untuk pilihan pemangkasan.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/java/)

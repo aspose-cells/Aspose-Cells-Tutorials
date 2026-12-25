@@ -218,20 +218,20 @@ Dengan menguasai Aspose.Cells untuk Java, Anda telah membuka kemampuan hebat dal
 
 ## GYIK szekció
 
-1. **Bagaimana saya dapat menangani file Excel berukuran besar secara efisien?**
-   - Gunakan teknik manajemen memori Java dan pertimbangkan untuk membagi tugas menjadi bagian yang lebih kecil jika perlu.
+**Bagaimana saya dapat menangani file Excel berukuran besar secara efisien?**  
+Gunakan teknik manajemen memori Java dan pertimbangkan untuk membagi tugas menjadi bagian yang lebih kecil jika perlu.
 
-2. **Bisakah Aspose.Cells menangani rumus rumit selama konversi ke PDF?**
-   - Ya, perhitungan rumus tetap dipertahankan dalam PDF yang dihasilkan.
+**Bisakah Aspose.Cells menangani rumus rumit selama konversi ke PDF?**  
+Ya, perhitungan rumus tetap dipertahankan dalam PDF yang dihasilkan.
 
-3. **Apa saja masalah umum saat mengganti teks di header/footer?**
-   - Pastikan pembatas dalam tag dan penggantian tidak bertentangan dengan konten sebenarnya.
+**Apa saja masalah umum saat mengganti teks di header/footer?**  
+Pastikan pembatas dalam tag dan penggantian tidak bertentangan dengan konten sebenarnya.
 
-4. **Apakah ada cara untuk mengotomatiskan pembuatan file Excel dari awal menggunakan Aspose.Cells?**
-   - Tentu saja, Anda dapat secara terprogram membuat buku kerja baru dan mengisinya dengan data.
+**Apakah ada cara untuk mengotomatiskan pembuatan file Excel dari awal menggunakan Aspose.Cells?**  
+Tentu saja, Anda dapat secara terprogram membuat buku kerja baru dan mengisinya dengan data.
 
-5. **Bagaimana cara memecahkan masalah kesalahan selama konversi PDF?**
-   - Periksa adanya ketidaksesuaian dalam jalur file atau izin dan pastikan semua dependensi dikonfigurasi dengan benar.
+**Bagaimana cara memecahkan masalah kesalahan selama konversi PDF?**  
+Periksa adanya ketidaksesuaian dalam jalur file atau izin dan pastikan semua dependensi dikonfigurasi dengan benar.
 
 ## Erőforrás
 

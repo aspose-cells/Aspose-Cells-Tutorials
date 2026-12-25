@@ -137,16 +137,21 @@ In dieser Anleitung haben Sie gelernt, wie Sie mit Aspose.Cells benutzerdefinier
 **Nächste Schritte**Experimentieren Sie mit anderen in Aspose.Cells verfügbaren Formatierungsoptionen, wie z. B. bedingter Formatierung oder Diagrammverbesserungen.
 
 ## FAQ-Bereich
-1. **Wie erhalte ich eine temporäre Lizenz für Aspose.Cells?**
-   - Bewerben Sie sich bei der [Seite „Temporäre Lizenz“](https://purchase.aspose.com/temporary-license/).
-2. **Welche Formate werden für benutzerdefinierte Zahlenstile in Aspose.Cells unterstützt?**
-   - Datum, Prozentsatz, Währung und mehr mithilfe von Zeichenfolgen im Standardformat von Excel.
-3. **Kann ich Aspose.Cells mit anderen .NET-Sprachen wie VB.NET verwenden?**
-   - Ja, die Bibliothek ist mit allen von .NET unterstützten Sprachen kompatibel.
-4. **Was soll ich tun, wenn meine formatierten Zahlen nicht richtig angezeigt werden?**
-   - Überprüfen Sie Ihre benutzerdefinierte Zahlenformatzeichenfolge noch einmal auf Tipp- oder Syntaxfehler.
-5. **Wo finde ich weitere Beispiele zur Verwendung von Aspose.Cells?**
-   - Ausführliche Dokumentation und Beispielcodes finden Sie unter [Aspose-Dokumentation](https://reference.aspose.com/cells/net/).
+
+**Wie erhalte ich eine temporäre Lizenz für Aspose.Cells?**  
+Bewerben Sie sich bei der [Seite „Temporäre Lizenz“](https://purchase.aspose.com/temporary-license/).
+
+**Welche Formate werden für benutzerdefinierte Zahlenstile in Aspose.Cells unterstützt?**  
+Datum, Prozentsatz, Währung und mehr mithilfe von Zeichenfolgen im Standardformat von Excel.
+
+**Kann ich Aspose.Cells mit anderen .NET-Sprachen wie VB.NET verwenden?**  
+Ja, die Bibliothek ist mit allen von .NET unterstützten Sprachen kompatibel.
+
+**Was soll ich tun, wenn meine formatierten Zahlen nicht richtig angezeigt werden?**  
+Überprüfen Sie Ihre benutzerdefinierte Zahlenformatzeichenfolge noch einmal auf Tipp- oder Syntaxfehler.
+
+**Wo finde ich weitere Beispiele zur Verwendung von Aspose.Cells?**  
+Ausführliche Dokumentation und Beispielcodes finden Sie unter [Aspose-Dokumentation](https://reference.aspose.com/cells/net/).
 
 ## Ressourcen
 - [Aspose.Cells für .NET-Dokumentation](https://reference.aspose.com/cells/net/)

@@ -173,16 +173,21 @@ Trong hướng dẫn này, bạn đã học cách chuyển đổi nội dung HTM
 **Sẵn sàng thực hiện bước tiếp theo chưa?** Áp dụng những kỹ thuật này vào dự án của bạn ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để duy trì độ chính xác của số khi chuyển đổi HTML sang Excel?**
-   - Sử dụng `HtmlLoadOptions` với `KeepPrecision = true`.
-2. **Aspose.Cells có thể xử lý các tệp HTML lớn một cách hiệu quả không?**
-   - Có, nó được tối ưu hóa về hiệu suất và có thể xử lý các tập dữ liệu lớn.
-3. **Tôi có cần giấy phép để sử dụng đầy đủ chức năng không?**
-   - Giấy phép tạm thời hoặc đã mua sẽ mở khóa tất cả các tính năng mà không có giới hạn.
-4. **Giải pháp này có tương thích với các dự án .NET Core không?**
-   - Hoàn toàn đúng, Aspose.Cells hỗ trợ cả .NET Framework và .NET Core.
-5. **Một số vấn đề thường gặp trong quá trình chuyển đổi là gì?**
-   - Đảm bảo HTML của bạn được định dạng tốt; nếu không, hãy cân nhắc xử lý trước khi chuyển đổi.
+
+**Làm thế nào để duy trì độ chính xác của số khi chuyển đổi HTML sang Excel?**  
+Sử dụng `HtmlLoadOptions` với `KeepPrecision = true`.
+
+**Aspose.Cells có thể xử lý các tệp HTML lớn một cách hiệu quả không?**  
+Có, nó được tối ưu hóa về hiệu suất và có thể xử lý các tập dữ liệu lớn.
+
+**Tôi có cần giấy phép để sử dụng đầy đủ chức năng không?**  
+Giấy phép tạm thời hoặc đã mua sẽ mở khóa tất cả các tính năng mà không có giới hạn.
+
+**Giải pháp này có tương thích với các dự án .NET Core không?**  
+Hoàn toàn đúng, Aspose.Cells hỗ trợ cả .NET Framework và .NET Core.
+
+**Một số vấn đề thường gặp trong quá trình chuyển đổi là gì?**  
+Đảm bảo HTML của bạn được định dạng tốt; nếu không, hãy cân nhắc xử lý trước khi chuyển đổi.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/)

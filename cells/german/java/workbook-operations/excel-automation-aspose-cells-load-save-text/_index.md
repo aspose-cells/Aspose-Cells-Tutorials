@@ -218,20 +218,20 @@ Mit Aspose.Cells für Java erschließen Sie sich leistungsstarke Funktionen für
 
 ## FAQ-Bereich
 
-1. **Wie kann ich große Excel-Dateien effizient verarbeiten?**
-   - Verwenden Sie Java-Speicherverwaltungstechniken und erwägen Sie bei Bedarf die Aufteilung von Aufgaben in kleinere Teile.
+**Wie kann ich große Excel-Dateien effizient verarbeiten?**  
+Verwenden Sie Java-Speicherverwaltungstechniken und erwägen Sie bei Bedarf die Aufteilung von Aufgaben in kleinere Teile.
 
-2. **Kann Aspose.Cells bei der Konvertierung in PDF komplexe Formeln verarbeiten?**
-   - Ja, die Formelberechnungen bleiben im resultierenden PDF erhalten.
+**Kann Aspose.Cells bei der Konvertierung in PDF komplexe Formeln verarbeiten?**  
+Ja, die Formelberechnungen bleiben im resultierenden PDF erhalten.
 
-3. **Welche Probleme treten häufig beim Ersetzen von Text in Kopf-/Fußzeilen auf?**
-   - Stellen Sie sicher, dass Trennzeichen in Tags und Ersetzungen nicht mit dem eigentlichen Inhalt in Konflikt geraten.
+**Welche Probleme treten häufig beim Ersetzen von Text in Kopf-/Fußzeilen auf?**  
+Stellen Sie sicher, dass Trennzeichen in Tags und Ersetzungen nicht mit dem eigentlichen Inhalt in Konflikt geraten.
 
-4. **Gibt es eine Möglichkeit, die Erstellung von Excel-Dateien mit Aspose.Cells von Grund auf zu automatisieren?**
-   - Natürlich können Sie programmgesteuert neue Arbeitsmappen erstellen und diese mit Daten füllen.
+**Gibt es eine Möglichkeit, die Erstellung von Excel-Dateien mit Aspose.Cells von Grund auf zu automatisieren?**  
+Natürlich können Sie programmgesteuert neue Arbeitsmappen erstellen und diese mit Daten füllen.
 
-5. **Wie behebe ich Fehler während der PDF-Konvertierung?**
-   - Überprüfen Sie, ob es Unstimmigkeiten bei den Dateipfaden oder Berechtigungen gibt, und stellen Sie sicher, dass alle Abhängigkeiten richtig konfiguriert sind.
+**Wie behebe ich Fehler während der PDF-Konvertierung?**  
+Überprüfen Sie, ob es Unstimmigkeiten bei den Dateipfaden oder Berechtigungen gibt, und stellen Sie sicher, dass alle Abhängigkeiten richtig konfiguriert sind.
 
 ## Ressourcen
 

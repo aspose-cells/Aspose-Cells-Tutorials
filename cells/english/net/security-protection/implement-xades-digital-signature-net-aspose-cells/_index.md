@@ -165,20 +165,20 @@ Ready to get started? Apply these steps to secure your Excel documents today!
 
 ## FAQ Section
 
-1. **What is XAdES in digital signatures?**
-   - XAdES (XML Advanced Electronic Signatures) is an open standard for electronic signatures providing enhanced security features, including time-stamping and signer identification.
+**What is XAdES in digital signatures?**  
+XAdES (XML Advanced Electronic Signatures) is an open standard for electronic signatures providing enhanced security features, including time-stamping and signer identification.
 
-2. **How do I obtain a PFX certificate file?**
-   - You can generate or purchase one from a trusted Certificate Authority (CA).
+**How do I obtain a PFX certificate file?**  
+You can generate or purchase one from a trusted Certificate Authority (CA).
 
-3. **Can I use Aspose.Cells for .NET on Linux?**
-   - Yes, as long as your environment supports .NET Core/5+.
+**Can I use Aspose.Cells for .NET on Linux?**  
+Yes, as long as your environment supports .NET Core/5+.
 
-4. **What are the benefits of using digital signatures in Excel files?**
-   - They ensure data integrity, authenticate signers, and provide non-repudiation.
+**What are the benefits of using digital signatures in Excel files?**  
+They ensure data integrity, authenticate signers, and provide non-repudiation.
 
-5. **Is it possible to remove a digital signature from an Excel file?**
-   - Once applied, removing a signature without altering file contents is challenging; consider re-signing with updated content if needed.
+**Is it possible to remove a digital signature from an Excel file?**  
+Once applied, removing a signature without altering file contents is challenging; consider re-signing with updated content if needed.
 
 ## Resources
 

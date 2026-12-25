@@ -140,20 +140,20 @@ Farklı birleştirme işlevlerini deneyerek veya hücre aralıklarını özel ih
 
 ## SSS Bölümü
 
-1. **Aspose.Cells for .NET'i nasıl kurarım?** 
-   Kurulum bölümünde gösterildiği gibi .NET CLI veya Paket Yöneticisini kullanın.
+**Aspose.Cells for .NET'i nasıl kurarım?**  
+Kurulum bölümünde gösterildiği gibi .NET CLI veya Paket Yöneticisini kullanın.
 
-2. **Birden fazla sütuna aynı anda ara toplam uygulayabilir miyim?**
-   Evet, ek sütun dizinlerini belirtin `Subtotal` metodun dizi parametresi.
+**Birden fazla sütuna aynı anda ara toplam uygulayabilir miyim?**  
+Evet, ek sütun dizinlerini belirtin `Subtotal` metodun dizi parametresi.
 
-3. **Ara toplam hesaplamalarım yanlışsa ne olur?**
-   Hücre aralığınızı ve konsolidasyon işlevi ayarlarınızı doğruluk açısından iki kez kontrol edin.
+**Ara toplam hesaplamalarım yanlışsa ne olur?**  
+Hücre aralığınızı ve konsolidasyon işlevi ayarlarınızı doğruluk açısından iki kez kontrol edin.
 
-4. **Geçici ehliyet nasıl alınır?**
-   Ziyaret etmek [Aspose'nin geçici lisans sayfası](https://purchase.aspose.com/temporary-license/) Birini talep etmek.
+**Geçici ehliyet nasıl alınır?**  
+Ziyaret etmek [Aspose'nin geçici lisans sayfası](https://purchase.aspose.com/temporary-license/) Birini talep etmek.
 
-5. **Aspose.Cells işlevlerine ilişkin daha fazla örneği nerede bulabilirim?**
-   The [resmi dokümantasyon ve forumlar](https://forum.aspose.com/c/cells/9) daha fazla araştırma yapmak için mükemmel kaynaklardır.
+**Aspose.Cells işlevlerine ilişkin daha fazla örneği nerede bulabilirim?**  
+The [resmi dokümantasyon ve forumlar](https://forum.aspose.com/c/cells/9) daha fazla araştırma yapmak için mükemmel kaynaklardır.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Cells for .NET Belgeleri](https://reference.aspose.com/cells/net/)

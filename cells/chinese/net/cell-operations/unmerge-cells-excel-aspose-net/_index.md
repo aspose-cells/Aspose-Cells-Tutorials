@@ -127,20 +127,20 @@ wbk.Save(outputDir + "/outputUnMergingtheMergedCells.xlsx");
 
 ## 常见问题解答部分
 
-1. **Aspose.Cells 支持哪些版本的 .NET？**
-   - Aspose.Cells 支持多种 .NET Framework 和 .NET Core 版本。请查看 [文档](https://reference.aspose.com/cells/net/) 了解详情。
+**Aspose.Cells 支持哪些版本的 .NET？**  
+Aspose.Cells 支持多种 .NET Framework 和 .NET Core 版本。请查看 [文档](https://reference.aspose.com/cells/net/) 了解详情。
 
-2. **如何获得 Aspose.Cells 的临时许可证？**
-   - 通过以下方式申请临时许可证 [购买页面](https://purchase。aspose.com/temporary-license/).
+**如何获得 Aspose.Cells 的临时许可证？**  
+通过以下方式申请临时许可证 [购买页面](https://purchase。aspose.com/temporary-license/).
 
-3. **我可以取消合并大型 Excel 文件中的单元格而不会出现性能问题吗？**
-   - 是的，通过优化内存使用并仅处理工作簿的必要部分。
+**我可以取消合并大型 Excel 文件中的单元格而不会出现性能问题吗？**  
+是的，通过优化内存使用并仅处理工作簿的必要部分。
 
-4. **Aspose.Cells 是否与基于云的应用程序兼容？**
-   - 当然，它可以集成到各种环境中，包括云服务。
+**Aspose.Cells 是否与基于云的应用程序兼容？**  
+当然，它可以集成到各种环境中，包括云服务。
 
-5. **在哪里可以找到 Aspose.Cells 的更多高级功能？**
-   - 深入了解 [Aspose 的文档](https://reference.aspose.com/cells/net/) 以全面了解其功能。
+**在哪里可以找到 Aspose.Cells 的更多高级功能？**  
+深入了解 [Aspose 的文档](https://reference.aspose.com/cells/net/) 以全面了解其功能。
 
 ## 资源
 - **文档**： [Aspose.Cells .NET参考](https://reference.aspose.com/cells/net/)

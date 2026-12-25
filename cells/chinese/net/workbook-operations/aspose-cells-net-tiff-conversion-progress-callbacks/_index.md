@@ -114,16 +114,22 @@ wr.ToImage("DocumentConversionProgressForTiff_out.tiff");
 您已成功学习了如何利用 Aspose.Cells for .NET 将 Excel 文档转换为 TIFF 图像并实现进度跟踪。通过回调函数，您可以控制渲染哪些页面，并实时了解转换过程。
 准备好将新技能付诸实践了吗？尝试不同的配置，探索 Aspose.Cells 提供的更多功能。祝您编程愉快！
 ## 常见问题解答部分
-1. **Aspose.Cells for .NET 用于什么？**
-   - 它是一个用于创建、修改和呈现各种格式的 Excel 文件的库。
-2. **如何使用 Aspose.Cells 处理大型 Excel 文档？**
-   - 通过选择性地呈现页面并在不再需要时处置对象来优化内存使用情况。
-3. **我可以转换为 TIFF 以外的格式吗？**
-   - 是的，Aspose.Cells 支持多种图像类型，包括 PNG、JPEG、BMP 等。
-4. **在文档转换中使用回调有什么好处？**
-   - 回调提供对转换哪些页面的实时监控和控制，从而增强性能和灵活性。
-5. **如果我遇到 Aspose.Cells 问题，我可以在哪里获得帮助？**
-   - 访问 [Aspose 论坛](https://forum.aspose.com/c/cells/9) 寻求支持或咨询他们的综合 [文档](https://reference。aspose.com/cells/net/).
+
+**Aspose.Cells for .NET 用于什么？**  
+它是一个用于创建、修改和呈现各种格式的 Excel 文件的库。
+
+**如何使用 Aspose.Cells 处理大型 Excel 文档？**  
+通过选择性地呈现页面并在不再需要时处置对象来优化内存使用情况。
+
+**我可以转换为 TIFF 以外的格式吗？**  
+是的，Aspose.Cells 支持多种图像类型，包括 PNG、JPEG、BMP 等。
+
+**在文档转换中使用回调有什么好处？**  
+回调提供对转换哪些页面的实时监控和控制，从而增强性能和灵活性。
+
+**如果我遇到 Aspose.Cells 问题，我可以在哪里获得帮助？**  
+访问 [Aspose 论坛](https://forum.aspose.com/c/cells/9) 寻求支持或咨询他们的综合 [文档](https://reference。aspose.com/cells/net/).
+
 ## 资源
 - **文档**：查看详细指南和 API 参考 [Aspose 文档](https://reference.aspose.com/cells/net/)
 - **下载**：从获取最新版本 [发布](https://releases.aspose.com/cells/net/)

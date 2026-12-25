@@ -162,16 +162,20 @@ Klaar om een stap verder te gaan? Implementeer deze technieken in je volgende pr
 
 ## FAQ-sectie
 
-1. **Hoe installeer ik Aspose.Cells voor Java?**
-   - Gebruik Maven- of Gradle-afhankelijkheden zoals hierboven weergegeven.
-2. **Kan ik tekst verticaal uitlijnen met Aspose.Cells?**
-   - Ja, gebruik de `setVerticalAlignment` methode met geschikte uitlijningstypen.
-3. **Wat moet ik doen als het Excel-bestand niet correct wordt opgeslagen?**
-   - Zorg ervoor dat u schrijfrechten hebt en controleer of er uitzonderingen in uw code staan.
-4. **Zit er een limiet aan het aantal werkbladen dat ik kan maken?**
-   - Aspose.Cells ondersteunt maximaal 1.048.576 vellen per werkmap.
-5. **Hoe ga ik om met grote datasets met Aspose.Cells?**
-   - Gebruik batchverwerking en optimaliseer de geheugeninstellingen voor betere prestaties.
+**Hoe installeer ik Aspose.Cells voor Java?**  
+Gebruik Maven- of Gradle-afhankelijkheden zoals hierboven weergegeven.
+
+**Kan ik tekst verticaal uitlijnen met Aspose.Cells?**  
+Ja, gebruik de `setVerticalAlignment` methode met geschikte uitlijningstypen.
+
+**Wat moet ik doen als het Excel-bestand niet correct wordt opgeslagen?**  
+Zorg ervoor dat u schrijfrechten hebt en controleer of er uitzonderingen in uw code staan.
+
+**Zit er een limiet aan het aantal werkbladen dat ik kan maken?**  
+Aspose.Cells ondersteunt maximaal 1.048.576 vellen per werkmap.
+
+**Hoe ga ik om met grote datasets met Aspose.Cells?**  
+Gebruik batchverwerking en optimaliseer de geheugeninstellingen voor betere prestaties.
 
 ## Bronnen
 

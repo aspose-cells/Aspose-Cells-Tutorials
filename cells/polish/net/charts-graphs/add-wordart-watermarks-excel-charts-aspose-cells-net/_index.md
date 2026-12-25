@@ -166,16 +166,20 @@ tym samouczku sprawdziliśmy, jak dodawać znaki wodne WordArt do wykresów Exce
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Cells dla .NET?**
-   - Biblioteka umożliwiająca programistom tworzenie, edytowanie i konwertowanie plików Excel w aplikacjach .NET.
-2. **Jak mogę uzyskać tymczasową licencję na Aspose.Cells?**
-   - Odwiedź [Strona internetowa Aspose](https://purchase.aspose.com/temporary-license/) aby poprosić o tymczasową licencję.
-3. **Czy mogę dodać znaki wodne do wielu wykresów jednocześnie?**
-   - Tak, przejrzyj wykresy w arkuszu i zastosuj podobne fragmenty kodu do każdego wykresu.
-4. **Jakie formaty zapisywania plików obsługuje Aspose.Cells?**
-   - Obsługuje różne formaty plików Excel, m.in. XLSX, XLS i CSV.
-5. **Jak sprawić, żeby znak wodny był widoczny, ale nie nachalny?**
-   - Dostosuj przezroczystość i rozmiar czcionki obiektu WordArt, aby uzyskać równowagę między widocznością i subtelnością.
+**Czym jest Aspose.Cells dla .NET?**  
+Biblioteka umożliwiająca programistom tworzenie, edytowanie i konwertowanie plików Excel w aplikacjach .NET.
+
+**Jak mogę uzyskać tymczasową licencję na Aspose.Cells?**  
+Odwiedź [Strona internetowa Aspose](https://purchase.aspose.com/temporary-license/) aby poprosić o tymczasową licencję.
+
+**Czy mogę dodać znaki wodne do wielu wykresów jednocześnie?**  
+Tak, przejrzyj wykresy w arkuszu i zastosuj podobne fragmenty kodu do każdego wykresu.
+
+**Jakie formaty zapisywania plików obsługuje Aspose.Cells?**  
+Obsługuje różne formaty plików Excel, m.in. XLSX, XLS i CSV.
+
+**Jak sprawić, żeby znak wodny był widoczny, ale nie nachalny?**  
+Dostosuj przezroczystość i rozmiar czcionki obiektu WordArt, aby uzyskać równowagę między widocznością i subtelnością.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/)

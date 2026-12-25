@@ -215,9 +215,11 @@ In dieser Anleitung haben Sie gelernt, wie Sie Excel-Arbeitsmappen erstellen und
 
 ## FAQ-Bereich
 
-1. **Wie richte ich Aspose.Cells in meinem Projekt ein?**
-   - Verwenden Sie Maven- oder Gradle-Abhängigkeiten, wie in diesem Handbuch beschrieben.
-2. **Kann ich mit Aspose.Cells ganze Zeilen oder Spalten formatieren?**
-   - Ja, Sie können Stile auf Bereiche anwenden, indem Sie `StyleFlag` Klasse.
-3. **Welche Dateiformate unterstützt Aspose.Cells für Java?**
-   - Es unterstützt verschiedene Excel-Formate, einschließlich XLSX und CSV.
+**Wie richte ich Aspose.Cells in meinem Projekt ein?**  
+Verwenden Sie Maven- oder Gradle-Abhängigkeiten, wie in diesem Handbuch beschrieben.
+
+**Kann ich mit Aspose.Cells ganze Zeilen oder Spalten formatieren?**  
+Ja, Sie können Stile auf Bereiche anwenden, indem Sie `StyleFlag` Klasse.
+
+**Welche Dateiformate unterstützt Aspose.Cells für Java?**  
+Es unterstützt verschiedene Excel-Formate, einschließlich XLSX und CSV.

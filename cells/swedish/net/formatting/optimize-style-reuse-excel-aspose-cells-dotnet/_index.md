@@ -136,20 +136,20 @@ Redo att ta din Excel-stil till nästa nivå? Implementera dessa tekniker idag!
 
 ## FAQ-sektion
 
-1. **Kan jag använda Aspose.Cells utan att köpa en licens?**  
-   Ja, du kan börja med en gratis provperiod eller begära en tillfällig licens för utvärderingsändamål.
-   
-2. **Hur påverkar återanvändning av stilar filprestanda?**  
-   Återanvändning av stilar minskar redundans och förbättrar laddningstiderna genom att minimera resursanvändningen.
+**Kan jag använda Aspose.Cells utan att köpa en licens?**  
+Ja, du kan börja med en gratis provperiod eller begära en tillfällig licens för utvärderingsändamål.
 
-3. **Vilka är några vanliga problem när man tillämpar stilar?**  
-   Säkerställ korrekta cellreferenser och verifiera att `Style` objektet är korrekt konfigurerat före tillämpning.
+**Hur påverkar återanvändning av stilar filprestanda?**  
+Återanvändning av stilar minskar redundans och förbättrar laddningstiderna genom att minimera resursanvändningen.
 
-4. **Kan jag tillämpa stilar på flera kalkylblad samtidigt?**  
-   Ja, iterera igenom varje kalkylblad och använd stilar efter behov för enhetlighet i alla dokument.
+**Vilka är några vanliga problem när man tillämpar stilar?**  
+Säkerställ korrekta cellreferenser och verifiera att `Style` objektet är korrekt konfigurerat före tillämpning.
 
-5. **Är det möjligt att återställa tillämpade stilar?**  
-   Du kan ta bort eller åsidosätta stilar genom att tillämpa nya konfigurationer på önskade celler.
+**Kan jag tillämpa stilar på flera kalkylblad samtidigt?**  
+Ja, iterera igenom varje kalkylblad och använd stilar efter behov för enhetlighet i alla dokument.
+
+**Är det möjligt att återställa tillämpade stilar?**  
+Du kan ta bort eller åsidosätta stilar genom att tillämpa nya konfigurationer på önskade celler.
 
 ## Resurser
 

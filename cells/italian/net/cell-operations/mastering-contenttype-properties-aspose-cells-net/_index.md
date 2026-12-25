@@ -141,16 +141,21 @@ Ora hai imparato ad aggiungere e gestire le proprietà ContentType con Aspose.Ce
 Pronto a migliorare le tue soluzioni Excel? Implementa questa soluzione nel tuo prossimo progetto e scopri la differenza!
 
 ## Sezione FAQ
-1. **Che cos'è la proprietà ContentType in Aspose.Cells per .NET?**
-   - Si tratta di una proprietà personalizzata che puoi aggiungere a una cartella di lavoro di Excel per la gestione di metadati o informazioni aggiuntive.
-2. **Posso utilizzare le proprietà ContentType con altri linguaggi di programmazione supportati da Aspose.Cells?**
-   - Sì, funzionalità simili sono disponibili in vari linguaggi di programmazione come Java e C++.
-3. **Come gestisco gli errori durante l'aggiunta di proprietà ContentType?**
-   - Inserisci il codice in blocchi try-catch per gestire le eccezioni in modo più efficiente.
-4. **Qual è il numero massimo di proprietà ContentType consentite per cartella di lavoro?**
-   - Non esiste un limite specifico, ma è importante assicurarsi che vengano utilizzati giudiziosamente per motivi di prestazioni.
-5. **Posso rimuovere le proprietà ContentType da una cartella di lavoro esistente?**
-   - Sì, puoi utilizzare i metodi forniti da Aspose.Cells per eliminare o modificare queste proprietà.
+
+**Che cos'è la proprietà ContentType in Aspose.Cells per .NET?**  
+Si tratta di una proprietà personalizzata che puoi aggiungere a una cartella di lavoro di Excel per la gestione di metadati o informazioni aggiuntive.
+
+**Posso utilizzare le proprietà ContentType con altri linguaggi di programmazione supportati da Aspose.Cells?**  
+Sì, funzionalità simili sono disponibili in vari linguaggi di programmazione come Java e C++.
+
+**Come gestisco gli errori durante l'aggiunta di proprietà ContentType?**  
+Inserisci il codice in blocchi try-catch per gestire le eccezioni in modo più efficiente.
+
+**Qual è il numero massimo di proprietà ContentType consentite per cartella di lavoro?**  
+Non esiste un limite specifico, ma è importante assicurarsi che vengano utilizzati giudiziosamente per motivi di prestazioni.
+
+**Posso rimuovere le proprietà ContentType da una cartella di lavoro esistente?**  
+Sì, puoi utilizzare i metodi forniti da Aspose.Cells per eliminare o modificare queste proprietà.
 
 ## Risorse
 - [Documentazione](https://reference.aspose.com/cells/net/)

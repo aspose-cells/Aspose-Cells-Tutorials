@@ -139,20 +139,20 @@ Maîtriser Aspose.Cells pour .NET ouvre un monde de possibilités pour automatis
 
 ## Section FAQ
 
-1. **Comment gérer des fichiers Excel volumineux avec Aspose.Cells ?**
-   - Utilisez des méthodes économes en mémoire, telles que l’utilisation de flux et la suppression rapide des objets.
+**Comment gérer des fichiers Excel volumineux avec Aspose.Cells ?**  
+Utilisez des méthodes économes en mémoire, telles que l’utilisation de flux et la suppression rapide des objets.
 
-2. **Puis-je convertir des fichiers Excel vers d’autres formats que PDF ?**
-   - Oui, Aspose.Cells prend en charge divers formats tels que XLSX, CSV, HTML, etc.
+**Puis-je convertir des fichiers Excel vers d’autres formats que PDF ?**  
+Oui, Aspose.Cells prend en charge divers formats tels que XLSX, CSV, HTML, etc.
 
-3. **Que faire si mon tableau croisé dynamique contient des formules qui doivent être recalculées ?**
-   - Assurez-vous d'appeler `pt.CalculateData()` après avoir actualisé les données pour des résultats précis.
+**Que faire si mon tableau croisé dynamique contient des formules qui doivent être recalculées ?**  
+Assurez-vous d'appeler `pt.CalculateData()` après avoir actualisé les données pour des résultats précis.
 
-4. **Existe-t-il un moyen d’automatiser les mises à jour des fichiers Excel selon un calendrier ?**
-   - Oui, intégrez votre code dans des scripts batch ou utilisez des planificateurs de tâches.
+**Existe-t-il un moyen d’automatiser les mises à jour des fichiers Excel selon un calendrier ?**  
+Oui, intégrez votre code dans des scripts batch ou utilisez des planificateurs de tâches.
 
-5. **Puis-je modifier plusieurs cellules à la fois avec Aspose.Cells ?**
-   - Absolument ! Utilisez des plages de cellules et appliquez les modifications en masse pour plus d'efficacité.
+**Puis-je modifier plusieurs cellules à la fois avec Aspose.Cells ?**  
+Absolument ! Utilisez des plages de cellules et appliquez les modifications en masse pour plus d'efficacité.
 
 ## Ressources
 - **Documentation:** [Documentation des cellules Aspose](https://reference.aspose.com/cells/net/)

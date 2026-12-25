@@ -145,16 +145,21 @@ Aprendió con éxito cómo representar páginas secuenciales limitadas desde un 
 - Explore otras capacidades de Aspose.Cells como la manipulación de datos y la generación de gráficos.
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo puedo renderizar páginas no secuenciales?**
-   - Utilice varios `ImageOrPrintOptions` configuraciones y recorrerlas para lograr una representación no secuencial.
-2. **¿Puedo utilizar este método con archivos grandes de Excel?**
-   - Sí, pero asegúrese de que los recursos de su sistema sean adecuados para manejar libros de trabajo más grandes de manera eficiente.
-3. **¿Es posible renderizar en formatos distintos a PNG?**
-   - ¡Por supuesto! Aspose.Cells admite múltiples formatos de imagen, como JPEG y BMP.
-4. **¿Qué pasa si encuentro un error de renderizado?**
-   - Verifique la configuración de diseño de página del libro de trabajo y asegúrese de que coincida con sus opciones de representación.
-5. **¿Cómo puedo optimizar aún más el rendimiento?**
-   - Experimente con los parámetros de memoria JVM y considere dividir libros de trabajo grandes en partes más pequeñas para su procesamiento.
+
+**¿Cómo puedo renderizar páginas no secuenciales?**  
+Utilice varios `ImageOrPrintOptions` configuraciones y recorrerlas para lograr una representación no secuencial.
+
+**¿Puedo utilizar este método con archivos grandes de Excel?**  
+Sí, pero asegúrese de que los recursos de su sistema sean adecuados para manejar libros de trabajo más grandes de manera eficiente.
+
+**¿Es posible renderizar en formatos distintos a PNG?**  
+¡Por supuesto! Aspose.Cells admite múltiples formatos de imagen, como JPEG y BMP.
+
+**¿Qué pasa si encuentro un error de renderizado?**  
+Verifique la configuración de diseño de página del libro de trabajo y asegúrese de que coincida con sus opciones de representación.
+
+**¿Cómo puedo optimizar aún más el rendimiento?**  
+Experimente con los parámetros de memoria JVM y considere dividir libros de trabajo grandes en partes más pequeñas para su procesamiento.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/cells/java/)

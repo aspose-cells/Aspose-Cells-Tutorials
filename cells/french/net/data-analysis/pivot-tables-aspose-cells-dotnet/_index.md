@@ -191,17 +191,17 @@ Vous avez appris à créer et à mettre en forme des tableaux croisés dynamique
 
 ## Section FAQ (H2)
 
-1. **Comment gérer de grands ensembles de données avec Aspose.Cells ?**
-   - Pour les grands ensembles de données, envisagez de traiter en morceaux plus petits pour optimiser les performances.
+**Comment gérer de grands ensembles de données avec Aspose.Cells ?**  
+Pour les grands ensembles de données, envisagez de traiter en morceaux plus petits pour optimiser les performances.
 
-2. **Puis-je utiliser Aspose.Cells pour .NET sur différentes plates-formes ?**
-   - Oui, il prend en charge les applications .NET Framework et .NET Core sur différents systèmes d’exploitation.
+**Puis-je utiliser Aspose.Cells pour .NET sur différentes plates-formes ?**  
+Oui, il prend en charge les applications .NET Framework et .NET Core sur différents systèmes d’exploitation.
 
-3. **Quelles sont les options de licence pour Aspose.Cells ?**
-   - Vous pouvez choisir entre une version d'essai gratuite, demander une licence temporaire pour évaluation ou acheter un abonnement pour une utilisation à long terme.
+**Quelles sont les options de licence pour Aspose.Cells ?**  
+Vous pouvez choisir entre une version d'essai gratuite, demander une licence temporaire pour évaluation ou acheter un abonnement pour une utilisation à long terme.
 
-4. **Où puis-je trouver des ressources et du soutien supplémentaires ?**
-   - Explorer [Documentation officielle d'Aspose](https://docs.aspose.com/cells/net/) et rejoignez le forum communautaire pour obtenir de l'aide.
+**Où puis-je trouver des ressources et du soutien supplémentaires ?**  
+Explorer [Documentation officielle d'Aspose](https://docs.aspose.com/cells/net/) et rejoignez le forum communautaire pour obtenir de l'aide.
 
 ## Recommandations de mots clés
 - « Créer des tableaux croisés dynamiques avec Aspose.Cells »

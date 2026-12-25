@@ -151,20 +151,20 @@ Sonraki adımlar arasında farklı başlık/altbilgi yapılandırmalarını dene
 
 ## SSS Bölümü
 
-1. **Bu yöntemi tüm .NET sürümlerinde kullanabilir miyim?**
-   - Evet, ancak Aspose.Cells sürümünüzle uyumluluğundan emin olun.
-   
-2. **Görsellerin boyut sınırlamaları nelerdir?**
-   - Kesin bir sınırlama yok ancak daha büyük resimler performansı etkileyebilir.
+**Bu yöntemi tüm .NET sürümlerinde kullanabilir miyim?**  
+Evet, ancak Aspose.Cells sürümünüzle uyumluluğundan emin olun.
 
-3. **Üstbilgi yerine altbilgiye nasıl resim eklerim?**
-   - Kullanmak `SetFooterPicture` ve ilgili yöntemler de benzer şekildedir.
+**Görsellerin boyut sınırlamaları nelerdir?**  
+Kesin bir sınırlama yok ancak daha büyük resimler performansı etkileyebilir.
 
-4. **Bu işlemi birden fazla sayfa için otomatikleştirmek mümkün müdür?**
-   - Evet, çalışma kitabının çalışma kağıtları koleksiyonunda yineleme yapın.
+**Üstbilgi yerine altbilgiye nasıl resim eklerim?**  
+Kullanmak `SetFooterPicture` ve ilgili yöntemler de benzer şekildedir.
 
-5. **Ya resmim düzgün görüntülenmiyorsa?**
-   - Yolu iki kez kontrol edin ve bayt dizinizin boş veya bozuk olmadığından emin olun.
+**Bu işlemi birden fazla sayfa için otomatikleştirmek mümkün müdür?**  
+Evet, çalışma kitabının çalışma kağıtları koleksiyonunda yineleme yapın.
+
+**Ya resmim düzgün görüntülenmiyorsa?**  
+Yolu iki kez kontrol edin ve bayt dizinizin boş veya bozuk olmadığından emin olun.
 
 ## Kaynaklar
 

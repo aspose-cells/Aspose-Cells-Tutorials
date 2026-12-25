@@ -152,16 +152,20 @@ In this tutorial, you've learned how to instantiate and style Excel workbooks us
 
 ## FAQ Section
 
-1. **What is Aspose.Cells for .NET?**
-   - A comprehensive library for managing Excel files programmatically in .NET environments.
-2. **How do I install Aspose.Cells for .NET?**
-   - Use the .NET CLI or NuGet Package Manager to add it as a dependency in your project.
-3. **Can I use Aspose.Cells without a license?**
-   - Yes, but with limited functionality. Consider obtaining a temporary or purchased license for full capabilities.
-4. **What are common issues when using Aspose.Cells?**
-   - Ensure you have the correct version of .NET and that the library is properly licensed for full features.
-5. **Where can I find support if I encounter problems?**
-   - Visit the [Aspose forum](https://forum.aspose.com/c/cells/9) for community and official support.
+**What is Aspose.Cells for .NET?**  
+A comprehensive library for managing Excel files programmatically in .NET environments.
+
+**How do I install Aspose.Cells for .NET?**  
+Use the .NET CLI or NuGet Package Manager to add it as a dependency in your project.
+
+**Can I use Aspose.Cells without a license?**  
+Yes, but with limited functionality. Consider obtaining a temporary or purchased license for full capabilities.
+
+**What are common issues when using Aspose.Cells?**  
+Ensure you have the correct version of .NET and that the library is properly licensed for full features.
+
+**Where can I find support if I encounter problems?**  
+Visit the [Aspose forum](https://forum.aspose.com/c/cells/9) for community and official support.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/cells/net/)

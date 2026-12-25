@@ -126,16 +126,21 @@ Ontdek de verdere functionaliteiten van Aspose.Cells, zoals het bewerken van spr
 Klaar om deze oplossing in uw volgende project te implementeren? Probeer het uit en zie hoe het uw workflow transformeert!
 
 ## FAQ-sectie
-1. **Kan ik Aspose.Cells gratis gebruiken?**
-   - Ja, u kunt beginnen met een gratis proefperiode die beschikbaar is op hun [releasepagina](https://releases.aspose.com/cells/net/).
-2. **Welke bestandsformaten ondersteunt Aspose.Cells?**
-   - Het ondersteunt verschillende spreadsheetformaten zoals XLSX, CSV en Numbers.
-3. **Hoe kan ik grote bestanden efficiënt verwerken?**
-   - Optimaliseer de prestaties door resources effectief te beheren en in batches te verwerken.
-4. **Is het compatibel met alle .NET-versies?**
-   - Ja, Aspose.Cells is compatibel met zowel .NET Core als .NET Framework.
-5. **Waar kan ik meer voorbeelden vinden van het gebruik van Aspose.Cells?**
-   - De officiële [Aspose-documentatie](https://reference.aspose.com/cells/net/) biedt uitgebreide gidsen en voorbeelden.
+
+**Kan ik Aspose.Cells gratis gebruiken?**  
+Ja, u kunt beginnen met een gratis proefperiode die beschikbaar is op hun [releasepagina](https://releases.aspose.com/cells/net/).
+
+**Welke bestandsformaten ondersteunt Aspose.Cells?**  
+Het ondersteunt verschillende spreadsheetformaten zoals XLSX, CSV en Numbers.
+
+**Hoe kan ik grote bestanden efficiënt verwerken?**  
+Optimaliseer de prestaties door resources effectief te beheren en in batches te verwerken.
+
+**Is het compatibel met alle .NET-versies?**  
+Ja, Aspose.Cells is compatibel met zowel .NET Core als .NET Framework.
+
+**Waar kan ik meer voorbeelden vinden van het gebruik van Aspose.Cells?**  
+De officiële [Aspose-documentatie](https://reference.aspose.com/cells/net/) biedt uitgebreide gidsen en voorbeelden.
 
 ## Bronnen
 - **Documentatie:** [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/)

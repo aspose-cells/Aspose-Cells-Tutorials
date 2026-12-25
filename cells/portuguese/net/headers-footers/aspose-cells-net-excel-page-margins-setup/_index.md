@@ -146,16 +146,21 @@ Neste tutorial, exploramos como definir margens de página usando o Aspose.Cells
 Que tal experimentar? Comece a implementar essas soluções em seus aplicativos hoje mesmo!
 
 ## Seção de perguntas frequentes
-1. **Posso usar o Aspose.Cells com o .NET Core?**
-   - Sim, o Aspose.Cells suporta aplicativos .NET Framework e .NET Core.
-2. **Como lidar com exceções ao definir margens de página?**
-   - Envolva seu código em blocos try-catch para gerenciar possíveis erros com elegância.
-3. **É possível definir unidades personalizadas para margens diferentes de polegadas?**
-   - Sim, o Aspose.Cells suporta várias unidades de medida; consulte a documentação para mais detalhes.
-4. **O que devo fazer se o layout do meu documento mudar inesperadamente depois de definir as margens?**
-   - Verifique se todas as configurações de margem foram aplicadas corretamente e verifique se há estilos ou formatos conflitantes.
-5. **Como posso automatizar a geração de relatórios do Excel com o Aspose.Cells?**
-   - Use a API do Aspose.Cells para criar, modificar e salvar programaticamente arquivos do Excel com base em seus requisitos de dados.
+
+**Posso usar o Aspose.Cells com o .NET Core?**  
+Sim, o Aspose.Cells suporta aplicativos .NET Framework e .NET Core.
+
+**Como lidar com exceções ao definir margens de página?**  
+Envolva seu código em blocos try-catch para gerenciar possíveis erros com elegância.
+
+**É possível definir unidades personalizadas para margens diferentes de polegadas?**  
+Sim, o Aspose.Cells suporta várias unidades de medida; consulte a documentação para mais detalhes.
+
+**O que devo fazer se o layout do meu documento mudar inesperadamente depois de definir as margens?**  
+Verifique se todas as configurações de margem foram aplicadas corretamente e verifique se há estilos ou formatos conflitantes.
+
+**Como posso automatizar a geração de relatórios do Excel com o Aspose.Cells?**  
+Use a API do Aspose.Cells para criar, modificar e salvar programaticamente arquivos do Excel com base em seus requisitos de dados.
 
 ## Recursos
 - [Documentação do Aspose.Cells](https://reference.aspose.com/cells/net/)

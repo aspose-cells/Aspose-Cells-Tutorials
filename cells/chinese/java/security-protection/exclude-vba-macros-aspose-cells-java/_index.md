@@ -183,11 +183,12 @@ public class ExcludeVbaMacros {
 准备好实施此解决方案了吗？立即开始免费试用！
 
 ## 常见问题解答部分
-1. **如何在没有 Maven 或 Gradle 的情况下设置 Aspose.Cells？**
-   - 从以下位置下载 JAR [Aspose 下载](https://releases.aspose.com/cells/java/)，然后手动将其添加到项目的构建路径中。
 
-2. **除了 VBA 宏之外，我可以排除其他组件吗？**
-   - 是的，调整 `LoadFilter` 选项来过滤不同的工作簿组件。
+**如何在没有 Maven 或 Gradle 的情况下设置 Aspose.Cells？**  
+从以下位置下载 JAR [Aspose 下载](https://releases.aspose.com/cells/java/)，然后手动将其添加到项目的构建路径中。
 
-3. **如果我的工作簿在过滤后仍然包含 VBA 怎么办？**
-   - 确保文件路径正确并验证 `LoadOptions` 已正确配置。
+**除了 VBA 宏之外，我可以排除其他组件吗？**  
+是的，调整 `LoadFilter` 选项来过滤不同的工作簿组件。
+
+**如果我的工作簿在过滤后仍然包含 VBA 怎么办？**  
+确保文件路径正确并验证 `LoadOptions` 已正确配置。

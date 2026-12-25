@@ -143,20 +143,20 @@ Pronti a iniziare a salvare le vostre cartelle di lavoro in diversi formati? Pro
 
 ## Sezione FAQ
 
-1. **Come posso configurare Aspose.Cells per Java sul mio sistema?**
-   - Seguire le istruzioni di configurazione di Maven o Gradle fornite sopra.
+**Come posso configurare Aspose.Cells per Java sul mio sistema?**  
+Seguire le istruzioni di configurazione di Maven o Gradle fornite sopra.
 
-2. **Posso salvare i file Excel in formati personalizzati utilizzando Aspose.Cells?**
-   - Sì, Aspose.Cells supporta vari formati standard e personalizzati.
+**Posso salvare i file Excel in formati personalizzati utilizzando Aspose.Cells?**  
+Sì, Aspose.Cells supporta vari formati standard e personalizzati.
 
-3. **Cosa devo fare se riscontro un errore durante il salvataggio di un file?**
-   - Assicurati che tutte le dipendenze siano impostate correttamente e che la tua licenza sia configurata correttamente.
+**Cosa devo fare se riscontro un errore durante il salvataggio di un file?**  
+Assicurati che tutte le dipendenze siano impostate correttamente e che la tua licenza sia configurata correttamente.
 
-4. **Aspose.Cells è adatto per file Excel di grandi dimensioni?**
-   - Assolutamente sì, con le opportune tecniche di gestione della memoria, riesce a gestire in modo efficiente i file di grandi dimensioni.
+**Aspose.Cells è adatto per file Excel di grandi dimensioni?**  
+Assolutamente sì, con le opportune tecniche di gestione della memoria, riesce a gestire in modo efficiente i file di grandi dimensioni.
 
-5. **Dove posso trovare maggiori informazioni sulle funzionalità di Aspose.Cells?**
-   - Visita il [Riferimento Java per Aspose.Cells](https://reference.aspose.com/cells/java/) per guide ed esempi completi.
+**Dove posso trovare maggiori informazioni sulle funzionalità di Aspose.Cells?**  
+Visita il [Riferimento Java per Aspose.Cells](https://reference.aspose.com/cells/java/) per guide ed esempi completi.
 
 ## Risorse
 - **Documentazione**: [Riferimento Java per Aspose.Cells](https://reference.aspose.com/cells/java/)

@@ -149,20 +149,20 @@ Hai imparato a creare e formattare intervalli, copiare dati e salvare cartelle d
 
 ## Sezione FAQ
 
-1. **Come posso ottenere una licenza temporanea per Aspose.Cells?**
-   - Visita il [Pagina della licenza temporanea](https://purchase.aspose.com/temporary-license/) per candidarsi.
+**Come posso ottenere una licenza temporanea per Aspose.Cells?**  
+Visita il [Pagina della licenza temporanea](https://purchase.aspose.com/temporary-license/) per candidarsi.
 
-2. **Posso usare Aspose.Cells con altri linguaggi di programmazione?**
-   - Sì, è disponibile per .NET e C++. Consulta la documentazione.
+**Posso usare Aspose.Cells con altri linguaggi di programmazione?**  
+Sì, è disponibile per .NET e C++. Consulta la documentazione.
 
-3. **Cosa succede se i miei stili non vengono applicati correttamente?**
-   - Garantire `StyleFlag` le impostazioni corrispondono alle tue opzioni di stile.
+**Cosa succede se i miei stili non vengono applicati correttamente?**  
+Garantire `StyleFlag` le impostazioni corrispondono alle tue opzioni di stile.
 
-4. **È possibile copiare intervalli con formattazione in Java?**
-   - Sì, il `copyData()` Il metodo copia per impostazione predefinita sia i dati che la formattazione.
+**È possibile copiare intervalli con formattazione in Java?**  
+Sì, il `copyData()` Il metodo copia per impostazione predefinita sia i dati che la formattazione.
 
-5. **Come posso risolvere i problemi di prestazioni?**
-   - Rivedere le pratiche di gestione della memoria e prendere in considerazione le API di streaming per file di grandi dimensioni.
+**Come posso risolvere i problemi di prestazioni?**  
+Rivedere le pratiche di gestione della memoria e prendere in considerazione le API di streaming per file di grandi dimensioni.
 
 ## Risorse
 - [Documentazione](https://reference.aspose.com/cells/java/)

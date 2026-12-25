@@ -178,16 +178,21 @@ Ez az oktatóanyag lépésről lépésre bemutatja a diagramok létrehozását �
 **Következő lépések:** Kísérletezz különböző diagramstílusokkal, és integráld az Aspose.Cells-t nagyobb projektekbe, hogy teljes mértékben kihasználd a benne rejlő lehetőségeket.
 
 ## GYIK szekció
-1. **Milyen más diagramtípusokat támogat az Aspose.Cells?**
-   - Az Aspose.Cells számos diagramtípust támogat, beleértve a sáv-, vonal-, kör- és szórásdiagramokat.
-2. **Módosíthatom a meglévő diagramokat egy Excel fájlban az Aspose.Cells segítségével?**
-   - Igen, a munkafüzet betöltésével és a megnyitásával hozzáférhet és módosíthatja a meglévő diagramokat. `Charts` gyűjtemény.
-3. **Lehetséges automatizálni a diagramfrissítéseket dinamikus adatokkal?**
-   - Természetesen! Programozottan frissítheti a diagramok adatforrásait, hogy valós időben tükrözzék a változásokat.
-4. **Hogyan kezelhetek nagy adathalmazokat teljesítményromlás nélkül?**
-   - Optimalizálás a látható sorok/oszlopok korlátozásával és hatékony memóriakezelési gyakorlatok alkalmazásával.
-5. **Használható az Aspose.Cells mind .NET Framework, mind .NET Core alkalmazásokhoz?**
-   - Igen, mindkét platformmal kompatibilis, így rugalmasságot biztosít a különböző környezetekben.
+
+**Milyen más diagramtípusokat támogat az Aspose.Cells?**  
+Az Aspose.Cells számos diagramtípust támogat, beleértve a sáv-, vonal-, kör- és szórásdiagramokat.
+
+**Módosíthatom a meglévő diagramokat egy Excel fájlban az Aspose.Cells segítségével?**  
+Igen, a munkafüzet betöltésével és a megnyitásával hozzáférhet és módosíthatja a meglévő diagramokat. `Charts` gyűjtemény.
+
+**Lehetséges automatizálni a diagramfrissítéseket dinamikus adatokkal?**  
+Természetesen! Programozottan frissítheti a diagramok adatforrásait, hogy valós időben tükrözzék a változásokat.
+
+**Hogyan kezelhetek nagy adathalmazokat teljesítményromlás nélkül?**  
+Optimalizálás a látható sorok/oszlopok korlátozásával és hatékony memóriakezelési gyakorlatok alkalmazásával.
+
+**Használható az Aspose.Cells mind .NET Framework, mind .NET Core alkalmazásokhoz?**  
+Igen, mindkét platformmal kompatibilis, így rugalmasságot biztosít a különböző környezetekben.
 
 ## Erőforrás
 - **Dokumentáció:** Fedezzen fel többet a következőről: [Az Aspose hivatalos dokumentációja](https://docs.aspose.com/cells/net/).

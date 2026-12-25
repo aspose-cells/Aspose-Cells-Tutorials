@@ -108,16 +108,21 @@ Bây giờ bạn đã biết cách chuyển đổi biểu đồ hình tròn từ
 **Các bước tiếp theo**:Hãy thử tích hợp giải pháp này vào các dự án hiện tại của bạn hoặc khám phá các kỹ thuật thao tác biểu đồ nâng cao hơn với Aspose.Cells.
 
 ## Phần Câu hỏi thường gặp
-1. **Định dạng hình ảnh nào có chất lượng tốt nhất?**
-   - EMF cung cấp hình ảnh vector chất lượng cao phù hợp để in ấn.
-2. **Tôi có thể chuyển đổi biểu đồ khác ngoài biểu đồ hình tròn không?**
-   - Có, Aspose.Cells hỗ trợ nhiều loại biểu đồ khác nhau bao gồm biểu đồ thanh, biểu đồ đường và biểu đồ diện tích.
-3. **Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả?**
-   - Tối ưu hóa hiệu suất bằng cách chỉ xử lý dữ liệu cần thiết và sử dụng các kỹ thuật quản lý bộ nhớ hiệu quả.
-4. **Tôi phải làm gì nếu gặp lỗi liên quan đến đường dẫn tệp?**
-   - Kiểm tra lại quyền thư mục và tính chính xác của đường dẫn trong mã của bạn.
-5. **Aspose.Cells có tương thích với tất cả các phiên bản .NET không?**
-   - Nó hỗ trợ nhiều khuôn khổ .NET khác nhau; hãy kiểm tra khả năng tương thích trên [Trang web Aspose](https://reference.aspose.com/cells/net/).
+
+**Định dạng hình ảnh nào có chất lượng tốt nhất?**  
+EMF cung cấp hình ảnh vector chất lượng cao phù hợp để in ấn.
+
+**Tôi có thể chuyển đổi biểu đồ khác ngoài biểu đồ hình tròn không?**  
+Có, Aspose.Cells hỗ trợ nhiều loại biểu đồ khác nhau bao gồm biểu đồ thanh, biểu đồ đường và biểu đồ diện tích.
+
+**Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả?**  
+Tối ưu hóa hiệu suất bằng cách chỉ xử lý dữ liệu cần thiết và sử dụng các kỹ thuật quản lý bộ nhớ hiệu quả.
+
+**Tôi phải làm gì nếu gặp lỗi liên quan đến đường dẫn tệp?**  
+Kiểm tra lại quyền thư mục và tính chính xác của đường dẫn trong mã của bạn.
+
+**Aspose.Cells có tương thích với tất cả các phiên bản .NET không?**  
+Nó hỗ trợ nhiều khuôn khổ .NET khác nhau; hãy kiểm tra khả năng tương thích trên [Trang web Aspose](https://reference.aspose.com/cells/net/).
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/)

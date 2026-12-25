@@ -126,16 +126,21 @@ Artık Java için Aspose.Cells sürümünü nasıl görüntüleyeceğinizi ve en
 - Bu işlevselliği projelerinize entegre etmeyi deneyin.
 
 ## SSS Bölümü
-1. **Java için Aspose.Cells nedir?**
-   - Excel dosyalarını Java ile programlı olarak yönetmek için kapsamlı bir kütüphane.
-2. **Aspose.Cells için lisans nasıl alabilirim?**
-   - Ziyaret etmek [Aspose'un satın alma sayfası](https://purchase.aspose.com/buy) veya sitelerinden geçici lisans talebinde bulunabilirsiniz.
-3. **Aspose.Cells'i satın almadan kullanabilir miyim?**
-   - Evet, özelliklerini değerlendirmek için ücretsiz denemeye başlayabilirsiniz.
-4. **Aspose.Cells kullanırken belleği nasıl yönetebilirim?**
-   - Kullanmak `Workbook.dispose()` ve yalnızca verimlilik için gerekli verileri yükleyin.
-5. **HTML çapraz tiplerini dizelere dönüştürmenin amacı nedir?**
-   - Excel içeriğinin HTML formatına nasıl dönüştürüleceğinin özelleştirilmesine yardımcı olur.
+
+**Java için Aspose.Cells nedir?**  
+Excel dosyalarını Java ile programlı olarak yönetmek için kapsamlı bir kütüphane.
+
+**Aspose.Cells için lisans nasıl alabilirim?**  
+Ziyaret etmek [Aspose'un satın alma sayfası](https://purchase.aspose.com/buy) veya sitelerinden geçici lisans talebinde bulunabilirsiniz.
+
+**Aspose.Cells'i satın almadan kullanabilir miyim?**  
+Evet, özelliklerini değerlendirmek için ücretsiz denemeye başlayabilirsiniz.
+
+**Aspose.Cells kullanırken belleği nasıl yönetebilirim?**  
+Kullanmak `Workbook.dispose()` ve yalnızca verimlilik için gerekli verileri yükleyin.
+
+**HTML çapraz tiplerini dizelere dönüştürmenin amacı nedir?**  
+Excel içeriğinin HTML formatına nasıl dönüştürüleceğinin özelleştirilmesine yardımcı olur.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/java/)

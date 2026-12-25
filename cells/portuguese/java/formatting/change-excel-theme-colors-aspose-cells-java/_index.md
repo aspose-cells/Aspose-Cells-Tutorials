@@ -170,16 +170,21 @@ Neste tutorial, exploramos como alterar as cores do tema no Excel usando o Aspos
 Os próximos passos incluem experimentar outros recursos do Aspose.Cells ou integrar essas mudanças aos seus projetos existentes. Considere explorar funcionalidades adicionais, como manipulação de gráficos ou cálculos de fórmulas.
 
 ## Seção de perguntas frequentes
-1. **Quais versões do Java são compatíveis com o Aspose.Cells?**
-   - Aspose.Cells para Java é compatível com JDK 8 e superior.
-2. **Como obtenho uma licença temporária para o Aspose.Cells?**
-   - Solicitar uma licença temporária [aqui](https://purchase.aspose.com/temporary-license/).
-3. **As cores do tema podem ser alteradas em várias planilhas ao mesmo tempo?**
-   - Sim, iterando em cada planilha e aplicando as alterações.
-4. **Quais são alguns problemas comuns ao modificar arquivos do Excel programaticamente?**
-   - Problemas comuns incluem corrupção de arquivos se a pasta de trabalho não for salva corretamente ou erros de memória com arquivos grandes.
-5. **Existe uma maneira de visualizar as alterações do tema antes de salvar o documento?**
-   - Embora o Aspose.Cells não forneça um recurso de visualização direta, você pode salvar versões temporárias do seu arquivo Excel para fins de teste.
+
+**Quais versões do Java são compatíveis com o Aspose.Cells?**  
+Aspose.Cells para Java é compatível com JDK 8 e superior.
+
+**Como obtenho uma licença temporária para o Aspose.Cells?**  
+Solicitar uma licença temporária [aqui](https://purchase.aspose.com/temporary-license/).
+
+**As cores do tema podem ser alteradas em várias planilhas ao mesmo tempo?**  
+Sim, iterando em cada planilha e aplicando as alterações.
+
+**Quais são alguns problemas comuns ao modificar arquivos do Excel programaticamente?**  
+Problemas comuns incluem corrupção de arquivos se a pasta de trabalho não for salva corretamente ou erros de memória com arquivos grandes.
+
+**Existe uma maneira de visualizar as alterações do tema antes de salvar o documento?**  
+Embora o Aspose.Cells não forneça um recurso de visualização direta, você pode salvar versões temporárias do seu arquivo Excel para fins de teste.
 
 ## Recursos
 - [Documentação do Aspose.Cells](https://reference.aspose.com/cells/java/)

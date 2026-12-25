@@ -123,16 +123,20 @@ Siap untuk mencobanya? Terapkan solusi ini dalam proyek Anda hari ini!
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells .NET-hez?**  
-   Pustaka canggih yang memungkinkan pengembang bekerja dengan berkas Excel secara terprogram, menawarkan fitur seperti membaca, menulis, dan memodifikasi lembar kerja.
-2. **Bisakah saya menggunakan Aspose.Cells untuk bahasa lain selain C#?**  
-   Ya, Aspose.Cells mendukung beberapa lingkungan pemrograman termasuk Java, Python, dan lainnya.
-3. **Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**  
-   Gunakan teknik streaming dan kelola sumber daya dengan hati-hati untuk memastikan kinerja yang optimal.
-4. **Apakah ada cara untuk mengotomatiskan pembaruan tabel pivot di Excel menggunakan Aspose.Cells?**  
-   Ya, Anda dapat menggunakan fungsionalitas Aspose.Cells untuk menyegarkan dan memperbarui tabel pivot secara terprogram.
-5. **Bisakah saya melacak perubahan pada beberapa lembar kerja sekaligus?**  
-   Meskipun pelacakan perubahan lembar kerja individual mudah dilakukan, pemrosesan batch mungkin memerlukan implementasi khusus.
+**Mi az Aspose.Cells .NET-hez?**  
+Pustaka canggih yang memungkinkan pengembang bekerja dengan berkas Excel secara terprogram, menawarkan fitur seperti membaca, menulis, dan memodifikasi lembar kerja.
+
+**Bisakah saya menggunakan Aspose.Cells untuk bahasa lain selain C#?**  
+Ya, Aspose.Cells mendukung beberapa lingkungan pemrograman termasuk Java, Python, dan lainnya.
+
+**Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**  
+Gunakan teknik streaming dan kelola sumber daya dengan hati-hati untuk memastikan kinerja yang optimal.
+
+**Apakah ada cara untuk mengotomatiskan pembaruan tabel pivot di Excel menggunakan Aspose.Cells?**  
+Ya, Anda dapat menggunakan fungsionalitas Aspose.Cells untuk menyegarkan dan memperbarui tabel pivot secara terprogram.
+
+**Bisakah saya melacak perubahan pada beberapa lembar kerja sekaligus?**  
+Meskipun pelacakan perubahan lembar kerja individual mudah dilakukan, pemrosesan batch mungkin memerlukan implementasi khusus.
 
 ## Erőforrás
 

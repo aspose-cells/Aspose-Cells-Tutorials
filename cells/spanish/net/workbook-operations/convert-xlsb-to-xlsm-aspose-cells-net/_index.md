@@ -135,16 +135,20 @@ Para obtener una orientación más detallada, visite nuestro [Documentación de 
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cuál es la diferencia entre XLSB y XLSM?**
-   - XLSB es un formato binario optimizado para el tamaño; XLSM admite macros para automatización.
-2. **¿Aspose.Cells maneja archivos grandes de manera eficiente?**
-   - Sí, administra libros de trabajo grandes con funciones de optimización del rendimiento.
-3. **¿Se necesita una licencia paga para todas las funciones de Aspose.Cells?**
-   - Las funciones avanzadas requieren una licencia válida, aunque la biblioteca se puede utilizar en modo de prueba.
-4. **¿Cómo garantiza Aspose.Cells la integridad de los datos durante la conversión?**
-   - Mantiene el formato y la estructura originales para garantizar una alta fidelidad entre formatos.
-5. **¿Cuáles son los problemas comunes al convertir formatos de archivos con Aspose.Cells?**
-   - Problemas como configuraciones de ruta incorrectas o errores de administración de memoria se pueden mitigar siguiendo las mejores prácticas que se describen aquí.
+**¿Cuál es la diferencia entre XLSB y XLSM?**  
+XLSB es un formato binario optimizado para el tamaño; XLSM admite macros para automatización.
+
+**¿Aspose.Cells maneja archivos grandes de manera eficiente?**  
+Sí, administra libros de trabajo grandes con funciones de optimización del rendimiento.
+
+**¿Se necesita una licencia paga para todas las funciones de Aspose.Cells?**  
+Las funciones avanzadas requieren una licencia válida, aunque la biblioteca se puede utilizar en modo de prueba.
+
+**¿Cómo garantiza Aspose.Cells la integridad de los datos durante la conversión?**  
+Mantiene el formato y la estructura originales para garantizar una alta fidelidad entre formatos.
+
+**¿Cuáles son los problemas comunes al convertir formatos de archivos con Aspose.Cells?**  
+Problemas como configuraciones de ruta incorrectas o errores de administración de memoria se pueden mitigar siguiendo las mejores prácticas que se describen aquí.
 
 ## Recursos
 - [Documentación de Aspose.Cells](https://reference.aspose.com/cells/net/)

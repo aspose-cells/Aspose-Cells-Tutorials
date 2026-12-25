@@ -153,16 +153,20 @@ You've now learned how to apply number and custom date formats using Aspose.Cell
 
 ## FAQ Section
 
-1. **What is Aspose.Cells for Java?**
-   - A library to manage Excel files programmatically in Java.
-2. **How do I format multiple rows with the same style?**
-   - Loop through each row and apply the style using the `applyStyle` method.
-3. **Can I use this library without purchasing a license?**
-   - Yes, you can start with a free trial to explore its features.
-4. **Is it possible to format entire sheets at once?**
-   - While not directly supported for entire sheets, apply styles to rows or columns efficiently.
-5. **What are the system requirements for using Aspose.Cells?**
-   - A compatible Java environment (JDK 8+) and an IDE like IntelliJ IDEA or Eclipse.
+**What is Aspose.Cells for Java?**  
+A library to manage Excel files programmatically in Java.
+
+**How do I format multiple rows with the same style?**  
+Loop through each row and apply the style using the `applyStyle` method.
+
+**Can I use this library without purchasing a license?**  
+Yes, you can start with a free trial to explore its features.
+
+**Is it possible to format entire sheets at once?**  
+While not directly supported for entire sheets, apply styles to rows or columns efficiently.
+
+**What are the system requirements for using Aspose.Cells?**  
+A compatible Java environment (JDK 8+) and an IDE like IntelliJ IDEA or Eclipse.
 
 ## Resources
 

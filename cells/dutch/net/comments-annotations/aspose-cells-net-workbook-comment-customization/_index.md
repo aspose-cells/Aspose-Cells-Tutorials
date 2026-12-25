@@ -128,16 +128,21 @@ In deze tutorial heb je geleerd hoe je de kracht van Aspose.Cells voor .NET kunt
 De volgende stappen zijn onder meer het verder verdiepen in andere Aspose.Cells-functionaliteiten of het integreren van deze oplossing in grotere projecten.
 
 ## FAQ-sectie
-1. **Wat is Aspose.Cells voor .NET?**
-   - Een robuuste bibliotheek voor het programmatisch bewerken van Excel-bestanden, met een breed scala aan functies zoals het maken van werkmappen, gegevensbeheer en opmaak.
-2. **Hoe installeer ik Aspose.Cells in mijn project?**
-   - Gebruik de .NET CLI of Package Manager Console zoals beschreven in het installatiegedeelte hierboven.
-3. **Kan ik opmerkingen aan meerdere cellen tegelijk toevoegen?**
-   - Ja, itereer door een reeks cellen en gebruik `Comments.Add` voor elke doelcel.
-4. **Welke aanpassingsopties zijn er beschikbaar voor opmerkingen?**
-   - U kunt de tekstuitlijning, letterkleur, achtergrondkleur en meer aanpassen met de uitgebreide API van Aspose.Cells.
-5. **Hoe kan ik grote Excel-bestanden efficiënt verwerken?**
-   - Maak gebruik van streamingfuncties en beheer het geheugen effectief door objecten te verwijderen wanneer u ze niet meer nodig hebt.
+
+**Wat is Aspose.Cells voor .NET?**  
+Een robuuste bibliotheek voor het programmatisch bewerken van Excel-bestanden, met een breed scala aan functies zoals het maken van werkmappen, gegevensbeheer en opmaak.
+
+**Hoe installeer ik Aspose.Cells in mijn project?**  
+Gebruik de .NET CLI of Package Manager Console zoals beschreven in het installatiegedeelte hierboven.
+
+**Kan ik opmerkingen aan meerdere cellen tegelijk toevoegen?**  
+Ja, itereer door een reeks cellen en gebruik `Comments.Add` voor elke doelcel.
+
+**Welke aanpassingsopties zijn er beschikbaar voor opmerkingen?**  
+U kunt de tekstuitlijning, letterkleur, achtergrondkleur en meer aanpassen met de uitgebreide API van Aspose.Cells.
+
+**Hoe kan ik grote Excel-bestanden efficiënt verwerken?**  
+Maak gebruik van streamingfuncties en beheer het geheugen effectief door objecten te verwijderen wanneer u ze niet meer nodig hebt.
 
 ## Bronnen
 - [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/)

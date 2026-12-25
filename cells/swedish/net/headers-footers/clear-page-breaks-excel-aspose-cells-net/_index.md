@@ -122,16 +122,21 @@ Genom att följa den här guiden har du lärt dig hur du tar bort alla sidbrytni
 Vi uppmuntrar dig att prova den här lösningen och utforska Aspose.Cells omfattande möjligheter. Lycka till med kodningen!
 
 ## FAQ-sektion
-1. **Vad är Aspose.Cells för .NET?**
-   - Ett kraftfullt bibliotek för programmatisk manipulering av Excel-filer med C#.
-2. **Hur installerar jag Aspose.Cells i mitt projekt?**
-   - Använd .NET CLI eller pakethanteraren för att lägga till det som ett beroende.
-3. **Kan jag använda Aspose.Cells utan att köpa en licens?**
-   - Ja, börja med en gratis provperiod eller skaffa en tillfällig licens för utökad åtkomst.
-4. **Är den här metoden kompatibel med alla versioner av Excel-filer?**
-   - Ja, Aspose.Cells stöder olika format, inklusive .xls och .xlsx.
-5. **Vad händer om jag stöter på fel när jag sparar filen?**
-   - Se till att katalogsökvägarna är korrekta och kontrollera att du har tillräckliga skrivbehörigheter.
+
+**Vad är Aspose.Cells för .NET?**  
+Ett kraftfullt bibliotek för programmatisk manipulering av Excel-filer med C#.
+
+**Hur installerar jag Aspose.Cells i mitt projekt?**  
+Använd .NET CLI eller pakethanteraren för att lägga till det som ett beroende.
+
+**Kan jag använda Aspose.Cells utan att köpa en licens?**  
+Ja, börja med en gratis provperiod eller skaffa en tillfällig licens för utökad åtkomst.
+
+**Är den här metoden kompatibel med alla versioner av Excel-filer?**  
+Ja, Aspose.Cells stöder olika format, inklusive .xls och .xlsx.
+
+**Vad händer om jag stöter på fel när jag sparar filen?**  
+Se till att katalogsökvägarna är korrekta och kontrollera att du har tillräckliga skrivbehörigheter.
 
 ## Resurser
 - **Dokumentation:** [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/)

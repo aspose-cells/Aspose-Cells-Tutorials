@@ -170,16 +170,20 @@ Langkah selanjutnya termasuk menjelajahi fitur-fitur tambahan Aspose.Cells, sepe
 
 ## GYIK szekció
 
-1. **Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**
-   - Gunakan API streaming dan kelola memori secara efektif.
-2. **Bisakah Aspose.Cells bekerja dengan keduanya `.xls` és `.xlsx` file?**
-   - Ya, aplikasi ini mendukung berbagai format Excel dengan lancar.
-3. **Bagaimana jika lisensi saya habis masa berlakunya selama masa percobaan?**
-   - Aplikasi Anda akan tetap berjalan tetapi akan menambahkan tanda air ke dokumen.
-4. **Bagaimana cara mengekstrak teks dari bentuk non-SmartArt?**
-   - Akses bentuk secara langsung melalui indeksnya tanpa menggunakan `getResultOfSmartArt()`.
-5. **Apakah Aspose.Cells kompatibel dengan semua IDE Java?**
-   - Ya, ini terintegrasi dengan baik dengan IDE populer seperti IntelliJ IDEA dan Eclipse.
+**Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**  
+Gunakan API streaming dan kelola memori secara efektif.
+
+**Bisakah Aspose.Cells bekerja dengan keduanya `.xls` és `.xlsx` file?**  
+Ya, aplikasi ini mendukung berbagai format Excel dengan lancar.
+
+**Bagaimana jika lisensi saya habis masa berlakunya selama masa percobaan?**  
+Aplikasi Anda akan tetap berjalan tetapi akan menambahkan tanda air ke dokumen.
+
+**Bagaimana cara mengekstrak teks dari bentuk non-SmartArt?**  
+Akses bentuk secara langsung melalui indeksnya tanpa menggunakan `getResultOfSmartArt()`.
+
+**Apakah Aspose.Cells kompatibel dengan semua IDE Java?**  
+Ya, ini terintegrasi dengan baik dengan IDE populer seperti IntelliJ IDEA dan Eclipse.
 
 ## Erőforrás
 

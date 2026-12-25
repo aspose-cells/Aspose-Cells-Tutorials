@@ -195,20 +195,20 @@ System.out.println("2nd row set as the first visible row!");
 
 ## 常见问题解答部分
 
-1. **如何开始使用 Aspose.Cells for Java？**
-   - 首先通过 Maven 或 Gradle 将库添加到你的项目中，然后探索 [Aspose 文档](https://reference。aspose.com/cells/java/).
+**如何开始使用 Aspose.Cells for Java？**  
+首先通过 Maven 或 Gradle 将库添加到你的项目中，然后探索 [Aspose 文档](https://reference。aspose.com/cells/java/).
 
-2. **我可以在商业应用程序中使用 Aspose.Cells 吗？**
-   - 是的，但您需要购买许可证才能长期使用。
+**我可以在商业应用程序中使用 Aspose.Cells 吗？**  
+是的，但您需要购买许可证才能长期使用。
 
-3. **使用 Aspose.Cells 时有哪些常见问题？**
-   - 常见问题包括库版本不正确或初始化不正确。请确保您的设置符合文档指南。
+**使用 Aspose.Cells 时有哪些常见问题？**  
+常见问题包括库版本不正确或初始化不正确。请确保您的设置符合文档指南。
 
-4. **如何优化大型 Excel 文件的性能？**
-   - 利用流式 API 并通过适当处理对象来管理内存。
+**如何优化大型 Excel 文件的性能？**  
+利用流式 API 并通过适当处理对象来管理内存。
 
-5. **是否有可用于故障排除的支持？**
-   - Aspose 提供 [支持论坛](https://forum.aspose.com/c/cells/9) 您可以在这里提出问题并获得社区和开发人员的帮助。
+**是否有可用于故障排除的支持？**  
+Aspose 提供 [支持论坛](https://forum.aspose.com/c/cells/9) 您可以在这里提出问题并获得社区和开发人员的帮助。
 
 ## 资源
 - [Aspose.Cells文档](https://reference.aspose.com/cells/java/)

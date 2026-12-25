@@ -141,20 +141,20 @@ Pronto para implementar esta solução? Experimente hoje mesmo!
 
 ## Seção de perguntas frequentes
 
-1. **Qual é a principal vantagem de usar o Aspose.Cells for .NET para classificação de dados?**
-   - Ele fornece uma estrutura robusta para manipular arquivos do Excel programaticamente com alto desempenho e precisão, especialmente útil em grandes conjuntos de dados.
+**Qual é a principal vantagem de usar o Aspose.Cells for .NET para classificação de dados?**  
+Ele fornece uma estrutura robusta para manipular arquivos do Excel programaticamente com alto desempenho e precisão, especialmente útil em grandes conjuntos de dados.
 
-2. **Posso classificar dados em várias colunas simultaneamente?**
-   - Sim, você pode adicionar várias chaves ao seu objeto classificador para obter uma classificação de várias colunas.
+**Posso classificar dados em várias colunas simultaneamente?**  
+Sim, você pode adicionar várias chaves ao seu objeto classificador para obter uma classificação de várias colunas.
 
-3. **Como posso garantir que meus dados sejam classificados numericamente e não alfabeticamente?**
-   - Use o `SortAsNumber` propriedade da classe DataSorter para impor classificação numérica.
+**Como posso garantir que meus dados sejam classificados numericamente e não alfabeticamente?**  
+Use o `SortAsNumber` propriedade da classe DataSorter para impor classificação numérica.
 
-4. **O que devo fazer se meu conjunto de dados for muito grande e causar problemas de desempenho?**
-   - Otimize restringindo o intervalo que está sendo classificado e gerencie o uso da memória de forma eficaz.
+**O que devo fazer se meu conjunto de dados for muito grande e causar problemas de desempenho?**  
+Otimize restringindo o intervalo que está sendo classificado e gerencie o uso da memória de forma eficaz.
 
-5. **O Aspose.Cells é compatível com todas as versões de arquivos do Excel?**
-   - Sim, ele suporta uma ampla variedade de formatos de arquivo do Excel, incluindo versões mais antigas, como XLS.
+**O Aspose.Cells é compatível com todas as versões de arquivos do Excel?**  
+Sim, ele suporta uma ampla variedade de formatos de arquivo do Excel, incluindo versões mais antigas, como XLS.
 
 ## Recursos
 - [Documentação do Aspose.Cells para .NET](https://reference.aspose.com/cells/net/)

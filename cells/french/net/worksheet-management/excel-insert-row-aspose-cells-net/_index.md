@@ -93,16 +93,22 @@ Lorsque vous travaillez avec de grands ensembles de données, tenez compte des c
 Vous savez maintenant comment insérer efficacement des lignes dans une feuille de calcul Excel avec Aspose.Cells pour .NET. Ce guide explique la configuration de la bibliothèque, la mise en œuvre de l'insertion de lignes et fournit des informations sur les applications pratiques et les considérations de performances.
 **Prochaines étapes :** Découvrez d’autres fonctionnalités d’Aspose.Cells, telles que la mise en forme des cellules ou la validation des données, pour améliorer encore vos capacités d’automatisation Excel.
 ## Section FAQ (H2)
-1. **Comment gérer des fichiers Excel volumineux avec Aspose.Cells ?**
-   - Utilisez des techniques de streaming et des opérations par lots pour gérer efficacement la mémoire.
-2. **Puis-je insérer plusieurs lignes à la fois en utilisant Aspose.Cells ?**
-   - Oui, utilisez le `InsertRows` méthode permettant d'insérer plusieurs lignes simultanément.
-3. **Que faire si le format de mon fichier Excel est différent (par exemple, .xlsx) ?**
-   - Aspose.Cells prend en charge différents formats ; ajustez simplement l'extension et l'initialisation de votre chemin de fichier en conséquence.
-4. **Y a-t-il une limite au nombre de lignes que je peux insérer ?**
-   - La limite dépend généralement de la mémoire système, mais Aspose.Cells gère efficacement les fichiers volumineux avec une gestion appropriée des ressources.
-5. **Comment gérer les exceptions lors des opérations Excel ?**
-   - Implémentez des blocs try-catch autour de votre code pour gérer les erreurs avec élégance et garantir que les ressources sont libérées correctement.
+
+**Comment gérer des fichiers Excel volumineux avec Aspose.Cells ?**  
+Utilisez des techniques de streaming et des opérations par lots pour gérer efficacement la mémoire.
+
+**Puis-je insérer plusieurs lignes à la fois en utilisant Aspose.Cells ?**  
+Oui, utilisez le `InsertRows` méthode permettant d'insérer plusieurs lignes simultanément.
+
+**Que faire si le format de mon fichier Excel est différent (par exemple, .xlsx) ?**  
+Aspose.Cells prend en charge différents formats ; ajustez simplement l'extension et l'initialisation de votre chemin de fichier en conséquence.
+
+**Y a-t-il une limite au nombre de lignes que je peux insérer ?**  
+La limite dépend généralement de la mémoire système, mais Aspose.Cells gère efficacement les fichiers volumineux avec une gestion appropriée des ressources.
+
+**Comment gérer les exceptions lors des opérations Excel ?**  
+Implémentez des blocs try-catch autour de votre code pour gérer les erreurs avec élégance et garantir que les ressources sont libérées correctement.
+
 ## Ressources
 - [Documentation d'Aspose.Cells pour .NET](https://reference.aspose.com/cells/net/)
 - [Télécharger Aspose.Cells pour .NET](https://releases.aspose.com/cells/net/)

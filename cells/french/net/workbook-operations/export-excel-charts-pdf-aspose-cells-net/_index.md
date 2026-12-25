@@ -126,16 +126,20 @@ Découvrez des fonctionnalités supplémentaires d'Aspose.Cells, telles que la c
 
 ## Section FAQ
 
-1. **Comment obtenir une licence temporaire pour Aspose.Cells ?**
-   - Visitez le [page de licence temporaire](https://purchase.aspose.com/temporary-license/) postuler.
-2. **Puis-je exporter plusieurs graphiques à la fois ?**
-   - Oui, parcourez le `Charts` collection dans votre feuille de calcul et exportez chacun d'eux.
-3. **Vers quels formats de fichiers Aspose.Cells peut-il exporter en plus du format PDF ?**
-   - Il prend en charge divers formats, notamment XPS, HTML, CSV, etc.
-4. **Comment gérer des fichiers Excel volumineux sans problèmes de performances ?**
-   - Optimisez l’utilisation des ressources en traitant les données par blocs et en utilisant des techniques efficaces de gestion de la mémoire.
-5. **Existe-t-il un moyen de personnaliser la sortie PDF ?**
-   - Aspose.Cells permet de personnaliser les paramètres PDF grâce à des options de configuration supplémentaires disponibles dans leur documentation.
+**Comment obtenir une licence temporaire pour Aspose.Cells ?**  
+Visitez le [page de licence temporaire](https://purchase.aspose.com/temporary-license/) postuler.
+
+**Puis-je exporter plusieurs graphiques à la fois ?**  
+Oui, parcourez le `Charts` collection dans votre feuille de calcul et exportez chacun d'eux.
+
+**Vers quels formats de fichiers Aspose.Cells peut-il exporter en plus du format PDF ?**  
+Il prend en charge divers formats, notamment XPS, HTML, CSV, etc.
+
+**Comment gérer des fichiers Excel volumineux sans problèmes de performances ?**  
+Optimisez l’utilisation des ressources en traitant les données par blocs et en utilisant des techniques efficaces de gestion de la mémoire.
+
+**Existe-t-il un moyen de personnaliser la sortie PDF ?**  
+Aspose.Cells permet de personnaliser les paramètres PDF grâce à des options de configuration supplémentaires disponibles dans leur documentation.
 
 ## Ressources
 - [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/)

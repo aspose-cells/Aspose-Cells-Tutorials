@@ -153,20 +153,20 @@ Készen állsz arra, hogy mélyebben belemerülj az Excel automatizálásába? P
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells .NET-hez?**  
-   Hatékony függvénykönyvtár Excel-fájlok programozott létrehozásához, módosításához és konvertálásához.
+**Mi az Aspose.Cells .NET-hez?**  
+Hatékony függvénykönyvtár Excel-fájlok programozott létrehozásához, módosításához és konvertálásához.
 
-2. **Beállíthatom az oszlopszélességet licenc nélkül?**  
-   Igen, de korlátozásokkal. Fontolja meg egy ideiglenes vagy állandó licenc beszerzését a teljes hozzáférés érdekében.
+**Beállíthatom az oszlopszélességet licenc nélkül?**  
+Igen, de korlátozásokkal. Fontolja meg egy ideiglenes vagy állandó licenc beszerzését a teljes hozzáférés érdekében.
 
-3. **Hogyan biztosíthatom, hogy a módosításaim megfelelően mentésre kerüljenek?**  
-   Mindig hívd a `Save` metódus a munkafüzet objektumon a módosítások megőrzése érdekében.
+**Hogyan biztosíthatom, hogy a módosításaim megfelelően mentésre kerüljenek?**  
+Mindig hívd a `Save` metódus a munkafüzet objektumon a módosítások megőrzése érdekében.
 
-4. **Mi van, ha az oszlopszélesség pixelben való beállítása nem működik?**  
-   Ellenőrizd az oszlopindexet és a pixelértékeket, és győződj meg róla, hogy azok a dokumentumod érvényes tartományain belül vannak.
+**Mi van, ha az oszlopszélesség pixelben való beállítása nem működik?**  
+Ellenőrizd az oszlopindexet és a pixelértékeket, és győződj meg róla, hogy azok a dokumentumod érvényes tartományain belül vannak.
 
-5. **Használhatom az Aspose.Cells-t más programozási nyelvekkel?**  
-   Igen, az Aspose.Cells több nyelvet is támogat, beleértve a Javát, a Pythont és egyebeket.
+**Használhatom az Aspose.Cells-t más programozási nyelvekkel?**  
+Igen, az Aspose.Cells több nyelvet is támogat, beleértve a Javát, a Pythont és egyebeket.
 
 ## Erőforrás
 

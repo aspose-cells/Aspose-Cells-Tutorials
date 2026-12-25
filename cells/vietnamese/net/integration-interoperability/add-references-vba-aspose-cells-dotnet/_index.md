@@ -117,16 +117,21 @@ Trong hướng dẫn này, bạn đã học cách thêm tham chiếu đã đăng
 **Kêu gọi hành động**: Triển khai các bước này vào dự án của bạn ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp
-1. **Lợi ích chính của việc sử dụng Aspose.Cells cho .NET là gì?**
-   - Nó đơn giản hóa các tác vụ phức tạp như thêm tham chiếu vào các dự án VBA và tăng cường khả năng tự động hóa.
-2. **Tôi có thể sử dụng Aspose.Cells miễn phí không?**
-   - Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí. Đối với các tính năng mở rộng, hãy cân nhắc mua giấy phép tạm thời hoặc vĩnh viễn.
-3. **Những vấn đề thường gặp khi thêm tài liệu tham khảo đã đăng ký là gì?**
-   - Đường dẫn không chính xác đến DLL hoặc TLB và GUID không khớp là những thách thức thường gặp.
-4. **Aspose.Cells for .NET cải thiện khả năng tự động hóa Excel như thế nào?**
-   - Nó cung cấp các công cụ mạnh mẽ để tích hợp các thư viện bên ngoài, tự động hóa các tác vụ và xử lý dữ liệu phức tạp một cách hiệu quả.
-5. **Tôi có thể tìm thêm tài nguyên về Aspose.Cells ở đâu?**
-   - Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/cells/net/) hoặc khám phá thêm các diễn đàn hỗ trợ và tải xuống.
+
+**Lợi ích chính của việc sử dụng Aspose.Cells cho .NET là gì?**  
+Nó đơn giản hóa các tác vụ phức tạp như thêm tham chiếu vào các dự án VBA và tăng cường khả năng tự động hóa.
+
+**Tôi có thể sử dụng Aspose.Cells miễn phí không?**  
+Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí. Đối với các tính năng mở rộng, hãy cân nhắc mua giấy phép tạm thời hoặc vĩnh viễn.
+
+**Những vấn đề thường gặp khi thêm tài liệu tham khảo đã đăng ký là gì?**  
+Đường dẫn không chính xác đến DLL hoặc TLB và GUID không khớp là những thách thức thường gặp.
+
+**Aspose.Cells for .NET cải thiện khả năng tự động hóa Excel như thế nào?**  
+Nó cung cấp các công cụ mạnh mẽ để tích hợp các thư viện bên ngoài, tự động hóa các tác vụ và xử lý dữ liệu phức tạp một cách hiệu quả.
+
+**Tôi có thể tìm thêm tài nguyên về Aspose.Cells ở đâu?**  
+Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/cells/net/) hoặc khám phá thêm các diễn đàn hỗ trợ và tải xuống.
 
 ## Tài nguyên
 - Tài liệu: [Tài liệu Aspose.Cells cho .NET](https://reference.aspose.com/cells/net/)

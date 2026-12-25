@@ -126,16 +126,21 @@ Nauczyłeś się, jak używać Aspose.Cells .NET do śledzenia zależnych komór
 Poznaj możliwości zintegrowania tych technik z większymi aplikacjami lub poznaj bliżej funkcje Aspose.Cells, takie jak manipulowanie wykresami lub zaawansowane formatowanie.
 
 ## Sekcja FAQ
-1. **Jakie jest główne zastosowanie śledzenia zależności komórkowych?**
-   - Zrozumienie powiązań danych wpływających na obliczenia w skoroszycie programu Excel.
-2. **Czy mogę śledzić zależności dla wielu komórek jednocześnie?**
-   - Tak, przeprowadź iterację po zakresie i zastosuj sprawdzanie zależności do każdej komórki.
-3. **Co powinienem zrobić, jeśli biblioteka Aspose.Cells nie jest rozpoznawana?**
-   - Upewnij się, że instalacja poprzez NuGet jest prawidłowa i że odniesienia do projektu są prawidłowe.
-4. **Czy korzystanie z Aspose.Cells dla .NET wiąże się z jakimiś kosztami?**
-   - Dostępna jest bezpłatna wersja próbna, jednak w celu długoterminowego użytkowania wymagany jest zakup licencji.
-5. **Jak radzić sobie z błędami podczas śledzenia zależności?**
-   - Zaimplementuj bloki try-catch, aby zarządzać wyjątkami i zapewnić płynne wykonywanie.
+
+**Jakie jest główne zastosowanie śledzenia zależności komórkowych?**  
+Zrozumienie powiązań danych wpływających na obliczenia w skoroszycie programu Excel.
+
+**Czy mogę śledzić zależności dla wielu komórek jednocześnie?**  
+Tak, przeprowadź iterację po zakresie i zastosuj sprawdzanie zależności do każdej komórki.
+
+**Co powinienem zrobić, jeśli biblioteka Aspose.Cells nie jest rozpoznawana?**  
+Upewnij się, że instalacja poprzez NuGet jest prawidłowa i że odniesienia do projektu są prawidłowe.
+
+**Czy korzystanie z Aspose.Cells dla .NET wiąże się z jakimiś kosztami?**  
+Dostępna jest bezpłatna wersja próbna, jednak w celu długoterminowego użytkowania wymagany jest zakup licencji.
+
+**Jak radzić sobie z błędami podczas śledzenia zależności?**  
+Zaimplementuj bloki try-catch, aby zarządzać wyjątkami i zapewnić płynne wykonywanie.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/)

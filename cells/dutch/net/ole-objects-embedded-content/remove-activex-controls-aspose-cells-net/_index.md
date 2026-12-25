@@ -130,16 +130,21 @@ Wanneer u zich houdt aan de best practices voor .NET, bent u verzekerd van soepe
 Door deze handleiding te volgen, hebt u geleerd hoe u effectief ActiveX-besturingselementen uit Excel-werkmappen verwijdert met Aspose.Cells voor .NET. Deze mogelijkheid kan uw workflow aanzienlijk vereenvoudigen bij het werken met complexe spreadsheets. Om uw vaardigheden verder te verbeteren, kunt u meer functies van de Aspose.Cells-bibliotheek verkennen en deze integreren in uw projecten.
 
 ## FAQ-sectie
-1. **Wat is een ActiveX-besturingselement?**
-   - Een ActiveX-besturingselement is een softwarecomponent waarmee u interactieve elementen, zoals knoppen of keuzelijsten, aan Excel-bestanden kunt toevoegen.
-2. **Kan ik Aspose.Cells gebruiken met .NET Core?**
-   - Ja, Aspose.Cells voor .NET ondersteunt .NET Core en latere versies.
-3. **Zijn er kosten verbonden aan het gebruik van Aspose.Cells?**
-   - Er is een gratis proefversie beschikbaar, maar voor langdurig gebruik moet u een licentie kopen of een tijdelijke licentie aanschaffen.
-4. **Hoe ga ik om met fouten bij het verwijderen van ActiveX-besturingselementen?**
-   - Gebruik try-catch-blokken om uitzonderingen en logfouten op een elegante manier te beheren voor probleemoplossing.
-5. **Kan ik meerdere ActiveX-besturingselementen tegelijk verwijderen?**
-   - Ja, herhaal de `Shapes` verzameling en pas indien nodig verwijderingslogica toe.
+
+**Wat is een ActiveX-besturingselement?**  
+Een ActiveX-besturingselement is een softwarecomponent waarmee u interactieve elementen, zoals knoppen of keuzelijsten, aan Excel-bestanden kunt toevoegen.
+
+**Kan ik Aspose.Cells gebruiken met .NET Core?**  
+Ja, Aspose.Cells voor .NET ondersteunt .NET Core en latere versies.
+
+**Zijn er kosten verbonden aan het gebruik van Aspose.Cells?**  
+Er is een gratis proefversie beschikbaar, maar voor langdurig gebruik moet u een licentie kopen of een tijdelijke licentie aanschaffen.
+
+**Hoe ga ik om met fouten bij het verwijderen van ActiveX-besturingselementen?**  
+Gebruik try-catch-blokken om uitzonderingen en logfouten op een elegante manier te beheren voor probleemoplossing.
+
+**Kan ik meerdere ActiveX-besturingselementen tegelijk verwijderen?**  
+Ja, herhaal de `Shapes` verzameling en pas indien nodig verwijderingslogica toe.
 
 ## Bronnen
 - [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/)

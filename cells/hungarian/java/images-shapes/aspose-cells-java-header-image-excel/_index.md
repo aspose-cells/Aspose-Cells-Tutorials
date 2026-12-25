@@ -138,16 +138,21 @@ Az útmutató követésével megtanultad, hogyan fejlesztheted Excel-munkafüzet
 **Következő lépések:** Kísérletezzen különböző oldalbeállításokkal, vagy integrálja ezt a funkciót nagyobb projektekbe az átfogóbb megértés érdekében.
 
 ## GYIK szekció
-1. **Mi a célja az "&G" használatának a fejlécekben?**
-   - Képek Excel fejlécekbe való beszúrására szolgál, ami javítja a dokumentum esztétikáját.
-2. **Hogyan biztosíthatom, hogy a munkafüzetem megfelelően mentésre kerüljön?**
-   - Ellenőrizze a kimeneti könyvtár elérési útját és jogosultságait; mentse el a fájlokat az Aspose.Cells által támogatott kiterjesztésekkel (pl. `.xls`, `.xlsx`).
-3. **Használhatom ezt a kódot nagy adathalmazokhoz Excelben?**
-   - Igen, de a teljesítmény fenntartása érdekében érdemes lehet optimalizálni a képeket és kezelni a memóriahasználatot.
-4. **Mi van, ha a képem nem jelenik meg mentés után?**
-   - Győződjön meg arról, hogy a kép elérési útja helyes, és hogy az Excel támogatja a formátumát.
-5. **Az Aspose.Cells Java kompatibilis az összes operációs rendszerrel?**
-   - Az Aspose.Cells for Java minden olyan platformon fut, amely támogatja a Java-t, beleértve a Windows, macOS és Linux rendszereket.
+
+**Mi a célja az "&G" használatának a fejlécekben?**  
+Képek Excel fejlécekbe való beszúrására szolgál, ami javítja a dokumentum esztétikáját.
+
+**Hogyan biztosíthatom, hogy a munkafüzetem megfelelően mentésre kerüljön?**  
+Ellenőrizze a kimeneti könyvtár elérési útját és jogosultságait; mentse el a fájlokat az Aspose.Cells által támogatott kiterjesztésekkel (pl. `.xls`, `.xlsx`).
+
+**Használhatom ezt a kódot nagy adathalmazokhoz Excelben?**  
+Igen, de a teljesítmény fenntartása érdekében érdemes lehet optimalizálni a képeket és kezelni a memóriahasználatot.
+
+**Mi van, ha a képem nem jelenik meg mentés után?**  
+Győződjön meg arról, hogy a kép elérési útja helyes, és hogy az Excel támogatja a formátumát.
+
+**Az Aspose.Cells Java kompatibilis az összes operációs rendszerrel?**  
+Az Aspose.Cells for Java minden olyan platformon fut, amely támogatja a Java-t, beleértve a Windows, macOS és Linux rendszereket.
 
 ## Erőforrás
 - [Aspose dokumentáció](https://reference.aspose.com/cells/java/)

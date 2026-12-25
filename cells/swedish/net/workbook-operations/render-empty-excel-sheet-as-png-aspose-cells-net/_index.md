@@ -129,20 +129,20 @@ Redo att prova att implementera lösningen? Fördjupa dig genom att utforska fle
 
 ## FAQ-sektion
 
-1. **Vad händer om jag vill rendera flera ark som bilder?**
-   - Gå bara igenom varje arbetsblad i din arbetsbok och tillämpa `SheetRender` processen individuellt.
+**Vad händer om jag vill rendera flera ark som bilder?**  
+Gå bara igenom varje arbetsblad i din arbetsbok och tillämpa `SheetRender` processen individuellt.
 
-2. **Kan jag anpassa storleken på utdatabilden?**
-   - Ja, justera måtten med hjälp av egenskaper som `HorizontalResolution` och `VerticalResolution`.
+**Kan jag anpassa storleken på utdatabilden?**  
+Ja, justera måtten med hjälp av egenskaper som `HorizontalResolution` och `VerticalResolution`.
 
-3. **Finns det en gräns för hur många ark jag kan rendera?**
-   - Det finns ingen inneboende gräns, men se till att ditt system har tillräckligt med resurser för att hantera stora arbetsböcker.
+**Finns det en gräns för hur många ark jag kan rendera?**  
+Det finns ingen inneboende gräns, men se till att ditt system har tillräckligt med resurser för att hantera stora arbetsböcker.
 
-4. **Hur felsöker jag renderingsfel med Aspose.Cells?**
-   - Kontrollera undantagsmeddelanden för ledtrådar och konsultera den officiella dokumentationen eller supportforumen om det behövs.
+**Hur felsöker jag renderingsfel med Aspose.Cells?**  
+Kontrollera undantagsmeddelanden för ledtrådar och konsultera den officiella dokumentationen eller supportforumen om det behövs.
 
-5. **Kan jag använda den här metoden i en webbapplikation?**
-   - Absolut! Se till att du har korrekt resurshantering för att undvika minnesläckor.
+**Kan jag använda den här metoden i en webbapplikation?**  
+Absolut! Se till att du har korrekt resurshantering för att undvika minnesläckor.
 
 ## Resurser
 - [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/)

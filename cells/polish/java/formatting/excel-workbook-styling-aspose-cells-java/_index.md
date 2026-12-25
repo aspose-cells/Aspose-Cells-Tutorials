@@ -151,20 +151,21 @@ W tym samouczku zbadaliśmy, jak wykorzystać Aspose.Cells Java do efektywnej in
 **Następne kroki**Spróbuj wdrożyć te funkcje w rzeczywistym projekcie lub poeksperymentuj z dodatkowymi opcjami stylizacji dostępnymi w Aspose.Cells.
 
 ## Sekcja FAQ
-1. **Jakie jest główne zastosowanie Aspose.Cells w Javie?**
-   - Służy do programowego tworzenia, edytowania i formatowania plików Excel.
 
-2. **Czy mogę stosować style do całych arkuszy kalkulacyjnych?**
-   - Tak, możesz stosować style do określonych zakresów lub całych arkuszy.
+**Jakie jest główne zastosowanie Aspose.Cells w Javie?**  
+Służy do programowego tworzenia, edytowania i formatowania plików Excel.
 
-3. **Jak obsługiwać duże zbiory danych za pomocą Aspose.Cells?**
-   - Optymalizuj, zarządzając danymi w blokach i stosując efektywne praktyki zarządzania pamięcią.
+**Czy mogę stosować style do całych arkuszy kalkulacyjnych?**  
+Tak, możesz stosować style do określonych zakresów lub całych arkuszy.
 
-4. **Czy można eksportować pliki Excela ze stylami do innych formatów?**
-   - Aspose.Cells obsługuje eksportowanie do różnych formatów plików, takich jak PDF, CSV itp.
+**Jak obsługiwać duże zbiory danych za pomocą Aspose.Cells?**  
+Optymalizuj, zarządzając danymi w blokach i stosując efektywne praktyki zarządzania pamięcią.
 
-5. **Jakie są najczęstsze problemy przy stylizowaniu komórek?**
-   - Upewnij się, że style są poprawnie skonfigurowane i mają prawidłowe właściwości, a obramowania/style nie nakładają się nieoczekiwanie.
+**Czy można eksportować pliki Excela ze stylami do innych formatów?**  
+Aspose.Cells obsługuje eksportowanie do różnych formatów plików, takich jak PDF, CSV itp.
+
+**Jakie są najczęstsze problemy przy stylizowaniu komórek?**  
+Upewnij się, że style są poprawnie skonfigurowane i mają prawidłowe właściwości, a obramowania/style nie nakładają się nieoczekiwanie.
 
 ## Zasoby
 - **Dokumentacja**: [Aspose.Cells Dokumentacja Java](https://reference.aspose.com/cells/java/)

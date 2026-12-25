@@ -158,20 +158,20 @@ Bạn đã sẵn sàng triển khai các giải pháp này chưa? Hãy bắt đ�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi có thể sử dụng Aspose.Cells mà không cần Java không?**
-   - Không, hướng dẫn này dành riêng cho việc triển khai Java bằng Aspose.Cells cho Java.
+**Tôi có thể sử dụng Aspose.Cells mà không cần Java không?**  
+Không, hướng dẫn này dành riêng cho việc triển khai Java bằng Aspose.Cells cho Java.
 
-2. **Làm thế nào để cập nhật phiên bản thư viện Aspose.Cells của tôi trong Maven?**
-   - Cập nhật `<version>` gắn thẻ vào `pom.xml` tập tin có số phiên bản mong muốn.
+**Làm thế nào để cập nhật phiên bản thư viện Aspose.Cells của tôi trong Maven?**  
+Cập nhật `<version>` gắn thẻ vào `pom.xml` tập tin có số phiên bản mong muốn.
 
-3. **Một số vấn đề thường gặp khi xuất tệp PDF là gì?**
-   - Đảm bảo tất cả dữ liệu được tính toán trước khi lưu và kiểm tra xem mọi cài đặt có phù hợp với nhu cầu xuất của bạn không.
+**Một số vấn đề thường gặp khi xuất tệp PDF là gì?**  
+Đảm bảo tất cả dữ liệu được tính toán trước khi lưu và kiểm tra xem mọi cài đặt có phù hợp với nhu cầu xuất của bạn không.
 
-4. **Có giới hạn số lượng bảng trục mà tôi có thể tùy chỉnh cho mỗi sổ làm việc không?**
-   - Không có hạn chế đáng kể nào, nhưng hãy quản lý tài nguyên một cách hiệu quả để có hiệu suất tối ưu.
+**Có giới hạn số lượng bảng trục mà tôi có thể tùy chỉnh cho mỗi sổ làm việc không?**  
+Không có hạn chế đáng kể nào, nhưng hãy quản lý tài nguyên một cách hiệu quả để có hiệu suất tối ưu.
 
-5. **Làm thế nào để khắc phục lỗi tùy chỉnh nhãn?**
-   - Kiểm tra lại phương pháp ghi đè trong `GlobalizationSettings` phần mở rộng và đảm bảo chúng khớp với định dạng mong đợi của Aspose.Cells.
+**Làm thế nào để khắc phục lỗi tùy chỉnh nhãn?**  
+Kiểm tra lại phương pháp ghi đè trong `GlobalizationSettings` phần mở rộng và đảm bảo chúng khớp với định dạng mong đợi của Aspose.Cells.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/java/)

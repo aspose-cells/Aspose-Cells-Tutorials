@@ -154,20 +154,20 @@ Klaar om dieper te duiken? Probeer deze oplossingen vandaag nog in uw projecten 
 
 ## FAQ-sectie
 
-1. **Waarvoor wordt Aspose.Cells voor Java gebruikt?**
-   - Het is een krachtige bibliotheek waarmee u programmatisch Excel-bestanden kunt maken, wijzigen en converteren.
+**Waarvoor wordt Aspose.Cells voor Java gebruikt?**  
+Het is een krachtige bibliotheek waarmee u programmatisch Excel-bestanden kunt maken, wijzigen en converteren.
 
-2. **Hoe pas ik andere soorten filters toe met Aspose.Cells?**
-   - Gebruik de `custom` methode met verschillende `FilterOperatorType` waarden zoals `CONTAINS`, `ENDS_WITH`, enz.
+**Hoe pas ik andere soorten filters toe met Aspose.Cells?**  
+Gebruik de `custom` methode met verschillende `FilterOperatorType` waarden zoals `CONTAINS`, `ENDS_WITH`, enz.
 
-3. **Kan ik Aspose.Cells voor Java gebruiken in een cloudomgeving?**
-   - Ja, het kan worden geïntegreerd in cloudgebaseerde applicaties met behulp van virtuele machines of containers die Java ondersteunen.
+**Kan ik Aspose.Cells voor Java gebruiken in een cloudomgeving?**  
+Ja, het kan worden geïntegreerd in cloudgebaseerde applicaties met behulp van virtuele machines of containers die Java ondersteunen.
 
-4. **Wat zijn enkele veelvoorkomende problemen bij het instellen van filters en hoe kan ik deze oplossen?**
-   - Zorg ervoor dat het juiste celbereik is opgegeven. Controleer de filtercriteria nogmaals om ervoor te zorgen dat de gegevenstypen correct worden gekoppeld.
+**Wat zijn enkele veelvoorkomende problemen bij het instellen van filters en hoe kan ik deze oplossen?**  
+Zorg ervoor dat het juiste celbereik is opgegeven. Controleer de filtercriteria nogmaals om ervoor te zorgen dat de gegevenstypen correct worden gekoppeld.
 
-5. **Is Aspose.Cells voor Java gratis beschikbaar?**
-   - Er is een proefversie met beperkingen beschikbaar, maar om volledige functionaliteit te kunnen gebruiken, moet u een licentie aanschaffen.
+**Is Aspose.Cells voor Java gratis beschikbaar?**  
+Er is een proefversie met beperkingen beschikbaar, maar om volledige functionaliteit te kunnen gebruiken, moet u een licentie aanschaffen.
 
 ## Bronnen
 

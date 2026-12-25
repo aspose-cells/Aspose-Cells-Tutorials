@@ -126,16 +126,21 @@ Genom att följa den här guiden har du lärt dig hur du anger ett specifikt uts
 Redo att dyka djupare? Använd dessa tekniker i dina projekt och se hur de kan förändra din Excel-filhantering!
 
 ## FAQ-sektion
-1. **Hur installerar jag Aspose.Cells på mitt projekt?**
-   - Använd NuGet Package Manager eller .NET CLI som visas ovan för att integrera Aspose.Cells i din lösning.
-2. **Kan jag använda Aspose.Cells gratis?**
-   - Ja, en gratis provperiod är tillgänglig med begränsad funktionalitet. Överväg att begära en tillfällig licens för fullständig åtkomst under utvecklingsfasen.
-3. **Vilka är vanliga problem när man ställer in utskriftsområden?**
-   - Se till att kalkylbladsindexet och cellintervallet som anges i `PrintArea` är korrekta för att undvika fel.
-4. **Hur hanterar jag minneshantering med Aspose.Cells?**
-   - Kassera arbetsboksobjekt på rätt sätt efter användning, särskilt i storskaliga applikationer, för att förhindra minnesläckor.
-5. **Vilka andra funktioner erbjuder Aspose.Cells?**
-   - Utöver att ställa in utskriftsområden inkluderar den dataimport/export, skapande av diagram och avancerat stöd för Excel-formler.
+
+**Hur installerar jag Aspose.Cells på mitt projekt?**  
+Använd NuGet Package Manager eller .NET CLI som visas ovan för att integrera Aspose.Cells i din lösning.
+
+**Kan jag använda Aspose.Cells gratis?**  
+Ja, en gratis provperiod är tillgänglig med begränsad funktionalitet. Överväg att begära en tillfällig licens för fullständig åtkomst under utvecklingsfasen.
+
+**Vilka är vanliga problem när man ställer in utskriftsområden?**  
+Se till att kalkylbladsindexet och cellintervallet som anges i `PrintArea` är korrekta för att undvika fel.
+
+**Hur hanterar jag minneshantering med Aspose.Cells?**  
+Kassera arbetsboksobjekt på rätt sätt efter användning, särskilt i storskaliga applikationer, för att förhindra minnesläckor.
+
+**Vilka andra funktioner erbjuder Aspose.Cells?**  
+Utöver att ställa in utskriftsområden inkluderar den dataimport/export, skapande av diagram och avancerat stöd för Excel-formler.
 
 ## Resurser
 - **Dokumentation:** [Aspose.Cells .NET-referens](https://reference.aspose.com/cells/net/)

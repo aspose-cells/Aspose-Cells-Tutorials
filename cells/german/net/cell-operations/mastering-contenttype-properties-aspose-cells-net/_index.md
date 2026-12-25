@@ -141,16 +141,21 @@ Sie beherrschen nun das Hinzufügen und Verwalten von ContentType-Eigenschaften 
 Bereit, Ihre Excel-Lösungen zu verbessern? Implementieren Sie diese Lösung in Ihrem nächsten Projekt und überzeugen Sie sich selbst!
 
 ## FAQ-Bereich
-1. **Was ist eine ContentType-Eigenschaft in Aspose.Cells für .NET?**
-   - Es handelt sich um eine benutzerdefinierte Eigenschaft, die Sie einer Excel-Arbeitsmappe zur Verwaltung von Metadaten oder zusätzlichen Informationen hinzufügen können.
-2. **Kann ich ContentType-Eigenschaften mit anderen von Aspose.Cells unterstützten Programmiersprachen verwenden?**
-   - Ja, ähnliche Funktionen sind in verschiedenen Programmiersprachen wie Java und C++ verfügbar.
-3. **Wie gehe ich mit Fehlern beim Hinzufügen von ContentType-Eigenschaften um?**
-   - Umfassen Sie Ihren Code in Try-Catch-Blöcken, um Ausnahmen elegant zu verwalten.
-4. **Wie viele ContentType-Eigenschaften sind pro Arbeitsmappe maximal zulässig?**
-   - Es gibt keine bestimmte Begrenzung, aber stellen Sie aus Leistungsgründen sicher, dass sie umsichtig eingesetzt werden.
-5. **Kann ich ContentType-Eigenschaften aus einer vorhandenen Arbeitsmappe entfernen?**
-   - Ja, Sie können die von Aspose.Cells bereitgestellten Methoden verwenden, um diese Eigenschaften zu löschen oder zu ändern.
+
+**Was ist eine ContentType-Eigenschaft in Aspose.Cells für .NET?**  
+Es handelt sich um eine benutzerdefinierte Eigenschaft, die Sie einer Excel-Arbeitsmappe zur Verwaltung von Metadaten oder zusätzlichen Informationen hinzufügen können.
+
+**Kann ich ContentType-Eigenschaften mit anderen von Aspose.Cells unterstützten Programmiersprachen verwenden?**  
+Ja, ähnliche Funktionen sind in verschiedenen Programmiersprachen wie Java und C++ verfügbar.
+
+**Wie gehe ich mit Fehlern beim Hinzufügen von ContentType-Eigenschaften um?**  
+Umfassen Sie Ihren Code in Try-Catch-Blöcken, um Ausnahmen elegant zu verwalten.
+
+**Wie viele ContentType-Eigenschaften sind pro Arbeitsmappe maximal zulässig?**  
+Es gibt keine bestimmte Begrenzung, aber stellen Sie aus Leistungsgründen sicher, dass sie umsichtig eingesetzt werden.
+
+**Kann ich ContentType-Eigenschaften aus einer vorhandenen Arbeitsmappe entfernen?**  
+Ja, Sie können die von Aspose.Cells bereitgestellten Methoden verwenden, um diese Eigenschaften zu löschen oder zu ändern.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/cells/net/)

@@ -171,16 +171,20 @@ Gotowy, aby rozwinąć swoje umiejętności? Zanurz się w [Dokumentacja Aspose.
 
 ## Sekcja FAQ
 
-1. **Jak zainstalować wersję próbną Aspose.Cells Java?**
-   - Pobierz z [Strona bezpłatnej wersji próbnej Aspose](https://releases.aspose.com/cells/java/).
-2. **Czy mogę zapisać określone strony w formacie PDF, korzystając z Aspose.Cells dla Java?**
-   - Tak, poprzez wdrożenie `IPageSavingCallback` interfejs.
-3. **Jakie są najczęstsze problemy przy zapisywaniu skoroszytów w formacie PDF?**
-   - Częstą przyczyną są błędy ścieżki pliku i ograniczenia licencyjne.
-4. **Jak obsługiwać duże pliki Excela za pomocą Aspose.Cells?**
-   - Zoptymalizuj wykorzystanie pamięci i odpowiednio skonfiguruj ustawienia JVM.
-5. **Gdzie mogę uzyskać pomoc dotyczącą Aspose.Cells Java?**
-   - Odwiedź [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9) po pomoc.
+**Jak zainstalować wersję próbną Aspose.Cells Java?**  
+Pobierz z [Strona bezpłatnej wersji próbnej Aspose](https://releases.aspose.com/cells/java/).
+
+**Czy mogę zapisać określone strony w formacie PDF, korzystając z Aspose.Cells dla Java?**  
+Tak, poprzez wdrożenie `IPageSavingCallback` interfejs.
+
+**Jakie są najczęstsze problemy przy zapisywaniu skoroszytów w formacie PDF?**  
+Częstą przyczyną są błędy ścieżki pliku i ograniczenia licencyjne.
+
+**Jak obsługiwać duże pliki Excela za pomocą Aspose.Cells?**  
+Zoptymalizuj wykorzystanie pamięci i odpowiednio skonfiguruj ustawienia JVM.
+
+**Gdzie mogę uzyskać pomoc dotyczącą Aspose.Cells Java?**  
+Odwiedź [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9) po pomoc.
 
 ## Zasoby
 - **Dokumentacja:** Kompleksowy przewodnik na [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/java)

@@ -209,21 +209,21 @@ Khám phá thêm nhiều tính năng của Aspose.Cells bằng cách xem [tài l
 
 ### Những câu hỏi thường gặp
 
-1. **Tôi có thể lưu sổ làm việc ở các định dạng khác không? `.xls`?**
-   - Có, Aspose.Cells hỗ trợ nhiều định dạng bao gồm `.xlsx`, `.csv`, `.pdf`và nhiều hơn nữa.
+**Tôi có thể lưu sổ làm việc ở các định dạng khác không? `.xls`?**  
+Có, Aspose.Cells hỗ trợ nhiều định dạng bao gồm `.xlsx`, `.csv`, `.pdf`và nhiều hơn nữa.
 
-2. **Yêu cầu hệ thống để sử dụng Aspose.Cells là gì?**
-   - Nó chạy trên mọi môi trường .NET (Windows, Linux, macOS) có hỗ trợ .NET Core, .NET Framework hoặc .NET Standard.
+**Yêu cầu hệ thống để sử dụng Aspose.Cells là gì?**  
+Nó chạy trên mọi môi trường .NET (Windows, Linux, macOS) có hỗ trợ .NET Core, .NET Framework hoặc .NET Standard.
 
-3. **Làm thế nào để xử lý các tập dữ liệu lớn trong tệp Excel?**
-   - Sử dụng các kỹ thuật quản lý bộ nhớ hiệu quả và cân nhắc xử lý không đồng bộ cho các tệp lớn.
+**Làm thế nào để xử lý các tập dữ liệu lớn trong tệp Excel?**  
+Sử dụng các kỹ thuật quản lý bộ nhớ hiệu quả và cân nhắc xử lý không đồng bộ cho các tệp lớn.
 
-4. **Có giới hạn số lượng trang tính tôi có thể tạo không?**
-   - Không có giới hạn nghiêm ngặt, nhưng hiệu suất có thể giảm nếu có quá nhiều trang tính hoặc khối lượng dữ liệu.
+**Có giới hạn số lượng trang tính tôi có thể tạo không?**  
+Không có giới hạn nghiêm ngặt, nhưng hiệu suất có thể giảm nếu có quá nhiều trang tính hoặc khối lượng dữ liệu.
 
-5. **Tôi phải làm gì nếu tệp đã lưu của tôi không mở được trong Excel 97-2003?**
-   - Đảm bảo bạn đang sử dụng `SaveFormat.Excel97To2003` và xác minh cài đặt tương thích trên hệ thống của bạn.
-   - Kiểm tra xem bạn có đang sử dụng các tính năng không được hỗ trợ trong định dạng 97-2003 hay không.
+**Tôi phải làm gì nếu tệp đã lưu của tôi không mở được trong Excel 97-2003?**  
+Đảm bảo bạn đang sử dụng `SaveFormat.Excel97To2003` và xác minh cài đặt tương thích trên hệ thống của bạn.
+- Kiểm tra xem bạn có đang sử dụng các tính năng không được hỗ trợ trong định dạng 97-2003 hay không.
 
 Khám phá các tài nguyên này để hiểu sâu hơn về Aspose.Cells:
 

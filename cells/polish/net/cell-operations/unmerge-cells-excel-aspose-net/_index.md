@@ -127,20 +127,20 @@ W tym przewodniku dowiedziałeś się, jak używać Aspose.Cells dla .NET do roz
 
 ## Sekcja FAQ
 
-1. **Jakie wersje platformy .NET obsługuje Aspose.Cells?**
-   - Aspose.Cells obsługuje różne wersje .NET Framework i .NET Core. Sprawdź [dokumentacja](https://reference.aspose.com/cells/net/) po szczegóły.
+**Jakie wersje platformy .NET obsługuje Aspose.Cells?**  
+Aspose.Cells obsługuje różne wersje .NET Framework i .NET Core. Sprawdź [dokumentacja](https://reference.aspose.com/cells/net/) po szczegóły.
 
-2. **Jak mogę uzyskać tymczasową licencję na Aspose.Cells?**
-   - Złóż wniosek o tymczasową licencję za pośrednictwem [strona zakupu](https://purchase.aspose.com/temporary-license/).
+**Jak mogę uzyskać tymczasową licencję na Aspose.Cells?**  
+Złóż wniosek o tymczasową licencję za pośrednictwem [strona zakupu](https://purchase.aspose.com/temporary-license/).
 
-3. **Czy mogę rozdzielać komórki w dużych plikach Excela bez wpływu na wydajność?**
-   - Tak, poprzez optymalizację wykorzystania pamięci i przetwarzanie tylko niezbędnych części skoroszytu.
+**Czy mogę rozdzielać komórki w dużych plikach Excela bez wpływu na wydajność?**  
+Tak, poprzez optymalizację wykorzystania pamięci i przetwarzanie tylko niezbędnych części skoroszytu.
 
-4. **Czy Aspose.Cells jest kompatybilny z aplikacjami w chmurze?**
-   - Oczywiście, można go zintegrować z różnymi środowiskami, w tym z usługami w chmurze.
+**Czy Aspose.Cells jest kompatybilny z aplikacjami w chmurze?**  
+Oczywiście, można go zintegrować z różnymi środowiskami, w tym z usługami w chmurze.
 
-5. **Gdzie mogę znaleźć bardziej zaawansowane funkcje Aspose.Cells?**
-   - Zanurz się głębiej [Dokumentacja Aspose'a](https://reference.aspose.com/cells/net/) dla pełnego zrozumienia jego możliwości.
+**Gdzie mogę znaleźć bardziej zaawansowane funkcje Aspose.Cells?**  
+Zanurz się głębiej [Dokumentacja Aspose'a](https://reference.aspose.com/cells/net/) dla pełnego zrozumienia jego możliwości.
 
 ## Zasoby
 - **Dokumentacja**: [Aspose.Cells .NET Dokumentacja](https://reference.aspose.com/cells/net/)

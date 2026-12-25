@@ -123,16 +123,21 @@ Dzięki temu samouczkowi nauczyłeś się, jak używać Aspose.Cells dla .NET do
 **Następne kroki**:Eksperymentuj z innymi funkcjami oferowanymi przez Aspose.Cells, takimi jak manipulowanie danymi lub tworzenie wykresów, aby jeszcze bardziej udoskonalić swoje pliki Excel.
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.Cells dla .NET?**
-   - Jest to biblioteka umożliwiająca programistom programowe manipulowanie plikami Excela w aplikacjach C# i .NET.
-2. **Czy potrzebuję licencji, aby korzystać z Aspose.Cells?**
-   - Choć możesz zacząć od bezpłatnego okresu próbnego, do dalszego lub zaawansowanego użytkowania wymagana jest licencja.
-3. **Jak skonfigurować Aspose.Cells w moim projekcie?**
-   - Zainstaluj go za pomocą .NET CLI lub konsoli Menedżera pakietów, jak pokazano powyżej.
-4. **Czy mogę ukryć linie siatki na wszystkich arkuszach jednocześnie?**
-   - Obecnie musisz uzyskać dostęp do każdego arkusza kalkulacyjnego osobno i ustawić `IsGridlinesVisible` do fałszu.
-5. **Jakie inne opcje dostosowywania są dostępne w Aspose.Cells?**
-   - Możesz formatować komórki, tworzyć wykresy, stosować formuły i wiele więcej.
+
+**Czym jest Aspose.Cells dla .NET?**  
+Jest to biblioteka umożliwiająca programistom programowe manipulowanie plikami Excela w aplikacjach C# i .NET.
+
+**Czy potrzebuję licencji, aby korzystać z Aspose.Cells?**  
+Choć możesz zacząć od bezpłatnego okresu próbnego, do dalszego lub zaawansowanego użytkowania wymagana jest licencja.
+
+**Jak skonfigurować Aspose.Cells w moim projekcie?**  
+Zainstaluj go za pomocą .NET CLI lub konsoli Menedżera pakietów, jak pokazano powyżej.
+
+**Czy mogę ukryć linie siatki na wszystkich arkuszach jednocześnie?**  
+Obecnie musisz uzyskać dostęp do każdego arkusza kalkulacyjnego osobno i ustawić `IsGridlinesVisible` do fałszu.
+
+**Jakie inne opcje dostosowywania są dostępne w Aspose.Cells?**  
+Możesz formatować komórki, tworzyć wykresy, stosować formuły i wiele więcej.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/cells/net/)

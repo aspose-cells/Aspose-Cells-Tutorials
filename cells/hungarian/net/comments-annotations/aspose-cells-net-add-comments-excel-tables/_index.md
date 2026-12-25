@@ -110,16 +110,21 @@ Gratulálunk! Sikeresen hozzáadott megjegyzéseket táblázatokhoz vagy listaob
 Kísérletezz ezekkel a koncepciókkal, hogy lásd, hogyan illeszkednek a projektjeidbe.
 
 ## GYIK szekció
-1. **Hogyan telepítsem az Aspose.Cells-t?** 
-   Telepítés NuGet-en keresztül a következővel: `dotnet add package Aspose.Cells` vagy a Csomagkezelő konzolon keresztül.
-2. **Használhatom ezt a könyvtárat egy .NET Core alkalmazásban?**
-   Igen, az Aspose.Cells támogatja mind a .NET Framework, mind a .NET Core alkalmazásokat.
-3. **Mi van, ha az Excel-fájlom több listaobjektumot tartalmaz?**
-   Hozzáférésükhöz használhatjuk az indexeiket, például `worksheet.ListObjects[index]`.
-4. **Vannak-e költségek az Aspose.Cells használatának?**
-   Ingyenes próbaverzió érhető el, de éles használathoz licencvásárlásra vagy ideiglenes licenckérelemre lehet szükség.
-5. **Hogyan tudom tovább testreszabni a megjegyzés szövegét?**
-   Fedezze fel a(z) további tulajdonságait `ListObject.Comment` hogy szükség szerint formázza és stílusolja a megjegyzéseit.
+
+**Hogyan telepítsem az Aspose.Cells-t?**  
+Telepítés NuGet-en keresztül a következővel: `dotnet add package Aspose.Cells` vagy a Csomagkezelő konzolon keresztül.
+
+**Használhatom ezt a könyvtárat egy .NET Core alkalmazásban?**  
+Igen, az Aspose.Cells támogatja mind a .NET Framework, mind a .NET Core alkalmazásokat.
+
+**Mi van, ha az Excel-fájlom több listaobjektumot tartalmaz?**  
+Hozzáférésükhöz használhatjuk az indexeiket, például `worksheet.ListObjects[index]`.
+
+**Vannak-e költségek az Aspose.Cells használatának?**  
+Ingyenes próbaverzió érhető el, de éles használathoz licencvásárlásra vagy ideiglenes licenckérelemre lehet szükség.
+
+**Hogyan tudom tovább testreszabni a megjegyzés szövegét?**  
+Fedezze fel a(z) további tulajdonságait `ListObject.Comment` hogy szükség szerint formázza és stílusolja a megjegyzéseit.
 
 ## Erőforrás
 - [Aspose.Cells .NET dokumentáció](https://reference.aspose.com/cells/net/)

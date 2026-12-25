@@ -111,16 +111,21 @@ Bây giờ bạn đã học cách trích xuất phông chữ từ sổ làm vi�
 **Các bước tiếp theo**:Hãy thử áp dụng kiến thức này vào dự án của riêng bạn để thấy được lợi ích trực tiếp!
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Cells dành cho .NET là gì?**
-   - Một thư viện toàn diện để thao tác các tệp Excel theo chương trình trong các ứng dụng .NET.
-2. **Tôi có thể sử dụng Aspose.Cells với các ngôn ngữ lập trình khác không?**
-   - Có, Aspose cung cấp các thư viện cho Java, Python và nhiều ngôn ngữ khác. Kiểm tra tài liệu của họ để biết chi tiết.
-3. **Yêu cầu hệ thống để sử dụng Aspose.Cells là gì?**
-   - Yêu cầu phải cài đặt môi trường .NET tương thích (Framework hoặc Core) trên máy của bạn.
-4. **Làm thế nào tôi có thể xử lý các tệp Excel lớn một cách hiệu quả bằng Aspose.Cells?**
-   - Sử dụng các phương pháp tiết kiệm bộ nhớ và loại bỏ các đối tượng khi không cần thiết để tối ưu hóa hiệu suất.
-5. **Có hỗ trợ trích xuất hình ảnh cùng với phông chữ không?**
-   - Có, Aspose.Cells cung cấp các tính năng mở rộng để quản lý mọi thành phần của bảng tính, bao gồm cả hình ảnh.
+
+**Aspose.Cells dành cho .NET là gì?**  
+Một thư viện toàn diện để thao tác các tệp Excel theo chương trình trong các ứng dụng .NET.
+
+**Tôi có thể sử dụng Aspose.Cells với các ngôn ngữ lập trình khác không?**  
+Có, Aspose cung cấp các thư viện cho Java, Python và nhiều ngôn ngữ khác. Kiểm tra tài liệu của họ để biết chi tiết.
+
+**Yêu cầu hệ thống để sử dụng Aspose.Cells là gì?**  
+Yêu cầu phải cài đặt môi trường .NET tương thích (Framework hoặc Core) trên máy của bạn.
+
+**Làm thế nào tôi có thể xử lý các tệp Excel lớn một cách hiệu quả bằng Aspose.Cells?**  
+Sử dụng các phương pháp tiết kiệm bộ nhớ và loại bỏ các đối tượng khi không cần thiết để tối ưu hóa hiệu suất.
+
+**Có hỗ trợ trích xuất hình ảnh cùng với phông chữ không?**  
+Có, Aspose.Cells cung cấp các tính năng mở rộng để quản lý mọi thành phần của bảng tính, bao gồm cả hình ảnh.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/)

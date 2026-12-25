@@ -149,20 +149,20 @@ Vous avez appris à créer et à styliser des plages, à copier des données et 
 
 ## Section FAQ
 
-1. **Comment obtenir une licence temporaire pour Aspose.Cells ?**
-   - Visitez le [Page de licence temporaire](https://purchase.aspose.com/temporary-license/) postuler.
+**Comment obtenir une licence temporaire pour Aspose.Cells ?**  
+Visitez le [Page de licence temporaire](https://purchase.aspose.com/temporary-license/) postuler.
 
-2. **Puis-je utiliser Aspose.Cells avec d’autres langages de programmation ?**
-   - Oui, il est disponible pour .NET et C++. Consultez leur documentation.
+**Puis-je utiliser Aspose.Cells avec d’autres langages de programmation ?**  
+Oui, il est disponible pour .NET et C++. Consultez leur documentation.
 
-3. **Que faire si mes styles ne s'appliquent pas correctement ?**
-   - Assurer `StyleFlag` les paramètres correspondent à vos options de style.
+**Que faire si mes styles ne s'appliquent pas correctement ?**  
+Assurer `StyleFlag` les paramètres correspondent à vos options de style.
 
-4. **Est-il possible de copier des plages avec formatage en Java ?**
-   - Oui, le `copyData()` la méthode copie à la fois les données et le formatage par défaut.
+**Est-il possible de copier des plages avec formatage en Java ?**  
+Oui, le `copyData()` la méthode copie à la fois les données et le formatage par défaut.
 
-5. **Comment résoudre les problèmes de performances ?**
-   - Passez en revue les pratiques de gestion de la mémoire et envisagez des API de streaming pour les fichiers volumineux.
+**Comment résoudre les problèmes de performances ?**  
+Passez en revue les pratiques de gestion de la mémoire et envisagez des API de streaming pour les fichiers volumineux.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/cells/java/)

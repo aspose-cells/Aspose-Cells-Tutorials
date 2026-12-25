@@ -181,20 +181,20 @@ Trong hướng dẫn này, chúng tôi đã đề cập đến việc tạo và 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Phạm vi hợp nhất trong Excel là gì?**
-   - Phạm vi hợp nhất cho phép bạn xử lý nhiều phạm vi ô không liền kề thành một, giúp đơn giản hóa các tác vụ thao tác dữ liệu trên các cột khác nhau.
+**Phạm vi hợp nhất trong Excel là gì?**  
+Phạm vi hợp nhất cho phép bạn xử lý nhiều phạm vi ô không liền kề thành một, giúp đơn giản hóa các tác vụ thao tác dữ liệu trên các cột khác nhau.
 
-2. **Làm thế nào để cài đặt Aspose.Cells cho .NET?**
-   - Sử dụng các lệnh cài đặt được cung cấp thông qua .NET CLI hoặc NuGet Package Manager Console.
+**Làm thế nào để cài đặt Aspose.Cells cho .NET?**  
+Sử dụng các lệnh cài đặt được cung cấp thông qua .NET CLI hoặc NuGet Package Manager Console.
 
-3. **Tôi có thể sử dụng Aspose.Cells với bộ dữ liệu lớn không?**
-   - Có, nhưng hãy cân nhắc xử lý theo từng phần để quản lý việc sử dụng bộ nhớ hiệu quả.
+**Tôi có thể sử dụng Aspose.Cells với bộ dữ liệu lớn không?**  
+Có, nhưng hãy cân nhắc xử lý theo từng phần để quản lý việc sử dụng bộ nhớ hiệu quả.
 
-4. **Nếu phạm vi hợp nhất của tôi trải dài trên nhiều trang tính thì sao?**
-   - Hiện tại, phạm vi hợp nhất bị giới hạn ở các ô trong cùng một bảng tính. Đối với các hoạt động trên nhiều trang tính, hãy cân nhắc các chiến lược thay thế hoặc phương pháp thủ công.
+**Nếu phạm vi hợp nhất của tôi trải dài trên nhiều trang tính thì sao?**  
+Hiện tại, phạm vi hợp nhất bị giới hạn ở các ô trong cùng một bảng tính. Đối với các hoạt động trên nhiều trang tính, hãy cân nhắc các chiến lược thay thế hoặc phương pháp thủ công.
 
-5. **Có giới hạn về số lượng phạm vi tôi có thể đưa vào một hợp nhất không?**
-   - Mặc dù Aspose.Cells không giới hạn rõ ràng số lượng phạm vi, hiệu suất có thể giảm sút khi có quá nhiều hợp nhất lớn và phức tạp.
+**Có giới hạn về số lượng phạm vi tôi có thể đưa vào một hợp nhất không?**  
+Mặc dù Aspose.Cells không giới hạn rõ ràng số lượng phạm vi, hiệu suất có thể giảm sút khi có quá nhiều hợp nhất lớn và phức tạp.
 
 ## Tài nguyên
 

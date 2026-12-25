@@ -170,16 +170,20 @@ Les prochaines étapes incluent l'exploration de fonctionnalités supplémentair
 
 ## Section FAQ
 
-1. **Comment gérer efficacement les fichiers Excel volumineux ?**
-   - Utilisez les API de streaming et gérez efficacement la mémoire.
-2. **Les cellules Aspose.Cells peuvent-elles fonctionner avec les deux `.xls` et `.xlsx` des fichiers ?**
-   - Oui, il prend en charge plusieurs formats Excel de manière transparente.
-3. **Que se passe-t-il si ma licence expire pendant la période d’essai ?**
-   - Votre application continuera de fonctionner mais ajoutera un filigrane aux documents.
-4. **Comment puis-je extraire du texte à partir de formes non SmartArt ?**
-   - Accédez aux formes directement via leurs index sans utiliser `getResultOfSmartArt()`.
-5. **Aspose.Cells est-il compatible avec tous les IDE Java ?**
-   - Oui, il s'intègre bien avec les IDE populaires comme IntelliJ IDEA et Eclipse.
+**Comment gérer efficacement les fichiers Excel volumineux ?**  
+Utilisez les API de streaming et gérez efficacement la mémoire.
+
+**Les cellules Aspose.Cells peuvent-elles fonctionner avec les deux `.xls` et `.xlsx` des fichiers ?**  
+Oui, il prend en charge plusieurs formats Excel de manière transparente.
+
+**Que se passe-t-il si ma licence expire pendant la période d’essai ?**  
+Votre application continuera de fonctionner mais ajoutera un filigrane aux documents.
+
+**Comment puis-je extraire du texte à partir de formes non SmartArt ?**  
+Accédez aux formes directement via leurs index sans utiliser `getResultOfSmartArt()`.
+
+**Aspose.Cells est-il compatible avec tous les IDE Java ?**  
+Oui, il s'intègre bien avec les IDE populaires comme IntelliJ IDEA et Eclipse.
 
 ## Ressources
 

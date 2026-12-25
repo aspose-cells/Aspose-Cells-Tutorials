@@ -142,20 +142,20 @@ Die nächsten Schritte umfassen die Erkundung erweiterter Funktionen wie das For
 
 ## FAQ-Bereich
 
-1. **Was passiert, wenn das Arbeitsblatt nach der Ausführung immer noch geschützt ist? `Unprotect()`?**
-   - Stellen Sie sicher, dass keine zusätzlichen Schutzmechanismen wie Passwörter auf Arbeitsmappenebene vorhanden sind.
-   
-2. **Kann ich Excel-Dateien in anderen Formaten als Excel 97-2003 speichern?**
-   - Ja, Aspose.Cells unterstützt verschiedene Formate, darunter XLSX, CSV und mehr.
+**Was passiert, wenn das Arbeitsblatt nach der Ausführung immer noch geschützt ist? `Unprotect()`?**  
+Stellen Sie sicher, dass keine zusätzlichen Schutzmechanismen wie Passwörter auf Arbeitsmappenebene vorhanden sind.
 
-3. **Wie verarbeite ich große Excel-Dateien effizient mit Aspose.Cells?**
-   - Nutzen Sie speichereffiziente Verfahren wie das Streamen von Daten, anstatt ganze Arbeitsmappen in den Speicher zu laden.
+**Kann ich Excel-Dateien in anderen Formaten als Excel 97-2003 speichern?**  
+Ja, Aspose.Cells unterstützt verschiedene Formate, darunter XLSX, CSV und mehr.
 
-4. **Ist für alle Funktionen eine Lizenz erforderlich?**
-   - Für einige erweiterte Funktionen ist eine gültige Lizenz erforderlich, die Grundfunktionen können jedoch mit der kostenlosen Testversion getestet werden.
+**Wie verarbeite ich große Excel-Dateien effizient mit Aspose.Cells?**  
+Nutzen Sie speichereffiziente Verfahren wie das Streamen von Daten, anstatt ganze Arbeitsmappen in den Speicher zu laden.
 
-5. **Was passiert, wenn bei der Bearbeitung der Arbeitsmappe Fehler auftreten?**
-   - Überprüfen Sie die Fehlermeldungen auf Hinweise und beachten Sie [Asposes Dokumentation](https://reference.aspose.com/cells/net/) oder [Support-Forum](https://forum.aspose.com/c/cells/9).
+**Ist für alle Funktionen eine Lizenz erforderlich?**  
+Für einige erweiterte Funktionen ist eine gültige Lizenz erforderlich, die Grundfunktionen können jedoch mit der kostenlosen Testversion getestet werden.
+
+**Was passiert, wenn bei der Bearbeitung der Arbeitsmappe Fehler auftreten?**  
+Überprüfen Sie die Fehlermeldungen auf Hinweise und beachten Sie [Asposes Dokumentation](https://reference.aspose.com/cells/net/) oder [Support-Forum](https://forum.aspose.com/c/cells/9).
 
 ## Ressourcen
 

@@ -148,20 +148,20 @@ Versuchen Sie, diese Lösung in Ihrem nächsten Projekt zu implementieren und er
 
 ## FAQ-Bereich
 
-1. **Wie gehe ich effizient mit großen Dateien um?**
-   - Verwenden Sie die von Aspose.Cells bereitgestellten Streaming-APIs, um große Datensätze zu verarbeiten, ohne übermäßig viel Speicher zu verbrauchen.
+**Wie gehe ich effizient mit großen Dateien um?**  
+Verwenden Sie die von Aspose.Cells bereitgestellten Streaming-APIs, um große Datensätze zu verarbeiten, ohne übermäßig viel Speicher zu verbrauchen.
 
-2. **Kann ich mehrere Formen gleichzeitig ändern?**
-   - Ja, iterieren Sie durch die `getShapes()` Sammlung und wenden Sie Änderungen programmgesteuert auf jede Form an.
+**Kann ich mehrere Formen gleichzeitig ändern?**  
+Ja, iterieren Sie durch die `getShapes()` Sammlung und wenden Sie Änderungen programmgesteuert auf jede Form an.
 
-3. **Was passiert, wenn ein Formtyp in Java nicht unterstützt wird?**
-   - Überprüfen [Aspose-Dokumentation](https://reference.aspose.com/cells/java/) für Kompatibilitätslisten oder ziehen Sie alternative Ansätze wie Bildüberlagerungen in Betracht.
+**Was passiert, wenn ein Formtyp in Java nicht unterstützt wird?**  
+Überprüfen [Aspose-Dokumentation](https://reference.aspose.com/cells/java/) für Kompatibilitätslisten oder ziehen Sie alternative Ansätze wie Bildüberlagerungen in Betracht.
 
-4. **Wie stelle ich sicher, dass mein Code auf verschiedenen Betriebssystemen läuft?**
-   - Aspose.Cells abstrahiert die Dateiverwaltung auf Betriebssystemebene und macht sie plattformübergreifend. Stellen Sie sicher, dass Ihr JDK auf jedem System korrekt eingerichtet ist.
+**Wie stelle ich sicher, dass mein Code auf verschiedenen Betriebssystemen läuft?**  
+Aspose.Cells abstrahiert die Dateiverwaltung auf Betriebssystemebene und macht sie plattformübergreifend. Stellen Sie sicher, dass Ihr JDK auf jedem System korrekt eingerichtet ist.
 
-5. **Gibt es eine Möglichkeit, Excel-Aufgaben ohne Codierung zu automatisieren?**
-   - Während sich Aspose.Cells auf programmgesteuerte Lösungen konzentriert, sollten Sie die Verwendung von VBA-Skripten für die Automatisierung ohne Codierung innerhalb von Excel selbst in Betracht ziehen.
+**Gibt es eine Möglichkeit, Excel-Aufgaben ohne Codierung zu automatisieren?**  
+Während sich Aspose.Cells auf programmgesteuerte Lösungen konzentriert, sollten Sie die Verwendung von VBA-Skripten für die Automatisierung ohne Codierung innerhalb von Excel selbst in Betracht ziehen.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose.Cells Java-Referenz](https://reference.aspose.com/cells/java/)

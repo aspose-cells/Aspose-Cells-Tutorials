@@ -155,20 +155,20 @@ Hướng dẫn này đã hướng dẫn bạn cách triển khai công cụ tín
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để cài đặt Aspose.Cells cho .NET?**
-   - Sử dụng .NET CLI hoặc Package Manager như được hướng dẫn chi tiết trong phần Thiết lập.
+**Làm thế nào để cài đặt Aspose.Cells cho .NET?**  
+Sử dụng .NET CLI hoặc Package Manager như được hướng dẫn chi tiết trong phần Thiết lập.
 
-2. **Tôi có thể sử dụng bản dùng thử miễn phí của Aspose.Cells không?**
-   - Có, hãy tải xuống và khám phá các chức năng hạn chế với bản dùng thử miễn phí.
+**Tôi có thể sử dụng bản dùng thử miễn phí của Aspose.Cells không?**  
+Có, hãy tải xuống và khám phá các chức năng hạn chế với bản dùng thử miễn phí.
 
-3. **Là gì `CalcModeType.Manual` dùng để làm gì?**
-   - Nó đặt sổ làm việc ở chế độ tính toán thủ công, cho phép kiểm soát thời điểm tính toán lại các công thức.
+**Là gì `CalcModeType.Manual` dùng để làm gì?**  
+Nó đặt sổ làm việc ở chế độ tính toán thủ công, cho phép kiểm soát thời điểm tính toán lại các công thức.
 
-4. **Làm thế nào để lưu bảng tính của tôi ở nhiều định dạng khác nhau?**
-   - Sử dụng `Save` phương thức của lớp Workbook và chỉ định định dạng tệp mong muốn.
+**Làm thế nào để lưu bảng tính của tôi ở nhiều định dạng khác nhau?**  
+Sử dụng `Save` phương thức của lớp Workbook và chỉ định định dạng tệp mong muốn.
 
-5. **Tính năng này có thể tích hợp với các ứng dụng .NET khác không?**
-   - Hoàn toàn có thể! Aspose.Cells có thể được tích hợp vào bất kỳ ứng dụng nào hỗ trợ thư viện .NET.
+**Tính năng này có thể tích hợp với các ứng dụng .NET khác không?**  
+Hoàn toàn có thể! Aspose.Cells có thể được tích hợp vào bất kỳ ứng dụng nào hỗ trợ thư viện .NET.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/)

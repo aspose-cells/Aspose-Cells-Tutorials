@@ -110,16 +110,21 @@ Teraz wiesz, jak implementować bezpośrednie formuły obliczeniowe w programie 
 **Następne kroki**: Poznaj inne funkcje pakietu Aspose.Cells, takie jak import/eksport danych lub generowanie wykresów, aby jeszcze bardziej udoskonalić swoje aplikacje.
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.Cells dla .NET?**
-   - Jest to wszechstronna biblioteka umożliwiająca programistom programistyczną pracę z plikami Excel w środowiskach .NET.
-2. **Czy mogę używać Aspose.Cells bez zakupu licencji?**
-   - Tak, możesz zacząć od bezpłatnego okresu próbnego, aby poznać jego możliwości.
-3. **Jak efektywnie obsługiwać duże zbiory danych za pomocą Aspose.Cells?**
-   - Stosuj praktyki zarządzania pamięcią i optymalizuj swoje formuły pod kątem wydajności.
-4. **Czy można zintegrować Aspose.Cells z innymi systemami?**
-   - Oczywiście, Aspose.Cells obsługuje różne integracje, co zwiększa jego funkcjonalność w różnych aplikacjach.
-5. **Co mam zrobić, jeśli mój wzór nie oblicza się prawidłowo?**
-   - Sprawdź dokładnie odwołania do komórek i upewnij się, że mieszczą się w zakresie danych arkusza kalkulacyjnego.
+
+**Czym jest Aspose.Cells dla .NET?**  
+Jest to wszechstronna biblioteka umożliwiająca programistom programistyczną pracę z plikami Excel w środowiskach .NET.
+
+**Czy mogę używać Aspose.Cells bez zakupu licencji?**  
+Tak, możesz zacząć od bezpłatnego okresu próbnego, aby poznać jego możliwości.
+
+**Jak efektywnie obsługiwać duże zbiory danych za pomocą Aspose.Cells?**  
+Stosuj praktyki zarządzania pamięcią i optymalizuj swoje formuły pod kątem wydajności.
+
+**Czy można zintegrować Aspose.Cells z innymi systemami?**  
+Oczywiście, Aspose.Cells obsługuje różne integracje, co zwiększa jego funkcjonalność w różnych aplikacjach.
+
+**Co mam zrobić, jeśli mój wzór nie oblicza się prawidłowo?**  
+Sprawdź dokładnie odwołania do komórek i upewnij się, że mieszczą się w zakresie danych arkusza kalkulacyjnego.
 
 ## Zasoby
 Aby uzyskać dalsze informacje i zasoby, sprawdź:

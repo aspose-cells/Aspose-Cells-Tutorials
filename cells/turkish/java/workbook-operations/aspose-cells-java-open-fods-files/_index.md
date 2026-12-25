@@ -142,16 +142,21 @@ FODS dosyalarını açmak için Aspose.Cells for Java'yı nasıl kuracağınız�
 Başlamaya hazır mısınız? Bu adımları projenize uygulayın ve Aspose.Cells'in veri işleme yeteneklerinizi nasıl geliştirdiğini görün!
 
 ## SSS Bölümü
-1. **FODS dosyası nedir ve onu açmak için neden Java için Aspose.Cells kullanmalıyız?**
-   - FODS dosyası, yapılandırılmış verileri depolamak için kullanılan bir biçimdir. Aspose.Cells, bu dosyaları Java'da açmak için sağlam destek sağlar.
-2. **Aspose.Cells ile büyük FODS dosyalarını verimli bir şekilde işleyebilir miyim?**
-   - Evet, bellek yönetimi ve verimli yükleme seçenekleri için en iyi uygulamaları takip ederek.
-3. **Aspose.Cells'i deneme süresi boyunca kullanmak için satın almam gerekiyor mu?**
-   - Hayır, Aspose web sitesinden ücretsiz deneme sürümünü indirebilirsiniz.
-4. **FODS dosyalarını açarken oluşan hataları nasıl çözebilirim?**
-   - Dosya yollarınızı kontrol edin ve uyumlu kitaplık sürümlerini kullandığınızdan emin olun.
-5. **Aspose.Cells Java geliştiricilerine başka hangi özellikleri sunuyor?**
-   - Dosyaları açmanın ötesinde, veri işleme, çeşitli formatlara dönüştürme ve çok daha fazlasını destekler.
+
+**FODS dosyası nedir ve onu açmak için neden Java için Aspose.Cells kullanmalıyız?**  
+FODS dosyası, yapılandırılmış verileri depolamak için kullanılan bir biçimdir. Aspose.Cells, bu dosyaları Java'da açmak için sağlam destek sağlar.
+
+**Aspose.Cells ile büyük FODS dosyalarını verimli bir şekilde işleyebilir miyim?**  
+Evet, bellek yönetimi ve verimli yükleme seçenekleri için en iyi uygulamaları takip ederek.
+
+**Aspose.Cells'i deneme süresi boyunca kullanmak için satın almam gerekiyor mu?**  
+Hayır, Aspose web sitesinden ücretsiz deneme sürümünü indirebilirsiniz.
+
+**FODS dosyalarını açarken oluşan hataları nasıl çözebilirim?**  
+Dosya yollarınızı kontrol edin ve uyumlu kitaplık sürümlerini kullandığınızdan emin olun.
+
+**Aspose.Cells Java geliştiricilerine başka hangi özellikleri sunuyor?**  
+Dosyaları açmanın ötesinde, veri işleme, çeşitli formatlara dönüştürme ve çok daha fazlasını destekler.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/cells/java/)

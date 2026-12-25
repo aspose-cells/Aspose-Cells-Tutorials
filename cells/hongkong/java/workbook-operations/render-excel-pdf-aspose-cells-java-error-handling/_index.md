@@ -119,16 +119,21 @@ try {
 本教學提供了使用 Aspose.Cells for Java 在 Excel 到 PDF 轉換過程中處理錯誤的詳細方法。即使來源資料中出現小問題，這也能確保您的應用程式順利處理檔案。接下來，探索 Aspose.Cells 提供的更多進階功能，例如 PDF 中的格式化和圖表處理。
 
 ## 常見問題部分
-1. **如果我遇到 Aspose.Cells 的授權問題怎麼辦？**
-   - 確保您已正確套用許可證。訪問 [Aspose的購買頁面](https://purchase.aspose.com/buy) 有關獲取許可證的更多詳細資訊。
-2. **轉換大型 Excel 檔案時如何優化記憶體使用情況？**
-   - 將工作簿分解成更小的部分或在轉換之前優化資料。
-3. **我可以只將特定表格轉換為 PDF 嗎？**
-   - 是的，使用以下方式設定特定的轉換表 `PdfSaveOptions`。
-4. **哪些版本的 Java 與 Aspose.Cells for Java 相容？**
-   - Aspose.Cells 支援大多數現代 Java 版本。檢查 [Aspose 文檔](https://reference.aspose.com/cells/java/) 了解詳情。
-5. **在哪裡可以找到更多範例和支援？**
-   - 訪問 [Aspose 論壇](https://forum.aspose.com/c/cells/9) 或查看官方 [文件](https://reference。aspose.com/cells/java/).
+
+**如果我遇到 Aspose.Cells 的授權問題怎麼辦？**  
+確保您已正確套用許可證。訪問 [Aspose的購買頁面](https://purchase.aspose.com/buy) 有關獲取許可證的更多詳細資訊。
+
+**轉換大型 Excel 檔案時如何優化記憶體使用情況？**  
+將工作簿分解成更小的部分或在轉換之前優化資料。
+
+**我可以只將特定表格轉換為 PDF 嗎？**  
+是的，使用以下方式設定特定的轉換表 `PdfSaveOptions`。
+
+**哪些版本的 Java 與 Aspose.Cells for Java 相容？**  
+Aspose.Cells 支援大多數現代 Java 版本。檢查 [Aspose 文檔](https://reference.aspose.com/cells/java/) 了解詳情。
+
+**在哪裡可以找到更多範例和支援？**  
+訪問 [Aspose 論壇](https://forum.aspose.com/c/cells/9) 或查看官方 [文件](https://reference。aspose.com/cells/java/).
 
 ## 資源
 - **文件**： [Aspose.Cells Java參考](https://reference.aspose.com/cells/java/)

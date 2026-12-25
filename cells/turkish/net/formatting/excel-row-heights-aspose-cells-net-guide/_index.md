@@ -146,16 +146,20 @@ Artık tüm bir Excel çalışma sayfasında satır yüksekliklerini ayarlamak i
 
 ## SSS Bölümü
 
-1. **Aspose.Cells'i kullanarak belirli satırlar için farklı yükseklikler ayarlayabilir miyim?**
-   - Evet, kullanın `SetRowHeight()` bireysel satır ayarlamaları için yöntem.
-2. **Ticari bir uygulamada Aspose.Cells for .NET kullanmanın herhangi bir maliyeti var mıdır?**
-   - Deneme süresinden sonra ticari kullanım için lisans gerekmektedir.
-3. **Aspose.Cells hangi dosya formatlarını destekler?**
-   - XLS ve XLSX dahil olmak üzere çeşitli Excel formatlarını destekler.
-4. **Aspose.Cells ile ilgili hataları nasıl giderebilirim?**
-   - Yaygın sorunlar ve çözümler için resmi belgeleri ve forumları inceleyin.
-5. **Aspose.Cells çevrimdışı çalışabilir mi?**
-   - Evet, kurulumu tamamlandıktan sonra özelliklerini kullanmak için internet bağlantısına ihtiyacınız yok.
+**Aspose.Cells'i kullanarak belirli satırlar için farklı yükseklikler ayarlayabilir miyim?**  
+Evet, kullanın `SetRowHeight()` bireysel satır ayarlamaları için yöntem.
+
+**Ticari bir uygulamada Aspose.Cells for .NET kullanmanın herhangi bir maliyeti var mıdır?**  
+Deneme süresinden sonra ticari kullanım için lisans gerekmektedir.
+
+**Aspose.Cells hangi dosya formatlarını destekler?**  
+XLS ve XLSX dahil olmak üzere çeşitli Excel formatlarını destekler.
+
+**Aspose.Cells ile ilgili hataları nasıl giderebilirim?**  
+Yaygın sorunlar ve çözümler için resmi belgeleri ve forumları inceleyin.
+
+**Aspose.Cells çevrimdışı çalışabilir mi?**  
+Evet, kurulumu tamamlandıktan sonra özelliklerini kullanmak için internet bağlantısına ihtiyacınız yok.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/)

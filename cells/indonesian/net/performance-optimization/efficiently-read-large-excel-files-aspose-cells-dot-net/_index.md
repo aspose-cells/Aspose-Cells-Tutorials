@@ -124,16 +124,21 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara membaca file Excel ber
 Nyugodtan alkalmazd ezt a megoldást a projektjeidben, és fedezd fel az Aspose.Cells teljes potenciálját!
 
 ## GYIK szekció
-1. **Bagaimana Aspose.Cells menangani file Excel yang sangat besar?**
-   - Menggunakan pengaturan memori yang dioptimalkan untuk memuat data secara efisien tanpa membebani sumber daya sistem.
-2. **Apa saja masalah umum saat membaca file Excel berukuran besar?**
-   - Masalahnya mungkin mencakup waktu pemrosesan yang lambat atau aplikasi mogok karena manajemen memori yang tidak memadai.
-3. **Használhatom az Aspose.Cells-t egy kereskedelmi projektben?**
-   - Ya, setelah membeli lisensi yang sesuai dari situs web Aspose.
-4. **Apakah perlu membuang objek secara manual saat menggunakan Aspose.Cells?**
-   - Merupakan praktik yang baik untuk menelepon `Dispose()` pada objek untuk mengelola memori secara efektif.
-5. **Bagaimana saya dapat lebih meningkatkan kinerja saat bekerja dengan berkas Excel berukuran besar?**
-   - Pertimbangkan untuk memuat hanya data penting, dan gunakan Aspose.Cells versi terbaru untuk peningkatan efisiensi.
+
+**Bagaimana Aspose.Cells menangani file Excel yang sangat besar?**  
+Menggunakan pengaturan memori yang dioptimalkan untuk memuat data secara efisien tanpa membebani sumber daya sistem.
+
+**Apa saja masalah umum saat membaca file Excel berukuran besar?**  
+Masalahnya mungkin mencakup waktu pemrosesan yang lambat atau aplikasi mogok karena manajemen memori yang tidak memadai.
+
+**Használhatom az Aspose.Cells-t egy kereskedelmi projektben?**  
+Ya, setelah membeli lisensi yang sesuai dari situs web Aspose.
+
+**Apakah perlu membuang objek secara manual saat menggunakan Aspose.Cells?**  
+Merupakan praktik yang baik untuk menelepon `Dispose()` pada objek untuk mengelola memori secara efektif.
+
+**Bagaimana saya dapat lebih meningkatkan kinerja saat bekerja dengan berkas Excel berukuran besar?**  
+Pertimbangkan untuk memuat hanya data penting, dan gunakan Aspose.Cells versi terbaru untuk peningkatan efisiensi.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells .NET dokumentáció](https://reference.aspose.com/cells/net/)

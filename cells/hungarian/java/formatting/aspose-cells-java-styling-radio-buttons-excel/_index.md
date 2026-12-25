@@ -180,16 +180,21 @@ Az Aspose.Cells for Java használatakor vegye figyelembe a következő tippeket:
 Ebben az oktatóanyagban azt vizsgáltuk meg, hogyan hozhat létre és formázhat meg munkalapokat, hogyan adhat hozzá interaktív választógombokat, és hogyan menthet Excel-fájlokat az Aspose.Cells for Java segítségével. Ezek a készségek lehetővé teszik dinamikus és vizuálisan vonzó Excel-dokumentumok programozott létrehozását. Szakértelmének további bővítéséhez fedezze fel az Aspose.Cells által kínált további funkciókat, és fontolja meg azok integrálását nagyobb projektekbe.
 
 ## GYIK szekció
-1. **Mi a minimális Java verzió, amire szüksége van az Aspose.Cells-hez?**
-   - Java 8 vagy újabb verzió ajánlott.
-2. **Használhatom az Aspose.Cells-t más programozási nyelvekkel?**
-   - Igen, az Aspose kínál könyvtárakat .NET, C++ és más nyelvekhez.
-3. **Hogyan kezelhetek hatékonyan nagy Excel fájlokat Java-ban?**
-   - Használjon streamelési API-kat és optimalizálja a memóriabeállításokat.
-4. **Lehetséges feltételes formázást alkalmazni az Aspose.Cells segítségével?**
-   - Igen, használhatod a `Style` osztály összetett formázási szabályok megvalósításához.
-5. **Milyen támogatási lehetőségek állnak rendelkezésre az Aspose.Cells problémáinak elhárításához?**
-   - Hozzáférés a [Aspose fórum](https://forum.aspose.com/c/cells/9) vagy vegye fel a kapcsolatot közvetlenül az ügyfélszolgálatukkal.
+
+**Mi a minimális Java verzió, amire szüksége van az Aspose.Cells-hez?**  
+Java 8 vagy újabb verzió ajánlott.
+
+**Használhatom az Aspose.Cells-t más programozási nyelvekkel?**  
+Igen, az Aspose kínál könyvtárakat .NET, C++ és más nyelvekhez.
+
+**Hogyan kezelhetek hatékonyan nagy Excel fájlokat Java-ban?**  
+Használjon streamelési API-kat és optimalizálja a memóriabeállításokat.
+
+**Lehetséges feltételes formázást alkalmazni az Aspose.Cells segítségével?**  
+Igen, használhatod a `Style` osztály összetett formázási szabályok megvalósításához.
+
+**Milyen támogatási lehetőségek állnak rendelkezésre az Aspose.Cells problémáinak elhárításához?**  
+Hozzáférés a [Aspose fórum](https://forum.aspose.com/c/cells/9) vagy vegye fel a kapcsolatot közvetlenül az ügyfélszolgálatukkal.
 
 ## Erőforrás
 - **Dokumentáció**Átfogó útmutatók és API-referenciák találhatók a következő címen: [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

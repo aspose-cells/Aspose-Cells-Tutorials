@@ -172,20 +172,20 @@ Um die Möglichkeiten von Aspose.Cells weiter zu erkunden, sollten Sie sich mit 
 
 ## FAQ-Bereich
 
-1. **Kann ich HTML-Formatierungen für ganze Zeilen oder Spalten verwenden?**
-   - Während einzelne Zellen HTML unterstützen, können Sie mithilfe von Zellbereichen Stile auf mehrere Zellen anwenden.
+**Kann ich HTML-Formatierungen für ganze Zeilen oder Spalten verwenden?**  
+Während einzelne Zellen HTML unterstützen, können Sie mithilfe von Zellbereichen Stile auf mehrere Zellen anwenden.
 
-2. **Welche Arten von HTML-Tags werden von Aspose.Cells unterstützt?**
-   - Grundlegende Textformatierungen und Schrifteigenschaften wie Fett, Kursiv, Unterstrichen, Farbe und Familie werden unterstützt.
+**Welche Arten von HTML-Tags werden von Aspose.Cells unterstützt?**  
+Grundlegende Textformatierungen und Schrifteigenschaften wie Fett, Kursiv, Unterstrichen, Farbe und Familie werden unterstützt.
 
-3. **Ist es möglich, Zellen mit umfangreicher Formatierung in Excel zusammenzuführen?**
-   - Ja, Sie können Zellen verbinden, indem Sie `Merge` Methode auf einen Zellbereich, bevor HTML-Stile angewendet werden.
+**Ist es möglich, Zellen mit umfangreicher Formatierung in Excel zusammenzuführen?**  
+Ja, Sie können Zellen verbinden, indem Sie `Merge` Methode auf einen Zellbereich, bevor HTML-Stile angewendet werden.
 
-4. **Wie verarbeite ich große Excel-Dateien effizient mit Aspose.Cells?**
-   - Verwenden Sie effiziente Datenverarbeitungstechniken und nutzen Sie die Speicheroptimierungsfunktionen von Aspose.Cells für große Arbeitsmappen.
+**Wie verarbeite ich große Excel-Dateien effizient mit Aspose.Cells?**  
+Verwenden Sie effiziente Datenverarbeitungstechniken und nutzen Sie die Speicheroptimierungsfunktionen von Aspose.Cells für große Arbeitsmappen.
 
-5. **Kann ich bedingte Formatierung zusammen mit HTML-Text in Zellen anwenden?**
-   - Die bedingte Formatierung kann getrennt von HTML-Stilen angewendet werden, sodass Sie beide effektiv nutzen können.
+**Kann ich bedingte Formatierung zusammen mit HTML-Text in Zellen anwenden?**  
+Die bedingte Formatierung kann getrennt von HTML-Stilen angewendet werden, sodass Sie beide effektiv nutzen können.
 
 ## Ressourcen
 

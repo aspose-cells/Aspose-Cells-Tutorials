@@ -190,16 +190,21 @@ W tym samouczku dowiedziałeś się, jak wykorzystać Aspose.Cells dla .NET ze S
 **Następne kroki:** Poznaj bardziej zaawansowane funkcje, takie jak wykresy i tabele przestawne z Aspose.Cells. Eksperymentuj, integrując rozwiązanie z większymi projektami, aby zobaczyć, jak pasuje do Twoich przepływów pracy przetwarzania danych.
 
 ## Sekcja FAQ
-1. **Czym są inteligentne znaczniki?**
-   - Inteligentne znaczniki to symbole zastępcze w arkuszach programu Excel, które automatycznie wiążą się ze źródłami danych, upraszczając generowanie raportów.
-2. **Czy mogę używać Aspose.Cells za darmo?**
-   - Możesz zacząć od bezpłatnego okresu próbnego, ale do długoterminowego użytkowania i korzystania z dodatkowych funkcji będziesz potrzebować licencji.
-3. **Jak zaktualizować bibliotekę Aspose.Cells?**
-   - Użyj Menedżera pakietów NuGet, aby zaktualizować pakiet do najnowszej wersji.
-4. **O czym należy pamiętać pracując z dużymi zbiorami danych?**
-   - Zoptymalizuj wykorzystanie pamięci, przetwarzając dane w blokach i usuwając obiekty skoroszytu po użyciu.
-5. **Czy Smart Markers można używać z innymi językami programowania?**
-   - Tak, Aspose.Cells obsługuje wiele platform, w tym Java i Python, w celu zapewnienia podobnych funkcjonalności.
+
+**Czym są inteligentne znaczniki?**  
+Inteligentne znaczniki to symbole zastępcze w arkuszach programu Excel, które automatycznie wiążą się ze źródłami danych, upraszczając generowanie raportów.
+
+**Czy mogę używać Aspose.Cells za darmo?**  
+Możesz zacząć od bezpłatnego okresu próbnego, ale do długoterminowego użytkowania i korzystania z dodatkowych funkcji będziesz potrzebować licencji.
+
+**Jak zaktualizować bibliotekę Aspose.Cells?**  
+Użyj Menedżera pakietów NuGet, aby zaktualizować pakiet do najnowszej wersji.
+
+**O czym należy pamiętać pracując z dużymi zbiorami danych?**  
+Zoptymalizuj wykorzystanie pamięci, przetwarzając dane w blokach i usuwając obiekty skoroszytu po użyciu.
+
+**Czy Smart Markers można używać z innymi językami programowania?**  
+Tak, Aspose.Cells obsługuje wiele platform, w tym Java i Python, w celu zapewnienia podobnych funkcjonalności.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

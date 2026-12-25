@@ -131,16 +131,21 @@ Vous savez maintenant comment exporter les commentaires d'un fichier Excel vers 
 **Appel à l'action**:Implémentez cette solution dans vos projets pour rationaliser la façon dont vous partagez vos données Excel en ligne !
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Cells pour .NET ?**
-   - Une bibliothèque permettant aux développeurs .NET de travailler avec des fichiers Excel par programmation.
-2. **Comment gérer les licences pour une utilisation en production ?**
-   - Achetez une licence via le site officiel d'Aspose.
-3. **Puis-je exporter d'autres éléments avec des commentaires ?**
-   - Oui, explorez `HtmlSaveOptions` pour personnaliser vos besoins d'exportation.
-4. **Que faire si mon fichier Excel est très volumineux ?**
-   - Envisagez d’optimiser l’utilisation de la mémoire et le traitement par blocs si nécessaire.
-5. **Où puis-je trouver de l'aide pour les problèmes liés à Aspose.Cells ?**
-   - Visitez le forum Aspose ou consultez la documentation officielle à l'adresse [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/).
+
+**Qu'est-ce qu'Aspose.Cells pour .NET ?**  
+Une bibliothèque permettant aux développeurs .NET de travailler avec des fichiers Excel par programmation.
+
+**Comment gérer les licences pour une utilisation en production ?**  
+Achetez une licence via le site officiel d'Aspose.
+
+**Puis-je exporter d'autres éléments avec des commentaires ?**  
+Oui, explorez `HtmlSaveOptions` pour personnaliser vos besoins d'exportation.
+
+**Que faire si mon fichier Excel est très volumineux ?**  
+Envisagez d’optimiser l’utilisation de la mémoire et le traitement par blocs si nécessaire.
+
+**Où puis-je trouver de l'aide pour les problèmes liés à Aspose.Cells ?**  
+Visitez le forum Aspose ou consultez la documentation officielle à l'adresse [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/).
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/cells/net/)

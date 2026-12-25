@@ -136,20 +136,20 @@ Aby lepiej poznać możliwości pakietu Aspose.Cells lub zintegrować bardziej z
 
 ## Sekcja FAQ
 
-1. **Czy mogę używać Aspose.Cells for Java z innymi językami programowania?**
-   - Chociaż niniejszy przewodnik skupia się na Javie, Aspose udostępnia biblioteki m.in. dla .NET, C++, Pythona.
+**Czy mogę używać Aspose.Cells for Java z innymi językami programowania?**  
+Chociaż niniejszy przewodnik skupia się na Javie, Aspose udostępnia biblioteki m.in. dla .NET, C++, Pythona.
 
-2. **Co powinienem zrobić, jeśli operacja rozgrupowania się nie powiedzie?**
-   - Sprawdź ścieżkę pliku i upewnij się, że masz niezbędne uprawnienia do odczytu i zapisu plików.
+**Co powinienem zrobić, jeśli operacja rozgrupowania się nie powiedzie?**  
+Sprawdź ścieżkę pliku i upewnij się, że masz niezbędne uprawnienia do odczytu i zapisu plików.
 
-3. **W jaki sposób Aspose.Cells efektywnie obsługuje duże pliki Excela?**
-   - Wykorzystaj metody oszczędzania pamięci udostępniane przez bibliotekę, aby lepiej zarządzać zasobami.
+**W jaki sposób Aspose.Cells efektywnie obsługuje duże pliki Excela?**  
+Wykorzystaj metody oszczędzania pamięci udostępniane przez bibliotekę, aby lepiej zarządzać zasobami.
 
-4. **Czy istnieje limit liczby wierszy lub kolumn, które mogę rozgrupować jednocześnie?**
-   - Interfejs API obsługuje rozgrupowywanie w obrębie zdefiniowanych zakresów, ale zawsze przeprowadzaj testy wydajności na konkretnym zestawie danych.
+**Czy istnieje limit liczby wierszy lub kolumn, które mogę rozgrupować jednocześnie?**  
+Interfejs API obsługuje rozgrupowywanie w obrębie zdefiniowanych zakresów, ale zawsze przeprowadzaj testy wydajności na konkretnym zestawie danych.
 
-5. **Jakie są zaawansowane funkcje Aspose.Cells poza grupowaniem i rozgrupowywaniem?**
-   - Zapoznaj się z takimi funkcjami, jak obliczanie wzorów, tworzenie wykresów i konwersja plików PDF, korzystając z oficjalnej dokumentacji.
+**Jakie są zaawansowane funkcje Aspose.Cells poza grupowaniem i rozgrupowywaniem?**  
+Zapoznaj się z takimi funkcjami, jak obliczanie wzorów, tworzenie wykresów i konwersja plików PDF, korzystając z oficjalnej dokumentacji.
 
 ## Zasoby
 

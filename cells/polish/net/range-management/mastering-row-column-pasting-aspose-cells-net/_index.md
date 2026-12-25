@@ -145,16 +145,21 @@ Teraz wiesz, jak wykorzystać `CopyOptions` I `PasteOptions` z Aspose.Cells dla 
 Gotowy na kolejny krok? Zanurz się głębiej w oficjalnym [dokumentacja](https://reference.aspose.com/cells/net/) i eksperymentuj z różnymi funkcjami!
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.Cells dla .NET?**
-   - Jest to biblioteka zapewniająca wszechstronne funkcjonalności do pracy z plikami Excel w aplikacjach .NET.
-2. **Czy mogę użyć PasteOptions do kopiowania formuł?**
-   - Tak, dostosuj `PasteType` W `PasteOptions` aby w razie potrzeby uwzględnić wzory.
-3. **Jak wydajnie obsługiwać duże pliki Excela?**
-   - Wykorzystaj techniki przesyłania strumieniowego i usuwania obiektów w celu lepszego zarządzania pamięcią.
-4. **Gdzie mogę znaleźć więcej przykładów użycia Aspose.Cells?**
-   - Sprawdź ich [Repozytorium GitHub](https://github.com/aspose-cells/Aspose.Cells-for-.NET) aby zobaczyć kompleksowe przykłady.
-5. **Jakie opcje wsparcia są dostępne, jeśli napotkam problemy?**
-   - Odwiedź [Forum Aspose](https://forum.aspose.com/c/cells/9) aby uzyskać pomoc od społeczności i zespołu wsparcia.
+
+**Czym jest Aspose.Cells dla .NET?**  
+Jest to biblioteka zapewniająca wszechstronne funkcjonalności do pracy z plikami Excel w aplikacjach .NET.
+
+**Czy mogę użyć PasteOptions do kopiowania formuł?**  
+Tak, dostosuj `PasteType` W `PasteOptions` aby w razie potrzeby uwzględnić wzory.
+
+**Jak wydajnie obsługiwać duże pliki Excela?**  
+Wykorzystaj techniki przesyłania strumieniowego i usuwania obiektów w celu lepszego zarządzania pamięcią.
+
+**Gdzie mogę znaleźć więcej przykładów użycia Aspose.Cells?**  
+Sprawdź ich [Repozytorium GitHub](https://github.com/aspose-cells/Aspose.Cells-for-.NET) aby zobaczyć kompleksowe przykłady.
+
+**Jakie opcje wsparcia są dostępne, jeśli napotkam problemy?**  
+Odwiedź [Forum Aspose](https://forum.aspose.com/c/cells/9) aby uzyskać pomoc od społeczności i zespołu wsparcia.
 
 ## Zasoby
 - **Dokumentacja**:Przeglądaj szczegółowe przewodniki na [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/)

@@ -146,16 +146,20 @@ Genom att implementera en anpassad beräkningsmotor med Aspose.Cells för .NET l
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Cells?**
-   - Ett omfattande .NET-bibliotek som möjliggör programmatisk manipulation av Excel-kalkylblad.
-2. **Hur hanterar jag stora datamängder med anpassade beräkningar?**
-   - Optimera genom att begränsa komplex logik och noggrant övervaka minnesanvändningen.
-3. **Kan jag använda den här metoden i webbapplikationer?**
-   - Ja, integrera Aspose.Cells i dina backend-processer för att hantera kalkylbladsberäkningar.
-4. **Vilka licenser finns tillgängliga för Aspose.Cells?**
-   - Kostnadsfria testversioner, tillfälliga licenser för testning och fullständiga licenser för produktionsanvändning.
-5. **Var kan jag hitta fler exempel på hur man använder anpassade beräkningar?**
-   - Kontrollera [Aspose-dokumentation](https://reference.aspose.com/cells/net/) för omfattande guider och kodexempel.
+**Vad är Aspose.Cells?**  
+Ett omfattande .NET-bibliotek som möjliggör programmatisk manipulation av Excel-kalkylblad.
+
+**Hur hanterar jag stora datamängder med anpassade beräkningar?**  
+Optimera genom att begränsa komplex logik och noggrant övervaka minnesanvändningen.
+
+**Kan jag använda den här metoden i webbapplikationer?**  
+Ja, integrera Aspose.Cells i dina backend-processer för att hantera kalkylbladsberäkningar.
+
+**Vilka licenser finns tillgängliga för Aspose.Cells?**  
+Kostnadsfria testversioner, tillfälliga licenser för testning och fullständiga licenser för produktionsanvändning.
+
+**Var kan jag hitta fler exempel på hur man använder anpassade beräkningar?**  
+Kontrollera [Aspose-dokumentation](https://reference.aspose.com/cells/net/) för omfattande guider och kodexempel.
 
 ## Resurser
 

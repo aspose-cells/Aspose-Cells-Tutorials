@@ -135,20 +135,20 @@ Pronto para se aprofundar? Implemente esta solução no seu projeto hoje mesmo!
 
 ## Seção de perguntas frequentes
 
-1. **Como lidar com exceções ao carregar pastas de trabalho?** 
-   Use blocos try-catch em torno do código de carregamento da pasta de trabalho para gerenciar erros de arquivo não encontrado ou arquivo corrompido com elegância.
+**Como lidar com exceções ao carregar pastas de trabalho?**  
+Use blocos try-catch em torno do código de carregamento da pasta de trabalho para gerenciar erros de arquivo não encontrado ou arquivo corrompido com elegância.
 
-2. **Posso exportar dados para outros formatos além do DataTables?**
-   Sim, o Aspose.Cells suporta exportação para vários formatos, como CSV, JSON e XML, usando diferentes métodos disponíveis na biblioteca.
+**Posso exportar dados para outros formatos além do DataTables?**  
+Sim, o Aspose.Cells suporta exportação para vários formatos, como CSV, JSON e XML, usando diferentes métodos disponíveis na biblioteca.
 
-3. **se meu intervalo nomeado não existir na pasta de trabalho?**
-   Sempre verifique se há valores nulos após tentar recuperar um intervalo nomeado para evitar erros de tempo de execução.
+**se meu intervalo nomeado não existir na pasta de trabalho?**  
+Sempre verifique se há valores nulos após tentar recuperar um intervalo nomeado para evitar erros de tempo de execução.
 
-4. **Como faço para solicitar uma licença temporária?**
-   Siga as etapas descritas em "Aquisição de licença" e certifique-se de que o caminho do seu aplicativo aponte para o local correto do arquivo de licença.
+**Como faço para solicitar uma licença temporária?**  
+Siga as etapas descritas em "Aquisição de licença" e certifique-se de que o caminho do seu aplicativo aponte para o local correto do arquivo de licença.
 
-5. **Quais são algumas armadilhas comuns ao usar Aspose.Cells para .NET?**
-   Problemas comuns incluem não definir a licença corretamente, negligenciar o tratamento de exceções ou esquecer de descartar objetos, o que pode levar a vazamentos de memória.
+**Quais são algumas armadilhas comuns ao usar Aspose.Cells para .NET?**  
+Problemas comuns incluem não definir a licença corretamente, negligenciar o tratamento de exceções ou esquecer de descartar objetos, o que pode levar a vazamentos de memória.
 
 ## Recursos
 

@@ -106,16 +106,21 @@ Workbook workbook = new Workbook("your-excel-file.xlsx");
 准备好探索更多了吗？立即尝试在您的项目中实施此解决方案！
 
 ## 常见问题解答部分
-1. **Excel 中的命名范围是什么？**
-   - 命名范围是 Excel 工作簿中特定单元格或单元格组的可识别标签。
-2. **如何获得 Aspose.Cells 的临时许可证？**
-   - 访问 [Aspose 的临时许可证页面](https://purchase.aspose.com/temporary-license/) 请求一个。
-3. **我可以在一次操作中访问多个命名范围吗？**
-   - 是的，你可以使用以下方法循环遍历所有命名范围 `workbook.Worksheets.Names` 收藏。
-4. **如果命名范围不存在怎么办？**
-   - 这 `GetRangeByName()` 方法将返回 `null`，让您能够优雅地处理此类情况。
-5. **Aspose.Cells 与其他 Excel 操作库相比如何？**
-   - Aspose.Cells 提供强大的功能和跨多个平台的支持，使其成为多功能的选择。
+
+**Excel 中的命名范围是什么？**  
+命名范围是 Excel 工作簿中特定单元格或单元格组的可识别标签。
+
+**如何获得 Aspose.Cells 的临时许可证？**  
+访问 [Aspose 的临时许可证页面](https://purchase.aspose.com/temporary-license/) 请求一个。
+
+**我可以在一次操作中访问多个命名范围吗？**  
+是的，你可以使用以下方法循环遍历所有命名范围 `workbook.Worksheets.Names` 收藏。
+
+**如果命名范围不存在怎么办？**  
+这 `GetRangeByName()` 方法将返回 `null`，让您能够优雅地处理此类情况。
+
+**Aspose.Cells 与其他 Excel 操作库相比如何？**  
+Aspose.Cells 提供强大的功能和跨多个平台的支持，使其成为多功能的选择。
 
 ## 资源
 - [Aspose.Cells文档](https://reference.aspose.com/cells/net/)

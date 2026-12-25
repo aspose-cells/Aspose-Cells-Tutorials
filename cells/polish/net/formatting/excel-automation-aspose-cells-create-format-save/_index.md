@@ -172,20 +172,20 @@ Aby lepiej poznać funkcje Aspose.Cells, zapoznaj się z jego kompleksowym [doku
 
 ## Sekcja FAQ
 
-1. **Jak uzyskać tymczasową licencję na Aspose.Cells?**
-   Odwiedź [tymczasowa strona licencji](https://purchase.aspose.com/temporary-license/) zastosować.
+**Jak uzyskać tymczasową licencję na Aspose.Cells?**  
+Odwiedź [tymczasowa strona licencji](https://purchase.aspose.com/temporary-license/) zastosować.
 
-2. **Czy mogę używać Aspose.Cells z .NET Core lub .NET 5/6?**
-   Tak, Aspose.Cells obsługuje .NET Standard, dzięki czemu jest kompatybilne z .NET Core i nowszymi wersjami.
+**Czy mogę używać Aspose.Cells z .NET Core lub .NET 5/6?**  
+Tak, Aspose.Cells obsługuje .NET Standard, dzięki czemu jest kompatybilne z .NET Core i nowszymi wersjami.
 
-3. **Jaka jest różnica między skalą dwukolorową i trójkolorową w formatowaniu warunkowym?**
-   Skale dwukolorowe wykorzystują gradient między dwoma kolorami, natomiast skale trójkolorowe obejmują kolor pośredni, reprezentujący wartości medianowe.
+**Jaka jest różnica między skalą dwukolorową i trójkolorową w formatowaniu warunkowym?**  
+Skale dwukolorowe wykorzystują gradient między dwoma kolorami, natomiast skale trójkolorowe obejmują kolor pośredni, reprezentujący wartości medianowe.
 
-4. **Jak rozwiązywać problemy, które wystąpiły podczas zapisywania skoroszytu?**
-   Sprawdź, czy ścieżki plików są poprawne, sprawdź uprawnienia zapisu do katalogu wyjściowego i potwierdź, że licencja Aspose.Cells jest ważna.
+**Jak rozwiązywać problemy, które wystąpiły podczas zapisywania skoroszytu?**  
+Sprawdź, czy ścieżki plików są poprawne, sprawdź uprawnienia zapisu do katalogu wyjściowego i potwierdź, że licencja Aspose.Cells jest ważna.
 
-5. **Gdzie mogę znaleźć pomoc społeczności, jeśli napotkam problemy z Aspose.Cells?**
-   Ten [Fora Aspose](https://forum.aspose.com/c/cells/9) są doskonałym źródłem informacji na temat rozwiązywania problemów oraz porad od programistów i zespołu Aspose.
+**Gdzie mogę znaleźć pomoc społeczności, jeśli napotkam problemy z Aspose.Cells?**  
+Ten [Fora Aspose](https://forum.aspose.com/c/cells/9) są doskonałym źródłem informacji na temat rozwiązywania problemów oraz porad od programistów i zespołu Aspose.
 
 ## Zasoby
 - **Dokumentacja**:Kompleksowe przewodniki i odniesienia do API na stronie [Dokumentacja Aspose](https://reference.aspose.com/cells/net/)

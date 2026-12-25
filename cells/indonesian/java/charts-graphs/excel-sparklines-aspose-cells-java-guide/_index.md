@@ -139,16 +139,21 @@ Dengan mengikuti panduan ini, Anda telah belajar memanfaatkan kekuatan Aspose.Ce
 **Következő lépések**: Bereksperimenlah dengan konfigurasi yang berbeda, jelajahi fitur Aspose.Cells tambahan, dan pertimbangkan untuk mengintegrasikan solusi ini ke dalam alur kerja yang lebih besar.
 
 ## GYIK szekció
-1. **Apa itu grafik mini di Excel?**
-   - Sparkline adalah bagan kecil dalam sel yang menunjukkan tren data secara sekilas.
-2. **Dapatkah saya menggunakan Aspose.Cells untuk Java tanpa lisensi?**
-   - Ya, tetapi ada batasannya. Uji coba gratis atau lisensi sementara menyediakan fungsionalitas penuh untuk sementara.
-3. **Bagaimana cara memperbarui rentang grafik mini dalam buku kerja yang sudah ada?**
-   - Akses `SparklineGroup` dan memodifikasi rentang data menggunakan metode seperti `add`.
-4. **Apa saja masalah umum saat memulai dengan Aspose.Cells untuk Java?**
-   - Pastikan semua dependensi disiapkan dengan benar, dan jalur ke file akurat.
-5. **Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.Cells untuk Java?**
-   - Látogassa meg a [hivatalos dokumentáció](https://reference.aspose.com/cells/java/) dan lihat forum komunitas untuk mendapatkan dukungan.
+
+**Apa itu grafik mini di Excel?**  
+Sparkline adalah bagan kecil dalam sel yang menunjukkan tren data secara sekilas.
+
+**Dapatkah saya menggunakan Aspose.Cells untuk Java tanpa lisensi?**  
+Ya, tetapi ada batasannya. Uji coba gratis atau lisensi sementara menyediakan fungsionalitas penuh untuk sementara.
+
+**Bagaimana cara memperbarui rentang grafik mini dalam buku kerja yang sudah ada?**  
+Akses `SparklineGroup` dan memodifikasi rentang data menggunakan metode seperti `add`.
+
+**Apa saja masalah umum saat memulai dengan Aspose.Cells untuk Java?**  
+Pastikan semua dependensi disiapkan dengan benar, dan jalur ke file akurat.
+
+**Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.Cells untuk Java?**  
+Látogassa meg a [hivatalos dokumentáció](https://reference.aspose.com/cells/java/) dan lihat forum komunitas untuk mendapatkan dukungan.
 
 ## Erőforrás
 - Dokumentáció: [Aspose.Cells untuk Dokumen Java](https://reference.aspose.com/cells/java/)

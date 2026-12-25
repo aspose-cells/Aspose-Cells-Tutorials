@@ -146,16 +146,20 @@ Anda kini telah melihat cara menggunakan Aspose.Cells .NET untuk mengatur tinggi
 
 ## GYIK szekció
 
-1. **Bisakah saya mengatur tinggi yang berbeda untuk baris tertentu menggunakan Aspose.Cells?**
-   - Igen, használd a `SetRowHeight()` metode untuk penyesuaian baris individual.
-2. **Apakah ada biaya yang terkait dengan penggunaan Aspose.Cells untuk .NET dalam aplikasi komersial?**
-   - Lisensi diperlukan untuk penggunaan komersial di luar masa uji coba.
-3. **Milyen fájlformátumokat támogat az Aspose.Cells?**
-   - Mendukung berbagai format Excel, termasuk XLS dan XLSX.
-4. **Bagaimana saya dapat memecahkan masalah kesalahan dengan Aspose.Cells?**
-   - Periksa dokumentasi dan forum resmi untuk masalah umum dan solusinya.
-5. **Bisakah Aspose.Cells bekerja secara offline?**
-   - Ya, setelah terinstal, Anda tidak memerlukan koneksi internet untuk menggunakan fitur-fiturnya.
+**Bisakah saya mengatur tinggi yang berbeda untuk baris tertentu menggunakan Aspose.Cells?**  
+Igen, használd a `SetRowHeight()` metode untuk penyesuaian baris individual.
+
+**Apakah ada biaya yang terkait dengan penggunaan Aspose.Cells untuk .NET dalam aplikasi komersial?**  
+Lisensi diperlukan untuk penggunaan komersial di luar masa uji coba.
+
+**Milyen fájlformátumokat támogat az Aspose.Cells?**  
+Mendukung berbagai format Excel, termasuk XLS dan XLSX.
+
+**Bagaimana saya dapat memecahkan masalah kesalahan dengan Aspose.Cells?**  
+Periksa dokumentasi dan forum resmi untuk masalah umum dan solusinya.
+
+**Bisakah Aspose.Cells bekerja secara offline?**  
+Ya, setelah terinstal, Anda tidak memerlukan koneksi internet untuk menggunakan fitur-fiturnya.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

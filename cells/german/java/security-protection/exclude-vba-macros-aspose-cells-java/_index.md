@@ -183,11 +183,12 @@ In dieser Anleitung haben Sie gelernt, wie Sie VBA-Makros mit Aspose.Cells für 
 Bereit für die Implementierung dieser Lösung? Starten Sie noch heute mit einer kostenlosen Testversion!
 
 ## FAQ-Bereich
-1. **Wie richte ich Aspose.Cells ohne Maven oder Gradle ein?**
-   - Laden Sie die JAR-Datei herunter von [Aspose Downloads](https://releases.aspose.com/cells/java/), und fügen Sie es manuell zum Build-Pfad Ihres Projekts hinzu.
 
-2. **Kann ich neben VBA-Makros auch andere Komponenten ausschließen?**
-   - Ja, anpassen `LoadFilter` Optionen entsprechend, um verschiedene Arbeitsmappenkomponenten herauszufiltern.
+**Wie richte ich Aspose.Cells ohne Maven oder Gradle ein?**  
+Laden Sie die JAR-Datei herunter von [Aspose Downloads](https://releases.aspose.com/cells/java/), und fügen Sie es manuell zum Build-Pfad Ihres Projekts hinzu.
 
-3. **Was passiert, wenn meine Arbeitsmappe nach dem Filtern immer noch VBA enthält?**
-   - Stellen Sie sicher, dass der Dateipfad korrekt ist und überprüfen Sie, ob `LoadOptions` richtig konfiguriert sind.
+**Kann ich neben VBA-Makros auch andere Komponenten ausschließen?**  
+Ja, anpassen `LoadFilter` Optionen entsprechend, um verschiedene Arbeitsmappenkomponenten herauszufiltern.
+
+**Was passiert, wenn meine Arbeitsmappe nach dem Filtern immer noch VBA enthält?**  
+Stellen Sie sicher, dass der Dateipfad korrekt ist und überprüfen Sie, ob `LoadOptions` richtig konfiguriert sind.

@@ -156,20 +156,20 @@ Você aprendeu a aplicar temas a uma série de gráficos usando o Aspose.Cells p
 
 ## Seção de perguntas frequentes
 
-1. **Qual é a diferença entre Accent_6 e outros ThemeColors?**
-   - Accent_6 é uma das várias cores de tema predefinidas no Aspose.Cells, cada uma fornecendo uma paleta de cores distinta que pode ser personalizada para transparência e intensidade.
+**Qual é a diferença entre Accent_6 e outros ThemeColors?**  
+Accent_6 é uma das várias cores de tema predefinidas no Aspose.Cells, cada uma fornecendo uma paleta de cores distinta que pode ser personalizada para transparência e intensidade.
 
-2. **Posso aplicar temas a várias séries de gráficos de uma só vez?**
-   - Sim, você pode iterar pela coleção de séries e aplicar temas de forma semelhante à demonstrada na primeira série.
+**Posso aplicar temas a várias séries de gráficos de uma só vez?**  
+Sim, você pode iterar pela coleção de séries e aplicar temas de forma semelhante à demonstrada na primeira série.
 
-3. **Como altero o tipo de preenchimento de uma área do gráfico?**
-   - Usar `setFillType(FillType)` método para especificar diferentes estilos de preenchimento, como preenchimentos de gradiente ou padrão.
+**Como altero o tipo de preenchimento de uma área do gráfico?**  
+Usar `setFillType(FillType)` método para especificar diferentes estilos de preenchimento, como preenchimentos de gradiente ou padrão.
 
-4. **O Aspose.Cells para Java é compatível com todas as versões de arquivos do Excel?**
-   - Sim, o Aspose.Cells suporta várias versões de formatos do Excel, incluindo XLS e XLSX.
+**O Aspose.Cells para Java é compatível com todas as versões de arquivos do Excel?**  
+Sim, o Aspose.Cells suporta várias versões de formatos do Excel, incluindo XLS e XLSX.
 
-5. **Quais são alguns problemas comuns encontrados ao definir temas?**
-   - Podem surgir problemas devido a caminhos de arquivo incorretos ou tipos de preenchimento não suportados; certifique-se de que os caminhos sejam precisos e use configurações de preenchimento suportadas.
+**Quais são alguns problemas comuns encontrados ao definir temas?**  
+Podem surgir problemas devido a caminhos de arquivo incorretos ou tipos de preenchimento não suportados; certifique-se de que os caminhos sejam precisos e use configurações de preenchimento suportadas.
 
 ## Recursos
 - **Documentação:** [Referência Java do Aspose Cells](https://reference.aspose.com/cells/java/)

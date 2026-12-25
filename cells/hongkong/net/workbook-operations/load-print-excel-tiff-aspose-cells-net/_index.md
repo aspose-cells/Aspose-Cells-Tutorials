@@ -153,16 +153,21 @@ catch (Exception ex)
 立即嘗試實施這些解決方案，看看它們如何徹底改變您的資料處理流程！
 
 ## 常見問題部分
-1. **如何取得 Aspose.Cells 的臨時授權？**
-   - 訪問 [臨時許可證頁面](https://purchase.aspose.com/temporary-license/)，填寫表格，然後按照說明進行操作。
-2. **我可以使用 Aspose.Cells 列印到不同的印表機嗎？**
-   - 是的，在 `ToPrinter` 方法。
-3. **Aspose.Cells 支援哪些圖像格式的列印？**
-   - 支援 PNG、JPEG、BMP 和 TIFF 等格式 `ImageOrPrintOptions`。
-4. **如何解決專案中的檔案路徑問題？**
-   - 驗證您的來源目錄是否已正確設定並可從您的應用程式存取。
-5. **可以將 Aspose.Cells 與雲端服務整合嗎？**
-   - 是的，使用 Aspose 的雲端 API 探索整合可能性，以獲得更具可擴展性的解決方案。
+
+**如何取得 Aspose.Cells 的臨時授權？**  
+訪問 [臨時許可證頁面](https://purchase.aspose.com/temporary-license/)，填寫表格，然後按照說明進行操作。
+
+**我可以使用 Aspose.Cells 列印到不同的印表機嗎？**  
+是的，在 `ToPrinter` 方法。
+
+**Aspose.Cells 支援哪些圖像格式的列印？**  
+支援 PNG、JPEG、BMP 和 TIFF 等格式 `ImageOrPrintOptions`。
+
+**如何解決專案中的檔案路徑問題？**  
+驗證您的來源目錄是否已正確設定並可從您的應用程式存取。
+
+**可以將 Aspose.Cells 與雲端服務整合嗎？**  
+是的，使用 Aspose 的雲端 API 探索整合可能性，以獲得更具可擴展性的解決方案。
 
 ## 資源
 - [Aspose 文檔](https://reference.aspose.com/cells/net/)

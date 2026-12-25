@@ -150,16 +150,20 @@ Padroneggiando Aspose.Cells per Java, puoi migliorare la tua visualizzazione dat
 
 ## Sezione FAQ
 
-1. **Qual è il formato migliore per esportare i fogli di lavoro come immagini?**
-   - Il formato JPEG è comunemente utilizzato per il suo equilibrio tra qualità e dimensione del file.
-2. **Posso regolare la risoluzione dell'immagine in uscita?**
-   - Sì, usa `setHorizontalResolution` E `setVerticalResolution` metodi in `ImageOrPrintOptions`.
-3. **È possibile eseguire il rendering solo di fogli specifici?**
-   - Assolutamente sì, seleziona i fogli in base all'indice o al nome durante l'iterazione.
-4. **Come posso risolvere i problemi più comuni di rendering?**
-   - Assicurarsi che tutte le dipendenze siano installate correttamente e controllare eventuali eccezioni generate durante l'esecuzione.
-5. **Aspose.Cells è in grado di gestire in modo efficiente file Excel di grandi dimensioni?**
-   - Sì, è ottimizzato per le prestazioni ma assicura risorse di sistema adeguate.
+**Qual è il formato migliore per esportare i fogli di lavoro come immagini?**  
+Il formato JPEG è comunemente utilizzato per il suo equilibrio tra qualità e dimensione del file.
+
+**Posso regolare la risoluzione dell'immagine in uscita?**  
+Sì, usa `setHorizontalResolution` E `setVerticalResolution` metodi in `ImageOrPrintOptions`.
+
+**È possibile eseguire il rendering solo di fogli specifici?**  
+Assolutamente sì, seleziona i fogli in base all'indice o al nome durante l'iterazione.
+
+**Come posso risolvere i problemi più comuni di rendering?**  
+Assicurarsi che tutte le dipendenze siano installate correttamente e controllare eventuali eccezioni generate durante l'esecuzione.
+
+**Aspose.Cells è in grado di gestire in modo efficiente file Excel di grandi dimensioni?**  
+Sì, è ottimizzato per le prestazioni ma assicura risorse di sistema adeguate.
 
 ## Risorse
 - [Documentazione](https://reference.aspose.com/cells/java/)

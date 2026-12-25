@@ -122,16 +122,21 @@ Trong hướng dẫn này, chúng tôi đã khám phá cách sử dụng Aspose.
 Sẵn sàng để tìm hiểu sâu hơn? Hãy thử triển khai các giải pháp này và khám phá toàn bộ tiềm năng của Aspose.Cells!
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Cells dành cho .NET là gì?**
-   - Một thư viện cho phép các nhà phát triển quản lý các tệp Excel theo chương trình, cung cấp các tính năng như đọc, viết và sửa đổi bảng tính.
-2. **Tôi có thể sử dụng Aspose.Cells miễn phí không?**
-   - Bạn có thể dùng thử với giấy phép tạm thời hoặc phiên bản dùng thử có giới hạn.
-3. **Phiên bản .NET nào được hỗ trợ?**
-   - Aspose.Cells hỗ trợ cả .NET Framework 4.6.1+ và .NET Core.
-4. **Làm thế nào để xử lý các tập dữ liệu lớn trong Excel bằng Aspose.Cells?**
-   - Sử dụng các biện pháp quản lý bộ nhớ hiệu quả, như vứt bỏ đồ vật sau khi sử dụng.
-5. **Aspose.Cells có phù hợp với các ứng dụng doanh nghiệp không?**
-   - Có, nó được thiết kế để xử lý các tác vụ xử lý dữ liệu phức tạp, rất lý tưởng cho môi trường doanh nghiệp.
+
+**Aspose.Cells dành cho .NET là gì?**  
+Một thư viện cho phép các nhà phát triển quản lý các tệp Excel theo chương trình, cung cấp các tính năng như đọc, viết và sửa đổi bảng tính.
+
+**Tôi có thể sử dụng Aspose.Cells miễn phí không?**  
+Bạn có thể dùng thử với giấy phép tạm thời hoặc phiên bản dùng thử có giới hạn.
+
+**Phiên bản .NET nào được hỗ trợ?**  
+Aspose.Cells hỗ trợ cả .NET Framework 4.6.1+ và .NET Core.
+
+**Làm thế nào để xử lý các tập dữ liệu lớn trong Excel bằng Aspose.Cells?**  
+Sử dụng các biện pháp quản lý bộ nhớ hiệu quả, như vứt bỏ đồ vật sau khi sử dụng.
+
+**Aspose.Cells có phù hợp với các ứng dụng doanh nghiệp không?**  
+Có, nó được thiết kế để xử lý các tác vụ xử lý dữ liệu phức tạp, rất lý tưởng cho môi trường doanh nghiệp.
 
 ## Tài nguyên
 - [Tài liệu Aspose](https://reference.aspose.com/cells/net/)

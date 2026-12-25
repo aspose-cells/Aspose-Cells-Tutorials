@@ -146,20 +146,20 @@ Seguindo este guia, você aprendeu a ler arquivos XML e personalizar as faixas d
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.Cells?**
-   - Uma biblioteca .NET para trabalhar com arquivos do Excel, oferecendo recursos como leitura, gravação e personalização de documentos do Excel programaticamente.
+**O que é Aspose.Cells?**  
+Uma biblioteca .NET para trabalhar com arquivos do Excel, oferecendo recursos como leitura, gravação e personalização de documentos do Excel programaticamente.
 
-2. **Como posso começar com uma avaliação gratuita do Aspose.Cells?**
-   - Baixe um [teste gratuito](https://releases.aspose.com/cells/net/) do site oficial para explorar suas funcionalidades antes de comprar.
+**Como posso começar com uma avaliação gratuita do Aspose.Cells?**  
+Baixe um [teste gratuito](https://releases.aspose.com/cells/net/) do site oficial para explorar suas funcionalidades antes de comprar.
 
-3. **Posso personalizar outras partes do Excel além da faixa de opções?**
-   - Sim, o Aspose.Cells permite que você manipule vários aspectos de arquivos do Excel, incluindo formatação de células e processamento de dados.
+**Posso personalizar outras partes do Excel além da faixa de opções?**  
+Sim, o Aspose.Cells permite que você manipule vários aspectos de arquivos do Excel, incluindo formatação de células e processamento de dados.
 
-4. **É possível automatizar esse processo para várias pastas de trabalho?**
-   - Com certeza! Use loops ou técnicas de processamento em lote no seu código para aplicar personalizações XML em vários arquivos do Excel com eficiência.
+**É possível automatizar esse processo para várias pastas de trabalho?**  
+Com certeza! Use loops ou técnicas de processamento em lote no seu código para aplicar personalizações XML em vários arquivos do Excel com eficiência.
 
-5. **O que devo fazer se meu arquivo XML não estiver sendo aplicado corretamente?**
-   - Verifique novamente a estrutura XML e certifique-se de que os caminhos estejam corretos. Consulte Aspose.Cells [fóruns de suporte](https://forum.aspose.com/c/cells/9) para obter assistência com questões específicas.
+**O que devo fazer se meu arquivo XML não estiver sendo aplicado corretamente?**  
+Verifique novamente a estrutura XML e certifique-se de que os caminhos estejam corretos. Consulte Aspose.Cells [fóruns de suporte](https://forum.aspose.com/c/cells/9) para obter assistência com questões específicas.
 
 ## Recursos
 

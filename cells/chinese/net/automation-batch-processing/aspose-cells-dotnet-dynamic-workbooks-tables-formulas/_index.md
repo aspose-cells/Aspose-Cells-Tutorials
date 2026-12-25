@@ -171,7 +171,9 @@ Aspose.Cells for .NET 可用于各种实际场景：
 **号召性用语：** 尝试在您的下一个项目中实施这些解决方案，并体验以编程方式管理 Excel 文件的便利！
 
 ## 常见问题解答部分
-1. **什么是 Aspose.Cells for .NET？**
-   - 一个强大的库，使开发人员能够在 .NET 环境中使用 Excel 电子表格，提供工作簿创建、数据操作和公式计算等功能。
-2. **如何安装 Aspose.Cells for .NET？**
-   - 使用上面提供的 .NET CLI 或包管理器控制台命令。
+
+**什么是 Aspose.Cells for .NET？**  
+一个强大的库，使开发人员能够在 .NET 环境中使用 Excel 电子表格，提供工作簿创建、数据操作和公式计算等功能。
+
+**如何安装 Aspose.Cells for .NET？**  
+使用上面提供的 .NET CLI 或包管理器控制台命令。

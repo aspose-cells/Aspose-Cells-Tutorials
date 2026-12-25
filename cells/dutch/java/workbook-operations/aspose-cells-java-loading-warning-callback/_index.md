@@ -120,16 +120,21 @@ Door deze tutorial te volgen, hebt u geleerd hoe u Aspose.Cells Java kunt instel
 - Ontdek andere functies van Aspose.Cells, zoals opmaak en diagrammanipulatie.
 
 ## FAQ-sectie
-1. **Wat is een waarschuwings-callback in Aspose.Cells?**
-   - Het is een mechanisme om waarschuwingen op te vangen en te verwerken die optreden tijdens het laden van een Excel-bestand.
-2. **Kan ik Aspose.Cells voor Java gebruiken zonder meteen een licentie aan te schaffen?**
-   - Ja, u kunt beginnen met een gratis proefperiode.
-3. **Hoe stel ik laadopties in mijn project in?**
-   - Gebruik `LoadOptions` en stel de gewenste configuraties in voordat u een werkmap laadt.
-4. **Welke waarschuwingen worden vaak door de waarschuwingscallback opgevangen?**
-   - Dubbele gedefinieerde namen, onjuiste gegevensformaten, etc.
-5. **Is Aspose.Cells compatibel met alle Java IDE's?**
-   - Ja, het integreert naadloos met de meeste populaire Java-ontwikkelomgevingen zoals IntelliJ IDEA en Eclipse.
+
+**Wat is een waarschuwings-callback in Aspose.Cells?**  
+Het is een mechanisme om waarschuwingen op te vangen en te verwerken die optreden tijdens het laden van een Excel-bestand.
+
+**Kan ik Aspose.Cells voor Java gebruiken zonder meteen een licentie aan te schaffen?**  
+Ja, u kunt beginnen met een gratis proefperiode.
+
+**Hoe stel ik laadopties in mijn project in?**  
+Gebruik `LoadOptions` en stel de gewenste configuraties in voordat u een werkmap laadt.
+
+**Welke waarschuwingen worden vaak door de waarschuwingscallback opgevangen?**  
+Dubbele gedefinieerde namen, onjuiste gegevensformaten, etc.
+
+**Is Aspose.Cells compatibel met alle Java IDE's?**  
+Ja, het integreert naadloos met de meeste populaire Java-ontwikkelomgevingen zoals IntelliJ IDEA en Eclipse.
 
 ## Bronnen
 - **Documentatie**: [Aspose.Cells voor Java-referentie](https://reference.aspose.com/cells/java/)

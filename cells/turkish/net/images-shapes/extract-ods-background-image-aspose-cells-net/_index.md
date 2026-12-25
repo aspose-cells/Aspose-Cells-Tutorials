@@ -126,16 +126,21 @@ Bu eğitimde, .NET için Aspose.Cells kullanarak bir ODS arka plan görüntüsü
 Denemeye hazır mısınız? Belgelere göz atın ve uygulamaya başlayın!
 
 ## SSS Bölümü
-1. **Aspose.Cells for .NET ne için kullanılır?**
-   - .NET uygulamalarında elektronik tablo dosyaları oluşturmak, düzenlemek ve dönüştürmek için bir kütüphanedir.
-2. **Aspose.Cells'i farklı dosya formatlarıyla kullanabilir miyim?**
-   - Evet, XLSX, CSV, ODS ve daha fazlası dahil olmak üzere çeşitli formatları destekler.
-3. **Aspose.Cells'i kullanmanın herhangi bir maliyeti var mı?**
-   - Ücretsiz deneme ile başlayabilirsiniz; tam erişim için satın alma veya geçici lisanslar mevcuttur.
-4. **Aspose.Cells ile .NET'te büyük dosyaları nasıl verimli bir şekilde işleyebilirim?**
-   - Nesneleri ve akışları doğru şekilde bertaraf etmek gibi hafızayı verimli kullanan teknikleri kullanın.
-5. **Arka planların dışında, elektronik tablonun diğer bölümlerinden de resim çıkarabilir miyim?**
-   - Evet, Aspose.Cells hücrelere gömülü veya grafiklerin bir parçası olarak bulunan görsellerin çıkarılmasına olanak tanır.
+
+**Aspose.Cells for .NET ne için kullanılır?**  
+.NET uygulamalarında elektronik tablo dosyaları oluşturmak, düzenlemek ve dönüştürmek için bir kütüphanedir.
+
+**Aspose.Cells'i farklı dosya formatlarıyla kullanabilir miyim?**  
+Evet, XLSX, CSV, ODS ve daha fazlası dahil olmak üzere çeşitli formatları destekler.
+
+**Aspose.Cells'i kullanmanın herhangi bir maliyeti var mı?**  
+Ücretsiz deneme ile başlayabilirsiniz; tam erişim için satın alma veya geçici lisanslar mevcuttur.
+
+**Aspose.Cells ile .NET'te büyük dosyaları nasıl verimli bir şekilde işleyebilirim?**  
+Nesneleri ve akışları doğru şekilde bertaraf etmek gibi hafızayı verimli kullanan teknikleri kullanın.
+
+**Arka planların dışında, elektronik tablonun diğer bölümlerinden de resim çıkarabilir miyim?**  
+Evet, Aspose.Cells hücrelere gömülü veya grafiklerin bir parçası olarak bulunan görsellerin çıkarılmasına olanak tanır.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/)

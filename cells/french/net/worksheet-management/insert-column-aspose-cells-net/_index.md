@@ -133,16 +133,21 @@ Vous avez appris à insérer une colonne dans un fichier Excel avec Aspose.Cells
 - Intégrez cette fonctionnalité dans un projet d’automatisation plus vaste.
 
 ## Section FAQ
-1. **Quel est le cas d’utilisation principal d’Aspose.Cells ?**
-   - Automatiser les manipulations de fichiers Excel sans nécessiter l'installation de Microsoft Office sur votre serveur.
-2. **Puis-je utiliser Aspose.Cells dans un environnement cloud ?**
-   - Oui, il prend en charge divers environnements, notamment les applications .NET Core et les services Web.
-3. **Comment gérer efficacement de grands ensembles de données avec Aspose.Cells ?**
-   - Utilisez des techniques de traitement par lots et optimisez l’utilisation de la mémoire en supprimant rapidement les objets.
-4. **Quels types de fichiers Excel peuvent être manipulés à l'aide d'Aspose.Cells ?**
-   - Vous pouvez travailler avec XLS, XLSX et d’autres formats pris en charge.
-5. **Existe-t-il un moyen d'essayer Aspose.Cells avant de l'acheter ?**
-   - Oui, vous pouvez commencer avec un essai gratuit à partir de leur [page de sortie](https://releases.aspose.com/cells/net/).
+
+**Quel est le cas d’utilisation principal d’Aspose.Cells ?**  
+Automatiser les manipulations de fichiers Excel sans nécessiter l'installation de Microsoft Office sur votre serveur.
+
+**Puis-je utiliser Aspose.Cells dans un environnement cloud ?**  
+Oui, il prend en charge divers environnements, notamment les applications .NET Core et les services Web.
+
+**Comment gérer efficacement de grands ensembles de données avec Aspose.Cells ?**  
+Utilisez des techniques de traitement par lots et optimisez l’utilisation de la mémoire en supprimant rapidement les objets.
+
+**Quels types de fichiers Excel peuvent être manipulés à l'aide d'Aspose.Cells ?**  
+Vous pouvez travailler avec XLS, XLSX et d’autres formats pris en charge.
+
+**Existe-t-il un moyen d'essayer Aspose.Cells avant de l'acheter ?**  
+Oui, vous pouvez commencer avec un essai gratuit à partir de leur [page de sortie](https://releases.aspose.com/cells/net/).
 
 ## Ressources
 - **Documentation**: Pour des références API détaillées, visitez [Documentation d'Aspose](https://reference.aspose.com/cells/net/).

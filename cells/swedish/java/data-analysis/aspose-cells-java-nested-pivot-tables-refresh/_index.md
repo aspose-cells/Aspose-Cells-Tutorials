@@ -169,20 +169,20 @@ I den här guiden har du lärt dig hur du effektivt hanterar kapslade pivottabel
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Cells för Java?**
-   - Ett bibliotek som låter Java-utvecklare skapa, manipulera och konvertera Excel-filer programmatiskt.
-   
-2. **Hur säkerställer jag att mina pivottabeller uppdateras automatiskt i Java?**
-   - Använd `refreshData()` metod inom en loop över alla underordnade pivottabeller.
-   
-3. **Kan Aspose.Cells hantera mycket stora Excel-filer effektivt?**
-   - Ja, med korrekt minneshantering och genom att bearbeta data i mindre bitar.
+**Vad är Aspose.Cells för Java?**  
+Ett bibliotek som låter Java-utvecklare skapa, manipulera och konvertera Excel-filer programmatiskt.
 
-4. **Är det möjligt att integrera Aspose.Cells med andra Java-ramverk?**
-   - Absolut! Den kan integreras sömlöst med Spring Boot, JPA och fler.
+**Hur säkerställer jag att mina pivottabeller uppdateras automatiskt i Java?**  
+Använd `refreshData()` metod inom en loop över alla underordnade pivottabeller.
 
-5. **Hur felsöker jag problem med pivottabeller som inte uppdateras?**
-   - Se till att du ringer båda `refreshData()` och `calculateData()` metoder på varje underordnad pivottabell.
+**Kan Aspose.Cells hantera mycket stora Excel-filer effektivt?**  
+Ja, med korrekt minneshantering och genom att bearbeta data i mindre bitar.
+
+**Är det möjligt att integrera Aspose.Cells med andra Java-ramverk?**  
+Absolut! Den kan integreras sömlöst med Spring Boot, JPA och fler.
+
+**Hur felsöker jag problem med pivottabeller som inte uppdateras?**  
+Se till att du ringer båda `refreshData()` och `calculateData()` metoder på varje underordnad pivottabell.
 
 ## Resurser
 

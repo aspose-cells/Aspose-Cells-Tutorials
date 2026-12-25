@@ -169,20 +169,20 @@ Most már megismerkedtél az Excel lekérdezési táblázatok olvasásával, mó
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells Java-hoz?**
-   - Egy könyvtár, amely lehetővé teszi Excel-fájlok használatát Java nyelven, lehetővé téve azok létrehozását, módosítását és konvertálását a Microsoft Office telepítése nélkül.
+**Mi az Aspose.Cells Java-hoz?**  
+Egy könyvtár, amely lehetővé teszi Excel-fájlok használatát Java nyelven, lehetővé téve azok létrehozását, módosítását és konvertálását a Microsoft Office telepítése nélkül.
 
-2. **Hogyan telepíthetem az Aspose.Cells-t Java-hoz Maven használatával?**
-   - Adja hozzá a függőséget a `pom.xml` ahogy a fenti beállítási részben látható.
+**Hogyan telepíthetem az Aspose.Cells-t Java-hoz Maven használatával?**  
+Adja hozzá a függőséget a `pom.xml` ahogy a fenti beállítási részben látható.
 
-3. **Módosíthatok egyszerre több lekérdezési táblázatot?**
-   - Igen, egy munkalapon belül az összes lekérdezési táblázaton végighaladhat, és programozottan alkalmazhatja a módosításokat.
+**Módosíthatok egyszerre több lekérdezési táblázatot?**  
+Igen, egy munkalapon belül az összes lekérdezési táblázaton végighaladhat, és programozottan alkalmazhatja a módosításokat.
 
-4. **Milyen gyakori problémák merülnek fel az Aspose.Cells használatakor?**
-   - Gyakori problémák lehetnek a fájlelérési útvonal hibák vagy a licencelési problémák. Győződjön meg arról, hogy az elérési utak helyesek, és a licenc megfelelően van beállítva.
+**Milyen gyakori problémák merülnek fel az Aspose.Cells használatakor?**  
+Gyakori problémák lehetnek a fájlelérési útvonal hibák vagy a licencelési problémák. Győződjön meg arról, hogy az elérési utak helyesek, és a licenc megfelelően van beállítva.
 
-5. **Hogyan kaphatok támogatást az Aspose.Cells-hez?**
-   - Látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9) kérdések feltevéséhez vagy a meglévő beszélgetések kereséséhez.
+**Hogyan kaphatok támogatást az Aspose.Cells-hez?**  
+Látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9) kérdések feltevéséhez vagy a meglévő beszélgetések kereséséhez.
 
 ## Erőforrás
 - **Dokumentáció:** Részletes útmutatók megtekintése itt: [Aspose Cells dokumentáció](https://reference.aspose.com/cells/java/)

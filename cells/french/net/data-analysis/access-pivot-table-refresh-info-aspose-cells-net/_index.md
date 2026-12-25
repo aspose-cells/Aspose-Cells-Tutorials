@@ -123,16 +123,20 @@ Prêt à l'essayer ? Mettez en œuvre ces solutions dans vos projets dès aujou
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Cells pour .NET ?**  
-   Une bibliothèque puissante qui permet aux développeurs de travailler avec des fichiers Excel par programmation, offrant des fonctionnalités telles que la lecture, l'écriture et la modification de feuilles de calcul.
-2. **Puis-je utiliser Aspose.Cells pour d’autres langages que C# ?**  
-   Oui, Aspose.Cells prend en charge plusieurs environnements de programmation, notamment Java, Python et autres.
-3. **Comment gérer efficacement les fichiers Excel volumineux ?**  
-   Utilisez des techniques de streaming et gérez soigneusement les ressources pour garantir des performances optimales.
-4. **Existe-t-il un moyen d’automatiser les mises à jour du tableau croisé dynamique dans Excel à l’aide d’Aspose.Cells ?**  
-   Oui, vous pouvez utiliser les fonctionnalités d'Aspose.Cells pour actualiser et mettre à jour les tableaux croisés dynamiques par programmation.
-5. **Puis-je suivre les modifications dans plusieurs feuilles de calcul à la fois ?**  
-   Bien que le suivi des modifications individuelles des feuilles de calcul soit simple, le traitement par lots peut nécessiter des implémentations personnalisées.
+**Qu'est-ce qu'Aspose.Cells pour .NET ?**  
+Une bibliothèque puissante qui permet aux développeurs de travailler avec des fichiers Excel par programmation, offrant des fonctionnalités telles que la lecture, l'écriture et la modification de feuilles de calcul.
+
+**Puis-je utiliser Aspose.Cells pour d’autres langages que C# ?**  
+Oui, Aspose.Cells prend en charge plusieurs environnements de programmation, notamment Java, Python et autres.
+
+**Comment gérer efficacement les fichiers Excel volumineux ?**  
+Utilisez des techniques de streaming et gérez soigneusement les ressources pour garantir des performances optimales.
+
+**Existe-t-il un moyen d’automatiser les mises à jour du tableau croisé dynamique dans Excel à l’aide d’Aspose.Cells ?**  
+Oui, vous pouvez utiliser les fonctionnalités d'Aspose.Cells pour actualiser et mettre à jour les tableaux croisés dynamiques par programmation.
+
+**Puis-je suivre les modifications dans plusieurs feuilles de calcul à la fois ?**  
+Bien que le suivi des modifications individuelles des feuilles de calcul soit simple, le traitement par lots peut nécessiter des implémentations personnalisées.
 
 ## Ressources
 

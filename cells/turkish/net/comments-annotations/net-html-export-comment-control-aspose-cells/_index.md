@@ -144,20 +144,20 @@ Uygulamalarınızı daha da geliştirmek için Aspose.Cells'in diğer özellikle
 
 ## SSS Bölümü
 
-1. **Aspose.Cells Nedir?** 
-   .NET'te Excel dosyalarıyla programlı olarak çalışmak için güçlü bir kütüphane.
+**Aspose.Cells Nedir?**  
+.NET'te Excel dosyalarıyla programlı olarak çalışmak için güçlü bir kütüphane.
 
-2. **Büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?** 
-   Bellek kullanımını optimize edin ve gerekirse büyük çalışma kitaplarını bölmeyi düşünün.
+**Büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**  
+Bellek kullanımını optimize edin ve gerekirse büyük çalışma kitaplarını bölmeyi düşünün.
 
-3. **Aspose.Cells'i HTML dışında başka formatlarda da kullanabilir miyim?** 
-   Evet, PDF, CSV ve daha fazlası dahil olmak üzere birden fazla dışa aktarma seçeneğini destekler.
+**Aspose.Cells'i HTML dışında başka formatlarda da kullanabilir miyim?**  
+Evet, PDF, CSV ve daha fazlası dahil olmak üzere birden fazla dışa aktarma seçeneğini destekler.
 
-4. **Dışa aktardığım HTML'de hala yorumlar görünüyorsa ne olur?** 
-   Emin olmak `DisableDownlevelRevealedComments` Yapılandırmanızda true olarak ayarlanmıştır.
+**Dışa aktardığım HTML'de hala yorumlar görünüyorsa ne olur?**  
+Emin olmak `DisableDownlevelRevealedComments` Yapılandırmanızda true olarak ayarlanmıştır.
 
-5. **Aspose.Cells hakkında daha fazla kaynağı nerede bulabilirim?** 
-   Ziyaret edin [Aspose Belgeleri](https://reference.aspose.com/cells/net/) Ayrıntılı kılavuzlar ve örnekler için.
+**Aspose.Cells hakkında daha fazla kaynağı nerede bulabilirim?**  
+Ziyaret edin [Aspose Belgeleri](https://reference.aspose.com/cells/net/) Ayrıntılı kılavuzlar ve örnekler için.
 
 ## Kaynaklar
 

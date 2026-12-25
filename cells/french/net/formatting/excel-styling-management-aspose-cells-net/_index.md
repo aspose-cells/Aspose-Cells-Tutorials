@@ -139,20 +139,20 @@ Explorez des fonctionnalités plus avancées d'Aspose.Cells en plongeant dans le
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Cells pour .NET ?**
-   - Une bibliothèque puissante pour la manipulation de fichiers Excel dans .NET, vous permettant de créer et de modifier des fichiers Excel par programmation.
+**Qu'est-ce qu'Aspose.Cells pour .NET ?**  
+Une bibliothèque puissante pour la manipulation de fichiers Excel dans .NET, vous permettant de créer et de modifier des fichiers Excel par programmation.
 
-2. **Comment installer Aspose.Cells à l'aide de NuGet ?**
-   - Utiliser `dotnet add package Aspose.Cells` ou `PM> NuGet\Install-Package Aspose.Cells`.
+**Comment installer Aspose.Cells à l'aide de NuGet ?**  
+Utiliser `dotnet add package Aspose.Cells` ou `PM> NuGet\Install-Package Aspose.Cells`.
 
-3. **Puis-je appliquer plusieurs styles à une seule cellule avec Aspose.Cells ?**
-   - Oui, vous pouvez appliquer diverses options de formatage pour améliorer vos fichiers Excel.
+**Puis-je appliquer plusieurs styles à une seule cellule avec Aspose.Cells ?**  
+Oui, vous pouvez appliquer diverses options de formatage pour améliorer vos fichiers Excel.
 
-4. **Que dois-je faire si la création du répertoire échoue ?**
-   - Vérifiez les autorisations et assurez-vous que le chemin est correct. Gérez les exceptions avec élégance dans votre code.
+**Que dois-je faire si la création du répertoire échoue ?**  
+Vérifiez les autorisations et assurez-vous que le chemin est correct. Gérez les exceptions avec élégance dans votre code.
 
-5. **Où puis-je trouver plus de ressources sur l’utilisation d’Aspose.Cells pour .NET ?**
-   - Visitez le [Documentation Aspose](https://reference.aspose.com/cells/net/) pour des guides et des exemples complets.
+**Où puis-je trouver plus de ressources sur l’utilisation d’Aspose.Cells pour .NET ?**  
+Visitez le [Documentation Aspose](https://reference.aspose.com/cells/net/) pour des guides et des exemples complets.
 
 ## Ressources
 - **Documentation:** Explorez les références API détaillées sur [Documentation Aspose](https://reference.aspose.com/cells/net/).

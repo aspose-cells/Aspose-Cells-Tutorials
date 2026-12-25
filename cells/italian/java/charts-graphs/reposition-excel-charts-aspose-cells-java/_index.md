@@ -152,16 +152,21 @@ In questo tutorial, abbiamo illustrato come riposizionare i grafici all'interno 
 **Prossimi passi:** Sperimenta altre funzionalità di manipolazione dei grafici offerte da Aspose.Cells o esplora le sue capacità in diversi scenari, come la gestione di più fogli o l'automazione di interi flussi di lavoro.
 
 ## Sezione FAQ
-1. **Come faccio a installare Aspose.Cells per progetti non Maven/Gradle?**
-   - Scarica il JAR da [Download di Aspose](https://releases.aspose.com/cells/java/) e aggiungerlo manualmente al percorso di build del progetto.
-2. **Posso riposizionare più grafici in una cartella di lavoro?**
-   - Sì, ripeti `worksheet.getCharts()` per accedere e modificare ogni grafico singolarmente.
-3. **Cosa succede se il mio file Excel è protetto da password?**
-   - Utilizzare le funzionalità di decrittazione di Aspose.Cells per sbloccare il file prima di caricarlo.
-4. **Sono supportati altri formati di file come CSV o XLSX?**
-   - Sì, Aspose.Cells supporta vari formati di file; assicurati di utilizzare le opzioni di caricamento corrette per ogni tipo.
-5. **Dove posso trovare tecniche più avanzate di manipolazione dei grafici?**
-   - Guardare [Documentazione completa di Aspose](https://reference.aspose.com/cells/java/) ed esplora i forum della loro comunità per ulteriori approfondimenti.
+
+**Come faccio a installare Aspose.Cells per progetti non Maven/Gradle?**  
+Scarica il JAR da [Download di Aspose](https://releases.aspose.com/cells/java/) e aggiungerlo manualmente al percorso di build del progetto.
+
+**Posso riposizionare più grafici in una cartella di lavoro?**  
+Sì, ripeti `worksheet.getCharts()` per accedere e modificare ogni grafico singolarmente.
+
+**Cosa succede se il mio file Excel è protetto da password?**  
+Utilizzare le funzionalità di decrittazione di Aspose.Cells per sbloccare il file prima di caricarlo.
+
+**Sono supportati altri formati di file come CSV o XLSX?**  
+Sì, Aspose.Cells supporta vari formati di file; assicurati di utilizzare le opzioni di caricamento corrette per ogni tipo.
+
+**Dove posso trovare tecniche più avanzate di manipolazione dei grafici?**  
+Guardare [Documentazione completa di Aspose](https://reference.aspose.com/cells/java/) ed esplora i forum della loro comunità per ulteriori approfondimenti.
 
 ## Risorse
 - **Documentazione**: Esplora le guide approfondite su [Documentazione di Aspose](https://reference.aspose.com/cells/java/).

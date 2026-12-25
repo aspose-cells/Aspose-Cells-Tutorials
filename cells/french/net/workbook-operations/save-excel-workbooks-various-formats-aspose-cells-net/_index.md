@@ -158,16 +158,22 @@ Ce tutoriel vous a montré comment exploiter Aspose.Cells pour .NET pour enregis
 - Découvrez d’autres opérations de fichiers disponibles dans Aspose.Cells pour .NET.
 **Appel à l'action :** Essayez d’implémenter ces solutions dans votre prochain projet pour rationaliser les processus de traitement des données !
 ## Section FAQ
-1. **Dans quels formats puis-je enregistrer des classeurs Excel à l'aide d'Aspose.Cells ?**
-   - XLS, XLSX, XLSB, ODS, PDF, HTML et SpreadsheetML.
-2. **Y a-t-il un coût associé à l’utilisation d’Aspose.Cells pour .NET ?**
-   - Oui, bien qu'il propose un essai gratuit, vous devrez peut-être acheter une licence pour une utilisation prolongée.
-3. **Puis-je enregistrer des classeurs contenant des formules complexes dans ces formats ?**
-   - La plupart des formats conservent les formules ; cependant, certains, comme le format PDF, ne prennent pas en charge les éléments interactifs.
-4. **Comment puis-je gérer efficacement des fichiers Excel volumineux ?**
-   - Optimisez votre code en utilisant les fonctionnalités d'Aspose.Cells conçues pour améliorer les performances.
-5. **Que dois-je faire si mon fichier enregistré ne s'affiche pas correctement dans un format différent ?**
-   - Vérifiez que toutes les données sont compatibles avec le format cible et ajustez les paramètres selon vos besoins.
+
+**Dans quels formats puis-je enregistrer des classeurs Excel à l'aide d'Aspose.Cells ?**  
+XLS, XLSX, XLSB, ODS, PDF, HTML et SpreadsheetML.
+
+**Y a-t-il un coût associé à l’utilisation d’Aspose.Cells pour .NET ?**  
+Oui, bien qu'il propose un essai gratuit, vous devrez peut-être acheter une licence pour une utilisation prolongée.
+
+**Puis-je enregistrer des classeurs contenant des formules complexes dans ces formats ?**  
+La plupart des formats conservent les formules ; cependant, certains, comme le format PDF, ne prennent pas en charge les éléments interactifs.
+
+**Comment puis-je gérer efficacement des fichiers Excel volumineux ?**  
+Optimisez votre code en utilisant les fonctionnalités d'Aspose.Cells conçues pour améliorer les performances.
+
+**Que dois-je faire si mon fichier enregistré ne s'affiche pas correctement dans un format différent ?**  
+Vérifiez que toutes les données sont compatibles avec le format cible et ajustez les paramètres selon vos besoins.
+
 ## Ressources
 - **Documentation:** [Documentation Aspose.Cells .NET](https://reference.aspose.com/cells/net/)
 - **Télécharger:** [Aspose.Cells publie](https://releases.aspose.com/cells/net/)

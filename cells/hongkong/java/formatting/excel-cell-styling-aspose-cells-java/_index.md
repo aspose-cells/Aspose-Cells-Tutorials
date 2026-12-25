@@ -168,20 +168,20 @@ Aspose.Cells Java 功能多樣，可用於各種場景：
 
 ## 常見問題部分
 
-1. **Aspose.Cells for Java 的最新版本是什麼？**
-   - 目前穩定版本是 25.3，但請務必檢查 [Aspose的網站](https://releases.aspose.com/cells/java/) 獲取更新。
+**Aspose.Cells for Java 的最新版本是什麼？**  
+目前穩定版本是 25.3，但請務必檢查 [Aspose的網站](https://releases.aspose.com/cells/java/) 獲取更新。
 
-2. **如何解決 Aspose.Cells 的授權問題？**
-   - 確保您的許可證文件在您的專案中正確配置。訪問 [許可證頁面](https://purchase.aspose.com/temporary-license/) 如果您需要臨時或永久的解決方案。
+**如何解決 Aspose.Cells 的授權問題？**  
+確保您的許可證文件在您的專案中正確配置。訪問 [許可證頁面](https://purchase.aspose.com/temporary-license/) 如果您需要臨時或永久的解決方案。
 
-3. **我可以將多種樣式套用到單一儲存格區域嗎？**
-   - 是的，創建並配置額外的 `Style` 在應用物件之前根據需要使用 `applyStyle()`。
+**我可以將多種樣式套用到單一儲存格區域嗎？**  
+是的，創建並配置額外的 `Style` 在應用物件之前根據需要使用 `applyStyle()`。
 
-4. **設計大型 Excel 文件樣式會對效能產生什麼影響？**
-   - 注意記憶體使用；考慮分塊處理大型資料集或使用以下方法最佳化資源管理 `Workbook。dispose()`.
+**設計大型 Excel 文件樣式會對效能產生什麼影響？**  
+注意記憶體使用；考慮分塊處理大型資料集或使用以下方法最佳化資源管理 `Workbook。dispose()`.
 
-5. **Aspose.Cells Java 適合商業應用嗎？**
-   - 當然，它因其強大的功能和可靠的性能而被廣泛應用於企業環境中。有關許可詳細信息，請訪問 [Aspose的購買頁面](https://purchase。aspose.com/buy).
+**Aspose.Cells Java 適合商業應用嗎？**  
+當然，它因其強大的功能和可靠的性能而被廣泛應用於企業環境中。有關許可詳細信息，請訪問 [Aspose的購買頁面](https://purchase。aspose.com/buy).
 
 ## 資源
 - **文件**： [Aspose Cells 文檔](https://reference.aspose.com/cells/java/)

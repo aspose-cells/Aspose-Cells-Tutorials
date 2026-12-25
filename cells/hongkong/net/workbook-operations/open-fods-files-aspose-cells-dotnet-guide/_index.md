@@ -81,16 +81,22 @@ FODS 檔案現已成功載入並準備進行進一步處理。
 - 將 Aspose.Cells 與其他系統整合以增強應用程式的功能。
 準備好將您的技能提升到新的水平了嗎？今天就嘗試在您的專案中實施這些技術吧！
 ## 常見問題部分（H2）
-1. **什麼是 FODS 檔？為什麼要使用它？**
-   - FODS 檔案是用於工業環境中資料交換的平面 OPC 文件結構。它因其簡單性和與各種系統的兼容性而受到青睞。
-2. **如何有效處理大型 FODS 檔案？**
-   - 透過分塊處理檔案並使用高效的 I/O 操作來優化記憶體使用情況。
-3. **Aspose.Cells 可以處理其他檔案格式嗎？**
-   - 是的，Aspose.Cells 支援多種文件格式，包括 Excel、CSV 等。
-4. **使用 Aspose.Cells 的系統需求是什麼？**
-   - 與 .NET Framework 4.6.1+ 或 .NET Core 2.0+ 以及 Visual Studio 或相同 IDE 相容。
-5. **如果我遇到問題，可以獲得支援嗎？**
-   - 是的，您可以在 [Aspose 論壇](https://forum。aspose.com/c/cells/9).
+
+**什麼是 FODS 檔？為什麼要使用它？**  
+FODS 檔案是用於工業環境中資料交換的平面 OPC 文件結構。它因其簡單性和與各種系統的兼容性而受到青睞。
+
+**如何有效處理大型 FODS 檔案？**  
+透過分塊處理檔案並使用高效的 I/O 操作來優化記憶體使用情況。
+
+**Aspose.Cells 可以處理其他檔案格式嗎？**  
+是的，Aspose.Cells 支援多種文件格式，包括 Excel、CSV 等。
+
+**使用 Aspose.Cells 的系統需求是什麼？**  
+與 .NET Framework 4.6.1+ 或 .NET Core 2.0+ 以及 Visual Studio 或相同 IDE 相容。
+
+**如果我遇到問題，可以獲得支援嗎？**  
+是的，您可以在 [Aspose 論壇](https://forum。aspose.com/c/cells/9).
+
 ## 資源
 - **文件**： [Aspose.Cells .NET文檔](https://reference.aspose.com/cells/net/)
 - **下載**： [Aspose.Cells 下載](https://releases.aspose.com/cells/net/)

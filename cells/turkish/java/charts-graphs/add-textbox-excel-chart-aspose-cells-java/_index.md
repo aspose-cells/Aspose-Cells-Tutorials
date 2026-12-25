@@ -190,23 +190,6 @@ Aspose.Cells for Java kullanarak bir Excel grafiğine Metin Kutusu eklemeyi adı
 
 **Sonraki Adımlar:** Farklı stiller uygulayarak veya Aspose.Cells'te mevcut diğer grafik türlerini keşfederek daha fazla deney yapın. Daha gelişmiş işlevler için belgelerine [Aspose Reference](https://reference.aspose.com/cells/java/) adresinden göz atın.
 
-## SSS Bölümü
-
-1. **Bir grafik üzerine birden fazla Metin Kutusu ekleyebilir miyim?**
-   - Evet, farklı koordinatlarla gerektiği gibi `addTextBoxInChart` yöntemini tekrarlayabilirsiniz.
-
-2. **Excel dosyamda grafik yoksa ne olur?**
-   - Var olmayan bir grafik erişmeye çalışmak bir istisna oluşturur. Devam etmeden önce çalışma kitabınızın en az bir grafik içerdiğinden emin olun.
-
-3. **.xls dışındaki formatlarda dosyaları kaydetmek mümkün mü?**
-   - Evet, ihtiyacınıza göre `XLSX` gibi farklı `SaveFormat` seçeneklerini kullanabilirsiniz.
-
-4. **Dosya işlemleri sırasında istisnaları nasıl yönetirim?**
-   - Dosya yükleme ve kaydetme işlemleri etrafında try‑catch blokları uygulayarak hataları nazikçe yönetin.
-
-5. **Aspose.Cells for Java diğer programlama dilleriyle kullanılabilir mi?**
-   - Bu kılavuz Java'ya odaklansa da, Aspose.Cells .NET, C++ ve daha fazlası için de mevcuttur. Dil‑spesifik rehberler için [belgelerine](https://reference.aspose.com/cells/java/) göz atın.
-
 ## Sıkça Sorulan Sorular
 
 **S: Metin Kutusu eklemek grafik performansını etkiler mi?**  
@@ -223,6 +206,21 @@ C: Satın alınan bir Aspose.Cells lisansı tüm değerlendirme kısıtlamaları
 
 **S: Grafik manipülasyonu ile ilgili daha fazla örnek nerede bulunabilir?**  
 C: Resmi Aspose.Cells belgeleri ve örnek deposu, dinamik seriler, grafik türleri ve stil gibi birçok senaryoyu içerir.
+
+**S: Bir grafik üzerine birden fazla Metin Kutusu ekleyebilir miyim?**  
+C: Evet, farklı koordinatlarla gerektiği gibi `addTextBoxInChart` yöntemini tekrarlayabilirsiniz.
+
+**S: Excel dosyamda grafik yoksa ne olur?**  
+C: Var olmayan bir grafik erişmeye çalışmak bir istisna oluşturur. Devam etmeden önce çalışma kitabınızın en az bir grafik içerdiğinden emin olun.
+
+**S: .xls dışındaki formatlarda dosyaları kaydetmek mümkün mü?**  
+C: Evet, ihtiyacınıza göre `XLSX` gibi farklı `SaveFormat` seçeneklerini kullanabilirsiniz.
+
+**S: Dosya işlemleri sırasında istisnaları nasıl yönetirim?**  
+C: Dosya yükleme ve kaydetme işlemleri etrafında try‑catch blokları uygulayarak hataları nazikçe yönetin.
+
+**S: Aspose.Cells for Java diğer programlama dilleriyle kullanılabilir mi?**  
+C: Bu kılavuz Java'ya odaklansa da, Aspose.Cells .NET, C++ ve daha fazlası için de mevcuttur. Dil‑spesifik rehberler için [belgelerine](https://reference.aspose.com/cells/java/) göz atın.
 
 ## Kaynaklar
 

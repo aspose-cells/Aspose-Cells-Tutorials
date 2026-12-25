@@ -135,20 +135,20 @@ Aspose.Cells'in daha gelişmiş özelliklerini keşfedin veya kütüphaneyi daha
 
 ## SSS Bölümü (H2)
 
-1. **Birden fazla hücreye aynı anda isme göre erişebilir miyim?**
-   - Evet, şu yöntemleri kullanın: `Cells.GetByName("CellName")` adlandırılmış hücrelerden oluşan bir koleksiyonu almak için.
+**Birden fazla hücreye aynı anda isme göre erişebilir miyim?**  
+Evet, şu yöntemleri kullanın: `Cells.GetByName("CellName")` adlandırılmış hücrelerden oluşan bir koleksiyonu almak için.
 
-2. **Peki ya hücre adı yoksa?**
-   - Çalışma zamanı hatalarından kaçınmak için istisnaları işleyin veya boş değerleri kontrol edin.
+**Peki ya hücre adı yoksa?**  
+Çalışma zamanı hatalarından kaçınmak için istisnaları işleyin veya boş değerleri kontrol edin.
 
-3. **Büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**
-   - Performans değerlendirmeleri bölümünde özetlenen akış ve toplu işleme tekniklerini kullanın.
+**Büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**  
+Performans değerlendirmeleri bölümünde özetlenen akış ve toplu işleme tekniklerini kullanın.
 
-4. **Aspose.Cells'i süresiz olarak ücretsiz kullanabilir miyim?**
-   - Deneme sürümü mevcut ancak uzun süreli ve sınırsız kullanım için lisans gerekiyor.
+**Aspose.Cells'i süresiz olarak ücretsiz kullanabilir miyim?**  
+Deneme sürümü mevcut ancak uzun süreli ve sınırsız kullanım için lisans gerekiyor.
 
-5. **Aspose.Cells diğer programlama dilleriyle birlikte kullanılabilir mi?**
-   - Evet, Java, C++ ve Python dahil olmak üzere birden fazla platformu ve dili destekler.
+**Aspose.Cells diğer programlama dilleriyle birlikte kullanılabilir mi?**  
+Evet, Java, C++ ve Python dahil olmak üzere birden fazla platformu ve dili destekler.
 
 ## Kaynaklar
 

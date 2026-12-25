@@ -123,16 +123,21 @@ En suivant ce tutoriel, vous avez appris à utiliser Aspose.Cells pour .NET pour
 **Prochaines étapes**Expérimentez d'autres fonctionnalités offertes par Aspose.Cells, comme la manipulation de données ou la création de graphiques, pour améliorer davantage vos fichiers Excel.
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Cells pour .NET ?**
-   - Il s'agit d'une bibliothèque qui permet aux développeurs de manipuler des fichiers Excel par programmation dans des applications C# et .NET.
-2. **Ai-je besoin d'une licence pour utiliser Aspose.Cells ?**
-   - Bien que vous puissiez commencer avec un essai gratuit, une licence est requise pour une utilisation continue ou avancée.
-3. **Comment configurer Aspose.Cells dans mon projet ?**
-   - Installez-le via la CLI .NET ou la console du gestionnaire de packages comme indiqué ci-dessus.
-4. **Puis-je masquer les lignes de quadrillage de toutes les feuilles à la fois ?**
-   - Actuellement, vous devez accéder à chaque feuille de calcul individuellement et définir `IsGridlinesVisible` à faux.
-5. **Quelles sont les autres options de personnalisation dans Aspose.Cells ?**
-   - Vous pouvez formater des cellules, créer des graphiques, appliquer des formules et bien plus encore.
+
+**Qu'est-ce qu'Aspose.Cells pour .NET ?**  
+Il s'agit d'une bibliothèque qui permet aux développeurs de manipuler des fichiers Excel par programmation dans des applications C# et .NET.
+
+**Ai-je besoin d'une licence pour utiliser Aspose.Cells ?**  
+Bien que vous puissiez commencer avec un essai gratuit, une licence est requise pour une utilisation continue ou avancée.
+
+**Comment configurer Aspose.Cells dans mon projet ?**  
+Installez-le via la CLI .NET ou la console du gestionnaire de packages comme indiqué ci-dessus.
+
+**Puis-je masquer les lignes de quadrillage de toutes les feuilles à la fois ?**  
+Actuellement, vous devez accéder à chaque feuille de calcul individuellement et définir `IsGridlinesVisible` à faux.
+
+**Quelles sont les autres options de personnalisation dans Aspose.Cells ?**  
+Vous pouvez formater des cellules, créer des graphiques, appliquer des formules et bien plus encore.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/cells/net/)

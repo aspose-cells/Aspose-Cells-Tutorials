@@ -129,16 +129,21 @@ Ontdek de extra functies van Aspose.Cells, zoals het maken van grafieken of het 
 **Probeer deze oplossingen vandaag nog te implementeren** en zie hoe ze uw Excel-verwerkingsmogelijkheden in .NET kunnen transformeren!
 
 ## FAQ-sectie
-1. **Wat is Aspose.Cells voor .NET?**
-   - Het is een bibliotheek waarmee ontwikkelaars programmatisch met Excel-bestanden kunnen werken in .NET-toepassingen.
-2. **Hoe installeer ik Aspose.Cells?**
-   - Gebruik de .NET CLI of Package Manager zoals hierboven in het installatiegedeelte is beschreven.
-3. **Kan ik deze methode gebruiken met werkbladen die met een wachtwoord zijn beveiligd?**
-   - Ja, maar u moet het werkblad ontgrendelen met behulp van de aanvullende methoden die Aspose.Cells biedt.
-4. **Wat moet ik doen als de naam van mijn werkblad spaties bevat?**
-   - Plaats de naam van het werkblad tussen aanhalingstekens wanneer u het blad opent: `workbook.Worksheets["Sheet Name"]`.
-5. **Zit er een limiet aan het aantal werkbladen dat ik op deze manier kan benaderen?**
-   - Er is geen inherente limiet, maar bij zeer grote bestanden of veel werkbladen kunnen de prestaties wel worden beïnvloed.
+
+**Wat is Aspose.Cells voor .NET?**  
+Het is een bibliotheek waarmee ontwikkelaars programmatisch met Excel-bestanden kunnen werken in .NET-toepassingen.
+
+**Hoe installeer ik Aspose.Cells?**  
+Gebruik de .NET CLI of Package Manager zoals hierboven in het installatiegedeelte is beschreven.
+
+**Kan ik deze methode gebruiken met werkbladen die met een wachtwoord zijn beveiligd?**  
+Ja, maar u moet het werkblad ontgrendelen met behulp van de aanvullende methoden die Aspose.Cells biedt.
+
+**Wat moet ik doen als de naam van mijn werkblad spaties bevat?**  
+Plaats de naam van het werkblad tussen aanhalingstekens wanneer u het blad opent: `workbook.Worksheets["Sheet Name"]`.
+
+**Zit er een limiet aan het aantal werkbladen dat ik op deze manier kan benaderen?**  
+Er is geen inherente limiet, maar bij zeer grote bestanden of veel werkbladen kunnen de prestaties wel worden beïnvloed.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/cells/net/)

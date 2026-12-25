@@ -139,16 +139,21 @@ Door deze handleiding te volgen, hebt u geleerd hoe u meerdere Excel-werkmappen 
 Om uw expertise verder te vergroten, kunt u meer functies van Aspose.Cells verkennen of het integreren met andere bibliotheken voor uitgebreide oplossingen. 
 
 ## FAQ-sectie
-1. **Wat is het primaire gebruik van Aspose.Cells voor .NET?**
-   - Het wordt gebruikt om Excel-bestanden in .NET-toepassingen programmatisch te beheren en te manipuleren.
-2. **Kan ik meer dan twee werkboeken tegelijk combineren?**
-   - Ja, u kunt door meerdere lussen lopen `Workbook` objecten en combineer ze opeenvolgend.
-3. **Wat als het pad naar het uitvoerbestand niet bestaat?**
-   - Zorg ervoor dat de map bestaat voordat u deze opslaat of maak deze programmatisch aan met behulp van `Directory.CreateDirectory(outputDir);`.
-4. **Hoe ga ik om met uitzonderingen tijdens werkmapbewerkingen?**
-   - Implementeer try-catch-blokken rondom kritieke codesecties om potentiële fouten op een elegante manier te beheren.
-5. **Moet ik rekening houden met geheugenbeheer bij het werken met grote werkmappen?**
-   - Ja, gooi voorwerpen direct weg en overweeg om ze in kleinere porties te verwerken, indien nodig.
+
+**Wat is het primaire gebruik van Aspose.Cells voor .NET?**  
+Het wordt gebruikt om Excel-bestanden in .NET-toepassingen programmatisch te beheren en te manipuleren.
+
+**Kan ik meer dan twee werkboeken tegelijk combineren?**  
+Ja, u kunt door meerdere lussen lopen `Workbook` objecten en combineer ze opeenvolgend.
+
+**Wat als het pad naar het uitvoerbestand niet bestaat?**  
+Zorg ervoor dat de map bestaat voordat u deze opslaat of maak deze programmatisch aan met behulp van `Directory.CreateDirectory(outputDir);`.
+
+**Hoe ga ik om met uitzonderingen tijdens werkmapbewerkingen?**  
+Implementeer try-catch-blokken rondom kritieke codesecties om potentiële fouten op een elegante manier te beheren.
+
+**Moet ik rekening houden met geheugenbeheer bij het werken met grote werkmappen?**  
+Ja, gooi voorwerpen direct weg en overweeg om ze in kleinere porties te verwerken, indien nodig.
 
 ## Bronnen
 - [Aspose.Cells voor .NET-documentatie](https://reference.aspose.com/cells/net/)

@@ -141,16 +141,20 @@ Aspose.Cells for Java를 사용하여 피벗 테이블 옵션을 구성하는 �
 
 ## FAQ 섹션
 
-1. **Aspose.Cells란 무엇인가요?**
-   - Java 애플리케이션에서 Excel 문서를 관리하기 위한 강력한 라이브러리입니다.
-2. **빈 셀을 "N/A"로 표시하려면 어떻게 해야 하나요?**
-   - 사용 `setDisplayNullString(true)` 그리고 `setNullString("N/A")`.
-3. **라이선스 없이 Aspose.Cells를 사용할 수 있나요?**
-   - 네, 하지만 제약이 있습니다. 확장 기능을 사용하려면 임시 라이선스나 정식 라이선스를 고려해 보세요.
-4. **문제가 발생하면 어디에서 지원을 받을 수 있나요?**
-   - 방문하세요 [Aspose 포럼](https://forum.aspose.com/c/cells/9) 커뮤니티와 공식적인 지원을 위해.
-5. **Aspose.Cells는 모든 Excel 버전과 호환됩니까?**
-   - 네, .xls, .xlsx를 포함한 다양한 Excel 형식을 지원합니다.
+**Aspose.Cells란 무엇인가요?**  
+Java 애플리케이션에서 Excel 문서를 관리하기 위한 강력한 라이브러리입니다.
+
+**빈 셀을 "N/A"로 표시하려면 어떻게 해야 하나요?**  
+사용 `setDisplayNullString(true)` 그리고 `setNullString("N/A")`.
+
+**라이선스 없이 Aspose.Cells를 사용할 수 있나요?**  
+네, 하지만 제약이 있습니다. 확장 기능을 사용하려면 임시 라이선스나 정식 라이선스를 고려해 보세요.
+
+**문제가 발생하면 어디에서 지원을 받을 수 있나요?**  
+방문하세요 [Aspose 포럼](https://forum.aspose.com/c/cells/9) 커뮤니티와 공식적인 지원을 위해.
+
+**Aspose.Cells는 모든 Excel 버전과 호환됩니까?**  
+네, .xls, .xlsx를 포함한 다양한 Excel 형식을 지원합니다.
 
 ## 자원
 

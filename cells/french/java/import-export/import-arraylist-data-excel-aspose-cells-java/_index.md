@@ -144,20 +144,20 @@ Pour une exploration plus approfondie, envisagez d'expérimenter des fonctionnal
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Cells ?**
-   - Aspose.Cells est une bibliothèque qui permet aux applications Java de lire, d'écrire et de manipuler des fichiers Excel par programmation.
+**Qu'est-ce qu'Aspose.Cells ?**  
+Aspose.Cells est une bibliothèque qui permet aux applications Java de lire, d'écrire et de manipuler des fichiers Excel par programmation.
 
-2. **Puis-je importer des données dans plusieurs feuilles de calcul ?**
-   - Oui, vous pouvez accéder à n'importe quelle feuille de calcul par son index ou son nom et utiliser le `importArrayList` méthode en conséquence.
+**Puis-je importer des données dans plusieurs feuilles de calcul ?**  
+Oui, vous pouvez accéder à n'importe quelle feuille de calcul par son index ou son nom et utiliser le `importArrayList` méthode en conséquence.
 
-3. **Existe-t-il un support pour d’autres collections en plus d’ArrayList ?**
-   - Aspose.Cells prend en charge l'importation à partir de diverses collections Java telles que List, Vector, etc.
+**Existe-t-il un support pour d’autres collections en plus d’ArrayList ?**  
+Aspose.Cells prend en charge l'importation à partir de diverses collections Java telles que List, Vector, etc.
 
-4. **Comment gérer de grands ensembles de données avec Aspose.Cells ?**
-   - Optimisez les paramètres JVM et traitez les données par lots pour gérer efficacement la mémoire.
+**Comment gérer de grands ensembles de données avec Aspose.Cells ?**  
+Optimisez les paramètres JVM et traitez les données par lots pour gérer efficacement la mémoire.
 
-5. **Où puis-je obtenir de l’aide si je rencontre des problèmes ?**
-   - Visitez le [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9) pour obtenir l’aide des membres de la communauté et des experts.
+**Où puis-je obtenir de l’aide si je rencontre des problèmes ?**  
+Visitez le [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9) pour obtenir l’aide des membres de la communauté et des experts.
 
 ## Ressources
 

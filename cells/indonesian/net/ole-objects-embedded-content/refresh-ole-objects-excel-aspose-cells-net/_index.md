@@ -136,20 +136,20 @@ Siap menerapkan solusi ini? Cobalah menerapkannya di proyek Anda berikutnya untu
 
 ## GYIK szekció (H2)
 
-1. **Mi az Aspose.Cells .NET-hez?**
-   - Ini adalah pustaka yang menyediakan fungsionalitas luas untuk memanipulasi file Excel secara terprogram.
+**Mi az Aspose.Cells .NET-hez?**  
+Ini adalah pustaka yang menyediakan fungsionalitas luas untuk memanipulasi file Excel secara terprogram.
 
-2. **Bisakah saya menyegarkan beberapa objek OLE sekaligus?**
-   - Ya, Anda dapat mengulanginya `OleObjects` koleksi untuk mengatur `AutoLoad` properti untuk setiap objek secara individual.
+**Bisakah saya menyegarkan beberapa objek OLE sekaligus?**  
+Ya, Anda dapat mengulanginya `OleObjects` koleksi untuk mengatur `AutoLoad` properti untuk setiap objek secara individual.
 
-3. **Az Aspose.Cells kompatibilis az Excel összes verziójával?**
-   - Mendukung berbagai format Excel, tetapi selalu verifikasi kompatibilitas dengan versi spesifik Anda.
+**Az Aspose.Cells kompatibilis az Excel összes verziójával?**  
+Mendukung berbagai format Excel, tetapi selalu verifikasi kompatibilitas dengan versi spesifik Anda.
 
-4. **Bagaimana cara menangani kesalahan saat bekerja dengan objek OLE?**
-   - Terapkan penanganan kesalahan yang kuat menggunakan blok try-catch untuk mengelola pengecualian dengan baik.
+**Bagaimana cara menangani kesalahan saat bekerja dengan objek OLE?**  
+Terapkan penanganan kesalahan yang kuat menggunakan blok try-catch untuk mengelola pengecualian dengan baik.
 
-5. **Apa saja masalah umum saat menyegarkan objek OLE?**
-   - Tantangan umum meliputi jalur file dan izin yang salah, yang dapat diatasi dengan pemeriksaan validasi menyeluruh.
+**Apa saja masalah umum saat menyegarkan objek OLE?**  
+Tantangan umum meliputi jalur file dan izin yang salah, yang dapat diatasi dengan pemeriksaan validasi menyeluruh.
 
 ## Erőforrás
 

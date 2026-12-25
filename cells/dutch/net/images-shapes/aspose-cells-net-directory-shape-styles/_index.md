@@ -207,11 +207,12 @@ In deze tutorial hebben we onderzocht hoe Java effectief kan worden geïntegreer
 **Oproep tot actie:** Probeer deze oplossingen vandaag nog in uw project te implementeren!
 
 ## FAQ-sectie
-1. **Hoe zorg ik voor compatibiliteit tussen Java en .NET bij gebruik van Aspose.Cells?**
-   - Zorg ervoor dat beide omgevingen correct zijn ingesteld, met de nadruk op afhankelijkheden en bibliotheekversies.
 
-2. **Wat zijn enkele veelvoorkomende problemen bij het aanmaken van mappen in Java?**
-   - Controleer op machtigingsfouten en controleer of het pad correct is om uitzonderingen te voorkomen.
+**Hoe zorg ik voor compatibiliteit tussen Java en .NET bij gebruik van Aspose.Cells?**  
+Zorg ervoor dat beide omgevingen correct zijn ingesteld, met de nadruk op afhankelijkheden en bibliotheekversies.
 
-3. **Kan ik de stijl van het streepje aanpassen buiten de vooraf gedefinieerde opties in Aspose.Cells?**
-   - Er zijn standaardstijlen zoals effen of gestreept, maar voor aanpassingen is mogelijk aanvullende logica nodig buiten de ingebouwde methoden.
+**Wat zijn enkele veelvoorkomende problemen bij het aanmaken van mappen in Java?**  
+Controleer op machtigingsfouten en controleer of het pad correct is om uitzonderingen te voorkomen.
+
+**Kan ik de stijl van het streepje aanpassen buiten de vooraf gedefinieerde opties in Aspose.Cells?**  
+Er zijn standaardstijlen zoals effen of gestreept, maar voor aanpassingen is mogelijk aanvullende logica nodig buiten de ingebouwde methoden.

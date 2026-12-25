@@ -142,20 +142,20 @@ Redo att ta din Excel-filgenerering till nästa nivå? Testa det idag!
 
 ## FAQ-sektion
 
-1. **Kan jag använda Aspose.Cells gratis?**  
-   Du kan prova en gratisversion, men alla funktioner kräver en licens.
+**Kan jag använda Aspose.Cells gratis?**  
+Du kan prova en gratisversion, men alla funktioner kräver en licens.
 
-2. **Hur hanterar jag stora datamängder effektivt?**  
-   Optimera genom att hantera minnesanvändningen och utnyttja parallell bearbetning där det är möjligt.
+**Hur hanterar jag stora datamängder effektivt?**  
+Optimera genom att hantera minnesanvändningen och utnyttja parallell bearbetning där det är möjligt.
 
-3. **Är den kompatibel med alla .NET-versioner?**  
-   Ja, Aspose.Cells stöder både .NET Framework och .NET Core.
+**Är den kompatibel med alla .NET-versioner?**  
+Ja, Aspose.Cells stöder både .NET Framework och .NET Core.
 
-4. **Kan jag generera diagram i Excel-filer med Aspose.Cells?**  
-   Absolut! Aspose.Cells har ett robust stöd för att lägga till olika diagramtyper.
+**Kan jag generera diagram i Excel-filer med Aspose.Cells?**  
+Absolut! Aspose.Cells har ett robust stöd för att lägga till olika diagramtyper.
 
-5. **Vad händer om mina sökvägar är felaktiga när jag sparar?**  
-   Dubbelkolla käll- och utdatakatalogerna i din kod för att säkerställa att de är korrekt inställda.
+**Vad händer om mina sökvägar är felaktiga när jag sparar?**  
+Dubbelkolla käll- och utdatakatalogerna i din kod för att säkerställa att de är korrekt inställda.
 
 ## Resurser
 - [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/)

@@ -146,16 +146,21 @@ In questo tutorial, abbiamo esplorato come impostare i margini di pagina utilizz
 Perché non provarci? Inizia subito a implementare queste soluzioni nelle tue applicazioni!
 
 ## Sezione FAQ
-1. **Posso usare Aspose.Cells con .NET Core?**
-   - Sì, Aspose.Cells supporta sia le applicazioni .NET Framework che .NET Core.
-2. **Come gestisco le eccezioni quando imposto i margini di pagina?**
-   - Inserisci il codice in blocchi try-catch per gestire con eleganza i potenziali errori.
-3. **È possibile impostare unità di misura personalizzate per margini diversi dai pollici?**
-   - Sì, Aspose.Cells supporta varie unità di misura; per maggiori dettagli, fare riferimento alla documentazione.
-4. **Cosa devo fare se il layout del mio documento cambia inaspettatamente dopo aver impostato i margini?**
-   - Verificare che tutte le impostazioni dei margini siano applicate correttamente e controllare eventuali stili o formati in conflitto.
-5. **Come posso automatizzare la generazione di report Excel con Aspose.Cells?**
-   - Utilizza l'API di Aspose.Cells per creare, modificare e salvare programmaticamente file Excel in base ai tuoi requisiti di dati.
+
+**Posso usare Aspose.Cells con .NET Core?**  
+Sì, Aspose.Cells supporta sia le applicazioni .NET Framework che .NET Core.
+
+**Come gestisco le eccezioni quando imposto i margini di pagina?**  
+Inserisci il codice in blocchi try-catch per gestire con eleganza i potenziali errori.
+
+**È possibile impostare unità di misura personalizzate per margini diversi dai pollici?**  
+Sì, Aspose.Cells supporta varie unità di misura; per maggiori dettagli, fare riferimento alla documentazione.
+
+**Cosa devo fare se il layout del mio documento cambia inaspettatamente dopo aver impostato i margini?**  
+Verificare che tutte le impostazioni dei margini siano applicate correttamente e controllare eventuali stili o formati in conflitto.
+
+**Come posso automatizzare la generazione di report Excel con Aspose.Cells?**  
+Utilizza l'API di Aspose.Cells per creare, modificare e salvare programmaticamente file Excel in base ai tuoi requisiti di dati.
 
 ## Risorse
 - [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/net/)

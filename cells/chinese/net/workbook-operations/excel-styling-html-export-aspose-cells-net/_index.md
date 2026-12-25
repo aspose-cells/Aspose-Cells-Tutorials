@@ -153,20 +153,20 @@ Workbook wb = new Workbook();
 
 ## 常见问题解答部分
 
-1. **Aspose.Cells for .NET 用于什么？**
-   - 一个用于管理电子表格的综合库，允许开发人员以编程方式创建、编辑和操作 Excel 文件。
+**Aspose.Cells for .NET 用于什么？**  
+一个用于管理电子表格的综合库，允许开发人员以编程方式创建、编辑和操作 Excel 文件。
 
-2. **如何在我的项目中设置 Aspose.Cells？**
-   - 通过 NuGet 包管理器安装 `Install-Package Aspose。Cells`.
+**如何在我的项目中设置 Aspose.Cells？**  
+通过 NuGet 包管理器安装 `Install-Package Aspose。Cells`.
 
-3. **我可以在没有许可证的情况下使用 Aspose.Cells 吗？**
-   - 是的，可以免费试用以探索基本功能。
+**我可以在没有许可证的情况下使用 Aspose.Cells 吗？**  
+是的，可以免费试用以探索基本功能。
 
-4. **将 Excel 文件导出为 HTML 有哪些好处？**
-   - 导出为 HTML 可以轻松实现 Web 集成，并通过样式化演示增强可访问性。
+**将 Excel 文件导出为 HTML 有哪些好处？**  
+导出为 HTML 可以轻松实现 Web 集成，并通过样式化演示增强可访问性。
 
-5. **如何使用 Aspose.Cells 处理大型数据集？**
-   - 利用高效的编码实践，例如及时处理对象和优化工作簿操作。
+**如何使用 Aspose.Cells 处理大型数据集？**  
+利用高效的编码实践，例如及时处理对象和优化工作簿操作。
 
 ## 资源
 - [Aspose.Cells文档](https://reference.aspose.com/cells/net/)

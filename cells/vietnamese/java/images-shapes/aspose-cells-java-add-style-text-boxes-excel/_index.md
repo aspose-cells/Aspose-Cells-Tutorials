@@ -168,16 +168,21 @@ Khám phá các chức năng bổ sung của Aspose.Cells bằng cách tìm hi�
 Hãy thử áp dụng những kỹ thuật này vào dự án của bạn ngay hôm nay và trải nghiệm chức năng nâng cao mà chúng mang lại!
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để cài đặt Aspose.Cells cho Java?**
-   - Sử dụng Maven hoặc Gradle để đưa nó vào dự án của bạn như một phần phụ thuộc, đảm bảo bạn có phiên bản 25.3 trở lên.
-2. **Có thể thêm hộp văn bản theo chương trình mà không cần cài đặt Excel không?**
-   - Có, Aspose.Cells xử lý mọi hoạt động nội bộ, không yêu cầu cài đặt Excel trên máy chủ.
-3. **Có giới hạn về số lượng hộp văn bản có thể thêm không?**
-   - Không có giới hạn cố hữu, nhưng hiệu suất có thể thay đổi tùy theo số lượng lớn hình dạng phức tạp.
-4. **Làm thế nào để quản lý kiểu cho nhiều hộp văn bản một cách hiệu quả?**
-   - Sử dụng các đối tượng kiểu và áp dụng chúng vào nhiều hộp văn bản để duy trì tính nhất quán và giảm sự trùng lặp.
-5. **Thực hành tốt nhất để quản lý bộ nhớ khi sử dụng Aspose.Cells là gì?**
-   - Xử lý ngay các sổ làm việc và tài nguyên sau khi sử dụng và theo dõi việc sử dụng bộ nhớ trong quá trình xử lý.
+
+**Làm thế nào để cài đặt Aspose.Cells cho Java?**  
+Sử dụng Maven hoặc Gradle để đưa nó vào dự án của bạn như một phần phụ thuộc, đảm bảo bạn có phiên bản 25.3 trở lên.
+
+**Có thể thêm hộp văn bản theo chương trình mà không cần cài đặt Excel không?**  
+Có, Aspose.Cells xử lý mọi hoạt động nội bộ, không yêu cầu cài đặt Excel trên máy chủ.
+
+**Có giới hạn về số lượng hộp văn bản có thể thêm không?**  
+Không có giới hạn cố hữu, nhưng hiệu suất có thể thay đổi tùy theo số lượng lớn hình dạng phức tạp.
+
+**Làm thế nào để quản lý kiểu cho nhiều hộp văn bản một cách hiệu quả?**  
+Sử dụng các đối tượng kiểu và áp dụng chúng vào nhiều hộp văn bản để duy trì tính nhất quán và giảm sự trùng lặp.
+
+**Thực hành tốt nhất để quản lý bộ nhớ khi sử dụng Aspose.Cells là gì?**  
+Xử lý ngay các sổ làm việc và tài nguyên sau khi sử dụng và theo dõi việc sử dụng bộ nhớ trong quá trình xử lý.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/java/)

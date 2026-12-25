@@ -166,16 +166,20 @@ Nous vous encourageons à explorer davantage et à implémenter ces solutions da
 
 ## Section FAQ
 
-1. **Aspose.Cells peut-il fonctionner avec d’autres formats de fichiers ?**
-   Oui, il prend en charge une large gamme de formats, notamment CSV, JSON, XML, etc.
-2. **Existe-t-il une limite à la taille du classeur que je peux gérer en mémoire ?**
-   Les seules limites sont la mémoire disponible de votre système et la configuration de l'espace de tas de Java.
-3. **Comment résoudre les problèmes de performances avec Aspose.Cells ?**
-   Assurez une allocation de mémoire appropriée et envisagez de profiler votre application pour détecter les goulots d’étranglement.
-4. **Aspose.Cells peut-il s'intégrer aux services cloud ?**
-   Oui, il peut être utilisé en conjonction avec diverses solutions de stockage cloud pour une gestion transparente des fichiers.
-5. **Quelles sont les options de licence disponibles pour Aspose.Cells ?**
-   Les options incluent une licence d’essai gratuite, des licences temporaires pour l’évaluation et des plans d’achat commerciaux.
+**Aspose.Cells peut-il fonctionner avec d’autres formats de fichiers ?**  
+Oui, il prend en charge une large gamme de formats, notamment CSV, JSON, XML, etc.
+
+**Existe-t-il une limite à la taille du classeur que je peux gérer en mémoire ?**  
+Les seules limites sont la mémoire disponible de votre système et la configuration de l'espace de tas de Java.
+
+**Comment résoudre les problèmes de performances avec Aspose.Cells ?**  
+Assurez une allocation de mémoire appropriée et envisagez de profiler votre application pour détecter les goulots d’étranglement.
+
+**Aspose.Cells peut-il s'intégrer aux services cloud ?**  
+Oui, il peut être utilisé en conjonction avec diverses solutions de stockage cloud pour une gestion transparente des fichiers.
+
+**Quelles sont les options de licence disponibles pour Aspose.Cells ?**  
+Les options incluent une licence d’essai gratuite, des licences temporaires pour l’évaluation et des plans d’achat commerciaux.
 
 ## Ressources
 - [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/java/)

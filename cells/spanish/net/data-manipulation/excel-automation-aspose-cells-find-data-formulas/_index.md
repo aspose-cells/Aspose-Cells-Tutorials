@@ -143,16 +143,21 @@ Siguiendo esta guía, ha aprendido a aprovechar Aspose.Cells para .NET para auto
 ¡Pruebe implementar estas técnicas hoy y experimente de primera mano el poder del procesamiento automatizado de Excel!
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.Cells para .NET?**
-   - Una potente biblioteca que le permite trabajar con archivos Excel mediante programación en un entorno .NET.
-2. **¿Cómo instalo Aspose.Cells para .NET?**
-   - Utilice la CLI .NET o el Administrador de paquetes NuGet como se detalla anteriormente.
-3. **¿Puedo encontrar fórmulas utilizando Aspose.Cells?**
-   - Sí, puede configurar opciones de búsqueda para localizar fórmulas específicas dentro de sus archivos de Excel.
-4. **¿Cuáles son algunos problemas de rendimiento comunes con grandes conjuntos de datos?**
-   - La búsqueda en rangos amplios y una gestión ineficiente de la memoria pueden ralentizar los tiempos de procesamiento.
-5. **¿Cómo compro una licencia para Aspose.Cells?**
-   - Visita el [Compra de Aspose](https://purchase.aspose.com/buy) página para obtener más información sobre las opciones de licencia.
+
+**¿Qué es Aspose.Cells para .NET?**  
+Una potente biblioteca que le permite trabajar con archivos Excel mediante programación en un entorno .NET.
+
+**¿Cómo instalo Aspose.Cells para .NET?**  
+Utilice la CLI .NET o el Administrador de paquetes NuGet como se detalla anteriormente.
+
+**¿Puedo encontrar fórmulas utilizando Aspose.Cells?**  
+Sí, puede configurar opciones de búsqueda para localizar fórmulas específicas dentro de sus archivos de Excel.
+
+**¿Cuáles son algunos problemas de rendimiento comunes con grandes conjuntos de datos?**  
+La búsqueda en rangos amplios y una gestión ineficiente de la memoria pueden ralentizar los tiempos de procesamiento.
+
+**¿Cómo compro una licencia para Aspose.Cells?**  
+Visita el [Compra de Aspose](https://purchase.aspose.com/buy) página para obtener más información sobre las opciones de licencia.
 
 ## Recursos
 - **Documentación:** Explora guías detalladas en [Documentación de Aspose](https://reference.aspose.com/cells/net/).

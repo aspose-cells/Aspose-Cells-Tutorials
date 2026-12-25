@@ -146,20 +146,20 @@ Bu çözümü projelerinizde denemenizi ve deneyimlerinizi paylaşmanızı öner
 
 ## SSS Bölümü
 
-1. **Aspose.Cells için geçici lisansı nasıl alabilirim?**
-   - Ziyaret edin [Geçici Lisans Sayfası](https://purchase.aspose.com/temporary-license/) Bunu talep etmek.
-   
-2. **Ağ sürücüsünde depolanan bir Excel dosyasından çalışma sayfalarını dışa aktarabilir miyim?**
-   - Evet, dosyalara erişirken kodunuzda doğru yolu belirtin.
+**Aspose.Cells için geçici lisansı nasıl alabilirim?**  
+Ziyaret edin [Geçici Lisans Sayfası](https://purchase.aspose.com/temporary-license/) Bunu talep etmek.
 
-3. **Dışa aktardığım HTML biçimlendirmeyi koruyamazsa ne olur?**
-   - Dışa aktarmadan önce tüm gerekli stilleri ve formatları uyguladığınızdan emin olun.
+**Ağ sürücüsünde depolanan bir Excel dosyasından çalışma sayfalarını dışa aktarabilir miyim?**  
+Evet, dosyalara erişirken kodunuzda doğru yolu belirtin.
 
-4. **Java 8 ve üzeri sürümler için destek var mı?**
-   - Aspose.Cells, Java 8 ve üzeri sürümleri destekleyerek modern ortamlarla uyumluluğu garanti altına alır.
+**Dışa aktardığım HTML biçimlendirmeyi koruyamazsa ne olur?**  
+Dışa aktarmadan önce tüm gerekli stilleri ve formatları uyguladığınızdan emin olun.
 
-5. **Büyük dosyaları nasıl verimli bir şekilde yönetebilirim?**
-   - Bellek kullanımını etkili bir şekilde yönetmek için Aspose tarafından sağlanan akış API'lerini kullanın.
+**Java 8 ve üzeri sürümler için destek var mı?**  
+Aspose.Cells, Java 8 ve üzeri sürümleri destekleyerek modern ortamlarla uyumluluğu garanti altına alır.
+
+**Büyük dosyaları nasıl verimli bir şekilde yönetebilirim?**  
+Bellek kullanımını etkili bir şekilde yönetmek için Aspose tarafından sağlanan akış API'lerini kullanın.
 
 ## Kaynaklar
 

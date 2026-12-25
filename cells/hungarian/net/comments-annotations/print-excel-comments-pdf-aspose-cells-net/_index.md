@@ -114,20 +114,21 @@ Az útmutató követésével megtanultad, hogyan nyomtathatsz megjegyzéseket eg
 **Következő lépések**Fedezze fel az Aspose.Cells további funkcióit, mint például az adatkezelés vagy a diagramgenerálás, hogy még jobban gazdagítsa alkalmazásait.
 
 ## GYIK szekció
-1. **Hogyan telepíthetem az Aspose.Cells for .NET-et a rendszeremre?**
-   - Használja a .NET CLI-t vagy a csomagkezelőt a fent látható módon.
 
-2. **Kinyomtathatom a megjegyzéseket a munkalapon belül ahelyett, hogy a végén lennének?**
-   - Igen, használom `PrintCommentsType.PrintInPlace` hogy ezt a hatást elérjük.
+**Hogyan telepíthetem az Aspose.Cells for .NET-et a rendszeremre?**  
+Használja a .NET CLI-t vagy a csomagkezelőt a fent látható módon.
 
-3. **Ingyenesen használható az Aspose.Cells?**
-   - Próbaverzió elérhető, de hosszabb távú használathoz licenc szükséges.
+**Kinyomtathatom a megjegyzéseket a munkalapon belül ahelyett, hogy a végén lennének?**  
+Igen, használom `PrintCommentsType.PrintInPlace` hogy ezt a hatást elérjük.
 
-4. **Milyen fájlformátumokat exportálhatok Excelből az Aspose.Cells segítségével?**
-   - Több formátumot is támogat, beleértve a PDF-et, XLSX-et, CSV-t és egyebeket.
+**Ingyenesen használható az Aspose.Cells?**  
+Próbaverzió elérhető, de hosszabb távú használathoz licenc szükséges.
 
-5. **Hol találok támogatást, ha problémákba ütközöm?**
-   - Látogass el a hivatalos Aspose fórumra közösségi és szakmai támogatásért.
+**Milyen fájlformátumokat exportálhatok Excelből az Aspose.Cells segítségével?**  
+Több formátumot is támogat, beleértve a PDF-et, XLSX-et, CSV-t és egyebeket.
+
+**Hol találok támogatást, ha problémákba ütközöm?**  
+Látogass el a hivatalos Aspose fórumra közösségi és szakmai támogatásért.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

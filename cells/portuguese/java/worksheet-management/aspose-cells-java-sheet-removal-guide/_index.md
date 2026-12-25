@@ -163,20 +163,20 @@ Agora você aprendeu a remover uma planilha pelo nome usando o Aspose.Cells para
 
 ## Seção de perguntas frequentes
 
-1. **Qual é a versão mais recente do Aspose.Cells para Java?**
-   - Versão 25.3 até o momento; verifique [Aspose](https://reference.aspose.com/cells/java/) para atualizações.
+**Qual é a versão mais recente do Aspose.Cells para Java?**  
+Versão 25.3 até o momento; verifique [Aspose](https://reference.aspose.com/cells/java/) para atualizações.
 
-2. **Como lidar com exceções ao remover planilhas?**
-   - Use blocos try-catch para gerenciar `IOException` e outros erros potenciais.
+**Como lidar com exceções ao remover planilhas?**  
+Use blocos try-catch para gerenciar `IOException` e outros erros potenciais.
 
-3. **Posso remover várias folhas em uma única operação?**
-   - Sim, itere pela coleção de planilhas e aplique `removeAt()` conforme necessário.
+**Posso remover várias folhas em uma única operação?**  
+Sim, itere pela coleção de planilhas e aplique `removeAt()` conforme necessário.
 
-4. **O Aspose.Cells é gratuito para uso comercial?**
-   - Uma versão de teste está disponível; é necessária uma licença para uso comercial.
+**O Aspose.Cells é gratuito para uso comercial?**  
+Uma versão de teste está disponível; é necessária uma licença para uso comercial.
 
-5. **Onde posso encontrar recursos adicionais no Aspose.Cells?**
-   - Visita [Documentação Aspose](https://reference.aspose.com/cells/java/) e outros recursos vinculados acima.
+**Onde posso encontrar recursos adicionais no Aspose.Cells?**  
+Visita [Documentação Aspose](https://reference.aspose.com/cells/java/) e outros recursos vinculados acima.
 
 ## Recursos
 

@@ -155,13 +155,18 @@ Ez az oktatóanyag az Aspose.Cells for Java használatát mutatta be az Excel-me
 - Merüljön el mélyebben a nagyméretű Excel-feldolgozás teljesítményhangolásában.
 **Cselekvésre ösztönzés:** Próbáld ki ezt a megoldást a következő Java projektedben, és nézd meg, hogyan növeli a termelékenységet!
 ## GYIK szekció
-1. **Hogyan kezeljem a munkafüzet betöltésekor fellépő hibákat?**
-   - Győződjön meg arról, hogy a fájl elérési útja helyes, és használja a try-catch blokkokat a kivételek szabályos kezeléséhez.
-2. **Működhet az Aspose.Cells felhőalapú Excel fájlokkal?**
-   - Igen, olyan felhőalapú tárolási megoldásokkal való integráció révén, mint az AWS S3 vagy az Azure Blob Storage.
-3. **Mi van, ha el kell távolítanom az összes megjegyzést egy munkalapról?**
-   - Ismételje át a `CommentCollection` és használja `removeAt(index)` minden egyes hozzászólásért.
-4. **Lehetséges programozottan új, témához kapcsolódó megjegyzéseket hozzáadni?**
-   - Igen, olyan módszereket használva, mint `addThreadedComment(String cellName, String text)` a `CommentCollection`.
-5. **Hogyan kezeljem hatékonyan a nagy munkafüzeteket?**
-   - Csak a szükséges munkalapokat töltse be, és optimalizálja a memóriahasználatot az adatok darabokban történő feldolgozásával.
+
+**Hogyan kezeljem a munkafüzet betöltésekor fellépő hibákat?**  
+Győződjön meg arról, hogy a fájl elérési útja helyes, és használja a try-catch blokkokat a kivételek szabályos kezeléséhez.
+
+**Működhet az Aspose.Cells felhőalapú Excel fájlokkal?**  
+Igen, olyan felhőalapú tárolási megoldásokkal való integráció révén, mint az AWS S3 vagy az Azure Blob Storage.
+
+**Mi van, ha el kell távolítanom az összes megjegyzést egy munkalapról?**  
+Ismételje át a `CommentCollection` és használja `removeAt(index)` minden egyes hozzászólásért.
+
+**Lehetséges programozottan új, témához kapcsolódó megjegyzéseket hozzáadni?**  
+Igen, olyan módszereket használva, mint `addThreadedComment(String cellName, String text)` a `CommentCollection`.
+
+**Hogyan kezeljem hatékonyan a nagy munkafüzeteket?**  
+Csak a szükséges munkalapokat töltse be, és optimalizálja a memóriahasználatot az adatok darabokban történő feldolgozásával.

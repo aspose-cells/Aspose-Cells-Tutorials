@@ -156,20 +156,20 @@ Vous avez appris à appliquer des thèmes à une série de graphiques avec Aspos
 
 ## Section FAQ
 
-1. **Quelle est la différence entre Accent_6 et les autres ThemeColors ?**
-   - Accent_6 est l'une des nombreuses couleurs de thème prédéfinies dans Aspose.Cells, chacune fournissant une palette de couleurs distincte qui peut être personnalisée pour la transparence et l'intensité.
+**Quelle est la différence entre Accent_6 et les autres ThemeColors ?**  
+Accent_6 est l'une des nombreuses couleurs de thème prédéfinies dans Aspose.Cells, chacune fournissant une palette de couleurs distincte qui peut être personnalisée pour la transparence et l'intensité.
 
-2. **Puis-je appliquer des thèmes à plusieurs séries de graphiques à la fois ?**
-   - Oui, vous pouvez parcourir la collection de séries et appliquer des thèmes de la même manière que démontré avec la première série.
+**Puis-je appliquer des thèmes à plusieurs séries de graphiques à la fois ?**  
+Oui, vous pouvez parcourir la collection de séries et appliquer des thèmes de la même manière que démontré avec la première série.
 
-3. **Comment modifier le type de remplissage d’une zone de graphique ?**
-   - Utiliser `setFillType(FillType)` méthode pour spécifier différents styles de remplissage comme les remplissages en dégradé ou en motif.
+**Comment modifier le type de remplissage d’une zone de graphique ?**  
+Utiliser `setFillType(FillType)` méthode pour spécifier différents styles de remplissage comme les remplissages en dégradé ou en motif.
 
-4. **Aspose.Cells pour Java est-il compatible avec toutes les versions de fichiers Excel ?**
-   - Oui, Aspose.Cells prend en charge différentes versions de formats Excel, notamment XLS et XLSX.
+**Aspose.Cells pour Java est-il compatible avec toutes les versions de fichiers Excel ?**  
+Oui, Aspose.Cells prend en charge différentes versions de formats Excel, notamment XLS et XLSX.
 
-5. **Quels sont les problèmes courants rencontrés lors de la définition de thèmes ?**
-   - Des problèmes peuvent survenir en raison de chemins de fichiers incorrects ou de types de remplissage non pris en charge ; assurez-vous que les chemins sont précis et utilisez des configurations de remplissage prises en charge.
+**Quels sont les problèmes courants rencontrés lors de la définition de thèmes ?**  
+Des problèmes peuvent survenir en raison de chemins de fichiers incorrects ou de types de remplissage non pris en charge ; assurez-vous que les chemins sont précis et utilisez des configurations de remplissage prises en charge.
 
 ## Ressources
 - **Documentation:** [Référence Java pour les cellules Aspose](https://reference.aspose.com/cells/java/)

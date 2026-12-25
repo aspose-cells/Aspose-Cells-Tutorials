@@ -144,20 +144,20 @@ Hãy hành động ngay hôm nay và triển khai tính năng mạnh mẽ này v
 
 ## Phần Câu hỏi thường gặp
 
-1. **Chất lượng in tối đa tôi có thể cài đặt là bao nhiêu?**
-   - Bạn có thể thiết lập tới 600 dpi, mang lại đầu ra có độ phân giải cao cho các tài liệu chi tiết.
+**Chất lượng in tối đa tôi có thể cài đặt là bao nhiêu?**  
+Bạn có thể thiết lập tới 600 dpi, mang lại đầu ra có độ phân giải cao cho các tài liệu chi tiết.
 
-2. **Tôi có thể sử dụng Aspose.Cells mà không cần mua giấy phép không?**
-   - Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí hoặc giấy phép tạm thời, nhưng có giới hạn về tính năng và thời gian sử dụng.
+**Tôi có thể sử dụng Aspose.Cells mà không cần mua giấy phép không?**  
+Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí hoặc giấy phép tạm thời, nhưng có giới hạn về tính năng và thời gian sử dụng.
 
-3. **Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả trong .NET bằng Aspose.Cells?**
-   - Sử dụng các kỹ thuật quản lý bộ nhớ hiệu quả như xử lý đối tượng và xử lý luồng để tối ưu hóa hiệu suất.
+**Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả trong .NET bằng Aspose.Cells?**  
+Sử dụng các kỹ thuật quản lý bộ nhớ hiệu quả như xử lý đối tượng và xử lý luồng để tối ưu hóa hiệu suất.
 
-4. **Có hỗ trợ các định dạng tệp khác ngoài Excel không?**
-   - Có, Aspose.Cells hỗ trợ nhiều định dạng khác nhau bao gồm CSV, JSON, PDF, v.v.
+**Có hỗ trợ các định dạng tệp khác ngoài Excel không?**  
+Có, Aspose.Cells hỗ trợ nhiều định dạng khác nhau bao gồm CSV, JSON, PDF, v.v.
 
-5. **Tôi có thể sửa đổi cài đặt in theo chương trình trong các tệp hiện có không?**
-   - Hoàn toàn có thể! Bạn có thể tải một bảng tính hiện có và điều chỉnh chất lượng in của nó như đã trình bày ở trên.
+**Tôi có thể sửa đổi cài đặt in theo chương trình trong các tệp hiện có không?**  
+Hoàn toàn có thể! Bạn có thể tải một bảng tính hiện có và điều chỉnh chất lượng in của nó như đã trình bày ở trên.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/)

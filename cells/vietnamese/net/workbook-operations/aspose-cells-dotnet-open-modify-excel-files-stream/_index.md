@@ -144,11 +144,21 @@ Xin chúc mừng! Bây giờ bạn đã thành thạo việc mở và chỉnh s�
 Bước tiếp theo, hãy cân nhắc khám phá các tính năng nâng cao hơn của Aspose.Cells hoặc tích hợp nó với các công nghệ khác trong ngăn xếp của bạn. Đừng ngần ngại thử nghiệm và đổi mới!
 
 ## Phần Câu hỏi thường gặp
-1. **Công dụng chính của FileStream với Aspose.Cells là gì?** Nó cho phép bạn mở và thao tác các tệp Excel theo chương trình mà không cần dựa vào Microsoft Office.
-2. **Tôi có thể sửa đổi các thuộc tính khác ngoài khả năng hiển thị không?** Có, bạn có thể truy cập vào nhiều thuộc tính của bảng tính như tên, màu sắc và công thức.
-3. **Có giới hạn nào về kích thước tệp Excel mà Aspose.Cells có thể xử lý không?** Aspose.Cells hỗ trợ các tệp lớn một cách hiệu quả, nhưng hiệu suất có thể thay đổi tùy theo tài nguyên hệ thống của bạn.
-4. **Làm thế nào để bắt đầu sử dụng Aspose.Cells nếu tôi chưa cài đặt Visual Studio?** Bạn có thể sử dụng .NET CLI hoặc bất kỳ IDE nào khác hỗ trợ các gói C# và NuGet.
-5. **Tôi phải làm gì nếu tệp Excel của tôi được bảo vệ bằng mật khẩu?** Sử dụng `Workbook` hàm tạo chấp nhận tham số mật khẩu để xử lý các tệp được mã hóa.
+
+**Công dụng chính của FileStream với Aspose.Cells là gì?**  
+Nó cho phép bạn mở và thao tác các tệp Excel theo chương trình mà không cần dựa vào Microsoft Office.
+
+**Tôi có thể sửa đổi các thuộc tính khác ngoài khả năng hiển thị không?**  
+Có, bạn có thể truy cập vào nhiều thuộc tính của bảng tính như tên, màu sắc và công thức.
+
+**Có giới hạn nào về kích thước tệp Excel mà Aspose.Cells có thể xử lý không?**  
+Aspose.Cells hỗ trợ các tệp lớn một cách hiệu quả, nhưng hiệu suất có thể thay đổi tùy theo tài nguyên hệ thống của bạn.
+
+**Làm thế nào để bắt đầu sử dụng Aspose.Cells nếu tôi chưa cài đặt Visual Studio?**  
+Bạn có thể sử dụng .NET CLI hoặc bất kỳ IDE nào khác hỗ trợ các gói C# và NuGet.
+
+**Tôi phải làm gì nếu tệp Excel của tôi được bảo vệ bằng mật khẩu?**  
+Sử dụng `Workbook` hàm tạo chấp nhận tham số mật khẩu để xử lý các tệp được mã hóa.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/)

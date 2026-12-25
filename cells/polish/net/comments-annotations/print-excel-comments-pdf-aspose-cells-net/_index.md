@@ -114,20 +114,21 @@ Dzięki temu przewodnikowi nauczyłeś się, jak drukować komentarze z arkusza 
 **Następne kroki**:Poznaj dodatkowe funkcje Aspose.Cells, takie jak manipulowanie danymi lub generowanie wykresów, aby jeszcze bardziej wzbogacić swoje aplikacje.
 
 ## Sekcja FAQ
-1. **Jak zainstalować Aspose.Cells dla .NET w moim systemie?**
-   - Użyj interfejsu wiersza poleceń .NET CLI lub Menedżera pakietów, jak pokazano powyżej.
 
-2. **Czy mogę drukować komentarze w arkuszu, a nie na jego końcu?**
-   - Tak, użyj `PrintCommentsType.PrintInPlace` aby osiągnąć ten efekt.
+**Jak zainstalować Aspose.Cells dla .NET w moim systemie?**  
+Użyj interfejsu wiersza poleceń .NET CLI lub Menedżera pakietów, jak pokazano powyżej.
 
-3. **Czy korzystanie z Aspose.Cells jest bezpłatne?**
-   - Dostępna jest wersja próbna, jednak do dłuższego korzystania wymagana jest licencja.
+**Czy mogę drukować komentarze w arkuszu, a nie na jego końcu?**  
+Tak, użyj `PrintCommentsType.PrintInPlace` aby osiągnąć ten efekt.
 
-4. **Jakie formaty plików mogę eksportować z programu Excel za pomocą Aspose.Cells?**
-   - Obsługuje wiele formatów, w tym PDF, XLSX, CSV i inne.
+**Czy korzystanie z Aspose.Cells jest bezpłatne?**  
+Dostępna jest wersja próbna, jednak do dłuższego korzystania wymagana jest licencja.
 
-5. **Gdzie mogę znaleźć pomoc, jeśli napotkam problemy?**
-   - Odwiedź oficjalne forum Aspose, aby uzyskać wsparcie społeczności i specjalistów.
+**Jakie formaty plików mogę eksportować z programu Excel za pomocą Aspose.Cells?**  
+Obsługuje wiele formatów, w tym PDF, XLSX, CSV i inne.
+
+**Gdzie mogę znaleźć pomoc, jeśli napotkam problemy?**  
+Odwiedź oficjalne forum Aspose, aby uzyskać wsparcie społeczności i specjalistów.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/)

@@ -147,20 +147,20 @@ Pronto para aprimorar seu aplicativo? Explore a documentação do Aspose.Cells e
 
 ## Seção de perguntas frequentes
 
-1. **Qual é o principal caso de uso para IWarningCallback em Aspose.Cells?**
-   - Ele é usado para capturar e manipular avisos durante operações de pasta de trabalho, como carregar arquivos com nomes duplicados.
+**Qual é o principal caso de uso para IWarningCallback em Aspose.Cells?**  
+Ele é usado para capturar e manipular avisos durante operações de pasta de trabalho, como carregar arquivos com nomes duplicados.
 
-2. **Posso lidar com vários tipos de avisos?**
-   - Sim, você pode expandir seu `Warning` método para gerenciar vários tipos de avisos verificando diferentes `WarningType` valores.
+**Posso lidar com vários tipos de avisos?**  
+Sim, você pode expandir seu `Warning` método para gerenciar vários tipos de avisos verificando diferentes `WarningType` valores.
 
-3. **Como obtenho uma licença temporária para o Aspose.Cells?**
-   - Visite o [página de licença temporária](https://purchase.aspose.com/temporary-license/) e siga as instruções fornecidas.
+**Como obtenho uma licença temporária para o Aspose.Cells?**  
+Visite o [página de licença temporária](https://purchase.aspose.com/temporary-license/) e siga as instruções fornecidas.
 
-4. **O que devo considerar ao integrar esta solução a um aplicativo existente?**
-   - Certifique-se de que os mecanismos de registro e tratamento de erros do seu aplicativo sejam compatíveis com o gerenciamento de avisos do Aspose.Cells.
+**O que devo considerar ao integrar esta solução a um aplicativo existente?**  
+Certifique-se de que os mecanismos de registro e tratamento de erros do seu aplicativo sejam compatíveis com o gerenciamento de avisos do Aspose.Cells.
 
-5. **Existe um limite para quantos arquivos do Excel podem ser processados simultaneamente usando o Aspose.Cells?**
-   - Embora não haja limite inerente, o desempenho dependerá dos recursos do sistema e das práticas de gerenciamento de memória.
+**Existe um limite para quantos arquivos do Excel podem ser processados simultaneamente usando o Aspose.Cells?**  
+Embora não haja limite inerente, o desempenho dependerá dos recursos do sistema e das práticas de gerenciamento de memória.
 
 ## Recursos
 

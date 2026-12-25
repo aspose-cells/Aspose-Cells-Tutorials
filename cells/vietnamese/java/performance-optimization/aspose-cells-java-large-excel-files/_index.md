@@ -125,16 +125,21 @@ Bạn đã học cách quản lý hiệu quả các tệp Excel lớn bằng Asp
 Sẵn sàng áp dụng những kỹ năng này vào dự án tiếp theo của bạn? Hãy thử áp dụng chúng và trải nghiệm sự khác biệt!
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Cells for Java được sử dụng để làm gì?**
-   - Đây là thư viện mạnh mẽ để quản lý các tệp Excel, lý tưởng để xử lý các tập dữ liệu lớn một cách hiệu quả.
-2. **Làm thế nào để tối ưu hóa việc sử dụng bộ nhớ khi đọc các tệp Excel lớn?**
-   - Sử dụng `MemorySetting.MEMORY_PREFERENCE` trong các tùy chọn tải của bạn để quản lý bộ nhớ hiệu quả.
-3. **Aspose.Cells có thể xử lý các định dạng Excel khác nhau không?**
-   - Có, nó hỗ trợ nhiều định dạng tệp Excel bao gồm XLSX và CSV.
-4. **Có mất phí gì khi sử dụng Aspose.Cells cho Java không?**
-   - Có bản dùng thử miễn phí; bạn cần mua giấy phép để có đầy đủ tính năng sau thời gian dùng thử.
-5. **Tôi có thể tìm thêm tài nguyên về Aspose.Cells ở đâu?**
-   - Kiểm tra các [tài liệu chính thức](https://reference.aspose.com/cells/java/) và các nguồn tài nguyên khác được liệt kê bên dưới.
+
+**Aspose.Cells for Java được sử dụng để làm gì?**  
+Đây là thư viện mạnh mẽ để quản lý các tệp Excel, lý tưởng để xử lý các tập dữ liệu lớn một cách hiệu quả.
+
+**Làm thế nào để tối ưu hóa việc sử dụng bộ nhớ khi đọc các tệp Excel lớn?**  
+Sử dụng `MemorySetting.MEMORY_PREFERENCE` trong các tùy chọn tải của bạn để quản lý bộ nhớ hiệu quả.
+
+**Aspose.Cells có thể xử lý các định dạng Excel khác nhau không?**  
+Có, nó hỗ trợ nhiều định dạng tệp Excel bao gồm XLSX và CSV.
+
+**Có mất phí gì khi sử dụng Aspose.Cells cho Java không?**  
+Có bản dùng thử miễn phí; bạn cần mua giấy phép để có đầy đủ tính năng sau thời gian dùng thử.
+
+**Tôi có thể tìm thêm tài nguyên về Aspose.Cells ở đâu?**  
+Kiểm tra các [tài liệu chính thức](https://reference.aspose.com/cells/java/) và các nguồn tài nguyên khác được liệt kê bên dưới.
 
 ## Tài nguyên
 - Tài liệu: [Aspose.Cells cho Java](https://reference.aspose.com/cells/java/)

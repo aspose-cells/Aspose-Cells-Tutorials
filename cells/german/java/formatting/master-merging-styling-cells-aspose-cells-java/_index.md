@@ -144,16 +144,21 @@ In diesem Leitfaden haben wir erläutert, wie Sie Zellen mit Aspose.Cells für J
 **Nächste Schritte:** Entdecken Sie zusätzliche Funktionen wie Diagrammbearbeitung, bedingte Formatierung und Datenvalidierung mit Aspose.Cells, um Ihre Excel-Verarbeitungsfunktionen zu verbessern.
 
 ## FAQ-Bereich
-1. **Kann ich Zellen über mehrere Arbeitsblätter hinweg zusammenführen?**
-   - Ja, aber Sie müssen jedes Arbeitsblatt innerhalb derselben Arbeitsmappe separat bearbeiten.
-2. **Ist Textumbruch für alle Zelltypen verfügbar?**
-   - Der Textumbruch ist in erster Linie für textbasierte Zellen vorgesehen und hat möglicherweise keine Auswirkungen auf Formel- oder Bildzellen.
-3. **Welche Auswirkungen hat die automatische Anpassung auf die Leistung bei großen Datensätzen?**
-   - Während die automatische Anpassung die Lesbarkeit verbessert, kann sie bei umfangreichen Daten die Verarbeitungszeit verlängern. Optimieren Sie dies, indem Sie sie selektiv einsetzen.
-4. **Kann ich einen Zusammenführungsvorgang im Code rückgängig machen?**
-   - Ja, Sie können Zellen trennen mit `range.unMerge()` falls erforderlich.
-5. **Welche Probleme treten häufig beim Stylen zusammengeführter Zellen auf?**
-   - Stellen Sie sicher, dass die Stile nach dem Zusammenführen angewendet werden, um eine Fehlausrichtung oder falsche Formatierung zu vermeiden.
+
+**Kann ich Zellen über mehrere Arbeitsblätter hinweg zusammenführen?**  
+Ja, aber Sie müssen jedes Arbeitsblatt innerhalb derselben Arbeitsmappe separat bearbeiten.
+
+**Ist Textumbruch für alle Zelltypen verfügbar?**  
+Der Textumbruch ist in erster Linie für textbasierte Zellen vorgesehen und hat möglicherweise keine Auswirkungen auf Formel- oder Bildzellen.
+
+**Welche Auswirkungen hat die automatische Anpassung auf die Leistung bei großen Datensätzen?**  
+Während die automatische Anpassung die Lesbarkeit verbessert, kann sie bei umfangreichen Daten die Verarbeitungszeit verlängern. Optimieren Sie dies, indem Sie sie selektiv einsetzen.
+
+**Kann ich einen Zusammenführungsvorgang im Code rückgängig machen?**  
+Ja, Sie können Zellen trennen mit `range.unMerge()` falls erforderlich.
+
+**Welche Probleme treten häufig beim Stylen zusammengeführter Zellen auf?**  
+Stellen Sie sicher, dass die Stile nach dem Zusammenführen angewendet werden, um eine Fehlausrichtung oder falsche Formatierung zu vermeiden.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/cells/java/)

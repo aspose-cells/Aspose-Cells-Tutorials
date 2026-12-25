@@ -142,16 +142,21 @@ Du har nu lärt dig hur du laddar, öppnar och analyserar Excel-diagram med hjä
 Utforska vidare genom att integrera Aspose.Cells med andra system eller fördjupa dig i dess omfattande funktionsuppsättning. Experimentera med olika typer av diagram och datamängder för att se vilka insikter du kan få!
 
 ## FAQ-sektion
-1. **Kan jag använda Aspose.Cells utan licens?**
-   - Ja, men den fungerar i utvärderingsläge med vissa begränsningar.
-2. **Hur hanterar jag stora Excel-filer?**
-   - Använd effektiva dataåtkomstmönster och överväg optimeringar av minnesanvändning.
-3. **Är Aspose.Cells kompatibelt med alla versioner av .NET?**
-   - Den stöder flera .NET Frameworks; kontrollera kompatibilitet på den officiella webbplatsen.
-4. **Kan jag manipulera diagramstilar med Aspose.Cells?**
-   - Ja, du kan anpassa diagramstilar i stor utsträckning via API-metoder.
-5. **Var kan jag hitta fler exempel och dokumentation?**
-   - Besök [Asposes dokumentation](https://reference.aspose.com/cells/net/) för detaljerade guider och kodexempel.
+
+**Kan jag använda Aspose.Cells utan licens?**  
+Ja, men den fungerar i utvärderingsläge med vissa begränsningar.
+
+**Hur hanterar jag stora Excel-filer?**  
+Använd effektiva dataåtkomstmönster och överväg optimeringar av minnesanvändning.
+
+**Är Aspose.Cells kompatibelt med alla versioner av .NET?**  
+Den stöder flera .NET Frameworks; kontrollera kompatibilitet på den officiella webbplatsen.
+
+**Kan jag manipulera diagramstilar med Aspose.Cells?**  
+Ja, du kan anpassa diagramstilar i stor utsträckning via API-metoder.
+
+**Var kan jag hitta fler exempel och dokumentation?**  
+Besök [Asposes dokumentation](https://reference.aspose.com/cells/net/) för detaljerade guider och kodexempel.
 
 ## Resurser
 - **Dokumentation**: [Aspose.Cells .NET-referens](https://reference.aspose.com/cells/net/)

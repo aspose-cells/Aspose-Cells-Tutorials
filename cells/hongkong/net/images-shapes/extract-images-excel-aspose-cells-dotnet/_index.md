@@ -110,16 +110,21 @@ pic.ToImage(outputDir + "outputExtractImagesFromWorksheets.jpg", printoption);
 **號召性用語：** 今天就在您的專案中實施此解決方案！
 
 ## 常見問題部分
-1. **如何一次從多個工作表中提取圖像？**
-   - 使用循環遍歷每個工作表並將提取邏輯應用於找到的所有圖片。
-2. **我可以提取 JPEG 以外的圖像嗎？**
-   - 是的，改變 `ImageType` 在 `ImageOrPrintOptions` 轉換為 PNG 或 BMP 等格式。
-3. **如果我的 Excel 檔案不包含任何圖像怎麼辦？**
-   - 確保工作表已嵌入圖像；否則，處理沒有圖片的情況。
-4. **如何在 Linux 上設定 Aspose.Cells？**
-   - 使用 .NET Core 遵循類似的安裝步驟並確保與您的 Linux 發行版相容。
-5. **臨時許可證和購買的許可證有什麼區別？**
-   - 臨時許可證允許在有限的時間內進行測試，而購買的許可證則提供完全存取權。
+
+**如何一次從多個工作表中提取圖像？**  
+使用循環遍歷每個工作表並將提取邏輯應用於找到的所有圖片。
+
+**我可以提取 JPEG 以外的圖像嗎？**  
+是的，改變 `ImageType` 在 `ImageOrPrintOptions` 轉換為 PNG 或 BMP 等格式。
+
+**如果我的 Excel 檔案不包含任何圖像怎麼辦？**  
+確保工作表已嵌入圖像；否則，處理沒有圖片的情況。
+
+**如何在 Linux 上設定 Aspose.Cells？**  
+使用 .NET Core 遵循類似的安裝步驟並確保與您的 Linux 發行版相容。
+
+**臨時許可證和購買的許可證有什麼區別？**  
+臨時許可證允許在有限的時間內進行測試，而購買的許可證則提供完全存取權。
 
 ## 資源
 - [Aspose.Cells文檔](https://reference.aspose.com/cells/net/)

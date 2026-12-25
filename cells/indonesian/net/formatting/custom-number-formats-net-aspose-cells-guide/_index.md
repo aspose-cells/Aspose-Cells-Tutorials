@@ -137,16 +137,21 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara menerapkan format angk
 **Következő lépések**Bereksperimenlah dengan opsi pemformatan lain yang tersedia dalam Aspose.Cells, seperti pemformatan bersyarat atau penyempurnaan bagan.
 
 ## GYIK szekció
-1. **Hogyan szerezhetek ideiglenes licencet az Aspose.Cells-hez?**
-   - Daftar di [Ideiglenes licencoldal](https://purchase.aspose.com/temporary-license/).
-2. **Format apa yang didukung untuk gaya angka kustom di Aspose.Cells?**
-   - Tanggal, persentase, mata uang, dan lainnya, menggunakan string format Excel standar.
-3. **Bisakah saya menggunakan Aspose.Cells dengan bahasa .NET lain seperti VB.NET?**
-   - Ya, pustaka ini kompatibel dengan semua bahasa yang didukung .NET.
-4. **Apa yang harus saya lakukan jika angka yang diformat tidak ditampilkan dengan benar?**
-   - Periksa kembali format angka kustom Anda untuk menemukan kesalahan ketik atau kesalahan sintaksis.
-5. **Hol találok további példákat az Aspose.Cells használatára?**
-   - Jelajahi dokumentasi terperinci dan contoh kode di [Aspose dokumentáció](https://reference.aspose.com/cells/net/).
+
+**Hogyan szerezhetek ideiglenes licencet az Aspose.Cells-hez?**  
+Daftar di [Ideiglenes licencoldal](https://purchase.aspose.com/temporary-license/).
+
+**Format apa yang didukung untuk gaya angka kustom di Aspose.Cells?**  
+Tanggal, persentase, mata uang, dan lainnya, menggunakan string format Excel standar.
+
+**Bisakah saya menggunakan Aspose.Cells dengan bahasa .NET lain seperti VB.NET?**  
+Ya, pustaka ini kompatibel dengan semua bahasa yang didukung .NET.
+
+**Apa yang harus saya lakukan jika angka yang diformat tidak ditampilkan dengan benar?**  
+Periksa kembali format angka kustom Anda untuk menemukan kesalahan ketik atau kesalahan sintaksis.
+
+**Hol találok további példákat az Aspose.Cells használatára?**  
+Jelajahi dokumentasi terperinci dan contoh kode di [Aspose dokumentáció](https://reference.aspose.com/cells/net/).
 
 ## Erőforrás
 - [Aspose.Cells .NET dokumentációhoz](https://reference.aspose.com/cells/net/)

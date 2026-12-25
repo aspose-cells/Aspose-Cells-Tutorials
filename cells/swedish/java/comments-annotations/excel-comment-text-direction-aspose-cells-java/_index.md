@@ -126,16 +126,21 @@ När du arbetar med Aspose.Cells och Java, tänk på dessa tips:
 Genom att följa den här guiden har du lärt dig hur du manipulerar textriktning i Excel-kommentarer med hjälp av Aspose.Cells för Java. Den här funktionen förbättrar dokumentets tydlighet avsevärt, särskilt i flerspråkiga miljöer. Utforska andra Aspose.Cells-funktioner eller integrera din lösning med större system härnäst!
 
 ## FAQ-sektion
-1. **Vad är Aspose.Cells för Java?**
-   - Ett bibliotek som ger möjlighet att arbeta med Excel-filer i Java-program.
-2. **Kan jag ändra textriktning i befintliga kommentarer?**
-   - Ja, du kan ändra egenskaper för befintliga kommentarer som visas ovan.
-3. **Hur hanterar jag stora Excel-filer effektivt?**
-   - Använd Aspose.Cells strömningsfunktioner och ladda endast nödvändiga delar av filen för att spara minne.
-4. **Vad händer om min textjustering inte fungerar som förväntat?**
-   - Dubbelkolla dina justeringsinställningar, se till att du använder korrekta enumer och verifiera att kommentarsobjektet är korrekt refererat.
-5. **Finns det något sätt att automatisera den här processen för flera filer?**
-   - Ja, genom att iterera över en samling filer i Java, tillämpa dessa ändringar programmatiskt på alla dokument.
+
+**Vad är Aspose.Cells för Java?**  
+Ett bibliotek som ger möjlighet att arbeta med Excel-filer i Java-program.
+
+**Kan jag ändra textriktning i befintliga kommentarer?**  
+Ja, du kan ändra egenskaper för befintliga kommentarer som visas ovan.
+
+**Hur hanterar jag stora Excel-filer effektivt?**  
+Använd Aspose.Cells strömningsfunktioner och ladda endast nödvändiga delar av filen för att spara minne.
+
+**Vad händer om min textjustering inte fungerar som förväntat?**  
+Dubbelkolla dina justeringsinställningar, se till att du använder korrekta enumer och verifiera att kommentarsobjektet är korrekt refererat.
+
+**Finns det något sätt att automatisera den här processen för flera filer?**  
+Ja, genom att iterera över en samling filer i Java, tillämpa dessa ändringar programmatiskt på alla dokument.
 
 ## Resurser
 För mer detaljerad information, besök den officiella Aspose-dokumentationen och utforska ytterligare funktioner:

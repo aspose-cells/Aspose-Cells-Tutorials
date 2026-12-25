@@ -119,16 +119,21 @@ Trong hướng dẫn này, bạn đã học cách mở tệp CSV bằng Aspose.C
 Sẵn sàng thử chưa? Triển khai giải pháp này vào dự án tiếp theo của bạn!
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để xử lý các tệp CSV lớn một cách hiệu quả?**
-   - Sử dụng tùy chọn phát trực tuyến và quản lý bộ nhớ bằng cách xử lý dữ liệu theo từng phần.
-2. **Aspose.Cells có thể xử lý các định dạng tệp khác ngoài CSV không?**
-   - Có, nó hỗ trợ nhiều định dạng bảng tính bao gồm XLSX, XLS, ODS, v.v.
-3. **Có giới hạn kích thước tệp CSV mà tôi có thể mở bằng Aspose.Cells không?**
-   - Mặc dù Aspose.Cells có hiệu quả cao nhưng hãy đảm bảo hệ thống của bạn có đủ tài nguyên cho các tệp rất lớn.
-4. **Một số vấn đề phổ biến khi mở tệp CSV là gì?**
-   - Đường dẫn tệp không chính xác và dấu phân cách không tương thích là những vấn đề thường gặp; hãy luôn xác minh tính toàn vẹn của tệp.
-5. **Tôi có thể tìm thêm ví dụ về cách sử dụng Aspose.Cells trong C# ở đâu?**
-   - Kiểm tra chính thức [Tài liệu Aspose](https://reference.aspose.com/cells/net/) để biết hướng dẫn chi tiết và mẫu mã.
+
+**Làm thế nào để xử lý các tệp CSV lớn một cách hiệu quả?**  
+Sử dụng tùy chọn phát trực tuyến và quản lý bộ nhớ bằng cách xử lý dữ liệu theo từng phần.
+
+**Aspose.Cells có thể xử lý các định dạng tệp khác ngoài CSV không?**  
+Có, nó hỗ trợ nhiều định dạng bảng tính bao gồm XLSX, XLS, ODS, v.v.
+
+**Có giới hạn kích thước tệp CSV mà tôi có thể mở bằng Aspose.Cells không?**  
+Mặc dù Aspose.Cells có hiệu quả cao nhưng hãy đảm bảo hệ thống của bạn có đủ tài nguyên cho các tệp rất lớn.
+
+**Một số vấn đề phổ biến khi mở tệp CSV là gì?**  
+Đường dẫn tệp không chính xác và dấu phân cách không tương thích là những vấn đề thường gặp; hãy luôn xác minh tính toàn vẹn của tệp.
+
+**Tôi có thể tìm thêm ví dụ về cách sử dụng Aspose.Cells trong C# ở đâu?**  
+Kiểm tra chính thức [Tài liệu Aspose](https://reference.aspose.com/cells/net/) để biết hướng dẫn chi tiết và mẫu mã.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

@@ -169,20 +169,20 @@ Pronto para levar sua automação do Excel para o próximo nível? Experimente i
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.Cells para .NET?**
-   - Uma biblioteca poderosa para gerenciar e automatizar arquivos do Excel em aplicativos .NET.
+**O que é Aspose.Cells para .NET?**  
+Uma biblioteca poderosa para gerenciar e automatizar arquivos do Excel em aplicativos .NET.
 
-2. **Como aplico diferentes funções de consolidação em uma Tabela Dinâmica?**
-   - Acesse o `DataFields` coleção de sua Tabela Dinâmica e defina a função desejada, como `ConsolidationFunction.Average`.
+**Como aplico diferentes funções de consolidação em uma Tabela Dinâmica?**  
+Acesse o `DataFields` coleção de sua Tabela Dinâmica e defina a função desejada, como `ConsolidationFunction.Average`.
 
-3. **Posso usar o Aspose.Cells para .NET com outras linguagens de programação?**
-   - Sim, embora este tutorial se concentre em C#, o Aspose.Cells também está disponível para Java, Python e muito mais.
+**Posso usar o Aspose.Cells para .NET com outras linguagens de programação?**  
+Sim, embora este tutorial se concentre em C#, o Aspose.Cells também está disponível para Java, Python e muito mais.
 
-4. **Quais são alguns problemas comuns ao criar pastas de trabalho?**
-   - Certifique-se de que os caminhos dos arquivos estejam corretos e trate exceções relacionadas às permissões de acesso aos arquivos.
+**Quais são alguns problemas comuns ao criar pastas de trabalho?**  
+Certifique-se de que os caminhos dos arquivos estejam corretos e trate exceções relacionadas às permissões de acesso aos arquivos.
 
-5. **Como otimizar o desempenho do Aspose.Cells em meus aplicativos?**
-   - Gerencie a memória de forma eficiente descartando objetos adequadamente e processando dados em lotes gerenciáveis.
+**Como otimizar o desempenho do Aspose.Cells em meus aplicativos?**  
+Gerencie a memória de forma eficiente descartando objetos adequadamente e processando dados em lotes gerenciáveis.
 
 ## Recursos
 - **Documentação:** [Documentação do Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

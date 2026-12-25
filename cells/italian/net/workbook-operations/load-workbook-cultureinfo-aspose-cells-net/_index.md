@@ -135,20 +135,20 @@ Come passaggi successivi, sperimentate diverse culture o esplorate le funzionali
 
 ## Sezione FAQ
 
-1. **Cosa succede se riscontro errori con le stringhe di cultura?**
-   - Ricontrolla i codici regionali e assicurati che siano allineati con quelli di .NET `CultureInfo` standard.
+**Cosa succede se riscontro errori con le stringhe di cultura?**  
+Ricontrolla i codici regionali e assicurati che siano allineati con quelli di .NET `CultureInfo` standard.
 
-2. **Posso usare questo metodo per dati non numerici?**
-   - Sebbene questa guida si concentri sui numeri, principi simili si applicano anche ad altri formati regionali, come le date.
+**Posso usare questo metodo per dati non numerici?**  
+Sebbene questa guida si concentri sui numeri, principi simili si applicano anche ad altri formati regionali, come le date.
 
-3. **Esiste un limite al numero di cartelle di lavoro che posso elaborare contemporaneamente?**
-   - Le prestazioni dipendono dalle risorse di sistema; tuttavia, Aspose.Cells è ottimizzato per gestire in modo efficiente set di dati di grandi dimensioni.
+**Esiste un limite al numero di cartelle di lavoro che posso elaborare contemporaneamente?**  
+Le prestazioni dipendono dalle risorse di sistema; tuttavia, Aspose.Cells è ottimizzato per gestire in modo efficiente set di dati di grandi dimensioni.
 
-4. **Quali sono alcune delle insidie più comuni quando si imposta CultureInfo?**
-   - Configurazione errata del `NumberFOmat` or `DateTimeFormat` le proprietà possono portare ad un'analisi errata dei dati.
+**Quali sono alcune delle insidie più comuni quando si imposta CultureInfo?**  
+Configurazione errata del `NumberFOmat` or `DateTimeFormat` le proprietà possono portare ad un'analisi errata dei dati.
 
-5. **Come posso gestire i formati di file non supportati?**
-   - Assicurati che i file di input siano in un formato supportato da Aspose.Cells, come Excel o HTML.
+**Come posso gestire i formati di file non supportati?**  
+Assicurati che i file di input siano in un formato supportato da Aspose.Cells, come Excel o HTML.
 
 ## Risorse
 

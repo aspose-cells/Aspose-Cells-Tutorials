@@ -227,8 +227,8 @@ Kami mendorong Anda untuk mencoba teknik ini dalam proyek Anda!
 
 ## GYIK szekció (H2)
 
-1. **Bagaimana cara mengonfigurasi pesan validasi khusus?**
-   Használat `validation.ErrorMessage` properti untuk menyetel pesan kesalahan yang mudah digunakan.
+**Bagaimana cara mengonfigurasi pesan validasi khusus?**  
+Használat `validation.ErrorMessage` properti untuk menyetel pesan kesalahan yang mudah digunakan.
 
-2. **Bisakah validasi diterapkan secara dinamis berdasarkan perubahan data?**
-   Ya, gunakan pengendali peristiwa untuk penanganan perubahan data dinamis.
+**Bisakah validasi diterapkan secara dinamis berdasarkan perubahan data?**  
+Ya, gunakan pengendali peristiwa untuk penanganan perubahan data dinamis.

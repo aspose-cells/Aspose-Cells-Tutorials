@@ -158,16 +158,21 @@ Kini Anda memiliki pengetahuan untuk menambahkan modul VBA ke berkas Excel mengg
 **Következő lépések**: Bereksperimenlah dengan skrip VBA yang lebih kompleks atau jelajahi fitur Aspose.Cells tambahan seperti manipulasi bagan atau alat analisis data.
 
 ## GYIK szekció
-1. **Berapa versi Java minimum yang diperlukan untuk Aspose.Cells?**
-   - Pastikan Anda menggunakan versi JDK yang kompatibel (Java 8 atau yang lebih baru) untuk menghindari masalah kompatibilitas.
-2. **Bagaimana saya dapat memecahkan masalah jika kode VBA saya tidak berjalan seperti yang diharapkan?**
-   - Periksa kesalahan sintaksis dalam skrip VBA Anda dan pastikan buku kerja disimpan dengan `.xlsm` perpanjangan.
-3. **Az Aspose.Cells hatékonyan tudja kezelni a nagy Excel fájlokat?**
-   - Ya, ini dirancang untuk mengelola kumpulan data besar secara efektif, meskipun kinerjanya dapat bervariasi berdasarkan sumber daya sistem.
-4. **Apakah ada batasan jumlah modul VBA yang dapat saya tambahkan?**
-   - Tidak ada batasan keras yang diberlakukan oleh Aspose.Cells; namun, perlu diingat batasan praktis berdasarkan kasus penggunaan spesifik dan versi Excel Anda.
-5. **Di mana saya dapat menemukan lebih banyak contoh atau dokumentasi untuk Aspose.Cells?**
-   - Látogatás [Aspose dokumentáció](https://reference.aspose.com/cells/java/) untuk menjelajahi panduan terperinci dan contoh kode.
+
+**Berapa versi Java minimum yang diperlukan untuk Aspose.Cells?**  
+Pastikan Anda menggunakan versi JDK yang kompatibel (Java 8 atau yang lebih baru) untuk menghindari masalah kompatibilitas.
+
+**Bagaimana saya dapat memecahkan masalah jika kode VBA saya tidak berjalan seperti yang diharapkan?**  
+Periksa kesalahan sintaksis dalam skrip VBA Anda dan pastikan buku kerja disimpan dengan `.xlsm` perpanjangan.
+
+**Az Aspose.Cells hatékonyan tudja kezelni a nagy Excel fájlokat?**  
+Ya, ini dirancang untuk mengelola kumpulan data besar secara efektif, meskipun kinerjanya dapat bervariasi berdasarkan sumber daya sistem.
+
+**Apakah ada batasan jumlah modul VBA yang dapat saya tambahkan?**  
+Tidak ada batasan keras yang diberlakukan oleh Aspose.Cells; namun, perlu diingat batasan praktis berdasarkan kasus penggunaan spesifik dan versi Excel Anda.
+
+**Di mana saya dapat menemukan lebih banyak contoh atau dokumentasi untuk Aspose.Cells?**  
+Látogatás [Aspose dokumentáció](https://reference.aspose.com/cells/java/) untuk menjelajahi panduan terperinci dan contoh kode.
 
 ## Erőforrás
 - **Dokumentáció**:Selami panduan lengkap di [Referensi Java Aspose.Cells](https://reference.aspose.com/cells/java/).

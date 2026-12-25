@@ -179,11 +179,21 @@ In deze gids hebt u geleerd hoe u `LightCellsDataHandler` in Java met Aspose.Cel
 - Betrek de gemeenschap bij [Aspose's forum](https://forum.aspose.com/c/cells/9) om inzichten te delen of advies te vragen.
 
 ## FAQ-sectie
-1. **Hoe ga ik om met fouten tijdens de verwerking?** Implementeer uitzonderingsverwerking voor uw codeblokken en raadpleeg de Aspose-documentatie voor specifieke foutcodes.
-2. **Kan ik Excel-bestanden vanuit een database verwerken?** Ja, download het bestand naar het geheugen of de schijfruimte voordat u het laadt met Aspose.Cells.
-3. **Wat zijn de voordelen van het gebruik van `LightCellsDataHandler`?** Het maakt efficiënte verwerking mogelijk met minimaal geheugengebruik, ideaal voor grote datasets.
-4. **Is Aspose.Cells compatibel met alle Excel-formaten?** Ja, het ondersteunt een breed scala aan Excel-indelingen, waaronder XLS, XLSX en meer.
-5. **Hoe kan ik de functionaliteit uitbreiden voorbij de basis van het tellen van cellen?** Ontdek de Aspose.Cells API om geavanceerde functies zoals formuleberekening of styling te benutten.
+
+**Hoe ga ik om met fouten tijdens de verwerking?**  
+Implementeer uitzonderingsverwerking voor uw codeblokken en raadpleeg de Aspose-documentatie voor specifieke foutcodes.
+
+**Kan ik Excel-bestanden vanuit een database verwerken?**  
+Ja, download het bestand naar het geheugen of de schijfruimte voordat u het laadt met Aspose.Cells.
+
+**Wat zijn de voordelen van het gebruik van `LightCellsDataHandler`?**  
+Het maakt efficiënte verwerking mogelijk met minimaal geheugengebruik, ideaal voor grote datasets.
+
+**Is Aspose.Cells compatibel met alle Excel-formaten?**  
+Ja, het ondersteunt een breed scala aan Excel-indelingen, waaronder XLS, XLSX en meer.
+
+**Hoe kan ik de functionaliteit uitbreiden voorbij de basis van het tellen van cellen?**  
+Ontdek de Aspose.Cells API om geavanceerde functies zoals formuleberekening of styling te benutten.
 
 ## Bronnen
 - [Aspose.Cells Java-documentatie](https://reference.aspose.com/cells/java/)

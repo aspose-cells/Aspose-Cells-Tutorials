@@ -134,20 +134,20 @@ Hãy thử tự mình triển khai giải pháp này và xem nó cải thiện q
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Cells dành cho .NET là gì?**
-   - Một thư viện mạnh mẽ để quản lý các tệp Excel theo chương trình, cho phép các nhà phát triển tạo, thao tác và hiển thị bảng tính trong các ứng dụng .NET.
+**Aspose.Cells dành cho .NET là gì?**  
+Một thư viện mạnh mẽ để quản lý các tệp Excel theo chương trình, cho phép các nhà phát triển tạo, thao tác và hiển thị bảng tính trong các ứng dụng .NET.
 
-2. **Làm sao để đảm bảo bảng tính của tôi vừa khít trên một trang?**
-   - Sử dụng `FitToPagesWide` tính chất cùng với tính toán tỷ lệ để điều chỉnh nội dung một cách phù hợp.
+**Làm sao để đảm bảo bảng tính của tôi vừa khít trên một trang?**  
+Sử dụng `FitToPagesWide` tính chất cùng với tính toán tỷ lệ để điều chỉnh nội dung một cách phù hợp.
 
-3. **Aspose.Cells có thể xử lý các tệp Excel lớn một cách hiệu quả không?**
-   - Có, nó được tối ưu hóa về hiệu suất với các tính năng được thiết kế để quản lý hiệu quả các tác vụ tốn nhiều tài nguyên.
+**Aspose.Cells có thể xử lý các tệp Excel lớn một cách hiệu quả không?**  
+Có, nó được tối ưu hóa về hiệu suất với các tính năng được thiết kế để quản lý hiệu quả các tác vụ tốn nhiều tài nguyên.
 
-4. **Có những tùy chọn cấp phép nào cho Aspose.Cells?**
-   - Bạn có thể bắt đầu bằng bản dùng thử miễn phí và nâng cấp lên giấy phép tạm thời hoặc đầy đủ nếu cần.
+**Có những tùy chọn cấp phép nào cho Aspose.Cells?**  
+Bạn có thể bắt đầu bằng bản dùng thử miễn phí và nâng cấp lên giấy phép tạm thời hoặc đầy đủ nếu cần.
 
-5. **Tôi có thể tìm thêm tài nguyên về Aspose.Cells ở đâu?**
-   - Ghé thăm [tài liệu chính thức](https://reference.aspose.com/cells/net/) để có hướng dẫn và ví dụ toàn diện.
+**Tôi có thể tìm thêm tài nguyên về Aspose.Cells ở đâu?**  
+Ghé thăm [tài liệu chính thức](https://reference.aspose.com/cells/net/) để có hướng dẫn và ví dụ toàn diện.
 
 ## Tài nguyên
 - **Tài liệu**: Khám phá hướng dẫn chi tiết tại [Tài liệu Aspose](https://reference.aspose.com/cells/net/).

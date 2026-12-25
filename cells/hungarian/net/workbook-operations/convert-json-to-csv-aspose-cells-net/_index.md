@@ -169,20 +169,20 @@ Kísérletezzen különböző `JsonLayoutOptions` konfigurációkat, hogy lásd,
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells?**
-   - Ez egy átfogó könyvtár az Excel-táblázatokkal való munkához .NET-ben, beleértve az olyan adatkonverziós feladatokat is, mint a JSON-ból CSV-be való konvertálás.
+**Mi az Aspose.Cells?**  
+Ez egy átfogó könyvtár az Excel-táblázatokkal való munkához .NET-ben, beleértve az olyan adatkonverziós feladatokat is, mint a JSON-ból CSV-be való konvertálás.
 
-2. **Hatékonyan konvertálhatok nagy JSON fájlokat?**
-   - Igen, szegmensekben történő feldolgozással és hatékony memóriakezelési technikák alkalmazásával.
+**Hatékonyan konvertálhatok nagy JSON fájlokat?**  
+Igen, szegmensekben történő feldolgozással és hatékony memóriakezelési technikák alkalmazásával.
 
-3. **Van támogatás a beágyazott JSON struktúrákhoz?**
-   - Az Aspose.Cells jól kezeli az összetett, beágyazott struktúrákat, és a konvertálás során megfelelően ellaposítja azokat.
+**Van támogatás a beágyazott JSON struktúrákhoz?**  
+Az Aspose.Cells jól kezeli az összetett, beágyazott struktúrákat, és a konvertálás során megfelelően ellaposítja azokat.
 
-4. **Hogyan kezelhetem a különböző adattípusokat a konvertálás során?**
-   - Használat `JsonLayoutOptions` a numerikus, dátum- és egyéb speciális formátumok kezelésének meghatározása.
+**Hogyan kezelhetem a különböző adattípusokat a konvertálás során?**  
+Használat `JsonLayoutOptions` a numerikus, dátum- és egyéb speciális formátumok kezelésének meghatározása.
 
-5. **Mi van, ha a CSV-kimenetemnek speciális formázásra van szüksége?**
-   - Testreszabhatod a CSV formátumot az Aspose.Cells mentési beállításainak módosításával, vagy utómunkálhatod a kapott fájlt.
+**Mi van, ha a CSV-kimenetemnek speciális formázásra van szüksége?**  
+Testreszabhatod a CSV formátumot az Aspose.Cells mentési beállításainak módosításával, vagy utómunkálhatod a kapott fájlt.
 
 ## Erőforrás
 

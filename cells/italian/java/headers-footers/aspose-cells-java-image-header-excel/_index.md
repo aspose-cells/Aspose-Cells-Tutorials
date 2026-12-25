@@ -138,16 +138,21 @@ Hai imparato come aggiungere intestazioni di immagini in Excel utilizzando Aspos
 Per ulteriori letture e supporto, visitare [Documentazione di Aspose](https://reference.aspose.com/cells/java/).
 
 ## Sezione FAQ
-1. **Posso usare altri formati di immagine?**
-   - Sì, sono supportati formati come JPEG, PNG, BMP.
-2. **Come applicare le intestazioni a tutte le pagine?**
-   - Rimuovere `setHFDiffFirst(true)` e configurare a livello globale.
-3. **E le immagini online?**
-   - Scarica l'immagine prima di utilizzarla come mostrato sopra.
-4. **Gestire file di grandi dimensioni in modo efficiente?**
-   - Sì, con le opportune pratiche di gestione della memoria.
-5. **Altri esempi delle funzionalità di Aspose.Cells?**
-   - Controllo [Esempi ufficiali di Aspose](https://reference.aspose.com/cells/java/).
+
+**Posso usare altri formati di immagine?**  
+Sì, sono supportati formati come JPEG, PNG, BMP.
+
+**Come applicare le intestazioni a tutte le pagine?**  
+Rimuovere `setHFDiffFirst(true)` e configurare a livello globale.
+
+**E le immagini online?**  
+Scarica l'immagine prima di utilizzarla come mostrato sopra.
+
+**Gestire file di grandi dimensioni in modo efficiente?**  
+Sì, con le opportune pratiche di gestione della memoria.
+
+**Altri esempi delle funzionalità di Aspose.Cells?**  
+Controllo [Esempi ufficiali di Aspose](https://reference.aspose.com/cells/java/).
 
 ## Risorse
 - Documentazione: [Aspose.Cells per la documentazione Java](https://reference.aspose.com/cells/java/)

@@ -111,16 +111,21 @@ Most már megtanultad, hogyan kinyerhetsz betűtípusokat egy Excel-munkafüzetb
 **Következő lépések**Próbáld meg alkalmazni ezt a tudást egy saját projektedben, hogy első kézből tapasztald meg az előnyeit!
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells .NET-hez?**
-   - Átfogó könyvtár az Excel-fájlok programozott kezeléséhez .NET-alkalmazásokon belül.
-2. **Használhatom az Aspose.Cells-t más programozási nyelvekkel?**
-   - Igen, az Aspose kínál könyvtárakat Java, Python és más nyelvekhez. A részletekért tekintse meg a dokumentációjukat.
-3. **Milyen rendszerkövetelmények szükségesek az Aspose.Cells használatához?**
-   - Kompatibilis .NET környezetet (Framework vagy Core) igényel a gépen telepítve.
-4. **Hogyan kezelhetek hatékonyan nagy Excel fájlokat az Aspose.Cells segítségével?**
-   - Használjon memóriahatékony módszereket, és a teljesítmény optimalizálása érdekében szabaduljon meg a nem szükséges objektumoktól.
-5. **Van támogatás a képek és a betűtípusok kinyerésére?**
-   - Igen, az Aspose.Cells kiterjedt funkciókat kínál az összes munkafüzet-elem, beleértve a képeket is, kezeléséhez.
+
+**Mi az Aspose.Cells .NET-hez?**  
+Átfogó könyvtár az Excel-fájlok programozott kezeléséhez .NET-alkalmazásokon belül.
+
+**Használhatom az Aspose.Cells-t más programozási nyelvekkel?**  
+Igen, az Aspose kínál könyvtárakat Java, Python és más nyelvekhez. A részletekért tekintse meg a dokumentációjukat.
+
+**Milyen rendszerkövetelmények szükségesek az Aspose.Cells használatához?**  
+Kompatibilis .NET környezetet (Framework vagy Core) igényel a gépen telepítve.
+
+**Hogyan kezelhetek hatékonyan nagy Excel fájlokat az Aspose.Cells segítségével?**  
+Használjon memóriahatékony módszereket, és a teljesítmény optimalizálása érdekében szabaduljon meg a nem szükséges objektumoktól.
+
+**Van támogatás a képek és a betűtípusok kinyerésére?**  
+Igen, az Aspose.Cells kiterjedt funkciókat kínál az összes munkafüzet-elem, beleértve a képeket is, kezeléséhez.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

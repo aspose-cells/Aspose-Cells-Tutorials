@@ -166,20 +166,20 @@ Experiment by integrating these techniques into your projects or explore more fe
 
 ## FAQ Section
 
-1. **Can I add multiple text boxes?**
-   - Yes, use `sheet.TextBoxes.Add()` repeatedly with different positions and names.
-   
-2. **How do I change the text box properties?**
-   - Access the text box via index or name and modify properties like `.Text`, `.Width`, `.Height`.
-   
-3. **Is there a limit to how many text boxes I can add?**
-   - Practically, it's limited by system resources and performance considerations.
+**Can I add multiple text boxes?**  
+Yes, use `sheet.TextBoxes.Add()` repeatedly with different positions and names.
 
-4. **What if my named text box isn't found?**
-   - Ensure the name is correctly spelled and has been set before trying to access it.
+**How do I change the text box properties?**  
+Access the text box via index or name and modify properties like `.Text`, `.Width`, `.Height`.
 
-5. **Can I use this in a web application?**
-   - Yes, Aspose.Cells for .NET can be integrated into server-side applications for dynamic Excel file generation.
+**Is there a limit to how many text boxes I can add?**  
+Practically, it's limited by system resources and performance considerations.
+
+**What if my named text box isn't found?**  
+Ensure the name is correctly spelled and has been set before trying to access it.
+
+**Can I use this in a web application?**  
+Yes, Aspose.Cells for .NET can be integrated into server-side applications for dynamic Excel file generation.
 
 ## Resources
 

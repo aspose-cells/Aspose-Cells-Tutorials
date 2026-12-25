@@ -211,16 +211,21 @@ Anda kini telah menguasai pengaturan rumus array, penerapan gaya angka, penyesua
 Siap untuk melangkah ke tahap berikutnya? Pelajari topik yang lebih mendalam atau integrasikan solusi ini ke dalam proyek Anda saat ini!
 
 ## GYIK szekció
-1. **Apa rumus array di Excel?**
-   - Rumus array melakukan beberapa perhitungan pada satu atau beberapa item dalam suatu rentang.
-2. **Bagaimana cara menerapkan gaya angka menggunakan Aspose.Cells?**
-   - Használd a `setNumber` metode pada objek gaya sel untuk memformatnya.
-3. **Bisakah saya menyesuaikan logika perhitungan dengan Aspose.Cells?**
-   - Ya, dengan menyiapkan fungsi khusus dan menggunakan `CalculationOptions`.
-4. **Apa keuntungan mode perhitungan manual?**
-   - Ini meningkatkan kinerja dengan mencegah perhitungan ulang yang tidak diperlukan.
-5. **Bagaimana cara menyimpan buku kerja sebagai PDF menggunakan Aspose.Cells?**
-   - Használd a `save` metode dengan ekstensi file yang sesuai (`.pdf`).
+
+**Apa rumus array di Excel?**  
+Rumus array melakukan beberapa perhitungan pada satu atau beberapa item dalam suatu rentang.
+
+**Bagaimana cara menerapkan gaya angka menggunakan Aspose.Cells?**  
+Használd a `setNumber` metode pada objek gaya sel untuk memformatnya.
+
+**Bisakah saya menyesuaikan logika perhitungan dengan Aspose.Cells?**  
+Ya, dengan menyiapkan fungsi khusus dan menggunakan `CalculationOptions`.
+
+**Apa keuntungan mode perhitungan manual?**  
+Ini meningkatkan kinerja dengan mencegah perhitungan ulang yang tidak diperlukan.
+
+**Bagaimana cara menyimpan buku kerja sebagai PDF menggunakan Aspose.Cells?**  
+Használd a `save` metode dengan ekstensi file yang sesuai (`.pdf`).
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

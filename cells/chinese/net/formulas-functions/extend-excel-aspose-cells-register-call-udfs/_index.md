@@ -121,16 +121,21 @@ workbook.Save("outputPath\\test_udf.xlsx", Aspose.Cells.SaveFormat.Xlsx);
 现在，您可以使用 Aspose.Cells 扩展 Excel 的功能，从插件中注册和调用 UDF。探索 Aspose.Cells 的更多高级功能，例如条件格式或数据导入/导出，进一步增强功能。
 
 ## 常见问题解答部分
-1. **如何处理 UDF 中的错误？**
-   - 在函数本身内实现错误处理，以优雅地管理异常。
-2. **我可以在不同的 Excel 版本中使用这些 UDF 吗？**
-   - 是的，只要它们与您的目标 Excel 版本兼容。
-3. **在 Aspose.Cells 中调试 UDF 的最佳方法是什么？**
-   - 在测试期间，使用工作簿中的记录或输出单元格来获取中间结果。
-4. **我可以一次注册多个插件吗？**
-   - 是的，打电话 `RegisterAddInFunction` 使用不同的路径和名称多次。
-5. **如何确保我的 UDF 是安全的？**
-   - 遵循函数内编码安全性的最佳实践，以防止出现漏洞。
+
+**如何处理 UDF 中的错误？**  
+在函数本身内实现错误处理，以优雅地管理异常。
+
+**我可以在不同的 Excel 版本中使用这些 UDF 吗？**  
+是的，只要它们与您的目标 Excel 版本兼容。
+
+**在 Aspose.Cells 中调试 UDF 的最佳方法是什么？**  
+在测试期间，使用工作簿中的记录或输出单元格来获取中间结果。
+
+**我可以一次注册多个插件吗？**  
+是的，打电话 `RegisterAddInFunction` 使用不同的路径和名称多次。
+
+**如何确保我的 UDF 是安全的？**  
+遵循函数内编码安全性的最佳实践，以防止出现漏洞。
 
 ## 资源
 - [Aspose.Cells文档](https://reference.aspose.com/cells/net/)

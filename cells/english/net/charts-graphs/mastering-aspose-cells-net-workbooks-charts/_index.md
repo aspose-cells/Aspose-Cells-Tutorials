@@ -204,17 +204,17 @@ As the next step, consider exploring more advanced chart types, working with mul
 
 ## FAQ Section
 
-1. **How do I install Aspose.Cells for .NET?**
-   - Use NuGet Package Manager: `Install-Package Aspose.Cells`.
+**How do I install Aspose.Cells for .NET?**  
+Use NuGet Package Manager: `Install-Package Aspose.Cells`.
 
-2. **Can I use Aspose.Cells without a license?**
-   - Yes, but with limitations such as evaluation watermarks.
+**Can I use Aspose.Cells without a license?**  
+Yes, but with limitations such as evaluation watermarks.
 
-3. **What types of charts can be created using Aspose.Cells?**
-   - Various chart types including line, bar, pie, scatter, and more.
+**What types of charts can be created using Aspose.Cells?**  
+Various chart types including line, bar, pie, scatter, and more.
 
-4. **How do I manage large datasets efficiently in Aspose.Cells?**
-   - Load only required data ranges and use efficient memory management practices.
+**How do I manage large datasets efficiently in Aspose.Cells?**  
+Load only required data ranges and use efficient memory management practices.
 
-5. **Where can I find additional resources for learning Aspose.Cells?**
-   - Visit the [official documentation](https://reference.aspose.com/cells/net/).
+**Where can I find additional resources for learning Aspose.Cells?**  
+Visit the [official documentation](https://reference.aspose.com/cells/net/).

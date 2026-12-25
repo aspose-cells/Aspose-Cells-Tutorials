@@ -125,16 +125,21 @@ Je hebt geleerd hoe je voorwaardelijke opmaak met stippelranden toepast in Excel
 - Experimenteer met verschillende randstijlen en kleuren voor uw projecten.
 
 ## FAQ-sectie
-1. **Wat is Aspose.Cells?**
-   - Een bibliotheek waarmee ontwikkelaars programmatisch Excel-bestanden kunnen maken, bewerken en opmaken.
-2. **Hoe installeer ik Aspose.Cells voor .NET?**
-   - Gebruik de .NET CLI of Package Manager Console zoals hierboven weergegeven.
-3. **Kan ik meerdere voorwaarden in één bereik toepassen?**
-   - Ja, u kunt meerdere voorwaardelijke opmaken toevoegen aan verschillende gebieden binnen hetzelfde werkblad.
-4. **Wat zijn veelvoorkomende problemen met voorwaardelijke opmaak?**
-   - Onjuiste bereiken en verkeerd geconfigureerde omstandigheden komen vaak voor. Controleer deze instellingen zorgvuldig.
-5. **Hoe gaat Aspose.Cells om met grote datasets?**
-   - Ontworpen voor efficiënt geheugenbeheer, maar bewaak de prestaties met uitgebreide gegevens.
+
+**Wat is Aspose.Cells?**  
+Een bibliotheek waarmee ontwikkelaars programmatisch Excel-bestanden kunnen maken, bewerken en opmaken.
+
+**Hoe installeer ik Aspose.Cells voor .NET?**  
+Gebruik de .NET CLI of Package Manager Console zoals hierboven weergegeven.
+
+**Kan ik meerdere voorwaarden in één bereik toepassen?**  
+Ja, u kunt meerdere voorwaardelijke opmaken toevoegen aan verschillende gebieden binnen hetzelfde werkblad.
+
+**Wat zijn veelvoorkomende problemen met voorwaardelijke opmaak?**  
+Onjuiste bereiken en verkeerd geconfigureerde omstandigheden komen vaak voor. Controleer deze instellingen zorgvuldig.
+
+**Hoe gaat Aspose.Cells om met grote datasets?**  
+Ontworpen voor efficiënt geheugenbeheer, maar bewaak de prestaties met uitgebreide gegevens.
 
 ## Bronnen
 - **Documentatie**: [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/)

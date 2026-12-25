@@ -159,20 +159,21 @@ Vous avez appris à signer numériquement des projets VBA dans des fichiers Exce
 Prêt à mettre en œuvre cette solution ? Consultez les ressources officielles ci-dessous pour plus de détails !
 
 ## Section FAQ
-1. **Qu'est-ce qu'une signature numérique dans les projets Excel VBA ?**
-   - Une signature numérique vérifie que le projet VBA d'un fichier Excel n'a pas été modifié depuis sa signature, garantissant ainsi l'intégrité et l'authenticité des données.
 
-2. **Puis-je utiliser Aspose.Cells pour signer numériquement plusieurs fichiers à la fois ?**
-   - Oui, vous pouvez automatiser le processus à l’aide de scripts batch ou l’intégrer à vos systèmes existants pour un traitement en masse.
+**Qu'est-ce qu'une signature numérique dans les projets Excel VBA ?**  
+Une signature numérique vérifie que le projet VBA d'un fichier Excel n'a pas été modifié depuis sa signature, garantissant ainsi l'intégrité et l'authenticité des données.
 
-3. **Que dois-je faire si je perds mon mot de passe de certificat ?**
-   - Contactez l'autorité de certification émettrice (CA) si possible ; sinon, régénérez un nouveau certificat et signez à nouveau les fichiers.
+**Puis-je utiliser Aspose.Cells pour signer numériquement plusieurs fichiers à la fois ?**  
+Oui, vous pouvez automatiser le processus à l’aide de scripts batch ou l’intégrer à vos systèmes existants pour un traitement en masse.
 
-4. **Quel est l’impact de la signature numérique sur les performances des fichiers Excel ?**
-   - Les signatures numériques ont un impact minimal sur les performances mais ajoutent une couche de sécurité essentielle sans affecter la convivialité.
+**Que dois-je faire si je perds mon mot de passe de certificat ?**  
+Contactez l'autorité de certification émettrice (CA) si possible ; sinon, régénérez un nouveau certificat et signez à nouveau les fichiers.
 
-5. **Existe-t-il des limitations aux projets VBA signés numériquement ?**
-   - Une fois signé, le code VBA ne peut pas être modifié à moins d'être re-signé avec une nouvelle signature, ce qui n'est pas toujours possible pour les mises à jour fréquentes.
+**Quel est l’impact de la signature numérique sur les performances des fichiers Excel ?**  
+Les signatures numériques ont un impact minimal sur les performances mais ajoutent une couche de sécurité essentielle sans affecter la convivialité.
+
+**Existe-t-il des limitations aux projets VBA signés numériquement ?**  
+Une fois signé, le code VBA ne peut pas être modifié à moins d'être re-signé avec une nouvelle signature, ce qui n'est pas toujours possible pour les mises à jour fréquentes.
 
 ## Ressources
 - [Documentation d'Aspose.Cells](https://docs.aspose.com/cells/net/)

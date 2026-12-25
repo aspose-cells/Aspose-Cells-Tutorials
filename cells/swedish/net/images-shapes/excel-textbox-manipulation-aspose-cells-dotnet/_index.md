@@ -124,16 +124,21 @@ Den här guiden har gått igenom hur du laddar en Excel-arbetsbok, öppnar kalky
 Utforska ytterligare funktioner som erbjuds av Aspose.Cells, såsom diagrammanipulation eller avancerade dataanalysfunktioner.
 
 ## FAQ-sektion
-1. **Hur hanterar jag fel när jag laddar en Excel-fil?**
-   - Använd try-catch-block för att hantera undantag som `FileLoadException`.
-2. **Kan jag ändra andra objekt förutom textrutor?**
-   - Ja, Aspose.Cells stöder en mängd olika manipulationer för former, diagram och mer.
-3. **Är det möjligt att arbeta med skyddade Excel-filer?**
-   - Ja, du kan låsa upp skyddade ark eller arbetsböcker med hjälp av Aspose.Cells-metoder.
-4. **Vad ska jag göra om mitt program får slut på minne?**
-   - Optimera din kod genom att kassera objekt korrekt och hantera resurser effektivt.
-5. **Hur integrerar jag Aspose.Cells med andra system?**
-   - Använd Asposes omfattande API för att ansluta Excel-data till databaser, webbtjänster eller andra applikationer.
+
+**Hur hanterar jag fel när jag laddar en Excel-fil?**  
+Använd try-catch-block för att hantera undantag som `FileLoadException`.
+
+**Kan jag ändra andra objekt förutom textrutor?**  
+Ja, Aspose.Cells stöder en mängd olika manipulationer för former, diagram och mer.
+
+**Är det möjligt att arbeta med skyddade Excel-filer?**  
+Ja, du kan låsa upp skyddade ark eller arbetsböcker med hjälp av Aspose.Cells-metoder.
+
+**Vad ska jag göra om mitt program får slut på minne?**  
+Optimera din kod genom att kassera objekt korrekt och hantera resurser effektivt.
+
+**Hur integrerar jag Aspose.Cells med andra system?**  
+Använd Asposes omfattande API för att ansluta Excel-data till databaser, webbtjänster eller andra applikationer.
 
 ## Resurser
 - [Aspose.Cells för .NET-dokumentation](https://reference.aspose.com/cells/net/)

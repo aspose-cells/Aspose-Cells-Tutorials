@@ -156,13 +156,17 @@ Den här guiden har utrustat dig med kunskapen för att ställa in sidmarginaler
 
 ## FAQ-sektion
 
-1. **Vad är den primära användningen av Aspose.Cells för Java?**
-   - Det möjliggör programmatisk manipulation av Excel-filer, inklusive att skapa, redigera och formatera arbetsböcker.
-2. **Hur ställer jag in marginaler i centimeter istället för tum?**
-   - Konvertera dina värden från centimeter till tum med hjälp av omvandlingsfaktorn (1 tum = 2,54 cm) innan du ställer in dem med `PageSetup`.
-3. **Kan Aspose.Cells hantera stora Excel-filer effektivt?**
-   - Ja, den är utformad för att hantera stora filer effektivt; det rekommenderas dock att optimera minnesanvändningen för mycket stora datamängder.
-4. **Vilka är fördelarna med att använda Aspose.Cells jämfört med andra bibliotek?**
-   - Den erbjuder omfattande funktionalitet med hög prestanda och stöd för olika Excel-format, vilket gör den mångsidig för olika behov.
-5. **Hur åtgärdar jag fel relaterade till saknade beroenden i mitt projekt?**
-   - Se till att din byggkonfiguration (Maven eller Gradle) inkluderar rätt beroendepost för Aspose.Cells.
+**Vad är den primära användningen av Aspose.Cells för Java?**  
+Det möjliggör programmatisk manipulation av Excel-filer, inklusive att skapa, redigera och formatera arbetsböcker.
+
+**Hur ställer jag in marginaler i centimeter istället för tum?**  
+Konvertera dina värden från centimeter till tum med hjälp av omvandlingsfaktorn (1 tum = 2,54 cm) innan du ställer in dem med `PageSetup`.
+
+**Kan Aspose.Cells hantera stora Excel-filer effektivt?**  
+Ja, den är utformad för att hantera stora filer effektivt; det rekommenderas dock att optimera minnesanvändningen för mycket stora datamängder.
+
+**Vilka är fördelarna med att använda Aspose.Cells jämfört med andra bibliotek?**  
+Den erbjuder omfattande funktionalitet med hög prestanda och stöd för olika Excel-format, vilket gör den mångsidig för olika behov.
+
+**Hur åtgärdar jag fel relaterade till saknade beroenden i mitt projekt?**  
+Se till att din byggkonfiguration (Maven eller Gradle) inkluderar rätt beroendepost för Aspose.Cells.

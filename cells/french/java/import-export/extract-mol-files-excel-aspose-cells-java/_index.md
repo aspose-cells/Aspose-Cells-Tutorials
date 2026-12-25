@@ -137,20 +137,20 @@ Essayez d’implémenter cette fonctionnalité d’extraction dès aujourd’hui
 
 ## Section FAQ (H2)
 
-1. **Puis-je extraire des fichiers autres que .mol à l'aide d'Aspose.Cells ?**
-   - Oui, vous pouvez extraire différents types de fichiers intégrés en tant qu’objets OLE dans des classeurs Excel.
+**Puis-je extraire des fichiers autres que .mol à l'aide d'Aspose.Cells ?**  
+Oui, vous pouvez extraire différents types de fichiers intégrés en tant qu’objets OLE dans des classeurs Excel.
 
-2. **Que faire si mon classeur contient plusieurs feuilles avec des objets intégrés ?**
-   - Le code parcourt chaque feuille et traite tous les objets OLE intégrés.
+**Que faire si mon classeur contient plusieurs feuilles avec des objets intégrés ?**  
+Le code parcourt chaque feuille et traite tous les objets OLE intégrés.
 
-3. **Comment gérer efficacement les fichiers volumineux ?**
-   - Traitez les données par morceaux ou optimisez votre environnement pour une meilleure gestion de la mémoire.
+**Comment gérer efficacement les fichiers volumineux ?**  
+Traitez les données par morceaux ou optimisez votre environnement pour une meilleure gestion de la mémoire.
 
-4. **Aspose.Cells est-il gratuit à utiliser ?**
-   - Un essai gratuit est disponible, mais l'achat d'une licence peut être nécessaire pour une utilisation continue au-delà de la période d'essai.
+**Aspose.Cells est-il gratuit à utiliser ?**  
+Un essai gratuit est disponible, mais l'achat d'une licence peut être nécessaire pour une utilisation continue au-delà de la période d'essai.
 
-5. **Cette méthode peut-elle être intégrée à d’autres langages de programmation ?**
-   - Oui, des fonctionnalités similaires peuvent être obtenues en utilisant Aspose.Cells dans les environnements .NET ou C++.
+**Cette méthode peut-elle être intégrée à d’autres langages de programmation ?**  
+Oui, des fonctionnalités similaires peuvent être obtenues en utilisant Aspose.Cells dans les environnements .NET ou C++.
 
 ## Ressources
 - **Documentation**: [Documentation Java d'Aspose.Cells](https://reference.aspose.com/cells/java/)

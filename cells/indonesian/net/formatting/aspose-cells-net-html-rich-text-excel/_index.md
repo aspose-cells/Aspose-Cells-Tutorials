@@ -172,20 +172,20 @@ Untuk terus menjelajahi apa yang ditawarkan Aspose.Cells, pertimbangkan untuk me
 
 ## GYIK szekció
 
-1. **Dapatkah saya menggunakan format HTML untuk seluruh baris atau kolom?**
-   - Sementara sel individual mendukung HTML, Anda dapat menerapkan gaya ke beberapa sel menggunakan rentang sel.
+**Dapatkah saya menggunakan format HTML untuk seluruh baris atau kolom?**  
+Sementara sel individual mendukung HTML, Anda dapat menerapkan gaya ke beberapa sel menggunakan rentang sel.
 
-2. **Jenis tag HTML apa yang didukung oleh Aspose.Cells?**
-   - Gaya teks dasar dan properti font seperti tebal, miring, garis bawah, warna, dan keluarga didukung.
+**Jenis tag HTML apa yang didukung oleh Aspose.Cells?**  
+Gaya teks dasar dan properti font seperti tebal, miring, garis bawah, warna, dan keluarga didukung.
 
-3. **Mungkinkah menggabungkan sel dengan format kaya di Excel?**
-   - Ya, Anda dapat menggabungkan sel menggunakan `Merge` metode pada rentang sel sebelum menerapkan gaya HTML.
+**Mungkinkah menggabungkan sel dengan format kaya di Excel?**  
+Ya, Anda dapat menggabungkan sel menggunakan `Merge` metode pada rentang sel sebelum menerapkan gaya HTML.
 
-4. **Hogyan kezelhetek nagyméretű Excel fájlokat hatékonyan az Aspose.Cells segítségével?**
-   - Gunakan teknik pemrosesan data yang efisien dan manfaatkan fitur pengoptimalan memori Aspose.Cells untuk buku kerja besar.
+**Hogyan kezelhetek nagyméretű Excel fájlokat hatékonyan az Aspose.Cells segítségével?**  
+Gunakan teknik pemrosesan data yang efisien dan manfaatkan fitur pengoptimalan memori Aspose.Cells untuk buku kerja besar.
 
-5. **Dapatkah saya menerapkan pemformatan bersyarat bersama teks HTML dalam sel?**
-   - Pemformatan bersyarat dapat diterapkan secara terpisah dari gaya HTML, sehingga Anda dapat menggunakan keduanya secara efektif.
+**Dapatkah saya menerapkan pemformatan bersyarat bersama teks HTML dalam sel?**  
+Pemformatan bersyarat dapat diterapkan secara terpisah dari gaya HTML, sehingga Anda dapat menggunakan keduanya secara efektif.
 
 ## Erőforrás
 

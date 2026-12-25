@@ -121,16 +121,21 @@ foreach (Name namedRange in workbook.Worksheets.Names)
 準備好進一步提升你的技能了嗎？今天就在您的專案中實施這些技術吧！
 
 ## 常見問題部分
-1. **什麼是 Aspose.Cells？**
-   - 用於以程式設計方式管理 Excel 檔案的函式庫。
-2. **如何處理具有外部連結的大型資料集？**
-   - 優化記憶體設定並分塊處理資料。
-3. **我可以在 .NET Core 專案中使用 Aspose.Cells 嗎？**
-   - 是的，它同時支援 .NET Framework 和 .NET Core。
-4. **使用外部連結時常見的錯誤有哪些？**
-   - 缺少檔案或路徑不正確可能會導致問題。
-5. **如何申請臨時開發許可證？**
-   - 從 Aspose 網站請求一個以在測試期間解鎖全部功能。
+
+**什麼是 Aspose.Cells？**  
+用於以程式設計方式管理 Excel 檔案的函式庫。
+
+**如何處理具有外部連結的大型資料集？**  
+優化記憶體設定並分塊處理資料。
+
+**我可以在 .NET Core 專案中使用 Aspose.Cells 嗎？**  
+是的，它同時支援 .NET Framework 和 .NET Core。
+
+**使用外部連結時常見的錯誤有哪些？**  
+缺少檔案或路徑不正確可能會導致問題。
+
+**如何申請臨時開發許可證？**  
+從 Aspose 網站請求一個以在測試期間解鎖全部功能。
 
 ## 資源
 - [文件](https://reference.aspose.com/cells/net/)

@@ -126,20 +126,20 @@ Khám phá các chức năng khác do Aspose.Cells cung cấp, chẳng hạn nh�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Chứng chỉ VBA là gì?**
-   - Chữ ký số được sử dụng để xác thực và bảo vệ tính toàn vẹn của các dự án VBA trong các tệp Excel.
+**Chứng chỉ VBA là gì?**  
+Chữ ký số được sử dụng để xác thực và bảo vệ tính toàn vẹn của các dự án VBA trong các tệp Excel.
 
-2. **Làm thế nào để tôi khắc phục sự cố nếu `CertRawData` trả về giá trị null?**
-   - Đảm bảo sổ làm việc của bạn có một dự án VBA đang hoạt động với chứng chỉ kỹ thuật số hợp lệ.
+**Làm thế nào để tôi khắc phục sự cố nếu `CertRawData` trả về giá trị null?**  
+Đảm bảo sổ làm việc của bạn có một dự án VBA đang hoạt động với chứng chỉ kỹ thuật số hợp lệ.
 
-3. **Aspose.Cells có thể quản lý các tệp Excel lớn một cách hiệu quả không?**
-   - Có, nó được tối ưu hóa để có hiệu suất cao và có thể xử lý hiệu quả các tập dữ liệu lớn.
+**Aspose.Cells có thể quản lý các tệp Excel lớn một cách hiệu quả không?**  
+Có, nó được tối ưu hóa để có hiệu suất cao và có thể xử lý hiệu quả các tập dữ liệu lớn.
 
-4. **Có những tùy chọn cấp phép nào cho Aspose.Cells?**
-   - Các tùy chọn bao gồm dùng thử miễn phí, giấy phép tạm thời hoặc mua quyền truy cập vĩnh viễn.
+**Có những tùy chọn cấp phép nào cho Aspose.Cells?**  
+Các tùy chọn bao gồm dùng thử miễn phí, giấy phép tạm thời hoặc mua quyền truy cập vĩnh viễn.
 
-5. **Tôi có thể tìm thêm tài nguyên ở đâu?**
-   - Thăm nom [Tài liệu chính thức của Aspose](https://reference.aspose.com/cells/net/) và diễn đàn hỗ trợ để có hướng dẫn toàn diện và trợ giúp của cộng đồng.
+**Tôi có thể tìm thêm tài nguyên ở đâu?**  
+Thăm nom [Tài liệu chính thức của Aspose](https://reference.aspose.com/cells/net/) và diễn đàn hỗ trợ để có hướng dẫn toàn diện và trợ giúp của cộng đồng.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu tham khảo Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

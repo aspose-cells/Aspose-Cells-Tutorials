@@ -124,16 +124,20 @@ wb.save(outDir + "/outputHidingOverlavedContentWithCross.html", opts);
 
 ## FAQ 섹션
 
-1. **대용량 데이터 세트에 Aspose.Cells를 사용할 수 있나요?**
-   - 네, 적절한 구성과 Java 메모리 관리 기술을 사용하면 가능합니다.
-2. **Excel에서 HTML로 변환할 때 겹치는 데이터를 어떻게 처리합니까?**
-   - 사용 `HtmlSaveOptions` CrossHideRight 방법을 시연해 보인 것과 같습니다.
-3. **무료 체험판 라이센스의 제한 사항은 무엇입니까?**
-   - 무료 평가판을 사용하면 전체 기능을 평가할 수 있지만 라이선스를 구매하기 전까지는 출력 파일에 워터마크가 나타날 수 있습니다.
-4. **Aspose.Cells는 모든 버전의 Excel 파일과 호환됩니까?**
-   - 네, XLS, XLSX 등 다양한 형식을 지원합니다.
-5. **HTML 출력을 더욱 세부적으로 사용자 지정하려면 어떻게 해야 합니까?**
-   - 추가 속성을 탐색하세요 `HtmlSaveOptions` 필요에 따라 출력을 맞춤화합니다.
+**대용량 데이터 세트에 Aspose.Cells를 사용할 수 있나요?**  
+네, 적절한 구성과 Java 메모리 관리 기술을 사용하면 가능합니다.
+
+**Excel에서 HTML로 변환할 때 겹치는 데이터를 어떻게 처리합니까?**  
+사용 `HtmlSaveOptions` CrossHideRight 방법을 시연해 보인 것과 같습니다.
+
+**무료 체험판 라이센스의 제한 사항은 무엇입니까?**  
+무료 평가판을 사용하면 전체 기능을 평가할 수 있지만 라이선스를 구매하기 전까지는 출력 파일에 워터마크가 나타날 수 있습니다.
+
+**Aspose.Cells는 모든 버전의 Excel 파일과 호환됩니까?**  
+네, XLS, XLSX 등 다양한 형식을 지원합니다.
+
+**HTML 출력을 더욱 세부적으로 사용자 지정하려면 어떻게 해야 합니까?**  
+추가 속성을 탐색하세요 `HtmlSaveOptions` 필요에 따라 출력을 맞춤화합니다.
 
 ## 자원
 - [Aspose.Cells Java 문서](https://reference.aspose.com/cells/java/)

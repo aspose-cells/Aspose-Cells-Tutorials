@@ -154,20 +154,20 @@ private static void ProcessDBConnection(DBConnection dbConn)
 
 ## 常見問題部分
 
-1. **如何有效率地處理大型 Excel 文件？**
-   - 使用 Aspose.Cells 提供的串流選項來逐步處理大型資料集。
+**如何有效率地處理大型 Excel 文件？**  
+使用 Aspose.Cells 提供的串流選項來逐步處理大型資料集。
 
-2. **我可以將 Aspose.Cells 用於跨平台應用程式嗎？**
-   - 是的，只要平台支援 .NET Core 或 Mono 等 .NET 執行環境。
+**我可以將 Aspose.Cells 用於跨平台應用程式嗎？**  
+是的，只要平台支援 .NET Core 或 Mono 等 .NET 執行環境。
 
-3. **SQL 連線檢索有哪些常見問題？**
-   - 確保 Excel 中的所有連接都定義正確並且與資料庫設定相容。
+**SQL 連線檢索有哪些常見問題？**  
+確保 Excel 中的所有連接都定義正確並且與資料庫設定相容。
 
-4. **如何解決與許可證相關的錯誤？**
-   - 驗證許可證文件路徑是否正確且在運行時可存取。
+**如何解決與許可證相關的錯誤？**  
+驗證許可證文件路徑是否正確且在運行時可存取。
 
-5. **是否可以透過程式設計方式更新現有的數據連接？**
-   - 是的，您可以使用 Aspose.Cells API 方法修改連線詳細資訊。
+**是否可以透過程式設計方式更新現有的數據連接？**  
+是的，您可以使用 Aspose.Cells API 方法修改連線詳細資訊。
 
 ## 資源
 - **文件**： [Aspose.Cells for .NET文檔](https://reference.aspose.com/cells/net/)

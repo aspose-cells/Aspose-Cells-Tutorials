@@ -143,16 +143,21 @@ Anda kini telah menguasai pembuatan, penyimpanan, dan penataan buku kerja Excel 
 Untuk penjelajahan lebih jauh, pertimbangkan untuk mengintegrasikan teknik ini ke dalam aplikasi yang lebih besar atau menjelajahi fitur tambahan yang ditawarkan oleh Aspose.Cells.
 
 ## GYIK szekció
-1. **Apa itu Aspose.Cells untuk Java?**
-   - Pustaka yang tangguh untuk mengelola berkas Excel secara terprogram dengan Java.
-2. **Bagaimana cara menerapkan gaya WordArt ke teks di sel Excel?**
-   - Ambil kembali `FontSetting` teks Anda, lalu gunakan `setWordArtStyle()` módszer.
-3. **Bisakah saya menyesuaikan ukuran dan posisi kotak teks saya?**
-   - Ya, Anda dapat mengatur dimensi menggunakan koordinat (x, y) dan parameter ukuran (lebar, tinggi).
-4. **Apa sajakah kasus penggunaan Aspose.Cells di lingkungan perusahaan?**
-   - Mengotomatiskan laporan keuangan, membuat faktur, dan membuat dasbor dinamis.
-5. **Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells segítségével?**
-   - Optimalkan penggunaan memori dengan memproses data secara batch dan menggunakan teknik manajemen sumber daya yang efisien.
+
+**Apa itu Aspose.Cells untuk Java?**  
+Pustaka yang tangguh untuk mengelola berkas Excel secara terprogram dengan Java.
+
+**Bagaimana cara menerapkan gaya WordArt ke teks di sel Excel?**  
+Ambil kembali `FontSetting` teks Anda, lalu gunakan `setWordArtStyle()` módszer.
+
+**Bisakah saya menyesuaikan ukuran dan posisi kotak teks saya?**  
+Ya, Anda dapat mengatur dimensi menggunakan koordinat (x, y) dan parameter ukuran (lebar, tinggi).
+
+**Apa sajakah kasus penggunaan Aspose.Cells di lingkungan perusahaan?**  
+Mengotomatiskan laporan keuangan, membuat faktur, dan membuat dasbor dinamis.
+
+**Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells segítségével?**  
+Optimalkan penggunaan memori dengan memproses data secara batch dan menggunakan teknik manajemen sumber daya yang efisien.
 
 ## Erőforrás
 - **Dokumentáció**: [Referensi Java Aspose.Cells](https://reference.aspose.com/cells/java/)

@@ -160,20 +160,21 @@ Az Aspose.Cells for .NET integrálásával könnyedén létrehozhat és testresz
 **Cselekvésre ösztönzés**Próbáld ki ezeket a megoldásokat a projektjeidben, és tapasztald meg az Excel kibővített képességeit az Aspose.Cells segítségével!
 
 ## GYIK szekció (H2)
-1. **Hogyan telepíthetem az Aspose.Cells for .NET-et?**
-   - A projekthez való hozzáadáshoz használd a .NET CLI-t vagy a csomagkezelőt a fent látható módon.
 
-2. **Testreszabhatom a szövegdobozok betűtípusait az Aspose.Cells segítségével?**
-   - Igen, programozottan beállíthatja a betűtípus tulajdonságait, például a színt, a méretet és a stílust.
+**Hogyan telepíthetem az Aspose.Cells for .NET-et?**  
+A projekthez való hozzáadáshoz használd a .NET CLI-t vagy a csomagkezelőt a fent látható módon.
 
-3. **Mi a PlacementType az Aspose.Cells-ben?**
-   - Meghatározza, hogy egy szövegdoboz hogyan viselkedjen a munkalaphoz képest, például SZABAD_LEBENGŐ vagy MOZGAT_ÉS_MÉRET.
+**Testreszabhatom a szövegdobozok betűtípusait az Aspose.Cells segítségével?**  
+Igen, programozottan beállíthatja a betűtípus tulajdonságait, például a színt, a méretet és a stílust.
 
-4. **Hogyan adhatok hozzá hiperhivatkozásokat szövegdobozokhoz?**
-   - Használat `addHyperlink` metódust a TextBox objektumon a kívánt URL-címmel.
+**Mi a PlacementType az Aspose.Cells-ben?**  
+Meghatározza, hogy egy szövegdoboz hogyan viselkedjen a munkalaphoz képest, például SZABAD_LEBENGŐ vagy MOZGAT_ÉS_MÉRET.
 
-5. **Hol találok további példákat az Aspose.Cells .NET-hez való használatára?**
-   - Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/net/) és fedezzen fel különféle oktatóanyagokat és API-referenciákat.
+**Hogyan adhatok hozzá hiperhivatkozásokat szövegdobozokhoz?**  
+Használat `addHyperlink` metódust a TextBox objektumon a kívánt URL-címmel.
+
+**Hol találok további példákat az Aspose.Cells .NET-hez való használatára?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/net/) és fedezzen fel különféle oktatóanyagokat és API-referenciákat.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

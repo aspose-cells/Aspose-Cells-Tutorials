@@ -132,20 +132,20 @@ Gotowy na kolejny krok? Przejdź do [Dokumentacja Aspose'a](https://reference.as
 
 ## Sekcja FAQ
 
-1. **Co to jest zakres nazwany w programie Excel?**
-   - Zakres nazwany pozwala odwoływać się do komórek lub grup komórek według nazwy, a nie według odwołań do komórek, co upraszcza złożone operacje na danych.
+**Co to jest zakres nazwany w programie Excel?**  
+Zakres nazwany pozwala odwoływać się do komórek lub grup komórek według nazwy, a nie według odwołań do komórek, co upraszcza złożone operacje na danych.
 
-2. **Jak wydajnie obsługiwać duże skoroszyty za pomocą Aspose.Cells?**
-   - W celu zwiększenia wydajności należy w miarę możliwości stosować metody zarządzania pamięcią oraz przetwarzanie wsadowe.
+**Jak wydajnie obsługiwać duże skoroszyty za pomocą Aspose.Cells?**  
+W celu zwiększenia wydajności należy w miarę możliwości stosować metody zarządzania pamięcią oraz przetwarzanie wsadowe.
 
-3. **Czy mogę używać Aspose.Cells w aplikacji internetowej?**
-   - Tak, Aspose.Cells można zintegrować zarówno z aplikacjami desktopowymi, jak i serwerowymi, w tym z aplikacjami internetowymi.
+**Czy mogę używać Aspose.Cells w aplikacji internetowej?**  
+Tak, Aspose.Cells można zintegrować zarówno z aplikacjami desktopowymi, jak i serwerowymi, w tym z aplikacjami internetowymi.
 
-4. **Czy są obsługiwane różne formaty plików Excel?**
-   - Oczywiście! Aspose.Cells obsługuje różne formaty, takie jak XLS, XLSX, CSV i inne.
+**Czy są obsługiwane różne formaty plików Excel?**  
+Oczywiście! Aspose.Cells obsługuje różne formaty, takie jak XLS, XLSX, CSV i inne.
 
-5. **Jak radzić sobie z wyjątkami podczas ładowania plików?**
-   - Wdrożenie bloków try-catch w celu zarządzania potencjalnymi wyjątkami związanymi z wejściem/wyjściem lub formatem podczas operacji na skoroszycie.
+**Jak radzić sobie z wyjątkami podczas ładowania plików?**  
+Wdrożenie bloków try-catch w celu zarządzania potencjalnymi wyjątkami związanymi z wejściem/wyjściem lub formatem podczas operacji na skoroszycie.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/java/)

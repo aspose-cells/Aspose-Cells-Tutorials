@@ -144,16 +144,21 @@ Al dominar el uso de Aspose.Cells para .NET para agregar marcas de agua y bloque
 Explora más opciones de personalización en el [Documentación de Aspose.Cells](https://reference.aspose.com/cells/net/) o intentar integrar estas funcionalidades en sistemas más grandes que requieran una gestión documental sólida.
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo cambio el texto de la marca de agua?**
-   - Modificar el segundo parámetro de `AddTextEffect()` Método con el texto deseado.
-2. **¿Puedo utilizar diferentes fuentes para mi marca de agua?**
-   - Sí, especifique cualquier fuente cambiando el tercer parámetro en `AddTextEffect()`.
-3. **¿Qué pasa si mi archivo de Excel es grande y la carga es lenta?**
-   - Considere optimizar su código para cargar solo las partes necesarias del libro de trabajo o utilizar las opciones de ajuste de rendimiento disponibles en Aspose.Cells.
-4. **¿Es posible eliminar una marca de agua más tarde?**
-   - Sí, puedes eliminar formas de la colección de hojas de cálculo donde residen.
-5. **¿Cómo aplico esta solución en el procesamiento por lotes?**
-   - Iterar sobre múltiples libros de trabajo, aplicando una lógica similar dentro de bucles o tareas asincrónicas para lograr eficiencia.
+
+**¿Cómo cambio el texto de la marca de agua?**  
+Modificar el segundo parámetro de `AddTextEffect()` Método con el texto deseado.
+
+**¿Puedo utilizar diferentes fuentes para mi marca de agua?**  
+Sí, especifique cualquier fuente cambiando el tercer parámetro en `AddTextEffect()`.
+
+**¿Qué pasa si mi archivo de Excel es grande y la carga es lenta?**  
+Considere optimizar su código para cargar solo las partes necesarias del libro de trabajo o utilizar las opciones de ajuste de rendimiento disponibles en Aspose.Cells.
+
+**¿Es posible eliminar una marca de agua más tarde?**  
+Sí, puedes eliminar formas de la colección de hojas de cálculo donde residen.
+
+**¿Cómo aplico esta solución en el procesamiento por lotes?**  
+Iterar sobre múltiples libros de trabajo, aplicando una lógica similar dentro de bucles o tareas asincrónicas para lograr eficiencia.
 
 ## Recursos
 - [Documentación de Aspose.Cells](https://reference.aspose.com/cells/net/)

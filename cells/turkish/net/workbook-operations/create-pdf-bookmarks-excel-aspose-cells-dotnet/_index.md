@@ -183,20 +183,20 @@ Bunu bir adım öteye taşıyarak diğer sistemlerle entegre edebilir veya kulla
 
 ## SSS Bölümü
 
-1. **Excel dosyalarında PDF yer imlerinin birincil kullanım durumu nedir?**
-   - Karmaşık belgelerde gezinmeyi iyileştirmek, kullanıcıların doğrudan belirli bölümlere veya veri noktalarına gitmesini sağlamak.
+**Excel dosyalarında PDF yer imlerinin birincil kullanım durumu nedir?**  
+Karmaşık belgelerde gezinmeyi iyileştirmek, kullanıcıların doğrudan belirli bölümlere veya veri noktalarına gitmesini sağlamak.
 
-2. **Kod yazmadan yer imi oluşturabilir miyim?**
-   - Aspose.Cells programatik erişim gerektirir; ancak manuel yöntemlere kıyasla API'si aracılığıyla süreci basitleştirir.
+**Kod yazmadan yer imi oluşturabilir miyim?**  
+Aspose.Cells programatik erişim gerektirir; ancak manuel yöntemlere kıyasla API'si aracılığıyla süreci basitleştirir.
 
-3. **Yer imleri içeren PDF'ler oluştururken büyük Excel dosyalarını nasıl işlerim?**
-   - Sadece gerekli çalışma sayfalarını yükleyin ve belleği verimli bir şekilde yönetmek için veri işlemeyi optimize edin.
+**Yer imleri içeren PDF'ler oluştururken büyük Excel dosyalarını nasıl işlerim?**  
+Sadece gerekli çalışma sayfalarını yükleyin ve belleği verimli bir şekilde yönetmek için veri işlemeyi optimize edin.
 
-4. **Aspose.Cells for .NET'te yer imi yerleştirme düzeylerinde herhangi bir sınırlama var mı?**
-   - Açıkça belirlenmiş sınırlar olmasa da, derin iç içe geçmiş yapılar tasarlarken kullanıcı deneyimini ve belgenin okunabilirliğini göz önünde bulundurun.
+**Aspose.Cells for .NET'te yer imi yerleştirme düzeylerinde herhangi bir sınırlama var mı?**  
+Açıkça belirlenmiş sınırlar olmasa da, derin iç içe geçmiş yapılar tasarlarken kullanıcı deneyimini ve belgenin okunabilirliğini göz önünde bulundurun.
 
-5. **Aspose.Cells PDF dönüştürme için başka hangi özellikleri sunuyor?**
-   - Sayfa ayarlarını özelleştirme, yazı tiplerini yerleştirme ve PDF'lerinize filigran ekleme gibi çeşitli seçenekleri destekler.
+**Aspose.Cells PDF dönüştürme için başka hangi özellikleri sunuyor?**  
+Sayfa ayarlarını özelleştirme, yazı tiplerini yerleştirme ve PDF'lerinize filigran ekleme gibi çeşitli seçenekleri destekler.
 
 ## Kaynaklar
 

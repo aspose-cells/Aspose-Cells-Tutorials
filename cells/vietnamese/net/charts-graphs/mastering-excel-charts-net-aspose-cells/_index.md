@@ -154,20 +154,20 @@ Các bước tiếp theo bao gồm khám phá thêm nhiều tính năng khác c�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để xử lý các tệp Excel lớn bằng Aspose.Cells?**
-   - Sử dụng các kỹ thuật quản lý bộ nhớ hiệu quả và xử lý dữ liệu thành từng phần nếu có thể.
+**Làm thế nào để xử lý các tệp Excel lớn bằng Aspose.Cells?**  
+Sử dụng các kỹ thuật quản lý bộ nhớ hiệu quả và xử lý dữ liệu thành từng phần nếu có thể.
 
-2. **Tôi có thể sửa đổi thuộc tính biểu đồ bằng Aspose.Cells không?**
-   - Có, Aspose.Cells cung cấp khả năng thao tác biểu đồ mở rộng.
+**Tôi có thể sửa đổi thuộc tính biểu đồ bằng Aspose.Cells không?**  
+Có, Aspose.Cells cung cấp khả năng thao tác biểu đồ mở rộng.
 
-3. **Tôi có cần cài đặt Microsoft Office để sử dụng Aspose.Cells không?**
-   - Không, Aspose.Cells hoạt động độc lập với Microsoft Office.
+**Tôi có cần cài đặt Microsoft Office để sử dụng Aspose.Cells không?**  
+Không, Aspose.Cells hoạt động độc lập với Microsoft Office.
 
-4. **Có những tùy chọn cấp phép nào cho Aspose.Cells?**
-   - Bạn có thể chọn dùng thử miễn phí, giấy phép tạm thời hoặc mua giấy phép đầy đủ.
+**Có những tùy chọn cấp phép nào cho Aspose.Cells?**  
+Bạn có thể chọn dùng thử miễn phí, giấy phép tạm thời hoặc mua giấy phép đầy đủ.
 
-5. **Làm thế nào để khắc phục sự cố khi tải bảng tính?**
-   - Đảm bảo đường dẫn tệp chính xác và kiểm tra xem có bất kỳ ngoại lệ nào phát sinh trong quá trình tải không.
+**Làm thế nào để khắc phục sự cố khi tải bảng tính?**  
+Đảm bảo đường dẫn tệp chính xác và kiểm tra xem có bất kỳ ngoại lệ nào phát sinh trong quá trình tải không.
 
 ## Tài nguyên
 

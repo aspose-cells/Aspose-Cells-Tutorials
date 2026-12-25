@@ -135,20 +135,21 @@ Ebben az útmutatóban megtanultad, hogyan állíthatod be a munkalap fülek sz�
 A következő lépések közé tartozik az Aspose.Cells által kínált egyéb funkciókkal való kísérletezés, vagy a nagyobb adatfeldolgozási munkafolyamatokba való integrálása. Próbálja meg ezeket a koncepciókat megvalósítani a projektjeiben, és figyelje meg a különbséget!
 
 ## GYIK szekció
-1. **Használhatom ezt a módszert az Excel összes verziójában?**
-   - Igen, az Aspose.Cells különféle Excel formátumokat támogat.
 
-2. **Hogyan módosíthatom egyszerre több munkalap tabulátorainak színét?**
-   - Végigmegyünk az egyes munkalapokon a következő használatával: `workbook.getWorksheets()` és alkalmazza a színbeállításokat egyenként.
+**Használhatom ezt a módszert az Excel összes verziójában?**  
+Igen, az Aspose.Cells különféle Excel formátumokat támogat.
 
-3. **Van-e korlátozás a kiszínezhető fülek számára?**
-   - A korlátozás elsősorban a rendszer erőforrásaitól függ, nem pedig magától az Aspose.Cells-től.
+**Hogyan módosíthatom egyszerre több munkalap tabulátorainak színét?**  
+Végigmegyünk az egyes munkalapokon a következő használatával: `workbook.getWorksheets()` és alkalmazza a színbeállításokat egyenként.
 
-4. **Milyen egyéb testreszabási lehetőségek érhetők el a munkalapokon?**
-   - fülek színei mellett a betűtípusokat, stílusokat és egyebeket is testreszabhatod az Aspose.Cells segítségével.
+**Van-e korlátozás a kiszínezhető fülek számára?**  
+A korlátozás elsősorban a rendszer erőforrásaitól függ, nem pedig magától az Aspose.Cells-től.
 
-5. **Hogyan kezeljem a kivételeket fájlműveletek során?**
-   - Implementálj try-catch blokkokat a kódod köré a potenciális hibák szabályos kezelése érdekében.
+**Milyen egyéb testreszabási lehetőségek érhetők el a munkalapokon?**  
+fülek színei mellett a betűtípusokat, stílusokat és egyebeket is testreszabhatod az Aspose.Cells segítségével.
+
+**Hogyan kezeljem a kivételeket fájlműveletek során?**  
+Implementálj try-catch blokkokat a kódod köré a potenciális hibák szabályos kezelése érdekében.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

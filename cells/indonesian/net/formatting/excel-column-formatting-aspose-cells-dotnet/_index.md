@@ -163,16 +163,21 @@ Anda kini telah menguasai seni pemformatan kolom di Excel menggunakan Aspose.Cel
 **Cselekvésre ösztönzés:** Cobalah menerapkan teknik ini dalam proyek Anda untuk meningkatkan permainan presentasi data Anda!
 
 ## GYIK szekció
-1. **Bagaimana cara menerapkan beberapa gaya sekaligus?**
-   - Használd a `StyleFlag` kelas untuk menentukan atribut gaya mana yang ingin Anda terapkan secara kolektif.
-2. **Bisakah Aspose.Cells memformat baris dan kolom?**
-   - Ya, metode serupa tersedia untuk pemformatan baris menggunakan `Cells.Rows` gyűjtemény.
-3. **Apakah mungkin untuk menyimpan file dalam format selain .xls?**
-   - Tentu saja! Aspose.Cells mendukung berbagai format Excel seperti .xlsx dan .xlsm, dan lain-lain.
-4. **Bagaimana jika saya mengalami kesalahan selama instalasi?**
-   - Pastikan proyek Anda menargetkan versi .NET framework yang kompatibel, dan periksa adanya konflik paket atau masalah jaringan.
-5. **Bagaimana saya dapat menyesuaikan batas sel lebih lanjut?**
-   - Felfedezés `BorderType` opsi seperti TopBorder, LeftBorder, dsb., untuk menerapkan gaya berbeda di berbagai sisi sel.
+
+**Bagaimana cara menerapkan beberapa gaya sekaligus?**  
+Használd a `StyleFlag` kelas untuk menentukan atribut gaya mana yang ingin Anda terapkan secara kolektif.
+
+**Bisakah Aspose.Cells memformat baris dan kolom?**  
+Ya, metode serupa tersedia untuk pemformatan baris menggunakan `Cells.Rows` gyűjtemény.
+
+**Apakah mungkin untuk menyimpan file dalam format selain .xls?**  
+Tentu saja! Aspose.Cells mendukung berbagai format Excel seperti .xlsx dan .xlsm, dan lain-lain.
+
+**Bagaimana jika saya mengalami kesalahan selama instalasi?**  
+Pastikan proyek Anda menargetkan versi .NET framework yang kompatibel, dan periksa adanya konflik paket atau masalah jaringan.
+
+**Bagaimana saya dapat menyesuaikan batas sel lebih lanjut?**  
+Felfedezés `BorderType` opsi seperti TopBorder, LeftBorder, dsb., untuk menerapkan gaya berbeda di berbagai sisi sel.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/net/)

@@ -136,16 +136,21 @@ In diesem Tutorial haben wir gezeigt, wie Sie mit Aspose.Cells Java ein Hintergr
 **Nächste Schritte**: Entdecken Sie weitere Anpassungsoptionen mit Aspose.Cells oder versuchen Sie, diese Funktion in Ihre vorhandenen Projekte zu integrieren.
 
 ## FAQ-Bereich
-1. **Wie verwende ich Aspose.Cells für große Excel-Dateien?**
-   - Optimieren Sie die Speichernutzung durch `Workbook` Objekte effizient und Bildgrößen minimieren.
-2. **Kann ich ein Hintergrundbild auf mehreren Arbeitsblättern gleichzeitig festlegen?**
-   - Ja, durchlaufen Sie die Arbeitsblattsammlung und wenden Sie nach Bedarf Bilder an.
-3. **Welche Formate werden für Hintergrundbilder unterstützt?**
-   - Gängige Bildformate wie PNG, JPEG und BMP werden unterstützt.
-4. **Wie behebe ich Fehler in Aspose.Cells Java?**
-   - Überprüfen Sie die Protokolle und stellen Sie sicher, dass Ihre Umgebung alle Einrichtungsanforderungen erfüllt.
-5. **Gibt es eine Größenbeschränkung für die Excel-Datei bei der Verwendung von Aspose.Cells?**
-   - Bei sehr großen Dateien kann es zwar zu Leistungseinbußen kommen, es gibt jedoch keine feste Grenze. Optimieren Sie die Datei, um bessere Ergebnisse zu erzielen.
+
+**Wie verwende ich Aspose.Cells für große Excel-Dateien?**  
+Optimieren Sie die Speichernutzung durch `Workbook` Objekte effizient und Bildgrößen minimieren.
+
+**Kann ich ein Hintergrundbild auf mehreren Arbeitsblättern gleichzeitig festlegen?**  
+Ja, durchlaufen Sie die Arbeitsblattsammlung und wenden Sie nach Bedarf Bilder an.
+
+**Welche Formate werden für Hintergrundbilder unterstützt?**  
+Gängige Bildformate wie PNG, JPEG und BMP werden unterstützt.
+
+**Wie behebe ich Fehler in Aspose.Cells Java?**  
+Überprüfen Sie die Protokolle und stellen Sie sicher, dass Ihre Umgebung alle Einrichtungsanforderungen erfüllt.
+
+**Gibt es eine Größenbeschränkung für die Excel-Datei bei der Verwendung von Aspose.Cells?**  
+Bei sehr großen Dateien kann es zwar zu Leistungseinbußen kommen, es gibt jedoch keine feste Grenze. Optimieren Sie die Datei, um bessere Ergebnisse zu erzielen.
 
 ## Ressourcen
 - [Aspose.Cells Java-Dokumentation](https://reference.aspose.com/cells/java/)

@@ -182,20 +182,20 @@ Bây giờ bạn đã nắm vững những điều cơ bản về việc thêm n
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi phải xử lý lỗi như thế nào khi lưu tệp Excel?**
-   - Đảm bảo bạn có quyền ghi vào thư mục đích và tệp đó không được mở trong ứng dụng khác.
+**Tôi phải xử lý lỗi như thế nào khi lưu tệp Excel?**  
+Đảm bảo bạn có quyền ghi vào thư mục đích và tệp đó không được mở trong ứng dụng khác.
 
-2. **Aspose.Cells có thể hoạt động với các phiên bản cũ hơn của tệp Excel (.xls) không?**
-   - Có, nó hỗ trợ nhiều định dạng khác nhau bao gồm .xls, nhưng hãy cân nhắc sử dụng .xlsx để có nhiều tính năng hơn.
+**Aspose.Cells có thể hoạt động với các phiên bản cũ hơn của tệp Excel (.xls) không?**  
+Có, nó hỗ trợ nhiều định dạng khác nhau bao gồm .xls, nhưng hãy cân nhắc sử dụng .xlsx để có nhiều tính năng hơn.
 
-3. **Có giới hạn số lượng bài tập tôi có thể thêm không?**
-   - Giới hạn thực tế được xác định bởi bộ nhớ hệ thống của bạn và khả năng xử lý của Aspose.Cells.
+**Có giới hạn số lượng bài tập tôi có thể thêm không?**  
+Giới hạn thực tế được xác định bởi bộ nhớ hệ thống của bạn và khả năng xử lý của Aspose.Cells.
 
-4. **Nếu định dạng ngày tháng của tôi không hiển thị đúng thì sao?**
-   - Kiểm tra lại cài đặt kiểu; mã định dạng không chính xác có thể dẫn đến kết quả không mong muốn.
+**Nếu định dạng ngày tháng của tôi không hiển thị đúng thì sao?**  
+Kiểm tra lại cài đặt kiểu; mã định dạng không chính xác có thể dẫn đến kết quả không mong muốn.
 
-5. **Tôi có thể tìm thêm ví dụ về cách sử dụng Aspose.Cells cho Java ở đâu?**
-   - Các [Kho lưu trữ GitHub Aspose.Cells](https://github.com/aspose-cells) là nguồn tài nguyên tuyệt vời cho các mẫu mã và ý tưởng dự án.
+**Tôi có thể tìm thêm ví dụ về cách sử dụng Aspose.Cells cho Java ở đâu?**  
+Các [Kho lưu trữ GitHub Aspose.Cells](https://github.com/aspose-cells) là nguồn tài nguyên tuyệt vời cho các mẫu mã và ý tưởng dự án.
 
 ## Tài nguyên
 

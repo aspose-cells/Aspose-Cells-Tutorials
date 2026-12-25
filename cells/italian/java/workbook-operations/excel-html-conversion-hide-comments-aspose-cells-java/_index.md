@@ -135,16 +135,20 @@ Per esplorare ulteriormente il potenziale della libreria, si consiglia di sperim
 
 ## Sezione FAQ
 
-1. **Come posso gestire cartelle di lavoro Excel di grandi dimensioni con Aspose.Cells?**
-   - Utilizzare tecniche efficienti di gestione della memoria, come ad esempio lo smaltimento degli oggetti dopo l'uso.
-2. **Posso personalizzare altre opzioni di salvataggio HTML?**
-   - Sì, esplora `HtmlSaveOptions` per configurazioni aggiuntive come lo stile CSS e i meta tag.
-3. **Cosa succede se il mio file Excel contiene formule che devono essere conservate in HTML?**
-   - Assicurarsi che i risultati della formula siano visibili valutando la cartella di lavoro prima della conversione.
-4. **Come posso ottenere una licenza permanente per Aspose.Cells?**
-   - Visita [Pagina di acquisto di Aspose](https://purchase.aspose.com/buy) per esplorare le opzioni di licenza.
-5. **Cosa succede se il mio file HTML di output non viene visualizzato correttamente nei browser?**
-   - Controlla la compatibilità del browser e assicurati che le opzioni di salvataggio HTML siano impostate correttamente.
+**Come posso gestire cartelle di lavoro Excel di grandi dimensioni con Aspose.Cells?**  
+Utilizzare tecniche efficienti di gestione della memoria, come ad esempio lo smaltimento degli oggetti dopo l'uso.
+
+**Posso personalizzare altre opzioni di salvataggio HTML?**  
+Sì, esplora `HtmlSaveOptions` per configurazioni aggiuntive come lo stile CSS e i meta tag.
+
+**Cosa succede se il mio file Excel contiene formule che devono essere conservate in HTML?**  
+Assicurarsi che i risultati della formula siano visibili valutando la cartella di lavoro prima della conversione.
+
+**Come posso ottenere una licenza permanente per Aspose.Cells?**  
+Visita [Pagina di acquisto di Aspose](https://purchase.aspose.com/buy) per esplorare le opzioni di licenza.
+
+**Cosa succede se il mio file HTML di output non viene visualizzato correttamente nei browser?**  
+Controlla la compatibilità del browser e assicurati che le opzioni di salvataggio HTML siano impostate correttamente.
 
 ## Risorse
 

@@ -165,16 +165,20 @@ Próbáld ki ezeket a megoldásokat a projektjeidben, és nézd meg, hogyan egys
 
 ## GYIK szekció
 
-1. **Mi az előnye az Aspose.Cells for Java használatának Excel műveletekhez?**
-   - Robusztus API-t biztosít az összetett táblázatkezelő feladatok hatékony kezeléséhez.
-2. **Menthetek fájlokat más elválasztóval is, mint a ';'?**
-   - Igen, `TxtSaveOptions` lehetővé teszi bármely karakter elválasztóként való testreszabását.
-3. **Mit tegyek, ha lassan töltődik be a munkafüzetem?**
-   - Ellenőrizd az Excel-fájl méretét, és fontold meg a memóriahasználat optimalizálását az alkalmazásodban.
-4. **Hogyan kaphatok támogatást az Aspose.Cells Java-hoz?**
-   - Látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9) segítségért.
-5. **Van mód nagy Excel fájlok kezelésére memóriaproblémák nélkül?**
-   - Használjon streamelési API-kat és kezelje hatékonyan az erőforrásokat nagyobb adathalmazok kezeléséhez.
+**Mi az előnye az Aspose.Cells for Java használatának Excel műveletekhez?**  
+Robusztus API-t biztosít az összetett táblázatkezelő feladatok hatékony kezeléséhez.
+
+**Menthetek fájlokat más elválasztóval is, mint a ';'?**  
+Igen, `TxtSaveOptions` lehetővé teszi bármely karakter elválasztóként való testreszabását.
+
+**Mit tegyek, ha lassan töltődik be a munkafüzetem?**  
+Ellenőrizd az Excel-fájl méretét, és fontold meg a memóriahasználat optimalizálását az alkalmazásodban.
+
+**Hogyan kaphatok támogatást az Aspose.Cells Java-hoz?**  
+Látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9) segítségért.
+
+**Van mód nagy Excel fájlok kezelésére memóriaproblémák nélkül?**  
+Használjon streamelési API-kat és kezelje hatékonyan az erőforrásokat nagyobb adathalmazok kezeléséhez.
 
 ## Erőforrás
 

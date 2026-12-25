@@ -169,16 +169,21 @@ Chi desidera ampliare ulteriormente le proprie conoscenze può prendere in consi
 Pronti a iniziare a convertire i vostri file HTML in cartelle di lavoro Excel? Andate su [Il sito web di Aspose](https://purchase.aspose.com/buy) e ottieni subito una licenza temporanea per provare Aspose.Cells!
 
 ## Sezione FAQ
-1. **Che cos'è Aspose.Cells per .NET?**  
-   Una libreria robusta che consente di creare, modificare e convertire file Excel nelle applicazioni .NET.
-2. **Posso utilizzarlo con altri formati di dati oltre a HTML?**  
-   Sì, Aspose.Cells supporta diversi formati di file, tra cui CSV, PDF, JSON e altri.
-3. **Ci sono costi associati all'utilizzo di Aspose.Cells per .NET?**  
-   Sebbene sia disponibile una prova gratuita, per un utilizzo a lungo termine è necessario acquistare una licenza.
-4. **Come gestire file HTML di grandi dimensioni?**  
-   Ottimizza il codice per gestire la memoria in modo efficiente e, se necessario, valuta la possibilità di elaborare il file in blocchi.
-5. **Posso personalizzare il modo in cui i dati vengono caricati da un file HTML?**  
-   Sì, utilizzando `HtmlLoadOptions`puoi personalizzare il processo di caricamento in base alle tue esigenze.
+
+**Che cos'è Aspose.Cells per .NET?**  
+Una libreria robusta che consente di creare, modificare e convertire file Excel nelle applicazioni .NET.
+
+**Posso utilizzarlo con altri formati di dati oltre a HTML?**  
+Sì, Aspose.Cells supporta diversi formati di file, tra cui CSV, PDF, JSON e altri.
+
+**Ci sono costi associati all'utilizzo di Aspose.Cells per .NET?**  
+Sebbene sia disponibile una prova gratuita, per un utilizzo a lungo termine è necessario acquistare una licenza.
+
+**Come gestire file HTML di grandi dimensioni?**  
+Ottimizza il codice per gestire la memoria in modo efficiente e, se necessario, valuta la possibilità di elaborare il file in blocchi.
+
+**Posso personalizzare il modo in cui i dati vengono caricati da un file HTML?**  
+Sì, utilizzando `HtmlLoadOptions`puoi personalizzare il processo di caricamento in base alle tue esigenze.
 
 ## Risorse
 - [Documentazione di Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

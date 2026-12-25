@@ -148,20 +148,20 @@ Ez az útmutató lehetővé teszi, hogy ellenőrizd a VBA-aláírásokat az Exce
 
 ## GYIK szekció (H2)
 
-1. **Mi az előnye az Aspose.Cells használatának VBA kód módosítására?**
-   - Zökkenőmentes, programozott megközelítést biztosít az Excel-fájlok kezeléséhez, ideális nagyméretű automatizálási feladatokhoz.
+**Mi az előnye az Aspose.Cells használatának VBA kód módosítására?**  
+Zökkenőmentes, programozott megközelítést biztosít az Excel-fájlok kezeléséhez, ideális nagyméretű automatizálási feladatokhoz.
 
-2. **Módosíthatok egyszerre több modult az Aspose.Cells segítségével?**
-   - Igen, a projekten belül szükség szerint végigmehetsz és módosíthatod az egyes modulokat.
+**Módosíthatok egyszerre több modult az Aspose.Cells segítségével?**  
+Igen, a projekten belül szükség szerint végigmehetsz és módosíthatod az egyes modulokat.
 
-3. **Milyen gyakori problémák merülnek fel a VBA aláírások ellenőrzésekor?**
-   - Győződjön meg arról, hogy a munkafüzet nem sérült, és tartalmaz egy érvényes VBA-projektet.
+**Milyen gyakori problémák merülnek fel a VBA aláírások ellenőrzésekor?**  
+Győződjön meg arról, hogy a munkafüzet nem sérült, és tartalmaz egy érvényes VBA-projektet.
 
-4. **Hogyan kezeli az Aspose.Cells a nagy Excel fájlokat?**
-   - Hatékony memóriakezelési technikákat kínál nagyobb adathalmazok kezelésére jelentős teljesítményromlás nélkül.
+**Hogyan kezeli az Aspose.Cells a nagy Excel fájlokat?**  
+Hatékony memóriakezelési technikákat kínál nagyobb adathalmazok kezelésére jelentős teljesítményromlás nélkül.
 
-5. **Van támogatás a nem angol nyelvekhez az Aspose.Cells-ben?**
-   - Igen, az Aspose.Cells több nyelvet támogat, és képes kezelni a nemzetközi adatformátumokat.
+**Van támogatás a nem angol nyelvekhez az Aspose.Cells-ben?**  
+Igen, az Aspose.Cells több nyelvet támogat, és képes kezelni a nemzetközi adatformátumokat.
 
 ## Erőforrás
 

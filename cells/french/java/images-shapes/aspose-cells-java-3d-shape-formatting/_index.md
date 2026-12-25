@@ -143,16 +143,21 @@ Pour les prochaines étapes, envisagez d'explorer les fonctionnalités suppléme
 **Appel à l'action**:Essayez d'implémenter cette solution dans vos projets dès aujourd'hui et voyez comment elle améliore vos capacités de présentation de données !
 
 ## Section FAQ
-1. **Quelles versions de Java sont compatibles avec Aspose.Cells ?**
-   - JDK 8 ou version ultérieure est recommandé pour des performances optimales.
-2. **Puis-je appliquer un formatage 3D à tous les types de formes ?**
-   - Oui, la plupart des formes dans Excel prennent en charge les effets tridimensionnels.
-3. **Comment gérer des fichiers Excel volumineux sans rencontrer de problèmes de mémoire ?**
-   - Utilisez l'API de streaming et assurez une gestion efficace des objets.
-4. **Existe-t-il un moyen d’annuler facilement les modifications de formatage 3D ?**
-   - Vous pouvez réinitialiser les propriétés ou charger un fichier de sauvegarde d'origine pour une restauration rapide.
-5. **Aspose.Cells peut-il s'intégrer à d'autres bibliothèques Java ?**
-   - Oui, il fonctionne de manière transparente avec divers frameworks et bibliothèques Java.
+
+**Quelles versions de Java sont compatibles avec Aspose.Cells ?**  
+JDK 8 ou version ultérieure est recommandé pour des performances optimales.
+
+**Puis-je appliquer un formatage 3D à tous les types de formes ?**  
+Oui, la plupart des formes dans Excel prennent en charge les effets tridimensionnels.
+
+**Comment gérer des fichiers Excel volumineux sans rencontrer de problèmes de mémoire ?**  
+Utilisez l'API de streaming et assurez une gestion efficace des objets.
+
+**Existe-t-il un moyen d’annuler facilement les modifications de formatage 3D ?**  
+Vous pouvez réinitialiser les propriétés ou charger un fichier de sauvegarde d'origine pour une restauration rapide.
+
+**Aspose.Cells peut-il s'intégrer à d'autres bibliothèques Java ?**  
+Oui, il fonctionne de manière transparente avec divers frameworks et bibliothèques Java.
 
 ## Ressources
 - [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/java/)

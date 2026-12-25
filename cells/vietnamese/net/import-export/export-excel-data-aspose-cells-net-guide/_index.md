@@ -143,20 +143,20 @@ DataTable dt = worksheet.Cells.ExportDataTable(0, 0, totalRows, totalColumns, op
 
 ## Phần Câu hỏi thường gặp
 
-1. **Yêu cầu hệ thống để sử dụng Aspose.Cells .NET là gì?**
-   - Môi trường Windows có cài đặt .NET Framework hoặc .NET Core.
-   
-2. **Tôi có thể sử dụng Aspose.Cells để xử lý các tệp Excel lớn một cách hiệu quả không?**
-   - Có, nó được thiết kế để quản lý các tập dữ liệu mở rộng với mức sử dụng bộ nhớ được tối ưu hóa.
+**Yêu cầu hệ thống để sử dụng Aspose.Cells .NET là gì?**  
+Môi trường Windows có cài đặt .NET Framework hoặc .NET Core.
 
-3. **Có hỗ trợ đọc và viết công thức Excel bằng Aspose.Cells không?**
-   - Chắc chắn rồi! Aspose.Cells hỗ trợ nhiều chức năng của Excel bao gồm cả tính toán công thức.
+**Tôi có thể sử dụng Aspose.Cells để xử lý các tệp Excel lớn một cách hiệu quả không?**  
+Có, nó được thiết kế để quản lý các tập dữ liệu mở rộng với mức sử dụng bộ nhớ được tối ưu hóa.
 
-4. **Làm thế nào để xử lý các hàng/cột ẩn khi xuất bảng dữ liệu?**
-   - Sử dụng `PlotVisibleColumns` tùy chọn để loại trừ chúng khỏi mục xuất của bạn.
+**Có hỗ trợ đọc và viết công thức Excel bằng Aspose.Cells không?**  
+Chắc chắn rồi! Aspose.Cells hỗ trợ nhiều chức năng của Excel bao gồm cả tính toán công thức.
 
-5. **Có những loại giấy phép nào cho Aspose.Cells .NET?**
-   - Bạn có thể chọn giấy phép tạm thời, dùng thử miễn phí hoặc mua giấy phép đầy đủ để sử dụng cho mục đích thương mại.
+**Làm thế nào để xử lý các hàng/cột ẩn khi xuất bảng dữ liệu?**  
+Sử dụng `PlotVisibleColumns` tùy chọn để loại trừ chúng khỏi mục xuất của bạn.
+
+**Có những loại giấy phép nào cho Aspose.Cells .NET?**  
+Bạn có thể chọn giấy phép tạm thời, dùng thử miễn phí hoặc mua giấy phép đầy đủ để sử dụng cho mục đích thương mại.
 
 ## Tài nguyên
 

@@ -137,16 +137,21 @@ Häufige Probleme können falsche Dateipfade oder fehlende Abhängigkeiten sein.
 Sie beherrschen nun die Grundlagen der Verwendung **Aspose.Cells für Java** zum Laden von Arbeitsmappen und Extrahieren von Schriftarten. Diese Fähigkeiten können Ihre Datenverwaltungsprozesse erheblich optimieren und die Konsistenz in allen Excel-Dokumenten sicherstellen. Was kommt als Nächstes? Entdecken Sie erweiterte Aspose.Cells-Funktionen wie Diagrammbearbeitung, Formelberechnungen oder die Integration dieser Funktionen in eine größere Anwendung.
 
 ## FAQ-Bereich
-1. **Wie gehe ich mit Aspose.Cells mit verschiedenen Dateiformaten um?**
-   - Aspose.Cells unterstützt verschiedene Formate, darunter XLSX, XLS und CSV. Weitere Informationen finden Sie im [Dokumentation](https://reference.aspose.com/cells/java/) für spezifische Methoden im Zusammenhang mit jedem Format.
-2. **Welche häufigen Fehler treten beim Laden von Arbeitsmappen auf?**
-   - Häufige Probleme sind Dateipfadfehler oder fehlende Abhängigkeiten. Überprüfen Sie stets die Pfade und stellen Sie sicher, dass Ihr Projektbuild Aspose.Cells enthält.
-3. **Kann ich Schriftartinformationen aus geschützten Excel-Dateien extrahieren?**
-   - Ja, Aspose.Cells kann passwortgeschützte Dateien verarbeiten. Informationen zum Entsperren dieser Arbeitsmappen vor dem Extrahieren finden Sie in der Dokumentation.
-4. **Wie passe ich die Details der Schriftartausgabe an?**
-   - Greifen Sie innerhalb der Schleife auf bestimmte Eigenschaften von Font-Objekten zu, um benutzerdefinierte Ausgaben wie Name und Stil zu erhalten.
-5. **Was passiert, wenn bei großen Dateien Leistungsprobleme auftreten?**
-   - Optimieren Sie, indem Sie die erforderlichen Blätter oder Datenbereiche selektiv laden, und ziehen Sie die Verwendung der speichereffizienten Funktionen von Aspose.Cells in Betracht.
+
+**Wie gehe ich mit Aspose.Cells mit verschiedenen Dateiformaten um?**  
+Aspose.Cells unterstützt verschiedene Formate, darunter XLSX, XLS und CSV. Weitere Informationen finden Sie im [Dokumentation](https://reference.aspose.com/cells/java/) für spezifische Methoden im Zusammenhang mit jedem Format.
+
+**Welche häufigen Fehler treten beim Laden von Arbeitsmappen auf?**  
+Häufige Probleme sind Dateipfadfehler oder fehlende Abhängigkeiten. Überprüfen Sie stets die Pfade und stellen Sie sicher, dass Ihr Projektbuild Aspose.Cells enthält.
+
+**Kann ich Schriftartinformationen aus geschützten Excel-Dateien extrahieren?**  
+Ja, Aspose.Cells kann passwortgeschützte Dateien verarbeiten. Informationen zum Entsperren dieser Arbeitsmappen vor dem Extrahieren finden Sie in der Dokumentation.
+
+**Wie passe ich die Details der Schriftartausgabe an?**  
+Greifen Sie innerhalb der Schleife auf bestimmte Eigenschaften von Font-Objekten zu, um benutzerdefinierte Ausgaben wie Name und Stil zu erhalten.
+
+**Was passiert, wenn bei großen Dateien Leistungsprobleme auftreten?**  
+Optimieren Sie, indem Sie die erforderlichen Blätter oder Datenbereiche selektiv laden, und ziehen Sie die Verwendung der speichereffizienten Funktionen von Aspose.Cells in Betracht.
 
 ## Ressourcen
 - [Aspose.Cells Java-Dokumentation](https://reference.aspose.com/cells/java/)

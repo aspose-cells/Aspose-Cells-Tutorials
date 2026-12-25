@@ -153,20 +153,20 @@ Excel manipülasyon ve dışa aktarma yeteneklerinizi bir üst seviyeye taşıma
 
 ## SSS Bölümü
 
-1. **Aspose.Cells for .NET ne için kullanılır?**
-   - Geliştiricilerin Excel dosyalarını programlı bir şekilde oluşturmalarına, düzenlemelerine ve yönetmelerine olanak tanıyan, elektronik tabloları yönetmek için kapsamlı bir kütüphane.
+**Aspose.Cells for .NET ne için kullanılır?**  
+Geliştiricilerin Excel dosyalarını programlı bir şekilde oluşturmalarına, düzenlemelerine ve yönetmelerine olanak tanıyan, elektronik tabloları yönetmek için kapsamlı bir kütüphane.
 
-2. **Projemde Aspose.Cells'i nasıl kurarım?**
-   - NuGet Paket Yöneticisi ile yükleyin `Install-Package Aspose.Cells`.
+**Projemde Aspose.Cells'i nasıl kurarım?**  
+NuGet Paket Yöneticisi ile yükleyin `Install-Package Aspose.Cells`.
 
-3. **Lisans olmadan Aspose.Cells'i kullanabilir miyim?**
-   - Evet, temel özellikleri keşfetmek için ücretsiz deneme sürümü mevcuttur.
+**Lisans olmadan Aspose.Cells'i kullanabilir miyim?**  
+Evet, temel özellikleri keşfetmek için ücretsiz deneme sürümü mevcuttur.
 
-4. **Excel dosyalarını HTML olarak dışa aktarmanın faydaları nelerdir?**
-   - HTML olarak dışa aktarmak, web entegrasyonunu kolaylaştırır ve şık sunumlar aracılığıyla erişilebilirliği artırır.
+**Excel dosyalarını HTML olarak dışa aktarmanın faydaları nelerdir?**  
+HTML olarak dışa aktarmak, web entegrasyonunu kolaylaştırır ve şık sunumlar aracılığıyla erişilebilirliği artırır.
 
-5. **Aspose.Cells ile büyük veri kümelerini nasıl işlerim?**
-   - Nesneleri derhal elden çıkarma ve çalışma kitabı işlemlerini optimize etme gibi verimli kodlama uygulamalarından yararlanın.
+**Aspose.Cells ile büyük veri kümelerini nasıl işlerim?**  
+Nesneleri derhal elden çıkarma ve çalışma kitabı işlemlerini optimize etme gibi verimli kodlama uygulamalarından yararlanın.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/)

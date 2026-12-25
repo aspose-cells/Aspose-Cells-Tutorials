@@ -191,20 +191,20 @@ Gotowy, aby rozwinąć swoje umiejętności? Spróbuj wdrożyć te techniki w pr
 
 ## Sekcja FAQ
 
-1. **Czy mogę renderować wiele arkuszy w jednym obrazie?**
-   - Tak, możesz skonfigurować `SheetRender` obiekt umożliwiający łączenie wielu arkuszy, jeśli zachodzi taka potrzeba.
+**Czy mogę renderować wiele arkuszy w jednym obrazie?**  
+Tak, możesz skonfigurować `SheetRender` obiekt umożliwiający łączenie wielu arkuszy, jeśli zachodzi taka potrzeba.
 
-2. **Jak radzić sobie z dużymi plikami Excela?**
-   - Stosuj efektywne metody zarządzania pamięcią i rozważ podzielenie dużych plików na mniejsze sekcje w celu przetworzenia.
+**Jak radzić sobie z dużymi plikami Excela?**  
+Stosuj efektywne metody zarządzania pamięcią i rozważ podzielenie dużych plików na mniejsze sekcje w celu przetworzenia.
 
-3. **Czy korzystanie z Aspose.Cells jest bezpłatne?**
-   - Dostępna jest wersja próbna, jednak w celu uzyskania pełnej funkcjonalności bez ograniczeń wymagana jest licencja.
+**Czy korzystanie z Aspose.Cells jest bezpłatne?**  
+Dostępna jest wersja próbna, jednak w celu uzyskania pełnej funkcjonalności bez ograniczeń wymagana jest licencja.
 
-4. **Jakie formaty obrazów są obsługiwane?**
-   - Aspose.Cells obsługuje różne formaty, takie jak PNG, JPEG i BMP.
+**Jakie formaty obrazów są obsługiwane?**  
+Aspose.Cells obsługuje różne formaty, takie jak PNG, JPEG i BMP.
 
-5. **Jak rozwiązać błędy renderowania?**
-   - Sprawdź opcje konfiguracji i upewnij się, że ścieżka pliku Excel jest poprawna. Skonsultuj się z forami pomocy technicznej Aspose, jeśli problemy będą się powtarzać.
+**Jak rozwiązać błędy renderowania?**  
+Sprawdź opcje konfiguracji i upewnij się, że ścieżka pliku Excel jest poprawna. Skonsultuj się z forami pomocy technicznej Aspose, jeśli problemy będą się powtarzać.
 
 ## Zasoby
 - Dokumentacja: [Aspose.Cells Dokumentacja Java](https://reference.aspose.com/cells/java/)

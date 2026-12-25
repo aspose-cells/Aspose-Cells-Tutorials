@@ -144,16 +144,21 @@ Durch die Anwendung von Aspose.Cells für .NET zum Hinzufügen von Wasserzeichen
 Entdecken Sie weitere Anpassungsmöglichkeiten in der [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/) oder versuchen Sie, diese Funktionen in größere Systeme zu integrieren, die ein robustes Dokumentenmanagement erfordern.
 
 ## FAQ-Bereich
-1. **Wie ändere ich den Wasserzeichentext?**
-   - Ändern Sie den zweiten Parameter von `AddTextEffect()` Methode mit Ihrem Wunschtext.
-2. **Kann ich für mein Wasserzeichen verschiedene Schriftarten verwenden?**
-   - Ja, geben Sie eine beliebige Schriftart an, indem Sie den dritten Parameter in ändern `AddTextEffect()`.
-3. **Was ist, wenn meine Excel-Datei groß ist und das Laden langsam ist?**
-   - Erwägen Sie, Ihren Code zu optimieren, um nur die erforderlichen Teile der Arbeitsmappe zu laden, oder verwenden Sie die in Aspose.Cells verfügbaren Optionen zur Leistungsoptimierung.
-4. **Ist es möglich, ein Wasserzeichen nachträglich zu entfernen?**
-   - Ja, Sie können Formen aus der Arbeitsblattsammlung löschen, in der sie sich befinden.
-5. **Wie wende ich diese Lösung in der Stapelverarbeitung an?**
-   - Iterieren Sie über mehrere Arbeitsmappen und wenden Sie aus Effizienzgründen eine ähnliche Logik in Schleifen oder asynchronen Aufgaben an.
+
+**Wie ändere ich den Wasserzeichentext?**  
+Ändern Sie den zweiten Parameter von `AddTextEffect()` Methode mit Ihrem Wunschtext.
+
+**Kann ich für mein Wasserzeichen verschiedene Schriftarten verwenden?**  
+Ja, geben Sie eine beliebige Schriftart an, indem Sie den dritten Parameter in ändern `AddTextEffect()`.
+
+**Was ist, wenn meine Excel-Datei groß ist und das Laden langsam ist?**  
+Erwägen Sie, Ihren Code zu optimieren, um nur die erforderlichen Teile der Arbeitsmappe zu laden, oder verwenden Sie die in Aspose.Cells verfügbaren Optionen zur Leistungsoptimierung.
+
+**Ist es möglich, ein Wasserzeichen nachträglich zu entfernen?**  
+Ja, Sie können Formen aus der Arbeitsblattsammlung löschen, in der sie sich befinden.
+
+**Wie wende ich diese Lösung in der Stapelverarbeitung an?**  
+Iterieren Sie über mehrere Arbeitsmappen und wenden Sie aus Effizienzgründen eine ähnliche Logik in Schleifen oder asynchronen Aufgaben an.
 
 ## Ressourcen
 - [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/)

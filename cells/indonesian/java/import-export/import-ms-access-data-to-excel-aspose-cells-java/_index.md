@@ -166,16 +166,21 @@ Dalam tutorial ini, Anda mempelajari cara menghubungkan database Microsoft Acces
 Siap untuk meningkatkan kemampuan penanganan data Anda? Terapkan langkah-langkah yang diuraikan di atas hari ini!
 
 ## GYIK szekció
-1. **Bagaimana cara menangani kumpulan data besar saat mengimpor dari Access ke Excel menggunakan Java?**
-   - Optimalkan kueri SQL dan pertimbangkan pemrosesan secara batch untuk kinerja yang lebih baik.
-2. **Bisakah Aspose.Cells bekerja dengan tipe database lain selain MS Access?**
-   - Ya, ini mendukung berbagai basis data melalui koneksi JDBC.
-3. **Apakah lisensi komersial diperlukan untuk penggunaan produksi Aspose.Cells?**
-   - Lisensi komersial direkomendasikan untuk lingkungan produksi untuk menghilangkan batasan.
-4. **Apa keuntungan menggunakan Aspose.Cells dibandingkan pustaka Excel asli di Java?**
-   - Aspose.Cells menawarkan fitur-fitur canggih, kinerja yang lebih baik, dan kompatibilitas lintas-platform.
-5. **Bagaimana saya dapat memecahkan masalah koneksi dengan UCanAccess?**
-   - Pastikan driver JDBC dikonfigurasikan dengan benar dan jalur basis data akurat.
+
+**Bagaimana cara menangani kumpulan data besar saat mengimpor dari Access ke Excel menggunakan Java?**  
+Optimalkan kueri SQL dan pertimbangkan pemrosesan secara batch untuk kinerja yang lebih baik.
+
+**Bisakah Aspose.Cells bekerja dengan tipe database lain selain MS Access?**  
+Ya, ini mendukung berbagai basis data melalui koneksi JDBC.
+
+**Apakah lisensi komersial diperlukan untuk penggunaan produksi Aspose.Cells?**  
+Lisensi komersial direkomendasikan untuk lingkungan produksi untuk menghilangkan batasan.
+
+**Apa keuntungan menggunakan Aspose.Cells dibandingkan pustaka Excel asli di Java?**  
+Aspose.Cells menawarkan fitur-fitur canggih, kinerja yang lebih baik, dan kompatibilitas lintas-platform.
+
+**Bagaimana saya dapat memecahkan masalah koneksi dengan UCanAccess?**  
+Pastikan driver JDBC dikonfigurasikan dengan benar dan jalur basis data akurat.
 
 ## Erőforrás
 - [Dokumentasi Aspose.Cells untuk Java](https://reference.aspose.com/cells/java/)

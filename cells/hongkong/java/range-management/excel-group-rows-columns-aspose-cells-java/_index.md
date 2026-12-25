@@ -175,16 +175,20 @@ license.setLicense("path_to_license_file");
 
 ## 常見問題部分
 
-1. **如何安裝 Aspose.Cells for Java？**
-   - 使用 Maven 或 Gradle 新增依賴項，如上面的設定部分所示。
-2. **我可以在沒有許可證的情況下使用 Aspose.Cells 嗎？**
-   - 是的，但有限制。取得臨時許可證以獲得完全存取權限。
-3. **如果我的分組行/列預設不顯示隱藏怎麼辦？**
-   - 確保 `hidden` 呼叫時將參數設為 true `groupRows()` 或者 `groupColumns()`。
-4. **如何有效率地處理大型 Excel 文件？**
-   - 使用流並優化程式碼以減少記憶體使用，如效能部分所述。
-5. **如果遇到問題，我可以在哪裡找到支援？**
-   - 參觀 Aspose 的 [支援論壇](https://forum.aspose.com/c/cells/9) 尋求社區和專家的幫助。
+**如何安裝 Aspose.Cells for Java？**  
+使用 Maven 或 Gradle 新增依賴項，如上面的設定部分所示。
+
+**我可以在沒有許可證的情況下使用 Aspose.Cells 嗎？**  
+是的，但有限制。取得臨時許可證以獲得完全存取權限。
+
+**如果我的分組行/列預設不顯示隱藏怎麼辦？**  
+確保 `hidden` 呼叫時將參數設為 true `groupRows()` 或者 `groupColumns()`。
+
+**如何有效率地處理大型 Excel 文件？**  
+使用流並優化程式碼以減少記憶體使用，如效能部分所述。
+
+**如果遇到問題，我可以在哪裡找到支援？**  
+參觀 Aspose 的 [支援論壇](https://forum.aspose.com/c/cells/9) 尋求社區和專家的幫助。
 
 ## 資源
 - **文件**： [Aspose.Cells Java文檔](https://reference.aspose.com/cells/java/)

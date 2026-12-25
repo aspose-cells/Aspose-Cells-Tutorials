@@ -125,16 +125,21 @@ Nauczyłeś się, jak stosować formatowanie warunkowe z przerywanymi obramowani
 - Eksperymentuj z różnymi stylami i kolorami obramowań w swoich projektach.
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.Cells?**
-   - Biblioteka umożliwiająca programistom programowe tworzenie, edytowanie i formatowanie plików Excel.
-2. **Jak zainstalować Aspose.Cells dla .NET?**
-   - Użyj interfejsu wiersza poleceń .NET CLI lub konsoli Menedżera pakietów, jak pokazano powyżej.
-3. **Czy mogę zastosować wiele warunków w jednym zakresie?**
-   - Tak, możesz dodawać wiele formatów warunkowych do różnych obszarów w tym samym arkuszu.
-4. **Jakie są najczęstsze problemy związane z formatowaniem warunkowym?**
-   - Nieprawidłowe zakresy i źle skonfigurowane warunki są częste. Sprawdź dokładnie te ustawienia.
-5. **W jaki sposób Aspose.Cells obsługuje duże zbiory danych?**
-   - Zaprojektowano z myślą o efektywnym zarządzaniu pamięcią, ale monitorowano wydajność przy użyciu rozległych danych.
+
+**Czym jest Aspose.Cells?**  
+Biblioteka umożliwiająca programistom programowe tworzenie, edytowanie i formatowanie plików Excel.
+
+**Jak zainstalować Aspose.Cells dla .NET?**  
+Użyj interfejsu wiersza poleceń .NET CLI lub konsoli Menedżera pakietów, jak pokazano powyżej.
+
+**Czy mogę zastosować wiele warunków w jednym zakresie?**  
+Tak, możesz dodawać wiele formatów warunkowych do różnych obszarów w tym samym arkuszu.
+
+**Jakie są najczęstsze problemy związane z formatowaniem warunkowym?**  
+Nieprawidłowe zakresy i źle skonfigurowane warunki są częste. Sprawdź dokładnie te ustawienia.
+
+**W jaki sposób Aspose.Cells obsługuje duże zbiory danych?**  
+Zaprojektowano z myślą o efektywnym zarządzaniu pamięcią, ale monitorowano wydajność przy użyciu rozległych danych.
 
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/)

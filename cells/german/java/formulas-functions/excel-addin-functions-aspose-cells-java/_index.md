@@ -178,20 +178,20 @@ Entdecken Sie weitere Funktionen von Aspose.Cells oder integrieren Sie es in and
 
 ## FAQ-Bereich
 
-1. **Was sind die Voraussetzungen für die Verwendung von Aspose.Cells?**
-   - Voraussetzung sind eine funktionierende Java-Umgebung und Grundkenntnisse im Excel-Betrieb.
+**Was sind die Voraussetzungen für die Verwendung von Aspose.Cells?**  
+Voraussetzung sind eine funktionierende Java-Umgebung und Grundkenntnisse im Excel-Betrieb.
 
-2. **Wie gehe ich mit Fehlern bei der Registrierung einer Add-In-Funktion um?**
-   - Stellen Sie sicher, dass der Dateipfad korrekt ist und die Funktionsnamen genau mit denen in Ihrem Add-In übereinstimmen.
+**Wie gehe ich mit Fehlern bei der Registrierung einer Add-In-Funktion um?**  
+Stellen Sie sicher, dass der Dateipfad korrekt ist und die Funktionsnamen genau mit denen in Ihrem Add-In übereinstimmen.
 
-3. **Kann ich diese Funktion auch für .NET-Projekte verwenden?**
-   - Dieses Tutorial konzentriert sich auf Aspose.Cells für Java; ähnliche Funktionen sind jedoch auch in Aspose.Cells für .NET vorhanden.
+**Kann ich diese Funktion auch für .NET-Projekte verwenden?**  
+Dieses Tutorial konzentriert sich auf Aspose.Cells für Java; ähnliche Funktionen sind jedoch auch in Aspose.Cells für .NET vorhanden.
 
-4. **Wo finde ich weitere Beispiele zur Verwendung von Excel-Funktionen in Java?**
-   - Der [Aspose-Dokumentation](https://reference.aspose.com/cells/java/) bietet umfangreiche Anleitungen und Codebeispiele.
+**Wo finde ich weitere Beispiele zur Verwendung von Excel-Funktionen in Java?**  
+Der [Aspose-Dokumentation](https://reference.aspose.com/cells/java/) bietet umfangreiche Anleitungen und Codebeispiele.
 
-5. **Was soll ich tun, wenn die Funktion nicht wie erwartet ausgeführt wird?**
-   - Überprüfen Sie Ihre Formelsyntax noch einmal, stellen Sie sicher, dass das Add-In richtig geladen wurde, und überprüfen Sie alle möglichen Abhängigkeiten.
+**Was soll ich tun, wenn die Funktion nicht wie erwartet ausgeführt wird?**  
+Überprüfen Sie Ihre Formelsyntax noch einmal, stellen Sie sicher, dass das Add-In richtig geladen wurde, und überprüfen Sie alle möglichen Abhängigkeiten.
 
 ## Ressourcen
 

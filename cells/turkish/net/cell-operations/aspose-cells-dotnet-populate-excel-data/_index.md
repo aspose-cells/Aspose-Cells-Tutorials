@@ -148,20 +148,20 @@ Bu çözümleri projelerinizde uygulamanızı öneririz. Deneyin ve Aspose.Cells
 
 ## SSS Bölümü
 
-1. **Aspose.Cells for .NET nedir?**
-   - .NET uygulamaları içerisinde Excel dosyalarını programlı olarak yönetmek için tasarlanmış bir kütüphanedir.
+**Aspose.Cells for .NET nedir?**  
+.NET uygulamaları içerisinde Excel dosyalarını programlı olarak yönetmek için tasarlanmış bir kütüphanedir.
 
-2. **Lisans olmadan Aspose.Cells'i kullanabilir miyim?**
-   - Evet, ücretsiz denemeyle başlayabilir ve daha sonra üretim amaçlı kullanım için tam lisans satın alabilirsiniz.
+**Lisans olmadan Aspose.Cells'i kullanabilir miyim?**  
+Evet, ücretsiz denemeyle başlayabilir ve daha sonra üretim amaçlı kullanım için tam lisans satın alabilirsiniz.
 
-3. **Büyük veri kümelerini nasıl verimli bir şekilde yönetebilirim?**
-   - Toplu işlemleri kullanın ve ihtiyaç duyulmadığında nesneleri elden çıkararak uygun bellek yönetimini sağlayın.
+**Büyük veri kümelerini nasıl verimli bir şekilde yönetebilirim?**  
+Toplu işlemleri kullanın ve ihtiyaç duyulmadığında nesneleri elden çıkararak uygun bellek yönetimini sağlayın.
 
-4. **Aspose.Cells kullanarak hücreleri biçimlendirmek mümkün müdür?**
-   - Evet, Aspose.Cells hücre biçimlendirme ve stillendirme için kapsamlı seçenekler sunar.
+**Aspose.Cells kullanarak hücreleri biçimlendirmek mümkün müdür?**  
+Evet, Aspose.Cells hücre biçimlendirme ve stillendirme için kapsamlı seçenekler sunar.
 
-5. **Aspose.Cells'i diğer .NET kütüphaneleri veya servisleriyle entegre edebilir miyim?**
-   - Kesinlikle! Çeşitli .NET uygulamalarına ve servislerine sorunsuz bir şekilde entegre edilebilir.
+**Aspose.Cells'i diğer .NET kütüphaneleri veya servisleriyle entegre edebilir miyim?**  
+Kesinlikle! Çeşitli .NET uygulamalarına ve servislerine sorunsuz bir şekilde entegre edilebilir.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Cells for .NET Belgeleri](https://reference.aspose.com/cells/net/)

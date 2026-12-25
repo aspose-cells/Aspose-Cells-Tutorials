@@ -92,16 +92,21 @@ Je hebt geleerd hoe je Aspose.Cells voor .NET gebruikt om formulecellen in Excel
 **Volgende stappen**: Ontdek andere Aspose.Cells-functies, zoals het programmatisch maken of wijzigen van Excel-bestanden. Raadpleeg de documentatie voor meer informatie.
 
 ## FAQ-sectie
-1. **Kan ik Aspose.Cells gebruiken voor grote datasets?**
-   - Ja, het is geoptimaliseerd voor prestaties. Houd rekening met geheugenbeheer bij zeer grote bestanden.
-2. **Zijn er kosten verbonden aan het gebruik van Aspose.Cells?**
-   - Er is een gratis proeflicentie beschikbaar. Koop een licentie voor continu gebruik.
-3. **Hoe los ik veelvoorkomende problemen op?**
-   - Raadpleeg de [Aspose-forum](https://forum.aspose.com/c/cells/9) voor communityondersteuning en tips voor probleemoplossing.
-4. **Kan Aspose.Cells met andere programmeertalen gebruikt worden?**
-   - Het ondersteunt meerdere platforms, waaronder Java, C++, Python, etc., maar deze gids richt zich specifiek op .NET.
-5. **Wat moet ik doen als ik een specifieke formulecel niet kan vinden?**
-   - Controleer of de zoekreeks exact overeenkomt en controleer of het werkblad de formule bevat waarnaar u op zoek bent.
+
+**Kan ik Aspose.Cells gebruiken voor grote datasets?**  
+Ja, het is geoptimaliseerd voor prestaties. Houd rekening met geheugenbeheer bij zeer grote bestanden.
+
+**Zijn er kosten verbonden aan het gebruik van Aspose.Cells?**  
+Er is een gratis proeflicentie beschikbaar. Koop een licentie voor continu gebruik.
+
+**Hoe los ik veelvoorkomende problemen op?**  
+Raadpleeg de [Aspose-forum](https://forum.aspose.com/c/cells/9) voor communityondersteuning en tips voor probleemoplossing.
+
+**Kan Aspose.Cells met andere programmeertalen gebruikt worden?**  
+Het ondersteunt meerdere platforms, waaronder Java, C++, Python, etc., maar deze gids richt zich specifiek op .NET.
+
+**Wat moet ik doen als ik een specifieke formulecel niet kan vinden?**  
+Controleer of de zoekreeks exact overeenkomt en controleer of het werkblad de formule bevat waarnaar u op zoek bent.
 
 ## Bronnen
 Voor verdere verkenning:

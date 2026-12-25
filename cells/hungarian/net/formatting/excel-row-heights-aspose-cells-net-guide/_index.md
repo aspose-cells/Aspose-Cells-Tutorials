@@ -146,16 +146,20 @@ Most már láthatta, hogyan használhatja az Aspose.Cells .NET-et sormagasságok
 
 ## GYIK szekció
 
-1. **Beállíthatok különböző magasságokat az egyes sorokhoz az Aspose.Cells használatával?**
-   - Igen, használd a `SetRowHeight()` módszer az egyes sorok beállításához.
-2. **Vannak-e költségek az Aspose.Cells for .NET kereskedelmi alkalmazásban történő használatának?**
-   - A próbaidőszakon túli kereskedelmi célú felhasználáshoz licenc szükséges.
-3. **Milyen fájlformátumokat támogat az Aspose.Cells?**
-   - Különböző Excel formátumokat támogat, beleértve az XLS és XLSX formátumokat is.
-4. **Hogyan tudom elhárítani a hibákat az Aspose.Cells segítségével?**
-   - gyakori problémákért és megoldásokért tekintse meg a hivatalos dokumentációt és fórumokat.
-5. **Az Aspose.Cells offline is működhet?**
-   - Igen, a telepítés után nincs szükség internetkapcsolatra a funkcióinak használatához.
+**Beállíthatok különböző magasságokat az egyes sorokhoz az Aspose.Cells használatával?**  
+Igen, használd a `SetRowHeight()` módszer az egyes sorok beállításához.
+
+**Vannak-e költségek az Aspose.Cells for .NET kereskedelmi alkalmazásban történő használatának?**  
+A próbaidőszakon túli kereskedelmi célú felhasználáshoz licenc szükséges.
+
+**Milyen fájlformátumokat támogat az Aspose.Cells?**  
+Különböző Excel formátumokat támogat, beleértve az XLS és XLSX formátumokat is.
+
+**Hogyan tudom elhárítani a hibákat az Aspose.Cells segítségével?**  
+gyakori problémákért és megoldásokért tekintse meg a hivatalos dokumentációt és fórumokat.
+
+**Az Aspose.Cells offline is működhet?**  
+Igen, a telepítés után nincs szükség internetkapcsolatra a funkcióinak használatához.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

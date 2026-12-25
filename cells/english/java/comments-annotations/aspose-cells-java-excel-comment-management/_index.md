@@ -160,13 +160,18 @@ This tutorial explored using Aspose.Cells for Java to manage Excel comments effe
 - Dive deeper into performance tuning for large-scale Excel processing.
 **Call-to-action:** Try implementing this solution in your next Java project and see how it enhances productivity!
 ## FAQ Section
-1. **How do I handle errors when loading a workbook?**
-   - Ensure the file path is correct, and use try-catch blocks to manage exceptions gracefully.
-2. **Can Aspose.Cells work with cloud-based Excel files?**
-   - Yes, by integrating with cloud storage solutions like AWS S3 or Azure Blob Storage.
-3. **What if I need to remove all comments from a worksheet?**
-   - Iterate over the `CommentCollection` and use `removeAt(index)` for each comment.
-4. **Is it possible to add new threaded comments programmatically?**
-   - Yes, using methods like `addThreadedComment(String cellName, String text)` on the `CommentCollection`.
-5. **How do I handle large workbooks efficiently?**
-   - Load only necessary sheets and optimize memory usage by processing data in chunks.
+
+**How do I handle errors when loading a workbook?**  
+Ensure the file path is correct, and use try-catch blocks to manage exceptions gracefully.
+
+**Can Aspose.Cells work with cloud-based Excel files?**  
+Yes, by integrating with cloud storage solutions like AWS S3 or Azure Blob Storage.
+
+**What if I need to remove all comments from a worksheet?**  
+Iterate over the `CommentCollection` and use `removeAt(index)` for each comment.
+
+**Is it possible to add new threaded comments programmatically?**  
+Yes, using methods like `addThreadedComment(String cellName, String text)` on the `CommentCollection`.
+
+**How do I handle large workbooks efficiently?**  
+Load only necessary sheets and optimize memory usage by processing data in chunks.

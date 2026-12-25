@@ -142,20 +142,20 @@ In questa guida hai imparato come utilizzare **Aspose.Cells per .NET** per caric
 
 ## Sezione FAQ
 
-1. **Come posso assicurarmi che vengano caricati solo fogli specifici?** 
-   Usa un personalizzato `LoadFilter` per specificare quali fogli devono essere elaborati in base ai loro nomi o ad altri criteri.
+**Come posso assicurarmi che vengano caricati solo fogli specifici?**  
+Usa un personalizzato `LoadFilter` per specificare quali fogli devono essere elaborati in base ai loro nomi o ad altri criteri.
 
-2. **Posso caricare più fogli specifici utilizzando Aspose.Cells?**
-   Sì, modifica il `StartSheet` metodo nel filtro personalizzato per includere condizioni aggiuntive per il caricamento di più fogli.
+**Posso caricare più fogli specifici utilizzando Aspose.Cells?**  
+Sì, modifica il `StartSheet` metodo nel filtro personalizzato per includere condizioni aggiuntive per il caricamento di più fogli.
 
-3. **Cosa succede se un foglio non esiste quando specificato in LoadFilter?**
-   La cartella di lavoro verrà comunque caricata correttamente, ma il foglio inesistente non verrà incluso nell'elaborazione.
+**Cosa succede se un foglio non esiste quando specificato in LoadFilter?**  
+La cartella di lavoro verrà comunque caricata correttamente, ma il foglio inesistente non verrà incluso nell'elaborazione.
 
-4. **È possibile caricare dati da intervalli specifici all'interno di un foglio di lavoro?**
-   Sì, puoi estendere il tuo `LoadFilter` logica per specificare le opzioni di caricamento per particolari intervalli di celle.
+**È possibile caricare dati da intervalli specifici all'interno di un foglio di lavoro?**  
+Sì, puoi estendere il tuo `LoadFilter` logica per specificare le opzioni di caricamento per particolari intervalli di celle.
 
-5. **Come gestisco le licenze con Aspose.Cells?**
-   Ottieni una licenza di prova gratuita o acquistane una tramite [Sito web di Aspose](https://purchase.aspose.com/buy) per rimuovere le limitazioni di valutazione.
+**Come gestisco le licenze con Aspose.Cells?**  
+Ottieni una licenza di prova gratuita o acquistane una tramite [Sito web di Aspose](https://purchase.aspose.com/buy) per rimuovere le limitazioni di valutazione.
 
 ## Risorse
 

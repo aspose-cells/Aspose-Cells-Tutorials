@@ -126,16 +126,21 @@ Most már megtanultad, hogyan jelenítheted meg az Aspose.Cells Java verzióját
 - Próbáld meg ezt a funkciót integrálni a projektjeidbe.
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells Java-hoz?**
-   - Átfogó könyvtár Excel-fájlok programozott kezeléséhez Java segítségével.
-2. **Hogyan szerezhetek licencet az Aspose.Cells-hez?**
-   - Látogatás [Az Aspose vásárlási oldala](https://purchase.aspose.com/buy) vagy kérjen ideiglenes engedélyt a weboldalukon keresztül.
-3. **Használhatom az Aspose.Cells-t megvásárlás nélkül?**
-   - Igen, ingyenes próbaverzióval is elkezdheted a funkcióinak kiértékelését.
-4. **Hogyan kezelhetem a memóriát az Aspose.Cells használatakor?**
-   - Használat `Workbook.dispose()` és csak a hatékonyság érdekében szükséges adatokat töltse be.
-5. **Mi a célja a HTML kereszttípusok karakterláncokká konvertálásának?**
-   - Segít az Excel-tartalom HTML formátumba renderelésének testreszabásában.
+
+**Mi az Aspose.Cells Java-hoz?**  
+Átfogó könyvtár Excel-fájlok programozott kezeléséhez Java segítségével.
+
+**Hogyan szerezhetek licencet az Aspose.Cells-hez?**  
+Látogatás [Az Aspose vásárlási oldala](https://purchase.aspose.com/buy) vagy kérjen ideiglenes engedélyt a weboldalukon keresztül.
+
+**Használhatom az Aspose.Cells-t megvásárlás nélkül?**  
+Igen, ingyenes próbaverzióval is elkezdheted a funkcióinak kiértékelését.
+
+**Hogyan kezelhetem a memóriát az Aspose.Cells használatakor?**  
+Használat `Workbook.dispose()` és csak a hatékonyság érdekében szükséges adatokat töltse be.
+
+**Mi a célja a HTML kereszttípusok karakterláncokká konvertálásának?**  
+Segít az Excel-tartalom HTML formátumba renderelésének testreszabásában.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

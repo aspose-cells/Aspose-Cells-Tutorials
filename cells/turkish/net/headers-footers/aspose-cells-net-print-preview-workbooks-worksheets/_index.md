@@ -141,16 +141,21 @@ Aspose.Cells for .NET kullanarak hem çalışma kitaplarında hem de çalışma 
 Bir adım daha ileri gitmeye hazır mısınız? Bu çözümleri bugün projelerinizde uygulamaya çalışın!
 
 ## SSS Bölümü
-1. **Aspose.Cells for .NET nedir?**
-   - Geliştiricilerin .NET uygulamaları içerisinde Excel dosyalarını programlı bir şekilde yönetmelerine olanak tanıyan kapsamlı bir kütüphane.
-2. **İhtiyaçlarım sınırlıysa satın alma yapmadan Aspose.Cells'i kullanabilir miyim?**
-   - Evet, tam lisansı satın almadan önce ücretsiz deneme sürümüyle başlayabilir ve özelliklerini değerlendirebilirsiniz.
-3. **Aspose.Cells'de yazdırma seçeneklerini özelleştirmek mümkün müdür?**
-   - Kesinlikle! Çeşitli ayarları kullanarak ayarlayabilirsiniz. `ImageOrPrintOptions` özel gereksinimlerinize uygun sınıf.
-4. **Aspose.Cells ile büyük Excel dosyalarını nasıl işlerim?**
-   - Verimli bellek yönetimi uygulamalarından yararlanın ve gerekirse büyük dosyaları daha küçük parçalara ayırmayı düşünün.
-5. **Baskı önizlemeleri oluştururken herhangi bir sınırlama var mı?**
-   - Aspose.Cells güçlü bir uygulama olsa da, ticari kullanımda tüm yeteneklerini kullanabilmek için lisans koşullarına uyduğunuzdan emin olun.
+
+**Aspose.Cells for .NET nedir?**  
+Geliştiricilerin .NET uygulamaları içerisinde Excel dosyalarını programlı bir şekilde yönetmelerine olanak tanıyan kapsamlı bir kütüphane.
+
+**İhtiyaçlarım sınırlıysa satın alma yapmadan Aspose.Cells'i kullanabilir miyim?**  
+Evet, tam lisansı satın almadan önce ücretsiz deneme sürümüyle başlayabilir ve özelliklerini değerlendirebilirsiniz.
+
+**Aspose.Cells'de yazdırma seçeneklerini özelleştirmek mümkün müdür?**  
+Kesinlikle! Çeşitli ayarları kullanarak ayarlayabilirsiniz. `ImageOrPrintOptions` özel gereksinimlerinize uygun sınıf.
+
+**Aspose.Cells ile büyük Excel dosyalarını nasıl işlerim?**  
+Verimli bellek yönetimi uygulamalarından yararlanın ve gerekirse büyük dosyaları daha küçük parçalara ayırmayı düşünün.
+
+**Baskı önizlemeleri oluştururken herhangi bir sınırlama var mı?**  
+Aspose.Cells güçlü bir uygulama olsa da, ticari kullanımda tüm yeteneklerini kullanabilmek için lisans koşullarına uyduğunuzdan emin olun.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/cells/net/)

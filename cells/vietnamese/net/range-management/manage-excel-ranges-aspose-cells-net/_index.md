@@ -147,20 +147,21 @@ Trong hướng dẫn này, bạn đã học cách tạo và đặt tên cho các
 Sẵn sàng thực hiện bước tiếp theo? Hãy thử triển khai các giải pháp này vào dự án của bạn ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Cells for .NET được sử dụng để làm gì?**
-   - Aspose.Cells for .NET là một thư viện mạnh mẽ cho phép bạn tạo, thao tác và quản lý các tệp Excel theo chương trình trong các ứng dụng .NET.
 
-2. **Tôi có thể sử dụng Aspose.Cells miễn phí không?**
-   - Có, có bản dùng thử miễn phí cho phép bạn kiểm tra các tính năng mà không bị hạn chế trong một thời gian nhất định.
+**Aspose.Cells for .NET được sử dụng để làm gì?**  
+Aspose.Cells for .NET là một thư viện mạnh mẽ cho phép bạn tạo, thao tác và quản lý các tệp Excel theo chương trình trong các ứng dụng .NET.
 
-3. **Làm thế nào để đặt tên cho một phạm vi ô trong tệp Excel bằng C#?**
-   - Sử dụng `CreateRange` phương pháp để xác định phạm vi ô của bạn và gán cho nó một cái tên với `Name` tài sản.
+**Tôi có thể sử dụng Aspose.Cells miễn phí không?**  
+Có, có bản dùng thử miễn phí cho phép bạn kiểm tra các tính năng mà không bị hạn chế trong một thời gian nhất định.
 
-4. **Tôi có được hỗ trợ nếu gặp sự cố với Aspose.Cells không?**
-   - Có, bạn có thể truy cập diễn đàn cộng đồng và hỗ trợ chính thức để giải đáp mọi thắc mắc hoặc nhu cầu khắc phục sự cố.
+**Làm thế nào để đặt tên cho một phạm vi ô trong tệp Excel bằng C#?**  
+Sử dụng `CreateRange` phương pháp để xác định phạm vi ô của bạn và gán cho nó một cái tên với `Name` tài sản.
 
-5. **Aspose.Cells tích hợp với các hệ thống khác như thế nào?**
-   - Aspose.Cells có thể được tích hợp vào các ứng dụng .NET, cho phép trao đổi dữ liệu giữa các tệp Excel và giải pháp phần mềm của bạn một cách liền mạch.
+**Tôi có được hỗ trợ nếu gặp sự cố với Aspose.Cells không?**  
+Có, bạn có thể truy cập diễn đàn cộng đồng và hỗ trợ chính thức để giải đáp mọi thắc mắc hoặc nhu cầu khắc phục sự cố.
+
+**Aspose.Cells tích hợp với các hệ thống khác như thế nào?**  
+Aspose.Cells có thể được tích hợp vào các ứng dụng .NET, cho phép trao đổi dữ liệu giữa các tệp Excel và giải pháp phần mềm của bạn một cách liền mạch.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/)

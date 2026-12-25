@@ -172,16 +172,20 @@ Ebben az oktatóanyagban azt vizsgáltuk meg, hogyan manipulálhatjuk az alakzat
 
 ## GYIK szekció
 
-1. **Hogyan telepíthetem az Aspose.Cells-t Java-hoz?**
-   - Telepítsd Maven vagy Gradle segítségével a beállítási részben leírtak szerint.
-2. **Használhatom ezt a megközelítést régebbi Excel formátumokkal?**
-   - Igen, az Aspose.Cells több fájlformátumot is támogat, beleértve az XLS-t és az XLSX-et.
-3. **Mi van, ha az alakzataim átfedésben vannak a szövegforgatás beállítása után?**
-   - Módosítsa manuálisan az alakzat tulajdonságait, hogy ne legyenek átfedésben.
-4. **Hogyan tudom a szöveget egy adott fokkal elforgatni?**
-   - Használat `setRotationAngle` a `TextBody` a pontos szögbeállításokhoz.
-5. **Van elérhető támogatás, ha problémákba ütközöm?**
-   - Igen, az Aspose átfogó [támogatás](https://forum.aspose.com/c/cells/9).
+**Hogyan telepíthetem az Aspose.Cells-t Java-hoz?**  
+Telepítsd Maven vagy Gradle segítségével a beállítási részben leírtak szerint.
+
+**Használhatom ezt a megközelítést régebbi Excel formátumokkal?**  
+Igen, az Aspose.Cells több fájlformátumot is támogat, beleértve az XLS-t és az XLSX-et.
+
+**Mi van, ha az alakzataim átfedésben vannak a szövegforgatás beállítása után?**  
+Módosítsa manuálisan az alakzat tulajdonságait, hogy ne legyenek átfedésben.
+
+**Hogyan tudom a szöveget egy adott fokkal elforgatni?**  
+Használat `setRotationAngle` a `TextBody` a pontos szögbeállításokhoz.
+
+**Van elérhető támogatás, ha problémákba ütközöm?**  
+Igen, az Aspose átfogó [támogatás](https://forum.aspose.com/c/cells/9).
 
 ## Erőforrás
 

@@ -126,16 +126,21 @@ den här handledningen utforskade vi hur man använder Aspose.Cells för .NET f�
 **Uppmaning till handling:** Försök att implementera den här lösningen i ditt nästa projekt för att se hur den förändrar dina Excel-rapporter!
 
 ## FAQ-sektion
-1. **Vad är den primära användningen av att kakla en bild som textur?**
-   - För att förbättra visuell attraktionskraft och varumärkesigenkänning genom att upprepa mönster inuti former.
-2. **Kan jag använda vilket bildformat som helst för texturer?**
-   - Ja, Aspose.Cells stöder olika format som PNG, JPEG, BMP, etc., med stöd för transparens i PNG-filer.
-3. **Hur hanterar jag stora Excel-filer effektivt?**
-   - Använd funktioner som minnesoptimeringsinställningar och batchbehandling för att hantera resursanvändningen effektivt.
-4. **Vilka licensalternativ finns det för Aspose.Cells?**
-   - Alternativen inkluderar en gratis provperiod, en tillfällig licens för testning eller att köpa en fullständig licens för produktionsanvändning.
-5. **Var kan jag hitta fler resurser om Aspose.Cells?**
-   - Besök [Aspose-dokumentation](https://reference.aspose.com/cells/net/) och communityforum för detaljerade guider och support.
+
+**Vad är den primära användningen av att kakla en bild som textur?**  
+För att förbättra visuell attraktionskraft och varumärkesigenkänning genom att upprepa mönster inuti former.
+
+**Kan jag använda vilket bildformat som helst för texturer?**  
+Ja, Aspose.Cells stöder olika format som PNG, JPEG, BMP, etc., med stöd för transparens i PNG-filer.
+
+**Hur hanterar jag stora Excel-filer effektivt?**  
+Använd funktioner som minnesoptimeringsinställningar och batchbehandling för att hantera resursanvändningen effektivt.
+
+**Vilka licensalternativ finns det för Aspose.Cells?**  
+Alternativen inkluderar en gratis provperiod, en tillfällig licens för testning eller att köpa en fullständig licens för produktionsanvändning.
+
+**Var kan jag hitta fler resurser om Aspose.Cells?**  
+Besök [Aspose-dokumentation](https://reference.aspose.com/cells/net/) och communityforum för detaljerade guider och support.
 
 ## Resurser
 - **Dokumentation:** [Aspose.Cells .NET-referens](https://reference.aspose.com/cells/net/)

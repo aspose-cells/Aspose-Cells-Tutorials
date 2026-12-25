@@ -108,16 +108,21 @@ Anda telah mempelajari cara membuka file Excel 2007 XLSX dan mengambil nama file
 Siap untuk melangkah lebih jauh? Bereksperimenlah dengan berbagai kemampuan Aspose.Cells dan lihat bagaimana kemampuan tersebut dapat meningkatkan aplikasi Java Anda.
 
 ## GYIK szekció
-1. **Apa perbedaan antara file XLS dan XLSX?**
-   - XLS adalah format Excel yang lebih lama, sedangkan XLSX adalah format berbasis XML yang lebih baru yang diperkenalkan di Excel 2007.
-2. **Dapatkah saya menggunakan Aspose.Cells dengan format spreadsheet lain seperti CSV atau ODS?**
-   - Ya, Aspose.Cells mendukung berbagai format file selain Excel.
-3. **Bagaimana cara menangani pengecualian saat membuka berkas?**
-   - Gunakan blok try-catch untuk mengelola pengecualian seperti `FileNotFoundException`.
-4. **Apakah ada batasan ukuran file Excel yang dapat saya proses dengan Aspose.Cells?**
-   - Pustaka ini dirancang untuk menangani kumpulan data besar, tetapi kinerjanya dapat bervariasi berdasarkan sumber daya sistem Anda.
-5. **Bisakah saya mengubah berkas Excel setelah membukanya dengan Aspose.Cells?**
-   - Tentu saja! Anda dapat mengedit dan menyimpan perubahan pada buku kerja menggunakan rangkaian fitur Aspose.Cells yang lengkap.
+
+**Apa perbedaan antara file XLS dan XLSX?**  
+XLS adalah format Excel yang lebih lama, sedangkan XLSX adalah format berbasis XML yang lebih baru yang diperkenalkan di Excel 2007.
+
+**Dapatkah saya menggunakan Aspose.Cells dengan format spreadsheet lain seperti CSV atau ODS?**  
+Ya, Aspose.Cells mendukung berbagai format file selain Excel.
+
+**Bagaimana cara menangani pengecualian saat membuka berkas?**  
+Gunakan blok try-catch untuk mengelola pengecualian seperti `FileNotFoundException`.
+
+**Apakah ada batasan ukuran file Excel yang dapat saya proses dengan Aspose.Cells?**  
+Pustaka ini dirancang untuk menangani kumpulan data besar, tetapi kinerjanya dapat bervariasi berdasarkan sumber daya sistem Anda.
+
+**Bisakah saya mengubah berkas Excel setelah membukanya dengan Aspose.Cells?**  
+Tentu saja! Anda dapat mengedit dan menyimpan perubahan pada buku kerja menggunakan rangkaian fitur Aspose.Cells yang lengkap.
 
 ## Erőforrás
 - [Dokumentasi Java Aspose.Cells](https://reference.aspose.com/cells/java/)

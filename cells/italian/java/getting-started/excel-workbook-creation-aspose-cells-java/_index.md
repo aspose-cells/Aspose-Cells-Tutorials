@@ -143,16 +143,21 @@ Ora hai imparato a creare, salvare e personalizzare cartelle di lavoro Excel uti
 Per approfondire ulteriormente, si consiglia di integrare queste tecniche in applicazioni più ampie o di esplorare le funzionalità aggiuntive offerte da Aspose.Cells.
 
 ## Sezione FAQ
-1. **Che cos'è Aspose.Cells per Java?**
-   - Una libreria robusta per la gestione programmatica dei file Excel con Java.
-2. **Come faccio ad applicare uno stile WordArt al testo in una cella di Excel?**
-   - Recuperare il `FontSetting` del tuo testo, quindi usa il `setWordArtStyle()` metodo.
-3. **Posso personalizzare le dimensioni e la posizione della mia casella di testo?**
-   - Sì, puoi impostare le dimensioni utilizzando le coordinate (x, y) e i parametri di dimensione (larghezza, altezza).
-4. **Quali sono alcuni casi d'uso di Aspose.Cells negli ambienti aziendali?**
-   - Automazione di report finanziari, generazione di fatture e creazione di dashboard dinamiche.
-5. **Come posso gestire set di dati di grandi dimensioni con Aspose.Cells?**
-   - Ottimizza l'utilizzo della memoria elaborando i dati in batch e utilizzando tecniche efficienti di gestione delle risorse.
+
+**Che cos'è Aspose.Cells per Java?**  
+Una libreria robusta per la gestione programmatica dei file Excel con Java.
+
+**Come faccio ad applicare uno stile WordArt al testo in una cella di Excel?**  
+Recuperare il `FontSetting` del tuo testo, quindi usa il `setWordArtStyle()` metodo.
+
+**Posso personalizzare le dimensioni e la posizione della mia casella di testo?**  
+Sì, puoi impostare le dimensioni utilizzando le coordinate (x, y) e i parametri di dimensione (larghezza, altezza).
+
+**Quali sono alcuni casi d'uso di Aspose.Cells negli ambienti aziendali?**  
+Automazione di report finanziari, generazione di fatture e creazione di dashboard dinamiche.
+
+**Come posso gestire set di dati di grandi dimensioni con Aspose.Cells?**  
+Ottimizza l'utilizzo della memoria elaborando i dati in batch e utilizzando tecniche efficienti di gestione delle risorse.
 
 ## Risorse
 - **Documentazione**: [Riferimento Java per Aspose.Cells](https://reference.aspose.com/cells/java/)

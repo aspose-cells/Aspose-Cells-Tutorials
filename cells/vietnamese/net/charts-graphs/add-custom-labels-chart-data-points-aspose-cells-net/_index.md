@@ -162,20 +162,21 @@ Bây giờ bạn đã biết cách thêm nhãn tùy chỉnh vào các điểm d�
 Hãy thử triển khai giải pháp này vào dự án của bạn và thử nghiệm với nhiều loại biểu đồ và cấu hình khác nhau!
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Cells dành cho .NET là gì?**  
-   Đây là thư viện cho phép các nhà phát triển làm việc với các tệp Excel theo chương trình, cung cấp các tính năng như đọc, viết và sửa đổi bảng tính.
 
-2. **Tôi có thể thêm nhãn vào tất cả các loại biểu đồ trong Aspose.Cells không?**  
-   Có, bạn có thể tùy chỉnh nhãn điểm dữ liệu trong nhiều loại biểu đồ khác nhau, bao gồm biểu đồ thanh, biểu đồ đường, biểu đồ tròn và biểu đồ phân tán.
+**Aspose.Cells dành cho .NET là gì?**  
+Đây là thư viện cho phép các nhà phát triển làm việc với các tệp Excel theo chương trình, cung cấp các tính năng như đọc, viết và sửa đổi bảng tính.
 
-3. **Tôi phải xử lý các tập dữ liệu lớn như thế nào khi thêm nhãn tùy chỉnh?**  
-   Tối ưu hóa hiệu suất bằng cách xử lý dữ liệu hiệu quả và sử dụng các tính năng của Aspose.Cells được thiết kế để xử lý các tệp lớn.
+**Tôi có thể thêm nhãn vào tất cả các loại biểu đồ trong Aspose.Cells không?**  
+Có, bạn có thể tùy chỉnh nhãn điểm dữ liệu trong nhiều loại biểu đồ khác nhau, bao gồm biểu đồ thanh, biểu đồ đường, biểu đồ tròn và biểu đồ phân tán.
 
-4. **Có giới hạn số lượng nhãn tùy chỉnh mà tôi có thể thêm không?**  
-   Không có giới hạn rõ ràng, nhưng bạn nên lưu ý đến các ràng buộc về hàng và ô của Excel khi xử lý các tập dữ liệu mở rộng.
+**Tôi phải xử lý các tập dữ liệu lớn như thế nào khi thêm nhãn tùy chỉnh?**  
+Tối ưu hóa hiệu suất bằng cách xử lý dữ liệu hiệu quả và sử dụng các tính năng của Aspose.Cells được thiết kế để xử lý các tệp lớn.
 
-5. **Tôi có thể thay đổi định dạng nhãn trong Aspose.Cells không?**  
-   Có, Aspose.Cells cung cấp các tùy chọn để sửa đổi phông chữ, màu sắc và vị trí nhãn cho phù hợp với nhu cầu tạo kiểu của bạn.
+**Có giới hạn số lượng nhãn tùy chỉnh mà tôi có thể thêm không?**  
+Không có giới hạn rõ ràng, nhưng bạn nên lưu ý đến các ràng buộc về hàng và ô của Excel khi xử lý các tập dữ liệu mở rộng.
+
+**Tôi có thể thay đổi định dạng nhãn trong Aspose.Cells không?**  
+Có, Aspose.Cells cung cấp các tùy chọn để sửa đổi phông chữ, màu sắc và vị trí nhãn cho phù hợp với nhu cầu tạo kiểu của bạn.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/cells/net/)

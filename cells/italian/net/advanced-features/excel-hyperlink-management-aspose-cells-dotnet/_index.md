@@ -131,20 +131,20 @@ Pronti ad approfondire? Provate a implementare queste soluzioni nei vostri proge
 
 ## Sezione FAQ
 
-1. **Come posso gestire in modo efficiente file Excel di grandi dimensioni con collegamenti ipertestuali?**
-   - Utilizza i metodi di Aspose che utilizzano una quantità di memoria efficiente ed elabora i dati in batch più piccoli.
+**Come posso gestire in modo efficiente file Excel di grandi dimensioni con collegamenti ipertestuali?**  
+Utilizza i metodi di Aspose che utilizzano una quantità di memoria efficiente ed elabora i dati in batch più piccoli.
 
-2. **Posso modificare più collegamenti ipertestuali contemporaneamente?**
-   - Sì, scorrere attraverso il `Hyperlink[]` array per applicare modifiche a un intervallo.
+**Posso modificare più collegamenti ipertestuali contemporaneamente?**  
+Sì, scorrere attraverso il `Hyperlink[]` array per applicare modifiche a un intervallo.
 
-3. **Cosa succede se l'intervallo dei miei collegamenti ipertestuali è dinamico?**
-   - Utilizza i metodi dei fogli di lavoro per determinare dinamicamente gli intervalli in base ai tuoi criteri.
+**Cosa succede se l'intervallo dei miei collegamenti ipertestuali è dinamico?**  
+Utilizza i metodi dei fogli di lavoro per determinare dinamicamente gli intervalli in base ai tuoi criteri.
 
-4. **Sono supportati altri formati di fogli di calcolo?**
-   - Aspose.Cells supporta vari formati, tra cui CSV, PDF e altri.
+**Sono supportati altri formati di fogli di calcolo?**  
+Aspose.Cells supporta vari formati, tra cui CSV, PDF e altri.
 
-5. **Come posso risolvere i problemi più comuni con i collegamenti ipertestuali in Aspose.Cells?**
-   - Per indicazioni su messaggi di errore o comportamenti imprevisti, consultare la documentazione ufficiale e i forum.
+**Come posso risolvere i problemi più comuni con i collegamenti ipertestuali in Aspose.Cells?**  
+Per indicazioni su messaggi di errore o comportamenti imprevisti, consultare la documentazione ufficiale e i forum.
 
 ## Risorse
 

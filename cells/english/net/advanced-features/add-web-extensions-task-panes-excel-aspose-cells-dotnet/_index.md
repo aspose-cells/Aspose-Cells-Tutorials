@@ -179,20 +179,20 @@ You now know how to enrich Excel workbooks with web extensions and task panes us
 
 ## FAQ Section
 
-1. **What is a web extension in Excel?**
-   - A web extension integrates an external website or application into an Excel workbook, allowing users to access additional functionalities without leaving Excel.
+**What is a web extension in Excel?**  
+A web extension integrates an external website or application into an Excel workbook, allowing users to access additional functionalities without leaving Excel.
 
-2. **How do I obtain a license for Aspose.Cells?**
-   - Request a temporary license through the [Temporary License](https://purchase.aspose.com/temporary-license/) page. To purchase a full license, visit [Purchase Aspose](https://purchase.aspose.com/buy).
+**How do I obtain a license for Aspose.Cells?**  
+Request a temporary license through the [Temporary License](https://purchase.aspose.com/temporary-license/) page. To purchase a full license, visit [Purchase Aspose](https://purchase.aspose.com/buy).
 
-3. **Can I add multiple task panes to a workbook?**
-   - Yes, you can add multiple task panes and configure them independently for different web extensions.
+**Can I add multiple task panes to a workbook?**  
+Yes, you can add multiple task panes and configure them independently for different web extensions.
 
-4. **Are there any limitations using Aspose.Cells for .NET?**
-   - While Aspose.Cells offers extensive features, it requires proper licensing for full functionality beyond the trial period.
+**Are there any limitations using Aspose.Cells for .NET?**  
+While Aspose.Cells offers extensive features, it requires proper licensing for full functionality beyond the trial period.
 
-5. **How do I troubleshoot issues with task pane visibility?**
-   - Ensure `IsVisible` is set to true and verify your Excel version supports task panes.
+**How do I troubleshoot issues with task pane visibility?**  
+Ensure `IsVisible` is set to true and verify your Excel version supports task panes.
 
 ## Resources
 

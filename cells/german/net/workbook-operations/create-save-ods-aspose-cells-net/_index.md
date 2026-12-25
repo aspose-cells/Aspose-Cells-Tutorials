@@ -166,20 +166,20 @@ Versuchen Sie, die Lösung in einem Testprojekt zu implementieren, um zu sehen, 
 
 ## FAQ-Bereich
 
-1. **Was ist ODS?**
-   - ODS (OpenDocument Spreadsheet) ist ein offenes XML-Dateiformat, das von Tabellenkalkulationsanwendungen verwendet wird, insbesondere von solchen, die auf LibreOffice und OpenOffice basieren.
+**Was ist ODS?**  
+ODS (OpenDocument Spreadsheet) ist ein offenes XML-Dateiformat, das von Tabellenkalkulationsanwendungen verwendet wird, insbesondere von solchen, die auf LibreOffice und OpenOffice basieren.
 
-2. **Wie installiere ich Aspose.Cells für .NET?**
-   - Verwenden Sie den NuGet-Paket-Manager oder die .NET-CLI, wie in diesem Tutorial gezeigt.
+**Wie installiere ich Aspose.Cells für .NET?**  
+Verwenden Sie den NuGet-Paket-Manager oder die .NET-CLI, wie in diesem Tutorial gezeigt.
 
-3. **Was sind ODF-Spezifikationen?**
-   - ODF (OpenDocument Format) ist ein Standard für Dokumentdateien, einschließlich Tabellenkalkulationen, Textdokumenten und Präsentationen.
+**Was sind ODF-Spezifikationen?**  
+ODF (OpenDocument Format) ist ein Standard für Dokumentdateien, einschließlich Tabellenkalkulationen, Textdokumenten und Präsentationen.
 
-4. **Kann ich Aspose.Cells mit anderen Tabellenkalkulationsformaten verwenden?**
-   - Ja, Aspose.Cells unterstützt mehrere Formate wie XLSX, CSV, PDF usw.
+**Kann ich Aspose.Cells mit anderen Tabellenkalkulationsformaten verwenden?**  
+Ja, Aspose.Cells unterstützt mehrere Formate wie XLSX, CSV, PDF usw.
 
-5. **Was passiert, wenn meine ODS-Datei nicht richtig gespeichert wird?**
-   - Stellen Sie sicher, dass Ihre Verzeichnispfade korrekt sind und Sie über die erforderlichen Schreibberechtigungen verfügen. Überprüfen Sie Ihren Code auf Ausnahmen.
+**Was passiert, wenn meine ODS-Datei nicht richtig gespeichert wird?**  
+Stellen Sie sicher, dass Ihre Verzeichnispfade korrekt sind und Sie über die erforderlichen Schreibberechtigungen verfügen. Überprüfen Sie Ihren Code auf Ausnahmen.
 
 ## Ressourcen
 

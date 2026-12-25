@@ -170,20 +170,20 @@ Utforska ytterligare funktioner som tillhandahålls av Aspose.Cells, till exempe
 
 ## FAQ-sektion
 
-1. **Hur hanterar jag stora arbetsböcker med Aspose.Cells?**
-   - Använd strömning och optimera minnesanvändningen genom att bearbeta ett kalkylblad i taget.
-   
-2. **Kan jag ändra diagram i Excel-filer utan att öppna dem?**
-   - Ja, Aspose.Cells låter dig manipulera Excel-innehåll programmatiskt.
+**Hur hanterar jag stora arbetsböcker med Aspose.Cells?**  
+Använd strömning och optimera minnesanvändningen genom att bearbeta ett kalkylblad i taget.
 
-3. **Vad händer om mina dataetiketter överstiger diagrammets storlek?**
-   - Justera formateringsalternativen för etiketter eller överväg alternativa visualiseringsmetoder.
+**Kan jag ändra diagram i Excel-filer utan att öppna dem?**  
+Ja, Aspose.Cells låter dig manipulera Excel-innehåll programmatiskt.
 
-4. **Finns det stöd för andra filformat förutom XLS och XLSX?**
-   - Ja, Aspose.Cells stöder ett brett utbud av kalkylbladsformat.
+**Vad händer om mina dataetiketter överstiger diagrammets storlek?**  
+Justera formateringsalternativen för etiketter eller överväg alternativa visualiseringsmetoder.
 
-5. **Hur hanterar jag licenser i produktionsmiljöer?**
-   - Använd en köpt licens för att säkerställa oavbruten åtkomst till alla funktioner.
+**Finns det stöd för andra filformat förutom XLS och XLSX?**  
+Ja, Aspose.Cells stöder ett brett utbud av kalkylbladsformat.
+
+**Hur hanterar jag licenser i produktionsmiljöer?**  
+Använd en köpt licens för att säkerställa oavbruten åtkomst till alla funktioner.
 
 ## Resurser
 

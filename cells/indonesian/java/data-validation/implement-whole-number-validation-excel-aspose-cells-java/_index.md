@@ -162,16 +162,21 @@ Dengan mengikuti tutorial ini, Anda telah mempelajari cara menginisialisasi buku
 Langkah selanjutnya dapat mencakup penjelajahan jenis validasi data lain yang disediakan oleh Aspose.Cells atau mengintegrasikan fungsi ini ke dalam proyek yang lebih besar.
 
 ## GYIK szekció
-1. **Apa itu Aspose.Cells untuk Java?**
-   - Ini adalah pustaka yang tangguh untuk mengelola berkas Excel secara terprogram tanpa perlu menginstal Microsoft Office.
-2. **Bagaimana saya dapat menguji fitur Aspose.Cells?**
-   - Gunakan versi uji coba gratis untuk menjelajahi dan menguji fungsinya secara ekstensif.
-3. **Dapatkah saya menerapkan berbagai jenis validasi menggunakan Aspose.Cells?**
-   - Ya, selain validasi bilangan bulat, Anda dapat menggunakan tanggal, daftar, panjang teks, dan rumus khusus untuk validasi data.
-4. **Apa saja masalah umum saat menyiapkan Aspose.Cells?**
-   - Pastikan versi pustaka yang benar disertakan dalam dependensi proyek Anda. Verifikasi bahwa berkas lisensi Anda (jika berlaku) dikonfigurasi dengan benar.
-5. **Di mana saya dapat menemukan dokumentasi yang lebih rinci tentang Aspose.Cells?**
-   - Látogassa meg a [Dokumentasi Aspose.Cells untuk Java](https://reference.aspose.com/cells/java/) átfogó útmutatókért és API-referenciákért.
+
+**Apa itu Aspose.Cells untuk Java?**  
+Ini adalah pustaka yang tangguh untuk mengelola berkas Excel secara terprogram tanpa perlu menginstal Microsoft Office.
+
+**Bagaimana saya dapat menguji fitur Aspose.Cells?**  
+Gunakan versi uji coba gratis untuk menjelajahi dan menguji fungsinya secara ekstensif.
+
+**Dapatkah saya menerapkan berbagai jenis validasi menggunakan Aspose.Cells?**  
+Ya, selain validasi bilangan bulat, Anda dapat menggunakan tanggal, daftar, panjang teks, dan rumus khusus untuk validasi data.
+
+**Apa saja masalah umum saat menyiapkan Aspose.Cells?**  
+Pastikan versi pustaka yang benar disertakan dalam dependensi proyek Anda. Verifikasi bahwa berkas lisensi Anda (jika berlaku) dikonfigurasi dengan benar.
+
+**Di mana saya dapat menemukan dokumentasi yang lebih rinci tentang Aspose.Cells?**  
+Látogassa meg a [Dokumentasi Aspose.Cells untuk Java](https://reference.aspose.com/cells/java/) átfogó útmutatókért és API-referenciákért.
 
 ## Erőforrás
 - **Dokumentáció:** https://reference.aspose.com/sel/java/

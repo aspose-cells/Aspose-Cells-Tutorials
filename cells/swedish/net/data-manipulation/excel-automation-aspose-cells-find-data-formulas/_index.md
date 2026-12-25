@@ -143,16 +143,21 @@ Genom att följa den här guiden har du lärt dig hur du använder Aspose.Cells 
 Testa att implementera dessa tekniker idag och upplev kraften i automatiserad Excel-bearbetning på nära håll!
 
 ## FAQ-sektion
-1. **Vad är Aspose.Cells för .NET?**
-   - Ett kraftfullt bibliotek som låter dig arbeta med Excel-filer programmatiskt i en .NET-miljö.
-2. **Hur installerar jag Aspose.Cells för .NET?**
-   - Använd antingen .NET CLI eller NuGet Package Manager enligt beskrivningen ovan.
-3. **Kan jag hitta formler med hjälp av Aspose.Cells?**
-   - Ja, du kan konfigurera sökalternativ för att hitta specifika formler i dina Excel-filer.
-4. **Vilka är några vanliga prestandaproblem med stora datamängder?**
-   - Att söka igenom stora intervall och ineffektiv minneshantering kan sakta ner bearbetningstiderna.
-5. **Hur köper jag en licens för Aspose.Cells?**
-   - Besök [Aspose-köp](https://purchase.aspose.com/buy) sidan för att läsa mer om licensalternativ.
+
+**Vad är Aspose.Cells för .NET?**  
+Ett kraftfullt bibliotek som låter dig arbeta med Excel-filer programmatiskt i en .NET-miljö.
+
+**Hur installerar jag Aspose.Cells för .NET?**  
+Använd antingen .NET CLI eller NuGet Package Manager enligt beskrivningen ovan.
+
+**Kan jag hitta formler med hjälp av Aspose.Cells?**  
+Ja, du kan konfigurera sökalternativ för att hitta specifika formler i dina Excel-filer.
+
+**Vilka är några vanliga prestandaproblem med stora datamängder?**  
+Att söka igenom stora intervall och ineffektiv minneshantering kan sakta ner bearbetningstiderna.
+
+**Hur köper jag en licens för Aspose.Cells?**  
+Besök [Aspose-köp](https://purchase.aspose.com/buy) sidan för att läsa mer om licensalternativ.
 
 ## Resurser
 - **Dokumentation:** Utforska detaljerade guider på [Aspose-dokumentation](https://reference.aspose.com/cells/net/).

@@ -140,13 +140,18 @@ Podczas używania Aspose.Cells dla Java:
 tym samouczku dowiedziałeś się, jak zabezpieczyć skoroszyty programu Excel za pomocą Aspose.Cells for Java. Stosując ochronę hasłem i szyfrowanie, możesz skutecznie chronić poufne informacje. Aby uzyskać dalsze informacje, rozważ eksperymentowanie z innymi funkcjami Aspose.Cells lub zintegrowanie go z większymi aplikacjami. Miłego kodowania!
 
 ## Sekcja FAQ
-1. **Jaki jest cel ustawiania hasła w skoroszycie programu Excel?**
-   - Ustawienie hasła ogranicza dostęp do skoroszytu, zapewniając, że tylko autoryzowani użytkownicy będą mogli go otwierać i przeglądać jego zawartość.
-2. **W jaki sposób szyfrowanie zwiększa bezpieczeństwo skoroszytu?**
-   - Szyfrowanie przekształca dane do formatu niemożliwego do odczytania bez kluczy deszyfrujących, chroniąc je przed nieautoryzowanym dostępem, nawet jeśli pliki zostaną przechwycone lub skradzione.
-3. **Czy mogę używać Aspose.Cells for Java w projektach komercyjnych?**
-   - Tak, Aspose.Cells można używać komercyjnie po zakupieniu odpowiedniej licencji [Postawić](https://purchase.aspose.com/buy).
-4. **Co mam zrobić, jeśli skoroszyt nie zostanie zapisany po zaszyfrowaniu?**
-   - Sprawdź, czy wszystkie ścieżki są poprawnie określone i czy masz uprawnienia do zapisu w katalogu wyjściowym.
-5. **Czy Aspose.Cells jest kompatybilny z różnymi wersjami plików Excel?**
-   - Tak, Aspose.Cells obsługuje szeroką gamę formatów plików Excel, w tym starsze wersje, takie jak `.xls` nowsze takie jak `.xlsx`.
+
+**Jaki jest cel ustawiania hasła w skoroszycie programu Excel?**  
+Ustawienie hasła ogranicza dostęp do skoroszytu, zapewniając, że tylko autoryzowani użytkownicy będą mogli go otwierać i przeglądać jego zawartość.
+
+**W jaki sposób szyfrowanie zwiększa bezpieczeństwo skoroszytu?**  
+Szyfrowanie przekształca dane do formatu niemożliwego do odczytania bez kluczy deszyfrujących, chroniąc je przed nieautoryzowanym dostępem, nawet jeśli pliki zostaną przechwycone lub skradzione.
+
+**Czy mogę używać Aspose.Cells for Java w projektach komercyjnych?**  
+Tak, Aspose.Cells można używać komercyjnie po zakupieniu odpowiedniej licencji [Postawić](https://purchase.aspose.com/buy).
+
+**Co mam zrobić, jeśli skoroszyt nie zostanie zapisany po zaszyfrowaniu?**  
+Sprawdź, czy wszystkie ścieżki są poprawnie określone i czy masz uprawnienia do zapisu w katalogu wyjściowym.
+
+**Czy Aspose.Cells jest kompatybilny z różnymi wersjami plików Excel?**  
+Tak, Aspose.Cells obsługuje szeroką gamę formatów plików Excel, w tym starsze wersje, takie jak `.xls` nowsze takie jak `.xlsx`.

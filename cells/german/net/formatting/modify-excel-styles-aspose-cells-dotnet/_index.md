@@ -145,20 +145,20 @@ Sind Sie bereit, Ihre Excel-Kenntnisse zu verbessern? Implementieren Sie diese L
 
 ## FAQ-Bereich
 
-1. **Wie installiere ich Aspose.Cells in meinem Projekt?**  
-   Verwenden Sie entweder .NET CLI oder Package Manager, wie im Setup-Abschnitt gezeigt.
+**Wie installiere ich Aspose.Cells in meinem Projekt?**  
+Verwenden Sie entweder .NET CLI oder Package Manager, wie im Setup-Abschnitt gezeigt.
 
-2. **Kann ich Stile auf ganze Zeilen oder Spalten anwenden?**  
-   Ja, indem Sie Bereiche definieren, die ganze Zeilen oder Spalten abdecken, und Stile ähnlich wie bei Zellen anwenden.
+**Kann ich Stile auf ganze Zeilen oder Spalten anwenden?**  
+Ja, indem Sie Bereiche definieren, die ganze Zeilen oder Spalten abdecken, und Stile ähnlich wie bei Zellen anwenden.
 
-3. **Was ist, wenn meine Stiländerungen nicht berücksichtigt werden?**  
-   Stellen Sie sicher, dass Sie Ihre Arbeitsmappe speichern, nachdem Sie Änderungen vorgenommen haben. `workbook.Save()` Verfahren.
+**Was ist, wenn meine Stiländerungen nicht berücksichtigt werden?**  
+Stellen Sie sicher, dass Sie Ihre Arbeitsmappe speichern, nachdem Sie Änderungen vorgenommen haben. `workbook.Save()` Verfahren.
 
-4. **Wie verarbeite ich große Excel-Dateien mit Aspose.Cells?**  
-   Optimieren Sie die Leistung, indem Sie Stile nur dort anwenden, wo es nötig ist, und den Speicher effektiv verwalten.
+**Wie verarbeite ich große Excel-Dateien mit Aspose.Cells?**  
+Optimieren Sie die Leistung, indem Sie Stile nur dort anwenden, wo es nötig ist, und den Speicher effektiv verwalten.
 
-5. **Gibt es eine Begrenzung für die Anzahl der benutzerdefinierten Stile, die ich erstellen kann?**  
-   Es gibt keine feste Grenze, aber gehen Sie mit den Stilen umsichtig um, um die Übersichtlichkeit Ihrer Tabellen zu wahren.
+**Gibt es eine Begrenzung für die Anzahl der benutzerdefinierten Stile, die ich erstellen kann?**  
+Es gibt keine feste Grenze, aber gehen Sie mit den Stilen umsichtig um, um die Übersichtlichkeit Ihrer Tabellen zu wahren.
 
 ## Ressourcen
 

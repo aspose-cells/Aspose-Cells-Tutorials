@@ -113,16 +113,21 @@ Bu kılavuzda, Aspose.Cells for .NET kullanarak Excel dosyalarınızı etkileşi
 **Sonraki Adımlar**: Projelerinizi daha da geliştirmek için diğer kontrol türlerini ekleyerek denemeler yapın veya Aspose.Cells'in gelişmiş özelliklerini keşfedin.
 
 ## SSS Bölümü
-1. **.NET Core projesi için Aspose.Cells'i nasıl kurarım?**
-   - Kullanın `.NET CLI` emretmek: `dotnet add package Aspose.Cells`.
-2. **Birden fazla hücreyi tek bir onay kutusuna bağlayabilir miyim?**
-   - Birden fazla hücreyi doğrudan birbirine bağlayamazsınız ancak benzer işlevselliği elde etmek için VBA veya betikler kullanabilirsiniz.
-3. **Onay kutum Excel'de görünmezse ne olur?**
-   - Çalışma sayfanızın dizininin doğru olduğundan emin olun ve boyutların elektronik tablonun görünür aralığında görünürlüğe izin verdiğinden emin olun.
-4. **Ekleyebileceğim onay kutusu sayısında bir sınır var mı?**
-   - Açık bir sınır yoktur, ancak aşırı kontroller performansı düşürebilir; kaynakları akıllıca yönetin.
-5. **Aspose.Cells for .NET çevrimdışı çalışabilir mi?**
-   - Evet, kurulumu yapılıp lisanslandıktan sonra internet bağlantısına ihtiyaç duymadan kullanabilirsiniz.
+
+**.NET Core projesi için Aspose.Cells'i nasıl kurarım?**  
+Kullanın `.NET CLI` emretmek: `dotnet add package Aspose.Cells`.
+
+**Birden fazla hücreyi tek bir onay kutusuna bağlayabilir miyim?**  
+Birden fazla hücreyi doğrudan birbirine bağlayamazsınız ancak benzer işlevselliği elde etmek için VBA veya betikler kullanabilirsiniz.
+
+**Onay kutum Excel'de görünmezse ne olur?**  
+Çalışma sayfanızın dizininin doğru olduğundan emin olun ve boyutların elektronik tablonun görünür aralığında görünürlüğe izin verdiğinden emin olun.
+
+**Ekleyebileceğim onay kutusu sayısında bir sınır var mı?**  
+Açık bir sınır yoktur, ancak aşırı kontroller performansı düşürebilir; kaynakları akıllıca yönetin.
+
+**Aspose.Cells for .NET çevrimdışı çalışabilir mi?**  
+Evet, kurulumu yapılıp lisanslandıktan sonra internet bağlantısına ihtiyaç duymadan kullanabilirsiniz.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/)

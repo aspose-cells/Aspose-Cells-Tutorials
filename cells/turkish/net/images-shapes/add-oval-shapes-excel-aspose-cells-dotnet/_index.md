@@ -215,16 +215,20 @@ Bu eğitimde, .NET için Aspose.Cells kullanarak Excel çalışma sayfalarına o
 
 ## SSS Bölümü
 
-1. **Lisans olmadan Aspose.Cells'i kullanabilir miyim?**
-   - Evet, ancak bazı sınırlamalarla. Test amaçlı bir deneme sürümü mevcuttur.
-2. **Oval bir şeklin rengini nasıl değiştiririm?**
-   - Kullanın `FillFormat` Dolgu rengini ve stilini özelleştirmek için özellik.
-3. **Oval bir şeklin içine metin eklemek mümkün müdür?**
-   - Evet, Aspose.Cells' API'sini kullanarak ovallerin içine metin şekilleri ekleyebilirsiniz.
-4. **Bu işlemi birden fazla dosya için otomatikleştirebilir miyim?**
-   - Kesinlikle, dosya kümeniz arasında dolaşın ve bu yöntemleri programlı olarak uygulayın.
-5. **Aspose.Cells'i çalıştırmak için sistem gereksinimleri nelerdir?**
-   - .NET Core ve .NET 5/6 dahil olmak üzere .NET Framework 2.0 ve üzeri sürümleri destekler.
+**Lisans olmadan Aspose.Cells'i kullanabilir miyim?**  
+Evet, ancak bazı sınırlamalarla. Test amaçlı bir deneme sürümü mevcuttur.
+
+**Oval bir şeklin rengini nasıl değiştiririm?**  
+Kullanın `FillFormat` Dolgu rengini ve stilini özelleştirmek için özellik.
+
+**Oval bir şeklin içine metin eklemek mümkün müdür?**  
+Evet, Aspose.Cells' API'sini kullanarak ovallerin içine metin şekilleri ekleyebilirsiniz.
+
+**Bu işlemi birden fazla dosya için otomatikleştirebilir miyim?**  
+Kesinlikle, dosya kümeniz arasında dolaşın ve bu yöntemleri programlı olarak uygulayın.
+
+**Aspose.Cells'i çalıştırmak için sistem gereksinimleri nelerdir?**  
+.NET Core ve .NET 5/6 dahil olmak üzere .NET Framework 2.0 ve üzeri sürümleri destekler.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/)

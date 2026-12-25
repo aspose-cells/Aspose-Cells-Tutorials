@@ -122,16 +122,21 @@ Bu kılavuzu takip ederek, FileStreams kullanarak Excel dosyalarını nasıl etk
 Yeteneklerinizi daha da geliştirmek için Aspose.Cells'in ek özelliklerini keşfedin veya veritabanları veya web uygulamaları gibi diğer sistemlerle entegre edin. Olasılıklar çok geniş!
 
 ## SSS Bölümü
-1. **Büyük Excel dosyalarını nasıl idare edebilirim?** 
-   Dosyayı parçalar halinde işlemeyi ve Aspose'un büyük veri kümelerini işlemek için optimize edilmiş yöntemlerinden yararlanmayı düşünün.
-2. **Bu yöntemi .xlsx dosyaları için de kullanabilir miyim?**
-   Evet, Aspose.Cells her ikisini de destekler `.xls` Ve `.xlsx` Biçimlendirmeleri sorunsuz bir şekilde gerçekleştirir.
-3. **Excel dosyam başka bir işlem tarafından kilitlenirse ne olur?**
-   Akış hatalarını önlemek için başka hiçbir uygulama veya işlemin dosyayı aynı anda kullanmadığından emin olun.
-4. **.NET uygulamalarında sayfa sonlarını doğrudan önizlemenin bir yolu var mı?**
-   Aspose.Cells doğrudan görselleştirme sağlamasa da, etkinleştirebilirsiniz `IsPageBreakPreview` Uyumlu görüntüleyicilerde Excel'de görüntülenmesi için.
-5. **Aspose.Cells hakkında daha fazla kaynağı nerede bulabilirim?**
-   Ziyaret edin [Aspose.Cells belgeleri](https://reference.aspose.com/cells/net/) ve ek rehberlik için destek forumu.
+
+**Büyük Excel dosyalarını nasıl idare edebilirim?**  
+Dosyayı parçalar halinde işlemeyi ve Aspose'un büyük veri kümelerini işlemek için optimize edilmiş yöntemlerinden yararlanmayı düşünün.
+
+**Bu yöntemi .xlsx dosyaları için de kullanabilir miyim?**  
+Evet, Aspose.Cells her ikisini de destekler `.xls` Ve `.xlsx` Biçimlendirmeleri sorunsuz bir şekilde gerçekleştirir.
+
+**Excel dosyam başka bir işlem tarafından kilitlenirse ne olur?**  
+Akış hatalarını önlemek için başka hiçbir uygulama veya işlemin dosyayı aynı anda kullanmadığından emin olun.
+
+**.NET uygulamalarında sayfa sonlarını doğrudan önizlemenin bir yolu var mı?**  
+Aspose.Cells doğrudan görselleştirme sağlamasa da, etkinleştirebilirsiniz `IsPageBreakPreview` Uyumlu görüntüleyicilerde Excel'de görüntülenmesi için.
+
+**Aspose.Cells hakkında daha fazla kaynağı nerede bulabilirim?**  
+Ziyaret edin [Aspose.Cells belgeleri](https://reference.aspose.com/cells/net/) ve ek rehberlik için destek forumu.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/cells/net/)

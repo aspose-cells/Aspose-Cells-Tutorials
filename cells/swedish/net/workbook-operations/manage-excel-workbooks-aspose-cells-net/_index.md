@@ -130,16 +130,22 @@ Du har nu lärt dig hur du hanterar Excel-arbetsböcker med Aspose.Cells för .N
 - Försök att implementera anpassade lösningar som är skräddarsydda efter dina affärsbehov.
 Redo att ta dina Excel-kunskaper till nästa nivå? Börja experimentera med Aspose.Cells idag!
 ## FAQ-sektion
-1. **Vad används Aspose.Cells för .NET till?**
-   - Det är ett kraftfullt bibliotek för att skapa, modifiera och spara Excel-filer programmatiskt i .NET-applikationer.
-2. **Kan jag använda Aspose.Cells gratis?**
-   - Du kan börja med en [gratis provperiod](https://releases.aspose.com/cells/net/), vilket inkluderar tillfällig åtkomst till alla funktioner.
-3. **Hur sparar jag en Excel-fil som SVG med hjälp av Aspose.Cells?**
-   - Använd `Save` metod med `.svg` format, och anger endast det aktiva kalkylbladet för rendering.
-4. **Vilka är några vanliga användningsområden för Aspose.Cells i affärsapplikationer?**
-   - Automatiserad datarapportering, kalkylbladsgenerering baserat på dynamiska indata och storskalig datatransformation.
-5. **Var kan jag hitta stöd om jag stöter på problem?**
-   - Kolla in [Aspose-forumet](https://forum.aspose.com/c/cells/9) för communitysupport eller kontakta Aspose-supporten direkt.
+
+**Vad används Aspose.Cells för .NET till?**  
+Det är ett kraftfullt bibliotek för att skapa, modifiera och spara Excel-filer programmatiskt i .NET-applikationer.
+
+**Kan jag använda Aspose.Cells gratis?**  
+Du kan börja med en [gratis provperiod](https://releases.aspose.com/cells/net/), vilket inkluderar tillfällig åtkomst till alla funktioner.
+
+**Hur sparar jag en Excel-fil som SVG med hjälp av Aspose.Cells?**  
+Använd `Save` metod med `.svg` format, och anger endast det aktiva kalkylbladet för rendering.
+
+**Vilka är några vanliga användningsområden för Aspose.Cells i affärsapplikationer?**  
+Automatiserad datarapportering, kalkylbladsgenerering baserat på dynamiska indata och storskalig datatransformation.
+
+**Var kan jag hitta stöd om jag stöter på problem?**  
+Kolla in [Aspose-forumet](https://forum.aspose.com/c/cells/9) för communitysupport eller kontakta Aspose-supporten direkt.
+
 ## Resurser
 - **Dokumentation:** [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/)
 - **Nedladdningsbibliotek:** [Aspose-utgåvor](https://releases.aspose.com/cells/net/)

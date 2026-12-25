@@ -120,20 +120,20 @@ Essayez d’implémenter cette solution dans vos projets pour voir comment elle 
 
 ## Section FAQ
 
-1. **Quelle est l’utilisation principale des info-bulles dans la conversion HTML ?**
-   - Les info-bulles fournissent un contexte et des informations supplémentaires, améliorant l'interaction de l'utilisateur sans encombrer l'espace visuel.
+**Quelle est l’utilisation principale des info-bulles dans la conversion HTML ?**  
+Les info-bulles fournissent un contexte et des informations supplémentaires, améliorant l'interaction de l'utilisateur sans encombrer l'espace visuel.
 
-2. **Comment résoudre les problèmes liés à l’installation d’Aspose.Cells ?**
-   - Assurez-vous que la bonne version .NET est installée et que les références de votre projet sont à jour.
+**Comment résoudre les problèmes liés à l’installation d’Aspose.Cells ?**  
+Assurez-vous que la bonne version .NET est installée et que les références de votre projet sont à jour.
 
-3. **Puis-je convertir efficacement de gros fichiers Excel en HTML ?**
-   - Oui, en optimisant l’utilisation des ressources et en gérant efficacement la mémoire, comme indiqué dans les considérations relatives aux performances.
+**Puis-je convertir efficacement de gros fichiers Excel en HTML ?**  
+Oui, en optimisant l’utilisation des ressources et en gérant efficacement la mémoire, comme indiqué dans les considérations relatives aux performances.
 
-4. **Existe-t-il une limite de taille de fichier pour la conversion ?**
-   - Aspose.Cells prend en charge les fichiers volumineux, mais les performances peuvent varier en fonction des ressources système.
+**Existe-t-il une limite de taille de fichier pour la conversion ?**  
+Aspose.Cells prend en charge les fichiers volumineux, mais les performances peuvent varier en fonction des ressources système.
 
-5. **Comment puis-je demander un permis temporaire ?**
-   - Visitez le [Site Web d'Aspose](https://purchase.aspose.com/temporary-license/) pour demander un permis temporaire.
+**Comment puis-je demander un permis temporaire ?**  
+Visitez le [Site Web d'Aspose](https://purchase.aspose.com/temporary-license/) pour demander un permis temporaire.
 
 ## Ressources
 - **Documentation**: Explorez des guides détaillés et des références API sur [Documentation Aspose](https://reference.aspose.com/cells/net/).

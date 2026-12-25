@@ -109,16 +109,22 @@ workbook.save(dataDir + "CreateStyleobject_out.xlsx");
 現在，您已經掌握了使用 Aspose.Cells for Java 建立和套用自訂樣式。這為以程式設計方式增強您的 Excel 檔案開闢了無限的可能性，使其更加專業且使用者友好。
 下一步包括探索 Aspose.Cells 的其他功能或將其整合到更大的系統中以進一步自動化您的工作流程。嘗試不同的風格和配置，看看哪種最適合您的需求。
 ## 常見問題部分
-1. **哪些版本的 Java 與 Aspose.Cells 相容？**
-   - 建議使用 JDK 8 或更高版本以獲得最佳效能。
-2. **如何變更儲存格的背景顏色？**
-   - 使用 `style.setForegroundColor(Color.getYourChoice());` 設定特定的顏色。
-3. **我可以在一個工作簿中套用多種樣式嗎？**
-   - 是的，您可以根據需要建立和套用不同的樣式物件。
-4. **Aspose.Cells 適合大型資料集嗎？**
-   - 當然，只要採取適當的記憶體管理措施。
-5. **如果遇到問題，我可以在哪裡獲得支援？**
-   - 訪問 [Aspose.Cells 論壇](https://forum.aspose.com/c/cells/9) 尋求社區和專業援助。
+
+**哪些版本的 Java 與 Aspose.Cells 相容？**  
+建議使用 JDK 8 或更高版本以獲得最佳效能。
+
+**如何變更儲存格的背景顏色？**  
+使用 `style.setForegroundColor(Color.getYourChoice());` 設定特定的顏色。
+
+**我可以在一個工作簿中套用多種樣式嗎？**  
+是的，您可以根據需要建立和套用不同的樣式物件。
+
+**Aspose.Cells 適合大型資料集嗎？**  
+當然，只要採取適當的記憶體管理措施。
+
+**如果遇到問題，我可以在哪裡獲得支援？**  
+訪問 [Aspose.Cells 論壇](https://forum.aspose.com/c/cells/9) 尋求社區和專業援助。
+
 ## 資源
 - [文件](https://reference.aspose.com/cells/java/)
 - [下載 Aspose.Cells](https://releases.aspose.com/cells/java/)

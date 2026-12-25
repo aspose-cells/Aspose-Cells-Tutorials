@@ -123,16 +123,21 @@ In questa guida, abbiamo esplorato come Aspose.Cells per .NET semplifica le oper
 **Prossimi passi:** Esplora funzionalità aggiuntive, come le opzioni di esportazione dei dati o la manipolazione degli stili, per sfruttare ulteriormente la potenza di Aspose.Cells.
 
 ## Sezione FAQ
-1. **Qual è la differenza tra una licenza temporanea e un acquisto completo?**
-   - Una licenza temporanea consente test estesi con accesso a tutte le funzionalità, mentre una licenza acquistata supporta l'uso in produzione senza limitazioni di tempo.
-2. **Posso caricare più cartelle di lavoro contemporaneamente?**
-   - Sì, ma fai attenzione all'utilizzo della memoria. Ogni `Workbook` l'istanza consuma risorse.
-3. **Come posso tracciare i precedenti per un intero intervallo anziché per una singola cella?**
-   - Utilizzare il `GetPrecedents()` su ogni cella all'interno dell'intervallo desiderato o iterare sulle celle a livello di programmazione.
-4. **Cosa succede se la mia cartella di lavoro non si carica correttamente?**
-   - Assicurati che i percorsi dei file siano corretti e di disporre di autorizzazioni sufficienti per la lettura dei file. Verifica inoltre la presenza di problemi di compatibilità con le versioni di Excel.
-5. **Aspose.Cells .NET è adatto ad applicazioni aziendali su larga scala?**
-   - Sì, le sue ottimizzazioni delle prestazioni e il ricco set di funzionalità lo rendono ideale per progetti di livello aziendale che richiedono solide capacità di gestione dei dati.
+
+**Qual è la differenza tra una licenza temporanea e un acquisto completo?**  
+Una licenza temporanea consente test estesi con accesso a tutte le funzionalità, mentre una licenza acquistata supporta l'uso in produzione senza limitazioni di tempo.
+
+**Posso caricare più cartelle di lavoro contemporaneamente?**  
+Sì, ma fai attenzione all'utilizzo della memoria. Ogni `Workbook` l'istanza consuma risorse.
+
+**Come posso tracciare i precedenti per un intero intervallo anziché per una singola cella?**  
+Utilizzare il `GetPrecedents()` su ogni cella all'interno dell'intervallo desiderato o iterare sulle celle a livello di programmazione.
+
+**Cosa succede se la mia cartella di lavoro non si carica correttamente?**  
+Assicurati che i percorsi dei file siano corretti e di disporre di autorizzazioni sufficienti per la lettura dei file. Verifica inoltre la presenza di problemi di compatibilità con le versioni di Excel.
+
+**Aspose.Cells .NET è adatto ad applicazioni aziendali su larga scala?**  
+Sì, le sue ottimizzazioni delle prestazioni e il ricco set di funzionalità lo rendono ideale per progetti di livello aziendale che richiedono solide capacità di gestione dei dati.
 
 ## Risorse
 - [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/net/)

@@ -135,16 +135,21 @@ Neste tutorial, você aprendeu a definir alturas de linhas em uma planilha do Ex
 Experimente outros recursos do Aspose.Cells para automatizar e otimizar ainda mais suas tarefas em planilhas. Explore a documentação para funcionalidades mais avançadas!
 
 ## Seção de perguntas frequentes
-1. **Como defino alturas de linhas individuais?**
-   - Usar `getCells().setRowHeight(row, height)` método onde `row` é o índice e `height` em pontos.
-2. **Posso ajustar as larguras das colunas de forma semelhante?**
-   - Sim, use `setColumnWidth(columnIndex, widthInPoints)` para colunas.
-3. **E se minha versão do Aspose.Cells estiver desatualizada?**
-   - Atualize suas dependências para a versão estável mais recente para acessar novos recursos e correções de bugs.
-4. **Como lidar com exceções durante operações de arquivo?**
-   - Implemente blocos try-catch em torno de operações de arquivo para gerenciar erros com elegância.
-5. **Onde posso encontrar mais exemplos de uso do Aspose.Cells?**
-   - Explore o site oficial [Referência Java Aspose.Cells](https://reference.aspose.com/cells/java/) para guias abrangentes e exemplos de código.
+
+**Como defino alturas de linhas individuais?**  
+Usar `getCells().setRowHeight(row, height)` método onde `row` é o índice e `height` em pontos.
+
+**Posso ajustar as larguras das colunas de forma semelhante?**  
+Sim, use `setColumnWidth(columnIndex, widthInPoints)` para colunas.
+
+**E se minha versão do Aspose.Cells estiver desatualizada?**  
+Atualize suas dependências para a versão estável mais recente para acessar novos recursos e correções de bugs.
+
+**Como lidar com exceções durante operações de arquivo?**  
+Implemente blocos try-catch em torno de operações de arquivo para gerenciar erros com elegância.
+
+**Onde posso encontrar mais exemplos de uso do Aspose.Cells?**  
+Explore o site oficial [Referência Java Aspose.Cells](https://reference.aspose.com/cells/java/) para guias abrangentes e exemplos de código.
 
 ## Recursos
 - **Documentação**: [Referência Java Aspose.Cells](https://reference.aspose.com/cells/java/)

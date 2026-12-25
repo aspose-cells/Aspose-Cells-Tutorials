@@ -154,20 +154,20 @@ Nyugodtan alkalmazd ezt a megoldást a projektjeidben, és fedezd fel az Aspose.
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells .NET-hez?**
-   - Ez egy hatékony könyvtár, amely lehetővé teszi a fejlesztők számára Excel-fájlok létrehozását, kezelését és konvertálását .NET-alkalmazásokban.
+**Mi az Aspose.Cells .NET-hez?**  
+Ez egy hatékony könyvtár, amely lehetővé teszi a fejlesztők számára Excel-fájlok létrehozását, kezelését és konvertálását .NET-alkalmazásokban.
 
-2. **Használhatom az Aspose.Cells-t licenc vásárlása nélkül?**
-   - Igen, elkezdheti egy ingyenes próbaverzióval, vagy kérhet ideiglenes licencet a teljes funkciók ideiglenes eléréséhez.
+**Használhatom az Aspose.Cells-t licenc vásárlása nélkül?**  
+Igen, elkezdheti egy ingyenes próbaverzióval, vagy kérhet ideiglenes licencet a teljes funkciók ideiglenes eléréséhez.
 
-3. **Lehetséges más formátumokat konvertálni az Aspose.Cells használatával?**
-   - Abszolút! Az Aspose.Cells számos fájlformátumot támogat, beleértve a CSV-t, PDF-et és egyebeket.
+**Lehetséges más formátumokat konvertálni az Aspose.Cells használatával?**  
+Abszolút! Az Aspose.Cells számos fájlformátumot támogat, beleértve a CSV-t, PDF-et és egyebeket.
 
-4. **Hogyan kezelhetem a nagy Excel fájlokat az alkalmazásomban?**
-   - Használjon memóriakezelési technikákat, például az objektumok megfelelő megsemmisítését, és fontolja meg az adatok darabokban történő feldolgozását.
+**Hogyan kezelhetem a nagy Excel fájlokat az alkalmazásomban?**  
+Használjon memóriakezelési technikákat, például az objektumok megfelelő megsemmisítését, és fontolja meg az adatok darabokban történő feldolgozását.
 
-5. **Automatizálható ez az átalakítási folyamat egy üzleti munkafolyamatban?**
-   - Igen, olyan rendszerekkel való integráció révén, mint a CRM vagy az adatbázisok, automatizálhatja a prezentációk létrehozását élő adatokból.
+**Automatizálható ez az átalakítási folyamat egy üzleti munkafolyamatban?**  
+Igen, olyan rendszerekkel való integráció révén, mint a CRM vagy az adatbázisok, automatizálhatja a prezentációk létrehozását élő adatokból.
 
 ## Erőforrás
 

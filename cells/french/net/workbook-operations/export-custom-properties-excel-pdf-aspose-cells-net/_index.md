@@ -179,20 +179,20 @@ Prêt à améliorer vos compétences ? Essayez d'appliquer ces techniques à vo
 
 ## Section FAQ
 
-1. **Que sont les propriétés personnalisées dans Excel ?**
-   - Les propriétés personnalisées sont des éléments de métadonnées ajoutés à un fichier Excel pour un stockage d'informations supplémentaires au-delà des données standard.
-   
-2. **Puis-je exporter uniquement des propriétés personnalisées spécifiques ?**
-   - Oui, vous pouvez configurer les propriétés à inclure à l'aide de `PdfSaveOptions`.
-   
-3. **Aspose.Cells est-il gratuit et peut être utilisé indéfiniment ?**
-   - Une version d'essai est disponible, mais l'accès complet nécessite l'achat d'une licence ou une demande de licence temporaire.
+**Que sont les propriétés personnalisées dans Excel ?**  
+Les propriétés personnalisées sont des éléments de métadonnées ajoutés à un fichier Excel pour un stockage d'informations supplémentaires au-delà des données standard.
 
-4. **Comment gérer efficacement les fichiers Excel volumineux avec Aspose.Cells ?**
-   - Utilisez des techniques de streaming et optimisez vos paramètres PdfSaveOptions pour de meilleures performances.
+**Puis-je exporter uniquement des propriétés personnalisées spécifiques ?**  
+Oui, vous pouvez configurer les propriétés à inclure à l'aide de `PdfSaveOptions`.
 
-5. **Où puis-je trouver de l’aide si je rencontre des problèmes ?**
-   - Visitez le [Forum Aspose](https://forum.aspose.com/c/cells/9) pour l'assistance communautaire et professionnelle.
+**Aspose.Cells est-il gratuit et peut être utilisé indéfiniment ?**  
+Une version d'essai est disponible, mais l'accès complet nécessite l'achat d'une licence ou une demande de licence temporaire.
+
+**Comment gérer efficacement les fichiers Excel volumineux avec Aspose.Cells ?**  
+Utilisez des techniques de streaming et optimisez vos paramètres PdfSaveOptions pour de meilleures performances.
+
+**Où puis-je trouver de l’aide si je rencontre des problèmes ?**  
+Visitez le [Forum Aspose](https://forum.aspose.com/c/cells/9) pour l'assistance communautaire et professionnelle.
 
 ## Ressources
 

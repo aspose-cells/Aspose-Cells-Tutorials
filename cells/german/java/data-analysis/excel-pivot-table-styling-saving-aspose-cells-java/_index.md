@@ -186,16 +186,20 @@ In diesem Tutorial haben Sie gelernt, wie Sie Excel-Dateien mit Aspose.Cells fü
 
 ## FAQ-Bereich
 
-1. **Kann ich mehrere Pivot-Tabellen gleichzeitig formatieren?**
-   - Ja, durchlaufen Sie alle Pivot-Tabellen in einem Arbeitsblatt und wenden Sie nach Bedarf Stile an.
-2. **Wie verarbeite ich große Arbeitsmappen ohne Leistungsprobleme?**
-   - Optimieren Sie, indem Sie Daten in kleineren Segmenten verarbeiten oder Funktionen wie Streaming verwenden, um den Speicherbedarf zu reduzieren.
-3. **Ist es möglich, Schriftarten und Hintergrundfarben anzupassen?**
-   - Absolut, Aspose.Cells ermöglicht umfassendes Styling, einschließlich Schriftarten, Rahmen und mehr.
-4. **Was ist, wenn der Arbeitsblattname Sonderzeichen enthält?**
-   - Stellen Sie sicher, dass Ihr Code solche Fälle richtig behandelt, indem Sie geeignete Techniken zum Escapen oder Codieren von Zeichenfolgen verwenden.
-5. **Kann ich eine Pivot-Tabelle nach dem Anwenden von Änderungen auf ihren ursprünglichen Stil zurücksetzen?**
-   - Zum Zurücksetzen von Stilen müssen Sie den ursprünglichen Zustand speichern, bevor Sie Änderungen vornehmen, und ihn dann bei Bedarf wiederherstellen.
+**Kann ich mehrere Pivot-Tabellen gleichzeitig formatieren?**  
+Ja, durchlaufen Sie alle Pivot-Tabellen in einem Arbeitsblatt und wenden Sie nach Bedarf Stile an.
+
+**Wie verarbeite ich große Arbeitsmappen ohne Leistungsprobleme?**  
+Optimieren Sie, indem Sie Daten in kleineren Segmenten verarbeiten oder Funktionen wie Streaming verwenden, um den Speicherbedarf zu reduzieren.
+
+**Ist es möglich, Schriftarten und Hintergrundfarben anzupassen?**  
+Absolut, Aspose.Cells ermöglicht umfassendes Styling, einschließlich Schriftarten, Rahmen und mehr.
+
+**Was ist, wenn der Arbeitsblattname Sonderzeichen enthält?**  
+Stellen Sie sicher, dass Ihr Code solche Fälle richtig behandelt, indem Sie geeignete Techniken zum Escapen oder Codieren von Zeichenfolgen verwenden.
+
+**Kann ich eine Pivot-Tabelle nach dem Anwenden von Änderungen auf ihren ursprünglichen Stil zurücksetzen?**  
+Zum Zurücksetzen von Stilen müssen Sie den ursprünglichen Zustand speichern, bevor Sie Änderungen vornehmen, und ihn dann bei Bedarf wiederherstellen.
 
 ## Ressourcen
 - [Aspose.Cells Java-Dokumentation](https://reference.aspose.com/cells/java/)

@@ -119,16 +119,21 @@ Du har nu bemästrat hur man lägger till Word Art-text med inbyggda stilar i Ex
 Redo att förbättra dina Excel-dokument? Dyk ner i [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/) för mer avancerade funktioner!
 
 ## FAQ-sektion
-1. **Kan jag anpassa Word Art-stilar ytterligare?**
-   - Medan inbyggda stilar erbjuder en snabb start, tillåter Aspose.Cells detaljerad anpassning om du behöver det.
-2. **Finns det en gräns för antalet Word Art-element per ark?**
-   - Det finns ingen hård gräns, men prestandan kan försämras vid överdriven användning.
-3. **Hur uppdaterar jag mitt Aspose.Cells-bibliotek?**
-   - Använd NuGet-kommandon eller ladda ner den senaste versionen från [Asposes utgivningssida](https://releases.aspose.com/cells/net/).
-4. **Kan Word Art användas i Excel Online?**
-   - Ja, så länge du sparar den i ett kompatibelt format som .xlsx.
-5. **Vad händer om jag inte har en licens för Aspose.Cells?**
-   - Biblioteket kommer fortfarande att fungera men med begränsningar, såsom vattenstämplar och begränsningar för vissa funktioner.
+
+**Kan jag anpassa Word Art-stilar ytterligare?**  
+Medan inbyggda stilar erbjuder en snabb start, tillåter Aspose.Cells detaljerad anpassning om du behöver det.
+
+**Finns det en gräns för antalet Word Art-element per ark?**  
+Det finns ingen hård gräns, men prestandan kan försämras vid överdriven användning.
+
+**Hur uppdaterar jag mitt Aspose.Cells-bibliotek?**  
+Använd NuGet-kommandon eller ladda ner den senaste versionen från [Asposes utgivningssida](https://releases.aspose.com/cells/net/).
+
+**Kan Word Art användas i Excel Online?**  
+Ja, så länge du sparar den i ett kompatibelt format som .xlsx.
+
+**Vad händer om jag inte har en licens för Aspose.Cells?**  
+Biblioteket kommer fortfarande att fungera men med begränsningar, såsom vattenstämplar och begränsningar för vissa funktioner.
 
 ## Resurser
 - **Dokumentation**: [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/)

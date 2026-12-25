@@ -140,20 +140,20 @@ Langkah selanjutnya dapat mencakup penjelajahan fitur Aspose.Cells yang lebih ca
 
 ## GYIK szekció
 
-1. **Apa tujuan validasi sel?**
-   - Untuk memastikan bahwa data yang dimasukkan ke dalam sel memenuhi kriteria tertentu, menjaga integritas data.
-   
-2. **Bisakah saya memvalidasi nilai non-desimal menggunakan Aspose.Cells?**
-   - Ya, Anda dapat menerapkan dan memverifikasi berbagai jenis validasi seperti panjang teks atau format tanggal.
+**Apa tujuan validasi sel?**  
+Untuk memastikan bahwa data yang dimasukkan ke dalam sel memenuhi kriteria tertentu, menjaga integritas data.
 
-3. **Bagaimana cara menangani beberapa aturan validasi dalam satu sel?**
-   - Használd a `ValidationCollection` untuk mengelola beberapa aturan untuk sel tertentu.
+**Bisakah saya memvalidasi nilai non-desimal menggunakan Aspose.Cells?**  
+Ya, Anda dapat menerapkan dan memverifikasi berbagai jenis validasi seperti panjang teks atau format tanggal.
 
-4. **Apa saja pilihan lisensi yang tersedia untuk Aspose.Cells?**
-   - Pilihannya meliputi uji coba gratis, lisensi sementara untuk tujuan evaluasi, dan pembelian komersial untuk penggunaan berkelanjutan.
+**Bagaimana cara menangani beberapa aturan validasi dalam satu sel?**  
+Használd a `ValidationCollection` untuk mengelola beberapa aturan untuk sel tertentu.
 
-5. **Bagaimana cara mengoptimalkan kinerja saat bekerja dengan berkas Excel berukuran besar?**
-   - Batasi akses ke data yang diperlukan, kelola memori secara efisien, dan manfaatkan metode Aspose yang dioptimalkan.
+**Apa saja pilihan lisensi yang tersedia untuk Aspose.Cells?**  
+Pilihannya meliputi uji coba gratis, lisensi sementara untuk tujuan evaluasi, dan pembelian komersial untuk penggunaan berkelanjutan.
+
+**Bagaimana cara mengoptimalkan kinerja saat bekerja dengan berkas Excel berukuran besar?**  
+Batasi akses ke data yang diperlukan, kelola memori secara efisien, dan manfaatkan metode Aspose yang dioptimalkan.
 
 ## Erőforrás
 

@@ -169,16 +169,21 @@ Artık Aspose.Cells for Java kullanarak Excel açılır listelerini doğrulamay�
 **Harekete geçirici mesaj:** Bu çözümleri bir sonraki projenizde uygulayın ve Excel dosyalarını etkin bir şekilde yönetmede yarattığı farkı görün!
 
 ## SSS Bölümü
-1. **Java için Aspose.Cells nedir?**
-   - Excel dosyalarını programlı olarak düzenlemek için güçlü bir kütüphane; Excel belgeleri oluşturma, düzenleme ve doğrulama gibi çeşitli özellikleri destekler.
-2. **Projem için Aspose.Cells'i nasıl kurarım?**
-   - Yukarıda gösterildiği gibi Maven veya Gradle'ı kullanarak Aspose.Cells'i projenizin yapılandırma dosyasına bağımlılık olarak ekleyin.
-3. **Lisans satın almadan Aspose.Cells'i kullanabilir miyim?**
-   - Evet, ücretsiz deneme sürümüyle deneyebilirsiniz ancak geçici veya satın alınmış bir lisans alana kadar bazı özellikler sınırlı olabilir.
-4. **Excel dosyalarında açılır doğrulamaların kullanılmasının başlıca faydaları nelerdir?**
-   - Açılır menüler, girdileri önceden tanımlanmış seçeneklerle sınırlayarak tutarlı ve doğru veri girişi sağlamaya yardımcı olur.
-5. **Açılır menüleri doğrularken sorunları nasıl giderebilirim?**
-   - Dosya yollarını, çalışma sayfası adlarını ve hücre başvurularını doğruluk açısından kontrol edin; gelişmiş sorun giderme ipuçları için Aspose.Cells belgelerine bakın.
+
+**Java için Aspose.Cells nedir?**  
+Excel dosyalarını programlı olarak düzenlemek için güçlü bir kütüphane; Excel belgeleri oluşturma, düzenleme ve doğrulama gibi çeşitli özellikleri destekler.
+
+**Projem için Aspose.Cells'i nasıl kurarım?**  
+Yukarıda gösterildiği gibi Maven veya Gradle'ı kullanarak Aspose.Cells'i projenizin yapılandırma dosyasına bağımlılık olarak ekleyin.
+
+**Lisans satın almadan Aspose.Cells'i kullanabilir miyim?**  
+Evet, ücretsiz deneme sürümüyle deneyebilirsiniz ancak geçici veya satın alınmış bir lisans alana kadar bazı özellikler sınırlı olabilir.
+
+**Excel dosyalarında açılır doğrulamaların kullanılmasının başlıca faydaları nelerdir?**  
+Açılır menüler, girdileri önceden tanımlanmış seçeneklerle sınırlayarak tutarlı ve doğru veri girişi sağlamaya yardımcı olur.
+
+**Açılır menüleri doğrularken sorunları nasıl giderebilirim?**  
+Dosya yollarını, çalışma sayfası adlarını ve hücre başvurularını doğruluk açısından kontrol edin; gelişmiş sorun giderme ipuçları için Aspose.Cells belgelerine bakın.
 
 ## Kaynaklar
 - [Aspose.Cells Java Belgeleri](https://reference.aspose.com/cells/java/)

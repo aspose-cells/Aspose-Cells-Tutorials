@@ -123,16 +123,21 @@ System.out.println("Chart Subtitle: " + chartSubtitle);
 为了进一步探索 Aspose.Cells 的功能，请考虑深入了解更高级的功能，如单元格格式化和数据操作。
 
 ## 常见问题解答部分
-1. **如果我的图表有多个副标题怎么办？**
-   - 通过各自的索引访问每个字幕 `chart。getSubTitle().get(index).getText()`.
-2. **如何处理具有不同编码的 ODS 文件？**
-   - Aspose.Cells 无缝处理各种文件编码，但请确保您的环境设置与文件的编码相匹配以获得最佳效果。
-3. **这可以集成到 Web 应用程序中吗？**
-   - 是的，通过设置后端服务进行集成，该后端服务使用 Aspose.Cells 处理 ODS 文件并将所需数据返回到前端。
-4. **除了 Aspose.Cells 之外，还有哪些其他方法可以在 Java 中处理 ODS 文件？**
-   - Apache POI 是另一个支持 ODS 格式的库，但可能不提供 Aspose.Cells 提供的广泛功能。
-5. **如何解决 Aspose.Cells 的常见错误？**
-   - 检查 [Aspose 论坛](https://forum.aspose.com/c/cells/9) 寻找解决方案并确保您的依赖项配置正确。
+
+**如果我的图表有多个副标题怎么办？**  
+通过各自的索引访问每个字幕 `chart。getSubTitle().get(index).getText()`.
+
+**如何处理具有不同编码的 ODS 文件？**  
+Aspose.Cells 无缝处理各种文件编码，但请确保您的环境设置与文件的编码相匹配以获得最佳效果。
+
+**这可以集成到 Web 应用程序中吗？**  
+是的，通过设置后端服务进行集成，该后端服务使用 Aspose.Cells 处理 ODS 文件并将所需数据返回到前端。
+
+**除了 Aspose.Cells 之外，还有哪些其他方法可以在 Java 中处理 ODS 文件？**  
+Apache POI 是另一个支持 ODS 格式的库，但可能不提供 Aspose.Cells 提供的广泛功能。
+
+**如何解决 Aspose.Cells 的常见错误？**  
+检查 [Aspose 论坛](https://forum.aspose.com/c/cells/9) 寻找解决方案并确保您的依赖项配置正确。
 
 ## 资源
 - [文档](https://reference.aspose.com/cells/java/)

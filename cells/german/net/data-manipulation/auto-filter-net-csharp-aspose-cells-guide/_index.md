@@ -124,16 +124,20 @@ Bereit, Ihre Fähigkeiten auf die Probe zu stellen? Versuchen Sie, diese Schritt
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Cells für .NET?**
-   - Eine Bibliothek zum programmgesteuerten Verwalten von Excel-Dateien, die Funktionen wie AutoFilter bietet, ohne dass Microsoft Office installiert sein muss.
-2. **Wie wende ich Filter auf mehrere Spalten gleichzeitig an?**
-   - Legen Sie die `AutoFilter.Range` Eigenschaft mit einem Bereich, der alle gewünschten Spalten umfasst.
-3. **Kann ich Aspose.Cells in kommerziellen Projekten verwenden?**
-   - Ja, aber für die kommerzielle Nutzung benötigen Sie eine gültige Lizenz.
-4. **Welche häufigen Probleme treten bei der Verwendung von Aspose.Cells auf?**
-   - Dateipfadfehler und Berechtigungsprobleme treten häufig auf. Stellen Sie sicher, dass die Pfade richtig und zugänglich sind.
-5. **Gibt es Support, wenn ich auf Probleme stoße?**
-   - Ja, besuchen Sie die [Aspose Support Forum](https://forum.aspose.com/c/cells/9) für Unterstützung durch Community-Experten und Aspose-Mitarbeiter.
+**Was ist Aspose.Cells für .NET?**  
+Eine Bibliothek zum programmgesteuerten Verwalten von Excel-Dateien, die Funktionen wie AutoFilter bietet, ohne dass Microsoft Office installiert sein muss.
+
+**Wie wende ich Filter auf mehrere Spalten gleichzeitig an?**  
+Legen Sie die `AutoFilter.Range` Eigenschaft mit einem Bereich, der alle gewünschten Spalten umfasst.
+
+**Kann ich Aspose.Cells in kommerziellen Projekten verwenden?**  
+Ja, aber für die kommerzielle Nutzung benötigen Sie eine gültige Lizenz.
+
+**Welche häufigen Probleme treten bei der Verwendung von Aspose.Cells auf?**  
+Dateipfadfehler und Berechtigungsprobleme treten häufig auf. Stellen Sie sicher, dass die Pfade richtig und zugänglich sind.
+
+**Gibt es Support, wenn ich auf Probleme stoße?**  
+Ja, besuchen Sie die [Aspose Support Forum](https://forum.aspose.com/c/cells/9) für Unterstützung durch Community-Experten und Aspose-Mitarbeiter.
 
 ## Ressourcen
 - **Dokumentation:** [Aspose.Cells .NET-Dokumentation](https://reference.aspose.com/cells/net/)

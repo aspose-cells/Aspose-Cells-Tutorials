@@ -183,20 +183,21 @@ W kolejnym kroku rozważ zapoznanie się z bardziej zaawansowanymi funkcjami pak
 **Podejmij działanie**:Spróbuj zastosować te techniki w swoich projektach już dziś!
 
 ## Sekcja FAQ (H2)
-1. **Jak sprawdzić zainstalowaną wersję Aspose.Cells?**
-   - Używać `CellsHelper.getVersion()` aby wyświetlić aktualną wersję biblioteki.
 
-2. **Czy mogę dostosować marginesy dla wszystkich kształtów w skoroszycie jednocześnie?**
-   - Tak, przechodź przez każdy arkusz kalkulacyjny i uzyskuj dostęp do jego kształtów za pomocą pętli.
+**Jak sprawdzić zainstalowaną wersję Aspose.Cells?**  
+Używać `CellsHelper.getVersion()` aby wyświetlić aktualną wersję biblioteki.
 
-3. **Jakie są najczęstsze problemy przy ustawianiu marginesów kształtu?**
-   - Upewnij się, że ścieżki są poprawne i że skoroszyt jest prawidłowo załadowany, aby uniknąć `FileNotFoundException`.
+**Czy mogę dostosować marginesy dla wszystkich kształtów w skoroszycie jednocześnie?**  
+Tak, przechodź przez każdy arkusz kalkulacyjny i uzyskuj dostęp do jego kształtów za pomocą pętli.
 
-4. **Czy można zautomatyzować ten proces dla wielu plików?**
-   - Oczywiście, wykorzystaj możliwości wejścia/wyjścia plików Javy do iterowania po katalogach plików Excela.
+**Jakie są najczęstsze problemy przy ustawianiu marginesów kształtu?**  
+Upewnij się, że ścieżki są poprawne i że skoroszyt jest prawidłowo załadowany, aby uniknąć `FileNotFoundException`.
 
-5. **W jaki sposób mogę przyczynić się do rozwoju Aspose.Cells lub uzyskać pomoc?**
-   - Współpracuj ze społecznością na ich [forum wsparcia](https://forum.aspose.com/c/cells/9) za pomoc i wsparcie.
+**Czy można zautomatyzować ten proces dla wielu plików?**  
+Oczywiście, wykorzystaj możliwości wejścia/wyjścia plików Javy do iterowania po katalogach plików Excela.
+
+**W jaki sposób mogę przyczynić się do rozwoju Aspose.Cells lub uzyskać pomoc?**  
+Współpracuj ze społecznością na ich [forum wsparcia](https://forum.aspose.com/c/cells/9) za pomoc i wsparcie.
 
 ## Zasoby
 - **Dokumentacja**:Przeglądaj szczegółowe przewodniki na [Dokumentacja Aspose.Cells Java](https://reference.aspose.com/cells/java/)

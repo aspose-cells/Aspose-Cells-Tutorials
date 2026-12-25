@@ -165,16 +165,20 @@ Wypróbuj te rozwiązania w swoich projektach i zobacz, jak usprawnią Twój prz
 
 ## Sekcja FAQ
 
-1. **Jaka jest zaleta stosowania Aspose.Cells for Java do operacji w programie Excel?**
-   - Udostępnia solidny interfejs API umożliwiający efektywną obsługę złożonych zadań arkuszy kalkulacyjnych.
-2. **Czy mogę zapisać pliki używając innych separatorów niż ';'?**
-   - Tak, `TxtSaveOptions` umożliwia dostosowanie dowolnego znaku jako separatora.
-3. **Co powinienem zrobić, jeśli mój skoroszyt ładuje się powoli?**
-   - Sprawdź rozmiar pliku Excel i rozważ optymalizację wykorzystania pamięci w swojej aplikacji.
-4. **Jak mogę uzyskać pomoc techniczną dotyczącą Aspose.Cells Java?**
-   - Odwiedź [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9) po pomoc.
-5. **Czy istnieje sposób na obsługę dużych plików Excela bez napotykania problemów z pamięcią?**
-   - Wykorzystuj interfejsy API przesyłania strumieniowego i efektywnie zarządzaj zasobami, aby obsługiwać większe zbiory danych.
+**Jaka jest zaleta stosowania Aspose.Cells for Java do operacji w programie Excel?**  
+Udostępnia solidny interfejs API umożliwiający efektywną obsługę złożonych zadań arkuszy kalkulacyjnych.
+
+**Czy mogę zapisać pliki używając innych separatorów niż ';'?**  
+Tak, `TxtSaveOptions` umożliwia dostosowanie dowolnego znaku jako separatora.
+
+**Co powinienem zrobić, jeśli mój skoroszyt ładuje się powoli?**  
+Sprawdź rozmiar pliku Excel i rozważ optymalizację wykorzystania pamięci w swojej aplikacji.
+
+**Jak mogę uzyskać pomoc techniczną dotyczącą Aspose.Cells Java?**  
+Odwiedź [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9) po pomoc.
+
+**Czy istnieje sposób na obsługę dużych plików Excela bez napotykania problemów z pamięcią?**  
+Wykorzystuj interfejsy API przesyłania strumieniowego i efektywnie zarządzaj zasobami, aby obsługiwać większe zbiory danych.
 
 ## Zasoby
 

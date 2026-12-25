@@ -148,16 +148,21 @@ Fedezze fel az Aspose.Cells további funkcióit a diagramkészítési lehetősé
 **Cselekvésre ösztönzés:** Implementálja ezt a megoldást a projektjébe még ma, és tapasztalja meg az Aspose.Cells átalakító erejét a dokumentumkezelésben.
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells .NET?**
-   - Hatékony függvénykönyvtár Excel-fájlok programozott kezeléséhez .NET alkalmazásokon belül.
-2. **Hogyan állíthatom be a PDF létrehozási idejét az Aspose.Cells használatával?**
-   - Használat `PdfSaveOptions.CreatedTime` az időbélyeg megadásához PDF-ként mentés előtt.
-3. **Használhatom az Aspose.Cells-t licenc vásárlása nélkül?**
-   - Igen, elkezdheted ingyenes próbaverzióval, de ez tesztelési korlátozásokkal jár. Éles környezetben ideiglenes vagy teljes licenc ajánlott.
-4. **Milyen fájlformátumokat konvertálhatok PDF-be az Aspose.Cells segítségével?**
-   - Az Excel fájlok mellett az Aspose.Cells támogatja a CSV és JSON fájlok PDF formátumba konvertálását.
-5. **Hol találok további dokumentációt az Aspose.Cells .NET-ről?**
-   - Átfogó útmutatók és API-referenciák érhetők el a következő címen: [Aspose dokumentáció](https://reference.aspose.com/cells/net/).
+
+**Mi az Aspose.Cells .NET?**  
+Hatékony függvénykönyvtár Excel-fájlok programozott kezeléséhez .NET alkalmazásokon belül.
+
+**Hogyan állíthatom be a PDF létrehozási idejét az Aspose.Cells használatával?**  
+Használat `PdfSaveOptions.CreatedTime` az időbélyeg megadásához PDF-ként mentés előtt.
+
+**Használhatom az Aspose.Cells-t licenc vásárlása nélkül?**  
+Igen, elkezdheted ingyenes próbaverzióval, de ez tesztelési korlátozásokkal jár. Éles környezetben ideiglenes vagy teljes licenc ajánlott.
+
+**Milyen fájlformátumokat konvertálhatok PDF-be az Aspose.Cells segítségével?**  
+Az Excel fájlok mellett az Aspose.Cells támogatja a CSV és JSON fájlok PDF formátumba konvertálását.
+
+**Hol találok további dokumentációt az Aspose.Cells .NET-ről?**  
+Átfogó útmutatók és API-referenciák érhetők el a következő címen: [Aspose dokumentáció](https://reference.aspose.com/cells/net/).
 
 ## Erőforrás
 - **Dokumentáció:** Fedezze fel az útmutatókat itt: [Aspose Cells .NET dokumentáció](https://reference.aspose.com/cells/net/)

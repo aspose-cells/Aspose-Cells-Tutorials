@@ -133,20 +133,20 @@ Készen állsz kipróbálni? Vezesd be ezt a megoldást, és nézd meg, hogyan o
 
 ## GYIK szekció
 
-1. **Mi az a LoadDataFilterOptions?**
-   - Ez egy felsorolás, amely lehetővé teszi annak megadását, hogy a munkafüzet mely részeit kell betölteni, például munkalapokat vagy diagramokat.
-   
-2. **Betölthetek munkafüzeteket egy adatbázisból az Aspose.Cells használatával?**
-   - Igen, miután beolvastuk az adatokat a memóriába, az Aspose.Cells segítségével hasonlóképpen dolgozhatjuk fel azokat.
+**Mi az a LoadDataFilterOptions?**  
+Ez egy felsorolás, amely lehetővé teszi annak megadását, hogy a munkafüzet mely részeit kell betölteni, például munkalapokat vagy diagramokat.
 
-3. **Hogyan kezelhetek nagyméretű Excel fájlokat hatékonyan az Aspose.Cells segítségével?**
-   - Használd `LoadFilter` lehetőségek a felesleges elemek kizárására, és ha lehetséges, a nagy fájlok kisebb fájlokra bontásának megfontolása.
+**Betölthetek munkafüzeteket egy adatbázisból az Aspose.Cells használatával?**  
+Igen, miután beolvastuk az adatokat a memóriába, az Aspose.Cells segítségével hasonlóképpen dolgozhatjuk fel azokat.
 
-4. **Milyen formátumokban menthetek el egy munkafüzetet az Aspose.Cells használatával?**
-   - A PDF mellett a munkafüzeteket különféle formátumokban is mentheti, beleértve az Excelt, CSV-t, HTML-t és egyebeket.
+**Hogyan kezelhetek nagyméretű Excel fájlokat hatékonyan az Aspose.Cells segítségével?**  
+Használd `LoadFilter` lehetőségek a felesleges elemek kizárására, és ha lehetséges, a nagy fájlok kisebb fájlokra bontásának megfontolása.
 
-5. **Van támogatás a diagramok manipulálásához az Aspose.Cells segítségével?**
-   - Bár ez az oktatóanyag a diagramok kizárására összpontosít, az Aspose.Cells kiterjedt funkciókat kínál a diagramadatok szükség szerinti kezeléséhez.
+**Milyen formátumokban menthetek el egy munkafüzetet az Aspose.Cells használatával?**  
+A PDF mellett a munkafüzeteket különféle formátumokban is mentheti, beleértve az Excelt, CSV-t, HTML-t és egyebeket.
+
+**Van támogatás a diagramok manipulálásához az Aspose.Cells segítségével?**  
+Bár ez az oktatóanyag a diagramok kizárására összpontosít, az Aspose.Cells kiterjedt funkciókat kínál a diagramadatok szükség szerinti kezeléséhez.
 
 ## Erőforrás
 

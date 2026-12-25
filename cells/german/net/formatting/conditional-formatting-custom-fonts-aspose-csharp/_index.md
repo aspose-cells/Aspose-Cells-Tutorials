@@ -152,20 +152,20 @@ Sind Sie bereit, Ihre Tabellenkalkulationsfähigkeiten zu verbessern? Beginnen S
 
 ## FAQ-Bereich
 
-1. **Wie installiere ich Aspose.Cells für .NET in meinem Projekt?**
-   - Verwenden Sie den NuGet-Paketmanager oder die CLI, wie zuvor gezeigt.
+**Wie installiere ich Aspose.Cells für .NET in meinem Projekt?**  
+Verwenden Sie den NuGet-Paketmanager oder die CLI, wie zuvor gezeigt.
 
-2. **Kann ich mehrere Schriftstile gleichzeitig anwenden?**
-   - Ja, konfigurieren Sie jede Stileigenschaft wie `IsBold`, `IsItalic` unter denselben Bedingungen.
+**Kann ich mehrere Schriftstile gleichzeitig anwenden?**  
+Ja, konfigurieren Sie jede Stileigenschaft wie `IsBold`, `IsItalic` unter denselben Bedingungen.
 
-3. **Was ist, wenn meine bedingte Formatierung nicht richtig angewendet wird?**
-   - Überprüfen Sie Ihre Bereichseinstellungen und stellen Sie sicher, dass alle Bedingungen richtig definiert sind.
+**Was ist, wenn meine bedingte Formatierung nicht richtig angewendet wird?**  
+Überprüfen Sie Ihre Bereichseinstellungen und stellen Sie sicher, dass alle Bedingungen richtig definiert sind.
 
-4. **Gibt es Einschränkungen bei der Verwendung von Aspose.Cells für .NET mit Excel-Dateien?**
-   - Obwohl es leistungsstark ist, sollten Sie sich der Dateigrößenbeschränkungen und der Speichernutzung bewusst sein.
+**Gibt es Einschränkungen bei der Verwendung von Aspose.Cells für .NET mit Excel-Dateien?**  
+Obwohl es leistungsstark ist, sollten Sie sich der Dateigrößenbeschränkungen und der Speichernutzung bewusst sein.
 
-5. **Wie kann ich mehr über andere Formatierungsoptionen in Aspose.Cells erfahren?**
-   - Besuchen Sie die [offizielle Dokumentation](https://reference.aspose.com/cells/net/) für umfassende Anleitungen und Beispiele.
+**Wie kann ich mehr über andere Formatierungsoptionen in Aspose.Cells erfahren?**  
+Besuchen Sie die [offizielle Dokumentation](https://reference.aspose.com/cells/net/) für umfassende Anleitungen und Beispiele.
 
 ## Ressourcen
 

@@ -137,16 +137,21 @@ You've learned how to create and configure an Excel workbook using Aspose.Cells 
 - Explore Aspose.Cells documentation for additional features.
 
 ## FAQ Section
-1. **How do I install Aspose.Cells in Visual Studio?**
-   - Use the .NET CLI or Package Manager as shown above.
-2. **Can I modify existing Excel files?**
-   - Yes, load an existing file with `new Workbook("path_to_file.xlsx")`.
-3. **What are the primary functions of Aspose.Cells for .NET?**
-   - It allows creating, modifying, and saving Excel spreadsheets programmatically.
-4. **How do I handle large datasets efficiently?**
-   - Use streams and batch operations to manage memory usage effectively.
-5. **Is Aspose.Cells free to use?**
-   - A trial version is available, but a license is required for commercial use.
+
+**How do I install Aspose.Cells in Visual Studio?**  
+Use the .NET CLI or Package Manager as shown above.
+
+**Can I modify existing Excel files?**  
+Yes, load an existing file with `new Workbook("path_to_file.xlsx")`.
+
+**What are the primary functions of Aspose.Cells for .NET?**  
+It allows creating, modifying, and saving Excel spreadsheets programmatically.
+
+**How do I handle large datasets efficiently?**  
+Use streams and batch operations to manage memory usage effectively.
+
+**Is Aspose.Cells free to use?**  
+A trial version is available, but a license is required for commercial use.
 
 ## Resources
 - [Aspose.Cells Documentation](https://reference.aspose.com/cells/net/)

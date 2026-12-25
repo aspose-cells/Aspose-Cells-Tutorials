@@ -115,16 +115,21 @@ Dalam panduan ini, kami telah menjelajahi cara Aspose.Cells untuk .NET dapat dig
 Siap untuk mulai mengotomatiskan tugas Excel Anda? Terjunlah ke dunia Aspose.Cells untuk .NET hari ini dan ubah cara Anda menangani spreadsheet!
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells .NET-hez?**
-   - Pustaka canggih yang memungkinkan pengembang untuk membuat, memanipulasi, dan mengonversi file Excel secara terprogram.
-2. **Használhatom az Aspose.Cells-t licenc nélkül?**
-   - Ya, tetapi ada batasannya. Pertimbangkan untuk memperoleh lisensi sementara atau penuh untuk penggunaan tanpa batas.
-3. **Apakah mungkin untuk menyisipkan beberapa kolom sekaligus?**
-   - Ya, Anda dapat menentukan jumlah kolom dan posisinya menggunakan `Cells.InsertColumn`.
-4. **Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**
-   - Optimalkan manajemen sumber daya dengan membuang objek saat selesai dan memproses data dalam potongan yang dapat dikelola.
-5. **Apa saja fitur lanjutan Aspose.Cells untuk .NET?**
-   - Di luar modifikasi dasar, ia mendukung pembuatan grafik, tabel pivot, dan pemformatan bersyarat di antara fitur-fitur lainnya.
+
+**Mi az Aspose.Cells .NET-hez?**  
+Pustaka canggih yang memungkinkan pengembang untuk membuat, memanipulasi, dan mengonversi file Excel secara terprogram.
+
+**Használhatom az Aspose.Cells-t licenc nélkül?**  
+Ya, tetapi ada batasannya. Pertimbangkan untuk memperoleh lisensi sementara atau penuh untuk penggunaan tanpa batas.
+
+**Apakah mungkin untuk menyisipkan beberapa kolom sekaligus?**  
+Ya, Anda dapat menentukan jumlah kolom dan posisinya menggunakan `Cells.InsertColumn`.
+
+**Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**  
+Optimalkan manajemen sumber daya dengan membuang objek saat selesai dan memproses data dalam potongan yang dapat dikelola.
+
+**Apa saja fitur lanjutan Aspose.Cells untuk .NET?**  
+Di luar modifikasi dasar, ia mendukung pembuatan grafik, tabel pivot, dan pemformatan bersyarat di antara fitur-fitur lainnya.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/net/)

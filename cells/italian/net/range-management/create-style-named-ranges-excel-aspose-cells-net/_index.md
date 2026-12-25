@@ -145,20 +145,20 @@ Ora hai imparato a creare e definire stili per intervalli denominati in Excel ut
 
 ## Sezione FAQ
 
-1. **Che cosa è un intervallo denominato?**
-   Un intervallo denominato consente di assegnare un nome descrittivo a un set specifico di celle all'interno di un foglio Excel, semplificando il riferimento ai dati.
+**Che cosa è un intervallo denominato?**  
+Un intervallo denominato consente di assegnare un nome descrittivo a un set specifico di celle all'interno di un foglio Excel, semplificando il riferimento ai dati.
 
-2. **Come applico più stili a un intervallo utilizzando Aspose.Cells .NET?**
-   Crea separato `Style` oggetti per ogni attributo di stile e applicarli in sequenza utilizzando `SetStyle` metodo.
+**Come applico più stili a un intervallo utilizzando Aspose.Cells .NET?**  
+Crea separato `Style` oggetti per ogni attributo di stile e applicarli in sequenza utilizzando `SetStyle` metodo.
 
-3. **Posso utilizzare intervalli denominati in fogli di lavoro diversi nella stessa cartella di lavoro?**
-   Sì, gli intervalli denominati possono essere definiti su qualsiasi foglio di lavoro all'interno della stessa cartella di lavoro, migliorando i riferimenti tra fogli.
+**Posso utilizzare intervalli denominati in fogli di lavoro diversi nella stessa cartella di lavoro?**  
+Sì, gli intervalli denominati possono essere definiti su qualsiasi foglio di lavoro all'interno della stessa cartella di lavoro, migliorando i riferimenti tra fogli.
 
-4. **Quali sono alcuni problemi comuni quando si assegnano stili agli intervalli con Aspose.Cells .NET?**
-   Tra i problemi più comuni rientrano la dimenticanza di applicare una licenza prima delle operazioni o l'impostazione errata degli attributi di stile a causa di nomi di proprietà non corretti.
+**Quali sono alcuni problemi comuni quando si assegnano stili agli intervalli con Aspose.Cells .NET?**  
+Tra i problemi più comuni rientrano la dimenticanza di applicare una licenza prima delle operazioni o l'impostazione errata degli attributi di stile a causa di nomi di proprietà non corretti.
 
-5. **Come posso assicurarmi che i miei file Excel rimangano ottimizzati dopo aver utilizzato Aspose.Cells per .NET?**
-   Pulisci regolarmente gli intervalli denominati e gli stili inutilizzati e prendi in considerazione l'utilizzo di aggiornamenti batch per migliorare l'efficienza.
+**Come posso assicurarmi che i miei file Excel rimangano ottimizzati dopo aver utilizzato Aspose.Cells per .NET?**  
+Pulisci regolarmente gli intervalli denominati e gli stili inutilizzati e prendi in considerazione l'utilizzo di aggiornamenti batch per migliorare l'efficienza.
 
 ## Risorse
 

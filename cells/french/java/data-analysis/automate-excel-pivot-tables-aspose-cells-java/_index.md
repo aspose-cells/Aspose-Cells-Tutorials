@@ -153,16 +153,22 @@ Dans ce tutoriel, nous avons exploré comment Aspose.Cells pour Java peut consid
 - Intégrer Aspose.Cells dans des projets plus vastes
 Prêt à l'essayer ? Plongez dans le [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/java/) pour plus d'informations !
 ## Section FAQ (H2)
-1. **Comment installer Aspose.Cells dans mon projet Java ?**
-   - Utilisez la dépendance Maven ou Gradle comme indiqué ci-dessus.
-2. **Puis-je styliser plusieurs cellules simultanément ?**
-   - Oui, parcourez les collections de cellules et appliquez des styles à l'aide de boucles.
-3. **Quels sont les problèmes courants lors de l’accès aux tableaux croisés dynamiques ?**
-   - Assurez-vous que le classeur contient des tableaux croisés dynamiques avant de tenter d'y accéder pour éviter `NullPointerException`.
-4. **Comment gérer efficacement les fichiers Excel volumineux ?**
-   - Envisagez de lire et de traiter les données par blocs ou d’optimiser l’utilisation de la mémoire en supprimant rapidement les objets.
-5. **Où puis-je obtenir de l’aide si je rencontre des problèmes ?**
-   - Visite [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9) pour l'aide de la communauté et des experts.
+
+**Comment installer Aspose.Cells dans mon projet Java ?**  
+Utilisez la dépendance Maven ou Gradle comme indiqué ci-dessus.
+
+**Puis-je styliser plusieurs cellules simultanément ?**  
+Oui, parcourez les collections de cellules et appliquez des styles à l'aide de boucles.
+
+**Quels sont les problèmes courants lors de l’accès aux tableaux croisés dynamiques ?**  
+Assurez-vous que le classeur contient des tableaux croisés dynamiques avant de tenter d'y accéder pour éviter `NullPointerException`.
+
+**Comment gérer efficacement les fichiers Excel volumineux ?**  
+Envisagez de lire et de traiter les données par blocs ou d’optimiser l’utilisation de la mémoire en supprimant rapidement les objets.
+
+**Où puis-je obtenir de l’aide si je rencontre des problèmes ?**  
+Visite [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9) pour l'aide de la communauté et des experts.
+
 ## Ressources
 - **Documentation:** Explorez-en davantage sur [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/java/)
 - **Télécharger:** Obtenez la dernière version [ici](https://releases.aspose.com/cells/java/)

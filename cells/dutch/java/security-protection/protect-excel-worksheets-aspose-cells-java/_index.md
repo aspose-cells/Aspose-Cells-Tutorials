@@ -177,16 +177,20 @@ In deze tutorial hebben we onderzocht hoe Aspose.Cells voor Java gebruikt kan wo
 
 ## FAQ-sectie
 
-1. **Hoe verander ik de versie van Aspose.Cells in Maven?**
-   - Werk de `<version>` tag in je `pom.xml`.
-2. **Kan ik alleen bepaalde bewerkingen in een werkblad beperken?**
-   - Ja, met Aspose.Cells kunt u de machtigingen voor elke bewerking aanpassen.
-3. **Wat moet ik doen als de beveiligingsinstellingen niet worden toegepast zoals verwacht?**
-   - Zorg ervoor dat alle beveiligingsmethoden zijn aangeroepen voordat u de werkmap opslaat en controleer de bestandspaden.
-4. **Zijn er beperkingen aan het gebruik van Aspose.Cells met Java?**
-   - Zorg ervoor dat uw systeem, ondanks de krachtige functies, voldoet aan de geheugenvereisten voor grote bestanden.
-5. **Hoe kan ik ondersteuning krijgen als ik problemen ondervind?**
-   - Bezoek [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9) voor hulp van de gemeenschap en experts.
+**Hoe verander ik de versie van Aspose.Cells in Maven?**  
+Werk de `<version>` tag in je `pom.xml`.
+
+**Kan ik alleen bepaalde bewerkingen in een werkblad beperken?**  
+Ja, met Aspose.Cells kunt u de machtigingen voor elke bewerking aanpassen.
+
+**Wat moet ik doen als de beveiligingsinstellingen niet worden toegepast zoals verwacht?**  
+Zorg ervoor dat alle beveiligingsmethoden zijn aangeroepen voordat u de werkmap opslaat en controleer de bestandspaden.
+
+**Zijn er beperkingen aan het gebruik van Aspose.Cells met Java?**  
+Zorg ervoor dat uw systeem, ondanks de krachtige functies, voldoet aan de geheugenvereisten voor grote bestanden.
+
+**Hoe kan ik ondersteuning krijgen als ik problemen ondervind?**  
+Bezoek [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9) voor hulp van de gemeenschap en experts.
 
 ## Bronnen
 - **Documentatie**: [Aspose.Cells Java-documentatie](https://reference.aspose.com/cells/java/)

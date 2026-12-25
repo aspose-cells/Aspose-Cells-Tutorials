@@ -185,17 +185,17 @@ Workbook workbook = new Workbook();
 
 ## قسم الأسئلة الشائعة
 
-1. **ما هي الميزة الأساسية لاستخدام Aspose.Cells لـ Java؟**
-   - أتمتة مهام Excel في بيئات Java، وتعزيز الإنتاجية وتقليل الأخطاء اليدوية.
+**ما هي الميزة الأساسية لاستخدام Aspose.Cells لـ Java؟**  
+أتمتة مهام Excel في بيئات Java، وتعزيز الإنتاجية وتقليل الأخطاء اليدوية.
 
-2. **كيف أقوم بتثبيت Aspose.Cells إذا لم أكن أستخدم Maven أو Gradle؟**
-   - قم بتنزيل ملفات JAR مباشرة من [تنزيلات Aspose](https://releases.aspose.com/cells/java/) وقم بتضمينها في مسار مشروعك.
+**كيف أقوم بتثبيت Aspose.Cells إذا لم أكن أستخدم Maven أو Gradle؟**  
+قم بتنزيل ملفات JAR مباشرة من [تنزيلات Aspose](https://releases.aspose.com/cells/java/) وقم بتضمينها في مسار مشروعك.
 
-3. **هل يمكنني تطبيق قواعد التنسيق الشرطي المتعددة على نطاق خلية واحدة؟**
-   - نعم، يسمح Aspose.Cells بتكوينات قواعد معقدة على نطاقات محددة.
+**هل يمكنني تطبيق قواعد التنسيق الشرطي المتعددة على نطاق خلية واحدة؟**  
+نعم، يسمح Aspose.Cells بتكوينات قواعد معقدة على نطاقات محددة.
 
-4. **كيف يمكنني تغيير نوع الشرط من BETWEEN إلى GREATER_THAN؟**
-   - تعديل `addCondition` معلمات الطريقة:
-     ```java
-     fcs.addCondition(FormatConditionType.CELL_VALUE, OperatorType.GREATER, "100", null);
-     ```
+**كيف يمكنني تغيير نوع الشرط من BETWEEN إلى GREATER_THAN؟**  
+تعديل `addCondition` معلمات الطريقة:
+ ```java
+ fcs.addCondition(FormatConditionType.CELL_VALUE, OperatorType.GREATER, "100", null);
+ ```

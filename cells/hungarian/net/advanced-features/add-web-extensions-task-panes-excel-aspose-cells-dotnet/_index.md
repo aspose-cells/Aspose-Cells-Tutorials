@@ -174,20 +174,20 @@ Most már tudja, hogyan gazdagíthatja az Excel-munkafüzeteket webbővítménye
 
 ## GYIK szekció
 
-1. **Mi az a webbővítmény az Excelben?**
-   - Egy webbővítmény integrál egy külső webhelyet vagy alkalmazást egy Excel-munkafüzetbe, lehetővé téve a felhasználók számára, hogy további funkciókat érjenek el az Excel elhagyása nélkül.
+**Mi az a webbővítmény az Excelben?**  
+Egy webbővítmény integrál egy külső webhelyet vagy alkalmazást egy Excel-munkafüzetbe, lehetővé téve a felhasználók számára, hogy további funkciókat érjenek el az Excel elhagyása nélkül.
 
-2. **Hogyan szerezhetek licencet az Aspose.Cells-hez?**
-   - Igényeljen ideiglenes engedélyt a [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/) oldal. Teljes licenc vásárlásához látogasson el a következő oldalra: [Vásároljon Aspose-t](https://purchase.aspose.com/buy).
+**Hogyan szerezhetek licencet az Aspose.Cells-hez?**  
+Igényeljen ideiglenes engedélyt a [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/) oldal. Teljes licenc vásárlásához látogasson el a következő oldalra: [Vásároljon Aspose-t](https://purchase.aspose.com/buy).
 
-3. **Hozzáadhatok több munkaablakot egy munkafüzethez?**
-   - Igen, több feladatpanelt is hozzáadhat, és külön-külön konfigurálhatja őket a különböző webbővítményekhez.
+**Hozzáadhatok több munkaablakot egy munkafüzethez?**  
+Igen, több feladatpanelt is hozzáadhat, és külön-külön konfigurálhatja őket a különböző webbővítményekhez.
 
-4. **Vannak-e korlátozások az Aspose.Cells for .NET használatában?**
-   - Bár az Aspose.Cells kiterjedt funkciókat kínál, a próbaidőszakon túli teljes funkcionalitás eléréséhez megfelelő licenc szükséges.
+**Vannak-e korlátozások az Aspose.Cells for .NET használatában?**  
+Bár az Aspose.Cells kiterjedt funkciókat kínál, a próbaidőszakon túli teljes funkcionalitás eléréséhez megfelelő licenc szükséges.
 
-5. **Hogyan oldhatom meg a feladatpanel láthatóságával kapcsolatos problémákat?**
-   - Biztosítsa `IsVisible` értékre van állítva, és ellenőrizze, hogy az Excel verziója támogatja-e a munkaablakokat.
+**Hogyan oldhatom meg a feladatpanel láthatóságával kapcsolatos problémákat?**  
+Biztosítsa `IsVisible` értékre van állítva, és ellenőrizze, hogy az Excel verziója támogatja-e a munkaablakokat.
 
 ## Erőforrás
 

@@ -139,16 +139,20 @@ Ya domina la detección y el resaltado de rangos que se intersecan con Aspose.Ce
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Cells?**
-   - Una biblioteca para administrar archivos Excel mediante programación en entornos .NET.
-2. **¿Cómo instalo Aspose.Cells?**
-   - Utilice el Administrador de paquetes NuGet o la CLI de .NET como se muestra.
-3. **¿Puede este método manejar hojas grandes de Excel?**
-   - Sí, con una gestión adecuada de la memoria y un manejo eficiente del rango.
-4. **¿Cuáles son las opciones de estilo disponibles?**
-   - Personalice utilizando varias propiedades como `ForegroundColor`, `PatternType`, etc.
-5. **¿Aspose.Cells es de uso gratuito?**
-   - Hay una versión de prueba disponible; para un uso prolongado, es necesaria la compra de una licencia.
+**¿Qué es Aspose.Cells?**  
+Una biblioteca para administrar archivos Excel mediante programación en entornos .NET.
+
+**¿Cómo instalo Aspose.Cells?**  
+Utilice el Administrador de paquetes NuGet o la CLI de .NET como se muestra.
+
+**¿Puede este método manejar hojas grandes de Excel?**  
+Sí, con una gestión adecuada de la memoria y un manejo eficiente del rango.
+
+**¿Cuáles son las opciones de estilo disponibles?**  
+Personalice utilizando varias propiedades como `ForegroundColor`, `PatternType`, etc.
+
+**¿Aspose.Cells es de uso gratuito?**  
+Hay una versión de prueba disponible; para un uso prolongado, es necesaria la compra de una licencia.
 
 ## Recursos
 - [Documentación de Aspose.Cells](https://reference.aspose.com/cells/net/)

@@ -137,20 +137,20 @@ Készen állsz arra, hogy ezt a tudást a gyakorlatba is átültesd? Alkalmazd e
 
 ## GYIK szekció
 
-1. **Milyen előfeltételei vannak az Aspose.Cells használatának?**
-   - Telepített .NET és alapvető C# ismeretek szükségesek.
+**Milyen előfeltételei vannak az Aspose.Cells használatának?**  
+Telepített .NET és alapvető C# ismeretek szükségesek.
 
-2. **Hogyan szerezhetek ingyenes próbaverziós licencet az Aspose.Cells-hez?**
-   - Látogatás [Az Aspose ingyenes próbaoldala](https://releases.aspose.com/cells/net/).
+**Hogyan szerezhetek ingyenes próbaverziós licencet az Aspose.Cells-hez?**  
+Látogatás [Az Aspose ingyenes próbaoldala](https://releases.aspose.com/cells/net/).
 
-3. **Beállíthatok egyéni papírméreteket az Aspose.Cells segítségével?**
-   - Igen, egyéni dimenziók megadásával a `PageSetup` tulajdonságok.
+**Beállíthatok egyéni papírméreteket az Aspose.Cells segítségével?**  
+Igen, egyéni dimenziók megadásával a `PageSetup` tulajdonságok.
 
-4. **Milyen gyakori problémák merülhetnek fel az oldalméretek beállításakor?**
-   - Győződjön meg arról, hogy a munkafüzete nincs zárolva vagy sérült, és hogy érvényes licenccel rendelkezik.
+**Milyen gyakori problémák merülhetnek fel az oldalméretek beállításakor?**  
+Győződjön meg arról, hogy a munkafüzete nincs zárolva vagy sérült, és hogy érvényes licenccel rendelkezik.
 
-5. **Hogyan kezeli az Aspose.Cells a nagy Excel fájlokat?**
-   - Hatékonyan kezeli a memóriát, lehetővé téve a méretes dokumentumok zökkenőmentes feldolgozását.
+**Hogyan kezeli az Aspose.Cells a nagy Excel fájlokat?**  
+Hatékonyan kezeli a memóriát, lehetővé téve a méretes dokumentumok zökkenőmentes feldolgozását.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

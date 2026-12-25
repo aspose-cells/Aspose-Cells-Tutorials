@@ -115,16 +115,20 @@ Om uw kennis te vergroten, kunt u de extra functies van Aspose.Cells verkennen, 
 
 ## FAQ-sectie
 
-1. **Hoe ga ik aan de slag met Aspose.Cells?**
-   - Begin met het downloaden van de bibliotheek en integreer deze in uw Java-project met behulp van Maven of Gradle.
-2. **Kan ik pagina's beperken tot niet-opeenvolgende bereiken?**
-   - Ja, u kunt hiervoor specifieke pagina-indexen instellen.
-3. **Wat als mijn PDF nog steeds alle pagina's bevat?**
-   - Controleer uw `PdfSaveOptions` configuratie voor correcte index- en telinstellingen.
-4. **Is er een manier om een voorbeeld van de PDF te bekijken voordat ik deze opsla?**
-   - Mogelijk hebt u aanvullende bibliotheken of hulpmiddelen nodig om voorbeelden te kunnen bekijken, omdat Aspose.Cells zich richt op het maken en bewerken van bestanden.
-5. **Hoe kan ik licentieproblemen met Aspose.Cells oplossen?**
-   - Gebruik de gratis proefversie om het programma uit te proberen en vraag indien nodig een tijdelijke licentie aan voordat u tot aankoop overgaat.
+**Hoe ga ik aan de slag met Aspose.Cells?**  
+Begin met het downloaden van de bibliotheek en integreer deze in uw Java-project met behulp van Maven of Gradle.
+
+**Kan ik pagina's beperken tot niet-opeenvolgende bereiken?**  
+Ja, u kunt hiervoor specifieke pagina-indexen instellen.
+
+**Wat als mijn PDF nog steeds alle pagina's bevat?**  
+Controleer uw `PdfSaveOptions` configuratie voor correcte index- en telinstellingen.
+
+**Is er een manier om een voorbeeld van de PDF te bekijken voordat ik deze opsla?**  
+Mogelijk hebt u aanvullende bibliotheken of hulpmiddelen nodig om voorbeelden te kunnen bekijken, omdat Aspose.Cells zich richt op het maken en bewerken van bestanden.
+
+**Hoe kan ik licentieproblemen met Aspose.Cells oplossen?**  
+Gebruik de gratis proefversie om het programma uit te proberen en vraag indien nodig een tijdelijke licentie aan voordat u tot aankoop overgaat.
 
 ## Bronnen
 - **Documentatie**: [Aspose.Cells Java-documentatie](https://reference.aspose.com/cells/java/)

@@ -142,20 +142,20 @@ Ready to put this knowledge into practice? Implement these techniques in your pr
 
 ## FAQ Section
 
-1. **What are the prerequisites for using Aspose.Cells?**
-   - You need .NET installed and basic C# knowledge.
+**What are the prerequisites for using Aspose.Cells?**  
+You need .NET installed and basic C# knowledge.
 
-2. **How do I obtain a free trial license for Aspose.Cells?**
-   - Visit [Aspose's Free Trial Page](https://releases.aspose.com/cells/net/).
+**How do I obtain a free trial license for Aspose.Cells?**  
+Visit [Aspose's Free Trial Page](https://releases.aspose.com/cells/net/).
 
-3. **Can I set custom paper sizes with Aspose.Cells?**
-   - Yes, by specifying custom dimensions in the `PageSetup` properties.
+**Can I set custom paper sizes with Aspose.Cells?**  
+Yes, by specifying custom dimensions in the `PageSetup` properties.
 
-4. **What are some common issues when setting page dimensions?**
-   - Ensure your workbook is not locked or corrupted and that you have a valid license.
+**What are some common issues when setting page dimensions?**  
+Ensure your workbook is not locked or corrupted and that you have a valid license.
 
-5. **How does Aspose.Cells handle large Excel files?**
-   - It efficiently manages memory, allowing for smooth processing of sizable documents.
+**How does Aspose.Cells handle large Excel files?**  
+It efficiently manages memory, allowing for smooth processing of sizable documents.
 
 ## Resources
 - [Aspose.Cells Documentation](https://reference.aspose.com/cells/net/)

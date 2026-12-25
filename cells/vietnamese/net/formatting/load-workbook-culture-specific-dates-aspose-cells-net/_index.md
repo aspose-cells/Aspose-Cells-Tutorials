@@ -163,17 +163,18 @@ Các bước tiếp theo bao gồm khám phá thêm nhiều tính năng của As
 **Hãy thử thực hiện giải pháp này** vào dự án của bạn ngay hôm nay và trải nghiệm sự dễ dàng khi xử lý các tập dữ liệu toàn cầu!
 
 ## Phần Câu hỏi thường gặp
-1. **Là gì `CultureInfo`?**
-   - Đây là lớp .NET cung cấp thông tin định dạng theo từng nền văn hóa, rất quan trọng cho việc phân tích ngày-giờ.
 
-2. **Tôi có thể sử dụng Aspose.Cells với các ngôn ngữ lập trình khác không?**
-   - Có, Aspose.Cells hỗ trợ nhiều nền tảng và ngôn ngữ bao gồm Java, Python, v.v.
+**Là gì `CultureInfo`?**  
+Đây là lớp .NET cung cấp thông tin định dạng theo từng nền văn hóa, rất quan trọng cho việc phân tích ngày-giờ.
 
-3. **Làm thế nào để xử lý các ngôn ngữ khác nhau trong Aspose.Cells?**
-   - Cấu hình `CultureInfo` như được hiển thị để quản lý định dạng ngày tháng theo từng địa phương.
+**Tôi có thể sử dụng Aspose.Cells với các ngôn ngữ lập trình khác không?**  
+Có, Aspose.Cells hỗ trợ nhiều nền tảng và ngôn ngữ bao gồm Java, Python, v.v.
 
-4. **Có giới hạn số lượng sổ làm việc mà tôi có thể xử lý cùng một lúc không?**
-   - Việc xử lý số lượng lớn phải được quản lý thông qua các kỹ thuật xử lý hàng loạt và tối ưu hóa bộ nhớ.
+**Làm thế nào để xử lý các ngôn ngữ khác nhau trong Aspose.Cells?**  
+Cấu hình `CultureInfo` như được hiển thị để quản lý định dạng ngày tháng theo từng địa phương.
 
-5. **Tôi có thể tìm thêm tài nguyên về Aspose.Cells ở đâu?**
-   - Ghé thăm [tài liệu chính thức](https://reference.aspose.com/cells/net/) để có hướng dẫn toàn diện và tài liệu tham khảo API.
+**Có giới hạn số lượng sổ làm việc mà tôi có thể xử lý cùng một lúc không?**  
+Việc xử lý số lượng lớn phải được quản lý thông qua các kỹ thuật xử lý hàng loạt và tối ưu hóa bộ nhớ.
+
+**Tôi có thể tìm thêm tài nguyên về Aspose.Cells ở đâu?**  
+Ghé thăm [tài liệu chính thức](https://reference.aspose.com/cells/net/) để có hướng dẫn toàn diện và tài liệu tham khảo API.

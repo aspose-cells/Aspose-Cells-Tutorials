@@ -144,16 +144,20 @@ Vous maîtrisez désormais la modification des connexions de données Excel avec
 
 ## Section FAQ
 
-1. **Comment gérer plusieurs connexions de données ?**
-   - Accédez-y à l'aide d'un index, comme `workbook.DataConnections[1]`, et parcourir toutes les connexions si nécessaire.
-2. **Puis-je modifier le type de source de données de manière dynamique ?**
-   - Oui, en ajustant des propriétés telles que `ConnectionInfo` en fonction de la logique de votre application.
-3. **Que se passe-t-il si une connexion de données ne parvient pas à se mettre à jour ?**
-   - Assurez-vous que les chemins et les autorisations sont corrects ; enregistrez toutes les exceptions pour le dépannage.
-4. **Est-il possible d'automatiser ces modifications dans des processus par lots ?**
-   - Absolument, intégrez ce code dans des scripts batch ou des tâches planifiées pour des mises à jour automatisées.
-5. **Comment déboguer les problèmes avec Aspose.Cells ?**
-   - Utilisez la journalisation de manière intensive et reportez-vous à la [Forums Aspose](https://forum.aspose.com/c/cells/9) pour le soutien de la communauté.
+**Comment gérer plusieurs connexions de données ?**  
+Accédez-y à l'aide d'un index, comme `workbook.DataConnections[1]`, et parcourir toutes les connexions si nécessaire.
+
+**Puis-je modifier le type de source de données de manière dynamique ?**  
+Oui, en ajustant des propriétés telles que `ConnectionInfo` en fonction de la logique de votre application.
+
+**Que se passe-t-il si une connexion de données ne parvient pas à se mettre à jour ?**  
+Assurez-vous que les chemins et les autorisations sont corrects ; enregistrez toutes les exceptions pour le dépannage.
+
+**Est-il possible d'automatiser ces modifications dans des processus par lots ?**  
+Absolument, intégrez ce code dans des scripts batch ou des tâches planifiées pour des mises à jour automatisées.
+
+**Comment déboguer les problèmes avec Aspose.Cells ?**  
+Utilisez la journalisation de manière intensive et reportez-vous à la [Forums Aspose](https://forum.aspose.com/c/cells/9) pour le soutien de la communauté.
 
 ## Ressources
 

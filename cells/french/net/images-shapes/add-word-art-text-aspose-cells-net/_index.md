@@ -119,16 +119,21 @@ Vous maîtrisez désormais l'ajout de texte Word Art avec des styles intégrés 
 Prêt à améliorer vos documents Excel ? Plongez dans l'univers [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/) pour des fonctionnalités plus avancées !
 
 ## Section FAQ
-1. **Puis-je personnaliser davantage les styles Word Art ?**
-   - Alors que les styles intégrés offrent un démarrage rapide, Aspose.Cells permet une personnalisation détaillée si vous en avez besoin.
-2. **Existe-t-il une limite au nombre d'éléments Word Art par feuille ?**
-   - Il n’existe pas de limite stricte, mais les performances peuvent se dégrader en cas d’utilisation excessive.
-3. **Comment mettre à jour ma bibliothèque Aspose.Cells ?**
-   - Utilisez les commandes NuGet ou téléchargez la dernière version à partir de [Page des sorties d'Aspose](https://releases.aspose.com/cells/net/).
-4. **Word Art peut-il être utilisé dans Excel Online ?**
-   - Oui, à condition de l'enregistrer dans un format compatible comme .xlsx.
-5. **Que se passe-t-il si je n'ai pas de licence pour Aspose.Cells ?**
-   - La bibliothèque fonctionnera toujours mais avec des limitations, telles que des filigranes et des restrictions sur certaines fonctionnalités.
+
+**Puis-je personnaliser davantage les styles Word Art ?**  
+Alors que les styles intégrés offrent un démarrage rapide, Aspose.Cells permet une personnalisation détaillée si vous en avez besoin.
+
+**Existe-t-il une limite au nombre d'éléments Word Art par feuille ?**  
+Il n’existe pas de limite stricte, mais les performances peuvent se dégrader en cas d’utilisation excessive.
+
+**Comment mettre à jour ma bibliothèque Aspose.Cells ?**  
+Utilisez les commandes NuGet ou téléchargez la dernière version à partir de [Page des sorties d'Aspose](https://releases.aspose.com/cells/net/).
+
+**Word Art peut-il être utilisé dans Excel Online ?**  
+Oui, à condition de l'enregistrer dans un format compatible comme .xlsx.
+
+**Que se passe-t-il si je n'ai pas de licence pour Aspose.Cells ?**  
+La bibliothèque fonctionnera toujours mais avec des limitations, telles que des filigranes et des restrictions sur certaines fonctionnalités.
 
 ## Ressources
 - **Documentation**: [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/)

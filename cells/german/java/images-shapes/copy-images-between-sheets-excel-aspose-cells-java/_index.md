@@ -176,16 +176,20 @@ Um Ihr Verständnis zu vertiefen, erkunden Sie weitere Funktionen von Aspose.Cel
 
 ## FAQ-Bereich
 
-1. **Wie aktualisiere ich den Maßstab eines kopierten Bildes?**
-   - Sie können die `WidthScale` Und `HeightScale` Parameter in der `add` Methode, um die Größe proportional zu ändern.
-2. **Kann ich mehrere Bilder gleichzeitig kopieren?**
-   - Ja, durch die Sammlung schleifen mit `getPictures().size()` und wenden Sie die Kopierlogik für jedes Bild an.
-3. **Was ist, wenn das Arbeitsblatt nicht existiert?**
-   - Aspose.Cells löst eine Ausnahme aus. Behandeln Sie diese, indem Sie prüfen, ob das Blatt vorhanden ist, bevor Sie versuchen, darauf zuzugreifen.
-4. **Gibt es eine Möglichkeit, diesen Vorgang für mehrere Arbeitsmappen zu automatisieren?**
-   - Implementieren Sie eine Schleife, die alle Dateien in einem Verzeichnis durchläuft und diese Schritte auf jede Datei anwendet.
-5. **Wie kann ich lizenzbezogene Fehler beheben?**
-   - Stellen Sie sicher, dass der Pfad Ihrer Lizenzdatei korrekt ist und dass Sie ihn initialisiert haben, bevor Sie Arbeitsmappenobjekte erstellen.
+**Wie aktualisiere ich den Maßstab eines kopierten Bildes?**  
+Sie können die `WidthScale` Und `HeightScale` Parameter in der `add` Methode, um die Größe proportional zu ändern.
+
+**Kann ich mehrere Bilder gleichzeitig kopieren?**  
+Ja, durch die Sammlung schleifen mit `getPictures().size()` und wenden Sie die Kopierlogik für jedes Bild an.
+
+**Was ist, wenn das Arbeitsblatt nicht existiert?**  
+Aspose.Cells löst eine Ausnahme aus. Behandeln Sie diese, indem Sie prüfen, ob das Blatt vorhanden ist, bevor Sie versuchen, darauf zuzugreifen.
+
+**Gibt es eine Möglichkeit, diesen Vorgang für mehrere Arbeitsmappen zu automatisieren?**  
+Implementieren Sie eine Schleife, die alle Dateien in einem Verzeichnis durchläuft und diese Schritte auf jede Datei anwendet.
+
+**Wie kann ich lizenzbezogene Fehler beheben?**  
+Stellen Sie sicher, dass der Pfad Ihrer Lizenzdatei korrekt ist und dass Sie ihn initialisiert haben, bevor Sie Arbeitsmappenobjekte erstellen.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/cells/java/)

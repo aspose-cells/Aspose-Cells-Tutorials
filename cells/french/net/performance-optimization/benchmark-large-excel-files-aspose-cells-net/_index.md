@@ -164,16 +164,20 @@ Explorez les fonctionnalités supplémentaires d’Aspose.Cells pour améliorer 
 
 ## Section FAQ
 
-1. **Comment gérer des fichiers très volumineux avec Aspose.Cells ?**
-   - Utilisez le traitement par blocs et optimisez l'utilisation de la mémoire pour une meilleure gestion.
-2. **Aspose.Cells peut-il être intégré dans des applications Web ?**
-   - Oui, il peut être intégré de manière transparente pour les tâches de traitement back-end.
-3. **Quelles sont les options de licence pour Aspose.Cells ?**
-   - Les options incluent un essai gratuit, des licences temporaires ou l’achat d’un abonnement.
-4. **Existe-t-il une assistance disponible si je rencontre des problèmes ?**
-   - Vous pouvez trouver de l'aide sur le [Forum Aspose](https://forum.aspose.com/c/cells/9).
-5. **Aspose.Cells peut-il gérer différents formats Excel ?**
-   - Oui, il prend en charge divers formats, notamment XLSX, XLSB et CSV.
+**Comment gérer des fichiers très volumineux avec Aspose.Cells ?**  
+Utilisez le traitement par blocs et optimisez l'utilisation de la mémoire pour une meilleure gestion.
+
+**Aspose.Cells peut-il être intégré dans des applications Web ?**  
+Oui, il peut être intégré de manière transparente pour les tâches de traitement back-end.
+
+**Quelles sont les options de licence pour Aspose.Cells ?**  
+Les options incluent un essai gratuit, des licences temporaires ou l’achat d’un abonnement.
+
+**Existe-t-il une assistance disponible si je rencontre des problèmes ?**  
+Vous pouvez trouver de l'aide sur le [Forum Aspose](https://forum.aspose.com/c/cells/9).
+
+**Aspose.Cells peut-il gérer différents formats Excel ?**  
+Oui, il prend en charge divers formats, notamment XLSX, XLSB et CSV.
 
 ## Ressources
 

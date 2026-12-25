@@ -166,20 +166,20 @@ Som nästa steg, försök att experimentera med andra funktioner i Aspose.Cells 
 
 ## FAQ-sektion
 
-1. **Hur installerar jag Aspose.Cells för Java?** 
-   Lägg till det som ett beroende med hjälp av Maven eller Gradle genom att inkludera den angivna versionen i din byggkonfigurationsfil.
+**Hur installerar jag Aspose.Cells för Java?**  
+Lägg till det som ett beroende med hjälp av Maven eller Gradle genom att inkludera den angivna versionen i din byggkonfigurationsfil.
 
-2. **Kan jag använda Aspose.Cells utan att köpa en licens?**
-   Ja, börja med en gratis provperiod, men var medveten om utvärderingens begränsningar. För att få fullständiga funktioner, köp en licens eller begär en tillfällig.
+**Kan jag använda Aspose.Cells utan att köpa en licens?**  
+Ja, börja med en gratis provperiod, men var medveten om utvärderingens begränsningar. För att få fullständiga funktioner, köp en licens eller begär en tillfällig.
 
-3. **Vilka är vanliga problem när man manipulerar textrutor i Excel med Java?**
-   Vanliga problem inkluderar felaktiga sökvägsreferenser till arbetsböcker och att man glömmer att spara ändringar efter att man har ändrat arbetsboken.
+**Vilka är vanliga problem när man manipulerar textrutor i Excel med Java?**  
+Vanliga problem inkluderar felaktiga sökvägsreferenser till arbetsböcker och att man glömmer att spara ändringar efter att man har ändrat arbetsboken.
 
-4. **Hur hanterar jag flera ark i en Excel-fil med hjälp av Aspose.Cells?**
-   Använda `Workbook.getWorksheets()` för att komma åt alla ark och sedan iterera igenom dem efter behov.
+**Hur hanterar jag flera ark i en Excel-fil med hjälp av Aspose.Cells?**  
+Använda `Workbook.getWorksheets()` för att komma åt alla ark och sedan iterera igenom dem efter behov.
 
-5. **Är det möjligt att skapa nya textrutor i Excel med hjälp av Java?**
-   Ja, använd `addTextBox` metod på ett kalkylblad för att lägga till nya textrutekontroller programmatiskt.
+**Är det möjligt att skapa nya textrutor i Excel med hjälp av Java?**  
+Ja, använd `addTextBox` metod på ett kalkylblad för att lägga till nya textrutekontroller programmatiskt.
 
 ## Resurser
 - **Dokumentation**Utforska detaljerade guider och 

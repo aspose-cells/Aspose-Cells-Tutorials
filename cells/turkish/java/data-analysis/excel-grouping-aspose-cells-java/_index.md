@@ -154,16 +154,21 @@ Bu eğitimde, Aspose.Cells for Java kullanarak Excel dosyalarında satırları v
 **Sonraki Adımlar:** Farklı gruplamaları deneyin veya bu özellikleri mevcut Java uygulamalarınıza entegre edin.
 
 ## SSS Bölümü
-1. **Satırları/sütunları gruplamanın amacı nedir?**
-   - Gruplama, verileri daha iyi okunabilirlik ve analiz için düzenler.
-2. **Satırları gruplandırdıktan sonra gruplandırmayı kaldırabilir miyim?**
-   - Evet, kullanabilirsiniz `cells.ungroupRows()` veya `cells.ungroupColumns()` gruplamayı tersine çevirmek için.
-3. **Bitişik olmayan satırları/sütunları gruplamaya çalışırsam ne olur?**
-   - Gruplama yalnızca bitişik aralıklar için geçerlidir; bitişik olmayan aralıkları gruplamaya çalışmak hataya neden olur.
-4. **Lisansımın Aspose.Cells için doğru şekilde ayarlandığından nasıl emin olabilirim?**
-   - Lisans dosyanızı doğru şekilde indirmek ve uygulamak için Aspose web sitesindeki talimatları izleyin.
-5. **Birden fazla çalışma sayfasındaki satırları/sütunları gruplamak mümkün müdür?**
-   - Birden fazla sayfada yineleme yapabilmenize rağmen, gruplama çalışma sayfası örneği başına gerçekleştirilir.
+
+**Satırları/sütunları gruplamanın amacı nedir?**  
+Gruplama, verileri daha iyi okunabilirlik ve analiz için düzenler.
+
+**Satırları gruplandırdıktan sonra gruplandırmayı kaldırabilir miyim?**  
+Evet, kullanabilirsiniz `cells.ungroupRows()` veya `cells.ungroupColumns()` gruplamayı tersine çevirmek için.
+
+**Bitişik olmayan satırları/sütunları gruplamaya çalışırsam ne olur?**  
+Gruplama yalnızca bitişik aralıklar için geçerlidir; bitişik olmayan aralıkları gruplamaya çalışmak hataya neden olur.
+
+**Lisansımın Aspose.Cells için doğru şekilde ayarlandığından nasıl emin olabilirim?**  
+Lisans dosyanızı doğru şekilde indirmek ve uygulamak için Aspose web sitesindeki talimatları izleyin.
+
+**Birden fazla çalışma sayfasındaki satırları/sütunları gruplamak mümkün müdür?**  
+Birden fazla sayfada yineleme yapabilmenize rağmen, gruplama çalışma sayfası örneği başına gerçekleştirilir.
 
 ## Kaynaklar
 - [Aspose.Cells Java Belgeleri](https://reference.aspose.com/cells/java/)

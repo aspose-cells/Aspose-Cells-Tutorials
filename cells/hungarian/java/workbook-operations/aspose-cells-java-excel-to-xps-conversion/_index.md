@@ -119,16 +119,20 @@ további felfedezéshez érdemes lehet kipróbálni az Aspose.Cells által támo
 
 ## GYIK szekció
 
-1. **Mi a különbség az XPS és a PDF között?**
-   - Mindkettő fix elrendezésű formátum, de az XPS-t a Microsoft, míg a PDF-et az Adobe fejlesztette ki.
-2. **Átalakíthatok több munkalapot egy Excel fájlban egyetlen XPS dokumentummá?**
-   - Igen, az Aspose.Cells kezeli az összes munkafüzetlapot a konvertálás során.
-3. **Hogyan biztosíthatom, hogy a konvertált XPS megtartsa az Excelből származó formázást?**
-   - Az Aspose.Cells úgy lett kialakítva, hogy a legtöbb formázási funkciót megőrizze a konvertálás során.
-4. **Van mód több fájl egyidejű kötegelt konvertálására?**
-   - Implementálj egy ciklust a Java alkalmazásodban, amely több fájlt képes egymás után feldolgozni.
-5. **Használhatom ezt a módszert nagy adathalmazokhoz teljesítményproblémák nélkül?**
-   - Igen, a memóriahasználat optimalizálása és a hatékony adatkezelési gyakorlatok alkalmazása enyhítheti a teljesítménybeli aggályokat.
+**Mi a különbség az XPS és a PDF között?**  
+Mindkettő fix elrendezésű formátum, de az XPS-t a Microsoft, míg a PDF-et az Adobe fejlesztette ki.
+
+**Átalakíthatok több munkalapot egy Excel fájlban egyetlen XPS dokumentummá?**  
+Igen, az Aspose.Cells kezeli az összes munkafüzetlapot a konvertálás során.
+
+**Hogyan biztosíthatom, hogy a konvertált XPS megtartsa az Excelből származó formázást?**  
+Az Aspose.Cells úgy lett kialakítva, hogy a legtöbb formázási funkciót megőrizze a konvertálás során.
+
+**Van mód több fájl egyidejű kötegelt konvertálására?**  
+Implementálj egy ciklust a Java alkalmazásodban, amely több fájlt képes egymás után feldolgozni.
+
+**Használhatom ezt a módszert nagy adathalmazokhoz teljesítményproblémák nélkül?**  
+Igen, a memóriahasználat optimalizálása és a hatékony adatkezelési gyakorlatok alkalmazása enyhítheti a teljesítménybeli aggályokat.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

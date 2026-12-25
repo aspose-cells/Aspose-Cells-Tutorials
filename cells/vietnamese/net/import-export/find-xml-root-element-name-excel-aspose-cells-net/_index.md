@@ -144,16 +144,20 @@ Bạn đã học cách tìm tên phần tử gốc của bản đồ XML hiệu 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Công dụng chính của việc tìm tên phần tử gốc của Bản đồ XML là gì?**
-   - Nó giúp xác định và làm việc với nút chính, tạo điều kiện thuận lợi cho các tác vụ tích hợp và thao tác dữ liệu.
-2. **Tôi có thể trích xuất nhiều Bản đồ XML từ một tệp Excel không?**
-   - Vâng, bạn có thể lặp lại `workbook.Worksheets.XmlMaps` để truy cập tất cả các bản đồ có sẵn.
-3. **Aspose.Cells for .NET chỉ tương thích với môi trường Windows phải không?**
-   - Không, nó hỗ trợ phát triển đa nền tảng với .NET Core, do đó có thể sử dụng trên Linux và macOS.
-4. **Làm thế nào để xử lý các tệp Excel lớn mà không làm giảm hiệu suất?**
-   - Triển khai các biện pháp quản lý bộ nhớ tốt nhất và cân nhắc xử lý dữ liệu theo từng đợt nhỏ hơn.
-5. **Tôi có thể nhận được hỗ trợ ở đâu nếu gặp vấn đề?**
-   - của Aspose [Diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9) là nguồn tài nguyên tuyệt vời để khắc phục sự cố và tư vấn.
+**Công dụng chính của việc tìm tên phần tử gốc của Bản đồ XML là gì?**  
+Nó giúp xác định và làm việc với nút chính, tạo điều kiện thuận lợi cho các tác vụ tích hợp và thao tác dữ liệu.
+
+**Tôi có thể trích xuất nhiều Bản đồ XML từ một tệp Excel không?**  
+Vâng, bạn có thể lặp lại `workbook.Worksheets.XmlMaps` để truy cập tất cả các bản đồ có sẵn.
+
+**Aspose.Cells for .NET chỉ tương thích với môi trường Windows phải không?**  
+Không, nó hỗ trợ phát triển đa nền tảng với .NET Core, do đó có thể sử dụng trên Linux và macOS.
+
+**Làm thế nào để xử lý các tệp Excel lớn mà không làm giảm hiệu suất?**  
+Triển khai các biện pháp quản lý bộ nhớ tốt nhất và cân nhắc xử lý dữ liệu theo từng đợt nhỏ hơn.
+
+**Tôi có thể nhận được hỗ trợ ở đâu nếu gặp vấn đề?**  
+của Aspose [Diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9) là nguồn tài nguyên tuyệt vời để khắc phục sự cố và tư vấn.
 
 ## Tài nguyên
 - **Tài liệu**: Khám phá hướng dẫn chi tiết tại [Tài liệu Aspose](https://reference.aspose.com/cells/net/)

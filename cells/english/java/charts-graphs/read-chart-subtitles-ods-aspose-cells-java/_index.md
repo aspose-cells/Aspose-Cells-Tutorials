@@ -128,16 +128,21 @@ In this tutorial, you've learned how to extract and display chart subtitles from
 To further explore Aspose.Cells capabilities, consider diving into more advanced features like cell formatting and data manipulation.
 
 ## FAQ Section
-1. **What if my chart has multiple subtitles?**
-   - Access each subtitle using their respective indices via `chart.getSubTitle().get(index).getText()`.
-2. **How do I handle ODS files with different encodings?**
-   - Aspose.Cells handles various file encodings seamlessly, but ensure your environment settings match the file's encoding for optimal results.
-3. **Can this be integrated into a web application?**
-   - Yes, integrate by setting up a backend service that processes ODS files using Aspose.Cells and returns required data to your frontend.
-4. **What are some alternatives to Aspose.Cells for handling ODS files in Java?**
-   - Apache POI is another library that supports ODS formats but may not offer the extensive features available with Aspose.Cells.
-5. **How do I troubleshoot common errors with Aspose.Cells?**
-   - Check the [Aspose forum](https://forum.aspose.com/c/cells/9) for solutions and ensure your dependencies are correctly configured.
+
+**What if my chart has multiple subtitles?**  
+Access each subtitle using their respective indices via `chart.getSubTitle().get(index).getText()`.
+
+**How do I handle ODS files with different encodings?**  
+Aspose.Cells handles various file encodings seamlessly, but ensure your environment settings match the file's encoding for optimal results.
+
+**Can this be integrated into a web application?**  
+Yes, integrate by setting up a backend service that processes ODS files using Aspose.Cells and returns required data to your frontend.
+
+**What are some alternatives to Aspose.Cells for handling ODS files in Java?**  
+Apache POI is another library that supports ODS formats but may not offer the extensive features available with Aspose.Cells.
+
+**How do I troubleshoot common errors with Aspose.Cells?**  
+Check the [Aspose forum](https://forum.aspose.com/c/cells/9) for solutions and ensure your dependencies are correctly configured.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/cells/java/)

@@ -169,20 +169,20 @@ Bu kılavuzda, Java için Aspose.Cells kullanarak iç içe geçmiş pivot tablol
 
 ## SSS Bölümü
 
-1. **Java için Aspose.Cells nedir?**
-   - Java geliştiricilerinin Excel dosyalarını programlı bir şekilde oluşturmasına, düzenlemesine ve dönüştürmesine olanak tanıyan bir kütüphane.
-   
-2. **Java'da pivot tablolarımın otomatik olarak yenilenmesini nasıl sağlarım?**
-   - Kullanın `refreshData()` Tüm alt pivot tabloları üzerinde bir döngü içindeki yöntem.
-   
-3. **Aspose.Cells çok büyük Excel dosyalarını verimli bir şekilde yönetebilir mi?**
-   - Evet, uygun bellek yönetimi ve verilerin daha küçük parçalar halinde işlenmesiyle.
+**Java için Aspose.Cells nedir?**  
+Java geliştiricilerinin Excel dosyalarını programlı bir şekilde oluşturmasına, düzenlemesine ve dönüştürmesine olanak tanıyan bir kütüphane.
 
-4. **Aspose.Cells'i diğer Java framework'leriyle entegre etmek mümkün müdür?**
-   - Kesinlikle! Spring Boot, JPA ve daha fazlasıyla sorunsuz bir şekilde entegre edilebilir.
+**Java'da pivot tablolarımın otomatik olarak yenilenmesini nasıl sağlarım?**  
+Kullanın `refreshData()` Tüm alt pivot tabloları üzerinde bir döngü içindeki yöntem.
 
-5. **Pivot tabloların güncellenmemesiyle ilgili sorunları nasıl giderebilirim?**
-   - Her ikisini de aradığınızdan emin olun `refreshData()` Ve `calculateData()` Her bir alt pivot tabloda yöntemler.
+**Aspose.Cells çok büyük Excel dosyalarını verimli bir şekilde yönetebilir mi?**  
+Evet, uygun bellek yönetimi ve verilerin daha küçük parçalar halinde işlenmesiyle.
+
+**Aspose.Cells'i diğer Java framework'leriyle entegre etmek mümkün müdür?**  
+Kesinlikle! Spring Boot, JPA ve daha fazlasıyla sorunsuz bir şekilde entegre edilebilir.
+
+**Pivot tabloların güncellenmemesiyle ilgili sorunları nasıl giderebilirim?**  
+Her ikisini de aradığınızdan emin olun `refreshData()` Ve `calculateData()` Her bir alt pivot tabloda yöntemler.
 
 ## Kaynaklar
 

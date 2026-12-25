@@ -179,16 +179,20 @@ In this tutorial, we've explored how to manipulate text within shapes in Excel u
 
 ## FAQ Section
 
-1. **How do I install Aspose.Cells for Java?**
-   - Install via Maven or Gradle as shown in the setup section.
-2. **Can I use this approach with older Excel formats?**
-   - Yes, Aspose.Cells supports multiple file formats including XLS and XLSX.
-3. **What if my shapes overlap after text rotation adjustments?**
-   - Adjust the shape properties manually to ensure they don't overlap.
-4. **How can I rotate text by a specific degree?**
-   - Use `setRotationAngle` on the `TextBody` for precise angle adjustments.
-5. **Is there support available if I encounter issues?**
-   - Yes, Aspose offers comprehensive [support](https://forum.aspose.com/c/cells/9).
+**How do I install Aspose.Cells for Java?**  
+Install via Maven or Gradle as shown in the setup section.
+
+**Can I use this approach with older Excel formats?**  
+Yes, Aspose.Cells supports multiple file formats including XLS and XLSX.
+
+**What if my shapes overlap after text rotation adjustments?**  
+Adjust the shape properties manually to ensure they don't overlap.
+
+**How can I rotate text by a specific degree?**  
+Use `setRotationAngle` on the `TextBody` for precise angle adjustments.
+
+**Is there support available if I encounter issues?**  
+Yes, Aspose offers comprehensive [support](https://forum.aspose.com/c/cells/9).
 
 ## Resources
 

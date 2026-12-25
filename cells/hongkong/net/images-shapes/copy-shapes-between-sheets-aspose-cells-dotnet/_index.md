@@ -116,20 +116,20 @@ workbook.Save(outputDir + "outputCopyControls.xlsx");
 
 ## 常見問題部分
 
-1. **如果我不使用 .NET CLI，該如何安裝 Aspose.Cells for .NET？** 
-   您可以使用 Visual Studio 中的套件管理器控制台： `PM> NuGet\Install-Package Aspose。Cells`.
+**如果我不使用 .NET CLI，該如何安裝 Aspose.Cells for .NET？**  
+您可以使用 Visual Studio 中的套件管理器控制台： `PM> NuGet\Install-Package Aspose。Cells`.
 
-2. **除了文字方塊和橢圓形之外，我還可以複製其他類型的形狀嗎？**
-   絕對地！探索形狀集合中的不同索引以尋找和複製各種形狀類型。
+**除了文字方塊和橢圓形之外，我還可以複製其他類型的形狀嗎？**  
+絕對地！探索形狀集合中的不同索引以尋找和複製各種形狀類型。
 
-3. **如果我的工作表名稱與「Sheet1」和「Result」不同怎麼辦？**
-   在程式碼中將這些字串替換為實際的工作表名稱。
+**如果我的工作表名稱與「Sheet1」和「Result」不同怎麼辦？**  
+在程式碼中將這些字串替換為實際的工作表名稱。
 
-4. **如果我遇到問題，如何獲得協助？**
-   訪問 [Aspose.Cells 論壇](https://forum.aspose.com/c/cells/9) 以獲得支持。
+**如果我遇到問題，如何獲得協助？**  
+訪問 [Aspose.Cells 論壇](https://forum.aspose.com/c/cells/9) 以獲得支持。
 
-5. **我一次可以複製的形狀數量有限制嗎？**
-   一般來說，檔案很大或操作很多時效能可能會下降；考慮根據需要進行最佳化。
+**我一次可以複製的形狀數量有限制嗎？**  
+一般來說，檔案很大或操作很多時效能可能會下降；考慮根據需要進行最佳化。
 
 ## 資源
 - **文件**： [Aspose.Cells文檔](https://reference.aspose.com/cells/net/)

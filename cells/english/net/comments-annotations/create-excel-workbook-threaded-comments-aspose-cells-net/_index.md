@@ -125,16 +125,20 @@ For further exploration, consider diving into more advanced features of Aspose.C
 
 ## FAQ Section
 
-1. **Can I use Aspose.Cells without a license?**
-   - Yes, but with some limitations. Consider applying for a temporary or full license for complete functionality.
-2. **What are the key benefits of using threaded comments?**
-   - Threaded comments enable multiple users to add notes and feedback on specific cells without overwriting each other's input.
-3. **How do I handle large Excel files with Aspose.Cells?**
-   - Utilize batching and memory management strategies to efficiently manage resource usage.
-4. **Are there alternatives to Aspose.Cells for .NET?**
-   - While there are other libraries, Aspose.Cells is known for its extensive feature set and robust performance.
-5. **Can I customize the appearance of comments?**
-   - Yes, you can use additional features in Aspose.Cells to format and style comments as needed.
+**Can I use Aspose.Cells without a license?**  
+Yes, but with some limitations. Consider applying for a temporary or full license for complete functionality.
+
+**What are the key benefits of using threaded comments?**  
+Threaded comments enable multiple users to add notes and feedback on specific cells without overwriting each other's input.
+
+**How do I handle large Excel files with Aspose.Cells?**  
+Utilize batching and memory management strategies to efficiently manage resource usage.
+
+**Are there alternatives to Aspose.Cells for .NET?**  
+While there are other libraries, Aspose.Cells is known for its extensive feature set and robust performance.
+
+**Can I customize the appearance of comments?**  
+Yes, you can use additional features in Aspose.Cells to format and style comments as needed.
 
 ## Resources
 - **Documentation**: [Aspose.Cells Documentation](https://reference.aspose.com/cells/net/)

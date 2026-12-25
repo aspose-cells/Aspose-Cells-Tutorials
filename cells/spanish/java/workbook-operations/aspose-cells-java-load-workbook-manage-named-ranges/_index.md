@@ -132,20 +132,20 @@ Ya domina los conceptos básicos de la carga de libros y la gestión de rangos c
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es un rango con nombre en Excel?**
-   - Un rango con nombre le permite hacer referencia a celdas o grupos de celdas por nombre en lugar de referencias de celda, lo que simplifica operaciones de datos complejas.
+**¿Qué es un rango con nombre en Excel?**  
+Un rango con nombre le permite hacer referencia a celdas o grupos de celdas por nombre en lugar de referencias de celda, lo que simplifica operaciones de datos complejas.
 
-2. **¿Cómo puedo manejar libros grandes de manera eficiente con Aspose.Cells?**
-   - Utilice prácticas de gestión de memoria y procesamiento por lotes cuando sea posible para mejorar el rendimiento.
+**¿Cómo puedo manejar libros grandes de manera eficiente con Aspose.Cells?**  
+Utilice prácticas de gestión de memoria y procesamiento por lotes cuando sea posible para mejorar el rendimiento.
 
-3. **¿Puedo utilizar Aspose.Cells en una aplicación web?**
-   - Sí, Aspose.Cells se puede integrar en aplicaciones de escritorio y del lado del servidor, incluidas las aplicaciones web.
+**¿Puedo utilizar Aspose.Cells en una aplicación web?**  
+Sí, Aspose.Cells se puede integrar en aplicaciones de escritorio y del lado del servidor, incluidas las aplicaciones web.
 
-4. **¿Hay soporte para diferentes formatos de archivos de Excel?**
-   - ¡Por supuesto! Aspose.Cells admite varios formatos como XLS, XLSX, CSV y más.
+**¿Hay soporte para diferentes formatos de archivos de Excel?**  
+¡Por supuesto! Aspose.Cells admite varios formatos como XLS, XLSX, CSV y más.
 
-5. **¿Cómo manejo las excepciones al cargar archivos?**
-   - Implemente bloques try-catch para administrar posibles excepciones relacionadas con el formato o IO durante las operaciones del libro de trabajo.
+**¿Cómo manejo las excepciones al cargar archivos?**  
+Implemente bloques try-catch para administrar posibles excepciones relacionadas con el formato o IO durante las operaciones del libro de trabajo.
 
 ## Recursos
 - [Documentación de Aspose.Cells](https://reference.aspose.com/cells/java/)

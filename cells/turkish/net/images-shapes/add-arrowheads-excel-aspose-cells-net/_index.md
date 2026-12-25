@@ -163,20 +163,20 @@ Sonraki adımlar? Farklı çizgi yapılandırmalarını deneyin ve bu teknikleri
 
 ## SSS Bölümü
 
-1. **Ok uçlarının rengini değiştirebilir miyim?**
-   - Evet, hem çizgi hem de ok ucu renklerini ayarlayarak özelleştirebilirsiniz `SolidFill.Color`.
+**Ok uçlarının rengini değiştirebilir miyim?**  
+Evet, hem çizgi hem de ok ucu renklerini ayarlayarak özelleştirebilirsiniz `SolidFill.Color`.
 
-2. **Farklı ok uçlarına sahip birden fazla çizgi nasıl eklerim?**
-   - Her satırı şunu kullanarak ekleyin: `worksheet.Shapes.AddLine` yöntem, ok uçlarını ayrı ayrı yapılandırır.
+**Farklı ok uçlarına sahip birden fazla çizgi nasıl eklerim?**  
+Her satırı şunu kullanarak ekleyin: `worksheet.Shapes.AddLine` yöntem, ok uçlarını ayrı ayrı yapılandırır.
 
-3. **Aspose.Cells kullanırken .NET'te bellek yönetimi için en iyi uygulamalar nelerdir?**
-   - Kaynak kullanımını en aza indirmek için nesneleri elden çıkarın ve verimli dosya işlemlerini kullanın.
+**Aspose.Cells kullanırken .NET'te bellek yönetimi için en iyi uygulamalar nelerdir?**  
+Kaynak kullanımını en aza indirmek için nesneleri elden çıkarın ve verimli dosya işlemlerini kullanın.
 
-4. **Çizgilerin yanına başka şekiller eklemek mümkün mü?**
-   - Kesinlikle! Aspose.Cells dikdörtgenler, elipsler vb. dahil olmak üzere çok çeşitli şekilleri destekler.
+**Çizgilerin yanına başka şekiller eklemek mümkün mü?**  
+Kesinlikle! Aspose.Cells dikdörtgenler, elipsler vb. dahil olmak üzere çok çeşitli şekilleri destekler.
 
-5. **Değerlendirme amaçlı geçici lisansı nasıl alabilirim?**
-   - Ziyaret edin [Aspose sitesi](https://purchase.aspose.com/temporary-license/) geçici lisans talebinde bulunmak.
+**Değerlendirme amaçlı geçici lisansı nasıl alabilirim?**  
+Ziyaret edin [Aspose sitesi](https://purchase.aspose.com/temporary-license/) geçici lisans talebinde bulunmak.
 
 ## Kaynaklar
 

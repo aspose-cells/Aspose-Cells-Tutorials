@@ -150,20 +150,21 @@ Gratulálunk! Megtanultad, hogyan használhatod az Aspose.Cells for .NET-et hat�
 **Következő lépések:** Kísérletezzen a különböző feltételes formátumokkal, és tekintse meg a kiterjedt dokumentációt a következő címen: [Aspose dokumentáció](https://reference.aspose.com/cells/net/).
 
 ## GYIK szekció
-1. **Hogyan alkalmazhatok több feltételt egy cellatartományra?**
-   - Használjon további `AddCondition()` minden egyes szabályra vonatkozik egyetlen `FormatConditionCollection`.
 
-2. **Befolyásolhatja a feltételes formázás a teljesítményt nagy adathalmazok esetén?**
-   - Igen, ahol lehetséges, korlátozza a szabályok számát és a cellatartományok méretét.
+**Hogyan alkalmazhatok több feltételt egy cellatartományra?**  
+Használjon további `AddCondition()` minden egyes szabályra vonatkozik egyetlen `FormatConditionCollection`.
 
-3. **Lehetséges az Aspose.Cells használata licenc vásárlása nélkül?**
-   - Használhatsz ingyenes próbaverziót, vagy kérhetsz ideiglenes licencet kiértékelési célokra.
+**Befolyásolhatja a feltételes formázás a teljesítményt nagy adathalmazok esetén?**  
+Igen, ahol lehetséges, korlátozza a szabályok számát és a cellatartományok méretét.
 
-4. **Milyen gyakori hibák fordulhatnak elő az Aspose.Cells beállításakor?**
-   - Győződjön meg arról, hogy az összes névtér megfelelően importálva van, és a függvénytár megfelelően telepítve van a projektben.
+**Lehetséges az Aspose.Cells használata licenc vásárlása nélkül?**  
+Használhatsz ingyenes próbaverziót, vagy kérhetsz ideiglenes licencet kiértékelési célokra.
 
-5. **Hogyan állíthatom vissza a feltételes formázást, ha szükséges?**
-   - Távolítsa el a meglévő szabályokat a következővel: `sheet.ConditionalFormattings.RemoveAt(index)` vagy törölje az összeset a `sheet.ConditionalFormattings.Clear()`.
+**Milyen gyakori hibák fordulhatnak elő az Aspose.Cells beállításakor?**  
+Győződjön meg arról, hogy az összes névtér megfelelően importálva van, és a függvénytár megfelelően telepítve van a projektben.
+
+**Hogyan állíthatom vissza a feltételes formázást, ha szükséges?**  
+Távolítsa el a meglévő szabályokat a következővel: `sheet.ConditionalFormattings.RemoveAt(index)` vagy törölje az összeset a `sheet.ConditionalFormattings.Clear()`.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

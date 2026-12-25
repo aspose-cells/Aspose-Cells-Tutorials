@@ -141,20 +141,20 @@ Du har lärt dig hur man initierar en arbetsbok och tillämpar nedsänkt skriptf
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Cells för .NET?**
-   - Ett bibliotek som låter utvecklare läsa, skriva och manipulera Excel-filer programmatiskt i .NET-applikationer.
+**Vad är Aspose.Cells för .NET?**  
+Ett bibliotek som låter utvecklare läsa, skriva och manipulera Excel-filer programmatiskt i .NET-applikationer.
 
-2. **Hur använder jag upphöjd skrift istället för nedsänkt skrift?**
-   - Ställ in `style.Font.IsSuperscript` egendom till `true`.
+**Hur använder jag upphöjd skrift istället för nedsänkt skrift?**  
+Ställ in `style.Font.IsSuperscript` egendom till `true`.
 
-3. **Kan Aspose.Cells hantera stora Excel-filer effektivt?**
-   - Ja, med korrekt minneshantering och batchbehandlingstekniker.
+**Kan Aspose.Cells hantera stora Excel-filer effektivt?**  
+Ja, med korrekt minneshantering och batchbehandlingstekniker.
 
-4. **Finns det en gratisversion av Aspose.Cells för .NET?**
-   - En begränsad testlicens finns tillgänglig, men en betald licens krävs för full funktionalitet i produktionsmiljöer.
+**Finns det en gratisversion av Aspose.Cells för .NET?**  
+En begränsad testlicens finns tillgänglig, men en betald licens krävs för full funktionalitet i produktionsmiljöer.
 
-5. **Hur konverterar jag en Excel-fil till ett annat format med hjälp av Aspose.Cells?**
-   - Använd `Workbook.Save()` metod med önskat utdataformat angivet.
+**Hur konverterar jag en Excel-fil till ett annat format med hjälp av Aspose.Cells?**  
+Använd `Workbook.Save()` metod med önskat utdataformat angivet.
 
 ## Resurser
 

@@ -133,16 +133,21 @@ Sẵn sàng thử chưa? Hãy áp dụng các bước này vào dự án của b
 ## Phần Câu hỏi thường gặp
 
 ### Những câu hỏi thường gặp
-1. **Làm thế nào tôi có thể xin được giấy phép tạm thời cho Aspose.Cells?**
-   - Ghé thăm [Trang giấy phép tạm thời](https://purchase.aspose.com/temporary-license/) trên trang web của Aspose.
-2. **Tôi có thể xuất nhiều tệp Excel cùng lúc không?**
-   - Có, hãy lặp qua bộ sưu tập tệp của bạn và áp dụng cùng một logic cho từng sổ làm việc.
-3. **Tôi phải làm gì nếu đầu ra HTML của tôi không như mong đợi?**
-   - Xác minh rằng `ExportFrameScriptsAndProperties` được đặt thành false và kiểm tra lỗi đường dẫn thư mục.
-4. **Có bất kỳ hạn chế nào khi sử dụng Aspose.Cells cho .NET không?**
-   - Mặc dù mạnh mẽ, hãy đảm bảo bạn xem xét tài liệu của thư viện để biết những hạn chế về tính năng cụ thể.
-5. **Làm thế nào tôi có thể tích hợp giải pháp này vào ứng dụng lớn hơn?**
-   - Hãy cân nhắc việc đóng gói logic của bạn trong một lớp dịch vụ và tích hợp nó thông qua kỹ thuật tiêm phụ thuộc.
+
+**Làm thế nào tôi có thể xin được giấy phép tạm thời cho Aspose.Cells?**  
+Ghé thăm [Trang giấy phép tạm thời](https://purchase.aspose.com/temporary-license/) trên trang web của Aspose.
+
+**Tôi có thể xuất nhiều tệp Excel cùng lúc không?**  
+Có, hãy lặp qua bộ sưu tập tệp của bạn và áp dụng cùng một logic cho từng sổ làm việc.
+
+**Tôi phải làm gì nếu đầu ra HTML của tôi không như mong đợi?**  
+Xác minh rằng `ExportFrameScriptsAndProperties` được đặt thành false và kiểm tra lỗi đường dẫn thư mục.
+
+**Có bất kỳ hạn chế nào khi sử dụng Aspose.Cells cho .NET không?**  
+Mặc dù mạnh mẽ, hãy đảm bảo bạn xem xét tài liệu của thư viện để biết những hạn chế về tính năng cụ thể.
+
+**Làm thế nào tôi có thể tích hợp giải pháp này vào ứng dụng lớn hơn?**  
+Hãy cân nhắc việc đóng gói logic của bạn trong một lớp dịch vụ và tích hợp nó thông qua kỹ thuật tiêm phụ thuộc.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/)

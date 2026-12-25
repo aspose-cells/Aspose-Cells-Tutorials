@@ -110,16 +110,21 @@ Próximos passos? Explore outros recursos do Aspose.Cells, como manipulação de
 **Chamada para ação:** Implemente esta solução em seus projetos hoje mesmo!
 
 ## Seção de perguntas frequentes
-1. **Como posso extrair imagens de várias planilhas de uma só vez?**
-   - Percorra cada planilha usando um loop e aplique a lógica de extração a todas as imagens encontradas.
-2. **Posso extrair imagens que não sejam JPEG?**
-   - Sim, mude o `ImageType` em `ImageOrPrintOptions` para formatos como PNG ou BMP.
-3. **se meu arquivo do Excel não contiver nenhuma imagem?**
-   - Certifique-se de que a planilha tenha imagens incorporadas; caso contrário, trate os casos em que não há imagens presentes.
-4. **Como configuro o Aspose.Cells no Linux?**
-   - Siga etapas de instalação semelhantes usando o .NET Core e garanta a compatibilidade com sua distribuição Linux.
-5. **Qual é a diferença entre uma licença temporária e uma adquirida?**
-   - Uma licença temporária permite testes por tempo limitado, enquanto uma licença adquirida oferece acesso total.
+
+**Como posso extrair imagens de várias planilhas de uma só vez?**  
+Percorra cada planilha usando um loop e aplique a lógica de extração a todas as imagens encontradas.
+
+**Posso extrair imagens que não sejam JPEG?**  
+Sim, mude o `ImageType` em `ImageOrPrintOptions` para formatos como PNG ou BMP.
+
+**se meu arquivo do Excel não contiver nenhuma imagem?**  
+Certifique-se de que a planilha tenha imagens incorporadas; caso contrário, trate os casos em que não há imagens presentes.
+
+**Como configuro o Aspose.Cells no Linux?**  
+Siga etapas de instalação semelhantes usando o .NET Core e garanta a compatibilidade com sua distribuição Linux.
+
+**Qual é a diferença entre uma licença temporária e uma adquirida?**  
+Uma licença temporária permite testes por tempo limitado, enquanto uma licença adquirida oferece acesso total.
 
 ## Recursos
 - [Documentação do Aspose.Cells](https://reference.aspose.com/cells/net/)

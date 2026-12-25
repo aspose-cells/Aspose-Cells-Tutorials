@@ -218,20 +218,20 @@ Opanowując Aspose.Cells for Java, odblokowałeś potężne możliwości automat
 
 ## Sekcja FAQ
 
-1. **Jak mogę wydajnie obsługiwać duże pliki Excela?**
-   - Stosuj techniki zarządzania pamięcią Java i w razie potrzeby rozważ podział zadań na mniejsze części.
+**Jak mogę wydajnie obsługiwać duże pliki Excela?**  
+Stosuj techniki zarządzania pamięcią Java i w razie potrzeby rozważ podział zadań na mniejsze części.
 
-2. **Czy Aspose.Cells obsługuje złożone formuły podczas konwersji do formatu PDF?**
-   - Tak, obliczenia formuł są zachowywane w wynikowym pliku PDF.
+**Czy Aspose.Cells obsługuje złożone formuły podczas konwersji do formatu PDF?**  
+Tak, obliczenia formuł są zachowywane w wynikowym pliku PDF.
 
-3. **Jakie są najczęstsze problemy występujące przy zastępowaniu tekstu w nagłówkach i stopkach?**
-   - Upewnij się, że ograniczniki w tagach i zamiennikach nie kolidują z faktyczną treścią.
+**Jakie są najczęstsze problemy występujące przy zastępowaniu tekstu w nagłówkach i stopkach?**  
+Upewnij się, że ograniczniki w tagach i zamiennikach nie kolidują z faktyczną treścią.
 
-4. **Czy istnieje sposób na zautomatyzowanie tworzenia plików Excela od podstaw za pomocą Aspose.Cells?**
-   - Oczywiście, możesz programowo tworzyć nowe skoroszyty i wypełniać je danymi.
+**Czy istnieje sposób na zautomatyzowanie tworzenia plików Excela od podstaw za pomocą Aspose.Cells?**  
+Oczywiście, możesz programowo tworzyć nowe skoroszyty i wypełniać je danymi.
 
-5. **Jak rozwiązywać problemy występujące podczas konwersji pliku PDF?**
-   - Sprawdź, czy ścieżki dostępu do plików i uprawnienia nie są ze sobą sprzeczne i upewnij się, że wszystkie zależności są poprawnie skonfigurowane.
+**Jak rozwiązywać problemy występujące podczas konwersji pliku PDF?**  
+Sprawdź, czy ścieżki dostępu do plików i uprawnienia nie są ze sobą sprzeczne i upewnij się, że wszystkie zależności są poprawnie skonfigurowane.
 
 ## Zasoby
 

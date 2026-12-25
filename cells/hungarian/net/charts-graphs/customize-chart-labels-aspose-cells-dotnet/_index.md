@@ -127,16 +127,21 @@ Most már elsajátítottad, hogyan szabhatod testre a diagramfeliratokat Excel f
 Következő lépések? Fedezze fel az Aspose.Cells további kínálatát az átfogó dokumentáció elolvasásával, vagy kísérletezzen más funkciókkal, például a diagramtípusokkal és a speciális formázással.
 
 ## GYIK szekció
-1. **Mire használják az Aspose.Cells for .NET-et?**
-   - Ez egy olyan könyvtár, amely automatizálja az Excel-feladatokat .NET-alkalmazásokban, beleértve a táblázatok létrehozását, módosítását és exportálását.
-2. **Testreszabhatok más diagramokat is a kördiagramokon kívül?**
-   - Igen, a megközelítés adaptálható sáv-, vonal- és összetettebb diagramtípusokhoz.
-3. **Hogyan működik a lokalizáció az Aspose.Cells-szel?**
-   - Használatával `GlobalizationSettings`a tartalmat a területi azonosítók (LCID) által meghatározott kulturális beállítások alapján szabhatja testre.
-4. **Lehetséges hatékonyan kezelni a nagy Excel fájlokat?**
-   - Természetesen az Aspose.Cells különféle optimalizálási technikákat támogat a nagy adathalmazok kezelésére.
-5. **Mit tegyek, ha a diagramcímkék nem a várt módon változnak?**
-   - Ellenőrizze kétszer a `GetOtherName` metóduslogikáját, és győződjön meg arról, hogy a munkafüzet rendszerterülete megfelel az elvárásainak.
+
+**Mire használják az Aspose.Cells for .NET-et?**  
+Ez egy olyan könyvtár, amely automatizálja az Excel-feladatokat .NET-alkalmazásokban, beleértve a táblázatok létrehozását, módosítását és exportálását.
+
+**Testreszabhatok más diagramokat is a kördiagramokon kívül?**  
+Igen, a megközelítés adaptálható sáv-, vonal- és összetettebb diagramtípusokhoz.
+
+**Hogyan működik a lokalizáció az Aspose.Cells-szel?**  
+Használatával `GlobalizationSettings`a tartalmat a területi azonosítók (LCID) által meghatározott kulturális beállítások alapján szabhatja testre.
+
+**Lehetséges hatékonyan kezelni a nagy Excel fájlokat?**  
+Természetesen az Aspose.Cells különféle optimalizálási technikákat támogat a nagy adathalmazok kezelésére.
+
+**Mit tegyek, ha a diagramcímkék nem a várt módon változnak?**  
+Ellenőrizze kétszer a `GetOtherName` metóduslogikáját, és győződjön meg arról, hogy a munkafüzet rendszerterülete megfelel az elvárásainak.
 
 ## Erőforrás
 - [Aspose.Cells .NET dokumentáció](https://reference.aspose.com/cells/net/)

@@ -130,16 +130,21 @@ Je hebt nu succesvol geleerd hoe je SmartArt-vormen kunt identificeren en omzett
 Probeer deze technieken in uw projecten toe te passen en zie hoe ze uw workflow stroomlijnen!
 
 ## FAQ-sectie
-1. **Hoe installeer ik Aspose.Cells voor .NET?**
-   - Gebruik NuGet Package Manager of de .NET CLI zoals hierboven weergegeven.
-2. **Kan ik meerdere SmartArt-vormen tegelijk converteren?**
-   - Ja, loop door de `Worksheet.Shapes` verzameling om elke vorm afzonderlijk te verwerken.
-3. **Wat is een groepsvorm in Excel?**
-   - Met een groepsvorm kunt u meerdere elementen als één eenheid behandelen, zodat u ze gemakkelijker kunt manipuleren.
-4. **Hoe kan ik stijlen toepassen op geconverteerde groepsvormen?**
-   - Gebruik de stylingmethoden van Aspose.Cells na de conversie om het uiterlijk aan te passen.
-5. **Is er ondersteuning als ik problemen ondervind?**
-   - Ja, bezoek de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9) voor hulp.
+
+**Hoe installeer ik Aspose.Cells voor .NET?**  
+Gebruik NuGet Package Manager of de .NET CLI zoals hierboven weergegeven.
+
+**Kan ik meerdere SmartArt-vormen tegelijk converteren?**  
+Ja, loop door de `Worksheet.Shapes` verzameling om elke vorm afzonderlijk te verwerken.
+
+**Wat is een groepsvorm in Excel?**  
+Met een groepsvorm kunt u meerdere elementen als één eenheid behandelen, zodat u ze gemakkelijker kunt manipuleren.
+
+**Hoe kan ik stijlen toepassen op geconverteerde groepsvormen?**  
+Gebruik de stylingmethoden van Aspose.Cells na de conversie om het uiterlijk aan te passen.
+
+**Is er ondersteuning als ik problemen ondervind?**  
+Ja, bezoek de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9) voor hulp.
 
 ## Bronnen
 - Documentatie: [Aspose.Cells .NET-referentie](https://reference.aspose.com/cells/net/)

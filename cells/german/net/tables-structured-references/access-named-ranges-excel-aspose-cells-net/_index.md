@@ -106,16 +106,21 @@ In dieser Anleitung haben Sie gelernt, wie Sie mit Aspose.Cells für .NET auf be
 Bereit, mehr zu erfahren? Versuchen Sie, diese Lösung noch heute in Ihren Projekten zu implementieren!
 
 ## FAQ-Bereich
-1. **Was ist ein benannter Bereich in Excel?**
-   - Ein benannter Bereich ist eine identifizierbare Bezeichnung für eine bestimmte Zelle oder Gruppe von Zellen innerhalb einer Excel-Arbeitsmappe.
-2. **Wie erhalte ich eine temporäre Lizenz für Aspose.Cells?**
-   - Besuchen [Asposes temporäre Lizenzseite](https://purchase.aspose.com/temporary-license/) um eines anzufordern.
-3. **Kann ich in einem einzigen Vorgang auf mehrere benannte Bereiche zugreifen?**
-   - Ja, Sie können alle benannten Bereiche durchlaufen mit `workbook.Worksheets.Names` Sammlung.
-4. **Was passiert, wenn der benannte Bereich nicht existiert?**
-   - Der `GetRangeByName()` Methode gibt zurück `null`, sodass Sie solche Fälle elegant handhaben können.
-5. **Wie schneidet Aspose.Cells im Vergleich zu anderen Bibliotheken zur Excel-Bearbeitung ab?**
-   - Aspose.Cells bietet robuste Funktionen und Unterstützung über mehrere Plattformen hinweg und ist somit eine vielseitige Wahl.
+
+**Was ist ein benannter Bereich in Excel?**  
+Ein benannter Bereich ist eine identifizierbare Bezeichnung für eine bestimmte Zelle oder Gruppe von Zellen innerhalb einer Excel-Arbeitsmappe.
+
+**Wie erhalte ich eine temporäre Lizenz für Aspose.Cells?**  
+Besuchen [Asposes temporäre Lizenzseite](https://purchase.aspose.com/temporary-license/) um eines anzufordern.
+
+**Kann ich in einem einzigen Vorgang auf mehrere benannte Bereiche zugreifen?**  
+Ja, Sie können alle benannten Bereiche durchlaufen mit `workbook.Worksheets.Names` Sammlung.
+
+**Was passiert, wenn der benannte Bereich nicht existiert?**  
+Der `GetRangeByName()` Methode gibt zurück `null`, sodass Sie solche Fälle elegant handhaben können.
+
+**Wie schneidet Aspose.Cells im Vergleich zu anderen Bibliotheken zur Excel-Bearbeitung ab?**  
+Aspose.Cells bietet robuste Funktionen und Unterstützung über mehrere Plattformen hinweg und ist somit eine vielseitige Wahl.
 
 ## Ressourcen
 - [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/)

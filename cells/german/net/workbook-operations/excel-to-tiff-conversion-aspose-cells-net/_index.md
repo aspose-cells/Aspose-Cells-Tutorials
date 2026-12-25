@@ -110,16 +110,21 @@ In dieser Anleitung haben Sie gelernt, wie Sie Excel-Arbeitsblätter mit Aspose.
 Weitere Informationen finden Sie im [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/).
 
 ## FAQ-Bereich
-1. **Wie gehe ich mit großen Excel-Dateien um?**
-   - Optimieren Sie den Speicher, indem Sie die Verarbeitung in Blöcken durchführen und Objekte umgehend entsorgen.
-2. **Kann ich in andere Formate als TIFF konvertieren?**
-   - Ja, Aspose.Cells unterstützt mehrere Bildtypen. Anpassen `ImageType` entsprechend.
-3. **Welche Probleme treten häufig beim Konvertieren von Bildern auf?**
-   - Stellen Sie sicher, dass alle Arbeitsblätter korrekt geladen sind; überprüfen Sie Dateipfade und Berechtigungen.
-4. **Wie verbessere ich die Konvertierungsgeschwindigkeit?**
-   - Reduzieren Sie die Bildauflösung, wenn eine hohe Qualität nicht entscheidend ist. Dadurch verkürzt sich die Verarbeitungszeit.
-5. **Wo erhalte ich Support für Aspose.Cells?**
-   - Besuchen Sie die [Aspose Support Forum](https://forum.aspose.com/c/cells/9) für gemeinschaftliche und professionelle Unterstützung.
+
+**Wie gehe ich mit großen Excel-Dateien um?**  
+Optimieren Sie den Speicher, indem Sie die Verarbeitung in Blöcken durchführen und Objekte umgehend entsorgen.
+
+**Kann ich in andere Formate als TIFF konvertieren?**  
+Ja, Aspose.Cells unterstützt mehrere Bildtypen. Anpassen `ImageType` entsprechend.
+
+**Welche Probleme treten häufig beim Konvertieren von Bildern auf?**  
+Stellen Sie sicher, dass alle Arbeitsblätter korrekt geladen sind; überprüfen Sie Dateipfade und Berechtigungen.
+
+**Wie verbessere ich die Konvertierungsgeschwindigkeit?**  
+Reduzieren Sie die Bildauflösung, wenn eine hohe Qualität nicht entscheidend ist. Dadurch verkürzt sich die Verarbeitungszeit.
+
+**Wo erhalte ich Support für Aspose.Cells?**  
+Besuchen Sie die [Aspose Support Forum](https://forum.aspose.com/c/cells/9) für gemeinschaftliche und professionelle Unterstützung.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/)

@@ -134,17 +134,22 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara mengatur preferensi ga
 Untuk penjelajahan lebih lanjut, pertimbangkan untuk mencoba opsi konversi lain yang disediakan oleh Aspose.Cells atau menjelajahi kemampuannya dengan PDF dan spreadsheet.
 
 ## GYIK szekció
-1. **Apa saja masalah umum saat mengonversi Excel ke HTML?**
-   - Pastikan semua jalur berkas sudah benar.
-   - Verifikasi bahwa pengkodean Base64 diaktifkan untuk gambar.
-2. **Bisakah saya menggunakan metode ini untuk kumpulan data besar?**
-   - Ya, tetapi pertimbangkan untuk mengoptimalkan penggunaan memori dan waktu pemrosesan.
-3. **Bagaimana cara menanamkan bagan sebagai gambar dalam keluaran HTML?**
-   - Használat `setExportImagesAsBase64(true)` untuk memastikan grafik tertanam dengan benar.
-4. **Bagaimana jika HTML saya yang dikonversi tidak ditampilkan dengan benar di browser?**
-   - Periksa apakah pengaturan HtmlSaveOptions Anda sesuai dengan persyaratan browser Anda.
-5. **Apakah ada cara untuk menyesuaikan tampilan gambar dalam keluaran HTML?**
-   - Sesuaikan menggunakan CSS dalam file HTML yang dihasilkan untuk penyesuaian gaya dan tata letak.
+
+**Apa saja masalah umum saat mengonversi Excel ke HTML?**  
+Pastikan semua jalur berkas sudah benar.
+- Verifikasi bahwa pengkodean Base64 diaktifkan untuk gambar.
+
+**Bisakah saya menggunakan metode ini untuk kumpulan data besar?**  
+Ya, tetapi pertimbangkan untuk mengoptimalkan penggunaan memori dan waktu pemrosesan.
+
+**Bagaimana cara menanamkan bagan sebagai gambar dalam keluaran HTML?**  
+Használat `setExportImagesAsBase64(true)` untuk memastikan grafik tertanam dengan benar.
+
+**Bagaimana jika HTML saya yang dikonversi tidak ditampilkan dengan benar di browser?**  
+Periksa apakah pengaturan HtmlSaveOptions Anda sesuai dengan persyaratan browser Anda.
+
+**Apakah ada cara untuk menyesuaikan tampilan gambar dalam keluaran HTML?**  
+Sesuaikan menggunakan CSS dalam file HTML yang dihasilkan untuk penyesuaian gaya dan tata letak.
 
 ## Erőforrás
 - **Dokumentáció**: [Referensi Java Aspose.Cells](https://reference.aspose.com/cells/java/)

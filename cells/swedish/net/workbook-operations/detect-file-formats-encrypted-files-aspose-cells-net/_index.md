@@ -122,16 +122,22 @@ Vi har utforskat hur man kan identifiera formatet på krypterade Excel-filer med
 - Utforska andra funktioner i Aspose.Cells för att ytterligare förbättra din applikations möjligheter.
 **Uppmaning till handling**Försök att implementera den här lösningen i ditt nästa projekt – dina datahanteringsprocesser kommer att tacka dig!
 ## FAQ-sektion
-1. **Vilka filformat kan Aspose.Cells upptäcka?**
-   - Aspose.Cells kan identifiera olika Excel-filformat, inklusive XLSX, XLS och CSV.
-2. **Kan jag använda Aspose.Cells för .NET med andra krypterade filer än Excel?**
-   - Den här handledningen behandlar specifikt krypterade Excel-filer med Aspose.Cells för .NET.
-3. **Krävs en licens för att använda Aspose.Cells för att detektera filformat?**
-   - En licens rekommenderas för full funktionalitet och för att ta bort begränsningar i testversionen, men grundläggande funktioner finns tillgängliga i gratisversionen.
-4. **Hur hanterar jag fel vid formatidentifiering?**
-   - Se till att ditt lösenord är korrekt. Använd try-catch-block för att hantera undantag på ett smidigt sätt.
-5. **Kan jag integrera Aspose.Cells med andra filhanteringsbibliotek?**
-   - Ja, Aspose.Cells kan fungera tillsammans med andra bibliotek för att förbättra dokumentbehandlingsfunktionerna.
+
+**Vilka filformat kan Aspose.Cells upptäcka?**  
+Aspose.Cells kan identifiera olika Excel-filformat, inklusive XLSX, XLS och CSV.
+
+**Kan jag använda Aspose.Cells för .NET med andra krypterade filer än Excel?**  
+Den här handledningen behandlar specifikt krypterade Excel-filer med Aspose.Cells för .NET.
+
+**Krävs en licens för att använda Aspose.Cells för att detektera filformat?**  
+En licens rekommenderas för full funktionalitet och för att ta bort begränsningar i testversionen, men grundläggande funktioner finns tillgängliga i gratisversionen.
+
+**Hur hanterar jag fel vid formatidentifiering?**  
+Se till att ditt lösenord är korrekt. Använd try-catch-block för att hantera undantag på ett smidigt sätt.
+
+**Kan jag integrera Aspose.Cells med andra filhanteringsbibliotek?**  
+Ja, Aspose.Cells kan fungera tillsammans med andra bibliotek för att förbättra dokumentbehandlingsfunktionerna.
+
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/cells/net/)
 - [Ladda ner](https://releases.aspose.com/cells/net/)

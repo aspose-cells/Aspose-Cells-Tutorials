@@ -141,20 +141,20 @@ C# dilinde Aspose.Cells kullanarak bir Excel çalışma sayfasından bir sütunu
 
 ## SSS Bölümü
 
-1. **Aspose.Cells'te lisans başvurusunu nasıl yapabilirim?**
-   - Geçici veya tam lisans alın [Aspose](https://purchase.aspose.com/buy) ve kullanarak ayarlayın `License` sınıf oluşturmadan önce `Workbook` nesne.
+**Aspose.Cells'te lisans başvurusunu nasıl yapabilirim?**  
+Geçici veya tam lisans alın [Aspose](https://purchase.aspose.com/buy) ve kullanarak ayarlayın `License` sınıf oluşturmadan önce `Workbook` nesne.
 
-2. **Birden fazla sütunu aynı anda silebilir miyim?**
-   - Evet, aşırı yüklenmiş yöntemi kullan `DeleteColumns(startIndex, totalColumns, updateReference)` birden fazla bitişik sütunu kaldırmak için.
+**Birden fazla sütunu aynı anda silebilir miyim?**  
+Evet, aşırı yüklenmiş yöntemi kullan `DeleteColumns(startIndex, totalColumns, updateReference)` birden fazla bitişik sütunu kaldırmak için.
 
-3. **Sütun indeksi aralık dışındaysa ne olur?**
-   - Aspose.Cells bir istisna fırlatacaktır; silmeden önce geçerli dizinleri kontrol edin.
+**Sütun indeksi aralık dışındaysa ne olur?**  
+Aspose.Cells bir istisna fırlatacaktır; silmeden önce geçerli dizinleri kontrol edin.
 
-4. **Değişiklikleri kaydetmeden önce önizleme yapmanın bir yolu var mı?**
-   - Doğrudan önizlemeler mevcut olmasa da, ara kayıtlar için geçici dosya yollarını kullanabilir ve bunları manuel olarak inceleyebilirsiniz.
+**Değişiklikleri kaydetmeden önce önizleme yapmanın bir yolu var mı?**  
+Doğrudan önizlemeler mevcut olmasa da, ara kayıtlar için geçici dosya yollarını kullanabilir ve bunları manuel olarak inceleyebilirsiniz.
 
-5. **Büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**
-   - Aspose'un bellek optimizasyon özelliklerini kullanın ve tüm akışları işlemden hemen sonra kapatın.
+**Büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**  
+Aspose'un bellek optimizasyon özelliklerini kullanın ve tüm akışları işlemden hemen sonra kapatın.
 
 ## Kaynaklar
 

@@ -146,20 +146,20 @@ Ya domina los fundamentos del manejo de archivos ODS con Aspose.Cells para .NET.
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo instalo Aspose.Cells en diferentes IDE?**
-   Puede utilizar la CLI de .NET o la Consola del Administrador de paquetes en Visual Studio para agregar el paquete.
+**¿Cómo instalo Aspose.Cells en diferentes IDE?**  
+Puede utilizar la CLI de .NET o la Consola del Administrador de paquetes en Visual Studio para agregar el paquete.
 
-2. **¿Puedo manejar múltiples gráficos en un solo archivo ODS?**
-   Sí, iterar sobre `worksheet.Charts` para acceder a todos los gráficos disponibles.
+**¿Puedo manejar múltiples gráficos en un solo archivo ODS?**  
+Sí, iterar sobre `worksheet.Charts` para acceder a todos los gráficos disponibles.
 
-3. **¿Qué sucede si el índice del gráfico está fuera de rango?**
-   Se lanzará una excepción. Asegúrese de que sus índices estén dentro de los límites de la colección.
+**¿Qué sucede si el índice del gráfico está fuera de rango?**  
+Se lanzará una excepción. Asegúrese de que sus índices estén dentro de los límites de la colección.
 
-4. **¿Cómo administro archivos grandes con Aspose.Cells?**
-   Optimice cargando sólo las partes necesarias y desechando los objetos rápidamente.
+**¿Cómo administro archivos grandes con Aspose.Cells?**  
+Optimice cargando sólo las partes necesarias y desechando los objetos rápidamente.
 
-5. **¿Hay alguna forma de gestionar excepciones en el procesamiento de gráficos?**
-   Implemente bloques try-catch alrededor de su código para lograr un manejo sólido de errores.
+**¿Hay alguna forma de gestionar excepciones en el procesamiento de gráficos?**  
+Implemente bloques try-catch alrededor de su código para lograr un manejo sólido de errores.
 
 ## Recursos
 - [Documentación de Aspose.Cells](https://reference.aspose.com/cells/net/)

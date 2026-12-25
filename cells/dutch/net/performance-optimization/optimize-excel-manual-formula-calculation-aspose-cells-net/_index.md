@@ -128,16 +128,21 @@ Door de formuleberekeningsmodus van uw Excel-werkmap in te stellen op handmatig 
 **Volgende stappen**Experimenteer met verschillende werkmappen en ontdek de extra functies van Aspose.Cells om uw Excel-automatiseringsprojecten verder te optimaliseren.
 
 ## FAQ-sectie
-1. **Wat is Aspose.Cells voor .NET?**
-   - Het is een robuuste bibliotheek waarmee ontwikkelaars programmatisch Excel-bestanden kunnen maken, bewerken en converteren zonder dat Microsoft Office geïnstalleerd hoeft te worden.
-2. **Hoe verbetert het instellen van handmatige berekening de prestaties?**
-   - Door te voorkomen dat er bij elke wijziging automatisch herberekeningen worden uitgevoerd, wordt de verwerkingstijd verkort en de efficiëntie verhoogd.
-3. **Kan ik indien nodig teruggaan naar automatische berekeningen?**
-   - Ja, u kunt de `CalculationMode` eigendom terug naar `Automatic`.
-4. **Is Aspose.Cells gratis te gebruiken?**
-   - Er is een proefversie beschikbaar voor testdoeleinden. Voor volledige functionaliteit is een licentie vereist.
-5. **Waar kan ik meer informatie vinden over het gebruik van Aspose.Cells voor .NET?**
-   - Bezoek de [Aspose-documentatie](https://reference.aspose.com/cells/net/) en bekijk de andere links in deze handleiding voor aanvullende ondersteuning en downloads.
+
+**Wat is Aspose.Cells voor .NET?**  
+Het is een robuuste bibliotheek waarmee ontwikkelaars programmatisch Excel-bestanden kunnen maken, bewerken en converteren zonder dat Microsoft Office geïnstalleerd hoeft te worden.
+
+**Hoe verbetert het instellen van handmatige berekening de prestaties?**  
+Door te voorkomen dat er bij elke wijziging automatisch herberekeningen worden uitgevoerd, wordt de verwerkingstijd verkort en de efficiëntie verhoogd.
+
+**Kan ik indien nodig teruggaan naar automatische berekeningen?**  
+Ja, u kunt de `CalculationMode` eigendom terug naar `Automatic`.
+
+**Is Aspose.Cells gratis te gebruiken?**  
+Er is een proefversie beschikbaar voor testdoeleinden. Voor volledige functionaliteit is een licentie vereist.
+
+**Waar kan ik meer informatie vinden over het gebruik van Aspose.Cells voor .NET?**  
+Bezoek de [Aspose-documentatie](https://reference.aspose.com/cells/net/) en bekijk de andere links in deze handleiding voor aanvullende ondersteuning en downloads.
 
 ## Bronnen
 - [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/)

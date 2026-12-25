@@ -125,16 +125,21 @@ Następnie rozważ zapoznanie się z dodatkowymi funkcjami oferowanymi przez Asp
 **Wezwanie do działania**:Wdróż te kroki w swoim środowisku już dziś!
 
 ## Sekcja FAQ
-1. **Co oznacza „zablokowane do przeglądania”?**
-   - Oznacza to, że projektu VBA nie można wyświetlić bez podania hasła.
-2. **Jak mogę odblokować projekt VBA, jeśli zajdzie taka potrzeba?**
-   - Aby je odblokować, musisz mieć odpowiednie uprawnienia i ewentualnie znać hasło.
-3. **Czy Aspose.Cells może wydajnie obsługiwać duże pliki Excela?**
-   - Tak, przy zastosowaniu odpowiednich technik zarządzania pamięcią, radzi sobie z nimi dobrze.
-4. **Czy ta funkcja jest dostępna we wszystkich wersjach Aspose.Cells dla .NET?**
-   - Tak, ale upewnij się, że używasz wersji, która obsługuje projekty VBA (sprawdź dokumentację).
-5. **Co powinienem zrobić, jeśli mój plik zgłasza wyjątek?**
-   - Sprawdź, czy plik jest poprawnie sformatowany i zawiera projekt VBA.
+
+**Co oznacza „zablokowane do przeglądania”?**  
+Oznacza to, że projektu VBA nie można wyświetlić bez podania hasła.
+
+**Jak mogę odblokować projekt VBA, jeśli zajdzie taka potrzeba?**  
+Aby je odblokować, musisz mieć odpowiednie uprawnienia i ewentualnie znać hasło.
+
+**Czy Aspose.Cells może wydajnie obsługiwać duże pliki Excela?**  
+Tak, przy zastosowaniu odpowiednich technik zarządzania pamięcią, radzi sobie z nimi dobrze.
+
+**Czy ta funkcja jest dostępna we wszystkich wersjach Aspose.Cells dla .NET?**  
+Tak, ale upewnij się, że używasz wersji, która obsługuje projekty VBA (sprawdź dokumentację).
+
+**Co powinienem zrobić, jeśli mój plik zgłasza wyjątek?**  
+Sprawdź, czy plik jest poprawnie sformatowany i zawiera projekt VBA.
 
 ## Zasoby
 Więcej szczegółowych informacji:

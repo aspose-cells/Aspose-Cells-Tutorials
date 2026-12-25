@@ -209,21 +209,21 @@ Utforska fler funktioner i Aspose.Cells genom att kolla in dess [dokumentation](
 
 ### Vanliga frågor
 
-1. **Kan jag spara arbetsböcker i andra format än `.xls`?**
-   - Ja, Aspose.Cells stöder olika format inklusive `.xlsx`, `.csv`, `.pdf`, och mer.
+**Kan jag spara arbetsböcker i andra format än `.xls`?**  
+Ja, Aspose.Cells stöder olika format inklusive `.xlsx`, `.csv`, `.pdf`, och mer.
 
-2. **Vilka är systemkraven för att använda Aspose.Cells?**
-   - Den körs i alla .NET-miljöer (Windows, Linux, macOS) med stöd för .NET Core, .NET Framework eller .NET Standard.
+**Vilka är systemkraven för att använda Aspose.Cells?**  
+Den körs i alla .NET-miljöer (Windows, Linux, macOS) med stöd för .NET Core, .NET Framework eller .NET Standard.
 
-3. **Hur hanterar jag stora datamängder i Excel-filer?**
-   - Använd effektiva minneshanteringstekniker och överväg asynkron bearbetning för stora filer.
+**Hur hanterar jag stora datamängder i Excel-filer?**  
+Använd effektiva minneshanteringstekniker och överväg asynkron bearbetning för stora filer.
 
-4. **Finns det en gräns för hur många ark jag kan skapa?**
-   - Ingen strikt gräns, men prestandan kan försämras med ett för stort antal ark eller en för stor datavolym.
+**Finns det en gräns för hur många ark jag kan skapa?**  
+Ingen strikt gräns, men prestandan kan försämras med ett för stort antal ark eller en för stor datavolym.
 
-5. **Vad ska jag göra om min sparade fil inte öppnas i Excel 97-2003?**
-   - Se till att du använder `SaveFormat.Excel97To2003` och kontrollera kompatibilitetsinställningarna på ditt system.
-   - Kontrollera om du använder funktioner som inte stöds i 97-2003-formatet.
+**Vad ska jag göra om min sparade fil inte öppnas i Excel 97-2003?**  
+Se till att du använder `SaveFormat.Excel97To2003` och kontrollera kompatibilitetsinställningarna på ditt system.
+- Kontrollera om du använder funktioner som inte stöds i 97-2003-formatet.
 
 Utforska dessa resurser för att fördjupa din förståelse av Aspose.Cells:
 

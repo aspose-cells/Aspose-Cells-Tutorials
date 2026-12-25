@@ -146,16 +146,20 @@ Al implementar un motor de cálculo personalizado con Aspose.Cells para .NET, po
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Cells?**
-   - Una biblioteca .NET completa que permite la manipulación de hojas de cálculo de Excel mediante programación.
-2. **¿Cómo manejo conjuntos de datos grandes con cálculos personalizados?**
-   - Optimice limitando la lógica compleja y monitoreando de cerca el uso de la memoria.
-3. **¿Puedo utilizar este enfoque en aplicaciones web?**
-   - Sí, integre Aspose.Cells en sus procesos backend para manejar cálculos de hojas de cálculo.
-4. **¿Qué licencias están disponibles para Aspose.Cells?**
-   - Pruebas gratuitas, licencias temporales para pruebas y licencias completas para uso en producción.
-5. **¿Dónde puedo encontrar más ejemplos del uso de cálculos personalizados?**
-   - Comprueba el [Documentación de Aspose](https://reference.aspose.com/cells/net/) para guías completas y ejemplos de código.
+**¿Qué es Aspose.Cells?**  
+Una biblioteca .NET completa que permite la manipulación de hojas de cálculo de Excel mediante programación.
+
+**¿Cómo manejo conjuntos de datos grandes con cálculos personalizados?**  
+Optimice limitando la lógica compleja y monitoreando de cerca el uso de la memoria.
+
+**¿Puedo utilizar este enfoque en aplicaciones web?**  
+Sí, integre Aspose.Cells en sus procesos backend para manejar cálculos de hojas de cálculo.
+
+**¿Qué licencias están disponibles para Aspose.Cells?**  
+Pruebas gratuitas, licencias temporales para pruebas y licencias completas para uso en producción.
+
+**¿Dónde puedo encontrar más ejemplos del uso de cálculos personalizados?**  
+Comprueba el [Documentación de Aspose](https://reference.aspose.com/cells/net/) para guías completas y ejemplos de código.
 
 ## Recursos
 

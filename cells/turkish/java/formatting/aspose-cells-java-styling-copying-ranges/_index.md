@@ -149,20 +149,20 @@ Aspose.Cells Java kullanarak aralıkları nasıl oluşturacağınızı ve biçim
 
 ## SSS Bölümü
 
-1. **Aspose.Cells için geçici lisansı nasıl alabilirim?**
-   - Ziyaret edin [Geçici Lisans Sayfası](https://purchase.aspose.com/temporary-license/) başvurmak.
+**Aspose.Cells için geçici lisansı nasıl alabilirim?**  
+Ziyaret edin [Geçici Lisans Sayfası](https://purchase.aspose.com/temporary-license/) başvurmak.
 
-2. **Aspose.Cells'i diğer programlama dilleriyle birlikte kullanabilir miyim?**
-   - Evet, .NET ve C++ için kullanılabilir. Belgelerine bakın.
+**Aspose.Cells'i diğer programlama dilleriyle birlikte kullanabilir miyim?**  
+Evet, .NET ve C++ için kullanılabilir. Belgelerine bakın.
 
-3. **Ya stillerim doğru uygulanmazsa?**
-   - Emin olmak `StyleFlag` Ayarlar, stil seçeneklerinize uygundur.
+**Ya stillerim doğru uygulanmazsa?**  
+Emin olmak `StyleFlag` Ayarlar, stil seçeneklerinize uygundur.
 
-4. **Java'da biçimlendirme ile aralıkları kopyalamak mümkün müdür?**
-   - Evet, `copyData()` yöntem varsayılan olarak hem verileri hem de biçimlendirmeyi kopyalar.
+**Java'da biçimlendirme ile aralıkları kopyalamak mümkün müdür?**  
+Evet, `copyData()` yöntem varsayılan olarak hem verileri hem de biçimlendirmeyi kopyalar.
 
-5. **Performans sorunlarını nasıl giderebilirim?**
-   - Bellek yönetimi uygulamalarını gözden geçirin ve büyük dosyalar için akış API'lerini göz önünde bulundurun.
+**Performans sorunlarını nasıl giderebilirim?**  
+Bellek yönetimi uygulamalarını gözden geçirin ve büyük dosyalar için akış API'lerini göz önünde bulundurun.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/cells/java/)

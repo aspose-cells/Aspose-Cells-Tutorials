@@ -130,16 +130,21 @@ Dans ce guide, vous avez appris à exploiter Aspose.Cells pour .NET afin de prot
 Pour explorer davantage les possibilités d'Aspose.Cells, explorez des fonctionnalités plus avancées comme la mise en forme conditionnelle et la manipulation de graphiques. Essayez d'appliquer ces compétences à votre prochain projet et constatez comment elles optimisent votre flux de travail !
 
 ## Section FAQ
-1. **Comment appliquer une protection à plusieurs lignes ?**
-   - Utiliser `ApplyRowStyle` dans une boucle pour chaque ligne que vous souhaitez verrouiller.
-2. **Puis-je protéger les lignes et les colonnes simultanément ?**
-   - Oui, combinez les techniques présentées ici pour sécuriser les lignes et les colonnes selon vos besoins.
-3. **Est-il possible de déverrouiller sélectivement certaines cellules dans une rangée verrouillée ?**
-   - Absolument, appliquez les styles directement à des cellules spécifiques, même dans des lignes protégées.
-4. **Quels sont les problèmes courants lors de la configuration de la protection ?**
-   - Assurez-vous que toutes les licences et autorisations nécessaires sont correctement définies ; sinon, la protection pourrait ne pas s'appliquer comme prévu.
-5. **Comment puis-je garantir que mon application gère efficacement les fichiers Excel volumineux avec Aspose.Cells ?**
-   - Utilisez les meilleures pratiques de gestion de la mémoire, telles que l’élimination rapide des objets inutilisés.
+
+**Comment appliquer une protection à plusieurs lignes ?**  
+Utiliser `ApplyRowStyle` dans une boucle pour chaque ligne que vous souhaitez verrouiller.
+
+**Puis-je protéger les lignes et les colonnes simultanément ?**  
+Oui, combinez les techniques présentées ici pour sécuriser les lignes et les colonnes selon vos besoins.
+
+**Est-il possible de déverrouiller sélectivement certaines cellules dans une rangée verrouillée ?**  
+Absolument, appliquez les styles directement à des cellules spécifiques, même dans des lignes protégées.
+
+**Quels sont les problèmes courants lors de la configuration de la protection ?**  
+Assurez-vous que toutes les licences et autorisations nécessaires sont correctement définies ; sinon, la protection pourrait ne pas s'appliquer comme prévu.
+
+**Comment puis-je garantir que mon application gère efficacement les fichiers Excel volumineux avec Aspose.Cells ?**  
+Utilisez les meilleures pratiques de gestion de la mémoire, telles que l’élimination rapide des objets inutilisés.
 
 ## Ressources
 - [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/)

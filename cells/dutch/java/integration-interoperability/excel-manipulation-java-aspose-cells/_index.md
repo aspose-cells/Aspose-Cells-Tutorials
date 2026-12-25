@@ -260,20 +260,20 @@ Wanneer u deze technieken onder de knie krijgt, kunt u uw Excel-gebaseerde workf
 
 ## Veelgestelde vragen (FAQ)
 
-1.  **Wat is Aspose.Cells voor Java?**
-    * Aspose.Cells voor Java is een robuuste Java API waarmee u Excel-bestanden kunt maken, bewerken en converteren zonder dat u Microsoft Excel hoeft te installeren.
+**Wat is Aspose.Cells voor Java?**  
+Aspose.Cells voor Java is een robuuste Java API waarmee u Excel-bestanden kunt maken, bewerken en converteren zonder dat u Microsoft Excel hoeft te installeren.
 
-2.  **Kan ik voorwaardelijke opmaak toepassen op de tabellen die ik maak?**
-    * Ja, Aspose.Cells biedt uitgebreide ondersteuning voor alle Excel-opties voor voorwaardelijke opmaak via zijn `FormatConditionCollection` API.
+**Kan ik voorwaardelijke opmaak toepassen op de tabellen die ik maak?**  
+Ja, Aspose.Cells biedt uitgebreide ondersteuning voor alle Excel-opties voor voorwaardelijke opmaak via zijn `FormatConditionCollection` API.
 
-3.  **Welke diagramtypen worden ondersteund door Aspose.Cells voor Java?**
-    * Aspose.Cells ondersteunt een breed scala aan standaard Excel-diagrammen, waaronder kolom-, staaf-, lijn-, cirkel-, vlak-, spreidingsdiagrammen en nog veel meer.
+**Welke diagramtypen worden ondersteund door Aspose.Cells voor Java?**  
+Aspose.Cells ondersteunt een breed scala aan standaard Excel-diagrammen, waaronder kolom-, staaf-, lijn-, cirkel-, vlak-, spreidingsdiagrammen en nog veel meer.
 
-4.  **Kan ik specifieke delen van mijn Excel-werkmappen beveiligen met Aspose.Cells?**
-    * Absoluut! U kunt verschillende beveiligingsniveaus toepassen, waaronder beveiliging op werkbladniveau, werkmapniveau en zelfs specifieke celbereiken met verschillende machtigingsinstellingen.
+**Kan ik specifieke delen van mijn Excel-werkmappen beveiligen met Aspose.Cells?**  
+Absoluut! U kunt verschillende beveiligingsniveaus toepassen, waaronder beveiliging op werkbladniveau, werkmapniveau en zelfs specifieke celbereiken met verschillende machtigingsinstellingen.
 
-5.  **Werkt Aspose.Cells voor Java met verschillende Excel-bestandsindelingen?**
-    * Ja, Aspose.Cells ondersteunt een breed scala aan Excel-bestandsindelingen, waaronder XLS, XLSX, XLSM, XLSB, CSV en andere, voor zowel lees- als schrijfbewerkingen.
+**Werkt Aspose.Cells voor Java met verschillende Excel-bestandsindelingen?**  
+Ja, Aspose.Cells ondersteunt een breed scala aan Excel-bestandsindelingen, waaronder XLS, XLSX, XLSM, XLSB, CSV en andere, voor zowel lees- als schrijfbewerkingen.
 
 ## Nuttige bronnen
 

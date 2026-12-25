@@ -133,16 +133,21 @@ Seguindo este guia, você aprendeu a carregar uma pasta de trabalho do Excel, ac
 **Próximos passos:** Explore os recursos adicionais oferecidos pelo Aspose.Cells para aprimorar ainda mais a funcionalidade do seu aplicativo. Experimente implementar esta solução em um projeto hoje mesmo!
 
 ## Seção de perguntas frequentes
-1. **O que é Aspose.Cells para Java?**
-   Uma biblioteca poderosa que permite aos desenvolvedores trabalhar com arquivos do Excel programaticamente sem precisar instalar o Microsoft Office.
-2. **Como lidar com arquivos grandes do Excel de forma eficiente?**
-   Use métodos como `Workbook.setMemorySetting()` para gerenciar o uso de memória de forma eficaz ao trabalhar com arquivos grandes.
-3. **O Aspose.Cells pode ser executado em qualquer plataforma Java?**
-   Sim, ele é compatível com todas as principais plataformas Java, incluindo JDK 8 e superiores.
-4. **Quais são os benefícios de verificar senhas de planilhas programaticamente?**
-   Ele aumenta a segurança dos dados garantindo somente acesso autorizado às planilhas protegidas.
-5. **Como integro o Aspose.Cells com outros sistemas?**
-   Use sua extensa API para se conectar com bancos de dados ou serviços web para soluções abrangentes de gerenciamento de dados.
+
+**O que é Aspose.Cells para Java?**  
+Uma biblioteca poderosa que permite aos desenvolvedores trabalhar com arquivos do Excel programaticamente sem precisar instalar o Microsoft Office.
+
+**Como lidar com arquivos grandes do Excel de forma eficiente?**  
+Use métodos como `Workbook.setMemorySetting()` para gerenciar o uso de memória de forma eficaz ao trabalhar com arquivos grandes.
+
+**O Aspose.Cells pode ser executado em qualquer plataforma Java?**  
+Sim, ele é compatível com todas as principais plataformas Java, incluindo JDK 8 e superiores.
+
+**Quais são os benefícios de verificar senhas de planilhas programaticamente?**  
+Ele aumenta a segurança dos dados garantindo somente acesso autorizado às planilhas protegidas.
+
+**Como integro o Aspose.Cells com outros sistemas?**  
+Use sua extensa API para se conectar com bancos de dados ou serviços web para soluções abrangentes de gerenciamento de dados.
 
 ## Recursos
 - **Documentação:** [Referência Java Aspose.Cells](https://reference.aspose.com/cells/java/)

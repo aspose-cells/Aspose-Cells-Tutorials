@@ -133,16 +133,21 @@ További kutatáshoz:
 Cobalah menerapkan solusi ini dalam proyek Anda untuk melihat kekuatan Aspose.Cells untuk .NET!
 
 ## GYIK szekció
-1. **Hogyan telepíthetem az Aspose.Cells for .NET-et?**
-   - Gunakan .NET CLI atau Package Manager seperti yang ditunjukkan di atas.
-2. **Használhatom az Aspose.Cells-t licenc nélkül?**
-   - Ya, uji coba gratis tersedia. Untuk penggunaan lebih lama, beli atau dapatkan lisensi sementara.
-3. **Apa manfaat menambahkan hyperlink di buku kerja Excel?**
-   - Mereka meningkatkan navigasi dan pengorganisasian data dalam berkas Anda.
-4. **Bagaimana cara mengelola file Excel besar dengan Aspose.Cells?**
-   - Optimalkan penggunaan memori dengan membuang objek secara tepat dan menangani data secara efisien.
-5. **Di mana saya dapat menemukan lebih banyak sumber daya tentang penggunaan Aspose.Cells?**
-   - Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/net/) átfogó útmutatókért és példákért.
+
+**Hogyan telepíthetem az Aspose.Cells for .NET-et?**  
+Gunakan .NET CLI atau Package Manager seperti yang ditunjukkan di atas.
+
+**Használhatom az Aspose.Cells-t licenc nélkül?**  
+Ya, uji coba gratis tersedia. Untuk penggunaan lebih lama, beli atau dapatkan lisensi sementara.
+
+**Apa manfaat menambahkan hyperlink di buku kerja Excel?**  
+Mereka meningkatkan navigasi dan pengorganisasian data dalam berkas Anda.
+
+**Bagaimana cara mengelola file Excel besar dengan Aspose.Cells?**  
+Optimalkan penggunaan memori dengan membuang objek secara tepat dan menangani data secara efisien.
+
+**Di mana saya dapat menemukan lebih banyak sumber daya tentang penggunaan Aspose.Cells?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/net/) átfogó útmutatókért és példákért.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Cells .NET API referencia](https://reference.aspose.com/cells/net/)

@@ -134,16 +134,21 @@ Du har nu lärt dig hur du implementerar varningar för teckensnittsersättning 
 Redo att börja? Försök att implementera den här lösningen i ditt nästa projekt!
 
 ## FAQ-sektion
-1. **Vad är en varning för teckensnittsersättning?**
-   - Ett meddelande som visas när ett angivet teckensnitt inte är tillgängligt och ett alternativt teckensnitt används istället.
-2. **Varför använda Aspose.Cells för .NET?**
-   - Den tillhandahåller robusta verktyg för att manipulera Excel-filer och konvertera dem till andra format med hög noggrannhet.
-3. **Kan jag hantera andra varningar än teckensnittsersättning?**
-   - Ja, Aspose.Cells stöder olika varningstyper; du kan utöka callback-metoden för att hantera dessa efter behov.
-4. **Hur får jag en tillfällig licens för fullständig åtkomst?**
-   - Ansök om ett tillfälligt körkort på [Asposes webbplats](https://purchase.aspose.com/temporary-license/).
-5. **Är Aspose.Cells kompatibelt med alla .NET-versioner?**
-   - Ja, den stöder olika .NET-miljöer; kontrollera dokumentationen för specifik kompatibilitetsinformation.
+
+**Vad är en varning för teckensnittsersättning?**  
+Ett meddelande som visas när ett angivet teckensnitt inte är tillgängligt och ett alternativt teckensnitt används istället.
+
+**Varför använda Aspose.Cells för .NET?**  
+Den tillhandahåller robusta verktyg för att manipulera Excel-filer och konvertera dem till andra format med hög noggrannhet.
+
+**Kan jag hantera andra varningar än teckensnittsersättning?**  
+Ja, Aspose.Cells stöder olika varningstyper; du kan utöka callback-metoden för att hantera dessa efter behov.
+
+**Hur får jag en tillfällig licens för fullständig åtkomst?**  
+Ansök om ett tillfälligt körkort på [Asposes webbplats](https://purchase.aspose.com/temporary-license/).
+
+**Är Aspose.Cells kompatibelt med alla .NET-versioner?**  
+Ja, den stöder olika .NET-miljöer; kontrollera dokumentationen för specifik kompatibilitetsinformation.
 
 ## Resurser
 - **Dokumentation:** [Aspose.Cells för .NET-referens](https://reference.aspose.com/cells/net/)

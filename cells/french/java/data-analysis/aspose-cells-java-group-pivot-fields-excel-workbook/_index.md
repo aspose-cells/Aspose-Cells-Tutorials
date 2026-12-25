@@ -158,16 +158,21 @@ Dans ce tutoriel, vous avez appris à utiliser Aspose.Cells Java pour charger de
 Explorez davantage en explorant les autres fonctionnalités de la bibliothèque Aspose.Cells ou en l'intégrant à différents systèmes pour des solutions complètes de gestion de données. Essayez cette implémentation dès aujourd'hui et découvrez comment Aspose.Cells Java peut transformer vos tâches de gestion de données !
 
 ## Section FAQ
-1. **Comment gérer de grands ensembles de données à l’aide d’Aspose.Cells ?**
-   - Utilisez le traitement par lots et optimisez l’utilisation de la mémoire en chargeant uniquement les composants nécessaires.
-2. **Puis-je utiliser Aspose.Cells avec d’autres langages de programmation ?**
-   - Oui, Aspose propose des bibliothèques pour .NET, Python, C++ et plus encore.
-3. **Quels sont les principaux avantages de l’utilisation d’Aspose.Cells Java par rapport à la manipulation manuelle d’Excel ?**
-   - L’automatisation permet de gagner du temps, de réduire les erreurs et d’améliorer l’évolutivité des tâches de traitement des données.
-4. **L’utilisation d’Aspose.Cells Java entraîne-t-elle un coût ?**
-   - Un essai gratuit est disponible à des fins d'évaluation. Pour une utilisation prolongée, vous pouvez acheter ou acquérir une licence temporaire.
-5. **Comment résoudre les problèmes lors du regroupement des champs pivot ?**
-   - Assurez-vous que les formats de date et les index des feuilles de calcul sont corrects. Consultez la documentation de l'API pour connaître les erreurs courantes.
+
+**Comment gérer de grands ensembles de données à l’aide d’Aspose.Cells ?**  
+Utilisez le traitement par lots et optimisez l’utilisation de la mémoire en chargeant uniquement les composants nécessaires.
+
+**Puis-je utiliser Aspose.Cells avec d’autres langages de programmation ?**  
+Oui, Aspose propose des bibliothèques pour .NET, Python, C++ et plus encore.
+
+**Quels sont les principaux avantages de l’utilisation d’Aspose.Cells Java par rapport à la manipulation manuelle d’Excel ?**  
+L’automatisation permet de gagner du temps, de réduire les erreurs et d’améliorer l’évolutivité des tâches de traitement des données.
+
+**L’utilisation d’Aspose.Cells Java entraîne-t-elle un coût ?**  
+Un essai gratuit est disponible à des fins d'évaluation. Pour une utilisation prolongée, vous pouvez acheter ou acquérir une licence temporaire.
+
+**Comment résoudre les problèmes lors du regroupement des champs pivot ?**  
+Assurez-vous que les formats de date et les index des feuilles de calcul sont corrects. Consultez la documentation de l'API pour connaître les erreurs courantes.
 
 ## Ressources
 - [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/java/)

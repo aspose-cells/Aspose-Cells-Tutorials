@@ -150,20 +150,21 @@ Hai imparato con successo come accedere e aggiornare le impostazioni dei caratte
 - Prova ad integrare Aspose.Cells con i database per la generazione automatica di report.
 
 ## Sezione FAQ
-1. **Quali sono i requisiti di sistema per utilizzare Aspose.Cells?**
-   - Una macchina che esegue Java JDK e un IDE che supporta progetti Maven o Gradle.
 
-2. **Posso modificare più impostazioni del font contemporaneamente?**
-   - Sì, puoi ripetere tutto `FontSetting` oggetti all'interno di una cella per applicare le modifiche collettivamente.
+**Quali sono i requisiti di sistema per utilizzare Aspose.Cells?**  
+Una macchina che esegue Java JDK e un IDE che supporta progetti Maven o Gradle.
 
-3. **È possibile annullare le modifiche apportate al font tramite Aspose.Cells?**
-   - Certamente, puoi ripristinare i font originali salvando lo stato iniziale prima di apportare modifiche.
+**Posso modificare più impostazioni del font contemporaneamente?**  
+Sì, puoi ripetere tutto `FontSetting` oggetti all'interno di una cella per applicare le modifiche collettivamente.
 
-4. **Come gestisco gli errori durante gli aggiornamenti dei font nei file Excel?**
-   - Implementa la gestione delle eccezioni nella logica del codice per individuare e gestire eventuali problemi in fase di esecuzione.
+**È possibile annullare le modifiche apportate al font tramite Aspose.Cells?**  
+Certamente, puoi ripristinare i font originali salvando lo stato iniziale prima di apportare modifiche.
 
-5. **Aspose.Cells può essere utilizzato per l'elaborazione di dati su larga scala?**
-   - Sì, ma per ottenere le migliori prestazioni è consigliabile ottimizzare l'utilizzo delle risorse, come spiegato in precedenza.
+**Come gestisco gli errori durante gli aggiornamenti dei font nei file Excel?**  
+Implementa la gestione delle eccezioni nella logica del codice per individuare e gestire eventuali problemi in fase di esecuzione.
+
+**Aspose.Cells può essere utilizzato per l'elaborazione di dati su larga scala?**  
+Sì, ma per ottenere le migliori prestazioni è consigliabile ottimizzare l'utilizzo delle risorse, come spiegato in precedenza.
 
 ## Risorse
 - [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/java/)

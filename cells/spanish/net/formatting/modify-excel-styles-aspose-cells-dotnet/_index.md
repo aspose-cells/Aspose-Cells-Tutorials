@@ -145,20 +145,20 @@ Siguiendo esta guía, ha aprendido a modificar estilos de Excel con Aspose.Cells
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo instalo Aspose.Cells en mi proyecto?**  
-   Utilice .NET CLI o el Administrador de paquetes como se muestra en la sección de configuración.
+**¿Cómo instalo Aspose.Cells en mi proyecto?**  
+Utilice .NET CLI o el Administrador de paquetes como se muestra en la sección de configuración.
 
-2. **¿Puedo aplicar estilos a filas o columnas enteras?**  
-   Sí, definiendo rangos que cubran filas o columnas enteras y aplicando estilos de manera similar a las celdas.
+**¿Puedo aplicar estilos a filas o columnas enteras?**  
+Sí, definiendo rangos que cubran filas o columnas enteras y aplicando estilos de manera similar a las celdas.
 
-3. **¿Qué pasa si mis cambios de estilo no se reflejan?**  
-   Asegúrese de guardar su libro de trabajo después de realizar modificaciones utilizando `workbook.Save()` método.
+**¿Qué pasa si mis cambios de estilo no se reflejan?**  
+Asegúrese de guardar su libro de trabajo después de realizar modificaciones utilizando `workbook.Save()` método.
 
-4. **¿Cómo manejo archivos grandes de Excel con Aspose.Cells?**  
-   Optimice el rendimiento aplicando estilos solo donde sea necesario y administrando la memoria de manera eficaz.
+**¿Cómo manejo archivos grandes de Excel con Aspose.Cells?**  
+Optimice el rendimiento aplicando estilos solo donde sea necesario y administrando la memoria de manera eficaz.
 
-5. **¿Existe un límite en la cantidad de estilos personalizados que puedo crear?**  
-   No existe un límite estricto, pero administre los estilos inteligentemente para mantener la claridad en sus hojas de cálculo.
+**¿Existe un límite en la cantidad de estilos personalizados que puedo crear?**  
+No existe un límite estricto, pero administre los estilos inteligentemente para mantener la claridad en sus hojas de cálculo.
 
 ## Recursos
 

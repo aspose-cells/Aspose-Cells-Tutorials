@@ -129,16 +129,21 @@ Dalam tutorial ini, kami telah membahas cara mengekspor grafik Excel ke SVG meng
 Cobalah menerapkan fitur ini hari ini dan tingkatkan kemampuan penanganan data berbasis Java Anda!
 
 ## GYIK szekció
-1. **Apa itu SVG, dan mengapa menggunakannya untuk grafik?**
-   - SVG (Scalable Vector Graphics) memastikan bahwa gambar tetap jelas dalam skala apa pun, menjadikannya ideal untuk bagan yang dilihat pada perangkat atau media cetak yang berbeda.
-2. **Bisakah saya mengekspor beberapa bagan dari satu file Excel menggunakan Aspose.Cells?**
-   - Ya, ulangi koleksi bagan dalam lembar kerja untuk mengekspor masing-masing bagan satu per satu.
-3. **Bagaimana cara menangani kumpulan data besar saat mengekspor bagan?**
-   - Optimalkan dengan memproses hanya data penting dan manfaatkan praktik manajemen memori Java untuk efisiensi.
-4. **Ingyenesen használható az Aspose.Cells?**
-   - Lisensi uji coba tersedia, tetapi penggunaan komersial mengharuskan pembelian lisensi penuh.
-5. **Bisakah metode ini digunakan dalam aplikasi web?**
-   - Tentu saja! SVG yang diekspor dapat dengan mudah diintegrasikan ke dalam halaman HTML atau teknologi web lainnya.
+
+**Apa itu SVG, dan mengapa menggunakannya untuk grafik?**  
+SVG (Scalable Vector Graphics) memastikan bahwa gambar tetap jelas dalam skala apa pun, menjadikannya ideal untuk bagan yang dilihat pada perangkat atau media cetak yang berbeda.
+
+**Bisakah saya mengekspor beberapa bagan dari satu file Excel menggunakan Aspose.Cells?**  
+Ya, ulangi koleksi bagan dalam lembar kerja untuk mengekspor masing-masing bagan satu per satu.
+
+**Bagaimana cara menangani kumpulan data besar saat mengekspor bagan?**  
+Optimalkan dengan memproses hanya data penting dan manfaatkan praktik manajemen memori Java untuk efisiensi.
+
+**Ingyenesen használható az Aspose.Cells?**  
+Lisensi uji coba tersedia, tetapi penggunaan komersial mengharuskan pembelian lisensi penuh.
+
+**Bisakah metode ini digunakan dalam aplikasi web?**  
+Tentu saja! SVG yang diekspor dapat dengan mudah diintegrasikan ke dalam halaman HTML atau teknologi web lainnya.
 
 ## Erőforrás
 - **Dokumentáció:** [Referensi Java Aspose.Cells](https://reference.aspose.com/cells/java/)

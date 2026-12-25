@@ -148,20 +148,20 @@ Este guia permite que você verifique assinaturas VBA em arquivos do Excel e mod
 
 ## Seção de perguntas frequentes (H2)
 
-1. **Qual é o benefício de usar o Aspose.Cells para modificar o código VBA?**
-   - Ele fornece uma abordagem programática e integrada para manipular arquivos do Excel, ideal para tarefas de automação em larga escala.
+**Qual é o benefício de usar o Aspose.Cells para modificar o código VBA?**  
+Ele fornece uma abordagem programática e integrada para manipular arquivos do Excel, ideal para tarefas de automação em larga escala.
 
-2. **Posso modificar vários módulos de uma só vez com o Aspose.Cells?**
-   - Sim, você pode iterar e modificar cada módulo conforme necessário dentro do seu projeto.
+**Posso modificar vários módulos de uma só vez com o Aspose.Cells?**  
+Sim, você pode iterar e modificar cada módulo conforme necessário dentro do seu projeto.
 
-3. **Quais são os problemas comuns ao verificar assinaturas do VBA?**
-   - Certifique-se de que a pasta de trabalho não esteja corrompida e contenha um projeto VBA válido para começar.
+**Quais são os problemas comuns ao verificar assinaturas do VBA?**  
+Certifique-se de que a pasta de trabalho não esteja corrompida e contenha um projeto VBA válido para começar.
 
-4. **Como o Aspose.Cells lida com arquivos grandes do Excel?**
-   - Ele oferece técnicas eficientes de gerenciamento de memória para lidar com conjuntos de dados maiores sem degradação significativa do desempenho.
+**Como o Aspose.Cells lida com arquivos grandes do Excel?**  
+Ele oferece técnicas eficientes de gerenciamento de memória para lidar com conjuntos de dados maiores sem degradação significativa do desempenho.
 
-5. **Há suporte para idiomas diferentes do inglês no Aspose.Cells?**
-   - Sim, o Aspose.Cells suporta vários idiomas e pode gerenciar formatos de dados internacionalizados.
+**Há suporte para idiomas diferentes do inglês no Aspose.Cells?**  
+Sim, o Aspose.Cells suporta vários idiomas e pode gerenciar formatos de dados internacionalizados.
 
 ## Recursos
 

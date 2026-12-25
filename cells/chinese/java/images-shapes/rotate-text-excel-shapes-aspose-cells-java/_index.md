@@ -172,16 +172,20 @@ wb.save(outDir + "/outputRotateTextWithShapeInsideWorksheet.xlsx");
 
 ## 常见问题解答部分
 
-1. **如何安装 Aspose.Cells for Java？**
-   - 按照设置部分所示通过 Maven 或 Gradle 安装。
-2. **我可以将此方法用于较旧的 Excel 格式吗？**
-   - 是的，Aspose.Cells 支持多种文件格式，包括 XLS 和 XLSX。
-3. **如果我的形状在文本旋转调整后重叠怎么办？**
-   - 手动调整形状属性以确保它们不重叠。
-4. **如何将文本旋转特定角度？**
-   - 使用 `setRotationAngle` 在 `TextBody` 进行精确的角度调整。
-5. **如果我遇到问题，可以获得支持吗？**
-   - 是的，Aspose 提供全面的 [支持](https://forum。aspose.com/c/cells/9).
+**如何安装 Aspose.Cells for Java？**  
+按照设置部分所示通过 Maven 或 Gradle 安装。
+
+**我可以将此方法用于较旧的 Excel 格式吗？**  
+是的，Aspose.Cells 支持多种文件格式，包括 XLS 和 XLSX。
+
+**如果我的形状在文本旋转调整后重叠怎么办？**  
+手动调整形状属性以确保它们不重叠。
+
+**如何将文本旋转特定角度？**  
+使用 `setRotationAngle` 在 `TextBody` 进行精确的角度调整。
+
+**如果我遇到问题，可以获得支持吗？**  
+是的，Aspose 提供全面的 [支持](https://forum。aspose.com/c/cells/9).
 
 ## 资源
 

@@ -110,16 +110,21 @@ Langkah selanjutnya? Jelajahi kemampuan Aspose.Cells lebih lanjut, seperti meman
 **Cselekvésre ösztönzés:** Terapkan solusi ini dalam proyek Anda hari ini!
 
 ## GYIK szekció
-1. **Bagaimana cara mengekstrak gambar dari beberapa lembar kerja sekaligus?**
-   - Ulangi setiap lembar kerja menggunakan loop dan terapkan logika ekstraksi ke semua gambar yang ditemukan.
-2. **Bisakah saya mengekstrak gambar selain JPEG?**
-   - Ya, ubah `ImageType` ban `ImageOrPrintOptions` ke format seperti PNG atau BMP.
-3. **Bagaimana jika berkas Excel saya tidak berisi gambar apa pun?**
-   - Pastikan lembar kerja memiliki gambar yang tertanam; jika tidak, tangani kasus yang tidak memiliki gambar.
-4. **Bagaimana cara mengatur Aspose.Cells di Linux?**
-   - Ikuti langkah instalasi serupa menggunakan .NET Core dan pastikan kompatibilitas dengan distribusi Linux Anda.
-5. **Apa perbedaan antara lisensi sementara dan lisensi yang dibeli?**
-   - Lisensi sementara memungkinkan pengujian untuk waktu terbatas, sementara lisensi yang dibeli menawarkan akses penuh.
+
+**Bagaimana cara mengekstrak gambar dari beberapa lembar kerja sekaligus?**  
+Ulangi setiap lembar kerja menggunakan loop dan terapkan logika ekstraksi ke semua gambar yang ditemukan.
+
+**Bisakah saya mengekstrak gambar selain JPEG?**  
+Ya, ubah `ImageType` ban `ImageOrPrintOptions` ke format seperti PNG atau BMP.
+
+**Bagaimana jika berkas Excel saya tidak berisi gambar apa pun?**  
+Pastikan lembar kerja memiliki gambar yang tertanam; jika tidak, tangani kasus yang tidak memiliki gambar.
+
+**Bagaimana cara mengatur Aspose.Cells di Linux?**  
+Ikuti langkah instalasi serupa menggunakan .NET Core dan pastikan kompatibilitas dengan distribusi Linux Anda.
+
+**Apa perbedaan antara lisensi sementara dan lisensi yang dibeli?**  
+Lisensi sementara memungkinkan pengujian untuk waktu terbatas, sementara lisensi yang dibeli menawarkan akses penuh.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

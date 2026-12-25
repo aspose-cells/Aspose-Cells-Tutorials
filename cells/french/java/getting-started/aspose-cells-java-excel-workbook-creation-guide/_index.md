@@ -129,16 +129,21 @@ En suivant ce guide, vous avez appris à créer et gérer des classeurs Excel av
 **Prochaines étapes :** Expérimentez différentes fonctionnalités d'Aspose.Cells pour améliorer davantage vos applications.
 
 ## Section FAQ (H2)
-1. **Comment résoudre les erreurs d’enregistrement du classeur ?**
-   - Assurez-vous que le répertoire de sortie existe et dispose des autorisations d’écriture.
-2. **Puis-je utiliser des plages nommées sur plusieurs feuilles ?**
-   - Oui, définissez la plage en utilisant les noms de feuille dans le `setRefersTo` méthode.
-3. **Quelle est la meilleure façon de gérer des fichiers Excel volumineux avec Aspose.Cells ?**
-   - Utilisez des API de streaming ou traitez les données par blocs pour minimiser l’utilisation de la mémoire.
-4. **Existe-t-il une limite au nombre de plages nommées que je peux créer ?**
-   - Bien qu'il n'existe pas de limite stricte, il est conseillé de les gérer efficacement pour des raisons de performances.
-5. **Comment mettre à jour un classeur existant avec Aspose.Cells ?**
-   - Chargez le classeur dans un `Workbook` objet et appliquer les modifications avant d'enregistrer.
+
+**Comment résoudre les erreurs d’enregistrement du classeur ?**  
+Assurez-vous que le répertoire de sortie existe et dispose des autorisations d’écriture.
+
+**Puis-je utiliser des plages nommées sur plusieurs feuilles ?**  
+Oui, définissez la plage en utilisant les noms de feuille dans le `setRefersTo` méthode.
+
+**Quelle est la meilleure façon de gérer des fichiers Excel volumineux avec Aspose.Cells ?**  
+Utilisez des API de streaming ou traitez les données par blocs pour minimiser l’utilisation de la mémoire.
+
+**Existe-t-il une limite au nombre de plages nommées que je peux créer ?**  
+Bien qu'il n'existe pas de limite stricte, il est conseillé de les gérer efficacement pour des raisons de performances.
+
+**Comment mettre à jour un classeur existant avec Aspose.Cells ?**  
+Chargez le classeur dans un `Workbook` objet et appliquer les modifications avant d'enregistrer.
 
 ## Ressources
 - [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/java/)

@@ -156,20 +156,20 @@ Siap untuk meningkatkan keterampilan Excel Anda ke tingkat berikutnya? Terapkan 
 
 ## GYIK szekció
 
-1. **Apa itu bentuk tertaut di Excel?**
-   - Bentuk yang tertaut merujuk pada objek yang diperbarui secara dinamis berdasarkan data dari sel tertentu.
+**Apa itu bentuk tertaut di Excel?**  
+Bentuk yang tertaut merujuk pada objek yang diperbarui secara dinamis berdasarkan data dari sel tertentu.
 
-2. **Dapatkah saya menggunakan Aspose.Cells untuk .NET dengan versi Excel apa pun?**
-   - Ya, tetapi pastikan kompatibilitas dengan memeriksa dokumentasi Aspose.Cells untuk versi yang didukung.
+**Dapatkah saya menggunakan Aspose.Cells untuk .NET dengan versi Excel apa pun?**  
+Ya, tetapi pastikan kompatibilitas dengan memeriksa dokumentasi Aspose.Cells untuk versi yang didukung.
 
-3. **Bagaimana cara menangani kesalahan saat memuat buku kerja?**
-   - Gunakan blok try-catch untuk menangkap pengecualian dan men-debug masalah secara efektif.
+**Bagaimana cara menangani kesalahan saat memuat buku kerja?**  
+Gunakan blok try-catch untuk menangkap pengecualian dan men-debug masalah secara efektif.
 
-4. **Apakah ada cara untuk memperbarui beberapa bentuk yang terhubung sekaligus?**
-   - Lakukan pengulangan pada setiap bentuk dan terapkan pembaruan sesuai kebutuhan menggunakan metode API Aspose.Cells.
+**Apakah ada cara untuk memperbarui beberapa bentuk yang terhubung sekaligus?**  
+Lakukan pengulangan pada setiap bentuk dan terapkan pembaruan sesuai kebutuhan menggunakan metode API Aspose.Cells.
 
-5. **Bisakah Aspose.Cells menyegarkan tautan dalam spreadsheet dengan sumber data eksternal?**
-   - Ya, tetapi pastikan sumber data Anda dapat diakses saat melakukan pembaruan.
+**Bisakah Aspose.Cells menyegarkan tautan dalam spreadsheet dengan sumber data eksternal?**  
+Ya, tetapi pastikan sumber data Anda dapat diakses saat melakukan pembaruan.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

@@ -130,16 +130,22 @@ Sie haben nun gelernt, wie Sie Excel-Arbeitsmappen mit Aspose.Cells für .NET ve
 - Versuchen Sie, individuelle Lösungen zu implementieren, die auf Ihre Geschäftsanforderungen zugeschnitten sind.
 Sind Sie bereit, Ihre Excel-Verwaltungsfähigkeiten auf die nächste Stufe zu heben? Experimentieren Sie noch heute mit Aspose.Cells!
 ## FAQ-Bereich
-1. **Wofür wird Aspose.Cells für .NET verwendet?**
-   - Es handelt sich um eine leistungsstarke Bibliothek zum programmgesteuerten Erstellen, Ändern und Speichern von Excel-Dateien in .NET-Anwendungen.
-2. **Kann ich Aspose.Cells kostenlos nutzen?**
-   - Sie können beginnen mit einem [kostenlose Testversion](https://releases.aspose.com/cells/net/), das vorübergehenden Zugriff auf alle Funktionen beinhaltet.
-3. **Wie speichere ich eine Excel-Datei mit Aspose.Cells als SVG?**
-   - Verwenden Sie die `Save` Methode mit `.svg` Format, wobei nur das aktive Arbeitsblatt für die Darstellung angegeben wird.
-4. **Was sind einige gängige Anwendungsfälle für Aspose.Cells in Geschäftsanwendungen?**
-   - Automatisierte Datenberichterstattung, Tabellenkalkulation auf Basis dynamischer Eingaben und Datentransformation im großen Maßstab.
-5. **Wo finde ich Unterstützung, wenn ich auf Probleme stoße?**
-   - Schauen Sie sich die [Aspose-Forum](https://forum.aspose.com/c/cells/9) für Community-Support oder wenden Sie sich direkt an den Aspose-Support.
+
+**Wofür wird Aspose.Cells für .NET verwendet?**  
+Es handelt sich um eine leistungsstarke Bibliothek zum programmgesteuerten Erstellen, Ändern und Speichern von Excel-Dateien in .NET-Anwendungen.
+
+**Kann ich Aspose.Cells kostenlos nutzen?**  
+Sie können beginnen mit einem [kostenlose Testversion](https://releases.aspose.com/cells/net/), das vorübergehenden Zugriff auf alle Funktionen beinhaltet.
+
+**Wie speichere ich eine Excel-Datei mit Aspose.Cells als SVG?**  
+Verwenden Sie die `Save` Methode mit `.svg` Format, wobei nur das aktive Arbeitsblatt für die Darstellung angegeben wird.
+
+**Was sind einige gängige Anwendungsfälle für Aspose.Cells in Geschäftsanwendungen?**  
+Automatisierte Datenberichterstattung, Tabellenkalkulation auf Basis dynamischer Eingaben und Datentransformation im großen Maßstab.
+
+**Wo finde ich Unterstützung, wenn ich auf Probleme stoße?**  
+Schauen Sie sich die [Aspose-Forum](https://forum.aspose.com/c/cells/9) für Community-Support oder wenden Sie sich direkt an den Aspose-Support.
+
 ## Ressourcen
 - **Dokumentation:** [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/)
 - **Download-Bibliothek:** [Aspose-Veröffentlichungen](https://releases.aspose.com/cells/net/)

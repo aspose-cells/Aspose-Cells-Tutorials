@@ -162,20 +162,20 @@ Dans ce tutoriel, vous avez appris à sécuriser vos feuilles de calcul Excel av
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Cells ?**
-   - Une bibliothèque puissante pour la gestion des fichiers Excel dans les environnements .NET, offrant une large gamme de fonctionnalités, notamment la protection des feuilles.
+**Qu'est-ce qu'Aspose.Cells ?**  
+Une bibliothèque puissante pour la gestion des fichiers Excel dans les environnements .NET, offrant une large gamme de fonctionnalités, notamment la protection des feuilles.
 
-2. **Comment gérer les erreurs lors de l’application d’une protection par mot de passe ?**
-   - Assurez-vous que vous disposez des chemins de fichiers corrects et que votre licence (si nécessaire) est correctement configurée.
+**Comment gérer les erreurs lors de l’application d’une protection par mot de passe ?**  
+Assurez-vous que vous disposez des chemins de fichiers corrects et que votre licence (si nécessaire) est correctement configurée.
 
-3. **Puis-je protéger uniquement des parties spécifiques d’une feuille de calcul ?**
-   - Oui, Aspose.Cells permet un contrôle précis des éléments protégés dans une feuille de calcul.
+**Puis-je protéger uniquement des parties spécifiques d’une feuille de calcul ?**  
+Oui, Aspose.Cells permet un contrôle précis des éléments protégés dans une feuille de calcul.
 
-4. **Est-il possible de supprimer la protection d'une feuille de calcul ?**
-   - Absolument. Utilisez le `Unprotect` méthode avec le mot de passe correct.
+**Est-il possible de supprimer la protection d'une feuille de calcul ?**  
+Absolument. Utilisez le `Unprotect` méthode avec le mot de passe correct.
 
-5. **Quels formats de fichiers Aspose.Cells prend-il en charge pour protéger les feuilles ?**
-   - Il prend en charge divers formats Excel, notamment XLS, XLSX, etc.
+**Quels formats de fichiers Aspose.Cells prend-il en charge pour protéger les feuilles ?**  
+Il prend en charge divers formats Excel, notamment XLS, XLSX, etc.
 
 ## Ressources
 

@@ -139,20 +139,20 @@ Ontdek meer functies van Aspose.Cells, zoals gegevensmanipulatie en het generere
 
 ## FAQ-sectie
 
-1. **Hoe zorg ik ervoor dat mijn PDF voldoet aan specifieke nalevingsnormen?**
-   - Gebruik `PdfSaveOptions` om het gewenste nalevingsniveau in te stellen, zoals `PdfA1b`.
+**Hoe zorg ik ervoor dat mijn PDF voldoet aan specifieke nalevingsnormen?**  
+Gebruik `PdfSaveOptions` om het gewenste nalevingsniveau in te stellen, zoals `PdfA1b`.
 
-2. **Kan Aspose.Cells grote Excel-bestanden efficiënt verwerken?**
-   - Ja, Aspose.Cells is geoptimaliseerd voor prestaties en kan grote bestanden effectief beheren.
+**Kan Aspose.Cells grote Excel-bestanden efficiënt verwerken?**  
+Ja, Aspose.Cells is geoptimaliseerd voor prestaties en kan grote bestanden effectief beheren.
 
-3. **Is er een licentie vereist om Aspose.Cells te gebruiken?**
-   - U kunt beginnen met een gratis proefversie, maar voor volledige functionaliteit zonder beperkingen is een licentie nodig.
+**Is er een licentie vereist om Aspose.Cells te gebruiken?**  
+U kunt beginnen met een gratis proefversie, maar voor volledige functionaliteit zonder beperkingen is een licentie nodig.
 
-4. **Wat zijn de voordelen van PDF/A-compliance?**
-   - Zorgt voor langdurige toegankelijkheid en bewaring door naleving van archiefnormen.
+**Wat zijn de voordelen van PDF/A-compliance?**  
+Zorgt voor langdurige toegankelijkheid en bewaring door naleving van archiefnormen.
 
-5. **Hoe los ik opslagfouten op bij het converteren naar PDF?**
-   - Controleer de bestandspaden en zorg voor een correcte initialisatie van `Workbook` En `PdfSaveOptions`en controleer de compatibiliteit van de .NET-omgeving.
+**Hoe los ik opslagfouten op bij het converteren naar PDF?**  
+Controleer de bestandspaden en zorg voor een correcte initialisatie van `Workbook` En `PdfSaveOptions`en controleer de compatibiliteit van de .NET-omgeving.
 
 ## Bronnen
 

@@ -139,20 +139,20 @@ Làm chủ Aspose.Cells cho .NET mở ra một thế giới khả năng trong vi
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để xử lý các tệp Excel lớn bằng Aspose.Cells?**
-   - Sử dụng các phương pháp tiết kiệm bộ nhớ, chẳng hạn như làm việc với luồng và loại bỏ các đối tượng kịp thời.
+**Làm thế nào để xử lý các tệp Excel lớn bằng Aspose.Cells?**  
+Sử dụng các phương pháp tiết kiệm bộ nhớ, chẳng hạn như làm việc với luồng và loại bỏ các đối tượng kịp thời.
 
-2. **Tôi có thể chuyển đổi file Excel sang các định dạng khác ngoài PDF không?**
-   - Có, Aspose.Cells hỗ trợ nhiều định dạng khác nhau như XLSX, CSV, HTML, v.v.
+**Tôi có thể chuyển đổi file Excel sang các định dạng khác ngoài PDF không?**  
+Có, Aspose.Cells hỗ trợ nhiều định dạng khác nhau như XLSX, CSV, HTML, v.v.
 
-3. **Nếu bảng trục của tôi có các công thức cần tính toán lại thì sao?**
-   - Đảm bảo bạn gọi `pt.CalculateData()` sau khi làm mới dữ liệu để có kết quả chính xác.
+**Nếu bảng trục của tôi có các công thức cần tính toán lại thì sao?**  
+Đảm bảo bạn gọi `pt.CalculateData()` sau khi làm mới dữ liệu để có kết quả chính xác.
 
-4. **Có cách nào để tự động cập nhật tệp Excel theo lịch trình không?**
-   - Có, hãy tích hợp mã của bạn vào các tập lệnh hàng loạt hoặc sử dụng trình lập lịch tác vụ.
+**Có cách nào để tự động cập nhật tệp Excel theo lịch trình không?**  
+Có, hãy tích hợp mã của bạn vào các tập lệnh hàng loạt hoặc sử dụng trình lập lịch tác vụ.
 
-5. **Tôi có thể chỉnh sửa nhiều ô cùng lúc bằng Aspose.Cells không?**
-   - Chắc chắn rồi! Sử dụng các phạm vi ô và áp dụng thay đổi hàng loạt để đạt hiệu quả.
+**Tôi có thể chỉnh sửa nhiều ô cùng lúc bằng Aspose.Cells không?**  
+Chắc chắn rồi! Sử dụng các phạm vi ô và áp dụng thay đổi hàng loạt để đạt hiệu quả.
 
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu về Aspose Cells](https://reference.aspose.com/cells/net/)

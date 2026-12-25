@@ -146,20 +146,20 @@ By mastering these features of Aspose.Cells .NET with Java, you can enhance your
 
 ## FAQ Section
 
-1. **How do I handle exceptions when removing a worksheet?**
-   - Wrap your code in try-catch blocks to gracefully handle errors and provide informative messages.
-   
-2. **Can I use Aspose.Cells with large Excel files?**
-   - Yes, it efficiently manages memory usage but consider splitting very large files if necessary.
+**How do I handle exceptions when removing a worksheet?**  
+Wrap your code in try-catch blocks to gracefully handle errors and provide informative messages.
 
-3. **What are the benefits of using file streams with Aspose.Cells?**
-   - Streams allow for efficient handling of data without loading entire files into memory, reducing resource consumption.
-   
-4. **Is Aspose.Cells suitable for all Excel versions?**
-   - Yes, it supports a wide range of Excel formats, ensuring compatibility across different versions.
+**Can I use Aspose.Cells with large Excel files?**  
+Yes, it efficiently manages memory usage but consider splitting very large files if necessary.
 
-5. **How can I get support if I encounter issues?**
-   - Visit the [Aspose forum](https://forum.aspose.com/c/cells/9) for community and professional support.
+**What are the benefits of using file streams with Aspose.Cells?**  
+Streams allow for efficient handling of data without loading entire files into memory, reducing resource consumption.
+
+**Is Aspose.Cells suitable for all Excel versions?**  
+Yes, it supports a wide range of Excel formats, ensuring compatibility across different versions.
+
+**How can I get support if I encounter issues?**  
+Visit the [Aspose forum](https://forum.aspose.com/c/cells/9) for community and professional support.
 
 ## Resources
 

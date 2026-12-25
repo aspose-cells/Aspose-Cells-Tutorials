@@ -147,16 +147,20 @@ Dalam tutorial ini, Anda telah mempelajari cara membuat instance dan memberi gay
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells .NET-hez?**
-   - Pustaka lengkap untuk mengelola file Excel secara terprogram di lingkungan .NET.
-2. **Hogyan telepíthetem az Aspose.Cells for .NET-et?**
-   - Gunakan .NET CLI atau NuGet Package Manager untuk menambahkannya sebagai dependensi dalam proyek Anda.
-3. **Használhatom az Aspose.Cells-t licenc nélkül?**
-   - Ya, tetapi dengan fungsionalitas terbatas. Pertimbangkan untuk mendapatkan lisensi sementara atau yang dibeli untuk mendapatkan kapabilitas penuh.
-4. **Apa masalah umum saat menggunakan Aspose.Cells?**
-   - Pastikan Anda memiliki versi .NET yang benar dan pustaka tersebut dilisensikan dengan benar untuk fitur lengkap.
-5. **Di mana saya dapat menemukan dukungan jika saya menemui masalah?**
-   - Látogassa meg a [Aspose fórum](https://forum.aspose.com/c/cells/9) a közösségi és hivatalos támogatásért.
+**Mi az Aspose.Cells .NET-hez?**  
+Pustaka lengkap untuk mengelola file Excel secara terprogram di lingkungan .NET.
+
+**Hogyan telepíthetem az Aspose.Cells for .NET-et?**  
+Gunakan .NET CLI atau NuGet Package Manager untuk menambahkannya sebagai dependensi dalam proyek Anda.
+
+**Használhatom az Aspose.Cells-t licenc nélkül?**  
+Ya, tetapi dengan fungsionalitas terbatas. Pertimbangkan untuk mendapatkan lisensi sementara atau yang dibeli untuk mendapatkan kapabilitas penuh.
+
+**Apa masalah umum saat menggunakan Aspose.Cells?**  
+Pastikan Anda memiliki versi .NET yang benar dan pustaka tersebut dilisensikan dengan benar untuk fitur lengkap.
+
+**Di mana saya dapat menemukan dukungan jika saya menemui masalah?**  
+Látogassa meg a [Aspose fórum](https://forum.aspose.com/c/cells/9) a közösségi és hivatalos támogatásért.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/net/)

@@ -207,11 +207,12 @@ Ao longo deste tutorial, exploramos como o Java pode ser integrado de forma efic
 **Chamada para ação:** Experimente implementar essas soluções em seu projeto hoje mesmo!
 
 ## Seção de perguntas frequentes
-1. **Como posso garantir a compatibilidade entre Java e .NET ao usar Aspose.Cells?**
-   - Certifique-se de ter ambos os ambientes configurados corretamente, com foco nas dependências e versões da biblioteca.
 
-2. **Quais são alguns problemas comuns ao criar diretórios em Java?**
-   - Verifique se há erros de permissão e se o caminho está correto para evitar exceções.
+**Como posso garantir a compatibilidade entre Java e .NET ao usar Aspose.Cells?**  
+Certifique-se de ter ambos os ambientes configurados corretamente, com foco nas dependências e versões da biblioteca.
 
-3. **Posso personalizar o estilo do traço além das opções predefinidas no Aspose.Cells?**
-   - Embora existam estilos padrão, como sólido ou tracejado, personalizações podem exigir lógica adicional fora dos métodos integrados.
+**Quais são alguns problemas comuns ao criar diretórios em Java?**  
+Verifique se há erros de permissão e se o caminho está correto para evitar exceções.
+
+**Posso personalizar o estilo do traço além das opções predefinidas no Aspose.Cells?**  
+Embora existam estilos padrão, como sólido ou tracejado, personalizações podem exigir lógica adicional fora dos métodos integrados.

@@ -151,20 +151,20 @@ Siap untuk melangkah ke tahap berikutnya? Jelajahi lebih banyak fitur Aspose.Cel
 
 ## GYIK szekció
 
-1. **Hogyan telepíthetem az Aspose.Cells for .NET-et?**
-   - Gunakan manajer paket NuGet atau perintah .NET CLI seperti yang diuraikan di bagian pengaturan.
+**Hogyan telepíthetem az Aspose.Cells for .NET-et?**  
+Gunakan manajer paket NuGet atau perintah .NET CLI seperti yang diuraikan di bagian pengaturan.
 
-2. **Bisakah saya mengelompokkan bidang berdasarkan periode khusus menggunakan Aspose.Cells?**
-   - Ya, tentukan periode waktu apa pun dengan menyesuaikan `DateTime` rentang dan daftar jenis pengelompokan.
+**Bisakah saya mengelompokkan bidang berdasarkan periode khusus menggunakan Aspose.Cells?**  
+Ya, tentukan periode waktu apa pun dengan menyesuaikan `DateTime` rentang dan daftar jenis pengelompokan.
 
-3. **Apa yang harus saya lakukan jika tabel pivot saya tidak menyegarkan dengan benar?**
-   - Győződjön meg róla, hogy `RefreshDataFlag` diatur ke benar sebelum menyegarkan data dan menghitung ulang sesudahnya.
+**Apa yang harus saya lakukan jika tabel pivot saya tidak menyegarkan dengan benar?**  
+Győződjön meg róla, hogy `RefreshDataFlag` diatur ke benar sebelum menyegarkan data dan menghitung ulang sesudahnya.
 
-4. **Apakah ada cara untuk menerapkan ini dalam skenario pemrosesan batch?**
-   - Memproses beberapa file Excel atau lembar kerja secara berulang dalam logika aplikasi yang sama.
+**Apakah ada cara untuk menerapkan ini dalam skenario pemrosesan batch?**  
+Memproses beberapa file Excel atau lembar kerja secara berulang dalam logika aplikasi yang sama.
 
-5. **Di mana saya bisa mendapatkan dukungan jika saya mengalami masalah?**
-   - Kunjungi forum dukungan resmi Aspose untuk mendapatkan bantuan terkait tantangan teknis yang Anda hadapi.
+**Di mana saya bisa mendapatkan dukungan jika saya mengalami masalah?**  
+Kunjungi forum dukungan resmi Aspose untuk mendapatkan bantuan terkait tantangan teknis yang Anda hadapi.
 
 ## Erőforrás
 

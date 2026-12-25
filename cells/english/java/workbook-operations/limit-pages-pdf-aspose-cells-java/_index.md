@@ -120,16 +120,20 @@ To further your knowledge, explore additional features offered by Aspose.Cells, 
 
 ## FAQ Section
 
-1. **How do I get started with Aspose.Cells?**
-   - Begin by downloading the library and integrating it into your Java project using Maven or Gradle.
-2. **Can I limit pages to non-sequential ranges?**
-   - Yes, you can set specific page indices to achieve this.
-3. **What if my PDF still includes all pages?**
-   - Double-check your `PdfSaveOptions` configuration for correct index and count settings.
-4. **Is there a way to preview the PDF before saving?**
-   - You might need additional libraries or tools to view previews, as Aspose.Cells focuses on file creation and manipulation.
-5. **How can I handle licensing issues with Aspose.Cells?**
-   - Utilize the free trial for initial testing, then apply for a temporary license if needed before purchasing.
+**How do I get started with Aspose.Cells?**  
+Begin by downloading the library and integrating it into your Java project using Maven or Gradle.
+
+**Can I limit pages to non-sequential ranges?**  
+Yes, you can set specific page indices to achieve this.
+
+**What if my PDF still includes all pages?**  
+Double-check your `PdfSaveOptions` configuration for correct index and count settings.
+
+**Is there a way to preview the PDF before saving?**  
+You might need additional libraries or tools to view previews, as Aspose.Cells focuses on file creation and manipulation.
+
+**How can I handle licensing issues with Aspose.Cells?**  
+Utilize the free trial for initial testing, then apply for a temporary license if needed before purchasing.
 
 ## Resources
 - **Documentation**: [Aspose.Cells Java Documentation](https://reference.aspose.com/cells/java/)

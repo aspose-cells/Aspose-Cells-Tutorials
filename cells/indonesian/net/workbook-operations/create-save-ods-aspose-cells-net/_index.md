@@ -166,20 +166,20 @@ Próbáld meg egy tesztprojektben megvalósítani a megoldást, hogy lásd, hogy
 
 ## GYIK szekció
 
-1. **Mi az az ODAS?**
-   - Az ODS (OpenDocument Spreadsheet) egy nyílt XML fájlformátum, amelyet táblázatkezelő alkalmazások, különösen a LibreOffice és az OpenOffice alapú alkalmazások használnak.
+**Mi az az ODAS?**  
+Az ODS (OpenDocument Spreadsheet) egy nyílt XML fájlformátum, amelyet táblázatkezelő alkalmazások, különösen a LibreOffice és az OpenOffice alapú alkalmazások használnak.
 
-2. **Hogyan telepíthetem az Aspose.Cells for .NET-et?**
-   - Használja a NuGet csomagkezelőt vagy a .NET parancssori felületet az ebben az oktatóanyagban látható módon.
+**Hogyan telepíthetem az Aspose.Cells for .NET-et?**  
+Használja a NuGet csomagkezelőt vagy a .NET parancssori felületet az ebben az oktatóanyagban látható módon.
 
-3. **Mik az ODF specifikációk?**
-   - Az ODF (OpenDocument Format) egy szabvány a dokumentumfájlokra, beleértve a táblázatokat, szöveges dokumentumokat és prezentációkat.
+**Mik az ODF specifikációk?**  
+Az ODF (OpenDocument Format) egy szabvány a dokumentumfájlokra, beleértve a táblázatokat, szöveges dokumentumokat és prezentációkat.
 
-4. **Használhatom az Aspose.Cells-t más táblázatkezelő formátumokkal?**
-   - Igen, az Aspose.Cells több formátumot is támogat, például XLSX, CSV, PDF stb.
+**Használhatom az Aspose.Cells-t más táblázatkezelő formátumokkal?**  
+Igen, az Aspose.Cells több formátumot is támogat, például XLSX, CSV, PDF stb.
 
-5. **Mi van, ha az ODS fájlom nem mentődik el megfelelően?**
-   - Győződjön meg arról, hogy a könyvtár elérési útjai helyesek, és hogy rendelkezik a szükséges írási jogosultságokkal. Ellenőrizze a kódjában az esetleges kivételeket.
+**Mi van, ha az ODS fájlom nem mentődik el megfelelően?**  
+Győződjön meg arról, hogy a könyvtár elérési útjai helyesek, és hogy rendelkezik a szükséges írási jogosultságokkal. Ellenőrizze a kódjában az esetleges kivételeket.
 
 ## Erőforrás
 

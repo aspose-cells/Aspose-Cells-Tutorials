@@ -121,16 +121,21 @@ So optimieren Sie die Leistung:
 Sie können nun die Excel-Funktionen mit Aspose.Cells erweitern, um UDFs von Add-Ins zu registrieren und aufzurufen. Entdecken Sie erweiterte Funktionen wie bedingte Formatierung oder Datenimport/-export mit Aspose.Cells für weitere Verbesserungen.
 
 ## FAQ-Bereich
-1. **Wie gehe ich mit Fehlern in meiner UDF um?**
-   - Implementieren Sie die Fehlerbehandlung innerhalb der Funktion selbst, um Ausnahmen ordnungsgemäß zu verwalten.
-2. **Kann ich diese UDFs in verschiedenen Excel-Versionen verwenden?**
-   - Ja, solange sie mit Ihrer Excel-Zielversion kompatibel sind.
-3. **Was ist der beste Weg, um UDFs in Aspose.Cells zu debuggen?**
-   - Verwenden Sie Protokollierungs- oder Ausgabezellen in Ihrer Arbeitsmappe für Zwischenergebnisse während des Tests.
-4. **Kann ich mehrere Add-Ins gleichzeitig registrieren?**
-   - Ja, anrufen `RegisterAddInFunction` mehrmals mit unterschiedlichen Pfaden und Namen.
-5. **Wie stelle ich sicher, dass meine UDFs sicher sind?**
-   - Befolgen Sie die Best Practices für die Codierungssicherheit innerhalb Ihrer Funktionen, um Sicherheitslücken zu vermeiden.
+
+**Wie gehe ich mit Fehlern in meiner UDF um?**  
+Implementieren Sie die Fehlerbehandlung innerhalb der Funktion selbst, um Ausnahmen ordnungsgemäß zu verwalten.
+
+**Kann ich diese UDFs in verschiedenen Excel-Versionen verwenden?**  
+Ja, solange sie mit Ihrer Excel-Zielversion kompatibel sind.
+
+**Was ist der beste Weg, um UDFs in Aspose.Cells zu debuggen?**  
+Verwenden Sie Protokollierungs- oder Ausgabezellen in Ihrer Arbeitsmappe für Zwischenergebnisse während des Tests.
+
+**Kann ich mehrere Add-Ins gleichzeitig registrieren?**  
+Ja, anrufen `RegisterAddInFunction` mehrmals mit unterschiedlichen Pfaden und Namen.
+
+**Wie stelle ich sicher, dass meine UDFs sicher sind?**  
+Befolgen Sie die Best Practices für die Codierungssicherheit innerhalb Ihrer Funktionen, um Sicherheitslücken zu vermeiden.
 
 ## Ressourcen
 - [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/)

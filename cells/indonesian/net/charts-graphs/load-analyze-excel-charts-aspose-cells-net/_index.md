@@ -142,16 +142,21 @@ Anda sekarang telah mempelajari cara memuat, mengakses, dan menganalisis grafik 
 Jelajahi lebih jauh dengan mengintegrasikan Aspose.Cells dengan sistem lain atau dalami lebih dalam rangkaian fiturnya yang luas. Bereksperimenlah dengan berbagai jenis bagan dan kumpulan data untuk melihat wawasan apa yang dapat Anda temukan!
 
 ## GYIK szekció
-1. **Használhatom az Aspose.Cells-t licenc nélkül?**
-   - Ya, tetapi beroperasi dalam mode evaluasi dengan batasan tertentu.
-2. **Hogyan kezeljem a nagy Excel fájlokat?**
-   - Gunakan pola akses data yang efisien dan pertimbangkan pengoptimalan penggunaan memori.
-3. **Az Aspose.Cells kompatibilis a .NET összes verziójával?**
-   - Mendukung banyak .NET Framework; periksa kompatibilitas di situs resmi.
-4. **Bisakah saya memanipulasi gaya bagan menggunakan Aspose.Cells?**
-   - Ya, Anda dapat menyesuaikan gaya bagan secara ekstensif melalui metode API.
-5. **Hol találok további példákat és dokumentációt?**
-   - Látogatás [Dokumentasi Aspose](https://reference.aspose.com/cells/net/) részletes útmutatókért és kódmintákért.
+
+**Használhatom az Aspose.Cells-t licenc nélkül?**  
+Ya, tetapi beroperasi dalam mode evaluasi dengan batasan tertentu.
+
+**Hogyan kezeljem a nagy Excel fájlokat?**  
+Gunakan pola akses data yang efisien dan pertimbangkan pengoptimalan penggunaan memori.
+
+**Az Aspose.Cells kompatibilis a .NET összes verziójával?**  
+Mendukung banyak .NET Framework; periksa kompatibilitas di situs resmi.
+
+**Bisakah saya memanipulasi gaya bagan menggunakan Aspose.Cells?**  
+Ya, Anda dapat menyesuaikan gaya bagan secara ekstensif melalui metode API.
+
+**Hol találok további példákat és dokumentációt?**  
+Látogatás [Dokumentasi Aspose](https://reference.aspose.com/cells/net/) részletes útmutatókért és kódmintákért.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells .NET referencia](https://reference.aspose.com/cells/net/)

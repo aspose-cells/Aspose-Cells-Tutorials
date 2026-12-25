@@ -116,16 +116,22 @@ Door Aspose.Cells te integreren met andere systemen kunt u het genereren van rap
 Door deze handleiding te volgen, hebt u geleerd hoe u een Excel-bestand laadt, specifieke elementen erin opent en slicers programmatisch toevoegt met Aspose.Cells voor .NET. Nu u deze vaardigheden beheerst, kunt u de verdere functies van Aspose.Cells verkennen om uw mogelijkheden voor gegevensbeheer te verbeteren.
 **Volgende stappen:** Probeer deze technieken te integreren in een groter project of verken aanvullende Aspose.Cells-functionaliteiten zoals grafieken en draaitabellen.
 ## FAQ-sectie
-1. **Hoe werk ik met grote Excel-bestanden met slicers?**
-   - Gebruik geheugenefficiënte methoden van Aspose.Cells, zoals streaming API's.
-2. **Kan ik meerdere slicers aan dezelfde tabel toevoegen?**
-   - Ja, maak extra slicers aan door `worksheet.Slicers.Add()` met verschillende parameters.
-3. **Wat moet ik doen als mijn slicer niet in Excel wordt weergegeven?**
-   - Controleer of het pad naar de uitvoermap correct is en of uw werkmap correct is opgeslagen.
-4. **Kan ik het uiterlijk van de slicer programmatisch aanpassen?**
-   - Ja, Aspose.Cells biedt de mogelijkheid om de slicerstijlen aan te passen via extra eigenschappen.
-5. **Wordt Aspose.Cells voor andere bestandsformaten ondersteund?**
-   - Ja, Aspose.Cells ondersteunt verschillende bestandsformaten, waaronder XLSX, CSV en meer.
+
+**Hoe werk ik met grote Excel-bestanden met slicers?**  
+Gebruik geheugenefficiënte methoden van Aspose.Cells, zoals streaming API's.
+
+**Kan ik meerdere slicers aan dezelfde tabel toevoegen?**  
+Ja, maak extra slicers aan door `worksheet.Slicers.Add()` met verschillende parameters.
+
+**Wat moet ik doen als mijn slicer niet in Excel wordt weergegeven?**  
+Controleer of het pad naar de uitvoermap correct is en of uw werkmap correct is opgeslagen.
+
+**Kan ik het uiterlijk van de slicer programmatisch aanpassen?**  
+Ja, Aspose.Cells biedt de mogelijkheid om de slicerstijlen aan te passen via extra eigenschappen.
+
+**Wordt Aspose.Cells voor andere bestandsformaten ondersteund?**  
+Ja, Aspose.Cells ondersteunt verschillende bestandsformaten, waaronder XLSX, CSV en meer.
+
 ## Bronnen
 - [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/)
 - [Download Aspose.Cells voor .NET](https://releases.aspose.com/cells/net/)

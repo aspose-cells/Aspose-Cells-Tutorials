@@ -150,16 +150,20 @@ Pronto para começar? Implemente esta solução no seu próximo projeto e compro
 
 ## Seção de perguntas frequentes
 
-1. **Para que é usado o Aspose.Cells for .NET?**
-   - É uma biblioteca poderosa usada para criar, modificar e converter arquivos do Excel programaticamente.
-2. **Como posso mesclar grandes quantidades de arquivos do Excel de forma eficiente?**
-   - Use técnicas de processamento em lote para manipular vários arquivos de uma só vez sem sobrecarregar os recursos do sistema.
-3. **E se meu arquivo mesclado exceder os limites de planilhas do Excel?**
-   - Tenha em mente os limites de 1.048.576 linhas e 16.384 colunas por planilha ao mesclar.
-4. **Posso usar o Aspose.Cells para .NET em qualquer plataforma?**
-   - Sim, ele é compatível com Windows, Linux e macOS, desde que você tenha uma versão compatível do .NET Framework.
-5. **Há suporte disponível caso eu encontre problemas?**
-   - Visita [Fórum de Suporte da Aspose](https://forum.aspose.com/c/cells/9) para obter ajuda da comunidade e da equipe de suporte da Aspose.
+**Para que é usado o Aspose.Cells for .NET?**  
+É uma biblioteca poderosa usada para criar, modificar e converter arquivos do Excel programaticamente.
+
+**Como posso mesclar grandes quantidades de arquivos do Excel de forma eficiente?**  
+Use técnicas de processamento em lote para manipular vários arquivos de uma só vez sem sobrecarregar os recursos do sistema.
+
+**E se meu arquivo mesclado exceder os limites de planilhas do Excel?**  
+Tenha em mente os limites de 1.048.576 linhas e 16.384 colunas por planilha ao mesclar.
+
+**Posso usar o Aspose.Cells para .NET em qualquer plataforma?**  
+Sim, ele é compatível com Windows, Linux e macOS, desde que você tenha uma versão compatível do .NET Framework.
+
+**Há suporte disponível caso eu encontre problemas?**  
+Visita [Fórum de Suporte da Aspose](https://forum.aspose.com/c/cells/9) para obter ajuda da comunidade e da equipe de suporte da Aspose.
 
 ## Recursos
 

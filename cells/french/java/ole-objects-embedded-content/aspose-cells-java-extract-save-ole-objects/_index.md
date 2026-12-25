@@ -171,16 +171,20 @@ Envisagez d'explorer des fonctionnalités supplémentaires d'Aspose.Cells telles
 
 ## Section FAQ
 
-1. **Comment gérer les formats d’objet OLE non pris en charge ?**
-   - Utilisez un format par défaut (comme JPG) pour les objets inconnus.
-2. **Puis-je extraire des objets OLE de plusieurs feuilles ?**
-   - Oui, parcourez chaque feuille de calcul du classeur et répétez le processus d’extraction.
-3. **Que se passe-t-il si un objet OLE ne parvient pas à être enregistré correctement ?**
-   - Vérifiez les autorisations des fichiers et assurez-vous que les chemins d’accès aux répertoires de sortie sont corrects.
-4. **Aspose.Cells prend-il en charge toutes les versions d'Excel ?**
-   - Aspose.Cells prend en charge une large gamme de formats Excel, y compris les formats hérités comme XLS.
-5. **Comment optimiser les performances lors du traitement de fichiers volumineux ?**
-   - Envisagez de traiter par morceaux ou d’utiliser des techniques de streaming de fichiers pour gérer efficacement l’utilisation de la mémoire.
+**Comment gérer les formats d’objet OLE non pris en charge ?**  
+Utilisez un format par défaut (comme JPG) pour les objets inconnus.
+
+**Puis-je extraire des objets OLE de plusieurs feuilles ?**  
+Oui, parcourez chaque feuille de calcul du classeur et répétez le processus d’extraction.
+
+**Que se passe-t-il si un objet OLE ne parvient pas à être enregistré correctement ?**  
+Vérifiez les autorisations des fichiers et assurez-vous que les chemins d’accès aux répertoires de sortie sont corrects.
+
+**Aspose.Cells prend-il en charge toutes les versions d'Excel ?**  
+Aspose.Cells prend en charge une large gamme de formats Excel, y compris les formats hérités comme XLS.
+
+**Comment optimiser les performances lors du traitement de fichiers volumineux ?**  
+Envisagez de traiter par morceaux ou d’utiliser des techniques de streaming de fichiers pour gérer efficacement l’utilisation de la mémoire.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/cells/java/)

@@ -130,16 +130,21 @@ Ora hai imparato come implementare il filtro automatico di Excel "EndsWith" util
 Come passaggi successivi, sperimenta diversi criteri di filtro o integra questa funzionalità in applicazioni più grandi per vedere come può semplificare i tuoi flussi di lavoro.
 
 ## Sezione FAQ
-1. **Posso usare il filtro automatico per colonne diverse dalla prima?**
-   - Sì! Regola l'indice della colonna in `worksheet.AutoFilter.Custom(0,...)` di conseguenza.
-2. **Come posso applicare più criteri di filtro contemporaneamente?**
-   - Utilizzare il `Add` Metodo per combinare diversi filtri utilizzando operatori logici come AND/OR.
-3. **Cosa succede se il mio set di dati è eccezionalmente grande?**
-   - Si consiglia di elaborare i dati in blocchi o di ottimizzare la logica di filtro per migliorare le prestazioni.
-4. **Aspose.Cells è gratuito?**
-   - È disponibile una prova gratuita, ma per accedere a tutte le funzionalità è necessaria una licenza.
-5. **Posso applicare filtri senza conoscere la lunghezza esatta della stringa?**
-   - Il filtro automatico è progettato per funzionare con criteri specifici come "EndsWith", quindi assicurati che i tuoi criteri corrispondano ai modelli di dati previsti.
+
+**Posso usare il filtro automatico per colonne diverse dalla prima?**  
+Sì! Regola l'indice della colonna in `worksheet.AutoFilter.Custom(0,...)` di conseguenza.
+
+**Come posso applicare più criteri di filtro contemporaneamente?**  
+Utilizzare il `Add` Metodo per combinare diversi filtri utilizzando operatori logici come AND/OR.
+
+**Cosa succede se il mio set di dati è eccezionalmente grande?**  
+Si consiglia di elaborare i dati in blocchi o di ottimizzare la logica di filtro per migliorare le prestazioni.
+
+**Aspose.Cells è gratuito?**  
+È disponibile una prova gratuita, ma per accedere a tutte le funzionalità è necessaria una licenza.
+
+**Posso applicare filtri senza conoscere la lunghezza esatta della stringa?**  
+Il filtro automatico è progettato per funzionare con criteri specifici come "EndsWith", quindi assicurati che i tuoi criteri corrispondano ai modelli di dati previsti.
 
 ## Risorse
 Per ulteriori approfondimenti e supporto:

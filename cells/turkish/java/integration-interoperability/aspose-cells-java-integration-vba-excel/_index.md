@@ -158,16 +158,21 @@ Artık Aspose.Cells for Java kullanarak Excel dosyalarına VBA modülleri ekleme
 **Sonraki Adımlar**: Daha karmaşık VBA betikleriyle denemeler yapın veya grafik düzenleme veya veri analizi araçları gibi ek Aspose.Cells özelliklerini keşfedin.
 
 ## SSS Bölümü
-1. **Aspose.Cells için gereken minimum Java sürümü nedir?**
-   - Uyumluluk sorunlarından kaçınmak için uyumlu bir JDK sürümü (Java 8 veya daha yenisi) kullandığınızdan emin olun.
-2. **VBA kodum beklendiği gibi çalışmıyorsa sorunu nasıl giderebilirim?**
-   - VBA betiğinizdeki sözdizimi hatalarını kontrol edin ve çalışma kitabının aşağıdaki şekilde kaydedildiğinden emin olun: `.xlsm` eklenti.
-3. **Aspose.Cells büyük Excel dosyalarını verimli bir şekilde yönetebilir mi?**
-   - Evet, büyük veri kümelerini etkili bir şekilde yönetmek için tasarlanmıştır, ancak performans sistem kaynaklarına bağlı olarak değişebilir.
-4. **Ekleyebileceğim VBA modüllerinin sayısında bir sınır var mı?**
-   - Aspose.Cells tarafından empoze edilen kesin bir sınır yoktur; ancak, özel kullanım durumunuza ve Excel sürümünüze bağlı pratik sınırlamaları aklınızda bulundurun.
-5. **Aspose.Cells için daha fazla örnek veya dokümanı nerede bulabilirim?**
-   - Ziyaret etmek [Aspose Belgeleri](https://reference.aspose.com/cells/java/) Ayrıntılı kılavuzları ve kod örneklerini keşfetmek için.
+
+**Aspose.Cells için gereken minimum Java sürümü nedir?**  
+Uyumluluk sorunlarından kaçınmak için uyumlu bir JDK sürümü (Java 8 veya daha yenisi) kullandığınızdan emin olun.
+
+**VBA kodum beklendiği gibi çalışmıyorsa sorunu nasıl giderebilirim?**  
+VBA betiğinizdeki sözdizimi hatalarını kontrol edin ve çalışma kitabının aşağıdaki şekilde kaydedildiğinden emin olun: `.xlsm` eklenti.
+
+**Aspose.Cells büyük Excel dosyalarını verimli bir şekilde yönetebilir mi?**  
+Evet, büyük veri kümelerini etkili bir şekilde yönetmek için tasarlanmıştır, ancak performans sistem kaynaklarına bağlı olarak değişebilir.
+
+**Ekleyebileceğim VBA modüllerinin sayısında bir sınır var mı?**  
+Aspose.Cells tarafından empoze edilen kesin bir sınır yoktur; ancak, özel kullanım durumunuza ve Excel sürümünüze bağlı pratik sınırlamaları aklınızda bulundurun.
+
+**Aspose.Cells için daha fazla örnek veya dokümanı nerede bulabilirim?**  
+Ziyaret etmek [Aspose Belgeleri](https://reference.aspose.com/cells/java/) Ayrıntılı kılavuzları ve kod örneklerini keşfetmek için.
 
 ## Kaynaklar
 - **Belgeleme**: Kapsamlı kılavuzlara göz atın [Aspose.Cells Java Referansı](https://reference.aspose.com/cells/java/).

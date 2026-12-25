@@ -156,20 +156,21 @@ Dieses Tutorial führt Sie durch die Erstellung und Gestaltung von Excel-Arbeits
 **Handlungsaufforderung**: Implementieren Sie diese Techniken in Ihrem nächsten Projekt, um zu sehen, welchen Unterschied sie machen!
 
 ## FAQ-Bereich
-1. **Wie gehe ich mit fehlenden Schriftarten bei der Konvertierung in PDF um?**
-   - Stellen Sie sicher, dass die erforderlichen Schriftarten auf Ihrem System installiert sind, und verwenden Sie bei Bedarf Einstellungen zur Schriftartenersetzung.
-  
-2. **Kann ich mehrere Arbeitsmappen gleichzeitig konvertieren?**
-   - Ja, durchlaufen Sie eine Sammlung von Arbeitsmappenpfaden und wenden Sie dieselbe Konvertierungslogik für die Stapelverarbeitung an.
 
-3. **Was ist die Verwendung geschützter Bindestriche in Excel-Zellen?**
-   - Ein geschützter Bindestrich verhindert Zeilenumbrüche an dieser Stelle im Text und ist somit hilfreich, um bei Konvertierungen die Datenintegrität zu wahren.
+**Wie gehe ich mit fehlenden Schriftarten bei der Konvertierung in PDF um?**  
+Stellen Sie sicher, dass die erforderlichen Schriftarten auf Ihrem System installiert sind, und verwenden Sie bei Bedarf Einstellungen zur Schriftartenersetzung.
 
-4. **Wie erwerbe ich eine temporäre Aspose.Cells-Lizenz?**
-   - Beantragen Sie eine vorübergehende Lizenz über deren [Einkaufsportal](https://purchase.aspose.com/temporary-license/).
+**Kann ich mehrere Arbeitsmappen gleichzeitig konvertieren?**  
+Ja, durchlaufen Sie eine Sammlung von Arbeitsmappenpfaden und wenden Sie dieselbe Konvertierungslogik für die Stapelverarbeitung an.
 
-5. **Welche Vorteile bietet die Verwendung von PdfSaveOptions mit Aspose.Cells?**
-   - Es ermöglicht die Anpassung der Dokumentspeicherung, einschließlich Schriftartenersetzung und Rendering-Optionen.
+**Was ist die Verwendung geschützter Bindestriche in Excel-Zellen?**  
+Ein geschützter Bindestrich verhindert Zeilenumbrüche an dieser Stelle im Text und ist somit hilfreich, um bei Konvertierungen die Datenintegrität zu wahren.
+
+**Wie erwerbe ich eine temporäre Aspose.Cells-Lizenz?**  
+Beantragen Sie eine vorübergehende Lizenz über deren [Einkaufsportal](https://purchase.aspose.com/temporary-license/).
+
+**Welche Vorteile bietet die Verwendung von PdfSaveOptions mit Aspose.Cells?**  
+Es ermöglicht die Anpassung der Dokumentspeicherung, einschließlich Schriftartenersetzung und Rendering-Optionen.
 
 ## Ressourcen
 - **Dokumentation**: Ausführliche Gebrauchsanleitungen finden Sie unter [Aspose-Dokumentation](https://docs.aspose.com/cells/net/)

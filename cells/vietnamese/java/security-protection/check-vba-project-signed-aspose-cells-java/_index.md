@@ -121,20 +121,20 @@ Bạn đã sẵn sàng bảo mật sổ làm việc Excel của mình chưa? Hã
 
 ## Phần Câu hỏi thường gặp
 
-1. **Chữ ký dự án VBA là gì?**
-   - Chữ ký số xác nhận tính xác thực và toàn vẹn của sổ làm việc được kích hoạt macro.
+**Chữ ký dự án VBA là gì?**  
+Chữ ký số xác nhận tính xác thực và toàn vẹn của sổ làm việc được kích hoạt macro.
 
-2. **Tôi có thể sử dụng Aspose.Cells cho mục đích phi thương mại không?**
-   - Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí để khám phá khả năng của phần mềm này cho các dự án cá nhân hoặc giáo dục.
+**Tôi có thể sử dụng Aspose.Cells cho mục đích phi thương mại không?**  
+Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí để khám phá khả năng của phần mềm này cho các dự án cá nhân hoặc giáo dục.
 
-3. **Làm thế nào để xử lý các tệp Excel lớn bằng Aspose.Cells?**
-   - Tối ưu hóa việc sử dụng bộ nhớ bằng cách sắp xếp các đối tượng một cách hợp lý và cân nhắc xử lý tệp thành từng phần nếu cần.
+**Làm thế nào để xử lý các tệp Excel lớn bằng Aspose.Cells?**  
+Tối ưu hóa việc sử dụng bộ nhớ bằng cách sắp xếp các đối tượng một cách hợp lý và cân nhắc xử lý tệp thành từng phần nếu cần.
 
-4. **Tôi có được hỗ trợ nếu gặp vấn đề không?**
-   - Chắc chắn rồi, hãy kiểm tra diễn đàn Aspose để được cộng đồng hỗ trợ hoặc liên hệ với dịch vụ khách hàng của họ.
+**Tôi có được hỗ trợ nếu gặp vấn đề không?**  
+Chắc chắn rồi, hãy kiểm tra diễn đàn Aspose để được cộng đồng hỗ trợ hoặc liên hệ với dịch vụ khách hàng của họ.
 
-5. **Aspose.Cells có thể xử lý những định dạng tài liệu nào khác?**
-   - Ngoài sổ làm việc Excel, nó còn hỗ trợ nhiều định dạng tệp khác nhau như CSV, ODS và PDF.
+**Aspose.Cells có thể xử lý những định dạng tài liệu nào khác?**  
+Ngoài sổ làm việc Excel, nó còn hỗ trợ nhiều định dạng tệp khác nhau như CSV, ODS và PDF.
 
 ## Tài nguyên
 

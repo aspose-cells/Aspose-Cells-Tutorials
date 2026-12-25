@@ -110,16 +110,21 @@ Następne kroki? Poznaj dalsze możliwości Aspose.Cells, takie jak manipulowani
 **Wezwanie do działania:** Wdróż to rozwiązanie w swoich projektach już dziś!
 
 ## Sekcja FAQ
-1. **Jak wyodrębnić obrazy z wielu arkuszy kalkulacyjnych jednocześnie?**
-   - Przejdź przez każdy arkusz roboczy za pomocą pętli i zastosuj logikę wyodrębniania do wszystkich znalezionych obrazów.
-2. **Czy mogę wyodrębnić obrazy inne niż JPEG?**
-   - Tak, zmień `ImageType` W `ImageOrPrintOptions` do formatów PNG i BMP.
-3. **Co zrobić, jeśli mój plik Excel nie zawiera żadnych obrazów?**
-   - Upewnij się, że arkusz kalkulacyjny zawiera osadzone obrazy; w przeciwnym razie obsłuż przypadki, gdy obrazów nie ma.
-4. **Jak skonfigurować Aspose.Cells w systemie Linux?**
-   - Wykonaj podobne kroki instalacji, korzystając z .NET Core, i upewnij się, że są one zgodne z Twoją dystrybucją Linuksa.
-5. **Jaka jest różnica między licencją tymczasową a licencją zakupioną?**
-   - Tymczasowa licencja umożliwia testowanie przez ograniczony czas, natomiast zakupiona licencja zapewnia pełny dostęp.
+
+**Jak wyodrębnić obrazy z wielu arkuszy kalkulacyjnych jednocześnie?**  
+Przejdź przez każdy arkusz roboczy za pomocą pętli i zastosuj logikę wyodrębniania do wszystkich znalezionych obrazów.
+
+**Czy mogę wyodrębnić obrazy inne niż JPEG?**  
+Tak, zmień `ImageType` W `ImageOrPrintOptions` do formatów PNG i BMP.
+
+**Co zrobić, jeśli mój plik Excel nie zawiera żadnych obrazów?**  
+Upewnij się, że arkusz kalkulacyjny zawiera osadzone obrazy; w przeciwnym razie obsłuż przypadki, gdy obrazów nie ma.
+
+**Jak skonfigurować Aspose.Cells w systemie Linux?**  
+Wykonaj podobne kroki instalacji, korzystając z .NET Core, i upewnij się, że są one zgodne z Twoją dystrybucją Linuksa.
+
+**Jaka jest różnica między licencją tymczasową a licencją zakupioną?**  
+Tymczasowa licencja umożliwia testowanie przez ograniczony czas, natomiast zakupiona licencja zapewnia pełny dostęp.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/)

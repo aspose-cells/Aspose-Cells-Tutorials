@@ -144,16 +144,21 @@ Dalam panduan ini, kami telah membahas cara menggabungkan dan menata sel secara 
 **Következő lépések:** Jelajahi fungsionalitas tambahan seperti manipulasi bagan, pemformatan bersyarat, dan validasi data dengan Aspose.Cells untuk meningkatkan kemampuan pemrosesan Excel Anda.
 
 ## GYIK szekció
-1. **Bisakah saya menggabungkan sel di beberapa lembar kerja?**
-   - Ya, tetapi Anda perlu menangani setiap lembar kerja secara terpisah dalam buku kerja yang sama.
-2. **Apakah pembungkusan teks tersedia untuk semua jenis sel?**
-   - Pembungkusan teks terutama dirancang untuk sel berbasis teks dan tidak boleh memengaruhi sel rumus atau gambar.
-3. **Bagaimana penyesuaian otomatis memengaruhi kinerja dengan kumpulan data besar?**
-   - Sementara penyesuaian otomatis meningkatkan keterbacaan, hal itu dapat meningkatkan waktu pemrosesan untuk data yang luas; optimalkan dengan menggunakannya secara selektif.
-4. **Bisakah saya membatalkan operasi penggabungan dalam kode?**
-   - Ya, Anda dapat memisahkan sel menggunakan `range.unMerge()` ha szükséges.
-5. **Apa saja masalah umum saat menata sel yang digabungkan?**
-   - Pastikan gaya diterapkan setelah penggabungan untuk menghindari ketidakselarasan atau pemformatan yang salah.
+
+**Bisakah saya menggabungkan sel di beberapa lembar kerja?**  
+Ya, tetapi Anda perlu menangani setiap lembar kerja secara terpisah dalam buku kerja yang sama.
+
+**Apakah pembungkusan teks tersedia untuk semua jenis sel?**  
+Pembungkusan teks terutama dirancang untuk sel berbasis teks dan tidak boleh memengaruhi sel rumus atau gambar.
+
+**Bagaimana penyesuaian otomatis memengaruhi kinerja dengan kumpulan data besar?**  
+Sementara penyesuaian otomatis meningkatkan keterbacaan, hal itu dapat meningkatkan waktu pemrosesan untuk data yang luas; optimalkan dengan menggunakannya secara selektif.
+
+**Bisakah saya membatalkan operasi penggabungan dalam kode?**  
+Ya, Anda dapat memisahkan sel menggunakan `range.unMerge()` ha szükséges.
+
+**Apa saja masalah umum saat menata sel yang digabungkan?**  
+Pastikan gaya diterapkan setelah penggabungan untuk menghindari ketidakselarasan atau pemformatan yang salah.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/java/)

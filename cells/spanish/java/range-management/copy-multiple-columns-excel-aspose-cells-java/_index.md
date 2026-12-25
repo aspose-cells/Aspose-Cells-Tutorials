@@ -102,16 +102,22 @@ Para garantizar un rendimiento óptimo al utilizar Aspose.Cells Java:
 Esta guía explica cómo copiar varias columnas dentro de una hoja de cálculo con Aspose.Cells Java, desde la configuración del entorno hasta la implementación del código. Automatice tareas repetitivas en Excel y agilice sus procesos de gestión de datos.
 **Próximos pasos**:Explore otras características de Aspose.Cells para Java, como el formato condicional o la creación de gráficos, para mejorar aún más sus habilidades de automatización de Excel.
 ## Sección de preguntas frecuentes
-1. **¿Cómo resuelvo errores al copiar columnas?**
-   - Asegúrese de que los índices de origen y destino sean correctos y estén dentro de los límites de los datos disponibles.
-2. **¿Puedo copiar columnas en diferentes hojas de cálculo con Aspose.Cells?**
-   - Sí, accediendo a otra hoja de cálculo `Cells` colección de manera similar a como accedimos a la hoja "Columnas".
-3. **¿Qué debo hacer si mis columnas copiadas contienen fórmulas que necesitan actualizarse?**
-   - Recalcular o actualizar celdas dependientes después de copiar utilizando métodos de libro de trabajo como `calculateFormula()`.
-4. **¿Existe un límite en la cantidad de columnas que puedo copiar?**
-   - Generalmente no existe un límite estricto excepto por las restricciones de memoria y los límites de columnas de Excel (por ejemplo, 16 384 en versiones modernas).
-5. **¿Cómo integro esta funcionalidad en una aplicación Java existente?**
-   - Importar clases Aspose.Cells, inicializar una `Workbook` objeto con su ruta de archivo y aplique los métodos como se muestra.
+
+**¿Cómo resuelvo errores al copiar columnas?**  
+Asegúrese de que los índices de origen y destino sean correctos y estén dentro de los límites de los datos disponibles.
+
+**¿Puedo copiar columnas en diferentes hojas de cálculo con Aspose.Cells?**  
+Sí, accediendo a otra hoja de cálculo `Cells` colección de manera similar a como accedimos a la hoja "Columnas".
+
+**¿Qué debo hacer si mis columnas copiadas contienen fórmulas que necesitan actualizarse?**  
+Recalcular o actualizar celdas dependientes después de copiar utilizando métodos de libro de trabajo como `calculateFormula()`.
+
+**¿Existe un límite en la cantidad de columnas que puedo copiar?**  
+Generalmente no existe un límite estricto excepto por las restricciones de memoria y los límites de columnas de Excel (por ejemplo, 16 384 en versiones modernas).
+
+**¿Cómo integro esta funcionalidad en una aplicación Java existente?**  
+Importar clases Aspose.Cells, inicializar una `Workbook` objeto con su ruta de archivo y aplique los métodos como se muestra.
+
 ## Recursos
 - [Documentación de Aspose.Cells para Java](https://reference.aspose.com/cells/java/)
 - [Descargar la última versión](https://releases.aspose.com/cells/java/)

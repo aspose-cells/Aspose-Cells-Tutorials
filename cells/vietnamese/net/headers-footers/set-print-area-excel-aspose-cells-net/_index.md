@@ -126,16 +126,21 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách thiết lập
 Sẵn sàng để tìm hiểu sâu hơn? Áp dụng các kỹ thuật này vào dự án của bạn và xem chúng có thể biến đổi cách xử lý tệp Excel của bạn như thế nào!
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để cài đặt Aspose.Cells vào dự án của tôi?**
-   - Sử dụng NuGet Package Manager hoặc .NET CLI như được hiển thị ở trên để tích hợp Aspose.Cells vào giải pháp của bạn.
-2. **Tôi có thể sử dụng Aspose.Cells miễn phí không?**
-   - Có, bản dùng thử miễn phí có chức năng hạn chế. Hãy cân nhắc yêu cầu cấp giấy phép tạm thời để có quyền truy cập đầy đủ trong quá trình phát triển.
-3. **Những vấn đề thường gặp khi thiết lập vùng in là gì?**
-   - Đảm bảo chỉ mục bảng tính và phạm vi ô được chỉ định trong `PrintArea` là chính xác để tránh sai sót.
-4. **Tôi phải xử lý việc quản lý bộ nhớ bằng Aspose.Cells như thế nào?**
-   - Xử lý đúng cách các đối tượng Workbook sau khi sử dụng, đặc biệt là trong các ứng dụng quy mô lớn, để tránh rò rỉ bộ nhớ.
-5. **Aspose.Cells còn cung cấp những tính năng nào khác?**
-   - Ngoài việc thiết lập vùng in, nó còn bao gồm chức năng nhập/xuất dữ liệu, tạo biểu đồ và hỗ trợ công thức Excel nâng cao.
+
+**Làm thế nào để cài đặt Aspose.Cells vào dự án của tôi?**  
+Sử dụng NuGet Package Manager hoặc .NET CLI như được hiển thị ở trên để tích hợp Aspose.Cells vào giải pháp của bạn.
+
+**Tôi có thể sử dụng Aspose.Cells miễn phí không?**  
+Có, bản dùng thử miễn phí có chức năng hạn chế. Hãy cân nhắc yêu cầu cấp giấy phép tạm thời để có quyền truy cập đầy đủ trong quá trình phát triển.
+
+**Những vấn đề thường gặp khi thiết lập vùng in là gì?**  
+Đảm bảo chỉ mục bảng tính và phạm vi ô được chỉ định trong `PrintArea` là chính xác để tránh sai sót.
+
+**Tôi phải xử lý việc quản lý bộ nhớ bằng Aspose.Cells như thế nào?**  
+Xử lý đúng cách các đối tượng Workbook sau khi sử dụng, đặc biệt là trong các ứng dụng quy mô lớn, để tránh rò rỉ bộ nhớ.
+
+**Aspose.Cells còn cung cấp những tính năng nào khác?**  
+Ngoài việc thiết lập vùng in, nó còn bao gồm chức năng nhập/xuất dữ liệu, tạo biểu đồ và hỗ trợ công thức Excel nâng cao.
 
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu tham khảo Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

@@ -123,16 +123,21 @@ Genom att följa den här guiden har du lärt dig hur du effektivt konverterar E
 Nästa steg inkluderar att experimentera med olika renderingsalternativ och utforska ytterligare funktioner i Aspose.Cells. För mer detaljerad information, se [Aspose-dokumentation](https://reference.aspose.com/cells/net/).
 
 ## FAQ-sektion
-1. **Kan jag konvertera Excel-ark till andra bildformat?**
-   - Ja, genom att justera `ImageType` i `ImageOrPrintOptions`, kan du mata ut PNG, BMP, GIF och mer.
-2. **Hur hanterar jag stora Excel-filer?**
-   - Överväg att bearbeta ark individuellt eller optimera data före konvertering för att hantera minnesanvändningen effektivt.
-3. **Krävs en licens för Aspose.Cells?**
-   - Även om det finns en gratis provperiod tillgänglig, kräver kommersiell användning att man köper en licens.
-4. **Kan den här processen automatiseras i .NET-applikationer?**
-   - Absolut! Integrera dessa steg i din applikationslogik för batchbearbetning eller händelsestyrda konverteringar.
-5. **Var kan jag hitta stöd om jag stöter på problem?**
-   - De [Aspose-forum](https://forum.aspose.com/c/cells/9) är ett bra ställe att söka hjälp från samhället och Aspose-personalen.
+
+**Kan jag konvertera Excel-ark till andra bildformat?**  
+Ja, genom att justera `ImageType` i `ImageOrPrintOptions`, kan du mata ut PNG, BMP, GIF och mer.
+
+**Hur hanterar jag stora Excel-filer?**  
+Överväg att bearbeta ark individuellt eller optimera data före konvertering för att hantera minnesanvändningen effektivt.
+
+**Krävs en licens för Aspose.Cells?**  
+Även om det finns en gratis provperiod tillgänglig, kräver kommersiell användning att man köper en licens.
+
+**Kan den här processen automatiseras i .NET-applikationer?**  
+Absolut! Integrera dessa steg i din applikationslogik för batchbearbetning eller händelsestyrda konverteringar.
+
+**Var kan jag hitta stöd om jag stöter på problem?**  
+De [Aspose-forum](https://forum.aspose.com/c/cells/9) är ett bra ställe att söka hjälp från samhället och Aspose-personalen.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/cells/net/)

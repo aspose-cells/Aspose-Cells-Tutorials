@@ -146,16 +146,20 @@ Overweeg om andere functies van Aspose.Cells te verkennen, zoals gegevensvalidat
 
 ## FAQ-sectie
 
-1. **Hoe configureer ik regex-opties voor hoofdlettergevoeligheid?**
-   - Gebruik `replace.setCaseSensitive(true);` om hoofdlettergevoelige vervangingen mogelijk te maken.
-2. **Kan ik tekst op meerdere werkbladen in een werkmap vervangen?**
-   - Ja, het meegeleverde codefragment vervangt tekst in alle toegankelijke cellen in de volledige werkmap.
-3. **Wat moet ik doen als mijn regex-patroon niet werkt zoals verwacht?**
-   - Controleer de syntaxis van uw patroon nogmaals en zorg dat deze correct is geëscaped voor de regex-engine van Java.
-4. **Waar kan ik aanvullende informatie over Aspose.Cells vinden?**
-   - Bezoek [Aspose-documentatie](https://reference.aspose.com/cells/java/) voor uitgebreide handleidingen en voorbeelden.
-5. **Is er een manier om mijn implementatie te testen zonder een licentie aan te schaffen?**
-   - Ja, begin met de gratis proefperiode die beschikbaar is op [Gratis proefperiode ontvangen](https://releases.aspose.com/cells/java/).
+**Hoe configureer ik regex-opties voor hoofdlettergevoeligheid?**  
+Gebruik `replace.setCaseSensitive(true);` om hoofdlettergevoelige vervangingen mogelijk te maken.
+
+**Kan ik tekst op meerdere werkbladen in een werkmap vervangen?**  
+Ja, het meegeleverde codefragment vervangt tekst in alle toegankelijke cellen in de volledige werkmap.
+
+**Wat moet ik doen als mijn regex-patroon niet werkt zoals verwacht?**  
+Controleer de syntaxis van uw patroon nogmaals en zorg dat deze correct is geëscaped voor de regex-engine van Java.
+
+**Waar kan ik aanvullende informatie over Aspose.Cells vinden?**  
+Bezoek [Aspose-documentatie](https://reference.aspose.com/cells/java/) voor uitgebreide handleidingen en voorbeelden.
+
+**Is er een manier om mijn implementatie te testen zonder een licentie aan te schaffen?**  
+Ja, begin met de gratis proefperiode die beschikbaar is op [Gratis proefperiode ontvangen](https://releases.aspose.com/cells/java/).
 
 ## Bronnen
 - Documentatie: [Aspose.Cells Java-documentatie](https://reference.aspose.com/cells/java/)

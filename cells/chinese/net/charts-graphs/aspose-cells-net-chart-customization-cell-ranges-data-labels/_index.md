@@ -132,20 +132,20 @@ Console.WriteLine("ShowCellRangeAsDataLabels executed successfully.");
 
 ## 常见问题解答部分
 
-1. **什么是 Aspose.Cells for .NET？**
-   - 一个强大的库，以编程方式管理和操作 Excel 文件，支持各种功能，包括图表自定义。
+**什么是 Aspose.Cells for .NET？**  
+一个强大的库，以编程方式管理和操作 Excel 文件，支持各种功能，包括图表自定义。
 
-2. **如何为 Aspose.Cells 设置临时许可证？**
-   - 您可以通过 [Aspose 网站](https://purchase。aspose.com/temporary-license/).
+**如何为 Aspose.Cells 设置临时许可证？**  
+您可以通过 [Aspose 网站](https://purchase。aspose.com/temporary-license/).
 
-3. **我可以使用 Aspose.Cells 从头开始创建图表吗？**
-   - 是的，您可以使用 Aspose.Cells 以编程方式创建和操作 Excel 图表。
+**我可以使用 Aspose.Cells 从头开始创建图表吗？**  
+是的，您可以使用 Aspose.Cells 以编程方式创建和操作 Excel 图表。
 
-4. **Aspose.Cells 有哪些常见的性能问题？**
-   - 大文件处理和内存使用可能会影响性能；建议优化代码以提高效率。
+**Aspose.Cells 有哪些常见的性能问题？**  
+大文件处理和内存使用可能会影响性能；建议优化代码以提高效率。
 
-5. **如何解决图表中的数据标签显示问题？**
-   - 确保指定的单元格范围正确，检查 `ShowCellRange` 设置为 true，并验证 `LinkedSource`。
+**如何解决图表中的数据标签显示问题？**  
+确保指定的单元格范围正确，检查 `ShowCellRange` 设置为 true，并验证 `LinkedSource`。
 
 ## 资源
 

@@ -151,20 +151,21 @@ In diesem Tutorial haben wir untersucht, wie Sie Aspose.Cells Java für die effe
 **Nächste Schritte**Versuchen Sie, diese Funktionen in ein reales Projekt zu implementieren, oder experimentieren Sie mit zusätzlichen Styling-Optionen, die in Aspose.Cells verfügbar sind.
 
 ## FAQ-Bereich
-1. **Was ist die Hauptverwendung von Aspose.Cells für Java?**
-   - Es wird zum programmgesteuerten Erstellen, Bearbeiten und Formatieren von Excel-Dateien verwendet.
 
-2. **Kann ich Stile auf ganze Arbeitsblätter anwenden?**
-   - Ja, Sie können Stile auf bestimmte Bereiche oder ganze Blätter anwenden.
+**Was ist die Hauptverwendung von Aspose.Cells für Java?**  
+Es wird zum programmgesteuerten Erstellen, Bearbeiten und Formatieren von Excel-Dateien verwendet.
 
-3. **Wie verarbeite ich große Datensätze mit Aspose.Cells?**
-   - Optimieren Sie, indem Sie Daten in Blöcken verwalten und effiziente Speicherverwaltungsverfahren verwenden.
+**Kann ich Stile auf ganze Arbeitsblätter anwenden?**  
+Ja, Sie können Stile auf bestimmte Bereiche oder ganze Blätter anwenden.
 
-4. **Ist es möglich, formatierte Excel-Dateien in andere Formate zu exportieren?**
-   - Aspose.Cells unterstützt den Export in verschiedene Dateiformate wie PDF, CSV usw.
+**Wie verarbeite ich große Datensätze mit Aspose.Cells?**  
+Optimieren Sie, indem Sie Daten in Blöcken verwalten und effiziente Speicherverwaltungsverfahren verwenden.
 
-5. **Welche Probleme treten häufig beim Formatieren von Zellen auf?**
-   - Stellen Sie sicher, dass die Stile mit gültigen Eigenschaften richtig konfiguriert sind und dass sich Rahmen/Stile nicht unerwartet überlappen.
+**Ist es möglich, formatierte Excel-Dateien in andere Formate zu exportieren?**  
+Aspose.Cells unterstützt den Export in verschiedene Dateiformate wie PDF, CSV usw.
+
+**Welche Probleme treten häufig beim Formatieren von Zellen auf?**  
+Stellen Sie sicher, dass die Stile mit gültigen Eigenschaften richtig konfiguriert sind und dass sich Rahmen/Stile nicht unerwartet überlappen.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose.Cells Java-Referenz](https://reference.aspose.com/cells/java/)

@@ -119,16 +119,21 @@ By leveraging Aspose.Cells for Java, you can effortlessly convert Excel spreadsh
 Ready to convert your own spreadsheets? Start by integrating the steps outlined above into your project today!
 
 ## FAQ Section
-1. **What is Aspose.Cells for Java used for?**
-   - It's a library that facilitates creation, manipulation, and conversion of Excel files in Java applications.
-2. **How do I ensure my HTML output maintains formatting?**
-   - Use `HtmlSaveOptions` with `setPresentationPreference(true)` to enhance the visual presentation of your HTML file.
-3. **Can Aspose.Cells handle large Excel files efficiently?**
-   - Yes, by using streaming APIs and optimizing memory management in Java.
-4. **Is it possible to convert multiple sheets into separate HTML pages?**
-   - While not directly covered here, you can iterate through each worksheet and save them individually with their specific options.
-5. **How do I troubleshoot common issues with Aspose.Cells?**
-   - Check the [Aspose support forum](https://forum.aspose.com/c/cells/9) for solutions or reach out to their support team.
+
+**What is Aspose.Cells for Java used for?**  
+It's a library that facilitates creation, manipulation, and conversion of Excel files in Java applications.
+
+**How do I ensure my HTML output maintains formatting?**  
+Use `HtmlSaveOptions` with `setPresentationPreference(true)` to enhance the visual presentation of your HTML file.
+
+**Can Aspose.Cells handle large Excel files efficiently?**  
+Yes, by using streaming APIs and optimizing memory management in Java.
+
+**Is it possible to convert multiple sheets into separate HTML pages?**  
+While not directly covered here, you can iterate through each worksheet and save them individually with their specific options.
+
+**How do I troubleshoot common issues with Aspose.Cells?**  
+Check the [Aspose support forum](https://forum.aspose.com/c/cells/9) for solutions or reach out to their support team.
 
 ## Resources
 - **Documentation**: [Aspose.Cells Java Reference](https://reference.aspose.com/cells/java/)

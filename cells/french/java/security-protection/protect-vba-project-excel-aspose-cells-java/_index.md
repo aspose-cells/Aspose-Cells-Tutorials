@@ -144,20 +144,20 @@ Agissez maintenant et essayez d’implémenter cette solution dans vos projets !
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Cells ?**
-   - Il s'agit d'une puissante bibliothèque Java pour la gestion des fichiers Excel, y compris la protection des projets VBA.
+**Qu'est-ce qu'Aspose.Cells ?**  
+Il s'agit d'une puissante bibliothèque Java pour la gestion des fichiers Excel, y compris la protection des projets VBA.
 
-2. **Comment obtenir une licence pour Aspose.Cells ?**
-   - Visitez le [page d'achat](https://purchase.aspose.com/buy) ou demandez une licence temporaire pour commencer à utiliser toutes les fonctionnalités.
+**Comment obtenir une licence pour Aspose.Cells ?**  
+Visitez le [page d'achat](https://purchase.aspose.com/buy) ou demandez une licence temporaire pour commencer à utiliser toutes les fonctionnalités.
 
-3. **Puis-je utiliser Aspose.Cells avec d’autres frameworks Java ?**
-   - Oui, il s'intègre parfaitement aux projets Maven et Gradle, ce qui le rend polyvalent dans différents environnements.
+**Puis-je utiliser Aspose.Cells avec d’autres frameworks Java ?**  
+Oui, il s'intègre parfaitement aux projets Maven et Gradle, ce qui le rend polyvalent dans différents environnements.
 
-4. **Que faire si mon projet VBA est déjà protégé ?**
-   - Vous pouvez toujours accéder à ses propriétés ; assurez-vous simplement d'avoir le mot de passe correct lors de la définition de la protection.
+**Que faire si mon projet VBA est déjà protégé ?**  
+Vous pouvez toujours accéder à ses propriétés ; assurez-vous simplement d'avoir le mot de passe correct lors de la définition de la protection.
 
-5. **Comment gérer efficacement les fichiers Excel volumineux ?**
-   - Utilisez les fonctionnalités de gestion de la mémoire d'Aspose.Cells et les meilleures pratiques Java pour optimiser les performances.
+**Comment gérer efficacement les fichiers Excel volumineux ?**  
+Utilisez les fonctionnalités de gestion de la mémoire d'Aspose.Cells et les meilleures pratiques Java pour optimiser les performances.
 
 ## Ressources
 

@@ -149,20 +149,21 @@ Je hebt geleerd hoe je cirkeldiagrammen met hulplijnen maakt met Aspose.Cells vo
 Ontdek verdere aanpassingen in het diagramweergave of experimenteer met andere diagramtypen die beschikbaar zijn in Aspose.Cells.
 
 ## FAQ-sectie
-1. **Wat is een leiderlijn in een cirkeldiagram?**
-   Leidlijnen verbinden gegevenslabels met de bijbehorende segmenten, waardoor de leesbaarheid wordt verbeterd.
 
-2. **Kan ik Aspose.Cells gratis gebruiken?**
-   Ja, u kunt beginnen met een gratis proefperiode, maar voor alle functies hebt u een licentie nodig.
+**Wat is een leiderlijn in een cirkeldiagram?**  
+Leidlijnen verbinden gegevenslabels met de bijbehorende segmenten, waardoor de leesbaarheid wordt verbeterd.
 
-3. **Is het mogelijk om grafieken als afbeeldingen te exporteren?**
-   Absoluut! Gebruik `ImageOrPrintOptions` om uw grafiek op te slaan in afbeeldingsformaten zoals PNG of JPEG.
+**Kan ik Aspose.Cells gratis gebruiken?**  
+Ja, u kunt beginnen met een gratis proefperiode, maar voor alle functies hebt u een licentie nodig.
 
-4. **Hoe pas ik de posities van gegevenslabels handmatig aan?**
-   Wijzig de X- en Y-coördinaten van gegevenslabels binnen de reekspuntenlus.
+**Is het mogelijk om grafieken als afbeeldingen te exporteren?**  
+Absoluut! Gebruik `ImageOrPrintOptions` om uw grafiek op te slaan in afbeeldingsformaten zoals PNG of JPEG.
 
-5. **Kan Aspose.Cells worden geïntegreerd met andere systemen?**
-   Ja, het kan worden gebruikt in combinatie met databases, webservices en meer voor geautomatiseerde rapportageoplossingen.
+**Hoe pas ik de posities van gegevenslabels handmatig aan?**  
+Wijzig de X- en Y-coördinaten van gegevenslabels binnen de reekspuntenlus.
+
+**Kan Aspose.Cells worden geïntegreerd met andere systemen?**  
+Ja, het kan worden gebruikt in combinatie met databases, webservices en meer voor geautomatiseerde rapportageoplossingen.
 
 ## Bronnen
 - [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/)

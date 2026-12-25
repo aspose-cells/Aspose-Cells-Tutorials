@@ -171,7 +171,9 @@ Deze tutorial biedt een uitgebreide handleiding voor het maken van dynamische we
 **Oproep tot actie:** Probeer deze oplossingen in uw volgende project en ervaar het gemak van programmatisch Excel-bestanden beheren!
 
 ## FAQ-sectie
-1. **Wat is Aspose.Cells voor .NET?**
-   - Een krachtige bibliotheek waarmee ontwikkelaars met Excel-spreadsheets in een .NET-omgeving kunnen werken en die functies biedt zoals het maken van werkmappen, gegevensbewerking en formuleberekeningen.
-2. **Hoe installeer ik Aspose.Cells voor .NET?**
-   - Gebruik de hierboven genoemde .NET CLI- of Package Manager Console-opdrachten.
+
+**Wat is Aspose.Cells voor .NET?**  
+Een krachtige bibliotheek waarmee ontwikkelaars met Excel-spreadsheets in een .NET-omgeving kunnen werken en die functies biedt zoals het maken van werkmappen, gegevensbewerking en formuleberekeningen.
+
+**Hoe installeer ik Aspose.Cells voor .NET?**  
+Gebruik de hierboven genoemde .NET CLI- of Package Manager Console-opdrachten.

@@ -117,16 +117,21 @@ Bây giờ bạn đã biết cách tải, sửa đổi và lưu sổ làm việc
 Khám phá các tính năng khác như tạo biểu đồ hoặc áp dụng kiểu theo chương trình với Aspose.Cells!
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi phải xử lý ngoại lệ như thế nào khi tải một bảng tính?**
-   - Sử dụng khối try-catch để quản lý các sự cố truy cập tệp tiềm ẩn hoặc đường dẫn không hợp lệ.
-2. **Tôi có thể sửa đổi nhiều Bảng Pivot trong một bảng tính không?**
-   - Vâng, lặp lại thông qua `PivotTables` thu thập và áp dụng những thay đổi khi cần thiết.
-3. **Một số biện pháp tốt nhất khi sử dụng Aspose.Cells với các tệp Excel lớn là gì?**
-   - Hãy cân nhắc sử dụng phương pháp phát trực tuyến để giảm mức sử dụng bộ nhớ và cải thiện hiệu suất.
-4. **Có thể thêm Bảng Pivot mới theo chương trình được không?**
-   - Chắc chắn rồi! Sử dụng `Worksheet.PivotTables.Add` phương pháp tạo ra cái mới.
-5. **Làm thế nào để áp dụng định dạng có điều kiện cho các ô trong Bảng Pivot?**
-   - Sử dụng API mở rộng của Aspose.Cells để tạo kiểu và định dạng nội dung Excel khi cần.
+
+**Tôi phải xử lý ngoại lệ như thế nào khi tải một bảng tính?**  
+Sử dụng khối try-catch để quản lý các sự cố truy cập tệp tiềm ẩn hoặc đường dẫn không hợp lệ.
+
+**Tôi có thể sửa đổi nhiều Bảng Pivot trong một bảng tính không?**  
+Vâng, lặp lại thông qua `PivotTables` thu thập và áp dụng những thay đổi khi cần thiết.
+
+**Một số biện pháp tốt nhất khi sử dụng Aspose.Cells với các tệp Excel lớn là gì?**  
+Hãy cân nhắc sử dụng phương pháp phát trực tuyến để giảm mức sử dụng bộ nhớ và cải thiện hiệu suất.
+
+**Có thể thêm Bảng Pivot mới theo chương trình được không?**  
+Chắc chắn rồi! Sử dụng `Worksheet.PivotTables.Add` phương pháp tạo ra cái mới.
+
+**Làm thế nào để áp dụng định dạng có điều kiện cho các ô trong Bảng Pivot?**  
+Sử dụng API mở rộng của Aspose.Cells để tạo kiểu và định dạng nội dung Excel khi cần.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

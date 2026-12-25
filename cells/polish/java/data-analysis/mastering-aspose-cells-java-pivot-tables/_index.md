@@ -170,16 +170,21 @@ Poznałeś już sposób ładowania, odświeżania, sortowania, ukrywania określ
 Gotowy, aby to wypróbować? Wdróż te rozwiązania i przejmij kontrolę nad zarządzaniem danymi w programie Excel!
 
 ## Sekcja FAQ
-1. **Do czego służy Aspose.Cells Java?**
-   - Jest to biblioteka umożliwiająca programowe zarządzanie plikami Excela, idealna do automatyzacji zadań związanych z danymi.
-2. **Jak obsługiwać duże zbiory danych za pomocą Aspose.Cells?**
-   - Zoptymalizuj, usuwając nieużywane dane i konfigurując ustawienia pamięci JVM.
-3. **Czy mogę używać Aspose.Cells w środowiskach innych niż Java?**
-   - Jest dostępny dla platformy .NET i innych, jednak ten samouczek skupia się na Javie.
-4. **Co zrobić, jeśli tabela przestawna nie odświeża się prawidłowo?**
-   - Upewnij się, że dane źródłowe są aktualne i sprawdź ustawienia połączenia z tabelą przestawną.
-5. **W jaki sposób mogę dodatkowo dostosować sortowanie tabeli przestawnej?**
-   - Badać `PivotField` metody ustawiania określonych pól i kolejności sortowania w oparciu o Twoje potrzeby.
+
+**Do czego służy Aspose.Cells Java?**  
+Jest to biblioteka umożliwiająca programowe zarządzanie plikami Excela, idealna do automatyzacji zadań związanych z danymi.
+
+**Jak obsługiwać duże zbiory danych za pomocą Aspose.Cells?**  
+Zoptymalizuj, usuwając nieużywane dane i konfigurując ustawienia pamięci JVM.
+
+**Czy mogę używać Aspose.Cells w środowiskach innych niż Java?**  
+Jest dostępny dla platformy .NET i innych, jednak ten samouczek skupia się na Javie.
+
+**Co zrobić, jeśli tabela przestawna nie odświeża się prawidłowo?**  
+Upewnij się, że dane źródłowe są aktualne i sprawdź ustawienia połączenia z tabelą przestawną.
+
+**W jaki sposób mogę dodatkowo dostosować sortowanie tabeli przestawnej?**  
+Badać `PivotField` metody ustawiania określonych pól i kolejności sortowania w oparciu o Twoje potrzeby.
 
 ## Zasoby
 - **Dokumentacja:** Uzyskaj dostęp do szczegółowych przewodników na stronie [Odniesienie Aspose'a](https://reference.aspose.com/cells/java/).

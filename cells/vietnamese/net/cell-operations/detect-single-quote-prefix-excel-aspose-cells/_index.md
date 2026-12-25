@@ -121,16 +121,21 @@ Bây giờ bạn đã biết cách phát hiện giá trị ô có tiền tố d�
 **Kêu gọi hành động:** Hãy thử triển khai giải pháp này vào dự án tiếp theo của bạn để xử lý các giá trị ô có tiền tố một cách liền mạch!
 
 ## Phần Câu hỏi thường gặp
-1. **Tiền tố dấu nháy đơn là gì?**
-   - Dấu ngoặc kép ở đầu văn bản trong Excel sẽ khiến văn bản đó không được nhận dạng là công thức.
-2. **Aspose.Cells phát hiện những tiền tố này như thế nào?**
-   - Nó sử dụng `QuotePrefix` thuộc tính trong kiểu của ô để xác định các giá trị tiền tố.
-3. **Tôi có thể sử dụng phương pháp này cho dữ liệu số không?**
-   - Mặc dù bạn có thể kiểm tra, dấu ngoặc đơn thường được sử dụng với văn bản để ngăn Excel hiểu đó là công thức.
-4. **Nếu phiên bản Aspose.Cells của tôi đã lỗi thời thì sao?**
-   - Kiểm tra các bản cập nhật thông qua NuGet và đảm bảo khả năng tương thích với thiết lập dự án của bạn.
-5. **Tôi có thể tìm thêm ví dụ ở đâu?**
-   - Thăm nom [Tài liệu Aspose](https://reference.aspose.com/cells/net/) để có hướng dẫn và bài hướng dẫn toàn diện.
+
+**Tiền tố dấu nháy đơn là gì?**  
+Dấu ngoặc kép ở đầu văn bản trong Excel sẽ khiến văn bản đó không được nhận dạng là công thức.
+
+**Aspose.Cells phát hiện những tiền tố này như thế nào?**  
+Nó sử dụng `QuotePrefix` thuộc tính trong kiểu của ô để xác định các giá trị tiền tố.
+
+**Tôi có thể sử dụng phương pháp này cho dữ liệu số không?**  
+Mặc dù bạn có thể kiểm tra, dấu ngoặc đơn thường được sử dụng với văn bản để ngăn Excel hiểu đó là công thức.
+
+**Nếu phiên bản Aspose.Cells của tôi đã lỗi thời thì sao?**  
+Kiểm tra các bản cập nhật thông qua NuGet và đảm bảo khả năng tương thích với thiết lập dự án của bạn.
+
+**Tôi có thể tìm thêm ví dụ ở đâu?**  
+Thăm nom [Tài liệu Aspose](https://reference.aspose.com/cells/net/) để có hướng dẫn và bài hướng dẫn toàn diện.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/cells/net/)

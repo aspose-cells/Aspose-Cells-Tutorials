@@ -147,16 +147,20 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách thao tác hi�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để xử lý các tệp Excel rất lớn bằng Aspose.Cells?**
-   - Sử dụng API phát trực tuyến để xử lý các tập dữ liệu lớn một cách hiệu quả về mặt bộ nhớ.
-2. **Aspose.Cells có thể hoạt động với cả định dạng .xls và .xlsx không?**
-   - Có, nó hỗ trợ nhiều định dạng tệp Excel bao gồm .xls và .xlsx.
-3. **Có mất phí khi sử dụng Aspose.Cells trong sản xuất không?**
-   - Cần phải có giấy phép thương mại để sử dụng cho mục đích sản xuất, nhưng có bản dùng thử miễn phí.
-4. **Tôi có thể thao tác biểu đồ bằng Aspose.Cells không?**
-   - Chắc chắn rồi! Thư viện cung cấp khả năng thao tác biểu đồ toàn diện.
-5. **Tôi phải làm sao nếu gặp lỗi khi chèn hàng?**
-   - Đảm bảo tệp không bị hỏng và bạn có đủ quyền để sửa đổi tệp đó.
+**Làm thế nào để xử lý các tệp Excel rất lớn bằng Aspose.Cells?**  
+Sử dụng API phát trực tuyến để xử lý các tập dữ liệu lớn một cách hiệu quả về mặt bộ nhớ.
+
+**Aspose.Cells có thể hoạt động với cả định dạng .xls và .xlsx không?**  
+Có, nó hỗ trợ nhiều định dạng tệp Excel bao gồm .xls và .xlsx.
+
+**Có mất phí khi sử dụng Aspose.Cells trong sản xuất không?**  
+Cần phải có giấy phép thương mại để sử dụng cho mục đích sản xuất, nhưng có bản dùng thử miễn phí.
+
+**Tôi có thể thao tác biểu đồ bằng Aspose.Cells không?**  
+Chắc chắn rồi! Thư viện cung cấp khả năng thao tác biểu đồ toàn diện.
+
+**Tôi phải làm sao nếu gặp lỗi khi chèn hàng?**  
+Đảm bảo tệp không bị hỏng và bạn có đủ quyền để sửa đổi tệp đó.
 
 ## Tài nguyên
 

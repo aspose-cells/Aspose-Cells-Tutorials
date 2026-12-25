@@ -128,20 +128,20 @@ Sind Sie bereit, Ihr neu erworbenes Wissen in die Praxis umzusetzen? Legen Sie n
 
 ## FAQ-Bereich
 
-1. **Kann ich mehrere Tabellen gleichzeitig konvertieren?**
-   - Ja, iterieren Sie durch die `ListObjects` Sammlung und Anwendung `ConvertToRange()` auf jedem Tisch.
-   
-2. **Hat die Konvertierung einer Tabelle in einen Bereich Auswirkungen auf vorhandene Formeln?**
-   - Formeln bleiben erhalten, da sie basierend auf der neuen Bereichsstruktur neu berechnet werden.
+**Kann ich mehrere Tabellen gleichzeitig konvertieren?**  
+Ja, iterieren Sie durch die `ListObjects` Sammlung und Anwendung `ConvertToRange()` auf jedem Tisch.
 
-3. **Wie verarbeite ich große Excel-Dateien effizient mit Aspose.Cells?**
-   - Nutzen Sie Streaming- und Stapelverarbeitungstechniken, um die Speichernutzung effektiv zu verwalten.
+**Hat die Konvertierung einer Tabelle in einen Bereich Auswirkungen auf vorhandene Formeln?**  
+Formeln bleiben erhalten, da sie basierend auf der neuen Bereichsstruktur neu berechnet werden.
 
-4. **Ist es möglich, einen Bereich mit Aspose.Cells wieder in eine Tabelle umzuwandeln?**
-   - Obwohl dies nicht direkt unterstützt wird, können Sie die Tabellenstruktur mithilfe verfügbarer Methoden programmgesteuert neu erstellen.
+**Wie verarbeite ich große Excel-Dateien effizient mit Aspose.Cells?**  
+Nutzen Sie Streaming- und Stapelverarbeitungstechniken, um die Speichernutzung effektiv zu verwalten.
 
-5. **Welche Probleme treten häufig bei der Konvertierung von Tabellen in Bereiche auf?**
-   - Stellen Sie sicher, dass alle Daten in der Tabelle vor der Konvertierung einheitlich formatiert sind, um unerwartete Ergebnisse zu vermeiden.
+**Ist es möglich, einen Bereich mit Aspose.Cells wieder in eine Tabelle umzuwandeln?**  
+Obwohl dies nicht direkt unterstützt wird, können Sie die Tabellenstruktur mithilfe verfügbarer Methoden programmgesteuert neu erstellen.
+
+**Welche Probleme treten häufig bei der Konvertierung von Tabellen in Bereiche auf?**  
+Stellen Sie sicher, dass alle Daten in der Tabelle vor der Konvertierung einheitlich formatiert sind, um unerwartete Ergebnisse zu vermeiden.
 
 ## Ressourcen
 

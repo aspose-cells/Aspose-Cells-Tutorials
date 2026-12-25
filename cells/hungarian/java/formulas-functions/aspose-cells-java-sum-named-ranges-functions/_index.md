@@ -152,16 +152,21 @@ Az optimális teljesítmény érdekében az Aspose.Cells használatakor:
 Ez az oktatóanyag bemutatta, hogyan használhatók az elnevezett tartományok a SZUM függvényekkel az Aspose.Cells for Java programban. Megtanultad, hogyan állíthatod be a projektedet, hogyan hozhatsz létre munkafüzeteket, hogyan kezelheted a munkalapokat, hogyan adhatsz hozzá elnevezett tartományokat, és hogyan menthetsz hatékonyan fájlokat. További információkért érdemes lehet mélyebben is megismerkedned az Aspose.Cells egyéb funkcióival, például a diagramkészítéssel vagy az adatérvényesítéssel. Kísérletezz különböző képletekkel és konfigurációkkal, hogy lásd, mi működik a legjobban az igényeidnek.
 
 ## GYIK szekció
-1. **Hogyan telepíthetem az Aspose.Cells-t Java-hoz?**
-   - Használj Mavent vagy Gradle-t a beállítási részben leírtak szerint.
-2. **Mik azok az elnevezett tartományok, és miért használjuk őket?**
-   - Az elnevezett tartományok értelmes neveket adnak a cellahivatkozásoknak, növelve az áttekinthetőséget és csökkentve a hibákat.
-3. **Összeadhatom az értékeket kettőnél több munkalapról?**
-   - Igen, módosítsa a `RefersTo` a Name objektum tulajdonságát további munkalap-hivatkozások beillesztéséhez.
-4. **Mi történik, ha a számítás során nem található meg egy elnevezett tartomány?**
-   - Az Aspose.Cells hibát fog dobni; a számítás előtt győződj meg róla, hogy minden név helyesen van definiálva.
-5. **Hogyan kezelhetek nagy adathalmazokat hatékonyan az Aspose.Cells segítségével?**
-   - Használjon optimális adatszerkezeteket és kezelje hatékonyan a memóriát a már nem szükséges objektumok megsemmisítésével.
+
+**Hogyan telepíthetem az Aspose.Cells-t Java-hoz?**  
+Használj Mavent vagy Gradle-t a beállítási részben leírtak szerint.
+
+**Mik azok az elnevezett tartományok, és miért használjuk őket?**  
+Az elnevezett tartományok értelmes neveket adnak a cellahivatkozásoknak, növelve az áttekinthetőséget és csökkentve a hibákat.
+
+**Összeadhatom az értékeket kettőnél több munkalapról?**  
+Igen, módosítsa a `RefersTo` a Name objektum tulajdonságát további munkalap-hivatkozások beillesztéséhez.
+
+**Mi történik, ha a számítás során nem található meg egy elnevezett tartomány?**  
+Az Aspose.Cells hibát fog dobni; a számítás előtt győződj meg róla, hogy minden név helyesen van definiálva.
+
+**Hogyan kezelhetek nagy adathalmazokat hatékonyan az Aspose.Cells segítségével?**  
+Használjon optimális adatszerkezeteket és kezelje hatékonyan a memóriát a már nem szükséges objektumok megsemmisítésével.
 
 ## Erőforrás
 - [Aspose.Cells Java-dokumentációhoz](https://reference.aspose.com/cells/java/)

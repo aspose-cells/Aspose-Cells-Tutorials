@@ -144,16 +144,20 @@ Du har lärt dig hur du effektivt hittar rotelementnamnet i en XML-mapp med hjä
 
 ## FAQ-sektion
 
-1. **Vad är den primära användningen av att hitta namnet på en XML-mappnings rotelement?**
-   - Det hjälper till att identifiera och arbeta med huvudnoden, vilket underlättar dataintegration och manipulationsuppgifter.
-2. **Kan jag extrahera flera XML-mappningar från en enda Excel-fil?**
-   - Ja, du kan iterera över `workbook.Worksheets.XmlMaps` för att få tillgång till alla tillgängliga kartor.
-3. **Är Aspose.Cells för .NET endast kompatibelt med Windows-miljöer?**
-   - Nej, den stöder plattformsoberoende utveckling med .NET Core, vilket gör den även användbar på Linux och macOS.
-4. **Hur hanterar jag stora Excel-filer utan att prestandan försämras?**
-   - Implementera bästa praxis för minneshantering och överväg att bearbeta data i mindre batcher.
-5. **Var kan jag få stöd om jag stöter på problem?**
-   - Asposes [Supportforum](https://forum.aspose.com/c/cells/9) är en utmärkt resurs för felsökning och rådgivning.
+**Vad är den primära användningen av att hitta namnet på en XML-mappnings rotelement?**  
+Det hjälper till att identifiera och arbeta med huvudnoden, vilket underlättar dataintegration och manipulationsuppgifter.
+
+**Kan jag extrahera flera XML-mappningar från en enda Excel-fil?**  
+Ja, du kan iterera över `workbook.Worksheets.XmlMaps` för att få tillgång till alla tillgängliga kartor.
+
+**Är Aspose.Cells för .NET endast kompatibelt med Windows-miljöer?**  
+Nej, den stöder plattformsoberoende utveckling med .NET Core, vilket gör den även användbar på Linux och macOS.
+
+**Hur hanterar jag stora Excel-filer utan att prestandan försämras?**  
+Implementera bästa praxis för minneshantering och överväg att bearbeta data i mindre batcher.
+
+**Var kan jag få stöd om jag stöter på problem?**  
+Asposes [Supportforum](https://forum.aspose.com/c/cells/9) är en utmärkt resurs för felsökning och rådgivning.
 
 ## Resurser
 - **Dokumentation**Utforska detaljerade guider på [Aspose-dokumentation](https://reference.aspose.com/cells/net/)

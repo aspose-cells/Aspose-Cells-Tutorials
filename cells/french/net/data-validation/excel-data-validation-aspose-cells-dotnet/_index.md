@@ -227,8 +227,8 @@ Nous vous encourageons à essayer ces techniques dans vos projets !
 
 ## Section FAQ (H2)
 
-1. **Comment configurer un message de validation personnalisé ?**
-   Utiliser `validation.ErrorMessage` propriété permettant de définir un message d'erreur convivial.
+**Comment configurer un message de validation personnalisé ?**  
+Utiliser `validation.ErrorMessage` propriété permettant de définir un message d'erreur convivial.
 
-2. **Les validations peuvent-elles être appliquées de manière dynamique en fonction des modifications des données ?**
-   Oui, utilisez des gestionnaires d’événements pour la gestion dynamique des modifications de données.
+**Les validations peuvent-elles être appliquées de manière dynamique en fonction des modifications des données ?**  
+Oui, utilisez des gestionnaires d’événements pour la gestion dynamique des modifications de données.

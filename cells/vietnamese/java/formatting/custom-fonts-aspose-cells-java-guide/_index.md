@@ -182,14 +182,14 @@ Chúng tôi khuyến khích bạn thử triển khai các giải pháp này tron
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để tôi có thể xin được giấy phép tạm thời?**
-   - Thăm nom [Trang Giấy phép tạm thời của Aspose](https://purchase.aspose.com/temporary-license/) và làm theo hướng dẫn để yêu cầu dùng thử miễn phí.
+**Làm thế nào để tôi có thể xin được giấy phép tạm thời?**  
+Thăm nom [Trang Giấy phép tạm thời của Aspose](https://purchase.aspose.com/temporary-license/) và làm theo hướng dẫn để yêu cầu dùng thử miễn phí.
 
-2. **Tôi có thể sử dụng phông chữ tùy chỉnh trong tệp Excel mà không cần lưu chúng dưới dạng PDF không?**
-   - Có, phông chữ tùy chỉnh có thể được sử dụng trực tiếp trong bảng tính Excel cho mục đích hiển thị.
+**Tôi có thể sử dụng phông chữ tùy chỉnh trong tệp Excel mà không cần lưu chúng dưới dạng PDF không?**  
+Có, phông chữ tùy chỉnh có thể được sử dụng trực tiếp trong bảng tính Excel cho mục đích hiển thị.
 
-3. **Nếu thư mục phông chữ tùy chỉnh của tôi không chính xác thì sao?**
-   - Đảm bảo đường dẫn chính xác; nếu không, phông chữ mặc định có thể được sử dụng, dẫn đến sự không nhất quán.
+**Nếu thư mục phông chữ tùy chỉnh của tôi không chính xác thì sao?**  
+Đảm bảo đường dẫn chính xác; nếu không, phông chữ mặc định có thể được sử dụng, dẫn đến sự không nhất quán.
 
-4. **Làm thế nào để cập nhật Aspose.Cells trong Maven?**
-   - Thay đổi số phiên bản trong `pom.xml` tập tin lên bản phát hành mới nhất và làm mới các phụ thuộc.
+**Làm thế nào để cập nhật Aspose.Cells trong Maven?**  
+Thay đổi số phiên bản trong `pom.xml` tập tin lên bản phát hành mới nhất và làm mới các phụ thuộc.

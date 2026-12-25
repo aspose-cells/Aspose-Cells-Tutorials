@@ -123,16 +123,20 @@ Megtanultad, hogyan használhatod az Aspose.Cells függvényt Java-ban bizonyos 
 
 ## GYIK szekció
 
-1. **Elrejthetek egyszerre több sort vagy oszlopot?**
-   - Igen, végigmehetsz az indexeken és meghívhatod a `hideRow()` vagy `hideColumn()` mindegyikért.
-2. **Mi történik a rejtett sorokban/oszlopokban lévő adatokkal?**
-   - Az adatok érintetlenek maradnak, de láthatatlanná válnak, amíg fel nem oldják az elrejtést.
-3. **Hogyan jeleníthetek meg egy sort vagy oszlopot?**
-   - Használd a `unHideRow(index)` és `unHideColumn(index)` módszerek.
-4. **Vannak-e korlátozások az Aspose.Cells nagy fájlokkal történő használatára?**
-   - Bár hatékony, a teljesítmény a rendszer erőforrásaitól és a fájlmérettől függően változhat.
-5. **Alkalmazhatom ezt a módszert egy webes alkalmazásban?**
-   - Abszolút! Az Aspose.Cells zökkenőmentesen integrálható Java alapú szerveroldali alkalmazásokba.
+**Elrejthetek egyszerre több sort vagy oszlopot?**  
+Igen, végigmehetsz az indexeken és meghívhatod a `hideRow()` vagy `hideColumn()` mindegyikért.
+
+**Mi történik a rejtett sorokban/oszlopokban lévő adatokkal?**  
+Az adatok érintetlenek maradnak, de láthatatlanná válnak, amíg fel nem oldják az elrejtést.
+
+**Hogyan jeleníthetek meg egy sort vagy oszlopot?**  
+Használd a `unHideRow(index)` és `unHideColumn(index)` módszerek.
+
+**Vannak-e korlátozások az Aspose.Cells nagy fájlokkal történő használatára?**  
+Bár hatékony, a teljesítmény a rendszer erőforrásaitól és a fájlmérettől függően változhat.
+
+**Alkalmazhatom ezt a módszert egy webes alkalmazásban?**  
+Abszolút! Az Aspose.Cells zökkenőmentesen integrálható Java alapú szerveroldali alkalmazásokba.
 
 ## Erőforrás
 - [Aspose.Cells Java-dokumentációhoz](https://reference.aspose.com/cells/java/)

@@ -155,20 +155,20 @@ Seguindo este guia, você aprendeu a importar objetos personalizados com eficiê
 
 ## Seção de perguntas frequentes
 
-1. **Posso importar objetos para células não mescladas?**
-   - Sim, ajuste `ImportTableOptions` para ignorar as verificações de células mescladas.
-   
-2. **Como lidar com grandes conjuntos de dados com o Aspose.Cells?**
-   - Utilize a API de streaming para manipular arquivos grandes do Excel com eficiência.
+**Posso importar objetos para células não mescladas?**  
+Sim, ajuste `ImportTableOptions` para ignorar as verificações de células mescladas.
 
-3. **E se meus tipos de dados não corresponderem às colunas do modelo?**
-   - Certifique-se de que as propriedades do seu objeto personalizado estejam alinhadas com os formatos de dados esperados no Excel.
+**Como lidar com grandes conjuntos de dados com o Aspose.Cells?**  
+Utilize a API de streaming para manipular arquivos grandes do Excel com eficiência.
 
-4. **Existe um limite para o número de objetos que posso importar?**
-   - desempenho pode variar com base nos recursos do sistema; teste primeiro com conjuntos de dados de amostra.
+**E se meus tipos de dados não corresponderem às colunas do modelo?**  
+Certifique-se de que as propriedades do seu objeto personalizado estejam alinhadas com os formatos de dados esperados no Excel.
 
-5. **Como posso solucionar erros durante a importação?**
-   - Verifique a integridade do modelo e garanta a configuração adequada do mesmo. `ImportTableOptions`.
+**Existe um limite para o número de objetos que posso importar?**  
+desempenho pode variar com base nos recursos do sistema; teste primeiro com conjuntos de dados de amostra.
+
+**Como posso solucionar erros durante a importação?**  
+Verifique a integridade do modelo e garanta a configuração adequada do mesmo. `ImportTableOptions`.
 
 ## Recursos
 

@@ -139,16 +139,21 @@ Trong suốt hướng dẫn này, bạn đã học cách tải sổ làm việc 
 Để khám phá thêm Aspose.Cells, hãy cân nhắc tìm hiểu sâu hơn về tài liệu mở rộng của nó hoặc thử nghiệm các tính năng nâng cao hơn như thao tác dữ liệu và biểu đồ. Bước tiếp theo của bạn có thể là tích hợp các kỹ năng này vào một ứng dụng lớn hơn hoặc tối ưu hóa quy trình làm việc hiện có.
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Cells dành cho Java là gì?**
-   - Một thư viện mạnh mẽ để quản lý các tệp Excel theo chương trình trong các ứng dụng Java.
-2. **Làm thế nào để thiết lập Aspose.Cells trong dự án của tôi?**
-   - Sử dụng Maven hoặc Gradle để bao gồm phần phụ thuộc và cấu hình dự án của bạn cho phù hợp.
-3. **Tôi có thể sử dụng Aspose.Cells mà không cần mua giấy phép không?**
-   - Có, bạn có thể bắt đầu bằng giấy phép dùng thử miễn phí có sẵn trên trang web của họ.
-4. **Làm thế nào để kiểm tra xem kích thước giấy của bảng tính có tự động không?**
-   - Sử dụng `isAutomaticPaperSize()` phương pháp từ `PageSetup` lớp của một `Worksheet`.
-5. **Những vấn đề thường gặp khi sử dụng Aspose.Cells cho Java là gì?**
-   - Đường dẫn tệp không chính xác, thiếu sự phụ thuộc và không quản lý tài nguyên đúng cách.
+
+**Aspose.Cells dành cho Java là gì?**  
+Một thư viện mạnh mẽ để quản lý các tệp Excel theo chương trình trong các ứng dụng Java.
+
+**Làm thế nào để thiết lập Aspose.Cells trong dự án của tôi?**  
+Sử dụng Maven hoặc Gradle để bao gồm phần phụ thuộc và cấu hình dự án của bạn cho phù hợp.
+
+**Tôi có thể sử dụng Aspose.Cells mà không cần mua giấy phép không?**  
+Có, bạn có thể bắt đầu bằng giấy phép dùng thử miễn phí có sẵn trên trang web của họ.
+
+**Làm thế nào để kiểm tra xem kích thước giấy của bảng tính có tự động không?**  
+Sử dụng `isAutomaticPaperSize()` phương pháp từ `PageSetup` lớp của một `Worksheet`.
+
+**Những vấn đề thường gặp khi sử dụng Aspose.Cells cho Java là gì?**  
+Đường dẫn tệp không chính xác, thiếu sự phụ thuộc và không quản lý tài nguyên đúng cách.
 
 ## Tài nguyên
 Để biết thêm thông tin, hãy khám phá các nguồn sau:

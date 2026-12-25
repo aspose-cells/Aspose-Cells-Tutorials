@@ -169,16 +169,21 @@ Ya aprendió a validar listas desplegables de Excel con Aspose.Cells para Java, 
 **Llamada a la acción:** ¡Implemente estas soluciones en su próximo proyecto y vea la diferencia que hacen al administrar archivos de Excel de manera eficiente!
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.Cells para Java?**
-   - Una potente biblioteca para manipular archivos de Excel mediante programación, que admite diversas funciones como crear, editar y validar documentos de Excel.
-2. **¿Cómo instalo Aspose.Cells para mi proyecto?**
-   - Utilice Maven o Gradle como se muestra arriba para agregar Aspose.Cells como una dependencia en el archivo de configuración de su proyecto.
-3. **¿Puedo utilizar Aspose.Cells sin comprar una licencia?**
-   - Sí, puedes probarlo con una prueba gratuita, pero algunas funciones pueden estar limitadas hasta que obtengas una licencia temporal o comprada.
-4. **¿Cuáles son los principales beneficios de utilizar validaciones desplegables en archivos de Excel?**
-   - Los menús desplegables ayudan a garantizar una entrada de datos consistente y precisa al restringir las entradas a opciones predefinidas.
-5. **¿Cómo puedo solucionar problemas al validar menús desplegables?**
-   - Verifique que las rutas de archivos, los nombres de las hojas de trabajo y las referencias de celdas sean correctas; consulte la documentación de Aspose.Cells para obtener sugerencias avanzadas para la solución de problemas.
+
+**¿Qué es Aspose.Cells para Java?**  
+Una potente biblioteca para manipular archivos de Excel mediante programación, que admite diversas funciones como crear, editar y validar documentos de Excel.
+
+**¿Cómo instalo Aspose.Cells para mi proyecto?**  
+Utilice Maven o Gradle como se muestra arriba para agregar Aspose.Cells como una dependencia en el archivo de configuración de su proyecto.
+
+**¿Puedo utilizar Aspose.Cells sin comprar una licencia?**  
+Sí, puedes probarlo con una prueba gratuita, pero algunas funciones pueden estar limitadas hasta que obtengas una licencia temporal o comprada.
+
+**¿Cuáles son los principales beneficios de utilizar validaciones desplegables en archivos de Excel?**  
+Los menús desplegables ayudan a garantizar una entrada de datos consistente y precisa al restringir las entradas a opciones predefinidas.
+
+**¿Cómo puedo solucionar problemas al validar menús desplegables?**  
+Verifique que las rutas de archivos, los nombres de las hojas de trabajo y las referencias de celdas sean correctas; consulte la documentación de Aspose.Cells para obtener sugerencias avanzadas para la solución de problemas.
 
 ## Recursos
 - [Documentación de Java de Aspose.Cells](https://reference.aspose.com/cells/java/)

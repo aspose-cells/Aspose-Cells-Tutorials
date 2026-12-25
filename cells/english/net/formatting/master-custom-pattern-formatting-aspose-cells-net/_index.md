@@ -148,20 +148,20 @@ Consider experimenting with other formats, exploring integration options with di
 
 ## FAQ Section (H2)
 
-1. **How do I apply different custom formats?**
-   - Use specific format codes in `st.Custom` as per Excel formatting documentation.
+**How do I apply different custom formats?**  
+Use specific format codes in `st.Custom` as per Excel formatting documentation.
 
-2. **Can I manipulate multiple worksheets at once?**
-   - Yes, iterate over the `Worksheets` collection and apply changes to each sheet individually.
+**Can I manipulate multiple worksheets at once?**  
+Yes, iterate over the `Worksheets` collection and apply changes to each sheet individually.
 
-3. **What if my custom pattern doesn't appear correctly?**
-   - Double-check your code for syntax errors and ensure you're using valid format codes.
+**What if my custom pattern doesn't appear correctly?**  
+Double-check your code for syntax errors and ensure you're using valid format codes.
 
-4. **Is Aspose.Cells compatible with all Excel versions?**
-   - Yes, it supports a wide range of Excel file formats including XLS, XLSX, and more.
+**Is Aspose.Cells compatible with all Excel versions?**  
+Yes, it supports a wide range of Excel file formats including XLS, XLSX, and more.
 
-5. **How do I handle large datasets efficiently?**
-   - Use stream processing techniques and optimize memory usage by releasing unused objects promptly.
+**How do I handle large datasets efficiently?**  
+Use stream processing techniques and optimize memory usage by releasing unused objects promptly.
 
 ## Resources
 - [Aspose.Cells Documentation](https://reference.aspose.com/cells/net/)

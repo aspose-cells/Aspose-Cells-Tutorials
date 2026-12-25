@@ -193,17 +193,17 @@ Anda kini telah menguasai pembuatan, penyalinan, dan penghapusan rentang bernama
 
 ## GYIK szekció (H2)
 
-1. **Mi az Aspose.Cells?**
-   - Pustaka yang memungkinkan pengembang mengelola berkas Excel secara terprogram tanpa perlu menginstal Microsoft Office.
+**Mi az Aspose.Cells?**  
+Pustaka yang memungkinkan pengembang mengelola berkas Excel secara terprogram tanpa perlu menginstal Microsoft Office.
 
-2. **Használhatom az Aspose.Cells-t más programozási nyelvekkel?**
-   - Ya, tersedia untuk .NET, Java, C++, dan lainnya, membuatnya serbaguna di berbagai platform.
+**Használhatom az Aspose.Cells-t más programozási nyelvekkel?**  
+Ya, tersedia untuk .NET, Java, C++, dan lainnya, membuatnya serbaguna di berbagai platform.
 
-3. **Bagaimana cara menangani kumpulan data besar secara efisien?**
-   - Gunakan operasi batch dan kelola penggunaan memori dengan hati-hati untuk menjaga kinerja.
+**Bagaimana cara menangani kumpulan data besar secara efisien?**  
+Gunakan operasi batch dan kelola penggunaan memori dengan hati-hati untuk menjaga kinerja.
 
-4. **Apakah ada dukungan untuk format Excel yang berbeda?**
-   - Ya, Aspose.Cells mendukung berbagai format file Excel termasuk XLSX, XLS, CSV, dll.
+**Apakah ada dukungan untuk format Excel yang berbeda?**  
+Ya, Aspose.Cells mendukung berbagai format file Excel termasuk XLSX, XLS, CSV, dll.
 
-5. **Di mana saya dapat menemukan lebih banyak sumber daya atau bantuan komunitas?**
-   - Látogassa meg a [Aspose.Cells dokumentáció](https://docs.aspose.com/cells/java/) dan bergabung dengan mereka [forum komunitas](https://forum.aspose.com/).
+**Di mana saya dapat menemukan lebih banyak sumber daya atau bantuan komunitas?**  
+Látogassa meg a [Aspose.Cells dokumentáció](https://docs.aspose.com/cells/java/) dan bergabung dengan mereka [forum komunitas](https://forum.aspose.com/).

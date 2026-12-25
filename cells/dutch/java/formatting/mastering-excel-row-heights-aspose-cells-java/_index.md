@@ -135,16 +135,21 @@ In deze tutorial heb je geleerd hoe je rijhoogtes in een Excel-werkblad instelt 
 Experimenteer met andere Aspose.Cells-functies om je spreadsheettaken verder te automatiseren en optimaliseren. Duik dieper in hun documentatie voor meer geavanceerde functionaliteiten!
 
 ## FAQ-sectie
-1. **Hoe stel ik individuele rijhoogten in?**
-   - Gebruik `getCells().setRowHeight(row, height)` methode waarbij `row` is de index en `height` in punten.
-2. **Kan ik de kolombreedtes op een vergelijkbare manier aanpassen?**
-   - Ja, gebruik `setColumnWidth(columnIndex, widthInPoints)` voor kolommen.
-3. **Wat moet ik doen als mijn Aspose.Cells-versie verouderd is?**
-   - Werk uw afhankelijkheden bij naar de nieuwste stabiele versie om toegang te krijgen tot nieuwe functies en bugfixes.
-4. **Hoe ga ik om met uitzonderingen tijdens bestandsbewerkingen?**
-   - Implementeer try-catch-blokken rondom bestandsbewerkingen om fouten op een elegante manier te beheren.
-5. **Waar kan ik meer voorbeelden vinden van het gebruik van Aspose.Cells?**
-   - Ontdek de officiële [Aspose.Cells Java-referentie](https://reference.aspose.com/cells/java/) voor uitgebreide handleidingen en codevoorbeelden.
+
+**Hoe stel ik individuele rijhoogten in?**  
+Gebruik `getCells().setRowHeight(row, height)` methode waarbij `row` is de index en `height` in punten.
+
+**Kan ik de kolombreedtes op een vergelijkbare manier aanpassen?**  
+Ja, gebruik `setColumnWidth(columnIndex, widthInPoints)` voor kolommen.
+
+**Wat moet ik doen als mijn Aspose.Cells-versie verouderd is?**  
+Werk uw afhankelijkheden bij naar de nieuwste stabiele versie om toegang te krijgen tot nieuwe functies en bugfixes.
+
+**Hoe ga ik om met uitzonderingen tijdens bestandsbewerkingen?**  
+Implementeer try-catch-blokken rondom bestandsbewerkingen om fouten op een elegante manier te beheren.
+
+**Waar kan ik meer voorbeelden vinden van het gebruik van Aspose.Cells?**  
+Ontdek de officiële [Aspose.Cells Java-referentie](https://reference.aspose.com/cells/java/) voor uitgebreide handleidingen en codevoorbeelden.
 
 ## Bronnen
 - **Documentatie**: [Aspose.Cells Java-referentie](https://reference.aspose.com/cells/java/)

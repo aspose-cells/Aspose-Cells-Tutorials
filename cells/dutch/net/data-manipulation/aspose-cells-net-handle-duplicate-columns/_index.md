@@ -113,16 +113,22 @@ Aspose.Cells voor .NET kan in verschillende scenario's worden gebruikt:
 In deze tutorial hebben we onderzocht hoe Aspose.Cells voor .NET het maken van werkmappen en gegevensbeheer in Excel-bestanden kan vereenvoudigen en tegelijkertijd efficiënt met dubbele kolommen kan omgaan. Of u nu rapporten automatiseert of integreert met andere systemen, deze tools zijn van onschatbare waarde.
 **Volgende stappen**Experimenteer met de geavanceerdere functies van Aspose.Cells om uw Excel-automatiseringstaken verder te verbeteren. Probeer de hier besproken oplossing te implementeren en ontdek extra functionaliteiten.
 ## FAQ-sectie
-1. **Hoe ga ik om met grote datasets met Aspose.Cells?**
-   - Optimaliseer het geheugengebruik door objecten snel te verwijderen en efficiënte datastructuren te gebruiken.
-2. **Kan ik Aspose.Cells voor .NET gebruiken in cloudomgevingen?**
-   - Ja, het is ontworpen om naadloos te werken op verschillende platforms.
-3. **Wat zijn de beperkingen van een gratis proeflicentie?**
-   - Bij gratis proefversies kunnen er evaluatiewatermerken of gebruiksbeperkingen gelden.
-4. **Hoe ga ik om met fouten tijdens het exporteren van gegevens?**
-   - Implementeer foutbehandelingsmechanismen en bekijk deze `ExportTableOptions` configuraties.
-5. **Is Aspose.Cells compatibel met alle versies van Excel?**
-   - Er wordt ondersteuning geboden voor een breed scala aan Excel-indelingen, maar controleer altijd op de nieuwste compatibiliteitsupdates.
+
+**Hoe ga ik om met grote datasets met Aspose.Cells?**  
+Optimaliseer het geheugengebruik door objecten snel te verwijderen en efficiënte datastructuren te gebruiken.
+
+**Kan ik Aspose.Cells voor .NET gebruiken in cloudomgevingen?**  
+Ja, het is ontworpen om naadloos te werken op verschillende platforms.
+
+**Wat zijn de beperkingen van een gratis proeflicentie?**  
+Bij gratis proefversies kunnen er evaluatiewatermerken of gebruiksbeperkingen gelden.
+
+**Hoe ga ik om met fouten tijdens het exporteren van gegevens?**  
+Implementeer foutbehandelingsmechanismen en bekijk deze `ExportTableOptions` configuraties.
+
+**Is Aspose.Cells compatibel met alle versies van Excel?**  
+Er wordt ondersteuning geboden voor een breed scala aan Excel-indelingen, maar controleer altijd op de nieuwste compatibiliteitsupdates.
+
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/cells/net/)
 - [Download](https://releases.aspose.com/cells/net/)

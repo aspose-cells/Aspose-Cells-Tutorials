@@ -176,20 +176,20 @@ Tout au long de ce guide, vous avez appris à utiliser efficacement Aspose.Cells
 
 ## Section FAQ
 
-1. **Quelle est la différence entre XPS et PDF ?**
-   - Les deux sont des formats de document à mise en page fixe, mais XPS est plus étroitement aligné sur l'architecture d'impression de Windows.
+**Quelle est la différence entre XPS et PDF ?**  
+Les deux sont des formats de document à mise en page fixe, mais XPS est plus étroitement aligné sur l'architecture d'impression de Windows.
 
-2. **Puis-je convertir Excel en d’autres formats d’image à l’aide d’Aspose.Cells ?**
-   - Oui, vous pouvez configurer `ImageOrPrintOptions` pour enregistrer dans différents formats d'image comme PNG ou JPEG.
+**Puis-je convertir Excel en d’autres formats d’image à l’aide d’Aspose.Cells ?**  
+Oui, vous pouvez configurer `ImageOrPrintOptions` pour enregistrer dans différents formats d'image comme PNG ou JPEG.
 
-3. **Comment gérer les licences pour les applications à grande échelle ?**
-   - Pour une utilisation en entreprise, envisagez d'acheter une licence commerciale auprès de [Aspose](https://purchase.aspose.com/buy).
+**Comment gérer les licences pour les applications à grande échelle ?**  
+Pour une utilisation en entreprise, envisagez d'acheter une licence commerciale auprès de [Aspose](https://purchase.aspose.com/buy).
 
-4. **Existe-t-il des limitations lors du rendu de grands classeurs ?**
-   - Le rendu de très grands classeurs peut nécessiter des optimisations pour gérer efficacement l'utilisation de la mémoire.
+**Existe-t-il des limitations lors du rendu de grands classeurs ?**  
+Le rendu de très grands classeurs peut nécessiter des optimisations pour gérer efficacement l'utilisation de la mémoire.
 
-5. **Comment puis-je résoudre les problèmes avec Aspose.Cells ?**
-   - Consultez la documentation complète ou engagez-vous avec le [Forum communautaire Aspose](https://forum.aspose.com/c/cells/9) pour le soutien.
+**Comment puis-je résoudre les problèmes avec Aspose.Cells ?**  
+Consultez la documentation complète ou engagez-vous avec le [Forum communautaire Aspose](https://forum.aspose.com/c/cells/9) pour le soutien.
 
 ## Ressources
 

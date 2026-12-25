@@ -145,20 +145,20 @@ workbook.Save("outputToFrontOrBack.xlsx");
 
 ## 常见问题解答部分（H2）
 
-1. **什么是 Aspose.Cells for .NET？**
-   - 它是一个强大的库，用于使用 C# 以编程方式管理和操作 Excel 文件。
-   
-2. **如何一次更改多个形状的 Z 顺序？**
-   - 遍历您的形状集合并应用 `ToFrontOrBack()` 每个人单独。
+**什么是 Aspose.Cells for .NET？**  
+它是一个强大的库，用于使用 C# 以编程方式管理和操作 Excel 文件。
 
-3. **我可以将 Aspose.Cells for .NET 与其他编程语言一起使用吗？**
-   - 是的，它支持各种平台，包括 Java、Python 等。
+**如何一次更改多个形状的 Z 顺序？**  
+遍历您的形状集合并应用 `ToFrontOrBack()` 每个人单独。
 
-4. **如果保存文件后我的更改没有反映出来怎么办？**
-   - 仔细检查您是否访问和修改了正确的形状。
+**我可以将 Aspose.Cells for .NET 与其他编程语言一起使用吗？**  
+是的，它支持各种平台，包括 Java、Python 等。
 
-5. **如何获得延长测试的临时许可证？**
-   - 访问 [Aspose 的临时许可证页面](https://purchase.aspose.com/temporary-license/) 请求一个。
+**如果保存文件后我的更改没有反映出来怎么办？**  
+仔细检查您是否访问和修改了正确的形状。
+
+**如何获得延长测试的临时许可证？**  
+访问 [Aspose 的临时许可证页面](https://purchase.aspose.com/temporary-license/) 请求一个。
 
 ## 资源
 

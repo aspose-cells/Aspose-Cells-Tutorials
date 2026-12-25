@@ -127,20 +127,21 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách sử dụng h
 Khám phá thêm các tính năng của Aspose.Cells bằng cách tìm hiểu tài liệu mở rộng của nó và thử nghiệm các tùy chọn kiểu dáng phức tạp hơn.
 
 ## Phần Câu hỏi thường gặp (H2)
-1. **Màu chủ đề là gì?**
-   - Màu chủ đề là bảng màu được xác định trước giúp đảm bảo tính nhất quán về mặt hình ảnh giữa các phiên bản khác nhau của tài liệu Excel.
 
-2. **Làm thế nào để áp dụng nhiều kiểu cho một ô?**
-   - Chuỗi các thuộc tính kiểu với nhau trước khi áp dụng chúng bằng cách sử dụng `SetStyle()`.
+**Màu chủ đề là gì?**  
+Màu chủ đề là bảng màu được xác định trước giúp đảm bảo tính nhất quán về mặt hình ảnh giữa các phiên bản khác nhau của tài liệu Excel.
 
-3. **Tôi có thể sử dụng Aspose.Cells với .NET Core không?**
-   - Có, Aspose.Cells tương thích với cả ứng dụng .NET Framework và .NET Core.
+**Làm thế nào để áp dụng nhiều kiểu cho một ô?**  
+Chuỗi các thuộc tính kiểu với nhau trước khi áp dụng chúng bằng cách sử dụng `SetStyle()`.
 
-4. **Nếu tập tin của tôi không lưu đúng cách thì sao?**
-   - Đảm bảo bạn có đúng quyền để ghi tệp vào đĩa và không có lỗi cú pháp trong mã của bạn.
+**Tôi có thể sử dụng Aspose.Cells với .NET Core không?**  
+Có, Aspose.Cells tương thích với cả ứng dụng .NET Framework và .NET Core.
 
-5. **Có thể tự động tạo báo cáo Excel bằng Aspose.Cells không?**
-   - Chắc chắn rồi! Aspose.Cells cung cấp một khuôn khổ mạnh mẽ để tự động hóa nhiều tác vụ khác nhau trong Excel, bao gồm cả việc tạo báo cáo.
+**Nếu tập tin của tôi không lưu đúng cách thì sao?**  
+Đảm bảo bạn có đúng quyền để ghi tệp vào đĩa và không có lỗi cú pháp trong mã của bạn.
+
+**Có thể tự động tạo báo cáo Excel bằng Aspose.Cells không?**  
+Chắc chắn rồi! Aspose.Cells cung cấp một khuôn khổ mạnh mẽ để tự động hóa nhiều tác vụ khác nhau trong Excel, bao gồm cả việc tạo báo cáo.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/cells/net/)

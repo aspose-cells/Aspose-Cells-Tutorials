@@ -127,20 +127,20 @@ Redo att testa det? Börja med att integrera Aspose.Cells i ditt nästa projekt 
 
 ## FAQ-sektion
 
-1. **Vad är det primära användningsfallet för Aspose.Cells?**
-   - Konvertera Excel-filer till olika format, inklusive PDF.
-   
-2. **Kan jag konvertera flera blad i en arbetsbok till separata PDF-filer?**
-   - Ja, genom att iterera igenom varje ark och spara dem individuellt.
+**Vad är det primära användningsfallet för Aspose.Cells?**  
+Konvertera Excel-filer till olika format, inklusive PDF.
 
-3. **Är det möjligt att anpassa PDF-utdata (t.ex. lägga till vattenstämplar)?**
-   - Aspose.Cells erbjuder anpassningsalternativ som att ställa in egenskaper för sidinställningar före konvertering.
+**Kan jag konvertera flera blad i en arbetsbok till separata PDF-filer?**  
+Ja, genom att iterera igenom varje ark och spara dem individuellt.
 
-4. **Hur hanterar Aspose.Cells stora Excel-filer?**
-   - Den hanterar minnesanvändningen effektivt, men prestandan kan optimeras genom att förenkla dina Excel-dokument där det är möjligt.
+**Är det möjligt att anpassa PDF-utdata (t.ex. lägga till vattenstämplar)?**  
+Aspose.Cells erbjuder anpassningsalternativ som att ställa in egenskaper för sidinställningar före konvertering.
 
-5. **Vilka är begränsningarna med att använda en gratis provlicens?**
-   - Testversionen kan ha begränsningar vad gäller filstorlek eller konverteringsfunktioner; överväg att skaffa en tillfällig licens för full funktionalitet under testningen.
+**Hur hanterar Aspose.Cells stora Excel-filer?**  
+Den hanterar minnesanvändningen effektivt, men prestandan kan optimeras genom att förenkla dina Excel-dokument där det är möjligt.
+
+**Vilka är begränsningarna med att använda en gratis provlicens?**  
+Testversionen kan ha begränsningar vad gäller filstorlek eller konverteringsfunktioner; överväg att skaffa en tillfällig licens för full funktionalitet under testningen.
 
 ## Resurser
 

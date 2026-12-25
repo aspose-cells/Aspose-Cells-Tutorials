@@ -140,20 +140,20 @@ Arra biztatunk, hogy alkalmazd a ma tanultakat, és nézd meg, hogyan javíthatj
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells Java-hoz?**
-   - Ez egy olyan könyvtár, amely lehetővé teszi a fejlesztők számára, hogy programozottan kezeljék az Excel fájlokat Java alkalmazásokban.
+**Mi az Aspose.Cells Java-hoz?**  
+Ez egy olyan könyvtár, amely lehetővé teszi a fejlesztők számára, hogy programozottan kezeljék az Excel fájlokat Java alkalmazásokban.
 
-2. **Hogyan állíthatok be egy ingyenes Aspose.Cells próbaverziót?**
-   - Töltsd le innen [Az Aspose ingyenes próbaverziós oldala](https://releases.aspose.com/cells/java/).
+**Hogyan állíthatok be egy ingyenes Aspose.Cells próbaverziót?**  
+Töltsd le innen [Az Aspose ingyenes próbaverziós oldala](https://releases.aspose.com/cells/java/).
 
-3. **Használhatom az Aspose.Cells-t más programozási nyelvekkel?**
-   - Igen, az Aspose hasonló könyvtárakat kínál .NET-hez, C++-hoz és egyebekhez.
+**Használhatom az Aspose.Cells-t más programozási nyelvekkel?**  
+Igen, az Aspose hasonló könyvtárakat kínál .NET-hez, C++-hoz és egyebekhez.
 
-4. **Van-e teljesítménybeli költsége a titkosítás használatának az Excel-fájlokban?**
-   - A titkosítás kissé növeli a fájlméretet és a betöltési időt, de alapvető adatvédelmet biztosít.
+**Van-e teljesítménybeli költsége a titkosítás használatának az Excel-fájlokban?**  
+A titkosítás kissé növeli a fájlméretet és a betöltési időt, de alapvető adatvédelmet biztosít.
 
-5. **Hol találok további példákat az Aspose.Cells használatára?**
-   - Ellenőrizze a [Aspose dokumentáció](https://reference.aspose.com/cells/java/) átfogó útmutatókért és kódmintákért.
+**Hol találok további példákat az Aspose.Cells használatára?**  
+Ellenőrizze a [Aspose dokumentáció](https://reference.aspose.com/cells/java/) átfogó útmutatókért és kódmintákért.
 
 ## Erőforrás
 

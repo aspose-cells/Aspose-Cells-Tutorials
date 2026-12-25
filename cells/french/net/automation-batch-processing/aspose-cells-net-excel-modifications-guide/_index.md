@@ -115,16 +115,21 @@ Dans ce guide, nous avons exploré comment utiliser Aspose.Cells pour .NET pour 
 Prêt à automatiser vos tâches Excel ? Découvrez dès aujourd'hui Aspose.Cells pour .NET et révolutionnez votre gestion des feuilles de calcul !
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Cells pour .NET ?**
-   - Une bibliothèque puissante qui permet aux développeurs de créer, manipuler et convertir des fichiers Excel par programmation.
-2. **Puis-je utiliser Aspose.Cells sans licence ?**
-   - Oui, mais avec des limitations. Envisagez d'acquérir une licence temporaire ou complète pour une utilisation illimitée.
-3. **Est-il possible d'insérer plusieurs colonnes à la fois ?**
-   - Oui, vous pouvez spécifier le nombre de colonnes et leurs positions en utilisant `Cells.InsertColumn`.
-4. **Comment gérer efficacement les fichiers Excel volumineux ?**
-   - Optimisez la gestion des ressources en supprimant les objets une fois terminés et en traitant les données en blocs gérables.
-5. **Quelles sont les fonctionnalités avancées d’Aspose.Cells pour .NET ?**
-   - Au-delà des modifications de base, il prend en charge la création de graphiques, les tableaux croisés dynamiques et la mise en forme conditionnelle, entre autres fonctionnalités.
+
+**Qu'est-ce qu'Aspose.Cells pour .NET ?**  
+Une bibliothèque puissante qui permet aux développeurs de créer, manipuler et convertir des fichiers Excel par programmation.
+
+**Puis-je utiliser Aspose.Cells sans licence ?**  
+Oui, mais avec des limitations. Envisagez d'acquérir une licence temporaire ou complète pour une utilisation illimitée.
+
+**Est-il possible d'insérer plusieurs colonnes à la fois ?**  
+Oui, vous pouvez spécifier le nombre de colonnes et leurs positions en utilisant `Cells.InsertColumn`.
+
+**Comment gérer efficacement les fichiers Excel volumineux ?**  
+Optimisez la gestion des ressources en supprimant les objets une fois terminés et en traitant les données en blocs gérables.
+
+**Quelles sont les fonctionnalités avancées d’Aspose.Cells pour .NET ?**  
+Au-delà des modifications de base, il prend en charge la création de graphiques, les tableaux croisés dynamiques et la mise en forme conditionnelle, entre autres fonctionnalités.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/cells/net/)

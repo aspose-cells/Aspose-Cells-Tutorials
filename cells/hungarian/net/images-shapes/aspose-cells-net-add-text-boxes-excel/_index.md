@@ -161,20 +161,20 @@ Kísérletezz ezen technikák integrálásával a projektjeidbe, vagy fedezd fel
 
 ## GYIK szekció
 
-1. **Hozzáadhatok több szövegdobozt?**
-   - Igen, használom `sheet.TextBoxes.Add()` többször is, különböző pozíciókkal és nevekkel.
-   
-2. **Hogyan tudom megváltoztatni a szövegdoboz tulajdonságait?**
-   - Index vagy név segítségével férhet hozzá a szövegmezőhöz, és módosíthatja a tulajdonságokat, például `.Text`, `.Width`, `.Height`.
-   
-3. **Van-e korlátozás arra vonatkozóan, hogy hány szövegdobozt adhatok hozzá?**
-   - Gyakorlatilag a rendszer erőforrásai és a teljesítménybeli szempontok korlátozzák.
+**Hozzáadhatok több szövegdobozt?**  
+Igen, használom `sheet.TextBoxes.Add()` többször is, különböző pozíciókkal és nevekkel.
 
-4. **Mi van, ha a névvel ellátott szövegdobozom nem található?**
-   - Mielőtt megpróbálná elérni a nevet, győződjön meg arról, hogy helyesen van-e leírva, és hogy be van-e állítva.
+**Hogyan tudom megváltoztatni a szövegdoboz tulajdonságait?**  
+Index vagy név segítségével férhet hozzá a szövegmezőhöz, és módosíthatja a tulajdonságokat, például `.Text`, `.Width`, `.Height`.
 
-5. **Használhatom ezt egy webes alkalmazásban?**
-   - Igen, az Aspose.Cells for .NET integrálható szerveroldali alkalmazásokba dinamikus Excel-fájlok generálásához.
+**Van-e korlátozás arra vonatkozóan, hogy hány szövegdobozt adhatok hozzá?**  
+Gyakorlatilag a rendszer erőforrásai és a teljesítménybeli szempontok korlátozzák.
+
+**Mi van, ha a névvel ellátott szövegdobozom nem található?**  
+Mielőtt megpróbálná elérni a nevet, győződjön meg arról, hogy helyesen van-e leírva, és hogy be van-e állítva.
+
+**Használhatom ezt egy webes alkalmazásban?**  
+Igen, az Aspose.Cells for .NET integrálható szerveroldali alkalmazásokba dinamikus Excel-fájlok generálásához.
 
 ## Erőforrás
 

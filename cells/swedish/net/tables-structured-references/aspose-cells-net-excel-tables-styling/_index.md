@@ -176,16 +176,21 @@ I den här handledningen har du lärt dig hur du skapar och formaterar Excel-tab
 Redo att testa det? Börja implementera dessa lösningar i dina projekt idag!
 
 ## FAQ-sektion
-1. **Vad är Aspose.Cells för .NET?**
-   - Ett bibliotek för att hantera Excel-filer programmatiskt.
-2. **Hur installerar jag Aspose.Cells?**
-   - Använd NuGet eller pakethanterarkonsolen som beskrivits tidigare.
-3. **Kan jag använda Aspose.Cells i en webbapplikation?**
-   - Ja, den stöder integration i olika .NET-baserade applikationer.
-4. **Kostar det något att använda Aspose.Cells?**
-   - En gratis provperiod är tillgänglig; köp krävs för full funktionalitet.
-5. **Hur ansöker jag om en licens?**
-   - Följ stegen i avsnittet "Licensförvärv" ovan.
+
+**Vad är Aspose.Cells för .NET?**  
+Ett bibliotek för att hantera Excel-filer programmatiskt.
+
+**Hur installerar jag Aspose.Cells?**  
+Använd NuGet eller pakethanterarkonsolen som beskrivits tidigare.
+
+**Kan jag använda Aspose.Cells i en webbapplikation?**  
+Ja, den stöder integration i olika .NET-baserade applikationer.
+
+**Kostar det något att använda Aspose.Cells?**  
+En gratis provperiod är tillgänglig; köp krävs för full funktionalitet.
+
+**Hur ansöker jag om en licens?**  
+Följ stegen i avsnittet "Licensförvärv" ovan.
 
 ## Resurser
 - [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/)

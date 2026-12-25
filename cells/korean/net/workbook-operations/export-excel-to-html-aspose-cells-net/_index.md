@@ -133,16 +133,21 @@ Console.WriteLine("HtmlExportFrameScripts executed successfully.");
 ## FAQ 섹션
 
 ### 자주 묻는 질문
-1. **Aspose.Cells에 대한 임시 라이선스를 어떻게 얻을 수 있나요?**
-   - 방문하세요 [임시 면허 페이지](https://purchase.aspose.com/temporary-license/) Aspose 웹사이트에서.
-2. **여러 개의 Excel 파일을 한 번에 내보낼 수 있나요?**
-   - 네, 파일 컬렉션을 반복하고 각 통합 문서에 동일한 논리를 적용합니다.
-3. **출력 HTML이 예상과 다르다면 어떻게 해야 하나요?**
-   - 확인해주세요 `ExportFrameScriptsAndProperties` false로 설정되어 디렉토리 경로에 오류가 있는지 확인합니다.
-4. **.NET에서 Aspose.Cells를 사용하는 데 제한 사항이 있나요?**
-   - 강력하지만, 특정 기능의 제한 사항에 대해서는 라이브러리 설명서를 꼭 검토하세요.
-5. **이 솔루션을 더 큰 규모의 애플리케이션에 어떻게 통합할 수 있나요?**
-   - 서비스 클래스 내에 논리를 캡슐화하고 종속성 주입을 통해 통합하는 것을 고려하세요.
+
+**Aspose.Cells에 대한 임시 라이선스를 어떻게 얻을 수 있나요?**  
+방문하세요 [임시 면허 페이지](https://purchase.aspose.com/temporary-license/) Aspose 웹사이트에서.
+
+**여러 개의 Excel 파일을 한 번에 내보낼 수 있나요?**  
+네, 파일 컬렉션을 반복하고 각 통합 문서에 동일한 논리를 적용합니다.
+
+**출력 HTML이 예상과 다르다면 어떻게 해야 하나요?**  
+확인해주세요 `ExportFrameScriptsAndProperties` false로 설정되어 디렉토리 경로에 오류가 있는지 확인합니다.
+
+**.NET에서 Aspose.Cells를 사용하는 데 제한 사항이 있나요?**  
+강력하지만, 특정 기능의 제한 사항에 대해서는 라이브러리 설명서를 꼭 검토하세요.
+
+**이 솔루션을 더 큰 규모의 애플리케이션에 어떻게 통합할 수 있나요?**  
+서비스 클래스 내에 논리를 캡슐화하고 종속성 주입을 통해 통합하는 것을 고려하세요.
 
 ## 자원
 - [Aspose.Cells 문서](https://reference.aspose.com/cells/net/)

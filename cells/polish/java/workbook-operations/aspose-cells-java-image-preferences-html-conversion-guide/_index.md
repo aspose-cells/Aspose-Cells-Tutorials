@@ -134,17 +134,22 @@ Postępując zgodnie z tym przewodnikiem, nauczyłeś się, jak ustawić prefere
 Jeśli chcesz dowiedzieć się więcej, rozważ zapoznanie się z innymi opcjami konwersji udostępnianymi przez Aspose.Cells lub zapoznaj się z jego możliwościami w przypadku plików PDF i arkuszy kalkulacyjnych.
 
 ## Sekcja FAQ
-1. **Jakie są najczęstsze problemy przy konwersji pliku Excel do HTML?**
-   - Sprawdź, czy wszystkie ścieżki plików są poprawne.
-   - Sprawdź, czy kodowanie Base64 jest włączone dla obrazów.
-2. **Czy mogę stosować tę metodę w przypadku dużych zbiorów danych?**
-   - Tak, ale należy rozważyć optymalizację wykorzystania pamięci i czasu przetwarzania.
-3. **Jak osadzić wykresy jako obrazy w wynikach HTML?**
-   - Używać `setExportImagesAsBase64(true)` aby mieć pewność, że wykresy są osadzone prawidłowo.
-4. **Co zrobić, jeśli przekonwertowany kod HTML nie wyświetla się prawidłowo w przeglądarce?**
-   - Sprawdź, czy ustawienia HtmlSaveOptions są zgodne z wymaganiami Twojej przeglądarki.
-5. **Czy istnieje sposób na dostosowanie wyglądu obrazów w wyjściowym kodzie HTML?**
-   - Dostosuj za pomocą CSS wygenerowany plik HTML, aby dostosować styl i układ.
+
+**Jakie są najczęstsze problemy przy konwersji pliku Excel do HTML?**  
+Sprawdź, czy wszystkie ścieżki plików są poprawne.
+- Sprawdź, czy kodowanie Base64 jest włączone dla obrazów.
+
+**Czy mogę stosować tę metodę w przypadku dużych zbiorów danych?**  
+Tak, ale należy rozważyć optymalizację wykorzystania pamięci i czasu przetwarzania.
+
+**Jak osadzić wykresy jako obrazy w wynikach HTML?**  
+Używać `setExportImagesAsBase64(true)` aby mieć pewność, że wykresy są osadzone prawidłowo.
+
+**Co zrobić, jeśli przekonwertowany kod HTML nie wyświetla się prawidłowo w przeglądarce?**  
+Sprawdź, czy ustawienia HtmlSaveOptions są zgodne z wymaganiami Twojej przeglądarki.
+
+**Czy istnieje sposób na dostosowanie wyglądu obrazów w wyjściowym kodzie HTML?**  
+Dostosuj za pomocą CSS wygenerowany plik HTML, aby dostosować styl i układ.
 
 ## Zasoby
 - **Dokumentacja**: [Aspose.Cells Dokumentacja Java](https://reference.aspose.com/cells/java/)

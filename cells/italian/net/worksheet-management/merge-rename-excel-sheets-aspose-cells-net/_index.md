@@ -150,16 +150,20 @@ Pronti a iniziare? Implementate questa soluzione nel vostro prossimo progetto e 
 
 ## Sezione FAQ
 
-1. **A cosa serve Aspose.Cells per .NET?**
-   - Si tratta di una potente libreria utilizzata per creare, modificare e convertire file Excel a livello di programmazione.
-2. **Come posso unire in modo efficiente un gran numero di file Excel?**
-   - Utilizzare tecniche di elaborazione batch per gestire più file contemporaneamente senza sovraccaricare le risorse di sistema.
-3. **Cosa succede se il file unito supera i limiti dei fogli di Excel?**
-   - Quando si esegue l'unione, tenere presente i limiti di 1.048.576 righe e 16.384 colonne per foglio di lavoro.
-4. **Posso usare Aspose.Cells per .NET su qualsiasi piattaforma?**
-   - Sì, è compatibile con Windows, Linux e macOS, a patto che si disponga di una versione supportata del framework .NET.
-5. **C'è supporto disponibile se riscontro problemi?**
-   - Visita [Forum di supporto di Aspose](https://forum.aspose.com/c/cells/9) per ricevere aiuto dalla community e dal team di supporto di Aspose.
+**A cosa serve Aspose.Cells per .NET?**  
+Si tratta di una potente libreria utilizzata per creare, modificare e convertire file Excel a livello di programmazione.
+
+**Come posso unire in modo efficiente un gran numero di file Excel?**  
+Utilizzare tecniche di elaborazione batch per gestire più file contemporaneamente senza sovraccaricare le risorse di sistema.
+
+**Cosa succede se il file unito supera i limiti dei fogli di Excel?**  
+Quando si esegue l'unione, tenere presente i limiti di 1.048.576 righe e 16.384 colonne per foglio di lavoro.
+
+**Posso usare Aspose.Cells per .NET su qualsiasi piattaforma?**  
+Sì, è compatibile con Windows, Linux e macOS, a patto che si disponga di una versione supportata del framework .NET.
+
+**C'è supporto disponibile se riscontro problemi?**  
+Visita [Forum di supporto di Aspose](https://forum.aspose.com/c/cells/9) per ricevere aiuto dalla community e dal team di supporto di Aspose.
 
 ## Risorse
 

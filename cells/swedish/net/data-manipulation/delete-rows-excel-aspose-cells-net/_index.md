@@ -111,16 +111,21 @@ I den här handledningen har du lärt dig hur du använder Aspose.Cells för .NE
 - Utforska integrationen av Aspose.Cells med andra .NET-applikationer för förbättrad funktionalitet.
 
 ## FAQ-sektion
-1. **Hur installerar jag Aspose.Cells på mitt system?**
-   - Använd NuGet-pakethanteraren med kommandot `dotnet add package Aspose.Cells`.
-2. **Kan jag använda Aspose.Cells utan licens?**
-   - Ja, men med begränsade funktioner tillgängliga i testläge.
-3. **Vilket är det bästa sättet att hantera stora Excel-filer?**
-   - Använd batchåtgärder och optimera minnesanvändningen genom att kassera objekt på rätt sätt.
-4. **Hur tar jag bort rader baserat på specifika villkor?**
-   - Implementera logik innan du anropar `DeleteRows` för att välja vilka rader som uppfyller dina kriterier.
-5. **Är Aspose.Cells kompatibelt med alla versioner av .NET?**
-   - Ja, det stöder ett brett utbud av .NET-ramverk, inklusive Core och Framework.
+
+**Hur installerar jag Aspose.Cells på mitt system?**  
+Använd NuGet-pakethanteraren med kommandot `dotnet add package Aspose.Cells`.
+
+**Kan jag använda Aspose.Cells utan licens?**  
+Ja, men med begränsade funktioner tillgängliga i testläge.
+
+**Vilket är det bästa sättet att hantera stora Excel-filer?**  
+Använd batchåtgärder och optimera minnesanvändningen genom att kassera objekt på rätt sätt.
+
+**Hur tar jag bort rader baserat på specifika villkor?**  
+Implementera logik innan du anropar `DeleteRows` för att välja vilka rader som uppfyller dina kriterier.
+
+**Är Aspose.Cells kompatibelt med alla versioner av .NET?**  
+Ja, det stöder ett brett utbud av .NET-ramverk, inklusive Core och Framework.
 
 ## Resurser
 För vidare läsning och utforskning:

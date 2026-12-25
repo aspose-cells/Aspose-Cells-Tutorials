@@ -124,16 +124,21 @@ Hướng dẫn này đã hướng dẫn bạn cách tải sổ làm việc Excel
 Khám phá thêm các chức năng do Aspose.Cells cung cấp, chẳng hạn như thao tác biểu đồ hoặc khả năng phân tích dữ liệu nâng cao.
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi phải xử lý lỗi như thế nào khi tải tệp Excel?**
-   - Sử dụng các khối try-catch để quản lý các ngoại lệ như `FileLoadException`.
-2. **Tôi có thể sửa đổi các đối tượng khác ngoài hộp văn bản không?**
-   - Có, Aspose.Cells hỗ trợ nhiều thao tác cho hình dạng, biểu đồ, v.v.
-3. **Có thể làm việc với các tệp Excel được bảo vệ không?**
-   - Có, bạn có thể mở khóa các trang tính hoặc bảng tính được bảo vệ bằng phương pháp Aspose.Cells.
-4. **Tôi phải làm gì nếu ứng dụng của tôi hết bộ nhớ?**
-   - Tối ưu hóa mã của bạn bằng cách sắp xếp các đối tượng hợp lý và quản lý tài nguyên hiệu quả.
-5. **Làm thế nào để tích hợp Aspose.Cells với các hệ thống khác?**
-   - Sử dụng API mở rộng của Aspose để kết nối dữ liệu Excel với cơ sở dữ liệu, dịch vụ web hoặc các ứng dụng khác.
+
+**Tôi phải xử lý lỗi như thế nào khi tải tệp Excel?**  
+Sử dụng các khối try-catch để quản lý các ngoại lệ như `FileLoadException`.
+
+**Tôi có thể sửa đổi các đối tượng khác ngoài hộp văn bản không?**  
+Có, Aspose.Cells hỗ trợ nhiều thao tác cho hình dạng, biểu đồ, v.v.
+
+**Có thể làm việc với các tệp Excel được bảo vệ không?**  
+Có, bạn có thể mở khóa các trang tính hoặc bảng tính được bảo vệ bằng phương pháp Aspose.Cells.
+
+**Tôi phải làm gì nếu ứng dụng của tôi hết bộ nhớ?**  
+Tối ưu hóa mã của bạn bằng cách sắp xếp các đối tượng hợp lý và quản lý tài nguyên hiệu quả.
+
+**Làm thế nào để tích hợp Aspose.Cells với các hệ thống khác?**  
+Sử dụng API mở rộng của Aspose để kết nối dữ liệu Excel với cơ sở dữ liệu, dịch vụ web hoặc các ứng dụng khác.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells cho .NET](https://reference.aspose.com/cells/net/)

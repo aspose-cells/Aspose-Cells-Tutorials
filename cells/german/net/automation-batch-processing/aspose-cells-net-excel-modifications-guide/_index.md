@@ -115,16 +115,21 @@ In diesem Handbuch haben wir untersucht, wie Sie mit Aspose.Cells für .NET Exce
 Sind Sie bereit, Ihre Excel-Aufgaben zu automatisieren? Tauchen Sie noch heute in die Welt von Aspose.Cells für .NET ein und revolutionieren Sie Ihren Umgang mit Tabellenkalkulationen!
 
 ## FAQ-Bereich
-1. **Was ist Aspose.Cells für .NET?**
-   - Eine leistungsstarke Bibliothek, die es Entwicklern ermöglicht, Excel-Dateien programmgesteuert zu erstellen, zu bearbeiten und zu konvertieren.
-2. **Kann ich Aspose.Cells ohne Lizenz verwenden?**
-   - Ja, allerdings mit Einschränkungen. Erwägen Sie den Erwerb einer temporären oder Volllizenz für die uneingeschränkte Nutzung.
-3. **Ist es möglich, mehrere Spalten gleichzeitig einzufügen?**
-   - Ja, Sie können die Anzahl der Spalten und ihre Positionen festlegen mit `Cells.InsertColumn`.
-4. **Wie gehe ich effizient mit großen Excel-Dateien um?**
-   - Optimieren Sie die Ressourcenverwaltung, indem Sie Objekte nach Abschluss entsorgen und Daten in überschaubaren Blöcken verarbeiten.
-5. **Was sind einige erweiterte Funktionen von Aspose.Cells für .NET?**
-   - Über grundlegende Änderungen hinaus unterstützt es unter anderem die Erstellung von Diagrammen, Pivot-Tabellen und bedingter Formatierung.
+
+**Was ist Aspose.Cells für .NET?**  
+Eine leistungsstarke Bibliothek, die es Entwicklern ermöglicht, Excel-Dateien programmgesteuert zu erstellen, zu bearbeiten und zu konvertieren.
+
+**Kann ich Aspose.Cells ohne Lizenz verwenden?**  
+Ja, allerdings mit Einschränkungen. Erwägen Sie den Erwerb einer temporären oder Volllizenz für die uneingeschränkte Nutzung.
+
+**Ist es möglich, mehrere Spalten gleichzeitig einzufügen?**  
+Ja, Sie können die Anzahl der Spalten und ihre Positionen festlegen mit `Cells.InsertColumn`.
+
+**Wie gehe ich effizient mit großen Excel-Dateien um?**  
+Optimieren Sie die Ressourcenverwaltung, indem Sie Objekte nach Abschluss entsorgen und Daten in überschaubaren Blöcken verarbeiten.
+
+**Was sind einige erweiterte Funktionen von Aspose.Cells für .NET?**  
+Über grundlegende Änderungen hinaus unterstützt es unter anderem die Erstellung von Diagrammen, Pivot-Tabellen und bedingter Formatierung.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/cells/net/)

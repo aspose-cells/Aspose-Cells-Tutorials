@@ -146,16 +146,20 @@ Ebben az oktatóanyagban megtanultad, hogyan használhatod az Aspose.Cells for J
 
 ## GYIK szekció
 
-1. **Hogyan konfigurálhatom a reguláris kifejezések beállításait a kis- és nagybetűk megkülönböztetéséhez?**
-   - Használat `replace.setCaseSensitive(true);` a kis- és nagybetűérzékeny cserék engedélyezéséhez.
-2. **Lecserélhetek szöveget több munkalapon egy munkafüzetben?**
-   - Igen, a megadott kódrészlet a teljes munkafüzet összes hozzáférhető cellájában lecseréli a szöveget.
-3. **Mi van, ha a reguláris kifejezésmintám nem a várt módon működik?**
-   - Ellenőrizd a minta szintaxisát, és győződj meg róla, hogy helyesen van escape-elve a Java regex motorjában.
-4. **Hol találok további forrásokat az Aspose.Cells-szel kapcsolatban?**
-   - Látogatás [Aspose dokumentáció](https://reference.aspose.com/cells/java/) átfogó útmutatókért és példákért.
-5. **Van mód a megvalósításom tesztelésére licenc vásárlása nélkül?**
-   - Igen, kezdje az ingyenes próbaverzióval, amely elérhető a következő címen: [Ingyenes próbaverzió](https://releases.aspose.com/cells/java/).
+**Hogyan konfigurálhatom a reguláris kifejezések beállításait a kis- és nagybetűk megkülönböztetéséhez?**  
+Használat `replace.setCaseSensitive(true);` a kis- és nagybetűérzékeny cserék engedélyezéséhez.
+
+**Lecserélhetek szöveget több munkalapon egy munkafüzetben?**  
+Igen, a megadott kódrészlet a teljes munkafüzet összes hozzáférhető cellájában lecseréli a szöveget.
+
+**Mi van, ha a reguláris kifejezésmintám nem a várt módon működik?**  
+Ellenőrizd a minta szintaxisát, és győződj meg róla, hogy helyesen van escape-elve a Java regex motorjában.
+
+**Hol találok további forrásokat az Aspose.Cells-szel kapcsolatban?**  
+Látogatás [Aspose dokumentáció](https://reference.aspose.com/cells/java/) átfogó útmutatókért és példákért.
+
+**Van mód a megvalósításom tesztelésére licenc vásárlása nélkül?**  
+Igen, kezdje az ingyenes próbaverzióval, amely elérhető a következő címen: [Ingyenes próbaverzió](https://releases.aspose.com/cells/java/).
 
 ## Erőforrás
 - Dokumentáció: [Aspose.Cells Java dokumentáció](https://reference.aspose.com/cells/java/)

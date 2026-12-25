@@ -129,16 +129,21 @@ Bu kılavuzu izleyerek, Java'da Aspose.Cells kullanarak Excel çalışma kitapla
 **Sonraki Adımlar:** Uygulamalarınızı daha da geliştirmek için Aspose.Cells'in farklı özelliklerini deneyin.
 
 ## SSS Bölümü (H2)
-1. **Çalışma kitabı kaydetme hatalarını nasıl giderebilirim?**
-   - Çıktı dizininin mevcut olduğundan ve yazma izinlerine sahip olduğundan emin olun.
-2. **Adlandırılmış aralıkları birden fazla sayfada kullanabilir miyim?**
-   - Evet, sayfa adlarını kullanarak aralığı tanımlayın `setRefersTo` yöntem.
-3. **Aspose.Cells ile büyük Excel dosyalarını yönetmenin en iyi yolu nedir?**
-   - Bellek kullanımını en aza indirmek için akış API'lerini kullanın veya verileri parçalar halinde işleyin.
-4. **Oluşturabileceğim adlandırılmış aralık sayısında bir sınırlama var mı?**
-   - Kesin bir sınır olmamakla birlikte, performans nedenleriyle bunların etkin bir şekilde yönetilmesi önerilir.
-5. **Mevcut bir çalışma kitabını Aspose.Cells ile nasıl güncellerim?**
-   - Çalışma kitabını bir `Workbook` Kaydetmeden önce nesneyi seçin ve değişiklikleri uygulayın.
+
+**Çalışma kitabı kaydetme hatalarını nasıl giderebilirim?**  
+Çıktı dizininin mevcut olduğundan ve yazma izinlerine sahip olduğundan emin olun.
+
+**Adlandırılmış aralıkları birden fazla sayfada kullanabilir miyim?**  
+Evet, sayfa adlarını kullanarak aralığı tanımlayın `setRefersTo` yöntem.
+
+**Aspose.Cells ile büyük Excel dosyalarını yönetmenin en iyi yolu nedir?**  
+Bellek kullanımını en aza indirmek için akış API'lerini kullanın veya verileri parçalar halinde işleyin.
+
+**Oluşturabileceğim adlandırılmış aralık sayısında bir sınırlama var mı?**  
+Kesin bir sınır olmamakla birlikte, performans nedenleriyle bunların etkin bir şekilde yönetilmesi önerilir.
+
+**Mevcut bir çalışma kitabını Aspose.Cells ile nasıl güncellerim?**  
+Çalışma kitabını bir `Workbook` Kaydetmeden önce nesneyi seçin ve değişiklikleri uygulayın.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/java/)

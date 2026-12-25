@@ -118,16 +118,21 @@ Artık Aspose.Cells for Java kullanarak bir Excel çalışma kitabındaki tek bi
 Sonraki adımlar Aspose.Cells'in daha gelişmiş özelliklerini keşfetmeyi veya bu işlevselliği daha büyük uygulamalara entegre etmeyi içerebilir. Aspose.Cells ile programatik Excel işleme gücünden tam olarak yararlanmak için farklı kullanım durumlarını denemeyi düşünün.
 
 ## SSS Bölümü
-1. **Birden fazla sütunu aynı anda kopyalayabilir miyim?**
-   - Evet, bir dizi kaynak endeksi arasında geçiş yapabilir ve uygulayabilirsiniz `copyColumn` her yinelemede.
-2. **Çalışma sayfamın adı farklıysa ne olur?**
-   - Yer değiştirmek `"Columns"` erişirken belirli sayfa adınızla `Cells` koleksiyon.
-3. **Büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**
-   - Verileri parçalar halinde işleyerek ve yeterli JVM yığın alanı sağlayarak bellek kullanımını optimize edin.
-4. **Aspose.Cells Java, Excel'in yeni sürümleriyle uyumlu mu?**
-   - Evet, en son sürümler de dahil olmak üzere geniş bir Excel dosya biçimi yelpazesini destekler.
-5. **Aspose.Cells için nasıl destek alabilirim?**
-   - Ziyaret edin [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9) Topluluk ve destek ekibinden yardım için.
+
+**Birden fazla sütunu aynı anda kopyalayabilir miyim?**  
+Evet, bir dizi kaynak endeksi arasında geçiş yapabilir ve uygulayabilirsiniz `copyColumn` her yinelemede.
+
+**Çalışma sayfamın adı farklıysa ne olur?**  
+Yer değiştirmek `"Columns"` erişirken belirli sayfa adınızla `Cells` koleksiyon.
+
+**Büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**  
+Verileri parçalar halinde işleyerek ve yeterli JVM yığın alanı sağlayarak bellek kullanımını optimize edin.
+
+**Aspose.Cells Java, Excel'in yeni sürümleriyle uyumlu mu?**  
+Evet, en son sürümler de dahil olmak üzere geniş bir Excel dosya biçimi yelpazesini destekler.
+
+**Aspose.Cells için nasıl destek alabilirim?**  
+Ziyaret edin [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9) Topluluk ve destek ekibinden yardım için.
 
 ## Kaynaklar
 - Belgeler: [Aspose.Cells Java Referansı](https://reference.aspose.com/cells/java/)

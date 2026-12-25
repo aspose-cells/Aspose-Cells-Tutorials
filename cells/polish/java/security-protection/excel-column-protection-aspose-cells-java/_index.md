@@ -196,20 +196,20 @@ Dzięki opanowaniu Aspose.Cells for Java nauczyłeś się, jak skutecznie odblok
 
 ## Sekcja FAQ
 
-1. **Jaka jest maksymalna liczba kolumn, które mogę odblokować?**
-   - Można odblokować do 256 kolumn, używając pętli od 0 do 255.
+**Jaka jest maksymalna liczba kolumn, które mogę odblokować?**  
+Można odblokować do 256 kolumn, używając pętli od 0 do 255.
 
-2. **Jak zastosować style do wielu arkuszy kalkulacyjnych jednocześnie?**
-   - Przejrzyj każdy arkusz w skoroszycie i zastosuj indywidualnie żądane style.
+**Jak zastosować style do wielu arkuszy kalkulacyjnych jednocześnie?**  
+Przejrzyj każdy arkusz w skoroszycie i zastosuj indywidualnie żądane style.
 
-3. **Czy Aspose.Cells może chronić jednocześnie wiersze i kolumny?**
-   - Tak, można ustawić ochronę w obu wymiarach, stosując odpowiednie metody dla wierszy i kolumn.
+**Czy Aspose.Cells może chronić jednocześnie wiersze i kolumny?**  
+Tak, można ustawić ochronę w obu wymiarach, stosując odpowiednie metody dla wierszy i kolumn.
 
-4. **Jakie są najczęstsze pułapki przy ochronie arkuszy kalkulacyjnych?**
-   - Jeśli chcesz jeszcze bardziej ograniczyć dostęp, upewnij się, że ochrona hasłem nie jest wyłączona.
+**Jakie są najczęstsze pułapki przy ochronie arkuszy kalkulacyjnych?**  
+Jeśli chcesz jeszcze bardziej ograniczyć dostęp, upewnij się, że ochrona hasłem nie jest wyłączona.
 
-5. **W jaki sposób Aspose.Cells obsługuje duże pliki Excela w aplikacjach Java?**
-   - Efektywnie zarządza pamięcią, ale warto rozważyć optymalizację kodu w celu skrócenia czasu przetwarzania bardzo dużych zbiorów danych.
+**W jaki sposób Aspose.Cells obsługuje duże pliki Excela w aplikacjach Java?**  
+Efektywnie zarządza pamięcią, ale warto rozważyć optymalizację kodu w celu skrócenia czasu przetwarzania bardzo dużych zbiorów danych.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/java/)

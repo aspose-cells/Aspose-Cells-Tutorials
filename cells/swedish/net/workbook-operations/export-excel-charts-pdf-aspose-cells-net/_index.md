@@ -126,16 +126,20 @@ Utforska ytterligare funktioner i Aspose.Cells, som att skapa nya diagram eller 
 
 ## FAQ-sektion
 
-1. **Hur får jag en tillfällig licens för Aspose.Cells?**
-   - Besök [sida för tillfällig licens](https://purchase.aspose.com/temporary-license/) att ansöka.
-2. **Kan jag exportera flera diagram samtidigt?**
-   - Ja, iterera igenom `Charts` samlingen i ditt kalkylblad och exportera var och en.
-3. **Vilka filformat kan Aspose.Cells exportera till förutom PDF?**
-   - Den stöder olika format inklusive XPS, HTML, CSV och mer.
-4. **Hur hanterar jag stora Excel-filer utan prestandaproblem?**
-   - Optimera resursanvändningen genom att bearbeta data i bitar och använda effektiva minneshanteringstekniker.
-5. **Finns det något sätt att anpassa PDF-utdata?**
-   - Aspose.Cells tillåter anpassning av PDF-inställningarna genom ytterligare konfigurationsalternativ som finns i deras dokumentation.
+**Hur får jag en tillfällig licens för Aspose.Cells?**  
+Besök [sida för tillfällig licens](https://purchase.aspose.com/temporary-license/) att ansöka.
+
+**Kan jag exportera flera diagram samtidigt?**  
+Ja, iterera igenom `Charts` samlingen i ditt kalkylblad och exportera var och en.
+
+**Vilka filformat kan Aspose.Cells exportera till förutom PDF?**  
+Den stöder olika format inklusive XPS, HTML, CSV och mer.
+
+**Hur hanterar jag stora Excel-filer utan prestandaproblem?**  
+Optimera resursanvändningen genom att bearbeta data i bitar och använda effektiva minneshanteringstekniker.
+
+**Finns det något sätt att anpassa PDF-utdata?**  
+Aspose.Cells tillåter anpassning av PDF-inställningarna genom ytterligare konfigurationsalternativ som finns i deras dokumentation.
 
 ## Resurser
 - [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/)

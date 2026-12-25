@@ -139,20 +139,20 @@ Padroneggiando queste funzionalità di Aspose.Cells .NET con Java, puoi migliora
 
 ## Sezione FAQ
 
-1. **Come gestisco le eccezioni quando rimuovo un foglio di lavoro?**
-   - Inserisci il tuo codice in blocchi try-catch per gestire in modo efficiente gli errori e fornire messaggi informativi.
-   
-2. **Posso usare Aspose.Cells con file Excel di grandi dimensioni?**
-   - Sì, gestisce in modo efficiente l'utilizzo della memoria, ma se necessario è consigliabile suddividere i file di grandi dimensioni.
+**Come gestisco le eccezioni quando rimuovo un foglio di lavoro?**  
+Inserisci il tuo codice in blocchi try-catch per gestire in modo efficiente gli errori e fornire messaggi informativi.
 
-3. **Quali sono i vantaggi dell'utilizzo di flussi di file con Aspose.Cells?**
-   - I flussi consentono una gestione efficiente dei dati senza caricare interi file nella memoria, riducendo il consumo di risorse.
-   
-4. **Aspose.Cells è adatto a tutte le versioni di Excel?**
-   - Sì, supporta un'ampia gamma di formati Excel, garantendo la compatibilità tra le diverse versioni.
+**Posso usare Aspose.Cells con file Excel di grandi dimensioni?**  
+Sì, gestisce in modo efficiente l'utilizzo della memoria, ma se necessario è consigliabile suddividere i file di grandi dimensioni.
 
-5. **Come posso ottenere supporto se riscontro problemi?**
-   - Visita il [Forum di Aspose](https://forum.aspose.com/c/cells/9) per il supporto della comunità e dei professionisti.
+**Quali sono i vantaggi dell'utilizzo di flussi di file con Aspose.Cells?**  
+I flussi consentono una gestione efficiente dei dati senza caricare interi file nella memoria, riducendo il consumo di risorse.
+
+**Aspose.Cells è adatto a tutte le versioni di Excel?**  
+Sì, supporta un'ampia gamma di formati Excel, garantendo la compatibilità tra le diverse versioni.
+
+**Come posso ottenere supporto se riscontro problemi?**  
+Visita il [Forum di Aspose](https://forum.aspose.com/c/cells/9) per il supporto della comunità e dei professionisti.
 
 ## Risorse
 

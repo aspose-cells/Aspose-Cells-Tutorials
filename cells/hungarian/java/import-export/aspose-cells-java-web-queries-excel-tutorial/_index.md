@@ -147,20 +147,20 @@ Készen állsz mélyebbre merülni? Alkalmazd ezt a megoldást a következő pro
 
 ## GYIK szekció
 
-1. **Mire használják az Aspose.Cells for Java-t?**
-   - Ez egy olyan könyvtár, amely Excel-fájlok programozott kezeléséhez használható, ideális adatfeldolgozáshoz és automatizáláshoz.
+**Mire használják az Aspose.Cells for Java-t?**  
+Ez egy olyan könyvtár, amely Excel-fájlok programozott kezeléséhez használható, ideális adatfeldolgozáshoz és automatizáláshoz.
 
-2. **Hogyan kezelhetek több külső kapcsolatot?**
-   - Ismételje át a `getDataConnections()` tömb az egyes kapcsolatok egyenkénti kezeléséhez.
+**Hogyan kezelhetek több külső kapcsolatot?**  
+Ismételje át a `getDataConnections()` tömb az egyes kapcsolatok egyenkénti kezeléséhez.
 
-3. **Hozzáférhetek a nem webes lekérdezési kapcsolatokhoz?**
-   - Igen, a saját típusukra oszd őket, hasonlóan a következőkhöz: `WebQueryConnection`.
+**Hozzáférhetek a nem webes lekérdezési kapcsolatokhoz?**  
+Igen, a saját típusukra oszd őket, hasonlóan a következőkhöz: `WebQueryConnection`.
 
-4. **Mi van, ha a munkafüzetemnek nincsenek külső kapcsolatai?**
-   - A kód egy üres tömböt fog visszaadni; győződjön meg róla, hogy az Excel-fájl megfelelően van beállítva.
+**Mi van, ha a munkafüzetemnek nincsenek külső kapcsolatai?**  
+A kód egy üres tömböt fog visszaadni; győződjön meg róla, hogy az Excel-fájl megfelelően van beállítva.
 
-5. **Hogyan kezelhetem hatékonyan a nagy munkafüzeteket?**
-   - Optimalizálja a Java környezetet és dolgozza fel az adatokat darabokban a jobb teljesítmény érdekében.
+**Hogyan kezelhetem hatékonyan a nagy munkafüzeteket?**  
+Optimalizálja a Java környezetet és dolgozza fel az adatokat darabokban a jobb teljesítmény érdekében.
 
 ## Erőforrás
 

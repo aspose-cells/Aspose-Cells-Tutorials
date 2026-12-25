@@ -160,20 +160,20 @@ Teraz nauczyłeś się, jak tworzyć i stylizować zakres komórek za pomocą As
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Cells dla .NET?**
-   - Biblioteka umożliwiająca programowe tworzenie, modyfikowanie i stylizowanie plików Excela przy użyciu języka C#.
+**Czym jest Aspose.Cells dla .NET?**  
+Biblioteka umożliwiająca programowe tworzenie, modyfikowanie i stylizowanie plików Excela przy użyciu języka C#.
 
-2. **Jak zainstalować Aspose.Cells?**
-   - Użyj interfejsu wiersza poleceń .NET CLI lub Menedżera pakietów zgodnie z opisem w sekcji dotyczącej konfiguracji.
+**Jak zainstalować Aspose.Cells?**  
+Użyj interfejsu wiersza poleceń .NET CLI lub Menedżera pakietów zgodnie z opisem w sekcji dotyczącej konfiguracji.
 
-3. **Czy mogę stosować różne style do różnych komórek?**
-   - Tak, poprzez tworzenie wielu `Style` obiektów i stosować je indywidualnie.
+**Czy mogę stosować różne style do różnych komórek?**  
+Tak, poprzez tworzenie wielu `Style` obiektów i stosować je indywidualnie.
 
-4. **Jakie są najczęstsze problemy przy stylizowaniu komórek programu Excel za pomocą Aspose.Cells?**
-   - Do typowych problemów należą nieprawidłowe definicje zakresów lub brakujące flagi stylów dla określonych atrybutów.
+**Jakie są najczęstsze problemy przy stylizowaniu komórek programu Excel za pomocą Aspose.Cells?**  
+Do typowych problemów należą nieprawidłowe definicje zakresów lub brakujące flagi stylów dla określonych atrybutów.
 
-5. **Gdzie mogę uzyskać dodatkową pomoc, jeśli zajdzie taka potrzeba?**
-   - Odwiedź [Forum Aspose](https://forum.aspose.com/c/cells/9) w celu uzyskania wsparcia lub uzyskania odpowiedzi na dalsze pytania.
+**Gdzie mogę uzyskać dodatkową pomoc, jeśli zajdzie taka potrzeba?**  
+Odwiedź [Forum Aspose](https://forum.aspose.com/c/cells/9) w celu uzyskania wsparcia lub uzyskania odpowiedzi na dalsze pytania.
 
 ## Zasoby
 

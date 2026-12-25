@@ -179,20 +179,20 @@ Próximos passos:
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.Cells?**  
-   Aspose.Cells é uma biblioteca que permite aos desenvolvedores criar, manipular e converter arquivos do Excel programaticamente em aplicativos .NET.
+**O que é Aspose.Cells?**  
+Aspose.Cells é uma biblioteca que permite aos desenvolvedores criar, manipular e converter arquivos do Excel programaticamente em aplicativos .NET.
 
-2. **Como aplico filtros personalizados a uma pasta de trabalho inteira?**  
-   Use o `LoadOptions` classe com sua definição `CustomLoadFilter`.
+**Como aplico filtros personalizados a uma pasta de trabalho inteira?**  
+Use o `LoadOptions` classe com sua definição `CustomLoadFilter`.
 
-3. **Posso excluir outros componentes, como validação de dados, do carregamento?**  
-   Sim, ajustando `LoadDataFilterOptions` na sua lógica de filtro personalizada.
+**Posso excluir outros componentes, como validação de dados, do carregamento?**  
+Sim, ajustando `LoadDataFilterOptions` na sua lógica de filtro personalizada.
 
-4. **Quais são alguns problemas comuns ao renderizar planilhas do Excel como imagens?**  
-   Garanta que os diretórios existam e trate quaisquer exceções durante o processo de renderização para solucionar problemas de forma eficiente.
+**Quais são alguns problemas comuns ao renderizar planilhas do Excel como imagens?**  
+Garanta que os diretórios existam e trate quaisquer exceções durante o processo de renderização para solucionar problemas de forma eficiente.
 
-5. **Como posso otimizar ainda mais o tempo de carregamento da pasta de trabalho?**  
-   Use filtros de carga personalizados estrategicamente e gerencie os recursos de memória diligentemente.
+**Como posso otimizar ainda mais o tempo de carregamento da pasta de trabalho?**  
+Use filtros de carga personalizados estrategicamente e gerencie os recursos de memória diligentemente.
 
 ## Recursos
 

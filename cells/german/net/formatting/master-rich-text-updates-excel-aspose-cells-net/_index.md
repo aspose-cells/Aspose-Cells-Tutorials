@@ -171,16 +171,20 @@ Sie beherrschen nun die Aktualisierung von Rich-Text-Zellen mit Aspose.Cells fü
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Cells für .NET?**
-   - Eine Bibliothek zum programmgesteuerten Erstellen, Bearbeiten und Konvertieren von Excel-Dateien mit C#.
-2. **Kann ich Aspose.Cells ohne Lizenz verwenden?**
-   - Ja, allerdings mit Einschränkungen. Erwerben Sie eine temporäre oder Volllizenz für uneingeschränkten Zugriff auf alle Funktionen.
-3. **Wie installiere ich Aspose.Cells in meinem Projekt?**
-   - Verwenden Sie die .NET-CLI: `dotnet add package Aspose.Cells` oder Paketmanager: `NuGet\Install-Package Aspose.Cells`.
-4. **Welche häufigen Probleme treten beim Aktualisieren von Rich-Text-Zellen auf?**
-   - Vergessen, Änderungen anzuwenden mit `SetCharacters()` ist ein häufiges Versehen.
-5. **Wie kann ich die Leistung bei großen Excel-Dateien optimieren?**
-   - Verwenden Sie die Stapelverarbeitung und stellen Sie eine ordnungsgemäße Ressourcenverwaltung sicher, indem Sie Objekte nach der Verwendung entsorgen.
+**Was ist Aspose.Cells für .NET?**  
+Eine Bibliothek zum programmgesteuerten Erstellen, Bearbeiten und Konvertieren von Excel-Dateien mit C#.
+
+**Kann ich Aspose.Cells ohne Lizenz verwenden?**  
+Ja, allerdings mit Einschränkungen. Erwerben Sie eine temporäre oder Volllizenz für uneingeschränkten Zugriff auf alle Funktionen.
+
+**Wie installiere ich Aspose.Cells in meinem Projekt?**  
+Verwenden Sie die .NET-CLI: `dotnet add package Aspose.Cells` oder Paketmanager: `NuGet\Install-Package Aspose.Cells`.
+
+**Welche häufigen Probleme treten beim Aktualisieren von Rich-Text-Zellen auf?**  
+Vergessen, Änderungen anzuwenden mit `SetCharacters()` ist ein häufiges Versehen.
+
+**Wie kann ich die Leistung bei großen Excel-Dateien optimieren?**  
+Verwenden Sie die Stapelverarbeitung und stellen Sie eine ordnungsgemäße Ressourcenverwaltung sicher, indem Sie Objekte nach der Verwendung entsorgen.
 
 ## Ressourcen
 

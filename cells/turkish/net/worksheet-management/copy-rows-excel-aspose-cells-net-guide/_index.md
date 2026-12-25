@@ -160,16 +160,20 @@ Bu çözümü denemenizi ve uygulamalarınıza nasıl uyum sağlayabileceğini g
 
 ## SSS Bölümü
 
-1. **Aspose.Cells for .NET nedir?**
-   - .NET uygulamalarında Excel dosyalarını yönetmek için bir kütüphane.
-2. **Bu yöntemi büyük Excel dosyalarında kullanabilir miyim?**
-   - Evet, ancak tartışılan performans optimizasyon stratejilerini de göz önünde bulundurun.
-3. **Satır kopyalama sırasında istisnaları nasıl ele alırım?**
-   - Olası hataları zarif bir şekilde yönetmek için try-catch bloklarını uygulayın.
-4. **Aspose.Cells için lisans gerekli mi?**
-   - Ücretsiz deneme sürümü mevcuttur; üretim amaçlı kullanım için satın alma veya geçici lisanslara ihtiyaç vardır.
-5. **Farklı çalışma sayfaları arasında satırları kopyalayabilir miyim?**
-   - Evet, kodunuzda hedef çalışma sayfasını belirterek.
+**Aspose.Cells for .NET nedir?**  
+.NET uygulamalarında Excel dosyalarını yönetmek için bir kütüphane.
+
+**Bu yöntemi büyük Excel dosyalarında kullanabilir miyim?**  
+Evet, ancak tartışılan performans optimizasyon stratejilerini de göz önünde bulundurun.
+
+**Satır kopyalama sırasında istisnaları nasıl ele alırım?**  
+Olası hataları zarif bir şekilde yönetmek için try-catch bloklarını uygulayın.
+
+**Aspose.Cells için lisans gerekli mi?**  
+Ücretsiz deneme sürümü mevcuttur; üretim amaçlı kullanım için satın alma veya geçici lisanslara ihtiyaç vardır.
+
+**Farklı çalışma sayfaları arasında satırları kopyalayabilir miyim?**  
+Evet, kodunuzda hedef çalışma sayfasını belirterek.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/)

@@ -170,16 +170,21 @@ Bu eğitimde, Aspose.Cells for Java kullanarak Excel'de tema renklerinin nasıl 
 Sonraki adımlar arasında Aspose.Cells'in diğer özelliklerini denemek veya bu değişiklikleri mevcut projelerinize entegre etmek yer alır. Grafik düzenleme veya formül hesaplamaları gibi ek işlevleri keşfetmeyi düşünün.
 
 ## SSS Bölümü
-1. **Aspose.Cells ile hangi Java sürümleri uyumludur?**
-   - Java için Aspose.Cells, JDK 8 ve üzeri sürümlerle uyumludur.
-2. **Aspose.Cells için geçici lisansı nasıl alabilirim?**
-   - Geçici lisans başvurusunda bulunun [Burada](https://purchase.aspose.com/temporary-license/).
-3. **Birden fazla sayfada tema renkleri aynı anda değiştirilebilir mi?**
-   - Evet, her çalışma sayfasını tekrar tekrar inceleyerek ve değişiklikleri uygulayarak.
-4. **Excel dosyalarını program aracılığıyla değiştirirken karşılaşılan yaygın sorunlar nelerdir?**
-   - Yaygın sorunlar arasında çalışma kitabının doğru şekilde kaydedilmemesi durumunda dosya bozulması veya büyük dosyalarda bellek hataları yer alır.
-5. **Belgeyi kaydetmeden önce tema değişikliklerini önizlemenin bir yolu var mı?**
-   - Aspose.Cells doğrudan bir önizleme özelliği sağlamazken, test amaçlı olarak Excel dosyanızın geçici sürümlerini kaydedebilirsiniz.
+
+**Aspose.Cells ile hangi Java sürümleri uyumludur?**  
+Java için Aspose.Cells, JDK 8 ve üzeri sürümlerle uyumludur.
+
+**Aspose.Cells için geçici lisansı nasıl alabilirim?**  
+Geçici lisans başvurusunda bulunun [Burada](https://purchase.aspose.com/temporary-license/).
+
+**Birden fazla sayfada tema renkleri aynı anda değiştirilebilir mi?**  
+Evet, her çalışma sayfasını tekrar tekrar inceleyerek ve değişiklikleri uygulayarak.
+
+**Excel dosyalarını program aracılığıyla değiştirirken karşılaşılan yaygın sorunlar nelerdir?**  
+Yaygın sorunlar arasında çalışma kitabının doğru şekilde kaydedilmemesi durumunda dosya bozulması veya büyük dosyalarda bellek hataları yer alır.
+
+**Belgeyi kaydetmeden önce tema değişikliklerini önizlemenin bir yolu var mı?**  
+Aspose.Cells doğrudan bir önizleme özelliği sağlamazken, test amaçlı olarak Excel dosyanızın geçici sürümlerini kaydedebilirsiniz.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/java/)

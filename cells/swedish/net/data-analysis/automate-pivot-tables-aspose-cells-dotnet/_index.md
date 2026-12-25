@@ -117,16 +117,21 @@ Du har nu lärt dig hur du laddar, ändrar och sparar Excel-arbetsböcker med As
 Utforska andra funktioner som att skapa diagram eller tillämpa stilar programmatiskt med Aspose.Cells!
 
 ## FAQ-sektion
-1. **Hur hanterar jag undantag när jag laddar en arbetsbok?**
-   - Använd try-catch-block för att hantera potentiella filåtkomstproblem eller ogiltiga sökvägar.
-2. **Kan jag ändra flera pivottabeller i en arbetsbok?**
-   - Ja, iterera igenom `PivotTables` insamling och genomföra ändringar efter behov.
-3. **Vilka är några bästa metoder för att använda Aspose.Cells med stora Excel-filer?**
-   - Överväg att använda strömmande metoder för att minska minnesanvändningen och förbättra prestandan.
-4. **Är det möjligt att lägga till nya pivottabeller programmatiskt?**
-   - Absolut! Använd `Worksheet.PivotTables.Add` metod för att skapa nya.
-5. **Hur kan jag tillämpa villkorsstyrd formatering på celler i en pivottabell?**
-   - Använd Aspose.Cells omfattande API för att utforma och utforma Excel-innehåll efter behov.
+
+**Hur hanterar jag undantag när jag laddar en arbetsbok?**  
+Använd try-catch-block för att hantera potentiella filåtkomstproblem eller ogiltiga sökvägar.
+
+**Kan jag ändra flera pivottabeller i en arbetsbok?**  
+Ja, iterera igenom `PivotTables` insamling och genomföra ändringar efter behov.
+
+**Vilka är några bästa metoder för att använda Aspose.Cells med stora Excel-filer?**  
+Överväg att använda strömmande metoder för att minska minnesanvändningen och förbättra prestandan.
+
+**Är det möjligt att lägga till nya pivottabeller programmatiskt?**  
+Absolut! Använd `Worksheet.PivotTables.Add` metod för att skapa nya.
+
+**Hur kan jag tillämpa villkorsstyrd formatering på celler i en pivottabell?**  
+Använd Aspose.Cells omfattande API för att utforma och utforma Excel-innehåll efter behov.
 
 ## Resurser
 - [Aspose.Cells .NET-dokumentation](https://reference.aspose.com/cells/net/)

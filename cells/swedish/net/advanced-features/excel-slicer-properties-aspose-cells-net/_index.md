@@ -174,20 +174,20 @@ den här handledningen har du lärt dig hur du optimerar Excel-sliceregenskaper 
 
 ## FAQ-sektion
 
-1. **Vad är skillnaden mellan fritt flytande och fasta skivare?**
-   - Fritt flytande utsnitt kan flyttas runt i kalkylbladet, medan fasta utsnitt förblir förankrade i specifika celler.
+**Vad är skillnaden mellan fritt flytande och fasta skivare?**  
+Fritt flytande utsnitt kan flyttas runt i kalkylbladet, medan fasta utsnitt förblir förankrade i specifika celler.
 
-2. **Kan jag använda utsnitt i Excel-filer som skapats utan tabeller?**
-   - Utsnitt är vanligtvis länkade till tabeller eller pivottabeller. Du kan behöva konvertera dina data till ett tabellformat först.
+**Kan jag använda utsnitt i Excel-filer som skapats utan tabeller?**  
+Utsnitt är vanligtvis länkade till tabeller eller pivottabeller. Du kan behöva konvertera dina data till ett tabellformat först.
 
-3. **Hur får jag en tillfällig licens för Aspose.Cells?**
-   - Besök [Asposes sida om tillfälliga licenser](https://purchase.aspose.com/temporary-license/) och följ de angivna instruktionerna.
+**Hur får jag en tillfällig licens för Aspose.Cells?**  
+Besök [Asposes sida om tillfälliga licenser](https://purchase.aspose.com/temporary-license/) och följ de angivna instruktionerna.
 
-4. **Vilka är några vanliga fel när man lägger till utsnitt programmatiskt?**
-   - Se till att din Excel-fil innehåller giltiga tabeller eller pivottabeller. Felaktiga tabellreferenser kan leda till körtidsundantag.
+**Vilka är några vanliga fel när man lägger till utsnitt programmatiskt?**  
+Se till att din Excel-fil innehåller giltiga tabeller eller pivottabeller. Felaktiga tabellreferenser kan leda till körtidsundantag.
 
-5. **Kan jag ändra utsnittsstilar programmatiskt?**
-   - Ja, Aspose.Cells låter dig anpassa utsnittsstilar med hjälp av olika egenskaper och metoder.
+**Kan jag ändra utsnittsstilar programmatiskt?**  
+Ja, Aspose.Cells låter dig anpassa utsnittsstilar med hjälp av olika egenskaper och metoder.
 
 ## Resurser
 - [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/)

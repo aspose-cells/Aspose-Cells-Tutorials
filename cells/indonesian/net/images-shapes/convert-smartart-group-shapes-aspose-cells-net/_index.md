@@ -130,16 +130,21 @@ Anda kini telah berhasil mempelajari cara mengidentifikasi dan mengubah bentuk S
 Cobalah menerapkan teknik ini dalam proyek Anda dan lihat bagaimana mereka memperlancar alur kerja Anda!
 
 ## GYIK szekció
-1. **Hogyan telepíthetem az Aspose.Cells for .NET-et?**
-   - Használja a NuGet csomagkezelőt vagy a .NET parancssori felületet a fent látható módon.
-2. **Bisakah saya mengonversi beberapa bentuk SmartArt sekaligus?**
-   - Ya, ulangi melalui `Worksheet.Shapes` koleksi untuk memproses setiap bentuk secara individual.
-3. **Apa itu Bentuk Grup di Excel?**
-   - Bentuk Grup memungkinkan Anda memperlakukan beberapa elemen sebagai satu unit untuk manipulasi yang lebih mudah.
-4. **Bagaimana cara menerapkan gaya ke bentuk grup yang dikonversi?**
-   - Gunakan metode gaya Aspose.Cells pasca-konversi untuk menyesuaikan tampilan.
-5. **Apakah ada dukungan jika saya mengalami masalah?**
-   - Ya, kunjungi [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9) segítségért.
+
+**Hogyan telepíthetem az Aspose.Cells for .NET-et?**  
+Használja a NuGet csomagkezelőt vagy a .NET parancssori felületet a fent látható módon.
+
+**Bisakah saya mengonversi beberapa bentuk SmartArt sekaligus?**  
+Ya, ulangi melalui `Worksheet.Shapes` koleksi untuk memproses setiap bentuk secara individual.
+
+**Apa itu Bentuk Grup di Excel?**  
+Bentuk Grup memungkinkan Anda memperlakukan beberapa elemen sebagai satu unit untuk manipulasi yang lebih mudah.
+
+**Bagaimana cara menerapkan gaya ke bentuk grup yang dikonversi?**  
+Gunakan metode gaya Aspose.Cells pasca-konversi untuk menyesuaikan tampilan.
+
+**Apakah ada dukungan jika saya mengalami masalah?**  
+Ya, kunjungi [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9) segítségért.
 
 ## Erőforrás
 - Dokumentáció: [Aspose.Cells .NET referencia](https://reference.aspose.com/cells/net/)

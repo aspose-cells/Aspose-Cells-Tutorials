@@ -156,16 +156,21 @@ Mengoptimalkan kinerja saat bekerja dengan file Excel berukuran besar sangatlah 
 Dengan menguasai Aspose.Cells untuk Java, Anda telah membuka perangkat canggih untuk manipulasi file Excel. Baik itu mengotomatiskan laporan atau menggabungkan data, keterampilan ini dapat secara signifikan menyederhanakan alur kerja Anda. Untuk lebih mengeksplorasi kemampuan Aspose.Cells, pertimbangkan untuk mempelajari [hivatalos dokumentáció](https://reference.aspose.com/cells/java/).
 
 ## GYIK szekció
-1. **Bagaimana cara menangani kesalahan saat memuat berkas?**
-   - Gunakan blok try-catch untuk mengelola pengecualian seperti `FileNotFoundException`.
-2. **Átalakíthatok Excel fájlokat más formátumokba az Aspose.Cells segítségével?**
-   - Ya, Aspose.Cells mendukung ekspor buku kerja ke berbagai format seperti PDF dan CSV.
-3. **Apa yang harus saya lakukan jika nama lembar kerja saya mengandung spasi?**
-   - Gunakan tanda kutip di sekitar nama lembar saat memanggil metode seperti `addCopy`.
-4. **Apakah mungkin untuk memanipulasi file Excel tanpa menyimpannya ke disk terlebih dahulu?**
-   - Ya, Anda dapat bekerja dengan aliran secara langsung menggunakan dukungan Aspose.Cells untuk penanganan berkas dalam memori.
-5. **Bagaimana cara memastikan aplikasi saya berskala efisien dengan file Excel yang besar?**
-   - Optimalkan dengan mengurangi operasi yang tidak perlu dan memanfaatkan teknik pemrosesan batch.
+
+**Bagaimana cara menangani kesalahan saat memuat berkas?**  
+Gunakan blok try-catch untuk mengelola pengecualian seperti `FileNotFoundException`.
+
+**Átalakíthatok Excel fájlokat más formátumokba az Aspose.Cells segítségével?**  
+Ya, Aspose.Cells mendukung ekspor buku kerja ke berbagai format seperti PDF dan CSV.
+
+**Apa yang harus saya lakukan jika nama lembar kerja saya mengandung spasi?**  
+Gunakan tanda kutip di sekitar nama lembar saat memanggil metode seperti `addCopy`.
+
+**Apakah mungkin untuk memanipulasi file Excel tanpa menyimpannya ke disk terlebih dahulu?**  
+Ya, Anda dapat bekerja dengan aliran secara langsung menggunakan dukungan Aspose.Cells untuk penanganan berkas dalam memori.
+
+**Bagaimana cara memastikan aplikasi saya berskala efisien dengan file Excel yang besar?**  
+Optimalkan dengan mengurangi operasi yang tidak perlu dan memanfaatkan teknik pemrosesan batch.
 
 ## Erőforrás
 További kutatáshoz:

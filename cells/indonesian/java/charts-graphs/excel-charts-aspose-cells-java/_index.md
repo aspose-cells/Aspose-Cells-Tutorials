@@ -217,20 +217,20 @@ Siap untuk meningkatkan keterampilan Excel Anda ke tingkat berikutnya? Cobalah m
 
 ## GYIK szekció
 
-1. **Bagaimana cara menginstal Aspose.Cells untuk Java?**
-   - Gunakan dependensi Maven atau Gradle seperti yang ditunjukkan di atas.
+**Bagaimana cara menginstal Aspose.Cells untuk Java?**  
+Gunakan dependensi Maven atau Gradle seperti yang ditunjukkan di atas.
 
-2. **Használhatom az Aspose.Cells-t licenc nélkül?**
-   - Ya, tetapi ada batasannya. Pertimbangkan untuk mendapatkan lisensi sementara untuk akses penuh.
+**Használhatom az Aspose.Cells-t licenc nélkül?**  
+Ya, tetapi ada batasannya. Pertimbangkan untuk mendapatkan lisensi sementara untuk akses penuh.
 
-3. **Versi Java apa yang kompatibel dengan Aspose.Cells?**
-   - Direkomendasikan versi 8 dan yang lebih tinggi.
+**Versi Java apa yang kompatibel dengan Aspose.Cells?**  
+Direkomendasikan versi 8 dan yang lebih tinggi.
 
-4. **Bagaimana cara memformat data bagan di Excel menggunakan Aspose.Cells?**
-   - Használd a `setValuesFormatCode` metode untuk menerapkan format tertentu.
+**Bagaimana cara memformat data bagan di Excel menggunakan Aspose.Cells?**  
+Használd a `setValuesFormatCode` metode untuk menerapkan format tertentu.
 
-5. **Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.Cells untuk Java?**
-   - Látogassa meg a [hivatalos dokumentáció](https://reference.aspose.com/cells/java/) és [támogató fórum](https://forum.aspose.com/c/cells/9).
+**Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.Cells untuk Java?**  
+Látogassa meg a [hivatalos dokumentáció](https://reference.aspose.com/cells/java/) és [támogató fórum](https://forum.aspose.com/c/cells/9).
 
 ## Erőforrás
 

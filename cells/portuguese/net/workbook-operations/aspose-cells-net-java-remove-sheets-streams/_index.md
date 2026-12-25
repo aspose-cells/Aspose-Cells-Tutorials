@@ -139,20 +139,20 @@ Ao dominar esses recursos do Aspose.Cells .NET com Java, você pode aprimorar su
 
 ## Seção de perguntas frequentes
 
-1. **Como lidar com exceções ao remover uma planilha?**
-   - Envolva seu código em blocos try-catch para lidar com erros de forma elegante e fornecer mensagens informativas.
-   
-2. **Posso usar o Aspose.Cells com arquivos grandes do Excel?**
-   - Sim, ele gerencia o uso de memória com eficiência, mas considere dividir arquivos muito grandes, se necessário.
+**Como lidar com exceções ao remover uma planilha?**  
+Envolva seu código em blocos try-catch para lidar com erros de forma elegante e fornecer mensagens informativas.
 
-3. **Quais são os benefícios de usar fluxos de arquivos com o Aspose.Cells?**
-   - Os fluxos permitem o manuseio eficiente de dados sem carregar arquivos inteiros na memória, reduzindo o consumo de recursos.
-   
-4. **O Aspose.Cells é adequado para todas as versões do Excel?**
-   - Sim, ele suporta uma ampla variedade de formatos do Excel, garantindo compatibilidade entre diferentes versões.
+**Posso usar o Aspose.Cells com arquivos grandes do Excel?**  
+Sim, ele gerencia o uso de memória com eficiência, mas considere dividir arquivos muito grandes, se necessário.
 
-5. **Como posso obter suporte se tiver problemas?**
-   - Visite o [Fórum Aspose](https://forum.aspose.com/c/cells/9) para apoio comunitário e profissional.
+**Quais são os benefícios de usar fluxos de arquivos com o Aspose.Cells?**  
+Os fluxos permitem o manuseio eficiente de dados sem carregar arquivos inteiros na memória, reduzindo o consumo de recursos.
+
+**O Aspose.Cells é adequado para todas as versões do Excel?**  
+Sim, ele suporta uma ampla variedade de formatos do Excel, garantindo compatibilidade entre diferentes versões.
+
+**Como posso obter suporte se tiver problemas?**  
+Visite o [Fórum Aspose](https://forum.aspose.com/c/cells/9) para apoio comunitário e profissional.
 
 ## Recursos
 

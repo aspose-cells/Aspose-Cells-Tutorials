@@ -169,20 +169,20 @@ Poznałeś już, jak czytać, modyfikować i zapisywać tabele zapytań programu
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Cells dla Java?**
-   - Biblioteka umożliwiająca pracę z plikami Excela w Javie, pozwalająca na tworzenie, modyfikowanie i konwersję bez konieczności instalowania pakietu Microsoft Office.
+**Czym jest Aspose.Cells dla Java?**  
+Biblioteka umożliwiająca pracę z plikami Excela w Javie, pozwalająca na tworzenie, modyfikowanie i konwersję bez konieczności instalowania pakietu Microsoft Office.
 
-2. **Jak zainstalować Aspose.Cells dla Java za pomocą Maven?**
-   - Dodaj zależność do swojego `pom.xml` jak pokazano w sekcji konfiguracji powyżej.
+**Jak zainstalować Aspose.Cells dla Java za pomocą Maven?**  
+Dodaj zależność do swojego `pom.xml` jak pokazano w sekcji konfiguracji powyżej.
 
-3. **Czy mogę modyfikować wiele tabel zapytań jednocześnie?**
-   - Tak, można iterować po wszystkich tabelach zapytań w arkuszu kalkulacyjnym i stosować zmiany programowo.
+**Czy mogę modyfikować wiele tabel zapytań jednocześnie?**  
+Tak, można iterować po wszystkich tabelach zapytań w arkuszu kalkulacyjnym i stosować zmiany programowo.
 
-4. **Jakie są najczęstsze problemy podczas korzystania z Aspose.Cells?**
-   - Typowe problemy obejmują błędy ścieżki pliku lub problemy z licencją. Upewnij się, że ścieżki są poprawne i licencja jest prawidłowo ustawiona.
+**Jakie są najczęstsze problemy podczas korzystania z Aspose.Cells?**  
+Typowe problemy obejmują błędy ścieżki pliku lub problemy z licencją. Upewnij się, że ścieżki są poprawne i licencja jest prawidłowo ustawiona.
 
-5. **Jak uzyskać pomoc techniczną dotyczącą Aspose.Cells?**
-   - Odwiedź [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9) aby zadać pytanie lub przeszukać istniejące dyskusje.
+**Jak uzyskać pomoc techniczną dotyczącą Aspose.Cells?**  
+Odwiedź [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9) aby zadać pytanie lub przeszukać istniejące dyskusje.
 
 ## Zasoby
 - **Dokumentacja:** Przeglądaj szczegółowe przewodniki na stronie [Dokumentacja Aspose Cells](https://reference.aspose.com/cells/java/)

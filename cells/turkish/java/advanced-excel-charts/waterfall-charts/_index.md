@@ -143,22 +143,20 @@ Kesinlikle. Kütüphane Eclipse, IntelliJ IDEA, NetBeans ve Maven veya Gradle de
 ### Aspose.Cells for Java için daha fazla kaynak ve örnek nerede bulunabilir?
 Tam dökümantasyonu Aspose.Cells Java API referansında keşfedin: [Aspose.Cells Java API reference](https://reference.aspose.com/cells/java/).
 
-## SSS
+### Finansal bir şelale grafiği için grafik veri aralığını nasıl ayarlarım?
+Grafiğin serisine `add` metodunu kullanarak değerlerin bulunduğu hücre aralığını, örneğin `"B2:B6"` şeklinde geçirin.
 
-**S: Finansal bir şelale grafiği için grafik veri aralığını nasıl ayarlarım?**  
-C: Grafiğin serisine `add` metodunu kullanarak değerlerin bulunduğu hücre aralığını, örneğin `"B2:B6"` şeklinde geçirin.
+### Çalışma kitabını XLSX yerine PDF olarak dışa aktarabilir miyim?
+Evet, `workbook.save("WaterfallChart.pdf", SaveFormat.PDF);` çağrısı bir PDF sürümü üretir.
 
-**S: Çalışma kitabını XLSX yerine PDF olarak dışa aktarabilir miyim?**  
-C: Evet, `workbook.save("WaterfallChart.pdf", SaveFormat.PDF);` çağrısı bir PDF sürümü üretir.
+### Daha fazla kategori içeren bir şelale grafiği oluşturmam gerekirse ne yapmalıyım?
+Hem değer sütununda hem de kategori sütununda veri aralığını genişletin, ardından `add` ve `setCategoryData` çağrılarını buna göre güncelleyin.
 
-**S: Daha fazla kategori içeren bir şelale grafiği oluşturmam gerekirse ne yapmalıyım?**  
-C: Hem değer sütununda hem de kategori sütununda veri aralığını genişletin, ardından `add` ve `setCategoryData` çağrılarını buna göre güncelleyin.
+### Pozitif ve negatif çubukları otomatik olarak biçimlendirmek mümkün mü?
+`Series` koleksiyonunu döngüyle gezerek her değerin işaretine göre `FillFormat` rengini ayarlayabilirsiniz; Aspose.Cells programatik olarak koşullu biçimlendirme uygulamayı destekler.
 
-**S: Pozitif ve negatif çubukları otomatik olarak biçimlendirmek mümkün mü?**  
-C: `Series` koleksiyonunu döngüyle gezerek her değerin işaretine göre `FillFormat` rengini ayarlayabilirsiniz; Aspose.Cells programatik olarak koşullu biçimlendirme uygulamayı destekler.
-
-**S: Aspose.Cells grafikler için dinamik veri güncellemelerini destekliyor mu?**  
-C: Evet. Hücre değerlerini değiştirdikten sonra sadece çalışma kitabını yeniden kaydedin — grafik yeni verileri otomatik olarak yansıtacaktır.
+### Aspose.Cells grafikler için dinamik veri güncellemelerini destekliyor mu?
+Evet. Hücre değerlerini değiştirdikten sonra sadece çalışma kitabını yeniden kaydedin — grafik yeni verileri otomatik olarak yansıtacaktır.
 
 ---
 

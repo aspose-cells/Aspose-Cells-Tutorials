@@ -108,16 +108,21 @@ wb.Save("outputTableCssId.html", opts);
 - 探索其他功能，如圖表或資料透視表。
 
 ## 常見問題部分
-1. **如何變更多個儲存格的表格樣式？**
-   - 使用循環遍歷所需的儲存格範圍並以程式設計方式套用樣式。
-2. **我可以在不購買許可證的情況下使用 Aspose.Cells 嗎？**
-   - 是的，您可以使用臨時試用許可證來嘗試其功能。
-3. **Aspose.Cells 支援轉換哪些檔案格式？**
-   - 它支援 XLSX、XLS 和 CSV 等 Excel 格式。
-4. **如何在 Aspose.Cells 中有效處理大型資料集？**
-   - 利用記憶體管理技術，優化資料處理邏輯。
-5. **在哪裡可以找到更多有關 Aspose.Cells 的資源？**
-   - 訪問 [Aspose 文檔](https://reference.aspose.com/cells/net/) 以獲得全面的指南和範例。
+
+**如何變更多個儲存格的表格樣式？**  
+使用循環遍歷所需的儲存格範圍並以程式設計方式套用樣式。
+
+**我可以在不購買許可證的情況下使用 Aspose.Cells 嗎？**  
+是的，您可以使用臨時試用許可證來嘗試其功能。
+
+**Aspose.Cells 支援轉換哪些檔案格式？**  
+它支援 XLSX、XLS 和 CSV 等 Excel 格式。
+
+**如何在 Aspose.Cells 中有效處理大型資料集？**  
+利用記憶體管理技術，優化資料處理邏輯。
+
+**在哪裡可以找到更多有關 Aspose.Cells 的資源？**  
+訪問 [Aspose 文檔](https://reference.aspose.com/cells/net/) 以獲得全面的指南和範例。
 
 ## 資源
 - 文件: [Aspose.Cells .NET參考](https://reference.aspose.com/cells/net/)

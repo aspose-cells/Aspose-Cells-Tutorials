@@ -139,20 +139,21 @@ Vous avez appris à exploiter Aspose.Cells pour .NET pour convertir des feuilles
 Prêt à vous lancer ? Suivez ces étapes et découvrez comment elles peuvent simplifier vos tâches de présentation de données !
 
 ## Section FAQ
-1. **À quoi sert Aspose.Cells pour .NET ?**
-   - Il s'agit d'une bibliothèque puissante pour gérer les fichiers Excel par programmation, vous permettant d'effectuer des opérations complexes telles que le rendu de feuilles sous forme d'images.
 
-2. **Comment obtenir une licence temporaire pour Aspose.Cells ?**
-   - Vous pouvez demander un [permis temporaire](https://purchase.aspose.com/temporary-license/) pour débloquer toutes les fonctionnalités à des fins d'essai.
+**À quoi sert Aspose.Cells pour .NET ?**  
+Il s'agit d'une bibliothèque puissante pour gérer les fichiers Excel par programmation, vous permettant d'effectuer des opérations complexes telles que le rendu de feuilles sous forme d'images.
 
-3. **Puis-je rendre des pages spécifiques d’un fichier Excel en images ?**
-   - Oui, en définissant `PageIndex` et `PageCount` dans le `ImageOrPrintOptions`.
+**Comment obtenir une licence temporaire pour Aspose.Cells ?**  
+Vous pouvez demander un [permis temporaire](https://purchase.aspose.com/temporary-license/) pour débloquer toutes les fonctionnalités à des fins d'essai.
 
-4. **Quels formats d’image sont pris en charge pour le rendu ?**
-   - Aspose.Cells prend en charge divers formats tels que PNG, JPEG, BMP, etc.
+**Puis-je rendre des pages spécifiques d’un fichier Excel en images ?**  
+Oui, en définissant `PageIndex` et `PageCount` dans le `ImageOrPrintOptions`.
 
-5. **Comment garantir des performances optimales lors de l'utilisation d'Aspose.Cells ?**
-   - Gérez la mémoire en supprimant les objets et en traitant les fichiers volumineux en blocs gérables.
+**Quels formats d’image sont pris en charge pour le rendu ?**  
+Aspose.Cells prend en charge divers formats tels que PNG, JPEG, BMP, etc.
+
+**Comment garantir des performances optimales lors de l'utilisation d'Aspose.Cells ?**  
+Gérez la mémoire en supprimant les objets et en traitant les fichiers volumineux en blocs gérables.
 
 ### Ressources
 - [Documentation Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

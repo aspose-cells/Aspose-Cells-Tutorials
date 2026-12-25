@@ -135,20 +135,21 @@ En esta guía, aprendió a configurar los colores de las pestañas de una hoja d
 Los próximos pasos incluyen experimentar con otras funciones de Aspose.Cells o integrarlo en flujos de trabajo de procesamiento de datos más amplios. ¡Intenta implementar estos conceptos en tus proyectos y observa la diferencia!
 
 ## Sección de preguntas frecuentes
-1. **¿Puedo utilizar este método en todas las versiones de Excel?**
-   - Sí, Aspose.Cells admite varios formatos de Excel.
 
-2. **¿Cómo puedo cambiar los colores de las pestañas de varias hojas de trabajo a la vez?**
-   - Recorra cada hoja de trabajo usando `workbook.getWorksheets()` y aplicar la configuración de color individualmente.
+**¿Puedo utilizar este método en todas las versiones de Excel?**  
+Sí, Aspose.Cells admite varios formatos de Excel.
 
-3. **¿Existe un límite en la cantidad de pestañas que puedo colorear?**
-   - La limitación depende principalmente de los recursos de su sistema y no de Aspose.Cells en sí.
+**¿Cómo puedo cambiar los colores de las pestañas de varias hojas de trabajo a la vez?**  
+Recorra cada hoja de trabajo usando `workbook.getWorksheets()` y aplicar la configuración de color individualmente.
 
-4. **¿Qué otras opciones de personalización están disponibles para las hojas de trabajo?**
-   - Además de los colores de las pestañas, puedes personalizar fuentes, estilos y más usando Aspose.Cells.
+**¿Existe un límite en la cantidad de pestañas que puedo colorear?**  
+La limitación depende principalmente de los recursos de su sistema y no de Aspose.Cells en sí.
 
-5. **¿Cómo manejo las excepciones durante las operaciones con archivos?**
-   - Implemente bloques try-catch alrededor de su código para gestionar con elegancia los posibles errores.
+**¿Qué otras opciones de personalización están disponibles para las hojas de trabajo?**  
+Además de los colores de las pestañas, puedes personalizar fuentes, estilos y más usando Aspose.Cells.
+
+**¿Cómo manejo las excepciones durante las operaciones con archivos?**  
+Implemente bloques try-catch alrededor de su código para gestionar con elegancia los posibles errores.
 
 ## Recursos
 - [Documentación de Aspose.Cells](https://reference.aspose.com/cells/java/)

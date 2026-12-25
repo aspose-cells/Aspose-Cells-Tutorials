@@ -130,16 +130,22 @@ Ya aprendió a administrar libros de Excel con Aspose.Cells para .NET, desde la 
 - Intente implementar soluciones personalizadas adaptadas a las necesidades de su negocio.
 ¿Listo para llevar tus habilidades de gestión de Excel al siguiente nivel? ¡Empieza a experimentar con Aspose.Cells hoy mismo!
 ## Sección de preguntas frecuentes
-1. **¿Para qué se utiliza Aspose.Cells para .NET?**
-   - Es una potente biblioteca para crear, modificar y guardar archivos de Excel mediante programación en aplicaciones .NET.
-2. **¿Puedo utilizar Aspose.Cells gratis?**
-   - Puedes empezar con un [prueba gratuita](https://releases.aspose.com/cells/net/), que incluye acceso temporal a todas las funciones.
-3. **¿Cómo guardo un archivo Excel como SVG usando Aspose.Cells?**
-   - Utilice el `Save` método con `.svg` formato, especificando sólo la hoja de trabajo activa para la representación.
-4. **¿Cuáles son algunos casos de uso comunes de Aspose.Cells en aplicaciones comerciales?**
-   - Informes de datos automatizados, generación de hojas de cálculo basadas en entradas dinámicas y transformación de datos a gran escala.
-5. **¿Dónde puedo encontrar ayuda si tengo problemas?**
-   - Echa un vistazo a la [Foro de Aspose](https://forum.aspose.com/c/cells/9) Para obtener soporte de la comunidad o comuníquese directamente con el soporte de Aspose.
+
+**¿Para qué se utiliza Aspose.Cells para .NET?**  
+Es una potente biblioteca para crear, modificar y guardar archivos de Excel mediante programación en aplicaciones .NET.
+
+**¿Puedo utilizar Aspose.Cells gratis?**  
+Puedes empezar con un [prueba gratuita](https://releases.aspose.com/cells/net/), que incluye acceso temporal a todas las funciones.
+
+**¿Cómo guardo un archivo Excel como SVG usando Aspose.Cells?**  
+Utilice el `Save` método con `.svg` formato, especificando sólo la hoja de trabajo activa para la representación.
+
+**¿Cuáles son algunos casos de uso comunes de Aspose.Cells en aplicaciones comerciales?**  
+Informes de datos automatizados, generación de hojas de cálculo basadas en entradas dinámicas y transformación de datos a gran escala.
+
+**¿Dónde puedo encontrar ayuda si tengo problemas?**  
+Echa un vistazo a la [Foro de Aspose](https://forum.aspose.com/c/cells/9) Para obtener soporte de la comunidad o comuníquese directamente con el soporte de Aspose.
+
 ## Recursos
 - **Documentación:** [Documentación de Aspose.Cells](https://reference.aspose.com/cells/net/)
 - **Descargar biblioteca:** [Lanzamientos de Aspose](https://releases.aspose.com/cells/net/)

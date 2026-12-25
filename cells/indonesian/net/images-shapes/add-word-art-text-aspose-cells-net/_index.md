@@ -119,16 +119,21 @@ Anda kini telah menguasai cara menambahkan Teks Word Art dengan gaya bawaan dala
 Siap untuk menyempurnakan dokumen Excel Anda? Pelajari lebih lanjut [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/) untuk fitur yang lebih canggih!
 
 ## GYIK szekció
-1. **Bisakah saya menyesuaikan gaya Word Art lebih lanjut?**
-   - Sementara gaya bawaan menawarkan permulaan yang cepat, Aspose.Cells memungkinkan penyesuaian terperinci jika Anda memerlukannya.
-2. **Apakah ada batasan jumlah elemen Word Art per lembar?**
-   - Tidak ada batasan yang tegas, tetapi kinerja dapat menurun jika digunakan secara berlebihan.
-3. **Hogyan frissíthetem az Aspose.Cells könyvtáramat?**
-   - Gunakan perintah NuGet atau unduh versi terbaru dari [Az Aspose kiadási oldala](https://releases.aspose.com/cells/net/).
-4. **Bisakah Word Art digunakan di Excel Online?**
-   - Ya, selama Anda menyimpannya dalam format yang kompatibel seperti .xlsx.
-5. **Apa yang terjadi jika saya tidak memiliki lisensi untuk Aspose.Cells?**
-   - Perpustakaan akan tetap berfungsi tetapi dengan batasan-batasan, seperti tanda air dan pembatasan pada fitur-fitur tertentu.
+
+**Bisakah saya menyesuaikan gaya Word Art lebih lanjut?**  
+Sementara gaya bawaan menawarkan permulaan yang cepat, Aspose.Cells memungkinkan penyesuaian terperinci jika Anda memerlukannya.
+
+**Apakah ada batasan jumlah elemen Word Art per lembar?**  
+Tidak ada batasan yang tegas, tetapi kinerja dapat menurun jika digunakan secara berlebihan.
+
+**Hogyan frissíthetem az Aspose.Cells könyvtáramat?**  
+Gunakan perintah NuGet atau unduh versi terbaru dari [Az Aspose kiadási oldala](https://releases.aspose.com/cells/net/).
+
+**Bisakah Word Art digunakan di Excel Online?**  
+Ya, selama Anda menyimpannya dalam format yang kompatibel seperti .xlsx.
+
+**Apa yang terjadi jika saya tidak memiliki lisensi untuk Aspose.Cells?**  
+Perpustakaan akan tetap berfungsi tetapi dengan batasan-batasan, seperti tanda air dan pembatasan pada fitur-fitur tertentu.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

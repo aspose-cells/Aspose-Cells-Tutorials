@@ -213,7 +213,8 @@ Aspose.Cells for Java 功能多样，适用于各种实际应用：
 
 ## 常见问题解答部分
 
-1. **使用 Aspose.Cells 所需的 Java 最低版本是多少？**
-   - 建议使用 JDK 8 或更高版本。
-2. **我可以使用 Aspose.Cells 将 Excel 文件保存为不同的格式吗？**
-   - 是的，Aspose.Cells 支持多种输出格式，包括 XLSX、PDF、CSV 等。
+**使用 Aspose.Cells 所需的 Java 最低版本是多少？**  
+建议使用 JDK 8 或更高版本。
+
+**我可以使用 Aspose.Cells 将 Excel 文件保存为不同的格式吗？**  
+是的，Aspose.Cells 支持多种输出格式，包括 XLSX、PDF、CSV 等。

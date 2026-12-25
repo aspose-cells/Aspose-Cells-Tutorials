@@ -146,16 +146,20 @@ Seguendo questa guida, hai imparato a rimuovere i riquadri dai fogli Excel utili
 
 ## Sezione FAQ
 
-1. **Come faccio a installare Aspose.Cells per .NET?**
-   - Utilizzare il comando .NET CLI `dotnet add package Aspose.Cells` o la console del gestore pacchetti con `Install-Package Aspose.Cells`.
-2. **Posso rimuovere riquadri da più fogli di lavoro contemporaneamente?**
-   - Sì, esegui un ciclo su ogni foglio di lavoro utilizzando `Workbook.Worksheets` e applicare `RemoveSplit()` a ciascuno.
-3. **Cosa succede se il mio file Excel è protetto da password?**
-   - È necessario fornire la password quando si carica la cartella di lavoro: `new Workbook("path", new LoadOptions { Password = "yourpassword" });`.
-4. **Come posso gestire in modo efficiente set di dati di grandi dimensioni con Aspose.Cells?**
-   - Ottimizza il tuo codice gestendo l'utilizzo della memoria, elaborando i dati in batch e riducendo al minimo le operazioni sui file.
-5. **Esiste un modo per automatizzare la rimozione dei riquadri su più file?**
-   - Sì, implementa un ciclo nella tua applicazione C# che esegue un'iterazione su una directory di file Excel, applicando il `RemoveSplit()` metodo per ciascuno.
+**Come faccio a installare Aspose.Cells per .NET?**  
+Utilizzare il comando .NET CLI `dotnet add package Aspose.Cells` o la console del gestore pacchetti con `Install-Package Aspose.Cells`.
+
+**Posso rimuovere riquadri da più fogli di lavoro contemporaneamente?**  
+Sì, esegui un ciclo su ogni foglio di lavoro utilizzando `Workbook.Worksheets` e applicare `RemoveSplit()` a ciascuno.
+
+**Cosa succede se il mio file Excel è protetto da password?**  
+È necessario fornire la password quando si carica la cartella di lavoro: `new Workbook("path", new LoadOptions { Password = "yourpassword" });`.
+
+**Come posso gestire in modo efficiente set di dati di grandi dimensioni con Aspose.Cells?**  
+Ottimizza il tuo codice gestendo l'utilizzo della memoria, elaborando i dati in batch e riducendo al minimo le operazioni sui file.
+
+**Esiste un modo per automatizzare la rimozione dei riquadri su più file?**  
+Sì, implementa un ciclo nella tua applicazione C# che esegue un'iterazione su una directory di file Excel, applicando il `RemoveSplit()` metodo per ciascuno.
 
 ## Risorse
 - [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/net/)

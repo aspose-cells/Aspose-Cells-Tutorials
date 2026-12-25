@@ -165,9 +165,12 @@ workbook.save(outDir + "/HTCPChart_out.xls", SaveFormat.EXCEL_97_TO_2003);
 Bằng cách làm theo hướng dẫn này, bạn đã học cách tạo, cấu hình và tùy chỉnh biểu đồ hình tròn trong Excel bằng Aspose.Cells for Java. Thư viện mạnh mẽ này cho phép các nhà phát triển tích hợp các chức năng bảng tính nâng cao trong các ứng dụng Java của họ một cách liền mạch.
 Để khám phá sâu hơn, hãy cân nhắc tìm hiểu các loại biểu đồ khác hoặc mở rộng khả năng thao tác dữ liệu của bạn bằng các tính năng bổ sung do Aspose.Cells cung cấp.
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể sử dụng Aspose.Cells miễn phí không?**
-   - Có, có bản dùng thử miễn phí. Để có quyền truy cập đầy đủ tính năng mà không bị giới hạn, bạn có thể đăng ký giấy phép tạm thời.
-2. **Có thể tạo các loại biểu đồ khác bằng Aspose.Cells không?**
-   - Chắc chắn rồi! Bạn có thể tạo biểu đồ thanh, biểu đồ đường và nhiều hơn nữa bằng cách điều chỉnh `ChartType`.
-3. **Làm thế nào để xử lý các tập dữ liệu lớn trong Excel bằng Java?**
-   - Sử dụng các kỹ thuật tải dữ liệu hiệu quả và cân nhắc phát trực tuyến đối với các tệp rất lớn.
+
+**Tôi có thể sử dụng Aspose.Cells miễn phí không?**  
+Có, có bản dùng thử miễn phí. Để có quyền truy cập đầy đủ tính năng mà không bị giới hạn, bạn có thể đăng ký giấy phép tạm thời.
+
+**Có thể tạo các loại biểu đồ khác bằng Aspose.Cells không?**  
+Chắc chắn rồi! Bạn có thể tạo biểu đồ thanh, biểu đồ đường và nhiều hơn nữa bằng cách điều chỉnh `ChartType`.
+
+**Làm thế nào để xử lý các tập dữ liệu lớn trong Excel bằng Java?**  
+Sử dụng các kỹ thuật tải dữ liệu hiệu quả và cân nhắc phát trực tuyến đối với các tệp rất lớn.

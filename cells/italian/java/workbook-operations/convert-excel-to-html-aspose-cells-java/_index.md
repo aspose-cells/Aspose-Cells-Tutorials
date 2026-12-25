@@ -144,20 +144,20 @@ Pronti a provarlo? Implementate questa soluzione nei vostri progetti oggi stesso
 
 ## Sezione FAQ
 
-1. **A cosa serve Aspose.Cells per Java?**
-   - Si tratta di una libreria per l'elaborazione di file Excel, che offre funzionalità quali la lettura, la scrittura e la conversione in vari formati, tra cui HTML.
+**A cosa serve Aspose.Cells per Java?**  
+Si tratta di una libreria per l'elaborazione di file Excel, che offre funzionalità quali la lettura, la scrittura e la conversione in vari formati, tra cui HTML.
 
-2. **Posso convertire più fogli di lavoro contemporaneamente?**
-   - Sì, configurando HtmlSaveOptions puoi gestire il modo in cui ogni foglio viene esportato in HTML.
+**Posso convertire più fogli di lavoro contemporaneamente?**  
+Sì, configurando HtmlSaveOptions puoi gestire il modo in cui ogni foglio viene esportato in HTML.
 
-3. **Come posso gestire in modo efficiente file Excel di grandi dimensioni?**
-   - Utilizzare strategie di gestione della memoria e prendere in considerazione lo streaming dei dati quando si gestiscono set di dati di grandi dimensioni.
+**Come posso gestire in modo efficiente file Excel di grandi dimensioni?**  
+Utilizzare strategie di gestione della memoria e prendere in considerazione lo streaming dei dati quando si gestiscono set di dati di grandi dimensioni.
 
-4. **Cosa succede se il mio processo di conversione fallisce?**
-   - Assicurati che tutti i percorsi dei file siano corretti e che le autorizzazioni siano sufficienti. Esamina i log degli errori per problemi specifici.
+**Cosa succede se il mio processo di conversione fallisce?**  
+Assicurati che tutti i percorsi dei file siano corretti e che le autorizzazioni siano sufficienti. Esamina i log degli errori per problemi specifici.
 
-5. **Esiste un modo per definire lo stile dell'output HTML?**
-   - Sì, usa CSS nei tuoi file HTML o manipola HtmlSaveOptions per avere un maggiore controllo sull'aspetto.
+**Esiste un modo per definire lo stile dell'output HTML?**  
+Sì, usa CSS nei tuoi file HTML o manipola HtmlSaveOptions per avere un maggiore controllo sull'aspetto.
 
 ## Risorse
 

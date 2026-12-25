@@ -142,16 +142,21 @@ Je beheerst nu de toegang tot niet-primitieve vormen met Aspose.Cells voor .NET.
 Klaar om dieper te duiken? Probeer deze oplossingen vandaag nog in uw projecten te implementeren!
 
 ## FAQ-sectie
-1. **Wat is een niet-primitieve vorm in Excel?**
-   - Niet-primitieve vormen zijn complexe grafische afbeeldingen die verder gaan dan eenvoudige geometrische vormen, waardoor ingewikkelde ontwerpen mogelijk zijn.
-2. **Hoe verwerk ik grote Excel-bestanden met veel vormen met Aspose.Cells?**
-   - Optimaliseer door vormen in batches te verwerken en gebruik te maken van de cachefuncties van Aspose.
-3. **Kunnen niet-primitieve vormen bewerkt worden nadat ze via Aspose.Cells zijn geopend?**
-   - Ja, u kunt eigenschappen zoals grootte en positie wijzigen nadat u ze hebt geopend.
-4. **Wat moet ik doen als mijn vorm niet als niet-primitief wordt herkend?**
-   - Controleer het vormtype met behulp van `AutoShapeType` en zorg ervoor dat deze correct is gedefinieerd in Excel.
-5. **Zijn er beperkingen bij het openen van vormen met Aspose.Cells?**
-   - Hoewel Aspose.Cells uitgebreid is, biedt het mogelijk beperkte ondersteuning voor zeer complexe of aangepaste afbeeldingen die buiten de standaardhulpmiddelen zijn gemaakt.
+
+**Wat is een niet-primitieve vorm in Excel?**  
+Niet-primitieve vormen zijn complexe grafische afbeeldingen die verder gaan dan eenvoudige geometrische vormen, waardoor ingewikkelde ontwerpen mogelijk zijn.
+
+**Hoe verwerk ik grote Excel-bestanden met veel vormen met Aspose.Cells?**  
+Optimaliseer door vormen in batches te verwerken en gebruik te maken van de cachefuncties van Aspose.
+
+**Kunnen niet-primitieve vormen bewerkt worden nadat ze via Aspose.Cells zijn geopend?**  
+Ja, u kunt eigenschappen zoals grootte en positie wijzigen nadat u ze hebt geopend.
+
+**Wat moet ik doen als mijn vorm niet als niet-primitief wordt herkend?**  
+Controleer het vormtype met behulp van `AutoShapeType` en zorg ervoor dat deze correct is gedefinieerd in Excel.
+
+**Zijn er beperkingen bij het openen van vormen met Aspose.Cells?**  
+Hoewel Aspose.Cells uitgebreid is, biedt het mogelijk beperkte ondersteuning voor zeer complexe of aangepaste afbeeldingen die buiten de standaardhulpmiddelen zijn gemaakt.
 
 ## Bronnen
 - [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/)

@@ -136,16 +136,21 @@ Dzięki temu przewodnikowi uzyskasz cenne informacje na temat optymalizacji wykr
 Kolejne kroki obejmują eksplorację bardziej zaawansowanych funkcji Aspose.Cells lub integrację tego rozwiązania z innymi systemami biznesowymi w celu uzyskania lepszych możliwości wizualizacji danych.
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.Cells .NET?**
-   - Potężna biblioteka do zarządzania plikami Excela i manipulowania nimi w aplikacjach .NET, oferująca rozbudowane funkcje wykraczające poza podstawowe operacje programu Excel.
-2. **Czy mogę dynamicznie zmieniać rozmiar wykresów zależnie od rozmiaru zawartości?**
-   - Tak, możesz skonfigurować elementy wykresu, takie jak etykiety danych, aby dynamicznie dopasowywały zawartość, korzystając z `IsResizeShapeToFitText` nieruchomość.
-3. **Jak obsługiwać duże zbiory danych za pomocą Aspose.Cells?**
-   - Warto przetwarzać dane w blokach i wykorzystywać wydajne struktury danych, aby skutecznie zarządzać wykorzystaniem pamięci.
-4. **Czy istnieją jakieś ograniczenia przy zapisywaniu skoroszytów ze zoptymalizowanymi wykresami?**
-   - Upewnij się, że katalog wyjściowy ma odpowiednie uprawnienia zapisu; w przeciwnym razie mogą wystąpić problemy z dostępem do plików.
-5. **Jakie opcje wsparcia są dostępne, jeśli napotkam trudności?**
-   - Aspose udostępnia kompleksową dokumentację i pomocne forum społeczności ułatwiające rozwiązywanie problemów ([Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)).
+
+**Czym jest Aspose.Cells .NET?**  
+Potężna biblioteka do zarządzania plikami Excela i manipulowania nimi w aplikacjach .NET, oferująca rozbudowane funkcje wykraczające poza podstawowe operacje programu Excel.
+
+**Czy mogę dynamicznie zmieniać rozmiar wykresów zależnie od rozmiaru zawartości?**  
+Tak, możesz skonfigurować elementy wykresu, takie jak etykiety danych, aby dynamicznie dopasowywały zawartość, korzystając z `IsResizeShapeToFitText` nieruchomość.
+
+**Jak obsługiwać duże zbiory danych za pomocą Aspose.Cells?**  
+Warto przetwarzać dane w blokach i wykorzystywać wydajne struktury danych, aby skutecznie zarządzać wykorzystaniem pamięci.
+
+**Czy istnieją jakieś ograniczenia przy zapisywaniu skoroszytów ze zoptymalizowanymi wykresami?**  
+Upewnij się, że katalog wyjściowy ma odpowiednie uprawnienia zapisu; w przeciwnym razie mogą wystąpić problemy z dostępem do plików.
+
+**Jakie opcje wsparcia są dostępne, jeśli napotkam trudności?**  
+Aspose udostępnia kompleksową dokumentację i pomocne forum społeczności ułatwiające rozwiązywanie problemów ([Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)).
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/cells/net/)

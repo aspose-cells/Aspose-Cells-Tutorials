@@ -160,16 +160,21 @@ Dans ce tutoriel, vous avez appris à exploiter Aspose.Cells pour Java pour impl
 Les prochaines étapes incluent l’expérimentation d’autres fonctionnalités d’Aspose.Cells ou son intégration dans vos projets existants pour une gestion transparente des données.
 
 ## Section FAQ
-1. **Qu'est-ce qu'un filtre de charge personnalisé ?**
-   - Un filtre de chargement personnalisé vous permet de contrôler les parties d'un classeur Excel qui sont chargées, améliorant ainsi l'efficacité.
-2. **Puis-je exporter des feuilles de calcul dans des formats autres que PNG ?**
-   - Oui, Aspose.Cells prend en charge différents types d'images ; ajustez le `setImageType` paramètre en conséquence.
-3. **Comment gérer efficacement les fichiers Excel volumineux ?**
-   - Utilisez des filtres de chargement personnalisés pour charger uniquement les données nécessaires et gérer efficacement les paramètres de mémoire.
-4. **Est-il possible d'appliquer plusieurs filtres simultanément ?**
-   - Absolument, configurez plusieurs conditions dans le `startSheet` méthode de contrôle global.
-5. **Que dois-je faire si mon classeur ne se charge pas correctement ?**
-   - Vérifiez vos configurations de filtre et assurez-vous que les chemins d’accès aux fichiers sont corrects.
+
+**Qu'est-ce qu'un filtre de charge personnalisé ?**  
+Un filtre de chargement personnalisé vous permet de contrôler les parties d'un classeur Excel qui sont chargées, améliorant ainsi l'efficacité.
+
+**Puis-je exporter des feuilles de calcul dans des formats autres que PNG ?**  
+Oui, Aspose.Cells prend en charge différents types d'images ; ajustez le `setImageType` paramètre en conséquence.
+
+**Comment gérer efficacement les fichiers Excel volumineux ?**  
+Utilisez des filtres de chargement personnalisés pour charger uniquement les données nécessaires et gérer efficacement les paramètres de mémoire.
+
+**Est-il possible d'appliquer plusieurs filtres simultanément ?**  
+Absolument, configurez plusieurs conditions dans le `startSheet` méthode de contrôle global.
+
+**Que dois-je faire si mon classeur ne se charge pas correctement ?**  
+Vérifiez vos configurations de filtre et assurez-vous que les chemins d’accès aux fichiers sont corrects.
 
 ## Ressources
 - [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/java/)

@@ -144,20 +144,20 @@ Bu çözümü bir sonraki projenizde uygulamayı deneyin ve belge erişilebilirl
 
 ## SSS Bölümü
 
-1. **Java için Aspose.Cells nedir?**
-   - Excel'den PDF'e dosya formatı dönüşümlerine olanak sağlayan, erişilebilirlik uyumluluğu gibi gelişmiş seçeneklere sahip güçlü bir kütüphanedir.
+**Java için Aspose.Cells nedir?**  
+Excel'den PDF'e dosya formatı dönüşümlerine olanak sağlayan, erişilebilirlik uyumluluğu gibi gelişmiş seçeneklere sahip güçlü bir kütüphanedir.
 
-2. **Aspose.Cells ile büyük dosyaları nasıl verimli bir şekilde işleyebilirim?**
-   - JVM'nizin bellek tahsisini artırın ve kaynakları etkili bir şekilde yönetmek için verimli veri yapıları kullanın.
+**Aspose.Cells ile büyük dosyaları nasıl verimli bir şekilde işleyebilirim?**  
+JVM'nizin bellek tahsisini artırın ve kaynakları etkili bir şekilde yönetmek için verimli veri yapıları kullanın.
 
-3. **Çıktı PDF'yi daha fazla özelleştirebilir miyim?**
-   - Evet, `PdfSaveOptions` uyumluluk seviyelerinden şifreleme seçeneklerine kadar çıktıyı ayarlamak için geniş bir ayar yelpazesi sunar.
+**Çıktı PDF'yi daha fazla özelleştirebilir miyim?**  
+Evet, `PdfSaveOptions` uyumluluk seviyelerinden şifreleme seçeneklerine kadar çıktıyı ayarlamak için geniş bir ayar yelpazesi sunar.
 
-4. **Uygulama sırasında sorunla karşılaşırsam destek var mı?**
-   - Aspose, sorun giderme ve tavsiyeler için kapsamlı dokümantasyon ve bir topluluk forumu sağlar.
+**Uygulama sırasında sorunla karşılaşırsam destek var mı?**  
+Aspose, sorun giderme ve tavsiyeler için kapsamlı dokümantasyon ve bir topluluk forumu sağlar.
 
-5. **Aspose.Cells'i kullanmanın herhangi bir maliyeti var mı?**
-   - Ücretsiz deneme imkânı sunmasına rağmen, sürekli kullanım için değerlendirme amaçlı lisans satın alınması veya geçici lisans edinilmesi gerekiyor.
+**Aspose.Cells'i kullanmanın herhangi bir maliyeti var mı?**  
+Ücretsiz deneme imkânı sunmasına rağmen, sürekli kullanım için değerlendirme amaçlı lisans satın alınması veya geçici lisans edinilmesi gerekiyor.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/java/)

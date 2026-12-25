@@ -142,16 +142,21 @@ Ebben az oktatóanyagban megtanultad, hogyan hozhatsz létre és konfigurálhats
 **Cselekvésre ösztönzés:** Próbáld ki ezt a megoldást a következő projektedben, hogy egyszerűsítsd az Excel munkafolyamataidat!
 
 ## GYIK szekció
-1. **Hogyan telepíthetem az Aspose.Cells for .NET-et?**
-   - Használja a NuGet csomagkezelőt vagy a .NET CLI parancsot `dotnet add package Aspose.Cells`.
-2. **Kiszámíthatok összegeket az összegeken kívül?**
-   - Igen, különböző típusokat használhat, például átlagot, darabszámot, min., max. stb. a beállítással. `TotalsCalculation` kívánt módszerhez.
-3. **Milyen előnyei vannak a List Objects használatának Excelben az Aspose.Cells-szel?**
-   - Beépített funkciókat kínálnak, mint például a szűrés és a rendezés, ami hatékonyabbá teszi az adatkezelést.
-4. **Szükségem van licencre az Aspose.Cells összes funkciójához?**
-   - A próbaverzió korlátain túlmutató összes funkció feloldásához ideiglenes vagy megvásárolt licenc szükséges.
-5. **Integrálhatom az Aspose.Cells-t más rendszerekkel?**
-   - Igen, támogatja az adatbázisokkal és különféle adatforrásokkal való integrációt a .NET alkalmazások fokozott automatizálása érdekében.
+
+**Hogyan telepíthetem az Aspose.Cells for .NET-et?**  
+Használja a NuGet csomagkezelőt vagy a .NET CLI parancsot `dotnet add package Aspose.Cells`.
+
+**Kiszámíthatok összegeket az összegeken kívül?**  
+Igen, különböző típusokat használhat, például átlagot, darabszámot, min., max. stb. a beállítással. `TotalsCalculation` kívánt módszerhez.
+
+**Milyen előnyei vannak a List Objects használatának Excelben az Aspose.Cells-szel?**  
+Beépített funkciókat kínálnak, mint például a szűrés és a rendezés, ami hatékonyabbá teszi az adatkezelést.
+
+**Szükségem van licencre az Aspose.Cells összes funkciójához?**  
+A próbaverzió korlátain túlmutató összes funkció feloldásához ideiglenes vagy megvásárolt licenc szükséges.
+
+**Integrálhatom az Aspose.Cells-t más rendszerekkel?**  
+Igen, támogatja az adatbázisokkal és különféle adatforrásokkal való integrációt a .NET alkalmazások fokozott automatizálása érdekében.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

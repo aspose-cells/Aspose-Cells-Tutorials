@@ -178,20 +178,20 @@ Khám phá thêm nhiều tính năng khác do Aspose.Cells cung cấp hoặc tí
 
 ## Phần Câu hỏi thường gặp
 
-1. **Điều kiện tiên quyết để sử dụng Aspose.Cells là gì?**
-   - Cần có môi trường Java hoạt động và kiến thức cơ bản về các thao tác trên Excel.
+**Điều kiện tiên quyết để sử dụng Aspose.Cells là gì?**  
+Cần có môi trường Java hoạt động và kiến thức cơ bản về các thao tác trên Excel.
 
-2. **Tôi phải xử lý lỗi như thế nào khi đăng ký hàm bổ trợ?**
-   - Đảm bảo đường dẫn tệp là chính xác và tên hàm khớp chính xác với tên trong phần bổ trợ của bạn.
+**Tôi phải xử lý lỗi như thế nào khi đăng ký hàm bổ trợ?**  
+Đảm bảo đường dẫn tệp là chính xác và tên hàm khớp chính xác với tên trong phần bổ trợ của bạn.
 
-3. **Tôi có thể sử dụng tính năng này cho các dự án .NET không?**
-   - Hướng dẫn này tập trung vào Aspose.Cells cho Java; tuy nhiên, chức năng tương tự cũng có trong Aspose.Cells cho .NET.
+**Tôi có thể sử dụng tính năng này cho các dự án .NET không?**  
+Hướng dẫn này tập trung vào Aspose.Cells cho Java; tuy nhiên, chức năng tương tự cũng có trong Aspose.Cells cho .NET.
 
-4. **Tôi có thể tìm thêm ví dụ về cách sử dụng hàm Excel trong Java ở đâu?**
-   - Các [Tài liệu Aspose](https://reference.aspose.com/cells/java/) cung cấp hướng dẫn và mẫu mã chi tiết.
+**Tôi có thể tìm thêm ví dụ về cách sử dụng hàm Excel trong Java ở đâu?**  
+Các [Tài liệu Aspose](https://reference.aspose.com/cells/java/) cung cấp hướng dẫn và mẫu mã chi tiết.
 
-5. **Tôi phải làm gì nếu chức năng không thực thi như mong đợi?**
-   - Kiểm tra lại cú pháp công thức của bạn, đảm bảo tiện ích bổ sung được tải đúng cách và xác minh bất kỳ sự phụ thuộc nào mà nó có thể có.
+**Tôi phải làm gì nếu chức năng không thực thi như mong đợi?**  
+Kiểm tra lại cú pháp công thức của bạn, đảm bảo tiện ích bổ sung được tải đúng cách và xác minh bất kỳ sự phụ thuộc nào mà nó có thể có.
 
 ## Tài nguyên
 

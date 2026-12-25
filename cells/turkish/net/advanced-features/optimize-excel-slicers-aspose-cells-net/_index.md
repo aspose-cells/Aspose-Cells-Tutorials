@@ -159,20 +159,20 @@ Bu eğitimde, Aspose.Cells for .NET kullanarak Excel dilimleyicilerini nasıl op
 
 ## SSS Bölümü
 
-1. **Aspose.Cells for .NET nedir?**
-   - .NET ortamlarında Excel dosyalarını programlı olarak yönetmek için güçlü bir kütüphane.
+**Aspose.Cells for .NET nedir?**  
+.NET ortamlarında Excel dosyalarını programlı olarak yönetmek için güçlü bir kütüphane.
 
-2. **Projem için Aspose.Cells'i nasıl kurarım?**
-   - Bağımlılık olarak eklemek için .NET CLI veya Paket Yöneticisini kullanın.
+**Projem için Aspose.Cells'i nasıl kurarım?**  
+Bağımlılık olarak eklemek için .NET CLI veya Paket Yöneticisini kullanın.
 
-3. **Aspose.Cells ile büyük çalışma kitaplarını verimli bir şekilde yönetebilir miyim?**
-   - Evet, bellek yönetimi ve kaynak kullanımı konusunda en iyi uygulamaları takip ederek.
+**Aspose.Cells ile büyük çalışma kitaplarını verimli bir şekilde yönetebilir miyim?**  
+Evet, bellek yönetimi ve kaynak kullanımı konusunda en iyi uygulamaları takip ederek.
 
-4. **Aspose.Cells kullanımına dair daha fazla örneği nerede bulabilirim?**
-   - Resmi dokümanları ve kod örneklerini web sitelerinden kontrol edin.
+**Aspose.Cells kullanımına dair daha fazla örneği nerede bulabilirim?**  
+Resmi dokümanları ve kod örneklerini web sitelerinden kontrol edin.
 
-5. **Dilimleyicileri yapılandırırken sorunlarla karşılaşırsam ne olur?**
-   - SSS'ye bakın veya topluluk forumlarından destek alın.
+**Dilimleyicileri yapılandırırken sorunlarla karşılaşırsam ne olur?**  
+SSS'ye bakın veya topluluk forumlarından destek alın.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/cells/net/)

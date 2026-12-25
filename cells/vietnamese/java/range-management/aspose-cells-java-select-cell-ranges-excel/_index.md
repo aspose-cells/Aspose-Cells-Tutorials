@@ -122,16 +122,22 @@ Việc tuân thủ các biện pháp quản lý bộ nhớ Java tốt nhất s�
 Trong hướng dẫn này, bạn đã học cách sử dụng Aspose.Cells for Java để chọn các phạm vi ô cụ thể trong bảng tính Excel. Bằng cách làm theo các bước này, bạn có thể tự động hóa các tác vụ bảng tính và tích hợp chúng vào các hệ thống lớn hơn một cách hiệu quả.
 Để khám phá thêm, hãy thử thao tác các kiểu dữ liệu khác nhau hoặc tích hợp giải pháp của bạn với các ứng dụng khác. Nếu bạn có thắc mắc, hãy khám phá các tài nguyên được cung cấp bên dưới.
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để cài đặt Aspose.Cells cho Java trong Eclipse?**
-   - Thêm phụ thuộc Maven vào `pom.xml`và Eclipse sẽ xử lý phần còn lại.
-2. **Cái gì làm `selectRange` phương pháp làm gì?**
-   - Nó chọn một phạm vi ô cụ thể, cho phép thực hiện thao tác hoặc định dạng.
-3. **Tôi có thể sử dụng Aspose.Cells mà không cần mua giấy phép không?**
-   - Có, nhưng có giới hạn. Hãy cân nhắc việc xin giấy phép tạm thời cho các tính năng mở rộng.
-4. **Làm thế nào để tối ưu hóa hiệu suất khi làm việc với các tệp Excel lớn?**
-   - Chỉ tải các bảng tính cần thiết và giảm thiểu các thao tác dựa trên phạm vi.
-5. **Tôi có thể tìm tài liệu chi tiết hơn về Aspose.Cells ở đâu?**
-   - Ghé thăm [Tài liệu Java Aspose.Cells](https://reference.aspose.com/cells/java/) để có hướng dẫn toàn diện.
+
+**Làm thế nào để cài đặt Aspose.Cells cho Java trong Eclipse?**  
+Thêm phụ thuộc Maven vào `pom.xml`và Eclipse sẽ xử lý phần còn lại.
+
+**Cái gì làm `selectRange` phương pháp làm gì?**  
+Nó chọn một phạm vi ô cụ thể, cho phép thực hiện thao tác hoặc định dạng.
+
+**Tôi có thể sử dụng Aspose.Cells mà không cần mua giấy phép không?**  
+Có, nhưng có giới hạn. Hãy cân nhắc việc xin giấy phép tạm thời cho các tính năng mở rộng.
+
+**Làm thế nào để tối ưu hóa hiệu suất khi làm việc với các tệp Excel lớn?**  
+Chỉ tải các bảng tính cần thiết và giảm thiểu các thao tác dựa trên phạm vi.
+
+**Tôi có thể tìm tài liệu chi tiết hơn về Aspose.Cells ở đâu?**  
+Ghé thăm [Tài liệu Java Aspose.Cells](https://reference.aspose.com/cells/java/) để có hướng dẫn toàn diện.
+
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu tham khảo Java Aspose.Cells](https://reference.aspose.com/cells/java/)
 - **Tải xuống:** [Bản phát hành mới nhất](https://releases.aspose.com/cells/java/)

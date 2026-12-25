@@ -159,16 +159,21 @@ Sie haben gelernt, wie Sie Aspose.Cells für .NET nutzen, um Arbeitsmappenvorgä
 Zu den nächsten Schritten könnte die Integration dieser Automatisierungsaufgaben in größere Arbeitsabläufe oder die Erkundung anderer erweiterter Excel-Operationen gehören, die von der Bibliothek unterstützt werden.
 
 ## FAQ-Bereich
-1. **Was ist die Hauptverwendung von Aspose.Cells für .NET?**
-   - Es wird verwendet, um Excel-Dateien programmgesteuert zu automatisieren und zu bearbeiten und so die Produktivität bei Datenverwaltungsaufgaben zu steigern.
-2. **Wie kann ich Zwischensummennamen in verschiedenen Sprachen anpassen?**
-   - Implementieren Sie eine benutzerdefinierte `GlobalizationSettings` Klasse und Override-Methoden wie `GetTotalName`.
-3. **Welche Leistungsaspekte sollte ich berücksichtigen?**
-   - Effizientes Speichermanagement und minimale Vorgänge sind beim Umgang mit großen Excel-Dateien entscheidend.
-4. **Kann Aspose.Cells komplexe Berechnungen innerhalb von Arbeitsmappen verarbeiten?**
-   - Ja, es unterstützt eine breite Palette von Funktionen, einschließlich Zwischensummenberechnungen und benutzerdefinierter Formeln.
-5. **Wo finde ich zusätzliche Ressourcen, um mehr über Aspose.Cells zu erfahren?**
-   - Besuchen Sie die [Aspose.Cells .NET-Dokumente](https://reference.aspose.com/cells/net/) und erkunden Sie die verfügbaren [Downloads](https://releases.aspose.com/cells/net/).
+
+**Was ist die Hauptverwendung von Aspose.Cells für .NET?**  
+Es wird verwendet, um Excel-Dateien programmgesteuert zu automatisieren und zu bearbeiten und so die Produktivität bei Datenverwaltungsaufgaben zu steigern.
+
+**Wie kann ich Zwischensummennamen in verschiedenen Sprachen anpassen?**  
+Implementieren Sie eine benutzerdefinierte `GlobalizationSettings` Klasse und Override-Methoden wie `GetTotalName`.
+
+**Welche Leistungsaspekte sollte ich berücksichtigen?**  
+Effizientes Speichermanagement und minimale Vorgänge sind beim Umgang mit großen Excel-Dateien entscheidend.
+
+**Kann Aspose.Cells komplexe Berechnungen innerhalb von Arbeitsmappen verarbeiten?**  
+Ja, es unterstützt eine breite Palette von Funktionen, einschließlich Zwischensummenberechnungen und benutzerdefinierter Formeln.
+
+**Wo finde ich zusätzliche Ressourcen, um mehr über Aspose.Cells zu erfahren?**  
+Besuchen Sie die [Aspose.Cells .NET-Dokumente](https://reference.aspose.com/cells/net/) und erkunden Sie die verfügbaren [Downloads](https://releases.aspose.com/cells/net/).
 
 ## Ressourcen
 - Dokumentation: [Aspose.Cells .NET-Dokumente](https://reference.aspose.com/cells/net/)

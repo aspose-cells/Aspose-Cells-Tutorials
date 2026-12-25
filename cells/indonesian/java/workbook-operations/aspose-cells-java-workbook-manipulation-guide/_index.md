@@ -170,20 +170,20 @@ Bereksperimenlah dengan fitur-fitur tambahan Aspose.Cells untuk membangun aplika
 
 ## GYIK szekció
 
-1. **Apa keuntungan menggunakan Aspose.Cells untuk Java?**
-   - Mengotomatiskan tugas Excel, meningkatkan produktivitas dengan mengurangi pekerjaan manual, dan terintegrasi secara mulus ke dalam aplikasi Java.
+**Apa keuntungan menggunakan Aspose.Cells untuk Java?**  
+Mengotomatiskan tugas Excel, meningkatkan produktivitas dengan mengurangi pekerjaan manual, dan terintegrasi secara mulus ke dalam aplikasi Java.
 
-2. **Használhatom az Aspose.Cells-t licenc nélkül?**
-   - Ya, Anda dapat memulai dengan uji coba gratis untuk mengevaluasi fitur-fiturnya sebelum membeli lisensi penuh.
+**Használhatom az Aspose.Cells-t licenc nélkül?**  
+Ya, Anda dapat memulai dengan uji coba gratis untuk mengevaluasi fitur-fiturnya sebelum membeli lisensi penuh.
 
-3. **Bagaimana cara menangani kumpulan data besar di Aspose.Cells?**
-   - Gunakan API streaming untuk pemrosesan dan manajemen memori yang efisien.
+**Bagaimana cara menangani kumpulan data besar di Aspose.Cells?**  
+Gunakan API streaming untuk pemrosesan dan manajemen memori yang efisien.
 
-4. **Apakah mungkin untuk memanipulasi file Excel yang disimpan di penyimpanan cloud?**
-   - Ya, integrasikan solusi penyimpanan cloud dengan Aspose.Cells menggunakan API mereka untuk manipulasi file yang lancar.
+**Apakah mungkin untuk memanipulasi file Excel yang disimpan di penyimpanan cloud?**  
+Ya, integrasikan solusi penyimpanan cloud dengan Aspose.Cells menggunakan API mereka untuk manipulasi file yang lancar.
 
-5. **Jenis format file apa yang didukung Aspose.Cells?**
-   - Mendukung berbagai format Excel termasuk XLS, XLSX, dan CSV antara lain.
+**Jenis format file apa yang didukung Aspose.Cells?**  
+Mendukung berbagai format Excel termasuk XLS, XLSX, dan CSV antara lain.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

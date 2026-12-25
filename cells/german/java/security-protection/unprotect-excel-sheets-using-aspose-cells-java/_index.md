@@ -148,16 +148,20 @@ Bereit für neue Herausforderungen? Implementieren Sie diese Lösung und erleben
 
 ## FAQ-Bereich
 
-1. **Kann ich den Schutz mehrerer Blätter gleichzeitig aufheben?**
-   - Ja, Durchschleifen `WorksheetCollection` um auf jedes Blatt einzeln zuzugreifen und den Schutz aufzuheben.
-2. **Was passiert, wenn das Passwort falsch ist?**
-   - Es wird eine Ausnahme ausgelöst. Behandeln Sie dieses Szenario mit der entsprechenden Fehlerbehandlungslogik.
-3. **Ist es möglich, ein Arbeitsblatt nach dem Entfernen des Schutzes wieder zu schützen?**
-   - Absolut! Verwenden `worksheet.protect("password")` um den Schutz erneut anzuwenden.
-4. **Kann ich Aspose.Cells ohne den Erwerb einer Lizenz für kommerzielle Zwecke nutzen?**
-   - Für die kommerzielle Nutzung über den Evaluierungszeitraum hinaus ist eine temporäre oder kostenpflichtige Lizenz erforderlich.
-5. **Was sind einige häufige Integrationsherausforderungen mit Aspose.Cells?**
-   - Die effiziente Handhabung großer Dateien und die Gewährleistung der Kompatibilität zwischen verschiedenen Excel-Versionen kann eine Herausforderung sein, ist mit den richtigen Best Practices jedoch machbar.
+**Kann ich den Schutz mehrerer Blätter gleichzeitig aufheben?**  
+Ja, Durchschleifen `WorksheetCollection` um auf jedes Blatt einzeln zuzugreifen und den Schutz aufzuheben.
+
+**Was passiert, wenn das Passwort falsch ist?**  
+Es wird eine Ausnahme ausgelöst. Behandeln Sie dieses Szenario mit der entsprechenden Fehlerbehandlungslogik.
+
+**Ist es möglich, ein Arbeitsblatt nach dem Entfernen des Schutzes wieder zu schützen?**  
+Absolut! Verwenden `worksheet.protect("password")` um den Schutz erneut anzuwenden.
+
+**Kann ich Aspose.Cells ohne den Erwerb einer Lizenz für kommerzielle Zwecke nutzen?**  
+Für die kommerzielle Nutzung über den Evaluierungszeitraum hinaus ist eine temporäre oder kostenpflichtige Lizenz erforderlich.
+
+**Was sind einige häufige Integrationsherausforderungen mit Aspose.Cells?**  
+Die effiziente Handhabung großer Dateien und die Gewährleistung der Kompatibilität zwischen verschiedenen Excel-Versionen kann eine Herausforderung sein, ist mit den richtigen Best Practices jedoch machbar.
 
 ## Ressourcen
 - [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/java/)

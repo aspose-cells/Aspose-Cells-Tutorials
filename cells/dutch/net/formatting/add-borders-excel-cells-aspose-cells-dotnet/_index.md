@@ -124,16 +124,22 @@ Het toevoegen van randen aan cellen met Aspose.Cells voor .NET is een eenvoudig 
 - Ontdek extra Aspose.Cells-functionaliteiten zoals grafieken en formules.
 **Klaar om je spreadsheets te verbeteren? Probeer vandaag nog randen toe te voegen met Aspose.Cells!**
 ## FAQ-sectie
-1. **Wat is Aspose.Cells voor .NET?**
-   - Een bibliotheek waarmee u Excel-bestanden in .NET-toepassingen kunt bewerken zonder dat u Microsoft Office hoeft te installeren.
-2. **Hoe voeg ik aangepaste randstijlen toe?**
-   - Gebruik `LineStyle` En `Color` eigenschappen binnen de `Style.Borders` array om randen aan te passen.
-3. **Kan Aspose.Cells grote Excel-bestanden efficiënt verwerken?**
-   - Ja, het biedt verschillende opties voor het optimaliseren van de prestaties bij grote datasets.
-4. **Waar kan ik aanvullende informatie over Aspose.Cells vinden?**
-   - Bezoek [Aspose-documentatie](https://reference.aspose.com/cells/net/) voor uitgebreide handleidingen en API-referenties.
-5. **Is er ondersteuning beschikbaar als ik problemen ondervind?**
-   - Ja, u kunt hulp zoeken op de [Aspose Forum](https://forum.aspose.com/c/cells/9).
+
+**Wat is Aspose.Cells voor .NET?**  
+Een bibliotheek waarmee u Excel-bestanden in .NET-toepassingen kunt bewerken zonder dat u Microsoft Office hoeft te installeren.
+
+**Hoe voeg ik aangepaste randstijlen toe?**  
+Gebruik `LineStyle` En `Color` eigenschappen binnen de `Style.Borders` array om randen aan te passen.
+
+**Kan Aspose.Cells grote Excel-bestanden efficiënt verwerken?**  
+Ja, het biedt verschillende opties voor het optimaliseren van de prestaties bij grote datasets.
+
+**Waar kan ik aanvullende informatie over Aspose.Cells vinden?**  
+Bezoek [Aspose-documentatie](https://reference.aspose.com/cells/net/) voor uitgebreide handleidingen en API-referenties.
+
+**Is er ondersteuning beschikbaar als ik problemen ondervind?**  
+Ja, u kunt hulp zoeken op de [Aspose Forum](https://forum.aspose.com/c/cells/9).
+
 ## Bronnen
 - **Documentatie**: Ontdek gedetailleerde gidsen op [Aspose-documentatie](https://reference.aspose.com/cells/net/)
 - **Download**: Aan de slag met Aspose.Cells van [hier](https://releases.aspose.com/cells/net/)

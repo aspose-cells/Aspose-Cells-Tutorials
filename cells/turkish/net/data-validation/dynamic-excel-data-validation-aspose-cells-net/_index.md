@@ -172,20 +172,21 @@ Artık Aspose.Cells for .NET kullanarak dinamik liste veri doğrulaması oluştu
 Çözümünüzü uygulamaya hazır mısınız? Belgelere göz atın [Burada](https://reference.aspose.com/cells/net/) Daha fazla ayrıntı için hemen Aspose.Cells'in yeteneklerini keşfetmeye başlayın!
 
 ## SSS Bölümü
-1. **Adlandırılmış bir aralığı dinamik olarak nasıl güncellerim?**
-   - Kullanmak `worksheet.Cells.RemoveRange()` yeniden tanımlamadan önce mevcut isimleri temizlemek.
 
-2. **Birden fazla çalışma sayfasında liste doğrulaması uygulayabilir miyim?**
-   - Evet, doğrulamaya ihtiyaç duyduğunuz her çalışma sayfası için işlemi tekrarlayın.
+**Adlandırılmış bir aralığı dinamik olarak nasıl güncellerim?**  
+Kullanmak `worksheet.Cells.RemoveRange()` yeniden tanımlamadan önce mevcut isimleri temizlemek.
 
-3. **Açılır listem büyükse ne olur?**
-   - Daha iyi performans için kategorilere ayırmayı veya hiyerarşik listeler kullanmayı düşünün.
+**Birden fazla çalışma sayfasında liste doğrulaması uygulayabilir miyim?**  
+Evet, doğrulamaya ihtiyaç duyduğunuz her çalışma sayfası için işlemi tekrarlayın.
 
-4. **Doğrulamaları uygularken hataları nasıl ele alırım?**
-   - İstisnaları yönetmek ve kullanıcıya geri bildirim sağlamak için try-catch bloklarını uygulayın.
+**Açılır listem büyükse ne olur?**  
+Daha iyi performans için kategorilere ayırmayı veya hiyerarşik listeler kullanmayı düşünün.
 
-5. **Aspose.Cells diğer dosya formatlarıyla çalışabilir mi?**
-   - Kesinlikle! XLSX, CSV, PDF ve daha fazlası dahil olmak üzere çeşitli formatları destekler.
+**Doğrulamaları uygularken hataları nasıl ele alırım?**  
+İstisnaları yönetmek ve kullanıcıya geri bildirim sağlamak için try-catch bloklarını uygulayın.
+
+**Aspose.Cells diğer dosya formatlarıyla çalışabilir mi?**  
+Kesinlikle! XLSX, CSV, PDF ve daha fazlası dahil olmak üzere çeşitli formatları destekler.
 
 Daha fazla yardım için katılın [Aspose Topluluk Forumu](https://forum.aspose.com/c/cells/9). Keyifli kodlamalar!
 

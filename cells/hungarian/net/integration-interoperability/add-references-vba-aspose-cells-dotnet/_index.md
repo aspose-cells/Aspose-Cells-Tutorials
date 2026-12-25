@@ -117,16 +117,21 @@ Ebben az oktatóanyagban megtanultad, hogyan adhatsz hozzá regisztrált hivatko
 **Cselekvésre ösztönzés**: Alkalmazd ezeket a lépéseket a projektedben még ma!
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells .NET-hez való használatának fő előnye?**
-   - Leegyszerűsíti az összetett feladatokat, például a VBA-projektekhez való hivatkozások hozzáadását, és fokozza az automatizálási képességeket.
-2. **Ingyenesen használhatom az Aspose.Cells-t?**
-   - Igen, ingyenes próbaverzióval kezdheti. Bővített funkciókért érdemes lehet ideiglenes vagy állandó licencet vásárolni.
-3. **Milyen gyakori problémák merülnek fel a regisztrált hivatkozások hozzáadásakor?**
-   - A DLL-ekhez vagy TLB-khez vezető helytelen elérési utak és az egyező GUID-k gyakori kihívást jelentenek.
-4. **Hogyan javítja az Aspose.Cells for .NET az Excel automatizálását?**
-   - Robusztus eszközöket biztosít külső könyvtárak integrálásához, feladatok automatizálásához és összetett adatok hatékony kezeléséhez.
-5. **Hol találok további forrásokat az Aspose.Cells-szel kapcsolatban?**
-   - Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/net/) vagy fedezzen fel további letöltéseket és támogatási fórumokat.
+
+**Mi az Aspose.Cells .NET-hez való használatának fő előnye?**  
+Leegyszerűsíti az összetett feladatokat, például a VBA-projektekhez való hivatkozások hozzáadását, és fokozza az automatizálási képességeket.
+
+**Ingyenesen használhatom az Aspose.Cells-t?**  
+Igen, ingyenes próbaverzióval kezdheti. Bővített funkciókért érdemes lehet ideiglenes vagy állandó licencet vásárolni.
+
+**Milyen gyakori problémák merülnek fel a regisztrált hivatkozások hozzáadásakor?**  
+A DLL-ekhez vagy TLB-khez vezető helytelen elérési utak és az egyező GUID-k gyakori kihívást jelentenek.
+
+**Hogyan javítja az Aspose.Cells for .NET az Excel automatizálását?**  
+Robusztus eszközöket biztosít külső könyvtárak integrálásához, feladatok automatizálásához és összetett adatok hatékony kezeléséhez.
+
+**Hol találok további forrásokat az Aspose.Cells-szel kapcsolatban?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/net/) vagy fedezzen fel további letöltéseket és támogatási fórumokat.
 
 ## Erőforrás
 - Dokumentáció: [Aspose.Cells .NET-hez dokumentáció](https://reference.aspose.com/cells/net/)

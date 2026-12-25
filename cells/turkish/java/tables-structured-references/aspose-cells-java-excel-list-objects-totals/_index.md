@@ -148,20 +148,20 @@ Sonraki adımlar, grafik oluşturma, gelişmiş biçimlendirme veya farklı dosy
 
 ## SSS Bölümü
 
-1. **Java için Aspose.Cells nedir?**
-   - Java uygulamalarında Excel dosyalarını programlı olarak yönetmenizi sağlayan güçlü bir kütüphanedir.
+**Java için Aspose.Cells nedir?**  
+Java uygulamalarında Excel dosyalarını programlı olarak yönetmenizi sağlayan güçlü bir kütüphanedir.
 
-2. **Aspose.Cells ile büyük veri kümelerini nasıl işlerim?**
-   - Performansı geliştirmek için bellek ayırmayı artırın ve akış özelliklerini kullanın.
+**Aspose.Cells ile büyük veri kümelerini nasıl işlerim?**  
+Performansı geliştirmek için bellek ayırmayı artırın ve akış özelliklerini kullanın.
 
-3. **Toplam hesaplama yöntemini özelleştirebilir miyim?**
-   - Evet, farklı sütunlar için TOPLA, ORTALAMA vb. çeşitli hesaplamalar ayarlayabilirsiniz.
+**Toplam hesaplama yöntemini özelleştirebilir miyim?**  
+Evet, farklı sütunlar için TOPLA, ORTALAMA vb. çeşitli hesaplamalar ayarlayabilirsiniz.
 
-4. **Projemde Aspose.Cells kurulumu sırasında karşılaşılan yaygın sorunlar nelerdir?**
-   - Doğru sürümlendirme ve kütüphane yollarının kullanıldığından emin olun; herhangi bir bağımlılık çakışması olup olmadığını kontrol edin.
+**Projemde Aspose.Cells kurulumu sırasında karşılaşılan yaygın sorunlar nelerdir?**  
+Doğru sürümlendirme ve kütüphane yollarının kullanıldığından emin olun; herhangi bir bağımlılık çakışması olup olmadığını kontrol edin.
 
-5. **Aspose.Cells ile liste nesnelerini kullanmaya ilişkin daha fazla örneği nerede bulabilirim?**
-   - Ziyaret edin [Aspose.Cells Java Belgeleri](https://reference.aspose.com/cells/java/) Ayrıntılı rehberler ve örnekler için.
+**Aspose.Cells ile liste nesnelerini kullanmaya ilişkin daha fazla örneği nerede bulabilirim?**  
+Ziyaret edin [Aspose.Cells Java Belgeleri](https://reference.aspose.com/cells/java/) Ayrıntılı rehberler ve örnekler için.
 
 ## Kaynaklar
 - **Belgeler:** [Aspose.Cells Java Belgeleri](https://reference.aspose.com/cells/java/)

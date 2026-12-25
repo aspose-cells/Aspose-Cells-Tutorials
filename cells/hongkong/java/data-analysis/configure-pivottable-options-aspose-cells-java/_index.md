@@ -141,16 +141,20 @@ wb.save("SettingPivotTableOption_out.xlsx");
 
 ## 常見問題部分
 
-1. **什麼是 Aspose.Cells？**
-   - 用於在 Java 應用程式中管理 Excel 文件的強大程式庫。
-2. **如何將空白儲存格顯示為“N/A”？**
-   - 使用 `setDisplayNullString(true)` 和 `setNullString("N/A")`。
-3. **我可以在沒有許可證的情況下使用 Aspose.Cells 嗎？**
-   - 是的，但有限制。考慮為擴展功能提供臨時或完整許可。
-4. **如果遇到問題，我可以在哪裡獲得支援？**
-   - 訪問 [Aspose 論壇](https://forum.aspose.com/c/cells/9) 獲得社區和官方支持。
-5. **Aspose.Cells 是否與所有 Excel 版本相容？**
-   - 是的，它支援多種 Excel 格式，包括 .xls 和 .xlsx。
+**什麼是 Aspose.Cells？**  
+用於在 Java 應用程式中管理 Excel 文件的強大程式庫。
+
+**如何將空白儲存格顯示為“N/A”？**  
+使用 `setDisplayNullString(true)` 和 `setNullString("N/A")`。
+
+**我可以在沒有許可證的情況下使用 Aspose.Cells 嗎？**  
+是的，但有限制。考慮為擴展功能提供臨時或完整許可。
+
+**如果遇到問題，我可以在哪裡獲得支援？**  
+訪問 [Aspose 論壇](https://forum.aspose.com/c/cells/9) 獲得社區和官方支持。
+
+**Aspose.Cells 是否與所有 Excel 版本相容？**  
+是的，它支援多種 Excel 格式，包括 .xls 和 .xlsx。
 
 ## 資源
 

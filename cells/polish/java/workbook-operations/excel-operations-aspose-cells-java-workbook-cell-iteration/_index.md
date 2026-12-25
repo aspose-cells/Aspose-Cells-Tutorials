@@ -162,20 +162,21 @@ Teraz powinieneś mieć solidne zrozumienie, jak ładować skoroszyty, iterować
 Zachęcamy Państwa do wypróbowania tych rozwiązań we własnych projektach!
 
 ## Sekcja FAQ (H2)
-1. **Jak zainstalować Aspose.Cells dla Java?**
-   - Możesz dodać go za pomocą Maven lub Gradle, jak pokazano w sekcji konfiguracji.
 
-2. **Czy mogę iterować po wielu arkuszach kalkulacyjnych?**
-   - Tak, użyj pętli, aby uzyskać dostęp do każdego arkusza kalkulacyjnego i zastosować metody iteracji komórek.
+**Jak zainstalować Aspose.Cells dla Java?**  
+Możesz dodać go za pomocą Maven lub Gradle, jak pokazano w sekcji konfiguracji.
 
-3. **Jaki jest najlepszy sposób obsługi dużych plików Excela?**
-   - Stosuj techniki przesyłania strumieniowego i efektywnego zarządzania pamięcią.
+**Czy mogę iterować po wielu arkuszach kalkulacyjnych?**  
+Tak, użyj pętli, aby uzyskać dostęp do każdego arkusza kalkulacyjnego i zastosować metody iteracji komórek.
 
-4. **Czy Aspose.Cells Java jest darmowy do użytku komercyjnego?**
-   - Dostępna jest wersja próbna. Do użytku komercyjnego wymagana jest licencja.
+**Jaki jest najlepszy sposób obsługi dużych plików Excela?**  
+Stosuj techniki przesyłania strumieniowego i efektywnego zarządzania pamięcią.
 
-5. **Jak debugować problemy z iteracją komórek?**
-   - Sprawdź definicje zakresów i upewnij się, że ładowanie skoroszytu przebiega prawidłowo.
+**Czy Aspose.Cells Java jest darmowy do użytku komercyjnego?**  
+Dostępna jest wersja próbna. Do użytku komercyjnego wymagana jest licencja.
+
+**Jak debugować problemy z iteracją komórek?**  
+Sprawdź definicje zakresów i upewnij się, że ładowanie skoroszytu przebiega prawidłowo.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/cells/java/)

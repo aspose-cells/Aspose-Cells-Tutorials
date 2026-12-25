@@ -139,20 +139,20 @@ Entdecken Sie erweiterte Funktionen von Aspose.Cells, indem Sie in die [Dokument
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Cells für .NET?**
-   - Eine leistungsstarke Bibliothek zur Excel-Dateibearbeitung in .NET, mit der Sie Excel-Dateien programmgesteuert erstellen und ändern können.
+**Was ist Aspose.Cells für .NET?**  
+Eine leistungsstarke Bibliothek zur Excel-Dateibearbeitung in .NET, mit der Sie Excel-Dateien programmgesteuert erstellen und ändern können.
 
-2. **Wie installiere ich Aspose.Cells mit NuGet?**
-   - Verwenden `dotnet add package Aspose.Cells` oder `PM> NuGet\Install-Package Aspose.Cells`.
+**Wie installiere ich Aspose.Cells mit NuGet?**  
+Verwenden `dotnet add package Aspose.Cells` oder `PM> NuGet\Install-Package Aspose.Cells`.
 
-3. **Kann ich mit Aspose.Cells mehrere Stile auf eine einzelne Zelle anwenden?**
-   - Ja, Sie können verschiedene Formatierungsoptionen anwenden, um Ihre Excel-Dateien zu verbessern.
+**Kann ich mit Aspose.Cells mehrere Stile auf eine einzelne Zelle anwenden?**  
+Ja, Sie können verschiedene Formatierungsoptionen anwenden, um Ihre Excel-Dateien zu verbessern.
 
-4. **Was soll ich tun, wenn die Verzeichniserstellung fehlschlägt?**
-   - Überprüfen Sie die Berechtigungen und stellen Sie sicher, dass der Pfad korrekt ist. Behandeln Sie Ausnahmen in Ihrem Code ordnungsgemäß.
+**Was soll ich tun, wenn die Verzeichniserstellung fehlschlägt?**  
+Überprüfen Sie die Berechtigungen und stellen Sie sicher, dass der Pfad korrekt ist. Behandeln Sie Ausnahmen in Ihrem Code ordnungsgemäß.
 
-5. **Wo finde ich weitere Ressourcen zur Verwendung von Aspose.Cells für .NET?**
-   - Besuchen Sie die [Aspose-Dokumentation](https://reference.aspose.com/cells/net/) für umfassende Anleitungen und Beispiele.
+**Wo finde ich weitere Ressourcen zur Verwendung von Aspose.Cells für .NET?**  
+Besuchen Sie die [Aspose-Dokumentation](https://reference.aspose.com/cells/net/) für umfassende Anleitungen und Beispiele.
 
 ## Ressourcen
 - **Dokumentation:** Detaillierte API-Referenzen finden Sie unter [Aspose-Dokumentation](https://reference.aspose.com/cells/net/).

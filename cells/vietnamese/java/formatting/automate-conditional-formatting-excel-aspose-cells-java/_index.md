@@ -157,16 +157,21 @@ Trong hướng dẫn này, bạn đã học cách sử dụng Aspose.Cells for J
 Các bước tiếp theo bao gồm thử nghiệm với các loại điều kiện khác nhau và khám phá các tính năng khác do thư viện Aspose.Cells cung cấp.
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Cells dành cho Java là gì?** 
-   Một thư viện mạnh mẽ để quản lý các tệp Excel theo chương trình trong Java.
-2. **Tôi có thể áp dụng nhiều quy tắc định dạng có điều kiện không?**
-   Có, bạn có thể thêm bao nhiêu quy tắc tùy ý bằng cách sử dụng `ConditionalFormattingCollection`.
-3. **Làm thế nào để xử lý các tập dữ liệu lớn bằng Aspose.Cells?**
-   Tối ưu hóa bằng cách giới hạn số điều kiện áp dụng và quản lý hiệu quả việc sử dụng bộ nhớ.
-4. **Sử dụng Aspose.Cells cho Java có mất phí không?**
-   Mặc dù cung cấp bản dùng thử miễn phí nhưng để sử dụng lâu dài, bạn cần phải mua giấy phép.
-5. **Tôi có thể tìm thêm tài nguyên về Aspose.Cells cho Java ở đâu?**
-   Ghé thăm [tài liệu chính thức](https://reference.aspose.com/cells/java/) và diễn đàn hỗ trợ.
+
+**Aspose.Cells dành cho Java là gì?**  
+Một thư viện mạnh mẽ để quản lý các tệp Excel theo chương trình trong Java.
+
+**Tôi có thể áp dụng nhiều quy tắc định dạng có điều kiện không?**  
+Có, bạn có thể thêm bao nhiêu quy tắc tùy ý bằng cách sử dụng `ConditionalFormattingCollection`.
+
+**Làm thế nào để xử lý các tập dữ liệu lớn bằng Aspose.Cells?**  
+Tối ưu hóa bằng cách giới hạn số điều kiện áp dụng và quản lý hiệu quả việc sử dụng bộ nhớ.
+
+**Sử dụng Aspose.Cells cho Java có mất phí không?**  
+Mặc dù cung cấp bản dùng thử miễn phí nhưng để sử dụng lâu dài, bạn cần phải mua giấy phép.
+
+**Tôi có thể tìm thêm tài nguyên về Aspose.Cells cho Java ở đâu?**  
+Ghé thăm [tài liệu chính thức](https://reference.aspose.com/cells/java/) và diễn đàn hỗ trợ.
 
 ## Tài nguyên
 - Tài liệu: [Tài liệu tham khảo Java Aspose.Cells](https://reference.aspose.com/cells/java/)

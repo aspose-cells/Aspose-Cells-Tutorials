@@ -175,16 +175,21 @@ Thử nghiệm bằng cách thêm các cấu trúc dấu trang phức tạp hơn
 **Kêu gọi hành động**:Hãy thử triển khai các giải pháp này vào dự án của bạn và xem chúng biến đổi khả năng truy cập dữ liệu như thế nào!
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để cài đặt Aspose.Cells cho Java?**
-   - Sử dụng Maven hoặc Gradle để bao gồm phần phụ thuộc như được hiển thị ở trên.
-2. **Tôi có thể sử dụng tính năng này với các phiên bản tệp Excel cũ hơn không?**
-   - Có, Aspose.Cells hỗ trợ nhiều định dạng và phiên bản tệp khác nhau.
-3. **Tôi phải làm sao nếu dấu trang của tôi không xuất hiện trong tệp PDF?**
-   - Đảm bảo rằng tùy chọn lưu của bạn được thiết lập chính xác để bao gồm dấu trang.
-4. **Làm thế nào tôi có thể quản lý các bảng tính Excel lớn một cách hiệu quả?**
-   - Tối ưu hóa cấu trúc dữ liệu và sử dụng các kỹ thuật quản lý bộ nhớ.
-5. **Có giới hạn về số lượng dấu trang phụ mà tôi có thể tạo không?**
-   - Không có giới hạn nghiêm ngặt, nhưng hãy cân nhắc đến khả năng đọc và tác động đến hiệu suất.
+
+**Làm thế nào để cài đặt Aspose.Cells cho Java?**  
+Sử dụng Maven hoặc Gradle để bao gồm phần phụ thuộc như được hiển thị ở trên.
+
+**Tôi có thể sử dụng tính năng này với các phiên bản tệp Excel cũ hơn không?**  
+Có, Aspose.Cells hỗ trợ nhiều định dạng và phiên bản tệp khác nhau.
+
+**Tôi phải làm sao nếu dấu trang của tôi không xuất hiện trong tệp PDF?**  
+Đảm bảo rằng tùy chọn lưu của bạn được thiết lập chính xác để bao gồm dấu trang.
+
+**Làm thế nào tôi có thể quản lý các bảng tính Excel lớn một cách hiệu quả?**  
+Tối ưu hóa cấu trúc dữ liệu và sử dụng các kỹ thuật quản lý bộ nhớ.
+
+**Có giới hạn về số lượng dấu trang phụ mà tôi có thể tạo không?**  
+Không có giới hạn nghiêm ngặt, nhưng hãy cân nhắc đến khả năng đọc và tác động đến hiệu suất.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/java/)

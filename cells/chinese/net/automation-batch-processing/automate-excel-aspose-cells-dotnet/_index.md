@@ -162,16 +162,21 @@ Aspose.Cells 可以无缝集成到企业系统中，执行生成发票或执行�
 - 将 Aspose.Cells 集成到更大的 .NET 应用程序中以增强功能。
 
 ## 常见问题解答部分
-1. **什么是 Aspose.Cells？**
-   - Aspose.Cells 是一个功能强大的库，用于在 .NET 应用程序中管理和操作 Excel 文件。
-2. **我可以在 Linux 或 macOS 上使用 Aspose.Cells 吗？**
-   - 是的，Aspose.Cells 支持与 .NET Core 跨平台使用。
-3. **使用 Aspose.Cells 免费试用版是否需要付费？**
-   - 免费试用版功能齐全，但文件大小和功能受到限制。
-4. **如何处理公式计算中的错误？**
-   - 在计算逻辑周围使用 try-catch 块并检查 Aspose.Cells 提供的特定异常。
-5. **我可以导出为 Excel 以外的格式吗？**
-   - 是的，Aspose.Cells 支持导出为 PDF、CSV、HTML 等。
+
+**什么是 Aspose.Cells？**  
+Aspose.Cells 是一个功能强大的库，用于在 .NET 应用程序中管理和操作 Excel 文件。
+
+**我可以在 Linux 或 macOS 上使用 Aspose.Cells 吗？**  
+是的，Aspose.Cells 支持与 .NET Core 跨平台使用。
+
+**使用 Aspose.Cells 免费试用版是否需要付费？**  
+免费试用版功能齐全，但文件大小和功能受到限制。
+
+**如何处理公式计算中的错误？**  
+在计算逻辑周围使用 try-catch 块并检查 Aspose.Cells 提供的特定异常。
+
+**我可以导出为 Excel 以外的格式吗？**  
+是的，Aspose.Cells 支持导出为 PDF、CSV、HTML 等。
 
 ## 资源
 - [文档](https://reference.aspose.com/cells/net/)

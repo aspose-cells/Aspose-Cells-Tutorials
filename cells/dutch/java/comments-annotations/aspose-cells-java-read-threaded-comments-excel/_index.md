@@ -123,16 +123,21 @@ Ontdek andere functies van Aspose.Cells, zoals het maken of wijzigen van opmerki
 Klaar om er dieper in te duiken? Probeer deze oplossing eens in je eigen projecten!
 
 ## FAQ-sectie
-1. **Hoe ga ik om met meerdere werkbladen voor opmerkingen met een thread?**
-   - Loop door elk werkblad met behulp van `workbook.getWorksheets().forEach()` en dezelfde logica toepassen.
-2. **Kan Aspose.Cells andere Excel-bestanden dan .xlsx beheren?**
-   - Ja, het ondersteunt verschillende formaten, waaronder `.xls`, `.xlsm`, en meer.
-3. **Wat als ik fouten tegenkom bij het lezen van opmerkingen?**
-   - Zorg ervoor dat de bestandspaden correct zijn en dat u de vereiste machtigingen hebt om bestanden te lezen.
-4. **Hoe kan ik een opmerking in een thread bijwerken of verwijderen met Aspose.Cells?**
-   - Gebruik `worksheet.getComments().add()` voor updates, en `worksheet.getComments().removeAt(index)` voor verwijderingen.
-5. **Is er ondersteuning voor andere programmeertalen naast Java?**
-   - Ja, Aspose.Cells is beschikbaar in C#, .NET, Python en meer.
+
+**Hoe ga ik om met meerdere werkbladen voor opmerkingen met een thread?**  
+Loop door elk werkblad met behulp van `workbook.getWorksheets().forEach()` en dezelfde logica toepassen.
+
+**Kan Aspose.Cells andere Excel-bestanden dan .xlsx beheren?**  
+Ja, het ondersteunt verschillende formaten, waaronder `.xls`, `.xlsm`, en meer.
+
+**Wat als ik fouten tegenkom bij het lezen van opmerkingen?**  
+Zorg ervoor dat de bestandspaden correct zijn en dat u de vereiste machtigingen hebt om bestanden te lezen.
+
+**Hoe kan ik een opmerking in een thread bijwerken of verwijderen met Aspose.Cells?**  
+Gebruik `worksheet.getComments().add()` voor updates, en `worksheet.getComments().removeAt(index)` voor verwijderingen.
+
+**Is er ondersteuning voor andere programmeertalen naast Java?**  
+Ja, Aspose.Cells is beschikbaar in C#, .NET, Python en meer.
 
 ## Bronnen
 - [Aspose.Cells-documentatie](https://reference.aspose.com/cells/java/)

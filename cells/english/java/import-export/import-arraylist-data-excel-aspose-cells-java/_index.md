@@ -151,20 +151,20 @@ For further exploration, consider experimenting with more advanced features of A
 
 ## FAQ Section
 
-1. **What is Aspose.Cells?**
-   - Aspose.Cells is a library that allows Java applications to read, write, and manipulate Excel files programmatically.
+**What is Aspose.Cells?**  
+Aspose.Cells is a library that allows Java applications to read, write, and manipulate Excel files programmatically.
 
-2. **Can I import data into multiple worksheets?**
-   - Yes, you can access any worksheet by its index or name and use the `importArrayList` method accordingly.
+**Can I import data into multiple worksheets?**  
+Yes, you can access any worksheet by its index or name and use the `importArrayList` method accordingly.
 
-3. **Is there support for other collections besides ArrayList?**
-   - Aspose.Cells supports importing from various Java collections like List, Vector, etc.
+**Is there support for other collections besides ArrayList?**  
+Aspose.Cells supports importing from various Java collections like List, Vector, etc.
 
-4. **How do I handle large datasets with Aspose.Cells?**
-   - Optimize JVM settings and process data in batches to manage memory efficiently.
+**How do I handle large datasets with Aspose.Cells?**  
+Optimize JVM settings and process data in batches to manage memory efficiently.
 
-5. **Where can I get help if I run into issues?**
-   - Visit the [Aspose support forum](https://forum.aspose.com/c/cells/9) for assistance from community members and experts.
+**Where can I get help if I run into issues?**  
+Visit the [Aspose support forum](https://forum.aspose.com/c/cells/9) for assistance from community members and experts.
 
 ## Resources
 

@@ -193,20 +193,20 @@ Ready to try it yourself? Start implementing this solution in your projects toda
 
 ## FAQ Section
 
-1. **Can I use Aspose.Cells without a license?**
-   - Yes, but with limitations. A free trial or temporary license allows full access for evaluation purposes.
+**Can I use Aspose.Cells without a license?**  
+Yes, but with limitations. A free trial or temporary license allows full access for evaluation purposes.
 
-2. **How do I handle large Excel files efficiently?**
-   - Process sheets individually and optimize memory management techniques in Java to ensure smooth operation.
+**How do I handle large Excel files efficiently?**  
+Process sheets individually and optimize memory management techniques in Java to ensure smooth operation.
 
-3. **What image formats are supported by Aspose.Cells?**
-   - Besides PNG, you can use JPEG, BMP, GIF, TIFF, and more.
+**What image formats are supported by Aspose.Cells?**  
+Besides PNG, you can use JPEG, BMP, GIF, TIFF, and more.
 
-4. **Is it possible to render only specific parts of a sheet?**
-   - Yes, configure the `ImageOrPrintOptions` to target specific cell ranges if needed.
+**Is it possible to render only specific parts of a sheet?**  
+Yes, configure the `ImageOrPrintOptions` to target specific cell ranges if needed.
 
-5. **What should I do if my rendered images lack clarity?**
-   - Increase resolution settings or check for compatibility issues with your Java environment.
+**What should I do if my rendered images lack clarity?**  
+Increase resolution settings or check for compatibility issues with your Java environment.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/cells/java/)

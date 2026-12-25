@@ -136,16 +136,21 @@ Agora você domina os fundamentos da modificação de validações de pastas de 
 Pronto para levar suas habilidades de automação do Excel para o próximo nível? Experimente implementar estas soluções hoje mesmo!
 
 ## Seção de perguntas frequentes
-1. **Como obtenho uma licença temporária para testes estendidos?**  
-   Visita [Licença Temporária Aspose](https://purchase.aspose.com/temporary-license/) para obter mais informações sobre como adquirir uma licença temporária gratuita.
-2. **O Aspose.Cells pode manipular arquivos grandes do Excel com eficiência?**  
-   Sim, com técnicas otimizadas de gerenciamento de memória e práticas eficientes de tratamento de dados, o Aspose.Cells pode processar pastas de trabalho substanciais do Excel de forma eficaz.
-3. **Quais são alguns erros comuns ao modificar validações?**  
-   Garantir que a planilha e os índices de validação existam para evitar `IndexOutOfRangeException`. Sempre verifique os caminhos para os diretórios de origem e saída.
-4. **Como soluciono problemas ao salvar arquivos?**  
-   Verifique as permissões do caminho do arquivo e certifique-se de que seu aplicativo tenha acesso de gravação ao diretório especificado.
-5. **Existem limitações nas versões do Excel suportadas pelo Aspose.Cells?**  
-   O Aspose.Cells suporta uma ampla variedade de formatos do Excel, incluindo versões mais antigas, como o Excel 97-2003, e mais recentes, como XLSX e XLSM.
+
+**Como obtenho uma licença temporária para testes estendidos?**  
+Visita [Licença Temporária Aspose](https://purchase.aspose.com/temporary-license/) para obter mais informações sobre como adquirir uma licença temporária gratuita.
+
+**O Aspose.Cells pode manipular arquivos grandes do Excel com eficiência?**  
+Sim, com técnicas otimizadas de gerenciamento de memória e práticas eficientes de tratamento de dados, o Aspose.Cells pode processar pastas de trabalho substanciais do Excel de forma eficaz.
+
+**Quais são alguns erros comuns ao modificar validações?**  
+Garantir que a planilha e os índices de validação existam para evitar `IndexOutOfRangeException`. Sempre verifique os caminhos para os diretórios de origem e saída.
+
+**Como soluciono problemas ao salvar arquivos?**  
+Verifique as permissões do caminho do arquivo e certifique-se de que seu aplicativo tenha acesso de gravação ao diretório especificado.
+
+**Existem limitações nas versões do Excel suportadas pelo Aspose.Cells?**  
+O Aspose.Cells suporta uma ampla variedade de formatos do Excel, incluindo versões mais antigas, como o Excel 97-2003, e mais recentes, como XLSX e XLSM.
 
 ## Recursos
 Explore mais com estes recursos valiosos:

@@ -136,16 +136,21 @@ Neste tutorial, exploramos como definir uma imagem de fundo para uma planilha do
 **Próximos passos**: Explore mais opções de personalização com o Aspose.Cells ou tente integrar esse recurso aos seus projetos existentes.
 
 ## Seção de perguntas frequentes
-1. **Como usar o Aspose.Cells para arquivos grandes do Excel?**
-   - Otimize o uso da memória usando `Workbook` objetos de forma eficiente e minimizando o tamanho das imagens.
-2. **Posso definir uma imagem de fundo em várias planilhas ao mesmo tempo?**
-   - Sim, percorra a coleção de planilhas e aplique imagens conforme necessário.
-3. **Quais formatos são suportados para imagens de fundo?**
-   - Formatos de imagem comuns como PNG, JPEG e BMP são suportados.
-4. **Como soluciono erros no Aspose.Cells Java?**
-   - Verifique os logs e certifique-se de que seu ambiente atende a todos os requisitos de configuração.
-5. **Existe um limite para o tamanho do arquivo do Excel ao usar o Aspose.Cells?**
-   - Embora o desempenho possa diminuir com arquivos muito grandes, não há limite rígido; otimize para obter melhores resultados.
+
+**Como usar o Aspose.Cells para arquivos grandes do Excel?**  
+Otimize o uso da memória usando `Workbook` objetos de forma eficiente e minimizando o tamanho das imagens.
+
+**Posso definir uma imagem de fundo em várias planilhas ao mesmo tempo?**  
+Sim, percorra a coleção de planilhas e aplique imagens conforme necessário.
+
+**Quais formatos são suportados para imagens de fundo?**  
+Formatos de imagem comuns como PNG, JPEG e BMP são suportados.
+
+**Como soluciono erros no Aspose.Cells Java?**  
+Verifique os logs e certifique-se de que seu ambiente atende a todos os requisitos de configuração.
+
+**Existe um limite para o tamanho do arquivo do Excel ao usar o Aspose.Cells?**  
+Embora o desempenho possa diminuir com arquivos muito grandes, não há limite rígido; otimize para obter melhores resultados.
 
 ## Recursos
 - [Documentação Java do Aspose.Cells](https://reference.aspose.com/cells/java/)

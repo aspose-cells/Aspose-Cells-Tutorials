@@ -124,16 +124,21 @@ In dieser Anleitung haben Sie gelernt, wie Sie große Excel-Dateien mit Aspose.C
 Implementieren Sie diese Lösung gerne in Ihren Projekten und entdecken Sie das volle Potenzial von Aspose.Cells!
 
 ## FAQ-Bereich
-1. **Wie verarbeitet Aspose.Cells sehr große Excel-Dateien?**
-   - Es verwendet optimierte Speichereinstellungen, um Daten effizient zu laden, ohne die Systemressourcen zu überlasten.
-2. **Welche häufigen Probleme treten beim Lesen großer Excel-Dateien auf?**
-   - Zu den Problemen können langsame Verarbeitungszeiten oder Anwendungsabstürze aufgrund unzureichender Speicherverwaltung gehören.
-3. **Kann ich Aspose.Cells in einem kommerziellen Projekt verwenden?**
-   - Ja, nachdem Sie die entsprechende Lizenz auf der Aspose-Website erworben haben.
-4. **Ist es bei der Verwendung von Aspose.Cells notwendig, Objekte manuell zu entsorgen?**
-   - Es ist eine gute Praxis, anzurufen `Dispose()` auf Objekten, um den Speicher effektiv zu verwalten.
-5. **Wie kann ich die Leistung beim Arbeiten mit großen Excel-Dateien weiter verbessern?**
-   - Laden Sie nur die wichtigsten Daten und verwenden Sie zur Effizienzsteigerung die neueste Version von Aspose.Cells.
+
+**Wie verarbeitet Aspose.Cells sehr große Excel-Dateien?**  
+Es verwendet optimierte Speichereinstellungen, um Daten effizient zu laden, ohne die Systemressourcen zu überlasten.
+
+**Welche häufigen Probleme treten beim Lesen großer Excel-Dateien auf?**  
+Zu den Problemen können langsame Verarbeitungszeiten oder Anwendungsabstürze aufgrund unzureichender Speicherverwaltung gehören.
+
+**Kann ich Aspose.Cells in einem kommerziellen Projekt verwenden?**  
+Ja, nachdem Sie die entsprechende Lizenz auf der Aspose-Website erworben haben.
+
+**Ist es bei der Verwendung von Aspose.Cells notwendig, Objekte manuell zu entsorgen?**  
+Es ist eine gute Praxis, anzurufen `Dispose()` auf Objekten, um den Speicher effektiv zu verwalten.
+
+**Wie kann ich die Leistung beim Arbeiten mit großen Excel-Dateien weiter verbessern?**  
+Laden Sie nur die wichtigsten Daten und verwenden Sie zur Effizienzsteigerung die neueste Version von Aspose.Cells.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose.Cells .NET-Dokumentation](https://reference.aspose.com/cells/net/)

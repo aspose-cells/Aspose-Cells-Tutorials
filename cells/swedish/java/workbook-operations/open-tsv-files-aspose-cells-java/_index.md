@@ -133,16 +133,20 @@ Utforska fler funktioner i Aspose.Cells för att ytterligare förbättra dina pr
 
 ## FAQ-sektion
 
-1. **Hur hanterar jag stora TSV-filer effektivt?**
-   - Använd strömningstekniker som tillhandahålls av Aspose.Cells för att bearbeta data stegvis.
-2. **Kan jag konvertera TSV-filer till ett annat format med hjälp av Aspose.Cells?**
-   - Ja, du kan enkelt exportera din arbetsbok till olika format som XLSX eller CSV.
-3. **Vilka är begränsningarna med en gratis provlicens?**
-   - Utvärderingsvarningar kan visas i dokument som skapats med en kostnadsfri testlicens.
-4. **Är Aspose.Cells Java lämpligt för databehandling i realtid?**
-   - Även om den utmärker sig vid batchbehandling, överväg ytterligare optimeringar för realtidsapplikationer.
-5. **Hur åtgärdar jag filformatfel när jag öppnar TSV-filer?**
-   - Se till att LoadOptions är korrekt inställda för att matcha filens format.
+**Hur hanterar jag stora TSV-filer effektivt?**  
+Använd strömningstekniker som tillhandahålls av Aspose.Cells för att bearbeta data stegvis.
+
+**Kan jag konvertera TSV-filer till ett annat format med hjälp av Aspose.Cells?**  
+Ja, du kan enkelt exportera din arbetsbok till olika format som XLSX eller CSV.
+
+**Vilka är begränsningarna med en gratis provlicens?**  
+Utvärderingsvarningar kan visas i dokument som skapats med en kostnadsfri testlicens.
+
+**Är Aspose.Cells Java lämpligt för databehandling i realtid?**  
+Även om den utmärker sig vid batchbehandling, överväg ytterligare optimeringar för realtidsapplikationer.
+
+**Hur åtgärdar jag filformatfel när jag öppnar TSV-filer?**  
+Se till att LoadOptions är korrekt inställda för att matcha filens format.
 
 ## Resurser
 - [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/java/)

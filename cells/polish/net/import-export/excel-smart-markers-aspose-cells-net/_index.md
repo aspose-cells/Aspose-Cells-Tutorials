@@ -152,20 +152,20 @@ Gotowy na automatyzację zadań w Excelu? Wdróż Aspose.Cells w swoich projekta
 
 ## Sekcja FAQ
 
-1. **Jakie są korzyści ze stosowania Aspose.Cells dla .NET?**
-   - Automatyzuje operacje w programie Excel, redukuje ilość pracy wykonywanej ręcznie i zapewnia zaawansowane możliwości przetwarzania danych.
+**Jakie są korzyści ze stosowania Aspose.Cells dla .NET?**  
+Automatyzuje operacje w programie Excel, redukuje ilość pracy wykonywanej ręcznie i zapewnia zaawansowane możliwości przetwarzania danych.
 
-2. **Jak obsługiwać duże zbiory danych za pomocą Aspose.Cells?**
-   - Wykorzystaj funkcje zarządzania pamięcią i zoptymalizuj źródła danych, aby efektywnie przetwarzać duże ilości danych.
+**Jak obsługiwać duże zbiory danych za pomocą Aspose.Cells?**  
+Wykorzystaj funkcje zarządzania pamięcią i zoptymalizuj źródła danych, aby efektywnie przetwarzać duże ilości danych.
 
-3. **Czy Aspose.Cells można zintegrować z innymi aplikacjami?**
-   - Tak, można je zintegrować z aplikacjami .NET lub używać wraz z bazami danych i systemami CRM w celu zapewnienia płynnego przepływu danych.
+**Czy Aspose.Cells można zintegrować z innymi aplikacjami?**  
+Tak, można je zintegrować z aplikacjami .NET lub używać wraz z bazami danych i systemami CRM w celu zapewnienia płynnego przepływu danych.
 
-4. **Jakie wsparcie mogę uzyskać, jeśli napotkam problemy?**
-   - Uzyskaj dostęp do forów społeczności, szczegółowej dokumentacji i bezpośrednich opcji wsparcia za pośrednictwem witryny Aspose.
+**Jakie wsparcie mogę uzyskać, jeśli napotkam problemy?**  
+Uzyskaj dostęp do forów społeczności, szczegółowej dokumentacji i bezpośrednich opcji wsparcia za pośrednictwem witryny Aspose.
 
-5. **Czy korzystanie z Aspose.Cells jest płatne?**
-   - Dostępna jest bezpłatna wersja próbna, z opcjami zakupu licencji tymczasowej lub pełnej, w zależności od potrzeb.
+**Czy korzystanie z Aspose.Cells jest płatne?**  
+Dostępna jest bezpłatna wersja próbna, z opcjami zakupu licencji tymczasowej lub pełnej, w zależności od potrzeb.
 
 ## Zasoby
 

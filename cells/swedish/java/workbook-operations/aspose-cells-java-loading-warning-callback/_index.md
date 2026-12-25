@@ -120,16 +120,21 @@ Genom att följa den här handledningen har du lärt dig hur du konfigurerar och
 - Utforska andra funktioner i Aspose.Cells, som formatering eller diagrammanipulation.
 
 ## FAQ-sektion
-1. **Vad är en varningsåteranropning i Aspose.Cells?**
-   - Det är en mekanism för att fånga upp och hantera varningar som uppstår under inläsningen av en Excel-fil.
-2. **Kan jag använda Aspose.Cells för Java utan att köpa en licens omedelbart?**
-   - Ja, du kan börja med en gratis provperiod.
-3. **Hur ställer jag in laddningsalternativ i mitt projekt?**
-   - Använda `LoadOptions` och ange önskade konfigurationer innan du laddar en arbetsbok.
-4. **Vilka är några vanliga varningar som fångas upp av varningsåteranropet?**
-   - Dubblerade definierade namn, felaktiga dataformat etc.
-5. **Är Aspose.Cells kompatibelt med alla Java IDE:er?**
-   - Ja, det integreras sömlöst med de flesta populära Java-utvecklingsmiljöer som IntelliJ IDEA och Eclipse.
+
+**Vad är en varningsåteranropning i Aspose.Cells?**  
+Det är en mekanism för att fånga upp och hantera varningar som uppstår under inläsningen av en Excel-fil.
+
+**Kan jag använda Aspose.Cells för Java utan att köpa en licens omedelbart?**  
+Ja, du kan börja med en gratis provperiod.
+
+**Hur ställer jag in laddningsalternativ i mitt projekt?**  
+Använda `LoadOptions` och ange önskade konfigurationer innan du laddar en arbetsbok.
+
+**Vilka är några vanliga varningar som fångas upp av varningsåteranropet?**  
+Dubblerade definierade namn, felaktiga dataformat etc.
+
+**Är Aspose.Cells kompatibelt med alla Java IDE:er?**  
+Ja, det integreras sömlöst med de flesta populära Java-utvecklingsmiljöer som IntelliJ IDEA och Eclipse.
 
 ## Resurser
 - **Dokumentation**: [Aspose.Cells för Java-referens](https://reference.aspose.com/cells/java/)

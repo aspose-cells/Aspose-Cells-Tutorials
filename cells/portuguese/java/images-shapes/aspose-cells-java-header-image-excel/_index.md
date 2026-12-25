@@ -138,16 +138,21 @@ Seguindo este guia, você aprendeu a aprimorar suas pastas de trabalho do Excel 
 **Próximos passos:** Experimente diferentes configurações de página ou integre essa funcionalidade em projetos maiores para uma compreensão abrangente.
 
 ## Seção de perguntas frequentes
-1. **Qual é o propósito de usar "&G" em cabeçalhos?**
-   - É usado para inserir imagens em cabeçalhos do Excel, melhorando a estética do documento.
-2. **Como posso garantir que minha pasta de trabalho seja salva corretamente?**
-   - Verifique o caminho do diretório de saída e as permissões; salve os arquivos com extensões suportadas pelo Aspose.Cells (por exemplo, `.xls`, `.xlsx`).
-3. **Posso usar este código para grandes conjuntos de dados no Excel?**
-   - Sim, mas considere otimizar imagens e gerenciar o uso de memória para manter o desempenho.
-4. **E se minha imagem não aparecer depois de salvá-la?**
-   - Verifique se o caminho da imagem está correto e se seu formato é compatível com o Excel.
-5. **O Aspose.Cells Java é compatível com todos os sistemas operacionais?**
-   - O Aspose.Cells para Java é executado em qualquer plataforma com suporte a Java, incluindo Windows, macOS e Linux.
+
+**Qual é o propósito de usar "&G" em cabeçalhos?**  
+É usado para inserir imagens em cabeçalhos do Excel, melhorando a estética do documento.
+
+**Como posso garantir que minha pasta de trabalho seja salva corretamente?**  
+Verifique o caminho do diretório de saída e as permissões; salve os arquivos com extensões suportadas pelo Aspose.Cells (por exemplo, `.xls`, `.xlsx`).
+
+**Posso usar este código para grandes conjuntos de dados no Excel?**  
+Sim, mas considere otimizar imagens e gerenciar o uso de memória para manter o desempenho.
+
+**E se minha imagem não aparecer depois de salvá-la?**  
+Verifique se o caminho da imagem está correto e se seu formato é compatível com o Excel.
+
+**O Aspose.Cells Java é compatível com todos os sistemas operacionais?**  
+O Aspose.Cells para Java é executado em qualquer plataforma com suporte a Java, incluindo Windows, macOS e Linux.
 
 ## Recursos
 - [Documentação Aspose](https://reference.aspose.com/cells/java/)

@@ -136,20 +136,21 @@ Workbook workbook = new Workbook();
 准备好尝试了吗？在你的项目中运用这些技巧，体验自动化 Excel 功能的强大！
 
 ## 常见问题解答部分
-1. **什么是 Aspose.Cells for .NET？** 
-   允许开发人员以编程方式创建、修改和转换 Excel 文件的库。
 
-2. **如何安装 Aspose.Cells for .NET？**
-   使用 NuGet 包管理器或 .NET CLI，如本教程所示。
+**什么是 Aspose.Cells for .NET？**  
+允许开发人员以编程方式创建、修改和转换 Excel 文件的库。
 
-3. **我不需要编程技能，可以使用 Excel 中的按钮吗？**
-   虽然 Aspose.Cells 需要一些编码，但它具有强大的自动化功能，任何愿意学习基本 C# 概念的人都可以使用。
+**如何安装 Aspose.Cells for .NET？**  
+使用 NuGet 包管理器或 .NET CLI，如本教程所示。
 
-4. **添加按钮控件时有哪些常见问题？**
-   确保保存文件的路径正确，并且系统上有可用的字体或资源。
+**我不需要编程技能，可以使用 Excel 中的按钮吗？**  
+虽然 Aspose.Cells 需要一些编码，但它具有强大的自动化功能，任何愿意学习基本 C# 概念的人都可以使用。
 
-5. **在哪里可以找到有关 Aspose.Cells 的更多资源？**
-   访问 [Aspose 文档](https://reference.aspose.com/cells/net/) 以获取详细指南和 API 参考。
+**添加按钮控件时有哪些常见问题？**  
+确保保存文件的路径正确，并且系统上有可用的字体或资源。
+
+**在哪里可以找到有关 Aspose.Cells 的更多资源？**  
+访问 [Aspose 文档](https://reference.aspose.com/cells/net/) 以获取详细指南和 API 参考。
 
 ## 资源
 - [文档](https://reference.aspose.com/cells/net/)

@@ -139,20 +139,20 @@ You've learned how to open, access, and modify Excel workbooks using Aspose.Cell
 
 ## FAQ Section
 
-1. **Q: How do I set tab colors for multiple worksheets?**
-   - A: Loop through the `Worksheets` collection and apply colors individually using their index or name.
+**How do I set tab colors for multiple worksheets?**  
+Loop through the `Worksheets` collection and apply colors individually using their index or name.
 
-2. **Q: Can I use any color, or are there limitations?**
-   - A: You can use any color available in `System.Drawing.Color`, but ensure it contrasts well for readability.
+**Can I use any color, or are there limitations?**  
+You can use any color available in `System.Drawing.Color`, but ensure it contrasts well for readability.
 
-3. **Q: What if my Excel file is password protected?**
-   - A: Use Aspose.Cells' decryption methods to open the workbook before performing operations.
+**What if my Excel file is password protected?**  
+Use Aspose.Cells' decryption methods to open the workbook before performing operations.
 
-4. **Q: How do I handle large Excel files efficiently?**
-   - A: Load only necessary worksheets and dispose of objects promptly to manage memory usage effectively.
+**How do I handle large Excel files efficiently?**  
+Load only necessary worksheets and dispose of objects promptly to manage memory usage effectively.
 
-5. **Q: Are there alternatives to setting tab colors manually?**
-   - A: While Aspose.Cells doesn't automate this, you can script the color settings based on specific criteria or metadata in your workbook.
+**Are there alternatives to setting tab colors manually?**  
+While Aspose.Cells doesn't automate this, you can script the color settings based on specific criteria or metadata in your workbook.
 
 ## Resources
 - **Documentation:** [Aspose.Cells for .NET Reference](https://reference.aspose.com/cells/net/)

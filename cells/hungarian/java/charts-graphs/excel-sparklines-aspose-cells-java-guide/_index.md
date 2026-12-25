@@ -139,16 +139,21 @@ Az útmutató követésével megtanultad, hogyan használd ki az Aspose.Cells fo
 **Következő lépések**Kísérletezzen különböző konfigurációkkal, fedezze fel az Aspose.Cells további funkcióit, és fontolja meg a megoldás integrálását nagyobb munkafolyamatokba.
 
 ## GYIK szekció
-1. **Mi az a sparkline az Excelben?**
-   - A sparkline-ok apró diagramok egy cellán belül, amelyek egy pillantással megjelenítik az adattrendeket.
-2. **Használhatom az Aspose.Cells-t Java-ban licenc nélkül?**
-   - Igen, de korlátozásokkal. Az ingyenes próbaverzió vagy az ideiglenes licenc ideiglenesen biztosítja a teljes funkcionalitást.
-3. **Hogyan frissíthetem az értékdiagram tartományt egy meglévő munkafüzetben?**
-   - Hozzáférés a `SparklineGroup` és módosítsa az adattartományokat olyan módszerekkel, mint a `add`.
-4. **Milyen gyakori problémák merülhetnek fel az Aspose.Cells for Java használatának megkezdésekor?**
-   - Győződjön meg arról, hogy minden függőség megfelelően van beállítva, és a fájlok elérési útja pontos.
-5. **Hol találok további forrásokat az Aspose.Cells for Java-ról?**
-   - Látogassa meg a [hivatalos dokumentáció](https://reference.aspose.com/cells/java/) és keress közösségi fórumokat támogatásért.
+
+**Mi az a sparkline az Excelben?**  
+A sparkline-ok apró diagramok egy cellán belül, amelyek egy pillantással megjelenítik az adattrendeket.
+
+**Használhatom az Aspose.Cells-t Java-ban licenc nélkül?**  
+Igen, de korlátozásokkal. Az ingyenes próbaverzió vagy az ideiglenes licenc ideiglenesen biztosítja a teljes funkcionalitást.
+
+**Hogyan frissíthetem az értékdiagram tartományt egy meglévő munkafüzetben?**  
+Hozzáférés a `SparklineGroup` és módosítsa az adattartományokat olyan módszerekkel, mint a `add`.
+
+**Milyen gyakori problémák merülhetnek fel az Aspose.Cells for Java használatának megkezdésekor?**  
+Győződjön meg arról, hogy minden függőség megfelelően van beállítva, és a fájlok elérési útja pontos.
+
+**Hol találok további forrásokat az Aspose.Cells for Java-ról?**  
+Látogassa meg a [hivatalos dokumentáció](https://reference.aspose.com/cells/java/) és keress közösségi fórumokat támogatásért.
 
 ## Erőforrás
 - Dokumentáció: [Aspose.Cells Java dokumentációkhoz](https://reference.aspose.com/cells/java/)

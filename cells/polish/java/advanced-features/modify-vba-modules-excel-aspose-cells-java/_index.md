@@ -183,20 +183,21 @@ Pokazaliśmy, jak **aspose cells vba** umożliwia ładowanie skoroszytu Excel, d
 **Wezwanie do działania:** Pobierz darmową wersję próbną Aspose.Cells for Java już dziś i rozpocznij automatyzację swoich procesów VBA!
 
 ## Sekcja FAQ (H2)
-1. **Jak obsłużyć pliki Excel bez modułów VBA?**  
-   Jeśli Twój skoroszyt nie zawiera żadnych projektów VBA, wywołanie `getVbaProject()` zwróci `null`.
 
-2. **Czy mogę modyfikować wiele skoroszytów jednocześnie przy użyciu tego podejścia?**  
-   Tak, iteruj po kolekcji ścieżek plików i zastosuj tę samą logikę do każdego skoroszytu.
+**Jak obsłużyć pliki Excel bez modułów VBA?**  
+Jeśli Twój skoroszyt nie zawiera żadnych projektów VBA, wywołanie `getVbaProject()` zwróci `null`.
 
-3. **Jakie wersje Javy są kompatybilne z Aspose.Cells for Java?**  
-   JDK 8 lub nowsza jest zalecana dla optymalnej wydajności i kompatybilności.
+**Czy mogę modyfikować wiele skoroszytów jednocześnie przy użyciu tego podejścia?**  
+Tak, iteruj po kolekcji ścieżek plików i zastosuj tę samą logikę do każdego skoroszytu.
 
-4. **Czy można tworzyć moduły VBA, jeśli nie istnieją w moim skoroszycie?**  
-   Oczywiście. Użyj `workbook.getVbaProject().addModule("ModuleName")`, aby utworzyć nowy moduł.
+**Jakie wersje Javy są kompatybilne z Aspose.Cells for Java?**  
+JDK 8 lub nowsza jest zalecana dla optymalnej wydajności i kompatybilności.
 
-5. **Jak obsłużyć uprawnienia do plików przy programowym dostępie do plików Excel?**  
-   Upewnij się, że Twoja aplikacja ma uprawnienia odczytu/zapisu do docelowych katalogów i że pliki nie są zablokowane przez inny proces.
+**Czy można tworzyć moduły VBA, jeśli nie istnieją w moim skoroszycie?**  
+Oczywiście. Użyj `workbook.getVbaProject().addModule("ModuleName")`, aby utworzyć nowy moduł.
+
+**Jak obsłużyć uprawnienia do plików przy programowym dostępie do plików Excel?**  
+Upewnij się, że Twoja aplikacja ma uprawnienia odczytu/zapisu do docelowych katalogów i że pliki nie są zablokowane przez inny proces.
 
 ## Zasoby
 - [Aspose.Cells Java Documentation](https://reference.aspose.com/cells/java/)

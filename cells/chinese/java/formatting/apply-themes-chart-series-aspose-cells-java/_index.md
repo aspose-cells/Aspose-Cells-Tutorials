@@ -156,20 +156,20 @@ workbook.save(outDir + "/AThemes_out.xlsx");
 
 ## 常见问题解答部分
 
-1. **Accent_6 与其他 ThemeColors 有什么区别？**
-   - Accent_6 是 Aspose.Cells 中几种预定义主题颜色之一，每种颜色都提供独特的调色板，可以自定义透明度和强度。
+**Accent_6 与其他 ThemeColors 有什么区别？**  
+Accent_6 是 Aspose.Cells 中几种预定义主题颜色之一，每种颜色都提供独特的调色板，可以自定义透明度和强度。
 
-2. **我可以一次将主题应用于多个图表系列吗？**
-   - 是的，您可以遍历该系列集合并应用与第一个系列所示类似的主题。
+**我可以一次将主题应用于多个图表系列吗？**  
+是的，您可以遍历该系列集合并应用与第一个系列所示类似的主题。
 
-3. **如何更改图表区域的填充类型？**
-   - 使用 `setFillType(FillType)` 方法指定不同的填充样式，如渐变或图案填充。
+**如何更改图表区域的填充类型？**  
+使用 `setFillType(FillType)` 方法指定不同的填充样式，如渐变或图案填充。
 
-4. **Aspose.Cells for Java 是否与所有版本的 Excel 文件兼容？**
-   - 是的，Aspose.Cells 支持各种版本的 Excel 格式，包括 XLS 和 XLSX。
+**Aspose.Cells for Java 是否与所有版本的 Excel 文件兼容？**  
+是的，Aspose.Cells 支持各种版本的 Excel 格式，包括 XLS 和 XLSX。
 
-5. **设置主题时会遇到哪些常见问题？**
-   - 问题可能由不正确的文件路径或不受支持的填充类型引起；确保路径准确并使用受支持的填充配置。
+**设置主题时会遇到哪些常见问题？**  
+问题可能由不正确的文件路径或不受支持的填充类型引起；确保路径准确并使用受支持的填充配置。
 
 ## 资源
 - **文档：** [Aspose Cells Java 参考](https://reference.aspose.com/cells/java/)

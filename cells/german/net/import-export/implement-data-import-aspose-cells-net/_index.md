@@ -174,20 +174,20 @@ Bereit für die Implementierung dieser Lösung? Probieren Sie sie in Ihrem näch
 
 ## FAQ-Bereich
 
-1. **Wie installiere ich Aspose.Cells für .NET auf meinem Computer?**
-   - Verwenden Sie die bereitgestellten CLI- oder Package Manager-Befehle, um Aspose.Cells zu Ihren Projektabhängigkeiten hinzuzufügen.
+**Wie installiere ich Aspose.Cells für .NET auf meinem Computer?**  
+Verwenden Sie die bereitgestellten CLI- oder Package Manager-Befehle, um Aspose.Cells zu Ihren Projektabhängigkeiten hinzuzufügen.
 
-2. **Kann ich diese Methode mit großen Datensätzen verwenden?**
-   - Ja, aber ziehen Sie Leistungsoptimierungen wie Batching und asynchrone Methoden in Betracht, um einen reibungsloseren Betrieb zu gewährleisten.
+**Kann ich diese Methode mit großen Datensätzen verwenden?**  
+Ja, aber ziehen Sie Leistungsoptimierungen wie Batching und asynchrone Methoden in Betracht, um einen reibungsloseren Betrieb zu gewährleisten.
 
-3. **Was ist `ImportTableOptions` Wofür wird es in Aspose.Cells verwendet?**
-   - Damit können Sie anpassen, wie Daten aus einer DataTable in Excel importiert werden, beispielsweise durch die Anzeige von Feldnamen oder die Auswahl bestimmter Spalten.
+**Was ist `ImportTableOptions` Wofür wird es in Aspose.Cells verwendet?**  
+Damit können Sie anpassen, wie Daten aus einer DataTable in Excel importiert werden, beispielsweise durch die Anzeige von Feldnamen oder die Auswahl bestimmter Spalten.
 
-4. **Ist es möglich, die Arbeitsmappe in anderen Formaten als `.xls`?**
-   - Absolut! Sie können Ihre Arbeitsmappe in verschiedenen Formaten speichern, wie `.xlsx`, `.csv`usw., indem Sie die Dateierweiterung in der `Save` Verfahren.
+**Ist es möglich, die Arbeitsmappe in anderen Formaten als `.xls`?**  
+Absolut! Sie können Ihre Arbeitsmappe in verschiedenen Formaten speichern, wie `.xlsx`, `.csv`usw., indem Sie die Dateierweiterung in der `Save` Verfahren.
 
-5. **Was soll ich tun, wenn beim Versuch, meine Arbeitsmappe zu speichern, ein Verzeichnis nicht vorhanden ist?**
-   - Verwenden Sie die Methoden Directory.Exists und Directory.CreateDirectory, um sicherzustellen, dass der Ausgabepfad vorhanden ist, bevor Sie Ihre Datei speichern.
+**Was soll ich tun, wenn beim Versuch, meine Arbeitsmappe zu speichern, ein Verzeichnis nicht vorhanden ist?**  
+Verwenden Sie die Methoden Directory.Exists und Directory.CreateDirectory, um sicherzustellen, dass der Ausgabepfad vorhanden ist, bevor Sie Ihre Datei speichern.
 
 ## Ressourcen
 - [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/)

@@ -139,16 +139,21 @@ Siguiendo esta guía, ha aprendido a definir, abrir, combinar y guardar varios l
 Para mejorar aún más su experiencia, explore más características de Aspose.Cells o intégrelo con otras bibliotecas para obtener soluciones integrales. 
 
 ## Sección de preguntas frecuentes
-1. **¿Cuál es el uso principal de Aspose.Cells para .NET?**
-   - Se utiliza para administrar y manipular programáticamente archivos de Excel dentro de aplicaciones .NET.
-2. **¿Puedo combinar más de dos libros de trabajo a la vez?**
-   - Sí, puedes recorrer varios `Workbook` objetos y combinarlos secuencialmente.
-3. **¿Qué pasa si la ruta del archivo de salida no existe?**
-   - Asegúrese de que el directorio exista antes de guardarlo o créelo programáticamente usando `Directory.CreateDirectory(outputDir);`.
-4. **¿Cómo manejo las excepciones durante las operaciones del libro de trabajo?**
-   - Implemente bloques try-catch alrededor de secciones de código críticas para gestionar errores potenciales con elegancia.
-5. **¿Hay que tener en cuenta la gestión de memoria cuando se trabaja con libros de gran tamaño?**
-   - Sí, deseche los objetos rápidamente y considere procesarlos en lotes más pequeños si es necesario.
+
+**¿Cuál es el uso principal de Aspose.Cells para .NET?**  
+Se utiliza para administrar y manipular programáticamente archivos de Excel dentro de aplicaciones .NET.
+
+**¿Puedo combinar más de dos libros de trabajo a la vez?**  
+Sí, puedes recorrer varios `Workbook` objetos y combinarlos secuencialmente.
+
+**¿Qué pasa si la ruta del archivo de salida no existe?**  
+Asegúrese de que el directorio exista antes de guardarlo o créelo programáticamente usando `Directory.CreateDirectory(outputDir);`.
+
+**¿Cómo manejo las excepciones durante las operaciones del libro de trabajo?**  
+Implemente bloques try-catch alrededor de secciones de código críticas para gestionar errores potenciales con elegancia.
+
+**¿Hay que tener en cuenta la gestión de memoria cuando se trabaja con libros de gran tamaño?**  
+Sí, deseche los objetos rápidamente y considere procesarlos en lotes más pequeños si es necesario.
 
 ## Recursos
 - [Documentación de Aspose.Cells para .NET](https://reference.aspose.com/cells/net/)

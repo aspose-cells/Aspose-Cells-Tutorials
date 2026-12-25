@@ -140,20 +140,20 @@ Para explorar mais, considere explorar recursos mais avançados, como formataç�
 
 ## Seção de perguntas frequentes
 
-1. **Como lidar com exceções ao criar um intervalo de união?**
-   - Use blocos try-catch em seu código para gerenciar possíveis erros com elegância.
+**Como lidar com exceções ao criar um intervalo de união?**  
+Use blocos try-catch em seu código para gerenciar possíveis erros com elegância.
 
-2. **Posso mesclar intervalos de planilhas diferentes usando o Aspose.Cells?**
-   - Não, os intervalos de união devem estar na mesma planilha.
+**Posso mesclar intervalos de planilhas diferentes usando o Aspose.Cells?**  
+Não, os intervalos de união devem estar na mesma planilha.
 
-3. **O que acontece se os intervalos especificados se sobrepõem em uma união?**
-   - As células sobrepostas conterão o valor definido para o intervalo de união.
+**O que acontece se os intervalos especificados se sobrepõem em uma união?**  
+As células sobrepostas conterão o valor definido para o intervalo de união.
 
-4. **Há suporte para mesclar formas não retangulares?**
-   - Sim, o Aspose.Cells lida perfeitamente com uniões de formas complexas.
+**Há suporte para mesclar formas não retangulares?**  
+Sim, o Aspose.Cells lida perfeitamente com uniões de formas complexas.
 
-5. **Como posso atualizar intervalos de união existentes dinamicamente?**
-   - Recrie ou modifique seu `UnionRange` objeto conforme necessário e salve as alterações usando a pasta de trabalho `save` método.
+**Como posso atualizar intervalos de união existentes dinamicamente?**  
+Recrie ou modifique seu `UnionRange` objeto conforme necessário e salve as alterações usando a pasta de trabalho `save` método.
 
 ## Recursos
 

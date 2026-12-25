@@ -159,16 +159,21 @@ Klaar om de volgende stap te zetten? Probeer deze oplossingen vandaag nog in uw 
 ## FAQ-sectie
 
 ### Veelgestelde vragen:
-1. **Hoe kan ik grote Excel-bestanden efficiënt verwerken met Aspose.Cells?**
-   - Gebruik batchverwerking en geheugenbeheertechnieken om de prestaties te optimaliseren.
-2. **Kan ik querytabellen programmatisch vernieuwen?**
-   - Ja, je kunt gebruiken `QueryTable.refresh()` Methode om gegevens indien nodig bij te werken.
-3. **Wat is het verschil tussen een tijdelijke licentie en een gekochte licentie?**
-   - Met een tijdelijke licentie worden de evaluatiebeperkingen voor testdoeleinden opgeheven, terwijl een gekochte licentie volledige toegang biedt zonder beperkingen.
-4. **Is Aspose.Cells Java compatibel met alle versies van Excel-bestanden?**
-   - Ja, het ondersteunt verschillende Excel-bestandsindelingen, waaronder XLS, XLSX en meer.
-5. **Hoe los ik veelvoorkomende problemen op bij het laden van werkmappen?**
-   - Zorg ervoor dat het bestandspad correct is, controleer op beschadiging van het bestand of werk bij naar de nieuwste versie van Aspose.Cells om bugs te verhelpen.
+
+**Hoe kan ik grote Excel-bestanden efficiënt verwerken met Aspose.Cells?**  
+Gebruik batchverwerking en geheugenbeheertechnieken om de prestaties te optimaliseren.
+
+**Kan ik querytabellen programmatisch vernieuwen?**  
+Ja, je kunt gebruiken `QueryTable.refresh()` Methode om gegevens indien nodig bij te werken.
+
+**Wat is het verschil tussen een tijdelijke licentie en een gekochte licentie?**  
+Met een tijdelijke licentie worden de evaluatiebeperkingen voor testdoeleinden opgeheven, terwijl een gekochte licentie volledige toegang biedt zonder beperkingen.
+
+**Is Aspose.Cells Java compatibel met alle versies van Excel-bestanden?**  
+Ja, het ondersteunt verschillende Excel-bestandsindelingen, waaronder XLS, XLSX en meer.
+
+**Hoe los ik veelvoorkomende problemen op bij het laden van werkmappen?**  
+Zorg ervoor dat het bestandspad correct is, controleer op beschadiging van het bestand of werk bij naar de nieuwste versie van Aspose.Cells om bugs te verhelpen.
 
 ## Bronnen
 - [Aspose.Cells Java-documentatie](https://reference.aspose.com/cells/java/)

@@ -184,23 +184,6 @@ En este tutorial, has aprendido cómo **java merge excel cells** para **crear en
 - Prueba diferentes rangos de celdas y observa cómo cambia el diseño.  
 - Explora la [documentación de Aspose](https://reference.aspose.com/cells/java/) para obtener funciones más avanzadas como formato condicional e inserción de fórmulas.
 
-## Sección de preguntas frecuentes
-
-1. **¿Puedo combinar celdas no contiguas usando Aspose.Cells?**  
-   - No, solo se pueden combinar rangos de celdas contiguas.
-
-2. **¿Cómo manejo excepciones durante la combinación o descombinación?**  
-   - Usa bloques try‑catch para gestionar posibles errores y garantizar la integridad del archivo.
-
-3. **¿Es posible revertir la operación de combinación sin guardar el archivo?**  
-   - Los cambios son inmediatos en memoria pero deben guardarse para persistirlos en el archivo Excel.
-
-4. **¿Qué hago si encuentro problemas de rendimiento con archivos grandes?**  
-   - Considera usar streams o actualizar tu versión de Aspose.Cells para una mayor eficiencia.
-
-5. **¿Dónde puedo encontrar más recursos sobre las funcionalidades de Aspose.Cells?**  
-   - Visita la [documentación de Aspose](https://reference.aspose.com/cells/java/) y explora los foros de la comunidad para obtener soporte.
-
 ## Preguntas frecuentes
 
 **P: ¿Aspose.Cells admite la combinación de celdas en libros de trabajo protegidos con contraseña?**  
@@ -217,6 +200,21 @@ R: Usa el método `isMerged()` en un objeto `Cell` para comprobar si pertenece a
 
 **P: ¿Cómo establezco la alineación del texto dentro de un encabezado combinado?**  
 R: Después de combinar, recupera la celda superior izquierda y modifica su propiedad `Style` (p. ej., `setHorizontalAlignment(HorizontalAlignmentType.CENTER)`).
+
+**P: ¿Puedo combinar celdas no contiguas usando Aspose.Cells?**  
+R: No, solo se pueden combinar rangos de celdas contiguas.
+
+**P: ¿Cómo manejo excepciones durante la combinación o descombinación?**  
+R: Usa bloques try‑catch para gestionar posibles errores y garantizar la integridad del archivo.
+
+**P: ¿Es posible revertir la operación de combinación sin guardar el archivo?**  
+R: Los cambios son inmediatos en memoria pero deben guardarse para persistirlos en el archivo Excel.
+
+**P: ¿Qué hago si encuentro problemas de rendimiento con archivos grandes?**  
+R: Considera usar streams o actualizar tu versión de Aspose.Cells para una mayor eficiencia.
+
+**P: ¿Dónde puedo encontrar más recursos sobre las funcionalidades de Aspose.Cells?**  
+R: Visita la [documentación de Aspose](https://reference.aspose.com/cells/java/) y explora los foros de la comunidad para obtener soporte.
 
 ## Recursos
 - **Documentación:** Explora guías detalladas en [Aspose Documentation](https://reference.aspose.com/cells/java/).

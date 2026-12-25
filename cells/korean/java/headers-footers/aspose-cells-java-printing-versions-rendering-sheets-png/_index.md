@@ -146,20 +146,20 @@ Aspose.Cells의 잠재력을 최대한 활용해 볼 준비가 되셨나요? 지
 
 ## FAQ 섹션
 
-1. **Aspose.Cells 라이선스는 어떻게 얻을 수 있나요?**
-   - 방문하다 [Aspose 구매 페이지](https://purchase.aspose.com/buy) 라이센스 옵션에 대해서는.
-   
-2. **라이선스 없이 Aspose.Cells를 사용할 수 있나요?**
-   - 네, 하지만 제약이 있습니다. 무료 체험으로 시작해 보세요.
+**Aspose.Cells 라이선스는 어떻게 얻을 수 있나요?**  
+방문하다 [Aspose 구매 페이지](https://purchase.aspose.com/buy) 라이센스 옵션에 대해서는.
 
-3. **렌더링된 PNG가 비어 있으면 어떻게 되나요?**
-   - 보장하다 `opts.setOutputBlankPageWhenNothingToPrint(true);` 구성에서 true로 설정되어 있습니다.
+**라이선스 없이 Aspose.Cells를 사용할 수 있나요?**  
+네, 하지만 제약이 있습니다. 무료 체험으로 시작해 보세요.
 
-4. **라이브러리 버전 문제는 어떻게 해결할 수 있나요?**
-   - 프로젝트의 종속성 관리자(Maven/Gradle)에 올바른 Aspose.Cells 버전이 지정되어 있는지 확인하세요.
+**렌더링된 PNG가 비어 있으면 어떻게 되나요?**  
+보장하다 `opts.setOutputBlankPageWhenNothingToPrint(true);` 구성에서 true로 설정되어 있습니다.
 
-5. **대용량 Excel 파일을 처리할 때 성능을 높이는 팁이 있나요?**
-   - 개별적으로 워크시트를 처리하고 메모리를 효율적으로 관리하여 최적화합니다.
+**라이브러리 버전 문제는 어떻게 해결할 수 있나요?**  
+프로젝트의 종속성 관리자(Maven/Gradle)에 올바른 Aspose.Cells 버전이 지정되어 있는지 확인하세요.
+
+**대용량 Excel 파일을 처리할 때 성능을 높이는 팁이 있나요?**  
+개별적으로 워크시트를 처리하고 메모리를 효율적으로 관리하여 최적화합니다.
 
 ## 자원
 

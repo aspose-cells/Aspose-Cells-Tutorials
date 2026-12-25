@@ -114,16 +114,21 @@ Java için Aspose.Cells'i kullanarak, Excel elektronik tablolarını sunum kalit
 Kendi elektronik tablolarınızı dönüştürmeye hazır mısınız? Yukarıda özetlenen adımları bugün projenize entegre ederek başlayın!
 
 ## SSS Bölümü
-1. **Java için Aspose.Cells ne için kullanılır?**
-   - Java uygulamalarında Excel dosyalarının oluşturulmasını, düzenlenmesini ve dönüştürülmesini kolaylaştıran bir kütüphanedir.
-2. **HTML çıktımın biçimlendirmesini nasıl koruyabilirim?**
-   - Kullanmak `HtmlSaveOptions` ile `setPresentationPreference(true)` HTML dosyanızın görsel sunumunu geliştirmek için.
-3. **Aspose.Cells büyük Excel dosyalarını verimli bir şekilde yönetebilir mi?**
-   - Evet, Java'da akış API'lerini kullanarak ve bellek yönetimini optimize ederek.
-4. **Birden fazla sayfayı ayrı HTML sayfalarına dönüştürmek mümkün müdür?**
-   - Burada doğrudan ele alınmasa da, her çalışma sayfasında gezinebilir ve her birini kendine özgü seçenekleriyle ayrı ayrı kaydedebilirsiniz.
-5. **Aspose.Cells ile ilgili yaygın sorunları nasıl giderebilirim?**
-   - Kontrol et [Aspose destek forumu](https://forum.aspose.com/c/cells/9) Çözümler için bize ulaşın veya destek ekibine ulaşın.
+
+**Java için Aspose.Cells ne için kullanılır?**  
+Java uygulamalarında Excel dosyalarının oluşturulmasını, düzenlenmesini ve dönüştürülmesini kolaylaştıran bir kütüphanedir.
+
+**HTML çıktımın biçimlendirmesini nasıl koruyabilirim?**  
+Kullanmak `HtmlSaveOptions` ile `setPresentationPreference(true)` HTML dosyanızın görsel sunumunu geliştirmek için.
+
+**Aspose.Cells büyük Excel dosyalarını verimli bir şekilde yönetebilir mi?**  
+Evet, Java'da akış API'lerini kullanarak ve bellek yönetimini optimize ederek.
+
+**Birden fazla sayfayı ayrı HTML sayfalarına dönüştürmek mümkün müdür?**  
+Burada doğrudan ele alınmasa da, her çalışma sayfasında gezinebilir ve her birini kendine özgü seçenekleriyle ayrı ayrı kaydedebilirsiniz.
+
+**Aspose.Cells ile ilgili yaygın sorunları nasıl giderebilirim?**  
+Kontrol et [Aspose destek forumu](https://forum.aspose.com/c/cells/9) Çözümler için bize ulaşın veya destek ekibine ulaşın.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Cells Java Referansı](https://reference.aspose.com/cells/java/)

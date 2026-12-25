@@ -145,20 +145,20 @@ Bereit zum Ausprobieren? Implementieren Sie die Lösung noch heute in Ihren Proj
 
 ## FAQ-Bereich
 
-1. **Kann ich nur bestimmte Arbeitsblätter in HTML exportieren?**  
-   Ja, Sie können konfigurieren `HtmlSaveOptions` um ausgewählte Arbeitsblätter mithilfe von Arbeitsblattindizes zu exportieren.
+**Kann ich nur bestimmte Arbeitsblätter in HTML exportieren?**  
+Ja, Sie können konfigurieren `HtmlSaveOptions` um ausgewählte Arbeitsblätter mithilfe von Arbeitsblattindizes zu exportieren.
 
-2. **Was ist, wenn meine Excel-Datei Diagramme und Bilder enthält? Wie werden diese beim Export behandelt?**  
-   Diagramme und Bilder werden aus Gründen der Webkompatibilität automatisch in ihre HTML-Äquivalente konvertiert.
+**Was ist, wenn meine Excel-Datei Diagramme und Bilder enthält? Wie werden diese beim Export behandelt?**  
+Diagramme und Bilder werden aus Gründen der Webkompatibilität automatisch in ihre HTML-Äquivalente konvertiert.
 
-3. **Ist es möglich, die ursprüngliche Formatierung in HTML beizubehalten?**  
-   Aspose.Cells zielt darauf ab, möglichst viel Formatierung beizubehalten, aber komplexe Excel-Funktionen erfordern nach dem Export möglicherweise manuelle Anpassungen.
+**Ist es möglich, die ursprüngliche Formatierung in HTML beizubehalten?**  
+Aspose.Cells zielt darauf ab, möglichst viel Formatierung beizubehalten, aber komplexe Excel-Funktionen erfordern nach dem Export möglicherweise manuelle Anpassungen.
 
-4. **Wie kann ich große Dateien verarbeiten, ohne dass mir der Speicher ausgeht?**  
-   Erwägen Sie die Verarbeitung von Dateien in Blöcken oder die Verwendung der Streaming-Funktionen von Aspose.Cells, falls diese für Ihre Version verfügbar sind.
+**Wie kann ich große Dateien verarbeiten, ohne dass mir der Speicher ausgeht?**  
+Erwägen Sie die Verarbeitung von Dateien in Blöcken oder die Verwendung der Streaming-Funktionen von Aspose.Cells, falls diese für Ihre Version verfügbar sind.
 
-5. **Wo finde ich erweiterte Anpassungsoptionen für den HTML-Export?**  
-   Besuchen Sie die [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/) für eine umfassende Liste der Funktionen und Einstellungen.
+**Wo finde ich erweiterte Anpassungsoptionen für den HTML-Export?**  
+Besuchen Sie die [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/) für eine umfassende Liste der Funktionen und Einstellungen.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose.Cells .NET-Referenz](https://reference.aspose.com/cells/net/)

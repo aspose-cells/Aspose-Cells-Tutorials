@@ -161,20 +161,20 @@ Arra biztatunk, hogy [próbálja meg megvalósítani ezt a megoldást](https://r
 
 ## GYIK szekció (H2)
 
-1. **Hogyan szűrhetem ki a nem üres cellákat?**
-   - Használat `matchNonBlanks` módszer a nem üres cellák megcélzására.
+**Hogyan szűrhetem ki a nem üres cellákat?**  
+Használat `matchNonBlanks` módszer a nem üres cellák megcélzására.
 
-2. **Mi van, ha több oszlopra szeretnék szűrőket alkalmazni?**
-   - Hívás `matchBlanks` vagy `matchNonBlanks` minden szűrni kívánt oszlopindexhez.
+**Mi van, ha több oszlopra szeretnék szűrőket alkalmazni?**  
+Hívás `matchBlanks` vagy `matchNonBlanks` minden szűrni kívánt oszlopindexhez.
 
-3. **Az Aspose.Cells hatékonyan tudja kezelni a nagy Excel fájlokat?**
-   - Igen, úgy tervezték, hogy hatékonyan működjön kiterjedt adathalmazokkal.
+**Az Aspose.Cells hatékonyan tudja kezelni a nagy Excel fájlokat?**  
+Igen, úgy tervezték, hogy hatékonyan működjön kiterjedt adathalmazokkal.
 
-4. **Mi van, ha licencelési hibába ütközöm a beállítás során?**
-   - Győződjön meg arról, hogy a licencfájl elérési útja helyes, és a könyvtár verziója megegyezik a licenccel.
+**Mi van, ha licencelési hibába ütközöm a beállítás során?**  
+Győződjön meg arról, hogy a licencfájl elérési útja helyes, és a könyvtár verziója megegyezik a licenccel.
 
-5. **Vannak más táblázatformátumok is támogatva?**
-   - Az Aspose.Cells különféle formátumokat támogat, például XLSX, CSV, ODS stb.
+**Vannak más táblázatformátumok is támogatva?**  
+Az Aspose.Cells különféle formátumokat támogat, például XLSX, CSV, ODS stb.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

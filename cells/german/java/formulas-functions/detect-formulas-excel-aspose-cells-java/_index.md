@@ -153,16 +153,20 @@ Wir empfehlen Ihnen, diese Lösungen in Ihren Projekten zu implementieren! Weite
 
 ## FAQ-Bereich
 
-1. **Wie richte ich Aspose.Cells für Java mit anderen Build-Tools ein?**
-   - Sie können Ivy verwenden oder das JAR manuell herunterladen und zum Klassenpfad Ihres Projekts hinzufügen.
-2. **Kann ich in mehreren Arbeitsblättern gleichzeitig nach Formeln suchen?**
-   - Ja, durchlaufen Sie alle Arbeitsblätter und wenden Sie die Suchoperation auf jedes an.
-3. **Was ist, wenn die Formelsyntax in meiner Excel-Datei falsch ist?**
-   - Stellen Sie sicher, dass Ihre Excel-Dateien fehlerfrei sind, bevor Sie den Code ausführen, um unerwartete Ergebnisse zu vermeiden.
-4. **Wie verarbeite ich große Datensätze effizient mit Aspose.Cells?**
-   - Nutzen Sie Streaming-APIs und optimieren Sie Techniken zum Laden von Arbeitsmappen.
-5. **Ist es möglich, Formeln in mehreren Arbeitsmappen zu finden?**
-   - Ja, durchlaufen Sie Ihre Arbeitsmappensammlung auf ähnliche Weise, wie Sie Arbeitsblätter verarbeiten.
+**Wie richte ich Aspose.Cells für Java mit anderen Build-Tools ein?**  
+Sie können Ivy verwenden oder das JAR manuell herunterladen und zum Klassenpfad Ihres Projekts hinzufügen.
+
+**Kann ich in mehreren Arbeitsblättern gleichzeitig nach Formeln suchen?**  
+Ja, durchlaufen Sie alle Arbeitsblätter und wenden Sie die Suchoperation auf jedes an.
+
+**Was ist, wenn die Formelsyntax in meiner Excel-Datei falsch ist?**  
+Stellen Sie sicher, dass Ihre Excel-Dateien fehlerfrei sind, bevor Sie den Code ausführen, um unerwartete Ergebnisse zu vermeiden.
+
+**Wie verarbeite ich große Datensätze effizient mit Aspose.Cells?**  
+Nutzen Sie Streaming-APIs und optimieren Sie Techniken zum Laden von Arbeitsmappen.
+
+**Ist es möglich, Formeln in mehreren Arbeitsmappen zu finden?**  
+Ja, durchlaufen Sie Ihre Arbeitsmappensammlung auf ähnliche Weise, wie Sie Arbeitsblätter verarbeiten.
 
 ## Ressourcen
 - [Aspose.Cells Java-Dokumentation](https://reference.aspose.com/cells/java/)

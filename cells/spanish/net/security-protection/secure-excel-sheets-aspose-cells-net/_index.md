@@ -162,20 +162,20 @@ En este tutorial, aprendiste a proteger tus hojas de cálculo de Excel con Aspos
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Cells?**
-   - Una potente biblioteca para gestionar archivos Excel en entornos .NET, que ofrece una amplia gama de funcionalidades, incluida la protección de hojas.
+**¿Qué es Aspose.Cells?**  
+Una potente biblioteca para gestionar archivos Excel en entornos .NET, que ofrece una amplia gama de funcionalidades, incluida la protección de hojas.
 
-2. **¿Cómo manejo los errores al aplicar la protección con contraseña?**
-   - Asegúrese de tener las rutas de archivo correctas y que su licencia (si es necesaria) esté configurada correctamente.
+**¿Cómo manejo los errores al aplicar la protección con contraseña?**  
+Asegúrese de tener las rutas de archivo correctas y que su licencia (si es necesaria) esté configurada correctamente.
 
-3. **¿Puedo proteger sólo partes específicas de una hoja de cálculo?**
-   - Sí, Aspose.Cells permite un control granular sobre qué elementos están protegidos dentro de una hoja de cálculo.
+**¿Puedo proteger sólo partes específicas de una hoja de cálculo?**  
+Sí, Aspose.Cells permite un control granular sobre qué elementos están protegidos dentro de una hoja de cálculo.
 
-4. **¿Es posible eliminar la protección de una hoja de cálculo?**
-   - Por supuesto. Usa el `Unprotect` método con la contraseña correcta.
+**¿Es posible eliminar la protección de una hoja de cálculo?**  
+Por supuesto. Usa el `Unprotect` método con la contraseña correcta.
 
-5. **¿Qué formatos de archivos admite Aspose.Cells para proteger hojas?**
-   - Admite varios formatos de Excel, incluidos XLS, XLSX y más.
+**¿Qué formatos de archivos admite Aspose.Cells para proteger hojas?**  
+Admite varios formatos de Excel, incluidos XLS, XLSX y más.
 
 ## Recursos
 

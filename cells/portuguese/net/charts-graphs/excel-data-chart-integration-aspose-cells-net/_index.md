@@ -178,20 +178,20 @@ Considere explorar mais a fundo, aprofundando-se em recursos mais avançados ou 
 
 ## Seção de perguntas frequentes
 
-1. **Como instalo o Aspose.Cells para .NET?**
-   - Use o .NET CLI ou o Gerenciador de Pacotes, conforme mostrado na seção de configuração.
-   
-2. **Posso usar uma avaliação gratuita do Aspose.Cells?**
-   - Sim, baixe e explore seus recursos sem limitações.
+**Como instalo o Aspose.Cells para .NET?**  
+Use o .NET CLI ou o Gerenciador de Pacotes, conforme mostrado na seção de configuração.
 
-3. **Que tipos de gráficos posso criar com o Aspose.Cells?**
-   - Além de gráficos de colunas, você pode criar gráficos de linhas, pizza, dispersão e muito mais usando a enumeração ChartType.
-   
-4. **Como lidar com grandes conjuntos de dados de forma eficiente no Excel usando o Aspose.Cells?**
-   - Otimize atualizando apenas células modificadas e utilizando operações em lote.
+**Posso usar uma avaliação gratuita do Aspose.Cells?**  
+Sim, baixe e explore seus recursos sem limitações.
 
-5. **se eu encontrar erros ao salvar minha pasta de trabalho?**
-   - Verifique se o caminho do arquivo está correto e se você tem permissões de gravação no diretório especificado.
+**Que tipos de gráficos posso criar com o Aspose.Cells?**  
+Além de gráficos de colunas, você pode criar gráficos de linhas, pizza, dispersão e muito mais usando a enumeração ChartType.
+
+**Como lidar com grandes conjuntos de dados de forma eficiente no Excel usando o Aspose.Cells?**  
+Otimize atualizando apenas células modificadas e utilizando operações em lote.
+
+**se eu encontrar erros ao salvar minha pasta de trabalho?**  
+Verifique se o caminho do arquivo está correto e se você tem permissões de gravação no diretório especificado.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/cells/net/)

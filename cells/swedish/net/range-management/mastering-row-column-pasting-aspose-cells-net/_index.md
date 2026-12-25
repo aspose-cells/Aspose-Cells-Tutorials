@@ -145,16 +145,21 @@ Nu förstår du hur du använder `CopyOptions` och `PasteOptions` med Aspose.Cel
 Redo att ta nästa steg? Fördjupa dig i den officiella [dokumentation](https://reference.aspose.com/cells/net/) och experimentera med olika funktioner!
 
 ## FAQ-sektion
-1. **Vad är Aspose.Cells för .NET?**
-   - Det är ett bibliotek som erbjuder omfattande funktioner för att arbeta med Excel-filer i .NET-applikationer.
-2. **Kan jag använda Klistra in-alternativ för att kopiera formler?**
-   - Ja, justera `PasteType` i `PasteOptions` att inkludera formler om det behövs.
-3. **Hur hanterar jag stora Excel-filer effektivt?**
-   - Använd strömmande och objekthanteringstekniker för bättre minneshantering.
-4. **Var kan jag hitta fler exempel på användning av Aspose.Cells?**
-   - Kolla in deras [GitHub-arkiv](https://github.com/aspose-cells/Aspose.Cells-for-.NET) för omfattande exempel.
-5. **Vilka supportalternativ finns tillgängliga om jag stöter på problem?**
-   - Besök [Aspose-forumet](https://forum.aspose.com/c/cells/9) för att få hjälp från samhället och supportteamet.
+
+**Vad är Aspose.Cells för .NET?**  
+Det är ett bibliotek som erbjuder omfattande funktioner för att arbeta med Excel-filer i .NET-applikationer.
+
+**Kan jag använda Klistra in-alternativ för att kopiera formler?**  
+Ja, justera `PasteType` i `PasteOptions` att inkludera formler om det behövs.
+
+**Hur hanterar jag stora Excel-filer effektivt?**  
+Använd strömmande och objekthanteringstekniker för bättre minneshantering.
+
+**Var kan jag hitta fler exempel på användning av Aspose.Cells?**  
+Kolla in deras [GitHub-arkiv](https://github.com/aspose-cells/Aspose.Cells-for-.NET) för omfattande exempel.
+
+**Vilka supportalternativ finns tillgängliga om jag stöter på problem?**  
+Besök [Aspose-forumet](https://forum.aspose.com/c/cells/9) för att få hjälp från samhället och supportteamet.
 
 ## Resurser
 - **Dokumentation**Utforska detaljerade guider på [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/)

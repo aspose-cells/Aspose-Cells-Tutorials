@@ -158,16 +158,21 @@ Hai imparato come impostare un font predefinito durante la conversione di file E
 **Prossimi passi**: Prova a implementare questa soluzione nei tuoi progetti e personalizzala in base alle tue esigenze specifiche.
 
 ## Sezione FAQ
-1. **Che cos'è Aspose.Cells per .NET?**
-   - Una libreria che consente la manipolazione e la conversione di file Excel all'interno di applicazioni .NET.
-2. **Come faccio a installare Aspose.Cells?**
-   - Utilizzare NuGet Package Manager o .NET CLI come mostrato sopra.
-3. **Posso utilizzare questa funzionalità con versioni precedenti di .NET?**
-   - Assicurare la compatibilità controllando i requisiti di sistema della libreria.
-4. **Cosa succede se il mio font predefinito non è supportato su tutti i sistemi?**
-   - Verrà utilizzato il font predefinito specificato, garantendo la coerenza su tutte le piattaforme.
-5. **Dove posso trovare ulteriori risorse e supporto per Aspose.Cells?**
-   - Fare riferimento a [Documentazione di Aspose](https://reference.aspose.com/cells/net/) o il [Forum di supporto](https://forum.aspose.com/c/cells/9).
+
+**Che cos'è Aspose.Cells per .NET?**  
+Una libreria che consente la manipolazione e la conversione di file Excel all'interno di applicazioni .NET.
+
+**Come faccio a installare Aspose.Cells?**  
+Utilizzare NuGet Package Manager o .NET CLI come mostrato sopra.
+
+**Posso utilizzare questa funzionalità con versioni precedenti di .NET?**  
+Assicurare la compatibilità controllando i requisiti di sistema della libreria.
+
+**Cosa succede se il mio font predefinito non è supportato su tutti i sistemi?**  
+Verrà utilizzato il font predefinito specificato, garantendo la coerenza su tutte le piattaforme.
+
+**Dove posso trovare ulteriori risorse e supporto per Aspose.Cells?**  
+Fare riferimento a [Documentazione di Aspose](https://reference.aspose.com/cells/net/) o il [Forum di supporto](https://forum.aspose.com/c/cells/9).
 
 ## Risorse
 - **Documentazione**: [Riferimento Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

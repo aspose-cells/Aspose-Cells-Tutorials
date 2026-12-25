@@ -137,16 +137,21 @@ Envisagez d’explorer d’autres fonctionnalités telles que la manipulation de
 **Appel à l'action :** Essayez d’implémenter cette solution dans votre prochain projet et voyez comment elle améliore votre flux de travail !
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Cells ?**
-   - Une puissante bibliothèque Java pour la gestion des fichiers Excel, offrant des fonctionnalités telles que la lecture, l'écriture et la modification de feuilles de calcul.
-2. **Puis-je utiliser Aspose.Cells avec d'autres formats de fichiers en plus de XLSB ?**
-   - Oui, il prend en charge plusieurs formats Excel, notamment XLSX, CSV, etc.
-3. **Quelle est la différence entre SaveFormat.AUTO et les autres formats de sauvegarde ?**
-   - SaveFormat.AUTO détermine automatiquement le meilleur format à utiliser lors de l'enregistrement d'un classeur en fonction de son type de fichier d'origine.
-4. **Comment gérer de grands ensembles de données dans Aspose.Cells ?**
-   - Décomposez l'ensemble de données en morceaux plus petits ou optimisez vos paramètres de mémoire Java pour de meilleures performances.
-5. **Y a-t-il des frais associés à l’utilisation d’Aspose.Cells ?**
-   - Bien qu'il existe un essai gratuit, l'utilisation continue nécessite l'achat d'une licence ou l'obtention d'une licence temporaire à des fins d'évaluation.
+
+**Qu'est-ce qu'Aspose.Cells ?**  
+Une puissante bibliothèque Java pour la gestion des fichiers Excel, offrant des fonctionnalités telles que la lecture, l'écriture et la modification de feuilles de calcul.
+
+**Puis-je utiliser Aspose.Cells avec d'autres formats de fichiers en plus de XLSB ?**  
+Oui, il prend en charge plusieurs formats Excel, notamment XLSX, CSV, etc.
+
+**Quelle est la différence entre SaveFormat.AUTO et les autres formats de sauvegarde ?**  
+SaveFormat.AUTO détermine automatiquement le meilleur format à utiliser lors de l'enregistrement d'un classeur en fonction de son type de fichier d'origine.
+
+**Comment gérer de grands ensembles de données dans Aspose.Cells ?**  
+Décomposez l'ensemble de données en morceaux plus petits ou optimisez vos paramètres de mémoire Java pour de meilleures performances.
+
+**Y a-t-il des frais associés à l’utilisation d’Aspose.Cells ?**  
+Bien qu'il existe un essai gratuit, l'utilisation continue nécessite l'achat d'une licence ou l'obtention d'une licence temporaire à des fins d'évaluation.
 
 ## Ressources
 - [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/java/)

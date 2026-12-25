@@ -144,20 +144,20 @@ Os próximos passos podem incluir explorar outros tipos de aviso ou integrar o A
 
 ## Seção de perguntas frequentes
 
-1. **O que é um aviso de substituição de fonte?**
-   - Ele alerta você quando uma fonte especificada não está disponível durante a conversão e uma substituta é usada.
+**O que é um aviso de substituição de fonte?**  
+Ele alerta você quando uma fonte especificada não está disponível durante a conversão e uma substituta é usada.
 
-2. **Como posso solicitar uma licença temporária para o Aspose.Cells?**
-   - Obtenha sua licença temporária em [Licença Temporária Aspose](https://purchase.aspose.com/temporary-license/) e incluí-lo na configuração do seu projeto.
+**Como posso solicitar uma licença temporária para o Aspose.Cells?**  
+Obtenha sua licença temporária em [Licença Temporária Aspose](https://purchase.aspose.com/temporary-license/) e incluí-lo na configuração do seu projeto.
 
-3. **Posso usar esse recurso com outros formatos de arquivo além de PDF?**
-   - Sim, retornos de chamada semelhantes podem ser usados para diferentes formatos de saída suportados pelo Aspose.Cells.
+**Posso usar esse recurso com outros formatos de arquivo além de PDF?**  
+Sim, retornos de chamada semelhantes podem ser usados para diferentes formatos de saída suportados pelo Aspose.Cells.
 
-4. **que devo fazer se nenhum aviso for exibido durante a conversão?**
-   - Assegurar que o `WarningCallback` está definido corretamente nas suas opções de salvamento e verifique se realmente há substituições de fontes ocorrendo.
+**que devo fazer se nenhum aviso for exibido durante a conversão?**  
+Assegurar que o `WarningCallback` está definido corretamente nas suas opções de salvamento e verifique se realmente há substituições de fontes ocorrendo.
 
-5. **Onde posso encontrar mais exemplos de uso do Aspose.Cells para Java?**
-   - Confira [Documentação Aspose](https://reference.aspose.com/cells/java/) para guias abrangentes e exemplos de código.
+**Onde posso encontrar mais exemplos de uso do Aspose.Cells para Java?**  
+Confira [Documentação Aspose](https://reference.aspose.com/cells/java/) para guias abrangentes e exemplos de código.
 
 ## Recursos
 

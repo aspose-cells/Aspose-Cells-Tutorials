@@ -162,20 +162,20 @@ Dengan mengikuti tutorial ini, Anda telah mempelajari cara mengaktifkan pratinja
 
 ## GYIK szekció (H2)
 
-1. **Apa itu Aspose.Cells untuk Java?**
-   - Ini adalah pustaka hebat yang memungkinkan Anda membuat, memodifikasi, dan mengonversi file Excel secara terprogram menggunakan Java.
-   
-2. **Hogyan kezelhetek nagyméretű Excel fájlokat hatékonyan az Aspose.Cells segítségével?**
-   - Gunakan fitur streaming untuk memproses data dalam potongan daripada memuat seluruh buku kerja ke dalam memori.
+**Apa itu Aspose.Cells untuk Java?**  
+Ini adalah pustaka hebat yang memungkinkan Anda membuat, memodifikasi, dan mengonversi file Excel secara terprogram menggunakan Java.
 
-3. **Használhatom az Aspose.Cells-t kereskedelmi célokra?**
-   - Ya, tetapi Anda memerlukan lisensi yang valid jika Anda ingin menggunakannya di luar masa uji coba.
+**Hogyan kezelhetek nagyméretű Excel fájlokat hatékonyan az Aspose.Cells segítségével?**  
+Gunakan fitur streaming untuk memproses data dalam potongan daripada memuat seluruh buku kerja ke dalam memori.
 
-4. **Van elérhető támogatás, ha problémákba ütközöm az Aspose.Cells használatával?**
-   - A támogatást a következőn keresztül veheti igénybe: [Aspose Fórum](https://forum.aspose.com/c/cells/9).
+**Használhatom az Aspose.Cells-t kereskedelmi célokra?**  
+Ya, tetapi Anda memerlukan lisensi yang valid jika Anda ingin menggunakannya di luar masa uji coba.
 
-5. **Milyen fájlformátumokat támogat az Aspose.Cells?**
-   - Mendukung berbagai format terkait Excel, termasuk .xls, .xlsx, dan banyak lagi.
+**Van elérhető támogatás, ha problémákba ütközöm az Aspose.Cells használatával?**  
+A támogatást a következőn keresztül veheti igénybe: [Aspose Fórum](https://forum.aspose.com/c/cells/9).
+
+**Milyen fájlformátumokat támogat az Aspose.Cells?**  
+Mendukung berbagai format terkait Excel, termasuk .xls, .xlsx, dan banyak lagi.
 
 ## Erőforrás
 

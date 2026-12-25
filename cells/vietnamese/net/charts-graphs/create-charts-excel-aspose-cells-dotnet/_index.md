@@ -221,11 +221,14 @@ Bây giờ bạn đã biết cách tạo, cấu hình và lưu biểu đồ tron
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Cells dành cho .NET là gì?**
-   - Đây là thư viện cung cấp cho các nhà phát triển khả năng xử lý các tài liệu Excel theo chương trình mà không cần cài đặt Microsoft Office.
-2. **Tôi có thể sử dụng Aspose.Cells cho các dự án thương mại không?**
-   - Có, nhưng bạn cần phải mua giấy phép hoặc đăng ký giấy phép tạm thời từ trang web Aspose.
-3. **Aspose.Cells có hỗ trợ tất cả các loại biểu đồ Excel không?**
-   - Có, ứng dụng này hỗ trợ nhiều loại biểu đồ bao gồm biểu đồ cột, biểu đồ đường, biểu đồ tròn và nhiều loại khác.
-4. **Có thể sử dụng những ngôn ngữ lập trình nào với Aspose.Cells?**
-   - Nó chủ yếu hỗ trợ C# và VB.NET nhưng cũng cung cấp API cho Java, Python và các ngôn ngữ khác.
+**Aspose.Cells dành cho .NET là gì?**  
+Đây là thư viện cung cấp cho các nhà phát triển khả năng xử lý các tài liệu Excel theo chương trình mà không cần cài đặt Microsoft Office.
+
+**Tôi có thể sử dụng Aspose.Cells cho các dự án thương mại không?**  
+Có, nhưng bạn cần phải mua giấy phép hoặc đăng ký giấy phép tạm thời từ trang web Aspose.
+
+**Aspose.Cells có hỗ trợ tất cả các loại biểu đồ Excel không?**  
+Có, ứng dụng này hỗ trợ nhiều loại biểu đồ bao gồm biểu đồ cột, biểu đồ đường, biểu đồ tròn và nhiều loại khác.
+
+**Có thể sử dụng những ngôn ngữ lập trình nào với Aspose.Cells?**  
+Nó chủ yếu hỗ trợ C# và VB.NET nhưng cũng cung cấp API cho Java, Python và các ngôn ngữ khác.

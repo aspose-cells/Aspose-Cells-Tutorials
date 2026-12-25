@@ -158,20 +158,20 @@ Redo att implementera den här lösningen? Testa den idag och se hur Aspose.Cell
 
 ## FAQ-sektion
 
-1. **Vad är den främsta fördelen med att använda Aspose.Cells för .NET?**
-   - Den ger robust stöd för flera filformat, vilket gör den idealisk för datadelning över plattformar.
+**Vad är den främsta fördelen med att använda Aspose.Cells för .NET?**  
+Den ger robust stöd för flera filformat, vilket gör den idealisk för datadelning över plattformar.
 
-2. **Hur hanterar jag stora arbetsböcker utan prestandaproblem?**
-   - Optimera minnesanvändningen genom att kassera objekt och bearbeta filer i omgångar.
+**Hur hanterar jag stora arbetsböcker utan prestandaproblem?**  
+Optimera minnesanvändningen genom att kassera objekt och bearbeta filer i omgångar.
 
-3. **Kan Aspose.Cells konvertera Excel-filer till bildformat?**
-   - Ja, den stöder konvertering till olika bildformat som PNG och JPEG.
+**Kan Aspose.Cells konvertera Excel-filer till bildformat?**  
+Ja, den stöder konvertering till olika bildformat som PNG och JPEG.
 
-4. **Finns det ett sätt att automatisera sparandet av filer i olika format?**
-   - Du kan skripta processen med hjälp av C# för att batchkonvertera filer programmatiskt.
+**Finns det ett sätt att automatisera sparandet av filer i olika format?**  
+Du kan skripta processen med hjälp av C# för att batchkonvertera filer programmatiskt.
 
-5. **Vad ska jag göra om min licens löper ut under utvecklingen?**
-   - Ansök om en tillfällig licens för att fortsätta testningen utan avbrott.
+**Vad ska jag göra om min licens löper ut under utvecklingen?**  
+Ansök om en tillfällig licens för att fortsätta testningen utan avbrott.
 
 ## Resurser
 - [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/)

@@ -156,20 +156,20 @@ Sẵn sàng nâng cao kỹ năng Excel của bạn lên một tầm cao mới? �
 
 ## Phần Câu hỏi thường gặp
 
-1. **Hình dạng liên kết trong Excel là gì?**
-   - Hình dạng được liên kết đề cập đến một đối tượng được cập nhật động dựa trên dữ liệu từ các ô cụ thể.
+**Hình dạng liên kết trong Excel là gì?**  
+Hình dạng được liên kết đề cập đến một đối tượng được cập nhật động dựa trên dữ liệu từ các ô cụ thể.
 
-2. **Tôi có thể sử dụng Aspose.Cells cho .NET với bất kỳ phiên bản Excel nào không?**
-   - Có, nhưng hãy đảm bảo khả năng tương thích bằng cách kiểm tra tài liệu Aspose.Cells để biết các phiên bản được hỗ trợ.
+**Tôi có thể sử dụng Aspose.Cells cho .NET với bất kỳ phiên bản Excel nào không?**  
+Có, nhưng hãy đảm bảo khả năng tương thích bằng cách kiểm tra tài liệu Aspose.Cells để biết các phiên bản được hỗ trợ.
 
-3. **Tôi phải xử lý lỗi như thế nào trong quá trình tải bảng tính?**
-   - Sử dụng khối try-catch để phát hiện ngoại lệ và gỡ lỗi hiệu quả.
+**Tôi phải xử lý lỗi như thế nào trong quá trình tải bảng tính?**  
+Sử dụng khối try-catch để phát hiện ngoại lệ và gỡ lỗi hiệu quả.
 
-4. **Có cách nào để cập nhật nhiều hình dạng được liên kết cùng một lúc không?**
-   - Lặp qua từng hình dạng và áp dụng các bản cập nhật khi cần bằng cách sử dụng phương thức API Aspose.Cells.
+**Có cách nào để cập nhật nhiều hình dạng được liên kết cùng một lúc không?**  
+Lặp qua từng hình dạng và áp dụng các bản cập nhật khi cần bằng cách sử dụng phương thức API Aspose.Cells.
 
-5. **Aspose.Cells có thể làm mới các liên kết trong bảng tính có nguồn dữ liệu bên ngoài không?**
-   - Có, nhưng hãy đảm bảo rằng nguồn dữ liệu của bạn có thể truy cập được khi thực hiện cập nhật.
+**Aspose.Cells có thể làm mới các liên kết trong bảng tính có nguồn dữ liệu bên ngoài không?**  
+Có, nhưng hãy đảm bảo rằng nguồn dữ liệu của bạn có thể truy cập được khi thực hiện cập nhật.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/)

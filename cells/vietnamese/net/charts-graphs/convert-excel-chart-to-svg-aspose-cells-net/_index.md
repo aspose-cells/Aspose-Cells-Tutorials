@@ -135,20 +135,20 @@ Bạn đã học cách chuyển đổi biểu đồ Excel thành SVG bằng Aspo
 
 ## Phần Câu hỏi thường gặp
 
-1. **SVG là gì?**
-   - SVG là viết tắt của Scalable Vector Graphics, một định dạng đảm bảo hình ảnh có thể thay đổi kích thước mà không làm giảm chất lượng.
+**SVG là gì?**  
+SVG là viết tắt của Scalable Vector Graphics, một định dạng đảm bảo hình ảnh có thể thay đổi kích thước mà không làm giảm chất lượng.
 
-2. **Tôi có thể chuyển đổi nhiều biểu đồ cùng lúc không?**
-   - Vâng, lặp lại thông qua `Charts` thu thập và áp dụng logic chuyển đổi cho từng biểu đồ.
+**Tôi có thể chuyển đổi nhiều biểu đồ cùng lúc không?**  
+Vâng, lặp lại thông qua `Charts` thu thập và áp dụng logic chuyển đổi cho từng biểu đồ.
 
-3. **Tôi phải xử lý những trường hợp ngoại lệ trong quá trình chuyển đổi như thế nào?**
-   - Sử dụng các khối try-catch xung quanh mã của bạn để quản lý các lỗi tiềm ẩn một cách khéo léo.
+**Tôi phải xử lý những trường hợp ngoại lệ trong quá trình chuyển đổi như thế nào?**  
+Sử dụng các khối try-catch xung quanh mã của bạn để quản lý các lỗi tiềm ẩn một cách khéo léo.
 
-4. **Aspose.Cells có miễn phí cho mục đích thương mại không?**
-   - Có phiên bản dùng thử nhưng phải mua giấy phép để sử dụng cho mục đích thương mại.
+**Aspose.Cells có miễn phí cho mục đích thương mại không?**  
+Có phiên bản dùng thử nhưng phải mua giấy phép để sử dụng cho mục đích thương mại.
 
-5. **Tôi có thể lưu biểu đồ của mình ở những định dạng nào khác?**
-   - Aspose.Cells hỗ trợ nhiều định dạng hình ảnh và tài liệu, bao gồm PNG, JPEG, PDF, v.v.
+**Tôi có thể lưu biểu đồ của mình ở những định dạng nào khác?**  
+Aspose.Cells hỗ trợ nhiều định dạng hình ảnh và tài liệu, bao gồm PNG, JPEG, PDF, v.v.
 
 ## Tài nguyên
 

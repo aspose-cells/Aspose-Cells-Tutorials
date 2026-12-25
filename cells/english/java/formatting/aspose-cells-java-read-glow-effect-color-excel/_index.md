@@ -133,20 +133,21 @@ For further exploration, consider integrating this functionality into larger sys
 **Next Steps**: Experiment with different visual effects in your Excel files and see how Aspose.Cells can streamline your workflow.
 
 ## FAQ Section
-1. **How do I set up Aspose.Cells for Java?**
-   - Use Maven or Gradle dependencies, as shown above, and ensure you have the correct environment setup.
-   
-2. **Can I read other visual effects besides glow in Excel files using Aspose.Cells?**
-   - Yes, Aspose.Cells supports various shape effects like shadow, reflection, etc.
 
-3. **What if my Excel file doesn't contain shapes with a glow effect?**
-   - The code will not throw an error; it simply won’t find any properties to read.
+**How do I set up Aspose.Cells for Java?**  
+Use Maven or Gradle dependencies, as shown above, and ensure you have the correct environment setup.
 
-4. **How do I handle large Excel files efficiently?**
-   - Utilize Aspose.Cells’ memory optimization features and consider processing the workbook in smaller segments if possible.
+**Can I read other visual effects besides glow in Excel files using Aspose.Cells?**  
+Yes, Aspose.Cells supports various shape effects like shadow, reflection, etc.
 
-5. **Where can I get help if I encounter issues with Aspose.Cells?**
-   - Visit the [Aspose Support Forum](https://forum.aspose.com/c/cells/9) for guidance from community experts and Aspose staff.
+**What if my Excel file doesn't contain shapes with a glow effect?**  
+The code will not throw an error; it simply won’t find any properties to read.
+
+**How do I handle large Excel files efficiently?**  
+Utilize Aspose.Cells’ memory optimization features and consider processing the workbook in smaller segments if possible.
+
+**Where can I get help if I encounter issues with Aspose.Cells?**  
+Visit the [Aspose Support Forum](https://forum.aspose.com/c/cells/9) for guidance from community experts and Aspose staff.
 
 ## Resources
 - **Documentation**: [Aspose.Cells Java Documentation](https://reference.aspose.com/cells/java/)

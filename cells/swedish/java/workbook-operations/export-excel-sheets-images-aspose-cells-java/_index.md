@@ -126,16 +126,22 @@ När du arbetar med stora datamängder, tänk på dessa tips:
 Du har nu bemästrat export av Excel-ark som bilder med hjälp av Aspose.Cells för Java. Denna färdighet låter dig omvandla komplexa kalkylblad till visuellt tilltalande bilder, lämpliga för presentationer eller rapporter. Fortsätt utforska andra funktioner i Aspose.Cells och överväg att integrera det med andra system för förbättrade datahanteringsfunktioner.
 Redo att implementera dessa lösningar i dina projekt? Testa de medföljande kodavsnitten och utforska ytterligare dokumentation på [Asposes dokumentationssida](https://reference.aspose.com/cells/java/).
 ## FAQ-sektion
-1. **Hur ändrar jag bildformatet från JPEG till PNG?**
-   - Ändra `setImageType(ImageType.PNG);` i konfigurationen av bildalternativ.
-2. **Kan jag exportera flera kalkylblad till separata bilder?**
-   - Ja, loopa igenom varje arbetsblad med `getWorksheets().toArray()` och återge dem individuellt.
-3. **Vad händer om mina exporterade bilder har låg kvalitet?**
-   - Öka upplösningsinställningarna för bättre skärpa.
-4. **Hur hanterar jag stora Excel-filer effektivt med Aspose.Cells?**
-   - Överväg att ladda ark ett i taget eller använda strömningsfunktioner för att hantera minnesanvändningen.
-5. **Kan den här processen automatiseras i batchskript?**
-   - Ja, linda in din Java-kod i shell- eller batchskript för automatiseringsändamål.
+
+**Hur ändrar jag bildformatet från JPEG till PNG?**  
+Ändra `setImageType(ImageType.PNG);` i konfigurationen av bildalternativ.
+
+**Kan jag exportera flera kalkylblad till separata bilder?**  
+Ja, loopa igenom varje arbetsblad med `getWorksheets().toArray()` och återge dem individuellt.
+
+**Vad händer om mina exporterade bilder har låg kvalitet?**  
+Öka upplösningsinställningarna för bättre skärpa.
+
+**Hur hanterar jag stora Excel-filer effektivt med Aspose.Cells?**  
+Överväg att ladda ark ett i taget eller använda strömningsfunktioner för att hantera minnesanvändningen.
+
+**Kan den här processen automatiseras i batchskript?**  
+Ja, linda in din Java-kod i shell- eller batchskript för automatiseringsändamål.
+
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/cells/java/)
 - [Ladda ner Aspose.Cells](https://releases.aspose.com/cells/java/)

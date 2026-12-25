@@ -145,20 +145,20 @@ Anda kini telah menguasai pembuatan dan penataan rentang bernama di Excel menggu
 
 ## GYIK szekció
 
-1. **Apa itu rentang bernama?**
-   Rentang bernama memungkinkan Anda menetapkan nama deskriptif ke sekumpulan sel tertentu dalam lembar Excel, sehingga menyederhanakan referensi data.
+**Apa itu rentang bernama?**  
+Rentang bernama memungkinkan Anda menetapkan nama deskriptif ke sekumpulan sel tertentu dalam lembar Excel, sehingga menyederhanakan referensi data.
 
-2. **Bagaimana cara menerapkan beberapa gaya ke rentang menggunakan Aspose.Cells .NET?**
-   Buat terpisah `Style` objek untuk setiap atribut gaya dan menerapkannya secara berurutan menggunakan `SetStyle` módszer.
+**Bagaimana cara menerapkan beberapa gaya ke rentang menggunakan Aspose.Cells .NET?**  
+Buat terpisah `Style` objek untuk setiap atribut gaya dan menerapkannya secara berurutan menggunakan `SetStyle` módszer.
 
-3. **Dapatkah saya menggunakan rentang bernama di beberapa lembar kerja berbeda dalam buku kerja yang sama?**
-   Ya, rentang bernama dapat ditetapkan pada lembar kerja mana pun dalam buku kerja yang sama, sehingga meningkatkan referensi antar-lembar.
+**Dapatkah saya menggunakan rentang bernama di beberapa lembar kerja berbeda dalam buku kerja yang sama?**  
+Ya, rentang bernama dapat ditetapkan pada lembar kerja mana pun dalam buku kerja yang sama, sehingga meningkatkan referensi antar-lembar.
 
-4. **Apa saja masalah umum saat menata rentang dengan Aspose.Cells .NET?**
-   Masalah umum termasuk lupa menerapkan lisensi sebelum operasi atau salah menetapkan atribut gaya karena nama properti yang salah.
+**Apa saja masalah umum saat menata rentang dengan Aspose.Cells .NET?**  
+Masalah umum termasuk lupa menerapkan lisensi sebelum operasi atau salah menetapkan atribut gaya karena nama properti yang salah.
 
-5. **Bagaimana cara memastikan file Excel saya tetap dioptimalkan setelah menggunakan Aspose.Cells untuk .NET?**
-   Bersihkan rentang dan gaya bernama yang tidak digunakan secara berkala dan pertimbangkan untuk menggunakan pembaruan batch demi efisiensi.
+**Bagaimana cara memastikan file Excel saya tetap dioptimalkan setelah menggunakan Aspose.Cells untuk .NET?**  
+Bersihkan rentang dan gaya bernama yang tidak digunakan secara berkala dan pertimbangkan untuk menggunakan pembaruan batch demi efisiensi.
 
 ## Erőforrás
 

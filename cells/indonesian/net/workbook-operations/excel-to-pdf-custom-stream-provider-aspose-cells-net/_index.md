@@ -180,20 +180,20 @@ Most, hogy szilárd alapokkal rendelkezik, miért ne próbálná meg megvalósí
 
 ## GYIK szekció
 
-1. **Mi az a `IStreamProvider` az Aspose.Cells-ben?**
-   - Ez egy felület, amelyet a külső erőforrások kezelésére használnak a dokumentumkonverzió során.
+**Mi az a `IStreamProvider` az Aspose.Cells-ben?**  
+Ez egy felület, amelyet a külső erőforrások kezelésére használnak a dokumentumkonverzió során.
 
-2. **Használhatom ezt a módszert az Excelen kívüli fájlokkal is?**
-   - A fő hangsúly itt az Excelen van, de a koncepció más támogatott formátumokhoz is adaptálható.
+**Használhatom ezt a módszert az Excelen kívüli fájlokkal is?**  
+A fő hangsúly itt az Excelen van, de a koncepció más támogatott formátumokhoz is adaptálható.
 
-3. **Hogyan kezelhetem a nagy képfájlokat a streamekben?**
-   - A memóriahasználat optimalizálása érdekében érdemes a képeket beágyazás előtt tömöríteni.
+**Hogyan kezelhetem a nagy képfájlokat a streamekben?**  
+A memóriahasználat optimalizálása érdekében érdemes a képeket beágyazás előtt tömöríteni.
 
-4. **Milyen gyakori hibákat követhet el a megvalósítás során `IStreamProvider`?**
-   - Gyakori problémák közé tartoznak a helytelen elérési út meghatározások és a kezeletlen kivételek a streamelési műveletek során.
+**Milyen gyakori hibákat követhet el a megvalósítás során `IStreamProvider`?**  
+Gyakori problémák közé tartoznak a helytelen elérési út meghatározások és a kezeletlen kivételek a streamelési műveletek során.
 
-5. **Hol találok további forrásokat az Aspose.Cells for .NET-tel kapcsolatban?**
-   - Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/net/) átfogó útmutatókért és API-referenciákért.
+**Hol találok további forrásokat az Aspose.Cells for .NET-tel kapcsolatban?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/net/) átfogó útmutatókért és API-referenciákért.
 
 ## Erőforrás
 

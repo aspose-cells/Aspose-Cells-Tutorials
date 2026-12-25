@@ -156,20 +156,20 @@ Pronto para levar suas habilidades em Excel para o próximo nível? Implemente e
 
 ## Seção de perguntas frequentes
 
-1. **O que é uma forma vinculada no Excel?**
-   - Uma forma vinculada se refere a um objeto que é atualizado dinamicamente com base em dados de células específicas.
+**O que é uma forma vinculada no Excel?**  
+Uma forma vinculada se refere a um objeto que é atualizado dinamicamente com base em dados de células específicas.
 
-2. **Posso usar o Aspose.Cells para .NET com qualquer versão do Excel?**
-   - Sim, mas garanta a compatibilidade verificando a documentação do Aspose.Cells para versões suportadas.
+**Posso usar o Aspose.Cells para .NET com qualquer versão do Excel?**  
+Sim, mas garanta a compatibilidade verificando a documentação do Aspose.Cells para versões suportadas.
 
-3. **Como lidar com erros durante o carregamento da pasta de trabalho?**
-   - Use blocos try-catch para capturar exceções e depurar problemas de forma eficaz.
+**Como lidar com erros durante o carregamento da pasta de trabalho?**  
+Use blocos try-catch para capturar exceções e depurar problemas de forma eficaz.
 
-4. **Existe uma maneira de atualizar várias formas vinculadas de uma só vez?**
-   - Percorra cada forma e aplique atualizações conforme necessário usando os métodos da API Aspose.Cells.
+**Existe uma maneira de atualizar várias formas vinculadas de uma só vez?**  
+Percorra cada forma e aplique atualizações conforme necessário usando os métodos da API Aspose.Cells.
 
-5. **O Aspose.Cells pode atualizar links em planilhas com fontes de dados externas?**
-   - Sim, mas certifique-se de que sua fonte de dados esteja acessível ao realizar atualizações.
+**O Aspose.Cells pode atualizar links em planilhas com fontes de dados externas?**  
+Sim, mas certifique-se de que sua fonte de dados esteja acessível ao realizar atualizações.
 
 ## Recursos
 - [Documentação do Aspose.Cells](https://reference.aspose.com/cells/net/)

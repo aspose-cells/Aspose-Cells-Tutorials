@@ -226,16 +226,20 @@ Készen állsz a mélyebb elmélyülésre? Próbáld ki ezeket a megoldásokat a
 
 ## GYIK szekció
 
-1. **Mire használják az Aspose.Cells .NET-et?**
-   - Ez egy hatékony könyvtár Excel-fájlok programozott kezeléséhez, ideális adatkezelési feladatokhoz.
-2. **Formázhatom a cellákat egy meglévő munkafüzetben az Aspose.Cells használatával?**
-   - Igen, bármely betöltött munkafüzet celláira alkalmazhat stílusokat.
-3. **Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells segítségével?**
-   - Használja a memóriakezelés legjobb gyakorlatait, és csak az adatok szükséges részeit exportálja.
-4. **Lehetséges adott sorokat vagy oszlopokat exportálni az Aspose.Cells használatával?**
-   - Természetesen megadhatod a tartományt az adattáblák exportálásakor.
-5. **Milyen gyakori problémákkal találkozom az Aspose.Cells használata során?**
-   - Gyakori problémák közé tartoznak a helytelen elérési út beállítások és a hiányzó függvénykönyvtár-függőségek miatti kezeletlen kivételek.
+**Mire használják az Aspose.Cells .NET-et?**  
+Ez egy hatékony könyvtár Excel-fájlok programozott kezeléséhez, ideális adatkezelési feladatokhoz.
+
+**Formázhatom a cellákat egy meglévő munkafüzetben az Aspose.Cells használatával?**  
+Igen, bármely betöltött munkafüzet celláira alkalmazhat stílusokat.
+
+**Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells segítségével?**  
+Használja a memóriakezelés legjobb gyakorlatait, és csak az adatok szükséges részeit exportálja.
+
+**Lehetséges adott sorokat vagy oszlopokat exportálni az Aspose.Cells használatával?**  
+Természetesen megadhatod a tartományt az adattáblák exportálásakor.
+
+**Milyen gyakori problémákkal találkozom az Aspose.Cells használata során?**  
+Gyakori problémák közé tartoznak a helytelen elérési út beállítások és a hiányzó függvénykönyvtár-függőségek miatti kezeletlen kivételek.
 
 ## Erőforrás
 

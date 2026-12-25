@@ -148,20 +148,20 @@ Les prochaines étapes pourraient impliquer l’exploration de fonctionnalités 
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Cells pour Java ?**
-   - C'est une bibliothèque puissante qui vous permet de gérer les fichiers Excel par programmation dans les applications Java.
+**Qu'est-ce qu'Aspose.Cells pour Java ?**  
+C'est une bibliothèque puissante qui vous permet de gérer les fichiers Excel par programmation dans les applications Java.
 
-2. **Comment gérer de grands ensembles de données avec Aspose.Cells ?**
-   - Augmentez l’allocation de mémoire et utilisez les fonctionnalités de streaming pour améliorer les performances.
+**Comment gérer de grands ensembles de données avec Aspose.Cells ?**  
+Augmentez l’allocation de mémoire et utilisez les fonctionnalités de streaming pour améliorer les performances.
 
-3. **Puis-je personnaliser la méthode de calcul du total ?**
-   - Oui, vous pouvez définir différents calculs tels que SOMME, MOYENNE, etc., pour différentes colonnes.
+**Puis-je personnaliser la méthode de calcul du total ?**  
+Oui, vous pouvez définir différents calculs tels que SOMME, MOYENNE, etc., pour différentes colonnes.
 
-4. **Quels sont les problèmes courants lors de la configuration d’Aspose.Cells dans mon projet ?**
-   - Assurez-vous que les chemins de version et de bibliothèque sont corrects ; vérifiez les éventuels conflits de dépendances.
+**Quels sont les problèmes courants lors de la configuration d’Aspose.Cells dans mon projet ?**  
+Assurez-vous que les chemins de version et de bibliothèque sont corrects ; vérifiez les éventuels conflits de dépendances.
 
-5. **Où puis-je trouver plus d’exemples d’utilisation d’objets de liste avec Aspose.Cells ?**
-   - Visitez le [Documentation Java d'Aspose.Cells](https://reference.aspose.com/cells/java/) pour des guides détaillés et des échantillons.
+**Où puis-je trouver plus d’exemples d’utilisation d’objets de liste avec Aspose.Cells ?**  
+Visitez le [Documentation Java d'Aspose.Cells](https://reference.aspose.com/cells/java/) pour des guides détaillés et des échantillons.
 
 ## Ressources
 - **Documentation:** [Documentation Java d'Aspose.Cells](https://reference.aspose.com/cells/java/)

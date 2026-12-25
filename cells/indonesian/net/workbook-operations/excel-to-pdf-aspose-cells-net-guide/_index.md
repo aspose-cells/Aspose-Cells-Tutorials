@@ -148,16 +148,21 @@ Most már megtanulta, hogyan automatizálhatja az Excel-munkafüzetek létrehoz�
 Fedezze fel az Aspose.Cells olyan fejlett funkcióit, mint a cellaformázás vagy az adattípus-kezelés, hogy még jobban gazdagítsa projektjeit.
 
 ## GYIK szekció
-1. **Hogyan kezeljem a kivételeket az Aspose.Cells-ben?**
-   - Használjon try-catch blokkokat az olyan műveletek körül, amelyek dobást okozhatnak. `CellsException`, például fájlmentés.
-2. **Megszakíthatok bármilyen feladatot az Aspose.Cells-en belül?**
-   - Igen, az InterruptMonitor funkció használata lehetővé teszi a hosszan futó feladatok hatékony kezelését.
-3. **Milyen gyakori problémák merülnek fel PDF-be konvertáláskor?**
-   - A problémák közé tartozhatnak a helytelen elérési utak vagy a fájlíráshoz nem megfelelő jogosultságok.
-4. **Hogyan javíthatom a konverziós teljesítményt?**
-   - Optimalizálja a munkafüzet adatszerkezeteit és használjon hatékony szálkezelési gyakorlatokat.
-5. **Az Aspose.Cells kompatibilis az összes .NET környezettel?**
-   - Igen, de győződjön meg róla, hogy a környezete támogatja a szükséges könyvtárakat és függőségeket.
+
+**Hogyan kezeljem a kivételeket az Aspose.Cells-ben?**  
+Használjon try-catch blokkokat az olyan műveletek körül, amelyek dobást okozhatnak. `CellsException`, például fájlmentés.
+
+**Megszakíthatok bármilyen feladatot az Aspose.Cells-en belül?**  
+Igen, az InterruptMonitor funkció használata lehetővé teszi a hosszan futó feladatok hatékony kezelését.
+
+**Milyen gyakori problémák merülnek fel PDF-be konvertáláskor?**  
+A problémák közé tartozhatnak a helytelen elérési utak vagy a fájlíráshoz nem megfelelő jogosultságok.
+
+**Hogyan javíthatom a konverziós teljesítményt?**  
+Optimalizálja a munkafüzet adatszerkezeteit és használjon hatékony szálkezelési gyakorlatokat.
+
+**Az Aspose.Cells kompatibilis az összes .NET környezettel?**  
+Igen, de győződjön meg róla, hogy a környezete támogatja a szükséges könyvtárakat és függőségeket.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

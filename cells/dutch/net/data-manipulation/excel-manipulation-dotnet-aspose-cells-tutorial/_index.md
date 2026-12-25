@@ -158,16 +158,21 @@ Deze tutorial begeleidde je bij het lezen en openen van Excel-bestanden, en bij 
 Ontdek geavanceerde functies zoals gegevensmanipulatie, celopmaak of database-integratie. Bekijk de uitgebreide documentatie voor extra functionaliteiten die uw projecten verder kunnen stroomlijnen.
 
 ## FAQ-sectie
-1. **Hoe kan ik grote Excel-bestanden efficiënt verwerken?**
-   - Maak gebruik van streamingtechnieken en optimaliseer het geheugengebruik door objecten op de juiste manier te verwijderen.
-2. **Kan ik Aspose.Cells gebruiken voor zowel .NET Framework- als Core-toepassingen?**
-   - Ja, het ondersteunt meerdere versies van .NET, waaronder Core- en Framework-toepassingen.
-3. **Wat is het verschil tussen een tijdelijke licentie en een volledige aankoop?**
-   - Met een tijdelijke licentie kunt u gedurende een beperkte tijd onbeperkt functies evalueren, terwijl u bij aanschaf permanente toegang krijgt met officiële ondersteuning.
-4. **Is er een manier om cellen op te maken bij het toevoegen van nieuwe bladen?**
-   - Aspose.Cells biedt uitgebreide stylingopties die in de documentatie worden beschreven.
-5. **Hoe zorg ik ervoor dat mijn applicatie bestandsrechten correct verwerkt?**
-   - Implementeer uitzonderingsbehandeling rond bestandsbewerkingen en controleer directorymachtigingen tijdens de installatie.
+
+**Hoe kan ik grote Excel-bestanden efficiënt verwerken?**  
+Maak gebruik van streamingtechnieken en optimaliseer het geheugengebruik door objecten op de juiste manier te verwijderen.
+
+**Kan ik Aspose.Cells gebruiken voor zowel .NET Framework- als Core-toepassingen?**  
+Ja, het ondersteunt meerdere versies van .NET, waaronder Core- en Framework-toepassingen.
+
+**Wat is het verschil tussen een tijdelijke licentie en een volledige aankoop?**  
+Met een tijdelijke licentie kunt u gedurende een beperkte tijd onbeperkt functies evalueren, terwijl u bij aanschaf permanente toegang krijgt met officiële ondersteuning.
+
+**Is er een manier om cellen op te maken bij het toevoegen van nieuwe bladen?**  
+Aspose.Cells biedt uitgebreide stylingopties die in de documentatie worden beschreven.
+
+**Hoe zorg ik ervoor dat mijn applicatie bestandsrechten correct verwerkt?**  
+Implementeer uitzonderingsbehandeling rond bestandsbewerkingen en controleer directorymachtigingen tijdens de installatie.
 
 ## Bronnen
 Voor verdere verkenning en ondersteuning:

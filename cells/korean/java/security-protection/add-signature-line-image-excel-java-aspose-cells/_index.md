@@ -153,16 +153,21 @@ Aspose.Cells를 사용하는 동안 최적의 성능을 보장하려면:
 이러한 솔루션을 직접 구현하여 워크플로를 어떻게 간소화할 수 있는지 확인해 보세요. 추가 지원이 필요하면 Aspose 커뮤니티에 문의하거나 자세한 설명서를 확인하세요.
 
 ## FAQ 섹션
-1. **테스트를 위한 임시 라이센스를 어떻게 설정합니까?**
-   - 방문하다 [Aspose 임시 면허](https://purchase.aspose.com/temporary-license/) 그리고 제공된 지침을 따르세요.
-2. **이미지에 여러 개의 서명줄을 추가할 수 있나요?**
-   - 현재 Aspose.Cells는 그림 객체당 하나의 서명 줄을 추가하는 것을 지원합니다.
-3. **Aspose.Cells는 어떤 파일 형식을 지원하나요?**
-   - XLSX, XLSM, CSV 등 다양한 Excel 형식을 지원합니다.
-4. **Excel에서 기존 이미지를 조작하는 것이 가능합니까?**
-   - 네, 다음을 사용하여 이미지를 수정할 수 있습니다. `getPictures()` 접근한 후 해당 방법을 사용합니다.
-5. **Aspose.Cells에 대한 자세한 API 문서는 어디에서 찾을 수 있나요?**
-   - 방문하다 [Aspose 문서](https://reference.aspose.com/cells/java/) 포괄적인 가이드와 참고 자료를 확인하세요.
+
+**테스트를 위한 임시 라이센스를 어떻게 설정합니까?**  
+방문하다 [Aspose 임시 면허](https://purchase.aspose.com/temporary-license/) 그리고 제공된 지침을 따르세요.
+
+**이미지에 여러 개의 서명줄을 추가할 수 있나요?**  
+현재 Aspose.Cells는 그림 객체당 하나의 서명 줄을 추가하는 것을 지원합니다.
+
+**Aspose.Cells는 어떤 파일 형식을 지원하나요?**  
+XLSX, XLSM, CSV 등 다양한 Excel 형식을 지원합니다.
+
+**Excel에서 기존 이미지를 조작하는 것이 가능합니까?**  
+네, 다음을 사용하여 이미지를 수정할 수 있습니다. `getPictures()` 접근한 후 해당 방법을 사용합니다.
+
+**Aspose.Cells에 대한 자세한 API 문서는 어디에서 찾을 수 있나요?**  
+방문하다 [Aspose 문서](https://reference.aspose.com/cells/java/) 포괄적인 가이드와 참고 자료를 확인하세요.
 
 ## 자원
 - **선적 서류 비치:** 자세한 가이드를 살펴보세요 [Aspose 참조](https://reference.aspose.com/cells/java/).

@@ -123,20 +123,20 @@ Sind Sie bereit, Ihre Diagramme zu konvertieren? Probieren Sie es aus und entdec
 
 ## FAQ-Bereich
 
-1. **In welche Dateiformate kann ich Diagramme mit Aspose.Cells für .NET konvertieren?**
-   - Sie können Diagramme in verschiedene Bildformate konvertieren, darunter JPEG, PNG, BMP und mehr.
+**In welche Dateiformate kann ich Diagramme mit Aspose.Cells für .NET konvertieren?**  
+Sie können Diagramme in verschiedene Bildformate konvertieren, darunter JPEG, PNG, BMP und mehr.
 
-2. **Kann ich Aspose.Cells für kommerzielle Projekte verwenden?**
-   - Ja, Sie benötigen jedoch eine gültige Lizenz. Bei langfristigen Projekten sollten Sie den Kauf einer Lizenz in Erwägung ziehen.
+**Kann ich Aspose.Cells für kommerzielle Projekte verwenden?**  
+Ja, Sie benötigen jedoch eine gültige Lizenz. Bei langfristigen Projekten sollten Sie den Kauf einer Lizenz in Erwägung ziehen.
 
-3. **Wie gehe ich mit Fehlern während des Konvertierungsprozesses um?**
-   - Verwenden Sie Try-Catch-Blöcke in C#, um Ausnahmen effektiv zu erfassen und zu verwalten.
+**Wie gehe ich mit Fehlern während des Konvertierungsprozesses um?**  
+Verwenden Sie Try-Catch-Blöcke in C#, um Ausnahmen effektiv zu erfassen und zu verwalten.
 
-4. **Ist es möglich, Diagramme aus großen Excel-Dateien effizient zu konvertieren?**
-   - Ja, indem nur die erforderlichen Arbeitsblätter geladen und die Ressourcennutzung optimiert wird.
+**Ist es möglich, Diagramme aus großen Excel-Dateien effizient zu konvertieren?**  
+Ja, indem nur die erforderlichen Arbeitsblätter geladen und die Ressourcennutzung optimiert wird.
 
-5. **Kann Aspose.Cells für .NET in andere Systeme integriert werden?**
-   - Absolut! Es unterstützt verschiedene Integrationen und erhöht so seinen Nutzen in komplexen Projekten.
+**Kann Aspose.Cells für .NET in andere Systeme integriert werden?**  
+Absolut! Es unterstützt verschiedene Integrationen und erhöht so seinen Nutzen in komplexen Projekten.
 
 ## Ressourcen
 

@@ -160,20 +160,20 @@ Ya domina la creación y el uso de rangos con nombre con Aspose.Cells para Java,
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo actualizo un rango con nombre?**
-   - Acceder a la `Name` objeto usando `getNames().get(index)` y modificar su `RefersTo` propiedad.
-   
-2. **¿Pueden los rangos con nombre abarcar múltiples celdas?**
-   - Sí, puedes configurarlo `RefersTo` a un rango de celdas como `"=Sheet1!$A$3:$B$10"`.
+**¿Cómo actualizo un rango con nombre?**  
+Acceder a la `Name` objeto usando `getNames().get(index)` y modificar su `RefersTo` propiedad.
 
-3. **¿Qué pasa si mi fórmula no se actualiza automáticamente?**
-   - Asegúrese de llamar `book.calculateFormula()` después de establecer valores o fórmulas.
+**¿Pueden los rangos con nombre abarcar múltiples celdas?**  
+Sí, puedes configurarlo `RefersTo` a un rango de celdas como `"=Sheet1!$A$3:$B$10"`.
 
-4. **¿Cómo elimino un rango con nombre?**
-   - Usar `worksheets.getNames().remove(index)` dónde `index` es la posición del rango nombrado en la colección.
+**¿Qué pasa si mi fórmula no se actualiza automáticamente?**  
+Asegúrese de llamar `book.calculateFormula()` después de establecer valores o fórmulas.
 
-5. **¿Existe algún límite para la cantidad de rangos con nombre?**
-   - Si bien es técnicamente limitado, las restricciones prácticas dependen de la complejidad y el tamaño de su libro de trabajo.
+**¿Cómo elimino un rango con nombre?**  
+Usar `worksheets.getNames().remove(index)` dónde `index` es la posición del rango nombrado en la colección.
+
+**¿Existe algún límite para la cantidad de rangos con nombre?**  
+Si bien es técnicamente limitado, las restricciones prácticas dependen de la complejidad y el tamaño de su libro de trabajo.
 
 ## Recursos
 

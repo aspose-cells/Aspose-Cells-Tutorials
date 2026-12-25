@@ -116,20 +116,20 @@ Gotowy do zastosowania tego, czego się nauczyłeś? Spróbuj wdrożyć te techn
 
 ## Sekcja FAQ
 
-1. **Jak zainstalować Aspose.Cells dla platformy .NET, jeśli nie używam interfejsu wiersza poleceń .NET?** 
-   Konsolę Menedżera pakietów można używać w programie Visual Studio: `PM> NuGet\Install-Package Aspose.Cells`.
+**Jak zainstalować Aspose.Cells dla platformy .NET, jeśli nie używam interfejsu wiersza poleceń .NET?**  
+Konsolę Menedżera pakietów można używać w programie Visual Studio: `PM> NuGet\Install-Package Aspose.Cells`.
 
-2. **Czy mogę kopiować inne typy kształtów oprócz pól tekstowych i owali?**
-   Oczywiście! Przeglądaj różne indeksy w kolekcji kształtów, aby znaleźć i skopiować różne typy kształtów.
+**Czy mogę kopiować inne typy kształtów oprócz pól tekstowych i owali?**  
+Oczywiście! Przeglądaj różne indeksy w kolekcji kształtów, aby znaleźć i skopiować różne typy kształtów.
 
-3. **Co zrobić, jeśli nazwy moich arkuszy kalkulacyjnych różnią się od „Arkusz1” i „Wynik”?**
-   Zastąp te ciągi rzeczywistymi nazwami arkuszy w kodzie.
+**Co zrobić, jeśli nazwy moich arkuszy kalkulacyjnych różnią się od „Arkusz1” i „Wynik”?**  
+Zastąp te ciągi rzeczywistymi nazwami arkuszy w kodzie.
 
-4. **Jak mogę uzyskać pomoc, jeśli napotkam problemy?**
-   Odwiedź [Forum Aspose.Cells](https://forum.aspose.com/c/cells/9) o wsparcie.
+**Jak mogę uzyskać pomoc, jeśli napotkam problemy?**  
+Odwiedź [Forum Aspose.Cells](https://forum.aspose.com/c/cells/9) o wsparcie.
 
-5. **Czy istnieje limit liczby kształtów, które mogę kopiować jednocześnie?**
-   Wydajność może się zazwyczaj pogorszyć w przypadku bardzo dużych plików i licznych operacji. W razie potrzeby należy rozważyć optymalizację.
+**Czy istnieje limit liczby kształtów, które mogę kopiować jednocześnie?**  
+Wydajność może się zazwyczaj pogorszyć w przypadku bardzo dużych plików i licznych operacji. W razie potrzeby należy rozważyć optymalizację.
 
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/)

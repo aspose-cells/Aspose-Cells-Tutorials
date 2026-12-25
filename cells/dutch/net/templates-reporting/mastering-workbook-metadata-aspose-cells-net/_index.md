@@ -146,20 +146,20 @@ Klaar om dieper te duiken? Bekijk de [Aspose.Cells-documentatie](https://referen
 
 ## FAQ-sectie
 
-1. **Wat zijn metagegevens in Excel-bestanden?**
-   - Metagegevens omvatten informatie over een Excel-bestand, zoals auteursgegevens, de aanmaakdatum en aangepaste eigenschappen die voor specifieke doeleinden zijn toegevoegd.
+**Wat zijn metagegevens in Excel-bestanden?**  
+Metagegevens omvatten informatie over een Excel-bestand, zoals auteursgegevens, de aanmaakdatum en aangepaste eigenschappen die voor specifieke doeleinden zijn toegevoegd.
 
-2. **Hoe voeg ik een tijdelijke licentie toe aan Aspose.Cells?**
-   - Bezoek de [tijdelijke licentiepagina](https://purchase.aspose.com/temporary-license/) om er een aan te vragen. Volg de instructies die daar staan.
+**Hoe voeg ik een tijdelijke licentie toe aan Aspose.Cells?**  
+Bezoek de [tijdelijke licentiepagina](https://purchase.aspose.com/temporary-license/) om er een aan te vragen. Volg de instructies die daar staan.
 
-3. **Kan ik Aspose.Cells gebruiken met .NET Core-projecten?**
-   - Ja, Aspose.Cells is compatibel met zowel .NET Framework- als .NET Core-toepassingen.
+**Kan ik Aspose.Cells gebruiken met .NET Core-projecten?**  
+Ja, Aspose.Cells is compatibel met zowel .NET Framework- als .NET Core-toepassingen.
 
-4. **Wat zijn veelvoorkomende problemen bij het instellen van metagegevens?**
-   - Zorg ervoor dat de bestandspaden correct zijn en dat u over de vereiste machtigingen beschikt om bestanden op die locaties te lezen/schrijven.
+**Wat zijn veelvoorkomende problemen bij het instellen van metagegevens?**  
+Zorg ervoor dat de bestandspaden correct zijn en dat u over de vereiste machtigingen beschikt om bestanden op die locaties te lezen/schrijven.
 
-5. **Hoe kan ik aangepaste documenteigenschappen verwijderen?**
-   - Gebruik `meta.CustomDocumentProperties.Remove("PropertyName")` om specifieke eigenschappen te verwijderen.
+**Hoe kan ik aangepaste documenteigenschappen verwijderen?**  
+Gebruik `meta.CustomDocumentProperties.Remove("PropertyName")` om specifieke eigenschappen te verwijderen.
 
 ## Bronnen
 

@@ -132,16 +132,21 @@ Você aprendeu a criar e configurar uma pasta de trabalho do Excel usando o Aspo
 - Explore a documentação do Aspose.Cells para obter recursos adicionais.
 
 ## Seção de perguntas frequentes
-1. **Como instalo o Aspose.Cells no Visual Studio?**
-   - Use o .NET CLI ou o Gerenciador de Pacotes, conforme mostrado acima.
-2. **Posso modificar arquivos existentes do Excel?**
-   - Sim, carregue um arquivo existente com `new Workbook("path_to_file.xlsx")`.
-3. **Quais são as funções principais do Aspose.Cells para .NET?**
-   - Ele permite criar, modificar e salvar planilhas do Excel programaticamente.
-4. **Como lidar com grandes conjuntos de dados de forma eficiente?**
-   - Use fluxos e operações em lote para gerenciar o uso de memória de forma eficaz.
-5. **O Aspose.Cells é gratuito?**
-   - Uma versão de teste está disponível, mas é necessária uma licença para uso comercial.
+
+**Como instalo o Aspose.Cells no Visual Studio?**  
+Use o .NET CLI ou o Gerenciador de Pacotes, conforme mostrado acima.
+
+**Posso modificar arquivos existentes do Excel?**  
+Sim, carregue um arquivo existente com `new Workbook("path_to_file.xlsx")`.
+
+**Quais são as funções principais do Aspose.Cells para .NET?**  
+Ele permite criar, modificar e salvar planilhas do Excel programaticamente.
+
+**Como lidar com grandes conjuntos de dados de forma eficiente?**  
+Use fluxos e operações em lote para gerenciar o uso de memória de forma eficaz.
+
+**O Aspose.Cells é gratuito?**  
+Uma versão de teste está disponível, mas é necessária uma licença para uso comercial.
 
 ## Recursos
 - [Documentação do Aspose.Cells](https://reference.aspose.com/cells/net/)

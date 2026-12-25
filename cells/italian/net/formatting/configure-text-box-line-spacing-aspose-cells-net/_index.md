@@ -136,17 +136,18 @@ Seguendo questa guida, hai imparato a manipolare efficacemente i file Excel util
 I prossimi passi potrebbero includere l'integrazione di queste tecniche in flussi di lavoro di elaborazione dati più ampi o l'esplorazione di altre librerie Aspose per soluzioni complete di gestione dei documenti.
 
 ## Sezione FAQ
-1. **Come faccio a installare Aspose.Cells?**
-   - Utilizzare NuGet Package Manager o .NET CLI come mostrato nella sezione di configurazione.
-   
-2. **Posso utilizzare una versione di prova gratuita di Aspose.Cells?**
-   - Sì, puoi iniziare con una prova gratuita per valutarne le capacità.
 
-3. **Quali tipi di documenti posso manipolare con Aspose.Cells?**
-   - Principalmente file Excel (.xlsx), ma supporta più formati per la conversione e la manipolazione.
+**Come faccio a installare Aspose.Cells?**  
+Utilizzare NuGet Package Manager o .NET CLI come mostrato nella sezione di configurazione.
 
-4. **È supportato .NET Core o .NET Framework?**
-   - Aspose.Cells è compatibile sia con i progetti .NET Core sia con quelli .NET Framework.
+**Posso utilizzare una versione di prova gratuita di Aspose.Cells?**  
+Sì, puoi iniziare con una prova gratuita per valutarne le capacità.
 
-5. **Come formatto il testo all'interno di una forma?**
-   - Accedi al `TextBody` proprietà della forma per modificare le proprietà del testo, come l'interlinea, come illustrato in questo tutorial.
+**Quali tipi di documenti posso manipolare con Aspose.Cells?**  
+Principalmente file Excel (.xlsx), ma supporta più formati per la conversione e la manipolazione.
+
+**È supportato .NET Core o .NET Framework?**  
+Aspose.Cells è compatibile sia con i progetti .NET Core sia con quelli .NET Framework.
+
+**Come formatto il testo all'interno di una forma?**  
+Accedi al `TextBody` proprietà della forma per modificare le proprietà del testo, come l'interlinea, come illustrato in questo tutorial.

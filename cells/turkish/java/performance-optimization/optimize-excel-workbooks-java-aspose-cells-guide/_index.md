@@ -185,10 +185,13 @@ Bu kılavuzu takip ederek, Java'da Aspose.Cells kullanarak Excel çalışma kita
 Başlamaya hazır mısınız? Bu çözümü bir sonraki projenizde uygulayın ve optimize edilmiş Excel kullanımının gücünü deneyimleyin!
 
 ## SSS Bölümü
-1. **Java için Aspose.Cells nedir?**
-   - Excel dosyalarını programlı olarak yönetmek için güçlü bir kütüphane; çalışma kitapları oluşturma, değiştirme ve kaydetme için kapsamlı özellikler sunuyor.
-2. **LightCellsDataProvider performansı nasıl artırır?**
-   - Her şeyi aynı anda belleğe yüklemek yerine, verileri akış halinde tutarak büyük veri kümelerini işlemek için bellek açısından verimli bir yol sağlar.
-3. **Aspose.Cells'i ücretsiz kullanabilir miyim?**
-   - Evet, değerlendirme amaçlı geçici bir lisans indirebilir veya ticari kullanım için tam lisans satın alabilirsiniz.
+
+**Java için Aspose.Cells nedir?**  
+Excel dosyalarını programlı olarak yönetmek için güçlü bir kütüphane; çalışma kitapları oluşturma, değiştirme ve kaydetme için kapsamlı özellikler sunuyor.
+
+**LightCellsDataProvider performansı nasıl artırır?**  
+Her şeyi aynı anda belleğe yüklemek yerine, verileri akış halinde tutarak büyük veri kümelerini işlemek için bellek açısından verimli bir yol sağlar.
+
+**Aspose.Cells'i ücretsiz kullanabilir miyim?**  
+Evet, değerlendirme amaçlı geçici bir lisans indirebilir veya ticari kullanım için tam lisans satın alabilirsiniz.
 4. **Başlıca faydaları nelerdir?

@@ -153,20 +153,20 @@ Door deze tutorial te volgen, heb je geleerd hoe je een nieuwe Excel-werkmap maa
 
 ## FAQ-sectie (H2)
 
-1. **Hoe verwerk ik grote XML-bestanden met Aspose.Cells?**
-   - Overweeg om grotere XML-bestanden op te splitsen in kleinere stukken of het laadproces te optimaliseren om het geheugen efficiënt te beheren.
+**Hoe verwerk ik grote XML-bestanden met Aspose.Cells?**  
+Overweeg om grotere XML-bestanden op te splitsen in kleinere stukken of het laadproces te optimaliseren om het geheugen efficiënt te beheren.
 
-2. **Kan ik een bestaande werkmap wijzigen met Aspose.Cells?**
-   - Ja, u kunt werkmappen openen en bewerken door ze te laden met `Workbook.Load()` methode uit voordat u nieuwe gegevens toevoegt.
+**Kan ik een bestaande werkmap wijzigen met Aspose.Cells?**  
+Ja, u kunt werkmappen openen en bewerken door ze te laden met `Workbook.Load()` methode uit voordat u nieuwe gegevens toevoegt.
 
-3. **Is het mogelijk om meerdere XML-bestanden in één werkmap te mappen?**
-   - Absoluut! U kunt zoveel XML-kaarten toevoegen als nodig is met behulp van de `XmlMaps.Add()` methode voor elk bestand.
+**Is het mogelijk om meerdere XML-bestanden in één werkmap te mappen?**  
+Absoluut! U kunt zoveel XML-kaarten toevoegen als nodig is met behulp van de `XmlMaps.Add()` methode voor elk bestand.
 
-4. **Wat gebeurt er als het pad naar mijn XML-bestand onjuist is?**
-   - De bibliotheek genereert een uitzondering, dus zorg ervoor dat de paden correct en toegankelijk zijn voordat u uw code uitvoert.
+**Wat gebeurt er als het pad naar mijn XML-bestand onjuist is?**  
+De bibliotheek genereert een uitzondering, dus zorg ervoor dat de paden correct en toegankelijk zijn voordat u uw code uitvoert.
 
-5. **Kan ik Aspose.Cells gebruiken zonder licentie?**
-   - U kunt de bibliotheek in de evaluatiemodus uitvoeren met bepaalde beperkingen. Als u een tijdelijke licentie aanvraagt of een licentie koopt, worden deze beperkingen opgeheven.
+**Kan ik Aspose.Cells gebruiken zonder licentie?**  
+U kunt de bibliotheek in de evaluatiemodus uitvoeren met bepaalde beperkingen. Als u een tijdelijke licentie aanvraagt of een licentie koopt, worden deze beperkingen opgeheven.
 
 ## Bronnen
 

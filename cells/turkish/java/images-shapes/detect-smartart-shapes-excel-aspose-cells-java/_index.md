@@ -149,20 +149,20 @@ Bu eğitimde, Aspose.Cells for Java kullanarak Excel dosyalarındaki SmartArt ş
 
 ## SSS Bölümü
 
-1. **Bir çalışma sayfasında birden fazla şekli nasıl işlerim?**
-   - Şekil koleksiyonunu kullanarak yineleyin `ws.getShapes().toArray()` her birini ayrı ayrı işlemek.
+**Bir çalışma sayfasında birden fazla şekli nasıl işlerim?**  
+Şekil koleksiyonunu kullanarak yineleyin `ws.getShapes().toArray()` her birini ayrı ayrı işlemek.
 
-2. **Başka şekil türlerini de tespit edebilir miyim?**
-   - Evet, Aspose.Cells şu yöntemleri sağlar: `isChart()`, `isTextBox()`vb. çeşitli şekil tiplerini tespit etmek için.
+**Başka şekil türlerini de tespit edebilir miyim?**  
+Evet, Aspose.Cells şu yöntemleri sağlar: `isChart()`, `isTextBox()`vb. çeşitli şekil tiplerini tespit etmek için.
 
-3. **Excel dosyamda hiçbir SmartArt şekli yoksa ne yapmalıyım?**
-   - Yöntem, incelenen şekil koleksiyonunda SmartArt bulunmadığını belirten false değerini döndürecektir.
+**Excel dosyamda hiçbir SmartArt şekli yoksa ne yapmalıyım?**  
+Yöntem, incelenen şekil koleksiyonunda SmartArt bulunmadığını belirten false değerini döndürecektir.
 
-4. **Aspose.Cells'i diğer Java uygulamalarıyla nasıl entegre edebilirim?**
-   - Excel işlemlerini uygulamanızda sorunsuz bir şekilde yönetmek için Aspose'un kapsamlı API'sini kullanın.
+**Aspose.Cells'i diğer Java uygulamalarıyla nasıl entegre edebilirim?**  
+Excel işlemlerini uygulamanızda sorunsuz bir şekilde yönetmek için Aspose'un kapsamlı API'sini kullanın.
 
-5. **İşleyebileceğim Excel dosyalarının boyutunda bir sınır var mı?**
-   - Açık bir dosya boyutu sınırı olmasa da büyük dosyaların işlenmesi ek bellek yönetimi stratejileri gerektirebilir.
+**İşleyebileceğim Excel dosyalarının boyutunda bir sınır var mı?**  
+Açık bir dosya boyutu sınırı olmasa da büyük dosyaların işlenmesi ek bellek yönetimi stratejileri gerektirebilir.
 
 ## Kaynaklar
 

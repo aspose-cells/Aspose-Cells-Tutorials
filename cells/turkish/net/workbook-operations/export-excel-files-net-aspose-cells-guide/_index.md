@@ -133,20 +133,21 @@ Uygulamanızın yeteneklerini geliştirmek için Aspose.Cells'in veri içe aktar
 **Harekete Geçme Çağrısı:** Bir sonraki projenizde bu çözümü uygulamaya koyarak faydalarını ilk elden deneyimleyin!
 
 ## SSS Bölümü (H2)
-1. **Aspose.Cells ile büyük Excel dosyalarını nasıl işlerim?**
-   - Daha iyi performans için akış özelliklerini kullanın ve bellek ayarlarını optimize edin.
 
-2. **Aspose.Cells kullanarak bir veritabanından doğrudan Excel dosyasına veri aktarabilir miyim?**
-   - Evet, veritabanı sorgularınızı çalışma kitabı oluşturma sürecine entegre edin.
+**Aspose.Cells ile büyük Excel dosyalarını nasıl işlerim?**  
+Daha iyi performans için akış özelliklerini kullanın ve bellek ayarlarını optimize edin.
 
-3. **Aspose.Cells dosyaları hangi formatlarda kaydedebilir?**
-   - XLSX, CSV, PDF ve daha fazlası gibi çeşitli formatları destekler.
+**Aspose.Cells kullanarak bir veritabanından doğrudan Excel dosyasına veri aktarabilir miyim?**  
+Evet, veritabanı sorgularınızı çalışma kitabı oluşturma sürecine entegre edin.
 
-4. **Dışa aktarılan Excel dosyalarında özel biçimlendirme desteği var mı?**
-   - Kesinlikle, elektronik tablolarınızı özelleştirmek için Aspose.Cells tarafından sağlanan stil seçeneklerini kullanın.
+**Aspose.Cells dosyaları hangi formatlarda kaydedebilir?**  
+XLSX, CSV, PDF ve daha fazlası gibi çeşitli formatları destekler.
 
-5. **Dosya dışa aktarma hatalarını nasıl giderebilirim?**
-   - Sunucu izinlerini kontrol edin, düzgün bir şekilde başlatıldığından emin olun `HttpResponse` nesneyi inceleyin ve ayrıntılı mesajlar için hata günlüklerini inceleyin.
+**Dışa aktarılan Excel dosyalarında özel biçimlendirme desteği var mı?**  
+Kesinlikle, elektronik tablolarınızı özelleştirmek için Aspose.Cells tarafından sağlanan stil seçeneklerini kullanın.
+
+**Dosya dışa aktarma hatalarını nasıl giderebilirim?**  
+Sunucu izinlerini kontrol edin, düzgün bir şekilde başlatıldığından emin olun `HttpResponse` nesneyi inceleyin ve ayrıntılı mesajlar için hata günlüklerini inceleyin.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/)

@@ -137,16 +137,21 @@ In dieser Anleitung haben Sie gelernt, wie Sie Zeilen in Excel mit Aspose.Cells 
 Erwägen Sie als nächste Schritte, andere Funktionen von Aspose.Cells wie die Zellenformatierung oder die Diagrammerstellung zu erkunden, um Ihr Excel-Verwaltungs-Toolkit weiter zu erweitern.
 
 ## FAQ-Bereich
-1. **Was ist Aspose.Cells?** 
-   Aspose.Cells ist eine leistungsstarke Bibliothek zur programmgesteuerten Verwaltung von Excel-Dateien in verschiedenen Programmiersprachen, einschließlich Java.
-2. **Kann ich Aspose.Cells mit anderen Tabellenkalkulationsformaten verwenden?**
-   Ja, Aspose.Cells unterstützt mehrere Formate wie unter anderem XLSX, CSV und PDF.
-3. **Wie gehe ich mit Ausnahmen beim Einfügen oder Löschen von Zeilen um?**
-   Umfassen Sie Ihre Vorgänge immer in Try-Catch-Blöcken, um potenzielle Fehler reibungslos zu bewältigen.
-4. **Gibt es eine Begrenzung für die Anzahl der Zeilen, die eingefügt oder gelöscht werden können?**
-   Obwohl Aspose.Cells große Datensätze unterstützt, kann die Leistung je nach Systemressourcen und Komplexität der Excel-Datei variieren.
-5. **Kann ich diese Prozesse für mehrere Dateien gleichzeitig automatisieren?**
-   Ja, Sie können mehrere Dateien in Ihrer Anwendung durchlaufen, um Zeilenoperationen programmgesteuert anzuwenden.
+
+**Was ist Aspose.Cells?**  
+Aspose.Cells ist eine leistungsstarke Bibliothek zur programmgesteuerten Verwaltung von Excel-Dateien in verschiedenen Programmiersprachen, einschließlich Java.
+
+**Kann ich Aspose.Cells mit anderen Tabellenkalkulationsformaten verwenden?**  
+Ja, Aspose.Cells unterstützt mehrere Formate wie unter anderem XLSX, CSV und PDF.
+
+**Wie gehe ich mit Ausnahmen beim Einfügen oder Löschen von Zeilen um?**  
+Umfassen Sie Ihre Vorgänge immer in Try-Catch-Blöcken, um potenzielle Fehler reibungslos zu bewältigen.
+
+**Gibt es eine Begrenzung für die Anzahl der Zeilen, die eingefügt oder gelöscht werden können?**  
+Obwohl Aspose.Cells große Datensätze unterstützt, kann die Leistung je nach Systemressourcen und Komplexität der Excel-Datei variieren.
+
+**Kann ich diese Prozesse für mehrere Dateien gleichzeitig automatisieren?**  
+Ja, Sie können mehrere Dateien in Ihrer Anwendung durchlaufen, um Zeilenoperationen programmgesteuert anzuwenden.
 
 ## Ressourcen
 - [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/java/)

@@ -139,16 +139,21 @@ Ebben az útmutatóban megtanultad, hogyan nyithatsz meg és tisztíthatsz CSV f
 Készen állsz mélyebbre merülni? Próbáld ki ezeket a megoldásokat a következő projektedben!
 
 ## GYIK szekció
-1. **Betölthetek CSV fájlokat közvetlenül egy URL-címről?**
-   - Igen, a fájlt egy Workbook objektumba streamelheti a következő használatával: `Workbook` konstruktor, amely elfogad egy InputStream-et.
-2. **Milyen karakterkódolást támogat az Aspose.Cells?**
-   - Különböző kódolásokat támogat, beleértve az UTF-8-at, az ISO-8859-1-et és egyebeket.
-3. **Hogyan kezelhetem hatékonyan a nagy CSV fájlokat?**
-   - Csomókokban dolgozza fel, vagy használjon párhuzamos feldolgozási technikákat a memóriahasználat optimalizálása érdekében.
-4. **Létezik ingyenes verziója az Aspose.Cells-nek Java-ra?**
-   - Igen, ingyenes próbaverzióval felfedezheted a funkcióit.
-5. **Az Aspose.Cells konvertálhat a CSV-n kívüli különböző fájlformátumok között?**
-   - Abszolút! Számos formátumot támogat, például XLSX-et, PDF-et és egyebeket.
+
+**Betölthetek CSV fájlokat közvetlenül egy URL-címről?**  
+Igen, a fájlt egy Workbook objektumba streamelheti a következő használatával: `Workbook` konstruktor, amely elfogad egy InputStream-et.
+
+**Milyen karakterkódolást támogat az Aspose.Cells?**  
+Különböző kódolásokat támogat, beleértve az UTF-8-at, az ISO-8859-1-et és egyebeket.
+
+**Hogyan kezelhetem hatékonyan a nagy CSV fájlokat?**  
+Csomókokban dolgozza fel, vagy használjon párhuzamos feldolgozási technikákat a memóriahasználat optimalizálása érdekében.
+
+**Létezik ingyenes verziója az Aspose.Cells-nek Java-ra?**  
+Igen, ingyenes próbaverzióval felfedezheted a funkcióit.
+
+**Az Aspose.Cells konvertálhat a CSV-n kívüli különböző fájlformátumok között?**  
+Abszolút! Számos formátumot támogat, például XLSX-et, PDF-et és egyebeket.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

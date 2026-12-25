@@ -145,16 +145,21 @@ Teraz wiesz, jak szyfrować i deszyfrować pliki ODS za pomocą Aspose.Cells dla
 **Następne kroki**:Eksperymentuj z różnymi konfiguracjami i zintegruj te funkcje ze swoimi projektami.
 
 ## Sekcja FAQ
-1. **Czy mogę używać tego z plikami Excela?**
-   - Tak, Aspose.Cells obsługuje zarówno formaty ODS, jak i Excel.
-2. **Co się stanie, jeśli podczas odszyfrowywania hasło zostanie utracone?**
-   - Bez prawidłowego hasła nie możesz odszyfrować pliku. Zawsze przechowuj hasła w bezpiecznym miejscu.
-3. **Jak szyfrowanie wpływa na rozmiar pliku?**
-   - Szyfrowanie może nieznacznie zwiększyć rozmiar pliku ze względu na dodatkowe warstwy zabezpieczeń.
-4. **Czy Aspose.Cells jest darmowy?**
-   - Dostępna jest wersja próbna, jednak aby uzyskać dostęp do wszystkich funkcji, należy rozważyć zakup licencji.
-5. **Jakie są wymagania systemowe?**
-   - Upewnij się, że masz Javę i środowisko IDE zgodne z potrzebami Twojego projektu.
+
+**Czy mogę używać tego z plikami Excela?**  
+Tak, Aspose.Cells obsługuje zarówno formaty ODS, jak i Excel.
+
+**Co się stanie, jeśli podczas odszyfrowywania hasło zostanie utracone?**  
+Bez prawidłowego hasła nie możesz odszyfrować pliku. Zawsze przechowuj hasła w bezpiecznym miejscu.
+
+**Jak szyfrowanie wpływa na rozmiar pliku?**  
+Szyfrowanie może nieznacznie zwiększyć rozmiar pliku ze względu na dodatkowe warstwy zabezpieczeń.
+
+**Czy Aspose.Cells jest darmowy?**  
+Dostępna jest wersja próbna, jednak aby uzyskać dostęp do wszystkich funkcji, należy rozważyć zakup licencji.
+
+**Jakie są wymagania systemowe?**  
+Upewnij się, że masz Javę i środowisko IDE zgodne z potrzebami Twojego projektu.
 
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/java/)

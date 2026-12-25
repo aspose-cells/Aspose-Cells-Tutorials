@@ -132,20 +132,20 @@ Bu teknikleri uygulamaya çalışın ve Excel tabanlı uygulamalarınızı nası
 
 ## SSS Bölümü
 
-1. **Aspose.Cells for .NET nedir?**
-   - Çeşitli özellikleri, grafik özelleştirmeyi de destekleyerek Excel dosyalarını programatik olarak yönetmek ve düzenlemek için güçlü bir kütüphane.
+**Aspose.Cells for .NET nedir?**  
+Çeşitli özellikleri, grafik özelleştirmeyi de destekleyerek Excel dosyalarını programatik olarak yönetmek ve düzenlemek için güçlü bir kütüphane.
 
-2. **Aspose.Cells için geçici lisans nasıl ayarlarım?**
-   - Geçici lisans için başvuruda bulunabilirsiniz. [Aspose web sitesi](https://purchase.aspose.com/temporary-license/).
+**Aspose.Cells için geçici lisans nasıl ayarlarım?**  
+Geçici lisans için başvuruda bulunabilirsiniz. [Aspose web sitesi](https://purchase.aspose.com/temporary-license/).
 
-3. **Aspose.Cells'i sıfırdan grafik oluşturmak için kullanabilir miyim?**
-   - Evet, Aspose.Cells'i kullanarak Excel grafiklerini programlı bir şekilde oluşturabilir ve düzenleyebilirsiniz.
+**Aspose.Cells'i sıfırdan grafik oluşturmak için kullanabilir miyim?**  
+Evet, Aspose.Cells'i kullanarak Excel grafiklerini programlı bir şekilde oluşturabilir ve düzenleyebilirsiniz.
 
-4. **Aspose.Cells ile ilgili yaygın performans sorunları nelerdir?**
-   - Büyük dosya işleme ve bellek kullanımı performansı etkileyebilir; verimliliği artırmak için kodunuzu optimize etmeniz önerilir.
+**Aspose.Cells ile ilgili yaygın performans sorunları nelerdir?**  
+Büyük dosya işleme ve bellek kullanımı performansı etkileyebilir; verimliliği artırmak için kodunuzu optimize etmeniz önerilir.
 
-5. **Tablomdaki veri etiketi görüntüleme sorunlarını nasıl giderebilirim?**
-   - Belirtilen hücre aralığının doğru olduğundan emin olun, şunu kontrol edin: `ShowCellRange` true olarak ayarlandı ve kullanılan sayfa adını doğruladı `LinkedSource`.
+**Tablomdaki veri etiketi görüntüleme sorunlarını nasıl giderebilirim?**  
+Belirtilen hücre aralığının doğru olduğundan emin olun, şunu kontrol edin: `ShowCellRange` true olarak ayarlandı ve kullanılan sayfa adını doğruladı `LinkedSource`.
 
 ## Kaynaklar
 

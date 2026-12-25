@@ -175,16 +175,20 @@ Um die Funktionen von Aspose.Cells weiter zu erkunden, sollten Sie in erweiterte
 
 ## FAQ-Bereich
 
-1. **Wofür wird IStreamProvider verwendet?**
-   - Es wird verwendet, um die benutzerdefinierte Stream-Verarbeitung während des Dateiexports durchzuführen und bietet Kontrolle darüber, wie und wo Daten geschrieben werden.
-2. **Wie installiert man Aspose.Cells in einem Maven-Projekt?**
-   - Fügen Sie den oben angegebenen Abhängigkeitsausschnitt zu Ihrem `pom.xml`.
-3. **Kann ich Excel-Dateien in andere Formate als HTML exportieren?**
-   - Ja, Aspose.Cells unterstützt mehrere Dateiformate wie PDF, CSV und mehr.
-4. **Welche Vorteile bietet die Verwendung von Aspose.Cells für Java?**
-   - Es bietet umfangreiche Funktionalität, hohe Leistung und Benutzerfreundlichkeit für die Handhabung von Excel-Dateien in Java-Anwendungen.
-5. **Wie gehe ich effizient mit großen Excel-Dateien um?**
-   - Optimieren Sie die Implementierung Ihres Stream-Providers, um die Speichernutzung effektiv zu verwalten, und ziehen Sie bei Bedarf die Verarbeitung von Daten in Blöcken in Betracht.
+**Wofür wird IStreamProvider verwendet?**  
+Es wird verwendet, um die benutzerdefinierte Stream-Verarbeitung während des Dateiexports durchzuführen und bietet Kontrolle darüber, wie und wo Daten geschrieben werden.
+
+**Wie installiert man Aspose.Cells in einem Maven-Projekt?**  
+Fügen Sie den oben angegebenen Abhängigkeitsausschnitt zu Ihrem `pom.xml`.
+
+**Kann ich Excel-Dateien in andere Formate als HTML exportieren?**  
+Ja, Aspose.Cells unterstützt mehrere Dateiformate wie PDF, CSV und mehr.
+
+**Welche Vorteile bietet die Verwendung von Aspose.Cells für Java?**  
+Es bietet umfangreiche Funktionalität, hohe Leistung und Benutzerfreundlichkeit für die Handhabung von Excel-Dateien in Java-Anwendungen.
+
+**Wie gehe ich effizient mit großen Excel-Dateien um?**  
+Optimieren Sie die Implementierung Ihres Stream-Providers, um die Speichernutzung effektiv zu verwalten, und ziehen Sie bei Bedarf die Verarbeitung von Daten in Blöcken in Betracht.
 
 ## Ressourcen
 

@@ -160,16 +160,20 @@ Siap untuk melakukan lebih banyak lagi? Cobalah menerapkan solusi ini pada proye
 
 ## GYIK szekció
 
-1. **Bagaimana cara menginstal Aspose.Cells untuk Java menggunakan Maven?**  
-   Tambahkan cuplikan dependensi yang disediakan di atas ke dalam `pom.xml`.
-2. **Apa itu 'ListObject' di Aspose.Cells?**  
-   ListObject mewakili tabel atau daftar dalam lembar kerja Excel.
-3. **Bisakah saya mengubah beberapa tabel dalam buku kerja?**  
-   Ya, ulangi terus `worksheet.getListObjects()` untuk mengakses dan mengubah setiap tabel.
-4. **Hogyan kezeljem hatékonyan a nagy munkafüzeteket?**  
-   Gunakan pengumpulan sampah Java dan proses data dalam potongan-potongan jika memungkinkan.
-5. **Di mana saya dapat menemukan dokumentasi lebih lanjut tentang Aspose.Cells untuk Java?**  
-   Látogassa meg a [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/) átfogó útmutatókért és API-referenciákért.
+**Bagaimana cara menginstal Aspose.Cells untuk Java menggunakan Maven?**  
+Tambahkan cuplikan dependensi yang disediakan di atas ke dalam `pom.xml`.
+
+**Apa itu 'ListObject' di Aspose.Cells?**  
+ListObject mewakili tabel atau daftar dalam lembar kerja Excel.
+
+**Bisakah saya mengubah beberapa tabel dalam buku kerja?**  
+Ya, ulangi terus `worksheet.getListObjects()` untuk mengakses dan mengubah setiap tabel.
+
+**Hogyan kezeljem hatékonyan a nagy munkafüzeteket?**  
+Gunakan pengumpulan sampah Java dan proses data dalam potongan-potongan jika memungkinkan.
+
+**Di mana saya dapat menemukan dokumentasi lebih lanjut tentang Aspose.Cells untuk Java?**  
+Látogassa meg a [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/) átfogó útmutatókért és API-referenciákért.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/java/)

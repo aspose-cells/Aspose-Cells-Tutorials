@@ -131,16 +131,21 @@ By now, you should be comfortable customizing chart legends using Aspose.Cells f
 **Next Steps**: Try implementing this solution in your next project or explore more advanced customization options available in Aspose.Cells.
 
 ## FAQ Section
-1. **How do I apply a temporary license?**
-   - Visit the [Aspose Temporary License](https://purchase.aspose.com/temporary-license/) page and follow the instructions to apply it in your code.
-2. **Can I use this feature with Excel files from different versions?**
-   - Yes, Aspose.Cells supports various Excel formats including XLSX, XLS, etc.
-3. **What should I do if my chart index is incorrect?**
-   - Double-check the workbook to ensure you're accessing the correct chart by its index.
-4. **How can I optimize performance for large datasets?**
-   - Consider using Aspose.Cells' streaming options and load only necessary parts of your data.
-5. **Where can I find more documentation on Aspose.Cells?**
-   - Visit [Aspose Documentation](https://reference.aspose.com/cells/java/) for comprehensive guides and API references.
+
+**How do I apply a temporary license?**  
+Visit the [Aspose Temporary License](https://purchase.aspose.com/temporary-license/) page and follow the instructions to apply it in your code.
+
+**Can I use this feature with Excel files from different versions?**  
+Yes, Aspose.Cells supports various Excel formats including XLSX, XLS, etc.
+
+**What should I do if my chart index is incorrect?**  
+Double-check the workbook to ensure you're accessing the correct chart by its index.
+
+**How can I optimize performance for large datasets?**  
+Consider using Aspose.Cells' streaming options and load only necessary parts of your data.
+
+**Where can I find more documentation on Aspose.Cells?**  
+Visit [Aspose Documentation](https://reference.aspose.com/cells/java/) for comprehensive guides and API references.
 
 ## Resources
 - **Documentation**: Explore the full capabilities at [Aspose Cells Java Reference](https://reference.aspose.com/cells/java/).

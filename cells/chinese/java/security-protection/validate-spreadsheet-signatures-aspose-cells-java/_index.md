@@ -180,16 +180,20 @@ for (DigitalSignature signature : (Iterable<DigitalSignature>) signatures) {
 
 ## 常见问题解答部分
 
-1. **我可以在没有许可证的情况下使用 Aspose.Cells 吗？**
-   - 是的，但是评估版在功能和文件大小上有限制。
-2. **如何在一个电子表格中处理多个数字签名？**
-   - 使用 `DigitalSignatureCollection` 遍历每个签名进行验证。
-3. **如果我的签名无效怎么办？**
-   - 通过检查证书详细信息或咨询 IT 部门进行进一步调查。
-4. **Aspose.Cells 可以在服务器上验证 Excel 文件吗？**
-   - 当然，它是为桌面和服务器端应用程序设计的。
-5. **除了 Excel 之外，还支持其他电子表格格式吗？**
-   - 是的，Aspose.Cells 支持各种格式，包括 XLSX、CSV 等。
+**我可以在没有许可证的情况下使用 Aspose.Cells 吗？**  
+是的，但是评估版在功能和文件大小上有限制。
+
+**如何在一个电子表格中处理多个数字签名？**  
+使用 `DigitalSignatureCollection` 遍历每个签名进行验证。
+
+**如果我的签名无效怎么办？**  
+通过检查证书详细信息或咨询 IT 部门进行进一步调查。
+
+**Aspose.Cells 可以在服务器上验证 Excel 文件吗？**  
+当然，它是为桌面和服务器端应用程序设计的。
+
+**除了 Excel 之外，还支持其他电子表格格式吗？**  
+是的，Aspose.Cells 支持各种格式，包括 XLSX、CSV 等。
 
 ## 资源
 - [Aspose.Cells文档](https://reference.aspose.com/cells/java/)

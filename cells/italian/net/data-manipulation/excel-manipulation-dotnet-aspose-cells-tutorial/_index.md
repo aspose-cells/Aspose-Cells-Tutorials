@@ -158,16 +158,21 @@ Questo tutorial vi ha guidato nella lettura e apertura di file Excel, nonché ne
 Esplora funzionalità avanzate come la manipolazione dei dati, la formattazione delle celle o l'integrazione con i database. Consulta la documentazione completa per scoprire funzionalità aggiuntive che possono semplificare ulteriormente i tuoi progetti.
 
 ## Sezione FAQ
-1. **Come posso gestire in modo efficiente file Excel di grandi dimensioni?**
-   - Utilizzare tecniche di streaming e ottimizzare l'utilizzo della memoria mediante un'adeguata eliminazione degli oggetti.
-2. **Posso utilizzare Aspose.Cells sia per le applicazioni .NET Framework che Core?**
-   - Sì, supporta più versioni di .NET, incluse le applicazioni Core e Framework.
-3. **Qual è la differenza tra una licenza temporanea e un acquisto completo?**
-   - Una licenza temporanea offre la possibilità di valutare le funzionalità senza limitazioni per un periodo di tempo limitato, mentre l'acquisto garantisce l'accesso permanente con supporto ufficiale.
-4. **Esiste un modo per formattare le celle quando si aggiungono nuovi fogli?**
-   - Aspose.Cells offre opzioni di stile complete descritte in dettaglio nella documentazione.
-5. **Come posso assicurarmi che la mia applicazione gestisca correttamente i permessi dei file?**
-   - Implementare la gestione delle eccezioni per le operazioni sui file e verificare le autorizzazioni delle directory durante la configurazione.
+
+**Come posso gestire in modo efficiente file Excel di grandi dimensioni?**  
+Utilizzare tecniche di streaming e ottimizzare l'utilizzo della memoria mediante un'adeguata eliminazione degli oggetti.
+
+**Posso utilizzare Aspose.Cells sia per le applicazioni .NET Framework che Core?**  
+Sì, supporta più versioni di .NET, incluse le applicazioni Core e Framework.
+
+**Qual è la differenza tra una licenza temporanea e un acquisto completo?**  
+Una licenza temporanea offre la possibilità di valutare le funzionalità senza limitazioni per un periodo di tempo limitato, mentre l'acquisto garantisce l'accesso permanente con supporto ufficiale.
+
+**Esiste un modo per formattare le celle quando si aggiungono nuovi fogli?**  
+Aspose.Cells offre opzioni di stile complete descritte in dettaglio nella documentazione.
+
+**Come posso assicurarmi che la mia applicazione gestisca correttamente i permessi dei file?**  
+Implementare la gestione delle eccezioni per le operazioni sui file e verificare le autorizzazioni delle directory durante la configurazione.
 
 ## Risorse
 Per ulteriori approfondimenti e supporto:

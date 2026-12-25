@@ -134,16 +134,20 @@ Les prochaines étapes incluent l’exploration d’autres fonctionnalités d’
 
 ## Section FAQ
 
-1. **Puis-je utiliser Aspose.Cells sans licence ?** 
-   Oui, mais l'essai gratuit comporte des limites. Envisagez d'obtenir une licence temporaire pour bénéficier de toutes les fonctionnalités.
-2. **Comment gérer des fichiers Excel volumineux ?**
-   Optimisez les performances en traitant les feuilles individuellement et en gérant soigneusement l'utilisation de la mémoire.
-3. **Que se passe-t-il si ma sortie PDF comporte toujours plusieurs pages par feuille ?**
-   Vérifiez bien que `OnePagePerSheet` dans votre `PdfSaveOptions` est défini sur vrai.
-4. **Puis-je intégrer Aspose.Cells avec d’autres systèmes ?**
-   Oui, son API permet une intégration transparente dans diverses applications et flux de travail.
-5. **Quelle est la configuration système requise pour Aspose.Cells ?**
-   Assurez-vous de disposer d'un environnement .NET compatible. Pour plus de détails, consultez [Documentation Aspose](https://reference.aspose.com/cells/net/).
+**Puis-je utiliser Aspose.Cells sans licence ?**  
+Oui, mais l'essai gratuit comporte des limites. Envisagez d'obtenir une licence temporaire pour bénéficier de toutes les fonctionnalités.
+
+**Comment gérer des fichiers Excel volumineux ?**  
+Optimisez les performances en traitant les feuilles individuellement et en gérant soigneusement l'utilisation de la mémoire.
+
+**Que se passe-t-il si ma sortie PDF comporte toujours plusieurs pages par feuille ?**  
+Vérifiez bien que `OnePagePerSheet` dans votre `PdfSaveOptions` est défini sur vrai.
+
+**Puis-je intégrer Aspose.Cells avec d’autres systèmes ?**  
+Oui, son API permet une intégration transparente dans diverses applications et flux de travail.
+
+**Quelle est la configuration système requise pour Aspose.Cells ?**  
+Assurez-vous de disposer d'un environnement .NET compatible. Pour plus de détails, consultez [Documentation Aspose](https://reference.aspose.com/cells/net/).
 
 ## Ressources
 

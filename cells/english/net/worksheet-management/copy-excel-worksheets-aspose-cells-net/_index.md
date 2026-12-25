@@ -167,16 +167,20 @@ Ready to try it out? Implement the solution in your next project and see how muc
 
 ## FAQ Section
 
-1. **Can I copy formatted cells using Aspose.Cells?**
-   - Yes, cell formatting is preserved when copying worksheets.
-2. **How do I handle errors during file loading?**
-   - Ensure your file paths are correct and use try-catch blocks to manage exceptions.
-3. **Is it possible to copy conditional formatting rules?**
-   - Absolutely! Aspose.Cells supports copying all worksheet elements, including conditional formats.
-4. **Can I automate this process for multiple files?**
-   - Yes, you can loop through a directory of workbooks and apply the same logic programmatically.
-5. **What if my workbook has more than one sheet to copy?**
-   - Iterate over the `Worksheets` collection and use the `Copy` method on each worksheet as needed.
+**Can I copy formatted cells using Aspose.Cells?**  
+Yes, cell formatting is preserved when copying worksheets.
+
+**How do I handle errors during file loading?**  
+Ensure your file paths are correct and use try-catch blocks to manage exceptions.
+
+**Is it possible to copy conditional formatting rules?**  
+Absolutely! Aspose.Cells supports copying all worksheet elements, including conditional formats.
+
+**Can I automate this process for multiple files?**  
+Yes, you can loop through a directory of workbooks and apply the same logic programmatically.
+
+**What if my workbook has more than one sheet to copy?**  
+Iterate over the `Worksheets` collection and use the `Copy` method on each worksheet as needed.
 
 ## Resources
 - [Aspose.Cells Documentation](https://reference.aspose.com/cells/net/)

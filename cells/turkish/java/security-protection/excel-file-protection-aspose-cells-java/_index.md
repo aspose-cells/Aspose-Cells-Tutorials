@@ -156,16 +156,20 @@ Aspose.Cells tarafından sunulan grafik düzenleme veya dinamik veri bağlama gi
 
 ## SSS Bölümü
 
-1. **Excel'de çalışma sayfası korumasının temel kullanımı nedir?**
-   - Çalışma sayfası koruması yetkisiz değişiklikleri önleyerek veri bütünlüğünü garanti altına alır.
-2. **Aspose.Cells ile büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**
-   - Verileri yönetilebilir parçalara ayırın ve daha iyi performans için çoklu iş parçacığından yararlanın.
-3. **Bir çalışma sayfasını korurken parola gücünü özelleştirebilir miyim?**
-   - Evet, güçlü parolalar güvenliği daha da artırır.
-4. **Excel dosyasını kaydederken hatalarla karşılaşırsam ne yapmalıyım?**
-   - Çıktı dizininizin doğru ve erişilebilir olduğundan emin olun. Aspose.Cells'in Excel sürümünüz için istenen kaydetme biçimini desteklediğini onaylayın.
-5. **Bir çalışma kitabında koruyabileceğim çalışma sayfası sayısının bir sınırı var mı?**
-   - Hayır, koruma ayarlarını her çalışma sayfasına gerektiği şekilde ayrı ayrı uygulayabilirsiniz.
+**Excel'de çalışma sayfası korumasının temel kullanımı nedir?**  
+Çalışma sayfası koruması yetkisiz değişiklikleri önleyerek veri bütünlüğünü garanti altına alır.
+
+**Aspose.Cells ile büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**  
+Verileri yönetilebilir parçalara ayırın ve daha iyi performans için çoklu iş parçacığından yararlanın.
+
+**Bir çalışma sayfasını korurken parola gücünü özelleştirebilir miyim?**  
+Evet, güçlü parolalar güvenliği daha da artırır.
+
+**Excel dosyasını kaydederken hatalarla karşılaşırsam ne yapmalıyım?**  
+Çıktı dizininizin doğru ve erişilebilir olduğundan emin olun. Aspose.Cells'in Excel sürümünüz için istenen kaydetme biçimini desteklediğini onaylayın.
+
+**Bir çalışma kitabında koruyabileceğim çalışma sayfası sayısının bir sınırı var mı?**  
+Hayır, koruma ayarlarını her çalışma sayfasına gerektiği şekilde ayrı ayrı uygulayabilirsiniz.
 
 ## Kaynaklar
 - [Aspose.Cells Java Belgeleri](https://reference.aspose.com/cells/java/)

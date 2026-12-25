@@ -183,20 +183,20 @@ Si potrebbe valutare di fare un ulteriore passo avanti integrando questa funzion
 
 ## Sezione FAQ
 
-1. **Qual è il caso d'uso principale per i segnalibri PDF nei file Excel?**
-   - Per migliorare la navigazione all'interno di documenti complessi, consentendo agli utenti di passare direttamente a sezioni o punti dati specifici.
+**Qual è il caso d'uso principale per i segnalibri PDF nei file Excel?**  
+Per migliorare la navigazione all'interno di documenti complessi, consentendo agli utenti di passare direttamente a sezioni o punti dati specifici.
 
-2. **Posso creare segnalibri senza scrivere codice?**
-   - Aspose.Cells richiede l'accesso programmatico; tuttavia, semplifica il processo tramite la sua API rispetto ai metodi manuali.
+**Posso creare segnalibri senza scrivere codice?**  
+Aspose.Cells richiede l'accesso programmatico; tuttavia, semplifica il processo tramite la sua API rispetto ai metodi manuali.
 
-3. **Come posso gestire file Excel di grandi dimensioni quando creo PDF con segnalibri?**
-   - Carica solo i fogli di lavoro necessari e ottimizza l'elaborazione dei dati per gestire la memoria in modo efficiente.
+**Come posso gestire file Excel di grandi dimensioni quando creo PDF con segnalibri?**  
+Carica solo i fogli di lavoro necessari e ottimizza l'elaborazione dei dati per gestire la memoria in modo efficiente.
 
-4. **Esistono limitazioni sui livelli di annidamento dei segnalibri in Aspose.Cells per .NET?**
-   - Sebbene non vi siano limiti espliciti, quando si progettano strutture profondamente nidificate è opportuno tenere in considerazione l'esperienza utente e la leggibilità del documento.
+**Esistono limitazioni sui livelli di annidamento dei segnalibri in Aspose.Cells per .NET?**  
+Sebbene non vi siano limiti espliciti, quando si progettano strutture profondamente nidificate è opportuno tenere in considerazione l'esperienza utente e la leggibilità del documento.
 
-5. **Quali altre funzionalità offre Aspose.Cells per la conversione in PDF?**
-   - Supporta varie opzioni, come la personalizzazione delle impostazioni di pagina, l'incorporamento di font e l'aggiunta di filigrane ai PDF.
+**Quali altre funzionalità offre Aspose.Cells per la conversione in PDF?**  
+Supporta varie opzioni, come la personalizzazione delle impostazioni di pagina, l'incorporamento di font e l'aggiunta di filigrane ai PDF.
 
 ## Risorse
 

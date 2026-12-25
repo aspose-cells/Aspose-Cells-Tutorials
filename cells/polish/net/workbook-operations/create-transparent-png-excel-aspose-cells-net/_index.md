@@ -119,16 +119,21 @@ Opanowałeś już, jak tworzyć przezroczyste obrazy PNG z programu Excel przy u
 Spróbuj przekonwertować różne typy arkuszy i poznaj dodatkowe funkcje dostosowywania oferowane przez Aspose.Cells. Jeśli napotkasz jakiekolwiek problemy, skorzystaj z forum Aspose, aby uzyskać pomoc.
 
 ## Sekcja FAQ
-1. **Czy mogę jednocześnie przekonwertować wiele arkuszy kalkulacyjnych na obrazy?**
-   - Tak, powtórz każdy arkusz roboczy za pomocą pętli i zastosuj `SheetRender` dla każdego.
-2. **Jak obsługiwać różne formaty obrazów?**
-   - Używać `ImageOrPrintOptions.ImageType` aby określić żądany format (np. JPEG, BMP).
-3. **Co powinienem zrobić, jeśli moje pliki PNG nie wyświetlają się prawidłowo na stronie internetowej?**
-   - Sprawdź ustawienia przezroczystości i upewnij się, że Twoja strona internetowa obsługuje przezroczystość PNG.
-4. **Czy możliwe jest przetwarzanie wsadowe wielu plików Excela?**
-   - Oczywiście. Użyj operacji systemu plików, aby przejść przez katalogi plików Excel.
-5. **Jak mogę zmniejszyć rozmiar obrazu wyjściowego bez utraty jakości?**
-   - Dostosuj rozdzielczość lub skompresuj obraz po wygenerowaniu, korzystając z zewnętrznej biblioteki.
+
+**Czy mogę jednocześnie przekonwertować wiele arkuszy kalkulacyjnych na obrazy?**  
+Tak, powtórz każdy arkusz roboczy za pomocą pętli i zastosuj `SheetRender` dla każdego.
+
+**Jak obsługiwać różne formaty obrazów?**  
+Używać `ImageOrPrintOptions.ImageType` aby określić żądany format (np. JPEG, BMP).
+
+**Co powinienem zrobić, jeśli moje pliki PNG nie wyświetlają się prawidłowo na stronie internetowej?**  
+Sprawdź ustawienia przezroczystości i upewnij się, że Twoja strona internetowa obsługuje przezroczystość PNG.
+
+**Czy możliwe jest przetwarzanie wsadowe wielu plików Excela?**  
+Oczywiście. Użyj operacji systemu plików, aby przejść przez katalogi plików Excel.
+
+**Jak mogę zmniejszyć rozmiar obrazu wyjściowego bez utraty jakości?**  
+Dostosuj rozdzielczość lub skompresuj obraz po wygenerowaniu, korzystając z zewnętrznej biblioteki.
 
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

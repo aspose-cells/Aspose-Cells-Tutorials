@@ -183,16 +183,20 @@ workbook.Save("YOUR_OUTPUT_DIRECTORY/InsertingARowWithFormatting.out.xls");
 
 ## 常见问题解答部分
 
-1. **什么是 Aspose.Cells？**
-   - .NET 应用程序中用于 Excel 文件操作的强大库，可轻松实现复杂的操作。
-2. **如何开始使用 Aspose.Cells？**
-   - 通过 NuGet 安装并按照我们详细的设置指南进行操作。
-3. **我可以免费使用 Aspose.Cells 吗？**
-   - 是的，我们提供试用版。如需完整访问权限，请考虑购买或获取临时许可证。
-4. **使用 Aspose.Cells 的主要好处是什么？**
-   - 它提供全面的 Excel 操作功能，具有高性能和可靠性。
-5. **文件格式方面有什么限制吗？**
-   - 支持多种 Excel 格式，包括 XLS、XLSX 和 CSV 等。
+**什么是 Aspose.Cells？**  
+.NET 应用程序中用于 Excel 文件操作的强大库，可轻松实现复杂的操作。
+
+**如何开始使用 Aspose.Cells？**  
+通过 NuGet 安装并按照我们详细的设置指南进行操作。
+
+**我可以免费使用 Aspose.Cells 吗？**  
+是的，我们提供试用版。如需完整访问权限，请考虑购买或获取临时许可证。
+
+**使用 Aspose.Cells 的主要好处是什么？**  
+它提供全面的 Excel 操作功能，具有高性能和可靠性。
+
+**文件格式方面有什么限制吗？**  
+支持多种 Excel 格式，包括 XLS、XLSX 和 CSV 等。
 
 ## 资源
 

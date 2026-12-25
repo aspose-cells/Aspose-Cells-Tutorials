@@ -218,20 +218,20 @@ Az Aspose.Cells Java-beli elsajátításával hatékony Excel-automatizálási k
 
 ## GYIK szekció
 
-1. **Hogyan kezelhetem hatékonyan a nagyméretű Excel fájlokat?**
-   - Használjon Java memóriakezelési technikákat, és szükség esetén fontolja meg a feladatok kisebb részekre bontását.
+**Hogyan kezelhetem hatékonyan a nagyméretű Excel fájlokat?**  
+Használjon Java memóriakezelési technikákat, és szükség esetén fontolja meg a feladatok kisebb részekre bontását.
 
-2. **Képes az Aspose.Cells összetett képleteket kezelni PDF-be konvertálás közben?**
-   - Igen, megőrzi a képletszámításokat a kapott PDF-ben.
+**Képes az Aspose.Cells összetett képleteket kezelni PDF-be konvertálás közben?**  
+Igen, megőrzi a képletszámításokat a kapott PDF-ben.
 
-3. **Milyen gyakori problémák merülnek fel a fejlécek/láblécek szövegének cseréjekor?**
-   - Győződjön meg arról, hogy a címkékben és a helyettesítésekben lévő elválasztójelek nem ütköznek a tényleges tartalommal.
+**Milyen gyakori problémák merülnek fel a fejlécek/láblécek szövegének cseréjekor?**  
+Győződjön meg arról, hogy a címkékben és a helyettesítésekben lévő elválasztójelek nem ütköznek a tényleges tartalommal.
 
-4. **Van mód arra, hogy az Aspose.Cells segítségével automatizáljam az Excel fájlok létrehozását a nulláról?**
-   - Természetesen programozottan is létrehozhatsz új munkafüzeteket, és feltöltheted azokat adatokkal.
+**Van mód arra, hogy az Aspose.Cells segítségével automatizáljam az Excel fájlok létrehozását a nulláról?**  
+Természetesen programozottan is létrehozhatsz új munkafüzeteket, és feltöltheted azokat adatokkal.
 
-5. **Hogyan javíthatom ki a PDF konvertálás során fellépő hibákat?**
-   - Ellenőrizze a fájlelérési utak vagy engedélyek esetleges eltéréseit, és győződjön meg arról, hogy minden függőség megfelelően van konfigurálva.
+**Hogyan javíthatom ki a PDF konvertálás során fellépő hibákat?**  
+Ellenőrizze a fájlelérési utak vagy engedélyek esetleges eltéréseit, és győződjön meg arról, hogy minden függőség megfelelően van konfigurálva.
 
 ## Erőforrás
 

@@ -134,20 +134,20 @@ Megtanultad, hogyan nyithatsz meg, érhetsz el és módosíthatsz Excel-munkafü
 
 ## GYIK szekció
 
-1. **K: Hogyan állíthatok be tabulátorszíneket több munkalaphoz?**
-   - A: Hurok végig a `Worksheets` gyűjteményt, és a színeket egyenként alkalmazhatja az indexük vagy a nevük használatával.
+**Hogyan állíthatok be tabulátorszíneket több munkalaphoz?**  
+Hurok végig a `Worksheets` gyűjteményt, és a színeket egyenként alkalmazhatja az indexük vagy a nevük használatával.
 
-2. **K: Bármilyen színt használhatok, vagy vannak korlátozások?**
-   - V: Bármelyik elérhető színt használhatja `System.Drawing.Color`, de ügyeljen arra, hogy a kontrasztok jók legyenek az olvashatóság érdekében.
+**Bármilyen színt használhatok, vagy vannak korlátozások?**  
+Bármelyik elérhető színt használhatja `System.Drawing.Color`, de ügyeljen arra, hogy a kontrasztok jók legyenek az olvashatóság érdekében.
 
-3. **K: Mi van, ha az Excel-fájlom jelszóval védett?**
-   - A: Az Aspose.Cells visszafejtési metódusaival nyissa meg a munkafüzetet a műveletek végrehajtása előtt.
+**Mi van, ha az Excel-fájlom jelszóval védett?**  
+Az Aspose.Cells visszafejtési metódusaival nyissa meg a munkafüzetet a műveletek végrehajtása előtt.
 
-4. **K: Hogyan kezelhetem hatékonyan a nagyméretű Excel fájlokat?**
-   - A: Csak a szükséges munkalapokat töltse be, és az objektumokat azonnal törölje a memóriafelhasználás hatékony kezelése érdekében.
+**Hogyan kezelhetem hatékonyan a nagyméretű Excel fájlokat?**  
+Csak a szükséges munkalapokat töltse be, és az objektumokat azonnal törölje a memóriafelhasználás hatékony kezelése érdekében.
 
-5. **K: Vannak alternatívák a fülek színeinek manuális beállítására?**
-   - V: Bár az Aspose.Cells ezt nem automatizálja, a színbeállításokat szkriptelheti a munkafüzetben található meghatározott kritériumok vagy metaadatok alapján.
+**Vannak alternatívák a fülek színeinek manuális beállítására?**  
+Bár az Aspose.Cells ezt nem automatizálja, a színbeállításokat szkriptelheti a munkafüzetben található meghatározott kritériumok vagy metaadatok alapján.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Cells .NET-hez referencia](https://reference.aspose.com/cells/net/)

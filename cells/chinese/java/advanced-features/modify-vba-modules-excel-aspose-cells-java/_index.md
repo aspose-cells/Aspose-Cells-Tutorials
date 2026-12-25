@@ -182,20 +182,21 @@ workbook.save(outDir + "/MVBAorMacroCode_out.xlsm");
 **Call to Action:** 立即下载 Aspose.Cells for Java 免费试用版，开始自动化您的 VBA 工作流！
 
 ## FAQ Section (H2)
-1. **How do I handle Excel files without VBA modules?**  
-   如果工作簿不包含任何 VBA 项目，调用 `getVbaProject()` 将返回 `null`。
 
-2. **Can I modify multiple workbooks simultaneously using this approach?**  
-   可以，遍历文件路径集合，对每个工作簿应用相同的逻辑。
+**How do I handle Excel files without VBA modules?**  
+如果工作簿不包含任何 VBA 项目，调用 `getVbaProject()` 将返回 `null`。
 
-3. **What versions of Java are compatible with Aspose.Cells for Java?**  
-   推荐使用 JDK 8 或更高版本，以获得最佳性能和兼容性。
+**Can I modify multiple workbooks simultaneously using this approach?**  
+可以，遍历文件路径集合，对每个工作簿应用相同的逻辑。
 
-4. **Is it possible to create VBA modules if none exist in my workbook?**  
-   当然可以。使用 `workbook.getVbaProject().addModule("ModuleName")` 创建新模块。
+**What versions of Java are compatible with Aspose.Cells for Java?**  
+推荐使用 JDK 8 或更高版本，以获得最佳性能和兼容性。
 
-5. **How do I handle file permissions when accessing Excel files programmatically?**  
-   确保应用程序对目标目录具有读写权限，并且文件未被其他进程锁定。
+**Is it possible to create VBA modules if none exist in my workbook?**  
+当然可以。使用 `workbook.getVbaProject().addModule("ModuleName")` 创建新模块。
+
+**How do I handle file permissions when accessing Excel files programmatically?**  
+确保应用程序对目标目录具有读写权限，并且文件未被其他进程锁定。
 
 ## Resources
 - [Aspose.Cells Java Documentation](https://reference.aspose.com/cells/java/)

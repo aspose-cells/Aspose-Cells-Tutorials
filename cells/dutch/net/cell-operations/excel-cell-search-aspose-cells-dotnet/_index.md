@@ -129,20 +129,20 @@ Nu je hebt geleerd hoe je effectief cellen met getallen en strings kunt vinden m
 
 ## FAQ-sectie
 
-1. **Waarvoor wordt Aspose.Cells voor .NET gebruikt?**
-   - Het is een bibliotheek voor het beheren van Excel-bestanden, inclusief het programmatisch maken, wijzigen en extraheren van gegevens.
+**Waarvoor wordt Aspose.Cells voor .NET gebruikt?**  
+Het is een bibliotheek voor het beheren van Excel-bestanden, inclusief het programmatisch maken, wijzigen en extraheren van gegevens.
 
-2. **Hoe installeer ik Aspose.Cells in mijn .NET-project?**
-   - Gebruik de bovenstaande .NET CLI- of Package Manager Console-opdrachten om het als afhankelijkheid toe te voegen.
+**Hoe installeer ik Aspose.Cells in mijn .NET-project?**  
+Gebruik de bovenstaande .NET CLI- of Package Manager Console-opdrachten om het als afhankelijkheid toe te voegen.
 
-3. **Kan ik naar cellen zoeken met behulp van gedeeltelijke strings?**
-   - Ja, door in te stellen `opts.LookAtType` naar `LookAtType.Contains`.
+**Kan ik naar cellen zoeken met behulp van gedeeltelijke strings?**  
+Ja, door in te stellen `opts.LookAtType` naar `LookAtType.Contains`.
 
-4. **Wat moet ik doen als mijn zoekopdracht geen resultaten oplevert?**
-   - Controleer het gegevenstype en de waarden waarnaar u zoekt en zorg ervoor dat ze in uw dataset voorkomen.
+**Wat moet ik doen als mijn zoekopdracht geen resultaten oplevert?**  
+Controleer het gegevenstype en de waarden waarnaar u zoekt en zorg ervoor dat ze in uw dataset voorkomen.
 
-5. **Is Aspose.Cells alleen voor .NET-toepassingen?**
-   - Hoewel deze tutorial zich richt op .NET, biedt Aspose ook bibliotheken voor andere platforms, zoals Java en Python.
+**Is Aspose.Cells alleen voor .NET-toepassingen?**  
+Hoewel deze tutorial zich richt op .NET, biedt Aspose ook bibliotheken voor andere platforms, zoals Java en Python.
 
 ## Bronnen
 - [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/)

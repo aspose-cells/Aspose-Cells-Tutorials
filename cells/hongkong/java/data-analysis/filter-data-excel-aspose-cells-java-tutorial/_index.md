@@ -128,16 +128,21 @@ workbook.save(dataDir + "sampleFilterDataWhileLoadingWorkbook_out.pdf", SaveForm
 **後續步驟**：嘗試在您自己的專案中實施此解決方案，親眼見證其好處！
 
 ## 常見問題部分
-1. **我可以使用 Aspose.Cells 載入不帶圖表的 Excel 檔案嗎？**
-   是的，透過設定適當的 `LoadDataFilterOptions`。
-2. **我可以將工作簿儲存為哪些格式？**
-   支援 PDF、XLSX 和 CSV 等格式。
-3. **Aspose.Cells 可以免費使用嗎？**
-   它提供試用期；要獲得完全訪問權限，需要購買。
-4. **如何有效率地處理大型 Excel 文件？**
-   使用過濾器僅載入工作簿的必要部分。
-5. **這種方法可以用於 Web 應用程式嗎？**
-   絕對地！它非常適合在網頁呈現之前有選擇地載入資料。
+
+**我可以使用 Aspose.Cells 載入不帶圖表的 Excel 檔案嗎？**  
+是的，透過設定適當的 `LoadDataFilterOptions`。
+
+**我可以將工作簿儲存為哪些格式？**  
+支援 PDF、XLSX 和 CSV 等格式。
+
+**Aspose.Cells 可以免費使用嗎？**  
+它提供試用期；要獲得完全訪問權限，需要購買。
+
+**如何有效率地處理大型 Excel 文件？**  
+使用過濾器僅載入工作簿的必要部分。
+
+**這種方法可以用於 Web 應用程式嗎？**  
+絕對地！它非常適合在網頁呈現之前有選擇地載入資料。
 
 ## 資源
 - [Aspose.Cells文檔](https://reference.aspose.com/cells/java/)

@@ -120,16 +120,20 @@ Este tutorial abordó la configuración y el uso de un verificador de versiones 
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Cells para .NET?**
-   - Una potente biblioteca para procesar archivos Excel dentro de aplicaciones .NET.
-2. **¿Cómo instalo Aspose.Cells usando NuGet?**
-   - Usar `dotnet add package Aspose.Cells` o `Install-Package Aspose.Cells` en la consola del administrador de paquetes.
-3. **¿Por qué comprobar el número de versión de una biblioteca?**
-   - Para garantizar la compatibilidad e identificar posibles problemas que surjan de desajustes entre diferentes versiones de software.
-4. **¿Puedo utilizar Aspose.Cells gratis?**
-   - Sí, hay una prueba gratuita disponible para probar sus funciones antes de comprar una licencia.
-5. **¿Cuáles son algunos problemas comunes con el uso de Aspose.Cells en proyectos .NET?**
-   - Los problemas comunes incluyen dependencias faltantes o referencias de versiones incorrectas, que pueden resolverse asegurando la instalación y gestión adecuadas de los paquetes.
+**¿Qué es Aspose.Cells para .NET?**  
+Una potente biblioteca para procesar archivos Excel dentro de aplicaciones .NET.
+
+**¿Cómo instalo Aspose.Cells usando NuGet?**  
+Usar `dotnet add package Aspose.Cells` o `Install-Package Aspose.Cells` en la consola del administrador de paquetes.
+
+**¿Por qué comprobar el número de versión de una biblioteca?**  
+Para garantizar la compatibilidad e identificar posibles problemas que surjan de desajustes entre diferentes versiones de software.
+
+**¿Puedo utilizar Aspose.Cells gratis?**  
+Sí, hay una prueba gratuita disponible para probar sus funciones antes de comprar una licencia.
+
+**¿Cuáles son algunos problemas comunes con el uso de Aspose.Cells en proyectos .NET?**  
+Los problemas comunes incluyen dependencias faltantes o referencias de versiones incorrectas, que pueden resolverse asegurando la instalación y gestión adecuadas de los paquetes.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/cells/net/)

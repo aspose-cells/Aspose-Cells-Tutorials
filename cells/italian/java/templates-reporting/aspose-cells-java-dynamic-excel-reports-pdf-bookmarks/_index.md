@@ -175,16 +175,21 @@ Questo tutorial ha trattato gli aspetti chiave della gestione delle cartelle di 
 Per approfondire ulteriormente, valuta l'opportunità di approfondire funzionalità più avanzate come la manipolazione dei grafici o gli stili personalizzati in Aspose.Cells. Pronto per il passo successivo? Implementa queste tecniche nei tuoi progetti oggi stesso!
 
 ## Sezione FAQ
-1. **Come posso configurare Aspose.Cells per Java con Gradle?**
-   - Include `implementation 'com.aspose:aspose-cells:25.3'` nel tuo `build.gradle`.
-2. **Posso usare Aspose.Cells senza licenza?**
-   - Sì, ma l'output avrà limitazioni di valutazione. Ottieni una licenza temporanea o completa per funzionalità illimitate.
-3. **Come posso gestire in modo efficiente file Excel di grandi dimensioni?**
-   - Elabora i dati in blocchi più piccoli e sfrutta la garbage collection di Java per gestire in modo efficace l'utilizzo della memoria.
-4. **Quali sono le migliori pratiche per la gestione dei fogli di lavoro?**
-   - Utilizza nomi significativi e organizza i tuoi fogli in modo logico per migliorarne la leggibilità e l'accessibilità.
-5. **È possibile esportare solo pagine specifiche come PDF?**
-   - Sì, configura `PdfSaveOptions` per specificare intervalli di pagine o segnalibri che indirizzano a sezioni specifiche della cartella di lavoro.
+
+**Come posso configurare Aspose.Cells per Java con Gradle?**  
+Include `implementation 'com.aspose:aspose-cells:25.3'` nel tuo `build.gradle`.
+
+**Posso usare Aspose.Cells senza licenza?**  
+Sì, ma l'output avrà limitazioni di valutazione. Ottieni una licenza temporanea o completa per funzionalità illimitate.
+
+**Come posso gestire in modo efficiente file Excel di grandi dimensioni?**  
+Elabora i dati in blocchi più piccoli e sfrutta la garbage collection di Java per gestire in modo efficace l'utilizzo della memoria.
+
+**Quali sono le migliori pratiche per la gestione dei fogli di lavoro?**  
+Utilizza nomi significativi e organizza i tuoi fogli in modo logico per migliorarne la leggibilità e l'accessibilità.
+
+**È possibile esportare solo pagine specifiche come PDF?**  
+Sì, configura `PdfSaveOptions` per specificare intervalli di pagine o segnalibri che indirizzano a sezioni specifiche della cartella di lavoro.
 
 ## Risorse
 - [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/java/)

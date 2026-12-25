@@ -137,16 +137,21 @@ Les problèmes courants peuvent inclure des chemins de fichiers incorrects ou de
 Vous maîtrisez désormais les bases de l'utilisation **Aspose.Cells pour Java** Pour charger des classeurs et extraire des polices. Ces compétences peuvent considérablement simplifier vos processus de gestion des données et garantir la cohérence entre vos documents Excel. Et maintenant ? Envisagez d'explorer les fonctionnalités avancées d'Aspose.Cells, comme la manipulation de graphiques, le calcul de formules ou l'intégration de ces fonctionnalités dans une application plus vaste.
 
 ## Section FAQ
-1. **Comment gérer différents formats de fichiers avec Aspose.Cells ?**
-   - Aspose.Cells prend en charge divers formats, notamment XLSX, XLS et CSV. Consultez le [documentation](https://reference.aspose.com/cells/java/) pour les méthodes spécifiques liées à chaque format.
-2. **Quelles sont les erreurs courantes lors du chargement des classeurs ?**
-   - Les problèmes courants incluent les erreurs de chemin d'accès aux fichiers ou les dépendances manquantes. Vérifiez toujours les chemins d'accès et assurez-vous que la compilation de votre projet inclut Aspose.Cells.
-3. **Puis-je extraire des informations de police à partir de fichiers Excel protégés ?**
-   - Oui, Aspose.Cells peut gérer les fichiers protégés par mot de passe. Consultez la documentation pour savoir comment déverrouiller ces classeurs avant l'extraction.
-4. **Comment personnaliser les détails de sortie des polices ?**
-   - Accédez aux propriétés spécifiques des objets Font dans la boucle pour des sorties personnalisées telles que le nom et le style.
-5. **Que faire si je rencontre des problèmes de performances avec des fichiers volumineux ?**
-   - Optimisez en chargeant de manière sélective les feuilles ou les plages de données nécessaires et envisagez d'utiliser les fonctionnalités économes en mémoire d'Aspose.Cells.
+
+**Comment gérer différents formats de fichiers avec Aspose.Cells ?**  
+Aspose.Cells prend en charge divers formats, notamment XLSX, XLS et CSV. Consultez le [documentation](https://reference.aspose.com/cells/java/) pour les méthodes spécifiques liées à chaque format.
+
+**Quelles sont les erreurs courantes lors du chargement des classeurs ?**  
+Les problèmes courants incluent les erreurs de chemin d'accès aux fichiers ou les dépendances manquantes. Vérifiez toujours les chemins d'accès et assurez-vous que la compilation de votre projet inclut Aspose.Cells.
+
+**Puis-je extraire des informations de police à partir de fichiers Excel protégés ?**  
+Oui, Aspose.Cells peut gérer les fichiers protégés par mot de passe. Consultez la documentation pour savoir comment déverrouiller ces classeurs avant l'extraction.
+
+**Comment personnaliser les détails de sortie des polices ?**  
+Accédez aux propriétés spécifiques des objets Font dans la boucle pour des sorties personnalisées telles que le nom et le style.
+
+**Que faire si je rencontre des problèmes de performances avec des fichiers volumineux ?**  
+Optimisez en chargeant de manière sélective les feuilles ou les plages de données nécessaires et envisagez d'utiliser les fonctionnalités économes en mémoire d'Aspose.Cells.
 
 ## Ressources
 - [Documentation Java d'Aspose.Cells](https://reference.aspose.com/cells/java/)

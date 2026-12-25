@@ -130,16 +130,21 @@ Artık Aspose.Cells for .NET kullanarak Excel ListObjects'ten XML yollarını ç
 Yeni becerilerinizi uygulamaya koymaya hazır mısınız? Bu çözümü bir sonraki projenizde uygulamaya çalışın!
 
 ## SSS Bölümü
-1. **Aspose.Cells'de ListObject nedir?**
-   - ListObject, yapılandırılmış bir veri koleksiyonu görevi gören bir Excel tablosunu veya hücre aralığını temsil eder.
-2. **Birden fazla ListObject'ten aynı anda XML yollarını çıkarabilir miyim?**
-   - Evet, çalışma sayfasındaki tüm ListObject'leri yineleyin ve aynı mantığı uygulayın.
-3. **Aspose.Cells'i kullanmak ücretsiz mi?**
-   - Test amaçlı deneme sürümü mevcuttur; tüm özellikleri kullanmak için lisans satın almanız gerekir.
-4. **Çok sayıda ListObject içeren büyük Excel dosyalarını nasıl verimli bir şekilde işleyebilirim?**
-   - Yalnızca gerekli çalışma sayfalarını yükleyin ve tüm nesneler üzerinde yineleme yapmak yerine belirli dizinleri kullanın.
-5. **Aspose.Cells kullanımına dair daha fazla örneği nerede bulabilirim?**
-   - Ziyaret edin [Aspose Belgeleri](https://reference.aspose.com/cells/net/) Kapsamlı kılavuzlar ve kod örnekleri için.
+
+**Aspose.Cells'de ListObject nedir?**  
+ListObject, yapılandırılmış bir veri koleksiyonu görevi gören bir Excel tablosunu veya hücre aralığını temsil eder.
+
+**Birden fazla ListObject'ten aynı anda XML yollarını çıkarabilir miyim?**  
+Evet, çalışma sayfasındaki tüm ListObject'leri yineleyin ve aynı mantığı uygulayın.
+
+**Aspose.Cells'i kullanmak ücretsiz mi?**  
+Test amaçlı deneme sürümü mevcuttur; tüm özellikleri kullanmak için lisans satın almanız gerekir.
+
+**Çok sayıda ListObject içeren büyük Excel dosyalarını nasıl verimli bir şekilde işleyebilirim?**  
+Yalnızca gerekli çalışma sayfalarını yükleyin ve tüm nesneler üzerinde yineleme yapmak yerine belirli dizinleri kullanın.
+
+**Aspose.Cells kullanımına dair daha fazla örneği nerede bulabilirim?**  
+Ziyaret edin [Aspose Belgeleri](https://reference.aspose.com/cells/net/) Kapsamlı kılavuzlar ve kod örnekleri için.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose Hücreleri .NET API Başvurusu](https://reference.aspose.com/cells/net/)

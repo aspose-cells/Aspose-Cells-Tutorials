@@ -169,20 +169,20 @@ Ebben az útmutatóban megtanultad, hogyan kezelheted hatékonyan a beágyazott 
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells Java-hoz?**
-   - Egy olyan függvénykönyvtár, amely lehetővé teszi a Java-fejlesztők számára Excel-fájlok programozott létrehozását, kezelését és konvertálását.
-   
-2. **Hogyan biztosíthatom, hogy a pivot táblázataim automatikusan frissüljenek Java-ban?**
-   - Használd a `refreshData()` metódus egy cikluson belül az összes gyermek pivot táblán.
-   
-3. **Az Aspose.Cells hatékonyan tudja kezelni a nagyon nagy Excel fájlokat?**
-   - Igen, megfelelő memóriakezeléssel és az adatok kisebb darabokban történő feldolgozásával.
+**Mi az Aspose.Cells Java-hoz?**  
+Egy olyan függvénykönyvtár, amely lehetővé teszi a Java-fejlesztők számára Excel-fájlok programozott létrehozását, kezelését és konvertálását.
 
-4. **Lehetséges az Aspose.Cells integrálása más Java keretrendszerekkel?**
-   - Abszolút! Zökkenőmentesen integrálható a Spring Boot-tal, a JPA-val és egyebekkel.
+**Hogyan biztosíthatom, hogy a pivot táblázataim automatikusan frissüljenek Java-ban?**  
+Használd a `refreshData()` metódus egy cikluson belül az összes gyermek pivot táblán.
 
-5. **Hogyan oldhatom meg a kimutatástáblák frissítésének elmaradásával kapcsolatos problémákat?**
-   - Ügyelj arra, hogy mindkettőt felhívd `refreshData()` és `calculateData()` metódusok minden gyermek pivot táblán.
+**Az Aspose.Cells hatékonyan tudja kezelni a nagyon nagy Excel fájlokat?**  
+Igen, megfelelő memóriakezeléssel és az adatok kisebb darabokban történő feldolgozásával.
+
+**Lehetséges az Aspose.Cells integrálása más Java keretrendszerekkel?**  
+Abszolút! Zökkenőmentesen integrálható a Spring Boot-tal, a JPA-val és egyebekkel.
+
+**Hogyan oldhatom meg a kimutatástáblák frissítésének elmaradásával kapcsolatos problémákat?**  
+Ügyelj arra, hogy mindkettőt felhívd `refreshData()` és `calculateData()` metódusok minden gyermek pivot táblán.
 
 ## Erőforrás
 

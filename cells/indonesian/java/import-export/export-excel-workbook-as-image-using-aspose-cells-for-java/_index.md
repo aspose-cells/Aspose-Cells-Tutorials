@@ -110,16 +110,20 @@ Siap untuk mencobanya? Kunjungi [Aspose dokumentáció](https://reference.aspose
 
 ## GYIK szekció
 
-1. **Bagaimana cara mengonversi hanya lembar tertentu menjadi gambar?**
-   - Használat `WorkbookRender` dengan lembar kerja yang dipilih dengan mengindeksnya sebelum ditampilkan.
-2. **Az Aspose.Cells hatékonyan tudja kezelni a nagy Excel fájlokat?**
-   - Ya, tetapi pastikan manajemen memori yang optimal dan mungkin sesuaikan pengaturan JVM untuk kinerja yang lebih baik.
-3. **Format file apa lagi yang dapat saya ekspor selain TIFF?**
-   - Aspose.Cells mendukung berbagai jenis gambar termasuk PNG, JPEG, dan BMP.
-4. **Bagaimana cara memecahkan masalah rendering dengan Aspose.Cells?**
-   - Periksa Anda `ImageOrPrintOptions` konfigurasi dan pastikan buku kerja dimuat dengan benar sebelum dirender.
-5. **Apakah mungkin untuk mengotomatiskan proses ini untuk kebutuhan pelaporan rutin?**
-   - Tentu saja! Jadwalkan skrip menggunakan Aspose.Cells untuk mengekspor laporan pada interval tertentu.
+**Bagaimana cara mengonversi hanya lembar tertentu menjadi gambar?**  
+Használat `WorkbookRender` dengan lembar kerja yang dipilih dengan mengindeksnya sebelum ditampilkan.
+
+**Az Aspose.Cells hatékonyan tudja kezelni a nagy Excel fájlokat?**  
+Ya, tetapi pastikan manajemen memori yang optimal dan mungkin sesuaikan pengaturan JVM untuk kinerja yang lebih baik.
+
+**Format file apa lagi yang dapat saya ekspor selain TIFF?**  
+Aspose.Cells mendukung berbagai jenis gambar termasuk PNG, JPEG, dan BMP.
+
+**Bagaimana cara memecahkan masalah rendering dengan Aspose.Cells?**  
+Periksa Anda `ImageOrPrintOptions` konfigurasi dan pastikan buku kerja dimuat dengan benar sebelum dirender.
+
+**Apakah mungkin untuk mengotomatiskan proses ini untuk kebutuhan pelaporan rutin?**  
+Tentu saja! Jadwalkan skrip menggunakan Aspose.Cells untuk mengekspor laporan pada interval tertentu.
 
 ## Erőforrás
 - [Aspose dokumentáció](https://reference.aspose.com/cells/java/)

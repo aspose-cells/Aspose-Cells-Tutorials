@@ -164,20 +164,20 @@ További kutatás céljából érdemes lehet az Aspose.Cells-t más adatforráso
 
 ## GYIK szekció
 
-1. **Hogyan telepíthetem az Aspose.Cells for .NET-et?**
-   - Használja a .NET CLI-t vagy a csomagkezelőt az előfeltételek részben látható módon.
+**Hogyan telepíthetem az Aspose.Cells for .NET-et?**  
+Használja a .NET CLI-t vagy a csomagkezelőt az előfeltételek részben látható módon.
 
-2. **Alkalmazhatok több stílust egy cellatartományra?**
-   - Igen, használom `Range.ApplyStyle` egy `StyleFlag` objektum, amely meghatározza, hogy mely stílustulajdonságokat kell alkalmazni.
+**Alkalmazhatok több stílust egy cellatartományra?**  
+Igen, használom `Range.ApplyStyle` egy `StyleFlag` objektum, amely meghatározza, hogy mely stílustulajdonságokat kell alkalmazni.
 
-3. **Mi a feltételes formázás?**
-   - A feltételes formázás dinamikusan alkalmazza a stílusokat a cellaértékek vagy feltételek alapján.
+**Mi a feltételes formázás?**  
+A feltételes formázás dinamikusan alkalmazza a stílusokat a cellaértékek vagy feltételek alapján.
 
-4. **Hogyan kezeljem hatékonyan a nagy adathalmazokat?**
-   - Csoportosítsa a formázási műveleteket és gondosan kezelje az erőforrásokat a teljesítmény optimalizálása érdekében.
+**Hogyan kezeljem hatékonyan a nagy adathalmazokat?**  
+Csoportosítsa a formázási műveleteket és gondosan kezelje az erőforrásokat a teljesítmény optimalizálása érdekében.
 
-5. **Hol találok további példákat az Aspose.Cells használatára?**
-   - Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/net/) átfogó útmutatókért és kódmintákért.
+**Hol találok további példákat az Aspose.Cells használatára?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/net/) átfogó útmutatókért és kódmintákért.
 
 ## Erőforrás
 

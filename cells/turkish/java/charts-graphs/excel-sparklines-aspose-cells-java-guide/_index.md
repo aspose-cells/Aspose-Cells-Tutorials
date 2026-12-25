@@ -139,16 +139,21 @@ Bu kılavuzu takip ederek, Excel çalışma kitaplarını ve kıvılcım çizelg
 **Sonraki Adımlar**: Farklı yapılandırmaları deneyin, Aspose.Cells'in ek özelliklerini keşfedin ve bu çözümü daha büyük iş akışlarına entegre etmeyi düşünün.
 
 ## SSS Bölümü
-1. **Excel'de kıvılcım çizelgesi nedir?**
-   - Kıvılcım grafikleri, bir hücre içinde yer alan ve veri eğilimlerini tek bakışta gösteren küçük grafiklerdir.
-2. **Lisans olmadan Aspose.Cells for Java'yı kullanabilir miyim?**
-   - Evet, ancak sınırlamalarla. Ücretsiz deneme veya geçici lisans geçici olarak tam işlevsellik sağlar.
-3. **Mevcut bir çalışma kitabında kıvılcım çizgisi aralığını nasıl güncellerim?**
-   - Erişim `SparklineGroup` ve veri aralıklarını şu gibi yöntemleri kullanarak değiştirin: `add`.
-4. **Java için Aspose.Cells'i kullanmaya başlarken karşılaşılan yaygın sorunlar nelerdir?**
-   - Tüm bağımlılıkların doğru şekilde ayarlandığından ve dosya yollarının doğru olduğundan emin olun.
-5. **Aspose.Cells for Java hakkında daha fazla kaynağı nerede bulabilirim?**
-   - Ziyaret edin [resmi belgeler](https://reference.aspose.com/cells/java/) ve destek için topluluk forumlarını inceleyin.
+
+**Excel'de kıvılcım çizelgesi nedir?**  
+Kıvılcım grafikleri, bir hücre içinde yer alan ve veri eğilimlerini tek bakışta gösteren küçük grafiklerdir.
+
+**Lisans olmadan Aspose.Cells for Java'yı kullanabilir miyim?**  
+Evet, ancak sınırlamalarla. Ücretsiz deneme veya geçici lisans geçici olarak tam işlevsellik sağlar.
+
+**Mevcut bir çalışma kitabında kıvılcım çizgisi aralığını nasıl güncellerim?**  
+Erişim `SparklineGroup` ve veri aralıklarını şu gibi yöntemleri kullanarak değiştirin: `add`.
+
+**Java için Aspose.Cells'i kullanmaya başlarken karşılaşılan yaygın sorunlar nelerdir?**  
+Tüm bağımlılıkların doğru şekilde ayarlandığından ve dosya yollarının doğru olduğundan emin olun.
+
+**Aspose.Cells for Java hakkında daha fazla kaynağı nerede bulabilirim?**  
+Ziyaret edin [resmi belgeler](https://reference.aspose.com/cells/java/) ve destek için topluluk forumlarını inceleyin.
 
 ## Kaynaklar
 - Belgeler: [Java Belgeleri için Aspose.Cells](https://reference.aspose.com/cells/java/)

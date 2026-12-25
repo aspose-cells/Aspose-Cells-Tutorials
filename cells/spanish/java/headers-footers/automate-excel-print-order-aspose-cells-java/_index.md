@@ -148,20 +148,20 @@ Aprendió a automatizar la configuración de órdenes de impresión en libros de
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cuál es el uso principal de Aspose.Cells para Java?**
-   - Se utiliza para crear, modificar y administrar archivos de Excel mediante programación sin necesidad de tener instalado Microsoft Office.
+**¿Cuál es el uso principal de Aspose.Cells para Java?**  
+Se utiliza para crear, modificar y administrar archivos de Excel mediante programación sin necesidad de tener instalado Microsoft Office.
 
-2. **¿Puedo personalizar la configuración de impresión para varias hojas de trabajo?**
-   - Sí, puedes iterar sobre `WorksheetCollection` para aplicar configuraciones individualmente o en masa.
+**¿Puedo personalizar la configuración de impresión para varias hojas de trabajo?**  
+Sí, puedes iterar sobre `WorksheetCollection` para aplicar configuraciones individualmente o en masa.
 
-3. **¿Cómo maneja Aspose.Cells grandes conjuntos de datos de manera eficiente?**
-   - Admite operaciones que hacen un uso eficiente de la memoria y técnicas de procesamiento por lotes para administrar grandes conjuntos de datos sin degradación del rendimiento.
+**¿Cómo maneja Aspose.Cells grandes conjuntos de datos de manera eficiente?**  
+Admite operaciones que hacen un uso eficiente de la memoria y técnicas de procesamiento por lotes para administrar grandes conjuntos de datos sin degradación del rendimiento.
 
-4. **¿Qué pasa si la configuración de mi orden de impresión no se aplica como se esperaba?**
-   - Asegúrese de que está configurando correctamente `PrintOrderType` y guardar el libro después de realizar los cambios. Compruebe si hay configuraciones anuladas en sus archivos de Excel.
+**¿Qué pasa si la configuración de mi orden de impresión no se aplica como se esperaba?**  
+Asegúrese de que está configurando correctamente `PrintOrderType` y guardar el libro después de realizar los cambios. Compruebe si hay configuraciones anuladas en sus archivos de Excel.
 
-5. **¿Es Aspose.Cells adecuado para aplicaciones web?**
-   - Por supuesto, está diseñado para funcionar sin problemas con entornos Java del lado del servidor.
+**¿Es Aspose.Cells adecuado para aplicaciones web?**  
+Por supuesto, está diseñado para funcionar sin problemas con entornos Java del lado del servidor.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/cells/java/)

@@ -158,16 +158,21 @@ Bằng cách thành thạo Aspose.Cells for Java, bạn có thể tự động h
 **Kêu gọi hành động:** Hãy thử áp dụng những kỹ thuật này vào dự án của bạn ngay hôm nay và chứng kiến sự cải thiện đáng kể trong việc xử lý dữ liệu bảng tính!
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Cells dành cho Java là gì?**
-   - Đây là một thư viện mạnh mẽ cho phép bạn thao tác các tệp Excel theo chương trình trong Java, cung cấp các tính năng mở rộng để làm việc với bảng tính.
-2. **Làm thế nào để cài đặt Aspose.Cells vào dự án của tôi?**
-   - Sử dụng Maven hoặc Gradle như được hiển thị ở trên để thêm phần phụ thuộc và đảm bảo môi trường của bạn được thiết lập chính xác.
-3. **Tôi có thể sử dụng Aspose.Cells mà không cần mua giấy phép không?**
-   - Có, bạn có thể bắt đầu bằng giấy phép dùng thử miễn phí để khám phá các chức năng của nó trước khi mua.
-4. **Một số vấn đề hiệu suất phổ biến khi sử dụng tệp Excel lớn là gì?**
-   - Các vấn đề tiềm ẩn bao gồm rò rỉ bộ nhớ và thời gian xử lý chậm; những vấn đề này có thể được giảm thiểu bằng cách tối ưu hóa mã và quản lý tài nguyên hiệu quả.
-5. **Làm thế nào để lưu những thay đổi được thực hiện vào tệp Excel?**
-   - Sử dụng `save` phương pháp trên một `Workbook` đối tượng, chỉ định đường dẫn đầu ra và tên tệp mong muốn của bạn.
+
+**Aspose.Cells dành cho Java là gì?**  
+Đây là một thư viện mạnh mẽ cho phép bạn thao tác các tệp Excel theo chương trình trong Java, cung cấp các tính năng mở rộng để làm việc với bảng tính.
+
+**Làm thế nào để cài đặt Aspose.Cells vào dự án của tôi?**  
+Sử dụng Maven hoặc Gradle như được hiển thị ở trên để thêm phần phụ thuộc và đảm bảo môi trường của bạn được thiết lập chính xác.
+
+**Tôi có thể sử dụng Aspose.Cells mà không cần mua giấy phép không?**  
+Có, bạn có thể bắt đầu bằng giấy phép dùng thử miễn phí để khám phá các chức năng của nó trước khi mua.
+
+**Một số vấn đề hiệu suất phổ biến khi sử dụng tệp Excel lớn là gì?**  
+Các vấn đề tiềm ẩn bao gồm rò rỉ bộ nhớ và thời gian xử lý chậm; những vấn đề này có thể được giảm thiểu bằng cách tối ưu hóa mã và quản lý tài nguyên hiệu quả.
+
+**Làm thế nào để lưu những thay đổi được thực hiện vào tệp Excel?**  
+Sử dụng `save` phương pháp trên một `Workbook` đối tượng, chỉ định đường dẫn đầu ra và tên tệp mong muốn của bạn.
 
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu tham khảo Aspose.Cells cho Java](https://reference.aspose.com/cells/java/)

@@ -170,20 +170,20 @@ Los próximos pasos incluyen experimentar con diferentes tipos de archivos, inte
 
 ## Sección de preguntas frecuentes (H2)
 
-1. **¿Cómo puedo manejar las contraseñas incorrectas?**
-   - Utilice el manejo de excepciones en torno a la `detectFileFormat` Método para gestionar errores con elegancia.
+**¿Cómo puedo manejar las contraseñas incorrectas?**  
+Utilice el manejo de excepciones en torno a la `detectFileFormat` Método para gestionar errores con elegancia.
 
-2. **¿Puede Aspose.Cells detectar todos los formatos de archivos?**
-   - Admite numerosos formatos, pero siempre verifique si hay actualizaciones o documentación para conocer si hay alguna limitación.
+**¿Puede Aspose.Cells detectar todos los formatos de archivos?**  
+Admite numerosos formatos, pero siempre verifique si hay actualizaciones o documentación para conocer si hay alguna limitación.
 
-3. **¿Cuál es la mejor manera de administrar archivos grandes con Aspose.Cells?**
-   - Procese archivos en fragmentos y utilice técnicas de gestión de memoria eficientes.
+**¿Cuál es la mejor manera de administrar archivos grandes con Aspose.Cells?**  
+Procese archivos en fragmentos y utilice técnicas de gestión de memoria eficientes.
 
-4. **¿Es posible automatizar este proceso en múltiples archivos?**
-   - Sí, iterando sobre un directorio de archivos y aplicando la lógica de detección programáticamente.
+**¿Es posible automatizar este proceso en múltiples archivos?**  
+Sí, iterando sobre un directorio de archivos y aplicando la lógica de detección programáticamente.
 
-5. **¿Qué pasa si necesito soporte para formatos de archivos adicionales?**
-   - Explora otras bibliotecas de Aspose o comunícate con sus [foro de soporte](https://forum.aspose.com/c/cells/9) para ayuda.
+**¿Qué pasa si necesito soporte para formatos de archivos adicionales?**  
+Explora otras bibliotecas de Aspose o comunícate con sus [foro de soporte](https://forum.aspose.com/c/cells/9) para ayuda.
 
 ## Recursos
 

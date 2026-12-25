@@ -141,20 +141,22 @@ Kini Anda memiliki pemahaman menyeluruh tentang cara mengoptimalkan tabel pivot 
 - Jelajahi opsi integrasi dengan sistem perangkat lunak lain untuk fungsionalitas yang lebih baik.
 **Panggilan untuk bertindak**:Coba terapkan teknik ini dalam proyek Anda untuk menyederhanakan proses manajemen data Anda!
 ## GYIK szekció (H2)
-1. **Hogyan kezelhetek nagy Excel fájlokat az Aspose.Cells segítségével?**
-   Gunakan metode yang hemat memori seperti `loadOptions` dan memproses hanya bagian-bagian yang diperlukan dari buku kerja.
 
-2. **Bisakah saya memanipulasi beberapa tabel pivot sekaligus?**
-   Igen, ismételje meg a `PivotTableCollection` untuk menerapkan perubahan pada semua tabel di lembar kerja.
+**Hogyan kezelhetek nagy Excel fájlokat az Aspose.Cells segítségével?**  
+Gunakan metode yang hemat memori seperti `loadOptions` dan memproses hanya bagian-bagian yang diperlukan dari buku kerja.
 
-3. **Apa saja kendala umum saat memodifikasi tabel pivot?**
-   Pastikan bidang data dihapus dan ditambahkan kembali dengan benar; jika tidak, kesalahan mungkin terjadi selama perhitungan ulang.
+**Bisakah saya memanipulasi beberapa tabel pivot sekaligus?**  
+Igen, ismételje meg a `PivotTableCollection` untuk menerapkan perubahan pada semua tabel di lembar kerja.
 
-4. **Bagaimana cara men-debug masalah dengan kode Aspose.Cells?**
-   Gunakan pencatatan dan penanganan pengecualian untuk melacak kesalahan dan memverifikasi setiap langkah dalam proses.
+**Apa saja kendala umum saat memodifikasi tabel pivot?**  
+Pastikan bidang data dihapus dan ditambahkan kembali dengan benar; jika tidak, kesalahan mungkin terjadi selama perhitungan ulang.
 
-5. **Apakah ada cara untuk mengotomatiskan pembaruan tabel pivot?**
-   Ya, buat skrip operasi Anda menggunakan Java dan jadwalkan sesuai kebutuhan untuk pembaruan rutin.
+**Bagaimana cara men-debug masalah dengan kode Aspose.Cells?**  
+Gunakan pencatatan dan penanganan pengecualian untuk melacak kesalahan dan memverifikasi setiap langkah dalam proses.
+
+**Apakah ada cara untuk mengotomatiskan pembaruan tabel pivot?**  
+Ya, buat skrip operasi Anda menggunakan Java dan jadwalkan sesuai kebutuhan untuk pembaruan rutin.
+
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)
 - [Unduh Aspose.Cells untuk Java](https://releases.aspose.com/cells/java/)

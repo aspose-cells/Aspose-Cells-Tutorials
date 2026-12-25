@@ -134,20 +134,21 @@ Megtanulta, hogyan automatizálhatja a SmartArt szövegek frissítését az Exce
 A következő lépések közé tartozik az Aspose.Cells további funkcióinak felfedezése és integrálása a projektjeibe a még nagyobb hatékonyság érdekében.
 
 ## GYIK szekció
-1. **Használhatom az Aspose.Cells-t más programozási nyelvekkel?**
-   Igen, az Aspose számos nyelvhez kínál könyvtárakat, beleértve a Java, C++ és Python programozási nyelveket is.
 
-2. **Van-e korlátozás a feldolgozható munkalapok vagy alakzatok számára?**
-   A könyvtárat úgy tervezték, hogy hatékonyan kezelje a nagy fájlokat, de a teljesítmény a rendszer erőforrásaitól függően változhat.
+**Használhatom az Aspose.Cells-t más programozási nyelvekkel?**  
+Igen, az Aspose számos nyelvhez kínál könyvtárakat, beleértve a Java, C++ és Python programozási nyelveket is.
 
-3. **Hogyan oldhatom meg a SmartArt-frissítések nem megjelenő problémáit?**
-   Biztosítsa `UpdateSmartArt` értékre van állítva a mentési beállításokban, és ellenőrizze, hogy a forrásfájl elérési útja helyes-e.
+**Van-e korlátozás a feldolgozható munkalapok vagy alakzatok számára?**  
+A könyvtárat úgy tervezték, hogy hatékonyan kezelje a nagy fájlokat, de a teljesítmény a rendszer erőforrásaitól függően változhat.
 
-4. **Módosíthatom az alakzatok más tulajdonságait is a szövegen kívül?**
-   Igen, az Aspose.Cells lehetővé teszi a különböző alakzati attribútumok, például a méret, a szín és a pozíció testreszabását.
+**Hogyan oldhatom meg a SmartArt-frissítések nem megjelenő problémáit?**  
+Biztosítsa `UpdateSmartArt` értékre van állítva a mentési beállításokban, és ellenőrizze, hogy a forrásfájl elérési útja helyes-e.
 
-5. **Milyen gyakori esetei vannak az Aspose.Cells használatának .NET alkalmazásokban?**
-   A SmartArt frissítéseken túl adatelemzési automatizálásra, jelentéskészítésre és az Excel-funkciók webes vagy asztali alkalmazásokba integrálására is használják.
+**Módosíthatom az alakzatok más tulajdonságait is a szövegen kívül?**  
+Igen, az Aspose.Cells lehetővé teszi a különböző alakzati attribútumok, például a méret, a szín és a pozíció testreszabását.
+
+**Milyen gyakori esetei vannak az Aspose.Cells használatának .NET alkalmazásokban?**  
+A SmartArt frissítéseken túl adatelemzési automatizálásra, jelentéskészítésre és az Excel-funkciók webes vagy asztali alkalmazásokba integrálására is használják.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

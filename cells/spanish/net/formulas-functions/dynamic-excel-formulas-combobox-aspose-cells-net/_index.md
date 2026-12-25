@@ -146,16 +146,21 @@ Optimice el rendimiento al usar Aspose.Cells en .NET:
 Ha aprendido a crear rangos con nombre, agregar cuadros combinados vinculados a estos rangos, rellenar celdas con datos, crear fórmulas dinámicas y configurar gráficos con Aspose.Cells para .NET. Estas funciones mejoran la interactividad y la eficiencia de sus informes de Excel. Explore funcionalidades adicionales como el formato condicional o las tablas dinámicas para enriquecer aún más sus aplicaciones.
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.Cells para .NET?** 
-   Una biblioteca que permite a los desarrolladores crear, modificar y administrar archivos de Excel mediante programación.
-2. **¿Cómo instalo Aspose.Cells para .NET?**
-   Utilice la CLI de .NET o el Administrador de paquetes como se muestra arriba.
-3. **¿Puedo utilizar Aspose.Cells sin una licencia?**
-   Sí, pero con limitaciones. Obtenga una licencia temporal para disfrutar de todas las funciones.
-4. **¿Qué son las fórmulas dinámicas?**
-   Fórmulas que se ajustan automáticamente en función de las entradas del usuario o de los cambios de datos.
-5. **¿Cómo vinculo un ComboBox a un rango con nombre en Excel usando Aspose.Cells?**
-   Establezca el `InputRange` propiedad del ComboBox al nombre de su rango, como se muestra arriba.
+
+**¿Qué es Aspose.Cells para .NET?**  
+Una biblioteca que permite a los desarrolladores crear, modificar y administrar archivos de Excel mediante programación.
+
+**¿Cómo instalo Aspose.Cells para .NET?**  
+Utilice la CLI de .NET o el Administrador de paquetes como se muestra arriba.
+
+**¿Puedo utilizar Aspose.Cells sin una licencia?**  
+Sí, pero con limitaciones. Obtenga una licencia temporal para disfrutar de todas las funciones.
+
+**¿Qué son las fórmulas dinámicas?**  
+Fórmulas que se ajustan automáticamente en función de las entradas del usuario o de los cambios de datos.
+
+**¿Cómo vinculo un ComboBox a un rango con nombre en Excel usando Aspose.Cells?**  
+Establezca el `InputRange` propiedad del ComboBox al nombre de su rango, como se muestra arriba.
 
 ## Recursos
 - [Documentación de Aspose.Cells para .NET](https://reference.aspose.com/cells/net/)

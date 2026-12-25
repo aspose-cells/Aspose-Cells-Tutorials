@@ -199,11 +199,11 @@ Artık Aspose.Cells for Java kullanarak Excel çalışma kitapları oluşturma v
 
 ## SSS Bölümü
 
-1. **Projemde Java için Aspose.Cells'i nasıl kurarım?**
-   - Bu eğitimde gösterildiği gibi Maven veya Gradle kullanarak bunu bir bağımlılık olarak ekleyin.
+**Projemde Java için Aspose.Cells'i nasıl kurarım?**  
+Bu eğitimde gösterildiği gibi Maven veya Gradle kullanarak bunu bir bağımlılık olarak ekleyin.
 
-2. **Satır yükseklikleriyle birlikte hücre biçimlerini de kopyalayabilir miyim?**
-   - Evet, kullan `PasteType.FORMATS` kopyalama sırasında biçimlendirme niteliklerini korumak için.
+**Satır yükseklikleriyle birlikte hücre biçimlerini de kopyalayabilir miyim?**  
+Evet, kullan `PasteType.FORMATS` kopyalama sırasında biçimlendirme niteliklerini korumak için.
 
-3. **XLSX dışında diğer Excel dosya formatları için destek var mı?**
-   - Kesinlikle! Aspose.Cells, XLS ve CSV dahil olmak üzere çeşitli formatları destekler.
+**XLSX dışında diğer Excel dosya formatları için destek var mı?**  
+Kesinlikle! Aspose.Cells, XLS ve CSV dahil olmak üzere çeşitli formatları destekler.

@@ -127,20 +127,20 @@ No olvides descargar un [prueba gratuita](https://releases.aspose.com/cells/java
 
 ## Sección de preguntas frecuentes (H2)
 
-1. **P: ¿Cómo manejo los valores nulos en mi matriz al importar?**
-   - A: Aspose.Cells dejará las celdas vacías si el valor correspondiente es `null`.
+**¿Cómo manejo los valores nulos en mi matriz al importar?**  
+Aspose.Cells dejará las celdas vacías si el valor correspondiente es `null`.
 
-2. **P: ¿Puedo importar matrices en hojas específicas distintas de "Hoja1"?**
-   - A: Sí, cree o acceda a cualquier hoja usando `workbook.getWorksheets().add("SheetName")`.
+**¿Puedo importar matrices en hojas específicas distintas de "Hoja1"?**  
+Sí, cree o acceda a cualquier hoja usando `workbook.getWorksheets().add("SheetName")`.
 
-3. **P: ¿Cuáles son algunos problemas comunes al importar conjuntos de datos grandes?**
-   - R: El consumo de memoria es un problema frecuente; asegúrese de asignar memoria adecuada para su JVM.
+**¿Cuáles son algunos problemas comunes al importar conjuntos de datos grandes?**  
+El consumo de memoria es un problema frecuente; asegúrese de asignar memoria adecuada para su JVM.
 
-4. **P: ¿Existe soporte para tipos de datos que no sean cadenas en matrices?**
-   - R: Sí, Aspose.Cells admite varios tipos de datos, como números enteros y fechas.
+**¿Existe soporte para tipos de datos que no sean cadenas en matrices?**  
+Sí, Aspose.Cells admite varios tipos de datos, como números enteros y fechas.
 
-5. **P: ¿Cómo puedo formatear celdas después de importar una matriz?**
-   - A: Utilice el `Style` objeto al que aplicar formato después de la importación usando `cells.get(rowIndex, colIndex).setStyle(style)`.
+**¿Cómo puedo formatear celdas después de importar una matriz?**  
+Utilice el `Style` objeto al que aplicar formato después de la importación usando `cells.get(rowIndex, colIndex).setStyle(style)`.
 
 ## Recursos
 - [Documentación de Java de Aspose.Cells](https://reference.aspose.com/cells/java/)

@@ -167,20 +167,20 @@ Khám phá thêm các chức năng của Aspose.Cells hoặc tích hợp giải 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Cells dành cho .NET là gì?**
-   - Một thư viện để quản lý các tệp Excel trong các ứng dụng .NET.
+**Aspose.Cells dành cho .NET là gì?**  
+Một thư viện để quản lý các tệp Excel trong các ứng dụng .NET.
 
-2. **Làm thế nào để thêm siêu liên kết vào ô bằng Aspose.Cells?**
-   - Sử dụng `Hyperlinks.Add` phương pháp chỉ định vị trí ô và URL.
+**Làm thế nào để thêm siêu liên kết vào ô bằng Aspose.Cells?**  
+Sử dụng `Hyperlinks.Add` phương pháp chỉ định vị trí ô và URL.
 
-3. **Tôi có thể thay đổi màu siêu liên kết bằng Aspose.Cells không?**
-   - Có, bằng cách thay đổi màu phông chữ của văn bản được liên kết trong ô.
+**Tôi có thể thay đổi màu siêu liên kết bằng Aspose.Cells không?**  
+Có, bằng cách thay đổi màu phông chữ của văn bản được liên kết trong ô.
 
-4. **Một số vấn đề thường gặp khi lưu bảng tính là gì?**
-   - Đảm bảo đường dẫn chính xác và quyền được thiết lập để ghi tệp.
+**Một số vấn đề thường gặp khi lưu bảng tính là gì?**  
+Đảm bảo đường dẫn chính xác và quyền được thiết lập để ghi tệp.
 
-5. **Tôi có thể tìm thêm tài nguyên về Aspose.Cells ở đâu?**
-   - Thăm nom [Tài liệu Aspose](https://reference.aspose.com/cells/net/).
+**Tôi có thể tìm thêm tài nguyên về Aspose.Cells ở đâu?**  
+Thăm nom [Tài liệu Aspose](https://reference.aspose.com/cells/net/).
 
 ## Tài nguyên
 

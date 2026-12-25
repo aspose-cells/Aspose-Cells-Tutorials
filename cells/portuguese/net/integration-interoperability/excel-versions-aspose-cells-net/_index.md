@@ -148,16 +148,21 @@ Você aprendeu a recuperar informações de versão de arquivos do Excel com efi
 Pronto para dar o próximo passo? Implemente esta solução em seus projetos e explore [Documentação Aspose](https://reference.aspose.com/cells/net/).
 
 ## Seção de perguntas frequentes
-1. **Quais formatos o Aspose.Cells suporta para recuperação de versões?**
-   - Formatos XLS e XLSX.
-2. **Posso usar esse recurso em um aplicativo web?**
-   - Sim, ele pode ser integrado a aplicativos ASP.NET para gerenciar arquivos do Excel on-line.
-3. **Preciso de uma licença para uso em produção?**
-   - Uma licença válida é necessária para funcionalidade completa em ambientes de produção.
-4. **E se as informações da versão estiverem faltando em um arquivo do Excel?**
-   - `BuiltInDocumentProperties.Version` pode retornar valores nulos ou padrão.
-5. **Como posso lidar com diferentes localidades em strings de versão?**
-   - Use os recursos de globalização do .NET para formatar e interpretar números de versão adequadamente.
+
+**Quais formatos o Aspose.Cells suporta para recuperação de versões?**  
+Formatos XLS e XLSX.
+
+**Posso usar esse recurso em um aplicativo web?**  
+Sim, ele pode ser integrado a aplicativos ASP.NET para gerenciar arquivos do Excel on-line.
+
+**Preciso de uma licença para uso em produção?**  
+Uma licença válida é necessária para funcionalidade completa em ambientes de produção.
+
+**E se as informações da versão estiverem faltando em um arquivo do Excel?**  
+`BuiltInDocumentProperties.Version` pode retornar valores nulos ou padrão.
+
+**Como posso lidar com diferentes localidades em strings de versão?**  
+Use os recursos de globalização do .NET para formatar e interpretar números de versão adequadamente.
 
 ## Recursos
 - [Documentação do Aspose.Cells](https://reference.aspose.com/cells/net/)

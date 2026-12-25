@@ -166,9 +166,11 @@ Försök sedan att implementera dessa tekniker i dina projekt eller fördjupa di
 
 ## FAQ-sektion
 
-1. **Hur säkerställer jag att min krypterade Excel-fil förblir säker?**
-   - Använd starka lösenord och krypteringsinställningar. Uppdatera dem regelbundet enligt dina säkerhetspolicyer.
-2. **Vad händer om användarna inte kan komma åt den skyddade Excel-filen?**
-   - Se till att de har rätt lösenord och kontrollera om ytterligare behörigheter behöver ställas in.
-3. **Kan jag använda Aspose.Cells för batchbehandling av filer?**
-   - Ja, den stöder batchoperationer vilket kan öka produktiviteten avsevärt vid hantering av flera filer.
+**Hur säkerställer jag att min krypterade Excel-fil förblir säker?**  
+Använd starka lösenord och krypteringsinställningar. Uppdatera dem regelbundet enligt dina säkerhetspolicyer.
+
+**Vad händer om användarna inte kan komma åt den skyddade Excel-filen?**  
+Se till att de har rätt lösenord och kontrollera om ytterligare behörigheter behöver ställas in.
+
+**Kan jag använda Aspose.Cells för batchbehandling av filer?**  
+Ja, den stöder batchoperationer vilket kan öka produktiviteten avsevärt vid hantering av flera filer.

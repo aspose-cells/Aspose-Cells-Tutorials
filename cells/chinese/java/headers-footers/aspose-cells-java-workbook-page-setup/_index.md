@@ -126,16 +126,21 @@ workbook.save(outDir + "SetFirstPageNumber_out.xls");
 准备好进一步提升你的技能了吗？深入了解 [Aspose.Cells 文档](https://reference.aspose.com/cells/java/) 并尝试在您的项目中实施这些技术！
 
 ## 常见问题解答部分
-1. **Aspose.Cells for Java 用于什么？**
-   - 它是一个强大的 Excel 文件操作库，使开发人员能够以编程方式创建、修改和管理工作簿。
-2. **我可以在没有许可证的情况下使用 Aspose.Cells 吗？**
-   - 是的，但功能有限。需要临时或永久许可证才能完全访问。
-3. **创建工作簿后如何添加数据？**
-   - 利用 `Worksheet` 和 `Cells` 用于在工作表中输入和操作数据的类。
-4. **Aspose.Cells 是否与所有 Excel 版本兼容？**
-   - 它支持多种 Excel 格式，确保跨不同版本的兼容性。
-5. **使用 Aspose.Cells 时有哪些常见问题？**
-   - 常见的挑战包括有效管理大型数据集和正确配置页面设置 - 请参阅文档以获取故障排除提示。
+
+**Aspose.Cells for Java 用于什么？**  
+它是一个强大的 Excel 文件操作库，使开发人员能够以编程方式创建、修改和管理工作簿。
+
+**我可以在没有许可证的情况下使用 Aspose.Cells 吗？**  
+是的，但功能有限。需要临时或永久许可证才能完全访问。
+
+**创建工作簿后如何添加数据？**  
+利用 `Worksheet` 和 `Cells` 用于在工作表中输入和操作数据的类。
+
+**Aspose.Cells 是否与所有 Excel 版本兼容？**  
+它支持多种 Excel 格式，确保跨不同版本的兼容性。
+
+**使用 Aspose.Cells 时有哪些常见问题？**  
+常见的挑战包括有效管理大型数据集和正确配置页面设置 - 请参阅文档以获取故障排除提示。
 
 ## 资源
 - [Aspose.Cells文档](https://reference.aspose.com/cells/java/)

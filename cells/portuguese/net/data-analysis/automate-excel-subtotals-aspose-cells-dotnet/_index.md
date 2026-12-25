@@ -140,20 +140,20 @@ Experimente implementar esta solução hoje mesmo e veja quanto tempo você pode
 
 ## Seção de perguntas frequentes (H2)
 
-1. **Como lidar com arquivos grandes do Excel com o Aspose.Cells?** 
-   Considere usar práticas de eficiência de memória, como streaming de dados ou otimização de padrões de acesso a células.
-   
-2. **Posso usar o Aspose.Cells para .NET sem comprar uma licença?**
-   Sim, você pode começar com uma avaliação gratuita e depois obter uma licença temporária ou completa, conforme necessário.
+**Como lidar com arquivos grandes do Excel com o Aspose.Cells?**  
+Considere usar práticas de eficiência de memória, como streaming de dados ou otimização de padrões de acesso a células.
 
-3. **Quais são os erros comuns ao aplicar subtotais?**
-   Garanta o seu `CellArea` está definido corretamente para evitar exceções fora dos limites.
+**Posso usar o Aspose.Cells para .NET sem comprar uma licença?**  
+Sim, você pode começar com uma avaliação gratuita e depois obter uma licença temporária ou completa, conforme necessário.
 
-4. **O Aspose.Cells é compatível com todas as versões do Excel?**
-   Sim, ele suporta vários formatos, incluindo XLS, XLSX e CSV.
+**Quais são os erros comuns ao aplicar subtotais?**  
+Garanta o seu `CellArea` está definido corretamente para evitar exceções fora dos limites.
 
-5. **Como posso contribuir para a comunidade Aspose ou obter suporte?**
-   Visita [Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9) para obter assistência ou para compartilhar suas ideias com outros usuários.
+**O Aspose.Cells é compatível com todas as versões do Excel?**  
+Sim, ele suporta vários formatos, incluindo XLS, XLSX e CSV.
+
+**Como posso contribuir para a comunidade Aspose ou obter suporte?**  
+Visita [Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9) para obter assistência ou para compartilhar suas ideias com outros usuários.
 
 ## Recursos
 

@@ -128,16 +128,21 @@ Sie sollten nun ein solides Verständnis dafür haben, wie Sie Excel-Daten beim 
 **Nächste Schritte**: Versuchen Sie, diese Lösung in Ihrem eigenen Projekt zu implementieren, um die Vorteile aus erster Hand zu erleben!
 
 ## FAQ-Bereich
-1. **Kann ich mit Aspose.Cells Excel-Dateien ohne Diagramme laden?**
-   Ja, durch die Festlegung geeigneter `LoadDataFilterOptions`.
-2. **In welchen Formaten kann ich meine Arbeitsmappe speichern?**
-   Formate wie PDF, XLSX und CSV werden unterstützt.
-3. **Ist die Nutzung von Aspose.Cells kostenlos?**
-   Es ist eine Testphase verfügbar; für den vollständigen Zugriff ist ein Kauf erforderlich.
-4. **Wie gehe ich effizient mit großen Excel-Dateien um?**
-   Verwenden Sie Filter, um nur die erforderlichen Teile der Arbeitsmappe zu laden.
-5. **Kann dieser Ansatz in Webanwendungen verwendet werden?**
-   Absolut! Es eignet sich ideal zum selektiven Laden von Daten vor dem Rendern auf Webseiten.
+
+**Kann ich mit Aspose.Cells Excel-Dateien ohne Diagramme laden?**  
+Ja, durch die Festlegung geeigneter `LoadDataFilterOptions`.
+
+**In welchen Formaten kann ich meine Arbeitsmappe speichern?**  
+Formate wie PDF, XLSX und CSV werden unterstützt.
+
+**Ist die Nutzung von Aspose.Cells kostenlos?**  
+Es ist eine Testphase verfügbar; für den vollständigen Zugriff ist ein Kauf erforderlich.
+
+**Wie gehe ich effizient mit großen Excel-Dateien um?**  
+Verwenden Sie Filter, um nur die erforderlichen Teile der Arbeitsmappe zu laden.
+
+**Kann dieser Ansatz in Webanwendungen verwendet werden?**  
+Absolut! Es eignet sich ideal zum selektiven Laden von Daten vor dem Rendern auf Webseiten.
 
 ## Ressourcen
 - [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/java/)

@@ -148,20 +148,20 @@ Sẵn sàng để tìm hiểu sâu hơn? Hãy thử triển khai các giải ph�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Cells dành cho .NET là gì?**
-   - Một thư viện cho phép xử lý tệp Excel, bao gồm đọc, ghi và chuyển đổi sang nhiều định dạng khác nhau.
+**Aspose.Cells dành cho .NET là gì?**  
+Một thư viện cho phép xử lý tệp Excel, bao gồm đọc, ghi và chuyển đổi sang nhiều định dạng khác nhau.
 
-2. **Làm thế nào để xử lý các tệp Excel lớn bằng Aspose.Cells?**
-   - Xử lý dữ liệu theo từng phần hoặc sử dụng các phương pháp tiết kiệm bộ nhớ do thư viện cung cấp.
+**Làm thế nào để xử lý các tệp Excel lớn bằng Aspose.Cells?**  
+Xử lý dữ liệu theo từng phần hoặc sử dụng các phương pháp tiết kiệm bộ nhớ do thư viện cung cấp.
 
-3. **Tôi có thể tùy chỉnh thêm đầu ra HTML không?**
-   - Vâng, khám phá `HtmlSaveOptions` để tùy chỉnh nhiều hơn như thiết lập kiểu mã hóa và nhúng tài nguyên.
+**Tôi có thể tùy chỉnh thêm đầu ra HTML không?**  
+Vâng, khám phá `HtmlSaveOptions` để tùy chỉnh nhiều hơn như thiết lập kiểu mã hóa và nhúng tài nguyên.
 
-4. **Một số giải pháp thay thế cho Aspose.Cells để chuyển đổi Excel là gì?**
-   - Các thư viện mã nguồn mở như EPPlus hoặc ClosedXML cung cấp các chức năng tương tự với nhiều tính năng khác nhau.
+**Một số giải pháp thay thế cho Aspose.Cells để chuyển đổi Excel là gì?**  
+Các thư viện mã nguồn mở như EPPlus hoặc ClosedXML cung cấp các chức năng tương tự với nhiều tính năng khác nhau.
 
-5. **Có cần giấy phép để sử dụng Aspose.Cells cho mục đích thương mại không?**
-   - Có, cần có giấy phép thương mại để triển khai sản xuất mà không có giới hạn dùng thử.
+**Có cần giấy phép để sử dụng Aspose.Cells cho mục đích thương mại không?**  
+Có, cần có giấy phép thương mại để triển khai sản xuất mà không có giới hạn dùng thử.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/)

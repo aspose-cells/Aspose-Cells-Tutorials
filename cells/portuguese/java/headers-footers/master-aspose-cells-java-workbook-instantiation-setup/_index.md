@@ -180,16 +180,21 @@ Neste tutorial, você aprendeu a instanciar uma nova pasta de trabalho do Excel 
 Para aprimorar ainda mais suas habilidades, considere explorar recursos adicionais da biblioteca Aspose.Cells, como cálculo de fórmulas ou criação de gráficos.
 
 ## Seção de perguntas frequentes
-1. **O que é Aspose.Cells?**
-   - Uma biblioteca Java robusta para manipulação avançada de planilhas, projetada para trabalhar com arquivos Excel programaticamente.
-2. **Como lidar com grandes conjuntos de dados no Aspose.Cells?**
-   - Use técnicas de cache de planilhas e otimização de memória fornecidas pela biblioteca para obter desempenho ideal.
-3. **Posso modificar arquivos Excel existentes usando o Aspose.Cells para Java?**
-   - Sim, abra e edite pastas de trabalho existentes, tornando-as versáteis para tarefas de criação e modificação.
-4. **E se eu encontrar limitações de avaliação no Aspose.Cells?**
-   - Solicite uma licença temporária para explorar todos os recursos sem restrições durante a fase de testes.
-5. **Onde posso encontrar mais documentação sobre Aspose.Cells para Java?**
-   - Visita [Documentação do Aspose.Cells](https://reference.aspose.com/cells/java/) para guias e exemplos abrangentes.
+
+**O que é Aspose.Cells?**  
+Uma biblioteca Java robusta para manipulação avançada de planilhas, projetada para trabalhar com arquivos Excel programaticamente.
+
+**Como lidar com grandes conjuntos de dados no Aspose.Cells?**  
+Use técnicas de cache de planilhas e otimização de memória fornecidas pela biblioteca para obter desempenho ideal.
+
+**Posso modificar arquivos Excel existentes usando o Aspose.Cells para Java?**  
+Sim, abra e edite pastas de trabalho existentes, tornando-as versáteis para tarefas de criação e modificação.
+
+**E se eu encontrar limitações de avaliação no Aspose.Cells?**  
+Solicite uma licença temporária para explorar todos os recursos sem restrições durante a fase de testes.
+
+**Onde posso encontrar mais documentação sobre Aspose.Cells para Java?**  
+Visita [Documentação do Aspose.Cells](https://reference.aspose.com/cells/java/) para guias e exemplos abrangentes.
 
 ## Recursos
 - **Documentação:** Explore guias detalhados em [Documentação do Aspose.Cells](https://reference.aspose.com/cells/java/).

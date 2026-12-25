@@ -150,16 +150,20 @@ Genom att bemästra Aspose.Cells för Java kan du höja din datavisualiseringsf�
 
 ## FAQ-sektion
 
-1. **Vilket är det bästa formatet för att exportera kalkylblad som bilder?**
-   - JPEG används ofta på grund av dess balans mellan kvalitet och filstorlek.
-2. **Kan jag justera upplösningen på den utgående bilden?**
-   - Ja, använd `setHorizontalResolution` och `setVerticalResolution` metoder i `ImageOrPrintOptions`.
-3. **Är det möjligt att bara rendera specifika ark?**
-   - Absolut, välj ark efter index eller namn under iterationen.
-4. **Hur felsöker jag vanliga problem med rendering?**
-   - Se till att alla beroenden är korrekt installerade och kontrollera om det finns några undantag som genereras under körningen.
-5. **Kan Aspose.Cells hantera stora Excel-filer effektivt?**
-   - Ja, den är optimerad för prestanda men se till att systemresurserna är tillräckliga.
+**Vilket är det bästa formatet för att exportera kalkylblad som bilder?**  
+JPEG används ofta på grund av dess balans mellan kvalitet och filstorlek.
+
+**Kan jag justera upplösningen på den utgående bilden?**  
+Ja, använd `setHorizontalResolution` och `setVerticalResolution` metoder i `ImageOrPrintOptions`.
+
+**Är det möjligt att bara rendera specifika ark?**  
+Absolut, välj ark efter index eller namn under iterationen.
+
+**Hur felsöker jag vanliga problem med rendering?**  
+Se till att alla beroenden är korrekt installerade och kontrollera om det finns några undantag som genereras under körningen.
+
+**Kan Aspose.Cells hantera stora Excel-filer effektivt?**  
+Ja, den är optimerad för prestanda men se till att systemresurserna är tillräckliga.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/cells/java/)

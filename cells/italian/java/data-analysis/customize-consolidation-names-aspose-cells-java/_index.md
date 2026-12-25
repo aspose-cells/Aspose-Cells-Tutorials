@@ -156,20 +156,20 @@ Provatelo e scoprite come i nomi di consolidamento personalizzati possono miglio
 
 ## Sezione FAQ
 
-1. **Che cosa è Aspose.Cells?**  
-   Aspose.Cells è una potente libreria che consente agli sviluppatori di lavorare con file Excel a livello di programmazione, senza dover installare Microsoft Office.
+**Che cosa è Aspose.Cells?**  
+Aspose.Cells è una potente libreria che consente agli sviluppatori di lavorare con file Excel a livello di programmazione, senza dover installare Microsoft Office.
 
-2. **Posso personalizzare altri nomi di funzioni?**  
-   Sì, puoi estendere il `GlobalizationSettings` classe ulteriormente per personalizzare funzioni aggiuntive in base alle esigenze.
+**Posso personalizzare altri nomi di funzioni?**  
+Sì, puoi estendere il `GlobalizationSettings` classe ulteriormente per personalizzare funzioni aggiuntive in base alle esigenze.
 
-3. **Come posso gestire in modo efficiente set di dati di grandi dimensioni?**  
-   Monitora l'utilizzo della memoria e regola le impostazioni JVM per ottenere prestazioni ottimali durante l'elaborazione di file Excel di grandi dimensioni.
+**Come posso gestire in modo efficiente set di dati di grandi dimensioni?**  
+Monitora l'utilizzo della memoria e regola le impostazioni JVM per ottenere prestazioni ottimali durante l'elaborazione di file Excel di grandi dimensioni.
 
-4. **Esiste un limite alla personalizzazione dei nomi in Aspose.Cells?**  
-   Le personalizzazioni sono soggette ai metodi disponibili all'interno `GlobalizationSettings`Controllare sempre la documentazione più recente per eventuali aggiornamenti.
+**Esiste un limite alla personalizzazione dei nomi in Aspose.Cells?**  
+Le personalizzazioni sono soggette ai metodi disponibili all'interno `GlobalizationSettings`Controllare sempre la documentazione più recente per eventuali aggiornamenti.
 
-5. **Cosa succede se la mia licenza non è valida immediatamente?**  
-   Assicurati che il file di licenza sia posizionato correttamente e accessibile all'ambiente di runtime della tua applicazione.
+**Cosa succede se la mia licenza non è valida immediatamente?**  
+Assicurati che il file di licenza sia posizionato correttamente e accessibile all'ambiente di runtime della tua applicazione.
 
 ## Risorse
 

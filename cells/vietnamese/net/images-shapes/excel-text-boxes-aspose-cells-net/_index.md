@@ -160,20 +160,21 @@ Bằng cách tích hợp Aspose.Cells cho .NET, bạn có thể dễ dàng tạo
 **Kêu gọi hành động**:Hãy thử triển khai các giải pháp này vào dự án của bạn và trải nghiệm khả năng nâng cao của Excel thông qua Aspose.Cells!
 
 ## Phần Câu hỏi thường gặp (H2)
-1. **Làm thế nào để cài đặt Aspose.Cells cho .NET?**
-   - Sử dụng .NET CLI hoặc Package Manager như được hiển thị ở trên để thêm vào dự án của bạn.
 
-2. **Tôi có thể tùy chỉnh phông chữ hộp văn bản bằng Aspose.Cells không?**
-   - Có, bạn có thể thiết lập các thuộc tính phông chữ như màu sắc, kích thước và kiểu chữ theo chương trình.
+**Làm thế nào để cài đặt Aspose.Cells cho .NET?**  
+Sử dụng .NET CLI hoặc Package Manager như được hiển thị ở trên để thêm vào dự án của bạn.
 
-3. **PlacementType trong Aspose.Cells là gì?**
-   - Nó xác định cách hộp văn bản hoạt động liên quan đến bảng tính, chẳng hạn như FREE_FLOATING hoặc MOVE_AND_SIZE.
+**Tôi có thể tùy chỉnh phông chữ hộp văn bản bằng Aspose.Cells không?**  
+Có, bạn có thể thiết lập các thuộc tính phông chữ như màu sắc, kích thước và kiểu chữ theo chương trình.
 
-4. **Làm thế nào để thêm siêu liên kết vào hộp văn bản?**
-   - Sử dụng `addHyperlink` phương thức trên đối tượng TextBox với URL mong muốn.
+**PlacementType trong Aspose.Cells là gì?**  
+Nó xác định cách hộp văn bản hoạt động liên quan đến bảng tính, chẳng hạn như FREE_FLOATING hoặc MOVE_AND_SIZE.
 
-5. **Tôi có thể tìm thêm ví dụ về cách sử dụng Aspose.Cells cho .NET ở đâu?**
-   - Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/cells/net/) và khám phá nhiều hướng dẫn và tài liệu tham khảo API khác nhau.
+**Làm thế nào để thêm siêu liên kết vào hộp văn bản?**  
+Sử dụng `addHyperlink` phương thức trên đối tượng TextBox với URL mong muốn.
+
+**Tôi có thể tìm thêm ví dụ về cách sử dụng Aspose.Cells cho .NET ở đâu?**  
+Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/cells/net/) và khám phá nhiều hướng dẫn và tài liệu tham khảo API khác nhau.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/)

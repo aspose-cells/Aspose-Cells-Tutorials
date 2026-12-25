@@ -157,16 +157,21 @@ Dalam tutorial ini, Anda mempelajari cara menggunakan Aspose.Cells untuk Java un
 Langkah selanjutnya termasuk bereksperimen dengan berbagai jenis kondisi dan menjelajahi fitur lain yang ditawarkan oleh pustaka Aspose.Cells.
 
 ## GYIK szekció
-1. **Apa itu Aspose.Cells untuk Java?** 
-   Pustaka yang canggih untuk mengelola berkas Excel secara terprogram dalam Java.
-2. **Bisakah saya menerapkan beberapa aturan pemformatan bersyarat?**
-   Ya, Anda dapat menambahkan aturan sebanyak yang diperlukan menggunakan `ConditionalFormattingCollection`.
-3. **Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells segítségével?**
-   Optimalkan dengan membatasi jumlah kondisi yang diterapkan dan mengelola penggunaan memori secara efektif.
-4. **Apakah ada biaya untuk menggunakan Aspose.Cells untuk Java?**
-   Meskipun menawarkan uji coba gratis, penggunaan jangka panjang mengharuskan pembelian lisensi.
-5. **Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.Cells untuk Java?**
-   Látogassa meg a [hivatalos dokumentáció](https://reference.aspose.com/cells/java/) dan forum dukungan.
+
+**Apa itu Aspose.Cells untuk Java?**  
+Pustaka yang canggih untuk mengelola berkas Excel secara terprogram dalam Java.
+
+**Bisakah saya menerapkan beberapa aturan pemformatan bersyarat?**  
+Ya, Anda dapat menambahkan aturan sebanyak yang diperlukan menggunakan `ConditionalFormattingCollection`.
+
+**Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells segítségével?**  
+Optimalkan dengan membatasi jumlah kondisi yang diterapkan dan mengelola penggunaan memori secara efektif.
+
+**Apakah ada biaya untuk menggunakan Aspose.Cells untuk Java?**  
+Meskipun menawarkan uji coba gratis, penggunaan jangka panjang mengharuskan pembelian lisensi.
+
+**Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.Cells untuk Java?**  
+Látogassa meg a [hivatalos dokumentáció](https://reference.aspose.com/cells/java/) dan forum dukungan.
 
 ## Erőforrás
 - Dokumentáció: [Referensi Java Aspose.Cells](https://reference.aspose.com/cells/java/)

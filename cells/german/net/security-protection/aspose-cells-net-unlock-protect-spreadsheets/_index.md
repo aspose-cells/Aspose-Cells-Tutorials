@@ -163,16 +163,21 @@ In dieser Anleitung haben Sie gelernt, wie Sie mit Aspose.Cells für .NET Spalte
 Um die Möglichkeiten von Aspose.Cells weiter zu erkunden, sollten Sie sich mit erweiterten Funktionen wie Diagrammerstellung oder PDF-Konvertierung befassen. Implementieren Sie diese Lösungen noch heute in Ihren Projekten!
 
 ## FAQ-Bereich
-1. **Wie entsperre ich eine bestimmte Spalte statt aller?**
-   - Passen Sie die Schleifenbedingung an, um bestimmte Spalten anhand ihrer Indizes anzusprechen.
-2. **Kann ich beim Entsperren von Zellen eine bedingte Formatierung anwenden?**
-   - Ja, verwenden Sie neben der Zellenentsperrung die umfangreichen Gestaltungsoptionen von Aspose.Cells.
-3. **Was sind die Unterschiede zwischen `ProtectionType` Einstellungen?**
-   - Jeder Typ schränkt unterschiedliche Aktionen ein (z. B. Bearbeiten von Inhalten vs. Einfügen von Zeilen).
-4. **Wie kann ich die Speichernutzung bei großen Arbeitsmappen optimieren?**
-   - Implementieren Sie Lazy-Loading-Techniken und entsorgen Sie Objekte, wenn sie nicht verwendet werden.
-5. **Gibt es eine Möglichkeit, Schutz anzuwenden, ohne die Zellenstile zu ändern?**
-   - Verwenden Sie die `Protect` Methode direkt auf Arbeitsblattobjekte und umgeht Stiländerungen.
+
+**Wie entsperre ich eine bestimmte Spalte statt aller?**  
+Passen Sie die Schleifenbedingung an, um bestimmte Spalten anhand ihrer Indizes anzusprechen.
+
+**Kann ich beim Entsperren von Zellen eine bedingte Formatierung anwenden?**  
+Ja, verwenden Sie neben der Zellenentsperrung die umfangreichen Gestaltungsoptionen von Aspose.Cells.
+
+**Was sind die Unterschiede zwischen `ProtectionType` Einstellungen?**  
+Jeder Typ schränkt unterschiedliche Aktionen ein (z. B. Bearbeiten von Inhalten vs. Einfügen von Zeilen).
+
+**Wie kann ich die Speichernutzung bei großen Arbeitsmappen optimieren?**  
+Implementieren Sie Lazy-Loading-Techniken und entsorgen Sie Objekte, wenn sie nicht verwendet werden.
+
+**Gibt es eine Möglichkeit, Schutz anzuwenden, ohne die Zellenstile zu ändern?**  
+Verwenden Sie die `Protect` Methode direkt auf Arbeitsblattobjekte und umgeht Stiländerungen.
 
 ## Ressourcen
 Weitere Informationen und Ressourcen:

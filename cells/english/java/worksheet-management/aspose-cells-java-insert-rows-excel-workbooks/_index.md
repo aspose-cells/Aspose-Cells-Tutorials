@@ -174,20 +174,20 @@ Congratulations! You've learned how to effectively insert rows into Excel workbo
 
 ## FAQ Section
 
-1. **What is Aspose.Cells for Java?**
-   - A library enabling programmatic manipulation of Excel files without needing Microsoft Office installed.
-   
-2. **Can I modify other aspects of an Excel file using Aspose.Cells?**
-   - Yes, you can update cell values, format cells, and even create complex charts programmatically.
+**What is Aspose.Cells for Java?**  
+A library enabling programmatic manipulation of Excel files without needing Microsoft Office installed.
 
-3. **How do I handle large Excel files with Aspose.Cells?**
-   - Process in smaller sections or use memory management techniques to optimize performance.
+**Can I modify other aspects of an Excel file using Aspose.Cells?**  
+Yes, you can update cell values, format cells, and even create complex charts programmatically.
 
-4. **Is there support for other file formats besides .xls and .xlsx?**
-   - Yes, Aspose.Cells supports a variety of spreadsheet formats like CSV, JSON, and more.
+**How do I handle large Excel files with Aspose.Cells?**  
+Process in smaller sections or use memory management techniques to optimize performance.
 
-5. **What if I encounter errors during implementation?**
-   - Check documentation at [Aspose Documentation](https://reference.aspose.com/cells/java/) or reach out on the community forum for assistance.
+**Is there support for other file formats besides .xls and .xlsx?**  
+Yes, Aspose.Cells supports a variety of spreadsheet formats like CSV, JSON, and more.
+
+**What if I encounter errors during implementation?**  
+Check documentation at [Aspose Documentation](https://reference.aspose.com/cells/java/) or reach out on the community forum for assistance.
 
 ## Resources
 

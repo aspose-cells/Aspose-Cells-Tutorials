@@ -185,20 +185,20 @@ Sie haben nun gelernt, wie Sie Aspose.Cells in Java einrichten, Excel-Dateien ö
 
 ## FAQ-Bereich
 
-1. **Wie erhalte ich eine Lizenz für Aspose.Cells?**
-   - Sie können mit einer kostenlosen Testversion beginnen oder auf der Aspose-Website eine temporäre Lizenz beantragen.
+**Wie erhalte ich eine Lizenz für Aspose.Cells?**  
+Sie können mit einer kostenlosen Testversion beginnen oder auf der Aspose-Website eine temporäre Lizenz beantragen.
 
-2. **Was sind die Systemanforderungen für die Verwendung von Aspose.Cells in Java?**
-   - Eine kompatible JDK-Version und eine IDE, die Maven oder Gradle unterstützt, sind erforderlich.
+**Was sind die Systemanforderungen für die Verwendung von Aspose.Cells in Java?**  
+Eine kompatible JDK-Version und eine IDE, die Maven oder Gradle unterstützt, sind erforderlich.
 
-3. **Kann ich Aspose.Cells verwenden, um Excel-Dateien in PDF zu konvertieren?**
-   - Ja, Aspose.Cells unterstützt das Speichern von Excel-Dateien als PDFs und andere Formate.
+**Kann ich Aspose.Cells verwenden, um Excel-Dateien in PDF zu konvertieren?**  
+Ja, Aspose.Cells unterstützt das Speichern von Excel-Dateien als PDFs und andere Formate.
 
-4. **Ist es möglich, Diagramme in einer Excel-Datei mit Aspose.Cells zu ändern?**
-   - Natürlich können Sie in Ihren Arbeitsblättern auf die Diagrammdaten zugreifen und diese bearbeiten.
+**Ist es möglich, Diagramme in einer Excel-Datei mit Aspose.Cells zu ändern?**  
+Natürlich können Sie in Ihren Arbeitsblättern auf die Diagrammdaten zugreifen und diese bearbeiten.
 
-5. **Wie verarbeite ich große Excel-Dateien effizient mit Aspose.Cells?**
-   - Verwenden Sie streambasierte Vorgänge und verwalten Sie Ressourcen sorgfältig, um eine bessere Leistung zu erzielen.
+**Wie verarbeite ich große Excel-Dateien effizient mit Aspose.Cells?**  
+Verwenden Sie streambasierte Vorgänge und verwalten Sie Ressourcen sorgfältig, um eine bessere Leistung zu erzielen.
 
 ## Ressourcen
 

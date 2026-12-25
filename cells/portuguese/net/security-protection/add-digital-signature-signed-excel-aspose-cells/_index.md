@@ -137,16 +137,21 @@ Agora você já domina como adicionar uma assinatura digital a um arquivo Excel 
 Pronto para aprimorar suas habilidades? Experimente implementar esta solução no seu próximo projeto!
 
 ## Seção de perguntas frequentes
-1. **O que é uma assinatura digital em arquivos do Excel?**
-   - Uma assinatura digital confirma a autenticidade e a integridade de um arquivo do Excel, semelhante à assinatura digital de documentos.
-2. **Posso remover ou editar assinaturas existentes com o Aspose.Cells?**
-   - O Aspose.Cells permite que você gerencie, mas não remova diretamente as assinaturas; em vez disso, assine novamente o documento, se necessário.
-3. **Quão seguro é o processo de assinatura digital no Aspose.Cells?**
-   - Ele usa métodos de criptografia padrão da indústria para garantir alta segurança.
-4. **Quais são alguns problemas comuns ao adicionar assinaturas digitais?**
-   - Caminhos de certificado ou senhas incorretos podem levar a erros de autenticação.
-5. **Posso usar o Aspose.Cells gratuitamente?**
-   - Sim, com um teste gratuito disponível; no entanto, uma licença é necessária para uso comercial.
+
+**O que é uma assinatura digital em arquivos do Excel?**  
+Uma assinatura digital confirma a autenticidade e a integridade de um arquivo do Excel, semelhante à assinatura digital de documentos.
+
+**Posso remover ou editar assinaturas existentes com o Aspose.Cells?**  
+O Aspose.Cells permite que você gerencie, mas não remova diretamente as assinaturas; em vez disso, assine novamente o documento, se necessário.
+
+**Quão seguro é o processo de assinatura digital no Aspose.Cells?**  
+Ele usa métodos de criptografia padrão da indústria para garantir alta segurança.
+
+**Quais são alguns problemas comuns ao adicionar assinaturas digitais?**  
+Caminhos de certificado ou senhas incorretos podem levar a erros de autenticação.
+
+**Posso usar o Aspose.Cells gratuitamente?**  
+Sim, com um teste gratuito disponível; no entanto, uma licença é necessária para uso comercial.
 
 ## Recursos
 - [Documentação do Aspose.Cells](https://reference.aspose.com/cells/net/)

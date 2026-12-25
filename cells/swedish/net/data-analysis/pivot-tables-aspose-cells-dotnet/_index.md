@@ -191,17 +191,17 @@ Du har framgångsrikt lärt dig hur man skapar och formaterar pivottabeller med 
 
 ## Vanliga frågor (H2)
 
-1. **Hur hanterar jag stora datamängder med Aspose.Cells?**
-   - För stora datamängder, överväg att bearbeta i mindre delar för att optimera prestandan.
+**Hur hanterar jag stora datamängder med Aspose.Cells?**  
+För stora datamängder, överväg att bearbeta i mindre delar för att optimera prestandan.
 
-2. **Kan jag använda Aspose.Cells för .NET på olika plattformar?**
-   - Ja, den stöder .NET Framework- och .NET Core-applikationer över olika operativsystem.
+**Kan jag använda Aspose.Cells för .NET på olika plattformar?**  
+Ja, den stöder .NET Framework- och .NET Core-applikationer över olika operativsystem.
 
-3. **Vilka licensalternativ finns det för Aspose.Cells?**
-   - Du kan välja mellan en gratis testversion, begära en tillfällig licens för utvärdering eller köpa en prenumeration för långvarig användning.
+**Vilka licensalternativ finns det för Aspose.Cells?**  
+Du kan välja mellan en gratis testversion, begära en tillfällig licens för utvärdering eller köpa en prenumeration för långvarig användning.
 
-4. **Var kan jag hitta ytterligare resurser och stöd?**
-   - Utforska [Asposes officiella dokumentation](https://docs.aspose.com/cells/net/) och gå med i communityforumet för ytterligare hjälp.
+**Var kan jag hitta ytterligare resurser och stöd?**  
+Utforska [Asposes officiella dokumentation](https://docs.aspose.com/cells/net/) och gå med i communityforumet för ytterligare hjälp.
 
 ## Nyckelordsrekommendationer
 - "Skapa pivottabeller med Aspose.Cells"

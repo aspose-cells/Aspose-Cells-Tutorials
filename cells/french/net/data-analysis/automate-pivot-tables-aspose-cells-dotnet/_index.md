@@ -117,16 +117,21 @@ Vous savez maintenant comment charger, modifier et enregistrer des classeurs Exc
 Découvrez d'autres fonctionnalités telles que la création de graphiques ou l'application de styles par programmation avec Aspose.Cells !
 
 ## Section FAQ
-1. **Comment gérer les exceptions lors du chargement d'un classeur ?**
-   - Utilisez des blocs try-catch pour gérer les problèmes potentiels d’accès aux fichiers ou les chemins non valides.
-2. **Puis-je modifier plusieurs tableaux croisés dynamiques dans un même classeur ?**
-   - Oui, parcourez le `PivotTables` collecte et appliquer les modifications selon les besoins.
-3. **Quelles sont les meilleures pratiques pour utiliser Aspose.Cells avec des fichiers Excel volumineux ?**
-   - Envisagez d’utiliser des méthodes de streaming pour réduire l’utilisation de la mémoire et améliorer les performances.
-4. **Est-il possible d'ajouter de nouveaux tableaux croisés dynamiques par programmation ?**
-   - Absolument ! Utilisez le `Worksheet.PivotTables.Add` méthode pour en créer de nouveaux.
-5. **Comment puis-je appliquer une mise en forme conditionnelle aux cellules d’un tableau croisé dynamique ?**
-   - Utilisez l'API étendue d'Aspose.Cells pour styliser et formater le contenu Excel selon vos besoins.
+
+**Comment gérer les exceptions lors du chargement d'un classeur ?**  
+Utilisez des blocs try-catch pour gérer les problèmes potentiels d’accès aux fichiers ou les chemins non valides.
+
+**Puis-je modifier plusieurs tableaux croisés dynamiques dans un même classeur ?**  
+Oui, parcourez le `PivotTables` collecte et appliquer les modifications selon les besoins.
+
+**Quelles sont les meilleures pratiques pour utiliser Aspose.Cells avec des fichiers Excel volumineux ?**  
+Envisagez d’utiliser des méthodes de streaming pour réduire l’utilisation de la mémoire et améliorer les performances.
+
+**Est-il possible d'ajouter de nouveaux tableaux croisés dynamiques par programmation ?**  
+Absolument ! Utilisez le `Worksheet.PivotTables.Add` méthode pour en créer de nouveaux.
+
+**Comment puis-je appliquer une mise en forme conditionnelle aux cellules d’un tableau croisé dynamique ?**  
+Utilisez l'API étendue d'Aspose.Cells pour styliser et formater le contenu Excel selon vos besoins.
 
 ## Ressources
 - [Documentation Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

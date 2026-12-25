@@ -162,16 +162,20 @@ Bereit, einen Schritt weiterzugehen? Implementieren Sie diese Techniken in Ihrem
 
 ## FAQ-Bereich
 
-1. **Wie installiere ich Aspose.Cells für Java?**
-   - Verwenden Sie Maven- oder Gradle-Abhängigkeiten wie oben gezeigt.
-2. **Kann ich Text mit Aspose.Cells vertikal ausrichten?**
-   - Ja, verwenden Sie die `setVerticalAlignment` Methode mit entsprechenden Ausrichtungstypen.
-3. **Was passiert, wenn die Excel-Datei nicht korrekt gespeichert wird?**
-   - Stellen Sie sicher, dass Sie über Schreibberechtigungen verfügen, und prüfen Sie Ihren Code auf Ausnahmen.
-4. **Gibt es eine Begrenzung für die Anzahl der Arbeitsblätter, die ich erstellen kann?**
-   - Aspose.Cells unterstützt bis zu 1.048.576 Blätter pro Arbeitsmappe.
-5. **Wie verarbeite ich große Datensätze mit Aspose.Cells?**
-   - Verwenden Sie die Stapelverarbeitung und optimieren Sie die Speichereinstellungen für eine bessere Leistung.
+**Wie installiere ich Aspose.Cells für Java?**  
+Verwenden Sie Maven- oder Gradle-Abhängigkeiten wie oben gezeigt.
+
+**Kann ich Text mit Aspose.Cells vertikal ausrichten?**  
+Ja, verwenden Sie die `setVerticalAlignment` Methode mit entsprechenden Ausrichtungstypen.
+
+**Was passiert, wenn die Excel-Datei nicht korrekt gespeichert wird?**  
+Stellen Sie sicher, dass Sie über Schreibberechtigungen verfügen, und prüfen Sie Ihren Code auf Ausnahmen.
+
+**Gibt es eine Begrenzung für die Anzahl der Arbeitsblätter, die ich erstellen kann?**  
+Aspose.Cells unterstützt bis zu 1.048.576 Blätter pro Arbeitsmappe.
+
+**Wie verarbeite ich große Datensätze mit Aspose.Cells?**  
+Verwenden Sie die Stapelverarbeitung und optimieren Sie die Speichereinstellungen für eine bessere Leistung.
 
 ## Ressourcen
 

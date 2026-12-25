@@ -135,20 +135,20 @@ Klaar om dieper te duiken? Implementeer deze oplossing vandaag nog in uw project
 
 ## FAQ-sectie
 
-1. **Hoe ga ik om met uitzonderingen bij het laden van werkmappen?** 
-   Gebruik try-catch-blokken bij het laden van werkmapcode om op een elegante manier om te gaan met fouten als het bestand niet gevonden is of het bestand beschadigd is.
+**Hoe ga ik om met uitzonderingen bij het laden van werkmappen?**  
+Gebruik try-catch-blokken bij het laden van werkmapcode om op een elegante manier om te gaan met fouten als het bestand niet gevonden is of het bestand beschadigd is.
 
-2. **Kan ik gegevens exporteren naar andere formaten dan DataTables?**
-   Ja, Aspose.Cells ondersteunt export naar verschillende formaten, zoals CSV, JSON en XML, met behulp van verschillende methoden die beschikbaar zijn in de bibliotheek.
+**Kan ik gegevens exporteren naar andere formaten dan DataTables?**  
+Ja, Aspose.Cells ondersteunt export naar verschillende formaten, zoals CSV, JSON en XML, met behulp van verschillende methoden die beschikbaar zijn in de bibliotheek.
 
-3. **Wat moet ik doen als mijn benoemde bereik niet in de werkmap voorkomt?**
-   Controleer altijd op null-waarden nadat u een benoemd bereik probeert op te halen, om runtime-fouten te voorkomen.
+**Wat moet ik doen als mijn benoemde bereik niet in de werkmap voorkomt?**  
+Controleer altijd op null-waarden nadat u een benoemd bereik probeert op te halen, om runtime-fouten te voorkomen.
 
-4. **Hoe vraag ik een tijdelijke vergunning aan?**
-   Volg de stappen die onder 'Licentie aanschaffen' worden beschreven en zorg ervoor dat het pad van uw toepassing naar de juiste locatie voor het licentiebestand verwijst.
+**Hoe vraag ik een tijdelijke vergunning aan?**  
+Volg de stappen die onder 'Licentie aanschaffen' worden beschreven en zorg ervoor dat het pad van uw toepassing naar de juiste locatie voor het licentiebestand verwijst.
 
-5. **Wat zijn enkele veelvoorkomende valkuilen bij het gebruik van Aspose.Cells voor .NET?**
-   Veelvoorkomende problemen zijn onder meer het niet correct instellen van de licentie, het verwaarlozen van de verwerking van uitzonderingen of het vergeten om objecten te verwijderen, wat tot geheugenlekken kan leiden.
+**Wat zijn enkele veelvoorkomende valkuilen bij het gebruik van Aspose.Cells voor .NET?**  
+Veelvoorkomende problemen zijn onder meer het niet correct instellen van de licentie, het verwaarlozen van de verwerking van uitzonderingen of het vergeten om objecten te verwijderen, wat tot geheugenlekken kan leiden.
 
 ## Bronnen
 

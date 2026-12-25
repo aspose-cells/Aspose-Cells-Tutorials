@@ -120,20 +120,20 @@ Hãy thử triển khai giải pháp này vào các dự án của bạn để x
 
 ## Phần Câu hỏi thường gặp
 
-1. **Công dụng chính của chú giải công cụ trong chuyển đổi HTML là gì?**
-   - Chú giải công cụ cung cấp thêm ngữ cảnh và thông tin, tăng cường tương tác của người dùng mà không làm lộn xộn không gian trực quan.
+**Công dụng chính của chú giải công cụ trong chuyển đổi HTML là gì?**  
+Chú giải công cụ cung cấp thêm ngữ cảnh và thông tin, tăng cường tương tác của người dùng mà không làm lộn xộn không gian trực quan.
 
-2. **Làm thế nào để khắc phục sự cố khi cài đặt Aspose.Cells?**
-   - Đảm bảo bạn đã cài đặt đúng phiên bản .NET và các tham chiếu dự án của bạn được cập nhật.
+**Làm thế nào để khắc phục sự cố khi cài đặt Aspose.Cells?**  
+Đảm bảo bạn đã cài đặt đúng phiên bản .NET và các tham chiếu dự án của bạn được cập nhật.
 
-3. **Tôi có thể chuyển đổi các tệp Excel lớn sang HTML một cách hiệu quả không?**
-   - Có, bằng cách tối ưu hóa việc sử dụng tài nguyên và quản lý bộ nhớ hiệu quả như đã thảo luận trong phần cân nhắc về hiệu suất.
+**Tôi có thể chuyển đổi các tệp Excel lớn sang HTML một cách hiệu quả không?**  
+Có, bằng cách tối ưu hóa việc sử dụng tài nguyên và quản lý bộ nhớ hiệu quả như đã thảo luận trong phần cân nhắc về hiệu suất.
 
-4. **Có giới hạn về kích thước tập tin khi chuyển đổi không?**
-   - Aspose.Cells hỗ trợ các tệp lớn, nhưng hiệu suất có thể thay đổi tùy theo tài nguyên hệ thống.
+**Có giới hạn về kích thước tập tin khi chuyển đổi không?**  
+Aspose.Cells hỗ trợ các tệp lớn, nhưng hiệu suất có thể thay đổi tùy theo tài nguyên hệ thống.
 
-5. **Tôi phải làm thế nào để xin giấy phép tạm thời?**
-   - Ghé thăm [Trang web Aspose](https://purchase.aspose.com/temporary-license/) để yêu cầu cấp giấy phép tạm thời.
+**Tôi phải làm thế nào để xin giấy phép tạm thời?**  
+Ghé thăm [Trang web Aspose](https://purchase.aspose.com/temporary-license/) để yêu cầu cấp giấy phép tạm thời.
 
 ## Tài nguyên
 - **Tài liệu**: Khám phá hướng dẫn chi tiết và tài liệu tham khảo API tại [Tài liệu Aspose](https://reference.aspose.com/cells/net/).

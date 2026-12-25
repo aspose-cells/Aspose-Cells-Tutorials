@@ -152,16 +152,21 @@ You've learned how to insert a linked picture from a web address into an Excel f
 Ready to take it further? Implement these solutions in your projects today!
 
 ## FAQ Section
-1. **What is a linked picture in Excel?**
-   - A linked picture displays an image stored outside the Excel file, updating automatically if the external image changes.
-2. **Can I use other image formats besides JPEG and GIF?**
-   - Yes, Aspose.Cells supports various image formats including PNG and BMP.
-3. **How do I ensure my workbook is secure when using external links?**
-   - Validate URLs and use trusted sources to prevent security risks.
-4. **What should I do if the linked picture fails to load?**
-   - Check your network connection, URL validity, and Aspose.Cells version compatibility.
-5. **Can this method be automated for large datasets?**
-   - Yes, you can automate image insertion using loops or batch processing in Java.
+
+**What is a linked picture in Excel?**  
+A linked picture displays an image stored outside the Excel file, updating automatically if the external image changes.
+
+**Can I use other image formats besides JPEG and GIF?**  
+Yes, Aspose.Cells supports various image formats including PNG and BMP.
+
+**How do I ensure my workbook is secure when using external links?**  
+Validate URLs and use trusted sources to prevent security risks.
+
+**What should I do if the linked picture fails to load?**  
+Check your network connection, URL validity, and Aspose.Cells version compatibility.
+
+**Can this method be automated for large datasets?**  
+Yes, you can automate image insertion using loops or batch processing in Java.
 
 ## Resources
 - [Aspose.Cells Documentation](https://reference.aspose.com/cells/java/)

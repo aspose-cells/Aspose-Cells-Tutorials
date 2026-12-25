@@ -138,16 +138,21 @@ Lorsque vous travaillez avec de grands ensembles de données, tenez compte des �
 Vous maîtrisez désormais la création et la mise en forme de classeurs Excel avec Aspose.Cells pour Java. En suivant ces étapes, vous pouvez automatiser et optimiser efficacement la gestion de vos fichiers Excel. Pour découvrir plus en détail les fonctionnalités d'Aspose.Cells, consultez la documentation ou testez des fonctionnalités avancées comme la création de graphiques et de tableaux croisés dynamiques.
 
 ## Section FAQ
-1. **Comment définir un texte en exposant au lieu d'un texte en indice ?**
-   - Utiliser `font.setSuperscript(true);` au lieu de `setSubscript()`.
-2. **Aspose.Cells peut-il gérer efficacement les fichiers Excel volumineux ?**
-   - Oui, il est optimisé pour gérer de grands ensembles de données avec une empreinte mémoire minimale.
-3. **Existe-t-il un moyen d'appliquer une mise en forme conditionnelle à l'aide d'Aspose.Cells Java ?**
-   - Oui, Aspose.Cells prend en charge la mise en forme conditionnelle, vous permettant de styliser dynamiquement les cellules en fonction de leurs valeurs.
-4. **Comment puis-je enregistrer le classeur dans différents formats ?**
-   - Utiliser `workbook.save("path/to/file", SaveFormat.XLSX);` où `SaveFormat` spécifie le format souhaité.
-5. **Aspose.Cells peut-il s'intégrer à des frameworks Java comme Spring ou Hibernate ?**
-   - Absolument, il s’intègre parfaitement dans n’importe quel environnement d’application basé sur Java.
+
+**Comment définir un texte en exposant au lieu d'un texte en indice ?**  
+Utiliser `font.setSuperscript(true);` au lieu de `setSubscript()`.
+
+**Aspose.Cells peut-il gérer efficacement les fichiers Excel volumineux ?**  
+Oui, il est optimisé pour gérer de grands ensembles de données avec une empreinte mémoire minimale.
+
+**Existe-t-il un moyen d'appliquer une mise en forme conditionnelle à l'aide d'Aspose.Cells Java ?**  
+Oui, Aspose.Cells prend en charge la mise en forme conditionnelle, vous permettant de styliser dynamiquement les cellules en fonction de leurs valeurs.
+
+**Comment puis-je enregistrer le classeur dans différents formats ?**  
+Utiliser `workbook.save("path/to/file", SaveFormat.XLSX);` où `SaveFormat` spécifie le format souhaité.
+
+**Aspose.Cells peut-il s'intégrer à des frameworks Java comme Spring ou Hibernate ?**  
+Absolument, il s’intègre parfaitement dans n’importe quel environnement d’application basé sur Java.
 
 ## Ressources
 - **Documentation**: [Référence Aspose.Cells pour Java](https://reference.aspose.com/cells/java/)

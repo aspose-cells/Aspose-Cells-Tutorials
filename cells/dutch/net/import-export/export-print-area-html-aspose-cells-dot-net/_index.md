@@ -163,20 +163,20 @@ Zet de volgende stap: probeer deze oplossingen in uw eigen omgeving te implement
 
 ## FAQ-sectie
 
-1. **Wat zijn de systeemvereisten voor het gebruik van Aspose.Cells met .NET?**
-   - Een compatibele versie van .NET Framework (4.7.2+) en Visual Studio of een vergelijkbare IDE.
-   
-2. **Kan ik hele werkbladen exporteren naar HTML in plaats van alleen een gedeelte af te drukken?**
-   - Ja, ingesteld `ExportPrintAreaOnly` om vals te zijn in `HtmlSaveOptions`.
+**Wat zijn de systeemvereisten voor het gebruik van Aspose.Cells met .NET?**  
+Een compatibele versie van .NET Framework (4.7.2+) en Visual Studio of een vergelijkbare IDE.
 
-3. **Hoe kan ik grote Excel-bestanden verwerken zonder dat er geheugenproblemen ontstaan?**
-   - Maak gebruik van efficiënte gegevensverwerkingstechnieken en beheer bronnen door objecten op de juiste manier af te voeren.
+**Kan ik hele werkbladen exporteren naar HTML in plaats van alleen een gedeelte af te drukken?**  
+Ja, ingesteld `ExportPrintAreaOnly` om vals te zijn in `HtmlSaveOptions`.
 
-4. **Is het mogelijk om aangepaste styling toe te passen tijdens HTML-export?**
-   - Ja, u kunt stijlen configureren met behulp van de eigenschappen die beschikbaar zijn in `HtmlSaveOptions`.
+**Hoe kan ik grote Excel-bestanden verwerken zonder dat er geheugenproblemen ontstaan?**  
+Maak gebruik van efficiënte gegevensverwerkingstechnieken en beheer bronnen door objecten op de juiste manier af te voeren.
 
-5. **Welke ondersteuning is beschikbaar als ik problemen ondervind met Aspose.Cells?**
-   - Bezoek de Aspose-forums of raadpleeg hun documentatie voor probleemoplossing en hulp van de community.
+**Is het mogelijk om aangepaste styling toe te passen tijdens HTML-export?**  
+Ja, u kunt stijlen configureren met behulp van de eigenschappen die beschikbaar zijn in `HtmlSaveOptions`.
+
+**Welke ondersteuning is beschikbaar als ik problemen ondervind met Aspose.Cells?**  
+Bezoek de Aspose-forums of raadpleeg hun documentatie voor probleemoplossing en hulp van de community.
 
 ## Bronnen
 

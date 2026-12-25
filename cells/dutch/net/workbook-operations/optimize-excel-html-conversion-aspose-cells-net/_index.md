@@ -146,20 +146,20 @@ Klaar om het uit te proberen? Door deze stappen te implementeren, kunt u de pres
 
 ## FAQ-sectie
 
-1. **Waarvoor wordt Aspose.Cells voor .NET gebruikt?**
-   - Het is een krachtige bibliotheek voor het beheren en converteren van spreadsheetbestanden in verschillende formaten, waaronder HTML.
-   
-2. **Hoe ga ik aan de slag met Aspose.Cells?**
-   - Installeer het pakket via NuGet of CLI en stel uw omgeving in zoals beschreven.
+**Waarvoor wordt Aspose.Cells voor .NET gebruikt?**  
+Het is een krachtige bibliotheek voor het beheren en converteren van spreadsheetbestanden in verschillende formaten, waaronder HTML.
 
-3. **Kan ik grote Excel-bestanden naar HTML converteren zonder prestatieproblemen?**
-   - Ja, door de aanbevolen procedures voor geheugenbeheer en batchverwerking te volgen.
+**Hoe ga ik aan de slag met Aspose.Cells?**  
+Installeer het pakket via NuGet of CLI en stel uw omgeving in zoals beschreven.
 
-4. **Wat zijn schaalbare kolommen in HTML-uitvoer?**
-   - Schaalbare kolommen zorgen ervoor dat de gegevens dynamisch op verschillende schermformaten passen.
+**Kan ik grote Excel-bestanden naar HTML converteren zonder prestatieproblemen?**  
+Ja, door de aanbevolen procedures voor geheugenbeheer en batchverwerking te volgen.
 
-5. **Hoe kan ik afbeeldingen als Base64 in mijn HTML-uitvoer insluiten?**
-   - Set `ExportImagesAsBase64` op true in uw HtmlSaveOptions-configuratie.
+**Wat zijn schaalbare kolommen in HTML-uitvoer?**  
+Schaalbare kolommen zorgen ervoor dat de gegevens dynamisch op verschillende schermformaten passen.
+
+**Hoe kan ik afbeeldingen als Base64 in mijn HTML-uitvoer insluiten?**  
+Set `ExportImagesAsBase64` op true in uw HtmlSaveOptions-configuratie.
 
 ## Bronnen
 

@@ -144,20 +144,20 @@ Nästa steg kan innefatta att utforska andra varningstyper eller integrera Aspos
 
 ## FAQ-sektion
 
-1. **Vad är en varning för teckensnittsersättning?**
-   - Den varnar dig när ett angivet teckensnitt inte är tillgängligt under konverteringen, och ett ersättningstypsnitt används istället.
+**Vad är en varning för teckensnittsersättning?**  
+Den varnar dig när ett angivet teckensnitt inte är tillgängligt under konverteringen, och ett ersättningstypsnitt används istället.
 
-2. **Hur ansöker jag om en tillfällig licens för Aspose.Cells?**
-   - Hämta din tillfälliga licens från [Aspose tillfällig licens](https://purchase.aspose.com/temporary-license/) och inkludera det i din projektuppsättning.
+**Hur ansöker jag om en tillfällig licens för Aspose.Cells?**  
+Hämta din tillfälliga licens från [Aspose tillfällig licens](https://purchase.aspose.com/temporary-license/) och inkludera det i din projektuppsättning.
 
-3. **Kan jag använda den här funktionen med andra filformat än PDF?**
-   - Ja, liknande återanrop kan användas för olika utdataformat som stöds av Aspose.Cells.
+**Kan jag använda den här funktionen med andra filformat än PDF?**  
+Ja, liknande återanrop kan användas för olika utdataformat som stöds av Aspose.Cells.
 
-4. **Vad ska jag göra om inga varningar visas under konverteringen?**
-   - Se till att `WarningCallback` är korrekt inställt i dina sparinställningar och verifiera att det faktiskt förekommer teckensnittsersättningar.
+**Vad ska jag göra om inga varningar visas under konverteringen?**  
+Se till att `WarningCallback` är korrekt inställt i dina sparinställningar och verifiera att det faktiskt förekommer teckensnittsersättningar.
 
-5. **Var kan jag hitta fler exempel på hur man använder Aspose.Cells för Java?**
-   - Checka ut [Aspose-dokumentation](https://reference.aspose.com/cells/java/) för omfattande guider och kodexempel.
+**Var kan jag hitta fler exempel på hur man använder Aspose.Cells för Java?**  
+Checka ut [Aspose-dokumentation](https://reference.aspose.com/cells/java/) för omfattande guider och kodexempel.
 
 ## Resurser
 

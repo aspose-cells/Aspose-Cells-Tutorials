@@ -174,20 +174,20 @@ Trong hướng dẫn này, bạn đã học cách tối ưu hóa các thuộc t�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Sự khác biệt giữa máy cắt cố định và máy cắt tự do là gì?**
-   - Các lát cắt tự do có thể di chuyển xung quanh bảng tính, trong khi các lát cắt cố định sẽ được neo vào các ô cụ thể.
+**Sự khác biệt giữa máy cắt cố định và máy cắt tự do là gì?**  
+Các lát cắt tự do có thể di chuyển xung quanh bảng tính, trong khi các lát cắt cố định sẽ được neo vào các ô cụ thể.
 
-2. **Tôi có thể sử dụng slicer trong các tệp Excel được tạo mà không có bảng không?**
-   - Slicer thường được liên kết với bảng hoặc PivotTable. Trước tiên, bạn có thể cần chuyển đổi dữ liệu của mình sang định dạng bảng.
+**Tôi có thể sử dụng slicer trong các tệp Excel được tạo mà không có bảng không?**  
+Slicer thường được liên kết với bảng hoặc PivotTable. Trước tiên, bạn có thể cần chuyển đổi dữ liệu của mình sang định dạng bảng.
 
-3. **Làm thế nào để tôi có được giấy phép tạm thời cho Aspose.Cells?**
-   - Thăm nom [Trang giấy phép tạm thời của Aspose](https://purchase.aspose.com/temporary-license/) và làm theo hướng dẫn được cung cấp.
+**Làm thế nào để tôi có được giấy phép tạm thời cho Aspose.Cells?**  
+Thăm nom [Trang giấy phép tạm thời của Aspose](https://purchase.aspose.com/temporary-license/) và làm theo hướng dẫn được cung cấp.
 
-4. **Một số lỗi thường gặp khi thêm slicer theo chương trình là gì?**
-   - Đảm bảo tệp Excel của bạn chứa các bảng hoặc PivotTable hợp lệ. Tham chiếu bảng không chính xác có thể dẫn đến ngoại lệ thời gian chạy.
+**Một số lỗi thường gặp khi thêm slicer theo chương trình là gì?**  
+Đảm bảo tệp Excel của bạn chứa các bảng hoặc PivotTable hợp lệ. Tham chiếu bảng không chính xác có thể dẫn đến ngoại lệ thời gian chạy.
 
-5. **Tôi có thể thay đổi kiểu cắt theo chương trình không?**
-   - Có, Aspose.Cells cho phép bạn tùy chỉnh kiểu lát cắt bằng nhiều thuộc tính và phương pháp khác nhau.
+**Tôi có thể thay đổi kiểu cắt theo chương trình không?**  
+Có, Aspose.Cells cho phép bạn tùy chỉnh kiểu lát cắt bằng nhiều thuộc tính và phương pháp khác nhau.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/)

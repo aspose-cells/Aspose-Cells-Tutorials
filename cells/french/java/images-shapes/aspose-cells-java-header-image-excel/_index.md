@@ -138,16 +138,21 @@ En suivant ce guide, vous avez appris à améliorer vos classeurs Excel avec Asp
 **Prochaines étapes :** Expérimentez différentes configurations de page ou intégrez cette fonctionnalité dans des projets plus vastes pour une compréhension globale.
 
 ## Section FAQ
-1. **Quel est le but de l'utilisation de « &G » dans les en-têtes ?**
-   - Il est utilisé pour insérer des images dans les en-têtes Excel, améliorant ainsi l'esthétique du document.
-2. **Comment puis-je m’assurer que mon classeur est enregistré correctement ?**
-   - Vérifiez le chemin du répertoire de sortie et les autorisations ; enregistrez les fichiers avec les extensions prises en charge par Aspose.Cells (par exemple, `.xls`, `.xlsx`).
-3. **Puis-je utiliser ce code pour de grands ensembles de données dans Excel ?**
-   - Oui, mais pensez à optimiser les images et à gérer l’utilisation de la mémoire pour maintenir les performances.
-4. **Que faire si mon image ne s'affiche pas après l'enregistrement ?**
-   - Assurez-vous que le chemin de l'image est correct et que son format est pris en charge par Excel.
-5. **Aspose.Cells Java est-il compatible avec tous les systèmes d'exploitation ?**
-   - Aspose.Cells pour Java fonctionne sur n'importe quelle plate-forme où Java est pris en charge, y compris Windows, macOS et Linux.
+
+**Quel est le but de l'utilisation de « &G » dans les en-têtes ?**  
+Il est utilisé pour insérer des images dans les en-têtes Excel, améliorant ainsi l'esthétique du document.
+
+**Comment puis-je m’assurer que mon classeur est enregistré correctement ?**  
+Vérifiez le chemin du répertoire de sortie et les autorisations ; enregistrez les fichiers avec les extensions prises en charge par Aspose.Cells (par exemple, `.xls`, `.xlsx`).
+
+**Puis-je utiliser ce code pour de grands ensembles de données dans Excel ?**  
+Oui, mais pensez à optimiser les images et à gérer l’utilisation de la mémoire pour maintenir les performances.
+
+**Que faire si mon image ne s'affiche pas après l'enregistrement ?**  
+Assurez-vous que le chemin de l'image est correct et que son format est pris en charge par Excel.
+
+**Aspose.Cells Java est-il compatible avec tous les systèmes d'exploitation ?**  
+Aspose.Cells pour Java fonctionne sur n'importe quelle plate-forme où Java est pris en charge, y compris Windows, macOS et Linux.
 
 ## Ressources
 - [Documentation Aspose](https://reference.aspose.com/cells/java/)

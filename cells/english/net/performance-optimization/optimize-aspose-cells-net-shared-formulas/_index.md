@@ -143,20 +143,20 @@ By mastering shared formulas in Aspose.Cells for .NET, you empower your applicat
 
 ## FAQ Section
 
-1. **What is the advantage of using Aspose.Cells over other Excel libraries?**
-   - Aspose.Cells offers comprehensive features and high performance for managing Excel files programmatically.
+**What is the advantage of using Aspose.Cells over other Excel libraries?**  
+Aspose.Cells offers comprehensive features and high performance for managing Excel files programmatically.
 
-2. **Can I apply shared formulas to non-contiguous cells?**
-   - Shared formulas are best suited for contiguous cell ranges; however, alternative methods like named ranges can be used.
+**Can I apply shared formulas to non-contiguous cells?**  
+Shared formulas are best suited for contiguous cell ranges; however, alternative methods like named ranges can be used.
 
-3. **How do I update a shared formula in Aspose.Cells?**
-   - Use the `SetSharedFormula` method with updated parameters to modify existing shared formulas.
+**How do I update a shared formula in Aspose.Cells?**  
+Use the `SetSharedFormula` method with updated parameters to modify existing shared formulas.
 
-4. **Is it possible to limit memory usage when working with large Excel files?**
-   - Yes, through efficient resource management and by setting properties like `MaxRowsOfSharedFormula`.
+**Is it possible to limit memory usage when working with large Excel files?**  
+Yes, through efficient resource management and by setting properties like `MaxRowsOfSharedFormula`.
 
-5. **Where can I find more detailed documentation for Aspose.Cells methods?**
-   - Visit the [official documentation](https://reference.aspose.com/cells/net/) for in-depth guides and examples.
+**Where can I find more detailed documentation for Aspose.Cells methods?**  
+Visit the [official documentation](https://reference.aspose.com/cells/net/) for in-depth guides and examples.
 
 ## Resources
 - Documentation: [Aspose.Cells .NET Reference](https://reference.aspose.com/cells/net/)

@@ -126,16 +126,21 @@ Aspose.Cells ve büyük veri kümeleriyle çalışırken en iyi performansı sa�
 Artık C# kullanarak Excel içinde XML harita sorguları gerçekleştirmek için Aspose.Cells for .NET'i nasıl kuracağınızı ve kullanacağınızı öğrendiniz. Bu bilgiyle, karmaşık veri yapılarını verimli bir şekilde entegre ederek uygulamalarınızı geliştirmek için donanımlısınız. Daha fazla araştırma için, farklı sorgu yollarıyla denemeler yapmayı veya bu yetenekleri daha büyük sistemlere entegre etmeyi düşünün.
 
 ## SSS Bölümü
-1. **Excel'de XML Haritası Nedir?**
-   - XML Haritası, XML veri öğelerinin Excel çalışma sayfasındaki belirli hücrelere eşlenmesine olanak tanır.
-2. **Aspose.Cells for .NET'i hemen lisans satın almadan kullanabilir miyim?**
-   - Evet, değerlendirme amaçlı ücretsiz deneme veya geçici lisansla başlayabilirsiniz.
-3. **Büyük XML dosyalarını nasıl verimli bir şekilde işleyebilirim?**
-   - İşlem sırasında hassas yolları sorgulayarak ve belleği etkili bir şekilde yöneterek optimize edin.
-4. **Excel verilerini XML kaynağından otomatik olarak güncellemek mümkün müdür?**
-   - Kesinlikle, XML Haritalama özelliğinden faydalanarak XML veri değişikliklerine göre dinamik güncellemeler yapılabiliyor.
-5. **Aspose.Cells için daha fazla kaynak veya desteği nerede bulabilirim?**
-   - Ziyaret etmek [Aspose Belgeleri](https://reference.aspose.com/cells/net/) ve onların [Destek Forumu](https://forum.aspose.com/c/cells/9) kapsamlı rehberler ve topluluk yardımı için.
+
+**Excel'de XML Haritası Nedir?**  
+XML Haritası, XML veri öğelerinin Excel çalışma sayfasındaki belirli hücrelere eşlenmesine olanak tanır.
+
+**Aspose.Cells for .NET'i hemen lisans satın almadan kullanabilir miyim?**  
+Evet, değerlendirme amaçlı ücretsiz deneme veya geçici lisansla başlayabilirsiniz.
+
+**Büyük XML dosyalarını nasıl verimli bir şekilde işleyebilirim?**  
+İşlem sırasında hassas yolları sorgulayarak ve belleği etkili bir şekilde yöneterek optimize edin.
+
+**Excel verilerini XML kaynağından otomatik olarak güncellemek mümkün müdür?**  
+Kesinlikle, XML Haritalama özelliğinden faydalanarak XML veri değişikliklerine göre dinamik güncellemeler yapılabiliyor.
+
+**Aspose.Cells için daha fazla kaynak veya desteği nerede bulabilirim?**  
+Ziyaret etmek [Aspose Belgeleri](https://reference.aspose.com/cells/net/) ve onların [Destek Forumu](https://forum.aspose.com/c/cells/9) kapsamlı rehberler ve topluluk yardımı için.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Cells .NET Başvurusu](https://reference.aspose.com/cells/net/)

@@ -160,20 +160,20 @@ Készen állsz kipróbálni? Alkalmazd a ma tanultakat a következő projektedbe
 
 ## GYIK szekció
 
-1. **Mi a legjobb módja az Aspose.Cells telepítésének Java-ban?**
-   - Használj Maven vagy Gradle függőségeket a zökkenőmentes integrációhoz a build folyamatodba.
+**Mi a legjobb módja az Aspose.Cells telepítésének Java-ban?**  
+Használj Maven vagy Gradle függőségeket a zökkenőmentes integrációhoz a build folyamatodba.
 
-2. **Beállíthatom a sorok magasságát dinamikusan a tartalom alapján?**
-   - Igen, a sorok magasságát programozottan is kiszámíthatja és beállíthatja a tartalom méretének elemzésével.
+**Beállíthatom a sorok magasságát dinamikusan a tartalom alapján?**  
+Igen, a sorok magasságát programozottan is kiszámíthatja és beállíthatja a tartalom méretének elemzésével.
 
-3. **Mi van, ha az Excel-fájlom túl nagy ahhoz, hogy hatékonyan kezeljem?**
-   - Fontolja meg a munkafüzet szerkezetének optimalizálását vagy az adatok darabokban történő feldolgozását.
+**Mi van, ha az Excel-fájlom túl nagy ahhoz, hogy hatékonyan kezeljem?**  
+Fontolja meg a munkafüzet szerkezetének optimalizálását vagy az adatok darabokban történő feldolgozását.
 
-4. **Hogyan szerezhetek ideiglenes licencet az Aspose.Cells-hez?**
-   - Látogassa meg a [Ideiglenes engedély oldal](https://purchase.aspose.com/temporary-license/) a weboldalukon.
+**Hogyan szerezhetek ideiglenes licencet az Aspose.Cells-hez?**  
+Látogassa meg a [Ideiglenes engedély oldal](https://purchase.aspose.com/temporary-license/) a weboldalukon.
 
-5. **Hol találok további példákat az Aspose.Cells Java-ban való használatára?**
-   - A [Aspose dokumentáció](https://reference.aspose.com/cells/java/) nagyszerű forrás a részletes útmutatókhoz és kódmintákhoz.
+**Hol találok további példákat az Aspose.Cells Java-ban való használatára?**  
+A [Aspose dokumentáció](https://reference.aspose.com/cells/java/) nagyszerű forrás a részletes útmutatókhoz és kódmintákhoz.
 
 ## Erőforrás
 

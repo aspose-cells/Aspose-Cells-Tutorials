@@ -134,16 +134,20 @@ Nästa steg inkluderar att utforska andra Aspose.Cells-funktioner eller integrer
 
 ## FAQ-sektion
 
-1. **Kan jag använda Aspose.Cells utan licens?** 
-   Ja, men den kostnadsfria provperioden har begränsningar. Överväg att skaffa en tillfällig licens för full funktionalitet.
-2. **Hur hanterar jag stora Excel-filer?**
-   Optimera prestandan genom att bearbeta ark individuellt och hantera minnesanvändningen noggrant.
-3. **Vad händer om min PDF-utdata fortfarande är flera sidor per ark?**
-   Dubbelkolla det `OnePagePerSheet` i din `PdfSaveOptions` är satt till sant.
-4. **Kan jag integrera Aspose.Cells med andra system?**
-   Ja, dess API möjliggör sömlös integration i olika applikationer och arbetsflöden.
-5. **Vilka är systemkraven för Aspose.Cells?**
-   Se till att du har en kompatibel .NET-miljö. För detaljer, se [Aspose-dokumentation](https://reference.aspose.com/cells/net/).
+**Kan jag använda Aspose.Cells utan licens?**  
+Ja, men den kostnadsfria provperioden har begränsningar. Överväg att skaffa en tillfällig licens för full funktionalitet.
+
+**Hur hanterar jag stora Excel-filer?**  
+Optimera prestandan genom att bearbeta ark individuellt och hantera minnesanvändningen noggrant.
+
+**Vad händer om min PDF-utdata fortfarande är flera sidor per ark?**  
+Dubbelkolla det `OnePagePerSheet` i din `PdfSaveOptions` är satt till sant.
+
+**Kan jag integrera Aspose.Cells med andra system?**  
+Ja, dess API möjliggör sömlös integration i olika applikationer och arbetsflöden.
+
+**Vilka är systemkraven för Aspose.Cells?**  
+Se till att du har en kompatibel .NET-miljö. För detaljer, se [Aspose-dokumentation](https://reference.aspose.com/cells/net/).
 
 ## Resurser
 

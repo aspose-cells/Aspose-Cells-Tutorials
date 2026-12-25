@@ -145,20 +145,20 @@ Siap untuk membawa keterampilan manajemen Excel Anda ke tingkat berikutnya? Tera
 
 ## GYIK szekció
 
-1. **Hogyan telepíthetem az Aspose.Cells-t a projektembe?**  
-   Gunakan .NET CLI atau Package Manager seperti yang ditunjukkan di bagian pengaturan.
+**Hogyan telepíthetem az Aspose.Cells-t a projektembe?**  
+Gunakan .NET CLI atau Package Manager seperti yang ditunjukkan di bagian pengaturan.
 
-2. **Bisakah saya menerapkan gaya ke seluruh baris atau kolom?**  
-   Ya, dengan menentukan rentang yang mencakup seluruh baris atau kolom dan menerapkan gaya yang serupa ke sel.
+**Bisakah saya menerapkan gaya ke seluruh baris atau kolom?**  
+Ya, dengan menentukan rentang yang mencakup seluruh baris atau kolom dan menerapkan gaya yang serupa ke sel.
 
-3. **Bagaimana jika perubahan gaya saya tidak mencerminkan?**  
-   Pastikan Anda menyimpan buku kerja Anda setelah melakukan modifikasi menggunakan `workbook.Save()` módszer.
+**Bagaimana jika perubahan gaya saya tidak mencerminkan?**  
+Pastikan Anda menyimpan buku kerja Anda setelah melakukan modifikasi menggunakan `workbook.Save()` módszer.
 
-4. **Hogyan kezelhetek nagy Excel fájlokat az Aspose.Cells segítségével?**  
-   Optimalkan kinerja dengan menerapkan gaya hanya jika diperlukan dan mengelola memori secara efektif.
+**Hogyan kezelhetek nagy Excel fájlokat az Aspose.Cells segítségével?**  
+Optimalkan kinerja dengan menerapkan gaya hanya jika diperlukan dan mengelola memori secara efektif.
 
-5. **Apakah ada batasan jumlah gaya khusus yang dapat saya buat?**  
-   Tidak ada batasan yang tegas, tetapi kelola gaya dengan bijak untuk menjaga kejelasan dalam lembar kerja Anda.
+**Apakah ada batasan jumlah gaya khusus yang dapat saya buat?**  
+Tidak ada batasan yang tegas, tetapi kelola gaya dengan bijak untuk menjaga kejelasan dalam lembar kerja Anda.
 
 ## Erőforrás
 

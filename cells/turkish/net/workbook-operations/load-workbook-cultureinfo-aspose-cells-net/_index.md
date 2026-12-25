@@ -135,20 +135,20 @@ Sonraki adımlar olarak, farklı kültürleri deneyin veya uygulamalarınızı d
 
 ## SSS Bölümü
 
-1. **Kültür dizelerinde hatalarla karşılaşırsam ne olur?**
-   - Bölge kodlarını iki kez kontrol edin ve .NET'lerle uyumlu olduğundan emin olun `CultureInfo` Standartlar.
+**Kültür dizelerinde hatalarla karşılaşırsam ne olur?**  
+Bölge kodlarını iki kez kontrol edin ve .NET'lerle uyumlu olduğundan emin olun `CultureInfo` Standartlar.
 
-2. **Bu yöntemi sayısal olmayan veriler için kullanabilir miyim?**
-   - Bu kılavuz sayılara odaklansa da, tarihler gibi diğer bölgesel biçimler için de benzer ilkeler geçerlidir.
+**Bu yöntemi sayısal olmayan veriler için kullanabilir miyim?**  
+Bu kılavuz sayılara odaklansa da, tarihler gibi diğer bölgesel biçimler için de benzer ilkeler geçerlidir.
 
-3. **Aynı anda işleyebileceğim çalışma kitabı sayısında bir sınır var mı?**
-   - Performans sistem kaynaklarına bağlıdır; ancak Aspose.Cells büyük veri kümelerini verimli bir şekilde işlemek için optimize edilmiştir.
+**Aynı anda işleyebileceğim çalışma kitabı sayısında bir sınır var mı?**  
+Performans sistem kaynaklarına bağlıdır; ancak Aspose.Cells büyük veri kümelerini verimli bir şekilde işlemek için optimize edilmiştir.
 
-4. **CultureInfo'yu ayarlarken sık karşılaşılan tuzaklar nelerdir?**
-   - Yanlış yapılandırma `NumberFveyamat` or `DateTimeFormat` özellikler hatalı veri ayrıştırmaya yol açabilir.
+**CultureInfo'yu ayarlarken sık karşılaşılan tuzaklar nelerdir?**  
+Yanlış yapılandırma `NumberFveyamat` or `DateTimeFormat` özellikler hatalı veri ayrıştırmaya yol açabilir.
 
-5. **Desteklenmeyen dosya biçimlerini nasıl idare edebilirim?**
-   - Giriş dosyalarınızın Aspose.Cells tarafından desteklenen Excel veya HTML gibi bir biçimde olduğundan emin olun.
+**Desteklenmeyen dosya biçimlerini nasıl idare edebilirim?**  
+Giriş dosyalarınızın Aspose.Cells tarafından desteklenen Excel veya HTML gibi bir biçimde olduğundan emin olun.
 
 ## Kaynaklar
 

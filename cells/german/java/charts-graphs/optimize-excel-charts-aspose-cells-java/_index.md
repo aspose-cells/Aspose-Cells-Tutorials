@@ -183,20 +183,20 @@ In diesem Tutorial haben Sie gelernt, wie Sie mit Aspose.Cells für Java Excel-D
 
 ## FAQ-Bereich (H2)
 
-1. **Wie installiere ich Aspose.Cells für Java?** 
-   Befolgen Sie die Maven- oder Gradle-Anweisungen im Setup-Abschnitt, um es als Abhängigkeit hinzuzufügen.
+**Wie installiere ich Aspose.Cells für Java?**  
+Befolgen Sie die Maven- oder Gradle-Anweisungen im Setup-Abschnitt, um es als Abhängigkeit hinzuzufügen.
 
-2. **Kann ich Aspose.Cells verwenden, ohne sofort eine Lizenz zu erwerben?**
-   Ja, Sie können eine kostenlose Testversion herunterladen und eine temporäre Lizenz von der Aspose-Website erhalten.
+**Kann ich Aspose.Cells verwenden, ohne sofort eine Lizenz zu erwerben?**  
+Ja, Sie können eine kostenlose Testversion herunterladen und eine temporäre Lizenz von der Aspose-Website erhalten.
 
-3. **Welche Probleme treten häufig beim Festlegen von Diagrammtiteln auf?**
-   Stellen Sie sicher, dass Ihr Datenbereich richtig angegeben ist und das Diagrammobjekt ordnungsgemäß instanziiert ist.
+**Welche Probleme treten häufig beim Festlegen von Diagrammtiteln auf?**  
+Stellen Sie sicher, dass Ihr Datenbereich richtig angegeben ist und das Diagrammobjekt ordnungsgemäß instanziiert ist.
 
-4. **Wie passe ich Achsentitel in meinen Diagrammen an?**
-   Verwenden `getCategoryAxis()` Und `getValueAxis()` Methoden zum Zugreifen auf und Festlegen von Titeln für beide Achsen.
+**Wie passe ich Achsentitel in meinen Diagrammen an?**  
+Verwenden `getCategoryAxis()` Und `getValueAxis()` Methoden zum Zugreifen auf und Festlegen von Titeln für beide Achsen.
 
-5. **Ist es möglich, Serienfarben dynamisch basierend auf Bedingungen zu ändern?**
-   Ja, Sie können in Ihrem Java-Code bedingte Logik verwenden, um Serienfarben programmgesteuert festzulegen.
+**Ist es möglich, Serienfarben dynamisch basierend auf Bedingungen zu ändern?**  
+Ja, Sie können in Ihrem Java-Code bedingte Logik verwenden, um Serienfarben programmgesteuert festzulegen.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose.Cells Java-API](https://reference.aspose.com/cells/java/)

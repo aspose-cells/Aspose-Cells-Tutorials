@@ -149,16 +149,20 @@ Fedezze fel az Aspose.Cells további funkcióit, például a diagramkészítést
 
 ## GYIK szekció
 
-1. **Hogyan integrálhatom az Aspose.Cells-t egy Spring Boot alkalmazásba?**
-   - Adja hozzá a függőséget a `pom.xml` és konfigurálja azt a szolgáltatási rétegén belül.
-2. **Az Aspose.Cells hatékonyan tudja kezelni a nagy fájlokat?**
-   - Igen, megfelelő memóriakezeléssel és streaming API-kkal hatékonyan képes feldolgozni a nagy adathalmazokat.
-3. **Milyen gyakori problémák merülhetnek fel a pivot táblák módosításakor?**
-   - Függvények alkalmazása előtt győződjön meg arról, hogy az adatmezők léteznek; a hibák elkerülése érdekében ellenőrizze a helyes indexeket.
-4. **Van mód arra, hogy automatizáljam a napi Excel-jelentéskészítést?**
-   - Feladatok ütemezése cron feladatokkal vagy hasonló eszközökkel, az Aspose.Cells integrálásával ezekbe a szkriptekbe.
-5. **Hogyan kaphatok támogatást, ha problémákba ütközöm az Aspose.Cells használatával?**
-   - Látogassa meg a [Aspose fórum](https://forum.aspose.com/c/cells/9) közösségi segítségért és hivatalos támogatásért.
+**Hogyan integrálhatom az Aspose.Cells-t egy Spring Boot alkalmazásba?**  
+Adja hozzá a függőséget a `pom.xml` és konfigurálja azt a szolgáltatási rétegén belül.
+
+**Az Aspose.Cells hatékonyan tudja kezelni a nagy fájlokat?**  
+Igen, megfelelő memóriakezeléssel és streaming API-kkal hatékonyan képes feldolgozni a nagy adathalmazokat.
+
+**Milyen gyakori problémák merülhetnek fel a pivot táblák módosításakor?**  
+Függvények alkalmazása előtt győződjön meg arról, hogy az adatmezők léteznek; a hibák elkerülése érdekében ellenőrizze a helyes indexeket.
+
+**Van mód arra, hogy automatizáljam a napi Excel-jelentéskészítést?**  
+Feladatok ütemezése cron feladatokkal vagy hasonló eszközökkel, az Aspose.Cells integrálásával ezekbe a szkriptekbe.
+
+**Hogyan kaphatok támogatást, ha problémákba ütközöm az Aspose.Cells használatával?**  
+Látogassa meg a [Aspose fórum](https://forum.aspose.com/c/cells/9) közösségi segítségért és hivatalos támogatásért.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Cells Java referencia](https://reference.aspose.com/cells/java/)

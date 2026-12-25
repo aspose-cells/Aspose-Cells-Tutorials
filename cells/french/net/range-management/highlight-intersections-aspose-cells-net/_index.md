@@ -139,16 +139,20 @@ Vous maîtrisez désormais la détection et la mise en évidence des plages qui 
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Cells ?**
-   - Une bibliothèque permettant de gérer les fichiers Excel par programmation dans les environnements .NET.
-2. **Comment installer Aspose.Cells ?**
-   - Utilisez le gestionnaire de packages NuGet ou l’interface de ligne de commande .NET comme illustré.
-3. **Cette méthode peut-elle gérer de grandes feuilles Excel ?**
-   - Oui, avec une gestion de la mémoire appropriée et une gestion efficace de la portée.
-4. **Quelles sont les options de style disponibles ?**
-   - Personnalisez en utilisant diverses propriétés telles que `ForegroundColor`, `PatternType`, etc.
-5. **Aspose.Cells est-il gratuit à utiliser ?**
-   - Une version d'essai est disponible ; pour une utilisation prolongée, l'achat d'une licence est nécessaire.
+**Qu'est-ce qu'Aspose.Cells ?**  
+Une bibliothèque permettant de gérer les fichiers Excel par programmation dans les environnements .NET.
+
+**Comment installer Aspose.Cells ?**  
+Utilisez le gestionnaire de packages NuGet ou l’interface de ligne de commande .NET comme illustré.
+
+**Cette méthode peut-elle gérer de grandes feuilles Excel ?**  
+Oui, avec une gestion de la mémoire appropriée et une gestion efficace de la portée.
+
+**Quelles sont les options de style disponibles ?**  
+Personnalisez en utilisant diverses propriétés telles que `ForegroundColor`, `PatternType`, etc.
+
+**Aspose.Cells est-il gratuit à utiliser ?**  
+Une version d'essai est disponible ; pour une utilisation prolongée, l'achat d'une licence est nécessaire.
 
 ## Ressources
 - [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/)

@@ -206,20 +206,20 @@ W tym samouczku nauczyłeś się, jak implementować niestandardowe parsery za p
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Cells?**
-   - Solidna biblioteka .NET do obsługi arkuszy kalkulacyjnych, umożliwiająca programistom programowe odczytywanie i zapisywanie plików Excel.
+**Czym jest Aspose.Cells?**  
+Solidna biblioteka .NET do obsługi arkuszy kalkulacyjnych, umożliwiająca programistom programowe odczytywanie i zapisywanie plików Excel.
 
-2. **Czy mogę używać niestandardowych parserów z innymi formatami danych niż CSV?**
-   - Tak, Aspose.Cells obsługuje wiele formatów plików i można dla nich zaimplementować podobną logikę parsowania.
+**Czy mogę używać niestandardowych parserów z innymi formatami danych niż CSV?**  
+Tak, Aspose.Cells obsługuje wiele formatów plików i można dla nich zaimplementować podobną logikę parsowania.
 
-3. **Jakie są korzyści ze stosowania Aspose.Cells zamiast natywnych bibliotek .NET?**
-   - Oferuje szeroką gamę funkcji, w tym zaawansowane formatowanie, tworzenie wykresów i możliwości manipulowania danymi, które wykraczają poza to, co jest dostępne w standardowych bibliotekach .NET.
+**Jakie są korzyści ze stosowania Aspose.Cells zamiast natywnych bibliotek .NET?**  
+Oferuje szeroką gamę funkcji, w tym zaawansowane formatowanie, tworzenie wykresów i możliwości manipulowania danymi, które wykraczają poza to, co jest dostępne w standardowych bibliotekach .NET.
 
-4. **Jak radzić sobie z błędami podczas analizowania pliku CSV za pomocą niestandardowych parserów?**
-   - Wprowadź obsługę wyjątków w celu wychwytywania błędów analizy składniowej i rejestrowania ich w celu przeglądu lub powiadomienia użytkownika.
+**Jak radzić sobie z błędami podczas analizowania pliku CSV za pomocą niestandardowych parserów?**  
+Wprowadź obsługę wyjątków w celu wychwytywania błędów analizy składniowej i rejestrowania ich w celu przeglądu lub powiadomienia użytkownika.
 
-5. **Czy Aspose.Cells nadaje się do zastosowań korporacyjnych na dużą skalę?**
-   - Tak, jest on przeznaczony do wydajnego radzenia sobie ze złożonymi zadaniami przetwarzania danych, dzięki czemu idealnie nadaje się do projektów na poziomie korporacyjnym.
+**Czy Aspose.Cells nadaje się do zastosowań korporacyjnych na dużą skalę?**  
+Tak, jest on przeznaczony do wydajnego radzenia sobie ze złożonymi zadaniami przetwarzania danych, dzięki czemu idealnie nadaje się do projektów na poziomie korporacyjnym.
 
 ## Zasoby
 

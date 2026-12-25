@@ -158,16 +158,21 @@ Bây giờ bạn đã có kiến thức để thêm các mô-đun VBA vào các 
 **Các bước tiếp theo**: Thử nghiệm với các tập lệnh VBA phức tạp hơn hoặc khám phá các tính năng bổ sung của Aspose.Cells như thao tác biểu đồ hoặc công cụ phân tích dữ liệu.
 
 ## Phần Câu hỏi thường gặp
-1. **Phiên bản Java tối thiểu cần có cho Aspose.Cells là bao nhiêu?**
-   - Đảm bảo bạn đang sử dụng phiên bản JDK tương thích (Java 8 hoặc mới hơn) để tránh các vấn đề về tương thích.
-2. **Tôi có thể khắc phục sự cố như thế nào nếu mã VBA của tôi không chạy như mong đợi?**
-   - Kiểm tra lỗi cú pháp trong tập lệnh VBA của bạn và đảm bảo sổ làm việc được lưu với `.xlsm` sự mở rộng.
-3. **Aspose.Cells có thể xử lý các tệp Excel lớn một cách hiệu quả không?**
-   - Có, nó được thiết kế để quản lý hiệu quả các tập dữ liệu lớn, mặc dù hiệu suất có thể thay đổi tùy theo tài nguyên hệ thống.
-4. **Có giới hạn số lượng mô-đun VBA mà tôi có thể thêm không?**
-   - Aspose.Cells không áp đặt giới hạn cứng nào; tuy nhiên, hãy lưu ý những hạn chế thực tế dựa trên trường hợp sử dụng cụ thể và phiên bản Excel của bạn.
-5. **Tôi có thể tìm thêm ví dụ hoặc tài liệu về Aspose.Cells ở đâu?**
-   - Thăm nom [Tài liệu Aspose](https://reference.aspose.com/cells/java/) để khám phá hướng dẫn chi tiết và mẫu mã.
+
+**Phiên bản Java tối thiểu cần có cho Aspose.Cells là bao nhiêu?**  
+Đảm bảo bạn đang sử dụng phiên bản JDK tương thích (Java 8 hoặc mới hơn) để tránh các vấn đề về tương thích.
+
+**Tôi có thể khắc phục sự cố như thế nào nếu mã VBA của tôi không chạy như mong đợi?**  
+Kiểm tra lỗi cú pháp trong tập lệnh VBA của bạn và đảm bảo sổ làm việc được lưu với `.xlsm` sự mở rộng.
+
+**Aspose.Cells có thể xử lý các tệp Excel lớn một cách hiệu quả không?**  
+Có, nó được thiết kế để quản lý hiệu quả các tập dữ liệu lớn, mặc dù hiệu suất có thể thay đổi tùy theo tài nguyên hệ thống.
+
+**Có giới hạn số lượng mô-đun VBA mà tôi có thể thêm không?**  
+Aspose.Cells không áp đặt giới hạn cứng nào; tuy nhiên, hãy lưu ý những hạn chế thực tế dựa trên trường hợp sử dụng cụ thể và phiên bản Excel của bạn.
+
+**Tôi có thể tìm thêm ví dụ hoặc tài liệu về Aspose.Cells ở đâu?**  
+Thăm nom [Tài liệu Aspose](https://reference.aspose.com/cells/java/) để khám phá hướng dẫn chi tiết và mẫu mã.
 
 ## Tài nguyên
 - **Tài liệu**: Khám phá hướng dẫn toàn diện tại [Tài liệu tham khảo Java Aspose.Cells](https://reference.aspose.com/cells/java/).

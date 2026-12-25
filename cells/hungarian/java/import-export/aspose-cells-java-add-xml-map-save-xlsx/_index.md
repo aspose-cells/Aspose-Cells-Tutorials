@@ -115,16 +115,21 @@ Most már elsajátítottad az Aspose.Cells Java legfontosabb funkcióit, a munka
 - Csatlakozz a [Aspose Közösségi Fórum](https://forum.aspose.com/c/cells/9) hogy megosszák egymással a meglátásaikat és tanuljanak a társaiktól.
 
 ## GYIK szekció
-1. **Mi az XML map az Excelben?**
-   - Az XML-térkép külső adatforrásokat köt össze a táblázat celláival, lehetővé téve a dinamikus adatbetöltést és -kezelést.
-2. **Hogyan kezelhetek nagy adathalmazokat hatékonyan az Aspose.Cells segítségével?**
-   - Használjon memóriahatékony technikákat, például streamelést vagy részletekben történő adatfeldolgozást.
-3. **Használhatom az Aspose.Cells-t kereskedelmi projektekhez?**
-   - Igen, vásároljon teljes licencet a kereskedelmi környezetben való korlátozás nélküli használathoz.
-4. **Milyen előnyei vannak a munkafüzetek XLSX formátumban történő mentésének?**
-   - Az XLSX fájlok olyan fejlett funkciókat támogatnak, mint a makrók és a gazdag formázás, így alkalmasak átfogó adatelemzésre.
-5. **Kompatibilis az Aspose.Cells Java más programozási nyelvekkel?**
-   - Bár ez az oktatóanyag a Java nyelvre összpontosít, az Aspose .NET, C++ és más nyelvekhez is kínál könyvtárakat, biztosítva a platformfüggetlen kompatibilitást.
+
+**Mi az XML map az Excelben?**  
+Az XML-térkép külső adatforrásokat köt össze a táblázat celláival, lehetővé téve a dinamikus adatbetöltést és -kezelést.
+
+**Hogyan kezelhetek nagy adathalmazokat hatékonyan az Aspose.Cells segítségével?**  
+Használjon memóriahatékony technikákat, például streamelést vagy részletekben történő adatfeldolgozást.
+
+**Használhatom az Aspose.Cells-t kereskedelmi projektekhez?**  
+Igen, vásároljon teljes licencet a kereskedelmi környezetben való korlátozás nélküli használathoz.
+
+**Milyen előnyei vannak a munkafüzetek XLSX formátumban történő mentésének?**  
+Az XLSX fájlok olyan fejlett funkciókat támogatnak, mint a makrók és a gazdag formázás, így alkalmasak átfogó adatelemzésre.
+
+**Kompatibilis az Aspose.Cells Java más programozási nyelvekkel?**  
+Bár ez az oktatóanyag a Java nyelvre összpontosít, az Aspose .NET, C++ és más nyelvekhez is kínál könyvtárakat, biztosítva a platformfüggetlen kompatibilitást.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

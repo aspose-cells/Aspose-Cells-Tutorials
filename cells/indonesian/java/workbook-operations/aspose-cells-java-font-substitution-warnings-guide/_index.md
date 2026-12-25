@@ -144,20 +144,20 @@ Langkah selanjutnya dapat mencakup penjelajahan jenis peringatan lain atau mengi
 
 ## GYIK szekció
 
-1. **Apa itu peringatan penggantian font?**
-   - Aplikasi ini memberi peringatan kepada Anda ketika font yang ditentukan tidak tersedia selama konversi, dan penggantinya digunakan sebagai gantinya.
+**Apa itu peringatan penggantian font?**  
+Aplikasi ini memberi peringatan kepada Anda ketika font yang ditentukan tidak tersedia selama konversi, dan penggantinya digunakan sebagai gantinya.
 
-2. **Bagaimana cara mengajukan lisensi sementara untuk Aspose.Cells?**
-   - Dapatkan lisensi sementara Anda dari [Aspose ideiglenes engedély](https://purchase.aspose.com/temporary-license/) dan memasukkannya ke dalam pengaturan proyek Anda.
+**Bagaimana cara mengajukan lisensi sementara untuk Aspose.Cells?**  
+Dapatkan lisensi sementara Anda dari [Aspose ideiglenes engedély](https://purchase.aspose.com/temporary-license/) dan memasukkannya ke dalam pengaturan proyek Anda.
 
-3. **Bisakah saya menggunakan fitur ini dengan format file lain selain PDF?**
-   - Ya, panggilan balik serupa dapat digunakan untuk format keluaran berbeda yang didukung oleh Aspose.Cells.
+**Bisakah saya menggunakan fitur ini dengan format file lain selain PDF?**  
+Ya, panggilan balik serupa dapat digunakan untuk format keluaran berbeda yang didukung oleh Aspose.Cells.
 
-4. **Apa yang harus saya lakukan jika tidak ada peringatan yang ditampilkan selama konversi?**
-   - Pastikan bahwa `WarningCallback` telah diatur dengan benar pada pilihan penyimpanan Anda dan verifikasi bahwa memang ada penggantian font yang terjadi.
+**Apa yang harus saya lakukan jika tidak ada peringatan yang ditampilkan selama konversi?**  
+Pastikan bahwa `WarningCallback` telah diatur dengan benar pada pilihan penyimpanan Anda dan verifikasi bahwa memang ada penggantian font yang terjadi.
 
-5. **Di mana saya dapat menemukan lebih banyak contoh penggunaan Aspose.Cells untuk Java?**
-   - Memeriksa [Aspose dokumentáció](https://reference.aspose.com/cells/java/) átfogó útmutatókért és kódmintákért.
+**Di mana saya dapat menemukan lebih banyak contoh penggunaan Aspose.Cells untuk Java?**  
+Memeriksa [Aspose dokumentáció](https://reference.aspose.com/cells/java/) átfogó útmutatókért és kódmintákért.
 
 ## Erőforrás
 

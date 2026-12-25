@@ -112,20 +112,21 @@ Büyük dosyalarla veya çok sayıda OLE nesnesiyle çalışırken:
 Artık Aspose.Cells for .NET kullanarak OLE nesnelerinin etiketlerine nasıl erişeceğinizi ve bunları nasıl değiştireceğinizi öğrendiniz. Bu yetenek, uygulamalarınız içinde Excel dosya yönetimini otomatikleştirme ve kolaylaştırma yeteneğinizi önemli ölçüde artırabilir. Daha fazla araştırma için, grafik düzenleme veya veri içe/dışa aktarma işlevleri gibi Aspose.Cells tarafından sunulan diğer özellikleri incelemeyi düşünün.
 
 ## SSS Bölümü
-1. **Excel'de OLE nesnesi nedir?**
-   OLE (Nesne Bağlama ve Gömme) nesnesi, farklı uygulamalardaki dosyaların Excel sayfalarına gömülmesine olanak tanır.
 
-2. **Aspose.Cells ile birden fazla OLE nesnesini aynı anda değiştirebilir miyim?**
-   Evet, yineleme yapabilirsiniz `OleObjects` Her nesneye ayrı ayrı erişmek ve onları değiştirmek için koleksiyon.
+**Excel'de OLE nesnesi nedir?**  
+OLE (Nesne Bağlama ve Gömme) nesnesi, farklı uygulamalardaki dosyaların Excel sayfalarına gömülmesine olanak tanır.
 
-3. **Aspose.Cells kullanarak bir Excel dosyasında işleyebileceğim OLE nesnelerinin sayısında bir sınır var mı?**
-   Aspose.Cells büyük dosyaları etkili bir şekilde işlerken, performans sistem kaynaklarına bağlı olarak değişebilir.
+**Aspose.Cells ile birden fazla OLE nesnesini aynı anda değiştirebilir miyim?**  
+Evet, yineleme yapabilirsiniz `OleObjects` Her nesneye ayrı ayrı erişmek ve onları değiştirmek için koleksiyon.
 
-4. **OLE nesnelerine erişirken oluşan hataları nasıl ele alabilirim?**
-   Dosya düzenleme sırasında oluşabilecek istisnaları zarif bir şekilde yönetmek için try-catch bloklarını uygulayın.
+**Aspose.Cells kullanarak bir Excel dosyasında işleyebileceğim OLE nesnelerinin sayısında bir sınır var mı?**  
+Aspose.Cells büyük dosyaları etkili bir şekilde işlerken, performans sistem kaynaklarına bağlı olarak değişebilir.
 
-5. **Aspose.Cells for .NET'i .NET dışı bir ortamda kullanabilir miyim?**
-   Aspose, öncelikli olarak .NET için tasarlanmış olsa da, kütüphanelerinin Java ve C++ gibi diğer ortamlar için de sürümlerini sunuyor.
+**OLE nesnelerine erişirken oluşan hataları nasıl ele alabilirim?**  
+Dosya düzenleme sırasında oluşabilecek istisnaları zarif bir şekilde yönetmek için try-catch bloklarını uygulayın.
+
+**Aspose.Cells for .NET'i .NET dışı bir ortamda kullanabilir miyim?**  
+Aspose, öncelikli olarak .NET için tasarlanmış olsa da, kütüphanelerinin Java ve C++ gibi diğer ortamlar için de sürümlerini sunuyor.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/)

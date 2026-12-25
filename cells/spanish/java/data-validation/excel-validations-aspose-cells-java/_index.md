@@ -122,16 +122,22 @@ Aprendió a cargar libros de Excel, acceder a hojas de cálculo, administrar reg
 - Experimente con diferentes reglas de validación para comprender su impacto en la integridad de los datos.
 **Llamada a la acción:** ¡Pruebe implementar estas soluciones en sus proyectos para agilizar sus tareas de Excel!
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.Cells para Java?**
-   - Es una biblioteca que permite a las aplicaciones Java leer, escribir y manipular archivos de Excel mediante programación.
-2. **¿Puedo utilizar Aspose.Cells con libros de trabajo grandes?**
-   - Sí, pero considere optimizaciones de rendimiento como cargar solo las hojas necesarias y una gestión eficiente de la memoria.
-3. **¿Cómo aplico múltiples validaciones a una sola área de celda?**
-   - Acceda a diferentes objetos de validación dentro de la hoja de trabajo `Validations` colección y configúrelos según sea necesario.
-4. **¿Qué tipos de archivos Excel son compatibles con Aspose.Cells para Java?**
-   - Admite varios formatos, incluidos XLSX, XLSM, CSV y más.
-5. **¿Hay alguna manera de automatizar las actualizaciones de validación en varios libros de trabajo?**
-   - Sí, escriba estas operaciones en la lógica de su aplicación para aplicarlas en masa.
+
+**¿Qué es Aspose.Cells para Java?**  
+Es una biblioteca que permite a las aplicaciones Java leer, escribir y manipular archivos de Excel mediante programación.
+
+**¿Puedo utilizar Aspose.Cells con libros de trabajo grandes?**  
+Sí, pero considere optimizaciones de rendimiento como cargar solo las hojas necesarias y una gestión eficiente de la memoria.
+
+**¿Cómo aplico múltiples validaciones a una sola área de celda?**  
+Acceda a diferentes objetos de validación dentro de la hoja de trabajo `Validations` colección y configúrelos según sea necesario.
+
+**¿Qué tipos de archivos Excel son compatibles con Aspose.Cells para Java?**  
+Admite varios formatos, incluidos XLSX, XLSM, CSV y más.
+
+**¿Hay alguna manera de automatizar las actualizaciones de validación en varios libros de trabajo?**  
+Sí, escriba estas operaciones en la lógica de su aplicación para aplicarlas en masa.
+
 ## Recursos
 - **Documentación:** [Documentación de Aspose.Cells para Java](https://reference.aspose.com/cells/java/)
 - **Descargar biblioteca:** [Descargas de Aspose.Cells](https://releases.aspose.com/cells/java/)

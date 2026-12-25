@@ -123,16 +123,20 @@ Tùy chỉnh dấu phân cách thập phân và nhóm bằng Aspose.Cells cho .N
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi có thể thay đổi dấu phân cách sau khi tạo bảng tính không?**
-   - Có, bạn có thể thay đổi cài đặt bất kỳ lúc nào trước khi lưu tệp.
-2. **Những định dạng nào được hỗ trợ cho dấu phân cách thập phân và nhóm?**
-   - Hầu hết các ký tự thông dụng như dấu chấm, dấu phẩy và khoảng trắng đều được hỗ trợ, tùy thuộc vào yêu cầu của khu vực.
-3. **Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả?**
-   - Sử dụng các tính năng tối ưu hóa bộ nhớ của Aspose.Cells và xử lý dữ liệu thành từng phần nếu cần.
-4. **Có hạn chế nào khi sử dụng giấy phép tạm thời để phát triển không?**
-   - Giấy phép tạm thời cho phép truy cập đầy đủ tính năng nhưng sẽ hết hạn sau 30 ngày; cần phải gia hạn hoặc mua để tiếp tục sử dụng.
-5. **Tôi có thể tích hợp giải pháp này với các ứng dụng .NET khác không?**
-   - Hoàn toàn đúng, Aspose.Cells tích hợp liền mạch với bất kỳ ứng dụng nào dựa trên .NET.
+**Tôi có thể thay đổi dấu phân cách sau khi tạo bảng tính không?**  
+Có, bạn có thể thay đổi cài đặt bất kỳ lúc nào trước khi lưu tệp.
+
+**Những định dạng nào được hỗ trợ cho dấu phân cách thập phân và nhóm?**  
+Hầu hết các ký tự thông dụng như dấu chấm, dấu phẩy và khoảng trắng đều được hỗ trợ, tùy thuộc vào yêu cầu của khu vực.
+
+**Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả?**  
+Sử dụng các tính năng tối ưu hóa bộ nhớ của Aspose.Cells và xử lý dữ liệu thành từng phần nếu cần.
+
+**Có hạn chế nào khi sử dụng giấy phép tạm thời để phát triển không?**  
+Giấy phép tạm thời cho phép truy cập đầy đủ tính năng nhưng sẽ hết hạn sau 30 ngày; cần phải gia hạn hoặc mua để tiếp tục sử dụng.
+
+**Tôi có thể tích hợp giải pháp này với các ứng dụng .NET khác không?**  
+Hoàn toàn đúng, Aspose.Cells tích hợp liền mạch với bất kỳ ứng dụng nào dựa trên .NET.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/)

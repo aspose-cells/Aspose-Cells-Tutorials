@@ -113,16 +113,20 @@ Bereit, tiefer einzutauchen? Implementieren Sie diese Lösung in Ihrem nächsten
 
 ## FAQ-Bereich
 
-1. **Wie gehe ich effizient mit großen Excel-Dateien um?**
-   - Verwenden Sie Streams, um die Speichernutzung bei der Verarbeitung großer Dateien effektiv zu verwalten.
-2. **Kann ich Aspose.Cells für kommerzielle Projekte verwenden?**
-   - Ja, aber für den vollen Funktionsumfang in kommerziellen Anwendungen benötigen Sie eine kostenpflichtige Lizenz.
-3. **Welche Vorteile bietet die Verwendung von Streams mit Aspose.Cells?**
-   - Streams ermöglichen eine effiziente Dateiverwaltung, ohne den gesamten Inhalt auf einmal in den Speicher zu laden.
-4. **Benötige ich spezielle Konfigurationen, um Aspose.Cells in .NET Core zu verwenden?**
-   - Stellen Sie die Kompatibilität sicher, aber im Allgemeinen funktioniert Aspose.Cells nahtlos in .NET Framework- und .NET Core-Umgebungen.
-5. **Wo finde ich weitere Beispiele zur Verwendung von Aspose.Cells?**
-   - Besuchen Sie die [Aspose-Dokumentation](https://reference.aspose.com/cells/net/) für umfassende Anleitungen und Codebeispiele.
+**Wie gehe ich effizient mit großen Excel-Dateien um?**  
+Verwenden Sie Streams, um die Speichernutzung bei der Verarbeitung großer Dateien effektiv zu verwalten.
+
+**Kann ich Aspose.Cells für kommerzielle Projekte verwenden?**  
+Ja, aber für den vollen Funktionsumfang in kommerziellen Anwendungen benötigen Sie eine kostenpflichtige Lizenz.
+
+**Welche Vorteile bietet die Verwendung von Streams mit Aspose.Cells?**  
+Streams ermöglichen eine effiziente Dateiverwaltung, ohne den gesamten Inhalt auf einmal in den Speicher zu laden.
+
+**Benötige ich spezielle Konfigurationen, um Aspose.Cells in .NET Core zu verwenden?**  
+Stellen Sie die Kompatibilität sicher, aber im Allgemeinen funktioniert Aspose.Cells nahtlos in .NET Framework- und .NET Core-Umgebungen.
+
+**Wo finde ich weitere Beispiele zur Verwendung von Aspose.Cells?**  
+Besuchen Sie die [Aspose-Dokumentation](https://reference.aspose.com/cells/net/) für umfassende Anleitungen und Codebeispiele.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/cells/net/)

@@ -172,16 +172,20 @@ Pronto para mais? Explore recursos avançados, como gráficos e validação de d
 
 ## Seção de perguntas frequentes
 
-1. **Como lidar com grandes conjuntos de dados com o Aspose.Cells?**
-   - Use fluxos e processamento em lote para gerenciar a memória com eficiência.
-2. **Posso usar o Aspose.Cells com outras estruturas Java?**
-   - Sim, ele se integra perfeitamente com Spring Boot, Hibernate, etc.
-3. **O que são SmartMarkers?**
-   - Eles permitem a vinculação dinâmica de dados em modelos do Excel usando marcadores especiais.
-4. **Como posso solucionar erros durante o processamento?**
-   - Verifique se há sintaxe de marcador ausente ou incorreta e certifique-se de que todas as dependências estejam configuradas corretamente.
-5. **O Aspose.Cells é adequado para aplicações de alto desempenho?**
-   - Sim, com técnicas de otimização adequadas como as mencionadas acima.
+**Como lidar com grandes conjuntos de dados com o Aspose.Cells?**  
+Use fluxos e processamento em lote para gerenciar a memória com eficiência.
+
+**Posso usar o Aspose.Cells com outras estruturas Java?**  
+Sim, ele se integra perfeitamente com Spring Boot, Hibernate, etc.
+
+**O que são SmartMarkers?**  
+Eles permitem a vinculação dinâmica de dados em modelos do Excel usando marcadores especiais.
+
+**Como posso solucionar erros durante o processamento?**  
+Verifique se há sintaxe de marcador ausente ou incorreta e certifique-se de que todas as dependências estejam configuradas corretamente.
+
+**O Aspose.Cells é adequado para aplicações de alto desempenho?**  
+Sim, com técnicas de otimização adequadas como as mencionadas acima.
 
 ## Recursos
 

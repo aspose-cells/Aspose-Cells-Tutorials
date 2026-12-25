@@ -153,16 +153,21 @@ Ce tutoriel vous a montré comment supprimer efficacement plusieurs lignes d'une
 - Intégrez ces opérations dans des applications plus grandes pour gérer des ensembles de données complexes.
 
 ## Section FAQ
-1. **Comment configurer Aspose.Cells pour un projet non-Maven/Gradle ?**
-   - Téléchargez le fichier JAR depuis [Page de téléchargement d'Aspose](https://releases.aspose.com/cells/java/) et incluez-le dans votre classpath.
-2. **Puis-je supprimer des lignes en fonction de conditions spécifiques avec Aspose.Cells ?**
-   - Oui, parcourez les cellules pour vérifier les conditions avant de supprimer des lignes par programmation.
-3. **Existe-t-il une limite au nombre de lignes que je peux supprimer à la fois ?**
-   - Les limites pratiques dépendent des ressources de votre machine ; Aspose.Cells gère efficacement les grands ensembles de données avec une gestion appropriée de la mémoire.
-4. **Comment gérer des fichiers Excel avec plusieurs feuilles à l'aide d'Aspose.Cells ?**
-   - Accédez à chaque feuille par index ou par nom et effectuez les opérations nécessaires, de manière similaire aux méthodes démontrées ci-dessus.
-5. **Quels sont les problèmes courants lors de la suppression de lignes dans des fichiers Excel par programmation ?**
-   - Les problèmes incluent des indices de ligne incorrects, des autorisations d’accès aux fichiers et des contraintes de mémoire lors d’opérations à grande échelle.
+
+**Comment configurer Aspose.Cells pour un projet non-Maven/Gradle ?**  
+Téléchargez le fichier JAR depuis [Page de téléchargement d'Aspose](https://releases.aspose.com/cells/java/) et incluez-le dans votre classpath.
+
+**Puis-je supprimer des lignes en fonction de conditions spécifiques avec Aspose.Cells ?**  
+Oui, parcourez les cellules pour vérifier les conditions avant de supprimer des lignes par programmation.
+
+**Existe-t-il une limite au nombre de lignes que je peux supprimer à la fois ?**  
+Les limites pratiques dépendent des ressources de votre machine ; Aspose.Cells gère efficacement les grands ensembles de données avec une gestion appropriée de la mémoire.
+
+**Comment gérer des fichiers Excel avec plusieurs feuilles à l'aide d'Aspose.Cells ?**  
+Accédez à chaque feuille par index ou par nom et effectuez les opérations nécessaires, de manière similaire aux méthodes démontrées ci-dessus.
+
+**Quels sont les problèmes courants lors de la suppression de lignes dans des fichiers Excel par programmation ?**  
+Les problèmes incluent des indices de ligne incorrects, des autorisations d’accès aux fichiers et des contraintes de mémoire lors d’opérations à grande échelle.
 
 ## Ressources
 - [Documentation d'Aspose.Cells pour Java](https://reference.aspose.com/cells/java/)

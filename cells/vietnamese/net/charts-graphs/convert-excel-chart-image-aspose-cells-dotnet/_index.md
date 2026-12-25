@@ -123,20 +123,20 @@ Bạn đã sẵn sàng bắt đầu chuyển đổi biểu đồ chưa? Hãy th�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi có thể chuyển đổi biểu đồ sang định dạng tệp nào khi sử dụng Aspose.Cells cho .NET?**
-   - Bạn có thể chuyển đổi biểu đồ sang nhiều định dạng hình ảnh khác nhau, bao gồm JPEG, PNG, BMP, v.v.
+**Tôi có thể chuyển đổi biểu đồ sang định dạng tệp nào khi sử dụng Aspose.Cells cho .NET?**  
+Bạn có thể chuyển đổi biểu đồ sang nhiều định dạng hình ảnh khác nhau, bao gồm JPEG, PNG, BMP, v.v.
 
-2. **Tôi có thể sử dụng Aspose.Cells cho các dự án thương mại không?**
-   - Có, nhưng bạn sẽ cần giấy phép hợp lệ. Hãy cân nhắc mua nếu dự án của bạn là dài hạn.
+**Tôi có thể sử dụng Aspose.Cells cho các dự án thương mại không?**  
+Có, nhưng bạn sẽ cần giấy phép hợp lệ. Hãy cân nhắc mua nếu dự án của bạn là dài hạn.
 
-3. **Tôi phải xử lý lỗi như thế nào trong quá trình chuyển đổi?**
-   - Sử dụng khối try-catch trong C# để nắm bắt và quản lý các ngoại lệ một cách hiệu quả.
+**Tôi phải xử lý lỗi như thế nào trong quá trình chuyển đổi?**  
+Sử dụng khối try-catch trong C# để nắm bắt và quản lý các ngoại lệ một cách hiệu quả.
 
-4. **Có thể chuyển đổi biểu đồ từ các tệp Excel lớn một cách hiệu quả không?**
-   - Có, bằng cách chỉ tải những bảng tính cần thiết và tối ưu hóa việc sử dụng tài nguyên.
+**Có thể chuyển đổi biểu đồ từ các tệp Excel lớn một cách hiệu quả không?**  
+Có, bằng cách chỉ tải những bảng tính cần thiết và tối ưu hóa việc sử dụng tài nguyên.
 
-5. **Aspose.Cells cho .NET có thể tích hợp với các hệ thống khác không?**
-   - Hoàn toàn đúng! Nó hỗ trợ nhiều tích hợp khác nhau, nâng cao tiện ích trong các dự án phức tạp.
+**Aspose.Cells cho .NET có thể tích hợp với các hệ thống khác không?**  
+Hoàn toàn đúng! Nó hỗ trợ nhiều tích hợp khác nhau, nâng cao tiện ích trong các dự án phức tạp.
 
 ## Tài nguyên
 

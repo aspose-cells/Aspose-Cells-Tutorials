@@ -215,9 +215,11 @@ Neste guia, você aprendeu a criar e configurar pastas de trabalho do Excel, adi
 
 ## Seção de perguntas frequentes
 
-1. **Como configuro o Aspose.Cells no meu projeto?**
-   - Use dependências do Maven ou Gradle conforme descrito neste guia.
-2. **Posso estilizar linhas ou colunas inteiras com Aspose.Cells?**
-   - Sim, você pode aplicar estilos a intervalos usando o `StyleFlag` aula.
-3. **Quais formatos de arquivo o Aspose.Cells suporta para Java?**
-   - Ele suporta vários formatos do Excel, incluindo XLSX e CSV.
+**Como configuro o Aspose.Cells no meu projeto?**  
+Use dependências do Maven ou Gradle conforme descrito neste guia.
+
+**Posso estilizar linhas ou colunas inteiras com Aspose.Cells?**  
+Sim, você pode aplicar estilos a intervalos usando o `StyleFlag` aula.
+
+**Quais formatos de arquivo o Aspose.Cells suporta para Java?**  
+Ele suporta vários formatos do Excel, incluindo XLSX e CSV.

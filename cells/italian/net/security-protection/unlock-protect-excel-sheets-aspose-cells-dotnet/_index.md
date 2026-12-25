@@ -176,16 +176,21 @@ Seguendo questa guida, hai imparato come sbloccare in modo efficiente tutte le c
 Come passaggi successivi, esplora le funzionalità più avanzate di Aspose.Cells o integra queste tecniche in applicazioni più grandi per migliorare la tua produttività.
 
 ## Sezione FAQ
-1. **Come posso iniziare a usare Aspose.Cells?**
-   - Scarica la libreria tramite NuGet e configura un progetto di base come descritto in questa guida.
-2. **Posso sbloccare le colonne senza modificare altre impostazioni?**
-   - Sì, regolando solo il `IsLocked` proprietà all'interno dello stile di ogni colonna.
-3. **Cosa succede se la mia cartella di lavoro non viene salvata correttamente dopo aver applicato gli stili?**
-   - Assicurati di chiamare il `Save` metodo con parametri e formato corretti.
-4. **Esistono delle limitazioni al blocco delle colonne in Aspose.Cells?**
-   - Il blocco riguarda solo le interazioni dell'utente; non crittografa né protegge in modo intrinseco i dati.
-5. **Come posso proteggere ulteriormente i miei fogli di lavoro?**
-   - Combina la protezione a livello di colonna con la protezione tramite password a livello di foglio utilizzando `Protect` metodo.
+
+**Come posso iniziare a usare Aspose.Cells?**  
+Scarica la libreria tramite NuGet e configura un progetto di base come descritto in questa guida.
+
+**Posso sbloccare le colonne senza modificare altre impostazioni?**  
+Sì, regolando solo il `IsLocked` proprietà all'interno dello stile di ogni colonna.
+
+**Cosa succede se la mia cartella di lavoro non viene salvata correttamente dopo aver applicato gli stili?**  
+Assicurati di chiamare il `Save` metodo con parametri e formato corretti.
+
+**Esistono delle limitazioni al blocco delle colonne in Aspose.Cells?**  
+Il blocco riguarda solo le interazioni dell'utente; non crittografa né protegge in modo intrinseco i dati.
+
+**Come posso proteggere ulteriormente i miei fogli di lavoro?**  
+Combina la protezione a livello di colonna con la protezione tramite password a livello di foglio utilizzando `Protect` metodo.
 
 ## Risorse
 - [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/net/)

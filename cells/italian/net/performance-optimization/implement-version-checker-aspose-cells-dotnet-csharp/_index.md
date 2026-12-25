@@ -120,16 +120,20 @@ Questo tutorial ha illustrato la configurazione e l'utilizzo di un controllo di 
 
 ## Sezione FAQ
 
-1. **Che cos'è Aspose.Cells per .NET?**
-   - Una potente libreria per l'elaborazione di file Excel all'interno di applicazioni .NET.
-2. **Come faccio a installare Aspose.Cells tramite NuGet?**
-   - Utilizzo `dotnet add package Aspose.Cells` O `Install-Package Aspose.Cells` nella console di Gestione pacchetti.
-3. **Perché controllare il numero di versione di una libreria?**
-   - Per garantire la compatibilità e identificare potenziali problemi derivanti da incongruenze tra diverse versioni del software.
-4. **Posso usare Aspose.Cells gratuitamente?**
-   - Sì, è disponibile una prova gratuita per testarne le funzionalità prima di acquistare una licenza.
-5. **Quali sono alcuni problemi comuni nell'utilizzo di Aspose.Cells nei progetti .NET?**
-   - Tra i problemi più comuni rientrano dipendenze mancanti o riferimenti di versione errati, che possono essere risolti garantendo un'installazione e una gestione corrette del pacchetto.
+**Che cos'è Aspose.Cells per .NET?**  
+Una potente libreria per l'elaborazione di file Excel all'interno di applicazioni .NET.
+
+**Come faccio a installare Aspose.Cells tramite NuGet?**  
+Utilizzo `dotnet add package Aspose.Cells` O `Install-Package Aspose.Cells` nella console di Gestione pacchetti.
+
+**Perché controllare il numero di versione di una libreria?**  
+Per garantire la compatibilità e identificare potenziali problemi derivanti da incongruenze tra diverse versioni del software.
+
+**Posso usare Aspose.Cells gratuitamente?**  
+Sì, è disponibile una prova gratuita per testarne le funzionalità prima di acquistare una licenza.
+
+**Quali sono alcuni problemi comuni nell'utilizzo di Aspose.Cells nei progetti .NET?**  
+Tra i problemi più comuni rientrano dipendenze mancanti o riferimenti di versione errati, che possono essere risolti garantendo un'installazione e una gestione corrette del pacchetto.
 
 ## Risorse
 - [Documentazione](https://reference.aspose.com/cells/net/)

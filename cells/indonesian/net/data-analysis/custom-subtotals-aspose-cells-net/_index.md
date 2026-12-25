@@ -139,16 +139,21 @@ Tutorial ini membahas cara menerapkan subtotal kustom dengan Aspose.Cells untuk 
 **Következő lépések:** Bereksperimen lebih lanjut dengan menambahkan fungsi konsolidasi lain atau mengintegrasikan fungsi ini ke dalam aplikasi yang lebih besar.
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells .NET-hez?**
-   - Ini adalah pustaka yang memungkinkan pengembang untuk bekerja dengan berkas Excel secara terprogram tanpa perlu menginstal Microsoft Office.
-2. **Bagaimana cara menangani kesalahan saat menghitung rumus?**
-   - Pastikan semua rentang sel ditentukan dengan benar dan periksa referensi melingkar di buku kerja Anda.
-3. **Dapatkah saya menerapkan label subtotal khusus untuk fungsi yang berbeda-beda?**
-   - Ya, perpanjang `GetTotalName` metode untuk menangani berbagai jenis fungsi konsolidasi di luar sekadar rata-rata.
-4. **Ingyenesen használható az Aspose.Cells?**
-   - Versi uji coba tersedia dengan akses fitur lengkap selama 30 hari. Untuk penggunaan berkelanjutan, diperlukan pembelian lisensi.
-5. **Bisakah saya memproses beberapa buku kerja sekaligus menggunakan pustaka ini?**
-   - Ya, dengan mengulangi setiap buku kerja dalam satu lingkaran dan menerapkan operasi serupa seperti yang ditunjukkan di atas.
+
+**Mi az Aspose.Cells .NET-hez?**  
+Ini adalah pustaka yang memungkinkan pengembang untuk bekerja dengan berkas Excel secara terprogram tanpa perlu menginstal Microsoft Office.
+
+**Bagaimana cara menangani kesalahan saat menghitung rumus?**  
+Pastikan semua rentang sel ditentukan dengan benar dan periksa referensi melingkar di buku kerja Anda.
+
+**Dapatkah saya menerapkan label subtotal khusus untuk fungsi yang berbeda-beda?**  
+Ya, perpanjang `GetTotalName` metode untuk menangani berbagai jenis fungsi konsolidasi di luar sekadar rata-rata.
+
+**Ingyenesen használható az Aspose.Cells?**  
+Versi uji coba tersedia dengan akses fitur lengkap selama 30 hari. Untuk penggunaan berkelanjutan, diperlukan pembelian lisensi.
+
+**Bisakah saya memproses beberapa buku kerja sekaligus menggunakan pustaka ini?**  
+Ya, dengan mengulangi setiap buku kerja dalam satu lingkaran dan menerapkan operasi serupa seperti yang ditunjukkan di atas.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

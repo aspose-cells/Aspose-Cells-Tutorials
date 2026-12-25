@@ -227,5 +227,5 @@ Utforska ytterligare funktioner i Aspose.Cells genom att kolla in [dokumentation
 
 ## FAQ-sektion
 
-1. **Hur hanterar jag stora Excel-filer?**
-   - Använd batchbehandling och asynkrona metoder för att hantera stora datamängder effektivt.
+**Hur hanterar jag stora Excel-filer?**  
+Använd batchbehandling och asynkrona metoder för att hantera stora datamängder effektivt.

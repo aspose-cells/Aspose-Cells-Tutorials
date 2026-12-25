@@ -162,20 +162,20 @@ Considere explorar otras funciones de Aspose.Cells para mejorar aún más sus ca
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es un rango no secuenciado?**
-   - Un rango no secuenciado se refiere a múltiples grupos de celdas separados dentro de una hoja de Excel que están agrupados lógicamente pero no son adyacentes.
-   
-2. **¿Cómo manejo los errores con Aspose.Cells?**
-   - Verifique si hay excepciones durante la ejecución y asegúrese de que sus referencias sean correctas.
+**¿Qué es un rango no secuenciado?**  
+Un rango no secuenciado se refiere a múltiples grupos de celdas separados dentro de una hoja de Excel que están agrupados lógicamente pero no son adyacentes.
 
-3. **¿Puedo utilizar rangos no secuenciados en fórmulas?**
-   - Sí, se pueden utilizar dentro de las fórmulas de Excel para realizar cálculos dinámicos.
+**¿Cómo manejo los errores con Aspose.Cells?**  
+Verifique si hay excepciones durante la ejecución y asegúrese de que sus referencias sean correctas.
 
-4. **¿Cuáles son las limitaciones de la prueba gratuita?**
-   - La prueba gratuita puede imponer restricciones en las funciones o en el tamaño de los archivos de salida.
+**¿Puedo utilizar rangos no secuenciados en fórmulas?**  
+Sí, se pueden utilizar dentro de las fórmulas de Excel para realizar cálculos dinámicos.
 
-5. **¿Cómo puedo extender el período de licencia temporal?**
-   - Visite la página de licencias de Aspose para solicitar un período de evaluación extendido si es necesario.
+**¿Cuáles son las limitaciones de la prueba gratuita?**  
+La prueba gratuita puede imponer restricciones en las funciones o en el tamaño de los archivos de salida.
+
+**¿Cómo puedo extender el período de licencia temporal?**  
+Visite la página de licencias de Aspose para solicitar un período de evaluación extendido si es necesario.
 
 ## Recursos
 

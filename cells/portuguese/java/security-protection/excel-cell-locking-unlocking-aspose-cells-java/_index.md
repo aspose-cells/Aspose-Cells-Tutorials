@@ -170,16 +170,21 @@ Agora você domina a criação, o desbloqueio e o bloqueio de células em pastas
 Explore outras funcionalidades da biblioteca Aspose.Cells para aprimorar seus recursos de manipulação de dados em Java.
 
 ## Seção de perguntas frequentes
-1. **O que é Aspose.Cells para Java?**
-   - Uma biblioteca poderosa para criar e manipular arquivos do Excel programaticamente usando Java.
-2. **Como desbloqueio todas as células de uma planilha?**
-   - Iterar por colunas ou linhas, aplicando `style.setLocked(false)` para cada um.
-3. **Posso bloquear intervalos específicos de células em vez de células individuais?**
-   - Sim, acessando o intervalo e definindo estilos de forma semelhante ao bloqueio de células individuais.
-4. **Onde posso encontrar documentação para a biblioteca Java Aspose.Cells?**
-   - Visita [Documentação do Aspose Cells](https://reference.aspose.com/cells/java/).
-5. **Como posso lidar com arquivos grandes do Excel de forma eficiente com o Aspose.Cells?**
-   - Use técnicas de gerenciamento de memória, como descartar objetos da pasta de trabalho quando eles não forem mais necessários.
+
+**O que é Aspose.Cells para Java?**  
+Uma biblioteca poderosa para criar e manipular arquivos do Excel programaticamente usando Java.
+
+**Como desbloqueio todas as células de uma planilha?**  
+Iterar por colunas ou linhas, aplicando `style.setLocked(false)` para cada um.
+
+**Posso bloquear intervalos específicos de células em vez de células individuais?**  
+Sim, acessando o intervalo e definindo estilos de forma semelhante ao bloqueio de células individuais.
+
+**Onde posso encontrar documentação para a biblioteca Java Aspose.Cells?**  
+Visita [Documentação do Aspose Cells](https://reference.aspose.com/cells/java/).
+
+**Como posso lidar com arquivos grandes do Excel de forma eficiente com o Aspose.Cells?**  
+Use técnicas de gerenciamento de memória, como descartar objetos da pasta de trabalho quando eles não forem mais necessários.
 
 ## Recursos
 - **Documentação**: [Referência Java do Aspose Cells](https://reference.aspose.com/cells/java/)

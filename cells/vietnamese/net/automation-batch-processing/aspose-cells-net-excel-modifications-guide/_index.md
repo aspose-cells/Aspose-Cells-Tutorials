@@ -115,16 +115,21 @@ Trong hướng dẫn này, chúng tôi đã khám phá cách Aspose.Cells for .N
 Bạn đã sẵn sàng bắt đầu tự động hóa các tác vụ Excel của mình chưa? Hãy khám phá thế giới Aspose.Cells dành cho .NET ngay hôm nay và cách mạng hóa cách bạn xử lý bảng tính!
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Cells dành cho .NET là gì?**
-   - Một thư viện mạnh mẽ cho phép các nhà phát triển tạo, thao tác và chuyển đổi các tệp Excel theo cách lập trình.
-2. **Tôi có thể sử dụng Aspose.Cells mà không cần giấy phép không?**
-   - Có, nhưng có giới hạn. Hãy cân nhắc việc mua giấy phép tạm thời hoặc đầy đủ để sử dụng không giới hạn.
-3. **Có thể chèn nhiều cột cùng một lúc không?**
-   - Có, bạn có thể chỉ định số lượng cột và vị trí của chúng bằng cách sử dụng `Cells.InsertColumn`.
-4. **Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả?**
-   - Tối ưu hóa việc quản lý tài nguyên bằng cách loại bỏ các đối tượng khi hoàn thành và xử lý dữ liệu thành các phần có thể quản lý được.
-5. **Một số tính năng nâng cao của Aspose.Cells dành cho .NET là gì?**
-   - Ngoài những sửa đổi cơ bản, nó còn hỗ trợ tạo biểu đồ, bảng trục và định dạng có điều kiện cùng nhiều tính năng khác.
+
+**Aspose.Cells dành cho .NET là gì?**  
+Một thư viện mạnh mẽ cho phép các nhà phát triển tạo, thao tác và chuyển đổi các tệp Excel theo cách lập trình.
+
+**Tôi có thể sử dụng Aspose.Cells mà không cần giấy phép không?**  
+Có, nhưng có giới hạn. Hãy cân nhắc việc mua giấy phép tạm thời hoặc đầy đủ để sử dụng không giới hạn.
+
+**Có thể chèn nhiều cột cùng một lúc không?**  
+Có, bạn có thể chỉ định số lượng cột và vị trí của chúng bằng cách sử dụng `Cells.InsertColumn`.
+
+**Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả?**  
+Tối ưu hóa việc quản lý tài nguyên bằng cách loại bỏ các đối tượng khi hoàn thành và xử lý dữ liệu thành các phần có thể quản lý được.
+
+**Một số tính năng nâng cao của Aspose.Cells dành cho .NET là gì?**  
+Ngoài những sửa đổi cơ bản, nó còn hỗ trợ tạo biểu đồ, bảng trục và định dạng có điều kiện cùng nhiều tính năng khác.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/cells/net/)

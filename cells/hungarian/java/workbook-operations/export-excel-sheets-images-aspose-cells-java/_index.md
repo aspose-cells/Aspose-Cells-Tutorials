@@ -126,16 +126,22 @@ Nagy adathalmazok kezelésekor vegye figyelembe az alábbi tippeket:
 Most már elsajátítottad az Excel-táblázatok képként való exportálását az Aspose.Cells for Java segítségével. Ez a készség lehetővé teszi, hogy összetett táblázatokat vizuálisan vonzó képekké alakíts, amelyek alkalmasak prezentációkhoz vagy jelentésekhez. Folytasd az Aspose.Cells egyéb funkcióinak felfedezését, és fontold meg más rendszerekkel való integrálását a jobb adatkezelési képességek érdekében.
 Készen áll arra, hogy ezeket a megoldásokat megvalósítsa projektjeiben? Próbálja ki a mellékelt kódrészleteket, és tekintse meg a további dokumentációt a következő címen: [Aspose dokumentációs oldala](https://reference.aspose.com/cells/java/).
 ## GYIK szekció
-1. **Hogyan tudom JPEG-ről PNG-re átállítani a képformátumot?**
-   - Módosítás `setImageType(ImageType.PNG);` a képbeállítások konfigurációjában.
-2. **Exportálhatok több munkalapot különálló képekbe?**
-   - Igen, ismételje meg az egyes munkalapokat a következővel: `getWorksheets().toArray()` és egyenként jelenítse meg őket.
-3. **Mi van, ha az exportált képeim gyenge minőségűek?**
-   - Növelje a felbontási beállításokat a jobb képminőség érdekében.
-4. **Hogyan kezelhetek nagyméretű Excel fájlokat hatékonyan az Aspose.Cells segítségével?**
-   - Fontolja meg a munkalapok egyenkénti betöltését, vagy a streamelési funkciók használatát a memóriahasználat kezelésére.
-5. **Automatizálható ez a folyamat kötegelt szkriptekben?**
-   - Igen, automatizálási célokból csomagold be a Java kódodat shell vagy batch szkriptekbe.
+
+**Hogyan tudom JPEG-ről PNG-re átállítani a képformátumot?**  
+Módosítás `setImageType(ImageType.PNG);` a képbeállítások konfigurációjában.
+
+**Exportálhatok több munkalapot különálló képekbe?**  
+Igen, ismételje meg az egyes munkalapokat a következővel: `getWorksheets().toArray()` és egyenként jelenítse meg őket.
+
+**Mi van, ha az exportált képeim gyenge minőségűek?**  
+Növelje a felbontási beállításokat a jobb képminőség érdekében.
+
+**Hogyan kezelhetek nagyméretű Excel fájlokat hatékonyan az Aspose.Cells segítségével?**  
+Fontolja meg a munkalapok egyenkénti betöltését, vagy a streamelési funkciók használatát a memóriahasználat kezelésére.
+
+**Automatizálható ez a folyamat kötegelt szkriptekben?**  
+Igen, automatizálási célokból csomagold be a Java kódodat shell vagy batch szkriptekbe.
+
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/java/)
 - [Aspose.Cells letöltése](https://releases.aspose.com/cells/java/)

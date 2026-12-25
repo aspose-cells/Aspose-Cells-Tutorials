@@ -169,20 +169,20 @@ Thử nghiệm với các khác nhau `JsonLayoutOptions` cấu hình để xem c
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Cells là gì?**
-   - Đây là thư viện toàn diện để làm việc với bảng tính Excel trong .NET, bao gồm các tác vụ chuyển đổi dữ liệu như JSON sang CSV.
+**Aspose.Cells là gì?**  
+Đây là thư viện toàn diện để làm việc với bảng tính Excel trong .NET, bao gồm các tác vụ chuyển đổi dữ liệu như JSON sang CSV.
 
-2. **Tôi có thể chuyển đổi các tệp JSON lớn một cách hiệu quả không?**
-   - Có, bằng cách xử lý theo từng phân đoạn và sử dụng các kỹ thuật quản lý bộ nhớ hiệu quả.
+**Tôi có thể chuyển đổi các tệp JSON lớn một cách hiệu quả không?**  
+Có, bằng cách xử lý theo từng phân đoạn và sử dụng các kỹ thuật quản lý bộ nhớ hiệu quả.
 
-3. **Có hỗ trợ cho các cấu trúc JSON lồng nhau không?**
-   - Aspose.Cells xử lý tốt các cấu trúc lồng nhau phức tạp, làm phẳng chúng một cách thích hợp trong quá trình chuyển đổi.
+**Có hỗ trợ cho các cấu trúc JSON lồng nhau không?**  
+Aspose.Cells xử lý tốt các cấu trúc lồng nhau phức tạp, làm phẳng chúng một cách thích hợp trong quá trình chuyển đổi.
 
-4. **Tôi có thể xử lý các kiểu dữ liệu khác nhau trong quá trình chuyển đổi như thế nào?**
-   - Sử dụng `JsonLayoutOptions` để chỉ rõ cách xử lý số, ngày tháng và các định dạng đặc biệt khác.
+**Tôi có thể xử lý các kiểu dữ liệu khác nhau trong quá trình chuyển đổi như thế nào?**  
+Sử dụng `JsonLayoutOptions` để chỉ rõ cách xử lý số, ngày tháng và các định dạng đặc biệt khác.
 
-5. **Nếu đầu ra CSV của tôi cần định dạng cụ thể thì sao?**
-   - Tùy chỉnh định dạng CSV bằng cách điều chỉnh các tùy chọn lưu của Aspose.Cells hoặc xử lý hậu kỳ tệp kết quả.
+**Nếu đầu ra CSV của tôi cần định dạng cụ thể thì sao?**  
+Tùy chỉnh định dạng CSV bằng cách điều chỉnh các tùy chọn lưu của Aspose.Cells hoặc xử lý hậu kỳ tệp kết quả.
 
 ## Tài nguyên
 

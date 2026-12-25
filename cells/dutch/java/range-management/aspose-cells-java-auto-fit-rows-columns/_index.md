@@ -141,16 +141,20 @@ Klaar om je vaardigheden in het bewerken van werkboeken te verbeteren? Experimen
 
 ## FAQ-sectie
 
-1. **Hoe installeer ik Aspose.Cells voor Java in mijn project?**
-   - Gebruik Maven- of Gradle-afhankelijkheden zoals eerder getoond.
-2. **Kan ik meerdere rijen/kolommen tegelijk automatisch aanpassen?**
-   - Ja, loop door de rij- en kolomindexen om toe te passen `autoFitRow` En `autoFitColumn`.
-3. **Wat moet ik doen als er een fout optreedt bij het opslaan van een werkmap?**
-   - Zorg ervoor dat u schrijfrechten hebt voor de uitvoermap.
-4. **Is Aspose.Cells Java gratis te gebruiken?**
-   - Er is een proefversie beschikbaar. Voor volledige toegang kunt u een tijdelijke licentie aanschaffen of aanschaffen.
-5. **Hoe verwerkt Aspose.Cells grote Excel-bestanden efficiënt?**
-   - Het biedt geoptimaliseerde methoden en geheugenbeheertechnieken.
+**Hoe installeer ik Aspose.Cells voor Java in mijn project?**  
+Gebruik Maven- of Gradle-afhankelijkheden zoals eerder getoond.
+
+**Kan ik meerdere rijen/kolommen tegelijk automatisch aanpassen?**  
+Ja, loop door de rij- en kolomindexen om toe te passen `autoFitRow` En `autoFitColumn`.
+
+**Wat moet ik doen als er een fout optreedt bij het opslaan van een werkmap?**  
+Zorg ervoor dat u schrijfrechten hebt voor de uitvoermap.
+
+**Is Aspose.Cells Java gratis te gebruiken?**  
+Er is een proefversie beschikbaar. Voor volledige toegang kunt u een tijdelijke licentie aanschaffen of aanschaffen.
+
+**Hoe verwerkt Aspose.Cells grote Excel-bestanden efficiënt?**  
+Het biedt geoptimaliseerde methoden en geheugenbeheertechnieken.
 
 ## Bronnen
 

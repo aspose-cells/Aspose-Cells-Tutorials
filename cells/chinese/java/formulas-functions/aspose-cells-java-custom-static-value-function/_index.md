@@ -170,5 +170,6 @@ public class Main {
 **号召性用语：** 尝试在您的下一个项目中实施此解决方案，看看它如何简化您的 Excel 处理任务！
 
 ## 常见问题解答部分
-1. **什么是 Aspose.Cells for Java？**
-   - 允许开发人员以编程方式创建、修改和转换 Excel 文件的库。
+
+**什么是 Aspose.Cells for Java？**  
+允许开发人员以编程方式创建、修改和转换 Excel 文件的库。

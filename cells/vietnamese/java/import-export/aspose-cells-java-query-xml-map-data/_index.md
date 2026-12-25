@@ -122,16 +122,21 @@ Bằng cách thành thạo thư viện Aspose.Cells để truy vấn dữ liệu
 **Các bước tiếp theo**:Thử nghiệm các đường dẫn XML khác nhau và khám phá thêm các chức năng trong Aspose.Cells để tận dụng tối đa tiềm năng của nó.
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để xử lý các tệp Excel lớn bằng Aspose.Cells?**
-   - Hãy cân nhắc việc tối ưu hóa truy vấn và quản lý bộ nhớ hiệu quả để tránh tình trạng tắc nghẽn hiệu suất.
-2. **Tôi có thể sử dụng Aspose.Cells cho Java mà không cần mua giấy phép không?**
-   - Có, bạn có thể bắt đầu bằng giấy phép dùng thử miễn phí để đánh giá các tính năng trước khi quyết định mua.
-3. **Một số vấn đề phổ biến khi truy vấn bản đồ XML là gì?**
-   - Đảm bảo đường dẫn của bạn được chỉ định chính xác và bản đồ XML được liên kết đúng trong tệp Excel của bạn.
-4. **Làm thế nào để tích hợp Aspose.Cells với các ứng dụng Java khác?**
-   - Sử dụng API để trích xuất dữ liệu, sau đó có thể xử lý hoặc chuyển sang các hệ thống khác một cách liền mạch.
-5. **Tôi có thể tìm thêm tài nguyên về cách sử dụng Aspose.Cells cho Java ở đâu?**
-   - Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/cells/java/) và khám phá nhiều hướng dẫn và ví dụ khác nhau.
+
+**Làm thế nào để xử lý các tệp Excel lớn bằng Aspose.Cells?**  
+Hãy cân nhắc việc tối ưu hóa truy vấn và quản lý bộ nhớ hiệu quả để tránh tình trạng tắc nghẽn hiệu suất.
+
+**Tôi có thể sử dụng Aspose.Cells cho Java mà không cần mua giấy phép không?**  
+Có, bạn có thể bắt đầu bằng giấy phép dùng thử miễn phí để đánh giá các tính năng trước khi quyết định mua.
+
+**Một số vấn đề phổ biến khi truy vấn bản đồ XML là gì?**  
+Đảm bảo đường dẫn của bạn được chỉ định chính xác và bản đồ XML được liên kết đúng trong tệp Excel của bạn.
+
+**Làm thế nào để tích hợp Aspose.Cells với các ứng dụng Java khác?**  
+Sử dụng API để trích xuất dữ liệu, sau đó có thể xử lý hoặc chuyển sang các hệ thống khác một cách liền mạch.
+
+**Tôi có thể tìm thêm tài nguyên về cách sử dụng Aspose.Cells cho Java ở đâu?**  
+Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/cells/java/) và khám phá nhiều hướng dẫn và ví dụ khác nhau.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Java của Aspose Cells](https://reference.aspose.com/cells/java/)

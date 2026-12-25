@@ -177,20 +177,20 @@ Aspose.Cells for Java를 사용하여 여러 셀을 이미지로 내보내는 �
 
 ## FAQ 섹션
 
-1. **Java용 Aspose.Cells를 어떻게 설치하나요?**
-   - 이 가이드에 표시된 대로 Maven이나 Gradle을 통해 종속성을 추가합니다.
+**Java용 Aspose.Cells를 어떻게 설치하나요?**  
+이 가이드에 표시된 대로 Maven이나 Gradle을 통해 종속성을 추가합니다.
 
-2. **JPEG 이외의 다른 형식으로 내보낼 수 있나요?**
-   - 네, 수정합니다 `setImageType()` Aspose.Cells에서는 PNG나 BMP와 같은 형식을 지원합니다.
+**JPEG 이외의 다른 형식으로 내보낼 수 있나요?**  
+네, 수정합니다 `setImageType()` Aspose.Cells에서는 PNG나 BMP와 같은 형식을 지원합니다.
 
-3. **인쇄 영역이 이미지 크기와 맞지 않으면 어떻게 해야 하나요?**
-   - 지정한 범위와 여백이 올바른지 확인하세요. 원하는 출력에 맞게 필요에 따라 조정하세요.
+**인쇄 영역이 이미지 크기와 맞지 않으면 어떻게 해야 하나요?**  
+지정한 범위와 여백이 올바른지 확인하세요. 원하는 출력에 맞게 필요에 따라 조정하세요.
 
-4. **무료 평가판 라이센스를 받으려면 어떻게 해야 하나요?**
-   - 방문하다 [Aspose 무료 체험판](https://releases.aspose.com/cells/java/) 제한 없는 액세스를 시작하려면.
+**무료 평가판 라이센스를 받으려면 어떻게 해야 하나요?**  
+방문하다 [Aspose 무료 체험판](https://releases.aspose.com/cells/java/) 제한 없는 액세스를 시작하려면.
 
-5. **Aspose.Cells 기능에 대한 추가 문서는 어디에서 찾을 수 있나요?**
-   - 포괄적인 내용을 탐색하세요 [Aspose.Cells 문서](https://reference.aspose.com/cells/java/).
+**Aspose.Cells 기능에 대한 추가 문서는 어디에서 찾을 수 있나요?**  
+포괄적인 내용을 탐색하세요 [Aspose.Cells 문서](https://reference.aspose.com/cells/java/).
 
 ## 자원
 

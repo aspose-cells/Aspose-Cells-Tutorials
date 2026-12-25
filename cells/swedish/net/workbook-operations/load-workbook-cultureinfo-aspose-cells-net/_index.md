@@ -135,20 +135,20 @@ Som nästa steg, experimentera med olika kulturer eller utforska ytterligare fun
 
 ## FAQ-sektion
 
-1. **Vad händer om jag stöter på fel med kultursträngar?**
-   - Dubbelkolla regionkoderna och se till att de överensstämmer med .NET:s `CultureInfo` standarder.
+**Vad händer om jag stöter på fel med kultursträngar?**  
+Dubbelkolla regionkoderna och se till att de överensstämmer med .NET:s `CultureInfo` standarder.
 
-2. **Kan jag använda den här metoden för icke-numeriska data?**
-   - Även om den här guiden fokuserar på siffror, gäller liknande principer för andra regionala format som datum.
+**Kan jag använda den här metoden för icke-numeriska data?**  
+Även om den här guiden fokuserar på siffror, gäller liknande principer för andra regionala format som datum.
 
-3. **Finns det en gräns för hur många arbetsböcker jag kan bearbeta samtidigt?**
-   - Prestandan beror på systemresurser; Aspose.Cells är dock optimerad för att hantera stora datamängder effektivt.
+**Finns det en gräns för hur många arbetsböcker jag kan bearbeta samtidigt?**  
+Prestandan beror på systemresurser; Aspose.Cells är dock optimerad för att hantera stora datamängder effektivt.
 
-4. **Vilka är några vanliga fallgropar när man konfigurerar CultureInfo?**
-   - Felkonfigurering av `NumberFellermat` or `DateTimeFormat` egenskaper kan leda till felaktig dataparsning.
+**Vilka är några vanliga fallgropar när man konfigurerar CultureInfo?**  
+Felkonfigurering av `NumberFellermat` or `DateTimeFormat` egenskaper kan leda till felaktig dataparsning.
 
-5. **Hur hanterar jag filformat som inte stöds?**
-   - Se till att dina indatafiler är i ett format som stöds av Aspose.Cells, till exempel Excel eller HTML.
+**Hur hanterar jag filformat som inte stöds?**  
+Se till att dina indatafiler är i ett format som stöds av Aspose.Cells, till exempel Excel eller HTML.
 
 ## Resurser
 

@@ -139,16 +139,21 @@ Trong hướng dẫn này, bạn đã học cách mở và dọn dẹp các tệ
 Sẵn sàng để tìm hiểu sâu hơn? Hãy thử áp dụng các giải pháp này vào dự án tiếp theo của bạn!
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể tải trực tiếp tệp CSV từ URL không?**
-   - Có, bạn có thể truyền tệp vào đối tượng Workbook bằng cách sử dụng `Workbook` hàm tạo chấp nhận InputStream.
-2. **Aspose.Cells hỗ trợ mã hóa ký tự nào?**
-   - Nó hỗ trợ nhiều mã hóa khác nhau bao gồm UTF-8, ISO-8859-1, v.v.
-3. **Làm thế nào để xử lý các tệp CSV lớn một cách hiệu quả?**
-   - Xử lý theo từng phần hoặc sử dụng các kỹ thuật xử lý song song để tối ưu hóa việc sử dụng bộ nhớ.
-4. **Có phiên bản miễn phí của Aspose.Cells dành cho Java không?**
-   - Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí để khám phá các tính năng của nó.
-5. **Aspose.Cells có thể chuyển đổi giữa các định dạng tệp khác ngoài CSV không?**
-   - Chắc chắn rồi! Nó hỗ trợ nhiều định dạng như XLSX, PDF và nhiều định dạng khác.
+
+**Tôi có thể tải trực tiếp tệp CSV từ URL không?**  
+Có, bạn có thể truyền tệp vào đối tượng Workbook bằng cách sử dụng `Workbook` hàm tạo chấp nhận InputStream.
+
+**Aspose.Cells hỗ trợ mã hóa ký tự nào?**  
+Nó hỗ trợ nhiều mã hóa khác nhau bao gồm UTF-8, ISO-8859-1, v.v.
+
+**Làm thế nào để xử lý các tệp CSV lớn một cách hiệu quả?**  
+Xử lý theo từng phần hoặc sử dụng các kỹ thuật xử lý song song để tối ưu hóa việc sử dụng bộ nhớ.
+
+**Có phiên bản miễn phí của Aspose.Cells dành cho Java không?**  
+Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí để khám phá các tính năng của nó.
+
+**Aspose.Cells có thể chuyển đổi giữa các định dạng tệp khác ngoài CSV không?**  
+Chắc chắn rồi! Nó hỗ trợ nhiều định dạng như XLSX, PDF và nhiều định dạng khác.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/java/)

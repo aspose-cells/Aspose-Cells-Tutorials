@@ -154,16 +154,21 @@ Padroneggiando le funzionalità di interruzione di pagina di Aspose.Cells per Ja
 - Sperimentare metodi diversi per gestire in modo efficiente set di dati di grandi dimensioni.
 
 ## Sezione FAQ
-1. **Posso aggiungere più interruzioni di pagina contemporaneamente?**
-   - Sì, scorri attraverso le posizioni desiderate e usa il `add()` metodo per ciascuno.
-2. **Cosa succede se un riferimento di cella non è valido quando si aggiunge un'interruzione di pagina?**
-   - Potrebbe essere generata un'eccezione; assicurarsi che i riferimenti alle celle siano validi nel contesto del foglio di lavoro.
-3. **Come faccio a rimuovere un'interruzione di pagina?**
-   - Utilizzare metodi come `removeAt(int index)` per eliminare pause specifiche dalle raccolte.
-4. **Aspose.Cells Java è adatto alla manipolazione di dati in tempo reale?**
-   - Pur essendo possibile, è opportuno considerare le implicazioni in termini di prestazioni quando si elaborano grandi set di dati in tempo reale.
-5. **Questa configurazione funziona con altre lingue?**
-   - Sì, Aspose fornisce funzionalità simili in C#, Python e altri linguaggi, quindi consulta la documentazione per implementazioni specifiche.
+
+**Posso aggiungere più interruzioni di pagina contemporaneamente?**  
+Sì, scorri attraverso le posizioni desiderate e usa il `add()` metodo per ciascuno.
+
+**Cosa succede se un riferimento di cella non è valido quando si aggiunge un'interruzione di pagina?**  
+Potrebbe essere generata un'eccezione; assicurarsi che i riferimenti alle celle siano validi nel contesto del foglio di lavoro.
+
+**Come faccio a rimuovere un'interruzione di pagina?**  
+Utilizzare metodi come `removeAt(int index)` per eliminare pause specifiche dalle raccolte.
+
+**Aspose.Cells Java è adatto alla manipolazione di dati in tempo reale?**  
+Pur essendo possibile, è opportuno considerare le implicazioni in termini di prestazioni quando si elaborano grandi set di dati in tempo reale.
+
+**Questa configurazione funziona con altre lingue?**  
+Sì, Aspose fornisce funzionalità simili in C#, Python e altri linguaggi, quindi consulta la documentazione per implementazioni specifiche.
 
 ## Risorse
 - [Documentazione](https://reference.aspose.com/cells/java/)

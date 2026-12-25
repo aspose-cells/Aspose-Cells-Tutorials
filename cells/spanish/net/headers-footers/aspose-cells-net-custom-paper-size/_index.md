@@ -119,16 +119,22 @@ Configurar un tamaño de papel personalizado con Aspose.Cells es sencillo pero e
 
 ¿Listo para probarlo tú mismo? ¡Empieza a implementar tus ajustes de tamaño de papel personalizados hoy mismo!
 ## Sección de preguntas frecuentes
-1. **¿Cómo configuro un tamaño de papel personalizado en pulgadas?**
-   - Utilice el `PageSetup.CustomPaperSize` método, especificando dimensiones como parámetros.
-2. **¿Puede Aspose.Cells manejar diferentes formatos de archivos además de PDF?**
-   - Sí, admite varios formatos como Excel, CSV y más.
-3. **¿Qué pasa si mis documentos exceden los límites de memoria?**
-   - Considere optimizar su código o utilizar una licencia temporal para obtener mayor capacidad.
-4. **¿Dónde puedo encontrar ayuda si tengo problemas?**
-   - Visita el [Foro de Aspose](https://forum.aspose.com/c/cells/9) para asistencia comunitaria y profesional.
-5. **¿Hay alguna forma de probar las características de Aspose.Cells antes de comprarlo?**
-   - Sí, puedes comenzar con una prueba gratuita o solicitar una licencia temporal.
+
+**¿Cómo configuro un tamaño de papel personalizado en pulgadas?**  
+Utilice el `PageSetup.CustomPaperSize` método, especificando dimensiones como parámetros.
+
+**¿Puede Aspose.Cells manejar diferentes formatos de archivos además de PDF?**  
+Sí, admite varios formatos como Excel, CSV y más.
+
+**¿Qué pasa si mis documentos exceden los límites de memoria?**  
+Considere optimizar su código o utilizar una licencia temporal para obtener mayor capacidad.
+
+**¿Dónde puedo encontrar ayuda si tengo problemas?**  
+Visita el [Foro de Aspose](https://forum.aspose.com/c/cells/9) para asistencia comunitaria y profesional.
+
+**¿Hay alguna forma de probar las características de Aspose.Cells antes de comprarlo?**  
+Sí, puedes comenzar con una prueba gratuita o solicitar una licencia temporal.
+
 ## Recursos
 - **Documentación**: [Referencia de Aspose.Cells .NET](https://reference.aspose.com/cells/net/)
 - **Descargar**: [Versiones de Aspose para .NET](https://releases.aspose.com/cells/net/)

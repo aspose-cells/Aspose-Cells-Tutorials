@@ -136,20 +136,20 @@ Als u de mogelijkheden van Aspose.Cells verder wilt verkennen of meer geavanceer
 
 ## FAQ-sectie
 
-1. **Kan ik Aspose.Cells voor Java gebruiken met andere programmeertalen?**
-   - Hoewel deze gids zich richt op Java, biedt Aspose bibliotheken voor onder andere .NET, C++ en Python.
+**Kan ik Aspose.Cells voor Java gebruiken met andere programmeertalen?**  
+Hoewel deze gids zich richt op Java, biedt Aspose bibliotheken voor onder andere .NET, C++ en Python.
 
-2. **Wat moet ik doen als het opheffen van de groepering mislukt?**
-   - Controleer het bestandspad en zorg dat u over de vereiste machtigingen beschikt om bestanden te lezen/schrijven.
+**Wat moet ik doen als het opheffen van de groepering mislukt?**  
+Controleer het bestandspad en zorg dat u over de vereiste machtigingen beschikt om bestanden te lezen/schrijven.
 
-3. **Hoe verwerkt Aspose.Cells grote Excel-bestanden efficiënt?**
-   - Gebruik geheugenefficiënte methoden die door de bibliotheek worden aangeboden om bronnen beter te beheren.
+**Hoe verwerkt Aspose.Cells grote Excel-bestanden efficiënt?**  
+Gebruik geheugenefficiënte methoden die door de bibliotheek worden aangeboden om bronnen beter te beheren.
 
-4. **Is er een limiet aan het aantal rijen of kolommen dat ik tegelijk kan degroeperen?**
-   - De API ondersteunt het opheffen van groeperingen binnen gedefinieerde bereiken, maar test de prestaties altijd eerst met uw specifieke gegevensset.
+**Is er een limiet aan het aantal rijen of kolommen dat ik tegelijk kan degroeperen?**  
+De API ondersteunt het opheffen van groeperingen binnen gedefinieerde bereiken, maar test de prestaties altijd eerst met uw specifieke gegevensset.
 
-5. **Wat zijn de geavanceerde functies van Aspose.Cells naast groeperen en degroeperen?**
-   - Ontdek functies zoals formuleberekeningen, het maken van grafieken en PDF-conversie via de officiële documentatie.
+**Wat zijn de geavanceerde functies van Aspose.Cells naast groeperen en degroeperen?**  
+Ontdek functies zoals formuleberekeningen, het maken van grafieken en PDF-conversie via de officiële documentatie.
 
 ## Bronnen
 

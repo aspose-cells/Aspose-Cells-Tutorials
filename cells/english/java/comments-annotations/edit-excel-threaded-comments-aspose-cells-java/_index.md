@@ -140,16 +140,20 @@ If you found this tutorial helpful, try implementing these techniques in your pr
 
 ## FAQ Section
 
-1. **What is Aspose.Cells?**
-   - A library for managing Excel files programmatically.
-2. **How do I handle errors when editing comments?**
-   - Ensure your file paths are correct and the worksheet/indexes exist.
-3. **Can I use Aspose.Cells without a license?**
-   - Yes, with limitations. Consider obtaining a temporary or full license for extended features.
-4. **Is it possible to edit other Excel elements using Aspose.Cells?**
-   - Absolutely! Aspose.Cells supports comprehensive manipulation of various Excel components.
-5. **What are the best practices for memory management with Aspose.Cells?**
-   - Allocate adequate JVM memory and process workbooks efficiently.
+**What is Aspose.Cells?**  
+A library for managing Excel files programmatically.
+
+**How do I handle errors when editing comments?**  
+Ensure your file paths are correct and the worksheet/indexes exist.
+
+**Can I use Aspose.Cells without a license?**  
+Yes, with limitations. Consider obtaining a temporary or full license for extended features.
+
+**Is it possible to edit other Excel elements using Aspose.Cells?**  
+Absolutely! Aspose.Cells supports comprehensive manipulation of various Excel components.
+
+**What are the best practices for memory management with Aspose.Cells?**  
+Allocate adequate JVM memory and process workbooks efficiently.
 
 ## Resources
 

@@ -162,20 +162,20 @@ Genom att följa den här handledningen har du lärt dig hur du aktiverar förha
 
 ## Vanliga frågor (H2)
 
-1. **Vad är Aspose.Cells för Java?**
-   - Det är ett kraftfullt bibliotek som låter dig skapa, modifiera och konvertera Excel-filer programmatiskt med hjälp av Java.
-   
-2. **Hur hanterar jag stora Excel-filer effektivt med Aspose.Cells?**
-   - Använd strömningsfunktioner för att bearbeta data i bitar istället för att läsa in hela arbetsböcker i minnet.
+**Vad är Aspose.Cells för Java?**  
+Det är ett kraftfullt bibliotek som låter dig skapa, modifiera och konvertera Excel-filer programmatiskt med hjälp av Java.
 
-3. **Kan jag använda Aspose.Cells för kommersiella ändamål?**
-   - Ja, men du behöver en giltig licens om du tänker använda den efter provperioden.
+**Hur hanterar jag stora Excel-filer effektivt med Aspose.Cells?**  
+Använd strömningsfunktioner för att bearbeta data i bitar istället för att läsa in hela arbetsböcker i minnet.
 
-4. **Finns det support tillgänglig om jag stöter på problem med Aspose.Cells?**
-   - Du kan få tillgång till support via [Aspose-forumet](https://forum.aspose.com/c/cells/9).
+**Kan jag använda Aspose.Cells för kommersiella ändamål?**  
+Ja, men du behöver en giltig licens om du tänker använda den efter provperioden.
 
-5. **Vilka filformat stöder Aspose.Cells?**
-   - Den stöder ett brett utbud av Excel-relaterade format, inklusive .xls, .xlsx och mer.
+**Finns det support tillgänglig om jag stöter på problem med Aspose.Cells?**  
+Du kan få tillgång till support via [Aspose-forumet](https://forum.aspose.com/c/cells/9).
+
+**Vilka filformat stöder Aspose.Cells?**  
+Den stöder ett brett utbud av Excel-relaterade format, inklusive .xls, .xlsx och mer.
 
 ## Resurser
 

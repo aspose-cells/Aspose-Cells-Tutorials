@@ -131,20 +131,20 @@ Sẵn sàng để tìm hiểu sâu hơn? Hãy thử triển khai các giải ph�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để xử lý các tệp Excel lớn có siêu liên kết một cách hiệu quả?**
-   - Sử dụng các phương pháp tiết kiệm bộ nhớ của Aspose và xử lý dữ liệu theo từng đợt nhỏ hơn.
+**Làm thế nào để xử lý các tệp Excel lớn có siêu liên kết một cách hiệu quả?**  
+Sử dụng các phương pháp tiết kiệm bộ nhớ của Aspose và xử lý dữ liệu theo từng đợt nhỏ hơn.
 
-2. **Tôi có thể sửa đổi nhiều siêu liên kết cùng lúc không?**
-   - Vâng, lặp lại thông qua `Hyperlink[]` mảng để áp dụng các thay đổi trên một phạm vi.
+**Tôi có thể sửa đổi nhiều siêu liên kết cùng lúc không?**  
+Vâng, lặp lại thông qua `Hyperlink[]` mảng để áp dụng các thay đổi trên một phạm vi.
 
-3. **Nếu phạm vi siêu liên kết của tôi là động thì sao?**
-   - Sử dụng phương pháp bảng tính để xác định phạm vi một cách linh hoạt dựa trên tiêu chí của bạn.
+**Nếu phạm vi siêu liên kết của tôi là động thì sao?**  
+Sử dụng phương pháp bảng tính để xác định phạm vi một cách linh hoạt dựa trên tiêu chí của bạn.
 
-4. **Có hỗ trợ cho các định dạng bảng tính khác không?**
-   - Aspose.Cells hỗ trợ nhiều định dạng khác nhau bao gồm CSV, PDF, v.v.
+**Có hỗ trợ cho các định dạng bảng tính khác không?**  
+Aspose.Cells hỗ trợ nhiều định dạng khác nhau bao gồm CSV, PDF, v.v.
 
-5. **Làm thế nào để khắc phục sự cố thường gặp liên quan đến siêu liên kết trong Aspose.Cells?**
-   - Kiểm tra tài liệu chính thức và diễn đàn để biết hướng dẫn về thông báo lỗi hoặc hành vi không mong muốn.
+**Làm thế nào để khắc phục sự cố thường gặp liên quan đến siêu liên kết trong Aspose.Cells?**  
+Kiểm tra tài liệu chính thức và diễn đàn để biết hướng dẫn về thông báo lỗi hoặc hành vi không mong muốn.
 
 ## Tài nguyên
 

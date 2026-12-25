@@ -144,16 +144,20 @@ Aspose.Cells for .NET kullanarak bir XML haritasının kök eleman adını etkil
 
 ## SSS Bölümü
 
-1. **Bir XML Haritasının kök eleman adını bulmanın birincil kullanımı nedir?**
-   - Ana düğümün belirlenmesine ve onunla çalışılmasına yardımcı olur, veri bütünleştirme ve işleme görevlerini kolaylaştırır.
-2. **Tek bir Excel dosyasından birden fazla XML Haritası çıkarabilir miyim?**
-   - Evet, üzerinde yineleme yapabilirsiniz `workbook.Worksheets.XmlMaps` Mevcut tüm haritalara erişmek için.
-3. **Aspose.Cells for .NET yalnızca Windows ortamlarıyla mı uyumludur?**
-   - Hayır, .NET Core ile platformlar arası geliştirmeyi destekliyor ve bu da onu Linux ve macOS'ta da uygulanabilir kılıyor.
-4. **Performans düşüşü yaşamadan büyük Excel dosyalarını nasıl yönetebilirim?**
-   - Bellek yönetimi konusunda en iyi uygulamaları uygulayın ve verileri daha küçük gruplar halinde işlemeyi düşünün.
-5. **Sorun yaşarsam nereden destek alabilirim?**
-   - Aspose'un [Destek Forumu](https://forum.aspose.com/c/cells/9) sorun giderme ve tavsiyeler için harika bir kaynaktır.
+**Bir XML Haritasının kök eleman adını bulmanın birincil kullanımı nedir?**  
+Ana düğümün belirlenmesine ve onunla çalışılmasına yardımcı olur, veri bütünleştirme ve işleme görevlerini kolaylaştırır.
+
+**Tek bir Excel dosyasından birden fazla XML Haritası çıkarabilir miyim?**  
+Evet, üzerinde yineleme yapabilirsiniz `workbook.Worksheets.XmlMaps` Mevcut tüm haritalara erişmek için.
+
+**Aspose.Cells for .NET yalnızca Windows ortamlarıyla mı uyumludur?**  
+Hayır, .NET Core ile platformlar arası geliştirmeyi destekliyor ve bu da onu Linux ve macOS'ta da uygulanabilir kılıyor.
+
+**Performans düşüşü yaşamadan büyük Excel dosyalarını nasıl yönetebilirim?**  
+Bellek yönetimi konusunda en iyi uygulamaları uygulayın ve verileri daha küçük gruplar halinde işlemeyi düşünün.
+
+**Sorun yaşarsam nereden destek alabilirim?**  
+Aspose'un [Destek Forumu](https://forum.aspose.com/c/cells/9) sorun giderme ve tavsiyeler için harika bir kaynaktır.
 
 ## Kaynaklar
 - **Belgeleme**: Ayrıntılı kılavuzları keşfedin [Aspose Belgeleri](https://reference.aspose.com/cells/net/)

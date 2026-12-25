@@ -123,16 +123,21 @@ Aspose.Cells for .NET可以整合到各種實際場景：
 為了進一步探索 Aspose.Cells 的功能，請考慮深入研究其 [文件](https://reference.aspose.com/cells/net/) 或嘗試其庫中提供的更高級的功能。
 
 ## 常見問題部分
-1. **如何使用 Aspose.Cells 處理大型資料集？**
-   - 使用批量操作並謹慎管理資源以優化效能。
-2. **我可以免費使用 Aspose.Cells 嗎？**
-   - 是的，可以免費試用，但您可能需要許可證才能延長使用時間。
-3. **Aspose.Cells 支援哪些檔案格式？**
-   - 它支援各種格式，包括 XLSX、ODS 和 CSV。
-4. **如何處理 Aspose.Cells 的授權問題？**
-   - 按照步驟從他們的網站獲取臨時或完整許可證。
-5. **如果遇到問題，我可以在哪裡找到支援？**
-   - 訪問 [Aspose 支援論壇](https://forum.aspose.com/c/cells/9) 尋求幫助。
+
+**如何使用 Aspose.Cells 處理大型資料集？**  
+使用批量操作並謹慎管理資源以優化效能。
+
+**我可以免費使用 Aspose.Cells 嗎？**  
+是的，可以免費試用，但您可能需要許可證才能延長使用時間。
+
+**Aspose.Cells 支援哪些檔案格式？**  
+它支援各種格式，包括 XLSX、ODS 和 CSV。
+
+**如何處理 Aspose.Cells 的授權問題？**  
+按照步驟從他們的網站獲取臨時或完整許可證。
+
+**如果遇到問題，我可以在哪裡找到支援？**  
+訪問 [Aspose 支援論壇](https://forum.aspose.com/c/cells/9) 尋求幫助。
 
 ## 資源
 - [文件](https://reference.aspose.com/cells/net/)

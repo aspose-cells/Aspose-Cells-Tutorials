@@ -144,20 +144,20 @@ Zu den nächsten Schritten könnte die Untersuchung anderer Warntypen oder die I
 
 ## FAQ-Bereich
 
-1. **Was ist eine Warnung zur Schriftartersetzung?**
-   - Es warnt Sie, wenn eine angegebene Schriftart während der Konvertierung nicht verfügbar ist und stattdessen ein Ersatz verwendet wird.
+**Was ist eine Warnung zur Schriftartersetzung?**  
+Es warnt Sie, wenn eine angegebene Schriftart während der Konvertierung nicht verfügbar ist und stattdessen ein Ersatz verwendet wird.
 
-2. **Wie beantrage ich eine temporäre Lizenz für Aspose.Cells?**
-   - Erhalten Sie Ihre vorläufige Lizenz von [Aspose Temporäre Lizenz](https://purchase.aspose.com/temporary-license/) und fügen Sie es in Ihr Projekt-Setup ein.
+**Wie beantrage ich eine temporäre Lizenz für Aspose.Cells?**  
+Erhalten Sie Ihre vorläufige Lizenz von [Aspose Temporäre Lizenz](https://purchase.aspose.com/temporary-license/) und fügen Sie es in Ihr Projekt-Setup ein.
 
-3. **Kann ich diese Funktion mit anderen Dateiformaten außer PDF verwenden?**
-   - Ja, ähnliche Rückrufe können für verschiedene von Aspose.Cells unterstützte Ausgabeformate verwendet werden.
+**Kann ich diese Funktion mit anderen Dateiformaten außer PDF verwenden?**  
+Ja, ähnliche Rückrufe können für verschiedene von Aspose.Cells unterstützte Ausgabeformate verwendet werden.
 
-4. **Was kann ich tun, wenn während der Konvertierung keine Warnungen angezeigt werden?**
-   - Stellen Sie sicher, dass die `WarningCallback` in Ihren Speicheroptionen richtig eingestellt ist, und überprüfen Sie, ob tatsächlich Schriftarten ersetzt werden.
+**Was kann ich tun, wenn während der Konvertierung keine Warnungen angezeigt werden?**  
+Stellen Sie sicher, dass die `WarningCallback` in Ihren Speicheroptionen richtig eingestellt ist, und überprüfen Sie, ob tatsächlich Schriftarten ersetzt werden.
 
-5. **Wo finde ich weitere Beispiele zur Verwendung von Aspose.Cells für Java?**
-   - Kasse [Aspose-Dokumentation](https://reference.aspose.com/cells/java/) für umfassende Anleitungen und Codebeispiele.
+**Wo finde ich weitere Beispiele zur Verwendung von Aspose.Cells für Java?**  
+Kasse [Aspose-Dokumentation](https://reference.aspose.com/cells/java/) für umfassende Anleitungen und Codebeispiele.
 
 ## Ressourcen
 

@@ -126,16 +126,20 @@ Fedezze fel az Aspose.Cells további funkcióit, például új diagramok létreh
 
 ## GYIK szekció
 
-1. **Hogyan szerezhetek ideiglenes licencet az Aspose.Cells-hez?**
-   - Látogassa meg a [ideiglenes licencoldal](https://purchase.aspose.com/temporary-license/) jelentkezni.
-2. **Exportálhatok egyszerre több diagramot?**
-   - Igen, ismételje meg a `Charts` gyűjteményt a munkalapodon, és exportáld mindegyiket.
-3. **Milyen fájlformátumokba exportálhat az Aspose.Cells a PDF-en kívül?**
-   - Különböző formátumokat támogat, beleértve az XPS-t, HTML-t, CSV-t és egyebeket.
-4. **Hogyan kezelhetek nagyméretű Excel fájlokat teljesítményproblémák nélkül?**
-   - Optimalizálja az erőforrás-felhasználást az adatok darabokban történő feldolgozásával és hatékony memóriakezelési technikák alkalmazásával.
-5. **Van mód a PDF kimenet testreszabására?**
-   - Az Aspose.Cells lehetővé teszi a PDF-beállítások testreszabását a dokumentációjában elérhető további konfigurációs beállításokon keresztül.
+**Hogyan szerezhetek ideiglenes licencet az Aspose.Cells-hez?**  
+Látogassa meg a [ideiglenes licencoldal](https://purchase.aspose.com/temporary-license/) jelentkezni.
+
+**Exportálhatok egyszerre több diagramot?**  
+Igen, ismételje meg a `Charts` gyűjteményt a munkalapodon, és exportáld mindegyiket.
+
+**Milyen fájlformátumokba exportálhat az Aspose.Cells a PDF-en kívül?**  
+Különböző formátumokat támogat, beleértve az XPS-t, HTML-t, CSV-t és egyebeket.
+
+**Hogyan kezelhetek nagyméretű Excel fájlokat teljesítményproblémák nélkül?**  
+Optimalizálja az erőforrás-felhasználást az adatok darabokban történő feldolgozásával és hatékony memóriakezelési technikák alkalmazásával.
+
+**Van mód a PDF kimenet testreszabására?**  
+Az Aspose.Cells lehetővé teszi a PDF-beállítások testreszabását a dokumentációjában elérhető további konfigurációs beállításokon keresztül.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

@@ -130,16 +130,21 @@ Bây giờ bạn đã học thành công cách xác định và chuyển đổi 
 Hãy thử áp dụng những kỹ thuật này vào dự án của bạn và xem chúng hợp lý hóa quy trình làm việc của bạn như thế nào!
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để cài đặt Aspose.Cells cho .NET?**
-   - Sử dụng NuGet Package Manager hoặc .NET CLI như minh họa ở trên.
-2. **Tôi có thể chuyển đổi nhiều hình dạng SmartArt cùng lúc không?**
-   - Vâng, lặp lại qua `Worksheet.Shapes` bộ sưu tập để xử lý từng hình dạng riêng lẻ.
-3. **Hình dạng nhóm trong Excel là gì?**
-   - Hình dạng nhóm cho phép bạn xử lý nhiều phần tử như một đơn vị để thao tác dễ dàng hơn.
-4. **Làm thế nào tôi có thể áp dụng kiểu cho các hình dạng nhóm đã chuyển đổi?**
-   - Sử dụng phương pháp định dạng của Aspose.Cells sau khi chuyển đổi để tùy chỉnh giao diện.
-5. **Có hỗ trợ nào nếu tôi gặp vấn đề không?**
-   - Vâng, hãy ghé thăm [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9) để được hỗ trợ.
+
+**Làm thế nào để cài đặt Aspose.Cells cho .NET?**  
+Sử dụng NuGet Package Manager hoặc .NET CLI như minh họa ở trên.
+
+**Tôi có thể chuyển đổi nhiều hình dạng SmartArt cùng lúc không?**  
+Vâng, lặp lại qua `Worksheet.Shapes` bộ sưu tập để xử lý từng hình dạng riêng lẻ.
+
+**Hình dạng nhóm trong Excel là gì?**  
+Hình dạng nhóm cho phép bạn xử lý nhiều phần tử như một đơn vị để thao tác dễ dàng hơn.
+
+**Làm thế nào tôi có thể áp dụng kiểu cho các hình dạng nhóm đã chuyển đổi?**  
+Sử dụng phương pháp định dạng của Aspose.Cells sau khi chuyển đổi để tùy chỉnh giao diện.
+
+**Có hỗ trợ nào nếu tôi gặp vấn đề không?**  
+Vâng, hãy ghé thăm [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9) để được hỗ trợ.
 
 ## Tài nguyên
 - Tài liệu: [Tài liệu tham khảo Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

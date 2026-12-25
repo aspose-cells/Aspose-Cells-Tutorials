@@ -135,20 +135,21 @@ Tutorial ini memandu Anda dalam menyiapkan Aspose.Cells untuk Java, membuat rent
 Untuk mengembangkan keterampilan Anda lebih jauh, jelajahi fitur-fitur Aspose.Cells yang lebih canggih dan pertimbangkan bagaimana fitur-fitur tersebut dapat diterapkan pada aspek lain proyek Anda.
 
 ## GYIK szekció
-1. **Hogyan kezelhetek nagy Excel fájlokat az Aspose.Cells segítségével?**
-   - Memecah pemrosesan menjadi tugas-tugas yang lebih kecil dan memanfaatkan kemampuan manajemen memori Java.
-  
-2. **Dapatkah saya menggunakan Aspose.Cells tanpa lisensi untuk produksi?**
-   - Meskipun Anda dapat menggunakan uji coba gratis, memperoleh lisensi diperlukan untuk aplikasi komersial guna menghilangkan batasan evaluasi.
 
-3. **Apa saja kesalahan umum saat menetapkan rentang bernama?**
-   - Pastikan sintaksis rumus cocok dengan lokal yang dituju dan verifikasi bahwa nama rentang tidak bertentangan dengan yang sudah ada.
+**Hogyan kezelhetek nagy Excel fájlokat az Aspose.Cells segítségével?**  
+Memecah pemrosesan menjadi tugas-tugas yang lebih kecil dan memanfaatkan kemampuan manajemen memori Java.
 
-4. **Bagaimana Aspose.Cells menangani berbagai format file Excel?**
-   - Mendukung beragam format, termasuk XLSX, XLSM, CSV, dan banyak lagi, yang memungkinkan penanganan data yang fleksibel.
+**Dapatkah saya menggunakan Aspose.Cells tanpa lisensi untuk produksi?**  
+Meskipun Anda dapat menggunakan uji coba gratis, memperoleh lisensi diperlukan untuk aplikasi komersial guna menghilangkan batasan evaluasi.
 
-5. **Apakah mungkin untuk mengotomatisasi tugas Excel tanpa membuka aplikasi?**
-   - Ya, Aspose.Cells dapat melakukan semua operasi di latar belakang, menghilangkan kebutuhan akan Microsoft Excel di server atau mesin klien Anda.
+**Apa saja kesalahan umum saat menetapkan rentang bernama?**  
+Pastikan sintaksis rumus cocok dengan lokal yang dituju dan verifikasi bahwa nama rentang tidak bertentangan dengan yang sudah ada.
+
+**Bagaimana Aspose.Cells menangani berbagai format file Excel?**  
+Mendukung beragam format, termasuk XLSX, XLSM, CSV, dan banyak lagi, yang memungkinkan penanganan data yang fleksibel.
+
+**Apakah mungkin untuk mengotomatisasi tugas Excel tanpa membuka aplikasi?**  
+Ya, Aspose.Cells dapat melakukan semua operasi di latar belakang, menghilangkan kebutuhan akan Microsoft Excel di server atau mesin klien Anda.
 
 ## Erőforrás
 - **Dokumentáció**Részletes útmutatók itt: [Aspose dokumentáció](https://reference.aspose.com/cells/java/).

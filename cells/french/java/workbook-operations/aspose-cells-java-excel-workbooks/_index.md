@@ -199,11 +199,11 @@ Vous maîtrisez désormais la création et la gestion de classeurs Excel avec As
 
 ## Section FAQ
 
-1. **Comment installer Aspose.Cells pour Java dans mon projet ?**
-   - Ajoutez-le en tant que dépendance à l’aide de Maven ou Gradle, comme indiqué dans ce tutoriel.
+**Comment installer Aspose.Cells pour Java dans mon projet ?**  
+Ajoutez-le en tant que dépendance à l’aide de Maven ou Gradle, comme indiqué dans ce tutoriel.
 
-2. **Puis-je copier les formats de cellule avec les hauteurs de ligne ?**
-   - Oui, utilisez `PasteType.FORMATS` pour conserver les attributs de formatage pendant la copie.
+**Puis-je copier les formats de cellule avec les hauteurs de ligne ?**  
+Oui, utilisez `PasteType.FORMATS` pour conserver les attributs de formatage pendant la copie.
 
-3. **Existe-t-il un support pour d’autres formats de fichiers Excel en plus de XLSX ?**
-   - Absolument ! Aspose.Cells prend en charge différents formats, notamment XLS et CSV.
+**Existe-t-il un support pour d’autres formats de fichiers Excel en plus de XLSX ?**  
+Absolument ! Aspose.Cells prend en charge différents formats, notamment XLS et CSV.

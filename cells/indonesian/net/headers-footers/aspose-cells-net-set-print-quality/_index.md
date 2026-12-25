@@ -144,20 +144,20 @@ Ambil tindakan hari ini dan terapkan fitur hebat ini dalam proyek Anda!
 
 ## GYIK szekció
 
-1. **Berapa kualitas cetak maksimum yang dapat saya atur?**
-   - Anda dapat mengatur hingga 600 dpi, menawarkan keluaran resolusi tinggi untuk dokumen terperinci.
+**Berapa kualitas cetak maksimum yang dapat saya atur?**  
+Anda dapat mengatur hingga 600 dpi, menawarkan keluaran resolusi tinggi untuk dokumen terperinci.
 
-2. **Használhatom az Aspose.Cells-t licenc vásárlása nélkül?**
-   - Ya, Anda dapat memulai dengan uji coba gratis atau lisensi sementara, tetapi memiliki batasan pada fitur dan waktu penggunaan.
+**Használhatom az Aspose.Cells-t licenc vásárlása nélkül?**  
+Ya, Anda dapat memulai dengan uji coba gratis atau lisensi sementara, tetapi memiliki batasan pada fitur dan waktu penggunaan.
 
-3. **Bagaimana cara menangani file Excel besar secara efisien di .NET menggunakan Aspose.Cells?**
-   - Memanfaatkan teknik manajemen memori yang efisien seperti pembuangan objek dan pemrosesan aliran untuk mengoptimalkan kinerja.
+**Bagaimana cara menangani file Excel besar secara efisien di .NET menggunakan Aspose.Cells?**  
+Memanfaatkan teknik manajemen memori yang efisien seperti pembuangan objek dan pemrosesan aliran untuk mengoptimalkan kinerja.
 
-4. **Apakah ada dukungan untuk format file lain selain Excel?**
-   - Ya, Aspose.Cells mendukung berbagai format termasuk CSV, JSON, PDF, dan banyak lagi.
+**Apakah ada dukungan untuk format file lain selain Excel?**  
+Ya, Aspose.Cells mendukung berbagai format termasuk CSV, JSON, PDF, dan banyak lagi.
 
-5. **Dapatkah saya mengubah pengaturan cetak secara terprogram pada berkas yang sudah ada?**
-   - Tentu saja! Anda dapat memuat buku kerja yang sudah ada dan menyesuaikan kualitas cetaknya seperti yang ditunjukkan di atas.
+**Dapatkah saya mengubah pengaturan cetak secara terprogram pada berkas yang sudah ada?**  
+Tentu saja! Anda dapat memuat buku kerja yang sudah ada dan menyesuaikan kualitas cetaknya seperti yang ditunjukkan di atas.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

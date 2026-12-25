@@ -123,16 +123,21 @@ In deze tutorial heb je geleerd hoe je grafiekondertitels uit een ODS-bestand ku
 Als u de mogelijkheden van Aspose.Cells verder wilt verkennen, kunt u ook dieper ingaan op geavanceerdere functies zoals celopmaak en gegevensmanipulatie.
 
 ## FAQ-sectie
-1. **Wat als mijn grafiek meerdere ondertitels heeft?**
-   - Krijg toegang tot elke ondertitel met behulp van hun respectievelijke indexen via `chart.getSubTitle().get(index).getText()`.
-2. **Hoe verwerk ik ODS-bestanden met verschillende coderingen?**
-   - Aspose.Cells kan verschillende bestandscoderingen naadloos verwerken, maar zorg ervoor dat uw omgevingsinstellingen overeenkomen met de codering van het bestand voor optimale resultaten.
-3. **Kan dit geïntegreerd worden in een webapplicatie?**
-   - Ja, u kunt integreren door een backend-service op te zetten die ODS-bestanden verwerkt met Aspose.Cells en de vereiste gegevens retourneert naar uw frontend.
-4. **Wat zijn enkele alternatieven voor Aspose.Cells voor het verwerken van ODS-bestanden in Java?**
-   - Apache POI is een andere bibliotheek die ODS-formaten ondersteunt, maar mogelijk niet dezelfde uitgebreide functies biedt als Aspose.Cells.
-5. **Hoe los ik veelvoorkomende fouten met Aspose.Cells op?**
-   - Controleer de [Aspose-forum](https://forum.aspose.com/c/cells/9) voor oplossingen en zorg ervoor dat uw afhankelijkheden correct zijn geconfigureerd.
+
+**Wat als mijn grafiek meerdere ondertitels heeft?**  
+Krijg toegang tot elke ondertitel met behulp van hun respectievelijke indexen via `chart.getSubTitle().get(index).getText()`.
+
+**Hoe verwerk ik ODS-bestanden met verschillende coderingen?**  
+Aspose.Cells kan verschillende bestandscoderingen naadloos verwerken, maar zorg ervoor dat uw omgevingsinstellingen overeenkomen met de codering van het bestand voor optimale resultaten.
+
+**Kan dit geïntegreerd worden in een webapplicatie?**  
+Ja, u kunt integreren door een backend-service op te zetten die ODS-bestanden verwerkt met Aspose.Cells en de vereiste gegevens retourneert naar uw frontend.
+
+**Wat zijn enkele alternatieven voor Aspose.Cells voor het verwerken van ODS-bestanden in Java?**  
+Apache POI is een andere bibliotheek die ODS-formaten ondersteunt, maar mogelijk niet dezelfde uitgebreide functies biedt als Aspose.Cells.
+
+**Hoe los ik veelvoorkomende fouten met Aspose.Cells op?**  
+Controleer de [Aspose-forum](https://forum.aspose.com/c/cells/9) voor oplossingen en zorg ervoor dat uw afhankelijkheden correct zijn geconfigureerd.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/cells/java/)

@@ -169,16 +169,21 @@ Bây giờ bạn đã học cách xác thực danh sách thả xuống Excel b�
 **Kêu gọi hành động:** Triển khai các giải pháp này vào dự án tiếp theo của bạn và xem sự khác biệt trong việc quản lý các tệp Excel hiệu quả!
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Cells dành cho Java là gì?**
-   - Một thư viện mạnh mẽ để thao tác các tệp Excel theo chương trình, hỗ trợ nhiều tính năng như tạo, chỉnh sửa và xác thực tài liệu Excel.
-2. **Làm thế nào để cài đặt Aspose.Cells cho dự án của tôi?**
-   - Sử dụng Maven hoặc Gradle như được hiển thị ở trên để thêm Aspose.Cells làm phần phụ thuộc vào tệp cấu hình dự án của bạn.
-3. **Tôi có thể sử dụng Aspose.Cells mà không cần mua giấy phép không?**
-   - Có, bạn có thể dùng thử miễn phí, nhưng một số tính năng có thể bị hạn chế cho đến khi bạn có được giấy phép tạm thời hoặc mua.
-4. **Lợi ích chính của việc sử dụng xác thực thả xuống trong tệp Excel là gì?**
-   - Menu thả xuống giúp đảm bảo nhập dữ liệu nhất quán và chính xác bằng cách giới hạn dữ liệu đầu vào theo các tùy chọn được xác định trước.
-5. **Làm thế nào để khắc phục sự cố khi xác thực danh sách thả xuống?**
-   - Kiểm tra đường dẫn tệp, tên bảng tính và tham chiếu ô để đảm bảo tính chính xác; tham khảo tài liệu Aspose.Cells để biết các mẹo khắc phục sự cố nâng cao.
+
+**Aspose.Cells dành cho Java là gì?**  
+Một thư viện mạnh mẽ để thao tác các tệp Excel theo chương trình, hỗ trợ nhiều tính năng như tạo, chỉnh sửa và xác thực tài liệu Excel.
+
+**Làm thế nào để cài đặt Aspose.Cells cho dự án của tôi?**  
+Sử dụng Maven hoặc Gradle như được hiển thị ở trên để thêm Aspose.Cells làm phần phụ thuộc vào tệp cấu hình dự án của bạn.
+
+**Tôi có thể sử dụng Aspose.Cells mà không cần mua giấy phép không?**  
+Có, bạn có thể dùng thử miễn phí, nhưng một số tính năng có thể bị hạn chế cho đến khi bạn có được giấy phép tạm thời hoặc mua.
+
+**Lợi ích chính của việc sử dụng xác thực thả xuống trong tệp Excel là gì?**  
+Menu thả xuống giúp đảm bảo nhập dữ liệu nhất quán và chính xác bằng cách giới hạn dữ liệu đầu vào theo các tùy chọn được xác định trước.
+
+**Làm thế nào để khắc phục sự cố khi xác thực danh sách thả xuống?**  
+Kiểm tra đường dẫn tệp, tên bảng tính và tham chiếu ô để đảm bảo tính chính xác; tham khảo tài liệu Aspose.Cells để biết các mẹo khắc phục sự cố nâng cao.
 
 ## Tài nguyên
 - [Tài liệu Java Aspose.Cells](https://reference.aspose.com/cells/java/)

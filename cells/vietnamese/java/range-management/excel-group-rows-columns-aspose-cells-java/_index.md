@@ -175,16 +175,20 @@ Bây giờ bạn có các kỹ năng để nhóm các hàng và cột, cũng nh�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để cài đặt Aspose.Cells cho Java?**
-   - Sử dụng Maven hoặc Gradle để thêm phần phụ thuộc như được hiển thị trong phần thiết lập ở trên.
-2. **Tôi có thể sử dụng Aspose.Cells mà không cần giấy phép không?**
-   - Có, nhưng có giới hạn. Hãy xin giấy phép tạm thời để có quyền truy cập đầy đủ.
-3. **Nếu các hàng/cột được nhóm của tôi không hiển thị ở chế độ ẩn theo mặc định thì sao?**
-   - Đảm bảo `hidden` tham số được đặt thành true khi gọi `groupRows()` hoặc `groupColumns()`.
-4. **Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả?**
-   - Sử dụng luồng và tối ưu hóa mã của bạn để sử dụng bộ nhớ như được nêu chi tiết trong phần hiệu suất.
-5. **Tôi có thể tìm sự hỗ trợ ở đâu nếu gặp vấn đề?**
-   - Ghé thăm Aspose [diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9) để được cộng đồng và các chuyên gia hỗ trợ.
+**Làm thế nào để cài đặt Aspose.Cells cho Java?**  
+Sử dụng Maven hoặc Gradle để thêm phần phụ thuộc như được hiển thị trong phần thiết lập ở trên.
+
+**Tôi có thể sử dụng Aspose.Cells mà không cần giấy phép không?**  
+Có, nhưng có giới hạn. Hãy xin giấy phép tạm thời để có quyền truy cập đầy đủ.
+
+**Nếu các hàng/cột được nhóm của tôi không hiển thị ở chế độ ẩn theo mặc định thì sao?**  
+Đảm bảo `hidden` tham số được đặt thành true khi gọi `groupRows()` hoặc `groupColumns()`.
+
+**Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả?**  
+Sử dụng luồng và tối ưu hóa mã của bạn để sử dụng bộ nhớ như được nêu chi tiết trong phần hiệu suất.
+
+**Tôi có thể tìm sự hỗ trợ ở đâu nếu gặp vấn đề?**  
+Ghé thăm Aspose [diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9) để được cộng đồng và các chuyên gia hỗ trợ.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Java Aspose.Cells](https://reference.aspose.com/cells/java/)

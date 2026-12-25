@@ -136,16 +136,21 @@ Siguiendo esta guía, ha aprendido a inicializar un libro de trabajo, crear esti
 **Próximos pasos**¡Experimente con opciones de estilo adicionales o integre Aspose.Cells en aplicaciones más grandes para ver qué más puede hacer!
 
 ## Sección de preguntas frecuentes
-1. **¿Cuál es el uso principal de Aspose.Cells para Java?**
-   - Permite la manipulación y gestión integral de archivos Excel en aplicaciones Java.
-2. **¿Cómo puedo aplicar estilo a varias celdas a la vez?**
-   - Iterar a través de rangos de celdas y aplicar estilos mediante programación.
-3. **¿Puedo cambiar el tamaño de fuente usando Aspose.Cells?**
-   - Sí, acceder a la `Font` Propiedades del objeto para ajustar el tamaño según sea necesario.
-4. **¿Qué pasa si mi archivo de Excel no se carga correctamente?**
-   - Verifique la ruta de su archivo y asegúrese de haber configurado las dependencias correctamente.
-5. **¿Hay alguna forma de aplicar estilos de forma condicional?**
-   - Utilice la lógica de Java para determinar las condiciones bajo las cuales se deben aplicar los estilos.
+
+**¿Cuál es el uso principal de Aspose.Cells para Java?**  
+Permite la manipulación y gestión integral de archivos Excel en aplicaciones Java.
+
+**¿Cómo puedo aplicar estilo a varias celdas a la vez?**  
+Iterar a través de rangos de celdas y aplicar estilos mediante programación.
+
+**¿Puedo cambiar el tamaño de fuente usando Aspose.Cells?**  
+Sí, acceder a la `Font` Propiedades del objeto para ajustar el tamaño según sea necesario.
+
+**¿Qué pasa si mi archivo de Excel no se carga correctamente?**  
+Verifique la ruta de su archivo y asegúrese de haber configurado las dependencias correctamente.
+
+**¿Hay alguna forma de aplicar estilos de forma condicional?**  
+Utilice la lógica de Java para determinar las condiciones bajo las cuales se deben aplicar los estilos.
 
 ## Recursos
 Para obtener más información, consulte estos recursos:

@@ -164,20 +164,20 @@ Aspose.Cells Java 支援各種實際應用：
 
 ## 常見問題部分
 
-1. **Aspose.Cells for Java 用於什麼？**  
-   它是一個功能強大的庫，可以在 Java 應用程式中以程式設計方式操作 Excel 電子表格。
+**Aspose.Cells for Java 用於什麼？**  
+它是一個功能強大的庫，可以在 Java 應用程式中以程式設計方式操作 Excel 電子表格。
 
-2. **如何取得 Aspose.Cells 的臨時授權？**  
-   訪問 [Aspose 網站](https://purchase.aspose.com/temporary-license/) 並依照指示申請臨時許可證。
+**如何取得 Aspose.Cells 的臨時授權？**  
+訪問 [Aspose 網站](https://purchase.aspose.com/temporary-license/) 並依照指示申請臨時許可證。
 
-3. **Aspose.Cells 能有效處理大型 Excel 檔案嗎？**  
-   是的，它旨在以優化的效能管理大型資料集。
+**Aspose.Cells 能有效處理大型 Excel 檔案嗎？**  
+是的，它旨在以優化的效能管理大型資料集。
 
-4. **哪些版本的 Java 與 Aspose.Cells for Java 25.3 相容？**  
-   建議使用 Java 8 或更高版本以實現相容性和最佳效能。
+**哪些版本的 Java 與 Aspose.Cells for Java 25.3 相容？**  
+建議使用 Java 8 或更高版本以實現相容性和最佳效能。
 
-5. **在哪裡可以找到更多使用 Aspose.Cells for Java 的範例？**  
-   這 [Aspose 文檔](https://reference.aspose.com/cells/java/) 提供全面的指南和程式碼範例。
+**在哪裡可以找到更多使用 Aspose.Cells for Java 的範例？**  
+這 [Aspose 文檔](https://reference.aspose.com/cells/java/) 提供全面的指南和程式碼範例。
 
 ## 資源
 

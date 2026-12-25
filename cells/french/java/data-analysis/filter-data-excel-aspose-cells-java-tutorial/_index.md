@@ -128,16 +128,21 @@ Vous devriez maintenant maîtriser le filtrage des données Excel lors du charge
 **Prochaines étapes**:Essayez d’implémenter cette solution dans votre propre projet pour constater les avantages par vous-même !
 
 ## Section FAQ
-1. **Puis-je charger des fichiers Excel sans graphiques à l'aide d'Aspose.Cells ?**
-   Oui, en définissant des paramètres appropriés `LoadDataFilterOptions`.
-2. **Sous quels formats puis-je enregistrer mon classeur ?**
-   Les formats tels que PDF, XLSX et CSV sont pris en charge.
-3. **Aspose.Cells est-il gratuit à utiliser ?**
-   Il offre une période d'essai ; pour un accès complet, un achat est requis.
-4. **Comment gérer efficacement les fichiers Excel volumineux ?**
-   Utilisez des filtres pour charger uniquement les parties nécessaires du classeur.
-5. **Cette approche peut-elle être utilisée dans les applications Web ?**
-   Absolument ! C'est idéal pour charger sélectivement des données avant de les afficher sur des pages web.
+
+**Puis-je charger des fichiers Excel sans graphiques à l'aide d'Aspose.Cells ?**  
+Oui, en définissant des paramètres appropriés `LoadDataFilterOptions`.
+
+**Sous quels formats puis-je enregistrer mon classeur ?**  
+Les formats tels que PDF, XLSX et CSV sont pris en charge.
+
+**Aspose.Cells est-il gratuit à utiliser ?**  
+Il offre une période d'essai ; pour un accès complet, un achat est requis.
+
+**Comment gérer efficacement les fichiers Excel volumineux ?**  
+Utilisez des filtres pour charger uniquement les parties nécessaires du classeur.
+
+**Cette approche peut-elle être utilisée dans les applications Web ?**  
+Absolument ! C'est idéal pour charger sélectivement des données avant de les afficher sur des pages web.
 
 ## Ressources
 - [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/java/)

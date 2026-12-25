@@ -123,16 +123,21 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách chuyển đ�
 Các bước tiếp theo bao gồm thử nghiệm với các tùy chọn kết xuất khác nhau và khám phá các tính năng bổ sung của Aspose.Cells. Để biết thông tin chi tiết hơn, hãy tham khảo [Tài liệu Aspose](https://reference.aspose.com/cells/net/).
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể chuyển đổi bảng tính Excel sang các định dạng hình ảnh khác không?**
-   - Có, bằng cách điều chỉnh `ImageType` TRONG `ImageOrPrintOptions`, bạn có thể xuất ra PNG, BMP, GIF và nhiều định dạng khác.
-2. **Tôi phải xử lý các tệp Excel lớn như thế nào?**
-   - Hãy cân nhắc xử lý từng trang tính riêng lẻ hoặc tối ưu hóa dữ liệu trước khi chuyển đổi để quản lý việc sử dụng bộ nhớ hiệu quả.
-3. **Aspose.Cells có yêu cầu giấy phép không?**
-   - Mặc dù có bản dùng thử miễn phí nhưng nếu sử dụng cho mục đích thương mại, bạn cần phải mua giấy phép.
-4. **Quá trình này có thể được tự động hóa trong các ứng dụng .NET không?**
-   - Hoàn toàn có thể! Tích hợp các bước này vào logic ứng dụng của bạn để xử lý hàng loạt hoặc chuyển đổi theo sự kiện.
-5. **Tôi có thể tìm sự hỗ trợ ở đâu nếu gặp vấn đề?**
-   - Các [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9) là nơi tuyệt vời để tìm kiếm sự giúp đỡ từ cộng đồng và nhân viên Aspose.
+
+**Tôi có thể chuyển đổi bảng tính Excel sang các định dạng hình ảnh khác không?**  
+Có, bằng cách điều chỉnh `ImageType` TRONG `ImageOrPrintOptions`, bạn có thể xuất ra PNG, BMP, GIF và nhiều định dạng khác.
+
+**Tôi phải xử lý các tệp Excel lớn như thế nào?**  
+Hãy cân nhắc xử lý từng trang tính riêng lẻ hoặc tối ưu hóa dữ liệu trước khi chuyển đổi để quản lý việc sử dụng bộ nhớ hiệu quả.
+
+**Aspose.Cells có yêu cầu giấy phép không?**  
+Mặc dù có bản dùng thử miễn phí nhưng nếu sử dụng cho mục đích thương mại, bạn cần phải mua giấy phép.
+
+**Quá trình này có thể được tự động hóa trong các ứng dụng .NET không?**  
+Hoàn toàn có thể! Tích hợp các bước này vào logic ứng dụng của bạn để xử lý hàng loạt hoặc chuyển đổi theo sự kiện.
+
+**Tôi có thể tìm sự hỗ trợ ở đâu nếu gặp vấn đề?**  
+Các [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9) là nơi tuyệt vời để tìm kiếm sự giúp đỡ từ cộng đồng và nhân viên Aspose.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/cells/net/)

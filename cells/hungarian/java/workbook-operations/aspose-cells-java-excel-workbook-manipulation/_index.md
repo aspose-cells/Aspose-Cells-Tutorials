@@ -134,16 +134,21 @@ Ebben az oktatóanyagban azt vizsgáltuk meg, hogyan használhatjuk az Aspose.Ce
 **Következő lépések**Kísérletezzen az Aspose.Cells más funkcióival, például a diagramkezeléssel vagy az adatérvényesítéssel, hogy elmélyítse ismereteit.
 
 ## GYIK szekció
-1. **Hogyan kezelhetem hatékonyan a nagyméretű Excel fájlokat?**
-   - Használja az Aspose.Cells által biztosított streamelési és memóriakezelési technikákat.
-2. **Használhatom az Aspose.Cells for Java függvényt egy webes alkalmazásban?**
-   - Igen, zökkenőmentesen integrálható a legtöbb szerveroldali technológiával.
-3. **Milyen formátumban menthetek el egy Aspose.Cells munkafüzetet?**
-   - A formátumok közé tartozik a PDF, XLSX, CSV és egyebek.
-4. **Hogyan kezelhetem a külső adatforrásoktól függő képleteket?**
-   - Győződjön meg arról, hogy a külső referenciák elérhetők, vagy adjon meg próbaverziókat teszteléshez.
-5. **Van ingyenes verziója az Aspose.Cells Java-nak?**
-   - Korlátozott funkciókkal rendelkező próbaverzió érhető el. A vásárlási opciók teljes hozzáférést biztosítanak.
+
+**Hogyan kezelhetem hatékonyan a nagyméretű Excel fájlokat?**  
+Használja az Aspose.Cells által biztosított streamelési és memóriakezelési technikákat.
+
+**Használhatom az Aspose.Cells for Java függvényt egy webes alkalmazásban?**  
+Igen, zökkenőmentesen integrálható a legtöbb szerveroldali technológiával.
+
+**Milyen formátumban menthetek el egy Aspose.Cells munkafüzetet?**  
+A formátumok közé tartozik a PDF, XLSX, CSV és egyebek.
+
+**Hogyan kezelhetem a külső adatforrásoktól függő képleteket?**  
+Győződjön meg arról, hogy a külső referenciák elérhetők, vagy adjon meg próbaverziókat teszteléshez.
+
+**Van ingyenes verziója az Aspose.Cells Java-nak?**  
+Korlátozott funkciókkal rendelkező próbaverzió érhető el. A vásárlási opciók teljes hozzáférést biztosítanak.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose Cells dokumentáció](https://reference.aspose.com/cells/java/)

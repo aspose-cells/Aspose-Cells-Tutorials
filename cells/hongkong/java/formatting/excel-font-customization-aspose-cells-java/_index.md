@@ -150,20 +150,21 @@ System.out.println("Workbook saved successfully.");
 - 嘗試將 Aspose.Cells 與資料庫整合以實現自動報告產生。
 
 ## 常見問題部分
-1. **使用 Aspose.Cells 的系統需求是什麼？**
-   - 執行 Java JDK 的機器和支援 Maven 或 Gradle 專案的 IDE。
 
-2. **我可以一次修改多個字體設定嗎？**
-   - 是的，你可以遍歷所有 `FontSetting` 單元格內的物件集體應用變更。
+**使用 Aspose.Cells 的系統需求是什麼？**  
+執行 Java JDK 的機器和支援 Maven 或 Gradle 專案的 IDE。
 
-3. **是否可以恢復使用 Aspose.Cells 所做的字體變更？**
-   - 當然，您可以在修改之前保存初始狀態來恢復原始字體。
+**我可以一次修改多個字體設定嗎？**  
+是的，你可以遍歷所有 `FontSetting` 單元格內的物件集體應用變更。
 
-4. **如何處理 Excel 檔案中字體更新期間出現的錯誤？**
-   - 圍繞程式碼邏輯實施異常處理以捕獲和管理任何運行時問題。
+**是否可以恢復使用 Aspose.Cells 所做的字體變更？**  
+當然，您可以在修改之前保存初始狀態來恢復原始字體。
 
-5. **Aspose.Cells 可以用於大規模資料處理嗎？**
-   - 是的，但請考慮優化資源使用（如前所述）以獲得最佳效能。
+**如何處理 Excel 檔案中字體更新期間出現的錯誤？**  
+圍繞程式碼邏輯實施異常處理以捕獲和管理任何運行時問題。
+
+**Aspose.Cells 可以用於大規模資料處理嗎？**  
+是的，但請考慮優化資源使用（如前所述）以獲得最佳效能。
 
 ## 資源
 - [Aspose.Cells文檔](https://reference.aspose.com/cells/java/)

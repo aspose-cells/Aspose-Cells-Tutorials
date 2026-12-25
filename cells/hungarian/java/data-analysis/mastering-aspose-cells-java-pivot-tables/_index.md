@@ -170,16 +170,21 @@ Most már megismerkedtél azzal, hogyan tölthetsz be, frissíthetsz, rendezhets
 Készen állsz kipróbálni? Vezesd be ezeket a megoldásokat, és vedd át az irányítást az Excel adatkezelésed felett!
 
 ## GYIK szekció
-1. **Mire használják az Aspose.Cells Javát?**
-   - Ez egy olyan könyvtár, amely Excel-fájlok programozott kezeléséhez használható, ideális az adatfeladatok automatizálásához.
-2. **Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells segítségével?**
-   - Optimalizáljon a nem használt adatok törlésével és a JVM memóriabeállításainak konfigurálásával.
-3. **Használhatom az Aspose.Cells-t nem Java környezetben?**
-   - Elérhető .NET és más platformokon; ez az oktatóanyag azonban a Javára összpontosít.
-4. **Mit tegyek, ha a pivot táblázatom nem frissül megfelelően?**
-   - Győződjön meg arról, hogy a forrásadatok naprakészek, és ellenőrizze a pivot tábla csatlakozási beállításait.
-5. **Hogyan tudom tovább testreszabni a pivot tábla rendezését?**
-   - Felfedezés `PivotField` metódusok adott mezők beállításához és rendezési sorrendek igény szerinti rendezéséhez.
+
+**Mire használják az Aspose.Cells Javát?**  
+Ez egy olyan könyvtár, amely Excel-fájlok programozott kezeléséhez használható, ideális az adatfeladatok automatizálásához.
+
+**Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells segítségével?**  
+Optimalizáljon a nem használt adatok törlésével és a JVM memóriabeállításainak konfigurálásával.
+
+**Használhatom az Aspose.Cells-t nem Java környezetben?**  
+Elérhető .NET és más platformokon; ez az oktatóanyag azonban a Javára összpontosít.
+
+**Mit tegyek, ha a pivot táblázatom nem frissül megfelelően?**  
+Győződjön meg arról, hogy a forrásadatok naprakészek, és ellenőrizze a pivot tábla csatlakozási beállításait.
+
+**Hogyan tudom tovább testreszabni a pivot tábla rendezését?**  
+Felfedezés `PivotField` metódusok adott mezők beállításához és rendezési sorrendek igény szerinti rendezéséhez.
 
 ## Erőforrás
 - **Dokumentáció:** Részletes útmutatókért látogasson el a következő címre: [Aspose hivatkozása](https://reference.aspose.com/cells/java/).

@@ -179,11 +179,21 @@ In diesem Handbuch haben Sie gelernt, wie Sie `LightCellsDataHandler` in Java mi
 - Engagieren Sie sich mit der Community auf [Asposes Forum](https://forum.aspose.com/c/cells/9) um Erkenntnisse auszutauschen oder Rat einzuholen.
 
 ## FAQ-Bereich
-1. **Wie gehe ich mit Fehlern bei der Verarbeitung um?** Implementieren Sie eine Ausnahmebehandlung für Ihre Codeblöcke und konsultieren Sie die Aspose-Dokumentation für spezifische Fehlercodes.
-2. **Kann ich Excel-Dateien aus einer Datenbank verarbeiten?** Ja, laden Sie die Datei in den Arbeitsspeicher oder auf die Festplatte herunter, bevor Sie sie mit Aspose.Cells laden.
-3. **Welche Vorteile bietet die Verwendung `LightCellsDataHandler`?** Es ermöglicht eine effiziente Verarbeitung bei minimalem Speicherverbrauch, ideal für große Datensätze.
-4. **Ist Aspose.Cells mit allen Excel-Formaten kompatibel?** Ja, es unterstützt eine Vielzahl von Excel-Formaten, darunter XLS, XLSX und mehr.
-5. **Wie kann ich die Funktionalität über die einfache Zellzählung hinaus erweitern?** Erkunden Sie die Aspose.Cells-API, um erweiterte Funktionen wie Formelberechnung oder Styling zu nutzen.
+
+**Wie gehe ich mit Fehlern bei der Verarbeitung um?**  
+Implementieren Sie eine Ausnahmebehandlung für Ihre Codeblöcke und konsultieren Sie die Aspose-Dokumentation für spezifische Fehlercodes.
+
+**Kann ich Excel-Dateien aus einer Datenbank verarbeiten?**  
+Ja, laden Sie die Datei in den Arbeitsspeicher oder auf die Festplatte herunter, bevor Sie sie mit Aspose.Cells laden.
+
+**Welche Vorteile bietet die Verwendung `LightCellsDataHandler`?**  
+Es ermöglicht eine effiziente Verarbeitung bei minimalem Speicherverbrauch, ideal für große Datensätze.
+
+**Ist Aspose.Cells mit allen Excel-Formaten kompatibel?**  
+Ja, es unterstützt eine Vielzahl von Excel-Formaten, darunter XLS, XLSX und mehr.
+
+**Wie kann ich die Funktionalität über die einfache Zellzählung hinaus erweitern?**  
+Erkunden Sie die Aspose.Cells-API, um erweiterte Funktionen wie Formelberechnung oder Styling zu nutzen.
 
 ## Ressourcen
 - [Aspose.Cells Java-Dokumentation](https://reference.aspose.com/cells/java/)

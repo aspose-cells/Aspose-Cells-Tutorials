@@ -136,17 +136,18 @@ Bu kılavuzu takip ederek, Aspose.Cells for .NET'i kullanarak Excel dosyaların�
 Sonraki adımlar arasında bu tekniklerin daha büyük veri işleme iş akışlarına entegre edilmesi veya kapsamlı belge yönetimi çözümleri için diğer Aspose kütüphanelerinin araştırılması yer alabilir.
 
 ## SSS Bölümü
-1. **Aspose.Cells'i nasıl kurarım?**
-   - Kurulum bölümünde gösterildiği gibi NuGet Paket Yöneticisini veya .NET CLI'yi kullanın.
-   
-2. **Aspose.Cells'in ücretsiz deneme sürümünü kullanabilir miyim?**
-   - Evet, yeteneklerini değerlendirmek için ücretsiz denemeye başlayabilirsiniz.
 
-3. **Aspose.Cells ile hangi tür belgeleri işleyebilirim?**
-   - Başlıca Excel dosyaları (.xlsx) olmakla birlikte, dönüştürme ve düzenleme için birden fazla formatı destekler.
+**Aspose.Cells'i nasıl kurarım?**  
+Kurulum bölümünde gösterildiği gibi NuGet Paket Yöneticisini veya .NET CLI'yi kullanın.
 
-4. **.NET Core veya .NET Framework desteği var mı?**
-   - Aspose.Cells hem .NET Core hem de .NET Framework projeleriyle uyumludur.
+**Aspose.Cells'in ücretsiz deneme sürümünü kullanabilir miyim?**  
+Evet, yeteneklerini değerlendirmek için ücretsiz denemeye başlayabilirsiniz.
 
-5. **Bir şeklin içindeki metni nasıl biçimlendiririm?**
-   - Erişim `TextBody` Bu eğitimde gösterildiği gibi, satır aralığı gibi metin özelliklerini değiştirmek için şeklin özelliği.
+**Aspose.Cells ile hangi tür belgeleri işleyebilirim?**  
+Başlıca Excel dosyaları (.xlsx) olmakla birlikte, dönüştürme ve düzenleme için birden fazla formatı destekler.
+
+**.NET Core veya .NET Framework desteği var mı?**  
+Aspose.Cells hem .NET Core hem de .NET Framework projeleriyle uyumludur.
+
+**Bir şeklin içindeki metni nasıl biçimlendiririm?**  
+Erişim `TextBody` Bu eğitimde gösterildiği gibi, satır aralığı gibi metin özelliklerini değiştirmek için şeklin özelliği.

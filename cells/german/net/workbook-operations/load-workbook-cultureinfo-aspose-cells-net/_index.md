@@ -135,20 +135,20 @@ Experimentieren Sie im nächsten Schritt mit verschiedenen Kulturen oder erkunde
 
 ## FAQ-Bereich
 
-1. **Was passiert, wenn bei Kulturzeichenfolgen Fehler auftreten?**
-   - Überprüfen Sie die Regionalcodes und stellen Sie sicher, dass sie mit denen von .NET übereinstimmen. `CultureInfo` Standards.
+**Was passiert, wenn bei Kulturzeichenfolgen Fehler auftreten?**  
+Überprüfen Sie die Regionalcodes und stellen Sie sicher, dass sie mit denen von .NET übereinstimmen. `CultureInfo` Standards.
 
-2. **Kann ich diese Methode für nicht numerische Daten verwenden?**
-   - Während sich dieser Leitfaden auf Zahlen konzentriert, gelten ähnliche Prinzipien auch für andere regionale Formate wie Datumsangaben.
+**Kann ich diese Methode für nicht numerische Daten verwenden?**  
+Während sich dieser Leitfaden auf Zahlen konzentriert, gelten ähnliche Prinzipien auch für andere regionale Formate wie Datumsangaben.
 
-3. **Gibt es eine Begrenzung für die Anzahl der Arbeitsmappen, die ich gleichzeitig verarbeiten kann?**
-   - Die Leistung hängt von den Systemressourcen ab. Aspose.Cells ist jedoch für die effiziente Verarbeitung großer Datensätze optimiert.
+**Gibt es eine Begrenzung für die Anzahl der Arbeitsmappen, die ich gleichzeitig verarbeiten kann?**  
+Die Leistung hängt von den Systemressourcen ab. Aspose.Cells ist jedoch für die effiziente Verarbeitung großer Datensätze optimiert.
 
-4. **Welche häufigen Fehler gibt es beim Festlegen von CultureInfo?**
-   - Eine Fehlkonfiguration der `NumberFodermat` or `DateTimeFormat` Eigenschaften können zu einer falschen Datenanalyse führen.
+**Welche häufigen Fehler gibt es beim Festlegen von CultureInfo?**  
+Eine Fehlkonfiguration der `NumberFodermat` or `DateTimeFormat` Eigenschaften können zu einer falschen Datenanalyse führen.
 
-5. **Wie gehe ich mit nicht unterstützten Dateiformaten um?**
-   - Stellen Sie sicher, dass Ihre Eingabedateien in einem von Aspose.Cells unterstützten Format vorliegen, z. B. Excel oder HTML.
+**Wie gehe ich mit nicht unterstützten Dateiformaten um?**  
+Stellen Sie sicher, dass Ihre Eingabedateien in einem von Aspose.Cells unterstützten Format vorliegen, z. B. Excel oder HTML.
 
 ## Ressourcen
 

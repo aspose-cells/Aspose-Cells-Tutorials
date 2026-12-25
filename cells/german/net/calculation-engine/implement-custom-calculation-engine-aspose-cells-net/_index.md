@@ -155,20 +155,20 @@ Dieses Tutorial hat Sie durch die Implementierung einer benutzerdefinierten Bere
 
 ## FAQ-Bereich
 
-1. **Wie installiere ich Aspose.Cells für .NET?**
-   - Verwenden Sie die .NET-CLI oder den Paket-Manager, wie im Abschnitt „Setup“ beschrieben.
+**Wie installiere ich Aspose.Cells für .NET?**  
+Verwenden Sie die .NET-CLI oder den Paket-Manager, wie im Abschnitt „Setup“ beschrieben.
 
-2. **Kann ich eine kostenlose Testversion von Aspose.Cells nutzen?**
-   - Ja, laden Sie es herunter und erkunden Sie eingeschränkte Funktionen mit einer kostenlosen Testversion.
+**Kann ich eine kostenlose Testversion von Aspose.Cells nutzen?**  
+Ja, laden Sie es herunter und erkunden Sie eingeschränkte Funktionen mit einer kostenlosen Testversion.
 
-3. **Was ist `CalcModeType.Manual` verwendet für?**
-   - Dadurch wird die Arbeitsmappe in den manuellen Berechnungsmodus versetzt, sodass Sie steuern können, wann Formeln neu berechnet werden.
+**Was ist `CalcModeType.Manual` verwendet für?**  
+Dadurch wird die Arbeitsmappe in den manuellen Berechnungsmodus versetzt, sodass Sie steuern können, wann Formeln neu berechnet werden.
 
-4. **Wie speichere ich meine Arbeitsmappe in verschiedenen Formaten?**
-   - Verwenden Sie die `Save` Methode der Workbook-Klasse und geben Sie das gewünschte Dateiformat an.
+**Wie speichere ich meine Arbeitsmappe in verschiedenen Formaten?**  
+Verwenden Sie die `Save` Methode der Workbook-Klasse und geben Sie das gewünschte Dateiformat an.
 
-5. **Kann diese Funktion in andere .NET-Anwendungen integriert werden?**
-   - Absolut! Aspose.Cells können in jede Anwendung integriert werden, die .NET-Bibliotheken unterstützt.
+**Kann diese Funktion in andere .NET-Anwendungen integriert werden?**  
+Absolut! Aspose.Cells können in jede Anwendung integriert werden, die .NET-Bibliotheken unterstützt.
 
 ## Ressourcen
 - [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/)

@@ -166,9 +166,11 @@ Daha sonra bu teknikleri projelerinize uygulamaya çalışın veya daha fazla ye
 
 ## SSS Bölümü
 
-1. **Şifrelenmiş Excel dosyamın güvenli kalmasını nasıl sağlayabilirim?**
-   - Güçlü parolalar ve şifreleme ayarları kullanın. Bunları güvenlik politikalarınıza göre düzenli olarak güncelleyin.
-2. **Kullanıcılar korunan Excel dosyasına erişemezse ne olur?**
-   - Doğru parolaya sahip olduklarından emin olun ve herhangi bir ek izin ayarlanması gerekip gerekmediğini kontrol edin.
-3. **Aspose.Cells'i dosyaların toplu işlenmesi için kullanabilir miyim?**
-   - Evet, birden fazla dosyayla çalışırken üretkenliği önemli ölçüde artırabilen toplu işlemleri destekler.
+**Şifrelenmiş Excel dosyamın güvenli kalmasını nasıl sağlayabilirim?**  
+Güçlü parolalar ve şifreleme ayarları kullanın. Bunları güvenlik politikalarınıza göre düzenli olarak güncelleyin.
+
+**Kullanıcılar korunan Excel dosyasına erişemezse ne olur?**  
+Doğru parolaya sahip olduklarından emin olun ve herhangi bir ek izin ayarlanması gerekip gerekmediğini kontrol edin.
+
+**Aspose.Cells'i dosyaların toplu işlenmesi için kullanabilir miyim?**  
+Evet, birden fazla dosyayla çalışırken üretkenliği önemli ölçüde artırabilen toplu işlemleri destekler.

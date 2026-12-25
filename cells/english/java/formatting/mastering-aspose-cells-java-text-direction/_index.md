@@ -193,20 +193,20 @@ We encourage you to try implementing these techniques in your projects and share
 
 ## FAQ Section
 
-1. **Can I change the text direction back to left-to-right?**  
-   Yes, set `style.setTextDirection(TextDirectionType.LEFT_TO_RIGHT);` on the cell's style.
-   
-2. **How do I handle exceptions during workbook operations?**  
-   Use try-catch blocks around your code snippets to catch and handle `CellsException`.
-   
-3. **Is Aspose.Cells compatible with all Excel formats?**  
-   Yes, it supports XLS, XLSX, and other formats.
-   
-4. **Can I use Aspose.Cells for large data sets?**  
-   Absolutely. It's designed to efficiently handle extensive data through optimized algorithms.
+**Can I change the text direction back to left-to-right?**  
+Yes, set `style.setTextDirection(TextDirectionType.LEFT_TO_RIGHT);` on the cell's style.
 
-5. **Where can I find more examples of using Aspose.Cells?**  
-   Visit the [Aspose documentation](https://reference.aspose.com/cells/java/) and explore various code samples.
+**How do I handle exceptions during workbook operations?**  
+Use try-catch blocks around your code snippets to catch and handle `CellsException`.
+
+**Is Aspose.Cells compatible with all Excel formats?**  
+Yes, it supports XLS, XLSX, and other formats.
+
+**Can I use Aspose.Cells for large data sets?**  
+Absolutely. It's designed to efficiently handle extensive data through optimized algorithms.
+
+**Where can I find more examples of using Aspose.Cells?**  
+Visit the [Aspose documentation](https://reference.aspose.com/cells/java/) and explore various code samples.
 
 ## Resources
 

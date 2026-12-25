@@ -166,16 +166,20 @@ Le animamos a explorar más a fondo e implementar estas soluciones en sus propia
 
 ## Sección de preguntas frecuentes
 
-1. **¿Puede Aspose.Cells funcionar con otros formatos de archivos?**
-   Sí, admite una amplia gama de formatos, incluidos CSV, JSON, XML y más.
-2. **¿Existe un límite para el tamaño del libro de trabajo que puedo manejar en la memoria?**
-   Los únicos límites son la memoria disponible de su sistema y la configuración del espacio de almacenamiento dinámico de Java.
-3. **¿Cómo puedo solucionar problemas de rendimiento con Aspose.Cells?**
-   Asegúrese de que la asignación de memoria sea adecuada y considere crear un perfil de su aplicación para detectar cuellos de botella.
-4. **¿Puede Aspose.Cells integrarse con servicios en la nube?**
-   Sí, se puede utilizar junto con varias soluciones de almacenamiento en la nube para una gestión fluida de archivos.
-5. **¿Cuáles son las opciones de licencia disponibles para Aspose.Cells?**
-   Las opciones incluyen una licencia de prueba gratuita, licencias temporales para evaluación y planes de compra comercial.
+**¿Puede Aspose.Cells funcionar con otros formatos de archivos?**  
+Sí, admite una amplia gama de formatos, incluidos CSV, JSON, XML y más.
+
+**¿Existe un límite para el tamaño del libro de trabajo que puedo manejar en la memoria?**  
+Los únicos límites son la memoria disponible de su sistema y la configuración del espacio de almacenamiento dinámico de Java.
+
+**¿Cómo puedo solucionar problemas de rendimiento con Aspose.Cells?**  
+Asegúrese de que la asignación de memoria sea adecuada y considere crear un perfil de su aplicación para detectar cuellos de botella.
+
+**¿Puede Aspose.Cells integrarse con servicios en la nube?**  
+Sí, se puede utilizar junto con varias soluciones de almacenamiento en la nube para una gestión fluida de archivos.
+
+**¿Cuáles son las opciones de licencia disponibles para Aspose.Cells?**  
+Las opciones incluyen una licencia de prueba gratuita, licencias temporales para evaluación y planes de compra comercial.
 
 ## Recursos
 - [Documentación de Aspose.Cells](https://reference.aspose.com/cells/java/)

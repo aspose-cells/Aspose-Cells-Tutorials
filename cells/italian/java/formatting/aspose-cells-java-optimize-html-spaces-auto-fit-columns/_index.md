@@ -182,16 +182,21 @@ Implementando Aspose.Cells per Java, è possibile gestire efficacemente gli spaz
 Pronti a portare i vostri progetti Java a un livello superiore? Provate a implementare queste soluzioni oggi stesso e scoprite la differenza che fanno nella gestione dei vostri dati!
 
 ## Sezione FAQ
-1. **A cosa serve Aspose.Cells per Java?**
-   - È una libreria progettata per creare, modificare e convertire file Excel all'interno di applicazioni Java.
-2. **Come posso gestire cartelle di lavoro di grandi dimensioni con Aspose.Cells?**
-   - Ottimizza l'utilizzo della memoria elaborando i dati in blocchi più piccoli o aumentando la dimensione heap della JVM.
-3. **Posso utilizzare Aspose.Cells senza acquistare una licenza?**
-   - Sì, puoi iniziare con la prova gratuita per esplorarne le funzionalità, ma per un utilizzo commerciale a lungo termine è necessario un acquisto.
-4. **Come posso rimuovere gli spazi ridondanti dall'HTML utilizzando Java?**
-   - Utilizzo `HtmlLoadOptions` e impostare `deleteRedundantSpaces(true)` quando carichi il contenuto HTML in una cartella di lavoro Aspose.Cells.
-5. **L'adattamento automatico delle colonne influisce sulle prestazioni?**
-   - L'adattamento automatico può richiedere molte risorse per set di dati di grandi dimensioni, quindi è opportuno utilizzarlo giudiziosamente in base alle dimensioni dei dati.
+
+**A cosa serve Aspose.Cells per Java?**  
+È una libreria progettata per creare, modificare e convertire file Excel all'interno di applicazioni Java.
+
+**Come posso gestire cartelle di lavoro di grandi dimensioni con Aspose.Cells?**  
+Ottimizza l'utilizzo della memoria elaborando i dati in blocchi più piccoli o aumentando la dimensione heap della JVM.
+
+**Posso utilizzare Aspose.Cells senza acquistare una licenza?**  
+Sì, puoi iniziare con la prova gratuita per esplorarne le funzionalità, ma per un utilizzo commerciale a lungo termine è necessario un acquisto.
+
+**Come posso rimuovere gli spazi ridondanti dall'HTML utilizzando Java?**  
+Utilizzo `HtmlLoadOptions` e impostare `deleteRedundantSpaces(true)` quando carichi il contenuto HTML in una cartella di lavoro Aspose.Cells.
+
+**L'adattamento automatico delle colonne influisce sulle prestazioni?**  
+L'adattamento automatico può richiedere molte risorse per set di dati di grandi dimensioni, quindi è opportuno utilizzarlo giudiziosamente in base alle dimensioni dei dati.
 
 ## Risorse
 - [Documentazione Java di Aspose.Cells](https://reference.aspose.com/cells/java/)

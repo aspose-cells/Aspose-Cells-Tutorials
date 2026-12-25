@@ -169,20 +169,20 @@ Klaar om dieper te duiken? Probeer de oplossing te implementeren en ontdek de ui
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Cells voor .NET?**
-   - Het is een krachtige bibliotheek waarmee ontwikkelaars Excel-bestanden programmatisch kunnen beheren in .NET-toepassingen.
+**Wat is Aspose.Cells voor .NET?**  
+Het is een krachtige bibliotheek waarmee ontwikkelaars Excel-bestanden programmatisch kunnen beheren in .NET-toepassingen.
 
-2. **Kan ik Aspose.Cells gebruiken met elke versie van .NET?**
-   - Ja, zowel .NET Framework als .NET Core-versies vanaf 4.5 worden ondersteund.
+**Kan ik Aspose.Cells gebruiken met elke versie van .NET?**  
+Ja, zowel .NET Framework als .NET Core-versies vanaf 4.5 worden ondersteund.
 
-3. **Hoe ga ik om met uitzonderingen bij het verifiëren van wachtwoorden?**
-   - Gebruik try-catch-blokken om fouten zoals onjuiste paden of ongeldige wachtwoorden op een elegante manier te beheren.
+**Hoe ga ik om met uitzonderingen bij het verifiëren van wachtwoorden?**  
+Gebruik try-catch-blokken om fouten zoals onjuiste paden of ongeldige wachtwoorden op een elegante manier te beheren.
 
-4. **Wat zijn enkele veelvoorkomende problemen met bestandsstroombeheer?**
-   - Als streams niet goed worden afgesloten, kunnen er resourcelekken en datacorruptie ontstaan.
+**Wat zijn enkele veelvoorkomende problemen met bestandsstroombeheer?**  
+Als streams niet goed worden afgesloten, kunnen er resourcelekken en datacorruptie ontstaan.
 
-5. **Zit er een limiet aan de grootte van de Excel-bestanden die ik kan verwerken?**
-   - Hoewel Aspose.Cells grote bestanden ondersteunt, kunnen de prestaties variëren afhankelijk van de systeembronnen.
+**Zit er een limiet aan de grootte van de Excel-bestanden die ik kan verwerken?**  
+Hoewel Aspose.Cells grote bestanden ondersteunt, kunnen de prestaties variëren afhankelijk van de systeembronnen.
 
 ## Bronnen
 

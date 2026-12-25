@@ -113,16 +113,20 @@ Sẵn sàng để tìm hiểu sâu hơn? Triển khai giải pháp này trong d�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả?**
-   - Sử dụng luồng để quản lý hiệu quả việc sử dụng bộ nhớ trong khi xử lý các tệp lớn.
-2. **Tôi có thể sử dụng Aspose.Cells cho các dự án thương mại không?**
-   - Có, nhưng bạn sẽ cần phải mua giấy phép để có đầy đủ tính năng trong các ứng dụng thương mại.
-3. **Lợi ích của việc sử dụng luồng với Aspose.Cells là gì?**
-   - Luồng cho phép xử lý tệp hiệu quả mà không cần tải toàn bộ nội dung vào bộ nhớ cùng một lúc.
-4. **Tôi có cần cấu hình đặc biệt để sử dụng Aspose.Cells trong .NET Core không?**
-   - Đảm bảo khả năng tương thích, nhưng nhìn chung, Aspose.Cells hoạt động liền mạch trên các môi trường .NET Framework và .NET Core.
-5. **Tôi có thể tìm thêm ví dụ về cách sử dụng Aspose.Cells ở đâu?**
-   - Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/cells/net/) để có hướng dẫn toàn diện và mẫu mã.
+**Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả?**  
+Sử dụng luồng để quản lý hiệu quả việc sử dụng bộ nhớ trong khi xử lý các tệp lớn.
+
+**Tôi có thể sử dụng Aspose.Cells cho các dự án thương mại không?**  
+Có, nhưng bạn sẽ cần phải mua giấy phép để có đầy đủ tính năng trong các ứng dụng thương mại.
+
+**Lợi ích của việc sử dụng luồng với Aspose.Cells là gì?**  
+Luồng cho phép xử lý tệp hiệu quả mà không cần tải toàn bộ nội dung vào bộ nhớ cùng một lúc.
+
+**Tôi có cần cấu hình đặc biệt để sử dụng Aspose.Cells trong .NET Core không?**  
+Đảm bảo khả năng tương thích, nhưng nhìn chung, Aspose.Cells hoạt động liền mạch trên các môi trường .NET Framework và .NET Core.
+
+**Tôi có thể tìm thêm ví dụ về cách sử dụng Aspose.Cells ở đâu?**  
+Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/cells/net/) để có hướng dẫn toàn diện và mẫu mã.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/cells/net/)

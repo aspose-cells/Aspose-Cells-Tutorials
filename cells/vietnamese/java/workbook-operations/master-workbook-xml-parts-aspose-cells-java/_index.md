@@ -178,16 +178,20 @@ Khám phá sâu hơn bằng cách tích hợp các kỹ thuật này vào các �
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Cells for Java được sử dụng để làm gì?**
-   - Đây là thư viện mạnh mẽ để quản lý các tệp Excel, bao gồm tạo, sửa đổi và trích xuất dữ liệu theo chương trình.
-2. **Làm thế nào để xử lý các tập dữ liệu XML lớn trong sổ làm việc?**
-   - Hãy cân nhắc việc chia nhỏ tập dữ liệu thành các phần nhỏ hơn hoặc tối ưu hóa lược đồ để cải thiện hiệu suất.
-3. **Tôi có thể sửa đổi các phần XML hiện có sau khi đã thêm vào không?**
-   - Có, bạn có thể truy xuất và cập nhật chúng khi cần bằng cách sử dụng ID duy nhất của chúng.
-4. **Một số vấn đề thường gặp với Aspose.Cells Java là gì?**
-   - Hạn chế cấp phép trong thời gian dùng thử, quản lý bộ nhớ cho các tập dữ liệu lớn và khả năng tương thích của phiên bản.
-5. **Tôi có thể nhận được hỗ trợ như thế nào nếu gặp vấn đề?**
-   - Ghé thăm [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9) để được hỗ trợ từ các chuyên gia Aspose và các thành viên cộng đồng.
+**Aspose.Cells for Java được sử dụng để làm gì?**  
+Đây là thư viện mạnh mẽ để quản lý các tệp Excel, bao gồm tạo, sửa đổi và trích xuất dữ liệu theo chương trình.
+
+**Làm thế nào để xử lý các tập dữ liệu XML lớn trong sổ làm việc?**  
+Hãy cân nhắc việc chia nhỏ tập dữ liệu thành các phần nhỏ hơn hoặc tối ưu hóa lược đồ để cải thiện hiệu suất.
+
+**Tôi có thể sửa đổi các phần XML hiện có sau khi đã thêm vào không?**  
+Có, bạn có thể truy xuất và cập nhật chúng khi cần bằng cách sử dụng ID duy nhất của chúng.
+
+**Một số vấn đề thường gặp với Aspose.Cells Java là gì?**  
+Hạn chế cấp phép trong thời gian dùng thử, quản lý bộ nhớ cho các tập dữ liệu lớn và khả năng tương thích của phiên bản.
+
+**Tôi có thể nhận được hỗ trợ như thế nào nếu gặp vấn đề?**  
+Ghé thăm [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9) để được hỗ trợ từ các chuyên gia Aspose và các thành viên cộng đồng.
 
 ## Tài nguyên
 - **Tài liệu**: Hướng dẫn toàn diện và tài liệu tham khảo API tại [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/java/)

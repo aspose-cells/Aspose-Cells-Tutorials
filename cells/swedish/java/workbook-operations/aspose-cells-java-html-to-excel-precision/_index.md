@@ -137,16 +137,21 @@ Genom att följa den här guiden har du lärt dig hur du effektivt laddar HTML-f
 **Nästa steg**Experimentera med olika konfigurationer av `HtmlLoadOptions` för att skräddarsy HTML-parsningsprocessen efter dina specifika behov. Fördjupa dig i Asposes dokumentation för avancerade funktioner.
 
 ## FAQ-sektion
-1. **Hur hanterar jag stora HTML-filer med Aspose.Cells?**
-   - Bryt ner stora HTML-dokument eller öka Java-heapstorleken för bättre prestanda.
-2. **Kan jag tolka icke-standardiserade HTML-taggar med Aspose.Cells?**
-   - Anpassa HtmlLoadOptions för att tillgodose specifika parsningskrav.
-3. **Är det möjligt att konvertera flera HTML-filer samtidigt?**
-   - Implementera batchbearbetning genom att iterera över en lista med filer och tillämpa samma laddnings- och sparningsåtgärder.
-4. **Hur hanterar jag licenser för Aspose.Cells i mitt program?**
-   - Följ Asposes licensdokumentation för att bädda in eller tillämpa din licens programmatiskt i ditt Java-projekt.
-5. **Vilka är några vanliga problem när man laddar HTML med Aspose.Cells?**
-   - Felaktiga taggar och attribut som inte stöds kan orsaka parsningsfel; se till att din HTML är korrekt utformad innan konvertering.
+
+**Hur hanterar jag stora HTML-filer med Aspose.Cells?**  
+Bryt ner stora HTML-dokument eller öka Java-heapstorleken för bättre prestanda.
+
+**Kan jag tolka icke-standardiserade HTML-taggar med Aspose.Cells?**  
+Anpassa HtmlLoadOptions för att tillgodose specifika parsningskrav.
+
+**Är det möjligt att konvertera flera HTML-filer samtidigt?**  
+Implementera batchbearbetning genom att iterera över en lista med filer och tillämpa samma laddnings- och sparningsåtgärder.
+
+**Hur hanterar jag licenser för Aspose.Cells i mitt program?**  
+Följ Asposes licensdokumentation för att bädda in eller tillämpa din licens programmatiskt i ditt Java-projekt.
+
+**Vilka är några vanliga problem när man laddar HTML med Aspose.Cells?**  
+Felaktiga taggar och attribut som inte stöds kan orsaka parsningsfel; se till att din HTML är korrekt utformad innan konvertering.
 
 ## Resurser
 - [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/java/)

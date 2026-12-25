@@ -157,16 +157,21 @@ Az Aspose.Cells for .NET segítségével elsajátítva a könyvtárkezelést és
 Fedezze fel az Aspose.Cells speciális funkcióit, mint például a diagramkészítés, az adatok importálása/exportálása és más rendszerekkel való integráció, hogy továbbfejlessze alkalmazásait.
 
 ## GYIK szekció
-1. **Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**
-   - Nagy adathalmazok kezeléséhez érdemes lehet az Aspose.Cells által biztosított streaming API-kat használni.
-2. **Testreszabhatom a cellák formázását az Aspose.Cells-ben?**
-   - Igen, különféle stílusokat és formátumokat alkalmazhat a cella megjelenésének javítására.
-3. **Milyen előfeltételei vannak az Aspose.Cells használatának?**
-   - A C# és a .NET alapvető ismerete, valamint az Aspose.Cells licencelt verziójának ismerete szükséges.
-4. **Hogyan integrálhatom az Aspose.Cells-t más adatforrásokkal?**
-   - Használja az Aspose kiterjedt API-ját Excel-fájlok adatbázisokból, webszolgáltatásokból stb. való csatlakoztatásához és kezeléséhez.
-5. **Milyen támogatási lehetőségek állnak rendelkezésre, ha problémákba ütközöm?**
-   - Látogatás [Aspose fóruma](https://forum.aspose.com/c/cells/9) közösségi támogatásért, vagy vegye fel a kapcsolatot a hivatalos támogatási csatornáikkal.
+
+**Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**  
+Nagy adathalmazok kezeléséhez érdemes lehet az Aspose.Cells által biztosított streaming API-kat használni.
+
+**Testreszabhatom a cellák formázását az Aspose.Cells-ben?**  
+Igen, különféle stílusokat és formátumokat alkalmazhat a cella megjelenésének javítására.
+
+**Milyen előfeltételei vannak az Aspose.Cells használatának?**  
+A C# és a .NET alapvető ismerete, valamint az Aspose.Cells licencelt verziójának ismerete szükséges.
+
+**Hogyan integrálhatom az Aspose.Cells-t más adatforrásokkal?**  
+Használja az Aspose kiterjedt API-ját Excel-fájlok adatbázisokból, webszolgáltatásokból stb. való csatlakoztatásához és kezeléséhez.
+
+**Milyen támogatási lehetőségek állnak rendelkezésre, ha problémákba ütközöm?**  
+Látogatás [Aspose fóruma](https://forum.aspose.com/c/cells/9) közösségi támogatásért, vagy vegye fel a kapcsolatot a hivatalos támogatási csatornáikkal.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Cells .NET dokumentáció](https://reference.aspose.com/cells/net/)

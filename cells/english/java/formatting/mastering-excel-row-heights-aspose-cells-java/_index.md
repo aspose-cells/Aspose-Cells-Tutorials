@@ -140,16 +140,21 @@ In this tutorial, you've learned how to set row heights in an Excel worksheet us
 Experiment with other Aspose.Cells features to further automate and optimize your spreadsheet tasks. Dive deeper into their documentation for more advanced functionalities!
 
 ## FAQ Section
-1. **How do I set individual row heights?**
-   - Use `getCells().setRowHeight(row, height)` method where `row` is the index and `height` in points.
-2. **Can I adjust column widths similarly?**
-   - Yes, use `setColumnWidth(columnIndex, widthInPoints)` for columns.
-3. **What if my Aspose.Cells version is outdated?**
-   - Update your dependencies to the latest stable release to access new features and bug fixes.
-4. **How do I handle exceptions during file operations?**
-   - Implement try-catch blocks around file operations to manage errors gracefully.
-5. **Where can I find more examples of using Aspose.Cells?**
-   - Explore the official [Aspose.Cells Java Reference](https://reference.aspose.com/cells/java/) for comprehensive guides and code samples.
+
+**How do I set individual row heights?**  
+Use `getCells().setRowHeight(row, height)` method where `row` is the index and `height` in points.
+
+**Can I adjust column widths similarly?**  
+Yes, use `setColumnWidth(columnIndex, widthInPoints)` for columns.
+
+**What if my Aspose.Cells version is outdated?**  
+Update your dependencies to the latest stable release to access new features and bug fixes.
+
+**How do I handle exceptions during file operations?**  
+Implement try-catch blocks around file operations to manage errors gracefully.
+
+**Where can I find more examples of using Aspose.Cells?**  
+Explore the official [Aspose.Cells Java Reference](https://reference.aspose.com/cells/java/) for comprehensive guides and code samples.
 
 ## Resources
 - **Documentation**: [Aspose.Cells Java Reference](https://reference.aspose.com/cells/java/)

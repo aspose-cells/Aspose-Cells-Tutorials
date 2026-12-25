@@ -188,20 +188,20 @@ Pronti a provarlo voi stessi? Iniziate a implementare questa soluzione nei vostr
 
 ## Sezione FAQ
 
-1. **Posso usare Aspose.Cells senza licenza?**
-   - Sì, ma con delle limitazioni. Una prova gratuita o una licenza temporanea consentono l'accesso completo a scopo di valutazione.
+**Posso usare Aspose.Cells senza licenza?**  
+Sì, ma con delle limitazioni. Una prova gratuita o una licenza temporanea consentono l'accesso completo a scopo di valutazione.
 
-2. **Come posso gestire in modo efficiente file Excel di grandi dimensioni?**
-   - Elaborare i fogli singolarmente e ottimizzare le tecniche di gestione della memoria in Java per garantire un funzionamento senza intoppi.
+**Come posso gestire in modo efficiente file Excel di grandi dimensioni?**  
+Elaborare i fogli singolarmente e ottimizzare le tecniche di gestione della memoria in Java per garantire un funzionamento senza intoppi.
 
-3. **Quali formati di immagine sono supportati da Aspose.Cells?**
-   - Oltre a PNG, puoi usare JPEG, BMP, GIF, TIFF e altri ancora.
+**Quali formati di immagine sono supportati da Aspose.Cells?**  
+Oltre a PNG, puoi usare JPEG, BMP, GIF, TIFF e altri ancora.
 
-4. **È possibile eseguire il rendering solo di parti specifiche di un foglio?**
-   - Sì, configura il `ImageOrPrintOptions` per colpire intervalli di celle specifici, se necessario.
+**È possibile eseguire il rendering solo di parti specifiche di un foglio?**  
+Sì, configura il `ImageOrPrintOptions` per colpire intervalli di celle specifici, se necessario.
 
-5. **Cosa devo fare se le immagini renderizzate non sono nitide?**
-   - Aumenta le impostazioni di risoluzione o verifica la presenza di problemi di compatibilità con il tuo ambiente Java.
+**Cosa devo fare se le immagini renderizzate non sono nitide?**  
+Aumenta le impostazioni di risoluzione o verifica la presenza di problemi di compatibilità con il tuo ambiente Java.
 
 ## Risorse
 - [Documentazione](https://reference.aspose.com/cells/java/)

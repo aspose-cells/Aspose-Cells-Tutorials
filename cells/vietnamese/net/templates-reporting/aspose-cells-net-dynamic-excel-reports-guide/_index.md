@@ -155,20 +155,21 @@ Khám phá các tính năng bổ sung như quy tắc định dạng có điều 
 Hãy thử thực hiện các bước này để nâng cao khả năng báo cáo Excel của bạn ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để cài đặt Aspose.Cells cho .NET?**
-   - Cài đặt thông qua trình quản lý gói NuGet bằng cách sử dụng `dotnet add package Aspose.Cells`.
 
-2. **Tôi có thể sử dụng Aspose.Cells mà không cần giấy phép không?**
-   - Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí, nhưng sẽ có giới hạn về chức năng.
+**Làm thế nào để cài đặt Aspose.Cells cho .NET?**  
+Cài đặt thông qua trình quản lý gói NuGet bằng cách sử dụng `dotnet add package Aspose.Cells`.
 
-3. **Tôi có thể thêm những loại biểu tượng nào vào ô?**
-   - Đèn giao thông, mũi tên, ngôi sao, biểu tượng và cờ sử dụng `ConditionalFormattingIcon`.
+**Tôi có thể sử dụng Aspose.Cells mà không cần giấy phép không?**  
+Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí, nhưng sẽ có giới hạn về chức năng.
 
-4. **Làm thế nào để quản lý các tập dữ liệu lớn trong Aspose.Cells?**
-   - Sử dụng các biện pháp quản lý bộ nhớ hiệu quả và tối ưu hóa bảng tính của bạn.
+**Tôi có thể thêm những loại biểu tượng nào vào ô?**  
+Đèn giao thông, mũi tên, ngôi sao, biểu tượng và cờ sử dụng `ConditionalFormattingIcon`.
 
-5. **Có thể tích hợp Aspose.Cells với các hệ thống khác không?**
-   - Có, Aspose.Cells có thể được tích hợp với nhiều nền tảng khác nhau để xử lý dữ liệu tốt hơn.
+**Làm thế nào để quản lý các tập dữ liệu lớn trong Aspose.Cells?**  
+Sử dụng các biện pháp quản lý bộ nhớ hiệu quả và tối ưu hóa bảng tính của bạn.
+
+**Có thể tích hợp Aspose.Cells với các hệ thống khác không?**  
+Có, Aspose.Cells có thể được tích hợp với nhiều nền tảng khác nhau để xử lý dữ liệu tốt hơn.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/cells/net/)

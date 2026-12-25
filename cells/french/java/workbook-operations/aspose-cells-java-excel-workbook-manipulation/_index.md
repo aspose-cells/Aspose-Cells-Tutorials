@@ -134,16 +134,21 @@ Dans ce tutoriel, nous avons découvert comment exploiter Aspose.Cells pour Java
 **Prochaines étapes**: Expérimentez d’autres fonctionnalités d’Aspose.Cells, telles que la manipulation de graphiques ou la validation de données, pour approfondir votre compréhension.
 
 ## Section FAQ
-1. **Comment puis-je gérer efficacement des fichiers Excel volumineux ?**
-   - Utilisez les techniques de streaming et de gestion de la mémoire fournies par Aspose.Cells.
-2. **Puis-je utiliser Aspose.Cells pour Java dans une application Web ?**
-   - Oui, il s’intègre parfaitement à la plupart des technologies côté serveur.
-3. **Sous quels formats puis-je enregistrer un classeur Aspose.Cells ?**
-   - Les formats incluent PDF, XLSX, CSV et plus encore.
-4. **Comment gérer les formules qui dépendent de sources de données externes ?**
-   - Assurez-vous que les références externes sont accessibles ou fournissez des valeurs fictives pour les tests.
-5. **Existe-t-il une version gratuite d'Aspose.Cells Java disponible ?**
-   - Une version d'essai est disponible avec des fonctionnalités limitées. Les options d'achat offrent un accès complet.
+
+**Comment puis-je gérer efficacement des fichiers Excel volumineux ?**  
+Utilisez les techniques de streaming et de gestion de la mémoire fournies par Aspose.Cells.
+
+**Puis-je utiliser Aspose.Cells pour Java dans une application Web ?**  
+Oui, il s’intègre parfaitement à la plupart des technologies côté serveur.
+
+**Sous quels formats puis-je enregistrer un classeur Aspose.Cells ?**  
+Les formats incluent PDF, XLSX, CSV et plus encore.
+
+**Comment gérer les formules qui dépendent de sources de données externes ?**  
+Assurez-vous que les références externes sont accessibles ou fournissez des valeurs fictives pour les tests.
+
+**Existe-t-il une version gratuite d'Aspose.Cells Java disponible ?**  
+Une version d'essai est disponible avec des fonctionnalités limitées. Les options d'achat offrent un accès complet.
 
 ## Ressources
 - **Documentation**: [Documentation des cellules Aspose](https://reference.aspose.com/cells/java/)

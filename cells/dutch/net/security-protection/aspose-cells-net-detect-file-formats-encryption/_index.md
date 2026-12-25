@@ -133,16 +133,21 @@ beschikt nu over de vaardigheden om bestandsformaten te detecteren en de encrypt
 Probeer deze technieken vandaag nog in uw projecten toe te passen en zie het verschil dat ze maken!
 
 ## FAQ-sectie
-1. **Hoe ga ik om met niet-ondersteunde bestandsindelingen?**
-   - Raadpleeg de documentatie van Aspose.Cells voor updates over ondersteunde formaten of converteer bestanden naar een compatibel formaat met behulp van hulpprogramma's van derden.
-2. **Kan ik encryptiecontroles in batchprocessen automatiseren?**
-   - Ja, u kunt lussen en verzamelingen gebruiken om meerdere bestanden tegelijk te verwerken. Zorg er daarbij voor dat voor elk bestand de versleutelingsstatus wordt gecontroleerd.
-3. **Wat moet ik doen als mijn applicatie crasht bij het detecteren van bestandsformaten?**
-   - Zorg ervoor dat u de nieuwste versie van Aspose.Cells gebruikt. Raadpleeg de foutlogboeken voor specifieke problemen met betrekking tot bestandspaden of niet-ondersteunde formaten.
-4. **Is het mogelijk om Aspose.Cells te integreren met andere gegevensservices?**
-   - Absoluut! Gebruik API's en SDK's van services zoals Azure, AWS of Google Cloud om de functionaliteit te verbeteren.
-5. **Hoe lang is de gratis proefperiode voor Aspose.Cells geldig?**
-   - De gratis proefperiode biedt volledige toegang tot de functies gedurende een beperkte periode, doorgaans 30 dagen. Overweeg daarna een tijdelijke licentie aan te schaffen voor een uitgebreide evaluatie.
+
+**Hoe ga ik om met niet-ondersteunde bestandsindelingen?**  
+Raadpleeg de documentatie van Aspose.Cells voor updates over ondersteunde formaten of converteer bestanden naar een compatibel formaat met behulp van hulpprogramma's van derden.
+
+**Kan ik encryptiecontroles in batchprocessen automatiseren?**  
+Ja, u kunt lussen en verzamelingen gebruiken om meerdere bestanden tegelijk te verwerken. Zorg er daarbij voor dat voor elk bestand de versleutelingsstatus wordt gecontroleerd.
+
+**Wat moet ik doen als mijn applicatie crasht bij het detecteren van bestandsformaten?**  
+Zorg ervoor dat u de nieuwste versie van Aspose.Cells gebruikt. Raadpleeg de foutlogboeken voor specifieke problemen met betrekking tot bestandspaden of niet-ondersteunde formaten.
+
+**Is het mogelijk om Aspose.Cells te integreren met andere gegevensservices?**  
+Absoluut! Gebruik API's en SDK's van services zoals Azure, AWS of Google Cloud om de functionaliteit te verbeteren.
+
+**Hoe lang is de gratis proefperiode voor Aspose.Cells geldig?**  
+De gratis proefperiode biedt volledige toegang tot de functies gedurende een beperkte periode, doorgaans 30 dagen. Overweeg daarna een tijdelijke licentie aan te schaffen voor een uitgebreide evaluatie.
 
 ## Bronnen
 - [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/)

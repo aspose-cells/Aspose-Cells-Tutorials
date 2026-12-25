@@ -171,7 +171,9 @@ Ez az oktatóanyag átfogó útmutatást nyújtott dinamikus munkafüzetek létr
 **Cselekvésre ösztönzés:** Próbálja ki ezeket a megoldásokat a következő projektjében, és tapasztalja meg az Excel-fájlok programozott kezelésének egyszerűségét!
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells .NET-hez?**
-   - Egy hatékony függvénykönyvtár, amely lehetővé teszi a fejlesztők számára, hogy Excel-táblázatokkal dolgozzanak .NET környezetben, olyan funkciókat kínálva, mint a munkafüzetek létrehozása, az adatkezelés és a képletszámítások.
-2. **Hogyan telepíthetem az Aspose.Cells for .NET-et?**
-   - Használja a fent megadott .NET CLI vagy Package Manager Console parancsokat.
+
+**Mi az Aspose.Cells .NET-hez?**  
+Egy hatékony függvénykönyvtár, amely lehetővé teszi a fejlesztők számára, hogy Excel-táblázatokkal dolgozzanak .NET környezetben, olyan funkciókat kínálva, mint a munkafüzetek létrehozása, az adatkezelés és a képletszámítások.
+
+**Hogyan telepíthetem az Aspose.Cells for .NET-et?**  
+Használja a fent megadott .NET CLI vagy Package Manager Console parancsokat.

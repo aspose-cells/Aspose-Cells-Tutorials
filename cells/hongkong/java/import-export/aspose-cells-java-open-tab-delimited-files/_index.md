@@ -109,16 +109,21 @@ Aspose.Cells 是一款商業產品，但您可以先免費試用以測試其功�
 下一步包括探索 Aspose.Cells 的更多高級功能或將其與其他工具整合以獲得全面的數據解決方案。
 
 ## 常見問題部分
-1. **我可以在沒有許可證的情況下使用 Aspose.Cells 嗎？**
-   - 是的，但有限制。考慮申請臨時許可證以獲得完全存取權限。
-2. **Aspose.Cells 支援所有 Excel 格式嗎？**
-   - 正確配置後，它支援大多數流行格式，如 XLSX 和 CSV。
-3. **如何處理文件載入過程中的錯誤？**
-   - 使用 try-catch 區塊來管理異常，例如 `FileNotFoundException`。
-4. **Aspose.Cells 可以在雲端環境中使用嗎？**
-   - 是的，它可以整合到包括 AWS 或 Azure 在內的各種環境中。
-5. **了解 Aspose.Cells 功能的最佳方法是什麼？**
-   - 探索他們的 [官方文檔](https://reference.aspose.com/cells/java/) 以獲得全面的指南和範例。
+
+**我可以在沒有許可證的情況下使用 Aspose.Cells 嗎？**  
+是的，但有限制。考慮申請臨時許可證以獲得完全存取權限。
+
+**Aspose.Cells 支援所有 Excel 格式嗎？**  
+正確配置後，它支援大多數流行格式，如 XLSX 和 CSV。
+
+**如何處理文件載入過程中的錯誤？**  
+使用 try-catch 區塊來管理異常，例如 `FileNotFoundException`。
+
+**Aspose.Cells 可以在雲端環境中使用嗎？**  
+是的，它可以整合到包括 AWS 或 Azure 在內的各種環境中。
+
+**了解 Aspose.Cells 功能的最佳方法是什麼？**  
+探索他們的 [官方文檔](https://reference.aspose.com/cells/java/) 以獲得全面的指南和範例。
 
 ## 資源
 - **文件:** 綜合指南可訪問 [Aspose Cells Java 文檔](https://reference。aspose.com/cells/java/).

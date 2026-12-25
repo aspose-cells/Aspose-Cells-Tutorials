@@ -146,20 +146,20 @@ Console.WriteLine("Metadata Custom Property MyTest: " + w.CustomDocumentProperti
 
 ## FAQ 섹션
 
-1. **Excel 파일의 메타데이터란 무엇입니까?**
-   - 메타데이터에는 작성자 세부 정보, 생성 날짜, 특정 목적에 맞게 추가된 사용자 지정 속성 등 Excel 파일에 대한 정보가 포함됩니다.
+**Excel 파일의 메타데이터란 무엇입니까?**  
+메타데이터에는 작성자 세부 정보, 생성 날짜, 특정 목적에 맞게 추가된 사용자 지정 속성 등 Excel 파일에 대한 정보가 포함됩니다.
 
-2. **Aspose.Cells에 임시 라이선스를 추가하려면 어떻게 해야 하나요?**
-   - 방문하세요 [임시 면허 페이지](https://purchase.aspose.com/temporary-license/) 요청하려면 해당 사이트의 지침을 따르세요.
+**Aspose.Cells에 임시 라이선스를 추가하려면 어떻게 해야 하나요?**  
+방문하세요 [임시 면허 페이지](https://purchase.aspose.com/temporary-license/) 요청하려면 해당 사이트의 지침을 따르세요.
 
-3. **.NET Core 프로젝트에서 Aspose.Cells를 사용할 수 있나요?**
-   - 네, Aspose.Cells는 .NET Framework와 .NET Core 애플리케이션 모두와 호환됩니다.
+**.NET Core 프로젝트에서 Aspose.Cells를 사용할 수 있나요?**  
+네, Aspose.Cells는 .NET Framework와 .NET Core 애플리케이션 모두와 호환됩니다.
 
-4. **메타데이터를 설정할 때 일반적으로 발생하는 문제는 무엇입니까?**
-   - 파일 경로가 올바른지 확인하고 해당 위치에서 파일을 읽고 쓸 수 있는 권한이 있는지 확인하세요.
+**메타데이터를 설정할 때 일반적으로 발생하는 문제는 무엇입니까?**  
+파일 경로가 올바른지 확인하고 해당 위치에서 파일을 읽고 쓸 수 있는 권한이 있는지 확인하세요.
 
-5. **사용자 정의 문서 속성을 제거하려면 어떻게 해야 하나요?**
-   - 사용 `meta.CustomDocumentProperties.Remove("PropertyName")` 특정 속성을 삭제합니다.
+**사용자 정의 문서 속성을 제거하려면 어떻게 해야 하나요?**  
+사용 `meta.CustomDocumentProperties.Remove("PropertyName")` 특정 속성을 삭제합니다.
 
 ## 자원
 

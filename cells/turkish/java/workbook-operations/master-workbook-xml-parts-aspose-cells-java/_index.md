@@ -178,16 +178,20 @@ Bu teknikleri daha büyük uygulamalara entegre ederek veya farklı XML şema t�
 
 ## SSS Bölümü
 
-1. **Java için Aspose.Cells ne için kullanılır?**
-   - Excel dosyalarını yönetmek, verileri programlı olarak oluşturmak, değiştirmek ve çıkarmak için güçlü bir kütüphanedir.
-2. **Çalışma kitaplarındaki büyük XML veri kümelerini nasıl işlerim?**
-   - Performansı artırmak için veri setini daha küçük parçalara ayırmayı veya şemanızı optimize etmeyi düşünün.
-3. **Mevcut XML parçalarını ekledikten sonra değiştirebilir miyim?**
-   - Evet, benzersiz kimliklerini kullanarak gerektiğinde bunları alabilir ve güncelleyebilirsiniz.
-4. **Aspose.Cells Java'da karşılaşılan yaygın sorunlar nelerdir?**
-   - Deneme süreleri boyunca lisans kısıtlamaları, büyük veri kümeleri için bellek yönetimi ve sürüm uyumluluğu.
-5. **Sorun yaşarsam nasıl destek alabilirim?**
-   - Ziyaret edin [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9) Hem Aspose uzmanlarından hem de topluluk üyelerinden yardım isteyin.
+**Java için Aspose.Cells ne için kullanılır?**  
+Excel dosyalarını yönetmek, verileri programlı olarak oluşturmak, değiştirmek ve çıkarmak için güçlü bir kütüphanedir.
+
+**Çalışma kitaplarındaki büyük XML veri kümelerini nasıl işlerim?**  
+Performansı artırmak için veri setini daha küçük parçalara ayırmayı veya şemanızı optimize etmeyi düşünün.
+
+**Mevcut XML parçalarını ekledikten sonra değiştirebilir miyim?**  
+Evet, benzersiz kimliklerini kullanarak gerektiğinde bunları alabilir ve güncelleyebilirsiniz.
+
+**Aspose.Cells Java'da karşılaşılan yaygın sorunlar nelerdir?**  
+Deneme süreleri boyunca lisans kısıtlamaları, büyük veri kümeleri için bellek yönetimi ve sürüm uyumluluğu.
+
+**Sorun yaşarsam nasıl destek alabilirim?**  
+Ziyaret edin [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9) Hem Aspose uzmanlarından hem de topluluk üyelerinden yardım isteyin.
 
 ## Kaynaklar
 - **Belgeleme**: Kapsamlı kılavuzlar ve API referansları [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/java/)

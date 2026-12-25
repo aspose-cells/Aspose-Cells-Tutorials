@@ -170,16 +170,21 @@ Vous savez maintenant comment ajouter des formes d'arc avec des dégradés dans 
 **Prochaines étapes :** Expérimentez en ajoutant différentes formes ou en intégrant vos fichiers Excel dans des projets plus vastes.
 
 ## Section FAQ
-1. **Comment commencer à utiliser Aspose.Cells pour Java ?**
-   - Installez la bibliothèque via Maven/Gradle et appliquez une licence si nécessaire.
-2. **Puis-je ajouter d’autres formes en plus des arcs ?**
-   - Oui, explorez `MsoDrawingType` pour diverses options.
-3. **Quelles sont les meilleures pratiques pour gérer des fichiers Excel volumineux ?**
-   - Utilisez les API de streaming pour gérer efficacement les données.
-4. **Comment puis-je personnaliser davantage les dégradés ?**
-   - Expérimentez avec différents styles de dégradés et arrêts de couleur.
-5. **Aspose.Cells Java est-il gratuit à utiliser ?**
-   - Une version d'essai est disponible, mais une licence peut être requise pour bénéficier de toutes les fonctionnalités.
+
+**Comment commencer à utiliser Aspose.Cells pour Java ?**  
+Installez la bibliothèque via Maven/Gradle et appliquez une licence si nécessaire.
+
+**Puis-je ajouter d’autres formes en plus des arcs ?**  
+Oui, explorez `MsoDrawingType` pour diverses options.
+
+**Quelles sont les meilleures pratiques pour gérer des fichiers Excel volumineux ?**  
+Utilisez les API de streaming pour gérer efficacement les données.
+
+**Comment puis-je personnaliser davantage les dégradés ?**  
+Expérimentez avec différents styles de dégradés et arrêts de couleur.
+
+**Aspose.Cells Java est-il gratuit à utiliser ?**  
+Une version d'essai est disponible, mais une licence peut être requise pour bénéficier de toutes les fonctionnalités.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/cells/java/)

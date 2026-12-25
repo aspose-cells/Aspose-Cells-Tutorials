@@ -151,20 +151,20 @@ Los próximos pasos incluyen experimentar con diferentes configuraciones de enca
 
 ## Sección de preguntas frecuentes
 
-1. **¿Puedo utilizar este método en todas las versiones de .NET?**
-   - Sí, pero asegúrese de la compatibilidad con su versión de Aspose.Cells.
-   
-2. **¿Cuáles son las limitaciones de tamaño de las imágenes?**
-   - No hay límites estrictos, pero las imágenes más grandes pueden afectar el rendimiento.
+**¿Puedo utilizar este método en todas las versiones de .NET?**  
+Sí, pero asegúrese de la compatibilidad con su versión de Aspose.Cells.
 
-3. **¿Cómo puedo agregar una imagen a un pie de página en lugar de a un encabezado?**
-   - Usar `SetFooterPicture` y métodos relacionados de manera similar.
+**¿Cuáles son las limitaciones de tamaño de las imágenes?**  
+No hay límites estrictos, pero las imágenes más grandes pueden afectar el rendimiento.
 
-4. **¿Es posible automatizar este proceso para varias hojas?**
-   - Sí, iterar a través de la colección de hojas de trabajo del libro de trabajo.
+**¿Cómo puedo agregar una imagen a un pie de página en lugar de a un encabezado?**  
+Usar `SetFooterPicture` y métodos relacionados de manera similar.
 
-5. **¿Qué pasa si mi imagen no se muestra correctamente?**
-   - Verifique nuevamente la ruta y asegúrese de que su matriz de bytes no esté vacía o dañada.
+**¿Es posible automatizar este proceso para varias hojas?**  
+Sí, iterar a través de la colección de hojas de trabajo del libro de trabajo.
+
+**¿Qué pasa si mi imagen no se muestra correctamente?**  
+Verifique nuevamente la ruta y asegúrese de que su matriz de bytes no esté vacía o dañada.
 
 ## Recursos
 

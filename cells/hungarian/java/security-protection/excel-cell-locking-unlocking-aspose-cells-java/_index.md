@@ -170,16 +170,21 @@ Most már elsajátítottad a cellák létrehozását, feloldását és zárolás
 Fedezze fel az Aspose.Cells könyvtár további funkcióit, hogy bővítse adatkezelési képességeit Java nyelven.
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells Java-hoz?**
-   - Egy hatékony függvénykönyvtár Excel fájlok programozott létrehozásához és kezeléséhez Java használatával.
-2. **Hogyan oldhatom fel egy munkalap összes cellájának zárolását?**
-   - Oszlopokon vagy sorokon keresztül haladva alkalmazza `style.setLocked(false)` mindegyikhez.
-3. **Zárolhatok adott cellatartományokat az egyes cellatartományok helyett?**
-   - Igen, a tartomány elérésével és a stílusok beállításával, hasonlóan az egyes cellák zárolásához.
-4. **Hol találok dokumentációt az Aspose.Cells Java könyvtárhoz?**
-   - Látogatás [Aspose Cells dokumentáció](https://reference.aspose.com/cells/java/).
-5. **Hogyan kezelhetek nagyméretű Excel fájlokat hatékonyan az Aspose.Cells segítségével?**
-   - Használjon memóriakezelési technikákat, például a munkafüzet-objektumok eltávolítását, amikor már nincs rájuk szükség.
+
+**Mi az Aspose.Cells Java-hoz?**  
+Egy hatékony függvénykönyvtár Excel fájlok programozott létrehozásához és kezeléséhez Java használatával.
+
+**Hogyan oldhatom fel egy munkalap összes cellájának zárolását?**  
+Oszlopokon vagy sorokon keresztül haladva alkalmazza `style.setLocked(false)` mindegyikhez.
+
+**Zárolhatok adott cellatartományokat az egyes cellatartományok helyett?**  
+Igen, a tartomány elérésével és a stílusok beállításával, hasonlóan az egyes cellák zárolásához.
+
+**Hol találok dokumentációt az Aspose.Cells Java könyvtárhoz?**  
+Látogatás [Aspose Cells dokumentáció](https://reference.aspose.com/cells/java/).
+
+**Hogyan kezelhetek nagyméretű Excel fájlokat hatékonyan az Aspose.Cells segítségével?**  
+Használjon memóriakezelési technikákat, például a munkafüzet-objektumok eltávolítását, amikor már nincs rájuk szükség.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose Cells Java referencia](https://reference.aspose.com/cells/java/)

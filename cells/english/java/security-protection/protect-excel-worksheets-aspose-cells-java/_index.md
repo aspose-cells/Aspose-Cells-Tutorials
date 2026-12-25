@@ -182,16 +182,20 @@ In this tutorial, we explored how Aspose.Cells for Java can be used to restrict 
 
 ## FAQ Section
 
-1. **How do I change the version of Aspose.Cells in Maven?**
-   - Update the `<version>` tag in your `pom.xml`.
-2. **Can I restrict only certain operations on a worksheet?**
-   - Yes, Aspose.Cells allows you to customize permissions for each operation.
-3. **What should I do if protection settings don't apply as expected?**
-   - Ensure that all protection methods are called before saving the workbook and verify file paths.
-4. **Are there any limitations to using Aspose.Cells with Java?**
-   - While powerful, ensure your system meets memory requirements for large files.
-5. **How can I obtain support if I encounter issues?**
-   - Visit [Aspose Support Forum](https://forum.aspose.com/c/cells/9) for community and expert assistance.
+**How do I change the version of Aspose.Cells in Maven?**  
+Update the `<version>` tag in your `pom.xml`.
+
+**Can I restrict only certain operations on a worksheet?**  
+Yes, Aspose.Cells allows you to customize permissions for each operation.
+
+**What should I do if protection settings don't apply as expected?**  
+Ensure that all protection methods are called before saving the workbook and verify file paths.
+
+**Are there any limitations to using Aspose.Cells with Java?**  
+While powerful, ensure your system meets memory requirements for large files.
+
+**How can I obtain support if I encounter issues?**  
+Visit [Aspose Support Forum](https://forum.aspose.com/c/cells/9) for community and expert assistance.
 
 ## Resources
 - **Documentation**: [Aspose.Cells Java Documentation](https://reference.aspose.com/cells/java/)

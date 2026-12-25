@@ -178,20 +178,20 @@ Hãy cân nhắc khám phá sâu hơn bằng cách tìm hiểu các tính năng 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để cài đặt Aspose.Cells cho .NET?**
-   - Sử dụng .NET CLI hoặc Package Manager như được hiển thị trong phần thiết lập.
-   
-2. **Tôi có thể sử dụng bản dùng thử miễn phí của Aspose.Cells không?**
-   - Có, hãy tải xuống và khám phá các tính năng của nó mà không có giới hạn.
+**Làm thế nào để cài đặt Aspose.Cells cho .NET?**  
+Sử dụng .NET CLI hoặc Package Manager như được hiển thị trong phần thiết lập.
 
-3. **Tôi có thể tạo loại biểu đồ nào bằng Aspose.Cells?**
-   - Bên cạnh biểu đồ cột, bạn có thể tạo biểu đồ đường, biểu đồ tròn, biểu đồ phân tán, v.v. bằng cách sử dụng phép liệt kê ChartType.
-   
-4. **Làm thế nào để xử lý hiệu quả các tập dữ liệu lớn trong Excel bằng Aspose.Cells?**
-   - Tối ưu hóa bằng cách chỉ cập nhật các ô đã sửa đổi và sử dụng các thao tác hàng loạt.
+**Tôi có thể sử dụng bản dùng thử miễn phí của Aspose.Cells không?**  
+Có, hãy tải xuống và khám phá các tính năng của nó mà không có giới hạn.
 
-5. **Tôi phải làm gì nếu gặp lỗi khi lưu bảng tính?**
-   - Đảm bảo đường dẫn tệp của bạn là chính xác và bạn có quyền ghi vào thư mục đã chỉ định.
+**Tôi có thể tạo loại biểu đồ nào bằng Aspose.Cells?**  
+Bên cạnh biểu đồ cột, bạn có thể tạo biểu đồ đường, biểu đồ tròn, biểu đồ phân tán, v.v. bằng cách sử dụng phép liệt kê ChartType.
+
+**Làm thế nào để xử lý hiệu quả các tập dữ liệu lớn trong Excel bằng Aspose.Cells?**  
+Tối ưu hóa bằng cách chỉ cập nhật các ô đã sửa đổi và sử dụng các thao tác hàng loạt.
+
+**Tôi phải làm gì nếu gặp lỗi khi lưu bảng tính?**  
+Đảm bảo đường dẫn tệp của bạn là chính xác và bạn có quyền ghi vào thư mục đã chỉ định.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/cells/net/)

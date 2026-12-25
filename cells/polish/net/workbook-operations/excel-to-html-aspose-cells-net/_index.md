@@ -106,16 +106,21 @@ Opanowałeś już konwersję plików Excel do HTML za pomocą Aspose.Cells dla .
 Gotowy, aby zacząć wdrażać te techniki w swoich projektach? Wypróbuj i zobacz, jak Aspose.Cells może przekształcić Twoje możliwości obsługi danych!
 
 ## Sekcja FAQ
-1. **Jak obsługiwać duże pliki Excela za pomocą Aspose.Cells?**
-   - Wykorzystaj metody przesyłania strumieniowego udostępniane przez Aspose.Cells do efektywnego zarządzania pamięcią.
-2. **Czy mogę dostosować format wyjściowy HTML?**
-   - Tak, Aspose.Cells oferuje różne ustawienia umożliwiające dostosowanie wyglądu i struktury wyników HTML.
-3. **Czy Aspose.Cells jest kompatybilny ze wszystkimi wersjami .NET?**
-   - Obsługuje szeroką gamę środowisk .NET, zapewniając kompatybilność w różnych środowiskach.
-4. **Co się stanie, jeśli w moim pliku Excel będą znajdować się makra?**
-   - Aspose.Cells w pewnym stopniu zachowa funkcjonalność makr w kodzie HTML, ale pełna interaktywność może nie być obsługiwana.
-5. **Jak rozwiązywać problemy związane z błędami konwersji?**
-   - Przejrzyj komunikaty o błędach i skonsultuj się z [Fora wsparcia Aspose](https://forum.aspose.com/c/cells/9) w celu uzyskania wskazówek.
+
+**Jak obsługiwać duże pliki Excela za pomocą Aspose.Cells?**  
+Wykorzystaj metody przesyłania strumieniowego udostępniane przez Aspose.Cells do efektywnego zarządzania pamięcią.
+
+**Czy mogę dostosować format wyjściowy HTML?**  
+Tak, Aspose.Cells oferuje różne ustawienia umożliwiające dostosowanie wyglądu i struktury wyników HTML.
+
+**Czy Aspose.Cells jest kompatybilny ze wszystkimi wersjami .NET?**  
+Obsługuje szeroką gamę środowisk .NET, zapewniając kompatybilność w różnych środowiskach.
+
+**Co się stanie, jeśli w moim pliku Excel będą znajdować się makra?**  
+Aspose.Cells w pewnym stopniu zachowa funkcjonalność makr w kodzie HTML, ale pełna interaktywność może nie być obsługiwana.
+
+**Jak rozwiązywać problemy związane z błędami konwersji?**  
+Przejrzyj komunikaty o błędach i skonsultuj się z [Fora wsparcia Aspose](https://forum.aspose.com/c/cells/9) w celu uzyskania wskazówek.
 
 ## Zasoby
 - **Dokumentacja**:Przeglądaj szczegółowe przewodniki na [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/)

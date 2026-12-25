@@ -154,16 +154,21 @@ Dans ce tutoriel, nous avons détaillé les étapes de regroupement et de masqua
 **Prochaines étapes :** Expérimentez différents regroupements ou intégrez ces fonctionnalités dans vos applications Java existantes.
 
 ## Section FAQ
-1. **Quel est le but du regroupement de lignes/colonnes ?**
-   - Le regroupement organise les données pour une meilleure lisibilité et analyse.
-2. **Puis-je dissocier des lignes après les avoir regroupées ?**
-   - Oui, vous pouvez utiliser `cells.ungroupRows()` ou `cells.ungroupColumns()` pour inverser le regroupement.
-3. **Que se passe-t-il si j'essaie de regrouper des lignes/colonnes non adjacentes ?**
-   - Le regroupement s'applique uniquement aux plages contiguës ; tenter de regrouper des plages non adjacentes entraînera une erreur.
-4. **Comment puis-je m'assurer que ma licence est correctement configurée pour Aspose.Cells ?**
-   - Suivez les instructions sur le site Web d'Aspose pour télécharger et appliquer correctement votre fichier de licence.
-5. **Est-il possible de regrouper des lignes/colonnes sur plusieurs feuilles de calcul ?**
-   - Bien que vous puissiez effectuer une itération sur plusieurs feuilles, le regroupement est effectué par instance de feuille de calcul.
+
+**Quel est le but du regroupement de lignes/colonnes ?**  
+Le regroupement organise les données pour une meilleure lisibilité et analyse.
+
+**Puis-je dissocier des lignes après les avoir regroupées ?**  
+Oui, vous pouvez utiliser `cells.ungroupRows()` ou `cells.ungroupColumns()` pour inverser le regroupement.
+
+**Que se passe-t-il si j'essaie de regrouper des lignes/colonnes non adjacentes ?**  
+Le regroupement s'applique uniquement aux plages contiguës ; tenter de regrouper des plages non adjacentes entraînera une erreur.
+
+**Comment puis-je m'assurer que ma licence est correctement configurée pour Aspose.Cells ?**  
+Suivez les instructions sur le site Web d'Aspose pour télécharger et appliquer correctement votre fichier de licence.
+
+**Est-il possible de regrouper des lignes/colonnes sur plusieurs feuilles de calcul ?**  
+Bien que vous puissiez effectuer une itération sur plusieurs feuilles, le regroupement est effectué par instance de feuille de calcul.
 
 ## Ressources
 - [Documentation Java d'Aspose.Cells](https://reference.aspose.com/cells/java/)

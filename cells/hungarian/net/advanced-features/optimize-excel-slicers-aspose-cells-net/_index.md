@@ -159,20 +159,20 @@ Ebben az oktatóanyagban megtanultad, hogyan optimalizálhatod az Excel szeletel
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells .NET-hez?**
-   - Egy hatékony függvénytár Excel-fájlok programozott kezeléséhez .NET környezetekben.
+**Mi az Aspose.Cells .NET-hez?**  
+Egy hatékony függvénytár Excel-fájlok programozott kezeléséhez .NET környezetekben.
 
-2. **Hogyan telepíthetem az Aspose.Cells-t a projektemhez?**
-   - A .NET CLI vagy a csomagkezelő használatával adhatja hozzá függőségként.
+**Hogyan telepíthetem az Aspose.Cells-t a projektemhez?**  
+A .NET CLI vagy a csomagkezelő használatával adhatja hozzá függőségként.
 
-3. **Hatékonyan tudok nagy munkafüzeteket kezelni az Aspose.Cells segítségével?**
-   - Igen, a memóriakezelés és az erőforrás-felhasználás legjobb gyakorlatainak követésével.
+**Hatékonyan tudok nagy munkafüzeteket kezelni az Aspose.Cells segítségével?**  
+Igen, a memóriakezelés és az erőforrás-felhasználás legjobb gyakorlatainak követésével.
 
-4. **Hol találok további példákat az Aspose.Cells használatára?**
-   - Nézd meg a hivatalos dokumentációt és kódmintákat a weboldalukon.
+**Hol találok további példákat az Aspose.Cells használatára?**  
+Nézd meg a hivatalos dokumentációt és kódmintákat a weboldalukon.
 
-5. **Mi van, ha problémákba ütközöm a szeletelők konfigurálása során?**
-   - Nézd meg a GYIK-et, vagy kérj segítséget a közösségi fórumokon.
+**Mi van, ha problémákba ütközöm a szeletelők konfigurálása során?**  
+Nézd meg a GYIK-et, vagy kérj segítséget a közösségi fórumokon.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/net/)

@@ -215,16 +215,20 @@ I den här handledningen utforskade vi hur man lägger till och konfigurerar ova
 
 ## FAQ-sektion
 
-1. **Kan jag använda Aspose.Cells utan licens?**
-   - Ja, men med vissa begränsningar. En testversion finns tillgänglig för teständamål.
-2. **Hur ändrar jag färgen på en oval form?**
-   - Använd `FillFormat` egenskap för att anpassa fyllningsfärg och stil.
-3. **Är det möjligt att lägga till text inuti en oval form?**
-   - Ja, du kan infoga textformer i ovaler med hjälp av Aspose.Cells API.
-4. **Kan jag automatisera den här processen för flera filer?**
-   - Absolut, loopa igenom din filuppsättning och tillämpa dessa metoder programmatiskt.
-5. **Vilka är systemkraven för att köra Aspose.Cells?**
-   - Den stöder .NET Framework 2.0 och senare, inklusive .NET Core och .NET 5/6.
+**Kan jag använda Aspose.Cells utan licens?**  
+Ja, men med vissa begränsningar. En testversion finns tillgänglig för teständamål.
+
+**Hur ändrar jag färgen på en oval form?**  
+Använd `FillFormat` egenskap för att anpassa fyllningsfärg och stil.
+
+**Är det möjligt att lägga till text inuti en oval form?**  
+Ja, du kan infoga textformer i ovaler med hjälp av Aspose.Cells API.
+
+**Kan jag automatisera den här processen för flera filer?**  
+Absolut, loopa igenom din filuppsättning och tillämpa dessa metoder programmatiskt.
+
+**Vilka är systemkraven för att köra Aspose.Cells?**  
+Den stöder .NET Framework 2.0 och senare, inklusive .NET Core och .NET 5/6.
 
 ## Resurser
 - [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/)

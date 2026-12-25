@@ -144,20 +144,20 @@ Fedezze fel az Aspose.Cells további funkcióit az alkalmazásai további fejles
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells?** 
-   Hatékony függvénykönyvtár Excel-fájlok programozott kezeléséhez .NET-ben.
+**Mi az Aspose.Cells?**  
+Hatékony függvénykönyvtár Excel-fájlok programozott kezeléséhez .NET-ben.
 
-2. **Hogyan kezelhetek hatékonyan nagy Excel fájlokat?** 
-   Optimalizálja a memóriahasználatot, és szükség esetén fontolja meg a nagy munkafüzetek felosztását.
+**Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**  
+Optimalizálja a memóriahasználatot, és szükség esetén fontolja meg a nagy munkafüzetek felosztását.
 
-3. **Használhatom az Aspose.Cells-t a HTML-en kívül más formátumokhoz is?** 
-   Igen, több exportálási lehetőséget is támogat, beleértve a PDF-et, CSV-t és egyebeket.
+**Használhatom az Aspose.Cells-t a HTML-en kívül más formátumokhoz is?**  
+Igen, több exportálási lehetőséget is támogat, beleértve a PDF-et, CSV-t és egyebeket.
 
-4. **Mi van, ha az exportált HTML-kód továbbra is megjeleníti a megjegyzéseket?** 
-   Biztosítsa `DisableDownlevelRevealedComments` értékre van állítva a konfigurációban.
+**Mi van, ha az exportált HTML-kód továbbra is megjeleníti a megjegyzéseket?**  
+Biztosítsa `DisableDownlevelRevealedComments` értékre van állítva a konfigurációban.
 
-5. **Hol találok további forrásokat az Aspose.Cells-szel kapcsolatban?** 
-   Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/net/) részletes útmutatókért és példákért.
+**Hol találok további forrásokat az Aspose.Cells-szel kapcsolatban?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/net/) részletes útmutatókért és példákért.
 
 ## Erőforrás
 

@@ -152,16 +152,21 @@ Für optimale Leistung bei der Verwendung von Aspose.Cells:
 Dieses Tutorial zeigt Ihnen, wie Sie benannte Bereiche mit SUM-Funktionen in Aspose.Cells für Java verwenden. Sie haben gelernt, wie Sie Ihr Projekt einrichten, Arbeitsmappen erstellen, Arbeitsblätter verwalten, benannte Bereiche hinzufügen und Dateien effizient speichern. Für weitere Informationen können Sie tiefer in andere Funktionen von Aspose.Cells eintauchen, wie z. B. Diagrammerstellung oder Datenvalidierung. Experimentieren Sie mit verschiedenen Formeln und Konfigurationen, um herauszufinden, was für Ihre Anforderungen am besten geeignet ist.
 
 ## FAQ-Bereich
-1. **Wie installiere ich Aspose.Cells für Java?**
-   - Verwenden Sie Maven oder Gradle, wie im Setup-Abschnitt gezeigt.
-2. **Was sind benannte Bereiche und warum werden sie verwendet?**
-   - Benannte Bereiche geben Zellreferenzen aussagekräftige Namen, verbessern die Übersichtlichkeit und reduzieren Fehler.
-3. **Kann ich Werte aus mehr als zwei Blättern summieren?**
-   - Ja, ändern Sie die `RefersTo` Eigenschaft des Name-Objekts, um zusätzliche Blattreferenzen einzuschließen.
-4. **Was passiert, wenn bei der Berechnung ein benannter Bereich nicht gefunden wird?**
-   - Aspose.Cells gibt einen Fehler aus. Stellen Sie vor der Berechnung sicher, dass alle Namen richtig definiert sind.
-5. **Wie verarbeite ich große Datensätze effizient mit Aspose.Cells?**
-   - Verwenden Sie optimale Datenstrukturen und verwalten Sie den Speicher effektiv, indem Sie Objekte entsorgen, wenn sie nicht mehr benötigt werden.
+
+**Wie installiere ich Aspose.Cells für Java?**  
+Verwenden Sie Maven oder Gradle, wie im Setup-Abschnitt gezeigt.
+
+**Was sind benannte Bereiche und warum werden sie verwendet?**  
+Benannte Bereiche geben Zellreferenzen aussagekräftige Namen, verbessern die Übersichtlichkeit und reduzieren Fehler.
+
+**Kann ich Werte aus mehr als zwei Blättern summieren?**  
+Ja, ändern Sie die `RefersTo` Eigenschaft des Name-Objekts, um zusätzliche Blattreferenzen einzuschließen.
+
+**Was passiert, wenn bei der Berechnung ein benannter Bereich nicht gefunden wird?**  
+Aspose.Cells gibt einen Fehler aus. Stellen Sie vor der Berechnung sicher, dass alle Namen richtig definiert sind.
+
+**Wie verarbeite ich große Datensätze effizient mit Aspose.Cells?**  
+Verwenden Sie optimale Datenstrukturen und verwalten Sie den Speicher effektiv, indem Sie Objekte entsorgen, wenn sie nicht mehr benötigt werden.
 
 ## Ressourcen
 - [Aspose.Cells für Java-Dokumentation](https://reference.aspose.com/cells/java/)

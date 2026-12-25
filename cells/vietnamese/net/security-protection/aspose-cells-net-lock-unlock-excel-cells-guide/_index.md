@@ -199,20 +199,20 @@ Sẵn sàng triển khai các giải pháp này? Hãy dùng thử và xem Aspose
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để tôi có được giấy phép tạm thời cho Aspose.Cells?**
-   - Ghé thăm [Trang giấy phép tạm thời](https://purchase.aspose.com/temporary-license/) và làm theo hướng dẫn để áp dụng.
+**Làm thế nào để tôi có được giấy phép tạm thời cho Aspose.Cells?**  
+Ghé thăm [Trang giấy phép tạm thời](https://purchase.aspose.com/temporary-license/) và làm theo hướng dẫn để áp dụng.
 
-2. **Tôi có thể khóa chỉ một số hàng cụ thể thay vì toàn bộ cột không?**
-   - Có, sử dụng `sheet.Cells.Rows[index].SetStyle(lockStyle);` để khóa từng hàng riêng lẻ.
+**Tôi có thể khóa chỉ một số hàng cụ thể thay vì toàn bộ cột không?**  
+Có, sử dụng `sheet.Cells.Rows[index].SetStyle(lockStyle);` để khóa từng hàng riêng lẻ.
 
-3. **Điều gì xảy ra nếu tôi cố mở khóa một ô đã được mở khóa?**
-   - Hoạt động này không có tác dụng phụ; nó chỉ đơn giản khẳng định lại trạng thái của tế bào.
+**Điều gì xảy ra nếu tôi cố mở khóa một ô đã được mở khóa?**  
+Hoạt động này không có tác dụng phụ; nó chỉ đơn giản khẳng định lại trạng thái của tế bào.
 
-4. **Có giới hạn số lượng ô mà tôi có thể khóa trong một bảng tính không?**
-   - Aspose.Cells không áp đặt giới hạn cụ thể nhưng cân nhắc đến tác động về hiệu suất khi khóa nhiều ô.
+**Có giới hạn số lượng ô mà tôi có thể khóa trong một bảng tính không?**  
+Aspose.Cells không áp đặt giới hạn cụ thể nhưng cân nhắc đến tác động về hiệu suất khi khóa nhiều ô.
 
-5. **Tôi có thể tích hợp Aspose.Cells với các ngôn ngữ lập trình hoặc nền tảng khác không?**
-   - Có, Aspose.Cells có sẵn trên nhiều nền tảng khác nhau bao gồm Java, Python, v.v.
+**Tôi có thể tích hợp Aspose.Cells với các ngôn ngữ lập trình hoặc nền tảng khác không?**  
+Có, Aspose.Cells có sẵn trên nhiều nền tảng khác nhau bao gồm Java, Python, v.v.
 
 ## Tài nguyên
 

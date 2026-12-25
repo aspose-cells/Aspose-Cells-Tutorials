@@ -127,20 +127,20 @@ Güvenliğini artırmak için bu adımları kendi .NET uygulamanızda uygulamaya
 
 ## SSS Bölümü
 
-1. **VBA projesinin imzalanması ne anlama geliyor?**
-   - İmzalanmış bir VBA projesi, kodun dijital olarak doğrulandığını, bütünlüğünün ve köken güvenilirliğinin sağlandığını gösterir.
+**VBA projesinin imzalanması ne anlama geliyor?**  
+İmzalanmış bir VBA projesi, kodun dijital olarak doğrulandığını, bütünlüğünün ve köken güvenilirliğinin sağlandığını gösterir.
 
-2. **İmzalanmış VBA projelerinin kontrolünü nasıl otomatikleştirebilirim?**
-   - Bu kontrolü Aspose.Cells API'sini kullanarak yapı sürecinize veya güvenlik denetimlerinize entegre edin.
+**İmzalanmış VBA projelerinin kontrolünü nasıl otomatikleştirebilirim?**  
+Bu kontrolü Aspose.Cells API'sini kullanarak yapı sürecinize veya güvenlik denetimlerinize entegre edin.
 
-3. **Aspose.Cells büyük Excel dosyalarını verimli bir şekilde yönetebilir mi?**
-   - Evet, uygun kaynak yönetimiyle büyük çalışma kitaplarını etkili bir şekilde yönetebilecek şekilde tasarlanmıştır.
+**Aspose.Cells büyük Excel dosyalarını verimli bir şekilde yönetebilir mi?**  
+Evet, uygun kaynak yönetimiyle büyük çalışma kitaplarını etkili bir şekilde yönetebilecek şekilde tasarlanmıştır.
 
-4. **Aspose.Cells'in tüm özellikleri için lisans gerekli mi?**
-   - Bazı gelişmiş özellikler için lisans satın alınması gerekir, ancak birçok işlevsellik ücretsiz deneme sürümünde mevcuttur.
+**Aspose.Cells'in tüm özellikleri için lisans gerekli mi?**  
+Bazı gelişmiş özellikler için lisans satın alınması gerekir, ancak birçok işlevsellik ücretsiz deneme sürümünde mevcuttur.
 
-5. **Sorun yaşarsam nasıl destek alabilirim?**
-   - Ziyaret etmek [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9) yardım ve sorun giderme ipuçları için.
+**Sorun yaşarsam nasıl destek alabilirim?**  
+Ziyaret etmek [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9) yardım ve sorun giderme ipuçları için.
 
 ## Kaynaklar
 

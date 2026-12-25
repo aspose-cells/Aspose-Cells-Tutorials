@@ -171,20 +171,20 @@ Om de functies van Aspose.Cells verder te verkennen, bekijk de [Aspose-documenta
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Cells voor Java?**
-   - Aspose.Cells voor Java is een bibliotheek waarmee ontwikkelaars Excel-bestanden kunnen maken, wijzigen en converteren zonder dat ze Microsoft Office nodig hebben.
+**Wat is Aspose.Cells voor Java?**  
+Aspose.Cells voor Java is een bibliotheek waarmee ontwikkelaars Excel-bestanden kunnen maken, wijzigen en converteren zonder dat ze Microsoft Office nodig hebben.
 
-2. **Hoe installeer ik Aspose.Cells met Maven of Gradle?**
-   - Voeg de afhankelijkheid toe zoals hierboven in het gedeelte 'Instellen' is beschreven.
+**Hoe installeer ik Aspose.Cells met Maven of Gradle?**  
+Voeg de afhankelijkheid toe zoals hierboven in het gedeelte 'Instellen' is beschreven.
 
-3. **Kan ik subtotaallabels aanpassen?**
-   - Ja, dit kunt u doen door de globaliseringsinstellingen te configureren voordat u subtotalen toepast.
+**Kan ik subtotaallabels aanpassen?**  
+Ja, dit kunt u doen door de globaliseringsinstellingen te configureren voordat u subtotalen toepast.
 
-4. **Waar kan ik een gratis proefversie van Aspose.Cells downloaden?**
-   - Bezoek [Aspose-releases](https://releases.aspose.com/cells/java/).
+**Waar kan ik een gratis proefversie van Aspose.Cells downloaden?**  
+Bezoek [Aspose-releases](https://releases.aspose.com/cells/java/).
 
-5. **Wat als mijn applicatie grote Excel-bestanden moet verwerken?**
-   - Optimaliseer uw Java-geheugenbeheer en gebruik de efficiënte gegevensverwerkingsmethoden van Aspose.Cells.
+**Wat als mijn applicatie grote Excel-bestanden moet verwerken?**  
+Optimaliseer uw Java-geheugenbeheer en gebruik de efficiënte gegevensverwerkingsmethoden van Aspose.Cells.
 
 ## Bronnen
 

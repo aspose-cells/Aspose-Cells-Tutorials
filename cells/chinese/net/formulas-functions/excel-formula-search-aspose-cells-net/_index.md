@@ -120,20 +120,20 @@ Cell cell = worksheet.Cells.Find("=SUM(A5:A10)", null, findOptions);
 
 ## 常见问题解答部分
 
-1. **如何安装 Aspose.Cells for .NET？**
-   - 使用提供的 CLI 或包管理器命令将 Aspose.Cells 添加到您的项目中。
-   
-2. **什么是 `LookInType` 用于 `FindOptions`？**
-   - 它指定搜索的重点，例如在公式内。
+**如何安装 Aspose.Cells for .NET？**  
+使用提供的 CLI 或包管理器命令将 Aspose.Cells 添加到您的项目中。
 
-3. **我可以找到某个公式的多次出现吗？**
-   - 是的，通过迭代 `Find` 方法和调整参数。
-   
-4. **是否可以使用 Aspose.Cells 有效处理大型 Excel 文件？**
-   - 是的，通过采用批处理和优化内存使用等性能技巧。
+**什么是 `LookInType` 用于 `FindOptions`？**  
+它指定搜索的重点，例如在公式内。
 
-5. **搜索公式时有哪些常见问题？**
-   - 确保正确配置 `FindOptions` 并验证公式的确切语法。
+**我可以找到某个公式的多次出现吗？**  
+是的，通过迭代 `Find` 方法和调整参数。
+
+**是否可以使用 Aspose.Cells 有效处理大型 Excel 文件？**  
+是的，通过采用批处理和优化内存使用等性能技巧。
+
+**搜索公式时有哪些常见问题？**  
+确保正确配置 `FindOptions` 并验证公式的确切语法。
 
 ## 资源
 

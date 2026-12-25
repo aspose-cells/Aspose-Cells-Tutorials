@@ -160,20 +160,20 @@ Je hebt nu geleerd hoe je een celbereik kunt maken en opmaken met Aspose.Cells v
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Cells voor .NET?**
-   - Een bibliotheek waarmee u programmatisch Excel-bestanden kunt maken, wijzigen en vormgeven met behulp van C#.
+**Wat is Aspose.Cells voor .NET?**  
+Een bibliotheek waarmee u programmatisch Excel-bestanden kunt maken, wijzigen en vormgeven met behulp van C#.
 
-2. **Hoe installeer ik Aspose.Cells?**
-   - Gebruik de .NET CLI of Package Manager zoals beschreven in het installatiegedeelte.
+**Hoe installeer ik Aspose.Cells?**  
+Gebruik de .NET CLI of Package Manager zoals beschreven in het installatiegedeelte.
 
-3. **Kan ik verschillende stijlen op verschillende cellen toepassen?**
-   - Ja, door meerdere te creëren `Style` objecten en ze afzonderlijk toepassen.
+**Kan ik verschillende stijlen op verschillende cellen toepassen?**  
+Ja, door meerdere te creëren `Style` objecten en ze afzonderlijk toepassen.
 
-4. **Wat zijn enkele veelvoorkomende problemen bij het stylen van Excel-cellen met Aspose.Cells?**
-   - Veelvoorkomende problemen zijn onder meer onjuiste bereikdefinities of ontbrekende stijlvlaggen voor specifieke kenmerken.
+**Wat zijn enkele veelvoorkomende problemen bij het stylen van Excel-cellen met Aspose.Cells?**  
+Veelvoorkomende problemen zijn onder meer onjuiste bereikdefinities of ontbrekende stijlvlaggen voor specifieke kenmerken.
 
-5. **Waar kan ik meer hulp krijgen als ik dat nodig heb?**
-   - Bezoek de [Aspose-forum](https://forum.aspose.com/c/cells/9) voor ondersteuning en verdere vragen.
+**Waar kan ik meer hulp krijgen als ik dat nodig heb?**  
+Bezoek de [Aspose-forum](https://forum.aspose.com/c/cells/9) voor ondersteuning en verdere vragen.
 
 ## Bronnen
 

@@ -177,20 +177,20 @@ To continue exploring what Aspose.Cells offers, consider delving into more advan
 
 ## FAQ Section
 
-1. **Can I use HTML formatting for entire rows or columns?**
-   - While individual cells support HTML, you can apply styles to multiple cells using cell ranges.
+**Can I use HTML formatting for entire rows or columns?**  
+While individual cells support HTML, you can apply styles to multiple cells using cell ranges.
 
-2. **What types of HTML tags are supported by Aspose.Cells?**
-   - Basic text styling and font properties such as bold, italic, underline, color, and family are supported.
+**What types of HTML tags are supported by Aspose.Cells?**  
+Basic text styling and font properties such as bold, italic, underline, color, and family are supported.
 
-3. **Is it possible to merge cells with rich formatting in Excel?**
-   - Yes, you can merge cells using the `Merge` method on a cell range before applying HTML styles.
+**Is it possible to merge cells with rich formatting in Excel?**  
+Yes, you can merge cells using the `Merge` method on a cell range before applying HTML styles.
 
-4. **How do I handle large Excel files efficiently with Aspose.Cells?**
-   - Use efficient data processing techniques and leverage Aspose.Cells' memory optimization features for large workbooks.
+**How do I handle large Excel files efficiently with Aspose.Cells?**  
+Use efficient data processing techniques and leverage Aspose.Cells' memory optimization features for large workbooks.
 
-5. **Can I apply conditional formatting along with HTML text in cells?**
-   - Conditional formatting can be applied separately from HTML styles, allowing you to use both effectively.
+**Can I apply conditional formatting along with HTML text in cells?**  
+Conditional formatting can be applied separately from HTML styles, allowing you to use both effectively.
 
 ## Resources
 

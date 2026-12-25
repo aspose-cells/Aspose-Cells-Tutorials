@@ -158,16 +158,21 @@ Agora você tem o conhecimento necessário para adicionar módulos VBA a arquivo
 **Próximos passos**: Experimente scripts VBA mais complexos ou explore recursos adicionais do Aspose.Cells, como manipulação de gráficos ou ferramentas de análise de dados.
 
 ## Seção de perguntas frequentes
-1. **Qual é a versão mínima do Java necessária para o Aspose.Cells?**
-   - Certifique-se de estar usando uma versão compatível do JDK (Java 8 ou mais recente) para evitar problemas de compatibilidade.
-2. **Como posso solucionar problemas se meu código VBA não for executado conforme o esperado?**
-   - Verifique se há erros de sintaxe no seu script VBA e certifique-se de que a pasta de trabalho foi salva com o `.xlsm` extensão.
-3. **O Aspose.Cells pode manipular arquivos grandes do Excel com eficiência?**
-   - Sim, ele foi projetado para gerenciar grandes conjuntos de dados de forma eficaz, embora o desempenho possa variar de acordo com os recursos do sistema.
-4. **Existe um limite para o número de módulos VBA que posso adicionar?**
-   - Não há um limite rígido imposto pelo Aspose.Cells; no entanto, tenha em mente as limitações práticas baseadas no seu caso de uso específico e na versão do Excel.
-5. **Onde posso encontrar mais exemplos ou documentação para Aspose.Cells?**
-   - Visita [Documentação Aspose](https://reference.aspose.com/cells/java/) para explorar guias detalhados e exemplos de código.
+
+**Qual é a versão mínima do Java necessária para o Aspose.Cells?**  
+Certifique-se de estar usando uma versão compatível do JDK (Java 8 ou mais recente) para evitar problemas de compatibilidade.
+
+**Como posso solucionar problemas se meu código VBA não for executado conforme o esperado?**  
+Verifique se há erros de sintaxe no seu script VBA e certifique-se de que a pasta de trabalho foi salva com o `.xlsm` extensão.
+
+**O Aspose.Cells pode manipular arquivos grandes do Excel com eficiência?**  
+Sim, ele foi projetado para gerenciar grandes conjuntos de dados de forma eficaz, embora o desempenho possa variar de acordo com os recursos do sistema.
+
+**Existe um limite para o número de módulos VBA que posso adicionar?**  
+Não há um limite rígido imposto pelo Aspose.Cells; no entanto, tenha em mente as limitações práticas baseadas no seu caso de uso específico e na versão do Excel.
+
+**Onde posso encontrar mais exemplos ou documentação para Aspose.Cells?**  
+Visita [Documentação Aspose](https://reference.aspose.com/cells/java/) para explorar guias detalhados e exemplos de código.
 
 ## Recursos
 - **Documentação**: Mergulhe em guias abrangentes em [Referência Java Aspose.Cells](https://reference.aspose.com/cells/java/).

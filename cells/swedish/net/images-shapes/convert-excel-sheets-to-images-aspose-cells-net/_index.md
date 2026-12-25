@@ -165,16 +165,20 @@ Experimentera med olika `ImageOrPrintOptions` inställningar eller integrera den
 
 ## FAQ-sektion
 
-1. **Kan jag använda Aspose.Cells för .NET i kommersiella projekt?**
-   Ja, men du måste köpa en licens. Du kan börja med en tillfällig licens för utvärdering.
-2. **Vilka bildformat stöds av Aspose.Cells?**
-   JPEG, PNG, BMP och mer. Kontrollera `ImageType` fastigheten för detaljer.
-3. **Hur hanterar jag stora Excel-filer effektivt?**
-   Överväg att bearbeta data i bitar eller använda asynkrona operationer för att hantera minnesanvändningen effektivt.
-4. **Kan den här metoden konvertera flera ark samtidigt?**
-   Ja, du kan loopa igenom alla kalkylblad i en arbetsbok och tillämpa samma renderingsprocess.
-5. **Vilka är några vanliga felsökningstips för Aspose.Cells .NET-problem?**
-   Se till att din biblioteksversion är uppdaterad och verifiera att filsökvägarna är korrekt angivna.
+**Kan jag använda Aspose.Cells för .NET i kommersiella projekt?**  
+Ja, men du måste köpa en licens. Du kan börja med en tillfällig licens för utvärdering.
+
+**Vilka bildformat stöds av Aspose.Cells?**  
+JPEG, PNG, BMP och mer. Kontrollera `ImageType` fastigheten för detaljer.
+
+**Hur hanterar jag stora Excel-filer effektivt?**  
+Överväg att bearbeta data i bitar eller använda asynkrona operationer för att hantera minnesanvändningen effektivt.
+
+**Kan den här metoden konvertera flera ark samtidigt?**  
+Ja, du kan loopa igenom alla kalkylblad i en arbetsbok och tillämpa samma renderingsprocess.
+
+**Vilka är några vanliga felsökningstips för Aspose.Cells .NET-problem?**  
+Se till att din biblioteksversion är uppdaterad och verifiera att filsökvägarna är korrekt angivna.
 
 ## Resurser
 - [Aspose-dokumentation](https://reference.aspose.com/cells/net/)

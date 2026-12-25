@@ -146,16 +146,21 @@ chart.NSeries.CategoryData = "=$D$15:$I$15";
 您已经学习了如何使用 Aspose.Cells for .NET 创建命名区域、添加链接到这些区域的 ComboBox、用数据填充单元格、创建动态公式以及配置图表。这些功能增强了 Excel 报表的交互性和效率。探索其他功能（例如条件格式或数据透视表），进一步丰富您的应用程序。
 
 ## 常见问题解答部分
-1. **什么是 Aspose.Cells for .NET？** 
-   一个允许开发人员以编程方式创建、修改和管理 Excel 文件的库。
-2. **如何安装 Aspose.Cells for .NET？**
-   使用 .NET CLI 或包管理器，如上所示。
-3. **我可以在没有许可证的情况下使用 Aspose.Cells 吗？**
-   是的，但有限制。获取临时许可证即可使用完整功能。
-4. **什么是动态公式？**
-   根据用户输入或数据变化自动调整的公式。
-5. **如何使用 Aspose.Cells 将 ComboBox 链接到 Excel 中的命名范围？**
-   设置 `InputRange` ComboBox 的属性为您的范围的名称，如上所示。
+
+**什么是 Aspose.Cells for .NET？**  
+一个允许开发人员以编程方式创建、修改和管理 Excel 文件的库。
+
+**如何安装 Aspose.Cells for .NET？**  
+使用 .NET CLI 或包管理器，如上所示。
+
+**我可以在没有许可证的情况下使用 Aspose.Cells 吗？**  
+是的，但有限制。获取临时许可证即可使用完整功能。
+
+**什么是动态公式？**  
+根据用户输入或数据变化自动调整的公式。
+
+**如何使用 Aspose.Cells 将 ComboBox 链接到 Excel 中的命名范围？**  
+设置 `InputRange` ComboBox 的属性为您的范围的名称，如上所示。
 
 ## 资源
 - [Aspose.Cells for .NET文档](https://reference.aspose.com/cells/net/)

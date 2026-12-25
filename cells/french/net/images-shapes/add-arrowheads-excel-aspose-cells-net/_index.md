@@ -163,20 +163,20 @@ Prochaines étapes ? Expérimentez différentes configurations de lignes et int
 
 ## Section FAQ
 
-1. **Puis-je changer la couleur des pointes de flèches ?**
-   - Oui, vous pouvez personnaliser les couleurs des lignes et des pointes de flèche en définissant `SolidFill.Color`.
+**Puis-je changer la couleur des pointes de flèches ?**  
+Oui, vous pouvez personnaliser les couleurs des lignes et des pointes de flèche en définissant `SolidFill.Color`.
 
-2. **Comment ajouter plusieurs lignes avec des pointes de flèches différentes ?**
-   - Ajoutez chaque ligne en utilisant le `worksheet.Shapes.AddLine` méthode, configuration des pointes de flèches individuellement.
+**Comment ajouter plusieurs lignes avec des pointes de flèches différentes ?**  
+Ajoutez chaque ligne en utilisant le `worksheet.Shapes.AddLine` méthode, configuration des pointes de flèches individuellement.
 
-3. **Quelles sont les meilleures pratiques de gestion de la mémoire dans .NET lors de l’utilisation d’Aspose.Cells ?**
-   - Éliminez les objets et utilisez des opérations de fichiers efficaces pour minimiser l’utilisation des ressources.
+**Quelles sont les meilleures pratiques de gestion de la mémoire dans .NET lors de l’utilisation d’Aspose.Cells ?**  
+Éliminez les objets et utilisez des opérations de fichiers efficaces pour minimiser l’utilisation des ressources.
 
-4. **Est-il possible d'ajouter d'autres formes avec des lignes ?**
-   - Absolument ! Aspose.Cells prend en charge une large gamme de formes, notamment les rectangles, les ellipses, etc.
+**Est-il possible d'ajouter d'autres formes avec des lignes ?**  
+Absolument ! Aspose.Cells prend en charge une large gamme de formes, notamment les rectangles, les ellipses, etc.
 
-5. **Comment puis-je obtenir une licence temporaire à des fins d’évaluation ?**
-   - Visitez le [Site Aspose](https://purchase.aspose.com/temporary-license/) pour demander un permis temporaire.
+**Comment puis-je obtenir une licence temporaire à des fins d’évaluation ?**  
+Visitez le [Site Aspose](https://purchase.aspose.com/temporary-license/) pour demander un permis temporaire.
 
 ## Ressources
 

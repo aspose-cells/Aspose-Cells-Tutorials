@@ -144,16 +144,20 @@ Console.WriteLine("Root Element Name Of Xml Map: " + xmlMap.RootElementName);
 
 ## 常見問題部分
 
-1. **尋找 XML Map 的根元素名稱的主要用途是什麼？**
-   - 它有助於識別和使用主節點，促進資料整合和操作任務。
-2. **我可以從單一 Excel 檔案中提取多個 XML 映射嗎？**
-   - 是的，你可以迭代 `workbook.Worksheets.XmlMaps` 訪問所有可用的地圖。
-3. **Aspose.Cells for .NET 僅與 Windows 環境相容嗎？**
-   - 不，它支援使用 .NET Core 進行跨平台開發，使其在 Linux 和 macOS 上也可行。
-4. **如何處理大型 Excel 檔案而不降低效能？**
-   - 實施記憶體管理最佳實務並考慮以較小的批次處理資料。
-5. **如果遇到問題，我可以在哪裡獲得支援？**
-   - Aspose 的 [支援論壇](https://forum.aspose.com/c/cells/9) 是進行故障排除和提供建議的重要資源。
+**尋找 XML Map 的根元素名稱的主要用途是什麼？**  
+它有助於識別和使用主節點，促進資料整合和操作任務。
+
+**我可以從單一 Excel 檔案中提取多個 XML 映射嗎？**  
+是的，你可以迭代 `workbook.Worksheets.XmlMaps` 訪問所有可用的地圖。
+
+**Aspose.Cells for .NET 僅與 Windows 環境相容嗎？**  
+不，它支援使用 .NET Core 進行跨平台開發，使其在 Linux 和 macOS 上也可行。
+
+**如何處理大型 Excel 檔案而不降低效能？**  
+實施記憶體管理最佳實務並考慮以較小的批次處理資料。
+
+**如果遇到問題，我可以在哪裡獲得支援？**  
+Aspose 的 [支援論壇](https://forum.aspose.com/c/cells/9) 是進行故障排除和提供建議的重要資源。
 
 ## 資源
 - **文件**：查看詳細指南 [Aspose 文檔](https://reference.aspose.com/cells/net/)

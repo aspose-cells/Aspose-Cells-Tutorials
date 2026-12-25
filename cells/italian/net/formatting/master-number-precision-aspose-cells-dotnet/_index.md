@@ -137,20 +137,20 @@ Prova a implementare queste soluzioni nei tuoi progetti oggi stesso per mantener
 
 ## Sezione FAQ
 
-1. **Qual è il vantaggio di impostare cifre significative?**
-   - Garantisce l'accuratezza numerica controllando quante cifre significative vengono memorizzate, riducendo così gli errori di arrotondamento e le incongruenze dei dati.
+**Qual è il vantaggio di impostare cifre significative?**  
+Garantisce l'accuratezza numerica controllando quante cifre significative vengono memorizzate, riducendo così gli errori di arrotondamento e le incongruenze dei dati.
 
-2. **Posso modificare le cifre significative dopo aver creato una cartella di lavoro?**
-   - SÌ, `CellsHelper.SignificantDigits` può essere impostato in qualsiasi momento prima di salvare la cartella di lavoro.
+**Posso modificare le cifre significative dopo aver creato una cartella di lavoro?**  
+SÌ, `CellsHelper.SignificantDigits` può essere impostato in qualsiasi momento prima di salvare la cartella di lavoro.
 
-3. **In che modo Aspose.Cells gestisce in modo efficiente i file Excel di grandi dimensioni?**
-   - Utilizzando tecniche che consentono un uso efficiente della memoria e consentendo l'elaborazione in blocchi per gestire in modo efficace l'utilizzo delle risorse.
+**In che modo Aspose.Cells gestisce in modo efficiente i file Excel di grandi dimensioni?**  
+Utilizzando tecniche che consentono un uso efficiente della memoria e consentendo l'elaborazione in blocchi per gestire in modo efficace l'utilizzo delle risorse.
 
-4. **Aspose.Cells è compatibile con tutte le versioni di .NET?**
-   - Sì, supporta un'ampia gamma di .NET Framework e versioni Core.
+**Aspose.Cells è compatibile con tutte le versioni di .NET?**  
+Sì, supporta un'ampia gamma di .NET Framework e versioni Core.
 
-5. **Dove posso trovare altre risorse su Aspose.Cells per .NET?**
-   - Visita il [Documentazione di Aspose](https://reference.aspose.com/cells/net/) ed esplora i forum della comunità per ulteriori indicazioni.
+**Dove posso trovare altre risorse su Aspose.Cells per .NET?**  
+Visita il [Documentazione di Aspose](https://reference.aspose.com/cells/net/) ed esplora i forum della comunità per ulteriori indicazioni.
 
 ## Risorse
 

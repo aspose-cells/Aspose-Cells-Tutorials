@@ -151,20 +151,20 @@ Nästa steg inkluderar att experimentera med olika konfigurationer för sidhuvud
 
 ## FAQ-sektion
 
-1. **Kan jag använda den här metoden i alla versioner av .NET?**
-   - Ja, men se till att den är kompatibel med din version av Aspose.Cells.
-   
-2. **Vilka är storleksbegränsningarna för bilder?**
-   - Det finns inga strikta gränser, men större bilder kan påverka prestandan.
+**Kan jag använda den här metoden i alla versioner av .NET?**  
+Ja, men se till att den är kompatibel med din version av Aspose.Cells.
 
-3. **Hur lägger jag till en bild i en sidfot istället för en sidhuvud?**
-   - Använda `SetFooterPicture` och liknande metoder.
+**Vilka är storleksbegränsningarna för bilder?**  
+Det finns inga strikta gränser, men större bilder kan påverka prestandan.
 
-4. **Är det möjligt att automatisera den här processen för flera ark?**
-   - Ja, iterera genom arbetsbokens samling av arbetsblad.
+**Hur lägger jag till en bild i en sidfot istället för en sidhuvud?**  
+Använda `SetFooterPicture` och liknande metoder.
 
-5. **Vad händer om min bild inte visas korrekt?**
-   - Dubbelkolla sökvägen och se till att din byte-array inte är tom eller skadad.
+**Är det möjligt att automatisera den här processen för flera ark?**  
+Ja, iterera genom arbetsbokens samling av arbetsblad.
+
+**Vad händer om min bild inte visas korrekt?**  
+Dubbelkolla sökvägen och se till att din byte-array inte är tom eller skadad.
 
 ## Resurser
 

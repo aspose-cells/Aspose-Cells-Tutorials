@@ -144,16 +144,21 @@ Opanowując użycie Aspose.Cells for .NET do dodawania znaków wodnych i blokowa
 Odkryj więcej opcji dostosowywania w [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/) lub spróbuj zintegrować te funkcjonalności z większymi systemami wymagającymi solidnego zarządzania dokumentacją.
 
 ## Sekcja FAQ
-1. **Jak zmienić tekst znaku wodnego?**
-   - Zmodyfikuj drugi parametr `AddTextEffect()` metodę z żądanym tekstem.
-2. **Czy mogę użyć różnych czcionek w znaku wodnym?**
-   - Tak, określ dowolną czcionkę, zmieniając trzeci parametr w `AddTextEffect()`.
-3. **Co zrobić, gdy mój plik Excel jest duży i ładowanie przebiega powoli?**
-   - Rozważ zoptymalizowanie kodu tak, aby ładował tylko niezbędne części skoroszytu, lub skorzystaj z opcji dostrajania wydajności dostępnych w Aspose.Cells.
-4. **Czy można później usunąć znak wodny?**
-   - Tak, możesz usuwać kształty z arkusza kalkulacyjnego, w którym się znajdują.
-5. **Jak zastosować to rozwiązanie w przetwarzaniu wsadowym?**
-   - Przeprowadzaj iteracje po wielu skoroszytach, stosując podobną logikę w pętlach lub zadaniach asynchronicznych w celu zwiększenia wydajności.
+
+**Jak zmienić tekst znaku wodnego?**  
+Zmodyfikuj drugi parametr `AddTextEffect()` metodę z żądanym tekstem.
+
+**Czy mogę użyć różnych czcionek w znaku wodnym?**  
+Tak, określ dowolną czcionkę, zmieniając trzeci parametr w `AddTextEffect()`.
+
+**Co zrobić, gdy mój plik Excel jest duży i ładowanie przebiega powoli?**  
+Rozważ zoptymalizowanie kodu tak, aby ładował tylko niezbędne części skoroszytu, lub skorzystaj z opcji dostrajania wydajności dostępnych w Aspose.Cells.
+
+**Czy można później usunąć znak wodny?**  
+Tak, możesz usuwać kształty z arkusza kalkulacyjnego, w którym się znajdują.
+
+**Jak zastosować to rozwiązanie w przetwarzaniu wsadowym?**  
+Przeprowadzaj iteracje po wielu skoroszytach, stosując podobną logikę w pętlach lub zadaniach asynchronicznych w celu zwiększenia wydajności.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/)

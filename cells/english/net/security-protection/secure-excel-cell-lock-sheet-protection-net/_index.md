@@ -125,16 +125,20 @@ In this tutorial, we've explored how to lock individual cells and protect entire
 
 ## FAQ Section
 
-1. **How do I unlock a locked cell in Aspose.Cells?**
-   - Set `IsLocked` to `false` for the specific cell's style.
-2. **Can I apply protection without a password?**
-   - Yes, though it is less secure than using one.
-3. **What does `ProtectionType.All` do?**
-   - It prevents all modifications unless overridden by a password.
-4. **How can I unlock an entire worksheet?**
-   - Use the `Unprotect()` method on the worksheet object.
-5. **Are there limitations to the free trial license?**
-   - The free trial allows full-feature access for 30 days.
+**How do I unlock a locked cell in Aspose.Cells?**  
+Set `IsLocked` to `false` for the specific cell's style.
+
+**Can I apply protection without a password?**  
+Yes, though it is less secure than using one.
+
+**What does `ProtectionType.All` do?**  
+It prevents all modifications unless overridden by a password.
+
+**How can I unlock an entire worksheet?**  
+Use the `Unprotect()` method on the worksheet object.
+
+**Are there limitations to the free trial license?**  
+The free trial allows full-feature access for 30 days.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/cells/net/)

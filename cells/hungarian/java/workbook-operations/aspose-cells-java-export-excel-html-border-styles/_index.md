@@ -182,20 +182,20 @@ Készen állsz a mélyebb elmélyülésre? Próbáld ki ezeket a megoldásokat a
 
 ## GYIK szekció
 
-1. **Mire használják az Aspose.Cells for Java-t?**
-   - Ez egy könyvtár Excel-táblázatok programozott kezeléséhez, amely olyan funkciókat kínál, mint a fájlok olvasása, írása és konvertálása.
+**Mire használják az Aspose.Cells for Java-t?**  
+Ez egy könyvtár Excel-táblázatok programozott kezeléséhez, amely olyan funkciókat kínál, mint a fájlok olvasása, írása és konvertálása.
 
-2. **Hogyan biztosíthatom az egységes stílust HTML-be exportáláskor?**
-   - Használd a `HtmlSaveOptions` osztály az adott exportálási beállítások, például a hasonló szegélystílusok konfigurálásához.
+**Hogyan biztosíthatom az egységes stílust HTML-be exportáláskor?**  
+Használd a `HtmlSaveOptions` osztály az adott exportálási beállítások, például a hasonló szegélystílusok konfigurálásához.
 
-3. **Az Aspose.Cells hatékonyan tudja kezelni a nagy Excel fájlokat?**
-   - Igen, teljesítményre tervezték, de nagyon nagy adathalmazok esetén szükség lehet a JVM memóriabeállításainak módosítására.
+**Az Aspose.Cells hatékonyan tudja kezelni a nagy Excel fájlokat?**  
+Igen, teljesítményre tervezték, de nagyon nagy adathalmazok esetén szükség lehet a JVM memóriabeállításainak módosítására.
 
-4. **Szükséges licenc az Aspose.Cells for Java használatához?**
-   - Ingyenes próbaverzió érhető el, hosszabb távú használatra pedig ideiglenes vagy teljes licenc szerezhető be az Aspose-tól.
+**Szükséges licenc az Aspose.Cells for Java használatához?**  
+Ingyenes próbaverzió érhető el, hosszabb távú használatra pedig ideiglenes vagy teljes licenc szerezhető be az Aspose-tól.
 
-5. **Hol találok további információt az Aspose.Cells for Java-ról?**
-   - Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/java/) átfogó útmutatókért és API-referenciákért.
+**Hol találok további információt az Aspose.Cells for Java-ról?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/java/) átfogó útmutatókért és API-referenciákért.
 
 ## Erőforrás
 - **Dokumentáció**Részletes útmutatók itt: [Aspose referenciaoldala](https://reference.aspose.com/cells/java/).

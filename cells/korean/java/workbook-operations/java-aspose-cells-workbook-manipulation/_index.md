@@ -163,16 +163,21 @@ Aspose.Cells를 사용하여 Java 애플리케이션을 최적화하면 상당�
 더 깊이 파고들 준비가 되셨나요? 다음 프로젝트에 이 기능들을 구현해 보세요!
 
 ## FAQ 섹션
-1. **Java용 Aspose.Cells란 무엇인가요?**
-   - Java 애플리케이션에서 Excel 파일을 작업할 수 있는 포괄적인 기능을 제공하는 라이브러리입니다.
-2. **Maven을 사용하여 Aspose.Cells를 어떻게 설치합니까?**
-   - 위에 제공된 종속성 스니펫을 추가하세요. `pom.xml`.
-3. **Aspose.Cells를 무료로 사용할 수 있나요?**
-   - 무료 체험판을 시작한 후 장기 평가를 위한 임시 라이선스를 받을 수 있습니다.
-4. **Aspose.Cells는 어떤 파일 형식을 지원하나요?**
-   - 다음을 포함한 광범위한 Excel 형식을 지원합니다. `.xls`, `.xlsx`, 그리고 더 많은 것들.
-5. **Aspose.Cells에서 행의 그룹을 해제하려면 어떻게 해야 하나요?**
-   - 사용하세요 `ungroupRows(int firstRow, int totalRows)` 당신의 방법 `Cells` 물체.
+
+**Java용 Aspose.Cells란 무엇인가요?**  
+Java 애플리케이션에서 Excel 파일을 작업할 수 있는 포괄적인 기능을 제공하는 라이브러리입니다.
+
+**Maven을 사용하여 Aspose.Cells를 어떻게 설치합니까?**  
+위에 제공된 종속성 스니펫을 추가하세요. `pom.xml`.
+
+**Aspose.Cells를 무료로 사용할 수 있나요?**  
+무료 체험판을 시작한 후 장기 평가를 위한 임시 라이선스를 받을 수 있습니다.
+
+**Aspose.Cells는 어떤 파일 형식을 지원하나요?**  
+다음을 포함한 광범위한 Excel 형식을 지원합니다. `.xls`, `.xlsx`, 그리고 더 많은 것들.
+
+**Aspose.Cells에서 행의 그룹을 해제하려면 어떻게 해야 하나요?**  
+사용하세요 `ungroupRows(int firstRow, int totalRows)` 당신의 방법 `Cells` 물체.
 
 ## 자원
 - [Aspose.Cells 문서](https://reference.aspose.com/cells/java/)

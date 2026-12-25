@@ -142,16 +142,21 @@ W tym samouczku dowiedziałeś się, jak tworzyć i konfigurować obiekty listy 
 **Wezwanie do działania:** Wypróbuj to rozwiązanie w swoim kolejnym projekcie, aby usprawnić przepływ pracy w programie Excel!
 
 ## Sekcja FAQ
-1. **Jak zainstalować Aspose.Cells dla .NET?**
-   - Użyj Menedżera pakietów NuGet lub polecenia .NET CLI `dotnet add package Aspose.Cells`.
-2. **Czy mogę obliczyć sumy inne niż sumy?**
-   - Tak, możesz używać różnych typów, takich jak Średnia, Liczba, Min., Maks. itp., ustawiając `TotalsCalculation` do wybranej przez Ciebie metody.
-3. **Jakie są korzyści ze stosowania obiektów listy w programie Excel z Aspose.Cells?**
-   - Oferują wbudowane funkcjonalności, takie jak filtrowanie i sortowanie, dzięki którym zarządzanie danymi staje się bardziej efektywne.
-4. **Czy potrzebuję licencji na wszystkie funkcje Aspose.Cells?**
-   - Aby odblokować pełne funkcje wykraczające poza ograniczenia wersji próbnej, konieczna jest licencja tymczasowa lub zakupiona.
-5. **Czy mogę zintegrować Aspose.Cells z innymi systemami?**
-   - Tak, obsługuje integrację z bazami danych i różnymi źródłami danych, co pozwala na lepszą automatyzację aplikacji .NET.
+
+**Jak zainstalować Aspose.Cells dla .NET?**  
+Użyj Menedżera pakietów NuGet lub polecenia .NET CLI `dotnet add package Aspose.Cells`.
+
+**Czy mogę obliczyć sumy inne niż sumy?**  
+Tak, możesz używać różnych typów, takich jak Średnia, Liczba, Min., Maks. itp., ustawiając `TotalsCalculation` do wybranej przez Ciebie metody.
+
+**Jakie są korzyści ze stosowania obiektów listy w programie Excel z Aspose.Cells?**  
+Oferują wbudowane funkcjonalności, takie jak filtrowanie i sortowanie, dzięki którym zarządzanie danymi staje się bardziej efektywne.
+
+**Czy potrzebuję licencji na wszystkie funkcje Aspose.Cells?**  
+Aby odblokować pełne funkcje wykraczające poza ograniczenia wersji próbnej, konieczna jest licencja tymczasowa lub zakupiona.
+
+**Czy mogę zintegrować Aspose.Cells z innymi systemami?**  
+Tak, obsługuje integrację z bazami danych i różnymi źródłami danych, co pozwala na lepszą automatyzację aplikacji .NET.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/)

@@ -145,16 +145,21 @@ Most már megtanultad, hogyan titkosíthatod és dekódolhatod az ODS fájlokat 
 **Következő lépések**Kísérletezz különböző konfigurációkkal, és integráld ezeket a funkciókat a projektjeidbe.
 
 ## GYIK szekció
-1. **Használhatom ezt Excel fájlokkal?**
-   - Igen, az Aspose.Cells támogatja mind az ODS, mind az Excel formátumokat.
-2. **Mi van, ha a jelszó elveszik a dekódolás során?**
-   - megfelelő jelszó nélkül nem tudja visszafejteni a fájlt. A jelszavakat mindig biztonságosan tárolja.
-3. **Hogyan befolyásolja a titkosítás a fájlméretet?**
-   - A titkosítás a hozzáadott biztonsági rétegek miatt kissé növelheti a fájlméretet.
-4. **Ingyenes az Aspose.Cells?**
-   - Létezik próbaverzió, de a teljes funkcionalitás eléréséhez érdemes licencet vásárolni.
-5. **Mik a rendszerkövetelmények?**
-   - Győződjön meg arról, hogy rendelkezik Java-val és egy, a projekt igényeivel kompatibilis IDE-vel.
+
+**Használhatom ezt Excel fájlokkal?**  
+Igen, az Aspose.Cells támogatja mind az ODS, mind az Excel formátumokat.
+
+**Mi van, ha a jelszó elveszik a dekódolás során?**  
+megfelelő jelszó nélkül nem tudja visszafejteni a fájlt. A jelszavakat mindig biztonságosan tárolja.
+
+**Hogyan befolyásolja a titkosítás a fájlméretet?**  
+A titkosítás a hozzáadott biztonsági rétegek miatt kissé növelheti a fájlméretet.
+
+**Ingyenes az Aspose.Cells?**  
+Létezik próbaverzió, de a teljes funkcionalitás eléréséhez érdemes licencet vásárolni.
+
+**Mik a rendszerkövetelmények?**  
+Győződjön meg arról, hogy rendelkezik Java-val és egy, a projekt igényeivel kompatibilis IDE-vel.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

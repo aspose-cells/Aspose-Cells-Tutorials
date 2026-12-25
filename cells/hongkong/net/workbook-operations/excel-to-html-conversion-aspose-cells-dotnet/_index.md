@@ -148,20 +148,20 @@ workbook.Save(OutputDir + "outputChangeHtmlLinkTarget.html", opts);
 
 ## 常見問題部分
 
-1. **什麼是 Aspose.Cells for .NET？**
-   - 一個支援 Excel 檔案處理的庫，包括讀取、寫入和轉換為各種格式。
+**什麼是 Aspose.Cells for .NET？**  
+一個支援 Excel 檔案處理的庫，包括讀取、寫入和轉換為各種格式。
 
-2. **如何使用 Aspose.Cells 處理大型 Excel 檔案？**
-   - 分塊處理資料或使用庫提供的節省記憶體的方法。
+**如何使用 Aspose.Cells 處理大型 Excel 檔案？**  
+分塊處理資料或使用庫提供的節省記憶體的方法。
 
-3. **我可以進一步自訂 HTML 輸出嗎？**
-   - 是的，探索 `HtmlSaveOptions` 用於更多自訂，如設定編碼類型和嵌入資源。
+**我可以進一步自訂 HTML 輸出嗎？**  
+是的，探索 `HtmlSaveOptions` 用於更多自訂，如設定編碼類型和嵌入資源。
 
-4. **有哪些 Aspose.Cells 可用於 Excel 轉換的替代方法？**
-   - EPPlus 或 ClosedXML 等開源函式庫提供了具有不同特性的類似功能。
+**有哪些 Aspose.Cells 可用於 Excel 轉換的替代方法？**  
+EPPlus 或 ClosedXML 等開源函式庫提供了具有不同特性的類似功能。
 
-5. **Aspose.Cells 的商業用途是否需要授權？**
-   - 是的，生產部署需要商業許可證，且不受試用限制。
+**Aspose.Cells 的商業用途是否需要授權？**  
+是的，生產部署需要商業許可證，且不受試用限制。
 
 ## 資源
 - [Aspose.Cells文檔](https://reference.aspose.com/cells/net/)

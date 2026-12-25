@@ -171,16 +171,20 @@ Agora você domina a atualização de células de rich text usando o Aspose.Cell
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.Cells para .NET?**
-   - Uma biblioteca projetada para criar, manipular e converter arquivos do Excel programaticamente usando C#.
-2. **Posso usar o Aspose.Cells sem uma licença?**
-   - Sim, mas com limitações. Obtenha uma licença temporária ou completa para acesso irrestrito a todos os recursos.
-3. **Como instalo o Aspose.Cells no meu projeto?**
-   - Use o .NET CLI: `dotnet add package Aspose.Cells` ou Gerenciador de Pacotes: `NuGet\Install-Package Aspose.Cells`.
-4. **Quais são alguns problemas comuns ao atualizar células de rich text?**
-   - Esquecer de aplicar as alterações usando `SetCharacters()` é um descuido frequente.
-5. **Como posso otimizar o desempenho com arquivos grandes do Excel?**
-   - Utilize o processamento em lote e garanta o gerenciamento adequado dos recursos descartando objetos após o uso.
+**O que é Aspose.Cells para .NET?**  
+Uma biblioteca projetada para criar, manipular e converter arquivos do Excel programaticamente usando C#.
+
+**Posso usar o Aspose.Cells sem uma licença?**  
+Sim, mas com limitações. Obtenha uma licença temporária ou completa para acesso irrestrito a todos os recursos.
+
+**Como instalo o Aspose.Cells no meu projeto?**  
+Use o .NET CLI: `dotnet add package Aspose.Cells` ou Gerenciador de Pacotes: `NuGet\Install-Package Aspose.Cells`.
+
+**Quais são alguns problemas comuns ao atualizar células de rich text?**  
+Esquecer de aplicar as alterações usando `SetCharacters()` é um descuido frequente.
+
+**Como posso otimizar o desempenho com arquivos grandes do Excel?**  
+Utilize o processamento em lote e garanta o gerenciamento adequado dos recursos descartando objetos após o uso.
 
 ## Recursos
 

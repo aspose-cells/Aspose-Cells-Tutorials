@@ -140,20 +140,20 @@ Khám phá thêm bằng cách thử nghiệm các chức năng hợp nhất khá
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để cài đặt Aspose.Cells cho .NET?** 
-   Sử dụng .NET CLI hoặc Package Manager như được hiển thị trong phần thiết lập.
+**Làm thế nào để cài đặt Aspose.Cells cho .NET?**  
+Sử dụng .NET CLI hoặc Package Manager như được hiển thị trong phần thiết lập.
 
-2. **Tôi có thể áp dụng tổng phụ cho nhiều cột cùng một lúc không?**
-   Có, chỉ định các chỉ mục cột bổ sung trong `Subtotal` tham số mảng của phương thức.
+**Tôi có thể áp dụng tổng phụ cho nhiều cột cùng một lúc không?**  
+Có, chỉ định các chỉ mục cột bổ sung trong `Subtotal` tham số mảng của phương thức.
 
-3. **Nếu tính toán tổng phụ của tôi không chính xác thì sao?**
-   Kiểm tra lại cài đặt phạm vi di động và chức năng hợp nhất để đảm bảo độ chính xác.
+**Nếu tính toán tổng phụ của tôi không chính xác thì sao?**  
+Kiểm tra lại cài đặt phạm vi di động và chức năng hợp nhất để đảm bảo độ chính xác.
 
-4. **Làm thế nào để tôi có thể xin được giấy phép tạm thời?**
-   Thăm nom [Trang giấy phép tạm thời của Aspose](https://purchase.aspose.com/temporary-license/) để yêu cầu một.
+**Làm thế nào để tôi có thể xin được giấy phép tạm thời?**  
+Thăm nom [Trang giấy phép tạm thời của Aspose](https://purchase.aspose.com/temporary-license/) để yêu cầu một.
 
-5. **Tôi có thể tìm thêm ví dụ về chức năng của Aspose.Cells ở đâu?**
-   Các [tài liệu chính thức và diễn đàn](https://forum.aspose.com/c/cells/9) là nguồn tài nguyên tuyệt vời để khám phá sâu hơn.
+**Tôi có thể tìm thêm ví dụ về chức năng của Aspose.Cells ở đâu?**  
+Các [tài liệu chính thức và diễn đàn](https://forum.aspose.com/c/cells/9) là nguồn tài nguyên tuyệt vời để khám phá sâu hơn.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Aspose.Cells cho .NET](https://reference.aspose.com/cells/net/)

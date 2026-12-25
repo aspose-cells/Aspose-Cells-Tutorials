@@ -167,16 +167,21 @@ Siguiendo esta guía, ha aprendido a usar Aspose.Cells para .NET para convertir 
 ¿Listo para profundizar? ¡Intenta implementar la solución en tus proyectos hoy mismo!
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo manejo varias hojas?**
-   - Iterar sobre `book.Worksheets` colección para acceder a cada hoja individualmente.
-2. **¿Puedo representar sólo celdas específicas en una imagen?**
-   - Sí, especificando un rango dentro de la hoja de cálculo usando `SheetRender` opciones.
-3. **¿Aspose.Cells es gratuito para uso comercial?**
-   - Hay una licencia de prueba disponible; sin embargo, necesita una licencia comprada para entornos de producción.
-4. **¿Cuáles son las alternativas a la compresión TIFF?**
-   - Considere otros formatos compatibles con Aspose, como PNG o JPEG, según sus necesidades.
-5. **¿Cómo puedo solucionar errores de renderizado?**
-   - Revise cuidadosamente los mensajes de error y asegúrese de que todas las rutas e índices sean correctos; consulte el [Documentación de Aspose](https://reference.aspose.com/cells/net/) para obtener sugerencias para la solución de problemas.
+
+**¿Cómo manejo varias hojas?**  
+Iterar sobre `book.Worksheets` colección para acceder a cada hoja individualmente.
+
+**¿Puedo representar sólo celdas específicas en una imagen?**  
+Sí, especificando un rango dentro de la hoja de cálculo usando `SheetRender` opciones.
+
+**¿Aspose.Cells es gratuito para uso comercial?**  
+Hay una licencia de prueba disponible; sin embargo, necesita una licencia comprada para entornos de producción.
+
+**¿Cuáles son las alternativas a la compresión TIFF?**  
+Considere otros formatos compatibles con Aspose, como PNG o JPEG, según sus necesidades.
+
+**¿Cómo puedo solucionar errores de renderizado?**  
+Revise cuidadosamente los mensajes de error y asegúrese de que todas las rutas e índices sean correctos; consulte el [Documentación de Aspose](https://reference.aspose.com/cells/net/) para obtener sugerencias para la solución de problemas.
 
 ## Recursos
 - **Documentación**:Explora guías completas en [Documentación de Aspose.Cells](https://docs.aspose.com/cells/net/).

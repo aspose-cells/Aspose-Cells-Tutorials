@@ -133,16 +133,21 @@ In this tutorial, you've learned how to harness the power of Aspose.Cells for .N
 Next steps include diving deeper into other Aspose.Cells functionalities or integrating this solution within larger projects.
 
 ## FAQ Section
-1. **What is Aspose.Cells for .NET?**
-   - A robust library for manipulating Excel files programmatically, offering a wide range of features like workbook creation, data management, and formatting.
-2. **How do I install Aspose.Cells in my project?**
-   - Use the .NET CLI or Package Manager Console as described in the setup section above.
-3. **Can I add comments to multiple cells at once?**
-   - Yes, iterate through a range of cells and use `Comments.Add` for each target cell.
-4. **What customization options are available for comments?**
-   - You can adjust text alignment, font color, background color, and more using Aspose.Cells' rich API.
-5. **How do I handle large Excel files efficiently?**
-   - Utilize streaming features and manage memory effectively by disposing of objects when no longer needed.
+
+**What is Aspose.Cells for .NET?**  
+A robust library for manipulating Excel files programmatically, offering a wide range of features like workbook creation, data management, and formatting.
+
+**How do I install Aspose.Cells in my project?**  
+Use the .NET CLI or Package Manager Console as described in the setup section above.
+
+**Can I add comments to multiple cells at once?**  
+Yes, iterate through a range of cells and use `Comments.Add` for each target cell.
+
+**What customization options are available for comments?**  
+You can adjust text alignment, font color, background color, and more using Aspose.Cells' rich API.
+
+**How do I handle large Excel files efficiently?**  
+Utilize streaming features and manage memory effectively by disposing of objects when no longer needed.
 
 ## Resources
 - [Aspose.Cells Documentation](https://reference.aspose.com/cells/net/)

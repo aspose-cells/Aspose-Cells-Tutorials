@@ -129,16 +129,22 @@ Egyéni megvalósítás `IStreamProvider` dengan Aspose.Cells untuk Java merupak
 - Jelajahi fitur Aspose.Cells tambahan untuk kemampuan penanganan dokumen yang lebih canggih.
 Siap untuk mulai menerapkan? Pelajari sumber daya kami di bawah ini untuk panduan dan dukungan lebih lanjut!
 ## GYIK szekció
-1. **Untuk apa Aspose.Cells for Java digunakan?**
-   - Ini adalah pustaka yang memungkinkan manipulasi berkas Excel, termasuk konversi ke PDF dengan manajemen sumber daya khusus.
-2. **Bagaimana cara menangani gambar besar dalam konversi Excel ke PDF saya?**
-   - Optimalkan ukuran gambar sebelum menanamkannya menggunakan `IStreamProvider`.
-3. **Bisakah saya langsung menggunakan Aspose.Cells tanpa harus membeli lisensi?**
-   - Ya, Anda dapat memulai dengan uji coba gratis untuk mengevaluasi fitur-fiturnya.
-4. **Apa saja masalah umum saat mengonversi file Excel ke PDF?**
-   - Kesalahan manajemen sumber daya, jalur file yang salah, dan alokasi memori yang tidak memadai merupakan kendala yang umum terjadi.
-5. **Bagaimana cara mengintegrasikan Aspose.Cells ke dalam proyek Java saya yang ada?**
-   - Gunakan Maven atau Gradle untuk manajemen ketergantungan seperti yang diuraikan dalam bagian pengaturan.
+
+**Untuk apa Aspose.Cells for Java digunakan?**  
+Ini adalah pustaka yang memungkinkan manipulasi berkas Excel, termasuk konversi ke PDF dengan manajemen sumber daya khusus.
+
+**Bagaimana cara menangani gambar besar dalam konversi Excel ke PDF saya?**  
+Optimalkan ukuran gambar sebelum menanamkannya menggunakan `IStreamProvider`.
+
+**Bisakah saya langsung menggunakan Aspose.Cells tanpa harus membeli lisensi?**  
+Ya, Anda dapat memulai dengan uji coba gratis untuk mengevaluasi fitur-fiturnya.
+
+**Apa saja masalah umum saat mengonversi file Excel ke PDF?**  
+Kesalahan manajemen sumber daya, jalur file yang salah, dan alokasi memori yang tidak memadai merupakan kendala yang umum terjadi.
+
+**Bagaimana cara mengintegrasikan Aspose.Cells ke dalam proyek Java saya yang ada?**  
+Gunakan Maven atau Gradle untuk manajemen ketergantungan seperti yang diuraikan dalam bagian pengaturan.
+
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)
 - **Letöltés:** [Aspose.Cells kiadások](https://releases.aspose.com/cells/java/)

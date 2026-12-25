@@ -126,16 +126,21 @@ tym samouczku omówiliśmy, jak wyodrębnić i zapisać obraz tła ODS przy uży
 Gotowy, aby to wypróbować? Zanurz się w dokumentacji i zacznij wdrażać!
 
 ## Sekcja FAQ
-1. **Do czego służy Aspose.Cells for .NET?**
-   - Jest to biblioteka umożliwiająca tworzenie, edytowanie i konwertowanie plików arkuszy kalkulacyjnych w aplikacjach .NET.
-2. **Czy mogę używać Aspose.Cells z różnymi formatami plików?**
-   - Tak, obsługuje różne formaty, w tym XLSX, CSV, ODS i inne.
-3. **Czy korzystanie z Aspose.Cells wiąże się z jakimiś kosztami?**
-   - Możesz zacząć od bezpłatnego okresu próbnego. Aby uzyskać pełny dostęp, możesz dokonać zakupu lub wykupić licencję tymczasową.
-4. **Jak wydajnie obsługiwać duże pliki w środowisku .NET za pomocą Aspose.Cells?**
-   - Stosuj techniki oszczędzające pamięć, takie jak prawidłowe usuwanie obiektów i strumieni.
-5. **Czy mogę wyodrębnić obrazy z innych sekcji arkusza kalkulacyjnego niż tła?**
-   - Tak, Aspose.Cells pozwala na wyodrębnianie obrazów osadzonych w komórkach lub stanowiących część wykresów.
+
+**Do czego służy Aspose.Cells for .NET?**  
+Jest to biblioteka umożliwiająca tworzenie, edytowanie i konwertowanie plików arkuszy kalkulacyjnych w aplikacjach .NET.
+
+**Czy mogę używać Aspose.Cells z różnymi formatami plików?**  
+Tak, obsługuje różne formaty, w tym XLSX, CSV, ODS i inne.
+
+**Czy korzystanie z Aspose.Cells wiąże się z jakimiś kosztami?**  
+Możesz zacząć od bezpłatnego okresu próbnego. Aby uzyskać pełny dostęp, możesz dokonać zakupu lub wykupić licencję tymczasową.
+
+**Jak wydajnie obsługiwać duże pliki w środowisku .NET za pomocą Aspose.Cells?**  
+Stosuj techniki oszczędzające pamięć, takie jak prawidłowe usuwanie obiektów i strumieni.
+
+**Czy mogę wyodrębnić obrazy z innych sekcji arkusza kalkulacyjnego niż tła?**  
+Tak, Aspose.Cells pozwala na wyodrębnianie obrazów osadzonych w komórkach lub stanowiących część wykresów.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/)

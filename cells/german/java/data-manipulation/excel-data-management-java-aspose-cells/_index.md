@@ -149,16 +149,21 @@ In dieser Anleitung haben Sie gelernt, wie Sie Excel-Arbeitsmappen mit Aspose.Ce
 Sind Sie bereit, die Kontrolle über Ihre Excel-Daten zu übernehmen? Tauchen Sie tiefer in Aspose.Cells ein, indem Sie die [offizielle Dokumentation](https://reference.aspose.com/cells/java/).
 
 ## FAQ-Bereich
-1. **Was ist Aspose.Cells für Java?**  
-   Eine leistungsstarke Bibliothek zum programmgesteuerten Verwalten von Excel-Dateien in Java-Anwendungen.
-2. **Wie installiere ich Aspose.Cells?**  
-   Verwenden Sie Maven- oder Gradle-Abhängigkeiten wie oben gezeigt und stellen Sie sicher, dass Sie die richtige Version haben.
-3. **Kann ich Aspose.Cells ohne Lizenz verwenden?**  
-   Ja, allerdings mit Einschränkungen. Erwägen Sie die Beantragung einer temporären Lizenz, um alle Funktionen freizuschalten.
-4. **Wie iteriere ich nur über nicht leere Zellen?**  
-   Verwenden `getMaxDataRow` Und `getMaxDataColumn` Methoden zum Begrenzen Ihrer Schleifen.
-5. **Was sind die Best Practices für die Leistung?**  
-   Der Schlüssel liegt in einer effizienten Speicherverwaltung, Stapelverarbeitung und optimierten Iteration.
+
+**Was ist Aspose.Cells für Java?**  
+Eine leistungsstarke Bibliothek zum programmgesteuerten Verwalten von Excel-Dateien in Java-Anwendungen.
+
+**Wie installiere ich Aspose.Cells?**  
+Verwenden Sie Maven- oder Gradle-Abhängigkeiten wie oben gezeigt und stellen Sie sicher, dass Sie die richtige Version haben.
+
+**Kann ich Aspose.Cells ohne Lizenz verwenden?**  
+Ja, allerdings mit Einschränkungen. Erwägen Sie die Beantragung einer temporären Lizenz, um alle Funktionen freizuschalten.
+
+**Wie iteriere ich nur über nicht leere Zellen?**  
+Verwenden `getMaxDataRow` Und `getMaxDataColumn` Methoden zum Begrenzen Ihrer Schleifen.
+
+**Was sind die Best Practices für die Leistung?**  
+Der Schlüssel liegt in einer effizienten Speicherverwaltung, Stapelverarbeitung und optimierten Iteration.
 
 ## Ressourcen
 - **Dokumentation:** [Aspose.Cells Java-Dokumentation](https://reference.aspose.com/cells/java/)

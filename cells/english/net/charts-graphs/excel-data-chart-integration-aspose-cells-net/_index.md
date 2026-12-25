@@ -183,20 +183,20 @@ Consider exploring further by delving into more advanced features or integrating
 
 ## FAQ Section
 
-1. **How do I install Aspose.Cells for .NET?**
-   - Use the .NET CLI or Package Manager as shown in the setup section.
-   
-2. **Can I use a free trial of Aspose.Cells?**
-   - Yes, download it and explore its features without limitations.
+**How do I install Aspose.Cells for .NET?**  
+Use the .NET CLI or Package Manager as shown in the setup section.
 
-3. **What types of charts can I create with Aspose.Cells?**
-   - Besides column charts, you can create line, pie, scatter, and more using the ChartType enumeration.
-   
-4. **How do I handle large datasets efficiently in Excel using Aspose.Cells?**
-   - Optimize by updating only modified cells and utilizing batch operations.
+**Can I use a free trial of Aspose.Cells?**  
+Yes, download it and explore its features without limitations.
 
-5. **What if I encounter errors while saving my workbook?**
-   - Ensure your file path is correct and that you have write permissions to the specified directory.
+**What types of charts can I create with Aspose.Cells?**  
+Besides column charts, you can create line, pie, scatter, and more using the ChartType enumeration.
+
+**How do I handle large datasets efficiently in Excel using Aspose.Cells?**  
+Optimize by updating only modified cells and utilizing batch operations.
+
+**What if I encounter errors while saving my workbook?**  
+Ensure your file path is correct and that you have write permissions to the specified directory.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/cells/net/)

@@ -145,20 +145,20 @@ Console.WriteLine("ExportDocumentWorkbookAndWorksheetPropertiesInHTML executed s
 
 ## 常見問題部分
 
-1. **我可以僅將特定工作表匯出為 HTML 嗎？**  
-   是的，您可以配置 `HtmlSaveOptions` 使用工作表索引匯出選定的工作表。
+**我可以僅將特定工作表匯出為 HTML 嗎？**  
+是的，您可以配置 `HtmlSaveOptions` 使用工作表索引匯出選定的工作表。
 
-2. **如果我的 Excel 檔案包含圖表和圖像怎麼辦？出口時如何處理它們？**  
-   圖表和圖像會自動轉換為 HTML 格式以實現網頁相容性。
+**如果我的 Excel 檔案包含圖表和圖像怎麼辦？出口時如何處理它們？**  
+圖表和圖像會自動轉換為 HTML 格式以實現網頁相容性。
 
-3. **是否可以保留 HTML 中的原始格式？**  
-   Aspose.Cells 旨在盡可能保留格式，但複雜的 Excel 功能可能需要在匯出後進行手動調整。
+**是否可以保留 HTML 中的原始格式？**  
+Aspose.Cells 旨在盡可能保留格式，但複雜的 Excel 功能可能需要在匯出後進行手動調整。
 
-4. **如何處理大檔案而不耗盡記憶體？**  
-   考慮分塊處理檔案或使用 Aspose.Cells 的串流功能（如果您的版本可用）。
+**如何處理大檔案而不耗盡記憶體？**  
+考慮分塊處理檔案或使用 Aspose.Cells 的串流功能（如果您的版本可用）。
 
-5. **在哪裡可以找到更多 HTML 匯出的高級自訂選項？**  
-   訪問 [Aspose.Cells文檔](https://reference.aspose.com/cells/net/) 以獲得功能和設定的完整清單。
+**在哪裡可以找到更多 HTML 匯出的高級自訂選項？**  
+訪問 [Aspose.Cells文檔](https://reference.aspose.com/cells/net/) 以獲得功能和設定的完整清單。
 
 ## 資源
 - **文件**： [Aspose.Cells .NET參考](https://reference.aspose.com/cells/net/)

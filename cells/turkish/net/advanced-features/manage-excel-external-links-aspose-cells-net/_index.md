@@ -117,16 +117,21 @@ Artık Aspose.Cells for .NET kullanarak Excel'de harici bağlantıları etkili b
 **Sonraki Adımlar**Farklı bağlantı yönetimi senaryolarını deneyin veya daha gelişmiş özelliklerin kilidini açmak için Aspose.Cells'in kapsamlı belgelerini derinlemesine inceleyin.
 
 ## SSS Bölümü
-1. **Bir çalışma kitabındaki birden fazla dış bağlantıyı nasıl yönetebilirim?**
-   - Yineleme yapmak için bir döngü kullanın `Worksheets.ExternalLinks`.
-2. **Tüm dış bağlantıların veri kaynağını aynı anda değiştirebilir miyim?**
-   - Evet, toplu değişiklikler için bir döngü kullanın.
-3. **Çalışma kitabımın harici bağlantıları yoksa ne olur?**
-   - Erişimden önce sayımı kontrol edin; istisnaları uygun şekilde işleyin.
-4. **Kodumun büyük dosyaları verimli bir şekilde işleyebildiğinden nasıl emin olabilirim?**
-   - Bellek kullanımını optimize edin ve asenkron işlemeyi göz önünde bulundurun.
-5. **Aspose.Cells .NET kurumsal düzeydeki uygulamalar için uygun mudur?**
-   - Evet, sağlam ve ölçeklenebilir çözümleri destekleyecek şekilde tasarlanmıştır.
+
+**Bir çalışma kitabındaki birden fazla dış bağlantıyı nasıl yönetebilirim?**  
+Yineleme yapmak için bir döngü kullanın `Worksheets.ExternalLinks`.
+
+**Tüm dış bağlantıların veri kaynağını aynı anda değiştirebilir miyim?**  
+Evet, toplu değişiklikler için bir döngü kullanın.
+
+**Çalışma kitabımın harici bağlantıları yoksa ne olur?**  
+Erişimden önce sayımı kontrol edin; istisnaları uygun şekilde işleyin.
+
+**Kodumun büyük dosyaları verimli bir şekilde işleyebildiğinden nasıl emin olabilirim?**  
+Bellek kullanımını optimize edin ve asenkron işlemeyi göz önünde bulundurun.
+
+**Aspose.Cells .NET kurumsal düzeydeki uygulamalar için uygun mudur?**  
+Evet, sağlam ve ölçeklenebilir çözümleri destekleyecek şekilde tasarlanmıştır.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/cells/net/)

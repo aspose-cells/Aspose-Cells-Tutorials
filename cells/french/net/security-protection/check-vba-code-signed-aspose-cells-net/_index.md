@@ -127,20 +127,20 @@ Essayez d’implémenter ces étapes dans votre propre application .NET pour am�
 
 ## Section FAQ
 
-1. **Que signifie la signature d'un projet VBA ?**
-   - Un projet VBA signé indique que le code a été vérifié numériquement, garantissant ainsi l'intégrité et la fiabilité de l'origine.
+**Que signifie la signature d'un projet VBA ?**  
+Un projet VBA signé indique que le code a été vérifié numériquement, garantissant ainsi l'intégrité et la fiabilité de l'origine.
 
-2. **Comment puis-je automatiser la vérification des projets VBA signés ?**
-   - Intégrez cette vérification dans votre processus de construction ou vos audits de sécurité à l'aide de l'API d'Aspose.Cells.
+**Comment puis-je automatiser la vérification des projets VBA signés ?**  
+Intégrez cette vérification dans votre processus de construction ou vos audits de sécurité à l'aide de l'API d'Aspose.Cells.
 
-3. **Aspose.Cells peut-il gérer efficacement les fichiers Excel volumineux ?**
-   - Oui, avec une gestion appropriée des ressources, il est conçu pour gérer efficacement les grands classeurs.
+**Aspose.Cells peut-il gérer efficacement les fichiers Excel volumineux ?**  
+Oui, avec une gestion appropriée des ressources, il est conçu pour gérer efficacement les grands classeurs.
 
-4. **Une licence est-elle requise pour toutes les fonctionnalités d'Aspose.Cells ?**
-   - Certaines fonctionnalités avancées nécessitent une licence achetée, mais de nombreuses fonctionnalités sont disponibles dans l'essai gratuit.
+**Une licence est-elle requise pour toutes les fonctionnalités d'Aspose.Cells ?**  
+Certaines fonctionnalités avancées nécessitent une licence achetée, mais de nombreuses fonctionnalités sont disponibles dans l'essai gratuit.
 
-5. **Comment puis-je obtenir de l’aide si je rencontre des problèmes ?**
-   - Visite [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9) pour obtenir de l'aide et des conseils de dépannage.
+**Comment puis-je obtenir de l’aide si je rencontre des problèmes ?**  
+Visite [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9) pour obtenir de l'aide et des conseils de dépannage.
 
 ## Ressources
 

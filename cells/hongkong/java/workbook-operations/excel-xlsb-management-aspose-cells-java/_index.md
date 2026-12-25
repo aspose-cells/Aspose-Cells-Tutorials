@@ -137,16 +137,21 @@ wb.save(outDir + "/outputExternalConnection_XLSB.xlsb", SaveFormat.AUTO);
 **號召性用語：** 嘗試在您的下一個專案中實施此解決方案，看看它如何改善您的工作流程！
 
 ## 常見問題部分
-1. **什麼是 Aspose.Cells？**
-   - 一個用於管理 Excel 檔案的強大的 Java 程式庫，提供讀取、寫入和修改電子表格等功能。
-2. **除了 XLSB 之外，我還可以將 Aspose.Cells 與其他檔案格式一起使用嗎？**
-   - 是的，它支援多種 Excel 格式，包括 XLSX、CSV 等。
-3. **SaveFormat.AUTO 與其他儲存格式有什麼不同？**
-   - SaveFormat.AUTO 根據原始檔案類型自動決定儲存工作簿時要使用的最佳格式。
-4. **如何在 Aspose.Cells 中處理大型資料集？**
-   - 將資料集分解為更小的區塊或優化 Java 記憶體設定以獲得更好的效能。
-5. **使用 Aspose.Cells 是否需要付費？**
-   - 雖然有免費試用，但繼續使用需要購買許可證或獲取臨時許可證以用於評估目的。
+
+**什麼是 Aspose.Cells？**  
+一個用於管理 Excel 檔案的強大的 Java 程式庫，提供讀取、寫入和修改電子表格等功能。
+
+**除了 XLSB 之外，我還可以將 Aspose.Cells 與其他檔案格式一起使用嗎？**  
+是的，它支援多種 Excel 格式，包括 XLSX、CSV 等。
+
+**SaveFormat.AUTO 與其他儲存格式有什麼不同？**  
+SaveFormat.AUTO 根據原始檔案類型自動決定儲存工作簿時要使用的最佳格式。
+
+**如何在 Aspose.Cells 中處理大型資料集？**  
+將資料集分解為更小的區塊或優化 Java 記憶體設定以獲得更好的效能。
+
+**使用 Aspose.Cells 是否需要付費？**  
+雖然有免費試用，但繼續使用需要購買許可證或獲取臨時許可證以用於評估目的。
 
 ## 資源
 - [Aspose.Cells文檔](https://reference.aspose.com/cells/java/)

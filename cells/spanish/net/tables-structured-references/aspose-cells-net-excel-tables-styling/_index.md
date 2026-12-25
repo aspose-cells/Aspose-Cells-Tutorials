@@ -176,16 +176,21 @@ En este tutorial, aprendiste a crear y aplicar estilos a tablas de Excel con Asp
 ¿Listo para probarlo? ¡Empieza a implementar estas soluciones en tus proyectos hoy mismo!
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.Cells para .NET?**
-   - Una biblioteca para administrar archivos de Excel mediante programación.
-2. **¿Cómo instalo Aspose.Cells?**
-   - Utilice NuGet o la consola del administrador de paquetes como se describió anteriormente.
-3. **¿Puedo utilizar Aspose.Cells en una aplicación web?**
-   - Sí, admite la integración en varias aplicaciones basadas en .NET.
-4. **¿Existe algún costo asociado con el uso de Aspose.Cells?**
-   - Hay una prueba gratuita disponible; se requiere compra para obtener la funcionalidad completa.
-5. **¿Cómo solicito una licencia?**
-   - Siga los pasos de la sección “Adquisición de licencia” más arriba.
+
+**¿Qué es Aspose.Cells para .NET?**  
+Una biblioteca para administrar archivos de Excel mediante programación.
+
+**¿Cómo instalo Aspose.Cells?**  
+Utilice NuGet o la consola del administrador de paquetes como se describió anteriormente.
+
+**¿Puedo utilizar Aspose.Cells en una aplicación web?**  
+Sí, admite la integración en varias aplicaciones basadas en .NET.
+
+**¿Existe algún costo asociado con el uso de Aspose.Cells?**  
+Hay una prueba gratuita disponible; se requiere compra para obtener la funcionalidad completa.
+
+**¿Cómo solicito una licencia?**  
+Siga los pasos de la sección “Adquisición de licencia” más arriba.
 
 ## Recursos
 - [Documentación de Aspose.Cells](https://reference.aspose.com/cells/net/)

@@ -199,20 +199,20 @@ Prêt à mettre en œuvre ces solutions ? Essayez-les et découvrez comment Asp
 
 ## Section FAQ
 
-1. **Comment obtenir une licence temporaire pour Aspose.Cells ?**
-   - Visitez le [Page de licence temporaire](https://purchase.aspose.com/temporary-license/) et suivez les instructions pour postuler.
+**Comment obtenir une licence temporaire pour Aspose.Cells ?**  
+Visitez le [Page de licence temporaire](https://purchase.aspose.com/temporary-license/) et suivez les instructions pour postuler.
 
-2. **Puis-je verrouiller uniquement des lignes spécifiques au lieu de colonnes entières ?**
-   - Oui, utilisez `sheet.Cells.Rows[index].SetStyle(lockStyle);` pour verrouiller des lignes individuelles.
+**Puis-je verrouiller uniquement des lignes spécifiques au lieu de colonnes entières ?**  
+Oui, utilisez `sheet.Cells.Rows[index].SetStyle(lockStyle);` pour verrouiller des lignes individuelles.
 
-3. **Que se passe-t-il si j'essaie de déverrouiller une cellule qui est déjà déverrouillée ?**
-   - L’opération n’a aucun effet indésirable ; elle réaffirme simplement l’état de la cellule.
+**Que se passe-t-il si j'essaie de déverrouiller une cellule qui est déjà déverrouillée ?**  
+L’opération n’a aucun effet indésirable ; elle réaffirme simplement l’état de la cellule.
 
-4. **Existe-t-il une limite au nombre de cellules que je peux verrouiller dans une feuille de calcul ?**
-   - Aspose.Cells n'impose pas de limites spécifiques, mais prend en compte les implications en termes de performances lors du verrouillage de nombreuses cellules.
+**Existe-t-il une limite au nombre de cellules que je peux verrouiller dans une feuille de calcul ?**  
+Aspose.Cells n'impose pas de limites spécifiques, mais prend en compte les implications en termes de performances lors du verrouillage de nombreuses cellules.
 
-5. **Puis-je intégrer Aspose.Cells avec d’autres langages ou plateformes de programmation ?**
-   - Oui, Aspose.Cells est disponible pour diverses plates-formes, notamment Java, Python, etc.
+**Puis-je intégrer Aspose.Cells avec d’autres langages ou plateformes de programmation ?**  
+Oui, Aspose.Cells est disponible pour diverses plates-formes, notamment Java, Python, etc.
 
 ## Ressources
 

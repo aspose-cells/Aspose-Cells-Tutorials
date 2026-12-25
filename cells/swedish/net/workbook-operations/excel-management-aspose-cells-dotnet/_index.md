@@ -128,16 +128,21 @@ Genom den här handledningen har du lärt dig hur du öppnar och ändrar Excel-f
 Testa att implementera lösningen idag för att se hur den förenklar dina Excel-filhanteringsuppgifter!
 
 ## FAQ-sektion
-1. **Vad är Aspose.Cells för .NET?**
-   - Det är ett kraftfullt bibliotek som gör det möjligt för utvecklare att arbeta med Excel-filer i .NET-applikationer sömlöst.
-2. **Kan jag använda Aspose.Cells utan att köpa en licens?**
-   - Ja, du kan börja med en gratis provperiod och utvärdera dess funktioner innan du fattar ett köpbeslut.
-3. **Hur döljer jag flera rader eller kolumner?**
-   - Använd loopar för att iterera över index för de rader/kolumner du vill dölja.
-4. **Vilka filformat stöder Aspose.Cells?**
-   - Den stöder olika Excel-format, inklusive XLS, XLSX och fler.
-5. **Finns det någon dokumentation tillgänglig för avancerade funktioner?**
-   - Ja, omfattande dokumentation finns tillgänglig på deras officiella webbplats: [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/).
+
+**Vad är Aspose.Cells för .NET?**  
+Det är ett kraftfullt bibliotek som gör det möjligt för utvecklare att arbeta med Excel-filer i .NET-applikationer sömlöst.
+
+**Kan jag använda Aspose.Cells utan att köpa en licens?**  
+Ja, du kan börja med en gratis provperiod och utvärdera dess funktioner innan du fattar ett köpbeslut.
+
+**Hur döljer jag flera rader eller kolumner?**  
+Använd loopar för att iterera över index för de rader/kolumner du vill dölja.
+
+**Vilka filformat stöder Aspose.Cells?**  
+Den stöder olika Excel-format, inklusive XLS, XLSX och fler.
+
+**Finns det någon dokumentation tillgänglig för avancerade funktioner?**  
+Ja, omfattande dokumentation finns tillgänglig på deras officiella webbplats: [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/).
 
 ## Resurser
 - **Dokumentation**Läs mer på [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/)

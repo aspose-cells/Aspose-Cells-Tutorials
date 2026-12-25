@@ -116,16 +116,21 @@ Sie wissen nun, wie Sie den Textumbruch für Datenbeschriftungen in Excel-Diagra
 Entdecken Sie mehr mit [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/) und experimentieren Sie mit weiteren Funktionen. Implementieren Sie diese Lösung noch heute in Ihren Projekten!
 
 ## FAQ-Bereich
-1. **Welche Vorteile bietet die Verwendung von Aspose.Cells für .NET?**
-   - Es ermöglicht die nahtlose Bearbeitung von Excel-Dateien, ohne dass Microsoft Office installiert sein muss.
-2. **Wie aktualisiere ich auf eine neuere Version von Aspose.Cells?**
-   - Verwenden Sie NuGet oder laden Sie es von der offiziellen Site herunter.
-3. **Kann ich Aspose.Cells in meinen kommerziellen Projekten verwenden?**
-   - Ja, mit einer entsprechenden Lizenz; siehe [Aspose Kauf](https://purchase.aspose.com/buy) für Details.
-4. **Was passiert, wenn der Textumbruch nach dem Einstellen noch sichtbar ist? `IsTextWrapped` zu falsch?**
-   - Stellen Sie sicher, dass die Diagrammreihen korrekt aktualisiert und gespeichert wurden. Überprüfen Sie auch die Codelogik.
-5. **Wo finde ich weitere Beispiele für Aspose.Cells-Funktionen?**
-   - Erkunden [Offizielle Dokumentation von Aspose](https://reference.aspose.com/cells/net/) für verschiedene Anwendungsfälle und Codebeispiele.
+
+**Welche Vorteile bietet die Verwendung von Aspose.Cells für .NET?**  
+Es ermöglicht die nahtlose Bearbeitung von Excel-Dateien, ohne dass Microsoft Office installiert sein muss.
+
+**Wie aktualisiere ich auf eine neuere Version von Aspose.Cells?**  
+Verwenden Sie NuGet oder laden Sie es von der offiziellen Site herunter.
+
+**Kann ich Aspose.Cells in meinen kommerziellen Projekten verwenden?**  
+Ja, mit einer entsprechenden Lizenz; siehe [Aspose Kauf](https://purchase.aspose.com/buy) für Details.
+
+**Was passiert, wenn der Textumbruch nach dem Einstellen noch sichtbar ist? `IsTextWrapped` zu falsch?**  
+Stellen Sie sicher, dass die Diagrammreihen korrekt aktualisiert und gespeichert wurden. Überprüfen Sie auch die Codelogik.
+
+**Wo finde ich weitere Beispiele für Aspose.Cells-Funktionen?**  
+Erkunden [Offizielle Dokumentation von Aspose](https://reference.aspose.com/cells/net/) für verschiedene Anwendungsfälle und Codebeispiele.
 
 ## Ressourcen
 - **Dokumentation:** [Aspose.Cells .NET-Dokumentation](https://reference.aspose.com/cells/net/)

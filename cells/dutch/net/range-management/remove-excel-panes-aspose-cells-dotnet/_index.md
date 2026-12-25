@@ -146,16 +146,20 @@ Door deze handleiding te volgen, hebt u geleerd hoe u deelvensters uit Excel-she
 
 ## FAQ-sectie
 
-1. **Hoe installeer ik Aspose.Cells voor .NET?**
-   - Gebruik de .NET CLI-opdracht `dotnet add package Aspose.Cells` of de Package Manager Console met `Install-Package Aspose.Cells`.
-2. **Kan ik deelvensters uit meerdere werkbladen tegelijk verwijderen?**
-   - Ja, loop door elk werkblad met behulp van `Workbook.Worksheets` en toepassen `RemoveSplit()` aan ieder.
-3. **Wat als mijn Excel-bestand met een wachtwoord is beveiligd?**
-   - U moet het wachtwoord opgeven wanneer u de werkmap laadt: `new Workbook("path", new LoadOptions { Password = "yourpassword" });`.
-4. **Hoe kan ik grote datasets efficiënt verwerken met Aspose.Cells?**
-   - Optimaliseer uw code door het geheugengebruik te beheren, batchgewijs gegevens te verwerken en bestandsbewerkingen te minimaliseren.
-5. **Is er een manier om het verwijderen van vensters uit meerdere bestanden te automatiseren?**
-   - Ja, implementeer een lus in uw C#-toepassing die door een map met Excel-bestanden itereert en de `RemoveSplit()` methode voor elk.
+**Hoe installeer ik Aspose.Cells voor .NET?**  
+Gebruik de .NET CLI-opdracht `dotnet add package Aspose.Cells` of de Package Manager Console met `Install-Package Aspose.Cells`.
+
+**Kan ik deelvensters uit meerdere werkbladen tegelijk verwijderen?**  
+Ja, loop door elk werkblad met behulp van `Workbook.Worksheets` en toepassen `RemoveSplit()` aan ieder.
+
+**Wat als mijn Excel-bestand met een wachtwoord is beveiligd?**  
+U moet het wachtwoord opgeven wanneer u de werkmap laadt: `new Workbook("path", new LoadOptions { Password = "yourpassword" });`.
+
+**Hoe kan ik grote datasets efficiënt verwerken met Aspose.Cells?**  
+Optimaliseer uw code door het geheugengebruik te beheren, batchgewijs gegevens te verwerken en bestandsbewerkingen te minimaliseren.
+
+**Is er een manier om het verwijderen van vensters uit meerdere bestanden te automatiseren?**  
+Ja, implementeer een lus in uw C#-toepassing die door een map met Excel-bestanden itereert en de `RemoveSplit()` methode voor elk.
 
 ## Bronnen
 - [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/)

@@ -158,16 +158,20 @@ We encourage you to try implementing these solutions in your projects! For more 
 
 ## FAQ Section
 
-1. **How do I set up Aspose.Cells for Java using other build tools?**
-   - You can use Ivy or manually download the JAR and add it to your project's classpath.
-2. **Can I search for formulas in multiple worksheets at once?**
-   - Yes, iterate over all worksheets and apply the find operation on each.
-3. **What if the formula syntax is incorrect in my Excel file?**
-   - Ensure that your Excel files are error-free before running the code to avoid unexpected results.
-4. **How do I handle large datasets efficiently with Aspose.Cells?**
-   - Utilize streaming APIs and optimize workbook loading techniques.
-5. **Is it possible to find formulas across multiple workbooks?**
-   - Yes, iterate through your collection of workbooks similarly to how you process worksheets.
+**How do I set up Aspose.Cells for Java using other build tools?**  
+You can use Ivy or manually download the JAR and add it to your project's classpath.
+
+**Can I search for formulas in multiple worksheets at once?**  
+Yes, iterate over all worksheets and apply the find operation on each.
+
+**What if the formula syntax is incorrect in my Excel file?**  
+Ensure that your Excel files are error-free before running the code to avoid unexpected results.
+
+**How do I handle large datasets efficiently with Aspose.Cells?**  
+Utilize streaming APIs and optimize workbook loading techniques.
+
+**Is it possible to find formulas across multiple workbooks?**  
+Yes, iterate through your collection of workbooks similarly to how you process worksheets.
 
 ## Resources
 - [Aspose.Cells Java Documentation](https://reference.aspose.com/cells/java/)

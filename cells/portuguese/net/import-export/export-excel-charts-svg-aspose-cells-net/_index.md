@@ -101,16 +101,21 @@ Seguindo este guia, você aprendeu a exportar gráficos do Excel como SVG usando
 Para explorar mais o que o Aspose.Cells pode oferecer, considere verificar sua documentação ou experimentar recursos de gráficos adicionais.
 
 ## Seção de perguntas frequentes
-1. **Posso exportar vários gráficos de uma única planilha?**
-   - Sim, itere sobre o `Charts` coleção para acessar cada gráfico individualmente.
-2. **Para que é usado o SVGFitToViewPort?**
-   - Ele garante que o SVG exportado se ajuste às dimensões da janela de visualização, preservando as proporções.
-3. **Como lidar com arquivos grandes do Excel de forma eficiente?**
-   - Use fluxos e métodos com eficiência de memória ao processar conjuntos de dados maiores.
-4. **O Aspose.Cells é compatível com todas as versões do .NET?**
-   - Sim, ele suporta várias versões do .NET Framework e do .NET Core.
-5. **Quais são os benefícios de usar SVG em relação a outros formatos como PNG?**
-   - Os arquivos SVG são escaláveis sem perda de qualidade e geralmente têm tamanhos de arquivo menores para gráficos vetoriais.
+
+**Posso exportar vários gráficos de uma única planilha?**  
+Sim, itere sobre o `Charts` coleção para acessar cada gráfico individualmente.
+
+**Para que é usado o SVGFitToViewPort?**  
+Ele garante que o SVG exportado se ajuste às dimensões da janela de visualização, preservando as proporções.
+
+**Como lidar com arquivos grandes do Excel de forma eficiente?**  
+Use fluxos e métodos com eficiência de memória ao processar conjuntos de dados maiores.
+
+**O Aspose.Cells é compatível com todas as versões do .NET?**  
+Sim, ele suporta várias versões do .NET Framework e do .NET Core.
+
+**Quais são os benefícios de usar SVG em relação a outros formatos como PNG?**  
+Os arquivos SVG são escaláveis sem perda de qualidade e geralmente têm tamanhos de arquivo menores para gráficos vetoriais.
 
 ## Recursos
 - [Documentação do Aspose.Cells](https://reference.aspose.com/cells/net/)

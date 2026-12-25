@@ -148,16 +148,21 @@ Du har lärt dig hur du effektivt hämtar versionsinformation från Excel-filer 
 Redo att ta nästa steg? Implementera den här lösningen i dina projekt och utforska [Aspose-dokumentation](https://reference.aspose.com/cells/net/).
 
 ## FAQ-sektion
-1. **Vilka format stöder Aspose.Cells för versionshämtning?**
-   - Både XLS- och XLSX-format.
-2. **Kan jag använda den här funktionen i en webbapplikation?**
-   - Ja, det kan integreras i ASP.NET-applikationer för att hantera Excel-filer online.
-3. **Behöver jag en licens för produktionsanvändning?**
-   - En giltig licens krävs för full funktionalitet i produktionsmiljöer.
-4. **Vad händer om versionsinformationen saknas i en Excel-fil?**
-   - `BuiltInDocumentProperties.Version` kan returnera null- eller standardvärden.
-5. **Hur kan jag hantera olika språkinställningar i versionssträngar?**
-   - Använd .NETs globaliseringsfunktioner för att formatera och tolka versionsnummer på lämpligt sätt.
+
+**Vilka format stöder Aspose.Cells för versionshämtning?**  
+Både XLS- och XLSX-format.
+
+**Kan jag använda den här funktionen i en webbapplikation?**  
+Ja, det kan integreras i ASP.NET-applikationer för att hantera Excel-filer online.
+
+**Behöver jag en licens för produktionsanvändning?**  
+En giltig licens krävs för full funktionalitet i produktionsmiljöer.
+
+**Vad händer om versionsinformationen saknas i en Excel-fil?**  
+`BuiltInDocumentProperties.Version` kan returnera null- eller standardvärden.
+
+**Hur kan jag hantera olika språkinställningar i versionssträngar?**  
+Använd .NETs globaliseringsfunktioner för att formatera och tolka versionsnummer på lämpligt sätt.
 
 ## Resurser
 - [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/)

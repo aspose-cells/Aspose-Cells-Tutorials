@@ -192,20 +192,20 @@ Thử nghiệm với các kiểu biểu đồ bổ sung và khám phá các tín
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để cài đặt Aspose.Cells cho .NET?**
-   - Sử dụng NuGet Package Manager hoặc .NET CLI như mô tả trong phần thiết lập.
+**Làm thế nào để cài đặt Aspose.Cells cho .NET?**  
+Sử dụng NuGet Package Manager hoặc .NET CLI như mô tả trong phần thiết lập.
 
-2. **Tôi có thể xuất biểu đồ sang các định dạng khác ngoài hình ảnh và PDF không?**
-   - Có, bạn có thể khám phá các tùy chọn xuất bổ sung có sẵn trong tài liệu Aspose.Cells.
+**Tôi có thể xuất biểu đồ sang các định dạng khác ngoài hình ảnh và PDF không?**  
+Có, bạn có thể khám phá các tùy chọn xuất bổ sung có sẵn trong tài liệu Aspose.Cells.
 
-3. **Aspose.Cells hỗ trợ những loại biểu đồ nào?**
-   - Aspose.Cells hỗ trợ nhiều loại biểu đồ, từ biểu đồ cột cơ bản đến hình ảnh 3D phức tạp.
+**Aspose.Cells hỗ trợ những loại biểu đồ nào?**  
+Aspose.Cells hỗ trợ nhiều loại biểu đồ, từ biểu đồ cột cơ bản đến hình ảnh 3D phức tạp.
 
-4. **Có thể tùy chỉnh giao diện của biểu đồ không?**
-   - Chắc chắn rồi! Aspose.Cells cung cấp nhiều tùy chọn tùy chỉnh cho kiểu dáng và định dạng biểu đồ.
+**Có thể tùy chỉnh giao diện của biểu đồ không?**  
+Chắc chắn rồi! Aspose.Cells cung cấp nhiều tùy chọn tùy chỉnh cho kiểu dáng và định dạng biểu đồ.
 
-5. **Làm thế nào để khắc phục sự cố hiển thị biểu đồ?**
-   - Đảm bảo dữ liệu của bạn được định dạng đúng và kiểm tra cài đặt hiển thị hình ảnh để điều chỉnh chất lượng.
+**Làm thế nào để khắc phục sự cố hiển thị biểu đồ?**  
+Đảm bảo dữ liệu của bạn được định dạng đúng và kiểm tra cài đặt hiển thị hình ảnh để điều chỉnh chất lượng.
 
 ## Tài nguyên
 

@@ -137,16 +137,21 @@ Aspose.Cells를 사용하여 숫자 형식을 사용자 정의하는 주요 기�
 **다음 단계**Aspose.Cells에서 사용할 수 있는 조건부 서식이나 차트 향상 등 다른 서식 옵션을 실험해 보세요.
 
 ## FAQ 섹션
-1. **Aspose.Cells에 대한 임시 라이선스를 얻으려면 어떻게 해야 하나요?**
-   - 에서 신청하세요 [임시 면허 페이지](https://purchase.aspose.com/temporary-license/).
-2. **Aspose.Cells의 사용자 정의 숫자 스타일에는 어떤 형식이 지원됩니까?**
-   - 표준 Excel 형식 문자열을 사용하여 날짜, 백분율, 통화 등을 표시합니다.
-3. **Aspose.Cells를 VB.NET과 같은 다른 .NET 언어와 함께 사용할 수 있나요?**
-   - 네, 라이브러리는 모든 .NET 지원 언어와 호환됩니다.
-4. **서식이 적용된 숫자가 올바르게 표시되지 않으면 어떻게 해야 하나요?**
-   - 사용자 지정 숫자 형식 문자열에 오타나 구문 오류가 있는지 다시 한 번 확인하세요.
-5. **Aspose.Cells 사용에 대한 더 많은 예는 어디에서 볼 수 있나요?**
-   - 자세한 설명서와 샘플 코드를 살펴보세요. [Aspose 문서](https://reference.aspose.com/cells/net/).
+
+**Aspose.Cells에 대한 임시 라이선스를 얻으려면 어떻게 해야 하나요?**  
+에서 신청하세요 [임시 면허 페이지](https://purchase.aspose.com/temporary-license/).
+
+**Aspose.Cells의 사용자 정의 숫자 스타일에는 어떤 형식이 지원됩니까?**  
+표준 Excel 형식 문자열을 사용하여 날짜, 백분율, 통화 등을 표시합니다.
+
+**Aspose.Cells를 VB.NET과 같은 다른 .NET 언어와 함께 사용할 수 있나요?**  
+네, 라이브러리는 모든 .NET 지원 언어와 호환됩니다.
+
+**서식이 적용된 숫자가 올바르게 표시되지 않으면 어떻게 해야 하나요?**  
+사용자 지정 숫자 형식 문자열에 오타나 구문 오류가 있는지 다시 한 번 확인하세요.
+
+**Aspose.Cells 사용에 대한 더 많은 예는 어디에서 볼 수 있나요?**  
+자세한 설명서와 샘플 코드를 살펴보세요. [Aspose 문서](https://reference.aspose.com/cells/net/).
 
 ## 자원
 - [.NET용 Aspose.Cells 문서](https://reference.aspose.com/cells/net/)

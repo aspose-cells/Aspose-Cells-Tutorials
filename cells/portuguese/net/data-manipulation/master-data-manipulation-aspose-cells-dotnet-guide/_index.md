@@ -208,14 +208,14 @@ Para explorar mais os recursos do Aspose.Cells, considere:
 
 ## Seção de perguntas frequentes
 
-1. **Posso usar o Aspose.Cells para .NET sem uma licença?**
-   - Sim, você pode usá-lo no modo de teste com limitações ou obter uma licença temporária para funcionalidade completa.
+**Posso usar o Aspose.Cells para .NET sem uma licença?**  
+Sim, você pode usá-lo no modo de teste com limitações ou obter uma licença temporária para funcionalidade completa.
 
-2. **Como lidar com grandes conjuntos de dados de forma eficiente?**
-   - Use o processamento em lote e otimize sua estrutura DataTable para gerenciar o uso de memória de forma eficaz.
+**Como lidar com grandes conjuntos de dados de forma eficiente?**  
+Use o processamento em lote e otimize sua estrutura DataTable para gerenciar o uso de memória de forma eficaz.
 
-3. **O Aspose.Cells é compatível com todas as versões do .NET?**
-   - Sim, ele suporta as versões .NET Framework e .NET Core/5+.
+**O Aspose.Cells é compatível com todas as versões do .NET?**  
+Sim, ele suporta as versões .NET Framework e .NET Core/5+.
 
-4. **Posso personalizar o formato de saída dos meus relatórios?**
-   - Com certeza! O Aspose.Cells oferece diversas opções de formatação para personalizar seus relatórios conforme necessário.
+**Posso personalizar o formato de saída dos meus relatórios?**  
+Com certeza! O Aspose.Cells oferece diversas opções de formatação para personalizar seus relatórios conforme necessário.

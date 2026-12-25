@@ -133,16 +133,21 @@ Daha detaylı bilgi için:
 Aspose.Cells for .NET'in gücünü görmek için bu çözümleri projelerinize uygulamayı deneyin!
 
 ## SSS Bölümü
-1. **Aspose.Cells for .NET'i nasıl kurarım?**
-   - Yukarıda gösterildiği gibi .NET CLI veya Paket Yöneticisini kullanın.
-2. **Lisans olmadan Aspose.Cells'i kullanabilir miyim?**
-   - Evet, ücretsiz deneme mevcuttur. Uzun süreli kullanım için satın alın veya geçici bir lisans edinin.
-3. **Excel çalışma kitaplarına köprü eklemenin faydaları nelerdir?**
-   - Dosyalarınız içinde gezinmeyi ve veri organizasyonunu geliştirirler.
-4. **Aspose.Cells ile büyük Excel dosyalarını nasıl yönetebilirim?**
-   - Nesneleri doğru şekilde düzenleyerek ve verileri verimli bir şekilde işleyerek bellek kullanımını optimize edin.
-5. **Aspose.Cells kullanımı hakkında daha fazla kaynağı nerede bulabilirim?**
-   - Ziyaret edin [Aspose belgeleri](https://reference.aspose.com/cells/net/) Kapsamlı kılavuzlar ve örnekler için.
+
+**Aspose.Cells for .NET'i nasıl kurarım?**  
+Yukarıda gösterildiği gibi .NET CLI veya Paket Yöneticisini kullanın.
+
+**Lisans olmadan Aspose.Cells'i kullanabilir miyim?**  
+Evet, ücretsiz deneme mevcuttur. Uzun süreli kullanım için satın alın veya geçici bir lisans edinin.
+
+**Excel çalışma kitaplarına köprü eklemenin faydaları nelerdir?**  
+Dosyalarınız içinde gezinmeyi ve veri organizasyonunu geliştirirler.
+
+**Aspose.Cells ile büyük Excel dosyalarını nasıl yönetebilirim?**  
+Nesneleri doğru şekilde düzenleyerek ve verileri verimli bir şekilde işleyerek bellek kullanımını optimize edin.
+
+**Aspose.Cells kullanımı hakkında daha fazla kaynağı nerede bulabilirim?**  
+Ziyaret edin [Aspose belgeleri](https://reference.aspose.com/cells/net/) Kapsamlı kılavuzlar ve örnekler için.
 
 ## Kaynaklar
 - **Belgeler:** [Aspose.Cells .NET API Başvurusu](https://reference.aspose.com/cells/net/)

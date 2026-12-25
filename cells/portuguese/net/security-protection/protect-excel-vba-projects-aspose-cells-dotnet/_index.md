@@ -117,16 +117,21 @@ Seguindo este guia, você aprendeu a proteger seus projetos VBA do Excel usando 
 Considere explorar recursos adicionais do Aspose.Cells, como manipulação de dados, recursos de formatação e opções de segurança mais robustas. Isso permitirá que você crie soluções sofisticadas baseadas no Excel com proteção e funcionalidade aprimoradas.
 
 ## Seção de perguntas frequentes
-1. **Qual é o principal caso de uso para proteger projetos VBA no Excel?**
-   - Protegendo a lógica de negócios e cálculos proprietários para evitar acesso ou modificações não autorizadas.
-2. **Posso remover a proteção por senha de um projeto VBA mais tarde?**
-   - Sim, você pode modificar o código para remover a proteção, se necessário.
-3. **O Aspose.Cells suporta outros formatos de arquivo além do Excel?**
-   - Sim, ele suporta vários formatos de planilha, como CSV e planilhas do OpenOffice.
-4. **Existe um limite de quantas pastas de trabalho posso processar com o Aspose.Cells?**
-   - A biblioteca é otimizada para manipular múltiplos arquivos de forma eficiente; no entanto, o desempenho pode variar dependendo dos recursos do sistema.
-5. **Como soluciono problemas de instalação com o Aspose.Cells?**
-   - Certifique-se de ter o .NET Framework mais recente instalado e verifique o acesso à rede aos repositórios NuGet se estiver usando o Gerenciador de Pacotes.
+
+**Qual é o principal caso de uso para proteger projetos VBA no Excel?**  
+Protegendo a lógica de negócios e cálculos proprietários para evitar acesso ou modificações não autorizadas.
+
+**Posso remover a proteção por senha de um projeto VBA mais tarde?**  
+Sim, você pode modificar o código para remover a proteção, se necessário.
+
+**O Aspose.Cells suporta outros formatos de arquivo além do Excel?**  
+Sim, ele suporta vários formatos de planilha, como CSV e planilhas do OpenOffice.
+
+**Existe um limite de quantas pastas de trabalho posso processar com o Aspose.Cells?**  
+A biblioteca é otimizada para manipular múltiplos arquivos de forma eficiente; no entanto, o desempenho pode variar dependendo dos recursos do sistema.
+
+**Como soluciono problemas de instalação com o Aspose.Cells?**  
+Certifique-se de ter o .NET Framework mais recente instalado e verifique o acesso à rede aos repositórios NuGet se estiver usando o Gerenciador de Pacotes.
 
 ## Recursos
 - [Documentação do Aspose.Cells](https://reference.aspose.com/cells/net/)

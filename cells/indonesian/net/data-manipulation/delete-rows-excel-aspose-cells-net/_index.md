@@ -111,16 +111,21 @@ Dalam tutorial ini, Anda telah mempelajari cara menggunakan Aspose.Cells for .NE
 - Jelajahi integrasi Aspose.Cells dengan aplikasi .NET lain untuk fungsionalitas yang lebih baik.
 
 ## GYIK szekció
-1. **Bagaimana cara menginstal Aspose.Cells di sistem saya?**
-   - Gunakan NuGet Package Manager dengan perintah `dotnet add package Aspose.Cells`.
-2. **Használhatom az Aspose.Cells-t licenc nélkül?**
-   - Ya, tetapi dengan fitur terbatas yang tersedia dalam mode uji coba.
-3. **Mi a legjobb módja a nagy Excel fájlok kezelésének?**
-   - Memanfaatkan operasi batch dan mengoptimalkan penggunaan memori dengan membuang objek dengan benar.
-4. **Bagaimana cara menghapus baris berdasarkan kondisi tertentu?**
-   - Terapkan logika sebelum memanggil `DeleteRows` untuk memilih baris mana yang memenuhi kriteria Anda.
-5. **Az Aspose.Cells kompatibilis a .NET összes verziójával?**
-   - Ya, ini mendukung berbagai macam kerangka kerja .NET termasuk Core dan Framework.
+
+**Bagaimana cara menginstal Aspose.Cells di sistem saya?**  
+Gunakan NuGet Package Manager dengan perintah `dotnet add package Aspose.Cells`.
+
+**Használhatom az Aspose.Cells-t licenc nélkül?**  
+Ya, tetapi dengan fitur terbatas yang tersedia dalam mode uji coba.
+
+**Mi a legjobb módja a nagy Excel fájlok kezelésének?**  
+Memanfaatkan operasi batch dan mengoptimalkan penggunaan memori dengan membuang objek dengan benar.
+
+**Bagaimana cara menghapus baris berdasarkan kondisi tertentu?**  
+Terapkan logika sebelum memanggil `DeleteRows` untuk memilih baris mana yang memenuhi kriteria Anda.
+
+**Az Aspose.Cells kompatibilis a .NET összes verziójával?**  
+Ya, ini mendukung berbagai macam kerangka kerja .NET termasuk Core dan Framework.
 
 ## Erőforrás
 Untuk bacaan dan eksplorasi lebih lanjut:

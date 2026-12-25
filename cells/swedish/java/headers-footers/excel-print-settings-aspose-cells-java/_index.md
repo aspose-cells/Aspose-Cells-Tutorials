@@ -168,11 +168,15 @@ Genom att bemästra dessa utskriftsinställningsfunktioner med Aspose.Cells Java
 **Nästa steg**Experimentera med olika inställningar för att se hur de påverkar dina specifika användningsfall. Överväg att utforska mer avancerade funktioner som finns i Aspose.Cells för ytterligare anpassning.
 
 ## FAQ-sektion
-1. **Kan jag ställa in utskriftsområden dynamiskt baserat på data?**
-   - Ja, du kan programmatiskt bestämma och ställa in utskriftsområdet med hjälp av datadriven logik.
-2. **Hur hanterar jag flera kalkylblad med olika utskriftsinställningar?**
-   - Du kan loopa igenom varje kalkylblad i din arbetsbok och tillämpa specifika utskriftsinställningar efter behov.
-3. **Vad händer om mitt utskrivna dokument inte ser rätt ut?**
-   - Kontrollera dina utskriftsinställningar, såsom sidstorlek, orientering och marginaler, för att säkerställa att de matchar dina förväntningar.
-4. **Är Aspose.Cells lämpligt för storskalig Excel-bearbetning?**
-   - Absolut! Den är utformad för att hantera stora datamängder effektivt.
+
+**Kan jag ställa in utskriftsområden dynamiskt baserat på data?**  
+Ja, du kan programmatiskt bestämma och ställa in utskriftsområdet med hjälp av datadriven logik.
+
+**Hur hanterar jag flera kalkylblad med olika utskriftsinställningar?**  
+Du kan loopa igenom varje kalkylblad i din arbetsbok och tillämpa specifika utskriftsinställningar efter behov.
+
+**Vad händer om mitt utskrivna dokument inte ser rätt ut?**  
+Kontrollera dina utskriftsinställningar, såsom sidstorlek, orientering och marginaler, för att säkerställa att de matchar dina förväntningar.
+
+**Är Aspose.Cells lämpligt för storskalig Excel-bearbetning?**  
+Absolut! Den är utformad för att hantera stora datamängder effektivt.

@@ -122,16 +122,22 @@ Här är några verkliga scenarier där den här funktionen är ovärderlig:
 Vid det här laget borde du ha en god förståelse för hur man anpassar Excel-formler med hjälp av `GlobalizationSettings` i Aspose.Cells för Java. Den här funktionen förbättrar programvarans anpassningsförmåga över olika regioner genom att tillåta formelnamn att matcha lokala språk. För att utforska Aspose.Cells funktioner ytterligare, överväg att dyka ner i dess omfattande dokumentation och experimentera med mer avancerade funktioner.
 **Nästa steg**Försök att integrera den här lösningen i dina befintliga projekt eller utveckla en liten applikation som använder lokaliserade formler för bättre användarengagemang.
 ## FAQ-sektion
-1. **Vad är `GlobalizationSettings` i Aspose.Cells?**
-   - Det möjliggör anpassning av funktionsnamn baserat på lokaliseringskrav, vilket förbättrar programvarans anpassningsförmåga mellan regioner.
-2. **Hur konfigurerar jag Aspose.Cells med Maven?**
-   - Lägg till beroendet `<artifactId>aspose-cells</artifactId>` till din `pom.xml` filen under beroenden.
-3. **Kan jag använda Aspose.Cells gratis?**
-   - Ja, du kan ladda ner en gratis testversion från Asposes webbplats och få en tillfällig licens för utvärderingsändamål.
-4. **Vilka är några prestandatips när du använder Aspose.Cells?**
-   - Optimera laddningstider för arbetsböcker, hantera minne effektivt med bästa praxis i Java och cachelagra formelresultat för att förbättra prestandan.
-5. **Hur hjälper anpassning av formler i verkliga tillämpningar?**
-   - Det säkerställer att programvaran är användarvänlig på olika språk genom att anpassa funktionsnamn till lokala språk, vilket förbättrar användbarhet och förståelse.
+
+**Vad är `GlobalizationSettings` i Aspose.Cells?**  
+Det möjliggör anpassning av funktionsnamn baserat på lokaliseringskrav, vilket förbättrar programvarans anpassningsförmåga mellan regioner.
+
+**Hur konfigurerar jag Aspose.Cells med Maven?**  
+Lägg till beroendet `<artifactId>aspose-cells</artifactId>` till din `pom.xml` filen under beroenden.
+
+**Kan jag använda Aspose.Cells gratis?**  
+Ja, du kan ladda ner en gratis testversion från Asposes webbplats och få en tillfällig licens för utvärderingsändamål.
+
+**Vilka är några prestandatips när du använder Aspose.Cells?**  
+Optimera laddningstider för arbetsböcker, hantera minne effektivt med bästa praxis i Java och cachelagra formelresultat för att förbättra prestandan.
+
+**Hur hjälper anpassning av formler i verkliga tillämpningar?**  
+Det säkerställer att programvaran är användarvänlig på olika språk genom att anpassa funktionsnamn till lokala språk, vilket förbättrar användbarhet och förståelse.
+
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/cells/java/)
 - [Ladda ner Aspose.Cells för Java](https://releases.aspose.com/cells/java/)

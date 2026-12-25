@@ -127,16 +127,21 @@ Dans ce tutoriel, vous avez appris à gérer des répertoires et à créer, mani
 **Prochaines étapes**: Expérimentez des fonctionnalités supplémentaires telles que la création de graphiques ou de tableaux croisés dynamiques pour améliorer encore vos solutions d'automatisation Excel.
 
 ## Section FAQ
-1. **Comment gérer de grands ensembles de données avec Aspose.Cells ?**
-   - Utilisez des API de streaming et optimisez l'utilisation de la mémoire en chargeant les données par blocs lorsque cela est possible.
-2. **Puis-je personnaliser considérablement la mise en forme des cellules ?**
-   - Oui, Aspose.Cells propose une suite complète d'options de style pour personnaliser vos feuilles Excel.
-3. **Est-il nécessaire d'avoir Microsoft Office installé pour Aspose.Cells ?**
-   - Non, Aspose.Cells est indépendant et ne nécessite pas l'installation de Microsoft Office sur la machine.
-4. **Comment puis-je apporter mon feedback ou signaler des bugs ?**
-   - Visitez le [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9) pour toute demande d'assistance et de fonctionnalités.
-5. **Quels sont les pièges courants lors de l’enregistrement de fichiers Excel ?**
-   - Assurez-vous que les chemins d'accès aux fichiers sont valides et gérez les exceptions liées à l'espace disque ou aux autorisations pendant l'opération de sauvegarde.
+
+**Comment gérer de grands ensembles de données avec Aspose.Cells ?**  
+Utilisez des API de streaming et optimisez l'utilisation de la mémoire en chargeant les données par blocs lorsque cela est possible.
+
+**Puis-je personnaliser considérablement la mise en forme des cellules ?**  
+Oui, Aspose.Cells propose une suite complète d'options de style pour personnaliser vos feuilles Excel.
+
+**Est-il nécessaire d'avoir Microsoft Office installé pour Aspose.Cells ?**  
+Non, Aspose.Cells est indépendant et ne nécessite pas l'installation de Microsoft Office sur la machine.
+
+**Comment puis-je apporter mon feedback ou signaler des bugs ?**  
+Visitez le [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9) pour toute demande d'assistance et de fonctionnalités.
+
+**Quels sont les pièges courants lors de l’enregistrement de fichiers Excel ?**  
+Assurez-vous que les chemins d'accès aux fichiers sont valides et gérez les exceptions liées à l'espace disque ou aux autorisations pendant l'opération de sauvegarde.
 
 ## Ressources
 - **Documentation**: [Documentation Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

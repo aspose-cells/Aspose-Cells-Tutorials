@@ -151,20 +151,20 @@ Zu den nächsten Schritten gehören das Experimentieren mit verschiedenen Kopf-/
 
 ## FAQ-Bereich
 
-1. **Kann ich diese Methode in allen Versionen von .NET verwenden?**
-   - Ja, aber stellen Sie die Kompatibilität mit Ihrer Version von Aspose.Cells sicher.
-   
-2. **Welche Größenbeschränkungen gelten für Bilder?**
-   - Es gibt keine strengen Beschränkungen, aber größere Bilder können die Leistung beeinträchtigen.
+**Kann ich diese Methode in allen Versionen von .NET verwenden?**  
+Ja, aber stellen Sie die Kompatibilität mit Ihrer Version von Aspose.Cells sicher.
 
-3. **Wie füge ich einer Fußzeile anstelle einer Kopfzeile ein Bild hinzu?**
-   - Verwenden `SetFooterPicture` und verwandte Methoden in ähnlicher Weise.
+**Welche Größenbeschränkungen gelten für Bilder?**  
+Es gibt keine strengen Beschränkungen, aber größere Bilder können die Leistung beeinträchtigen.
 
-4. **Ist es möglich, diesen Vorgang für mehrere Blätter zu automatisieren?**
-   - Ja, durchlaufen Sie die Arbeitsblattsammlung der Arbeitsmappe.
+**Wie füge ich einer Fußzeile anstelle einer Kopfzeile ein Bild hinzu?**  
+Verwenden `SetFooterPicture` und verwandte Methoden in ähnlicher Weise.
 
-5. **Was ist, wenn mein Bild nicht richtig angezeigt wird?**
-   - Überprüfen Sie den Pfad noch einmal und stellen Sie sicher, dass Ihr Byte-Array nicht leer oder beschädigt ist.
+**Ist es möglich, diesen Vorgang für mehrere Blätter zu automatisieren?**  
+Ja, durchlaufen Sie die Arbeitsblattsammlung der Arbeitsmappe.
+
+**Was ist, wenn mein Bild nicht richtig angezeigt wird?**  
+Überprüfen Sie den Pfad noch einmal und stellen Sie sicher, dass Ihr Byte-Array nicht leer oder beschädigt ist.
 
 ## Ressourcen
 

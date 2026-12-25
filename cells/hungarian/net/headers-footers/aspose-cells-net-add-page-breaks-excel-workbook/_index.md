@@ -153,16 +153,22 @@ Most már elsajátítottad az oldaltörések hozzáadását az Excel-munkafüzet
 Fedezze fel a lehetőségeket az Aspose.Cells által kínált egyéb funkciókkal kísérletezve, például diagramkezeléssel vagy összetett képletek kiszámításával.
 **Cselekvésre ösztönzés**Próbáld meg megvalósítani ezeket a megoldásokat a projektjeidben, hogy lásd, milyen változást hozhatnak!
 ## GYIK szekció
-1. **Mi az Aspose.Cells .NET-hez?**
-   - Egy nagy teljesítményű függvénytár, amely átfogó Excel-fájlkezelési lehetőségeket biztosít a .NET-alkalmazásokon belül.
-2. **Hogyan szerezhetek licencet az Aspose.Cells-hez?**
-   - Szerezzen be egy ingyenes próbaverziót vagy vásároljon licencet az erőforrások részben található linkeken keresztül.
-3. **Használhatom az Aspose.Cells-t a .NET különböző verzióival?**
-   - Igen, támogatja mind a .NET Framework, mind a .NET Core alkalmazásokat.
-4. **Milyen gyakori problémák merülhetnek fel oldaltörések hozzáadásakor?**
-   - A kimeneti könyvtárban a helytelen cellahivatkozások vagy a jogosultságok hiánya hibákat okozhat.
-5. **Hogyan optimalizálhatom a teljesítményt az Aspose.Cells használatával?**
-   - Használjon memóriakezelési gyakorlatokat, minimalizálja a fájlméretet csak a szükséges adatok mentésével, és ahol lehetséges, tömeges műveleteket használjon.
+
+**Mi az Aspose.Cells .NET-hez?**  
+Egy nagy teljesítményű függvénytár, amely átfogó Excel-fájlkezelési lehetőségeket biztosít a .NET-alkalmazásokon belül.
+
+**Hogyan szerezhetek licencet az Aspose.Cells-hez?**  
+Szerezzen be egy ingyenes próbaverziót vagy vásároljon licencet az erőforrások részben található linkeken keresztül.
+
+**Használhatom az Aspose.Cells-t a .NET különböző verzióival?**  
+Igen, támogatja mind a .NET Framework, mind a .NET Core alkalmazásokat.
+
+**Milyen gyakori problémák merülhetnek fel oldaltörések hozzáadásakor?**  
+A kimeneti könyvtárban a helytelen cellahivatkozások vagy a jogosultságok hiánya hibákat okozhat.
+
+**Hogyan optimalizálhatom a teljesítményt az Aspose.Cells használatával?**  
+Használjon memóriakezelési gyakorlatokat, minimalizálja a fájlméretet csak a szükséges adatok mentésével, és ahol lehetséges, tömeges műveleteket használjon.
+
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/net/)
 - [Aspose.Cells letöltése .NET-hez](https://releases.aspose.com/cells/net/)

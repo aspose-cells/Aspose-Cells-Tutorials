@@ -149,20 +149,20 @@ En este tutorial, aprendió a detectar formas SmartArt en archivos de Excel con 
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo manejo múltiples formas en una hoja de cálculo?**
-   - Iterar sobre la colección de formas usando `ws.getShapes().toArray()` para procesar cada uno individualmente.
+**¿Cómo manejo múltiples formas en una hoja de cálculo?**  
+Iterar sobre la colección de formas usando `ws.getShapes().toArray()` para procesar cada uno individualmente.
 
-2. **¿Puedo detectar otros tipos de formas también?**
-   - Sí, Aspose.Cells proporciona métodos como `isChart()`, `isTextBox()`etc., para detectar varios tipos de formas.
+**¿Puedo detectar otros tipos de formas también?**  
+Sí, Aspose.Cells proporciona métodos como `isChart()`, `isTextBox()`etc., para detectar varios tipos de formas.
 
-3. **¿Qué pasa si mi archivo de Excel no contiene ninguna forma SmartArt?**
-   - El método devolverá falso, lo que indica que no hay ningún SmartArt presente en la colección de formas inspeccionada.
+**¿Qué pasa si mi archivo de Excel no contiene ninguna forma SmartArt?**  
+El método devolverá falso, lo que indica que no hay ningún SmartArt presente en la colección de formas inspeccionada.
 
-4. **¿Cómo puedo integrar Aspose.Cells con otras aplicaciones Java?**
-   - Utilice la API integral de Aspose para gestionar operaciones de Excel dentro de su aplicación sin problemas.
+**¿Cómo puedo integrar Aspose.Cells con otras aplicaciones Java?**  
+Utilice la API integral de Aspose para gestionar operaciones de Excel dentro de su aplicación sin problemas.
 
-5. **¿Existe un límite en el tamaño de los archivos de Excel que puedo procesar?**
-   - Si bien no existe un límite explícito en el tamaño de archivo, el procesamiento de archivos grandes puede requerir estrategias de administración de memoria adicionales.
+**¿Existe un límite en el tamaño de los archivos de Excel que puedo procesar?**  
+Si bien no existe un límite explícito en el tamaño de archivo, el procesamiento de archivos grandes puede requerir estrategias de administración de memoria adicionales.
 
 ## Recursos
 

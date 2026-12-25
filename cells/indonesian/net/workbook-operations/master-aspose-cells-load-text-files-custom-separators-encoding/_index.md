@@ -146,16 +146,21 @@ A forrás- és kimeneti könyvtárak hatékony konfigurálása egyszerűsítheti
 Az Aspose.Cells for .NET programban az egyéni elválasztók és kódolások használatával jelentősen javíthatja adatfeldolgozási képességeit. Fedezze fel a lehetőségeket ezeknek a technikáknak a nagyobb munkafolyamatokba való integrálásával, vagy más Aspose könyvtárakkal való kombinálásával az átfogó fájlkezelési megoldások érdekében. Készen áll arra, hogy egy lépéssel tovább lépjen? Merüljön el az alábbi forrásainkban!
 
 ## GYIK szekció
-1. **Hogyan kezelhetek különböző elválasztókat ugyanabban az adathalmazban?**
-   - Használjon dinamikus elemzési logikát a megfelelő elválasztó észleléséhez és alkalmazásához, szükség szerint.
-2. **Mi van, ha a szövegfájljaim nincsenek megfelelően kódolva?**
-   - Ellenőrizd a fájl eredeti kódolását, és győződj meg róla, hogy megfelel a megadottnak. `Encoding` paraméter.
-3. **Az Aspose.Cells hatékonyan tudja kezelni a nagyon nagy CSV fájlokat?**
-   - Igen, megfelelő memóriakezeléssel és streamelési lehetőségekkel hatékonyan feldolgozhatók kiterjedt adathalmazok.
-4. **Van mód a könyvtár elérési útjának konfigurációjának automatizálására kötegelt feldolgozáshoz?**
-   - Konfigurációs fájlok vagy környezeti változók segítségével egyszerűsítheti az elérési utak beállítását több fájlművelethez.
-5. **Milyen rendszerkövetelmények szükségesek az Aspose.Cells használatához Linuxon?**
-   - Győződjön meg arról, hogy a .NET Core telepítve van, és kompatibilis a disztribúciós verzióval.
+
+**Hogyan kezelhetek különböző elválasztókat ugyanabban az adathalmazban?**  
+Használjon dinamikus elemzési logikát a megfelelő elválasztó észleléséhez és alkalmazásához, szükség szerint.
+
+**Mi van, ha a szövegfájljaim nincsenek megfelelően kódolva?**  
+Ellenőrizd a fájl eredeti kódolását, és győződj meg róla, hogy megfelel a megadottnak. `Encoding` paraméter.
+
+**Az Aspose.Cells hatékonyan tudja kezelni a nagyon nagy CSV fájlokat?**  
+Igen, megfelelő memóriakezeléssel és streamelési lehetőségekkel hatékonyan feldolgozhatók kiterjedt adathalmazok.
+
+**Van mód a könyvtár elérési útjának konfigurációjának automatizálására kötegelt feldolgozáshoz?**  
+Konfigurációs fájlok vagy környezeti változók segítségével egyszerűsítheti az elérési utak beállítását több fájlművelethez.
+
+**Milyen rendszerkövetelmények szükségesek az Aspose.Cells használatához Linuxon?**  
+Győződjön meg arról, hogy a .NET Core telepítve van, és kompatibilis a disztribúciós verzióval.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

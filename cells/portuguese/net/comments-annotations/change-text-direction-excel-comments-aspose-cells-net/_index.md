@@ -142,16 +142,20 @@ Pronto para aprimorar suas habilidades de personalização do Excel? Experimente
 
 ## Seção de perguntas frequentes
 
-1. **Qual é o principal caso de uso para alterar a direção do texto nos comentários?**
-   - Ideal para documentos multilíngues e suporte a idiomas RTL.
-2. **Posso alterar o alinhamento do texto sem alterar a direção do texto?**
-   - Sim, os alinhamentos verticais e horizontais podem ser configurados de forma independente.
-3. **O Aspose.Cells é gratuito?**
-   - Uma versão de teste está disponível; os recursos completos exigem a compra de uma licença ou um pedido de licença temporária.
-4. **O que devo fazer se minhas alterações não forem salvas corretamente?**
-   - Verifique as permissões de gravação no diretório onde você está salvando o arquivo.
-5. **Como posso integrar o Aspose.Cells com outros sistemas de forma eficaz?**
-   - Aproveite sua API para se conectar perfeitamente com bancos de dados, ferramentas de CRM ou plataformas de relatórios.
+**Qual é o principal caso de uso para alterar a direção do texto nos comentários?**  
+Ideal para documentos multilíngues e suporte a idiomas RTL.
+
+**Posso alterar o alinhamento do texto sem alterar a direção do texto?**  
+Sim, os alinhamentos verticais e horizontais podem ser configurados de forma independente.
+
+**O Aspose.Cells é gratuito?**  
+Uma versão de teste está disponível; os recursos completos exigem a compra de uma licença ou um pedido de licença temporária.
+
+**O que devo fazer se minhas alterações não forem salvas corretamente?**  
+Verifique as permissões de gravação no diretório onde você está salvando o arquivo.
+
+**Como posso integrar o Aspose.Cells com outros sistemas de forma eficaz?**  
+Aproveite sua API para se conectar perfeitamente com bancos de dados, ferramentas de CRM ou plataformas de relatórios.
 
 ## Recursos
 

@@ -100,16 +100,22 @@ Teraz wiesz, jak ładować, konfigurować i zapisywać skoroszyty programu Excel
 **Następne kroki:**
 Poznaj inne funkcje pakietu Aspose.Cells, takie jak manipulacja danymi i zaawansowane formatowanie w celu zwiększenia funkcjonalności.
 ## Sekcja FAQ
-1. **Jak obsługiwać duże pliki za pomocą Aspose.Cells?**
-   - Korzystaj z interfejsów API przesyłania strumieniowego i optymalizuj wykorzystanie pamięci, szybko zwalniając zasoby.
-2. **Czy mogę używać Aspose.Cells bez licencji w środowisku produkcyjnym?**
-   - Do produkcji wymagana jest licencja komercyjna; zacznij od wersji próbnej, aby poznać możliwości oprogramowania.
-3. **Jak radzić sobie z różnymi ogranicznikami pliku CSV?**
-   - Konfiguruj `TxtSaveOptions` stosując metody takie jak `setSeparator(';')`.
-4. **Co zrobić, jeśli mój skoroszyt zawiera formuły?**
-   - Aspose.Cells obliczy i wyeksportuje wyniki formuły podczas zapisywania ich w formatach tekstowych.
-5. **Czy mogę dostosować formatowanie komórek podczas konwersji?**
-   - Tak, zapoznaj się z dodatkowymi opcjami w Aspose.Cells dotyczącymi stylizacji i prezentacji danych.
+
+**Jak obsługiwać duże pliki za pomocą Aspose.Cells?**  
+Korzystaj z interfejsów API przesyłania strumieniowego i optymalizuj wykorzystanie pamięci, szybko zwalniając zasoby.
+
+**Czy mogę używać Aspose.Cells bez licencji w środowisku produkcyjnym?**  
+Do produkcji wymagana jest licencja komercyjna; zacznij od wersji próbnej, aby poznać możliwości oprogramowania.
+
+**Jak radzić sobie z różnymi ogranicznikami pliku CSV?**  
+Konfiguruj `TxtSaveOptions` stosując metody takie jak `setSeparator(';')`.
+
+**Co zrobić, jeśli mój skoroszyt zawiera formuły?**  
+Aspose.Cells obliczy i wyeksportuje wyniki formuły podczas zapisywania ich w formatach tekstowych.
+
+**Czy mogę dostosować formatowanie komórek podczas konwersji?**  
+Tak, zapoznaj się z dodatkowymi opcjami w Aspose.Cells dotyczącymi stylizacji i prezentacji danych.
+
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/java/)
 - [Pobierz Aspose.Cells](https://releases.aspose.com/cells/java/)

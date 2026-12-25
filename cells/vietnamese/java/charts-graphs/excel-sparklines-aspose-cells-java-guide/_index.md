@@ -139,16 +139,21 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách khai thác s�
 **Các bước tiếp theo**:Thử nghiệm với nhiều cấu hình khác nhau, khám phá thêm các tính năng của Aspose.Cells và cân nhắc tích hợp giải pháp này vào quy trình làm việc lớn hơn.
 
 ## Phần Câu hỏi thường gặp
-1. **Sparkline trong Excel là gì?**
-   - Biểu đồ tia là biểu đồ nhỏ trong một ô, hiển thị xu hướng dữ liệu chỉ trong nháy mắt.
-2. **Tôi có thể sử dụng Aspose.Cells cho Java mà không cần giấy phép không?**
-   - Có, nhưng có giới hạn. Bản dùng thử miễn phí hoặc giấy phép tạm thời cung cấp đầy đủ chức năng tạm thời.
-3. **Làm thế nào để cập nhật phạm vi biểu đồ tia lửa trong một bảng tính hiện có?**
-   - Truy cập vào `SparklineGroup` và sửa đổi phạm vi dữ liệu bằng các phương pháp như `add`.
-4. **Một số vấn đề thường gặp khi bắt đầu sử dụng Aspose.Cells cho Java là gì?**
-   - Đảm bảo tất cả các phụ thuộc được thiết lập đúng và đường dẫn đến tệp là chính xác.
-5. **Tôi có thể tìm thêm tài nguyên về Aspose.Cells cho Java ở đâu?**
-   - Ghé thăm [tài liệu chính thức](https://reference.aspose.com/cells/java/) và kiểm tra diễn đàn cộng đồng để được hỗ trợ.
+
+**Sparkline trong Excel là gì?**  
+Biểu đồ tia là biểu đồ nhỏ trong một ô, hiển thị xu hướng dữ liệu chỉ trong nháy mắt.
+
+**Tôi có thể sử dụng Aspose.Cells cho Java mà không cần giấy phép không?**  
+Có, nhưng có giới hạn. Bản dùng thử miễn phí hoặc giấy phép tạm thời cung cấp đầy đủ chức năng tạm thời.
+
+**Làm thế nào để cập nhật phạm vi biểu đồ tia lửa trong một bảng tính hiện có?**  
+Truy cập vào `SparklineGroup` và sửa đổi phạm vi dữ liệu bằng các phương pháp như `add`.
+
+**Một số vấn đề thường gặp khi bắt đầu sử dụng Aspose.Cells cho Java là gì?**  
+Đảm bảo tất cả các phụ thuộc được thiết lập đúng và đường dẫn đến tệp là chính xác.
+
+**Tôi có thể tìm thêm tài nguyên về Aspose.Cells cho Java ở đâu?**  
+Ghé thăm [tài liệu chính thức](https://reference.aspose.com/cells/java/) và kiểm tra diễn đàn cộng đồng để được hỗ trợ.
 
 ## Tài nguyên
 - Tài liệu: [Tài liệu Aspose.Cells cho Java](https://reference.aspose.com/cells/java/)

@@ -141,16 +141,21 @@ Console.WriteLine("Worksheet page count: " + preview2.EvaluatedPageCount);
 準備好更進一步了嗎？今天就嘗試在您的專案中實施這些解決方案吧！
 
 ## 常見問題部分
-1. **什麼是 Aspose.Cells for .NET？**
-   - 一個綜合庫，允許開發人員在 .NET 應用程式中以程式設計方式管理 Excel 檔案。
-2. **如果我的需求有限，我可以不購買而直接使用 Aspose.Cells 嗎？**
-   - 是的，您可以先使用免費試用版並評估其功能，然後再購買完整許可證。
-3. **是否可以在 Aspose.Cells 中自訂列印選項？**
-   - 絕對地！您可以使用 `ImageOrPrintOptions` 以滿足您的特定要求。
-4. **如何使用 Aspose.Cells 處理大型 Excel 檔案？**
-   - 利用高效的記憶體管理實踐，並考慮在必要時將大檔案分解為較小的段。
-5. **生成列印預覽時有限制嗎？**
-   - 雖然 Aspose.Cells 功能強大，但請確保您遵守商業用途的授權條款以解鎖全部功能。
+
+**什麼是 Aspose.Cells for .NET？**  
+一個綜合庫，允許開發人員在 .NET 應用程式中以程式設計方式管理 Excel 檔案。
+
+**如果我的需求有限，我可以不購買而直接使用 Aspose.Cells 嗎？**  
+是的，您可以先使用免費試用版並評估其功能，然後再購買完整許可證。
+
+**是否可以在 Aspose.Cells 中自訂列印選項？**  
+絕對地！您可以使用 `ImageOrPrintOptions` 以滿足您的特定要求。
+
+**如何使用 Aspose.Cells 處理大型 Excel 檔案？**  
+利用高效的記憶體管理實踐，並考慮在必要時將大檔案分解為較小的段。
+
+**生成列印預覽時有限制嗎？**  
+雖然 Aspose.Cells 功能強大，但請確保您遵守商業用途的授權條款以解鎖全部功能。
 
 ## 資源
 - [文件](https://reference.aspose.com/cells/net/)

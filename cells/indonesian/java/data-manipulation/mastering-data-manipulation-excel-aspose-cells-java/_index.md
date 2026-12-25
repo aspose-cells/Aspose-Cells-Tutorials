@@ -182,20 +182,20 @@ Untuk memperdalam pengetahuan Anda, pertimbangkan untuk menjelajahi fitur yang l
 
 ## GYIK szekció
 
-1. **Bagaimana cara menangani kesalahan saat menyimpan berkas Excel?**
-   - Pastikan Anda memiliki izin menulis ke direktori target dan file tersebut tidak dibuka di aplikasi lain.
+**Bagaimana cara menangani kesalahan saat menyimpan berkas Excel?**  
+Pastikan Anda memiliki izin menulis ke direktori target dan file tersebut tidak dibuka di aplikasi lain.
 
-2. **Bisakah Aspose.Cells bekerja dengan versi file Excel yang lebih lama (.xls)?**
-   - Ya, ini mendukung berbagai format termasuk .xls, tetapi pertimbangkan untuk menggunakan .xlsx untuk fitur yang lebih baik.
+**Bisakah Aspose.Cells bekerja dengan versi file Excel yang lebih lama (.xls)?**  
+Ya, ini mendukung berbagai format termasuk .xls, tetapi pertimbangkan untuk menggunakan .xlsx untuk fitur yang lebih baik.
 
-3. **Apakah ada batasan berapa banyak lembar kerja yang dapat saya tambahkan?**
-   - Batasan praktis ditentukan oleh memori sistem Anda dan kemampuan penanganan Aspose.Cells.
+**Apakah ada batasan berapa banyak lembar kerja yang dapat saya tambahkan?**  
+Batasan praktis ditentukan oleh memori sistem Anda dan kemampuan penanganan Aspose.Cells.
 
-4. **Bagaimana jika format tanggal saya tidak ditampilkan dengan benar?**
-   - Periksa kembali pengaturan gaya; kode format yang salah dapat menyebabkan hasil yang tidak diharapkan.
+**Bagaimana jika format tanggal saya tidak ditampilkan dengan benar?**  
+Periksa kembali pengaturan gaya; kode format yang salah dapat menyebabkan hasil yang tidak diharapkan.
 
-5. **Di mana saya dapat menemukan lebih banyak contoh penggunaan Aspose.Cells untuk Java?**
-   - A [Repositori GitHub Aspose.Cells](https://github.com/aspose-cells) merupakan sumber yang bagus untuk contoh kode dan ide proyek.
+**Di mana saya dapat menemukan lebih banyak contoh penggunaan Aspose.Cells untuk Java?**  
+A [Repositori GitHub Aspose.Cells](https://github.com/aspose-cells) merupakan sumber yang bagus untuk contoh kode dan ide proyek.
 
 ## Erőforrás
 

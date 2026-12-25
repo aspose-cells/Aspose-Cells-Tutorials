@@ -171,20 +171,21 @@ Artık Aspose.Cells for .NET kullanarak Excel çalışma kitapları içinde ve a
 Projelerinizde Aspose.Cells'in veri işleme ve biçimlendirme yetenekleri gibi diğer özelliklerini keşfederek potansiyelinden tam olarak yararlanın.
 
 ## SSS Bölümü (H2)
-1. **Birden fazla sayfayı aynı anda kopyalayabilir miyim?**
-   - Evet, bir çalışma sayfası koleksiyonunda yineleme yapın ve `Copy` Her biri için bir yöntem.
-   
-2. **Çalışma kitapları arasında kopyalama yaparken hedef sayfa zaten mevcutsa ne olur?**
-   - The `Add()` yöntem mevcut adlara bakılmaksızın yeni bir çalışma sayfası oluşturacaktır; üzerine yazmayı önlemek için benzersiz adlandırma kullandığınızdan emin olun.
-   
-3. **Büyük dosyaları nasıl verimli bir şekilde yönetebilirim?**
-   - Görevleri daha küçük parçalara bölmeyi ve mümkün olduğunda asenkron işlemlerden yararlanmayı düşünün.
 
-4. **Bir sayfadaki sadece seçili verileri kopyalamak mümkün müdür?**
-   - Aspose.Cells, hücre aralığı kopyalamasına izin vererek hangi verileri kopyalayacağınız konusunda esneklik sağlar.
+**Birden fazla sayfayı aynı anda kopyalayabilir miyim?**  
+Evet, bir çalışma sayfası koleksiyonunda yineleme yapın ve `Copy` Her biri için bir yöntem.
 
-5. **Ticari kullanım için hangi lisanslama seçenekleri mevcuttur?**
-   - Aspose çeşitli fiyatlandırma modelleri sunuyor; ihtiyaçlarınıza göre uyarlanmış detaylı bilgi için satış ekibiyle iletişime geçin.
+**Çalışma kitapları arasında kopyalama yaparken hedef sayfa zaten mevcutsa ne olur?**  
+The `Add()` yöntem mevcut adlara bakılmaksızın yeni bir çalışma sayfası oluşturacaktır; üzerine yazmayı önlemek için benzersiz adlandırma kullandığınızdan emin olun.
+
+**Büyük dosyaları nasıl verimli bir şekilde yönetebilirim?**  
+Görevleri daha küçük parçalara bölmeyi ve mümkün olduğunda asenkron işlemlerden yararlanmayı düşünün.
+
+**Bir sayfadaki sadece seçili verileri kopyalamak mümkün müdür?**  
+Aspose.Cells, hücre aralığı kopyalamasına izin vererek hangi verileri kopyalayacağınız konusunda esneklik sağlar.
+
+**Ticari kullanım için hangi lisanslama seçenekleri mevcuttur?**  
+Aspose çeşitli fiyatlandırma modelleri sunuyor; ihtiyaçlarınıza göre uyarlanmış detaylı bilgi için satış ekibiyle iletişime geçin.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/cells/net/)

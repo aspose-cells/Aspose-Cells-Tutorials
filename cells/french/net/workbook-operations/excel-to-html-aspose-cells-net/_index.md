@@ -106,16 +106,21 @@ Vous maîtrisez désormais la conversion de fichiers Excel en HTML avec Aspose.C
 Prêt à mettre en œuvre ces techniques dans vos projets ? Essayez-les et découvrez comment Aspose.Cells peut transformer vos capacités de traitement de données !
 
 ## Section FAQ
-1. **Comment gérer des fichiers Excel volumineux avec Aspose.Cells ?**
-   - Utilisez les méthodes de streaming fournies par Aspose.Cells pour gérer efficacement la mémoire.
-2. **Puis-je personnaliser le format de sortie HTML ?**
-   - Oui, Aspose.Cells propose divers paramètres pour modifier l'apparence et la structure de votre sortie HTML.
-3. **Aspose.Cells est-il compatible avec toutes les versions de .NET ?**
-   - Il prend en charge une large gamme de frameworks .NET, garantissant la compatibilité entre différents environnements.
-4. **Que se passe-t-il si mon fichier Excel contient des macros ?**
-   - Aspose.Cells conservera dans une certaine mesure la fonctionnalité macro dans le HTML, mais l'interactivité complète peut ne pas être prise en charge.
-5. **Comment résoudre les erreurs de conversion ?**
-   - Consultez les messages d’erreur et les [Forums d'assistance Aspose](https://forum.aspose.com/c/cells/9) à titre indicatif.
+
+**Comment gérer des fichiers Excel volumineux avec Aspose.Cells ?**  
+Utilisez les méthodes de streaming fournies par Aspose.Cells pour gérer efficacement la mémoire.
+
+**Puis-je personnaliser le format de sortie HTML ?**  
+Oui, Aspose.Cells propose divers paramètres pour modifier l'apparence et la structure de votre sortie HTML.
+
+**Aspose.Cells est-il compatible avec toutes les versions de .NET ?**  
+Il prend en charge une large gamme de frameworks .NET, garantissant la compatibilité entre différents environnements.
+
+**Que se passe-t-il si mon fichier Excel contient des macros ?**  
+Aspose.Cells conservera dans une certaine mesure la fonctionnalité macro dans le HTML, mais l'interactivité complète peut ne pas être prise en charge.
+
+**Comment résoudre les erreurs de conversion ?**  
+Consultez les messages d’erreur et les [Forums d'assistance Aspose](https://forum.aspose.com/c/cells/9) à titre indicatif.
 
 ## Ressources
 - **Documentation**: Explorez des guides détaillés sur [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/)

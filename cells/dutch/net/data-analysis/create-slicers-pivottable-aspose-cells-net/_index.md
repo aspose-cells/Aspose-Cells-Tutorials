@@ -162,20 +162,20 @@ Klaar om te implementeren wat je hebt geleerd? Probeer de meegeleverde code uit 
 
 ## FAQ-sectie
 
-1. **Wat is een slicer in Excel?**
-   - Met een slicer kunt u op een interactieve manier gegevens in draaitabellen filteren, zodat gebruikers datasets snel en visueel kunnen segmenteren.
+**Wat is een slicer in Excel?**  
+Met een slicer kunt u op een interactieve manier gegevens in draaitabellen filteren, zodat gebruikers datasets snel en visueel kunnen segmenteren.
 
-2. **Kan ik Aspose.Cells gebruiken met .NET Core?**
-   - Ja, Aspose.Cells ondersteunt zowel .NET Framework- als .NET Core-omgevingen.
+**Kan ik Aspose.Cells gebruiken met .NET Core?**  
+Ja, Aspose.Cells ondersteunt zowel .NET Framework- als .NET Core-omgevingen.
 
-3. **Hoe kan ik een gratis proeflicentie voor Aspose.Cells verkrijgen?**
-   - Bezoek de [Aspose-website](https://releases.aspose.com/cells/net/) om een proefversie te downloaden of een tijdelijke licentie aan te vragen.
+**Hoe kan ik een gratis proeflicentie voor Aspose.Cells verkrijgen?**  
+Bezoek de [Aspose-website](https://releases.aspose.com/cells/net/) om een proefversie te downloaden of een tijdelijke licentie aan te vragen.
 
-4. **Wat zijn enkele beperkingen bij het gebruik van een gratis proefversie?**
-   - Bij de gratis proefperiode kunnen er beperkingen gelden wat betreft functies en bestandsgrootte. Deze kunt u ontgrendelen met een aangeschafte licentie.
+**Wat zijn enkele beperkingen bij het gebruik van een gratis proefversie?**  
+Bij de gratis proefperiode kunnen er beperkingen gelden wat betreft functies en bestandsgrootte. Deze kunt u ontgrendelen met een aangeschafte licentie.
 
-5. **Kunnen slicers grote datasets efficiënt verwerken in Aspose.Cells?**
-   - Ja, maar de prestaties zijn afhankelijk van de complexiteit van uw dataset. Optimaliseer databereiken voor de beste resultaten.
+**Kunnen slicers grote datasets efficiënt verwerken in Aspose.Cells?**  
+Ja, maar de prestaties zijn afhankelijk van de complexiteit van uw dataset. Optimaliseer databereiken voor de beste resultaten.
 
 ## Bronnen
 

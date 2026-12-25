@@ -134,20 +134,20 @@ workbook.CalculateFormula();
 
 ## 常見問題部分
 
-1. **什麼是 Aspose.Cells for .NET？**
-   - 用於在 .NET 應用程式中管理和操作 Excel 檔案的強大程式庫。
+**什麼是 Aspose.Cells for .NET？**  
+用於在 .NET 應用程式中管理和操作 Excel 檔案的強大程式庫。
 
-2. **如何開始使用 Aspose.Cells？**
-   - 透過 NuGet 套件管理器或 .NET CLI 安裝，如上所示。
+**如何開始使用 Aspose.Cells？**  
+透過 NuGet 套件管理器或 .NET CLI 安裝，如上所示。
 
-3. **不啟用計算鏈可以計算公式嗎？**
-   - 是的，禁用它可以優化特定用例的效能。
+**不啟用計算鏈可以計算公式嗎？**  
+是的，禁用它可以優化特定用例的效能。
 
-4. **使用 Aspose.Cells 的一些最佳做法是什麼？**
-   - 優化公式計算，有效管理記憶體使用。
+**使用 Aspose.Cells 的一些最佳做法是什麼？**  
+優化公式計算，有效管理記憶體使用。
 
-5. **在哪裡可以找到更多有關 Aspose.Cells 的資源？**
-   - 訪問 [Aspose 文檔](https://reference.aspose.com/cells/net/) 以獲得全面的指南和範例。
+**在哪裡可以找到更多有關 Aspose.Cells 的資源？**  
+訪問 [Aspose 文檔](https://reference.aspose.com/cells/net/) 以獲得全面的指南和範例。
 
 ## 資源
 - [文件](https://reference.aspose.com/cells/net/)

@@ -141,20 +141,20 @@ Eliminar una columna de una hoja de cálculo de Excel con Aspose.Cells en C# es 
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo aplico una licencia en Aspose.Cells?**
-   - Obtenga una licencia temporal o completa de [Supongamos](https://purchase.aspose.com/buy) y configúrelo usando el `License` clase antes de crear la `Workbook` objeto.
+**¿Cómo aplico una licencia en Aspose.Cells?**  
+Obtenga una licencia temporal o completa de [Supongamos](https://purchase.aspose.com/buy) y configúrelo usando el `License` clase antes de crear la `Workbook` objeto.
 
-2. **¿Puedo eliminar varias columnas a la vez?**
-   - Sí, utiliza el método sobrecargado `DeleteColumns(startIndex, totalColumns, updateReference)` para eliminar varias columnas contiguas.
+**¿Puedo eliminar varias columnas a la vez?**  
+Sí, utiliza el método sobrecargado `DeleteColumns(startIndex, totalColumns, updateReference)` para eliminar varias columnas contiguas.
 
-3. **¿Qué sucede si el índice de la columna está fuera de rango?**
-   - Aspose.Cells lanzará una excepción; asegúrese de que los índices sean válidos antes de la eliminación.
+**¿Qué sucede si el índice de la columna está fuera de rango?**  
+Aspose.Cells lanzará una excepción; asegúrese de que los índices sean válidos antes de la eliminación.
 
-4. **¿Hay alguna forma de obtener una vista previa de los cambios antes de guardarlos?**
-   - Si bien las vistas previas directas no están disponibles, puedes usar rutas de archivos temporales para guardados intermedios y revisarlos manualmente.
+**¿Hay alguna forma de obtener una vista previa de los cambios antes de guardarlos?**  
+Si bien las vistas previas directas no están disponibles, puedes usar rutas de archivos temporales para guardados intermedios y revisarlos manualmente.
 
-5. **¿Cómo puedo manejar archivos grandes de Excel de manera eficiente?**
-   - Utilice las funciones de optimización de memoria de Aspose y cierre todos los flujos inmediatamente después del procesamiento.
+**¿Cómo puedo manejar archivos grandes de Excel de manera eficiente?**  
+Utilice las funciones de optimización de memoria de Aspose y cierre todos los flujos inmediatamente después del procesamiento.
 
 ## Recursos
 

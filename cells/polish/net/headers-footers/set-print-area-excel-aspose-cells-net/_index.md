@@ -126,16 +126,21 @@ Postępując zgodnie z tym przewodnikiem, nauczyłeś się, jak ustawić konkret
 Gotowy na głębsze zanurzenie? Zastosuj te techniki w swoich projektach i zobacz, jak mogą one przekształcić obsługę plików w programie Excel!
 
 ## Sekcja FAQ
-1. **Jak zainstalować Aspose.Cells w moim projekcie?**
-   - Aby zintegrować Aspose.Cells ze swoim rozwiązaniem, użyj Menedżera pakietów NuGet lub interfejsu wiersza poleceń .NET, jak pokazano powyżej.
-2. **Czy mogę używać Aspose.Cells za darmo?**
-   - Tak, dostępna jest bezpłatna wersja próbna z ograniczoną funkcjonalnością. Rozważ poproszenie o tymczasową licencję na pełny dostęp podczas rozwoju.
-3. **Jakie są najczęstsze problemy przy ustawianiu obszarów wydruku?**
-   - Upewnij się, że indeks arkusza kalkulacyjnego i zakres komórek są określone w `PrintArea` są poprawne, aby uniknąć błędów.
-4. **Jak zarządzać pamięcią za pomocą Aspose.Cells?**
-   - Prawidłowo utylizuj obiekty skoroszytu po użyciu, zwłaszcza w przypadku aplikacji na dużą skalę, aby zapobiec wyciekom pamięci.
-5. **Jakie inne funkcje oferuje Aspose.Cells?**
-   - Oprócz ustawiania obszarów wydruku aplikacja umożliwia importowanie/eksportowanie danych, tworzenie wykresów i obsługę zaawansowanych formuł programu Excel.
+
+**Jak zainstalować Aspose.Cells w moim projekcie?**  
+Aby zintegrować Aspose.Cells ze swoim rozwiązaniem, użyj Menedżera pakietów NuGet lub interfejsu wiersza poleceń .NET, jak pokazano powyżej.
+
+**Czy mogę używać Aspose.Cells za darmo?**  
+Tak, dostępna jest bezpłatna wersja próbna z ograniczoną funkcjonalnością. Rozważ poproszenie o tymczasową licencję na pełny dostęp podczas rozwoju.
+
+**Jakie są najczęstsze problemy przy ustawianiu obszarów wydruku?**  
+Upewnij się, że indeks arkusza kalkulacyjnego i zakres komórek są określone w `PrintArea` są poprawne, aby uniknąć błędów.
+
+**Jak zarządzać pamięcią za pomocą Aspose.Cells?**  
+Prawidłowo utylizuj obiekty skoroszytu po użyciu, zwłaszcza w przypadku aplikacji na dużą skalę, aby zapobiec wyciekom pamięci.
+
+**Jakie inne funkcje oferuje Aspose.Cells?**  
+Oprócz ustawiania obszarów wydruku aplikacja umożliwia importowanie/eksportowanie danych, tworzenie wykresów i obsługę zaawansowanych formuł programu Excel.
 
 ## Zasoby
 - **Dokumentacja:** [Aspose.Cells .NET Dokumentacja](https://reference.aspose.com/cells/net/)

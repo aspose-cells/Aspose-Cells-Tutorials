@@ -131,16 +131,21 @@ En suivant ce tutoriel, vous avez appris à personnaliser les thèmes Excel avec
 
 ## Section FAQ
 ### Questions courantes
-1. **Quel est le nombre maximum de couleurs que je peux utiliser dans un thème personnalisé ?**
-   - Un thème peut utiliser jusqu'à 12 couleurs spécifiques, telles que définies par la structure de thème d'Excel.
-2. **Puis-je appliquer des thèmes à plusieurs feuilles de calcul dans un fichier Excel ?**
-   - Oui, vous pouvez définir et appliquer des thèmes sur toutes les feuilles du classeur.
-3. **Comment mettre à jour un thème existant avec de nouvelles couleurs ?**
-   - Redéfinissez votre gamme de couleurs et appelez `CustomTheme` à nouveau sur votre classeur.
-4. **Existe-t-il des limitations lors de l’utilisation d’Aspose.Cells pour .NET ?**
-   - Bien que puissants, les performances peuvent varier en fonction des ressources système et de la complexité des fichiers.
-5. **Où puis-je obtenir de l’aide si je rencontre des problèmes ?**
-   - Visitez le [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9) pour obtenir de l'aide.
+
+**Quel est le nombre maximum de couleurs que je peux utiliser dans un thème personnalisé ?**  
+Un thème peut utiliser jusqu'à 12 couleurs spécifiques, telles que définies par la structure de thème d'Excel.
+
+**Puis-je appliquer des thèmes à plusieurs feuilles de calcul dans un fichier Excel ?**  
+Oui, vous pouvez définir et appliquer des thèmes sur toutes les feuilles du classeur.
+
+**Comment mettre à jour un thème existant avec de nouvelles couleurs ?**  
+Redéfinissez votre gamme de couleurs et appelez `CustomTheme` à nouveau sur votre classeur.
+
+**Existe-t-il des limitations lors de l’utilisation d’Aspose.Cells pour .NET ?**  
+Bien que puissants, les performances peuvent varier en fonction des ressources système et de la complexité des fichiers.
+
+**Où puis-je obtenir de l’aide si je rencontre des problèmes ?**  
+Visitez le [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9) pour obtenir de l'aide.
 
 ## Ressources
 - **Documentation:** Explorez des guides détaillés sur [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/)

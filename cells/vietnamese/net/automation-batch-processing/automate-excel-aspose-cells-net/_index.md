@@ -129,16 +129,20 @@ Bạn đã học cách thao tác các tệp Excel và sử dụng các nguồn d
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Cells là gì?**
-   - Một thư viện mạnh mẽ để làm việc với các tệp Excel trong các ứng dụng .NET.
-2. **Tôi có thể sử dụng mà không cần mua giấy phép không?**
-   - Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí rồi sau đó mua giấy phép tạm thời hoặc giấy phép đầy đủ.
-3. **Làm thế nào để xử lý các tập dữ liệu lớn một cách hiệu quả?**
-   - Sử dụng khả năng phát trực tuyến của Aspose.Cells để quản lý bộ nhớ tốt hơn.
-4. **Một số vấn đề thường gặp khi làm việc với Aspose.Cells là gì?**
-   - Đảm bảo xử lý đúng cách các vật dụng và xử lý các trường hợp ngoại lệ để hoạt động diễn ra suôn sẻ.
-5. **Tôi có thể tích hợp Aspose.Cells với các hệ thống khác không?**
-   - Hoàn toàn có thể, nó hỗ trợ nhiều định dạng nhập/xuất dữ liệu như CSV, JSON, v.v.
+**Aspose.Cells là gì?**  
+Một thư viện mạnh mẽ để làm việc với các tệp Excel trong các ứng dụng .NET.
+
+**Tôi có thể sử dụng mà không cần mua giấy phép không?**  
+Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí rồi sau đó mua giấy phép tạm thời hoặc giấy phép đầy đủ.
+
+**Làm thế nào để xử lý các tập dữ liệu lớn một cách hiệu quả?**  
+Sử dụng khả năng phát trực tuyến của Aspose.Cells để quản lý bộ nhớ tốt hơn.
+
+**Một số vấn đề thường gặp khi làm việc với Aspose.Cells là gì?**  
+Đảm bảo xử lý đúng cách các vật dụng và xử lý các trường hợp ngoại lệ để hoạt động diễn ra suôn sẻ.
+
+**Tôi có thể tích hợp Aspose.Cells với các hệ thống khác không?**  
+Hoàn toàn có thể, nó hỗ trợ nhiều định dạng nhập/xuất dữ liệu như CSV, JSON, v.v.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

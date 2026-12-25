@@ -134,20 +134,20 @@ Você aprendeu a abrir, acessar e modificar pastas de trabalho do Excel usando o
 
 ## Seção de perguntas frequentes
 
-1. **P: Como defino as cores das guias para várias planilhas?**
-   - A: Faça um loop através do `Worksheets` coleção e aplicar cores individualmente usando seu índice ou nome.
+**Como defino as cores das guias para várias planilhas?**  
+Faça um loop através do `Worksheets` coleção e aplicar cores individualmente usando seu índice ou nome.
 
-2. **P: Posso usar qualquer cor ou há limitações?**
-   - R: Você pode usar qualquer cor disponível em `System.Drawing.Color`, mas certifique-se de que haja bom contraste para facilitar a leitura.
+**Posso usar qualquer cor ou há limitações?**  
+Você pode usar qualquer cor disponível em `System.Drawing.Color`, mas certifique-se de que haja bom contraste para facilitar a leitura.
 
-3. **P: E se meu arquivo do Excel estiver protegido por senha?**
-   - R: Use os métodos de descriptografia do Aspose.Cells para abrir a pasta de trabalho antes de executar operações.
+**E se meu arquivo do Excel estiver protegido por senha?**  
+Use os métodos de descriptografia do Aspose.Cells para abrir a pasta de trabalho antes de executar operações.
 
-4. **P: Como posso lidar com arquivos grandes do Excel de forma eficiente?**
-   - R: Carregue apenas planilhas necessárias e descarte objetos imediatamente para gerenciar o uso de memória de forma eficaz.
+**Como posso lidar com arquivos grandes do Excel de forma eficiente?**  
+Carregue apenas planilhas necessárias e descarte objetos imediatamente para gerenciar o uso de memória de forma eficaz.
 
-5. **P: Existem alternativas para definir as cores das guias manualmente?**
-   - R: Embora o Aspose.Cells não automatize isso, você pode criar scripts para as configurações de cores com base em critérios específicos ou metadados na sua pasta de trabalho.
+**Existem alternativas para definir as cores das guias manualmente?**  
+Embora o Aspose.Cells não automatize isso, você pode criar scripts para as configurações de cores com base em critérios específicos ou metadados na sua pasta de trabalho.
 
 ## Recursos
 - **Documentação:** [Referência do Aspose.Cells para .NET](https://reference.aspose.com/cells/net/)

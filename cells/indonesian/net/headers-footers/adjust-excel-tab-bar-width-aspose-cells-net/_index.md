@@ -154,20 +154,20 @@ Kami mendorong Anda untuk menerapkan solusi ini dalam proyek Anda sendiri dan me
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells .NET-hez?**
-   - Pustaka lengkap untuk mengelola file Excel secara terprogram, menawarkan berbagai fitur di luar penyesuaian lebar tab.
+**Mi az Aspose.Cells .NET-hez?**  
+Pustaka lengkap untuk mengelola file Excel secara terprogram, menawarkan berbagai fitur di luar penyesuaian lebar tab.
 
-2. **Bisakah saya menyesuaikan lebar bilah tab ke ukuran apa pun?**
-   - Ya, Anda dapat menentukan nilai piksel apa pun menggunakan `SheetTabBarWidth`, meskipun ukuran yang sangat besar dapat memengaruhi kegunaan.
+**Bisakah saya menyesuaikan lebar bilah tab ke ukuran apa pun?**  
+Ya, Anda dapat menentukan nilai piksel apa pun menggunakan `SheetTabBarWidth`, meskipun ukuran yang sangat besar dapat memengaruhi kegunaan.
 
-3. **Apakah mungkin untuk menyembunyikan tab tertentu?**
-   - Sementara Aspose.Cells memungkinkan kontrol visibilitas untuk semua tab melalui `ShowTabs`, menyembunyikan tab individual memerlukan solusi khusus.
+**Apakah mungkin untuk menyembunyikan tab tertentu?**  
+Sementara Aspose.Cells memungkinkan kontrol visibilitas untuk semua tab melalui `ShowTabs`, menyembunyikan tab individual memerlukan solusi khusus.
 
-4. **Bagaimana penyesuaian lebar bilah tab memengaruhi kinerja?**
-   - Mengelola lebar tab dengan tepat dapat meningkatkan pengalaman pengguna tanpa penurunan kinerja yang signifikan; namun, pertimbangkan kompleksitas dan ukuran buku kerja secara keseluruhan.
+**Bagaimana penyesuaian lebar bilah tab memengaruhi kinerja?**  
+Mengelola lebar tab dengan tepat dapat meningkatkan pengalaman pengguna tanpa penurunan kinerja yang signifikan; namun, pertimbangkan kompleksitas dan ukuran buku kerja secara keseluruhan.
 
-5. **Fitur lain apa yang ditawarkan Aspose.Cells untuk manipulasi Excel?**
-   - Fitur-fiturnya meliputi impor/ekspor data, pemformatan sel, pembuatan bagan, dan banyak lagi.
+**Fitur lain apa yang ditawarkan Aspose.Cells untuk manipulasi Excel?**  
+Fitur-fiturnya meliputi impor/ekspor data, pemformatan sel, pembuatan bagan, dan banyak lagi.
 
 ## Erőforrás
 

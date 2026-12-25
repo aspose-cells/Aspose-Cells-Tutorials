@@ -137,16 +137,21 @@ Yaygın sorunlar arasında yanlış dosya yolları veya eksik bağımlılıklar 
 Artık kullanmanın temellerine hakim oldunuz **Java için Aspose.Cells** çalışma kitaplarını yüklemek ve yazı tiplerini çıkarmak için. Bu beceriler, veri yönetimi süreçlerinizi önemli ölçüde kolaylaştırabilir ve Excel belgeleri arasında tutarlılığı sağlayabilir. Sırada ne var? Grafik düzenleme, formül hesaplamaları gibi gelişmiş Aspose.Cells işlevlerini keşfetmeyi veya bu özellikleri daha büyük bir uygulamaya entegre etmeyi düşünün.
 
 ## SSS Bölümü
-1. **Aspose.Cells ile farklı dosya formatlarını nasıl işlerim?**
-   - Aspose.Cells, XLSX, XLS ve CSV dahil olmak üzere çeşitli biçimleri destekler. [belgeleme](https://reference.aspose.com/cells/java/) Her formata ilişkin özel yöntemler için.
-2. **Çalışma kitaplarını yüklerken karşılaşılan yaygın hatalar nelerdir?**
-   - Yaygın sorunlar arasında dosya yolu hataları veya eksik bağımlılıklar bulunur. Her zaman yolları doğrulayın ve proje yapınızın Aspose.Cells'i içerdiğinden emin olun.
-3. **Korunan Excel dosyalarından font bilgilerini çıkarabilir miyim?**
-   - Evet, Aspose.Cells parola korumalı dosyaları işleyebilir. Çıkarmadan önce bu çalışma kitaplarının kilidini açma yöntemleri için belgelere bakın.
-4. **Yazı tipi çıktı ayrıntılarını nasıl özelleştirebilirim?**
-   - Özelleştirilmiş çıktılar için döngü içerisinde Font nesnelerinin belirli özelliklerine erişin; ad ve stil gibi.
-5. **Büyük dosyalarda performans sorunlarıyla karşılaşırsam ne olur?**
-   - Gerekli sayfaları veya veri aralıklarını seçici olarak yükleyerek optimize edin ve Aspose.Cells'in bellek açısından verimli özelliklerini kullanmayı düşünün.
+
+**Aspose.Cells ile farklı dosya formatlarını nasıl işlerim?**  
+Aspose.Cells, XLSX, XLS ve CSV dahil olmak üzere çeşitli biçimleri destekler. [belgeleme](https://reference.aspose.com/cells/java/) Her formata ilişkin özel yöntemler için.
+
+**Çalışma kitaplarını yüklerken karşılaşılan yaygın hatalar nelerdir?**  
+Yaygın sorunlar arasında dosya yolu hataları veya eksik bağımlılıklar bulunur. Her zaman yolları doğrulayın ve proje yapınızın Aspose.Cells'i içerdiğinden emin olun.
+
+**Korunan Excel dosyalarından font bilgilerini çıkarabilir miyim?**  
+Evet, Aspose.Cells parola korumalı dosyaları işleyebilir. Çıkarmadan önce bu çalışma kitaplarının kilidini açma yöntemleri için belgelere bakın.
+
+**Yazı tipi çıktı ayrıntılarını nasıl özelleştirebilirim?**  
+Özelleştirilmiş çıktılar için döngü içerisinde Font nesnelerinin belirli özelliklerine erişin; ad ve stil gibi.
+
+**Büyük dosyalarda performans sorunlarıyla karşılaşırsam ne olur?**  
+Gerekli sayfaları veya veri aralıklarını seçici olarak yükleyerek optimize edin ve Aspose.Cells'in bellek açısından verimli özelliklerini kullanmayı düşünün.
 
 ## Kaynaklar
 - [Aspose.Cells Java Belgeleri](https://reference.aspose.com/cells/java/)

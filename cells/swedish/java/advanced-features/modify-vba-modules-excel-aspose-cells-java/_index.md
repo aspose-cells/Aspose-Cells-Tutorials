@@ -184,20 +184,21 @@ Vi har demonstrerat hur **aspose cells vba** möjliggör att ladda en Excel-arbe
 **Uppmaning till handling:** Ladda ner en gratis provversion av Aspose.Cells för Java idag och börja automatisera dina VBA‑arbetsflöden!
 
 ## FAQ‑sektion (H2)
-1. **Hur hanterar jag Excel-filer utan VBA-moduler?**  
-   Om din arbetsbok inte innehåller några VBA‑projekt kommer anropet `getVbaProject()` att returnera `null`.
 
-2. **Kan jag modifiera flera arbetsböcker samtidigt med detta tillvägagångssätt?**  
-   Ja, iterera över en samling filvägar och applicera samma logik på varje arbetsbok.
+**Hur hanterar jag Excel-filer utan VBA-moduler?**  
+Om din arbetsbok inte innehåller några VBA‑projekt kommer anropet `getVbaProject()` att returnera `null`.
 
-3. **Vilka Java-versioner är kompatibla med Aspose.Cells for Java?**  
-   JDK 8 eller senare rekommenderas för optimal prestanda och kompatibilitet.
+**Kan jag modifiera flera arbetsböcker samtidigt med detta tillvägagångssätt?**  
+Ja, iterera över en samling filvägar och applicera samma logik på varje arbetsbok.
 
-4. **Är det möjligt att skapa VBA-moduler om ingen finns i min arbetsbok?**  
-   Absolut. Använd `workbook.getVbaProject().addModule("ModuleName")` för att skapa en ny modul.
+**Vilka Java-versioner är kompatibla med Aspose.Cells for Java?**  
+JDK 8 eller senare rekommenderas för optimal prestanda och kompatibilitet.
 
-5. **Hur hanterar jag filbehörigheter när jag programatiskt får åtkomst till Excel-filer?**  
-   Säkerställ att din applikation har läs‑/skrivrättigheter för målmapparna och att filerna inte är låsta av en annan process.
+**Är det möjligt att skapa VBA-moduler om ingen finns i min arbetsbok?**  
+Absolut. Använd `workbook.getVbaProject().addModule("ModuleName")` för att skapa en ny modul.
+
+**Hur hanterar jag filbehörigheter när jag programatiskt får åtkomst till Excel-filer?**  
+Säkerställ att din applikation har läs‑/skrivrättigheter för målmapparna och att filerna inte är låsta av en annan process.
 
 ## Resurser
 - [Aspose.Cells Java-dokumentation](https://reference.aspose.com/cells/java/)

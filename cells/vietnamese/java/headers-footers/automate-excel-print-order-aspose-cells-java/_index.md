@@ -148,20 +148,20 @@ Bạn đã học cách tự động cấu hình lệnh in trong sổ làm việc
 
 ## Phần Câu hỏi thường gặp
 
-1. **Công dụng chính của Aspose.Cells cho Java là gì?**
-   - Nó được sử dụng để tạo, sửa đổi và quản lý các tệp Excel theo chương trình mà không cần cài đặt Microsoft Office.
+**Công dụng chính của Aspose.Cells cho Java là gì?**  
+Nó được sử dụng để tạo, sửa đổi và quản lý các tệp Excel theo chương trình mà không cần cài đặt Microsoft Office.
 
-2. **Tôi có thể tùy chỉnh cài đặt in cho nhiều trang tính không?**
-   - Vâng, bạn có thể lặp lại `WorksheetCollection` để áp dụng cấu hình riêng lẻ hoặc hàng loạt.
+**Tôi có thể tùy chỉnh cài đặt in cho nhiều trang tính không?**  
+Vâng, bạn có thể lặp lại `WorksheetCollection` để áp dụng cấu hình riêng lẻ hoặc hàng loạt.
 
-3. **Aspose.Cells xử lý tập dữ liệu lớn hiệu quả như thế nào?**
-   - Nó hỗ trợ các hoạt động tiết kiệm bộ nhớ và các kỹ thuật xử lý hàng loạt để quản lý các tập dữ liệu lớn mà không làm giảm hiệu suất.
+**Aspose.Cells xử lý tập dữ liệu lớn hiệu quả như thế nào?**  
+Nó hỗ trợ các hoạt động tiết kiệm bộ nhớ và các kỹ thuật xử lý hàng loạt để quản lý các tập dữ liệu lớn mà không làm giảm hiệu suất.
 
-4. **Tôi phải làm sao nếu cài đặt thứ tự in của tôi không được áp dụng như mong đợi?**
-   - Đảm bảo bạn đang thiết lập đúng `PrintOrderType` và lưu sổ làm việc sau khi thay đổi. Kiểm tra xem có bất kỳ cấu hình ghi đè nào trong tệp Excel của bạn không.
+**Tôi phải làm sao nếu cài đặt thứ tự in của tôi không được áp dụng như mong đợi?**  
+Đảm bảo bạn đang thiết lập đúng `PrintOrderType` và lưu sổ làm việc sau khi thay đổi. Kiểm tra xem có bất kỳ cấu hình ghi đè nào trong tệp Excel của bạn không.
 
-5. **Aspose.Cells có phù hợp cho ứng dụng web không?**
-   - Hoàn toàn đúng, nó được thiết kế để hoạt động liền mạch với môi trường Java phía máy chủ.
+**Aspose.Cells có phù hợp cho ứng dụng web không?**  
+Hoàn toàn đúng, nó được thiết kế để hoạt động liền mạch với môi trường Java phía máy chủ.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/cells/java/)

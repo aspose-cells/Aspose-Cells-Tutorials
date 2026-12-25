@@ -160,16 +160,21 @@ Trong hướng dẫn này, bạn đã học cách tận dụng Aspose.Cells for 
 Các bước tiếp theo bao gồm thử nghiệm các tính năng khác của Aspose.Cells hoặc tích hợp nó vào các dự án hiện tại của bạn để xử lý dữ liệu liền mạch.
 
 ## Phần Câu hỏi thường gặp
-1. **Bộ lọc tải tùy chỉnh là gì?**
-   - Bộ lọc tải tùy chỉnh cho phép bạn kiểm soát những phần nào của bảng tính Excel được tải, giúp cải thiện hiệu quả.
-2. **Tôi có thể xuất bảng tính ở định dạng khác ngoài PNG không?**
-   - Có, Aspose.Cells hỗ trợ nhiều loại hình ảnh khác nhau; điều chỉnh `setImageType` tham số tương ứng.
-3. **Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả?**
-   - Sử dụng bộ lọc tải tùy chỉnh để chỉ tải dữ liệu cần thiết và quản lý cài đặt bộ nhớ hiệu quả.
-4. **Có thể áp dụng nhiều bộ lọc cùng lúc không?**
-   - Chắc chắn, cấu hình nhiều điều kiện trong `startSheet` phương pháp kiểm soát toàn diện.
-5. **Tôi phải làm gì nếu bảng tính của tôi không tải đúng cách?**
-   - Kiểm tra lại cấu hình bộ lọc và đảm bảo đường dẫn tệp là chính xác.
+
+**Bộ lọc tải tùy chỉnh là gì?**  
+Bộ lọc tải tùy chỉnh cho phép bạn kiểm soát những phần nào của bảng tính Excel được tải, giúp cải thiện hiệu quả.
+
+**Tôi có thể xuất bảng tính ở định dạng khác ngoài PNG không?**  
+Có, Aspose.Cells hỗ trợ nhiều loại hình ảnh khác nhau; điều chỉnh `setImageType` tham số tương ứng.
+
+**Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả?**  
+Sử dụng bộ lọc tải tùy chỉnh để chỉ tải dữ liệu cần thiết và quản lý cài đặt bộ nhớ hiệu quả.
+
+**Có thể áp dụng nhiều bộ lọc cùng lúc không?**  
+Chắc chắn, cấu hình nhiều điều kiện trong `startSheet` phương pháp kiểm soát toàn diện.
+
+**Tôi phải làm gì nếu bảng tính của tôi không tải đúng cách?**  
+Kiểm tra lại cấu hình bộ lọc và đảm bảo đường dẫn tệp là chính xác.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/java/)

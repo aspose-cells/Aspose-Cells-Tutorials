@@ -155,16 +155,21 @@ Ez az oktatóanyag bemutatta, hogyan használható az Aspose.Cells for Java füg
 - Fedezze fel az Aspose.Cells további funkcióit a kimenetek további testreszabásához.
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells Java-hoz?** 
-   Egy könyvtár, amely lehetővé teszi a fejlesztők számára az Excel fájlok kezelését és konvertálását Java alkalmazásokon belül.
-2. **Hogyan adhatok hozzá több stílust a celláimhoz?**
-   Használd a `Style` osztály a formázási beállítások, például a betűméret, a háttérszín, a szegélyek stb. módosításához.
-3. **Alkalmazhatok különböző CSS-azonosítókat egy munkafüzet minden táblázatához?**
-   Igen, állítson be egyedi CSS-azonosítókat a következő használatával: `setTableCssId` szükség szerint az egyes lapokhoz vagy táblázatokhoz.
-4. **Mi van, ha a Java projektem nem Mavent vagy Gradle-t használ?**
-   Töltsd le a JAR fájlokat közvetlenül az Aspose oldaláról [letöltési oldal](https://releases.aspose.com/cells/java/) és vegye fel őket a projekt építési útvonalába.
-5. **Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**
-   Optimalizáljon adatfolyamok használatával, adattömbökben történő feldolgozással, vagy ahol lehetséges, párhuzamos feldolgozás kihasználásával.
+
+**Mi az Aspose.Cells Java-hoz?**  
+Egy könyvtár, amely lehetővé teszi a fejlesztők számára az Excel fájlok kezelését és konvertálását Java alkalmazásokon belül.
+
+**Hogyan adhatok hozzá több stílust a celláimhoz?**  
+Használd a `Style` osztály a formázási beállítások, például a betűméret, a háttérszín, a szegélyek stb. módosításához.
+
+**Alkalmazhatok különböző CSS-azonosítókat egy munkafüzet minden táblázatához?**  
+Igen, állítson be egyedi CSS-azonosítókat a következő használatával: `setTableCssId` szükség szerint az egyes lapokhoz vagy táblázatokhoz.
+
+**Mi van, ha a Java projektem nem Mavent vagy Gradle-t használ?**  
+Töltsd le a JAR fájlokat közvetlenül az Aspose oldaláról [letöltési oldal](https://releases.aspose.com/cells/java/) és vegye fel őket a projekt építési útvonalába.
+
+**Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**  
+Optimalizáljon adatfolyamok használatával, adattömbökben történő feldolgozással, vagy ahol lehetséges, párhuzamos feldolgozás kihasználásával.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Cells Java referencia](https://reference.aspose.com/cells/java/)

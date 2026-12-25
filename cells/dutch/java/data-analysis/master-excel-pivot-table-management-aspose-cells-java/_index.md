@@ -178,20 +178,20 @@ Door deze handleiding te volgen, beschikt u nu over de tools die u nodig hebt om
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Cells?**
-   - Een bibliotheek voor het programmatisch beheren van Excel-bestanden in verschillende programmeertalen, waaronder Java.
-   
-2. **Hoe ga ik om met meerdere draaitabellen in een werkblad?**
-   - Gebruik lusstructuren om te itereren over de verzameling die wordt geretourneerd door `getPivotTables()`.
+**Wat is Aspose.Cells?**  
+Een bibliotheek voor het programmatisch beheren van Excel-bestanden in verschillende programmeertalen, waaronder Java.
 
-3. **Kan ik gegevensbronnen van draaitabellen dynamisch bijwerken?**
-   - Ja, Aspose.Cells staat dynamische updates toe van het gegevensbronbereik van draaitabellen.
-   
-4. **Is er een prestatieverschil tussen het verwijderen van draaitabellen via referentie en positie?**
-   - Bij kleine werkmappen is dit doorgaans niet van belang. Het verwijderen van objectverwijzingen kan echter intuïtiever zijn.
+**Hoe ga ik om met meerdere draaitabellen in een werkblad?**  
+Gebruik lusstructuren om te itereren over de verzameling die wordt geretourneerd door `getPivotTables()`.
 
-5. **Kan ik Aspose.Cells efficiënt gebruiken voor grote Excel-bestanden?**
-   - Ja, door geheugenoptimalisatietechnieken toe te passen, kunt u grotere bestanden efficiënter verwerken.
+**Kan ik gegevensbronnen van draaitabellen dynamisch bijwerken?**  
+Ja, Aspose.Cells staat dynamische updates toe van het gegevensbronbereik van draaitabellen.
+
+**Is er een prestatieverschil tussen het verwijderen van draaitabellen via referentie en positie?**  
+Bij kleine werkmappen is dit doorgaans niet van belang. Het verwijderen van objectverwijzingen kan echter intuïtiever zijn.
+
+**Kan ik Aspose.Cells efficiënt gebruiken voor grote Excel-bestanden?**  
+Ja, door geheugenoptimalisatietechnieken toe te passen, kunt u grotere bestanden efficiënter verwerken.
 
 ## Bronnen
 

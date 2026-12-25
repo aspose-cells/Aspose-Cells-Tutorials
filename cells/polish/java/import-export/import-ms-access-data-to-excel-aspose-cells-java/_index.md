@@ -166,16 +166,21 @@ tym samouczku nauczyłeś się, jak połączyć bazę danych Microsoft Access za
 Gotowy na udoskonalenie swoich możliwości obsługi danych? Wdróż kroki opisane powyżej już dziś!
 
 ## Sekcja FAQ
-1. **Jak obsługiwać duże zbiory danych podczas importowania z programu Access do programu Excel za pomocą języka Java?**
-   - Optymalizuj zapytania SQL i rozważ przetwarzanie wsadowe w celu uzyskania lepszej wydajności.
-2. **Czy Aspose.Cells współpracuje z innymi typami baz danych poza MS Access?**
-   - Tak, obsługuje różne bazy danych poprzez połączenia JDBC.
-3. **Czy do produkcyjnego wykorzystania Aspose.Cells wymagana jest licencja komercyjna?**
-   - środowiskach produkcyjnych zaleca się korzystanie z licencji komercyjnej w celu usunięcia ograniczeń.
-4. **Jakie są korzyści ze stosowania Aspose.Cells zamiast natywnych bibliotek programu Excel w Javie?**
-   - Aspose.Cells oferuje zaawansowane funkcje, lepszą wydajność i kompatybilność międzyplatformową.
-5. **Jak mogę rozwiązać problemy z połączeniem UCanAccess?**
-   - Upewnij się, że sterownik JDBC jest poprawnie skonfigurowany i ścieżka do bazy danych jest prawidłowa.
+
+**Jak obsługiwać duże zbiory danych podczas importowania z programu Access do programu Excel za pomocą języka Java?**  
+Optymalizuj zapytania SQL i rozważ przetwarzanie wsadowe w celu uzyskania lepszej wydajności.
+
+**Czy Aspose.Cells współpracuje z innymi typami baz danych poza MS Access?**  
+Tak, obsługuje różne bazy danych poprzez połączenia JDBC.
+
+**Czy do produkcyjnego wykorzystania Aspose.Cells wymagana jest licencja komercyjna?**  
+środowiskach produkcyjnych zaleca się korzystanie z licencji komercyjnej w celu usunięcia ograniczeń.
+
+**Jakie są korzyści ze stosowania Aspose.Cells zamiast natywnych bibliotek programu Excel w Javie?**  
+Aspose.Cells oferuje zaawansowane funkcje, lepszą wydajność i kompatybilność międzyplatformową.
+
+**Jak mogę rozwiązać problemy z połączeniem UCanAccess?**  
+Upewnij się, że sterownik JDBC jest poprawnie skonfigurowany i ścieżka do bazy danych jest prawidłowa.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells dla Java](https://reference.aspose.com/cells/java/)

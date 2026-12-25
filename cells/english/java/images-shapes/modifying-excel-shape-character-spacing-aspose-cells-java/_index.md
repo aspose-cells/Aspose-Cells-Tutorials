@@ -158,16 +158,21 @@ Congratulations! You've learned how to load an Excel workbook, access shapes, mo
 Try implementing these techniques in your projects today!
 
 ## FAQ Section
-1. **What is the difference between character spacing and line spacing?**
-   - Character spacing adjusts space between characters; line spacing adjusts space between lines of text.
-2. **Can I use Aspose.Cells with other programming languages?**
-   - Yes, Aspose offers libraries for .NET, C++, Python, etc.
-3. **Is a license necessary to start using Aspose.Cells?**
-   - A free trial is available, but for full features, you'll need a purchased or temporary license.
-4. **How do I handle large Excel files efficiently with Aspose.Cells?**
-   - Utilize memory management techniques and consider optimizing your Java environment settings.
-5. **Can I customize other text properties besides character spacing?**
-   - Absolutely! You can modify font size, color, style, and more using similar methods in Aspose.Cells.
+
+**What is the difference between character spacing and line spacing?**  
+Character spacing adjusts space between characters; line spacing adjusts space between lines of text.
+
+**Can I use Aspose.Cells with other programming languages?**  
+Yes, Aspose offers libraries for .NET, C++, Python, etc.
+
+**Is a license necessary to start using Aspose.Cells?**  
+A free trial is available, but for full features, you'll need a purchased or temporary license.
+
+**How do I handle large Excel files efficiently with Aspose.Cells?**  
+Utilize memory management techniques and consider optimizing your Java environment settings.
+
+**Can I customize other text properties besides character spacing?**  
+Absolutely! You can modify font size, color, style, and more using similar methods in Aspose.Cells.
 
 ## Resources
 - [Aspose.Cells Documentation](https://reference.aspose.com/cells/java/)

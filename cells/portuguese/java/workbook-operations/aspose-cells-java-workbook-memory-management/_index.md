@@ -166,16 +166,20 @@ Incentivamos você a explorar mais a fundo e implementar essas soluções em seu
 
 ## Seção de perguntas frequentes
 
-1. **O Aspose.Cells pode funcionar com outros formatos de arquivo?**
-   Sim, ele suporta uma ampla variedade de formatos, incluindo CSV, JSON, XML e muito mais.
-2. **Existe um limite para o tamanho da pasta de trabalho que posso manipular na memória?**
-   Os únicos limites são a memória disponível do seu sistema e a configuração do espaço de heap do Java.
-3. **Como soluciono problemas de desempenho com o Aspose.Cells?**
-   Garanta a alocação adequada de memória e considere criar um perfil do seu aplicativo para detectar gargalos.
-4. **O Aspose.Cells pode ser integrado a serviços de nuvem?**
-   Sim, ele pode ser usado em conjunto com várias soluções de armazenamento em nuvem para um manuseio perfeito de arquivos.
-5. **Quais são as opções de licenciamento disponíveis para o Aspose.Cells?**
-   As opções incluem uma licença de teste gratuita, licenças temporárias para avaliação e planos de compra comercial.
+**O Aspose.Cells pode funcionar com outros formatos de arquivo?**  
+Sim, ele suporta uma ampla variedade de formatos, incluindo CSV, JSON, XML e muito mais.
+
+**Existe um limite para o tamanho da pasta de trabalho que posso manipular na memória?**  
+Os únicos limites são a memória disponível do seu sistema e a configuração do espaço de heap do Java.
+
+**Como soluciono problemas de desempenho com o Aspose.Cells?**  
+Garanta a alocação adequada de memória e considere criar um perfil do seu aplicativo para detectar gargalos.
+
+**O Aspose.Cells pode ser integrado a serviços de nuvem?**  
+Sim, ele pode ser usado em conjunto com várias soluções de armazenamento em nuvem para um manuseio perfeito de arquivos.
+
+**Quais são as opções de licenciamento disponíveis para o Aspose.Cells?**  
+As opções incluem uma licença de teste gratuita, licenças temporárias para avaliação e planos de compra comercial.
 
 ## Recursos
 - [Documentação do Aspose.Cells](https://reference.aspose.com/cells/java/)

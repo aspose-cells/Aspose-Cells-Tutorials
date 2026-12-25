@@ -143,16 +143,21 @@ Mostanra már jól kell értened, hogyan lehet témaadatokat kinyerni Excel-munk
 Próbáld ki ezeket a technikákat egy kisebb projektben megvalósítani, hogy megszilárdítsd a tudásodat. Kísérletezz különböző Excel-fájlokkal, hogy felfedezd az Aspose.Cells for .NET által kínált formázási lehetőségek teljes skáláját.
 
 ## GYIK szekció
-1. **Kinyerhetek témaadatokat egyszerre több munkafüzetből?**
-   - Igen, iterálhatsz munkafüzet-objektumok egy gyűjteményén, és hasonló kinyerési logikát alkalmazhatsz.
-2. **Mi van, ha a fájlomhoz nincs alkalmazva téma?**
-   - kód alapértelmezett üzenetek, például a „A témához nincs meghatározva előtérszín” megjelenítésével jelzi a témainformációk hiányát.
-3. **Az Aspose.Cells for .NET kompatibilis az Excel fájlok összes verziójával?**
-   - Igen, számos Excel formátumot támogat, beleértve az XLSX-et és az XLSB-t is.
-4. **Hogyan kezeljem a hibákat a téma kibontása során?**
-   - Implementálj try-catch blokkokat a kódod köré a kivételek gördülékenyebb kezeléséhez.
-5. **Hol találok további információt az Aspose.Cells for .NET-ről?**
-   - Nézd meg a hivatalos dokumentációt: [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/).
+
+**Kinyerhetek témaadatokat egyszerre több munkafüzetből?**  
+Igen, iterálhatsz munkafüzet-objektumok egy gyűjteményén, és hasonló kinyerési logikát alkalmazhatsz.
+
+**Mi van, ha a fájlomhoz nincs alkalmazva téma?**  
+kód alapértelmezett üzenetek, például a „A témához nincs meghatározva előtérszín” megjelenítésével jelzi a témainformációk hiányát.
+
+**Az Aspose.Cells for .NET kompatibilis az Excel fájlok összes verziójával?**  
+Igen, számos Excel formátumot támogat, beleértve az XLSX-et és az XLSB-t is.
+
+**Hogyan kezeljem a hibákat a téma kibontása során?**  
+Implementálj try-catch blokkokat a kódod köré a kivételek gördülékenyebb kezeléséhez.
+
+**Hol találok további információt az Aspose.Cells for .NET-ről?**  
+Nézd meg a hivatalos dokumentációt: [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/).
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

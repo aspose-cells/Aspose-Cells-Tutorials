@@ -166,20 +166,20 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách liên kết h
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi có thể liên kết nhiều thuộc tính vào cùng một phạm vi không?**
-   - Có, bạn có thể liên kết nhiều thuộc tính với một vùng nội dung duy nhất trong tệp Excel của mình.
+**Tôi có thể liên kết nhiều thuộc tính vào cùng một phạm vi không?**  
+Có, bạn có thể liên kết nhiều thuộc tính với một vùng nội dung duy nhất trong tệp Excel của mình.
 
-2. **Nếu phạm vi liên kết của tôi bị xóa thì sao?**
-   - Thuộc tính sẽ vẫn giữ nguyên nhưng mất đi sự liên kết động cho đến khi được liên kết lại với phạm vi hiện có.
+**Nếu phạm vi liên kết của tôi bị xóa thì sao?**  
+Thuộc tính sẽ vẫn giữ nguyên nhưng mất đi sự liên kết động cho đến khi được liên kết lại với phạm vi hiện có.
 
-3. **Làm thế nào để xóa liên kết khỏi thuộc tính của tài liệu?**
-   - Chỉ cần thiết lập thuộc tính `IsLinkedToContent` thuộc tính cho `false`.
+**Làm thế nào để xóa liên kết khỏi thuộc tính của tài liệu?**  
+Chỉ cần thiết lập thuộc tính `IsLinkedToContent` thuộc tính cho `false`.
 
-4. **Có thể tự động hóa việc này cho nhiều tệp cùng một lúc không?**
-   - Có, bằng cách lặp lại một thư mục các tệp Excel và áp dụng cùng một logic liên kết.
+**Có thể tự động hóa việc này cho nhiều tệp cùng một lúc không?**  
+Có, bằng cách lặp lại một thư mục các tệp Excel và áp dụng cùng một logic liên kết.
 
-5. **Một số từ khóa đuôi dài liên quan đến thuộc tính liên kết Aspose.Cells .NET là gì?**
-   - "Liên kết thuộc tính tài liệu động Aspose.Cells", "Tự động hóa thuộc tính phạm vi nội dung Excel với Aspose".
+**Một số từ khóa đuôi dài liên quan đến thuộc tính liên kết Aspose.Cells .NET là gì?**  
+"Liên kết thuộc tính tài liệu động Aspose.Cells", "Tự động hóa thuộc tính phạm vi nội dung Excel với Aspose".
 
 ## Tài nguyên
 

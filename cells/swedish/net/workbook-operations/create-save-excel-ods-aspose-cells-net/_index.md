@@ -117,16 +117,21 @@ Genom att följa den här handledningen har du nu verktygen för att skapa och s
 Redo att omsätta den här lösningen i praktiken? Experimentera med att skapa olika typer av arbetsböcker och format!
 
 ## FAQ-sektion
-1. **Vilken är den främsta fördelen med att spara en arbetsbok som ODS?**
-   - Den erbjuder kompatibilitet över plattformar och alternativ för lättviktsformat.
-2. **Kan jag konvertera befintliga Excel-filer till ODS med hjälp av Aspose.Cells?**
-   - Ja, du kan ladda en befintlig XLSX-fil och spara den som ODS.
-3. **Kostar det något att använda Aspose.Cells för .NET?**
-   - Även om en gratis provperiod är tillgänglig kräver alla funktioner att man köper en licens eller ansöker om en tillfällig.
-4. **Hur hanterar jag stora datamängder i Aspose.Cells för att undvika prestandaproblem?**
-   - Använd effektiva databehandlingsmetoder och säkerställ korrekt resurshantering.
-5. **Kan jag anpassa innehållet i en ODS-fil med hjälp av Aspose.Cells?**
-   - Absolut! Du kan manipulera ark, celler, stilar och mer innan du sparar.
+
+**Vilken är den främsta fördelen med att spara en arbetsbok som ODS?**  
+Den erbjuder kompatibilitet över plattformar och alternativ för lättviktsformat.
+
+**Kan jag konvertera befintliga Excel-filer till ODS med hjälp av Aspose.Cells?**  
+Ja, du kan ladda en befintlig XLSX-fil och spara den som ODS.
+
+**Kostar det något att använda Aspose.Cells för .NET?**  
+Även om en gratis provperiod är tillgänglig kräver alla funktioner att man köper en licens eller ansöker om en tillfällig.
+
+**Hur hanterar jag stora datamängder i Aspose.Cells för att undvika prestandaproblem?**  
+Använd effektiva databehandlingsmetoder och säkerställ korrekt resurshantering.
+
+**Kan jag anpassa innehållet i en ODS-fil med hjälp av Aspose.Cells?**  
+Absolut! Du kan manipulera ark, celler, stilar och mer innan du sparar.
 
 ## Resurser
 - [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/)

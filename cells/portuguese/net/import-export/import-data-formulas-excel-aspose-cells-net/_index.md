@@ -178,16 +178,20 @@ Agora você aprendeu a importar dados com fórmulas para planilhas do Excel usan
 
 ## Seção de perguntas frequentes
 
-1. **Como lidar com grandes conjuntos de dados?**
-   - Use o processamento em lote para gerenciar o uso de memória com eficiência.
-2. **As fórmulas podem ser dinâmicas em várias planilhas?**
-   - Sim, garanta referências adequadas ao definir fórmulas.
-3. **E se a sintaxe da minha fórmula estiver incorreta após a importação?**
-   - Verifique seu `ImportTableOptions` configurações e sequências de fórmulas para erros.
-4. **Existe um limite para o número de fórmulas que posso importar?**
-   - O desempenho pode diminuir com fórmulas excessivas; otimize sempre que possível.
-5. **Como soluciono problemas de importação?**
-   - Verifique os logs e certifique-se de que os tipos de dados correspondem aos formatos esperados no Aspose.Cells.
+**Como lidar com grandes conjuntos de dados?**  
+Use o processamento em lote para gerenciar o uso de memória com eficiência.
+
+**As fórmulas podem ser dinâmicas em várias planilhas?**  
+Sim, garanta referências adequadas ao definir fórmulas.
+
+**E se a sintaxe da minha fórmula estiver incorreta após a importação?**  
+Verifique seu `ImportTableOptions` configurações e sequências de fórmulas para erros.
+
+**Existe um limite para o número de fórmulas que posso importar?**  
+O desempenho pode diminuir com fórmulas excessivas; otimize sempre que possível.
+
+**Como soluciono problemas de importação?**  
+Verifique os logs e certifique-se de que os tipos de dados correspondem aos formatos esperados no Aspose.Cells.
 
 ## Recursos
 

@@ -125,16 +125,20 @@ Pour approfondir votre compréhension, essayez d’expérimenter différentes m�
 
 ## Section FAQ
 
-1. **Quel est l’avantage d’utiliser Aspose.Cells par rapport à d’autres bibliothèques ?**
-   - Il fournit un support complet pour la manipulation de fichiers Excel sans avoir besoin d'installer Microsoft Office.
-2. **Puis-je également utiliser cette méthode pour copier plusieurs lignes ?**
-   - Oui, des méthodes similaires existent pour copier des lignes entières dans des feuilles de calcul.
-3. **Comment gérer efficacement les fichiers Excel volumineux avec Aspose.Cells ?**
-   - Utilisez les fonctionnalités de streaming et de traitement par lots pour gérer efficacement l'utilisation de la mémoire.
-4. **Existe-t-il un moyen d’automatiser ce processus dans les tâches planifiées ?**
-   - Vous pouvez intégrer le code dans n’importe quelle application .NET et le planifier à l’aide du Planificateur de tâches Windows ou d’outils similaires.
-5. **Que faire si je rencontre des erreurs lors de l'exécution ?**
-   - Recherchez les problèmes courants tels que les erreurs de chemin de fichier, les références Aspose.Cells manquantes ou les index de colonne incorrects.
+**Quel est l’avantage d’utiliser Aspose.Cells par rapport à d’autres bibliothèques ?**  
+Il fournit un support complet pour la manipulation de fichiers Excel sans avoir besoin d'installer Microsoft Office.
+
+**Puis-je également utiliser cette méthode pour copier plusieurs lignes ?**  
+Oui, des méthodes similaires existent pour copier des lignes entières dans des feuilles de calcul.
+
+**Comment gérer efficacement les fichiers Excel volumineux avec Aspose.Cells ?**  
+Utilisez les fonctionnalités de streaming et de traitement par lots pour gérer efficacement l'utilisation de la mémoire.
+
+**Existe-t-il un moyen d’automatiser ce processus dans les tâches planifiées ?**  
+Vous pouvez intégrer le code dans n’importe quelle application .NET et le planifier à l’aide du Planificateur de tâches Windows ou d’outils similaires.
+
+**Que faire si je rencontre des erreurs lors de l'exécution ?**  
+Recherchez les problèmes courants tels que les erreurs de chemin de fichier, les références Aspose.Cells manquantes ou les index de colonne incorrects.
 
 ## Ressources
 

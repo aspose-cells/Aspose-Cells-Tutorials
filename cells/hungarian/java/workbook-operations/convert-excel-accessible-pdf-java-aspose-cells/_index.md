@@ -144,20 +144,20 @@ Próbálja ki ezt a megoldást a következő projektjében, és javítsa a dokum
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells Java-hoz?**
-   - Ez egy hatékony könyvtár, amely lehetővé teszi a fájlformátumok konvertálását, beleértve az Excelből PDF-be konvertálást is, olyan speciális beállításokkal, mint az akadálymentesítési megfelelőség.
+**Mi az Aspose.Cells Java-hoz?**  
+Ez egy hatékony könyvtár, amely lehetővé teszi a fájlformátumok konvertálását, beleértve az Excelből PDF-be konvertálást is, olyan speciális beállításokkal, mint az akadálymentesítési megfelelőség.
 
-2. **Hogyan kezelhetek nagy fájlokat hatékonyan az Aspose.Cells segítségével?**
-   - Növeld a JVM memória-kiosztását, és hatékony adatstruktúrák használatával kezeld hatékonyan az erőforrásokat.
+**Hogyan kezelhetek nagy fájlokat hatékonyan az Aspose.Cells segítségével?**  
+Növeld a JVM memória-kiosztását, és hatékony adatstruktúrák használatával kezeld hatékonyan az erőforrásokat.
 
-3. **Testreszabhatom a kimeneti PDF-et tovább?**
-   - Igen, `PdfSaveOptions` széleskörű beállításokat kínál a kimenet finomhangolásához, a megfelelőségi szintektől a titkosítási lehetőségekig.
+**Testreszabhatom a kimeneti PDF-et tovább?**  
+Igen, `PdfSaveOptions` széleskörű beállításokat kínál a kimenet finomhangolásához, a megfelelőségi szintektől a titkosítási lehetőségekig.
 
-4. **Van-e támogatás, ha problémákba ütközöm a megvalósítás során?**
-   - Az Aspose kiterjedt dokumentációt és közösségi fórumot biztosít a hibaelhárításhoz és tanácsadáshoz.
+**Van-e támogatás, ha problémákba ütközöm a megvalósítás során?**  
+Az Aspose kiterjedt dokumentációt és közösségi fórumot biztosít a hibaelhárításhoz és tanácsadáshoz.
 
-5. **Vannak-e költségek az Aspose.Cells használatának?**
-   - Bár ingyenes próbaverziót kínál, a további használathoz licenc vásárlása vagy ideiglenes licenc beszerzése szükséges tesztelési célokra.
+**Vannak-e költségek az Aspose.Cells használatának?**  
+Bár ingyenes próbaverziót kínál, a további használathoz licenc vásárlása vagy ideiglenes licenc beszerzése szükséges tesztelési célokra.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

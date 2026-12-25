@@ -146,16 +146,20 @@ Du har nu sett hur du använder Aspose.Cells .NET för att ange radhöjder över
 
 ## FAQ-sektion
 
-1. **Kan jag ställa in olika höjder för specifika rader med hjälp av Aspose.Cells?**
-   - Ja, använd `SetRowHeight()` metod för individuella radjusteringar.
-2. **Finns det några kostnader förknippade med att använda Aspose.Cells för .NET i en kommersiell applikation?**
-   - En licens krävs för kommersiell användning utöver provperioden.
-3. **Vilka filformat stöder Aspose.Cells?**
-   - Den stöder olika Excel-format, inklusive XLS och XLSX.
-4. **Hur kan jag felsöka fel med Aspose.Cells?**
-   - Kontrollera den officiella dokumentationen och forumen för vanliga problem och lösningar.
-5. **Kan Aspose.Cells fungera offline?**
-   - Ja, när den väl är installerad behöver du inte en internetanslutning för att använda dess funktioner.
+**Kan jag ställa in olika höjder för specifika rader med hjälp av Aspose.Cells?**  
+Ja, använd `SetRowHeight()` metod för individuella radjusteringar.
+
+**Finns det några kostnader förknippade med att använda Aspose.Cells för .NET i en kommersiell applikation?**  
+En licens krävs för kommersiell användning utöver provperioden.
+
+**Vilka filformat stöder Aspose.Cells?**  
+Den stöder olika Excel-format, inklusive XLS och XLSX.
+
+**Hur kan jag felsöka fel med Aspose.Cells?**  
+Kontrollera den officiella dokumentationen och forumen för vanliga problem och lösningar.
+
+**Kan Aspose.Cells fungera offline?**  
+Ja, när den väl är installerad behöver du inte en internetanslutning för att använda dess funktioner.
 
 ## Resurser
 - [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/)

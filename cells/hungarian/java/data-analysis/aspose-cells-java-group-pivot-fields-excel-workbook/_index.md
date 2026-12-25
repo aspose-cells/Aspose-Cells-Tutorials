@@ -158,16 +158,21 @@ Ebben az oktatóanyagban megtanultad, hogyan használhatod az Aspose.Cells Java-
 Fedezzen fel többet az Aspose.Cells könyvtár egyéb funkcióinak megismerésével, vagy integrálja azt különböző rendszerekkel az átfogó adatkezelési megoldások érdekében. Próbálja ki ezt a megvalósítást még ma, és nézze meg, hogyan alakíthatja át az Aspose.Cells Java az adatkezelési feladatait!
 
 ## GYIK szekció
-1. **Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells használatával?**
-   - Használja a kötegelt feldolgozást és optimalizálja a memóriahasználatot azáltal, hogy csak a szükséges komponenseket tölti be.
-2. **Használhatom az Aspose.Cells-t más programozási nyelvekkel?**
-   - Igen, az Aspose kínál könyvtárakat .NET, Python, C++ és más nyelvekhez.
-3. **Melyek az Aspose.Cells Java használatának fő előnyei a manuális Excel-manipulációval szemben?**
-   - Az automatizálás időt takarít meg, csökkenti a hibákat és javítja a skálázhatóságot az adatfeldolgozási feladatokban.
-4. **Van-e költsége az Aspose.Cells Java használatának?**
-   - Ingyenes próbaverzió áll rendelkezésre kiértékelési célokra. Hosszabb távú használathoz vásárolhat vagy beszerezhet egy ideiglenes licencet.
-5. **Hogyan oldhatom meg a pivot mezők csoportosításával kapcsolatos problémákat?**
-   - Győződjön meg a helyes dátumformátumokról és az érvényes munkalapindexekről. Ellenőrizze az API dokumentációját a gyakori hibákért.
+
+**Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells használatával?**  
+Használja a kötegelt feldolgozást és optimalizálja a memóriahasználatot azáltal, hogy csak a szükséges komponenseket tölti be.
+
+**Használhatom az Aspose.Cells-t más programozási nyelvekkel?**  
+Igen, az Aspose kínál könyvtárakat .NET, Python, C++ és más nyelvekhez.
+
+**Melyek az Aspose.Cells Java használatának fő előnyei a manuális Excel-manipulációval szemben?**  
+Az automatizálás időt takarít meg, csökkenti a hibákat és javítja a skálázhatóságot az adatfeldolgozási feladatokban.
+
+**Van-e költsége az Aspose.Cells Java használatának?**  
+Ingyenes próbaverzió áll rendelkezésre kiértékelési célokra. Hosszabb távú használathoz vásárolhat vagy beszerezhet egy ideiglenes licencet.
+
+**Hogyan oldhatom meg a pivot mezők csoportosításával kapcsolatos problémákat?**  
+Győződjön meg a helyes dátumformátumokról és az érvényes munkalapindexekről. Ellenőrizze az API dokumentációját a gyakori hibákért.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

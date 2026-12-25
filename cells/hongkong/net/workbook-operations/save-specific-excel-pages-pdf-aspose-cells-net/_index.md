@@ -156,16 +156,21 @@ Console.WriteLine("Excel document saved as PDF with specific pages.");
 準備好將這些技能付諸實踐了嗎？嘗試實施該解決方案並看看它如何簡化您的文件管理流程！
 
 ## 常見問題部分
-1. **什麼是 Aspose.Cells for .NET？**
-   - 它是一個用於管理 .NET 中的電子表格的強大庫，包括開啟、修改和保存 Excel 文件。
-2. **如何選擇要儲存為 PDF 的頁面？**
-   - 使用 `PageIndex` 和 `PageCount` 的屬性 `PdfSaveOptions`。
-3. **Aspose.Cells 能有效處理大型 Excel 檔案嗎？**
-   - 是的，但優化資源使用對於有效處理較大的文件至關重要。
-4. **我可以轉換為 PDF 的頁數有限制嗎？**
-   - 該庫支援轉換文檔頁面限制內的任何範圍。
-5. **如果我是 .NET 程式設計新手，該如何開始使用 Aspose.Cells？**
-   - 首先安裝庫並瀏覽其文件以獲取教程和範例。
+
+**什麼是 Aspose.Cells for .NET？**  
+它是一個用於管理 .NET 中的電子表格的強大庫，包括開啟、修改和保存 Excel 文件。
+
+**如何選擇要儲存為 PDF 的頁面？**  
+使用 `PageIndex` 和 `PageCount` 的屬性 `PdfSaveOptions`。
+
+**Aspose.Cells 能有效處理大型 Excel 檔案嗎？**  
+是的，但優化資源使用對於有效處理較大的文件至關重要。
+
+**我可以轉換為 PDF 的頁數有限制嗎？**  
+該庫支援轉換文檔頁面限制內的任何範圍。
+
+**如果我是 .NET 程式設計新手，該如何開始使用 Aspose.Cells？**  
+首先安裝庫並瀏覽其文件以獲取教程和範例。
 
 ## 資源
 - [Aspose.Cells文檔](https://reference.aspose.com/cells/net/)

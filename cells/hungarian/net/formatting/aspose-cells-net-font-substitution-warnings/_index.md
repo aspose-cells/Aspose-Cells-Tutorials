@@ -134,16 +134,21 @@ Most már megtanultad, hogyan implementálhatsz betűtípus-helyettesítési fig
 Készen állsz? Próbáld ki ezt a megoldást a következő projektedben!
 
 ## GYIK szekció
-1. **Mi az a betűtípus-helyettesítési figyelmeztetés?**
-   - Egy értesítés, amely akkor jelenik meg, ha a megadott betűtípus nem érhető el, és helyette egy másikat használ a rendszer.
-2. **Miért érdemes az Aspose.Cells-t használni .NET-hez?**
-   - Robusztus eszközöket biztosít az Excel fájlok kezeléséhez és nagy pontosságú más formátumokba konvertálásához.
-3. **Kezelhetek más figyelmeztetéseket is a betűtípus-helyettesítésen kívül?**
-   - Igen, az Aspose.Cells különféle figyelmeztetési típusokat támogat; a visszahívási metódus kiterjeszthető, hogy szükség szerint kezelje ezeket.
-4. **Hogyan szerezhetek ideiglenes licencet teljes hozzáféréshez?**
-   - Ideiglenes engedélyt kell kérni [Aspose weboldala](https://purchase.aspose.com/temporary-license/).
-5. **Az Aspose.Cells kompatibilis az összes .NET verzióval?**
-   - Igen, különféle .NET környezeteket támogat; a kompatibilitási részletekért ellenőrizze a dokumentációt.
+
+**Mi az a betűtípus-helyettesítési figyelmeztetés?**  
+Egy értesítés, amely akkor jelenik meg, ha a megadott betűtípus nem érhető el, és helyette egy másikat használ a rendszer.
+
+**Miért érdemes az Aspose.Cells-t használni .NET-hez?**  
+Robusztus eszközöket biztosít az Excel fájlok kezeléséhez és nagy pontosságú más formátumokba konvertálásához.
+
+**Kezelhetek más figyelmeztetéseket is a betűtípus-helyettesítésen kívül?**  
+Igen, az Aspose.Cells különféle figyelmeztetési típusokat támogat; a visszahívási metódus kiterjeszthető, hogy szükség szerint kezelje ezeket.
+
+**Hogyan szerezhetek ideiglenes licencet teljes hozzáféréshez?**  
+Ideiglenes engedélyt kell kérni [Aspose weboldala](https://purchase.aspose.com/temporary-license/).
+
+**Az Aspose.Cells kompatibilis az összes .NET verzióval?**  
+Igen, különféle .NET környezeteket támogat; a kompatibilitási részletekért ellenőrizze a dokumentációt.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Cells .NET-hez referencia](https://reference.aspose.com/cells/net/)

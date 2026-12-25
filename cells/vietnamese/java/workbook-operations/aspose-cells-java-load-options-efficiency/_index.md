@@ -110,16 +110,21 @@ Bằng cách tận dụng các tùy chọn tải tùy chỉnh của Aspose.Cells
 Khám phá thêm các tính năng nâng cao của Aspose.Cells hoặc tích hợp vào dự án của bạn để tăng cường khả năng xử lý dữ liệu.
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào `LightCellsDataHandler` cải thiện hiệu suất?**
-   - Nó cho phép tùy chỉnh logic thăm viếng ô, giảm thiểu việc sử dụng bộ nhớ trong quá trình xử lý tập dữ liệu lớn.
-2. **Tôi có thể sử dụng Aspose.Cells trong dự án thương mại không?**
-   - Có, sau khi mua giấy phép phù hợp.
-3. **Những vấn đề thường gặp khi sử dụng LoadOptions là gì?**
-   - Đảm bảo đường dẫn và cấu hình đúng; cài đặt không chính xác có thể dẫn đến dữ liệu không được xử lý đúng cách.
-4. **Làm thế nào để xử lý các tập dữ liệu lớn mà không hết bộ nhớ?**
-   - Sử dụng `LightCellsDataHandler` để xử lý tế bào hiệu quả và quản lý tài nguyên hợp lý.
-5. **Aspose.Cells Java có phù hợp cho các ứng dụng thời gian thực không?**
-   - Có, khi được cấu hình với các thiết lập tối ưu, nó có thể xử lý dữ liệu hiệu quả trong các tình huống thời gian thực.
+
+**Làm thế nào `LightCellsDataHandler` cải thiện hiệu suất?**  
+Nó cho phép tùy chỉnh logic thăm viếng ô, giảm thiểu việc sử dụng bộ nhớ trong quá trình xử lý tập dữ liệu lớn.
+
+**Tôi có thể sử dụng Aspose.Cells trong dự án thương mại không?**  
+Có, sau khi mua giấy phép phù hợp.
+
+**Những vấn đề thường gặp khi sử dụng LoadOptions là gì?**  
+Đảm bảo đường dẫn và cấu hình đúng; cài đặt không chính xác có thể dẫn đến dữ liệu không được xử lý đúng cách.
+
+**Làm thế nào để xử lý các tập dữ liệu lớn mà không hết bộ nhớ?**  
+Sử dụng `LightCellsDataHandler` để xử lý tế bào hiệu quả và quản lý tài nguyên hợp lý.
+
+**Aspose.Cells Java có phù hợp cho các ứng dụng thời gian thực không?**  
+Có, khi được cấu hình với các thiết lập tối ưu, nó có thể xử lý dữ liệu hiệu quả trong các tình huống thời gian thực.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/java/)

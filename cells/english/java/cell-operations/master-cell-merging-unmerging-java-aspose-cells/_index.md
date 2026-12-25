@@ -182,23 +182,6 @@ In this tutorial, you've learned how to **java merge excel cells** to **create m
 - Try different cell ranges and observe how the layout changes.  
 - Explore the [Aspose documentation](https://reference.aspose.com/cells/java/) for more advanced features such as conditional formatting and formula insertion.
 
-## FAQ Section
-
-1. **Can I merge non‑contiguous cells using Aspose.Cells?**  
-   - No, only contiguous cell ranges can be merged.
-
-2. **How do I handle exceptions during merging or unmerging?**  
-   - Use try‑catch blocks to manage potential errors and ensure file integrity.
-
-3. **Is it possible to revert the merge operation without saving the file?**  
-   - Changes are immediate in memory but must be saved to persist them in the Excel file.
-
-4. **What if I encounter performance issues with large files?**  
-   - Consider using streams or updating your Aspose.Cells version for enhanced efficiency.
-
-5. **Where can I find more resources on Aspose.Cells functionalities?**  
-   - Visit the [Aspose documentation](https://reference.aspose.com/cells/java/) and explore community forums for support.
-
 ## Frequently Asked Questions
 
 **Q: Does Aspose.Cells support merging cells in password‑protected workbooks?**  
@@ -215,6 +198,21 @@ A: Use the `isMerged()` method on a `Cell` object to check if it belongs to a me
 
 **Q: How do I set the alignment of text inside a merged header?**  
 A: After merging, retrieve the top‑left cell and modify its `Style` property (e.g., `setHorizontalAlignment(HorizontalAlignmentType.CENTER)`).
+
+**Q: Can I merge non‑contiguous cells using Aspose.Cells?**  
+A: No, only contiguous cell ranges can be merged.
+
+**Q: How do I handle exceptions during merging or unmerging?**  
+A: Use try‑catch blocks to manage potential errors and ensure file integrity.
+
+**Q: Is it possible to revert the merge operation without saving the file?**  
+A: Changes are immediate in memory but must be saved to persist them in the Excel file.
+
+**Q: What if I encounter performance issues with large files?**  
+A: Consider using streams or updating your Aspose.Cells version for enhanced efficiency.
+
+**Q: Where can I find more resources on Aspose.Cells functionalities?**  
+A: Visit the [Aspose documentation](https://reference.aspose.com/cells/java/) and explore community forums for support.
 
 ## Resources
 - **Documentation:** Explore detailed guides at [Aspose Documentation](https://reference.aspose.com/cells/java/).

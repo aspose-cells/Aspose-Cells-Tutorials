@@ -132,16 +132,21 @@ Al utilizar Aspose.Cells en aplicaciones .NET:
 ¿Listo para dar el siguiente paso? ¡Implementa estas técnicas en tus proyectos hoy mismo!
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo puedo aplicar un estilo a varios rangos no contiguos?**
-   - Utilice el `Union` método para combinarlos y luego aplicar estilos como se muestra arriba.
-2. **¿Qué pasa si mi operación sindical devuelve rangos superpuestos?**
-   - El `Union` El método maneja las superposiciones fusionándolas en bloques contiguos.
-3. **¿Puedo aplicar formato condicional usando Aspose.Cells?**
-   - Sí, explora el `ConditionalFormatting` Clase para estilo avanzado basado en valores de celda.
-4. **¿Cómo manejo archivos Excel muy grandes con Aspose.Cells?**
-   - Considere procesar en lotes y optimizar su código para mejorar el rendimiento.
-5. **¿Es posible integrar operaciones de Aspose.Cells en una aplicación web?**
-   - Por supuesto, siempre que el entorno del servidor admita aplicaciones .NET.
+
+**¿Cómo puedo aplicar un estilo a varios rangos no contiguos?**  
+Utilice el `Union` método para combinarlos y luego aplicar estilos como se muestra arriba.
+
+**¿Qué pasa si mi operación sindical devuelve rangos superpuestos?**  
+El `Union` El método maneja las superposiciones fusionándolas en bloques contiguos.
+
+**¿Puedo aplicar formato condicional usando Aspose.Cells?**  
+Sí, explora el `ConditionalFormatting` Clase para estilo avanzado basado en valores de celda.
+
+**¿Cómo manejo archivos Excel muy grandes con Aspose.Cells?**  
+Considere procesar en lotes y optimizar su código para mejorar el rendimiento.
+
+**¿Es posible integrar operaciones de Aspose.Cells en una aplicación web?**  
+Por supuesto, siempre que el entorno del servidor admita aplicaciones .NET.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/cells/net/)

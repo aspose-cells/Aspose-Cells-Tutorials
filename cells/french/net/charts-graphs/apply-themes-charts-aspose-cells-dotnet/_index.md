@@ -131,16 +131,21 @@ Tout au long de ce guide, vous avez appris à exploiter Aspose.Cells pour .NET a
 Commencez à mettre en œuvre ces techniques dès aujourd’hui !
 
 ## Section FAQ
-1. **Comment démarrer avec Aspose.Cells pour .NET ?**
-   - Installez-le via NuGet, comme indiqué ci-dessus, et commencez par explorer sa documentation complète.
-2. **Puis-je appliquer des thèmes à toutes les séries de graphiques à la fois ?**
-   - Oui, itérer sur `chart.NSeries` pour appliquer des couleurs de thème sur plusieurs séries.
-3. **Quels formats de fichiers Aspose.Cells prend-il en charge pour les applications de thème ?**
-   - Il s'agit principalement de fichiers Excel (.xlsx), mais il prend également en charge divers autres formats.
-4. **Comment puis-je résoudre les problèmes de rendu des graphiques ?**
-   - Vérifiez la sortie de la console pour les erreurs, assurez-vous que vos chemins sont corrects et consultez la documentation Aspose.Cells pour obtenir des conseils.
-5. **Existe-t-il une communauté ou un forum de soutien pour obtenir de l'aide ?**
-   - Visite [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9) pour interagir avec d'autres utilisateurs et trouver des solutions.
+
+**Comment démarrer avec Aspose.Cells pour .NET ?**  
+Installez-le via NuGet, comme indiqué ci-dessus, et commencez par explorer sa documentation complète.
+
+**Puis-je appliquer des thèmes à toutes les séries de graphiques à la fois ?**  
+Oui, itérer sur `chart.NSeries` pour appliquer des couleurs de thème sur plusieurs séries.
+
+**Quels formats de fichiers Aspose.Cells prend-il en charge pour les applications de thème ?**  
+Il s'agit principalement de fichiers Excel (.xlsx), mais il prend également en charge divers autres formats.
+
+**Comment puis-je résoudre les problèmes de rendu des graphiques ?**  
+Vérifiez la sortie de la console pour les erreurs, assurez-vous que vos chemins sont corrects et consultez la documentation Aspose.Cells pour obtenir des conseils.
+
+**Existe-t-il une communauté ou un forum de soutien pour obtenir de l'aide ?**  
+Visite [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9) pour interagir avec d'autres utilisateurs et trouver des solutions.
 
 ## Ressources
 - **Documentation**: Explorez toutes les fonctionnalités d'Aspose.Cells sur [Documentation Aspose](https://reference.aspose.com/cells/net/).

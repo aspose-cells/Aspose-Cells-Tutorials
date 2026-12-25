@@ -158,20 +158,20 @@ Gotowy do rozpoczęcia? Zastosuj te kroki, aby zabezpieczyć swoje dokumenty Exc
 
 ## Sekcja FAQ
 
-1. **Czym jest XAdES w podpisach cyfrowych?**
-   - XAdES (XML Advanced Electronic Signatures) to otwarty standard podpisów elektronicznych zapewniający ulepszone funkcje bezpieczeństwa, w tym znaczniki czasu i identyfikację osoby podpisującej.
+**Czym jest XAdES w podpisach cyfrowych?**  
+XAdES (XML Advanced Electronic Signatures) to otwarty standard podpisów elektronicznych zapewniający ulepszone funkcje bezpieczeństwa, w tym znaczniki czasu i identyfikację osoby podpisującej.
 
-2. **Jak uzyskać plik certyfikatu PFX?**
-   - Certyfikat można wygenerować lub zakupić od zaufanego Urzędu Certyfikacji (CA).
+**Jak uzyskać plik certyfikatu PFX?**  
+Certyfikat można wygenerować lub zakupić od zaufanego Urzędu Certyfikacji (CA).
 
-3. **Czy mogę używać Aspose.Cells dla .NET na Linuksie?**
-   - Tak, o ile Twoje środowisko obsługuje .NET Core/5+.
+**Czy mogę używać Aspose.Cells dla .NET na Linuksie?**  
+Tak, o ile Twoje środowisko obsługuje .NET Core/5+.
 
-4. **Jakie są korzyści ze stosowania podpisów cyfrowych w plikach Excel?**
-   - Zapewniają integralność danych, uwierzytelniają sygnatariuszy i gwarantują niezaprzeczalność.
+**Jakie są korzyści ze stosowania podpisów cyfrowych w plikach Excel?**  
+Zapewniają integralność danych, uwierzytelniają sygnatariuszy i gwarantują niezaprzeczalność.
 
-5. **Czy można usunąć podpis cyfrowy z pliku Excel?**
-   - Po zastosowaniu podpisu usunięcie go bez zmiany zawartości pliku jest trudne; w razie potrzeby należy rozważyć ponowne podpisanie dokumentu z zaktualizowaną treścią.
+**Czy można usunąć podpis cyfrowy z pliku Excel?**  
+Po zastosowaniu podpisu usunięcie go bez zmiany zawartości pliku jest trudne; w razie potrzeby należy rozważyć ponowne podpisanie dokumentu z zaktualizowaną treścią.
 
 ## Zasoby
 

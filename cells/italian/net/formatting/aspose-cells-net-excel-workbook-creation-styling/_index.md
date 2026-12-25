@@ -147,16 +147,20 @@ In questo tutorial, hai imparato come creare istanze e formattare cartelle di la
 
 ## Sezione FAQ
 
-1. **Che cos'è Aspose.Cells per .NET?**
-   - Una libreria completa per la gestione programmatica dei file Excel in ambienti .NET.
-2. **Come faccio a installare Aspose.Cells per .NET?**
-   - Utilizza .NET CLI o NuGet Package Manager per aggiungerlo come dipendenza al tuo progetto.
-3. **Posso usare Aspose.Cells senza licenza?**
-   - Sì, ma con funzionalità limitate. Valuta la possibilità di acquistare una licenza temporanea o a pagamento per sfruttare tutte le funzionalità.
-4. **Quali sono i problemi più comuni quando si utilizza Aspose.Cells?**
-   - Assicuratevi di disporre della versione corretta di .NET e che la libreria sia dotata della licenza corretta per sfruttare tutte le funzionalità.
-5. **Dove posso trovare supporto se riscontro problemi?**
-   - Visita il [Forum di Aspose](https://forum.aspose.com/c/cells/9) per il supporto della comunità e delle autorità.
+**Che cos'è Aspose.Cells per .NET?**  
+Una libreria completa per la gestione programmatica dei file Excel in ambienti .NET.
+
+**Come faccio a installare Aspose.Cells per .NET?**  
+Utilizza .NET CLI o NuGet Package Manager per aggiungerlo come dipendenza al tuo progetto.
+
+**Posso usare Aspose.Cells senza licenza?**  
+Sì, ma con funzionalità limitate. Valuta la possibilità di acquistare una licenza temporanea o a pagamento per sfruttare tutte le funzionalità.
+
+**Quali sono i problemi più comuni quando si utilizza Aspose.Cells?**  
+Assicuratevi di disporre della versione corretta di .NET e che la libreria sia dotata della licenza corretta per sfruttare tutte le funzionalità.
+
+**Dove posso trovare supporto se riscontro problemi?**  
+Visita il [Forum di Aspose](https://forum.aspose.com/c/cells/9) per il supporto della comunità e delle autorità.
 
 ## Risorse
 - [Documentazione](https://reference.aspose.com/cells/net/)

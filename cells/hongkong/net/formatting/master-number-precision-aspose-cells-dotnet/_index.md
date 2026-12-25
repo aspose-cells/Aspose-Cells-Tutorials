@@ -137,20 +137,20 @@ Aspose.Cells 提供免費試用，可使用臨時許可證啟動。為了延長�
 
 ## 常見問題部分
 
-1. **設定有效數字有什麼好處？**
-   - 它透過控制儲存多少有意義的數字來確保數值的準確性，減少捨入誤差和資料不一致。
+**設定有效數字有什麼好處？**  
+它透過控制儲存多少有意義的數字來確保數值的準確性，減少捨入誤差和資料不一致。
 
-2. **創建工作簿後我可以更改有效數字嗎？**
-   - 是的， `CellsHelper.SignificantDigits` 可以在儲存工作簿之前的任何時間點進行設定。
+**創建工作簿後我可以更改有效數字嗎？**  
+是的， `CellsHelper.SignificantDigits` 可以在儲存工作簿之前的任何時間點進行設定。
 
-3. **Aspose.Cells 如何有效率地處理大型 Excel 檔案？**
-   - 透過使用記憶體高效技術並允許分塊處理來有效地管理資源使用。
+**Aspose.Cells 如何有效率地處理大型 Excel 檔案？**  
+透過使用記憶體高效技術並允許分塊處理來有效地管理資源使用。
 
-4. **Aspose.Cells 是否與所有 .NET 版本相容？**
-   - 是的，它支援廣泛的 .NET Framework 和核心版本。
+**Aspose.Cells 是否與所有 .NET 版本相容？**  
+是的，它支援廣泛的 .NET Framework 和核心版本。
 
-5. **在哪裡可以找到更多關於 Aspose.Cells for .NET 的資源？**
-   - 訪問 [Aspose 文檔](https://reference.aspose.com/cells/net/) 並探索社區論壇以獲取更多指導。
+**在哪裡可以找到更多關於 Aspose.Cells for .NET 的資源？**  
+訪問 [Aspose 文檔](https://reference.aspose.com/cells/net/) 並探索社區論壇以獲取更多指導。
 
 ## 資源
 

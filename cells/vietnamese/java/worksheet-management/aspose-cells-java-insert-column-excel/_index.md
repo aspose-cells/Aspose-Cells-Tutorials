@@ -147,20 +147,21 @@ Hãy thử nghiệm thêm bằng cách khám phá các tính năng khác của A
 **Kêu gọi hành động**:Hãy thử triển khai giải pháp này vào dự án của bạn và khám phá toàn bộ tiềm năng của Aspose.Cells!
 
 ## Phần Câu hỏi thường gặp (H2)
-1. **Làm thế nào để xử lý các tệp Excel lớn bằng Aspose.Cells?**
-   - Sử dụng API phát trực tuyến và điều chỉnh cài đặt JVM để quản lý bộ nhớ tốt hơn.
-   
-2. **Tôi có thể sử dụng Aspose.Cells mà không cần giấy phép không?**
-   - Có, nhưng đầu ra sẽ có hình mờ đánh giá. Hãy cân nhắc việc mua giấy phép tạm thời hoặc mua.
 
-3. **Sự khác biệt giữa thiết lập Maven và Gradle cho Aspose.Cells là gì?**
-   - Cả hai đều quản lý các phụ thuộc; hãy lựa chọn dựa trên sở thích về hệ thống xây dựng của dự án bạn.
+**Làm thế nào để xử lý các tệp Excel lớn bằng Aspose.Cells?**  
+Sử dụng API phát trực tuyến và điều chỉnh cài đặt JVM để quản lý bộ nhớ tốt hơn.
 
-4. **Làm thế nào để tùy chỉnh logic chèn cột?**
-   - Sử dụng các phương pháp khác trong `Cells` lớp để thao tác cấu trúc sổ làm việc khi cần.
+**Tôi có thể sử dụng Aspose.Cells mà không cần giấy phép không?**  
+Có, nhưng đầu ra sẽ có hình mờ đánh giá. Hãy cân nhắc việc mua giấy phép tạm thời hoặc mua.
 
-5. **Có hạn chế nào khi chèn cột bằng Aspose.Cells không?**
-   - Đảm bảo giá trị ô và công thức được điều chỉnh chính xác sau khi chèn để tránh dữ liệu không nhất quán.
+**Sự khác biệt giữa thiết lập Maven và Gradle cho Aspose.Cells là gì?**  
+Cả hai đều quản lý các phụ thuộc; hãy lựa chọn dựa trên sở thích về hệ thống xây dựng của dự án bạn.
+
+**Làm thế nào để tùy chỉnh logic chèn cột?**  
+Sử dụng các phương pháp khác trong `Cells` lớp để thao tác cấu trúc sổ làm việc khi cần.
+
+**Có hạn chế nào khi chèn cột bằng Aspose.Cells không?**  
+Đảm bảo giá trị ô và công thức được điều chỉnh chính xác sau khi chèn để tránh dữ liệu không nhất quán.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/java/)

@@ -193,20 +193,20 @@ Redo att förbättra dina kunskaper om Excel-automatisering? Börja implementera
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Cells för .NET?**
-   - Ett kraftfullt bibliotek för att hantera Excel-filer i .NET-applikationer, som erbjuder ett brett utbud av funktioner.
+**Vad är Aspose.Cells för .NET?**  
+Ett kraftfullt bibliotek för att hantera Excel-filer i .NET-applikationer, som erbjuder ett brett utbud av funktioner.
 
-2. **Hur installerar jag Aspose.Cells för .NET?**
-   - Använd .NET CLI eller pakethanteraren som visas i installationsavsnittet ovan.
+**Hur installerar jag Aspose.Cells för .NET?**  
+Använd .NET CLI eller pakethanteraren som visas i installationsavsnittet ovan.
 
-3. **Kan jag använda Aspose.Cells gratis?**
-   - Ja, du kan börja med en gratis provperiod för att utforska dess funktioner.
+**Kan jag använda Aspose.Cells gratis?**  
+Ja, du kan börja med en gratis provperiod för att utforska dess funktioner.
 
-4. **Vad är ListObjects i Aspose.Cells?**
-   - De representerar tabeller i Excel-ark som du kan manipulera programmatiskt.
+**Vad är ListObjects i Aspose.Cells?**  
+De representerar tabeller i Excel-ark som du kan manipulera programmatiskt.
 
-5. **Hur optimerar jag prestandan när jag arbetar med stora arbetsböcker?**
-   - Följ de bästa metoderna som beskrivs under Prestandaöverväganden för effektiv minneshantering.
+**Hur optimerar jag prestandan när jag arbetar med stora arbetsböcker?**  
+Följ de bästa metoderna som beskrivs under Prestandaöverväganden för effektiv minneshantering.
 
 ## Resurser
 

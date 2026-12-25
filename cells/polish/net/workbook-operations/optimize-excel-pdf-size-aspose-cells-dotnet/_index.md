@@ -142,20 +142,20 @@ Gotowy, aby to wypróbować? Zacznij wdrażać te techniki w swoich projektach j
 
 ## Sekcja FAQ
 
-1. **Jaka jest główna zaleta korzystania z `MinimumSize` optymalizacja dla plików PDF?**
-   Zmniejsza rozmiar pliku, dzięki czemu można łatwiej przechowywać i udostępniać duże dokumenty Excela w formacie PDF.
+**Jaka jest główna zaleta korzystania z `MinimumSize` optymalizacja dla plików PDF?**  
+Zmniejsza rozmiar pliku, dzięki czemu można łatwiej przechowywać i udostępniać duże dokumenty Excela w formacie PDF.
 
-2. **Jak uzyskać tymczasową licencję na Aspose.Cells?**
-   Możesz poprosić o tymczasową licencję na oficjalnej stronie internetowej, aby przetestować wszystkie funkcje przed zakupem.
+**Jak uzyskać tymczasową licencję na Aspose.Cells?**  
+Możesz poprosić o tymczasową licencję na oficjalnej stronie internetowej, aby przetestować wszystkie funkcje przed zakupem.
 
-3. **Czy mogę dostosować inne aspekty pliku PDF poza jego rozmiarem?**
-   Tak, możesz dostosować ustawienia jakości i dodać dodatkowe opcje, takie jak osadzanie czcionek lub ustawianie uprawnień bezpieczeństwa.
+**Czy mogę dostosować inne aspekty pliku PDF poza jego rozmiarem?**  
+Tak, możesz dostosować ustawienia jakości i dodać dodatkowe opcje, takie jak osadzanie czcionek lub ustawianie uprawnień bezpieczeństwa.
 
-4. **Co się stanie, jeśli proces konwersji się nie powiedzie?**
-   Sprawdź ścieżki plików, upewnij się, że zależności są poprawnie zainstalowane i zweryfikuj konfigurację środowiska.
+**Co się stanie, jeśli proces konwersji się nie powiedzie?**  
+Sprawdź ścieżki plików, upewnij się, że zależności są poprawnie zainstalowane i zweryfikuj konfigurację środowiska.
 
-5. **Czy Aspose.Cells dla .NET nadaje się do zastosowań korporacyjnych?**
-   Zdecydowanie, jest on stworzony do wydajnej obsługi dużych ilości danych w środowisku produkcyjnym.
+**Czy Aspose.Cells dla .NET nadaje się do zastosowań korporacyjnych?**  
+Zdecydowanie, jest on stworzony do wydajnej obsługi dużych ilości danych w środowisku produkcyjnym.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/)

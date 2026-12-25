@@ -178,16 +178,20 @@ Workbook workbook = new Workbook("path/to/your/excel/file.xlsx", loadOptions);
 
 ## 常见问题解答部分
 
-1. **什么是 Aspose.Cells for Java？**
-   - 一个用于以编程方式管理 Excel 文件的强大库，提供文件操作和数据管理的广泛功能。
-2. **如何使用 Aspose.Cells 处理大型 Excel 文件？**
-   - 使用选择性加载技术来关注特定的工作表或单元格，优化内存使用情况。
-3. **Aspose.Cells 可以与其他软件系统集成吗？**
-   - 是的，它可以与数据库、Web 应用程序和数据可视化工具集成以增强功能。
-4. **使用 Aspose.Cells 时有哪些常见问题？**
-   - 常见问题包括不正确的文件路径或格式；确保您的配置符合工作簿规范。
-5. **在哪里可以找到有关 Aspose.Cells 的更多资源？**
-   - 访问 [Aspose 文档](https://reference.aspose.com/cells/java/) 以获得详细的指南和示例。
+**什么是 Aspose.Cells for Java？**  
+一个用于以编程方式管理 Excel 文件的强大库，提供文件操作和数据管理的广泛功能。
+
+**如何使用 Aspose.Cells 处理大型 Excel 文件？**  
+使用选择性加载技术来关注特定的工作表或单元格，优化内存使用情况。
+
+**Aspose.Cells 可以与其他软件系统集成吗？**  
+是的，它可以与数据库、Web 应用程序和数据可视化工具集成以增强功能。
+
+**使用 Aspose.Cells 时有哪些常见问题？**  
+常见问题包括不正确的文件路径或格式；确保您的配置符合工作簿规范。
+
+**在哪里可以找到有关 Aspose.Cells 的更多资源？**  
+访问 [Aspose 文档](https://reference.aspose.com/cells/java/) 以获得详细的指南和示例。
 
 ## 资源
 - **文档**： [了解更多](https://reference.aspose.com/cells/java/)

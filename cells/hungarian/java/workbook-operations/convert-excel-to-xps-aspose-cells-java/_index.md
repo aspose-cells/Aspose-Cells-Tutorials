@@ -139,20 +139,20 @@ Most már megtanultad, hogyan konvertálhatsz Excel fájlokat XPS formátumba az
 
 ## GYIK szekció
 
-1. **Mi az előnye az XPS-re konvertálásnak?**
-   - Az XPS egy fix elrendezésű formátum, amely ideális a dokumentumok platformfüggetlen, minőségi megjelenítésének megőrzésére.
-   
-2. **Több munkalapot is konvertálhatok egyszerre?**
-   - Igen, egy teljes munkafüzet mentése XPS-ként az összes munkalapot együttesen kezeli.
+**Mi az előnye az XPS-re konvertálásnak?**  
+Az XPS egy fix elrendezésű formátum, amely ideális a dokumentumok platformfüggetlen, minőségi megjelenítésének megőrzésére.
 
-3. **Hogyan kezeljem hatékonyan a nagy fájlokat?**
-   - Használjon memóriakezelési technikákat és optimalizálja a képbeállításokat a minőség és a teljesítmény egyensúlyban tartása érdekében.
+**Több munkalapot is konvertálhatok egyszerre?**  
+Igen, egy teljes munkafüzet mentése XPS-ként az összes munkalapot együttesen kezeli.
 
-4. **Az Aspose.Cells kompatibilis a .NET-tel?**
-   - Bár ez az oktatóanyag a Java nyelvre összpontosít, az Aspose.Cells zökkenőmentesen támogatja a .NET alkalmazásokat is.
+**Hogyan kezeljem hatékonyan a nagy fájlokat?**  
+Használjon memóriakezelési technikákat és optimalizálja a képbeállításokat a minőség és a teljesítmény egyensúlyban tartása érdekében.
 
-5. **Mi van, ha a kimeneti XPS fájlom túl nagy?**
-   - Állítsa be a felbontást és a tömörítést a `ImageOrPrintOptions` a fájlméret csökkentése a minőség feláldozása nélkül.
+**Az Aspose.Cells kompatibilis a .NET-tel?**  
+Bár ez az oktatóanyag a Java nyelvre összpontosít, az Aspose.Cells zökkenőmentesen támogatja a .NET alkalmazásokat is.
+
+**Mi van, ha a kimeneti XPS fájlom túl nagy?**  
+Állítsa be a felbontást és a tömörítést a `ImageOrPrintOptions` a fájlméret csökkentése a minőség feláldozása nélkül.
 
 ## Erőforrás
 

@@ -189,15 +189,19 @@ Prêt à plonger plus profondément ? Visitez le [Documentation Aspose](https:/
 
 ## Section FAQ
 
-1. **Comment charger un fichier Excel sans spécifier son chemin ?**
-   - Utilisez des flux ou des URL au lieu de chemins de fichiers directs.
-2. **Aspose.Cells peut-il gérer efficacement des fichiers Excel très volumineux ?**
-   - Oui, il est optimisé pour les performances avec de grands ensembles de données, mais tenez compte des meilleures pratiques de gestion de la mémoire.
-3. **Quels sont les pièges courants lors de la configuration de tableaux croisés dynamiques ?**
-   - Assurez-vous que les index de champ correspondent à votre structure de données et évitez de définir des options conflictuelles (par exemple, trier et filtrer sur le même champ).
-4. **Comment résoudre les erreurs de licence dans Aspose.Cells ?**
-   - Vérifiez le chemin d'accès à votre fichier de licence ou contactez le support Aspose pour obtenir de l'aide.
-5. **Puis-je utiliser Aspose.Cells avec d’autres frameworks Java comme Spring Boot ?**
-   - Absolument ! Il s'intègre parfaitement à divers environnements et frameworks Java.
+**Comment charger un fichier Excel sans spécifier son chemin ?**  
+Utilisez des flux ou des URL au lieu de chemins de fichiers directs.
+
+**Aspose.Cells peut-il gérer efficacement des fichiers Excel très volumineux ?**  
+Oui, il est optimisé pour les performances avec de grands ensembles de données, mais tenez compte des meilleures pratiques de gestion de la mémoire.
+
+**Quels sont les pièges courants lors de la configuration de tableaux croisés dynamiques ?**  
+Assurez-vous que les index de champ correspondent à votre structure de données et évitez de définir des options conflictuelles (par exemple, trier et filtrer sur le même champ).
+
+**Comment résoudre les erreurs de licence dans Aspose.Cells ?**  
+Vérifiez le chemin d'accès à votre fichier de licence ou contactez le support Aspose pour obtenir de l'aide.
+
+**Puis-je utiliser Aspose.Cells avec d’autres frameworks Java comme Spring Boot ?**  
+Absolument ! Il s'intègre parfaitement à divers environnements et frameworks Java.
 
 Explorez-en davantage sur [Ressources officielles d'Aspose](https://releases.aspose.com/cells/java/) et si vous avez besoin d'aide, n'hésitez pas à demander à la communauté sur leur [forum d'assistance](https://forum.aspose.com/c/cells/9)Bon codage !

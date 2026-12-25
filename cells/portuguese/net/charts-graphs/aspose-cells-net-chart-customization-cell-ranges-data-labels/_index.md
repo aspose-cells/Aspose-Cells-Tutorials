@@ -132,20 +132,20 @@ Experimente implementar essas técnicas e veja como elas podem aprimorar seus ap
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.Cells para .NET?**
-   - Uma biblioteca poderosa para gerenciar e manipular arquivos do Excel programaticamente com suporte para vários recursos, incluindo personalização de gráficos.
+**O que é Aspose.Cells para .NET?**  
+Uma biblioteca poderosa para gerenciar e manipular arquivos do Excel programaticamente com suporte para vários recursos, incluindo personalização de gráficos.
 
-2. **Como configuro uma licença temporária para o Aspose.Cells?**
-   - Você pode solicitar uma licença temporária através do [Site Aspose](https://purchase.aspose.com/temporary-license/).
+**Como configuro uma licença temporária para o Aspose.Cells?**  
+Você pode solicitar uma licença temporária através do [Site Aspose](https://purchase.aspose.com/temporary-license/).
 
-3. **Posso usar o Aspose.Cells para criar gráficos do zero?**
-   - Sim, você pode criar e manipular programaticamente gráficos do Excel usando o Aspose.Cells.
+**Posso usar o Aspose.Cells para criar gráficos do zero?**  
+Sim, você pode criar e manipular programaticamente gráficos do Excel usando o Aspose.Cells.
 
-4. **Quais são alguns problemas comuns de desempenho com o Aspose.Cells?**
-   - O manuseio de arquivos grandes e o uso de memória podem afetar o desempenho; é recomendável otimizar seu código para maior eficiência.
+**Quais são alguns problemas comuns de desempenho com o Aspose.Cells?**  
+O manuseio de arquivos grandes e o uso de memória podem afetar o desempenho; é recomendável otimizar seu código para maior eficiência.
 
-5. **Como soluciono problemas de exibição de rótulos de dados no meu gráfico?**
-   - Certifique-se de que o intervalo de células especificado esteja correto, verifique se `ShowCellRange` está definido como verdadeiro e verifique o nome da planilha usada no `LinkedSource`.
+**Como soluciono problemas de exibição de rótulos de dados no meu gráfico?**  
+Certifique-se de que o intervalo de células especificado esteja correto, verifique se `ShowCellRange` está definido como verdadeiro e verifique o nome da planilha usada no `LinkedSource`.
 
 ## Recursos
 

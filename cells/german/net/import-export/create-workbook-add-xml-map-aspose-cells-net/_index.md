@@ -153,20 +153,20 @@ In diesem Tutorial haben Sie gelernt, wie Sie mit Aspose.Cells für .NET eine ne
 
 ## FAQ-Bereich (H2)
 
-1. **Wie verarbeite ich große XML-Dateien mit Aspose.Cells?**
-   - Erwägen Sie, größere XML-Dateien in kleinere Teile aufzuteilen oder den Ladevorgang zu optimieren, um den Speicher effizient zu verwalten.
+**Wie verarbeite ich große XML-Dateien mit Aspose.Cells?**  
+Erwägen Sie, größere XML-Dateien in kleinere Teile aufzuteilen oder den Ladevorgang zu optimieren, um den Speicher effizient zu verwalten.
 
-2. **Kann ich eine vorhandene Arbeitsmappe mit Aspose.Cells ändern?**
-   - Ja, Sie können Arbeitsmappen öffnen und bearbeiten, indem Sie sie laden mit `Workbook.Load()` Methode, bevor Sie neue Daten hinzufügen.
+**Kann ich eine vorhandene Arbeitsmappe mit Aspose.Cells ändern?**  
+Ja, Sie können Arbeitsmappen öffnen und bearbeiten, indem Sie sie laden mit `Workbook.Load()` Methode, bevor Sie neue Daten hinzufügen.
 
-3. **Ist es möglich, mehrere XML-Dateien in einer Arbeitsmappe abzubilden?**
-   - Absolut! Sie können beliebig viele XML-Karten hinzufügen, indem Sie `XmlMaps.Add()` Methode für jede Datei.
+**Ist es möglich, mehrere XML-Dateien in einer Arbeitsmappe abzubilden?**  
+Absolut! Sie können beliebig viele XML-Karten hinzufügen, indem Sie `XmlMaps.Add()` Methode für jede Datei.
 
-4. **Was passiert, wenn mein XML-Dateipfad falsch ist?**
-   - Die Bibliothek löst eine Ausnahme aus. Stellen Sie daher sicher, dass die Pfade korrekt und zugänglich sind, bevor Sie Ihren Code ausführen.
+**Was passiert, wenn mein XML-Dateipfad falsch ist?**  
+Die Bibliothek löst eine Ausnahme aus. Stellen Sie daher sicher, dass die Pfade korrekt und zugänglich sind, bevor Sie Ihren Code ausführen.
 
-5. **Kann ich Aspose.Cells ohne Lizenz verwenden?**
-   - Sie können die Bibliothek mit gewissen Einschränkungen im Evaluierungsmodus ausführen. Durch die Beantragung einer temporären Lizenz oder den Kauf einer Lizenz werden diese Einschränkungen aufgehoben.
+**Kann ich Aspose.Cells ohne Lizenz verwenden?**  
+Sie können die Bibliothek mit gewissen Einschränkungen im Evaluierungsmodus ausführen. Durch die Beantragung einer temporären Lizenz oder den Kauf einer Lizenz werden diese Einschränkungen aufgehoben.
 
 ## Ressourcen
 

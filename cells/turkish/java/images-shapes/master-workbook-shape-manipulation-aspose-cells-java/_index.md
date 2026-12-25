@@ -177,20 +177,20 @@ Java tabanlı Excel otomasyon becerilerinizi bir üst seviyeye taşımaya hazır
 
 ## SSS Bölümü
 
-1. **Java için Aspose.Cells ne için kullanılır?**  
-   Java uygulamalarında Excel dosyalarını programlı olarak oluşturmak, düzenlemek ve dönüştürmek için bir kütüphanedir.
+**Java için Aspose.Cells ne için kullanılır?**  
+Java uygulamalarında Excel dosyalarını programlı olarak oluşturmak, düzenlemek ve dönüştürmek için bir kütüphanedir.
 
-2. **Aspose.Cells kullanarak Excel çalışma sayfasına farklı şekiller nasıl eklerim?**  
-   Şu yöntemleri kullanın: `addTextBox()`, `addChart()`, veya `addPicture()` çalışma kağıdının şekil koleksiyonunda.
+**Aspose.Cells kullanarak Excel çalışma sayfasına farklı şekiller nasıl eklerim?**  
+Şu yöntemleri kullanın: `addTextBox()`, `addChart()`, veya `addPicture()` çalışma kağıdının şekil koleksiyonunda.
 
-3. **Aspose.Cells ile büyük Excel dosyalarını yönetebilir miyim?**  
-   Evet, ancak en iyi performansı elde etmek için belleği etkili bir şekilde yönetin ve işlemleri parçalar halinde yapmayı düşünün.
+**Aspose.Cells ile büyük Excel dosyalarını yönetebilir miyim?**  
+Evet, ancak en iyi performansı elde etmek için belleği etkili bir şekilde yönetin ve işlemleri parçalar halinde yapmayı düşünün.
 
-4. **Aspose.Cells ile ilgili sorunlarla karşılaşırsam destek alabileceğim bir yer var mı?**  
-   Kesinlikle! Ziyaret edin [Aspose forumları](https://forum.aspose.com/c/cells/9) Topluluk yardımı için veya destek ekibiyle iletişime geçin.
+**Aspose.Cells ile ilgili sorunlarla karşılaşırsam destek alabileceğim bir yer var mı?**  
+Kesinlikle! Ziyaret edin [Aspose forumları](https://forum.aspose.com/c/cells/9) Topluluk yardımı için veya destek ekibiyle iletişime geçin.
 
-5. **Aspose.Cells'in kurumsal uygulamalardaki yaygın kullanımları nelerdir?**  
-   Genellikle rapor oluşturma, veri analizi ve Excel dosyası kullanımı gerektiren sistem entegrasyonları için kullanılır.
+**Aspose.Cells'in kurumsal uygulamalardaki yaygın kullanımları nelerdir?**  
+Genellikle rapor oluşturma, veri analizi ve Excel dosyası kullanımı gerektiren sistem entegrasyonları için kullanılır.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/java/)

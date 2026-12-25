@@ -137,20 +137,21 @@ En este tutorial, aprendió a proteger sus archivos de Excel mediante cifrado ro
 continuación, explore más funciones de Aspose.Cells o intégrelo más en sus aplicaciones para obtener capacidades mejoradas de gestión de documentos.
 
 ## Sección de preguntas frecuentes (H2)
-1. **¿Qué es el cifrado fuerte?**
-   - El cifrado fuerte se refiere al uso de algoritmos complejos y longitudes de clave para proteger los datos, lo que dificulta que partes no autorizadas descifren el contenido.
 
-2. **¿Cómo obtengo una licencia temporal para Aspose.Cells?**
-   - Visita [Página de licencia temporal de Aspose](https://purchase.aspose.com/temporary-license/) para solicitar una versión de prueba con acceso completo a las funciones.
+**¿Qué es el cifrado fuerte?**  
+El cifrado fuerte se refiere al uso de algoritmos complejos y longitudes de clave para proteger los datos, lo que dificulta que partes no autorizadas descifren el contenido.
 
-3. **¿Puedo usar Aspose.Cells en proyectos .NET Core?**
-   - Sí, Aspose.Cells es compatible con aplicaciones .NET Framework y .NET Core.
+**¿Cómo obtengo una licencia temporal para Aspose.Cells?**  
+Visita [Página de licencia temporal de Aspose](https://purchase.aspose.com/temporary-license/) para solicitar una versión de prueba con acceso completo a las funciones.
 
-4. **¿Cuáles son los errores comunes al utilizar el cifrado con Aspose.Cells?**
-   - Los problemas comunes incluyen rutas de archivos incorrectas o referencias de DLL faltantes: asegúrese de que la configuración de su proyecto sea correcta.
+**¿Puedo usar Aspose.Cells en proyectos .NET Core?**  
+Sí, Aspose.Cells es compatible con aplicaciones .NET Framework y .NET Core.
 
-5. **¿Cómo mejorar la seguridad de los archivos de Excel al establecer una contraseña?**
-   - Una contraseña restringe el acceso al archivo y requiere autenticación antes de poder abrirlo o modificarlo.
+**¿Cuáles son los errores comunes al utilizar el cifrado con Aspose.Cells?**  
+Los problemas comunes incluyen rutas de archivos incorrectas o referencias de DLL faltantes: asegúrese de que la configuración de su proyecto sea correcta.
+
+**¿Cómo mejorar la seguridad de los archivos de Excel al establecer una contraseña?**  
+Una contraseña restringe el acceso al archivo y requiere autenticación antes de poder abrirlo o modificarlo.
 
 ## Recursos
 - [Documentación de Aspose.Cells](https://reference.aspose.com/cells/net/)

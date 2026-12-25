@@ -158,16 +158,21 @@ W tym samouczku nauczyłeś się, jak używać Aspose.Cells Java do ładowania s
 Odkryj więcej, zagłębiając się w inne funkcje biblioteki Aspose.Cells lub integrując ją z różnymi systemami, aby uzyskać kompleksowe rozwiązania do zarządzania danymi. Wypróbuj tę implementację już dziś, aby zobaczyć, jak Aspose.Cells Java może przekształcić Twoje zadania związane z obsługą danych!
 
 ## Sekcja FAQ
-1. **Jak obsługiwać duże zbiory danych za pomocą Aspose.Cells?**
-   - Wykorzystaj przetwarzanie wsadowe i zoptymalizuj wykorzystanie pamięci, ładując tylko niezbędne komponenty.
-2. **Czy mogę używać Aspose.Cells z innymi językami programowania?**
-   - Tak, Aspose oferuje biblioteki dla .NET, Pythona, C++ i innych.
-3. **Jakie są główne zalety korzystania z Aspose.Cells Java w porównaniu z ręczną pracą w programie Excel?**
-   - Automatyzacja oszczędza czas, zmniejsza liczbę błędów i zwiększa skalowalność zadań związanych z przetwarzaniem danych.
-4. **Czy korzystanie z Aspose.Cells Java wiąże się z kosztami?**
-   - Bezpłatna wersja próbna jest dostępna w celach ewaluacyjnych. Do dłuższego użytkowania możesz kupić lub nabyć tymczasową licencję.
-5. **Jak rozwiązywać problemy występujące podczas grupowania pól przestawnych?**
-   - Upewnij się, że formaty dat są poprawne i indeksy arkuszy kalkulacyjnych są prawidłowe. Sprawdź dokumentację API pod kątem typowych błędów.
+
+**Jak obsługiwać duże zbiory danych za pomocą Aspose.Cells?**  
+Wykorzystaj przetwarzanie wsadowe i zoptymalizuj wykorzystanie pamięci, ładując tylko niezbędne komponenty.
+
+**Czy mogę używać Aspose.Cells z innymi językami programowania?**  
+Tak, Aspose oferuje biblioteki dla .NET, Pythona, C++ i innych.
+
+**Jakie są główne zalety korzystania z Aspose.Cells Java w porównaniu z ręczną pracą w programie Excel?**  
+Automatyzacja oszczędza czas, zmniejsza liczbę błędów i zwiększa skalowalność zadań związanych z przetwarzaniem danych.
+
+**Czy korzystanie z Aspose.Cells Java wiąże się z kosztami?**  
+Bezpłatna wersja próbna jest dostępna w celach ewaluacyjnych. Do dłuższego użytkowania możesz kupić lub nabyć tymczasową licencję.
+
+**Jak rozwiązywać problemy występujące podczas grupowania pól przestawnych?**  
+Upewnij się, że formaty dat są poprawne i indeksy arkuszy kalkulacyjnych są prawidłowe. Sprawdź dokumentację API pod kątem typowych błędów.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/java/)

@@ -219,20 +219,20 @@ Becerilerinizi daha da geliştirmek için Aspose.Cells tarafından sunulan ek i�
 
 ## SSS Bölümü (H2)
 
-1. **Java için Aspose.Cells'i nasıl yüklerim?**
-   - Bağımlılığı eklemek ve projenizi buna göre yapılandırmak için Maven veya Gradle'ı kullanın.
+**Java için Aspose.Cells'i nasıl yüklerim?**  
+Bağımlılığı eklemek ve projenizi buna göre yapılandırmak için Maven veya Gradle'ı kullanın.
 
-2. **Tek bir hücre aralığına birden fazla doğrulama uygulayabilir miyim?**
-   - Evet, aynı içinde birden fazla doğrulama kuralı tanımlayabilirsiniz `ValidationCollection`.
+**Tek bir hücre aralığına birden fazla doğrulama uygulayabilir miyim?**  
+Evet, aynı içinde birden fazla doğrulama kuralı tanımlayabilirsiniz `ValidationCollection`.
 
-3. **Aspose.Cells kullanılarak hangi veri türleri doğrulanabilir?**
-   - Çeşitli doğrulama türlerine yönelik yerleşik destekle tarihleri, saatleri, sayıları, listeleri ve daha fazlasını doğrulayın.
+**Aspose.Cells kullanılarak hangi veri türleri doğrulanabilir?**  
+Çeşitli doğrulama türlerine yönelik yerleşik destekle tarihleri, saatleri, sayıları, listeleri ve daha fazlasını doğrulayın.
 
-4. **Java'da büyük Excel dosyalarını nasıl verimli bir şekilde kullanabilirim?**
-   - Hücreleri toplu olarak işleyerek ve bellek kullanımını dikkatli bir şekilde yöneterek kodunuzu optimize edin.
+**Java'da büyük Excel dosyalarını nasıl verimli bir şekilde kullanabilirim?**  
+Hücreleri toplu olarak işleyerek ve bellek kullanımını dikkatli bir şekilde yöneterek kodunuzu optimize edin.
 
-5. **Java için Aspose.Cells kullanırken herhangi bir sınırlama var mı?**
-   - Güçlü olmasına rağmen, ticari kullanım için lisanslama gerekliliklerini aklınızda bulundurun ve belirli özellik desteği için kütüphanenin belgelerini kontrol edin.
+**Java için Aspose.Cells kullanırken herhangi bir sınırlama var mı?**  
+Güçlü olmasına rağmen, ticari kullanım için lisanslama gerekliliklerini aklınızda bulundurun ve belirli özellik desteği için kütüphanenin belgelerini kontrol edin.
 
 ## Kaynaklar
 

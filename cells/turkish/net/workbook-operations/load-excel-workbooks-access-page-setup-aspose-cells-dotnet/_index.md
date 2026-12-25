@@ -135,16 +135,21 @@ Bu öğreticiyi takip ederek, Aspose.Cells for .NET kullanarak Excel çalışma 
 Yeni edindiğiniz bilgileri uygulamaya koymaya hazır mısınız? Aspose.Cells'e daha derinlemesine dalın ve Excel işleme yeteneklerinizi nasıl dönüştürebileceğini görün!
 
 ## SSS Bölümü
-1. **Aspose.Cells for .NET nedir?**
-   - Geliştiricilerin Microsoft Office'i yüklemeye ihtiyaç duymadan Excel dosyalarıyla programlı bir şekilde çalışmasına olanak tanıyan güçlü bir kütüphane.
-2. **Projemde geçici lisansı nasıl uygulayabilirim?**
-   - Talimatları izleyin [Aspose web sitesi](https://purchase.aspose.com/temporary-license/) Geçici lisans dosyasını almak ve uygulamak.
-3. **Aspose.Cells büyük Excel dosyalarıyla verimli bir şekilde çalışabilir mi?**
-   - Evet, yüksek performans için tasarlanmıştır, ancak ihtiyaç duyulmadığında nesneleri elden çıkararak belleği her zaman etkili bir şekilde yönettiğinizden emin olun.
-4. **Aspose.Cells'de PageSetup özelliklerini kullanmanın başlıca faydaları nelerdir?**
-   - Belgelerin yazdırıldığında veya ekranda görüntülendiğinde nasıl görüneceği konusunda hassas kontrol olanağı sağlarlar ve bu da onları profesyonel raporlar ve sunumlar için ideal hale getirir.
-5. **Aspose.Cells ile çalışırken kaynak kullanımını nasıl optimize edebilirim?**
-   - Bellek yönetimi tekniklerini kullanın, yalnızca gerekli çalışma kitaplarını yükleyin ve yükü en aza indirmek için özelliklere stratejik olarak erişin.
+
+**Aspose.Cells for .NET nedir?**  
+Geliştiricilerin Microsoft Office'i yüklemeye ihtiyaç duymadan Excel dosyalarıyla programlı bir şekilde çalışmasına olanak tanıyan güçlü bir kütüphane.
+
+**Projemde geçici lisansı nasıl uygulayabilirim?**  
+Talimatları izleyin [Aspose web sitesi](https://purchase.aspose.com/temporary-license/) Geçici lisans dosyasını almak ve uygulamak.
+
+**Aspose.Cells büyük Excel dosyalarıyla verimli bir şekilde çalışabilir mi?**  
+Evet, yüksek performans için tasarlanmıştır, ancak ihtiyaç duyulmadığında nesneleri elden çıkararak belleği her zaman etkili bir şekilde yönettiğinizden emin olun.
+
+**Aspose.Cells'de PageSetup özelliklerini kullanmanın başlıca faydaları nelerdir?**  
+Belgelerin yazdırıldığında veya ekranda görüntülendiğinde nasıl görüneceği konusunda hassas kontrol olanağı sağlarlar ve bu da onları profesyonel raporlar ve sunumlar için ideal hale getirir.
+
+**Aspose.Cells ile çalışırken kaynak kullanımını nasıl optimize edebilirim?**  
+Bellek yönetimi tekniklerini kullanın, yalnızca gerekli çalışma kitaplarını yükleyin ve yükü en aza indirmek için özelliklere stratejik olarak erişin.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/)

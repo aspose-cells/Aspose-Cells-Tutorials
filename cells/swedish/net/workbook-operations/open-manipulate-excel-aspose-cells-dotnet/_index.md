@@ -130,16 +130,21 @@ Du har lärt dig hur du använder Aspose.Cells för .NET för att öppna Excel-f
 **Försök att implementera den här lösningen i ditt nästa projekt!**
 
 ## FAQ-sektion
-1. **Vad är skillnaden mellan att läsa Excel-filer och textfiler med C#?**
-   - Att läsa Excel-filer innebär att analysera celldata och formler, medan textfiler bearbetas som vanliga strängar.
-2. **Kan Aspose.Cells hantera stora Excel-filer effektivt?**
-   - Ja, den är optimerad för prestanda med alternativ för att arbeta med specifika ark eller celler.
-3. **Vad behöver jag för att börja använda Aspose.Cells i mitt projekt?**
-   - Installera paketet via NuGet och se till att du har en .NET-miljö konfigurerad.
-4. **Kostar det något att använda Aspose.Cells?**
-   - En gratis provperiod är tillgänglig, men alla funktioner kräver köp av en licens eller anskaffning av en tillfällig.
-5. **Hur kan jag hantera fel när jag öppnar filer med Aspose.Cells?**
-   - Använd try-catch-block för att hantera undantag och se till att din applikation kan hantera problem med filåtkomst på ett smidigt sätt.
+
+**Vad är skillnaden mellan att läsa Excel-filer och textfiler med C#?**  
+Att läsa Excel-filer innebär att analysera celldata och formler, medan textfiler bearbetas som vanliga strängar.
+
+**Kan Aspose.Cells hantera stora Excel-filer effektivt?**  
+Ja, den är optimerad för prestanda med alternativ för att arbeta med specifika ark eller celler.
+
+**Vad behöver jag för att börja använda Aspose.Cells i mitt projekt?**  
+Installera paketet via NuGet och se till att du har en .NET-miljö konfigurerad.
+
+**Kostar det något att använda Aspose.Cells?**  
+En gratis provperiod är tillgänglig, men alla funktioner kräver köp av en licens eller anskaffning av en tillfällig.
+
+**Hur kan jag hantera fel när jag öppnar filer med Aspose.Cells?**  
+Använd try-catch-block för att hantera undantag och se till att din applikation kan hantera problem med filåtkomst på ett smidigt sätt.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/cells/net/)

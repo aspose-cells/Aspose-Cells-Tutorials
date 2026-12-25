@@ -145,16 +145,21 @@ Hai imparato con successo come eseguire il rendering di pagine sequenziali limit
 - Esplora altre funzionalità di Aspose.Cells come la manipolazione dei dati e la generazione di grafici.
 
 ## Sezione FAQ
-1. **Come posso eseguire il rendering di pagine non sequenziali?**
-   - Usa più `ImageOrPrintOptions` configurazioni e scorrerle in loop per ottenere un rendering non sequenziale.
-2. **Posso usare questo metodo con file Excel di grandi dimensioni?**
-   - Sì, ma assicurati che le risorse del sistema siano adeguate per gestire in modo efficiente cartelle di lavoro di grandi dimensioni.
-3. **È possibile eseguire il rendering in formati diversi da PNG?**
-   - Assolutamente! Aspose.Cells supporta diversi formati immagine come JPEG e BMP.
-4. **Cosa succede se riscontro un errore di rendering?**
-   - Controlla le impostazioni di layout di pagina della cartella di lavoro e assicurati che corrispondano alle opzioni di rendering.
-5. **Come posso ottimizzare ulteriormente le prestazioni?**
-   - Provate a sperimentare i parametri di memoria della JVM e valutate la possibilità di suddividere le cartelle di lavoro di grandi dimensioni in parti più piccole per l'elaborazione.
+
+**Come posso eseguire il rendering di pagine non sequenziali?**  
+Usa più `ImageOrPrintOptions` configurazioni e scorrerle in loop per ottenere un rendering non sequenziale.
+
+**Posso usare questo metodo con file Excel di grandi dimensioni?**  
+Sì, ma assicurati che le risorse del sistema siano adeguate per gestire in modo efficiente cartelle di lavoro di grandi dimensioni.
+
+**È possibile eseguire il rendering in formati diversi da PNG?**  
+Assolutamente! Aspose.Cells supporta diversi formati immagine come JPEG e BMP.
+
+**Cosa succede se riscontro un errore di rendering?**  
+Controlla le impostazioni di layout di pagina della cartella di lavoro e assicurati che corrispondano alle opzioni di rendering.
+
+**Come posso ottimizzare ulteriormente le prestazioni?**  
+Provate a sperimentare i parametri di memoria della JVM e valutate la possibilità di suddividere le cartelle di lavoro di grandi dimensioni in parti più piccole per l'elaborazione.
 
 ## Risorse
 - [Documentazione](https://reference.aspose.com/cells/java/)

@@ -146,20 +146,20 @@ Sie beherrschen nun die Grundlagen der Handhabung von ODS-Dateien mit Aspose.Cel
 
 ## FAQ-Bereich
 
-1. **Wie installiere ich Aspose.Cells auf verschiedenen IDEs?**
-   Sie können entweder die .NET-CLI oder die Paket-Manager-Konsole in Visual Studio verwenden, um das Paket hinzuzufügen.
+**Wie installiere ich Aspose.Cells auf verschiedenen IDEs?**  
+Sie können entweder die .NET-CLI oder die Paket-Manager-Konsole in Visual Studio verwenden, um das Paket hinzuzufügen.
 
-2. **Kann ich mehrere Diagramme in einer einzigen ODS-Datei verarbeiten?**
-   Ja, iterieren über `worksheet.Charts` um auf alle verfügbaren Diagramme zuzugreifen.
+**Kann ich mehrere Diagramme in einer einzigen ODS-Datei verarbeiten?**  
+Ja, iterieren über `worksheet.Charts` um auf alle verfügbaren Diagramme zuzugreifen.
 
-3. **Was passiert, wenn der Diagrammindex außerhalb des Bereichs liegt?**
-   Es wird eine Ausnahme ausgelöst. Stellen Sie sicher, dass Ihre Indizes innerhalb der Grenzen der Sammlung liegen.
+**Was passiert, wenn der Diagrammindex außerhalb des Bereichs liegt?**  
+Es wird eine Ausnahme ausgelöst. Stellen Sie sicher, dass Ihre Indizes innerhalb der Grenzen der Sammlung liegen.
 
-4. **Wie verwalte ich große Dateien mit Aspose.Cells?**
-   Optimieren Sie, indem Sie nur die notwendigen Teile laden und Objekte umgehend entsorgen.
+**Wie verwalte ich große Dateien mit Aspose.Cells?**  
+Optimieren Sie, indem Sie nur die notwendigen Teile laden und Objekte umgehend entsorgen.
 
-5. **Gibt es eine Möglichkeit, Ausnahmen bei der Diagrammverarbeitung zu behandeln?**
-   Implementieren Sie Try-Catch-Blöcke um Ihren Code herum, um eine robuste Fehlerbehandlung zu gewährleisten.
+**Gibt es eine Möglichkeit, Ausnahmen bei der Diagrammverarbeitung zu behandeln?**  
+Implementieren Sie Try-Catch-Blöcke um Ihren Code herum, um eine robuste Fehlerbehandlung zu gewährleisten.
 
 ## Ressourcen
 - [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/)

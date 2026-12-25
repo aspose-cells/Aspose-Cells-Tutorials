@@ -107,16 +107,22 @@ To ensure optimal performance when using Aspose.Cells Java:
 This guide covered how to copy multiple columns within a worksheet using Aspose.Cells Java, from setting up your environment to implementing the code. Automate repetitive tasks in Excel and streamline your data management processes.
 **Next Steps**: Explore other features of Aspose.Cells for Java, such as conditional formatting or chart creation, to enhance your Excel automation skills further.
 ## FAQ Section
-1. **How do I resolve errors when copying columns?**
-   - Ensure the source and destination indices are correct and within the bounds of available data.
-2. **Can I copy columns across different worksheets with Aspose.Cells?**
-   - Yes, by accessing another worksheet's `Cells` collection similarly to how we accessed the "Columns" sheet.
-3. **What should I do if my copied columns contain formulas that need updating?**
-   - Recalculate or refresh dependent cells after copying using workbook methods like `calculateFormula()`.
-4. **Is there a limit on the number of columns I can copy?**
-   - Generally, no hard limit exists except for memory constraints and Excel's column limits (e.g., 16,384 in modern versions).
-5. **How do I integrate this functionality into an existing Java application?**
-   - Import Aspose.Cells classes, initialize a `Workbook` object with your file path, and apply the methods as demonstrated.
+
+**How do I resolve errors when copying columns?**  
+Ensure the source and destination indices are correct and within the bounds of available data.
+
+**Can I copy columns across different worksheets with Aspose.Cells?**  
+Yes, by accessing another worksheet's `Cells` collection similarly to how we accessed the "Columns" sheet.
+
+**What should I do if my copied columns contain formulas that need updating?**  
+Recalculate or refresh dependent cells after copying using workbook methods like `calculateFormula()`.
+
+**Is there a limit on the number of columns I can copy?**  
+Generally, no hard limit exists except for memory constraints and Excel's column limits (e.g., 16,384 in modern versions).
+
+**How do I integrate this functionality into an existing Java application?**  
+Import Aspose.Cells classes, initialize a `Workbook` object with your file path, and apply the methods as demonstrated.
+
 ## Resources
 - [Aspose.Cells for Java Documentation](https://reference.aspose.com/cells/java/)
 - [Download Latest Release](https://releases.aspose.com/cells/java/)

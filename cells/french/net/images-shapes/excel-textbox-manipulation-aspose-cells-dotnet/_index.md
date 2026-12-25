@@ -124,16 +124,21 @@ Ce guide vous a guidé à travers le chargement d'un classeur Excel, l'accès au
 Explorez d'autres fonctionnalités offertes par Aspose.Cells, telles que la manipulation de graphiques ou des capacités avancées d'analyse de données.
 
 ## Section FAQ
-1. **Comment gérer les erreurs lors du chargement d'un fichier Excel ?**
-   - Utilisez des blocs try-catch pour gérer les exceptions comme `FileLoadException`.
-2. **Puis-je modifier d’autres objets en plus des zones de texte ?**
-   - Oui, Aspose.Cells prend en charge une large gamme de manipulations pour les formes, les graphiques et plus encore.
-3. **Est-il possible de travailler avec des fichiers Excel protégés ?**
-   - Oui, vous pouvez déverrouiller des feuilles ou des classeurs protégés à l’aide des méthodes Aspose.Cells.
-4. **Que dois-je faire si mon application manque de mémoire ?**
-   - Optimisez votre code en supprimant correctement les objets et en gérant efficacement les ressources.
-5. **Comment intégrer Aspose.Cells avec d'autres systèmes ?**
-   - Utilisez l'API étendue d'Aspose pour connecter les données Excel à des bases de données, des services Web ou d'autres applications.
+
+**Comment gérer les erreurs lors du chargement d'un fichier Excel ?**  
+Utilisez des blocs try-catch pour gérer les exceptions comme `FileLoadException`.
+
+**Puis-je modifier d’autres objets en plus des zones de texte ?**  
+Oui, Aspose.Cells prend en charge une large gamme de manipulations pour les formes, les graphiques et plus encore.
+
+**Est-il possible de travailler avec des fichiers Excel protégés ?**  
+Oui, vous pouvez déverrouiller des feuilles ou des classeurs protégés à l’aide des méthodes Aspose.Cells.
+
+**Que dois-je faire si mon application manque de mémoire ?**  
+Optimisez votre code en supprimant correctement les objets et en gérant efficacement les ressources.
+
+**Comment intégrer Aspose.Cells avec d'autres systèmes ?**  
+Utilisez l'API étendue d'Aspose pour connecter les données Excel à des bases de données, des services Web ou d'autres applications.
 
 ## Ressources
 - [Documentation d'Aspose.Cells pour .NET](https://reference.aspose.com/cells/net/)

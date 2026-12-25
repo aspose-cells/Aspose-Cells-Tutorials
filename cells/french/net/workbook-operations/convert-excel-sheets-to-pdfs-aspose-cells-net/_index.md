@@ -173,16 +173,21 @@ Dans ce tutoriel, vous avez appris à automatiser la conversion de feuilles de c
 **Prochaines étapes**:Essayez d’intégrer ces techniques dans vos applications ou expérimentez des options de personnalisation supplémentaires offertes par Aspose.Cells.
 
 ## Section FAQ
-1. **Comment gérer des fichiers Excel volumineux ?**
-   - Utilisez une gestion efficace de la mémoire et envisagez de diviser les très grands classeurs sur plusieurs sessions.
-2. **Puis-je convertir des feuilles spécifiques en PDF uniquement ?**
-   - Oui, spécifiez les feuilles que vous souhaitez traiter dans votre boucle par leurs indices ou leurs noms.
-3. **Que faire si mon répertoire de sortie n’existe pas ?**
-   - Assurez-vous que le répertoire est créé avant d'enregistrer les fichiers pour éviter les exceptions.
-4. **Comment puis-je personnaliser la sortie PDF ?**
-   - Aspose.Cells propose divers paramètres pour personnaliser la mise en page, l'orientation et la qualité de la page dans le processus de conversion PDF.
-5. **Existe-t-il un support pour d’autres formats de fichiers en plus d’Excel et PDF ?**
-   - Oui, Aspose.Cells prend en charge une gamme de formats de feuille de calcul, notamment XLSX, CSV, HTML, etc.
+
+**Comment gérer des fichiers Excel volumineux ?**  
+Utilisez une gestion efficace de la mémoire et envisagez de diviser les très grands classeurs sur plusieurs sessions.
+
+**Puis-je convertir des feuilles spécifiques en PDF uniquement ?**  
+Oui, spécifiez les feuilles que vous souhaitez traiter dans votre boucle par leurs indices ou leurs noms.
+
+**Que faire si mon répertoire de sortie n’existe pas ?**  
+Assurez-vous que le répertoire est créé avant d'enregistrer les fichiers pour éviter les exceptions.
+
+**Comment puis-je personnaliser la sortie PDF ?**  
+Aspose.Cells propose divers paramètres pour personnaliser la mise en page, l'orientation et la qualité de la page dans le processus de conversion PDF.
+
+**Existe-t-il un support pour d’autres formats de fichiers en plus d’Excel et PDF ?**  
+Oui, Aspose.Cells prend en charge une gamme de formats de feuille de calcul, notamment XLSX, CSV, HTML, etc.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/cells/net/)

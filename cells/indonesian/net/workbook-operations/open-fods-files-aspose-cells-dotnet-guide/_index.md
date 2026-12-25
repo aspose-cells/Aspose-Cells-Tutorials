@@ -81,16 +81,22 @@ Gratulálunk! Megtanulta, hogyan nyithat meg FODS fájlokat az Aspose.Cells for 
 - Integrálja az Aspose.Cells-t más rendszerekkel az alkalmazás képességeinek bővítése érdekében.
 Készen állsz arra, hogy a következő szintre emeld a képességeidet? Próbáld ki ezeket a technikákat a projektjeidben még ma!
 ## GYIK szekció (H2)
-1. **Mi az a FODS fájl, és miért érdemes használni?**
-   - A FODS fájl egy egyszerű OPC dokumentumstruktúra, amelyet ipari környezetben használt adatcseréhez használnak. Egyszerűsége és a különféle rendszerekkel való kompatibilitása miatt népszerű.
-2. **Hogyan kezelhetem hatékonyan a nagy FODS fájlokat?**
-   - Optimalizálja a memóriahasználatot a fájlok darabokban történő feldolgozásával és hatékony I/O műveletek használatával.
-3. **Az Aspose.Cells tud más fájlformátumokat is kezelni?**
-   - Igen, az Aspose.Cells számos fájlformátumot támogat, beleértve az Excelt, a CSV-t és egyebeket.
-4. **Milyen rendszerkövetelmények szükségesek az Aspose.Cells használatához?**
-   - Kompatibilis a .NET Framework 4.6.1+ vagy a .NET Core 2.0+ verziókkal, valamint a Visual Studio vagy azzal egyenértékű IDE-kkel.
-5. **Van elérhető támogatás, ha problémákba ütközöm?**
-   - Igen, segítséget találhatsz a [Aspose fórumok](https://forum.aspose.com/c/cells/9).
+
+**Mi az a FODS fájl, és miért érdemes használni?**  
+A FODS fájl egy egyszerű OPC dokumentumstruktúra, amelyet ipari környezetben használt adatcseréhez használnak. Egyszerűsége és a különféle rendszerekkel való kompatibilitása miatt népszerű.
+
+**Hogyan kezelhetem hatékonyan a nagy FODS fájlokat?**  
+Optimalizálja a memóriahasználatot a fájlok darabokban történő feldolgozásával és hatékony I/O műveletek használatával.
+
+**Az Aspose.Cells tud más fájlformátumokat is kezelni?**  
+Igen, az Aspose.Cells számos fájlformátumot támogat, beleértve az Excelt, a CSV-t és egyebeket.
+
+**Milyen rendszerkövetelmények szükségesek az Aspose.Cells használatához?**  
+Kompatibilis a .NET Framework 4.6.1+ vagy a .NET Core 2.0+ verziókkal, valamint a Visual Studio vagy azzal egyenértékű IDE-kkel.
+
+**Van elérhető támogatás, ha problémákba ütközöm?**  
+Igen, segítséget találhatsz a [Aspose fórumok](https://forum.aspose.com/c/cells/9).
+
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells .NET dokumentáció](https://reference.aspose.com/cells/net/)
 - **Letöltés**: [Aspose.Cells letöltések](https://releases.aspose.com/cells/net/)

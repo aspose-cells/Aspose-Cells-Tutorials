@@ -148,16 +148,21 @@ Für weitere Informationen können Sie tiefer in die umfangreiche API-Dokumentat
 - Engagieren Sie sich in den Foren in der Community, um Unterstützung und neue Ideen zu erhalten.
 
 ## FAQ-Bereich
-1. **Was ist Aspose.Cells?**
-   - Eine leistungsstarke .NET-Bibliothek für die programmgesteuerte Arbeit mit Excel-Dateien, die Funktionen bietet, die über die in Excel selbst verfügbaren hinausgehen.
-2. **Wie kann ich Formen verschiedene visuelle Effekte zuordnen?**
-   - Entdecken Sie neben dem Leuchten auch Eigenschaften wie Schatten und Reflexion unter `Shape` Klasse.
-3. **Kann Aspose.Cells große Excel-Dateien effizient verarbeiten?**
-   - Ja, mit den richtigen Speicherverwaltungspraktiken können große Dateien effektiv verarbeitet werden.
-4. **Was passiert, wenn beim Speichern einer Arbeitsmappe Fehler auftreten?**
-   - Stellen Sie sicher, dass die Dateipfade korrekt sind und dass Sie über Schreibberechtigungen für das angegebene Verzeichnis verfügen.
-5. **Gibt es eine Möglichkeit, Effekte bedingt anzuwenden?**
-   - Sie können C#-Logik verwenden, um Bedingungen anzuwenden, bevor Sie Formeigenschaften ändern, und so die Anpassung verbessern.
+
+**Was ist Aspose.Cells?**  
+Eine leistungsstarke .NET-Bibliothek für die programmgesteuerte Arbeit mit Excel-Dateien, die Funktionen bietet, die über die in Excel selbst verfügbaren hinausgehen.
+
+**Wie kann ich Formen verschiedene visuelle Effekte zuordnen?**  
+Entdecken Sie neben dem Leuchten auch Eigenschaften wie Schatten und Reflexion unter `Shape` Klasse.
+
+**Kann Aspose.Cells große Excel-Dateien effizient verarbeiten?**  
+Ja, mit den richtigen Speicherverwaltungspraktiken können große Dateien effektiv verarbeitet werden.
+
+**Was passiert, wenn beim Speichern einer Arbeitsmappe Fehler auftreten?**  
+Stellen Sie sicher, dass die Dateipfade korrekt sind und dass Sie über Schreibberechtigungen für das angegebene Verzeichnis verfügen.
+
+**Gibt es eine Möglichkeit, Effekte bedingt anzuwenden?**  
+Sie können C#-Logik verwenden, um Bedingungen anzuwenden, bevor Sie Formeigenschaften ändern, und so die Anpassung verbessern.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/cells/net/)

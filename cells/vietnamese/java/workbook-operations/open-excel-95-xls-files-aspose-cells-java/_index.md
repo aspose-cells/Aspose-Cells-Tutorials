@@ -147,16 +147,21 @@ Mở các tệp Excel 95/5.0 XLS bằng Aspose.Cells Java là một quá trình 
 **Kêu gọi hành động:** Hãy thử triển khai giải pháp này ngay hôm nay để khai thác toàn bộ tiềm năng xử lý các tệp Excel cũ trong ứng dụng Java của bạn!
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể sử dụng Aspose.Cells với các định dạng tệp khác không?**
-   - Có, Aspose.Cells hỗ trợ nhiều định dạng tệp khác nhau bao gồm XLSX, CSV, v.v.
-2. **Một số vấn đề thường gặp khi mở tệp XLS là gì?**
-   - Lỗi đường dẫn hoặc thiếu phụ thuộc có thể gây ra lỗi khi tải tệp.
-3. **Có bất kỳ chi phí hiệu suất nào khi sử dụng Aspose.Cells cho các tập dữ liệu lớn không?**
-   - Mặc dù Aspose.Cells được tối ưu hóa về hiệu suất, hãy cân nhắc xử lý hàng loạt cho các tập dữ liệu rất lớn để quản lý việc sử dụng tài nguyên một cách hiệu quả.
-4. **Làm thế nào để xử lý các trường hợp ngoại lệ khi mở tệp Excel?**
-   - Sử dụng các khối try-catch xung quanh mã của bạn để xử lý nhẹ nhàng mọi lỗi tiềm ẩn trong quá trình xử lý tệp.
-5. **Tôi có thể tìm thêm tài liệu về các tính năng của Aspose.Cells ở đâu?**
-   - Tài liệu chi tiết có sẵn tại [Tài liệu Aspose](https://reference.aspose.com/cells/java/).
+
+**Tôi có thể sử dụng Aspose.Cells với các định dạng tệp khác không?**  
+Có, Aspose.Cells hỗ trợ nhiều định dạng tệp khác nhau bao gồm XLSX, CSV, v.v.
+
+**Một số vấn đề thường gặp khi mở tệp XLS là gì?**  
+Lỗi đường dẫn hoặc thiếu phụ thuộc có thể gây ra lỗi khi tải tệp.
+
+**Có bất kỳ chi phí hiệu suất nào khi sử dụng Aspose.Cells cho các tập dữ liệu lớn không?**  
+Mặc dù Aspose.Cells được tối ưu hóa về hiệu suất, hãy cân nhắc xử lý hàng loạt cho các tập dữ liệu rất lớn để quản lý việc sử dụng tài nguyên một cách hiệu quả.
+
+**Làm thế nào để xử lý các trường hợp ngoại lệ khi mở tệp Excel?**  
+Sử dụng các khối try-catch xung quanh mã của bạn để xử lý nhẹ nhàng mọi lỗi tiềm ẩn trong quá trình xử lý tệp.
+
+**Tôi có thể tìm thêm tài liệu về các tính năng của Aspose.Cells ở đâu?**  
+Tài liệu chi tiết có sẵn tại [Tài liệu Aspose](https://reference.aspose.com/cells/java/).
 
 ## Tài nguyên
 - **Tài liệu**: Khám phá các hướng dẫn toàn diện và tài liệu tham khảo API [đây](https://reference.aspose.com/cells/java/).

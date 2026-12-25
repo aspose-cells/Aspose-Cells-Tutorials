@@ -158,20 +158,20 @@ Questo tutorial ha illustrato le tecniche essenziali per la creazione e la gesti
 
 ## Sezione FAQ
 
-1. **Qual è il modo migliore per gestire file Excel di grandi dimensioni?**
-   - Quando si lavora con set di dati di grandi dimensioni, utilizzare metodi che consentono di utilizzare molta memoria, come lo streaming di dati.
-   
-2. **Posso utilizzare Aspose.Cells in un ambiente cloud?**
-   - Sì, Aspose offre API cloud che possono essere integrate nelle tue applicazioni.
+**Qual è il modo migliore per gestire file Excel di grandi dimensioni?**  
+Quando si lavora con set di dati di grandi dimensioni, utilizzare metodi che consentono di utilizzare molta memoria, come lo streaming di dati.
 
-3. **Come posso risolvere gli errori durante il salvataggio della cartella di lavoro?**
-   - Assicurarsi che i percorsi dei file siano corretti e che le autorizzazioni siano impostate correttamente per la scrittura dei file.
+**Posso utilizzare Aspose.Cells in un ambiente cloud?**  
+Sì, Aspose offre API cloud che possono essere integrate nelle tue applicazioni.
 
-4. **Cosa succede se il collegamento ipertestuale non funziona dopo il salvataggio?**
-   - Ricontrolla il percorso di destinazione in `Hyperlinks.Add` e assicurati che sia valido dopo il salvataggio.
-   
-5. **Aspose.Cells è adatto alle applicazioni di livello aziendale?**
-   - Certamente, il suo robusto set di funzionalità lo rende ideale per gestire complesse attività di Excel su larga scala.
+**Come posso risolvere gli errori durante il salvataggio della cartella di lavoro?**  
+Assicurarsi che i percorsi dei file siano corretti e che le autorizzazioni siano impostate correttamente per la scrittura dei file.
+
+**Cosa succede se il collegamento ipertestuale non funziona dopo il salvataggio?**  
+Ricontrolla il percorso di destinazione in `Hyperlinks.Add` e assicurati che sia valido dopo il salvataggio.
+
+**Aspose.Cells è adatto alle applicazioni di livello aziendale?**  
+Certamente, il suo robusto set di funzionalità lo rende ideale per gestire complesse attività di Excel su larga scala.
 
 ## Risorse
 

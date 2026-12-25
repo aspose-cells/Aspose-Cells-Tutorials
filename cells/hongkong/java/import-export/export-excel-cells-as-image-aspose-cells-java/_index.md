@@ -177,20 +177,20 @@ Aspose.Cells for Java 功能多樣，可用於各種場景：
 
 ## 常見問題部分
 
-1. **如何安裝 Aspose.Cells for Java？**
-   - 請按照本指南所示透過 Maven 或 Gradle 新增依賴項。
+**如何安裝 Aspose.Cells for Java？**  
+請按照本指南所示透過 Maven 或 Gradle 新增依賴項。
 
-2. **我可以匯出 JPEG 以外的格式嗎？**
-   - 是的，修改 `setImageType()` 使用 Aspose.Cells 支援的 PNG 或 BMP 等格式。
+**我可以匯出 JPEG 以外的格式嗎？**  
+是的，修改 `setImageType()` 使用 Aspose.Cells 支援的 PNG 或 BMP 等格式。
 
-3. **如果我的列印區域與影像尺寸不符怎麼辦？**
-   - 確保您指定的範圍和邊距是正確的；根據需要調整以獲得所需的輸出。
+**如果我的列印區域與影像尺寸不符怎麼辦？**  
+確保您指定的範圍和邊距是正確的；根據需要調整以獲得所需的輸出。
 
-4. **如何獲得免費試用許可證？**
-   - 訪問 [Aspose 免費試用](https://releases.aspose.com/cells/java/) 開始無限制存取。
+**如何獲得免費試用許可證？**  
+訪問 [Aspose 免費試用](https://releases.aspose.com/cells/java/) 開始無限制存取。
 
-5. **在哪裡可以找到有關 Aspose.Cells 功能的更多文件？**
-   - 探索全面的 [Aspose.Cells文檔](https://reference。aspose.com/cells/java/).
+**在哪裡可以找到有關 Aspose.Cells 功能的更多文件？**  
+探索全面的 [Aspose.Cells文檔](https://reference。aspose.com/cells/java/).
 
 ## 資源
 

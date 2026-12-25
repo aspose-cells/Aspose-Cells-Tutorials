@@ -147,16 +147,21 @@ Vous savez désormais imprimer des pages spécifiques de classeurs et feuilles d
 - Intégrez ces fonctionnalités dans des projets plus vastes pour automatiser les flux de travail des documents.
 
 ## Section FAQ
-1. **Quelle est la configuration système requise pour utiliser Aspose.Cells pour .NET ?**
-   - Compatible avec les versions .NET Framework 4.6 ou supérieures et les applications .NET Core/Standard.
-2. **Comment puis-je gérer les erreurs d’imprimante lors de l’utilisation d’Aspose.Cells ?**
-   - Vérifiez la connectivité de l’imprimante, assurez-vous que le nom de l’imprimante est correctement spécifié et vérifiez la validité de la plage de pages dans votre code.
-3. **Puis-je imprimer sur un fichier PDF au lieu d'une imprimante physique ?**
-   - Oui, configurer `ImageOrPrintOptions` pour enregistrer les résultats au format PDF à des fins de distribution ou d'archivage ultérieures.
-4. **Que dois-je faire si je rencontre des problèmes de licence avec Aspose.Cells ?**
-   - Vérifiez la configuration de votre licence et contactez [Assistance Aspose](https://forum.aspose.com/c/cells/9) si nécessaire.
-5. **Existe-t-il des limitations lors de l’impression de grands classeurs ?**
-   - Les performances peuvent varier en fonction des ressources système ; pensez à diviser les documents très volumineux pour un traitement optimal.
+
+**Quelle est la configuration système requise pour utiliser Aspose.Cells pour .NET ?**  
+Compatible avec les versions .NET Framework 4.6 ou supérieures et les applications .NET Core/Standard.
+
+**Comment puis-je gérer les erreurs d’imprimante lors de l’utilisation d’Aspose.Cells ?**  
+Vérifiez la connectivité de l’imprimante, assurez-vous que le nom de l’imprimante est correctement spécifié et vérifiez la validité de la plage de pages dans votre code.
+
+**Puis-je imprimer sur un fichier PDF au lieu d'une imprimante physique ?**  
+Oui, configurer `ImageOrPrintOptions` pour enregistrer les résultats au format PDF à des fins de distribution ou d'archivage ultérieures.
+
+**Que dois-je faire si je rencontre des problèmes de licence avec Aspose.Cells ?**  
+Vérifiez la configuration de votre licence et contactez [Assistance Aspose](https://forum.aspose.com/c/cells/9) si nécessaire.
+
+**Existe-t-il des limitations lors de l’impression de grands classeurs ?**  
+Les performances peuvent varier en fonction des ressources système ; pensez à diviser les documents très volumineux pour un traitement optimal.
 
 ## Ressources
 - **Documentation**: Explorez des guides complets sur le [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/).

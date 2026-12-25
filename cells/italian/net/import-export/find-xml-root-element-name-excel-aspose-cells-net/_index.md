@@ -144,16 +144,20 @@ Hai imparato come trovare efficacemente il nome dell'elemento radice di una mapp
 
 ## Sezione FAQ
 
-1. **Qual è lo scopo principale della ricerca del nome dell'elemento radice di una mappa XML?**
-   - Aiuta a identificare e lavorare con il nodo principale, facilitando le attività di integrazione e manipolazione dei dati.
-2. **Posso estrarre più mappe XML da un singolo file Excel?**
-   - Sì, puoi ripetere l'operazione `workbook.Worksheets.XmlMaps` per accedere a tutte le mappe disponibili.
-3. **Aspose.Cells per .NET è compatibile solo con gli ambienti Windows?**
-   - No, supporta lo sviluppo multipiattaforma con .NET Core, rendendolo utilizzabile anche su Linux e macOS.
-4. **Come posso gestire file Excel di grandi dimensioni senza compromettere le prestazioni?**
-   - Implementare le migliori pratiche di gestione della memoria e prendere in considerazione l'elaborazione dei dati in batch più piccoli.
-5. **Dove posso ottenere supporto se riscontro problemi?**
-   - Di Aspose [Forum di supporto](https://forum.aspose.com/c/cells/9) è un'ottima risorsa per la risoluzione dei problemi e per ricevere consigli.
+**Qual è lo scopo principale della ricerca del nome dell'elemento radice di una mappa XML?**  
+Aiuta a identificare e lavorare con il nodo principale, facilitando le attività di integrazione e manipolazione dei dati.
+
+**Posso estrarre più mappe XML da un singolo file Excel?**  
+Sì, puoi ripetere l'operazione `workbook.Worksheets.XmlMaps` per accedere a tutte le mappe disponibili.
+
+**Aspose.Cells per .NET è compatibile solo con gli ambienti Windows?**  
+No, supporta lo sviluppo multipiattaforma con .NET Core, rendendolo utilizzabile anche su Linux e macOS.
+
+**Come posso gestire file Excel di grandi dimensioni senza compromettere le prestazioni?**  
+Implementare le migliori pratiche di gestione della memoria e prendere in considerazione l'elaborazione dei dati in batch più piccoli.
+
+**Dove posso ottenere supporto se riscontro problemi?**  
+Di Aspose [Forum di supporto](https://forum.aspose.com/c/cells/9) è un'ottima risorsa per la risoluzione dei problemi e per ricevere consigli.
 
 ## Risorse
 - **Documentazione**: Esplora le guide dettagliate su [Documentazione di Aspose](https://reference.aspose.com/cells/net/)

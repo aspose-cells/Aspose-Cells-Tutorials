@@ -126,16 +126,21 @@ Dalam tutorial ini, Anda telah mempelajari cara menggunakan Aspose.Cells untuk J
 Untuk terus menjelajahi apa yang ditawarkan Aspose.Cells, pertimbangkan untuk bereksperimen dengan berbagai fitur dan konfigurasi.
 
 ## GYIK szekció
-1. **Berapa ukuran angka maksimum yang dapat ditangani Aspose.Cells?**
-   - Aspose.Cells menangani angka yang sangat besar secara default selama angka tersebut sesuai dengan Java `BigDecimal` batas.
-2. **Bagaimana cara memastikan kompatibilitas di berbagai sistem?**
-   - Selalu gunakan Aspose.Cells versi terbaru untuk memanfaatkan fitur dan pembaruan lintas platform.
-3. **Bisakah saya mengonversi HTML dengan struktur yang rumit?**
-   - Ya, Aspose.Cells mendukung berbagai struktur HTML, tetapi pastikan Anda `HtmlLoadOptions` dikonfigurasikan dengan tepat.
-4. **Bagaimana jika saya mengalami masalah memori saat memproses file besar?**
-   - Sesuaikan pengaturan ukuran tumpukan Java atau gunakan opsi streaming untuk memproses data dalam potongan yang lebih kecil.
-5. **Apakah ada dukungan untuk format file lain selain Excel dan HTML?**
-   - Ya, Aspose.Cells mendukung berbagai format file termasuk CSV, PDF, dan banyak lagi.
+
+**Berapa ukuran angka maksimum yang dapat ditangani Aspose.Cells?**  
+Aspose.Cells menangani angka yang sangat besar secara default selama angka tersebut sesuai dengan Java `BigDecimal` batas.
+
+**Bagaimana cara memastikan kompatibilitas di berbagai sistem?**  
+Selalu gunakan Aspose.Cells versi terbaru untuk memanfaatkan fitur dan pembaruan lintas platform.
+
+**Bisakah saya mengonversi HTML dengan struktur yang rumit?**  
+Ya, Aspose.Cells mendukung berbagai struktur HTML, tetapi pastikan Anda `HtmlLoadOptions` dikonfigurasikan dengan tepat.
+
+**Bagaimana jika saya mengalami masalah memori saat memproses file besar?**  
+Sesuaikan pengaturan ukuran tumpukan Java atau gunakan opsi streaming untuk memproses data dalam potongan yang lebih kecil.
+
+**Apakah ada dukungan untuk format file lain selain Excel dan HTML?**  
+Ya, Aspose.Cells mendukung berbagai format file termasuk CSV, PDF, dan banyak lagi.
 
 ## Erőforrás
 - **Dokumentáció**: [Referensi Java Aspose.Cells](https://reference.aspose.com/cells/java/)

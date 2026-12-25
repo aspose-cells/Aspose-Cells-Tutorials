@@ -168,20 +168,20 @@ Klaar om deze oplossingen in uw projecten te implementeren? Ga naar de [Aspose-d
 
 ## FAQ-sectie
 
-1. **Wat gebeurt er als ik geen licentie voor Aspose.Cells instel?**
-   - Zonder geldige licentie werkt Aspose.Cells in de evaluatiemodus met enkele beperkingen wat betreft functies en bestandsgrootte.
+**Wat gebeurt er als ik geen licentie voor Aspose.Cells instel?**  
+Zonder geldige licentie werkt Aspose.Cells in de evaluatiemodus met enkele beperkingen wat betreft functies en bestandsgrootte.
 
-2. **Kan ik mijn licentie na aankoop updaten?**
-   - Ja, u kunt uw licentie via de Aspose-website verlengen of bijwerken om de ondersteuning te verlengen of versies te upgraden.
+**Kan ik mijn licentie na aankoop updaten?**  
+Ja, u kunt uw licentie via de Aspose-website verlengen of bijwerken om de ondersteuning te verlengen of versies te upgraden.
 
-3. **Waar vind ik gedetailleerde documentatie voor geavanceerde functies?**
-   - Gedetailleerde handleidingen en API-referenties zijn beschikbaar op [Aspose-documentatie](https://reference.aspose.com/cells/java/).
+**Waar vind ik gedetailleerde documentatie voor geavanceerde functies?**  
+Gedetailleerde handleidingen en API-referenties zijn beschikbaar op [Aspose-documentatie](https://reference.aspose.com/cells/java/).
 
-4. **Wat moet ik doen als mijn applicatie een licentiefout genereert?**
-   - Controleer het pad naar het licentiebestand, zorg ervoor dat uw Aspose.Cells-versie compatibel is met uw licentie en verifieer dat u deze correct hebt toegepast.
+**Wat moet ik doen als mijn applicatie een licentiefout genereert?**  
+Controleer het pad naar het licentiebestand, zorg ervoor dat uw Aspose.Cells-versie compatibel is met uw licentie en verifieer dat u deze correct hebt toegepast.
 
-5. **Hoe kan ik ondersteuning krijgen als ik problemen ondervind?**
-   - Bezoek de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9) voor hulp van leden van de gemeenschap en ondersteunend personeel van de overheid.
+**Hoe kan ik ondersteuning krijgen als ik problemen ondervind?**  
+Bezoek de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9) voor hulp van leden van de gemeenschap en ondersteunend personeel van de overheid.
 
 ## Bronnen
 - **Documentatie**: Duik dieper in de Aspose.Cells-functies op [Aspose-documentatie](https://reference.aspose.com/cells/java/).

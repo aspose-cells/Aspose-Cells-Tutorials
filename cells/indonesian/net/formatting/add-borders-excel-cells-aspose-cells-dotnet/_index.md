@@ -124,16 +124,22 @@ Menambahkan batas ke sel menggunakan Aspose.Cells untuk .NET adalah proses mudah
 - Jelajahi fungsionalitas Aspose.Cells tambahan seperti bagan atau rumus.
 **Siap untuk menyempurnakan lembar kerja Anda? Coba tambahkan batas menggunakan Aspose.Cells hari ini!**
 ## GYIK szekció
-1. **Mi az Aspose.Cells .NET-hez?**
-   - Pustaka yang memungkinkan manipulasi berkas Excel dalam aplikasi .NET tanpa perlu menginstal Microsoft Office.
-2. **Bagaimana cara menambahkan gaya batas khusus?**
-   - Használat `LineStyle` és `Color` properti dalam `Style.Borders` array untuk menyesuaikan batas.
-3. **Az Aspose.Cells hatékonyan tudja kezelni a nagy Excel fájlokat?**
-   - Ya, ia menawarkan berbagai opsi untuk mengoptimalkan kinerja dengan kumpulan data besar.
-4. **Hol találok további forrásokat az Aspose.Cells-szel kapcsolatban?**
-   - Látogatás [Aspose dokumentáció](https://reference.aspose.com/cells/net/) átfogó útmutatókért és API-referenciákért.
-5. **Van elérhető támogatás, ha problémákba ütközöm?**
-   - Ya, Anda dapat mencari bantuan di [Aspose Fórum](https://forum.aspose.com/c/cells/9).
+
+**Mi az Aspose.Cells .NET-hez?**  
+Pustaka yang memungkinkan manipulasi berkas Excel dalam aplikasi .NET tanpa perlu menginstal Microsoft Office.
+
+**Bagaimana cara menambahkan gaya batas khusus?**  
+Használat `LineStyle` és `Color` properti dalam `Style.Borders` array untuk menyesuaikan batas.
+
+**Az Aspose.Cells hatékonyan tudja kezelni a nagy Excel fájlokat?**  
+Ya, ia menawarkan berbagai opsi untuk mengoptimalkan kinerja dengan kumpulan data besar.
+
+**Hol találok további forrásokat az Aspose.Cells-szel kapcsolatban?**  
+Látogatás [Aspose dokumentáció](https://reference.aspose.com/cells/net/) átfogó útmutatókért és API-referenciákért.
+
+**Van elérhető támogatás, ha problémákba ütközöm?**  
+Ya, Anda dapat mencari bantuan di [Aspose Fórum](https://forum.aspose.com/c/cells/9).
+
 ## Erőforrás
 - **Dokumentáció**Részletes útmutatók itt: [Aspose dokumentáció](https://reference.aspose.com/cells/net/)
 - **Letöltés**: Memulai dengan Aspose.Cells dari [itt](https://releases.aspose.com/cells/net/)

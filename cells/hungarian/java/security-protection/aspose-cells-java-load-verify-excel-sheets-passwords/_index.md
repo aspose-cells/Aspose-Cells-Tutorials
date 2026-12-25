@@ -133,16 +133,21 @@ Az útmutató követésével megtanultad, hogyan tölthetsz be egy Excel-munkaf�
 **Következő lépések:** Fedezze fel az Aspose.Cells által kínált további funkciókat, amelyekkel tovább bővítheti alkalmazása funkcionalitását. Próbálja ki ezt a megoldást egy projektben még ma!
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells Java-hoz?**
-   Egy hatékony könyvtár, amely lehetővé teszi a fejlesztők számára, hogy programozottan dolgozzanak Excel-fájlokkal anélkül, hogy telepíteniük kellene a Microsoft Office-t.
-2. **Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**
-   Használjon olyan módszereket, mint `Workbook.setMemorySetting()` a memóriahasználat hatékony kezelése nagy fájlokkal végzett munka során.
-3. **Az Aspose.Cells bármilyen Java platformon futtatható?**
-   Igen, kompatibilis az összes főbb Java platformmal, beleértve a JDK 8-at és újabbakat.
-4. **Milyen előnyei vannak a munkalapok jelszavainak programozott ellenőrzésének?**
-   Növeli az adatbiztonságot azáltal, hogy csak a jogosultak férhetnek hozzá a védett munkalapokhoz.
-5. **Hogyan integrálhatom az Aspose.Cells-t más rendszerekkel?**
-   Használja kiterjedt API-ját adatbázisokhoz vagy webszolgáltatásokhoz való csatlakozáshoz az átfogó adatkezelési megoldások érdekében.
+
+**Mi az Aspose.Cells Java-hoz?**  
+Egy hatékony könyvtár, amely lehetővé teszi a fejlesztők számára, hogy programozottan dolgozzanak Excel-fájlokkal anélkül, hogy telepíteniük kellene a Microsoft Office-t.
+
+**Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**  
+Használjon olyan módszereket, mint `Workbook.setMemorySetting()` a memóriahasználat hatékony kezelése nagy fájlokkal végzett munka során.
+
+**Az Aspose.Cells bármilyen Java platformon futtatható?**  
+Igen, kompatibilis az összes főbb Java platformmal, beleértve a JDK 8-at és újabbakat.
+
+**Milyen előnyei vannak a munkalapok jelszavainak programozott ellenőrzésének?**  
+Növeli az adatbiztonságot azáltal, hogy csak a jogosultak férhetnek hozzá a védett munkalapokhoz.
+
+**Hogyan integrálhatom az Aspose.Cells-t más rendszerekkel?**  
+Használja kiterjedt API-ját adatbázisokhoz vagy webszolgáltatásokhoz való csatlakozáshoz az átfogó adatkezelési megoldások érdekében.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Cells Java referencia](https://reference.aspose.com/cells/java/)

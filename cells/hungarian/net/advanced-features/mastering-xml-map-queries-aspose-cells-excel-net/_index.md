@@ -126,16 +126,21 @@ Az Aspose.Cells és nagy adathalmazok optimális teljesítményének biztosítá
 Most már megtanultad, hogyan állíthatod be és használhatod az Aspose.Cells for .NET-et XML-térkép lekérdezések végrehajtására Excelben, C# használatával. Ezzel a tudással felvértezve fejlesztheted alkalmazásaidat az összetett adatstruktúrák hatékony integrálásával. További kutatás céljából érdemes lehet kísérletezni különböző lekérdezési útvonalakkal, vagy integrálni ezeket a képességeket nagyobb rendszerekbe.
 
 ## GYIK szekció
-1. **Mi az XML-térkép az Excelben?**
-   - Az XML-megfeleltetés lehetővé teszi az XML-adatelemek adott cellákhoz való leképezését egy Excel-munkalapon belül.
-2. **Használhatom az Aspose.Cells for .NET-et anélkül, hogy azonnal licencet vásárolnék?**
-   - Igen, elkezdheti egy ingyenes próbaverzióval vagy ideiglenes licenccel kiértékelési célokra.
-3. **Hogyan kezelhetem hatékonyan a nagy XML fájlokat?**
-   - Optimalizálás pontos elérési utak lekérdezésével és a memória hatékony kezelésével a feldolgozás során.
-4. **Lehetséges automatikusan frissíteni az Excel adatokat egy XML forrásból?**
-   - Természetesen az XML Map funkció kihasználása lehetővé teszi a dinamikus frissítéseket az XML adatváltozások alapján.
-5. **Hol találok további forrásokat vagy támogatást az Aspose.Cells-hez?**
-   - Látogatás [Aspose dokumentáció](https://reference.aspose.com/cells/net/) és az ő [Támogatási fórum](https://forum.aspose.com/c/cells/9) átfogó útmutatókért és közösségi segítségért.
+
+**Mi az XML-térkép az Excelben?**  
+Az XML-megfeleltetés lehetővé teszi az XML-adatelemek adott cellákhoz való leképezését egy Excel-munkalapon belül.
+
+**Használhatom az Aspose.Cells for .NET-et anélkül, hogy azonnal licencet vásárolnék?**  
+Igen, elkezdheti egy ingyenes próbaverzióval vagy ideiglenes licenccel kiértékelési célokra.
+
+**Hogyan kezelhetem hatékonyan a nagy XML fájlokat?**  
+Optimalizálás pontos elérési utak lekérdezésével és a memória hatékony kezelésével a feldolgozás során.
+
+**Lehetséges automatikusan frissíteni az Excel adatokat egy XML forrásból?**  
+Természetesen az XML Map funkció kihasználása lehetővé teszi a dinamikus frissítéseket az XML adatváltozások alapján.
+
+**Hol találok további forrásokat vagy támogatást az Aspose.Cells-hez?**  
+Látogatás [Aspose dokumentáció](https://reference.aspose.com/cells/net/) és az ő [Támogatási fórum](https://forum.aspose.com/c/cells/9) átfogó útmutatókért és közösségi segítségért.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells .NET referencia](https://reference.aspose.com/cells/net/)

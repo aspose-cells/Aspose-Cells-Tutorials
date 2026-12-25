@@ -172,9 +172,12 @@ Aby zapewnić optymalną wydajność podczas korzystania z Aspose.Cells:
 Nauczyłeś się, jak zarządzać skoroszytami i fragmentatorami programu Excel za pomocą Aspose.Cells for Java. Automatyzacja tych zadań zwiększa produktywność i zapewnia dokładność procesów zarządzania danymi. Kontynuuj eksplorację możliwości biblioteki, zagłębiając się w bardziej zaawansowane funkcje i integracje.
 Następne kroki: Wdróż mały projekt wykorzystujący te funkcjonalności, aby pogłębić swoją wiedzę.
 ## Sekcja FAQ
-1. **Jak zainstalować Aspose.Cells dla Java?**
-   - Użyj zależności Maven lub Gradle, jak pokazano w sekcji konfiguracji.
-2. **Czym jest slicer w programie Excel?**
-   - Narzędzie do filtrowania danych umożliwia interaktywne filtrowanie danych i ich wizualizację w tabelach przestawnych.
-3. **Czy mogę używać Aspose.Cells bez licencji?**
-   - Tak, ale z ograniczeniami. Rozważ złożenie wniosku o tymczasową lub stałą licencję na pełne funkcje.
+
+**Jak zainstalować Aspose.Cells dla Java?**  
+Użyj zależności Maven lub Gradle, jak pokazano w sekcji konfiguracji.
+
+**Czym jest slicer w programie Excel?**  
+Narzędzie do filtrowania danych umożliwia interaktywne filtrowanie danych i ich wizualizację w tabelach przestawnych.
+
+**Czy mogę używać Aspose.Cells bez licencji?**  
+Tak, ale z ograniczeniami. Rozważ złożenie wniosku o tymczasową lub stałą licencję na pełne funkcje.

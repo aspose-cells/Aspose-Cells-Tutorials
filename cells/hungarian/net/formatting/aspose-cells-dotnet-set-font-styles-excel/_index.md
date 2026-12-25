@@ -144,20 +144,20 @@ Készen állsz Excel fájljaid fejlesztésére? Kísérletezz az Aspose.Cells-sz
 
 ## GYIK szekció
 
-1. **Mire használják az Aspose.Cells for .NET-et?**
-   - Ez egy olyan könyvtár, amelyet Excel-táblázatok programozott létrehozására, módosítására és konvertálására terveztek.
+**Mire használják az Aspose.Cells for .NET-et?**  
+Ez egy olyan könyvtár, amelyet Excel-táblázatok programozott létrehozására, módosítására és konvertálására terveztek.
 
-2. **Megváltoztathatom a betűtípust a félkövéren kívül?**
-   - Igen! Hasonló módszerekkel módosíthatja a különböző aspektusokat, például a színt, a méretet és a dőlt betűtípust.
+**Megváltoztathatom a betűtípust a félkövéren kívül?**  
+Igen! Hasonló módszerekkel módosíthatja a különböző aspektusokat, például a színt, a méretet és a dőlt betűtípust.
 
-3. **Hogyan alkalmazhatok egyszerre több stílust különböző cellákra?**
-   - Végigjárhatja a kívánt cellatartományt, és alkalmazhatja a stílusbeállításokat egyenként vagy tömegesen.
+**Hogyan alkalmazhatok egyszerre több stílust különböző cellákra?**  
+Végigjárhatja a kívánt cellatartományt, és alkalmazhatja a stílusbeállításokat egyenként vagy tömegesen.
 
-4. **Az Aspose.Cells kompatibilis az Excel összes verziójával?**
-   - Széles skálát támogat, az Excel 97/2000-től az újabb formátumokig, mint például az XLSX.
+**Az Aspose.Cells kompatibilis az Excel összes verziójával?**  
+Széles skálát támogat, az Excel 97/2000-től az újabb formátumokig, mint például az XLSX.
 
-5. **Hol találok további forrásokat az Aspose.Cells for .NET-tel kapcsolatban?**
-   - Nézd meg a [hivatalos dokumentáció](https://reference.aspose.com/cells/net/) és közösségi fórumokon részletes útmutatókat és támogatást talál.
+**Hol találok további forrásokat az Aspose.Cells for .NET-tel kapcsolatban?**  
+Nézd meg a [hivatalos dokumentáció](https://reference.aspose.com/cells/net/) és közösségi fórumokon részletes útmutatókat és támogatást talál.
 
 ## Erőforrás
 - **Dokumentáció**Átfogó útmutató az Aspose.Cells funkcióinak használatához. [Látogasson el ide](https://reference.aspose.com/cells/net/)

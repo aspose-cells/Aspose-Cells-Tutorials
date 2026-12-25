@@ -199,17 +199,17 @@ En suivant ce tutoriel, vous avez appris à créer un classeur Excel, à le remp
 
 ## Section FAQ
 
-1. **Comment installer Aspose.Cells pour .NET ?**
-   - Utiliser le gestionnaire de packages NuGet : `Install-Package Aspose.Cells`.
+**Comment installer Aspose.Cells pour .NET ?**  
+Utiliser le gestionnaire de packages NuGet : `Install-Package Aspose.Cells`.
 
-2. **Puis-je utiliser Aspose.Cells sans licence ?**
-   - Oui, mais avec des limitations telles que les filigranes d’évaluation.
+**Puis-je utiliser Aspose.Cells sans licence ?**  
+Oui, mais avec des limitations telles que les filigranes d’évaluation.
 
-3. **Quels types de graphiques peuvent être créés à l’aide d’Aspose.Cells ?**
-   - Différents types de graphiques, notamment linéaires, à barres, à secteurs, en nuage de points, etc.
+**Quels types de graphiques peuvent être créés à l’aide d’Aspose.Cells ?**  
+Différents types de graphiques, notamment linéaires, à barres, à secteurs, en nuage de points, etc.
 
-4. **Comment gérer efficacement de grands ensembles de données dans Aspose.Cells ?**
-   - Chargez uniquement les plages de données requises et utilisez des pratiques de gestion de la mémoire efficaces.
+**Comment gérer efficacement de grands ensembles de données dans Aspose.Cells ?**  
+Chargez uniquement les plages de données requises et utilisez des pratiques de gestion de la mémoire efficaces.
 
-5. **Où puis-je trouver des ressources supplémentaires pour apprendre Aspose.Cells ?**
-   - Visitez le [documentation officielle](https://reference.aspose.com/cells/net/).
+**Où puis-je trouver des ressources supplémentaires pour apprendre Aspose.Cells ?**  
+Visitez le [documentation officielle](https://reference.aspose.com/cells/net/).

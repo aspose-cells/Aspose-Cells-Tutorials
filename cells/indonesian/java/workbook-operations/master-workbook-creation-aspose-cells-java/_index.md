@@ -138,16 +138,21 @@ Saat bekerja dengan kumpulan data besar, pertimbangkan hal berikut:
 Anda kini telah menguasai pembuatan dan penataan buku kerja Excel dengan Aspose.Cells untuk Java. Dengan mengikuti langkah-langkah ini, Anda dapat mengotomatiskan dan menyempurnakan tugas pengelolaan berkas Excel secara efisien. Untuk lebih jauh mengeksplorasi apa yang ditawarkan Aspose.Cells, pelajari dokumentasinya atau cobalah beberapa fitur lanjutan seperti pembuatan bagan dan tabel pivot.
 
 ## GYIK szekció
-1. **Bagaimana cara mengatur teks superskrip, bukan subskrip?**
-   - Használat `font.setSuperscript(true);` menggantikan `setSubscript()`.
-2. **Az Aspose.Cells hatékonyan tudja kezelni a nagy Excel fájlokat?**
-   - Ya, ini dioptimalkan untuk menangani kumpulan data besar dengan jejak memori minimal.
-3. **Apakah ada cara untuk menerapkan pemformatan bersyarat menggunakan Aspose.Cells Java?**
-   - Ya, Aspose.Cells mendukung pemformatan bersyarat, yang memungkinkan Anda memberi gaya sel secara dinamis berdasarkan nilainya.
-4. **Bagaimana cara menyimpan buku kerja dalam format yang berbeda?**
-   - Használat `workbook.save("path/to/file", SaveFormat.XLSX);` ahol `SaveFormat` menentukan format yang diinginkan.
-5. **Bisakah Aspose.Cells terintegrasi dengan kerangka kerja Java seperti Spring atau Hibernate?**
-   - Tentu saja, ini terintegrasi secara mulus ke dalam lingkungan aplikasi berbasis Java apa pun.
+
+**Bagaimana cara mengatur teks superskrip, bukan subskrip?**  
+Használat `font.setSuperscript(true);` menggantikan `setSubscript()`.
+
+**Az Aspose.Cells hatékonyan tudja kezelni a nagy Excel fájlokat?**  
+Ya, ini dioptimalkan untuk menangani kumpulan data besar dengan jejak memori minimal.
+
+**Apakah ada cara untuk menerapkan pemformatan bersyarat menggunakan Aspose.Cells Java?**  
+Ya, Aspose.Cells mendukung pemformatan bersyarat, yang memungkinkan Anda memberi gaya sel secara dinamis berdasarkan nilainya.
+
+**Bagaimana cara menyimpan buku kerja dalam format yang berbeda?**  
+Használat `workbook.save("path/to/file", SaveFormat.XLSX);` ahol `SaveFormat` menentukan format yang diinginkan.
+
+**Bisakah Aspose.Cells terintegrasi dengan kerangka kerja Java seperti Spring atau Hibernate?**  
+Tentu saja, ini terintegrasi secara mulus ke dalam lingkungan aplikasi berbasis Java apa pun.
 
 ## Erőforrás
 - **Dokumentáció**: [Referensi Aspose.Cells untuk Java](https://reference.aspose.com/cells/java/)

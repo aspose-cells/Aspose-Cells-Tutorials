@@ -142,16 +142,21 @@ Artık Aspose.Cells for .NET kullanarak ilkel olmayan şekillere erişme konusun
 Daha derine dalmaya hazır mısınız? Bu çözümleri bugün projelerinizde uygulamaya çalışın!
 
 ## SSS Bölümü
-1. **Excel'de ilkel olmayan şekil nedir?**
-   - İlkel olmayan şekiller, temel geometrik formların ötesinde, karmaşık tasarımlara olanak veren karmaşık grafiklerdir.
-2. **Aspose.Cells kullanarak çok sayıda şekil içeren büyük Excel dosyalarını nasıl işlerim?**
-   - Şekilleri toplu olarak işleyerek ve Aspose'un önbelleğe alma özelliklerini kullanarak optimize edin.
-3. **Aspose.Cells üzerinden erişildikten sonra ilkel olmayan şekiller düzenlenebilir mi?**
-   - Evet, boyut ve konum gibi özellikleri erişildikten sonra değiştirebilirsiniz.
-4. **Şeklim ilkel olmayan olarak tanınmıyorsa ne yapmalıyım?**
-   - Şekil türünü kullanarak doğrulayın `AutoShapeType` ve Excel'de doğru tanımlandığından emin olun.
-5. **Aspose.Cells ile şekillere erişimde herhangi bir sınırlama var mı?**
-   - Kapsamlı olmasına rağmen Aspose.Cells, standart araçların dışında oluşturulan çok karmaşık veya özel grafikler için sınırlı desteğe sahip olabilir.
+
+**Excel'de ilkel olmayan şekil nedir?**  
+İlkel olmayan şekiller, temel geometrik formların ötesinde, karmaşık tasarımlara olanak veren karmaşık grafiklerdir.
+
+**Aspose.Cells kullanarak çok sayıda şekil içeren büyük Excel dosyalarını nasıl işlerim?**  
+Şekilleri toplu olarak işleyerek ve Aspose'un önbelleğe alma özelliklerini kullanarak optimize edin.
+
+**Aspose.Cells üzerinden erişildikten sonra ilkel olmayan şekiller düzenlenebilir mi?**  
+Evet, boyut ve konum gibi özellikleri erişildikten sonra değiştirebilirsiniz.
+
+**Şeklim ilkel olmayan olarak tanınmıyorsa ne yapmalıyım?**  
+Şekil türünü kullanarak doğrulayın `AutoShapeType` ve Excel'de doğru tanımlandığından emin olun.
+
+**Aspose.Cells ile şekillere erişimde herhangi bir sınırlama var mı?**  
+Kapsamlı olmasına rağmen Aspose.Cells, standart araçların dışında oluşturulan çok karmaşık veya özel grafikler için sınırlı desteğe sahip olabilir.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/)

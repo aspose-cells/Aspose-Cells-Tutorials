@@ -189,20 +189,20 @@ Klaar om aan de slag te gaan? Ontdek onze middelen en begin vandaag nog met de i
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Cells voor .NET?**
-   - Een bibliotheek waarmee u met Excel-bestanden in uw .NET-toepassingen kunt werken en die een breed scala aan functionaliteiten biedt, waaronder celzoeken.
+**Wat is Aspose.Cells voor .NET?**  
+Een bibliotheek waarmee u met Excel-bestanden in uw .NET-toepassingen kunt werken en die een breed scala aan functionaliteiten biedt, waaronder celzoeken.
 
-2. **Hoe installeer ik Aspose.Cells in mijn project?**
-   - Gebruik de .NET CLI of Package Manager zoals hierboven weergegeven om het toe te voegen aan uw projectafhankelijkheden.
+**Hoe installeer ik Aspose.Cells in mijn project?**  
+Gebruik de .NET CLI of Package Manager zoals hierboven weergegeven om het toe te voegen aan uw projectafhankelijkheden.
 
-3. **Kan ik Aspose.Cells gratis gebruiken?**
-   - Ja, u kunt beginnen met een gratis proefperiode, maar voor volledige functionaliteit en ondersteuning hebt u een licentie nodig.
+**Kan ik Aspose.Cells gratis gebruiken?**  
+Ja, u kunt beginnen met een gratis proefperiode, maar voor volledige functionaliteit en ondersteuning hebt u een licentie nodig.
 
-4. **Wat zijn enkele veelvoorkomende problemen bij het gebruik van FindOptions?**
-   - Zorg ervoor dat de `LookInType` En `LookAtType` instellingen worden afgestemd op uw zoekcriteria om onverwachte resultaten te voorkomen.
+**Wat zijn enkele veelvoorkomende problemen bij het gebruik van FindOptions?**  
+Zorg ervoor dat de `LookInType` En `LookAtType` instellingen worden afgestemd op uw zoekcriteria om onverwachte resultaten te voorkomen.
 
-5. **Hoe optimaliseer ik de prestaties bij het zoeken naar grote Excel-bestanden?**
-   - Concentreer u op gerichte zoekopdrachten, beheer uw geheugen verstandig en gebruik efficiënte coderingsmethoden.
+**Hoe optimaliseer ik de prestaties bij het zoeken naar grote Excel-bestanden?**  
+Concentreer u op gerichte zoekopdrachten, beheer uw geheugen verstandig en gebruik efficiënte coderingsmethoden.
 
 ## Bronnen
 

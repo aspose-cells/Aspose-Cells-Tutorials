@@ -145,20 +145,21 @@ Neste tutorial, você aprendeu a aproveitar o poder do Aspose.Cells .NET para ma
 Pronto para levar suas habilidades de gestão do Excel para o próximo nível? Experimente implementar essas soluções em seus projetos hoje mesmo!
 
 ## Seção de perguntas frequentes (H2)
-1. **Para que é usado o Aspose.Cells for .NET?**
-   - É uma biblioteca para gerenciar e manipular arquivos do Excel programaticamente.
 
-2. **Posso exibir fórmulas apenas para células específicas em vez de uma planilha inteira?**
-   - Sim, configurando `ShowFormulas` em intervalos de células individuais dentro do objeto de planilha.
+**Para que é usado o Aspose.Cells for .NET?**  
+É uma biblioteca para gerenciar e manipular arquivos do Excel programaticamente.
 
-3. **Como lidar com arquivos grandes do Excel com o Aspose.Cells?**
-   - Otimize o uso da memória processando dados em blocos e liberando recursos imediatamente.
+**Posso exibir fórmulas apenas para células específicas em vez de uma planilha inteira?**  
+Sim, configurando `ShowFormulas` em intervalos de células individuais dentro do objeto de planilha.
 
-4. **Existe uma maneira de reverter a visibilidade das fórmulas para valores?**
-   - Basta definir `worksheet.ShowFormulas = false;` para escondê-los novamente.
+**Como lidar com arquivos grandes do Excel com o Aspose.Cells?**  
+Otimize o uso da memória processando dados em blocos e liberando recursos imediatamente.
 
-5. **Quais são alguns problemas comuns ao carregar pastas de trabalho?**
-   - Certifique-se de que os caminhos dos arquivos estejam corretos e trate exceções como `FileNotFoundException`.
+**Existe uma maneira de reverter a visibilidade das fórmulas para valores?**  
+Basta definir `worksheet.ShowFormulas = false;` para escondê-los novamente.
+
+**Quais são alguns problemas comuns ao carregar pastas de trabalho?**  
+Certifique-se de que os caminhos dos arquivos estejam corretos e trate exceções como `FileNotFoundException`.
 
 ## Recursos
 - [Documentação do Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

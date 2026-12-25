@@ -133,20 +133,20 @@ Experimente implementar essas técnicas em seus projetos para ver como elas otim
 
 ## Seção de perguntas frequentes
 
-1. **Qual é o propósito de ler efeitos de brilho em formas do Excel?**
-   - A leitura dos efeitos de brilho permite manipulação programática, garantindo um estilo consistente em todos os documentos.
+**Qual é o propósito de ler efeitos de brilho em formas do Excel?**  
+A leitura dos efeitos de brilho permite manipulação programática, garantindo um estilo consistente em todos os documentos.
 
-2. **Posso usar o Aspose.Cells sem uma licença?**
-   - Sim, você pode começar com uma avaliação gratuita ou uma licença temporária para avaliar seus recursos.
+**Posso usar o Aspose.Cells sem uma licença?**  
+Sim, você pode começar com uma avaliação gratuita ou uma licença temporária para avaliar seus recursos.
 
-3. **Como lidar com várias formas em um arquivo do Excel?**
-   - Faça um loop através do `Shapes` coleção da planilha e aplique sua lógica a cada forma.
+**Como lidar com várias formas em um arquivo do Excel?**  
+Faça um loop através do `Shapes` coleção da planilha e aplique sua lógica a cada forma.
 
-4. **Quais são alguns problemas comuns ao trabalhar com Aspose.Cells?**
-   - Certifique-se de ter referenciado a versão correta da biblioteca, pois pode haver alterações significativas entre as versões.
+**Quais são alguns problemas comuns ao trabalhar com Aspose.Cells?**  
+Certifique-se de ter referenciado a versão correta da biblioteca, pois pode haver alterações significativas entre as versões.
 
-5. **É possível modificar os efeitos de brilho depois de lê-los?**
-   - Sim, o Aspose.Cells permite a modificação de propriedades de forma existentes, incluindo efeitos de brilho.
+**É possível modificar os efeitos de brilho depois de lê-los?**  
+Sim, o Aspose.Cells permite a modificação de propriedades de forma existentes, incluindo efeitos de brilho.
 
 ## Recursos
 - [Documentação do Aspose.Cells](https://reference.aspose.com/cells/net/)

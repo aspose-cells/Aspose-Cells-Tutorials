@@ -144,20 +144,20 @@ Készen állsz kipróbálni? Alkalmazd ezt a megoldást a projektjeidben még ma
 
 ## GYIK szekció
 
-1. **Mire használják az Aspose.Cells for Java-t?**
-   - Ez egy Excel fájlok feldolgozására szolgáló könyvtár, amely olyan funkciókat kínál, mint az olvasás, írás és konvertálás különböző formátumokba, beleértve a HTML-t is.
+**Mire használják az Aspose.Cells for Java-t?**  
+Ez egy Excel fájlok feldolgozására szolgáló könyvtár, amely olyan funkciókat kínál, mint az olvasás, írás és konvertálás különböző formátumokba, beleértve a HTML-t is.
 
-2. **Több munkalapot is konvertálhatok egyszerre?**
-   - Igen, a HtmlSaveOptions konfigurálásával kezelheti, hogy az egyes munkalapok hogyan exportálódjanak HTML-be.
+**Több munkalapot is konvertálhatok egyszerre?**  
+Igen, a HtmlSaveOptions konfigurálásával kezelheti, hogy az egyes munkalapok hogyan exportálódjanak HTML-be.
 
-3. **Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**
-   - Használjon memóriakezelési stratégiákat, és vegye figyelembe az adatfolyamok használatát kiterjedt adathalmazok kezelésekor.
+**Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**  
+Használjon memóriakezelési stratégiákat, és vegye figyelembe az adatfolyamok használatát kiterjedt adathalmazok kezelésekor.
 
-4. **Mi van, ha a konverziós folyamatom sikertelen?**
-   - Győződjön meg arról, hogy minden fájlelérési út helyes, és ellenőrizze a megfelelő jogosultságokat. Tekintse át a hibanaplókat a konkrét problémákhoz.
+**Mi van, ha a konverziós folyamatom sikertelen?**  
+Győződjön meg arról, hogy minden fájlelérési út helyes, és ellenőrizze a megfelelő jogosultságokat. Tekintse át a hibanaplókat a konkrét problémákhoz.
 
-5. **Van mód a HTML kimenet formázására?**
-   - Igen, használj CSS-t a HTML-fájljaidban, vagy a HtmlSaveOptions beállítással jobban szabályozhatod a megjelenést.
+**Van mód a HTML kimenet formázására?**  
+Igen, használj CSS-t a HTML-fájljaidban, vagy a HtmlSaveOptions beállítással jobban szabályozhatod a megjelenést.
 
 ## Erőforrás
 

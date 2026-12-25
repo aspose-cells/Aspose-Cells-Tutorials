@@ -135,16 +135,21 @@ workbook.save(outDir + "SettingHeightAllRows_out.xls");
 嘗試其他 Aspose.Cells 功能來進一步自動化和優化您的電子表格任務。深入了解他們的文件以獲取更多高級功能！
 
 ## 常見問題部分
-1. **如何設定單獨的行高？**
-   - 使用 `getCells().setRowHeight(row, height)` 方法在哪裡 `row` 是指數， `height` 以點為單位。
-2. **我可以類似地調整列寬嗎？**
-   - 是的，使用 `setColumnWidth(columnIndex, widthInPoints)` 用於列。
-3. **如果我的 Aspose.Cells 版本過時了怎麼辦？**
-   - 將您的依賴項更新到最新的穩定版本以存取新功能和錯誤修復。
-4. **文件操作過程中出現異常如何處理？**
-   - 圍繞檔案操作實作 try-catch 區塊以優雅地管理錯誤。
-5. **在哪裡可以找到更多使用 Aspose.Cells 的範例？**
-   - 探索官方 [Aspose.Cells Java參考](https://reference.aspose.com/cells/java/) 以獲得全面的指南和程式碼範例。
+
+**如何設定單獨的行高？**  
+使用 `getCells().setRowHeight(row, height)` 方法在哪裡 `row` 是指數， `height` 以點為單位。
+
+**我可以類似地調整列寬嗎？**  
+是的，使用 `setColumnWidth(columnIndex, widthInPoints)` 用於列。
+
+**如果我的 Aspose.Cells 版本過時了怎麼辦？**  
+將您的依賴項更新到最新的穩定版本以存取新功能和錯誤修復。
+
+**文件操作過程中出現異常如何處理？**  
+圍繞檔案操作實作 try-catch 區塊以優雅地管理錯誤。
+
+**在哪裡可以找到更多使用 Aspose.Cells 的範例？**  
+探索官方 [Aspose.Cells Java參考](https://reference.aspose.com/cells/java/) 以獲得全面的指南和程式碼範例。
 
 ## 資源
 - **文件**： [Aspose.Cells Java參考](https://reference.aspose.com/cells/java/)

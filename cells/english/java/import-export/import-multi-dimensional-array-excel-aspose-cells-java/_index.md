@@ -132,20 +132,20 @@ Don't forget to download a [free trial](https://releases.aspose.com/cells/java/)
 
 ## FAQ Section (H2)
 
-1. **Q: How do I handle null values in my array when importing?**
-   - A: Aspose.Cells will leave cells empty if the corresponding value is `null`.
+**How do I handle null values in my array when importing?**  
+Aspose.Cells will leave cells empty if the corresponding value is `null`.
 
-2. **Q: Can I import arrays into specific sheets other than "Sheet1"?**
-   - A: Yes, create or access any sheet using `workbook.getWorksheets().add("SheetName")`.
+**Can I import arrays into specific sheets other than "Sheet1"?**  
+Yes, create or access any sheet using `workbook.getWorksheets().add("SheetName")`.
 
-3. **Q: What are some common issues with importing large datasets?**
-   - A: Memory consumption is a frequent issue; ensure adequate memory allocation for your JVM.
+**What are some common issues with importing large datasets?**  
+Memory consumption is a frequent issue; ensure adequate memory allocation for your JVM.
 
-4. **Q: Is there support for non-string data types in arrays?**
-   - A: Yes, Aspose.Cells supports various data types like integers and dates.
+**Is there support for non-string data types in arrays?**  
+Yes, Aspose.Cells supports various data types like integers and dates.
 
-5. **Q: How do I format cells after importing an array?**
-   - A: Use the `Style` object to apply formatting post-import using `cells.get(rowIndex, colIndex).setStyle(style)`.
+**How do I format cells after importing an array?**  
+Use the `Style` object to apply formatting post-import using `cells.get(rowIndex, colIndex).setStyle(style)`.
 
 ## Resources
 - [Aspose.Cells Java Documentation](https://reference.aspose.com/cells/java/)

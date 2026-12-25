@@ -130,16 +130,21 @@ Du har nu lärt dig hur man identifierar och konverterar SmartArt-former till gr
 Försök att implementera dessa tekniker i dina projekt och se hur de effektiviserar ditt arbetsflöde!
 
 ## FAQ-sektion
-1. **Hur installerar jag Aspose.Cells för .NET?**
-   - Använd NuGet Package Manager eller .NET CLI som visas ovan.
-2. **Kan jag konvertera flera SmartArt-former samtidigt?**
-   - Ja, gå igenom `Worksheet.Shapes` samling för att bearbeta varje form individuellt.
-3. **Vad är en gruppform i Excel?**
-   - En gruppform låter dig behandla flera element som en enhet för enklare hantering.
-4. **Hur kan jag tillämpa stilar på konverterade gruppformer?**
-   - Använd Aspose.Cells stylingmetoder efter konvertering för att anpassa utseendet.
-5. **Finns det support om jag stöter på problem?**
-   - Ja, besök [Aspose Supportforum](https://forum.aspose.com/c/cells/9) för hjälp.
+
+**Hur installerar jag Aspose.Cells för .NET?**  
+Använd NuGet Package Manager eller .NET CLI som visas ovan.
+
+**Kan jag konvertera flera SmartArt-former samtidigt?**  
+Ja, gå igenom `Worksheet.Shapes` samling för att bearbeta varje form individuellt.
+
+**Vad är en gruppform i Excel?**  
+En gruppform låter dig behandla flera element som en enhet för enklare hantering.
+
+**Hur kan jag tillämpa stilar på konverterade gruppformer?**  
+Använd Aspose.Cells stylingmetoder efter konvertering för att anpassa utseendet.
+
+**Finns det support om jag stöter på problem?**  
+Ja, besök [Aspose Supportforum](https://forum.aspose.com/c/cells/9) för hjälp.
 
 ## Resurser
 - Dokumentation: [Aspose.Cells .NET-referens](https://reference.aspose.com/cells/net/)

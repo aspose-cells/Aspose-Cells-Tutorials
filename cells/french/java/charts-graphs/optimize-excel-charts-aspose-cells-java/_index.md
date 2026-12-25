@@ -183,20 +183,20 @@ Dans ce tutoriel, vous avez appris à utiliser Aspose.Cells pour Java pour amél
 
 ## Section FAQ (H2)
 
-1. **Comment installer Aspose.Cells pour Java ?** 
-   Suivez les instructions Maven ou Gradle fournies dans la section de configuration pour l'ajouter en tant que dépendance.
+**Comment installer Aspose.Cells pour Java ?**  
+Suivez les instructions Maven ou Gradle fournies dans la section de configuration pour l'ajouter en tant que dépendance.
 
-2. **Puis-je utiliser Aspose.Cells sans acheter immédiatement une licence ?**
-   Oui, vous pouvez télécharger une version d'essai gratuite et obtenir une licence temporaire sur le site Web d'Aspose.
+**Puis-je utiliser Aspose.Cells sans acheter immédiatement une licence ?**  
+Oui, vous pouvez télécharger une version d'essai gratuite et obtenir une licence temporaire sur le site Web d'Aspose.
 
-3. **Quels sont les problèmes courants lors de la définition des titres des graphiques ?**
-   Assurez-vous que votre plage de données est correctement spécifiée et que l’objet graphique est correctement instancié.
+**Quels sont les problèmes courants lors de la définition des titres des graphiques ?**  
+Assurez-vous que votre plage de données est correctement spécifiée et que l’objet graphique est correctement instancié.
 
-4. **Comment personnaliser les titres des axes dans mes graphiques ?**
-   Utiliser `getCategoryAxis()` et `getValueAxis()` méthodes pour accéder et définir les titres des deux axes.
+**Comment personnaliser les titres des axes dans mes graphiques ?**  
+Utiliser `getCategoryAxis()` et `getValueAxis()` méthodes pour accéder et définir les titres des deux axes.
 
-5. **Est-il possible de modifier les couleurs des séries de manière dynamique en fonction des conditions ?**
-   Oui, vous pouvez utiliser la logique conditionnelle dans votre code Java pour définir les couleurs des séries par programmation.
+**Est-il possible de modifier les couleurs des séries de manière dynamique en fonction des conditions ?**  
+Oui, vous pouvez utiliser la logique conditionnelle dans votre code Java pour définir les couleurs des séries par programmation.
 
 ## Ressources
 - **Documentation**: [API Java Aspose.Cells](https://reference.aspose.com/cells/java/)

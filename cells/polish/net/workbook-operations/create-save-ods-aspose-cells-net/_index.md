@@ -166,20 +166,20 @@ Wypróbuj wdrożenie rozwiązania w projekcie testowym, aby zobaczyć, jak pasuj
 
 ## Sekcja FAQ
 
-1. **Czym jest ODS?**
-   - ODS (OpenDocument Spreadsheet) to otwarty format pliku XML używany w arkuszach kalkulacyjnych, zwłaszcza tych opartych na pakietach LibreOffice i OpenOffice.
+**Czym jest ODS?**  
+ODS (OpenDocument Spreadsheet) to otwarty format pliku XML używany w arkuszach kalkulacyjnych, zwłaszcza tych opartych na pakietach LibreOffice i OpenOffice.
 
-2. **Jak zainstalować Aspose.Cells dla .NET?**
-   - Użyj Menedżera pakietów NuGet lub .NET CLI, jak pokazano w tym samouczku.
+**Jak zainstalować Aspose.Cells dla .NET?**  
+Użyj Menedżera pakietów NuGet lub .NET CLI, jak pokazano w tym samouczku.
 
-3. **Czym są specyfikacje ODF?**
-   - ODF (OpenDocument Format) to standard plików dokumentów, obejmujący arkusze kalkulacyjne, dokumenty tekstowe i prezentacje.
+**Czym są specyfikacje ODF?**  
+ODF (OpenDocument Format) to standard plików dokumentów, obejmujący arkusze kalkulacyjne, dokumenty tekstowe i prezentacje.
 
-4. **Czy mogę używać Aspose.Cells z innymi formatami arkuszy kalkulacyjnych?**
-   - Tak, Aspose.Cells obsługuje wiele formatów, takich jak XLSX, CSV, PDF itp.
+**Czy mogę używać Aspose.Cells z innymi formatami arkuszy kalkulacyjnych?**  
+Tak, Aspose.Cells obsługuje wiele formatów, takich jak XLSX, CSV, PDF itp.
 
-5. **Co zrobić, jeśli mój plik ODS nie zostanie zapisany prawidłowo?**
-   - Upewnij się, że ścieżki katalogów są poprawne i że masz niezbędne uprawnienia do zapisu. Sprawdź, czy w kodzie nie ma żadnych wyjątków.
+**Co zrobić, jeśli mój plik ODS nie zostanie zapisany prawidłowo?**  
+Upewnij się, że ścieżki katalogów są poprawne i że masz niezbędne uprawnienia do zapisu. Sprawdź, czy w kodzie nie ma żadnych wyjątków.
 
 ## Zasoby
 

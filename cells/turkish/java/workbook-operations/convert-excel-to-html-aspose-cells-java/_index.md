@@ -144,20 +144,20 @@ Denemeye hazır mısınız? Bu çözümü bugün projelerinize uygulayın!
 
 ## SSS Bölümü
 
-1. **Java için Aspose.Cells ne için kullanılır?**
-   - Excel dosyalarını işlemek için kullanılan, okuma, yazma ve HTML de dahil olmak üzere çeşitli formatlara dönüştürme gibi işlevler sunan bir kütüphanedir.
+**Java için Aspose.Cells ne için kullanılır?**  
+Excel dosyalarını işlemek için kullanılan, okuma, yazma ve HTML de dahil olmak üzere çeşitli formatlara dönüştürme gibi işlevler sunan bir kütüphanedir.
 
-2. **Birden fazla çalışma sayfasını aynı anda dönüştürebilir miyim?**
-   - Evet, HtmlSaveOptions'ı yapılandırarak her sayfanın HTML'ye nasıl aktarılacağını yönetebilirsiniz.
+**Birden fazla çalışma sayfasını aynı anda dönüştürebilir miyim?**  
+Evet, HtmlSaveOptions'ı yapılandırarak her sayfanın HTML'ye nasıl aktarılacağını yönetebilirsiniz.
 
-3. **Büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**
-   - Kapsamlı veri kümeleriyle uğraşırken bellek yönetimi stratejilerini kullanın ve veri akışını göz önünde bulundurun.
+**Büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**  
+Kapsamlı veri kümeleriyle uğraşırken bellek yönetimi stratejilerini kullanın ve veri akışını göz önünde bulundurun.
 
-4. **Dönüştürme işlemim başarısız olursa ne olur?**
-   - Tüm dosya yollarının doğru olduğundan emin olun ve yeterli izinleri kontrol edin. Belirli sorunlar için hata günlüklerini inceleyin.
+**Dönüştürme işlemim başarısız olursa ne olur?**  
+Tüm dosya yollarının doğru olduğundan emin olun ve yeterli izinleri kontrol edin. Belirli sorunlar için hata günlüklerini inceleyin.
 
-5. **HTML çıktısını biçimlendirmenin bir yolu var mı?**
-   - Evet, HTML dosyalarınızda CSS kullanın veya görünüm üzerinde daha fazla kontrole sahip olmak için HtmlSaveOptions'ı değiştirin.
+**HTML çıktısını biçimlendirmenin bir yolu var mı?**  
+Evet, HTML dosyalarınızda CSS kullanın veya görünüm üzerinde daha fazla kontrole sahip olmak için HtmlSaveOptions'ı değiştirin.
 
 ## Kaynaklar
 

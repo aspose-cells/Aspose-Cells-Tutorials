@@ -155,16 +155,20 @@ Testa att implementera lösningen själv med en gratis provperiod och utforska m
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Cells för Java?**
-   - Det är ett robust bibliotek som möjliggör kalkylbladsbearbetning i Java-applikationer.
-2. **Kan jag använda Aspose.Cells för att konvertera Excel-filer också?**
-   - Ja, den stöder olika format inklusive Excel och Numbers.
-3. **Kostar det något att använda Aspose.Cells?**
-   - En gratis provperiod är tillgänglig; för utökade funktioner krävs ett licensköp.
-4. **Hur hanterar jag fel när jag laddar ett kalkylblad?**
-   - Se till att filsökvägen är korrekt och att du använder format som stöds.
-5. **Vilka är systemkraven för att köra Aspose.Cells?**
-   - Java 8 eller senare rekommenderas; inga specifika hårdvarubegränsningar utöver typiska applikationsbehov.
+**Vad är Aspose.Cells för Java?**  
+Det är ett robust bibliotek som möjliggör kalkylbladsbearbetning i Java-applikationer.
+
+**Kan jag använda Aspose.Cells för att konvertera Excel-filer också?**  
+Ja, den stöder olika format inklusive Excel och Numbers.
+
+**Kostar det något att använda Aspose.Cells?**  
+En gratis provperiod är tillgänglig; för utökade funktioner krävs ett licensköp.
+
+**Hur hanterar jag fel när jag laddar ett kalkylblad?**  
+Se till att filsökvägen är korrekt och att du använder format som stöds.
+
+**Vilka är systemkraven för att köra Aspose.Cells?**  
+Java 8 eller senare rekommenderas; inga specifika hårdvarubegränsningar utöver typiska applikationsbehov.
 
 ## Resurser
 

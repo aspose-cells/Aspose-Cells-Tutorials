@@ -173,20 +173,20 @@ Ready to implement these solutions in your projects? Head over to the [Aspose do
 
 ## FAQ Section
 
-1. **What happens if I don't set a license for Aspose.Cells?**
-   - Without a valid license, Aspose.Cells operates in evaluation mode with some limitations on features and file size.
+**What happens if I don't set a license for Aspose.Cells?**  
+Without a valid license, Aspose.Cells operates in evaluation mode with some limitations on features and file size.
 
-2. **Can I update my license after purchase?**
-   - Yes, you can renew or update your license through the Aspose website to extend support or upgrade versions.
+**Can I update my license after purchase?**  
+Yes, you can renew or update your license through the Aspose website to extend support or upgrade versions.
 
-3. **Where do I find detailed documentation for advanced features?**
-   - Detailed guides and API references are available at [Aspose Documentation](https://reference.aspose.com/cells/java/).
+**Where do I find detailed documentation for advanced features?**  
+Detailed guides and API references are available at [Aspose Documentation](https://reference.aspose.com/cells/java/).
 
-4. **What if my application throws a licensing error?**
-   - Check the license file path, ensure your Aspose.Cells version is compatible with your license, and verify that you've correctly applied it.
+**What if my application throws a licensing error?**  
+Check the license file path, ensure your Aspose.Cells version is compatible with your license, and verify that you've correctly applied it.
 
-5. **How can I get support if I encounter issues?**
-   - Visit the [Aspose Support Forum](https://forum.aspose.com/c/cells/9) for assistance from community members and official support staff.
+**How can I get support if I encounter issues?**  
+Visit the [Aspose Support Forum](https://forum.aspose.com/c/cells/9) for assistance from community members and official support staff.
 
 ## Resources
 - **Documentation**: Dive deeper into Aspose.Cells features at [Aspose Documentation](https://reference.aspose.com/cells/java/).

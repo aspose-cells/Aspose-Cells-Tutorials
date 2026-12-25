@@ -144,16 +144,21 @@ Ebben az útmutatóban azt tárgyaltuk, hogyan lehet hatékonyan egyesíteni és
 **Következő lépések:** Fedezzen fel további funkciókat, mint például a diagramkezelés, a feltételes formázás és az adatellenőrzés az Aspose.Cells segítségével, hogy növelje Excel-feldolgozási képességeit.
 
 ## GYIK szekció
-1. **Egyesíthetek cellákat több munkalapon?**
-   - Igen, de minden egyes munkalapot külön kell kezelni ugyanazon a munkafüzeten belül.
-2. **Minden cellatípushoz elérhető a szöveg tördelése?**
-   - szöveg körbefuttatása elsősorban szövegalapú cellákhoz készült, és nem feltétlenül befolyásolja a képlet- vagy képcellákat.
-3. **Hogyan befolyásolja az automatikus illesztés a teljesítményt nagy adathalmazok esetén?**
-   - Míg az automatikus illesztés javítja az olvashatóságot, növelheti a feldolgozási időt nagy mennyiségű adat esetén; optimalizáláshoz szelektíven használja.
-4. **Visszavonhatok egy egyesítési műveletet a kódban?**
-   - Igen, a cellákat szétválaszthatja a következővel: `range.unMerge()` ha szükséges.
-5. **Milyen gyakori problémák merülhetnek fel az egyesített cellák formázásával kapcsolatban?**
-   - Az illesztési hibák és a helytelen formázás elkerülése érdekében ügyeljen arra, hogy az egyesítés után a stílusok megfelelően legyenek alkalmazva.
+
+**Egyesíthetek cellákat több munkalapon?**  
+Igen, de minden egyes munkalapot külön kell kezelni ugyanazon a munkafüzeten belül.
+
+**Minden cellatípushoz elérhető a szöveg tördelése?**  
+szöveg körbefuttatása elsősorban szövegalapú cellákhoz készült, és nem feltétlenül befolyásolja a képlet- vagy képcellákat.
+
+**Hogyan befolyásolja az automatikus illesztés a teljesítményt nagy adathalmazok esetén?**  
+Míg az automatikus illesztés javítja az olvashatóságot, növelheti a feldolgozási időt nagy mennyiségű adat esetén; optimalizáláshoz szelektíven használja.
+
+**Visszavonhatok egy egyesítési műveletet a kódban?**  
+Igen, a cellákat szétválaszthatja a következővel: `range.unMerge()` ha szükséges.
+
+**Milyen gyakori problémák merülhetnek fel az egyesített cellák formázásával kapcsolatban?**  
+Az illesztési hibák és a helytelen formázás elkerülése érdekében ügyeljen arra, hogy az egyesítés után a stílusok megfelelően legyenek alkalmazva.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/java/)

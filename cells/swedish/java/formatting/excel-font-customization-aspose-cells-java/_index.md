@@ -150,20 +150,21 @@ Du har framgångsrikt lärt dig hur du kommer åt och uppdaterar teckensnittsins
 - Experimentera med att integrera Aspose.Cells med databaser för automatiserad rapportgenerering.
 
 ## FAQ-sektion
-1. **Vilka är systemkraven för att använda Aspose.Cells?**
-   - En maskin som kör Java JDK och en IDE som stöder Maven- eller Gradle-projekt.
 
-2. **Kan jag ändra flera teckensnittsinställningar samtidigt?**
-   - Ja, du kan iterera över allt `FontSetting` objekt i en cell för att tillämpa ändringar gemensamt.
+**Vilka är systemkraven för att använda Aspose.Cells?**  
+En maskin som kör Java JDK och en IDE som stöder Maven- eller Gradle-projekt.
 
-3. **Är det möjligt att återställa teckensnittsändringar gjorda med Aspose.Cells?**
-   - Absolut, du kan återställa originalteckensnitt genom att spara det ursprungliga tillståndet innan du gör ändringar.
+**Kan jag ändra flera teckensnittsinställningar samtidigt?**  
+Ja, du kan iterera över allt `FontSetting` objekt i en cell för att tillämpa ändringar gemensamt.
 
-4. **Hur hanterar jag fel vid teckensnittsuppdateringar i Excel-filer?**
-   - Implementera undantagshantering kring din kodlogik för att upptäcka och hantera eventuella runtime-problem.
+**Är det möjligt att återställa teckensnittsändringar gjorda med Aspose.Cells?**  
+Absolut, du kan återställa originalteckensnitt genom att spara det ursprungliga tillståndet innan du gör ändringar.
 
-5. **Kan Aspose.Cells användas för storskalig databehandling?**
-   - Ja, men överväg att optimera resursanvändningen som diskuterats tidigare för bästa prestanda.
+**Hur hanterar jag fel vid teckensnittsuppdateringar i Excel-filer?**  
+Implementera undantagshantering kring din kodlogik för att upptäcka och hantera eventuella runtime-problem.
+
+**Kan Aspose.Cells användas för storskalig databehandling?**  
+Ja, men överväg att optimera resursanvändningen som diskuterats tidigare för bästa prestanda.
 
 ## Resurser
 - [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/java/)

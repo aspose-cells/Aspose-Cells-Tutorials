@@ -213,20 +213,20 @@ Creating Excel workbooks with pie charts using Aspose.Cells for .NET is a powerf
 
 ## FAQ Section
 
-1. **How do I install Aspose.Cells for .NET?**
-   - Use the .NET CLI or Package Manager as described in the setup section.
+**How do I install Aspose.Cells for .NET?**  
+Use the .NET CLI or Package Manager as described in the setup section.
 
-2. **Can I use Aspose.Cells for free?**
-   - A free trial is available, but a license is needed for extended features and commercial use.
+**Can I use Aspose.Cells for free?**  
+A free trial is available, but a license is needed for extended features and commercial use.
 
-3. **What chart types can I create with Aspose.Cells?**
-   - Besides pie charts, you can create bar, line, scatter, area, and more using Aspose.Cells.
+**What chart types can I create with Aspose.Cells?**  
+Besides pie charts, you can create bar, line, scatter, area, and more using Aspose.Cells.
 
-4. **How do I handle large datasets in Excel with Aspose.Cells?**
-   - Use the library's efficient data handling features to manage and process large datasets effectively.
+**How do I handle large datasets in Excel with Aspose.Cells?**  
+Use the library's efficient data handling features to manage and process large datasets effectively.
 
-5. **Is Aspose.Cells compatible with all versions of .NET?**
-   - Yes, it is compatible with a wide range of .NET Frameworks and .NET Core versions.
+**Is Aspose.Cells compatible with all versions of .NET?**  
+Yes, it is compatible with a wide range of .NET Frameworks and .NET Core versions.
 
 ## Keyword Recommendations
 - "Aspose.Cells for .NET"

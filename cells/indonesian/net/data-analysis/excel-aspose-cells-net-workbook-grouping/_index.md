@@ -159,20 +159,20 @@ Siap untuk meningkatkan keterampilan Excel Anda ke tingkat berikutnya? Cobalah m
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells .NET-hez?**  
-   Pustaka yang canggih untuk mengelola dan memanipulasi berkas Excel secara terprogram.
-   
-2. **Bagaimana cara menginstal Aspose.Cells di komputer saya?**  
-   Gunakan .NET CLI atau Manajer Paket seperti yang dijelaskan di atas.
+**Mi az Aspose.Cells .NET-hez?**  
+Pustaka yang canggih untuk mengelola dan memanipulasi berkas Excel secara terprogram.
 
-3. **Bisakah saya mengelompokkan lebih dari baris atau kolom sekaligus?**  
-   Ya, Anda dapat menyesuaikannya `StartRow`, `TotalCount` untuk baris dan `StartColumn`, `TotalCount` untuk kolom yang sesuai.
+**Bagaimana cara menginstal Aspose.Cells di komputer saya?**  
+Gunakan .NET CLI atau Manajer Paket seperti yang dijelaskan di atas.
 
-4. **Bagaimana jika berkas Excel saya terlalu besar untuk ditangani secara efisien?**  
-   Pertimbangkan untuk mengoptimalkan pemrosesan data dalam potongan atau memanfaatkan fitur lanjutan Aspose.Cells seperti streaming.
+**Bisakah saya mengelompokkan lebih dari baris atau kolom sekaligus?**  
+Ya, Anda dapat menyesuaikannya `StartRow`, `TotalCount` untuk baris dan `StartColumn`, `TotalCount` untuk kolom yang sesuai.
 
-5. **Hol találok további forrásokat az Aspose.Cells-szel kapcsolatban?**  
-   Ellenőrizze a [Aspose dokumentáció](https://reference.aspose.com/cells/net/) dan tautan lain disediakan untuk panduan dan dukungan komprehensif.
+**Bagaimana jika berkas Excel saya terlalu besar untuk ditangani secara efisien?**  
+Pertimbangkan untuk mengoptimalkan pemrosesan data dalam potongan atau memanfaatkan fitur lanjutan Aspose.Cells seperti streaming.
+
+**Hol találok további forrásokat az Aspose.Cells-szel kapcsolatban?**  
+Ellenőrizze a [Aspose dokumentáció](https://reference.aspose.com/cells/net/) dan tautan lain disediakan untuk panduan dan dukungan komprehensif.
 
 ## Erőforrás
 

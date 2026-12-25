@@ -158,16 +158,21 @@ Vous avez appris à définir une police par défaut lors de la conversion de fic
 **Prochaines étapes**:Essayez d’implémenter cette solution dans vos projets et personnalisez-la pour l’adapter à vos besoins spécifiques.
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Cells pour .NET ?**
-   - Une bibliothèque qui permet la manipulation et la conversion de fichiers Excel dans les applications .NET.
-2. **Comment installer Aspose.Cells ?**
-   - Utilisez le gestionnaire de packages NuGet ou l’interface de ligne de commande .NET comme indiqué ci-dessus.
-3. **Puis-je utiliser cette fonctionnalité avec des versions plus anciennes de .NET ?**
-   - Assurez la compatibilité en vérifiant la configuration système requise de la bibliothèque.
-4. **Que faire si ma police par défaut n’est pas prise en charge sur tous les systèmes ?**
-   - La police par défaut spécifiée sera utilisée, garantissant la cohérence entre les plates-formes.
-5. **Où puis-je trouver plus de ressources et d'assistance pour Aspose.Cells ?**
-   - Se référer à [Documentation Aspose](https://reference.aspose.com/cells/net/) ou le [Forum d'assistance](https://forum.aspose.com/c/cells/9).
+
+**Qu'est-ce qu'Aspose.Cells pour .NET ?**  
+Une bibliothèque qui permet la manipulation et la conversion de fichiers Excel dans les applications .NET.
+
+**Comment installer Aspose.Cells ?**  
+Utilisez le gestionnaire de packages NuGet ou l’interface de ligne de commande .NET comme indiqué ci-dessus.
+
+**Puis-je utiliser cette fonctionnalité avec des versions plus anciennes de .NET ?**  
+Assurez la compatibilité en vérifiant la configuration système requise de la bibliothèque.
+
+**Que faire si ma police par défaut n’est pas prise en charge sur tous les systèmes ?**  
+La police par défaut spécifiée sera utilisée, garantissant la cohérence entre les plates-formes.
+
+**Où puis-je trouver plus de ressources et d'assistance pour Aspose.Cells ?**  
+Se référer à [Documentation Aspose](https://reference.aspose.com/cells/net/) ou le [Forum d'assistance](https://forum.aspose.com/c/cells/9).
 
 ## Ressources
 - **Documentation**: [Référence Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

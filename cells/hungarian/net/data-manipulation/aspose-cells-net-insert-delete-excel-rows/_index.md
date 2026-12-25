@@ -143,16 +143,21 @@ Most már elsajátítottad a sorok beszúrását és törlését az Excel-munkaf
 További felfedezéshez érdemes lehet az Aspose.Cells által kínált egyéb funkciókat is megismerni, vagy integrálni további rendszerekkel, például adatbázisokkal vagy webes alkalmazásokkal.
 
 ## GYIK szekció
-1. **Mi a minimálisan szükséges .NET verzió?**
-   - Az Aspose.Cells támogatja a .NET Framework 4.0-s és újabb verzióit, beleértve a .NET Core-t is.
-2. **Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**
-   - Az Aspose.Cells által biztosított streamelési metódusok használata a memóriahasználat hatékony kezeléséhez.
-3. **Tudok egyszerre több munkalapot is kezelni?**
-   - Igen, ismételje meg a `Worksheets` gyűjtemény, hogy szükség szerint hozzáférhessen és módosíthassa az egyes lapokat.
-4. **Van támogatás a különböző Excel formátumokhoz?**
-   - Az Aspose.Cells különféle formátumokat támogat, beleértve az XLSX, XLSM és CSV formátumokat.
-5. **Hol találok haladóbb példákat az Aspose.Cells használatára?**
-   - Látogassa meg a [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/) átfogó útmutatókért és példákért.
+
+**Mi a minimálisan szükséges .NET verzió?**  
+Az Aspose.Cells támogatja a .NET Framework 4.0-s és újabb verzióit, beleértve a .NET Core-t is.
+
+**Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**  
+Az Aspose.Cells által biztosított streamelési metódusok használata a memóriahasználat hatékony kezeléséhez.
+
+**Tudok egyszerre több munkalapot is kezelni?**  
+Igen, ismételje meg a `Worksheets` gyűjtemény, hogy szükség szerint hozzáférhessen és módosíthassa az egyes lapokat.
+
+**Van támogatás a különböző Excel formátumokhoz?**  
+Az Aspose.Cells különféle formátumokat támogat, beleértve az XLSX, XLSM és CSV formátumokat.
+
+**Hol találok haladóbb példákat az Aspose.Cells használatára?**  
+Látogassa meg a [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/) átfogó útmutatókért és példákért.
 
 ## Erőforrás
 - **Dokumentáció:** Részletes útmutatók megtekintése itt: [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/).

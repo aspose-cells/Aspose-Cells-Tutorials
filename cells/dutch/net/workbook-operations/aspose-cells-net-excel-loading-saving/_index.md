@@ -110,16 +110,21 @@ Met deze handleiding hebt u de mogelijkheden ontdekt om Excel-bestanden efficië
 **Volgende stappen**: Ontdek meer functies van Aspose.Cells door de uitgebreide documentatie te raadplegen en te experimenteren met verschillende bestandsindelingen.
 
 ## FAQ-sectie
-1. **Wat is Aspose.Cells?**
-   - Een uitgebreide bibliotheek voor Excel-verwerking binnen .NET-toepassingen.
-2. **Hoe ga ik om met grote Excel-bestanden?**
-   - Gebruik streaming om gegevens in delen te verwerken, waardoor het geheugengebruik wordt verminderd.
-3. **Kan ik Excel-bestanden laden die met een wachtwoord zijn beveiligd?**
-   - Ja, gebruik de `Workbook` constructor met een `LoadOptions` object dat het wachtwoord specificeert.
-4. **Wordt er ondersteuning geboden voor andere bestandsformaten dan HTML?**
-   - Aspose.Cells ondersteunt verschillende formaten, zoals PDF, CSV en afbeeldingsbestanden.
-5. **Wat moet ik doen als ik tijdens het testen een licentiefout tegenkom?**
-   - Zorg ervoor dat u uw proef- of tijdelijke licentie correct hebt ingesteld in het project.
+
+**Wat is Aspose.Cells?**  
+Een uitgebreide bibliotheek voor Excel-verwerking binnen .NET-toepassingen.
+
+**Hoe ga ik om met grote Excel-bestanden?**  
+Gebruik streaming om gegevens in delen te verwerken, waardoor het geheugengebruik wordt verminderd.
+
+**Kan ik Excel-bestanden laden die met een wachtwoord zijn beveiligd?**  
+Ja, gebruik de `Workbook` constructor met een `LoadOptions` object dat het wachtwoord specificeert.
+
+**Wordt er ondersteuning geboden voor andere bestandsformaten dan HTML?**  
+Aspose.Cells ondersteunt verschillende formaten, zoals PDF, CSV en afbeeldingsbestanden.
+
+**Wat moet ik doen als ik tijdens het testen een licentiefout tegenkom?**  
+Zorg ervoor dat u uw proef- of tijdelijke licentie correct hebt ingesteld in het project.
 
 ## Bronnen
 - **Documentatie**: [Aspose.Cells voor .NET-documentatie](https://reference.aspose.com/cells/net/)

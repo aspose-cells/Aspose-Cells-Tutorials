@@ -159,16 +159,21 @@ Thiết lập hướng trang là bước quan trọng để tạo tài liệu Ex
 **Các bước tiếp theo:** Thử nghiệm với nhiều thiết lập trang khác nhau và khám phá các chức năng khác do Aspose.Cells cung cấp cho .NET.
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể thay đổi hướng của nhiều trang tính cùng lúc không?**
-   - Vâng, lặp lại `Worksheets` bộ sưu tập để sửa đổi từng trang tính riêng lẻ.
-2. **Tôi phải làm sao nếu gặp lỗi trong quá trình thiết lập?**
-   - Xác minh môi trường và cài đặt gói của bạn; tham khảo tài liệu Aspose để biết các bước khắc phục sự cố.
-3. **Làm thế nào để đảm bảo khả năng tương thích với các phiên bản Excel khác nhau?**
-   - Aspose.Cells hỗ trợ nhiều định dạng Excel. Kiểm tra các tệp của bạn trên nhiều phiên bản để đảm bảo.
-4. **Tôi có được hỗ trợ nếu gặp vấn đề không?**
-   - Vâng, hãy ghé thăm [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9) để được hỗ trợ từ các chuyên gia cộng đồng và nhân viên Aspose.
-5. **Aspose.Cells có thể xử lý các tệp Excel lớn một cách hiệu quả không?**
-   - Nó được tối ưu hóa về hiệu suất; tuy nhiên, hãy cân nhắc việc chia nhỏ các tệp cực lớn để có tốc độ xử lý tối ưu.
+
+**Tôi có thể thay đổi hướng của nhiều trang tính cùng lúc không?**  
+Vâng, lặp lại `Worksheets` bộ sưu tập để sửa đổi từng trang tính riêng lẻ.
+
+**Tôi phải làm sao nếu gặp lỗi trong quá trình thiết lập?**  
+Xác minh môi trường và cài đặt gói của bạn; tham khảo tài liệu Aspose để biết các bước khắc phục sự cố.
+
+**Làm thế nào để đảm bảo khả năng tương thích với các phiên bản Excel khác nhau?**  
+Aspose.Cells hỗ trợ nhiều định dạng Excel. Kiểm tra các tệp của bạn trên nhiều phiên bản để đảm bảo.
+
+**Tôi có được hỗ trợ nếu gặp vấn đề không?**  
+Vâng, hãy ghé thăm [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9) để được hỗ trợ từ các chuyên gia cộng đồng và nhân viên Aspose.
+
+**Aspose.Cells có thể xử lý các tệp Excel lớn một cách hiệu quả không?**  
+Nó được tối ưu hóa về hiệu suất; tuy nhiên, hãy cân nhắc việc chia nhỏ các tệp cực lớn để có tốc độ xử lý tối ưu.
 
 ## Tài nguyên
 Để biết thêm thông tin về cách sử dụng Aspose.Cells cho .NET:

@@ -110,16 +110,20 @@ Sẵn sàng để thử nó? Truy cập [Tài liệu Aspose](https://reference.a
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để tôi chỉ chuyển đổi một số trang tính cụ thể thành hình ảnh?**
-   - Sử dụng `WorkbookRender` với các bảng tính đã chọn bằng cách lập chỉ mục trước khi hiển thị.
-2. **Aspose.Cells có thể xử lý các tệp Excel lớn một cách hiệu quả không?**
-   - Có, nhưng hãy đảm bảo quản lý bộ nhớ tối ưu và có thể điều chỉnh cài đặt JVM để có hiệu suất tốt hơn.
-3. **Ngoài TIFF, tôi có thể xuất sang những định dạng tệp nào khác?**
-   - Aspose.Cells hỗ trợ nhiều định dạng hình ảnh bao gồm PNG, JPEG và BMP.
-4. **Làm thế nào để khắc phục sự cố kết xuất với Aspose.Cells?**
-   - Kiểm tra của bạn `ImageOrPrintOptions` cấu hình và đảm bảo sổ làm việc được tải đúng cách trước khi hiển thị.
-5. **Có thể tự động hóa quy trình này cho nhu cầu báo cáo thường xuyên không?**
-   - Chắc chắn rồi! Lên lịch các tập lệnh sử dụng Aspose.Cells để xuất báo cáo theo các khoảng thời gian đã chỉ định.
+**Làm thế nào để tôi chỉ chuyển đổi một số trang tính cụ thể thành hình ảnh?**  
+Sử dụng `WorkbookRender` với các bảng tính đã chọn bằng cách lập chỉ mục trước khi hiển thị.
+
+**Aspose.Cells có thể xử lý các tệp Excel lớn một cách hiệu quả không?**  
+Có, nhưng hãy đảm bảo quản lý bộ nhớ tối ưu và có thể điều chỉnh cài đặt JVM để có hiệu suất tốt hơn.
+
+**Ngoài TIFF, tôi có thể xuất sang những định dạng tệp nào khác?**  
+Aspose.Cells hỗ trợ nhiều định dạng hình ảnh bao gồm PNG, JPEG và BMP.
+
+**Làm thế nào để khắc phục sự cố kết xuất với Aspose.Cells?**  
+Kiểm tra của bạn `ImageOrPrintOptions` cấu hình và đảm bảo sổ làm việc được tải đúng cách trước khi hiển thị.
+
+**Có thể tự động hóa quy trình này cho nhu cầu báo cáo thường xuyên không?**  
+Chắc chắn rồi! Lên lịch các tập lệnh sử dụng Aspose.Cells để xuất báo cáo theo các khoảng thời gian đã chỉ định.
 
 ## Tài nguyên
 - [Tài liệu Aspose](https://reference.aspose.com/cells/java/)

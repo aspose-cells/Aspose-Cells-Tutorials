@@ -170,16 +170,21 @@ Artık Aspose.Cells for Java kullanarak Excel'de degrade dolgulu yay şekillerin
 **Sonraki Adımlar:** Farklı şekiller ekleyerek veya Excel dosyalarınızı daha büyük projelere entegre ederek denemeler yapın.
 
 ## SSS Bölümü
-1. **Java için Aspose.Cells'i kullanmaya nasıl başlarım?**
-   - Maven/Gradle üzerinden kütüphaneyi kurun ve gerekirse lisans uygulayın.
-2. **Yayların dışında başka şekiller de ekleyebilir miyim?**
-   - Evet, keşfet `MsoDrawingType` Çeşitli seçenekler için.
-3. **Büyük Excel dosyalarını yönetmek için en iyi uygulamalar nelerdir?**
-   - Verileri verimli bir şekilde işlemek için akış API'lerini kullanın.
-4. **Degradeleri daha fazla nasıl özelleştirebilirim?**
-   - Farklı degrade stilleri ve renk duraklarını deneyin.
-5. **Aspose.Cells Java'yı kullanmak ücretsiz mi?**
-   - Deneme sürümü mevcuttur, ancak tüm işlevlerden yararlanmak için lisans gerekebilir.
+
+**Java için Aspose.Cells'i kullanmaya nasıl başlarım?**  
+Maven/Gradle üzerinden kütüphaneyi kurun ve gerekirse lisans uygulayın.
+
+**Yayların dışında başka şekiller de ekleyebilir miyim?**  
+Evet, keşfet `MsoDrawingType` Çeşitli seçenekler için.
+
+**Büyük Excel dosyalarını yönetmek için en iyi uygulamalar nelerdir?**  
+Verileri verimli bir şekilde işlemek için akış API'lerini kullanın.
+
+**Degradeleri daha fazla nasıl özelleştirebilirim?**  
+Farklı degrade stilleri ve renk duraklarını deneyin.
+
+**Aspose.Cells Java'yı kullanmak ücretsiz mi?**  
+Deneme sürümü mevcuttur, ancak tüm işlevlerden yararlanmak için lisans gerekebilir.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/cells/java/)

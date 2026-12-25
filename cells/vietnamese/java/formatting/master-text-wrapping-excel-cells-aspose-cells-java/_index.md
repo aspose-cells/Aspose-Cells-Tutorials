@@ -149,20 +149,20 @@ Sẵn sàng áp dụng kiến thức này vào thực tế? Hãy thử nghiệm 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Cách tốt nhất để điều chỉnh kích thước ô một cách linh hoạt với văn bản được ngắt dòng trong Java bằng Aspose.Cells là gì?**
-   - Sử dụng `autoFitRow` Và `autoFitColumn` phương pháp tự động điều chỉnh kích thước dựa trên nội dung.
+**Cách tốt nhất để điều chỉnh kích thước ô một cách linh hoạt với văn bản được ngắt dòng trong Java bằng Aspose.Cells là gì?**  
+Sử dụng `autoFitRow` Và `autoFitColumn` phương pháp tự động điều chỉnh kích thước dựa trên nội dung.
 
-2. **Tôi có thể áp dụng nhiều kiểu khác nhau cho văn bản được ngắt dòng trên nhiều ô không?**
-   - Có, hãy tạo nhiều đối tượng Kiểu khác nhau và áp dụng chúng riêng lẻ khi cần.
+**Tôi có thể áp dụng nhiều kiểu khác nhau cho văn bản được ngắt dòng trên nhiều ô không?**  
+Có, hãy tạo nhiều đối tượng Kiểu khác nhau và áp dụng chúng riêng lẻ khi cần.
 
-3. **Làm thế nào để xử lý các trường hợp ngoại lệ khi lưu tệp Excel bằng Aspose.Cells trong Java?**
-   - Sử dụng các khối try-catch xung quanh `save` phương pháp để bắt bất kỳ IOException nào có thể xảy ra.
+**Làm thế nào để xử lý các trường hợp ngoại lệ khi lưu tệp Excel bằng Aspose.Cells trong Java?**  
+Sử dụng các khối try-catch xung quanh `save` phương pháp để bắt bất kỳ IOException nào có thể xảy ra.
 
-4. **Có cách nào để xem trước những thay đổi trước khi lưu sổ làm việc bằng Aspose.Cells không?**
-   - Mặc dù không có chế độ xem trước trực tiếp, bạn có thể xem lại các giá trị và kiểu ô theo chương trình trước khi lưu.
+**Có cách nào để xem trước những thay đổi trước khi lưu sổ làm việc bằng Aspose.Cells không?**  
+Mặc dù không có chế độ xem trước trực tiếp, bạn có thể xem lại các giá trị và kiểu ô theo chương trình trước khi lưu.
 
-5. **Có thể áp dụng tính năng ngắt dòng văn bản có điều kiện dựa trên độ dài nội dung trong Java bằng Aspose.Cells không?**
-   - Có, triển khai logic kiểm tra độ dài nội dung và áp dụng ngắt dòng văn bản cho phù hợp.
+**Có thể áp dụng tính năng ngắt dòng văn bản có điều kiện dựa trên độ dài nội dung trong Java bằng Aspose.Cells không?**  
+Có, triển khai logic kiểm tra độ dài nội dung và áp dụng ngắt dòng văn bản cho phù hợp.
 
 ## Tài nguyên
 

@@ -144,20 +144,20 @@ Bây giờ bạn đã học được cách nhập một `ArrayList` vào Excel b
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Cells là gì?**
-   - Aspose.Cells là một thư viện cho phép các ứng dụng Java đọc, ghi và thao tác các tệp Excel theo cách lập trình.
+**Aspose.Cells là gì?**  
+Aspose.Cells là một thư viện cho phép các ứng dụng Java đọc, ghi và thao tác các tệp Excel theo cách lập trình.
 
-2. **Tôi có thể nhập dữ liệu vào nhiều bảng tính không?**
-   - Có, bạn có thể truy cập bất kỳ bảng tính nào theo chỉ mục hoặc tên của nó và sử dụng `importArrayList` phương pháp phù hợp.
+**Tôi có thể nhập dữ liệu vào nhiều bảng tính không?**  
+Có, bạn có thể truy cập bất kỳ bảng tính nào theo chỉ mục hoặc tên của nó và sử dụng `importArrayList` phương pháp phù hợp.
 
-3. **Có hỗ trợ cho các bộ sưu tập khác ngoài ArrayList không?**
-   - Aspose.Cells hỗ trợ nhập từ nhiều bộ sưu tập Java khác nhau như List, Vector, v.v.
+**Có hỗ trợ cho các bộ sưu tập khác ngoài ArrayList không?**  
+Aspose.Cells hỗ trợ nhập từ nhiều bộ sưu tập Java khác nhau như List, Vector, v.v.
 
-4. **Làm thế nào để xử lý các tập dữ liệu lớn bằng Aspose.Cells?**
-   - Tối ưu hóa cài đặt JVM và xử lý dữ liệu theo từng đợt để quản lý bộ nhớ hiệu quả.
+**Làm thế nào để xử lý các tập dữ liệu lớn bằng Aspose.Cells?**  
+Tối ưu hóa cài đặt JVM và xử lý dữ liệu theo từng đợt để quản lý bộ nhớ hiệu quả.
 
-5. **Tôi có thể nhận trợ giúp ở đâu nếu gặp vấn đề?**
-   - Ghé thăm [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9) để được hỗ trợ từ các thành viên cộng đồng và chuyên gia.
+**Tôi có thể nhận trợ giúp ở đâu nếu gặp vấn đề?**  
+Ghé thăm [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9) để được hỗ trợ từ các thành viên cộng đồng và chuyên gia.
 
 ## Tài nguyên
 

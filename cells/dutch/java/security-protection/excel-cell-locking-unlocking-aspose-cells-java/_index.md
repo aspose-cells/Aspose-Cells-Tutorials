@@ -170,16 +170,21 @@ Je beheerst nu het aanmaken, ontgrendelen en vergrendelen van cellen in Excel-we
 Ontdek de verdere functionaliteiten van de Aspose.Cells-bibliotheek om uw gegevensverwerkingsmogelijkheden in Java te verbeteren.
 
 ## FAQ-sectie
-1. **Wat is Aspose.Cells voor Java?**
-   - Een krachtige bibliotheek voor het programmatisch maken en bewerken van Excel-bestanden met behulp van Java.
-2. **Hoe ontgrendel ik alle cellen in een werkblad?**
-   - Door kolommen of rijen itereren en toepassen `style.setLocked(false)` aan ieder.
-3. **Kan ik specifieke celbereiken vergrendelen in plaats van individuele cellen?**
-   - Ja, door toegang te krijgen tot het bereik en de instelstijlen op een manier die vergelijkbaar is met het vergrendelen van afzonderlijke cellen.
-4. **Waar kan ik documentatie vinden voor de Aspose.Cells Java-bibliotheek?**
-   - Bezoek [Aspose Cells-documentatie](https://reference.aspose.com/cells/java/).
-5. **Hoe kan ik grote Excel-bestanden efficiënt verwerken met Aspose.Cells?**
-   - Maak gebruik van geheugenbeheertechnieken, zoals het verwijderen van werkmapobjecten wanneer ze niet meer nodig zijn.
+
+**Wat is Aspose.Cells voor Java?**  
+Een krachtige bibliotheek voor het programmatisch maken en bewerken van Excel-bestanden met behulp van Java.
+
+**Hoe ontgrendel ik alle cellen in een werkblad?**  
+Door kolommen of rijen itereren en toepassen `style.setLocked(false)` aan ieder.
+
+**Kan ik specifieke celbereiken vergrendelen in plaats van individuele cellen?**  
+Ja, door toegang te krijgen tot het bereik en de instelstijlen op een manier die vergelijkbaar is met het vergrendelen van afzonderlijke cellen.
+
+**Waar kan ik documentatie vinden voor de Aspose.Cells Java-bibliotheek?**  
+Bezoek [Aspose Cells-documentatie](https://reference.aspose.com/cells/java/).
+
+**Hoe kan ik grote Excel-bestanden efficiënt verwerken met Aspose.Cells?**  
+Maak gebruik van geheugenbeheertechnieken, zoals het verwijderen van werkmapobjecten wanneer ze niet meer nodig zijn.
 
 ## Bronnen
 - **Documentatie**: [Aspose Cells Java-referentie](https://reference.aspose.com/cells/java/)

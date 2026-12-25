@@ -150,16 +150,20 @@ sr.toImage(0, outDir + "/WSheetToSImage_out-" + sheet.getName() + ".jpg");
 
 ## 常见问题解答部分
 
-1. **将工作表导出为图像的最佳格式是什么？**
-   - JPEG 因其在质量和文件大小之间的平衡而被广泛使用。
-2. **我可以调整输出图像的分辨率吗？**
-   - 是的，使用 `setHorizontalResolution` 和 `setVerticalResolution` 方法 `ImageOrPrintOptions`。
-3. **是否可以仅渲染特定的工作表？**
-   - 当然，在迭代过程中按索引或名称选择工作表。
-4. **如何解决常见的渲染问题？**
-   - 确保所有依赖项都正确安装并检查执行期间是否引发任何异常。
-5. **Aspose.Cells 能有效处理大型 Excel 文件吗？**
-   - 是的，它针对性能进行了优化，但确保了足够的系统资源。
+**将工作表导出为图像的最佳格式是什么？**  
+JPEG 因其在质量和文件大小之间的平衡而被广泛使用。
+
+**我可以调整输出图像的分辨率吗？**  
+是的，使用 `setHorizontalResolution` 和 `setVerticalResolution` 方法 `ImageOrPrintOptions`。
+
+**是否可以仅渲染特定的工作表？**  
+当然，在迭代过程中按索引或名称选择工作表。
+
+**如何解决常见的渲染问题？**  
+确保所有依赖项都正确安装并检查执行期间是否引发任何异常。
+
+**Aspose.Cells 能有效处理大型 Excel 文件吗？**  
+是的，它针对性能进行了优化，但确保了足够的系统资源。
 
 ## 资源
 - [文档](https://reference.aspose.com/cells/java/)

@@ -131,16 +131,21 @@ Artık Aspose.Cells for .NET kullanarak bir Excel dosyasından HTML'ye yorumlar�
 **Harekete Geçirici Mesaj**: Excel verilerinizi çevrimiçi paylaşma şeklinizi kolaylaştırmak için bu çözümü projelerinize uygulayın!
 
 ## SSS Bölümü
-1. **Aspose.Cells for .NET nedir?**
-   - .NET geliştiricilerinin Excel dosyalarıyla programlı bir şekilde çalışmasını sağlayan bir kütüphane.
-2. **Üretim kullanımı için lisanslamayı nasıl hallederim?**
-   - Lisansınızı resmi Aspose web sitesi üzerinden satın alın.
-3. **Yorumlarla birlikte diğer öğeleri de dışarı aktarabilir miyim?**
-   - Evet, keşfet `HtmlSaveOptions` ihracat ihtiyaçlarınızı özelleştirmek için.
-4. **Excel dosyam çok büyükse ne yapmalıyım?**
-   - Gerekirse bellek kullanımını ve işlemeyi parçalar halinde yapmayı optimize etmeyi düşünün.
-5. **Aspose.Cells sorunlarıyla ilgili desteği nerede bulabilirim?**
-   - Aspose forumunu ziyaret edin veya resmi belgelere bakın [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/).
+
+**Aspose.Cells for .NET nedir?**  
+.NET geliştiricilerinin Excel dosyalarıyla programlı bir şekilde çalışmasını sağlayan bir kütüphane.
+
+**Üretim kullanımı için lisanslamayı nasıl hallederim?**  
+Lisansınızı resmi Aspose web sitesi üzerinden satın alın.
+
+**Yorumlarla birlikte diğer öğeleri de dışarı aktarabilir miyim?**  
+Evet, keşfet `HtmlSaveOptions` ihracat ihtiyaçlarınızı özelleştirmek için.
+
+**Excel dosyam çok büyükse ne yapmalıyım?**  
+Gerekirse bellek kullanımını ve işlemeyi parçalar halinde yapmayı optimize etmeyi düşünün.
+
+**Aspose.Cells sorunlarıyla ilgili desteği nerede bulabilirim?**  
+Aspose forumunu ziyaret edin veya resmi belgelere bakın [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/).
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/cells/net/)

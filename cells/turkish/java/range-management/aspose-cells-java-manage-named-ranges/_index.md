@@ -193,17 +193,17 @@ Artık Aspose.Cells for Java kullanarak adlandırılmış aralıkları oluşturm
 
 ## SSS Bölümü (H2)
 
-1. **Aspose.Cells Nedir?**
-   - Geliştiricilerin Microsoft Office'in kurulumuna ihtiyaç duymadan Excel dosyalarını programlı bir şekilde yönetmelerini sağlayan bir kütüphane.
+**Aspose.Cells Nedir?**  
+Geliştiricilerin Microsoft Office'in kurulumuna ihtiyaç duymadan Excel dosyalarını programlı bir şekilde yönetmelerini sağlayan bir kütüphane.
 
-2. **Aspose.Cells'i diğer programlama dilleriyle birlikte kullanabilir miyim?**
-   - Evet, .NET, Java, C++ ve daha fazlası için kullanılabilir, bu da onu tüm platformlarda çok yönlü kılar.
+**Aspose.Cells'i diğer programlama dilleriyle birlikte kullanabilir miyim?**  
+Evet, .NET, Java, C++ ve daha fazlası için kullanılabilir, bu da onu tüm platformlarda çok yönlü kılar.
 
-3. **Büyük veri kümelerini nasıl verimli bir şekilde yönetebilirim?**
-   - Performansı korumak için toplu işlemleri kullanın ve bellek kullanımını dikkatli bir şekilde yönetin.
+**Büyük veri kümelerini nasıl verimli bir şekilde yönetebilirim?**  
+Performansı korumak için toplu işlemleri kullanın ve bellek kullanımını dikkatli bir şekilde yönetin.
 
-4. **Farklı Excel formatları için destek var mı?**
-   - Evet, Aspose.Cells XLSX, XLS, CSV gibi çeşitli Excel dosya formatlarını destekler.
+**Farklı Excel formatları için destek var mı?**  
+Evet, Aspose.Cells XLSX, XLS, CSV gibi çeşitli Excel dosya formatlarını destekler.
 
-5. **Daha fazla kaynak veya topluluk yardımı nerede bulabilirim?**
-   - Ziyaret edin [Aspose.Cells belgeleri](https://docs.aspose.com/cells/java/) ve onlara katıl [topluluk forumları](https://forum.aspose.com/).
+**Daha fazla kaynak veya topluluk yardımı nerede bulabilirim?**  
+Ziyaret edin [Aspose.Cells belgeleri](https://docs.aspose.com/cells/java/) ve onlara katıl [topluluk forumları](https://forum.aspose.com/).

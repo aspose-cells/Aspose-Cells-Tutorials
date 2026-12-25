@@ -145,16 +145,21 @@ Anda kini telah mempelajari cara mengenkripsi dan mendekripsi file ODS menggunak
 **Következő lépések**: Bereksperimenlah dengan konfigurasi yang berbeda dan integrasikan fitur-fitur ini ke dalam proyek Anda.
 
 ## GYIK szekció
-1. **Bisakah saya menggunakan ini dengan file Excel?**
-   - Ya, Aspose.Cells mendukung format ODS dan Excel.
-2. **Bagaimana jika kata sandi hilang selama dekripsi?**
-   - Tanpa kata sandi yang benar, Anda tidak dapat mendekripsi file tersebut. Selalu simpan kata sandi dengan aman.
-3. **Bagaimana enkripsi memengaruhi ukuran file?**
-   - Enkripsi mungkin sedikit meningkatkan ukuran file karena lapisan keamanan tambahan.
-4. **Ingyenes az Aspose.Cells?**
-   - Versi uji coba tersedia, tetapi untuk fitur lengkap, pertimbangkan untuk membeli lisensi.
-5. **Apa saja persyaratan sistemnya?**
-   - Pastikan Anda memiliki Java dan IDE yang kompatibel dengan kebutuhan proyek Anda.
+
+**Bisakah saya menggunakan ini dengan file Excel?**  
+Ya, Aspose.Cells mendukung format ODS dan Excel.
+
+**Bagaimana jika kata sandi hilang selama dekripsi?**  
+Tanpa kata sandi yang benar, Anda tidak dapat mendekripsi file tersebut. Selalu simpan kata sandi dengan aman.
+
+**Bagaimana enkripsi memengaruhi ukuran file?**  
+Enkripsi mungkin sedikit meningkatkan ukuran file karena lapisan keamanan tambahan.
+
+**Ingyenes az Aspose.Cells?**  
+Versi uji coba tersedia, tetapi untuk fitur lengkap, pertimbangkan untuk membeli lisensi.
+
+**Apa saja persyaratan sistemnya?**  
+Pastikan Anda memiliki Java dan IDE yang kompatibel dengan kebutuhan proyek Anda.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

@@ -159,16 +159,21 @@ Bạn đã học thành công cách triển khai hiệu ứng phản chiếu tro
 Hãy thử áp dụng giải pháp này vào dự án tiếp theo của bạn để xem nó cải thiện các tệp Excel của bạn như thế nào!
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể áp dụng nhiều hiệu ứng phản chiếu trên một hình dạng không?**
-   - Có, bạn có thể sửa đổi cùng một hình dạng với các thiết lập khác nhau tùy theo nhu cầu.
-2. **Những hạn chế khi sử dụng Aspose.Cells cho Java là gì?**
-   - Mặc dù mạnh mẽ, Aspose.Cells có thể yêu cầu phải có giấy phép để sử dụng đầy đủ chức năng và hỗ trợ các tính năng nâng cao.
-3. **Tôi phải xử lý lỗi trong mã phản chiếu của mình như thế nào?**
-   - Sử dụng khối try-catch để quản lý ngoại lệ và đảm bảo đường dẫn tệp và chỉ mục của bạn là chính xác.
-4. **Có thể tự động áp dụng hiệu ứng phản chiếu cho nhiều hình dạng không?**
-   - Có, lặp qua các bộ sưu tập hình dạng và áp dụng các thiết lập theo chương trình.
-5. **Tôi có thể tìm thêm ví dụ về Aspose.Cells ở đâu?**
-   - Khám phá [Tài liệu Aspose](https://reference.aspose.com/cells/java/) và diễn đàn cộng đồng để có thêm nguồn lực và hỗ trợ.
+
+**Tôi có thể áp dụng nhiều hiệu ứng phản chiếu trên một hình dạng không?**  
+Có, bạn có thể sửa đổi cùng một hình dạng với các thiết lập khác nhau tùy theo nhu cầu.
+
+**Những hạn chế khi sử dụng Aspose.Cells cho Java là gì?**  
+Mặc dù mạnh mẽ, Aspose.Cells có thể yêu cầu phải có giấy phép để sử dụng đầy đủ chức năng và hỗ trợ các tính năng nâng cao.
+
+**Tôi phải xử lý lỗi trong mã phản chiếu của mình như thế nào?**  
+Sử dụng khối try-catch để quản lý ngoại lệ và đảm bảo đường dẫn tệp và chỉ mục của bạn là chính xác.
+
+**Có thể tự động áp dụng hiệu ứng phản chiếu cho nhiều hình dạng không?**  
+Có, lặp qua các bộ sưu tập hình dạng và áp dụng các thiết lập theo chương trình.
+
+**Tôi có thể tìm thêm ví dụ về Aspose.Cells ở đâu?**  
+Khám phá [Tài liệu Aspose](https://reference.aspose.com/cells/java/) và diễn đàn cộng đồng để có thêm nguồn lực và hỗ trợ.
 
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu Aspose.Cells cho Java](https://reference.aspose.com/cells/java/)

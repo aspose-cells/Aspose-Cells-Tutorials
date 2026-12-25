@@ -140,20 +140,20 @@ Explore mais, experimentando diferentes funções de consolidação ou ajustando
 
 ## Seção de perguntas frequentes
 
-1. **Como instalo o Aspose.Cells para .NET?** 
-   Use o .NET CLI ou o Gerenciador de Pacotes, conforme mostrado na seção de configuração.
+**Como instalo o Aspose.Cells para .NET?**  
+Use o .NET CLI ou o Gerenciador de Pacotes, conforme mostrado na seção de configuração.
 
-2. **Posso aplicar subtotais a várias colunas de uma só vez?**
-   Sim, especifique índices de coluna adicionais no `Subtotal` parâmetro de matriz do método.
+**Posso aplicar subtotais a várias colunas de uma só vez?**  
+Sim, especifique índices de coluna adicionais no `Subtotal` parâmetro de matriz do método.
 
-3. **E se meus cálculos de subtotal estiverem incorretos?**
-   Verifique novamente as configurações do intervalo de células e da função de consolidação para garantir a precisão.
+**E se meus cálculos de subtotal estiverem incorretos?**  
+Verifique novamente as configurações do intervalo de células e da função de consolidação para garantir a precisão.
 
-4. **Como obtenho uma licença temporária?**
-   Visita [Página de licença temporária da Aspose](https://purchase.aspose.com/temporary-license/) para solicitar um.
+**Como obtenho uma licença temporária?**  
+Visita [Página de licença temporária da Aspose](https://purchase.aspose.com/temporary-license/) para solicitar um.
 
-5. **Onde posso encontrar mais exemplos de funcionalidades do Aspose.Cells?**
-   O [documentação oficial e fóruns](https://forum.aspose.com/c/cells/9) são excelentes recursos para exploração posterior.
+**Onde posso encontrar mais exemplos de funcionalidades do Aspose.Cells?**  
+O [documentação oficial e fóruns](https://forum.aspose.com/c/cells/9) são excelentes recursos para exploração posterior.
 
 ## Recursos
 - **Documentação**: [Documentação do Aspose.Cells para .NET](https://reference.aspose.com/cells/net/)

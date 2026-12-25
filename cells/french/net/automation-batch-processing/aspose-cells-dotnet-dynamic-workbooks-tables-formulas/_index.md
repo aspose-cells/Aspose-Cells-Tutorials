@@ -171,7 +171,9 @@ Ce tutoriel propose un guide complet sur la création de classeurs dynamiques av
 **Appel à l'action :** Essayez d’implémenter ces solutions dans votre prochain projet et découvrez la facilité de gestion des fichiers Excel par programmation !
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Cells pour .NET ?**
-   - Une bibliothèque puissante qui permet aux développeurs de travailler avec des feuilles de calcul Excel dans un environnement .NET, offrant des fonctionnalités telles que la création de classeurs, la manipulation de données et les calculs de formules.
-2. **Comment installer Aspose.Cells pour .NET ?**
-   - Utilisez les commandes .NET CLI ou Package Manager Console fournies ci-dessus.
+
+**Qu'est-ce qu'Aspose.Cells pour .NET ?**  
+Une bibliothèque puissante qui permet aux développeurs de travailler avec des feuilles de calcul Excel dans un environnement .NET, offrant des fonctionnalités telles que la création de classeurs, la manipulation de données et les calculs de formules.
+
+**Comment installer Aspose.Cells pour .NET ?**  
+Utilisez les commandes .NET CLI ou Package Manager Console fournies ci-dessus.

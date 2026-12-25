@@ -149,20 +149,20 @@ Nauczyłeś się, jak tworzyć i stylizować zakresy, kopiować dane i zapisywa�
 
 ## Sekcja FAQ
 
-1. **Jak uzyskać tymczasową licencję na Aspose.Cells?**
-   - Odwiedź [Strona licencji tymczasowej](https://purchase.aspose.com/temporary-license/) zastosować.
+**Jak uzyskać tymczasową licencję na Aspose.Cells?**  
+Odwiedź [Strona licencji tymczasowej](https://purchase.aspose.com/temporary-license/) zastosować.
 
-2. **Czy mogę używać Aspose.Cells z innymi językami programowania?**
-   - Tak, jest dostępny dla .NET i C++. Sprawdź ich dokumentację.
+**Czy mogę używać Aspose.Cells z innymi językami programowania?**  
+Tak, jest dostępny dla .NET i C++. Sprawdź ich dokumentację.
 
-3. **Co zrobić, jeśli moje style nie są stosowane prawidłowo?**
-   - Zapewnić `StyleFlag` ustawienia pasują do wybranych opcji stylizacji.
+**Co zrobić, jeśli moje style nie są stosowane prawidłowo?**  
+Zapewnić `StyleFlag` ustawienia pasują do wybranych opcji stylizacji.
 
-4. **Czy w Javie można kopiować zakresy z formatowaniem?**
-   - Tak, `copyData()` Metoda domyślnie kopiuje zarówno dane jak i formatowanie.
+**Czy w Javie można kopiować zakresy z formatowaniem?**  
+Tak, `copyData()` Metoda domyślnie kopiuje zarówno dane jak i formatowanie.
 
-5. **Jak rozwiązywać problemy z wydajnością?**
-   - Przeanalizuj praktyki zarządzania pamięcią i rozważ użycie interfejsów API do przesyłania strumieniowego dużych plików.
+**Jak rozwiązywać problemy z wydajnością?**  
+Przeanalizuj praktyki zarządzania pamięcią i rozważ użycie interfejsów API do przesyłania strumieniowego dużych plików.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/cells/java/)

@@ -145,13 +145,18 @@ When using Aspose.Cells for Java:
 In this tutorial, you've learned how to secure your Excel workbooks using Aspose.Cells for Java. By applying password protection and encryption, you can safeguard sensitive information effectively. For further exploration, consider experimenting with other features of Aspose.Cells or integrating it into larger applications. Happy coding!
 
 ## FAQ Section
-1. **What is the purpose of setting a password on an Excel workbook?**
-   - Setting a password restricts access to the workbook, ensuring that only authorized users can open and view its contents.
-2. **How does encryption enhance workbook security?**
-   - Encryption transforms data into a format unreadable without decryption keys, protecting it from unauthorized access even if files are intercepted or stolen.
-3. **Can I use Aspose.Cells for Java in commercial projects?**
-   - Yes, Aspose.Cells can be used commercially with the appropriate license purchased from [Aspose](https://purchase.aspose.com/buy).
-4. **What should I do if my workbook doesn't save after encryption?**
-   - Ensure that all paths are correctly specified and that you have write permissions for your output directory.
-5. **Is Aspose.Cells compatible with different versions of Excel files?**
-   - Yes, Aspose.Cells supports a wide range of Excel file formats, including older versions like `.xls` and newer ones like `.xlsx`.
+
+**What is the purpose of setting a password on an Excel workbook?**  
+Setting a password restricts access to the workbook, ensuring that only authorized users can open and view its contents.
+
+**How does encryption enhance workbook security?**  
+Encryption transforms data into a format unreadable without decryption keys, protecting it from unauthorized access even if files are intercepted or stolen.
+
+**Can I use Aspose.Cells for Java in commercial projects?**  
+Yes, Aspose.Cells can be used commercially with the appropriate license purchased from [Aspose](https://purchase.aspose.com/buy).
+
+**What should I do if my workbook doesn't save after encryption?**  
+Ensure that all paths are correctly specified and that you have write permissions for your output directory.
+
+**Is Aspose.Cells compatible with different versions of Excel files?**  
+Yes, Aspose.Cells supports a wide range of Excel file formats, including older versions like `.xls` and newer ones like `.xlsx`.

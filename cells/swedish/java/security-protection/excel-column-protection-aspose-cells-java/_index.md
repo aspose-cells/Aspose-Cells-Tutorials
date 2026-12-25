@@ -196,20 +196,20 @@ Genom att behärska Aspose.Cells för Java har du lärt dig hur du låser upp oc
 
 ## FAQ-sektion
 
-1. **Vilket är det maximala antalet kolumner jag kan låsa upp?**
-   - Du kan låsa upp upp till 256 kolumner med en loop från 0 till 255.
+**Vilket är det maximala antalet kolumner jag kan låsa upp?**  
+Du kan låsa upp upp till 256 kolumner med en loop från 0 till 255.
 
-2. **Hur använder jag stilar på flera kalkylblad samtidigt?**
-   - Gå igenom varje kalkylblad i din arbetsbok och använd önskade stilar individuellt.
+**Hur använder jag stilar på flera kalkylblad samtidigt?**  
+Gå igenom varje kalkylblad i din arbetsbok och använd önskade stilar individuellt.
 
-3. **Kan Aspose.Cells skydda både rader och kolumner samtidigt?**
-   - Ja, du kan ställa in skydd för båda dimensionerna med hjälp av lämpliga metoder för rader och kolumner.
+**Kan Aspose.Cells skydda både rader och kolumner samtidigt?**  
+Ja, du kan ställa in skydd för båda dimensionerna med hjälp av lämpliga metoder för rader och kolumner.
 
-4. **Vilka är några vanliga fallgropar när man skyddar kalkylblad?**
-   - Se till att lösenordsskyddet inte är inaktiverat om du vill begränsa åtkomsten ytterligare.
+**Vilka är några vanliga fallgropar när man skyddar kalkylblad?**  
+Se till att lösenordsskyddet inte är inaktiverat om du vill begränsa åtkomsten ytterligare.
 
-5. **Hur hanterar Aspose.Cells stora Excel-filer i Java-applikationer?**
-   - Den hanterar minne effektivt, men överväg att optimera din kod för att minska bearbetningstiden på mycket stora datamängder.
+**Hur hanterar Aspose.Cells stora Excel-filer i Java-applikationer?**  
+Den hanterar minne effektivt, men överväg att optimera din kod för att minska bearbetningstiden på mycket stora datamängder.
 
 ## Resurser
 - [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/java/)

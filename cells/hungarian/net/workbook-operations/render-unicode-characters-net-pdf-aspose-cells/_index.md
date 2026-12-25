@@ -141,20 +141,20 @@ Készen áll a konvertálásra? Implementálja ezt a megoldást a projektjébe m
 
 ## GYIK szekció
 
-1. **Hogyan biztosíthatom, hogy minden Unicode karakter helyesen jelenjen meg?**
-   - Ellenőrizd a kódolást a forrás Excel fájlodban, és használd az Aspose.Cells legújabb verzióját.
+**Hogyan biztosíthatom, hogy minden Unicode karakter helyesen jelenjen meg?**  
+Ellenőrizd a kódolást a forrás Excel fájlodban, és használd az Aspose.Cells legújabb verzióját.
 
-2. **Az Aspose.Cells hatékonyan tudja kezelni a nagy fájlokat?**
-   - Igen, de a legjobb teljesítmény érdekében érdemes lehet optimalizálni a memóriahasználatot a fent leírtak szerint.
+**Az Aspose.Cells hatékonyan tudja kezelni a nagy fájlokat?**  
+Igen, de a legjobb teljesítmény érdekében érdemes lehet optimalizálni a memóriahasználatot a fent leírtak szerint.
 
-3. **Szükséges licenc az Aspose.Cells for .NET használatához?**
-   - A korlátozások nélküli teljes funkcionalitás eléréséhez licenc ajánlott; azonban ingyenes próbaverzió vagy ideiglenes licenc is beszerezhető.
+**Szükséges licenc az Aspose.Cells for .NET használatához?**  
+A korlátozások nélküli teljes funkcionalitás eléréséhez licenc ajánlott; azonban ingyenes próbaverzió vagy ideiglenes licenc is beszerezhető.
 
-4. **Integrálhatom az Aspose.Cells-t más rendszerekkel, például CRM-mel vagy ERP-vel?**
-   - Abszolút! Zökkenőmentes integrációs lehetőségeket kínál.
+**Integrálhatom az Aspose.Cells-t más rendszerekkel, például CRM-mel vagy ERP-vel?**  
+Abszolút! Zökkenőmentes integrációs lehetőségeket kínál.
 
-5. **Mit tegyek, ha az Unicode karaktereim nem jelennek meg a PDF kimenetben?**
-   - Ellenőrizd az Excel-fájlod kódolási hibáit, és győződj meg arról, hogy az Aspose.Cells könyvtár naprakész.
+**Mit tegyek, ha az Unicode karaktereim nem jelennek meg a PDF kimenetben?**  
+Ellenőrizd az Excel-fájlod kódolási hibáit, és győződj meg arról, hogy az Aspose.Cells könyvtár naprakész.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

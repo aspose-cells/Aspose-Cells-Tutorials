@@ -142,16 +142,21 @@ Você aprendeu a definir a versão do documento em um arquivo Excel usando o Asp
 - Explore o abrangente [Documentação do Aspose.Cells](https://reference.aspose.com/cells/java/) para mais recursos.
 
 ## Seção de perguntas frequentes
-1. **O que é Aspose.Cells para Java?**
-   - Uma biblioteca robusta para gerenciar arquivos do Excel em aplicativos Java, suportando uma ampla variedade de formatos e recursos.
-2. **Posso usar o Aspose.Cells sem conexão com a internet?**
-   - Sim, uma vez instalado, ele é executado localmente no seu sistema.
-3. **Como lidar com arquivos grandes do Excel com o Aspose.Cells?**
-   - Otimize o uso de memória processando dados em blocos ou usando APIs de streaming disponíveis em versões mais recentes.
-4. **Quais são os benefícios de definir propriedades de documento, como controle de versão?**
-   - Ajuda a manter a consistência e a rastreabilidade em vários documentos, especialmente útil para projetos colaborativos.
-5. **Existe algum custo para usar o Aspose.Cells para Java?**
-   - Uma avaliação gratuita está disponível, mas é necessária uma licença para uso em produção.
+
+**O que é Aspose.Cells para Java?**  
+Uma biblioteca robusta para gerenciar arquivos do Excel em aplicativos Java, suportando uma ampla variedade de formatos e recursos.
+
+**Posso usar o Aspose.Cells sem conexão com a internet?**  
+Sim, uma vez instalado, ele é executado localmente no seu sistema.
+
+**Como lidar com arquivos grandes do Excel com o Aspose.Cells?**  
+Otimize o uso de memória processando dados em blocos ou usando APIs de streaming disponíveis em versões mais recentes.
+
+**Quais são os benefícios de definir propriedades de documento, como controle de versão?**  
+Ajuda a manter a consistência e a rastreabilidade em vários documentos, especialmente útil para projetos colaborativos.
+
+**Existe algum custo para usar o Aspose.Cells para Java?**  
+Uma avaliação gratuita está disponível, mas é necessária uma licença para uso em produção.
 
 ## Recursos
 - [Documentação do Aspose.Cells](https://reference.aspose.com/cells/java/)

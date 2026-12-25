@@ -169,20 +169,20 @@ Ya domina la creación de libros a partir de archivos de Excel y la aplicación 
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Cells para .NET?**
-   - Una potente biblioteca para administrar y automatizar archivos Excel en aplicaciones .NET.
+**¿Qué es Aspose.Cells para .NET?**  
+Una potente biblioteca para administrar y automatizar archivos Excel en aplicaciones .NET.
 
-2. **¿Cómo aplico diferentes funciones de consolidación en una tabla dinámica?**
-   - Acceder a la `DataFields` colección de su tabla dinámica y configure la función deseada, como `ConsolidationFunction.Average`.
+**¿Cómo aplico diferentes funciones de consolidación en una tabla dinámica?**  
+Acceder a la `DataFields` colección de su tabla dinámica y configure la función deseada, como `ConsolidationFunction.Average`.
 
-3. **¿Puedo usar Aspose.Cells para .NET con otros lenguajes de programación?**
-   - Sí, aunque este tutorial se centra en C#, Aspose.Cells también está disponible para Java, Python y más.
+**¿Puedo usar Aspose.Cells para .NET con otros lenguajes de programación?**  
+Sí, aunque este tutorial se centra en C#, Aspose.Cells también está disponible para Java, Python y más.
 
-4. **¿Cuáles son algunos problemas comunes al crear libros de trabajo?**
-   - Asegúrese de que las rutas de los archivos sean correctas y gestione las excepciones relacionadas con los permisos de acceso a los archivos.
+**¿Cuáles son algunos problemas comunes al crear libros de trabajo?**  
+Asegúrese de que las rutas de los archivos sean correctas y gestione las excepciones relacionadas con los permisos de acceso a los archivos.
 
-5. **¿Cómo optimizo el rendimiento de Aspose.Cells en mis aplicaciones?**
-   - Administre la memoria de manera eficiente eliminando los objetos correctamente y procesando los datos en lotes manejables.
+**¿Cómo optimizo el rendimiento de Aspose.Cells en mis aplicaciones?**  
+Administre la memoria de manera eficiente eliminando los objetos correctamente y procesando los datos en lotes manejables.
 
 ## Recursos
 - **Documentación:** [Documentación de Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

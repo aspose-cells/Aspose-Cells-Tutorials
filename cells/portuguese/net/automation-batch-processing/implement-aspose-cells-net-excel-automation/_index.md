@@ -158,20 +158,20 @@ Este tutorial abordou técnicas essenciais para criar e gerenciar pastas de trab
 
 ## Seção de perguntas frequentes
 
-1. **Qual é a melhor maneira de lidar com arquivos grandes do Excel?**
-   - Use métodos que economizam memória, como streaming de dados, ao trabalhar com grandes conjuntos de dados.
-   
-2. **Posso usar o Aspose.Cells em um ambiente de nuvem?**
-   - Sim, o Aspose oferece APIs de nuvem que podem ser integradas aos seus aplicativos.
+**Qual é a melhor maneira de lidar com arquivos grandes do Excel?**  
+Use métodos que economizam memória, como streaming de dados, ao trabalhar com grandes conjuntos de dados.
 
-3. **Como posso solucionar erros ao salvar uma pasta de trabalho?**
-   - Certifique-se de que os caminhos dos arquivos estejam corretos e que as permissões estejam definidas adequadamente para gravar arquivos.
+**Posso usar o Aspose.Cells em um ambiente de nuvem?**  
+Sim, o Aspose oferece APIs de nuvem que podem ser integradas aos seus aplicativos.
 
-4. **E se o hiperlink não funcionar depois de salvar?**
-   - Verifique novamente o caminho de destino em `Hyperlinks.Add` e garantir que ele seja válido após o salvamento.
-   
-5. **O Aspose.Cells é adequado para aplicações de nível empresarial?**
-   - Com certeza, seu robusto conjunto de recursos o torna ideal para lidar com tarefas complexas do Excel em grande escala.
+**Como posso solucionar erros ao salvar uma pasta de trabalho?**  
+Certifique-se de que os caminhos dos arquivos estejam corretos e que as permissões estejam definidas adequadamente para gravar arquivos.
+
+**E se o hiperlink não funcionar depois de salvar?**  
+Verifique novamente o caminho de destino em `Hyperlinks.Add` e garantir que ele seja válido após o salvamento.
+
+**O Aspose.Cells é adequado para aplicações de nível empresarial?**  
+Com certeza, seu robusto conjunto de recursos o torna ideal para lidar com tarefas complexas do Excel em grande escala.
 
 ## Recursos
 

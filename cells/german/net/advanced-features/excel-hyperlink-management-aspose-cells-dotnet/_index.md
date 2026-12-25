@@ -131,20 +131,20 @@ Bereit, tiefer einzutauchen? Versuchen Sie, diese Lösungen in Ihren Projekten z
 
 ## FAQ-Bereich
 
-1. **Wie gehe ich effizient mit großen Excel-Dateien mit Hyperlinks um?**
-   - Verwenden Sie die speichereffizienten Methoden von Aspose und verarbeiten Sie Daten in kleineren Stapeln.
+**Wie gehe ich effizient mit großen Excel-Dateien mit Hyperlinks um?**  
+Verwenden Sie die speichereffizienten Methoden von Aspose und verarbeiten Sie Daten in kleineren Stapeln.
 
-2. **Kann ich mehrere Hyperlinks gleichzeitig ändern?**
-   - Ja, iterieren Sie durch die `Hyperlink[]` Array, um Änderungen über einen Bereich anzuwenden.
+**Kann ich mehrere Hyperlinks gleichzeitig ändern?**  
+Ja, iterieren Sie durch die `Hyperlink[]` Array, um Änderungen über einen Bereich anzuwenden.
 
-3. **Was ist, wenn mein Hyperlinkbereich dynamisch ist?**
-   - Verwenden Sie Arbeitsblattmethoden, um Bereiche dynamisch basierend auf Ihren Kriterien zu bestimmen.
+**Was ist, wenn mein Hyperlinkbereich dynamisch ist?**  
+Verwenden Sie Arbeitsblattmethoden, um Bereiche dynamisch basierend auf Ihren Kriterien zu bestimmen.
 
-4. **Gibt es Unterstützung für andere Tabellenkalkulationsformate?**
-   - Aspose.Cells unterstützt verschiedene Formate, darunter CSV, PDF und mehr.
+**Gibt es Unterstützung für andere Tabellenkalkulationsformate?**  
+Aspose.Cells unterstützt verschiedene Formate, darunter CSV, PDF und mehr.
 
-5. **Wie behebe ich häufige Probleme mit Hyperlinks in Aspose.Cells?**
-   - Hinweise zu Fehlermeldungen oder unerwartetem Verhalten finden Sie in der offiziellen Dokumentation und in den Foren.
+**Wie behebe ich häufige Probleme mit Hyperlinks in Aspose.Cells?**  
+Hinweise zu Fehlermeldungen oder unerwartetem Verhalten finden Sie in der offiziellen Dokumentation und in den Foren.
 
 ## Ressourcen
 

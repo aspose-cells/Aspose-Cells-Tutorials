@@ -126,16 +126,20 @@ Hãy thử triển khai giải pháp này ngay hôm nay để chuyển đổi c�
 
 ## Phần Câu hỏi thường gặp (H2)
 
-1. **Aspose.Cells dành cho .NET là gì?**
-   - Một thư viện để thao tác với tệp Excel mà không cần đến Microsoft Office.
-2. **Tôi có thể sử dụng Aspose.Cells với các ngôn ngữ lập trình khác không?**
-   - Có, nó hỗ trợ Java, C++ và Python cùng nhiều ngôn ngữ khác.
-3. **Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả?**
-   - Sử dụng các phương pháp tối ưu để quản lý bộ nhớ hiệu quả.
-4. **Có hỗ trợ tùy chỉnh biểu đồ ngoài nhãn dữ liệu không?**
-   - Chắc chắn rồi! Khám phá nhiều tùy chọn định dạng biểu đồ có sẵn trong Aspose.Cells.
-5. **Tôi có thể tìm thêm ví dụ về cách sử dụng Aspose.Cells ở đâu?**
-   - Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/cells/net/) và khám phá các dự án mẫu trên kho lưu trữ GitHub của họ.
+**Aspose.Cells dành cho .NET là gì?**  
+Một thư viện để thao tác với tệp Excel mà không cần đến Microsoft Office.
+
+**Tôi có thể sử dụng Aspose.Cells với các ngôn ngữ lập trình khác không?**  
+Có, nó hỗ trợ Java, C++ và Python cùng nhiều ngôn ngữ khác.
+
+**Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả?**  
+Sử dụng các phương pháp tối ưu để quản lý bộ nhớ hiệu quả.
+
+**Có hỗ trợ tùy chỉnh biểu đồ ngoài nhãn dữ liệu không?**  
+Chắc chắn rồi! Khám phá nhiều tùy chọn định dạng biểu đồ có sẵn trong Aspose.Cells.
+
+**Tôi có thể tìm thêm ví dụ về cách sử dụng Aspose.Cells ở đâu?**  
+Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/cells/net/) và khám phá các dự án mẫu trên kho lưu trữ GitHub của họ.
 
 ## Tài nguyên
 - **Tài liệu**: Tìm hiểu thêm tại [Tài liệu tham khảo Aspose.Cells .NET](https://reference.aspose.com/cells/net/).

@@ -124,16 +124,20 @@ Klaar om je vaardigheden op de proef te stellen? Probeer deze stappen eens in ee
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Cells voor .NET?**
-   - Een bibliotheek voor het programmatisch beheren van Excel-bestanden, met functies als AutoFilter zonder dat Microsoft Office geïnstalleerd hoeft te worden.
-2. **Hoe pas ik filters toe op meerdere kolommen tegelijk?**
-   - Stel de `AutoFilter.Range` eigenschap met een bereik dat alle gewenste kolommen omvat.
-3. **Kan ik Aspose.Cells gebruiken in commerciële projecten?**
-   - Ja, maar voor commercieel gebruik hebt u een geldige licentie nodig.
-4. **Wat zijn enkele veelvoorkomende problemen bij het gebruik van Aspose.Cells?**
-   - Er doen zich vaak fouten voor in het bestandspad en er zijn vaak problemen met machtigingen. Zorg ervoor dat de paden correct en toegankelijk zijn.
-5. **Is er ondersteuning beschikbaar als ik problemen ondervind?**
-   - Ja, bezoek de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9) voor hulp van experts uit de gemeenschap en Aspose-personeel.
+**Wat is Aspose.Cells voor .NET?**  
+Een bibliotheek voor het programmatisch beheren van Excel-bestanden, met functies als AutoFilter zonder dat Microsoft Office geïnstalleerd hoeft te worden.
+
+**Hoe pas ik filters toe op meerdere kolommen tegelijk?**  
+Stel de `AutoFilter.Range` eigenschap met een bereik dat alle gewenste kolommen omvat.
+
+**Kan ik Aspose.Cells gebruiken in commerciële projecten?**  
+Ja, maar voor commercieel gebruik hebt u een geldige licentie nodig.
+
+**Wat zijn enkele veelvoorkomende problemen bij het gebruik van Aspose.Cells?**  
+Er doen zich vaak fouten voor in het bestandspad en er zijn vaak problemen met machtigingen. Zorg ervoor dat de paden correct en toegankelijk zijn.
+
+**Is er ondersteuning beschikbaar als ik problemen ondervind?**  
+Ja, bezoek de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9) voor hulp van experts uit de gemeenschap en Aspose-personeel.
 
 ## Bronnen
 - **Documentatie:** [Aspose.Cells .NET-documentatie](https://reference.aspose.com/cells/net/)

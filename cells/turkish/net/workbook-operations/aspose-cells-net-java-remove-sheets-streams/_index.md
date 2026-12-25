@@ -139,20 +139,20 @@ Aspose.Cells .NET'in bu özelliklerini Java ile öğrenerek Excel dosya yönetim
 
 ## SSS Bölümü
 
-1. **Bir çalışma sayfasını kaldırırken istisnaları nasıl ele alırım?**
-   - Hataları zarif bir şekilde ele almak ve bilgilendirici mesajlar sağlamak için kodunuzu try-catch bloklarıyla sarın.
-   
-2. **Aspose.Cells'i büyük Excel dosyalarıyla kullanabilir miyim?**
-   - Evet, bellek kullanımını etkili bir şekilde yönetir ancak gerekirse çok büyük dosyaları bölmeyi düşünün.
+**Bir çalışma sayfasını kaldırırken istisnaları nasıl ele alırım?**  
+Hataları zarif bir şekilde ele almak ve bilgilendirici mesajlar sağlamak için kodunuzu try-catch bloklarıyla sarın.
 
-3. **Aspose.Cells ile dosya akışlarını kullanmanın faydaları nelerdir?**
-   - Akışlar, tüm dosyaları belleğe yüklemeden verilerin verimli bir şekilde işlenmesini sağlayarak kaynak tüketimini azaltır.
-   
-4. **Aspose.Cells tüm Excel sürümleri için uygun mudur?**
-   - Evet, farklı sürümler arasında uyumluluğu garanti altına alarak geniş bir Excel format yelpazesini destekler.
+**Aspose.Cells'i büyük Excel dosyalarıyla kullanabilir miyim?**  
+Evet, bellek kullanımını etkili bir şekilde yönetir ancak gerekirse çok büyük dosyaları bölmeyi düşünün.
 
-5. **Sorun yaşarsam nasıl destek alabilirim?**
-   - Ziyaret edin [Aspose forumu](https://forum.aspose.com/c/cells/9) Topluluk ve profesyonel destek için.
+**Aspose.Cells ile dosya akışlarını kullanmanın faydaları nelerdir?**  
+Akışlar, tüm dosyaları belleğe yüklemeden verilerin verimli bir şekilde işlenmesini sağlayarak kaynak tüketimini azaltır.
+
+**Aspose.Cells tüm Excel sürümleri için uygun mudur?**  
+Evet, farklı sürümler arasında uyumluluğu garanti altına alarak geniş bir Excel format yelpazesini destekler.
+
+**Sorun yaşarsam nasıl destek alabilirim?**  
+Ziyaret edin [Aspose forumu](https://forum.aspose.com/c/cells/9) Topluluk ve profesyonel destek için.
 
 ## Kaynaklar
 

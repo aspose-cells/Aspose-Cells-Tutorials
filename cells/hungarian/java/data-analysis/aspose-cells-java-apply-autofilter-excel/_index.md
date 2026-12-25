@@ -131,16 +131,21 @@ Elsajátítottad az Excel szűrési feladatok automatizálását az Aspose.Cells
 **Következő lépések**Fedezzen fel további funkciókat, például diagramkészítést és kimutatástáblákat az alkalmazásai gazdagításához. Legközelebb próbáljon meg további funkciókat megvalósítani!
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells Java-hoz?**
-   - Egy hatékony könyvtár Excel-fájlok Java-ban történő kezeléséhez, amely lehetővé teszi a fájlok létrehozását, szerkesztését és konvertálását.
-2. **Hogyan kezelhetek nagy adathalmazokat hatékonyan az Aspose.Cells segítségével?**
-   - Használjon memóriakezelési gyakorlatokat, például a munkafüzetek azonnali bezárását és az adatok darabokban történő feldolgozását, ha szükséges.
-3. **Alkalmazhatok szűrőket egyszerre több oszlopra?**
-   - Igen, állítson be automatikus szűrőket több oszlophoz az indexeik megadásával.
-4. **Mi a különbség a ... és ... között? `matchBlanks` és más szűrőtípusok?**
-   - `matchBlanks` nem üres cellákat céloz meg, míg más módszerek adott értékekre vagy feltételekre koncentrálnak.
-5. **Hol találok további példákat az Aspose.Cells használatára?**
-   - Látogatás [Aspose dokumentáció](https://reference.aspose.com/cells/java/) részletes útmutatókért és kódmintákért.
+
+**Mi az Aspose.Cells Java-hoz?**  
+Egy hatékony könyvtár Excel-fájlok Java-ban történő kezeléséhez, amely lehetővé teszi a fájlok létrehozását, szerkesztését és konvertálását.
+
+**Hogyan kezelhetek nagy adathalmazokat hatékonyan az Aspose.Cells segítségével?**  
+Használjon memóriakezelési gyakorlatokat, például a munkafüzetek azonnali bezárását és az adatok darabokban történő feldolgozását, ha szükséges.
+
+**Alkalmazhatok szűrőket egyszerre több oszlopra?**  
+Igen, állítson be automatikus szűrőket több oszlophoz az indexeik megadásával.
+
+**Mi a különbség a ... és ... között? `matchBlanks` és más szűrőtípusok?**  
+`matchBlanks` nem üres cellákat céloz meg, míg más módszerek adott értékekre vagy feltételekre koncentrálnak.
+
+**Hol találok további példákat az Aspose.Cells használatára?**  
+Látogatás [Aspose dokumentáció](https://reference.aspose.com/cells/java/) részletes útmutatókért és kódmintákért.
 
 ## Erőforrás
 - **Dokumentáció**Fedezze fel a kiterjedt útmutatókat a következő címen: [Aspose dokumentáció](https://reference.aspose.com/cells/java/).

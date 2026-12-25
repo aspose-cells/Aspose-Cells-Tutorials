@@ -144,20 +144,20 @@ A következő lépések magukban foglalhatják más figyelmeztetési típusok fe
 
 ## GYIK szekció
 
-1. **Mi az a betűtípus-helyettesítési figyelmeztetés?**
-   - Figyelmeztet, ha egy megadott betűtípus nem érhető el a konvertálás során, és helyette egy helyettesítő betűtípust használ.
+**Mi az a betűtípus-helyettesítési figyelmeztetés?**  
+Figyelmeztet, ha egy megadott betűtípus nem érhető el a konvertálás során, és helyette egy helyettesítő betűtípust használ.
 
-2. **Hogyan igényelhetek ideiglenes licencet az Aspose.Cells-hez?**
-   - Szerezd meg az ideiglenes jogosítványodat innen [Aspose ideiglenes engedély](https://purchase.aspose.com/temporary-license/) és vedd bele a projekted beállításaiba.
+**Hogyan igényelhetek ideiglenes licencet az Aspose.Cells-hez?**  
+Szerezd meg az ideiglenes jogosítványodat innen [Aspose ideiglenes engedély](https://purchase.aspose.com/temporary-license/) és vedd bele a projekted beállításaiba.
 
-3. **Használhatom ezt a funkciót a PDF-en kívül más fájlformátumokkal is?**
-   - Igen, hasonló visszahívások használhatók az Aspose.Cells által támogatott különböző kimeneti formátumokhoz.
+**Használhatom ezt a funkciót a PDF-en kívül más fájlformátumokkal is?**  
+Igen, hasonló visszahívások használhatók az Aspose.Cells által támogatott különböző kimeneti formátumokhoz.
 
-4. **Mit tegyek, ha a konvertálás során nem jelennek meg figyelmeztetések?**
-   - Győződjön meg arról, hogy a `WarningCallback` helyesen van beállítva a mentési beállításokban, és ellenőrizze, hogy valóban történnek-e betűtípus-cserék.
+**Mit tegyek, ha a konvertálás során nem jelennek meg figyelmeztetések?**  
+Győződjön meg arról, hogy a `WarningCallback` helyesen van beállítva a mentési beállításokban, és ellenőrizze, hogy valóban történnek-e betűtípus-cserék.
 
-5. **Hol találok további példákat az Aspose.Cells Java-ban való használatára?**
-   - Fizetés [Aspose dokumentáció](https://reference.aspose.com/cells/java/) átfogó útmutatókért és kódmintákért.
+**Hol találok további példákat az Aspose.Cells Java-ban való használatára?**  
+Fizetés [Aspose dokumentáció](https://reference.aspose.com/cells/java/) átfogó útmutatókért és kódmintákért.
 
 ## Erőforrás
 

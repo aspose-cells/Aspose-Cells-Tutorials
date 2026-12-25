@@ -167,16 +167,21 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách sử dụng A
 Sẵn sàng để tìm hiểu sâu hơn? Hãy thử triển khai giải pháp này vào dự án của bạn ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi phải xử lý nhiều trang tính như thế nào?**
-   - Lặp lại `book.Worksheets` bộ sưu tập để truy cập vào từng trang tính riêng lẻ.
-2. **Tôi có thể chỉ hiển thị các ô cụ thể vào hình ảnh không?**
-   - Có, bằng cách chỉ định một phạm vi trong bảng tính bằng cách sử dụng `SheetRender` tùy chọn.
-3. **Aspose.Cells có miễn phí cho mục đích thương mại không?**
-   - Có sẵn giấy phép dùng thử; tuy nhiên, bạn cần mua giấy phép cho môi trường sản xuất.
-4. **Có những giải pháp thay thế nào cho việc nén TIFF?**
-   - Hãy cân nhắc các định dạng khác được Aspose hỗ trợ như PNG hoặc JPEG dựa trên nhu cầu của bạn.
-5. **Làm thế nào để khắc phục lỗi kết xuất?**
-   - Kiểm tra thông báo lỗi cẩn thận và đảm bảo tất cả các đường dẫn và chỉ mục đều chính xác; tham khảo [Tài liệu Aspose](https://reference.aspose.com/cells/net/) để biết mẹo khắc phục sự cố.
+
+**Tôi phải xử lý nhiều trang tính như thế nào?**  
+Lặp lại `book.Worksheets` bộ sưu tập để truy cập vào từng trang tính riêng lẻ.
+
+**Tôi có thể chỉ hiển thị các ô cụ thể vào hình ảnh không?**  
+Có, bằng cách chỉ định một phạm vi trong bảng tính bằng cách sử dụng `SheetRender` tùy chọn.
+
+**Aspose.Cells có miễn phí cho mục đích thương mại không?**  
+Có sẵn giấy phép dùng thử; tuy nhiên, bạn cần mua giấy phép cho môi trường sản xuất.
+
+**Có những giải pháp thay thế nào cho việc nén TIFF?**  
+Hãy cân nhắc các định dạng khác được Aspose hỗ trợ như PNG hoặc JPEG dựa trên nhu cầu của bạn.
+
+**Làm thế nào để khắc phục lỗi kết xuất?**  
+Kiểm tra thông báo lỗi cẩn thận và đảm bảo tất cả các đường dẫn và chỉ mục đều chính xác; tham khảo [Tài liệu Aspose](https://reference.aspose.com/cells/net/) để biết mẹo khắc phục sự cố.
 
 ## Tài nguyên
 - **Tài liệu**: Khám phá hướng dẫn toàn diện tại [Tài liệu Aspose.Cells](https://docs.aspose.com/cells/net/).

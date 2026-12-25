@@ -101,16 +101,21 @@ Az útmutató követésével megtanultad, hogyan exportálhatsz Excel-diagramoka
 Az Aspose.Cells további funkcióinak megismeréséhez érdemes áttekinteni a dokumentációját, vagy kipróbálni további diagramkészítési funkciókat.
 
 ## GYIK szekció
-1. **Exportálhatok több diagramot egyetlen munkalapról?**
-   - Igen, ismételje meg a `Charts` gyűjtemény, hogy minden egyes diagramot külön-külön elérhessen.
-2. **Mire használják az SVGFitToViewPort-ot?**
-   - Ez biztosítja, hogy az exportált SVG a nézetablak méretein belül maradjon, megőrizve a képarányokat.
-3. **Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**
-   - Nagyobb adathalmazok feldolgozásakor használjon streameket és memóriahatékony metódusokat.
-4. **Az Aspose.Cells kompatibilis az összes .NET verzióval?**
-   - Igen, támogatja a különféle .NET keretrendszereket és a .NET Core verziókat.
-5. **Milyen előnyei vannak az SVG használatának más formátumokkal, például a PNG-vel szemben?**
-   - Az SVG fájlok minőségromlás nélkül méretezhetők, és általában kisebb méretűek a vektorgrafikákhoz.
+
+**Exportálhatok több diagramot egyetlen munkalapról?**  
+Igen, ismételje meg a `Charts` gyűjtemény, hogy minden egyes diagramot külön-külön elérhessen.
+
+**Mire használják az SVGFitToViewPort-ot?**  
+Ez biztosítja, hogy az exportált SVG a nézetablak méretein belül maradjon, megőrizve a képarányokat.
+
+**Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**  
+Nagyobb adathalmazok feldolgozásakor használjon streameket és memóriahatékony metódusokat.
+
+**Az Aspose.Cells kompatibilis az összes .NET verzióval?**  
+Igen, támogatja a különféle .NET keretrendszereket és a .NET Core verziókat.
+
+**Milyen előnyei vannak az SVG használatának más formátumokkal, például a PNG-vel szemben?**  
+Az SVG fájlok minőségromlás nélkül méretezhetők, és általában kisebb méretűek a vektorgrafikákhoz.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

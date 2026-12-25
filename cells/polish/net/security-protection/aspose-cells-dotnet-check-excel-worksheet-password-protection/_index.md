@@ -131,20 +131,20 @@ Gotowy do rozpoczęcia? Spróbuj wdrożyć to rozwiązanie w swoim następnym pr
 
 ## Sekcja FAQ
 
-1. **Do czego służy Aspose.Cells for .NET?** 
-   Aspose.Cells for .NET to biblioteka przeznaczona do obsługi plików Excel, w tym programowego odczytywania, zapisywania i modyfikowania arkuszy kalkulacyjnych.
+**Do czego służy Aspose.Cells for .NET?**  
+Aspose.Cells for .NET to biblioteka przeznaczona do obsługi plików Excel, w tym programowego odczytywania, zapisywania i modyfikowania arkuszy kalkulacyjnych.
 
-2. **Jak sprawdzić, czy cały skoroszyt jest chroniony hasłem?**
-   Możesz użyć `Workbook.Settings.Password` aby sprawdzić, czy sam skoroszyt ma ustawione hasło.
+**Jak sprawdzić, czy cały skoroszyt jest chroniony hasłem?**  
+Możesz użyć `Workbook.Settings.Password` aby sprawdzić, czy sam skoroszyt ma ustawione hasło.
 
-3. **Czy Aspose.Cells może wydajnie obsługiwać duże pliki Excela?**
-   Tak, obsługuje przetwarzanie dużych plików przy użyciu zoptymalizowanych technik wydajnościowych.
+**Czy Aspose.Cells może wydajnie obsługiwać duże pliki Excela?**  
+Tak, obsługuje przetwarzanie dużych plików przy użyciu zoptymalizowanych technik wydajnościowych.
 
-4. **Czy istnieje wsparcie dla różnych wersji .NET?**
-   Aspose.Cells jest kompatybilny z wieloma platformami .NET, w tym .NET Core i .NET Framework.
+**Czy istnieje wsparcie dla różnych wersji .NET?**  
+Aspose.Cells jest kompatybilny z wieloma platformami .NET, w tym .NET Core i .NET Framework.
 
-5. **Gdzie mogę znaleźć więcej przykładów użycia Aspose.Cells?**
-   Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/cells/net/) aby poznać więcej przypadków użycia i funkcji.
+**Gdzie mogę znaleźć więcej przykładów użycia Aspose.Cells?**  
+Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/cells/net/) aby poznać więcej przypadków użycia i funkcji.
 
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja Aspose.Cells dla .NET](https://reference.aspose.com/cells/net/)

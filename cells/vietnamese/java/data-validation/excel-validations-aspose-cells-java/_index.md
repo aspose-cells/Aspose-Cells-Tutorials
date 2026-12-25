@@ -122,16 +122,22 @@ Bạn đã học cách tải sổ làm việc Excel, truy cập bảng tính, qu
 - Thử nghiệm với các quy tắc xác thực khác nhau để hiểu tác động của chúng đến tính toàn vẹn của dữ liệu.
 **Kêu gọi hành động:** Hãy thử triển khai các giải pháp này vào dự án của bạn để đơn giản hóa các tác vụ Excel!
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Cells dành cho Java là gì?**
-   - Đây là thư viện cho phép các ứng dụng Java đọc, ghi và thao tác các tệp Excel theo cách lập trình.
-2. **Tôi có thể sử dụng Aspose.Cells với bảng tính lớn không?**
-   - Có, nhưng hãy cân nhắc việc tối ưu hóa hiệu suất như chỉ tải những trang tính cần thiết và quản lý bộ nhớ hiệu quả.
-3. **Làm thế nào để áp dụng nhiều xác thực cho một vùng ô duy nhất?**
-   - Truy cập các đối tượng xác thực khác nhau trong bảng tính `Validations` thu thập và cấu hình chúng khi cần thiết.
-4. **Aspose.Cells for Java hỗ trợ những loại tệp Excel nào?**
-   - Nó hỗ trợ nhiều định dạng khác nhau, bao gồm XLSX, XLSM, CSV, v.v.
-5. **Có cách nào để tự động cập nhật xác thực trên nhiều sổ làm việc không?**
-   - Có, hãy viết các hoạt động này trong logic ứng dụng của bạn để áp dụng chúng hàng loạt.
+
+**Aspose.Cells dành cho Java là gì?**  
+Đây là thư viện cho phép các ứng dụng Java đọc, ghi và thao tác các tệp Excel theo cách lập trình.
+
+**Tôi có thể sử dụng Aspose.Cells với bảng tính lớn không?**  
+Có, nhưng hãy cân nhắc việc tối ưu hóa hiệu suất như chỉ tải những trang tính cần thiết và quản lý bộ nhớ hiệu quả.
+
+**Làm thế nào để áp dụng nhiều xác thực cho một vùng ô duy nhất?**  
+Truy cập các đối tượng xác thực khác nhau trong bảng tính `Validations` thu thập và cấu hình chúng khi cần thiết.
+
+**Aspose.Cells for Java hỗ trợ những loại tệp Excel nào?**  
+Nó hỗ trợ nhiều định dạng khác nhau, bao gồm XLSX, XLSM, CSV, v.v.
+
+**Có cách nào để tự động cập nhật xác thực trên nhiều sổ làm việc không?**  
+Có, hãy viết các hoạt động này trong logic ứng dụng của bạn để áp dụng chúng hàng loạt.
+
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu Aspose.Cells cho Java](https://reference.aspose.com/cells/java/)
 - **Tải xuống thư viện:** [Tải xuống Aspose.Cells](https://releases.aspose.com/cells/java/)

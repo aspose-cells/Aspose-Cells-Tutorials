@@ -157,16 +157,20 @@ Belge işleme görevlerini kolaylaştırmak için bu çözümü bir sonraki proj
 
 ## SSS Bölümü
 
-1. **Abonelik biçimlendirmesini nasıl uygularım?**
-   - Üst simgeye benzer şekilde, set `font.setSubscript(true)` hücrenin yazı tipi stiline göre.
-2. **Üst simge ile birlikte yazı tipi boyutunu ve rengini değiştirebilir miyim?**
-   - Evet, diğer özelliklerini değiştirin `Font` nesne gibi `setSize()` veya `setColor()` Stili ayarlamadan önce.
-3. **Çalışma kitabım düzgün şekilde kaydedilmiyorsa ne yapmalıyım?**
-   - Uygulamanızın dosyayı kaydetmeye çalıştığı dizin için yazma izinlerine sahip olduğunuzdan emin olun.
-4. **Bir hücre aralığına üst simge nasıl uygulayabilirim?**
-   - İstenilen hücre aralığı üzerinde yineleme yapın ve stili ayrı ayrı uygulayın.
-5. **Aspose.Cells ücretsiz mi?**
-   - Sınırlamalarla ücretsiz deneme sunar. Tam erişim için bir lisans satın almayı düşünün.
+**Abonelik biçimlendirmesini nasıl uygularım?**  
+Üst simgeye benzer şekilde, set `font.setSubscript(true)` hücrenin yazı tipi stiline göre.
+
+**Üst simge ile birlikte yazı tipi boyutunu ve rengini değiştirebilir miyim?**  
+Evet, diğer özelliklerini değiştirin `Font` nesne gibi `setSize()` veya `setColor()` Stili ayarlamadan önce.
+
+**Çalışma kitabım düzgün şekilde kaydedilmiyorsa ne yapmalıyım?**  
+Uygulamanızın dosyayı kaydetmeye çalıştığı dizin için yazma izinlerine sahip olduğunuzdan emin olun.
+
+**Bir hücre aralığına üst simge nasıl uygulayabilirim?**  
+İstenilen hücre aralığı üzerinde yineleme yapın ve stili ayrı ayrı uygulayın.
+
+**Aspose.Cells ücretsiz mi?**  
+Sınırlamalarla ücretsiz deneme sunar. Tam erişim için bir lisans satın almayı düşünün.
 
 ## Kaynaklar
 

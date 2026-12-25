@@ -147,16 +147,21 @@ Artık Aspose.Cells for .NET kullanarak Excel çalışma kitaplarından ve çal�
 - Belge iş akışlarını otomatikleştirmek için bu işlevleri daha büyük projelere entegre edin.
 
 ## SSS Bölümü
-1. **Aspose.Cells for .NET'i kullanmak için sistem gereksinimleri nelerdir?**
-   - .NET Framework 4.6 ve üzeri sürümler ve .NET Core/Standard uygulamalarıyla uyumludur.
-2. **Aspose.Cells kullanırken yazıcı hatalarını nasıl çözebilirim?**
-   - Yazıcı bağlantısını kontrol edin, yazıcı adının doğru olduğundan emin olun ve kodunuzdaki sayfa aralığının geçerliliğini doğrulayın.
-3. **Fiziksel bir yazıcı yerine PDF dosyasına yazdırabilir miyim?**
-   - Evet, yapılandır `ImageOrPrintOptions` çıktıyı daha sonraki dağıtım veya arşivleme amaçları için PDF olarak kaydetmek.
-4. **Aspose.Cells ile ilgili lisans sorunlarıyla karşılaşırsam ne yapmalıyım?**
-   - Lisans kurulumunuzu inceleyin ve iletişime geçin [Aspose Desteği](https://forum.aspose.com/c/cells/9) eğer gerekirse.
-5. **Büyük çalışma kitaplarını yazdırırken herhangi bir sınırlama var mı?**
-   - Performans sistem kaynaklarına bağlı olarak değişebilir; en iyi işleme için çok büyük belgeleri bölmeyi düşünün.
+
+**Aspose.Cells for .NET'i kullanmak için sistem gereksinimleri nelerdir?**  
+.NET Framework 4.6 ve üzeri sürümler ve .NET Core/Standard uygulamalarıyla uyumludur.
+
+**Aspose.Cells kullanırken yazıcı hatalarını nasıl çözebilirim?**  
+Yazıcı bağlantısını kontrol edin, yazıcı adının doğru olduğundan emin olun ve kodunuzdaki sayfa aralığının geçerliliğini doğrulayın.
+
+**Fiziksel bir yazıcı yerine PDF dosyasına yazdırabilir miyim?**  
+Evet, yapılandır `ImageOrPrintOptions` çıktıyı daha sonraki dağıtım veya arşivleme amaçları için PDF olarak kaydetmek.
+
+**Aspose.Cells ile ilgili lisans sorunlarıyla karşılaşırsam ne yapmalıyım?**  
+Lisans kurulumunuzu inceleyin ve iletişime geçin [Aspose Desteği](https://forum.aspose.com/c/cells/9) eğer gerekirse.
+
+**Büyük çalışma kitaplarını yazdırırken herhangi bir sınırlama var mı?**  
+Performans sistem kaynaklarına bağlı olarak değişebilir; en iyi işleme için çok büyük belgeleri bölmeyi düşünün.
 
 ## Kaynaklar
 - **Belgeleme**: Kapsamlı kılavuzları keşfedin [Aspose.Cells belgeleri](https://reference.aspose.com/cells/net/).

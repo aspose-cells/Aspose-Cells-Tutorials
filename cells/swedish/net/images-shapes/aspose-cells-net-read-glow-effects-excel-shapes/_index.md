@@ -133,20 +133,20 @@ Försök att implementera dessa tekniker i dina projekt för att se hur de effek
 
 ## FAQ-sektion
 
-1. **Vad är syftet med att läsa glödeffekter från Excel-former?**
-   - Att läsa glödeffekter möjliggör programmatisk manipulation, vilket säkerställer enhetlig stil i alla dokument.
+**Vad är syftet med att läsa glödeffekter från Excel-former?**  
+Att läsa glödeffekter möjliggör programmatisk manipulation, vilket säkerställer enhetlig stil i alla dokument.
 
-2. **Kan jag använda Aspose.Cells utan licens?**
-   - Ja, du kan börja med en gratis provperiod eller en tillfällig licens för att utvärdera dess funktioner.
+**Kan jag använda Aspose.Cells utan licens?**  
+Ja, du kan börja med en gratis provperiod eller en tillfällig licens för att utvärdera dess funktioner.
 
-3. **Hur hanterar jag flera former i en Excel-fil?**
-   - Loopa genom `Shapes` samlingen av arbetsbladet och tillämpa din logik på varje form.
+**Hur hanterar jag flera former i en Excel-fil?**  
+Loopa genom `Shapes` samlingen av arbetsbladet och tillämpa din logik på varje form.
 
-4. **Vilka är några vanliga problem när man arbetar med Aspose.Cells?**
-   - Se till att du har refererat till rätt version av biblioteket, eftersom det kan finnas ändringar som inte fungerar mellan versionerna.
+**Vilka är några vanliga problem när man arbetar med Aspose.Cells?**  
+Se till att du har refererat till rätt version av biblioteket, eftersom det kan finnas ändringar som inte fungerar mellan versionerna.
 
-5. **Är det möjligt att modifiera glödeffekter efter att ha läst dem?**
-   - Ja, Aspose.Cells tillåter modifiering av befintliga formegenskaper, inklusive glödeffekter.
+**Är det möjligt att modifiera glödeffekter efter att ha läst dem?**  
+Ja, Aspose.Cells tillåter modifiering av befintliga formegenskaper, inklusive glödeffekter.
 
 ## Resurser
 - [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/)

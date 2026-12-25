@@ -161,13 +161,17 @@ This guide has equipped you with the knowledge to set up Excel page margins prog
 
 ## FAQ Section
 
-1. **What is the primary use of Aspose.Cells for Java?**
-   - It allows for programmatic manipulation of Excel files, including creating, editing, and formatting workbooks.
-2. **How do I set margins in centimeters instead of inches?**
-   - Convert your values from centimeters to inches using the conversion factor (1 inch = 2.54 cm) before setting them with `PageSetup`.
-3. **Can Aspose.Cells handle large Excel files efficiently?**
-   - Yes, it's designed to manage large files effectively; however, optimizing memory usage is recommended for very large datasets.
-4. **What are the benefits of using Aspose.Cells over other libraries?**
-   - It offers comprehensive functionality with high performance and support for various Excel formats, making it versatile for different needs.
-5. **How do I resolve errors related to missing dependencies in my project?**
-   - Ensure your build configuration (Maven or Gradle) includes the correct dependency entry for Aspose.Cells.
+**What is the primary use of Aspose.Cells for Java?**  
+It allows for programmatic manipulation of Excel files, including creating, editing, and formatting workbooks.
+
+**How do I set margins in centimeters instead of inches?**  
+Convert your values from centimeters to inches using the conversion factor (1 inch = 2.54 cm) before setting them with `PageSetup`.
+
+**Can Aspose.Cells handle large Excel files efficiently?**  
+Yes, it's designed to manage large files effectively; however, optimizing memory usage is recommended for very large datasets.
+
+**What are the benefits of using Aspose.Cells over other libraries?**  
+It offers comprehensive functionality with high performance and support for various Excel formats, making it versatile for different needs.
+
+**How do I resolve errors related to missing dependencies in my project?**  
+Ensure your build configuration (Maven or Gradle) includes the correct dependency entry for Aspose.Cells.

@@ -147,16 +147,21 @@ Neste tutorial, você aprendeu a criar, salvar e gerenciar pastas de trabalho do
 Para aprimorar ainda mais suas habilidades, explore recursos adicionais fornecidos pelo Aspose.Cells e considere integrá-los a sistemas ou fluxos de trabalho mais complexos.
 
 ## Seção de perguntas frequentes
-1. **O que é Aspose.Cells para Java?**
-   - Uma biblioteca que permite aos desenvolvedores criar e manipular arquivos do Excel usando Java.
-2. **Como adiciono uma referência registrada no VBA?**
-   - Use o `addRegisteredReference` método com parâmetros apropriados, como GUIDs e caminhos de arquivo.
-3. **Posso usar o Aspose.Cells sem uma licença?**
-   - Você pode começar com uma avaliação gratuita, mas enfrentará limitações até comprar uma licença completa.
-4. **Quais são alguns problemas comuns ao salvar pastas de trabalho?**
-   - Garanta caminhos de diretório corretos e permissões suficientes para gravar arquivos.
-5. **Como gerencio o uso de memória no Aspose.Cells?**
-   - Configure as configurações de memória por meio de `Workbook.setMemorySetting`.
+
+**O que é Aspose.Cells para Java?**  
+Uma biblioteca que permite aos desenvolvedores criar e manipular arquivos do Excel usando Java.
+
+**Como adiciono uma referência registrada no VBA?**  
+Use o `addRegisteredReference` método com parâmetros apropriados, como GUIDs e caminhos de arquivo.
+
+**Posso usar o Aspose.Cells sem uma licença?**  
+Você pode começar com uma avaliação gratuita, mas enfrentará limitações até comprar uma licença completa.
+
+**Quais são alguns problemas comuns ao salvar pastas de trabalho?**  
+Garanta caminhos de diretório corretos e permissões suficientes para gravar arquivos.
+
+**Como gerencio o uso de memória no Aspose.Cells?**  
+Configure as configurações de memória por meio de `Workbook.setMemorySetting`.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/cells/java/)

@@ -140,13 +140,18 @@ Java için Aspose.Cells kullanırken:
 Bu eğitimde, Aspose.Cells for Java kullanarak Excel çalışma kitaplarınızı nasıl güvence altına alacağınızı öğrendiniz. Parola koruması ve şifreleme uygulayarak hassas bilgileri etkili bir şekilde koruyabilirsiniz. Daha fazla araştırma için Aspose.Cells'in diğer özelliklerini denemeyi veya daha büyük uygulamalara entegre etmeyi düşünün. İyi kodlamalar!
 
 ## SSS Bölümü
-1. **Excel çalışma kitabına şifre koymanın amacı nedir?**
-   - Parola belirlemek çalışma kitabına erişimi kısıtlar ve yalnızca yetkili kullanıcıların içeriğini açıp görüntüleyebilmesini sağlar.
-2. **Şifreleme çalışma kitabı güvenliğini nasıl artırır?**
-   - Şifreleme, verileri şifre çözme anahtarları olmadan okunamayacak bir biçime dönüştürerek, dosyalar ele geçirilse veya çalınsa bile yetkisiz erişime karşı korur.
-3. **Aspose.Cells for Java'yı ticari projelerde kullanabilir miyim?**
-   - Evet, Aspose.Cells, uygun lisans satın alınarak ticari olarak kullanılabilir. [Aspose](https://purchase.aspose.com/buy).
-4. **Şifrelemeden sonra çalışma kitabım kaydedilmezse ne yapmalıyım?**
-   - Tüm yolların doğru şekilde belirtildiğinden ve çıktı dizininiz için yazma izinlerine sahip olduğunuzdan emin olun.
-5. **Aspose.Cells farklı Excel dosya sürümleriyle uyumlu mudur?**
-   - Evet, Aspose.Cells, eski sürümler de dahil olmak üzere çok çeşitli Excel dosya biçimlerini destekler. `.xls` ve daha yenileri gibi `.xlsx`.
+
+**Excel çalışma kitabına şifre koymanın amacı nedir?**  
+Parola belirlemek çalışma kitabına erişimi kısıtlar ve yalnızca yetkili kullanıcıların içeriğini açıp görüntüleyebilmesini sağlar.
+
+**Şifreleme çalışma kitabı güvenliğini nasıl artırır?**  
+Şifreleme, verileri şifre çözme anahtarları olmadan okunamayacak bir biçime dönüştürerek, dosyalar ele geçirilse veya çalınsa bile yetkisiz erişime karşı korur.
+
+**Aspose.Cells for Java'yı ticari projelerde kullanabilir miyim?**  
+Evet, Aspose.Cells, uygun lisans satın alınarak ticari olarak kullanılabilir. [Aspose](https://purchase.aspose.com/buy).
+
+**Şifrelemeden sonra çalışma kitabım kaydedilmezse ne yapmalıyım?**  
+Tüm yolların doğru şekilde belirtildiğinden ve çıktı dizininiz için yazma izinlerine sahip olduğunuzdan emin olun.
+
+**Aspose.Cells farklı Excel dosya sürümleriyle uyumlu mudur?**  
+Evet, Aspose.Cells, eski sürümler de dahil olmak üzere çok çeşitli Excel dosya biçimlerini destekler. `.xls` ve daha yenileri gibi `.xlsx`.

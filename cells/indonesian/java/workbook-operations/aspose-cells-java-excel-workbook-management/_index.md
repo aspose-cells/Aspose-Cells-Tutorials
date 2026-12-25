@@ -185,20 +185,20 @@ Siap untuk menyelami lebih dalam? Cobalah menerapkan solusi ini dalam proyek And
 
 ## GYIK szekció
 
-1. **Untuk apa Aspose.Cells for Java digunakan?**
-   - Ini adalah pustaka yang hebat untuk membuat, memodifikasi, dan menganalisis file Excel secara terprogram tanpa perlu menginstal Microsoft Office.
-   
-2. **Bagaimana cara memulai dengan Aspose.Cells untuk Java?**
-   - Tambahkan pustaka sebagai dependensi dalam proyek Anda menggunakan Maven atau Gradle, unduh lisensi, dan ikuti tutorial ini untuk memulai.
+**Untuk apa Aspose.Cells for Java digunakan?**  
+Ini adalah pustaka yang hebat untuk membuat, memodifikasi, dan menganalisis file Excel secara terprogram tanpa perlu menginstal Microsoft Office.
 
-3. **Bisakah saya memanipulasi file Excel yang ada dengan Aspose.Cells?**
-   - Ya, Anda dapat membuka, memodifikasi, dan menyimpan buku kerja Excel yang ada dengan mudah.
+**Bagaimana cara memulai dengan Aspose.Cells untuk Java?**  
+Tambahkan pustaka sebagai dependensi dalam proyek Anda menggunakan Maven atau Gradle, unduh lisensi, dan ikuti tutorial ini untuk memulai.
 
-4. **Apa yang dimaksud dengan rentang bernama, dan mengapa rentang bernama itu penting?**
-   - Rentang bernama memungkinkan referensi mudah ke sel atau area tertentu dalam buku kerja, menyederhanakan tugas manipulasi data.
+**Bisakah saya memanipulasi file Excel yang ada dengan Aspose.Cells?**  
+Ya, Anda dapat membuka, memodifikasi, dan menyimpan buku kerja Excel yang ada dengan mudah.
 
-5. **Bagaimana cara memecahkan masalah umum dengan Aspose.Cells untuk Java?**
-   - Pastikan jalur berkas sudah benar, periksa versi pustaka, dan rujuk dokumentasi dan forum resmi untuk mendapatkan dukungan.
+**Apa yang dimaksud dengan rentang bernama, dan mengapa rentang bernama itu penting?**  
+Rentang bernama memungkinkan referensi mudah ke sel atau area tertentu dalam buku kerja, menyederhanakan tugas manipulasi data.
+
+**Bagaimana cara memecahkan masalah umum dengan Aspose.Cells untuk Java?**  
+Pastikan jalur berkas sudah benar, periksa versi pustaka, dan rujuk dokumentasi dan forum resmi untuk mendapatkan dukungan.
 
 ## Erőforrás
 

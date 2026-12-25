@@ -193,20 +193,20 @@ Ha aprendido a aprovechar las capacidades de Aspose.Cells para .NET para automat
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Cells para .NET?**
-   - Una potente biblioteca para gestionar archivos Excel en aplicaciones .NET, que ofrece una amplia gama de funcionalidades.
+**¿Qué es Aspose.Cells para .NET?**  
+Una potente biblioteca para gestionar archivos Excel en aplicaciones .NET, que ofrece una amplia gama de funcionalidades.
 
-2. **¿Cómo instalo Aspose.Cells para .NET?**
-   - Utilice la CLI de .NET o el Administrador de paquetes como se muestra en la sección de configuración anterior.
+**¿Cómo instalo Aspose.Cells para .NET?**  
+Utilice la CLI de .NET o el Administrador de paquetes como se muestra en la sección de configuración anterior.
 
-3. **¿Puedo utilizar Aspose.Cells gratis?**
-   - Sí, puedes comenzar con una prueba gratuita para explorar sus funciones.
+**¿Puedo utilizar Aspose.Cells gratis?**  
+Sí, puedes comenzar con una prueba gratuita para explorar sus funciones.
 
-4. **¿Qué son ListObjects en Aspose.Cells?**
-   - Representan tablas dentro de hojas de Excel que puedes manipular mediante programación.
+**¿Qué son ListObjects en Aspose.Cells?**  
+Representan tablas dentro de hojas de Excel que puedes manipular mediante programación.
 
-5. **¿Cómo puedo optimizar el rendimiento al trabajar con libros grandes?**
-   - Siga las mejores prácticas descritas en Consideraciones de rendimiento para una gestión eficiente de la memoria.
+**¿Cómo puedo optimizar el rendimiento al trabajar con libros grandes?**  
+Siga las mejores prácticas descritas en Consideraciones de rendimiento para una gestión eficiente de la memoria.
 
 ## Recursos
 

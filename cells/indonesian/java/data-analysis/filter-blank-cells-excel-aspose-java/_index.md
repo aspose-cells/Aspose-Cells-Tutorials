@@ -161,20 +161,20 @@ Kami mendorong Anda untuk [coba terapkan solusi ini](https://releases.aspose.com
 
 ## GYIK szekció (H2)
 
-1. **Bagaimana saya bisa memfilter sel yang tidak kosong?**
-   - Használat `matchNonBlanks` metode untuk menargetkan sel yang tidak kosong.
+**Bagaimana saya bisa memfilter sel yang tidak kosong?**  
+Használat `matchNonBlanks` metode untuk menargetkan sel yang tidak kosong.
 
-2. **Bagaimana jika saya ingin menerapkan filter di beberapa kolom?**
-   - Panggilan `matchBlanks` vagy `matchNonBlanks` untuk setiap indeks kolom yang ingin Anda filter.
+**Bagaimana jika saya ingin menerapkan filter di beberapa kolom?**  
+Panggilan `matchBlanks` vagy `matchNonBlanks` untuk setiap indeks kolom yang ingin Anda filter.
 
-3. **Az Aspose.Cells hatékonyan tudja kezelni a nagy Excel fájlokat?**
-   - Ya, ia dirancang untuk bekerja dengan kumpulan data yang luas secara efisien.
+**Az Aspose.Cells hatékonyan tudja kezelni a nagy Excel fájlokat?**  
+Ya, ia dirancang untuk bekerja dengan kumpulan data yang luas secara efisien.
 
-4. **Bagaimana jika saya menemukan kesalahan perizinan selama penyiapan?**
-   - Pastikan jalur berkas lisensi Anda benar dan versi pustaka sesuai dengan lisensi Anda.
+**Bagaimana jika saya menemukan kesalahan perizinan selama penyiapan?**  
+Pastikan jalur berkas lisensi Anda benar dan versi pustaka sesuai dengan lisensi Anda.
 
-5. **Apakah ada dukungan untuk format lembar kerja lainnya?**
-   - Aspose.Cells mendukung berbagai format seperti XLSX, CSV, ODS, dll.
+**Apakah ada dukungan untuk format lembar kerja lainnya?**  
+Aspose.Cells mendukung berbagai format seperti XLSX, CSV, ODS, dll.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

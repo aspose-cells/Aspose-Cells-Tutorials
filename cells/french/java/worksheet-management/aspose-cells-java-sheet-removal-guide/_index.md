@@ -163,20 +163,20 @@ Vous savez maintenant comment supprimer une feuille de calcul par son nom grâce
 
 ## Section FAQ
 
-1. **Quelle est la dernière version d'Aspose.Cells pour Java ?**
-   - Version 25.3 à ce jour ; vérifier [Aspose](https://reference.aspose.com/cells/java/) pour les mises à jour.
+**Quelle est la dernière version d'Aspose.Cells pour Java ?**  
+Version 25.3 à ce jour ; vérifier [Aspose](https://reference.aspose.com/cells/java/) pour les mises à jour.
 
-2. **Comment gérer les exceptions lors de la suppression de feuilles de calcul ?**
-   - Utilisez des blocs try-catch pour gérer `IOException` et d’autres erreurs potentielles.
+**Comment gérer les exceptions lors de la suppression de feuilles de calcul ?**  
+Utilisez des blocs try-catch pour gérer `IOException` et d’autres erreurs potentielles.
 
-3. **Puis-je retirer plusieurs feuilles en une seule opération ?**
-   - Oui, parcourez la collection de feuilles de calcul et appliquez `removeAt()` selon les besoins.
+**Puis-je retirer plusieurs feuilles en une seule opération ?**  
+Oui, parcourez la collection de feuilles de calcul et appliquez `removeAt()` selon les besoins.
 
-4. **Aspose.Cells est-il gratuit pour une utilisation commerciale ?**
-   - Une version d'essai est disponible ; une licence est requise pour une utilisation commerciale.
+**Aspose.Cells est-il gratuit pour une utilisation commerciale ?**  
+Une version d'essai est disponible ; une licence est requise pour une utilisation commerciale.
 
-5. **Où puis-je trouver des ressources supplémentaires sur Aspose.Cells ?**
-   - Visite [Documentation Aspose](https://reference.aspose.com/cells/java/) et d'autres ressources liées ci-dessus.
+**Où puis-je trouver des ressources supplémentaires sur Aspose.Cells ?**  
+Visite [Documentation Aspose](https://reference.aspose.com/cells/java/) et d'autres ressources liées ci-dessus.
 
 ## Ressources
 

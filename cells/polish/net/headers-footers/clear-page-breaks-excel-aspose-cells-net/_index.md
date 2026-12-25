@@ -122,16 +122,21 @@ Dzięki temu przewodnikowi nauczyłeś się, jak wyczyścić wszystkie podziały
 Zachęcamy do wypróbowania tego rozwiązania i zapoznania się z rozległymi możliwościami Aspose.Cells. Miłego kodowania!
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.Cells dla .NET?**
-   - Potężna biblioteka umożliwiająca programowe manipulowanie plikami Excela za pomocą języka C#.
-2. **Jak zainstalować Aspose.Cells w moim projekcie?**
-   - Aby dodać ją jako zależność, należy użyć interfejsu wiersza poleceń .NET CLI lub Menedżera pakietów.
-3. **Czy mogę używać Aspose.Cells bez zakupu licencji?**
-   - Tak, zacznij od bezpłatnego okresu próbnego lub zdobądź tymczasową licencję, aby uzyskać rozszerzony dostęp.
-4. **Czy ta metoda jest zgodna ze wszystkimi wersjami plików Excel?**
-   - Tak, Aspose.Cells obsługuje różne formaty, w tym .xls i .xlsx.
-5. **Co zrobić, jeśli podczas zapisywania pliku wystąpią błędy?**
-   - Sprawdź, czy ścieżki do katalogów są poprawne i czy masz wystarczające uprawnienia do zapisu.
+
+**Czym jest Aspose.Cells dla .NET?**  
+Potężna biblioteka umożliwiająca programowe manipulowanie plikami Excela za pomocą języka C#.
+
+**Jak zainstalować Aspose.Cells w moim projekcie?**  
+Aby dodać ją jako zależność, należy użyć interfejsu wiersza poleceń .NET CLI lub Menedżera pakietów.
+
+**Czy mogę używać Aspose.Cells bez zakupu licencji?**  
+Tak, zacznij od bezpłatnego okresu próbnego lub zdobądź tymczasową licencję, aby uzyskać rozszerzony dostęp.
+
+**Czy ta metoda jest zgodna ze wszystkimi wersjami plików Excel?**  
+Tak, Aspose.Cells obsługuje różne formaty, w tym .xls i .xlsx.
+
+**Co zrobić, jeśli podczas zapisywania pliku wystąpią błędy?**  
+Sprawdź, czy ścieżki do katalogów są poprawne i czy masz wystarczające uprawnienia do zapisu.
 
 ## Zasoby
 - **Dokumentacja:** [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/)

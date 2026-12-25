@@ -124,16 +124,20 @@ Utforska ytterligare funktioner i Aspose.Cells, såsom diagramkonvertering eller
 
 ## FAQ-sektion
 
-1. **Kan jag använda Aspose.Cells för stora datamängder?**
-   - Ja, med korrekt konfiguration och Java-minneshanteringstekniker.
-2. **Hur hanterar jag överlappande data vid konvertering från Excel till HTML?**
-   - Använda `HtmlSaveOptions` med CrossHideRight-metoden som visas.
-3. **Vilka är begränsningarna med en gratis provlicens?**
-   - Den kostnadsfria testversionen ger fullständig åtkomst för utvärdering, men vattenstämplar kan visas på utdatafiler tills du köper en licens.
-4. **Är Aspose.Cells kompatibelt med alla versioner av Excel-filer?**
-   - Ja, den stöder olika format inklusive XLS och XLSX.
-5. **Hur kan jag anpassa HTML-utdata ytterligare?**
-   - Utforska ytterligare fastigheter inom `HtmlSaveOptions` för att skräddarsy dina resultat efter behov.
+**Kan jag använda Aspose.Cells för stora datamängder?**  
+Ja, med korrekt konfiguration och Java-minneshanteringstekniker.
+
+**Hur hanterar jag överlappande data vid konvertering från Excel till HTML?**  
+Använda `HtmlSaveOptions` med CrossHideRight-metoden som visas.
+
+**Vilka är begränsningarna med en gratis provlicens?**  
+Den kostnadsfria testversionen ger fullständig åtkomst för utvärdering, men vattenstämplar kan visas på utdatafiler tills du köper en licens.
+
+**Är Aspose.Cells kompatibelt med alla versioner av Excel-filer?**  
+Ja, den stöder olika format inklusive XLS och XLSX.
+
+**Hur kan jag anpassa HTML-utdata ytterligare?**  
+Utforska ytterligare fastigheter inom `HtmlSaveOptions` för att skräddarsy dina resultat efter behov.
 
 ## Resurser
 - [Aspose.Cells Java-dokumentation](https://reference.aspose.com/cells/java/)

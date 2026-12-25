@@ -178,20 +178,20 @@ Seguindo este guia, você agora tem as ferramentas necessárias para gerenciar t
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.Cells?**
-   - Uma biblioteca para gerenciar arquivos do Excel programaticamente em várias linguagens de programação, incluindo Java.
-   
-2. **Como lidar com várias tabelas dinâmicas em uma planilha?**
-   - Use estruturas de loop para iterar sobre a coleção retornada por `getPivotTables()`.
+**O que é Aspose.Cells?**  
+Uma biblioteca para gerenciar arquivos do Excel programaticamente em várias linguagens de programação, incluindo Java.
 
-3. **Posso atualizar fontes de dados de tabelas dinâmicas dinamicamente?**
-   - Sim, o Aspose.Cells permite atualizações dinâmicas no intervalo de fontes de dados de tabelas dinâmicas.
-   
-4. **Existe alguma diferença de desempenho entre remover tabelas dinâmicas por referência e posição?**
-   - Geralmente insignificante para pastas de trabalho pequenas; no entanto, a remoção de referência de objeto pode ser mais intuitiva.
+**Como lidar com várias tabelas dinâmicas em uma planilha?**  
+Use estruturas de loop para iterar sobre a coleção retornada por `getPivotTables()`.
 
-5. **Posso usar o Aspose.Cells para arquivos grandes do Excel de forma eficiente?**
-   - Sim, o emprego de técnicas de otimização de memória garante o manuseio eficiente de arquivos maiores.
+**Posso atualizar fontes de dados de tabelas dinâmicas dinamicamente?**  
+Sim, o Aspose.Cells permite atualizações dinâmicas no intervalo de fontes de dados de tabelas dinâmicas.
+
+**Existe alguma diferença de desempenho entre remover tabelas dinâmicas por referência e posição?**  
+Geralmente insignificante para pastas de trabalho pequenas; no entanto, a remoção de referência de objeto pode ser mais intuitiva.
+
+**Posso usar o Aspose.Cells para arquivos grandes do Excel de forma eficiente?**  
+Sim, o emprego de técnicas de otimização de memória garante o manuseio eficiente de arquivos maiores.
 
 ## Recursos
 

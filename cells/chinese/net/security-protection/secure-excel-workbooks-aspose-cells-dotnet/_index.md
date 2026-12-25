@@ -126,16 +126,22 @@ wb.Save(outputDir + "/WorkbookProperties.xlsx");
 - 尝试使用 Aspose.Cells 支持的其他编程语言。
 - 加入社区 [Aspose 论坛](https://forum.aspose.com/c/cells/9) 分享见解并获得支持。
 ## 常见问题解答部分
-1. **如何处理工作簿保护错误？**
-   - 确保密码正确并与保护期间使用的密码匹配。
-2. **Aspose.Cells 可以保护非共享工作簿吗？**
-   - 是的，使用 `Protect` 适用于单个工作表或整个工作簿的方法。
-3. **大型 Excel 文件有哪些常见的性能问题？**
-   - 大文件会减慢处理速度；考虑将数据拆分成多个表或文件。
-4. **如何在工作簿中设置自定义属性？**
-   - 使用 `Workbook.Properties` 集合来添加或修改元数据。
-5. **Aspose.Cells 是否与所有版本的 .NET 兼容？**
-   - 是的，它支持各种 .NET 框架；请检查兼容性 [Aspose 网站](https://reference。aspose.com/cells/net/).
+
+**如何处理工作簿保护错误？**  
+确保密码正确并与保护期间使用的密码匹配。
+
+**Aspose.Cells 可以保护非共享工作簿吗？**  
+是的，使用 `Protect` 适用于单个工作表或整个工作簿的方法。
+
+**大型 Excel 文件有哪些常见的性能问题？**  
+大文件会减慢处理速度；考虑将数据拆分成多个表或文件。
+
+**如何在工作簿中设置自定义属性？**  
+使用 `Workbook.Properties` 集合来添加或修改元数据。
+
+**Aspose.Cells 是否与所有版本的 .NET 兼容？**  
+是的，它支持各种 .NET 框架；请检查兼容性 [Aspose 网站](https://reference。aspose.com/cells/net/).
+
 ## 资源
 - **文档：** 探索详细指南和 API 参考 [Aspose 文档](https://reference。aspose.com/cells/net/).
 - **下载：** 访问 Aspose.Cells for .NET 的最新版本 [这里](https://releases。aspose.com/cells/net/).

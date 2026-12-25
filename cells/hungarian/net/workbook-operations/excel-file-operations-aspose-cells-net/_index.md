@@ -211,20 +211,20 @@ Az útmutató követésével megtanultad, hogyan nyithatsz meg, érhetsz el, ren
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells .NET-hez?**
-   - Ez egy hatékony könyvtár, amely lehetővé teszi a programozott Excel-fájlok kezelését, olyan funkciókat kínálva, mint az olvasás, írás, szerkesztés és a különböző formátumok közötti konvertálás.
+**Mi az Aspose.Cells .NET-hez?**  
+Ez egy hatékony könyvtár, amely lehetővé teszi a programozott Excel-fájlok kezelését, olyan funkciókat kínálva, mint az olvasás, írás, szerkesztés és a különböző formátumok közötti konvertálás.
 
-2. **Hogyan telepíthetem az Aspose.Cells-t a projektembe?**
-   - A NuGet csomagkezelő vagy a .NET parancssori felület segítségével adja hozzá a korábban leírtak szerint.
+**Hogyan telepíthetem az Aspose.Cells-t a projektembe?**  
+A NuGet csomagkezelő vagy a .NET parancssori felület segítségével adja hozzá a korábban leírtak szerint.
 
-3. **Használhatom az Aspose.Cells-t kereskedelmi célokra?**
-   - Igen, de kereskedelmi használatra licencet kell vásárolnia. Ingyenes próbaverziót vagy ideiglenes licencet vásárolhat a funkcióinak kipróbálásához.
+**Használhatom az Aspose.Cells-t kereskedelmi célokra?**  
+Igen, de kereskedelmi használatra licencet kell vásárolnia. Ingyenes próbaverziót vagy ideiglenes licencet vásárolhat a funkcióinak kipróbálásához.
 
-4. **Az Aspose.Cells kompatibilis az összes Excel verzióval?**
-   - Az Aspose.Cells számos Excel formátumot támogat, beleértve az XLSX, XLS és CSV fájlokat is.
+**Az Aspose.Cells kompatibilis az összes Excel verzióval?**  
+Az Aspose.Cells számos Excel formátumot támogat, beleértve az XLSX, XLS és CSV fájlokat is.
 
-5. **Mit tegyek, ha teljesítményproblémákat tapasztalok?**
-   - Tekintse át a kódját a hatékony memóriahasználat érdekében, fontolja meg a rendezési logika optimalizálását, vagy tekintse meg a következőt: [Aspose dokumentáció](https://reference.aspose.com/cells/net/) a legjobb gyakorlatokért.
+**Mit tegyek, ha teljesítményproblémákat tapasztalok?**  
+Tekintse át a kódját a hatékony memóriahasználat érdekében, fontolja meg a rendezési logika optimalizálását, vagy tekintse meg a következőt: [Aspose dokumentáció](https://reference.aspose.com/cells/net/) a legjobb gyakorlatokért.
 
 ## Erőforrás
 

@@ -141,16 +141,21 @@ Wir haben erläutert, wie Sie mit Aspose.Cells für .NET Druckvorschauen in Arbe
 Bereit für einen Schritt weiterzugehen? Versuchen Sie noch heute, diese Lösungen in Ihren Projekten zu implementieren!
 
 ## FAQ-Bereich
-1. **Was ist Aspose.Cells für .NET?**
-   - Eine umfassende Bibliothek, die es Entwicklern ermöglicht, Excel-Dateien programmgesteuert in .NET-Anwendungen zu verwalten.
-2. **Kann ich Aspose.Cells ohne Kauf verwenden, wenn mein Bedarf begrenzt ist?**
-   - Ja, Sie können mit der kostenlosen Testversion beginnen und deren Funktionen testen, bevor Sie eine Volllizenz erwerben.
-3. **Ist es möglich, Druckoptionen in Aspose.Cells anzupassen?**
-   - Absolut! Sie können verschiedene Einstellungen über die `ImageOrPrintOptions` Klasse, die Ihren spezifischen Anforderungen entspricht.
-4. **Wie verarbeite ich große Excel-Dateien mit Aspose.Cells?**
-   - Nutzen Sie effiziente Speicherverwaltungsverfahren und erwägen Sie, große Dateien bei Bedarf in kleinere Segmente aufzuteilen.
-5. **Gibt es Einschränkungen bei der Erstellung von Druckvorschauen?**
-   - Obwohl Aspose.Cells leistungsstark ist, stellen Sie sicher, dass Sie die Lizenzbedingungen für die kommerzielle Nutzung einhalten, um alle Funktionen freizuschalten.
+
+**Was ist Aspose.Cells für .NET?**  
+Eine umfassende Bibliothek, die es Entwicklern ermöglicht, Excel-Dateien programmgesteuert in .NET-Anwendungen zu verwalten.
+
+**Kann ich Aspose.Cells ohne Kauf verwenden, wenn mein Bedarf begrenzt ist?**  
+Ja, Sie können mit der kostenlosen Testversion beginnen und deren Funktionen testen, bevor Sie eine Volllizenz erwerben.
+
+**Ist es möglich, Druckoptionen in Aspose.Cells anzupassen?**  
+Absolut! Sie können verschiedene Einstellungen über die `ImageOrPrintOptions` Klasse, die Ihren spezifischen Anforderungen entspricht.
+
+**Wie verarbeite ich große Excel-Dateien mit Aspose.Cells?**  
+Nutzen Sie effiziente Speicherverwaltungsverfahren und erwägen Sie, große Dateien bei Bedarf in kleinere Segmente aufzuteilen.
+
+**Gibt es Einschränkungen bei der Erstellung von Druckvorschauen?**  
+Obwohl Aspose.Cells leistungsstark ist, stellen Sie sicher, dass Sie die Lizenzbedingungen für die kommerzielle Nutzung einhalten, um alle Funktionen freizuschalten.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/cells/net/)

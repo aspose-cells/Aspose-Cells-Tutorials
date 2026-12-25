@@ -123,19 +123,19 @@ Gotowy do rozpoczęcia? Spróbuj wdrożyć te kroki w swoim kolejnym projekcie J
 
 ## Sekcja FAQ
 
-1. **Czy mogę używać Aspose.Cells za darmo?**
-   - Tak, możesz uzyskać tymczasową licencję lub wypróbować bibliotekę z ograniczeniami w okresie próbnym.
+**Czy mogę używać Aspose.Cells za darmo?**  
+Tak, możesz uzyskać tymczasową licencję lub wypróbować bibliotekę z ograniczeniami w okresie próbnym.
 
-2. **Jakie formaty plików Excel są obsługiwane przez Aspose.Cells?**
-   - Obsługuje między innymi pliki .xls i .xlsx.
+**Jakie formaty plików Excel są obsługiwane przez Aspose.Cells?**  
+Obsługuje między innymi pliki .xls i .xlsx.
 
-3. **Jak efektywnie obsługiwać duże zbiory danych?**
-   - Wykorzystaj strumienie do efektywnego zarządzania wykorzystaniem pamięci.
+**Jak efektywnie obsługiwać duże zbiory danych?**  
+Wykorzystaj strumienie do efektywnego zarządzania wykorzystaniem pamięci.
 
-4. **Czy Aspose.Cells jest kompatybilny ze wszystkimi wersjami Java?**
-   - Działa najlepiej z JDK 8 i nowszym.
+**Czy Aspose.Cells jest kompatybilny ze wszystkimi wersjami Java?**  
+Działa najlepiej z JDK 8 i nowszym.
 
-5. **Co zrobić, jeśli mój plik Excel jest chroniony hasłem?**
-   - Aspose.Cells może odblokować pliki za pomocą odpowiednich wywołań metod.
+**Co zrobić, jeśli mój plik Excel jest chroniony hasłem?**  
+Aspose.Cells może odblokować pliki za pomocą odpowiednich wywołań metod.
 
 Aby uzyskać bardziej szczegółowe informacje, zapoznaj się z [Dokumentacja Aspose](https://reference.aspose.com/cells/java/) i zapoznaj się z dodatkowymi materiałami, które poszerzą Twoją wiedzę na temat tej potężnej biblioteki.

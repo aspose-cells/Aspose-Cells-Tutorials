@@ -158,20 +158,20 @@ Este tutorial abordó las técnicas esenciales para crear y administrar libros d
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cuál es la mejor manera de manejar archivos grandes de Excel?**
-   - Utilice métodos que hagan un uso eficiente de la memoria, como la transmisión de datos, cuando trabaje con grandes conjuntos de datos.
-   
-2. **¿Puedo utilizar Aspose.Cells en un entorno de nube?**
-   - Sí, Aspose ofrece API en la nube que se pueden integrar en sus aplicaciones.
+**¿Cuál es la mejor manera de manejar archivos grandes de Excel?**  
+Utilice métodos que hagan un uso eficiente de la memoria, como la transmisión de datos, cuando trabaje con grandes conjuntos de datos.
 
-3. **¿Cómo puedo solucionar errores al guardar un libro de trabajo?**
-   - Asegúrese de que las rutas de los archivos sean correctas y que los permisos estén configurados adecuadamente para escribir archivos.
+**¿Puedo utilizar Aspose.Cells en un entorno de nube?**  
+Sí, Aspose ofrece API en la nube que se pueden integrar en sus aplicaciones.
 
-4. **¿Qué pasa si el hipervínculo no funciona después de guardarlo?**
-   - Verifique nuevamente la ruta de destino en `Hyperlinks.Add` y asegúrese de que sea válido después de guardarlo.
-   
-5. **¿Es Aspose.Cells adecuado para aplicaciones de nivel empresarial?**
-   - Por supuesto, su sólido conjunto de características lo hace ideal para gestionar tareas complejas de Excel a gran escala.
+**¿Cómo puedo solucionar errores al guardar un libro de trabajo?**  
+Asegúrese de que las rutas de los archivos sean correctas y que los permisos estén configurados adecuadamente para escribir archivos.
+
+**¿Qué pasa si el hipervínculo no funciona después de guardarlo?**  
+Verifique nuevamente la ruta de destino en `Hyperlinks.Add` y asegúrese de que sea válido después de guardarlo.
+
+**¿Es Aspose.Cells adecuado para aplicaciones de nivel empresarial?**  
+Por supuesto, su sólido conjunto de características lo hace ideal para gestionar tareas complejas de Excel a gran escala.
 
 ## Recursos
 

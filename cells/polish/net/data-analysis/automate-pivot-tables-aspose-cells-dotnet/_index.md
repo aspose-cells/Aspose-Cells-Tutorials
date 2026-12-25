@@ -117,16 +117,21 @@ Teraz wiesz, jak ładować, modyfikować i zapisywać skoroszyty programu Excel 
 Poznaj inne funkcje, takie jak tworzenie wykresów i programowe stosowanie stylów za pomocą Aspose.Cells!
 
 ## Sekcja FAQ
-1. **Jak obsługiwać wyjątki podczas ładowania skoroszytu?**
-   - Użyj bloków try-catch, aby zarządzać potencjalnymi problemami z dostępem do plików lub nieprawidłowymi ścieżkami.
-2. **Czy mogę modyfikować wiele tabel przestawnych w jednym skoroszycie?**
-   - Tak, powtórz `PivotTables` kolekcję i w razie potrzeby zastosuj zmiany.
-3. **Jakie są najlepsze praktyki korzystania z Aspose.Cells w przypadku dużych plików Excela?**
-   - Rozważ użycie metod przesyłania strumieniowego w celu zmniejszenia wykorzystania pamięci i poprawy wydajności.
-4. **Czy można programowo dodawać nowe tabele przestawne?**
-   - Oczywiście! Użyj `Worksheet.PivotTables.Add` metoda tworzenia nowych.
-5. **Jak zastosować formatowanie warunkowe do komórek w tabeli przestawnej?**
-   - Wykorzystaj rozbudowany interfejs API Aspose.Cells do stylizacji i formatowania zawartości programu Excel według potrzeb.
+
+**Jak obsługiwać wyjątki podczas ładowania skoroszytu?**  
+Użyj bloków try-catch, aby zarządzać potencjalnymi problemami z dostępem do plików lub nieprawidłowymi ścieżkami.
+
+**Czy mogę modyfikować wiele tabel przestawnych w jednym skoroszycie?**  
+Tak, powtórz `PivotTables` kolekcję i w razie potrzeby zastosuj zmiany.
+
+**Jakie są najlepsze praktyki korzystania z Aspose.Cells w przypadku dużych plików Excela?**  
+Rozważ użycie metod przesyłania strumieniowego w celu zmniejszenia wykorzystania pamięci i poprawy wydajności.
+
+**Czy można programowo dodawać nowe tabele przestawne?**  
+Oczywiście! Użyj `Worksheet.PivotTables.Add` metoda tworzenia nowych.
+
+**Jak zastosować formatowanie warunkowe do komórek w tabeli przestawnej?**  
+Wykorzystaj rozbudowany interfejs API Aspose.Cells do stylizacji i formatowania zawartości programu Excel według potrzeb.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

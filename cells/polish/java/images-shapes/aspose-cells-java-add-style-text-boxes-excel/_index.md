@@ -168,16 +168,21 @@ Poznaj dodatkowe funkcjonalności pakietu Aspose.Cells, zapoznając się z oficj
 Wypróbuj te techniki już dziś w swoich projektach i przekonaj się o ich ulepszonej funkcjonalności!
 
 ## Sekcja FAQ
-1. **Jak zainstalować Aspose.Cells dla Java?**
-   - Użyj Maven lub Gradle, aby uwzględnić go jako zależność w swoim projekcie, upewniając się, że posiadasz wersję 25.3 lub nowszą.
-2. **Czy pola tekstowe można dodawać programowo, nie mając zainstalowanego programu Excel?**
-   - Tak, Aspose.Cells obsługuje wszystkie operacje wewnętrznie, nie wymagając instalacji programu Excel na serwerze.
-3. **Czy istnieje limit liczby pól tekstowych, które można dodać?**
-   - Nie ma tu żadnego ograniczenia, ale wydajność może się różnić w przypadku dużej liczby złożonych kształtów.
-4. **Jak efektywnie zarządzać stylami wielu pól tekstowych?**
-   - Użyj obiektów stylu i zastosuj je do wielu pól tekstowych, aby zachować spójność i ograniczyć redundancję.
-5. **Jakie są najlepsze praktyki zarządzania pamięcią podczas korzystania z Aspose.Cells?**
-   - Szybko pozbywaj się skoroszytów i zasobów po ich wykorzystaniu oraz monitoruj wykorzystanie pamięci podczas przetwarzania.
+
+**Jak zainstalować Aspose.Cells dla Java?**  
+Użyj Maven lub Gradle, aby uwzględnić go jako zależność w swoim projekcie, upewniając się, że posiadasz wersję 25.3 lub nowszą.
+
+**Czy pola tekstowe można dodawać programowo, nie mając zainstalowanego programu Excel?**  
+Tak, Aspose.Cells obsługuje wszystkie operacje wewnętrznie, nie wymagając instalacji programu Excel na serwerze.
+
+**Czy istnieje limit liczby pól tekstowych, które można dodać?**  
+Nie ma tu żadnego ograniczenia, ale wydajność może się różnić w przypadku dużej liczby złożonych kształtów.
+
+**Jak efektywnie zarządzać stylami wielu pól tekstowych?**  
+Użyj obiektów stylu i zastosuj je do wielu pól tekstowych, aby zachować spójność i ograniczyć redundancję.
+
+**Jakie są najlepsze praktyki zarządzania pamięcią podczas korzystania z Aspose.Cells?**  
+Szybko pozbywaj się skoroszytów i zasobów po ich wykorzystaniu oraz monitoruj wykorzystanie pamięci podczas przetwarzania.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/java/)

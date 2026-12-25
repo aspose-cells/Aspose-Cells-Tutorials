@@ -169,20 +169,20 @@ Pronti a portare l'automazione di Excel al livello successivo? Provate a impleme
 
 ## Sezione FAQ
 
-1. **Che cos'è Aspose.Cells per .NET?**
-   - Una potente libreria per la gestione e l'automazione dei file Excel nelle applicazioni .NET.
+**Che cos'è Aspose.Cells per .NET?**  
+Una potente libreria per la gestione e l'automazione dei file Excel nelle applicazioni .NET.
 
-2. **Come posso applicare diverse funzioni di consolidamento in una tabella pivot?**
-   - Accedi al `DataFields` raccolta della tabella pivot e impostare la funzione desiderata, ad esempio `ConsolidationFunction.Average`.
+**Come posso applicare diverse funzioni di consolidamento in una tabella pivot?**  
+Accedi al `DataFields` raccolta della tabella pivot e impostare la funzione desiderata, ad esempio `ConsolidationFunction.Average`.
 
-3. **Posso utilizzare Aspose.Cells per .NET con altri linguaggi di programmazione?**
-   - Sì, sebbene questo tutorial si concentri su C#, Aspose.Cells è disponibile anche per Java, Python e altri linguaggi.
+**Posso utilizzare Aspose.Cells per .NET con altri linguaggi di programmazione?**  
+Sì, sebbene questo tutorial si concentri su C#, Aspose.Cells è disponibile anche per Java, Python e altri linguaggi.
 
-4. **Quali sono alcuni problemi comuni durante la creazione di cartelle di lavoro?**
-   - Verificare che i percorsi dei file siano corretti e gestire le eccezioni relative alle autorizzazioni di accesso ai file.
+**Quali sono alcuni problemi comuni durante la creazione di cartelle di lavoro?**  
+Verificare che i percorsi dei file siano corretti e gestire le eccezioni relative alle autorizzazioni di accesso ai file.
 
-5. **Come posso ottimizzare le prestazioni di Aspose.Cells nelle mie applicazioni?**
-   - Gestire la memoria in modo efficiente disponendo correttamente gli oggetti ed elaborando i dati in batch gestibili.
+**Come posso ottimizzare le prestazioni di Aspose.Cells nelle mie applicazioni?**  
+Gestire la memoria in modo efficiente disponendo correttamente gli oggetti ed elaborando i dati in batch gestibili.
 
 ## Risorse
 - **Documentazione:** [Documentazione di Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

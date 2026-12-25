@@ -128,16 +128,21 @@ Trong suốt hướng dẫn này, bạn đã học cách mở và sửa đổi c
 Hãy thử triển khai giải pháp này ngay hôm nay để xem nó đơn giản hóa tác vụ quản lý tệp Excel của bạn như thế nào!
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Cells dành cho .NET là gì?**
-   - Đây là một thư viện mạnh mẽ cho phép các nhà phát triển làm việc với các tệp Excel trong các ứng dụng .NET một cách liền mạch.
-2. **Tôi có thể sử dụng Aspose.Cells mà không cần mua giấy phép không?**
-   - Có, bạn có thể bắt đầu dùng thử miễn phí và đánh giá các tính năng trước khi quyết định mua.
-3. **Làm thế nào để ẩn nhiều hàng hoặc cột?**
-   - Sử dụng vòng lặp để lặp lại các chỉ mục của hàng/cột mà bạn muốn ẩn.
-4. **Aspose.Cells hỗ trợ những định dạng tệp nào?**
-   - Nó hỗ trợ nhiều định dạng Excel khác nhau, bao gồm XLS, XLSX, v.v.
-5. **Có tài liệu nào về các tính năng nâng cao không?**
-   - Có, tài liệu đầy đủ có sẵn trên trang web chính thức của họ: [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/).
+
+**Aspose.Cells dành cho .NET là gì?**  
+Đây là một thư viện mạnh mẽ cho phép các nhà phát triển làm việc với các tệp Excel trong các ứng dụng .NET một cách liền mạch.
+
+**Tôi có thể sử dụng Aspose.Cells mà không cần mua giấy phép không?**  
+Có, bạn có thể bắt đầu dùng thử miễn phí và đánh giá các tính năng trước khi quyết định mua.
+
+**Làm thế nào để ẩn nhiều hàng hoặc cột?**  
+Sử dụng vòng lặp để lặp lại các chỉ mục của hàng/cột mà bạn muốn ẩn.
+
+**Aspose.Cells hỗ trợ những định dạng tệp nào?**  
+Nó hỗ trợ nhiều định dạng Excel khác nhau, bao gồm XLS, XLSX, v.v.
+
+**Có tài liệu nào về các tính năng nâng cao không?**  
+Có, tài liệu đầy đủ có sẵn trên trang web chính thức của họ: [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/).
 
 ## Tài nguyên
 - **Tài liệu**: Tìm hiểu thêm tại [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/)

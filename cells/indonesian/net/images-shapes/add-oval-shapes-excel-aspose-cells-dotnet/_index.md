@@ -215,16 +215,20 @@ Dalam tutorial ini, kami mengeksplorasi cara menambahkan dan mengonfigurasi bent
 
 ## GYIK szekció
 
-1. **Használhatom az Aspose.Cells-t licenc nélkül?**
-   - Ya, tetapi dengan beberapa batasan. Versi uji coba tersedia untuk tujuan pengujian.
-2. **Bagaimana cara mengubah warna bentuk oval?**
-   - Használd a `FillFormat` properti untuk menyesuaikan warna dan gaya isian.
-3. **Apakah mungkin untuk menambahkan teks di dalam bentuk oval?**
-   - Ya, Anda dapat menyisipkan bentuk teks dalam oval menggunakan API Aspose.Cells.
-4. **Automatizálhatom ezt a folyamatot több fájlra vonatkozóan?**
-   - Tentu saja, ulangi set berkas Anda dan terapkan metode ini secara terprogram.
-5. **Milyen rendszerkövetelmények szükségesek az Aspose.Cells futtatásához?**
-   - Mendukung .NET Framework 2.0 dan di atasnya, termasuk .NET Core dan .NET 5/6.
+**Használhatom az Aspose.Cells-t licenc nélkül?**  
+Ya, tetapi dengan beberapa batasan. Versi uji coba tersedia untuk tujuan pengujian.
+
+**Bagaimana cara mengubah warna bentuk oval?**  
+Használd a `FillFormat` properti untuk menyesuaikan warna dan gaya isian.
+
+**Apakah mungkin untuk menambahkan teks di dalam bentuk oval?**  
+Ya, Anda dapat menyisipkan bentuk teks dalam oval menggunakan API Aspose.Cells.
+
+**Automatizálhatom ezt a folyamatot több fájlra vonatkozóan?**  
+Tentu saja, ulangi set berkas Anda dan terapkan metode ini secara terprogram.
+
+**Milyen rendszerkövetelmények szükségesek az Aspose.Cells futtatásához?**  
+Mendukung .NET Framework 2.0 dan di atasnya, termasuk .NET Core dan .NET 5/6.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

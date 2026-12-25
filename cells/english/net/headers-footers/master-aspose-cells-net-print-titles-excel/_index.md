@@ -142,20 +142,20 @@ You've now mastered setting print titles in Excel worksheets using Aspose.Cells 
 
 ## FAQ Section
 
-1. **Can I set print titles for multiple worksheets?**
-   - Yes, iterate through each worksheet and apply the `PrintTitleColumns` and `PrintTitleRows` settings individually.
+**Can I set print titles for multiple worksheets?**  
+Yes, iterate through each worksheet and apply the `PrintTitleColumns` and `PrintTitleRows` settings individually.
 
-2. **What if my workbook has more than one sheet?**
-   - Access each sheet by index or name within your code to configure print titles as needed.
+**What if my workbook has more than one sheet?**  
+Access each sheet by index or name within your code to configure print titles as needed.
 
-3. **How do I handle exceptions in Aspose.Cells operations?**
-   - Use try-catch blocks around critical operations to manage and log errors effectively.
+**How do I handle exceptions in Aspose.Cells operations?**  
+Use try-catch blocks around critical operations to manage and log errors effectively.
 
-4. **Is Aspose.Cells compatible with all .NET versions?**
-   - It supports a range of .NET Framework and Core versions; check the [documentation](https://reference.aspose.com/cells/net/) for specifics.
+**Is Aspose.Cells compatible with all .NET versions?**  
+It supports a range of .NET Framework and Core versions; check the [documentation](https://reference.aspose.com/cells/net/) for specifics.
 
-5. **Can I print directly from my application using Aspose.Cells?**
-   - While Aspose.Cells primarily handles Excel file manipulation, it can be used alongside other libraries to handle direct printing tasks.
+**Can I print directly from my application using Aspose.Cells?**  
+While Aspose.Cells primarily handles Excel file manipulation, it can be used alongside other libraries to handle direct printing tasks.
 
 ## Resources
 - **Documentation:** [Aspose.Cells .NET Reference](https://reference.aspose.com/cells/net/)

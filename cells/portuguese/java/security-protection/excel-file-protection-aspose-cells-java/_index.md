@@ -156,16 +156,20 @@ Explore recursos mais avançados, como manipulação de gráficos ou vinculaçã
 
 ## Seção de perguntas frequentes
 
-1. **Qual é o uso principal da proteção de planilha no Excel?**
-   - A proteção da planilha evita alterações não autorizadas, garantindo a integridade dos dados.
-2. **Como posso manipular arquivos grandes do Excel de forma eficiente com o Aspose.Cells?**
-   - Processe dados em blocos gerenciáveis e aproveite o multithreading para melhor desempenho.
-3. **Posso personalizar a força da senha ao proteger uma planilha?**
-   - Sim, senhas fortes aumentam ainda mais a segurança.
-4. **O que devo fazer se encontrar erros ao salvar um arquivo do Excel?**
-   - Certifique-se de que o diretório de saída esteja correto e acessível. Confirme se o Aspose.Cells suporta o formato de salvamento desejado para a sua versão do Excel.
-5. **Existe um limite para quantas planilhas posso proteger em uma pasta de trabalho?**
-   - Não, você pode aplicar configurações de proteção individualmente a cada planilha, conforme necessário.
+**Qual é o uso principal da proteção de planilha no Excel?**  
+A proteção da planilha evita alterações não autorizadas, garantindo a integridade dos dados.
+
+**Como posso manipular arquivos grandes do Excel de forma eficiente com o Aspose.Cells?**  
+Processe dados em blocos gerenciáveis e aproveite o multithreading para melhor desempenho.
+
+**Posso personalizar a força da senha ao proteger uma planilha?**  
+Sim, senhas fortes aumentam ainda mais a segurança.
+
+**O que devo fazer se encontrar erros ao salvar um arquivo do Excel?**  
+Certifique-se de que o diretório de saída esteja correto e acessível. Confirme se o Aspose.Cells suporta o formato de salvamento desejado para a sua versão do Excel.
+
+**Existe um limite para quantas planilhas posso proteger em uma pasta de trabalho?**  
+Não, você pode aplicar configurações de proteção individualmente a cada planilha, conforme necessário.
 
 ## Recursos
 - [Documentação Java do Aspose.Cells](https://reference.aspose.com/cells/java/)

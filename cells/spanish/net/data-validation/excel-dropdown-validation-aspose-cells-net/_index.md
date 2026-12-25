@@ -150,20 +150,20 @@ Siguiendo este tutorial, aprendió a usar Aspose.Cells para .NET para validar ef
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo valido celdas sin menús desplegables usando Aspose.Cells?**
-   - Puede buscar otros tipos de validación, como formatos de fecha o número, dentro de las propiedades de la celda.
+**¿Cómo valido celdas sin menús desplegables usando Aspose.Cells?**  
+Puede buscar otros tipos de validación, como formatos de fecha o número, dentro de las propiedades de la celda.
 
-2. **¿Qué debo hacer si el nombre de la hoja de trabajo es incorrecto?**
-   - Revise nuevamente su libro de trabajo para asegurarse de que esté haciendo referencia a los nombres de hojas de trabajo correctos.
+**¿Qué debo hacer si el nombre de la hoja de trabajo es incorrecto?**  
+Revise nuevamente su libro de trabajo para asegurarse de que esté haciendo referencia a los nombres de hojas de trabajo correctos.
 
-3. **¿Puede Aspose.Cells manejar archivos grandes de Excel de manera eficiente?**
-   - Sí, utiliza funciones como `LoadOptions` para cargar sólo los datos necesarios, optimizando el rendimiento.
+**¿Puede Aspose.Cells manejar archivos grandes de Excel de manera eficiente?**  
+Sí, utiliza funciones como `LoadOptions` para cargar sólo los datos necesarios, optimizando el rendimiento.
 
-4. **¿Se requiere una licencia comercial para el uso en producción?**
-   - Una licencia temporal o de prueba es adecuada para el desarrollo; compre una licencia para la implementación en producción.
+**¿Se requiere una licencia comercial para el uso en producción?**  
+Una licencia temporal o de prueba es adecuada para el desarrollo; compre una licencia para la implementación en producción.
 
-5. **¿Cómo puedo integrar Aspose.Cells con otros sistemas?**
-   - Explora APIs y librerías que permiten exportar datos de Excel a otros formatos, como JSON o XML, facilitando la integración.
+**¿Cómo puedo integrar Aspose.Cells con otros sistemas?**  
+Explora APIs y librerías que permiten exportar datos de Excel a otros formatos, como JSON o XML, facilitando la integración.
 
 ## Recursos
 

@@ -153,20 +153,20 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách nhập DataGr
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để đảm bảo khả năng tương thích giữa các dự án Java và .NET?**
-   - Sử dụng các thư viện đa nền tảng như Aspose.Cells cho .NET hỗ trợ tích hợp trên nhiều môi trường.
-   
-2. **Tôi có thể xuất các kiểu dữ liệu phức tạp vào Excel không?**
-   - Có, Aspose.Cells hỗ trợ nhiều kiểu dữ liệu và cấu trúc phức tạp.
+**Làm thế nào để đảm bảo khả năng tương thích giữa các dự án Java và .NET?**  
+Sử dụng các thư viện đa nền tảng như Aspose.Cells cho .NET hỗ trợ tích hợp trên nhiều môi trường.
 
-3. **Nếu DataTable của tôi có hơn 1000 hàng thì sao?**
-   - Hãy cân nhắc sử dụng xử lý hàng loạt để quản lý hiệu quả các tập dữ liệu lớn.
+**Tôi có thể xuất các kiểu dữ liệu phức tạp vào Excel không?**  
+Có, Aspose.Cells hỗ trợ nhiều kiểu dữ liệu và cấu trúc phức tạp.
 
-4. **Có cách nào để tùy chỉnh định dạng đầu ra của Excel không?**
-   - Chắc chắn rồi! Bạn có thể định dạng ô, thêm công thức và tạo biểu đồ trong Aspose.Cells.
+**Nếu DataTable của tôi có hơn 1000 hàng thì sao?**  
+Hãy cân nhắc sử dụng xử lý hàng loạt để quản lý hiệu quả các tập dữ liệu lớn.
 
-5. **Tôi phải xử lý những trường hợp ngoại lệ trong quá trình xuất dữ liệu như thế nào?**
-   - Triển khai các khối try-catch xung quanh mã của bạn để quản lý lỗi một cách hiệu quả.
+**Có cách nào để tùy chỉnh định dạng đầu ra của Excel không?**  
+Chắc chắn rồi! Bạn có thể định dạng ô, thêm công thức và tạo biểu đồ trong Aspose.Cells.
+
+**Tôi phải xử lý những trường hợp ngoại lệ trong quá trình xuất dữ liệu như thế nào?**  
+Triển khai các khối try-catch xung quanh mã của bạn để quản lý lỗi một cách hiệu quả.
 
 ## Tài nguyên
 

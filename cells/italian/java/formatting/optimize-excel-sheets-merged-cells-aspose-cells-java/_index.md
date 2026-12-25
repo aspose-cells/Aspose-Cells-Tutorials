@@ -181,20 +181,20 @@ Esplora ulteriori funzionalità di Aspose.Cells immergendoti nella sua ampia doc
 
 ## Sezione FAQ
 
-1. **Come faccio a installare Aspose.Cells per Java?**
-   - Per aggiungere la dipendenza al tuo progetto, utilizza Maven o Gradle come mostrato sopra.
+**Come faccio a installare Aspose.Cells per Java?**  
+Per aggiungere la dipendenza al tuo progetto, utilizza Maven o Gradle come mostrato sopra.
 
-2. **Che cosa è una cella unita?**
-   - Una cella unita combina due o più celle in una, ed è utile per intestazioni e titoli.
+**Che cosa è una cella unita?**  
+Una cella unita combina due o più celle in una, ed è utile per intestazioni e titoli.
 
-3. **Posso applicare uno stile diverso alle celle unite rispetto alle altre?**
-   - Sì, è possibile applicare stili specifici alle celle unite utilizzando l'oggetto Stile.
+**Posso applicare uno stile diverso alle celle unite rispetto alle altre?**  
+Sì, è possibile applicare stili specifici alle celle unite utilizzando l'oggetto Stile.
 
-4. **Come posso gestire file Excel di grandi dimensioni con Aspose.Cells?**
-   - Utilizzare tecniche di elaborazione batch e ottimizzare la gestione della memoria come suggerito.
+**Come posso gestire file Excel di grandi dimensioni con Aspose.Cells?**  
+Utilizzare tecniche di elaborazione batch e ottimizzare la gestione della memoria come suggerito.
 
-5. **Dove posso ottenere una prova gratuita di Aspose.Cells per Java?**
-   - Scaricalo da [Pagina di rilascio di Aspose](https://releases.aspose.com/cells/java/).
+**Dove posso ottenere una prova gratuita di Aspose.Cells per Java?**  
+Scaricalo da [Pagina di rilascio di Aspose](https://releases.aspose.com/cells/java/).
 
 ## Risorse
 - **Documentazione**: Scopri di più sulla biblioteca su [Documentazione di Aspose Cells](https://reference.aspose.com/cells/java)

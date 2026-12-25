@@ -194,20 +194,20 @@ Hãy thử áp dụng những tùy chỉnh này vào dự án của bạn và xe
 
 ## Phần Câu hỏi thường gặp (H2)
 
-1. **Làm thế nào để cài đặt Aspose.Cells cho Java?**
-   - Sử dụng các phụ thuộc Maven hoặc Gradle như đã nêu ở trên.
-   
-2. **Tôi có thể tùy chỉnh nhiều màu cùng một lúc không?**
-   - Có, lặp qua các chỉ mục để thêm nhiều màu tùy chỉnh.
+**Làm thế nào để cài đặt Aspose.Cells cho Java?**  
+Sử dụng các phụ thuộc Maven hoặc Gradle như đã nêu ở trên.
 
-3. **Nếu chỉ mục được chỉ định đã có người sử dụng thì sao?**
-   - Chọn một chỉ mục có sẵn hoặc xóa màu hiện có bằng cách sử dụng `removePaletteColor`.
+**Tôi có thể tùy chỉnh nhiều màu cùng một lúc không?**  
+Có, lặp qua các chỉ mục để thêm nhiều màu tùy chỉnh.
 
-4. **Aspose.Cells có tương thích với các IDE Java khác không?**
-   - Nó tương thích với các IDE phổ biến như IntelliJ IDEA và Eclipse.
-   
-5. **Tôi phải xử lý lỗi khi truy cập ô như thế nào?**
-   - Sử dụng khối try-catch để quản lý ngoại lệ một cách khéo léo.
+**Nếu chỉ mục được chỉ định đã có người sử dụng thì sao?**  
+Chọn một chỉ mục có sẵn hoặc xóa màu hiện có bằng cách sử dụng `removePaletteColor`.
+
+**Aspose.Cells có tương thích với các IDE Java khác không?**  
+Nó tương thích với các IDE phổ biến như IntelliJ IDEA và Eclipse.
+
+**Tôi phải xử lý lỗi khi truy cập ô như thế nào?**  
+Sử dụng khối try-catch để quản lý ngoại lệ một cách khéo léo.
 
 ## Tài nguyên
 

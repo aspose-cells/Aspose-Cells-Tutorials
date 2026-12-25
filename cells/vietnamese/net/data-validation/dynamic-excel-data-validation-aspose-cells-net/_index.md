@@ -172,20 +172,21 @@ Bây giờ bạn đã thành thạo việc tạo xác thực dữ liệu danh s�
 Sẵn sàng triển khai giải pháp của bạn? Hãy tìm hiểu tài liệu [đây](https://reference.aspose.com/cells/net/) để biết thêm chi tiết và bắt đầu khám phá các khả năng của Aspose.Cells ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để cập nhật phạm vi được đặt tên một cách động?**
-   - Sử dụng `worksheet.Cells.RemoveRange()` để xóa các tên hiện có trước khi định nghĩa lại chúng.
 
-2. **Tôi có thể áp dụng xác thực danh sách trên nhiều trang tính không?**
-   - Có, hãy lặp lại quy trình này cho từng bảng tính mà bạn cần xác thực.
+**Làm thế nào để cập nhật phạm vi được đặt tên một cách động?**  
+Sử dụng `worksheet.Cells.RemoveRange()` để xóa các tên hiện có trước khi định nghĩa lại chúng.
 
-3. **Nếu danh sách thả xuống của tôi lớn thì sao?**
-   - Hãy cân nhắc việc chia nhỏ thành các danh mục hoặc sử dụng danh sách phân cấp để có hiệu suất tốt hơn.
+**Tôi có thể áp dụng xác thực danh sách trên nhiều trang tính không?**  
+Có, hãy lặp lại quy trình này cho từng bảng tính mà bạn cần xác thực.
 
-4. **Tôi phải xử lý lỗi như thế nào khi áp dụng xác thực?**
-   - Triển khai các khối try-catch để quản lý ngoại lệ và cung cấp phản hồi cho người dùng.
+**Nếu danh sách thả xuống của tôi lớn thì sao?**  
+Hãy cân nhắc việc chia nhỏ thành các danh mục hoặc sử dụng danh sách phân cấp để có hiệu suất tốt hơn.
 
-5. **Aspose.Cells có thể hoạt động với các định dạng tệp khác không?**
-   - Hoàn toàn có thể! Nó hỗ trợ nhiều định dạng khác nhau, bao gồm XLSX, CSV, PDF, v.v.
+**Tôi phải xử lý lỗi như thế nào khi áp dụng xác thực?**  
+Triển khai các khối try-catch để quản lý ngoại lệ và cung cấp phản hồi cho người dùng.
+
+**Aspose.Cells có thể hoạt động với các định dạng tệp khác không?**  
+Hoàn toàn có thể! Nó hỗ trợ nhiều định dạng khác nhau, bao gồm XLSX, CSV, PDF, v.v.
 
 Để được hỗ trợ thêm, hãy tham gia [Diễn đàn cộng đồng Aspose](https://forum.aspose.com/c/cells/9). Chúc bạn viết mã vui vẻ!
 

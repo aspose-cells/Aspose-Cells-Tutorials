@@ -171,16 +171,20 @@ Vi uppmuntrar dig att prova att implementera den här lösningen i dina projekt.
 
 ## FAQ-sektion
 
-1. **Vad är en anpassad strömningsleverantör?**
-   - En komponent som hanterar filströmmar under dataexportprocesser, vilket möjliggör anpassning av sökvägar och livscykelhantering.
-2. **Hur konfigurerar jag Aspose.Cells för .NET?**
-   - Installera via NuGet Package Manager eller .NET CLI och konfigurera sedan ditt projekt med nödvändig licens.
-3. **Kan jag använda Aspose.Cells för att exportera andra format än HTML?**
-   - Ja, den stöder flera format som PDF och CSV.
-4. **Vilka är några vanliga problem när man använder anpassade strömningsleverantörer?**
-   - Fel som `DirectoryNotFoundException` eller undantag för filåtkomst kan uppstå om sökvägarna inte är korrekt konfigurerade.
-5. **Var kan jag hitta ytterligare resurser om Aspose.Cells .NET?**
-   - Kontrollera [officiell dokumentation](https://reference.aspose.com/cells/net/) och supportforum för omfattande guider och stöd från samhället.
+**Vad är en anpassad strömningsleverantör?**  
+En komponent som hanterar filströmmar under dataexportprocesser, vilket möjliggör anpassning av sökvägar och livscykelhantering.
+
+**Hur konfigurerar jag Aspose.Cells för .NET?**  
+Installera via NuGet Package Manager eller .NET CLI och konfigurera sedan ditt projekt med nödvändig licens.
+
+**Kan jag använda Aspose.Cells för att exportera andra format än HTML?**  
+Ja, den stöder flera format som PDF och CSV.
+
+**Vilka är några vanliga problem när man använder anpassade strömningsleverantörer?**  
+Fel som `DirectoryNotFoundException` eller undantag för filåtkomst kan uppstå om sökvägarna inte är korrekt konfigurerade.
+
+**Var kan jag hitta ytterligare resurser om Aspose.Cells .NET?**  
+Kontrollera [officiell dokumentation](https://reference.aspose.com/cells/net/) och supportforum för omfattande guider och stöd från samhället.
 
 ## Resurser
 

@@ -178,16 +178,20 @@ Prêt à améliorer vos compétences en Java et Excel ? Essayez d'appliquer ces
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Cells pour Java ?**
-   - Une bibliothèque puissante pour gérer les fichiers Excel par programmation, offrant des fonctionnalités étendues pour la manipulation de fichiers et la gestion des données.
-2. **Comment gérer des fichiers Excel volumineux avec Aspose.Cells ?**
-   - Utilisez des techniques de chargement sélectif pour vous concentrer sur des feuilles ou des cellules spécifiques, optimisant ainsi l'utilisation de la mémoire.
-3. **Aspose.Cells peut-il s'intégrer à d'autres systèmes logiciels ?**
-   - Oui, il peut être intégré à des bases de données, des applications Web et des outils de visualisation de données pour des fonctionnalités améliorées.
-4. **Quels sont les problèmes courants lors de l’utilisation d’Aspose.Cells ?**
-   - Les problèmes courants incluent des chemins de fichiers ou des formats incorrects ; assurez-vous que vos configurations correspondent aux spécifications du classeur.
-5. **Où puis-je trouver plus de ressources sur Aspose.Cells ?**
-   - Visite [Documentation Aspose](https://reference.aspose.com/cells/java/) pour des guides détaillés et des exemples.
+**Qu'est-ce qu'Aspose.Cells pour Java ?**  
+Une bibliothèque puissante pour gérer les fichiers Excel par programmation, offrant des fonctionnalités étendues pour la manipulation de fichiers et la gestion des données.
+
+**Comment gérer des fichiers Excel volumineux avec Aspose.Cells ?**  
+Utilisez des techniques de chargement sélectif pour vous concentrer sur des feuilles ou des cellules spécifiques, optimisant ainsi l'utilisation de la mémoire.
+
+**Aspose.Cells peut-il s'intégrer à d'autres systèmes logiciels ?**  
+Oui, il peut être intégré à des bases de données, des applications Web et des outils de visualisation de données pour des fonctionnalités améliorées.
+
+**Quels sont les problèmes courants lors de l’utilisation d’Aspose.Cells ?**  
+Les problèmes courants incluent des chemins de fichiers ou des formats incorrects ; assurez-vous que vos configurations correspondent aux spécifications du classeur.
+
+**Où puis-je trouver plus de ressources sur Aspose.Cells ?**  
+Visite [Documentation Aspose](https://reference.aspose.com/cells/java/) pour des guides détaillés et des exemples.
 
 ## Ressources
 - **Documentation**: [Apprendre encore plus](https://reference.aspose.com/cells/java/)

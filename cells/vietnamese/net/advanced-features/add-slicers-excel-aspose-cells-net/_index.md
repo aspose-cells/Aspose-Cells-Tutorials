@@ -116,16 +116,22 @@ Việc tích hợp Aspose.Cells với các hệ thống khác có thể tự đ�
 Bằng cách làm theo hướng dẫn này, bạn đã học cách tải tệp Excel, truy cập các thành phần cụ thể trong tệp và thêm các lát cắt theo chương trình bằng Aspose.Cells cho .NET. Bây giờ bạn đã có những kỹ năng này, hãy cân nhắc khám phá thêm các tính năng của Aspose.Cells để nâng cao khả năng quản lý dữ liệu của bạn.
 **Các bước tiếp theo:** Hãy thử tích hợp các kỹ thuật này vào một dự án lớn hơn hoặc khám phá các chức năng bổ sung của Aspose.Cells như biểu đồ và bảng tổng hợp.
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để xử lý các tệp Excel lớn bằng công cụ cắt?**
-   - Sử dụng các phương pháp tiết kiệm bộ nhớ do Aspose.Cells cung cấp, chẳng hạn như API phát trực tuyến.
-2. **Tôi có thể thêm nhiều slicer vào cùng một bảng không?**
-   - Có, tạo thêm các slicer bằng cách gọi `worksheet.Slicers.Add()` với các thông số khác nhau.
-3. **Phải làm sao nếu slicer của tôi không hiển thị trong Excel?**
-   - Đảm bảo đường dẫn thư mục đầu ra là chính xác và sổ làm việc của bạn được lưu thành công.
-4. **Tôi có thể tùy chỉnh giao diện của slicer theo chương trình không?**
-   - Có, Aspose.Cells cho phép tùy chỉnh kiểu cắt thông qua các thuộc tính bổ sung.
-5. **Aspose.Cells có hỗ trợ các định dạng tệp khác không?**
-   - Có, Aspose.Cells hỗ trợ nhiều định dạng tệp khác nhau bao gồm XLSX, CSV, v.v.
+
+**Làm thế nào để xử lý các tệp Excel lớn bằng công cụ cắt?**  
+Sử dụng các phương pháp tiết kiệm bộ nhớ do Aspose.Cells cung cấp, chẳng hạn như API phát trực tuyến.
+
+**Tôi có thể thêm nhiều slicer vào cùng một bảng không?**  
+Có, tạo thêm các slicer bằng cách gọi `worksheet.Slicers.Add()` với các thông số khác nhau.
+
+**Phải làm sao nếu slicer của tôi không hiển thị trong Excel?**  
+Đảm bảo đường dẫn thư mục đầu ra là chính xác và sổ làm việc của bạn được lưu thành công.
+
+**Tôi có thể tùy chỉnh giao diện của slicer theo chương trình không?**  
+Có, Aspose.Cells cho phép tùy chỉnh kiểu cắt thông qua các thuộc tính bổ sung.
+
+**Aspose.Cells có hỗ trợ các định dạng tệp khác không?**  
+Có, Aspose.Cells hỗ trợ nhiều định dạng tệp khác nhau bao gồm XLSX, CSV, v.v.
+
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/)
 - [Tải xuống Aspose.Cells cho .NET](https://releases.aspose.com/cells/net/)

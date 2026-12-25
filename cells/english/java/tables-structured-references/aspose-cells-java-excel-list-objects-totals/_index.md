@@ -153,20 +153,20 @@ Next steps could involve exploring additional Aspose.Cells functionalities like 
 
 ## FAQ Section
 
-1. **What is Aspose.Cells for Java?**
-   - It's a powerful library that allows you to manage Excel files programmatically in Java applications.
+**What is Aspose.Cells for Java?**  
+It's a powerful library that allows you to manage Excel files programmatically in Java applications.
 
-2. **How do I handle large data sets with Aspose.Cells?**
-   - Increase memory allocation and use streaming features to enhance performance.
+**How do I handle large data sets with Aspose.Cells?**  
+Increase memory allocation and use streaming features to enhance performance.
 
-3. **Can I customize the total calculation method?**
-   - Yes, you can set various calculations like SUM, AVERAGE, etc., for different columns.
+**Can I customize the total calculation method?**  
+Yes, you can set various calculations like SUM, AVERAGE, etc., for different columns.
 
-4. **What are some common issues when setting up Aspose.Cells in my project?**
-   - Ensure correct versioning and library paths; check for any dependency conflicts.
+**What are some common issues when setting up Aspose.Cells in my project?**  
+Ensure correct versioning and library paths; check for any dependency conflicts.
 
-5. **Where can I find more examples of using list objects with Aspose.Cells?**
-   - Visit the [Aspose.Cells Java Documentation](https://reference.aspose.com/cells/java/) for detailed guides and samples.
+**Where can I find more examples of using list objects with Aspose.Cells?**  
+Visit the [Aspose.Cells Java Documentation](https://reference.aspose.com/cells/java/) for detailed guides and samples.
 
 ## Resources
 - **Documentation:** [Aspose.Cells Java Documentation](https://reference.aspose.com/cells/java/)

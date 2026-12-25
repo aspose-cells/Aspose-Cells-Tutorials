@@ -143,20 +143,20 @@ Overweeg om te experimenteren met andere formaten, integratieopties met verschil
 
 ## FAQ-sectie (H2)
 
-1. **Hoe pas ik verschillende aangepaste formaten toe?**
-   - Gebruik specifieke opmaakcodes in `st.Custom` volgens de Excel-opmaakdocumentatie.
+**Hoe pas ik verschillende aangepaste formaten toe?**  
+Gebruik specifieke opmaakcodes in `st.Custom` volgens de Excel-opmaakdocumentatie.
 
-2. **Kan ik meerdere werkbladen tegelijk bewerken?**
-   - Ja, herhaal de `Worksheets` wijzigingen verzamelen en op elk blad afzonderlijk toepassen.
+**Kan ik meerdere werkbladen tegelijk bewerken?**  
+Ja, herhaal de `Worksheets` wijzigingen verzamelen en op elk blad afzonderlijk toepassen.
 
-3. **Wat moet ik doen als mijn aangepaste patroon niet correct wordt weergegeven?**
-   - Controleer uw code nogmaals op syntaxisfouten en zorg dat u geldige opmaakcodes gebruikt.
+**Wat moet ik doen als mijn aangepaste patroon niet correct wordt weergegeven?**  
+Controleer uw code nogmaals op syntaxisfouten en zorg dat u geldige opmaakcodes gebruikt.
 
-4. **Is Aspose.Cells compatibel met alle Excel-versies?**
-   - Ja, het ondersteunt een breed scala aan Excel-bestandsindelingen, waaronder XLS, XLSX en meer.
+**Is Aspose.Cells compatibel met alle Excel-versies?**  
+Ja, het ondersteunt een breed scala aan Excel-bestandsindelingen, waaronder XLS, XLSX en meer.
 
-5. **Hoe ga ik efficiënt om met grote datasets?**
-   - Gebruik streamverwerkingstechnieken en optimaliseer het geheugengebruik door ongebruikte objecten snel vrij te geven.
+**Hoe ga ik efficiënt om met grote datasets?**  
+Gebruik streamverwerkingstechnieken en optimaliseer het geheugengebruik door ongebruikte objecten snel vrij te geven.
 
 ## Bronnen
 - [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/)

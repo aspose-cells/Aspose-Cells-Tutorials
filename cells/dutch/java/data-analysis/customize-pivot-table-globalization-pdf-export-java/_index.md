@@ -158,20 +158,20 @@ Klaar om deze oplossingen te implementeren? Probeer vandaag nog een eenvoudig pr
 
 ## FAQ-sectie
 
-1. **Kan ik Aspose.Cells gebruiken zonder Java?**
-   - Nee, deze handleiding is specifiek voor Java-implementaties die Aspose.Cells voor Java gebruiken.
+**Kan ik Aspose.Cells gebruiken zonder Java?**  
+Nee, deze handleiding is specifiek voor Java-implementaties die Aspose.Cells voor Java gebruiken.
 
-2. **Hoe werk ik mijn Aspose.Cells-bibliotheekversie bij in Maven?**
-   - Werk de `<version>` tag in je `pom.xml` bestand met het gewenste versienummer.
+**Hoe werk ik mijn Aspose.Cells-bibliotheekversie bij in Maven?**  
+Werk de `<version>` tag in je `pom.xml` bestand met het gewenste versienummer.
 
-3. **Wat zijn enkele veelvoorkomende problemen bij het exporteren van PDF's?**
-   - Zorg ervoor dat alle gegevens zijn berekend voordat u ze opslaat en controleer of alle instellingen overeenkomen met uw exportbehoeften.
+**Wat zijn enkele veelvoorkomende problemen bij het exporteren van PDF's?**  
+Zorg ervoor dat alle gegevens zijn berekend voordat u ze opslaat en controleer of alle instellingen overeenkomen met uw exportbehoeften.
 
-4. **Is er een limiet aan het aantal draaitabellen dat ik per werkmap kan aanpassen?**
-   - Er zijn geen noemenswaardige beperkingen, maar beheer de bronnen efficiënt voor optimale prestaties.
+**Is er een limiet aan het aantal draaitabellen dat ik per werkmap kan aanpassen?**  
+Er zijn geen noemenswaardige beperkingen, maar beheer de bronnen efficiënt voor optimale prestaties.
 
-5. **Hoe los ik problemen met labelaanpassingen op?**
-   - Controleer nogmaals de methode-overschrijvingen in uw `GlobalizationSettings` en zorg ervoor dat ze overeenkomen met de verwachte indeling van Aspose.Cells.
+**Hoe los ik problemen met labelaanpassingen op?**  
+Controleer nogmaals de methode-overschrijvingen in uw `GlobalizationSettings` en zorg ervoor dat ze overeenkomen met de verwachte indeling van Aspose.Cells.
 
 ## Bronnen
 - [Aspose.Cells-documentatie](https://reference.aspose.com/cells/java/)

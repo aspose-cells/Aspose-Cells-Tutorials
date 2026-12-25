@@ -147,20 +147,20 @@ Készen állsz az alkalmazásad fejlesztésére? Merülj el mélyebben az Aspose
 
 ## GYIK szekció
 
-1. **Mi az IWarningCallback elsődleges felhasználási esete az Aspose.Cells-ben?**
-   - Figyelmeztetések fogadására és kezelésére szolgál munkafüzet-műveletek során, például ismétlődő nevű fájlok betöltésekor.
+**Mi az IWarningCallback elsődleges felhasználási esete az Aspose.Cells-ben?**  
+Figyelmeztetések fogadására és kezelésére szolgál munkafüzet-műveletek során, például ismétlődő nevű fájlok betöltésekor.
 
-2. **Többféle figyelmeztetést is tudok kezelni?**
-   - Igen, bővítheted a `Warning` módszer a különféle figyelmeztetéstípusok kezelésére a különbözőekkel való összehasonlítás révén `WarningType` értékek.
+**Többféle figyelmeztetést is tudok kezelni?**  
+Igen, bővítheted a `Warning` módszer a különféle figyelmeztetéstípusok kezelésére a különbözőekkel való összehasonlítás révén `WarningType` értékek.
 
-3. **Hogyan szerezhetek ideiglenes licencet az Aspose.Cells-hez?**
-   - Látogassa meg a [ideiglenes licencoldal](https://purchase.aspose.com/temporary-license/) és kövesse a megadott utasításokat.
+**Hogyan szerezhetek ideiglenes licencet az Aspose.Cells-hez?**  
+Látogassa meg a [ideiglenes licencoldal](https://purchase.aspose.com/temporary-license/) és kövesse a megadott utasításokat.
 
-4. **Mire kell figyelnem, amikor ezt a megoldást egy meglévő alkalmazásba integrálom?**
-   - Győződjön meg arról, hogy az alkalmazás hibakezelési és naplózási mechanizmusai kompatibilisek az Aspose.Cells figyelmeztetéskezelésével.
+**Mire kell figyelnem, amikor ezt a megoldást egy meglévő alkalmazásba integrálom?**  
+Győződjön meg arról, hogy az alkalmazás hibakezelési és naplózási mechanizmusai kompatibilisek az Aspose.Cells figyelmeztetéskezelésével.
 
-5. **Van-e korlátozás arra vonatkozóan, hogy hány Excel fájl dolgozható fel egyszerre az Aspose.Cells használatával?**
-   - Bár nincsenek inherens korlátok, a teljesítmény a rendszer erőforrásaitól és a memóriakezelési gyakorlatoktól függ.
+**Van-e korlátozás arra vonatkozóan, hogy hány Excel fájl dolgozható fel egyszerre az Aspose.Cells használatával?**  
+Bár nincsenek inherens korlátok, a teljesítmény a rendszer erőforrásaitól és a memóriakezelési gyakorlatoktól függ.
 
 ## Erőforrás
 

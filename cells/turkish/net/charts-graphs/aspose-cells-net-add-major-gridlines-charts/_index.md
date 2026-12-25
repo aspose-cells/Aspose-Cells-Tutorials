@@ -134,16 +134,21 @@ Bu kılavuzu takip ederek, Aspose.Cells for .NET kullanarak Excel grafiklerinizi
 Bir adım daha ileri gitmeye hazır mısınız? Farklı grafik türleri ve özelleştirmelerle denemeler yapın veya bu grafikleri daha büyük bir uygulama iş akışına entegre edin!
 
 ## SSS Bölümü
-1. **Visual Studio 2019 kullanıyorsam .NET için Aspose.Cells'i nasıl yüklerim?**
-   - Arama ve yükleme için NuGet Paket Yöneticisini kullanın `Aspose.Cells`.
-2. **Lisans satın almadan Aspose.Cells'i hemen kullanabilir miyim?**
-   - Evet, ücretsiz denemeyle başlayabilir veya geçici lisans talebinde bulunabilirsiniz.
-3. **Aspose.Cells for .NET tarafından desteklenen diğer grafik türleri nelerdir?**
-   - Sütun grafiklerin yanı sıra Aspose.Cells, Pasta, Çizgi, Çubuk, Alan ve daha fazlasını destekler.
-4. **Aspose.Cells ile oluşturulan Excel dosyalarındaki grafiklerimin profesyonel görünmesini nasıl sağlarım?**
-   - Renkleri özelleştirin, kılavuz çizgileri kullanın ve seri biçimlendirme seçeneklerinden yararlanarak şık bir görünüm elde edin.
-5. **.NET için Aspose.Cells'i kullanmanın veri boyutu veya karmaşıklığı açısından herhangi bir sınırlaması var mı?**
-   - Aspose.Cells büyük veri kümelerini etkili bir şekilde yönetirken, çok karmaşık grafiklerle çalışırken performansı her zaman izleyin.
+
+**Visual Studio 2019 kullanıyorsam .NET için Aspose.Cells'i nasıl yüklerim?**  
+Arama ve yükleme için NuGet Paket Yöneticisini kullanın `Aspose.Cells`.
+
+**Lisans satın almadan Aspose.Cells'i hemen kullanabilir miyim?**  
+Evet, ücretsiz denemeyle başlayabilir veya geçici lisans talebinde bulunabilirsiniz.
+
+**Aspose.Cells for .NET tarafından desteklenen diğer grafik türleri nelerdir?**  
+Sütun grafiklerin yanı sıra Aspose.Cells, Pasta, Çizgi, Çubuk, Alan ve daha fazlasını destekler.
+
+**Aspose.Cells ile oluşturulan Excel dosyalarındaki grafiklerimin profesyonel görünmesini nasıl sağlarım?**  
+Renkleri özelleştirin, kılavuz çizgileri kullanın ve seri biçimlendirme seçeneklerinden yararlanarak şık bir görünüm elde edin.
+
+**.NET için Aspose.Cells'i kullanmanın veri boyutu veya karmaşıklığı açısından herhangi bir sınırlaması var mı?**  
+Aspose.Cells büyük veri kümelerini etkili bir şekilde yönetirken, çok karmaşık grafiklerle çalışırken performansı her zaman izleyin.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/cells/net/)

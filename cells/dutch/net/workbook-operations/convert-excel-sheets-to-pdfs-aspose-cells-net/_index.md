@@ -173,16 +173,21 @@ In deze tutorial heb je geleerd hoe je de conversie van Excel-werkbladen naar in
 **Volgende stappen**: Probeer deze technieken te integreren in uw toepassingen of experimenteer met de extra aanpassingsopties die Aspose.Cells biedt.
 
 ## FAQ-sectie
-1. **Hoe ga ik om met grote Excel-bestanden?**
-   - Gebruik efficiënt geheugenbeheer en overweeg om zeer grote werkmappen over meerdere sessies te verdelen.
-2. **Kan ik specifieke werkbladen alleen naar PDF converteren?**
-   - Ja, u kunt de bladen die u in uw lus wilt verwerken, specificeren aan de hand van hun indices of namen.
-3. **Wat als mijn uitvoermap niet bestaat?**
-   - Zorg ervoor dat de map is aangemaakt voordat u bestanden opslaat om uitzonderingen te voorkomen.
-4. **Hoe kan ik de PDF-uitvoer aanpassen?**
-   - Aspose.Cells biedt verschillende instellingen voor het aanpassen van de pagina-indeling, oriëntatie en kwaliteit tijdens het PDF-conversieproces.
-5. **Wordt er ondersteuning geboden voor andere bestandsformaten dan Excel en PDF?**
-   - Ja, Aspose.Cells ondersteunt een reeks spreadsheetformaten, waaronder XLSX, CSV, HTML en meer.
+
+**Hoe ga ik om met grote Excel-bestanden?**  
+Gebruik efficiënt geheugenbeheer en overweeg om zeer grote werkmappen over meerdere sessies te verdelen.
+
+**Kan ik specifieke werkbladen alleen naar PDF converteren?**  
+Ja, u kunt de bladen die u in uw lus wilt verwerken, specificeren aan de hand van hun indices of namen.
+
+**Wat als mijn uitvoermap niet bestaat?**  
+Zorg ervoor dat de map is aangemaakt voordat u bestanden opslaat om uitzonderingen te voorkomen.
+
+**Hoe kan ik de PDF-uitvoer aanpassen?**  
+Aspose.Cells biedt verschillende instellingen voor het aanpassen van de pagina-indeling, oriëntatie en kwaliteit tijdens het PDF-conversieproces.
+
+**Wordt er ondersteuning geboden voor andere bestandsformaten dan Excel en PDF?**  
+Ja, Aspose.Cells ondersteunt een reeks spreadsheetformaten, waaronder XLSX, CSV, HTML en meer.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/cells/net/)

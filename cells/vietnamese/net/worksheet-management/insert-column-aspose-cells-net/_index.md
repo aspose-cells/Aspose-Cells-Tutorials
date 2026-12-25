@@ -133,16 +133,21 @@ Bạn đã học cách chèn một cột vào tệp Excel bằng Aspose.Cells ch
 - Tích hợp chức năng này vào một dự án tự động hóa lớn hơn.
 
 ## Phần Câu hỏi thường gặp
-1. **Trường hợp sử dụng chính của Aspose.Cells là gì?**
-   - Tự động hóa thao tác trên tệp Excel mà không cần cài đặt Microsoft Office trên máy chủ của bạn.
-2. **Tôi có thể sử dụng Aspose.Cells trong môi trường đám mây không?**
-   - Có, nó hỗ trợ nhiều môi trường khác nhau bao gồm các ứng dụng .NET Core và dịch vụ web.
-3. **Làm thế nào để xử lý hiệu quả các tập dữ liệu lớn bằng Aspose.Cells?**
-   - Sử dụng các kỹ thuật xử lý hàng loạt và tối ưu hóa việc sử dụng bộ nhớ bằng cách loại bỏ các đối tượng kịp thời.
-4. **Aspose.Cells có thể xử lý những loại tệp Excel nào?**
-   - Bạn có thể làm việc với XLS, XLSX và các định dạng được hỗ trợ khác.
-5. **Có cách nào để dùng thử Aspose.Cells trước khi mua không?**
-   - Có, bạn có thể bắt đầu với bản dùng thử miễn phí từ họ [trang phát hành](https://releases.aspose.com/cells/net/).
+
+**Trường hợp sử dụng chính của Aspose.Cells là gì?**  
+Tự động hóa thao tác trên tệp Excel mà không cần cài đặt Microsoft Office trên máy chủ của bạn.
+
+**Tôi có thể sử dụng Aspose.Cells trong môi trường đám mây không?**  
+Có, nó hỗ trợ nhiều môi trường khác nhau bao gồm các ứng dụng .NET Core và dịch vụ web.
+
+**Làm thế nào để xử lý hiệu quả các tập dữ liệu lớn bằng Aspose.Cells?**  
+Sử dụng các kỹ thuật xử lý hàng loạt và tối ưu hóa việc sử dụng bộ nhớ bằng cách loại bỏ các đối tượng kịp thời.
+
+**Aspose.Cells có thể xử lý những loại tệp Excel nào?**  
+Bạn có thể làm việc với XLS, XLSX và các định dạng được hỗ trợ khác.
+
+**Có cách nào để dùng thử Aspose.Cells trước khi mua không?**  
+Có, bạn có thể bắt đầu với bản dùng thử miễn phí từ họ [trang phát hành](https://releases.aspose.com/cells/net/).
 
 ## Tài nguyên
 - **Tài liệu**: Để biết thông tin tham khảo API chi tiết, hãy truy cập [Tài liệu của Aspose](https://reference.aspose.com/cells/net/).

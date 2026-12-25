@@ -145,16 +145,21 @@ Ya ha aprendido a cifrar y descifrar archivos ODS con Aspose.Cells para Java. Es
 **Próximos pasos**:Experimente con diferentes configuraciones e integre estas funciones en sus proyectos.
 
 ## Sección de preguntas frecuentes
-1. **¿Puedo usar esto con archivos Excel?**
-   - Sí, Aspose.Cells admite los formatos ODS y Excel.
-2. **¿Qué pasa si se pierde la contraseña durante el descifrado?**
-   - Sin la contraseña correcta, no podrá descifrar el archivo. Guarde siempre las contraseñas de forma segura.
-3. **¿Cómo afecta el cifrado al tamaño del archivo?**
-   - El cifrado puede aumentar ligeramente el tamaño del archivo debido a capas de seguridad adicionales.
-4. **¿Aspose.Cells es gratuito?**
-   - Hay una versión de prueba disponible, pero para obtener todas las funciones, considere comprar una licencia.
-5. **¿Cuáles son los requisitos del sistema?**
-   - Asegúrese de tener Java y un IDE compatible con las necesidades de su proyecto.
+
+**¿Puedo usar esto con archivos Excel?**  
+Sí, Aspose.Cells admite los formatos ODS y Excel.
+
+**¿Qué pasa si se pierde la contraseña durante el descifrado?**  
+Sin la contraseña correcta, no podrá descifrar el archivo. Guarde siempre las contraseñas de forma segura.
+
+**¿Cómo afecta el cifrado al tamaño del archivo?**  
+El cifrado puede aumentar ligeramente el tamaño del archivo debido a capas de seguridad adicionales.
+
+**¿Aspose.Cells es gratuito?**  
+Hay una versión de prueba disponible, pero para obtener todas las funciones, considere comprar una licencia.
+
+**¿Cuáles son los requisitos del sistema?**  
+Asegúrese de tener Java y un IDE compatible con las necesidades de su proyecto.
 
 ## Recursos
 - **Documentación**: [Documentación de Aspose.Cells](https://reference.aspose.com/cells/java/)

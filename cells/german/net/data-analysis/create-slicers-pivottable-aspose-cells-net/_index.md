@@ -162,20 +162,20 @@ Bereit, das Gelernte umzusetzen? Probieren Sie zunächst den bereitgestellten Co
 
 ## FAQ-Bereich
 
-1. **Was ist ein Slicer in Excel?**
-   - Ein Slicer bietet eine interaktive Möglichkeit zum Filtern von Daten in Pivot-Tabellen, sodass Benutzer Datensätze schnell visuell segmentieren können.
+**Was ist ein Slicer in Excel?**  
+Ein Slicer bietet eine interaktive Möglichkeit zum Filtern von Daten in Pivot-Tabellen, sodass Benutzer Datensätze schnell visuell segmentieren können.
 
-2. **Kann ich Aspose.Cells mit .NET Core verwenden?**
-   - Ja, Aspose.Cells unterstützt sowohl .NET Framework- als auch .NET Core-Umgebungen.
+**Kann ich Aspose.Cells mit .NET Core verwenden?**  
+Ja, Aspose.Cells unterstützt sowohl .NET Framework- als auch .NET Core-Umgebungen.
 
-3. **Wie erhalte ich eine kostenlose Testlizenz für Aspose.Cells?**
-   - Besuchen Sie die [Aspose-Website](https://releases.aspose.com/cells/net/) um eine Testversion herunterzuladen oder eine temporäre Lizenz anzufordern.
+**Wie erhalte ich eine kostenlose Testlizenz für Aspose.Cells?**  
+Besuchen Sie die [Aspose-Website](https://releases.aspose.com/cells/net/) um eine Testversion herunterzuladen oder eine temporäre Lizenz anzufordern.
 
-4. **Welche Einschränkungen gibt es bei der Nutzung einer kostenlosen Testversion?**
-   - Die kostenlose Testversion kann Einschränkungen hinsichtlich der Funktionen und der Dateigröße aufweisen, die durch den Kauf einer Lizenz aufgehoben werden können.
+**Welche Einschränkungen gibt es bei der Nutzung einer kostenlosen Testversion?**  
+Die kostenlose Testversion kann Einschränkungen hinsichtlich der Funktionen und der Dateigröße aufweisen, die durch den Kauf einer Lizenz aufgehoben werden können.
 
-5. **Können Slicer große Datensätze in Aspose.Cells effizient verarbeiten?**
-   - Ja, die Leistung hängt jedoch von der Komplexität Ihres Datensatzes ab. Optimieren Sie die Datenbereiche für optimale Ergebnisse.
+**Können Slicer große Datensätze in Aspose.Cells effizient verarbeiten?**  
+Ja, die Leistung hängt jedoch von der Komplexität Ihres Datensatzes ab. Optimieren Sie die Datenbereiche für optimale Ergebnisse.
 
 ## Ressourcen
 

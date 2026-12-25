@@ -145,20 +145,20 @@ Vous maîtrisez désormais la création et le style de plages nommées dans Exce
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'une plage nommée ?**
-   Une plage nommée vous permet d'attribuer un nom descriptif à un ensemble spécifique de cellules dans une feuille Excel, simplifiant ainsi le référencement des données.
+**Qu'est-ce qu'une plage nommée ?**  
+Une plage nommée vous permet d'attribuer un nom descriptif à un ensemble spécifique de cellules dans une feuille Excel, simplifiant ainsi le référencement des données.
 
-2. **Comment appliquer plusieurs styles à une plage à l'aide d'Aspose.Cells .NET ?**
-   Créer des éléments séparés `Style` objets pour chaque attribut de style et les appliquer séquentiellement à l'aide de la `SetStyle` méthode.
+**Comment appliquer plusieurs styles à une plage à l'aide d'Aspose.Cells .NET ?**  
+Créer des éléments séparés `Style` objets pour chaque attribut de style et les appliquer séquentiellement à l'aide de la `SetStyle` méthode.
 
-3. **Puis-je utiliser des plages nommées dans différentes feuilles de calcul du même classeur ?**
-   Oui, des plages nommées peuvent être définies sur n’importe quelle feuille de calcul dans le même classeur, améliorant ainsi les références inter-feuilles.
+**Puis-je utiliser des plages nommées dans différentes feuilles de calcul du même classeur ?**  
+Oui, des plages nommées peuvent être définies sur n’importe quelle feuille de calcul dans le même classeur, améliorant ainsi les références inter-feuilles.
 
-4. **Quels sont les problèmes courants lors du style des plages avec Aspose.Cells .NET ?**
-   Les problèmes courants incluent l'oubli d'appliquer une licence avant les opérations ou la définition incorrecte des attributs de style en raison de noms de propriétés incorrects.
+**Quels sont les problèmes courants lors du style des plages avec Aspose.Cells .NET ?**  
+Les problèmes courants incluent l'oubli d'appliquer une licence avant les opérations ou la définition incorrecte des attributs de style en raison de noms de propriétés incorrects.
 
-5. **Comment puis-je garantir que mes fichiers Excel restent optimisés après avoir utilisé Aspose.Cells pour .NET ?**
-   Nettoyez régulièrement les plages nommées et les styles inutilisés et envisagez d'utiliser des mises à jour par lots pour plus d'efficacité.
+**Comment puis-je garantir que mes fichiers Excel restent optimisés après avoir utilisé Aspose.Cells pour .NET ?**  
+Nettoyez régulièrement les plages nommées et les styles inutilisés et envisagez d'utiliser des mises à jour par lots pour plus d'efficacité.
 
 ## Ressources
 

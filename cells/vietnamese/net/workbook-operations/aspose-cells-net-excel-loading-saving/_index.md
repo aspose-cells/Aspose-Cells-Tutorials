@@ -110,16 +110,21 @@ Với hướng dẫn này, bạn đã mở khóa tiềm năng tải và lưu t�
 **Các bước tiếp theo**:Khám phá thêm nhiều tính năng của Aspose.Cells bằng cách tìm hiểu tài liệu mở rộng của nó và thử nghiệm với nhiều định dạng tệp khác nhau.
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Cells là gì?**
-   - Một thư viện toàn diện để xử lý Excel trong các ứng dụng .NET.
-2. **Tôi phải xử lý các tệp Excel lớn như thế nào?**
-   - Sử dụng luồng để xử lý dữ liệu thành từng phần, giảm dung lượng bộ nhớ.
-3. **Tôi có thể tải các tệp Excel được bảo vệ bằng mật khẩu không?**
-   - Vâng, sử dụng `Workbook` nhà xây dựng với một `LoadOptions` đối tượng chỉ định mật khẩu.
-4. **Có hỗ trợ các định dạng tập tin khác ngoài HTML không?**
-   - Aspose.Cells hỗ trợ nhiều định dạng như PDF, CSV và tệp hình ảnh.
-5. **Tôi phải làm sao nếu gặp lỗi giấy phép trong quá trình thử nghiệm?**
-   - Đảm bảo bạn đã thiết lập đúng giấy phép dùng thử hoặc giấy phép tạm thời trong dự án.
+
+**Aspose.Cells là gì?**  
+Một thư viện toàn diện để xử lý Excel trong các ứng dụng .NET.
+
+**Tôi phải xử lý các tệp Excel lớn như thế nào?**  
+Sử dụng luồng để xử lý dữ liệu thành từng phần, giảm dung lượng bộ nhớ.
+
+**Tôi có thể tải các tệp Excel được bảo vệ bằng mật khẩu không?**  
+Vâng, sử dụng `Workbook` nhà xây dựng với một `LoadOptions` đối tượng chỉ định mật khẩu.
+
+**Có hỗ trợ các định dạng tập tin khác ngoài HTML không?**  
+Aspose.Cells hỗ trợ nhiều định dạng như PDF, CSV và tệp hình ảnh.
+
+**Tôi phải làm sao nếu gặp lỗi giấy phép trong quá trình thử nghiệm?**  
+Đảm bảo bạn đã thiết lập đúng giấy phép dùng thử hoặc giấy phép tạm thời trong dự án.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Aspose.Cells cho .NET](https://reference.aspose.com/cells/net/)

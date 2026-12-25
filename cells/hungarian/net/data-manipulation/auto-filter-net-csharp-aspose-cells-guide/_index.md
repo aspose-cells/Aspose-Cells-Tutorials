@@ -124,16 +124,20 @@ Készen állsz, hogy próbára tedd a képességeidet? Próbáld ki ezeket a lé
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells .NET-hez?**
-   - Egy könyvtár Excel-fájlok programozott kezeléséhez, amely olyan funkciókat kínál, mint az AutoFilter, anélkül, hogy telepíteni kellene a Microsoft Office-t.
-2. **Hogyan alkalmazhatok szűrőket egyszerre több oszlopra?**
-   - Állítsa be a `AutoFilter.Range` tulajdonság egy olyan tartománnyal, amely tartalmazza az összes kívánt oszlopot.
-3. **Használhatom az Aspose.Cells-t kereskedelmi projektekben?**
-   - Igen, de kereskedelmi célú felhasználáshoz érvényes engedélyre lesz szükséged.
-4. **Milyen gyakori problémák merülnek fel az Aspose.Cells használatakor?**
-   - Gyakoriak a fájlelérési útvonal hibák és az engedélyezési problémák; győződjön meg arról, hogy az elérési utak helyesek és hozzáférhetőek.
-5. **Van-e elérhető támogatás, ha problémákba ütközöm?**
-   - Igen, látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9) közösségi szakértők és az Aspose munkatársainak segítségét kérem.
+**Mi az Aspose.Cells .NET-hez?**  
+Egy könyvtár Excel-fájlok programozott kezeléséhez, amely olyan funkciókat kínál, mint az AutoFilter, anélkül, hogy telepíteni kellene a Microsoft Office-t.
+
+**Hogyan alkalmazhatok szűrőket egyszerre több oszlopra?**  
+Állítsa be a `AutoFilter.Range` tulajdonság egy olyan tartománnyal, amely tartalmazza az összes kívánt oszlopot.
+
+**Használhatom az Aspose.Cells-t kereskedelmi projektekben?**  
+Igen, de kereskedelmi célú felhasználáshoz érvényes engedélyre lesz szükséged.
+
+**Milyen gyakori problémák merülnek fel az Aspose.Cells használatakor?**  
+Gyakoriak a fájlelérési útvonal hibák és az engedélyezési problémák; győződjön meg arról, hogy az elérési utak helyesek és hozzáférhetőek.
+
+**Van-e elérhető támogatás, ha problémákba ütközöm?**  
+Igen, látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9) közösségi szakértők és az Aspose munkatársainak segítségét kérem.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Cells .NET dokumentáció](https://reference.aspose.com/cells/net/)

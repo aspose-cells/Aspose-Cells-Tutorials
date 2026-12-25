@@ -183,11 +183,12 @@ En esta guía, aprendió a excluir macros de VBA de libros de Excel con Aspose.C
 ¿Listo para implementar esta solución? ¡Comienza hoy mismo con una prueba gratuita!
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo configuro Aspose.Cells sin Maven o Gradle?**
-   - Descargue el JAR desde [Descargas de Aspose](https://releases.aspose.com/cells/java/)y agréguelo a la ruta de compilación de su proyecto manualmente.
 
-2. **¿Puedo excluir otros componentes además de las macros de VBA?**
-   - Sí, ajustar `LoadFilter` opciones correspondientes para filtrar los diferentes componentes del libro de trabajo.
+**¿Cómo configuro Aspose.Cells sin Maven o Gradle?**  
+Descargue el JAR desde [Descargas de Aspose](https://releases.aspose.com/cells/java/)y agréguelo a la ruta de compilación de su proyecto manualmente.
 
-3. **¿Qué pasa si mi libro de trabajo todavía incluye VBA después del filtrado?**
-   - Asegúrese de que la ruta del archivo sea correcta y verifique que `LoadOptions` están configurados correctamente.
+**¿Puedo excluir otros componentes además de las macros de VBA?**  
+Sí, ajustar `LoadFilter` opciones correspondientes para filtrar los diferentes componentes del libro de trabajo.
+
+**¿Qué pasa si mi libro de trabajo todavía incluye VBA después del filtrado?**  
+Asegúrese de que la ruta del archivo sea correcta y verifique que `LoadOptions` están configurados correctamente.

@@ -172,20 +172,21 @@ Fedezze fel az Aspose.Cells által kínált további funkciókat, például a fe
 Készen állsz arra, hogy Excel-projektjeidet a következő szintre emeld? Próbáld ki ezt a megoldást még ma!
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells .NET-hez?**
-   - Egy könyvtár Excel-fájlok programozott kezeléséhez.
 
-2. **Hogyan szerezhetek licencet az Aspose.Cells-hez?**
-   - Látogatás [Az Aspose vásárlási oldala](https://purchase.aspose.com/buy) vagy ideiglenes engedélyt kérvényezzen.
+**Mi az Aspose.Cells .NET-hez?**  
+Egy könyvtár Excel-fájlok programozott kezeléséhez.
 
-3. **Csak bizonyos makrókat másolhatok a forrás munkafüzetből?**
-   - Igen, a modulok végigkeresésével és az átvinni kívánt modulok kiválasztásával.
+**Hogyan szerezhetek licencet az Aspose.Cells-hez?**  
+Látogatás [Az Aspose vásárlási oldala](https://purchase.aspose.com/buy) vagy ideiglenes engedélyt kérvényezzen.
 
-4. **Mi történik, ha a célmunkafüzetem már tartalmaz VBA-kódot?**
-   - A meglévő kód felülírásra kerül, kivéve, ha a megvalósítási logikában kifejezetten másképp van kezelve.
+**Csak bizonyos makrókat másolhatok a forrás munkafüzetből?**  
+Igen, a modulok végigkeresésével és az átvinni kívánt modulok kiválasztásával.
 
-5. **Hogyan kezeljem a másolás során előforduló hibákat?**
-   - Használj try-catch blokkokat a hibák kezeléséhez és a hibakeresési üzenetekhez.
+**Mi történik, ha a célmunkafüzetem már tartalmaz VBA-kódot?**  
+A meglévő kód felülírásra kerül, kivéve, ha a megvalósítási logikában kifejezetten másképp van kezelve.
+
+**Hogyan kezeljem a másolás során előforduló hibákat?**  
+Használj try-catch blokkokat a hibák kezeléséhez és a hibakeresési üzenetekhez.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

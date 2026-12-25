@@ -138,16 +138,21 @@ Du har lärt dig hur du lägger till bildrubriker i Excel med Aspose.Cells för 
 För vidare läsning och stöd, besök [Asposes dokumentation](https://reference.aspose.com/cells/java/).
 
 ## FAQ-sektion
-1. **Kan jag använda andra bildformat?**
-   - Ja, format som JPEG, PNG och BMP stöds.
-2. **Hur tillämpar man rubriker på alla sidor?**
-   - Ta bort `setHFDiffFirst(true)` och konfigurera globalt.
-3. **Vad gäller bilder på nätet?**
-   - Ladda ner bilden innan du använder den som visas ovan.
-4. **Hantera stora filer effektivt?**
-   - Ja, med korrekt minneshantering.
-5. **Fler exempel på Aspose.Cells-funktioner?**
-   - Kontrollera [Asposes officiella exempel](https://reference.aspose.com/cells/java/).
+
+**Kan jag använda andra bildformat?**  
+Ja, format som JPEG, PNG och BMP stöds.
+
+**Hur tillämpar man rubriker på alla sidor?**  
+Ta bort `setHFDiffFirst(true)` och konfigurera globalt.
+
+**Vad gäller bilder på nätet?**  
+Ladda ner bilden innan du använder den som visas ovan.
+
+**Hantera stora filer effektivt?**  
+Ja, med korrekt minneshantering.
+
+**Fler exempel på Aspose.Cells-funktioner?**  
+Kontrollera [Asposes officiella exempel](https://reference.aspose.com/cells/java/).
 
 ## Resurser
 - Dokumentation: [Aspose.Cells för Java-dokument](https://reference.aspose.com/cells/java/)

@@ -204,11 +204,11 @@ You've now mastered creating and managing Excel workbooks using Aspose.Cells for
 
 ## FAQ Section
 
-1. **How do I install Aspose.Cells for Java in my project?**
-   - Add it as a dependency using Maven or Gradle, as shown in this tutorial.
+**How do I install Aspose.Cells for Java in my project?**  
+Add it as a dependency using Maven or Gradle, as shown in this tutorial.
 
-2. **Can I copy cell formats along with row heights?**
-   - Yes, use `PasteType.FORMATS` to retain formatting attributes during copying.
+**Can I copy cell formats along with row heights?**  
+Yes, use `PasteType.FORMATS` to retain formatting attributes during copying.
 
-3. **Is there support for other Excel file formats besides XLSX?**
-   - Absolutely! Aspose.Cells supports various formats including XLS and CSV.
+**Is there support for other Excel file formats besides XLSX?**  
+Absolutely! Aspose.Cells supports various formats including XLS and CSV.

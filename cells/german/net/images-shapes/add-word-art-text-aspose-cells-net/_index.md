@@ -119,16 +119,21 @@ Sie beherrschen nun das Hinzufügen von WordArt-Text mit integrierten Formatvorl
 Bereit, Ihre Excel-Dokumente zu optimieren? Tauchen Sie ein in die [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/) für erweiterte Funktionen!
 
 ## FAQ-Bereich
-1. **Kann ich WordArt-Stile weiter anpassen?**
-   - Während integrierte Stile einen schnellen Einstieg ermöglichen, ermöglicht Aspose.Cells bei Bedarf eine detaillierte Anpassung.
-2. **Gibt es eine Begrenzung für die Anzahl der WordArt-Elemente pro Blatt?**
-   - Es gibt keine feste Grenze, aber bei übermäßiger Nutzung kann die Leistung nachlassen.
-3. **Wie aktualisiere ich meine Aspose.Cells-Bibliothek?**
-   - Verwenden Sie NuGet-Befehle oder laden Sie die neueste Version herunter von [Asposes Veröffentlichungsseite](https://releases.aspose.com/cells/net/).
-4. **Kann Word Art in Excel Online verwendet werden?**
-   - Ja, solange Sie es in einem kompatiblen Format wie .xlsx speichern.
-5. **Was passiert, wenn ich keine Lizenz für Aspose.Cells habe?**
-   - Die Bibliothek wird weiterhin funktionieren, allerdings mit Einschränkungen, wie beispielsweise Wasserzeichen und Einschränkungen bestimmter Funktionen.
+
+**Kann ich WordArt-Stile weiter anpassen?**  
+Während integrierte Stile einen schnellen Einstieg ermöglichen, ermöglicht Aspose.Cells bei Bedarf eine detaillierte Anpassung.
+
+**Gibt es eine Begrenzung für die Anzahl der WordArt-Elemente pro Blatt?**  
+Es gibt keine feste Grenze, aber bei übermäßiger Nutzung kann die Leistung nachlassen.
+
+**Wie aktualisiere ich meine Aspose.Cells-Bibliothek?**  
+Verwenden Sie NuGet-Befehle oder laden Sie die neueste Version herunter von [Asposes Veröffentlichungsseite](https://releases.aspose.com/cells/net/).
+
+**Kann Word Art in Excel Online verwendet werden?**  
+Ja, solange Sie es in einem kompatiblen Format wie .xlsx speichern.
+
+**Was passiert, wenn ich keine Lizenz für Aspose.Cells habe?**  
+Die Bibliothek wird weiterhin funktionieren, allerdings mit Einschränkungen, wie beispielsweise Wasserzeichen und Einschränkungen bestimmter Funktionen.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/)

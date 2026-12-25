@@ -114,16 +114,21 @@ Aspose.Cells for Java를 활용하면 Excel 스프레드시트를 프레젠테�
 스프레드시트를 직접 변환할 준비가 되셨나요? 오늘 위에 설명된 단계를 프로젝트에 통합하여 시작해 보세요!
 
 ## FAQ 섹션
-1. **Aspose.Cells for Java는 무엇에 사용되나요?**
-   - Java 애플리케이션에서 Excel 파일을 만들고, 조작하고, 변환하는 것을 용이하게 해주는 라이브러리입니다.
-2. **HTML 출력의 서식이 유지되도록 하려면 어떻게 해야 하나요?**
-   - 사용 `HtmlSaveOptions` ~와 함께 `setPresentationPreference(true)` HTML 파일의 시각적 표현을 향상시킵니다.
-3. **Aspose.Cells는 대용량 Excel 파일을 효율적으로 처리할 수 있나요?**
-   - 네, 스트리밍 API를 사용하고 Java에서 메모리 관리를 최적화하면 됩니다.
-4. **여러 개의 시트를 별도의 HTML 페이지로 변환할 수 있나요?**
-   - 여기서 직접적으로 다루지는 않지만, 각 워크시트를 반복하고 특정 옵션과 함께 개별적으로 저장할 수 있습니다.
-5. **Aspose.Cells에서 자주 발생하는 문제는 어떻게 해결하나요?**
-   - 확인하세요 [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9) 해결책을 알아보거나 지원팀에 문의하세요.
+
+**Aspose.Cells for Java는 무엇에 사용되나요?**  
+Java 애플리케이션에서 Excel 파일을 만들고, 조작하고, 변환하는 것을 용이하게 해주는 라이브러리입니다.
+
+**HTML 출력의 서식이 유지되도록 하려면 어떻게 해야 하나요?**  
+사용 `HtmlSaveOptions` ~와 함께 `setPresentationPreference(true)` HTML 파일의 시각적 표현을 향상시킵니다.
+
+**Aspose.Cells는 대용량 Excel 파일을 효율적으로 처리할 수 있나요?**  
+네, 스트리밍 API를 사용하고 Java에서 메모리 관리를 최적화하면 됩니다.
+
+**여러 개의 시트를 별도의 HTML 페이지로 변환할 수 있나요?**  
+여기서 직접적으로 다루지는 않지만, 각 워크시트를 반복하고 특정 옵션과 함께 개별적으로 저장할 수 있습니다.
+
+**Aspose.Cells에서 자주 발생하는 문제는 어떻게 해결하나요?**  
+확인하세요 [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9) 해결책을 알아보거나 지원팀에 문의하세요.
 
 ## 자원
 - **선적 서류 비치**: [Aspose.Cells Java 참조](https://reference.aspose.com/cells/java/)

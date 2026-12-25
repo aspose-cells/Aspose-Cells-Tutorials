@@ -135,16 +135,21 @@ You've now mastered creating and saving a PivotTable using Aspose.Cells for Java
 - Explore additional Aspose.Cells capabilities like charting and formatting.
 
 ## FAQ Section
-1. **How do I install Aspose.Cells for Java?**
-   - Use Maven or Gradle to add dependencies as shown in the setup section.
-2. **Can I use a free version of Aspose.Cells?**
-   - Yes, there's a trial available with limited functionality.
-3. **What file formats does Aspose.Cells support?**
-   - It supports various formats including XLSX, CSV, and ODS among others.
-4. **Is it possible to create charts in Aspose.Cells?**
-   - Absolutely, Aspose.Cells allows for extensive charting capabilities.
-5. **How can I optimize performance with large datasets?**
-   - Optimize memory usage by managing object lifecycles and using efficient data structures.
+
+**How do I install Aspose.Cells for Java?**  
+Use Maven or Gradle to add dependencies as shown in the setup section.
+
+**Can I use a free version of Aspose.Cells?**  
+Yes, there's a trial available with limited functionality.
+
+**What file formats does Aspose.Cells support?**  
+It supports various formats including XLSX, CSV, and ODS among others.
+
+**Is it possible to create charts in Aspose.Cells?**  
+Absolutely, Aspose.Cells allows for extensive charting capabilities.
+
+**How can I optimize performance with large datasets?**  
+Optimize memory usage by managing object lifecycles and using efficient data structures.
 
 ## Resources
 - [Aspose.Cells Documentation](https://reference.aspose.com/cells/java/)

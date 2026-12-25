@@ -191,17 +191,17 @@ workbook.Save(outputDir + "outputCreatePivotTableWithFormatting.xlsx");
 
 ## 常見問題部分（H2）
 
-1. **如何使用 Aspose.Cells 處理大型資料集？**
-   - 對於大型資料集，請考慮以較小的區塊進行處理以優化效能。
+**如何使用 Aspose.Cells 處理大型資料集？**  
+對於大型資料集，請考慮以較小的區塊進行處理以優化效能。
 
-2. **我可以在不同的平台上使用 Aspose.Cells for .NET 嗎？**
-   - 是的，它支援跨各種作業系統的 .NET Framework 和 .NET Core 應用程式。
+**我可以在不同的平台上使用 Aspose.Cells for .NET 嗎？**  
+是的，它支援跨各種作業系統的 .NET Framework 和 .NET Core 應用程式。
 
-3. **Aspose.Cells 有哪些授權選項？**
-   - 您可以選擇免費試用版、申請臨時授權進行評估或購買訂閱以供長期使用。
+**Aspose.Cells 有哪些授權選項？**  
+您可以選擇免費試用版、申請臨時授權進行評估或購買訂閱以供長期使用。
 
-4. **我可以在哪裡找到額外的資源和支援？**
-   - 探索 [Aspose的官方文檔](https://docs.aspose.com/cells/net/) 並加入社區論壇以獲得進一步的幫助。
+**我可以在哪裡找到額外的資源和支援？**  
+探索 [Aspose的官方文檔](https://docs.aspose.com/cells/net/) 並加入社區論壇以獲得進一步的幫助。
 
 ## 關鍵字推薦
 - “使用 Aspose.Cells 建立資料透視表”

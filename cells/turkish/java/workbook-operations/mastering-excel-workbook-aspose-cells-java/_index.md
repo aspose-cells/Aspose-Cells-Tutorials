@@ -232,16 +232,20 @@ Daha fazla araştırma için, Aspose.Cells ile grafik düzenleme veya formül i�
 
 ## SSS Bölümü
 
-1. **Java için Aspose.Cells'i nasıl yüklerim?**
-   - Yukarıda anlatıldığı gibi Maven veya Gradle kullanarak projenize dahil edebilirsiniz.
-2. **Birden fazla hücreye aynı anda stil uygulayabilir miyim?**
-   - Evet, bir dizi hücre üzerinde yineleme yapın ve stilleri programlı olarak uygulayın.
-3. **Çalışma kitabım verimli bir şekilde işlenemeyecek kadar büyükse ne yapmalıyım?**
-   - Akış yöntemlerini kullanın ve belleği uygun şekilde yönettiğinizden emin olun.
-4. **Aspose.Cells tüm Java sürümleriyle uyumlu mudur?**
-   - JDK 8 ve üzeri sürümlerde test edilmiştir; ancak, her zaman kendi kurulumunuz için uyumluluğu doğrulayın.
-5. **Bu kütüphaneyi ticari uygulamalarda kullanabilir miyim?**
-   - Evet, ancak Aspose'dan uygun lisansı aldığınızdan emin olun.
+**Java için Aspose.Cells'i nasıl yüklerim?**  
+Yukarıda anlatıldığı gibi Maven veya Gradle kullanarak projenize dahil edebilirsiniz.
+
+**Birden fazla hücreye aynı anda stil uygulayabilir miyim?**  
+Evet, bir dizi hücre üzerinde yineleme yapın ve stilleri programlı olarak uygulayın.
+
+**Çalışma kitabım verimli bir şekilde işlenemeyecek kadar büyükse ne yapmalıyım?**  
+Akış yöntemlerini kullanın ve belleği uygun şekilde yönettiğinizden emin olun.
+
+**Aspose.Cells tüm Java sürümleriyle uyumlu mudur?**  
+JDK 8 ve üzeri sürümlerde test edilmiştir; ancak, her zaman kendi kurulumunuz için uyumluluğu doğrulayın.
+
+**Bu kütüphaneyi ticari uygulamalarda kullanabilir miyim?**  
+Evet, ancak Aspose'dan uygun lisansı aldığınızdan emin olun.
 
 ## Anahtar Kelime Önerileri
 - Birincil anahtar sözcük: "Aspose.Cells Java"

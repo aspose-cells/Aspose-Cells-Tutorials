@@ -98,16 +98,21 @@ Pour améliorer davantage vos compétences, explorez les fonctionnalités suppl�
 **Prochaines étapes**:Essayez d’implémenter cette solution dans vos projets et expérimentez d’autres options de personnalisation fournies par Aspose.Cells.
 
 ## Section FAQ
-1. **Quels formats de fichiers puis-je utiliser pour les polices personnalisées ?**
-   - Les formats de police pris en charge incluent les fichiers .ttf et .otf.
-2. **Puis-je appliquer ces paramètres à plusieurs classeurs simultanément ?**
-   - Oui, vous pouvez configurer le `IndividualFontConfigs` une fois et réutilisez-le dans différents classeurs.
-3. **Aspose.Cells est-il gratuit à utiliser ?**
-   - Une version d'essai est disponible pour évaluation. Pour bénéficier de toutes les fonctionnalités, une licence est requise.
-4. **Puis-je intégrer cette fonctionnalité à d’autres systèmes ?**
-   - Oui, vous pouvez facilement intégrer Aspose.Cells dans vos applications et workflows .NET existants.
-5. **Comment gérer les problèmes de licence de polices ?**
-   - Assurez-vous de disposer des licences nécessaires pour toutes les polices personnalisées utilisées dans vos documents.
+
+**Quels formats de fichiers puis-je utiliser pour les polices personnalisées ?**  
+Les formats de police pris en charge incluent les fichiers .ttf et .otf.
+
+**Puis-je appliquer ces paramètres à plusieurs classeurs simultanément ?**  
+Oui, vous pouvez configurer le `IndividualFontConfigs` une fois et réutilisez-le dans différents classeurs.
+
+**Aspose.Cells est-il gratuit à utiliser ?**  
+Une version d'essai est disponible pour évaluation. Pour bénéficier de toutes les fonctionnalités, une licence est requise.
+
+**Puis-je intégrer cette fonctionnalité à d’autres systèmes ?**  
+Oui, vous pouvez facilement intégrer Aspose.Cells dans vos applications et workflows .NET existants.
+
+**Comment gérer les problèmes de licence de polices ?**  
+Assurez-vous de disposer des licences nécessaires pour toutes les polices personnalisées utilisées dans vos documents.
 
 ## Ressources
 - [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/)

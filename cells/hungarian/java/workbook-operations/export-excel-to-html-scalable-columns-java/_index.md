@@ -175,20 +175,20 @@ A következő lépések magukban foglalhatják az Aspose.Cells egyéb funkcióin
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells?**
-   - Az Aspose.Cells egy olyan függvénykönyvtár, amely lehetővé teszi a fejlesztők számára, hogy Excel fájlokkal programozottan dolgozzanak különböző programozási nyelveken, beleértve a Java-t is.
-   
-2. **Hogyan telepíthetem az Aspose.Cells-t Java-hoz?**
-   - Használja a Maven vagy a Gradle függőségkezelő eszközeit a fent látható módon.
+**Mi az Aspose.Cells?**  
+Az Aspose.Cells egy olyan függvénykönyvtár, amely lehetővé teszi a fejlesztők számára, hogy Excel fájlokkal programozottan dolgozzanak különböző programozási nyelveken, beleértve a Java-t is.
 
-3. **Használhatom ezt a megoldást kereskedelmi alkalmazásokban?**
-   - Igen, de érvényes Aspose licencre lesz szükséged az értékelési korlátozások elkerülése érdekében.
+**Hogyan telepíthetem az Aspose.Cells-t Java-hoz?**  
+Használja a Maven vagy a Gradle függőségkezelő eszközeit a fent látható módon.
 
-4. **Miért fontosak a skálázható oszlopszélességek?**
-   - Biztosítják, hogy a HTML-exportok jól alkalmazkodjanak a különböző képernyőméretekhez és felbontásokhoz.
+**Használhatom ezt a megoldást kereskedelmi alkalmazásokban?**  
+Igen, de érvényes Aspose licencre lesz szükséged az értékelési korlátozások elkerülése érdekében.
 
-5. **Milyen más formátumokat tud kezelni az Aspose.Cells az Excelen kívül?**
-   - Az Excel fájlok (XLS, XLSX) mellett támogatja a CSV, PDF és egyebeket is.
+**Miért fontosak a skálázható oszlopszélességek?**  
+Biztosítják, hogy a HTML-exportok jól alkalmazkodjanak a különböző képernyőméretekhez és felbontásokhoz.
+
+**Milyen más formátumokat tud kezelni az Aspose.Cells az Excelen kívül?**  
+Az Excel fájlok (XLS, XLSX) mellett támogatja a CSV, PDF és egyebeket is.
 
 További információkért és dokumentációért látogassa meg a [Aspose.Cells Java-dokumentációhoz](https://reference.aspose.com/cells/java/).
 

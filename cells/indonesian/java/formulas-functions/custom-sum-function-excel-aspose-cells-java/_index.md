@@ -112,16 +112,21 @@ Dengan mengikuti tutorial ini, Anda telah mempelajari cara memperluas mesin kalk
 Untuk mengeksplorasi lebih jauh fitur-fitur Aspose.Cells, pertimbangkan untuk bereksperimen dengan fungsi-fungsi lain atau mengintegrasikan solusi ini ke dalam proyek-proyek yang lebih besar. Kemungkinannya sangat luas!
 
 ## GYIK szekció
-1. **Bagaimana cara mengintegrasikan mesin penghitungan khusus dengan sistem yang ada?**
-   - Pastikan kompatibilitas dengan menguji titik integrasi dan menyesuaikan alur data seperlunya.
-2. **Bisakah saya memodifikasi fungsi Excel lainnya selain SUM menggunakan Aspose.Cells?**
-   - Ya, Anda dapat memperluas mesin untuk mengubah perilaku fungsi Excel apa pun.
-3. **Bagaimana jika perhitungan saya memerlukan logika yang lebih kompleks daripada sekadar menambahkan nilai konstan?**
-   - Anda dapat menerapkan pernyataan kondisional dan logika tambahan dalam `calculate` módszer.
-4. **Bagaimana cara menangani kesalahan dalam fungsi perhitungan khusus?**
-   - Terapkan penanganan pengecualian di sekitar operasi kritis untuk mengelola masukan yang tidak diharapkan dengan baik.
-5. **Apakah solusi ini dapat diskalakan untuk aplikasi perusahaan?**
-   - Dengan manajemen sumber daya yang tepat, pendekatan ini sangat terukur untuk aplikasi berskala besar.
+
+**Bagaimana cara mengintegrasikan mesin penghitungan khusus dengan sistem yang ada?**  
+Pastikan kompatibilitas dengan menguji titik integrasi dan menyesuaikan alur data seperlunya.
+
+**Bisakah saya memodifikasi fungsi Excel lainnya selain SUM menggunakan Aspose.Cells?**  
+Ya, Anda dapat memperluas mesin untuk mengubah perilaku fungsi Excel apa pun.
+
+**Bagaimana jika perhitungan saya memerlukan logika yang lebih kompleks daripada sekadar menambahkan nilai konstan?**  
+Anda dapat menerapkan pernyataan kondisional dan logika tambahan dalam `calculate` módszer.
+
+**Bagaimana cara menangani kesalahan dalam fungsi perhitungan khusus?**  
+Terapkan penanganan pengecualian di sekitar operasi kritis untuk mengelola masukan yang tidak diharapkan dengan baik.
+
+**Apakah solusi ini dapat diskalakan untuk aplikasi perusahaan?**  
+Dengan manajemen sumber daya yang tepat, pendekatan ini sangat terukur untuk aplikasi berskala besar.
 
 ## Erőforrás
 - [Dokumentasi Java Aspose.Cells](https://reference.aspose.com/cells/java/)

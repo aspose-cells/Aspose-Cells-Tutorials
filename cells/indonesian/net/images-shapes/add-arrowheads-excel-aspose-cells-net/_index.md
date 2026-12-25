@@ -163,20 +163,20 @@ Langkah selanjutnya? Lakukan eksperimen dengan konfigurasi garis yang berbeda da
 
 ## GYIK szekció
 
-1. **Bisakah saya mengubah warna tanda panah?**
-   - Ya, Anda dapat menyesuaikan warna garis dan tanda panah dengan pengaturan `SolidFill.Color`.
+**Bisakah saya mengubah warna tanda panah?**  
+Ya, Anda dapat menyesuaikan warna garis dan tanda panah dengan pengaturan `SolidFill.Color`.
 
-2. **Bagaimana cara menambahkan beberapa baris dengan tanda panah yang berbeda?**
-   - Tambahkan setiap baris menggunakan `worksheet.Shapes.AddLine` metode, mengonfigurasikan mata panah secara individual.
+**Bagaimana cara menambahkan beberapa baris dengan tanda panah yang berbeda?**  
+Tambahkan setiap baris menggunakan `worksheet.Shapes.AddLine` metode, mengonfigurasikan mata panah secara individual.
 
-3. **Apa praktik terbaik untuk manajemen memori di .NET saat menggunakan Aspose.Cells?**
-   - Buang objek dan gunakan operasi file yang efisien untuk meminimalkan penggunaan sumber daya.
+**Apa praktik terbaik untuk manajemen memori di .NET saat menggunakan Aspose.Cells?**  
+Buang objek dan gunakan operasi file yang efisien untuk meminimalkan penggunaan sumber daya.
 
-4. **Apakah mungkin untuk menambahkan bentuk lain bersama garis?**
-   - Tentu saja! Aspose.Cells mendukung berbagai bentuk termasuk persegi panjang, elips, dll.
+**Apakah mungkin untuk menambahkan bentuk lain bersama garis?**  
+Tentu saja! Aspose.Cells mendukung berbagai bentuk termasuk persegi panjang, elips, dll.
 
-5. **Bagaimana saya bisa mendapatkan lisensi sementara untuk tujuan evaluasi?**
-   - Látogassa meg a [Aspose oldal](https://purchase.aspose.com/temporary-license/) ideiglenes engedélyt kérni.
+**Bagaimana saya bisa mendapatkan lisensi sementara untuk tujuan evaluasi?**  
+Látogassa meg a [Aspose oldal](https://purchase.aspose.com/temporary-license/) ideiglenes engedélyt kérni.
 
 ## Erőforrás
 

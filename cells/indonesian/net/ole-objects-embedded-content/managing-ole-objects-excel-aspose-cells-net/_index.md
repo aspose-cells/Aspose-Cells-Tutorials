@@ -129,20 +129,20 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara mengelola objek OLE te
 
 ## GYIK szekció
 
-1. **Apa itu Objek OLE?**
-   - Objek OLE (Object Linking and Embedding) memungkinkan penyematan konten dari aplikasi seperti PowerPoint ke dalam dokumen Excel.
+**Apa itu Objek OLE?**  
+Objek OLE (Object Linking and Embedding) memungkinkan penyematan konten dari aplikasi seperti PowerPoint ke dalam dokumen Excel.
 
-2. **Bagaimana saya dapat menangani beberapa objek OLE dalam satu lembar kerja?**
-   - Ismételje át a `ws.OleObjects` koleksi untuk mengelola setiap item yang tertanam secara individual.
+**Bagaimana saya dapat menangani beberapa objek OLE dalam satu lembar kerja?**  
+Ismételje át a `ws.OleObjects` koleksi untuk mengelola setiap item yang tertanam secara individual.
 
-3. **Bagaimana jika GUID saya salah atau tidak dikenali?**
-   - Pastikan format GUID Anda mematuhi konvensi standar dan sesuai dengan pengenal aplikasi yang valid.
+**Bagaimana jika GUID saya salah atau tidak dikenali?**  
+Pastikan format GUID Anda mematuhi konvensi standar dan sesuai dengan pengenal aplikasi yang valid.
 
-4. **Használhatom az Aspose.Cells-t egy kereskedelmi projektben?**
-   - Ya, setelah membeli lisensi yang diperlukan dari [Aspose vásárlás](https://purchase.aspose.com/buy).
+**Használhatom az Aspose.Cells-t egy kereskedelmi projektben?**  
+Ya, setelah membeli lisensi yang diperlukan dari [Aspose vásárlás](https://purchase.aspose.com/buy).
 
-5. **Bagaimana cara melaporkan masalah atau mencari dukungan?**
-   - Látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9) segítségért.
+**Bagaimana cara melaporkan masalah atau mencari dukungan?**  
+Látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9) segítségért.
 
 ## Erőforrás
 - **Dokumentáció**:Panduan lengkap dan referensi API tersedia di [Aspose dokumentáció](https://reference.aspose.com/cells/net/).

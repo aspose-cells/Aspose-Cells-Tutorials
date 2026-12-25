@@ -134,16 +134,21 @@ Teraz powinieneś już dobrze rozumieć, jak dzielić kolumny tekstowe za pomoc�
 Wypróbuj i zobacz, jak ta funkcjonalność może usprawnić zadania związane z przetwarzaniem danych!
 
 ## Sekcja FAQ
-1. **Czy mogę użyć przecinka jako separatora?**
-   - Tak, po prostu ustaw `opts.Separator = ',';` rozdzielić przecinkami.
-2. **Co się stanie, jeśli mój tekst nie będzie miał separatora?**
-   - Metoda ta nie utworzy dodatkowych kolumn dla wierszy, w których brakuje separatora.
-3. **Czy można zapisywać w innych formatach niż XLSX?**
-   - Tak, Aspose.Cells obsługuje wiele formatów plików; dostosuj `Save` odpowiednio zastosować metodę.
-4. **Jak radzić sobie z błędami podczas konwersji?**
-   - Zaimplementuj w kodzie bloki try-catch, aby sprawnie zarządzać wyjątkami.
-5. **Czy tę funkcję można wykorzystać do przetwarzania danych w czasie rzeczywistym?**
-   - Choć jest to możliwe, w przypadku dużych ilości danych należy wziąć pod uwagę względy wydajności.
+
+**Czy mogę użyć przecinka jako separatora?**  
+Tak, po prostu ustaw `opts.Separator = ',';` rozdzielić przecinkami.
+
+**Co się stanie, jeśli mój tekst nie będzie miał separatora?**  
+Metoda ta nie utworzy dodatkowych kolumn dla wierszy, w których brakuje separatora.
+
+**Czy można zapisywać w innych formatach niż XLSX?**  
+Tak, Aspose.Cells obsługuje wiele formatów plików; dostosuj `Save` odpowiednio zastosować metodę.
+
+**Jak radzić sobie z błędami podczas konwersji?**  
+Zaimplementuj w kodzie bloki try-catch, aby sprawnie zarządzać wyjątkami.
+
+**Czy tę funkcję można wykorzystać do przetwarzania danych w czasie rzeczywistym?**  
+Choć jest to możliwe, w przypadku dużych ilości danych należy wziąć pod uwagę względy wydajności.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/)

@@ -182,14 +182,14 @@ Nous vous encourageons à essayer d'implémenter ces solutions dans vos projets.
 
 ## Section FAQ
 
-1. **Comment obtenir un permis temporaire ?**
-   - Visite [Page de licence temporaire d'Aspose](https://purchase.aspose.com/temporary-license/) et suivez les instructions pour demander un essai gratuit.
+**Comment obtenir un permis temporaire ?**  
+Visite [Page de licence temporaire d'Aspose](https://purchase.aspose.com/temporary-license/) et suivez les instructions pour demander un essai gratuit.
 
-2. **Puis-je utiliser des polices personnalisées dans des fichiers Excel sans les enregistrer au format PDF ?**
-   - Oui, les polices personnalisées peuvent être utilisées directement dans les classeurs Excel à des fins de rendu.
+**Puis-je utiliser des polices personnalisées dans des fichiers Excel sans les enregistrer au format PDF ?**  
+Oui, les polices personnalisées peuvent être utilisées directement dans les classeurs Excel à des fins de rendu.
 
-3. **Que faire si mon répertoire de polices personnalisées est incorrect ?**
-   - Assurez-vous que le chemin est précis ; sinon, les polices par défaut peuvent être utilisées, ce qui peut entraîner des incohérences.
+**Que faire si mon répertoire de polices personnalisées est incorrect ?**  
+Assurez-vous que le chemin est précis ; sinon, les polices par défaut peuvent être utilisées, ce qui peut entraîner des incohérences.
 
-4. **Comment mettre à jour Aspose.Cells dans Maven ?**
-   - Modifiez le numéro de version dans votre `pom.xml` fichier vers la dernière version et actualiser les dépendances.
+**Comment mettre à jour Aspose.Cells dans Maven ?**  
+Modifiez le numéro de version dans votre `pom.xml` fichier vers la dernière version et actualiser les dépendances.

@@ -120,16 +120,20 @@ Daha fazla keşif için, Aspose.Cells'in veri işleme ve grafikleme gibi daha ge
 
 ## SSS Bölümü
 
-1. **Lisans olmadan Aspose.Cells'i kullanabilir miyim?**
-   - Evet, ancak bazı sınırlamalarla. Tam işlevsellik için geçici veya tam lisans başvurusunda bulunmayı düşünün.
-2. **Konulu yorumların kullanılmasının temel faydaları nelerdir?**
-   - Konulu yorumlar, birden fazla kullanıcının birbirlerinin girdilerini geçersiz kılmadan belirli hücrelere not ve geri bildirim eklemesine olanak tanır.
-3. **Aspose.Cells ile büyük Excel dosyalarını nasıl işlerim?**
-   - Kaynak kullanımını verimli bir şekilde yönetmek için toplu işleme ve bellek yönetimi stratejilerini kullanın.
-4. **.NET için Aspose.Cells'e alternatifler var mı?**
-   - Başka kütüphaneler de mevcut olsa da Aspose.Cells kapsamlı özellik seti ve sağlam performansıyla biliniyor.
-5. **Yorumların görünümünü özelleştirebilir miyim?**
-   - Evet, Aspose.Cells'deki ek özellikleri kullanarak yorumları gerektiği gibi biçimlendirebilir ve stil verebilirsiniz.
+**Lisans olmadan Aspose.Cells'i kullanabilir miyim?**  
+Evet, ancak bazı sınırlamalarla. Tam işlevsellik için geçici veya tam lisans başvurusunda bulunmayı düşünün.
+
+**Konulu yorumların kullanılmasının temel faydaları nelerdir?**  
+Konulu yorumlar, birden fazla kullanıcının birbirlerinin girdilerini geçersiz kılmadan belirli hücrelere not ve geri bildirim eklemesine olanak tanır.
+
+**Aspose.Cells ile büyük Excel dosyalarını nasıl işlerim?**  
+Kaynak kullanımını verimli bir şekilde yönetmek için toplu işleme ve bellek yönetimi stratejilerini kullanın.
+
+**.NET için Aspose.Cells'e alternatifler var mı?**  
+Başka kütüphaneler de mevcut olsa da Aspose.Cells kapsamlı özellik seti ve sağlam performansıyla biliniyor.
+
+**Yorumların görünümünü özelleştirebilir miyim?**  
+Evet, Aspose.Cells'deki ek özellikleri kullanarak yorumları gerektiği gibi biçimlendirebilir ve stil verebilirsiniz.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/)

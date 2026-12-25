@@ -161,16 +161,21 @@ You've learned how to open an Excel file, configure PDF save options for specifi
 Ready to put these skills into action? Try implementing the solution and see how it streamlines your document management process!
 
 ## FAQ Section
-1. **What is Aspose.Cells for .NET?**
-   - It's a powerful library for managing spreadsheets in .NET, including opening, modifying, and saving Excel files.
-2. **How do I choose which pages to save as PDF?**
-   - Use the `PageIndex` and `PageCount` properties of `PdfSaveOptions`.
-3. **Can Aspose.Cells handle large Excel files efficiently?**
-   - Yes, but optimizing resource usage is crucial for handling larger documents effectively.
-4. **Is there a limit on the number of pages I can convert to PDF?**
-   - The library supports converting any range within the document's page limits.
-5. **How do I get started with Aspose.Cells if I'm new to .NET programming?**
-   - Begin by installing the library and exploring its documentation for tutorials and examples.
+
+**What is Aspose.Cells for .NET?**  
+It's a powerful library for managing spreadsheets in .NET, including opening, modifying, and saving Excel files.
+
+**How do I choose which pages to save as PDF?**  
+Use the `PageIndex` and `PageCount` properties of `PdfSaveOptions`.
+
+**Can Aspose.Cells handle large Excel files efficiently?**  
+Yes, but optimizing resource usage is crucial for handling larger documents effectively.
+
+**Is there a limit on the number of pages I can convert to PDF?**  
+The library supports converting any range within the document's page limits.
+
+**How do I get started with Aspose.Cells if I'm new to .NET programming?**  
+Begin by installing the library and exploring its documentation for tutorials and examples.
 
 ## Resources
 - [Aspose.Cells Documentation](https://reference.aspose.com/cells/net/)

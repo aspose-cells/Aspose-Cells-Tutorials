@@ -101,16 +101,21 @@ Console.WriteLine("ExportChartToSvgWithViewBox executed successfully.");
 为了进一步探索 Aspose.Cells 的功能，请考虑查看其文档或尝试其他图表功能。
 
 ## 常见问题解答部分
-1. **我可以从单个工作表导出多个图表吗？**
-   - 是的，迭代 `Charts` 集合来单独访问每个图表。
-2. **SVGFitToViewPort 用于什么？**
-   - 它确保导出的 SVG 适合视口尺寸，并保留纵横比。
-3. **如何高效地处理大型 Excel 文件？**
-   - 处理较大的数据集时，使用流和内存高效的方法。
-4. **Aspose.Cells 是否与所有 .NET 版本兼容？**
-   - 是的，它支持各种 .NET 框架和 .NET Core 版本。
-5. **与 PNG 等其他格式相比，使用 SVG 有哪些好处？**
-   - SVG 文件可以缩放且不会损失质量，并且对于矢量图形来说，文件大小通常较小。
+
+**我可以从单个工作表导出多个图表吗？**  
+是的，迭代 `Charts` 集合来单独访问每个图表。
+
+**SVGFitToViewPort 用于什么？**  
+它确保导出的 SVG 适合视口尺寸，并保留纵横比。
+
+**如何高效地处理大型 Excel 文件？**  
+处理较大的数据集时，使用流和内存高效的方法。
+
+**Aspose.Cells 是否与所有 .NET 版本兼容？**  
+是的，它支持各种 .NET 框架和 .NET Core 版本。
+
+**与 PNG 等其他格式相比，使用 SVG 有哪些好处？**  
+SVG 文件可以缩放且不会损失质量，并且对于矢量图形来说，文件大小通常较小。
 
 ## 资源
 - [Aspose.Cells文档](https://reference.aspose.com/cells/net/)

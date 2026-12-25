@@ -150,20 +150,21 @@ Gefeliciteerd! Je hebt geleerd hoe je Aspose.Cells voor .NET kunt gebruiken om k
 **Volgende stappen:** Experimenteer met verschillende soorten voorwaardelijke opmaak en verken de uitgebreide documentatie op [Aspose-documentatie](https://reference.aspose.com/cells/net/).
 
 ## FAQ-sectie
-1. **Hoe kan ik meerdere voorwaarden op één celbereik toepassen?**
-   - Gebruik extra `AddCondition()` roept op tot elke regel binnen een enkele `FormatConditionCollection`.
 
-2. **Kan voorwaardelijke opmaak de prestaties van grote datasets beïnvloeden?**
-   - Ja, beperk waar mogelijk het aantal regels en de grootte van celbereiken.
+**Hoe kan ik meerdere voorwaarden op één celbereik toepassen?**  
+Gebruik extra `AddCondition()` roept op tot elke regel binnen een enkele `FormatConditionCollection`.
 
-3. **Is het mogelijk om Aspose.Cells te gebruiken zonder een licentie aan te schaffen?**
-   - U kunt een gratis proefversie gebruiken of een tijdelijke licentie aanvragen voor evaluatiedoeleinden.
+**Kan voorwaardelijke opmaak de prestaties van grote datasets beïnvloeden?**  
+Ja, beperk waar mogelijk het aantal regels en de grootte van celbereiken.
 
-4. **Wat zijn enkele veelvoorkomende fouten bij het instellen van Aspose.Cells?**
-   - Zorg ervoor dat alle naamruimten correct zijn geïmporteerd en dat de bibliotheek correct in uw project is geïnstalleerd.
+**Is het mogelijk om Aspose.Cells te gebruiken zonder een licentie aan te schaffen?**  
+U kunt een gratis proefversie gebruiken of een tijdelijke licentie aanvragen voor evaluatiedoeleinden.
 
-5. **Hoe kan ik de voorwaardelijke opmaak opnieuw instellen indien nodig?**
-   - Bestaande regels verwijderen met behulp van `sheet.ConditionalFormattings.RemoveAt(index)` of alles wissen met `sheet.ConditionalFormattings.Clear()`.
+**Wat zijn enkele veelvoorkomende fouten bij het instellen van Aspose.Cells?**  
+Zorg ervoor dat alle naamruimten correct zijn geïmporteerd en dat de bibliotheek correct in uw project is geïnstalleerd.
+
+**Hoe kan ik de voorwaardelijke opmaak opnieuw instellen indien nodig?**  
+Bestaande regels verwijderen met behulp van `sheet.ConditionalFormattings.RemoveAt(index)` of alles wissen met `sheet.ConditionalFormattings.Clear()`.
 
 ## Bronnen
 - [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/)

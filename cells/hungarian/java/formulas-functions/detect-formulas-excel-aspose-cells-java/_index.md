@@ -153,16 +153,20 @@ Javasoljuk, hogy próbálja meg megvalósítani ezeket a megoldásokat a projekt
 
 ## GYIK szekció
 
-1. **Hogyan tudom beállítani az Aspose.Cells-t Java-hoz más build eszközök használatával?**
-   - Használhatod az Ivy-t, vagy manuálisan letöltheted a JAR fájlt, és hozzáadhatod a projekted osztályútvonalához.
-2. **Kereshetek képleteket egyszerre több munkalapon?**
-   - Igen, menjen végig az összes munkalapon, és mindegyiken alkalmazza a keresési műveletet.
-3. **Mi van, ha a képlet szintaxisa helytelen az Excel-fájlomban?**
-   - A váratlan eredmények elkerülése érdekében a kód futtatása előtt győződjön meg arról, hogy az Excel-fájljai hibátlanok.
-4. **Hogyan kezelhetek nagy adathalmazokat hatékonyan az Aspose.Cells segítségével?**
-   - Használjon streamelési API-kat és optimalizálja a munkafüzet-betöltési technikákat.
-5. **Lehetséges képleteket keresni több munkafüzetben is?**
-   - Igen, a munkafüzetek gyűjteményén is dolgozd fel azokat a feladatlapokat, amelyekkel dolgozol.
+**Hogyan tudom beállítani az Aspose.Cells-t Java-hoz más build eszközök használatával?**  
+Használhatod az Ivy-t, vagy manuálisan letöltheted a JAR fájlt, és hozzáadhatod a projekted osztályútvonalához.
+
+**Kereshetek képleteket egyszerre több munkalapon?**  
+Igen, menjen végig az összes munkalapon, és mindegyiken alkalmazza a keresési műveletet.
+
+**Mi van, ha a képlet szintaxisa helytelen az Excel-fájlomban?**  
+A váratlan eredmények elkerülése érdekében a kód futtatása előtt győződjön meg arról, hogy az Excel-fájljai hibátlanok.
+
+**Hogyan kezelhetek nagy adathalmazokat hatékonyan az Aspose.Cells segítségével?**  
+Használjon streamelési API-kat és optimalizálja a munkafüzet-betöltési technikákat.
+
+**Lehetséges képleteket keresni több munkafüzetben is?**  
+Igen, a munkafüzetek gyűjteményén is dolgozd fel azokat a feladatlapokat, amelyekkel dolgozol.
 
 ## Erőforrás
 - [Aspose.Cells Java dokumentáció](https://reference.aspose.com/cells/java/)

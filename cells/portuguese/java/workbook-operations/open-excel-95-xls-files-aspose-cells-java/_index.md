@@ -147,16 +147,21 @@ Abrir arquivos XLS do Excel 95/5.0 usando o Aspose.Cells Java é um processo sim
 **Chamada para ação:** Experimente implementar esta solução hoje mesmo para liberar todo o potencial de manipulação de arquivos legados do Excel em seus aplicativos Java!
 
 ## Seção de perguntas frequentes
-1. **Posso usar o Aspose.Cells com outros formatos de arquivo?**
-   - Sim, o Aspose.Cells suporta uma ampla variedade de formatos de arquivo, incluindo XLSX, CSV e mais.
-2. **Quais são alguns problemas comuns ao abrir arquivos XLS?**
-   - Erros de caminho ou dependências ausentes podem causar falhas no carregamento de arquivos.
-3. **Existe alguma sobrecarga de desempenho ao usar Aspose.Cells para grandes conjuntos de dados?**
-   - Embora o Aspose.Cells seja otimizado para desempenho, considere o processamento em lote para conjuntos de dados muito grandes para gerenciar o uso de recursos de forma eficaz.
-4. **Como lidar com exceções ao abrir um arquivo do Excel?**
-   - Use blocos try-catch em seu código para lidar com possíveis erros durante operações de arquivo.
-5. **Onde posso encontrar mais documentação sobre os recursos do Aspose.Cells?**
-   - A documentação detalhada está disponível em [Documentação Aspose](https://reference.aspose.com/cells/java/).
+
+**Posso usar o Aspose.Cells com outros formatos de arquivo?**  
+Sim, o Aspose.Cells suporta uma ampla variedade de formatos de arquivo, incluindo XLSX, CSV e mais.
+
+**Quais são alguns problemas comuns ao abrir arquivos XLS?**  
+Erros de caminho ou dependências ausentes podem causar falhas no carregamento de arquivos.
+
+**Existe alguma sobrecarga de desempenho ao usar Aspose.Cells para grandes conjuntos de dados?**  
+Embora o Aspose.Cells seja otimizado para desempenho, considere o processamento em lote para conjuntos de dados muito grandes para gerenciar o uso de recursos de forma eficaz.
+
+**Como lidar com exceções ao abrir um arquivo do Excel?**  
+Use blocos try-catch em seu código para lidar com possíveis erros durante operações de arquivo.
+
+**Onde posso encontrar mais documentação sobre os recursos do Aspose.Cells?**  
+A documentação detalhada está disponível em [Documentação Aspose](https://reference.aspose.com/cells/java/).
 
 ## Recursos
 - **Documentação**: Explore guias abrangentes e referências de API [aqui](https://reference.aspose.com/cells/java/).

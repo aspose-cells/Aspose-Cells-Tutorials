@@ -177,16 +177,21 @@ Trong hướng dẫn này, bạn đã học cách thiết lập và hiển thị
 **Kêu gọi hành động**:Hãy thử triển khai giải pháp này vào dự án tiếp theo của bạn và trải nghiệm sự tích hợp liền mạch của tùy chỉnh kích thước giấy!
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Cells là gì?**
-   - Một thư viện để quản lý các tệp Excel theo chương trình, cung cấp khả năng thao tác nâng cao.
-2. **Tôi có thể cài đặt kích thước giấy tùy chỉnh không được liệt kê ở đây không?**
-   - Có, bằng cách sử dụng `CustomPaperSize` TRONG `PageSetup`.
-3. **Làm thế nào để xử lý hiệu quả các bảng tính lớn?**
-   - Chỉ tải các bảng tính cần thiết và sử dụng các tính năng quản lý bộ nhớ của Aspose.
-4. **Lợi ích của việc sử dụng Aspose.Cells cho .NET là gì?**
-   - Nó đơn giản hóa thao tác trên tệp Excel, hỗ trợ nhiều định dạng và đảm bảo hiệu suất cao.
-5. **Tôi có thể tìm thêm tài liệu về Aspose.Cells ở đâu?**
-   - Thăm nom [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/) để có hướng dẫn và ví dụ toàn diện.
+
+**Aspose.Cells là gì?**  
+Một thư viện để quản lý các tệp Excel theo chương trình, cung cấp khả năng thao tác nâng cao.
+
+**Tôi có thể cài đặt kích thước giấy tùy chỉnh không được liệt kê ở đây không?**  
+Có, bằng cách sử dụng `CustomPaperSize` TRONG `PageSetup`.
+
+**Làm thế nào để xử lý hiệu quả các bảng tính lớn?**  
+Chỉ tải các bảng tính cần thiết và sử dụng các tính năng quản lý bộ nhớ của Aspose.
+
+**Lợi ích của việc sử dụng Aspose.Cells cho .NET là gì?**  
+Nó đơn giản hóa thao tác trên tệp Excel, hỗ trợ nhiều định dạng và đảm bảo hiệu suất cao.
+
+**Tôi có thể tìm thêm tài liệu về Aspose.Cells ở đâu?**  
+Thăm nom [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/) để có hướng dẫn và ví dụ toàn diện.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu tham khảo Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

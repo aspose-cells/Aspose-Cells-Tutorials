@@ -213,7 +213,8 @@ Trong suốt hướng dẫn này, chúng tôi đã khám phá các bước cơ b
 
 ## Phần Câu hỏi thường gặp
 
-1. **Phiên bản Java tối thiểu cần có để sử dụng Aspose.Cells là bao nhiêu?**
-   - Khuyến khích sử dụng JDK 8 trở lên.
-2. **Tôi có thể lưu tệp Excel ở nhiều định dạng khác nhau bằng Aspose.Cells không?**
-   - Có, Aspose.Cells hỗ trợ nhiều định dạng đầu ra bao gồm XLSX, PDF, CSV, v.v.
+**Phiên bản Java tối thiểu cần có để sử dụng Aspose.Cells là bao nhiêu?**  
+Khuyến khích sử dụng JDK 8 trở lên.
+
+**Tôi có thể lưu tệp Excel ở nhiều định dạng khác nhau bằng Aspose.Cells không?**  
+Có, Aspose.Cells hỗ trợ nhiều định dạng đầu ra bao gồm XLSX, PDF, CSV, v.v.

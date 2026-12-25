@@ -76,16 +76,22 @@ I den här handledningen har vi gått igenom de viktigaste stegen för att expor
 - Experimentera med olika filformat som stöds av Aspose.Cells.
 Redo att börja implementera? Testa lösningen idag och se hur den kan förbättra din produktivitet!
 ## FAQ-sektion
-1. **Kan jag använda Aspose.Cells gratis?**
-   - Ja, du kan börja med en gratis provperiod. För utökade funktioner kan du överväga att köpa eller skaffa en tillfällig licens.
-2. **Är Aspose.Cells kompatibelt med alla Excel-versioner?**
-   - Aspose.Cells stöder olika Excel-format, inklusive .xlsx och äldre versioner som .xls.
-3. **Hur hanterar jag stora Excel-filer effektivt?**
-   - Optimera filhanteringen genom att använda effektiva katalogsökvägar och hantera minnesanvändningen på lämpligt sätt.
-4. **Kan jag anpassa den exporterade PDF-filen?**
-   - Även om den här handledningen fokuserar på direkt export, erbjuder Aspose.Cells anpassningsalternativ genom sitt omfattande API.
-5. **Var kan jag hitta fler resurser för Aspose.Cells?**
-   - Utforska [Asposes dokumentation](https://reference.aspose.com/cells/net/) och supportforum för detaljerad vägledning.
+
+**Kan jag använda Aspose.Cells gratis?**  
+Ja, du kan börja med en gratis provperiod. För utökade funktioner kan du överväga att köpa eller skaffa en tillfällig licens.
+
+**Är Aspose.Cells kompatibelt med alla Excel-versioner?**  
+Aspose.Cells stöder olika Excel-format, inklusive .xlsx och äldre versioner som .xls.
+
+**Hur hanterar jag stora Excel-filer effektivt?**  
+Optimera filhanteringen genom att använda effektiva katalogsökvägar och hantera minnesanvändningen på lämpligt sätt.
+
+**Kan jag anpassa den exporterade PDF-filen?**  
+Även om den här handledningen fokuserar på direkt export, erbjuder Aspose.Cells anpassningsalternativ genom sitt omfattande API.
+
+**Var kan jag hitta fler resurser för Aspose.Cells?**  
+Utforska [Asposes dokumentation](https://reference.aspose.com/cells/net/) och supportforum för detaljerad vägledning.
+
 ## Resurser
 - **Dokumentation**: [Aspose.Cells .NET-dokumentation](https://reference.aspose.com/cells/net/)
 - **Ladda ner**: [Aspose.Cells-utgåvor](https://releases.aspose.com/cells/net/)

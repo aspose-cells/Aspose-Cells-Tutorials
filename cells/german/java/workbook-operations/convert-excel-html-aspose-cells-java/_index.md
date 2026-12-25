@@ -130,16 +130,21 @@ In dieser Anleitung haben Sie gelernt, wie Sie Excel-Dateien mit Aspose.Cells f�
 Um die Fähigkeiten von Aspose.Cells weiter zu erkunden, sollten Sie sich mit anderen Dateiformaten und erweiterten Funktionen wie Diagrammerstellung und Formelauswertung befassen.
 
 ## FAQ-Bereich
-1. **Kann ich mehrere Dateien gleichzeitig konvertieren?**
-   - Ja, durchlaufen Sie Ihr Dateiverzeichnis und wenden Sie den Konvertierungsprozess auf jede einzelne Datei an.
-2. **Wie kann ich eine hohe Bildqualität in HTML sicherstellen?**
-   - Verwenden `options.setExportImagesAsBase64(true);` zum Einbetten von Bildern direkt in die HTML-Datei.
-3. **Was ist, wenn meine Excel-Datei Makros enthält?**
-   - Aspose.Cells konzentriert sich auf Daten und Struktur, daher werden Makros nicht in HTML konvertiert.
-4. **Gibt es eine Möglichkeit, Tabellenstile in der HTML-Ausgabe anzupassen?**
-   - Ja, durch zusätzliches CSS-Styling, das nach der Konvertierung in Ihre HTML-Datei eingebettet wird.
-5. **Kann ich Excel-Dateien konvertieren, ohne sie vorher zu öffnen?**
-   - Absolut, solange sie über Pfad oder URL zugänglich sind, kann Aspose.Cells sie direkt verarbeiten.
+
+**Kann ich mehrere Dateien gleichzeitig konvertieren?**  
+Ja, durchlaufen Sie Ihr Dateiverzeichnis und wenden Sie den Konvertierungsprozess auf jede einzelne Datei an.
+
+**Wie kann ich eine hohe Bildqualität in HTML sicherstellen?**  
+Verwenden `options.setExportImagesAsBase64(true);` zum Einbetten von Bildern direkt in die HTML-Datei.
+
+**Was ist, wenn meine Excel-Datei Makros enthält?**  
+Aspose.Cells konzentriert sich auf Daten und Struktur, daher werden Makros nicht in HTML konvertiert.
+
+**Gibt es eine Möglichkeit, Tabellenstile in der HTML-Ausgabe anzupassen?**  
+Ja, durch zusätzliches CSS-Styling, das nach der Konvertierung in Ihre HTML-Datei eingebettet wird.
+
+**Kann ich Excel-Dateien konvertieren, ohne sie vorher zu öffnen?**  
+Absolut, solange sie über Pfad oder URL zugänglich sind, kann Aspose.Cells sie direkt verarbeiten.
 
 ## Ressourcen
 Weitere Informationen und Ressourcen finden Sie unter den folgenden Links:

@@ -121,16 +121,21 @@ Agora você aprendeu a detectar valores de células com prefixo de aspas simples
 **Chamada para ação:** Tente implementar esta solução em seu próximo projeto para manipular valores de células prefixados sem problemas!
 
 ## Seção de perguntas frequentes
-1. **O que é um prefixo de aspas simples?**
-   - Uma aspa simples no início de um texto no Excel impede que ele seja reconhecido como uma fórmula.
-2. **Como o Aspose.Cells detecta esses prefixos?**
-   - Ele usa o `QuotePrefix` propriedade dentro do estilo da célula para identificar valores prefixados.
-3. **Posso usar esse método para dados numéricos?**
-   - Embora você possa verificar, aspas simples geralmente são usadas no texto para evitar que o Excel o interprete como uma fórmula.
-4. **E se minha versão do Aspose.Cells estiver desatualizada?**
-   - Verifique se há atualizações por meio do NuGet e garanta a compatibilidade com a configuração do seu projeto.
-5. **Onde posso encontrar mais exemplos?**
-   - Visita [Documentação Aspose](https://reference.aspose.com/cells/net/) para guias e tutoriais abrangentes.
+
+**O que é um prefixo de aspas simples?**  
+Uma aspa simples no início de um texto no Excel impede que ele seja reconhecido como uma fórmula.
+
+**Como o Aspose.Cells detecta esses prefixos?**  
+Ele usa o `QuotePrefix` propriedade dentro do estilo da célula para identificar valores prefixados.
+
+**Posso usar esse método para dados numéricos?**  
+Embora você possa verificar, aspas simples geralmente são usadas no texto para evitar que o Excel o interprete como uma fórmula.
+
+**E se minha versão do Aspose.Cells estiver desatualizada?**  
+Verifique se há atualizações por meio do NuGet e garanta a compatibilidade com a configuração do seu projeto.
+
+**Onde posso encontrar mais exemplos?**  
+Visita [Documentação Aspose](https://reference.aspose.com/cells/net/) para guias e tutoriais abrangentes.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/cells/net/)

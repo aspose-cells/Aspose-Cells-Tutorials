@@ -152,20 +152,20 @@ Prêt à améliorer vos compétences en intégration Excel ? Essayez dès aujou
 
 ## Section FAQ
 
-1. **Puis-je appliquer plusieurs moteurs de calcul personnalisés à la fois ?**
-   - Non, un classeur ne peut utiliser qu'un seul moteur personnalisé par session de calcul. Vous pouvez toutefois basculer entre différents moteurs selon vos besoins.
+**Puis-je appliquer plusieurs moteurs de calcul personnalisés à la fois ?**  
+Non, un classeur ne peut utiliser qu'un seul moteur personnalisé par session de calcul. Vous pouvez toutefois basculer entre différents moteurs selon vos besoins.
 
-2. **Quels sont les impacts sur les performances de l’utilisation d’un moteur de calcul personnalisé ?**
-   - Une logique personnalisée peut impacter les performances si elle n'est pas optimisée correctement. Assurez-vous de l'efficacité des calculs et testez de grands ensembles de données pour identifier les goulots d'étranglement potentiels.
+**Quels sont les impacts sur les performances de l’utilisation d’un moteur de calcul personnalisé ?**  
+Une logique personnalisée peut impacter les performances si elle n'est pas optimisée correctement. Assurez-vous de l'efficacité des calculs et testez de grands ensembles de données pour identifier les goulots d'étranglement potentiels.
 
-3. **Comment déboguer les problèmes dans mon moteur de calcul personnalisé ?**
-   - Utilisez la journalisation dans votre `Calculate` méthode permettant de tracer les valeurs des données et le flux logique, vous aidant à identifier où les erreurs se produisent.
+**Comment déboguer les problèmes dans mon moteur de calcul personnalisé ?**  
+Utilisez la journalisation dans votre `Calculate` méthode permettant de tracer les valeurs des données et le flux logique, vous aidant à identifier où les erreurs se produisent.
 
-4. **Est-il possible d'étendre d'autres fonctions Excel en plus de SOMME ?**
-   - Oui, vous pouvez remplacer le `Calculate` méthode pour tout nom de fonction en vérifiant `data.FunctionName` contre la formule souhaitée.
+**Est-il possible d'étendre d'autres fonctions Excel en plus de SOMME ?**  
+Oui, vous pouvez remplacer le `Calculate` méthode pour tout nom de fonction en vérifiant `data.FunctionName` contre la formule souhaitée.
 
-5. **Où puis-je trouver plus d’exemples de moteurs personnalisés ?**
-   - La documentation et les forums Aspose.Cells sont d'excellentes ressources pour explorer des cas d'utilisation supplémentaires et des solutions communautaires.
+**Où puis-je trouver plus d’exemples de moteurs personnalisés ?**  
+La documentation et les forums Aspose.Cells sont d'excellentes ressources pour explorer des cas d'utilisation supplémentaires et des solutions communautaires.
 
 ## Ressources
 - [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/)

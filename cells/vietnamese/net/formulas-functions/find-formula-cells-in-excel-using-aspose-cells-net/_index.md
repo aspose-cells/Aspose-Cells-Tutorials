@@ -92,16 +92,21 @@ Bạn đã học cách sử dụng Aspose.Cells cho .NET để tìm ô công th�
 **Các bước tiếp theo**: Khám phá các tính năng khác của Aspose.Cells như tạo hoặc sửa đổi các tệp Excel theo chương trình. Tham khảo tài liệu để biết thêm thông tin chi tiết.
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể sử dụng Aspose.Cells cho các tập dữ liệu lớn không?**
-   - Có, nó được tối ưu hóa cho hiệu suất. Hãy cân nhắc các biện pháp quản lý bộ nhớ với các tệp rất lớn.
-2. **Sử dụng Aspose.Cells có mất phí không?**
-   - Có sẵn giấy phép dùng thử miễn phí. Mua giấy phép để sử dụng liên tục.
-3. **Làm thế nào để khắc phục những sự cố thường gặp?**
-   - Tham khảo [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9) để được cộng đồng hỗ trợ và mẹo khắc phục sự cố.
-4. **Aspose.Cells có thể sử dụng với các ngôn ngữ lập trình khác không?**
-   - Nó hỗ trợ nhiều nền tảng, bao gồm Java, C++, Python, v.v., nhưng hướng dẫn này tập trung cụ thể vào .NET.
-5. **Tôi phải làm sao nếu không tìm thấy ô công thức cụ thể?**
-   - Đảm bảo chuỗi tìm kiếm khớp chính xác và xác minh rằng bảng tính có chứa công thức bạn đang tìm kiếm.
+
+**Tôi có thể sử dụng Aspose.Cells cho các tập dữ liệu lớn không?**  
+Có, nó được tối ưu hóa cho hiệu suất. Hãy cân nhắc các biện pháp quản lý bộ nhớ với các tệp rất lớn.
+
+**Sử dụng Aspose.Cells có mất phí không?**  
+Có sẵn giấy phép dùng thử miễn phí. Mua giấy phép để sử dụng liên tục.
+
+**Làm thế nào để khắc phục những sự cố thường gặp?**  
+Tham khảo [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9) để được cộng đồng hỗ trợ và mẹo khắc phục sự cố.
+
+**Aspose.Cells có thể sử dụng với các ngôn ngữ lập trình khác không?**  
+Nó hỗ trợ nhiều nền tảng, bao gồm Java, C++, Python, v.v., nhưng hướng dẫn này tập trung cụ thể vào .NET.
+
+**Tôi phải làm sao nếu không tìm thấy ô công thức cụ thể?**  
+Đảm bảo chuỗi tìm kiếm khớp chính xác và xác minh rằng bảng tính có chứa công thức bạn đang tìm kiếm.
 
 ## Tài nguyên
 Để khám phá thêm:

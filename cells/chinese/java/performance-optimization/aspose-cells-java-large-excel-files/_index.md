@@ -125,16 +125,21 @@ Workbook workbook = new Workbook(filePath, loadOptions);
 准备好在下一个项目中运用这些技能了吗？尝试一下，体验一下其中的不同！
 
 ## 常见问题解答部分
-1. **Aspose.Cells for Java 用于什么？**
-   - 它是一个用于管理 Excel 文件的强大库，非常适合高效处理大型数据集。
-2. **读取大型 Excel 文件时如何优化内存使用？**
-   - 使用 `MemorySetting.MEMORY_PREFERENCE` 在您的加载选项中有效地管理内存。
-3. **Aspose.Cells 可以处理不同的 Excel 格式吗？**
-   - 是的，它支持各种 Excel 文件格式，包括 XLSX 和 CSV。
-4. **使用 Aspose.Cells for Java 是否需要付费？**
-   - 可以免费试用；试用期结束后，需要购买许可证才能使用全部功能。
-5. **在哪里可以找到有关 Aspose.Cells 的更多资源？**
-   - 查看 [官方文档](https://reference.aspose.com/cells/java/) 以及下面列出的其他资源。
+
+**Aspose.Cells for Java 用于什么？**  
+它是一个用于管理 Excel 文件的强大库，非常适合高效处理大型数据集。
+
+**读取大型 Excel 文件时如何优化内存使用？**  
+使用 `MemorySetting.MEMORY_PREFERENCE` 在您的加载选项中有效地管理内存。
+
+**Aspose.Cells 可以处理不同的 Excel 格式吗？**  
+是的，它支持各种 Excel 文件格式，包括 XLSX 和 CSV。
+
+**使用 Aspose.Cells for Java 是否需要付费？**  
+可以免费试用；试用期结束后，需要购买许可证才能使用全部功能。
+
+**在哪里可以找到有关 Aspose.Cells 的更多资源？**  
+查看 [官方文档](https://reference.aspose.com/cells/java/) 以及下面列出的其他资源。
 
 ## 资源
 - 文档： [Aspose.Cells for Java](https://reference.aspose.com/cells/java/)

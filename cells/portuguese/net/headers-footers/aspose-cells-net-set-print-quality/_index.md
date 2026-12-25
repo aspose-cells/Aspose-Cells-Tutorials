@@ -144,20 +144,20 @@ Tome uma atitude hoje mesmo e implemente esse recurso poderoso em seus projetos!
 
 ## Seção de perguntas frequentes
 
-1. **Qual é a qualidade máxima de impressão que posso definir?**
-   - Você pode configurar até 600 dpi, oferecendo saídas de alta resolução para documentos detalhados.
+**Qual é a qualidade máxima de impressão que posso definir?**  
+Você pode configurar até 600 dpi, oferecendo saídas de alta resolução para documentos detalhados.
 
-2. **Posso usar o Aspose.Cells sem comprar uma licença?**
-   - Sim, você pode começar com uma avaliação gratuita ou uma licença temporária, mas há limitações de recursos e tempo de uso.
+**Posso usar o Aspose.Cells sem comprar uma licença?**  
+Sim, você pode começar com uma avaliação gratuita ou uma licença temporária, mas há limitações de recursos e tempo de uso.
 
-3. **Como posso lidar com arquivos grandes do Excel de forma eficiente no .NET usando o Aspose.Cells?**
-   - Utilize técnicas eficientes de gerenciamento de memória, como descarte de objetos e processamento de fluxo, para otimizar o desempenho.
+**Como posso lidar com arquivos grandes do Excel de forma eficiente no .NET usando o Aspose.Cells?**  
+Utilize técnicas eficientes de gerenciamento de memória, como descarte de objetos e processamento de fluxo, para otimizar o desempenho.
 
-4. **Há suporte para outros formatos de arquivo além do Excel?**
-   - Sim, o Aspose.Cells suporta vários formatos, incluindo CSV, JSON, PDF e muito mais.
+**Há suporte para outros formatos de arquivo além do Excel?**  
+Sim, o Aspose.Cells suporta vários formatos, incluindo CSV, JSON, PDF e muito mais.
 
-5. **Posso modificar as configurações de impressão programadamente em arquivos existentes?**
-   - Com certeza! Você pode carregar uma pasta de trabalho existente e ajustar sua qualidade de impressão conforme demonstrado acima.
+**Posso modificar as configurações de impressão programadamente em arquivos existentes?**  
+Com certeza! Você pode carregar uma pasta de trabalho existente e ajustar sua qualidade de impressão conforme demonstrado acima.
 
 ## Recursos
 - [Documentação do Aspose.Cells](https://reference.aspose.com/cells/net/)

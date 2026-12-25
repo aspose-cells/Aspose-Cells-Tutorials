@@ -152,20 +152,20 @@ Ready to enhance your application? Dive deeper into Aspose.Cells documentation a
 
 ## FAQ Section
 
-1. **What is the primary use case for IWarningCallback in Aspose.Cells?**
-   - It's used for catching and handling warnings during workbook operations, such as loading files with duplicate names.
+**What is the primary use case for IWarningCallback in Aspose.Cells?**  
+It's used for catching and handling warnings during workbook operations, such as loading files with duplicate names.
 
-2. **Can I handle multiple types of warnings?**
-   - Yes, you can expand your `Warning` method to manage various warning types by checking against different `WarningType` values.
+**Can I handle multiple types of warnings?**  
+Yes, you can expand your `Warning` method to manage various warning types by checking against different `WarningType` values.
 
-3. **How do I obtain a temporary license for Aspose.Cells?**
-   - Visit the [temporary license page](https://purchase.aspose.com/temporary-license/) and follow the instructions provided.
+**How do I obtain a temporary license for Aspose.Cells?**  
+Visit the [temporary license page](https://purchase.aspose.com/temporary-license/) and follow the instructions provided.
 
-4. **What should I consider when integrating this solution into an existing application?**
-   - Ensure that your application's error handling and logging mechanisms are compatible with Aspose.Cells warnings management.
+**What should I consider when integrating this solution into an existing application?**  
+Ensure that your application's error handling and logging mechanisms are compatible with Aspose.Cells warnings management.
 
-5. **Is there a limit to how many Excel files can be processed simultaneously using Aspose.Cells?**
-   - While there’s no inherent limit, performance will depend on system resources and memory management practices.
+**Is there a limit to how many Excel files can be processed simultaneously using Aspose.Cells?**  
+While there’s no inherent limit, performance will depend on system resources and memory management practices.
 
 ## Resources
 

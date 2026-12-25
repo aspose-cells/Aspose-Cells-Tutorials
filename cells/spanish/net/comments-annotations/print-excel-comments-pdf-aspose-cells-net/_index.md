@@ -114,20 +114,21 @@ Siguiendo esta guía, ha aprendido a imprimir comentarios de una hoja de cálcul
 **Próximos pasos**:Explore características adicionales de Aspose.Cells como la manipulación de datos o la generación de gráficos para enriquecer aún más sus aplicaciones.
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo instalo Aspose.Cells para .NET en mi sistema?**
-   - Utilice la CLI de .NET o el Administrador de paquetes como se muestra arriba.
 
-2. **¿Puedo imprimir comentarios dentro de la hoja en lugar de al final?**
-   - Sí, usar `PrintCommentsType.PrintInPlace` para lograr este efecto.
+**¿Cómo instalo Aspose.Cells para .NET en mi sistema?**  
+Utilice la CLI de .NET o el Administrador de paquetes como se muestra arriba.
 
-3. **¿Aspose.Cells es de uso gratuito?**
-   - Hay una versión de prueba disponible, pero se necesita una licencia para un uso prolongado.
+**¿Puedo imprimir comentarios dentro de la hoja en lugar de al final?**  
+Sí, usar `PrintCommentsType.PrintInPlace` para lograr este efecto.
 
-4. **¿Qué formatos de archivos puedo exportar desde Excel usando Aspose.Cells?**
-   - Admite múltiples formatos, incluidos PDF, XLSX, CSV y más.
+**¿Aspose.Cells es de uso gratuito?**  
+Hay una versión de prueba disponible, pero se necesita una licencia para un uso prolongado.
 
-5. **¿Dónde puedo encontrar ayuda si tengo problemas?**
-   - Visita el foro oficial de Aspose para obtener soporte comunitario y profesional.
+**¿Qué formatos de archivos puedo exportar desde Excel usando Aspose.Cells?**  
+Admite múltiples formatos, incluidos PDF, XLSX, CSV y más.
+
+**¿Dónde puedo encontrar ayuda si tengo problemas?**  
+Visita el foro oficial de Aspose para obtener soporte comunitario y profesional.
 
 ## Recursos
 - [Documentación de Aspose.Cells](https://reference.aspose.com/cells/net/)

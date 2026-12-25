@@ -117,16 +117,21 @@ Ya aprendió a administrar eficazmente los enlaces externos en Excel con Aspose.
 **Próximos pasos**Experimente con diferentes escenarios de gestión de enlaces o profundice en la documentación completa de Aspose.Cells para desbloquear funciones más avanzadas.
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo puedo gestionar varios enlaces externos en un libro de trabajo?**
-   - Utilice un bucle para iterar `Worksheets.ExternalLinks`.
-2. **¿Puedo cambiar la fuente de datos de todos los enlaces externos a la vez?**
-   - Sí, use un bucle para modificaciones por lotes.
-3. **¿Qué pasa si mi libro de trabajo no tiene enlaces externos?**
-   - Verifique el recuento antes de acceder; maneje las excepciones apropiadamente.
-4. **¿Cómo puedo asegurarme de que mi código gestione archivos grandes de manera eficiente?**
-   - Optimice el uso de la memoria y considere el procesamiento asincrónico.
-5. **¿Es Aspose.Cells .NET adecuado para aplicaciones de nivel empresarial?**
-   - Sí, está diseñado para soportar soluciones robustas y escalables.
+
+**¿Cómo puedo gestionar varios enlaces externos en un libro de trabajo?**  
+Utilice un bucle para iterar `Worksheets.ExternalLinks`.
+
+**¿Puedo cambiar la fuente de datos de todos los enlaces externos a la vez?**  
+Sí, use un bucle para modificaciones por lotes.
+
+**¿Qué pasa si mi libro de trabajo no tiene enlaces externos?**  
+Verifique el recuento antes de acceder; maneje las excepciones apropiadamente.
+
+**¿Cómo puedo asegurarme de que mi código gestione archivos grandes de manera eficiente?**  
+Optimice el uso de la memoria y considere el procesamiento asincrónico.
+
+**¿Es Aspose.Cells .NET adecuado para aplicaciones de nivel empresarial?**  
+Sí, está diseñado para soportar soluciones robustas y escalables.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/cells/net/)

@@ -167,16 +167,21 @@ Al trabajar con grandes conjuntos de datos, optimizar el rendimiento es crucial:
 Ha completado con éxito el proceso de inicializar un libro de Excel, agregar una hoja de cálculo y personalizar estilos de celda con Aspose.Cells para Java. Esta biblioteca permite manipulaciones avanzadas de hojas de cálculo directamente desde sus aplicaciones Java sin necesidad de Microsoft Office. Explore más a fondo. [Documentación de Aspose](https://reference.aspose.com/cells/java/) para más funciones.
 
 ## Sección de preguntas frecuentes
-1. **¿Puedo utilizar Aspose.Cells con otros lenguajes de programación?**
-   Sí, está disponible para .NET, C++, Python y más.
-2. **¿Se requiere una licencia para utilizar Aspose.Cells para Java en producción?**
-   Es necesaria una licencia adquirida para aplicaciones comerciales sin limitaciones de evaluación.
-3. **¿Puedo modificar archivos Excel existentes con Aspose.Cells?**
-   ¡Por supuesto! Puedes abrir y editar archivos existentes igual que creas nuevos.
-4. **¿Aspose.Cells admite todos los formatos de Excel?**
-   Sí, admite XLS, XLSX, CSV y más, lo que permite conversiones de archivos sin problemas.
-5. **¿Cómo manejo conjuntos de datos grandes con Aspose.Cells?**
-   Utilice métodos de transmisión y optimice la gestión de la memoria para procesar eficientemente archivos grandes.
+
+**¿Puedo utilizar Aspose.Cells con otros lenguajes de programación?**  
+Sí, está disponible para .NET, C++, Python y más.
+
+**¿Se requiere una licencia para utilizar Aspose.Cells para Java en producción?**  
+Es necesaria una licencia adquirida para aplicaciones comerciales sin limitaciones de evaluación.
+
+**¿Puedo modificar archivos Excel existentes con Aspose.Cells?**  
+¡Por supuesto! Puedes abrir y editar archivos existentes igual que creas nuevos.
+
+**¿Aspose.Cells admite todos los formatos de Excel?**  
+Sí, admite XLS, XLSX, CSV y más, lo que permite conversiones de archivos sin problemas.
+
+**¿Cómo manejo conjuntos de datos grandes con Aspose.Cells?**  
+Utilice métodos de transmisión y optimice la gestión de la memoria para procesar eficientemente archivos grandes.
 
 ## Recursos
 - [Documentación de Aspose.Cells](https://reference.aspose.com/cells/java/)

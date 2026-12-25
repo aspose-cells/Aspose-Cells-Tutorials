@@ -158,16 +158,21 @@ This tutorial has shown you how to efficiently delete multiple rows from an Exce
 - Integrate these operations into larger applications to handle complex datasets.
 
 ## FAQ Section
-1. **How do I set up Aspose.Cells for a non-Maven/Gradle project?**
-   - Download the JAR file from [Aspose's download page](https://releases.aspose.com/cells/java/) and include it in your classpath.
-2. **Can I delete rows based on specific conditions with Aspose.Cells?**
-   - Yes, iterate through cells to check conditions before deleting rows programmatically.
-3. **Is there a limit to the number of rows I can delete at once?**
-   - Practical limits depend on your machine's resources; Aspose.Cells handles large datasets efficiently with proper memory management.
-4. **How do I handle Excel files with multiple sheets using Aspose.Cells?**
-   - Access each sheet by index or name and perform operations as needed, similar to the methods demonstrated above.
-5. **What are some common issues when deleting rows in Excel files programmatically?**
-   - Issues include incorrect row indices, file access permissions, and memory constraints during large-scale operations.
+
+**How do I set up Aspose.Cells for a non-Maven/Gradle project?**  
+Download the JAR file from [Aspose's download page](https://releases.aspose.com/cells/java/) and include it in your classpath.
+
+**Can I delete rows based on specific conditions with Aspose.Cells?**  
+Yes, iterate through cells to check conditions before deleting rows programmatically.
+
+**Is there a limit to the number of rows I can delete at once?**  
+Practical limits depend on your machine's resources; Aspose.Cells handles large datasets efficiently with proper memory management.
+
+**How do I handle Excel files with multiple sheets using Aspose.Cells?**  
+Access each sheet by index or name and perform operations as needed, similar to the methods demonstrated above.
+
+**What are some common issues when deleting rows in Excel files programmatically?**  
+Issues include incorrect row indices, file access permissions, and memory constraints during large-scale operations.
 
 ## Resources
 - [Aspose.Cells for Java Documentation](https://reference.aspose.com/cells/java/)

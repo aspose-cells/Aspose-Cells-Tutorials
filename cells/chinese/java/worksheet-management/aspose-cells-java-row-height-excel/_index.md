@@ -160,20 +160,20 @@ workbook.save(outDir + "SettingHeightOfRow_out.xls");
 
 ## 常见问题解答部分
 
-1. **安装 Aspose.Cells for Java 的最佳方法是什么？**
-   - 使用 Maven 或 Gradle 依赖项无缝集成到您的构建过程中。
+**安装 Aspose.Cells for Java 的最佳方法是什么？**  
+使用 Maven 或 Gradle 依赖项无缝集成到您的构建过程中。
 
-2. **我可以根据内容动态设置行高吗？**
-   - 是的，您可以通过分析内容大小以编程方式计算和调整行高。
+**我可以根据内容动态设置行高吗？**  
+是的，您可以通过分析内容大小以编程方式计算和调整行高。
 
-3. **如果我的 Excel 文件太大而无法有效处理怎么办？**
-   - 考虑优化工作簿结构或分块处理数据。
+**如果我的 Excel 文件太大而无法有效处理怎么办？**  
+考虑优化工作簿结构或分块处理数据。
 
-4. **如何获取 Aspose.Cells 的临时许可证？**
-   - 访问 [临时许可证页面](https://purchase.aspose.com/temporary-license/) 在他们的网站上。
+**如何获取 Aspose.Cells 的临时许可证？**  
+访问 [临时许可证页面](https://purchase.aspose.com/temporary-license/) 在他们的网站上。
 
-5. **在哪里可以找到更多使用 Aspose.Cells for Java 的示例？**
-   - 这 [Aspose 文档](https://reference.aspose.com/cells/java/) 是详细指南和代码示例的绝佳资源。
+**在哪里可以找到更多使用 Aspose.Cells for Java 的示例？**  
+这 [Aspose 文档](https://reference.aspose.com/cells/java/) 是详细指南和代码示例的绝佳资源。
 
 ## 资源
 

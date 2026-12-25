@@ -124,16 +124,21 @@ Most már megtanultad, hogyan érheted el a cellákat név szerint az Aspose.Cel
 Fedezze fel az Aspose.Cells további funkcióit, például diagramok létrehozását vagy az Excel-fájlok frissítésének automatizálását Java-alkalmazásaiban.
 
 ## GYIK szekció
-1. **Mi az előnye a cellák név szerinti elérésének?**
-   - Ezáltal a kód olvashatóbb és könnyebben karbantartható.
-2. **Használhatom az Aspose.Cells-t teljes licenc nélkül?**
-   - Igen, ingyenes próbalicenccel kezdhet értékelési célokra.
-3. **Hogyan kezelhetem az elnevezett tartományokat az Aspose.Cells-ben?**
-   - Az elnevezett tartományokat előre kell definiálni az Excelben, vagy programozottan kell létrehozni az Aspose API-jával.
-4. **Melyek a memóriakezelés legjobb gyakorlatai nagy fájlokkal való munka során?**
-   - tárgyakat megfelelően ártalmatlanítsa, és fontolja meg az adatok kötegelt feldolgozását.
-5. **Integrálható-e az Aspose.Cells más Java könyvtárakkal?**
-   - Igen, jól integrálható különféle Java keretrendszerekkel és könyvtárakkal.
+
+**Mi az előnye a cellák név szerinti elérésének?**  
+Ezáltal a kód olvashatóbb és könnyebben karbantartható.
+
+**Használhatom az Aspose.Cells-t teljes licenc nélkül?**  
+Igen, ingyenes próbalicenccel kezdhet értékelési célokra.
+
+**Hogyan kezelhetem az elnevezett tartományokat az Aspose.Cells-ben?**  
+Az elnevezett tartományokat előre kell definiálni az Excelben, vagy programozottan kell létrehozni az Aspose API-jával.
+
+**Melyek a memóriakezelés legjobb gyakorlatai nagy fájlokkal való munka során?**  
+tárgyakat megfelelően ártalmatlanítsa, és fontolja meg az adatok kötegelt feldolgozását.
+
+**Integrálható-e az Aspose.Cells más Java könyvtárakkal?**  
+Igen, jól integrálható különféle Java keretrendszerekkel és könyvtárakkal.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/java/)

@@ -146,16 +146,20 @@ Egyéni számítási motor Aspose.Cells for .NET segítségével történő megv
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells?**
-   - Egy átfogó .NET könyvtár, amely lehetővé teszi az Excel-táblázatok programozott kezelését.
-2. **Hogyan kezelhetek nagy adathalmazokat egyéni számításokkal?**
-   - Optimalizálás az összetett logika korlátozásával és a memóriahasználat szoros monitorozásával.
-3. **Használhatom ezt a megközelítést webes alkalmazásokban?**
-   - Igen, integráld az Aspose.Cells-t a háttérfolyamataiba a táblázatkezelő számítások kezeléséhez.
-4. **Milyen licencek érhetők el az Aspose.Cells-hez?**
-   - Ingyenes próbaverziók, ideiglenes licencek teszteléshez és teljes licencek éles használatra.
-5. **Hol találok további példákat az egyéni számítások használatára?**
-   - Ellenőrizze a [Aspose dokumentáció](https://reference.aspose.com/cells/net/) átfogó útmutatókért és kódmintákért.
+**Mi az Aspose.Cells?**  
+Egy átfogó .NET könyvtár, amely lehetővé teszi az Excel-táblázatok programozott kezelését.
+
+**Hogyan kezelhetek nagy adathalmazokat egyéni számításokkal?**  
+Optimalizálás az összetett logika korlátozásával és a memóriahasználat szoros monitorozásával.
+
+**Használhatom ezt a megközelítést webes alkalmazásokban?**  
+Igen, integráld az Aspose.Cells-t a háttérfolyamataiba a táblázatkezelő számítások kezeléséhez.
+
+**Milyen licencek érhetők el az Aspose.Cells-hez?**  
+Ingyenes próbaverziók, ideiglenes licencek teszteléshez és teljes licencek éles használatra.
+
+**Hol találok további példákat az egyéni számítások használatára?**  
+Ellenőrizze a [Aspose dokumentáció](https://reference.aspose.com/cells/net/) átfogó útmutatókért és kódmintákért.
 
 ## Erőforrás
 

@@ -128,20 +128,20 @@ Pronto para colocar seus novos conhecimentos em prática? Comece implementando e
 
 ## Seção de perguntas frequentes
 
-1. **Posso converter várias tabelas de uma só vez?**
-   - Sim, itere através do `ListObjects` coleta e aplicação `ConvertToRange()` em cada mesa.
-   
-2. **A conversão de uma tabela em intervalo afeta as fórmulas existentes?**
-   - As fórmulas permanecem intactas, pois são recalculadas com base na nova estrutura de intervalo.
+**Posso converter várias tabelas de uma só vez?**  
+Sim, itere através do `ListObjects` coleta e aplicação `ConvertToRange()` em cada mesa.
 
-3. **Como posso lidar com arquivos grandes do Excel de forma eficiente com o Aspose.Cells?**
-   - Utilize técnicas de streaming e processamento em lote para gerenciar o uso de memória de forma eficaz.
+**A conversão de uma tabela em intervalo afeta as fórmulas existentes?**  
+As fórmulas permanecem intactas, pois são recalculadas com base na nova estrutura de intervalo.
 
-4. **É possível reverter um intervalo para uma tabela usando Aspose.Cells?**
-   - Embora não seja diretamente suportado, você pode recriar programaticamente a estrutura da tabela usando os métodos disponíveis.
+**Como posso lidar com arquivos grandes do Excel de forma eficiente com o Aspose.Cells?**  
+Utilize técnicas de streaming e processamento em lote para gerenciar o uso de memória de forma eficaz.
 
-5. **Quais são alguns problemas comuns ao converter tabelas em intervalos?**
-   - Certifique-se de que todos os dados na tabela estejam formatados de forma consistente antes da conversão para evitar resultados inesperados.
+**É possível reverter um intervalo para uma tabela usando Aspose.Cells?**  
+Embora não seja diretamente suportado, você pode recriar programaticamente a estrutura da tabela usando os métodos disponíveis.
+
+**Quais são alguns problemas comuns ao converter tabelas em intervalos?**  
+Certifique-se de que todos os dados na tabela estejam formatados de forma consistente antes da conversão para evitar resultados inesperados.
 
 ## Recursos
 

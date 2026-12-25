@@ -167,20 +167,21 @@ You've now learned how to add custom labels to data points in a chart series usi
 Try implementing this solution in your projects and experiment with different chart types and configurations!
 
 ## FAQ Section
-1. **What is Aspose.Cells for .NET?**  
-   It's a library that allows developers to work with Excel files programmatically, offering features like reading, writing, and modifying spreadsheets.
 
-2. **Can I add labels to all types of charts in Aspose.Cells?**  
-   Yes, you can customize data point labels in various chart types, including bar, line, pie, and scatter charts.
+**What is Aspose.Cells for .NET?**  
+It's a library that allows developers to work with Excel files programmatically, offering features like reading, writing, and modifying spreadsheets.
 
-3. **How do I handle large datasets when adding custom labels?**  
-   Optimize performance by processing data efficiently and using Aspose.Cells' features designed for handling large files.
+**Can I add labels to all types of charts in Aspose.Cells?**  
+Yes, you can customize data point labels in various chart types, including bar, line, pie, and scatter charts.
 
-4. **Is there a limit to the number of custom labels I can add?**  
-   There are no explicit limits, but you should be mindful of Excel's row and cell constraints when dealing with extensive datasets.
+**How do I handle large datasets when adding custom labels?**  
+Optimize performance by processing data efficiently and using Aspose.Cells' features designed for handling large files.
 
-5. **Can I change label formatting in Aspose.Cells?**  
-   Yes, Aspose.Cells provides options for modifying label fonts, colors, and positions to suit your styling needs.
+**Is there a limit to the number of custom labels I can add?**  
+There are no explicit limits, but you should be mindful of Excel's row and cell constraints when dealing with extensive datasets.
+
+**Can I change label formatting in Aspose.Cells?**  
+Yes, Aspose.Cells provides options for modifying label fonts, colors, and positions to suit your styling needs.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/cells/net/)

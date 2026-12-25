@@ -163,20 +163,20 @@ Nästa steg? Experimentera med olika linjekonfigurationer och integrera dessa te
 
 ## FAQ-sektion
 
-1. **Kan jag ändra färgen på pilspetsarna?**
-   - Ja, du kan anpassa både linje- och pilspetsfärger genom att ställa in `SolidFill.Color`.
+**Kan jag ändra färgen på pilspetsarna?**  
+Ja, du kan anpassa både linje- och pilspetsfärger genom att ställa in `SolidFill.Color`.
 
-2. **Hur lägger jag till flera rader med olika pilspetsar?**
-   - Lägg till varje rad med hjälp av `worksheet.Shapes.AddLine` metod, konfigurerar pilspetsar individuellt.
+**Hur lägger jag till flera rader med olika pilspetsar?**  
+Lägg till varje rad med hjälp av `worksheet.Shapes.AddLine` metod, konfigurerar pilspetsar individuellt.
 
-3. **Vilka är de bästa metoderna för minneshantering i .NET när man använder Aspose.Cells?**
-   - Kassera objekt och använd effektiva filhanteringar för att minimera resursanvändningen.
+**Vilka är de bästa metoderna för minneshantering i .NET när man använder Aspose.Cells?**  
+Kassera objekt och använd effektiva filhanteringar för att minimera resursanvändningen.
 
-4. **Är det möjligt att lägga till andra former tillsammans med linjer?**
-   - Absolut! Aspose.Cells stöder en mängd olika former, inklusive rektanglar, ellipser etc.
+**Är det möjligt att lägga till andra former tillsammans med linjer?**  
+Absolut! Aspose.Cells stöder en mängd olika former, inklusive rektanglar, ellipser etc.
 
-5. **Hur kan jag få en tillfällig licens för utvärderingsändamål?**
-   - Besök [Aspose-plats](https://purchase.aspose.com/temporary-license/) att ansöka om ett tillfälligt körkort.
+**Hur kan jag få en tillfällig licens för utvärderingsändamål?**  
+Besök [Aspose-plats](https://purchase.aspose.com/temporary-license/) att ansöka om ett tillfälligt körkort.
 
 ## Resurser
 

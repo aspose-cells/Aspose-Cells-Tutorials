@@ -134,16 +134,20 @@ Hướng dẫn này đã trình bày cách xuất dữ liệu từ Excel bằng 
 
 ## Phần Câu hỏi thường gặp (H2)
 
-1. **Aspose.Cells là gì?**
-   - Một thư viện toàn diện để quản lý các tệp Excel trong môi trường .NET.
-2. **Làm thế nào để tôi có được giấy phép dùng thử miễn phí?**
-   - Ghé thăm [Trang giấy phép tạm thời Aspose](https://purchase.aspose.com/temporary-license/) để yêu cầu một.
-3. **Tôi có thể xuất dữ liệu từ nhiều bảng tính cùng lúc không?**
-   - Vâng, lặp lại `Workbook.Worksheets` và sử dụng logic tương tự cho mỗi bảng tính.
-4. **Aspose.Cells hỗ trợ những định dạng tệp nào?**
-   - Nó hỗ trợ nhiều định dạng khác nhau bao gồm XLS, XLSX, CSV, v.v.
-5. **Tôi phải xử lý ngoại lệ như thế nào khi làm việc với tệp?**
-   - Triển khai các khối try-catch xung quanh các thao tác trên tệp để xử lý lỗi một cách nhẹ nhàng.
+**Aspose.Cells là gì?**  
+Một thư viện toàn diện để quản lý các tệp Excel trong môi trường .NET.
+
+**Làm thế nào để tôi có được giấy phép dùng thử miễn phí?**  
+Ghé thăm [Trang giấy phép tạm thời Aspose](https://purchase.aspose.com/temporary-license/) để yêu cầu một.
+
+**Tôi có thể xuất dữ liệu từ nhiều bảng tính cùng lúc không?**  
+Vâng, lặp lại `Workbook.Worksheets` và sử dụng logic tương tự cho mỗi bảng tính.
+
+**Aspose.Cells hỗ trợ những định dạng tệp nào?**  
+Nó hỗ trợ nhiều định dạng khác nhau bao gồm XLS, XLSX, CSV, v.v.
+
+**Tôi phải xử lý ngoại lệ như thế nào khi làm việc với tệp?**  
+Triển khai các khối try-catch xung quanh các thao tác trên tệp để xử lý lỗi một cách nhẹ nhàng.
 
 ## Tài nguyên (H2)
 

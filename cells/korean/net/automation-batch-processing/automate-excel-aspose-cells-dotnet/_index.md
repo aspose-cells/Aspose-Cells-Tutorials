@@ -162,16 +162,21 @@ Aspose.Cells for .NET을 사용하여 Excel 작업을 효과적으로 자동화�
 - 기능을 강화하기 위해 Aspose.Cells를 대규모 .NET 애플리케이션에 통합합니다.
 
 ## FAQ 섹션
-1. **Aspose.Cells란 무엇인가요?**
-   - Aspose.Cells는 .NET 애플리케이션에서 Excel 파일을 관리하고 조작하기 위한 강력한 라이브러리입니다.
-2. **Linux나 macOS에서 Aspose.Cells를 사용할 수 있나요?**
-   - 네, Aspose.Cells는 .NET Core와의 크로스 플랫폼 사용을 지원합니다.
-3. **Aspose.Cells 무료 체험판을 사용하는 데 비용이 드나요?**
-   - 무료 평가판은 모든 기능을 갖추고 있지만 파일 크기와 기능에 제한이 있습니다.
-4. **수식 계산에서 오류를 어떻게 처리합니까?**
-   - 계산 논리를 중심으로 try-catch 블록을 사용하고 Aspose.Cells에서 제공하는 특정 예외를 확인하세요.
-5. **Excel 이외의 다른 형식으로 내보낼 수 있나요?**
-   - 네, Aspose.Cells는 PDF, CSV, HTML 등으로 내보내기 기능을 지원합니다.
+
+**Aspose.Cells란 무엇인가요?**  
+Aspose.Cells는 .NET 애플리케이션에서 Excel 파일을 관리하고 조작하기 위한 강력한 라이브러리입니다.
+
+**Linux나 macOS에서 Aspose.Cells를 사용할 수 있나요?**  
+네, Aspose.Cells는 .NET Core와의 크로스 플랫폼 사용을 지원합니다.
+
+**Aspose.Cells 무료 체험판을 사용하는 데 비용이 드나요?**  
+무료 평가판은 모든 기능을 갖추고 있지만 파일 크기와 기능에 제한이 있습니다.
+
+**수식 계산에서 오류를 어떻게 처리합니까?**  
+계산 논리를 중심으로 try-catch 블록을 사용하고 Aspose.Cells에서 제공하는 특정 예외를 확인하세요.
+
+**Excel 이외의 다른 형식으로 내보낼 수 있나요?**  
+네, Aspose.Cells는 PDF, CSV, HTML 등으로 내보내기 기능을 지원합니다.
 
 ## 자원
 - [선적 서류 비치](https://reference.aspose.com/cells/net/)

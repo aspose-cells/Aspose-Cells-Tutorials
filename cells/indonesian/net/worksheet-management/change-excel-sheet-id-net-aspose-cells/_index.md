@@ -109,20 +109,21 @@ Ebben az oktatóanyagban megtanultad, hogyan használhatod az Aspose.Cells for .
 Készen áll a következő lépésre? Alkalmazza ezeket a technikákat az alkalmazásaiban!
 
 ## GYIK szekció
-1. **Mi az a TabId az Excelben?**
-   - `TabId` egy minden munkalaphoz rendelt egyedi azonosító, amely megkönnyíti a különböző környezetekben való konzisztens hivatkozást.
 
-2. **Módosíthatom egyszerre több munkalap TabId-jét?**
-   - Igen, menj végig a munkalapgyűjteményen, és módosítsd mindegyiket `TabId` szükség szerint.
+**Mi az a TabId az Excelben?**  
+`TabId` egy minden munkalaphoz rendelt egyedi azonosító, amely megkönnyíti a különböző környezetekben való konzisztens hivatkozást.
 
-3. **Van-e korlátozás arra vonatkozóan, hogy hányszor módosíthatom egy munkalap azonosítóját?**
-   - Nincs szigorú korlátozás, de az ütközések elkerülése érdekében ügyeljen arra, hogy az azonosítók egyediek maradjanak a munkafüzeten belül.
+**Módosíthatom egyszerre több munkalap TabId-jét?**  
+Igen, menj végig a munkalapgyűjteményen, és módosítsd mindegyiket `TabId` szükség szerint.
 
-4. **Mi van, ha hibát tapasztalok a TabIds módosításakor?**
-   - Ellenőrizze az érvénytelen értékeket vagy a fájlelérési úttal kapcsolatos problémákat, és győződjön meg arról, hogy a környezete megfelelően van beállítva a szükséges függőségekkel.
+**Van-e korlátozás arra vonatkozóan, hogy hányszor módosíthatom egy munkalap azonosítóját?**  
+Nincs szigorú korlátozás, de az ütközések elkerülése érdekében ügyeljen arra, hogy az azonosítók egyediek maradjanak a munkafüzeten belül.
 
-5. **Hogyan kezelhetek nagyméretű Excel fájlokat hatékonyan az Aspose.Cells segítségével?**
-   - Használja az Aspose.Cells által biztosított memóriahatékony metódusokat, és kerülje a több munkafüzet egyidejű megnyitását.
+**Mi van, ha hibát tapasztalok a TabIds módosításakor?**  
+Ellenőrizze az érvénytelen értékeket vagy a fájlelérési úttal kapcsolatos problémákat, és győződjön meg arról, hogy a környezete megfelelően van beállítva a szükséges függőségekkel.
+
+**Hogyan kezelhetek nagyméretű Excel fájlokat hatékonyan az Aspose.Cells segítségével?**  
+Használja az Aspose.Cells által biztosított memóriahatékony metódusokat, és kerülje a több munkafüzet egyidejű megnyitását.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

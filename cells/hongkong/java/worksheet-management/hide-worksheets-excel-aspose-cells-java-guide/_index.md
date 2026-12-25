@@ -120,16 +120,21 @@ workbook.save(outDir + "/HideUnhideWorksheet_out.xls");
 - 探索 Aspose.Cells 文件以釋放更多潛力。
 
 ## 常見問題部分
-1. **如何安裝 Aspose.Cells for Java？**
-   - 使用 Maven 或 Gradle 新增依賴項，或從下載 JAR 文件 [Aspose 下載](https://releases。aspose.com/cells/java/).
-2. **我可以一次隱藏多個工作表嗎？**
-   - 是的，循環 `WorksheetCollection` 並申請 `setVisible(false)` 對每個人。
-3. **我可以將工作簿儲存為哪些格式？**
-   - Aspose.Cells 支援各種格式，如 XLSX、PDF、CSV 等。
-4. **我是否需要所有功能的授權？**
-   - 免費試用或臨時許可證允許存取大多數功能；但是，某些高級功能需要付費許可。
-5. **如何解決工作簿載入問題？**
-   - 確保檔案路徑正確且可存取。檢查系統的讀取權限。
+
+**如何安裝 Aspose.Cells for Java？**  
+使用 Maven 或 Gradle 新增依賴項，或從下載 JAR 文件 [Aspose 下載](https://releases。aspose.com/cells/java/).
+
+**我可以一次隱藏多個工作表嗎？**  
+是的，循環 `WorksheetCollection` 並申請 `setVisible(false)` 對每個人。
+
+**我可以將工作簿儲存為哪些格式？**  
+Aspose.Cells 支援各種格式，如 XLSX、PDF、CSV 等。
+
+**我是否需要所有功能的授權？**  
+免費試用或臨時許可證允許存取大多數功能；但是，某些高級功能需要付費許可。
+
+**如何解決工作簿載入問題？**  
+確保檔案路徑正確且可存取。檢查系統的讀取權限。
 
 ## 資源
 - [Aspose.Cells文檔](https://reference.aspose.com/cells/java/)

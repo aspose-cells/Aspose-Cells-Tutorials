@@ -144,20 +144,20 @@ Försök att implementera den här lösningen i ditt nästa projekt och förbät
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Cells för Java?**
-   - Det är ett kraftfullt bibliotek som möjliggör filformatkonverteringar, inklusive Excel till PDF, med avancerade alternativ som tillgänglighetsefterlevnad.
+**Vad är Aspose.Cells för Java?**  
+Det är ett kraftfullt bibliotek som möjliggör filformatkonverteringar, inklusive Excel till PDF, med avancerade alternativ som tillgänglighetsefterlevnad.
 
-2. **Hur hanterar jag stora filer effektivt med Aspose.Cells?**
-   - Öka din JVM:s minnesallokering och använd effektiva datastrukturer för att hantera resurser effektivt.
+**Hur hanterar jag stora filer effektivt med Aspose.Cells?**  
+Öka din JVM:s minnesallokering och använd effektiva datastrukturer för att hantera resurser effektivt.
 
-3. **Kan jag anpassa utdata-PDF:en ytterligare?**
-   - Ja, `PdfSaveOptions` erbjuder ett brett utbud av inställningar för att justera utdata, från efterlevnadsnivåer till krypteringsalternativ.
+**Kan jag anpassa utdata-PDF:en ytterligare?**  
+Ja, `PdfSaveOptions` erbjuder ett brett utbud av inställningar för att justera utdata, från efterlevnadsnivåer till krypteringsalternativ.
 
-4. **Finns det support om jag stöter på problem under implementeringen?**
-   - Aspose tillhandahåller omfattande dokumentation och ett communityforum för felsökning och rådgivning.
+**Finns det support om jag stöter på problem under implementeringen?**  
+Aspose tillhandahåller omfattande dokumentation och ett communityforum för felsökning och rådgivning.
 
-5. **Finns det några kostnader förknippade med att använda Aspose.Cells?**
-   - Även om det erbjuder en gratis provperiod kräver fortsatt användning att man köper en licens eller får en tillfällig licens för utvärderingsändamål.
+**Finns det några kostnader förknippade med att använda Aspose.Cells?**  
+Även om det erbjuder en gratis provperiod kräver fortsatt användning att man köper en licens eller får en tillfällig licens för utvärderingsändamål.
 
 ## Resurser
 - [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/java/)

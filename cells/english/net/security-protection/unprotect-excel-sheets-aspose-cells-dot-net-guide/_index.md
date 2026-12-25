@@ -153,16 +153,20 @@ By following this guide, you’ve learned how to efficiently unprotect Excel wor
 
 ## FAQ Section
 
-1. **What is Aspose.Cells?**
-   - A comprehensive library for Excel file manipulation in .NET environments.
-2. **Can I protect a worksheet after unprotecting it?**
-   - Yes, you can reapply protection using the `Protect` method with your desired parameters.
-3. **Do I need to specify a password when unprotecting a sheet?**
-   - If no password is set, you don’t need to provide one when calling `Unprotect()`.
-4. **What file formats does Aspose.Cells support?**
-   - It supports multiple Excel formats, including XLS and XLSX.
-5. **Where can I find documentation for advanced features?**
-   - Visit the [Aspose.Cells Documentation](https://reference.aspose.com/cells/net/) for detailed guides on additional functionalities.
+**What is Aspose.Cells?**  
+A comprehensive library for Excel file manipulation in .NET environments.
+
+**Can I protect a worksheet after unprotecting it?**  
+Yes, you can reapply protection using the `Protect` method with your desired parameters.
+
+**Do I need to specify a password when unprotecting a sheet?**  
+If no password is set, you don’t need to provide one when calling `Unprotect()`.
+
+**What file formats does Aspose.Cells support?**  
+It supports multiple Excel formats, including XLS and XLSX.
+
+**Where can I find documentation for advanced features?**  
+Visit the [Aspose.Cells Documentation](https://reference.aspose.com/cells/net/) for detailed guides on additional functionalities.
 
 ## Resources
 - **Documentation:** [Visit Here](https://reference.aspose.com/cells/net/)

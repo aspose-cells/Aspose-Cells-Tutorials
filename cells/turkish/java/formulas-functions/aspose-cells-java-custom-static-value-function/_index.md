@@ -170,5 +170,6 @@ Bu eğitimde, `AbstractCalculationEngine` Java için Aspose.Cells'de statik değ
 **Harekete geçirici mesaj:** Bu çözümü bir sonraki projenizde uygulamaya çalışın ve Excel işlem görevlerinizi ne kadar kolaylaştırabileceğini görün!
 
 ## SSS Bölümü
-1. **Java için Aspose.Cells nedir?**
-   - Geliştiricilerin Excel dosyalarını programlı bir şekilde oluşturmalarına, değiştirmelerine ve dönüştürmelerine olanak tanıyan bir kütüphane.
+
+**Java için Aspose.Cells nedir?**  
+Geliştiricilerin Excel dosyalarını programlı bir şekilde oluşturmalarına, değiştirmelerine ve dönüştürmelerine olanak tanıyan bir kütüphane.

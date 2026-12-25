@@ -141,20 +141,20 @@ Console.WriteLine("IdentifyCellsInNamedRange executed successfully.");
 
 ## 常見問題部分
 
-1. **Excel 中的命名範圍是什麼？**  
-   命名範圍是單元格或單元格群組的使用者定義名稱，使其更容易在公式和腳本中引用。
-   
-2. **我可以將 Aspose.Cells 與 .NET Core 應用程式一起使用嗎？**  
-   是的，Aspose.Cells 無縫支援 .NET Core/.NET 5+ 應用程式。
-   
-3. **如何使用 Aspose.Cells 處理大型 Excel 檔案？**  
-   使用高效的資料處理實踐，例如最小化記憶體使用量和優化文件讀取/寫入。
-   
-4. **是否可以使用 Aspose.Cells 修改命名範圍的屬性？**  
-   是的，您可以透過程式設計方式建立和更新命名範圍。
-   
-5. **在哪裡可以找到更多關於 Aspose.Cells for .NET 的資源？**  
-   訪問 [Aspose 文檔](https://reference.aspose.com/cells/net/) 或其支援論壇以獲取全面的指南和社群協助。
+**Excel 中的命名範圍是什麼？**  
+命名範圍是單元格或單元格群組的使用者定義名稱，使其更容易在公式和腳本中引用。
+
+**我可以將 Aspose.Cells 與 .NET Core 應用程式一起使用嗎？**  
+是的，Aspose.Cells 無縫支援 .NET Core/.NET 5+ 應用程式。
+
+**如何使用 Aspose.Cells 處理大型 Excel 檔案？**  
+使用高效的資料處理實踐，例如最小化記憶體使用量和優化文件讀取/寫入。
+
+**是否可以使用 Aspose.Cells 修改命名範圍的屬性？**  
+是的，您可以透過程式設計方式建立和更新命名範圍。
+
+**在哪裡可以找到更多關於 Aspose.Cells for .NET 的資源？**  
+訪問 [Aspose 文檔](https://reference.aspose.com/cells/net/) 或其支援論壇以獲取全面的指南和社群協助。
 
 ## 資源
 

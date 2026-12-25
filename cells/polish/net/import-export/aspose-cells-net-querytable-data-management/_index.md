@@ -140,20 +140,20 @@ Rozważ zapoznanie się z dodatkowymi funkcjami pakietu Aspose.Cells, takimi jak
 
 ## Sekcja FAQ
 
-1. **Jak poradzić sobie z błędami podczas ładowania pliku Excel?**
-   - Sprawdź, czy ścieżka do pliku jest prawidłowa i czy format pliku jest obsługiwany przez Aspose.Cells.
+**Jak poradzić sobie z błędami podczas ładowania pliku Excel?**  
+Sprawdź, czy ścieżka do pliku jest prawidłowa i czy format pliku jest obsługiwany przez Aspose.Cells.
 
-2. **Czy mogę modyfikować tabele zapytań zawierające inne źródła danych niż zapytania internetowe?**
-   - Tak, pod warunkiem, że są uznawane za `TableDataSourceType.QueryTable`.
+**Czy mogę modyfikować tabele zapytań zawierające inne źródła danych niż zapytania internetowe?**  
+Tak, pod warunkiem, że są uznawane za `TableDataSourceType.QueryTable`.
 
-3. **Co zrobić, jeśli moja tabela nie ma źródła danych QueryTable?**
-   - Sprawdź źródło swojego pliku Excel i przekonwertuj go, aby wykorzystać źródło oparte na zapytaniu.
+**Co zrobić, jeśli moja tabela nie ma źródła danych QueryTable?**  
+Sprawdź źródło swojego pliku Excel i przekonwertuj go, aby wykorzystać źródło oparte na zapytaniu.
 
-4. **Jak zagwarantować kompatybilność różnych wersji Aspose.Cells?**
-   - Zawsze odwołuj się do [oficjalna dokumentacja](https://reference.aspose.com/cells/net/) dla funkcji specyficznych dla danej wersji.
+**Jak zagwarantować kompatybilność różnych wersji Aspose.Cells?**  
+Zawsze odwołuj się do [oficjalna dokumentacja](https://reference.aspose.com/cells/net/) dla funkcji specyficznych dla danej wersji.
 
-5. **Czy mogę używać Aspose.Cells dla .NET z innymi językami programowania?**
-   - Chociaż niniejszy przewodnik skupia się na języku C#, Aspose.Cells oferuje również biblioteki dla języków Java, Python i innych.
+**Czy mogę używać Aspose.Cells dla .NET z innymi językami programowania?**  
+Chociaż niniejszy przewodnik skupia się na języku C#, Aspose.Cells oferuje również biblioteki dla języków Java, Python i innych.
 
 ## Zasoby
 

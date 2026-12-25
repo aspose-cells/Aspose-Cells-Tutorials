@@ -163,16 +163,21 @@ Az útmutató követésével megtanultad, hogyan oldhatod fel az oszlopok zárol
 Az Aspose.Cells képességeinek további felfedezéséhez érdemes lehet elmélyülni a fejlettebb funkciókban, mint például a diagramkészítés vagy a PDF-konvertálás. Alkalmazd ezeket a megoldásokat projektjeidben még ma!
 
 ## GYIK szekció
-1. **Hogyan oldhatok fel egy adott oszlop zárolását az összes helyett?**
-   - Módosítsa a ciklus feltételét úgy, hogy az indexeik alapján célozzon meg adott oszlopokat.
-2. **Alkalmazhatok feltételes formázást a cellák feloldásakor?**
-   - Igen, használd az Aspose.Cells gazdag stílusbeállításait a cellazár-feloldás mellett.
-3. **Milyen különbségek vannak a következők között: `ProtectionType` beállítások?**
-   - Minden típus más műveleteket korlátoz (pl. tartalom szerkesztése vs. sorok beszúrása).
-4. **Hogyan optimalizálhatom a memóriahasználatot nagyméretű munkafüzetek esetén?**
-   - Alkalmazzon lusta rakodási technikákat, és dobja ki a használaton kívüli tárgyakat.
-5. **Van mód a védelem alkalmazására a cellastílusok módosítása nélkül?**
-   - Használd a `Protect` metódus közvetlenül a munkalap objektumokon, megkerülve a stílusváltozásokat.
+
+**Hogyan oldhatok fel egy adott oszlop zárolását az összes helyett?**  
+Módosítsa a ciklus feltételét úgy, hogy az indexeik alapján célozzon meg adott oszlopokat.
+
+**Alkalmazhatok feltételes formázást a cellák feloldásakor?**  
+Igen, használd az Aspose.Cells gazdag stílusbeállításait a cellazár-feloldás mellett.
+
+**Milyen különbségek vannak a következők között: `ProtectionType` beállítások?**  
+Minden típus más műveleteket korlátoz (pl. tartalom szerkesztése vs. sorok beszúrása).
+
+**Hogyan optimalizálhatom a memóriahasználatot nagyméretű munkafüzetek esetén?**  
+Alkalmazzon lusta rakodási technikákat, és dobja ki a használaton kívüli tárgyakat.
+
+**Van mód a védelem alkalmazására a cellastílusok módosítása nélkül?**  
+Használd a `Protect` metódus közvetlenül a munkalap objektumokon, megkerülve a stílusváltozásokat.
 
 ## Erőforrás
 További olvasmányokért és forrásokért:

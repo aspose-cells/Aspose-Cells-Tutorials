@@ -142,20 +142,20 @@ Pronto para experimentar? Comece a implementar essas técnicas em seus projetos 
 
 ## Seção de perguntas frequentes
 
-1. **Qual é a principal vantagem de usar `MinimumSize` otimização para PDFs?**
-   Ele reduz o tamanho do arquivo, facilitando o armazenamento e o compartilhamento de grandes documentos do Excel como PDFs.
+**Qual é a principal vantagem de usar `MinimumSize` otimização para PDFs?**  
+Ele reduz o tamanho do arquivo, facilitando o armazenamento e o compartilhamento de grandes documentos do Excel como PDFs.
 
-2. **Como obtenho uma licença temporária para o Aspose.Cells?**
-   Você pode solicitar uma licença temporária no site oficial para testar todos os recursos antes da compra.
+**Como obtenho uma licença temporária para o Aspose.Cells?**  
+Você pode solicitar uma licença temporária no site oficial para testar todos os recursos antes da compra.
 
-3. **Posso personalizar outros aspectos da saída PDF além do tamanho?**
-   Sim, você pode ajustar as configurações de qualidade e incluir opções adicionais, como incorporar fontes ou definir permissões de segurança.
+**Posso personalizar outros aspectos da saída PDF além do tamanho?**  
+Sim, você pode ajustar as configurações de qualidade e incluir opções adicionais, como incorporar fontes ou definir permissões de segurança.
 
-4. **E se meu processo de conversão falhar?**
-   Verifique os caminhos dos arquivos, garanta que as dependências estejam instaladas corretamente e verifique as configurações do ambiente.
+**E se meu processo de conversão falhar?**  
+Verifique os caminhos dos arquivos, garanta que as dependências estejam instaladas corretamente e verifique as configurações do ambiente.
 
-5. **O Aspose.Cells for .NET é adequado para aplicativos de nível empresarial?**
-   Com certeza, ele foi criado para lidar com grandes volumes de dados de forma eficiente em um ambiente de produção.
+**O Aspose.Cells for .NET é adequado para aplicativos de nível empresarial?**  
+Com certeza, ele foi criado para lidar com grandes volumes de dados de forma eficiente em um ambiente de produção.
 
 ## Recursos
 - [Documentação do Aspose.Cells](https://reference.aspose.com/cells/net/)

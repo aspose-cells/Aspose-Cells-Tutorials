@@ -133,16 +133,21 @@ Console.WriteLine("HtmlExportFrameScripts executed successfully.");
 ## 常见问题解答部分
 
 ### 常见问题
-1. **如何获得 Aspose.Cells 的临时许可证？**
-   - 访问 [临时许可证页面](https://purchase.aspose.com/temporary-license/) 在 Aspose 的网站上。
-2. **我可以一次导出多个 Excel 文件吗？**
-   - 是的，循环遍历文件集合并将相同的逻辑应用于每个工作簿。
-3. **如果我的输出 HTML 不符合预期，我该怎么办？**
-   - 验证 `ExportFrameScriptsAndProperties` 设置为 false 并检查目录路径是否有错误。
-4. **使用 Aspose.Cells for .NET 有什么限制吗？**
-   - 虽然功能强大，但请确保您查看库的文档以了解具体功能的限制。
-5. **如何将该解决方案集成到更大的应用程序中？**
-   - 考虑将您的逻辑封装在服务类中并通过依赖注入进行集成。
+
+**如何获得 Aspose.Cells 的临时许可证？**  
+访问 [临时许可证页面](https://purchase.aspose.com/temporary-license/) 在 Aspose 的网站上。
+
+**我可以一次导出多个 Excel 文件吗？**  
+是的，循环遍历文件集合并将相同的逻辑应用于每个工作簿。
+
+**如果我的输出 HTML 不符合预期，我该怎么办？**  
+验证 `ExportFrameScriptsAndProperties` 设置为 false 并检查目录路径是否有错误。
+
+**使用 Aspose.Cells for .NET 有什么限制吗？**  
+虽然功能强大，但请确保您查看库的文档以了解具体功能的限制。
+
+**如何将该解决方案集成到更大的应用程序中？**  
+考虑将您的逻辑封装在服务类中并通过依赖注入进行集成。
 
 ## 资源
 - [Aspose.Cells文档](https://reference.aspose.com/cells/net/)

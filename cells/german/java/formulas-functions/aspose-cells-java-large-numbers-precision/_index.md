@@ -126,16 +126,21 @@ In diesem Tutorial haben Sie gelernt, wie Sie Aspose.Cells für Java verwenden, 
 Um weiter zu erkunden, was Aspose.Cells zu bieten hat, sollten Sie mit verschiedenen Funktionen und Konfigurationen experimentieren.
 
 ## FAQ-Bereich
-1. **Was ist die maximale Zahlengröße, die Aspose.Cells verarbeiten kann?**
-   - Aspose.Cells verarbeitet standardmäßig sehr große Zahlen, solange sie in Javas `BigDecimal` Grenzen.
-2. **Wie stelle ich die Kompatibilität zwischen verschiedenen Systemen sicher?**
-   - Verwenden Sie immer die neueste Version von Aspose.Cells, um plattformübergreifende Funktionen und Updates zu nutzen.
-3. **Kann ich HTML mit komplexen Strukturen konvertieren?**
-   - Ja, Aspose.Cells unterstützt verschiedene HTML-Strukturen, aber stellen Sie sicher, dass Ihre `HtmlLoadOptions` sind entsprechend konfiguriert.
-4. **Was passiert, wenn beim Verarbeiten großer Dateien Speicherprobleme auftreten?**
-   - Passen Sie die Heap-Größeneinstellungen von Java an oder verwenden Sie Streaming-Optionen, um Daten in kleineren Blöcken zu verarbeiten.
-5. **Gibt es Unterstützung für andere Dateiformate außer Excel und HTML?**
-   - Ja, Aspose.Cells unterstützt eine Vielzahl von Dateiformaten, darunter CSV, PDF und mehr.
+
+**Was ist die maximale Zahlengröße, die Aspose.Cells verarbeiten kann?**  
+Aspose.Cells verarbeitet standardmäßig sehr große Zahlen, solange sie in Javas `BigDecimal` Grenzen.
+
+**Wie stelle ich die Kompatibilität zwischen verschiedenen Systemen sicher?**  
+Verwenden Sie immer die neueste Version von Aspose.Cells, um plattformübergreifende Funktionen und Updates zu nutzen.
+
+**Kann ich HTML mit komplexen Strukturen konvertieren?**  
+Ja, Aspose.Cells unterstützt verschiedene HTML-Strukturen, aber stellen Sie sicher, dass Ihre `HtmlLoadOptions` sind entsprechend konfiguriert.
+
+**Was passiert, wenn beim Verarbeiten großer Dateien Speicherprobleme auftreten?**  
+Passen Sie die Heap-Größeneinstellungen von Java an oder verwenden Sie Streaming-Optionen, um Daten in kleineren Blöcken zu verarbeiten.
+
+**Gibt es Unterstützung für andere Dateiformate außer Excel und HTML?**  
+Ja, Aspose.Cells unterstützt eine Vielzahl von Dateiformaten, darunter CSV, PDF und mehr.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose.Cells Java-Referenz](https://reference.aspose.com/cells/java/)

@@ -112,16 +112,21 @@ Siguiendo este tutorial, ha aprendido a crear y configurar libros de trabajo con
 **Intente implementar estas técnicas** ¡En sus proyectos hoy, y desbloquee todo el potencial de manejar grandes conjuntos de datos con facilidad!
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo administro la configuración de memoria para múltiples hojas de trabajo?**
-   - Aplicar `MEMORY_PREFERENCE` individualmente a la colección de celdas de cada hoja de trabajo como se muestra arriba.
-2. **¿Cuál es la mejor práctica para manejar hojas de cálculo muy grandes?**
-   - Utilice las API de transmisión y configure la preferencia de memoria del libro de trabajo para optimizar el uso de recursos.
-3. **¿Puedo cambiar entre diferentes configuraciones de memoria de forma dinámica?**
-   - Sí, ajusta el `MemorySetting` basado en las necesidades actuales de procesamiento de datos de su aplicación.
-4. **¿Qué pasa si mi aplicación aún experimenta problemas de rendimiento?**
-   - Revise la asignación de recursos, optimice las operaciones de datos y considere actualizar su hardware para obtener un mejor rendimiento.
-5. **¿Dónde puedo encontrar documentación más detallada sobre las características de Aspose.Cells?**
-   - Visita [Documentación de Aspose.Cells](https://reference.aspose.com/cells/java/) para guías completas y referencias API.
+
+**¿Cómo administro la configuración de memoria para múltiples hojas de trabajo?**  
+Aplicar `MEMORY_PREFERENCE` individualmente a la colección de celdas de cada hoja de trabajo como se muestra arriba.
+
+**¿Cuál es la mejor práctica para manejar hojas de cálculo muy grandes?**  
+Utilice las API de transmisión y configure la preferencia de memoria del libro de trabajo para optimizar el uso de recursos.
+
+**¿Puedo cambiar entre diferentes configuraciones de memoria de forma dinámica?**  
+Sí, ajusta el `MemorySetting` basado en las necesidades actuales de procesamiento de datos de su aplicación.
+
+**¿Qué pasa si mi aplicación aún experimenta problemas de rendimiento?**  
+Revise la asignación de recursos, optimice las operaciones de datos y considere actualizar su hardware para obtener un mejor rendimiento.
+
+**¿Dónde puedo encontrar documentación más detallada sobre las características de Aspose.Cells?**  
+Visita [Documentación de Aspose.Cells](https://reference.aspose.com/cells/java/) para guías completas y referencias API.
 
 ## Recursos
 - **Documentación:** [Guía completa](https://reference.aspose.com/cells/java/)

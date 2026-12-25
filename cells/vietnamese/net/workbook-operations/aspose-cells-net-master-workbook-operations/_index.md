@@ -123,16 +123,21 @@ Trong suốt hướng dẫn này, chúng tôi đã khám phá cách Aspose.Cells
 **Các bước tiếp theo:** Khám phá các tính năng bổ sung như tùy chọn xuất dữ liệu hoặc thao tác kiểu để tận dụng tối đa sức mạnh của Aspose.Cells.
 
 ## Phần Câu hỏi thường gặp
-1. **Sự khác biệt giữa giấy phép tạm thời và giấy phép mua đầy đủ là gì?**
-   - Giấy phép tạm thời cho phép thử nghiệm mở rộng với quyền truy cập đầy đủ tính năng, trong khi giấy phép đã mua hỗ trợ sử dụng sản xuất mà không giới hạn thời gian.
-2. **Tôi có thể tải nhiều bảng tính cùng lúc không?**
-   - Có, nhưng hãy chú ý đến việc sử dụng bộ nhớ. Mỗi `Workbook` trường hợp này tiêu thụ tài nguyên.
-3. **Làm thế nào tôi có thể theo dõi tiền lệ cho toàn bộ phạm vi thay vì một ô riêng lẻ?**
-   - Sử dụng `GetPrecedents()` phương pháp trên mỗi ô trong phạm vi mong muốn của bạn hoặc lặp lại các ô theo chương trình.
-4. **Nếu bảng tính của tôi không tải đúng cách thì sao?**
-   - Đảm bảo đường dẫn tệp là chính xác và bạn có đủ quyền để đọc tệp. Ngoài ra, hãy kiểm tra các vấn đề về khả năng tương thích với các phiên bản Excel.
-5. **Aspose.Cells .NET có phù hợp cho các ứng dụng doanh nghiệp quy mô lớn không?**
-   - Có, khả năng tối ưu hóa hiệu suất và bộ tính năng phong phú khiến nó trở nên lý tưởng cho các dự án cấp doanh nghiệp đòi hỏi khả năng xử lý dữ liệu mạnh mẽ.
+
+**Sự khác biệt giữa giấy phép tạm thời và giấy phép mua đầy đủ là gì?**  
+Giấy phép tạm thời cho phép thử nghiệm mở rộng với quyền truy cập đầy đủ tính năng, trong khi giấy phép đã mua hỗ trợ sử dụng sản xuất mà không giới hạn thời gian.
+
+**Tôi có thể tải nhiều bảng tính cùng lúc không?**  
+Có, nhưng hãy chú ý đến việc sử dụng bộ nhớ. Mỗi `Workbook` trường hợp này tiêu thụ tài nguyên.
+
+**Làm thế nào tôi có thể theo dõi tiền lệ cho toàn bộ phạm vi thay vì một ô riêng lẻ?**  
+Sử dụng `GetPrecedents()` phương pháp trên mỗi ô trong phạm vi mong muốn của bạn hoặc lặp lại các ô theo chương trình.
+
+**Nếu bảng tính của tôi không tải đúng cách thì sao?**  
+Đảm bảo đường dẫn tệp là chính xác và bạn có đủ quyền để đọc tệp. Ngoài ra, hãy kiểm tra các vấn đề về khả năng tương thích với các phiên bản Excel.
+
+**Aspose.Cells .NET có phù hợp cho các ứng dụng doanh nghiệp quy mô lớn không?**  
+Có, khả năng tối ưu hóa hiệu suất và bộ tính năng phong phú khiến nó trở nên lý tưởng cho các dự án cấp doanh nghiệp đòi hỏi khả năng xử lý dữ liệu mạnh mẽ.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/)

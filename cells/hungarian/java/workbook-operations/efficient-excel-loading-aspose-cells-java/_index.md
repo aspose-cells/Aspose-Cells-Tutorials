@@ -129,16 +129,21 @@ Most már megtanultad, hogyan használhatod az Aspose.Cells for Java-t Excel-fá
 Készen állsz az indulásra? Próbáld ki ezt a megoldást a következő Java projektedben!
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells Java-hoz?**
-   - Az Aspose.Cells egy hatékony függvénykönyvtár, amely lehetővé teszi a fejlesztők számára, hogy programozottan dolgozzanak Excel-fájlokkal, kiterjedt adatkezelési képességeket kínálva.
-2. **Ingyenesen használhatom az Aspose.Cells-t?**
-   - Igen, ingyenes próbaverzióval kezdheted, és ideiglenes licencet kérhetsz, hogy korlátozások nélkül felfedezhesd a funkcióit.
-3. **Hogyan zárhatok ki bizonyos elemeket, például diagramokat egy Excel fájl betöltésekor?**
-   - Használat `LoadDataFilterOptions` együtt a `setLoadDataFilterOptions` metódus annak megadására, hogy az Excel fájl mely részeit kell betölteni vagy figyelmen kívül hagyni.
-4. **Milyen gyakori problémák merülnek fel az Aspose.Cells Java-ban való használata során?**
-   - Gyakori problémák lehetnek a helytelen könyvtárverziók, a helytelenül konfigurált elérési utak és a nem megfelelő licencbeállítások. Győződjön meg arról, hogy a környezete megfelelően van beállítva, és szükség esetén tekintse meg a dokumentációt.
-5. **Hogyan optimalizálhatom a teljesítményt nagy Excel fájlok feldolgozásakor?**
-   - Zárd ki a felesleges elemeket, például a diagramokat, hogy csökkentsd a memóriahasználatot, hatékonyan kezeld az erőforrásokat, és a jobb kezelhetőség érdekében érdemes lehet a feladatokat kisebb folyamatokra bontani.
+
+**Mi az Aspose.Cells Java-hoz?**  
+Az Aspose.Cells egy hatékony függvénykönyvtár, amely lehetővé teszi a fejlesztők számára, hogy programozottan dolgozzanak Excel-fájlokkal, kiterjedt adatkezelési képességeket kínálva.
+
+**Ingyenesen használhatom az Aspose.Cells-t?**  
+Igen, ingyenes próbaverzióval kezdheted, és ideiglenes licencet kérhetsz, hogy korlátozások nélkül felfedezhesd a funkcióit.
+
+**Hogyan zárhatok ki bizonyos elemeket, például diagramokat egy Excel fájl betöltésekor?**  
+Használat `LoadDataFilterOptions` együtt a `setLoadDataFilterOptions` metódus annak megadására, hogy az Excel fájl mely részeit kell betölteni vagy figyelmen kívül hagyni.
+
+**Milyen gyakori problémák merülnek fel az Aspose.Cells Java-ban való használata során?**  
+Gyakori problémák lehetnek a helytelen könyvtárverziók, a helytelenül konfigurált elérési utak és a nem megfelelő licencbeállítások. Győződjön meg arról, hogy a környezete megfelelően van beállítva, és szükség esetén tekintse meg a dokumentációt.
+
+**Hogyan optimalizálhatom a teljesítményt nagy Excel fájlok feldolgozásakor?**  
+Zárd ki a felesleges elemeket, például a diagramokat, hogy csökkentsd a memóriahasználatot, hatékonyan kezeld az erőforrásokat, és a jobb kezelhetőség érdekében érdemes lehet a feladatokat kisebb folyamatokra bontani.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

@@ -179,20 +179,20 @@ Throughout this tutorial, you've learned how to create directories, set up a new
 
 ## FAQ Section
 
-1. **Can I apply multiple validation rules to a single cell?**
-   - Yes, you can add different validations using separate `Validation` objects within the same worksheet.
-   
-2. **Is it possible to validate data across multiple worksheets in one workbook?**
-   - Absolutely! Access each sheet via its index or name and apply the necessary validations individually.
+**Can I apply multiple validation rules to a single cell?**  
+Yes, you can add different validations using separate `Validation` objects within the same worksheet.
 
-3. **How do I handle exceptions when a validation rule is violated?**
-   - Use try-catch blocks around your code to catch specific Aspose.Cells exceptions, providing user feedback accordingly.
-   
-4. **What should I do if my workbook doesn't save correctly?**
-   - Ensure all paths are valid and check for permission issues. If problems persist, verify that you're using a compatible file format.
+**Is it possible to validate data across multiple worksheets in one workbook?**  
+Absolutely! Access each sheet via its index or name and apply the necessary validations individually.
 
-5. **Can Aspose.Cells handle Excel files with complex formulas?**
-   - Yes, it fully supports formula evaluation and manipulation within Excel workbooks.
+**How do I handle exceptions when a validation rule is violated?**  
+Use try-catch blocks around your code to catch specific Aspose.Cells exceptions, providing user feedback accordingly.
+
+**What should I do if my workbook doesn't save correctly?**  
+Ensure all paths are valid and check for permission issues. If problems persist, verify that you're using a compatible file format.
+
+**Can Aspose.Cells handle Excel files with complex formulas?**  
+Yes, it fully supports formula evaluation and manipulation within Excel workbooks.
 
 ## Resources
 

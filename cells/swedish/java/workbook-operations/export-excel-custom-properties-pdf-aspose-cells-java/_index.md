@@ -131,20 +131,21 @@ Du har lärt dig hur du exporterar anpassade egenskaper från en Excel-fil till 
 **Nästa steg**Experimentera med andra Aspose.Cells-funktioner för att utöka dina Java-applikationers möjligheter.
 
 ## FAQ-sektion
-1. **Vad är skillnaden mellan anpassade egenskaper i Excel och standardegenskaper?**
-   - Anpassade egenskaper är användardefinierade metadatafält som läggs till för specifik information, medan standardegenskaper inkluderar inbyggda detaljer som författare och titel.
-   
-2. **Hur kan jag hantera stora Excel-filer effektivt med Aspose.Cells?**
-   - Använd minneshanteringstekniker, som att omedelbart kassera föremål, för att förhindra överdriven minnesanvändning.
 
-3. **Kan jag exportera anpassade egenskaper med hjälp av en testversion av Aspose.Cells?**
-   - Ja, men vissa funktioner kan vara begränsade utan att en giltig licensfil tillämpas.
+**Vad är skillnaden mellan anpassade egenskaper i Excel och standardegenskaper?**  
+Anpassade egenskaper är användardefinierade metadatafält som läggs till för specifik information, medan standardegenskaper inkluderar inbyggda detaljer som författare och titel.
 
-4. **Vilka är fördelarna med att exportera Excel-metadata till PDF?**
-   - Den tillhandahåller ett icke-redigerbart format för delning och arkivering av metadata, vilket säkerställer enhetlighet över olika plattformar.
+**Hur kan jag hantera stora Excel-filer effektivt med Aspose.Cells?**  
+Använd minneshanteringstekniker, som att omedelbart kassera föremål, för att förhindra överdriven minnesanvändning.
 
-5. **Är det möjligt att automatisera den här processen i batchläge?**
-   - Absolut! Du kan skripta dessa steg i Java för att hantera flera filer programmatiskt.
+**Kan jag exportera anpassade egenskaper med hjälp av en testversion av Aspose.Cells?**  
+Ja, men vissa funktioner kan vara begränsade utan att en giltig licensfil tillämpas.
+
+**Vilka är fördelarna med att exportera Excel-metadata till PDF?**  
+Den tillhandahåller ett icke-redigerbart format för delning och arkivering av metadata, vilket säkerställer enhetlighet över olika plattformar.
+
+**Är det möjligt att automatisera den här processen i batchläge?**  
+Absolut! Du kan skripta dessa steg i Java för att hantera flera filer programmatiskt.
 
 ## Resurser
 - [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/java/)

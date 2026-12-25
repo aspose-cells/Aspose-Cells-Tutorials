@@ -165,9 +165,12 @@ Per ottimizzare le prestazioni:
 Seguendo questa guida, hai imparato a creare, configurare e personalizzare grafici a torta in Excel utilizzando Aspose.Cells per Java. Questa potente libreria consente agli sviluppatori di integrare perfettamente funzionalità avanzate di fogli di calcolo nelle loro applicazioni Java.
 Per approfondire ulteriormente, valuta la possibilità di approfondire altri tipi di grafici o di ampliare le tue capacità di manipolazione dei dati con le funzionalità aggiuntive offerte da Aspose.Cells.
 ## Sezione FAQ
-1. **Posso usare Aspose.Cells gratuitamente?**
-   - Sì, è disponibile una prova gratuita. Per accedere a tutte le funzionalità senza limitazioni, è possibile richiedere una licenza temporanea.
-2. **È possibile creare altri tipi di grafici utilizzando Aspose.Cells?**
-   - Assolutamente! Puoi creare grafici a barre, grafici a linee e altro ancora regolando il `ChartType`.
-3. **Come posso gestire grandi set di dati in Excel con Java?**
-   - Utilizzare tecniche di caricamento dati efficienti e valutare lo streaming per file di grandi dimensioni.
+
+**Posso usare Aspose.Cells gratuitamente?**  
+Sì, è disponibile una prova gratuita. Per accedere a tutte le funzionalità senza limitazioni, è possibile richiedere una licenza temporanea.
+
+**È possibile creare altri tipi di grafici utilizzando Aspose.Cells?**  
+Assolutamente! Puoi creare grafici a barre, grafici a linee e altro ancora regolando il `ChartType`.
+
+**Come posso gestire grandi set di dati in Excel con Java?**  
+Utilizzare tecniche di caricamento dati efficienti e valutare lo streaming per file di grandi dimensioni.

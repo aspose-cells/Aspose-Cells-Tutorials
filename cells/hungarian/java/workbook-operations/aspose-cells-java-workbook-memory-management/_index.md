@@ -166,16 +166,20 @@ Javasoljuk, hogy vizsgálja meg jobban ezeket a megoldásokat, és implementálj
 
 ## GYIK szekció
 
-1. **Az Aspose.Cells működik más fájlformátumokkal?**
-   Igen, számos formátumot támogat, beleértve a CSV-t, JSON-t, XML-t és egyebeket.
-2. **Van-e korlátozás a memóriában kezelhető munkafüzet méretére?**
-   Az egyetlen korlátozás a rendszer elérhető memóriája és a Java heap space konfigurációja.
-3. **Hogyan oldhatom meg az Aspose.Cells teljesítményproblémáit?**
-   Gondoskodjon a megfelelő memóriaelosztásról, és fontolja meg az alkalmazás profilalkotását szűk keresztmetszetek szempontjából.
-4. **Integrálható-e az Aspose.Cells felhőszolgáltatásokkal?**
-   Igen, különféle felhőalapú tárolási megoldásokkal együtt használható a zökkenőmentes fájlkezelés érdekében.
-5. **Milyen licencelési lehetőségek állnak rendelkezésre az Aspose.Cells-hez?**
-   A lehetőségek közé tartozik az ingyenes próbalicenc, az ideiglenes licencek kiértékeléshez és a kereskedelmi vásárlási csomagok.
+**Az Aspose.Cells működik más fájlformátumokkal?**  
+Igen, számos formátumot támogat, beleértve a CSV-t, JSON-t, XML-t és egyebeket.
+
+**Van-e korlátozás a memóriában kezelhető munkafüzet méretére?**  
+Az egyetlen korlátozás a rendszer elérhető memóriája és a Java heap space konfigurációja.
+
+**Hogyan oldhatom meg az Aspose.Cells teljesítményproblémáit?**  
+Gondoskodjon a megfelelő memóriaelosztásról, és fontolja meg az alkalmazás profilalkotását szűk keresztmetszetek szempontjából.
+
+**Integrálható-e az Aspose.Cells felhőszolgáltatásokkal?**  
+Igen, különféle felhőalapú tárolási megoldásokkal együtt használható a zökkenőmentes fájlkezelés érdekében.
+
+**Milyen licencelési lehetőségek állnak rendelkezésre az Aspose.Cells-hez?**  
+A lehetőségek közé tartozik az ingyenes próbalicenc, az ideiglenes licencek kiértékeléshez és a kereskedelmi vásárlási csomagok.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

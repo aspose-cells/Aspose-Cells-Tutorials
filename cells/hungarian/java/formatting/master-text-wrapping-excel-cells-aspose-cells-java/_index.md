@@ -149,20 +149,20 @@ Készen állsz arra, hogy ezt a tudást a gyakorlatba is átültesd? Kísérlete
 
 ## GYIK szekció
 
-1. **Mi a legjobb módja a cellaméretek dinamikus beállításának Java-ban, becsomagolt szöveggel az Aspose.Cells használatával?**
-   - Használat `autoFitRow` és `autoFitColumn` módszerek a méretek automatikus beállítására a tartalom alapján.
+**Mi a legjobb módja a cellaméretek dinamikus beállításának Java-ban, becsomagolt szöveggel az Aspose.Cells használatával?**  
+Használat `autoFitRow` és `autoFitColumn` módszerek a méretek automatikus beállítására a tartalom alapján.
 
-2. **Alkalmazhatok különböző stílusokat több cellában lévő tördelt szövegekre?**
-   - Igen, hozzon létre különféle stílusobjektumokat, és alkalmazza azokat egyenként szükség szerint.
+**Alkalmazhatok különböző stílusokat több cellában lévő tördelt szövegekre?**  
+Igen, hozzon létre különféle stílusobjektumokat, és alkalmazza azokat egyenként szükség szerint.
 
-3. **Hogyan kezelhetem a kivételeket, amikor Excel fájlt mentek az Aspose.Cells használatával Java-ban?**
-   - Használj try-catch blokkokat a `save` metódus az esetlegesen előforduló IOException-ök elkapására.
+**Hogyan kezelhetem a kivételeket, amikor Excel fájlt mentek az Aspose.Cells használatával Java-ban?**  
+Használj try-catch blokkokat a `save` metódus az esetlegesen előforduló IOException-ök elkapására.
 
-4. **Van mód a munkafüzet Aspose.Cells segítségével történő mentése előtt megtekinteni a változtatásokat?**
-   - Bár a közvetlen előnézet nem érhető el, a cellaértékeket és -stílusokat programozottan, mentés előtt ellenőrizheti.
+**Van mód a munkafüzet Aspose.Cells segítségével történő mentése előtt megtekinteni a változtatásokat?**  
+Bár a közvetlen előnézet nem érhető el, a cellaértékeket és -stílusokat programozottan, mentés előtt ellenőrizheti.
 
-5. **Feltételesen alkalmazható a szövegtörés a tartalom hosszától függően Java-ban az Aspose.Cells használatával?**
-   - Igen, olyan logika alkalmazása, amely ellenőrzi a tartalom hosszát, és ennek megfelelően alkalmazza a szövegkörnyezetet.
+**Feltételesen alkalmazható a szövegtörés a tartalom hosszától függően Java-ban az Aspose.Cells használatával?**  
+Igen, olyan logika alkalmazása, amely ellenőrzi a tartalom hosszát, és ennek megfelelően alkalmazza a szövegkörnyezetet.
 
 ## Erőforrás
 

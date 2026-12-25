@@ -111,16 +111,21 @@ foreach (var font in fonts)
 **後續步驟**：試著將這些知識應用到您自己的專案中，親眼見證其帶來的好處！
 
 ## 常見問題部分
-1. **什麼是 Aspose.Cells for .NET？**
-   - 一個全面的函式庫，用於在 .NET 應用程式中以程式設計方式操作 Excel 檔案。
-2. **我可以將 Aspose.Cells 與其他程式語言一起使用嗎？**
-   - 是的，Aspose 提供 Java、Python 等函式庫。查看他們的文檔以了解詳細資訊。
-3. **使用 Aspose.Cells 的系統需求是什麼？**
-   - 需要在您的機器上安裝相容的 .NET 環境（框架或核心）。
-4. **如何使用 Aspose.Cells 高效處理大型 Excel 檔案？**
-   - 利用節省記憶體的方法並在不需要時處理物件以優化效能。
-5. **是否支援隨字體一起提取圖像？**
-   - 是的，Aspose.Cells 提供了用於管理所有工作簿元素（包括映像）的廣泛功能。
+
+**什麼是 Aspose.Cells for .NET？**  
+一個全面的函式庫，用於在 .NET 應用程式中以程式設計方式操作 Excel 檔案。
+
+**我可以將 Aspose.Cells 與其他程式語言一起使用嗎？**  
+是的，Aspose 提供 Java、Python 等函式庫。查看他們的文檔以了解詳細資訊。
+
+**使用 Aspose.Cells 的系統需求是什麼？**  
+需要在您的機器上安裝相容的 .NET 環境（框架或核心）。
+
+**如何使用 Aspose.Cells 高效處理大型 Excel 檔案？**  
+利用節省記憶體的方法並在不需要時處理物件以優化效能。
+
+**是否支援隨字體一起提取圖像？**  
+是的，Aspose.Cells 提供了用於管理所有工作簿元素（包括映像）的廣泛功能。
 
 ## 資源
 - [Aspose.Cells文檔](https://reference.aspose.com/cells/net/)

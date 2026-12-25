@@ -172,20 +172,20 @@ Om verder te ontdekken wat Aspose.Cells te bieden heeft, kunt u zich verdiepen i
 
 ## FAQ-sectie
 
-1. **Kan ik HTML-opmaak gebruiken voor hele rijen of kolommen?**
-   - Hoewel afzonderlijke cellen HTML ondersteunen, kunt u stijlen op meerdere cellen toepassen met behulp van celbereiken.
+**Kan ik HTML-opmaak gebruiken voor hele rijen of kolommen?**  
+Hoewel afzonderlijke cellen HTML ondersteunen, kunt u stijlen op meerdere cellen toepassen met behulp van celbereiken.
 
-2. **Welke typen HTML-tags worden ondersteund door Aspose.Cells?**
-   - Basistekstopmaak en lettertype-eigenschappen zoals vet, cursief, onderstrepen, kleur en familie worden ondersteund.
+**Welke typen HTML-tags worden ondersteund door Aspose.Cells?**  
+Basistekstopmaak en lettertype-eigenschappen zoals vet, cursief, onderstrepen, kleur en familie worden ondersteund.
 
-3. **Is het mogelijk om cellen met opmaak samen te voegen in Excel?**
-   - Ja, u kunt cellen samenvoegen met behulp van de `Merge` op een celbereik uitvoeren voordat HTML-stijlen worden toegepast.
+**Is het mogelijk om cellen met opmaak samen te voegen in Excel?**  
+Ja, u kunt cellen samenvoegen met behulp van de `Merge` op een celbereik uitvoeren voordat HTML-stijlen worden toegepast.
 
-4. **Hoe kan ik grote Excel-bestanden efficiënt verwerken met Aspose.Cells?**
-   - Gebruik efficiënte gegevensverwerkingstechnieken en benut de geheugenoptimalisatiefuncties van Aspose.Cells voor grote werkmappen.
+**Hoe kan ik grote Excel-bestanden efficiënt verwerken met Aspose.Cells?**  
+Gebruik efficiënte gegevensverwerkingstechnieken en benut de geheugenoptimalisatiefuncties van Aspose.Cells voor grote werkmappen.
 
-5. **Kan ik voorwaardelijke opmaak toepassen op HTML-tekst in cellen?**
-   - Voorwaardelijke opmaak kan onafhankelijk van HTML-stijlen worden toegepast, zodat u beide effectief kunt gebruiken.
+**Kan ik voorwaardelijke opmaak toepassen op HTML-tekst in cellen?**  
+Voorwaardelijke opmaak kan onafhankelijk van HTML-stijlen worden toegepast, zodat u beide effectief kunt gebruiken.
 
 ## Bronnen
 

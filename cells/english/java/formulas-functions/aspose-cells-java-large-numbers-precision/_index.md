@@ -131,16 +131,21 @@ In this tutorial, you've learned how to use Aspose.Cells for Java to maintain pr
 To continue exploring what Aspose.Cells has to offer, consider experimenting with different features and configurations.
 
 ## FAQ Section
-1. **What is the maximum number size that Aspose.Cells can handle?**
-   - Aspose.Cells handles very large numbers by default as long as they fit within Java's `BigDecimal` limits.
-2. **How do I ensure compatibility across different systems?**
-   - Always use the latest version of Aspose.Cells to take advantage of cross-platform features and updates.
-3. **Can I convert HTML with complex structures?**
-   - Yes, Aspose.Cells supports various HTML structures, but ensure your `HtmlLoadOptions` are appropriately configured.
-4. **What if I encounter memory issues while processing large files?**
-   - Adjust Java's heap size settings or use streaming options to process data in smaller chunks.
-5. **Is there support for other file formats besides Excel and HTML?**
-   - Yes, Aspose.Cells supports a wide range of file formats including CSV, PDF, and more.
+
+**What is the maximum number size that Aspose.Cells can handle?**  
+Aspose.Cells handles very large numbers by default as long as they fit within Java's `BigDecimal` limits.
+
+**How do I ensure compatibility across different systems?**  
+Always use the latest version of Aspose.Cells to take advantage of cross-platform features and updates.
+
+**Can I convert HTML with complex structures?**  
+Yes, Aspose.Cells supports various HTML structures, but ensure your `HtmlLoadOptions` are appropriately configured.
+
+**What if I encounter memory issues while processing large files?**  
+Adjust Java's heap size settings or use streaming options to process data in smaller chunks.
+
+**Is there support for other file formats besides Excel and HTML?**  
+Yes, Aspose.Cells supports a wide range of file formats including CSV, PDF, and more.
 
 ## Resources
 - **Documentation**: [Aspose.Cells Java Reference](https://reference.aspose.com/cells/java/)

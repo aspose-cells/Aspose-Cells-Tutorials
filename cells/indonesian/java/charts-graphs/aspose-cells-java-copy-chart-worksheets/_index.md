@@ -174,18 +174,6 @@ Anda kini telah menguasai **how to copy chart** antara lembar kerja menggunakan 
 
 Siap menerapkan pengetahuan Anda? [Coba implementasikan solusi sekarang](https://reference.aspose.com/cells/java/).
 
-## Bagian FAQ
-1. **What is Aspose.Cells for Java used for?**  
-   - Ini adalah perpustakaan yang memungkinkan Anda membuat, memodifikasi, dan mengonversi file Excel secara programatis.  
-2. **Can I use Aspose.Cells in commercial applications?**  
-   - Ya, tetapi pastikan Anda memiliki lisensi yang sesuai.  
-3. **How do I handle large Excel files with Aspose.Cells?**  
-   - Gunakan teknik manajemen memori seperti membuang objek yang tidak terpakai.  
-4. **Is it possible to copy charts between workbooks?**  
-   - Meskipun tutorial ini membahas penyalinan dalam satu workbook, metode serupa dapat diterapkan untuk operasi antar‑workbook.  
-5. **What are the system requirements for using Aspose.Cells?**  
-   - SDK Java yang kompatibel dan IDE yang mendukung pengembangan Java.  
-
 ## Pertanyaan yang Sering Diajukan
 
 **Q: Does the `addCopy` method preserve chart formatting?**  
@@ -202,6 +190,21 @@ A: Ekspor diagram sebagai gambar menggunakan `chart.toImage()` lalu sisipkan ke 
 
 **Q: What Java versions are supported?**  
 A: Aspose.Cells untuk Java mendukung JDK 8 dan yang lebih baru.
+
+**Q: What is Aspose.Cells for Java used for?**  
+A: Ini adalah perpustakaan yang memungkinkan Anda membuat, memodifikasi, dan mengonversi file Excel secara programatis.  
+
+**Q: Can I use Aspose.Cells in commercial applications?**  
+A: Ya, tetapi pastikan Anda memiliki lisensi yang sesuai.  
+
+**Q: How do I handle large Excel files with Aspose.Cells?**  
+A: Gunakan teknik manajemen memori seperti membuang objek yang tidak terpakai.  
+
+**Q: Is it possible to copy charts between workbooks?**  
+A: Meskipun tutorial ini membahas penyalinan dalam satu workbook, metode serupa dapat diterapkan untuk operasi antar‑workbook.  
+
+**Q: What are the system requirements for using Aspose.Cells?**  
+A: SDK Java yang kompatibel dan IDE yang mendukung pengembangan Java.  
 
 ## Sumber Daya
 - [Dokumentasi Aspose.Cells](https://reference.aspose.com/cells/java/)

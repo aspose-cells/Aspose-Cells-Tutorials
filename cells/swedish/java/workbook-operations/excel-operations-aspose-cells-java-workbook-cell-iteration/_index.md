@@ -162,20 +162,21 @@ Vid det här laget bör du ha en gedigen förståelse för hur man laddar arbets
 Vi uppmuntrar dig att prova att implementera dessa lösningar i dina egna projekt!
 
 ## Vanliga frågor (H2)
-1. **Hur installerar jag Aspose.Cells för Java?**
-   - Du kan lägga till den via Maven eller Gradle som visas i installationsavsnittet.
 
-2. **Kan jag iterera över flera kalkylblad?**
-   - Ja, använd en loop för att komma åt varje kalkylblad och tillämpa celliterationsmetoder.
+**Hur installerar jag Aspose.Cells för Java?**  
+Du kan lägga till den via Maven eller Gradle som visas i installationsavsnittet.
 
-3. **Vilket är det bästa sättet att hantera stora Excel-filer?**
-   - Använd strömmande och effektiva minneshanteringstekniker.
+**Kan jag iterera över flera kalkylblad?**  
+Ja, använd en loop för att komma åt varje kalkylblad och tillämpa celliterationsmetoder.
 
-4. **Är Aspose.Cells Java gratis för kommersiellt bruk?**
-   - En testversion finns tillgänglig; du behöver en licens för kommersiell användning.
+**Vilket är det bästa sättet att hantera stora Excel-filer?**  
+Använd strömmande och effektiva minneshanteringstekniker.
 
-5. **Hur felsöker jag problem med celliteration?**
-   - Kontrollera dina intervalldefinitioner och se till att arbetsboken laddas korrekt.
+**Är Aspose.Cells Java gratis för kommersiellt bruk?**  
+En testversion finns tillgänglig; du behöver en licens för kommersiell användning.
+
+**Hur felsöker jag problem med celliteration?**  
+Kontrollera dina intervalldefinitioner och se till att arbetsboken laddas korrekt.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/cells/java/)

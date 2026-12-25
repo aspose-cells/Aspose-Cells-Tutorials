@@ -135,20 +135,20 @@ Aspose.Cells for .NET kullanarak bir Excel grafiğini SVG'ye nasıl dönüştür
 
 ## SSS Bölümü
 
-1. **SVG nedir?**
-   - SVG, Ölçeklenebilir Vektör Grafikleri anlamına gelir ve görüntülerin kalite kaybı olmadan ölçeklenmesini sağlayan bir formattır.
+**SVG nedir?**  
+SVG, Ölçeklenebilir Vektör Grafikleri anlamına gelir ve görüntülerin kalite kaybı olmadan ölçeklenmesini sağlayan bir formattır.
 
-2. **Birden fazla grafiği aynı anda dönüştürebilir miyim?**
-   - Evet, yinelemeyi deneyin `Charts` toplama ve dönüştürme mantığını her grafiğe uygulama.
+**Birden fazla grafiği aynı anda dönüştürebilir miyim?**  
+Evet, yinelemeyi deneyin `Charts` toplama ve dönüştürme mantığını her grafiğe uygulama.
 
-3. **Dönüştürme sırasında istisnaları nasıl ele alırım?**
-   - Olası hataları zarif bir şekilde yönetmek için kodunuzun etrafında try-catch blokları kullanın.
+**Dönüştürme sırasında istisnaları nasıl ele alırım?**  
+Olası hataları zarif bir şekilde yönetmek için kodunuzun etrafında try-catch blokları kullanın.
 
-4. **Aspose.Cells ticari kullanım için ücretsiz mi?**
-   - Deneme sürümü mevcut ancak ticari uygulamalar için lisans satın alınması gerekiyor.
+**Aspose.Cells ticari kullanım için ücretsiz mi?**  
+Deneme sürümü mevcut ancak ticari uygulamalar için lisans satın alınması gerekiyor.
 
-5. **Grafiklerimi hangi başka formatlarda kaydedebilirim?**
-   - Aspose.Cells PNG, JPEG, PDF vb. dahil olmak üzere çeşitli resim ve belge formatlarını destekler.
+**Grafiklerimi hangi başka formatlarda kaydedebilirim?**  
+Aspose.Cells PNG, JPEG, PDF vb. dahil olmak üzere çeşitli resim ve belge formatlarını destekler.
 
 ## Kaynaklar
 

@@ -172,16 +172,20 @@ Neste tutorial, exploramos como manipular texto dentro de formas no Excel usando
 
 ## Seção de perguntas frequentes
 
-1. **Como instalo o Aspose.Cells para Java?**
-   - Instale via Maven ou Gradle, conforme mostrado na seção de configuração.
-2. **Posso usar essa abordagem com formatos mais antigos do Excel?**
-   - Sim, o Aspose.Cells suporta vários formatos de arquivo, incluindo XLS e XLSX.
-3. **E se minhas formas se sobrepuserem após os ajustes de rotação do texto?**
-   - Ajuste as propriedades da forma manualmente para garantir que elas não se sobreponham.
-4. **Como posso girar o texto em um grau específico?**
-   - Usar `setRotationAngle` no `TextBody` para ajustes precisos de ângulo.
-5. **Há suporte disponível caso eu encontre problemas?**
-   - Sim, a Aspose oferece uma solução abrangente [apoiar](https://forum.aspose.com/c/cells/9).
+**Como instalo o Aspose.Cells para Java?**  
+Instale via Maven ou Gradle, conforme mostrado na seção de configuração.
+
+**Posso usar essa abordagem com formatos mais antigos do Excel?**  
+Sim, o Aspose.Cells suporta vários formatos de arquivo, incluindo XLS e XLSX.
+
+**E se minhas formas se sobrepuserem após os ajustes de rotação do texto?**  
+Ajuste as propriedades da forma manualmente para garantir que elas não se sobreponham.
+
+**Como posso girar o texto em um grau específico?**  
+Usar `setRotationAngle` no `TextBody` para ajustes precisos de ângulo.
+
+**Há suporte disponível caso eu encontre problemas?**  
+Sim, a Aspose oferece uma solução abrangente [apoiar](https://forum.aspose.com/c/cells/9).
 
 ## Recursos
 

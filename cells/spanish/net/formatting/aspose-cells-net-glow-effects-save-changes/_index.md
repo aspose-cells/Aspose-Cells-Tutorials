@@ -148,16 +148,21 @@ Para explorar más a fondo, considere profundizar en la extensa documentación A
 - Interactúe con la comunidad para obtener apoyo y nuevas ideas a través de foros.
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.Cells?**
-   - Una potente biblioteca .NET para trabajar con archivos Excel de forma programada, proporcionando funciones más allá de las disponibles en Excel.
-2. **¿Cómo puedo aplicar diferentes efectos visuales a las formas?**
-   - Más allá del brillo, explora propiedades como la sombra y el reflejo bajo la `Shape` clase.
-3. **¿Puede Aspose.Cells manejar archivos grandes de Excel de manera eficiente?**
-   - Sí, con prácticas adecuadas de gestión de memoria, maneja archivos grandes de manera eficaz.
-4. **¿Qué pasa si encuentro errores al guardar un libro de trabajo?**
-   - Asegúrese de que las rutas de los archivos sean correctas y de que tenga permisos de escritura en el directorio especificado.
-5. **¿Hay alguna forma de aplicar efectos de forma condicional?**
-   - Puede utilizar la lógica de C# para aplicar condiciones antes de modificar las propiedades de forma, mejorando la personalización.
+
+**¿Qué es Aspose.Cells?**  
+Una potente biblioteca .NET para trabajar con archivos Excel de forma programada, proporcionando funciones más allá de las disponibles en Excel.
+
+**¿Cómo puedo aplicar diferentes efectos visuales a las formas?**  
+Más allá del brillo, explora propiedades como la sombra y el reflejo bajo la `Shape` clase.
+
+**¿Puede Aspose.Cells manejar archivos grandes de Excel de manera eficiente?**  
+Sí, con prácticas adecuadas de gestión de memoria, maneja archivos grandes de manera eficaz.
+
+**¿Qué pasa si encuentro errores al guardar un libro de trabajo?**  
+Asegúrese de que las rutas de los archivos sean correctas y de que tenga permisos de escritura en el directorio especificado.
+
+**¿Hay alguna forma de aplicar efectos de forma condicional?**  
+Puede utilizar la lógica de C# para aplicar condiciones antes de modificar las propiedades de forma, mejorando la personalización.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/cells/net/)

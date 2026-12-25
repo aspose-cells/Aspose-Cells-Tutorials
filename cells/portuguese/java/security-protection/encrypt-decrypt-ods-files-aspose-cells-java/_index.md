@@ -145,16 +145,21 @@ Agora você aprendeu a criptografar e descriptografar arquivos ODS usando o Aspo
 **Próximos passos**: Experimente diferentes configurações e integre esses recursos aos seus projetos.
 
 ## Seção de perguntas frequentes
-1. **Posso usar isso com arquivos do Excel?**
-   - Sim, o Aspose.Cells suporta os formatos ODS e Excel.
-2. **E se a senha for perdida durante a descriptografia?**
-   - Sem a senha correta, você não poderá descriptografar o arquivo. Sempre armazene suas senhas com segurança.
-3. **Como a criptografia afeta o tamanho do arquivo?**
-   - A criptografia pode aumentar ligeiramente o tamanho do arquivo devido às camadas de segurança adicionais.
-4. **O Aspose.Cells é gratuito?**
-   - Uma versão de teste está disponível, mas para obter todos os recursos, considere comprar uma licença.
-5. **Quais são os requisitos do sistema?**
-   - Certifique-se de ter Java e um IDE compatível com as necessidades do seu projeto.
+
+**Posso usar isso com arquivos do Excel?**  
+Sim, o Aspose.Cells suporta os formatos ODS e Excel.
+
+**E se a senha for perdida durante a descriptografia?**  
+Sem a senha correta, você não poderá descriptografar o arquivo. Sempre armazene suas senhas com segurança.
+
+**Como a criptografia afeta o tamanho do arquivo?**  
+A criptografia pode aumentar ligeiramente o tamanho do arquivo devido às camadas de segurança adicionais.
+
+**O Aspose.Cells é gratuito?**  
+Uma versão de teste está disponível, mas para obter todos os recursos, considere comprar uma licença.
+
+**Quais são os requisitos do sistema?**  
+Certifique-se de ter Java e um IDE compatível com as necessidades do seu projeto.
 
 ## Recursos
 - **Documentação**: [Documentação do Aspose.Cells](https://reference.aspose.com/cells/java/)

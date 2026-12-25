@@ -172,16 +172,20 @@ Odkryj więcej funkcji Aspose.Cells, zagłębiając się w [dokumentacja](https:
 
 ## Sekcja FAQ
 
-1. **Jak rozpocząć pracę z Aspose.Cells dla Java?**
-   - Zacznij od skonfigurowania biblioteki w swoim projekcie za pomocą Maven lub Gradle, jak pokazano powyżej.
-2. **Czy mogę zastosować wiele stylów do komórki?**
-   - Tak, możesz ustawić różne właściwości stylu na `Style` obiekt przed zastosowaniem go do komórki.
-3. **Co zrobić, jeśli skoroszyt jest za duży, aby zmieścić go w pamięci?**
-   - Rozważ przetwarzanie danych w mniejszych porcjach lub optymalizację wykorzystania zasobów, biorąc pod uwagę kwestie wydajności opisane powyżej.
-4. **Czy istnieje możliwość przetestowania funkcji Aspose.Cells bez konieczności zakupu licencji?**
-   - Możesz uzyskać tymczasową licencję od [Strona internetowa Aspose](https://purchase.aspose.com/temporary-license/) aby ocenić jego pełne możliwości.
-5. **Czy mogę zintegrować Aspose.Cells z innymi bibliotekami lub frameworkami Java?**
-   - Tak, został zaprojektowany z myślą o kompatybilności i można go bezproblemowo zintegrować z różnymi aplikacjami opartymi na Javie.
+**Jak rozpocząć pracę z Aspose.Cells dla Java?**  
+Zacznij od skonfigurowania biblioteki w swoim projekcie za pomocą Maven lub Gradle, jak pokazano powyżej.
+
+**Czy mogę zastosować wiele stylów do komórki?**  
+Tak, możesz ustawić różne właściwości stylu na `Style` obiekt przed zastosowaniem go do komórki.
+
+**Co zrobić, jeśli skoroszyt jest za duży, aby zmieścić go w pamięci?**  
+Rozważ przetwarzanie danych w mniejszych porcjach lub optymalizację wykorzystania zasobów, biorąc pod uwagę kwestie wydajności opisane powyżej.
+
+**Czy istnieje możliwość przetestowania funkcji Aspose.Cells bez konieczności zakupu licencji?**  
+Możesz uzyskać tymczasową licencję od [Strona internetowa Aspose](https://purchase.aspose.com/temporary-license/) aby ocenić jego pełne możliwości.
+
+**Czy mogę zintegrować Aspose.Cells z innymi bibliotekami lub frameworkami Java?**  
+Tak, został zaprojektowany z myślą o kompatybilności i można go bezproblemowo zintegrować z różnymi aplikacjami opartymi na Javie.
 
 ## Zasoby
 - **Dokumentacja:** [Dokumentacja Aspose.Cells Java](https://reference.aspose.com/cells/java/)

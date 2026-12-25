@@ -145,16 +145,20 @@ En suivant ce guide, vous avez appris à charger un classeur Excel sans noms pr�
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Cells pour .NET ?**
-   - Une bibliothèque puissante pour gérer les fichiers Excel par programmation.
-2. **Comment exclure des plages nommées lors du chargement d'un fichier Excel ?**
-   - Utiliser `LoadFilter` avec `DefinedNames` définir sur faux.
-3. **Puis-je utiliser Aspose.Cells dans un projet commercial ?**
-   - Oui, mais vous avez besoin d’une licence valide pour une utilisation en production.
-4. **Quels sont les avantages de l’exclusion des noms définis des classeurs ?**
-   - Réduit les conflits potentiels et rationalise les tâches de traitement des données.
-5. **Comment optimiser les performances lors du chargement de fichiers Excel volumineux ?**
-   - Utilisez des options de chargement spécifiques pour limiter les données chargées et gérer efficacement les ressources.
+**Qu'est-ce qu'Aspose.Cells pour .NET ?**  
+Une bibliothèque puissante pour gérer les fichiers Excel par programmation.
+
+**Comment exclure des plages nommées lors du chargement d'un fichier Excel ?**  
+Utiliser `LoadFilter` avec `DefinedNames` définir sur faux.
+
+**Puis-je utiliser Aspose.Cells dans un projet commercial ?**  
+Oui, mais vous avez besoin d’une licence valide pour une utilisation en production.
+
+**Quels sont les avantages de l’exclusion des noms définis des classeurs ?**  
+Réduit les conflits potentiels et rationalise les tâches de traitement des données.
+
+**Comment optimiser les performances lors du chargement de fichiers Excel volumineux ?**  
+Utilisez des options de chargement spécifiques pour limiter les données chargées et gérer efficacement les ressources.
 
 ## Ressources
 

@@ -159,20 +159,20 @@ In diesem Tutorial haben Sie gelernt, wie Sie Excel-Slicer mit Aspose.Cells für
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Cells für .NET?**
-   - Eine leistungsstarke Bibliothek zur programmgesteuerten Verwaltung von Excel-Dateien in .NET-Umgebungen.
+**Was ist Aspose.Cells für .NET?**  
+Eine leistungsstarke Bibliothek zur programmgesteuerten Verwaltung von Excel-Dateien in .NET-Umgebungen.
 
-2. **Wie installiere ich Aspose.Cells für mein Projekt?**
-   - Verwenden Sie die .NET-CLI oder den Paket-Manager, um es als Abhängigkeit hinzuzufügen.
+**Wie installiere ich Aspose.Cells für mein Projekt?**  
+Verwenden Sie die .NET-CLI oder den Paket-Manager, um es als Abhängigkeit hinzuzufügen.
 
-3. **Kann ich mit Aspose.Cells große Arbeitsmappen effizient bearbeiten?**
-   - Ja, indem Sie Best Practices für Speicherverwaltung und Ressourcennutzung befolgen.
+**Kann ich mit Aspose.Cells große Arbeitsmappen effizient bearbeiten?**  
+Ja, indem Sie Best Practices für Speicherverwaltung und Ressourcennutzung befolgen.
 
-4. **Wo finde ich weitere Beispiele zur Verwendung von Aspose.Cells?**
-   - Sehen Sie sich die offizielle Dokumentation und Codebeispiele auf ihrer Website an.
+**Wo finde ich weitere Beispiele zur Verwendung von Aspose.Cells?**  
+Sehen Sie sich die offizielle Dokumentation und Codebeispiele auf ihrer Website an.
 
-5. **Was passiert, wenn beim Konfigurieren von Slicern Probleme auftreten?**
-   - Konsultieren Sie die FAQ oder suchen Sie Unterstützung in den Community-Foren.
+**Was passiert, wenn beim Konfigurieren von Slicern Probleme auftreten?**  
+Konsultieren Sie die FAQ oder suchen Sie Unterstützung in den Community-Foren.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/cells/net/)

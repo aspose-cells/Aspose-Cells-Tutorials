@@ -126,20 +126,20 @@ Découvrez d’autres fonctionnalités fournies par Aspose.Cells, telles que la 
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'un certificat VBA ?**
-   - Une signature numérique utilisée pour authentifier et protéger l'intégrité des projets VBA dans les fichiers Excel.
+**Qu'est-ce qu'un certificat VBA ?**  
+Une signature numérique utilisée pour authentifier et protéger l'intégrité des projets VBA dans les fichiers Excel.
 
-2. **Comment puis-je résoudre le problème si `CertRawData` renvoie null ?**
-   - Assurez-vous que votre classeur contient un projet VBA actif avec un certificat numérique valide.
+**Comment puis-je résoudre le problème si `CertRawData` renvoie null ?**  
+Assurez-vous que votre classeur contient un projet VBA actif avec un certificat numérique valide.
 
-3. **Aspose.Cells peut-il gérer efficacement les fichiers Excel volumineux ?**
-   - Oui, il est optimisé pour des performances élevées et peut gérer efficacement de grands ensembles de données.
+**Aspose.Cells peut-il gérer efficacement les fichiers Excel volumineux ?**  
+Oui, il est optimisé pour des performances élevées et peut gérer efficacement de grands ensembles de données.
 
-4. **Quelles sont les options de licence pour Aspose.Cells ?**
-   - Les options incluent des essais gratuits, des licences temporaires ou l’achat d’un accès permanent.
+**Quelles sont les options de licence pour Aspose.Cells ?**  
+Les options incluent des essais gratuits, des licences temporaires ou l’achat d’un accès permanent.
 
-5. **Où puis-je trouver des ressources supplémentaires ?**
-   - Visite [Documentation officielle d'Aspose](https://reference.aspose.com/cells/net/) et des forums de soutien pour des guides complets et une aide communautaire.
+**Où puis-je trouver des ressources supplémentaires ?**  
+Visite [Documentation officielle d'Aspose](https://reference.aspose.com/cells/net/) et des forums de soutien pour des guides complets et une aide communautaire.
 
 ## Ressources
 - **Documentation**: [Référence Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

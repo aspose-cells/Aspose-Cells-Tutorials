@@ -170,20 +170,20 @@ Sağlam Excel tabanlı uygulamalar oluşturmak için Aspose.Cells'in ek özellik
 
 ## SSS Bölümü
 
-1. **Java için Aspose.Cells kullanmanın faydaları nelerdir?**
-   - Excel görevlerini otomatikleştirir, manuel çalışmayı azaltarak üretkenliği artırır ve Java uygulamalarına kusursuz bir şekilde entegre olur.
+**Java için Aspose.Cells kullanmanın faydaları nelerdir?**  
+Excel görevlerini otomatikleştirir, manuel çalışmayı azaltarak üretkenliği artırır ve Java uygulamalarına kusursuz bir şekilde entegre olur.
 
-2. **Lisans olmadan Aspose.Cells'i kullanabilir miyim?**
-   - Evet, tam lisansı satın almadan önce özelliklerini değerlendirmek için ücretsiz deneme sürümüyle başlayabilirsiniz.
+**Lisans olmadan Aspose.Cells'i kullanabilir miyim?**  
+Evet, tam lisansı satın almadan önce özelliklerini değerlendirmek için ücretsiz deneme sürümüyle başlayabilirsiniz.
 
-3. **Aspose.Cells'te büyük veri kümelerini nasıl işlerim?**
-   - Verimli işlem ve bellek yönetimi için akış API'lerini kullanın.
+**Aspose.Cells'te büyük veri kümelerini nasıl işlerim?**  
+Verimli işlem ve bellek yönetimi için akış API'lerini kullanın.
 
-4. **Bulut depolama alanında saklanan Excel dosyalarını değiştirmek mümkün müdür?**
-   - Evet, sorunsuz dosya yönetimi için bulut depolama çözümlerini Aspose.Cells API'lerini kullanarak entegre edin.
+**Bulut depolama alanında saklanan Excel dosyalarını değiştirmek mümkün müdür?**  
+Evet, sorunsuz dosya yönetimi için bulut depolama çözümlerini Aspose.Cells API'lerini kullanarak entegre edin.
 
-5. **Aspose.Cells hangi dosya biçimlerini destekler?**
-   - XLS, XLSX ve CSV dahil olmak üzere çok çeşitli Excel formatlarını destekler.
+**Aspose.Cells hangi dosya biçimlerini destekler?**  
+XLS, XLSX ve CSV dahil olmak üzere çok çeşitli Excel formatlarını destekler.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/java/)

@@ -135,20 +135,20 @@ Como próximos passos, experimente diferentes culturas ou explore recursos adici
 
 ## Seção de perguntas frequentes
 
-1. **se eu encontrar erros com strings de cultura?**
-   - Verifique novamente os códigos de região e certifique-se de que eles estejam alinhados com o .NET `CultureInfo` padrões.
+**se eu encontrar erros com strings de cultura?**  
+Verifique novamente os códigos de região e certifique-se de que eles estejam alinhados com o .NET `CultureInfo` padrões.
 
-2. **Posso usar esse método para dados não numéricos?**
-   - Embora este guia se concentre em números, princípios semelhantes se aplicam a outros formatos regionais, como datas.
+**Posso usar esse método para dados não numéricos?**  
+Embora este guia se concentre em números, princípios semelhantes se aplicam a outros formatos regionais, como datas.
 
-3. **Existe um limite para quantas pastas de trabalho posso processar ao mesmo tempo?**
-   - O desempenho depende dos recursos do sistema; no entanto, o Aspose.Cells é otimizado para lidar com grandes conjuntos de dados com eficiência.
+**Existe um limite para quantas pastas de trabalho posso processar ao mesmo tempo?**  
+O desempenho depende dos recursos do sistema; no entanto, o Aspose.Cells é otimizado para lidar com grandes conjuntos de dados com eficiência.
 
-4. **Quais são algumas armadilhas comuns ao definir o CultureInfo?**
-   - Configurando incorretamente o `NumberFoumat` or `DateTimeFormat` propriedades podem levar à análise incorreta de dados.
+**Quais são algumas armadilhas comuns ao definir o CultureInfo?**  
+Configurando incorretamente o `NumberFoumat` or `DateTimeFormat` propriedades podem levar à análise incorreta de dados.
 
-5. **Como lidar com formatos de arquivo não suportados?**
-   - Certifique-se de que seus arquivos de entrada estejam em um formato compatível com o Aspose.Cells, como Excel ou HTML.
+**Como lidar com formatos de arquivo não suportados?**  
+Certifique-se de que seus arquivos de entrada estejam em um formato compatível com o Aspose.Cells, como Excel ou HTML.
 
 ## Recursos
 

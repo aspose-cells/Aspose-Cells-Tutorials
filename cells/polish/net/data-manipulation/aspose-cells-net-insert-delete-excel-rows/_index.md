@@ -143,16 +143,21 @@ Opanowałeś już wstawianie i usuwanie wierszy w skoroszytach programu Excel pr
 Jeśli chcesz dowiedzieć się więcej, rozważ zapoznanie się z innymi funkcjami oferowanymi przez Aspose.Cells lub zintegrowanie go z dodatkowymi systemami, takimi jak bazy danych lub aplikacje internetowe.
 
 ## Sekcja FAQ
-1. **Jaka jest minimalna wymagana wersja .NET?**
-   - Aspose.Cells obsługuje środowisko .NET Framework 4.0 i nowsze wersje, w tym .NET Core.
-2. **Jak wydajnie obsługiwać duże pliki Excela?**
-   - Wykorzystaj metody przesyłania strumieniowego udostępniane przez Aspose.Cells do efektywnego zarządzania wykorzystaniem pamięci.
-3. **Czy mogę pracować na wielu arkuszach kalkulacyjnych jednocześnie?**
-   - Tak, powtórz `Worksheets` kolekcja umożliwiająca dostęp i modyfikację każdego arkusza według potrzeb.
-4. **Czy są obsługiwane różne formaty programu Excel?**
-   - Aspose.Cells obsługuje różne formaty, w tym XLSX, XLSM i CSV.
-5. **Gdzie mogę znaleźć bardziej zaawansowane przykłady wykorzystania Aspose.Cells?**
-   - Odwiedź [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/) aby uzyskać kompleksowe przewodniki i przykłady.
+
+**Jaka jest minimalna wymagana wersja .NET?**  
+Aspose.Cells obsługuje środowisko .NET Framework 4.0 i nowsze wersje, w tym .NET Core.
+
+**Jak wydajnie obsługiwać duże pliki Excela?**  
+Wykorzystaj metody przesyłania strumieniowego udostępniane przez Aspose.Cells do efektywnego zarządzania wykorzystaniem pamięci.
+
+**Czy mogę pracować na wielu arkuszach kalkulacyjnych jednocześnie?**  
+Tak, powtórz `Worksheets` kolekcja umożliwiająca dostęp i modyfikację każdego arkusza według potrzeb.
+
+**Czy są obsługiwane różne formaty programu Excel?**  
+Aspose.Cells obsługuje różne formaty, w tym XLSX, XLSM i CSV.
+
+**Gdzie mogę znaleźć bardziej zaawansowane przykłady wykorzystania Aspose.Cells?**  
+Odwiedź [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/) aby uzyskać kompleksowe przewodniki i przykłady.
 
 ## Zasoby
 - **Dokumentacja:** Przeglądaj szczegółowe przewodniki na stronie [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/).

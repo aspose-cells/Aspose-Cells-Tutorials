@@ -148,16 +148,21 @@ Utforska ytterligare funktioner i Aspose.Cells genom att fördjupa dig i diagram
 **Uppmaning till handling:** Implementera den här lösningen i ditt projekt idag och upplev den transformerande kraften hos Aspose.Cells inom dokumenthantering.
 
 ## FAQ-sektion
-1. **Vad är Aspose.Cells .NET?**
-   - Ett kraftfullt bibliotek för att arbeta med Excel-filer programmatiskt i .NET-applikationer.
-2. **Hur ställer jag in tiden för skapande av PDF-filen med Aspose.Cells?**
-   - Använda `PdfSaveOptions.CreatedTime` för att ange tidsstämpeln innan du sparar som en PDF.
-3. **Kan jag använda Aspose.Cells utan att köpa en licens?**
-   - Ja, du kan börja med en gratis provperiod, men den har vissa begränsningar för utvärderingen. En tillfällig eller fullständig licens rekommenderas för produktion.
-4. **Vilka filformat kan jag konvertera till PDF med Aspose.Cells?**
-   - Förutom Excel-filer stöder Aspose.Cells konvertering av CSV och JSON till PDF-format.
-5. **Var kan jag hitta mer dokumentation om Aspose.Cells .NET?**
-   - Omfattande guider och API-referenser finns tillgängliga på [Aspose-dokumentation](https://reference.aspose.com/cells/net/).
+
+**Vad är Aspose.Cells .NET?**  
+Ett kraftfullt bibliotek för att arbeta med Excel-filer programmatiskt i .NET-applikationer.
+
+**Hur ställer jag in tiden för skapande av PDF-filen med Aspose.Cells?**  
+Använda `PdfSaveOptions.CreatedTime` för att ange tidsstämpeln innan du sparar som en PDF.
+
+**Kan jag använda Aspose.Cells utan att köpa en licens?**  
+Ja, du kan börja med en gratis provperiod, men den har vissa begränsningar för utvärderingen. En tillfällig eller fullständig licens rekommenderas för produktion.
+
+**Vilka filformat kan jag konvertera till PDF med Aspose.Cells?**  
+Förutom Excel-filer stöder Aspose.Cells konvertering av CSV och JSON till PDF-format.
+
+**Var kan jag hitta mer dokumentation om Aspose.Cells .NET?**  
+Omfattande guider och API-referenser finns tillgängliga på [Aspose-dokumentation](https://reference.aspose.com/cells/net/).
 
 ## Resurser
 - **Dokumentation:** Utforska guider på [Aspose Cells .NET-dokumentation](https://reference.aspose.com/cells/net/)

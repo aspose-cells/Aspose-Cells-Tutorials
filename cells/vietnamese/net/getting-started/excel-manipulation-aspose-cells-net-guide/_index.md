@@ -177,16 +177,20 @@ Bước tiếp theo, hãy cân nhắc khám phá các tính năng nâng cao khá
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để xử lý các tệp Excel lớn bằng Aspose.Cells?**
-   - Hãy cân nhắc sử dụng API phát trực tuyến và xử lý theo từng đợt để có hiệu suất tốt hơn.
-2. **Tôi có thể chỉ sửa đổi một số bảng tính cụ thể không?**
-   - Có, truy cập từng trang tính theo chỉ mục hoặc tên của chúng trong sổ làm việc `Worksheets` bộ sưu tập.
-3. **Tôi phải làm sao nếu gặp phải vấn đề về cấp phép trong quá trình phát triển?**
-   - Đảm bảo giấy phép tạm thời của bạn được thiết lập chính xác và có hiệu lực trong suốt giai đoạn thử nghiệm dự án.
-4. **Aspose.Cells có thể xử lý các công thức Excel phức tạp không?**
-   - Hoàn toàn có thể, nó hỗ trợ nhiều loại công thức, bao gồm cả các hàm tùy chỉnh.
-5. **Làm thế nào để khắc phục lỗi liên quan đến việc sửa đổi thiết lập trang?**
-   - Xác minh rằng `PageSetup` đối tượng không phải là null trước khi cố gắng sửa đổi các thuộc tính của nó.
+**Làm thế nào để xử lý các tệp Excel lớn bằng Aspose.Cells?**  
+Hãy cân nhắc sử dụng API phát trực tuyến và xử lý theo từng đợt để có hiệu suất tốt hơn.
+
+**Tôi có thể chỉ sửa đổi một số bảng tính cụ thể không?**  
+Có, truy cập từng trang tính theo chỉ mục hoặc tên của chúng trong sổ làm việc `Worksheets` bộ sưu tập.
+
+**Tôi phải làm sao nếu gặp phải vấn đề về cấp phép trong quá trình phát triển?**  
+Đảm bảo giấy phép tạm thời của bạn được thiết lập chính xác và có hiệu lực trong suốt giai đoạn thử nghiệm dự án.
+
+**Aspose.Cells có thể xử lý các công thức Excel phức tạp không?**  
+Hoàn toàn có thể, nó hỗ trợ nhiều loại công thức, bao gồm cả các hàm tùy chỉnh.
+
+**Làm thế nào để khắc phục lỗi liên quan đến việc sửa đổi thiết lập trang?**  
+Xác minh rằng `PageSetup` đối tượng không phải là null trước khi cố gắng sửa đổi các thuộc tính của nó.
 
 ## Tài nguyên
 

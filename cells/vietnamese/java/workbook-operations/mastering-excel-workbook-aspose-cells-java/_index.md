@@ -232,16 +232,20 @@ Bây giờ bạn đã thành thạo cách khởi tạo sổ làm việc, truy c�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để cài đặt Aspose.Cells cho Java?**
-   - Bạn có thể đưa nó vào dự án của mình bằng Maven hoặc Gradle như đã nêu chi tiết ở trên.
-2. **Tôi có thể định dạng nhiều ô cùng lúc không?**
-   - Có, lặp lại trên một phạm vi ô và áp dụng các kiểu theo chương trình.
-3. **Nếu bảng tính của tôi quá lớn để xử lý hiệu quả thì sao?**
-   - Sử dụng phương pháp phát trực tuyến và đảm bảo bạn quản lý bộ nhớ một cách phù hợp.
-4. **Aspose.Cells có tương thích với tất cả các phiên bản Java không?**
-   - Đã được thử nghiệm trên JDK 8 trở lên; tuy nhiên, hãy luôn xác minh khả năng tương thích với thiết lập cụ thể của bạn.
-5. **Tôi có thể sử dụng thư viện này trong các ứng dụng thương mại không?**
-   - Có, nhưng hãy đảm bảo bạn có được giấy phép phù hợp từ Aspose.
+**Làm thế nào để cài đặt Aspose.Cells cho Java?**  
+Bạn có thể đưa nó vào dự án của mình bằng Maven hoặc Gradle như đã nêu chi tiết ở trên.
+
+**Tôi có thể định dạng nhiều ô cùng lúc không?**  
+Có, lặp lại trên một phạm vi ô và áp dụng các kiểu theo chương trình.
+
+**Nếu bảng tính của tôi quá lớn để xử lý hiệu quả thì sao?**  
+Sử dụng phương pháp phát trực tuyến và đảm bảo bạn quản lý bộ nhớ một cách phù hợp.
+
+**Aspose.Cells có tương thích với tất cả các phiên bản Java không?**  
+Đã được thử nghiệm trên JDK 8 trở lên; tuy nhiên, hãy luôn xác minh khả năng tương thích với thiết lập cụ thể của bạn.
+
+**Tôi có thể sử dụng thư viện này trong các ứng dụng thương mại không?**  
+Có, nhưng hãy đảm bảo bạn có được giấy phép phù hợp từ Aspose.
 
 ## Khuyến nghị từ khóa
 - Từ khóa chính: "Aspose.Cells Java"

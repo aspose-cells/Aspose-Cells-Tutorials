@@ -145,16 +145,21 @@ Sikeresen megtanultad, hogyan jeleníts meg korlátozott számú, egymást köve
 - Fedezze fel az Aspose.Cells további funkcióit, mint például az adatkezelés és a diagramgenerálás.
 
 ## GYIK szekció
-1. **Hogyan jeleníthetek meg nem szekvenciális oldalakat?**
-   - Használjon többet `ImageOrPrintOptions` konfigurációkat, és végighaladnak rajtuk a nem szekvenciális renderelés érdekében.
-2. **Használhatom ezt a módszert nagy Excel fájlokkal?**
-   - Igen, de győződjön meg arról, hogy a rendszer erőforrásai elegendőek a nagyobb munkafüzetek hatékony kezeléséhez.
-3. **Lehetséges a PNG-n kívül más formátumban is renderelni?**
-   - Abszolút! Az Aspose.Cells több képformátumot is támogat, például a JPEG-et és a BMP-t.
-4. **Mi van, ha renderelési hibát tapasztalok?**
-   - Ellenőrizze a munkafüzet oldalelrendezési beállításait, és győződjön meg arról, hogy azok megfelelnek a renderelési beállításoknak.
-5. **Hogyan optimalizálhatom tovább a teljesítményt?**
-   - Kísérletezz a JVM memóriaparamétereivel, és fontold meg a nagy munkafüzetek kisebb részekre bontását a feldolgozáshoz.
+
+**Hogyan jeleníthetek meg nem szekvenciális oldalakat?**  
+Használjon többet `ImageOrPrintOptions` konfigurációkat, és végighaladnak rajtuk a nem szekvenciális renderelés érdekében.
+
+**Használhatom ezt a módszert nagy Excel fájlokkal?**  
+Igen, de győződjön meg arról, hogy a rendszer erőforrásai elegendőek a nagyobb munkafüzetek hatékony kezeléséhez.
+
+**Lehetséges a PNG-n kívül más formátumban is renderelni?**  
+Abszolút! Az Aspose.Cells több képformátumot is támogat, például a JPEG-et és a BMP-t.
+
+**Mi van, ha renderelési hibát tapasztalok?**  
+Ellenőrizze a munkafüzet oldalelrendezési beállításait, és győződjön meg arról, hogy azok megfelelnek a renderelési beállításoknak.
+
+**Hogyan optimalizálhatom tovább a teljesítményt?**  
+Kísérletezz a JVM memóriaparamétereivel, és fontold meg a nagy munkafüzetek kisebb részekre bontását a feldolgozáshoz.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/java/)

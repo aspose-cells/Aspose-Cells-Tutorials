@@ -154,20 +154,20 @@ Vi uppmuntrar dig att implementera dessa lösningar i dina egna projekt och uppl
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Cells för .NET?**
-   - Ett omfattande bibliotek för att hantera Excel-filer programmatiskt, som erbjuder ett brett utbud av funktioner utöver justeringar av flikbredder.
+**Vad är Aspose.Cells för .NET?**  
+Ett omfattande bibliotek för att hantera Excel-filer programmatiskt, som erbjuder ett brett utbud av funktioner utöver justeringar av flikbredder.
 
-2. **Kan jag justera flikfältets bredd till valfri storlek?**
-   - Ja, du kan ange vilket pixelvärde som helst med `SheetTabBarWidth`, även om extremt stora storlekar kan påverka användbarheten.
+**Kan jag justera flikfältets bredd till valfri storlek?**  
+Ja, du kan ange vilket pixelvärde som helst med `SheetTabBarWidth`, även om extremt stora storlekar kan påverka användbarheten.
 
-3. **Är det möjligt att dölja specifika flikar?**
-   - Medan Aspose.Cells tillåter synlighetskontroll för alla flikar genom `ShowTabs`, att dölja enskilda flikar kräver anpassade lösningar.
+**Är det möjligt att dölja specifika flikar?**  
+Medan Aspose.Cells tillåter synlighetskontroll för alla flikar genom `ShowTabs`, att dölja enskilda flikar kräver anpassade lösningar.
 
-4. **Hur påverkar justering av flikfältets bredd prestandan?**
-   - Att hantera flikbredder på rätt sätt kan förbättra användarupplevelsen utan betydande prestandanackdelar; tänk dock på arbetsbokens övergripande komplexitet och storlek.
+**Hur påverkar justering av flikfältets bredd prestandan?**  
+Att hantera flikbredder på rätt sätt kan förbättra användarupplevelsen utan betydande prestandanackdelar; tänk dock på arbetsbokens övergripande komplexitet och storlek.
 
-5. **Vilka andra funktioner erbjuder Aspose.Cells för Excel-manipulation?**
-   - Funktionerna inkluderar dataimport/export, formatering av celler, skapande av diagram och mycket mer.
+**Vilka andra funktioner erbjuder Aspose.Cells för Excel-manipulation?**  
+Funktionerna inkluderar dataimport/export, formatering av celler, skapande av diagram och mycket mer.
 
 ## Resurser
 

@@ -153,16 +153,20 @@ Pronto para experimentar? Implemente a solução em seus projetos e veja como el
 
 ## Seção de perguntas frequentes
 
-1. **O que é um comentário encadeado?**
-   - Um recurso que permite múltiplas respostas a um único comentário, facilitando discussões diretamente dentro das células do Excel.
-2. **Como posso lidar com pastas de trabalho grandes de forma eficiente com o Aspose.Cells?**
-   - Use técnicas de gerenciamento de recursos, como processamento em partes e descarte de objetos adequadamente.
-3. **Posso remover todos os comentários de uma vez?**
-   - Sim, itere através do `CommentCollection` e usar `RemoveAt` para cada referência de comentário.
-4. **E se minha licença expirar durante o desenvolvimento?**
-   - Utilize uma licença temporária para continuar trabalhando sem interrupções até comprar uma licença completa.
-5. **Como integro o Aspose.Cells com outros sistemas?**
-   - Aproveite seu robusto suporte de API para integração perfeita, seja por meio de serviços web ou manipulação direta de arquivos.
+**O que é um comentário encadeado?**  
+Um recurso que permite múltiplas respostas a um único comentário, facilitando discussões diretamente dentro das células do Excel.
+
+**Como posso lidar com pastas de trabalho grandes de forma eficiente com o Aspose.Cells?**  
+Use técnicas de gerenciamento de recursos, como processamento em partes e descarte de objetos adequadamente.
+
+**Posso remover todos os comentários de uma vez?**  
+Sim, itere através do `CommentCollection` e usar `RemoveAt` para cada referência de comentário.
+
+**E se minha licença expirar durante o desenvolvimento?**  
+Utilize uma licença temporária para continuar trabalhando sem interrupções até comprar uma licença completa.
+
+**Como integro o Aspose.Cells com outros sistemas?**  
+Aproveite seu robusto suporte de API para integração perfeita, seja por meio de serviços web ou manipulação direta de arquivos.
 
 ## Recursos
 

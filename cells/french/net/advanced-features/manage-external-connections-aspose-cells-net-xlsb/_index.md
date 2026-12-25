@@ -140,20 +140,21 @@ Dans ce guide, vous avez appris à exploiter Aspose.Cells pour .NET afin de gér
 Essayez d’implémenter cette solution dans vos projets dès aujourd’hui !
 
 ## Section FAQ
-1. **Qu'est-ce qu'un fichier XLSB ?**
-   - Un fichier XLSB (Excel Binary Workbook) est une version binaire des formats traditionnels .xls ou .xlsx, optimisée pour les performances.
 
-2. **Aspose.Cells peut-il gérer d’autres types de fichiers Excel ?**
-   - Oui, il prend en charge divers formats Excel, notamment .xls, .xlsx et .xlsm.
+**Qu'est-ce qu'un fichier XLSB ?**  
+Un fichier XLSB (Excel Binary Workbook) est une version binaire des formats traditionnels .xls ou .xlsx, optimisée pour les performances.
 
-3. **Comment résoudre les problèmes de connexion dans les fichiers XLSB ?**
-   - Vérifiez l’exactitude des chaînes de connexion à votre base de données et assurez-vous que tous les pilotes nécessaires sont installés.
+**Aspose.Cells peut-il gérer d’autres types de fichiers Excel ?**  
+Oui, il prend en charge divers formats Excel, notamment .xls, .xlsx et .xlsm.
 
-4. **Que faire si mes modifications ne sont pas enregistrées correctement ?**
-   - Vérifiez les autorisations d’écriture sur le répertoire de sortie et validez les chemins de fichiers.
+**Comment résoudre les problèmes de connexion dans les fichiers XLSB ?**  
+Vérifiez l’exactitude des chaînes de connexion à votre base de données et assurez-vous que tous les pilotes nécessaires sont installés.
 
-5. **Existe-t-il un support pour modifier plusieurs connexions à la fois ?**
-   - Oui, vous pouvez itérer sur `wb.DataConnections` pour modifier plusieurs entrées dans une boucle.
+**Que faire si mes modifications ne sont pas enregistrées correctement ?**  
+Vérifiez les autorisations d’écriture sur le répertoire de sortie et validez les chemins de fichiers.
+
+**Existe-t-il un support pour modifier plusieurs connexions à la fois ?**  
+Oui, vous pouvez itérer sur `wb.DataConnections` pour modifier plusieurs entrées dans une boucle.
 
 ## Ressources
 - [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/)

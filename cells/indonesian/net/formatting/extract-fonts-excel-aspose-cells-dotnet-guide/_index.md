@@ -111,16 +111,21 @@ Anda kini telah mempelajari cara mengekstrak font dari buku kerja Excel mengguna
 **Következő lépések**:Coba terapkan pengetahuan ini dalam proyek Anda sendiri untuk melihat manfaatnya secara langsung!
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells .NET-hez?**
-   - Pustaka lengkap untuk memanipulasi file Excel secara terprogram dalam aplikasi .NET.
-2. **Használhatom az Aspose.Cells-t más programozási nyelvekkel?**
-   - Ya, Aspose menawarkan pustaka untuk Java, Python, dan lainnya. Periksa dokumentasi mereka untuk detailnya.
-3. **Milyen rendszerkövetelmények szükségesek az Aspose.Cells használatához?**
-   - Memerlukan lingkungan .NET yang kompatibel (Framework atau Core) yang terpasang di komputer Anda.
-4. **Bagaimana saya dapat menangani file Excel besar secara efisien dengan Aspose.Cells?**
-   - Manfaatkan metode yang hemat memori dan buang objek saat tidak diperlukan untuk mengoptimalkan kinerja.
-5. **Apakah ada dukungan untuk mengekstrak gambar beserta font?**
-   - Ya, Aspose.Cells menyediakan fitur ekstensif untuk mengelola semua elemen buku kerja, termasuk gambar.
+
+**Mi az Aspose.Cells .NET-hez?**  
+Pustaka lengkap untuk memanipulasi file Excel secara terprogram dalam aplikasi .NET.
+
+**Használhatom az Aspose.Cells-t más programozási nyelvekkel?**  
+Ya, Aspose menawarkan pustaka untuk Java, Python, dan lainnya. Periksa dokumentasi mereka untuk detailnya.
+
+**Milyen rendszerkövetelmények szükségesek az Aspose.Cells használatához?**  
+Memerlukan lingkungan .NET yang kompatibel (Framework atau Core) yang terpasang di komputer Anda.
+
+**Bagaimana saya dapat menangani file Excel besar secara efisien dengan Aspose.Cells?**  
+Manfaatkan metode yang hemat memori dan buang objek saat tidak diperlukan untuk mengoptimalkan kinerja.
+
+**Apakah ada dukungan untuk mengekstrak gambar beserta font?**  
+Ya, Aspose.Cells menyediakan fitur ekstensif untuk mengelola semua elemen buku kerja, termasuk gambar.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

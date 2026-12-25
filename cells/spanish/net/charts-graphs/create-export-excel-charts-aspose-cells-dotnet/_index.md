@@ -192,20 +192,20 @@ Experimente con estilos de gráficos adicionales y explore otras característica
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo instalo Aspose.Cells para .NET?**
-   - Utilice el Administrador de paquetes NuGet o la CLI de .NET como se describe en la sección de configuración.
+**¿Cómo instalo Aspose.Cells para .NET?**  
+Utilice el Administrador de paquetes NuGet o la CLI de .NET como se describe en la sección de configuración.
 
-2. **¿Puedo exportar gráficos a formatos distintos a imágenes y PDF?**
-   - Sí, puede explorar opciones de exportación adicionales disponibles en la documentación de Aspose.Cells.
+**¿Puedo exportar gráficos a formatos distintos a imágenes y PDF?**  
+Sí, puede explorar opciones de exportación adicionales disponibles en la documentación de Aspose.Cells.
 
-3. **¿Qué tipos de gráficos admite Aspose.Cells?**
-   - Aspose.Cells admite una amplia gama de tipos de gráficos, desde gráficos de columnas básicos hasta visualizaciones 3D complejas.
+**¿Qué tipos de gráficos admite Aspose.Cells?**  
+Aspose.Cells admite una amplia gama de tipos de gráficos, desde gráficos de columnas básicos hasta visualizaciones 3D complejas.
 
-4. **¿Es posible personalizar la apariencia de los gráficos?**
-   - ¡Por supuesto! Aspose.Cells ofrece amplias opciones de personalización para estilos y formatos de gráficos.
+**¿Es posible personalizar la apariencia de los gráficos?**  
+¡Por supuesto! Aspose.Cells ofrece amplias opciones de personalización para estilos y formatos de gráficos.
 
-5. **¿Cómo puedo solucionar problemas de renderizado con gráficos?**
-   - Asegúrese de que sus datos estén formateados correctamente y verifique la configuración de representación de imágenes para realizar ajustes de calidad.
+**¿Cómo puedo solucionar problemas de renderizado con gráficos?**  
+Asegúrese de que sus datos estén formateados correctamente y verifique la configuración de representación de imágenes para realizar ajustes de calidad.
 
 ## Recursos
 

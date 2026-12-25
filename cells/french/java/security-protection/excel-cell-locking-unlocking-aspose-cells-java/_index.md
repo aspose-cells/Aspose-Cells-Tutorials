@@ -170,16 +170,21 @@ Vous maîtrisez désormais la création, le déverrouillage et le verrouillage d
 Explorez d'autres fonctionnalités de la bibliothèque Aspose.Cells pour améliorer vos capacités de gestion des données en Java.
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Cells pour Java ?**
-   - Une bibliothèque puissante pour créer et manipuler des fichiers Excel par programmation à l'aide de Java.
-2. **Comment déverrouiller toutes les cellules d'une feuille ?**
-   - Parcourir les colonnes ou les lignes en appliquant `style.setLocked(false)` à chacun.
-3. **Puis-je verrouiller des plages de cellules spécifiques au lieu de cellules individuelles ?**
-   - Oui, en accédant à la plage et en définissant les styles de la même manière que pour verrouiller des cellules individuelles.
-4. **Où puis-je trouver la documentation de la bibliothèque Java Aspose.Cells ?**
-   - Visite [Documentation des cellules Aspose](https://reference.aspose.com/cells/java/).
-5. **Comment gérer efficacement les fichiers Excel volumineux avec Aspose.Cells ?**
-   - Utilisez des techniques de gestion de la mémoire telles que la suppression des objets du classeur lorsqu'ils ne sont plus nécessaires.
+
+**Qu'est-ce qu'Aspose.Cells pour Java ?**  
+Une bibliothèque puissante pour créer et manipuler des fichiers Excel par programmation à l'aide de Java.
+
+**Comment déverrouiller toutes les cellules d'une feuille ?**  
+Parcourir les colonnes ou les lignes en appliquant `style.setLocked(false)` à chacun.
+
+**Puis-je verrouiller des plages de cellules spécifiques au lieu de cellules individuelles ?**  
+Oui, en accédant à la plage et en définissant les styles de la même manière que pour verrouiller des cellules individuelles.
+
+**Où puis-je trouver la documentation de la bibliothèque Java Aspose.Cells ?**  
+Visite [Documentation des cellules Aspose](https://reference.aspose.com/cells/java/).
+
+**Comment gérer efficacement les fichiers Excel volumineux avec Aspose.Cells ?**  
+Utilisez des techniques de gestion de la mémoire telles que la suppression des objets du classeur lorsqu'ils ne sont plus nécessaires.
 
 ## Ressources
 - **Documentation**: [Référence Java pour les cellules Aspose](https://reference.aspose.com/cells/java/)

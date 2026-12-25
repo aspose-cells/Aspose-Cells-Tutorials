@@ -153,16 +153,21 @@ Most már megtanulta, hogyan tölthet be, konfigurálhat és nyomtathat Excel-mu
 Próbálja ki még ma ezeket a megoldásokat, és nézze meg, hogyan forradalmasíthatják adatkezelési folyamatait!
 
 ## GYIK szekció
-1. **Hogyan szerezhetek ideiglenes licencet az Aspose.Cells-hez?**
-   - Látogassa meg a [Ideiglenes engedély oldal](https://purchase.aspose.com/temporary-license/), töltse ki az űrlapot, és kövesse az utasításokat.
-2. **Nyomtathatok különböző nyomtatókra az Aspose.Cells használatával?**
-   - Igen, adja meg a telepített nyomtató nevét a `ToPrinter` módszer.
-3. **Milyen képformátumokat támogat az Aspose.Cells nyomtatáshoz?**
-   - A PNG, JPEG, BMP és TIFF formátumok támogatottak a következőn keresztül: `ImageOrPrintOptions`.
-4. **Hogyan oldhatom meg a fájlelérési útvonallal kapcsolatos problémákat a projektemben?**
-   - Ellenőrizze, hogy a forráskönyvtár helyesen van-e beállítva, és elérhető-e az alkalmazásból.
-5. **Lehetséges az Aspose.Cells integrálása felhőszolgáltatásokkal?**
-   - Igen, vizsgálja meg az Aspose felhőalapú API-jainak használatával elérhető integrációs lehetőségeket a skálázhatóbb megoldások érdekében.
+
+**Hogyan szerezhetek ideiglenes licencet az Aspose.Cells-hez?**  
+Látogassa meg a [Ideiglenes engedély oldal](https://purchase.aspose.com/temporary-license/), töltse ki az űrlapot, és kövesse az utasításokat.
+
+**Nyomtathatok különböző nyomtatókra az Aspose.Cells használatával?**  
+Igen, adja meg a telepített nyomtató nevét a `ToPrinter` módszer.
+
+**Milyen képformátumokat támogat az Aspose.Cells nyomtatáshoz?**  
+A PNG, JPEG, BMP és TIFF formátumok támogatottak a következőn keresztül: `ImageOrPrintOptions`.
+
+**Hogyan oldhatom meg a fájlelérési útvonallal kapcsolatos problémákat a projektemben?**  
+Ellenőrizze, hogy a forráskönyvtár helyesen van-e beállítva, és elérhető-e az alkalmazásból.
+
+**Lehetséges az Aspose.Cells integrálása felhőszolgáltatásokkal?**  
+Igen, vizsgálja meg az Aspose felhőalapú API-jainak használatával elérhető integrációs lehetőségeket a skálázhatóbb megoldások érdekében.
 
 ## Erőforrás
 - [Aspose dokumentáció](https://reference.aspose.com/cells/net/)

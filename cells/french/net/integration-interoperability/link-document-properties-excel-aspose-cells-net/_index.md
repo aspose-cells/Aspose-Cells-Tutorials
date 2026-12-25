@@ -166,20 +166,20 @@ Pour explorer davantage les capacités d'Aspose.Cells, n'hésitez pas à expéri
 
 ## Section FAQ
 
-1. **Puis-je lier plusieurs propriétés à la même gamme ?**
-   - Oui, vous pouvez associer plusieurs propriétés à une seule zone de contenu dans votre fichier Excel.
+**Puis-je lier plusieurs propriétés à la même gamme ?**  
+Oui, vous pouvez associer plusieurs propriétés à une seule zone de contenu dans votre fichier Excel.
 
-2. **Que se passe-t-il si ma plage liée est supprimée ?**
-   - La propriété restera en place mais perdra son lien dynamique jusqu'à ce qu'elle soit reliée à une gamme existante.
+**Que se passe-t-il si ma plage liée est supprimée ?**  
+La propriété restera en place mais perdra son lien dynamique jusqu'à ce qu'elle soit reliée à une gamme existante.
 
-3. **Comment supprimer un lien d’une propriété de document ?**
-   - Définissez simplement la propriété `IsLinkedToContent` attribuer à `false`.
+**Comment supprimer un lien d’une propriété de document ?**  
+Définissez simplement la propriété `IsLinkedToContent` attribuer à `false`.
 
-4. **Cela peut-il être automatisé pour plusieurs fichiers à la fois ?**
-   - Oui, en parcourant un répertoire de fichiers Excel et en appliquant la même logique de liaison.
+**Cela peut-il être automatisé pour plusieurs fichiers à la fois ?**  
+Oui, en parcourant un répertoire de fichiers Excel et en appliquant la même logique de liaison.
 
-5. **Quels sont les mots-clés à longue traîne liés aux propriétés de liaison Aspose.Cells .NET ?**
-   - « Liaison dynamique des propriétés de document Aspose.Cells », « Automatisation des propriétés de plage de contenu Excel avec Aspose. »
+**Quels sont les mots-clés à longue traîne liés aux propriétés de liaison Aspose.Cells .NET ?**  
+« Liaison dynamique des propriétés de document Aspose.Cells », « Automatisation des propriétés de plage de contenu Excel avec Aspose. »
 
 ## Ressources
 

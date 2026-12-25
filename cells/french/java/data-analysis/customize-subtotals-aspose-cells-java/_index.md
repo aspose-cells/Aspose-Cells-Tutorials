@@ -131,16 +131,21 @@ Découvrez davantage de fonctionnalités d'Aspose.Cells, telles que la validatio
 Essayez d’implémenter ces solutions dans votre prochain projet pour voir comment elles peuvent rationaliser vos processus de reporting !
 
 ## Section FAQ
-1. **Comment changer la langue des totaux ?**
-   - Étendre `GlobalizationSettings` et remplacer les méthodes comme `getTotalName`.
-2. **À quoi sert Aspose.Cells ?**
-   - Il s'agit d'une bibliothèque puissante pour la gestion des fichiers Excel en Java, offrant des fonctionnalités telles que la lecture, l'écriture et la personnalisation de feuilles de calcul.
-3. **Puis-je utiliser Aspose.Cells avec d’autres langages JVM ?**
-   - Oui, il peut être intégré dans des projets utilisant Kotlin ou Scala.
-4. **Quels sont les avantages de l’utilisation d’Aspose.Cells par rapport à Apache POI ?**
-   - Aspose.Cells offre des fonctionnalités avancées telles que de meilleures performances et un ensemble de fonctionnalités plus étendu pour les opérations Excel complexes.
-5. **Comment résoudre les problèmes avec Aspose.Cells ?**
-   - Vérifiez la configuration de votre licence, assurez-vous que vous utilisez la bonne version et consultez le [Forum Aspose](https://forum.aspose.com/c/cells/9) pour le soutien.
+
+**Comment changer la langue des totaux ?**  
+Étendre `GlobalizationSettings` et remplacer les méthodes comme `getTotalName`.
+
+**À quoi sert Aspose.Cells ?**  
+Il s'agit d'une bibliothèque puissante pour la gestion des fichiers Excel en Java, offrant des fonctionnalités telles que la lecture, l'écriture et la personnalisation de feuilles de calcul.
+
+**Puis-je utiliser Aspose.Cells avec d’autres langages JVM ?**  
+Oui, il peut être intégré dans des projets utilisant Kotlin ou Scala.
+
+**Quels sont les avantages de l’utilisation d’Aspose.Cells par rapport à Apache POI ?**  
+Aspose.Cells offre des fonctionnalités avancées telles que de meilleures performances et un ensemble de fonctionnalités plus étendu pour les opérations Excel complexes.
+
+**Comment résoudre les problèmes avec Aspose.Cells ?**  
+Vérifiez la configuration de votre licence, assurez-vous que vous utilisez la bonne version et consultez le [Forum Aspose](https://forum.aspose.com/c/cells/9) pour le soutien.
 
 ## Ressources
 - **Documentation**: https://reference.aspose.com/cells/java/

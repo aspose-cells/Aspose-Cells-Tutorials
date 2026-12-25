@@ -94,16 +94,22 @@ Aprendió a extraer puntos de conexión de formas con Aspose.Cells para .NET, un
 - Experimente con otros objetos de dibujo y sus propiedades.
 - Explore la integración con sistemas de bases de datos para automatizar flujos de trabajo basados en datos.
 ## Sección de preguntas frecuentes
-1. **¿Qué son los puntos de conexión?**
-   Los puntos de conexión son ubicaciones específicas en una forma que se utilizan para conectar líneas o flechas, lo cual es crucial en diagramas de flujo y diagramas.
-2. **¿Cómo puedo manejar múltiples formas a la vez?**
-   Iterar sobre el `Shapes` Colección de su hoja de trabajo para procesar cada forma individualmente.
-3. **¿Aspose.Cells es de uso gratuito?**
-   Puedes comenzar con una prueba gratuita, pero para un uso prolongado necesitarás obtener una licencia.
-4. **¿Puedo manipular otros elementos de Excel utilizando Aspose.Cells?**
-   Sí, Aspose.Cells ofrece amplias funcionalidades más allá de las formas, incluidas celdas, hojas de trabajo y manipulación de datos.
-5. **¿Qué debo hacer si encuentro un error?**
-   Verifique la sintaxis y asegúrese de que la versión de su biblioteca esté actualizada. Consulte la documentación o los foros de Aspose para obtener información sobre problemas específicos.
+
+**¿Qué son los puntos de conexión?**  
+Los puntos de conexión son ubicaciones específicas en una forma que se utilizan para conectar líneas o flechas, lo cual es crucial en diagramas de flujo y diagramas.
+
+**¿Cómo puedo manejar múltiples formas a la vez?**  
+Iterar sobre el `Shapes` Colección de su hoja de trabajo para procesar cada forma individualmente.
+
+**¿Aspose.Cells es de uso gratuito?**  
+Puedes comenzar con una prueba gratuita, pero para un uso prolongado necesitarás obtener una licencia.
+
+**¿Puedo manipular otros elementos de Excel utilizando Aspose.Cells?**  
+Sí, Aspose.Cells ofrece amplias funcionalidades más allá de las formas, incluidas celdas, hojas de trabajo y manipulación de datos.
+
+**¿Qué debo hacer si encuentro un error?**  
+Verifique la sintaxis y asegúrese de que la versión de su biblioteca esté actualizada. Consulte la documentación o los foros de Aspose para obtener información sobre problemas específicos.
+
 ## Recursos
 - [Documentación de Aspose.Cells .NET](https://reference.aspose.com/cells/net/)
 - [Descargar Aspose.Cells .NET](https://releases.aspose.com/cells/net/)

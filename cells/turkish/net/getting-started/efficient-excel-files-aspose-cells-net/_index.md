@@ -142,20 +142,20 @@ Excel dosya oluşturmayı bir üst seviyeye taşımaya hazır mısınız? Hemen 
 
 ## SSS Bölümü
 
-1. **Aspose.Cells'i ücretsiz kullanabilir miyim?**  
-   Ücretsiz denemeyi deneyebilirsiniz ancak tüm özellikleri kullanabilmek için lisansa ihtiyacınız var.
+**Aspose.Cells'i ücretsiz kullanabilir miyim?**  
+Ücretsiz denemeyi deneyebilirsiniz ancak tüm özellikleri kullanabilmek için lisansa ihtiyacınız var.
 
-2. **Büyük veri kümelerini verimli bir şekilde nasıl yönetebilirim?**  
-   Mümkün olduğunda bellek kullanımını yöneterek ve paralel işlemeyi kullanarak optimizasyon yapın.
+**Büyük veri kümelerini verimli bir şekilde nasıl yönetebilirim?**  
+Mümkün olduğunda bellek kullanımını yöneterek ve paralel işlemeyi kullanarak optimizasyon yapın.
 
-3. **Tüm .NET sürümleriyle uyumlu mu?**  
-   Evet, Aspose.Cells hem .NET Framework'ü hem de .NET Core'u destekler.
+**Tüm .NET sürümleriyle uyumlu mu?**  
+Evet, Aspose.Cells hem .NET Framework'ü hem de .NET Core'u destekler.
 
-4. **Aspose.Cells kullanarak Excel dosyalarında grafik oluşturabilir miyim?**  
-   Kesinlikle! Aspose.Cells çeşitli grafik tiplerinin eklenmesi için sağlam destek sağlar.
+**Aspose.Cells kullanarak Excel dosyalarında grafik oluşturabilir miyim?**  
+Kesinlikle! Aspose.Cells çeşitli grafik tiplerinin eklenmesi için sağlam destek sağlar.
 
-5. **Kaydetme sırasında dosya yollarım yanlışsa ne olur?**  
-   Kodunuzdaki kaynak ve çıktı dizinlerinin doğru ayarlandığından emin olmak için bunları iki kez kontrol edin.
+**Kaydetme sırasında dosya yollarım yanlışsa ne olur?**  
+Kodunuzdaki kaynak ve çıktı dizinlerinin doğru ayarlandığından emin olmak için bunları iki kez kontrol edin.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/)

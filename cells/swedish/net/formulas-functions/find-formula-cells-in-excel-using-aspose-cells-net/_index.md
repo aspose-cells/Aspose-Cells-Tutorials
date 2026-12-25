@@ -92,16 +92,21 @@ Du har lärt dig hur du använder Aspose.Cells för .NET för att hitta formelce
 **Nästa steg**Utforska andra Aspose.Cells-funktioner, som att skapa eller modifiera Excel-filer programmatiskt. Se dokumentationen för mer information.
 
 ## FAQ-sektion
-1. **Kan jag använda Aspose.Cells för stora datamängder?**
-   - Ja, den är optimerad för prestanda. Överväg minneshanteringsmetoder med mycket stora filer.
-2. **Kostar det något att använda Aspose.Cells?**
-   - En gratis provlicens finns tillgänglig. Köp en licens för kontinuerlig användning.
-3. **Hur felsöker jag vanliga problem?**
-   - Se [Aspose-forumet](https://forum.aspose.com/c/cells/9) för communitysupport och felsökningstips.
-4. **Kan Aspose.Cells användas med andra programmeringsspråk?**
-   - Den stöder flera plattformar, inklusive Java, C++, Python, etc., men den här guiden fokuserar specifikt på .NET.
-5. **Vad händer om jag inte hittar en specifik formelcell?**
-   - Se till att söksträngen matchar exakt och verifiera att kalkylbladet innehåller formeln du söker efter.
+
+**Kan jag använda Aspose.Cells för stora datamängder?**  
+Ja, den är optimerad för prestanda. Överväg minneshanteringsmetoder med mycket stora filer.
+
+**Kostar det något att använda Aspose.Cells?**  
+En gratis provlicens finns tillgänglig. Köp en licens för kontinuerlig användning.
+
+**Hur felsöker jag vanliga problem?**  
+Se [Aspose-forumet](https://forum.aspose.com/c/cells/9) för communitysupport och felsökningstips.
+
+**Kan Aspose.Cells användas med andra programmeringsspråk?**  
+Den stöder flera plattformar, inklusive Java, C++, Python, etc., men den här guiden fokuserar specifikt på .NET.
+
+**Vad händer om jag inte hittar en specifik formelcell?**  
+Se till att söksträngen matchar exakt och verifiera att kalkylbladet innehåller formeln du söker efter.
 
 ## Resurser
 För vidare utforskning:

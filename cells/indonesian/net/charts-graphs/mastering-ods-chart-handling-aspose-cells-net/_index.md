@@ -146,20 +146,20 @@ Anda kini telah menguasai dasar-dasar penanganan berkas ODS dengan Aspose.Cells 
 
 ## GYIK szekció
 
-1. **Bagaimana cara menginstal Aspose.Cells pada IDE yang berbeda?**
-   Anda dapat menggunakan .NET CLI atau Konsol Manajer Paket di Visual Studio untuk menambahkan paket.
+**Bagaimana cara menginstal Aspose.Cells pada IDE yang berbeda?**  
+Anda dapat menggunakan .NET CLI atau Konsol Manajer Paket di Visual Studio untuk menambahkan paket.
 
-2. **Bisakah saya menangani beberapa grafik dalam satu file ODS?**
-   Ya, ulangi lagi `worksheet.Charts` untuk mengakses semua grafik yang tersedia.
+**Bisakah saya menangani beberapa grafik dalam satu file ODS?**  
+Ya, ulangi lagi `worksheet.Charts` untuk mengakses semua grafik yang tersedia.
 
-3. **Apa yang terjadi jika indeks grafik berada di luar kisaran?**
-   Pengecualian akan terjadi. Pastikan indeks Anda berada dalam batasan koleksi.
+**Apa yang terjadi jika indeks grafik berada di luar kisaran?**  
+Pengecualian akan terjadi. Pastikan indeks Anda berada dalam batasan koleksi.
 
-4. **Bagaimana cara mengelola file besar dengan Aspose.Cells?**
-   Optimalkan dengan memuat hanya bagian-bagian yang diperlukan dan membuang objek dengan segera.
+**Bagaimana cara mengelola file besar dengan Aspose.Cells?**  
+Optimalkan dengan memuat hanya bagian-bagian yang diperlukan dan membuang objek dengan segera.
 
-5. **Apakah ada cara untuk menangani pengecualian dalam pemrosesan grafik?**
-   Terapkan blok try-catch di sekitar kode Anda untuk penanganan kesalahan yang kuat.
+**Apakah ada cara untuk menangani pengecualian dalam pemrosesan grafik?**  
+Terapkan blok try-catch di sekitar kode Anda untuk penanganan kesalahan yang kuat.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

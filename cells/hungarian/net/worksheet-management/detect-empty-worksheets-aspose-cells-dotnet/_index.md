@@ -148,16 +148,20 @@ Készen állsz arra, hogy többet vállalj? Próbáld ki ezeket a technikákat a
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells .NET-hez?**
-   - Egy hatékony függvénykönyvtár Excel-fájlok programozott kezeléséhez C# és .NET használatával.
-2. **Észlelik az alakzatok vagy inicializált cellák nélküli üres munkalapokat?**
-   - Igen, ellenőrzéssel `MaxDataRow` és `MaxDataColumn`.
-3. **Van-e korlátozás arra vonatkozóan, hogy hány munkalapot tudok egyszerre feldolgozni?**
-   - Az Aspose.Cells hatékonyan kezeli a nagy munkafüzeteket; a teljesítmény azonban a rendszer erőforrásaitól függ.
-4. **Hogyan kezelhetek nagyon nagy Excel fájlokat az Aspose.Cells segítségével?**
-   - Használjon hatékony memóriakezelési technikákat, és haladjon végig a munkalapokon szekvenciálisan.
-5. **Integrálhatom ezt a megoldást egy nagyobb .NET alkalmazásba?**
-   - Abszolút! Ez a funkció zökkenőmentesen integrálható bármilyen .NET projektbe.
+**Mi az Aspose.Cells .NET-hez?**  
+Egy hatékony függvénykönyvtár Excel-fájlok programozott kezeléséhez C# és .NET használatával.
+
+**Észlelik az alakzatok vagy inicializált cellák nélküli üres munkalapokat?**  
+Igen, ellenőrzéssel `MaxDataRow` és `MaxDataColumn`.
+
+**Van-e korlátozás arra vonatkozóan, hogy hány munkalapot tudok egyszerre feldolgozni?**  
+Az Aspose.Cells hatékonyan kezeli a nagy munkafüzeteket; a teljesítmény azonban a rendszer erőforrásaitól függ.
+
+**Hogyan kezelhetek nagyon nagy Excel fájlokat az Aspose.Cells segítségével?**  
+Használjon hatékony memóriakezelési technikákat, és haladjon végig a munkalapokon szekvenciálisan.
+
+**Integrálhatom ezt a megoldást egy nagyobb .NET alkalmazásba?**  
+Abszolút! Ez a funkció zökkenőmentesen integrálható bármilyen .NET projektbe.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/net/)

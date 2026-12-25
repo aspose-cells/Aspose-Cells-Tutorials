@@ -129,20 +129,20 @@ Bu kılavuzu takip ederek, Aspose.Cells .NET'i kullanarak `ScaleCrop` Ve `LinksU
 
 ## SSS Bölümü
 
-1. **Aspose.Cells .NET ne için kullanılır?**
-   - Excel dosyalarını programlı olarak yönetmek ve düzenlemek için bir kütüphanedir ve raporlama görevlerini otomatikleştirmek için idealdir.
+**Aspose.Cells .NET ne için kullanılır?**  
+Excel dosyalarını programlı olarak yönetmek ve düzenlemek için bir kütüphanedir ve raporlama görevlerini otomatikleştirmek için idealdir.
 
-2. **Aspose.Cells'i ticari projelerde kullanabilir miyim?**
-   - Evet, ancak uygun bir lisans satın almanız veya edinmeniz gerekecektir.
+**Aspose.Cells'i ticari projelerde kullanabilir miyim?**  
+Evet, ancak uygun bir lisans satın almanız veya edinmeniz gerekecektir.
 
-3. **Aspose.Cells ile büyük veri kümelerini nasıl işlerim?**
-   - Verimli veri işleme tekniklerini kullanın ve artık ihtiyaç duyulmadığında nesnelerden kurtularak belleği yönetin.
+**Aspose.Cells ile büyük veri kümelerini nasıl işlerim?**  
+Verimli veri işleme tekniklerini kullanın ve artık ihtiyaç duyulmadığında nesnelerden kurtularak belleği yönetin.
 
-4. **Aspose.Cells for .NET kurulumunda karşılaşılan yaygın sorunlar nelerdir?**
-   - Yaygın zorluklar arasında yanlış kütüphane kurulum yolları veya lisans dosyası hataları yer alır.
+**Aspose.Cells for .NET kurulumunda karşılaşılan yaygın sorunlar nelerdir?**  
+Yaygın zorluklar arasında yanlış kütüphane kurulum yolları veya lisans dosyası hataları yer alır.
 
-5. **Aspose.Cells'i diğer programlama dilleriyle entegre edebilir miyim?**
-   - Öncelikle .NET'te kullanılsa da, COM nesnelerini destekleyen diğer ortamlarla birlikte çalışabilirlik hizmetleri kullanılarak entegre edilebilir.
+**Aspose.Cells'i diğer programlama dilleriyle entegre edebilir miyim?**  
+Öncelikle .NET'te kullanılsa da, COM nesnelerini destekleyen diğer ortamlarla birlikte çalışabilirlik hizmetleri kullanılarak entegre edilebilir.
 
 ## Kaynaklar
 

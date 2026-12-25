@@ -159,20 +159,20 @@ Perché aspettare? Inizia subito a implementare queste tecniche nei tuoi progett
 
 ## Sezione FAQ (H2)
 
-1. **Che cos'è un controllo ActiveX in Excel?**
-   - Un controllo ActiveX è un componente che estende le funzionalità di Excel fornendo elementi interattivi come pulsanti e moduli.
-   
-2. **Posso rimuovere altri tipi di forme oltre ai controlli ActiveX?**
-   - Sì, Aspose.Cells consente di accedere e manipolare vari tipi di forme all'interno di una cartella di lavoro di Excel.
+**Che cos'è un controllo ActiveX in Excel?**  
+Un controllo ActiveX è un componente che estende le funzionalità di Excel fornendo elementi interattivi come pulsanti e moduli.
 
-3. **È possibile automatizzare questo processo per più file?**
-   - Assolutamente! Puoi scrivere uno script per iterare su più cartelle di lavoro e applicare la stessa logica a livello di codice.
+**Posso rimuovere altri tipi di forme oltre ai controlli ActiveX?**  
+Sì, Aspose.Cells consente di accedere e manipolare vari tipi di forme all'interno di una cartella di lavoro di Excel.
 
-4. **Quali sono alcuni problemi comuni quando si utilizza Aspose.Cells?**
-   - Tra i problemi più comuni rientrano dipendenze mancanti o percorsi di file errati, che puoi risolvere verificando l'impostazione e le configurazioni del progetto.
+**È possibile automatizzare questo processo per più file?**  
+Assolutamente! Puoi scrivere uno script per iterare su più cartelle di lavoro e applicare la stessa logica a livello di codice.
 
-5. **Come posso gestire file Excel di grandi dimensioni con Aspose.Cells?**
-   - Per gestire in modo efficiente file di grandi dimensioni, si consiglia di ottimizzare l'utilizzo della memoria sfruttando i metodi di streaming forniti da Aspose.Cells.
+**Quali sono alcuni problemi comuni quando si utilizza Aspose.Cells?**  
+Tra i problemi più comuni rientrano dipendenze mancanti o percorsi di file errati, che puoi risolvere verificando l'impostazione e le configurazioni del progetto.
+
+**Come posso gestire file Excel di grandi dimensioni con Aspose.Cells?**  
+Per gestire in modo efficiente file di grandi dimensioni, si consiglia di ottimizzare l'utilizzo della memoria sfruttando i metodi di streaming forniti da Aspose.Cells.
 
 ## Risorse
 

@@ -125,16 +125,20 @@ Untuk lebih memahami Anda, cobalah bereksperimen dengan berbagai metode yang dis
 
 ## GYIK szekció
 
-1. **Apa keuntungan menggunakan Aspose.Cells dibandingkan pustaka lain?**
-   - Menyediakan dukungan menyeluruh untuk manipulasi berkas Excel tanpa perlu menginstal Microsoft Office.
-2. **Bisakah saya menggunakan metode ini untuk menyalin beberapa baris juga?**
-   - Ya, metode serupa ada untuk menyalin seluruh baris di seluruh lembar kerja.
-3. **Hogyan kezelhetek nagyméretű Excel fájlokat hatékonyan az Aspose.Cells segítségével?**
-   - Memanfaatkan fitur streaming dan pemrosesan batch untuk mengelola penggunaan memori secara efektif.
-4. **Apakah ada cara untuk mengotomatiskan proses ini dalam tugas terjadwal?**
-   - Anda dapat mengintegrasikan kode ke aplikasi .NET apa pun dan menjadwalkannya menggunakan Penjadwal Tugas Windows atau alat serupa.
-5. **Bagaimana jika saya menemukan kesalahan selama eksekusi?**
-   - Periksa masalah umum seperti kesalahan jalur file, referensi Aspose.Cells yang hilang, atau indeks kolom yang salah.
+**Apa keuntungan menggunakan Aspose.Cells dibandingkan pustaka lain?**  
+Menyediakan dukungan menyeluruh untuk manipulasi berkas Excel tanpa perlu menginstal Microsoft Office.
+
+**Bisakah saya menggunakan metode ini untuk menyalin beberapa baris juga?**  
+Ya, metode serupa ada untuk menyalin seluruh baris di seluruh lembar kerja.
+
+**Hogyan kezelhetek nagyméretű Excel fájlokat hatékonyan az Aspose.Cells segítségével?**  
+Memanfaatkan fitur streaming dan pemrosesan batch untuk mengelola penggunaan memori secara efektif.
+
+**Apakah ada cara untuk mengotomatiskan proses ini dalam tugas terjadwal?**  
+Anda dapat mengintegrasikan kode ke aplikasi .NET apa pun dan menjadwalkannya menggunakan Penjadwal Tugas Windows atau alat serupa.
+
+**Bagaimana jika saya menemukan kesalahan selama eksekusi?**  
+Periksa masalah umum seperti kesalahan jalur file, referensi Aspose.Cells yang hilang, atau indeks kolom yang salah.
 
 ## Erőforrás
 

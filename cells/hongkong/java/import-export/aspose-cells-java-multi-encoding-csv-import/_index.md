@@ -123,16 +123,21 @@ workbook.save(outDir + "ConvertedCSVtoXLSX_out.xlsx", SaveFormat.XLSX);
 立即嘗試實施此解決方案並簡化您的資料匯入流程！
 
 ## 常見問題部分
-1. **如果我的 CSV 檔案無法正確載入怎麼辦？**
-   - 確保 `setMultiEncoded(true)` 如果檔案包含多種編碼則使用。
-2. **我可以使用 Aspose.Cells 處理不同的檔案格式嗎？**
-   - 是的，Aspose.Cells 支援多種格式，包括 XLSX、CSV 等。
-3. **對於單一編碼檔案和多重編碼檔案使用 TxtLoadOptions 是否有效能差異？**
-   - 多編碼選項可能會因額外的編碼檢測而稍微增加處理時間，但對於正確的資料解釋是必要的。
-4. **我可以在沒有許可證的情況下使用 Aspose.Cells 嗎？**
-   - 可以免費試用，也可以申請臨時許可證。
-5. **在哪裡可以找到更多使用 Aspose.Cells 和 Java 的範例？**
-   - 訪問 [Aspose.Cells 文檔](https://reference.aspose.com/cells/java/) 並探索各種程式碼範例。
+
+**如果我的 CSV 檔案無法正確載入怎麼辦？**  
+確保 `setMultiEncoded(true)` 如果檔案包含多種編碼則使用。
+
+**我可以使用 Aspose.Cells 處理不同的檔案格式嗎？**  
+是的，Aspose.Cells 支援多種格式，包括 XLSX、CSV 等。
+
+**對於單一編碼檔案和多重編碼檔案使用 TxtLoadOptions 是否有效能差異？**  
+多編碼選項可能會因額外的編碼檢測而稍微增加處理時間，但對於正確的資料解釋是必要的。
+
+**我可以在沒有許可證的情況下使用 Aspose.Cells 嗎？**  
+可以免費試用，也可以申請臨時許可證。
+
+**在哪裡可以找到更多使用 Aspose.Cells 和 Java 的範例？**  
+訪問 [Aspose.Cells 文檔](https://reference.aspose.com/cells/java/) 並探索各種程式碼範例。
 
 ## 資源
 - **文件**： [Aspose.Cells Java API參考](https://reference.aspose.com/cells/java/)

@@ -143,20 +143,20 @@ En este tutorial, exploramos cómo guardar archivos de Excel en múltiples forma
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo configuro Aspose.Cells para Java en mi sistema?**
-   - Siga las instrucciones de configuración de Maven o Gradle proporcionadas anteriormente.
+**¿Cómo configuro Aspose.Cells para Java en mi sistema?**  
+Siga las instrucciones de configuración de Maven o Gradle proporcionadas anteriormente.
 
-2. **¿Puedo guardar archivos de Excel en formatos personalizados usando Aspose.Cells?**
-   - Sí, Aspose.Cells admite varios formatos estándar y personalizados.
+**¿Puedo guardar archivos de Excel en formatos personalizados usando Aspose.Cells?**  
+Sí, Aspose.Cells admite varios formatos estándar y personalizados.
 
-3. **¿Qué debo hacer si encuentro un error al guardar un archivo?**
-   - Asegúrese de que todas las dependencias estén configuradas correctamente y que su licencia esté configurada correctamente.
+**¿Qué debo hacer si encuentro un error al guardar un archivo?**  
+Asegúrese de que todas las dependencias estén configuradas correctamente y que su licencia esté configurada correctamente.
 
-4. **¿Aspose.Cells es adecuado para archivos grandes de Excel?**
-   - Por supuesto, con técnicas adecuadas de gestión de memoria, maneja archivos grandes de manera eficiente.
+**¿Aspose.Cells es adecuado para archivos grandes de Excel?**  
+Por supuesto, con técnicas adecuadas de gestión de memoria, maneja archivos grandes de manera eficiente.
 
-5. **¿Dónde puedo encontrar más información sobre las características de Aspose.Cells?**
-   - Visita el [Referencia de Java de Aspose.Cells](https://reference.aspose.com/cells/java/) para guías completas y ejemplos.
+**¿Dónde puedo encontrar más información sobre las características de Aspose.Cells?**  
+Visita el [Referencia de Java de Aspose.Cells](https://reference.aspose.com/cells/java/) para guías completas y ejemplos.
 
 ## Recursos
 - **Documentación**: [Referencia de Java de Aspose.Cells](https://reference.aspose.com/cells/java/)

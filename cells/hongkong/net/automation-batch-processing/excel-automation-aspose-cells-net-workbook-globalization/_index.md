@@ -159,16 +159,21 @@ ws.Cells.SetColumnWidth(0, 40);
 下一步可能包括將這些自動化任務整合到更大的工作流程中，或探索該程式庫支援的其他進階 Excel 操作。
 
 ## 常見問題部分
-1. **Aspose.Cells for .NET 的主要用途是什麼？**
-   - 它用於以程式方式自動化和操作 Excel 文件，從而提高資料管理任務的生產力。
-2. **如何自訂不同語言的小計名稱？**
-   - 實現自訂 `GlobalizationSettings` 類別和覆蓋方法，例如 `GetTotalName`。
-3. **我應該牢記哪些效能考量？**
-   - 處理大型 Excel 檔案時，高效的記憶體管理和最少的操作是關鍵。
-4. **Aspose.Cells 可以處理工作簿中的複雜計算嗎？**
-   - 是的，它支援多種功能，包括小計計算和自訂公式。
-5. **在哪裡可以找到更多資源來了解有關 Aspose.Cells 的更多資訊？**
-   - 訪問 [Aspose.Cells .NET文檔](https://reference.aspose.com/cells/net/) 並探索可用的 [下載](https://releases。aspose.com/cells/net/).
+
+**Aspose.Cells for .NET 的主要用途是什麼？**  
+它用於以程式方式自動化和操作 Excel 文件，從而提高資料管理任務的生產力。
+
+**如何自訂不同語言的小計名稱？**  
+實現自訂 `GlobalizationSettings` 類別和覆蓋方法，例如 `GetTotalName`。
+
+**我應該牢記哪些效能考量？**  
+處理大型 Excel 檔案時，高效的記憶體管理和最少的操作是關鍵。
+
+**Aspose.Cells 可以處理工作簿中的複雜計算嗎？**  
+是的，它支援多種功能，包括小計計算和自訂公式。
+
+**在哪裡可以找到更多資源來了解有關 Aspose.Cells 的更多資訊？**  
+訪問 [Aspose.Cells .NET文檔](https://reference.aspose.com/cells/net/) 並探索可用的 [下載](https://releases。aspose.com/cells/net/).
 
 ## 資源
 - 文件: [Aspose.Cells .NET文檔](https://reference.aspose.com/cells/net/)

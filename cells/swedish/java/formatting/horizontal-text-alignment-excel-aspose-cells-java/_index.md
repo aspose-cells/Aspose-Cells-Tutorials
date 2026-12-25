@@ -162,16 +162,20 @@ Redo att ta det ett steg längre? Implementera dessa tekniker i ditt nästa proj
 
 ## FAQ-sektion
 
-1. **Hur installerar jag Aspose.Cells för Java?**
-   - Använd Maven- eller Gradle-beroenden som visas ovan.
-2. **Kan jag justera text vertikalt med Aspose.Cells?**
-   - Ja, använd `setVerticalAlignment` metod med lämpliga justeringstyper.
-3. **Vad händer om Excel-filen inte sparas korrekt?**
-   - Se till att du har skrivbehörighet och kontrollera om det finns några undantag i din kod.
-4. **Finns det en gräns för hur många arbetsblad jag kan skapa?**
-   - Aspose.Cells stöder upp till 1 048 576 ark per arbetsbok.
-5. **Hur hanterar jag stora datamängder med Aspose.Cells?**
-   - Använd batchbehandling och optimera minnesinställningarna för bättre prestanda.
+**Hur installerar jag Aspose.Cells för Java?**  
+Använd Maven- eller Gradle-beroenden som visas ovan.
+
+**Kan jag justera text vertikalt med Aspose.Cells?**  
+Ja, använd `setVerticalAlignment` metod med lämpliga justeringstyper.
+
+**Vad händer om Excel-filen inte sparas korrekt?**  
+Se till att du har skrivbehörighet och kontrollera om det finns några undantag i din kod.
+
+**Finns det en gräns för hur många arbetsblad jag kan skapa?**  
+Aspose.Cells stöder upp till 1 048 576 ark per arbetsbok.
+
+**Hur hanterar jag stora datamängder med Aspose.Cells?**  
+Använd batchbehandling och optimera minnesinställningarna för bättre prestanda.
 
 ## Resurser
 

@@ -138,16 +138,20 @@ Az útmutató követésével megtanultad, hogyan használhatod az Aspose.Cells-t
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells .NET-hez?**
-   - Ez egy hatékony táblázatkezelő API, amely lehetővé teszi a fejlesztők számára Excel fájlok létrehozását, módosítását, konvertálását és renderelését anélkül, hogy telepíteni kellene a Microsoft Office-t.
-2. **Használhatom az Aspose.Cells-t kereskedelmi projektekben?**
-   - Igen, a megfelelő engedélyek beszerzése után kereskedelmi célú felhasználásra is használható.
-3. **Hogyan alkalmazhatok több feltételt egy tartományon belül?**
-   - Több hozzáadása `FormatCondition` ugyanarra a célra `FormatConditionCollection`.
-4. **Van-e korlátozás arra vonatkozóan, hogy hány feltételes formátumot adhatok hozzá?**
-   - A korlátot elsősorban a rendszer memóriája és teljesítménye szabja meg.
-5. **Hol találok további példákat az Aspose.Cells funkcióira?**
-   - Fizetés [Aspose dokumentációja](https://reference.aspose.com/cells/net/) átfogó útmutatókért és példákért.
+**Mi az Aspose.Cells .NET-hez?**  
+Ez egy hatékony táblázatkezelő API, amely lehetővé teszi a fejlesztők számára Excel fájlok létrehozását, módosítását, konvertálását és renderelését anélkül, hogy telepíteni kellene a Microsoft Office-t.
+
+**Használhatom az Aspose.Cells-t kereskedelmi projektekben?**  
+Igen, a megfelelő engedélyek beszerzése után kereskedelmi célú felhasználásra is használható.
+
+**Hogyan alkalmazhatok több feltételt egy tartományon belül?**  
+Több hozzáadása `FormatCondition` ugyanarra a célra `FormatConditionCollection`.
+
+**Van-e korlátozás arra vonatkozóan, hogy hány feltételes formátumot adhatok hozzá?**  
+A korlátot elsősorban a rendszer memóriája és teljesítménye szabja meg.
+
+**Hol találok további példákat az Aspose.Cells funkcióira?**  
+Fizetés [Aspose dokumentációja](https://reference.aspose.com/cells/net/) átfogó útmutatókért és példákért.
 
 ## Erőforrás
 

@@ -132,16 +132,21 @@ wb.save(outDir + "outputParsingPivotCachedRecordsWhileLoadingExcelFile.xlsx");
 **행동 촉구**: 이 솔루션을 여러분의 프로젝트에 구현해 보시고, 여러분의 경험을 저희와 공유해 주세요!
 
 ## FAQ 섹션
-1. **Java용 Aspose.Cells란 무엇인가요?**
-   - Java 애플리케이션에서 Excel 파일을 프로그래밍 방식으로 만들고, 수정하고, 조작할 수 있는 라이브러리입니다.
-2. **Aspose.Cells의 무료 평가판을 설정하려면 어떻게 해야 하나요?**
-   - 평가판을 다운로드하세요 [Aspose의 릴리스 페이지](https://releases.aspose.com/cells/java/).
-3. **Aspose.Cells를 상업적 목적으로 사용할 수 있나요?**
-   - 네, 라이센스를 구매한 후 [Aspose의 구매 포털](https://purchase.aspose.com/buy).
-4. **Aspose.Cells에 대한 문서는 어디에서 찾을 수 있나요?**
-   - 방문하세요 [공식 문서 페이지](https://reference.aspose.com/cells/java/).
-5. **Aspose.Cells를 사용하는 동안 문제가 발생하면 어떻게 해야 하나요?**
-   - 지원을 구하세요 [Aspose 포럼](https://forum.aspose.com/c/cells/9) 도움이 필요하면.
+
+**Java용 Aspose.Cells란 무엇인가요?**  
+Java 애플리케이션에서 Excel 파일을 프로그래밍 방식으로 만들고, 수정하고, 조작할 수 있는 라이브러리입니다.
+
+**Aspose.Cells의 무료 평가판을 설정하려면 어떻게 해야 하나요?**  
+평가판을 다운로드하세요 [Aspose의 릴리스 페이지](https://releases.aspose.com/cells/java/).
+
+**Aspose.Cells를 상업적 목적으로 사용할 수 있나요?**  
+네, 라이센스를 구매한 후 [Aspose의 구매 포털](https://purchase.aspose.com/buy).
+
+**Aspose.Cells에 대한 문서는 어디에서 찾을 수 있나요?**  
+방문하세요 [공식 문서 페이지](https://reference.aspose.com/cells/java/).
+
+**Aspose.Cells를 사용하는 동안 문제가 발생하면 어떻게 해야 하나요?**  
+지원을 구하세요 [Aspose 포럼](https://forum.aspose.com/c/cells/9) 도움이 필요하면.
 
 ## 자원
 - **선적 서류 비치**: [Java용 Aspose.Cells 문서](https://reference.aspose.com/cells/java/)

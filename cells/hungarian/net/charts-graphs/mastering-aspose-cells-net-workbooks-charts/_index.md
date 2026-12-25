@@ -199,17 +199,17 @@ Következő lépésként érdemes lehet bonyolultabb diagramtípusokat kipróbá
 
 ## GYIK szekció
 
-1. **Hogyan telepíthetem az Aspose.Cells for .NET-et?**
-   - Használja a NuGet csomagkezelőt: `Install-Package Aspose.Cells`.
+**Hogyan telepíthetem az Aspose.Cells for .NET-et?**  
+Használja a NuGet csomagkezelőt: `Install-Package Aspose.Cells`.
 
-2. **Használhatom az Aspose.Cells-t licenc nélkül?**
-   - Igen, de olyan korlátozásokkal, mint az értékelési vízjelek.
+**Használhatom az Aspose.Cells-t licenc nélkül?**  
+Igen, de olyan korlátozásokkal, mint az értékelési vízjelek.
 
-3. **Milyen típusú diagramokat lehet létrehozni az Aspose.Cells segítségével?**
-   - Különböző diagramtípusok, beleértve a vonal-, sáv-, kör-, szórt- és egyéb diagramokat.
+**Milyen típusú diagramokat lehet létrehozni az Aspose.Cells segítségével?**  
+Különböző diagramtípusok, beleértve a vonal-, sáv-, kör-, szórt- és egyéb diagramokat.
 
-4. **Hogyan kezelhetek hatékonyan nagy adathalmazokat az Aspose.Cells-ben?**
-   - Csak a szükséges adattartományokat töltse be, és használjon hatékony memóriakezelési gyakorlatokat.
+**Hogyan kezelhetek hatékonyan nagy adathalmazokat az Aspose.Cells-ben?**  
+Csak a szükséges adattartományokat töltse be, és használjon hatékony memóriakezelési gyakorlatokat.
 
-5. **Hol találok további forrásokat az Aspose.Cells elsajátításához?**
-   - Látogassa meg a [hivatalos dokumentáció](https://reference.aspose.com/cells/net/).
+**Hol találok további forrásokat az Aspose.Cells elsajátításához?**  
+Látogassa meg a [hivatalos dokumentáció](https://reference.aspose.com/cells/net/).

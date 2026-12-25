@@ -163,20 +163,21 @@ En suivant ce guide, vous avez appris à configurer des répertoires pour la ges
 Essayez de mettre en œuvre ces solutions dans votre prochain projet et voyez la différence qu’elles font !
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Cells pour .NET ?**
-   - Une bibliothèque qui vous permet de travailler avec des fichiers Excel par programmation, offrant des fonctionnalités telles que la création, la manipulation et le style de classeurs.
 
-2. **Comment installer Aspose.Cells dans mon projet ?**
-   - Utilisez la CLI .NET ou le gestionnaire de packages avec `dotnet add package Aspose.Cells` ou `PM> NuGet\Install-Package Aspose.Cells`.
+**Qu'est-ce qu'Aspose.Cells pour .NET ?**  
+Une bibliothèque qui vous permet de travailler avec des fichiers Excel par programmation, offrant des fonctionnalités telles que la création, la manipulation et le style de classeurs.
 
-3. **Puis-je styliser des lignes ou des colonnes entières ?**
-   - Oui, vous pouvez appliquer des styles à des lignes et des colonnes entières à l’aide des méthodes fournies par Aspose.Cells.
+**Comment installer Aspose.Cells dans mon projet ?**  
+Utilisez la CLI .NET ou le gestionnaire de packages avec `dotnet add package Aspose.Cells` ou `PM> NuGet\Install-Package Aspose.Cells`.
 
-4. **Quels sont les problèmes courants lors de l’enregistrement de classeurs ?**
-   - Assurez-vous que les répertoires existent avant de tenter d'enregistrer des fichiers et gérez les exceptions liées aux autorisations de fichiers.
+**Puis-je styliser des lignes ou des colonnes entières ?**  
+Oui, vous pouvez appliquer des styles à des lignes et des colonnes entières à l’aide des méthodes fournies par Aspose.Cells.
 
-5. **Comment optimiser les performances avec des fichiers Excel volumineux ?**
-   - Utilisez des pratiques efficaces en termes de mémoire, comme la diffusion de données en continu au lieu de charger des fichiers entiers en mémoire.
+**Quels sont les problèmes courants lors de l’enregistrement de classeurs ?**  
+Assurez-vous que les répertoires existent avant de tenter d'enregistrer des fichiers et gérez les exceptions liées aux autorisations de fichiers.
+
+**Comment optimiser les performances avec des fichiers Excel volumineux ?**  
+Utilisez des pratiques efficaces en termes de mémoire, comme la diffusion de données en continu au lieu de charger des fichiers entiers en mémoire.
 
 ## Ressources
 - [Documentation Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

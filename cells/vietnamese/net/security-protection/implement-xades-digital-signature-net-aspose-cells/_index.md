@@ -158,20 +158,20 @@ Bạn đã sẵn sàng bắt đầu chưa? Hãy áp dụng các bước sau đ�
 
 ## Phần Câu hỏi thường gặp
 
-1. **XAdES trong chữ ký số là gì?**
-   - XAdES (Chữ ký điện tử nâng cao XML) là một tiêu chuẩn mở cho chữ ký điện tử cung cấp các tính năng bảo mật nâng cao, bao gồm đóng dấu thời gian và nhận dạng người ký.
+**XAdES trong chữ ký số là gì?**  
+XAdES (Chữ ký điện tử nâng cao XML) là một tiêu chuẩn mở cho chữ ký điện tử cung cấp các tính năng bảo mật nâng cao, bao gồm đóng dấu thời gian và nhận dạng người ký.
 
-2. **Làm thế nào để tôi có được tệp chứng chỉ PFX?**
-   - Bạn có thể tạo hoặc mua chứng chỉ này từ một Cơ quan cấp chứng chỉ (CA) đáng tin cậy.
+**Làm thế nào để tôi có được tệp chứng chỉ PFX?**  
+Bạn có thể tạo hoặc mua chứng chỉ này từ một Cơ quan cấp chứng chỉ (CA) đáng tin cậy.
 
-3. **Tôi có thể sử dụng Aspose.Cells cho .NET trên Linux không?**
-   - Có, miễn là môi trường của bạn hỗ trợ .NET Core/5+.
+**Tôi có thể sử dụng Aspose.Cells cho .NET trên Linux không?**  
+Có, miễn là môi trường của bạn hỗ trợ .NET Core/5+.
 
-4. **Lợi ích của việc sử dụng chữ ký số trong tệp Excel là gì?**
-   - Chúng đảm bảo tính toàn vẹn của dữ liệu, xác thực người ký và cung cấp khả năng không thể chối cãi.
+**Lợi ích của việc sử dụng chữ ký số trong tệp Excel là gì?**  
+Chúng đảm bảo tính toàn vẹn của dữ liệu, xác thực người ký và cung cấp khả năng không thể chối cãi.
 
-5. **Có thể xóa chữ ký số khỏi tệp Excel không?**
-   - Sau khi áp dụng, việc xóa chữ ký mà không làm thay đổi nội dung tệp là một thách thức; hãy cân nhắc ký lại bằng nội dung đã cập nhật nếu cần.
+**Có thể xóa chữ ký số khỏi tệp Excel không?**  
+Sau khi áp dụng, việc xóa chữ ký mà không làm thay đổi nội dung tệp là một thách thức; hãy cân nhắc ký lại bằng nội dung đã cập nhật nếu cần.
 
 ## Tài nguyên
 

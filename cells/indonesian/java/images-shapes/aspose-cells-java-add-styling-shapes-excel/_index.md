@@ -149,20 +149,20 @@ Bereksperimenlah dengan berbagai jenis dan gaya bentuk atau integrasikan perpust
 
 ## GYIK szekció
 
-1. **Versi Aspose.Cells apa yang kompatibel dengan Java 11?**
-   - Versi 25.3 dan yang lebih baru seharusnya kompatibel, tetapi selalu periksa catatan rilis untuk persyaratan khusus apa pun.
-   
-2. **Bagaimana cara menerapkan isian gradien ke bentuk lain selain persegi panjang?**
-   - A módszer `setOneColorGradient` dapat diterapkan secara serupa di berbagai jenis bentuk yang mendukung isian.
+**Versi Aspose.Cells apa yang kompatibel dengan Java 11?**  
+Versi 25.3 dan yang lebih baru seharusnya kompatibel, tetapi selalu periksa catatan rilis untuk persyaratan khusus apa pun.
 
-3. **Az Aspose.Cells hatékonyan tudja kezelni a nagy Excel fájlokat?**
-   - Ya, dengan manajemen memori dan pembaruan pustaka yang tepat, ia dapat menangani file besar dengan baik.
+**Bagaimana cara menerapkan isian gradien ke bentuk lain selain persegi panjang?**  
+A módszer `setOneColorGradient` dapat diterapkan secara serupa di berbagai jenis bentuk yang mendukung isian.
 
-4. **Apa saja masalah umum saat menata bentuk di Aspose.Cells?**
-   - Kesalahan yang umum terjadi antara lain pengaturan koordinat yang salah atau tidak menerapkan gaya sebelum menyimpan buku kerja.
+**Az Aspose.Cells hatékonyan tudja kezelni a nagy Excel fájlokat?**  
+Ya, dengan manajemen memori dan pembaruan pustaka yang tepat, ia dapat menangani file besar dengan baik.
 
-5. **Bagaimana saya dapat berkontribusi untuk meningkatkan dokumentasi atau fitur Aspose.Cells?**
-   - Berinteraksi dengan komunitas di [támogató fórum](https://forum.aspose.com/c/cells/9) dan berbagi masukan atau saran untuk perbaikan.
+**Apa saja masalah umum saat menata bentuk di Aspose.Cells?**  
+Kesalahan yang umum terjadi antara lain pengaturan koordinat yang salah atau tidak menerapkan gaya sebelum menyimpan buku kerja.
+
+**Bagaimana saya dapat berkontribusi untuk meningkatkan dokumentasi atau fitur Aspose.Cells?**  
+Berinteraksi dengan komunitas di [támogató fórum](https://forum.aspose.com/c/cells/9) dan berbagi masukan atau saran untuk perbaikan.
 
 ## Erőforrás
 - **Dokumentáció:** Jelajahi panduan terperinci di [Aspose dokumentáció](https://reference.aspose.com/cells/java/).

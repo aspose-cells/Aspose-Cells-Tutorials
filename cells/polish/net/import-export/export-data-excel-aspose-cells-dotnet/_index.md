@@ -134,16 +134,20 @@ W tym przewodniku pokazano, jak eksportować dane z programu Excel za pomocą As
 
 ## Sekcja FAQ (H2)
 
-1. **Czym jest Aspose.Cells?**
-   - Kompleksowa biblioteka do zarządzania plikami Excel w środowiskach .NET.
-2. **Jak uzyskać bezpłatną licencję próbną?**
-   - Odwiedź [Załóż tymczasową stronę licencyjną](https://purchase.aspose.com/temporary-license/) poprosić o jeden.
-3. **Czy mogę eksportować dane z wielu arkuszy kalkulacyjnych jednocześnie?**
-   - Tak, powtórz `Workbook.Worksheets` i zastosuj podobną logikę dla każdego arkusza.
-4. **Jakie formaty plików są obsługiwane przez Aspose.Cells?**
-   - Obsługuje szeroką gamę formatów, w tym XLS, XLSX, CSV i inne.
-5. **Jak radzić sobie z wyjątkami podczas pracy z plikami?**
-   - Zaimplementuj bloki try-catch wokół operacji na plikach, aby sprawnie obsługiwać błędy.
+**Czym jest Aspose.Cells?**  
+Kompleksowa biblioteka do zarządzania plikami Excel w środowiskach .NET.
+
+**Jak uzyskać bezpłatną licencję próbną?**  
+Odwiedź [Załóż tymczasową stronę licencyjną](https://purchase.aspose.com/temporary-license/) poprosić o jeden.
+
+**Czy mogę eksportować dane z wielu arkuszy kalkulacyjnych jednocześnie?**  
+Tak, powtórz `Workbook.Worksheets` i zastosuj podobną logikę dla każdego arkusza.
+
+**Jakie formaty plików są obsługiwane przez Aspose.Cells?**  
+Obsługuje szeroką gamę formatów, w tym XLS, XLSX, CSV i inne.
+
+**Jak radzić sobie z wyjątkami podczas pracy z plikami?**  
+Zaimplementuj bloki try-catch wokół operacji na plikach, aby sprawnie obsługiwać błędy.
 
 ## Zasoby (H2)
 

@@ -135,20 +135,21 @@ Trong hướng dẫn này, bạn đã học cách thiết lập màu tab bảng 
 Các bước tiếp theo bao gồm thử nghiệm các tính năng khác do Aspose.Cells cung cấp hoặc tích hợp nó vào các quy trình xử lý dữ liệu lớn hơn. Hãy thử triển khai các khái niệm này trong các dự án của bạn và xem sự khác biệt mà chúng tạo ra!
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể sử dụng phương pháp này trên tất cả các phiên bản Excel không?**
-   - Có, Aspose.Cells hỗ trợ nhiều định dạng Excel khác nhau.
 
-2. **Làm thế nào để thay đổi màu tab cho nhiều trang tính cùng một lúc?**
-   - Lặp lại qua từng trang tính bằng cách sử dụng `workbook.getWorksheets()` và áp dụng các cài đặt màu riêng lẻ.
+**Tôi có thể sử dụng phương pháp này trên tất cả các phiên bản Excel không?**  
+Có, Aspose.Cells hỗ trợ nhiều định dạng Excel khác nhau.
 
-3. **Có giới hạn số lượng tab tôi có thể tô màu không?**
-   - Hạn chế này chủ yếu phụ thuộc vào tài nguyên hệ thống của bạn chứ không phải bản thân Aspose.Cells.
+**Làm thế nào để thay đổi màu tab cho nhiều trang tính cùng một lúc?**  
+Lặp lại qua từng trang tính bằng cách sử dụng `workbook.getWorksheets()` và áp dụng các cài đặt màu riêng lẻ.
 
-4. **Có những tùy chọn tùy chỉnh nào khác có sẵn cho bảng tính?**
-   - Bên cạnh màu tab, bạn có thể tùy chỉnh phông chữ, kiểu dáng và nhiều thứ khác bằng Aspose.Cells.
+**Có giới hạn số lượng tab tôi có thể tô màu không?**  
+Hạn chế này chủ yếu phụ thuộc vào tài nguyên hệ thống của bạn chứ không phải bản thân Aspose.Cells.
 
-5. **Tôi phải xử lý các ngoại lệ trong quá trình xử lý tệp như thế nào?**
-   - Triển khai các khối try-catch xung quanh mã của bạn để quản lý các lỗi tiềm ẩn một cách khéo léo.
+**Có những tùy chọn tùy chỉnh nào khác có sẵn cho bảng tính?**  
+Bên cạnh màu tab, bạn có thể tùy chỉnh phông chữ, kiểu dáng và nhiều thứ khác bằng Aspose.Cells.
+
+**Tôi phải xử lý các ngoại lệ trong quá trình xử lý tệp như thế nào?**  
+Triển khai các khối try-catch xung quanh mã của bạn để quản lý các lỗi tiềm ẩn một cách khéo léo.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/java/)

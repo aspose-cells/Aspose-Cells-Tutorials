@@ -157,16 +157,21 @@ For optimal performance when using Aspose.Cells:
 This tutorial demonstrated how to use named ranges with SUM functions in Aspose.Cells for Java. You learned about setting up your project, creating workbooks, managing worksheets, adding named ranges, and saving files efficiently. For further exploration, consider diving deeper into other features of Aspose.Cells like charting or data validation. Experiment with different formulas and configurations to see what works best for your needs.
 
 ## FAQ Section
-1. **How do I install Aspose.Cells for Java?**
-   - Use Maven or Gradle as shown in the setup section.
-2. **What are named ranges, and why use them?**
-   - Named ranges provide meaningful names to cell references, enhancing clarity and reducing errors.
-3. **Can I sum values from more than two sheets?**
-   - Yes, modify the `RefersTo` property of the Name object to include additional sheet references.
-4. **What happens if a named range is not found during calculation?**
-   - Aspose.Cells will throw an error; ensure all names are defined correctly before calculating.
-5. **How do I handle large datasets efficiently with Aspose.Cells?**
-   - Use optimal data structures and manage memory effectively by disposing of objects when no longer needed.
+
+**How do I install Aspose.Cells for Java?**  
+Use Maven or Gradle as shown in the setup section.
+
+**What are named ranges, and why use them?**  
+Named ranges provide meaningful names to cell references, enhancing clarity and reducing errors.
+
+**Can I sum values from more than two sheets?**  
+Yes, modify the `RefersTo` property of the Name object to include additional sheet references.
+
+**What happens if a named range is not found during calculation?**  
+Aspose.Cells will throw an error; ensure all names are defined correctly before calculating.
+
+**How do I handle large datasets efficiently with Aspose.Cells?**  
+Use optimal data structures and manage memory effectively by disposing of objects when no longer needed.
 
 ## Resources
 - [Aspose.Cells for Java Documentation](https://reference.aspose.com/cells/java/)

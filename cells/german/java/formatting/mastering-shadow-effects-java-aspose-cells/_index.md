@@ -137,16 +137,20 @@ Sie wissen nun, wie Sie mit Aspose.Cells für Java Schatteneffekte anwenden und 
 
 ## FAQ-Bereich
 
-1. **Wie wende ich Schatteneffekte auf mehrere Formen an?**
-   - Durchlaufen Sie die Formensammlung und wenden Sie die `ShadowEffect` zu jeder Form.
-2. **Kann ich Schattenfarben in Aspose.Cells anpassen?**
-   - Ja, verwenden Sie die `setColor()` Methode auf `ShadowEffect`.
-3. **Was ist, wenn meine Arbeitsmappe nach dem Anwenden von Effekten nicht richtig gespeichert wird?**
-   - Stellen Sie sicher, dass Ihr Dateipfad korrekt ist und Sie über Schreibberechtigungen verfügen.
-4. **Wie verarbeite ich große Excel-Dateien effizient mit Aspose.Cells?**
-   - Verwenden Sie speichereffiziente Techniken wie die Streaming-Datenverarbeitung.
-5. **Ist es möglich, mit Aspose.Cells andere visuelle Effekte anzuwenden?**
-   - Absolut! Entdecken Sie Farbverlaufsfüllungen, 3D-Effekte und mehr in der [Aspose-Dokumentation](https://reference.aspose.com/cells/java/).
+**Wie wende ich Schatteneffekte auf mehrere Formen an?**  
+Durchlaufen Sie die Formensammlung und wenden Sie die `ShadowEffect` zu jeder Form.
+
+**Kann ich Schattenfarben in Aspose.Cells anpassen?**  
+Ja, verwenden Sie die `setColor()` Methode auf `ShadowEffect`.
+
+**Was ist, wenn meine Arbeitsmappe nach dem Anwenden von Effekten nicht richtig gespeichert wird?**  
+Stellen Sie sicher, dass Ihr Dateipfad korrekt ist und Sie über Schreibberechtigungen verfügen.
+
+**Wie verarbeite ich große Excel-Dateien effizient mit Aspose.Cells?**  
+Verwenden Sie speichereffiziente Techniken wie die Streaming-Datenverarbeitung.
+
+**Ist es möglich, mit Aspose.Cells andere visuelle Effekte anzuwenden?**  
+Absolut! Entdecken Sie Farbverlaufsfüllungen, 3D-Effekte und mehr in der [Aspose-Dokumentation](https://reference.aspose.com/cells/java/).
 
 ## Ressourcen
 

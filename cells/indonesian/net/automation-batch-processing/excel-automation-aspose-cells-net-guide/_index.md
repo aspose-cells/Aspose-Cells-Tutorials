@@ -193,20 +193,20 @@ Siap untuk meningkatkan keterampilan otomatisasi Excel Anda? Mulailah menerapkan
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells .NET-hez?**
-   - Pustaka canggih untuk mengelola berkas Excel dalam aplikasi .NET, menawarkan berbagai fungsi.
+**Mi az Aspose.Cells .NET-hez?**  
+Pustaka canggih untuk mengelola berkas Excel dalam aplikasi .NET, menawarkan berbagai fungsi.
 
-2. **Hogyan telepíthetem az Aspose.Cells for .NET-et?**
-   - Használja a .NET CLI-t vagy a csomagkezelőt a fenti beállítási szakaszban látható módon.
+**Hogyan telepíthetem az Aspose.Cells for .NET-et?**  
+Használja a .NET CLI-t vagy a csomagkezelőt a fenti beállítási szakaszban látható módon.
 
-3. **Ingyenesen használhatom az Aspose.Cells-t?**
-   - Ya, Anda dapat memulai dengan uji coba gratis untuk menjelajahi fitur-fiturnya.
+**Ingyenesen használhatom az Aspose.Cells-t?**  
+Ya, Anda dapat memulai dengan uji coba gratis untuk menjelajahi fitur-fiturnya.
 
-4. **Apa itu ListObjects di Aspose.Cells?**
-   - Mereka mewakili tabel dalam lembar Excel yang dapat Anda manipulasi secara terprogram.
+**Apa itu ListObjects di Aspose.Cells?**  
+Mereka mewakili tabel dalam lembar Excel yang dapat Anda manipulasi secara terprogram.
 
-5. **Bagaimana cara mengoptimalkan kinerja saat bekerja dengan buku kerja besar?**
-   - Ikuti praktik terbaik yang diuraikan dalam Pertimbangan Kinerja untuk manajemen memori yang efisien.
+**Bagaimana cara mengoptimalkan kinerja saat bekerja dengan buku kerja besar?**  
+Ikuti praktik terbaik yang diuraikan dalam Pertimbangan Kinerja untuk manajemen memori yang efisien.
 
 ## Erőforrás
 

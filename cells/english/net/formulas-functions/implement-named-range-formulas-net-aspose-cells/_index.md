@@ -151,16 +151,20 @@ You’ve now learned how to implement named range formulas in a localized contex
 
 ## FAQ Section
 
-1. **How do I handle different locales in Excel with Aspose.Cells?**
-   - Customize formulas using functions like `INDIRECT` that adapt to locale settings.
-2. **Can I automate multiple workbooks at once?**
-   - Yes, by iterating over workbook collections and applying the same logic.
-3. **What if my formula doesn't evaluate correctly in German?**
-   - Check for locale-specific syntax variations or use Aspose.Cells’ built-in functions for localization.
-4. **Is there a performance cost to using named ranges with formulas?**
-   - Generally minimal, but ensure efficient memory usage and avoid unnecessary recalculations.
-5. **How do I extend this solution to other locales beyond German?**
-   - Adjust formula strings to match the specific requirements of each locale.
+**How do I handle different locales in Excel with Aspose.Cells?**  
+Customize formulas using functions like `INDIRECT` that adapt to locale settings.
+
+**Can I automate multiple workbooks at once?**  
+Yes, by iterating over workbook collections and applying the same logic.
+
+**What if my formula doesn't evaluate correctly in German?**  
+Check for locale-specific syntax variations or use Aspose.Cells’ built-in functions for localization.
+
+**Is there a performance cost to using named ranges with formulas?**  
+Generally minimal, but ensure efficient memory usage and avoid unnecessary recalculations.
+
+**How do I extend this solution to other locales beyond German?**  
+Adjust formula strings to match the specific requirements of each locale.
 
 ## Resources
 

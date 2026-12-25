@@ -126,16 +126,21 @@ workbook.save(outputPath, SaveFormat.XLSX);
 若要繼續探索 Aspose.Cells 提供的功能，請考慮嘗試不同的功能和配置。
 
 ## 常見問題部分
-1. **Aspose.Cells 可以處理的最大數量是多少？**
-   - Aspose.Cells 預設處理非常大的數字，只要它們適合 Java 的 `BigDecimal` 限制。
-2. **如何確保不同系統之間的相容性？**
-   - 始終使用最新版本的 Aspose.Cells 來利用跨平台功能和更新。
-3. **我可以轉換結構複雜的 HTML 嗎？**
-   - 是的，Aspose.Cells 支援各種 HTML 結構，但請確保您的 `HtmlLoadOptions` 已適當配置。
-4. **如果在處理大檔案時遇到記憶體問題怎麼辦？**
-   - 調整 Java 的堆大小設定或使用流選項以較小的區塊處理資料。
-5. **除了 Excel 和 HTML 之外，還支援其他文件格式嗎？**
-   - 是的，Aspose.Cells 支援多種文件格式，包括 CSV、PDF 等。
+
+**Aspose.Cells 可以處理的最大數量是多少？**  
+Aspose.Cells 預設處理非常大的數字，只要它們適合 Java 的 `BigDecimal` 限制。
+
+**如何確保不同系統之間的相容性？**  
+始終使用最新版本的 Aspose.Cells 來利用跨平台功能和更新。
+
+**我可以轉換結構複雜的 HTML 嗎？**  
+是的，Aspose.Cells 支援各種 HTML 結構，但請確保您的 `HtmlLoadOptions` 已適當配置。
+
+**如果在處理大檔案時遇到記憶體問題怎麼辦？**  
+調整 Java 的堆大小設定或使用流選項以較小的區塊處理資料。
+
+**除了 Excel 和 HTML 之外，還支援其他文件格式嗎？**  
+是的，Aspose.Cells 支援多種文件格式，包括 CSV、PDF 等。
 
 ## 資源
 - **文件**： [Aspose.Cells Java參考](https://reference.aspose.com/cells/java/)

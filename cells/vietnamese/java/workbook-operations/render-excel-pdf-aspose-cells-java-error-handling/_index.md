@@ -119,16 +119,21 @@ Việc bỏ qua các lỗi trong quá trình kết xuất PDF sẽ có lợi tro
 Hướng dẫn này cung cấp cách tiếp cận chi tiết để xử lý lỗi trong quá trình chuyển đổi Excel sang PDF bằng Aspose.Cells for Java. Điều này đảm bảo ứng dụng của bạn xử lý tệp trơn tru, ngay cả khi xảy ra sự cố nhỏ trong dữ liệu nguồn. Khám phá các tính năng nâng cao hơn do Aspose.Cells cung cấp, chẳng hạn như định dạng và xử lý biểu đồ trong PDF, như các bước tiếp theo.
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi phải làm sao nếu gặp phải vấn đề cấp phép với Aspose.Cells?**
-   - Đảm bảo bạn đã áp dụng giấy phép của mình một cách chính xác. Truy cập [Trang mua hàng của Aspose](https://purchase.aspose.com/buy) để biết thêm chi tiết về việc xin giấy phép.
-2. **Làm thế nào để tối ưu hóa việc sử dụng bộ nhớ khi chuyển đổi các tệp Excel lớn?**
-   - Chia nhỏ bảng tính thành các phần nhỏ hơn hoặc tối ưu hóa dữ liệu trước khi chuyển đổi.
-3. **Tôi có thể chỉ chuyển đổi một số trang tính cụ thể sang PDF không?**
-   - Có, thiết lập các trang tính cụ thể để chuyển đổi bằng cách sử dụng `PdfSaveOptions`.
-4. **Phiên bản Java nào tương thích với Aspose.Cells cho Java?**
-   - Aspose.Cells hỗ trợ hầu hết các phiên bản Java hiện đại. Kiểm tra [Tài liệu Aspose](https://reference.aspose.com/cells/java/) để biết thông tin cụ thể.
-5. **Tôi có thể tìm thêm ví dụ và hỗ trợ ở đâu?**
-   - Ghé thăm [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9) hoặc kiểm tra chính thức [tài liệu](https://reference.aspose.com/cells/java/).
+
+**Tôi phải làm sao nếu gặp phải vấn đề cấp phép với Aspose.Cells?**  
+Đảm bảo bạn đã áp dụng giấy phép của mình một cách chính xác. Truy cập [Trang mua hàng của Aspose](https://purchase.aspose.com/buy) để biết thêm chi tiết về việc xin giấy phép.
+
+**Làm thế nào để tối ưu hóa việc sử dụng bộ nhớ khi chuyển đổi các tệp Excel lớn?**  
+Chia nhỏ bảng tính thành các phần nhỏ hơn hoặc tối ưu hóa dữ liệu trước khi chuyển đổi.
+
+**Tôi có thể chỉ chuyển đổi một số trang tính cụ thể sang PDF không?**  
+Có, thiết lập các trang tính cụ thể để chuyển đổi bằng cách sử dụng `PdfSaveOptions`.
+
+**Phiên bản Java nào tương thích với Aspose.Cells cho Java?**  
+Aspose.Cells hỗ trợ hầu hết các phiên bản Java hiện đại. Kiểm tra [Tài liệu Aspose](https://reference.aspose.com/cells/java/) để biết thông tin cụ thể.
+
+**Tôi có thể tìm thêm ví dụ và hỗ trợ ở đâu?**  
+Ghé thăm [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9) hoặc kiểm tra chính thức [tài liệu](https://reference.aspose.com/cells/java/).
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu tham khảo Java Aspose.Cells](https://reference.aspose.com/cells/java/)

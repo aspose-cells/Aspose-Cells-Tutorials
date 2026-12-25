@@ -159,20 +159,20 @@ Klaar om je Excel-vaardigheden naar een hoger niveau te tillen? Probeer deze fun
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Cells voor .NET?**  
-   Een krachtige bibliotheek voor het programmatisch beheren en manipuleren van Excel-bestanden.
-   
-2. **Hoe installeer ik Aspose.Cells op mijn computer?**  
-   Gebruik de .NET CLI of Package Manager zoals hierboven beschreven.
+**Wat is Aspose.Cells voor .NET?**  
+Een krachtige bibliotheek voor het programmatisch beheren en manipuleren van Excel-bestanden.
 
-3. **Kan ik meer dan één rij of kolom tegelijk groeperen?**  
-   Ja, je kunt aanpassen `StartRow`, `TotalCount` voor rijen en `StartColumn`, `TotalCount` voor kolommen dienovereenkomstig.
+**Hoe installeer ik Aspose.Cells op mijn computer?**  
+Gebruik de .NET CLI of Package Manager zoals hierboven beschreven.
 
-4. **Wat moet ik doen als mijn Excel-bestand te groot is om efficiënt te kunnen verwerken?**  
-   Overweeg om de gegevensverwerking in delen te optimaliseren of gebruik te maken van de geavanceerde functies van Aspose.Cells, zoals streaming.
+**Kan ik meer dan één rij of kolom tegelijk groeperen?**  
+Ja, je kunt aanpassen `StartRow`, `TotalCount` voor rijen en `StartColumn`, `TotalCount` voor kolommen dienovereenkomstig.
 
-5. **Waar kan ik meer informatie over Aspose.Cells vinden?**  
-   Controleer de [Aspose-documentatie](https://reference.aspose.com/cells/net/) en andere links voor uitgebreide handleidingen en ondersteuning.
+**Wat moet ik doen als mijn Excel-bestand te groot is om efficiënt te kunnen verwerken?**  
+Overweeg om de gegevensverwerking in delen te optimaliseren of gebruik te maken van de geavanceerde functies van Aspose.Cells, zoals streaming.
+
+**Waar kan ik meer informatie over Aspose.Cells vinden?**  
+Controleer de [Aspose-documentatie](https://reference.aspose.com/cells/net/) en andere links voor uitgebreide handleidingen en ondersteuning.
 
 ## Bronnen
 

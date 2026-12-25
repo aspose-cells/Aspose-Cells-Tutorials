@@ -160,16 +160,21 @@ tym samouczku dowiedziałeś się, jak wykorzystać Aspose.Cells for Java do imp
 Kolejne kroki obejmują eksperymentowanie z innymi funkcjami pakietu Aspose.Cells lub integrację go z istniejącymi projektami w celu zapewnienia płynnej obsługi danych.
 
 ## Sekcja FAQ
-1. **Czym jest niestandardowy filtr obciążenia?**
-   - Niestandardowy filtr ładowania umożliwia kontrolowanie, które części skoroszytu programu Excel są ładowane, co zwiększa wydajność.
-2. **Czy mogę eksportować arkusze kalkulacyjne w formatach innych niż PNG?**
-   - Tak, Aspose.Cells obsługuje różne typy obrazów; dostosuj `setImageType` odpowiednio parametr.
-3. **Jak wydajnie obsługiwać duże pliki Excela?**
-   - Używaj niestandardowych filtrów ładowania, aby ładować tylko niezbędne dane i efektywnie zarządzać ustawieniami pamięci.
-4. **Czy można stosować wiele filtrów jednocześnie?**
-   - Oczywiście, skonfiguruj wiele warunków w ramach `startSheet` metoda kontroli kompleksowej.
-5. **Co zrobić, jeśli mój skoroszyt nie ładuje się prawidłowo?**
-   - Sprawdź dokładnie konfigurację filtrów i upewnij się, że ścieżki plików są prawidłowe.
+
+**Czym jest niestandardowy filtr obciążenia?**  
+Niestandardowy filtr ładowania umożliwia kontrolowanie, które części skoroszytu programu Excel są ładowane, co zwiększa wydajność.
+
+**Czy mogę eksportować arkusze kalkulacyjne w formatach innych niż PNG?**  
+Tak, Aspose.Cells obsługuje różne typy obrazów; dostosuj `setImageType` odpowiednio parametr.
+
+**Jak wydajnie obsługiwać duże pliki Excela?**  
+Używaj niestandardowych filtrów ładowania, aby ładować tylko niezbędne dane i efektywnie zarządzać ustawieniami pamięci.
+
+**Czy można stosować wiele filtrów jednocześnie?**  
+Oczywiście, skonfiguruj wiele warunków w ramach `startSheet` metoda kontroli kompleksowej.
+
+**Co zrobić, jeśli mój skoroszyt nie ładuje się prawidłowo?**  
+Sprawdź dokładnie konfigurację filtrów i upewnij się, że ścieżki plików są prawidłowe.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/java/)

@@ -167,20 +167,20 @@ Untuk penjelajahan lebih jauh, pertimbangkan untuk mendalami fitur-fitur Aspose.
 
 ## GYIK szekció
 
-1. **Mi az a névvel ellátott tartomány az Excelben?**
-   - Rentang bernama menetapkan nama pada sel, grup sel, baris, kolom, atau bahkan rentang kompleks.
+**Mi az a névvel ellátott tartomány az Excelben?**  
+Rentang bernama menetapkan nama pada sel, grup sel, baris, kolom, atau bahkan rentang kompleks.
 
-2. **Használhatom az Aspose.Cells-t más programozási nyelvekkel?**
-   - Ya! Aspose.Cells mendukung banyak bahasa termasuk .NET, C++, dan Python.
+**Használhatom az Aspose.Cells-t más programozási nyelvekkel?**  
+Ya! Aspose.Cells mendukung banyak bahasa termasuk .NET, C++, dan Python.
 
-3. **Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**
-   - Gunakan opsi streaming yang tersedia di Aspose.Cells untuk memproses data tanpa memuat seluruh file ke dalam memori.
+**Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**  
+Gunakan opsi streaming yang tersedia di Aspose.Cells untuk memproses data tanpa memuat seluruh file ke dalam memori.
 
-4. **Apa saja masalah umum dengan Aspose.Cells?**
-   - Masalah umum meliputi kesalahan lisensi atau pengecualian saat menangani file yang rusak; pastikan lingkungan Anda diatur dengan benar.
+**Apa saja masalah umum dengan Aspose.Cells?**  
+Masalah umum meliputi kesalahan lisensi atau pengecualian saat menangani file yang rusak; pastikan lingkungan Anda diatur dengan benar.
 
-5. **Bisakah saya menyesuaikan pemformatan sel menggunakan Aspose.Cells?**
-   - Tentu saja! Aspose.Cells menawarkan dukungan yang luas untuk menyesuaikan gaya dan format sel secara terprogram.
+**Bisakah saya menyesuaikan pemformatan sel menggunakan Aspose.Cells?**  
+Tentu saja! Aspose.Cells menawarkan dukungan yang luas untuk menyesuaikan gaya dan format sel secara terprogram.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

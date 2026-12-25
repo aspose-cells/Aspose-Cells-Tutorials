@@ -123,16 +123,20 @@ Personalizar los separadores decimales y de grupo con Aspose.Cells para .NET es 
 
 ## Sección de preguntas frecuentes
 
-1. **¿Puedo cambiar los separadores después de crear un libro de trabajo?**
-   - Sí, la configuración se puede modificar en cualquier momento antes de guardar el archivo.
-2. **¿Qué formatos se admiten para separadores decimales y de grupo?**
-   - Se admiten los caracteres más comunes, como puntos, comas y espacios, según los requisitos regionales.
-3. **¿Cómo puedo manejar archivos grandes de Excel de manera eficiente?**
-   - Utilice las funciones de optimización de memoria de Aspose.Cells y procese los datos en fragmentos si es necesario.
-4. **¿Existen limitaciones para utilizar una licencia temporal para el desarrollo?**
-   - Las licencias temporales permiten el acceso a todas las funciones, pero vencen después de 30 días; se requiere renovación o compra para continuar usándolas.
-5. **¿Puedo integrar esta solución con otras aplicaciones .NET?**
-   - Por supuesto, Aspose.Cells se integra perfectamente en cualquier aplicación basada en .NET.
+**¿Puedo cambiar los separadores después de crear un libro de trabajo?**  
+Sí, la configuración se puede modificar en cualquier momento antes de guardar el archivo.
+
+**¿Qué formatos se admiten para separadores decimales y de grupo?**  
+Se admiten los caracteres más comunes, como puntos, comas y espacios, según los requisitos regionales.
+
+**¿Cómo puedo manejar archivos grandes de Excel de manera eficiente?**  
+Utilice las funciones de optimización de memoria de Aspose.Cells y procese los datos en fragmentos si es necesario.
+
+**¿Existen limitaciones para utilizar una licencia temporal para el desarrollo?**  
+Las licencias temporales permiten el acceso a todas las funciones, pero vencen después de 30 días; se requiere renovación o compra para continuar usándolas.
+
+**¿Puedo integrar esta solución con otras aplicaciones .NET?**  
+Por supuesto, Aspose.Cells se integra perfectamente en cualquier aplicación basada en .NET.
 
 ## Recursos
 - [Documentación de Aspose.Cells](https://reference.aspose.com/cells/net/)

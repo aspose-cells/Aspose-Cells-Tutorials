@@ -185,17 +185,17 @@ Workbook workbook = new Workbook();
 
 ## 常見問題部分
 
-1. **使用 Aspose.Cells for Java 的主要優點是什麼？**
-   - 在 Java 環境中自動執行 Excel 任務，提高生產力並減少手動錯誤。
+**使用 Aspose.Cells for Java 的主要優點是什麼？**  
+在 Java 環境中自動執行 Excel 任務，提高生產力並減少手動錯誤。
 
-2. **如果我不使用 Maven 或 Gradle，該如何安裝 Aspose.Cells？**
-   - 直接從下載 JAR 文件 [Aspose 下載](https://releases.aspose.com/cells/java/) 並將它們包含在您的專案類路徑中。
+**如果我不使用 Maven 或 Gradle，該如何安裝 Aspose.Cells？**  
+直接從下載 JAR 文件 [Aspose 下載](https://releases.aspose.com/cells/java/) 並將它們包含在您的專案類路徑中。
 
-3. **我可以將多個條件格式規則套用到單一儲存格區域嗎？**
-   - 是的，Aspose.Cells 允許在指定範圍內進行複雜的規則配置。
+**我可以將多個條件格式規則套用到單一儲存格區域嗎？**  
+是的，Aspose.Cells 允許在指定範圍內進行複雜的規則配置。
 
-4. **如何將條件類型從 BETWEEN 變更為 GREATER_THAN？**
-   - 修改 `addCondition` 方法參數：
-     ```java
-     fcs.addCondition(FormatConditionType.CELL_VALUE, OperatorType.GREATER, "100", null);
-     ```
+**如何將條件類型從 BETWEEN 變更為 GREATER_THAN？**  
+修改 `addCondition` 方法參數：
+ ```java
+ fcs.addCondition(FormatConditionType.CELL_VALUE, OperatorType.GREATER, "100", null);
+ ```

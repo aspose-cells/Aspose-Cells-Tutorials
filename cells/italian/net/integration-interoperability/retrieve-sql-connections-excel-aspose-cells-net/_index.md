@@ -154,20 +154,20 @@ Pronti a fare il passo successivo? Implementate queste tecniche nei vostri proge
 
 ## Sezione FAQ
 
-1. **Come posso gestire in modo efficiente file Excel di grandi dimensioni?**
-   - Utilizzare le opzioni di streaming fornite da Aspose.Cells per elaborare in modo incrementale grandi set di dati.
+**Come posso gestire in modo efficiente file Excel di grandi dimensioni?**  
+Utilizzare le opzioni di streaming fornite da Aspose.Cells per elaborare in modo incrementale grandi set di dati.
 
-2. **Posso usare Aspose.Cells per applicazioni multipiattaforma?**
-   - Sì, a patto che la piattaforma supporti gli ambienti runtime .NET come .NET Core o Mono.
+**Posso usare Aspose.Cells per applicazioni multipiattaforma?**  
+Sì, a patto che la piattaforma supporti gli ambienti runtime .NET come .NET Core o Mono.
 
-3. **Quali sono alcuni problemi comuni con il recupero della connessione SQL?**
-   - Assicurati che tutte le connessioni in Excel siano definite correttamente e compatibili con la configurazione del tuo database.
+**Quali sono alcuni problemi comuni con il recupero della connessione SQL?**  
+Assicurati che tutte le connessioni in Excel siano definite correttamente e compatibili con la configurazione del tuo database.
 
-4. **Come posso risolvere gli errori relativi alla licenza?**
-   - Verificare che il percorso del file di licenza sia corretto e accessibile durante l'esecuzione.
+**Come posso risolvere gli errori relativi alla licenza?**  
+Verificare che il percorso del file di licenza sia corretto e accessibile durante l'esecuzione.
 
-5. **È possibile aggiornare programmaticamente le connessioni dati esistenti?**
-   - Sì, puoi modificare i dettagli della connessione utilizzando i metodi API di Aspose.Cells.
+**È possibile aggiornare programmaticamente le connessioni dati esistenti?**  
+Sì, puoi modificare i dettagli della connessione utilizzando i metodi API di Aspose.Cells.
 
 ## Risorse
 - **Documentazione**: [Documentazione di Aspose.Cells per .NET](https://reference.aspose.com/cells/net/)

@@ -112,20 +112,21 @@ Nauczyłeś się otwierać i zarządzać plikami TSV za pomocą Aspose.Cells dla
 Gotowy na podniesienie swoich umiejętności zarządzania danymi? Spróbuj wdrożyć to rozwiązanie już dziś!
 
 ## Sekcja FAQ
-1. **Jaki jest najlepszy sposób obsługi dużych plików TSV za pomocą Aspose.Cells?**
-   - Aby efektywnie zarządzać pamięcią, należy korzystać z ładowania i rozładowywania opartego na strumieniach.
 
-2. **Czy mogę przekonwertować plik TSV na inny format za pomocą Aspose.Cells?**
-   - Tak, po załadowaniu pliku możesz go zapisać w różnych formatach, takich jak XLSX lub CSV.
+**Jaki jest najlepszy sposób obsługi dużych plików TSV za pomocą Aspose.Cells?**  
+Aby efektywnie zarządzać pamięcią, należy korzystać z ładowania i rozładowywania opartego na strumieniach.
 
-3. **Czy potrzebuję licencji na wszystkie funkcje Aspose.Cells?**
-   - Tymczasowa licencja zapewnia pełną funkcjonalność w okresie próbnym; w celu dalszego korzystania wymagany jest zakup licencji.
+**Czy mogę przekonwertować plik TSV na inny format za pomocą Aspose.Cells?**  
+Tak, po załadowaniu pliku możesz go zapisać w różnych formatach, takich jak XLSX lub CSV.
 
-4. **Czy mogę liczyć na pomoc, jeśli wystąpią jakieś problemy?**
-   - Tak, odwiedź [Wsparcie Aspose](https://forum.aspose.com/c/cells/9) po pomoc.
+**Czy potrzebuję licencji na wszystkie funkcje Aspose.Cells?**  
+Tymczasowa licencja zapewnia pełną funkcjonalność w okresie próbnym; w celu dalszego korzystania wymagany jest zakup licencji.
 
-5. **Jak obsługiwać znaki specjalne w plikach TSV za pomocą Aspose.Cells?**
-   - Upewnij się, że opcje ładowania są skonfigurowane w sposób umożliwiający prawidłową interpretację kodowania znaków.
+**Czy mogę liczyć na pomoc, jeśli wystąpią jakieś problemy?**  
+Tak, odwiedź [Wsparcie Aspose](https://forum.aspose.com/c/cells/9) po pomoc.
+
+**Jak obsługiwać znaki specjalne w plikach TSV za pomocą Aspose.Cells?**  
+Upewnij się, że opcje ładowania są skonfigurowane w sposób umożliwiający prawidłową interpretację kodowania znaków.
 
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/)

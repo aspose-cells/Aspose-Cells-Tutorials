@@ -126,16 +126,21 @@ Du har lärt dig hur du använder Aspose.Cells .NET för att spåra beroende cel
 Utforska hur man integrerar dessa tekniker i större applikationer eller fördjupa sig i Aspose.Cells-funktioner som diagrammanipulation eller avancerad formatering.
 
 ## FAQ-sektion
-1. **Vad är den primära användningen av att spåra cellberoenden?**
-   - Förstå datakopplingar som påverkar beräkningar i en Excel-arbetsbok.
-2. **Kan jag spåra beroenden för flera celler samtidigt?**
-   - Ja, iterera över ett intervall och tillämpa beroendekontroller på varje cell.
-3. **Vad ska jag göra om Aspose.Cells-biblioteket inte känns igen?**
-   - Säkerställ korrekt installation via NuGet och korrekta projektreferenser.
-4. **Kostar det något att använda Aspose.Cells för .NET?**
-   - En gratis provperiod är tillgänglig, men ett licensköp krävs för långvarig användning.
-5. **Hur hanterar jag fel vid spårning av beroenden?**
-   - Implementera try-catch-block för att hantera undantag och säkerställa smidig exekvering.
+
+**Vad är den primära användningen av att spåra cellberoenden?**  
+Förstå datakopplingar som påverkar beräkningar i en Excel-arbetsbok.
+
+**Kan jag spåra beroenden för flera celler samtidigt?**  
+Ja, iterera över ett intervall och tillämpa beroendekontroller på varje cell.
+
+**Vad ska jag göra om Aspose.Cells-biblioteket inte känns igen?**  
+Säkerställ korrekt installation via NuGet och korrekta projektreferenser.
+
+**Kostar det något att använda Aspose.Cells för .NET?**  
+En gratis provperiod är tillgänglig, men ett licensköp krävs för långvarig användning.
+
+**Hur hanterar jag fel vid spårning av beroenden?**  
+Implementera try-catch-block för att hantera undantag och säkerställa smidig exekvering.
 
 ## Resurser
 - [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/)

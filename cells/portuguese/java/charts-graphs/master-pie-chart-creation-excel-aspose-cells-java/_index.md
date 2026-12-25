@@ -165,9 +165,12 @@ Para otimizar o desempenho:
 Seguindo este guia, você aprendeu a criar, configurar e personalizar gráficos de pizza no Excel usando o Aspose.Cells para Java. Esta poderosa biblioteca permite que desenvolvedores integrem funcionalidades avançadas de planilhas em seus aplicativos Java com perfeição.
 Para uma exploração mais aprofundada, considere explorar outros tipos de gráficos ou estender seus recursos de manipulação de dados com recursos adicionais oferecidos pelo Aspose.Cells.
 ## Seção de perguntas frequentes
-1. **Posso usar o Aspose.Cells gratuitamente?**
-   - Sim, um teste gratuito está disponível. Para acesso completo aos recursos sem limitações, você pode solicitar uma licença temporária.
-2. **É possível criar outros tipos de gráficos usando Aspose.Cells?**
-   - Com certeza! Você pode criar gráficos de barras, gráficos de linhas e muito mais ajustando o `ChartType`.
-3. **Como lidar com grandes conjuntos de dados no Excel com Java?**
-   - Use técnicas eficientes de carregamento de dados e considere fazer streaming para arquivos muito grandes.
+
+**Posso usar o Aspose.Cells gratuitamente?**  
+Sim, um teste gratuito está disponível. Para acesso completo aos recursos sem limitações, você pode solicitar uma licença temporária.
+
+**É possível criar outros tipos de gráficos usando Aspose.Cells?**  
+Com certeza! Você pode criar gráficos de barras, gráficos de linhas e muito mais ajustando o `ChartType`.
+
+**Como lidar com grandes conjuntos de dados no Excel com Java?**  
+Use técnicas eficientes de carregamento de dados e considere fazer streaming para arquivos muito grandes.

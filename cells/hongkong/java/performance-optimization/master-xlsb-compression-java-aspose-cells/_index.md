@@ -164,20 +164,20 @@ workbook.save(outDir + "/LargeSampleFile_level_9_out.xlsb", options);
 
 ## 常見問題部分
 
-1. **我可以在沒有許可證的情況下使用 Aspose.Cells 嗎？**
-   - 是的，您可以開始免費試用，試用期為 30 天，包含全部功能。
+**我可以在沒有許可證的情況下使用 Aspose.Cells 嗎？**  
+是的，您可以開始免費試用，試用期為 30 天，包含全部功能。
 
-2. **如何有效處理大型資料集？**
-   - 考慮使用批次和適當的壓縮等級來優化效能。
+**如何有效處理大型資料集？**  
+考慮使用批次和適當的壓縮等級來優化效能。
 
-3. **Aspose.Cells 是否與所有 Java 版本相容？**
-   - 它需要 JDK 8 或更高版本，以確保與現代 Java 環境的兼容性。
+**Aspose.Cells 是否與所有 Java 版本相容？**  
+它需要 JDK 8 或更高版本，以確保與現代 Java 環境的兼容性。
 
-4. **使用 LEVEL_9 壓縮有什麼好處？**
-   - 最大限度地減少文件大小，非常適合長期儲存和存檔目的。
+**使用 LEVEL_9 壓縮有什麼好處？**  
+最大限度地減少文件大小，非常適合長期儲存和存檔目的。
 
-5. **在哪裡可以找到更多有關 Aspose.Cells 的資源？**
-   - 訪問 [Aspose的官方文檔](https://reference.aspose.com/cells/java/) 以及提供全面指南和社區援助的支援論壇。
+**在哪裡可以找到更多有關 Aspose.Cells 的資源？**  
+訪問 [Aspose的官方文檔](https://reference.aspose.com/cells/java/) 以及提供全面指南和社區援助的支援論壇。
 
 ## 資源
 - [文件](https://reference.aspose.com/cells/java/)

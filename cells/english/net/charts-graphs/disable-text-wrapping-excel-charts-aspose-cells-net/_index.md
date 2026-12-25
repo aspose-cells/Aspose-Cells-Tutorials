@@ -121,16 +121,21 @@ You now know how to disable text wrapping for data labels in Excel charts using 
 Explore further with [Aspose.Cells documentation](https://reference.aspose.com/cells/net/) and experiment with other features. Try implementing this solution in your projects today!
 
 ## FAQ Section
-1. **What are the benefits of using Aspose.Cells for .NET?**
-   - It allows seamless Excel file manipulations without needing Microsoft Office installed.
-2. **How do I update to a newer version of Aspose.Cells?**
-   - Use NuGet or download from the official site.
-3. **Can I use Aspose.Cells in my commercial projects?**
-   - Yes, with an appropriate license; see [Aspose Purchase](https://purchase.aspose.com/buy) for details.
-4. **What if text wrapping is still visible after setting `IsTextWrapped` to false?**
-   - Ensure the chart series are updated and saved correctly. Recheck your code logic as well.
-5. **Where can I find more examples of Aspose.Cells functionalities?**
-   - Explore [Aspose's official documentation](https://reference.aspose.com/cells/net/) for various use cases and code samples.
+
+**What are the benefits of using Aspose.Cells for .NET?**  
+It allows seamless Excel file manipulations without needing Microsoft Office installed.
+
+**How do I update to a newer version of Aspose.Cells?**  
+Use NuGet or download from the official site.
+
+**Can I use Aspose.Cells in my commercial projects?**  
+Yes, with an appropriate license; see [Aspose Purchase](https://purchase.aspose.com/buy) for details.
+
+**What if text wrapping is still visible after setting `IsTextWrapped` to false?**  
+Ensure the chart series are updated and saved correctly. Recheck your code logic as well.
+
+**Where can I find more examples of Aspose.Cells functionalities?**  
+Explore [Aspose's official documentation](https://reference.aspose.com/cells/net/) for various use cases and code samples.
 
 ## Resources
 - **Documentation:** [Aspose.Cells .NET Documentation](https://reference.aspose.com/cells/net/)

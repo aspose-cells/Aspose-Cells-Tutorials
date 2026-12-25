@@ -165,20 +165,20 @@ Denemeye hazır mısınız? Bu adımları bugün uygulamaya başlayın ve Excel 
 
 ## SSS Bölümü
 
-1. **Aspose.Cells için gereken minimum Java sürümü nedir?** 
-   Aspose.Cells for Java ile çalışmak için en azından Java 8'e ihtiyacınız var.
+**Aspose.Cells için gereken minimum Java sürümü nedir?**  
+Aspose.Cells for Java ile çalışmak için en azından Java 8'e ihtiyacınız var.
 
-2. **Bellek sorunları yaşamadan büyük dosyalarla nasıl başa çıkabilirim?**
-   JVM ayarlarını optimize edin ve gerekirse görevleri parçalamayı düşünün.
+**Bellek sorunları yaşamadan büyük dosyalarla nasıl başa çıkabilirim?**  
+JVM ayarlarını optimize edin ve gerekirse görevleri parçalamayı düşünün.
 
-3. **Aspose.Cells'i ticari bir projede kullanabilir miyim?**
-   Evet, ancak tüm özelliklere erişim için uygun lisansa sahip olduğunuzdan emin olun.
+**Aspose.Cells'i ticari bir projede kullanabilir miyim?**  
+Evet, ancak tüm özelliklere erişim için uygun lisansa sahip olduğunuzdan emin olun.
 
-4. **Excel dosyam resimler içeriyorsa ne olur? Bunlar PDF'de korunacak mı?**
-   Dönüştürme sırasında görüntüler korunur; görüntü kalitesi ayarlamaları için ayarları kontrol edin.
+**Excel dosyam resimler içeriyorsa ne olur? Bunlar PDF'de korunacak mı?**  
+Dönüştürme sırasında görüntüler korunur; görüntü kalitesi ayarlamaları için ayarları kontrol edin.
 
-5. **PDF olarak kaydederken sayfa yönünü nasıl özelleştirebilirim?**
-   Ek kullan `PdfSaveOptions` gibi özellikler `setPageOrientation()` İstediğiniz yönelimi ayarlamak için.
+**PDF olarak kaydederken sayfa yönünü nasıl özelleştirebilirim?**  
+Ek kullan `PdfSaveOptions` gibi özellikler `setPageOrientation()` İstediğiniz yönelimi ayarlamak için.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/java/)

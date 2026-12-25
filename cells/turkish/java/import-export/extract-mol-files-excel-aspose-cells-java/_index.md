@@ -137,20 +137,20 @@ Bu çıkarma özelliğini bugün uygulamaya çalışın ve veri yönetimi beceri
 
 ## SSS Bölümü (H2)
 
-1. **Aspose.Cells kullanarak .mol dışındaki dosyaları çıkarabilir miyim?**
-   - Evet, Excel çalışma kitaplarına OLE nesneleri olarak yerleştirilmiş çeşitli dosya türlerini çıkarabilirsiniz.
+**Aspose.Cells kullanarak .mol dışındaki dosyaları çıkarabilir miyim?**  
+Evet, Excel çalışma kitaplarına OLE nesneleri olarak yerleştirilmiş çeşitli dosya türlerini çıkarabilirsiniz.
 
-2. **Çalışma kitabım gömülü nesneler içeren birden fazla sayfa içeriyorsa ne yapmalıyım?**
-   - Kod her sayfayı yineleyerek gömülü tüm OLE nesnelerini işler.
+**Çalışma kitabım gömülü nesneler içeren birden fazla sayfa içeriyorsa ne yapmalıyım?**  
+Kod her sayfayı yineleyerek gömülü tüm OLE nesnelerini işler.
 
-3. **Büyük dosyaları nasıl verimli bir şekilde yönetebilirim?**
-   - Verileri parçalar halinde işleyin veya daha iyi bellek yönetimi için ortamınızı optimize edin.
+**Büyük dosyaları nasıl verimli bir şekilde yönetebilirim?**  
+Verileri parçalar halinde işleyin veya daha iyi bellek yönetimi için ortamınızı optimize edin.
 
-4. **Aspose.Cells'i kullanmak ücretsiz mi?**
-   - Ücretsiz deneme sürümü mevcuttur, ancak deneme süresinin ötesinde sürekli kullanım için lisans satın alınması gerekebilir.
+**Aspose.Cells'i kullanmak ücretsiz mi?**  
+Ücretsiz deneme sürümü mevcuttur, ancak deneme süresinin ötesinde sürekli kullanım için lisans satın alınması gerekebilir.
 
-5. **Bu yöntem diğer programlama dilleriyle entegre edilebilir mi?**
-   - Evet, benzer işlevsellik Aspose.Cells kullanılarak .NET veya C++ ortamlarında elde edilebilir.
+**Bu yöntem diğer programlama dilleriyle entegre edilebilir mi?**  
+Evet, benzer işlevsellik Aspose.Cells kullanılarak .NET veya C++ ortamlarında elde edilebilir.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Cells Java Belgeleri](https://reference.aspose.com/cells/java/)

@@ -232,16 +232,20 @@ További felfedezéshez érdemes lehet belemerülni a fejlettebb funkciókba, mi
 
 ## GYIK szekció
 
-1. **Hogyan telepíthetem az Aspose.Cells-t Java-hoz?**
-   - A fent részletezett módon Maven vagy Gradle használatával is beillesztheted a projektedbe.
-2. **Több cellát is formázhatok egyszerre?**
-   - Igen, iteráljon egy cellatartományon, és alkalmazzon stílusokat programozottan.
-3. **Mi van, ha a munkafüzetem túl nagy ahhoz, hogy hatékonyan kezeljem?**
-   - Használjon folyamatos adatfolyam-módszereket, és ügyeljen a memória megfelelő kezelésére.
-4. **Az Aspose.Cells kompatibilis az összes Java verzióval?**
-   - JDK 8-as és újabb verziókon tesztelték; azonban mindig ellenőrizd a kompatibilitást az adott beállítással.
-5. **Használhatom ezt a könyvtárat kereskedelmi alkalmazásokban?**
-   - Igen, de mindenképpen szerezd be a megfelelő licencet az Aspose-tól.
+**Hogyan telepíthetem az Aspose.Cells-t Java-hoz?**  
+A fent részletezett módon Maven vagy Gradle használatával is beillesztheted a projektedbe.
+
+**Több cellát is formázhatok egyszerre?**  
+Igen, iteráljon egy cellatartományon, és alkalmazzon stílusokat programozottan.
+
+**Mi van, ha a munkafüzetem túl nagy ahhoz, hogy hatékonyan kezeljem?**  
+Használjon folyamatos adatfolyam-módszereket, és ügyeljen a memória megfelelő kezelésére.
+
+**Az Aspose.Cells kompatibilis az összes Java verzióval?**  
+JDK 8-as és újabb verziókon tesztelték; azonban mindig ellenőrizd a kompatibilitást az adott beállítással.
+
+**Használhatom ezt a könyvtárat kereskedelmi alkalmazásokban?**  
+Igen, de mindenképpen szerezd be a megfelelő licencet az Aspose-tól.
 
 ## Kulcsszóajánlások
 - Elsődleges kulcsszó: „Aspose.Cells Java”

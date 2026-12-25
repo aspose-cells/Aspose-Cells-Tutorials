@@ -153,16 +153,21 @@ Dalam tutorial ini, kami menjajaki inisialisasi penyedia aliran kustom menggunak
 Siap menerapkan solusi ini? Coba atur Stream Provider di proyek Anda hari ini!
 
 ## GYIK szekció
-1. **Apa itu penyedia streaming, dan mengapa saya membutuhkannya?**
-   - Penyedia aliran mengelola jalur keluaran berkas secara dinamis, penting untuk aplikasi yang menangani banyak berkas.
-2. **Bagaimana saya dapat memecahkan masalah dengan jalur file yang tidak dibuat?**
-   - Periksa izin direktori dan pastikan jalur yang diberikan ke `FileOutputStream` adalah sah.
-3. **Apakah perlu menutup aliran secara manual di Java?**
-   - Ya, menutup aliran membantu mencegah kebocoran sumber daya dan memastikan integritas data.
-4. **Bisakah implementasi ini digunakan untuk format file lain selain Excel?**
-   - Aspose.Cells secara khusus menangani file Excel, tetapi konsep serupa berlaku untuk pustaka lain.
-5. **Bagaimana penggunaan penyedia aliran khusus meningkatkan kinerja?**
-   - Mengoptimalkan bagaimana dan di mana file disimpan, mengurangi operasi I/O disk dan meningkatkan efisiensi.
+
+**Apa itu penyedia streaming, dan mengapa saya membutuhkannya?**  
+Penyedia aliran mengelola jalur keluaran berkas secara dinamis, penting untuk aplikasi yang menangani banyak berkas.
+
+**Bagaimana saya dapat memecahkan masalah dengan jalur file yang tidak dibuat?**  
+Periksa izin direktori dan pastikan jalur yang diberikan ke `FileOutputStream` adalah sah.
+
+**Apakah perlu menutup aliran secara manual di Java?**  
+Ya, menutup aliran membantu mencegah kebocoran sumber daya dan memastikan integritas data.
+
+**Bisakah implementasi ini digunakan untuk format file lain selain Excel?**  
+Aspose.Cells secara khusus menangani file Excel, tetapi konsep serupa berlaku untuk pustaka lain.
+
+**Bagaimana penggunaan penyedia aliran khusus meningkatkan kinerja?**  
+Mengoptimalkan bagaimana dan di mana file disimpan, mengurangi operasi I/O disk dan meningkatkan efisiensi.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/java/)

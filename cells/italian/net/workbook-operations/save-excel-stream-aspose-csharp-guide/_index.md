@@ -130,20 +130,20 @@ Per esplorare ulteriormente le potenzialità di Aspose.Cells, ti consigliamo di 
 
 ## Sezione FAQ
 
-1. **Che cos'è Aspose.Cells per .NET?**
-   - È una libreria che fornisce strumenti per creare e manipolare file Excel in ambienti .NET.
+**Che cos'è Aspose.Cells per .NET?**  
+È una libreria che fornisce strumenti per creare e manipolare file Excel in ambienti .NET.
 
-2. **Posso salvare più fogli contemporaneamente?**
-   - Sì, è possibile salvare l'intera cartella di lavoro, inclusi tutti i suoi fogli, come mostrato sopra.
+**Posso salvare più fogli contemporaneamente?**  
+Sì, è possibile salvare l'intera cartella di lavoro, inclusi tutti i suoi fogli, come mostrato sopra.
 
-3. **Come posso gestire in modo efficiente file Excel di grandi dimensioni?**
-   - Utilizzare flussi per l'efficienza della memoria e valutare l'ottimizzazione delle dimensioni del buffer.
+**Come posso gestire in modo efficiente file Excel di grandi dimensioni?**  
+Utilizzare flussi per l'efficienza della memoria e valutare l'ottimizzazione delle dimensioni del buffer.
 
-4. **Esiste un limite alla dimensione del file quando si utilizza Aspose.Cells?**
-   - Sebbene non vi siano limiti rigidi, le prestazioni possono variare in base alle risorse del sistema.
+**Esiste un limite alla dimensione del file quando si utilizza Aspose.Cells?**  
+Sebbene non vi siano limiti rigidi, le prestazioni possono variare in base alle risorse del sistema.
 
-5. **Quali formati possono essere salvati con SaveFormat.Xlsx?**
-   - Il formato XLSX supporta le moderne funzionalità di Excel ed è compatibile con Excel 2007+.
+**Quali formati possono essere salvati con SaveFormat.Xlsx?**  
+Il formato XLSX supporta le moderne funzionalità di Excel ed è compatibile con Excel 2007+.
 
 ## Risorse
 - [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/net/)

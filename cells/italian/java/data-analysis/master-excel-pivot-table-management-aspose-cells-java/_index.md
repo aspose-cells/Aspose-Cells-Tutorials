@@ -178,20 +178,20 @@ Seguendo questa guida, ora disponi degli strumenti necessari per gestire efficac
 
 ## Sezione FAQ
 
-1. **Che cosa è Aspose.Cells?**
-   - Una libreria per la gestione programmatica dei file Excel in vari linguaggi di programmazione, tra cui Java.
-   
-2. **Come faccio a gestire più tabelle pivot in un foglio di lavoro?**
-   - Utilizzare strutture di ciclo per scorrere la raccolta restituita da `getPivotTables()`.
+**Che cosa è Aspose.Cells?**  
+Una libreria per la gestione programmatica dei file Excel in vari linguaggi di programmazione, tra cui Java.
 
-3. **Posso aggiornare dinamicamente le origini dati delle tabelle pivot?**
-   - Sì, Aspose.Cells consente aggiornamenti dinamici all'intervallo di origini dati delle tabelle pivot.
-   
-4. **C'è qualche differenza di prestazioni tra la rimozione delle tabelle pivot in base al riferimento e alla posizione?**
-   - Generalmente trascurabile per piccole cartelle di lavoro; tuttavia, la rimozione dei riferimenti agli oggetti può essere più intuitiva.
+**Come faccio a gestire più tabelle pivot in un foglio di lavoro?**  
+Utilizzare strutture di ciclo per scorrere la raccolta restituita da `getPivotTables()`.
 
-5. **Posso usare Aspose.Cells in modo efficiente per file Excel di grandi dimensioni?**
-   - Sì, l'impiego di tecniche di ottimizzazione della memoria garantisce una gestione efficiente dei file di grandi dimensioni.
+**Posso aggiornare dinamicamente le origini dati delle tabelle pivot?**  
+Sì, Aspose.Cells consente aggiornamenti dinamici all'intervallo di origini dati delle tabelle pivot.
+
+**C'è qualche differenza di prestazioni tra la rimozione delle tabelle pivot in base al riferimento e alla posizione?**  
+Generalmente trascurabile per piccole cartelle di lavoro; tuttavia, la rimozione dei riferimenti agli oggetti può essere più intuitiva.
+
+**Posso usare Aspose.Cells in modo efficiente per file Excel di grandi dimensioni?**  
+Sì, l'impiego di tecniche di ottimizzazione della memoria garantisce una gestione efficiente dei file di grandi dimensioni.
 
 ## Risorse
 

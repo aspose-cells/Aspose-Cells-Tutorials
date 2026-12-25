@@ -155,20 +155,20 @@ Explorez des fonctionnalités plus avancées d'Aspose.Cells en plongeant dans so
 
 ## Section FAQ
 
-1. **Comment installer Aspose.Cells pour Java ?**
-   - Utilisez Maven ou Gradle pour ajouter la dépendance et vous assurer que votre environnement est correctement configuré.
+**Comment installer Aspose.Cells pour Java ?**  
+Utilisez Maven ou Gradle pour ajouter la dépendance et vous assurer que votre environnement est correctement configuré.
 
-2. **Puis-je utiliser Aspose.Cells sans licence ?**
-   - Oui, mais avec des restrictions. Envisagez de demander une licence temporaire pour un accès complet.
+**Puis-je utiliser Aspose.Cells sans licence ?**  
+Oui, mais avec des restrictions. Envisagez de demander une licence temporaire pour un accès complet.
 
-3. **Sous quelles formes les tableaux croisés dynamiques peuvent-ils être affichés à l'aide d'Aspose.Cells Java ?**
-   - Les formes compactes, schématiques et tabulaires sont prises en charge.
+**Sous quelles formes les tableaux croisés dynamiques peuvent-ils être affichés à l'aide d'Aspose.Cells Java ?**  
+Les formes compactes, schématiques et tabulaires sont prises en charge.
 
-4. **Comment résoudre les problèmes courants avec Aspose.Cells ?**
-   - Vérifiez le [forum d'assistance](https://forum.aspose.com/c/cells/9) pour des solutions aux problèmes courants.
+**Comment résoudre les problèmes courants avec Aspose.Cells ?**  
+Vérifiez le [forum d'assistance](https://forum.aspose.com/c/cells/9) pour des solutions aux problèmes courants.
 
-5. **Aspose.Cells Java est-il adapté aux grands ensembles de données ?**
-   - Oui, mais assurez-vous que votre système dispose de ressources suffisantes et suivez les meilleures pratiques pour des performances optimales.
+**Aspose.Cells Java est-il adapté aux grands ensembles de données ?**  
+Oui, mais assurez-vous que votre système dispose de ressources suffisantes et suivez les meilleures pratiques pour des performances optimales.
 
 ## Ressources
 - **Documentation:** [Documentation d'Aspose.Cells pour Java](https://reference.aspose.com/cells/java/)

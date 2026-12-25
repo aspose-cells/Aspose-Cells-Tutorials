@@ -117,16 +117,21 @@ Dalam tutorial ini, Anda telah mempelajari cara menambahkan referensi terdaftar 
 **Panggilan untuk bertindak**Terapkan langkah-langkah ini dalam proyek Anda hari ini!
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells .NET-hez való használatának fő előnye?**
-   - Ini menyederhanakan tugas-tugas rumit seperti menambahkan referensi ke proyek VBA dan meningkatkan kemampuan otomatisasi.
-2. **Ingyenesen használhatom az Aspose.Cells-t?**
-   - Ya, Anda dapat memulai dengan uji coba gratis. Untuk fitur yang lebih lengkap, pertimbangkan untuk membeli lisensi sementara atau permanen.
-3. **Apa saja masalah umum saat menambahkan referensi terdaftar?**
-   - Jalur yang salah ke DLL atau TLB dan GUID yang tidak cocok merupakan tantangan yang sering terjadi.
-4. **Bagaimana Aspose.Cells for .NET meningkatkan otomatisasi Excel?**
-   - Menyediakan peralatan yang tangguh untuk mengintegrasikan pustaka eksternal, mengotomatiskan tugas, dan menangani data kompleks secara efisien.
-5. **Hol találok további forrásokat az Aspose.Cells-szel kapcsolatban?**
-   - Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/net/) atau jelajahi unduhan tambahan dan forum dukungan.
+
+**Mi az Aspose.Cells .NET-hez való használatának fő előnye?**  
+Ini menyederhanakan tugas-tugas rumit seperti menambahkan referensi ke proyek VBA dan meningkatkan kemampuan otomatisasi.
+
+**Ingyenesen használhatom az Aspose.Cells-t?**  
+Ya, Anda dapat memulai dengan uji coba gratis. Untuk fitur yang lebih lengkap, pertimbangkan untuk membeli lisensi sementara atau permanen.
+
+**Apa saja masalah umum saat menambahkan referensi terdaftar?**  
+Jalur yang salah ke DLL atau TLB dan GUID yang tidak cocok merupakan tantangan yang sering terjadi.
+
+**Bagaimana Aspose.Cells for .NET meningkatkan otomatisasi Excel?**  
+Menyediakan peralatan yang tangguh untuk mengintegrasikan pustaka eksternal, mengotomatiskan tugas, dan menangani data kompleks secara efisien.
+
+**Hol találok további forrásokat az Aspose.Cells-szel kapcsolatban?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/net/) atau jelajahi unduhan tambahan dan forum dukungan.
 
 ## Erőforrás
 - Dokumentáció: [Aspose.Cells .NET-hez dokumentáció](https://reference.aspose.com/cells/net/)

@@ -131,20 +131,20 @@ Gotowy na głębsze zanurzenie? Spróbuj wdrożyć te rozwiązania w swoich proj
 
 ## Sekcja FAQ
 
-1. **Jak efektywnie obsługiwać duże pliki Excela zawierające hiperłącza?**
-   - Wykorzystaj metody Aspose pozwalające na efektywne wykorzystanie pamięci i przetwarzaj dane w mniejszych partiach.
+**Jak efektywnie obsługiwać duże pliki Excela zawierające hiperłącza?**  
+Wykorzystaj metody Aspose pozwalające na efektywne wykorzystanie pamięci i przetwarzaj dane w mniejszych partiach.
 
-2. **Czy mogę modyfikować wiele hiperłączy jednocześnie?**
-   - Tak, powtórz `Hyperlink[]` tablica, aby zastosować zmiany w zakresie.
+**Czy mogę modyfikować wiele hiperłączy jednocześnie?**  
+Tak, powtórz `Hyperlink[]` tablica, aby zastosować zmiany w zakresie.
 
-3. **Co zrobić, jeśli zakres moich hiperłączy jest dynamiczny?**
-   - Użyj metod arkusza kalkulacyjnego, aby dynamicznie określić zakresy na podstawie swoich kryteriów.
+**Co zrobić, jeśli zakres moich hiperłączy jest dynamiczny?**  
+Użyj metod arkusza kalkulacyjnego, aby dynamicznie określić zakresy na podstawie swoich kryteriów.
 
-4. **Czy są obsługiwane inne formaty arkuszy kalkulacyjnych?**
-   - Aspose.Cells obsługuje różne formaty, w tym CSV, PDF i inne.
+**Czy są obsługiwane inne formaty arkuszy kalkulacyjnych?**  
+Aspose.Cells obsługuje różne formaty, w tym CSV, PDF i inne.
 
-5. **Jak rozwiązywać typowe problemy z hiperlinkami w Aspose.Cells?**
-   - Aby uzyskać wskazówki dotyczące komunikatów o błędach lub nieoczekiwanego zachowania, sprawdź oficjalną dokumentację i fora.
+**Jak rozwiązywać typowe problemy z hiperlinkami w Aspose.Cells?**  
+Aby uzyskać wskazówki dotyczące komunikatów o błędach lub nieoczekiwanego zachowania, sprawdź oficjalną dokumentację i fora.
 
 ## Zasoby
 

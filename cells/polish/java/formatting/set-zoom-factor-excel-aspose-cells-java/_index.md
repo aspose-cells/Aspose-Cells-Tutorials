@@ -115,20 +115,21 @@ Nauczyłeś się, jak ustawić współczynnik powiększenia arkusza kalkulacyjne
 Kolejne kroki mogą obejmować zbadanie bardziej złożonych operacji w programie Excel lub automatyzację procesów generowania raportów.
 
 ## Sekcja FAQ
-1. **Jaki jest maksymalny poziom powiększenia, jaki mogę ustawić w Aspose.Cells?**
-   - Można ustawić dowolną wartość całkowitą z przedziału od 10 do 400 jako współczynnik powiększenia.
 
-2. **Czy mogę zmienić powiększenie wielu arkuszy kalkulacyjnych jednocześnie?**
-   - Tak, powtórz swoje `WorksheetCollection` aby zastosować zmiany we wszystkich arkuszach.
+**Jaki jest maksymalny poziom powiększenia, jaki mogę ustawić w Aspose.Cells?**  
+Można ustawić dowolną wartość całkowitą z przedziału od 10 do 400 jako współczynnik powiększenia.
 
-3. **Czy można programowo przywrócić domyślny poziom powiększenia?**
-   - Ustawienie współczynnika powiększenia na 100 przywraca widok domyślny.
+**Czy mogę zmienić powiększenie wielu arkuszy kalkulacyjnych jednocześnie?**  
+Tak, powtórz swoje `WorksheetCollection` aby zastosować zmiany we wszystkich arkuszach.
 
-4. **Jak Aspose.Cells radzi sobie z dużymi plikami Excela pod względem wydajności?**
-   - Jest on zoptymalizowany pod kątem wydajności, ale jeśli to możliwe, warto podzielić bardzo duże skoroszyty na mniejsze.
+**Czy można programowo przywrócić domyślny poziom powiększenia?**  
+Ustawienie współczynnika powiększenia na 100 przywraca widok domyślny.
 
-5. **Czy mogę używać tej funkcji z innymi językami programowania obsługiwanymi przez Aspose.Cells?**
-   - Tak, podobna funkcjonalność istnieje dla .NET i innych platform obsługiwanych przez Aspose.Cells.
+**Jak Aspose.Cells radzi sobie z dużymi plikami Excela pod względem wydajności?**  
+Jest on zoptymalizowany pod kątem wydajności, ale jeśli to możliwe, warto podzielić bardzo duże skoroszyty na mniejsze.
+
+**Czy mogę używać tej funkcji z innymi językami programowania obsługiwanymi przez Aspose.Cells?**  
+Tak, podobna funkcjonalność istnieje dla .NET i innych platform obsługiwanych przez Aspose.Cells.
 
 ## Zasoby
 - **Dokumentacja:** [Dokumentacja Aspose.Cells Java](https://reference.aspose.com/cells/java/)

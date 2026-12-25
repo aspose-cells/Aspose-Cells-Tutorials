@@ -119,16 +119,22 @@ W tej sekcji pokazano, jak stylizować komórkę, korzystając z różnych opcji
 Postępując zgodnie z tym przewodnikiem, masz teraz narzędzia do efektywnego stylizowania komórek w plikach Excela przy użyciu Aspose.Cells dla Java. To nie tylko ulepsza prezentację danych, ale także oszczędza czas w porównaniu z ręcznymi modyfikacjami. Odkryj więcej funkcji Aspose.Cells, odwiedzając ich [dokumentacja](https://reference.aspose.com/cells/java/).
 Gotowy, aby zacząć stylizować swoje arkusze Excela? Spróbuj i odkryj możliwości!
 ## Sekcja FAQ
-1. **Jak ustawić niestandardowe czcionki w komórkach?**
-   - Używać `Font` metody klasowe takie jak `setFontName()` I `setBold()`.
-2. **Czy mogę stosować style warunkowo na podstawie wartości komórek?**
-   - Tak, użyj logiki Java do określenia warunków przed zastosowaniem stylów.
-3. **Co zrobić, jeśli mój skoroszyt zawiera wiele arkuszy?**
-   - Dostęp do nich uzyskasz za pomocą `getWorksheets().get(index)` metoda.
-4. **Jak wydajnie obsługiwać duże pliki Excela?**
-   - Przetwarzaj dane w blokach i optymalizuj wykorzystanie pamięci dzięki funkcjom przesyłania strumieniowego Aspose.
-5. **Gdzie mogę znaleźć dodatkowe opcje stylizacji?**
-   - Skonsultuj się z [Dokumentacja Aspose.Cells dla języka Java](https://reference.aspose.com/cells/java/).
+
+**Jak ustawić niestandardowe czcionki w komórkach?**  
+Używać `Font` metody klasowe takie jak `setFontName()` I `setBold()`.
+
+**Czy mogę stosować style warunkowo na podstawie wartości komórek?**  
+Tak, użyj logiki Java do określenia warunków przed zastosowaniem stylów.
+
+**Co zrobić, jeśli mój skoroszyt zawiera wiele arkuszy?**  
+Dostęp do nich uzyskasz za pomocą `getWorksheets().get(index)` metoda.
+
+**Jak wydajnie obsługiwać duże pliki Excela?**  
+Przetwarzaj dane w blokach i optymalizuj wykorzystanie pamięci dzięki funkcjom przesyłania strumieniowego Aspose.
+
+**Gdzie mogę znaleźć dodatkowe opcje stylizacji?**  
+Skonsultuj się z [Dokumentacja Aspose.Cells dla języka Java](https://reference.aspose.com/cells/java/).
+
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/cells/java/)
 - [Pobierz bibliotekę](https://releases.aspose.com/cells/java/)

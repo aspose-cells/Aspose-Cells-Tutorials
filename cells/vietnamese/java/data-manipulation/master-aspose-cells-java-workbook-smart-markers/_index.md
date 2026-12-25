@@ -135,16 +135,21 @@ Xin chúc mừng! Bạn đã thành thạo cách cấu hình Sổ làm việc As
 Sẵn sàng đưa khả năng xử lý Excel của bạn lên một tầm cao mới? Hãy thử áp dụng các kỹ thuật này vào dự án của bạn ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp
-1. **Bút thông minh là gì?**
-   - Đánh dấu thông minh là chỗ giữ chỗ trong tệp Excel có thể được thay thế động bằng dữ liệu thực tế trong quá trình xử lý.
-2. **Làm thế nào để xử lý các tập dữ liệu lớn bằng Aspose.Cells?**
-   - Xử lý dữ liệu thành các phần nhỏ hơn và sử dụng các biện pháp quản lý bộ nhớ hiệu quả.
-3. **Tôi có thể sử dụng Aspose.Cells cho các dự án thương mại không?**
-   - Có, nhưng bạn sẽ cần phải mua giấy phép cho môi trường sản xuất.
-4. **Nếu bảng tính không lưu được thì sao?**
-   - Đảm bảo đường dẫn đầu ra của bạn hợp lệ và kiểm tra quyền của tệp.
-5. **Có hỗ trợ các định dạng tệp khác ngoài Excel không?**
-   - Aspose.Cells hỗ trợ nhiều định dạng bảng tính khác nhau bao gồm XLSX, XLSB, CSV, v.v.
+
+**Bút thông minh là gì?**  
+Đánh dấu thông minh là chỗ giữ chỗ trong tệp Excel có thể được thay thế động bằng dữ liệu thực tế trong quá trình xử lý.
+
+**Làm thế nào để xử lý các tập dữ liệu lớn bằng Aspose.Cells?**  
+Xử lý dữ liệu thành các phần nhỏ hơn và sử dụng các biện pháp quản lý bộ nhớ hiệu quả.
+
+**Tôi có thể sử dụng Aspose.Cells cho các dự án thương mại không?**  
+Có, nhưng bạn sẽ cần phải mua giấy phép cho môi trường sản xuất.
+
+**Nếu bảng tính không lưu được thì sao?**  
+Đảm bảo đường dẫn đầu ra của bạn hợp lệ và kiểm tra quyền của tệp.
+
+**Có hỗ trợ các định dạng tệp khác ngoài Excel không?**  
+Aspose.Cells hỗ trợ nhiều định dạng bảng tính khác nhau bao gồm XLSX, XLSB, CSV, v.v.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/cells/java/)

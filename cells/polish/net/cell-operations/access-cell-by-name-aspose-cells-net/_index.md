@@ -135,20 +135,20 @@ Poznaj bardziej zaawansowane funkcje pakietu Aspose.Cells lub zintegruj bibliote
 
 ## Sekcja FAQ (H2)
 
-1. **Czy mogę uzyskać dostęp do wielu komórek jednocześnie, podając ich nazwy?**
-   - Tak, użyj metod takich jak `Cells.GetByName("CellName")` aby pobrać zbiór nazwanych komórek.
+**Czy mogę uzyskać dostęp do wielu komórek jednocześnie, podając ich nazwy?**  
+Tak, użyj metod takich jak `Cells.GetByName("CellName")` aby pobrać zbiór nazwanych komórek.
 
-2. **A co jeśli nazwa komórki nie istnieje?**
-   - Obsługuj wyjątki i sprawdzaj wartości null, aby uniknąć błędów w czasie wykonywania.
+**A co jeśli nazwa komórki nie istnieje?**  
+Obsługuj wyjątki i sprawdzaj wartości null, aby uniknąć błędów w czasie wykonywania.
 
-3. **Jak wydajnie obsługiwać duże pliki Excela?**
-   - Użyj technik przesyłania strumieniowego i przetwarzania wsadowego opisanych w sekcji poświęconej zagadnieniom wydajności.
+**Jak wydajnie obsługiwać duże pliki Excela?**  
+Użyj technik przesyłania strumieniowego i przetwarzania wsadowego opisanych w sekcji poświęconej zagadnieniom wydajności.
 
-4. **Czy Aspose.Cells jest darmowe i można z niego korzystać bezterminowo?**
-   - Dostępna jest wersja próbna, jednak do długoterminowego użytkowania bez ograniczeń wymagana jest licencja.
+**Czy Aspose.Cells jest darmowe i można z niego korzystać bezterminowo?**  
+Dostępna jest wersja próbna, jednak do długoterminowego użytkowania bez ograniczeń wymagana jest licencja.
 
-5. **Czy Aspose.Cells można używać z innymi językami programowania?**
-   - Tak, obsługuje wiele platform i języków, w tym Java, C++ i Python.
+**Czy Aspose.Cells można używać z innymi językami programowania?**  
+Tak, obsługuje wiele platform i języków, w tym Java, C++ i Python.
 
 ## Zasoby
 

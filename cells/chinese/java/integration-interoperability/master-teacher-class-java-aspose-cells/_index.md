@@ -125,12 +125,14 @@ public void exportStudentData() {
 
 ## 常见问题解答部分
 
-1. **如何确保 JDK 版本和 Aspose.Cells 之间的兼容性？**
-   - 请务必检查库文档以了解兼容的 JDK 版本。
-2. **我可以使用这种结构来管理多个班级的学生（例如不同年级）吗？**
-   - 是的，通过延长你的 `Teacher` 类包含附加属性或方法。
-3. **集成 Aspose.Cells 时有哪些常见的陷阱？**
-   - 确保正确添加所有依赖项并正确配置许可证。
+**如何确保 JDK 版本和 Aspose.Cells 之间的兼容性？**  
+请务必检查库文档以了解兼容的 JDK 版本。
+
+**我可以使用这种结构来管理多个班级的学生（例如不同年级）吗？**  
+是的，通过延长你的 `Teacher` 类包含附加属性或方法。
+
+**集成 Aspose.Cells 时有哪些常见的陷阱？**  
+确保正确添加所有依赖项并正确配置许可证。
 
 ## 资源
 - [Aspose.Cells for Java文档](https://reference.aspose.com/cells/java/)

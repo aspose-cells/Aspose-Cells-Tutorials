@@ -172,16 +172,20 @@ Domina el uso de marcadores inteligentes con una fuente de datos personalizada m
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo puedo solucionar los errores del marcador inteligente?**
-   - Verifique que no haya errores tipográficos en los nombres de los marcadores y asegúrese de que todos los campos de datos estén asignados correctamente.
-2. **¿Puedo utilizar otras fuentes de datos con marcadores inteligentes?**
-   - Sí, adapte este enfoque para trabajar con matrices, bases de datos o API web.
-3. **¿Existe un límite en la cantidad de marcadores inteligentes por hoja de trabajo?**
-   - Los límites prácticos dependen de los recursos del sistema; Aspose.Cells maneja grandes conjuntos de datos de manera eficiente.
-4. **¿Qué pasa si necesito generar informes en formato PDF en lugar de Excel?**
-   - Aspose.Cells permite guardar documentos en varios formatos, incluido PDF. Consulte la documentación para conocer las opciones de conversión.
-5. **¿Cómo puedo mejorar aún más la personalización de informes con Aspose.Cells?**
-   - Explore funciones como formato condicional, fórmulas e integración de gráficos para enriquecer sus informes.
+**¿Cómo puedo solucionar los errores del marcador inteligente?**  
+Verifique que no haya errores tipográficos en los nombres de los marcadores y asegúrese de que todos los campos de datos estén asignados correctamente.
+
+**¿Puedo utilizar otras fuentes de datos con marcadores inteligentes?**  
+Sí, adapte este enfoque para trabajar con matrices, bases de datos o API web.
+
+**¿Existe un límite en la cantidad de marcadores inteligentes por hoja de trabajo?**  
+Los límites prácticos dependen de los recursos del sistema; Aspose.Cells maneja grandes conjuntos de datos de manera eficiente.
+
+**¿Qué pasa si necesito generar informes en formato PDF en lugar de Excel?**  
+Aspose.Cells permite guardar documentos en varios formatos, incluido PDF. Consulte la documentación para conocer las opciones de conversión.
+
+**¿Cómo puedo mejorar aún más la personalización de informes con Aspose.Cells?**  
+Explore funciones como formato condicional, fórmulas e integración de gráficos para enriquecer sus informes.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/cells/net/)

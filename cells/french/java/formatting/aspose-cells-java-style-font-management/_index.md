@@ -136,16 +136,21 @@ En suivant ce guide, vous avez appris à initialiser un classeur, à créer des 
 **Prochaines étapes**Expérimentez avec des options de style supplémentaires ou intégrez Aspose.Cells dans des applications plus grandes pour voir ce qu'il peut faire d'autre !
 
 ## Section FAQ
-1. **Quelle est l’utilisation principale d’Aspose.Cells pour Java ?**
-   - Il permet une manipulation et une gestion complètes des fichiers Excel dans les applications Java.
-2. **Comment puis-je styliser plusieurs cellules à la fois ?**
-   - Parcourez les plages de cellules et appliquez des styles par programmation.
-3. **Puis-je modifier la taille de la police à l’aide d’Aspose.Cells ?**
-   - Oui, accédez au `Font` propriétés de l'objet pour ajuster la taille selon les besoins.
-4. **Que faire si mon fichier Excel ne se charge pas correctement ?**
-   - Vérifiez le chemin de votre fichier et assurez-vous d’avoir correctement configuré les dépendances.
-5. **Existe-t-il un moyen d’appliquer des styles de manière conditionnelle ?**
-   - Utilisez la logique Java pour déterminer les conditions dans lesquelles les styles doivent être appliqués.
+
+**Quelle est l’utilisation principale d’Aspose.Cells pour Java ?**  
+Il permet une manipulation et une gestion complètes des fichiers Excel dans les applications Java.
+
+**Comment puis-je styliser plusieurs cellules à la fois ?**  
+Parcourez les plages de cellules et appliquez des styles par programmation.
+
+**Puis-je modifier la taille de la police à l’aide d’Aspose.Cells ?**  
+Oui, accédez au `Font` propriétés de l'objet pour ajuster la taille selon les besoins.
+
+**Que faire si mon fichier Excel ne se charge pas correctement ?**  
+Vérifiez le chemin de votre fichier et assurez-vous d’avoir correctement configuré les dépendances.
+
+**Existe-t-il un moyen d’appliquer des styles de manière conditionnelle ?**  
+Utilisez la logique Java pour déterminer les conditions dans lesquelles les styles doivent être appliqués.
 
 ## Ressources
 Pour plus d'informations, reportez-vous à ces ressources :

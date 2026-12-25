@@ -136,20 +136,20 @@ Gotowy, aby wdrożyć to rozwiązanie? Spróbuj wdrożyć je w swoim kolejnym pr
 
 ## Sekcja FAQ (H2)
 
-1. **Czym jest Aspose.Cells dla .NET?**
-   - Jest to biblioteka oferująca rozbudowaną funkcjonalność umożliwiającą programowe manipulowanie plikami Excela.
+**Czym jest Aspose.Cells dla .NET?**  
+Jest to biblioteka oferująca rozbudowaną funkcjonalność umożliwiającą programowe manipulowanie plikami Excela.
 
-2. **Czy mogę odświeżyć wiele obiektów OLE jednocześnie?**
-   - Tak, możesz powtarzać `OleObjects` kolekcja do ustawienia `AutoLoad` właściwość dla każdego obiektu indywidualnie.
+**Czy mogę odświeżyć wiele obiektów OLE jednocześnie?**  
+Tak, możesz powtarzać `OleObjects` kolekcja do ustawienia `AutoLoad` właściwość dla każdego obiektu indywidualnie.
 
-3. **Czy Aspose.Cells jest kompatybilny ze wszystkimi wersjami programu Excel?**
-   - Obsługuje szeroką gamę formatów Excela, ale zawsze należy sprawdzić kompatybilność z konkretną wersją.
+**Czy Aspose.Cells jest kompatybilny ze wszystkimi wersjami programu Excel?**  
+Obsługuje szeroką gamę formatów Excela, ale zawsze należy sprawdzić kompatybilność z konkretną wersją.
 
-4. **Jak radzić sobie z błędami podczas pracy z obiektami OLE?**
-   - Wdrożenie niezawodnej obsługi błędów przy użyciu bloków try-catch w celu sprawnego zarządzania wyjątkami.
+**Jak radzić sobie z błędami podczas pracy z obiektami OLE?**  
+Wdrożenie niezawodnej obsługi błędów przy użyciu bloków try-catch w celu sprawnego zarządzania wyjątkami.
 
-5. **Jakie są najczęstsze problemy występujące podczas odświeżania obiektów OLE?**
-   - Do typowych problemów zaliczają się nieprawidłowe ścieżki do plików i uprawnienia, ale można temu zaradzić, przeprowadzając dokładne kontrole poprawności.
+**Jakie są najczęstsze problemy występujące podczas odświeżania obiektów OLE?**  
+Do typowych problemów zaliczają się nieprawidłowe ścieżki do plików i uprawnienia, ale można temu zaradzić, przeprowadzając dokładne kontrole poprawności.
 
 ## Zasoby
 

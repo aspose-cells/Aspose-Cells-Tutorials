@@ -129,16 +129,21 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách vô hiệu h�
 Khám phá thêm nhiều tính năng của Aspose.Cells bằng cách kiểm tra [tài liệu chính thức](https://reference.aspose.com/cells/java/) hoặc thử nghiệm các thao tác khác nhau trên bảng tính.
 
 ## Phần Câu hỏi thường gặp
-1. **Frame script là gì?**
-   - Frame script là các đoạn mã JavaScript được nhúng trong các tệp HTML có thể thực thi nhiều chức năng khác nhau khi được tải trong trình duyệt.
-2. **Tôi vẫn có thể thao tác trên bảng tính sau khi tắt chức năng xuất tập lệnh chứ?**
-   - Có, thao tác trên bảng tính không phụ thuộc vào cài đặt xuất tập lệnh.
-3. **Tôi có cần phải mua Aspose.Cells cho tất cả các tính năng không?**
-   - Mặc dù nhiều tính năng có sẵn trong chế độ dùng thử, một số tính năng nâng cao yêu cầu phải có giấy phép.
-4. **Aspose.Cells có phù hợp với các tập dữ liệu lớn không?**
-   - Hoàn toàn đúng. Nó xử lý hiệu quả các bảng tính lớn với các biện pháp quản lý tài nguyên phù hợp.
-5. **Tôi có thể nhận được hỗ trợ ở đâu nếu gặp vấn đề?**
-   - Ghé thăm [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9) để hỗ trợ cộng đồng và chuyên môn.
+
+**Frame script là gì?**  
+Frame script là các đoạn mã JavaScript được nhúng trong các tệp HTML có thể thực thi nhiều chức năng khác nhau khi được tải trong trình duyệt.
+
+**Tôi vẫn có thể thao tác trên bảng tính sau khi tắt chức năng xuất tập lệnh chứ?**  
+Có, thao tác trên bảng tính không phụ thuộc vào cài đặt xuất tập lệnh.
+
+**Tôi có cần phải mua Aspose.Cells cho tất cả các tính năng không?**  
+Mặc dù nhiều tính năng có sẵn trong chế độ dùng thử, một số tính năng nâng cao yêu cầu phải có giấy phép.
+
+**Aspose.Cells có phù hợp với các tập dữ liệu lớn không?**  
+Hoàn toàn đúng. Nó xử lý hiệu quả các bảng tính lớn với các biện pháp quản lý tài nguyên phù hợp.
+
+**Tôi có thể nhận được hỗ trợ ở đâu nếu gặp vấn đề?**  
+Ghé thăm [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9) để hỗ trợ cộng đồng và chuyên môn.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu tham khảo Java Aspose.Cells](https://reference.aspose.com/cells/java/)

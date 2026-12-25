@@ -122,16 +122,21 @@ Seguendo questa guida, hai imparato come eliminare tutte le interruzioni di pagi
 Vi invitiamo a provare questa soluzione ed esplorare le ampie potenzialità di Aspose.Cells. Buona programmazione!
 
 ## Sezione FAQ
-1. **Che cos'è Aspose.Cells per .NET?**
-   - Una potente libreria per la manipolazione programmatica dei file Excel tramite C#.
-2. **Come faccio a installare Aspose.Cells nel mio progetto?**
-   - Utilizzare .NET CLI o Package Manager per aggiungerlo come dipendenza.
-3. **Posso utilizzare Aspose.Cells senza acquistare una licenza?**
-   - Sì, puoi iniziare con una prova gratuita oppure ottenere una licenza temporanea per un accesso esteso.
-4. **Questo metodo è compatibile con tutte le versioni dei file Excel?**
-   - Sì, Aspose.Cells supporta vari formati, tra cui .xls e .xlsx.
-5. **Cosa succede se riscontro degli errori durante il salvataggio del file?**
-   - Assicurarsi che i percorsi delle directory siano corretti e controllare che le autorizzazioni di scrittura siano sufficienti.
+
+**Che cos'è Aspose.Cells per .NET?**  
+Una potente libreria per la manipolazione programmatica dei file Excel tramite C#.
+
+**Come faccio a installare Aspose.Cells nel mio progetto?**  
+Utilizzare .NET CLI o Package Manager per aggiungerlo come dipendenza.
+
+**Posso utilizzare Aspose.Cells senza acquistare una licenza?**  
+Sì, puoi iniziare con una prova gratuita oppure ottenere una licenza temporanea per un accesso esteso.
+
+**Questo metodo è compatibile con tutte le versioni dei file Excel?**  
+Sì, Aspose.Cells supporta vari formati, tra cui .xls e .xlsx.
+
+**Cosa succede se riscontro degli errori durante il salvataggio del file?**  
+Assicurarsi che i percorsi delle directory siano corretti e controllare che le autorizzazioni di scrittura siano sufficienti.
 
 ## Risorse
 - **Documentazione:** [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/net/)

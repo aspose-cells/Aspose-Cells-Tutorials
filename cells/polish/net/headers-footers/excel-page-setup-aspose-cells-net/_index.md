@@ -137,20 +137,20 @@ Gotowy, aby wprowadzić tę wiedzę w życie? Wdrażaj te techniki w swoich proj
 
 ## Sekcja FAQ
 
-1. **Jakie są wymagania wstępne, aby móc korzystać z Aspose.Cells?**
-   - Wymagane jest zainstalowane środowisko .NET i podstawowa znajomość języka C#.
+**Jakie są wymagania wstępne, aby móc korzystać z Aspose.Cells?**  
+Wymagane jest zainstalowane środowisko .NET i podstawowa znajomość języka C#.
 
-2. **Jak uzyskać bezpłatną licencję próbną na Aspose.Cells?**
-   - Odwiedzać [Strona bezpłatnej wersji próbnej Aspose](https://releases.aspose.com/cells/net/).
+**Jak uzyskać bezpłatną licencję próbną na Aspose.Cells?**  
+Odwiedzać [Strona bezpłatnej wersji próbnej Aspose](https://releases.aspose.com/cells/net/).
 
-3. **Czy mogę ustawić niestandardowe rozmiary papieru za pomocą Aspose.Cells?**
-   - Tak, poprzez określenie niestandardowych wymiarów w `PageSetup` Właściwości.
+**Czy mogę ustawić niestandardowe rozmiary papieru za pomocą Aspose.Cells?**  
+Tak, poprzez określenie niestandardowych wymiarów w `PageSetup` Właściwości.
 
-4. **Jakie są najczęstsze problemy przy ustawianiu wymiarów strony?**
-   - Sprawdź, czy skoroszyt nie jest zablokowany lub uszkodzony i czy masz ważną licencję.
+**Jakie są najczęstsze problemy przy ustawianiu wymiarów strony?**  
+Sprawdź, czy skoroszyt nie jest zablokowany lub uszkodzony i czy masz ważną licencję.
 
-5. **W jaki sposób Aspose.Cells obsługuje duże pliki Excela?**
-   - Efektywnie zarządza pamięcią, umożliwiając płynne przetwarzanie dokumentów o dużych rozmiarach.
+**W jaki sposób Aspose.Cells obsługuje duże pliki Excela?**  
+Efektywnie zarządza pamięcią, umożliwiając płynne przetwarzanie dokumentów o dużych rozmiarach.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/)

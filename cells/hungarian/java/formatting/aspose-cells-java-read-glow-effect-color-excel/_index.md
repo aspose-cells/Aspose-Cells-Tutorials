@@ -128,20 +128,21 @@ További kutatás céljából érdemes lehet ezt a funkciót nagyobb rendszerekb
 **Következő lépések**Kísérletezz különböző vizuális effektusokkal Excel-fájljaidban, és nézd meg, hogyan egyszerűsítheti a munkafolyamatodat az Aspose.Cells segítségével.
 
 ## GYIK szekció
-1. **Hogyan tudom beállítani az Aspose.Cells-t Java-hoz?**
-   - Használj Maven vagy Gradle függőségeket a fent látható módon, és győződj meg a megfelelő környezeti beállításokról.
-   
-2. **A ragyogáson kívül más vizuális effektusokat is ki tudok olvasni az Excel fájlokban az Aspose.Cells segítségével?**
-   - Igen, az Aspose.Cells különféle alakzateffektusokat támogat, mint például az árnyék, a tükröződés stb.
 
-3. **Mi van, ha az Excel-fájlom nem tartalmaz ragyogáseffektusú alakzatokat?**
-   - A kód nem fog hibát dobni; egyszerűen nem talál semmilyen olvasható tulajdonságot.
+**Hogyan tudom beállítani az Aspose.Cells-t Java-hoz?**  
+Használj Maven vagy Gradle függőségeket a fent látható módon, és győződj meg a megfelelő környezeti beállításokról.
 
-4. **Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**
-   - Használd ki az Aspose.Cells memóriaoptimalizálási funkcióit, és ha lehetséges, fontold meg a munkafüzet kisebb szegmensekben történő feldolgozását.
+**A ragyogáson kívül más vizuális effektusokat is ki tudok olvasni az Excel fájlokban az Aspose.Cells segítségével?**  
+Igen, az Aspose.Cells különféle alakzateffektusokat támogat, mint például az árnyék, a tükröződés stb.
 
-5. **Hol kaphatok segítséget, ha problémákba ütközöm az Aspose.Cells használatával?**
-   - Látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9) útmutatásért közösségi szakértőktől és az Aspose munkatársaitól.
+**Mi van, ha az Excel-fájlom nem tartalmaz ragyogáseffektusú alakzatokat?**  
+A kód nem fog hibát dobni; egyszerűen nem talál semmilyen olvasható tulajdonságot.
+
+**Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**  
+Használd ki az Aspose.Cells memóriaoptimalizálási funkcióit, és ha lehetséges, fontold meg a munkafüzet kisebb szegmensekben történő feldolgozását.
+
+**Hol kaphatok segítséget, ha problémákba ütközöm az Aspose.Cells használatával?**  
+Látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9) útmutatásért közösségi szakértőktől és az Aspose munkatársaitól.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells Java dokumentáció](https://reference.aspose.com/cells/java/)

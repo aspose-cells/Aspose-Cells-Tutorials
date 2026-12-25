@@ -123,16 +123,21 @@ I den här handledningen har du lärt dig hur du extraherar och visar undertexte
 För att utforska Aspose.Cells funktioner ytterligare, överväg att dyka in i mer avancerade funktioner som cellformatering och datamanipulation.
 
 ## FAQ-sektion
-1. **Vad händer om mitt diagram har flera undertexter?**
-   - Få åtkomst till varje undertext med hjälp av deras respektive index via `chart.getSubTitle().get(index).getText()`.
-2. **Hur hanterar jag ODS-filer med olika kodningar?**
-   - Aspose.Cells hanterar olika filkodningar sömlöst, men se till att dina miljöinställningar matchar filens kodning för optimala resultat.
-3. **Kan detta integreras i en webbapplikation?**
-   - Ja, integrera genom att konfigurera en backend-tjänst som bearbetar ODS-filer med Aspose.Cells och returnerar nödvändig data till ditt frontend.
-4. **Vilka alternativ finns det till Aspose.Cells för att hantera ODS-filer i Java?**
-   - Apache POI är ett annat bibliotek som stöder ODS-format men kanske inte erbjuder de omfattande funktioner som finns tillgängliga med Aspose.Cells.
-5. **Hur felsöker jag vanliga fel med Aspose.Cells?**
-   - Kontrollera [Aspose-forumet](https://forum.aspose.com/c/cells/9) efter lösningar och se till att dina beroenden är korrekt konfigurerade.
+
+**Vad händer om mitt diagram har flera undertexter?**  
+Få åtkomst till varje undertext med hjälp av deras respektive index via `chart.getSubTitle().get(index).getText()`.
+
+**Hur hanterar jag ODS-filer med olika kodningar?**  
+Aspose.Cells hanterar olika filkodningar sömlöst, men se till att dina miljöinställningar matchar filens kodning för optimala resultat.
+
+**Kan detta integreras i en webbapplikation?**  
+Ja, integrera genom att konfigurera en backend-tjänst som bearbetar ODS-filer med Aspose.Cells och returnerar nödvändig data till ditt frontend.
+
+**Vilka alternativ finns det till Aspose.Cells för att hantera ODS-filer i Java?**  
+Apache POI är ett annat bibliotek som stöder ODS-format men kanske inte erbjuder de omfattande funktioner som finns tillgängliga med Aspose.Cells.
+
+**Hur felsöker jag vanliga fel med Aspose.Cells?**  
+Kontrollera [Aspose-forumet](https://forum.aspose.com/c/cells/9) efter lösningar och se till att dina beroenden är korrekt konfigurerade.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/cells/java/)

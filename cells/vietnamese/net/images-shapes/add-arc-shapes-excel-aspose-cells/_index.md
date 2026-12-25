@@ -161,20 +161,20 @@ Bây giờ, bạn đã hiểu rõ cách kết hợp các hình cung vào sổ l�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Cells là gì?**
-   - Một thư viện mạnh mẽ để quản lý các tệp Excel theo chương trình trong môi trường .NET.
+**Aspose.Cells là gì?**  
+Một thư viện mạnh mẽ để quản lý các tệp Excel theo chương trình trong môi trường .NET.
 
-2. **Tôi có thể thêm các hình dạng khác ngoài hình cung không?**
-   - Đúng, `Aspose.Cells` hỗ trợ nhiều hình dạng khác nhau bao gồm hình chữ nhật, hình tròn, v.v.
+**Tôi có thể thêm các hình dạng khác ngoài hình cung không?**  
+Đúng, `Aspose.Cells` hỗ trợ nhiều hình dạng khác nhau bao gồm hình chữ nhật, hình tròn, v.v.
 
-3. **Làm thế nào để xử lý các tập dữ liệu lớn bằng Aspose.Cells?**
-   - Sử dụng các kỹ thuật quản lý bộ nhớ như loại bỏ đối tượng và truyền phát để cải thiện hiệu suất.
+**Làm thế nào để xử lý các tập dữ liệu lớn bằng Aspose.Cells?**  
+Sử dụng các kỹ thuật quản lý bộ nhớ như loại bỏ đối tượng và truyền phát để cải thiện hiệu suất.
 
-4. **Phương pháp này có thể sử dụng cho các tệp Excel trong bộ nhớ đám mây không?**
-   - Có, nhưng bạn sẽ cần cấu hình bổ sung để truy cập API lưu trữ đám mây.
+**Phương pháp này có thể sử dụng cho các tệp Excel trong bộ nhớ đám mây không?**  
+Có, nhưng bạn sẽ cần cấu hình bổ sung để truy cập API lưu trữ đám mây.
 
-5. **Lợi ích của việc sử dụng Aspose.Cells so với khả năng tương tác gốc của Excel là gì?**
-   - Độ tin cậy cao hơn trên nhiều môi trường khác nhau và giảm sự phụ thuộc vào cài đặt Microsoft Office.
+**Lợi ích của việc sử dụng Aspose.Cells so với khả năng tương tác gốc của Excel là gì?**  
+Độ tin cậy cao hơn trên nhiều môi trường khác nhau và giảm sự phụ thuộc vào cài đặt Microsoft Office.
 
 ## Tài nguyên
 

@@ -163,16 +163,21 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách mở khóa c�
 Để khám phá thêm các khả năng của Aspose.Cells, hãy cân nhắc tìm hiểu sâu hơn về các chức năng nâng cao hơn như tạo biểu đồ hoặc chuyển đổi PDF. Triển khai các giải pháp này vào dự án của bạn ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để mở khóa một cột cụ thể thay vì tất cả?**
-   - Điều chỉnh điều kiện vòng lặp để nhắm mục tiêu vào các cột cụ thể theo chỉ số của chúng.
-2. **Tôi có thể áp dụng định dạng có điều kiện khi mở khóa ô không?**
-   - Có, hãy sử dụng các tùy chọn kiểu dáng phong phú của Aspose.Cells cùng với tính năng mở khóa ô.
-3. **Sự khác biệt giữa là gì? `ProtectionType` cài đặt?**
-   - Mỗi loại hạn chế các hành động khác nhau (ví dụ: chỉnh sửa nội dung so với chèn hàng).
-4. **Làm thế nào để tối ưu hóa việc sử dụng bộ nhớ với sổ làm việc lớn?**
-   - Triển khai kỹ thuật tải chậm và loại bỏ các đối tượng khi không sử dụng.
-5. **Có cách nào để áp dụng biện pháp bảo vệ mà không làm thay đổi kiểu ô không?**
-   - Sử dụng `Protect` phương pháp trực tiếp trên các đối tượng trang tính, bỏ qua việc thay đổi kiểu.
+
+**Làm thế nào để mở khóa một cột cụ thể thay vì tất cả?**  
+Điều chỉnh điều kiện vòng lặp để nhắm mục tiêu vào các cột cụ thể theo chỉ số của chúng.
+
+**Tôi có thể áp dụng định dạng có điều kiện khi mở khóa ô không?**  
+Có, hãy sử dụng các tùy chọn kiểu dáng phong phú của Aspose.Cells cùng với tính năng mở khóa ô.
+
+**Sự khác biệt giữa là gì? `ProtectionType` cài đặt?**  
+Mỗi loại hạn chế các hành động khác nhau (ví dụ: chỉnh sửa nội dung so với chèn hàng).
+
+**Làm thế nào để tối ưu hóa việc sử dụng bộ nhớ với sổ làm việc lớn?**  
+Triển khai kỹ thuật tải chậm và loại bỏ các đối tượng khi không sử dụng.
+
+**Có cách nào để áp dụng biện pháp bảo vệ mà không làm thay đổi kiểu ô không?**  
+Sử dụng `Protect` phương pháp trực tiếp trên các đối tượng trang tính, bỏ qua việc thay đổi kiểu.
 
 ## Tài nguyên
 Để đọc thêm và tìm thêm tài liệu:

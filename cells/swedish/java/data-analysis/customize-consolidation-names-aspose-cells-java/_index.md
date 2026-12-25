@@ -156,20 +156,20 @@ Testa det och se hur anpassade konsolideringsnamn kan förbättra dina arbetsfl�
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Cells?**  
-   Aspose.Cells är ett kraftfullt bibliotek som gör det möjligt för utvecklare att arbeta med Excel-filer programmatiskt utan att behöva installera Microsoft Office.
+**Vad är Aspose.Cells?**  
+Aspose.Cells är ett kraftfullt bibliotek som gör det möjligt för utvecklare att arbeta med Excel-filer programmatiskt utan att behöva installera Microsoft Office.
 
-2. **Kan jag anpassa andra funktionsnamn?**  
-   Ja, du kan förlänga `GlobalizationSettings` klassen ytterligare för att anpassa ytterligare funktioner efter behov.
+**Kan jag anpassa andra funktionsnamn?**  
+Ja, du kan förlänga `GlobalizationSettings` klassen ytterligare för att anpassa ytterligare funktioner efter behov.
 
-3. **Hur hanterar jag stora datamängder effektivt?**  
-   Övervaka minnesanvändningen och justera JVM-inställningarna för optimal prestanda vid bearbetning av stora Excel-filer.
+**Hur hanterar jag stora datamängder effektivt?**  
+Övervaka minnesanvändningen och justera JVM-inställningarna för optimal prestanda vid bearbetning av stora Excel-filer.
 
-4. **Finns det en gräns för att anpassa namn i Aspose.Cells?**  
-   Anpassningar är beroende av tillgängliga metoder inom `GlobalizationSettings`Kontrollera alltid den senaste dokumentationen för uppdateringar.
+**Finns det en gräns för att anpassa namn i Aspose.Cells?**  
+Anpassningar är beroende av tillgängliga metoder inom `GlobalizationSettings`Kontrollera alltid den senaste dokumentationen för uppdateringar.
 
-5. **Vad händer om min licens inte gäller omedelbart?**  
-   Se till att din licensfil är korrekt placerad och tillgänglig för programmets körtidsmiljö.
+**Vad händer om min licens inte gäller omedelbart?**  
+Se till att din licensfil är korrekt placerad och tillgänglig för programmets körtidsmiljö.
 
 ## Resurser
 

@@ -172,16 +172,21 @@ Ao trabalhar com Aspose.Cells, considere:
 Este tutorial mostrou como usar o Aspose.Cells para Java para carregar arquivos do Excel, acessar planilhas, criar marcadores de PDF e salvar sua pasta de trabalho como um PDF navegável. Essas etapas possibilitam um gerenciamento de dados eficiente e aprimoram a interação do usuário com planilhas complexas. Explore mais recursos do Aspose.Cells experimentando mais.
 
 ## Seção de perguntas frequentes
-1. **Como lidar com arquivos grandes do Excel?**
-   - Divida as operações em tarefas menores e use práticas de memória eficientes.
-2. **Posso personalizar a aparência dos marcadores em PDFs?**
-   - Ajuste as aparências por meio das opções disponíveis em `PdfSaveOptions`.
-3. **O Aspose.Cells Java é compatível com todas as versões do Excel?**
-   - Sim, ele suporta várias versões, incluindo formatos mais antigos como `.xls` mais novos como `.xlsx`.
-4. **se eu encontrar erros durante a conversão de PDF?**
-   - Verifique se há exceções geradas pelos métodos e certifique-se de que a versão da sua biblioteca esteja atualizada.
-5. **Como posso acessar o suporte do Aspose.Cells?**
-   - Visita [Fórum de Suporte da Aspose](https://forum.aspose.com/c/cells/9) para obter ajuda com problemas ou dúvidas.
+
+**Como lidar com arquivos grandes do Excel?**  
+Divida as operações em tarefas menores e use práticas de memória eficientes.
+
+**Posso personalizar a aparência dos marcadores em PDFs?**  
+Ajuste as aparências por meio das opções disponíveis em `PdfSaveOptions`.
+
+**O Aspose.Cells Java é compatível com todas as versões do Excel?**  
+Sim, ele suporta várias versões, incluindo formatos mais antigos como `.xls` mais novos como `.xlsx`.
+
+**se eu encontrar erros durante a conversão de PDF?**  
+Verifique se há exceções geradas pelos métodos e certifique-se de que a versão da sua biblioteca esteja atualizada.
+
+**Como posso acessar o suporte do Aspose.Cells?**  
+Visita [Fórum de Suporte da Aspose](https://forum.aspose.com/c/cells/9) para obter ajuda com problemas ou dúvidas.
 
 ## Recursos
 - Documentação: [Referência Java Aspose.Cells](https://reference.aspose.com/cells/java/)

@@ -172,20 +172,20 @@ Trong suốt hướng dẫn này, bạn đã học cách tạo thư mục, thi�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi có thể áp dụng nhiều quy tắc xác thực cho một ô không?**
-   - Có, bạn có thể thêm các xác thực khác nhau bằng cách sử dụng riêng biệt `Validation` các đối tượng trong cùng một bảng tính.
-   
-2. **Có thể xác thực dữ liệu trên nhiều trang tính trong một sổ làm việc không?**
-   - Chắc chắn rồi! Truy cập từng trang tính thông qua mục lục hoặc tên của trang tính đó và áp dụng các xác thực cần thiết riêng lẻ.
+**Tôi có thể áp dụng nhiều quy tắc xác thực cho một ô không?**  
+Có, bạn có thể thêm các xác thực khác nhau bằng cách sử dụng riêng biệt `Validation` các đối tượng trong cùng một bảng tính.
 
-3. **Tôi phải xử lý ngoại lệ như thế nào khi quy tắc xác thực bị vi phạm?**
-   - Sử dụng các khối try-catch xung quanh mã của bạn để bắt các ngoại lệ cụ thể của Aspose.Cells, cung cấp phản hồi cho người dùng theo đó.
-   
-4. **Tôi phải làm gì nếu bảng tính của tôi không lưu đúng cách?**
-   - Đảm bảo tất cả các đường dẫn đều hợp lệ và kiểm tra các vấn đề về quyền. Nếu sự cố vẫn tiếp diễn, hãy xác minh rằng bạn đang sử dụng định dạng tệp tương thích.
+**Có thể xác thực dữ liệu trên nhiều trang tính trong một sổ làm việc không?**  
+Chắc chắn rồi! Truy cập từng trang tính thông qua mục lục hoặc tên của trang tính đó và áp dụng các xác thực cần thiết riêng lẻ.
 
-5. **Aspose.Cells có thể xử lý các tệp Excel có công thức phức tạp không?**
-   - Có, nó hỗ trợ đầy đủ việc đánh giá và thao tác công thức trong bảng tính Excel.
+**Tôi phải xử lý ngoại lệ như thế nào khi quy tắc xác thực bị vi phạm?**  
+Sử dụng các khối try-catch xung quanh mã của bạn để bắt các ngoại lệ cụ thể của Aspose.Cells, cung cấp phản hồi cho người dùng theo đó.
+
+**Tôi phải làm gì nếu bảng tính của tôi không lưu đúng cách?**  
+Đảm bảo tất cả các đường dẫn đều hợp lệ và kiểm tra các vấn đề về quyền. Nếu sự cố vẫn tiếp diễn, hãy xác minh rằng bạn đang sử dụng định dạng tệp tương thích.
+
+**Aspose.Cells có thể xử lý các tệp Excel có công thức phức tạp không?**  
+Có, nó hỗ trợ đầy đủ việc đánh giá và thao tác công thức trong bảng tính Excel.
 
 ## Tài nguyên
 

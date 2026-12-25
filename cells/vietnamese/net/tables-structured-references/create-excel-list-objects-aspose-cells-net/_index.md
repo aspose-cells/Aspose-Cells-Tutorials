@@ -142,16 +142,21 @@ Trong hướng dẫn này, bạn đã học cách tạo và cấu hình Đối t
 **Kêu gọi hành động:** Hãy thử triển khai giải pháp này vào dự án tiếp theo của bạn để hợp lý hóa quy trình làm việc trên Excel!
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để cài đặt Aspose.Cells cho .NET?**
-   - Sử dụng NuGet Package Manager hoặc lệnh .NET CLI `dotnet add package Aspose.Cells`.
-2. **Tôi có thể tính tổng bằng cách khác ngoài tổng không?**
-   - Có, bạn có thể sử dụng các loại khác nhau như Trung bình, Đếm, Tối thiểu, Tối đa, v.v. bằng cách thiết lập `TotalsCalculation` theo phương pháp bạn mong muốn.
-3. **Lợi ích của việc sử dụng List Objects trong Excel với Aspose.Cells là gì?**
-   - Chúng cung cấp các chức năng tích hợp như lọc và sắp xếp, giúp quản lý dữ liệu hiệu quả hơn.
-4. **Tôi có cần giấy phép sử dụng tất cả tính năng của Aspose.Cells không?**
-   - Cần có giấy phép tạm thời hoặc giấy phép mua để mở khóa toàn bộ tính năng vượt ra ngoài giới hạn dùng thử.
-5. **Tôi có thể tích hợp Aspose.Cells với các hệ thống khác không?**
-   - Có, nó hỗ trợ tích hợp với cơ sở dữ liệu và nhiều nguồn dữ liệu khác nhau để tăng cường tự động hóa trong các ứng dụng .NET.
+
+**Làm thế nào để cài đặt Aspose.Cells cho .NET?**  
+Sử dụng NuGet Package Manager hoặc lệnh .NET CLI `dotnet add package Aspose.Cells`.
+
+**Tôi có thể tính tổng bằng cách khác ngoài tổng không?**  
+Có, bạn có thể sử dụng các loại khác nhau như Trung bình, Đếm, Tối thiểu, Tối đa, v.v. bằng cách thiết lập `TotalsCalculation` theo phương pháp bạn mong muốn.
+
+**Lợi ích của việc sử dụng List Objects trong Excel với Aspose.Cells là gì?**  
+Chúng cung cấp các chức năng tích hợp như lọc và sắp xếp, giúp quản lý dữ liệu hiệu quả hơn.
+
+**Tôi có cần giấy phép sử dụng tất cả tính năng của Aspose.Cells không?**  
+Cần có giấy phép tạm thời hoặc giấy phép mua để mở khóa toàn bộ tính năng vượt ra ngoài giới hạn dùng thử.
+
+**Tôi có thể tích hợp Aspose.Cells với các hệ thống khác không?**  
+Có, nó hỗ trợ tích hợp với cơ sở dữ liệu và nhiều nguồn dữ liệu khác nhau để tăng cường tự động hóa trong các ứng dụng .NET.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/)

@@ -191,20 +191,20 @@ En este tutorial, hemos explorado cómo usar Aspose.Cells para Java para renderi
 
 ## Sección de preguntas frecuentes
 
-1. **¿Puedo renderizar varias hojas en una sola imagen?**
-   - Sí, puedes configurar el `SheetRender` objeto para combinar varias hojas si es necesario.
+**¿Puedo renderizar varias hojas en una sola imagen?**  
+Sí, puedes configurar el `SheetRender` objeto para combinar varias hojas si es necesario.
 
-2. **¿Cómo manejo archivos grandes de Excel?**
-   - Utilice prácticas de gestión de memoria eficientes y considere dividir los archivos grandes en secciones más pequeñas para su procesamiento.
+**¿Cómo manejo archivos grandes de Excel?**  
+Utilice prácticas de gestión de memoria eficientes y considere dividir los archivos grandes en secciones más pequeñas para su procesamiento.
 
-3. **¿Aspose.Cells es de uso gratuito?**
-   - Hay una versión de prueba disponible, pero se requiere una licencia para disfrutar de toda la funcionalidad sin limitaciones.
+**¿Aspose.Cells es de uso gratuito?**  
+Hay una versión de prueba disponible, pero se requiere una licencia para disfrutar de toda la funcionalidad sin limitaciones.
 
-4. **¿Cuáles son los formatos de imagen admitidos?**
-   - Aspose.Cells admite varios formatos como PNG, JPEG y BMP.
+**¿Cuáles son los formatos de imagen admitidos?**  
+Aspose.Cells admite varios formatos como PNG, JPEG y BMP.
 
-5. **¿Cómo puedo resolver errores de renderizado?**
-   - Revise sus opciones de configuración y asegúrese de que la ruta del archivo de Excel sea correcta. Consulte los foros de soporte de Aspose si el problema persiste.
+**¿Cómo puedo resolver errores de renderizado?**  
+Revise sus opciones de configuración y asegúrese de que la ruta del archivo de Excel sea correcta. Consulte los foros de soporte de Aspose si el problema persiste.
 
 ## Recursos
 - Documentación: [Referencia de Java de Aspose.Cells](https://reference.aspose.com/cells/java/)

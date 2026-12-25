@@ -154,16 +154,21 @@ Dalam tutorial ini, kami telah membahas langkah-langkah pengelompokan dan penyem
 **Következő lépések:** Bereksperimenlah dengan pengelompokan yang berbeda atau integrasikan fitur-fitur ini ke dalam aplikasi Java Anda yang sudah ada.
 
 ## GYIK szekció
-1. **Apa tujuan pengelompokan baris/kolom?**
-   - Pengelompokan mengatur data agar lebih mudah dibaca dan dianalisis.
-2. **Bisakah saya memisahkan baris setelah dikelompokkan?**
-   - Igen, használhatod `cells.ungroupRows()` vagy `cells.ungroupColumns()` untuk membalik pengelompokan.
-3. **Apa yang terjadi jika saya mencoba mengelompokkan baris/kolom yang tidak berdekatan?**
-   - Pengelompokan hanya berlaku untuk rentang yang bersebelahan; upaya untuk mengelompokkan rentang yang tidak bersebelahan akan mengakibatkan kesalahan.
-4. **Bagaimana saya dapat memastikan lisensi saya disiapkan dengan benar untuk Aspose.Cells?**
-   - Ikuti petunjuk di situs web Aspose untuk mengunduh dan menerapkan berkas lisensi Anda dengan benar.
-5. **Apakah mungkin untuk mengelompokkan baris/kolom di beberapa lembar kerja?**
-   - Meskipun Anda dapat mengulangi beberapa lembar, pengelompokan dilakukan per contoh lembar kerja.
+
+**Apa tujuan pengelompokan baris/kolom?**  
+Pengelompokan mengatur data agar lebih mudah dibaca dan dianalisis.
+
+**Bisakah saya memisahkan baris setelah dikelompokkan?**  
+Igen, használhatod `cells.ungroupRows()` vagy `cells.ungroupColumns()` untuk membalik pengelompokan.
+
+**Apa yang terjadi jika saya mencoba mengelompokkan baris/kolom yang tidak berdekatan?**  
+Pengelompokan hanya berlaku untuk rentang yang bersebelahan; upaya untuk mengelompokkan rentang yang tidak bersebelahan akan mengakibatkan kesalahan.
+
+**Bagaimana saya dapat memastikan lisensi saya disiapkan dengan benar untuk Aspose.Cells?**  
+Ikuti petunjuk di situs web Aspose untuk mengunduh dan menerapkan berkas lisensi Anda dengan benar.
+
+**Apakah mungkin untuk mengelompokkan baris/kolom di beberapa lembar kerja?**  
+Meskipun Anda dapat mengulangi beberapa lembar, pengelompokan dilakukan per contoh lembar kerja.
 
 ## Erőforrás
 - [Dokumentasi Java Aspose.Cells](https://reference.aspose.com/cells/java/)

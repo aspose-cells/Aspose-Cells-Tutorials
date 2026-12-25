@@ -146,16 +146,20 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách xóa các ng�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để cài đặt Aspose.Cells cho .NET?**
-   - Sử dụng lệnh .NET CLI `dotnet add package Aspose.Cells` hoặc Bảng điều khiển quản lý gói với `Install-Package Aspose.Cells`.
-2. **Tôi có thể xóa nhiều ô khỏi nhiều trang tính cùng một lúc không?**
-   - Có, lặp qua từng trang tính bằng cách sử dụng `Workbook.Worksheets` và áp dụng `RemoveSplit()` cho mỗi người.
-3. **Nếu tệp Excel của tôi được bảo vệ bằng mật khẩu thì sao?**
-   - Bạn cần cung cấp mật khẩu khi tải bảng tính: `new Workbook("path", new LoadOptions { Password = "yourpassword" });`.
-4. **Làm thế nào để xử lý hiệu quả các tập dữ liệu lớn bằng Aspose.Cells?**
-   - Tối ưu hóa mã của bạn bằng cách quản lý việc sử dụng bộ nhớ, xử lý dữ liệu hàng loạt và giảm thiểu các thao tác trên tệp.
-5. **Có cách nào để tự động xóa ngăn trên nhiều tệp không?**
-   - Có, hãy triển khai một vòng lặp trong ứng dụng C# của bạn để lặp lại qua một thư mục các tệp Excel, áp dụng `RemoveSplit()` phương pháp cho từng phương pháp.
+**Làm thế nào để cài đặt Aspose.Cells cho .NET?**  
+Sử dụng lệnh .NET CLI `dotnet add package Aspose.Cells` hoặc Bảng điều khiển quản lý gói với `Install-Package Aspose.Cells`.
+
+**Tôi có thể xóa nhiều ô khỏi nhiều trang tính cùng một lúc không?**  
+Có, lặp qua từng trang tính bằng cách sử dụng `Workbook.Worksheets` và áp dụng `RemoveSplit()` cho mỗi người.
+
+**Nếu tệp Excel của tôi được bảo vệ bằng mật khẩu thì sao?**  
+Bạn cần cung cấp mật khẩu khi tải bảng tính: `new Workbook("path", new LoadOptions { Password = "yourpassword" });`.
+
+**Làm thế nào để xử lý hiệu quả các tập dữ liệu lớn bằng Aspose.Cells?**  
+Tối ưu hóa mã của bạn bằng cách quản lý việc sử dụng bộ nhớ, xử lý dữ liệu hàng loạt và giảm thiểu các thao tác trên tệp.
+
+**Có cách nào để tự động xóa ngăn trên nhiều tệp không?**  
+Có, hãy triển khai một vòng lặp trong ứng dụng C# của bạn để lặp lại qua một thư mục các tệp Excel, áp dụng `RemoveSplit()` phương pháp cho từng phương pháp.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/)

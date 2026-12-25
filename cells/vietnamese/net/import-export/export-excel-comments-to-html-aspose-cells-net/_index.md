@@ -131,16 +131,21 @@ Bây giờ bạn đã biết cách xuất chú thích từ tệp Excel sang HTML
 **Kêu gọi hành động**:Triển khai giải pháp này vào các dự án của bạn để hợp lý hóa cách chia sẻ dữ liệu Excel trực tuyến!
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Cells dành cho .NET là gì?**
-   - Một thư viện cho phép các nhà phát triển .NET làm việc với các tệp Excel theo cách lập trình.
-2. **Tôi phải xử lý việc cấp phép sử dụng cho mục đích sản xuất như thế nào?**
-   - Mua giấy phép thông qua trang web chính thức của Aspose.
-3. **Tôi có thể xuất các thành phần khác cùng với bình luận không?**
-   - Vâng, khám phá `HtmlSaveOptions` để tùy chỉnh nhu cầu xuất khẩu của bạn.
-4. **Nếu tệp Excel của tôi rất lớn thì sao?**
-   - Hãy cân nhắc tối ưu hóa việc sử dụng bộ nhớ và xử lý theo từng phần nếu cần.
-5. **Tôi có thể tìm thấy hỗ trợ cho các vấn đề về Aspose.Cells ở đâu?**
-   - Truy cập diễn đàn Aspose hoặc tham khảo tài liệu chính thức tại [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/).
+
+**Aspose.Cells dành cho .NET là gì?**  
+Một thư viện cho phép các nhà phát triển .NET làm việc với các tệp Excel theo cách lập trình.
+
+**Tôi phải xử lý việc cấp phép sử dụng cho mục đích sản xuất như thế nào?**  
+Mua giấy phép thông qua trang web chính thức của Aspose.
+
+**Tôi có thể xuất các thành phần khác cùng với bình luận không?**  
+Vâng, khám phá `HtmlSaveOptions` để tùy chỉnh nhu cầu xuất khẩu của bạn.
+
+**Nếu tệp Excel của tôi rất lớn thì sao?**  
+Hãy cân nhắc tối ưu hóa việc sử dụng bộ nhớ và xử lý theo từng phần nếu cần.
+
+**Tôi có thể tìm thấy hỗ trợ cho các vấn đề về Aspose.Cells ở đâu?**  
+Truy cập diễn đàn Aspose hoặc tham khảo tài liệu chính thức tại [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/).
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/cells/net/)

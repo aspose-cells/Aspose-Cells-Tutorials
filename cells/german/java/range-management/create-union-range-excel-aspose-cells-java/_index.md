@@ -140,20 +140,20 @@ Um die Sache noch weiter zu vertiefen, können Sie sich mit erweiterten Funktion
 
 ## FAQ-Bereich
 
-1. **Wie gehe ich mit Ausnahmen beim Erstellen eines Union-Bereichs um?**
-   - Verwenden Sie Try-Catch-Blöcke um Ihren Code, um potenzielle Fehler elegant zu bewältigen.
+**Wie gehe ich mit Ausnahmen beim Erstellen eines Union-Bereichs um?**  
+Verwenden Sie Try-Catch-Blöcke um Ihren Code, um potenzielle Fehler elegant zu bewältigen.
 
-2. **Kann ich mit Aspose.Cells Bereiche aus verschiedenen Blättern zusammenführen?**
-   - Nein, Vereinigungsbereiche müssen sich innerhalb desselben Arbeitsblatts befinden.
+**Kann ich mit Aspose.Cells Bereiche aus verschiedenen Blättern zusammenführen?**  
+Nein, Vereinigungsbereiche müssen sich innerhalb desselben Arbeitsblatts befinden.
 
-3. **Was passiert, wenn sich die angegebenen Bereiche in einer Vereinigung überschneiden?**
-   - Die überlappenden Zellen enthalten den für den Vereinigungsbereich festgelegten Wert.
+**Was passiert, wenn sich die angegebenen Bereiche in einer Vereinigung überschneiden?**  
+Die überlappenden Zellen enthalten den für den Vereinigungsbereich festgelegten Wert.
 
-4. **Gibt es Unterstützung für das Zusammenführen nicht rechteckiger Formen?**
-   - Ja, Aspose.Cells verarbeitet komplexe Formvereinigungen nahtlos.
+**Gibt es Unterstützung für das Zusammenführen nicht rechteckiger Formen?**  
+Ja, Aspose.Cells verarbeitet komplexe Formvereinigungen nahtlos.
 
-5. **Wie aktualisiere ich vorhandene Union-Bereiche dynamisch?**
-   - Erstellen oder ändern Sie Ihre `UnionRange` Objekt nach Bedarf und speichern Sie die Änderungen mit dem Arbeitsmappen- `save` Verfahren.
+**Wie aktualisiere ich vorhandene Union-Bereiche dynamisch?**  
+Erstellen oder ändern Sie Ihre `UnionRange` Objekt nach Bedarf und speichern Sie die Änderungen mit dem Arbeitsmappen- `save` Verfahren.
 
 ## Ressourcen
 

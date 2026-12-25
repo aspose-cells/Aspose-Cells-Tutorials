@@ -175,16 +175,21 @@ Ten samouczek obejmuje kluczowe aspekty zarządzania skoroszytami programu Excel
 Aby uzyskać dalsze informacje, rozważ zanurzenie się w bardziej zaawansowanych funkcjach, takich jak manipulacja wykresami lub niestandardowe style w Aspose.Cells. Gotowy na kolejny krok? Wdróż te techniki w swoich projektach już dziś!
 
 ## Sekcja FAQ
-1. **Jak skonfigurować Aspose.Cells dla Java za pomocą Gradle?**
-   - Włączać `implementation 'com.aspose:aspose-cells:25.3'` w twoim `build.gradle`.
-2. **Czy mogę używać Aspose.Cells bez licencji?**
-   - Tak, ale dane wyjściowe będą miały ograniczenia ewaluacyjne. Uzyskaj tymczasową lub pełną licencję na nieograniczoną funkcjonalność.
-3. **Jak wydajnie obsługiwać duże pliki Excela?**
-   - Przetwarzaj dane w mniejszych porcjach i wykorzystuj funkcję zbierania śmieci Javy do efektywnego zarządzania wykorzystaniem pamięci.
-4. **Jakie są najlepsze praktyki zarządzania arkuszami kalkulacyjnymi?**
-   - Używaj zrozumiałych nazw i logicznie organizuj arkusze, aby zwiększyć czytelność i dostępność.
-5. **Czy można eksportować tylko wybrane strony jako pliki PDF?**
-   - Tak, skonfiguruj `PdfSaveOptions` aby określić zakresy stron lub zakładki kierujące do konkretnych sekcji skoroszytu.
+
+**Jak skonfigurować Aspose.Cells dla Java za pomocą Gradle?**  
+Włączać `implementation 'com.aspose:aspose-cells:25.3'` w twoim `build.gradle`.
+
+**Czy mogę używać Aspose.Cells bez licencji?**  
+Tak, ale dane wyjściowe będą miały ograniczenia ewaluacyjne. Uzyskaj tymczasową lub pełną licencję na nieograniczoną funkcjonalność.
+
+**Jak wydajnie obsługiwać duże pliki Excela?**  
+Przetwarzaj dane w mniejszych porcjach i wykorzystuj funkcję zbierania śmieci Javy do efektywnego zarządzania wykorzystaniem pamięci.
+
+**Jakie są najlepsze praktyki zarządzania arkuszami kalkulacyjnymi?**  
+Używaj zrozumiałych nazw i logicznie organizuj arkusze, aby zwiększyć czytelność i dostępność.
+
+**Czy można eksportować tylko wybrane strony jako pliki PDF?**  
+Tak, skonfiguruj `PdfSaveOptions` aby określić zakresy stron lub zakładki kierujące do konkretnych sekcji skoroszytu.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/java/)

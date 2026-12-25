@@ -188,20 +188,20 @@ Bạn đã sẵn sàng thử chưa? Hãy bắt đầu triển khai giải pháp 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi có thể sử dụng Aspose.Cells mà không cần giấy phép không?**
-   - Có, nhưng có giới hạn. Bản dùng thử miễn phí hoặc giấy phép tạm thời cho phép truy cập đầy đủ cho mục đích đánh giá.
+**Tôi có thể sử dụng Aspose.Cells mà không cần giấy phép không?**  
+Có, nhưng có giới hạn. Bản dùng thử miễn phí hoặc giấy phép tạm thời cho phép truy cập đầy đủ cho mục đích đánh giá.
 
-2. **Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả?**
-   - Xử lý từng trang tính riêng lẻ và tối ưu hóa các kỹ thuật quản lý bộ nhớ trong Java để đảm bảo hoạt động trơn tru.
+**Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả?**  
+Xử lý từng trang tính riêng lẻ và tối ưu hóa các kỹ thuật quản lý bộ nhớ trong Java để đảm bảo hoạt động trơn tru.
 
-3. **Aspose.Cells hỗ trợ những định dạng hình ảnh nào?**
-   - Ngoài PNG, bạn có thể sử dụng JPEG, BMP, GIF, TIFF, v.v.
+**Aspose.Cells hỗ trợ những định dạng hình ảnh nào?**  
+Ngoài PNG, bạn có thể sử dụng JPEG, BMP, GIF, TIFF, v.v.
 
-4. **Có thể chỉ hiển thị những phần cụ thể của một trang tính không?**
-   - Có, cấu hình `ImageOrPrintOptions` để nhắm mục tiêu vào các phạm vi ô cụ thể nếu cần.
+**Có thể chỉ hiển thị những phần cụ thể của một trang tính không?**  
+Có, cấu hình `ImageOrPrintOptions` để nhắm mục tiêu vào các phạm vi ô cụ thể nếu cần.
 
-5. **Tôi phải làm gì nếu hình ảnh được kết xuất của tôi không rõ nét?**
-   - Tăng cài đặt độ phân giải hoặc kiểm tra sự cố tương thích với môi trường Java của bạn.
+**Tôi phải làm gì nếu hình ảnh được kết xuất của tôi không rõ nét?**  
+Tăng cài đặt độ phân giải hoặc kiểm tra sự cố tương thích với môi trường Java của bạn.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/cells/java/)

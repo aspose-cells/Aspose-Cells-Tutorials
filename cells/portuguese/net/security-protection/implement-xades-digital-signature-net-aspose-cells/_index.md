@@ -158,20 +158,20 @@ Pronto para começar? Siga estas etapas para proteger seus documentos do Excel h
 
 ## Seção de perguntas frequentes
 
-1. **O que é XAdES em assinaturas digitais?**
-   - XAdES (XML Advanced Electronic Signatures) é um padrão aberto para assinaturas eletrônicas que fornece recursos de segurança aprimorados, incluindo registro de data e hora e identificação do signatário.
+**O que é XAdES em assinaturas digitais?**  
+XAdES (XML Advanced Electronic Signatures) é um padrão aberto para assinaturas eletrônicas que fornece recursos de segurança aprimorados, incluindo registro de data e hora e identificação do signatário.
 
-2. **Como obtenho um arquivo de certificado PFX?**
-   - Você pode gerar ou comprar um de uma Autoridade Certificadora (AC) confiável.
+**Como obtenho um arquivo de certificado PFX?**  
+Você pode gerar ou comprar um de uma Autoridade Certificadora (AC) confiável.
 
-3. **Posso usar o Aspose.Cells para .NET no Linux?**
-   - Sim, desde que seu ambiente suporte .NET Core/5+.
+**Posso usar o Aspose.Cells para .NET no Linux?**  
+Sim, desde que seu ambiente suporte .NET Core/5+.
 
-4. **Quais são os benefícios de usar assinaturas digitais em arquivos do Excel?**
-   - Eles garantem a integridade dos dados, autenticam os signatários e fornecem não repúdio.
+**Quais são os benefícios de usar assinaturas digitais em arquivos do Excel?**  
+Eles garantem a integridade dos dados, autenticam os signatários e fornecem não repúdio.
 
-5. **É possível remover uma assinatura digital de um arquivo do Excel?**
-   - Depois de aplicada, remover uma assinatura sem alterar o conteúdo do arquivo é desafiador; considere assinar novamente com conteúdo atualizado, se necessário.
+**É possível remover uma assinatura digital de um arquivo do Excel?**  
+Depois de aplicada, remover uma assinatura sem alterar o conteúdo do arquivo é desafiador; considere assinar novamente com conteúdo atualizado, se necessário.
 
 ## Recursos
 

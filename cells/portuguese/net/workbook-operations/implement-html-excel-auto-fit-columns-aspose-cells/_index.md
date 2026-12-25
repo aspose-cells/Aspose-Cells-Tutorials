@@ -115,16 +115,22 @@ workbook.Save(outputDir + "AutoFittedColumns_out.xlsx");
 Ao integrar o Aspose.Cells para .NET aos seus projetos, você pode aprimorar facilmente os recursos de apresentação do Excel. Seja incorporando conteúdo HTML avançado ou ajustando automaticamente a largura das colunas, esses recursos garantem que suas planilhas sejam funcionais e visualmente atraentes. 
 **Próximos passos:** Experimente outras funcionalidades do Aspose.Cells para personalizar ainda mais suas soluções do Excel.
 ## Seção de perguntas frequentes
-1. **Qual é o principal benefício de usar o Aspose.Cells para .NET?**
-   - Ele permite a integração perfeita de conteúdo rico em arquivos do Excel por meio de programação.
-2. **Posso usar estilos HTML em todas as versões do Excel?**
-   - O `HtmlString` O recurso funciona com o Excel 2007 e versões posteriores, onde a formatação rich text é suportada.
-3. **Como lidar com grandes conjuntos de dados com o Aspose.Cells?**
-   - Use o processamento em lote e monitore o uso de recursos para otimizar o desempenho.
-4. **É necessária uma licença para usar o Aspose.Cells em produção?**
-   - Sim, você precisará de uma licença válida para uso de longo prazo além do período de teste gratuito.
-5. **Onde posso encontrar recursos adicionais no Aspose.Cells?**
-   - Visita [Documentação Aspose](https://reference.aspose.com/cells/net/) e explore o fórum da comunidade para obter suporte.
+
+**Qual é o principal benefício de usar o Aspose.Cells para .NET?**  
+Ele permite a integração perfeita de conteúdo rico em arquivos do Excel por meio de programação.
+
+**Posso usar estilos HTML em todas as versões do Excel?**  
+O `HtmlString` O recurso funciona com o Excel 2007 e versões posteriores, onde a formatação rich text é suportada.
+
+**Como lidar com grandes conjuntos de dados com o Aspose.Cells?**  
+Use o processamento em lote e monitore o uso de recursos para otimizar o desempenho.
+
+**É necessária uma licença para usar o Aspose.Cells em produção?**  
+Sim, você precisará de uma licença válida para uso de longo prazo além do período de teste gratuito.
+
+**Onde posso encontrar recursos adicionais no Aspose.Cells?**  
+Visita [Documentação Aspose](https://reference.aspose.com/cells/net/) e explore o fórum da comunidade para obter suporte.
+
 ## Recursos
 - **Documentação:** https://reference.aspose.com/cells/net/
 - **Download:** https://releases.aspose.com/cells/net/

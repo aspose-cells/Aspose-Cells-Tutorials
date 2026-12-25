@@ -143,16 +143,21 @@ By following this guide, you've learned how to enhance your Excel workbooks usin
 **Next Steps:** Experiment with different page setups or integrate this functionality into larger projects for a comprehensive understanding.
 
 ## FAQ Section
-1. **What is the purpose of using "&G" in headers?**
-   - It's used to insert images into Excel headers, enhancing document aesthetics.
-2. **How do I ensure my workbook saves correctly?**
-   - Verify the output directory path and permissions; save files with extensions supported by Aspose.Cells (e.g., `.xls`, `.xlsx`).
-3. **Can I use this code for large datasets in Excel?**
-   - Yes, but consider optimizing images and managing memory usage to maintain performance.
-4. **What if my image isn't showing up after saving?**
-   - Ensure the image path is correct and that its format is supported by Excel.
-5. **Is Aspose.Cells Java compatible with all operating systems?**
-   - Aspose.Cells for Java runs on any platform where Java is supported, including Windows, macOS, and Linux.
+
+**What is the purpose of using "&G" in headers?**  
+It's used to insert images into Excel headers, enhancing document aesthetics.
+
+**How do I ensure my workbook saves correctly?**  
+Verify the output directory path and permissions; save files with extensions supported by Aspose.Cells (e.g., `.xls`, `.xlsx`).
+
+**Can I use this code for large datasets in Excel?**  
+Yes, but consider optimizing images and managing memory usage to maintain performance.
+
+**What if my image isn't showing up after saving?**  
+Ensure the image path is correct and that its format is supported by Excel.
+
+**Is Aspose.Cells Java compatible with all operating systems?**  
+Aspose.Cells for Java runs on any platform where Java is supported, including Windows, macOS, and Linux.
 
 ## Resources
 - [Aspose Documentation](https://reference.aspose.com/cells/java/)

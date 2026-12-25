@@ -135,20 +135,20 @@ Készen állsz kipróbálni? Alkalmazd ezt a megoldást a projektjeidben még ma
 
 ## GYIK szekció
 
-1. **Mi a cellaszín szerinti rendezés elsődleges felhasználási esete?**
-   - cellaszín szerinti rendezés ideális az adatok vizuális megkülönböztetésére és a feladatok automatizálására adott feltételek alapján.
+**Mi a cellaszín szerinti rendezés elsődleges felhasználási esete?**  
+cellaszín szerinti rendezés ideális az adatok vizuális megkülönböztetésére és a feladatok automatizálására adott feltételek alapján.
 
-2. **Rendezhetek több oszlopot egyszerre különböző színek szerint?**
-   - Igen, több kulcsot is hozzáadhatsz a `DataSorter` objektum, mindegyiknek megvannak a saját kritériumai.
+**Rendezhetek több oszlopot egyszerre különböző színek szerint?**  
+Igen, több kulcsot is hozzáadhatsz a `DataSorter` objektum, mindegyiknek megvannak a saját kritériumai.
 
-3. **Mit tegyek, ha a rendezési művelet sikertelen?**
-   - Keressen gyakori problémákat, például helytelen cellahivatkozásokat vagy nem támogatott adattípusokat az adathalmazában.
+**Mit tegyek, ha a rendezési művelet sikertelen?**  
+Keressen gyakori problémákat, például helytelen cellahivatkozásokat vagy nem támogatott adattípusokat az adathalmazában.
 
-4. **Lehetséges adatokat rendezni az Aspose.Cells használata nélkül?**
-   - Bár lehetséges, az Aspose.Cells egy hatékonyabb és funkciókban gazdagabb megoldást kínál, amely a .NET alkalmazásokhoz van szabva.
+**Lehetséges adatokat rendezni az Aspose.Cells használata nélkül?**  
+Bár lehetséges, az Aspose.Cells egy hatékonyabb és funkciókban gazdagabb megoldást kínál, amely a .NET alkalmazásokhoz van szabva.
 
-5. **Hogyan kaphatok támogatást, ha problémába ütközöm?**
-   - Látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9) közösségi szakértők és fejlesztők segítségét kérni.
+**Hogyan kaphatok támogatást, ha problémába ütközöm?**  
+Látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9) közösségi szakértők és fejlesztők segítségét kérni.
 
 ## Erőforrás
 - **Dokumentáció:** Részletes útmutatók megtekintése itt: [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/).

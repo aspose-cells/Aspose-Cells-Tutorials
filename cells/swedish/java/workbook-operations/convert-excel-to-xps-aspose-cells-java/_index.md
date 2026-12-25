@@ -139,20 +139,20 @@ Du har nu lärt dig hur du konverterar Excel-filer till XPS-format med hjälp av
 
 ## FAQ-sektion
 
-1. **Vad är fördelen med att konvertera till XPS?**
-   - XPS är ett format med fast layout som är idealiskt för att bevara dokumentåtergivningen över olika plattformar.
-   
-2. **Kan jag konvertera flera ark samtidigt?**
-   - Ja, sparar en hel arbetsbok eftersom XPS hanterar alla ark gemensamt.
+**Vad är fördelen med att konvertera till XPS?**  
+XPS är ett format med fast layout som är idealiskt för att bevara dokumentåtergivningen över olika plattformar.
 
-3. **Hur hanterar jag stora filer effektivt?**
-   - Använd minneshanteringstekniker och optimera bildinställningarna för att balansera kvalitet och prestanda.
+**Kan jag konvertera flera ark samtidigt?**  
+Ja, sparar en hel arbetsbok eftersom XPS hanterar alla ark gemensamt.
 
-4. **Är Aspose.Cells kompatibelt med .NET?**
-   - Även om den här handledningen fokuserar på Java, stöder Aspose.Cells även .NET-applikationer sömlöst.
+**Hur hanterar jag stora filer effektivt?**  
+Använd minneshanteringstekniker och optimera bildinställningarna för att balansera kvalitet och prestanda.
 
-5. **Vad händer om min XPS-utdatafil är för stor?**
-   - Justera upplösningen och komprimeringen i `ImageOrPrintOptions` för att minska filstorleken utan att kompromissa med kvaliteten.
+**Är Aspose.Cells kompatibelt med .NET?**  
+Även om den här handledningen fokuserar på Java, stöder Aspose.Cells även .NET-applikationer sömlöst.
+
+**Vad händer om min XPS-utdatafil är för stor?**  
+Justera upplösningen och komprimeringen i `ImageOrPrintOptions` för att minska filstorleken utan att kompromissa med kvaliteten.
 
 ## Resurser
 

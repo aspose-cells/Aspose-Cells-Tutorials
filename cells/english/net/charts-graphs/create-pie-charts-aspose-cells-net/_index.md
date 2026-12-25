@@ -154,20 +154,21 @@ You've learned how to create pie charts with leader lines using Aspose.Cells for
 Explore further customizations in chart appearances or experiment with other chart types available in Aspose.Cells.
 
 ## FAQ Section
-1. **What is a leader line in a pie chart?**
-   Leader lines connect data labels to their respective segments, improving readability.
 
-2. **Can I use Aspose.Cells for free?**
-   Yes, you can start with a free trial, but full features require a license.
+**What is a leader line in a pie chart?**  
+Leader lines connect data labels to their respective segments, improving readability.
 
-3. **Is it possible to export charts as images?**
-   Absolutely! Use `ImageOrPrintOptions` to save your chart in image formats like PNG or JPEG.
+**Can I use Aspose.Cells for free?**  
+Yes, you can start with a free trial, but full features require a license.
 
-4. **How do I adjust data label positions manually?**
-   Modify the X and Y coordinates of data labels within the series points loop.
+**Is it possible to export charts as images?**  
+Absolutely! Use `ImageOrPrintOptions` to save your chart in image formats like PNG or JPEG.
 
-5. **Can Aspose.Cells integrate with other systems?**
-   Yes, it can be used in conjunction with databases, web services, and more for automated reporting solutions.
+**How do I adjust data label positions manually?**  
+Modify the X and Y coordinates of data labels within the series points loop.
+
+**Can Aspose.Cells integrate with other systems?**  
+Yes, it can be used in conjunction with databases, web services, and more for automated reporting solutions.
 
 ## Resources
 - [Aspose.Cells Documentation](https://reference.aspose.com/cells/net/)

@@ -144,16 +144,22 @@ By following this guide, you've learned how to import custom objects into merged
 - Explore additional Aspose.Cells functionalities like chart creation and formula evaluation.
 Ready to take it further? Try implementing these techniques in your projects!
 ## FAQ Section
-1. **What is Aspose.Cells for Java used for?**
-   - Aspose.Cells for Java is a library designed for creating, manipulating, and converting Excel files programmatically.
-2. **Can I use Aspose.Cells with other programming languages?**
-   - Yes, it supports multiple languages like C#, .NET, Python, and more.
-3. **How do I handle large datasets efficiently?**
-   - Use chunk processing and memory-efficient methods provided by Aspose.Cells.
-4. **What should I do if my data doesn't align correctly in merged cells?**
-   - Ensure `setCheckMergedCells(true)` is enabled to respect cell merging during import.
-5. **Where can I find more resources on Aspose.Cells for Java?**
-   - Visit the official documentation and support forums linked below for detailed guides and community assistance.
+
+**What is Aspose.Cells for Java used for?**  
+Aspose.Cells for Java is a library designed for creating, manipulating, and converting Excel files programmatically.
+
+**Can I use Aspose.Cells with other programming languages?**  
+Yes, it supports multiple languages like C#, .NET, Python, and more.
+
+**How do I handle large datasets efficiently?**  
+Use chunk processing and memory-efficient methods provided by Aspose.Cells.
+
+**What should I do if my data doesn't align correctly in merged cells?**  
+Ensure `setCheckMergedCells(true)` is enabled to respect cell merging during import.
+
+**Where can I find more resources on Aspose.Cells for Java?**  
+Visit the official documentation and support forums linked below for detailed guides and community assistance.
+
 ## Resources
 - **Documentation:** [Aspose.Cells for Java Documentation](https://reference.aspose.com/cells/java/)
 - **Download:** [Aspose.Cells Releases](https://releases.aspose.com/cells/java/)

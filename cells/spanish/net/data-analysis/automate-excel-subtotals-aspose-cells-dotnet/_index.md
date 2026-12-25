@@ -140,20 +140,20 @@ Siguiendo esta guía, ha aprendido a automatizar el cálculo de subtotales en Ex
 
 ## Sección de preguntas frecuentes (H2)
 
-1. **¿Cómo manejo archivos grandes de Excel con Aspose.Cells?** 
-   Considere utilizar prácticas que hagan un uso eficiente de la memoria, como la transmisión de datos o la optimización de los patrones de acceso celular.
-   
-2. **¿Puedo usar Aspose.Cells para .NET sin comprar una licencia?**
-   Sí, puedes comenzar con una prueba gratuita y luego obtener una licencia temporal o completa según sea necesario.
+**¿Cómo manejo archivos grandes de Excel con Aspose.Cells?**  
+Considere utilizar prácticas que hagan un uso eficiente de la memoria, como la transmisión de datos o la optimización de los patrones de acceso celular.
 
-3. **¿Cuáles son los errores comunes al aplicar subtotales?**
-   Asegúrese de que su `CellArea` está definido correctamente para evitar excepciones fuera de límites.
+**¿Puedo usar Aspose.Cells para .NET sin comprar una licencia?**  
+Sí, puedes comenzar con una prueba gratuita y luego obtener una licencia temporal o completa según sea necesario.
 
-4. **¿Aspose.Cells es compatible con todas las versiones de Excel?**
-   Sí, admite varios formatos, incluidos XLS, XLSX y CSV.
+**¿Cuáles son los errores comunes al aplicar subtotales?**  
+Asegúrese de que su `CellArea` está definido correctamente para evitar excepciones fuera de límites.
 
-5. **¿Cómo puedo contribuir a la comunidad Aspose u obtener apoyo?**
-   Visita [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9) para obtener ayuda o compartir sus conocimientos con otros usuarios.
+**¿Aspose.Cells es compatible con todas las versiones de Excel?**  
+Sí, admite varios formatos, incluidos XLS, XLSX y CSV.
+
+**¿Cómo puedo contribuir a la comunidad Aspose u obtener apoyo?**  
+Visita [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9) para obtener ayuda o compartir sus conocimientos con otros usuarios.
 
 ## Recursos
 

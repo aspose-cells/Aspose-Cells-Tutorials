@@ -172,20 +172,20 @@ Sepanjang tutorial ini, Anda telah mempelajari cara membuat direktori, menyiapka
 
 ## GYIK szekció
 
-1. **Bisakah saya menerapkan beberapa aturan validasi ke satu sel?**
-   - Ya, Anda dapat menambahkan validasi berbeda menggunakan `Validation` objek dalam lembar kerja yang sama.
-   
-2. **Apakah mungkin untuk memvalidasi data di beberapa lembar kerja dalam satu buku kerja?**
-   - Tentu saja! Akses setiap lembar melalui indeks atau namanya dan terapkan validasi yang diperlukan secara individual.
+**Bisakah saya menerapkan beberapa aturan validasi ke satu sel?**  
+Ya, Anda dapat menambahkan validasi berbeda menggunakan `Validation` objek dalam lembar kerja yang sama.
 
-3. **Bagaimana cara menangani pengecualian ketika aturan validasi dilanggar?**
-   - Gunakan blok try-catch di sekitar kode Anda untuk menangkap pengecualian Aspose.Cells tertentu dan berikan umpan balik pengguna sesuai dengan itu.
-   
-4. **Apa yang harus saya lakukan jika buku kerja saya tidak tersimpan dengan benar?**
-   - Pastikan semua jalur valid dan periksa masalah izin. Jika masalah tetap ada, verifikasi bahwa Anda menggunakan format file yang kompatibel.
+**Apakah mungkin untuk memvalidasi data di beberapa lembar kerja dalam satu buku kerja?**  
+Tentu saja! Akses setiap lembar melalui indeks atau namanya dan terapkan validasi yang diperlukan secara individual.
 
-5. **Bisakah Aspose.Cells menangani file Excel dengan rumus yang rumit?**
-   - Ya, ini sepenuhnya mendukung evaluasi dan manipulasi rumus dalam buku kerja Excel.
+**Bagaimana cara menangani pengecualian ketika aturan validasi dilanggar?**  
+Gunakan blok try-catch di sekitar kode Anda untuk menangkap pengecualian Aspose.Cells tertentu dan berikan umpan balik pengguna sesuai dengan itu.
+
+**Apa yang harus saya lakukan jika buku kerja saya tidak tersimpan dengan benar?**  
+Pastikan semua jalur valid dan periksa masalah izin. Jika masalah tetap ada, verifikasi bahwa Anda menggunakan format file yang kompatibel.
+
+**Bisakah Aspose.Cells menangani file Excel dengan rumus yang rumit?**  
+Ya, ini sepenuhnya mendukung evaluasi dan manipulasi rumus dalam buku kerja Excel.
 
 ## Erőforrás
 

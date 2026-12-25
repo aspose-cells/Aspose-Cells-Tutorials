@@ -152,20 +152,20 @@ Készen állsz a változtatások bevezetésére? Próbáld meg még ma beállít
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells .NET-hez való használatának fő előnye?**
-   - Lehetővé teszi az Excel fájlok programozott kezelését, időt takarítva meg és javítva az egységességet.
+**Mi az Aspose.Cells .NET-hez való használatának fő előnye?**  
+Lehetővé teszi az Excel fájlok programozott kezelését, időt takarítva meg és javítva az egységességet.
 
-2. **Használhatom az Aspose.Cells-t egy webes alkalmazásban?**
-   - Igen, zökkenőmentesen integrálható az ASP.NET alkalmazásokkal.
+**Használhatom az Aspose.Cells-t egy webes alkalmazásban?**  
+Igen, zökkenőmentesen integrálható az ASP.NET alkalmazásokkal.
 
-3. **Hogyan kezeljem hatékonyan a nagy adathalmazokat?**
-   - Használjon kötegelt feldolgozást olvasási/írási műveletekhez, és biztosítsa a megfelelő memóriakezelést.
+**Hogyan kezeljem hatékonyan a nagy adathalmazokat?**  
+Használjon kötegelt feldolgozást olvasási/írási műveletekhez, és biztosítsa a megfelelő memóriakezelést.
 
-4. **Mi történik, ha a betöltés során nem található az Excel fájl?**
-   - Kivétel keletkezik; a robusztusság javítása érdekében try-catch blokkokkal kezelje.
+**Mi történik, ha a betöltés során nem található az Excel fájl?**  
+Kivétel keletkezik; a robusztusság javítása érdekében try-catch blokkokkal kezelje.
 
-5. **Van az Aspose.Cells ingyenes verziója?**
-   - Létezik egy próbaverzió, amely teljes funkcionalitást kínál értékelési célokra.
+**Van az Aspose.Cells ingyenes verziója?**  
+Létezik egy próbaverzió, amely teljes funkcionalitást kínál értékelési célokra.
 
 ## Erőforrás
 

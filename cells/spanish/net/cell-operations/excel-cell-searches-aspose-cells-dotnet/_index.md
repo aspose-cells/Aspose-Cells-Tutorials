@@ -189,20 +189,20 @@ Los próximos pasos incluyen explorar características más avanzadas de Aspose.
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Cells para .NET?**
-   - Una biblioteca que le permite trabajar con archivos Excel en sus aplicaciones .NET, ofreciendo una amplia gama de funcionalidades, incluida la búsqueda de celdas.
+**¿Qué es Aspose.Cells para .NET?**  
+Una biblioteca que le permite trabajar con archivos Excel en sus aplicaciones .NET, ofreciendo una amplia gama de funcionalidades, incluida la búsqueda de celdas.
 
-2. **¿Cómo instalo Aspose.Cells en mi proyecto?**
-   - Utilice la CLI de .NET o el Administrador de paquetes como se muestra arriba para agregarlo a las dependencias de su proyecto.
+**¿Cómo instalo Aspose.Cells en mi proyecto?**  
+Utilice la CLI de .NET o el Administrador de paquetes como se muestra arriba para agregarlo a las dependencias de su proyecto.
 
-3. **¿Puedo utilizar Aspose.Cells gratis?**
-   - Sí, puedes comenzar con una prueba gratuita, pero necesitarás una licencia para obtener funcionalidad y soporte completos.
+**¿Puedo utilizar Aspose.Cells gratis?**  
+Sí, puedes comenzar con una prueba gratuita, pero necesitarás una licencia para obtener funcionalidad y soporte completos.
 
-4. **¿Cuáles son algunos problemas comunes al utilizar FindOptions?**
-   - Asegúrese de que el `LookInType` y `LookAtType` La configuración se alinea con sus criterios de búsqueda para evitar resultados inesperados.
+**¿Cuáles son algunos problemas comunes al utilizar FindOptions?**  
+Asegúrese de que el `LookInType` y `LookAtType` La configuración se alinea con sus criterios de búsqueda para evitar resultados inesperados.
 
-5. **¿Cómo optimizo el rendimiento al buscar archivos grandes de Excel?**
-   - Concéntrese en búsquedas específicas, administre la memoria de forma inteligente y utilice prácticas de codificación eficientes.
+**¿Cómo optimizo el rendimiento al buscar archivos grandes de Excel?**  
+Concéntrese en búsquedas específicas, administre la memoria de forma inteligente y utilice prácticas de codificación eficientes.
 
 ## Recursos
 

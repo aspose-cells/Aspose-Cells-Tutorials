@@ -170,18 +170,6 @@ Sie haben nun **Diagramm kopieren** zwischen Arbeitsblättern mit Aspose.Cells f
 
 Bereit, Ihr Wissen in die Praxis umzusetzen? [Versuchen Sie jetzt die Lösung umzusetzen](https://reference.aspose.com/cells/java/).
 
-## FAQ-Bereich
-1. **Wofür wird Aspose.Cells für Java verwendet?**  
-   - Es ist eine Bibliothek, die es ermöglicht, Excel‑Dateien programmgesteuert zu erstellen, zu ändern und zu konvertieren.  
-2. **Kann ich Aspose.Cells in kommerziellen Anwendungen einsetzen?**  
-   - Ja, stellen Sie jedoch sicher, dass Sie die passende Lizenz besitzen.  
-3. **Wie gehe ich mit großen Excel‑Dateien in Aspose.Cells um?**  
-   - Nutzen Sie Speicher‑Management‑Techniken wie das Entsorgen nicht mehr benötigter Objekte.  
-4. **Ist es möglich, Diagramme zwischen Arbeitsmappen zu kopieren?**  
-   - Während dieses Tutorial das Kopieren innerhalb einer Arbeitsmappe behandelt, gelten ähnliche Methoden für Inter‑Workbook‑Operationen.  
-5. **Was sind die Systemanforderungen für die Nutzung von Aspose.Cells?**  
-   - Ein kompatibles Java‑SDK und eine IDE, die Java‑Entwicklung unterstützt.  
-
 ## Häufig gestellte Fragen
 
 **Q: Behält die `addCopy`‑Methode die Diagrammformatierung bei?**  
@@ -198,6 +186,21 @@ A: Exportieren Sie das Diagramm als Bild mittels `chart.toImage()` und fügen Si
 
 **Q: Welche Java‑Versionen werden unterstützt?**  
 A: Aspose.Cells für Java unterstützt JDK 8 und höher.
+
+**Q: Wofür wird Aspose.Cells für Java verwendet?**  
+A: Es ist eine Bibliothek, die es ermöglicht, Excel‑Dateien programmgesteuert zu erstellen, zu ändern und zu konvertieren.  
+
+**Q: Kann ich Aspose.Cells in kommerziellen Anwendungen einsetzen?**  
+A: Ja, stellen Sie jedoch sicher, dass Sie die passende Lizenz besitzen.  
+
+**Q: Wie gehe ich mit großen Excel‑Dateien in Aspose.Cells um?**  
+A: Nutzen Sie Speicher‑Management‑Techniken wie das Entsorgen nicht mehr benötigter Objekte.  
+
+**Q: Ist es möglich, Diagramme zwischen Arbeitsmappen zu kopieren?**  
+A: Während dieses Tutorial das Kopieren innerhalb einer Arbeitsmappe behandelt, gelten ähnliche Methoden für Inter‑Workbook‑Operationen.  
+
+**Q: Was sind die Systemanforderungen für die Nutzung von Aspose.Cells?**  
+A: Ein kompatibles Java‑SDK und eine IDE, die Java‑Entwicklung unterstützt.  
 
 ## Ressourcen
 - [Aspose.Cells Dokumentation](https://reference.aspose.com/cells/java/)  

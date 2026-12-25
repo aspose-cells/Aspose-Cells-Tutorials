@@ -150,16 +150,21 @@ Al dominar las funciones y técnicas descritas en esta guía, podrá usar Aspose
 - Explore las posibilidades de integración conectando sus aplicaciones con otros sistemas utilizando la sólida API de Aspose.Cells.
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo puedo aplicar diferentes efectos de texto en las celdas de Excel?**
-   - Utilice el `Style` objeto para modificar las propiedades de la fuente, incluyendo superíndice, subíndice, negrita, cursiva, etc.
-2. **¿Es posible trabajar con archivos Excel existentes utilizando Aspose.Cells?**
-   - Sí, puede cargar y manipular cualquier archivo Excel existente pasando su ruta a la `Workbook` constructor.
-3. **¿Cuáles son algunos problemas comunes al guardar un libro de trabajo?**
-   - Asegúrese de que todas las rutas sean válidas y de que tenga permisos de escritura para el directorio especificado.
-4. **¿Puedo usar Aspose.Cells con lenguajes que no sean .NET?**
-   - Sí, Aspose ofrece versiones de sus bibliotecas para Java, C++ y más. Consulta su documentación para más detalles.
-5. **¿Cómo puedo manejar archivos grandes de Excel de manera eficiente?**
-   - Utilice API de transmisión y optimice el manejo de datos para administrar el uso de la memoria de manera eficaz.
+
+**¿Cómo puedo aplicar diferentes efectos de texto en las celdas de Excel?**  
+Utilice el `Style` objeto para modificar las propiedades de la fuente, incluyendo superíndice, subíndice, negrita, cursiva, etc.
+
+**¿Es posible trabajar con archivos Excel existentes utilizando Aspose.Cells?**  
+Sí, puede cargar y manipular cualquier archivo Excel existente pasando su ruta a la `Workbook` constructor.
+
+**¿Cuáles son algunos problemas comunes al guardar un libro de trabajo?**  
+Asegúrese de que todas las rutas sean válidas y de que tenga permisos de escritura para el directorio especificado.
+
+**¿Puedo usar Aspose.Cells con lenguajes que no sean .NET?**  
+Sí, Aspose ofrece versiones de sus bibliotecas para Java, C++ y más. Consulta su documentación para más detalles.
+
+**¿Cómo puedo manejar archivos grandes de Excel de manera eficiente?**  
+Utilice API de transmisión y optimice el manejo de datos para administrar el uso de la memoria de manera eficaz.
 
 ## Recursos
 - [Documentación de Aspose.Cells](https://reference.aspose.com/cells/net/)

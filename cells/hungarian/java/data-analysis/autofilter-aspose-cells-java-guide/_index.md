@@ -168,20 +168,20 @@ Az útmutató követésével megtanultad, hogyan aknázhatod ki az Aspose.Cells 
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells autofiltereinek elsődleges felhasználási esete?**  
-   Az automatikus szűrők segítenek a nagyméretű Excel-adatkészletek kezelésében azáltal, hogy dinamikusan elrejtik a nem releváns sorokat a megadott kritériumok alapján.
+**Mi az Aspose.Cells autofiltereinek elsődleges felhasználási esete?**  
+Az automatikus szűrők segítenek a nagyméretű Excel-adatkészletek kezelésében azáltal, hogy dinamikusan elrejtik a nem releváns sorokat a megadott kritériumok alapján.
 
-2. **Hogyan kezeljem a szűrők alkalmazásakor fellépő hibákat?**  
-   A futásidejű kivételek elkerülése érdekében győződjön meg arról, hogy a megfelelő oszlopindexeket használja, és hogy az adattípusok megfelelnek a szűrőfeltételeknek.
+**Hogyan kezeljem a szűrők alkalmazásakor fellépő hibákat?**  
+A futásidejű kivételek elkerülése érdekében győződjön meg arról, hogy a megfelelő oszlopindexeket használja, és hogy az adattípusok megfelelnek a szűrőfeltételeknek.
 
-3. **Alkalmazható az automatikus szűrés egyszerre több oszlopra?**  
-   Igen, beállíthat összetett, több oszlopra kiterjedő szűrőket a `addFilter` módszer megfelelő paraméterekkel.
+**Alkalmazható az automatikus szűrés egyszerre több oszlopra?**  
+Igen, beállíthat összetett, több oszlopra kiterjedő szűrőket a `addFilter` módszer megfelelő paraméterekkel.
 
-4. **Mi van, ha egyéni szűrőlogikát kell alkalmaznom?**  
-   Az Aspose.Cells lehetővé teszi az egyéni szűrési feltételek beállítását fejlett API-kon és szkriptelési felületeken keresztül.
+**Mi van, ha egyéni szűrőlogikát kell alkalmaznom?**  
+Az Aspose.Cells lehetővé teszi az egyéni szűrési feltételek beállítását fejlett API-kon és szkriptelési felületeken keresztül.
 
-5. **Hogyan biztosíthatom az optimális teljesítményt nagyméretű Excel-fájlok kezelése közben?**  
-   Használjon kötegelt feldolgozást, minimalizálja a memóriahasználatot az objektumok azonnali bezárásával, és csak szükség esetén frissítse szelektíven a szűrőket.
+**Hogyan biztosíthatom az optimális teljesítményt nagyméretű Excel-fájlok kezelése közben?**  
+Használjon kötegelt feldolgozást, minimalizálja a memóriahasználatot az objektumok azonnali bezárásával, és csak szükség esetén frissítse szelektíven a szűrőket.
 
 ## Erőforrás
 

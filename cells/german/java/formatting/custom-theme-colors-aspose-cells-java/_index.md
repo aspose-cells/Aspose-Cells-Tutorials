@@ -110,16 +110,22 @@ Beachten Sie beim Arbeiten mit Aspose.Cells in Java Folgendes, um eine optimale 
 In diesem Tutorial haben Sie gelernt, wie Sie benutzerdefinierte Designfarben in Aspose.Cells mit Java implementieren. Mit diesen Schritten erstellen Sie optisch ansprechende, auf Ihre Bedürfnisse zugeschnittene Excel-Berichte. Experimentieren Sie zur weiteren Erkundung mit verschiedenen Farbkombinationen oder integrieren Sie Aspose.Cells in größere Datenverarbeitungs-Workflows.
 **Nächste Schritte:** Entdecken Sie die [Aspose-Dokumentation](https://reference.aspose.com/cells/java/) für erweiterte Features und Funktionen von Aspose.Cells.
 ## FAQ-Bereich
-1. **Wie richte ich Aspose.Cells für ein neues Projekt ein?**
-   - Verwenden Sie Maven oder Gradle, um die Abhängigkeit einzubinden, und initialisieren Sie dann Ihre `Workbook` Objekt, wie in diesem Tutorial gezeigt.
-2. **Kann ich benutzerdefinierte Designs für mehrere Arbeitsmappen verwenden?**
-   - Ja, sobald es definiert ist, können Sie ein benutzerdefiniertes Design-Array auf jede Arbeitsmappeninstanz anwenden.
-3. **Was soll ich tun, wenn meine Farben nicht richtig angezeigt werden?**
-   - Stellen Sie sicher, dass die Farbzuweisungen mit den thematischen Elementpositionen übereinstimmen, wie in der Aspose.Cells-Dokumentation angegeben.
-4. **Gibt es eine Begrenzung für die Anzahl der benutzerdefinierten Designs, die ich definieren kann?**
-   - Sie können zwar zahlreiche Designs erstellen, für die Leistung ist jedoch die effiziente Verwaltung dieser Designs innerhalb Ihrer Anwendung entscheidend.
-5. **Wo finde ich bei Bedarf weitere Ressourcen oder Unterstützung?**
-   - Besuchen [Aspose-Unterstützung](https://forum.aspose.com/c/cells/9) für Unterstützung und zusätzliche Ressourcen wie Dokumentation und Community-Foren.
+
+**Wie richte ich Aspose.Cells für ein neues Projekt ein?**  
+Verwenden Sie Maven oder Gradle, um die Abhängigkeit einzubinden, und initialisieren Sie dann Ihre `Workbook` Objekt, wie in diesem Tutorial gezeigt.
+
+**Kann ich benutzerdefinierte Designs für mehrere Arbeitsmappen verwenden?**  
+Ja, sobald es definiert ist, können Sie ein benutzerdefiniertes Design-Array auf jede Arbeitsmappeninstanz anwenden.
+
+**Was soll ich tun, wenn meine Farben nicht richtig angezeigt werden?**  
+Stellen Sie sicher, dass die Farbzuweisungen mit den thematischen Elementpositionen übereinstimmen, wie in der Aspose.Cells-Dokumentation angegeben.
+
+**Gibt es eine Begrenzung für die Anzahl der benutzerdefinierten Designs, die ich definieren kann?**  
+Sie können zwar zahlreiche Designs erstellen, für die Leistung ist jedoch die effiziente Verwaltung dieser Designs innerhalb Ihrer Anwendung entscheidend.
+
+**Wo finde ich bei Bedarf weitere Ressourcen oder Unterstützung?**  
+Besuchen [Aspose-Unterstützung](https://forum.aspose.com/c/cells/9) für Unterstützung und zusätzliche Ressourcen wie Dokumentation und Community-Foren.
+
 ## Ressourcen
 - Dokumentation: [Aspose.Cells Java-Referenz](https://reference.aspose.com/cells/java/)
 - Laden Sie Aspose.Cells herunter: [Seite „Veröffentlichungen“](https://releases.aspose.com/cells/java/)

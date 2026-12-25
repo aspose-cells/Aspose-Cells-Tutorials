@@ -141,16 +141,21 @@ In this tutorial, we've explored how to set a background picture for an Excel wo
 **Next Steps**: Explore further customization options with Aspose.Cells or try integrating this feature into your existing projects.
 
 ## FAQ Section
-1. **How do I use Aspose.Cells for large Excel files?**
-   - Optimize memory usage by using `Workbook` objects efficiently and minimizing image sizes.
-2. **Can I set a background image on multiple worksheets at once?**
-   - Yes, iterate through the worksheet collection and apply images as needed.
-3. **What formats are supported for background images?**
-   - Common image formats like PNG, JPEG, and BMP are supported.
-4. **How do I troubleshoot errors in Aspose.Cells Java?**
-   - Check logs and ensure your environment meets all setup requirements.
-5. **Is there a limit to the size of the Excel file when using Aspose.Cells?**
-   - While performance may degrade with very large files, no hard limit exists; optimize for better results.
+
+**How do I use Aspose.Cells for large Excel files?**  
+Optimize memory usage by using `Workbook` objects efficiently and minimizing image sizes.
+
+**Can I set a background image on multiple worksheets at once?**  
+Yes, iterate through the worksheet collection and apply images as needed.
+
+**What formats are supported for background images?**  
+Common image formats like PNG, JPEG, and BMP are supported.
+
+**How do I troubleshoot errors in Aspose.Cells Java?**  
+Check logs and ensure your environment meets all setup requirements.
+
+**Is there a limit to the size of the Excel file when using Aspose.Cells?**  
+While performance may degrade with very large files, no hard limit exists; optimize for better results.
 
 ## Resources
 - [Aspose.Cells Java Documentation](https://reference.aspose.com/cells/java/)

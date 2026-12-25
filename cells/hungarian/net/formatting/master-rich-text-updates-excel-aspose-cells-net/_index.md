@@ -171,16 +171,20 @@ Most már elsajátította a rich text cellák frissítését az Aspose.Cells for
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells .NET-hez?**
-   - Egy kódtár, amelyet Excel-fájlok programozott létrehozására, kezelésére és konvertálására terveztek C# használatával.
-2. **Használhatom az Aspose.Cells-t licenc nélkül?**
-   - Igen, de korlátozásokkal. Szerezzen be ideiglenes vagy teljes licencet az összes funkció korlátlan eléréséhez.
-3. **Hogyan telepíthetem az Aspose.Cells-t a projektembe?**
-   - .NET parancssori felület használata: `dotnet add package Aspose.Cells` vagy csomagkezelő: `NuGet\Install-Package Aspose.Cells`.
-4. **Milyen gyakori problémák merülhetnek fel a szövegcellák frissítésekor?**
-   - Elfelejtette alkalmazni a változtatásokat a következővel: `SetCharacters()` gyakori hiba.
-5. **Hogyan optimalizálhatom a teljesítményt nagy Excel fájlokkal?**
-   - Használjon kötegelt feldolgozást, és biztosítsa a megfelelő erőforrás-gazdálkodást az objektumok használat utáni selejtezésével.
+**Mi az Aspose.Cells .NET-hez?**  
+Egy kódtár, amelyet Excel-fájlok programozott létrehozására, kezelésére és konvertálására terveztek C# használatával.
+
+**Használhatom az Aspose.Cells-t licenc nélkül?**  
+Igen, de korlátozásokkal. Szerezzen be ideiglenes vagy teljes licencet az összes funkció korlátlan eléréséhez.
+
+**Hogyan telepíthetem az Aspose.Cells-t a projektembe?**  
+.NET parancssori felület használata: `dotnet add package Aspose.Cells` vagy csomagkezelő: `NuGet\Install-Package Aspose.Cells`.
+
+**Milyen gyakori problémák merülhetnek fel a szövegcellák frissítésekor?**  
+Elfelejtette alkalmazni a változtatásokat a következővel: `SetCharacters()` gyakori hiba.
+
+**Hogyan optimalizálhatom a teljesítményt nagy Excel fájlokkal?**  
+Használjon kötegelt feldolgozást, és biztosítsa a megfelelő erőforrás-gazdálkodást az objektumok használat utáni selejtezésével.
 
 ## Erőforrás
 

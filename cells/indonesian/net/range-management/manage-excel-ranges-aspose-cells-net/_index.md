@@ -147,20 +147,21 @@ Dalam tutorial ini, Anda telah mempelajari cara membuat dan memberi nama rentang
 Siap untuk melangkah ke tahap berikutnya? Cobalah menerapkan solusi ini dalam proyek Anda hari ini!
 
 ## GYIK szekció
-1. **Mire használják az Aspose.Cells for .NET-et?**
-   - Aspose.Cells untuk .NET adalah pustaka hebat yang memungkinkan Anda membuat, memanipulasi, dan mengelola file Excel secara terprogram dalam aplikasi .NET.
 
-2. **Ingyenesen használhatom az Aspose.Cells-t?**
-   - Ya, tersedia uji coba gratis yang memungkinkan Anda menguji fitur tanpa batasan untuk jangka waktu terbatas.
+**Mire használják az Aspose.Cells for .NET-et?**  
+Aspose.Cells untuk .NET adalah pustaka hebat yang memungkinkan Anda membuat, memanipulasi, dan mengelola file Excel secara terprogram dalam aplikasi .NET.
 
-3. **Bagaimana cara memberi nama rentang sel dalam file Excel menggunakan C#?**
-   - Használd a `CreateRange` metode untuk menentukan rentang sel Anda dan memberinya nama dengan `Name` ingatlan.
+**Ingyenesen használhatom az Aspose.Cells-t?**  
+Ya, tersedia uji coba gratis yang memungkinkan Anda menguji fitur tanpa batasan untuk jangka waktu terbatas.
 
-4. **Van elérhető támogatás, ha problémákba ütközöm az Aspose.Cells használatával?**
-   - Ya, Anda dapat mengakses forum komunitas dan dukungan resmi untuk pertanyaan atau kebutuhan pemecahan masalah apa pun.
+**Bagaimana cara memberi nama rentang sel dalam file Excel menggunakan C#?**  
+Használd a `CreateRange` metode untuk menentukan rentang sel Anda dan memberinya nama dengan `Name` ingatlan.
 
-5. **Bagaimana Aspose.Cells terintegrasi dengan sistem lain?**
-   - Aspose.Cells dapat diintegrasikan ke dalam aplikasi .NET, memungkinkan pertukaran data antara file Excel dan solusi perangkat lunak Anda dengan lancar.
+**Van elérhető támogatás, ha problémákba ütközöm az Aspose.Cells használatával?**  
+Ya, Anda dapat mengakses forum komunitas dan dukungan resmi untuk pertanyaan atau kebutuhan pemecahan masalah apa pun.
+
+**Bagaimana Aspose.Cells terintegrasi dengan sistem lain?**  
+Aspose.Cells dapat diintegrasikan ke dalam aplikasi .NET, memungkinkan pertukaran data antara file Excel dan solusi perangkat lunak Anda dengan lancar.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

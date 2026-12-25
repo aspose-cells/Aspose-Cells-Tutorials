@@ -155,20 +155,20 @@ E-tablo otomasyon becerilerinizi bir üst seviyeye taşımaya hazır mısınız?
 
 ## SSS Bölümü
 
-1. **Aspose.Cells ile büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**
-   Sadece gerekli çalışma sayfalarını yükleyerek ve hafızayı verimli kullanan veri yapılarını kullanarak optimize edin.
+**Aspose.Cells ile büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**  
+Sadece gerekli çalışma sayfalarını yükleyerek ve hafızayı verimli kullanan veri yapılarını kullanarak optimize edin.
 
-2. **Kullanabilir miyim? `FormulaText` dizi formülleri içeren hücreler için?**
-   Evet, `FormulaText` Hem tek hücreli hem de dizi formüllerinden metin çıkarabilir.
+**Kullanabilir miyim? `FormulaText` dizi formülleri içeren hücreler için?**  
+Evet, `FormulaText` Hem tek hücreli hem de dizi formüllerinden metin çıkarabilir.
 
-3. **Java'da Aspose.Cells kullanımının sınırlamaları nelerdir?**
-   Güçlü olmasına rağmen, tam lisans satın almadan büyük ölçekte dağıtım yapacaksanız lisans kısıtlamalarına dikkat edin.
+**Java'da Aspose.Cells kullanımının sınırlamaları nelerdir?**  
+Güçlü olmasına rağmen, tam lisans satın almadan büyük ölçekte dağıtım yapacaksanız lisans kısıtlamalarına dikkat edin.
 
-4. **Formül metnini programlı olarak değiştirmek mümkün müdür?**
-   Evet, formülleri dizeler olarak ayarlayabilir, böylece dinamik üretim ve değişikliğe izin verebilirsiniz.
+**Formül metnini programlı olarak değiştirmek mümkün müdür?**  
+Evet, formülleri dizeler olarak ayarlayabilir, böylece dinamik üretim ve değişikliğe izin verebilirsiniz.
 
-5. **Farklı Excel sürümleriyle uyumluluğu nasıl sağlayabilirim?**
-   Aspose.Cells birden fazla Excel formatını destekler; belirli sürüm desteğini belgelerden doğrulayın.
+**Farklı Excel sürümleriyle uyumluluğu nasıl sağlayabilirim?**  
+Aspose.Cells birden fazla Excel formatını destekler; belirli sürüm desteğini belgelerden doğrulayın.
 
 ## Kaynaklar
 - [Aspose.Cells Java Belgeleri](https://reference.aspose.com/cells/java/)

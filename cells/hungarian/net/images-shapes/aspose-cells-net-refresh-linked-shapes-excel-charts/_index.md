@@ -156,20 +156,20 @@ Készen állsz arra, hogy Excel-készségeidet a következő szintre emeld? Alka
 
 ## GYIK szekció
 
-1. **Mi az a csatolt alakzat az Excelben?**
-   - kapcsolt alakzat olyan objektumra utal, amely dinamikusan frissül adott cellákból származó adatok alapján.
+**Mi az a csatolt alakzat az Excelben?**  
+kapcsolt alakzat olyan objektumra utal, amely dinamikusan frissül adott cellákból származó adatok alapján.
 
-2. **Használhatom az Aspose.Cells for .NET-et az Excel bármely verziójával?**
-   - Igen, de a kompatibilitás érdekében ellenőrizze az Aspose.Cells dokumentációját a támogatott verziókért.
+**Használhatom az Aspose.Cells for .NET-et az Excel bármely verziójával?**  
+Igen, de a kompatibilitás érdekében ellenőrizze az Aspose.Cells dokumentációját a támogatott verziókért.
 
-3. **Hogyan kezeljem a munkafüzet betöltése közben fellépő hibákat?**
-   - Használj try-catch blokkokat a kivételek észleléséhez és a problémák hatékony hibakereséséhez.
+**Hogyan kezeljem a munkafüzet betöltése közben fellépő hibákat?**  
+Használj try-catch blokkokat a kivételek észleléséhez és a problémák hatékony hibakereséséhez.
 
-4. **Van mód több összekapcsolt alakzat egyidejű frissítésére?**
-   - Menj végig minden alakzaton, és szükség szerint alkalmazz frissítéseket az Aspose.Cells API metódusok használatával.
+**Van mód több összekapcsolt alakzat egyidejű frissítésére?**  
+Menj végig minden alakzaton, és szükség szerint alkalmazz frissítéseket az Aspose.Cells API metódusok használatával.
 
-5. **Az Aspose.Cells frissítheti a táblázatokban lévő hivatkozásokat külső adatforrásokkal?**
-   - Igen, de győződjön meg arról, hogy az adatforrás elérhető a frissítések végrehajtásakor.
+**Az Aspose.Cells frissítheti a táblázatokban lévő hivatkozásokat külső adatforrásokkal?**  
+Igen, de győződjön meg arról, hogy az adatforrás elérhető a frissítések végrehajtásakor.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

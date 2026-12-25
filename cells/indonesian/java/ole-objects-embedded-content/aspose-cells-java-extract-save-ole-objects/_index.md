@@ -171,16 +171,20 @@ Pertimbangkan untuk menjelajahi fitur tambahan Aspose.Cells seperti manipulasi b
 
 ## GYIK szekció
 
-1. **Bagaimana cara menangani format objek OLE yang tidak didukung?**
-   - Gunakan format default (seperti JPG) untuk objek yang tidak dikenal.
-2. **Bisakah saya mengekstrak objek OLE dari beberapa lembar?**
-   - Ya, ulangi setiap lembar kerja di buku kerja dan ulangi proses ekstraksi.
-3. **Bagaimana jika objek OLE gagal disimpan dengan benar?**
-   - Periksa izin berkas dan pastikan jalur direktori keluaran sudah benar.
-4. **Apakah Aspose.Cells mendukung semua versi Excel?**
-   - Aspose.Cells mendukung berbagai format Excel, termasuk format lama seperti XLS.
-5. **Bagaimana cara mengoptimalkan kinerja saat menangani berkas besar?**
-   - Pertimbangkan pemrosesan dalam potongan atau gunakan teknik streaming file untuk mengelola penggunaan memori secara efektif.
+**Bagaimana cara menangani format objek OLE yang tidak didukung?**  
+Gunakan format default (seperti JPG) untuk objek yang tidak dikenal.
+
+**Bisakah saya mengekstrak objek OLE dari beberapa lembar?**  
+Ya, ulangi setiap lembar kerja di buku kerja dan ulangi proses ekstraksi.
+
+**Bagaimana jika objek OLE gagal disimpan dengan benar?**  
+Periksa izin berkas dan pastikan jalur direktori keluaran sudah benar.
+
+**Apakah Aspose.Cells mendukung semua versi Excel?**  
+Aspose.Cells mendukung berbagai format Excel, termasuk format lama seperti XLS.
+
+**Bagaimana cara mengoptimalkan kinerja saat menangani berkas besar?**  
+Pertimbangkan pemrosesan dalam potongan atau gunakan teknik streaming file untuk mengelola penggunaan memori secara efektif.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/java/)

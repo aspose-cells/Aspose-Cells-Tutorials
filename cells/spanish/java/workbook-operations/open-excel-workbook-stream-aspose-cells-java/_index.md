@@ -139,20 +139,20 @@ En esta guía, explicamos cómo abrir un libro de Excel desde una secuencia de c
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cuál es la principal ventaja de utilizar Aspose.Cells para Java?**
-   - Proporciona una API integral para la manipulación de archivos de Excel, compatible con formatos tradicionales y modernos sin problemas.
+**¿Cuál es la principal ventaja de utilizar Aspose.Cells para Java?**  
+Proporciona una API integral para la manipulación de archivos de Excel, compatible con formatos tradicionales y modernos sin problemas.
 
-2. **¿Puedo procesar un archivo Excel sin guardarlo primero en el disco?**
-   - Sí, puedes cargar archivos directamente desde transmisiones, lo que resulta ideal para manejar datos a través de redes o aplicaciones en memoria.
+**¿Puedo procesar un archivo Excel sin guardarlo primero en el disco?**  
+Sí, puedes cargar archivos directamente desde transmisiones, lo que resulta ideal para manejar datos a través de redes o aplicaciones en memoria.
 
-3. **¿Cuáles son algunos problemas comunes al trabajar con transmisiones?**
-   - Olvidar cerrar flujos es un error frecuente que puede provocar fugas de recursos.
+**¿Cuáles son algunos problemas comunes al trabajar con transmisiones?**  
+Olvidar cerrar flujos es un error frecuente que puede provocar fugas de recursos.
 
-4. **¿Cómo manejo las excepciones durante las operaciones de transmisión?**
-   - Utilice try-with-resources o explícito `try-catch-finally` bloques para garantizar que los recursos se cierren correctamente en caso de errores.
+**¿Cómo manejo las excepciones durante las operaciones de transmisión?**  
+Utilice try-with-resources o explícito `try-catch-finally` bloques para garantizar que los recursos se cierren correctamente en caso de errores.
 
-5. **¿Es Aspose.Cells Java adecuado para el procesamiento de datos a gran escala?**
-   - Sí, su manejo eficiente y la gestión de memoria lo hacen ideal para aplicaciones de nivel empresarial.
+**¿Es Aspose.Cells Java adecuado para el procesamiento de datos a gran escala?**  
+Sí, su manejo eficiente y la gestión de memoria lo hacen ideal para aplicaciones de nivel empresarial.
 
 ## Recursos
 

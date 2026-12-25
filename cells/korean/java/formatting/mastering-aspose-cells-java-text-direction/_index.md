@@ -188,20 +188,20 @@ Aspose.Cells를 Java 애플리케이션에 통합하면 Excel 통합 문서를 �
 
 ## FAQ 섹션
 
-1. **텍스트 방향을 다시 왼쪽에서 오른쪽으로 바꿀 수 있나요?**  
-   네, 설정했습니다 `style.setTextDirection(TextDirectionType.LEFT_TO_RIGHT);` 셀의 스타일에 따라.
-   
-2. **통합 문서 작업 중 예외를 어떻게 처리합니까?**  
-   코드 조각 주위에 try-catch 블록을 사용하여 잡아서 처리합니다. `CellsException`.
-   
-3. **Aspose.Cells는 모든 Excel 형식과 호환됩니까?**  
-   네, XLS, XLSX 및 기타 형식을 지원합니다.
-   
-4. **대용량 데이터 세트에도 Aspose.Cells를 사용할 수 있나요?**  
-   물론입니다. 최적화된 알고리즘을 통해 방대한 데이터를 효율적으로 처리하도록 설계되었습니다.
+**텍스트 방향을 다시 왼쪽에서 오른쪽으로 바꿀 수 있나요?**  
+네, 설정했습니다 `style.setTextDirection(TextDirectionType.LEFT_TO_RIGHT);` 셀의 스타일에 따라.
 
-5. **Aspose.Cells를 사용한 더 많은 예는 어디에서 볼 수 있나요?**  
-   방문하세요 [Aspose 문서](https://reference.aspose.com/cells/java/) 다양한 코드 샘플을 살펴보세요.
+**통합 문서 작업 중 예외를 어떻게 처리합니까?**  
+코드 조각 주위에 try-catch 블록을 사용하여 잡아서 처리합니다. `CellsException`.
+
+**Aspose.Cells는 모든 Excel 형식과 호환됩니까?**  
+네, XLS, XLSX 및 기타 형식을 지원합니다.
+
+**대용량 데이터 세트에도 Aspose.Cells를 사용할 수 있나요?**  
+물론입니다. 최적화된 알고리즘을 통해 방대한 데이터를 효율적으로 처리하도록 설계되었습니다.
+
+**Aspose.Cells를 사용한 더 많은 예는 어디에서 볼 수 있나요?**  
+방문하세요 [Aspose 문서](https://reference.aspose.com/cells/java/) 다양한 코드 샘플을 살펴보세요.
 
 ## 자원
 

@@ -157,16 +157,21 @@ Ezen funkciók integrálásával továbbfejlesztette Java-alkalmazásai képess�
 **Következő lépések:** Merülj el mélyebben a kiterjedt API-dokumentációban, és kísérletezz más funkciókkal, például diagramkészítéssel vagy adatelemző eszközökkel.
 
 ## GYIK szekció
-1. **Mire használják az Aspose.Cells for Java-t?**
-   - Elsősorban Excel fájlok létrehozására, módosítására és konvertálására használják Java alkalmazásokban.
-2. **Hogyan kerülhetem el az üres oldalakat PDF-ként mentéskor?**
-   - Használd a `setOutputBlankPageWhenNothingToPrint(false)` opció `PdfSaveOptions`.
-3. **Az Aspose.Cells hatékonyan tudja kezelni a nagy adathalmazokat?**
-   - Igen, teljesítményre van optimalizálva, de mindig vedd figyelembe a memóriakezelési gyakorlatokat.
-4. **Van-e költsége az Aspose.Cells Java-ban való használatának?**
-   - Ingyenes próbaverzió érhető el; vásárlási vagy ideiglenes licencek az Aspose weboldalán vásárolhatók meg.
-5. **Hogyan integrálhatom az Aspose.Cells-t más rendszerekkel?**
-   - Kiterjedt API-funkcióival adatbázisokhoz, webszolgáltatásokhoz és egyebekhez csatlakozhat.
+
+**Mire használják az Aspose.Cells for Java-t?**  
+Elsősorban Excel fájlok létrehozására, módosítására és konvertálására használják Java alkalmazásokban.
+
+**Hogyan kerülhetem el az üres oldalakat PDF-ként mentéskor?**  
+Használd a `setOutputBlankPageWhenNothingToPrint(false)` opció `PdfSaveOptions`.
+
+**Az Aspose.Cells hatékonyan tudja kezelni a nagy adathalmazokat?**  
+Igen, teljesítményre van optimalizálva, de mindig vedd figyelembe a memóriakezelési gyakorlatokat.
+
+**Van-e költsége az Aspose.Cells Java-ban való használatának?**  
+Ingyenes próbaverzió érhető el; vásárlási vagy ideiglenes licencek az Aspose weboldalán vásárolhatók meg.
+
+**Hogyan integrálhatom az Aspose.Cells-t más rendszerekkel?**  
+Kiterjedt API-funkcióival adatbázisokhoz, webszolgáltatásokhoz és egyebekhez csatlakozhat.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

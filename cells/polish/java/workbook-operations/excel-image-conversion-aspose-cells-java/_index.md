@@ -114,16 +114,21 @@ Dzięki Aspose.Cells for Java konwersja arkuszy kalkulacyjnych Excela na obrazy 
 **Następne kroki:** Spróbuj wprowadzić dodatkowe funkcje, takie jak przetwarzanie wsadowe wielu arkuszy lub dostosowywanie formatów wyjściowych, aby rozszerzyć funkcjonalność swojego projektu.
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.Cells dla Java?**
-   - Jest to biblioteka umożliwiająca zarządzanie plikami Excela i konwersję ich w aplikacjach Java.
-2. **Jak obsługiwać duże pliki Excela za pomocą Aspose.Cells?**
-   - Zoptymalizuj wykorzystanie pamięci poprzez zarządzanie cyklem życia obiektów i używanie interfejsów API przesyłania strumieniowego, jeśli są dostępne.
-3. **Czy mogę dostosować wymiary obrazu podczas konwersji arkuszy na obrazy?**
-   - Tak, dostosuj opcje renderowania lub obrazy poddane postprodukcji zgodnie z wymaganiami dotyczącymi konkretnych wymiarów.
-4. **Jakie są najczęstsze błędy występujące podczas konwersji?**
-   - Sprawdź, czy ścieżki są poprawne i czy uprawnienia do katalogów, w których odbywa się odczyt/zapis plików, są wystarczające.
-5. **Jak mogę poprawić jakość obrazu?**
-   - Zwiększ ustawienia DPI w `ImageOrPrintOptions` ale pamiętaj o kompromisach związanych z wydajnością.
+
+**Czym jest Aspose.Cells dla Java?**  
+Jest to biblioteka umożliwiająca zarządzanie plikami Excela i konwersję ich w aplikacjach Java.
+
+**Jak obsługiwać duże pliki Excela za pomocą Aspose.Cells?**  
+Zoptymalizuj wykorzystanie pamięci poprzez zarządzanie cyklem życia obiektów i używanie interfejsów API przesyłania strumieniowego, jeśli są dostępne.
+
+**Czy mogę dostosować wymiary obrazu podczas konwersji arkuszy na obrazy?**  
+Tak, dostosuj opcje renderowania lub obrazy poddane postprodukcji zgodnie z wymaganiami dotyczącymi konkretnych wymiarów.
+
+**Jakie są najczęstsze błędy występujące podczas konwersji?**  
+Sprawdź, czy ścieżki są poprawne i czy uprawnienia do katalogów, w których odbywa się odczyt/zapis plików, są wystarczające.
+
+**Jak mogę poprawić jakość obrazu?**  
+Zwiększ ustawienia DPI w `ImageOrPrintOptions` ale pamiętaj o kompromisach związanych z wydajnością.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/java/)

@@ -158,20 +158,20 @@ Per ampliare ulteriormente le tue competenze:
 
 ## Sezione FAQ
 
-1. **Che cos'è Aspose.Cells Java?**
-   - Si tratta di una potente libreria per manipolare file Excel senza dover installare Microsoft Office.
-   
-2. **Posso modificare il formato della carta dopo aver creato un file Excel?**
-   - Sì, puoi modificare il formato della carta in qualsiasi momento accedendo al `PageSetup` oggetto.
-   
-3. **Quali altri formati di carta sono supportati?**
-   - Aspose.Cells supporta vari formati di carta standard e personalizzati.
-   
-4. **Come posso garantire che il mio codice funzioni in modo efficiente con file di grandi dimensioni?**
-   - Utilizzare tecniche di ottimizzazione delle prestazioni come la gestione della memoria e l'aggiornamento all'ultima versione della libreria.
-   
-5. **Dove posso trovare ulteriore assistenza se necessario?**
-   - Visita il forum di supporto di Aspose per ricevere assistenza da esperti e sviluppatori della community.
+**Che cos'è Aspose.Cells Java?**  
+Si tratta di una potente libreria per manipolare file Excel senza dover installare Microsoft Office.
+
+**Posso modificare il formato della carta dopo aver creato un file Excel?**  
+Sì, puoi modificare il formato della carta in qualsiasi momento accedendo al `PageSetup` oggetto.
+
+**Quali altri formati di carta sono supportati?**  
+Aspose.Cells supporta vari formati di carta standard e personalizzati.
+
+**Come posso garantire che il mio codice funzioni in modo efficiente con file di grandi dimensioni?**  
+Utilizzare tecniche di ottimizzazione delle prestazioni come la gestione della memoria e l'aggiornamento all'ultima versione della libreria.
+
+**Dove posso trovare ulteriore assistenza se necessario?**  
+Visita il forum di supporto di Aspose per ricevere assistenza da esperti e sviluppatori della community.
 
 ## Risorse
 - [Documentazione Java di Aspose.Cells](https://reference.aspose.com/cells/java/)

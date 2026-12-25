@@ -106,16 +106,21 @@ Seguindo este guia, você aprendeu a acessar intervalos nomeados específicos em
 Pronto para explorar mais? Experimente implementar esta solução em seus projetos hoje mesmo!
 
 ## Seção de perguntas frequentes
-1. **que é um intervalo nomeado no Excel?**
-   - Um intervalo nomeado é um rótulo identificável para uma célula específica ou grupo de células dentro de uma pasta de trabalho do Excel.
-2. **Como obtenho uma licença temporária para o Aspose.Cells?**
-   - Visita [Página de licença temporária da Aspose](https://purchase.aspose.com/temporary-license/) para solicitar um.
-3. **Posso acessar vários intervalos nomeados em uma única operação?**
-   - Sim, você pode percorrer todos os intervalos nomeados usando `workbook.Worksheets.Names` coleção.
-4. **E se o intervalo nomeado não existir?**
-   - O `GetRangeByName()` o método retornará `null`, permitindo que você lide com esses casos com elegância.
-5. **Como o Aspose.Cells se compara a outras bibliotecas para manipulação do Excel?**
-   - O Aspose.Cells oferece recursos robustos e suporte em diversas plataformas, o que o torna uma escolha versátil.
+
+**que é um intervalo nomeado no Excel?**  
+Um intervalo nomeado é um rótulo identificável para uma célula específica ou grupo de células dentro de uma pasta de trabalho do Excel.
+
+**Como obtenho uma licença temporária para o Aspose.Cells?**  
+Visita [Página de licença temporária da Aspose](https://purchase.aspose.com/temporary-license/) para solicitar um.
+
+**Posso acessar vários intervalos nomeados em uma única operação?**  
+Sim, você pode percorrer todos os intervalos nomeados usando `workbook.Worksheets.Names` coleção.
+
+**E se o intervalo nomeado não existir?**  
+O `GetRangeByName()` o método retornará `null`, permitindo que você lide com esses casos com elegância.
+
+**Como o Aspose.Cells se compara a outras bibliotecas para manipulação do Excel?**  
+O Aspose.Cells oferece recursos robustos e suporte em diversas plataformas, o que o torna uma escolha versátil.
 
 ## Recursos
 - [Documentação do Aspose.Cells](https://reference.aspose.com/cells/net/)

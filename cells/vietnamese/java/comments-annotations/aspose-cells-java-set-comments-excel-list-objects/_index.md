@@ -144,16 +144,21 @@ Xin chúc mừng! Bạn đã học cách thiết lập chú thích trên các đ
 **Các bước tiếp theo:** Hãy thử triển khai các tính năng này vào dự án của bạn để hợp lý hóa quy trình quản lý dữ liệu.
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để tôi áp dụng giấy phép cho Aspose.Cells?**
-   - Tải xuống tệp giấy phép và sử dụng `License` lớp như đã trình bày trước đó.
-2. **Tôi có thể thiết lập bình luận cho nhiều đối tượng danh sách cùng một lúc không?**
-   - Có, lặp lại tất cả các đối tượng danh sách trong bảng tính của bạn bằng cách sử dụng vòng lặp.
-3. **Những vấn đề thường gặp khi thiết lập bình luận là gì?**
-   - Đảm bảo rằng sổ làm việc không phải là chỉ đọc và kiểm tra các thư mục dữ liệu hợp lệ.
-4. **Aspose.Cells có tương thích với các nền tảng Java khác không?**
-   - Hoàn toàn đúng! Nó tích hợp tốt với Maven, Gradle và nhiều IDE khác.
-5. **Làm thế nào để xử lý các tập dữ liệu lớn một cách hiệu quả?**
-   - Sử dụng xử lý hàng loạt và quản lý cài đặt bộ nhớ một cách phù hợp.
+
+**Làm thế nào để tôi áp dụng giấy phép cho Aspose.Cells?**  
+Tải xuống tệp giấy phép và sử dụng `License` lớp như đã trình bày trước đó.
+
+**Tôi có thể thiết lập bình luận cho nhiều đối tượng danh sách cùng một lúc không?**  
+Có, lặp lại tất cả các đối tượng danh sách trong bảng tính của bạn bằng cách sử dụng vòng lặp.
+
+**Những vấn đề thường gặp khi thiết lập bình luận là gì?**  
+Đảm bảo rằng sổ làm việc không phải là chỉ đọc và kiểm tra các thư mục dữ liệu hợp lệ.
+
+**Aspose.Cells có tương thích với các nền tảng Java khác không?**  
+Hoàn toàn đúng! Nó tích hợp tốt với Maven, Gradle và nhiều IDE khác.
+
+**Làm thế nào để xử lý các tập dữ liệu lớn một cách hiệu quả?**  
+Sử dụng xử lý hàng loạt và quản lý cài đặt bộ nhớ một cách phù hợp.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/java/)

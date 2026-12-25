@@ -154,16 +154,21 @@ Az Aspose.Cells for Java oldaltörési funkcióinak elsajátításával jelentő
 - Kísérletezzen különböző módszerekkel a nagy adathalmazok hatékony kezelésére.
 
 ## GYIK szekció
-1. **Több oldaltörést is be lehet állítani egyszerre?**
-   - Igen, ismételje meg a kívánt helyeket, és használja a `add()` módszer mindegyikhez.
-2. **Mi történik, ha egy cellahivatkozás érvénytelen oldaltörés hozzáadásakor?**
-   - Kivétel keletkezhet; győződjön meg arról, hogy a cellahivatkozások érvényesek a munkalap kontextusában.
-3. **Hogyan távolíthatok el egy oldaltörést?**
-   - Használjon olyan módszereket, mint `removeAt(int index)` adott szünetek törléséhez a gyűjteményekből.
-4. **Alkalmas az Aspose.Cells Java valós idejű adatkezelésre?**
-   - Bár képes rá, vegye figyelembe a teljesítményre gyakorolt hatásokat nagy adathalmazok valós idejű feldolgozásakor.
-5. **Ez a beállítás működhet más nyelvekkel is?**
-   - Igen, az Aspose hasonló funkciókat kínál C#-ban, Pythonban és más nyelveken, ezért a konkrét megvalósításokkal kapcsolatban tekintse meg a dokumentációjukat.
+
+**Több oldaltörést is be lehet állítani egyszerre?**  
+Igen, ismételje meg a kívánt helyeket, és használja a `add()` módszer mindegyikhez.
+
+**Mi történik, ha egy cellahivatkozás érvénytelen oldaltörés hozzáadásakor?**  
+Kivétel keletkezhet; győződjön meg arról, hogy a cellahivatkozások érvényesek a munkalap kontextusában.
+
+**Hogyan távolíthatok el egy oldaltörést?**  
+Használjon olyan módszereket, mint `removeAt(int index)` adott szünetek törléséhez a gyűjteményekből.
+
+**Alkalmas az Aspose.Cells Java valós idejű adatkezelésre?**  
+Bár képes rá, vegye figyelembe a teljesítményre gyakorolt hatásokat nagy adathalmazok valós idejű feldolgozásakor.
+
+**Ez a beállítás működhet más nyelvekkel is?**  
+Igen, az Aspose hasonló funkciókat kínál C#-ban, Pythonban és más nyelveken, ezért a konkrét megvalósításokkal kapcsolatban tekintse meg a dokumentációjukat.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/java/)

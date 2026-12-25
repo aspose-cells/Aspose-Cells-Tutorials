@@ -163,16 +163,21 @@ Aspose.Cells 功能多样，可集成到各种场景中：
 准备好深入了解了吗？尝试将这些功能应用到你的下一个项目中！
 
 ## 常见问题解答部分
-1. **什么是 Aspose.Cells for Java？**
-   - 一个提供在 Java 应用程序中处理 Excel 文件的全面功能的库。
-2. **如何使用 Maven 安装 Aspose.Cells？**
-   - 将上面提供的依赖片段添加到您的 `pom。xml`.
-3. **我可以免费使用 Aspose.Cells 吗？**
-   - 您可以先免费试用，然后获取临时许可证以进行扩展评估。
-4. **Aspose.Cells 支持哪些文件格式？**
-   - 它支持多种 Excel 格式，包括 `.xls`， `.xlsx`等等。
-5. **如何在 Aspose.Cells 中取消行分组？**
-   - 使用 `ungroupRows(int firstRow, int totalRows)` 方法 `Cells` 目的。
+
+**什么是 Aspose.Cells for Java？**  
+一个提供在 Java 应用程序中处理 Excel 文件的全面功能的库。
+
+**如何使用 Maven 安装 Aspose.Cells？**  
+将上面提供的依赖片段添加到您的 `pom。xml`.
+
+**我可以免费使用 Aspose.Cells 吗？**  
+您可以先免费试用，然后获取临时许可证以进行扩展评估。
+
+**Aspose.Cells 支持哪些文件格式？**  
+它支持多种 Excel 格式，包括 `.xls`， `.xlsx`等等。
+
+**如何在 Aspose.Cells 中取消行分组？**  
+使用 `ungroupRows(int firstRow, int totalRows)` 方法 `Cells` 目的。
 
 ## 资源
 - [Aspose.Cells文档](https://reference.aspose.com/cells/java/)

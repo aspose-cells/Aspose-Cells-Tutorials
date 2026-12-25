@@ -176,16 +176,20 @@ Untuk lebih memahami Anda, jelajahi lebih banyak fitur Aspose.Cells atau integra
 
 ## GYIK szekció
 
-1. **Bagaimana cara memperbarui skala gambar yang disalin?**
-   - Anda dapat menyesuaikan `WidthScale` és `HeightScale` parameter dalam `add` metode untuk mengubah ukuran secara proporsional.
-2. **Bisakah saya menyalin beberapa gambar sekaligus?**
-   - Ya, ulangi koleksi menggunakan `getPictures().size()` dan menerapkan logika penyalinan untuk setiap gambar.
-3. **Bagaimana jika lembar kerjanya tidak ada?**
-   - Aspose.Cells akan memunculkan pengecualian; tangani dengan memeriksa apakah lembar tersebut ada sebelum mencoba mengaksesnya.
-4. **Apakah ada cara untuk mengotomatiskan proses ini untuk beberapa buku kerja?**
-   - Terapkan loop yang mengulangi semua file dalam suatu direktori, terapkan langkah-langkah ini ke setiap file.
-5. **Bagaimana cara mengatasi kesalahan terkait lisensi?**
-   - Pastikan jalur berkas lisensi Anda benar dan Anda telah menginisialisasinya sebelum membuat objek Buku Kerja apa pun.
+**Bagaimana cara memperbarui skala gambar yang disalin?**  
+Anda dapat menyesuaikan `WidthScale` és `HeightScale` parameter dalam `add` metode untuk mengubah ukuran secara proporsional.
+
+**Bisakah saya menyalin beberapa gambar sekaligus?**  
+Ya, ulangi koleksi menggunakan `getPictures().size()` dan menerapkan logika penyalinan untuk setiap gambar.
+
+**Bagaimana jika lembar kerjanya tidak ada?**  
+Aspose.Cells akan memunculkan pengecualian; tangani dengan memeriksa apakah lembar tersebut ada sebelum mencoba mengaksesnya.
+
+**Apakah ada cara untuk mengotomatiskan proses ini untuk beberapa buku kerja?**  
+Terapkan loop yang mengulangi semua file dalam suatu direktori, terapkan langkah-langkah ini ke setiap file.
+
+**Bagaimana cara mengatasi kesalahan terkait lisensi?**  
+Pastikan jalur berkas lisensi Anda benar dan Anda telah menginisialisasinya sebelum membuat objek Buku Kerja apa pun.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/java/)

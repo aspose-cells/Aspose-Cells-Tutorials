@@ -142,16 +142,20 @@ Prêt à approfondir vos compétences en personnalisation d'Excel ? Essayez cet
 
 ## Section FAQ
 
-1. **Quel est le principal cas d’utilisation pour changer la direction du texte dans les commentaires ?**
-   - Idéal pour les documents multilingues et la prise en charge des langues RTL.
-2. **Puis-je modifier l’alignement du texte sans modifier la direction du texte ?**
-   - Oui, les alignements verticaux et horizontaux sont configurables indépendamment.
-3. **Aspose.Cells est-il gratuit à utiliser ?**
-   - Une version d'essai est disponible ; les fonctionnalités complètes nécessitent l'achat d'une licence ou une demande de licence temporaire.
-4. **Que dois-je faire si mes modifications ne sont pas enregistrées correctement ?**
-   - Vérifiez les autorisations d’écriture sur le répertoire dans lequel vous enregistrez le fichier.
-5. **Comment puis-je intégrer efficacement Aspose.Cells avec d’autres systèmes ?**
-   - Exploitez son API pour vous connecter de manière transparente aux bases de données, aux outils CRM ou aux plateformes de reporting.
+**Quel est le principal cas d’utilisation pour changer la direction du texte dans les commentaires ?**  
+Idéal pour les documents multilingues et la prise en charge des langues RTL.
+
+**Puis-je modifier l’alignement du texte sans modifier la direction du texte ?**  
+Oui, les alignements verticaux et horizontaux sont configurables indépendamment.
+
+**Aspose.Cells est-il gratuit à utiliser ?**  
+Une version d'essai est disponible ; les fonctionnalités complètes nécessitent l'achat d'une licence ou une demande de licence temporaire.
+
+**Que dois-je faire si mes modifications ne sont pas enregistrées correctement ?**  
+Vérifiez les autorisations d’écriture sur le répertoire dans lequel vous enregistrez le fichier.
+
+**Comment puis-je intégrer efficacement Aspose.Cells avec d’autres systèmes ?**  
+Exploitez son API pour vous connecter de manière transparente aux bases de données, aux outils CRM ou aux plateformes de reporting.
 
 ## Ressources
 

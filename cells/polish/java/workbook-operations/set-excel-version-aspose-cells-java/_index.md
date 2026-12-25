@@ -142,16 +142,21 @@ Nauczyłeś się, jak ustawić wersję dokumentu w pliku Excel za pomocą Aspose
 - Odkryj kompleksową [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/java/) Więcej funkcji.
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.Cells dla Java?**
-   - Solidna biblioteka do zarządzania plikami Excel w aplikacjach Java, obsługująca szeroki zakres formatów i funkcji.
-2. **Czy mogę używać Aspose.Cells bez połączenia z Internetem?**
-   - Tak, po zainstalowaniu aplikacja będzie działać lokalnie w Twoim systemie.
-3. **Jak obsługiwać duże pliki Excela za pomocą Aspose.Cells?**
-   - Zoptymalizuj wykorzystanie pamięci, przetwarzając dane w blokach lub korzystając z interfejsów API przesyłania strumieniowego dostępnych w nowszych wersjach.
-4. **Jakie są korzyści z ustawiania właściwości dokumentu, takich jak wersjonowanie?**
-   - Pomaga zachować spójność i możliwość śledzenia zmian w wielu dokumentach, co jest szczególnie przydatne w przypadku projektów zespołowych.
-5. **Czy korzystanie z Aspose.Cells w Javie jest płatne?**
-   - Dostępna jest bezpłatna wersja próbna, jednak do użytkowania w środowisku produkcyjnym wymagana jest licencja.
+
+**Czym jest Aspose.Cells dla Java?**  
+Solidna biblioteka do zarządzania plikami Excel w aplikacjach Java, obsługująca szeroki zakres formatów i funkcji.
+
+**Czy mogę używać Aspose.Cells bez połączenia z Internetem?**  
+Tak, po zainstalowaniu aplikacja będzie działać lokalnie w Twoim systemie.
+
+**Jak obsługiwać duże pliki Excela za pomocą Aspose.Cells?**  
+Zoptymalizuj wykorzystanie pamięci, przetwarzając dane w blokach lub korzystając z interfejsów API przesyłania strumieniowego dostępnych w nowszych wersjach.
+
+**Jakie są korzyści z ustawiania właściwości dokumentu, takich jak wersjonowanie?**  
+Pomaga zachować spójność i możliwość śledzenia zmian w wielu dokumentach, co jest szczególnie przydatne w przypadku projektów zespołowych.
+
+**Czy korzystanie z Aspose.Cells w Javie jest płatne?**  
+Dostępna jest bezpłatna wersja próbna, jednak do użytkowania w środowisku produkcyjnym wymagana jest licencja.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/java/)

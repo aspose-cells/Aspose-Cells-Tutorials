@@ -152,16 +152,20 @@ Redo att testa det? Att implementera FORMULA TEXT-funktionen i dina projekt är 
 
 ## FAQ-sektion
 
-1. **Vilka är några vanliga användningsområden för att extrahera formeltext?**
-   - Revision, dokumentation och felsökning av Excel-filer.
-2. **Hur hanterar jag stora Excel-filer effektivt med Aspose.Cells?**
-   - Använd strömmar istället för filoperationer för att spara minne.
-3. **Kan jag integrera Aspose.Cells med andra programmeringsspråk?**
-   - Ja, Aspose tillhandahåller bibliotek för Java, C++ och mer.
-4. **Vad ska jag göra om min formel inte beräknas korrekt?**
-   - Se till att syntaxen är korrekt och att referenserna är korrekta.
-5. **Var kan jag hitta stöd om jag stöter på problem?**
-   - Besök Aspose-forumet eller kontrollera deras officiella dokumentation för vägledning.
+**Vilka är några vanliga användningsområden för att extrahera formeltext?**  
+Revision, dokumentation och felsökning av Excel-filer.
+
+**Hur hanterar jag stora Excel-filer effektivt med Aspose.Cells?**  
+Använd strömmar istället för filoperationer för att spara minne.
+
+**Kan jag integrera Aspose.Cells med andra programmeringsspråk?**  
+Ja, Aspose tillhandahåller bibliotek för Java, C++ och mer.
+
+**Vad ska jag göra om min formel inte beräknas korrekt?**  
+Se till att syntaxen är korrekt och att referenserna är korrekta.
+
+**Var kan jag hitta stöd om jag stöter på problem?**  
+Besök Aspose-forumet eller kontrollera deras officiella dokumentation för vägledning.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/cells/net/)

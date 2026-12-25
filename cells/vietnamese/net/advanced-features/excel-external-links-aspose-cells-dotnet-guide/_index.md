@@ -136,20 +136,20 @@ Sẵn sàng để tìm hiểu sâu hơn? Hãy bắt đầu áp dụng các kỹ 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Phiên bản .NET tối thiểu cần có cho Aspose.Cells là bao nhiêu?**
-   - Nó hỗ trợ .NET Framework 4.0+ và .NET Standard 2.0.
+**Phiên bản .NET tối thiểu cần có cho Aspose.Cells là bao nhiêu?**  
+Nó hỗ trợ .NET Framework 4.0+ và .NET Standard 2.0.
 
-2. **Tôi có thể sử dụng Aspose.Cells mà không cần kết nối internet sau khi cài đặt không?**
-   - Có, tất cả các chức năng đều hoạt động ngoại tuyến sau khi cài đặt.
+**Tôi có thể sử dụng Aspose.Cells mà không cần kết nối internet sau khi cài đặt không?**  
+Có, tất cả các chức năng đều hoạt động ngoại tuyến sau khi cài đặt.
 
-3. **Có cách nào để xử lý tự động các liên kết ngoài bị hỏng không?**
-   - Bạn có thể viết logic tùy chỉnh bằng cách sử dụng `IsReferred` tài sản để quản lý các tình huống này.
+**Có cách nào để xử lý tự động các liên kết ngoài bị hỏng không?**  
+Bạn có thể viết logic tùy chỉnh bằng cách sử dụng `IsReferred` tài sản để quản lý các tình huống này.
 
-4. **Aspose.Cells so với các thư viện khác như thế nào trong việc xử lý tệp Excel?**
-   - Nó cung cấp các tính năng và hỗ trợ toàn diện, khiến nó trở nên lý tưởng cho các giải pháp doanh nghiệp.
+**Aspose.Cells so với các thư viện khác như thế nào trong việc xử lý tệp Excel?**  
+Nó cung cấp các tính năng và hỗ trợ toàn diện, khiến nó trở nên lý tưởng cho các giải pháp doanh nghiệp.
 
-5. **Tôi có thể sử dụng Aspose.Cells cho mục đích thương mại không?**
-   - Có, nhưng bạn sẽ cần phải mua giấy phép để sử dụng cho mục đích thương mại lâu dài.
+**Tôi có thể sử dụng Aspose.Cells cho mục đích thương mại không?**  
+Có, nhưng bạn sẽ cần phải mua giấy phép để sử dụng cho mục đích thương mại lâu dài.
 
 ## Tài nguyên
 

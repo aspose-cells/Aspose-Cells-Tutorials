@@ -181,20 +181,20 @@ Khám phá thêm các chức năng của Aspose.Cells bằng cách tìm hiểu t
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để cài đặt Aspose.Cells cho Java?**
-   - Sử dụng Maven hoặc Gradle như được hiển thị ở trên để thêm sự phụ thuộc vào dự án của bạn.
+**Làm thế nào để cài đặt Aspose.Cells cho Java?**  
+Sử dụng Maven hoặc Gradle như được hiển thị ở trên để thêm sự phụ thuộc vào dự án của bạn.
 
-2. **Ô được hợp nhất là gì?**
-   - Ô được gộp sẽ kết hợp hai hoặc nhiều ô thành một, hữu ích cho tiêu đề và tựa đề.
+**Ô được hợp nhất là gì?**  
+Ô được gộp sẽ kết hợp hai hoặc nhiều ô thành một, hữu ích cho tiêu đề và tựa đề.
 
-3. **Tôi có thể định dạng các ô đã hợp nhất khác với các ô khác không?**
-   - Có, áp dụng kiểu cụ thể cho các ô được hợp nhất bằng cách sử dụng đối tượng Kiểu.
+**Tôi có thể định dạng các ô đã hợp nhất khác với các ô khác không?**  
+Có, áp dụng kiểu cụ thể cho các ô được hợp nhất bằng cách sử dụng đối tượng Kiểu.
 
-4. **Làm thế nào để xử lý các tệp Excel lớn bằng Aspose.Cells?**
-   - Sử dụng các kỹ thuật xử lý hàng loạt và tối ưu hóa việc quản lý bộ nhớ theo đề xuất.
+**Làm thế nào để xử lý các tệp Excel lớn bằng Aspose.Cells?**  
+Sử dụng các kỹ thuật xử lý hàng loạt và tối ưu hóa việc quản lý bộ nhớ theo đề xuất.
 
-5. **Tôi có thể dùng thử miễn phí Aspose.Cells cho Java ở đâu?**
-   - Tải xuống từ [Trang phát hành của Aspose](https://releases.aspose.com/cells/java/).
+**Tôi có thể dùng thử miễn phí Aspose.Cells cho Java ở đâu?**  
+Tải xuống từ [Trang phát hành của Aspose](https://releases.aspose.com/cells/java/).
 
 ## Tài nguyên
 - **Tài liệu**: Khám phá thêm về thư viện tại [Tài liệu về Aspose Cells](https://reference.aspose.com/cells/java)

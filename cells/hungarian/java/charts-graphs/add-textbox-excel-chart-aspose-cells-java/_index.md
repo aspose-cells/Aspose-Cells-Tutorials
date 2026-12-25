@@ -195,23 +195,6 @@ Végigvezettük a TextBox hozzáadását egy Excel diagramhoz az Aspose.Cells fo
 
 **Következő lépések:** Kísérletezzen tovább különböző stílusok alkalmazásával vagy fedezze fel az Aspose.Cells által kínált egyéb diagramtípusokat. Tekintse meg a dokumentációjukat a [Aspose Reference](https://reference.aspose.com/cells/java/) oldalon a fejlettebb funkciókért.
 
-## GyIK szekció
-
-1. **Hozzáadhatok több TextBox-ot egy diagramhoz?**  
-   - Igen, a `addTextBoxInChart` metódust többször is meghívhatja különböző koordinátákkal.  
-
-2. **Mi történik, ha az Excel fájlomnak nincs diagramja?**  
-   - A nem létező diagram elérése kivételt eredményez. Győződjön meg róla, hogy a munkafüzet legalább egy diagramot tartalmaz, mielőtt folytatná.  
-
-3. **Lehet-e a fájlokat .xls-en kívül más formátumban menteni?**  
-   - Igen, használhat különböző `SaveFormat` opciókat, például `XLSX`-et, igényeitől függően.  
-
-4. **Hogyan kezelem a kivételeket fájlműveletek során?**  
-   - Implementáljon try‑catch blokkokat a fájl betöltés és mentés körül a hibák elegáns kezeléséhez.  
-
-5. **Használható-e az Aspose.Cells for Java más programozási nyelvekkel?**  
-   - Bár ez az útmutató a Java-ra fókuszál, az Aspose.Cells elérhető .NET, C++ és más nyelvekhez is. Tekintse meg a [dokumentációt](https://reference.aspose.com/cells/java/) nyelvspecifikus útmutatókért.  
-
 ## Gyakran Ismételt Kérdések
 
 **Q: Befolyásolja a TextBox hozzáadása a diagram teljesítményét?**  
@@ -228,6 +211,21 @@ Végigvezettük a TextBox hozzáadását egy Excel diagramhoz az Aspose.Cells fo
 
 **Q: Hol találok további példákat diagrammanipulációra?**  
 **A:** A hivatalos Aspose.Cells dokumentáció és a minta repó számos forgatókönyvet tartalmaz, beleértve a dinamikus sorozatokat, diagramtípusokat és a stílusokat.  
+
+**Q: Hozzáadhatok több TextBox-ot egy diagramhoz?**  
+**A:** Igen, a `addTextBoxInChart` metódust többször is meghívhatja különböző koordinátákkal.  
+
+**Q: Mi történik, ha az Excel fájlomnak nincs diagramja?**  
+**A:** A nem létező diagram elérése kivételt eredményez. Győződjön meg róla, hogy a munkafüzet legalább egy diagramot tartalmaz, mielőtt folytatná.  
+
+**Q: Lehet-e a fájlokat .xls-en kívül más formátumban menteni?**  
+**A:** Igen, használhat különböző `SaveFormat` opciókat, például `XLSX`-et, igényeitől függően.  
+
+**Q: Hogyan kezelem a kivételeket fájlműveletek során?**  
+**A:** Implementáljon try‑catch blokkokat a fájl betöltés és mentés körül a hibák elegáns kezeléséhez.  
+
+**Q: Használható-e az Aspose.Cells for Java más programozási nyelvekkel?**  
+**A:** Bár ez az útmutató a Java-ra fókuszál, az Aspose.Cells elérhető .NET, C++ és más nyelvekhez is. Tekintse meg a [dokumentációt](https://reference.aspose.com/cells/java/) nyelvspecifikus útmutatókért.  
 
 ## Erőforrások
 

@@ -219,20 +219,20 @@ Pour améliorer vos compétences, explorez les fonctionnalités supplémentaires
 
 ## Section FAQ (H2)
 
-1. **Comment installer Aspose.Cells pour Java ?**
-   - Utilisez Maven ou Gradle pour ajouter la dépendance et configurer votre projet en conséquence.
+**Comment installer Aspose.Cells pour Java ?**  
+Utilisez Maven ou Gradle pour ajouter la dépendance et configurer votre projet en conséquence.
 
-2. **Puis-je appliquer plusieurs validations à une seule plage de cellules ?**
-   - Oui, vous pouvez définir plusieurs règles de validation au sein d'un même `ValidationCollection`.
+**Puis-je appliquer plusieurs validations à une seule plage de cellules ?**  
+Oui, vous pouvez définir plusieurs règles de validation au sein d'un même `ValidationCollection`.
 
-3. **Quels types de données peuvent être validés à l’aide d’Aspose.Cells ?**
-   - Validez les dates, les heures, les nombres, les listes et bien plus encore grâce à la prise en charge intégrée de différents types de validation.
+**Quels types de données peuvent être validés à l’aide d’Aspose.Cells ?**  
+Validez les dates, les heures, les nombres, les listes et bien plus encore grâce à la prise en charge intégrée de différents types de validation.
 
-4. **Comment gérer efficacement des fichiers Excel volumineux en Java ?**
-   - Optimisez votre code en traitant les cellules par lots et en gérant soigneusement l'utilisation de la mémoire.
+**Comment gérer efficacement des fichiers Excel volumineux en Java ?**  
+Optimisez votre code en traitant les cellules par lots et en gérant soigneusement l'utilisation de la mémoire.
 
-5. **Existe-t-il des limitations lors de l’utilisation d’Aspose.Cells pour Java ?**
-   - Bien que puissant, soyez attentif aux exigences de licence pour une utilisation commerciale et consultez la documentation de la bibliothèque pour la prise en charge de fonctionnalités spécifiques.
+**Existe-t-il des limitations lors de l’utilisation d’Aspose.Cells pour Java ?**  
+Bien que puissant, soyez attentif aux exigences de licence pour une utilisation commerciale et consultez la documentation de la bibliothèque pour la prise en charge de fonctionnalités spécifiques.
 
 ## Ressources
 

@@ -129,16 +129,21 @@ Agora você deve estar familiarizado com o carregamento de pastas de trabalho do
 Para explorar mais, considere explorar recursos avançados, como manipulação de dados e criação de novos arquivos do Excel. Experimente implementar essas soluções em seus projetos para liberar todo o potencial do Aspose.Cells.
 
 ## Seção de perguntas frequentes
-1. **O que é Aspose.Cells para Java?**
-   - Uma biblioteca poderosa para gerenciamento de planilhas, permitindo operações em arquivos Excel programaticamente.
-2. **Como lidar com arquivos grandes do Excel com o Aspose.Cells?**
-   - Usar `getCountLarge()` para planilhas que excedem os limites inteiros padrão.
-3. **Posso manipular dados de células usando Aspose.Cells?**
-   - Sim, a biblioteca oferece métodos abrangentes para ler e escrever valores de células.
-4. **O Aspose.Cells é adequado para aplicações corporativas?**
-   - Com certeza. Ele foi projetado para lidar com grandes conjuntos de dados com eficiência e se integra bem a outros sistemas.
-5. **Onde posso encontrar mais recursos sobre o uso do Aspose.Cells?**
-   - Visite o [Documentação Aspose](https://reference.aspose.com/cells/java/) para guias e exemplos detalhados.
+
+**O que é Aspose.Cells para Java?**  
+Uma biblioteca poderosa para gerenciamento de planilhas, permitindo operações em arquivos Excel programaticamente.
+
+**Como lidar com arquivos grandes do Excel com o Aspose.Cells?**  
+Usar `getCountLarge()` para planilhas que excedem os limites inteiros padrão.
+
+**Posso manipular dados de células usando Aspose.Cells?**  
+Sim, a biblioteca oferece métodos abrangentes para ler e escrever valores de células.
+
+**O Aspose.Cells é adequado para aplicações corporativas?**  
+Com certeza. Ele foi projetado para lidar com grandes conjuntos de dados com eficiência e se integra bem a outros sistemas.
+
+**Onde posso encontrar mais recursos sobre o uso do Aspose.Cells?**  
+Visite o [Documentação Aspose](https://reference.aspose.com/cells/java/) para guias e exemplos detalhados.
 
 ## Recursos
 - **Documentação**: Guias abrangentes e referências de API em [Documentação Aspose](https://reference.aspose.com/cells/java/).

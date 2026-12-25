@@ -112,16 +112,21 @@ En suivant ce tutoriel, vous avez appris à créer et configurer des classeurs a
 **Essayez de mettre en œuvre ces techniques** dans vos projets dès aujourd'hui et libérez tout le potentiel de la gestion de grands ensembles de données en toute simplicité !
 
 ## Section FAQ
-1. **Comment gérer les paramètres de mémoire pour plusieurs feuilles de calcul ?**
-   - Appliquer `MEMORY_PREFERENCE` individuellement à la collection de cellules de chaque feuille de calcul comme indiqué ci-dessus.
-2. **Quelle est la meilleure pratique pour gérer de très grandes feuilles de calcul ?**
-   - Utilisez les API de streaming et définissez la préférence de mémoire du classeur pour optimiser l’utilisation des ressources.
-3. **Puis-je basculer entre différents paramètres de mémoire de manière dynamique ?**
-   - Oui, ajustez le `MemorySetting` en fonction des besoins actuels de traitement des données de votre application.
-4. **Que faire si mon application rencontre toujours des problèmes de performances ?**
-   - Examinez l’allocation des ressources, rationalisez les opérations de données et envisagez de mettre à niveau votre matériel pour de meilleures performances.
-5. **Où puis-je trouver une documentation plus détaillée sur les fonctionnalités d'Aspose.Cells ?**
-   - Visite [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/java/) pour des guides complets et des références API.
+
+**Comment gérer les paramètres de mémoire pour plusieurs feuilles de calcul ?**  
+Appliquer `MEMORY_PREFERENCE` individuellement à la collection de cellules de chaque feuille de calcul comme indiqué ci-dessus.
+
+**Quelle est la meilleure pratique pour gérer de très grandes feuilles de calcul ?**  
+Utilisez les API de streaming et définissez la préférence de mémoire du classeur pour optimiser l’utilisation des ressources.
+
+**Puis-je basculer entre différents paramètres de mémoire de manière dynamique ?**  
+Oui, ajustez le `MemorySetting` en fonction des besoins actuels de traitement des données de votre application.
+
+**Que faire si mon application rencontre toujours des problèmes de performances ?**  
+Examinez l’allocation des ressources, rationalisez les opérations de données et envisagez de mettre à niveau votre matériel pour de meilleures performances.
+
+**Où puis-je trouver une documentation plus détaillée sur les fonctionnalités d'Aspose.Cells ?**  
+Visite [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/java/) pour des guides complets et des références API.
 
 ## Ressources
 - **Documentation:** [Guide complet](https://reference.aspose.com/cells/java/)

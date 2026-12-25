@@ -153,16 +153,20 @@ Bu çözümleri projelerinizde uygulamaya çalışmanızı öneririz! Daha fazla
 
 ## SSS Bölümü
 
-1. **Diğer derleme araçlarını kullanarak Java için Aspose.Cells'i nasıl kurarım?**
-   - Ivy'i kullanabilir veya JAR'ı manuel olarak indirip projenizin sınıf yoluna ekleyebilirsiniz.
-2. **Birden fazla çalışma sayfasındaki formülleri aynı anda arayabilir miyim?**
-   - Evet, tüm çalışma sayfalarını yineleyin ve her birine bulma işlemini uygulayın.
-3. **Excel dosyamda formül söz dizimi yanlışsa ne olur?**
-   - Beklenmeyen sonuçlardan kaçınmak için kodu çalıştırmadan önce Excel dosyalarınızın hatasız olduğundan emin olun.
-4. **Aspose.Cells ile büyük veri kümelerini nasıl verimli bir şekilde yönetebilirim?**
-   - Akış API'lerini kullanın ve çalışma kitabı yükleme tekniklerini optimize edin.
-5. **Birden fazla çalışma kitabında formül bulmak mümkün müdür?**
-   - Evet, çalışma sayfalarını işlediğiniz gibi çalışma kitabı koleksiyonunuzda da yinelemeler yapın.
+**Diğer derleme araçlarını kullanarak Java için Aspose.Cells'i nasıl kurarım?**  
+Ivy'i kullanabilir veya JAR'ı manuel olarak indirip projenizin sınıf yoluna ekleyebilirsiniz.
+
+**Birden fazla çalışma sayfasındaki formülleri aynı anda arayabilir miyim?**  
+Evet, tüm çalışma sayfalarını yineleyin ve her birine bulma işlemini uygulayın.
+
+**Excel dosyamda formül söz dizimi yanlışsa ne olur?**  
+Beklenmeyen sonuçlardan kaçınmak için kodu çalıştırmadan önce Excel dosyalarınızın hatasız olduğundan emin olun.
+
+**Aspose.Cells ile büyük veri kümelerini nasıl verimli bir şekilde yönetebilirim?**  
+Akış API'lerini kullanın ve çalışma kitabı yükleme tekniklerini optimize edin.
+
+**Birden fazla çalışma kitabında formül bulmak mümkün müdür?**  
+Evet, çalışma sayfalarını işlediğiniz gibi çalışma kitabı koleksiyonunuzda da yinelemeler yapın.
 
 ## Kaynaklar
 - [Aspose.Cells Java Belgeleri](https://reference.aspose.com/cells/java/)

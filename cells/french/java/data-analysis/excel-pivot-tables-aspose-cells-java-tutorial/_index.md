@@ -155,16 +155,21 @@ Dans ce tutoriel, vous avez appris à utiliser efficacement Aspose.Cells pour Ja
 Dans une prochaine étape, envisagez d’explorer des fonctionnalités supplémentaires d’Aspose.Cells telles que la création de graphiques ou l’évaluation de formules, qui étendent encore son utilité dans les applications de traitement de données.
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Cells pour Java ?**
-   - Il s'agit d'une bibliothèque qui vous permet de créer, de manipuler et d'enregistrer par programmation des fichiers Excel dans des applications Java.
-2. **Comment commencer à utiliser Aspose.Cells pour Java ?**
-   - Ajoutez la dépendance Aspose.Cells à votre projet via Maven ou Gradle et téléchargez les bibliothèques nécessaires à partir de leurs [page de téléchargement](https://releases.aspose.com/cells/java/).
-3. **Puis-je utiliser Aspose.Cells sans licence ?**
-   - Oui, vous pouvez commencer avec un essai gratuit, mais vous rencontrerez des limitations telles que le filigrane sur les fichiers de sortie.
-4. **Comment modifier d’autres propriétés des tableaux croisés dynamiques à l’aide d’Aspose.Cells ?**
-   - Explorez le `PivotTable` classe dans le [Documentation Aspose](https://reference.aspose.com/cells/java/) pour les méthodes permettant de personnaliser différents aspects tels que les champs de ligne, les champs de colonne, etc.
-5. **Quels sont les problèmes courants rencontrés lors de l’utilisation de fichiers Excel par programmation ?**
-   - Les défis courants incluent la gestion des exceptions d’E/S de fichiers, la gestion de grands ensembles de données sans manquer de mémoire et la garantie de la compatibilité entre les différentes versions des formats Excel.
+
+**Qu'est-ce qu'Aspose.Cells pour Java ?**  
+Il s'agit d'une bibliothèque qui vous permet de créer, de manipuler et d'enregistrer par programmation des fichiers Excel dans des applications Java.
+
+**Comment commencer à utiliser Aspose.Cells pour Java ?**  
+Ajoutez la dépendance Aspose.Cells à votre projet via Maven ou Gradle et téléchargez les bibliothèques nécessaires à partir de leurs [page de téléchargement](https://releases.aspose.com/cells/java/).
+
+**Puis-je utiliser Aspose.Cells sans licence ?**  
+Oui, vous pouvez commencer avec un essai gratuit, mais vous rencontrerez des limitations telles que le filigrane sur les fichiers de sortie.
+
+**Comment modifier d’autres propriétés des tableaux croisés dynamiques à l’aide d’Aspose.Cells ?**  
+Explorez le `PivotTable` classe dans le [Documentation Aspose](https://reference.aspose.com/cells/java/) pour les méthodes permettant de personnaliser différents aspects tels que les champs de ligne, les champs de colonne, etc.
+
+**Quels sont les problèmes courants rencontrés lors de l’utilisation de fichiers Excel par programmation ?**  
+Les défis courants incluent la gestion des exceptions d’E/S de fichiers, la gestion de grands ensembles de données sans manquer de mémoire et la garantie de la compatibilité entre les différentes versions des formats Excel.
 
 ## Ressources
 - [Documentation d'Aspose.Cells pour Java](https://reference.aspose.com/cells/java/)

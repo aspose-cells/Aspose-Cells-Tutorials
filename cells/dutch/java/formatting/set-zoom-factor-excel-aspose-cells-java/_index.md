@@ -115,20 +115,21 @@ Je hebt geleerd hoe je de zoomfactor van een werkblad instelt met Aspose.Cells v
 Volgende stappen kunnen bestaan uit het verkennen van complexere Excel-manipulaties of het automatiseren van rapportgeneratieprocessen.
 
 ## FAQ-sectie
-1. **Wat is het maximale zoomniveau dat ik kan instellen met Aspose.Cells?**
-   - U kunt een gehele waarde tussen 10 en 400 instellen als zoomfactor.
 
-2. **Kan ik de zoom van meerdere werkbladen tegelijk wijzigen?**
-   - Ja, herhaal uw `WorksheetCollection` om wijzigingen op alle werkbladen toe te passen.
+**Wat is het maximale zoomniveau dat ik kan instellen met Aspose.Cells?**  
+U kunt een gehele waarde tussen 10 en 400 instellen als zoomfactor.
 
-3. **Is het mogelijk om programmatisch terug te keren naar het standaard zoomniveau?**
-   - Wanneer u de zoomfactor terugzet op 100, wordt de standaardweergave hersteld.
+**Kan ik de zoom van meerdere werkbladen tegelijk wijzigen?**  
+Ja, herhaal uw `WorksheetCollection` om wijzigingen op alle werkbladen toe te passen.
 
-4. **Hoe presteert Aspose.Cells bij grote Excel-bestanden?**
-   - Het is geoptimaliseerd voor prestaties, maar overweeg om zeer grote werkmappen indien mogelijk op te splitsen in kleinere werkmappen.
+**Is het mogelijk om programmatisch terug te keren naar het standaard zoomniveau?**  
+Wanneer u de zoomfactor terugzet op 100, wordt de standaardweergave hersteld.
 
-5. **Kan ik deze functie gebruiken met andere programmeertalen die door Aspose.Cells worden ondersteund?**
-   - Ja, er bestaat vergelijkbare functionaliteit voor .NET en andere platforms die door Aspose.Cells worden ondersteund.
+**Hoe presteert Aspose.Cells bij grote Excel-bestanden?**  
+Het is geoptimaliseerd voor prestaties, maar overweeg om zeer grote werkmappen indien mogelijk op te splitsen in kleinere werkmappen.
+
+**Kan ik deze functie gebruiken met andere programmeertalen die door Aspose.Cells worden ondersteund?**  
+Ja, er bestaat vergelijkbare functionaliteit voor .NET en andere platforms die door Aspose.Cells worden ondersteund.
 
 ## Bronnen
 - **Documentatie:** [Aspose.Cells Java-documentatie](https://reference.aspose.com/cells/java/)

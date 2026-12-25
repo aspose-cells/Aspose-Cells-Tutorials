@@ -164,20 +164,20 @@ Excel otomasyon becerilerinizi bir üst seviyeye taşımaya hazır mısınız? B
 
 ## SSS Bölümü
 
-1. **Java için Aspose.Cells'i nasıl kullanmaya başlarım?**
-   - Öncelikle bunu Maven veya Gradle projenize bağımlılık olarak ekleyin ve burada verilen kurulum talimatlarını izleyin.
+**Java için Aspose.Cells'i nasıl kullanmaya başlarım?**  
+Öncelikle bunu Maven veya Gradle projenize bağımlılık olarak ekleyin ve burada verilen kurulum talimatlarını izleyin.
 
-2. **Birden fazla web uzantısını aynı anda yönetebilir miyim?**
-   - Evet, çalışma kitabının çalışma sayfalarıyla ilişkili tüm görev bölmelerinde yineleme yapabilirsiniz.
+**Birden fazla web uzantısını aynı anda yönetebilir miyim?**  
+Evet, çalışma kitabının çalışma sayfalarıyla ilişkili tüm görev bölmelerinde yineleme yapabilirsiniz.
 
-3. **Java için Aspose.Cells ile çalışırken karşılaşılan yaygın sorunlar nelerdir?**
-   - Yaygın sorunlar arasında yanlış dosya yolları ve kitaplık sürümü uyuşmazlıkları yer alır; kurulumunuzun bu eğitimde özetlenen gereksinimlerle eşleştiğinden emin olun.
+**Java için Aspose.Cells ile çalışırken karşılaşılan yaygın sorunlar nelerdir?**  
+Yaygın sorunlar arasında yanlış dosya yolları ve kitaplık sürümü uyuşmazlıkları yer alır; kurulumunuzun bu eğitimde özetlenen gereksinimlerle eşleştiğinden emin olun.
 
-4. **Java için Aspose.Cells kullanırken performansı nasıl optimize edebilirim?**
-   - Verimli bellek yönetimi uygulamalarını kullanın ve JVM ayarlarınızı özel kullanım durumunuza göre optimize edin.
+**Java için Aspose.Cells kullanırken performansı nasıl optimize edebilirim?**  
+Verimli bellek yönetimi uygulamalarını kullanın ve JVM ayarlarınızı özel kullanım durumunuza göre optimize edin.
 
-5. **Aspose.Cells for Java hakkında daha fazla kaynağı nerede bulabilirim?**
-   - Ziyaret edin [Aspose belgeleri](https://reference.aspose.com/cells/java/) ve ek eğitimleri, kılavuzları ve forumları keşfedin.
+**Aspose.Cells for Java hakkında daha fazla kaynağı nerede bulabilirim?**  
+Ziyaret edin [Aspose belgeleri](https://reference.aspose.com/cells/java/) ve ek eğitimleri, kılavuzları ve forumları keşfedin.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose Hücreleri Belgeleri](https://reference.aspose.com/cells/java/)

@@ -125,16 +125,21 @@ Tiếp theo, hãy cân nhắc khám phá các tính năng bổ sung do Aspose.Ce
 **Kêu gọi hành động**: Áp dụng các bước này vào môi trường của bạn ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp
-1. **"Khóa để xem" có nghĩa là gì?**
-   - Điều này có nghĩa là không thể xem dự án VBA nếu không có mật khẩu.
-2. **Làm thế nào tôi có thể mở khóa một dự án VBA nếu cần?**
-   - Bạn phải có quyền thích hợp và có thể là cả mật khẩu để mở khóa.
-3. **Aspose.Cells có thể xử lý các tệp Excel lớn một cách hiệu quả không?**
-   - Có, với các kỹ thuật quản lý bộ nhớ phù hợp, nó có thể xử lý chúng tốt.
-4. **Tính năng này có sẵn trong mọi phiên bản Aspose.Cells cho .NET không?**
-   - Có, nhưng hãy đảm bảo bạn đang sử dụng phiên bản hỗ trợ các dự án VBA (kiểm tra tài liệu).
-5. **Tôi phải làm gì nếu tệp của tôi gặp lỗi ngoại lệ?**
-   - Đảm bảo tệp của bạn được định dạng đúng và chứa dự án VBA.
+
+**"Khóa để xem" có nghĩa là gì?**  
+Điều này có nghĩa là không thể xem dự án VBA nếu không có mật khẩu.
+
+**Làm thế nào tôi có thể mở khóa một dự án VBA nếu cần?**  
+Bạn phải có quyền thích hợp và có thể là cả mật khẩu để mở khóa.
+
+**Aspose.Cells có thể xử lý các tệp Excel lớn một cách hiệu quả không?**  
+Có, với các kỹ thuật quản lý bộ nhớ phù hợp, nó có thể xử lý chúng tốt.
+
+**Tính năng này có sẵn trong mọi phiên bản Aspose.Cells cho .NET không?**  
+Có, nhưng hãy đảm bảo bạn đang sử dụng phiên bản hỗ trợ các dự án VBA (kiểm tra tài liệu).
+
+**Tôi phải làm gì nếu tệp của tôi gặp lỗi ngoại lệ?**  
+Đảm bảo tệp của bạn được định dạng đúng và chứa dự án VBA.
 
 ## Tài nguyên
 Để biết thông tin chi tiết hơn:

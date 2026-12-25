@@ -130,16 +130,21 @@ En este tutorial, aprendió a crear y administrar libros de Excel con Aspose.Cel
 **Próximos pasos**Intenta implementar un pequeño proyecto que automatice un aspecto de tu flujo de trabajo actual con Aspose.Cells para .NET. Explora funciones adicionales, como la creación de gráficos o la validación de datos, para ampliar tus herramientas.
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.Cells para .NET?**
-   - Es una biblioteca robusta para administrar archivos de Excel en aplicaciones .NET, que ofrece funcionalidades como creación de libros de trabajo, cálculo de fórmulas y administración de hojas.
-2. **¿Cómo instalo Aspose.Cells para .NET?**
-   - Utilice el administrador de paquetes NuGet o la CLI de .NET como se demostró anteriormente para agregarlo a su proyecto.
-3. **¿Puedo utilizar Aspose.Cells sin comprar una licencia?**
-   - Sí, puedes comenzar con una prueba gratuita y solicitar una licencia temporal si es necesario.
-4. **¿Cómo actualizo las referencias al eliminar filas/columnas en Excel usando Aspose.Cells?**
-   - Usar `DeleteOptions` con el `UpdateReference` propiedad establecida en verdadera.
-5. **¿Dónde puedo encontrar más documentación sobre Aspose.Cells para .NET?**
-   - Visita [Documentación oficial de Aspose](https://reference.aspose.com/cells/net/) para guías completas y ejemplos.
+
+**¿Qué es Aspose.Cells para .NET?**  
+Es una biblioteca robusta para administrar archivos de Excel en aplicaciones .NET, que ofrece funcionalidades como creación de libros de trabajo, cálculo de fórmulas y administración de hojas.
+
+**¿Cómo instalo Aspose.Cells para .NET?**  
+Utilice el administrador de paquetes NuGet o la CLI de .NET como se demostró anteriormente para agregarlo a su proyecto.
+
+**¿Puedo utilizar Aspose.Cells sin comprar una licencia?**  
+Sí, puedes comenzar con una prueba gratuita y solicitar una licencia temporal si es necesario.
+
+**¿Cómo actualizo las referencias al eliminar filas/columnas en Excel usando Aspose.Cells?**  
+Usar `DeleteOptions` con el `UpdateReference` propiedad establecida en verdadera.
+
+**¿Dónde puedo encontrar más documentación sobre Aspose.Cells para .NET?**  
+Visita [Documentación oficial de Aspose](https://reference.aspose.com/cells/net/) para guías completas y ejemplos.
 
 ## Recursos
 - **Documentación**:Explora guías detalladas en [Documentación de Aspose](https://reference.aspose.com/cells/net/)

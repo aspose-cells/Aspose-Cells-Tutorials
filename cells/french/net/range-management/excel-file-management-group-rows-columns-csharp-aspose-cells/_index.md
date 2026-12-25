@@ -166,16 +166,20 @@ En maîtrisant le regroupement de lignes et de colonnes dans Aspose.Cells, vous 
 
 ## Section FAQ
 
-1. **Comment gérer les exceptions lors de l’utilisation de FileStream ?**
-   - Utilisez des blocs try-catch autour des opérations de fichiers pour gérer les exceptions avec élégance.
-2. **Puis-je regrouper des lignes et des colonnes en une seule opération ?**
-   - Oui, mais il est souvent plus clair d'effectuer ces actions séparément pour plus de lisibilité.
-3. **Que faire si mon fichier est trop volumineux pour être ouvert rapidement ?**
-   - Envisagez d'utiliser les options de chargement en continu d'Aspose.Cells pour gérer les fichiers volumineux plus efficacement.
-4. **Comment restaurer les lignes/colonnes masquées ?** 
-   - Utiliser `wouksheet.Cells.UngroupRows` or `worksheet.Cells.UngroupColumns`.
-5. **Quelles sont les exigences de licence pour une utilisation commerciale ?**
-   - Les applications commerciales nécessitent une licence achetée ; reportez-vous à [Achat Aspose](https://purchase.aspose.com/buy).
+**Comment gérer les exceptions lors de l’utilisation de FileStream ?**  
+Utilisez des blocs try-catch autour des opérations de fichiers pour gérer les exceptions avec élégance.
+
+**Puis-je regrouper des lignes et des colonnes en une seule opération ?**  
+Oui, mais il est souvent plus clair d'effectuer ces actions séparément pour plus de lisibilité.
+
+**Que faire si mon fichier est trop volumineux pour être ouvert rapidement ?**  
+Envisagez d'utiliser les options de chargement en continu d'Aspose.Cells pour gérer les fichiers volumineux plus efficacement.
+
+**Comment restaurer les lignes/colonnes masquées ?**  
+Utiliser `wouksheet.Cells.UngroupRows` or `worksheet.Cells.UngroupColumns`.
+
+**Quelles sont les exigences de licence pour une utilisation commerciale ?**  
+Les applications commerciales nécessitent une licence achetée ; reportez-vous à [Achat Aspose](https://purchase.aspose.com/buy).
 
 ## Ressources
 

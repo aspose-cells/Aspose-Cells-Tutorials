@@ -169,20 +169,20 @@ Dans ce guide, vous avez appris à gérer efficacement des tableaux croisés dyn
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Cells pour Java ?**
-   - Une bibliothèque qui permet aux développeurs Java de créer, manipuler et convertir des fichiers Excel par programmation.
-   
-2. **Comment puis-je m'assurer que mes tableaux croisés dynamiques sont actualisés automatiquement en Java ?**
-   - Utilisez le `refreshData()` méthode dans une boucle sur tous les tableaux croisés dynamiques enfants.
-   
-3. **Aspose.Cells peut-il gérer efficacement des fichiers Excel très volumineux ?**
-   - Oui, avec une gestion appropriée de la mémoire et en traitant les données en morceaux plus petits.
+**Qu'est-ce qu'Aspose.Cells pour Java ?**  
+Une bibliothèque qui permet aux développeurs Java de créer, manipuler et convertir des fichiers Excel par programmation.
 
-4. **Est-il possible d'intégrer Aspose.Cells avec d'autres frameworks Java ?**
-   - Absolument ! Il s'intègre parfaitement à Spring Boot, JPA et bien d'autres.
+**Comment puis-je m'assurer que mes tableaux croisés dynamiques sont actualisés automatiquement en Java ?**  
+Utilisez le `refreshData()` méthode dans une boucle sur tous les tableaux croisés dynamiques enfants.
 
-5. **Comment résoudre les problèmes de non-mise à jour des tableaux croisés dynamiques ?**
-   - Assurez-vous d'appeler les deux `refreshData()` et `calculateData()` méthodes sur chaque tableau croisé dynamique enfant.
+**Aspose.Cells peut-il gérer efficacement des fichiers Excel très volumineux ?**  
+Oui, avec une gestion appropriée de la mémoire et en traitant les données en morceaux plus petits.
+
+**Est-il possible d'intégrer Aspose.Cells avec d'autres frameworks Java ?**  
+Absolument ! Il s'intègre parfaitement à Spring Boot, JPA et bien d'autres.
+
+**Comment résoudre les problèmes de non-mise à jour des tableaux croisés dynamiques ?**  
+Assurez-vous d'appeler les deux `refreshData()` et `calculateData()` méthodes sur chaque tableau croisé dynamique enfant.
 
 ## Ressources
 

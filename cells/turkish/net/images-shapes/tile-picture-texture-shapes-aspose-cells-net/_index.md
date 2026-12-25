@@ -126,16 +126,21 @@ Bu eğitimde, Excel'de şekillerin içine bir resmi doku olarak döşemek için 
 **Harekete geçirici mesaj:** Bu çözümü bir sonraki projenizde deneyerek Excel raporlarınızı nasıl dönüştürdüğünü görün!
 
 ## SSS Bölümü
-1. **Bir resmi doku olarak döşemenin temel kullanımı nedir?**
-   - Şekillerin içindeki desenleri tekrarlayarak görsel çekiciliği ve marka tanınırlığını artırmak.
-2. **Dokular için herhangi bir resim formatını kullanabilir miyim?**
-   - Evet, Aspose.Cells PNG, JPEG, BMP gibi çeşitli formatları destekler ve PNG'lerde şeffaflık desteği de vardır.
-3. **Büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**
-   - Kaynak kullanımını etkili bir şekilde yönetmek için bellek optimizasyon ayarları ve toplu işlem gibi özelliklerden yararlanın.
-4. **Aspose.Cells için lisanslama seçenekleri nelerdir?**
-   - Seçenekler arasında ücretsiz deneme, test için geçici lisans veya üretim kullanımı için tam lisans satın alma yer alıyor.
-5. **Aspose.Cells hakkında daha fazla kaynağı nerede bulabilirim?**
-   - Ziyaret edin [Aspose Belgeleri](https://reference.aspose.com/cells/net/) ve detaylı kılavuzlar ve destek için topluluk forumları.
+
+**Bir resmi doku olarak döşemenin temel kullanımı nedir?**  
+Şekillerin içindeki desenleri tekrarlayarak görsel çekiciliği ve marka tanınırlığını artırmak.
+
+**Dokular için herhangi bir resim formatını kullanabilir miyim?**  
+Evet, Aspose.Cells PNG, JPEG, BMP gibi çeşitli formatları destekler ve PNG'lerde şeffaflık desteği de vardır.
+
+**Büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**  
+Kaynak kullanımını etkili bir şekilde yönetmek için bellek optimizasyon ayarları ve toplu işlem gibi özelliklerden yararlanın.
+
+**Aspose.Cells için lisanslama seçenekleri nelerdir?**  
+Seçenekler arasında ücretsiz deneme, test için geçici lisans veya üretim kullanımı için tam lisans satın alma yer alıyor.
+
+**Aspose.Cells hakkında daha fazla kaynağı nerede bulabilirim?**  
+Ziyaret edin [Aspose Belgeleri](https://reference.aspose.com/cells/net/) ve detaylı kılavuzlar ve destek için topluluk forumları.
 
 ## Kaynaklar
 - **Belgeler:** [Aspose.Cells .NET Başvurusu](https://reference.aspose.com/cells/net/)

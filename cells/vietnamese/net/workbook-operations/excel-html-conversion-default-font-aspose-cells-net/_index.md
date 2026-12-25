@@ -158,16 +158,21 @@ Bạn đã học cách thiết lập phông chữ mặc định khi chuyển đ�
 **Các bước tiếp theo**:Hãy thử triển khai giải pháp này vào dự án của bạn và tùy chỉnh cho phù hợp với nhu cầu cụ thể.
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Cells dành cho .NET là gì?**
-   - Một thư viện cho phép thao tác và chuyển đổi các tệp Excel trong các ứng dụng .NET.
-2. **Làm thế nào để cài đặt Aspose.Cells?**
-   - Sử dụng NuGet Package Manager hoặc .NET CLI như minh họa ở trên.
-3. **Tôi có thể sử dụng tính năng này với các phiên bản .NET cũ hơn không?**
-   - Đảm bảo khả năng tương thích bằng cách kiểm tra các yêu cầu hệ thống của thư viện.
-4. **Nếu phông chữ mặc định của tôi không được hỗ trợ trên tất cả các hệ thống thì sao?**
-   - Phông chữ mặc định được chỉ định sẽ được sử dụng, đảm bảo tính nhất quán trên các nền tảng.
-5. **Tôi có thể tìm thêm tài nguyên và hỗ trợ cho Aspose.Cells ở đâu?**
-   - Tham khảo [Tài liệu Aspose](https://reference.aspose.com/cells/net/) hoặc [Diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9).
+
+**Aspose.Cells dành cho .NET là gì?**  
+Một thư viện cho phép thao tác và chuyển đổi các tệp Excel trong các ứng dụng .NET.
+
+**Làm thế nào để cài đặt Aspose.Cells?**  
+Sử dụng NuGet Package Manager hoặc .NET CLI như minh họa ở trên.
+
+**Tôi có thể sử dụng tính năng này với các phiên bản .NET cũ hơn không?**  
+Đảm bảo khả năng tương thích bằng cách kiểm tra các yêu cầu hệ thống của thư viện.
+
+**Nếu phông chữ mặc định của tôi không được hỗ trợ trên tất cả các hệ thống thì sao?**  
+Phông chữ mặc định được chỉ định sẽ được sử dụng, đảm bảo tính nhất quán trên các nền tảng.
+
+**Tôi có thể tìm thêm tài nguyên và hỗ trợ cho Aspose.Cells ở đâu?**  
+Tham khảo [Tài liệu Aspose](https://reference.aspose.com/cells/net/) hoặc [Diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9).
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu tham khảo Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

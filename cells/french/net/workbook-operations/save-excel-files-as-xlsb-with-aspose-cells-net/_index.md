@@ -116,16 +116,21 @@ Ce guide vous explique comment utiliser Aspose.Cells pour .NET pour enregistrer 
 Essayez de mettre en œuvre ces techniques dès aujourd’hui et améliorez la façon dont vous gérez les fichiers Excel dans .NET !
 
 ## Section FAQ
-1. **Qu'est-ce que le format XLSB ?**
-   - XLSB, ou Excel Binary Workbook, est un format binaire introduit avec Excel 2007 pour réduire la taille des fichiers et améliorer les performances.
-2. **Puis-je enregistrer des feuilles de calcul individuellement au format XLSB ?**
-   - Oui, vous pouvez enregistrer des feuilles individuelles en créant des instances de classeur distinctes pour chaque feuille avant de les enregistrer au format XLSB.
-3. **Aspose.Cells est-il gratuit à utiliser ?**
-   - Une version d'essai est disponible, mais une licence est requise pour une fonctionnalité complète et une utilisation commerciale.
-4. **En quoi le format XLSB diffère-t-il du format XLSX traditionnel ?**
-   - Les fichiers XLSB sont généralement plus petits et se chargent plus rapidement que XLSX en raison de leur nature binaire.
-5. **Quels sont les problèmes courants lors de l’enregistrement au format XLSB ?**
-   - Assurez-vous que vos données sont compatibles avec les spécifications d'Excel, en particulier en ce qui concerne les formules et les macros, qui peuvent ne pas fonctionner de manière identique au format XLSB.
+
+**Qu'est-ce que le format XLSB ?**  
+XLSB, ou Excel Binary Workbook, est un format binaire introduit avec Excel 2007 pour réduire la taille des fichiers et améliorer les performances.
+
+**Puis-je enregistrer des feuilles de calcul individuellement au format XLSB ?**  
+Oui, vous pouvez enregistrer des feuilles individuelles en créant des instances de classeur distinctes pour chaque feuille avant de les enregistrer au format XLSB.
+
+**Aspose.Cells est-il gratuit à utiliser ?**  
+Une version d'essai est disponible, mais une licence est requise pour une fonctionnalité complète et une utilisation commerciale.
+
+**En quoi le format XLSB diffère-t-il du format XLSX traditionnel ?**  
+Les fichiers XLSB sont généralement plus petits et se chargent plus rapidement que XLSX en raison de leur nature binaire.
+
+**Quels sont les problèmes courants lors de l’enregistrement au format XLSB ?**  
+Assurez-vous que vos données sont compatibles avec les spécifications d'Excel, en particulier en ce qui concerne les formules et les macros, qui peuvent ne pas fonctionner de manière identique au format XLSB.
 
 ## Ressources
 Pour plus d'informations sur Aspose.Cells pour .NET :

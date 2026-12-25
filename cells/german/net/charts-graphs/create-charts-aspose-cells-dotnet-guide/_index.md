@@ -178,16 +178,21 @@ Dieses Tutorial bietet eine Schritt-für-Schritt-Anleitung zum Erstellen und Ver
 **Nächste Schritte:** Experimentieren Sie mit verschiedenen Diagrammstilen und integrieren Sie Aspose.Cells in größere Projekte, um sein Potenzial voll auszuschöpfen.
 
 ## FAQ-Bereich
-1. **Welche anderen Diagrammtypen unterstützt Aspose.Cells?**
-   - Aspose.Cells unterstützt eine Vielzahl von Diagrammtypen, darunter Balken-, Linien-, Kreis-, Streudiagramme und mehr.
-2. **Kann ich mit Aspose.Cells vorhandene Diagramme in einer Excel-Datei ändern?**
-   - Ja, Sie können auf alle vorhandenen Diagramme zugreifen und diese ändern, indem Sie die Arbeitsmappe laden und auf die `Charts` Sammlung.
-3. **Ist es möglich, Diagrammaktualisierungen mit dynamischen Daten zu automatisieren?**
-   - Absolut! Sie können Datenquellen für Diagramme programmgesteuert aktualisieren, um Änderungen in Echtzeit widerzuspiegeln.
-4. **Wie verarbeite ich große Datensätze ohne Leistungseinbußen?**
-   - Optimieren Sie, indem Sie sichtbare Zeilen/Spalten begrenzen und effiziente Speicherverwaltungsverfahren verwenden.
-5. **Kann Aspose.Cells sowohl für .NET Framework- als auch für .NET Core-Anwendungen verwendet werden?**
-   - Ja, es ist mit beiden Plattformen kompatibel und bietet Flexibilität in unterschiedlichen Umgebungen.
+
+**Welche anderen Diagrammtypen unterstützt Aspose.Cells?**  
+Aspose.Cells unterstützt eine Vielzahl von Diagrammtypen, darunter Balken-, Linien-, Kreis-, Streudiagramme und mehr.
+
+**Kann ich mit Aspose.Cells vorhandene Diagramme in einer Excel-Datei ändern?**  
+Ja, Sie können auf alle vorhandenen Diagramme zugreifen und diese ändern, indem Sie die Arbeitsmappe laden und auf die `Charts` Sammlung.
+
+**Ist es möglich, Diagrammaktualisierungen mit dynamischen Daten zu automatisieren?**  
+Absolut! Sie können Datenquellen für Diagramme programmgesteuert aktualisieren, um Änderungen in Echtzeit widerzuspiegeln.
+
+**Wie verarbeite ich große Datensätze ohne Leistungseinbußen?**  
+Optimieren Sie, indem Sie sichtbare Zeilen/Spalten begrenzen und effiziente Speicherverwaltungsverfahren verwenden.
+
+**Kann Aspose.Cells sowohl für .NET Framework- als auch für .NET Core-Anwendungen verwendet werden?**  
+Ja, es ist mit beiden Plattformen kompatibel und bietet Flexibilität in unterschiedlichen Umgebungen.
 
 ## Ressourcen
 - **Dokumentation:** Erfahren Sie mehr auf [Offizielle Dokumentation von Aspose](https://docs.aspose.com/cells/net/).

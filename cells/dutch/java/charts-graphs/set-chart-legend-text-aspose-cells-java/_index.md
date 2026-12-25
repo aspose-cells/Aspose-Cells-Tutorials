@@ -126,16 +126,21 @@ U zou nu vertrouwd moeten zijn met het aanpassen van diagramlegenda's met Aspose
 **Volgende stappen**: Probeer deze oplossing in uw volgende project te implementeren of verken de geavanceerdere aanpassingsopties die beschikbaar zijn in Aspose.Cells.
 
 ## FAQ-sectie
-1. **Hoe vraag ik een tijdelijke vergunning aan?**
-   - Bezoek de [Aspose Tijdelijke Licentie](https://purchase.aspose.com/temporary-license/) pagina en volg de instructies om het in uw code toe te passen.
-2. **Kan ik deze functie gebruiken met Excel-bestanden uit verschillende versies?**
-   - Ja, Aspose.Cells ondersteunt verschillende Excel-formaten, waaronder XLSX, XLS, etc.
-3. **Wat moet ik doen als mijn grafiekindex onjuist is?**
-   - Controleer de werkmap nogmaals om er zeker van te zijn dat u de juiste grafiek opent via de index.
-4. **Hoe kan ik de prestaties van grote datasets optimaliseren?**
-   - Overweeg om de streamingopties van Aspose.Cells te gebruiken en laad alleen de noodzakelijke delen van uw gegevens.
-5. **Waar kan ik meer documentatie over Aspose.Cells vinden?**
-   - Bezoek [Aspose-documentatie](https://reference.aspose.com/cells/java/) voor uitgebreide handleidingen en API-referenties.
+
+**Hoe vraag ik een tijdelijke vergunning aan?**  
+Bezoek de [Aspose Tijdelijke Licentie](https://purchase.aspose.com/temporary-license/) pagina en volg de instructies om het in uw code toe te passen.
+
+**Kan ik deze functie gebruiken met Excel-bestanden uit verschillende versies?**  
+Ja, Aspose.Cells ondersteunt verschillende Excel-formaten, waaronder XLSX, XLS, etc.
+
+**Wat moet ik doen als mijn grafiekindex onjuist is?**  
+Controleer de werkmap nogmaals om er zeker van te zijn dat u de juiste grafiek opent via de index.
+
+**Hoe kan ik de prestaties van grote datasets optimaliseren?**  
+Overweeg om de streamingopties van Aspose.Cells te gebruiken en laad alleen de noodzakelijke delen van uw gegevens.
+
+**Waar kan ik meer documentatie over Aspose.Cells vinden?**  
+Bezoek [Aspose-documentatie](https://reference.aspose.com/cells/java/) voor uitgebreide handleidingen en API-referenties.
 
 ## Bronnen
 - **Documentatie**Ontdek de volledige mogelijkheden op [Aspose Cells Java-referentie](https://reference.aspose.com/cells/java/).

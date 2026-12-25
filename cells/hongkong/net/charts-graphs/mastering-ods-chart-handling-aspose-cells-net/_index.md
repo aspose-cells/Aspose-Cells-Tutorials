@@ -146,20 +146,20 @@ Console.WriteLine("Chart Subtitle: " + chartSubtitle);
 
 ## 常見問題部分
 
-1. **如何在不同的 IDE 上安裝 Aspose.Cells？**
-   您可以使用 Visual Studio 中的 .NET CLI 或套件管理器控制台來新增套件。
+**如何在不同的 IDE 上安裝 Aspose.Cells？**  
+您可以使用 Visual Studio 中的 .NET CLI 或套件管理器控制台來新增套件。
 
-2. **我可以在單一 ODS 檔案中處理多個圖表嗎？**
-   是的，迭代 `worksheet.Charts` 存取所有可用的圖表。
+**我可以在單一 ODS 檔案中處理多個圖表嗎？**  
+是的，迭代 `worksheet.Charts` 存取所有可用的圖表。
 
-3. **如果圖表索引超出範圍會發生什麼事？**
-   將會引發異常。確保您的索引在集合範圍內。
+**如果圖表索引超出範圍會發生什麼事？**  
+將會引發異常。確保您的索引在集合範圍內。
 
-4. **如何使用 Aspose.Cells 管理大檔案？**
-   透過僅加載必要的部件並及時處理物體來進行最佳化。
+**如何使用 Aspose.Cells 管理大檔案？**  
+透過僅加載必要的部件並及時處理物體來進行最佳化。
 
-5. **有沒有辦法處理圖表處理中的異常？**
-   在程式碼周圍實作 try-catch 區塊以實現強大的錯誤處理。
+**有沒有辦法處理圖表處理中的異常？**  
+在程式碼周圍實作 try-catch 區塊以實現強大的錯誤處理。
 
 ## 資源
 - [Aspose.Cells文檔](https://reference.aspose.com/cells/net/)

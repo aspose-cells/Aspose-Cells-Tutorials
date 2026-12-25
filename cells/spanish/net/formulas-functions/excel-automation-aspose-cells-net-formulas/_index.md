@@ -171,20 +171,20 @@ A estas alturas, ya deberías tener un conocimiento sólido de cómo crear libro
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Cells para .NET?**
-   - Una biblioteca que permite a los desarrolladores crear, manipular y convertir archivos Excel en C# sin necesidad de tener instalado Microsoft Office.
+**¿Qué es Aspose.Cells para .NET?**  
+Una biblioteca que permite a los desarrolladores crear, manipular y convertir archivos Excel en C# sin necesidad de tener instalado Microsoft Office.
 
-2. **¿Cómo puedo empezar a utilizar Aspose.Cells?**
-   - Instálelo mediante el gestor de paquetes NuGet o la CLI de .NET como se describió anteriormente. Comience creando un libro de trabajo sencillo para familiarizarse con sus funciones.
+**¿Cómo puedo empezar a utilizar Aspose.Cells?**  
+Instálelo mediante el gestor de paquetes NuGet o la CLI de .NET como se describió anteriormente. Comience creando un libro de trabajo sencillo para familiarizarse con sus funciones.
 
-3. **¿Puedo utilizar Aspose.Cells para conjuntos de datos grandes?**
-   - Sí, está optimizado para el rendimiento y puede manejar grandes conjuntos de datos de manera eficiente cuando se usa correctamente.
+**¿Puedo utilizar Aspose.Cells para conjuntos de datos grandes?**  
+Sí, está optimizado para el rendimiento y puede manejar grandes conjuntos de datos de manera eficiente cuando se usa correctamente.
 
-4. **¿Hay soporte disponible si encuentro problemas?**
-   - ¡Por supuesto! Visita el [Foro de Aspose](https://forum.aspose.com/c/cells/9) para apoyo comunitario y oficial.
+**¿Hay soporte disponible si encuentro problemas?**  
+¡Por supuesto! Visita el [Foro de Aspose](https://forum.aspose.com/c/cells/9) para apoyo comunitario y oficial.
 
-5. **¿Cómo funcionan las fórmulas en Aspose.Cells?**
-   - Se pueden asignar fórmulas a las celdas mediante programación, lo que permite realizar cálculos dinámicos dentro de sus archivos de Excel.
+**¿Cómo funcionan las fórmulas en Aspose.Cells?**  
+Se pueden asignar fórmulas a las celdas mediante programación, lo que permite realizar cálculos dinámicos dentro de sus archivos de Excel.
 
 ## Recursos
 

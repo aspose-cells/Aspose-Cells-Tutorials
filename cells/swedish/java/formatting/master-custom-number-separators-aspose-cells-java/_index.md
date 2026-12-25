@@ -99,16 +99,22 @@ När du arbetar med stora datamängder i Aspose.Cells, tänk på följande:
 den här handledningen utforskade vi hur man implementerar anpassade talseparatorer med Aspose.Cells för Java. Denna funktion är avgörande för att säkerställa datatydlighet och precision i olika internationella format. Med dessa färdigheter kan du förbättra läsbarheten hos dina Excel-filer, anpassade till olika regionala preferenser.
 Som nästa steg kan du överväga att utforska andra formateringsfunktioner som Aspose.Cells erbjuder eller integrera det i större projekt som kräver avancerade funktioner för kalkylbladshantering.
 ## FAQ-sektion
-1. **Hur installerar jag Aspose.Cells för Java?**
-   - Lägg till beroendet via Maven eller Gradle som visas i installationsavsnittet.
-2. **Kan jag ändra avgränsare efter att jag skapat en arbetsbok?**
-   - Ja, du kan ställa in anpassade avgränsare när som helst innan du sparar din arbetsbok.
-3. **Vilka andra format kan jag spara min arbetsbok i?**
-   - Aspose.Cells stöder olika format, inklusive XLSX, CSV och PDF.
-4. **Finns det några begränsningar med den kostnadsfria provversionen av Aspose.Cells?**
-   - Den kostnadsfria provperioden kan ha vissa användningsbegränsningar; överväg att skaffa en tillfällig licens för fullständig åtkomst under utvärderingen.
-5. **Hur felsöker jag formateringsproblem i Excel-filer?**
-   - Se till att dina anpassade formatsträngar är korrekta och kontrollera om de överensstämmer med de regionala inställningar som slutanvändarna förväntar sig.
+
+**Hur installerar jag Aspose.Cells för Java?**  
+Lägg till beroendet via Maven eller Gradle som visas i installationsavsnittet.
+
+**Kan jag ändra avgränsare efter att jag skapat en arbetsbok?**  
+Ja, du kan ställa in anpassade avgränsare när som helst innan du sparar din arbetsbok.
+
+**Vilka andra format kan jag spara min arbetsbok i?**  
+Aspose.Cells stöder olika format, inklusive XLSX, CSV och PDF.
+
+**Finns det några begränsningar med den kostnadsfria provversionen av Aspose.Cells?**  
+Den kostnadsfria provperioden kan ha vissa användningsbegränsningar; överväg att skaffa en tillfällig licens för fullständig åtkomst under utvärderingen.
+
+**Hur felsöker jag formateringsproblem i Excel-filer?**  
+Se till att dina anpassade formatsträngar är korrekta och kontrollera om de överensstämmer med de regionala inställningar som slutanvändarna förväntar sig.
+
 ## Resurser
 För mer information kan du utforska dessa resurser:
 - [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/java/)

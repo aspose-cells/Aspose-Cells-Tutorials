@@ -165,20 +165,20 @@ En este tutorial, exploramos cómo usar Aspose.Cells para Java para convertir ar
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cuál es la versión mínima de Java requerida para Aspose.Cells?** 
-   Necesita al menos Java 8 para trabajar con Aspose.Cells para Java.
+**¿Cuál es la versión mínima de Java requerida para Aspose.Cells?**  
+Necesita al menos Java 8 para trabajar con Aspose.Cells para Java.
 
-2. **¿Cómo puedo manejar archivos grandes sin tener problemas de memoria?**
-   Optimice la configuración de JVM y considere dividir las tareas si es necesario.
+**¿Cómo puedo manejar archivos grandes sin tener problemas de memoria?**  
+Optimice la configuración de JVM y considere dividir las tareas si es necesario.
 
-3. **¿Puedo utilizar Aspose.Cells en un proyecto comercial?**
-   Sí, pero asegúrese de tener la licencia adecuada para acceder a todas las funciones.
+**¿Puedo utilizar Aspose.Cells en un proyecto comercial?**  
+Sí, pero asegúrese de tener la licencia adecuada para acceder a todas las funciones.
 
-4. **¿Qué pasa si mi archivo de Excel contiene imágenes? ¿Se conservarán en el PDF?**
-   Las imágenes se conservan durante la conversión; verifique la configuración para realizar ajustes de calidad de imagen.
+**¿Qué pasa si mi archivo de Excel contiene imágenes? ¿Se conservarán en el PDF?**  
+Las imágenes se conservan durante la conversión; verifique la configuración para realizar ajustes de calidad de imagen.
 
-5. **¿Cómo personalizo la orientación de la página al guardar como PDF?**
-   Utilice adicional `PdfSaveOptions` propiedades como `setPageOrientation()` para establecer la orientación deseada.
+**¿Cómo personalizo la orientación de la página al guardar como PDF?**  
+Utilice adicional `PdfSaveOptions` propiedades como `setPageOrientation()` para establecer la orientación deseada.
 
 ## Recursos
 - [Documentación de Aspose.Cells](https://reference.aspose.com/cells/java/)

@@ -120,16 +120,20 @@ Ya has aprendido a comprobar la versión de la biblioteca Aspose.Cells en una ap
 
 ## Sección de preguntas frecuentes
 
-1. **Y si `CellsHelper.getVersion()` devuelve nulo?**
-   - Asegúrese de que la biblioteca Aspose.Cells esté agregada correctamente a las dependencias de su proyecto y que no haya conflictos con otras bibliotecas.
-2. **¿Puedo utilizar este método en un entorno de producción?**
-   - Sí, verificar la versión puede ser parte de las rutinas de diagnóstico o registro de su aplicación.
-3. **¿Con qué frecuencia debo buscar actualizaciones en Aspose.Cells?**
-   - Se recomienda revisar periódicamente los nuevos lanzamientos para aprovechar las mejoras y las nuevas características.
-4. **¿Es necesario manejar excepciones al recuperar la versión de la biblioteca?**
-   - Es una buena práctica implementar el manejo de errores para que su aplicación sea más sólida.
-5. **¿Cuáles son las palabras clave de cola larga para Aspose.Cells en Java?**
-   - Considere frases como "implementar la verificación de versión de Aspose.Cells" o "administración de compatibilidad de Aspose.Cells".
+**Y si `CellsHelper.getVersion()` devuelve nulo?**  
+Asegúrese de que la biblioteca Aspose.Cells esté agregada correctamente a las dependencias de su proyecto y que no haya conflictos con otras bibliotecas.
+
+**¿Puedo utilizar este método en un entorno de producción?**  
+Sí, verificar la versión puede ser parte de las rutinas de diagnóstico o registro de su aplicación.
+
+**¿Con qué frecuencia debo buscar actualizaciones en Aspose.Cells?**  
+Se recomienda revisar periódicamente los nuevos lanzamientos para aprovechar las mejoras y las nuevas características.
+
+**¿Es necesario manejar excepciones al recuperar la versión de la biblioteca?**  
+Es una buena práctica implementar el manejo de errores para que su aplicación sea más sólida.
+
+**¿Cuáles son las palabras clave de cola larga para Aspose.Cells en Java?**  
+Considere frases como "implementar la verificación de versión de Aspose.Cells" o "administración de compatibilidad de Aspose.Cells".
 
 ## Recursos
 

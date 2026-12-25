@@ -134,16 +134,21 @@ Bây giờ, bạn đã nắm rõ cách chia cột văn bản bằng Aspose.Cells
 Hãy thử và xem chức năng này có thể hợp lý hóa các tác vụ xử lý dữ liệu của bạn như thế nào!
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể sử dụng dấu phẩy để phân cách không?**
-   - Vâng, chỉ cần thiết lập `opts.Separator = ',';` để phân tách bằng dấu phẩy.
-2. **Điều gì xảy ra nếu văn bản của tôi không có dấu phân cách?**
-   - Phương pháp này sẽ không tạo thêm cột cho các hàng thiếu dấu phân cách.
-3. **Có thể lưu ở định dạng khác ngoài XLSX không?**
-   - Có, Aspose.Cells hỗ trợ nhiều định dạng tệp; điều chỉnh `Save` phương pháp phù hợp.
-4. **Tôi phải xử lý lỗi trong quá trình chuyển đổi như thế nào?**
-   - Triển khai các khối try-catch xung quanh mã của bạn để quản lý các ngoại lệ một cách khéo léo.
-5. **Tính năng này có thể được sử dụng để xử lý dữ liệu thời gian thực không?**
-   - Mặc dù có thể thực hiện được, nhưng vẫn phải tính đến hiệu suất khi xử lý khối lượng dữ liệu lớn.
+
+**Tôi có thể sử dụng dấu phẩy để phân cách không?**  
+Vâng, chỉ cần thiết lập `opts.Separator = ',';` để phân tách bằng dấu phẩy.
+
+**Điều gì xảy ra nếu văn bản của tôi không có dấu phân cách?**  
+Phương pháp này sẽ không tạo thêm cột cho các hàng thiếu dấu phân cách.
+
+**Có thể lưu ở định dạng khác ngoài XLSX không?**  
+Có, Aspose.Cells hỗ trợ nhiều định dạng tệp; điều chỉnh `Save` phương pháp phù hợp.
+
+**Tôi phải xử lý lỗi trong quá trình chuyển đổi như thế nào?**  
+Triển khai các khối try-catch xung quanh mã của bạn để quản lý các ngoại lệ một cách khéo léo.
+
+**Tính năng này có thể được sử dụng để xử lý dữ liệu thời gian thực không?**  
+Mặc dù có thể thực hiện được, nhưng vẫn phải tính đến hiệu suất khi xử lý khối lượng dữ liệu lớn.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/)

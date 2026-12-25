@@ -136,20 +136,20 @@ Készen állsz mélyebbre merülni? Tekintsd meg az alábbi forrásokat tudásod
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells .NET-hez?**
-   - Egy hatékony függvénytár Excel-fájlok programozott kezeléséhez .NET környezetekben.
+**Mi az Aspose.Cells .NET-hez?**  
+Egy hatékony függvénytár Excel-fájlok programozott kezeléséhez .NET környezetekben.
 
-2. **Hogyan telepítsem az Aspose.Cells-t?**
-   - Használja a NuGet CLI-t vagy a csomagkezelőt a fent bemutatott módon.
+**Hogyan telepítsem az Aspose.Cells-t?**  
+Használja a NuGet CLI-t vagy a csomagkezelőt a fent bemutatott módon.
 
-3. **Használhatom az Aspose.Cells-t licenc vásárlása nélkül?**
-   - Igen, tesztelési célokra ingyenes próbaverzió keretében, de a hosszú távú használathoz megvásárolt licenc szükséges.
+**Használhatom az Aspose.Cells-t licenc vásárlása nélkül?**  
+Igen, tesztelési célokra ingyenes próbaverzió keretében, de a hosszú távú használathoz megvásárolt licenc szükséges.
 
-4. **Milyen gyakori problémák merülnek fel a szövegszélesség kiszámításakor?**
-   - A téves számítások elkerülése érdekében győződjön meg arról, hogy a betűtípus részletei és a cellatartalom helyesen van megadva.
+**Milyen gyakori problémák merülnek fel a szövegszélesség kiszámításakor?**  
+A téves számítások elkerülése érdekében győződjön meg arról, hogy a betűtípus részletei és a cellatartalom helyesen van megadva.
 
-5. **Hogyan optimalizálhatom a teljesítményt az Aspose.Cells segítségével?**
-   - Hatékony erőforrás-gazdálkodási gyakorlatokat alkalmazzon, és a műveleteket kötegelt formában kezelje.
+**Hogyan optimalizálhatom a teljesítményt az Aspose.Cells segítségével?**  
+Hatékony erőforrás-gazdálkodási gyakorlatokat alkalmazzon, és a műveleteket kötegelt formában kezelje.
 
 ## Erőforrás
 

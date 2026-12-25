@@ -174,16 +174,21 @@ Mengubah data sumber tabel pivot dengan Aspose.Cells dapat digunakan dalam berba
 Dalam panduan ini, Anda telah mempelajari cara mengubah data sumber tabel pivot menggunakan **Aspose.Cells untuk Java**Pendekatan ini memastikan semua konfigurasi tetap utuh saat memperbarui kumpulan data yang mendasarinya. Untuk eksplorasi lebih lanjut, pertimbangkan untuk bereksperimen dengan fitur lain yang ditawarkan oleh Aspose.Cells untuk memanfaatkan sepenuhnya kemampuannya dalam proyek Anda.
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells?**
-   - Aspose.Cells untuk Java adalah pustaka untuk mengelola file Excel secara terprogram tanpa perlu menginstal Microsoft Office.
-2. **Bisakah saya memperbarui beberapa tabel pivot sekaligus?**
-   - Ya, ulangi lembar kerja dan terapkan perubahan pada setiap tabel pivot sesuai kebutuhan.
-3. **Bagaimana cara menangani pengecualian saat menyimpan berkas?**
-   - Gunakan blok try-catch untuk mengelola pengecualian terkait IO atau format selama operasi penyimpanan.
-4. **Apa itu rentang bernama di Excel?**
-   - Rentang bernama memungkinkan Anda menentukan label untuk sel atau rentang sel tertentu, membuat rumus dan fungsi Anda lebih mudah dibaca.
-5. **Ingyenesen használható az Aspose.Cells?**
-   - Meskipun tersedia uji coba gratis, fitur lengkapnya memerlukan pembelian lisensi.
+
+**Mi az Aspose.Cells?**  
+Aspose.Cells untuk Java adalah pustaka untuk mengelola file Excel secara terprogram tanpa perlu menginstal Microsoft Office.
+
+**Bisakah saya memperbarui beberapa tabel pivot sekaligus?**  
+Ya, ulangi lembar kerja dan terapkan perubahan pada setiap tabel pivot sesuai kebutuhan.
+
+**Bagaimana cara menangani pengecualian saat menyimpan berkas?**  
+Gunakan blok try-catch untuk mengelola pengecualian terkait IO atau format selama operasi penyimpanan.
+
+**Apa itu rentang bernama di Excel?**  
+Rentang bernama memungkinkan Anda menentukan label untuk sel atau rentang sel tertentu, membuat rumus dan fungsi Anda lebih mudah dibaca.
+
+**Ingyenesen használható az Aspose.Cells?**  
+Meskipun tersedia uji coba gratis, fitur lengkapnya memerlukan pembelian lisensi.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

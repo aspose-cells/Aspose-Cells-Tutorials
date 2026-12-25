@@ -153,16 +153,20 @@ workbook.save(outputDir + "XAdESSignatureSupport_out.xlsx");
 
 ## 常见问题解答部分
 
-1. **Aspose.Cells for Java 用于什么？**
-   - Aspose.Cells for Java 是一个用于在 Java 应用程序中创建、修改和转换 Excel 文件的库。
-2. **如何为 Aspose.Cells 设置 Maven 依赖项？**
-   - 添加相关 `<dependency>` 进入你的 `pom.xml` 文件如上所示。
-3. **我可以使用 XAdES 一次签署多个文件吗？**
-   - 虽然本教程涵盖单个文档，但您可以将其扩展为使用循环和类似逻辑批量处理多个 Excel 文件。
-4. **我可以在哪里获得有关 Aspose.Cells 问题的支持？**
-   - 访问 [Aspose 论坛](https://forum.aspose.com/c/cells/9) 获得社区和官方支持。
-5. **使用 Aspose.Cells 需要付费吗？**
-   - 可以免费试用，但长期使用需要购买许可证或获取临时许可证。
+**Aspose.Cells for Java 用于什么？**  
+Aspose.Cells for Java 是一个用于在 Java 应用程序中创建、修改和转换 Excel 文件的库。
+
+**如何为 Aspose.Cells 设置 Maven 依赖项？**  
+添加相关 `<dependency>` 进入你的 `pom.xml` 文件如上所示。
+
+**我可以使用 XAdES 一次签署多个文件吗？**  
+虽然本教程涵盖单个文档，但您可以将其扩展为使用循环和类似逻辑批量处理多个 Excel 文件。
+
+**我可以在哪里获得有关 Aspose.Cells 问题的支持？**  
+访问 [Aspose 论坛](https://forum.aspose.com/c/cells/9) 获得社区和官方支持。
+
+**使用 Aspose.Cells 需要付费吗？**  
+可以免费试用，但长期使用需要购买许可证或获取临时许可证。
 
 ## 资源
 - 文档： [Aspose.Cells Java参考](https://reference.aspose.com/cells/java/)

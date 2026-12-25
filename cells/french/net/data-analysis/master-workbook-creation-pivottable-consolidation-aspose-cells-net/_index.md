@@ -169,20 +169,20 @@ Prêt à passer à la vitesse supérieure en matière d'automatisation Excel ? 
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Cells pour .NET ?**
-   - Une bibliothèque puissante pour gérer et automatiser les fichiers Excel dans les applications .NET.
+**Qu'est-ce qu'Aspose.Cells pour .NET ?**  
+Une bibliothèque puissante pour gérer et automatiser les fichiers Excel dans les applications .NET.
 
-2. **Comment appliquer différentes fonctions de consolidation dans un tableau croisé dynamique ?**
-   - Accéder au `DataFields` collection de votre tableau croisé dynamique et définissez la fonction souhaitée, telle que `ConsolidationFunction.Average`.
+**Comment appliquer différentes fonctions de consolidation dans un tableau croisé dynamique ?**  
+Accéder au `DataFields` collection de votre tableau croisé dynamique et définissez la fonction souhaitée, telle que `ConsolidationFunction.Average`.
 
-3. **Puis-je utiliser Aspose.Cells pour .NET avec d’autres langages de programmation ?**
-   - Oui, bien que ce didacticiel se concentre sur C#, Aspose.Cells est également disponible pour Java, Python et plus encore.
+**Puis-je utiliser Aspose.Cells pour .NET avec d’autres langages de programmation ?**  
+Oui, bien que ce didacticiel se concentre sur C#, Aspose.Cells est également disponible pour Java, Python et plus encore.
 
-4. **Quels sont les problèmes courants lors de la création de classeurs ?**
-   - Assurez-vous que les chemins d’accès aux fichiers sont corrects et gérez les exceptions liées aux autorisations d’accès aux fichiers.
+**Quels sont les problèmes courants lors de la création de classeurs ?**  
+Assurez-vous que les chemins d’accès aux fichiers sont corrects et gérez les exceptions liées aux autorisations d’accès aux fichiers.
 
-5. **Comment optimiser les performances d'Aspose.Cells dans mes applications ?**
-   - Gérez efficacement la mémoire en supprimant correctement les objets et traitez les données par lots gérables.
+**Comment optimiser les performances d'Aspose.Cells dans mes applications ?**  
+Gérez efficacement la mémoire en supprimant correctement les objets et traitez les données par lots gérables.
 
 ## Ressources
 - **Documentation:** [Documentation Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

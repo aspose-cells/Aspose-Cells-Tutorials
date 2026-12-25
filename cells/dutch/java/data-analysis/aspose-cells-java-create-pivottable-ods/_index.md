@@ -130,16 +130,21 @@ Je beheerst nu het maken en opslaan van een draaitabel met Aspose.Cells voor Jav
 - Ontdek extra mogelijkheden van Aspose.Cells, zoals diagrammen en opmaak.
 
 ## FAQ-sectie
-1. **Hoe installeer ik Aspose.Cells voor Java?**
-   - Gebruik Maven of Gradle om afhankelijkheden toe te voegen zoals beschreven in het installatiegedeelte.
-2. **Kan ik een gratis versie van Aspose.Cells gebruiken?**
-   - Ja, er is een proefversie beschikbaar met beperkte functionaliteit.
-3. **Welke bestandsformaten ondersteunt Aspose.Cells?**
-   - Het ondersteunt verschillende formaten, waaronder XLSX, CSV en ODS.
-4. **Is het mogelijk om grafieken te maken in Aspose.Cells?**
-   - Absoluut, Aspose.Cells biedt uitgebreide grafiekmogelijkheden.
-5. **Hoe kan ik de prestaties van grote datasets optimaliseren?**
-   - Optimaliseer het geheugengebruik door de levenscycli van objecten te beheren en efficiënte datastructuren te gebruiken.
+
+**Hoe installeer ik Aspose.Cells voor Java?**  
+Gebruik Maven of Gradle om afhankelijkheden toe te voegen zoals beschreven in het installatiegedeelte.
+
+**Kan ik een gratis versie van Aspose.Cells gebruiken?**  
+Ja, er is een proefversie beschikbaar met beperkte functionaliteit.
+
+**Welke bestandsformaten ondersteunt Aspose.Cells?**  
+Het ondersteunt verschillende formaten, waaronder XLSX, CSV en ODS.
+
+**Is het mogelijk om grafieken te maken in Aspose.Cells?**  
+Absoluut, Aspose.Cells biedt uitgebreide grafiekmogelijkheden.
+
+**Hoe kan ik de prestaties van grote datasets optimaliseren?**  
+Optimaliseer het geheugengebruik door de levenscycli van objecten te beheren en efficiënte datastructuren te gebruiken.
 
 ## Bronnen
 - [Aspose.Cells-documentatie](https://reference.aspose.com/cells/java/)

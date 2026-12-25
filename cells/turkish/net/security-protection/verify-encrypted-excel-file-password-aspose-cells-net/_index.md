@@ -169,20 +169,20 @@ Daha derine dalmaya hazır mısınız? Çözümü uygulamaya çalışın ve Aspo
 
 ## SSS Bölümü
 
-1. **Aspose.Cells for .NET nedir?**
-   - Geliştiricilerin .NET uygulamalarında Excel dosyalarını program aracılığıyla yönetmelerine olanak tanıyan güçlü bir kütüphanedir.
+**Aspose.Cells for .NET nedir?**  
+Geliştiricilerin .NET uygulamalarında Excel dosyalarını program aracılığıyla yönetmelerine olanak tanıyan güçlü bir kütüphanedir.
 
-2. **Aspose.Cells'i herhangi bir .NET sürümüyle kullanabilir miyim?**
-   - Evet, 4.5'ten itibaren hem .NET Framework hem de .NET Core sürümlerini destekliyor.
+**Aspose.Cells'i herhangi bir .NET sürümüyle kullanabilir miyim?**  
+Evet, 4.5'ten itibaren hem .NET Framework hem de .NET Core sürümlerini destekliyor.
 
-3. **Şifreleri doğrularken istisnaları nasıl ele alırım?**
-   - Hatalı yollar veya geçersiz parolalar gibi hataları zarif bir şekilde yönetmek için try-catch bloklarını kullanın.
+**Şifreleri doğrularken istisnaları nasıl ele alırım?**  
+Hatalı yollar veya geçersiz parolalar gibi hataları zarif bir şekilde yönetmek için try-catch bloklarını kullanın.
 
-4. **Dosya akışı yönetimiyle ilgili bazı yaygın sorunlar nelerdir?**
-   - Akışların düzgün bir şekilde kapatılmaması kaynak sızıntılarına ve veri bozulmasına yol açabilir.
+**Dosya akışı yönetimiyle ilgili bazı yaygın sorunlar nelerdir?**  
+Akışların düzgün bir şekilde kapatılmaması kaynak sızıntılarına ve veri bozulmasına yol açabilir.
 
-5. **İşleyebileceğim Excel dosyalarının boyutunda bir sınır var mı?**
-   - Aspose.Cells büyük dosyaları desteklerken, performans sistem kaynaklarına bağlı olarak değişebilir.
+**İşleyebileceğim Excel dosyalarının boyutunda bir sınır var mı?**  
+Aspose.Cells büyük dosyaları desteklerken, performans sistem kaynaklarına bağlı olarak değişebilir.
 
 ## Kaynaklar
 

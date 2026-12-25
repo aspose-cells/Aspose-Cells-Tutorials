@@ -162,20 +162,20 @@ Pronto para levar suas habilidades ao próximo nível? Experimente implementar e
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.Cells para Java?**
-   - Uma API robusta que permite aos desenvolvedores criar, modificar e converter arquivos do Excel programaticamente sem precisar instalar o Microsoft Office.
+**O que é Aspose.Cells para Java?**  
+Uma API robusta que permite aos desenvolvedores criar, modificar e converter arquivos do Excel programaticamente sem precisar instalar o Microsoft Office.
 
-2. **Como obtenho uma licença de teste gratuita para o Aspose.Cells?**
-   - Você pode solicitar uma licença temporária [aqui](https://purchase.aspose.com/temporary-license/) para explorar todos os recursos do Aspose.Cells.
+**Como obtenho uma licença de teste gratuita para o Aspose.Cells?**  
+Você pode solicitar uma licença temporária [aqui](https://purchase.aspose.com/temporary-license/) para explorar todos os recursos do Aspose.Cells.
 
-3. **Posso usar o Aspose.Cells com outras linguagens de programação?**
-   - Sim, a Aspose oferece bibliotecas para .NET, C++ e mais, permitindo integração entre diferentes pilhas de tecnologia.
+**Posso usar o Aspose.Cells com outras linguagens de programação?**  
+Sim, a Aspose oferece bibliotecas para .NET, C++ e mais, permitindo integração entre diferentes pilhas de tecnologia.
 
-4. **Quais são alguns problemas comuns ao definir tamanhos de fonte no Excel usando Java?**
-   - Os desafios comuns incluem versões ou caminhos de biblioteca incorretos. Certifique-se de que todas as dependências estejam atualizadas e configuradas corretamente.
+**Quais são alguns problemas comuns ao definir tamanhos de fonte no Excel usando Java?**  
+Os desafios comuns incluem versões ou caminhos de biblioteca incorretos. Certifique-se de que todas as dependências estejam atualizadas e configuradas corretamente.
 
-5. **Onde posso encontrar tutoriais mais avançados sobre Aspose.Cells para Java?**
-   - O site de documentação oficial fornece guias e exemplos abrangentes: [Documentação Aspose](https://reference.aspose.com/cells/java/).
+**Onde posso encontrar tutoriais mais avançados sobre Aspose.Cells para Java?**  
+O site de documentação oficial fornece guias e exemplos abrangentes: [Documentação Aspose](https://reference.aspose.com/cells/java/).
 
 ## Recursos
 - **Documentação:** Explore referências detalhadas de API em [Documentação Java do Aspose.Cells](https://reference.aspose.com/cells/java/).

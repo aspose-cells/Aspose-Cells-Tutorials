@@ -164,20 +164,20 @@ Sẵn sàng triển khai? Hãy bắt đầu bằng cách thiết lập môi trư
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Cells dành cho Java là gì?**
-   - Đây là một thư viện mạnh mẽ được sử dụng để tạo, sửa đổi và chuyển đổi các tệp Excel theo cách lập trình.
+**Aspose.Cells dành cho Java là gì?**  
+Đây là một thư viện mạnh mẽ được sử dụng để tạo, sửa đổi và chuyển đổi các tệp Excel theo cách lập trình.
 
-2. **Làm thế nào để tôi có được giấy phép sử dụng Aspose.Cells?**
-   - Bạn có thể mua bản dùng thử miễn phí hoặc mua giấy phép đầy đủ từ [Trang web Aspose](https://purchase.aspose.com/buy).
+**Làm thế nào để tôi có được giấy phép sử dụng Aspose.Cells?**  
+Bạn có thể mua bản dùng thử miễn phí hoặc mua giấy phép đầy đủ từ [Trang web Aspose](https://purchase.aspose.com/buy).
 
-3. **Tôi có thể sử dụng phông chữ tùy chỉnh trong mọi loại tài liệu Excel không?**
-   - Có, phông chữ tùy chỉnh có thể được áp dụng cho nhiều loại tài liệu khác nhau miễn là chúng được Aspose.Cells hỗ trợ.
+**Tôi có thể sử dụng phông chữ tùy chỉnh trong mọi loại tài liệu Excel không?**  
+Có, phông chữ tùy chỉnh có thể được áp dụng cho nhiều loại tài liệu khác nhau miễn là chúng được Aspose.Cells hỗ trợ.
 
-4. **Tôi phải làm gì nếu phông chữ không hiển thị đúng?**
-   - Đảm bảo đường dẫn tệp phông chữ là chính xác và ứng dụng của bạn có thể truy cập được.
+**Tôi phải làm gì nếu phông chữ không hiển thị đúng?**  
+Đảm bảo đường dẫn tệp phông chữ là chính xác và ứng dụng của bạn có thể truy cập được.
 
-5. **Có giới hạn nào về số lượng phông chữ tùy chỉnh mà tôi có thể sử dụng không?**
-   - Mặc dù không có giới hạn rõ ràng, hãy lưu ý đến tài nguyên hệ thống khi sử dụng nhiều tệp phông chữ hoặc tệp phông chữ lớn.
+**Có giới hạn nào về số lượng phông chữ tùy chỉnh mà tôi có thể sử dụng không?**  
+Mặc dù không có giới hạn rõ ràng, hãy lưu ý đến tài nguyên hệ thống khi sử dụng nhiều tệp phông chữ hoặc tệp phông chữ lớn.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/java/)

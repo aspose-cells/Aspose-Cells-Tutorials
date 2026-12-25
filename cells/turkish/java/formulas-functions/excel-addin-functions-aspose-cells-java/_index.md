@@ -178,20 +178,20 @@ Aspose.Cells'in sunduğu diğer özellikleri keşfedin veya kapsamlı çözümle
 
 ## SSS Bölümü
 
-1. **Aspose.Cells'i kullanmak için ön koşullar nelerdir?**
-   - Çalışan bir Java ortamı ve temel Excel işlemleri bilgisi gereklidir.
+**Aspose.Cells'i kullanmak için ön koşullar nelerdir?**  
+Çalışan bir Java ortamı ve temel Excel işlemleri bilgisi gereklidir.
 
-2. **Bir eklenti fonksiyonunu kaydederken oluşan hataları nasıl hallederim?**
-   - Dosya yolunun doğru olduğundan ve fonksiyon adlarının eklentinizdekilerle tam olarak eşleştiğinden emin olun.
+**Bir eklenti fonksiyonunu kaydederken oluşan hataları nasıl hallederim?**  
+Dosya yolunun doğru olduğundan ve fonksiyon adlarının eklentinizdekilerle tam olarak eşleştiğinden emin olun.
 
-3. **Bu özelliği .NET projelerimde de kullanabilir miyim?**
-   - Bu eğitim Aspose.Cells for Java'ya odaklanmıştır; ancak benzer işlevsellik Aspose.Cells for .NET'te de mevcuttur.
+**Bu özelliği .NET projelerimde de kullanabilir miyim?**  
+Bu eğitim Aspose.Cells for Java'ya odaklanmıştır; ancak benzer işlevsellik Aspose.Cells for .NET'te de mevcuttur.
 
-4. **Excel fonksiyonlarının Java'da kullanımına ilişkin daha fazla örneği nerede bulabilirim?**
-   - The [Aspose belgeleri](https://reference.aspose.com/cells/java/) kapsamlı kılavuzlar ve kod örnekleri sunar.
+**Excel fonksiyonlarının Java'da kullanımına ilişkin daha fazla örneği nerede bulabilirim?**  
+The [Aspose belgeleri](https://reference.aspose.com/cells/java/) kapsamlı kılavuzlar ve kod örnekleri sunar.
 
-5. **Fonksiyon beklendiği gibi çalışmazsa ne yapmalıyım?**
-   - Formül sözdiziminizi iki kez kontrol edin, eklentinin doğru şekilde yüklendiğinden emin olun ve olabilecek herhangi bir bağımlılığı doğrulayın.
+**Fonksiyon beklendiği gibi çalışmazsa ne yapmalıyım?**  
+Formül sözdiziminizi iki kez kontrol edin, eklentinin doğru şekilde yüklendiğinden emin olun ve olabilecek herhangi bir bağımlılığı doğrulayın.
 
 ## Kaynaklar
 

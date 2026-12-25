@@ -168,20 +168,20 @@ Gotowy na udoskonalenie swoich przepływów pracy w programie Excel? Spróbuj wd
 
 ## Sekcja FAQ
 
-1. **Jaka jest najnowsza wersja Aspose.Cells dla Java?**
-   - Obecna stabilna wersja to 25.3, ale zawsze sprawdzaj [Strona internetowa Aspose](https://releases.aspose.com/cells/java/) aby uzyskać aktualizacje.
+**Jaka jest najnowsza wersja Aspose.Cells dla Java?**  
+Obecna stabilna wersja to 25.3, ale zawsze sprawdzaj [Strona internetowa Aspose](https://releases.aspose.com/cells/java/) aby uzyskać aktualizacje.
 
-2. **Jak rozwiązać problemy z licencjonowaniem Aspose.Cells?**
-   - Upewnij się, że plik licencji jest poprawnie skonfigurowany w Twoim projekcie. Odwiedź [strona licencji](https://purchase.aspose.com/temporary-license/) jeśli potrzebujesz rozwiązania tymczasowego lub stałego.
+**Jak rozwiązać problemy z licencjonowaniem Aspose.Cells?**  
+Upewnij się, że plik licencji jest poprawnie skonfigurowany w Twoim projekcie. Odwiedź [strona licencji](https://purchase.aspose.com/temporary-license/) jeśli potrzebujesz rozwiązania tymczasowego lub stałego.
 
-3. **Czy mogę zastosować wiele stylów do jednego zakresu komórek?**
-   - Tak, utwórz i skonfiguruj dodatkowe `Style` obiekty w razie potrzeby przed ich zastosowaniem za pomocą `applyStyle()`.
+**Czy mogę zastosować wiele stylów do jednego zakresu komórek?**  
+Tak, utwórz i skonfiguruj dodatkowe `Style` obiekty w razie potrzeby przed ich zastosowaniem za pomocą `applyStyle()`.
 
-4. **Jakie są konsekwencje wydajnościowe stylizowania dużych plików Excela?**
-   - Należy pamiętać o wykorzystaniu pamięci; należy rozważyć przetwarzanie dużych zestawów danych w blokach lub optymalizację zarządzania zasobami za pomocą metod takich jak `Workbook.dispose()`.
+**Jakie są konsekwencje wydajnościowe stylizowania dużych plików Excela?**  
+Należy pamiętać o wykorzystaniu pamięci; należy rozważyć przetwarzanie dużych zestawów danych w blokach lub optymalizację zarządzania zasobami za pomocą metod takich jak `Workbook.dispose()`.
 
-5. **Czy Aspose.Cells Java nadaje się do zastosowań komercyjnych?**
-   - Zdecydowanie, jest szeroko stosowany w środowiskach korporacyjnych ze względu na solidne funkcje i niezawodną wydajność. Aby uzyskać szczegółowe informacje o licencjonowaniu, odwiedź [Strona zakupu Aspose](https://purchase.aspose.com/buy).
+**Czy Aspose.Cells Java nadaje się do zastosowań komercyjnych?**  
+Zdecydowanie, jest szeroko stosowany w środowiskach korporacyjnych ze względu na solidne funkcje i niezawodną wydajność. Aby uzyskać szczegółowe informacje o licencjonowaniu, odwiedź [Strona zakupu Aspose](https://purchase.aspose.com/buy).
 
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja Aspose Cells](https://reference.aspose.com/cells/java/)

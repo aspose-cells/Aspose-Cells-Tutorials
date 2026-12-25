@@ -162,16 +162,20 @@ Implement this solution in your next project to streamline document processing t
 
 ## FAQ Section
 
-1. **How do I apply subscript formatting?**
-   - Similar to superscript, set `font.setSubscript(true)` on the cell's font style.
-2. **Can I change font size and color along with superscript?**
-   - Yes, modify other properties of the `Font` object such as `setSize()` or `setColor()` before setting the style.
-3. **What if my workbook isn't saving correctly?**
-   - Ensure you have write permissions for the directory where your application is attempting to save the file.
-4. **How can I apply superscript to a range of cells?**
-   - Iterate over the desired cell range and apply the styling individually.
-5. **Is Aspose.Cells free?**
-   - It offers a free trial with limitations. For full access, consider purchasing a license.
+**How do I apply subscript formatting?**  
+Similar to superscript, set `font.setSubscript(true)` on the cell's font style.
+
+**Can I change font size and color along with superscript?**  
+Yes, modify other properties of the `Font` object such as `setSize()` or `setColor()` before setting the style.
+
+**What if my workbook isn't saving correctly?**  
+Ensure you have write permissions for the directory where your application is attempting to save the file.
+
+**How can I apply superscript to a range of cells?**  
+Iterate over the desired cell range and apply the styling individually.
+
+**Is Aspose.Cells free?**  
+It offers a free trial with limitations. For full access, consider purchasing a license.
 
 ## Resources
 

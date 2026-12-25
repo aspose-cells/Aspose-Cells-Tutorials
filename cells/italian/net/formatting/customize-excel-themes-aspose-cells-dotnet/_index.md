@@ -131,16 +131,21 @@ Seguendo questo tutorial, hai imparato a personalizzare i temi di Excel utilizza
 
 ## Sezione FAQ
 ### Domande frequenti
-1. **Qual è il numero massimo di colori che posso utilizzare in un tema personalizzato?**
-   - Un tema può utilizzare fino a 12 colori specifici, come definito dalla struttura del tema di Excel.
-2. **Posso applicare temi a più fogli di lavoro all'interno di un file Excel?**
-   - Sì, puoi definire e applicare temi a tutti i fogli della cartella di lavoro.
-3. **Come posso aggiornare un tema esistente con nuovi colori?**
-   - Ridefinisci la tua gamma di colori e chiama `CustomTheme` di nuovo sul tuo quaderno di lavoro.
-4. **Ci sono limitazioni quando si utilizza Aspose.Cells per .NET?**
-   - Sebbene potente, le prestazioni possono variare in base alle risorse del sistema e alla complessità dei file.
-5. **Dove posso ottenere supporto se riscontro problemi?**
-   - Visita il [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9) per assistenza.
+
+**Qual è il numero massimo di colori che posso utilizzare in un tema personalizzato?**  
+Un tema può utilizzare fino a 12 colori specifici, come definito dalla struttura del tema di Excel.
+
+**Posso applicare temi a più fogli di lavoro all'interno di un file Excel?**  
+Sì, puoi definire e applicare temi a tutti i fogli della cartella di lavoro.
+
+**Come posso aggiornare un tema esistente con nuovi colori?**  
+Ridefinisci la tua gamma di colori e chiama `CustomTheme` di nuovo sul tuo quaderno di lavoro.
+
+**Ci sono limitazioni quando si utilizza Aspose.Cells per .NET?**  
+Sebbene potente, le prestazioni possono variare in base alle risorse del sistema e alla complessità dei file.
+
+**Dove posso ottenere supporto se riscontro problemi?**  
+Visita il [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9) per assistenza.
 
 ## Risorse
 - **Documentazione:** Esplora le guide dettagliate su [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/net/)

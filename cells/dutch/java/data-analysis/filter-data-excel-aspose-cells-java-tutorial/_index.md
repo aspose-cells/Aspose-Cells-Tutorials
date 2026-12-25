@@ -128,16 +128,21 @@ Je zou nu een goed begrip moeten hebben van hoe je Excel-gegevens kunt filteren 
 **Volgende stappen**: Probeer deze oplossing in uw eigen project uit en ervaar zelf de voordelen!
 
 ## FAQ-sectie
-1. **Kan ik Excel-bestanden zonder grafieken laden met Aspose.Cells?**
-   Ja, door het instellen van passende `LoadDataFilterOptions`.
-2. **In welke formaten kan ik mijn werkmap opslaan?**
-   Formaten zoals PDF, XLSX en CSV worden ondersteund.
-3. **Is Aspose.Cells gratis te gebruiken?**
-   Er is een proefperiode beschikbaar; voor volledige toegang is een aankoop vereist.
-4. **Hoe kan ik grote Excel-bestanden efficiënt verwerken?**
-   Gebruik filters om alleen de benodigde delen van de werkmap te laden.
-5. **Kan deze aanpak worden gebruikt in webapplicaties?**
-   Absoluut! Het is ideaal voor het selectief laden van gegevens voordat ze op webpagina's worden weergegeven.
+
+**Kan ik Excel-bestanden zonder grafieken laden met Aspose.Cells?**  
+Ja, door het instellen van passende `LoadDataFilterOptions`.
+
+**In welke formaten kan ik mijn werkmap opslaan?**  
+Formaten zoals PDF, XLSX en CSV worden ondersteund.
+
+**Is Aspose.Cells gratis te gebruiken?**  
+Er is een proefperiode beschikbaar; voor volledige toegang is een aankoop vereist.
+
+**Hoe kan ik grote Excel-bestanden efficiënt verwerken?**  
+Gebruik filters om alleen de benodigde delen van de werkmap te laden.
+
+**Kan deze aanpak worden gebruikt in webapplicaties?**  
+Absoluut! Het is ideaal voor het selectief laden van gegevens voordat ze op webpagina's worden weergegeven.
 
 ## Bronnen
 - [Aspose.Cells-documentatie](https://reference.aspose.com/cells/java/)

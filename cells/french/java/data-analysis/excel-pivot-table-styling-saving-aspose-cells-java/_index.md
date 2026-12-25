@@ -186,16 +186,20 @@ Grâce à ce tutoriel, vous avez appris à créer, charger et manipuler efficace
 
 ## Section FAQ
 
-1. **Puis-je styliser plusieurs tableaux croisés dynamiques à la fois ?**
-   - Oui, parcourez tous les tableaux croisés dynamiques d’une feuille de calcul et appliquez les styles selon vos besoins.
-2. **Comment gérer des classeurs volumineux sans problèmes de performances ?**
-   - Optimisez en traitant les données en segments plus petits ou en utilisant des fonctionnalités telles que le streaming pour réduire l'empreinte mémoire.
-3. **Est-il possible de personnaliser les styles de police ainsi que les couleurs d'arrière-plan ?**
-   - Absolument, Aspose.Cells permet un style complet, y compris les polices, les bordures et bien plus encore.
-4. **Que faire si le nom de la feuille de calcul contient des caractères spéciaux ?**
-   - Assurez-vous que votre code gère correctement ces cas en utilisant des techniques d'échappement ou de codage de chaîne appropriées.
-5. **Puis-je rétablir le style d’origine d’un tableau croisé dynamique après avoir appliqué des modifications ?**
-   - La restauration des styles nécessite de stocker l'état d'origine avant d'effectuer des modifications, puis de le restaurer si nécessaire.
+**Puis-je styliser plusieurs tableaux croisés dynamiques à la fois ?**  
+Oui, parcourez tous les tableaux croisés dynamiques d’une feuille de calcul et appliquez les styles selon vos besoins.
+
+**Comment gérer des classeurs volumineux sans problèmes de performances ?**  
+Optimisez en traitant les données en segments plus petits ou en utilisant des fonctionnalités telles que le streaming pour réduire l'empreinte mémoire.
+
+**Est-il possible de personnaliser les styles de police ainsi que les couleurs d'arrière-plan ?**  
+Absolument, Aspose.Cells permet un style complet, y compris les polices, les bordures et bien plus encore.
+
+**Que faire si le nom de la feuille de calcul contient des caractères spéciaux ?**  
+Assurez-vous que votre code gère correctement ces cas en utilisant des techniques d'échappement ou de codage de chaîne appropriées.
+
+**Puis-je rétablir le style d’origine d’un tableau croisé dynamique après avoir appliqué des modifications ?**  
+La restauration des styles nécessite de stocker l'état d'origine avant d'effectuer des modifications, puis de le restaurer si nécessaire.
 
 ## Ressources
 - [Documentation Java d'Aspose.Cells](https://reference.aspose.com/cells/java/)

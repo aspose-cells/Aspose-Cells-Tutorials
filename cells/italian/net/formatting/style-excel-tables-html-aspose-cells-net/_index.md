@@ -108,16 +108,21 @@ Questo tutorial ti ha mostrato come utilizzare Aspose.Cells per .NET per formatt
 - Esplora altre funzionalità come la creazione di grafici o tabelle pivot.
 
 ## Sezione FAQ
-1. **Come posso modificare gli stili di tabella per più celle?**
-   - Utilizzare un ciclo per scorrere l'intervallo di celle desiderato e applicare gli stili a livello di programmazione.
-2. **Posso utilizzare Aspose.Cells senza acquistare una licenza?**
-   - Sì, puoi provarne le funzionalità con una licenza di prova temporanea.
-3. **Quali formati di file sono supportati da Aspose.Cells per la conversione?**
-   - Supporta formati Excel come XLSX, XLS e CSV, tra gli altri.
-4. **Come posso gestire in modo efficiente set di dati di grandi dimensioni in Aspose.Cells?**
-   - Utilizzare tecniche di gestione della memoria e ottimizzare la logica di elaborazione dei dati.
-5. **Dove posso trovare altre risorse su Aspose.Cells?**
-   - Visita il [Documentazione di Aspose](https://reference.aspose.com/cells/net/) per guide ed esempi completi.
+
+**Come posso modificare gli stili di tabella per più celle?**  
+Utilizzare un ciclo per scorrere l'intervallo di celle desiderato e applicare gli stili a livello di programmazione.
+
+**Posso utilizzare Aspose.Cells senza acquistare una licenza?**  
+Sì, puoi provarne le funzionalità con una licenza di prova temporanea.
+
+**Quali formati di file sono supportati da Aspose.Cells per la conversione?**  
+Supporta formati Excel come XLSX, XLS e CSV, tra gli altri.
+
+**Come posso gestire in modo efficiente set di dati di grandi dimensioni in Aspose.Cells?**  
+Utilizzare tecniche di gestione della memoria e ottimizzare la logica di elaborazione dei dati.
+
+**Dove posso trovare altre risorse su Aspose.Cells?**  
+Visita il [Documentazione di Aspose](https://reference.aspose.com/cells/net/) per guide ed esempi completi.
 
 ## Risorse
 - Documentazione: [Riferimento Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

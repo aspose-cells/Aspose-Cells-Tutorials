@@ -160,20 +160,20 @@ Sie haben nun gelernt, wie Sie mit Aspose.Cells für .NET einen Zellbereich erst
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Cells für .NET?**
-   - Eine Bibliothek, mit der Sie Excel-Dateien mit C# programmgesteuert erstellen, ändern und formatieren können.
+**Was ist Aspose.Cells für .NET?**  
+Eine Bibliothek, mit der Sie Excel-Dateien mit C# programmgesteuert erstellen, ändern und formatieren können.
 
-2. **Wie installiere ich Aspose.Cells?**
-   - Verwenden Sie die .NET-CLI oder den Paket-Manager, wie im Abschnitt „Setup“ beschrieben.
+**Wie installiere ich Aspose.Cells?**  
+Verwenden Sie die .NET-CLI oder den Paket-Manager, wie im Abschnitt „Setup“ beschrieben.
 
-3. **Kann ich auf unterschiedliche Zellen unterschiedliche Stile anwenden?**
-   - Ja, durch die Erstellung mehrerer `Style` Objekte und deren individuelle Anwendung.
+**Kann ich auf unterschiedliche Zellen unterschiedliche Stile anwenden?**  
+Ja, durch die Erstellung mehrerer `Style` Objekte und deren individuelle Anwendung.
 
-4. **Welche häufigen Probleme treten beim Formatieren von Excel-Zellen mit Aspose.Cells auf?**
-   - Zu den häufigsten Problemen zählen falsche Bereichsdefinitionen oder fehlende Stilflags für bestimmte Attribute.
+**Welche häufigen Probleme treten beim Formatieren von Excel-Zellen mit Aspose.Cells auf?**  
+Zu den häufigsten Problemen zählen falsche Bereichsdefinitionen oder fehlende Stilflags für bestimmte Attribute.
 
-5. **Wo kann ich bei Bedarf weitere Hilfe erhalten?**
-   - Besuchen Sie die [Aspose-Forum](https://forum.aspose.com/c/cells/9) für Support und weitere Fragen.
+**Wo kann ich bei Bedarf weitere Hilfe erhalten?**  
+Besuchen Sie die [Aspose-Forum](https://forum.aspose.com/c/cells/9) für Support und weitere Fragen.
 
 ## Ressourcen
 

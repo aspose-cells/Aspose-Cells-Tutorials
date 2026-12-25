@@ -130,16 +130,22 @@ Teraz wiesz, jak zarządzać skoroszytami programu Excel za pomocą Aspose.Cells
 - Spróbuj wdrożyć rozwiązania dostosowane do potrzeb Twojej firmy.
 Gotowy, aby przenieść swoje umiejętności zarządzania Excelem na wyższy poziom? Zacznij eksperymentować z Aspose.Cells już dziś!
 ## Sekcja FAQ
-1. **Do czego służy Aspose.Cells for .NET?**
-   - To potężna biblioteka umożliwiająca programowe tworzenie, modyfikowanie i zapisywanie plików Excel w aplikacjach .NET.
-2. **Czy mogę używać Aspose.Cells za darmo?**
-   - Możesz zacząć od [bezpłatny okres próbny](https://releases.aspose.com/cells/net/), który obejmuje tymczasowy dostęp do wszystkich funkcji.
-3. **Jak zapisać plik Excela w formacie SVG za pomocą Aspose.Cells?**
-   - Użyj `Save` metoda z `.svg` format, określając tylko aktywny arkusz kalkulacyjny do renderowania.
-4. **Jakie są typowe przypadki użycia Aspose.Cells w aplikacjach biznesowych?**
-   - Automatyczne raportowanie danych, generowanie arkuszy kalkulacyjnych na podstawie dynamicznych danych wejściowych i transformacja danych na dużą skalę.
-5. **Gdzie mogę znaleźć pomoc, jeśli napotkam problemy?**
-   - Sprawdź [Forum Aspose](https://forum.aspose.com/c/cells/9) Jeśli potrzebujesz wsparcia ze strony społeczności, skontaktuj się bezpośrednio z pomocą techniczną Aspose.
+
+**Do czego służy Aspose.Cells for .NET?**  
+To potężna biblioteka umożliwiająca programowe tworzenie, modyfikowanie i zapisywanie plików Excel w aplikacjach .NET.
+
+**Czy mogę używać Aspose.Cells za darmo?**  
+Możesz zacząć od [bezpłatny okres próbny](https://releases.aspose.com/cells/net/), który obejmuje tymczasowy dostęp do wszystkich funkcji.
+
+**Jak zapisać plik Excela w formacie SVG za pomocą Aspose.Cells?**  
+Użyj `Save` metoda z `.svg` format, określając tylko aktywny arkusz kalkulacyjny do renderowania.
+
+**Jakie są typowe przypadki użycia Aspose.Cells w aplikacjach biznesowych?**  
+Automatyczne raportowanie danych, generowanie arkuszy kalkulacyjnych na podstawie dynamicznych danych wejściowych i transformacja danych na dużą skalę.
+
+**Gdzie mogę znaleźć pomoc, jeśli napotkam problemy?**  
+Sprawdź [Forum Aspose](https://forum.aspose.com/c/cells/9) Jeśli potrzebujesz wsparcia ze strony społeczności, skontaktuj się bezpośrednio z pomocą techniczną Aspose.
+
 ## Zasoby
 - **Dokumentacja:** [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/)
 - **Pobierz bibliotekę:** [Wydania Aspose](https://releases.aspose.com/cells/net/)

@@ -153,16 +153,22 @@ Anda kini telah menguasai penambahan pemisah halaman di buku kerja Excel menggun
 Jelajahi lebih jauh dengan bereksperimen dengan fitur lain yang ditawarkan oleh Aspose.Cells, seperti manipulasi bagan atau perhitungan rumus yang rumit.
 **Cselekvésre ösztönzés**:Coba terapkan solusi ini dalam proyek Anda untuk melihat perbedaan yang ditimbulkannya!
 ## GYIK szekció
-1. **Mi az Aspose.Cells .NET-hez?**
-   - Pustaka hebat yang menyediakan kemampuan manajemen berkas Excel komprehensif dalam aplikasi .NET.
-2. **Bagaimana cara memperoleh lisensi untuk Aspose.Cells?**
-   - Dapatkan uji coba gratis atau beli lisensi melalui tautan yang disediakan di bagian sumber daya.
-3. **Dapatkah saya menggunakan Aspose.Cells dengan versi .NET yang berbeda?**
-   - Ya, ini mendukung aplikasi .NET Framework dan .NET Core.
-4. **Apa saja masalah umum saat menambahkan jeda halaman?**
-   - Referensi sel yang salah atau kurangnya izin dalam direktori keluaran dapat menyebabkan kesalahan.
-5. **Bagaimana cara mengoptimalkan kinerja menggunakan Aspose.Cells?**
-   - Manfaatkan praktik manajemen memori, minimalkan ukuran file dengan hanya menyimpan data yang diperlukan, dan gunakan operasi massal jika memungkinkan.
+
+**Mi az Aspose.Cells .NET-hez?**  
+Pustaka hebat yang menyediakan kemampuan manajemen berkas Excel komprehensif dalam aplikasi .NET.
+
+**Bagaimana cara memperoleh lisensi untuk Aspose.Cells?**  
+Dapatkan uji coba gratis atau beli lisensi melalui tautan yang disediakan di bagian sumber daya.
+
+**Dapatkah saya menggunakan Aspose.Cells dengan versi .NET yang berbeda?**  
+Ya, ini mendukung aplikasi .NET Framework dan .NET Core.
+
+**Apa saja masalah umum saat menambahkan jeda halaman?**  
+Referensi sel yang salah atau kurangnya izin dalam direktori keluaran dapat menyebabkan kesalahan.
+
+**Bagaimana cara mengoptimalkan kinerja menggunakan Aspose.Cells?**  
+Manfaatkan praktik manajemen memori, minimalkan ukuran file dengan hanya menyimpan data yang diperlukan, dan gunakan operasi massal jika memungkinkan.
+
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/net/)
 - [Aspose.Cells letöltése .NET-hez](https://releases.aspose.com/cells/net/)

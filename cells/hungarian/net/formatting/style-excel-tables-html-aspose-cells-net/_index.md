@@ -108,16 +108,21 @@ Ez az oktatóanyag bemutatta, hogyan használhatod az Aspose.Cells for .NET-et E
 - Fedezzen fel más funkciókat, például diagramokat vagy pivot táblázatokat.
 
 ## GYIK szekció
-1. **Hogyan módosíthatom a táblázatstílusokat több cellához?**
-   - Használjon ciklust a kívánt cellatartományon való iterációhoz, és programozottan alkalmazzon stílusokat.
-2. **Használhatom az Aspose.Cells-t licenc vásárlása nélkül?**
-   - Igen, kipróbálhatja a funkcióit egy ideiglenes próbalicenccel.
-3. **Milyen fájlformátumokat támogat az Aspose.Cells konverzióhoz?**
-   - Támogatja az olyan Excel formátumokat, mint az XLSX, XLS és CSV.
-4. **Hogyan kezelhetek nagy adathalmazokat hatékonyan az Aspose.Cells-ben?**
-   - Használjon memóriakezelési technikákat és optimalizálja az adatfeldolgozási logikát.
-5. **Hol találok további forrásokat az Aspose.Cells-szel kapcsolatban?**
-   - Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/net/) átfogó útmutatókért és példákért.
+
+**Hogyan módosíthatom a táblázatstílusokat több cellához?**  
+Használjon ciklust a kívánt cellatartományon való iterációhoz, és programozottan alkalmazzon stílusokat.
+
+**Használhatom az Aspose.Cells-t licenc vásárlása nélkül?**  
+Igen, kipróbálhatja a funkcióit egy ideiglenes próbalicenccel.
+
+**Milyen fájlformátumokat támogat az Aspose.Cells konverzióhoz?**  
+Támogatja az olyan Excel formátumokat, mint az XLSX, XLS és CSV.
+
+**Hogyan kezelhetek nagy adathalmazokat hatékonyan az Aspose.Cells-ben?**  
+Használjon memóriakezelési technikákat és optimalizálja az adatfeldolgozási logikát.
+
+**Hol találok további forrásokat az Aspose.Cells-szel kapcsolatban?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/net/) átfogó útmutatókért és példákért.
 
 ## Erőforrás
 - Dokumentáció: [Aspose.Cells .NET referencia](https://reference.aspose.com/cells/net/)

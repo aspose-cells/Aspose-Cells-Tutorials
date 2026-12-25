@@ -150,20 +150,21 @@ Anda telah berhasil mempelajari cara mengakses dan memperbarui pengaturan font d
 - Bereksperimenlah dengan mengintegrasikan Aspose.Cells dengan database untuk pembuatan laporan otomatis.
 
 ## GYIK szekció
-1. **Milyen rendszerkövetelmények szükségesek az Aspose.Cells használatához?**
-   - Mesin yang menjalankan Java JDK dan IDE yang mendukung proyek Maven atau Gradle.
 
-2. **Bisakah saya mengubah beberapa pengaturan font sekaligus?**
-   - Ya, Anda dapat mengulangi semuanya `FontSetting` objek dalam sel untuk menerapkan perubahan secara kolektif.
+**Milyen rendszerkövetelmények szükségesek az Aspose.Cells használatához?**  
+Mesin yang menjalankan Java JDK dan IDE yang mendukung proyek Maven atau Gradle.
 
-3. **Apakah mungkin untuk mengembalikan perubahan font yang dibuat menggunakan Aspose.Cells?**
-   - Tentu saja, Anda dapat mengembalikan font asli dengan menyimpan keadaan awal sebelum melakukan modifikasi.
+**Bisakah saya mengubah beberapa pengaturan font sekaligus?**  
+Ya, Anda dapat mengulangi semuanya `FontSetting` objek dalam sel untuk menerapkan perubahan secara kolektif.
 
-4. **Bagaimana cara menangani kesalahan selama pembaruan font di file Excel?**
-   - Terapkan penanganan pengecualian di sekitar logika kode Anda untuk menangkap dan mengelola setiap masalah runtime.
+**Apakah mungkin untuk mengembalikan perubahan font yang dibuat menggunakan Aspose.Cells?**  
+Tentu saja, Anda dapat mengembalikan font asli dengan menyimpan keadaan awal sebelum melakukan modifikasi.
 
-5. **Bisakah Aspose.Cells digunakan untuk pemrosesan data berskala besar?**
-   - Ya, tetapi pertimbangkan untuk mengoptimalkan penggunaan sumber daya seperti yang dibahas sebelumnya untuk kinerja terbaik.
+**Bagaimana cara menangani kesalahan selama pembaruan font di file Excel?**  
+Terapkan penanganan pengecualian di sekitar logika kode Anda untuk menangkap dan mengelola setiap masalah runtime.
+
+**Bisakah Aspose.Cells digunakan untuk pemrosesan data berskala besar?**  
+Ya, tetapi pertimbangkan untuk mengoptimalkan penggunaan sumber daya seperti yang dibahas sebelumnya untuk kinerja terbaik.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

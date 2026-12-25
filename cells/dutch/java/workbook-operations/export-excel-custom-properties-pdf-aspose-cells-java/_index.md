@@ -131,20 +131,21 @@ Je hebt geleerd hoe je aangepaste eigenschappen van een Excel-bestand naar een P
 **Volgende stappen**: Experimenteer met andere Aspose.Cells-functionaliteiten om de mogelijkheden van uw Java-toepassingen uit te breiden.
 
 ## FAQ-sectie
-1. **Wat is het verschil tussen aangepaste eigenschappen in Excel en standaardeigenschappen?**
-   - Aangepaste eigenschappen zijn door de gebruiker gedefinieerde metagegevensvelden die worden toegevoegd voor specifieke informatie, terwijl standaardeigenschappen ingebouwde details bevatten, zoals auteur en titel.
-   
-2. **Hoe kan ik grote Excel-bestanden efficiënt verwerken met Aspose.Cells?**
-   - Maak gebruik van geheugenbeheertechnieken, zoals het zo snel mogelijk weggooien van objecten, om overmatig geheugengebruik te voorkomen.
 
-3. **Kan ik aangepaste eigenschappen exporteren met een proefversie van Aspose.Cells?**
-   - Ja, maar sommige functies zijn mogelijk beperkt als u geen geldig licentiebestand toepast.
+**Wat is het verschil tussen aangepaste eigenschappen in Excel en standaardeigenschappen?**  
+Aangepaste eigenschappen zijn door de gebruiker gedefinieerde metagegevensvelden die worden toegevoegd voor specifieke informatie, terwijl standaardeigenschappen ingebouwde details bevatten, zoals auteur en titel.
 
-4. **Wat zijn de voordelen van het exporteren van Excel-metagegevens naar PDF?**
-   - Het biedt een niet-bewerkbaar formaat voor het delen en archiveren van metagegevens, waardoor consistentie op verschillende platforms wordt gewaarborgd.
+**Hoe kan ik grote Excel-bestanden efficiënt verwerken met Aspose.Cells?**  
+Maak gebruik van geheugenbeheertechnieken, zoals het zo snel mogelijk weggooien van objecten, om overmatig geheugengebruik te voorkomen.
 
-5. **Is het mogelijk om dit proces in batchmodus te automatiseren?**
-   - Absoluut! Je kunt deze stappen in Java scripten om meerdere bestanden programmatisch te verwerken.
+**Kan ik aangepaste eigenschappen exporteren met een proefversie van Aspose.Cells?**  
+Ja, maar sommige functies zijn mogelijk beperkt als u geen geldig licentiebestand toepast.
+
+**Wat zijn de voordelen van het exporteren van Excel-metagegevens naar PDF?**  
+Het biedt een niet-bewerkbaar formaat voor het delen en archiveren van metagegevens, waardoor consistentie op verschillende platforms wordt gewaarborgd.
+
+**Is het mogelijk om dit proces in batchmodus te automatiseren?**  
+Absoluut! Je kunt deze stappen in Java scripten om meerdere bestanden programmatisch te verwerken.
 
 ## Bronnen
 - [Aspose.Cells-documentatie](https://reference.aspose.com/cells/java/)

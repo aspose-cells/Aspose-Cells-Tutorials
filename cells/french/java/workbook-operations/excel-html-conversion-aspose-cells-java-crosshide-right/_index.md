@@ -124,16 +124,20 @@ Explorez les fonctionnalités supplémentaires d'Aspose.Cells telles que la conv
 
 ## Section FAQ
 
-1. **Puis-je utiliser Aspose.Cells pour de grands ensembles de données ?**
-   - Oui, avec une configuration appropriée et des techniques de gestion de la mémoire Java.
-2. **Comment gérer les données qui se chevauchent lors de la conversion d’Excel en HTML ?**
-   - Utiliser `HtmlSaveOptions` avec la méthode CrossHideRight comme démontré.
-3. **Quelles sont les limites d’une licence d’essai gratuite ?**
-   - L'essai gratuit permet un accès complet pour l'évaluation, mais des filigranes peuvent apparaître sur les fichiers de sortie jusqu'à ce que vous achetiez une licence.
-4. **Aspose.Cells est-il compatible avec toutes les versions de fichiers Excel ?**
-   - Oui, il prend en charge divers formats, notamment XLS et XLSX.
-5. **Comment puis-je personnaliser davantage la sortie HTML ?**
-   - Explorez d'autres propriétés à l'intérieur `HtmlSaveOptions` pour adapter vos résultats selon vos besoins.
+**Puis-je utiliser Aspose.Cells pour de grands ensembles de données ?**  
+Oui, avec une configuration appropriée et des techniques de gestion de la mémoire Java.
+
+**Comment gérer les données qui se chevauchent lors de la conversion d’Excel en HTML ?**  
+Utiliser `HtmlSaveOptions` avec la méthode CrossHideRight comme démontré.
+
+**Quelles sont les limites d’une licence d’essai gratuite ?**  
+L'essai gratuit permet un accès complet pour l'évaluation, mais des filigranes peuvent apparaître sur les fichiers de sortie jusqu'à ce que vous achetiez une licence.
+
+**Aspose.Cells est-il compatible avec toutes les versions de fichiers Excel ?**  
+Oui, il prend en charge divers formats, notamment XLS et XLSX.
+
+**Comment puis-je personnaliser davantage la sortie HTML ?**  
+Explorez d'autres propriétés à l'intérieur `HtmlSaveOptions` pour adapter vos résultats selon vos besoins.
 
 ## Ressources
 - [Documentation Java d'Aspose.Cells](https://reference.aspose.com/cells/java/)

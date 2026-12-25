@@ -110,16 +110,20 @@ Explore más a fondo profundizando en las características adicionales que ofrec
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo convierto sólo hojas específicas en una imagen?**
-   - Usar `WorkbookRender` con hojas de trabajo seleccionadas indexándolas antes de renderizarlas.
-2. **¿Puede Aspose.Cells manejar archivos grandes de Excel de manera eficiente?**
-   - Sí, pero asegúrese de administrar la memoria de manera óptima y posiblemente ajuste la configuración de JVM para obtener un mejor rendimiento.
-3. **¿A qué otros formatos de archivos puedo exportar además de TIFF?**
-   - Aspose.Cells admite varios tipos de imágenes, incluidos PNG, JPEG y BMP.
-4. **¿Cómo puedo solucionar problemas de renderizado con Aspose.Cells?**
-   - Revisa tu `ImageOrPrintOptions` configuración y asegúrese de que el libro de trabajo esté cargado correctamente antes de renderizarlo.
-5. **¿Es posible automatizar este proceso para las necesidades de informes regulares?**
-   - ¡Por supuesto! Programe scripts con Aspose.Cells para exportar informes a intervalos específicos.
+**¿Cómo convierto sólo hojas específicas en una imagen?**  
+Usar `WorkbookRender` con hojas de trabajo seleccionadas indexándolas antes de renderizarlas.
+
+**¿Puede Aspose.Cells manejar archivos grandes de Excel de manera eficiente?**  
+Sí, pero asegúrese de administrar la memoria de manera óptima y posiblemente ajuste la configuración de JVM para obtener un mejor rendimiento.
+
+**¿A qué otros formatos de archivos puedo exportar además de TIFF?**  
+Aspose.Cells admite varios tipos de imágenes, incluidos PNG, JPEG y BMP.
+
+**¿Cómo puedo solucionar problemas de renderizado con Aspose.Cells?**  
+Revisa tu `ImageOrPrintOptions` configuración y asegúrese de que el libro de trabajo esté cargado correctamente antes de renderizarlo.
+
+**¿Es posible automatizar este proceso para las necesidades de informes regulares?**  
+¡Por supuesto! Programe scripts con Aspose.Cells para exportar informes a intervalos específicos.
 
 ## Recursos
 - [Documentación de Aspose](https://reference.aspose.com/cells/java/)

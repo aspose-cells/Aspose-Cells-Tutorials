@@ -150,20 +150,20 @@ foreach (WebExtensionTaskPane taskPane in taskPanes)
 
 ## 常见问题解答部分
 
-1. **什么是 Aspose.Cells for .NET？**
-   Aspose.Cells for .NET 是一个库，允许开发人员在 .NET 环境中以编程方式创建、修改和管理 Excel 文件。
+**什么是 Aspose.Cells for .NET？**  
+Aspose.Cells for .NET 是一个库，允许开发人员在 .NET 环境中以编程方式创建、修改和管理 Excel 文件。
 
-2. **我可以使用 Aspose.Cells 访问旧版本 Excel 中的 Web 扩展吗？**
-   访问 Web 扩展需要 Aspose.Cells for .NET 22.3 或更高版本。
+**我可以使用 Aspose.Cells 访问旧版本 Excel 中的 Web 扩展吗？**  
+访问 Web 扩展需要 Aspose.Cells for .NET 22.3 或更高版本。
 
-3. **如何为 Aspose.Cells 设置临时许可证？**
-   访问 [Aspose临时许可证](https://purchase.aspose.com/temporary-license/) 请求一个。
+**如何为 Aspose.Cells 设置临时许可证？**  
+访问 [Aspose临时许可证](https://purchase.aspose.com/temporary-license/) 请求一个。
 
-4. **访问任务窗格时有哪些常见问题？**
-   确保您的 Excel 文件包含有效的 Web 扩展，并且代码中的路径配置正确。
+**访问任务窗格时有哪些常见问题？**  
+确保您的 Excel 文件包含有效的 Web 扩展，并且代码中的路径配置正确。
 
-5. **在哪里可以找到有关 Aspose.Cells for .NET 的更多资源？**
-   访问 [Aspose 文档](https://reference.aspose.com/cells/net/) 以获得全面的指南和 API 参考。
+**在哪里可以找到有关 Aspose.Cells for .NET 的更多资源？**  
+访问 [Aspose 文档](https://reference.aspose.com/cells/net/) 以获得全面的指南和 API 参考。
 
 ## 资源
 - **文档**：查看详细指南 [Aspose 文档](https://reference。aspose.com/cells/net/).

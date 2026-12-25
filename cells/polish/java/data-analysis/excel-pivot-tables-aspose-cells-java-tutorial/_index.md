@@ -155,16 +155,21 @@ W tym samouczku nauczyłeś się, jak skutecznie używać Aspose.Cells for Java 
 Następnym krokiem jest zapoznanie się z dodatkowymi funkcjami pakietu Aspose.Cells, takimi jak tworzenie wykresów czy ocena formuł, które jeszcze bardziej zwiększają jego użyteczność w aplikacjach przetwarzających dane.
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.Cells dla Java?**
-   - Jest to biblioteka umożliwiająca programowe tworzenie, manipulowanie i zapisywanie plików Excela w aplikacjach Java.
-2. **Jak rozpocząć korzystanie z Aspose.Cells dla Java?**
-   - Dodaj zależność Aspose.Cells do swojego projektu za pomocą Maven lub Gradle i pobierz niezbędne biblioteki z ich strony [strona do pobrania](https://releases.aspose.com/cells/java/).
-3. **Czy mogę używać Aspose.Cells bez licencji?**
-   - Tak, możesz zacząć od bezpłatnego okresu próbnego, ale napotkasz pewne ograniczenia, np. możliwość umieszczania znaków wodnych na plikach wyjściowych.
-4. **Jak modyfikować inne właściwości tabel przestawnych za pomocą Aspose.Cells?**
-   - Odkryj `PivotTable` klasa w [Dokumentacja Aspose](https://reference.aspose.com/cells/java/) aby uzyskać metody dostosowywania różnych aspektów, takich jak pola wierszy, pola kolumn i inne.
-5. **Jakie są najczęstsze problemy występujące podczas programowej pracy z plikami Excela?**
-   - Do typowych wyzwań należą obsługa wyjątków wejścia/wyjścia plików, zarządzanie dużymi zbiorami danych bez wyczerpania dostępnej pamięci oraz zapewnienie kompatybilności różnych wersji formatów programu Excel.
+
+**Czym jest Aspose.Cells dla Java?**  
+Jest to biblioteka umożliwiająca programowe tworzenie, manipulowanie i zapisywanie plików Excela w aplikacjach Java.
+
+**Jak rozpocząć korzystanie z Aspose.Cells dla Java?**  
+Dodaj zależność Aspose.Cells do swojego projektu za pomocą Maven lub Gradle i pobierz niezbędne biblioteki z ich strony [strona do pobrania](https://releases.aspose.com/cells/java/).
+
+**Czy mogę używać Aspose.Cells bez licencji?**  
+Tak, możesz zacząć od bezpłatnego okresu próbnego, ale napotkasz pewne ograniczenia, np. możliwość umieszczania znaków wodnych na plikach wyjściowych.
+
+**Jak modyfikować inne właściwości tabel przestawnych za pomocą Aspose.Cells?**  
+Odkryj `PivotTable` klasa w [Dokumentacja Aspose](https://reference.aspose.com/cells/java/) aby uzyskać metody dostosowywania różnych aspektów, takich jak pola wierszy, pola kolumn i inne.
+
+**Jakie są najczęstsze problemy występujące podczas programowej pracy z plikami Excela?**  
+Do typowych wyzwań należą obsługa wyjątków wejścia/wyjścia plików, zarządzanie dużymi zbiorami danych bez wyczerpania dostępnej pamięci oraz zapewnienie kompatybilności różnych wersji formatów programu Excel.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells dla Java](https://reference.aspose.com/cells/java/)

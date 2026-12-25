@@ -139,16 +139,22 @@ workbook.save(outDir + "sampleMergedTemplate_out.xlsx", SaveFormat.XLSX);
 - 차트 생성, 수식 평가 등 Aspose.Cells의 추가 기능을 살펴보세요.
 한 단계 더 발전시킬 준비가 되셨나요? 이 기술들을 여러분의 프로젝트에 적용해 보세요!
 ## FAQ 섹션
-1. **Aspose.Cells for Java는 무엇에 사용되나요?**
-   - Java용 Aspose.Cells는 Excel 파일을 프로그래밍 방식으로 만들고, 조작하고, 변환하도록 설계된 라이브러리입니다.
-2. **Aspose.Cells를 다른 프로그래밍 언어와 함께 사용할 수 있나요?**
-   - 네, C#, .NET, Python 등 여러 언어를 지원합니다.
-3. **대용량 데이터 세트를 효율적으로 처리하려면 어떻게 해야 하나요?**
-   - Aspose.Cells가 제공하는 청크 처리 및 메모리 효율적인 방법을 사용합니다.
-4. **병합된 셀에서 데이터가 올바르게 정렬되지 않으면 어떻게 해야 하나요?**
-   - 보장하다 `setCheckMergedCells(true)` 가져오는 동안 셀 병합을 존중하도록 설정되었습니다.
-5. **Java용 Aspose.Cells에 대한 추가 리소스는 어디에서 찾을 수 있나요?**
-   - 자세한 가이드와 커뮤니티 지원을 받으려면 아래 링크된 공식 문서 및 지원 포럼을 방문하세요.
+
+**Aspose.Cells for Java는 무엇에 사용되나요?**  
+Java용 Aspose.Cells는 Excel 파일을 프로그래밍 방식으로 만들고, 조작하고, 변환하도록 설계된 라이브러리입니다.
+
+**Aspose.Cells를 다른 프로그래밍 언어와 함께 사용할 수 있나요?**  
+네, C#, .NET, Python 등 여러 언어를 지원합니다.
+
+**대용량 데이터 세트를 효율적으로 처리하려면 어떻게 해야 하나요?**  
+Aspose.Cells가 제공하는 청크 처리 및 메모리 효율적인 방법을 사용합니다.
+
+**병합된 셀에서 데이터가 올바르게 정렬되지 않으면 어떻게 해야 하나요?**  
+보장하다 `setCheckMergedCells(true)` 가져오는 동안 셀 병합을 존중하도록 설정되었습니다.
+
+**Java용 Aspose.Cells에 대한 추가 리소스는 어디에서 찾을 수 있나요?**  
+자세한 가이드와 커뮤니티 지원을 받으려면 아래 링크된 공식 문서 및 지원 포럼을 방문하세요.
+
 ## 자원
 - **선적 서류 비치:** [Java용 Aspose.Cells 문서](https://reference.aspose.com/cells/java/)
 - **다운로드:** [Aspose.Cells 출시](https://releases.aspose.com/cells/java/)

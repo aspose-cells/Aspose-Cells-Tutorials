@@ -123,16 +123,21 @@ Chúng tôi đã khám phá cách Aspose.Cells Java đơn giản hóa việc x�
 Hãy thử triển khai giải pháp này ngay hôm nay và hợp lý hóa quy trình nhập dữ liệu của bạn!
 
 ## Phần Câu hỏi thường gặp
-1. **Nếu tệp CSV của tôi không tải đúng cách thì sao?**
-   - Đảm bảo `setMultiEncoded(true)` được sử dụng nếu tệp chứa nhiều mã hóa.
-2. **Tôi có thể xử lý nhiều định dạng tệp khác nhau bằng Aspose.Cells không?**
-   - Có, Aspose.Cells hỗ trợ nhiều định dạng khác nhau bao gồm XLSX, CSV, v.v.
-3. **Có sự khác biệt nào về hiệu suất khi sử dụng TxtLoadOptions cho tệp mã hóa đơn so với tệp mã hóa đa không?**
-   - Các tùy chọn mã hóa nhiều có thể làm tăng thời gian xử lý một chút do phải phát hiện mã hóa bổ sung nhưng lại cần thiết để giải thích dữ liệu chính xác.
-4. **Tôi có thể sử dụng Aspose.Cells mà không cần giấy phép không?**
-   - Bạn có thể dùng thử miễn phí và cũng có thể đăng ký giấy phép tạm thời.
-5. **Tôi có thể tìm thêm ví dụ về cách sử dụng Aspose.Cells với Java ở đâu?**
-   - Ghé thăm [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/java/) và khám phá nhiều mẫu mã khác nhau.
+
+**Nếu tệp CSV của tôi không tải đúng cách thì sao?**  
+Đảm bảo `setMultiEncoded(true)` được sử dụng nếu tệp chứa nhiều mã hóa.
+
+**Tôi có thể xử lý nhiều định dạng tệp khác nhau bằng Aspose.Cells không?**  
+Có, Aspose.Cells hỗ trợ nhiều định dạng khác nhau bao gồm XLSX, CSV, v.v.
+
+**Có sự khác biệt nào về hiệu suất khi sử dụng TxtLoadOptions cho tệp mã hóa đơn so với tệp mã hóa đa không?**  
+Các tùy chọn mã hóa nhiều có thể làm tăng thời gian xử lý một chút do phải phát hiện mã hóa bổ sung nhưng lại cần thiết để giải thích dữ liệu chính xác.
+
+**Tôi có thể sử dụng Aspose.Cells mà không cần giấy phép không?**  
+Bạn có thể dùng thử miễn phí và cũng có thể đăng ký giấy phép tạm thời.
+
+**Tôi có thể tìm thêm ví dụ về cách sử dụng Aspose.Cells với Java ở đâu?**  
+Ghé thăm [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/java/) và khám phá nhiều mẫu mã khác nhau.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu tham khảo Java API Aspose.Cells](https://reference.aspose.com/cells/java/)

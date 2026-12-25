@@ -164,16 +164,21 @@ Untuk meningkatkan keterampilan Anda:
 - Integrasikan Aspose.Cells dalam aplikasi yang lebih luas untuk memanfaatkan potensi penuhnya.
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells .NET-hez?**
-   - Pustaka tangguh untuk mengelola berkas Excel dalam aplikasi .NET, yang memungkinkan pembuatan dan penataan buku kerja secara terprogram.
-2. **Hogyan telepíthetem az Aspose.Cells for .NET-et?**
-   - Gunakan manajer paket NuGet atau .NET CLI seperti yang ditunjukkan sebelumnya untuk menambahkannya ke proyek Anda.
-3. **Bisakah saya menerapkan gaya ke beberapa sel sekaligus?**
-   - Ya, dengan membuat objek gaya dan menerapkannya ke sel individual.
-4. **Apa sajakah penggunaan umum Aspose.Cells dalam aplikasi bisnis?**
-   - Pelaporan keuangan, analisis data, dan manajemen inventaris adalah kasus penggunaan yang populer.
-5. **Bagaimana cara menyimpan berkas Excel menggunakan Aspose.Cells?**
-   - Használd a `Save` metode objek Buku Kerja untuk menyimpan buku kerja Anda ke lokasi yang diinginkan.
+
+**Mi az Aspose.Cells .NET-hez?**  
+Pustaka tangguh untuk mengelola berkas Excel dalam aplikasi .NET, yang memungkinkan pembuatan dan penataan buku kerja secara terprogram.
+
+**Hogyan telepíthetem az Aspose.Cells for .NET-et?**  
+Gunakan manajer paket NuGet atau .NET CLI seperti yang ditunjukkan sebelumnya untuk menambahkannya ke proyek Anda.
+
+**Bisakah saya menerapkan gaya ke beberapa sel sekaligus?**  
+Ya, dengan membuat objek gaya dan menerapkannya ke sel individual.
+
+**Apa sajakah penggunaan umum Aspose.Cells dalam aplikasi bisnis?**  
+Pelaporan keuangan, analisis data, dan manajemen inventaris adalah kasus penggunaan yang populer.
+
+**Bagaimana cara menyimpan berkas Excel menggunakan Aspose.Cells?**  
+Használd a `Save` metode objek Buku Kerja untuk menyimpan buku kerja Anda ke lokasi yang diinginkan.
 
 ## Erőforrás
 További információért:

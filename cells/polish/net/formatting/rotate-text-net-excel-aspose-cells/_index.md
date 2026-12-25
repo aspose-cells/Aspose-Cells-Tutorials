@@ -148,16 +148,20 @@ Zapoznaj się z innymi opcjami formatowania dostępnymi w Aspose.Cells, takimi j
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Cells dla .NET?**
-   - Solidna biblioteka umożliwiająca programowe przetwarzanie plików Excel.
-2. **Czy mogę obrócić tekst o dowolny kąt używając Aspose.Cells?**
-   - Tak, `RotationAngle` Właściwość umożliwia ustawienie niestandardowych kątów.
-3. **Czy do korzystania z Aspose.Cells wymagana jest licencja?**
-   - Choć istnieje możliwość wypróbowania wersji próbnej, do użytkowania w środowisku produkcyjnym wymagana jest pełna licencja.
-4. **Jak zapisać plik Excela po modyfikacjach?**
-   - Użyj `Save()` metoda `Workbook` klasę z wybranym formatem i ścieżką.
-5. **Czy obrót tekstu można zastosować do wielu komórek jednocześnie?**
-   - Tak, można iterować po zakresie komórek i stosować style pojedynczo lub zbiorczo.
+**Czym jest Aspose.Cells dla .NET?**  
+Solidna biblioteka umożliwiająca programowe przetwarzanie plików Excel.
+
+**Czy mogę obrócić tekst o dowolny kąt używając Aspose.Cells?**  
+Tak, `RotationAngle` Właściwość umożliwia ustawienie niestandardowych kątów.
+
+**Czy do korzystania z Aspose.Cells wymagana jest licencja?**  
+Choć istnieje możliwość wypróbowania wersji próbnej, do użytkowania w środowisku produkcyjnym wymagana jest pełna licencja.
+
+**Jak zapisać plik Excela po modyfikacjach?**  
+Użyj `Save()` metoda `Workbook` klasę z wybranym formatem i ścieżką.
+
+**Czy obrót tekstu można zastosować do wielu komórek jednocześnie?**  
+Tak, można iterować po zakresie komórek i stosować style pojedynczo lub zbiorczo.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/)

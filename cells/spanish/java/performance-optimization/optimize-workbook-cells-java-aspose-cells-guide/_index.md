@@ -172,20 +172,20 @@ Para seguir explorando, considere integrar Aspose.Cells con otros sistemas o exp
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo manejo libros de trabajo grandes con Aspose.Cells?**
-   - Utilice API de transmisión para procesar datos en fragmentos, lo que reduce el uso de memoria.
+**¿Cómo manejo libros de trabajo grandes con Aspose.Cells?**  
+Utilice API de transmisión para procesar datos en fragmentos, lo que reduce el uso de memoria.
 
-2. **¿Puedo formatear celdas sin afectar el rendimiento?**
-   - Sí, las actualizaciones por lotes pueden minimizar el impacto en el rendimiento al aplicar estilo a varias celdas.
+**¿Puedo formatear celdas sin afectar el rendimiento?**  
+Sí, las actualizaciones por lotes pueden minimizar el impacto en el rendimiento al aplicar estilo a varias celdas.
 
-3. **¿Qué debo hacer si mi libro de trabajo no se guarda correctamente?**
-   - Asegúrese de tener permisos de escritura para el directorio de destino y verifique si se producen excepciones durante el guardado.
+**¿Qué debo hacer si mi libro de trabajo no se guarda correctamente?**  
+Asegúrese de tener permisos de escritura para el directorio de destino y verifique si se producen excepciones durante el guardado.
 
-4. **¿Es posible utilizar Aspose.Cells sin una licencia completa?**
-   - Sí, la biblioteca se puede utilizar con una licencia temporal o de prueba para fines de prueba.
+**¿Es posible utilizar Aspose.Cells sin una licencia completa?**  
+Sí, la biblioteca se puede utilizar con una licencia temporal o de prueba para fines de prueba.
 
-5. **¿Cómo integro Aspose.Cells con marcos Java como Spring Boot?**
-   - Utilice herramientas de gestión de dependencias como Maven o Gradle para incluir Aspose.Cells en su proyecto y administrar las dependencias de manera eficaz.
+**¿Cómo integro Aspose.Cells con marcos Java como Spring Boot?**  
+Utilice herramientas de gestión de dependencias como Maven o Gradle para incluir Aspose.Cells en su proyecto y administrar las dependencias de manera eficaz.
 
 ## Recursos
 - [Documentación de Aspose.Cells](https://reference.aspose.com/cells/java/)

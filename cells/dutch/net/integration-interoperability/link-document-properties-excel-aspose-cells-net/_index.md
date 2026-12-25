@@ -166,20 +166,20 @@ Om de mogelijkheden van Aspose.Cells verder te verkennen, kunt u experimenteren 
 
 ## FAQ-sectie
 
-1. **Kan ik meerdere eigendommen aan hetzelfde bereik koppelen?**
-   - Ja, u kunt meerdere eigenschappen koppelen aan één inhoudsgebied in uw Excel-bestand.
+**Kan ik meerdere eigendommen aan hetzelfde bereik koppelen?**  
+Ja, u kunt meerdere eigenschappen koppelen aan één inhoudsgebied in uw Excel-bestand.
 
-2. **Wat als mijn gekoppelde assortiment wordt verwijderd?**
-   - De eigenschap blijft op zijn plaats, maar verliest zijn dynamische koppeling totdat deze opnieuw wordt gekoppeld aan een bestaand bereik.
+**Wat als mijn gekoppelde assortiment wordt verwijderd?**  
+De eigenschap blijft op zijn plaats, maar verliest zijn dynamische koppeling totdat deze opnieuw wordt gekoppeld aan een bestaand bereik.
 
-3. **Hoe verwijder ik een koppeling uit een documenteigenschap?**
-   - Stel eenvoudig de eigenschap in `IsLinkedToContent` toeschrijven aan `false`.
+**Hoe verwijder ik een koppeling uit een documenteigenschap?**  
+Stel eenvoudig de eigenschap in `IsLinkedToContent` toeschrijven aan `false`.
 
-4. **Kan dit voor meerdere bestanden tegelijk geautomatiseerd worden?**
-   - Ja, door over een map met Excel-bestanden te itereren en dezelfde koppelingslogica toe te passen.
+**Kan dit voor meerdere bestanden tegelijk geautomatiseerd worden?**  
+Ja, door over een map met Excel-bestanden te itereren en dezelfde koppelingslogica toe te passen.
 
-5. **Wat zijn enkele long-tail-trefwoorden die gerelateerd zijn aan Aspose.Cells .NET-koppelingseigenschappen?**
-   - "Aspose.Cells dynamische koppeling van documenteigenschappen", "Automatisering van Excel-inhoudsbereikeigenschappen met Aspose."
+**Wat zijn enkele long-tail-trefwoorden die gerelateerd zijn aan Aspose.Cells .NET-koppelingseigenschappen?**  
+"Aspose.Cells dynamische koppeling van documenteigenschappen", "Automatisering van Excel-inhoudsbereikeigenschappen met Aspose."
 
 ## Bronnen
 

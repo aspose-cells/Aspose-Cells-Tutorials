@@ -155,16 +155,21 @@ Trong hướng dẫn này, bạn đã học cách quản lý hiệu quả các t
 Bạn đã sẵn sàng kiểm soát các tệp Excel của mình chưa? Hãy thử triển khai giải pháp này vào dự án tiếp theo của bạn!
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Cells dành cho Java là gì?**
-   - Một thư viện mạnh mẽ cho phép bạn làm việc với các tệp Excel theo chương trình trong Java, cung cấp các tính năng mở rộng vượt xa chức năng xử lý tệp cơ bản.
-2. **Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả?**
-   - Sử dụng API phát trực tuyến do Aspose.Cells cung cấp và tối ưu hóa việc sử dụng bộ nhớ bằng cách xử lý dữ liệu theo từng phần.
-3. **Tôi có thể tùy chỉnh định dạng đầu ra của các tệp Excel đã lưu không?**
-   - Có, bạn có thể thiết lập nhiều tùy chọn lưu khác nhau để kiểm soát các khía cạnh như nén, định dạng, v.v.
-4. **Giấy phép tạm thời cho Aspose.Cells là gì?**
-   - Giấy phép miễn phí cấp quyền truy cập đầy đủ vào tất cả các tính năng cho mục đích đánh giá mà không có giới hạn trong thời hạn hiệu lực.
-5. **Làm thế nào để tích hợp Aspose.Cells với các hệ thống khác?**
-   - Sử dụng API mạnh mẽ của thư viện để kết nối và tự động hóa các tác vụ giữa sổ làm việc Excel và các ứng dụng hoặc cơ sở dữ liệu của bạn.
+
+**Aspose.Cells dành cho Java là gì?**  
+Một thư viện mạnh mẽ cho phép bạn làm việc với các tệp Excel theo chương trình trong Java, cung cấp các tính năng mở rộng vượt xa chức năng xử lý tệp cơ bản.
+
+**Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả?**  
+Sử dụng API phát trực tuyến do Aspose.Cells cung cấp và tối ưu hóa việc sử dụng bộ nhớ bằng cách xử lý dữ liệu theo từng phần.
+
+**Tôi có thể tùy chỉnh định dạng đầu ra của các tệp Excel đã lưu không?**  
+Có, bạn có thể thiết lập nhiều tùy chọn lưu khác nhau để kiểm soát các khía cạnh như nén, định dạng, v.v.
+
+**Giấy phép tạm thời cho Aspose.Cells là gì?**  
+Giấy phép miễn phí cấp quyền truy cập đầy đủ vào tất cả các tính năng cho mục đích đánh giá mà không có giới hạn trong thời hạn hiệu lực.
+
+**Làm thế nào để tích hợp Aspose.Cells với các hệ thống khác?**  
+Sử dụng API mạnh mẽ của thư viện để kết nối và tự động hóa các tác vụ giữa sổ làm việc Excel và các ứng dụng hoặc cơ sở dữ liệu của bạn.
 
 ## Tài nguyên
 - **Tài liệu**: Khám phá hướng dẫn toàn diện tại [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/java/).

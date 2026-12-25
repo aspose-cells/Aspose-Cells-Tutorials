@@ -155,16 +155,21 @@ Dalam tutorial ini, Anda telah mempelajari cara mengelola pengaturan AutoRecover
 Siap untuk mengendalikan berkas Excel Anda? Coba terapkan solusi ini pada proyek Anda berikutnya!
 
 ## GYIK szekció
-1. **Apa itu Aspose.Cells untuk Java?**
-   - Pustaka canggih yang memungkinkan Anda bekerja dengan berkas Excel secara terprogram dalam Java, menawarkan fitur-fitur luas melampaui manipulasi berkas dasar.
-2. **Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**
-   - Gunakan API streaming yang disediakan oleh Aspose.Cells dan optimalkan penggunaan memori dengan memproses data dalam potongan.
-3. **Bisakah saya menyesuaikan format keluaran file Excel yang disimpan?**
-   - Ya, Anda dapat mengatur berbagai opsi penyimpanan untuk mengontrol aspek seperti kompresi, pemformatan, dan lainnya.
-4. **Apa lisensi sementara untuk Aspose.Cells?**
-   - Lisensi gratis yang memberikan akses penuh ke semua fitur untuk tujuan evaluasi tanpa batasan selama masa berlakunya.
-5. **Bagaimana cara mengintegrasikan Aspose.Cells dengan sistem lain?**
-   - Manfaatkan API perpustakaan yang tangguh untuk menghubungkan dan mengotomatiskan tugas antara buku kerja Excel dan aplikasi atau basis data Anda.
+
+**Apa itu Aspose.Cells untuk Java?**  
+Pustaka canggih yang memungkinkan Anda bekerja dengan berkas Excel secara terprogram dalam Java, menawarkan fitur-fitur luas melampaui manipulasi berkas dasar.
+
+**Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**  
+Gunakan API streaming yang disediakan oleh Aspose.Cells dan optimalkan penggunaan memori dengan memproses data dalam potongan.
+
+**Bisakah saya menyesuaikan format keluaran file Excel yang disimpan?**  
+Ya, Anda dapat mengatur berbagai opsi penyimpanan untuk mengontrol aspek seperti kompresi, pemformatan, dan lainnya.
+
+**Apa lisensi sementara untuk Aspose.Cells?**  
+Lisensi gratis yang memberikan akses penuh ke semua fitur untuk tujuan evaluasi tanpa batasan selama masa berlakunya.
+
+**Bagaimana cara mengintegrasikan Aspose.Cells dengan sistem lain?**  
+Manfaatkan API perpustakaan yang tangguh untuk menghubungkan dan mengotomatiskan tugas antara buku kerja Excel dan aplikasi atau basis data Anda.
 
 ## Erőforrás
 - **Dokumentáció**Fedezze fel az átfogó útmutatókat a következő címen: [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/).

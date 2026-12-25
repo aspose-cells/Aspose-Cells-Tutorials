@@ -150,16 +150,20 @@ Redo att komma igång? Implementera den här lösningen i ditt nästa projekt oc
 
 ## FAQ-sektion
 
-1. **Vad används Aspose.Cells för .NET till?**
-   - Det är ett kraftfullt bibliotek som används för att skapa, modifiera och konvertera Excel-filer programmatiskt.
-2. **Hur kan jag effektivt sammanfoga ett stort antal Excel-filer?**
-   - Använd batchbehandlingstekniker för att hantera flera filer samtidigt utan att överbelasta systemresurserna.
-3. **Vad händer om min sammanfogade fil överskrider Excels arkgränser?**
-   - Var uppmärksam på gränsen på 1 048 576 rader och 16 384 kolumner per kalkylblad vid sammanfogning.
-4. **Kan jag använda Aspose.Cells för .NET på vilken plattform som helst?**
-   - Ja, det är kompatibelt med Windows, Linux och macOS så länge du har en version av .NET Framework som stöds.
-5. **Finns det support tillgänglig om jag stöter på problem?**
-   - Besök [Asposes supportforum](https://forum.aspose.com/c/cells/9) för hjälp från samhället och Asposes supportteam.
+**Vad används Aspose.Cells för .NET till?**  
+Det är ett kraftfullt bibliotek som används för att skapa, modifiera och konvertera Excel-filer programmatiskt.
+
+**Hur kan jag effektivt sammanfoga ett stort antal Excel-filer?**  
+Använd batchbehandlingstekniker för att hantera flera filer samtidigt utan att överbelasta systemresurserna.
+
+**Vad händer om min sammanfogade fil överskrider Excels arkgränser?**  
+Var uppmärksam på gränsen på 1 048 576 rader och 16 384 kolumner per kalkylblad vid sammanfogning.
+
+**Kan jag använda Aspose.Cells för .NET på vilken plattform som helst?**  
+Ja, det är kompatibelt med Windows, Linux och macOS så länge du har en version av .NET Framework som stöds.
+
+**Finns det support tillgänglig om jag stöter på problem?**  
+Besök [Asposes supportforum](https://forum.aspose.com/c/cells/9) för hjälp från samhället och Asposes supportteam.
 
 ## Resurser
 

@@ -149,20 +149,21 @@ Vous avez appris à créer des graphiques à secteurs avec des lignes de repère
 Explorez d’autres personnalisations dans l’apparence des graphiques ou expérimentez d’autres types de graphiques disponibles dans Aspose.Cells.
 
 ## Section FAQ
-1. **Qu'est-ce qu'une ligne de repère dans un graphique à secteurs ?**
-   Les lignes de repère relient les étiquettes de données à leurs segments respectifs, améliorant ainsi la lisibilité.
 
-2. **Puis-je utiliser Aspose.Cells gratuitement ?**
-   Oui, vous pouvez commencer avec un essai gratuit, mais les fonctionnalités complètes nécessitent une licence.
+**Qu'est-ce qu'une ligne de repère dans un graphique à secteurs ?**  
+Les lignes de repère relient les étiquettes de données à leurs segments respectifs, améliorant ainsi la lisibilité.
 
-3. **Est-il possible d'exporter des graphiques sous forme d'images ?**
-   Absolument ! Utilisez `ImageOrPrintOptions` pour enregistrer votre graphique dans des formats d'image tels que PNG ou JPEG.
+**Puis-je utiliser Aspose.Cells gratuitement ?**  
+Oui, vous pouvez commencer avec un essai gratuit, mais les fonctionnalités complètes nécessitent une licence.
 
-4. **Comment ajuster manuellement les positions des étiquettes de données ?**
-   Modifiez les coordonnées X et Y des étiquettes de données dans la boucle de points de série.
+**Est-il possible d'exporter des graphiques sous forme d'images ?**  
+Absolument ! Utilisez `ImageOrPrintOptions` pour enregistrer votre graphique dans des formats d'image tels que PNG ou JPEG.
 
-5. **Aspose.Cells peut-il s'intégrer à d'autres systèmes ?**
-   Oui, il peut être utilisé conjointement avec des bases de données, des services Web et bien plus encore pour des solutions de reporting automatisées.
+**Comment ajuster manuellement les positions des étiquettes de données ?**  
+Modifiez les coordonnées X et Y des étiquettes de données dans la boucle de points de série.
+
+**Aspose.Cells peut-il s'intégrer à d'autres systèmes ?**  
+Oui, il peut être utilisé conjointement avec des bases de données, des services Web et bien plus encore pour des solutions de reporting automatisées.
 
 ## Ressources
 - [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/)

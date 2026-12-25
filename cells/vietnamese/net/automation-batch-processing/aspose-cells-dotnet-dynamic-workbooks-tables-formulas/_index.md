@@ -171,7 +171,9 @@ Hướng dẫn này cung cấp hướng dẫn toàn diện về cách tạo sổ
 **Kêu gọi hành động:** Hãy thử triển khai các giải pháp này vào dự án tiếp theo của bạn và trải nghiệm sự dễ dàng khi quản lý các tệp Excel theo chương trình!
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Cells dành cho .NET là gì?**
-   - Một thư viện mạnh mẽ cho phép các nhà phát triển làm việc với bảng tính Excel trong môi trường .NET, cung cấp các tính năng như tạo bảng tính, xử lý dữ liệu và tính toán công thức.
-2. **Làm thế nào để cài đặt Aspose.Cells cho .NET?**
-   - Sử dụng lệnh .NET CLI hoặc Package Manager Console được cung cấp ở trên.
+
+**Aspose.Cells dành cho .NET là gì?**  
+Một thư viện mạnh mẽ cho phép các nhà phát triển làm việc với bảng tính Excel trong môi trường .NET, cung cấp các tính năng như tạo bảng tính, xử lý dữ liệu và tính toán công thức.
+
+**Làm thế nào để cài đặt Aspose.Cells cho .NET?**  
+Sử dụng lệnh .NET CLI hoặc Package Manager Console được cung cấp ở trên.

@@ -146,20 +146,20 @@ Siap menerapkan teknik ini? Terjunlah ke dalam proyek Anda dengan percaya diri!
 
 ## GYIK szekció
 
-1. **Apa perbedaan antara `setColumnWidth` és `setViewColumnWidthPixel` az Aspose.Cells-ben?**
-   - `setColumnWidth` menyesuaikan lebar berdasarkan karakter, sementara `setViewColumnWidthPixel` mengaturnya ke nilai piksel tertentu.
+**Apa perbedaan antara `setColumnWidth` és `setViewColumnWidthPixel` az Aspose.Cells-ben?**  
+`setColumnWidth` menyesuaikan lebar berdasarkan karakter, sementara `setViewColumnWidthPixel` mengaturnya ke nilai piksel tertentu.
 
-2. **Bisakah saya mengatur lebar kolom untuk beberapa kolom sekaligus?**
-   - Ya, ulangi kolom yang diinginkan dan terapkan `setViewColumnWidthPixel` secara individual atau menggunakan operasi massal jika tersedia dalam versi yang lebih baru.
+**Bisakah saya mengatur lebar kolom untuk beberapa kolom sekaligus?**  
+Ya, ulangi kolom yang diinginkan dan terapkan `setViewColumnWidthPixel` secara individual atau menggunakan operasi massal jika tersedia dalam versi yang lebih baru.
 
-3. **Bagaimana cara menangani pengecualian saat menyimpan file dengan Aspose.Cells?**
-   - Bungkus operasi penyimpanan Anda dalam blok try-catch untuk mengelola IOExceptions secara efektif.
+**Bagaimana cara menangani pengecualian saat menyimpan file dengan Aspose.Cells?**  
+Bungkus operasi penyimpanan Anda dalam blok try-catch untuk mengelola IOExceptions secara efektif.
 
-4. **Berapa lebar kolom maksimum yang dapat saya atur menggunakan piksel?**
-   - Tidak ada batasan yang jelas, tetapi pertahankan keterbacaan dan hindari masalah kinerja dengan lebar yang sangat besar.
+**Berapa lebar kolom maksimum yang dapat saya atur menggunakan piksel?**  
+Tidak ada batasan yang jelas, tetapi pertahankan keterbacaan dan hindari masalah kinerja dengan lebar yang sangat besar.
 
-5. **Dapatkah saya menggunakan Aspose.Cells untuk Java dalam aplikasi web?**
-   - Ya, integrasikan Aspose.Cells ke dalam logika sisi server Anda untuk memproses file Excel dalam konteks aplikasi web.
+**Dapatkah saya menggunakan Aspose.Cells untuk Java dalam aplikasi web?**  
+Ya, integrasikan Aspose.Cells ke dalam logika sisi server Anda untuk memproses file Excel dalam konteks aplikasi web.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

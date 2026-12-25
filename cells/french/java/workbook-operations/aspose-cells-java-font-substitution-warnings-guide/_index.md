@@ -144,20 +144,20 @@ Les prochaines étapes pourraient inclure l’exploration d’autres types d’a
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'un avertissement de substitution de police ?**
-   - Il vous avertit lorsqu'une police spécifiée n'est pas disponible pendant la conversion et qu'un substitut est utilisé à la place.
+**Qu'est-ce qu'un avertissement de substitution de police ?**  
+Il vous avertit lorsqu'une police spécifiée n'est pas disponible pendant la conversion et qu'un substitut est utilisé à la place.
 
-2. **Comment appliquer une licence temporaire pour Aspose.Cells ?**
-   - Obtenez votre permis temporaire auprès de [Licence temporaire Aspose](https://purchase.aspose.com/temporary-license/) et l'inclure dans la configuration de votre projet.
+**Comment appliquer une licence temporaire pour Aspose.Cells ?**  
+Obtenez votre permis temporaire auprès de [Licence temporaire Aspose](https://purchase.aspose.com/temporary-license/) et l'inclure dans la configuration de votre projet.
 
-3. **Puis-je utiliser cette fonctionnalité avec d’autres formats de fichiers en plus du PDF ?**
-   - Oui, des rappels similaires peuvent être utilisés pour différents formats de sortie pris en charge par Aspose.Cells.
+**Puis-je utiliser cette fonctionnalité avec d’autres formats de fichiers en plus du PDF ?**  
+Oui, des rappels similaires peuvent être utilisés pour différents formats de sortie pris en charge par Aspose.Cells.
 
-4. **Que dois-je faire si aucun avertissement ne s'affiche pendant la conversion ?**
-   - Assurez-vous que le `WarningCallback` est correctement défini dans vos options de sauvegarde et vérifiez qu'il y a effectivement des substitutions de polices.
+**Que dois-je faire si aucun avertissement ne s'affiche pendant la conversion ?**  
+Assurez-vous que le `WarningCallback` est correctement défini dans vos options de sauvegarde et vérifiez qu'il y a effectivement des substitutions de polices.
 
-5. **Où puis-je trouver plus d’exemples d’utilisation d’Aspose.Cells pour Java ?**
-   - Vérifier [Documentation Aspose](https://reference.aspose.com/cells/java/) pour des guides complets et des exemples de code.
+**Où puis-je trouver plus d’exemples d’utilisation d’Aspose.Cells pour Java ?**  
+Vérifier [Documentation Aspose](https://reference.aspose.com/cells/java/) pour des guides complets et des exemples de code.
 
 ## Ressources
 

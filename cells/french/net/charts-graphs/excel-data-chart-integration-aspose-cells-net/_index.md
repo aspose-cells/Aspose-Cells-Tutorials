@@ -178,20 +178,20 @@ Envisagez d’explorer davantage en vous plongeant dans des fonctionnalités plu
 
 ## Section FAQ
 
-1. **Comment installer Aspose.Cells pour .NET ?**
-   - Utilisez l’interface de ligne de commande .NET ou le gestionnaire de packages comme indiqué dans la section de configuration.
-   
-2. **Puis-je utiliser un essai gratuit d'Aspose.Cells ?**
-   - Oui, téléchargez-le et explorez ses fonctionnalités sans limites.
+**Comment installer Aspose.Cells pour .NET ?**  
+Utilisez l’interface de ligne de commande .NET ou le gestionnaire de packages comme indiqué dans la section de configuration.
 
-3. **Quels types de graphiques puis-je créer avec Aspose.Cells ?**
-   - Outre les graphiques à colonnes, vous pouvez créer des graphiques en courbes, à secteurs, en nuages de points et bien plus encore à l'aide de l'énumération ChartType.
-   
-4. **Comment gérer efficacement de grands ensembles de données dans Excel à l’aide d’Aspose.Cells ?**
-   - Optimisez en mettant à jour uniquement les cellules modifiées et en utilisant des opérations par lots.
+**Puis-je utiliser un essai gratuit d'Aspose.Cells ?**  
+Oui, téléchargez-le et explorez ses fonctionnalités sans limites.
 
-5. **Que faire si je rencontre des erreurs lors de l’enregistrement de mon classeur ?**
-   - Assurez-vous que le chemin de votre fichier est correct et que vous disposez des autorisations d'écriture sur le répertoire spécifié.
+**Quels types de graphiques puis-je créer avec Aspose.Cells ?**  
+Outre les graphiques à colonnes, vous pouvez créer des graphiques en courbes, à secteurs, en nuages de points et bien plus encore à l'aide de l'énumération ChartType.
+
+**Comment gérer efficacement de grands ensembles de données dans Excel à l’aide d’Aspose.Cells ?**  
+Optimisez en mettant à jour uniquement les cellules modifiées et en utilisant des opérations par lots.
+
+**Que faire si je rencontre des erreurs lors de l’enregistrement de mon classeur ?**  
+Assurez-vous que le chemin de votre fichier est correct et que vous disposez des autorisations d'écriture sur le répertoire spécifié.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/cells/net/)

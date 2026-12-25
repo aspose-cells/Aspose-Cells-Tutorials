@@ -177,16 +177,20 @@ Als nächste Schritte können Sie weitere erweiterte Funktionen von Aspose.Cells
 
 ## FAQ-Bereich
 
-1. **Wie verarbeite ich große Excel-Dateien mit Aspose.Cells?**
-   - Erwägen Sie die Verwendung von Streaming-APIs und die Verarbeitung in Stapeln für eine bessere Leistung.
-2. **Kann ich nur bestimmte Arbeitsblätter ändern?**
-   - Ja, Zugriff auf einzelne Arbeitsblätter über ihren Index oder Namen innerhalb der Arbeitsmappe `Worksheets` Sammlung.
-3. **Was passiert, wenn ich während der Entwicklung auf Lizenzprobleme stoße?**
-   - Stellen Sie sicher, dass Ihre temporäre Lizenz korrekt eingerichtet und für die Dauer der Testphase Ihres Projekts gültig ist.
-4. **Kann Aspose.Cells komplexe Excel-Formeln verarbeiten?**
-   - Absolut, es unterstützt eine große Bandbreite an Formeltypen, einschließlich benutzerdefinierter Funktionen.
-5. **Wie behebe ich Fehler bei Änderungen der Seiteneinrichtung?**
-   - Überprüfen Sie, ob die `PageSetup` Objekt ist nicht null, bevor versucht wird, seine Eigenschaften zu ändern.
+**Wie verarbeite ich große Excel-Dateien mit Aspose.Cells?**  
+Erwägen Sie die Verwendung von Streaming-APIs und die Verarbeitung in Stapeln für eine bessere Leistung.
+
+**Kann ich nur bestimmte Arbeitsblätter ändern?**  
+Ja, Zugriff auf einzelne Arbeitsblätter über ihren Index oder Namen innerhalb der Arbeitsmappe `Worksheets` Sammlung.
+
+**Was passiert, wenn ich während der Entwicklung auf Lizenzprobleme stoße?**  
+Stellen Sie sicher, dass Ihre temporäre Lizenz korrekt eingerichtet und für die Dauer der Testphase Ihres Projekts gültig ist.
+
+**Kann Aspose.Cells komplexe Excel-Formeln verarbeiten?**  
+Absolut, es unterstützt eine große Bandbreite an Formeltypen, einschließlich benutzerdefinierter Funktionen.
+
+**Wie behebe ich Fehler bei Änderungen der Seiteneinrichtung?**  
+Überprüfen Sie, ob die `PageSetup` Objekt ist nicht null, bevor versucht wird, seine Eigenschaften zu ändern.
 
 ## Ressourcen
 

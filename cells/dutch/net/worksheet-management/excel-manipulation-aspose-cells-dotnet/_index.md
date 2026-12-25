@@ -171,20 +171,21 @@ Je beheerst nu de kunst van het kopiëren en verplaatsen van werkbladen binnen e
 Ontdek de overige functies van Aspose.Cells, zoals gegevensmanipulatie- en opmaakmogelijkheden, om de mogelijkheden voor uw projecten optimaal te benutten.
 
 ## FAQ-sectie (H2)
-1. **Kan ik meerdere vellen tegelijk kopiëren?**
-   - Ja, doorloop een verzameling werkbladen en gebruik de `Copy` methode voor elk.
-   
-2. **Wat als het doelblad al bestaat bij het kopiëren tussen werkmappen?**
-   - De `Add()` Met deze methode wordt een nieuw werkblad gemaakt, ongeacht bestaande namen. Zorg voor een unieke naamgeving om overschrijven te voorkomen.
-   
-3. **Hoe kan ik grote bestanden efficiënt verwerken?**
-   - Overweeg om taken op te delen in kleinere stukken en waar mogelijk gebruik te maken van asynchrone bewerkingen.
 
-4. **Is het mogelijk om alleen geselecteerde gegevens binnen een werkblad te kopiëren?**
-   - Met Aspose.Cells kunt u celbereiken kopiëren, waardoor u flexibel bent in welke gegevens u dupliceert.
+**Kan ik meerdere vellen tegelijk kopiëren?**  
+Ja, doorloop een verzameling werkbladen en gebruik de `Copy` methode voor elk.
 
-5. **Welke licentieopties zijn beschikbaar voor commercieel gebruik?**
-   - Aspose biedt verschillende prijsmodellen. Neem contact op met hun verkoopteam voor gedetailleerde informatie afgestemd op uw behoeften.
+**Wat als het doelblad al bestaat bij het kopiëren tussen werkmappen?**  
+De `Add()` Met deze methode wordt een nieuw werkblad gemaakt, ongeacht bestaande namen. Zorg voor een unieke naamgeving om overschrijven te voorkomen.
+
+**Hoe kan ik grote bestanden efficiënt verwerken?**  
+Overweeg om taken op te delen in kleinere stukken en waar mogelijk gebruik te maken van asynchrone bewerkingen.
+
+**Is het mogelijk om alleen geselecteerde gegevens binnen een werkblad te kopiëren?**  
+Met Aspose.Cells kunt u celbereiken kopiëren, waardoor u flexibel bent in welke gegevens u dupliceert.
+
+**Welke licentieopties zijn beschikbaar voor commercieel gebruik?**  
+Aspose biedt verschillende prijsmodellen. Neem contact op met hun verkoopteam voor gedetailleerde informatie afgestemd op uw behoeften.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/cells/net/)

@@ -110,16 +110,21 @@ En suivant ce guide, vous avez appris à convertir des feuilles de calcul Excel 
 Pour une exploration plus approfondie, consultez le [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/).
 
 ## Section FAQ
-1. **Comment gérer des fichiers Excel volumineux ?**
-   - Optimisez la mémoire en traitant par morceaux et en supprimant rapidement les objets.
-2. **Puis-je convertir vers d’autres formats que TIFF ?**
-   - Oui, Aspose.Cells prend en charge plusieurs types d'images. Ajuster `ImageType` par conséquent.
-3. **Quels sont les problèmes courants lors de la conversion d’images ?**
-   - Assurez-vous que toutes les feuilles de calcul sont chargées correctement ; vérifiez les chemins d’accès aux fichiers et les autorisations.
-4. **Comment améliorer la vitesse de conversion ?**
-   - Réduisez la résolution de l'image si la haute qualité n'est pas essentielle, ce qui réduit le temps de traitement.
-5. **Où puis-je obtenir de l'aide pour Aspose.Cells ?**
-   - Visitez le [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9) pour l'assistance communautaire et professionnelle.
+
+**Comment gérer des fichiers Excel volumineux ?**  
+Optimisez la mémoire en traitant par morceaux et en supprimant rapidement les objets.
+
+**Puis-je convertir vers d’autres formats que TIFF ?**  
+Oui, Aspose.Cells prend en charge plusieurs types d'images. Ajuster `ImageType` par conséquent.
+
+**Quels sont les problèmes courants lors de la conversion d’images ?**  
+Assurez-vous que toutes les feuilles de calcul sont chargées correctement ; vérifiez les chemins d’accès aux fichiers et les autorisations.
+
+**Comment améliorer la vitesse de conversion ?**  
+Réduisez la résolution de l'image si la haute qualité n'est pas essentielle, ce qui réduit le temps de traitement.
+
+**Où puis-je obtenir de l'aide pour Aspose.Cells ?**  
+Visitez le [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9) pour l'assistance communautaire et professionnelle.
 
 ## Ressources
 - **Documentation**: [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/)

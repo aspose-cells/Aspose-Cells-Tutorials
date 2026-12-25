@@ -137,20 +137,20 @@ license.SetLicense("Path to your license file");
 
 ## 常见问题解答部分
 
-1. **与传统 Interop 相比，使用 Aspose.Cells 有什么优势？**
-   - Aspose.Cells 提供增强的性能和灵活性，并且不需要在服务器上安装 Microsoft Office。
+**与传统 Interop 相比，使用 Aspose.Cells 有什么优势？**  
+Aspose.Cells 提供增强的性能和灵活性，并且不需要在服务器上安装 Microsoft Office。
 
-2. **我可以在没有活动 Excel 安装的情况下自动执行 Excel 任务吗？**
-   - 是的，使用 Aspose.Cells for .NET，您可以独立于 Excel 执行大多数操作。
+**我可以在没有活动 Excel 安装的情况下自动执行 Excel 任务吗？**  
+是的，使用 Aspose.Cells for .NET，您可以独立于 Excel 执行大多数操作。
 
-3. **如何处理自动化脚本中的异常？**
-   - 使用 try-catch 块有效地捕获和管理错误，确保您的应用程序保持健壮。
+**如何处理自动化脚本中的异常？**  
+使用 try-catch 块有效地捕获和管理错误，确保您的应用程序保持健壮。
 
-4. **使用 Interop 打开文件时常见问题有哪些？**
-   - 经常会出现文件锁或权限问题；确保没有其他进程同时访问该文件。
+**使用 Interop 打开文件时常见问题有哪些？**  
+经常会出现文件锁或权限问题；确保没有其他进程同时访问该文件。
 
-5. **我可以在多线程环境中使用 Aspose.Cells 吗？**
-   - 是的，但请记住，Aspose.Cells 对象默认不是线程安全的，因此要适当管理访问权限。
+**我可以在多线程环境中使用 Aspose.Cells 吗？**  
+是的，但请记住，Aspose.Cells 对象默认不是线程安全的，因此要适当管理访问权限。
 
 ## 资源
 - [Aspose.Cells文档](https://reference.aspose.com/cells/net/)

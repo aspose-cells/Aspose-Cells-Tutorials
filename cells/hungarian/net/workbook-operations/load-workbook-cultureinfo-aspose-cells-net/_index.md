@@ -135,20 +135,20 @@ Következő lépésként kísérletezzen különböző kultúrákkal, vagy fedez
 
 ## GYIK szekció
 
-1. **Mi van, ha hibákat tapasztalok a kulturális karakterláncokkal?**
-   - Ellenőrizd a régiókódokat, és győződj meg róla, hogy azok megegyeznek a .NET-ekkel. `CultureInfo` szabványok.
+**Mi van, ha hibákat tapasztalok a kulturális karakterláncokkal?**  
+Ellenőrizd a régiókódokat, és győződj meg róla, hogy azok megegyeznek a .NET-ekkel. `CultureInfo` szabványok.
 
-2. **Használhatom ezt a módszert nem numerikus adatokhoz?**
-   - Bár ez az útmutató a számokra összpontosít, hasonló elvek vonatkoznak más regionális formátumokra is, például a dátumokra.
+**Használhatom ezt a módszert nem numerikus adatokhoz?**  
+Bár ez az útmutató a számokra összpontosít, hasonló elvek vonatkoznak más regionális formátumokra is, például a dátumokra.
 
-3. **Van-e korlátozás arra vonatkozóan, hogy hány munkafüzetet dolgozhatok fel egyszerre?**
-   - A teljesítmény a rendszer erőforrásaitól függ; az Aspose.Cells azonban a nagy adathalmazok hatékony kezelésére van optimalizálva.
+**Van-e korlátozás arra vonatkozóan, hogy hány munkafüzetet dolgozhatok fel egyszerre?**  
+A teljesítmény a rendszer erőforrásaitól függ; az Aspose.Cells azonban a nagy adathalmazok hatékony kezelésére van optimalizálva.
 
-4. **Milyen gyakori buktatók vannak a CultureInfo beállításakor?**
-   - A helytelen konfigurálás `NumberFvagymat` or `DateTimeFormat` tulajdonságok helytelen adatelemzéshez vezethetnek.
+**Milyen gyakori buktatók vannak a CultureInfo beállításakor?**  
+A helytelen konfigurálás `NumberFvagymat` or `DateTimeFormat` tulajdonságok helytelen adatelemzéshez vezethetnek.
 
-5. **Hogyan kezeljem a nem támogatott fájlformátumokat?**
-   - Győződjön meg arról, hogy a bemeneti fájlok az Aspose.Cells által támogatott formátumban vannak, például Excelben vagy HTML-ben.
+**Hogyan kezeljem a nem támogatott fájlformátumokat?**  
+Győződjön meg arról, hogy a bemeneti fájlok az Aspose.Cells által támogatott formátumban vannak, például Excelben vagy HTML-ben.
 
 ## Erőforrás
 

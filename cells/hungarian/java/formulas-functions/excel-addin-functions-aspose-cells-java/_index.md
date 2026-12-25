@@ -178,20 +178,20 @@ Fedezze fel az Aspose.Cells által kínált további funkciókat, vagy integrál
 
 ## GYIK szekció
 
-1. **Milyen előfeltételei vannak az Aspose.Cells használatának?**
-   - Működő Java környezet és az Excel műveletek alapvető ismerete szükséges.
+**Milyen előfeltételei vannak az Aspose.Cells használatának?**  
+Működő Java környezet és az Excel műveletek alapvető ismerete szükséges.
 
-2. **Hogyan kezeljem a hibákat egy bővítményfüggvény regisztrálásakor?**
-   - Győződjön meg arról, hogy a fájl elérési útja helyes, és hogy a függvénynevek pontosan megegyeznek a bővítményben szereplőkkel.
+**Hogyan kezeljem a hibákat egy bővítményfüggvény regisztrálásakor?**  
+Győződjön meg arról, hogy a fájl elérési útja helyes, és hogy a függvénynevek pontosan megegyeznek a bővítményben szereplőkkel.
 
-3. **Használhatom ezt a funkciót .NET projektekhez is?**
-   - Ez az oktatóanyag az Aspose.Cells for Java-ra összpontosít; azonban hasonló funkciók léteznek az Aspose.Cells for .NET-ben is.
+**Használhatom ezt a funkciót .NET projektekhez is?**  
+Ez az oktatóanyag az Aspose.Cells for Java-ra összpontosít; azonban hasonló funkciók léteznek az Aspose.Cells for .NET-ben is.
 
-4. **Hol találok további példákat az Excel függvények Java nyelven történő használatára?**
-   - A [Aspose dokumentáció](https://reference.aspose.com/cells/java/) kiterjedt útmutatókat és kódmintákat kínál.
+**Hol találok további példákat az Excel függvények Java nyelven történő használatára?**  
+A [Aspose dokumentáció](https://reference.aspose.com/cells/java/) kiterjedt útmutatókat és kódmintákat kínál.
 
-5. **Mit tegyek, ha a függvény nem a várt módon fut?**
-   - Ellenőrizze a képlet szintaxisát, győződjön meg arról, hogy a bővítmény megfelelően van betöltve, és ellenőrizze az esetleges függőségeket.
+**Mit tegyek, ha a függvény nem a várt módon fut?**  
+Ellenőrizze a képlet szintaxisát, győződjön meg arról, hogy a bővítmény megfelelően van betöltve, és ellenőrizze az esetleges függőségeket.
 
 ## Erőforrás
 

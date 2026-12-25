@@ -135,20 +135,21 @@ Hãy cân nhắc khám phá các chức năng bổ sung do Aspose.Cells cung c�
 **Kêu gọi hành động**: Hãy thử triển khai giải pháp và khám phá xem nó phù hợp như thế nào với dự án của bạn!
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để cài đặt Aspose.Cells cho .NET?**
-   - Sử dụng .NET CLI hoặc Package Manager trong Visual Studio để thêm nó vào dự án của bạn.
 
-2. **Tôi có thể sử dụng thư viện này cho các tệp Excel lớn không?**
-   - Có, nhưng hãy cân nhắc tối ưu hóa việc sử dụng bộ nhớ bằng cách xử lý dữ liệu theo từng phần.
+**Làm thế nào để cài đặt Aspose.Cells cho .NET?**  
+Sử dụng .NET CLI hoặc Package Manager trong Visual Studio để thêm nó vào dự án của bạn.
 
-3. **Một số vấn đề thường gặp khi sao chép cột là gì?**
-   - Đảm bảo chỉ mục cột và đường dẫn sổ làm việc được đặt chính xác để tránh ngoại lệ.
+**Tôi có thể sử dụng thư viện này cho các tệp Excel lớn không?**  
+Có, nhưng hãy cân nhắc tối ưu hóa việc sử dụng bộ nhớ bằng cách xử lý dữ liệu theo từng phần.
 
-4. **Có giới hạn số cột tôi có thể sao chép không?**
-   - Về mặt lý thuyết thì không; tuy nhiên, hiệu suất có thể thay đổi tùy theo khả năng của hệ thống.
+**Một số vấn đề thường gặp khi sao chép cột là gì?**  
+Đảm bảo chỉ mục cột và đường dẫn sổ làm việc được đặt chính xác để tránh ngoại lệ.
 
-5. **Tôi phải xử lý lỗi trong quá trình vận hành như thế nào?**
-   - Triển khai các khối try-catch để quản lý ngoại lệ và gỡ lỗi hiệu quả.
+**Có giới hạn số cột tôi có thể sao chép không?**  
+Về mặt lý thuyết thì không; tuy nhiên, hiệu suất có thể thay đổi tùy theo khả năng của hệ thống.
+
+**Tôi phải xử lý lỗi trong quá trình vận hành như thế nào?**  
+Triển khai các khối try-catch để quản lý ngoại lệ và gỡ lỗi hiệu quả.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/)

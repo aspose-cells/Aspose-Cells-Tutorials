@@ -147,20 +147,20 @@ In this guide, you've learned how to use **Aspose.Cells for .NET** to efficientl
 
 ## FAQ Section
 
-1. **How do I ensure only specific sheets are loaded?** 
-   Use a custom `LoadFilter` to specify which sheets should be processed based on their names or other criteria.
+**How do I ensure only specific sheets are loaded?**  
+Use a custom `LoadFilter` to specify which sheets should be processed based on their names or other criteria.
 
-2. **Can I load multiple specific sheets using Aspose.Cells?**
-   Yes, modify the `StartSheet` method in your custom filter to include additional conditions for loading multiple sheets.
+**Can I load multiple specific sheets using Aspose.Cells?**  
+Yes, modify the `StartSheet` method in your custom filter to include additional conditions for loading multiple sheets.
 
-3. **What happens if a sheet doesn't exist when specified in the LoadFilter?**
-   The workbook will still be loaded successfully, but the non-existent sheet will not be included in the processing.
+**What happens if a sheet doesn't exist when specified in the LoadFilter?**  
+The workbook will still be loaded successfully, but the non-existent sheet will not be included in the processing.
 
-4. **Is it possible to load data from specific ranges within a worksheet?**
-   Yes, you can extend your `LoadFilter` logic to specify loading options for particular cell ranges.
+**Is it possible to load data from specific ranges within a worksheet?**  
+Yes, you can extend your `LoadFilter` logic to specify loading options for particular cell ranges.
 
-5. **How do I handle licensing with Aspose.Cells?**
-   Obtain a free trial license or purchase one through the [Aspose website](https://purchase.aspose.com/buy) to remove evaluation limitations.
+**How do I handle licensing with Aspose.Cells?**  
+Obtain a free trial license or purchase one through the [Aspose website](https://purchase.aspose.com/buy) to remove evaluation limitations.
 
 ## Resources
 

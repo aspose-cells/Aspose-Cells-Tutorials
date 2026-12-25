@@ -126,16 +126,21 @@ Seguindo este guia, você aprendeu a definir uma área de impressão específica
 Pronto para se aprofundar? Aplique essas técnicas em seus projetos e veja como elas podem transformar o gerenciamento de arquivos do Excel!
 
 ## Seção de perguntas frequentes
-1. **Como instalo o Aspose.Cells no meu projeto?**
-   - Use o Gerenciador de Pacotes NuGet ou o .NET CLI, conforme mostrado acima, para integrar o Aspose.Cells à sua solução.
-2. **Posso usar o Aspose.Cells gratuitamente?**
-   - Sim, um teste gratuito está disponível com funcionalidades limitadas. Considere solicitar uma licença temporária para acesso total durante o desenvolvimento.
-3. **Quais são os problemas comuns ao definir áreas de impressão?**
-   - Certifique-se de que o índice da planilha e o intervalo de células especificados em `PrintArea` estão corretas para evitar erros.
-4. **Como faço para gerenciar a memória com o Aspose.Cells?**
-   - Descarte corretamente os objetos da pasta de trabalho após o uso, especialmente em aplicativos de grande escala, para evitar vazamentos de memória.
-5. **Quais outros recursos o Aspose.Cells oferece?**
-   - Além de definir áreas de impressão, ele inclui importação/exportação de dados, criação de gráficos e suporte avançado a fórmulas do Excel.
+
+**Como instalo o Aspose.Cells no meu projeto?**  
+Use o Gerenciador de Pacotes NuGet ou o .NET CLI, conforme mostrado acima, para integrar o Aspose.Cells à sua solução.
+
+**Posso usar o Aspose.Cells gratuitamente?**  
+Sim, um teste gratuito está disponível com funcionalidades limitadas. Considere solicitar uma licença temporária para acesso total durante o desenvolvimento.
+
+**Quais são os problemas comuns ao definir áreas de impressão?**  
+Certifique-se de que o índice da planilha e o intervalo de células especificados em `PrintArea` estão corretas para evitar erros.
+
+**Como faço para gerenciar a memória com o Aspose.Cells?**  
+Descarte corretamente os objetos da pasta de trabalho após o uso, especialmente em aplicativos de grande escala, para evitar vazamentos de memória.
+
+**Quais outros recursos o Aspose.Cells oferece?**  
+Além de definir áreas de impressão, ele inclui importação/exportação de dados, criação de gráficos e suporte avançado a fórmulas do Excel.
 
 ## Recursos
 - **Documentação:** [Referência Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

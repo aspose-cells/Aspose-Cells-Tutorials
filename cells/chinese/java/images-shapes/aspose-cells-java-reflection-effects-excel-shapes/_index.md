@@ -159,16 +159,21 @@ public class ApplyReflection {
 尝试在您的下一个项目中实施此解决方案，看看它如何提升您的 Excel 文件！
 
 ## 常见问题解答部分
-1. **我可以在单个形状上应用多种反射效果吗？**
-   - 是的，您可以根据需要使用不同的设置修改相同的形状实例。
-2. **使用 Aspose.Cells for Java 有哪些限制？**
-   - Aspose.Cells 虽然功能强大，但可能需要许可证才能获得全部功能并支持高级功能。
-3. **如何处理反射代码中的错误？**
-   - 使用 try-catch 块来管理异常并确保文件路径和索引正确。
-4. **是否可以自动将反射效果应用于多种形状？**
-   - 是的，循环遍历形状集合并以编程方式应用设置。
-5. **在哪里可以找到更多 Aspose.Cells 的示例？**
-   - 探索 [Aspose 文档](https://reference.aspose.com/cells/java/) 以及社区论坛以获取更多资源和支持。
+
+**我可以在单个形状上应用多种反射效果吗？**  
+是的，您可以根据需要使用不同的设置修改相同的形状实例。
+
+**使用 Aspose.Cells for Java 有哪些限制？**  
+Aspose.Cells 虽然功能强大，但可能需要许可证才能获得全部功能并支持高级功能。
+
+**如何处理反射代码中的错误？**  
+使用 try-catch 块来管理异常并确保文件路径和索引正确。
+
+**是否可以自动将反射效果应用于多种形状？**  
+是的，循环遍历形状集合并以编程方式应用设置。
+
+**在哪里可以找到更多 Aspose.Cells 的示例？**  
+探索 [Aspose 文档](https://reference.aspose.com/cells/java/) 以及社区论坛以获取更多资源和支持。
 
 ## 资源
 - **文档：** [Aspose.Cells for Java文档](https://reference.aspose.com/cells/java/)

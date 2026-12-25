@@ -142,16 +142,21 @@ Je hebt geleerd hoe je Aspose.Cells voor Java kunt instellen en gebruiken om FOD
 Klaar om aan de slag te gaan? Implementeer deze stappen in uw project en zie hoe Aspose.Cells uw dataverwerkingsmogelijkheden verbetert!
 
 ## FAQ-sectie
-1. **Wat is een FODS-bestand en waarom moet ik Aspose.Cells voor Java gebruiken om het te openen?**
-   - Een FODS-bestand is een formaat dat wordt gebruikt voor het opslaan van gestructureerde data. Aspose.Cells biedt robuuste ondersteuning voor het openen van deze bestanden in Java.
-2. **Kan ik grote FODS-bestanden efficiënt verwerken met Aspose.Cells?**
-   - Ja, door de aanbevolen procedures voor geheugenbeheer en efficiënte laadopties te volgen.
-3. **Moet ik Aspose.Cells kopen om het gedurende een proefperiode te kunnen gebruiken?**
-   - Nee, u kunt een gratis proefversie downloaden van de Aspose-website.
-4. **Hoe ga ik om met fouten bij het openen van FODS-bestanden?**
-   - Controleer uw bestandspaden en zorg ervoor dat u compatibele bibliotheekversies gebruikt.
-5. **Welke andere functies biedt Aspose.Cells voor Java-ontwikkelaars?**
-   - Naast het openen van bestanden ondersteunt het ook gegevensmanipulatie, conversie naar verschillende formaten en nog veel meer.
+
+**Wat is een FODS-bestand en waarom moet ik Aspose.Cells voor Java gebruiken om het te openen?**  
+Een FODS-bestand is een formaat dat wordt gebruikt voor het opslaan van gestructureerde data. Aspose.Cells biedt robuuste ondersteuning voor het openen van deze bestanden in Java.
+
+**Kan ik grote FODS-bestanden efficiënt verwerken met Aspose.Cells?**  
+Ja, door de aanbevolen procedures voor geheugenbeheer en efficiënte laadopties te volgen.
+
+**Moet ik Aspose.Cells kopen om het gedurende een proefperiode te kunnen gebruiken?**  
+Nee, u kunt een gratis proefversie downloaden van de Aspose-website.
+
+**Hoe ga ik om met fouten bij het openen van FODS-bestanden?**  
+Controleer uw bestandspaden en zorg ervoor dat u compatibele bibliotheekversies gebruikt.
+
+**Welke andere functies biedt Aspose.Cells voor Java-ontwikkelaars?**  
+Naast het openen van bestanden ondersteunt het ook gegevensmanipulatie, conversie naar verschillende formaten en nog veel meer.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/cells/java/)

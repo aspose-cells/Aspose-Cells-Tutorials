@@ -175,20 +175,20 @@ Kolejne kroki mogą obejmować eksplorację innych funkcji pakietu Aspose.Cells 
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Cells?**
-   - Aspose.Cells to biblioteka umożliwiająca programistom pracę z plikami Excela programowo w różnych językach programowania, w tym Java.
-   
-2. **Jak zainstalować Aspose.Cells dla Java?**
-   - Użyj narzędzi do zarządzania zależnościami Maven lub Gradle, jak pokazano powyżej.
+**Czym jest Aspose.Cells?**  
+Aspose.Cells to biblioteka umożliwiająca programistom pracę z plikami Excela programowo w różnych językach programowania, w tym Java.
 
-3. **Czy mogę wykorzystać to rozwiązanie w zastosowaniach komercyjnych?**
-   - Tak, ale będziesz potrzebować ważnej licencji od Aspose, aby uniknąć ograniczeń dotyczących oceny.
+**Jak zainstalować Aspose.Cells dla Java?**  
+Użyj narzędzi do zarządzania zależnościami Maven lub Gradle, jak pokazano powyżej.
 
-4. **Dlaczego skalowalne szerokości kolumn są ważne?**
-   - Gwarantują, że eksportowane pliki HTML będą dobrze dostosowywać się do różnych rozmiarów i rozdzielczości ekranów.
+**Czy mogę wykorzystać to rozwiązanie w zastosowaniach komercyjnych?**  
+Tak, ale będziesz potrzebować ważnej licencji od Aspose, aby uniknąć ograniczeń dotyczących oceny.
 
-5. **Jakie inne formaty oprócz Excela obsługuje Aspose.Cells?**
-   - Oprócz plików Excel (XLS, XLSX) obsługuje również pliki CSV, PDF i inne.
+**Dlaczego skalowalne szerokości kolumn są ważne?**  
+Gwarantują, że eksportowane pliki HTML będą dobrze dostosowywać się do różnych rozmiarów i rozdzielczości ekranów.
+
+**Jakie inne formaty oprócz Excela obsługuje Aspose.Cells?**  
+Oprócz plików Excel (XLS, XLSX) obsługuje również pliki CSV, PDF i inne.
 
 Aby uzyskać dalsze informacje i dokumentację, odwiedź stronę [Dokumentacja Aspose.Cells dla Java](https://reference.aspose.com/cells/java/).
 

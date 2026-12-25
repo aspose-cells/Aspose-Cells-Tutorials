@@ -126,16 +126,21 @@ Den här guiden utforskade hur man använder Aspose.Cells för Java för att ska
 Redo att ta dina färdigheter vidare? Fördjupa dig i [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/java/) och försök att implementera dessa tekniker i dina projekt idag!
 
 ## FAQ-sektion
-1. **Vad används Aspose.Cells för Java till?**
-   - Det är ett kraftfullt bibliotek för manipulering av Excel-filer, vilket gör det möjligt för utvecklare att skapa, modifiera och hantera arbetsböcker programmatiskt.
-2. **Kan jag använda Aspose.Cells utan licens?**
-   - Ja, men med begränsade funktioner. En tillfällig eller permanent licens krävs för fullständig åtkomst.
-3. **Hur lägger jag till data i min arbetsbok när den har skapats?**
-   - Använd `Worksheet` och `Cells` klasser för att mata in och manipulera data i dina ark.
-4. **Är Aspose.Cells kompatibelt med alla Excel-versioner?**
-   - Den stöder ett brett utbud av Excel-format, vilket säkerställer kompatibilitet mellan olika versioner.
-5. **Vilka är några vanliga problem när man använder Aspose.Cells?**
-   - Vanliga utmaningar inkluderar att hantera stora datamängder effektivt och konfigurera sidinställningar korrekt – se dokumentationen för felsökningstips.
+
+**Vad används Aspose.Cells för Java till?**  
+Det är ett kraftfullt bibliotek för manipulering av Excel-filer, vilket gör det möjligt för utvecklare att skapa, modifiera och hantera arbetsböcker programmatiskt.
+
+**Kan jag använda Aspose.Cells utan licens?**  
+Ja, men med begränsade funktioner. En tillfällig eller permanent licens krävs för fullständig åtkomst.
+
+**Hur lägger jag till data i min arbetsbok när den har skapats?**  
+Använd `Worksheet` och `Cells` klasser för att mata in och manipulera data i dina ark.
+
+**Är Aspose.Cells kompatibelt med alla Excel-versioner?**  
+Den stöder ett brett utbud av Excel-format, vilket säkerställer kompatibilitet mellan olika versioner.
+
+**Vilka är några vanliga problem när man använder Aspose.Cells?**  
+Vanliga utmaningar inkluderar att hantera stora datamängder effektivt och konfigurera sidinställningar korrekt – se dokumentationen för felsökningstips.
 
 ## Resurser
 - [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/java/)

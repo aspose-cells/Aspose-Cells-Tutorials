@@ -126,16 +126,20 @@ Veri sunumlarınızı dönüştürmek için bu çözümü bugün uygulamaya çal
 
 ## SSS Bölümü (H2)
 
-1. **Aspose.Cells for .NET nedir?**
-   - Microsoft Office'e ihtiyaç duymadan Excel dosyaları üzerinde işlem yapabileceğiniz bir kütüphane.
-2. **Aspose.Cells'i diğer programlama dilleriyle birlikte kullanabilir miyim?**
-   - Evet, aralarında Java, C++ ve Python'un da bulunduğu dilleri destekliyor.
-3. **Büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**
-   - Etkili bellek yönetimi için optimize edilmiş yöntemleri kullanın.
-4. **Veri etiketlerinin ötesinde grafik özelleştirme desteği var mı?**
-   - Kesinlikle! Aspose.Cells'de mevcut çeşitli grafik biçimlendirme seçeneklerini keşfedin.
-5. **Aspose.Cells kullanımına dair daha fazla örneği nerede bulabilirim?**
-   - Ziyaret edin [Aspose Belgeleri](https://reference.aspose.com/cells/net/) ve GitHub depolarındaki örnek projeleri inceleyin.
+**Aspose.Cells for .NET nedir?**  
+Microsoft Office'e ihtiyaç duymadan Excel dosyaları üzerinde işlem yapabileceğiniz bir kütüphane.
+
+**Aspose.Cells'i diğer programlama dilleriyle birlikte kullanabilir miyim?**  
+Evet, aralarında Java, C++ ve Python'un da bulunduğu dilleri destekliyor.
+
+**Büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**  
+Etkili bellek yönetimi için optimize edilmiş yöntemleri kullanın.
+
+**Veri etiketlerinin ötesinde grafik özelleştirme desteği var mı?**  
+Kesinlikle! Aspose.Cells'de mevcut çeşitli grafik biçimlendirme seçeneklerini keşfedin.
+
+**Aspose.Cells kullanımına dair daha fazla örneği nerede bulabilirim?**  
+Ziyaret edin [Aspose Belgeleri](https://reference.aspose.com/cells/net/) ve GitHub depolarındaki örnek projeleri inceleyin.
 
 ## Kaynaklar
 - **Belgeleme**: Daha fazla bilgi edinmek için: [Aspose.Cells .NET Başvurusu](https://reference.aspose.com/cells/net/).

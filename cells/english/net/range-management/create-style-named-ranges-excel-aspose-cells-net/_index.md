@@ -150,20 +150,20 @@ You've now mastered creating and styling named ranges in Excel using Aspose.Cell
 
 ## FAQ Section
 
-1. **What is a named range?**
-   A named range allows you to assign a descriptive name to a specific set of cells within an Excel sheet, simplifying data referencing.
+**What is a named range?**  
+A named range allows you to assign a descriptive name to a specific set of cells within an Excel sheet, simplifying data referencing.
 
-2. **How do I apply multiple styles to a range using Aspose.Cells .NET?**
-   Create separate `Style` objects for each style attribute and apply them sequentially using the `SetStyle` method.
+**How do I apply multiple styles to a range using Aspose.Cells .NET?**  
+Create separate `Style` objects for each style attribute and apply them sequentially using the `SetStyle` method.
 
-3. **Can I use named ranges across different worksheets in the same workbook?**
-   Yes, named ranges can be defined on any worksheet within the same workbook, enhancing inter-sheet references.
+**Can I use named ranges across different worksheets in the same workbook?**  
+Yes, named ranges can be defined on any worksheet within the same workbook, enhancing inter-sheet references.
 
-4. **What are some common issues when styling ranges with Aspose.Cells .NET?**
-   Common issues include forgetting to apply a license before operations or incorrectly setting style attributes due to incorrect property names.
+**What are some common issues when styling ranges with Aspose.Cells .NET?**  
+Common issues include forgetting to apply a license before operations or incorrectly setting style attributes due to incorrect property names.
 
-5. **How do I ensure my Excel files remain optimized after using Aspose.Cells for .NET?**
-   Regularly clean up unused named ranges and styles, and consider using batch updates for efficiency.
+**How do I ensure my Excel files remain optimized after using Aspose.Cells for .NET?**  
+Regularly clean up unused named ranges and styles, and consider using batch updates for efficiency.
 
 ## Resources
 

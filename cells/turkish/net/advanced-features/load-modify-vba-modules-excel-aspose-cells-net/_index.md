@@ -111,16 +111,21 @@ Bu eğitimde, Aspose.Cells for .NET kullanarak Excel dosyalarında VBA modüller
 Bu çözümü gerçek dünya senaryosunda uygulamaya çalışın veya belirli iş gereksinimlerine göre VBA modüllerini yönetmek için ek mantık ekleyerek denemeler yapın.
 
 ## SSS Bölümü
-1. **Lisans satın almadan Aspose.Cells for .NET'i kullanabilir miyim?**
-   - Evet, kütüphanenin tüm yeteneklerini test etmek için ücretsiz denemeye başlayabilirsiniz.
-2. **Excel dosyalarını yüklerken oluşan hataları nasıl çözerim?**
-   - Kodunuzu try-catch bloklarına sarın ve istisnaları uygun şekilde işleyin, örneğin: `FileLoadException`.
-3. **Sadece belirli tipteki VBA modüllerini değiştirmek mümkün müdür?**
-   - Evet, hedef modüllere adlarına veya diğer özelliklerine göre koşullu denetimler ekleyebilirsiniz.
-4. **Belirtilen dize modülün kodunda bulunmazsa ne olur?**
-   - Eşleşme olmadan hiçbir değiştirme gerçekleştirilmediği için kod değişmeden kalır.
-5. **Aspose.Cells kullanarak VBA proje referanslarını değiştirebilir miyim?**
-   - Referansların doğrudan manipülasyonu desteklenmese de, davranışı dolaylı olarak değiştirmek için modül kodlarını programlı olarak ayarlayabilirsiniz.
+
+**Lisans satın almadan Aspose.Cells for .NET'i kullanabilir miyim?**  
+Evet, kütüphanenin tüm yeteneklerini test etmek için ücretsiz denemeye başlayabilirsiniz.
+
+**Excel dosyalarını yüklerken oluşan hataları nasıl çözerim?**  
+Kodunuzu try-catch bloklarına sarın ve istisnaları uygun şekilde işleyin, örneğin: `FileLoadException`.
+
+**Sadece belirli tipteki VBA modüllerini değiştirmek mümkün müdür?**  
+Evet, hedef modüllere adlarına veya diğer özelliklerine göre koşullu denetimler ekleyebilirsiniz.
+
+**Belirtilen dize modülün kodunda bulunmazsa ne olur?**  
+Eşleşme olmadan hiçbir değiştirme gerçekleştirilmediği için kod değişmeden kalır.
+
+**Aspose.Cells kullanarak VBA proje referanslarını değiştirebilir miyim?**  
+Referansların doğrudan manipülasyonu desteklenmese de, davranışı dolaylı olarak değiştirmek için modül kodlarını programlı olarak ayarlayabilirsiniz.
 
 ## Kaynaklar
 - [Aspose.Cells for .NET Belgeleri](https://reference.aspose.com/cells/net/)

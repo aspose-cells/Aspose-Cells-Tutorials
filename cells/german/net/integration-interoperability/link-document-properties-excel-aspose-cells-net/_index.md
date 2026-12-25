@@ -166,20 +166,20 @@ Um die Möglichkeiten von Aspose.Cells weiter zu erkunden, experimentieren Sie m
 
 ## FAQ-Bereich
 
-1. **Kann ich mehrere Eigenschaften mit demselben Bereich verknüpfen?**
-   - Ja, Sie können mehrere Eigenschaften mit einem einzigen Inhaltsbereich innerhalb Ihrer Excel-Datei verknüpfen.
+**Kann ich mehrere Eigenschaften mit demselben Bereich verknüpfen?**  
+Ja, Sie können mehrere Eigenschaften mit einem einzigen Inhaltsbereich innerhalb Ihrer Excel-Datei verknüpfen.
 
-2. **Was passiert, wenn mein verknüpfter Bereich gelöscht wird?**
-   - Die Eigenschaft bleibt bestehen, verliert jedoch ihre dynamische Verknüpfung, bis sie erneut mit einem vorhandenen Bereich verknüpft wird.
+**Was passiert, wenn mein verknüpfter Bereich gelöscht wird?**  
+Die Eigenschaft bleibt bestehen, verliert jedoch ihre dynamische Verknüpfung, bis sie erneut mit einem vorhandenen Bereich verknüpft wird.
 
-3. **Wie entferne ich einen Link aus einer Dokumenteigenschaft?**
-   - Legen Sie einfach die Eigenschaft fest `IsLinkedToContent` Attribut zu `false`.
+**Wie entferne ich einen Link aus einer Dokumenteigenschaft?**  
+Legen Sie einfach die Eigenschaft fest `IsLinkedToContent` Attribut zu `false`.
 
-4. **Kann dies für mehrere Dateien gleichzeitig automatisiert werden?**
-   - Ja, indem Sie ein Verzeichnis mit Excel-Dateien durchlaufen und dieselbe Verknüpfungslogik anwenden.
+**Kann dies für mehrere Dateien gleichzeitig automatisiert werden?**  
+Ja, indem Sie ein Verzeichnis mit Excel-Dateien durchlaufen und dieselbe Verknüpfungslogik anwenden.
 
-5. **Welche Long-Tail-Keywords beziehen sich auf die Verknüpfungseigenschaften von Aspose.Cells .NET?**
-   - „Aspose.Cells dynamische Dokumenteigenschaftenverknüpfung“, „Automatisierung von Excel-Inhaltsbereichseigenschaften mit Aspose.“
+**Welche Long-Tail-Keywords beziehen sich auf die Verknüpfungseigenschaften von Aspose.Cells .NET?**  
+„Aspose.Cells dynamische Dokumenteigenschaftenverknüpfung“, „Automatisierung von Excel-Inhaltsbereichseigenschaften mit Aspose.“
 
 ## Ressourcen
 

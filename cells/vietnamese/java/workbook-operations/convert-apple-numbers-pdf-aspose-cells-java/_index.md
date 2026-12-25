@@ -155,16 +155,20 @@ Hãy thử tự mình triển khai giải pháp với bản dùng thử miễn p
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Cells dành cho Java là gì?**
-   - Đây là một thư viện mạnh mẽ cho phép xử lý bảng tính trong các ứng dụng Java.
-2. **Tôi có thể sử dụng Aspose.Cells để chuyển đổi các tệp Excel không?**
-   - Có, nó hỗ trợ nhiều định dạng khác nhau bao gồm Excel và Numbers.
-3. **Có mất phí gì khi sử dụng Aspose.Cells không?**
-   - Có bản dùng thử miễn phí; để có các tính năng mở rộng, cần phải mua giấy phép.
-4. **Tôi phải xử lý lỗi như thế nào khi tải bảng tính?**
-   - Đảm bảo đường dẫn tệp là chính xác và bạn đang sử dụng định dạng được hỗ trợ.
-5. **Yêu cầu hệ thống để chạy Aspose.Cells là gì?**
-   - Khuyến khích sử dụng Java 8 trở lên; không có hạn chế cụ thể nào về phần cứng ngoài nhu cầu ứng dụng thông thường.
+**Aspose.Cells dành cho Java là gì?**  
+Đây là một thư viện mạnh mẽ cho phép xử lý bảng tính trong các ứng dụng Java.
+
+**Tôi có thể sử dụng Aspose.Cells để chuyển đổi các tệp Excel không?**  
+Có, nó hỗ trợ nhiều định dạng khác nhau bao gồm Excel và Numbers.
+
+**Có mất phí gì khi sử dụng Aspose.Cells không?**  
+Có bản dùng thử miễn phí; để có các tính năng mở rộng, cần phải mua giấy phép.
+
+**Tôi phải xử lý lỗi như thế nào khi tải bảng tính?**  
+Đảm bảo đường dẫn tệp là chính xác và bạn đang sử dụng định dạng được hỗ trợ.
+
+**Yêu cầu hệ thống để chạy Aspose.Cells là gì?**  
+Khuyến khích sử dụng Java 8 trở lên; không có hạn chế cụ thể nào về phần cứng ngoài nhu cầu ứng dụng thông thường.
 
 ## Tài nguyên
 

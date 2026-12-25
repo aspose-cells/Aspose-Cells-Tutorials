@@ -122,16 +122,22 @@ Aspose.Cells 可用于各种场景，包括：
 - 尝试不同的验证规则来了解它们对数据完整性的影响。
 **号召性用语：** 尝试在您的项目中实施这些解决方案以简化您的 Excel 任务！
 ## 常见问题解答部分
-1. **什么是 Aspose.Cells for Java？**
-   - 它是一个允许 Java 应用程序以编程方式读取、写入和操作 Excel 文件的库。
-2. **我可以将 Aspose.Cells 与大型工作簿一起使用吗？**
-   - 是的，但请考虑性能优化，例如仅加载必要的工作表和高效的内存管理。
-3. **如何将多个验证应用于单个单元格区域？**
-   - 访问工作表内的不同验证对象 `Validations` 收集并根据需要配置它们。
-4. **Aspose.Cells for Java 支持哪些类型的 Excel 文件？**
-   - 它支持各种格式，包括 XLSX、XLSM、CSV 等。
-5. **有没有办法跨多个工作簿自动执行验证更新？**
-   - 是的，在您的应用程序逻辑中编写这些操作脚本以集体应用它们。
+
+**什么是 Aspose.Cells for Java？**  
+它是一个允许 Java 应用程序以编程方式读取、写入和操作 Excel 文件的库。
+
+**我可以将 Aspose.Cells 与大型工作簿一起使用吗？**  
+是的，但请考虑性能优化，例如仅加载必要的工作表和高效的内存管理。
+
+**如何将多个验证应用于单个单元格区域？**  
+访问工作表内的不同验证对象 `Validations` 收集并根据需要配置它们。
+
+**Aspose.Cells for Java 支持哪些类型的 Excel 文件？**  
+它支持各种格式，包括 XLSX、XLSM、CSV 等。
+
+**有没有办法跨多个工作簿自动执行验证更新？**  
+是的，在您的应用程序逻辑中编写这些操作脚本以集体应用它们。
+
 ## 资源
 - **文档：** [Aspose.Cells for Java文档](https://reference.aspose.com/cells/java/)
 - **下载库：** [Aspose.Cells 下载](https://releases.aspose.com/cells/java/)

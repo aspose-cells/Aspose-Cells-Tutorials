@@ -136,20 +136,20 @@ Untuk lebih mengeksplorasi kemampuan Aspose.Cells atau mengintegrasikan fitur ya
 
 ## GYIK szekció
 
-1. **Dapatkah saya menggunakan Aspose.Cells untuk Java dengan bahasa pemrograman lain?**
-   - Sementara panduan ini berfokus pada Java, Aspose menyediakan pustaka untuk .NET, C++, Python, dan lainnya.
+**Dapatkah saya menggunakan Aspose.Cells untuk Java dengan bahasa pemrograman lain?**  
+Sementara panduan ini berfokus pada Java, Aspose menyediakan pustaka untuk .NET, C++, Python, dan lainnya.
 
-2. **Apa yang harus saya lakukan jika operasi pengelompokan saya gagal?**
-   - Verifikasi jalur berkas Anda dan pastikan Anda memiliki izin yang diperlukan untuk membaca/menulis berkas.
+**Apa yang harus saya lakukan jika operasi pengelompokan saya gagal?**  
+Verifikasi jalur berkas Anda dan pastikan Anda memiliki izin yang diperlukan untuk membaca/menulis berkas.
 
-3. **Bagaimana Aspose.Cells menangani file Excel berukuran besar secara efisien?**
-   - Gunakan metode hemat memori yang disediakan oleh perpustakaan untuk mengelola sumber daya dengan lebih baik.
+**Bagaimana Aspose.Cells menangani file Excel berukuran besar secara efisien?**  
+Gunakan metode hemat memori yang disediakan oleh perpustakaan untuk mengelola sumber daya dengan lebih baik.
 
-4. **Apakah ada batasan berapa banyak baris atau kolom yang dapat saya pisahkan sekaligus?**
-   - API mendukung pengelompokan dalam rentang yang ditentukan, tetapi selalu uji dengan set data spesifik Anda untuk mengetahui performanya.
+**Apakah ada batasan berapa banyak baris atau kolom yang dapat saya pisahkan sekaligus?**  
+API mendukung pengelompokan dalam rentang yang ditentukan, tetapi selalu uji dengan set data spesifik Anda untuk mengetahui performanya.
 
-5. **Apa saja fitur lanjutan Aspose.Cells selain pengelompokan dan pemisahan pengelompokan?**
-   - Jelajahi fungsionalitas seperti perhitungan rumus, pembuatan bagan, dan konversi PDF melalui dokumentasi resmi.
+**Apa saja fitur lanjutan Aspose.Cells selain pengelompokan dan pemisahan pengelompokan?**  
+Jelajahi fungsionalitas seperti perhitungan rumus, pembuatan bagan, dan konversi PDF melalui dokumentasi resmi.
 
 ## Erőforrás
 

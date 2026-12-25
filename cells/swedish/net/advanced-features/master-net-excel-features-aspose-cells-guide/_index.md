@@ -159,20 +159,21 @@ book.Save(outputFilePath);
 Genom att följa den här guiden har du fått insikter i hur du konfigurerar kataloger, skapar arbetsböcker, hanterar skyddade områden och sparar filer med Aspose.Cells för .NET. Dessa färdigheter är avgörande för alla utvecklare som arbetar med Excel i en .NET-miljö. För att utforska Aspose.Cells funktioner ytterligare, överväg att dyka ner i dess... [dokumentation](https://reference.aspose.com/cells/net/) eller experimentera med andra funktioner.
 
 ## FAQ-sektion
-1. **Hur installerar jag Aspose.Cells för .NET?**
-   - Använd .NET CLI-kommandot `dotnet add package Aspose.Cells` eller pakethanterarens `Install-Package Aspose.Cells`.
-   
-2. **Kan jag skydda en hel arbetsbok, inte bara ett kalkylblad?**
-   - Ja, du kan tillämpa skydd på både kalkylblads- och arbetsboksnivå med liknande metoder.
-   
-3. **Vilka är några vanliga problem när man konfigurerar kataloger?**
-   - Se till att sökvägarna är korrekt definierade och tillgängliga för programmets körmiljö.
-   
-4. **Hur får jag en gratis provlicens för Aspose.Cells?**
-   - Besök [Tillfällig licens](https://purchase.aspose.com/temporary-license/) sidan för att begära en tillfällig licens.
-   
-5. **Kan Aspose.Cells användas i webbapplikationer?**
-   - Absolut! Aspose.Cells är kompatibelt med olika .NET-miljöer, inklusive ASP.NET för webbapplikationsutveckling.
+
+**Hur installerar jag Aspose.Cells för .NET?**  
+Använd .NET CLI-kommandot `dotnet add package Aspose.Cells` eller pakethanterarens `Install-Package Aspose.Cells`.
+
+**Kan jag skydda en hel arbetsbok, inte bara ett kalkylblad?**  
+Ja, du kan tillämpa skydd på både kalkylblads- och arbetsboksnivå med liknande metoder.
+
+**Vilka är några vanliga problem när man konfigurerar kataloger?**  
+Se till att sökvägarna är korrekt definierade och tillgängliga för programmets körmiljö.
+
+**Hur får jag en gratis provlicens för Aspose.Cells?**  
+Besök [Tillfällig licens](https://purchase.aspose.com/temporary-license/) sidan för att begära en tillfällig licens.
+
+**Kan Aspose.Cells användas i webbapplikationer?**  
+Absolut! Aspose.Cells är kompatibelt med olika .NET-miljöer, inklusive ASP.NET för webbapplikationsutveckling.
 
 ## Resurser
 - **Dokumentation**: [Aspose.Cells för .NET-dokumentation](https://reference.aspose.com/cells/net/)

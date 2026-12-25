@@ -137,16 +137,21 @@ Problemas comuns podem incluir caminhos de arquivo incorretos ou dependências a
 Agora você domina os princípios básicos do uso **Aspose.Cells para Java** para carregar pastas de trabalho e extrair fontes. Essas habilidades podem otimizar significativamente seus processos de gerenciamento de dados e garantir a consistência em todos os documentos do Excel. O que vem a seguir? Considere explorar funcionalidades avançadas do Aspose.Cells, como manipulação de gráficos, cálculos de fórmulas ou integrar esses recursos a um aplicativo maior.
 
 ## Seção de perguntas frequentes
-1. **Como lidar com diferentes formatos de arquivo com o Aspose.Cells?**
-   - Aspose.Cells suporta vários formatos, incluindo XLSX, XLS e CSV. Consulte a [documentação](https://reference.aspose.com/cells/java/) para métodos específicos relacionados a cada formato.
-2. **Quais são alguns erros comuns ao carregar pastas de trabalho?**
-   - Problemas comuns incluem erros de caminho de arquivo ou dependências ausentes. Sempre verifique os caminhos e certifique-se de que a compilação do seu projeto inclua Aspose.Cells.
-3. **Posso extrair informações de fonte de arquivos protegidos do Excel?**
-   - Sim, o Aspose.Cells pode manipular arquivos protegidos por senha. Consulte a documentação para obter métodos para desbloquear essas pastas de trabalho antes da extração.
-4. **Como posso personalizar os detalhes de saída da fonte?**
-   - Acesse propriedades específicas de objetos Font dentro do loop para saídas personalizadas, como nome e estilo.
-5. **E se eu tiver problemas de desempenho com arquivos grandes?**
-   - Otimize carregando seletivamente planilhas ou intervalos de dados necessários e considere usar os recursos de eficiência de memória do Aspose.Cells.
+
+**Como lidar com diferentes formatos de arquivo com o Aspose.Cells?**  
+Aspose.Cells suporta vários formatos, incluindo XLSX, XLS e CSV. Consulte a [documentação](https://reference.aspose.com/cells/java/) para métodos específicos relacionados a cada formato.
+
+**Quais são alguns erros comuns ao carregar pastas de trabalho?**  
+Problemas comuns incluem erros de caminho de arquivo ou dependências ausentes. Sempre verifique os caminhos e certifique-se de que a compilação do seu projeto inclua Aspose.Cells.
+
+**Posso extrair informações de fonte de arquivos protegidos do Excel?**  
+Sim, o Aspose.Cells pode manipular arquivos protegidos por senha. Consulte a documentação para obter métodos para desbloquear essas pastas de trabalho antes da extração.
+
+**Como posso personalizar os detalhes de saída da fonte?**  
+Acesse propriedades específicas de objetos Font dentro do loop para saídas personalizadas, como nome e estilo.
+
+**E se eu tiver problemas de desempenho com arquivos grandes?**  
+Otimize carregando seletivamente planilhas ou intervalos de dados necessários e considere usar os recursos de eficiência de memória do Aspose.Cells.
 
 ## Recursos
 - [Documentação Java do Aspose.Cells](https://reference.aspose.com/cells/java/)

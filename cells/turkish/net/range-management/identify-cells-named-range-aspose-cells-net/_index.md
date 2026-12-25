@@ -141,20 +141,20 @@ Uygulamanızın yeteneklerini daha da geliştirmek için Aspose.Cells'in adland�
 
 ## SSS Bölümü
 
-1. **Excel'de adlandırılmış aralık nedir?**  
-   Adlandırılmış aralık, bir hücre veya hücre grubu için kullanıcı tarafından tanımlanan bir addır ve formüllerde ve betiklerde başvurulmasını kolaylaştırır.
-   
-2. **Aspose.Cells'i .NET Core uygulamalarıyla kullanabilir miyim?**  
-   Evet, Aspose.Cells .NET Core/.NET 5+ uygulamalarını sorunsuz bir şekilde destekler.
-   
-3. **Aspose.Cells ile büyük Excel dosyalarını nasıl işlerim?**  
-   Bellek kullanımını en aza indirmek ve dosya okuma/yazma işlemlerini optimize etmek gibi verimli veri işleme uygulamalarını kullanın.
-   
-4. **Aspose.Cells kullanarak adlandırılmış bir aralığın özelliklerini değiştirmek mümkün müdür?**  
-   Evet, adlandırılmış aralıkları program aracılığıyla oluşturabilir ve güncelleyebilirsiniz.
-   
-5. **Aspose.Cells for .NET hakkında daha fazla kaynağı nerede bulabilirim?**  
-   Ziyaret edin [Aspose belgeleri](https://reference.aspose.com/cells/net/) veya kapsamlı rehberler ve topluluk yardımı için destek forumlarına göz atın.
+**Excel'de adlandırılmış aralık nedir?**  
+Adlandırılmış aralık, bir hücre veya hücre grubu için kullanıcı tarafından tanımlanan bir addır ve formüllerde ve betiklerde başvurulmasını kolaylaştırır.
+
+**Aspose.Cells'i .NET Core uygulamalarıyla kullanabilir miyim?**  
+Evet, Aspose.Cells .NET Core/.NET 5+ uygulamalarını sorunsuz bir şekilde destekler.
+
+**Aspose.Cells ile büyük Excel dosyalarını nasıl işlerim?**  
+Bellek kullanımını en aza indirmek ve dosya okuma/yazma işlemlerini optimize etmek gibi verimli veri işleme uygulamalarını kullanın.
+
+**Aspose.Cells kullanarak adlandırılmış bir aralığın özelliklerini değiştirmek mümkün müdür?**  
+Evet, adlandırılmış aralıkları program aracılığıyla oluşturabilir ve güncelleyebilirsiniz.
+
+**Aspose.Cells for .NET hakkında daha fazla kaynağı nerede bulabilirim?**  
+Ziyaret edin [Aspose belgeleri](https://reference.aspose.com/cells/net/) veya kapsamlı rehberler ve topluluk yardımı için destek forumlarına göz atın.
 
 ## Kaynaklar
 

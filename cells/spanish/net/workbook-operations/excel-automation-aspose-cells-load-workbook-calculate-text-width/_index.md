@@ -136,20 +136,20 @@ Siguiendo esta guía, ha aprendido a cargar un libro de Excel y a calcular el an
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Cells para .NET?**
-   - Una potente biblioteca para administrar archivos Excel mediante programación en entornos .NET.
+**¿Qué es Aspose.Cells para .NET?**  
+Una potente biblioteca para administrar archivos Excel mediante programación en entornos .NET.
 
-2. **¿Cómo instalo Aspose.Cells?**
-   - Utilice NuGet CLI o el Administrador de paquetes como se muestra arriba.
+**¿Cómo instalo Aspose.Cells?**  
+Utilice NuGet CLI o el Administrador de paquetes como se muestra arriba.
 
-3. **¿Puedo utilizar Aspose.Cells sin comprar una licencia?**
-   - Sí, para fines de prueba a través de una prueba gratuita, pero el uso a largo plazo requiere una licencia comprada.
+**¿Puedo utilizar Aspose.Cells sin comprar una licencia?**  
+Sí, para fines de prueba a través de una prueba gratuita, pero el uso a largo plazo requiere una licencia comprada.
 
-4. **¿Cuáles son algunos problemas comunes al calcular el ancho del texto?**
-   - Asegúrese de que los detalles de la fuente y el contenido de la celda estén especificados correctamente para evitar errores de cálculo.
+**¿Cuáles son algunos problemas comunes al calcular el ancho del texto?**  
+Asegúrese de que los detalles de la fuente y el contenido de la celda estén especificados correctamente para evitar errores de cálculo.
 
-5. **¿Cómo optimizo el rendimiento con Aspose.Cells?**
-   - Utilice prácticas eficientes de gestión de recursos y gestione las operaciones en lotes.
+**¿Cómo optimizo el rendimiento con Aspose.Cells?**  
+Utilice prácticas eficientes de gestión de recursos y gestione las operaciones en lotes.
 
 ## Recursos
 

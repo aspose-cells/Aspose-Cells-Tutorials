@@ -138,20 +138,20 @@ Bằng cách thành thạo các công thức chia sẻ trong Aspose.Cells cho .N
 
 ## Phần Câu hỏi thường gặp
 
-1. **Lợi thế của việc sử dụng Aspose.Cells so với các thư viện Excel khác là gì?**
-   - Aspose.Cells cung cấp các tính năng toàn diện và hiệu suất cao để quản lý các tệp Excel theo chương trình.
+**Lợi thế của việc sử dụng Aspose.Cells so với các thư viện Excel khác là gì?**  
+Aspose.Cells cung cấp các tính năng toàn diện và hiệu suất cao để quản lý các tệp Excel theo chương trình.
 
-2. **Tôi có thể áp dụng công thức chung cho các ô không liền kề không?**
-   - Công thức dùng chung phù hợp nhất với các phạm vi ô liền kề; tuy nhiên, có thể sử dụng các phương pháp thay thế như phạm vi được đặt tên.
+**Tôi có thể áp dụng công thức chung cho các ô không liền kề không?**  
+Công thức dùng chung phù hợp nhất với các phạm vi ô liền kề; tuy nhiên, có thể sử dụng các phương pháp thay thế như phạm vi được đặt tên.
 
-3. **Làm thế nào để cập nhật công thức chia sẻ trong Aspose.Cells?**
-   - Sử dụng `SetSharedFormula` phương pháp có tham số cập nhật để sửa đổi các công thức chia sẻ hiện có.
+**Làm thế nào để cập nhật công thức chia sẻ trong Aspose.Cells?**  
+Sử dụng `SetSharedFormula` phương pháp có tham số cập nhật để sửa đổi các công thức chia sẻ hiện có.
 
-4. **Có thể giới hạn dung lượng bộ nhớ khi làm việc với các tệp Excel lớn không?**
-   - Có, thông qua việc quản lý tài nguyên hiệu quả và bằng cách thiết lập các thuộc tính như `MaxRowsOfSharedFormula`.
+**Có thể giới hạn dung lượng bộ nhớ khi làm việc với các tệp Excel lớn không?**  
+Có, thông qua việc quản lý tài nguyên hiệu quả và bằng cách thiết lập các thuộc tính như `MaxRowsOfSharedFormula`.
 
-5. **Tôi có thể tìm tài liệu chi tiết hơn về các phương thức Aspose.Cells ở đâu?**
-   - Ghé thăm [tài liệu chính thức](https://reference.aspose.com/cells/net/) để có hướng dẫn và ví dụ chi tiết.
+**Tôi có thể tìm tài liệu chi tiết hơn về các phương thức Aspose.Cells ở đâu?**  
+Ghé thăm [tài liệu chính thức](https://reference.aspose.com/cells/net/) để có hướng dẫn và ví dụ chi tiết.
 
 ## Tài nguyên
 - Tài liệu: [Tài liệu tham khảo Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

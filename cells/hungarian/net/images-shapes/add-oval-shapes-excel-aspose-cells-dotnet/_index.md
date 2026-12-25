@@ -215,16 +215,20 @@ Ebben az oktatóanyagban azt vizsgáltuk meg, hogyan adhatunk hozzá és konfigu
 
 ## GYIK szekció
 
-1. **Használhatom az Aspose.Cells-t licenc nélkül?**
-   - Igen, de bizonyos korlátozásokkal. Tesztelési célokra próbaverzió érhető el.
-2. **Hogyan változtathatom meg egy ovális forma színét?**
-   - Használd a `FillFormat` tulajdonság a kitöltési szín és stílus testreszabásához.
-3. **Lehet szöveget beszúrni egy ovális alakzatba?**
-   - Igen, az Aspose.Cells API-jával beszúrhatsz szöveges alakzatokat oválisokba.
-4. **Automatizálhatom ezt a folyamatot több fájlra vonatkozóan?**
-   - Feltétlenül, ciklusonként menj végig a fájlkészleteden, és alkalmazd ezeket a metódusokat programozottan.
-5. **Milyen rendszerkövetelmények szükségesek az Aspose.Cells futtatásához?**
-   - Támogatja a .NET Framework 2.0-s és újabb verzióit, beleértve a .NET Core-t és a .NET 5/6-ot.
+**Használhatom az Aspose.Cells-t licenc nélkül?**  
+Igen, de bizonyos korlátozásokkal. Tesztelési célokra próbaverzió érhető el.
+
+**Hogyan változtathatom meg egy ovális forma színét?**  
+Használd a `FillFormat` tulajdonság a kitöltési szín és stílus testreszabásához.
+
+**Lehet szöveget beszúrni egy ovális alakzatba?**  
+Igen, az Aspose.Cells API-jával beszúrhatsz szöveges alakzatokat oválisokba.
+
+**Automatizálhatom ezt a folyamatot több fájlra vonatkozóan?**  
+Feltétlenül, ciklusonként menj végig a fájlkészleteden, és alkalmazd ezeket a metódusokat programozottan.
+
+**Milyen rendszerkövetelmények szükségesek az Aspose.Cells futtatásához?**  
+Támogatja a .NET Framework 2.0-s és újabb verzióit, beleértve a .NET Core-t és a .NET 5/6-ot.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

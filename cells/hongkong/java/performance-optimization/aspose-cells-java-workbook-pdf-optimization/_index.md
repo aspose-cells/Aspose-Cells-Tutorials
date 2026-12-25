@@ -157,16 +157,21 @@ class FeatureConfigurePdfSaveOptions {
 **後續步驟：** 深入了解廣泛的 API 文件並嘗試其他功能，如圖表建立或資料分析工具。
 
 ## 常見問題部分
-1. **Aspose.Cells for Java 用於什麼？**
-   - 它主要用於在 Java 應用程式中建立、修改和轉換 Excel 檔案。
-2. **儲存為 PDF 時如何避免出現空白頁？**
-   - 使用 `setOutputBlankPageWhenNothingToPrint(false)` 選擇 `PdfSaveOptions`。
-3. **Aspose.Cells 能否有效處理大型資料集？**
-   - 是的，它針對效能進行了最佳化，但始終要考慮記憶體管理實踐。
-4. **使用 Aspose.Cells for Java 需要付費嗎？**
-   - 可免費試用；可從 Aspose 網站取得購買或臨時授權。
-5. **如何將 Aspose.Cells 與其他系統整合？**
-   - 您可以使用其廣泛的 API 功能來連接資料庫、Web 服務等。
+
+**Aspose.Cells for Java 用於什麼？**  
+它主要用於在 Java 應用程式中建立、修改和轉換 Excel 檔案。
+
+**儲存為 PDF 時如何避免出現空白頁？**  
+使用 `setOutputBlankPageWhenNothingToPrint(false)` 選擇 `PdfSaveOptions`。
+
+**Aspose.Cells 能否有效處理大型資料集？**  
+是的，它針對效能進行了最佳化，但始終要考慮記憶體管理實踐。
+
+**使用 Aspose.Cells for Java 需要付費嗎？**  
+可免費試用；可從 Aspose 網站取得購買或臨時授權。
+
+**如何將 Aspose.Cells 與其他系統整合？**  
+您可以使用其廣泛的 API 功能來連接資料庫、Web 服務等。
 
 ## 資源
 - [Aspose.Cells文檔](https://reference.aspose.com/cells/java/)

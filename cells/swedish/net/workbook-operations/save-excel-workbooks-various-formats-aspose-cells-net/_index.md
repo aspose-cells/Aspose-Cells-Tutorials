@@ -158,16 +158,22 @@ Den här handledningen har visat hur du använder Aspose.Cells för .NET för at
 - Utforska andra filoperationer som är tillgängliga i Aspose.Cells för .NET.
 **Uppmaning till handling:** Försök att implementera dessa lösningar i ditt nästa projekt för att effektivisera datahanteringsprocesser!
 ## FAQ-sektion
-1. **I vilka format kan jag spara Excel-arbetsböcker med Aspose.Cells?**
-   - XLS, XLSX, XLSB, ODS, PDF, HTML och SpreadsheetML.
-2. **Kostar det något att använda Aspose.Cells för .NET?**
-   - Ja, även om det erbjuder en gratis provperiod kan du behöva köpa en licens för längre användning.
-3. **Kan jag spara arbetsböcker med komplexa formler i dessa format?**
-   - De flesta format bevarar formler; vissa, som PDF, stöder dock inte interaktiva element.
-4. **Hur kan jag hantera stora Excel-filer effektivt?**
-   - Optimera din kod genom att använda Aspose.Cells-funktioner utformade för prestandaförbättring.
-5. **Vad ska jag göra om min sparade fil inte visas korrekt i ett annat format?**
-   - Kontrollera att all data är kompatibel med målformatet och justera inställningarna efter behov.
+
+**I vilka format kan jag spara Excel-arbetsböcker med Aspose.Cells?**  
+XLS, XLSX, XLSB, ODS, PDF, HTML och SpreadsheetML.
+
+**Kostar det något att använda Aspose.Cells för .NET?**  
+Ja, även om det erbjuder en gratis provperiod kan du behöva köpa en licens för längre användning.
+
+**Kan jag spara arbetsböcker med komplexa formler i dessa format?**  
+De flesta format bevarar formler; vissa, som PDF, stöder dock inte interaktiva element.
+
+**Hur kan jag hantera stora Excel-filer effektivt?**  
+Optimera din kod genom att använda Aspose.Cells-funktioner utformade för prestandaförbättring.
+
+**Vad ska jag göra om min sparade fil inte visas korrekt i ett annat format?**  
+Kontrollera att all data är kompatibel med målformatet och justera inställningarna efter behov.
+
 ## Resurser
 - **Dokumentation:** [Aspose.Cells .NET-dokumentation](https://reference.aspose.com/cells/net/)
 - **Ladda ner:** [Aspose.Cells-utgåvor](https://releases.aspose.com/cells/net/)

@@ -199,20 +199,20 @@ Gotowy do wdrożenia tych rozwiązań? Wypróbuj je i zobacz, jak Aspose.Cells d
 
 ## Sekcja FAQ
 
-1. **Jak uzyskać tymczasową licencję na Aspose.Cells?**
-   - Odwiedź [Strona licencji tymczasowej](https://purchase.aspose.com/temporary-license/) postępuj zgodnie z instrukcjami, aby złożyć wniosek.
+**Jak uzyskać tymczasową licencję na Aspose.Cells?**  
+Odwiedź [Strona licencji tymczasowej](https://purchase.aspose.com/temporary-license/) postępuj zgodnie z instrukcjami, aby złożyć wniosek.
 
-2. **Czy mogę zablokować tylko konkretne wiersze zamiast całych kolumn?**
-   - Tak, użyj `sheet.Cells.Rows[index].SetStyle(lockStyle);` aby zablokować poszczególne rzędy.
+**Czy mogę zablokować tylko konkretne wiersze zamiast całych kolumn?**  
+Tak, użyj `sheet.Cells.Rows[index].SetStyle(lockStyle);` aby zablokować poszczególne rzędy.
 
-3. **Co się stanie, jeśli spróbuję odblokować komórkę, która jest już odblokowana?**
-   - Operacja ta nie powoduje żadnych negatywnych skutków, po prostu potwierdza stan komórki.
+**Co się stanie, jeśli spróbuję odblokować komórkę, która jest już odblokowana?**  
+Operacja ta nie powoduje żadnych negatywnych skutków, po prostu potwierdza stan komórki.
 
-4. **Czy istnieje limit liczby komórek, które mogę zablokować w arkuszu kalkulacyjnym?**
-   - Aspose.Cells nie narzuca konkretnych ograniczeń, ale bierze pod uwagę wpływ blokowania wielu komórek na wydajność.
+**Czy istnieje limit liczby komórek, które mogę zablokować w arkuszu kalkulacyjnym?**  
+Aspose.Cells nie narzuca konkretnych ograniczeń, ale bierze pod uwagę wpływ blokowania wielu komórek na wydajność.
 
-5. **Czy mogę zintegrować Aspose.Cells z innymi językami programowania lub platformami?**
-   - Tak, Aspose.Cells jest dostępny na różnych platformach, w tym Java, Python i innych.
+**Czy mogę zintegrować Aspose.Cells z innymi językami programowania lub platformami?**  
+Tak, Aspose.Cells jest dostępny na różnych platformach, w tym Java, Python i innych.
 
 ## Zasoby
 

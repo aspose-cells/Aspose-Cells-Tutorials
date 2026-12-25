@@ -227,8 +227,8 @@ Siguiendo esta guía, ha aprendido a implementar la validación de datos en Exce
 
 ## Sección de preguntas frecuentes (H2)
 
-1. **¿Cómo configuro un mensaje de validación personalizado?**
-   Usar `validation.ErrorMessage` Propiedad para establecer un mensaje de error fácil de usar.
+**¿Cómo configuro un mensaje de validación personalizado?**  
+Usar `validation.ErrorMessage` Propiedad para establecer un mensaje de error fácil de usar.
 
-2. **¿Se pueden aplicar validaciones dinámicamente en función de los cambios de datos?**
-   Sí, utilice controladores de eventos para el manejo dinámico de cambios de datos.
+**¿Se pueden aplicar validaciones dinámicamente en función de los cambios de datos?**  
+Sí, utilice controladores de eventos para el manejo dinámico de cambios de datos.

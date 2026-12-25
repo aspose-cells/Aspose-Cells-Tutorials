@@ -123,16 +123,21 @@ Aspose.Cells Java'nın çoklu kodlanmış CSV dosyalarının işlenmesini nasıl
 Bu çözümü bugün uygulamaya çalışın ve veri aktarım süreçlerinizi kolaylaştırın!
 
 ## SSS Bölümü
-1. **CSV dosyam düzgün yüklenmiyorsa ne yapmalıyım?**
-   - Emin olmak `setMultiEncoded(true)` Dosya birden fazla kodlama içeriyorsa kullanılır.
-2. **Aspose.Cells ile farklı dosya formatlarını işleyebilir miyim?**
-   - Evet, Aspose.Cells XLSX, CSV ve daha fazlası dahil olmak üzere çeşitli formatları destekler.
-3. **Tekli ve çoklu kodlama dosyaları için TxtLoadOptions kullanımı arasında herhangi bir performans farkı var mı?**
-   - Çoklu kodlanmış seçenekler, ek kodlama tespiti nedeniyle işlem süresini biraz artırabilir ancak verilerin doğru yorumlanması için gereklidir.
-4. **Lisans olmadan Aspose.Cells'i kullanabilir miyim?**
-   - Ücretsiz deneme imkanınız mevcut olup, geçici lisans başvurusunda da bulunabilirsiniz.
-5. **Aspose.Cells'in Java ile kullanımına dair daha fazla örneği nerede bulabilirim?**
-   - Ziyaret edin [Aspose.Cells belgeleri](https://reference.aspose.com/cells/java/) ve çeşitli kod örneklerini keşfedin.
+
+**CSV dosyam düzgün yüklenmiyorsa ne yapmalıyım?**  
+Emin olmak `setMultiEncoded(true)` Dosya birden fazla kodlama içeriyorsa kullanılır.
+
+**Aspose.Cells ile farklı dosya formatlarını işleyebilir miyim?**  
+Evet, Aspose.Cells XLSX, CSV ve daha fazlası dahil olmak üzere çeşitli formatları destekler.
+
+**Tekli ve çoklu kodlama dosyaları için TxtLoadOptions kullanımı arasında herhangi bir performans farkı var mı?**  
+Çoklu kodlanmış seçenekler, ek kodlama tespiti nedeniyle işlem süresini biraz artırabilir ancak verilerin doğru yorumlanması için gereklidir.
+
+**Lisans olmadan Aspose.Cells'i kullanabilir miyim?**  
+Ücretsiz deneme imkanınız mevcut olup, geçici lisans başvurusunda da bulunabilirsiniz.
+
+**Aspose.Cells'in Java ile kullanımına dair daha fazla örneği nerede bulabilirim?**  
+Ziyaret edin [Aspose.Cells belgeleri](https://reference.aspose.com/cells/java/) ve çeşitli kod örneklerini keşfedin.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Cells Java API Başvurusu](https://reference.aspose.com/cells/java/)

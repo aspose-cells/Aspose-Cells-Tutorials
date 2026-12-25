@@ -154,20 +154,20 @@ Zachęcamy do wdrożenia tego rozwiązania w swoich projektach i odkrycia pełne
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Cells dla .NET?**
-   - To potężna biblioteka umożliwiająca programistom tworzenie, edytowanie i konwertowanie plików Excel w aplikacjach .NET.
+**Czym jest Aspose.Cells dla .NET?**  
+To potężna biblioteka umożliwiająca programistom tworzenie, edytowanie i konwertowanie plików Excel w aplikacjach .NET.
 
-2. **Czy mogę używać Aspose.Cells bez zakupu licencji?**
-   - Tak, możesz zacząć od bezpłatnego okresu próbnego lub ubiegać się o tymczasową licencję, aby uzyskać tymczasowy dostęp do pełnego zakresu funkcji.
+**Czy mogę używać Aspose.Cells bez zakupu licencji?**  
+Tak, możesz zacząć od bezpłatnego okresu próbnego lub ubiegać się o tymczasową licencję, aby uzyskać tymczasowy dostęp do pełnego zakresu funkcji.
 
-3. **Czy można konwertować inne formaty za pomocą Aspose.Cells?**
-   - Oczywiście! Aspose.Cells obsługuje różne formaty plików, w tym CSV, PDF i inne.
+**Czy można konwertować inne formaty za pomocą Aspose.Cells?**  
+Oczywiście! Aspose.Cells obsługuje różne formaty plików, w tym CSV, PDF i inne.
 
-4. **Jak radzić sobie w mojej aplikacji z dużymi plikami Excela?**
-   - Stosuj techniki zarządzania pamięcią, takie jak prawidłowe usuwanie obiektów, i rozważ przetwarzanie danych w blokach.
+**Jak radzić sobie w mojej aplikacji z dużymi plikami Excela?**  
+Stosuj techniki zarządzania pamięcią, takie jak prawidłowe usuwanie obiektów, i rozważ przetwarzanie danych w blokach.
 
-5. **Czy proces konwersji można zautomatyzować w ramach przepływu pracy w firmie?**
-   - Tak, dzięki integracji z systemami typu CRM lub bazami danych można zautomatyzować generowanie prezentacji na podstawie danych na żywo.
+**Czy proces konwersji można zautomatyzować w ramach przepływu pracy w firmie?**  
+Tak, dzięki integracji z systemami typu CRM lub bazami danych można zautomatyzować generowanie prezentacji na podstawie danych na żywo.
 
 ## Zasoby
 

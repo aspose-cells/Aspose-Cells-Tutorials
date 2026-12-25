@@ -190,8 +190,8 @@ Um die Funktionen von Aspose.Cells noch besser kennenzulernen, sollten Sie erwei
 
 ## FAQ-Bereich
 
-1. **Welche Java-Version ist für Aspose.Cells mindestens erforderlich?**
-   - JDK 8 oder höher.
+**Welche Java-Version ist für Aspose.Cells mindestens erforderlich?**  
+JDK 8 oder höher.
 
-2. **Kann ich Aspose.Cells mit anderen Build-Tools außer Maven/Gradle verwenden?**
-   - Ja, Sie können JAR-Dateien manuell herunterladen und zum Klassenpfad Ihres Projekts hinzufügen.
+**Kann ich Aspose.Cells mit anderen Build-Tools außer Maven/Gradle verwenden?**  
+Ja, Sie können JAR-Dateien manuell herunterladen und zum Klassenpfad Ihres Projekts hinzufügen.

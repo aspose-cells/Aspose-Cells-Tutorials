@@ -163,16 +163,21 @@ Siguiendo esta guía, ha aprendido a desbloquear columnas, bloquear filas y prot
 Para explorar más a fondo las capacidades de Aspose.Cells, considere explorar funciones más avanzadas como la creación de gráficos o la conversión a PDF. ¡Implemente estas soluciones en sus proyectos hoy mismo!
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo puedo desbloquear una columna específica en lugar de todas?**
-   - Ajuste la condición del bucle para apuntar a columnas específicas por sus índices.
-2. **¿Puedo aplicar formato condicional al desbloquear celdas?**
-   - Sí, utilice las ricas opciones de estilo de Aspose.Cells junto con el desbloqueo de celdas.
-3. **¿Cuáles son las diferencias entre? `ProtectionType` ¿ajustes?**
-   - Cada tipo restringe diferentes acciones (por ejemplo, editar contenidos frente a insertar filas).
-4. **¿Cómo puedo optimizar el uso de la memoria con libros de trabajo grandes?**
-   - Implementar técnicas de carga diferida y desechar objetos cuando no estén en uso.
-5. **¿Hay alguna forma de aplicar protección sin alterar los estilos de celda?**
-   - Utilice el `Protect` método directamente en los objetos de la hoja de cálculo, omitiendo los cambios de estilo.
+
+**¿Cómo puedo desbloquear una columna específica en lugar de todas?**  
+Ajuste la condición del bucle para apuntar a columnas específicas por sus índices.
+
+**¿Puedo aplicar formato condicional al desbloquear celdas?**  
+Sí, utilice las ricas opciones de estilo de Aspose.Cells junto con el desbloqueo de celdas.
+
+**¿Cuáles son las diferencias entre? `ProtectionType` ¿ajustes?**  
+Cada tipo restringe diferentes acciones (por ejemplo, editar contenidos frente a insertar filas).
+
+**¿Cómo puedo optimizar el uso de la memoria con libros de trabajo grandes?**  
+Implementar técnicas de carga diferida y desechar objetos cuando no estén en uso.
+
+**¿Hay alguna forma de aplicar protección sin alterar los estilos de celda?**  
+Utilice el `Protect` método directamente en los objetos de la hoja de cálculo, omitiendo los cambios de estilo.
 
 ## Recursos
 Para más lecturas y recursos:

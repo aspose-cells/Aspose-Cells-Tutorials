@@ -151,16 +151,21 @@ In this tutorial, we’ve explored how to create workbooks, customize paper size
 To further explore Aspose.Cells’ features, delve into the [documentation](https://reference.aspose.com/cells/java/) or experiment with different configurations to suit your needs.
 
 ## FAQ Section
-1. **How do I change the default paper size?**
-   - Use `customPaperSize()` method in the PageSetup class.
-2. **Can Aspose.Cells handle large Excel files efficiently?**
-   - Yes, it's designed for handling large datasets with optimized performance.
-3. **Is a license required to use Aspose.Cells?**
-   - A free trial is available; however, a license is needed for commercial use.
-4. **How do I convert an Excel file to PDF using Java?**
-   - Utilize the `save()` method with `SaveFormat.PDF`.
-5. **What are some common issues when setting custom paper sizes?**
-   - Ensure dimensions align with printer capabilities and check your environment setup.
+
+**How do I change the default paper size?**  
+Use `customPaperSize()` method in the PageSetup class.
+
+**Can Aspose.Cells handle large Excel files efficiently?**  
+Yes, it's designed for handling large datasets with optimized performance.
+
+**Is a license required to use Aspose.Cells?**  
+A free trial is available; however, a license is needed for commercial use.
+
+**How do I convert an Excel file to PDF using Java?**  
+Utilize the `save()` method with `SaveFormat.PDF`.
+
+**What are some common issues when setting custom paper sizes?**  
+Ensure dimensions align with printer capabilities and check your environment setup.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/cells/java/)

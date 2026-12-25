@@ -190,8 +190,8 @@ Az Aspose.Cells képességeinek mélyebb megismeréséhez érdemes lehet olyan f
 
 ## GYIK szekció
 
-1. **Mi a minimális Java verzió, amire szüksége van az Aspose.Cells-hez?**
-   - JDK 8 vagy újabb.
+**Mi a minimális Java verzió, amire szüksége van az Aspose.Cells-hez?**  
+JDK 8 vagy újabb.
 
-2. **Használhatom az Aspose.Cells-t más build eszközökkel is a Maven/Gradle mellett?**
-   - Igen, manuálisan is letölthetsz és hozzáadhatsz JAR fájlokat a projekted osztályútvonalához.
+**Használhatom az Aspose.Cells-t más build eszközökkel is a Maven/Gradle mellett?**  
+Igen, manuálisan is letölthetsz és hozzáadhatsz JAR fájlokat a projekted osztályútvonalához.

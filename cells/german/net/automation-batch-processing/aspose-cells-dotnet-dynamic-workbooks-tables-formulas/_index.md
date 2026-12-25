@@ -171,7 +171,9 @@ Dieses Tutorial bietet eine umfassende Anleitung zum Erstellen dynamischer Arbei
 **Handlungsaufforderung:** Versuchen Sie, diese Lösungen in Ihrem nächsten Projekt zu implementieren, und erleben Sie, wie einfach es ist, Excel-Dateien programmgesteuert zu verwalten!
 
 ## FAQ-Bereich
-1. **Was ist Aspose.Cells für .NET?**
-   - Eine leistungsstarke Bibliothek, die Entwicklern die Arbeit mit Excel-Tabellen in einer .NET-Umgebung ermöglicht und Funktionen wie Arbeitsmappenerstellung, Datenmanipulation und Formelberechnungen bietet.
-2. **Wie installiere ich Aspose.Cells für .NET?**
-   - Verwenden Sie die oben angegebenen Befehle der .NET-CLI oder der Package Manager-Konsole.
+
+**Was ist Aspose.Cells für .NET?**  
+Eine leistungsstarke Bibliothek, die Entwicklern die Arbeit mit Excel-Tabellen in einer .NET-Umgebung ermöglicht und Funktionen wie Arbeitsmappenerstellung, Datenmanipulation und Formelberechnungen bietet.
+
+**Wie installiere ich Aspose.Cells für .NET?**  
+Verwenden Sie die oben angegebenen Befehle der .NET-CLI oder der Package Manager-Konsole.

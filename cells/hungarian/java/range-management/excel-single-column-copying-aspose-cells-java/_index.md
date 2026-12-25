@@ -118,16 +118,21 @@ Most már elsajátítottad, hogyan másolhatsz hatékonyan egyetlen oszlopot tö
 A következő lépések magukban foglalhatják az Aspose.Cells fejlettebb funkcióinak felfedezését, vagy ennek a funkciónak a nagyobb alkalmazásokba való integrálását. Érdemes lehet különböző használati eseteket kipróbálni, hogy teljes mértékben kihasználhasd az Aspose.Cells programozott Excel-kezelésének erejét.
 
 ## GYIK szekció
-1. **Több oszlopot is másolhatok egyszerre?**
-   - Igen, végigmehetsz a forrásindexek széles skáláján, és alkalmazhatod őket `copyColumn` minden iterációban.
-2. **Mi van, ha a munkalapom neve más?**
-   - Csere `"Columns"` a saját munkalap nevével, amikor a `Cells` gyűjtemény.
-3. **Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**
-   - Optimalizálja a memóriahasználatot az adatok darabokban történő feldolgozásával és a megfelelő JVM heap tárhely biztosításával.
-4. **Kompatibilis az Aspose.Cells Java az Excel újabb verzióival?**
-   - Igen, az Excel fájlformátumok széles skáláját támogatja, beleértve a legújabb verziókat is.
-5. **Hogyan kaphatok támogatást az Aspose.Cells-hez?**
-   - Látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9) segítségért a közösségtől és a támogató csapattól.
+
+**Több oszlopot is másolhatok egyszerre?**  
+Igen, végigmehetsz a forrásindexek széles skáláján, és alkalmazhatod őket `copyColumn` minden iterációban.
+
+**Mi van, ha a munkalapom neve más?**  
+Csere `"Columns"` a saját munkalap nevével, amikor a `Cells` gyűjtemény.
+
+**Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**  
+Optimalizálja a memóriahasználatot az adatok darabokban történő feldolgozásával és a megfelelő JVM heap tárhely biztosításával.
+
+**Kompatibilis az Aspose.Cells Java az Excel újabb verzióival?**  
+Igen, az Excel fájlformátumok széles skáláját támogatja, beleértve a legújabb verziókat is.
+
+**Hogyan kaphatok támogatást az Aspose.Cells-hez?**  
+Látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9) segítségért a közösségtől és a támogató csapattól.
 
 ## Erőforrás
 - Dokumentáció: [Aspose.Cells Java referencia](https://reference.aspose.com/cells/java/)

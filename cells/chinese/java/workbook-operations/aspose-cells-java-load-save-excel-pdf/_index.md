@@ -126,16 +126,21 @@ System.out.println("Workbook saved as one-page-per-sheet PDF.");
 下一步包括探索 Aspose.Cells 的更多高级功能或将此解决方案集成到更大的应用程序中。
 
 ## 常见问题解答部分
-1. **如果我遇到“找不到文件”错误怎么办？**
-   - 确保文件路径 `dataDir` 和 `outDir` 均已正确设置。
-2. **如何将特定工作表保存为 PDF？**
-   - 利用 `Workbook.save(String fileName, int[] sheetIndexes, PdfSaveOptions opts)` 指定工作表索引。
-3. **除了排除图表之外，还有其他方法可以应用过滤器吗？**
-   - 是的，修改 `LoadFilter` 排除或包含不同工作簿组件的选项。
-4. **我可以在商业项目中使用 Aspose.Cells for Java 吗？**
-   - 当然！您可以从 Aspose 购买适合您项目需求的许可证。
-5. **如何高效地处理大型工作簿？**
-   - 考虑使用流式 API 并设置适当的加载选项来有效管理内存使用情况。
+
+**如果我遇到“找不到文件”错误怎么办？**  
+确保文件路径 `dataDir` 和 `outDir` 均已正确设置。
+
+**如何将特定工作表保存为 PDF？**  
+利用 `Workbook.save(String fileName, int[] sheetIndexes, PdfSaveOptions opts)` 指定工作表索引。
+
+**除了排除图表之外，还有其他方法可以应用过滤器吗？**  
+是的，修改 `LoadFilter` 排除或包含不同工作簿组件的选项。
+
+**我可以在商业项目中使用 Aspose.Cells for Java 吗？**  
+当然！您可以从 Aspose 购买适合您项目需求的许可证。
+
+**如何高效地处理大型工作簿？**  
+考虑使用流式 API 并设置适当的加载选项来有效管理内存使用情况。
 
 ## 资源
 - [文档](https://reference.aspose.com/cells/java/)

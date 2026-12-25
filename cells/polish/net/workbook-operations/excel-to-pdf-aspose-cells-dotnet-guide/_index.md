@@ -127,20 +127,20 @@ Gotowy, aby to wypróbować? Zacznij od zintegrowania Aspose.Cells ze swoim kole
 
 ## Sekcja FAQ
 
-1. **Jaki jest główny przypadek użycia Aspose.Cells?**
-   - Konwersja plików Excel do różnych formatów, w tym PDF.
-   
-2. **Czy mogę przekonwertować wiele arkuszy w skoroszycie na osobne pliki PDF?**
-   - Tak, można to zrobić poprzez przeglądanie każdego arkusza i zapisywanie ich osobno.
+**Jaki jest główny przypadek użycia Aspose.Cells?**  
+Konwersja plików Excel do różnych formatów, w tym PDF.
 
-3. **Czy można dostosować plik PDF do własnych potrzeb (np. dodając znaki wodne)?**
-   - Aspose.Cells oferuje opcje dostosowywania, takie jak ustawianie właściwości ustawień strony przed konwersją.
+**Czy mogę przekonwertować wiele arkuszy w skoroszycie na osobne pliki PDF?**  
+Tak, można to zrobić poprzez przeglądanie każdego arkusza i zapisywanie ich osobno.
 
-4. **W jaki sposób Aspose.Cells obsługuje duże pliki Excela?**
-   - Program skutecznie zarządza wykorzystaniem pamięci, ale wydajność można zoptymalizować, upraszczając dokumenty programu Excel, gdzie jest to możliwe.
+**Czy można dostosować plik PDF do własnych potrzeb (np. dodając znaki wodne)?**  
+Aspose.Cells oferuje opcje dostosowywania, takie jak ustawianie właściwości ustawień strony przed konwersją.
 
-5. **Jakie są ograniczenia korzystania z bezpłatnej licencji próbnej?**
-   - Wersja próbna może mieć ograniczenia dotyczące rozmiaru pliku lub funkcji konwersji. Aby korzystać z pełnej funkcjonalności wersji testowej, należy rozważyć nabycie tymczasowej licencji.
+**W jaki sposób Aspose.Cells obsługuje duże pliki Excela?**  
+Program skutecznie zarządza wykorzystaniem pamięci, ale wydajność można zoptymalizować, upraszczając dokumenty programu Excel, gdzie jest to możliwe.
+
+**Jakie są ograniczenia korzystania z bezpłatnej licencji próbnej?**  
+Wersja próbna może mieć ograniczenia dotyczące rozmiaru pliku lub funkcji konwersji. Aby korzystać z pełnej funkcjonalności wersji testowej, należy rozważyć nabycie tymczasowej licencji.
 
 ## Zasoby
 

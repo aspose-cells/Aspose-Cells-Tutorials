@@ -169,16 +169,21 @@ För de som vill utöka sina kunskaper ytterligare kan de utforska ytterligare f
 Redo att börja konvertera dina HTML-filer till Excel-arbetsböcker? Gå till [Asposes webbplats](https://purchase.aspose.com/buy) och få en tillfällig licens för att prova Aspose.Cells idag!
 
 ## FAQ-sektion
-1. **Vad är Aspose.Cells för .NET?**  
-   Ett robust bibliotek som låter dig skapa, modifiera och konvertera Excel-filer i .NET-applikationer.
-2. **Kan jag använda detta med andra dataformat förutom HTML?**  
-   Ja, Aspose.Cells stöder en mängd olika filformat, inklusive CSV, PDF, JSON och mer.
-3. **Kostar det något att använda Aspose.Cells för .NET?**  
-   Även om en gratis provperiod är tillgänglig kräver långvarig användning att man köper en licens.
-4. **Hur hanterar jag stora HTML-filer?**  
-   Optimera din kod för att hantera minne effektivt och överväg att bearbeta filen i bitar om det behövs.
-5. **Kan jag anpassa hur data laddas från en HTML-fil?**  
-   Ja, genom att använda `HtmlLoadOptions`, kan du skräddarsy laddningsprocessen efter dina behov.
+
+**Vad är Aspose.Cells för .NET?**  
+Ett robust bibliotek som låter dig skapa, modifiera och konvertera Excel-filer i .NET-applikationer.
+
+**Kan jag använda detta med andra dataformat förutom HTML?**  
+Ja, Aspose.Cells stöder en mängd olika filformat, inklusive CSV, PDF, JSON och mer.
+
+**Kostar det något att använda Aspose.Cells för .NET?**  
+Även om en gratis provperiod är tillgänglig kräver långvarig användning att man köper en licens.
+
+**Hur hanterar jag stora HTML-filer?**  
+Optimera din kod för att hantera minne effektivt och överväg att bearbeta filen i bitar om det behövs.
+
+**Kan jag anpassa hur data laddas från en HTML-fil?**  
+Ja, genom att använda `HtmlLoadOptions`, kan du skräddarsy laddningsprocessen efter dina behov.
 
 ## Resurser
 - [Aspose.Cells .NET-dokumentation](https://reference.aspose.com/cells/net/)

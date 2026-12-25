@@ -116,16 +116,21 @@ workbook.Save(outputDir + "/outputDisableTextWrappingForDataLabels.xlsx");
 進一步探索 [Aspose.Cells 文檔](https://reference.aspose.com/cells/net/) 並嘗試其他功能。今天就嘗試在您的專案中實施此解決方案！
 
 ## 常見問題部分
-1. **使用 Aspose.Cells for .NET 有哪些好處？**
-   - 它允許無縫操作 Excel 文件，而無需安裝 Microsoft Office。
-2. **如何更新到 Aspose.Cells 的較新版本？**
-   - 使用 NuGet 或從官方網站下載。
-3. **我可以在我的商業專案中使用 Aspose.Cells 嗎？**
-   - 是的，持有適當的許可證；看 [Aspose 購買](https://purchase.aspose.com/buy) 了解詳情。
-4. **如果設定後文字換行仍然可見怎麼辦 `IsTextWrapped` 為假？**
-   - 確保圖表系列已正確更新並儲存。重新檢查你的程式碼邏輯。
-5. **在哪裡可以找到更多 Aspose.Cells 功能的範例？**
-   - 探索 [Aspose的官方文檔](https://reference.aspose.com/cells/net/) 適用於各種用例和程式碼範例。
+
+**使用 Aspose.Cells for .NET 有哪些好處？**  
+它允許無縫操作 Excel 文件，而無需安裝 Microsoft Office。
+
+**如何更新到 Aspose.Cells 的較新版本？**  
+使用 NuGet 或從官方網站下載。
+
+**我可以在我的商業專案中使用 Aspose.Cells 嗎？**  
+是的，持有適當的許可證；看 [Aspose 購買](https://purchase.aspose.com/buy) 了解詳情。
+
+**如果設定後文字換行仍然可見怎麼辦 `IsTextWrapped` 為假？**  
+確保圖表系列已正確更新並儲存。重新檢查你的程式碼邏輯。
+
+**在哪裡可以找到更多 Aspose.Cells 功能的範例？**  
+探索 [Aspose的官方文檔](https://reference.aspose.com/cells/net/) 適用於各種用例和程式碼範例。
 
 ## 資源
 - **文件:** [Aspose.Cells .NET文檔](https://reference.aspose.com/cells/net/)

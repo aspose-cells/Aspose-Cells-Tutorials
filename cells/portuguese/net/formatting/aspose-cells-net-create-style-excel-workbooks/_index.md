@@ -164,16 +164,21 @@ Para aprimorar suas habilidades:
 - Integre o Aspose.Cells em aplicativos mais amplos para aproveitar todo o seu potencial.
 
 ## Seção de perguntas frequentes
-1. **O que é Aspose.Cells para .NET?**
-   - Uma biblioteca robusta para gerenciar arquivos do Excel em aplicativos .NET, permitindo a criação programática e o estilo de pastas de trabalho.
-2. **Como instalo o Aspose.Cells para .NET?**
-   - Use o gerenciador de pacotes NuGet ou o .NET CLI, conforme mostrado anteriormente, para adicioná-lo ao seu projeto.
-3. **Posso aplicar estilos a várias células de uma só vez?**
-   - Sim, criando um objeto de estilo e aplicando-o a células individuais.
-4. **Quais são alguns usos comuns do Aspose.Cells em aplicativos empresariais?**
-   - Relatórios financeiros, análise de dados e gerenciamento de estoque são casos de uso populares.
-5. **Como faço para salvar um arquivo do Excel usando o Aspose.Cells?**
-   - Use o `Save` método do objeto Workbook para persistir sua pasta de trabalho em um local desejado.
+
+**O que é Aspose.Cells para .NET?**  
+Uma biblioteca robusta para gerenciar arquivos do Excel em aplicativos .NET, permitindo a criação programática e o estilo de pastas de trabalho.
+
+**Como instalo o Aspose.Cells para .NET?**  
+Use o gerenciador de pacotes NuGet ou o .NET CLI, conforme mostrado anteriormente, para adicioná-lo ao seu projeto.
+
+**Posso aplicar estilos a várias células de uma só vez?**  
+Sim, criando um objeto de estilo e aplicando-o a células individuais.
+
+**Quais são alguns usos comuns do Aspose.Cells em aplicativos empresariais?**  
+Relatórios financeiros, análise de dados e gerenciamento de estoque são casos de uso populares.
+
+**Como faço para salvar um arquivo do Excel usando o Aspose.Cells?**  
+Use o `Save` método do objeto Workbook para persistir sua pasta de trabalho em um local desejado.
 
 ## Recursos
 Para mais informações:

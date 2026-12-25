@@ -170,16 +170,21 @@ Je hebt nu geleerd hoe je boogvormen met verloopvullingen toevoegt in Excel met 
 **Volgende stappen:** Experimenteer door verschillende vormen toe te voegen of uw Excel-bestanden te integreren in grotere projecten.
 
 ## FAQ-sectie
-1. **Hoe ga ik aan de slag met Aspose.Cells voor Java?**
-   - Installeer de bibliotheek via Maven/Gradle en pas indien nodig een licentie toe.
-2. **Kan ik naast bogen ook andere vormen toevoegen?**
-   - Ja, verkennen `MsoDrawingType` voor verschillende opties.
-3. **Wat zijn de beste werkwijzen voor het beheren van grote Excel-bestanden?**
-   - Gebruik streaming API's om gegevens efficiënt te verwerken.
-4. **Hoe kan ik kleurverlopen verder aanpassen?**
-   - Experimenteer met verschillende gradiëntstijlen en kleurstops.
-5. **Is Aspose.Cells Java gratis te gebruiken?**
-   - Er is een proefversie beschikbaar, maar voor volledige functionaliteit is mogelijk een licentie vereist.
+
+**Hoe ga ik aan de slag met Aspose.Cells voor Java?**  
+Installeer de bibliotheek via Maven/Gradle en pas indien nodig een licentie toe.
+
+**Kan ik naast bogen ook andere vormen toevoegen?**  
+Ja, verkennen `MsoDrawingType` voor verschillende opties.
+
+**Wat zijn de beste werkwijzen voor het beheren van grote Excel-bestanden?**  
+Gebruik streaming API's om gegevens efficiënt te verwerken.
+
+**Hoe kan ik kleurverlopen verder aanpassen?**  
+Experimenteer met verschillende gradiëntstijlen en kleurstops.
+
+**Is Aspose.Cells Java gratis te gebruiken?**  
+Er is een proefversie beschikbaar, maar voor volledige functionaliteit is mogelijk een licentie vereist.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/cells/java/)

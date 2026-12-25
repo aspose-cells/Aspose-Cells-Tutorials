@@ -143,20 +143,20 @@ Ready to take your automation skills further? Try implementing this solution tod
 
 ## FAQ Section
 
-1. **How do I handle large datasets when merging worksheets?**
-   - Use efficient range calculations and consider asynchronous processing for effective management of large datasets.
+**How do I handle large datasets when merging worksheets?**  
+Use efficient range calculations and consider asynchronous processing for effective management of large datasets.
 
-2. **Can I merge specific ranges from each worksheet instead of the entire sheet?**
-   - Yes, modify the sourceRange selection logic to target specific cell ranges.
+**Can I merge specific ranges from each worksheet instead of the entire sheet?**  
+Yes, modify the sourceRange selection logic to target specific cell ranges.
 
-3. **What are common issues when using Aspose.Cells for merging worksheets?**
-   - Common issues include file path errors and range mismatches; double-check paths and calculations.
+**What are common issues when using Aspose.Cells for merging worksheets?**  
+Common issues include file path errors and range mismatches; double-check paths and calculations.
 
-4. **Is there a limit on the number of worksheets I can merge?**
-   - The practical limit depends on memory availability and system performance, but Aspose.Cells handles large numbers efficiently.
+**Is there a limit on the number of worksheets I can merge?**  
+The practical limit depends on memory availability and system performance, but Aspose.Cells handles large numbers efficiently.
 
-5. **Can I automate this process for multiple Excel files in a directory?**
-   - Yes, loop through each file in your directory and apply the same merging logic to automate processing.
+**Can I automate this process for multiple Excel files in a directory?**  
+Yes, loop through each file in your directory and apply the same merging logic to automate processing.
 
 ## Resources
 - [Aspose.Cells Documentation](https://reference.aspose.com/cells/net/)

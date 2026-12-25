@@ -153,16 +153,20 @@ Prêt à l'essayer ? Implémentez la solution dans vos projets et découvrez co
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'un commentaire fileté ?**
-   - Une fonctionnalité permettant plusieurs réponses à un même commentaire, facilitant les discussions directement dans les cellules Excel.
-2. **Comment gérer efficacement les grands classeurs avec Aspose.Cells ?**
-   - Utilisez des techniques de gestion des ressources telles que le traitement par blocs et l’élimination appropriée des objets.
-3. **Puis-je supprimer tous les commentaires à la fois ?**
-   - Oui, parcourez le `CommentCollection` et utiliser `RemoveAt` pour chaque référence de commentaire.
-4. **Que se passe-t-il si ma licence expire pendant le développement ?**
-   - Utilisez une licence temporaire pour continuer à travailler sans interruption jusqu'à ce que vous en achetiez une complète.
-5. **Comment intégrer Aspose.Cells avec d'autres systèmes ?**
-   - Tirez parti de sa prise en charge API robuste pour une intégration transparente, que ce soit via des services Web ou une manipulation directe de fichiers.
+**Qu'est-ce qu'un commentaire fileté ?**  
+Une fonctionnalité permettant plusieurs réponses à un même commentaire, facilitant les discussions directement dans les cellules Excel.
+
+**Comment gérer efficacement les grands classeurs avec Aspose.Cells ?**  
+Utilisez des techniques de gestion des ressources telles que le traitement par blocs et l’élimination appropriée des objets.
+
+**Puis-je supprimer tous les commentaires à la fois ?**  
+Oui, parcourez le `CommentCollection` et utiliser `RemoveAt` pour chaque référence de commentaire.
+
+**Que se passe-t-il si ma licence expire pendant le développement ?**  
+Utilisez une licence temporaire pour continuer à travailler sans interruption jusqu'à ce que vous en achetiez une complète.
+
+**Comment intégrer Aspose.Cells avec d'autres systèmes ?**  
+Tirez parti de sa prise en charge API robuste pour une intégration transparente, que ce soit via des services Web ou une manipulation directe de fichiers.
 
 ## Ressources
 

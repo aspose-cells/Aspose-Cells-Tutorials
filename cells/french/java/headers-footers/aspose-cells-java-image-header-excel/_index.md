@@ -138,16 +138,21 @@ Vous avez appris à ajouter des en-têtes d'image dans Excel avec Aspose.Cells p
 Pour plus de lecture et d'assistance, visitez [Documentation d'Aspose](https://reference.aspose.com/cells/java/).
 
 ## Section FAQ
-1. **Puis-je utiliser d’autres formats d’image ?**
-   - Oui, les formats tels que JPEG, PNG, BMP sont pris en charge.
-2. **Comment appliquer des en-têtes à toutes les pages ?**
-   - Retirer `setHFDiffFirst(true)` et configurer globalement.
-3. **Qu'en est-il des images en ligne ?**
-   - Téléchargez l'image avant de l'utiliser comme indiqué ci-dessus.
-4. **Gérer efficacement les fichiers volumineux ?**
-   - Oui, avec des pratiques de gestion de la mémoire appropriées.
-5. **Plus d'exemples de fonctionnalités d'Aspose.Cells ?**
-   - Vérifier [Exemples officiels d'Aspose](https://reference.aspose.com/cells/java/).
+
+**Puis-je utiliser d’autres formats d’image ?**  
+Oui, les formats tels que JPEG, PNG, BMP sont pris en charge.
+
+**Comment appliquer des en-têtes à toutes les pages ?**  
+Retirer `setHFDiffFirst(true)` et configurer globalement.
+
+**Qu'en est-il des images en ligne ?**  
+Téléchargez l'image avant de l'utiliser comme indiqué ci-dessus.
+
+**Gérer efficacement les fichiers volumineux ?**  
+Oui, avec des pratiques de gestion de la mémoire appropriées.
+
+**Plus d'exemples de fonctionnalités d'Aspose.Cells ?**  
+Vérifier [Exemples officiels d'Aspose](https://reference.aspose.com/cells/java/).
 
 ## Ressources
 - Documentation: [Documentation Aspose.Cells pour Java](https://reference.aspose.com/cells/java/)

@@ -155,16 +155,21 @@ Aspose.Cells를 사용할 때 최적의 성능을 보장하려면:
 다음 단계로, 차트 생성이나 수식 평가와 같은 Aspose.Cells의 추가 기능을 살펴보는 것을 고려해 보세요. 이를 통해 데이터 처리 애플리케이션에서의 유용성을 더욱 확장할 수 있습니다.
 
 ## FAQ 섹션
-1. **Java용 Aspose.Cells란 무엇인가요?**
-   - Java 애플리케이션 내에서 Excel 파일을 프로그래밍 방식으로 만들고, 조작하고, 저장할 수 있는 라이브러리입니다.
-2. **Java에서 Aspose.Cells를 사용하려면 어떻게 해야 하나요?**
-   - Maven 또는 Gradle을 통해 프로젝트에 Aspose.Cells 종속성을 추가하고 해당 라이브러리에서 필요한 라이브러리를 다운로드합니다. [다운로드 페이지](https://releases.aspose.com/cells/java/).
-3. **라이선스 없이 Aspose.Cells를 사용할 수 있나요?**
-   - 네, 무료 체험판으로 시작할 수 있지만 출력 파일에 워터마킹이 추가되는 등의 제한이 있습니다.
-4. **Aspose.Cells를 사용하여 피벗 테이블의 다른 속성을 수정하려면 어떻게 해야 하나요?**
-   - 탐색하다 `PivotTable` 수업에서 [Aspose 문서](https://reference.aspose.com/cells/java/) 행 필드, 열 필드 등 다양한 측면을 사용자 지정하는 방법에 대해 설명합니다.
-5. **Excel 파일을 프로그래밍 방식으로 작업할 때 흔히 발생하는 문제는 무엇입니까?**
-   - 일반적인 과제로는 파일 I/O 예외 처리, 메모리 부족 없이 대용량 데이터 세트 관리, 다양한 버전의 Excel 형식 간 호환성 보장 등이 있습니다.
+
+**Java용 Aspose.Cells란 무엇인가요?**  
+Java 애플리케이션 내에서 Excel 파일을 프로그래밍 방식으로 만들고, 조작하고, 저장할 수 있는 라이브러리입니다.
+
+**Java에서 Aspose.Cells를 사용하려면 어떻게 해야 하나요?**  
+Maven 또는 Gradle을 통해 프로젝트에 Aspose.Cells 종속성을 추가하고 해당 라이브러리에서 필요한 라이브러리를 다운로드합니다. [다운로드 페이지](https://releases.aspose.com/cells/java/).
+
+**라이선스 없이 Aspose.Cells를 사용할 수 있나요?**  
+네, 무료 체험판으로 시작할 수 있지만 출력 파일에 워터마킹이 추가되는 등의 제한이 있습니다.
+
+**Aspose.Cells를 사용하여 피벗 테이블의 다른 속성을 수정하려면 어떻게 해야 하나요?**  
+탐색하다 `PivotTable` 수업에서 [Aspose 문서](https://reference.aspose.com/cells/java/) 행 필드, 열 필드 등 다양한 측면을 사용자 지정하는 방법에 대해 설명합니다.
+
+**Excel 파일을 프로그래밍 방식으로 작업할 때 흔히 발생하는 문제는 무엇입니까?**  
+일반적인 과제로는 파일 I/O 예외 처리, 메모리 부족 없이 대용량 데이터 세트 관리, 다양한 버전의 Excel 형식 간 호환성 보장 등이 있습니다.
 
 ## 자원
 - [Java용 Aspose.Cells 문서](https://reference.aspose.com/cells/java/)

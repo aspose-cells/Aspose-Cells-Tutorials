@@ -145,16 +145,21 @@ I den här guiden lärde du dig hur du skapar en pivottabell med Aspose.Cells i 
 Redo att ta dina kunskaper vidare? Försök att implementera en lösning med Aspose.Cells och se hur det förändrar dina datavisualiseringsmöjligheter!
 
 ## FAQ-sektion
-1. **Vad är den primära användningen av Aspose.Cells i .NET-applikationer?**
-   - Den används främst för att skapa, modifiera och exportera Excel-filer utan att Microsoft Office behöver installeras.
-2. **Kan jag skapa komplexa pivottabeller med flera fält?**
-   - Ja, du kan dra flera fält till olika områden (rad, kolumn, data) för att skapa omfattande pivottabeller.
-3. **Hur hanterar jag licenser för Aspose.Cells i mitt projekt?**
-   - Du behöver en giltig licensfil inkluderad i din projektkatalog och laddad vid körning.
-4. **Vilka är några vanliga problem när man konfigurerar en pivottabell?**
-   - Vanliga problem inkluderar felaktiga dataintervallreferenser och felkonfigurerade fältindex.
-5. **Finns det några begränsningar med den kostnadsfria provversionen av Aspose.Cells?**
-   - Den kostnadsfria provperioden låter dig testa funktioner, men den kan begränsa funktionaliteten eller lägga till vattenstämplar i dina dokument.
+
+**Vad är den primära användningen av Aspose.Cells i .NET-applikationer?**  
+Den används främst för att skapa, modifiera och exportera Excel-filer utan att Microsoft Office behöver installeras.
+
+**Kan jag skapa komplexa pivottabeller med flera fält?**  
+Ja, du kan dra flera fält till olika områden (rad, kolumn, data) för att skapa omfattande pivottabeller.
+
+**Hur hanterar jag licenser för Aspose.Cells i mitt projekt?**  
+Du behöver en giltig licensfil inkluderad i din projektkatalog och laddad vid körning.
+
+**Vilka är några vanliga problem när man konfigurerar en pivottabell?**  
+Vanliga problem inkluderar felaktiga dataintervallreferenser och felkonfigurerade fältindex.
+
+**Finns det några begränsningar med den kostnadsfria provversionen av Aspose.Cells?**  
+Den kostnadsfria provperioden låter dig testa funktioner, men den kan begränsa funktionaliteten eller lägga till vattenstämplar i dina dokument.
 
 ## Resurser
 För vidare utforskning och stöd:

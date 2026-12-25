@@ -121,16 +121,21 @@ Om de prestaties te optimaliseren:
 U bent nu klaar om de mogelijkheden van Excel uit te breiden met Aspose.Cells om UDF's vanuit invoegtoepassingen te registreren en aan te roepen. Ontdek geavanceerdere functies zoals voorwaardelijke opmaak of gegevensimport/-export met Aspose.Cells voor verdere verbeteringen.
 
 ## FAQ-sectie
-1. **Hoe ga ik om met fouten in mijn UDF?**
-   - Implementeer foutverwerking binnen de functie zelf om uitzonderingen op een elegante manier te beheren.
-2. **Kan ik deze UDF's in verschillende Excel-versies gebruiken?**
-   - Ja, zolang ze compatibel zijn met uw Excel-doelversie.
-3. **Wat is de beste manier om UDF's in Aspose.Cells te debuggen?**
-   - Gebruik log- of uitvoercellen in uw werkmap voor tussenresultaten tijdens het testen.
-4. **Kan ik meerdere invoegtoepassingen tegelijk registreren?**
-   - Ja, bel `RegisterAddInFunction` meerdere keren met verschillende paden en namen.
-5. **Hoe zorg ik ervoor dat mijn UDF's veilig zijn?**
-   - Volg de aanbevolen procedures voor het coderen van beveiliging binnen uw functies om kwetsbaarheden te voorkomen.
+
+**Hoe ga ik om met fouten in mijn UDF?**  
+Implementeer foutverwerking binnen de functie zelf om uitzonderingen op een elegante manier te beheren.
+
+**Kan ik deze UDF's in verschillende Excel-versies gebruiken?**  
+Ja, zolang ze compatibel zijn met uw Excel-doelversie.
+
+**Wat is de beste manier om UDF's in Aspose.Cells te debuggen?**  
+Gebruik log- of uitvoercellen in uw werkmap voor tussenresultaten tijdens het testen.
+
+**Kan ik meerdere invoegtoepassingen tegelijk registreren?**  
+Ja, bel `RegisterAddInFunction` meerdere keren met verschillende paden en namen.
+
+**Hoe zorg ik ervoor dat mijn UDF's veilig zijn?**  
+Volg de aanbevolen procedures voor het coderen van beveiliging binnen uw functies om kwetsbaarheden te voorkomen.
 
 ## Bronnen
 - [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/)

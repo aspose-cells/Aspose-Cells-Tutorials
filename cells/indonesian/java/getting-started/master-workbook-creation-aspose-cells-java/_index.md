@@ -184,20 +184,20 @@ Dalam tutorial ini, kami telah menjajaki pembuatan buku kerja menggunakan Aspose
 
 ## GYIK szekció
 
-1. **Versi Java apa yang kompatibel dengan Aspose.Cells?**
-   - Aspose.Cells kompatibel dengan Java 8 dan di atasnya.
-   
-2. **Dapatkah saya menggunakan Aspose.Cells dalam proyek komersial?**
-   - Ya, tetapi Anda perlu membeli lisensi untuk penggunaan komersial.
+**Versi Java apa yang kompatibel dengan Aspose.Cells?**  
+Aspose.Cells kompatibel dengan Java 8 dan di atasnya.
 
-3. **Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**
-   - Gunakan fitur streaming Aspose untuk mengelola kumpulan data besar tanpa memuatnya sepenuhnya ke dalam memori.
+**Dapatkah saya menggunakan Aspose.Cells dalam proyek komersial?**  
+Ya, tetapi Anda perlu membeli lisensi untuk penggunaan komersial.
 
-4. **Apakah mungkin untuk menerapkan pemformatan bersyarat menggunakan Aspose.Cells?**
-   - Ya, Aspose.Cells mendukung berbagai opsi gaya termasuk pemformatan bersyarat.
-   
-5. **Bisakah Aspose.Cells membuat bagan dalam file Excel?**
-   - Tentu saja! Aplikasi ini menyediakan dukungan menyeluruh untuk membuat dan menyesuaikan grafik.
+**Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**  
+Gunakan fitur streaming Aspose untuk mengelola kumpulan data besar tanpa memuatnya sepenuhnya ke dalam memori.
+
+**Apakah mungkin untuk menerapkan pemformatan bersyarat menggunakan Aspose.Cells?**  
+Ya, Aspose.Cells mendukung berbagai opsi gaya termasuk pemformatan bersyarat.
+
+**Bisakah Aspose.Cells membuat bagan dalam file Excel?**  
+Tentu saja! Aplikasi ini menyediakan dukungan menyeluruh untuk membuat dan menyesuaikan grafik.
 
 ## Erőforrás
 

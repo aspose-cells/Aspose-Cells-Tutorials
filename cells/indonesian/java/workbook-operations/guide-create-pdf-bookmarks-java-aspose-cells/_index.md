@@ -175,16 +175,21 @@ Bereksperimenlah dengan menambahkan struktur penanda yang lebih kompleks atau me
 **Cselekvésre ösztönzés**:Coba terapkan solusi ini dalam proyek Anda dan lihat bagaimana solusi tersebut mengubah aksesibilitas data!
 
 ## GYIK szekció
-1. **Bagaimana cara menginstal Aspose.Cells untuk Java?**
-   - Gunakan Maven atau Gradle untuk menyertakan dependensi seperti yang ditunjukkan di atas.
-2. **Bisakah saya menggunakan ini dengan versi file Excel yang lebih lama?**
-   - Ya, Aspose.Cells mendukung berbagai format dan versi file.
-3. **Bagaimana jika penanda halaman saya tidak muncul dalam PDF?**
-   - Pastikan pilihan penyimpanan Anda diatur dengan benar untuk menyertakan penanda buku.
-4. **Bagaimana saya dapat mengelola buku kerja Excel yang besar secara efisien?**
-   - Mengoptimalkan struktur data dan memanfaatkan teknik manajemen memori.
-5. **Apakah ada batasan berapa banyak sub-bookmark yang dapat saya buat?**
-   - Tidak ada batasan yang ketat, tetapi pertimbangkan dampaknya terhadap keterbacaan dan kinerja.
+
+**Bagaimana cara menginstal Aspose.Cells untuk Java?**  
+Gunakan Maven atau Gradle untuk menyertakan dependensi seperti yang ditunjukkan di atas.
+
+**Bisakah saya menggunakan ini dengan versi file Excel yang lebih lama?**  
+Ya, Aspose.Cells mendukung berbagai format dan versi file.
+
+**Bagaimana jika penanda halaman saya tidak muncul dalam PDF?**  
+Pastikan pilihan penyimpanan Anda diatur dengan benar untuk menyertakan penanda buku.
+
+**Bagaimana saya dapat mengelola buku kerja Excel yang besar secara efisien?**  
+Mengoptimalkan struktur data dan memanfaatkan teknik manajemen memori.
+
+**Apakah ada batasan berapa banyak sub-bookmark yang dapat saya buat?**  
+Tidak ada batasan yang ketat, tetapi pertimbangkan dampaknya terhadap keterbacaan dan kinerja.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

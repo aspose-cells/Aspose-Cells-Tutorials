@@ -133,16 +133,21 @@ Az Aspose.Cells optimális teljesítményének biztosítása érdekében:
 Ezzel az oktatóanyaggal megtanultad, hogyan adhatsz hozzá WordArt szöveget Excel fájlokhoz az Aspose.Cells for Java segítségével. Ez a funkció jelentősen javíthatja a táblázataid vizuális megjelenését, így azok vonzóbbak és informatívabbak lesznek. Ha jobban szeretnéd felfedezni az Aspose.Cells kínálatát, érdemes elolvasnod az átfogó dokumentációját.
 
 ## GYIK szekció
-1. **Hogyan tudom megváltoztatni a betűméretet a WordArt-ban?**
-   - Jelenleg az előre beállított stílusok határozzák meg a stílust; az egyéni betűtípusok manuális módosítást igényelnek az alakzattulajdonságok használatával.
-2. **Integrálhatom az Aspose.Cells-t más rendszerekkel?**
-   - Igen! Az Aspose.Cells integrálható különféle Java alkalmazásokba és adatfeldolgozási folyamatokba.
-3. **Mi van, ha az Excel-fájlom makrókat tartalmaz? Működni fognak WordArt hozzáadása után?**
-   - makrókat a WordArt elemek hozzáadása nem befolyásolja, így biztosítva a teljes funkcionalitást.
-4. **Van-e korlátozás arra vonatkozóan, hogy hány alakzatot adhatok hozzá egy Excel-táblázathoz?**
-   - Nincs explicit korlát, de a teljesítmény túlságosan összetett alakzatok esetén romolhat.
-5. **Ingyenesen használhatom az Aspose.Cells-t kereskedelmi célokra?**
-   - Ingyenes próbaverzió érhető el, de kereskedelmi használatra licencet kell vásárolni.
+
+**Hogyan tudom megváltoztatni a betűméretet a WordArt-ban?**  
+Jelenleg az előre beállított stílusok határozzák meg a stílust; az egyéni betűtípusok manuális módosítást igényelnek az alakzattulajdonságok használatával.
+
+**Integrálhatom az Aspose.Cells-t más rendszerekkel?**  
+Igen! Az Aspose.Cells integrálható különféle Java alkalmazásokba és adatfeldolgozási folyamatokba.
+
+**Mi van, ha az Excel-fájlom makrókat tartalmaz? Működni fognak WordArt hozzáadása után?**  
+makrókat a WordArt elemek hozzáadása nem befolyásolja, így biztosítva a teljes funkcionalitást.
+
+**Van-e korlátozás arra vonatkozóan, hogy hány alakzatot adhatok hozzá egy Excel-táblázathoz?**  
+Nincs explicit korlát, de a teljesítmény túlságosan összetett alakzatok esetén romolhat.
+
+**Ingyenesen használhatom az Aspose.Cells-t kereskedelmi célokra?**  
+Ingyenes próbaverzió érhető el, de kereskedelmi használatra licencet kell vásárolni.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

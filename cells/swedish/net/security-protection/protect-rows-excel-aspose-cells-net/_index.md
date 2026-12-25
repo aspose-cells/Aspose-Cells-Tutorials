@@ -130,16 +130,21 @@ I den här guiden har du lärt dig hur du använder Aspose.Cells för .NET för 
 För att utforska mer om vad Aspose.Cells kan göra, överväg att fördjupa dig i mer avancerade funktioner som villkorsstyrd formatering och diagrammanipulation. Försök att implementera dessa färdigheter i ditt nästa projekt och se hur de effektiviserar ditt arbetsflöde!
 
 ## FAQ-sektion
-1. **Hur tillämpar jag skydd på flera rader?**
-   - Använda `ApplyRowStyle` inom en loop för varje rad du vill låsa.
-2. **Kan jag skydda både rader och kolumner samtidigt?**
-   - Ja, kombinera teknikerna som visas här för att säkra både rader och kolumner efter behov.
-3. **Är det möjligt att selektivt låsa upp vissa celler i en låst rad?**
-   - Absolut, tillämpa stilar direkt på specifika celler även inom skyddade rader.
-4. **Vilka är några vanliga problem när man ställer in skydd?**
-   - Se till att alla nödvändiga licenser och behörigheter är korrekt inställda, annars kanske skyddet inte tillämpas som förväntat.
-5. **Hur säkerställer jag att mitt program hanterar stora Excel-filer effektivt med Aspose.Cells?**
-   - Använd bästa praxis för minneshantering, till exempel att kassera oanvända objekt omedelbart.
+
+**Hur tillämpar jag skydd på flera rader?**  
+Använda `ApplyRowStyle` inom en loop för varje rad du vill låsa.
+
+**Kan jag skydda både rader och kolumner samtidigt?**  
+Ja, kombinera teknikerna som visas här för att säkra både rader och kolumner efter behov.
+
+**Är det möjligt att selektivt låsa upp vissa celler i en låst rad?**  
+Absolut, tillämpa stilar direkt på specifika celler även inom skyddade rader.
+
+**Vilka är några vanliga problem när man ställer in skydd?**  
+Se till att alla nödvändiga licenser och behörigheter är korrekt inställda, annars kanske skyddet inte tillämpas som förväntat.
+
+**Hur säkerställer jag att mitt program hanterar stora Excel-filer effektivt med Aspose.Cells?**  
+Använd bästa praxis för minneshantering, till exempel att kassera oanvända objekt omedelbart.
 
 ## Resurser
 - [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/)

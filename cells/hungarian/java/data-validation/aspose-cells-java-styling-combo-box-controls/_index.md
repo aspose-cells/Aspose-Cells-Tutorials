@@ -110,16 +110,22 @@ Most már szilárd alapokkal rendelkezik ahhoz, hogy az Aspose.Cells for Java se
 **Cselekvésre ösztönzés:**
 Próbálja meg ezeket a megoldásokat megvalósítani a projektjeiben, hogy megtudja, hogyan alakíthatják át az adatkezelési és jelentéskészítési képességeit!
 ## GYIK szekció
-1. **Mi az Aspose.Cells elsődleges felhasználása Java-ban?**
-   - Java nyelven Excel fájlok programozott létrehozására, módosítására és kezelésére szolgál.
-2. **Testreszabhatom a cellák stílusát a félkövér szövegen túl?**
-   - Igen, különféle stílusbeállításokat alkalmazhat, például betűméretet, színt, igazítást stb.
-3. **Hogyan működnek a kombinált listák összekapcsolt cellákkal?**
-   - A csatolt cellák a kijelölt értékeket a kombinált listából kérik le, hogy a munkalap más részein felhasználhassák.
-4. **Lehetséges egy meglévő Excel fájlt módosítani az Aspose.Cells segítségével?**
-   - Természetesen! A meglévő fájlokat ugyanúgy betöltheted és módosíthatod, mintha újakat hoznál létre.
-5. **Hogyan kezelhetek nagy adathalmazokat hatékonyan az Aspose.Cells segítségével?**
-   - Optimalizáljon a feladatok kisebb műveletekre bontásával, a cellastílusok gondos kezelésével és hatékony adatszerkezetek használatával.
+
+**Mi az Aspose.Cells elsődleges felhasználása Java-ban?**  
+Java nyelven Excel fájlok programozott létrehozására, módosítására és kezelésére szolgál.
+
+**Testreszabhatom a cellák stílusát a félkövér szövegen túl?**  
+Igen, különféle stílusbeállításokat alkalmazhat, például betűméretet, színt, igazítást stb.
+
+**Hogyan működnek a kombinált listák összekapcsolt cellákkal?**  
+A csatolt cellák a kijelölt értékeket a kombinált listából kérik le, hogy a munkalap más részein felhasználhassák.
+
+**Lehetséges egy meglévő Excel fájlt módosítani az Aspose.Cells segítségével?**  
+Természetesen! A meglévő fájlokat ugyanúgy betöltheted és módosíthatod, mintha újakat hoznál létre.
+
+**Hogyan kezelhetek nagy adathalmazokat hatékonyan az Aspose.Cells segítségével?**  
+Optimalizáljon a feladatok kisebb műveletekre bontásával, a cellastílusok gondos kezelésével és hatékony adatszerkezetek használatával.
+
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)
 - [Aspose.Cells letöltése Java-hoz](https://releases.aspose.com/cells/java/)

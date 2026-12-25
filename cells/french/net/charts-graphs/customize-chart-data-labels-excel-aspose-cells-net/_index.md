@@ -126,16 +126,20 @@ Essayez de mettre en œuvre cette solution dès aujourd’hui pour transformer v
 
 ## Section FAQ (H2)
 
-1. **Qu'est-ce qu'Aspose.Cells pour .NET ?**
-   - Une bibliothèque pour les manipulations de fichiers Excel sans avoir besoin de Microsoft Office.
-2. **Puis-je utiliser Aspose.Cells avec d’autres langages de programmation ?**
-   - Oui, il prend en charge Java, C++ et Python entre autres.
-3. **Comment gérer efficacement les fichiers Excel volumineux ?**
-   - Utilisez des méthodes optimisées pour une gestion efficace de la mémoire.
-4. **Existe-t-il un support pour la personnalisation des graphiques au-delà des étiquettes de données ?**
-   - Absolument ! Explorez les différentes options de formatage de graphiques disponibles dans Aspose.Cells.
-5. **Où puis-je trouver plus d’exemples d’utilisation d’Aspose.Cells ?**
-   - Visitez le [Documentation Aspose](https://reference.aspose.com/cells/net/) et explorez des exemples de projets sur leur référentiel GitHub.
+**Qu'est-ce qu'Aspose.Cells pour .NET ?**  
+Une bibliothèque pour les manipulations de fichiers Excel sans avoir besoin de Microsoft Office.
+
+**Puis-je utiliser Aspose.Cells avec d’autres langages de programmation ?**  
+Oui, il prend en charge Java, C++ et Python entre autres.
+
+**Comment gérer efficacement les fichiers Excel volumineux ?**  
+Utilisez des méthodes optimisées pour une gestion efficace de la mémoire.
+
+**Existe-t-il un support pour la personnalisation des graphiques au-delà des étiquettes de données ?**  
+Absolument ! Explorez les différentes options de formatage de graphiques disponibles dans Aspose.Cells.
+
+**Où puis-je trouver plus d’exemples d’utilisation d’Aspose.Cells ?**  
+Visitez le [Documentation Aspose](https://reference.aspose.com/cells/net/) et explorez des exemples de projets sur leur référentiel GitHub.
 
 ## Ressources
 - **Documentation**: En savoir plus sur [Référence Aspose.Cells .NET](https://reference.aspose.com/cells/net/).

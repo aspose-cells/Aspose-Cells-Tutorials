@@ -141,20 +141,20 @@ Aspose.Cells for .NET kullanarak bir çalışma kitabını nasıl başlatacağı
 
 ## SSS Bölümü
 
-1. **Aspose.Cells for .NET nedir?**
-   - Geliştiricilerin .NET uygulamalarında Excel dosyalarını programlı olarak okumasına, yazmasına ve düzenlemesine olanak tanıyan bir kütüphane.
+**Aspose.Cells for .NET nedir?**  
+Geliştiricilerin .NET uygulamalarında Excel dosyalarını programlı olarak okumasına, yazmasına ve düzenlemesine olanak tanıyan bir kütüphane.
 
-2. **Alt simge yerine üst simge stilini nasıl uygularım?**
-   - Ayarla `style.Font.IsSuperscript` mülk `true`.
+**Alt simge yerine üst simge stilini nasıl uygularım?**  
+Ayarla `style.Font.IsSuperscript` mülk `true`.
 
-3. **Aspose.Cells büyük Excel dosyalarını verimli bir şekilde yönetebilir mi?**
-   - Evet, uygun bellek yönetimi ve toplu işlem teknikleriyle.
+**Aspose.Cells büyük Excel dosyalarını verimli bir şekilde yönetebilir mi?**  
+Evet, uygun bellek yönetimi ve toplu işlem teknikleriyle.
 
-4. **Aspose.Cells'in .NET için ücretsiz bir sürümü var mı?**
-   - Sınırlı deneme lisansı mevcuttur, ancak üretim ortamlarında tam işlevsellik için ücretli lisans gereklidir.
+**Aspose.Cells'in .NET için ücretsiz bir sürümü var mı?**  
+Sınırlı deneme lisansı mevcuttur, ancak üretim ortamlarında tam işlevsellik için ücretli lisans gereklidir.
 
-5. **Aspose.Cells kullanarak bir Excel dosyasını başka bir biçime nasıl dönüştürebilirim?**
-   - Kullanın `Workbook.Save()` İstenilen çıktı biçimi belirtilen yöntem.
+**Aspose.Cells kullanarak bir Excel dosyasını başka bir biçime nasıl dönüştürebilirim?**  
+Kullanın `Workbook.Save()` İstenilen çıktı biçimi belirtilen yöntem.
 
 ## Kaynaklar
 

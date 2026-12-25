@@ -168,20 +168,20 @@ Bu kılavuzu takip ederek, Aspose.Cells for Java ile otomatik filtrelerin gücü
 
 ## SSS Bölümü
 
-1. **Aspose.Cells'de otomatik filtrelerin birincil kullanım durumu nedir?**  
-   Otomatik filtreler, belirtilen ölçütlere göre alakasız satırları dinamik olarak gizleyerek büyük Excel veri kümelerini yönetmenize yardımcı olur.
+**Aspose.Cells'de otomatik filtrelerin birincil kullanım durumu nedir?**  
+Otomatik filtreler, belirtilen ölçütlere göre alakasız satırları dinamik olarak gizleyerek büyük Excel veri kümelerini yönetmenize yardımcı olur.
 
-2. **Filtreleri uygularken oluşan hataları nasıl düzeltebilirim?**  
-   Çalışma zamanı istisnalarını önlemek için doğru sütun dizinlerinin kullanıldığından ve veri türlerinin filtre ölçütleriyle eşleştiğinden emin olun.
+**Filtreleri uygularken oluşan hataları nasıl düzeltebilirim?**  
+Çalışma zamanı istisnalarını önlemek için doğru sütun dizinlerinin kullanıldığından ve veri türlerinin filtre ölçütleriyle eşleştiğinden emin olun.
 
-3. **Otomatik filtre birden fazla sütuna aynı anda uygulanabilir mi?**  
-   Evet, kullanarak birden fazla sütuna yayılan karmaşık filtreler ayarlayabilirsiniz. `addFilter` Uygun parametrelere sahip yöntem.
+**Otomatik filtre birden fazla sütuna aynı anda uygulanabilir mi?**  
+Evet, kullanarak birden fazla sütuna yayılan karmaşık filtreler ayarlayabilirsiniz. `addFilter` Uygun parametrelere sahip yöntem.
 
-4. **Özel filtre mantığı uygulamam gerekirse ne olur?**  
-   Aspose.Cells, gelişmiş API'ler ve betik arayüzleri aracılığıyla özel filtreleme koşullarına olanak tanır.
+**Özel filtre mantığı uygulamam gerekirse ne olur?**  
+Aspose.Cells, gelişmiş API'ler ve betik arayüzleri aracılığıyla özel filtreleme koşullarına olanak tanır.
 
-5. **Büyük Excel dosyalarıyla çalışırken optimum performansı nasıl sağlayabilirim?**  
-   Toplu işlemeyi kullanın, nesneleri hemen kapatarak bellek kullanımını en aza indirin ve filtreleri yalnızca gerektiğinde seçici olarak yenileyin.
+**Büyük Excel dosyalarıyla çalışırken optimum performansı nasıl sağlayabilirim?**  
+Toplu işlemeyi kullanın, nesneleri hemen kapatarak bellek kullanımını en aza indirin ve filtreleri yalnızca gerektiğinde seçici olarak yenileyin.
 
 ## Kaynaklar
 

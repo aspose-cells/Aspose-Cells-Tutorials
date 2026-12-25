@@ -121,16 +121,21 @@ Utforska ytterligare funktioner i Aspose.Cells, som att skapa dynamiska diagram 
 Redo att ta dina kunskaper vidare? Implementera dessa tekniker i dina projekt idag!
 
 ## FAQ-sektion
-1. **Vad är Aspose.Cells?**
-   - Ett bibliotek för att hantera Excel-filer programmatiskt.
-2. **Hur hanterar jag stora datamängder med externa länkar?**
-   - Optimera minnesinställningar och bearbeta data i bitar.
-3. **Kan jag använda Aspose.Cells i .NET Core-projekt?**
-   - Ja, den stöder både .NET Framework och .NET Core.
-4. **Vilka är vanliga fel när man arbetar med externa länkar?**
-   - Saknade filer eller felaktiga sökvägar kan orsaka problem.
-5. **Hur ansöker jag om ett tillfälligt bygglov?**
-   - Begär en från Asposes webbplats för att låsa upp alla funktioner under testningen.
+
+**Vad är Aspose.Cells?**  
+Ett bibliotek för att hantera Excel-filer programmatiskt.
+
+**Hur hanterar jag stora datamängder med externa länkar?**  
+Optimera minnesinställningar och bearbeta data i bitar.
+
+**Kan jag använda Aspose.Cells i .NET Core-projekt?**  
+Ja, den stöder både .NET Framework och .NET Core.
+
+**Vilka är vanliga fel när man arbetar med externa länkar?**  
+Saknade filer eller felaktiga sökvägar kan orsaka problem.
+
+**Hur ansöker jag om ett tillfälligt bygglov?**  
+Begär en från Asposes webbplats för att låsa upp alla funktioner under testningen.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/cells/net/)

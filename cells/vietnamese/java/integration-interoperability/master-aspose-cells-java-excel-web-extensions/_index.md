@@ -164,20 +164,20 @@ Bạn đã sẵn sàng nâng cao kỹ năng tự động hóa Excel của mình 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để bắt đầu sử dụng Aspose.Cells cho Java?**
-   - Bắt đầu bằng cách thêm nó dưới dạng phần phụ thuộc vào dự án Maven hoặc Gradle của bạn và làm theo hướng dẫn thiết lập được cung cấp tại đây.
+**Làm thế nào để bắt đầu sử dụng Aspose.Cells cho Java?**  
+Bắt đầu bằng cách thêm nó dưới dạng phần phụ thuộc vào dự án Maven hoặc Gradle của bạn và làm theo hướng dẫn thiết lập được cung cấp tại đây.
 
-2. **Tôi có thể quản lý nhiều tiện ích mở rộng web cùng lúc không?**
-   - Có, bạn có thể lặp lại tất cả các ngăn tác vụ được liên kết với các trang tính của sổ làm việc.
+**Tôi có thể quản lý nhiều tiện ích mở rộng web cùng lúc không?**  
+Có, bạn có thể lặp lại tất cả các ngăn tác vụ được liên kết với các trang tính của sổ làm việc.
 
-3. **Một số vấn đề thường gặp khi làm việc với Aspose.Cells cho Java là gì?**
-   - Các vấn đề thường gặp bao gồm đường dẫn tệp không đúng và phiên bản thư viện không khớp; hãy đảm bảo thiết lập của bạn khớp với các yêu cầu được nêu trong hướng dẫn này.
+**Một số vấn đề thường gặp khi làm việc với Aspose.Cells cho Java là gì?**  
+Các vấn đề thường gặp bao gồm đường dẫn tệp không đúng và phiên bản thư viện không khớp; hãy đảm bảo thiết lập của bạn khớp với các yêu cầu được nêu trong hướng dẫn này.
 
-4. **Làm thế nào để tối ưu hóa hiệu suất khi sử dụng Aspose.Cells cho Java?**
-   - Sử dụng các biện pháp quản lý bộ nhớ hiệu quả và tối ưu hóa cài đặt JVM cho trường hợp sử dụng cụ thể của bạn.
+**Làm thế nào để tối ưu hóa hiệu suất khi sử dụng Aspose.Cells cho Java?**  
+Sử dụng các biện pháp quản lý bộ nhớ hiệu quả và tối ưu hóa cài đặt JVM cho trường hợp sử dụng cụ thể của bạn.
 
-5. **Tôi có thể tìm thêm tài nguyên về Aspose.Cells cho Java ở đâu?**
-   - Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/cells/java/) và khám phá thêm các hướng dẫn, chỉ dẫn và diễn đàn.
+**Tôi có thể tìm thêm tài nguyên về Aspose.Cells cho Java ở đâu?**  
+Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/cells/java/) và khám phá thêm các hướng dẫn, chỉ dẫn và diễn đàn.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu về Aspose Cells](https://reference.aspose.com/cells/java/)

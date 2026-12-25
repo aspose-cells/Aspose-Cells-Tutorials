@@ -149,20 +149,20 @@ Sind Sie bereit, dieses Wissen in die Praxis umzusetzen? Experimentieren Sie, in
 
 ## FAQ-Bereich
 
-1. **Was ist die beste Möglichkeit, Zellengrößen mit umbrochenem Text in Java mithilfe von Aspose.Cells dynamisch anzupassen?**
-   - Verwenden `autoFitRow` Und `autoFitColumn` Methoden zum automatischen Anpassen der Größe basierend auf dem Inhalt.
+**Was ist die beste Möglichkeit, Zellengrößen mit umbrochenem Text in Java mithilfe von Aspose.Cells dynamisch anzupassen?**  
+Verwenden `autoFitRow` Und `autoFitColumn` Methoden zum automatischen Anpassen der Größe basierend auf dem Inhalt.
 
-2. **Kann ich unterschiedliche Stile auf umbrochenen Text über mehrere Zellen hinweg anwenden?**
-   - Ja, erstellen Sie verschiedene Style-Objekte und wenden Sie diese je nach Bedarf einzeln an.
+**Kann ich unterschiedliche Stile auf umbrochenen Text über mehrere Zellen hinweg anwenden?**  
+Ja, erstellen Sie verschiedene Style-Objekte und wenden Sie diese je nach Bedarf einzeln an.
 
-3. **Wie behandle ich Ausnahmen beim Speichern einer Excel-Datei mit Aspose.Cells in Java?**
-   - Verwenden Sie Try-Catch-Blöcke um die `save` Methode zum Abfangen aller möglicherweise auftretenden IOExceptions.
+**Wie behandle ich Ausnahmen beim Speichern einer Excel-Datei mit Aspose.Cells in Java?**  
+Verwenden Sie Try-Catch-Blöcke um die `save` Methode zum Abfangen aller möglicherweise auftretenden IOExceptions.
 
-4. **Gibt es eine Möglichkeit, Änderungen vor dem Speichern der Arbeitsmappe mit Aspose.Cells in der Vorschau anzuzeigen?**
-   - Obwohl keine direkte Vorschau verfügbar ist, können Sie Zellenwerte und -stile vor dem Speichern programmgesteuert überprüfen.
+**Gibt es eine Möglichkeit, Änderungen vor dem Speichern der Arbeitsmappe mit Aspose.Cells in der Vorschau anzuzeigen?**  
+Obwohl keine direkte Vorschau verfügbar ist, können Sie Zellenwerte und -stile vor dem Speichern programmgesteuert überprüfen.
 
-5. **Kann in Java mit Aspose.Cells ein Textumbruch bedingt basierend auf der Inhaltslänge angewendet werden?**
-   - Ja, implementieren Sie eine Logik, die die Inhaltslänge prüft und den Textumbruch entsprechend anwendet.
+**Kann in Java mit Aspose.Cells ein Textumbruch bedingt basierend auf der Inhaltslänge angewendet werden?**  
+Ja, implementieren Sie eine Logik, die die Inhaltslänge prüft und den Textumbruch entsprechend anwendet.
 
 ## Ressourcen
 

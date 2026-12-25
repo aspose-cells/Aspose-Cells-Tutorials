@@ -169,16 +169,21 @@ Jeśli chcesz poszerzyć swoją wiedzę, rozważ zapoznanie się z dodatkowymi f
 Gotowy, aby zacząć konwertować pliki HTML na skoroszyty programu Excel? Przejdź do [Strona internetowa Aspose](https://purchase.aspose.com/buy) i zdobądź tymczasową licencję, aby wypróbować Aspose.Cells już dziś!
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.Cells dla .NET?**  
-   Solidna biblioteka umożliwiająca tworzenie, modyfikowanie i konwertowanie plików Excel w aplikacjach .NET.
-2. **Czy mogę używać tego z innymi formatami danych poza HTML?**  
-   Tak, Aspose.Cells obsługuje wiele formatów plików, w tym CSV, PDF, JSON i inne.
-3. **Czy korzystanie z Aspose.Cells dla .NET wiąże się z jakimiś kosztami?**  
-   Dostępna jest bezpłatna wersja próbna, jednak do długoterminowego korzystania z usługi wymagany jest zakup licencji.
-4. **Jak radzić sobie z dużymi plikami HTML?**  
-   Zoptymalizuj swój kod, aby efektywnie zarządzać pamięcią. Jeśli to konieczne, rozważ przetwarzanie pliku w częściach.
-5. **Czy mogę dostosować sposób ładowania danych z pliku HTML?**  
-   Tak, za pomocą `HtmlLoadOptions`, możesz dostosować proces ładowania do swoich potrzeb.
+
+**Czym jest Aspose.Cells dla .NET?**  
+Solidna biblioteka umożliwiająca tworzenie, modyfikowanie i konwertowanie plików Excel w aplikacjach .NET.
+
+**Czy mogę używać tego z innymi formatami danych poza HTML?**  
+Tak, Aspose.Cells obsługuje wiele formatów plików, w tym CSV, PDF, JSON i inne.
+
+**Czy korzystanie z Aspose.Cells dla .NET wiąże się z jakimiś kosztami?**  
+Dostępna jest bezpłatna wersja próbna, jednak do długoterminowego korzystania z usługi wymagany jest zakup licencji.
+
+**Jak radzić sobie z dużymi plikami HTML?**  
+Zoptymalizuj swój kod, aby efektywnie zarządzać pamięcią. Jeśli to konieczne, rozważ przetwarzanie pliku w częściach.
+
+**Czy mogę dostosować sposób ładowania danych z pliku HTML?**  
+Tak, za pomocą `HtmlLoadOptions`, możesz dostosować proces ładowania do swoich potrzeb.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

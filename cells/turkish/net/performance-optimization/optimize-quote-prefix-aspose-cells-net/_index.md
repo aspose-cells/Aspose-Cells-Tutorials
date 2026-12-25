@@ -149,16 +149,20 @@ Diğer stil özelliklerini denemeyi ve çeşitli sistemlerle entegrasyon olanakl
 
 ## SSS Bölümü
 
-1. **E-tablolarda tırnak işareti öneki nedir?**
-   - Tırnak işareti öneki, Excel gibi uygulamalarda verilerin nasıl yorumlanacağını etkileyen, metni tırnak işaretleri içine almak için kullanılır.
-2. **Aspose.Cells'i kullanarak aynı anda birden fazla stil uygulayabilir miyim?**
-   - Evet, kullan `StyleFlag` güncellemeler sırasında hangi stil özelliklerinin uygulanacağını kontrol etmek için.
-3. **.NET'te büyük elektronik tablolarla çalışırken belleği nasıl yönetebilirim?**
-   - Kaynakları serbest bırakmak için çalışma kitabı ve çalışma sayfası nesnelerini kullandıktan sonra uygun şekilde atın.
-4. **Gelişmiş biçimlendirme için Aspose.Cells kullanımına ilişkin daha fazla örneği nerede bulabilirim?**
-   - The [Aspose belgeleri](https://reference.aspose.com/cells/net/) kapsamlı kılavuzlar ve kod örnekleri sağlar.
-5. **Aspose.Cells için geçici lisans kullanmanın faydaları nelerdir?**
-   - Geçici lisans, tüm özellikleri sınırlama olmaksızın değerlendirmenize olanak tanır ve satın alma kararı vermenize yardımcı olur.
+**E-tablolarda tırnak işareti öneki nedir?**  
+Tırnak işareti öneki, Excel gibi uygulamalarda verilerin nasıl yorumlanacağını etkileyen, metni tırnak işaretleri içine almak için kullanılır.
+
+**Aspose.Cells'i kullanarak aynı anda birden fazla stil uygulayabilir miyim?**  
+Evet, kullan `StyleFlag` güncellemeler sırasında hangi stil özelliklerinin uygulanacağını kontrol etmek için.
+
+**.NET'te büyük elektronik tablolarla çalışırken belleği nasıl yönetebilirim?**  
+Kaynakları serbest bırakmak için çalışma kitabı ve çalışma sayfası nesnelerini kullandıktan sonra uygun şekilde atın.
+
+**Gelişmiş biçimlendirme için Aspose.Cells kullanımına ilişkin daha fazla örneği nerede bulabilirim?**  
+The [Aspose belgeleri](https://reference.aspose.com/cells/net/) kapsamlı kılavuzlar ve kod örnekleri sağlar.
+
+**Aspose.Cells için geçici lisans kullanmanın faydaları nelerdir?**  
+Geçici lisans, tüm özellikleri sınırlama olmaksızın değerlendirmenize olanak tanır ve satın alma kararı vermenize yardımcı olur.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/)

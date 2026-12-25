@@ -144,16 +144,20 @@ Je hebt geleerd hoe je effectief de root-elementnaam van een XML-map kunt vinden
 
 ## FAQ-sectie
 
-1. **Waarvoor dient het zoeken naar de root-elementnaam van een XML-kaart voornamelijk?**
-   - Het helpt bij het identificeren en werken met het hoofdknooppunt, waardoor taken op het gebied van gegevensintegratie en -manipulatie worden vereenvoudigd.
-2. **Kan ik meerdere XML-kaarten uit één Excel-bestand halen?**
-   - Ja, je kunt itereren over `workbook.Worksheets.XmlMaps` om toegang te krijgen tot alle beschikbare kaarten.
-3. **Is Aspose.Cells voor .NET alleen compatibel met Windows-omgevingen?**
-   - Nee, het ondersteunt cross-platform ontwikkeling met .NET Core, waardoor het ook op Linux en macOS werkt.
-4. **Hoe verwerk ik grote Excel-bestanden zonder dat de prestaties achteruitgaan?**
-   - Pas best practices voor geheugenbeheer toe en overweeg om gegevens in kleinere batches te verwerken.
-5. **Waar kan ik ondersteuning krijgen als ik problemen ondervind?**
-   - Aspose's [Ondersteuningsforum](https://forum.aspose.com/c/cells/9) is een geweldige bron voor probleemoplossing en advies.
+**Waarvoor dient het zoeken naar de root-elementnaam van een XML-kaart voornamelijk?**  
+Het helpt bij het identificeren en werken met het hoofdknooppunt, waardoor taken op het gebied van gegevensintegratie en -manipulatie worden vereenvoudigd.
+
+**Kan ik meerdere XML-kaarten uit één Excel-bestand halen?**  
+Ja, je kunt itereren over `workbook.Worksheets.XmlMaps` om toegang te krijgen tot alle beschikbare kaarten.
+
+**Is Aspose.Cells voor .NET alleen compatibel met Windows-omgevingen?**  
+Nee, het ondersteunt cross-platform ontwikkeling met .NET Core, waardoor het ook op Linux en macOS werkt.
+
+**Hoe verwerk ik grote Excel-bestanden zonder dat de prestaties achteruitgaan?**  
+Pas best practices voor geheugenbeheer toe en overweeg om gegevens in kleinere batches te verwerken.
+
+**Waar kan ik ondersteuning krijgen als ik problemen ondervind?**  
+Aspose's [Ondersteuningsforum](https://forum.aspose.com/c/cells/9) is een geweldige bron voor probleemoplossing en advies.
 
 ## Bronnen
 - **Documentatie**: Ontdek gedetailleerde gidsen op [Aspose-documentatie](https://reference.aspose.com/cells/net/)

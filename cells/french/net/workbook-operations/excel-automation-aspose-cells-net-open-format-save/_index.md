@@ -147,16 +147,21 @@ Nous avons expliqué comment ouvrir, modifier et enregistrer des fichiers Excel 
 **Prochaines étapes :** Essayez d’implémenter une fonctionnalité personnalisée ou intégrez Aspose.Cells à vos applications actuelles pour voir les avantages concrets.
 
 ## Section FAQ
-1. **Q : Qu'est-ce qu'Aspose.Cells ?**
-   R : Aspose.Cells est une puissante bibliothèque .NET permettant de gérer les fichiers Excel par programmation, offrant des fonctionnalités étendues d'automatisation et de manipulation.
-2. **Q : Puis-je utiliser Aspose.Cells avec .NET Core ?**
-   R : Oui, Aspose.Cells prend en charge les applications .NET Framework et .NET Core.
-3. **Q : Comment gérer efficacement les fichiers Excel volumineux ?**
-   A : Utilisez FileStream pour lire/écrire des données par blocs, réduisant ainsi la surcharge de mémoire.
-4. **Q : Quels sont les problèmes courants lors de la copie de mise en forme conditionnelle ?**
-   A : Assurez-vous que les plages source et de destination ont des structures de cellules compatibles pour éviter les erreurs lors du processus de copie.
-5. **Q : Où puis-je trouver plus de ressources sur Aspose.Cells ?**
-   A : Visite [Documentation officielle d'Aspose](https://reference.aspose.com/cells/net/) pour des guides et tutoriels détaillés.
+
+**Qu'est-ce qu'Aspose.Cells ?**  
+Aspose.Cells est une puissante bibliothèque .NET permettant de gérer les fichiers Excel par programmation, offrant des fonctionnalités étendues d'automatisation et de manipulation.
+
+**Puis-je utiliser Aspose.Cells avec .NET Core ?**  
+Oui, Aspose.Cells prend en charge les applications .NET Framework et .NET Core.
+
+**Comment gérer efficacement les fichiers Excel volumineux ?**  
+Utilisez FileStream pour lire/écrire des données par blocs, réduisant ainsi la surcharge de mémoire.
+
+**Quels sont les problèmes courants lors de la copie de mise en forme conditionnelle ?**  
+Assurez-vous que les plages source et de destination ont des structures de cellules compatibles pour éviter les erreurs lors du processus de copie.
+
+**Où puis-je trouver plus de ressources sur Aspose.Cells ?**  
+Visite [Documentation officielle d'Aspose](https://reference.aspose.com/cells/net/) pour des guides et tutoriels détaillés.
 
 ## Ressources
 - **Documentation:** Explorez les références API détaillées sur [Documentation Aspose](https://reference.aspose.com/cells/net/)

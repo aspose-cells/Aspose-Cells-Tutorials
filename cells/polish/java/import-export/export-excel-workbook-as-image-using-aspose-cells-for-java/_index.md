@@ -110,16 +110,20 @@ Gotowy, żeby to wypróbować? Odwiedź [Dokumentacja Aspose](https://reference.
 
 ## Sekcja FAQ
 
-1. **Jak przekonwertować tylko określone arkusze na obraz?**
-   - Używać `WorkbookRender` z wybranymi arkuszami kalkulacyjnymi poprzez ich indeksowanie przed renderowaniem.
-2. **Czy Aspose.Cells może wydajnie obsługiwać duże pliki Excela?**
-   - Tak, ale należy zadbać o optymalne zarządzanie pamięcią i ewentualnie dostosować ustawienia JVM w celu uzyskania lepszej wydajności.
-3. **Do jakich innych formatów plików mogę eksportować oprócz TIFF?**
-   - Aspose.Cells obsługuje wiele typów obrazów, w tym PNG, JPEG i BMP.
-4. **Jak rozwiązywać problemy z renderowaniem w Aspose.Cells?**
-   - Sprawdź swoje `ImageOrPrintOptions` konfigurację i upewnij się, że skoroszyt został poprawnie załadowany przed renderowaniem.
-5. **Czy można zautomatyzować ten proces na potrzeby regularnego raportowania?**
-   - Oczywiście! Zaplanuj skrypty używając Aspose.Cells, aby eksportować raporty w określonych odstępach czasu.
+**Jak przekonwertować tylko określone arkusze na obraz?**  
+Używać `WorkbookRender` z wybranymi arkuszami kalkulacyjnymi poprzez ich indeksowanie przed renderowaniem.
+
+**Czy Aspose.Cells może wydajnie obsługiwać duże pliki Excela?**  
+Tak, ale należy zadbać o optymalne zarządzanie pamięcią i ewentualnie dostosować ustawienia JVM w celu uzyskania lepszej wydajności.
+
+**Do jakich innych formatów plików mogę eksportować oprócz TIFF?**  
+Aspose.Cells obsługuje wiele typów obrazów, w tym PNG, JPEG i BMP.
+
+**Jak rozwiązywać problemy z renderowaniem w Aspose.Cells?**  
+Sprawdź swoje `ImageOrPrintOptions` konfigurację i upewnij się, że skoroszyt został poprawnie załadowany przed renderowaniem.
+
+**Czy można zautomatyzować ten proces na potrzeby regularnego raportowania?**  
+Oczywiście! Zaplanuj skrypty używając Aspose.Cells, aby eksportować raporty w określonych odstępach czasu.
 
 ## Zasoby
 - [Dokumentacja Aspose](https://reference.aspose.com/cells/java/)

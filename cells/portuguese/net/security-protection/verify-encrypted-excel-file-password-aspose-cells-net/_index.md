@@ -169,20 +169,20 @@ Pronto para se aprofundar? Experimente implementar a solução e explore os vast
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.Cells para .NET?**
-   - É uma biblioteca poderosa que permite aos desenvolvedores gerenciar arquivos do Excel programaticamente em aplicativos .NET.
+**O que é Aspose.Cells para .NET?**  
+É uma biblioteca poderosa que permite aos desenvolvedores gerenciar arquivos do Excel programaticamente em aplicativos .NET.
 
-2. **Posso usar o Aspose.Cells com qualquer versão do .NET?**
-   - Sim, ele suporta as versões do .NET Framework e do .NET Core a partir da versão 4.5.
+**Posso usar o Aspose.Cells com qualquer versão do .NET?**  
+Sim, ele suporta as versões do .NET Framework e do .NET Core a partir da versão 4.5.
 
-3. **Como lidar com exceções ao verificar senhas?**
-   - Use blocos try-catch para gerenciar erros como caminhos incorretos ou senhas inválidas.
+**Como lidar com exceções ao verificar senhas?**  
+Use blocos try-catch para gerenciar erros como caminhos incorretos ou senhas inválidas.
 
-4. **Quais são alguns problemas comuns com o gerenciamento de fluxo de arquivos?**
-   - Não fechar os fluxos corretamente pode levar a vazamentos de recursos e corrupção de dados.
+**Quais são alguns problemas comuns com o gerenciamento de fluxo de arquivos?**  
+Não fechar os fluxos corretamente pode levar a vazamentos de recursos e corrupção de dados.
 
-5. **Existe um limite para o tamanho dos arquivos do Excel que posso processar?**
-   - Embora o Aspose.Cells suporte arquivos grandes, o desempenho pode variar dependendo dos recursos do sistema.
+**Existe um limite para o tamanho dos arquivos do Excel que posso processar?**  
+Embora o Aspose.Cells suporte arquivos grandes, o desempenho pode variar dependendo dos recursos do sistema.
 
 ## Recursos
 

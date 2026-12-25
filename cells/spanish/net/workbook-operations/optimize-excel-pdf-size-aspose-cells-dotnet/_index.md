@@ -142,20 +142,20 @@ Siguiendo esta guía, ha aprendido a aprovechar Aspose.Cells para .NET para conv
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cuál es la principal ventaja de utilizar `MinimumSize` ¿Optimización para PDF?**
-   Reduce el tamaño del archivo, lo que hace que sea más fácil almacenar y compartir documentos grandes de Excel en formato PDF.
+**¿Cuál es la principal ventaja de utilizar `MinimumSize` ¿Optimización para PDF?**  
+Reduce el tamaño del archivo, lo que hace que sea más fácil almacenar y compartir documentos grandes de Excel en formato PDF.
 
-2. **¿Cómo obtengo una licencia temporal para Aspose.Cells?**
-   Puede solicitar una licencia temporal desde su sitio web oficial para probar todas las funciones antes de la compra.
+**¿Cómo obtengo una licencia temporal para Aspose.Cells?**  
+Puede solicitar una licencia temporal desde su sitio web oficial para probar todas las funciones antes de la compra.
 
-3. **¿Puedo personalizar otros aspectos de la salida PDF además de su tamaño?**
-   Sí, puedes ajustar la configuración de calidad e incluir opciones adicionales como incrustar fuentes o configurar permisos de seguridad.
+**¿Puedo personalizar otros aspectos de la salida PDF además de su tamaño?**  
+Sí, puedes ajustar la configuración de calidad e incluir opciones adicionales como incrustar fuentes o configurar permisos de seguridad.
 
-4. **¿Qué pasa si mi proceso de conversión falla?**
-   Verifique las rutas de archivos, asegúrese de que las dependencias estén instaladas correctamente y verifique las configuraciones del entorno.
+**¿Qué pasa si mi proceso de conversión falla?**  
+Verifique las rutas de archivos, asegúrese de que las dependencias estén instaladas correctamente y verifique las configuraciones del entorno.
 
-5. **¿Es Aspose.Cells para .NET adecuado para aplicaciones de nivel empresarial?**
-   Por supuesto, está diseñado para manejar grandes volúmenes de datos de manera eficiente en un entorno de producción.
+**¿Es Aspose.Cells para .NET adecuado para aplicaciones de nivel empresarial?**  
+Por supuesto, está diseñado para manejar grandes volúmenes de datos de manera eficiente en un entorno de producción.
 
 ## Recursos
 - [Documentación de Aspose.Cells](https://reference.aspose.com/cells/net/)

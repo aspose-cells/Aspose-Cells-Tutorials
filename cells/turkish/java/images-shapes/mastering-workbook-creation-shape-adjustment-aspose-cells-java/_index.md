@@ -148,20 +148,20 @@ Bu çözümü bir sonraki projenizde uygulamayı deneyin ve Aspose.Cells'in karm
 
 ## SSS Bölümü
 
-1. **Büyük dosyaları nasıl verimli bir şekilde yönetebilirim?**
-   - Aşırı bellek tüketmeden büyük veri kümelerini işlemek için Aspose.Cells tarafından sağlanan akış API'lerini kullanın.
+**Büyük dosyaları nasıl verimli bir şekilde yönetebilirim?**  
+Aşırı bellek tüketmeden büyük veri kümelerini işlemek için Aspose.Cells tarafından sağlanan akış API'lerini kullanın.
 
-2. **Birden fazla şekli aynı anda değiştirebilir miyim?**
-   - Evet, yinelemeyi deneyin `getShapes()` Her şekle değişiklikleri programlı olarak toplayın ve uygulayın.
+**Birden fazla şekli aynı anda değiştirebilir miyim?**  
+Evet, yinelemeyi deneyin `getShapes()` Her şekle değişiklikleri programlı olarak toplayın ve uygulayın.
 
-3. **Java'da bir şekil türü desteklenmiyorsa ne olur?**
-   - Kontrol etmek [Aspose belgeleri](https://reference.aspose.com/cells/java/) uyumluluk listeleri için veya resim katmanları gibi alternatif yaklaşımları göz önünde bulundurun.
+**Java'da bir şekil türü desteklenmiyorsa ne olur?**  
+Kontrol etmek [Aspose belgeleri](https://reference.aspose.com/cells/java/) uyumluluk listeleri için veya resim katmanları gibi alternatif yaklaşımları göz önünde bulundurun.
 
-4. **Kodumun farklı işletim sistemlerinde çalışmasını nasıl sağlarım?**
-   - Aspose.Cells, işletim sistemi düzeyinde dosya işlemeyi soyutlayarak onu platformlar arası hale getirir. JDK'nızın her sistemde doğru şekilde ayarlandığından emin olun.
+**Kodumun farklı işletim sistemlerinde çalışmasını nasıl sağlarım?**  
+Aspose.Cells, işletim sistemi düzeyinde dosya işlemeyi soyutlayarak onu platformlar arası hale getirir. JDK'nızın her sistemde doğru şekilde ayarlandığından emin olun.
 
-5. **Kodlama yapmadan Excel görevlerini otomatikleştirmenin bir yolu var mı?**
-   - Aspose.Cells programatik çözümlere odaklanırken, Excel'in kendisinde kodlama dışı otomasyon için VBA betiklerini kullanmayı düşünün.
+**Kodlama yapmadan Excel görevlerini otomatikleştirmenin bir yolu var mı?**  
+Aspose.Cells programatik çözümlere odaklanırken, Excel'in kendisinde kodlama dışı otomasyon için VBA betiklerini kullanmayı düşünün.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Cells Java Referansı](https://reference.aspose.com/cells/java/)

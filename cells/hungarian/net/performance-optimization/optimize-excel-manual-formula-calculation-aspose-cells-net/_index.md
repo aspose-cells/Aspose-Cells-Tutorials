@@ -128,16 +128,21 @@ Ha az Excel-munkafüzet képletszámítási módját manuálisra állítja az As
 **Következő lépések**Kísérletezz különböző munkafüzetekkel, és fedezd fel az Aspose.Cells további funkcióit az Excel automatizálási projektjeid további optimalizálásához.
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells .NET-hez?**
-   - Ez egy robusztus könyvtár, amely lehetővé teszi a fejlesztők számára, hogy programozottan hozzanak létre, szerkeszszenek és konvertáljanak Excel-fájlokat anélkül, hogy telepíteni kellene a Microsoft Office-t.
-2. **Hogyan javítja a teljesítményt a manuális számítás beállítása?**
-   - Azáltal, hogy megakadályozza az automatikus újraszámításokat minden változtatáskor, csökkenti a feldolgozási időt és növeli a hatékonyságot.
-3. **Visszaválthatok az automatikus számításokra, ha szükséges?**
-   - Igen, beállíthatod a `CalculationMode` ingatlan vissza ide `Automatic`.
-4. **Ingyenesen használható az Aspose.Cells?**
-   - Tesztelési célokra próbaverzió érhető el. A teljes funkciók használatához licenc szükséges.
-5. **Hol találok további forrásokat az Aspose.Cells .NET-hez való használatáról?**
-   - Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/net/) és további támogatásért és letöltésekért tekintse meg az útmutatóban található további linkeket.
+
+**Mi az Aspose.Cells .NET-hez?**  
+Ez egy robusztus könyvtár, amely lehetővé teszi a fejlesztők számára, hogy programozottan hozzanak létre, szerkeszszenek és konvertáljanak Excel-fájlokat anélkül, hogy telepíteni kellene a Microsoft Office-t.
+
+**Hogyan javítja a teljesítményt a manuális számítás beállítása?**  
+Azáltal, hogy megakadályozza az automatikus újraszámításokat minden változtatáskor, csökkenti a feldolgozási időt és növeli a hatékonyságot.
+
+**Visszaválthatok az automatikus számításokra, ha szükséges?**  
+Igen, beállíthatod a `CalculationMode` ingatlan vissza ide `Automatic`.
+
+**Ingyenesen használható az Aspose.Cells?**  
+Tesztelési célokra próbaverzió érhető el. A teljes funkciók használatához licenc szükséges.
+
+**Hol találok további forrásokat az Aspose.Cells .NET-hez való használatáról?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/net/) és további támogatásért és letöltésekért tekintse meg az útmutatóban található további linkeket.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

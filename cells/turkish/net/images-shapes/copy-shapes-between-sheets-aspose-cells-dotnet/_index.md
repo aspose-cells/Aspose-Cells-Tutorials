@@ -116,20 +116,20 @@ Artık Aspose.Cells for .NET kullanarak çalışma sayfaları arasında şekille
 
 ## SSS Bölümü
 
-1. **.NET CLI kullanmıyorsam .NET için Aspose.Cells'i nasıl yüklerim?** 
-   Visual Studio içerisinde Paket Yöneticisi Konsolunu kullanabilirsiniz: `PM> NuGet\Install-Package Aspose.Cells`.
+**.NET CLI kullanmıyorsam .NET için Aspose.Cells'i nasıl yüklerim?**  
+Visual Studio içerisinde Paket Yöneticisi Konsolunu kullanabilirsiniz: `PM> NuGet\Install-Package Aspose.Cells`.
 
-2. **Metin kutuları ve oval şekiller dışında başka şekil türlerini de kopyalayabilir miyim?**
-   Kesinlikle! Şekil koleksiyonundaki farklı endeksleri keşfederek çeşitli şekil tiplerini bulup kopyalayın.
+**Metin kutuları ve oval şekiller dışında başka şekil türlerini de kopyalayabilir miyim?**  
+Kesinlikle! Şekil koleksiyonundaki farklı endeksleri keşfederek çeşitli şekil tiplerini bulup kopyalayın.
 
-3. **Çalışma sayfalarımın adları "Sayfa1" ve "Sonuç"tan farklıysa ne olur?**
-   Bu dizeleri kod içerisinde gerçek sayfa adlarınızla değiştirin.
+**Çalışma sayfalarımın adları "Sayfa1" ve "Sonuç"tan farklıysa ne olur?**  
+Bu dizeleri kod içerisinde gerçek sayfa adlarınızla değiştirin.
 
-4. **Sorunlarla karşılaşırsam nasıl yardım alabilirim?**
-   Ziyaret edin [Aspose.Cells Forum](https://forum.aspose.com/c/cells/9) destek için.
+**Sorunlarla karşılaşırsam nasıl yardım alabilirim?**  
+Ziyaret edin [Aspose.Cells Forum](https://forum.aspose.com/c/cells/9) destek için.
 
-5. **Aynı anda kopyalayabileceğim şekil sayısında bir sınır var mı?**
-   Genellikle çok büyük dosyalar ve çok sayıda işlem yapıldığında performans düşebilir; gerektiğinde iyileştirme yapmayı düşünün.
+**Aynı anda kopyalayabileceğim şekil sayısında bir sınır var mı?**  
+Genellikle çok büyük dosyalar ve çok sayıda işlem yapıldığında performans düşebilir; gerektiğinde iyileştirme yapmayı düşünün.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/)

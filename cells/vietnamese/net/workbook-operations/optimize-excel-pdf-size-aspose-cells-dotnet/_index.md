@@ -142,20 +142,20 @@ Bạn đã sẵn sàng thử chưa? Hãy bắt đầu áp dụng những kỹ th
 
 ## Phần Câu hỏi thường gặp
 
-1. **Lợi thế chính của việc sử dụng là gì? `MinimumSize` tối ưu hóa cho PDF?**
-   Nó làm giảm kích thước tệp, giúp lưu trữ và chia sẻ các tài liệu Excel lớn dưới dạng PDF dễ dàng hơn.
+**Lợi thế chính của việc sử dụng là gì? `MinimumSize` tối ưu hóa cho PDF?**  
+Nó làm giảm kích thước tệp, giúp lưu trữ và chia sẻ các tài liệu Excel lớn dưới dạng PDF dễ dàng hơn.
 
-2. **Làm thế nào để tôi có được giấy phép tạm thời cho Aspose.Cells?**
-   Bạn có thể yêu cầu giấy phép tạm thời từ trang web chính thức của họ để kiểm tra đầy đủ tính năng trước khi mua.
+**Làm thế nào để tôi có được giấy phép tạm thời cho Aspose.Cells?**  
+Bạn có thể yêu cầu giấy phép tạm thời từ trang web chính thức của họ để kiểm tra đầy đủ tính năng trước khi mua.
 
-3. **Tôi có thể tùy chỉnh các khía cạnh khác của đầu ra PDF ngoài kích thước của nó không?**
-   Có, bạn có thể điều chỉnh cài đặt chất lượng và bao gồm các tùy chọn bổ sung như nhúng phông chữ hoặc thiết lập quyền bảo mật.
+**Tôi có thể tùy chỉnh các khía cạnh khác của đầu ra PDF ngoài kích thước của nó không?**  
+Có, bạn có thể điều chỉnh cài đặt chất lượng và bao gồm các tùy chọn bổ sung như nhúng phông chữ hoặc thiết lập quyền bảo mật.
 
-4. **Nếu quá trình chuyển đổi của tôi không thành công thì sao?**
-   Kiểm tra đường dẫn tệp, đảm bảo các phụ thuộc được cài đặt đúng và xác minh cấu hình môi trường.
+**Nếu quá trình chuyển đổi của tôi không thành công thì sao?**  
+Kiểm tra đường dẫn tệp, đảm bảo các phụ thuộc được cài đặt đúng và xác minh cấu hình môi trường.
 
-5. **Aspose.Cells for .NET có phù hợp với các ứng dụng cấp doanh nghiệp không?**
-   Hoàn toàn đúng, nó được xây dựng để xử lý khối lượng dữ liệu lớn một cách hiệu quả trong môi trường sản xuất.
+**Aspose.Cells for .NET có phù hợp với các ứng dụng cấp doanh nghiệp không?**  
+Hoàn toàn đúng, nó được xây dựng để xử lý khối lượng dữ liệu lớn một cách hiệu quả trong môi trường sản xuất.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/)

@@ -178,20 +178,20 @@ Następne kroki obejmują eksplorację bardziej zaawansowanych funkcji, takich j
 
 ## Sekcja FAQ
 
-1. **Jak zainstalować Aspose.Cells?**
-   - Użyj Menedżera pakietów NuGet lub .NET CLI, jak pokazano w sekcji konfiguracji.
-   
-2. **Czy mogę używać Aspose.Cells bez licencji?**
-   - Tak, ale z ograniczeniami. Uzyskaj tymczasową lub komercyjną licencję, aby uzyskać pełną funkcjonalność.
+**Jak zainstalować Aspose.Cells?**  
+Użyj Menedżera pakietów NuGet lub .NET CLI, jak pokazano w sekcji konfiguracji.
 
-3. **Jakie typy wykresów obsługuje Aspose.Cells?**
-   - Różne typy, w tym kolumnowy, liniowy, kołowy i inne.
+**Czy mogę używać Aspose.Cells bez licencji?**  
+Tak, ale z ograniczeniami. Uzyskaj tymczasową lub komercyjną licencję, aby uzyskać pełną funkcjonalność.
 
-4. **Jak zmienić typ serii na wykresie?**
-   - Modyfikuj `Type` właściwość obiektu NSeries, jak pokazano.
+**Jakie typy wykresów obsługuje Aspose.Cells?**  
+Różne typy, w tym kolumnowy, liniowy, kołowy i inne.
 
-5. **Gdzie mogę znaleźć dokumentację Aspose.Cells?**
-   - Odwiedzać [Dokumentacja Aspose](https://reference.aspose.com/cells/net/) aby uzyskać szczegółowe wskazówki i przykłady.
+**Jak zmienić typ serii na wykresie?**  
+Modyfikuj `Type` właściwość obiektu NSeries, jak pokazano.
+
+**Gdzie mogę znaleźć dokumentację Aspose.Cells?**  
+Odwiedzać [Dokumentacja Aspose](https://reference.aspose.com/cells/net/) aby uzyskać szczegółowe wskazówki i przykłady.
 
 ## Zasoby
 

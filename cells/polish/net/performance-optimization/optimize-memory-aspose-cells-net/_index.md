@@ -131,20 +131,21 @@ W tym samouczku zbadano optymalizację wykorzystania pamięci w skoroszytach i a
 **Wezwanie do działania:** Wypróbuj te rozwiązania i przekonaj się na własnej skórze o poprawie efektywności!
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.Cells?**
-   - Biblioteka .NET do pracy z plikami Excel, oferująca zaawansowane funkcje optymalizacji pamięci.
 
-2. **Jak mogę nabyć licencję Aspose.Cells?**
-   - Uzyskaj bezpłatną wersję próbną lub tymczasową licencję od [Zakup Aspose](https://purchase.aspose.com/temporary-license/).
+**Czym jest Aspose.Cells?**  
+Biblioteka .NET do pracy z plikami Excel, oferująca zaawansowane funkcje optymalizacji pamięci.
 
-3. **Czy mogę używać Aspose.Cells w projektach komercyjnych?**
-   - Tak, ale musisz kupić licencję, aby móc korzystać z niej komercyjnie.
+**Jak mogę nabyć licencję Aspose.Cells?**  
+Uzyskaj bezpłatną wersję próbną lub tymczasową licencję od [Zakup Aspose](https://purchase.aspose.com/temporary-license/).
 
-4. **Jakie są najczęstsze problemy przy ustawianiu preferencji pamięci?**
-   - Sprawdź poprawność konfiguracji bibliotek i ścieżki katalogów.
+**Czy mogę używać Aspose.Cells w projektach komercyjnych?**  
+Tak, ale musisz kupić licencję, aby móc korzystać z niej komercyjnie.
 
-5. **Gdzie mogę znaleźć więcej materiałów na temat korzystania z Aspose.Cells?**
-   - Odwiedzać [Dokumentacja Aspose](https://reference.aspose.com/cells/net/) aby uzyskać kompleksowe przewodniki i przykłady.
+**Jakie są najczęstsze problemy przy ustawianiu preferencji pamięci?**  
+Sprawdź poprawność konfiguracji bibliotek i ścieżki katalogów.
+
+**Gdzie mogę znaleźć więcej materiałów na temat korzystania z Aspose.Cells?**  
+Odwiedzać [Dokumentacja Aspose](https://reference.aspose.com/cells/net/) aby uzyskać kompleksowe przewodniki i przykłady.
 
 ## Zasoby
 - **Dokumentacja:** Kompleksowe przewodniki i odniesienia do API na stronie [Dokumentacja Aspose](https://reference.aspose.com/cells/net/).

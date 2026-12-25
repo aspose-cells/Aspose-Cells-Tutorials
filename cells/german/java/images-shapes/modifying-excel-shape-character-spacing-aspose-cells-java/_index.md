@@ -153,16 +153,21 @@ Herzlichen Glückwunsch! Sie haben gelernt, wie Sie eine Excel-Arbeitsmappe lade
 Versuchen Sie, diese Techniken noch heute in Ihren Projekten zu implementieren!
 
 ## FAQ-Bereich
-1. **Was ist der Unterschied zwischen Zeichenabstand und Zeilenabstand?**
-   - Der Zeichenabstand passt den Abstand zwischen Zeichen an; der Zeilenabstand passt den Abstand zwischen Textzeilen an.
-2. **Kann ich Aspose.Cells mit anderen Programmiersprachen verwenden?**
-   - Ja, Aspose bietet Bibliotheken für .NET, C++, Python usw.
-3. **Ist eine Lizenz erforderlich, um Aspose.Cells zu verwenden?**
-   - Eine kostenlose Testversion ist verfügbar, für den vollen Funktionsumfang benötigen Sie jedoch eine kostenpflichtige oder temporäre Lizenz.
-4. **Wie verarbeite ich große Excel-Dateien effizient mit Aspose.Cells?**
-   - Nutzen Sie Speicherverwaltungstechniken und erwägen Sie die Optimierung Ihrer Java-Umgebungseinstellungen.
-5. **Kann ich neben dem Zeichenabstand auch andere Texteigenschaften anpassen?**
-   - Absolut! Sie können Schriftgröße, Farbe, Stil und mehr mit ähnlichen Methoden in Aspose.Cells ändern.
+
+**Was ist der Unterschied zwischen Zeichenabstand und Zeilenabstand?**  
+Der Zeichenabstand passt den Abstand zwischen Zeichen an; der Zeilenabstand passt den Abstand zwischen Textzeilen an.
+
+**Kann ich Aspose.Cells mit anderen Programmiersprachen verwenden?**  
+Ja, Aspose bietet Bibliotheken für .NET, C++, Python usw.
+
+**Ist eine Lizenz erforderlich, um Aspose.Cells zu verwenden?**  
+Eine kostenlose Testversion ist verfügbar, für den vollen Funktionsumfang benötigen Sie jedoch eine kostenpflichtige oder temporäre Lizenz.
+
+**Wie verarbeite ich große Excel-Dateien effizient mit Aspose.Cells?**  
+Nutzen Sie Speicherverwaltungstechniken und erwägen Sie die Optimierung Ihrer Java-Umgebungseinstellungen.
+
+**Kann ich neben dem Zeichenabstand auch andere Texteigenschaften anpassen?**  
+Absolut! Sie können Schriftgröße, Farbe, Stil und mehr mit ähnlichen Methoden in Aspose.Cells ändern.
 
 ## Ressourcen
 - [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/java/)

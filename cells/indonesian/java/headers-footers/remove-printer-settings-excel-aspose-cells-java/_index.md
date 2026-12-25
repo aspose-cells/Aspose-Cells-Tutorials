@@ -129,15 +129,20 @@ Untuk eksplorasi lebih lanjut, pertimbangkan untuk bereksperimen dengan fitur As
 **Következő lépések**:Coba terapkan langkah-langkah ini dalam sebuah proyek untuk melihat bagaimana mereka meningkatkan efisiensi!
 
 ## GYIK szekció
-1. **Apa versi terbaru Aspose.Cells untuk Java?**
+
+**Apa versi terbaru Aspose.Cells untuk Java?**  
 Rilis stabil terbaru saat tulisan ini dibuat adalah versi 25.3. Selalu periksa [Unduhan Aspose](https://releases.aspose.com/cells/java/) untuk pembaruan.
-2. **Bisakah saya menghapus pengaturan printer tanpa lisensi?**
+
+**Bisakah saya menghapus pengaturan printer tanpa lisensi?**  
 Ya, Anda dapat menggunakan uji coba gratis untuk menguji dan mengembangkan aplikasi Anda tetapi dengan batasan.
-3. **Bagaimana cara menangani kesalahan saat memuat buku kerja?**
+
+**Bagaimana cara menangani kesalahan saat memuat buku kerja?**  
 Gunakan blok try-catch di sekitar kode inisialisasi buku kerja Anda untuk mengelola pengecualian dengan baik.
-4. **Apa saja masalah umum saat menghapus pengaturan printer?**
+
+**Apa saja masalah umum saat menghapus pengaturan printer?**  
 Pastikan lembar kerja memiliki pengaturan halaman yang ditentukan sebelum mencoba membuat perubahan.
-5. **Bisakah Aspose.Cells digunakan untuk format file lain?**
+
+**Bisakah Aspose.Cells digunakan untuk format file lain?**  
 Tentu saja! Mendukung berbagai format termasuk XLS, XLSX, CSV, dan banyak lagi.
 
 ## Erőforrás

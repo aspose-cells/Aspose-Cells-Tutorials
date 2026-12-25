@@ -167,20 +167,20 @@ Aspose.Cells Java 可以集成到各种企业系统（如 CRM 平台、ERP 解�
 
 ## 常见问题解答部分
 
-1. **什么是 Aspose.Cells for Java？**
-   - 一个无需安装 Microsoft Office 即可以编程方式操作 Excel 文件的库。
-   
-2. **我可以使用 Aspose.Cells 修改 Excel 文件的其他方面吗？**
-   - 是的，您可以更新单元格值、设置单元格格式，甚至以编程方式创建复杂的图表。
+**什么是 Aspose.Cells for Java？**  
+一个无需安装 Microsoft Office 即可以编程方式操作 Excel 文件的库。
 
-3. **如何使用 Aspose.Cells 处理大型 Excel 文件？**
-   - 以较小的部分进行处理或使用内存管理技术来优化性能。
+**我可以使用 Aspose.Cells 修改 Excel 文件的其他方面吗？**  
+是的，您可以更新单元格值、设置单元格格式，甚至以编程方式创建复杂的图表。
 
-4. **除了 .xls 和 .xlsx 之外，是否支持其他文件格式？**
-   - 是的，Aspose.Cells 支持多种电子表格格式，如 CSV、JSON 等。
+**如何使用 Aspose.Cells 处理大型 Excel 文件？**  
+以较小的部分进行处理或使用内存管理技术来优化性能。
 
-5. **如果我在实施过程中遇到错误怎么办？**
-   - 检查文档 [Aspose 文档](https://reference.aspose.com/cells/java/) 或在社区论坛上寻求帮助。
+**除了 .xls 和 .xlsx 之外，是否支持其他文件格式？**  
+是的，Aspose.Cells 支持多种电子表格格式，如 CSV、JSON 等。
+
+**如果我在实施过程中遇到错误怎么办？**  
+检查文档 [Aspose 文档](https://reference.aspose.com/cells/java/) 或在社区论坛上寻求帮助。
 
 ## 资源
 

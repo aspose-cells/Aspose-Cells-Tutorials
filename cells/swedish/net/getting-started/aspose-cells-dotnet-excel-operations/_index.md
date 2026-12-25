@@ -173,16 +173,20 @@ Du har nu lärt dig hur du använder Aspose.Cells för .NET för att hitta speci
 
 ## FAQ-sektion
 
-1. **Kan jag använda Aspose.Cells för stora Excel-filer?**
-   - Ja, Aspose.Cells är optimerat för att hantera stora filer effektivt.
-2. **Kostar det något att använda Aspose.Cells?**
-   - Det finns både gratis och betalda alternativ tillgängliga, inklusive testlicenser.
-3. **Hur uppdaterar jag Aspose.Cells i mitt projekt?**
-   - Använd NuGet-pakethanteraren för att uppdatera ditt paket till den senaste versionen.
-4. **Kan Aspose.Cells fungera med andra programmeringsspråk förutom C#?**
-   - Ja, det stöder flera plattformar och språk som Java, Python, etc.
-5. **Vilka supportalternativ finns tillgängliga om jag stöter på problem?**
-   - Kolla in [Aspose Supportforum](https://forum.aspose.com/c/cells/9) för hjälp.
+**Kan jag använda Aspose.Cells för stora Excel-filer?**  
+Ja, Aspose.Cells är optimerat för att hantera stora filer effektivt.
+
+**Kostar det något att använda Aspose.Cells?**  
+Det finns både gratis och betalda alternativ tillgängliga, inklusive testlicenser.
+
+**Hur uppdaterar jag Aspose.Cells i mitt projekt?**  
+Använd NuGet-pakethanteraren för att uppdatera ditt paket till den senaste versionen.
+
+**Kan Aspose.Cells fungera med andra programmeringsspråk förutom C#?**  
+Ja, det stöder flera plattformar och språk som Java, Python, etc.
+
+**Vilka supportalternativ finns tillgängliga om jag stöter på problem?**  
+Kolla in [Aspose Supportforum](https://forum.aspose.com/c/cells/9) för hjälp.
 
 ## Resurser
 

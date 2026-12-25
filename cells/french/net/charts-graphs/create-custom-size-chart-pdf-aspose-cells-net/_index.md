@@ -113,16 +113,21 @@ En suivant ce tutoriel, vous avez appris à configurer Aspose.Cells pour .NET, �
 Prêt à approfondir vos connaissances ? Essayez d'appliquer ces techniques à vos projets dès aujourd'hui !
 
 ## Section FAQ
-1. **Quelle est l’utilisation principale d’Aspose.Cells pour .NET ?**
-   - Il est utilisé pour gérer les feuilles de calcul Excel, y compris leur lecture, leur modification et leur conversion dans divers formats tels que les PDF.
-2. **Puis-je exporter des graphiques vers d’autres formats de fichiers à l’aide d’Aspose.Cells ?**
-   - Oui, Aspose.Cells prend en charge plusieurs options d’exportation, notamment des images et différents types de documents.
-3. **Comment gérer de grands ensembles de données avec Aspose.Cells ?**
-   - Optimisez en gérant efficacement la mémoire, en divisant les tâches en opérations plus petites et en exploitant les méthodes efficaces de traitement des données fournies par la bibliothèque.
-4. **Existe-t-il une limite au nombre de graphiques que je peux exporter en une seule fois ?**
-   - Bien qu'Aspose.Cells soit robuste, surveillez toujours l'utilisation des ressources lorsque vous travaillez avec des ensembles de données volumineux ou plusieurs exportations simultanément.
-5. **Où puis-je trouver des ressources supplémentaires pour la manipulation avancée des graphiques ?**
-   - Explorer [Documentation d'Aspose](https://reference.aspose.com/cells/net/) et des forums communautaires pour des guides détaillés et une assistance.
+
+**Quelle est l’utilisation principale d’Aspose.Cells pour .NET ?**  
+Il est utilisé pour gérer les feuilles de calcul Excel, y compris leur lecture, leur modification et leur conversion dans divers formats tels que les PDF.
+
+**Puis-je exporter des graphiques vers d’autres formats de fichiers à l’aide d’Aspose.Cells ?**  
+Oui, Aspose.Cells prend en charge plusieurs options d’exportation, notamment des images et différents types de documents.
+
+**Comment gérer de grands ensembles de données avec Aspose.Cells ?**  
+Optimisez en gérant efficacement la mémoire, en divisant les tâches en opérations plus petites et en exploitant les méthodes efficaces de traitement des données fournies par la bibliothèque.
+
+**Existe-t-il une limite au nombre de graphiques que je peux exporter en une seule fois ?**  
+Bien qu'Aspose.Cells soit robuste, surveillez toujours l'utilisation des ressources lorsque vous travaillez avec des ensembles de données volumineux ou plusieurs exportations simultanément.
+
+**Où puis-je trouver des ressources supplémentaires pour la manipulation avancée des graphiques ?**  
+Explorer [Documentation d'Aspose](https://reference.aspose.com/cells/net/) et des forums communautaires pour des guides détaillés et une assistance.
 
 ## Ressources
 - **Documentation:** Guides complets sur [Documentation des cellules Aspose](https://reference.aspose.com/cells/net/)

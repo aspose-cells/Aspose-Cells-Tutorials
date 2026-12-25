@@ -132,16 +132,21 @@ Gratulacje! Opanowałeś wykonywanie i stylizowanie operacji union w nazwanych z
 Gotowy na kolejny krok? Wdrażaj te techniki w swoich projektach już dziś!
 
 ## Sekcja FAQ
-1. **Jak mogę zastosować styl do wielu nieprzylegających do siebie zakresów?**
-   - Użyj `Union` metodę ich łączenia, a następnie stosowania stylów, jak pokazano powyżej.
-2. **Co się stanie, jeśli moja operacja union zwróci nakładające się zakresy?**
-   - Ten `Union` Metoda radzi sobie z nakładaniem się elementów poprzez scalanie ich w ciągłe bloki.
-3. **Czy mogę zastosować formatowanie warunkowe za pomocą Aspose.Cells?**
-   - Tak, poznaj `ConditionalFormatting` klasa do zaawansowanego stylizowania na podstawie wartości komórek.
-4. **Jak obsługiwać bardzo duże pliki Excela za pomocą Aspose.Cells?**
-   - Rozważ przetwarzanie w partiach i optymalizację kodu w celu zwiększenia wydajności.
-5. **Czy możliwe jest zintegrowanie operacji Aspose.Cells z aplikacją internetową?**
-   - Oczywiście, o ile środowisko serwerowe obsługuje aplikacje .NET.
+
+**Jak mogę zastosować styl do wielu nieprzylegających do siebie zakresów?**  
+Użyj `Union` metodę ich łączenia, a następnie stosowania stylów, jak pokazano powyżej.
+
+**Co się stanie, jeśli moja operacja union zwróci nakładające się zakresy?**  
+Ten `Union` Metoda radzi sobie z nakładaniem się elementów poprzez scalanie ich w ciągłe bloki.
+
+**Czy mogę zastosować formatowanie warunkowe za pomocą Aspose.Cells?**  
+Tak, poznaj `ConditionalFormatting` klasa do zaawansowanego stylizowania na podstawie wartości komórek.
+
+**Jak obsługiwać bardzo duże pliki Excela za pomocą Aspose.Cells?**  
+Rozważ przetwarzanie w partiach i optymalizację kodu w celu zwiększenia wydajności.
+
+**Czy możliwe jest zintegrowanie operacji Aspose.Cells z aplikacją internetową?**  
+Oczywiście, o ile środowisko serwerowe obsługuje aplikacje .NET.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/cells/net/)

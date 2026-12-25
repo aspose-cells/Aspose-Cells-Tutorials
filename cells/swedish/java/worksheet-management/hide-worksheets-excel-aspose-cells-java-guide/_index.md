@@ -120,16 +120,21 @@ Du har nu lärt dig hur du döljer kalkylblad i Excel-filer med hjälp av Aspose
 - Utforska Aspose.Cells dokumentation för att frigöra mer potential.
 
 ## FAQ-sektion
-1. **Hur installerar jag Aspose.Cells för Java?**
-   - Använd Maven eller Gradle för att lägga till beroenden, eller ladda ner JAR-filen från [Aspose-nedladdningar](https://releases.aspose.com/cells/java/).
-2. **Kan jag dölja flera kalkylblad samtidigt?**
-   - Ja, gå igenom `WorksheetCollection` och tillämpa `setVisible(false)` till var och en.
-3. **I vilka format kan jag spara min arbetsbok?**
-   - Aspose.Cells stöder olika format som XLSX, PDF, CSV, etc.
-4. **Behöver jag en licens för alla funktioner?**
-   - En gratis provperiod eller tillfällig licens ger tillgång till de flesta funktioner; vissa avancerade funktioner kräver dock en betald licens.
-5. **Hur kan jag felsöka problem med inläsning av arbetsböcker?**
-   - Se till att filsökvägen är korrekt och tillgänglig. Kontrollera läsbehörigheterna på ditt system.
+
+**Hur installerar jag Aspose.Cells för Java?**  
+Använd Maven eller Gradle för att lägga till beroenden, eller ladda ner JAR-filen från [Aspose-nedladdningar](https://releases.aspose.com/cells/java/).
+
+**Kan jag dölja flera kalkylblad samtidigt?**  
+Ja, gå igenom `WorksheetCollection` och tillämpa `setVisible(false)` till var och en.
+
+**I vilka format kan jag spara min arbetsbok?**  
+Aspose.Cells stöder olika format som XLSX, PDF, CSV, etc.
+
+**Behöver jag en licens för alla funktioner?**  
+En gratis provperiod eller tillfällig licens ger tillgång till de flesta funktioner; vissa avancerade funktioner kräver dock en betald licens.
+
+**Hur kan jag felsöka problem med inläsning av arbetsböcker?**  
+Se till att filsökvägen är korrekt och tillgänglig. Kontrollera läsbehörigheterna på ditt system.
 
 ## Resurser
 - [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/java/)

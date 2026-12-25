@@ -130,16 +130,20 @@ Javasoljuk, hogy alkalmazza ezt a megoldást, és nézze meg, hogyan optimalizá
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells .NET?**
-   - Az Aspose.Cells for .NET lehetővé teszi az Excel-fájlok programozott kezelését anélkül, hogy telepíteni kellene a Microsoft Office-t.
-2. **Használhatom az Aspose.Cells-t kereskedelmi projektekben?**
-   - Igen, de a próbaidőszak után licencet kell vásárolni.
-3. **Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**
-   - Optimalizálás csak a szükséges adatok betöltésével és hatékony memóriakezelési gyakorlatok alkalmazásával.
-4. **Milyen gyakori problémák merülnek fel a SmartArt alakzatok azonosításakor?**
-   - Gyakori problémák közé tartoznak a helytelen fájlelérési utak vagy a nem létező alakzatindexekhez való hozzáférés.
-5. **Hol találok további forrásokat az Aspose.Cells for .NET-tel kapcsolatban?**
-   - Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/net/) és az ő [támogató fórum](https://forum.aspose.com/c/cells/9).
+**Mi az Aspose.Cells .NET?**  
+Az Aspose.Cells for .NET lehetővé teszi az Excel-fájlok programozott kezelését anélkül, hogy telepíteni kellene a Microsoft Office-t.
+
+**Használhatom az Aspose.Cells-t kereskedelmi projektekben?**  
+Igen, de a próbaidőszak után licencet kell vásárolni.
+
+**Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**  
+Optimalizálás csak a szükséges adatok betöltésével és hatékony memóriakezelési gyakorlatok alkalmazásával.
+
+**Milyen gyakori problémák merülnek fel a SmartArt alakzatok azonosításakor?**  
+Gyakori problémák közé tartoznak a helytelen fájlelérési utak vagy a nem létező alakzatindexekhez való hozzáférés.
+
+**Hol találok további forrásokat az Aspose.Cells for .NET-tel kapcsolatban?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/net/) és az ő [támogató fórum](https://forum.aspose.com/c/cells/9).
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

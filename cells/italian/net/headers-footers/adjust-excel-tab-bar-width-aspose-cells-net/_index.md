@@ -154,20 +154,20 @@ Vi invitiamo a implementare queste soluzioni nei vostri progetti e a sperimentar
 
 ## Sezione FAQ
 
-1. **Che cos'è Aspose.Cells per .NET?**
-   - Una libreria completa per la gestione programmatica dei file Excel, che offre un'ampia gamma di funzionalità oltre alla regolazione della larghezza delle schede.
+**Che cos'è Aspose.Cells per .NET?**  
+Una libreria completa per la gestione programmatica dei file Excel, che offre un'ampia gamma di funzionalità oltre alla regolazione della larghezza delle schede.
 
-2. **Posso regolare la larghezza della barra delle schede a qualsiasi dimensione?**
-   - Sì, puoi specificare qualsiasi valore di pixel utilizzando `SheetTabBarWidth`, anche se dimensioni estremamente grandi potrebbero comprometterne l'usabilità.
+**Posso regolare la larghezza della barra delle schede a qualsiasi dimensione?**  
+Sì, puoi specificare qualsiasi valore di pixel utilizzando `SheetTabBarWidth`, anche se dimensioni estremamente grandi potrebbero comprometterne l'usabilità.
 
-3. **È possibile nascondere schede specifiche?**
-   - Mentre Aspose.Cells consente il controllo della visibilità per tutte le schede tramite `ShowTabs`, per nascondere singole schede sono necessarie soluzioni personalizzate.
+**È possibile nascondere schede specifiche?**  
+Mentre Aspose.Cells consente il controllo della visibilità per tutte le schede tramite `ShowTabs`, per nascondere singole schede sono necessarie soluzioni personalizzate.
 
-4. **In che modo la regolazione della larghezza della barra delle schede influisce sulle prestazioni?**
-   - Una corretta gestione della larghezza delle tabulazioni può migliorare l'esperienza utente senza compromettere significativamente le prestazioni; tuttavia, è importante considerare la complessità e le dimensioni complessive della cartella di lavoro.
+**In che modo la regolazione della larghezza della barra delle schede influisce sulle prestazioni?**  
+Una corretta gestione della larghezza delle tabulazioni può migliorare l'esperienza utente senza compromettere significativamente le prestazioni; tuttavia, è importante considerare la complessità e le dimensioni complessive della cartella di lavoro.
 
-5. **Quali altre funzionalità offre Aspose.Cells per la manipolazione di Excel?**
-   - Le funzionalità includono l'importazione/esportazione di dati, la formattazione delle celle, la creazione di grafici e molto altro ancora.
+**Quali altre funzionalità offre Aspose.Cells per la manipolazione di Excel?**  
+Le funzionalità includono l'importazione/esportazione di dati, la formattazione delle celle, la creazione di grafici e molto altro ancora.
 
 ## Risorse
 

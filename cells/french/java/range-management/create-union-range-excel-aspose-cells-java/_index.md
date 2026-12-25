@@ -140,20 +140,20 @@ Pour une exploration plus approfondie, envisagez de vous plonger dans des foncti
 
 ## Section FAQ
 
-1. **Comment gérer les exceptions lors de la création d'une plage d'union ?**
-   - Utilisez des blocs try-catch autour de votre code pour gérer les erreurs potentielles avec élégance.
+**Comment gérer les exceptions lors de la création d'une plage d'union ?**  
+Utilisez des blocs try-catch autour de votre code pour gérer les erreurs potentielles avec élégance.
 
-2. **Puis-je fusionner des plages de différentes feuilles à l'aide d'Aspose.Cells ?**
-   - Non, les plages d’union doivent être dans la même feuille de calcul.
+**Puis-je fusionner des plages de différentes feuilles à l'aide d'Aspose.Cells ?**  
+Non, les plages d’union doivent être dans la même feuille de calcul.
 
-3. **Que se passe-t-il si les plages spécifiées se chevauchent dans une union ?**
-   - Les cellules qui se chevauchent contiendront la valeur définie pour la plage d'union.
+**Que se passe-t-il si les plages spécifiées se chevauchent dans une union ?**  
+Les cellules qui se chevauchent contiendront la valeur définie pour la plage d'union.
 
-4. **Existe-t-il un support pour la fusion de formes non rectangulaires ?**
-   - Oui, Aspose.Cells gère les unions de formes complexes de manière transparente.
+**Existe-t-il un support pour la fusion de formes non rectangulaires ?**  
+Oui, Aspose.Cells gère les unions de formes complexes de manière transparente.
 
-5. **Comment mettre à jour dynamiquement les plages d'union existantes ?**
-   - Recréez ou modifiez votre `UnionRange` objet selon vos besoins et enregistrez les modifications à l'aide du classeur `save` méthode.
+**Comment mettre à jour dynamiquement les plages d'union existantes ?**  
+Recréez ou modifiez votre `UnionRange` objet selon vos besoins et enregistrez les modifications à l'aide du classeur `save` méthode.
 
 ## Ressources
 

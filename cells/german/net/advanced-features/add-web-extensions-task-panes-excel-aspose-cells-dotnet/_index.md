@@ -174,20 +174,20 @@ Sie wissen nun, wie Sie Excel-Arbeitsmappen mit Aspose.Cells für .NET um Weberw
 
 ## FAQ-Bereich
 
-1. **Was ist eine Weberweiterung in Excel?**
-   - Eine Weberweiterung integriert eine externe Website oder Anwendung in eine Excel-Arbeitsmappe und ermöglicht Benutzern den Zugriff auf zusätzliche Funktionen, ohne Excel verlassen zu müssen.
+**Was ist eine Weberweiterung in Excel?**  
+Eine Weberweiterung integriert eine externe Website oder Anwendung in eine Excel-Arbeitsmappe und ermöglicht Benutzern den Zugriff auf zusätzliche Funktionen, ohne Excel verlassen zu müssen.
 
-2. **Wie erhalte ich eine Lizenz für Aspose.Cells?**
-   - Fordern Sie eine temporäre Lizenz über das [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/) Seite. Um eine Volllizenz zu erwerben, besuchen Sie [Aspose kaufen](https://purchase.aspose.com/buy).
+**Wie erhalte ich eine Lizenz für Aspose.Cells?**  
+Fordern Sie eine temporäre Lizenz über das [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/) Seite. Um eine Volllizenz zu erwerben, besuchen Sie [Aspose kaufen](https://purchase.aspose.com/buy).
 
-3. **Kann ich einer Arbeitsmappe mehrere Aufgabenbereiche hinzufügen?**
-   - Ja, Sie können mehrere Aufgabenbereiche hinzufügen und sie unabhängig voneinander für verschiedene Weberweiterungen konfigurieren.
+**Kann ich einer Arbeitsmappe mehrere Aufgabenbereiche hinzufügen?**  
+Ja, Sie können mehrere Aufgabenbereiche hinzufügen und sie unabhängig voneinander für verschiedene Weberweiterungen konfigurieren.
 
-4. **Gibt es Einschränkungen bei der Verwendung von Aspose.Cells für .NET?**
-   - Obwohl Aspose.Cells umfangreiche Funktionen bietet, ist für die volle Funktionalität über den Testzeitraum hinaus eine entsprechende Lizenz erforderlich.
+**Gibt es Einschränkungen bei der Verwendung von Aspose.Cells für .NET?**  
+Obwohl Aspose.Cells umfangreiche Funktionen bietet, ist für die volle Funktionalität über den Testzeitraum hinaus eine entsprechende Lizenz erforderlich.
 
-5. **Wie behebe ich Probleme mit der Sichtbarkeit des Aufgabenbereichs?**
-   - Sicherstellen `IsVisible` auf „true“ gesetzt ist, und überprüfen Sie, ob Ihre Excel-Version Aufgabenbereiche unterstützt.
+**Wie behebe ich Probleme mit der Sichtbarkeit des Aufgabenbereichs?**  
+Sicherstellen `IsVisible` auf „true“ gesetzt ist, und überprüfen Sie, ob Ihre Excel-Version Aufgabenbereiche unterstützt.
 
 ## Ressourcen
 

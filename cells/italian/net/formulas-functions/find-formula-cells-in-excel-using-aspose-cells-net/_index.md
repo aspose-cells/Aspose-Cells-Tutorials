@@ -92,16 +92,21 @@ Hai imparato a usare Aspose.Cells per .NET per trovare le celle delle formule ne
 **Prossimi passi**: Esplora altre funzionalità di Aspose.Cells, come la creazione o la modifica di file Excel a livello di codice. Consulta la documentazione per ulteriori approfondimenti.
 
 ## Sezione FAQ
-1. **Posso usare Aspose.Cells per set di dati di grandi dimensioni?**
-   - Sì, è ottimizzato per le prestazioni. Considerare le pratiche di gestione della memoria per file di grandi dimensioni.
-2. **L'utilizzo di Aspose.Cells ha un costo?**
-   - È disponibile una licenza di prova gratuita. Acquista una licenza per un utilizzo continuativo.
-3. **Come posso risolvere i problemi più comuni?**
-   - Fare riferimento al [Forum di Aspose](https://forum.aspose.com/c/cells/9) per ricevere supporto dalla comunità e suggerimenti per la risoluzione dei problemi.
-4. **Aspose.Cells può essere utilizzato con altri linguaggi di programmazione?**
-   - Supporta più piattaforme, tra cui Java, C++, Python, ecc., ma questa guida si concentra specificamente su .NET.
-5. **Cosa succede se non riesco a trovare una cella specifica di una formula?**
-   - Assicurati che la stringa di ricerca corrisponda esattamente e verifica che il foglio di lavoro contenga la formula che stai cercando.
+
+**Posso usare Aspose.Cells per set di dati di grandi dimensioni?**  
+Sì, è ottimizzato per le prestazioni. Considerare le pratiche di gestione della memoria per file di grandi dimensioni.
+
+**L'utilizzo di Aspose.Cells ha un costo?**  
+È disponibile una licenza di prova gratuita. Acquista una licenza per un utilizzo continuativo.
+
+**Come posso risolvere i problemi più comuni?**  
+Fare riferimento al [Forum di Aspose](https://forum.aspose.com/c/cells/9) per ricevere supporto dalla comunità e suggerimenti per la risoluzione dei problemi.
+
+**Aspose.Cells può essere utilizzato con altri linguaggi di programmazione?**  
+Supporta più piattaforme, tra cui Java, C++, Python, ecc., ma questa guida si concentra specificamente su .NET.
+
+**Cosa succede se non riesco a trovare una cella specifica di una formula?**  
+Assicurati che la stringa di ricerca corrisponda esattamente e verifica che il foglio di lavoro contenga la formula che stai cercando.
 
 ## Risorse
 Per ulteriori approfondimenti:

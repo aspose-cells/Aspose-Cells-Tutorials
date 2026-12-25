@@ -144,20 +144,20 @@ Sẵn sàng thử chưa? Hãy triển khai giải pháp này vào dự án của
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Cells for Java được sử dụng để làm gì?**
-   - Đây là thư viện xử lý các tệp Excel, cung cấp các chức năng như đọc, viết và chuyển đổi chúng sang nhiều định dạng khác nhau bao gồm cả HTML.
+**Aspose.Cells for Java được sử dụng để làm gì?**  
+Đây là thư viện xử lý các tệp Excel, cung cấp các chức năng như đọc, viết và chuyển đổi chúng sang nhiều định dạng khác nhau bao gồm cả HTML.
 
-2. **Tôi có thể chuyển đổi nhiều bảng tính cùng lúc không?**
-   - Có, bằng cách cấu hình HtmlSaveOptions, bạn có thể quản lý cách xuất từng trang tính sang HTML.
+**Tôi có thể chuyển đổi nhiều bảng tính cùng lúc không?**  
+Có, bằng cách cấu hình HtmlSaveOptions, bạn có thể quản lý cách xuất từng trang tính sang HTML.
 
-3. **Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả?**
-   - Sử dụng các chiến lược quản lý bộ nhớ và cân nhắc truyền dữ liệu khi xử lý các tập dữ liệu lớn.
+**Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả?**  
+Sử dụng các chiến lược quản lý bộ nhớ và cân nhắc truyền dữ liệu khi xử lý các tập dữ liệu lớn.
 
-4. **Nếu quá trình chuyển đổi của tôi không thành công thì sao?**
-   - Đảm bảo tất cả đường dẫn tệp đều chính xác và kiểm tra xem có đủ quyền hay không. Xem lại nhật ký lỗi để biết các vấn đề cụ thể.
+**Nếu quá trình chuyển đổi của tôi không thành công thì sao?**  
+Đảm bảo tất cả đường dẫn tệp đều chính xác và kiểm tra xem có đủ quyền hay không. Xem lại nhật ký lỗi để biết các vấn đề cụ thể.
 
-5. **Có cách nào để định dạng đầu ra HTML không?**
-   - Có, hãy sử dụng CSS trong các tệp HTML hoặc thao tác với HtmlSaveOptions để kiểm soát tốt hơn về giao diện.
+**Có cách nào để định dạng đầu ra HTML không?**  
+Có, hãy sử dụng CSS trong các tệp HTML hoặc thao tác với HtmlSaveOptions để kiểm soát tốt hơn về giao diện.
 
 ## Tài nguyên
 

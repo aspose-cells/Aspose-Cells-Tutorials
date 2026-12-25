@@ -138,16 +138,21 @@ Sie haben gelernt, wie Sie mit Aspose.Cells für Java Bildüberschriften in Exce
 Weitere Informationen und Unterstützung finden Sie unter [Asposes Dokumentation](https://reference.aspose.com/cells/java/).
 
 ## FAQ-Bereich
-1. **Kann ich andere Bildformate verwenden?**
-   - Ja, Formate wie JPEG, PNG und BMP werden unterstützt.
-2. **Wie wende ich Kopfzeilen auf allen Seiten an?**
-   - Entfernen `setHFDiffFirst(true)` und global konfigurieren.
-3. **Was ist mit Online-Bildern?**
-   - Laden Sie das Bild herunter, bevor Sie es wie oben gezeigt verwenden.
-4. **Große Dateien effizient verarbeiten?**
-   - Ja, mit den richtigen Speicherverwaltungspraktiken.
-5. **Weitere Beispiele für Aspose.Cells-Funktionen?**
-   - Überprüfen [Offizielle Beispiele von Aspose](https://reference.aspose.com/cells/java/).
+
+**Kann ich andere Bildformate verwenden?**  
+Ja, Formate wie JPEG, PNG und BMP werden unterstützt.
+
+**Wie wende ich Kopfzeilen auf allen Seiten an?**  
+Entfernen `setHFDiffFirst(true)` und global konfigurieren.
+
+**Was ist mit Online-Bildern?**  
+Laden Sie das Bild herunter, bevor Sie es wie oben gezeigt verwenden.
+
+**Große Dateien effizient verarbeiten?**  
+Ja, mit den richtigen Speicherverwaltungspraktiken.
+
+**Weitere Beispiele für Aspose.Cells-Funktionen?**  
+Überprüfen [Offizielle Beispiele von Aspose](https://reference.aspose.com/cells/java/).
 
 ## Ressourcen
 - Dokumentation: [Aspose.Cells für Java-Dokumente](https://reference.aspose.com/cells/java/)

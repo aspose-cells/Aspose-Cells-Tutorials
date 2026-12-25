@@ -167,16 +167,21 @@ Bằng cách làm theo hướng dẫn này, giờ đây bạn đã có các côn
 Khám phá thêm bằng cách thử nghiệm các cấu trúc dữ liệu khác nhau hoặc tích hợp Aspose.Cells vào các dự án lớn hơn để nâng cao chức năng.
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Cells là gì?**  
-   Một thư viện mạnh mẽ để quản lý các tệp Excel theo chương trình, lý tưởng cho các nhà phát triển Java.
-2. **Làm thế nào để xử lý các tập dữ liệu lớn một cách hiệu quả?**  
-   Sử dụng các biện pháp quản lý bộ nhớ tốt nhất và tận dụng các tính năng xử lý dữ liệu hiệu quả của Aspose.Cells.
-3. **Tôi có thể nhập dữ liệu mà không phải dịch chuyển hàng đầu tiên xuống dưới không?**  
-   Có, cấu hình `ImportTableOptions` với `setShiftFirstRowDown(false)` để ngăn chặn việc dịch chuyển hàng trong quá trình nhập.
-4. **Có mất phí khi sử dụng Aspose.Cells không?**  
-   Mặc dù có khía cạnh thương mại, bạn có thể bắt đầu bằng bản dùng thử miễn phí để đánh giá khả năng của nó.
-5. **Tôi có thể tìm thêm tài nguyên về Aspose.Cells cho Java ở đâu?**  
-   Ghé thăm chính thức [Tài liệu Aspose](https://reference.aspose.com/cells/java/) và diễn đàn cộng đồng để hỗ trợ và đưa ra ví dụ.
+
+**Aspose.Cells là gì?**  
+Một thư viện mạnh mẽ để quản lý các tệp Excel theo chương trình, lý tưởng cho các nhà phát triển Java.
+
+**Làm thế nào để xử lý các tập dữ liệu lớn một cách hiệu quả?**  
+Sử dụng các biện pháp quản lý bộ nhớ tốt nhất và tận dụng các tính năng xử lý dữ liệu hiệu quả của Aspose.Cells.
+
+**Tôi có thể nhập dữ liệu mà không phải dịch chuyển hàng đầu tiên xuống dưới không?**  
+Có, cấu hình `ImportTableOptions` với `setShiftFirstRowDown(false)` để ngăn chặn việc dịch chuyển hàng trong quá trình nhập.
+
+**Có mất phí khi sử dụng Aspose.Cells không?**  
+Mặc dù có khía cạnh thương mại, bạn có thể bắt đầu bằng bản dùng thử miễn phí để đánh giá khả năng của nó.
+
+**Tôi có thể tìm thêm tài nguyên về Aspose.Cells cho Java ở đâu?**  
+Ghé thăm chính thức [Tài liệu Aspose](https://reference.aspose.com/cells/java/) và diễn đàn cộng đồng để hỗ trợ và đưa ra ví dụ.
 
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu tham khảo Aspose.Cells](https://reference.aspose.com/cells/java/)

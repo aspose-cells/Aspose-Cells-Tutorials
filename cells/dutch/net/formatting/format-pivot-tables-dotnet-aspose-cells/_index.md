@@ -130,20 +130,21 @@ Je hebt nu geleerd hoe je draaitabellen opmaakt met Aspose.Cells voor .NET. Deze
 Klaar om dit in de praktijk te brengen? Probeer het eens uit en zie hoe het je Excel-applicaties kan transformeren!
 
 ## FAQ-sectie (H2)
-1. **Wat is Aspose.Cells voor .NET?**
-   - Een bibliotheek waarmee Excel-bestanden in .NET-toepassingen kunnen worden bewerkt en die functies biedt zoals het opmaken van draaitabellen.
 
-2. **Hoe kan ik beginnen met een gratis proefperiode van Aspose.Cells?**
-   - Bezoek de [gratis proefpagina](https://releases.aspose.com/cells/net/) om Aspose.Cells te downloaden en ermee te experimenteren.
+**Wat is Aspose.Cells voor .NET?**  
+Een bibliotheek waarmee Excel-bestanden in .NET-toepassingen kunnen worden bewerkt en die functies biedt zoals het opmaken van draaitabellen.
 
-3. **Kan ik andere elementen in Excel opmaken met Aspose.Cells?**
-   - Ja, u kunt werkbladen, cellen, grafieken en meer opmaken, waardoor u uitgebreide controle hebt over uw Excel-bestanden.
+**Hoe kan ik beginnen met een gratis proefperiode van Aspose.Cells?**  
+Bezoek de [gratis proefpagina](https://releases.aspose.com/cells/net/) om Aspose.Cells te downloaden en ermee te experimenteren.
 
-4. **Wat zijn enkele veelvoorkomende valkuilen bij het opmaken van draaitabellen?**
-   - Zorg ervoor dat stijlen niet conflicteren met bestaande opmaak. Sla uw wijzigingen altijd op om de opmaak te behouden.
+**Kan ik andere elementen in Excel opmaken met Aspose.Cells?**  
+Ja, u kunt werkbladen, cellen, grafieken en meer opmaken, waardoor u uitgebreide controle hebt over uw Excel-bestanden.
 
-5. **Is Aspose.Cells compatibel met alle versies van .NET?**
-   - Aspose.Cells ondersteunt zowel .NET Framework als .NET Core, waardoor compatibiliteit in verschillende omgevingen gegarandeerd is.
+**Wat zijn enkele veelvoorkomende valkuilen bij het opmaken van draaitabellen?**  
+Zorg ervoor dat stijlen niet conflicteren met bestaande opmaak. Sla uw wijzigingen altijd op om de opmaak te behouden.
+
+**Is Aspose.Cells compatibel met alle versies van .NET?**  
+Aspose.Cells ondersteunt zowel .NET Framework als .NET Core, waardoor compatibiliteit in verschillende omgevingen gegarandeerd is.
 
 ## Bronnen
 - [Aspose.Cells voor .NET-documentatie](https://reference.aspose.com/cells/net/)

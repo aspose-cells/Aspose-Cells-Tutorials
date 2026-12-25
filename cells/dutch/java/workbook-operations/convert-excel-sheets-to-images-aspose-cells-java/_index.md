@@ -188,20 +188,20 @@ Klaar om het zelf te proberen? Begin vandaag nog met de implementatie van deze o
 
 ## FAQ-sectie
 
-1. **Kan ik Aspose.Cells gebruiken zonder licentie?**
-   - Ja, maar met beperkingen. Een gratis proefversie of tijdelijke licentie geeft volledige toegang voor evaluatiedoeleinden.
+**Kan ik Aspose.Cells gebruiken zonder licentie?**  
+Ja, maar met beperkingen. Een gratis proefversie of tijdelijke licentie geeft volledige toegang voor evaluatiedoeleinden.
 
-2. **Hoe kan ik grote Excel-bestanden efficiënt verwerken?**
-   - Verwerk werkbladen afzonderlijk en optimaliseer geheugenbeheertechnieken in Java om een soepele werking te garanderen.
+**Hoe kan ik grote Excel-bestanden efficiënt verwerken?**  
+Verwerk werkbladen afzonderlijk en optimaliseer geheugenbeheertechnieken in Java om een soepele werking te garanderen.
 
-3. **Welke afbeeldingformaten worden door Aspose.Cells ondersteund?**
-   - Naast PNG kunt u ook JPEG, BMP, GIF, TIFF en meer gebruiken.
+**Welke afbeeldingformaten worden door Aspose.Cells ondersteund?**  
+Naast PNG kunt u ook JPEG, BMP, GIF, TIFF en meer gebruiken.
 
-4. **Is het mogelijk om alleen specifieke delen van een werkblad te renderen?**
-   - Ja, configureer de `ImageOrPrintOptions` om, indien nodig, specifieke celbereiken te targeten.
+**Is het mogelijk om alleen specifieke delen van een werkblad te renderen?**  
+Ja, configureer de `ImageOrPrintOptions` om, indien nodig, specifieke celbereiken te targeten.
 
-5. **Wat moet ik doen als mijn gerenderde afbeeldingen niet duidelijk zijn?**
-   - Verhoog de resolutie-instellingen of controleer op compatibiliteitsproblemen met uw Java-omgeving.
+**Wat moet ik doen als mijn gerenderde afbeeldingen niet duidelijk zijn?**  
+Verhoog de resolutie-instellingen of controleer op compatibiliteitsproblemen met uw Java-omgeving.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/cells/java/)

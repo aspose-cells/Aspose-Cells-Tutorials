@@ -139,16 +139,22 @@ Az útmutató követésével megtanultad, hogyan importálhatsz egyéni objektum
 - Fedezze fel az Aspose.Cells további funkcióit, mint például a diagramkészítés és a képletek kiértékelése.
 Készen állsz a továbblépésre? Próbáld ki ezeket a technikákat a projektjeidben!
 ## GYIK szekció
-1. **Mire használják az Aspose.Cells for Java-t?**
-   - Az Aspose.Cells for Java egy olyan könyvtár, amelyet Excel fájlok programozott létrehozására, kezelésére és konvertálására terveztek.
-2. **Használhatom az Aspose.Cells-t más programozási nyelvekkel?**
-   - Igen, több nyelvet is támogat, például a C#-ot, .NET-et, Pythont és egyebeket.
-3. **Hogyan kezeljem hatékonyan a nagy adathalmazokat?**
-   - Használja az Aspose.Cells által biztosított chunk feldolgozást és memóriahatékony metódusokat.
-4. **Mit tegyek, ha az adataim nem illeszkednek megfelelően az egyesített cellákban?**
-   - Biztosítsa `setCheckMergedCells(true)` engedélyezve van a cellaegyesítés figyelembevétele importálás közben.
-5. **Hol találok további forrásokat az Aspose.Cells for Java-ról?**
-   - Részletes útmutatókért és közösségi segítségért látogassa meg az alábbi hivatalos dokumentációt és támogatási fórumokat.
+
+**Mire használják az Aspose.Cells for Java-t?**  
+Az Aspose.Cells for Java egy olyan könyvtár, amelyet Excel fájlok programozott létrehozására, kezelésére és konvertálására terveztek.
+
+**Használhatom az Aspose.Cells-t más programozási nyelvekkel?**  
+Igen, több nyelvet is támogat, például a C#-ot, .NET-et, Pythont és egyebeket.
+
+**Hogyan kezeljem hatékonyan a nagy adathalmazokat?**  
+Használja az Aspose.Cells által biztosított chunk feldolgozást és memóriahatékony metódusokat.
+
+**Mit tegyek, ha az adataim nem illeszkednek megfelelően az egyesített cellákban?**  
+Biztosítsa `setCheckMergedCells(true)` engedélyezve van a cellaegyesítés figyelembevétele importálás közben.
+
+**Hol találok további forrásokat az Aspose.Cells for Java-ról?**  
+Részletes útmutatókért és közösségi segítségért látogassa meg az alábbi hivatalos dokumentációt és támogatási fórumokat.
+
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Cells Java-dokumentációhoz](https://reference.aspose.com/cells/java/)
 - **Letöltés:** [Aspose.Cells kiadások](https://releases.aspose.com/cells/java/)

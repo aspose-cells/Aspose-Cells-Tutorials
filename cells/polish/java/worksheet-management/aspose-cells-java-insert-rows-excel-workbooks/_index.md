@@ -167,20 +167,20 @@ Gratulacje! Nauczyłeś się, jak skutecznie wstawiać wiersze do skoroszytów p
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Cells dla Java?**
-   - Biblioteka umożliwiająca programowe przetwarzanie plików Excela bez konieczności instalowania pakietu Microsoft Office.
-   
-2. **Czy mogę modyfikować inne aspekty pliku Excel za pomocą Aspose.Cells?**
-   - Tak, możesz aktualizować wartości komórek, formatować komórki, a nawet tworzyć złożone wykresy programowo.
+**Czym jest Aspose.Cells dla Java?**  
+Biblioteka umożliwiająca programowe przetwarzanie plików Excela bez konieczności instalowania pakietu Microsoft Office.
 
-3. **Jak obsługiwać duże pliki Excela za pomocą Aspose.Cells?**
-   - Przetwarzaj w mniejszych sekcjach lub korzystaj z technik zarządzania pamięcią w celu zoptymalizowania wydajności.
+**Czy mogę modyfikować inne aspekty pliku Excel za pomocą Aspose.Cells?**  
+Tak, możesz aktualizować wartości komórek, formatować komórki, a nawet tworzyć złożone wykresy programowo.
 
-4. **Czy są obsługiwane inne formaty plików oprócz .xls i .xlsx?**
-   - Tak, Aspose.Cells obsługuje wiele formatów arkuszy kalkulacyjnych, takich jak CSV, JSON i inne.
+**Jak obsługiwać duże pliki Excela za pomocą Aspose.Cells?**  
+Przetwarzaj w mniejszych sekcjach lub korzystaj z technik zarządzania pamięcią w celu zoptymalizowania wydajności.
 
-5. **Co się stanie, jeśli podczas wdrażania wystąpią błędy?**
-   - Sprawdź dokumentację na [Dokumentacja Aspose](https://reference.aspose.com/cells/java/) lub skontaktuj się z nami na forum społeczności, aby uzyskać pomoc.
+**Czy są obsługiwane inne formaty plików oprócz .xls i .xlsx?**  
+Tak, Aspose.Cells obsługuje wiele formatów arkuszy kalkulacyjnych, takich jak CSV, JSON i inne.
+
+**Co się stanie, jeśli podczas wdrażania wystąpią błędy?**  
+Sprawdź dokumentację na [Dokumentacja Aspose](https://reference.aspose.com/cells/java/) lub skontaktuj się z nami na forum społeczności, aby uzyskać pomoc.
 
 ## Zasoby
 

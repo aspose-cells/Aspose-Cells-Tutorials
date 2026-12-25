@@ -137,20 +137,21 @@ W tym samouczku dowiedziałeś się, jak zabezpieczyć pliki Excela za pomocą s
 Następnie zapoznaj się z dodatkowymi funkcjami pakietu Aspose.Cells lub zintegruj go bardziej szczegółowo ze swoimi aplikacjami, aby uzyskać lepsze możliwości zarządzania dokumentami.
 
 ## Sekcja FAQ (H2)
-1. **Czym jest silne szyfrowanie?**
-   - Silne szyfrowanie polega na użyciu skomplikowanych algorytmów i kluczy o odpowiedniej długości w celu zabezpieczenia danych, co utrudnia odszyfrowanie treści osobom nieupoważnionym.
 
-2. **Jak uzyskać tymczasową licencję na Aspose.Cells?**
-   - Odwiedzać [Strona tymczasowej licencji Aspose](https://purchase.aspose.com/temporary-license/) aby ubiegać się o wersję próbną z pełnym dostępem do funkcji.
+**Czym jest silne szyfrowanie?**  
+Silne szyfrowanie polega na użyciu skomplikowanych algorytmów i kluczy o odpowiedniej długości w celu zabezpieczenia danych, co utrudnia odszyfrowanie treści osobom nieupoważnionym.
 
-3. **Czy mogę używać Aspose.Cells w projektach .NET Core?**
-   - Tak, Aspose.Cells jest kompatybilny zarówno z aplikacjami .NET Framework, jak i .NET Core.
+**Jak uzyskać tymczasową licencję na Aspose.Cells?**  
+Odwiedzać [Strona tymczasowej licencji Aspose](https://purchase.aspose.com/temporary-license/) aby ubiegać się o wersję próbną z pełnym dostępem do funkcji.
 
-4. **Jakie są najczęstsze błędy występujące przy szyfrowaniu za pomocą Aspose.Cells?**
-   - Do typowych problemów zaliczają się nieprawidłowe ścieżki plików lub brakujące odwołania do bibliotek DLL — upewnij się, że konfiguracja projektu jest prawidłowa.
+**Czy mogę używać Aspose.Cells w projektach .NET Core?**  
+Tak, Aspose.Cells jest kompatybilny zarówno z aplikacjami .NET Framework, jak i .NET Core.
 
-5. **W jaki sposób ustawienie hasła zwiększa bezpieczeństwo plików Excela?**
-   - Hasło ogranicza dostęp do pliku, wymagając uwierzytelnienia przed jego otwarciem lub modyfikacją.
+**Jakie są najczęstsze błędy występujące przy szyfrowaniu za pomocą Aspose.Cells?**  
+Do typowych problemów zaliczają się nieprawidłowe ścieżki plików lub brakujące odwołania do bibliotek DLL — upewnij się, że konfiguracja projektu jest prawidłowa.
+
+**W jaki sposób ustawienie hasła zwiększa bezpieczeństwo plików Excela?**  
+Hasło ogranicza dostęp do pliku, wymagając uwierzytelnienia przed jego otwarciem lub modyfikacją.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/)

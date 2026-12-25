@@ -142,20 +142,20 @@ Sind Sie bereit, Ihre Excel-Dateigenerierung auf die nächste Stufe zu heben? Pr
 
 ## FAQ-Bereich
 
-1. **Kann ich Aspose.Cells kostenlos nutzen?**  
-   Sie können eine kostenlose Testversion ausprobieren, für den vollen Funktionsumfang ist jedoch eine Lizenz erforderlich.
+**Kann ich Aspose.Cells kostenlos nutzen?**  
+Sie können eine kostenlose Testversion ausprobieren, für den vollen Funktionsumfang ist jedoch eine Lizenz erforderlich.
 
-2. **Wie gehe ich effizient mit großen Datensätzen um?**  
-   Optimieren Sie, indem Sie die Speichernutzung verwalten und, wo möglich, die Parallelverarbeitung nutzen.
+**Wie gehe ich effizient mit großen Datensätzen um?**  
+Optimieren Sie, indem Sie die Speichernutzung verwalten und, wo möglich, die Parallelverarbeitung nutzen.
 
-3. **Ist es mit allen .NET-Versionen kompatibel?**  
-   Ja, Aspose.Cells unterstützt sowohl .NET Framework als auch .NET Core.
+**Ist es mit allen .NET-Versionen kompatibel?**  
+Ja, Aspose.Cells unterstützt sowohl .NET Framework als auch .NET Core.
 
-4. **Kann ich mit Aspose.Cells Diagramme in Excel-Dateien erstellen?**  
-   Absolut! Aspose.Cells bietet robuste Unterstützung für das Hinzufügen verschiedener Diagrammtypen.
+**Kann ich mit Aspose.Cells Diagramme in Excel-Dateien erstellen?**  
+Absolut! Aspose.Cells bietet robuste Unterstützung für das Hinzufügen verschiedener Diagrammtypen.
 
-5. **Was passiert, wenn meine Dateipfade beim Speichern falsch sind?**  
-   Überprüfen Sie die Quell- und Ausgabeverzeichnisse in Ihrem Code, um sicherzustellen, dass sie richtig eingestellt sind.
+**Was passiert, wenn meine Dateipfade beim Speichern falsch sind?**  
+Überprüfen Sie die Quell- und Ausgabeverzeichnisse in Ihrem Code, um sicherzustellen, dass sie richtig eingestellt sind.
 
 ## Ressourcen
 - [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/)

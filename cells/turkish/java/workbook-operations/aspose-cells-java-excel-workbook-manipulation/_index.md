@@ -134,16 +134,21 @@ Bu eğitimde, Excel çalışma kitaplarında çeşitli işlemler gerçekleştirm
 **Sonraki Adımlar**:Anlayışınızı derinleştirmek için Aspose.Cells'in grafik düzenleme veya veri doğrulama gibi diğer özelliklerini deneyin.
 
 ## SSS Bölümü
-1. **Büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**
-   - Aspose.Cells tarafından sağlanan akış ve bellek yönetimi tekniklerini kullanın.
-2. **Java için Aspose.Cells'i bir web uygulamasında kullanabilir miyim?**
-   - Evet, çoğu sunucu tarafı teknolojisiyle kusursuz bir şekilde entegre olur.
-3. **Aspose.Cells Çalışma Kitabını hangi formatlarda kaydedebilirim?**
-   - Formatlar arasında PDF, XLSX, CSV ve daha fazlası bulunur.
-4. **Harici veri kaynaklarına bağlı formülleri nasıl işlerim?**
-   - Harici referansların erişilebilir olduğundan emin olun veya test için sahte değerler sağlayın.
-5. **Aspose.Cells Java'nın ücretsiz bir sürümü var mı?**
-   - Sınırlı işlevselliğe sahip bir deneme sürümü mevcuttur. Satın alma seçenekleri tam erişim sunar.
+
+**Büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**  
+Aspose.Cells tarafından sağlanan akış ve bellek yönetimi tekniklerini kullanın.
+
+**Java için Aspose.Cells'i bir web uygulamasında kullanabilir miyim?**  
+Evet, çoğu sunucu tarafı teknolojisiyle kusursuz bir şekilde entegre olur.
+
+**Aspose.Cells Çalışma Kitabını hangi formatlarda kaydedebilirim?**  
+Formatlar arasında PDF, XLSX, CSV ve daha fazlası bulunur.
+
+**Harici veri kaynaklarına bağlı formülleri nasıl işlerim?**  
+Harici referansların erişilebilir olduğundan emin olun veya test için sahte değerler sağlayın.
+
+**Aspose.Cells Java'nın ücretsiz bir sürümü var mı?**  
+Sınırlı işlevselliğe sahip bir deneme sürümü mevcuttur. Satın alma seçenekleri tam erişim sunar.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose Hücreleri Belgeleri](https://reference.aspose.com/cells/java/)

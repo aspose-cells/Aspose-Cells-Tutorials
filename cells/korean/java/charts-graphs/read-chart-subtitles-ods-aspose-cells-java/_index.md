@@ -123,16 +123,21 @@ System.out.println("Chart Subtitle: " + chartSubtitle);
 Aspose.Cells의 기능을 더욱 자세히 알아보려면 셀 서식 지정 및 데이터 조작과 같은 고급 기능을 살펴보세요.
 
 ## FAQ 섹션
-1. **차트에 여러 개의 자막이 있는 경우는 어떻게 되나요?**
-   - 해당 인덱스를 사용하여 각 자막에 액세스하세요. `chart.getSubTitle().get(index).getText()`.
-2. **인코딩이 다른 ODS 파일을 어떻게 처리하나요?**
-   - Aspose.Cells는 다양한 파일 인코딩을 원활하게 처리하지만 최적의 결과를 얻으려면 환경 설정이 파일의 인코딩과 일치하는지 확인하세요.
-3. **이것을 웹 애플리케이션에 통합할 수 있나요?**
-   - 네, Aspose.Cells를 사용하여 ODS 파일을 처리하고 필요한 데이터를 프런트엔드로 반환하는 백엔드 서비스를 설정하여 통합하세요.
-4. **Java에서 ODS 파일을 처리하기 위한 Aspose.Cells의 대안은 무엇이 있나요?**
-   - Apache POI는 ODS 형식을 지원하는 또 다른 라이브러리이지만 Aspose.Cells에서 제공하는 광범위한 기능을 제공하지 않을 수 있습니다.
-5. **Aspose.Cells에서 자주 발생하는 오류를 해결하려면 어떻게 해야 하나요?**
-   - 확인하세요 [Aspose 포럼](https://forum.aspose.com/c/cells/9) 해결책을 찾고 종속성이 올바르게 구성되었는지 확인하세요.
+
+**차트에 여러 개의 자막이 있는 경우는 어떻게 되나요?**  
+해당 인덱스를 사용하여 각 자막에 액세스하세요. `chart.getSubTitle().get(index).getText()`.
+
+**인코딩이 다른 ODS 파일을 어떻게 처리하나요?**  
+Aspose.Cells는 다양한 파일 인코딩을 원활하게 처리하지만 최적의 결과를 얻으려면 환경 설정이 파일의 인코딩과 일치하는지 확인하세요.
+
+**이것을 웹 애플리케이션에 통합할 수 있나요?**  
+네, Aspose.Cells를 사용하여 ODS 파일을 처리하고 필요한 데이터를 프런트엔드로 반환하는 백엔드 서비스를 설정하여 통합하세요.
+
+**Java에서 ODS 파일을 처리하기 위한 Aspose.Cells의 대안은 무엇이 있나요?**  
+Apache POI는 ODS 형식을 지원하는 또 다른 라이브러리이지만 Aspose.Cells에서 제공하는 광범위한 기능을 제공하지 않을 수 있습니다.
+
+**Aspose.Cells에서 자주 발생하는 오류를 해결하려면 어떻게 해야 하나요?**  
+확인하세요 [Aspose 포럼](https://forum.aspose.com/c/cells/9) 해결책을 찾고 종속성이 올바르게 구성되었는지 확인하세요.
 
 ## 자원
 - [선적 서류 비치](https://reference.aspose.com/cells/java/)

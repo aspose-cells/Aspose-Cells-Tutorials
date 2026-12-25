@@ -118,16 +118,21 @@ Je hebt geleerd hoe je de zichtbaarheid van Excel-tabbladen kunt aanpassen met A
 **Volgende stappen**: Integreer de tabbladweergavefunctionaliteit in een grotere toepassing of automatiseer uw rapportgeneratieproces met deze nieuwe mogelijkheid!
 
 ## FAQ-sectie
-1. **Hoe kan ik tabbladen verbergen in plaats van ze weer te geven?**
-   - Set `showTabs` naar `false`: `workbook.getSettings().setShowTabs(false);`
-2. **Welke bestandsformaten ondersteunt Aspose.Cells?**
-   - Het ondersteunt verschillende formaten, zoals XLS, XLSX, CSV en meer.
-3. **Kan ik Aspose.Cells gebruiken met andere Java-bibliotheken?**
-   - Ja, het integreert goed met bibliotheken voor taken zoals databaseconnectiviteit of het maken van webservices.
-4. **Wat als mijn applicatie een foutmelding geeft? `FileNotFoundException` bij het laden van een Excel-bestand?**
-   - Controleer of het bestandspad correct is en of het bestand op de opgegeven locatie aanwezig is.
-5. **Hoe kan ik de prestaties optimaliseren bij het verwerken van grote bestanden?**
-   - Overweeg om de streaming-API van Aspose.Cells te gebruiken om gegevens in delen te verwerken in plaats van hele werkmappen in het geheugen te laden.
+
+**Hoe kan ik tabbladen verbergen in plaats van ze weer te geven?**  
+Set `showTabs` naar `false`: `workbook.getSettings().setShowTabs(false);`
+
+**Welke bestandsformaten ondersteunt Aspose.Cells?**  
+Het ondersteunt verschillende formaten, zoals XLS, XLSX, CSV en meer.
+
+**Kan ik Aspose.Cells gebruiken met andere Java-bibliotheken?**  
+Ja, het integreert goed met bibliotheken voor taken zoals databaseconnectiviteit of het maken van webservices.
+
+**Wat als mijn applicatie een foutmelding geeft? `FileNotFoundException` bij het laden van een Excel-bestand?**  
+Controleer of het bestandspad correct is en of het bestand op de opgegeven locatie aanwezig is.
+
+**Hoe kan ik de prestaties optimaliseren bij het verwerken van grote bestanden?**  
+Overweeg om de streaming-API van Aspose.Cells te gebruiken om gegevens in delen te verwerken in plaats van hele werkmappen in het geheugen te laden.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/cells/java/)

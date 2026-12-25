@@ -163,16 +163,20 @@ den här handledningen har du lärt dig hur du implementerar automatiska filter 
 
 ## FAQ-sektion
 
-1. **Hur installerar jag Aspose.Cells för .NET?**
-   - Använd NuGet Package Manager eller .NET CLI som visas ovan.
-2. **Kan jag filtrera data i flera kolumner samtidigt?**
-   - Ja, du kan tillämpa filter över olika kolumner genom att ange deras respektive intervall och villkor.
-3. **Vad händer om mitt intervall överstiger tillgängliga kalkylbladsrader?**
-   - Se till att det angivna området ligger inom det aktuella kalkylbladets dimensioner för att undvika fel.
-4. **Hur får jag en gratis provlicens för Aspose.Cells?**
-   - Besök den officiella webbplatsen och begär en tillfällig licens för utvärderingsändamål.
-5. **Är det möjligt att ångra ändringar om något går fel?**
-   - Ja, spara säkerhetskopior av dina arbetsböcker innan du använder filter eller andra ändringar.
+**Hur installerar jag Aspose.Cells för .NET?**  
+Använd NuGet Package Manager eller .NET CLI som visas ovan.
+
+**Kan jag filtrera data i flera kolumner samtidigt?**  
+Ja, du kan tillämpa filter över olika kolumner genom att ange deras respektive intervall och villkor.
+
+**Vad händer om mitt intervall överstiger tillgängliga kalkylbladsrader?**  
+Se till att det angivna området ligger inom det aktuella kalkylbladets dimensioner för att undvika fel.
+
+**Hur får jag en gratis provlicens för Aspose.Cells?**  
+Besök den officiella webbplatsen och begär en tillfällig licens för utvärderingsändamål.
+
+**Är det möjligt att ångra ändringar om något går fel?**  
+Ja, spara säkerhetskopior av dina arbetsböcker innan du använder filter eller andra ändringar.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/cells/net/)

@@ -124,16 +124,21 @@ Diese Anleitung hat Sie durch das Laden einer Excel-Arbeitsmappe, den Zugriff au
 Entdecken Sie weitere Funktionen von Aspose.Cells, wie z. B. Diagrammbearbeitung oder erweiterte Datenanalysefunktionen.
 
 ## FAQ-Bereich
-1. **Wie gehe ich mit Fehlern beim Laden einer Excel-Datei um?**
-   - Verwenden Sie Try-Catch-Blöcke, um Ausnahmen zu verwalten wie `FileLoadException`.
-2. **Kann ich außer Textfeldern auch andere Objekte ändern?**
-   - Ja, Aspose.Cells unterstützt eine breite Palette von Manipulationen für Formen, Diagramme und mehr.
-3. **Ist es möglich, mit geschützten Excel-Dateien zu arbeiten?**
-   - Ja, Sie können geschützte Blätter oder Arbeitsmappen mithilfe von Aspose.Cells-Methoden entsperren.
-4. **Was soll ich tun, wenn meiner Anwendung der Arbeitsspeicher ausgeht?**
-   - Optimieren Sie Ihren Code, indem Sie Objekte ordnungsgemäß entsorgen und Ressourcen effizient verwalten.
-5. **Wie integriere ich Aspose.Cells mit anderen Systemen?**
-   - Verwenden Sie die umfangreiche API von Aspose, um Excel-Daten mit Datenbanken, Webdiensten oder anderen Anwendungen zu verbinden.
+
+**Wie gehe ich mit Fehlern beim Laden einer Excel-Datei um?**  
+Verwenden Sie Try-Catch-Blöcke, um Ausnahmen zu verwalten wie `FileLoadException`.
+
+**Kann ich außer Textfeldern auch andere Objekte ändern?**  
+Ja, Aspose.Cells unterstützt eine breite Palette von Manipulationen für Formen, Diagramme und mehr.
+
+**Ist es möglich, mit geschützten Excel-Dateien zu arbeiten?**  
+Ja, Sie können geschützte Blätter oder Arbeitsmappen mithilfe von Aspose.Cells-Methoden entsperren.
+
+**Was soll ich tun, wenn meiner Anwendung der Arbeitsspeicher ausgeht?**  
+Optimieren Sie Ihren Code, indem Sie Objekte ordnungsgemäß entsorgen und Ressourcen effizient verwalten.
+
+**Wie integriere ich Aspose.Cells mit anderen Systemen?**  
+Verwenden Sie die umfangreiche API von Aspose, um Excel-Daten mit Datenbanken, Webdiensten oder anderen Anwendungen zu verbinden.
 
 ## Ressourcen
 - [Aspose.Cells für .NET-Dokumentation](https://reference.aspose.com/cells/net/)

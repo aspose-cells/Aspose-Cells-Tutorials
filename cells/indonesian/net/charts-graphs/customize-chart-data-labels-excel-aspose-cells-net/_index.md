@@ -126,16 +126,20 @@ Cobalah menerapkan solusi ini hari ini untuk mengubah presentasi data Anda!
 
 ## GYIK szekció (H2)
 
-1. **Mi az Aspose.Cells .NET-hez?**
-   - Pustaka untuk manipulasi berkas Excel tanpa memerlukan Microsoft Office.
-2. **Használhatom az Aspose.Cells-t más programozási nyelvekkel?**
-   - Ya, ia mendukung Java, C++, dan Python antara lain.
-3. **Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**
-   - Memanfaatkan metode yang dioptimalkan untuk manajemen memori yang efektif.
-4. **Apakah ada dukungan untuk penyesuaian grafik di luar label data?**
-   - Tentu saja! Jelajahi berbagai opsi pemformatan bagan yang tersedia di Aspose.Cells.
-5. **Hol találok további példákat az Aspose.Cells használatára?**
-   - Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/net/) dan menjelajahi proyek contoh di repositori GitHub mereka.
+**Mi az Aspose.Cells .NET-hez?**  
+Pustaka untuk manipulasi berkas Excel tanpa memerlukan Microsoft Office.
+
+**Használhatom az Aspose.Cells-t más programozási nyelvekkel?**  
+Ya, ia mendukung Java, C++, dan Python antara lain.
+
+**Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**  
+Memanfaatkan metode yang dioptimalkan untuk manajemen memori yang efektif.
+
+**Apakah ada dukungan untuk penyesuaian grafik di luar label data?**  
+Tentu saja! Jelajahi berbagai opsi pemformatan bagan yang tersedia di Aspose.Cells.
+
+**Hol találok további példákat az Aspose.Cells használatára?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/net/) dan menjelajahi proyek contoh di repositori GitHub mereka.
 
 ## Erőforrás
 - **Dokumentáció**További információért látogasson el a következő oldalra: [Aspose.Cells .NET referencia](https://reference.aspose.com/cells/net/).

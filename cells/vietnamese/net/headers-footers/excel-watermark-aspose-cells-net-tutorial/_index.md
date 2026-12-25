@@ -144,16 +144,21 @@ Bằng cách thành thạo sử dụng Aspose.Cells cho .NET để thêm hình m
 Khám phá thêm các tùy chọn tùy chỉnh trong [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/) hoặc thử tích hợp các chức năng này vào các hệ thống lớn hơn đòi hỏi khả năng quản lý tài liệu mạnh mẽ.
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để thay đổi chữ mờ?**
-   - Sửa đổi tham số thứ hai của `AddTextEffect()` phương pháp với văn bản bạn mong muốn.
-2. **Tôi có thể sử dụng phông chữ khác nhau cho hình mờ của mình không?**
-   - Có, chỉ định bất kỳ phông chữ nào bằng cách thay đổi tham số thứ ba trong `AddTextEffect()`.
-3. **Nếu tệp Excel của tôi lớn và tải chậm thì sao?**
-   - Hãy cân nhắc tối ưu hóa mã của bạn để chỉ tải những phần cần thiết của sổ làm việc hoặc sử dụng các tùy chọn điều chỉnh hiệu suất có sẵn trong Aspose.Cells.
-4. **Có thể xóa hình mờ sau này không?**
-   - Có, bạn có thể xóa hình dạng khỏi bộ sưu tập bảng tính nơi hình dạng đó nằm.
-5. **Tôi có thể áp dụng giải pháp này vào xử lý hàng loạt như thế nào?**
-   - Lặp lại trên nhiều sổ làm việc, áp dụng logic tương tự trong các vòng lặp hoặc tác vụ không đồng bộ để tăng hiệu quả.
+
+**Làm thế nào để thay đổi chữ mờ?**  
+Sửa đổi tham số thứ hai của `AddTextEffect()` phương pháp với văn bản bạn mong muốn.
+
+**Tôi có thể sử dụng phông chữ khác nhau cho hình mờ của mình không?**  
+Có, chỉ định bất kỳ phông chữ nào bằng cách thay đổi tham số thứ ba trong `AddTextEffect()`.
+
+**Nếu tệp Excel của tôi lớn và tải chậm thì sao?**  
+Hãy cân nhắc tối ưu hóa mã của bạn để chỉ tải những phần cần thiết của sổ làm việc hoặc sử dụng các tùy chọn điều chỉnh hiệu suất có sẵn trong Aspose.Cells.
+
+**Có thể xóa hình mờ sau này không?**  
+Có, bạn có thể xóa hình dạng khỏi bộ sưu tập bảng tính nơi hình dạng đó nằm.
+
+**Tôi có thể áp dụng giải pháp này vào xử lý hàng loạt như thế nào?**  
+Lặp lại trên nhiều sổ làm việc, áp dụng logic tương tự trong các vòng lặp hoặc tác vụ không đồng bộ để tăng hiệu quả.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/)

@@ -130,16 +130,21 @@ Bu kılavuzu takip ederek, Aspose.Cells for Java kullanarak Excel dosyalarını 
 Aspose.Cells'in yeteneklerini daha fazla keşfetmek için diğer dosya formatlarını ve grafik oluşturma ve formül değerlendirme gibi gelişmiş özellikleri incelemeyi düşünün.
 
 ## SSS Bölümü
-1. **Birden fazla dosyayı aynı anda dönüştürebilir miyim?**
-   - Evet, dosyalarınızın bulunduğu dizinlerde dolaşın ve dönüştürme işlemini her birine uygulayın.
-2. **HTML'de yüksek kaliteli görselleri nasıl sağlayabilirim?**
-   - Kullanmak `options.setExportImagesAsBase64(true);` Resimleri doğrudan HTML dosyasına yerleştirmek için.
-3. **Excel dosyamda makrolar varsa ne olur?**
-   - Aspose.Cells veri ve yapıya odaklandığı için makrolar HTML'e dönüştürülmez.
-4. **HTML çıktısında tablo stillerini özelleştirmenin bir yolu var mı?**
-   - Evet, HTML dosyanıza dönüştürme sonrası eklenen CSS stiliyle.
-5. **Excel dosyalarını açmadan dönüştürebilir miyim?**
-   - Kesinlikle, yol veya URL aracılığıyla erişilebilir oldukları sürece Aspose.Cells bunları doğrudan işleyebilir.
+
+**Birden fazla dosyayı aynı anda dönüştürebilir miyim?**  
+Evet, dosyalarınızın bulunduğu dizinlerde dolaşın ve dönüştürme işlemini her birine uygulayın.
+
+**HTML'de yüksek kaliteli görselleri nasıl sağlayabilirim?**  
+Kullanmak `options.setExportImagesAsBase64(true);` Resimleri doğrudan HTML dosyasına yerleştirmek için.
+
+**Excel dosyamda makrolar varsa ne olur?**  
+Aspose.Cells veri ve yapıya odaklandığı için makrolar HTML'e dönüştürülmez.
+
+**HTML çıktısında tablo stillerini özelleştirmenin bir yolu var mı?**  
+Evet, HTML dosyanıza dönüştürme sonrası eklenen CSS stiliyle.
+
+**Excel dosyalarını açmadan dönüştürebilir miyim?**  
+Kesinlikle, yol veya URL aracılığıyla erişilebilir oldukları sürece Aspose.Cells bunları doğrudan işleyebilir.
 
 ## Kaynaklar
 Daha fazla bilgi ve kaynak için aşağıdaki bağlantılara göz atın:

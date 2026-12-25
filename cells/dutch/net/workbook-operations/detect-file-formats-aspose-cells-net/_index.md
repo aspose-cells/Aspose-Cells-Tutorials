@@ -163,20 +163,20 @@ Klaar om uw .NET-applicaties naar een hoger niveau te tillen? Probeer deze techn
 
 ## FAQ-sectie
 
-1. **Kan ik bestandsindelingen voor niet-Microsoft Office-documenten detecteren met behulp van Aspose.Cells?**
-   - Hoewel Aspose.Cells primair is ontworpen voor Microsoft Office-documenten, ondersteunt het mogelijk beperkte functionaliteit met andere formaten via gerelateerde bibliotheken zoals Aspose.Cells of Aspose.Slides.
+**Kan ik bestandsindelingen voor niet-Microsoft Office-documenten detecteren met behulp van Aspose.Cells?**  
+Hoewel Aspose.Cells primair is ontworpen voor Microsoft Office-documenten, ondersteunt het mogelijk beperkte functionaliteit met andere formaten via gerelateerde bibliotheken zoals Aspose.Cells of Aspose.Slides.
 
-2. **Is er een prestatieverschil bij het detecteren van versleutelde bestanden?**
-   - Het detecteren van bestandsformaten van versleutelde documenten kan iets langer duren vanwege het ontsleutelingsproces, maar blijft over het algemeen efficiënt.
+**Is er een prestatieverschil bij het detecteren van versleutelde bestanden?**  
+Het detecteren van bestandsformaten van versleutelde documenten kan iets langer duren vanwege het ontsleutelingsproces, maar blijft over het algemeen efficiënt.
 
-3. **Hoe ga ik om met niet-ondersteunde bestandsindelingen?**
-   - De `DetectFileFormat` De methode retourneert een passende fout of status als er een niet-ondersteunde indeling wordt aangetroffen.
+**Hoe ga ik om met niet-ondersteunde bestandsindelingen?**  
+De `DetectFileFormat` De methode retourneert een passende fout of status als er een niet-ondersteunde indeling wordt aangetroffen.
 
-4. **Wat zijn enkele veelvoorkomende problemen bij het detecteren van bestandsindelingen en hoe kunnen deze worden opgelost?**
-   - Zorg ervoor dat je Aspose.Cells-bibliotheek up-to-date is om compatibiliteitsproblemen te voorkomen. Controleer altijd of je voldoende rechten hebt bij het openen van versleutelde bestanden.
+**Wat zijn enkele veelvoorkomende problemen bij het detecteren van bestandsindelingen en hoe kunnen deze worden opgelost?**  
+Zorg ervoor dat je Aspose.Cells-bibliotheek up-to-date is om compatibiliteitsproblemen te voorkomen. Controleer altijd of je voldoende rechten hebt bij het openen van versleutelde bestanden.
 
-5. **Kan ik Aspose.Cells gebruiken in een webserveromgeving?**
-   - Ja, Aspose.Cells kan in verschillende omgevingen worden geïmplementeerd, waaronder webservers, zolang aan de vereisten van het .NET Framework wordt voldaan.
+**Kan ik Aspose.Cells gebruiken in een webserveromgeving?**  
+Ja, Aspose.Cells kan in verschillende omgevingen worden geïmplementeerd, waaronder webservers, zolang aan de vereisten van het .NET Framework wordt voldaan.
 
 ## Bronnen
 - [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/)

@@ -152,16 +152,21 @@ You've now mastered the process of unmerging cells using Aspose.Cells for Java. 
 Ready to take your skills further? Try implementing this solution in your next project!
 
 ## FAQ Section
-1. **What is the primary use of Aspose.Cells for Java?**
-   - It’s used for reading, writing, and manipulating Excel files programmatically.
-2. **Can I unmerge all cells at once?**
-   - Yes, by iterating over all merged cell areas as shown in this guide.
-3. **How do I handle large Excel files efficiently?**
-   - Optimize memory usage by processing data in smaller segments.
-4. **Is a license required for using Aspose.Cells Java?**
-   - A free trial is available; however, for extensive use, obtaining a license is recommended.
-5. **Where can I find more resources on Aspose.Cells?**
-   - Visit the [Aspose documentation](https://reference.aspose.com/cells/java/) for comprehensive guides and examples.
+
+**What is the primary use of Aspose.Cells for Java?**  
+It’s used for reading, writing, and manipulating Excel files programmatically.
+
+**Can I unmerge all cells at once?**  
+Yes, by iterating over all merged cell areas as shown in this guide.
+
+**How do I handle large Excel files efficiently?**  
+Optimize memory usage by processing data in smaller segments.
+
+**Is a license required for using Aspose.Cells Java?**  
+A free trial is available; however, for extensive use, obtaining a license is recommended.
+
+**Where can I find more resources on Aspose.Cells?**  
+Visit the [Aspose documentation](https://reference.aspose.com/cells/java/) for comprehensive guides and examples.
 
 ## Resources
 - **Documentation:** Explore detailed guides at [Aspose Documentation](https://reference.aspose.com/cells/java/).

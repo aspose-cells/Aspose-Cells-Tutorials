@@ -143,16 +143,21 @@ Utforska ytterligare funktioner i Aspose.Cells, som PDF-konvertering eller kalky
 **Uppmaning till handling:** Testa att implementera lösningen idag och se hur den kan förändra dina datahanteringsprocesser!
 
 ## FAQ-sektion
-1. **Vad är Aspose.Cells för Java?**
-   - Det är ett bibliotek utformat för att skapa, manipulera och rendera Excel-kalkylblad programmatiskt.
-2. **Kan jag exportera flera ark samtidigt?**
-   - Ja, gå igenom `getWorksheets()` samling för att rendera varje ark individuellt.
-3. **Är det möjligt att ändra bildens dimensioner dynamiskt?**
-   - Absolut! Justera `setDesiredSize(width, height)` baserat på dina krav.
-4. **Hur hanterar jag stora Excel-filer effektivt?**
-   - Använd Aspose.Cells minneseffektiva metoder och hantera Javas sophämtning effektivt.
-5. **Var kan jag hitta fler resurser om Aspose.Cells för Java?**
-   - Besök [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/java/) och utforska deras forum för stöd från samhället.
+
+**Vad är Aspose.Cells för Java?**  
+Det är ett bibliotek utformat för att skapa, manipulera och rendera Excel-kalkylblad programmatiskt.
+
+**Kan jag exportera flera ark samtidigt?**  
+Ja, gå igenom `getWorksheets()` samling för att rendera varje ark individuellt.
+
+**Är det möjligt att ändra bildens dimensioner dynamiskt?**  
+Absolut! Justera `setDesiredSize(width, height)` baserat på dina krav.
+
+**Hur hanterar jag stora Excel-filer effektivt?**  
+Använd Aspose.Cells minneseffektiva metoder och hantera Javas sophämtning effektivt.
+
+**Var kan jag hitta fler resurser om Aspose.Cells för Java?**  
+Besök [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/java/) och utforska deras forum för stöd från samhället.
 
 ## Resurser
 - **Dokumentation:** [Aspose.Cells för Java-referens](https://reference.aspose.com/cells/java/)

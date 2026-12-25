@@ -143,20 +143,20 @@ Teraz powinieneś mieć solidne zrozumienie, jak eksportować dane z programu Ex
 
 ## Sekcja FAQ
 
-1. **Jakie są wymagania systemowe dla korzystania z Aspose.Cells .NET?**
-   - Środowisko Windows z zainstalowanym środowiskiem .NET Framework lub .NET Core.
-   
-2. **Czy mogę używać Aspose.Cells do wydajnej obsługi dużych plików Excela?**
-   - Tak, jest przeznaczony do zarządzania dużymi zbiorami danych przy zoptymalizowanym wykorzystaniu pamięci.
+**Jakie są wymagania systemowe dla korzystania z Aspose.Cells .NET?**  
+Środowisko Windows z zainstalowanym środowiskiem .NET Framework lub .NET Core.
 
-3. **Czy istnieje możliwość odczytu i zapisu formuł programu Excel za pomocą Aspose.Cells?**
-   - Oczywiście! Aspose.Cells obsługuje szeroki zakres funkcji Excela, w tym obliczenia formuł.
+**Czy mogę używać Aspose.Cells do wydajnej obsługi dużych plików Excela?**  
+Tak, jest przeznaczony do zarządzania dużymi zbiorami danych przy zoptymalizowanym wykorzystaniu pamięci.
 
-4. **Jak poradzić sobie z ukrytymi wierszami/kolumnami podczas eksportowania tabel danych?**
-   - Użyj `PlotVisibleColumns` opcja wykluczenia ich z eksportu.
+**Czy istnieje możliwość odczytu i zapisu formuł programu Excel za pomocą Aspose.Cells?**  
+Oczywiście! Aspose.Cells obsługuje szeroki zakres funkcji Excela, w tym obliczenia formuł.
 
-5. **Jakie typy licencji są dostępne dla Aspose.Cells .NET?**
-   - Możesz wybrać licencję tymczasową, bezpłatną wersję próbną lub zakupić pełną licencję do użytku komercyjnego.
+**Jak poradzić sobie z ukrytymi wierszami/kolumnami podczas eksportowania tabel danych?**  
+Użyj `PlotVisibleColumns` opcja wykluczenia ich z eksportu.
+
+**Jakie typy licencji są dostępne dla Aspose.Cells .NET?**  
+Możesz wybrać licencję tymczasową, bezpłatną wersję próbną lub zakupić pełną licencję do użytku komercyjnego.
 
 ## Zasoby
 

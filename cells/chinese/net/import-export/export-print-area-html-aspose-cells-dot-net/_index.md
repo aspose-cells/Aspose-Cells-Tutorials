@@ -163,20 +163,20 @@ workbook.Save("outputInlineCharts.html", saveOptions);
 
 ## 常见问题解答部分
 
-1. **使用 Aspose.Cells 与 .NET 的系统要求是什么？**
-   - .NET Framework（4.7.2+）和 Visual Studio 或类似 IDE 的兼容版本。
-   
-2. **我可以将整个工作表导出为 HTML 而不是仅打印区域吗？**
-   - 是的，设置 `ExportPrintAreaOnly` 为假 `HtmlSaveOptions`。
+**使用 Aspose.Cells 与 .NET 的系统要求是什么？**  
+.NET Framework（4.7.2+）和 Visual Studio 或类似 IDE 的兼容版本。
 
-3. **如何处理大型 Excel 文件而不遇到内存问题？**
-   - 使用高效的数据处理技术并通过适当处置对象来管理资源。
+**我可以将整个工作表导出为 HTML 而不是仅打印区域吗？**  
+是的，设置 `ExportPrintAreaOnly` 为假 `HtmlSaveOptions`。
 
-4. **是否可以在 HTML 导出期间应用自定义样式？**
-   - 是的，您可以使用 `HtmlSaveOptions`。
+**如何处理大型 Excel 文件而不遇到内存问题？**  
+使用高效的数据处理技术并通过适当处置对象来管理资源。
 
-5. **如果我遇到 Aspose.Cells 问题，可以获得什么支持？**
-   - 访问 Aspose 论坛或参阅其文档以获取故障排除和社区帮助。
+**是否可以在 HTML 导出期间应用自定义样式？**  
+是的，您可以使用 `HtmlSaveOptions`。
+
+**如果我遇到 Aspose.Cells 问题，可以获得什么支持？**  
+访问 Aspose 论坛或参阅其文档以获取故障排除和社区帮助。
 
 ## 资源
 

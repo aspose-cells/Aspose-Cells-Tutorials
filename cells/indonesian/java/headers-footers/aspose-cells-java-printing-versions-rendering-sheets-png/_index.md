@@ -146,20 +146,20 @@ Siap mencoba potensi penuh Aspose.Cells? Mulailah menerapkannya hari ini!
 
 ## GYIK szekció
 
-1. **Bagaimana cara memperoleh lisensi Aspose.Cells?**
-   - Látogatás [Az Aspose vásárlási oldala](https://purchase.aspose.com/buy) untuk pilihan lisensi.
-   
-2. **Használhatom az Aspose.Cells-t licenc nélkül?**
-   - Ya, tetapi ada batasannya. Pertimbangkan untuk memulai dengan uji coba gratis.
+**Bagaimana cara memperoleh lisensi Aspose.Cells?**  
+Látogatás [Az Aspose vásárlási oldala](https://purchase.aspose.com/buy) untuk pilihan lisensi.
 
-3. **Bagaimana jika PNG yang saya render kosong?**
-   - Biztosítsa `opts.setOutputBlankPageWhenNothingToPrint(true);` disetel ke benar dalam konfigurasi Anda.
+**Használhatom az Aspose.Cells-t licenc nélkül?**  
+Ya, tetapi ada batasannya. Pertimbangkan untuk memulai dengan uji coba gratis.
 
-4. **Bagaimana saya dapat memecahkan masalah versi perpustakaan?**
-   - Verifikasi apakah versi Aspose.Cells yang benar telah ditentukan dalam pengelola dependensi proyek Anda (Maven/Gradle).
+**Bagaimana jika PNG yang saya render kosong?**  
+Biztosítsa `opts.setOutputBlankPageWhenNothingToPrint(true);` disetel ke benar dalam konfigurasi Anda.
 
-5. **Apakah ada tips kinerja untuk file Excel berukuran besar?**
-   - Optimalkan dengan memproses lembar kerja secara individual dan mengelola memori secara efisien.
+**Bagaimana saya dapat memecahkan masalah versi perpustakaan?**  
+Verifikasi apakah versi Aspose.Cells yang benar telah ditentukan dalam pengelola dependensi proyek Anda (Maven/Gradle).
+
+**Apakah ada tips kinerja untuk file Excel berukuran besar?**  
+Optimalkan dengan memproses lembar kerja secara individual dan mengelola memori secara efisien.
 
 ## Erőforrás
 

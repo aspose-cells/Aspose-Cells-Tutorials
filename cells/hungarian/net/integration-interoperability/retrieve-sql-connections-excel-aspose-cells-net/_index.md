@@ -154,20 +154,20 @@ Készen állsz a következő lépésre? Alkalmazd ezeket a technikákat a projek
 
 ## GYIK szekció
 
-1. **Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**
-   - Az Aspose.Cells által biztosított streamelési lehetőségek segítségével nagy adathalmazokat lehet fokozatosan feldolgozni.
+**Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**  
+Az Aspose.Cells által biztosított streamelési lehetőségek segítségével nagy adathalmazokat lehet fokozatosan feldolgozni.
 
-2. **Használhatom az Aspose.Cells-t többplatformos alkalmazásokhoz?**
-   - Igen, amennyiben a platform támogatja a .NET futásidejű környezeteket, mint például a .NET Core vagy a .NET Mono.
+**Használhatom az Aspose.Cells-t többplatformos alkalmazásokhoz?**  
+Igen, amennyiben a platform támogatja a .NET futásidejű környezeteket, mint például a .NET Core vagy a .NET Mono.
 
-3. **Milyen gyakori problémák merülhetnek fel az SQL-kapcsolatok lekérésével kapcsolatban?**
-   - Győződjön meg arról, hogy az Excelben minden kapcsolat megfelelően van definiálva, és kompatibilis az adatbázis beállításával.
+**Milyen gyakori problémák merülhetnek fel az SQL-kapcsolatok lekérésével kapcsolatban?**  
+Győződjön meg arról, hogy az Excelben minden kapcsolat megfelelően van definiálva, és kompatibilis az adatbázis beállításával.
 
-4. **Hogyan oldhatom meg a licenccel kapcsolatos hibákat?**
-   - Ellenőrizze, hogy a licencfájl elérési útja helyes és futásidőben elérhető-e.
+**Hogyan oldhatom meg a licenccel kapcsolatos hibákat?**  
+Ellenőrizze, hogy a licencfájl elérési útja helyes és futásidőben elérhető-e.
 
-5. **Lehetséges programozottan frissíteni a meglévő adatkapcsolatokat?**
-   - Igen, az Aspose.Cells API metódusokkal módosíthatod a kapcsolat részleteit.
+**Lehetséges programozottan frissíteni a meglévő adatkapcsolatokat?**  
+Igen, az Aspose.Cells API metódusokkal módosíthatod a kapcsolat részleteit.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells .NET dokumentációhoz](https://reference.aspose.com/cells/net/)

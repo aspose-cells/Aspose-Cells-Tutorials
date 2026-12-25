@@ -137,20 +137,21 @@ In diesem Tutorial haben Sie gelernt, wie Sie Ihre Excel-Dateien mit Aspose.Cell
 Entdecken Sie als Nächstes weitere Funktionen von Aspose.Cells oder integrieren Sie es weiter in Ihre Anwendungen, um die Dokumentenverwaltungsfunktionen zu verbessern.
 
 ## FAQ-Bereich (H2)
-1. **Was ist starke Verschlüsselung?**
-   - Bei starker Verschlüsselung werden komplexe Algorithmen und Schlüssellängen zum Sichern von Daten verwendet, sodass es für Unbefugte schwierig wird, den Inhalt zu entschlüsseln.
 
-2. **Wie erhalte ich eine temporäre Lizenz für Aspose.Cells?**
-   - Besuchen [Asposes temporäre Lizenzseite](https://purchase.aspose.com/temporary-license/) um eine Testversion mit vollem Funktionszugriff zu beantragen.
+**Was ist starke Verschlüsselung?**  
+Bei starker Verschlüsselung werden komplexe Algorithmen und Schlüssellängen zum Sichern von Daten verwendet, sodass es für Unbefugte schwierig wird, den Inhalt zu entschlüsseln.
 
-3. **Kann ich Aspose.Cells in .NET Core-Projekten verwenden?**
-   - Ja, Aspose.Cells ist sowohl mit .NET Framework- als auch mit .NET Core-Anwendungen kompatibel.
+**Wie erhalte ich eine temporäre Lizenz für Aspose.Cells?**  
+Besuchen [Asposes temporäre Lizenzseite](https://purchase.aspose.com/temporary-license/) um eine Testversion mit vollem Funktionszugriff zu beantragen.
 
-4. **Welche Fehler treten häufig bei der Verschlüsselung mit Aspose.Cells auf?**
-   - Zu den häufigsten Problemen zählen falsche Dateipfade oder fehlende DLL-Referenzen. Stellen Sie sicher, dass Ihr Projekt-Setup korrekt ist.
+**Kann ich Aspose.Cells in .NET Core-Projekten verwenden?**  
+Ja, Aspose.Cells ist sowohl mit .NET Framework- als auch mit .NET Core-Anwendungen kompatibel.
 
-5. **Wie verbessert das Festlegen eines Kennworts die Sicherheit von Excel-Dateien?**
-   - Der Zugriff auf die Datei wird durch ein Kennwort eingeschränkt, da eine Authentifizierung erforderlich ist, bevor die Datei geöffnet oder geändert werden kann.
+**Welche Fehler treten häufig bei der Verschlüsselung mit Aspose.Cells auf?**  
+Zu den häufigsten Problemen zählen falsche Dateipfade oder fehlende DLL-Referenzen. Stellen Sie sicher, dass Ihr Projekt-Setup korrekt ist.
+
+**Wie verbessert das Festlegen eines Kennworts die Sicherheit von Excel-Dateien?**  
+Der Zugriff auf die Datei wird durch ein Kennwort eingeschränkt, da eine Authentifizierung erforderlich ist, bevor die Datei geöffnet oder geändert werden kann.
 
 ## Ressourcen
 - [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/)

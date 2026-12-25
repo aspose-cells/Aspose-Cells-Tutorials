@@ -159,16 +159,21 @@ Prêt à passer à l'étape suivante ? Essayez dès aujourd'hui d'intégrer ces
 ## Section FAQ
 
 ### Questions fréquemment posées :
-1. **Comment gérer efficacement les fichiers Excel volumineux à l'aide d'Aspose.Cells ?**
-   - Utilisez des techniques de traitement par lots et de gestion de la mémoire pour optimiser les performances.
-2. **Puis-je actualiser les tables de requête par programmation ?**
-   - Oui, vous pouvez utiliser `QueryTable.refresh()` méthode pour mettre à jour les données selon les besoins.
-3. **Quelle est la différence entre une licence temporaire et une licence achetée ?**
-   - Une licence temporaire supprime les limitations d'évaluation à des fins de test, tandis qu'une licence achetée fournit un accès complet sans restrictions.
-4. **Aspose.Cells Java est-il compatible avec toutes les versions de fichiers Excel ?**
-   - Oui, il prend en charge divers formats de fichiers Excel, notamment XLS, XLSX, etc.
-5. **Comment résoudre les problèmes courants lors du chargement des classeurs ?**
-   - Assurez-vous que le chemin du fichier est correct, vérifiez la corruption du fichier ou mettez à jour vers la dernière version d'Aspose.Cells pour corriger les bogues.
+
+**Comment gérer efficacement les fichiers Excel volumineux à l'aide d'Aspose.Cells ?**  
+Utilisez des techniques de traitement par lots et de gestion de la mémoire pour optimiser les performances.
+
+**Puis-je actualiser les tables de requête par programmation ?**  
+Oui, vous pouvez utiliser `QueryTable.refresh()` méthode pour mettre à jour les données selon les besoins.
+
+**Quelle est la différence entre une licence temporaire et une licence achetée ?**  
+Une licence temporaire supprime les limitations d'évaluation à des fins de test, tandis qu'une licence achetée fournit un accès complet sans restrictions.
+
+**Aspose.Cells Java est-il compatible avec toutes les versions de fichiers Excel ?**  
+Oui, il prend en charge divers formats de fichiers Excel, notamment XLS, XLSX, etc.
+
+**Comment résoudre les problèmes courants lors du chargement des classeurs ?**  
+Assurez-vous que le chemin du fichier est correct, vérifiez la corruption du fichier ou mettez à jour vers la dernière version d'Aspose.Cells pour corriger les bogues.
 
 ## Ressources
 - [Documentation Java d'Aspose.Cells](https://reference.aspose.com/cells/java/)

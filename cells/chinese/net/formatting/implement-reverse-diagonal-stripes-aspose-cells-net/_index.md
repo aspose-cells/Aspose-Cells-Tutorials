@@ -138,16 +138,20 @@ workbook.Save("output.xlsx");
 
 ## 常见问题解答部分
 
-1. **什么是 Aspose.Cells for .NET？**
-   - 它是一个强大的电子表格操作 API，允许开发人员创建、修改、转换和呈现 Excel 文件，而无需安装 Microsoft Office。
-2. **我可以在商业项目中使用 Aspose.Cells 吗？**
-   - 是的，获得适当的许可后，您可以将其用于商业用途。
-3. **如何在一个范围内应用多个条件？**
-   - 添加多个 `FormatCondition` 反对相同的 `FormatConditionCollection`。
-4. **我可以添加的条件格式数量有限制吗？**
-   - 该限制主要受系统内存和性能能力的限制。
-5. **在哪里可以找到更多 Aspose.Cells 功能的示例？**
-   - 查看 [Aspose 的文档](https://reference.aspose.com/cells/net/) 以获得全面的指南和示例。
+**什么是 Aspose.Cells for .NET？**  
+它是一个强大的电子表格操作 API，允许开发人员创建、修改、转换和呈现 Excel 文件，而无需安装 Microsoft Office。
+
+**我可以在商业项目中使用 Aspose.Cells 吗？**  
+是的，获得适当的许可后，您可以将其用于商业用途。
+
+**如何在一个范围内应用多个条件？**  
+添加多个 `FormatCondition` 反对相同的 `FormatConditionCollection`。
+
+**我可以添加的条件格式数量有限制吗？**  
+该限制主要受系统内存和性能能力的限制。
+
+**在哪里可以找到更多 Aspose.Cells 功能的示例？**  
+查看 [Aspose 的文档](https://reference.aspose.com/cells/net/) 以获得全面的指南和示例。
 
 ## 资源
 

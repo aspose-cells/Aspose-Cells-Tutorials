@@ -131,16 +131,21 @@ Door deze tutorial te volgen, heb je geleerd hoe je Excel-thema's kunt aanpassen
 
 ## FAQ-sectie
 ### Veelgestelde vragen
-1. **Wat is het maximale aantal kleuren dat ik kan gebruiken in een aangepast thema?**
-   - Een thema kan maximaal 12 specifieke kleuren gebruiken, zoals gedefinieerd in de themastructuur van Excel.
-2. **Kan ik thema's toepassen op meerdere werkbladen in een Excel-bestand?**
-   - Ja, u kunt thema's definiëren en toepassen op alle werkbladen in de werkmap.
-3. **Hoe kan ik een bestaand thema bijwerken met nieuwe kleuren?**
-   - Herdefinieer uw kleurenpalet en roep `CustomTheme` opnieuw in uw werkboek.
-4. **Zijn er beperkingen bij het gebruik van Aspose.Cells voor .NET?**
-   - Hoewel krachtig, kunnen de prestaties variëren afhankelijk van systeembronnen en bestandscomplexiteit.
-5. **Waar kan ik ondersteuning krijgen als ik problemen ondervind?**
-   - Bezoek de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9) voor hulp.
+
+**Wat is het maximale aantal kleuren dat ik kan gebruiken in een aangepast thema?**  
+Een thema kan maximaal 12 specifieke kleuren gebruiken, zoals gedefinieerd in de themastructuur van Excel.
+
+**Kan ik thema's toepassen op meerdere werkbladen in een Excel-bestand?**  
+Ja, u kunt thema's definiëren en toepassen op alle werkbladen in de werkmap.
+
+**Hoe kan ik een bestaand thema bijwerken met nieuwe kleuren?**  
+Herdefinieer uw kleurenpalet en roep `CustomTheme` opnieuw in uw werkboek.
+
+**Zijn er beperkingen bij het gebruik van Aspose.Cells voor .NET?**  
+Hoewel krachtig, kunnen de prestaties variëren afhankelijk van systeembronnen en bestandscomplexiteit.
+
+**Waar kan ik ondersteuning krijgen als ik problemen ondervind?**  
+Bezoek de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9) voor hulp.
 
 ## Bronnen
 - **Documentatie:** Ontdek gedetailleerde gidsen op [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/)

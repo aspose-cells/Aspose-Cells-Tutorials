@@ -212,9 +212,11 @@ Klaar om deze oplossing in uw projecten te implementeren? Probeer het vandaag no
 
 ## FAQ-sectie
 
-1. **Hoe ga ik om met fouten bij het ophalen van Excel-bestandsversies?**
-   - Zorg voor een correcte afhandeling van uitzonderingen rond de code die toegang heeft tot werkmapeigenschappen.
-2. **Kan Aspose.Cells voor Java informatie ophalen uit bestanden die met een wachtwoord zijn beveiligd?**
-   - Ja, je kunt gebruiken `Workbook` met een `LoadOptions` object om wachtwoorden te specificeren.
-3. **Wat zijn enkele veelvoorkomende valkuilen bij het werken met verschillende Excel-versies?**
-   - Houd rekening met verschillen in specificaties voor bestandsindelingen tussen versies, zoals de verwerking van VBA-projecten of macro's.
+**Hoe ga ik om met fouten bij het ophalen van Excel-bestandsversies?**  
+Zorg voor een correcte afhandeling van uitzonderingen rond de code die toegang heeft tot werkmapeigenschappen.
+
+**Kan Aspose.Cells voor Java informatie ophalen uit bestanden die met een wachtwoord zijn beveiligd?**  
+Ja, je kunt gebruiken `Workbook` met een `LoadOptions` object om wachtwoorden te specificeren.
+
+**Wat zijn enkele veelvoorkomende valkuilen bij het werken met verschillende Excel-versies?**  
+Houd rekening met verschillen in specificaties voor bestandsindelingen tussen versies, zoals de verwerking van VBA-projecten of macro's.

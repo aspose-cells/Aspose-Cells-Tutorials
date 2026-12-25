@@ -172,16 +172,21 @@ Saat bekerja dengan Aspose.Cells, pertimbangkan:
 Tutorial ini telah menunjukkan cara menggunakan Aspose.Cells untuk Java untuk memuat file Excel, mengakses lembar kerja, membuat bookmark PDF, dan menyimpan buku kerja Anda sebagai PDF yang dapat dinavigasi. Langkah-langkah ini memberdayakan manajemen data yang efisien dan meningkatkan interaksi pengguna dengan spreadsheet yang kompleks. Jelajahi lebih banyak fitur Aspose.Cells dengan bereksperimen lebih lanjut.
 
 ## GYIK szekció
-1. **Hogyan kezeljem a nagy Excel fájlokat?**
-   - Bagi operasi menjadi tugas-tugas yang lebih kecil dan gunakan praktik memori yang efisien.
-2. **Bisakah saya menyesuaikan tampilan penanda buku di PDF?**
-   - Sesuaikan tampilan melalui opsi yang tersedia di `PdfSaveOptions`.
-3. **Apakah Aspose.Cells Java kompatibel dengan semua versi Excel?**
-   - Ya, ini mendukung berbagai versi termasuk format lama seperti `.xls` dan yang lebih baru seperti `.xlsx`.
-4. **Bagaimana jika saya mengalami kesalahan selama konversi PDF?**
-   - Periksa pengecualian yang dikeluarkan oleh metode dan pastikan versi pustaka Anda mutakhir.
-5. **Bagaimana saya dapat mengakses dukungan Aspose.Cells?**
-   - Látogatás [Aspose támogatói fóruma](https://forum.aspose.com/c/cells/9) untuk bantuan terkait masalah atau pertanyaan.
+
+**Hogyan kezeljem a nagy Excel fájlokat?**  
+Bagi operasi menjadi tugas-tugas yang lebih kecil dan gunakan praktik memori yang efisien.
+
+**Bisakah saya menyesuaikan tampilan penanda buku di PDF?**  
+Sesuaikan tampilan melalui opsi yang tersedia di `PdfSaveOptions`.
+
+**Apakah Aspose.Cells Java kompatibel dengan semua versi Excel?**  
+Ya, ini mendukung berbagai versi termasuk format lama seperti `.xls` dan yang lebih baru seperti `.xlsx`.
+
+**Bagaimana jika saya mengalami kesalahan selama konversi PDF?**  
+Periksa pengecualian yang dikeluarkan oleh metode dan pastikan versi pustaka Anda mutakhir.
+
+**Bagaimana saya dapat mengakses dukungan Aspose.Cells?**  
+Látogatás [Aspose támogatói fóruma](https://forum.aspose.com/c/cells/9) untuk bantuan terkait masalah atau pertanyaan.
 
 ## Erőforrás
 - Dokumentáció: [Referensi Java Aspose.Cells](https://reference.aspose.com/cells/java/)

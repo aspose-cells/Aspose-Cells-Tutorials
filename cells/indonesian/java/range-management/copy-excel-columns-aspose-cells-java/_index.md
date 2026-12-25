@@ -144,20 +144,20 @@ Tutorial ini memandu Anda dalam mengotomatiskan penyalinan kolom di Excel menggu
 
 ## GYIK szekció
 
-1. **Bagaimana cara menangani kesalahan saat menyalin kolom?**
-   - Pastikan penanganan pengecualian yang tepat dalam kode Anda untuk masalah seperti file tidak ditemukan atau indeks kolom tidak valid.
+**Bagaimana cara menangani kesalahan saat menyalin kolom?**  
+Pastikan penanganan pengecualian yang tepat dalam kode Anda untuk masalah seperti file tidak ditemukan atau indeks kolom tidak valid.
 
-2. **Bisakah saya menyalin beberapa kolom sekaligus?**
-   - Ya, ulangi indeks kolom yang diperlukan dan gunakan `copyColumn` metode untuk masing-masingnya.
+**Bisakah saya menyalin beberapa kolom sekaligus?**  
+Ya, ulangi indeks kolom yang diperlukan dan gunakan `copyColumn` metode untuk masing-masingnya.
 
-3. **Milyen rendszerkövetelmények szükségesek az Aspose.Cells futtatásához?**
-   - Diperlukan lingkungan Java yang kompatibel (JDK 8+) dan memori yang cukup untuk menangani buku kerja Excel Anda.
+**Milyen rendszerkövetelmények szükségesek az Aspose.Cells futtatásához?**  
+Diperlukan lingkungan Java yang kompatibel (JDK 8+) dan memori yang cukup untuk menangani buku kerja Excel Anda.
 
-4. **Apakah ada batasan jumlah kolom yang dapat saya salin?**
-   - Tidak, tetapi kinerja dapat bervariasi tergantung pada ukuran buku kerja dan sumber daya sistem.
+**Apakah ada batasan jumlah kolom yang dapat saya salin?**  
+Tidak, tetapi kinerja dapat bervariasi tergantung pada ukuran buku kerja dan sumber daya sistem.
 
-5. **Bisakah Aspose.Cells terintegrasi dengan pustaka pemrosesan data lain di Java?**
-   - Ya, ini kompatibel dengan berbagai kerangka kerja Java untuk manipulasi dan analisis data.
+**Bisakah Aspose.Cells terintegrasi dengan pustaka pemrosesan data lain di Java?**  
+Ya, ini kompatibel dengan berbagai kerangka kerja Java untuk manipulasi dan analisis data.
 
 ## Erőforrás
 

@@ -121,20 +121,21 @@ Artık Aspose.Cells for Java kullanarak Excel hücrelerinin birleştirilmesinin 
 E-tablo yönetimi becerilerinizi bir üst seviyeye taşımaya hazır mısınız? Bu teknikleri bugün projelerinizde uygulamaya çalışın!
 
 ## SSS Bölümü
-1. **Aspose.Cells for Java'yı ticari uygulamalarda kullanabilir miyim?**
-   Evet, ticari kullanım için lisans gereklidir. Ücretsiz denemeyle başlayabilir veya geçici bir lisans alabilirsiniz.
 
-2. **Aspose.Cells Java kullanırken karşılaşılan yaygın sorunlar nelerdir?**
-   Tipik sorunlar arasında yanlış dosya yolları ve bellek sızıntıları bulunur. Yolların doğru olduğundan emin olun ve kaynakları verimli bir şekilde yönetmek için kullanılmayan nesneleri serbest bırakın.
+**Aspose.Cells for Java'yı ticari uygulamalarda kullanabilir miyim?**  
+Evet, ticari kullanım için lisans gereklidir. Ücretsiz denemeyle başlayabilir veya geçici bir lisans alabilirsiniz.
 
-3. **Aspose.Cells ile .xlsx veya .csv gibi farklı Excel formatlarını nasıl işlerim?**
-   Aspose.Cells, aşağıdakiler de dahil olmak üzere çeşitli biçimleri destekler: `.xls`, `.xlsx`, Ve `.csv`Uygun olanı kullanın `Workbook` her format için bir kurucu.
+**Aspose.Cells Java kullanırken karşılaşılan yaygın sorunlar nelerdir?**  
+Tipik sorunlar arasında yanlış dosya yolları ve bellek sızıntıları bulunur. Yolların doğru olduğundan emin olun ve kaynakları verimli bir şekilde yönetmek için kullanılmayan nesneleri serbest bırakın.
 
-4. **Aspose.Cells Java web uygulamalarında kullanılabilir mi?**
-   Kesinlikle! Spring Boot veya Jakarta EE gibi sunucu taraflı Java ortamlarına iyi entegre olur.
+**Aspose.Cells ile .xlsx veya .csv gibi farklı Excel formatlarını nasıl işlerim?**  
+Aspose.Cells, aşağıdakiler de dahil olmak üzere çeşitli biçimleri destekler: `.xls`, `.xlsx`, Ve `.csv`Uygun olanı kullanın `Workbook` her format için bir kurucu.
 
-5. **Aspose.Cells kullanırken bir hatayla karşılaşırsam ne olur?**
-   Bunu bildirin [Aspose Desteği](https://forum.aspose.com/c/cells/9) yardım ve düzeltmelerle ilgili güncellemeler için.
+**Aspose.Cells Java web uygulamalarında kullanılabilir mi?**  
+Kesinlikle! Spring Boot veya Jakarta EE gibi sunucu taraflı Java ortamlarına iyi entegre olur.
+
+**Aspose.Cells kullanırken bir hatayla karşılaşırsam ne olur?**  
+Bunu bildirin [Aspose Desteği](https://forum.aspose.com/c/cells/9) yardım ve düzeltmelerle ilgili güncellemeler için.
 
 ## Kaynaklar
 - **Belgeleme**: Kapsamlı içeriği keşfedin [Aspose.Cells Java Belgeleri](https://reference.aspose.com/cells/java/)

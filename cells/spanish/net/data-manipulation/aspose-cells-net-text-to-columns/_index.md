@@ -134,16 +134,21 @@ estas alturas, ya deberías tener una buena comprensión de cómo dividir column
 ¡Pruébelo y vea cómo esta funcionalidad puede agilizar sus tareas de procesamiento de datos!
 
 ## Sección de preguntas frecuentes
-1. **¿Puedo utilizar una coma como separador?**
-   - Sí, simplemente configúrelo `opts.Separator = ',';` dividir por comas.
-2. **¿Qué pasa si mi texto no tiene el separador?**
-   - El método no creará columnas adicionales para las filas que no tengan el separador.
-3. **¿Es posible guardar en formatos distintos a XLSX?**
-   - Sí, Aspose.Cells admite varios formatos de archivo; ajuste el `Save` método en consecuencia.
-4. **¿Cómo manejo los errores durante la conversión?**
-   - Implemente bloques try-catch alrededor de su código para administrar las excepciones con elegancia.
-5. **¿Se puede utilizar esta función para el procesamiento de datos en tiempo real?**
-   - Si bien es posible, se deben tener en cuenta consideraciones de rendimiento para grandes volúmenes de datos.
+
+**¿Puedo utilizar una coma como separador?**  
+Sí, simplemente configúrelo `opts.Separator = ',';` dividir por comas.
+
+**¿Qué pasa si mi texto no tiene el separador?**  
+El método no creará columnas adicionales para las filas que no tengan el separador.
+
+**¿Es posible guardar en formatos distintos a XLSX?**  
+Sí, Aspose.Cells admite varios formatos de archivo; ajuste el `Save` método en consecuencia.
+
+**¿Cómo manejo los errores durante la conversión?**  
+Implemente bloques try-catch alrededor de su código para administrar las excepciones con elegancia.
+
+**¿Se puede utilizar esta función para el procesamiento de datos en tiempo real?**  
+Si bien es posible, se deben tener en cuenta consideraciones de rendimiento para grandes volúmenes de datos.
 
 ## Recursos
 - [Documentación de Aspose.Cells](https://reference.aspose.com/cells/net/)

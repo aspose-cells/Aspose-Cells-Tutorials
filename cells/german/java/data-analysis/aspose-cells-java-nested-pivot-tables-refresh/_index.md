@@ -169,20 +169,20 @@ In diesem Handbuch haben Sie gelernt, wie Sie verschachtelte Pivot-Tabellen mit 
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Cells für Java?**
-   - Eine Bibliothek, die es Java-Entwicklern ermöglicht, Excel-Dateien programmgesteuert zu erstellen, zu bearbeiten und zu konvertieren.
-   
-2. **Wie stelle ich sicher, dass meine Pivot-Tabellen in Java automatisch aktualisiert werden?**
-   - Verwenden Sie die `refreshData()` Methode innerhalb einer Schleife über alle untergeordneten Pivot-Tabellen.
-   
-3. **Kann Aspose.Cells sehr große Excel-Dateien effizient verarbeiten?**
-   - Ja, mit der richtigen Speicherverwaltung und durch die Verarbeitung der Daten in kleineren Blöcken.
+**Was ist Aspose.Cells für Java?**  
+Eine Bibliothek, die es Java-Entwicklern ermöglicht, Excel-Dateien programmgesteuert zu erstellen, zu bearbeiten und zu konvertieren.
 
-4. **Ist es möglich, Aspose.Cells in andere Java-Frameworks zu integrieren?**
-   - Absolut! Es lässt sich nahtlos in Spring Boot, JPA und mehr integrieren.
+**Wie stelle ich sicher, dass meine Pivot-Tabellen in Java automatisch aktualisiert werden?**  
+Verwenden Sie die `refreshData()` Methode innerhalb einer Schleife über alle untergeordneten Pivot-Tabellen.
 
-5. **Wie behebe ich Probleme mit Pivot-Tabellen, die nicht aktualisiert werden?**
-   - Stellen Sie sicher, dass Sie beide anrufen `refreshData()` Und `calculateData()` Methoden für jede untergeordnete Pivot-Tabelle.
+**Kann Aspose.Cells sehr große Excel-Dateien effizient verarbeiten?**  
+Ja, mit der richtigen Speicherverwaltung und durch die Verarbeitung der Daten in kleineren Blöcken.
+
+**Ist es möglich, Aspose.Cells in andere Java-Frameworks zu integrieren?**  
+Absolut! Es lässt sich nahtlos in Spring Boot, JPA und mehr integrieren.
+
+**Wie behebe ich Probleme mit Pivot-Tabellen, die nicht aktualisiert werden?**  
+Stellen Sie sicher, dass Sie beide anrufen `refreshData()` Und `calculateData()` Methoden für jede untergeordnete Pivot-Tabelle.
 
 ## Ressourcen
 

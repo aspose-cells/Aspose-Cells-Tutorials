@@ -102,16 +102,22 @@ Aspose.Cells Java kullanırken optimum performansı sağlamak için:
 Bu kılavuz, Aspose.Cells Java kullanarak bir çalışma sayfasındaki birden fazla sütunun nasıl kopyalanacağını, ortamınızı kurmaktan kodu uygulamaya kadar ele aldı. Excel'de tekrarlayan görevleri otomatikleştirin ve veri yönetimi süreçlerinizi kolaylaştırın.
 **Sonraki Adımlar**: Excel otomasyon becerilerinizi daha da geliştirmek için Aspose.Cells for Java'nın koşullu biçimlendirme veya grafik oluşturma gibi diğer özelliklerini keşfedin.
 ## SSS Bölümü
-1. **Sütunları kopyalarken oluşan hataları nasıl çözebilirim?**
-   - Kaynak ve hedef endekslerinin doğru olduğundan ve mevcut verilerin sınırları içerisinde olduğundan emin olun.
-2. **Aspose.Cells ile farklı çalışma sayfaları arasında sütunları kopyalayabilir miyim?**
-   - Evet, başka bir çalışma sayfasına erişerek `Cells` "Sütunlar" sayfasına nasıl eriştiğimize benzer şekilde koleksiyonu toplayın.
-3. **Kopyalanan sütunlarımda güncellenmesi gereken formüller varsa ne yapmalıyım?**
-   - Çalışma kitabı yöntemlerini kullanarak kopyaladıktan sonra bağımlı hücreleri yeniden hesaplayın veya yenileyin `calculateFormula()`.
-4. **Kopyalayabileceğim sütun sayısında bir sınırlama var mı?**
-   - Genellikle, bellek kısıtlamaları ve Excel'in sütun sınırları (örneğin, modern sürümlerde 16.384) dışında kesin bir sınır yoktur.
-5. **Bu işlevselliği mevcut bir Java uygulamasına nasıl entegre edebilirim?**
-   - Aspose.Cells sınıflarını içe aktarın, bir `Workbook` nesnenizi dosya yolunuzla ilişkilendirin ve yöntemleri gösterildiği şekilde uygulayın.
+
+**Sütunları kopyalarken oluşan hataları nasıl çözebilirim?**  
+Kaynak ve hedef endekslerinin doğru olduğundan ve mevcut verilerin sınırları içerisinde olduğundan emin olun.
+
+**Aspose.Cells ile farklı çalışma sayfaları arasında sütunları kopyalayabilir miyim?**  
+Evet, başka bir çalışma sayfasına erişerek `Cells` "Sütunlar" sayfasına nasıl eriştiğimize benzer şekilde koleksiyonu toplayın.
+
+**Kopyalanan sütunlarımda güncellenmesi gereken formüller varsa ne yapmalıyım?**  
+Çalışma kitabı yöntemlerini kullanarak kopyaladıktan sonra bağımlı hücreleri yeniden hesaplayın veya yenileyin `calculateFormula()`.
+
+**Kopyalayabileceğim sütun sayısında bir sınırlama var mı?**  
+Genellikle, bellek kısıtlamaları ve Excel'in sütun sınırları (örneğin, modern sürümlerde 16.384) dışında kesin bir sınır yoktur.
+
+**Bu işlevselliği mevcut bir Java uygulamasına nasıl entegre edebilirim?**  
+Aspose.Cells sınıflarını içe aktarın, bir `Workbook` nesnenizi dosya yolunuzla ilişkilendirin ve yöntemleri gösterildiği şekilde uygulayın.
+
 ## Kaynaklar
 - [Java için Aspose.Cells Belgeleri](https://reference.aspose.com/cells/java/)
 - [Son Sürümü İndirin](https://releases.aspose.com/cells/java/)

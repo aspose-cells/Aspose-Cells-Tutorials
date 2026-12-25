@@ -139,20 +139,20 @@ workbook.save(outputDir + "/book1.out.xlsx");
 
 ## 常見問題部分
 
-1. **什麼是 Aspose.Cells for .NET？**
-   - .NET 中用於操作 Excel 檔案的強大程式庫，可讓您以程式設計方式建立和修改 Excel 檔案。
+**什麼是 Aspose.Cells for .NET？**  
+.NET 中用於操作 Excel 檔案的強大程式庫，可讓您以程式設計方式建立和修改 Excel 檔案。
 
-2. **如何使用 NuGet 安裝 Aspose.Cells？**
-   - 使用 `dotnet add package Aspose.Cells` 或者 `PM> NuGet\Install-Package Aspose。Cells`.
+**如何使用 NuGet 安裝 Aspose.Cells？**  
+使用 `dotnet add package Aspose.Cells` 或者 `PM> NuGet\Install-Package Aspose。Cells`.
 
-3. **我可以使用 Aspose.Cells 將多種樣式套用到單一儲存格嗎？**
-   - 是的，您可以套用各種格式選項來增強您的 Excel 檔案。
+**我可以使用 Aspose.Cells 將多種樣式套用到單一儲存格嗎？**  
+是的，您可以套用各種格式選項來增強您的 Excel 檔案。
 
-4. **目錄建立失敗怎麼辦？**
-   - 檢查權限並確保路徑正確。在程式碼中優雅地處理異常。
+**目錄建立失敗怎麼辦？**  
+檢查權限並確保路徑正確。在程式碼中優雅地處理異常。
 
-5. **在哪裡可以找到有關使用 Aspose.Cells for .NET 的更多資源？**
-   - 訪問 [Aspose 文檔](https://reference.aspose.com/cells/net/) 以獲得全面的指南和範例。
+**在哪裡可以找到有關使用 Aspose.Cells for .NET 的更多資源？**  
+訪問 [Aspose 文檔](https://reference.aspose.com/cells/net/) 以獲得全面的指南和範例。
 
 ## 資源
 - **文件:** 探索詳細的 API 參考 [Aspose 文檔](https://reference。aspose.com/cells/net/).

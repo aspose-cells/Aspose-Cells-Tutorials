@@ -148,16 +148,20 @@ Pronto ad affrontare nuove sfide? Implementa questa soluzione e scopri come migl
 
 ## Sezione FAQ
 
-1. **Posso rimuovere la protezione da più fogli contemporaneamente?**
-   - Sì, fai un giro `WorksheetCollection` per accedere a ciascun foglio singolarmente e rimuoverne la protezione.
-2. **Cosa succede se la password è errata?**
-   - Verrà generata un'eccezione; gestire questo scenario con una logica di gestione degli errori appropriata.
-3. **È possibile proteggere nuovamente un foglio di lavoro dopo aver rimosso la protezione?**
-   - Assolutamente! Usa `worksheet.protect("password")` per riapplicare la protezione.
-4. **Posso utilizzare Aspose.Cells senza acquistare una licenza per scopi commerciali?**
-   - Per l'uso commerciale oltre il periodo di valutazione è necessaria una licenza temporanea o acquistata.
-5. **Quali sono alcune delle sfide più comuni di integrazione con Aspose.Cells?**
-   - Gestire file di grandi dimensioni in modo efficiente e garantire la compatibilità tra diverse versioni di Excel può essere impegnativo, ma gestibile se si adottano le migliori pratiche.
+**Posso rimuovere la protezione da più fogli contemporaneamente?**  
+Sì, fai un giro `WorksheetCollection` per accedere a ciascun foglio singolarmente e rimuoverne la protezione.
+
+**Cosa succede se la password è errata?**  
+Verrà generata un'eccezione; gestire questo scenario con una logica di gestione degli errori appropriata.
+
+**È possibile proteggere nuovamente un foglio di lavoro dopo aver rimosso la protezione?**  
+Assolutamente! Usa `worksheet.protect("password")` per riapplicare la protezione.
+
+**Posso utilizzare Aspose.Cells senza acquistare una licenza per scopi commerciali?**  
+Per l'uso commerciale oltre il periodo di valutazione è necessaria una licenza temporanea o acquistata.
+
+**Quali sono alcune delle sfide più comuni di integrazione con Aspose.Cells?**  
+Gestire file di grandi dimensioni in modo efficiente e garantire la compatibilità tra diverse versioni di Excel può essere impegnativo, ma gestibile se si adottano le migliori pratiche.
 
 ## Risorse
 - [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/java/)

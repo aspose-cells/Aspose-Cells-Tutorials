@@ -142,16 +142,21 @@ Anda telah mempelajari cara mengatur versi dokumen dalam file Excel menggunakan 
 - Jelajahi yang komprehensif [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/) untuk fitur lebih lanjut.
 
 ## GYIK szekció
-1. **Apa itu Aspose.Cells untuk Java?**
-   - Pustaka tangguh untuk mengelola file Excel dalam aplikasi Java, mendukung berbagai format dan fitur.
-2. **Bisakah saya menggunakan Aspose.Cells tanpa koneksi internet?**
-   - Ya, setelah diinstal, ia berjalan secara lokal di sistem Anda.
-3. **Hogyan kezelhetek nagy Excel fájlokat az Aspose.Cells segítségével?**
-   - Optimalkan penggunaan memori dengan memproses data dalam potongan atau menggunakan API streaming yang tersedia dalam versi yang lebih baru.
-4. **Apa manfaat pengaturan properti dokumen seperti versi?**
-   - Ini membantu menjaga konsistensi dan keterlacakan di berbagai dokumen, terutama berguna untuk proyek kolaboratif.
-5. **Apakah ada biaya untuk menggunakan Aspose.Cells untuk Java?**
-   - Uji coba gratis tersedia, tetapi lisensi diperlukan untuk penggunaan produksi.
+
+**Apa itu Aspose.Cells untuk Java?**  
+Pustaka tangguh untuk mengelola file Excel dalam aplikasi Java, mendukung berbagai format dan fitur.
+
+**Bisakah saya menggunakan Aspose.Cells tanpa koneksi internet?**  
+Ya, setelah diinstal, ia berjalan secara lokal di sistem Anda.
+
+**Hogyan kezelhetek nagy Excel fájlokat az Aspose.Cells segítségével?**  
+Optimalkan penggunaan memori dengan memproses data dalam potongan atau menggunakan API streaming yang tersedia dalam versi yang lebih baru.
+
+**Apa manfaat pengaturan properti dokumen seperti versi?**  
+Ini membantu menjaga konsistensi dan keterlacakan di berbagai dokumen, terutama berguna untuk proyek kolaboratif.
+
+**Apakah ada biaya untuk menggunakan Aspose.Cells untuk Java?**  
+Uji coba gratis tersedia, tetapi lisensi diperlukan untuk penggunaan produksi.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

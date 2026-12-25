@@ -140,20 +140,20 @@ További felfedezéshez érdemes lehet belemerülni a fejlettebb funkciókba, mi
 
 ## GYIK szekció
 
-1. **Hogyan kezeljem a kivételeket uniótartomány létrehozásakor?**
-   - Használj try-catch blokkokat a kódod körül a lehetséges hibák szabályos kezeléséhez.
+**Hogyan kezeljem a kivételeket uniótartomány létrehozásakor?**  
+Használj try-catch blokkokat a kódod körül a lehetséges hibák szabályos kezeléséhez.
 
-2. **Egyesíthetek tartományokat különböző munkalapokról az Aspose.Cells használatával?**
-   - Nem, az egyesített tartományoknak ugyanazon a munkalapon belül kell lenniük.
+**Egyesíthetek tartományokat különböző munkalapokról az Aspose.Cells használatával?**  
+Nem, az egyesített tartományoknak ugyanazon a munkalapon belül kell lenniük.
 
-3. **Mi történik, ha a megadott tartományok átfedésben vannak egy unióban?**
-   - Az átfedésben lévő cellák az egyesített tartományhoz beállított értéket fogják tartalmazni.
+**Mi történik, ha a megadott tartományok átfedésben vannak egy unióban?**  
+Az átfedésben lévő cellák az egyesített tartományhoz beállított értéket fogják tartalmazni.
 
-4. **Van támogatás a nem téglalap alakú alakzatok egyesítéséhez?**
-   - Igen, az Aspose.Cells zökkenőmentesen kezeli az összetett alakzatok egyesítését.
+**Van támogatás a nem téglalap alakú alakzatok egyesítéséhez?**  
+Igen, az Aspose.Cells zökkenőmentesen kezeli az összetett alakzatok egyesítését.
 
-5. **Hogyan frissíthetem dinamikusan a meglévő uniótartományokat?**
-   - Hozza létre újra vagy módosítsa a sajátját `UnionRange` objektum szükség szerint, és mentse a módosításokat a munkafüzet segítségével `save` módszer.
+**Hogyan frissíthetem dinamikusan a meglévő uniótartományokat?**  
+Hozza létre újra vagy módosítsa a sajátját `UnionRange` objektum szükség szerint, és mentse a módosításokat a munkafüzet segítségével `save` módszer.
 
 ## Erőforrás
 

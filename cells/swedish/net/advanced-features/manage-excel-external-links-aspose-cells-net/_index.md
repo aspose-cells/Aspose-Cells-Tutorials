@@ -117,16 +117,21 @@ Du har nu lärt dig hur du effektivt hanterar externa länkar i Excel med hjälp
 **Nästa steg**Experimentera med olika länkhanteringsscenarier eller fördjupa dig i Aspose.Cells omfattande dokumentation för att låsa upp mer avancerade funktioner.
 
 ## FAQ-sektion
-1. **Hur hanterar jag flera externa länkar i en arbetsbok?**
-   - Använd en loop för att iterera igenom `Worksheets.ExternalLinks`.
-2. **Kan jag ändra datakällan för alla externa länkar samtidigt?**
-   - Ja, använd en loop för batchmodifieringar.
-3. **Vad händer om min arbetsbok inte har några externa länkar?**
-   - Kontrollera antalet innan åtkomst; hantera undantag på lämpligt sätt.
-4. **Hur säkerställer jag att min kod hanterar stora filer effektivt?**
-   - Optimera minnesanvändningen och överväg asynkron bearbetning.
-5. **Är Aspose.Cells .NET lämpligt för applikationer på företagsnivå?**
-   - Ja, den är utformad för att stödja robusta, skalbara lösningar.
+
+**Hur hanterar jag flera externa länkar i en arbetsbok?**  
+Använd en loop för att iterera igenom `Worksheets.ExternalLinks`.
+
+**Kan jag ändra datakällan för alla externa länkar samtidigt?**  
+Ja, använd en loop för batchmodifieringar.
+
+**Vad händer om min arbetsbok inte har några externa länkar?**  
+Kontrollera antalet innan åtkomst; hantera undantag på lämpligt sätt.
+
+**Hur säkerställer jag att min kod hanterar stora filer effektivt?**  
+Optimera minnesanvändningen och överväg asynkron bearbetning.
+
+**Är Aspose.Cells .NET lämpligt för applikationer på företagsnivå?**  
+Ja, den är utformad för att stödja robusta, skalbara lösningar.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/cells/net/)

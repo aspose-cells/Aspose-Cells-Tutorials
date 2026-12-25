@@ -166,16 +166,21 @@ In deze tutorial hebt u geleerd hoe u een Microsoft Access-database kunt verbind
 Klaar om uw dataverwerkingscapaciteiten te verbeteren? Implementeer vandaag nog de hierboven beschreven stappen!
 
 ## FAQ-sectie
-1. **Hoe ga ik om met grote datasets bij het importeren van Access naar Excel met behulp van Java?**
-   - Optimaliseer SQL-query's en overweeg om ze in batches te verwerken voor betere prestaties.
-2. **Kan Aspose.Cells met andere databasetypen werken dan MS Access?**
-   - Ja, het ondersteunt verschillende databases via JDBC-verbindingen.
-3. **Is een commerciële licentie vereist voor productiegebruik van Aspose.Cells?**
-   - Voor productieomgevingen wordt een commerciële licentie aanbevolen om beperkingen weg te nemen.
-4. **Wat zijn de voordelen van het gebruik van Aspose.Cells ten opzichte van native Excel-bibliotheken in Java?**
-   - Aspose.Cells biedt geavanceerde functies, betere prestaties en compatibiliteit met meerdere platformen.
-5. **Hoe kan ik verbindingsproblemen met UCanAccess oplossen?**
-   - Zorg ervoor dat de JDBC-driver correct is geconfigureerd en dat het databasepad klopt.
+
+**Hoe ga ik om met grote datasets bij het importeren van Access naar Excel met behulp van Java?**  
+Optimaliseer SQL-query's en overweeg om ze in batches te verwerken voor betere prestaties.
+
+**Kan Aspose.Cells met andere databasetypen werken dan MS Access?**  
+Ja, het ondersteunt verschillende databases via JDBC-verbindingen.
+
+**Is een commerciële licentie vereist voor productiegebruik van Aspose.Cells?**  
+Voor productieomgevingen wordt een commerciële licentie aanbevolen om beperkingen weg te nemen.
+
+**Wat zijn de voordelen van het gebruik van Aspose.Cells ten opzichte van native Excel-bibliotheken in Java?**  
+Aspose.Cells biedt geavanceerde functies, betere prestaties en compatibiliteit met meerdere platformen.
+
+**Hoe kan ik verbindingsproblemen met UCanAccess oplossen?**  
+Zorg ervoor dat de JDBC-driver correct is geconfigureerd en dat het databasepad klopt.
 
 ## Bronnen
 - [Aspose.Cells voor Java-documentatie](https://reference.aspose.com/cells/java/)

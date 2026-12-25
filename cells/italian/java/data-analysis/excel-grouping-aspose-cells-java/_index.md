@@ -154,16 +154,21 @@ In questo tutorial, abbiamo illustrato i passaggi per raggruppare e nascondere r
 **Prossimi passi:** Sperimenta diversi raggruppamenti o integra queste funzionalità nelle tue applicazioni Java esistenti.
 
 ## Sezione FAQ
-1. **Qual è lo scopo del raggruppamento di righe/colonne?**
-   - Il raggruppamento organizza i dati per migliorarne la leggibilità e l'analisi.
-2. **Posso separare le righe dopo averle raggruppate?**
-   - Sì, puoi usare `cells.ungroupRows()` O `cells.ungroupColumns()` per invertire il raggruppamento.
-3. **Cosa succede se provo a raggruppare righe/colonne non adiacenti?**
-   - Il raggruppamento si applica solo agli intervalli contigui; il tentativo di raggruppare quelli non adiacenti genererà un errore.
-4. **Come posso assicurarmi che la mia licenza sia configurata correttamente per Aspose.Cells?**
-   - Segui le istruzioni sul sito web di Aspose per scaricare e applicare correttamente il file di licenza.
-5. **È possibile raggruppare righe/colonne su più fogli di lavoro?**
-   - Sebbene sia possibile scorrere più fogli, il raggruppamento viene eseguito per ogni istanza del foglio di lavoro.
+
+**Qual è lo scopo del raggruppamento di righe/colonne?**  
+Il raggruppamento organizza i dati per migliorarne la leggibilità e l'analisi.
+
+**Posso separare le righe dopo averle raggruppate?**  
+Sì, puoi usare `cells.ungroupRows()` O `cells.ungroupColumns()` per invertire il raggruppamento.
+
+**Cosa succede se provo a raggruppare righe/colonne non adiacenti?**  
+Il raggruppamento si applica solo agli intervalli contigui; il tentativo di raggruppare quelli non adiacenti genererà un errore.
+
+**Come posso assicurarmi che la mia licenza sia configurata correttamente per Aspose.Cells?**  
+Segui le istruzioni sul sito web di Aspose per scaricare e applicare correttamente il file di licenza.
+
+**È possibile raggruppare righe/colonne su più fogli di lavoro?**  
+Sebbene sia possibile scorrere più fogli, il raggruppamento viene eseguito per ogni istanza del foglio di lavoro.
 
 ## Risorse
 - [Documentazione Java di Aspose.Cells](https://reference.aspose.com/cells/java/)

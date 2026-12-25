@@ -157,16 +157,21 @@ Aspose.Cells for Java 可用於各種場景：
 下一步包括嘗試不同類型的條件並探索 Aspose.Cells 庫提供的其他功能。
 
 ## 常見問題部分
-1. **什麼是 Aspose.Cells for Java？** 
-   一個強大的函式庫，用於使用 Java 以程式設計方式管理 Excel 檔案。
-2. **我可以套用多個條件格式規則嗎？**
-   是的，您可以根據需要添加任意數量的規則 `ConditionalFormattingCollection`。
-3. **如何使用 Aspose.Cells 處理大型資料集？**
-   透過限制應用條件的數量和有效管理記憶體使用情況進行最佳化。
-4. **使用 Aspose.Cells for Java 需要付費嗎？**
-   雖然它提供免費試用，但長期使用需要購買許可證。
-5. **在哪裡可以找到更多關於 Aspose.Cells for Java 的資源？**
-   訪問 [官方文檔](https://reference.aspose.com/cells/java/) 和支援論壇。
+
+**什麼是 Aspose.Cells for Java？**  
+一個強大的函式庫，用於使用 Java 以程式設計方式管理 Excel 檔案。
+
+**我可以套用多個條件格式規則嗎？**  
+是的，您可以根據需要添加任意數量的規則 `ConditionalFormattingCollection`。
+
+**如何使用 Aspose.Cells 處理大型資料集？**  
+透過限制應用條件的數量和有效管理記憶體使用情況進行最佳化。
+
+**使用 Aspose.Cells for Java 需要付費嗎？**  
+雖然它提供免費試用，但長期使用需要購買許可證。
+
+**在哪裡可以找到更多關於 Aspose.Cells for Java 的資源？**  
+訪問 [官方文檔](https://reference.aspose.com/cells/java/) 和支援論壇。
 
 ## 資源
 - 文件: [Aspose.Cells Java參考](https://reference.aspose.com/cells/java/)

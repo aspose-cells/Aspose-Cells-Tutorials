@@ -147,20 +147,20 @@ Probeer deze oplossing eens uit en ontdek hoe u hiermee uw Excel-naar-HTML-workf
 
 ## FAQ-sectie
 
-1. **Hoe installeer ik Aspose.Cells in een niet-Maven/Gradle-project?**
-   - Download de JAR van de [Aspose.Cells downloadpagina](https://releases.aspose.com/cells/java/) en voeg het toe aan uw classpath.
+**Hoe installeer ik Aspose.Cells in een niet-Maven/Gradle-project?**  
+Download de JAR van de [Aspose.Cells downloadpagina](https://releases.aspose.com/cells/java/) en voeg het toe aan uw classpath.
 
-2. **Kan ik bij het exporteren naar HTML meer dan alleen de tabbladnaam aanpassen?**
-   - Ja, `HtmlSaveOptions` biedt talloze aanpassingsopties, zoals codering, exportformaten voor afbeeldingen en controle over CSS-stijlen.
+**Kan ik bij het exporteren naar HTML meer dan alleen de tabbladnaam aanpassen?**  
+Ja, `HtmlSaveOptions` biedt talloze aanpassingsopties, zoals codering, exportformaten voor afbeeldingen en controle over CSS-stijlen.
 
-3. **Wat als mijn Excel-bestand meerdere werkbladen heeft?**
-   - In de huidige opzet ligt de nadruk op bestanden met één blad. U kunt echter door elk blad in een werkmap met meerdere bladen itereren voor soortgelijke bewerkingen.
+**Wat als mijn Excel-bestand meerdere werkbladen heeft?**  
+In de huidige opzet ligt de nadruk op bestanden met één blad. U kunt echter door elk blad in een werkmap met meerdere bladen itereren voor soortgelijke bewerkingen.
 
-4. **Zit er een limiet aan de grootte van het Excel-bestand dat ik kan exporteren?**
-   - Aspose.Cells kan grote bestanden efficiënt verwerken, maar de prestaties kunnen variëren afhankelijk van systeembronnen en specifieke configuraties.
+**Zit er een limiet aan de grootte van het Excel-bestand dat ik kan exporteren?**  
+Aspose.Cells kan grote bestanden efficiënt verwerken, maar de prestaties kunnen variëren afhankelijk van systeembronnen en specifieke configuraties.
 
-5. **Waar kan ik indien nodig aanvullende voorbeelden of ondersteuning vinden?**
-   - Ontdek meer [hier](https://reference.aspose.com/cells/java/) in hun documentatie en deelnemen aan discussies in de gemeenschap over de [Aspose Forum](https://forum.aspose.com/c/cells/9).
+**Waar kan ik indien nodig aanvullende voorbeelden of ondersteuning vinden?**  
+Ontdek meer [hier](https://reference.aspose.com/cells/java/) in hun documentatie en deelnemen aan discussies in de gemeenschap over de [Aspose Forum](https://forum.aspose.com/c/cells/9).
 
 ## Bronnen
 

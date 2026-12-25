@@ -162,16 +162,21 @@ Kami telah membahas cara menggunakan Aspose.Cells untuk .NET guna mengotomatiska
 - Integrasikan Aspose.Cells ke dalam aplikasi .NET yang lebih besar untuk meningkatkan fungsionalitas.
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells?**
-   - Az Aspose.Cells egy hatékony függvénykönyvtár Excel fájlok kezeléséhez és manipulálásához .NET alkalmazásokban.
-2. **Dapatkah saya menggunakan Aspose.Cells di Linux atau macOS?**
-   - Ya, Aspose.Cells mendukung penggunaan lintas platform dengan .NET Core.
-3. **Apakah ada biaya untuk menggunakan uji coba gratis Aspose.Cells?**
-   - Uji coba gratis berfungsi penuh tetapi memiliki batasan pada ukuran file dan fitur.
-4. **Bagaimana cara menangani kesalahan dalam perhitungan rumus?**
-   - Gunakan blok try-catch di sekitar logika perhitungan Anda dan periksa pengecualian spesifik yang disediakan oleh Aspose.Cells.
-5. **Bisakah saya mengekspor ke format selain Excel?**
-   - Ya, Aspose.Cells mendukung ekspor ke PDF, CSV, HTML, dan lainnya.
+
+**Mi az Aspose.Cells?**  
+Az Aspose.Cells egy hatékony függvénykönyvtár Excel fájlok kezeléséhez és manipulálásához .NET alkalmazásokban.
+
+**Dapatkah saya menggunakan Aspose.Cells di Linux atau macOS?**  
+Ya, Aspose.Cells mendukung penggunaan lintas platform dengan .NET Core.
+
+**Apakah ada biaya untuk menggunakan uji coba gratis Aspose.Cells?**  
+Uji coba gratis berfungsi penuh tetapi memiliki batasan pada ukuran file dan fitur.
+
+**Bagaimana cara menangani kesalahan dalam perhitungan rumus?**  
+Gunakan blok try-catch di sekitar logika perhitungan Anda dan periksa pengecualian spesifik yang disediakan oleh Aspose.Cells.
+
+**Bisakah saya mengekspor ke format selain Excel?**  
+Ya, Aspose.Cells mendukung ekspor ke PDF, CSV, HTML, dan lainnya.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/net/)

@@ -163,17 +163,18 @@ Les prochaines étapes incluent l’exploration de davantage de fonctionnalités
 **Essayez de mettre en œuvre cette solution** dans votre projet aujourd'hui et découvrez la facilité de gestion des ensembles de données mondiaux !
 
 ## Section FAQ
-1. **Qu'est-ce que `CultureInfo`?**
-   - Il s'agit d'une classe .NET qui fournit des informations de formatage spécifiques à la culture, cruciales pour l'analyse de la date et de l'heure.
 
-2. **Puis-je utiliser Aspose.Cells avec d’autres langages de programmation ?**
-   - Oui, Aspose.Cells prend en charge plusieurs plates-formes et langages, notamment Java, Python, etc.
+**Qu'est-ce que `CultureInfo`?**  
+Il s'agit d'une classe .NET qui fournit des informations de formatage spécifiques à la culture, cruciales pour l'analyse de la date et de l'heure.
 
-3. **Comment gérer les différents paramètres régionaux dans Aspose.Cells ?**
-   - Configure `CultureInfo` comme indiqué pour gérer les formats de date spécifiques aux paramètres régionaux.
+**Puis-je utiliser Aspose.Cells avec d’autres langages de programmation ?**  
+Oui, Aspose.Cells prend en charge plusieurs plates-formes et langages, notamment Java, Python, etc.
 
-4. **Existe-t-il une limite au nombre de classeurs que je peux traiter à la fois ?**
-   - Le traitement de grands nombres doit être géré via des techniques de traitement par lots et d'optimisation de la mémoire.
+**Comment gérer les différents paramètres régionaux dans Aspose.Cells ?**  
+Configure `CultureInfo` comme indiqué pour gérer les formats de date spécifiques aux paramètres régionaux.
 
-5. **Où puis-je trouver plus de ressources sur Aspose.Cells ?**
-   - Visitez le [documentation officielle](https://reference.aspose.com/cells/net/) pour des guides complets et des références API.
+**Existe-t-il une limite au nombre de classeurs que je peux traiter à la fois ?**  
+Le traitement de grands nombres doit être géré via des techniques de traitement par lots et d'optimisation de la mémoire.
+
+**Où puis-je trouver plus de ressources sur Aspose.Cells ?**  
+Visitez le [documentation officielle](https://reference.aspose.com/cells/net/) pour des guides complets et des références API.

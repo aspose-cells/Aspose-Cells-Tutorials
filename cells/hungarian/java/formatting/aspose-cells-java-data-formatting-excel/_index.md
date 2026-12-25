@@ -148,16 +148,20 @@ Most már megtanultad, hogyan alkalmazhatsz szám- és egyéni dátumformátumok
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells Java-hoz?**
-   - Egy könyvtár Excel fájlok programozott kezeléséhez Java nyelven.
-2. **Hogyan tudok több sort ugyanazzal a stílussal formázni?**
-   - Végigmegyünk minden soron, és alkalmazzuk a stílust a `applyStyle` módszer.
-3. **Használhatom ezt a könyvtárat licenc vásárlása nélkül?**
-   - Igen, ingyenes próbaverzióval felfedezheted a funkcióit.
-4. **Lehetséges egyszerre teljes munkalapokat formázni?**
-   - Bár nem támogatott közvetlenül teljes munkalapokon, a stílusok hatékonyan alkalmazhatók sorokra vagy oszlopokra.
-5. **Milyen rendszerkövetelmények szükségesek az Aspose.Cells használatához?**
-   - Kompatibilis Java környezet (JDK 8+) és egy IDE, mint például az IntelliJ IDEA vagy az Eclipse.
+**Mi az Aspose.Cells Java-hoz?**  
+Egy könyvtár Excel fájlok programozott kezeléséhez Java nyelven.
+
+**Hogyan tudok több sort ugyanazzal a stílussal formázni?**  
+Végigmegyünk minden soron, és alkalmazzuk a stílust a `applyStyle` módszer.
+
+**Használhatom ezt a könyvtárat licenc vásárlása nélkül?**  
+Igen, ingyenes próbaverzióval felfedezheted a funkcióit.
+
+**Lehetséges egyszerre teljes munkalapokat formázni?**  
+Bár nem támogatott közvetlenül teljes munkalapokon, a stílusok hatékonyan alkalmazhatók sorokra vagy oszlopokra.
+
+**Milyen rendszerkövetelmények szükségesek az Aspose.Cells használatához?**  
+Kompatibilis Java környezet (JDK 8+) és egy IDE, mint például az IntelliJ IDEA vagy az Eclipse.
 
 ## Erőforrás
 

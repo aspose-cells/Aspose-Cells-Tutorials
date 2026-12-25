@@ -178,16 +178,20 @@ Bạn đã sẵn sàng nâng cao kỹ năng xử lý Java Excel của mình chư
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Cells dành cho Java là gì?**
-   - Một thư viện mạnh mẽ để quản lý các tệp Excel theo chương trình, cung cấp các tính năng mở rộng để xử lý tệp và quản lý dữ liệu.
-2. **Làm thế nào để xử lý các tệp Excel lớn bằng Aspose.Cells?**
-   - Sử dụng các kỹ thuật tải có chọn lọc để tập trung vào các trang tính hoặc ô cụ thể, tối ưu hóa việc sử dụng bộ nhớ.
-3. **Aspose.Cells có thể tích hợp với các hệ thống phần mềm khác không?**
-   - Có, nó có thể được tích hợp với cơ sở dữ liệu, ứng dụng web và công cụ trực quan hóa dữ liệu để nâng cao chức năng.
-4. **Một số vấn đề thường gặp khi sử dụng Aspose.Cells là gì?**
-   - Các vấn đề thường gặp bao gồm đường dẫn tệp hoặc định dạng không chính xác; hãy đảm bảo cấu hình của bạn khớp với thông số kỹ thuật của sổ làm việc.
-5. **Tôi có thể tìm thêm tài nguyên về Aspose.Cells ở đâu?**
-   - Thăm nom [Tài liệu Aspose](https://reference.aspose.com/cells/java/) để biết hướng dẫn chi tiết và ví dụ.
+**Aspose.Cells dành cho Java là gì?**  
+Một thư viện mạnh mẽ để quản lý các tệp Excel theo chương trình, cung cấp các tính năng mở rộng để xử lý tệp và quản lý dữ liệu.
+
+**Làm thế nào để xử lý các tệp Excel lớn bằng Aspose.Cells?**  
+Sử dụng các kỹ thuật tải có chọn lọc để tập trung vào các trang tính hoặc ô cụ thể, tối ưu hóa việc sử dụng bộ nhớ.
+
+**Aspose.Cells có thể tích hợp với các hệ thống phần mềm khác không?**  
+Có, nó có thể được tích hợp với cơ sở dữ liệu, ứng dụng web và công cụ trực quan hóa dữ liệu để nâng cao chức năng.
+
+**Một số vấn đề thường gặp khi sử dụng Aspose.Cells là gì?**  
+Các vấn đề thường gặp bao gồm đường dẫn tệp hoặc định dạng không chính xác; hãy đảm bảo cấu hình của bạn khớp với thông số kỹ thuật của sổ làm việc.
+
+**Tôi có thể tìm thêm tài nguyên về Aspose.Cells ở đâu?**  
+Thăm nom [Tài liệu Aspose](https://reference.aspose.com/cells/java/) để biết hướng dẫn chi tiết và ví dụ.
 
 ## Tài nguyên
 - **Tài liệu**: [Tìm hiểu thêm](https://reference.aspose.com/cells/java/)

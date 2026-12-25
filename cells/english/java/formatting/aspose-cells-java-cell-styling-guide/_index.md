@@ -124,16 +124,22 @@ This section demonstrates how to style a cell using various styling options.
 By following this guide, you now have the tools to efficiently style cells in Excel files using Aspose.Cells for Java. This not only enhances your data presentation but also saves time compared to manual adjustments. Explore more features of Aspose.Cells by visiting their [documentation](https://reference.aspose.com/cells/java/).
 Ready to start styling your Excel sheets? Give it a try and explore the possibilities!
 ## FAQ Section
-1. **How do I set custom fonts in cells?**
-   - Use `Font` class methods like `setFontName()` and `setBold()`.
-2. **Can I apply styles conditionally based on cell values?**
-   - Yes, use Java logic to determine conditions before applying styles.
-3. **What if my workbook contains multiple sheets?**
-   - Access them using the `getWorksheets().get(index)` method.
-4. **How do I handle large Excel files efficiently?**
-   - Process data in chunks and optimize memory usage with Aspose's streaming features.
-5. **Where can I find additional styling options?**
-   - Consult the [Aspose.Cells for Java documentation](https://reference.aspose.com/cells/java/).
+
+**How do I set custom fonts in cells?**  
+Use `Font` class methods like `setFontName()` and `setBold()`.
+
+**Can I apply styles conditionally based on cell values?**  
+Yes, use Java logic to determine conditions before applying styles.
+
+**What if my workbook contains multiple sheets?**  
+Access them using the `getWorksheets().get(index)` method.
+
+**How do I handle large Excel files efficiently?**  
+Process data in chunks and optimize memory usage with Aspose's streaming features.
+
+**Where can I find additional styling options?**  
+Consult the [Aspose.Cells for Java documentation](https://reference.aspose.com/cells/java/).
+
 ## Resources
 - [Documentation](https://reference.aspose.com/cells/java/)
 - [Download Library](https://releases.aspose.com/cells/java/)

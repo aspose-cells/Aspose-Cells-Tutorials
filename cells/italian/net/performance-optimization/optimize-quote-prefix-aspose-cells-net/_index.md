@@ -149,16 +149,20 @@ Si consiglia di sperimentare altre proprietà di stile ed esplorare le possibili
 
 ## Sezione FAQ
 
-1. **Cos'è il prefisso di virgolette nei fogli di calcolo?**
-   - Il prefisso virgoletta viene utilizzato per racchiudere il testo tra virgolette, influenzando il modo in cui i dati vengono interpretati da applicazioni come Excel.
-2. **Posso applicare più stili contemporaneamente utilizzando Aspose.Cells?**
-   - Sì, usa `StyleFlag` per controllare quali proprietà di stile vengono applicate durante gli aggiornamenti.
-3. **Come posso gestire la memoria quando lavoro con fogli di calcolo di grandi dimensioni in .NET?**
-   - Dopo l'uso, smaltire correttamente gli oggetti della cartella di lavoro e del foglio di lavoro per liberare risorse.
-4. **Dove posso trovare altri esempi di utilizzo di Aspose.Cells per la formattazione avanzata?**
-   - IL [Documentazione di Aspose](https://reference.aspose.com/cells/net/) fornisce guide dettagliate ed esempi di codice.
-5. **Quali sono i vantaggi dell'utilizzo di una licenza temporanea per Aspose.Cells?**
-   - Una licenza temporanea ti consente di valutare tutte le funzionalità senza limitazioni, aiutandoti nella decisione di acquisto.
+**Cos'è il prefisso di virgolette nei fogli di calcolo?**  
+Il prefisso virgoletta viene utilizzato per racchiudere il testo tra virgolette, influenzando il modo in cui i dati vengono interpretati da applicazioni come Excel.
+
+**Posso applicare più stili contemporaneamente utilizzando Aspose.Cells?**  
+Sì, usa `StyleFlag` per controllare quali proprietà di stile vengono applicate durante gli aggiornamenti.
+
+**Come posso gestire la memoria quando lavoro con fogli di calcolo di grandi dimensioni in .NET?**  
+Dopo l'uso, smaltire correttamente gli oggetti della cartella di lavoro e del foglio di lavoro per liberare risorse.
+
+**Dove posso trovare altri esempi di utilizzo di Aspose.Cells per la formattazione avanzata?**  
+IL [Documentazione di Aspose](https://reference.aspose.com/cells/net/) fornisce guide dettagliate ed esempi di codice.
+
+**Quali sono i vantaggi dell'utilizzo di una licenza temporanea per Aspose.Cells?**  
+Una licenza temporanea ti consente di valutare tutte le funzionalità senza limitazioni, aiutandoti nella decisione di acquisto.
 
 ## Risorse
 - [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/net/)

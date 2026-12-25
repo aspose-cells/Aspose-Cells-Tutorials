@@ -128,16 +128,21 @@ Al configurar el modo de cálculo de fórmulas de su libro de Excel en manual co
 **Próximos pasos**:Experimente con diferentes libros de trabajo y explore características adicionales de Aspose.Cells para optimizar aún más sus proyectos de automatización de Excel.
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.Cells para .NET?**
-   - Es una biblioteca sólida que permite a los desarrolladores crear, manipular y convertir archivos de Excel mediante programación sin necesidad de tener instalado Microsoft Office.
-2. **¿Cómo mejora el rendimiento la configuración del cálculo manual?**
-   - Al evitar los recálculos automáticos en cada cambio, reduce el tiempo de procesamiento y mejora la eficiencia.
-3. **¿Puedo volver a los cálculos automáticos si es necesario?**
-   - Sí, puedes configurar el `CalculationMode` propiedad de vuelta a `Automatic`.
-4. **¿Aspose.Cells es de uso gratuito?**
-   - Hay una versión de prueba disponible. Para disfrutar de todas las funciones, se requiere una licencia.
-5. **¿Dónde puedo encontrar más recursos sobre el uso de Aspose.Cells para .NET?**
-   - Visita el [Documentación de Aspose](https://reference.aspose.com/cells/net/) y explore otros enlaces proporcionados en esta guía para obtener soporte adicional y descargas.
+
+**¿Qué es Aspose.Cells para .NET?**  
+Es una biblioteca sólida que permite a los desarrolladores crear, manipular y convertir archivos de Excel mediante programación sin necesidad de tener instalado Microsoft Office.
+
+**¿Cómo mejora el rendimiento la configuración del cálculo manual?**  
+Al evitar los recálculos automáticos en cada cambio, reduce el tiempo de procesamiento y mejora la eficiencia.
+
+**¿Puedo volver a los cálculos automáticos si es necesario?**  
+Sí, puedes configurar el `CalculationMode` propiedad de vuelta a `Automatic`.
+
+**¿Aspose.Cells es de uso gratuito?**  
+Hay una versión de prueba disponible. Para disfrutar de todas las funciones, se requiere una licencia.
+
+**¿Dónde puedo encontrar más recursos sobre el uso de Aspose.Cells para .NET?**  
+Visita el [Documentación de Aspose](https://reference.aspose.com/cells/net/) y explore otros enlaces proporcionados en esta guía para obtener soporte adicional y descargas.
 
 ## Recursos
 - [Documentación de Aspose.Cells](https://reference.aspose.com/cells/net/)

@@ -141,20 +141,20 @@ Console.WriteLine("RenderUnicodeInOutput executed successfully.");
 
 ## 常見問題部分
 
-1. **如何確保所有 Unicode 字元都正確呈現？**
-   - 驗證來源 Excel 檔案中的編碼並使用最新版本的 Aspose.Cells。
+**如何確保所有 Unicode 字元都正確呈現？**  
+驗證來源 Excel 檔案中的編碼並使用最新版本的 Aspose.Cells。
 
-2. **Aspose.Cells 能有效處理大型檔案嗎？**
-   - 是的，但請考慮按照上述方法優化記憶體使用以獲得最佳效能。
+**Aspose.Cells 能有效處理大型檔案嗎？**  
+是的，但請考慮按照上述方法優化記憶體使用以獲得最佳效能。
 
-3. **使用 Aspose.Cells for .NET 是否需要許可證？**
-   - 建議獲得許可證以實現不受限制的全部功能；但是，可以獲得免費試用或臨時許可證。
+**使用 Aspose.Cells for .NET 是否需要許可證？**  
+建議獲得許可證以實現不受限制的全部功能；但是，可以獲得免費試用或臨時許可證。
 
-4. **我可以將 Aspose.Cells 與其他系統（如 CRM 或 ERP）整合嗎？**
-   - 絕對地！它提供了無縫集成的可能性。
+**我可以將 Aspose.Cells 與其他系統（如 CRM 或 ERP）整合嗎？**  
+絕對地！它提供了無縫集成的可能性。
 
-5. **如果我的 Unicode 字元沒有出現在 PDF 輸出中，我該怎麼辦？**
-   - 檢查 Excel 檔案中的編碼問題並確保 Aspose.Cells 庫是最新的。
+**如果我的 Unicode 字元沒有出現在 PDF 輸出中，我該怎麼辦？**  
+檢查 Excel 檔案中的編碼問題並確保 Aspose.Cells 庫是最新的。
 
 ## 資源
 - [Aspose.Cells文檔](https://reference.aspose.com/cells/net/)

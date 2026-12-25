@@ -138,16 +138,21 @@ Genom att följa den här guiden har du lärt dig hur du effektivt använder Asp
 Redo att ta nästa steg? Utforska fler funktioner i Aspose.Cells och integrera dem i dina projekt!
 
 ## FAQ-sektion
-1. **Hur installerar jag Aspose.Cells för Java i en miljö som inte är Maven?**
-   - Du kan ladda ner JAR-filerna direkt från Asposes webbplats och lägga till dem i projektets klassväg.
-2. **Kan jag använda Aspose.Cells med andra programmeringsspråk?**
-   - Ja, Aspose erbjuder bibliotek för .NET, C++, Android och mer. Kontrollera deras dokumentation för mer information.
-3. **Vilka är begränsningarna med en gratis provlicens?**
-   - Kostnadsfria testversioner har ofta utvärderingsvattenstämplar på dokument eller ett begränsat antal bearbetade dokumentsidor.
-4. **Hur hanterar jag stora Excel-filer utan att minnet tar slut?**
-   - Använd effektiva datastrukturer och frigör regelbundet oanvända resurser för att effektivt hantera Javas heap-utrymme.
-5. **Finns det stöd för äldre versioner av Excel-filer (t.ex. .xls)?**
-   - Ja, Aspose.Cells stöder olika format, inklusive äldre format som .xls.
+
+**Hur installerar jag Aspose.Cells för Java i en miljö som inte är Maven?**  
+Du kan ladda ner JAR-filerna direkt från Asposes webbplats och lägga till dem i projektets klassväg.
+
+**Kan jag använda Aspose.Cells med andra programmeringsspråk?**  
+Ja, Aspose erbjuder bibliotek för .NET, C++, Android och mer. Kontrollera deras dokumentation för mer information.
+
+**Vilka är begränsningarna med en gratis provlicens?**  
+Kostnadsfria testversioner har ofta utvärderingsvattenstämplar på dokument eller ett begränsat antal bearbetade dokumentsidor.
+
+**Hur hanterar jag stora Excel-filer utan att minnet tar slut?**  
+Använd effektiva datastrukturer och frigör regelbundet oanvända resurser för att effektivt hantera Javas heap-utrymme.
+
+**Finns det stöd för äldre versioner av Excel-filer (t.ex. .xls)?**  
+Ja, Aspose.Cells stöder olika format, inklusive äldre format som .xls.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/cells/java/)

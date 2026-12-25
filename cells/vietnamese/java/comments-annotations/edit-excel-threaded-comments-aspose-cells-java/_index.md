@@ -135,16 +135,20 @@ Nếu bạn thấy hướng dẫn này hữu ích, hãy thử áp dụng các k�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Cells là gì?**
-   - Một thư viện để quản lý các tập tin Excel theo chương trình.
-2. **Tôi phải xử lý lỗi khi chỉnh sửa bình luận như thế nào?**
-   - Đảm bảo đường dẫn tệp của bạn là chính xác và bảng tính/chỉ mục tồn tại.
-3. **Tôi có thể sử dụng Aspose.Cells mà không cần giấy phép không?**
-   - Có, nhưng có giới hạn. Hãy cân nhắc việc xin giấy phép tạm thời hoặc đầy đủ cho các tính năng mở rộng.
-4. **Có thể chỉnh sửa các phần tử Excel khác bằng Aspose.Cells không?**
-   - Chắc chắn rồi! Aspose.Cells hỗ trợ thao tác toàn diện nhiều thành phần khác nhau của Excel.
-5. **Thực hành tốt nhất để quản lý bộ nhớ với Aspose.Cells là gì?**
-   - Phân bổ bộ nhớ JVM phù hợp và xử lý sổ làm việc hiệu quả.
+**Aspose.Cells là gì?**  
+Một thư viện để quản lý các tập tin Excel theo chương trình.
+
+**Tôi phải xử lý lỗi khi chỉnh sửa bình luận như thế nào?**  
+Đảm bảo đường dẫn tệp của bạn là chính xác và bảng tính/chỉ mục tồn tại.
+
+**Tôi có thể sử dụng Aspose.Cells mà không cần giấy phép không?**  
+Có, nhưng có giới hạn. Hãy cân nhắc việc xin giấy phép tạm thời hoặc đầy đủ cho các tính năng mở rộng.
+
+**Có thể chỉnh sửa các phần tử Excel khác bằng Aspose.Cells không?**  
+Chắc chắn rồi! Aspose.Cells hỗ trợ thao tác toàn diện nhiều thành phần khác nhau của Excel.
+
+**Thực hành tốt nhất để quản lý bộ nhớ với Aspose.Cells là gì?**  
+Phân bổ bộ nhớ JVM phù hợp và xử lý sổ làm việc hiệu quả.
 
 ## Tài nguyên
 

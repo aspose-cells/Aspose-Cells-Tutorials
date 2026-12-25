@@ -167,16 +167,21 @@ Büyük veri kümeleriyle uğraşırken performansı optimize etmek hayati önem
 Aspose.Cells for Java kullanarak bir Excel çalışma kitabını başlatma, bir çalışma sayfası ekleme ve hücre stillerini özelleştirme sürecini başarıyla tamamladınız. Bu kitaplık, Microsoft Office'e ihtiyaç duymadan doğrudan Java uygulamalarınızdan gelişmiş elektronik tablo düzenlemeleri yapmanızı sağlar. Daha fazla bilgi edinmek için [Aspose belgeleri](https://reference.aspose.com/cells/java/) Daha fazla özellik için.
 
 ## SSS Bölümü
-1. **Aspose.Cells'i diğer programlama dilleriyle birlikte kullanabilir miyim?**
-   Evet, .NET, C++, Python ve daha fazlası için mevcuttur.
-2. **Aspose.Cells for Java'yı üretimde kullanmak için lisans gerekiyor mu?**
-   Değerlendirme sınırlaması olmayan ticari uygulamalar için satın alınmış lisans gereklidir.
-3. **Mevcut Excel dosyalarını Aspose.Cells ile değiştirebilir miyim?**
-   Kesinlikle! Yeni dosyalar oluşturduğunuz gibi mevcut dosyaları da açabilir ve düzenleyebilirsiniz.
-4. **Aspose.Cells tüm Excel formatlarını destekliyor mu?**
-   Evet, XLS, XLSX, CSV ve daha fazlasını destekler ve sorunsuz dosya dönüşümlerine olanak tanır.
-5. **Aspose.Cells ile büyük veri kümelerini nasıl işlerim?**
-   Büyük dosyaları verimli bir şekilde işlemek için akış yöntemlerini kullanın ve bellek yönetimini optimize edin.
+
+**Aspose.Cells'i diğer programlama dilleriyle birlikte kullanabilir miyim?**  
+Evet, .NET, C++, Python ve daha fazlası için mevcuttur.
+
+**Aspose.Cells for Java'yı üretimde kullanmak için lisans gerekiyor mu?**  
+Değerlendirme sınırlaması olmayan ticari uygulamalar için satın alınmış lisans gereklidir.
+
+**Mevcut Excel dosyalarını Aspose.Cells ile değiştirebilir miyim?**  
+Kesinlikle! Yeni dosyalar oluşturduğunuz gibi mevcut dosyaları da açabilir ve düzenleyebilirsiniz.
+
+**Aspose.Cells tüm Excel formatlarını destekliyor mu?**  
+Evet, XLS, XLSX, CSV ve daha fazlasını destekler ve sorunsuz dosya dönüşümlerine olanak tanır.
+
+**Aspose.Cells ile büyük veri kümelerini nasıl işlerim?**  
+Büyük dosyaları verimli bir şekilde işlemek için akış yöntemlerini kullanın ve bellek yönetimini optimize edin.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/java/)

@@ -140,20 +140,20 @@ workbook.Save(outputDir + "outputApplyingSubtotalChangeSummaryDirection.xlsx");
 
 ## 常見問題部分
 
-1. **如何安裝 Aspose.Cells for .NET？** 
-   使用 .NET CLI 或套件管理器，如設定部分所示。
+**如何安裝 Aspose.Cells for .NET？**  
+使用 .NET CLI 或套件管理器，如設定部分所示。
 
-2. **我可以一次將小計套用到多個列嗎？**
-   是的，在 `Subtotal` 方法的數組參數。
+**我可以一次將小計套用到多個列嗎？**  
+是的，在 `Subtotal` 方法的數組參數。
 
-3. **如果我的小計計算不正確怎麼辦？**
-   仔細檢查單元格範圍和合併函數設定的準確性。
+**如果我的小計計算不正確怎麼辦？**  
+仔細檢查單元格範圍和合併函數設定的準確性。
 
-4. **如何取得臨時執照？**
-   訪問 [Aspose 的臨時許可證頁面](https://purchase.aspose.com/temporary-license/) 請求一個。
+**如何取得臨時執照？**  
+訪問 [Aspose 的臨時許可證頁面](https://purchase.aspose.com/temporary-license/) 請求一個。
 
-5. **在哪裡可以找到更多 Aspose.Cells 功能的範例？**
-   這 [官方文件和論壇](https://forum.aspose.com/c/cells/9) 是進一步探索的極佳資源。
+**在哪裡可以找到更多 Aspose.Cells 功能的範例？**  
+這 [官方文件和論壇](https://forum.aspose.com/c/cells/9) 是進一步探索的極佳資源。
 
 ## 資源
 - **文件**： [Aspose.Cells for .NET文檔](https://reference.aspose.com/cells/net/)

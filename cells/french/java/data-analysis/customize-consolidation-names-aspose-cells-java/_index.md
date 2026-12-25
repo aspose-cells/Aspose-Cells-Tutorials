@@ -156,20 +156,20 @@ Essayez-le et voyez comment les noms de consolidation personnalisés peuvent am�
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Cells ?**  
-   Aspose.Cells est une bibliothèque puissante qui permet aux développeurs de travailler avec des fichiers Excel par programmation sans avoir besoin d'installer Microsoft Office.
+**Qu'est-ce qu'Aspose.Cells ?**  
+Aspose.Cells est une bibliothèque puissante qui permet aux développeurs de travailler avec des fichiers Excel par programmation sans avoir besoin d'installer Microsoft Office.
 
-2. **Puis-je personnaliser d’autres noms de fonctions ?**  
-   Oui, vous pouvez prolonger le `GlobalizationSettings` classe supplémentaire pour personnaliser des fonctions supplémentaires selon les besoins.
+**Puis-je personnaliser d’autres noms de fonctions ?**  
+Oui, vous pouvez prolonger le `GlobalizationSettings` classe supplémentaire pour personnaliser des fonctions supplémentaires selon les besoins.
 
-3. **Comment gérer efficacement de grands ensembles de données ?**  
-   Surveillez l’utilisation de la mémoire et ajustez les paramètres JVM pour des performances optimales lors du traitement de fichiers Excel volumineux.
+**Comment gérer efficacement de grands ensembles de données ?**  
+Surveillez l’utilisation de la mémoire et ajustez les paramètres JVM pour des performances optimales lors du traitement de fichiers Excel volumineux.
 
-4. **Existe-t-il une limite à la personnalisation des noms dans Aspose.Cells ?**  
-   Les personnalisations sont soumises aux méthodes disponibles dans `GlobalizationSettings`Vérifiez toujours la dernière documentation pour les mises à jour.
+**Existe-t-il une limite à la personnalisation des noms dans Aspose.Cells ?**  
+Les personnalisations sont soumises aux méthodes disponibles dans `GlobalizationSettings`Vérifiez toujours la dernière documentation pour les mises à jour.
 
-5. **Que faire si mon permis ne s’applique pas immédiatement ?**  
-   Assurez-vous que votre fichier de licence est correctement localisé et accessible par l'environnement d'exécution de votre application.
+**Que faire si mon permis ne s’applique pas immédiatement ?**  
+Assurez-vous que votre fichier de licence est correctement localisé et accessible par l'environnement d'exécution de votre application.
 
 ## Ressources
 

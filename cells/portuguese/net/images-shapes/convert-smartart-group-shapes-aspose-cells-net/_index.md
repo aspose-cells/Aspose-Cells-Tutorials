@@ -130,16 +130,21 @@ Agora você aprendeu com sucesso a identificar e converter formas SmartArt em fo
 Experimente implementar essas técnicas em seus projetos e veja como elas otimizam seu fluxo de trabalho!
 
 ## Seção de perguntas frequentes
-1. **Como instalo o Aspose.Cells para .NET?**
-   - Use o Gerenciador de Pacotes NuGet ou o .NET CLI, conforme mostrado acima.
-2. **Posso converter várias formas SmartArt de uma só vez?**
-   - Sim, faça um loop através do `Worksheet.Shapes` coleção para processar cada forma individualmente.
-3. **O que é uma Forma de Grupo no Excel?**
-   - Uma Forma de Grupo permite que você trate vários elementos como uma unidade para facilitar a manipulação.
-4. **Como posso aplicar estilos às formas de grupo convertidas?**
-   - Use os métodos de estilo do Aspose.Cells pós-conversão para personalizar as aparências.
-5. **Há suporte caso eu encontre problemas?**
-   - Sim, visite o [Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9) para assistência.
+
+**Como instalo o Aspose.Cells para .NET?**  
+Use o Gerenciador de Pacotes NuGet ou o .NET CLI, conforme mostrado acima.
+
+**Posso converter várias formas SmartArt de uma só vez?**  
+Sim, faça um loop através do `Worksheet.Shapes` coleção para processar cada forma individualmente.
+
+**O que é uma Forma de Grupo no Excel?**  
+Uma Forma de Grupo permite que você trate vários elementos como uma unidade para facilitar a manipulação.
+
+**Como posso aplicar estilos às formas de grupo convertidas?**  
+Use os métodos de estilo do Aspose.Cells pós-conversão para personalizar as aparências.
+
+**Há suporte caso eu encontre problemas?**  
+Sim, visite o [Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9) para assistência.
 
 ## Recursos
 - Documentação: [Referência Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

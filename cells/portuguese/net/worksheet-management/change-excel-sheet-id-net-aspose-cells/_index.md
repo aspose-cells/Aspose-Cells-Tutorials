@@ -109,20 +109,21 @@ Neste tutorial, você aprendeu a usar o Aspose.Cells para .NET para alterar IDs 
 Pronto para dar o próximo passo? Implemente essas técnicas em seus aplicativos!
 
 ## Seção de perguntas frequentes
-1. **O que é TabId no Excel?**
-   - `TabId` é um identificador exclusivo atribuído a cada planilha, facilitando referências consistentes em diferentes ambientes.
 
-2. **Posso alterar TabIds para várias planilhas de uma só vez?**
-   - Sim, itere sobre a coleção de planilhas e modifique cada uma `TabId` conforme necessário.
+**O que é TabId no Excel?**  
+`TabId` é um identificador exclusivo atribuído a cada planilha, facilitando referências consistentes em diferentes ambientes.
 
-3. **Existe um limite para quantas vezes posso alterar o ID de uma planilha?**
-   - Não há limite rígido, mas garanta que os IDs permaneçam exclusivos na pasta de trabalho para evitar conflitos.
+**Posso alterar TabIds para várias planilhas de uma só vez?**  
+Sim, itere sobre a coleção de planilhas e modifique cada uma `TabId` conforme necessário.
 
-4. **E se eu encontrar um erro ao alterar TabIds?**
-   - Verifique se há valores inválidos ou problemas no caminho do arquivo e certifique-se de que seu ambiente esteja configurado corretamente com as dependências necessárias.
+**Existe um limite para quantas vezes posso alterar o ID de uma planilha?**  
+Não há limite rígido, mas garanta que os IDs permaneçam exclusivos na pasta de trabalho para evitar conflitos.
 
-5. **Como posso lidar com arquivos grandes do Excel de forma eficiente com o Aspose.Cells?**
-   - Utilize métodos de eficiência de memória fornecidos pelo Aspose.Cells e evite abrir várias pastas de trabalho simultaneamente.
+**E se eu encontrar um erro ao alterar TabIds?**  
+Verifique se há valores inválidos ou problemas no caminho do arquivo e certifique-se de que seu ambiente esteja configurado corretamente com as dependências necessárias.
+
+**Como posso lidar com arquivos grandes do Excel de forma eficiente com o Aspose.Cells?**  
+Utilize métodos de eficiência de memória fornecidos pelo Aspose.Cells e evite abrir várias pastas de trabalho simultaneamente.
 
 ## Recursos
 - [Documentação do Aspose.Cells](https://reference.aspose.com/cells/net/)

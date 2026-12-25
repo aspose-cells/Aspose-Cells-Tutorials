@@ -136,16 +136,21 @@ Por meio deste guia, você obteve insights valiosos sobre como otimizar gráfico
 Os próximos passos incluem explorar funcionalidades mais avançadas do Aspose.Cells ou integrar esta solução com outros sistemas empresariais para aprimorar os recursos de visualização de dados.
 
 ## Seção de perguntas frequentes
-1. **O que é Aspose.Cells .NET?**
-   - Uma biblioteca poderosa para gerenciar e manipular arquivos do Excel em aplicativos .NET, oferecendo recursos abrangentes além das operações básicas do Excel.
-2. **Posso redimensionar gráficos dinamicamente com base no tamanho do conteúdo?**
-   - Sim, você pode configurar elementos do gráfico, como rótulos de dados, para ajustar o conteúdo dinamicamente usando o `IsResizeShapeToFitText` propriedade.
-3. **Como lidar com grandes conjuntos de dados com o Aspose.Cells?**
-   - Considere processar dados em blocos e utilizar estruturas de dados eficientes para gerenciar o uso de memória de forma eficaz.
-4. **Há limitações ao salvar pastas de trabalho com gráficos otimizados?**
-   - Certifique-se de que seu diretório de saída tenha as permissões de gravação necessárias; caso contrário, você poderá encontrar problemas de acesso ao arquivo.
-5. **Quais opções de suporte estão disponíveis se eu enfrentar desafios?**
-   - A Aspose fornece documentação abrangente e um fórum comunitário de suporte para solução de problemas ([Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9)).
+
+**O que é Aspose.Cells .NET?**  
+Uma biblioteca poderosa para gerenciar e manipular arquivos do Excel em aplicativos .NET, oferecendo recursos abrangentes além das operações básicas do Excel.
+
+**Posso redimensionar gráficos dinamicamente com base no tamanho do conteúdo?**  
+Sim, você pode configurar elementos do gráfico, como rótulos de dados, para ajustar o conteúdo dinamicamente usando o `IsResizeShapeToFitText` propriedade.
+
+**Como lidar com grandes conjuntos de dados com o Aspose.Cells?**  
+Considere processar dados em blocos e utilizar estruturas de dados eficientes para gerenciar o uso de memória de forma eficaz.
+
+**Há limitações ao salvar pastas de trabalho com gráficos otimizados?**  
+Certifique-se de que seu diretório de saída tenha as permissões de gravação necessárias; caso contrário, você poderá encontrar problemas de acesso ao arquivo.
+
+**Quais opções de suporte estão disponíveis se eu enfrentar desafios?**  
+A Aspose fornece documentação abrangente e um fórum comunitário de suporte para solução de problemas ([Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9)).
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/cells/net/)

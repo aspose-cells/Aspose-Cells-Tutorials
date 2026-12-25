@@ -180,20 +180,20 @@ Vi invitiamo a provare a implementare la soluzione discussa qui nei vostri proge
 
 ## Sezione FAQ
 
-1. **Qual è la versione minima di Java richiesta per Aspose.Cells?**  
-   - Si consiglia Java 8 o versione successiva.
+**Qual è la versione minima di Java richiesta per Aspose.Cells?**  
+Si consiglia Java 8 o versione successiva.
 
-2. **Posso ordinare i dati su più colonne?**  
-   - Sì, aggiungendo chiavi aggiuntive al selezionatore con `sorter.addKey()`.
+**Posso ordinare i dati su più colonne?**  
+Sì, aggiungendo chiavi aggiuntive al selezionatore con `sorter.addKey()`.
 
-3. **Come posso gestire in modo efficiente file Excel di grandi dimensioni?**  
-   - Utilizza le funzionalità di streaming di Aspose.Cells e gestisci con attenzione l'utilizzo della memoria.
+**Come posso gestire in modo efficiente file Excel di grandi dimensioni?**  
+Utilizza le funzionalità di streaming di Aspose.Cells e gestisci con attenzione l'utilizzo della memoria.
 
-4. **È possibile eseguire operazioni di ordinamento su dati provenienti da fonti esterne?**  
-   - Assolutamente sì, caricando o importando prima i dati esterni in una cartella di lavoro.
+**È possibile eseguire operazioni di ordinamento su dati provenienti da fonti esterne?**  
+Assolutamente sì, caricando o importando prima i dati esterni in una cartella di lavoro.
 
-5. **Quali sono alcuni errori comuni quando si utilizza Aspose.Cells per Java?**  
-   - Problemi comuni includono errori nel percorso dei file e riferimenti di cella errati. Assicurarsi che i percorsi siano corretti e che gli intervalli siano definiti con precisione.
+**Quali sono alcuni errori comuni quando si utilizza Aspose.Cells per Java?**  
+Problemi comuni includono errori nel percorso dei file e riferimenti di cella errati. Assicurarsi che i percorsi siano corretti e che gli intervalli siano definiti con precisione.
 
 ## Risorse
 

@@ -121,16 +121,21 @@ A teljesítmény optimalizálása érdekében:
 Anda kini siap untuk memperluas kemampuan Excel menggunakan Aspose.Cells untuk mendaftarkan dan memanggil UDF dari add-in. Jelajahi fitur yang lebih canggih seperti pemformatan bersyarat atau impor/ekspor data dengan Aspose.Cells untuk penyempurnaan lebih lanjut.
 
 ## GYIK szekció
-1. **Bagaimana cara menangani kesalahan pada UDF saya?**
-   - Terapkan penanganan kesalahan dalam fungsi itu sendiri untuk mengelola pengecualian dengan baik.
-2. **Dapatkah saya menggunakan UDF ini di berbagai versi Excel?**
-   - Ya, selama kompatibel dengan versi Excel target Anda.
-3. **Apa cara terbaik untuk men-debug UDF di Aspose.Cells?**
-   - Gunakan sel pencatatan atau keluaran dalam buku kerja Anda untuk hasil antara selama pengujian.
-4. **Bisakah saya mendaftarkan beberapa add-in sekaligus?**
-   - Ya, telepon `RegisterAddInFunction` beberapa kali dengan jalur dan nama yang berbeda.
-5. **Bagaimana cara memastikan UDF saya aman?**
-   - Ikuti praktik terbaik untuk pengkodean keamanan dalam fungsi Anda untuk mencegah kerentanan.
+
+**Bagaimana cara menangani kesalahan pada UDF saya?**  
+Terapkan penanganan kesalahan dalam fungsi itu sendiri untuk mengelola pengecualian dengan baik.
+
+**Dapatkah saya menggunakan UDF ini di berbagai versi Excel?**  
+Ya, selama kompatibel dengan versi Excel target Anda.
+
+**Apa cara terbaik untuk men-debug UDF di Aspose.Cells?**  
+Gunakan sel pencatatan atau keluaran dalam buku kerja Anda untuk hasil antara selama pengujian.
+
+**Bisakah saya mendaftarkan beberapa add-in sekaligus?**  
+Ya, telepon `RegisterAddInFunction` beberapa kali dengan jalur dan nama yang berbeda.
+
+**Bagaimana cara memastikan UDF saya aman?**  
+Ikuti praktik terbaik untuk pengkodean keamanan dalam fungsi Anda untuk mencegah kerentanan.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

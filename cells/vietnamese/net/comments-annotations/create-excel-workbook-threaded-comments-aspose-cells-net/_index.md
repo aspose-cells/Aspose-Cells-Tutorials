@@ -120,16 +120,20 @@ Trong suốt hướng dẫn này, bạn đã học cách tạo sổ làm việc 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi có thể sử dụng Aspose.Cells mà không cần giấy phép không?**
-   - Có, nhưng có một số hạn chế. Hãy cân nhắc việc xin giấy phép tạm thời hoặc đầy đủ để có đầy đủ chức năng.
-2. **Những lợi ích chính của việc sử dụng bình luận theo chủ đề là gì?**
-   - Bình luận theo chủ đề cho phép nhiều người dùng thêm ghi chú và phản hồi vào các ô cụ thể mà không ghi đè lên nội dung nhập của nhau.
-3. **Làm thế nào để xử lý các tệp Excel lớn bằng Aspose.Cells?**
-   - Sử dụng các chiến lược quản lý bộ nhớ và xử lý theo lô để quản lý hiệu quả việc sử dụng tài nguyên.
-4. **Có giải pháp thay thế nào cho Aspose.Cells cho .NET không?**
-   - Mặc dù có nhiều thư viện khác, Aspose.Cells được biết đến với bộ tính năng mở rộng và hiệu suất mạnh mẽ.
-5. **Tôi có thể tùy chỉnh giao diện của bình luận không?**
-   - Có, bạn có thể sử dụng các tính năng bổ sung trong Aspose.Cells để định dạng và tạo kiểu cho bình luận khi cần.
+**Tôi có thể sử dụng Aspose.Cells mà không cần giấy phép không?**  
+Có, nhưng có một số hạn chế. Hãy cân nhắc việc xin giấy phép tạm thời hoặc đầy đủ để có đầy đủ chức năng.
+
+**Những lợi ích chính của việc sử dụng bình luận theo chủ đề là gì?**  
+Bình luận theo chủ đề cho phép nhiều người dùng thêm ghi chú và phản hồi vào các ô cụ thể mà không ghi đè lên nội dung nhập của nhau.
+
+**Làm thế nào để xử lý các tệp Excel lớn bằng Aspose.Cells?**  
+Sử dụng các chiến lược quản lý bộ nhớ và xử lý theo lô để quản lý hiệu quả việc sử dụng tài nguyên.
+
+**Có giải pháp thay thế nào cho Aspose.Cells cho .NET không?**  
+Mặc dù có nhiều thư viện khác, Aspose.Cells được biết đến với bộ tính năng mở rộng và hiệu suất mạnh mẽ.
+
+**Tôi có thể tùy chỉnh giao diện của bình luận không?**  
+Có, bạn có thể sử dụng các tính năng bổ sung trong Aspose.Cells để định dạng và tạo kiểu cho bình luận khi cần.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/)

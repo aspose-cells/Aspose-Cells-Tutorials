@@ -130,16 +130,21 @@ Ebben az útmutatóban megtanultad, hogyan használhatod az Aspose.Cells for .NE
 Az Aspose.Cells képességeinek további felfedezéséhez érdemes lehet belemerülni a fejlettebb funkciókba, mint például a feltételes formázás és a diagramkezelés. Próbáld ki ezeket a készségeket a következő projektedben, és figyeld meg, hogyan egyszerűsítik a munkafolyamatodat!
 
 ## GYIK szekció
-1. **Hogyan alkalmazhatok védelmet több sorra?**
-   - Használat `ApplyRowStyle` egy cikluson belül minden egyes zárolni kívánt sorhoz.
-2. **Védelmet tudok nyújtani a soroknak és oszlopoknak egyszerre?**
-   - Igen, szükség szerint kombinálja az itt bemutatott technikákat a sorok és oszlopok rögzítéséhez.
-3. **Lehetséges-e szelektíven feloldani bizonyos cellák zárolását egy zárolt sorban?**
-   - Természetesen alkalmazzon stílusokat közvetlenül az egyes cellákra, még a védett sorokon belül is.
-4. **Milyen gyakori problémák merülhetnek fel a védelem beállításakor?**
-   - Győződjön meg arról, hogy minden szükséges licenc és engedély megfelelően van beállítva; ellenkező esetben a védelem nem a várt módon fog működni.
-5. **Hogyan biztosíthatom, hogy az alkalmazásom hatékonyan kezelje a nagy Excel fájlokat az Aspose.Cells segítségével?**
-   - Használja a memóriakezelés legjobb gyakorlatait, például a nem használt objektumok azonnali megsemmisítését.
+
+**Hogyan alkalmazhatok védelmet több sorra?**  
+Használat `ApplyRowStyle` egy cikluson belül minden egyes zárolni kívánt sorhoz.
+
+**Védelmet tudok nyújtani a soroknak és oszlopoknak egyszerre?**  
+Igen, szükség szerint kombinálja az itt bemutatott technikákat a sorok és oszlopok rögzítéséhez.
+
+**Lehetséges-e szelektíven feloldani bizonyos cellák zárolását egy zárolt sorban?**  
+Természetesen alkalmazzon stílusokat közvetlenül az egyes cellákra, még a védett sorokon belül is.
+
+**Milyen gyakori problémák merülhetnek fel a védelem beállításakor?**  
+Győződjön meg arról, hogy minden szükséges licenc és engedély megfelelően van beállítva; ellenkező esetben a védelem nem a várt módon fog működni.
+
+**Hogyan biztosíthatom, hogy az alkalmazásom hatékonyan kezelje a nagy Excel fájlokat az Aspose.Cells segítségével?**  
+Használja a memóriakezelés legjobb gyakorlatait, például a nem használt objektumok azonnali megsemmisítését.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

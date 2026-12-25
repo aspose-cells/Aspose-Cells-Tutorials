@@ -162,20 +162,21 @@ Bây giờ, bạn đã hiểu rõ cách tải sổ làm việc, lặp lại qua 
 Chúng tôi khuyến khích bạn thử áp dụng các giải pháp này vào dự án của riêng bạn!
 
 ## Phần Câu hỏi thường gặp (H2)
-1. **Làm thế nào để cài đặt Aspose.Cells cho Java?**
-   - Bạn có thể thêm nó thông qua Maven hoặc Gradle như được hiển thị trong phần thiết lập.
 
-2. **Tôi có thể lặp lại nhiều trang tính không?**
-   - Có, hãy sử dụng vòng lặp để truy cập từng trang tính và áp dụng phương pháp lặp ô.
+**Làm thế nào để cài đặt Aspose.Cells cho Java?**  
+Bạn có thể thêm nó thông qua Maven hoặc Gradle như được hiển thị trong phần thiết lập.
 
-3. **Cách tốt nhất để xử lý các tệp Excel lớn là gì?**
-   - Sử dụng kỹ thuật quản lý bộ nhớ hiệu quả và phát trực tuyến.
+**Tôi có thể lặp lại nhiều trang tính không?**  
+Có, hãy sử dụng vòng lặp để truy cập từng trang tính và áp dụng phương pháp lặp ô.
 
-4. **Aspose.Cells Java có miễn phí cho mục đích thương mại không?**
-   - Có phiên bản dùng thử; bạn cần có giấy phép để sử dụng cho mục đích thương mại.
+**Cách tốt nhất để xử lý các tệp Excel lớn là gì?**  
+Sử dụng kỹ thuật quản lý bộ nhớ hiệu quả và phát trực tuyến.
 
-5. **Làm thế nào để gỡ lỗi các vấn đề lặp lại ô?**
-   - Kiểm tra định nghĩa phạm vi của bạn và đảm bảo tải sổ làm việc đúng cách.
+**Aspose.Cells Java có miễn phí cho mục đích thương mại không?**  
+Có phiên bản dùng thử; bạn cần có giấy phép để sử dụng cho mục đích thương mại.
+
+**Làm thế nào để gỡ lỗi các vấn đề lặp lại ô?**  
+Kiểm tra định nghĩa phạm vi của bạn và đảm bảo tải sổ làm việc đúng cách.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/cells/java/)

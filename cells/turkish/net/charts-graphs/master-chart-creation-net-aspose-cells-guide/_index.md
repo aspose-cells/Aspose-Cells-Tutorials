@@ -178,20 +178,20 @@ Sonraki adımlar koşullu biçimlendirme ve pivot tablolar gibi daha gelişmiş 
 
 ## SSS Bölümü
 
-1. **Aspose.Cells'i nasıl kurarım?**
-   - Kurulum bölümünde gösterildiği gibi NuGet Paket Yöneticisini veya .NET CLI'yi kullanın.
-   
-2. **Lisans olmadan Aspose.Cells'i kullanabilir miyim?**
-   - Evet, ancak sınırlamalarla. Tam işlevsellik için geçici veya ticari bir lisans edinin.
+**Aspose.Cells'i nasıl kurarım?**  
+Kurulum bölümünde gösterildiği gibi NuGet Paket Yöneticisini veya .NET CLI'yi kullanın.
 
-3. **Aspose.Cells hangi grafik türlerini destekliyor?**
-   - Sütun, Çizgi, Pasta gibi çeşitli tipler mevcuttur.
+**Lisans olmadan Aspose.Cells'i kullanabilir miyim?**  
+Evet, ancak sınırlamalarla. Tam işlevsellik için geçici veya ticari bir lisans edinin.
 
-4. **Bir grafikteki seri türünü nasıl değiştiririm?**
-   - Değiştir `Type` NSeries nesnesinin gösterildiği gibi bir özelliği.
+**Aspose.Cells hangi grafik türlerini destekliyor?**  
+Sütun, Çizgi, Pasta gibi çeşitli tipler mevcuttur.
 
-5. **Aspose.Cells için dokümanları nerede bulabilirim?**
-   - Ziyaret etmek [Aspose Belgeleri](https://reference.aspose.com/cells/net/) Ayrıntılı kılavuzlar ve örnekler için.
+**Bir grafikteki seri türünü nasıl değiştiririm?**  
+Değiştir `Type` NSeries nesnesinin gösterildiği gibi bir özelliği.
+
+**Aspose.Cells için dokümanları nerede bulabilirim?**  
+Ziyaret etmek [Aspose Belgeleri](https://reference.aspose.com/cells/net/) Ayrıntılı kılavuzlar ve örnekler için.
 
 ## Kaynaklar
 

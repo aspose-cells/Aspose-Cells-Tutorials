@@ -166,20 +166,20 @@ Ne habozzon bevezetni ezeket a megoldásokat projektjeiben, és fedezze fel az a
 
 ## GYIK szekció
 
-1. **Hogyan telepíthetem az Aspose.Cells for .NET-et?**
-   - Használja a .NET CLI-t vagy a csomagkezelőt a fent látható módon.
+**Hogyan telepíthetem az Aspose.Cells for .NET-et?**  
+Használja a .NET CLI-t vagy a csomagkezelőt a fent látható módon.
 
-2. **Milyen licencelési lehetőségek vannak az Aspose.Cells-hez?**
-   - A lehetőségek közé tartozik az ingyenes próbaverzió, az ideiglenes licenc és a hosszú távú használatra szóló vásárlás.
+**Milyen licencelési lehetőségek vannak az Aspose.Cells-hez?**  
+A lehetőségek közé tartozik az ingyenes próbaverzió, az ideiglenes licenc és a hosszú távú használatra szóló vásárlás.
 
-3. **Érvényesíthetem az adatokat más szoftverrel létrehozott Excel fájlokban?**
-   - Igen, az Aspose.Cells különféle Excel formátumokat támogat.
+**Érvényesíthetem az adatokat más szoftverrel létrehozott Excel fájlokban?**  
+Igen, az Aspose.Cells különféle Excel formátumokat támogat.
 
-4. **Lehetséges egyszerre több cella érvényességi ellenőrzését automatizálni?**
-   - Bár ez az oktatóanyag egyetlen cellára összpontosít, a logika kiterjeszthető több cella és érvényesítések kezelésére is.
+**Lehetséges egyszerre több cella érvényességi ellenőrzését automatizálni?**  
+Bár ez az oktatóanyag egyetlen cellára összpontosít, a logika kiterjeszthető több cella és érvényesítések kezelésére is.
 
-5. **Hogyan javíthatom ki az adatellenőrzés során fellépő hibákat?**
-   - Győződjön meg arról, hogy az Excel-fájljában megfelelő érvényesítési szabályok vannak beállítva, és ellenőrizze a kód logikai következetességét.
+**Hogyan javíthatom ki az adatellenőrzés során fellépő hibákat?**  
+Győződjön meg arról, hogy az Excel-fájljában megfelelő érvényesítési szabályok vannak beállítva, és ellenőrizze a kód logikai következetességét.
 
 ## Erőforrás
 

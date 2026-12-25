@@ -117,16 +117,21 @@ Workbook workbook = new Workbook(SourceDir + "/Book3.xml", loadOptions);
 立即尝试在您的项目中实施此解决方案，并解锁处理 SpreadsheetML 文件的新可能性！
 
 ## 常见问题解答部分
-1. **什么是 SpreadsheetML 文件？**
-   - 微软为基于XML的电子表格开发的文件格式，支持不同系统之间的数据交换。
-2. **我可以将 Aspose.Cells 与其他 .NET 版本一起使用吗？**
-   - 是的，它支持多种.NET框架；确保与您的项目兼容。
-3. **如何有效地处理大型 SpreadsheetML 文件？**
-   - 使用内存管理技术并分块处理文件以优化性能。
-4. **Aspose.Cells 有哪些许可选项？**
-   - 您可以根据需要选择免费试用、临时许可证或购买商业许可证。
-5. **在哪里可以找到更多资源来了解有关 Aspose.Cells 的更多信息？**
-   - 访问 [Aspose 文档](https://reference.aspose.com/cells/net/) 和他们的 [论坛](https://forum.aspose.com/c/cells/9) 以获得支持。
+
+**什么是 SpreadsheetML 文件？**  
+微软为基于XML的电子表格开发的文件格式，支持不同系统之间的数据交换。
+
+**我可以将 Aspose.Cells 与其他 .NET 版本一起使用吗？**  
+是的，它支持多种.NET框架；确保与您的项目兼容。
+
+**如何有效地处理大型 SpreadsheetML 文件？**  
+使用内存管理技术并分块处理文件以优化性能。
+
+**Aspose.Cells 有哪些许可选项？**  
+您可以根据需要选择免费试用、临时许可证或购买商业许可证。
+
+**在哪里可以找到更多资源来了解有关 Aspose.Cells 的更多信息？**  
+访问 [Aspose 文档](https://reference.aspose.com/cells/net/) 和他们的 [论坛](https://forum.aspose.com/c/cells/9) 以获得支持。
 
 ## 资源
 - **文档**： [Aspose Cells .NET 参考](https://reference.aspose.com/cells/net/)

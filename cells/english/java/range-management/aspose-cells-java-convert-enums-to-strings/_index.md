@@ -131,16 +131,21 @@ You've now learned how to display the version of Aspose.Cells for Java and conve
 - Try integrating this functionality into your projects.
 
 ## FAQ Section
-1. **What is Aspose.Cells for Java?**
-   - A comprehensive library to manage Excel files programmatically with Java.
-2. **How do I obtain a license for Aspose.Cells?**
-   - Visit [Aspose's purchase page](https://purchase.aspose.com/buy) or request a temporary license via their site.
-3. **Can I use Aspose.Cells without purchasing it?**
-   - Yes, you can start with a free trial to evaluate its features.
-4. **How do I manage memory when using Aspose.Cells?**
-   - Use `Workbook.dispose()` and load only necessary data for efficiency.
-5. **What is the purpose of converting HTML cross types to strings?**
-   - It helps in customizing how Excel content is rendered into HTML format.
+
+**What is Aspose.Cells for Java?**  
+A comprehensive library to manage Excel files programmatically with Java.
+
+**How do I obtain a license for Aspose.Cells?**  
+Visit [Aspose's purchase page](https://purchase.aspose.com/buy) or request a temporary license via their site.
+
+**Can I use Aspose.Cells without purchasing it?**  
+Yes, you can start with a free trial to evaluate its features.
+
+**How do I manage memory when using Aspose.Cells?**  
+Use `Workbook.dispose()` and load only necessary data for efficiency.
+
+**What is the purpose of converting HTML cross types to strings?**  
+It helps in customizing how Excel content is rendered into HTML format.
 
 ## Resources
 - [Aspose.Cells Documentation](https://reference.aspose.com/cells/java/)

@@ -176,16 +176,20 @@ Om uw kennis te vergroten, kunt u meer functies van Aspose.Cells verkennen of he
 
 ## FAQ-sectie
 
-1. **Hoe kan ik de schaal van een gekopieerde afbeelding bijwerken?**
-   - U kunt de `WidthScale` En `HeightScale` parameters in de `add` Methode om de grootte proportioneel te veranderen.
-2. **Kan ik meerdere afbeeldingen tegelijk kopiëren?**
-   - Ja, loop door de collectie met behulp van `getPictures().size()` en pas de kopieerlogica toe op elke afbeelding.
-3. **Wat als het werkblad niet bestaat?**
-   - Aspose.Cells genereert een uitzondering. Deze wordt afgehandeld door te controleren of het werkblad bestaat voordat er toegang toe wordt geprobeerd te krijgen.
-4. **Is er een manier om dit proces voor meerdere werkmappen te automatiseren?**
-   - Implementeer een lus die door alle bestanden in een directory itereert en deze stappen op elk bestand toepast.
-5. **Hoe kan ik licentiegerelateerde fouten oplossen?**
-   - Zorg ervoor dat het pad naar het licentiebestand correct is en dat u het bestand hebt geïnitialiseerd voordat u werkmapobjecten maakt.
+**Hoe kan ik de schaal van een gekopieerde afbeelding bijwerken?**  
+U kunt de `WidthScale` En `HeightScale` parameters in de `add` Methode om de grootte proportioneel te veranderen.
+
+**Kan ik meerdere afbeeldingen tegelijk kopiëren?**  
+Ja, loop door de collectie met behulp van `getPictures().size()` en pas de kopieerlogica toe op elke afbeelding.
+
+**Wat als het werkblad niet bestaat?**  
+Aspose.Cells genereert een uitzondering. Deze wordt afgehandeld door te controleren of het werkblad bestaat voordat er toegang toe wordt geprobeerd te krijgen.
+
+**Is er een manier om dit proces voor meerdere werkmappen te automatiseren?**  
+Implementeer een lus die door alle bestanden in een directory itereert en deze stappen op elk bestand toepast.
+
+**Hoe kan ik licentiegerelateerde fouten oplossen?**  
+Zorg ervoor dat het pad naar het licentiebestand correct is en dat u het bestand hebt geïnitialiseerd voordat u werkmapobjecten maakt.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/cells/java/)

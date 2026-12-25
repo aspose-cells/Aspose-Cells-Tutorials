@@ -109,16 +109,21 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara menonaktifkan pemeriks
 - Integrasikan Aspose.Cells ke dalam proyek Java yang lebih besar untuk mengotomatisasi operasi Excel.
 
 ## GYIK szekció
-1. **Apa pemeriksa kompatibilitas di Excel?**
-   - Ini memperingatkan pengguna tentang potensi masalah saat file Excel yang dibuat dalam versi baru dibuka pada versi lama.
-2. **Bagaimana dampaknya terhadap berkas saya jika dinonaktifkan?**
-   - Menonaktifkannya akan mencegah peringatan tetapi tidak menghapus fitur yang tidak didukung, yang dapat menyebabkan kesalahan jika digunakan.
-3. **Apakah saya masih dapat menggunakan fitur Aspose.Cells lainnya setelah menonaktifkan pemeriksa kompatibilitas?**
-   - Ya, pengaturan ini hanya memengaruhi pemeriksaan kompatibilitas dan tidak memengaruhi akses ke fitur lainnya.
-4. **Apakah ada perbedaan kinerja saat pemeriksa kompatibilitas dinonaktifkan?**
-   - Menonaktifkannya dapat sedikit meningkatkan kinerja dengan melewatkan pemeriksaan tambahan selama menyimpan/memuat berkas.
-5. **Apakah saya memerlukan lisensi untuk semua fungsi Aspose.Cells?**
-   - Lisensi sementara atau penuh diperlukan untuk menggunakan fitur-fitur lanjutan tanpa batasan.
+
+**Apa pemeriksa kompatibilitas di Excel?**  
+Ini memperingatkan pengguna tentang potensi masalah saat file Excel yang dibuat dalam versi baru dibuka pada versi lama.
+
+**Bagaimana dampaknya terhadap berkas saya jika dinonaktifkan?**  
+Menonaktifkannya akan mencegah peringatan tetapi tidak menghapus fitur yang tidak didukung, yang dapat menyebabkan kesalahan jika digunakan.
+
+**Apakah saya masih dapat menggunakan fitur Aspose.Cells lainnya setelah menonaktifkan pemeriksa kompatibilitas?**  
+Ya, pengaturan ini hanya memengaruhi pemeriksaan kompatibilitas dan tidak memengaruhi akses ke fitur lainnya.
+
+**Apakah ada perbedaan kinerja saat pemeriksa kompatibilitas dinonaktifkan?**  
+Menonaktifkannya dapat sedikit meningkatkan kinerja dengan melewatkan pemeriksaan tambahan selama menyimpan/memuat berkas.
+
+**Apakah saya memerlukan lisensi untuk semua fungsi Aspose.Cells?**  
+Lisensi sementara atau penuh diperlukan untuk menggunakan fitur-fitur lanjutan tanpa batasan.
 
 ## Erőforrás
 - [Dokumentasi Java Aspose.Cells](https://reference.aspose.com/cells/java/)

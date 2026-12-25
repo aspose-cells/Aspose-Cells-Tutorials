@@ -172,16 +172,20 @@ Aspose.Cells'in daha fazla özelliğini keşfetmek için derinlemesine inceleme 
 
 ## SSS Bölümü
 
-1. **Java için Aspose.Cells'i nasıl kullanmaya başlarım?**
-   - Yukarıda gösterildiği gibi Maven veya Gradle kullanarak projenize kütüphaneyi kurarak başlayın.
-2. **Bir hücreye birden fazla stil uygulayabilir miyim?**
-   - Evet, çeşitli stil özelliklerini ayarlayabilirsiniz. `Style` Bir hücreye uygulamadan önce nesneyi.
-3. **Çalışma kitabım hafıza için çok büyükse ne yapmalıyım?**
-   - Yukarıda belirtilen performans değerlendirmelerine göre verilerinizi daha küçük parçalar halinde işlemeyi veya kaynak kullanımını optimize etmeyi düşünün.
-4. **Lisans satın almadan Aspose.Cells özelliklerini test etmenin bir yolu var mı?**
-   - Geçici bir lisansı şuradan alabilirsiniz: [Aspose web sitesi](https://purchase.aspose.com/temporary-license/) tam kapasitede değerlendirmek için.
-5. **Aspose.Cells'i diğer Java kütüphaneleri veya framework'leriyle entegre edebilir miyim?**
-   - Evet, uyumluluk için tasarlanmıştır ve çeşitli Java tabanlı uygulamalara sorunsuz bir şekilde entegre edilebilir.
+**Java için Aspose.Cells'i nasıl kullanmaya başlarım?**  
+Yukarıda gösterildiği gibi Maven veya Gradle kullanarak projenize kütüphaneyi kurarak başlayın.
+
+**Bir hücreye birden fazla stil uygulayabilir miyim?**  
+Evet, çeşitli stil özelliklerini ayarlayabilirsiniz. `Style` Bir hücreye uygulamadan önce nesneyi.
+
+**Çalışma kitabım hafıza için çok büyükse ne yapmalıyım?**  
+Yukarıda belirtilen performans değerlendirmelerine göre verilerinizi daha küçük parçalar halinde işlemeyi veya kaynak kullanımını optimize etmeyi düşünün.
+
+**Lisans satın almadan Aspose.Cells özelliklerini test etmenin bir yolu var mı?**  
+Geçici bir lisansı şuradan alabilirsiniz: [Aspose web sitesi](https://purchase.aspose.com/temporary-license/) tam kapasitede değerlendirmek için.
+
+**Aspose.Cells'i diğer Java kütüphaneleri veya framework'leriyle entegre edebilir miyim?**  
+Evet, uyumluluk için tasarlanmıştır ve çeşitli Java tabanlı uygulamalara sorunsuz bir şekilde entegre edilebilir.
 
 ## Kaynaklar
 - **Belgeler:** [Aspose.Cells Java Belgeleri](https://reference.aspose.com/cells/java/)

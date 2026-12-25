@@ -150,16 +150,21 @@ Bằng cách nắm vững các tính năng và kỹ thuật được nêu trong 
 - Khám phá khả năng tích hợp bằng cách kết nối ứng dụng của bạn với các hệ thống khác bằng API mạnh mẽ của Aspose.Cells.
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để áp dụng các hiệu ứng văn bản khác nhau trong các ô Excel?**
-   - Sử dụng `Style` đối tượng để sửa đổi các thuộc tính phông chữ, bao gồm chữ số trên, chữ số dưới, chữ in đậm, chữ in nghiêng, v.v.
-2. **Có thể làm việc với các tệp Excel hiện có bằng Aspose.Cells không?**
-   - Có, bạn có thể tải và thao tác bất kỳ tệp Excel hiện có nào bằng cách chuyển đường dẫn của nó tới `Workbook` người xây dựng.
-3. **Một số vấn đề thường gặp khi lưu bảng tính là gì?**
-   - Đảm bảo tất cả đường dẫn đều hợp lệ và bạn có quyền ghi vào thư mục đã chỉ định.
-4. **Tôi có thể sử dụng Aspose.Cells với các ngôn ngữ không phải .NET không?**
-   - Có, Aspose cung cấp các phiên bản thư viện của mình cho Java, C++ và nhiều ngôn ngữ khác. Kiểm tra tài liệu của họ để biết chi tiết.
-5. **Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả?**
-   - Sử dụng API phát trực tuyến và tối ưu hóa việc xử lý dữ liệu để quản lý việc sử dụng bộ nhớ hiệu quả.
+
+**Làm thế nào để áp dụng các hiệu ứng văn bản khác nhau trong các ô Excel?**  
+Sử dụng `Style` đối tượng để sửa đổi các thuộc tính phông chữ, bao gồm chữ số trên, chữ số dưới, chữ in đậm, chữ in nghiêng, v.v.
+
+**Có thể làm việc với các tệp Excel hiện có bằng Aspose.Cells không?**  
+Có, bạn có thể tải và thao tác bất kỳ tệp Excel hiện có nào bằng cách chuyển đường dẫn của nó tới `Workbook` người xây dựng.
+
+**Một số vấn đề thường gặp khi lưu bảng tính là gì?**  
+Đảm bảo tất cả đường dẫn đều hợp lệ và bạn có quyền ghi vào thư mục đã chỉ định.
+
+**Tôi có thể sử dụng Aspose.Cells với các ngôn ngữ không phải .NET không?**  
+Có, Aspose cung cấp các phiên bản thư viện của mình cho Java, C++ và nhiều ngôn ngữ khác. Kiểm tra tài liệu của họ để biết chi tiết.
+
+**Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả?**  
+Sử dụng API phát trực tuyến và tối ưu hóa việc xử lý dữ liệu để quản lý việc sử dụng bộ nhớ hiệu quả.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/)

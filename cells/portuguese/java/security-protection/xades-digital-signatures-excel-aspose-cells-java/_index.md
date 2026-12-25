@@ -153,16 +153,20 @@ Pronto para aumentar a segurança dos seus documentos? Comece a implementar hoje
 
 ## Seção de perguntas frequentes
 
-1. **Para que é usado o Aspose.Cells para Java?**
-   - Aspose.Cells para Java é uma biblioteca projetada para criar, modificar e converter arquivos Excel em aplicativos Java.
-2. **Como configuro a dependência do Maven para Aspose.Cells?**
-   - Adicione o relevante `<dependency>` entrada para o seu `pom.xml` arquivo como mostrado acima.
-3. **Posso assinar vários documentos de uma só vez com o XAdES?**
-   - Embora este tutorial abranja um único documento, você pode estendê-lo para processar em lote vários arquivos do Excel usando loops e lógica semelhante.
-4. **Onde posso obter suporte para problemas do Aspose.Cells?**
-   - Visite o [Fórum Aspose](https://forum.aspose.com/c/cells/9) para apoio comunitário e oficial.
-5. **Existe algum custo para usar o Aspose.Cells?**
-   - Um teste gratuito está disponível, mas o uso a longo prazo exige a compra de uma licença ou a obtenção de uma temporária.
+**Para que é usado o Aspose.Cells para Java?**  
+Aspose.Cells para Java é uma biblioteca projetada para criar, modificar e converter arquivos Excel em aplicativos Java.
+
+**Como configuro a dependência do Maven para Aspose.Cells?**  
+Adicione o relevante `<dependency>` entrada para o seu `pom.xml` arquivo como mostrado acima.
+
+**Posso assinar vários documentos de uma só vez com o XAdES?**  
+Embora este tutorial abranja um único documento, você pode estendê-lo para processar em lote vários arquivos do Excel usando loops e lógica semelhante.
+
+**Onde posso obter suporte para problemas do Aspose.Cells?**  
+Visite o [Fórum Aspose](https://forum.aspose.com/c/cells/9) para apoio comunitário e oficial.
+
+**Existe algum custo para usar o Aspose.Cells?**  
+Um teste gratuito está disponível, mas o uso a longo prazo exige a compra de uma licença ou a obtenção de uma temporária.
 
 ## Recursos
 - Documentação: [Referência Java Aspose.Cells](https://reference.aspose.com/cells/java/)

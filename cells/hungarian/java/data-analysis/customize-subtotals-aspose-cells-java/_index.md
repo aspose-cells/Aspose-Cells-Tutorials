@@ -131,16 +131,21 @@ Fedezze fel az Aspose.Cells további funkcióit, például az adatellenőrzést 
 Próbáld meg ezeket a megoldásokat megvalósítani a következő projektedben, hogy lásd, hogyan tudják egyszerűsíteni a jelentéskészítési folyamataidat!
 
 ## GYIK szekció
-1. **Hogyan tudom megváltoztatni az összesítések nyelvét?**
-   - Kiterjesztés `GlobalizationSettings` és felülírja a metódusokat, mint például `getTotalName`.
-2. **Mire használják az Aspose.Cells-t?**
-   - Ez egy hatékony könyvtár Excel fájlok Java nyelven történő kezeléséhez, amely olyan funkciókat kínál, mint a táblázatok olvasása, írása és testreszabása.
-3. **Használhatom az Aspose.Cells-t más JVM nyelvekkel?**
-   - Igen, integrálható projektekbe Kotlin vagy Scala használatával.
-4. **Milyen előnyei vannak az Aspose.Cells használatának az Apache POI-val szemben?**
-   - Az Aspose.Cells fejlett funkciókat kínál, mint például a jobb teljesítmény és a komplex Excel-műveletekhez szükséges funkciók szélesebb köre.
-5. **Hogyan oldhatom meg az Aspose.Cells hibáit?**
-   - Ellenőrizd a licenc beállításait, győződj meg róla, hogy a megfelelő verziót használod, és nézd meg a [Aspose fórum](https://forum.aspose.com/c/cells/9) támogatásért.
+
+**Hogyan tudom megváltoztatni az összesítések nyelvét?**  
+Kiterjesztés `GlobalizationSettings` és felülírja a metódusokat, mint például `getTotalName`.
+
+**Mire használják az Aspose.Cells-t?**  
+Ez egy hatékony könyvtár Excel fájlok Java nyelven történő kezeléséhez, amely olyan funkciókat kínál, mint a táblázatok olvasása, írása és testreszabása.
+
+**Használhatom az Aspose.Cells-t más JVM nyelvekkel?**  
+Igen, integrálható projektekbe Kotlin vagy Scala használatával.
+
+**Milyen előnyei vannak az Aspose.Cells használatának az Apache POI-val szemben?**  
+Az Aspose.Cells fejlett funkciókat kínál, mint például a jobb teljesítmény és a komplex Excel-műveletekhez szükséges funkciók szélesebb köre.
+
+**Hogyan oldhatom meg az Aspose.Cells hibáit?**  
+Ellenőrizd a licenc beállításait, győződj meg róla, hogy a megfelelő verziót használod, és nézd meg a [Aspose fórum](https://forum.aspose.com/c/cells/9) támogatásért.
 
 ## Erőforrás
 - **Dokumentáció**https://reference.aspose.com/cells/java/

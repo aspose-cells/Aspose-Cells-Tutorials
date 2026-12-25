@@ -167,16 +167,21 @@ Seguendo questa guida, hai imparato a utilizzare Aspose.Cells per .NET per conve
 Pronti ad approfondire? Provate a implementare la soluzione nei vostri progetti oggi stesso!
 
 ## Sezione FAQ
-1. **Come faccio a gestire più fogli?**
-   - Ripeti `book.Worksheets` raccolta per accedere a ciascun foglio singolarmente.
-2. **Posso eseguire il rendering solo di celle specifiche in un'immagine?**
-   - Sì, specificando un intervallo all'interno del foglio di lavoro utilizzando `SheetRender` opzioni.
-3. **Aspose.Cells è gratuito per uso commerciale?**
-   - È disponibile una licenza di prova; tuttavia, per gli ambienti di produzione è necessaria una licenza a pagamento.
-4. **Quali sono le alternative alla compressione TIFF?**
-   - In base alle tue esigenze, prendi in considerazione altri formati supportati da Aspose, come PNG o JPEG.
-5. **Come posso risolvere gli errori di rendering?**
-   - Controllare attentamente i messaggi di errore e assicurarsi che tutti i percorsi e gli indici siano corretti; consultare il [Documentazione di Aspose](https://reference.aspose.com/cells/net/) per suggerimenti sulla risoluzione dei problemi.
+
+**Come faccio a gestire più fogli?**  
+Ripeti `book.Worksheets` raccolta per accedere a ciascun foglio singolarmente.
+
+**Posso eseguire il rendering solo di celle specifiche in un'immagine?**  
+Sì, specificando un intervallo all'interno del foglio di lavoro utilizzando `SheetRender` opzioni.
+
+**Aspose.Cells è gratuito per uso commerciale?**  
+È disponibile una licenza di prova; tuttavia, per gli ambienti di produzione è necessaria una licenza a pagamento.
+
+**Quali sono le alternative alla compressione TIFF?**  
+In base alle tue esigenze, prendi in considerazione altri formati supportati da Aspose, come PNG o JPEG.
+
+**Come posso risolvere gli errori di rendering?**  
+Controllare attentamente i messaggi di errore e assicurarsi che tutti i percorsi e gli indici siano corretti; consultare il [Documentazione di Aspose](https://reference.aspose.com/cells/net/) per suggerimenti sulla risoluzione dei problemi.
 
 ## Risorse
 - **Documentazione**: Esplora guide complete su [Documentazione di Aspose.Cells](https://docs.aspose.com/cells/net/).

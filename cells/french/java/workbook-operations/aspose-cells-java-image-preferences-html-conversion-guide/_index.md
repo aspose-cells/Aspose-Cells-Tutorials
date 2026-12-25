@@ -134,17 +134,22 @@ En suivant ce guide, vous avez appris à définir les préférences d'image lors
 Pour une exploration plus approfondie, envisagez de vous plonger dans d'autres options de conversion fournies par Aspose.Cells ou d'explorer ses capacités avec des PDF et des feuilles de calcul.
 
 ## Section FAQ
-1. **Quels sont les problèmes courants lors de la conversion d’Excel en HTML ?**
-   - Assurez-vous que tous les chemins de fichiers sont corrects.
-   - Vérifiez que l’encodage Base64 est activé pour les images.
-2. **Puis-je utiliser cette méthode pour de grands ensembles de données ?**
-   - Oui, mais pensez à optimiser l’utilisation de la mémoire et les temps de traitement.
-3. **Comment intégrer des graphiques sous forme d’images dans la sortie HTML ?**
-   - Utiliser `setExportImagesAsBase64(true)` pour garantir que les graphiques sont correctement intégrés.
-4. **Que faire si mon code HTML converti ne s'affiche pas correctement dans les navigateurs ?**
-   - Vérifiez que vos paramètres HtmlSaveOptions correspondent aux exigences de votre navigateur.
-5. **Existe-t-il un moyen de personnaliser l’apparence des images dans le code HTML de sortie ?**
-   - Personnalisez à l'aide de CSS dans le fichier HTML généré pour les ajustements de style et de mise en page.
+
+**Quels sont les problèmes courants lors de la conversion d’Excel en HTML ?**  
+Assurez-vous que tous les chemins de fichiers sont corrects.
+- Vérifiez que l’encodage Base64 est activé pour les images.
+
+**Puis-je utiliser cette méthode pour de grands ensembles de données ?**  
+Oui, mais pensez à optimiser l’utilisation de la mémoire et les temps de traitement.
+
+**Comment intégrer des graphiques sous forme d’images dans la sortie HTML ?**  
+Utiliser `setExportImagesAsBase64(true)` pour garantir que les graphiques sont correctement intégrés.
+
+**Que faire si mon code HTML converti ne s'affiche pas correctement dans les navigateurs ?**  
+Vérifiez que vos paramètres HtmlSaveOptions correspondent aux exigences de votre navigateur.
+
+**Existe-t-il un moyen de personnaliser l’apparence des images dans le code HTML de sortie ?**  
+Personnalisez à l'aide de CSS dans le fichier HTML généré pour les ajustements de style et de mise en page.
 
 ## Ressources
 - **Documentation**: [Référence Java Aspose.Cells](https://reference.aspose.com/cells/java/)

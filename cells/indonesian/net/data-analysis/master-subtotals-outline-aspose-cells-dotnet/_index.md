@@ -140,20 +140,20 @@ Jelajahi lebih jauh dengan bereksperimen dengan fungsi konsolidasi yang berbeda 
 
 ## GYIK szekció
 
-1. **Hogyan telepíthetem az Aspose.Cells for .NET-et?** 
-   Gunakan .NET CLI atau Manajer Paket seperti yang ditunjukkan di bagian pengaturan.
+**Hogyan telepíthetem az Aspose.Cells for .NET-et?**  
+Gunakan .NET CLI atau Manajer Paket seperti yang ditunjukkan di bagian pengaturan.
 
-2. **Bisakah saya menerapkan subtotal ke beberapa kolom sekaligus?**
-   Ya, tentukan indeks kolom tambahan di `Subtotal` parameter array metode.
+**Bisakah saya menerapkan subtotal ke beberapa kolom sekaligus?**  
+Ya, tentukan indeks kolom tambahan di `Subtotal` parameter array metode.
 
-3. **Bagaimana jika perhitungan subtotal saya salah?**
-   Periksa kembali pengaturan rentang sel dan fungsi konsolidasi Anda untuk memastikan keakuratannya.
+**Bagaimana jika perhitungan subtotal saya salah?**  
+Periksa kembali pengaturan rentang sel dan fungsi konsolidasi Anda untuk memastikan keakuratannya.
 
-4. **Hogyan szerezhetek ideiglenes jogosítványt?**
-   Látogatás [Az Aspose ideiglenes licencoldala](https://purchase.aspose.com/temporary-license/) hogy kérjen egyet.
+**Hogyan szerezhetek ideiglenes jogosítványt?**  
+Látogatás [Az Aspose ideiglenes licencoldala](https://purchase.aspose.com/temporary-license/) hogy kérjen egyet.
 
-5. **Di mana saya dapat menemukan lebih banyak contoh fungsi Aspose.Cells?**
-   A [dokumentasi dan forum resmi](https://forum.aspose.com/c/cells/9) merupakan sumber yang sangat bagus untuk eksplorasi lebih lanjut.
+**Di mana saya dapat menemukan lebih banyak contoh fungsi Aspose.Cells?**  
+A [dokumentasi dan forum resmi](https://forum.aspose.com/c/cells/9) merupakan sumber yang sangat bagus untuk eksplorasi lebih lanjut.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells .NET dokumentációhoz](https://reference.aspose.com/cells/net/)

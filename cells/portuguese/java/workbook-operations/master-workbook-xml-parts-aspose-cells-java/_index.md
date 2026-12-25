@@ -178,16 +178,20 @@ Explore mais integrando essas técnicas em aplicativos maiores ou experimentando
 
 ## Seção de perguntas frequentes
 
-1. **Para que é usado o Aspose.Cells para Java?**
-   - É uma biblioteca poderosa para gerenciar arquivos do Excel, incluindo criação, modificação e extração de dados programaticamente.
-2. **Como lidar com grandes conjuntos de dados XML em pastas de trabalho?**
-   - Considere dividir o conjunto de dados em partes menores ou otimizar seu esquema para melhorar o desempenho.
-3. **Posso modificar partes XML existentes depois de adicionadas?**
-   - Sim, você pode recuperá-los e atualizá-los conforme necessário usando seus IDs exclusivos.
-4. **Quais são alguns problemas comuns com o Aspose.Cells Java?**
-   - Restrições de licenciamento durante períodos de teste, gerenciamento de memória para grandes conjuntos de dados e compatibilidade de versões.
-5. **Como obtenho suporte se tiver problemas?**
-   - Visite o [Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9) para obter assistência de especialistas da Aspose e membros da comunidade.
+**Para que é usado o Aspose.Cells para Java?**  
+É uma biblioteca poderosa para gerenciar arquivos do Excel, incluindo criação, modificação e extração de dados programaticamente.
+
+**Como lidar com grandes conjuntos de dados XML em pastas de trabalho?**  
+Considere dividir o conjunto de dados em partes menores ou otimizar seu esquema para melhorar o desempenho.
+
+**Posso modificar partes XML existentes depois de adicionadas?**  
+Sim, você pode recuperá-los e atualizá-los conforme necessário usando seus IDs exclusivos.
+
+**Quais são alguns problemas comuns com o Aspose.Cells Java?**  
+Restrições de licenciamento durante períodos de teste, gerenciamento de memória para grandes conjuntos de dados e compatibilidade de versões.
+
+**Como obtenho suporte se tiver problemas?**  
+Visite o [Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9) para obter assistência de especialistas da Aspose e membros da comunidade.
 
 ## Recursos
 - **Documentação**: Guias abrangentes e referências de API em [Documentação do Aspose.Cells](https://reference.aspose.com/cells/java/)

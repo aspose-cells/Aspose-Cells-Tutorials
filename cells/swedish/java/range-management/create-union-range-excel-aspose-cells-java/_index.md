@@ -140,20 +140,20 @@ För vidare utforskning kan du överväga att dyka in i mer avancerade funktione
 
 ## FAQ-sektion
 
-1. **Hur hanterar jag undantag när jag skapar ett unionsområde?**
-   - Använd try-catch-block runt din kod för att hantera potentiella fel på ett smidigt sätt.
+**Hur hanterar jag undantag när jag skapar ett unionsområde?**  
+Använd try-catch-block runt din kod för att hantera potentiella fel på ett smidigt sätt.
 
-2. **Kan jag sammanfoga områden från olika ark med hjälp av Aspose.Cells?**
-   - Nej, unionsområden måste finnas inom samma kalkylblad.
+**Kan jag sammanfoga områden från olika ark med hjälp av Aspose.Cells?**  
+Nej, unionsområden måste finnas inom samma kalkylblad.
 
-3. **Vad händer om de angivna intervallen överlappar varandra i en union?**
-   - De överlappande cellerna kommer att innehålla värdet som angetts för unionsintervallet.
+**Vad händer om de angivna intervallen överlappar varandra i en union?**  
+De överlappande cellerna kommer att innehålla värdet som angetts för unionsintervallet.
 
-4. **Finns det stöd för att sammanfoga icke-rektangulära former?**
-   - Ja, Aspose.Cells hanterar komplexa formföreningar sömlöst.
+**Finns det stöd för att sammanfoga icke-rektangulära former?**  
+Ja, Aspose.Cells hanterar komplexa formföreningar sömlöst.
 
-5. **Hur uppdaterar jag befintliga unionsintervall dynamiskt?**
-   - Återskapa eller modifiera din `UnionRange` objekt efter behov och spara ändringarna med hjälp av arbetsbokens `save` metod.
+**Hur uppdaterar jag befintliga unionsintervall dynamiskt?**  
+Återskapa eller modifiera din `UnionRange` objekt efter behov och spara ändringarna med hjälp av arbetsbokens `save` metod.
 
 ## Resurser
 

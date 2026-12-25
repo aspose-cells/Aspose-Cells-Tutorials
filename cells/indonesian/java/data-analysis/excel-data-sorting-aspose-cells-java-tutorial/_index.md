@@ -180,20 +180,20 @@ Kami menganjurkan Anda untuk mencoba menerapkan solusi yang dibahas di sini dala
 
 ## GYIK szekció
 
-1. **Berapa versi Java minimum yang diperlukan untuk Aspose.Cells?**  
-   - Direkomendasikan menggunakan Java 8 atau yang lebih tinggi.
+**Berapa versi Java minimum yang diperlukan untuk Aspose.Cells?**  
+Direkomendasikan menggunakan Java 8 atau yang lebih tinggi.
 
-2. **Bisakah saya mengurutkan data di beberapa kolom?**  
-   - Ya, dengan menambahkan kunci tambahan ke sorter dengan `sorter.addKey()`.
+**Bisakah saya mengurutkan data di beberapa kolom?**  
+Ya, dengan menambahkan kunci tambahan ke sorter dengan `sorter.addKey()`.
 
-3. **Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**  
-   - Gunakan kemampuan streaming Aspose.Cells dan kelola penggunaan memori dengan cermat.
+**Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**  
+Gunakan kemampuan streaming Aspose.Cells dan kelola penggunaan memori dengan cermat.
 
-4. **Apakah mungkin untuk melakukan operasi penyortiran pada data dari sumber eksternal?**  
-   - Tentu saja, dengan terlebih dahulu memuat atau mengimpor data eksternal ke dalam buku kerja.
+**Apakah mungkin untuk melakukan operasi penyortiran pada data dari sumber eksternal?**  
+Tentu saja, dengan terlebih dahulu memuat atau mengimpor data eksternal ke dalam buku kerja.
 
-5. **Apa saja kesalahan umum saat menggunakan Aspose.Cells untuk Java?**  
-   - Masalah umum meliputi kesalahan jalur file dan referensi sel yang salah. Pastikan jalur sudah benar dan rentang didefinisikan secara akurat.
+**Apa saja kesalahan umum saat menggunakan Aspose.Cells untuk Java?**  
+Masalah umum meliputi kesalahan jalur file dan referensi sel yang salah. Pastikan jalur sudah benar dan rentang didefinisikan secara akurat.
 
 ## Erőforrás
 

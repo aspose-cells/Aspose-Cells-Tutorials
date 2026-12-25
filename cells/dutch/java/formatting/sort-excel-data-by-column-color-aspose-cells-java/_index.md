@@ -150,16 +150,21 @@ U kunt nog een stap verder gaan door de aanvullende sorteerfuncties van Aspose.C
 Klaar om uw Excel-verwerkingsmogelijkheden te verbeteren? Probeer deze oplossing vandaag nog!
 
 ## FAQ-sectie
-1. **Hoe sorteer ik op meerdere kolommen in verschillende volgordes?**
-   - Gebruik de `addKey` methode meerdere keren met verschillende parameters om elk sorteercriterium te definiëren.
-2. **Kan ik Aspose.Cells voor Java gebruiken zonder licentie?**
-   - Ja, maar dit gebeurt in de evaluatiemodus, met beperkingen op het aantal verwerkte rijen en cellen.
-3. **Wat zijn enkele veelvoorkomende fouten bij het instellen van Aspose.Cells met Maven/Gradle?**
-   - Zorg ervoor dat uw `pom.xml` of `build.gradle` bestand heeft de juiste versie opgegeven voor afhankelijkheden.
-4. **Hoe dien ik een tijdelijke licentie in voor mijn project?**
-   - Download de tijdelijke licentie van de [Aspose-website](https://purchase.aspose.com/temporary-license/) en gebruik de `setLicense` methode zoals getoond in de installatiehandleiding.
-5. **Is het mogelijk om gegevens te sorteren op basis van andere celeigenschappen?**
-   - Ja, Aspose.Cells ondersteunt sorteren op waarden, lettertypen en zelfs aangepaste criteria via de veelzijdige API.
+
+**Hoe sorteer ik op meerdere kolommen in verschillende volgordes?**  
+Gebruik de `addKey` methode meerdere keren met verschillende parameters om elk sorteercriterium te definiëren.
+
+**Kan ik Aspose.Cells voor Java gebruiken zonder licentie?**  
+Ja, maar dit gebeurt in de evaluatiemodus, met beperkingen op het aantal verwerkte rijen en cellen.
+
+**Wat zijn enkele veelvoorkomende fouten bij het instellen van Aspose.Cells met Maven/Gradle?**  
+Zorg ervoor dat uw `pom.xml` of `build.gradle` bestand heeft de juiste versie opgegeven voor afhankelijkheden.
+
+**Hoe dien ik een tijdelijke licentie in voor mijn project?**  
+Download de tijdelijke licentie van de [Aspose-website](https://purchase.aspose.com/temporary-license/) en gebruik de `setLicense` methode zoals getoond in de installatiehandleiding.
+
+**Is het mogelijk om gegevens te sorteren op basis van andere celeigenschappen?**  
+Ja, Aspose.Cells ondersteunt sorteren op waarden, lettertypen en zelfs aangepaste criteria via de veelzijdige API.
 
 ## Bronnen
 - [Aspose.Cells Java-documentatie](https://reference.aspose.com/cells/java/)

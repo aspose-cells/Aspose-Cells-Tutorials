@@ -177,20 +177,20 @@ Siap untuk membawa keterampilan otomatisasi Excel berbasis Java Anda ke tingkat 
 
 ## GYIK szekció
 
-1. **Untuk apa Aspose.Cells for Java digunakan?**  
-   Ini adalah pustaka untuk membuat, mengedit, dan mengonversi file Excel secara terprogram dalam aplikasi Java.
+**Untuk apa Aspose.Cells for Java digunakan?**  
+Ini adalah pustaka untuk membuat, mengedit, dan mengonversi file Excel secara terprogram dalam aplikasi Java.
 
-2. **Bagaimana cara menambahkan bentuk yang berbeda ke lembar kerja Excel menggunakan Aspose.Cells?**  
-   Gunakan metode seperti `addTextBox()`, `addChart()`, atau `addPicture()` pada koleksi bentuk lembar kerja.
+**Bagaimana cara menambahkan bentuk yang berbeda ke lembar kerja Excel menggunakan Aspose.Cells?**  
+Gunakan metode seperti `addTextBox()`, `addChart()`, atau `addPicture()` pada koleksi bentuk lembar kerja.
 
-3. **Bisakah saya menangani file Excel besar dengan Aspose.Cells?**  
-   Ya, tetapi untuk kinerja optimal, kelola memori secara efektif dan pertimbangkan pemrosesan dalam potongan-potongan.
+**Bisakah saya menangani file Excel besar dengan Aspose.Cells?**  
+Ya, tetapi untuk kinerja optimal, kelola memori secara efektif dan pertimbangkan pemrosesan dalam potongan-potongan.
 
-4. **Van elérhető támogatás, ha problémákba ütközöm az Aspose.Cells használatával?**  
-   Tentu saja! Kunjungi [Aspose fórumok](https://forum.aspose.com/c/cells/9) untuk bantuan komunitas atau menghubungi tim dukungan mereka.
+**Van elérhető támogatás, ha problémákba ütközöm az Aspose.Cells használatával?**  
+Tentu saja! Kunjungi [Aspose fórumok](https://forum.aspose.com/c/cells/9) untuk bantuan komunitas atau menghubungi tim dukungan mereka.
 
-5. **Apa sajakah penggunaan umum Aspose.Cells dalam aplikasi perusahaan?**  
-   Sering digunakan untuk pembuatan laporan, analisis data, dan integrasi sistem yang memerlukan manipulasi file Excel.
+**Apa sajakah penggunaan umum Aspose.Cells dalam aplikasi perusahaan?**  
+Sering digunakan untuk pembuatan laporan, analisis data, dan integrasi sistem yang memerlukan manipulasi file Excel.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

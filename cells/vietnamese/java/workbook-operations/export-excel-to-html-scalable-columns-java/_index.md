@@ -175,20 +175,20 @@ Các bước tiếp theo có thể bao gồm khám phá các tính năng khác c
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Cells là gì?**
-   - Aspose.Cells là một thư viện cho phép các nhà phát triển làm việc với các tệp Excel theo chương trình bằng nhiều ngôn ngữ lập trình khác nhau, bao gồm cả Java.
-   
-2. **Làm thế nào để cài đặt Aspose.Cells cho Java?**
-   - Sử dụng các công cụ quản lý phụ thuộc Maven hoặc Gradle như được trình bày ở trên.
+**Aspose.Cells là gì?**  
+Aspose.Cells là một thư viện cho phép các nhà phát triển làm việc với các tệp Excel theo chương trình bằng nhiều ngôn ngữ lập trình khác nhau, bao gồm cả Java.
 
-3. **Tôi có thể sử dụng giải pháp này cho các ứng dụng thương mại không?**
-   - Có, nhưng bạn sẽ cần có giấy phép hợp lệ từ Aspose để tránh những hạn chế khi đánh giá.
+**Làm thế nào để cài đặt Aspose.Cells cho Java?**  
+Sử dụng các công cụ quản lý phụ thuộc Maven hoặc Gradle như được trình bày ở trên.
 
-4. **Tại sao độ rộng cột có thể thay đổi lại quan trọng?**
-   - Chúng đảm bảo rằng nội dung xuất HTML của bạn có thể tương thích tốt với nhiều kích thước và độ phân giải màn hình khác nhau.
+**Tôi có thể sử dụng giải pháp này cho các ứng dụng thương mại không?**  
+Có, nhưng bạn sẽ cần có giấy phép hợp lệ từ Aspose để tránh những hạn chế khi đánh giá.
 
-5. **Ngoài Excel, Aspose.Cells có thể xử lý những định dạng nào khác?**
-   - Bên cạnh các tệp Excel (XLS, XLSX), nó còn hỗ trợ CSV, PDF và nhiều tệp khác.
+**Tại sao độ rộng cột có thể thay đổi lại quan trọng?**  
+Chúng đảm bảo rằng nội dung xuất HTML của bạn có thể tương thích tốt với nhiều kích thước và độ phân giải màn hình khác nhau.
+
+**Ngoài Excel, Aspose.Cells có thể xử lý những định dạng nào khác?**  
+Bên cạnh các tệp Excel (XLS, XLSX), nó còn hỗ trợ CSV, PDF và nhiều tệp khác.
 
 Để khám phá và tìm hiểu thêm, hãy truy cập [Tài liệu Aspose.Cells cho Java](https://reference.aspose.com/cells/java/).
 

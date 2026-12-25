@@ -170,20 +170,20 @@ következő lépések közé tartozik a különböző fájltípusokkal való kí
 
 ## GYIK szekció (H2)
 
-1. **Hogyan kezeljem a helytelen jelszavakat?**
-   - Használja a kivételkezelést a következő területen: `detectFileFormat` módszer a hibák elegáns kezelésére.
+**Hogyan kezeljem a helytelen jelszavakat?**  
+Használja a kivételkezelést a következő területen: `detectFileFormat` módszer a hibák elegáns kezelésére.
 
-2. **Az Aspose.Cells képes felismerni az összes fájlformátumot?**
-   - Számos formátumot támogat, de mindig ellenőrizze a frissítéseket vagy a dokumentációt az esetleges korlátozások miatt.
+**Az Aspose.Cells képes felismerni az összes fájlformátumot?**  
+Számos formátumot támogat, de mindig ellenőrizze a frissítéseket vagy a dokumentációt az esetleges korlátozások miatt.
 
-3. **Mi a legjobb módja a nagy fájlok kezelésének az Aspose.Cells segítségével?**
-   - Fájlok feldolgozása darabokban és hatékony memóriakezelési technikák alkalmazása.
+**Mi a legjobb módja a nagy fájlok kezelésének az Aspose.Cells segítségével?**  
+Fájlok feldolgozása darabokban és hatékony memóriakezelési technikák alkalmazása.
 
-4. **Lehetséges ez a folyamat automatizálni több fájlra kiterjedően?**
-   - Igen, egy fájlkönyvtáron keresztüli iterációval és az észlelési logika programozott alkalmazásával.
+**Lehetséges ez a folyamat automatizálni több fájlra kiterjedően?**  
+Igen, egy fájlkönyvtáron keresztüli iterációval és az észlelési logika programozott alkalmazásával.
 
-5. **Mi van, ha további fájlformátumokhoz van szükségem támogatásra?**
-   - Fedezze fel az Aspose többi könyvtárát, vagy vegye fel a kapcsolatot a könyvtárosokkal. [támogató fórum](https://forum.aspose.com/c/cells/9) útmutatásért.
+**Mi van, ha további fájlformátumokhoz van szükségem támogatásra?**  
+Fedezze fel az Aspose többi könyvtárát, vagy vegye fel a kapcsolatot a könyvtárosokkal. [támogató fórum](https://forum.aspose.com/c/cells/9) útmutatásért.
 
 ## Erőforrás
 

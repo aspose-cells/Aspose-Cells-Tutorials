@@ -153,20 +153,20 @@ Aspose.Cells'in neler sunabileceğini daha fazla keşfetmek için kapsamlı dok�
 
 ## SSS Bölümü
 
-1. **Java ve .NET projeleri arasında uyumluluğu nasıl sağlayabilirim?**
-   - Ortamlar arasında entegrasyonu destekleyen Aspose.Cells for .NET gibi platformlar arası kütüphaneleri kullanın.
-   
-2. **Karmaşık veri tiplerini Excel'e aktarabilir miyim?**
-   - Evet, Aspose.Cells çeşitli veri tiplerini ve karmaşık yapıları destekler.
+**Java ve .NET projeleri arasında uyumluluğu nasıl sağlayabilirim?**  
+Ortamlar arasında entegrasyonu destekleyen Aspose.Cells for .NET gibi platformlar arası kütüphaneleri kullanın.
 
-3. **DataTable'ımda 1000'den fazla satır varsa ne olur?**
-   - Büyük veri kümelerini etkili bir şekilde yönetmek için toplu işlemeyi kullanmayı düşünün.
+**Karmaşık veri tiplerini Excel'e aktarabilir miyim?**  
+Evet, Aspose.Cells çeşitli veri tiplerini ve karmaşık yapıları destekler.
 
-4. **Excel çıktı formatını özelleştirmenin bir yolu var mı?**
-   - Kesinlikle! Aspose.Cells içinde hücrelere stil verebilir, formüller ekleyebilir ve grafikler oluşturabilirsiniz.
+**DataTable'ımda 1000'den fazla satır varsa ne olur?**  
+Büyük veri kümelerini etkili bir şekilde yönetmek için toplu işlemeyi kullanmayı düşünün.
 
-5. **Veri aktarımı sırasında istisnaları nasıl ele alırım?**
-   - Hataları zarif bir şekilde yönetmek için kodunuzun etrafına try-catch blokları uygulayın.
+**Excel çıktı formatını özelleştirmenin bir yolu var mı?**  
+Kesinlikle! Aspose.Cells içinde hücrelere stil verebilir, formüller ekleyebilir ve grafikler oluşturabilirsiniz.
+
+**Veri aktarımı sırasında istisnaları nasıl ele alırım?**  
+Hataları zarif bir şekilde yönetmek için kodunuzun etrafına try-catch blokları uygulayın.
 
 ## Kaynaklar
 

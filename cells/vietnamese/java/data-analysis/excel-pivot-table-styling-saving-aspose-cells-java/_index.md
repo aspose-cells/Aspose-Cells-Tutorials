@@ -186,16 +186,20 @@ Thông qua hướng dẫn này, bạn đã học cách tạo, tải và thao tá
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi có thể định dạng nhiều bảng trục cùng lúc không?**
-   - Có, lặp lại tất cả các bảng tổng hợp trong một bảng tính và áp dụng các kiểu khi cần.
-2. **Làm thế nào để xử lý các bảng tính lớn mà không gặp vấn đề về hiệu suất?**
-   - Tối ưu hóa bằng cách xử lý dữ liệu thành các phân đoạn nhỏ hơn hoặc sử dụng các tính năng như phát trực tuyến để giảm dung lượng bộ nhớ.
-3. **Có thể tùy chỉnh kiểu phông chữ cùng với màu nền không?**
-   - Đúng vậy, Aspose.Cells cho phép tạo kiểu toàn diện, bao gồm phông chữ, đường viền và nhiều tính năng khác.
-4. **Nếu tên bảng tính chứa các ký tự đặc biệt thì sao?**
-   - Đảm bảo mã của bạn xử lý đúng các trường hợp như vậy bằng cách sử dụng kỹ thuật mã hóa hoặc thoát chuỗi thích hợp.
-5. **Tôi có thể khôi phục bảng trục về kiểu ban đầu sau khi áp dụng các thay đổi không?**
-   - Việc khôi phục kiểu yêu cầu phải lưu trữ trạng thái ban đầu trước khi thực hiện thay đổi, sau đó khôi phục lại khi cần.
+**Tôi có thể định dạng nhiều bảng trục cùng lúc không?**  
+Có, lặp lại tất cả các bảng tổng hợp trong một bảng tính và áp dụng các kiểu khi cần.
+
+**Làm thế nào để xử lý các bảng tính lớn mà không gặp vấn đề về hiệu suất?**  
+Tối ưu hóa bằng cách xử lý dữ liệu thành các phân đoạn nhỏ hơn hoặc sử dụng các tính năng như phát trực tuyến để giảm dung lượng bộ nhớ.
+
+**Có thể tùy chỉnh kiểu phông chữ cùng với màu nền không?**  
+Đúng vậy, Aspose.Cells cho phép tạo kiểu toàn diện, bao gồm phông chữ, đường viền và nhiều tính năng khác.
+
+**Nếu tên bảng tính chứa các ký tự đặc biệt thì sao?**  
+Đảm bảo mã của bạn xử lý đúng các trường hợp như vậy bằng cách sử dụng kỹ thuật mã hóa hoặc thoát chuỗi thích hợp.
+
+**Tôi có thể khôi phục bảng trục về kiểu ban đầu sau khi áp dụng các thay đổi không?**  
+Việc khôi phục kiểu yêu cầu phải lưu trữ trạng thái ban đầu trước khi thực hiện thay đổi, sau đó khôi phục lại khi cần.
 
 ## Tài nguyên
 - [Tài liệu Java Aspose.Cells](https://reference.aspose.com/cells/java/)

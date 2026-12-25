@@ -141,20 +141,20 @@ Considere explorar más características de Aspose.Cells, como crear o modificar
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es un rango con nombre en Excel?**  
-   Un rango con nombre es un nombre definido por el usuario para una celda o un grupo de celdas, lo que facilita su referencia en fórmulas y scripts.
-   
-2. **¿Puedo usar Aspose.Cells con aplicaciones .NET Core?**  
-   Sí, Aspose.Cells admite aplicaciones .NET Core/.NET 5+ sin problemas.
-   
-3. **¿Cómo manejo archivos grandes de Excel con Aspose.Cells?**  
-   Utilice prácticas de manejo de datos eficientes, como minimizar el uso de memoria y optimizar la lectura/escritura de archivos.
-   
-4. **¿Es posible modificar las propiedades de un rango con nombre usando Aspose.Cells?**  
-   Sí, puedes crear y actualizar rangos con nombre mediante programación.
-   
-5. **¿Dónde puedo encontrar más recursos sobre Aspose.Cells para .NET?**  
-   Visita el [Documentación de Aspose](https://reference.aspose.com/cells/net/) o sus foros de soporte para obtener guías completas y asistencia de la comunidad.
+**¿Qué es un rango con nombre en Excel?**  
+Un rango con nombre es un nombre definido por el usuario para una celda o un grupo de celdas, lo que facilita su referencia en fórmulas y scripts.
+
+**¿Puedo usar Aspose.Cells con aplicaciones .NET Core?**  
+Sí, Aspose.Cells admite aplicaciones .NET Core/.NET 5+ sin problemas.
+
+**¿Cómo manejo archivos grandes de Excel con Aspose.Cells?**  
+Utilice prácticas de manejo de datos eficientes, como minimizar el uso de memoria y optimizar la lectura/escritura de archivos.
+
+**¿Es posible modificar las propiedades de un rango con nombre usando Aspose.Cells?**  
+Sí, puedes crear y actualizar rangos con nombre mediante programación.
+
+**¿Dónde puedo encontrar más recursos sobre Aspose.Cells para .NET?**  
+Visita el [Documentación de Aspose](https://reference.aspose.com/cells/net/) o sus foros de soporte para obtener guías completas y asistencia de la comunidad.
 
 ## Recursos
 

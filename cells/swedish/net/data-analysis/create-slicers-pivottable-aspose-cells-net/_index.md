@@ -162,20 +162,20 @@ Redo att implementera det du har lärt dig? Börja med att testa den medföljand
 
 ## FAQ-sektion
 
-1. **Vad är en utskärare i Excel?**
-   - En utsnittare erbjuder ett interaktivt sätt att filtrera data i pivottabeller, vilket gör det möjligt för användare att snabbt segmentera datauppsättningar visuellt.
+**Vad är en utskärare i Excel?**  
+En utsnittare erbjuder ett interaktivt sätt att filtrera data i pivottabeller, vilket gör det möjligt för användare att snabbt segmentera datauppsättningar visuellt.
 
-2. **Kan jag använda Aspose.Cells med .NET Core?**
-   - Ja, Aspose.Cells stöder både .NET Framework- och .NET Core-miljöer.
+**Kan jag använda Aspose.Cells med .NET Core?**  
+Ja, Aspose.Cells stöder både .NET Framework- och .NET Core-miljöer.
 
-3. **Hur får jag en gratis provlicens för Aspose.Cells?**
-   - Besök [Aspose webbplats](https://releases.aspose.com/cells/net/) för att ladda ner en testversion eller begära en tillfällig licens.
+**Hur får jag en gratis provlicens för Aspose.Cells?**  
+Besök [Aspose webbplats](https://releases.aspose.com/cells/net/) för att ladda ner en testversion eller begära en tillfällig licens.
 
-4. **Vilka är några begränsningar med att använda en gratis provperiod?**
-   - Den kostnadsfria provperioden kan ha begränsningar gällande funktioner och filstorlek, vilka kan låsas upp med en köpt licens.
+**Vilka är några begränsningar med att använda en gratis provperiod?**  
+Den kostnadsfria provperioden kan ha begränsningar gällande funktioner och filstorlek, vilka kan låsas upp med en köpt licens.
 
-5. **Kan utskärare hantera stora datamängder effektivt i Aspose.Cells?**
-   - Ja, men prestandan beror på komplexiteten hos din datauppsättning. Optimera dataintervallen för bästa resultat.
+**Kan utskärare hantera stora datamängder effektivt i Aspose.Cells?**  
+Ja, men prestandan beror på komplexiteten hos din datauppsättning. Optimera dataintervallen för bästa resultat.
 
 ## Resurser
 

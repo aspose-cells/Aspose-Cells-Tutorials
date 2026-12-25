@@ -217,20 +217,20 @@ Klaar om je Excel-vaardigheden naar een hoger niveau te tillen? Probeer deze opl
 
 ## FAQ-sectie
 
-1. **Hoe installeer ik Aspose.Cells voor Java?**
-   - Gebruik Maven- of Gradle-afhankelijkheden zoals hierboven weergegeven.
+**Hoe installeer ik Aspose.Cells voor Java?**  
+Gebruik Maven- of Gradle-afhankelijkheden zoals hierboven weergegeven.
 
-2. **Kan ik Aspose.Cells gebruiken zonder licentie?**
-   - Ja, maar met beperkingen. Overweeg een tijdelijke licentie aan te schaffen voor volledige toegang.
+**Kan ik Aspose.Cells gebruiken zonder licentie?**  
+Ja, maar met beperkingen. Overweeg een tijdelijke licentie aan te schaffen voor volledige toegang.
 
-3. **Welke Java-versies zijn compatibel met Aspose.Cells?**
-   - Versie 8 en hoger worden aanbevolen.
+**Welke Java-versies zijn compatibel met Aspose.Cells?**  
+Versie 8 en hoger worden aanbevolen.
 
-4. **Hoe formatteer ik grafiekgegevens in Excel met Aspose.Cells?**
-   - Gebruik de `setValuesFormatCode` Methode om specifieke formaten toe te passen.
+**Hoe formatteer ik grafiekgegevens in Excel met Aspose.Cells?**  
+Gebruik de `setValuesFormatCode` Methode om specifieke formaten toe te passen.
 
-5. **Waar kan ik meer informatie vinden over Aspose.Cells voor Java?**
-   - Bezoek de [officiële documentatie](https://reference.aspose.com/cells/java/) En [ondersteuningsforum](https://forum.aspose.com/c/cells/9).
+**Waar kan ik meer informatie vinden over Aspose.Cells voor Java?**  
+Bezoek de [officiële documentatie](https://reference.aspose.com/cells/java/) En [ondersteuningsforum](https://forum.aspose.com/c/cells/9).
 
 ## Bronnen
 

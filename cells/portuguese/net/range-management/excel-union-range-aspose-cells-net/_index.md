@@ -181,20 +181,20 @@ Neste tutorial, abordamos a criação e o uso de intervalos de união em pastas 
 
 ## Seção de perguntas frequentes
 
-1. **O que é um intervalo de união no Excel?**
-   - Um intervalo de união permite que você trate vários intervalos de células não contíguos como um só, simplificando tarefas de manipulação de dados em colunas diferentes.
+**O que é um intervalo de união no Excel?**  
+Um intervalo de união permite que você trate vários intervalos de células não contíguos como um só, simplificando tarefas de manipulação de dados em colunas diferentes.
 
-2. **Como instalo o Aspose.Cells para .NET?**
-   - Use os comandos de instalação fornecidos via .NET CLI ou NuGet Package Manager Console.
+**Como instalo o Aspose.Cells para .NET?**  
+Use os comandos de instalação fornecidos via .NET CLI ou NuGet Package Manager Console.
 
-3. **Posso usar o Aspose.Cells com grandes conjuntos de dados?**
-   - Sim, mas considere processar em blocos para gerenciar o uso de memória de forma eficaz.
+**Posso usar o Aspose.Cells com grandes conjuntos de dados?**  
+Sim, mas considere processar em blocos para gerenciar o uso de memória de forma eficaz.
 
-4. **E se o meu intervalo de união abranger várias folhas?**
-   - Atualmente, os intervalos de união são limitados a células dentro da mesma planilha. Para operações em várias planilhas, considere estratégias alternativas ou métodos manuais.
+**E se o meu intervalo de união abranger várias folhas?**  
+Atualmente, os intervalos de união são limitados a células dentro da mesma planilha. Para operações em várias planilhas, considere estratégias alternativas ou métodos manuais.
 
-5. **Existe um limite no número de intervalos que posso incluir em uma união?**
-   - Embora Aspose.Cells não limite explicitamente o número de intervalos, o desempenho pode diminuir com um número excessivo de uniões grandes e complexas.
+**Existe um limite no número de intervalos que posso incluir em uma união?**  
+Embora Aspose.Cells não limite explicitamente o número de intervalos, o desempenho pode diminuir com um número excessivo de uniões grandes e complexas.
 
 ## Recursos
 

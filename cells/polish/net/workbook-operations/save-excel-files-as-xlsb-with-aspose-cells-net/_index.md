@@ -116,16 +116,21 @@ Ten przewodnik przeprowadzi Cię przez używanie Aspose.Cells dla .NET do zapisy
 Spróbuj zastosować te techniki już dziś i usprawnij zarządzanie plikami Excela w środowisku .NET!
 
 ## Sekcja FAQ
-1. **Czym jest format XLSB?**
-   - XLSB (Excel Binary Workbook) to format binarny wprowadzony w programie Excel 2007 w celu zmniejszenia rozmiaru pliku i zwiększenia wydajności.
-2. **Czy mogę zapisywać arkusze kalkulacyjne pojedynczo jako pliki XLSB?**
-   - Tak, możesz zapisać poszczególne arkusze, tworząc oddzielne wystąpienia skoroszytu dla każdego arkusza przed zapisaniem w formacie XLSB.
-3. **Czy korzystanie z Aspose.Cells jest bezpłatne?**
-   - Dostępna jest wersja próbna, jednak w celu uzyskania pełnej funkcjonalności i użytku komercyjnego wymagana jest licencja.
-4. **Czym XLSB różni się od tradycyjnego formatu XLSX?**
-   - Pliki XLSB są zazwyczaj mniejsze i ładują się szybciej niż XLSX ze względu na swoją binarną naturę.
-5. **Jakie typowe problemy występują przy zapisywaniu w formacie XLSB?**
-   - Upewnij się, że Twoje dane są zgodne ze specyfikacjami programu Excel, zwłaszcza w odniesieniu do formuł i makr, które mogą nie działać identycznie w formacie XLSB.
+
+**Czym jest format XLSB?**  
+XLSB (Excel Binary Workbook) to format binarny wprowadzony w programie Excel 2007 w celu zmniejszenia rozmiaru pliku i zwiększenia wydajności.
+
+**Czy mogę zapisywać arkusze kalkulacyjne pojedynczo jako pliki XLSB?**  
+Tak, możesz zapisać poszczególne arkusze, tworząc oddzielne wystąpienia skoroszytu dla każdego arkusza przed zapisaniem w formacie XLSB.
+
+**Czy korzystanie z Aspose.Cells jest bezpłatne?**  
+Dostępna jest wersja próbna, jednak w celu uzyskania pełnej funkcjonalności i użytku komercyjnego wymagana jest licencja.
+
+**Czym XLSB różni się od tradycyjnego formatu XLSX?**  
+Pliki XLSB są zazwyczaj mniejsze i ładują się szybciej niż XLSX ze względu na swoją binarną naturę.
+
+**Jakie typowe problemy występują przy zapisywaniu w formacie XLSB?**  
+Upewnij się, że Twoje dane są zgodne ze specyfikacjami programu Excel, zwłaszcza w odniesieniu do formuł i makr, które mogą nie działać identycznie w formacie XLSB.
 
 ## Zasoby
 Więcej informacji na temat Aspose.Cells dla .NET:

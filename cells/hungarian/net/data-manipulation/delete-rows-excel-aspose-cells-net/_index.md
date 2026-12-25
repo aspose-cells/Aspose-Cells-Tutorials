@@ -111,16 +111,21 @@ Ebben az oktatóanyagban megtanultad, hogyan használhatod az Aspose.Cells for .
 - Fedezze fel az Aspose.Cells más .NET alkalmazásokkal való integrálásának lehetőségeit a funkciók bővítése érdekében.
 
 ## GYIK szekció
-1. **Hogyan telepíthetem az Aspose.Cells-t a rendszeremre?**
-   - Használja a NuGet csomagkezelőt a következő paranccsal: `dotnet add package Aspose.Cells`.
-2. **Használhatom az Aspose.Cells-t licenc nélkül?**
-   - Igen, de próbaverzióban korlátozott funkciókkal.
-3. **Mi a legjobb módja a nagy Excel fájlok kezelésének?**
-   - Használja a kötegelt műveleteket és optimalizálja a memóriahasználatot az objektumok megfelelő megsemmisítésével.
-4. **Hogyan törölhetek sorokat adott feltételek alapján?**
-   - Logika megvalósítása a hívás előtt `DeleteRows` hogy kiválassza, mely sorok felelnek meg a kritériumoknak.
-5. **Az Aspose.Cells kompatibilis a .NET összes verziójával?**
-   - Igen, a .NET keretrendszerek széles skáláját támogatja, beleértve a Core-t és a Framework-öt is.
+
+**Hogyan telepíthetem az Aspose.Cells-t a rendszeremre?**  
+Használja a NuGet csomagkezelőt a következő paranccsal: `dotnet add package Aspose.Cells`.
+
+**Használhatom az Aspose.Cells-t licenc nélkül?**  
+Igen, de próbaverzióban korlátozott funkciókkal.
+
+**Mi a legjobb módja a nagy Excel fájlok kezelésének?**  
+Használja a kötegelt műveleteket és optimalizálja a memóriahasználatot az objektumok megfelelő megsemmisítésével.
+
+**Hogyan törölhetek sorokat adott feltételek alapján?**  
+Logika megvalósítása a hívás előtt `DeleteRows` hogy kiválassza, mely sorok felelnek meg a kritériumoknak.
+
+**Az Aspose.Cells kompatibilis a .NET összes verziójával?**  
+Igen, a .NET keretrendszerek széles skáláját támogatja, beleértve a Core-t és a Framework-öt is.
 
 ## Erőforrás
 További olvasmányokért és kutatásért:

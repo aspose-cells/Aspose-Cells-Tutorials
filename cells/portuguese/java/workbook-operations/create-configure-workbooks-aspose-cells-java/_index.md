@@ -219,20 +219,20 @@ Para aprimorar ainda mais suas habilidades, explore as funcionalidades adicionai
 
 ## Seção de perguntas frequentes (H2)
 
-1. **Como instalo o Aspose.Cells para Java?**
-   - Use Maven ou Gradle para adicionar a dependência e configurar seu projeto adequadamente.
+**Como instalo o Aspose.Cells para Java?**  
+Use Maven ou Gradle para adicionar a dependência e configurar seu projeto adequadamente.
 
-2. **Posso aplicar várias validações a um único intervalo de células?**
-   - Sim, você pode definir várias regras de validação dentro do mesmo `ValidationCollection`.
+**Posso aplicar várias validações a um único intervalo de células?**  
+Sim, você pode definir várias regras de validação dentro do mesmo `ValidationCollection`.
 
-3. **Que tipos de dados podem ser validados usando Aspose.Cells?**
-   - Valide datas, horários, números, listas e muito mais com suporte integrado para vários tipos de validação.
+**Que tipos de dados podem ser validados usando Aspose.Cells?**  
+Valide datas, horários, números, listas e muito mais com suporte integrado para vários tipos de validação.
 
-4. **Como lidar com arquivos grandes do Excel de forma eficiente em Java?**
-   - Otimize seu código processando células em lotes e gerenciando o uso de memória cuidadosamente.
+**Como lidar com arquivos grandes do Excel de forma eficiente em Java?**  
+Otimize seu código processando células em lotes e gerenciando o uso de memória cuidadosamente.
 
-5. **Há alguma limitação ao usar o Aspose.Cells para Java?**
-   - Embora seja poderoso, esteja atento aos requisitos de licenciamento para uso comercial e verifique a documentação da biblioteca para obter suporte a recursos específicos.
+**Há alguma limitação ao usar o Aspose.Cells para Java?**  
+Embora seja poderoso, esteja atento aos requisitos de licenciamento para uso comercial e verifique a documentação da biblioteca para obter suporte a recursos específicos.
 
 ## Recursos
 

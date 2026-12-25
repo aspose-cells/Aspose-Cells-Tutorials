@@ -174,20 +174,20 @@ Prêt à mettre en œuvre cette solution ? Essayez-la pour votre prochain proje
 
 ## Section FAQ
 
-1. **Comment installer Aspose.Cells pour .NET sur ma machine ?**
-   - Utilisez les commandes CLI ou Package Manager fournies pour ajouter Aspose.Cells aux dépendances de votre projet.
+**Comment installer Aspose.Cells pour .NET sur ma machine ?**  
+Utilisez les commandes CLI ou Package Manager fournies pour ajouter Aspose.Cells aux dépendances de votre projet.
 
-2. **Puis-je utiliser cette méthode avec de grands ensembles de données ?**
-   - Oui, mais envisagez des optimisations de performances telles que le traitement par lots et les méthodes asynchrones pour un fonctionnement plus fluide.
+**Puis-je utiliser cette méthode avec de grands ensembles de données ?**  
+Oui, mais envisagez des optimisations de performances telles que le traitement par lots et les méthodes asynchrones pour un fonctionnement plus fluide.
 
-3. **Qu'est-ce que `ImportTableOptions` utilisé dans Aspose.Cells ?**
-   - Il vous permet de personnaliser la manière dont les données d'un DataTable sont importées dans Excel, par exemple en affichant les noms de champs ou en sélectionnant des colonnes spécifiques.
+**Qu'est-ce que `ImportTableOptions` utilisé dans Aspose.Cells ?**  
+Il vous permet de personnaliser la manière dont les données d'un DataTable sont importées dans Excel, par exemple en affichant les noms de champs ou en sélectionnant des colonnes spécifiques.
 
-4. **Est-il possible d'enregistrer le classeur dans des formats autres que `.xls`?**
-   - Absolument ! Vous pouvez enregistrer votre classeur dans différents formats, comme `.xlsx`, `.csv`, etc., en changeant l'extension du fichier dans le `Save` méthode.
+**Est-il possible d'enregistrer le classeur dans des formats autres que `.xls`?**  
+Absolument ! Vous pouvez enregistrer votre classeur dans différents formats, comme `.xlsx`, `.csv`, etc., en changeant l'extension du fichier dans le `Save` méthode.
 
-5. **Que dois-je faire si un répertoire n'existe pas lorsque j'essaie d'enregistrer mon classeur ?**
-   - Utilisez les méthodes Directory.Exists et Directory.CreateDirectory pour vous assurer que le chemin de sortie existe avant d'enregistrer votre fichier.
+**Que dois-je faire si un répertoire n'existe pas lorsque j'essaie d'enregistrer mon classeur ?**  
+Utilisez les méthodes Directory.Exists et Directory.CreateDirectory pour vous assurer que le chemin de sortie existe avant d'enregistrer votre fichier.
 
 ## Ressources
 - [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/)

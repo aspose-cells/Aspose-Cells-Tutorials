@@ -135,20 +135,20 @@ Gotowy, aby to wypróbować? Wdróż to rozwiązanie w swoich projektach już dz
 
 ## Sekcja FAQ
 
-1. **Jaki jest główny przypadek użycia sortowania według koloru komórki?**
-   - Sortowanie według koloru komórki doskonale nadaje się do wizualnego rozróżniania danych i automatyzowania zadań na podstawie określonych warunków.
+**Jaki jest główny przypadek użycia sortowania według koloru komórki?**  
+Sortowanie według koloru komórki doskonale nadaje się do wizualnego rozróżniania danych i automatyzowania zadań na podstawie określonych warunków.
 
-2. **Czy mogę sortować wiele kolumn według różnych kolorów jednocześnie?**
-   - Tak, możesz dodać wiele kluczy do `DataSorter` obiekt, każdy z własnymi kryteriami.
+**Czy mogę sortować wiele kolumn według różnych kolorów jednocześnie?**  
+Tak, możesz dodać wiele kluczy do `DataSorter` obiekt, każdy z własnymi kryteriami.
 
-3. **Co powinienem zrobić, jeśli sortowanie się nie powiedzie?**
-   - Sprawdź, czy w zestawie danych nie występują typowe problemy, takie jak nieprawidłowe odwołania do komórek lub nieobsługiwane typy danych.
+**Co powinienem zrobić, jeśli sortowanie się nie powiedzie?**  
+Sprawdź, czy w zestawie danych nie występują typowe problemy, takie jak nieprawidłowe odwołania do komórek lub nieobsługiwane typy danych.
 
-4. **Czy możliwe jest sortowanie danych bez użycia Aspose.Cells?**
-   - Choć jest to możliwe, Aspose.Cells zapewnia wydajniejsze i bogatsze w funkcje rozwiązanie dostosowane do aplikacji .NET.
+**Czy możliwe jest sortowanie danych bez użycia Aspose.Cells?**  
+Choć jest to możliwe, Aspose.Cells zapewnia wydajniejsze i bogatsze w funkcje rozwiązanie dostosowane do aplikacji .NET.
 
-5. **Jak mogę uzyskać pomoc, jeśli napotkam problem?**
-   - Odwiedź [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9) aby uzyskać pomoc od ekspertów społeczności i deweloperów.
+**Jak mogę uzyskać pomoc, jeśli napotkam problem?**  
+Odwiedź [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9) aby uzyskać pomoc od ekspertów społeczności i deweloperów.
 
 ## Zasoby
 - **Dokumentacja:** Przeglądaj szczegółowe przewodniki na stronie [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/).

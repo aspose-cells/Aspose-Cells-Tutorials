@@ -122,16 +122,21 @@ Az útmutató követésével megtanultad, hogyan törölheted az összes oldalt�
 Javasoljuk, hogy próbáld ki ezt a megoldást, és fedezd fel az Aspose.Cells kiterjedt képességeit. Jó kódolást!
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells .NET-hez?**
-   - Egy hatékony függvénykönyvtár Excel-fájlok programozott kezeléséhez C# használatával.
-2. **Hogyan telepíthetem az Aspose.Cells-t a projektembe?**
-   - A .NET CLI vagy a csomagkezelő használatával adhatja hozzá függőségként.
-3. **Használhatom az Aspose.Cells-t licenc vásárlása nélkül?**
-   - Igen, kezdje ingyenes próbaverzióval, vagy szerezzen be ideiglenes licencet a kiterjesztett hozzáféréshez.
-4. **Ez a módszer kompatibilis az Excel fájlok összes verziójával?**
-   - Igen, az Aspose.Cells számos formátumot támogat, beleértve az .xls és .xlsx fájlokat is.
-5. **Mi van, ha hibákba ütközöm a fájl mentése közben?**
-   - Győződjön meg a könyvtár elérési utak helyességéről, és ellenőrizze a megfelelő írási jogosultságokat.
+
+**Mi az Aspose.Cells .NET-hez?**  
+Egy hatékony függvénykönyvtár Excel-fájlok programozott kezeléséhez C# használatával.
+
+**Hogyan telepíthetem az Aspose.Cells-t a projektembe?**  
+A .NET CLI vagy a csomagkezelő használatával adhatja hozzá függőségként.
+
+**Használhatom az Aspose.Cells-t licenc vásárlása nélkül?**  
+Igen, kezdje ingyenes próbaverzióval, vagy szerezzen be ideiglenes licencet a kiterjesztett hozzáféréshez.
+
+**Ez a módszer kompatibilis az Excel fájlok összes verziójával?**  
+Igen, az Aspose.Cells számos formátumot támogat, beleértve az .xls és .xlsx fájlokat is.
+
+**Mi van, ha hibákba ütközöm a fájl mentése közben?**  
+Győződjön meg a könyvtár elérési utak helyességéről, és ellenőrizze a megfelelő írási jogosultságokat.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

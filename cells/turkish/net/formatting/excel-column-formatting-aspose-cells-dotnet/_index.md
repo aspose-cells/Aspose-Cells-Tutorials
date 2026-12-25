@@ -163,16 +163,21 @@ Artık Aspose.Cells for .NET kullanarak Excel'de sütun biçimlendirme sanatınd
 **Harekete geçirici mesaj:** Veri sunumu oyununuzu bir üst seviyeye taşımak için bu teknikleri projelerinize uygulamayı deneyin!
 
 ## SSS Bölümü
-1. **Birden fazla stili aynı anda nasıl uygularım?**
-   - Kullanın `StyleFlag` Toplu olarak hangi stil niteliklerini uygulamak istediğinizi belirtmek için sınıf.
-2. **Aspose.Cells sütunların yanı sıra satırları da biçimlendirebilir mi?**
-   - Evet, satır biçimlendirme için benzer yöntemler mevcuttur `Cells.Rows` koleksiyon.
-3. **Dosyaları .xls dışında bir formatta kaydetmek mümkün müdür?**
-   - Kesinlikle! Aspose.Cells, .xlsx ve .xlsm gibi çeşitli Excel formatlarını destekler.
-4. **Kurulum sırasında bir hatayla karşılaşırsam ne olur?**
-   - Projenizin uyumlu bir .NET Framework sürümünü hedeflediğinden emin olun ve herhangi bir paket çakışması veya ağ sorunu olup olmadığını kontrol edin.
-5. **Hücre kenarlıklarını daha fazla nasıl özelleştirebilirim?**
-   - Keşfetmek `BorderType` Hücrelerin farklı taraflarına farklı stiller uygulamak için TopBorder, LeftBorder vb. seçenekler.
+
+**Birden fazla stili aynı anda nasıl uygularım?**  
+Kullanın `StyleFlag` Toplu olarak hangi stil niteliklerini uygulamak istediğinizi belirtmek için sınıf.
+
+**Aspose.Cells sütunların yanı sıra satırları da biçimlendirebilir mi?**  
+Evet, satır biçimlendirme için benzer yöntemler mevcuttur `Cells.Rows` koleksiyon.
+
+**Dosyaları .xls dışında bir formatta kaydetmek mümkün müdür?**  
+Kesinlikle! Aspose.Cells, .xlsx ve .xlsm gibi çeşitli Excel formatlarını destekler.
+
+**Kurulum sırasında bir hatayla karşılaşırsam ne olur?**  
+Projenizin uyumlu bir .NET Framework sürümünü hedeflediğinden emin olun ve herhangi bir paket çakışması veya ağ sorunu olup olmadığını kontrol edin.
+
+**Hücre kenarlıklarını daha fazla nasıl özelleştirebilirim?**  
+Keşfetmek `BorderType` Hücrelerin farklı taraflarına farklı stiller uygulamak için TopBorder, LeftBorder vb. seçenekler.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/cells/net/)

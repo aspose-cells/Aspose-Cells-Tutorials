@@ -112,16 +112,21 @@ Siguiendo este tutorial, ha aprendido a ampliar el motor de cálculo utilizando 
 Para explorar más a fondo las características de Aspose.Cells, considere experimentar con otras funciones o integrar esta solución en proyectos más grandes. ¡Las posibilidades son infinitas!
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo integro motores de cálculo personalizados con sistemas existentes?**
-   - Asegúrese de la compatibilidad probando los puntos de integración y adaptando los flujos de datos según sea necesario.
-2. **¿Puedo modificar otras funciones de Excel además de SUMA usando Aspose.Cells?**
-   - Sí, puedes ampliar el motor para alterar el comportamiento de cualquier función de Excel.
-3. **¿Qué pasa si mis cálculos necesitan una lógica más compleja que agregar un valor constante?**
-   - Puede implementar declaraciones condicionales y lógica adicional dentro de su `calculate` método.
-4. **¿Cómo manejo los errores en las funciones de cálculo personalizadas?**
-   - Implemente el manejo de excepciones en torno a operaciones críticas para gestionar entradas inesperadas con elegancia.
-5. **¿Es esta solución escalable para aplicaciones empresariales?**
-   - Con una gestión adecuada de los recursos, este enfoque es altamente escalable para aplicaciones a gran escala.
+
+**¿Cómo integro motores de cálculo personalizados con sistemas existentes?**  
+Asegúrese de la compatibilidad probando los puntos de integración y adaptando los flujos de datos según sea necesario.
+
+**¿Puedo modificar otras funciones de Excel además de SUMA usando Aspose.Cells?**  
+Sí, puedes ampliar el motor para alterar el comportamiento de cualquier función de Excel.
+
+**¿Qué pasa si mis cálculos necesitan una lógica más compleja que agregar un valor constante?**  
+Puede implementar declaraciones condicionales y lógica adicional dentro de su `calculate` método.
+
+**¿Cómo manejo los errores en las funciones de cálculo personalizadas?**  
+Implemente el manejo de excepciones en torno a operaciones críticas para gestionar entradas inesperadas con elegancia.
+
+**¿Es esta solución escalable para aplicaciones empresariales?**  
+Con una gestión adecuada de los recursos, este enfoque es altamente escalable para aplicaciones a gran escala.
 
 ## Recursos
 - [Documentación de Java de Aspose.Cells](https://reference.aspose.com/cells/java/)

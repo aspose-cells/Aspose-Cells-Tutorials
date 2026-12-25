@@ -114,16 +114,21 @@ Dengan memanfaatkan Aspose.Cells untuk Java, Anda dapat dengan mudah mengonversi
 Siap mengonversi lembar kerja Anda sendiri? Mulailah dengan mengintegrasikan langkah-langkah yang diuraikan di atas ke dalam proyek Anda hari ini!
 
 ## GYIK szekció
-1. **Untuk apa Aspose.Cells for Java digunakan?**
-   - Ini adalah pustaka yang memfasilitasi pembuatan, manipulasi, dan konversi file Excel dalam aplikasi Java.
-2. **Bagaimana cara memastikan keluaran HTML saya mempertahankan formatnya?**
-   - Használat `HtmlSaveOptions` -vel `setPresentationPreference(true)` untuk meningkatkan tampilan visual berkas HTML Anda.
-3. **Az Aspose.Cells hatékonyan tudja kezelni a nagy Excel fájlokat?**
-   - Ya, dengan menggunakan API streaming dan mengoptimalkan manajemen memori di Java.
-4. **Apakah mungkin untuk mengubah beberapa lembar menjadi halaman HTML terpisah?**
-   - Meskipun tidak dibahas secara langsung di sini, Anda dapat mengulangi setiap lembar kerja dan menyimpannya secara individual dengan opsi spesifiknya.
-5. **Bagaimana cara memecahkan masalah umum dengan Aspose.Cells?**
-   - Ellenőrizze a [Aspose támogatói fórum](https://forum.aspose.com/c/cells/9) untuk mendapatkan solusi atau menghubungi tim dukungan mereka.
+
+**Untuk apa Aspose.Cells for Java digunakan?**  
+Ini adalah pustaka yang memfasilitasi pembuatan, manipulasi, dan konversi file Excel dalam aplikasi Java.
+
+**Bagaimana cara memastikan keluaran HTML saya mempertahankan formatnya?**  
+Használat `HtmlSaveOptions` -vel `setPresentationPreference(true)` untuk meningkatkan tampilan visual berkas HTML Anda.
+
+**Az Aspose.Cells hatékonyan tudja kezelni a nagy Excel fájlokat?**  
+Ya, dengan menggunakan API streaming dan mengoptimalkan manajemen memori di Java.
+
+**Apakah mungkin untuk mengubah beberapa lembar menjadi halaman HTML terpisah?**  
+Meskipun tidak dibahas secara langsung di sini, Anda dapat mengulangi setiap lembar kerja dan menyimpannya secara individual dengan opsi spesifiknya.
+
+**Bagaimana cara memecahkan masalah umum dengan Aspose.Cells?**  
+Ellenőrizze a [Aspose támogatói fórum](https://forum.aspose.com/c/cells/9) untuk mendapatkan solusi atau menghubungi tim dukungan mereka.
 
 ## Erőforrás
 - **Dokumentáció**: [Referensi Java Aspose.Cells](https://reference.aspose.com/cells/java/)

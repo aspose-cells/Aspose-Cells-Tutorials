@@ -169,20 +169,20 @@ In questa guida, hai imparato come gestire efficacemente le tabelle pivot nidifi
 
 ## Sezione FAQ
 
-1. **Che cos'è Aspose.Cells per Java?**
-   - Una libreria che consente agli sviluppatori Java di creare, manipolare e convertire file Excel a livello di programmazione.
-   
-2. **Come posso assicurarmi che le mie tabelle pivot vengano aggiornate automaticamente in Java?**
-   - Utilizzare il `refreshData()` metodo all'interno di un ciclo su tutte le tabelle pivot figlio.
-   
-3. **Aspose.Cells è in grado di gestire in modo efficiente file Excel di grandi dimensioni?**
-   - Sì, con una corretta gestione della memoria ed elaborando i dati in blocchi più piccoli.
+**Che cos'è Aspose.Cells per Java?**  
+Una libreria che consente agli sviluppatori Java di creare, manipolare e convertire file Excel a livello di programmazione.
 
-4. **È possibile integrare Aspose.Cells con altri framework Java?**
-   - Assolutamente! Si integra perfettamente con Spring Boot, JPA e altro ancora.
+**Come posso assicurarmi che le mie tabelle pivot vengano aggiornate automaticamente in Java?**  
+Utilizzare il `refreshData()` metodo all'interno di un ciclo su tutte le tabelle pivot figlio.
 
-5. **Come posso risolvere i problemi relativi alle tabelle pivot che non vengono aggiornate?**
-   - Assicurati di chiamare entrambi `refreshData()` E `calculateData()` metodi su ogni tabella pivot figlia.
+**Aspose.Cells è in grado di gestire in modo efficiente file Excel di grandi dimensioni?**  
+Sì, con una corretta gestione della memoria ed elaborando i dati in blocchi più piccoli.
+
+**È possibile integrare Aspose.Cells con altri framework Java?**  
+Assolutamente! Si integra perfettamente con Spring Boot, JPA e altro ancora.
+
+**Come posso risolvere i problemi relativi alle tabelle pivot che non vengono aggiornate?**  
+Assicurati di chiamare entrambi `refreshData()` E `calculateData()` metodi su ogni tabella pivot figlia.
 
 ## Risorse
 

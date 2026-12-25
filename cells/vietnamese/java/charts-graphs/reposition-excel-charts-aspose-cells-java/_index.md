@@ -152,16 +152,21 @@ Trong hướng dẫn này, chúng tôi đã hướng dẫn cách định vị l�
 **Các bước tiếp theo:** Thử nghiệm các tính năng thao tác biểu đồ khác do Aspose.Cells cung cấp hoặc khám phá khả năng của nó trong các tình huống khác nhau như xử lý nhiều trang tính hoặc tự động hóa toàn bộ quy trình làm việc.
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để cài đặt Aspose.Cells cho các dự án không phải Maven/Gradle?**
-   - Tải JAR từ [Tải xuống Aspose](https://releases.aspose.com/cells/java/) và thêm nó vào đường dẫn xây dựng dự án của bạn theo cách thủ công.
-2. **Tôi có thể định vị lại nhiều biểu đồ trong một bảng tính không?**
-   - Vâng, lặp lại `worksheet.getCharts()` để truy cập và sửa đổi từng biểu đồ riêng lẻ.
-3. **Nếu tệp Excel của tôi được bảo vệ bằng mật khẩu thì sao?**
-   - Sử dụng tính năng giải mã của Aspose.Cells để mở khóa tệp trước khi tải tệp đó.
-4. **Có hỗ trợ các định dạng tệp khác như CSV hoặc XLSX không?**
-   - Có, Aspose.Cells hỗ trợ nhiều định dạng tệp khác nhau; hãy đảm bảo bạn đang sử dụng đúng tùy chọn tải cho từng loại.
-5. **Tôi có thể tìm thấy các kỹ thuật thao tác biểu đồ nâng cao hơn ở đâu?**
-   - Kiểm tra [Tài liệu toàn diện của Aspose](https://reference.aspose.com/cells/java/) và khám phá diễn đàn cộng đồng của họ để có thêm thông tin chi tiết.
+
+**Làm thế nào để cài đặt Aspose.Cells cho các dự án không phải Maven/Gradle?**  
+Tải JAR từ [Tải xuống Aspose](https://releases.aspose.com/cells/java/) và thêm nó vào đường dẫn xây dựng dự án của bạn theo cách thủ công.
+
+**Tôi có thể định vị lại nhiều biểu đồ trong một bảng tính không?**  
+Vâng, lặp lại `worksheet.getCharts()` để truy cập và sửa đổi từng biểu đồ riêng lẻ.
+
+**Nếu tệp Excel của tôi được bảo vệ bằng mật khẩu thì sao?**  
+Sử dụng tính năng giải mã của Aspose.Cells để mở khóa tệp trước khi tải tệp đó.
+
+**Có hỗ trợ các định dạng tệp khác như CSV hoặc XLSX không?**  
+Có, Aspose.Cells hỗ trợ nhiều định dạng tệp khác nhau; hãy đảm bảo bạn đang sử dụng đúng tùy chọn tải cho từng loại.
+
+**Tôi có thể tìm thấy các kỹ thuật thao tác biểu đồ nâng cao hơn ở đâu?**  
+Kiểm tra [Tài liệu toàn diện của Aspose](https://reference.aspose.com/cells/java/) và khám phá diễn đàn cộng đồng của họ để có thêm thông tin chi tiết.
 
 ## Tài nguyên
 - **Tài liệu**: Khám phá hướng dẫn chuyên sâu tại [Tài liệu Aspose](https://reference.aspose.com/cells/java/).

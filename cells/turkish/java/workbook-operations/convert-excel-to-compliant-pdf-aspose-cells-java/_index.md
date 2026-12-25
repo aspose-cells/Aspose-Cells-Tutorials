@@ -176,17 +176,17 @@ Artık Excel çalışma kitaplarını uyumlu PDF'lere dönüştürmek için Aspo
 
 ## SSS Bölümü
 
-1. **PDF/A uyumluluğu nedir?**
-   - PDF/A uyumluluğu, belgelerin uzun vadeli saklama standartlarını karşılamasını sağlayarak arşivlenmeye uygun hale getirir.
+**PDF/A uyumluluğu nedir?**  
+PDF/A uyumluluğu, belgelerin uzun vadeli saklama standartlarını karşılamasını sağlayarak arşivlenmeye uygun hale getirir.
 
-2. **Aspose.Cells kullanarak birden fazla Excel dosyasını aynı anda dönüştürebilir miyim?**
-   - Evet, Excel dosyalarının bulunduğu bir dizinde dolaşabilir ve her birine benzer dönüştürme mantığını uygulayabilirsiniz.
+**Aspose.Cells kullanarak birden fazla Excel dosyasını aynı anda dönüştürebilir miyim?**  
+Evet, Excel dosyalarının bulunduğu bir dizinde dolaşabilir ve her birine benzer dönüştürme mantığını uygulayabilirsiniz.
 
-3. **Aspose.Cells ile PDF kaydederken karşılaşılan yaygın sorunlar nelerdir?**
-   - Yaygın sorunlar arasında, dönüştürme sırasında hatalara yol açan yanlış dosya yolları veya yanlış yapılandırılmış kaydetme seçenekleri yer alır.
+**Aspose.Cells ile PDF kaydederken karşılaşılan yaygın sorunlar nelerdir?**  
+Yaygın sorunlar arasında, dönüştürme sırasında hatalara yol açan yanlış dosya yolları veya yanlış yapılandırılmış kaydetme seçenekleri yer alır.
 
-4. **Aspose.Cells'i kullanarak Excel'de büyük veri kümelerini nasıl işlerim?**
-   - Daha iyi performans için akış API'lerini kullanın ve bellek ayarlarını optimize edin.
+**Aspose.Cells'i kullanarak Excel'de büyük veri kümelerini nasıl işlerim?**  
+Daha iyi performans için akış API'lerini kullanın ve bellek ayarlarını optimize edin.
 
-5. **Farklı PDF/A standartları hakkında daha fazla bilgiyi nerede bulabilirim?**
-   - Keşfedebilirsiniz [Uluslararası Standardizasyon Örgütü (ISO)](https://www.iso.org/standards.html) Çeşitli PDF/A uyumluluk seviyelerine ilişkin ayrıntılı dokümantasyon için web sitesini ziyaret edin.
+**Farklı PDF/A standartları hakkında daha fazla bilgiyi nerede bulabilirim?**  
+Keşfedebilirsiniz [Uluslararası Standardizasyon Örgütü (ISO)](https://www.iso.org/standards.html) Çeşitli PDF/A uyumluluk seviyelerine ilişkin ayrıntılı dokümantasyon için web sitesini ziyaret edin.

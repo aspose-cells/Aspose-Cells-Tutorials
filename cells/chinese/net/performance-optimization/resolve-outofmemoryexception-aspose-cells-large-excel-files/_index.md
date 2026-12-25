@@ -135,20 +135,20 @@ Console.WriteLine("File has been loaded successfully");
 
 ## 常见问题解答部分
 
-1. **什么是 `OutOfMemoryException`？** 
-   当程序在数据加载或处理过程中耗尽可用系统内存时发生的错误。
+**什么是 `OutOfMemoryException`？**  
+当程序在数据加载或处理过程中耗尽可用系统内存时发生的错误。
 
-2. **Aspose.Cells 如何帮助解决这个问题？**
-   通过配置内存设置，它可以优化文件操作期间内存的使用方式。
+**Aspose.Cells 如何帮助解决这个问题？**  
+通过配置内存设置，它可以优化文件操作期间内存的使用方式。
 
-3. **我可以免费使用 Aspose.Cells 吗？**
-   是的，可以免费试用 [这里](https://releases。aspose.com/cells/net/).
+**我可以免费使用 Aspose.Cells 吗？**  
+是的，可以免费试用 [这里](https://releases。aspose.com/cells/net/).
 
-4. **如果设置后仍然遇到内存问题该怎么办 `MemoryPreference`？**
-   检查系统的 RAM 可用性并考虑以较小的块处理数据。
+**如果设置后仍然遇到内存问题该怎么办 `MemoryPreference`？**  
+检查系统的 RAM 可用性并考虑以较小的块处理数据。
 
-5. **我可以在哪里获得 Aspose.Cells 的支持？**
-   加入 [Aspose 论坛](https://forum.aspose.com/c/cells/9) 提出问题并与其他用户分享见解。
+**我可以在哪里获得 Aspose.Cells 的支持？**  
+加入 [Aspose 论坛](https://forum.aspose.com/c/cells/9) 提出问题并与其他用户分享见解。
 
 ## 资源
 - **文档**：探索指南 [Aspose 文档](https://reference.aspose.com/cells/net/)

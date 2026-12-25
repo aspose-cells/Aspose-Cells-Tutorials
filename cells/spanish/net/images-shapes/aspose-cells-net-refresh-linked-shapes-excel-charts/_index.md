@@ -156,20 +156,20 @@ Ya domina la actualización de formas vinculadas en gráficos de Excel con Aspos
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es una forma vinculada en Excel?**
-   - Una forma vinculada se refiere a un objeto que se actualiza dinámicamente en función de los datos de celdas específicas.
+**¿Qué es una forma vinculada en Excel?**  
+Una forma vinculada se refiere a un objeto que se actualiza dinámicamente en función de los datos de celdas específicas.
 
-2. **¿Puedo usar Aspose.Cells para .NET con cualquier versión de Excel?**
-   - Sí, pero asegúrese de la compatibilidad consultando la documentación de Aspose.Cells para conocer las versiones compatibles.
+**¿Puedo usar Aspose.Cells para .NET con cualquier versión de Excel?**  
+Sí, pero asegúrese de la compatibilidad consultando la documentación de Aspose.Cells para conocer las versiones compatibles.
 
-3. **¿Cómo puedo manejar los errores durante la carga del libro de trabajo?**
-   - Utilice bloques try-catch para capturar excepciones y depurar problemas de manera efectiva.
+**¿Cómo puedo manejar los errores durante la carga del libro de trabajo?**  
+Utilice bloques try-catch para capturar excepciones y depurar problemas de manera efectiva.
 
-4. **¿Hay alguna manera de actualizar varias formas vinculadas a la vez?**
-   - Recorra cada forma y aplique actualizaciones según sea necesario utilizando los métodos de API Aspose.Cells.
+**¿Hay alguna manera de actualizar varias formas vinculadas a la vez?**  
+Recorra cada forma y aplique actualizaciones según sea necesario utilizando los métodos de API Aspose.Cells.
 
-5. **¿Puede Aspose.Cells actualizar enlaces en hojas de cálculo con fuentes de datos externas?**
-   - Sí, pero asegúrese de que su fuente de datos sea accesible al realizar actualizaciones.
+**¿Puede Aspose.Cells actualizar enlaces en hojas de cálculo con fuentes de datos externas?**  
+Sí, pero asegúrese de que su fuente de datos sea accesible al realizar actualizaciones.
 
 ## Recursos
 - [Documentación de Aspose.Cells](https://reference.aspose.com/cells/net/)

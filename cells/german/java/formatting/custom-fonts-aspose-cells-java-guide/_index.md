@@ -182,14 +182,14 @@ Wir empfehlen Ihnen, diese Lösungen in Ihren Projekten zu implementieren. Bei F
 
 ## FAQ-Bereich
 
-1. **Wie erhalte ich eine vorläufige Lizenz?**
-   - Besuchen [Seite zur temporären Lizenz von Aspose](https://purchase.aspose.com/temporary-license/) und folgen Sie den Anweisungen, um eine kostenlose Testversion anzufordern.
+**Wie erhalte ich eine vorläufige Lizenz?**  
+Besuchen [Seite zur temporären Lizenz von Aspose](https://purchase.aspose.com/temporary-license/) und folgen Sie den Anweisungen, um eine kostenlose Testversion anzufordern.
 
-2. **Kann ich benutzerdefinierte Schriftarten in Excel-Dateien verwenden, ohne sie als PDF zu speichern?**
-   - Ja, benutzerdefinierte Schriftarten können zu Renderingzwecken direkt in Excel-Arbeitsmappen verwendet werden.
+**Kann ich benutzerdefinierte Schriftarten in Excel-Dateien verwenden, ohne sie als PDF zu speichern?**  
+Ja, benutzerdefinierte Schriftarten können zu Renderingzwecken direkt in Excel-Arbeitsmappen verwendet werden.
 
-3. **Was passiert, wenn mein benutzerdefiniertes Schriftartenverzeichnis falsch ist?**
-   - Stellen Sie sicher, dass der Pfad korrekt ist. Andernfalls werden möglicherweise Standardschriftarten verwendet, was zu Inkonsistenzen führt.
+**Was passiert, wenn mein benutzerdefiniertes Schriftartenverzeichnis falsch ist?**  
+Stellen Sie sicher, dass der Pfad korrekt ist. Andernfalls werden möglicherweise Standardschriftarten verwendet, was zu Inkonsistenzen führt.
 
-4. **Wie aktualisiere ich Aspose.Cells in Maven?**
-   - Ändern Sie die Versionsnummer in Ihrem `pom.xml` Datei auf die neueste Version und aktualisieren Sie die Abhängigkeiten.
+**Wie aktualisiere ich Aspose.Cells in Maven?**  
+Ändern Sie die Versionsnummer in Ihrem `pom.xml` Datei auf die neueste Version und aktualisieren Sie die Abhängigkeiten.

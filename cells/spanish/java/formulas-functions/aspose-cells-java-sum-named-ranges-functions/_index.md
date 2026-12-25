@@ -152,16 +152,21 @@ Para un rendimiento óptimo al utilizar Aspose.Cells:
 Este tutorial demostró cómo usar rangos con nombre con funciones SUMA en Aspose.Cells para Java. Aprendió a configurar su proyecto, crear libros, administrar hojas de cálculo, agregar rangos con nombre y guardar archivos de forma eficiente. Para una exploración más profunda, considere profundizar en otras funciones de Aspose.Cells, como la creación de gráficos o la validación de datos. Experimente con diferentes fórmulas y configuraciones para ver cuál se adapta mejor a sus necesidades.
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo instalo Aspose.Cells para Java?**
-   - Utilice Maven o Gradle como se muestra en la sección de configuración.
-2. **¿Qué son los rangos con nombre y por qué utilizarlos?**
-   - Los rangos con nombre proporcionan nombres significativos a las referencias de celda, lo que mejora la claridad y reduce los errores.
-3. **¿Puedo sumar valores de más de dos hojas?**
-   - Sí, modificar el `RefersTo` propiedad del objeto Nombre para incluir referencias de hojas adicionales.
-4. **¿Qué sucede si no se encuentra un rango con nombre durante el cálculo?**
-   - Aspose.Cells generará un error; asegúrese de que todos los nombres estén definidos correctamente antes de calcular.
-5. **¿Cómo puedo manejar grandes conjuntos de datos de manera eficiente con Aspose.Cells?**
-   - Utilice estructuras de datos óptimas y administre la memoria de manera eficaz eliminando objetos cuando ya no sean necesarios.
+
+**¿Cómo instalo Aspose.Cells para Java?**  
+Utilice Maven o Gradle como se muestra en la sección de configuración.
+
+**¿Qué son los rangos con nombre y por qué utilizarlos?**  
+Los rangos con nombre proporcionan nombres significativos a las referencias de celda, lo que mejora la claridad y reduce los errores.
+
+**¿Puedo sumar valores de más de dos hojas?**  
+Sí, modificar el `RefersTo` propiedad del objeto Nombre para incluir referencias de hojas adicionales.
+
+**¿Qué sucede si no se encuentra un rango con nombre durante el cálculo?**  
+Aspose.Cells generará un error; asegúrese de que todos los nombres estén definidos correctamente antes de calcular.
+
+**¿Cómo puedo manejar grandes conjuntos de datos de manera eficiente con Aspose.Cells?**  
+Utilice estructuras de datos óptimas y administre la memoria de manera eficaz eliminando objetos cuando ya no sean necesarios.
 
 ## Recursos
 - [Documentación de Aspose.Cells para Java](https://reference.aspose.com/cells/java/)

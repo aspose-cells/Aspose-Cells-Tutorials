@@ -158,16 +158,21 @@ Trong phần này, chúng ta sẽ khám phá cách chuyển đổi các tệp Ex
 Bây giờ bạn đã học cách chuyển đổi các tệp Excel thành các định dạng PNG, TIFF và PDF bằng Aspose.Cells for Java. Các kỹ năng này sẽ cải thiện đáng kể khả năng trình bày dữ liệu của bạn. Để khám phá thêm các chức năng của Aspose.Cells, hãy tham khảo [tài liệu](https://reference.aspose.com/cells/java/) hoặc dùng thử miễn phí.
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi phải xử lý các tệp Excel lớn như thế nào?**
-   - Hãy cân nhắc việc chia nhỏ các bảng tính lớn thành những bảng tính nhỏ hơn để xử lý hiệu quả hơn.
-2. **Tôi có thể tùy chỉnh độ phân giải hình ảnh khi kết xuất không?**
-   - Có, hãy điều chỉnh cài đặt DPI trong `ImageOrPrintOptions`.
-3. **Nếu phông chữ mặc định của tôi không khả dụng trên tất cả các hệ thống thì sao?**
-   - Đảm bảo phông chữ mặc định đã chọn được cài đặt trên tất cả các hệ thống mục tiêu.
-4. **Tôi phải làm thế nào để xin giấy phép tạm thời?**
-   - Thăm nom [Trang giấy phép tạm thời của Aspose](https://purchase.aspose.com/temporary-license/) để được hướng dẫn.
-5. **Tôi có thể tìm sự hỗ trợ ở đâu nếu gặp vấn đề?**
-   - Sử dụng [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9) để tìm kiếm sự hỗ trợ từ cộng đồng và các chuyên gia của Aspose.
+
+**Tôi phải xử lý các tệp Excel lớn như thế nào?**  
+Hãy cân nhắc việc chia nhỏ các bảng tính lớn thành những bảng tính nhỏ hơn để xử lý hiệu quả hơn.
+
+**Tôi có thể tùy chỉnh độ phân giải hình ảnh khi kết xuất không?**  
+Có, hãy điều chỉnh cài đặt DPI trong `ImageOrPrintOptions`.
+
+**Nếu phông chữ mặc định của tôi không khả dụng trên tất cả các hệ thống thì sao?**  
+Đảm bảo phông chữ mặc định đã chọn được cài đặt trên tất cả các hệ thống mục tiêu.
+
+**Tôi phải làm thế nào để xin giấy phép tạm thời?**  
+Thăm nom [Trang giấy phép tạm thời của Aspose](https://purchase.aspose.com/temporary-license/) để được hướng dẫn.
+
+**Tôi có thể tìm sự hỗ trợ ở đâu nếu gặp vấn đề?**  
+Sử dụng [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9) để tìm kiếm sự hỗ trợ từ cộng đồng và các chuyên gia của Aspose.
 
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu Java Aspose.Cells](https://reference.aspose.com/cells/java/)

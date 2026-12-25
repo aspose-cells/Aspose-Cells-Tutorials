@@ -160,20 +160,20 @@ Bây giờ bạn đã thành thạo việc tạo và sử dụng các phạm vi 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để cập nhật phạm vi được đặt tên?**
-   - Truy cập vào `Name` đối tượng sử dụng `getNames().get(index)` và sửa đổi nó `RefersTo` tài sản.
-   
-2. **Phạm vi được đặt tên có thể bao gồm nhiều ô không?**
-   - Có, bạn có thể thiết lập `RefersTo` đến một phạm vi ô như `"=Sheet1!$A$3:$B$10"`.
+**Làm thế nào để cập nhật phạm vi được đặt tên?**  
+Truy cập vào `Name` đối tượng sử dụng `getNames().get(index)` và sửa đổi nó `RefersTo` tài sản.
 
-3. **Nếu công thức của tôi không tự động cập nhật thì sao?**
-   - Đảm bảo bạn gọi `book.calculateFormula()` sau khi thiết lập giá trị hoặc công thức.
+**Phạm vi được đặt tên có thể bao gồm nhiều ô không?**  
+Có, bạn có thể thiết lập `RefersTo` đến một phạm vi ô như `"=Sheet1!$A$3:$B$10"`.
 
-4. **Làm thế nào để xóa một phạm vi được đặt tên?**
-   - Sử dụng `worksheets.getNames().remove(index)` Ở đâu `index` là vị trí của phạm vi được đặt tên trong bộ sưu tập.
+**Nếu công thức của tôi không tự động cập nhật thì sao?**  
+Đảm bảo bạn gọi `book.calculateFormula()` sau khi thiết lập giá trị hoặc công thức.
 
-5. **Có giới hạn nào về số lượng phạm vi được đặt tên không?**
-   - Mặc dù bị hạn chế về mặt kỹ thuật, nhưng những hạn chế thực tế lại phụ thuộc vào độ phức tạp và kích thước của bảng tính của bạn.
+**Làm thế nào để xóa một phạm vi được đặt tên?**  
+Sử dụng `worksheets.getNames().remove(index)` Ở đâu `index` là vị trí của phạm vi được đặt tên trong bộ sưu tập.
+
+**Có giới hạn nào về số lượng phạm vi được đặt tên không?**  
+Mặc dù bị hạn chế về mặt kỹ thuật, nhưng những hạn chế thực tế lại phụ thuộc vào độ phức tạp và kích thước của bảng tính của bạn.
 
 ## Tài nguyên
 

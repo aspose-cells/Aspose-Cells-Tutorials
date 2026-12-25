@@ -116,16 +116,22 @@ A integração do Aspose.Cells com outros sistemas pode automatizar a geração 
 Seguindo este guia, você aprendeu a carregar um arquivo do Excel, acessar elementos específicos dentro dele e adicionar segmentações programaticamente usando o Aspose.Cells para .NET. Agora que você já domina essas habilidades, considere explorar outros recursos do Aspose.Cells para aprimorar suas capacidades de gerenciamento de dados.
 **Próximos passos:** Tente integrar essas técnicas em um projeto maior ou explore funcionalidades adicionais do Aspose.Cells, como gráficos e tabelas dinâmicas.
 ## Seção de perguntas frequentes
-1. **Como lidar com arquivos grandes do Excel com segmentadores?**
-   - Use métodos de eficiência de memória fornecidos pelo Aspose.Cells, como APIs de streaming.
-2. **Posso adicionar vários segmentadores à mesma tabela?**
-   - Sim, crie fatiadores adicionais chamando `worksheet.Slicers.Add()` com parâmetros diferentes.
-3. **E se meu segmentador não aparecer no Excel?**
-   - Verifique se o caminho do diretório de saída está correto e se sua pasta de trabalho foi salva com sucesso.
-4. **Posso personalizar a aparência do fatiador programaticamente?**
-   - Sim, o Aspose.Cells permite a personalização de estilos de segmentação por meio de propriedades adicionais.
-5. **Há suporte para outros formatos de arquivo com o Aspose.Cells?**
-   - Sim, o Aspose.Cells suporta vários formatos de arquivo, incluindo XLSX, CSV e mais.
+
+**Como lidar com arquivos grandes do Excel com segmentadores?**  
+Use métodos de eficiência de memória fornecidos pelo Aspose.Cells, como APIs de streaming.
+
+**Posso adicionar vários segmentadores à mesma tabela?**  
+Sim, crie fatiadores adicionais chamando `worksheet.Slicers.Add()` com parâmetros diferentes.
+
+**E se meu segmentador não aparecer no Excel?**  
+Verifique se o caminho do diretório de saída está correto e se sua pasta de trabalho foi salva com sucesso.
+
+**Posso personalizar a aparência do fatiador programaticamente?**  
+Sim, o Aspose.Cells permite a personalização de estilos de segmentação por meio de propriedades adicionais.
+
+**Há suporte para outros formatos de arquivo com o Aspose.Cells?**  
+Sim, o Aspose.Cells suporta vários formatos de arquivo, incluindo XLSX, CSV e mais.
+
 ## Recursos
 - [Documentação do Aspose.Cells](https://reference.aspose.com/cells/net/)
 - [Baixe Aspose.Cells para .NET](https://releases.aspose.com/cells/net/)

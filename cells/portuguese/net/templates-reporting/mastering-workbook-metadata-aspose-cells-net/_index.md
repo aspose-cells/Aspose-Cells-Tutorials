@@ -146,20 +146,20 @@ Pronto para mergulhar mais fundo? Confira o [Documentação do Aspose.Cells](htt
 
 ## Seção de perguntas frequentes
 
-1. **O que são metadados em arquivos do Excel?**
-   - Os metadados incluem informações sobre um arquivo do Excel, como detalhes de autoria, data de criação e propriedades personalizadas adicionadas para fins específicos.
+**O que são metadados em arquivos do Excel?**  
+Os metadados incluem informações sobre um arquivo do Excel, como detalhes de autoria, data de criação e propriedades personalizadas adicionadas para fins específicos.
 
-2. **Como adiciono uma licença temporária ao Aspose.Cells?**
-   - Visite o [página de licença temporária](https://purchase.aspose.com/temporary-license/) Para solicitar um, siga as instruções fornecidas.
+**Como adiciono uma licença temporária ao Aspose.Cells?**  
+Visite o [página de licença temporária](https://purchase.aspose.com/temporary-license/) Para solicitar um, siga as instruções fornecidas.
 
-3. **Posso usar o Aspose.Cells com projetos .NET Core?**
-   - Sim, o Aspose.Cells é compatível com aplicativos .NET Framework e .NET Core.
+**Posso usar o Aspose.Cells com projetos .NET Core?**  
+Sim, o Aspose.Cells é compatível com aplicativos .NET Framework e .NET Core.
 
-4. **Quais são os problemas comuns ao definir metadados?**
-   - Certifique-se de que os caminhos dos arquivos estejam corretos e que você tenha as permissões necessárias para ler/gravar arquivos nesses locais.
+**Quais são os problemas comuns ao definir metadados?**  
+Certifique-se de que os caminhos dos arquivos estejam corretos e que você tenha as permissões necessárias para ler/gravar arquivos nesses locais.
 
-5. **Como posso remover propriedades personalizadas de documentos?**
-   - Usar `meta.CustomDocumentProperties.Remove("PropertyName")` para excluir propriedades específicas.
+**Como posso remover propriedades personalizadas de documentos?**  
+Usar `meta.CustomDocumentProperties.Remove("PropertyName")` para excluir propriedades específicas.
 
 ## Recursos
 

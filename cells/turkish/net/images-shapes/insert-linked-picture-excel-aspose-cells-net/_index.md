@@ -145,16 +145,21 @@ Becerilerinizi daha da geliştirmek için Aspose.Cells'in veri içe/dışa aktar
 Bu çözümü bir sonraki projenizde uygulayın ve Aspose.Cells for .NET'in gücünü deneyimleyin!
 
 ## SSS Bölümü
-1. **Mevcut bağlantılı bir resmi nasıl güncellerim?**
-   - Resim URL'sini kullanarak değiştirin `AddLinkedPicture` yeni adresiyle.
-2. **Özel web adreslerine bağlantı verebilir miyim?**
-   - Evet, uygulamanızın erişim hakları olduğu sürece.
-3. **Resimleri birbirine bağlarken karşılaşılan yaygın sorunlar nelerdir?**
-   - Hatalı URL'ler veya ağ kısıtlamaları görselin yüklenmesini engelleyebilir.
-4. **Bağlantılı resimler dosya boyutunu nasıl etkiler?**
-   - Bağlantılı resimler gömülü olmadıkları için Excel dosya boyutunu artırmazlar.
-5. **Aspose.Cells farklı görüntü formatlarını işleyebilir mi?**
-   - Evet, JPEG ve PNG gibi web dostu formatları destekler.
+
+**Mevcut bağlantılı bir resmi nasıl güncellerim?**  
+Resim URL'sini kullanarak değiştirin `AddLinkedPicture` yeni adresiyle.
+
+**Özel web adreslerine bağlantı verebilir miyim?**  
+Evet, uygulamanızın erişim hakları olduğu sürece.
+
+**Resimleri birbirine bağlarken karşılaşılan yaygın sorunlar nelerdir?**  
+Hatalı URL'ler veya ağ kısıtlamaları görselin yüklenmesini engelleyebilir.
+
+**Bağlantılı resimler dosya boyutunu nasıl etkiler?**  
+Bağlantılı resimler gömülü olmadıkları için Excel dosya boyutunu artırmazlar.
+
+**Aspose.Cells farklı görüntü formatlarını işleyebilir mi?**  
+Evet, JPEG ve PNG gibi web dostu formatları destekler.
 
 ## Kaynaklar
 - **Belgeler:** [Aspose.Cells for .NET Belgeleri](https://reference.aspose.com/cells/net/)

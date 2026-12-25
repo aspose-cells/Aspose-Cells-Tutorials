@@ -149,20 +149,20 @@ Klaar om deze kennis in de praktijk te brengen? Experimenteer door een voorbeeld
 
 ## FAQ-sectie
 
-1. **Wat is de beste manier om celgroottes dynamisch aan te passen met tekstomloop in Java met behulp van Aspose.Cells?**
-   - Gebruik `autoFitRow` En `autoFitColumn` Methoden om automatisch formaten aan te passen op basis van de inhoud.
+**Wat is de beste manier om celgroottes dynamisch aan te passen met tekstomloop in Java met behulp van Aspose.Cells?**  
+Gebruik `autoFitRow` En `autoFitColumn` Methoden om automatisch formaten aan te passen op basis van de inhoud.
 
-2. **Kan ik verschillende stijlen toepassen op tekstterugloop in meerdere cellen?**
-   - Ja, u kunt verschillende Style-objecten maken en deze indien nodig afzonderlijk toepassen.
+**Kan ik verschillende stijlen toepassen op tekstterugloop in meerdere cellen?**  
+Ja, u kunt verschillende Style-objecten maken en deze indien nodig afzonderlijk toepassen.
 
-3. **Hoe ga ik om met uitzonderingen bij het opslaan van een Excel-bestand met Aspose.Cells in Java?**
-   - Gebruik try-catch-blokken rond de `save` methode om eventuele IOExceptions op te vangen.
+**Hoe ga ik om met uitzonderingen bij het opslaan van een Excel-bestand met Aspose.Cells in Java?**  
+Gebruik try-catch-blokken rond de `save` methode om eventuele IOExceptions op te vangen.
 
-4. **Is er een manier om de wijzigingen vooraf te bekijken voordat ik de werkmap opsla met Aspose.Cells?**
-   - Hoewel er geen directe voorvertoning beschikbaar is, kunt u de celwaarden en -stijlen programmatisch bekijken voordat u ze opslaat.
+**Is er een manier om de wijzigingen vooraf te bekijken voordat ik de werkmap opsla met Aspose.Cells?**  
+Hoewel er geen directe voorvertoning beschikbaar is, kunt u de celwaarden en -stijlen programmatisch bekijken voordat u ze opslaat.
 
-5. **Kan tekstomloop voorwaardelijk worden toegepast op basis van de lengte van de inhoud in Java met behulp van Aspose.Cells?**
-   - Ja, implementeer logica die de lengte van de inhoud controleert en tekstomloop dienovereenkomstig toepast.
+**Kan tekstomloop voorwaardelijk worden toegepast op basis van de lengte van de inhoud in Java met behulp van Aspose.Cells?**  
+Ja, implementeer logica die de lengte van de inhoud controleert en tekstomloop dienovereenkomstig toepast.
 
 ## Bronnen
 

@@ -135,16 +135,21 @@ Dalam tutorial ini, Anda telah mempelajari cara mengatur tinggi baris dalam lemb
 Bereksperimenlah dengan fitur Aspose.Cells lainnya untuk lebih mengotomatiskan dan mengoptimalkan tugas spreadsheet Anda. Pelajari lebih dalam dokumentasi mereka untuk fungsi yang lebih canggih!
 
 ## GYIK szekció
-1. **Bagaimana cara mengatur tinggi baris individual?**
-   - Használat `getCells().setRowHeight(row, height)` metode dimana `row` adalah indeks dan `height` dalam poin.
-2. **Bisakah saya menyesuaikan lebar kolom dengan cara yang sama?**
-   - Igen, használom `setColumnWidth(columnIndex, widthInPoints)` untuk kolom.
-3. **Bagaimana jika versi Aspose.Cells saya sudah kedaluwarsa?**
-   - Perbarui dependensi Anda ke rilis stabil terbaru untuk mengakses fitur baru dan perbaikan bug.
-4. **Bagaimana cara menangani pengecualian selama operasi file?**
-   - Terapkan blok try-catch di sekitar operasi file untuk mengelola kesalahan dengan baik.
-5. **Hol találok további példákat az Aspose.Cells használatára?**
-   - Fedezze fel a hivatalos [Referensi Java Aspose.Cells](https://reference.aspose.com/cells/java/) átfogó útmutatókért és kódmintákért.
+
+**Bagaimana cara mengatur tinggi baris individual?**  
+Használat `getCells().setRowHeight(row, height)` metode dimana `row` adalah indeks dan `height` dalam poin.
+
+**Bisakah saya menyesuaikan lebar kolom dengan cara yang sama?**  
+Igen, használom `setColumnWidth(columnIndex, widthInPoints)` untuk kolom.
+
+**Bagaimana jika versi Aspose.Cells saya sudah kedaluwarsa?**  
+Perbarui dependensi Anda ke rilis stabil terbaru untuk mengakses fitur baru dan perbaikan bug.
+
+**Bagaimana cara menangani pengecualian selama operasi file?**  
+Terapkan blok try-catch di sekitar operasi file untuk mengelola kesalahan dengan baik.
+
+**Hol találok további példákat az Aspose.Cells használatára?**  
+Fedezze fel a hivatalos [Referensi Java Aspose.Cells](https://reference.aspose.com/cells/java/) átfogó útmutatókért és kódmintákért.
 
 ## Erőforrás
 - **Dokumentáció**: [Referensi Java Aspose.Cells](https://reference.aspose.com/cells/java/)

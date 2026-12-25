@@ -135,20 +135,20 @@ Megtanultad, hogyan konvertálhatsz egy Excel-diagramot SVG formátumba az Aspos
 
 ## GYIK szekció
 
-1. **Mi az SVG?**
-   - Az SVG a Scalable Vector Graphics (méretezhető vektorgrafika) rövidítése, egy olyan formátum, amely biztosítja a képek méretezését a minőség romlása nélkül.
+**Mi az SVG?**  
+Az SVG a Scalable Vector Graphics (méretezhető vektorgrafika) rövidítése, egy olyan formátum, amely biztosítja a képek méretezését a minőség romlása nélkül.
 
-2. **Több diagramot is konvertálhatok egyszerre?**
-   - Igen, ismételje meg a `Charts` gyűjteményt, és alkalmazza a konverziós logikát minden diagramra.
+**Több diagramot is konvertálhatok egyszerre?**  
+Igen, ismételje meg a `Charts` gyűjteményt, és alkalmazza a konverziós logikát minden diagramra.
 
-3. **Hogyan kezeljem a kivételeket az átalakítás során?**
-   - Használj try-catch blokkokat a kódod körül a lehetséges hibák szabályos kezeléséhez.
+**Hogyan kezeljem a kivételeket az átalakítás során?**  
+Használj try-catch blokkokat a kódod körül a lehetséges hibák szabályos kezeléséhez.
 
-4. **Ingyenes az Aspose.Cells kereskedelmi célú felhasználása?**
-   - Létezik próbaverzió, de kereskedelmi alkalmazásokhoz licencet kell vásárolni.
+**Ingyenes az Aspose.Cells kereskedelmi célú felhasználása?**  
+Létezik próbaverzió, de kereskedelmi alkalmazásokhoz licencet kell vásárolni.
 
-5. **Milyen más formátumokban menthetem el a diagramjaimat?**
-   - Az Aspose.Cells különféle kép- és dokumentumformátumokat támogat, beleértve a PNG-t, JPEG-et, PDF-et stb.
+**Milyen más formátumokban menthetem el a diagramjaimat?**  
+Az Aspose.Cells különféle kép- és dokumentumformátumokat támogat, beleértve a PNG-t, JPEG-et, PDF-et stb.
 
 ## Erőforrás
 

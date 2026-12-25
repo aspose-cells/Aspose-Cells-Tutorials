@@ -170,16 +170,21 @@ Anda kini telah mempelajari cara menambahkan bentuk lengkung dengan isian gradie
 **Következő lépések:** Bereksperimenlah dengan menambahkan bentuk yang berbeda atau mengintegrasikan file Excel Anda ke dalam proyek yang lebih besar.
 
 ## GYIK szekció
-1. **Bagaimana cara mulai menggunakan Aspose.Cells untuk Java?**
-   - Instal pustaka melalui Maven/Gradle dan terapkan lisensi jika perlu.
-2. **Bisakah saya menambahkan bentuk lain selain busur?**
-   - Igen, fedezd fel `MsoDrawingType` untuk berbagai pilihan.
-3. **Apa praktik terbaik untuk mengelola file Excel berukuran besar?**
-   - Gunakan API streaming untuk menangani data secara efisien.
-4. **Bagaimana saya dapat menyesuaikan gradien lebih lanjut?**
-   - Bereksperimenlah dengan berbagai gaya gradien dan pemberhentian warna.
-5. **Apakah Aspose.Cells Java gratis untuk digunakan?**
-   - Versi uji coba tersedia, tetapi lisensi mungkin diperlukan untuk fungsionalitas penuh.
+
+**Bagaimana cara mulai menggunakan Aspose.Cells untuk Java?**  
+Instal pustaka melalui Maven/Gradle dan terapkan lisensi jika perlu.
+
+**Bisakah saya menambahkan bentuk lain selain busur?**  
+Igen, fedezd fel `MsoDrawingType` untuk berbagai pilihan.
+
+**Apa praktik terbaik untuk mengelola file Excel berukuran besar?**  
+Gunakan API streaming untuk menangani data secara efisien.
+
+**Bagaimana saya dapat menyesuaikan gradien lebih lanjut?**  
+Bereksperimenlah dengan berbagai gaya gradien dan pemberhentian warna.
+
+**Apakah Aspose.Cells Java gratis untuk digunakan?**  
+Versi uji coba tersedia, tetapi lisensi mungkin diperlukan untuk fungsionalitas penuh.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/java/)

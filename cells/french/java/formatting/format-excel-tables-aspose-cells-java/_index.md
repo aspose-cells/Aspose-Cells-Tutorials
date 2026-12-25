@@ -191,16 +191,21 @@ Le respect de ces bonnes pratiques garantit que votre application reste réactiv
 Vous avez appris à configurer et à utiliser Aspose.Cells pour Java afin de créer, mettre en forme et enrichir des ListObjects dans Excel. Cet outil puissant automatise non seulement les tâches courantes, mais améliore également la présentation de vos données. Poursuivez votre exploration de la documentation d'Aspose.Cells pour découvrir des fonctionnalités plus avancées et les intégrer à vos projets.
 
 ## Section FAQ
-1. **Comment gérer de grands ensembles de données avec Aspose.Cells ?**
-   - Utilisez des techniques de gestion de plage de cellules et de traitement par lots pour optimiser les performances.
-2. **Puis-je personnaliser les styles de tableau au-delà des options prédéfinies ?**
-   - Oui, vous pouvez créer des styles personnalisés en définissant des attributs de formatage spécifiques.
-3. **Est-il possible d'intégrer ListObjects avec d'autres sources de données ?**
-   - Absolument. Aspose.Cells prend en charge divers formats d'importation/exportation de données pour une intégration transparente.
-4. **Que dois-je faire si mon objet de liste ne met pas à jour les totaux comme prévu ?**
-   - Assurez-vous que le type de calcul est correctement défini et vérifiez que votre plage de données est exacte.
-5. **Puis-je utiliser Aspose.Cells dans une application commerciale ?**
-   - Oui, mais assurez-vous de disposer d’une licence appropriée pour une utilisation commerciale.
+
+**Comment gérer de grands ensembles de données avec Aspose.Cells ?**  
+Utilisez des techniques de gestion de plage de cellules et de traitement par lots pour optimiser les performances.
+
+**Puis-je personnaliser les styles de tableau au-delà des options prédéfinies ?**  
+Oui, vous pouvez créer des styles personnalisés en définissant des attributs de formatage spécifiques.
+
+**Est-il possible d'intégrer ListObjects avec d'autres sources de données ?**  
+Absolument. Aspose.Cells prend en charge divers formats d'importation/exportation de données pour une intégration transparente.
+
+**Que dois-je faire si mon objet de liste ne met pas à jour les totaux comme prévu ?**  
+Assurez-vous que le type de calcul est correctement défini et vérifiez que votre plage de données est exacte.
+
+**Puis-je utiliser Aspose.Cells dans une application commerciale ?**  
+Oui, mais assurez-vous de disposer d’une licence appropriée pour une utilisation commerciale.
 
 ## Ressources
 - [Documentation Java d'Aspose.Cells](https://reference.aspose.com/cells/java/)

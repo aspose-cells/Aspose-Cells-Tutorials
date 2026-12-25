@@ -146,16 +146,21 @@ Durch die effiziente Konfiguration von Quell- und Ausgabeverzeichnissen können 
 Indem Sie das Laden von Textdateien mit benutzerdefinierten Trennzeichen und Kodierungen in Aspose.Cells für .NET beherrschen, können Sie Ihre Datenverarbeitungskapazitäten deutlich verbessern. Integrieren Sie diese Techniken in größere Workflows oder kombinieren Sie sie mit anderen Aspose-Bibliotheken für umfassende Dateibearbeitungslösungen. Sind Sie bereit, noch einen Schritt weiterzugehen? Entdecken Sie unsere Ressourcen unten!
 
 ## FAQ-Bereich
-1. **Wie gehe ich mit unterschiedlichen Trennzeichen im selben Datensatz um?**
-   - Verwenden Sie eine dynamische Analyselogik, um bei Bedarf das richtige Trennzeichen zu erkennen und anzuwenden.
-2. **Was ist, wenn meine Textdateien nicht richtig kodiert sind?**
-   - Überprüfen Sie die ursprüngliche Kodierung Ihrer Datei und stellen Sie sicher, dass sie mit der angegebenen übereinstimmt `Encoding` Parameter.
-3. **Kann Aspose.Cells sehr große CSV-Dateien effizient verarbeiten?**
-   - Ja, mit der richtigen Speicherverwaltung und Streaming-Optionen können Sie umfangreiche Datensätze effektiv verarbeiten.
-4. **Gibt es eine Möglichkeit, die Konfiguration von Verzeichnispfaden für die Stapelverarbeitung zu automatisieren?**
-   - Verwenden Sie Konfigurationsdateien oder Umgebungsvariablen, um die Pfadeinrichtung für mehrere Dateivorgänge zu optimieren.
-5. **Was sind die Systemanforderungen für die Verwendung von Aspose.Cells unter Linux?**
-   - Stellen Sie sicher, dass .NET Core installiert und mit Ihrer Distributionsversion kompatibel ist.
+
+**Wie gehe ich mit unterschiedlichen Trennzeichen im selben Datensatz um?**  
+Verwenden Sie eine dynamische Analyselogik, um bei Bedarf das richtige Trennzeichen zu erkennen und anzuwenden.
+
+**Was ist, wenn meine Textdateien nicht richtig kodiert sind?**  
+Überprüfen Sie die ursprüngliche Kodierung Ihrer Datei und stellen Sie sicher, dass sie mit der angegebenen übereinstimmt `Encoding` Parameter.
+
+**Kann Aspose.Cells sehr große CSV-Dateien effizient verarbeiten?**  
+Ja, mit der richtigen Speicherverwaltung und Streaming-Optionen können Sie umfangreiche Datensätze effektiv verarbeiten.
+
+**Gibt es eine Möglichkeit, die Konfiguration von Verzeichnispfaden für die Stapelverarbeitung zu automatisieren?**  
+Verwenden Sie Konfigurationsdateien oder Umgebungsvariablen, um die Pfadeinrichtung für mehrere Dateivorgänge zu optimieren.
+
+**Was sind die Systemanforderungen für die Verwendung von Aspose.Cells unter Linux?**  
+Stellen Sie sicher, dass .NET Core installiert und mit Ihrer Distributionsversion kompatibel ist.
 
 ## Ressourcen
 - [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/)

@@ -121,20 +121,20 @@ Bereit, Ihre Excel-Arbeitsmappen zu sichern? Beginnen Sie noch heute mit der Imp
 
 ## FAQ-Bereich
 
-1. **Was ist eine VBA-Projektsignatur?**
-   - Eine digitale Signatur, die die Authentizität und Integrität einer Arbeitsmappe mit Makros bestätigt.
+**Was ist eine VBA-Projektsignatur?**  
+Eine digitale Signatur, die die Authentizität und Integrität einer Arbeitsmappe mit Makros bestätigt.
 
-2. **Kann ich Aspose.Cells für nichtkommerzielle Zwecke verwenden?**
-   - Ja, Sie können mit einer kostenlosen Testversion beginnen, um die Funktionen für persönliche oder pädagogische Projekte zu erkunden.
+**Kann ich Aspose.Cells für nichtkommerzielle Zwecke verwenden?**  
+Ja, Sie können mit einer kostenlosen Testversion beginnen, um die Funktionen für persönliche oder pädagogische Projekte zu erkunden.
 
-3. **Wie verarbeite ich große Excel-Dateien mit Aspose.Cells?**
-   - Optimieren Sie die Speichernutzung, indem Sie Objekte entsprechend entsorgen und erwägen Sie bei Bedarf die Verarbeitung von Dateien in Blöcken.
+**Wie verarbeite ich große Excel-Dateien mit Aspose.Cells?**  
+Optimieren Sie die Speichernutzung, indem Sie Objekte entsprechend entsorgen und erwägen Sie bei Bedarf die Verarbeitung von Dateien in Blöcken.
 
-4. **Gibt es Support, wenn ich auf Probleme stoße?**
-   - Schauen Sie sich unbedingt die Aspose-Foren für Community-Support an oder wenden Sie sich an den Kundendienst.
+**Gibt es Support, wenn ich auf Probleme stoße?**  
+Schauen Sie sich unbedingt die Aspose-Foren für Community-Support an oder wenden Sie sich an den Kundendienst.
 
-5. **Welche anderen Dokumentformate kann Aspose.Cells verarbeiten?**
-   - Neben Excel-Arbeitsmappen unterstützt es verschiedene Dateiformate wie CSV, ODS und PDF.
+**Welche anderen Dokumentformate kann Aspose.Cells verarbeiten?**  
+Neben Excel-Arbeitsmappen unterstützt es verschiedene Dateiformate wie CSV, ODS und PDF.
 
 ## Ressourcen
 

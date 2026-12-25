@@ -145,20 +145,20 @@ Du har nu bemästrat hur du skapar och formaterar namngivna områden i Excel med
 
 ## FAQ-sektion
 
-1. **Vad är ett namngivet intervall?**
-   Ett namngivet område låter dig tilldela ett beskrivande namn till en specifik uppsättning celler i ett Excel-ark, vilket förenklar datareferering.
+**Vad är ett namngivet intervall?**  
+Ett namngivet område låter dig tilldela ett beskrivande namn till en specifik uppsättning celler i ett Excel-ark, vilket förenklar datareferering.
 
-2. **Hur tillämpar jag flera stilar på ett område med hjälp av Aspose.Cells .NET?**
-   Skapa separat `Style` objekt för varje stilattribut och tillämpa dem sekventiellt med hjälp av `SetStyle` metod.
+**Hur tillämpar jag flera stilar på ett område med hjälp av Aspose.Cells .NET?**  
+Skapa separat `Style` objekt för varje stilattribut och tillämpa dem sekventiellt med hjälp av `SetStyle` metod.
 
-3. **Kan jag använda namngivna områden i olika kalkylblad i samma arbetsbok?**
-   Ja, namngivna områden kan definieras på vilket kalkylblad som helst inom samma arbetsbok, vilket förbättrar referenser mellan ark.
+**Kan jag använda namngivna områden i olika kalkylblad i samma arbetsbok?**  
+Ja, namngivna områden kan definieras på vilket kalkylblad som helst inom samma arbetsbok, vilket förbättrar referenser mellan ark.
 
-4. **Vilka är några vanliga problem när man utformar intervall med Aspose.Cells .NET?**
-   Vanliga problem inkluderar att glömma att tillämpa en licens före operationer eller att felaktigt ange stilattribut på grund av felaktiga egenskapsnamn.
+**Vilka är några vanliga problem när man utformar intervall med Aspose.Cells .NET?**  
+Vanliga problem inkluderar att glömma att tillämpa en licens före operationer eller att felaktigt ange stilattribut på grund av felaktiga egenskapsnamn.
 
-5. **Hur säkerställer jag att mina Excel-filer förblir optimerade efter att jag har använt Aspose.Cells för .NET?**
-   Rensa regelbundet oanvända namngivna områden och stilar och överväg att använda batchuppdateringar för effektivitet.
+**Hur säkerställer jag att mina Excel-filer förblir optimerade efter att jag har använt Aspose.Cells för .NET?**  
+Rensa regelbundet oanvända namngivna områden och stilar och överväg att använda batchuppdateringar för effektivitet.
 
 ## Resurser
 

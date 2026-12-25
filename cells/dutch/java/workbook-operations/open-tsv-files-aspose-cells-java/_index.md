@@ -133,16 +133,20 @@ Ontdek meer functies van Aspose.Cells om uw projecten verder te verbeteren. Expe
 
 ## FAQ-sectie
 
-1. **Hoe verwerk ik grote TSV-bestanden efficiënt?**
-   - Gebruik de streamingtechnieken van Aspose.Cells om gegevens stapsgewijs te verwerken.
-2. **Kan ik TSV-bestanden met Aspose.Cells naar een ander formaat converteren?**
-   - Ja, u kunt uw werkmap eenvoudig exporteren naar verschillende formaten, zoals XLSX of CSV.
-3. **Wat zijn de beperkingen van een gratis proeflicentie?**
-   - Evaluatiewaarschuwingen kunnen voorkomen in documenten die zijn gemaakt met een gratis proeflicentie.
-4. **Is Aspose.Cells Java geschikt voor realtime gegevensverwerking?**
-   - Hoewel het uitstekend is voor batchverwerking, kunt u voor realtimetoepassingen aanvullende optimalisaties overwegen.
-5. **Hoe los ik bestandsindelingsfouten op bij het openen van TSV-bestanden?**
-   - Zorg ervoor dat de LoadOptions correct zijn ingesteld, zodat ze overeenkomen met de indeling van uw bestand.
+**Hoe verwerk ik grote TSV-bestanden efficiënt?**  
+Gebruik de streamingtechnieken van Aspose.Cells om gegevens stapsgewijs te verwerken.
+
+**Kan ik TSV-bestanden met Aspose.Cells naar een ander formaat converteren?**  
+Ja, u kunt uw werkmap eenvoudig exporteren naar verschillende formaten, zoals XLSX of CSV.
+
+**Wat zijn de beperkingen van een gratis proeflicentie?**  
+Evaluatiewaarschuwingen kunnen voorkomen in documenten die zijn gemaakt met een gratis proeflicentie.
+
+**Is Aspose.Cells Java geschikt voor realtime gegevensverwerking?**  
+Hoewel het uitstekend is voor batchverwerking, kunt u voor realtimetoepassingen aanvullende optimalisaties overwegen.
+
+**Hoe los ik bestandsindelingsfouten op bij het openen van TSV-bestanden?**  
+Zorg ervoor dat de LoadOptions correct zijn ingesteld, zodat ze overeenkomen met de indeling van uw bestand.
 
 ## Bronnen
 - [Aspose.Cells-documentatie](https://reference.aspose.com/cells/java/)

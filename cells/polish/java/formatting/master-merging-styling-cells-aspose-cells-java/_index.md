@@ -144,16 +144,21 @@ W tym przewodniku omówiliśmy, jak skutecznie scalać i stylizować komórki za
 **Następne kroki:** Poznaj dodatkowe funkcje, takie jak manipulowanie wykresami, formatowanie warunkowe i sprawdzanie poprawności danych dzięki Aspose.Cells, aby zwiększyć możliwości przetwarzania w programie Excel.
 
 ## Sekcja FAQ
-1. **Czy mogę scalać komórki w wielu arkuszach kalkulacyjnych?**
-   - Tak, ale musisz obsługiwać każdy arkusz osobno w ramach tego samego skoroszytu.
-2. **Czy zawijanie tekstu jest dostępne dla wszystkich typów komórek?**
-   - Zawijanie tekstu jest przeznaczone przede wszystkim do komórek tekstowych i może nie mieć wpływu na komórki zawierające formuły lub obrazy.
-3. **Jak automatyczne dopasowywanie wpływa na wydajność w przypadku dużych zbiorów danych?**
-   - Choć automatyczne dopasowywanie zwiększa czytelność, może ono wydłużyć czas przetwarzania w przypadku obszernych danych; należy je optymalizować, stosując je selektywnie.
-4. **Czy mogę cofnąć operację scalania w kodzie?**
-   - Tak, możesz rozdzielić komórki za pomocą `range.unMerge()` jeśli to konieczne.
-5. **Jakie są najczęstsze problemy ze stylizacją scalonych komórek?**
-   - Upewnij się, że style zostaną zastosowane po scaleniu, aby uniknąć braku wyrównania lub nieprawidłowego formatowania.
+
+**Czy mogę scalać komórki w wielu arkuszach kalkulacyjnych?**  
+Tak, ale musisz obsługiwać każdy arkusz osobno w ramach tego samego skoroszytu.
+
+**Czy zawijanie tekstu jest dostępne dla wszystkich typów komórek?**  
+Zawijanie tekstu jest przeznaczone przede wszystkim do komórek tekstowych i może nie mieć wpływu na komórki zawierające formuły lub obrazy.
+
+**Jak automatyczne dopasowywanie wpływa na wydajność w przypadku dużych zbiorów danych?**  
+Choć automatyczne dopasowywanie zwiększa czytelność, może ono wydłużyć czas przetwarzania w przypadku obszernych danych; należy je optymalizować, stosując je selektywnie.
+
+**Czy mogę cofnąć operację scalania w kodzie?**  
+Tak, możesz rozdzielić komórki za pomocą `range.unMerge()` jeśli to konieczne.
+
+**Jakie są najczęstsze problemy ze stylizacją scalonych komórek?**  
+Upewnij się, że style zostaną zastosowane po scaleniu, aby uniknąć braku wyrównania lub nieprawidłowego formatowania.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/cells/java/)

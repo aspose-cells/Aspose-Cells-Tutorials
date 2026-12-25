@@ -119,16 +119,22 @@ Det här avsnittet visar hur man formaterar en cell med hjälp av olika formater
 Genom att följa den här guiden har du nu verktygen för att effektivt formatera celler i Excel-filer med Aspose.Cells för Java. Detta förbättrar inte bara din datapresentation utan sparar också tid jämfört med manuella justeringar. Utforska fler funktioner i Aspose.Cells genom att besöka deras [dokumentation](https://reference.aspose.com/cells/java/).
 Redo att börja utforma dina Excel-ark? Testa det och utforska möjligheterna!
 ## FAQ-sektion
-1. **Hur ställer jag in anpassade teckensnitt i celler?**
-   - Använda `Font` klassmetoder som `setFontName()` och `setBold()`.
-2. **Kan jag tillämpa stilar villkorligt baserat på cellvärden?**
-   - Ja, använd Java-logik för att bestämma villkor innan stilar tillämpas.
-3. **Vad händer om min arbetsbok innehåller flera blad?**
-   - Få åtkomst till dem med hjälp av `getWorksheets().get(index)` metod.
-4. **Hur hanterar jag stora Excel-filer effektivt?**
-   - Bearbeta data i bitar och optimera minnesanvändningen med Asposes streamingfunktioner.
-5. **Var kan jag hitta ytterligare stylingalternativ?**
-   - Konsultera [Aspose.Cells för Java-dokumentation](https://reference.aspose.com/cells/java/).
+
+**Hur ställer jag in anpassade teckensnitt i celler?**  
+Använda `Font` klassmetoder som `setFontName()` och `setBold()`.
+
+**Kan jag tillämpa stilar villkorligt baserat på cellvärden?**  
+Ja, använd Java-logik för att bestämma villkor innan stilar tillämpas.
+
+**Vad händer om min arbetsbok innehåller flera blad?**  
+Få åtkomst till dem med hjälp av `getWorksheets().get(index)` metod.
+
+**Hur hanterar jag stora Excel-filer effektivt?**  
+Bearbeta data i bitar och optimera minnesanvändningen med Asposes streamingfunktioner.
+
+**Var kan jag hitta ytterligare stylingalternativ?**  
+Konsultera [Aspose.Cells för Java-dokumentation](https://reference.aspose.com/cells/java/).
+
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/cells/java/)
 - [Ladda ner biblioteket](https://releases.aspose.com/cells/java/)

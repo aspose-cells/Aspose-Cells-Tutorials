@@ -108,16 +108,21 @@ Anda telah menguasai dasar-dasar penggunaan Aspose.Cells for .NET untuk mengotom
 **Cselekvésre ösztönzés:** Cobalah menerapkan solusi ini hari ini untuk meningkatkan produktivitas dan akurasi!
 
 ## GYIK szekció
-1. **Cara Terbaik Menangani File Excel Besar dengan Aspose.Cells?**
-   - Gunakan teknik manajemen memori yang efisien, seperti membuang objek segera.
-2. **Bisakah Saya Menerapkan Filter Otomatis pada Beberapa Kolom Secara Bersamaan?**
-   - Ya, tentukan indeksnya dalam kode Anda untuk kolom yang berbeda.
-3. **Bagaimana Menangani Pengecualian Menggunakan Aspose.Cells?**
-   - Terapkan blok try-catch untuk mengelola kesalahan dengan baik selama operasi file atau manipulasi data.
-4. **Apakah Mungkin Menggunakan Aspose.Cells Tanpa Lisensi?**
-   - Meskipun Anda bisa, versi evaluasi memiliki keterbatasan seperti tanda air pada berkas keluaran.
-5. **Bisakah Saya Mengotomatiskan Tugas Lain di Excel Selain Memfilter?**
-   - Tentu saja! Aspose.Cells menawarkan kemampuan yang luas untuk membaca, menulis, dan memanipulasi data Excel secara terprogram.
+
+**Cara Terbaik Menangani File Excel Besar dengan Aspose.Cells?**  
+Gunakan teknik manajemen memori yang efisien, seperti membuang objek segera.
+
+**Bisakah Saya Menerapkan Filter Otomatis pada Beberapa Kolom Secara Bersamaan?**  
+Ya, tentukan indeksnya dalam kode Anda untuk kolom yang berbeda.
+
+**Bagaimana Menangani Pengecualian Menggunakan Aspose.Cells?**  
+Terapkan blok try-catch untuk mengelola kesalahan dengan baik selama operasi file atau manipulasi data.
+
+**Apakah Mungkin Menggunakan Aspose.Cells Tanpa Lisensi?**  
+Meskipun Anda bisa, versi evaluasi memiliki keterbatasan seperti tanda air pada berkas keluaran.
+
+**Bisakah Saya Mengotomatiskan Tugas Lain di Excel Selain Memfilter?**  
+Tentu saja! Aspose.Cells menawarkan kemampuan yang luas untuk membaca, menulis, dan memanipulasi data Excel secara terprogram.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

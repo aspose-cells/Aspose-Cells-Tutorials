@@ -147,16 +147,21 @@ Bu eğitimde, Aspose.Cells for Java kullanarak Excel çalışma kitaplarını na
 Becerilerinizi daha da geliştirmek için Aspose.Cells tarafından sağlanan ek özellikleri keşfedin ve bunları daha karmaşık sistemlere veya iş akışlarına entegre etmeyi düşünün.
 
 ## SSS Bölümü
-1. **Java için Aspose.Cells nedir?**
-   - Geliştiricilerin Java kullanarak Excel dosyaları oluşturmasına ve düzenlemesine olanak tanıyan bir kütüphane.
-2. **VBA'da kayıtlı bir referansı nasıl eklerim?**
-   - Kullanın `addRegisteredReference` GUID'ler ve dosya yolları gibi uygun parametrelere sahip yöntem.
-3. **Lisans olmadan Aspose.Cells'i kullanabilir miyim?**
-   - Ücretsiz deneme sürümüyle başlayabilirsiniz ancak tam lisansı satın alana kadar bazı kısıtlamalarla karşılaşacaksınız.
-4. **Çalışma kitaplarını kaydederken karşılaşılan yaygın sorunlar nelerdir?**
-   - Dosya yazma için doğru dizin yollarının ve yeterli izinlerin olduğundan emin olun.
-5. **Aspose.Cells'de bellek kullanımını nasıl yönetebilirim?**
-   - Bellek ayarlarını şu şekilde yapılandırın: `Workbook.setMemorySetting`.
+
+**Java için Aspose.Cells nedir?**  
+Geliştiricilerin Java kullanarak Excel dosyaları oluşturmasına ve düzenlemesine olanak tanıyan bir kütüphane.
+
+**VBA'da kayıtlı bir referansı nasıl eklerim?**  
+Kullanın `addRegisteredReference` GUID'ler ve dosya yolları gibi uygun parametrelere sahip yöntem.
+
+**Lisans olmadan Aspose.Cells'i kullanabilir miyim?**  
+Ücretsiz deneme sürümüyle başlayabilirsiniz ancak tam lisansı satın alana kadar bazı kısıtlamalarla karşılaşacaksınız.
+
+**Çalışma kitaplarını kaydederken karşılaşılan yaygın sorunlar nelerdir?**  
+Dosya yazma için doğru dizin yollarının ve yeterli izinlerin olduğundan emin olun.
+
+**Aspose.Cells'de bellek kullanımını nasıl yönetebilirim?**  
+Bellek ayarlarını şu şekilde yapılandırın: `Workbook.setMemorySetting`.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/cells/java/)

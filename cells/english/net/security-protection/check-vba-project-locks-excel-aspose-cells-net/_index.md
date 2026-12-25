@@ -130,16 +130,21 @@ Next, consider exploring additional features offered by Aspose.Cells or integrat
 **Call-to-Action**: Implement these steps in your environment today!
 
 ## FAQ Section
-1. **What does 'locked for viewing' mean?**
-   - It means the VBA project cannot be viewed without a password.
-2. **How can I unlock a VBA project if needed?**
-   - You must have the appropriate permissions and possibly the password to unlock it.
-3. **Can Aspose.Cells handle large Excel files efficiently?**
-   - Yes, with proper memory management techniques, it handles them well.
-4. **Is this feature available in all versions of Aspose.Cells for .NET?**
-   - Yes, but ensure you are using a version that supports VBA projects (check the documentation).
-5. **What should I do if my file throws an exception?**
-   - Ensure your file is correctly formatted and contains a VBA project.
+
+**What does 'locked for viewing' mean?**  
+It means the VBA project cannot be viewed without a password.
+
+**How can I unlock a VBA project if needed?**  
+You must have the appropriate permissions and possibly the password to unlock it.
+
+**Can Aspose.Cells handle large Excel files efficiently?**  
+Yes, with proper memory management techniques, it handles them well.
+
+**Is this feature available in all versions of Aspose.Cells for .NET?**  
+Yes, but ensure you are using a version that supports VBA projects (check the documentation).
+
+**What should I do if my file throws an exception?**  
+Ensure your file is correctly formatted and contains a VBA project.
 
 ## Resources
 For more detailed information:

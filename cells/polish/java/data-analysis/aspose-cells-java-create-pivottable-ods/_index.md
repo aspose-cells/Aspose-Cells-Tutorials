@@ -130,16 +130,21 @@ Opanowałeś już tworzenie i zapisywanie tabeli przestawnej przy użyciu Aspose
 - Poznaj dodatkowe możliwości pakietu Aspose.Cells, takie jak tworzenie wykresów i formatowanie.
 
 ## Sekcja FAQ
-1. **Jak zainstalować Aspose.Cells dla Java?**
-   - Użyj Maven lub Gradle, aby dodać zależności, tak jak pokazano w sekcji konfiguracji.
-2. **Czy mogę używać bezpłatnej wersji Aspose.Cells?**
-   - Tak, dostępna jest wersja próbna o ograniczonej funkcjonalności.
-3. **Jakie formaty plików obsługuje Aspose.Cells?**
-   - Obsługuje różne formaty, m.in. XLSX, CSV i ODS.
-4. **Czy można tworzyć wykresy w Aspose.Cells?**
-   - Zdecydowanie, Aspose.Cells pozwala na tworzenie rozbudowanych wykresów.
-5. **Jak mogę zoptymalizować wydajność w przypadku dużych zbiorów danych?**
-   - Optymalizacja wykorzystania pamięci poprzez zarządzanie cyklami życia obiektów i stosowanie wydajnych struktur danych.
+
+**Jak zainstalować Aspose.Cells dla Java?**  
+Użyj Maven lub Gradle, aby dodać zależności, tak jak pokazano w sekcji konfiguracji.
+
+**Czy mogę używać bezpłatnej wersji Aspose.Cells?**  
+Tak, dostępna jest wersja próbna o ograniczonej funkcjonalności.
+
+**Jakie formaty plików obsługuje Aspose.Cells?**  
+Obsługuje różne formaty, m.in. XLSX, CSV i ODS.
+
+**Czy można tworzyć wykresy w Aspose.Cells?**  
+Zdecydowanie, Aspose.Cells pozwala na tworzenie rozbudowanych wykresów.
+
+**Jak mogę zoptymalizować wydajność w przypadku dużych zbiorów danych?**  
+Optymalizacja wykorzystania pamięci poprzez zarządzanie cyklami życia obiektów i stosowanie wydajnych struktur danych.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/java/)

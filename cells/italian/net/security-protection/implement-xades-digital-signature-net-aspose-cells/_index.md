@@ -158,20 +158,20 @@ Pronti a iniziare? Applicate questi passaggi per proteggere i vostri documenti E
 
 ## Sezione FAQ
 
-1. **Che cosa è XAdES nelle firme digitali?**
-   - XAdES (XML Advanced Electronic Signatures) è uno standard aperto per le firme elettroniche che offre funzionalità di sicurezza avanzate, tra cui la marcatura temporale e l'identificazione del firmatario.
+**Che cosa è XAdES nelle firme digitali?**  
+XAdES (XML Advanced Electronic Signatures) è uno standard aperto per le firme elettroniche che offre funzionalità di sicurezza avanzate, tra cui la marcatura temporale e l'identificazione del firmatario.
 
-2. **Come posso ottenere un file certificato PFX?**
-   - È possibile generarne o acquistarne uno da un'autorità di certificazione (CA) attendibile.
+**Come posso ottenere un file certificato PFX?**  
+È possibile generarne o acquistarne uno da un'autorità di certificazione (CA) attendibile.
 
-3. **Posso usare Aspose.Cells per .NET su Linux?**
-   - Sì, a patto che l'ambiente supporti .NET Core/5+.
+**Posso usare Aspose.Cells per .NET su Linux?**  
+Sì, a patto che l'ambiente supporti .NET Core/5+.
 
-4. **Quali sono i vantaggi dell'utilizzo delle firme digitali nei file Excel?**
-   - Garantiscono l'integrità dei dati, autenticano i firmatari e garantiscono il non ripudio.
+**Quali sono i vantaggi dell'utilizzo delle firme digitali nei file Excel?**  
+Garantiscono l'integrità dei dati, autenticano i firmatari e garantiscono il non ripudio.
 
-5. **È possibile rimuovere una firma digitale da un file Excel?**
-   - Una volta applicata, la rimozione di una firma senza alterare il contenuto del file è un'operazione complessa; se necessario, si consiglia di firmarla nuovamente con contenuti aggiornati.
+**È possibile rimuovere una firma digitale da un file Excel?**  
+Una volta applicata, la rimozione di una firma senza alterare il contenuto del file è un'operazione complessa; se necessario, si consiglia di firmarla nuovamente con contenuti aggiornati.
 
 ## Risorse
 

@@ -112,20 +112,21 @@ OLE 개체를 조작하는 방법을 이해하는 것은 다음과 같은 여러
 Aspose.Cells for .NET을 사용하여 OLE 개체의 레이블에 액세스하고 수정하는 방법을 알아보았습니다. 이 기능을 사용하면 애플리케이션 내에서 Excel 파일 관리를 자동화하고 간소화하는 능력이 크게 향상될 수 있습니다. 더 자세히 알아보려면 차트 조작이나 데이터 가져오기/내보내기 기능 등 Aspose.Cells가 제공하는 다른 기능도 살펴보세요.
 
 ## FAQ 섹션
-1. **Excel의 OLE 개체란 무엇인가요?**
-   OLE(Object Linking and Embedding) 개체를 사용하면 다양한 응용 프로그램의 파일을 Excel 시트에 포함할 수 있습니다.
 
-2. **Aspose.Cells를 사용하여 여러 OLE 개체를 동시에 수정할 수 있나요?**
-   네, 다음을 반복할 수 있습니다. `OleObjects` 각 개체에 개별적으로 접근하여 수정할 수 있는 컬렉션입니다.
+**Excel의 OLE 개체란 무엇인가요?**  
+OLE(Object Linking and Embedding) 개체를 사용하면 다양한 응용 프로그램의 파일을 Excel 시트에 포함할 수 있습니다.
 
-3. **Aspose.Cells를 사용하여 Excel 파일에서 처리할 수 있는 OLE 개체 수에 제한이 있습니까?**
-   Aspose.Cells는 대용량 파일을 효율적으로 처리하지만, 시스템 리소스에 따라 성능이 달라질 수 있습니다.
+**Aspose.Cells를 사용하여 여러 OLE 개체를 동시에 수정할 수 있나요?**  
+네, 다음을 반복할 수 있습니다. `OleObjects` 각 개체에 개별적으로 접근하여 수정할 수 있는 컬렉션입니다.
 
-4. **OLE 개체에 접근할 때 오류를 어떻게 처리합니까?**
-   파일 조작 중 발생할 수 있는 예외를 우아하게 관리하려면 try-catch 블록을 구현합니다.
+**Aspose.Cells를 사용하여 Excel 파일에서 처리할 수 있는 OLE 개체 수에 제한이 있습니까?**  
+Aspose.Cells는 대용량 파일을 효율적으로 처리하지만, 시스템 리소스에 따라 성능이 달라질 수 있습니다.
 
-5. **.NET이 아닌 환경에서 Aspose.Cells for .NET을 사용할 수 있나요?**
-   Aspose는 주로 .NET용으로 설계되었지만 Java 및 C++와 같은 다른 환경을 위한 라이브러리 버전도 제공합니다.
+**OLE 개체에 접근할 때 오류를 어떻게 처리합니까?**  
+파일 조작 중 발생할 수 있는 예외를 우아하게 관리하려면 try-catch 블록을 구현합니다.
+
+**.NET이 아닌 환경에서 Aspose.Cells for .NET을 사용할 수 있나요?**  
+Aspose는 주로 .NET용으로 설계되었지만 Java 및 C++와 같은 다른 환경을 위한 라이브러리 버전도 제공합니다.
 
 ## 자원
 - **선적 서류 비치**: [Aspose.Cells 문서](https://reference.aspose.com/cells/net/)

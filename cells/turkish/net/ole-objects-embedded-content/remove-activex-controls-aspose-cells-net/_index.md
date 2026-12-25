@@ -130,16 +130,21 @@ Büyük Excel dosyalarıyla çalışırken şu ipuçlarını göz önünde bulun
 Bu kılavuzu takip ederek, Aspose.Cells for .NET kullanarak Excel çalışma kitaplarından ActiveX denetimlerini etkili bir şekilde nasıl kaldıracağınızı öğrendiniz. Bu yetenek, karmaşık elektronik tablolarla uğraşırken iş akışınızı önemli ölçüde basitleştirebilir. Becerilerinizi daha da geliştirmek için Aspose.Cells kitaplığının diğer özelliklerini keşfedin ve bunları projelerinize entegre edin.
 
 ## SSS Bölümü
-1. **ActiveX denetimi nedir?**
-   - ActiveX denetimi, Excel dosyalarına düğmeler veya birleşik giriş kutuları gibi etkileşimli öğeler eklemek için kullanılan bir yazılım bileşenidir.
-2. **Aspose.Cells'i .NET Core ile kullanabilir miyim?**
-   - Evet, Aspose.Cells for .NET, .NET Core ve sonraki sürümleri destekler.
-3. **Aspose.Cells'i kullanmanın herhangi bir maliyeti var mı?**
-   - Ücretsiz deneme sürümü mevcut ancak uzun süreli kullanım için lisans satın alınması veya geçici lisans edinilmesi gerekiyor.
-4. **ActiveX denetimlerini kaldırırken oluşan hataları nasıl ele alabilirim?**
-   - İstisnaları zarif bir şekilde yönetmek ve sorun giderme için hataları günlüğe kaydetmek amacıyla try-catch bloklarını kullanın.
-5. **Birden fazla ActiveX denetimini aynı anda kaldırabilir miyim?**
-   - Evet, yinelemeyi deneyin `Shapes` toplama ve gerektiğinde kaldırma mantığını uygulama.
+
+**ActiveX denetimi nedir?**  
+ActiveX denetimi, Excel dosyalarına düğmeler veya birleşik giriş kutuları gibi etkileşimli öğeler eklemek için kullanılan bir yazılım bileşenidir.
+
+**Aspose.Cells'i .NET Core ile kullanabilir miyim?**  
+Evet, Aspose.Cells for .NET, .NET Core ve sonraki sürümleri destekler.
+
+**Aspose.Cells'i kullanmanın herhangi bir maliyeti var mı?**  
+Ücretsiz deneme sürümü mevcut ancak uzun süreli kullanım için lisans satın alınması veya geçici lisans edinilmesi gerekiyor.
+
+**ActiveX denetimlerini kaldırırken oluşan hataları nasıl ele alabilirim?**  
+İstisnaları zarif bir şekilde yönetmek ve sorun giderme için hataları günlüğe kaydetmek amacıyla try-catch bloklarını kullanın.
+
+**Birden fazla ActiveX denetimini aynı anda kaldırabilir miyim?**  
+Evet, yinelemeyi deneyin `Shapes` toplama ve gerektiğinde kaldırma mantığını uygulama.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/)

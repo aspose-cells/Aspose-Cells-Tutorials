@@ -143,20 +143,20 @@ XLSB(Excel Binary Workbook), ODS(OpenDocument Spreadsheet) 등의 형식으로 �
 
 ## FAQ 섹션
 
-1. **내 시스템에 Java용 Aspose.Cells를 설정하려면 어떻게 해야 하나요?**
-   - 위에 제공된 Maven 또는 Gradle 설정 지침을 따르세요.
+**내 시스템에 Java용 Aspose.Cells를 설정하려면 어떻게 해야 하나요?**  
+위에 제공된 Maven 또는 Gradle 설정 지침을 따르세요.
 
-2. **Aspose.Cells를 사용하여 Excel 파일을 사용자 정의 형식으로 저장할 수 있나요?**
-   - 네, Aspose.Cells는 다양한 표준 및 사용자 정의 형식을 지원합니다.
+**Aspose.Cells를 사용하여 Excel 파일을 사용자 정의 형식으로 저장할 수 있나요?**  
+네, Aspose.Cells는 다양한 표준 및 사용자 정의 형식을 지원합니다.
 
-3. **파일을 저장하는 동안 오류가 발생하면 어떻게 해야 하나요?**
-   - 모든 종속성이 올바르게 설정되었고 라이선스가 올바르게 구성되었는지 확인하세요.
+**파일을 저장하는 동안 오류가 발생하면 어떻게 해야 하나요?**  
+모든 종속성이 올바르게 설정되었고 라이선스가 올바르게 구성되었는지 확인하세요.
 
-4. **Aspose.Cells는 대용량 Excel 파일에 적합합니까?**
-   - 물론입니다. 적절한 메모리 관리 기술을 사용하면 대용량 파일도 효율적으로 처리할 수 있습니다.
+**Aspose.Cells는 대용량 Excel 파일에 적합합니까?**  
+물론입니다. 적절한 메모리 관리 기술을 사용하면 대용량 파일도 효율적으로 처리할 수 있습니다.
 
-5. **Aspose.Cells 기능에 대한 자세한 정보는 어디에서 찾을 수 있나요?**
-   - 방문하세요 [Aspose.Cells Java 참조](https://reference.aspose.com/cells/java/) 포괄적인 가이드와 예시를 확인하세요.
+**Aspose.Cells 기능에 대한 자세한 정보는 어디에서 찾을 수 있나요?**  
+방문하세요 [Aspose.Cells Java 참조](https://reference.aspose.com/cells/java/) 포괄적인 가이드와 예시를 확인하세요.
 
 ## 자원
 - **선적 서류 비치**: [Aspose.Cells Java 참조](https://reference.aspose.com/cells/java/)

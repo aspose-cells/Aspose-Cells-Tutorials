@@ -170,18 +170,6 @@ Vous avez maintenant maîtrisé **comment copier un graphique** entre feuilles d
 
 Prêt à mettre vos connaissances en pratique ? [Try implementing the solution now](https://reference.aspose.com/cells/java/).
 
-## Section FAQ
-1. **Qu'est-ce qu'Aspose.Cells for Java ?**  
-   - C'est une bibliothèque qui vous permet de créer, modifier et convertir des fichiers Excel de manière programmatique.  
-2. **Puis-je utiliser Aspose.Cells dans des applications commerciales ?**  
-   - Oui, mais assurez‑vous de disposer de la licence appropriée.  
-3. **Comment gérer de gros fichiers Excel avec Aspose.Cells ?**  
-   - Utilisez des techniques de gestion de la mémoire comme la libération des objets inutilisés.  
-4. **Est-il possible de copier des graphiques entre classeurs ?**  
-   - Bien que ce tutoriel couvre la copie au sein d'un classeur, des méthodes similaires s'appliquent aux opérations inter‑classeur.  
-5. **Quelles sont les exigences système pour utiliser Aspose.Cells ?**  
-   - Un SDK Java compatible et un IDE qui prend en charge le développement Java.
-
 ## Questions fréquemment posées
 
 **Q : La méthode `addCopy` préserve‑t‑elle le formatage du graphique ?**  
@@ -198,6 +186,21 @@ R : Exportez le graphique en tant qu'image avec `chart.toImage()` puis insére
 
 **Q : Quelles versions de Java sont prises en charge ?**  
 R : Aspose.Cells for Java prend en charge JDK 8 et les versions ultérieures.
+
+**Q: Qu'est-ce qu'Aspose.Cells for Java ?**  
+R: C'est une bibliothèque qui vous permet de créer, modifier et convertir des fichiers Excel de manière programmatique.  
+
+**Q: Puis-je utiliser Aspose.Cells dans des applications commerciales ?**  
+R: Oui, mais assurez‑vous de disposer de la licence appropriée.  
+
+**Q: Comment gérer de gros fichiers Excel avec Aspose.Cells ?**  
+R: Utilisez des techniques de gestion de la mémoire comme la libération des objets inutilisés.  
+
+**Q: Est-il possible de copier des graphiques entre classeurs ?**  
+R: Bien que ce tutoriel couvre la copie au sein d'un classeur, des méthodes similaires s'appliquent aux opérations inter‑classeur.  
+
+**Q: Quelles sont les exigences système pour utiliser Aspose.Cells ?**  
+R: Un SDK Java compatible et un IDE qui prend en charge le développement Java.
 
 ## Ressources
 - [Documentation Aspose.Cells](https://reference.aspose.com/cells/java/)

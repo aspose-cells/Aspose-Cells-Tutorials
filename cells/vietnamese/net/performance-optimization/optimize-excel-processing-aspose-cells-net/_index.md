@@ -134,20 +134,20 @@ Sẵn sàng đưa khả năng xử lý Excel của bạn lên một tầm cao m�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Cells dành cho .NET là gì?**
-   - Một thư viện mạnh mẽ để quản lý và thao tác các tệp Excel trong các ứng dụng .NET.
+**Aspose.Cells dành cho .NET là gì?**  
+Một thư viện mạnh mẽ để quản lý và thao tác các tệp Excel trong các ứng dụng .NET.
 
-2. **Làm thế nào để bắt đầu sử dụng Aspose.Cells?**
-   - Cài đặt thông qua NuGet Package Manager hoặc .NET CLI, như minh họa ở trên.
+**Làm thế nào để bắt đầu sử dụng Aspose.Cells?**  
+Cài đặt thông qua NuGet Package Manager hoặc .NET CLI, như minh họa ở trên.
 
-3. **Tôi có thể tính toán công thức mà không cần bật chuỗi tính toán không?**
-   - Có, việc tắt tính năng này có thể tối ưu hóa hiệu suất cho những trường hợp sử dụng cụ thể.
+**Tôi có thể tính toán công thức mà không cần bật chuỗi tính toán không?**  
+Có, việc tắt tính năng này có thể tối ưu hóa hiệu suất cho những trường hợp sử dụng cụ thể.
 
-4. **Một số biện pháp tốt nhất khi sử dụng Aspose.Cells là gì?**
-   - Tối ưu hóa công thức tính toán và quản lý hiệu quả việc sử dụng bộ nhớ.
+**Một số biện pháp tốt nhất khi sử dụng Aspose.Cells là gì?**  
+Tối ưu hóa công thức tính toán và quản lý hiệu quả việc sử dụng bộ nhớ.
 
-5. **Tôi có thể tìm thêm tài nguyên về Aspose.Cells ở đâu?**
-   - Thăm nom [Tài liệu Aspose](https://reference.aspose.com/cells/net/) để có hướng dẫn và ví dụ toàn diện.
+**Tôi có thể tìm thêm tài nguyên về Aspose.Cells ở đâu?**  
+Thăm nom [Tài liệu Aspose](https://reference.aspose.com/cells/net/) để có hướng dẫn và ví dụ toàn diện.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/cells/net/)

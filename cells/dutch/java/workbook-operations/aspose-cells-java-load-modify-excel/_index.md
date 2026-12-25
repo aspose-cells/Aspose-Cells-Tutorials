@@ -160,16 +160,20 @@ Klaar om verder te gaan? Probeer deze oplossing eens in uw volgende project!
 
 ## FAQ-sectie
 
-1. **Hoe installeer ik Aspose.Cells voor Java met Maven?**  
-   Voeg het hierboven verstrekte afhankelijkheidsfragment toe aan uw `pom.xml`.
-2. **Wat is een 'ListObject' in Aspose.Cells?**  
-   Een ListObject vertegenwoordigt een tabel of lijst in een Excel-werkblad.
-3. **Kan ik meerdere tabellen in een werkmap wijzigen?**  
-   Ja, herhaal `worksheet.getListObjects()` om toegang te krijgen tot elke tabel en deze te wijzigen.
-4. **Hoe werk ik efficiënt met grote werkmappen?**  
-   Maak gebruik van de garbage collection van Java en verwerk gegevens, indien mogelijk, in delen.
-5. **Waar kan ik meer documentatie vinden over Aspose.Cells voor Java?**  
-   Bezoek de [Aspose.Cells-documentatie](https://reference.aspose.com/cells/java/) voor uitgebreide handleidingen en API-referenties.
+**Hoe installeer ik Aspose.Cells voor Java met Maven?**  
+Voeg het hierboven verstrekte afhankelijkheidsfragment toe aan uw `pom.xml`.
+
+**Wat is een 'ListObject' in Aspose.Cells?**  
+Een ListObject vertegenwoordigt een tabel of lijst in een Excel-werkblad.
+
+**Kan ik meerdere tabellen in een werkmap wijzigen?**  
+Ja, herhaal `worksheet.getListObjects()` om toegang te krijgen tot elke tabel en deze te wijzigen.
+
+**Hoe werk ik efficiënt met grote werkmappen?**  
+Maak gebruik van de garbage collection van Java en verwerk gegevens, indien mogelijk, in delen.
+
+**Waar kan ik meer documentatie vinden over Aspose.Cells voor Java?**  
+Bezoek de [Aspose.Cells-documentatie](https://reference.aspose.com/cells/java/) voor uitgebreide handleidingen en API-referenties.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/cells/java/)

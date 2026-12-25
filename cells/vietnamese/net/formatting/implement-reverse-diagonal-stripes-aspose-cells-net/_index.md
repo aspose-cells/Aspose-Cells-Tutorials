@@ -138,16 +138,20 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách tận dụng 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Cells dành cho .NET là gì?**
-   - Đây là API thao tác bảng tính mạnh mẽ cho phép các nhà phát triển tạo, sửa đổi, chuyển đổi và hiển thị các tệp Excel mà không cần cài đặt Microsoft Office.
-2. **Tôi có thể sử dụng Aspose.Cells trong các dự án thương mại không?**
-   - Có, bạn có thể sử dụng nó cho mục đích thương mại sau khi có được giấy phép phù hợp.
-3. **Làm thế nào để áp dụng nhiều điều kiện trong một phạm vi?**
-   - Thêm nhiều `FormatCondition` đối tượng giống nhau `FormatConditionCollection`.
-4. **Có giới hạn về số lượng định dạng có điều kiện mà tôi có thể thêm không?**
-   - Giới hạn này chủ yếu bị hạn chế bởi khả năng bộ nhớ và hiệu suất của hệ thống.
-5. **Tôi có thể tìm thêm ví dụ về tính năng của Aspose.Cells ở đâu?**
-   - Kiểm tra [Tài liệu của Aspose](https://reference.aspose.com/cells/net/) để có hướng dẫn và ví dụ toàn diện.
+**Aspose.Cells dành cho .NET là gì?**  
+Đây là API thao tác bảng tính mạnh mẽ cho phép các nhà phát triển tạo, sửa đổi, chuyển đổi và hiển thị các tệp Excel mà không cần cài đặt Microsoft Office.
+
+**Tôi có thể sử dụng Aspose.Cells trong các dự án thương mại không?**  
+Có, bạn có thể sử dụng nó cho mục đích thương mại sau khi có được giấy phép phù hợp.
+
+**Làm thế nào để áp dụng nhiều điều kiện trong một phạm vi?**  
+Thêm nhiều `FormatCondition` đối tượng giống nhau `FormatConditionCollection`.
+
+**Có giới hạn về số lượng định dạng có điều kiện mà tôi có thể thêm không?**  
+Giới hạn này chủ yếu bị hạn chế bởi khả năng bộ nhớ và hiệu suất của hệ thống.
+
+**Tôi có thể tìm thêm ví dụ về tính năng của Aspose.Cells ở đâu?**  
+Kiểm tra [Tài liệu của Aspose](https://reference.aspose.com/cells/net/) để có hướng dẫn và ví dụ toàn diện.
 
 ## Tài nguyên
 

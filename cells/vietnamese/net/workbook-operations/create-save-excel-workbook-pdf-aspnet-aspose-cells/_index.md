@@ -140,16 +140,21 @@ Bây giờ, bạn đã hiểu rõ cách tạo, lưu và tải xuống sổ làm 
 Chúng tôi khuyến khích bạn thử triển khai các giải pháp này trong các dự án của mình, khám phá thêm các chức năng và tham gia [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9) để cộng đồng hỗ trợ và thảo luận.
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để xử lý các tập dữ liệu lớn bằng Aspose.Cells?**
-   - Sử dụng các kỹ thuật xử lý dữ liệu hiệu quả và cân nhắc chia nhỏ các tác vụ thành các hoạt động nhỏ hơn để quản lý bộ nhớ hiệu quả.
-2. **Aspose.Cells có thể được sử dụng trong các ứng dụng web không?**
-   - Hoàn toàn có thể, nó tích hợp liền mạch với môi trường ASP.NET để xử lý tệp Excel trên máy chủ một cách mạnh mẽ.
-3. **Có những tùy chọn cấp phép nào cho Aspose.Cells?**
-   - Các tùy chọn bao gồm từ giấy phép dùng thử miễn phí đến giấy phép thương mại tạm thời và đầy đủ. Truy cập [Cấp phép Aspose](https://purchase.aspose.com/buy) để biết thêm thông tin.
-4. **Tôi có được hỗ trợ nếu gặp sự cố với Aspose.Cells không?**
-   - Có, bạn có thể truy cập tài liệu chi tiết tại [Tài liệu Aspose](https://reference.aspose.com/cells/net/) và đặt câu hỏi trên diễn đàn cộng đồng.
-5. **Một số biện pháp tốt nhất khi sử dụng Aspose.Cells để tạo PDF là gì?**
-   - Sử dụng `PdfSaveOptions` để tinh chỉnh cài đặt đầu ra và đảm bảo hiệu suất tối ưu bằng cách quản lý tài nguyên hiệu quả.
+
+**Làm thế nào để xử lý các tập dữ liệu lớn bằng Aspose.Cells?**  
+Sử dụng các kỹ thuật xử lý dữ liệu hiệu quả và cân nhắc chia nhỏ các tác vụ thành các hoạt động nhỏ hơn để quản lý bộ nhớ hiệu quả.
+
+**Aspose.Cells có thể được sử dụng trong các ứng dụng web không?**  
+Hoàn toàn có thể, nó tích hợp liền mạch với môi trường ASP.NET để xử lý tệp Excel trên máy chủ một cách mạnh mẽ.
+
+**Có những tùy chọn cấp phép nào cho Aspose.Cells?**  
+Các tùy chọn bao gồm từ giấy phép dùng thử miễn phí đến giấy phép thương mại tạm thời và đầy đủ. Truy cập [Cấp phép Aspose](https://purchase.aspose.com/buy) để biết thêm thông tin.
+
+**Tôi có được hỗ trợ nếu gặp sự cố với Aspose.Cells không?**  
+Có, bạn có thể truy cập tài liệu chi tiết tại [Tài liệu Aspose](https://reference.aspose.com/cells/net/) và đặt câu hỏi trên diễn đàn cộng đồng.
+
+**Một số biện pháp tốt nhất khi sử dụng Aspose.Cells để tạo PDF là gì?**  
+Sử dụng `PdfSaveOptions` để tinh chỉnh cài đặt đầu ra và đảm bảo hiệu suất tối ưu bằng cách quản lý tài nguyên hiệu quả.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/cells/net/)

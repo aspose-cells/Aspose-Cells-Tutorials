@@ -128,20 +128,21 @@ W celu dalszego zgłębiania tej funkcjonalności, rozważ integrację tej funkc
 **Następne kroki**:Eksperymentuj z różnymi efektami wizualnymi w plikach Excel i zobacz, jak Aspose.Cells może usprawnić Twój przepływ pracy.
 
 ## Sekcja FAQ
-1. **Jak skonfigurować Aspose.Cells dla Java?**
-   - Użyj zależności Maven lub Gradle, jak pokazano powyżej, i upewnij się, że środowisko jest skonfigurowane prawidłowo.
-   
-2. **Czy mogę odczytać inne efekty wizualne w plikach Excela oprócz świecenia, używając Aspose.Cells?**
-   - Tak, Aspose.Cells obsługuje różne efekty kształtów, takie jak cień, odbicie itp.
 
-3. **Co zrobić, jeśli mój plik Excel nie zawiera kształtów z efektem świecenia?**
-   - Kod nie zgłosi błędu, po prostu nie znajdzie żadnych właściwości do odczytania.
+**Jak skonfigurować Aspose.Cells dla Java?**  
+Użyj zależności Maven lub Gradle, jak pokazano powyżej, i upewnij się, że środowisko jest skonfigurowane prawidłowo.
 
-4. **Jak wydajnie obsługiwać duże pliki Excela?**
-   - Wykorzystaj funkcje optymalizacji pamięci programu Aspose.Cells i rozważ przetwarzanie skoroszytu w mniejszych segmentach, jeśli to możliwe.
+**Czy mogę odczytać inne efekty wizualne w plikach Excela oprócz świecenia, używając Aspose.Cells?**  
+Tak, Aspose.Cells obsługuje różne efekty kształtów, takie jak cień, odbicie itp.
 
-5. **Gdzie mogę uzyskać pomoc, jeśli mam problemy z Aspose.Cells?**
-   - Odwiedź [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9) aby uzyskać wskazówki od ekspertów społeczności i pracowników Aspose.
+**Co zrobić, jeśli mój plik Excel nie zawiera kształtów z efektem świecenia?**  
+Kod nie zgłosi błędu, po prostu nie znajdzie żadnych właściwości do odczytania.
+
+**Jak wydajnie obsługiwać duże pliki Excela?**  
+Wykorzystaj funkcje optymalizacji pamięci programu Aspose.Cells i rozważ przetwarzanie skoroszytu w mniejszych segmentach, jeśli to możliwe.
+
+**Gdzie mogę uzyskać pomoc, jeśli mam problemy z Aspose.Cells?**  
+Odwiedź [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9) aby uzyskać wskazówki od ekspertów społeczności i pracowników Aspose.
 
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja Aspose.Cells Java](https://reference.aspose.com/cells/java/)

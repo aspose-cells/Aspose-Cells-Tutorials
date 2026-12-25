@@ -175,16 +175,20 @@ Du har nu kunskaperna att gruppera rader och kolumner, samt konfigurera inställ
 
 ## FAQ-sektion
 
-1. **Hur installerar jag Aspose.Cells för Java?**
-   - Använd Maven eller Gradle för att lägga till beroendet som visas i installationsavsnittet ovan.
-2. **Kan jag använda Aspose.Cells utan licens?**
-   - Ja, men med begränsningar. Skaffa en tillfällig licens för fullständig åtkomst.
-3. **Vad händer om mina grupperade rader/kolumner inte visas dolda som standard?**
-   - Säkerställ att `hidden` parametern är satt till sant vid anrop `groupRows()` eller `groupColumns()`.
-4. **Hur hanterar jag stora Excel-filer effektivt?**
-   - Använd strömmar och optimera din kod för minnesanvändning enligt beskrivningen i prestandaavsnittet.
-5. **Var kan jag hitta stöd om jag stöter på problem?**
-   - Besök Aspose's [supportforum](https://forum.aspose.com/c/cells/9) för hjälp från deras samhälle och experter.
+**Hur installerar jag Aspose.Cells för Java?**  
+Använd Maven eller Gradle för att lägga till beroendet som visas i installationsavsnittet ovan.
+
+**Kan jag använda Aspose.Cells utan licens?**  
+Ja, men med begränsningar. Skaffa en tillfällig licens för fullständig åtkomst.
+
+**Vad händer om mina grupperade rader/kolumner inte visas dolda som standard?**  
+Säkerställ att `hidden` parametern är satt till sant vid anrop `groupRows()` eller `groupColumns()`.
+
+**Hur hanterar jag stora Excel-filer effektivt?**  
+Använd strömmar och optimera din kod för minnesanvändning enligt beskrivningen i prestandaavsnittet.
+
+**Var kan jag hitta stöd om jag stöter på problem?**  
+Besök Aspose's [supportforum](https://forum.aspose.com/c/cells/9) för hjälp från deras samhälle och experter.
 
 ## Resurser
 - **Dokumentation**: [Aspose.Cells Java-dokumentation](https://reference.aspose.com/cells/java/)

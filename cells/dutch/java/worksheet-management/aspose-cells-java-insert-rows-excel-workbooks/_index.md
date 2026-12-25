@@ -167,20 +167,20 @@ Gefeliciteerd! Je hebt geleerd hoe je effectief rijen in Excel-werkmappen kunt i
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Cells voor Java?**
-   - Een bibliotheek waarmee u Excel-bestanden programmatisch kunt bewerken zonder dat u Microsoft Office hoeft te installeren.
-   
-2. **Kan ik andere aspecten van een Excel-bestand wijzigen met Aspose.Cells?**
-   - Ja, u kunt celwaarden bijwerken, cellen opmaken en zelfs complexe grafieken programmatisch maken.
+**Wat is Aspose.Cells voor Java?**  
+Een bibliotheek waarmee u Excel-bestanden programmatisch kunt bewerken zonder dat u Microsoft Office hoeft te installeren.
 
-3. **Hoe werk ik met grote Excel-bestanden met Aspose.Cells?**
-   - Verwerk het in kleinere delen of gebruik geheugenbeheertechnieken om de prestaties te optimaliseren.
+**Kan ik andere aspecten van een Excel-bestand wijzigen met Aspose.Cells?**  
+Ja, u kunt celwaarden bijwerken, cellen opmaken en zelfs complexe grafieken programmatisch maken.
 
-4. **Wordt er ondersteuning geboden voor andere bestandsformaten dan .xls en .xlsx?**
-   - Ja, Aspose.Cells ondersteunt verschillende spreadsheetformaten zoals CSV, JSON en meer.
+**Hoe werk ik met grote Excel-bestanden met Aspose.Cells?**  
+Verwerk het in kleinere delen of gebruik geheugenbeheertechnieken om de prestaties te optimaliseren.
 
-5. **Wat als ik fouten tegenkom tijdens de implementatie?**
-   - Controleer de documentatie op [Aspose-documentatie](https://reference.aspose.com/cells/java/) of neem contact op met het communityforum voor hulp.
+**Wordt er ondersteuning geboden voor andere bestandsformaten dan .xls en .xlsx?**  
+Ja, Aspose.Cells ondersteunt verschillende spreadsheetformaten zoals CSV, JSON en meer.
+
+**Wat als ik fouten tegenkom tijdens de implementatie?**  
+Controleer de documentatie op [Aspose-documentatie](https://reference.aspose.com/cells/java/) of neem contact op met het communityforum voor hulp.
 
 ## Bronnen
 

@@ -117,16 +117,21 @@ További információkért érdemes lehet mélyebben is megismerkedni az Aspose.
 Próbálja ki ezt a megoldást a projektjeiben még ma, és tárja fel a SpreadsheetML fájlok kezelésének új lehetőségeit!
 
 ## GYIK szekció
-1. **Mi az a SpreadsheetML fájl?**
-   - A Microsoft által XML-alapú táblázatokhoz kifejlesztett fájlformátum, amely támogatja a különböző rendszerek közötti adatcserét.
-2. **Használhatom az Aspose.Cells-t más .NET verziókkal?**
-   - Igen, több .NET keretrendszert is támogat; biztosítsa a kompatibilitást a projektjével.
-3. **Hogyan kezelhetem hatékonyan a nagy SpreadsheetML fájlokat?**
-   - Használjon memóriakezelési technikákat, és dolgozza fel a fájlokat darabokban a teljesítmény optimalizálása érdekében.
-4. **Milyen licencelési lehetőségek vannak az Aspose.Cells-hez?**
-   - Az igényeidtől függően választhatsz ingyenes próbaverziót, ideiglenes licencet, vagy vásárolhatsz kereskedelmi licencet.
-5. **Hol találok további forrásokat az Aspose.Cells-szel kapcsolatos további információkért?**
-   - Látogatás [Aspose dokumentáció](https://reference.aspose.com/cells/net/) és az ő [fórum](https://forum.aspose.com/c/cells/9) támogatásért.
+
+**Mi az a SpreadsheetML fájl?**  
+A Microsoft által XML-alapú táblázatokhoz kifejlesztett fájlformátum, amely támogatja a különböző rendszerek közötti adatcserét.
+
+**Használhatom az Aspose.Cells-t más .NET verziókkal?**  
+Igen, több .NET keretrendszert is támogat; biztosítsa a kompatibilitást a projektjével.
+
+**Hogyan kezelhetem hatékonyan a nagy SpreadsheetML fájlokat?**  
+Használjon memóriakezelési technikákat, és dolgozza fel a fájlokat darabokban a teljesítmény optimalizálása érdekében.
+
+**Milyen licencelési lehetőségek vannak az Aspose.Cells-hez?**  
+Az igényeidtől függően választhatsz ingyenes próbaverziót, ideiglenes licencet, vagy vásárolhatsz kereskedelmi licencet.
+
+**Hol találok további forrásokat az Aspose.Cells-szel kapcsolatos további információkért?**  
+Látogatás [Aspose dokumentáció](https://reference.aspose.com/cells/net/) és az ő [fórum](https://forum.aspose.com/c/cells/9) támogatásért.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose Cells .NET referencia](https://reference.aspose.com/cells/net/)

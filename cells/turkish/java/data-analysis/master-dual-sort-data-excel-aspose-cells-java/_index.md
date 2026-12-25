@@ -163,20 +163,21 @@ Bu kılavuzda, Aspose.Cells for Java kullanarak Excel'de ana çift sıralama iş
 Aspose.Cells'in yeteneklerini daha ayrıntılı keşfetmek için kapsamlı belgelerini incelemeyi veya ek özellikler denemeyi düşünebilirsiniz.
 
 ## SSS Bölümü
-1. **Aspose.Cells for Java ile çok büyük Excel dosyalarını yönetmenin en iyi yolu nedir?**
-   - Bellek kullanımını en aza indirmek için akış API'lerini kullanmayı düşünün.
 
-2. **Aynı çalışma kitabındaki farklı çalışma sayfalarındaki verileri sıralayabilir miyim?**
-   - Evet, çağrılırken hedef çalışma sayfasını belirtin `sort` yöntem.
+**Aspose.Cells for Java ile çok büyük Excel dosyalarını yönetmenin en iyi yolu nedir?**  
+Bellek kullanımını en aza indirmek için akış API'lerini kullanmayı düşünün.
 
-3. **Sıralama hatalarını nasıl giderebilirim?**
-   - Hücre dizinlerinizin ve aralık tanımlarınızın doğru olduğundan emin olun.
+**Aynı çalışma kitabındaki farklı çalışma sayfalarındaki verileri sıralayabilir miyim?**  
+Evet, çağrılırken hedef çalışma sayfasını belirtin `sort` yöntem.
 
-4. **Aspose.Cells diğer Java frameworkleri veya kütüphaneleriyle uyumlu mudur?**
-   - Maven ve Gradle gibi çeşitli Java derleme araçlarıyla iyi bir şekilde entegre olur.
+**Sıralama hatalarını nasıl giderebilirim?**  
+Hücre dizinlerinizin ve aralık tanımlarınızın doğru olduğundan emin olun.
 
-5. **Aspose.Cells için lisanslama seçenekleri nelerdir?**
-   - Sınırlamalar olmadan özellikleri keşfetmek için geçici bir lisans edinin veya uzun süreli kullanım için kalıcı bir lisans satın alın.
+**Aspose.Cells diğer Java frameworkleri veya kütüphaneleriyle uyumlu mudur?**  
+Maven ve Gradle gibi çeşitli Java derleme araçlarıyla iyi bir şekilde entegre olur.
+
+**Aspose.Cells için lisanslama seçenekleri nelerdir?**  
+Sınırlamalar olmadan özellikleri keşfetmek için geçici bir lisans edinin veya uzun süreli kullanım için kalıcı bir lisans satın alın.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/java/)

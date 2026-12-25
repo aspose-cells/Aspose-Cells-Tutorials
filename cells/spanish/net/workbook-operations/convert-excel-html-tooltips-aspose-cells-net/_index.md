@@ -120,20 +120,20 @@ Aprendió a convertir archivos de Excel a HTML interactivo con información sobr
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cuál es el uso principal de la información sobre herramientas en la conversión HTML?**
-   - La información sobre herramientas proporciona contexto e información adicionales, mejorando la interacción del usuario sin saturar el espacio visual.
+**¿Cuál es el uso principal de la información sobre herramientas en la conversión HTML?**  
+La información sobre herramientas proporciona contexto e información adicionales, mejorando la interacción del usuario sin saturar el espacio visual.
 
-2. **¿Cómo puedo solucionar problemas con la instalación de Aspose.Cells?**
-   - Asegúrese de tener instalada la versión correcta de .NET y de que las referencias de su proyecto estén actualizadas.
+**¿Cómo puedo solucionar problemas con la instalación de Aspose.Cells?**  
+Asegúrese de tener instalada la versión correcta de .NET y de que las referencias de su proyecto estén actualizadas.
 
-3. **¿Puedo convertir archivos grandes de Excel a HTML de manera eficiente?**
-   - Sí, optimizando el uso de recursos y administrando la memoria de manera eficaz como se analiza en las consideraciones de rendimiento.
+**¿Puedo convertir archivos grandes de Excel a HTML de manera eficiente?**  
+Sí, optimizando el uso de recursos y administrando la memoria de manera eficaz como se analiza en las consideraciones de rendimiento.
 
-4. **¿Existe un límite en el tamaño de archivo para la conversión?**
-   - Aspose.Cells admite archivos grandes, pero el rendimiento puede variar según los recursos del sistema.
+**¿Existe un límite en el tamaño de archivo para la conversión?**  
+Aspose.Cells admite archivos grandes, pero el rendimiento puede variar según los recursos del sistema.
 
-5. **¿Cómo solicito una licencia temporal?**
-   - Visita el [Sitio web de Aspose](https://purchase.aspose.com/temporary-license/) para solicitar una licencia temporal.
+**¿Cómo solicito una licencia temporal?**  
+Visita el [Sitio web de Aspose](https://purchase.aspose.com/temporary-license/) para solicitar una licencia temporal.
 
 ## Recursos
 - **Documentación**:Explore guías detalladas y referencias API en [Documentación de Aspose](https://reference.aspose.com/cells/net/).

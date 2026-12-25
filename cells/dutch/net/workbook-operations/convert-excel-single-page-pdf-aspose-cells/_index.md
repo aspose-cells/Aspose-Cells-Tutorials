@@ -134,16 +134,20 @@ De volgende stappen zijn het verkennen van andere Aspose.Cells-functies of het i
 
 ## FAQ-sectie
 
-1. **Kan ik Aspose.Cells gebruiken zonder licentie?** 
-   Ja, maar de gratis proefperiode heeft beperkingen. Overweeg een tijdelijke licentie voor volledige functionaliteit.
-2. **Hoe ga ik om met grote Excel-bestanden?**
-   Optimaliseer de prestaties door werkbladen afzonderlijk te verwerken en het geheugengebruik zorgvuldig te beheren.
-3. **Wat als mijn PDF-uitvoer nog steeds uit meerdere pagina's per vel bestaat?**
-   Controleer dit nog eens `OnePagePerSheet` in jouw `PdfSaveOptions` is ingesteld op true.
-4. **Kan ik Aspose.Cells integreren met andere systemen?**
-   Ja, de API zorgt voor naadloze integratie in verschillende applicaties en workflows.
-5. **Wat zijn de systeemvereisten voor Aspose.Cells?**
-   Zorg ervoor dat u over een compatibele .NET-omgeving beschikt. Raadpleeg voor meer informatie [Aspose-documentatie](https://reference.aspose.com/cells/net/).
+**Kan ik Aspose.Cells gebruiken zonder licentie?**  
+Ja, maar de gratis proefperiode heeft beperkingen. Overweeg een tijdelijke licentie voor volledige functionaliteit.
+
+**Hoe ga ik om met grote Excel-bestanden?**  
+Optimaliseer de prestaties door werkbladen afzonderlijk te verwerken en het geheugengebruik zorgvuldig te beheren.
+
+**Wat als mijn PDF-uitvoer nog steeds uit meerdere pagina's per vel bestaat?**  
+Controleer dit nog eens `OnePagePerSheet` in jouw `PdfSaveOptions` is ingesteld op true.
+
+**Kan ik Aspose.Cells integreren met andere systemen?**  
+Ja, de API zorgt voor naadloze integratie in verschillende applicaties en workflows.
+
+**Wat zijn de systeemvereisten voor Aspose.Cells?**  
+Zorg ervoor dat u over een compatibele .NET-omgeving beschikt. Raadpleeg voor meer informatie [Aspose-documentatie](https://reference.aspose.com/cells/net/).
 
 ## Bronnen
 

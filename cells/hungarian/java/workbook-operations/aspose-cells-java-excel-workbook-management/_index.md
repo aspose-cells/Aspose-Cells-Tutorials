@@ -185,20 +185,20 @@ Készen állsz a mélyebb elmélyülésre? Próbáld ki ezeket a megoldásokat a
 
 ## GYIK szekció
 
-1. **Mire használják az Aspose.Cells for Java-t?**
-   - Ez egy hatékony könyvtár Excel-fájlok programozott létrehozásához, módosításához és elemzéséhez anélkül, hogy telepíteni kellene a Microsoft Office-t.
-   
-2. **Hogyan kezdhetem el az Aspose.Cells használatát Java-ban?**
-   - Adja hozzá a könyvtárat függőségként a projektjéhez Maven vagy Gradle használatával, töltsön le egy licencet, és kövesse ezt az oktatóanyagot a kezdéshez.
+**Mire használják az Aspose.Cells for Java-t?**  
+Ez egy hatékony könyvtár Excel-fájlok programozott létrehozásához, módosításához és elemzéséhez anélkül, hogy telepíteni kellene a Microsoft Office-t.
 
-3. **Lehetséges a meglévő Excel fájlokat az Aspose.Cells segítségével manipulálni?**
-   - Igen, könnyedén megnyithatja, módosíthatja és mentheti a meglévő Excel-munkafüzeteket.
+**Hogyan kezdhetem el az Aspose.Cells használatát Java-ban?**  
+Adja hozzá a könyvtárat függőségként a projektjéhez Maven vagy Gradle használatával, töltsön le egy licencet, és kövesse ezt az oktatóanyagot a kezdéshez.
 
-4. **Mik azok az elnevezett tartományok, és miért fontosak?**
-   - Az elnevezett tartományok lehetővé teszik a munkafüzet adott celláira vagy területeire való egyszerű hivatkozást, leegyszerűsítve az adatkezelési feladatokat.
+**Lehetséges a meglévő Excel fájlokat az Aspose.Cells segítségével manipulálni?**  
+Igen, könnyedén megnyithatja, módosíthatja és mentheti a meglévő Excel-munkafüzeteket.
 
-5. **Hogyan oldhatom meg az Aspose.Cells for Java gyakori problémáit?**
-   - Győződjön meg arról, hogy a fájlelérési utak helyesek, ellenőrizze a függvénytár verzióit, és további információkért tekintse meg a hivatalos dokumentációt és fórumokat.
+**Mik azok az elnevezett tartományok, és miért fontosak?**  
+Az elnevezett tartományok lehetővé teszik a munkafüzet adott celláira vagy területeire való egyszerű hivatkozást, leegyszerűsítve az adatkezelési feladatokat.
+
+**Hogyan oldhatom meg az Aspose.Cells for Java gyakori problémáit?**  
+Győződjön meg arról, hogy a fájlelérési utak helyesek, ellenőrizze a függvénytár verzióit, és további információkért tekintse meg a hivatalos dokumentációt és fórumokat.
 
 ## Erőforrás
 

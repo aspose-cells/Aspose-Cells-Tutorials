@@ -142,16 +142,21 @@ Je hebt geleerd hoe je de documentversie in een Excel-bestand instelt met Aspose
 - Ontdek de uitgebreide [Aspose.Cells-documentatie](https://reference.aspose.com/cells/java/) voor meer functies.
 
 ## FAQ-sectie
-1. **Wat is Aspose.Cells voor Java?**
-   - Een robuuste bibliotheek voor het beheren van Excel-bestanden in Java-toepassingen, met ondersteuning voor een breed scala aan indelingen en functies.
-2. **Kan ik Aspose.Cells gebruiken zonder internetverbinding?**
-   - Ja, nadat het is geïnstalleerd, wordt het lokaal op uw systeem uitgevoerd.
-3. **Hoe werk ik met grote Excel-bestanden met Aspose.Cells?**
-   - Optimaliseer het geheugengebruik door gegevens in delen te verwerken of door streaming-API's te gebruiken die in nieuwere versies beschikbaar zijn.
-4. **Wat zijn de voordelen van het instellen van documenteigenschappen zoals versiebeheer?**
-   - Het zorgt voor consistentie en traceerbaarheid in meerdere documenten, wat vooral handig is bij samenwerkingsprojecten.
-5. **Zijn er kosten verbonden aan het gebruik van Aspose.Cells voor Java?**
-   - Er is een gratis proefversie beschikbaar, maar voor productiegebruik is een licentie vereist.
+
+**Wat is Aspose.Cells voor Java?**  
+Een robuuste bibliotheek voor het beheren van Excel-bestanden in Java-toepassingen, met ondersteuning voor een breed scala aan indelingen en functies.
+
+**Kan ik Aspose.Cells gebruiken zonder internetverbinding?**  
+Ja, nadat het is geïnstalleerd, wordt het lokaal op uw systeem uitgevoerd.
+
+**Hoe werk ik met grote Excel-bestanden met Aspose.Cells?**  
+Optimaliseer het geheugengebruik door gegevens in delen te verwerken of door streaming-API's te gebruiken die in nieuwere versies beschikbaar zijn.
+
+**Wat zijn de voordelen van het instellen van documenteigenschappen zoals versiebeheer?**  
+Het zorgt voor consistentie en traceerbaarheid in meerdere documenten, wat vooral handig is bij samenwerkingsprojecten.
+
+**Zijn er kosten verbonden aan het gebruik van Aspose.Cells voor Java?**  
+Er is een gratis proefversie beschikbaar, maar voor productiegebruik is een licentie vereist.
 
 ## Bronnen
 - [Aspose.Cells-documentatie](https://reference.aspose.com/cells/java/)

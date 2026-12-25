@@ -126,16 +126,22 @@ Szakértelmed további fejlesztése érdekében:
 - Kísérletezz más, az Aspose.Cells által támogatott programozási nyelvekkel.
 - Csatlakozz a közösséghez a [Aspose Fórumok](https://forum.aspose.com/c/cells/9) hogy megosszák a meglátásaikat és támogatást kapjanak.
 ## GYIK szekció
-1. **Hogyan kezeljem a munkafüzet-védelmi hibákat?**
-   - Győződjön meg arról, hogy a jelszó helyes, és megegyezik a védelem során használt jelszóval.
-2. **Az Aspose.Cells képes megvédeni a nem megosztott munkafüzeteket?**
-   - Igen, használom `Protect` módszer egyes munkalapokra vagy teljes munkafüzetekre.
-3. **Milyen gyakori teljesítményproblémák vannak a nagy Excel-fájlokkal?**
-   - A nagy fájlok lelassíthatják a feldolgozást; érdemes lehet az adatokat több munkalapra vagy fájlba felosztani.
-4. **Hogyan állíthatok be egyéni tulajdonságokat egy munkafüzetben?**
-   - Használd a `Workbook.Properties` gyűjtemény metaadatok hozzáadásához vagy módosításához.
-5. **Az Aspose.Cells kompatibilis a .NET összes verziójával?**
-   - Igen, támogatja a különféle .NET keretrendszereket; ellenőrizze a kompatibilitást a [Aspose weboldal](https://reference.aspose.com/cells/net/).
+
+**Hogyan kezeljem a munkafüzet-védelmi hibákat?**  
+Győződjön meg arról, hogy a jelszó helyes, és megegyezik a védelem során használt jelszóval.
+
+**Az Aspose.Cells képes megvédeni a nem megosztott munkafüzeteket?**  
+Igen, használom `Protect` módszer egyes munkalapokra vagy teljes munkafüzetekre.
+
+**Milyen gyakori teljesítményproblémák vannak a nagy Excel-fájlokkal?**  
+A nagy fájlok lelassíthatják a feldolgozást; érdemes lehet az adatokat több munkalapra vagy fájlba felosztani.
+
+**Hogyan állíthatok be egyéni tulajdonságokat egy munkafüzetben?**  
+Használd a `Workbook.Properties` gyűjtemény metaadatok hozzáadásához vagy módosításához.
+
+**Az Aspose.Cells kompatibilis a .NET összes verziójával?**  
+Igen, támogatja a különféle .NET keretrendszereket; ellenőrizze a kompatibilitást a [Aspose weboldal](https://reference.aspose.com/cells/net/).
+
 ## Erőforrás
 - **Dokumentáció:** Részletes útmutatókat és API-referenciákat itt talál: [Aspose dokumentáció](https://reference.aspose.com/cells/net/).
 - **Letöltés:** Hozzáférés az Aspose.Cells for .NET legújabb kiadásaihoz [itt](https://releases.aspose.com/cells/net/).

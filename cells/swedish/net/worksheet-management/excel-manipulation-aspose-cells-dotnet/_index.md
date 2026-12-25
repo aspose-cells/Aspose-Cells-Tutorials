@@ -171,20 +171,21 @@ Du har nu bemästrat konsten att kopiera och flytta kalkylblad inom och mellan E
 Utforska ytterligare funktioner i Aspose.Cells, såsom databehandling och formateringsmöjligheter, för att utnyttja dess potential fullt ut i dina projekt.
 
 ## Vanliga frågor (H2)
-1. **Kan jag kopiera flera ark samtidigt?**
-   - Ja, iterera igenom en samling arbetsblad och använd `Copy` metod för varje.
-   
-2. **Vad händer om målarket redan finns när man kopierar mellan arbetsböcker?**
-   - De `Add()` Metoden skapar ett nytt kalkylblad oavsett befintliga namn; se till att namngivningen är unik för att undvika överskrivning.
-   
-3. **Hur hanterar jag stora filer effektivt?**
-   - Överväg att dela upp uppgifter i mindre delar och utnyttja asynkrona operationer där det är möjligt.
 
-4. **Är det möjligt att bara kopiera markerad data inom ett ark?**
-   - Aspose.Cells möjliggör kopiering av cellintervall, vilket ger flexibilitet i vilken data du duplicerar.
+**Kan jag kopiera flera ark samtidigt?**  
+Ja, iterera igenom en samling arbetsblad och använd `Copy` metod för varje.
 
-5. **Vilka licensalternativ finns tillgängliga för kommersiellt bruk?**
-   - Aspose erbjuder flera prismodeller; kontakta deras säljteam för detaljerad information skräddarsydd för dina behov.
+**Vad händer om målarket redan finns när man kopierar mellan arbetsböcker?**  
+De `Add()` Metoden skapar ett nytt kalkylblad oavsett befintliga namn; se till att namngivningen är unik för att undvika överskrivning.
+
+**Hur hanterar jag stora filer effektivt?**  
+Överväg att dela upp uppgifter i mindre delar och utnyttja asynkrona operationer där det är möjligt.
+
+**Är det möjligt att bara kopiera markerad data inom ett ark?**  
+Aspose.Cells möjliggör kopiering av cellintervall, vilket ger flexibilitet i vilken data du duplicerar.
+
+**Vilka licensalternativ finns tillgängliga för kommersiellt bruk?**  
+Aspose erbjuder flera prismodeller; kontakta deras säljteam för detaljerad information skräddarsydd för dina behov.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/cells/net/)

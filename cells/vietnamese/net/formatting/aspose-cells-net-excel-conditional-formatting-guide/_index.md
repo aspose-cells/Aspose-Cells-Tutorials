@@ -150,20 +150,21 @@ Xin chúc mừng! Bạn đã học cách sử dụng Aspose.Cells cho .NET để
 **Các bước tiếp theo:** Thử nghiệm với các loại định dạng có điều kiện khác nhau và khám phá tài liệu mở rộng tại [Tài liệu Aspose](https://reference.aspose.com/cells/net/).
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào tôi có thể áp dụng nhiều điều kiện cho một phạm vi ô?**
-   - Sử dụng thêm `AddCondition()` kêu gọi mỗi quy tắc trong một `FormatConditionCollection`.
 
-2. **Định dạng có điều kiện có thể ảnh hưởng đến hiệu suất với các tập dữ liệu lớn không?**
-   - Có, hãy hạn chế số lượng quy tắc và kích thước phạm vi ô nếu có thể.
+**Làm thế nào tôi có thể áp dụng nhiều điều kiện cho một phạm vi ô?**  
+Sử dụng thêm `AddCondition()` kêu gọi mỗi quy tắc trong một `FormatConditionCollection`.
 
-3. **Có thể sử dụng Aspose.Cells mà không cần mua giấy phép không?**
-   - Bạn có thể sử dụng bản dùng thử miễn phí hoặc yêu cầu cấp giấy phép tạm thời để đánh giá.
+**Định dạng có điều kiện có thể ảnh hưởng đến hiệu suất với các tập dữ liệu lớn không?**  
+Có, hãy hạn chế số lượng quy tắc và kích thước phạm vi ô nếu có thể.
 
-4. **Một số lỗi thường gặp khi thiết lập Aspose.Cells là gì?**
-   - Đảm bảo tất cả các không gian tên được nhập chính xác và thư viện được cài đặt đúng cách trong dự án của bạn.
+**Có thể sử dụng Aspose.Cells mà không cần mua giấy phép không?**  
+Bạn có thể sử dụng bản dùng thử miễn phí hoặc yêu cầu cấp giấy phép tạm thời để đánh giá.
 
-5. **Làm thế nào để thiết lập lại định dạng có điều kiện nếu cần?**
-   - Xóa các quy tắc hiện có bằng cách sử dụng `sheet.ConditionalFormattings.RemoveAt(index)` hoặc xóa tất cả với `sheet.ConditionalFormattings.Clear()`.
+**Một số lỗi thường gặp khi thiết lập Aspose.Cells là gì?**  
+Đảm bảo tất cả các không gian tên được nhập chính xác và thư viện được cài đặt đúng cách trong dự án của bạn.
+
+**Làm thế nào để thiết lập lại định dạng có điều kiện nếu cần?**  
+Xóa các quy tắc hiện có bằng cách sử dụng `sheet.ConditionalFormattings.RemoveAt(index)` hoặc xóa tất cả với `sheet.ConditionalFormattings.Clear()`.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/)

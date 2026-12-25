@@ -146,16 +146,20 @@ Bằng cách triển khai một công cụ tính toán tùy chỉnh với Aspose
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Cells là gì?**
-   - Một thư viện .NET toàn diện cho phép thao tác bảng tính Excel theo chương trình.
-2. **Làm thế nào để xử lý các tập dữ liệu lớn với các tính toán tùy chỉnh?**
-   - Tối ưu hóa bằng cách hạn chế logic phức tạp và theo dõi chặt chẽ việc sử dụng bộ nhớ.
-3. **Tôi có thể sử dụng cách tiếp cận này trong các ứng dụng web không?**
-   - Có, hãy tích hợp Aspose.Cells vào các quy trình phụ trợ của bạn để xử lý các phép tính bảng tính.
-4. **Có những loại giấy phép nào cho Aspose.Cells?**
-   - Dùng thử miễn phí, giấy phép tạm thời để thử nghiệm và giấy phép đầy đủ để sử dụng cho mục đích sản xuất.
-5. **Tôi có thể tìm thêm ví dụ về cách sử dụng tính toán tùy chỉnh ở đâu?**
-   - Kiểm tra [Tài liệu Aspose](https://reference.aspose.com/cells/net/) để có hướng dẫn toàn diện và mẫu mã.
+**Aspose.Cells là gì?**  
+Một thư viện .NET toàn diện cho phép thao tác bảng tính Excel theo chương trình.
+
+**Làm thế nào để xử lý các tập dữ liệu lớn với các tính toán tùy chỉnh?**  
+Tối ưu hóa bằng cách hạn chế logic phức tạp và theo dõi chặt chẽ việc sử dụng bộ nhớ.
+
+**Tôi có thể sử dụng cách tiếp cận này trong các ứng dụng web không?**  
+Có, hãy tích hợp Aspose.Cells vào các quy trình phụ trợ của bạn để xử lý các phép tính bảng tính.
+
+**Có những loại giấy phép nào cho Aspose.Cells?**  
+Dùng thử miễn phí, giấy phép tạm thời để thử nghiệm và giấy phép đầy đủ để sử dụng cho mục đích sản xuất.
+
+**Tôi có thể tìm thêm ví dụ về cách sử dụng tính toán tùy chỉnh ở đâu?**  
+Kiểm tra [Tài liệu Aspose](https://reference.aspose.com/cells/net/) để có hướng dẫn toàn diện và mẫu mã.
 
 ## Tài nguyên
 

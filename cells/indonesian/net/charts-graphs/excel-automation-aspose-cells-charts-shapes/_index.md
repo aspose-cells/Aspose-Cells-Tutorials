@@ -144,16 +144,21 @@ Dalam tutorial ini, Anda mempelajari cara mengotomatiskan pembuatan buku kerja E
 **Ajakan Bertindak:** Terapkan solusi ini pada proyek Anda berikutnya untuk menyaksikan sendiri dampak dahsyatnya!
 
 ## GYIK szekció
-1. **Hogyan integrálhatom az Aspose.Cells-t más rendszerekkel?**
-   - Gunakan API untuk konektivitas basis data atau integrasi penyimpanan cloud.
-2. **Milyen rendszerkövetelmények szükségesek az Aspose.Cells használatához?**
-   - Diperlukan .NET Framework 4.0+, bersama dengan IDE yang kompatibel seperti Visual Studio.
-3. **Bisakah saya membuat tabel pivot menggunakan Aspose.Cells?**
-   - Ya, tabel pivot dapat dibuat dan dimanipulasi secara terprogram.
-4. **Bagaimana Aspose.Cells menangani kumpulan data besar?**
-   - Ia secara efisien mengelola penggunaan memori tetapi mempertimbangkan pemrosesan data streaming untuk file yang sangat besar.
-5. **Apakah ada dukungan untuk jenis grafik khusus?**
-   - Bagan standar didukung secara langsung, dengan opsi penyesuaian yang luas tersedia.
+
+**Hogyan integrálhatom az Aspose.Cells-t más rendszerekkel?**  
+Gunakan API untuk konektivitas basis data atau integrasi penyimpanan cloud.
+
+**Milyen rendszerkövetelmények szükségesek az Aspose.Cells használatához?**  
+Diperlukan .NET Framework 4.0+, bersama dengan IDE yang kompatibel seperti Visual Studio.
+
+**Bisakah saya membuat tabel pivot menggunakan Aspose.Cells?**  
+Ya, tabel pivot dapat dibuat dan dimanipulasi secara terprogram.
+
+**Bagaimana Aspose.Cells menangani kumpulan data besar?**  
+Ia secara efisien mengelola penggunaan memori tetapi mempertimbangkan pemrosesan data streaming untuk file yang sangat besar.
+
+**Apakah ada dukungan untuk jenis grafik khusus?**  
+Bagan standar didukung secara langsung, dengan opsi penyesuaian yang luas tersedia.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

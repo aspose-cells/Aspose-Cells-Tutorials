@@ -155,16 +155,20 @@ Experimente implementar a solução você mesmo com um teste gratuito e explore 
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.Cells para Java?**
-   - É uma biblioteca robusta que permite o processamento de planilhas em aplicativos Java.
-2. **Posso usar o Aspose.Cells para converter arquivos do Excel também?**
-   - Sim, ele suporta vários formatos, incluindo Excel e Numbers.
-3. **Existe algum custo envolvido no uso do Aspose.Cells?**
-   - Uma avaliação gratuita está disponível; para recursos estendidos, é necessária a compra de uma licença.
-4. **Como lidar com erros ao carregar uma planilha?**
-   - Verifique se o caminho do arquivo está correto e se você está usando formatos suportados.
-5. **Quais são os requisitos de sistema para executar o Aspose.Cells?**
-   - Java 8 ou superior é recomendado; não há restrições específicas de hardware além das necessidades típicas do aplicativo.
+**O que é Aspose.Cells para Java?**  
+É uma biblioteca robusta que permite o processamento de planilhas em aplicativos Java.
+
+**Posso usar o Aspose.Cells para converter arquivos do Excel também?**  
+Sim, ele suporta vários formatos, incluindo Excel e Numbers.
+
+**Existe algum custo envolvido no uso do Aspose.Cells?**  
+Uma avaliação gratuita está disponível; para recursos estendidos, é necessária a compra de uma licença.
+
+**Como lidar com erros ao carregar uma planilha?**  
+Verifique se o caminho do arquivo está correto e se você está usando formatos suportados.
+
+**Quais são os requisitos de sistema para executar o Aspose.Cells?**  
+Java 8 ou superior é recomendado; não há restrições específicas de hardware além das necessidades típicas do aplicativo.
 
 ## Recursos
 

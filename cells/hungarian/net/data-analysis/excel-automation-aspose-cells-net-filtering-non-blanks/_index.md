@@ -108,16 +108,21 @@ Elsajátítottad az Aspose.Cells for .NET használatának alapjait az Excel szű
 **Cselekvésre ösztönzés:** Próbálja ki ezt a megoldást még ma a termelékenység és a pontosság növelése érdekében!
 
 ## GYIK szekció
-1. **Hogyan lehet a nagy Excel fájlokat az Aspose.Cells segítségével kezelni?**
-   - Használjon hatékony memóriakezelési technikákat, például az objektumok azonnali megsemmisítését.
-2. **Alkalmazhatok automatikus szűrőket egyszerre több oszlopra?**
-   - Igen, add meg az indexeiket a kódodban a különböző oszlopokhoz.
-3. **Hogyan kezeljük a kivételeket az Aspose.Cells használatával?**
-   - Implementáljon try-catch blokkokat a fájlok vagy adatkezelések során fellépő hibák szabályos kezeléséhez.
-4. **Lehetséges az Aspose.Cells licenc nélküli használata?**
-   - Bár lehetséges, a próbaverziónak vannak korlátozásai, például vízjelek a kimeneti fájlokon.
-5. **Automatizálhatok más feladatokat is az Excelben a szűrésen kívül?**
-   - Abszolút! Az Aspose.Cells kiterjedt képességeket kínál az Excel-adatok programozott olvasására, írására és manipulálására.
+
+**Hogyan lehet a nagy Excel fájlokat az Aspose.Cells segítségével kezelni?**  
+Használjon hatékony memóriakezelési technikákat, például az objektumok azonnali megsemmisítését.
+
+**Alkalmazhatok automatikus szűrőket egyszerre több oszlopra?**  
+Igen, add meg az indexeiket a kódodban a különböző oszlopokhoz.
+
+**Hogyan kezeljük a kivételeket az Aspose.Cells használatával?**  
+Implementáljon try-catch blokkokat a fájlok vagy adatkezelések során fellépő hibák szabályos kezeléséhez.
+
+**Lehetséges az Aspose.Cells licenc nélküli használata?**  
+Bár lehetséges, a próbaverziónak vannak korlátozásai, például vízjelek a kimeneti fájlokon.
+
+**Automatizálhatok más feladatokat is az Excelben a szűrésen kívül?**  
+Abszolút! Az Aspose.Cells kiterjedt képességeket kínál az Excel-adatok programozott olvasására, írására és manipulálására.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

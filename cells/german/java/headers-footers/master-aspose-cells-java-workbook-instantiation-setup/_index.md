@@ -180,16 +180,21 @@ In diesem Tutorial haben Sie gelernt, wie Sie eine neue Excel-Arbeitsmappe insta
 Um Ihre Fähigkeiten weiter zu verbessern, sollten Sie zusätzliche Funktionen der Aspose.Cells-Bibliothek erkunden, z. B. Formelberechnung oder Diagrammerstellung.
 
 ## FAQ-Bereich
-1. **Was ist Aspose.Cells?**
-   - Eine robuste Java-Bibliothek für die erweiterte Tabellenkalkulationsbearbeitung, die für die programmgesteuerte Arbeit mit Excel-Dateien entwickelt wurde.
-2. **Wie gehe ich mit großen Datensätzen in Aspose.Cells um?**
-   - Verwenden Sie die von der Bibliothek bereitgestellten Techniken zum Zwischenspeichern von Arbeitsblättern und zur Speicheroptimierung, um eine optimale Leistung zu erzielen.
-3. **Kann ich vorhandene Excel-Dateien mit Aspose.Cells für Java ändern?**
-   - Ja, öffnen und bearbeiten Sie vorhandene Arbeitsmappen, sodass Sie sie vielseitig für Erstellungs- und Änderungsaufgaben nutzen können.
-4. **Was passiert, wenn ich in Aspose.Cells auf Auswertungsbeschränkungen stoße?**
-   - Beantragen Sie eine temporäre Lizenz, um während der Testphase alle Funktionen ohne Einschränkungen zu nutzen.
-5. **Wo finde ich weitere Dokumentation zu Aspose.Cells für Java?**
-   - Besuchen [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/java/) für umfassende Anleitungen und Beispiele.
+
+**Was ist Aspose.Cells?**  
+Eine robuste Java-Bibliothek für die erweiterte Tabellenkalkulationsbearbeitung, die für die programmgesteuerte Arbeit mit Excel-Dateien entwickelt wurde.
+
+**Wie gehe ich mit großen Datensätzen in Aspose.Cells um?**  
+Verwenden Sie die von der Bibliothek bereitgestellten Techniken zum Zwischenspeichern von Arbeitsblättern und zur Speicheroptimierung, um eine optimale Leistung zu erzielen.
+
+**Kann ich vorhandene Excel-Dateien mit Aspose.Cells für Java ändern?**  
+Ja, öffnen und bearbeiten Sie vorhandene Arbeitsmappen, sodass Sie sie vielseitig für Erstellungs- und Änderungsaufgaben nutzen können.
+
+**Was passiert, wenn ich in Aspose.Cells auf Auswertungsbeschränkungen stoße?**  
+Beantragen Sie eine temporäre Lizenz, um während der Testphase alle Funktionen ohne Einschränkungen zu nutzen.
+
+**Wo finde ich weitere Dokumentation zu Aspose.Cells für Java?**  
+Besuchen [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/java/) für umfassende Anleitungen und Beispiele.
 
 ## Ressourcen
 - **Dokumentation:** Entdecken Sie detaillierte Anleitungen unter [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/java/).

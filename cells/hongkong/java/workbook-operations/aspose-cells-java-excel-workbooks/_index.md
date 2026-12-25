@@ -199,11 +199,11 @@ Aspose.Cells for Java 可用於各種實際場景：
 
 ## 常見問題部分
 
-1. **如何在我的專案中安裝 Aspose.Cells for Java？**
-   - 使用 Maven 或 Gradle 將其新增為依賴項，如本教學所示。
+**如何在我的專案中安裝 Aspose.Cells for Java？**  
+使用 Maven 或 Gradle 將其新增為依賴項，如本教學所示。
 
-2. **我可以複製儲存格格式和行高嗎？**
-   - 是的，使用 `PasteType.FORMATS` 在複製過程中保留格式屬性。
+**我可以複製儲存格格式和行高嗎？**  
+是的，使用 `PasteType.FORMATS` 在複製過程中保留格式屬性。
 
-3. **除了 XLSX 之外，是否支援其他 Excel 檔案格式？**
-   - 絕對地！ Aspose.Cells 支援各種格式，包括 XLS 和 CSV。
+**除了 XLSX 之外，是否支援其他 Excel 檔案格式？**  
+絕對地！ Aspose.Cells 支援各種格式，包括 XLS 和 CSV。

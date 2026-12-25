@@ -156,16 +156,21 @@ Bir Excel dosyasını nasıl açacağınızı, belirli sayfalar için PDF kaydet
 Bu becerileri eyleme geçirmeye hazır mısınız? Çözümü uygulamaya çalışın ve belge yönetimi sürecinizi nasıl kolaylaştırdığını görün!
 
 ## SSS Bölümü
-1. **Aspose.Cells for .NET nedir?**
-   - .NET'te elektronik tabloları yönetmek, Excel dosyalarını açmak, değiştirmek ve kaydetmek de dahil olmak üzere güçlü bir kütüphanedir.
-2. **Hangi sayfaları PDF olarak kaydedeceğimi nasıl seçerim?**
-   - Kullanın `PageIndex` Ve `PageCount` özellikleri `PdfSaveOptions`.
-3. **Aspose.Cells büyük Excel dosyalarını verimli bir şekilde yönetebilir mi?**
-   - Evet, ancak daha büyük belgeleri etkili bir şekilde yönetmek için kaynak kullanımını optimize etmek çok önemlidir.
-4. **PDF'e dönüştürebileceğim sayfa sayısında bir sınırlama var mı?**
-   - Kütüphane, belgenin sayfa sınırları içindeki herhangi bir aralığın dönüştürülmesini destekler.
-5. **.NET programlamaya yeni başlıyorsam Aspose.Cells'i nasıl kullanmaya başlayabilirim?**
-   - Öncelikle kütüphaneyi yükleyip öğretici ve örnekler içeren dokümanlarını inceleyerek başlayın.
+
+**Aspose.Cells for .NET nedir?**  
+.NET'te elektronik tabloları yönetmek, Excel dosyalarını açmak, değiştirmek ve kaydetmek de dahil olmak üzere güçlü bir kütüphanedir.
+
+**Hangi sayfaları PDF olarak kaydedeceğimi nasıl seçerim?**  
+Kullanın `PageIndex` Ve `PageCount` özellikleri `PdfSaveOptions`.
+
+**Aspose.Cells büyük Excel dosyalarını verimli bir şekilde yönetebilir mi?**  
+Evet, ancak daha büyük belgeleri etkili bir şekilde yönetmek için kaynak kullanımını optimize etmek çok önemlidir.
+
+**PDF'e dönüştürebileceğim sayfa sayısında bir sınırlama var mı?**  
+Kütüphane, belgenin sayfa sınırları içindeki herhangi bir aralığın dönüştürülmesini destekler.
+
+**.NET programlamaya yeni başlıyorsam Aspose.Cells'i nasıl kullanmaya başlayabilirim?**  
+Öncelikle kütüphaneyi yükleyip öğretici ve örnekler içeren dokümanlarını inceleyerek başlayın.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/)

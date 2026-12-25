@@ -145,16 +145,21 @@ Aspose.Cells를 사용할 때 성능을 최적화하려면:
 차트 생성, 수식 계산, 통합 문서 보호 기능 등 Aspose.Cells의 고급 기능을 살펴보세요. [Aspose 포럼](https://forum.aspose.com/c/cells/9) 지역사회의 지원과 모범 사례에 대한 토론을 위해.
 
 ## FAQ 섹션
-1. **Java용 Aspose.Cells란 무엇인가요?**
-   - Java 애플리케이션에서 Excel 파일을 만들고, 조작하고, 스타일링할 수 있는 라이브러리입니다.
-2. **Aspose.Cells를 시작하려면 어떻게 해야 하나요?**
-   - 에서 다운로드 [Aspose 다운로드 페이지](https://releases.aspose.com/cells/java/)Maven이나 Gradle을 사용하여 환경을 설정하고 전체 액세스 권한을 위한 임시 라이선스를 얻으세요.
-3. **Aspose.Cells는 대용량 데이터 세트를 효율적으로 처리할 수 있나요?**
-   - 네, 적절한 JVM 튜닝과 메모리 관리 기술을 사용하면 가능합니다.
-4. **Aspose.Cells를 사용하여 어떤 파일 형식으로 작업할 수 있나요?**
-   - Excel(XLS/XLSX) 및 OpenDocument 스프레드시트(ODS) 등이 있습니다.
-5. **ODS 파일에서 셀 스타일을 어떻게 지정하나요?**
-   - 다음과 같은 방법을 사용하세요 `OdsPageBackground` 색상, 글꼴, 테두리를 프로그래밍 방식으로 설정합니다.
+
+**Java용 Aspose.Cells란 무엇인가요?**  
+Java 애플리케이션에서 Excel 파일을 만들고, 조작하고, 스타일링할 수 있는 라이브러리입니다.
+
+**Aspose.Cells를 시작하려면 어떻게 해야 하나요?**  
+에서 다운로드 [Aspose 다운로드 페이지](https://releases.aspose.com/cells/java/)Maven이나 Gradle을 사용하여 환경을 설정하고 전체 액세스 권한을 위한 임시 라이선스를 얻으세요.
+
+**Aspose.Cells는 대용량 데이터 세트를 효율적으로 처리할 수 있나요?**  
+네, 적절한 JVM 튜닝과 메모리 관리 기술을 사용하면 가능합니다.
+
+**Aspose.Cells를 사용하여 어떤 파일 형식으로 작업할 수 있나요?**  
+Excel(XLS/XLSX) 및 OpenDocument 스프레드시트(ODS) 등이 있습니다.
+
+**ODS 파일에서 셀 스타일을 어떻게 지정하나요?**  
+다음과 같은 방법을 사용하세요 `OdsPageBackground` 색상, 글꼴, 테두리를 프로그래밍 방식으로 설정합니다.
 
 ## 자원
 - **선적 서류 비치**: [Aspose.Cells Java 문서](https://reference.aspose.com/cells/java/)

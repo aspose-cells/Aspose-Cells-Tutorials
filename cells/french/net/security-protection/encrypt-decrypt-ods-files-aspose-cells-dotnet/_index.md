@@ -162,20 +162,20 @@ Pour une documentation et des ressources plus détaillées, visitez le [Document
 
 ## Section FAQ
 
-1. **Quelle est la différence entre le cryptage ODS et la protection par mot de passe dans Excel ?**
-   Bien que les deux méthodes restreignent l'accès, Aspose.Cells fournit une API robuste pour le contrôle programmatique des fichiers ODS.
+**Quelle est la différence entre le cryptage ODS et la protection par mot de passe dans Excel ?**  
+Bien que les deux méthodes restreignent l'accès, Aspose.Cells fournit une API robuste pour le contrôle programmatique des fichiers ODS.
 
-2. **Puis-je également utiliser Aspose.Cells pour crypter des PDF ?**
-   Oui, Aspose.Cells peut gérer divers formats de fichiers, y compris les PDF avec sa bibliothèque sœur, Aspose.PDF pour .NET.
+**Puis-je également utiliser Aspose.Cells pour crypter des PDF ?**  
+Oui, Aspose.Cells peut gérer divers formats de fichiers, y compris les PDF avec sa bibliothèque sœur, Aspose.PDF pour .NET.
 
-3. **Comment résoudre les problèmes de tentatives de chiffrement infructueuses ?**
-   Vérifiez l’exactitude de votre mot de passe et assurez-vous que le chemin du fichier est correct.
+**Comment résoudre les problèmes de tentatives de chiffrement infructueuses ?**  
+Vérifiez l’exactitude de votre mot de passe et assurez-vous que le chemin du fichier est correct.
 
-4. **Est-il possible d'intégrer Aspose.Cells avec des services cloud ?**
-   Absolument ! Vous pouvez intégrer facilement des solutions de stockage cloud comme AWS S3 ou Azure Blob Storage pour une gestion optimisée des données.
+**Est-il possible d'intégrer Aspose.Cells avec des services cloud ?**  
+Absolument ! Vous pouvez intégrer facilement des solutions de stockage cloud comme AWS S3 ou Azure Blob Storage pour une gestion optimisée des données.
 
-5. **Que dois-je faire si mon fichier décrypté semble corrompu ?**
-   Vérifiez le mot de passe et assurez-vous qu'aucune erreur ne s'est produite lors du déchiffrement. Pensez à rechiffrer et déchiffrer le fichier pour vérifier son intégrité.
+**Que dois-je faire si mon fichier décrypté semble corrompu ?**  
+Vérifiez le mot de passe et assurez-vous qu'aucune erreur ne s'est produite lors du déchiffrement. Pensez à rechiffrer et déchiffrer le fichier pour vérifier son intégrité.
 
 ## Ressources
 

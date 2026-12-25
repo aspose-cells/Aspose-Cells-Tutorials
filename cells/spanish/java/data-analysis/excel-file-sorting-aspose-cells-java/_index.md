@@ -153,16 +153,21 @@ En esta guía, aprendió a cargar, ordenar por color y guardar archivos de Excel
 Explore características adicionales de Aspose.Cells, como el filtrado de datos y la generación de gráficos, para mejorar aún más sus aplicaciones.
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.Cells?**
-   - Una potente biblioteca para manipular archivos Excel en Java.
-2. **¿Puedo ordenar por otros criterios que no sean el color?**
-   - Sí, puedes ordenar según texto, números, fechas, etc.
-3. **¿Cómo puedo manejar grandes conjuntos de datos de manera eficiente?**
-   - Optimice los rangos de clasificación y administre el uso de memoria de manera efectiva.
-4. **¿Qué pasa si los colores de las celdas no son consistentes en todos mis datos?**
-   - Asegúrese de que haya uniformidad en su conjunto de datos antes de aplicar la clasificación basada en colores.
-5. **¿Existe un límite en la cantidad de archivos que puedo procesar con Aspose.Cells?**
-   - La capacidad de procesamiento depende de los recursos del sistema; optimice para conjuntos de datos grandes.
+
+**¿Qué es Aspose.Cells?**  
+Una potente biblioteca para manipular archivos Excel en Java.
+
+**¿Puedo ordenar por otros criterios que no sean el color?**  
+Sí, puedes ordenar según texto, números, fechas, etc.
+
+**¿Cómo puedo manejar grandes conjuntos de datos de manera eficiente?**  
+Optimice los rangos de clasificación y administre el uso de memoria de manera efectiva.
+
+**¿Qué pasa si los colores de las celdas no son consistentes en todos mis datos?**  
+Asegúrese de que haya uniformidad en su conjunto de datos antes de aplicar la clasificación basada en colores.
+
+**¿Existe un límite en la cantidad de archivos que puedo procesar con Aspose.Cells?**  
+La capacidad de procesamiento depende de los recursos del sistema; optimice para conjuntos de datos grandes.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/cells/java/)

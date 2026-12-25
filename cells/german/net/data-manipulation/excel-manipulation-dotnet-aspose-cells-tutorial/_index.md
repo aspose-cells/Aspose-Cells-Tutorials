@@ -158,16 +158,21 @@ Dieses Tutorial führte Sie durch das Lesen und Öffnen von Excel-Dateien sowie 
 Entdecken Sie erweiterte Funktionen wie Datenmanipulation, Zellenformatierung oder Datenbankintegration. Entdecken Sie in der umfassenden Dokumentation weitere Funktionen, die Ihre Projekte noch effizienter gestalten.
 
 ## FAQ-Bereich
-1. **Wie gehe ich effizient mit großen Excel-Dateien um?**
-   - Verwenden Sie Streaming-Techniken und optimieren Sie die Speichernutzung durch die ordnungsgemäße Objektentsorgung.
-2. **Kann ich Aspose.Cells sowohl für .NET Framework- als auch für Core-Anwendungen verwenden?**
-   - Ja, es unterstützt mehrere Versionen von .NET, einschließlich Core- und Framework-Anwendungen.
-3. **Was ist der Unterschied zwischen einer temporären Lizenz und einem Vollkauf?**
-   - Eine temporäre Lizenz bietet eine zeitlich begrenzte Evaluierung der Funktionen ohne Einschränkungen, während der Kauf einen dauerhaften Zugriff mit offiziellem Support gewährt.
-4. **Gibt es eine Möglichkeit, Zellen beim Hinzufügen neuer Blätter zu formatieren?**
-   - Aspose.Cells bietet umfassende Styling-Optionen, die in der Dokumentation detailliert beschrieben werden.
-5. **Wie stelle ich sicher, dass meine Anwendung die Dateiberechtigungen korrekt verarbeitet?**
-   - Implementieren Sie die Ausnahmebehandlung für Dateivorgänge und überprüfen Sie die Verzeichnisberechtigungen während der Einrichtung.
+
+**Wie gehe ich effizient mit großen Excel-Dateien um?**  
+Verwenden Sie Streaming-Techniken und optimieren Sie die Speichernutzung durch die ordnungsgemäße Objektentsorgung.
+
+**Kann ich Aspose.Cells sowohl für .NET Framework- als auch für Core-Anwendungen verwenden?**  
+Ja, es unterstützt mehrere Versionen von .NET, einschließlich Core- und Framework-Anwendungen.
+
+**Was ist der Unterschied zwischen einer temporären Lizenz und einem Vollkauf?**  
+Eine temporäre Lizenz bietet eine zeitlich begrenzte Evaluierung der Funktionen ohne Einschränkungen, während der Kauf einen dauerhaften Zugriff mit offiziellem Support gewährt.
+
+**Gibt es eine Möglichkeit, Zellen beim Hinzufügen neuer Blätter zu formatieren?**  
+Aspose.Cells bietet umfassende Styling-Optionen, die in der Dokumentation detailliert beschrieben werden.
+
+**Wie stelle ich sicher, dass meine Anwendung die Dateiberechtigungen korrekt verarbeitet?**  
+Implementieren Sie die Ausnahmebehandlung für Dateivorgänge und überprüfen Sie die Verzeichnisberechtigungen während der Einrichtung.
 
 ## Ressourcen
 Zur weiteren Erkundung und Unterstützung:

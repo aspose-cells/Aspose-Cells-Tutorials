@@ -136,20 +136,21 @@ By now, you should be comfortable loading Excel files into workbooks and finding
 **Next Steps:** Explore the full capabilities of Aspose.Cells by diving deeper into its [documentation](https://reference.aspose.com/cells/java/). Consider experimenting with more advanced features to expand your automation toolkit.
 
 ## FAQ Section (H2)
-1. **How can I use Aspose.Cells in a non-Maven project?**
-   - Download the JAR from the [Aspose download page](https://releases.aspose.com/cells/java/) and include it in your classpath manually.
 
-2. **What if my search criteria don't match any cells?**
-   - The `find` method returns null if no matches are found. Always check for null before using the returned cell object.
+**How can I use Aspose.Cells in a non-Maven project?**  
+Download the JAR from the [Aspose download page](https://releases.aspose.com/cells/java/) and include it in your classpath manually.
 
-3. **Can I use Aspose.Cells for other spreadsheet formats like XLSX?**
-   - Yes, Aspose.Cells supports various Excel file formats including `.xls`, `.xlsx`, and more.
+**What if my search criteria don't match any cells?**  
+The `find` method returns null if no matches are found. Always check for null before using the returned cell object.
 
-4. **How do I handle large files efficiently with Aspose.Cells?**
-   - Optimize memory usage by processing data in chunks or using Aspose's streaming API if available.
+**Can I use Aspose.Cells for other spreadsheet formats like XLSX?**  
+Yes, Aspose.Cells supports various Excel file formats including `.xls`, `.xlsx`, and more.
 
-5. **What troubleshooting steps should I take if I encounter errors during setup?**
-   - Ensure all dependencies are correctly added, paths are accurate, and licenses are properly configured.
+**How do I handle large files efficiently with Aspose.Cells?**  
+Optimize memory usage by processing data in chunks or using Aspose's streaming API if available.
+
+**What troubleshooting steps should I take if I encounter errors during setup?**  
+Ensure all dependencies are correctly added, paths are accurate, and licenses are properly configured.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/cells/java/)

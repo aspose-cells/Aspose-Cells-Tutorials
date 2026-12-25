@@ -129,16 +129,21 @@ Explore recursos adicionais do Aspose.Cells, como criar gráficos ou executar c�
 **Experimente implementar essas soluções hoje mesmo** e veja como eles podem transformar suas capacidades de manipulação do Excel em .NET!
 
 ## Seção de perguntas frequentes
-1. **O que é Aspose.Cells para .NET?**
-   - É uma biblioteca que permite aos desenvolvedores trabalhar com arquivos do Excel programaticamente em aplicativos .NET.
-2. **Como instalo o Aspose.Cells?**
-   - Use o .NET CLI ou o Gerenciador de Pacotes, conforme mostrado na seção de configuração acima.
-3. **Posso usar esse método com planilhas protegidas por senha?**
-   - Sim, mas você precisará desbloquear a planilha usando métodos adicionais fornecidos pelo Aspose.Cells.
-4. **E se o nome da minha planilha contiver espaços?**
-   - Coloque o nome da planilha entre aspas ao acessá-la: `workbook.Worksheets["Sheet Name"]`.
-5. **Existe um limite para quantas planilhas posso acessar dessa maneira?**
-   - Não há limite inerente, mas o desempenho pode ser afetado com arquivos muito grandes ou muitas planilhas.
+
+**O que é Aspose.Cells para .NET?**  
+É uma biblioteca que permite aos desenvolvedores trabalhar com arquivos do Excel programaticamente em aplicativos .NET.
+
+**Como instalo o Aspose.Cells?**  
+Use o .NET CLI ou o Gerenciador de Pacotes, conforme mostrado na seção de configuração acima.
+
+**Posso usar esse método com planilhas protegidas por senha?**  
+Sim, mas você precisará desbloquear a planilha usando métodos adicionais fornecidos pelo Aspose.Cells.
+
+**E se o nome da minha planilha contiver espaços?**  
+Coloque o nome da planilha entre aspas ao acessá-la: `workbook.Worksheets["Sheet Name"]`.
+
+**Existe um limite para quantas planilhas posso acessar dessa maneira?**  
+Não há limite inerente, mas o desempenho pode ser afetado com arquivos muito grandes ou muitas planilhas.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/cells/net/)

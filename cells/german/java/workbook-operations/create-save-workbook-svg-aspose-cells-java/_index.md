@@ -139,16 +139,21 @@ Dieses Tutorial behandelte das Erstellen und Bearbeiten von Arbeitsmappen mit As
 - Erkunden Sie die Aspose.Cells-Dokumentation für erweiterte Funktionen wie Formelberechnungen und Pivot-Tabellen.
 
 ## FAQ-Bereich
-1. **Kann ich Aspose.Cells ohne Lizenz verwenden?**
-   - Ja, Sie können es im Testmodus verwenden, der jedoch Einschränkungen hinsichtlich der Verarbeitungskapazitäten aufweist.
-2. **Wie verarbeite ich große Datensätze mit Aspose.Cells?**
-   - Erwägen Sie die Optimierung Ihrer Datenstruktur und den Einsatz effizienter Speicherverwaltungsverfahren.
-3. **Ist es möglich, in der Arbeitsmappe Diagramme zu erstellen?**
-   - Absolut! Aspose.Cells unterstützt die Diagrammerstellung und ermöglicht Ihnen die effektive Visualisierung von Daten.
-4. **Können mehrere Blätter gleichzeitig als SVG gespeichert werden?**
-   - Jedes Blatt muss einzeln als aktiv festgelegt werden, bevor es im SVG-Format gespeichert wird.
-5. **Welche häufigen Fallstricke gibt es bei der Verwendung von Aspose.Cells für Java?**
-   - Wenn Sie vergessen, den Speicher zu verwalten, kann es zu Ressourcenlecks kommen. Stellen Sie sicher, dass Sie Arbeitsmappenobjekte ordnungsgemäß entsorgen.
+
+**Kann ich Aspose.Cells ohne Lizenz verwenden?**  
+Ja, Sie können es im Testmodus verwenden, der jedoch Einschränkungen hinsichtlich der Verarbeitungskapazitäten aufweist.
+
+**Wie verarbeite ich große Datensätze mit Aspose.Cells?**  
+Erwägen Sie die Optimierung Ihrer Datenstruktur und den Einsatz effizienter Speicherverwaltungsverfahren.
+
+**Ist es möglich, in der Arbeitsmappe Diagramme zu erstellen?**  
+Absolut! Aspose.Cells unterstützt die Diagrammerstellung und ermöglicht Ihnen die effektive Visualisierung von Daten.
+
+**Können mehrere Blätter gleichzeitig als SVG gespeichert werden?**  
+Jedes Blatt muss einzeln als aktiv festgelegt werden, bevor es im SVG-Format gespeichert wird.
+
+**Welche häufigen Fallstricke gibt es bei der Verwendung von Aspose.Cells für Java?**  
+Wenn Sie vergessen, den Speicher zu verwalten, kann es zu Ressourcenlecks kommen. Stellen Sie sicher, dass Sie Arbeitsmappenobjekte ordnungsgemäß entsorgen.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/cells/java/)

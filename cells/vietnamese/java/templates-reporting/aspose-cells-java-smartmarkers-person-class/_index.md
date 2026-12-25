@@ -172,16 +172,20 @@ Sẵn sàng cho nhiều hơn nữa? Khám phá các tính năng nâng cao như l
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để xử lý các tập dữ liệu lớn bằng Aspose.Cells?**
-   - Sử dụng luồng và xử lý hàng loạt để quản lý bộ nhớ hiệu quả.
-2. **Tôi có thể sử dụng Aspose.Cells với các framework Java khác không?**
-   - Có, nó tích hợp liền mạch với Spring Boot, Hibernate, v.v.
-3. **SmartMarkers là gì?**
-   - Chúng cho phép liên kết dữ liệu động trong các mẫu Excel bằng cách sử dụng các dấu hiệu đặc biệt.
-4. **Làm thế nào để khắc phục lỗi trong quá trình xử lý?**
-   - Kiểm tra cú pháp đánh dấu bị thiếu hoặc không chính xác và đảm bảo tất cả các phụ thuộc được cấu hình đúng.
-5. **Aspose.Cells có phù hợp cho các ứng dụng hiệu suất cao không?**
-   - Có, với các kỹ thuật tối ưu hóa phù hợp như đã đề cập ở trên.
+**Làm thế nào để xử lý các tập dữ liệu lớn bằng Aspose.Cells?**  
+Sử dụng luồng và xử lý hàng loạt để quản lý bộ nhớ hiệu quả.
+
+**Tôi có thể sử dụng Aspose.Cells với các framework Java khác không?**  
+Có, nó tích hợp liền mạch với Spring Boot, Hibernate, v.v.
+
+**SmartMarkers là gì?**  
+Chúng cho phép liên kết dữ liệu động trong các mẫu Excel bằng cách sử dụng các dấu hiệu đặc biệt.
+
+**Làm thế nào để khắc phục lỗi trong quá trình xử lý?**  
+Kiểm tra cú pháp đánh dấu bị thiếu hoặc không chính xác và đảm bảo tất cả các phụ thuộc được cấu hình đúng.
+
+**Aspose.Cells có phù hợp cho các ứng dụng hiệu suất cao không?**  
+Có, với các kỹ thuật tối ưu hóa phù hợp như đã đề cập ở trên.
 
 ## Tài nguyên
 

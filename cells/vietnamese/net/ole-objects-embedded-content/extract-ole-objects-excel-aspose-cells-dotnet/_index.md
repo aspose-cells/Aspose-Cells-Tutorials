@@ -164,20 +164,20 @@ Trong hướng dẫn này, bạn đã học cách trích xuất hiệu quả cá
 
 ## Phần Câu hỏi thường gặp (H2)
 
-1. **Tôi có thể trích xuất những định dạng tệp nào dưới dạng đối tượng OLE?**
-   - Các định dạng được hỗ trợ phổ biến bao gồm DOC, XLSX, PPT và PDF. Các định dạng không được nhận dạng được lưu dưới dạng JPG theo mặc định.
-   
-2. **Làm thế nào để xử lý các tệp Excel lớn có nhiều đối tượng nhúng?**
-   - Tối ưu hóa hiệu suất bằng cách xử lý theo từng phần hoặc từng đợt có thể quản lý được.
+**Tôi có thể trích xuất những định dạng tệp nào dưới dạng đối tượng OLE?**  
+Các định dạng được hỗ trợ phổ biến bao gồm DOC, XLSX, PPT và PDF. Các định dạng không được nhận dạng được lưu dưới dạng JPG theo mặc định.
 
-3. **Phương pháp này có thể trích xuất hình ảnh từ bảng tính Excel không?**
-   - Có, hình ảnh có thể được trích xuất và lưu riêng biệt bằng các tính năng của Aspose.Cells.
+**Làm thế nào để xử lý các tệp Excel lớn có nhiều đối tượng nhúng?**  
+Tối ưu hóa hiệu suất bằng cách xử lý theo từng phần hoặc từng đợt có thể quản lý được.
 
-4. **Có giới hạn số lượng đối tượng OLE có thể trích xuất cùng một lúc không?**
-   - Không có giới hạn cụ thể, nhưng hạn chế về tài nguyên có thể đòi hỏi phải xử lý hàng loạt đối với số lượng lớn.
+**Phương pháp này có thể trích xuất hình ảnh từ bảng tính Excel không?**  
+Có, hình ảnh có thể được trích xuất và lưu riêng biệt bằng các tính năng của Aspose.Cells.
 
-5. **Tôi phải xử lý lỗi trong quá trình trích xuất như thế nào?**
-   - Triển khai các khối try-catch xung quanh mã của bạn để quản lý các ngoại lệ và đảm bảo thực thi trơn tru.
+**Có giới hạn số lượng đối tượng OLE có thể trích xuất cùng một lúc không?**  
+Không có giới hạn cụ thể, nhưng hạn chế về tài nguyên có thể đòi hỏi phải xử lý hàng loạt đối với số lượng lớn.
+
+**Tôi phải xử lý lỗi trong quá trình trích xuất như thế nào?**  
+Triển khai các khối try-catch xung quanh mã của bạn để quản lý các ngoại lệ và đảm bảo thực thi trơn tru.
 
 ## Tài nguyên
 

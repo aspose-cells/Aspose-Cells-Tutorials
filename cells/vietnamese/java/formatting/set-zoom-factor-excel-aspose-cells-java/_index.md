@@ -115,20 +115,21 @@ Bạn đã học cách thiết lập hệ số thu phóng của một bảng tí
 Các bước tiếp theo có thể bao gồm khám phá các thao tác Excel phức tạp hơn hoặc tự động hóa quy trình tạo báo cáo.
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể cài đặt mức thu phóng tối đa nào với Aspose.Cells?**
-   - Bạn có thể đặt bất kỳ giá trị số nguyên nào từ 10 đến 400 làm hệ số thu phóng.
 
-2. **Tôi có thể thay đổi mức thu phóng của nhiều trang tính cùng lúc không?**
-   - Vâng, lặp lại trên `WorksheetCollection` để áp dụng thay đổi trên tất cả các trang tính.
+**Tôi có thể cài đặt mức thu phóng tối đa nào với Aspose.Cells?**  
+Bạn có thể đặt bất kỳ giá trị số nguyên nào từ 10 đến 400 làm hệ số thu phóng.
 
-3. **Có thể khôi phục mức thu phóng mặc định bằng chương trình không?**
-   - Đặt lại hệ số thu phóng về 100 sẽ khôi phục chế độ xem mặc định.
+**Tôi có thể thay đổi mức thu phóng của nhiều trang tính cùng lúc không?**  
+Vâng, lặp lại trên `WorksheetCollection` để áp dụng thay đổi trên tất cả các trang tính.
 
-4. **Aspose.Cells xử lý các tệp Excel lớn như thế nào về mặt hiệu suất?**
-   - Nó được tối ưu hóa để tăng hiệu suất, nhưng nếu có thể, hãy cân nhắc chia nhỏ các bảng tính lớn thành những bảng tính nhỏ hơn.
+**Có thể khôi phục mức thu phóng mặc định bằng chương trình không?**  
+Đặt lại hệ số thu phóng về 100 sẽ khôi phục chế độ xem mặc định.
 
-5. **Tôi có thể sử dụng tính năng này với các ngôn ngữ lập trình khác được Aspose.Cells hỗ trợ không?**
-   - Có, chức năng tương tự tồn tại trên .NET và các nền tảng khác được Aspose.Cells hỗ trợ.
+**Aspose.Cells xử lý các tệp Excel lớn như thế nào về mặt hiệu suất?**  
+Nó được tối ưu hóa để tăng hiệu suất, nhưng nếu có thể, hãy cân nhắc chia nhỏ các bảng tính lớn thành những bảng tính nhỏ hơn.
+
+**Tôi có thể sử dụng tính năng này với các ngôn ngữ lập trình khác được Aspose.Cells hỗ trợ không?**  
+Có, chức năng tương tự tồn tại trên .NET và các nền tảng khác được Aspose.Cells hỗ trợ.
 
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu Java Aspose.Cells](https://reference.aspose.com/cells/java/)

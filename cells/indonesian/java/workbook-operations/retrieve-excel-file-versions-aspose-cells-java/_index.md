@@ -212,9 +212,11 @@ Siap untuk mulai menerapkan solusi ini dalam proyek Anda? Cobalah hari ini!
 
 ## GYIK szekció
 
-1. **Bagaimana cara menangani kesalahan saat mengambil versi file Excel?**
-   - Pastikan penanganan pengecualian yang tepat di sekitar kode yang mengakses properti buku kerja.
-2. **Bisakah Aspose.Cells untuk Java mengambil informasi dari file yang dilindungi kata sandi?**
-   - Igen, használhatod `Workbook` dengan `LoadOptions` objek untuk menentukan kata sandi.
-3. **Apa saja kendala umum saat bekerja dengan versi Excel yang berbeda?**
-   - Waspadai perbedaan spesifikasi format file antar versi, seperti penanganan proyek VBA atau makro.
+**Bagaimana cara menangani kesalahan saat mengambil versi file Excel?**  
+Pastikan penanganan pengecualian yang tepat di sekitar kode yang mengakses properti buku kerja.
+
+**Bisakah Aspose.Cells untuk Java mengambil informasi dari file yang dilindungi kata sandi?**  
+Igen, használhatod `Workbook` dengan `LoadOptions` objek untuk menentukan kata sandi.
+
+**Apa saja kendala umum saat bekerja dengan versi Excel yang berbeda?**  
+Waspadai perbedaan spesifikasi format file antar versi, seperti penanganan proyek VBA atau makro.

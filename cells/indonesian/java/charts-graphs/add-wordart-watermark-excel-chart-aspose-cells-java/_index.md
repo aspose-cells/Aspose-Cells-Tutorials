@@ -142,26 +142,6 @@ Saat menggunakan Aspose.Cells, pertimbangkan:
 ## Kesimpulan
 Sekarang Anda memiliki pemahaman fungsional tentang **cara menambahkan watermark rahasia pada diagram Excel** menggunakan Aspose.Cells untuk Java. Fitur ini meningkatkan daya tarik visual dan menambahkan lapisan keamanan pada dokumen Anda. Untuk eksplorasi lebih lanjut, coba berbagai efek teks atau integrasikan fungsionalitas ini ke dalam aplikasi yang lebih besar.
 
-## Bagian FAQ
-1. **Apa itu Aspose.Cells?**  
-   - Perpustakaan kuat untuk mengelola file Excel di Java.  
-2. **Bagaimana cara memulai dengan Aspose.Cells?**  
-   - Instal melalui Maven/Gradle dan siapkan lisensi jika diperlukan.  
-3. **Bisakah saya menambahkan efek teks berbeda pada watermark?**  
-   - Ya, jelajahi opsi `MsoPresetTextEffect` untuk berbagai gaya.  
-4. **Apa masalah umum saat mengatur transparansi?**  
-   - Pastikan tingkat transparansi berada antara 0 (tidak tembus) dan 1 (sepenuhnya tembus).  
-5. **Di mana saya dapat menemukan lebih banyak sumber tentang Aspose.Cells?**  
-   - Kunjungi [Dokumentasi](https://reference.aspose.com/cells/java/) mereka untuk panduan lengkap.
-
-## Sumber Daya
-- [Dokumentasi](https://reference.aspose.com/cells/java/)
-- [Unduh Versi Terbaru](https://releases.aspose.com/cells/java/)
-- [Beli Lisensi](https://purchase.aspose.com/buy)
-- [Percobaan Gratis](https://releases.aspose.com/cells/java/)
-- [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
-- [Forum Dukungan](https://forum.aspose.com/c/cells/9)
-
 ## Pertanyaan yang Sering Diajukan
 
 **Q: Apakah watermark muncul di lembar Excel yang dicetak?**  
@@ -178,6 +158,29 @@ A: Peningkatannya minimal, karena hanya satu objek bentuk yang ditambahkan.
 
 **Q: Bagaimana cara menghapus watermark nanti?**  
 A: Temukan bentuk tersebut berdasarkan nama atau indeksnya di `chart.getShapes()` dan panggil `shape.delete()`.
+
+**Q: Apa itu Aspose.Cells?**  
+A: Perpustakaan kuat untuk mengelola file Excel di Java.  
+
+**Q: Bagaimana cara memulai dengan Aspose.Cells?**  
+A: Instal melalui Maven/Gradle dan siapkan lisensi jika diperlukan.  
+
+**Q: Bisakah saya menambahkan efek teks berbeda pada watermark?**  
+A: Ya, jelajahi opsi `MsoPresetTextEffect` untuk berbagai gaya.  
+
+**Q: Apa masalah umum saat mengatur transparansi?**  
+A: Pastikan tingkat transparansi berada antara 0 (tidak tembus) dan 1 (sepenuhnya tembus).  
+
+**Q: Di mana saya dapat menemukan lebih banyak sumber tentang Aspose.Cells?**  
+A: Kunjungi [Dokumentasi](https://reference.aspose.com/cells/java/) mereka untuk panduan lengkap.
+
+## Sumber Daya
+- [Dokumentasi](https://reference.aspose.com/cells/java/)
+- [Unduh Versi Terbaru](https://releases.aspose.com/cells/java/)
+- [Beli Lisensi](https://purchase.aspose.com/buy)
+- [Percobaan Gratis](https://releases.aspose.com/cells/java/)
+- [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
+- [Forum Dukungan](https://forum.aspose.com/c/cells/9)
 
 ---
 

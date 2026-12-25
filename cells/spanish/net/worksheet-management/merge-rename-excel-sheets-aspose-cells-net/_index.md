@@ -150,16 +150,20 @@ Ya aprendió a combinar varios archivos de Excel en uno solo con Aspose.Cells pa
 
 ## Sección de preguntas frecuentes
 
-1. **¿Para qué se utiliza Aspose.Cells para .NET?**
-   - Es una potente biblioteca que se utiliza para crear, modificar y convertir archivos de Excel mediante programación.
-2. **¿Cómo puedo fusionar grandes cantidades de archivos de Excel de manera eficiente?**
-   - Utilice técnicas de procesamiento por lotes para manejar varios archivos a la vez sin saturar los recursos del sistema.
-3. **¿Qué pasa si mi archivo combinado excede los límites de hojas de Excel?**
-   - Tenga en cuenta los límites de 1.048.576 filas y 16.384 columnas por hoja de cálculo al combinar.
-4. **¿Puedo usar Aspose.Cells para .NET en cualquier plataforma?**
-   - Sí, es compatible con Windows, Linux y macOS siempre que tenga una versión compatible de .NET Framework.
-5. **¿Hay soporte disponible si encuentro problemas?**
-   - Visita [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9) para obtener ayuda de la comunidad y del equipo de soporte de Aspose.
+**¿Para qué se utiliza Aspose.Cells para .NET?**  
+Es una potente biblioteca que se utiliza para crear, modificar y convertir archivos de Excel mediante programación.
+
+**¿Cómo puedo fusionar grandes cantidades de archivos de Excel de manera eficiente?**  
+Utilice técnicas de procesamiento por lotes para manejar varios archivos a la vez sin saturar los recursos del sistema.
+
+**¿Qué pasa si mi archivo combinado excede los límites de hojas de Excel?**  
+Tenga en cuenta los límites de 1.048.576 filas y 16.384 columnas por hoja de cálculo al combinar.
+
+**¿Puedo usar Aspose.Cells para .NET en cualquier plataforma?**  
+Sí, es compatible con Windows, Linux y macOS siempre que tenga una versión compatible de .NET Framework.
+
+**¿Hay soporte disponible si encuentro problemas?**  
+Visita [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9) para obtener ayuda de la comunidad y del equipo de soporte de Aspose.
 
 ## Recursos
 

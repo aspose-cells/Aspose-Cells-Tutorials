@@ -141,16 +141,21 @@ You've now learned how to create, customize, and save an Excel workbook using As
 To further enhance your skills, explore additional features of Aspose.Cells such as chart creation, data import/export, and advanced formatting options.
 
 ## FAQ Section
-1. **How can I add multiple labels?**
-   - Use a loop to create and configure each label individually.
-2. **Can I change the workbook format (e.g., XLSX)?**
-   - Yes, specify the desired format in the save method like `workbook.Save(OutputDir + "/book1.xlsx");`.
-3. **What if my workbook is not saved correctly?**
-   - Check file permissions and ensure paths are correct.
-4. **How do I handle errors during workbook creation?**
-   - Implement try-catch blocks to manage exceptions gracefully.
-5. **Is Aspose.Cells available for languages other than C#?**
-   - Yes, it supports multiple .NET-compatible languages.
+
+**How can I add multiple labels?**  
+Use a loop to create and configure each label individually.
+
+**Can I change the workbook format (e.g., XLSX)?**  
+Yes, specify the desired format in the save method like `workbook.Save(OutputDir + "/book1.xlsx");`.
+
+**What if my workbook is not saved correctly?**  
+Check file permissions and ensure paths are correct.
+
+**How do I handle errors during workbook creation?**  
+Implement try-catch blocks to manage exceptions gracefully.
+
+**Is Aspose.Cells available for languages other than C#?**  
+Yes, it supports multiple .NET-compatible languages.
 
 ## Resources
 - [Aspose.Cells Documentation](https://reference.aspose.com/cells/net/)

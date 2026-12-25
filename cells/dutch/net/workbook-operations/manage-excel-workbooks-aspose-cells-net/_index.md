@@ -130,16 +130,22 @@ Je hebt nu geleerd hoe je Excel-werkmappen beheert met Aspose.Cells voor .NET, v
 - Probeer oplossingen op maat te implementeren die aansluiten op uw zakelijke behoeften.
 Klaar om je Excel-vaardigheden naar een hoger niveau te tillen? Experimenteer vandaag nog met Aspose.Cells!
 ## FAQ-sectie
-1. **Waarvoor wordt Aspose.Cells voor .NET gebruikt?**
-   - Het is een krachtige bibliotheek voor het programmatisch maken, wijzigen en opslaan van Excel-bestanden in .NET-toepassingen.
-2. **Kan ik Aspose.Cells gratis gebruiken?**
-   - Je kunt beginnen met een [gratis proefperiode](https://releases.aspose.com/cells/net/), wat tijdelijke toegang tot alle functies omvat.
-3. **Hoe sla ik een Excel-bestand op als SVG met Aspose.Cells?**
-   - Gebruik de `Save` methode met `.svg` opmaak, waarbij alleen het actieve werkblad voor rendering wordt opgegeven.
-4. **Wat zijn enkele veelvoorkomende use cases voor Aspose.Cells in zakelijke toepassingen?**
-   - Geautomatiseerde gegevensrapportage, spreadsheetgeneratie op basis van dynamische invoer en grootschalige gegevenstransformatie.
-5. **Waar kan ik ondersteuning vinden als ik problemen ondervind?**
-   - Bekijk de [Aspose-forum](https://forum.aspose.com/c/cells/9) voor community-ondersteuning of neem direct contact op met de Aspose-ondersteuning.
+
+**Waarvoor wordt Aspose.Cells voor .NET gebruikt?**  
+Het is een krachtige bibliotheek voor het programmatisch maken, wijzigen en opslaan van Excel-bestanden in .NET-toepassingen.
+
+**Kan ik Aspose.Cells gratis gebruiken?**  
+Je kunt beginnen met een [gratis proefperiode](https://releases.aspose.com/cells/net/), wat tijdelijke toegang tot alle functies omvat.
+
+**Hoe sla ik een Excel-bestand op als SVG met Aspose.Cells?**  
+Gebruik de `Save` methode met `.svg` opmaak, waarbij alleen het actieve werkblad voor rendering wordt opgegeven.
+
+**Wat zijn enkele veelvoorkomende use cases voor Aspose.Cells in zakelijke toepassingen?**  
+Geautomatiseerde gegevensrapportage, spreadsheetgeneratie op basis van dynamische invoer en grootschalige gegevenstransformatie.
+
+**Waar kan ik ondersteuning vinden als ik problemen ondervind?**  
+Bekijk de [Aspose-forum](https://forum.aspose.com/c/cells/9) voor community-ondersteuning of neem direct contact op met de Aspose-ondersteuning.
+
 ## Bronnen
 - **Documentatie:** [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/)
 - **Downloadbibliotheek:** [Aspose-releases](https://releases.aspose.com/cells/net/)

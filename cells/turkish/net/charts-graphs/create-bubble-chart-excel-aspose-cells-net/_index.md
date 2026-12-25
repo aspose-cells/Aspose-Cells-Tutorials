@@ -155,16 +155,21 @@ Aspose.Cells for .NET kullanarak bir kabarcık grafiği oluşturmak için temel 
 - Bu işlevselliği daha büyük C# projelerine veya otomatik raporlama sistemlerine entegre edin.
 
 ## SSS Bölümü
-1. **Balon grafiği nedir?**
-   - Bir balon grafiği, bir değişken için X eksenini, diğeri için Y eksenini ve üçüncü boyutu temsil etmek için balonların boyutunu kullanarak verilerin üç boyutunu görüntüler.
-2. **Lisans olmadan Aspose.Cells'i kullanabilir miyim?**
-   - Evet, deneme modunda bazı sınırlamalarla kullanabilirsiniz. Tam işlevsellik için geçici veya satın alınmış bir lisans edinmeyi düşünün.
-3. **Baloncuk renklerini nasıl değiştirebilirim?**
-   - Kabarcık renkleri, `chart.NSeries[0].Area.ForegroundColor` Aspose.Cells içindeki özellik.
-4. **Aspose.Cells tüm platformlarda destekleniyor mu?**
-   - Aspose.Cells for .NET, .NET'in mevcut olduğu Windows, Linux ve macOS ortamlarını destekler.
-5. **Grafikleri başka formatlara aktarabilir miyim?**
-   - Evet, Aspose.Cells, grafikleri PNG veya JPEG gibi çeşitli görüntü biçimlerine aktarmanıza olanak tanır. `chart.ToImage()` yöntem.
+
+**Balon grafiği nedir?**  
+Bir balon grafiği, bir değişken için X eksenini, diğeri için Y eksenini ve üçüncü boyutu temsil etmek için balonların boyutunu kullanarak verilerin üç boyutunu görüntüler.
+
+**Lisans olmadan Aspose.Cells'i kullanabilir miyim?**  
+Evet, deneme modunda bazı sınırlamalarla kullanabilirsiniz. Tam işlevsellik için geçici veya satın alınmış bir lisans edinmeyi düşünün.
+
+**Baloncuk renklerini nasıl değiştirebilirim?**  
+Kabarcık renkleri, `chart.NSeries[0].Area.ForegroundColor` Aspose.Cells içindeki özellik.
+
+**Aspose.Cells tüm platformlarda destekleniyor mu?**  
+Aspose.Cells for .NET, .NET'in mevcut olduğu Windows, Linux ve macOS ortamlarını destekler.
+
+**Grafikleri başka formatlara aktarabilir miyim?**  
+Evet, Aspose.Cells, grafikleri PNG veya JPEG gibi çeşitli görüntü biçimlerine aktarmanıza olanak tanır. `chart.ToImage()` yöntem.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/)

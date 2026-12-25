@@ -160,16 +160,20 @@ Siguiendo esta guía, ha aprendido a usar Aspose.Cells para Java eficazmente par
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo instalo Aspose.Cells para Java usando Maven?**  
-   Agregue el fragmento de dependencia proporcionado anteriormente en su `pom.xml`.
-2. **¿Qué es un 'ListObject' en Aspose.Cells?**  
-   Un ListObject representa una tabla o lista dentro de una hoja de cálculo de Excel.
-3. **¿Puedo modificar varias tablas en un libro de trabajo?**  
-   Sí, iterar a través de `worksheet.getListObjects()` para acceder y modificar cada tabla.
-4. **¿Cómo puedo gestionar libros de trabajo grandes de manera eficiente?**  
-   Utilice la recolección de basura de Java y procese los datos en fragmentos cuando sea posible.
-5. **¿Dónde puedo encontrar más documentación sobre Aspose.Cells para Java?**  
-   Visita el [Documentación de Aspose.Cells](https://reference.aspose.com/cells/java/) para guías completas y referencias API.
+**¿Cómo instalo Aspose.Cells para Java usando Maven?**  
+Agregue el fragmento de dependencia proporcionado anteriormente en su `pom.xml`.
+
+**¿Qué es un 'ListObject' en Aspose.Cells?**  
+Un ListObject representa una tabla o lista dentro de una hoja de cálculo de Excel.
+
+**¿Puedo modificar varias tablas en un libro de trabajo?**  
+Sí, iterar a través de `worksheet.getListObjects()` para acceder y modificar cada tabla.
+
+**¿Cómo puedo gestionar libros de trabajo grandes de manera eficiente?**  
+Utilice la recolección de basura de Java y procese los datos en fragmentos cuando sea posible.
+
+**¿Dónde puedo encontrar más documentación sobre Aspose.Cells para Java?**  
+Visita el [Documentación de Aspose.Cells](https://reference.aspose.com/cells/java/) para guías completas y referencias API.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/cells/java/)

@@ -139,16 +139,21 @@ Questo tutorial ha illustrato come implementare subtotali personalizzati con Asp
 **Prossimi passi:** È possibile sperimentare ulteriormente aggiungendo altre funzioni di consolidamento o integrando queste funzionalità in applicazioni più grandi.
 
 ## Sezione FAQ
-1. **Che cos'è Aspose.Cells per .NET?**
-   - Si tratta di una libreria che consente agli sviluppatori di lavorare con file Excel a livello di programmazione, senza dover installare Microsoft Office.
-2. **Come gestisco gli errori durante il calcolo delle formule?**
-   - Assicurati che tutti gli intervalli di celle siano specificati correttamente e controlla i riferimenti circolari nella cartella di lavoro.
-3. **Posso applicare etichette personalizzate ai subtotali per funzioni diverse?**
-   - Sì, estendi il `GetTotalName` Metodo per gestire vari tipi di funzioni di consolidamento oltre alle semplici medie.
-4. **Aspose.Cells è gratuito?**
-   - È disponibile una versione di prova con accesso completo alle funzionalità per 30 giorni. Per un utilizzo continuativo, è necessario acquistare una licenza.
-5. **Posso elaborare più cartelle di lavoro contemporaneamente utilizzando questa libreria?**
-   - Sì, eseguendo un'iterazione su ogni cartella di lavoro in un ciclo e applicando operazioni simili a quelle illustrate sopra.
+
+**Che cos'è Aspose.Cells per .NET?**  
+Si tratta di una libreria che consente agli sviluppatori di lavorare con file Excel a livello di programmazione, senza dover installare Microsoft Office.
+
+**Come gestisco gli errori durante il calcolo delle formule?**  
+Assicurati che tutti gli intervalli di celle siano specificati correttamente e controlla i riferimenti circolari nella cartella di lavoro.
+
+**Posso applicare etichette personalizzate ai subtotali per funzioni diverse?**  
+Sì, estendi il `GetTotalName` Metodo per gestire vari tipi di funzioni di consolidamento oltre alle semplici medie.
+
+**Aspose.Cells è gratuito?**  
+È disponibile una versione di prova con accesso completo alle funzionalità per 30 giorni. Per un utilizzo continuativo, è necessario acquistare una licenza.
+
+**Posso elaborare più cartelle di lavoro contemporaneamente utilizzando questa libreria?**  
+Sì, eseguendo un'iterazione su ogni cartella di lavoro in un ciclo e applicando operazioni simili a quelle illustrate sopra.
 
 ## Risorse
 - [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/net/)

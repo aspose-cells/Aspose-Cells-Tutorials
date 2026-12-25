@@ -159,16 +159,21 @@ Pronti a fare il passo successivo? Provate a implementare queste soluzioni nei v
 ## Sezione FAQ
 
 ### Domande frequenti:
-1. **Come posso gestire in modo efficiente file Excel di grandi dimensioni utilizzando Aspose.Cells?**
-   - Utilizzare tecniche di elaborazione batch e di gestione della memoria per ottimizzare le prestazioni.
-2. **Posso aggiornare le tabelle delle query a livello di programmazione?**
-   - Sì, puoi usare `QueryTable.refresh()` metodo per aggiornare i dati secondo necessità.
-3. **Qual è la differenza tra una licenza temporanea e una licenza acquistata?**
-   - Una licenza temporanea rimuove le limitazioni di valutazione per scopi di test, mentre una licenza acquistata fornisce l'accesso completo senza restrizioni.
-4. **Aspose.Cells Java è compatibile con tutte le versioni dei file Excel?**
-   - Sì, supporta vari formati di file Excel, tra cui XLS, XLSX e altri.
-5. **Come posso risolvere i problemi più comuni durante il caricamento delle cartelle di lavoro?**
-   - Verificare che il percorso del file sia corretto, verificare che il file non sia danneggiato o aggiornare Aspose.Cells all'ultima versione per correggere eventuali bug.
+
+**Come posso gestire in modo efficiente file Excel di grandi dimensioni utilizzando Aspose.Cells?**  
+Utilizzare tecniche di elaborazione batch e di gestione della memoria per ottimizzare le prestazioni.
+
+**Posso aggiornare le tabelle delle query a livello di programmazione?**  
+Sì, puoi usare `QueryTable.refresh()` metodo per aggiornare i dati secondo necessità.
+
+**Qual è la differenza tra una licenza temporanea e una licenza acquistata?**  
+Una licenza temporanea rimuove le limitazioni di valutazione per scopi di test, mentre una licenza acquistata fornisce l'accesso completo senza restrizioni.
+
+**Aspose.Cells Java è compatibile con tutte le versioni dei file Excel?**  
+Sì, supporta vari formati di file Excel, tra cui XLS, XLSX e altri.
+
+**Come posso risolvere i problemi più comuni durante il caricamento delle cartelle di lavoro?**  
+Verificare che il percorso del file sia corretto, verificare che il file non sia danneggiato o aggiornare Aspose.Cells all'ultima versione per correggere eventuali bug.
 
 ## Risorse
 - [Documentazione Java di Aspose.Cells](https://reference.aspose.com/cells/java/)

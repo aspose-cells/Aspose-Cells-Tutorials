@@ -148,20 +148,20 @@ Készen állsz a mélyebb elmélyülésre? Próbáld ki ezeket a megoldásokat, 
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells .NET-hez?**
-   - Egy olyan könyvtár, amely lehetővé teszi az Excel-fájlok feldolgozását, beleértve az olvasást, az írást és a különböző formátumokba konvertálást.
+**Mi az Aspose.Cells .NET-hez?**  
+Egy olyan könyvtár, amely lehetővé teszi az Excel-fájlok feldolgozását, beleértve az olvasást, az írást és a különböző formátumokba konvertálást.
 
-2. **Hogyan kezelhetek nagy Excel fájlokat az Aspose.Cells segítségével?**
-   - Az adatokat darabokban dolgozza fel, vagy használja a könyvtár által biztosított memóriahatékony módszereket.
+**Hogyan kezelhetek nagy Excel fájlokat az Aspose.Cells segítségével?**  
+Az adatokat darabokban dolgozza fel, vagy használja a könyvtár által biztosított memóriahatékony módszereket.
 
-3. **Testreszabhatom a HTML kimenetet tovább?**
-   - Igen, fedezd fel `HtmlSaveOptions` további testreszabási lehetőségekért, például a kódolási típusok beállításáért és az erőforrások beágyazásáért.
+**Testreszabhatom a HTML kimenetet tovább?**  
+Igen, fedezd fel `HtmlSaveOptions` további testreszabási lehetőségekért, például a kódolási típusok beállításáért és az erőforrások beágyazásáért.
 
-4. **Milyen alternatívái vannak az Aspose.Cells konverziónak Excelben?**
-   - A nyílt forráskódú könyvtárak, mint például az EPPlus vagy a ClosedXML, hasonló funkciókat kínálnak, de eltérő tulajdonságokkal.
+**Milyen alternatívái vannak az Aspose.Cells konverziónak Excelben?**  
+A nyílt forráskódú könyvtárak, mint például az EPPlus vagy a ClosedXML, hasonló funkciókat kínálnak, de eltérő tulajdonságokkal.
 
-5. **Szükséges licenc az Aspose.Cells kereskedelmi célú felhasználásához?**
-   - Igen, kereskedelmi licenc szükséges a próbaverziós korlátozások nélküli éles telepítésekhez.
+**Szükséges licenc az Aspose.Cells kereskedelmi célú felhasználásához?**  
+Igen, kereskedelmi licenc szükséges a próbaverziós korlátozások nélküli éles telepítésekhez.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

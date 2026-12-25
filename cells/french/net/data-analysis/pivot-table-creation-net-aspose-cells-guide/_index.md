@@ -145,16 +145,21 @@ Dans ce guide, vous avez appris à créer un tableau croisé dynamique avec Aspo
 Prêt à développer vos compétences ? Essayez d'implémenter une solution avec Aspose.Cells et découvrez comment elle transforme vos capacités de visualisation de données !
 
 ## Section FAQ
-1. **Quelle est l’utilisation principale d’Aspose.Cells dans les applications .NET ?**
-   - Il est principalement utilisé pour créer, modifier et exporter des fichiers Excel sans avoir besoin d'installer Microsoft Office.
-2. **Puis-je créer des tableaux croisés dynamiques complexes avec plusieurs champs ?**
-   - Oui, vous pouvez faire glisser plusieurs champs dans différentes zones (ligne, colonne, données) pour créer des tableaux croisés dynamiques complets.
-3. **Comment gérer les licences pour Aspose.Cells dans mon projet ?**
-   - Vous avez besoin d'un fichier de licence valide inclus dans le répertoire de votre projet et chargé au moment de l'exécution.
-4. **Quels sont les problèmes courants lors de la configuration d’un tableau croisé dynamique ?**
-   - Les problèmes courants incluent des références de plage de données incorrectes et des index de champ mal configurés.
-5. **Existe-t-il des limitations avec l’essai gratuit d’Aspose.Cells ?**
-   - L'essai gratuit vous permet de tester les fonctionnalités, mais il peut limiter les fonctionnalités ou ajouter des filigranes dans vos documents.
+
+**Quelle est l’utilisation principale d’Aspose.Cells dans les applications .NET ?**  
+Il est principalement utilisé pour créer, modifier et exporter des fichiers Excel sans avoir besoin d'installer Microsoft Office.
+
+**Puis-je créer des tableaux croisés dynamiques complexes avec plusieurs champs ?**  
+Oui, vous pouvez faire glisser plusieurs champs dans différentes zones (ligne, colonne, données) pour créer des tableaux croisés dynamiques complets.
+
+**Comment gérer les licences pour Aspose.Cells dans mon projet ?**  
+Vous avez besoin d'un fichier de licence valide inclus dans le répertoire de votre projet et chargé au moment de l'exécution.
+
+**Quels sont les problèmes courants lors de la configuration d’un tableau croisé dynamique ?**  
+Les problèmes courants incluent des références de plage de données incorrectes et des index de champ mal configurés.
+
+**Existe-t-il des limitations avec l’essai gratuit d’Aspose.Cells ?**  
+L'essai gratuit vous permet de tester les fonctionnalités, mais il peut limiter les fonctionnalités ou ajouter des filigranes dans vos documents.
 
 ## Ressources
 Pour une exploration et un soutien plus approfondis :

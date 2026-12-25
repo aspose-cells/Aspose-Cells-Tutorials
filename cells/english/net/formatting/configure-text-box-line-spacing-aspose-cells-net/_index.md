@@ -141,17 +141,18 @@ By following this guide, you've learned how to manipulate Excel files using Aspo
 Next steps could include integrating these techniques into larger data processing workflows or exploring other Aspose libraries for comprehensive document management solutions.
 
 ## FAQ Section
-1. **How do I install Aspose.Cells?**
-   - Use NuGet Package Manager or .NET CLI as shown in the setup section.
-   
-2. **Can I use a free trial version of Aspose.Cells?**
-   - Yes, you can start with a free trial to evaluate its capabilities.
 
-3. **What types of documents can I manipulate with Aspose.Cells?**
-   - Primarily Excel files (.xlsx), but it supports multiple formats for conversion and manipulation.
+**How do I install Aspose.Cells?**  
+Use NuGet Package Manager or .NET CLI as shown in the setup section.
 
-4. **Is there support for .NET Core or .NET Framework?**
-   - Aspose.Cells is compatible with both .NET Core and .NET Framework projects.
+**Can I use a free trial version of Aspose.Cells?**  
+Yes, you can start with a free trial to evaluate its capabilities.
 
-5. **How do I format text within a shape?**
-   - Access the `TextBody` property of the shape to modify text properties like line spacing, as demonstrated in this tutorial.
+**What types of documents can I manipulate with Aspose.Cells?**  
+Primarily Excel files (.xlsx), but it supports multiple formats for conversion and manipulation.
+
+**Is there support for .NET Core or .NET Framework?**  
+Aspose.Cells is compatible with both .NET Core and .NET Framework projects.
+
+**How do I format text within a shape?**  
+Access the `TextBody` property of the shape to modify text properties like line spacing, as demonstrated in this tutorial.

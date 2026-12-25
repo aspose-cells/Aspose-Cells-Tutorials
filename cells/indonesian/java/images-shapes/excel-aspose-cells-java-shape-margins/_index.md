@@ -183,20 +183,21 @@ Sebagai langkah selanjutnya, pertimbangkan untuk menjelajahi fitur Aspose.Cells 
 **Ambil Tindakan**:Coba terapkan teknik ini dalam proyek Anda hari ini!
 
 ## GYIK szekció (H2)
-1. **Bagaimana cara memeriksa versi Aspose.Cells yang terinstal?**
-   - Használat `CellsHelper.getVersion()` untuk menampilkan versi perpustakaan saat ini.
 
-2. **Bisakah saya menyesuaikan margin untuk semua bentuk dalam buku kerja sekaligus?**
-   - Ya, ulangi setiap lembar kerja dan akses bentuknya menggunakan loop.
+**Bagaimana cara memeriksa versi Aspose.Cells yang terinstal?**  
+Használat `CellsHelper.getVersion()` untuk menampilkan versi perpustakaan saat ini.
 
-3. **Apa saja masalah umum saat mengatur margin bentuk?**
-   - Pastikan jalur sudah benar dan buku kerja dimuat dengan benar untuk menghindari `FileNotFoundException`.
+**Bisakah saya menyesuaikan margin untuk semua bentuk dalam buku kerja sekaligus?**  
+Ya, ulangi setiap lembar kerja dan akses bentuknya menggunakan loop.
 
-4. **Lehetséges ez a folyamat automatizálni több fájl esetében?**
-   - Tentu saja, gunakan kemampuan I/O file Java untuk menelusuri direktori file Excel.
+**Apa saja masalah umum saat mengatur margin bentuk?**  
+Pastikan jalur sudah benar dan buku kerja dimuat dengan benar untuk menghindari `FileNotFoundException`.
 
-5. **Bagaimana saya dapat berkontribusi pada pengembangan Aspose.Cells atau mendapatkan bantuan?**
-   - Berinteraksi dengan komunitas di [támogató fórum](https://forum.aspose.com/c/cells/9) untuk bantuan dan kontribusi.
+**Lehetséges ez a folyamat automatizálni több fájl esetében?**  
+Tentu saja, gunakan kemampuan I/O file Java untuk menelusuri direktori file Excel.
+
+**Bagaimana saya dapat berkontribusi pada pengembangan Aspose.Cells atau mendapatkan bantuan?**  
+Berinteraksi dengan komunitas di [támogató fórum](https://forum.aspose.com/c/cells/9) untuk bantuan dan kontribusi.
 
 ## Erőforrás
 - **Dokumentáció**Részletes útmutatók itt: [Dokumentasi Java Aspose.Cells](https://reference.aspose.com/cells/java/)

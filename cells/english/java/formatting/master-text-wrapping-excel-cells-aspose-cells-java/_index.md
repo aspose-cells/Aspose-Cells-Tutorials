@@ -154,20 +154,20 @@ Ready to put this knowledge into practice? Experiment by creating a sample workb
 
 ## FAQ Section
 
-1. **What is the best way to adjust cell sizes dynamically with wrapped text in Java using Aspose.Cells?**
-   - Use `autoFitRow` and `autoFitColumn` methods to automatically adjust sizes based on content.
+**What is the best way to adjust cell sizes dynamically with wrapped text in Java using Aspose.Cells?**  
+Use `autoFitRow` and `autoFitColumn` methods to automatically adjust sizes based on content.
 
-2. **Can I apply different styles to wrapped texts across multiple cells?**
-   - Yes, create various Style objects and apply them individually as needed.
+**Can I apply different styles to wrapped texts across multiple cells?**  
+Yes, create various Style objects and apply them individually as needed.
 
-3. **How do I handle exceptions when saving an Excel file using Aspose.Cells in Java?**
-   - Use try-catch blocks around the `save` method to catch any IOExceptions that may occur.
+**How do I handle exceptions when saving an Excel file using Aspose.Cells in Java?**  
+Use try-catch blocks around the `save` method to catch any IOExceptions that may occur.
 
-4. **Is there a way to preview changes before saving the workbook with Aspose.Cells?**
-   - While direct preview isn’t available, you can review cell values and styles programmatically before saving.
+**Is there a way to preview changes before saving the workbook with Aspose.Cells?**  
+While direct preview isn’t available, you can review cell values and styles programmatically before saving.
 
-5. **Can text wrapping be applied conditionally based on content length in Java using Aspose.Cells?**
-   - Yes, implement logic that checks content length and applies text wrap accordingly.
+**Can text wrapping be applied conditionally based on content length in Java using Aspose.Cells?**  
+Yes, implement logic that checks content length and applies text wrap accordingly.
 
 ## Resources
 

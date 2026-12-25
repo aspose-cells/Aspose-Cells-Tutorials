@@ -144,20 +144,20 @@ Podejmij działania już teraz i wypróbuj wdrożenie tego rozwiązania w swoich
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Cells?**
-   - To potężna biblioteka Java do zarządzania plikami Excel, obejmująca m.in. ochronę projektów VBA.
+**Czym jest Aspose.Cells?**  
+To potężna biblioteka Java do zarządzania plikami Excel, obejmująca m.in. ochronę projektów VBA.
 
-2. **Jak uzyskać licencję na Aspose.Cells?**
-   - Odwiedź [strona zakupu](https://purchase.aspose.com/buy) lub ubiegaj się o tymczasową licencję, aby móc korzystać ze wszystkich funkcji.
+**Jak uzyskać licencję na Aspose.Cells?**  
+Odwiedź [strona zakupu](https://purchase.aspose.com/buy) lub ubiegaj się o tymczasową licencję, aby móc korzystać ze wszystkich funkcji.
 
-3. **Czy mogę używać Aspose.Cells z innymi frameworkami Java?**
-   - Tak, płynnie integruje się z projektami Maven i Gradle, co czyni go wszechstronnym w różnych środowiskach.
+**Czy mogę używać Aspose.Cells z innymi frameworkami Java?**  
+Tak, płynnie integruje się z projektami Maven i Gradle, co czyni go wszechstronnym w różnych środowiskach.
 
-4. **Co zrobić, jeśli mój projekt VBA jest już chroniony?**
-   - Nadal będziesz mieć dostęp do jego właściwości, upewnij się tylko, że podczas ustawiania ochrony podałeś prawidłowe hasło.
+**Co zrobić, jeśli mój projekt VBA jest już chroniony?**  
+Nadal będziesz mieć dostęp do jego właściwości, upewnij się tylko, że podczas ustawiania ochrony podałeś prawidłowe hasło.
 
-5. **Jak wydajnie obsługiwać duże pliki Excela?**
-   - Wykorzystaj funkcje zarządzania pamięcią Aspose.Cells i najlepsze praktyki Java, aby zoptymalizować wydajność.
+**Jak wydajnie obsługiwać duże pliki Excela?**  
+Wykorzystaj funkcje zarządzania pamięcią Aspose.Cells i najlepsze praktyki Java, aby zoptymalizować wydajność.
 
 ## Zasoby
 

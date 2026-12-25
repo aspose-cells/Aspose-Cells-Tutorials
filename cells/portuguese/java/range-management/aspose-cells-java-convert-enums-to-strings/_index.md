@@ -126,16 +126,21 @@ Agora você aprendeu a exibir a versão do Aspose.Cells para Java e converter va
 - Tente integrar essa funcionalidade em seus projetos.
 
 ## Seção de perguntas frequentes
-1. **O que é Aspose.Cells para Java?**
-   - Uma biblioteca abrangente para gerenciar arquivos do Excel programaticamente com Java.
-2. **Como obtenho uma licença para o Aspose.Cells?**
-   - Visita [Página de compras da Aspose](https://purchase.aspose.com/buy) ou solicitar uma licença temporária através do site deles.
-3. **Posso usar o Aspose.Cells sem comprá-lo?**
-   - Sim, você pode começar com um teste gratuito para avaliar seus recursos.
-4. **Como gerencio memória ao usar Aspose.Cells?**
-   - Usar `Workbook.dispose()` e carregue apenas os dados necessários para eficiência.
-5. **Qual é o propósito de converter tipos cruzados de HTML em strings?**
-   - Ajuda a personalizar como o conteúdo do Excel é renderizado no formato HTML.
+
+**O que é Aspose.Cells para Java?**  
+Uma biblioteca abrangente para gerenciar arquivos do Excel programaticamente com Java.
+
+**Como obtenho uma licença para o Aspose.Cells?**  
+Visita [Página de compras da Aspose](https://purchase.aspose.com/buy) ou solicitar uma licença temporária através do site deles.
+
+**Posso usar o Aspose.Cells sem comprá-lo?**  
+Sim, você pode começar com um teste gratuito para avaliar seus recursos.
+
+**Como gerencio memória ao usar Aspose.Cells?**  
+Usar `Workbook.dispose()` e carregue apenas os dados necessários para eficiência.
+
+**Qual é o propósito de converter tipos cruzados de HTML em strings?**  
+Ajuda a personalizar como o conteúdo do Excel é renderizado no formato HTML.
 
 ## Recursos
 - [Documentação do Aspose.Cells](https://reference.aspose.com/cells/java/)

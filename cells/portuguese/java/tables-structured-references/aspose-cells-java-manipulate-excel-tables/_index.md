@@ -145,16 +145,20 @@ Para uma exploração mais aprofundada, considere se aprofundar na documentaçã
 
 ## Seção de perguntas frequentes
 
-1. **Como configuro o Aspose.Cells para um projeto de grande escala?**
-   - Use ferramentas de gerenciamento de dependências como Maven ou Gradle e considere as melhores práticas de desempenho.
-2. **Posso manipular várias tabelas ao mesmo tempo?**
-   - Sim, itere pelas células e acesse cada tabela conforme necessário usando métodos semelhantes.
-3. **E se eu encontrar erros ao acessar células?**
-   - Verifique os índices das células e certifique-se de que a pasta de trabalho contém a estrutura esperada.
-4. **É possível integrar o Aspose.Cells com aplicativos web?**
-   - Com certeza! O Aspose.Cells pode ser integrado a frameworks web baseados em Java para processamento de arquivos Excel no lado do servidor.
-5. **Como otimizo o uso de memória ao trabalhar com arquivos grandes do Excel?**
-   - Descarte objetos desnecessários e use estruturas de dados otimizadas fornecidas pelo Aspose.Cells.
+**Como configuro o Aspose.Cells para um projeto de grande escala?**  
+Use ferramentas de gerenciamento de dependências como Maven ou Gradle e considere as melhores práticas de desempenho.
+
+**Posso manipular várias tabelas ao mesmo tempo?**  
+Sim, itere pelas células e acesse cada tabela conforme necessário usando métodos semelhantes.
+
+**E se eu encontrar erros ao acessar células?**  
+Verifique os índices das células e certifique-se de que a pasta de trabalho contém a estrutura esperada.
+
+**É possível integrar o Aspose.Cells com aplicativos web?**  
+Com certeza! O Aspose.Cells pode ser integrado a frameworks web baseados em Java para processamento de arquivos Excel no lado do servidor.
+
+**Como otimizo o uso de memória ao trabalhar com arquivos grandes do Excel?**  
+Descarte objetos desnecessários e use estruturas de dados otimizadas fornecidas pelo Aspose.Cells.
 
 ## Recursos
 

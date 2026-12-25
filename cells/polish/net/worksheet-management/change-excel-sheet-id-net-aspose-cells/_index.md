@@ -109,20 +109,21 @@ W tym samouczku dowiedziałeś się, jak używać Aspose.Cells dla .NET, aby sku
 Gotowy na kolejny krok? Wdrażaj te techniki w swoich aplikacjach!
 
 ## Sekcja FAQ
-1. **Co to jest TabId w programie Excel?**
-   - `TabId` jest unikalnym identyfikatorem przypisywanym każdemu arkuszowi roboczemu, ułatwiającym spójne odwoływanie się do niego w różnych środowiskach.
 
-2. **Czy mogę zmienić identyfikatory TabId dla wielu arkuszy jednocześnie?**
-   - Tak, przejrzyj zbiór arkuszy i zmodyfikuj każdy z nich `TabId` w razie potrzeby.
+**Co to jest TabId w programie Excel?**  
+`TabId` jest unikalnym identyfikatorem przypisywanym każdemu arkuszowi roboczemu, ułatwiającym spójne odwoływanie się do niego w różnych środowiskach.
 
-3. **Czy istnieje limit dotyczący tego, ile razy mogę zmienić ID arkusza?**
-   - Nie ma sztywnego limitu, ale należy zadbać o to, aby identyfikatory w skoroszycie pozostały unikalne, aby uniknąć konfliktów.
+**Czy mogę zmienić identyfikatory TabId dla wielu arkuszy jednocześnie?**  
+Tak, przejrzyj zbiór arkuszy i zmodyfikuj każdy z nich `TabId` w razie potrzeby.
 
-4. **Co zrobić, jeśli podczas zmiany TabIds pojawi się błąd?**
-   - Sprawdź, czy nie występują nieprawidłowe wartości lub problemy ze ścieżką pliku i upewnij się, że środowisko jest poprawnie skonfigurowane i zawiera niezbędne zależności.
+**Czy istnieje limit dotyczący tego, ile razy mogę zmienić ID arkusza?**  
+Nie ma sztywnego limitu, ale należy zadbać o to, aby identyfikatory w skoroszycie pozostały unikalne, aby uniknąć konfliktów.
 
-5. **Jak efektywnie obsługiwać duże pliki Excela za pomocą Aspose.Cells?**
-   - Wykorzystaj metody oszczędzania pamięci udostępniane przez Aspose.Cells i unikaj otwierania wielu skoroszytów jednocześnie.
+**Co zrobić, jeśli podczas zmiany TabIds pojawi się błąd?**  
+Sprawdź, czy nie występują nieprawidłowe wartości lub problemy ze ścieżką pliku i upewnij się, że środowisko jest poprawnie skonfigurowane i zawiera niezbędne zależności.
+
+**Jak efektywnie obsługiwać duże pliki Excela za pomocą Aspose.Cells?**  
+Wykorzystaj metody oszczędzania pamięci udostępniane przez Aspose.Cells i unikaj otwierania wielu skoroszytów jednocześnie.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/)

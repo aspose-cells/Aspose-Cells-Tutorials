@@ -162,16 +162,21 @@ Al seguir este tutorial, ha aprendido a inicializar un libro de Excel con Aspose
 Los próximos pasos podrían incluir la exploración de otros tipos de validación de datos proporcionados por Aspose.Cells o la integración de estas funcionalidades en proyectos más grandes.
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.Cells para Java?**
-   - Es una biblioteca robusta para administrar archivos de Excel mediante programación sin necesidad de tener instalado Microsoft Office.
-2. **¿Cómo puedo probar las funciones de Aspose.Cells?**
-   - Utilice la versión de prueba gratuita para explorar y probar ampliamente sus funcionalidades.
-3. **¿Puedo aplicar diferentes tipos de validaciones utilizando Aspose.Cells?**
-   - Sí, además de la validación de números enteros, puede utilizar fechas, listas, longitud de texto y fórmulas personalizadas para la validación de datos.
-4. **¿Cuáles son algunos problemas comunes al configurar Aspose.Cells?**
-   - Asegúrese de que la versión correcta de la biblioteca esté incluida en las dependencias de su proyecto. Verifique que su archivo de licencia (si corresponde) esté configurado correctamente.
-5. **¿Dónde puedo encontrar documentación más detallada sobre Aspose.Cells?**
-   - Visita el [Documentación de Aspose.Cells para Java](https://reference.aspose.com/cells/java/) para guías completas y referencias API.
+
+**¿Qué es Aspose.Cells para Java?**  
+Es una biblioteca robusta para administrar archivos de Excel mediante programación sin necesidad de tener instalado Microsoft Office.
+
+**¿Cómo puedo probar las funciones de Aspose.Cells?**  
+Utilice la versión de prueba gratuita para explorar y probar ampliamente sus funcionalidades.
+
+**¿Puedo aplicar diferentes tipos de validaciones utilizando Aspose.Cells?**  
+Sí, además de la validación de números enteros, puede utilizar fechas, listas, longitud de texto y fórmulas personalizadas para la validación de datos.
+
+**¿Cuáles son algunos problemas comunes al configurar Aspose.Cells?**  
+Asegúrese de que la versión correcta de la biblioteca esté incluida en las dependencias de su proyecto. Verifique que su archivo de licencia (si corresponde) esté configurado correctamente.
+
+**¿Dónde puedo encontrar documentación más detallada sobre Aspose.Cells?**  
+Visita el [Documentación de Aspose.Cells para Java](https://reference.aspose.com/cells/java/) para guías completas y referencias API.
 
 ## Recursos
 - **Documentación:** https://reference.aspose.com/cells/java/

@@ -162,20 +162,20 @@ För mer detaljerad dokumentation och resurser, besök [Aspose.Cells-dokumentati
 
 ## FAQ-sektion
 
-1. **Vad är skillnaden mellan ODS-kryptering och lösenordsskydd i Excel?**
-   Medan båda metoderna begränsar åtkomst, tillhandahåller Aspose.Cells ett robust API för programmatisk kontroll över ODS-filer.
+**Vad är skillnaden mellan ODS-kryptering och lösenordsskydd i Excel?**  
+Medan båda metoderna begränsar åtkomst, tillhandahåller Aspose.Cells ett robust API för programmatisk kontroll över ODS-filer.
 
-2. **Kan jag använda Aspose.Cells för att kryptera PDF-filer också?**
-   Ja, Aspose.Cells kan hantera olika filformat, inklusive PDF-filer, med sitt systerbibliotek Aspose.PDF för .NET.
+**Kan jag använda Aspose.Cells för att kryptera PDF-filer också?**  
+Ja, Aspose.Cells kan hantera olika filformat, inklusive PDF-filer, med sitt systerbibliotek Aspose.PDF för .NET.
 
-3. **Hur felsöker jag misslyckade krypteringsförsök?**
-   Kontrollera att ditt lösenord är korrekt och att filsökvägen är korrekt.
+**Hur felsöker jag misslyckade krypteringsförsök?**  
+Kontrollera att ditt lösenord är korrekt och att filsökvägen är korrekt.
 
-4. **Är det möjligt att integrera Aspose.Cells med molntjänster?**
-   Absolut! Du kan sömlöst integrera med molnlagringslösningar som AWS S3 eller Azure Blob Storage för förbättrad datahantering.
+**Är det möjligt att integrera Aspose.Cells med molntjänster?**  
+Absolut! Du kan sömlöst integrera med molnlagringslösningar som AWS S3 eller Azure Blob Storage för förbättrad datahantering.
 
-5. **Vad ska jag göra om min dekrypterade fil verkar vara skadad?**
-   Verifiera lösenordet och se till att inga fel uppstod under dekrypteringsprocessen. Överväg att kryptera och dekryptera om för att testa filens integritet.
+**Vad ska jag göra om min dekrypterade fil verkar vara skadad?**  
+Verifiera lösenordet och se till att inga fel uppstod under dekrypteringsprocessen. Överväg att kryptera och dekryptera om för att testa filens integritet.
 
 ## Resurser
 

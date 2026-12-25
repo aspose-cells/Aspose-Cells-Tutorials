@@ -166,16 +166,20 @@ En este tutorial, exploramos cómo agregar marcas de agua de WordArt a gráficos
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Cells para .NET?**
-   - Una biblioteca que permite a los desarrolladores crear, manipular y convertir archivos Excel en aplicaciones .NET.
-2. **¿Cómo puedo obtener una licencia temporal para Aspose.Cells?**
-   - Visita el [Sitio web de Aspose](https://purchase.aspose.com/temporary-license/) para solicitar una licencia temporal.
-3. **¿Puedo agregar marcas de agua a varios gráficos a la vez?**
-   - Sí, recorra los gráficos de su hoja de trabajo y aplique fragmentos de código similares a cada gráfico.
-4. **¿Qué formatos admite Aspose.Cells para guardar archivos?**
-   - Admite varios formatos de archivos Excel como XLSX, XLS, CSV, entre otros.
-5. **¿Cómo puedo asegurarme de que mi marca de agua sea visible pero no intrusiva?**
-   - Ajuste la transparencia y el tamaño de fuente del WordArt para lograr un equilibrio entre visibilidad y sutileza.
+**¿Qué es Aspose.Cells para .NET?**  
+Una biblioteca que permite a los desarrolladores crear, manipular y convertir archivos Excel en aplicaciones .NET.
+
+**¿Cómo puedo obtener una licencia temporal para Aspose.Cells?**  
+Visita el [Sitio web de Aspose](https://purchase.aspose.com/temporary-license/) para solicitar una licencia temporal.
+
+**¿Puedo agregar marcas de agua a varios gráficos a la vez?**  
+Sí, recorra los gráficos de su hoja de trabajo y aplique fragmentos de código similares a cada gráfico.
+
+**¿Qué formatos admite Aspose.Cells para guardar archivos?**  
+Admite varios formatos de archivos Excel como XLSX, XLS, CSV, entre otros.
+
+**¿Cómo puedo asegurarme de que mi marca de agua sea visible pero no intrusiva?**  
+Ajuste la transparencia y el tamaño de fuente del WordArt para lograr un equilibrio entre visibilidad y sutileza.
 
 ## Recursos
 - [Documentación de Aspose.Cells](https://reference.aspose.com/cells/net/)

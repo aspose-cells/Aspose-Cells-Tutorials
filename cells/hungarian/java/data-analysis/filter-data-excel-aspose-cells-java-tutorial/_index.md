@@ -128,16 +128,21 @@ Mostanra már alaposan ismernie kell az Excel-adatok szűrését munkafüzetek b
 **Következő lépések**Próbáld ki ezt a megoldást a saját projektedben, hogy első kézből tapasztald meg az előnyeit!
 
 ## GYIK szekció
-1. **Betölthetek Excel fájlokat diagramok nélkül az Aspose.Cells használatával?**
-   Igen, a megfelelő beállítással `LoadDataFilterOptions`.
-2. **Milyen formátumban menthetem el a munkafüzetemet?**
-   támogatott formátumok közé tartozik a PDF, XLSX és CSV.
-3. **Ingyenesen használható az Aspose.Cells?**
-   Próbaidőszakot kínál; a teljes hozzáféréshez vásárlás szükséges.
-4. **Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**
-   Használjon szűrőket, hogy csak a munkafüzet szükséges részeit töltse be.
-5. **Használható ez a megközelítés webes alkalmazásokban?**
-   Abszolút! Ideális az adatok szelektív betöltéséhez a weboldalakon történő renderelés előtt.
+
+**Betölthetek Excel fájlokat diagramok nélkül az Aspose.Cells használatával?**  
+Igen, a megfelelő beállítással `LoadDataFilterOptions`.
+
+**Milyen formátumban menthetem el a munkafüzetemet?**  
+támogatott formátumok közé tartozik a PDF, XLSX és CSV.
+
+**Ingyenesen használható az Aspose.Cells?**  
+Próbaidőszakot kínál; a teljes hozzáféréshez vásárlás szükséges.
+
+**Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**  
+Használjon szűrőket, hogy csak a munkafüzet szükséges részeit töltse be.
+
+**Használható ez a megközelítés webes alkalmazásokban?**  
+Abszolút! Ideális az adatok szelektív betöltéséhez a weboldalakon történő renderelés előtt.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

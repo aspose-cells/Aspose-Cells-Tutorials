@@ -171,16 +171,20 @@ Kami menganjurkan Anda untuk mencoba menerapkan solusi ini dalam proyek Anda. Un
 
 ## GYIK szekció
 
-1. **Apa itu penyedia aliran khusus?**
-   - Komponen yang mengelola aliran berkas selama proses ekspor data, memungkinkan penyesuaian jalur dan manajemen siklus hidup.
-2. **Bagaimana cara mengatur Aspose.Cells untuk .NET?**
-   - Instal melalui NuGet Package Manager atau .NET CLI, lalu konfigurasikan proyek Anda dengan lisensi yang diperlukan.
-3. **Dapatkah saya menggunakan Aspose.Cells untuk mengekspor format selain HTML?**
-   - Ya, ini mendukung banyak format seperti PDF dan CSV.
-4. **Apa saja masalah umum saat menggunakan penyedia aliran khusus?**
-   - Kesalahan seperti `DirectoryNotFoundException` atau pengecualian akses berkas dapat terjadi jika jalur tidak disiapkan dengan benar.
-5. **Di mana saya dapat menemukan sumber daya lebih lanjut tentang Aspose.Cells .NET?**
-   - Ellenőrizze a [hivatalos dokumentáció](https://reference.aspose.com/cells/net/) dan forum dukungan untuk panduan lengkap dan bantuan komunitas.
+**Apa itu penyedia aliran khusus?**  
+Komponen yang mengelola aliran berkas selama proses ekspor data, memungkinkan penyesuaian jalur dan manajemen siklus hidup.
+
+**Bagaimana cara mengatur Aspose.Cells untuk .NET?**  
+Instal melalui NuGet Package Manager atau .NET CLI, lalu konfigurasikan proyek Anda dengan lisensi yang diperlukan.
+
+**Dapatkah saya menggunakan Aspose.Cells untuk mengekspor format selain HTML?**  
+Ya, ini mendukung banyak format seperti PDF dan CSV.
+
+**Apa saja masalah umum saat menggunakan penyedia aliran khusus?**  
+Kesalahan seperti `DirectoryNotFoundException` atau pengecualian akses berkas dapat terjadi jika jalur tidak disiapkan dengan benar.
+
+**Di mana saya dapat menemukan sumber daya lebih lanjut tentang Aspose.Cells .NET?**  
+Ellenőrizze a [hivatalos dokumentáció](https://reference.aspose.com/cells/net/) dan forum dukungan untuk panduan lengkap dan bantuan komunitas.
 
 ## Erőforrás
 

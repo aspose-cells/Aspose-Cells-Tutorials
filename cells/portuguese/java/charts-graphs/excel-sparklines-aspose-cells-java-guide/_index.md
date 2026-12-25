@@ -139,16 +139,21 @@ Seguindo este guia, você aprendeu a aproveitar o poder do Aspose.Cells para Jav
 **Próximos passos**: Experimente diferentes configurações, explore recursos adicionais do Aspose.Cells e considere integrar esta solução a fluxos de trabalho maiores.
 
 ## Seção de perguntas frequentes
-1. **O que é um minigráfico no Excel?**
-   - Sparklines são pequenos gráficos dentro de uma célula que mostram tendências de dados rapidamente.
-2. **Posso usar o Aspose.Cells para Java sem uma licença?**
-   - Sim, mas com limitações. Uma avaliação gratuita ou uma licença temporária oferece funcionalidade completa temporariamente.
-3. **Como atualizo o intervalo do minigráfico em uma pasta de trabalho existente?**
-   - Acesse o `SparklineGroup` e modificar os intervalos de dados usando métodos como `add`.
-4. **Quais são alguns problemas comuns ao começar a usar o Aspose.Cells para Java?**
-   - Certifique-se de que todas as dependências estejam configuradas corretamente e que os caminhos para os arquivos estejam precisos.
-5. **Onde posso encontrar mais recursos sobre Aspose.Cells para Java?**
-   - Visite o [documentação oficial](https://reference.aspose.com/cells/java/) e confira os fóruns da comunidade para obter suporte.
+
+**O que é um minigráfico no Excel?**  
+Sparklines são pequenos gráficos dentro de uma célula que mostram tendências de dados rapidamente.
+
+**Posso usar o Aspose.Cells para Java sem uma licença?**  
+Sim, mas com limitações. Uma avaliação gratuita ou uma licença temporária oferece funcionalidade completa temporariamente.
+
+**Como atualizo o intervalo do minigráfico em uma pasta de trabalho existente?**  
+Acesse o `SparklineGroup` e modificar os intervalos de dados usando métodos como `add`.
+
+**Quais são alguns problemas comuns ao começar a usar o Aspose.Cells para Java?**  
+Certifique-se de que todas as dependências estejam configuradas corretamente e que os caminhos para os arquivos estejam precisos.
+
+**Onde posso encontrar mais recursos sobre Aspose.Cells para Java?**  
+Visite o [documentação oficial](https://reference.aspose.com/cells/java/) e confira os fóruns da comunidade para obter suporte.
 
 ## Recursos
 - Documentação: [Documentação do Aspose.Cells para Java](https://reference.aspose.com/cells/java/)

@@ -181,20 +181,20 @@ workbook.save(dataDir);
 
 ## 常见问题解答部分
 
-1. **如何安装 Aspose.Cells for Java？**
-   - 使用 Maven 或 Gradle（如上所示）将依赖项添加到您的项目。
+**如何安装 Aspose.Cells for Java？**  
+使用 Maven 或 Gradle（如上所示）将依赖项添加到您的项目。
 
-2. **什么是合并单元格？**
-   - 合并单元格将两个或多个单元格合并为一个，适用于标题和标题。
+**什么是合并单元格？**  
+合并单元格将两个或多个单元格合并为一个，适用于标题和标题。
 
-3. **我可以将合并的单元格的样式设置为与其他单元格不同吗？**
-   - 是的，使用 Style 对象将样式专门应用于合并单元格。
+**我可以将合并的单元格的样式设置为与其他单元格不同吗？**  
+是的，使用 Style 对象将样式专门应用于合并单元格。
 
-4. **如何使用 Aspose.Cells 处理大型 Excel 文件？**
-   - 使用批处理技术并按照建议优化内存管理。
+**如何使用 Aspose.Cells 处理大型 Excel 文件？**  
+使用批处理技术并按照建议优化内存管理。
 
-5. **在哪里可以免费试用 Aspose.Cells for Java？**
-   - 从下载 [Aspose 的发布页面](https://releases。aspose.com/cells/java/).
+**在哪里可以免费试用 Aspose.Cells for Java？**  
+从下载 [Aspose 的发布页面](https://releases。aspose.com/cells/java/).
 
 ## 资源
 - **文档**：了解更多关于图书馆的信息 [Aspose Cells 文档](https://reference.aspose.com/cells/java)

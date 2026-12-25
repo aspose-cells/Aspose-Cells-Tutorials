@@ -110,16 +110,21 @@ Siguiendo esta guía, ha aprendido a convertir hojas de cálculo de Excel en im�
 Para explorar más, consulte el [Documentación de Aspose.Cells](https://reference.aspose.com/cells/net/).
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo manejo archivos grandes de Excel?**
-   - Optimice la memoria procesando en fragmentos y eliminando objetos rápidamente.
-2. **¿Puedo convertir a otros formatos que no sean TIFF?**
-   - Sí, Aspose.Cells admite varios tipos de imágenes. Ajustar `ImageType` respectivamente.
-3. **¿Cuáles son los problemas comunes al convertir imágenes?**
-   - Asegúrese de que todas las hojas de trabajo estén cargadas correctamente; verifique las rutas de archivos y los permisos.
-4. **¿Cómo puedo mejorar la velocidad de conversión?**
-   - Reduzca la resolución de la imagen si la alta calidad no es fundamental, lo que disminuye el tiempo de procesamiento.
-5. **¿Dónde puedo obtener soporte para Aspose.Cells?**
-   - Visita el [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9) para asistencia comunitaria y profesional.
+
+**¿Cómo manejo archivos grandes de Excel?**  
+Optimice la memoria procesando en fragmentos y eliminando objetos rápidamente.
+
+**¿Puedo convertir a otros formatos que no sean TIFF?**  
+Sí, Aspose.Cells admite varios tipos de imágenes. Ajustar `ImageType` respectivamente.
+
+**¿Cuáles son los problemas comunes al convertir imágenes?**  
+Asegúrese de que todas las hojas de trabajo estén cargadas correctamente; verifique las rutas de archivos y los permisos.
+
+**¿Cómo puedo mejorar la velocidad de conversión?**  
+Reduzca la resolución de la imagen si la alta calidad no es fundamental, lo que disminuye el tiempo de procesamiento.
+
+**¿Dónde puedo obtener soporte para Aspose.Cells?**  
+Visita el [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9) para asistencia comunitaria y profesional.
 
 ## Recursos
 - **Documentación**: [Documentación de Aspose.Cells](https://reference.aspose.com/cells/net/)

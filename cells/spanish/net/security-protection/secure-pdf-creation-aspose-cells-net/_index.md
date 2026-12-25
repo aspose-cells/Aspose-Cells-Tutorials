@@ -121,16 +121,22 @@ En este tutorial, aprendió a proteger documentos PDF con Aspose.Cells para .NET
 Los próximos pasos incluyen explorar otras características de Aspose.Cells o integrarlo en sus sistemas de gestión de documentos existentes.
 **Llamada a la acción:** ¡Comience a implementar estas técnicas hoy mismo para mejorar la seguridad de sus documentos PDF!
 ## Sección de preguntas frecuentes
-1. **¿Cómo configuro una licencia temporal para Aspose.Cells?**
-   - Visita [Página de licencia temporal de Aspose](https://purchase.aspose.com/temporary-license/) y siga las instrucciones proporcionadas.
-2. **¿Puedo utilizar Aspose.Cells sin comprar una licencia?**
-   - Sí, puedes probarlo con su versión de prueba gratuita disponible en [página de lanzamiento](https://releases.aspose.com/cells/net/).
-3. **¿Qué pasa si encuentro problemas de compatibilidad con las versiones .NET?**
-   - Asegúrese de haber instalado la última versión de Aspose.Cells y verifique [Documentación de Aspose](https://reference.aspose.com/cells/net/) para notas de compatibilidad específicas.
-4. **¿Existen limitaciones en el tamaño del documento al utilizar Aspose.Cells?**
-   - Si bien Aspose.Cells admite archivos grandes, tenga en cuenta las consideraciones de rendimiento que se analizan en la sección "Consideraciones de rendimiento".
-5. **¿Cómo integro Aspose.Cells con otros sistemas como un CRM?**
-   - Utilice la API de Aspose.Cells para automatizar la generación segura de documentos e integrarla en sus flujos de trabajo existentes para un manejo fluido de los datos.
+
+**¿Cómo configuro una licencia temporal para Aspose.Cells?**  
+Visita [Página de licencia temporal de Aspose](https://purchase.aspose.com/temporary-license/) y siga las instrucciones proporcionadas.
+
+**¿Puedo utilizar Aspose.Cells sin comprar una licencia?**  
+Sí, puedes probarlo con su versión de prueba gratuita disponible en [página de lanzamiento](https://releases.aspose.com/cells/net/).
+
+**¿Qué pasa si encuentro problemas de compatibilidad con las versiones .NET?**  
+Asegúrese de haber instalado la última versión de Aspose.Cells y verifique [Documentación de Aspose](https://reference.aspose.com/cells/net/) para notas de compatibilidad específicas.
+
+**¿Existen limitaciones en el tamaño del documento al utilizar Aspose.Cells?**  
+Si bien Aspose.Cells admite archivos grandes, tenga en cuenta las consideraciones de rendimiento que se analizan en la sección "Consideraciones de rendimiento".
+
+**¿Cómo integro Aspose.Cells con otros sistemas como un CRM?**  
+Utilice la API de Aspose.Cells para automatizar la generación segura de documentos e integrarla en sus flujos de trabajo existentes para un manejo fluido de los datos.
+
 ## Recursos
 - **Documentación:** [Documentación de Aspose.Cells .NET](https://reference.aspose.com/cells/net/)
 - **Descargar:** [Lanzamientos de Aspose.Cells](https://releases.aspose.com/cells/net/)

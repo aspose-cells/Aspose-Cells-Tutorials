@@ -137,20 +137,20 @@ Prova a implementare questa funzionalità di estrazione oggi stesso e porta le t
 
 ## Sezione FAQ (H2)
 
-1. **Posso estrarre file diversi da .mol utilizzando Aspose.Cells?**
-   - Sì, è possibile estrarre vari tipi di file incorporati come oggetti OLE nelle cartelle di lavoro di Excel.
+**Posso estrarre file diversi da .mol utilizzando Aspose.Cells?**  
+Sì, è possibile estrarre vari tipi di file incorporati come oggetti OLE nelle cartelle di lavoro di Excel.
 
-2. **Cosa succede se la mia cartella di lavoro contiene più fogli con oggetti incorporati?**
-   - Il codice scorre ogni foglio ed elabora tutti gli oggetti OLE incorporati.
+**Cosa succede se la mia cartella di lavoro contiene più fogli con oggetti incorporati?**  
+Il codice scorre ogni foglio ed elabora tutti gli oggetti OLE incorporati.
 
-3. **Come posso gestire in modo efficiente i file di grandi dimensioni?**
-   - Elabora i dati in blocchi oppure ottimizza l'ambiente per una migliore gestione della memoria.
+**Come posso gestire in modo efficiente i file di grandi dimensioni?**  
+Elabora i dati in blocchi oppure ottimizza l'ambiente per una migliore gestione della memoria.
 
-4. **Aspose.Cells è gratuito?**
-   - È disponibile una prova gratuita, ma per continuare a utilizzare il servizio oltre il periodo di prova potrebbe essere necessario acquistare una licenza.
+**Aspose.Cells è gratuito?**  
+È disponibile una prova gratuita, ma per continuare a utilizzare il servizio oltre il periodo di prova potrebbe essere necessario acquistare una licenza.
 
-5. **Questo metodo può essere integrato con altri linguaggi di programmazione?**
-   - Sì, è possibile ottenere funzionalità simili utilizzando Aspose.Cells in ambienti .NET o C++.
+**Questo metodo può essere integrato con altri linguaggi di programmazione?**  
+Sì, è possibile ottenere funzionalità simili utilizzando Aspose.Cells in ambienti .NET o C++.
 
 ## Risorse
 - **Documentazione**: [Documentazione Java di Aspose.Cells](https://reference.aspose.com/cells/java/)

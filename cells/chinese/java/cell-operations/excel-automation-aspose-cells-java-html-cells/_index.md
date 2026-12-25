@@ -169,22 +169,20 @@ workbook.save(outDir + "/DisplayBullets_out.xlsx");
 
 ## FAQ 区段
 
-1. **如何使用 Aspose.Cells for Java 处理大数据集？**  
-   - 采用批处理和内存优化技术，有效管理大型工作簿。
+**如何使用 Aspose.Cells for Java 处理大数据集？**  
+采用批处理和内存优化技术，有效管理大型工作簿。
 
-2. **我可以在 HTML 单元格中自定义更多字体样式吗？**  
-   - 可以，`setHtmlString` 支持广泛的 CSS 样式选项，实现丰富的文本格式化。
+**我可以在 HTML 单元格中自定义更多字体样式吗？**  
+可以，`setHtmlString` 支持广泛的 CSS 样式选项，实现丰富的文本格式化。
 
-3. **如果工作簿因权限问题无法保存怎么办？**  
-   - 确保应用对指定的输出目录拥有写入权限。
+**如果工作簿因权限问题无法保存怎么办？**  
+确保应用对指定的输出目录拥有写入权限。
 
-4. **如何使用 Aspose.Cells 在不同格式之间转换 Excel 文件？**  
-   - 使用 `save` 方法并指定所需的文件扩展名（如 `.csv`、`.pdf`）或使用特定格式的保存选项。
+**如何使用 Aspose.Cells 在不同格式之间转换 Excel 文件？**  
+使用 `save` 方法并指定所需的文件扩展名（如 `.csv`、`.pdf`）或使用特定格式的保存选项。
 
-5. **除了 Java，Aspose.Cells 是否支持其他脚本语言？**  
-   - 支持，Aspose.Cells 还提供 .NET、Python 等平台版本。
-
-## 常见问答
+**除了 Java，Aspose.Cells 是否支持其他脚本语言？**  
+支持，Aspose.Cells 还提供 .NET、Python 等平台版本。
 
 **问：如何在 Excel 单元格中 **embed html in excel** 而不使用 Wingdings 进行项目符号？**  
 答：可以在 HTML 字符串中使用标准 Unicode 项目符号（•），或在目标 Excel 版本支持的情况下使用 CSS `list-style-type`。

@@ -164,20 +164,20 @@ Als u de mogelijkheden van Aspose.Cells verder wilt verkennen, kunt u experiment
 
 ## FAQ-sectie (H2)
 
-1. **Welke bestandsindelingen kan ik als OLE-objecten extraheren?**
-   - Veelgebruikte formaten zijn onder andere DOC, XLSX, PPT en PDF. Niet-herkende formaten worden standaard opgeslagen als JPG.
-   
-2. **Hoe ga ik om met grote Excel-bestanden met veel ingesloten objecten?**
-   - Optimaliseer de prestaties door de verwerking in beheersbare delen of batches te doen.
+**Welke bestandsindelingen kan ik als OLE-objecten extraheren?**  
+Veelgebruikte formaten zijn onder andere DOC, XLSX, PPT en PDF. Niet-herkende formaten worden standaard opgeslagen als JPG.
 
-3. **Kan ik met deze methode afbeeldingen uit Excel-sheets halen?**
-   - Ja, afbeeldingen kunnen worden geëxtraheerd en afzonderlijk worden opgeslagen met behulp van de mogelijkheden van Aspose.Cells.
+**Hoe ga ik om met grote Excel-bestanden met veel ingesloten objecten?**  
+Optimaliseer de prestaties door de verwerking in beheersbare delen of batches te doen.
 
-4. **Is er een limiet aan het aantal OLE-objecten dat tegelijk kan worden geëxtraheerd?**
-   - Er is geen specifieke limiet, maar vanwege beperkte middelen kan batchverwerking voor grote aantallen noodzakelijk zijn.
+**Kan ik met deze methode afbeeldingen uit Excel-sheets halen?**  
+Ja, afbeeldingen kunnen worden geëxtraheerd en afzonderlijk worden opgeslagen met behulp van de mogelijkheden van Aspose.Cells.
 
-5. **Hoe ga ik om met fouten tijdens het extraheren?**
-   - Implementeer try-catch-blokken in uw code om uitzonderingen te beheren en een soepele uitvoering te garanderen.
+**Is er een limiet aan het aantal OLE-objecten dat tegelijk kan worden geëxtraheerd?**  
+Er is geen specifieke limiet, maar vanwege beperkte middelen kan batchverwerking voor grote aantallen noodzakelijk zijn.
+
+**Hoe ga ik om met fouten tijdens het extraheren?**  
+Implementeer try-catch-blokken in uw code om uitzonderingen te beheren en een soepele uitvoering te garanderen.
 
 ## Bronnen
 

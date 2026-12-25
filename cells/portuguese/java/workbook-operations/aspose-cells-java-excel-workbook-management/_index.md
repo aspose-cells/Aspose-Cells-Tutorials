@@ -185,20 +185,20 @@ Pronto para se aprofundar? Experimente implementar essas soluções em seus proj
 
 ## Seção de perguntas frequentes
 
-1. **Para que é usado o Aspose.Cells para Java?**
-   - É uma biblioteca poderosa para criar, modificar e analisar arquivos do Excel programaticamente, sem precisar instalar o Microsoft Office.
-   
-2. **Como começar a usar o Aspose.Cells para Java?**
-   - Adicione a biblioteca como uma dependência no seu projeto usando Maven ou Gradle, baixe uma licença e siga este tutorial para começar.
+**Para que é usado o Aspose.Cells para Java?**  
+É uma biblioteca poderosa para criar, modificar e analisar arquivos do Excel programaticamente, sem precisar instalar o Microsoft Office.
 
-3. **Posso manipular arquivos existentes do Excel com o Aspose.Cells?**
-   - Sim, você pode abrir, modificar e salvar pastas de trabalho existentes do Excel sem esforço.
+**Como começar a usar o Aspose.Cells para Java?**  
+Adicione a biblioteca como uma dependência no seu projeto usando Maven ou Gradle, baixe uma licença e siga este tutorial para começar.
 
-4. **O que são intervalos nomeados e por que eles são importantes?**
-   - Intervalos nomeados permitem referência fácil a células ou áreas específicas em uma pasta de trabalho, simplificando tarefas de manipulação de dados.
+**Posso manipular arquivos existentes do Excel com o Aspose.Cells?**  
+Sim, você pode abrir, modificar e salvar pastas de trabalho existentes do Excel sem esforço.
 
-5. **Como posso solucionar problemas comuns com o Aspose.Cells para Java?**
-   - Certifique-se de que os caminhos dos arquivos estejam corretos, verifique as versões da biblioteca e consulte a documentação oficial e os fóruns para obter suporte.
+**O que são intervalos nomeados e por que eles são importantes?**  
+Intervalos nomeados permitem referência fácil a células ou áreas específicas em uma pasta de trabalho, simplificando tarefas de manipulação de dados.
+
+**Como posso solucionar problemas comuns com o Aspose.Cells para Java?**  
+Certifique-se de que os caminhos dos arquivos estejam corretos, verifique as versões da biblioteca e consulte a documentação oficial e os fóruns para obter suporte.
 
 ## Recursos
 

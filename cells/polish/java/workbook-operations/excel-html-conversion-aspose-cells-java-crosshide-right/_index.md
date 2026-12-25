@@ -124,16 +124,20 @@ Poznaj dodatkowe funkcje Aspose.Cells, takie jak konwersja wykresów i formatowa
 
 ## Sekcja FAQ
 
-1. **Czy mogę używać Aspose.Cells w przypadku dużych zbiorów danych?**
-   - Tak, przy odpowiedniej konfiguracji i technikach zarządzania pamięcią Java.
-2. **Jak poradzić sobie z nakładającymi się danymi podczas konwersji pliku Excel na HTML?**
-   - Używać `HtmlSaveOptions` za pomocą metody CrossHideRight, jak pokazano.
-3. **Jakie są ograniczenia bezpłatnej licencji próbnej?**
-   - Bezpłatna wersja próbna umożliwia pełny dostęp w celu ewaluacji, jednak do momentu zakupienia licencji na plikach wyjściowych mogą pojawiać się znaki wodne.
-4. **Czy Aspose.Cells jest kompatybilny ze wszystkimi wersjami plików Excel?**
-   - Tak, obsługuje różne formaty, w tym XLS i XLSX.
-5. **W jaki sposób mogę jeszcze bardziej dostosować wyjście HTML?**
-   - Odkryj dodatkowe nieruchomości w `HtmlSaveOptions` aby dostosować wyniki do Twoich potrzeb.
+**Czy mogę używać Aspose.Cells w przypadku dużych zbiorów danych?**  
+Tak, przy odpowiedniej konfiguracji i technikach zarządzania pamięcią Java.
+
+**Jak poradzić sobie z nakładającymi się danymi podczas konwersji pliku Excel na HTML?**  
+Używać `HtmlSaveOptions` za pomocą metody CrossHideRight, jak pokazano.
+
+**Jakie są ograniczenia bezpłatnej licencji próbnej?**  
+Bezpłatna wersja próbna umożliwia pełny dostęp w celu ewaluacji, jednak do momentu zakupienia licencji na plikach wyjściowych mogą pojawiać się znaki wodne.
+
+**Czy Aspose.Cells jest kompatybilny ze wszystkimi wersjami plików Excel?**  
+Tak, obsługuje różne formaty, w tym XLS i XLSX.
+
+**W jaki sposób mogę jeszcze bardziej dostosować wyjście HTML?**  
+Odkryj dodatkowe nieruchomości w `HtmlSaveOptions` aby dostosować wyniki do Twoich potrzeb.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells Java](https://reference.aspose.com/cells/java/)

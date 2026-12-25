@@ -155,16 +155,21 @@ Ten samouczek pokazał, jak używać Aspose.Cells for Java do formatowania komó
 - Poznaj dodatkowe funkcje Aspose.Cells umożliwiające jeszcze większą personalizację wyników.
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.Cells dla Java?** 
-   Biblioteka umożliwiająca programistom zarządzanie plikami Excel i konwersję ich w aplikacjach Java.
-2. **Jak dodać więcej stylów do moich komórek?**
-   Użyj `Style` klasa umożliwiająca dostosowanie opcji formatowania, takich jak rozmiar czcionki, kolor tła, obramowania itp.
-3. **Czy mogę zastosować różne identyfikatory CSS dla każdej tabeli w skoroszycie?**
-   Tak, ustaw unikalne identyfikatory CSS za pomocą `setTableCssId` dla poszczególnych arkuszy lub tabel w zależności od potrzeb.
-4. **Co zrobić, jeśli mój projekt Java nie korzysta z Maven ani Gradle?**
-   Pobierz pliki JAR bezpośrednio z Aspose [strona do pobrania](https://releases.aspose.com/cells/java/) i uwzględnij je w ścieżce kompilacji projektu.
-5. **Jak wydajnie obsługiwać duże pliki Excela?**
-   Optymalizuj, wykorzystując strumienie, przetwarzając dane w blokach lub wykorzystując przetwarzanie równoległe, gdy jest to możliwe.
+
+**Czym jest Aspose.Cells dla Java?**  
+Biblioteka umożliwiająca programistom zarządzanie plikami Excel i konwersję ich w aplikacjach Java.
+
+**Jak dodać więcej stylów do moich komórek?**  
+Użyj `Style` klasa umożliwiająca dostosowanie opcji formatowania, takich jak rozmiar czcionki, kolor tła, obramowania itp.
+
+**Czy mogę zastosować różne identyfikatory CSS dla każdej tabeli w skoroszycie?**  
+Tak, ustaw unikalne identyfikatory CSS za pomocą `setTableCssId` dla poszczególnych arkuszy lub tabel w zależności od potrzeb.
+
+**Co zrobić, jeśli mój projekt Java nie korzysta z Maven ani Gradle?**  
+Pobierz pliki JAR bezpośrednio z Aspose [strona do pobrania](https://releases.aspose.com/cells/java/) i uwzględnij je w ścieżce kompilacji projektu.
+
+**Jak wydajnie obsługiwać duże pliki Excela?**  
+Optymalizuj, wykorzystując strumienie, przetwarzając dane w blokach lub wykorzystując przetwarzanie równoległe, gdy jest to możliwe.
 
 ## Zasoby
 - **Dokumentacja:** [Aspose.Cells Dokumentacja Java](https://reference.aspose.com/cells/java/)

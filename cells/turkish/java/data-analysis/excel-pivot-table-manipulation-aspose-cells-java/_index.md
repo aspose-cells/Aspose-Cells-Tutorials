@@ -189,15 +189,19 @@ Daha derinlere dalmaya hazır mısınız? Ziyaret edin [Aspose belgeleri](https:
 
 ## SSS Bölümü
 
-1. **Excel dosyasını yolunu belirtmeden nasıl yüklerim?**
-   - Doğrudan dosya yolları yerine akışları veya URL'leri kullanın.
-2. **Aspose.Cells çok büyük Excel dosyalarını verimli bir şekilde yönetebilir mi?**
-   - Evet, büyük veri kümeleriyle performans için optimize edilmiştir ancak bellek yönetiminin en iyi uygulamalarını da göz önünde bulundurun.
-3. **Pivot tabloları yapılandırırken sık karşılaşılan hatalar nelerdir?**
-   - Alan dizinlerinin veri yapınızla eşleştiğinden emin olun ve çakışan seçenekler (örneğin, aynı alanda sıralama ve filtreleme) ayarlamaktan kaçının.
-4. **Aspose.Cells'deki lisans hatalarını nasıl çözebilirim?**
-   - Lisans dosyanızın yolunu iki kez kontrol edin veya yardım için Aspose destek ekibiyle iletişime geçin.
-5. **Aspose.Cells'i Spring Boot gibi diğer Java framework'leriyle birlikte kullanabilir miyim?**
-   - Kesinlikle! Çeşitli Java ortamları ve çerçeveleriyle iyi bir şekilde bütünleşir.
+**Excel dosyasını yolunu belirtmeden nasıl yüklerim?**  
+Doğrudan dosya yolları yerine akışları veya URL'leri kullanın.
+
+**Aspose.Cells çok büyük Excel dosyalarını verimli bir şekilde yönetebilir mi?**  
+Evet, büyük veri kümeleriyle performans için optimize edilmiştir ancak bellek yönetiminin en iyi uygulamalarını da göz önünde bulundurun.
+
+**Pivot tabloları yapılandırırken sık karşılaşılan hatalar nelerdir?**  
+Alan dizinlerinin veri yapınızla eşleştiğinden emin olun ve çakışan seçenekler (örneğin, aynı alanda sıralama ve filtreleme) ayarlamaktan kaçının.
+
+**Aspose.Cells'deki lisans hatalarını nasıl çözebilirim?**  
+Lisans dosyanızın yolunu iki kez kontrol edin veya yardım için Aspose destek ekibiyle iletişime geçin.
+
+**Aspose.Cells'i Spring Boot gibi diğer Java framework'leriyle birlikte kullanabilir miyim?**  
+Kesinlikle! Çeşitli Java ortamları ve çerçeveleriyle iyi bir şekilde bütünleşir.
 
 Daha fazlasını keşfedin [Aspose'nin resmi kaynakları](https://releases.aspose.com/cells/java/) ve yardıma ihtiyacınız varsa, topluluğa sormaktan çekinmeyin [destek forumu](https://forum.aspose.com/c/cells/9). Keyifli kodlamalar!

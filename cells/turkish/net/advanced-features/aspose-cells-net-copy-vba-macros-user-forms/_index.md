@@ -172,20 +172,21 @@ Aspose.Cells'in sunduğu gelişmiş veri işleme veya diğer sistemlerle entegra
 Excel projelerinizi bir üst seviyeye taşımaya hazır mısınız? Bu çözümü bugün ortamınızda uygulamaya çalışın!
 
 ## SSS Bölümü
-1. **Aspose.Cells for .NET nedir?**
-   - Excel dosyalarını programlı olarak yönetmek için bir kütüphane.
 
-2. **Aspose.Cells için lisans nasıl alabilirim?**
-   - Ziyaret etmek [Aspose'un satın alma sayfası](https://purchase.aspose.com/buy) veya geçici lisans başvurusunda bulunabilirsiniz.
+**Aspose.Cells for .NET nedir?**  
+Excel dosyalarını programlı olarak yönetmek için bir kütüphane.
 
-3. **Kaynak çalışma kitabından yalnızca belirli makroları kopyalayabilir miyim?**
-   - Evet, modüller arasında gezinerek ve aktarmak istediklerinizi seçerek.
+**Aspose.Cells için lisans nasıl alabilirim?**  
+Ziyaret etmek [Aspose'un satın alma sayfası](https://purchase.aspose.com/buy) veya geçici lisans başvurusunda bulunabilirsiniz.
 
-4. **Hedef çalışma kitabım zaten VBA kodu içeriyorsa ne olur?**
-   - Uygulama mantığınızda özel olarak yönetilmediği takdirde mevcut kod üzerine yazılacaktır.
+**Kaynak çalışma kitabından yalnızca belirli makroları kopyalayabilir miyim?**  
+Evet, modüller arasında gezinerek ve aktarmak istediklerinizi seçerek.
 
-5. **Kopyalama işlemi sırasında oluşan hataları nasıl düzeltebilirim?**
-   - Sorun giderme için hata işleme ve hata ayıklama mesajları için try-catch bloklarını kullanın.
+**Hedef çalışma kitabım zaten VBA kodu içeriyorsa ne olur?**  
+Uygulama mantığınızda özel olarak yönetilmediği takdirde mevcut kod üzerine yazılacaktır.
+
+**Kopyalama işlemi sırasında oluşan hataları nasıl düzeltebilirim?**  
+Sorun giderme için hata işleme ve hata ayıklama mesajları için try-catch bloklarını kullanın.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/)

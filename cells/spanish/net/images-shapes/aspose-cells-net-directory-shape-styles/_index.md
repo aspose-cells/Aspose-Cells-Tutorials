@@ -207,11 +207,12 @@ En este tutorial, hemos explorado cómo integrar Java eficazmente con Aspose.Cel
 **Llamada a la acción:** ¡Pruebe implementar estas soluciones en su proyecto hoy mismo!
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo puedo garantizar la compatibilidad entre Java y .NET al utilizar Aspose.Cells?**
-   - Asegúrese de tener ambos entornos configurados correctamente, centrándose en las dependencias y las versiones de la biblioteca.
 
-2. **¿Cuáles son algunos problemas comunes al crear directorios en Java?**
-   - Verifique si hay errores de permisos y verifique la corrección de la ruta para evitar excepciones.
+**¿Cómo puedo garantizar la compatibilidad entre Java y .NET al utilizar Aspose.Cells?**  
+Asegúrese de tener ambos entornos configurados correctamente, centrándose en las dependencias y las versiones de la biblioteca.
 
-3. **¿Puedo personalizar el estilo del guión más allá de las opciones predefinidas en Aspose.Cells?**
-   - Si bien existen estilos estándar, como sólido o discontinuo, las personalizaciones pueden requerir lógica adicional fuera de los métodos integrados.
+**¿Cuáles son algunos problemas comunes al crear directorios en Java?**  
+Verifique si hay errores de permisos y verifique la corrección de la ruta para evitar excepciones.
+
+**¿Puedo personalizar el estilo del guión más allá de las opciones predefinidas en Aspose.Cells?**  
+Si bien existen estilos estándar, como sólido o discontinuo, las personalizaciones pueden requerir lógica adicional fuera de los métodos integrados.

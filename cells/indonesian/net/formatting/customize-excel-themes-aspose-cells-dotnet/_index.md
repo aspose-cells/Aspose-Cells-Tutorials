@@ -131,16 +131,21 @@ Dengan mengikuti tutorial ini, Anda telah mempelajari cara menyesuaikan tema Exc
 
 ## GYIK szekció
 ### Pertanyaan Umum
-1. **Berapa jumlah warna maksimum yang dapat saya gunakan dalam tema khusus?**
-   - Suatu tema dapat memanfaatkan hingga 12 warna tertentu, seperti yang ditentukan oleh struktur tema Excel.
-2. **Bisakah saya menerapkan tema ke beberapa lembar kerja dalam satu file Excel?**
-   - Ya, Anda dapat menentukan dan menerapkan tema di semua lembar dalam buku kerja.
-3. **Bagaimana cara memperbarui tema yang ada dengan warna baru?**
-   - Tentukan ulang susunan warna Anda dan panggil `CustomTheme` lagi di buku kerja Anda.
-4. **Apakah ada batasan saat menggunakan Aspose.Cells untuk .NET?**
-   - Meski bertenaga, kinerjanya dapat bervariasi berdasarkan sumber daya sistem dan kompleksitas berkas.
-5. **Hol kaphatok támogatást, ha problémákba ütközöm?**
-   - Látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9) segítségért.
+
+**Berapa jumlah warna maksimum yang dapat saya gunakan dalam tema khusus?**  
+Suatu tema dapat memanfaatkan hingga 12 warna tertentu, seperti yang ditentukan oleh struktur tema Excel.
+
+**Bisakah saya menerapkan tema ke beberapa lembar kerja dalam satu file Excel?**  
+Ya, Anda dapat menentukan dan menerapkan tema di semua lembar dalam buku kerja.
+
+**Bagaimana cara memperbarui tema yang ada dengan warna baru?**  
+Tentukan ulang susunan warna Anda dan panggil `CustomTheme` lagi di buku kerja Anda.
+
+**Apakah ada batasan saat menggunakan Aspose.Cells untuk .NET?**  
+Meski bertenaga, kinerjanya dapat bervariasi berdasarkan sumber daya sistem dan kompleksitas berkas.
+
+**Hol kaphatok támogatást, ha problémákba ütközöm?**  
+Látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9) segítségért.
 
 ## Erőforrás
 - **Dokumentáció:** Jelajahi panduan terperinci di [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

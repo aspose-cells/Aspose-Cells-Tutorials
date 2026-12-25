@@ -162,16 +162,21 @@ Sepanjang tutorial ini, kami telah mempelajari cara membuat, mengakses, dan memf
 Untuk memperdalam pemahaman Anda tentang Aspose.Cells, jelajahi [hivatalos dokumentáció](https://reference.aspose.com/cells/java/) atau mencoba menerapkan skenario yang lebih kompleks sendiri. Jangan ragu untuk bergabung dengan [Aspose fórum](https://forum.aspose.com/c/cells/9) untuk dukungan komunitas dan wawasan tambahan.
 
 ## GYIK szekció
-1. **Bagaimana cara menginstal Aspose.Cells di proyek Java saya?**
-   - Gunakan dependensi Maven atau Gradle seperti yang dijelaskan sebelumnya.
-2. **Bisakah saya memformat sel tanpa menggunakan gaya?**
-   - Meskipun pemformatan langsung dimungkinkan, penggunaan gaya memastikan konsistensi di seluruh buku kerja Anda.
-3. **Apa keuntungan menggunakan lisensi sementara?**
-   - Lisensi sementara menghilangkan batasan evaluasi, memungkinkan akses fitur lengkap untuk tujuan pengujian.
-4. **Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells segítségével?**
-   - Optimalkan penggunaan memori dan gunakan teknik paging untuk mengelola kinerja secara efektif.
-5. **Apakah ada dukungan untuk multi-threading dengan Aspose.Cells?**
-   - Meskipun operasi Aspose.Cells aman terhadap thread, pola desain tertentu mungkin diperlukan bergantung pada implementasi Anda.
+
+**Bagaimana cara menginstal Aspose.Cells di proyek Java saya?**  
+Gunakan dependensi Maven atau Gradle seperti yang dijelaskan sebelumnya.
+
+**Bisakah saya memformat sel tanpa menggunakan gaya?**  
+Meskipun pemformatan langsung dimungkinkan, penggunaan gaya memastikan konsistensi di seluruh buku kerja Anda.
+
+**Apa keuntungan menggunakan lisensi sementara?**  
+Lisensi sementara menghilangkan batasan evaluasi, memungkinkan akses fitur lengkap untuk tujuan pengujian.
+
+**Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells segítségével?**  
+Optimalkan penggunaan memori dan gunakan teknik paging untuk mengelola kinerja secara efektif.
+
+**Apakah ada dukungan untuk multi-threading dengan Aspose.Cells?**  
+Meskipun operasi Aspose.Cells aman terhadap thread, pola desain tertentu mungkin diperlukan bergantung pada implementasi Anda.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/java/)

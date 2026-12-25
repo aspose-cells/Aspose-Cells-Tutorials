@@ -145,16 +145,21 @@ destination.Cells.CopyRows(source.Cells, 0, 0, source.Cells.MaxDisplayRange.RowC
 準備好進行下一步了嗎？深入了解官方 [文件](https://reference.aspose.com/cells/net/) 並嘗試不同的功能！
 
 ## 常見問題部分
-1. **什麼是 Aspose.Cells for .NET？**
-   - 它是一個為在 .NET 應用程式中處理 Excel 檔案提供全面功能的程式庫。
-2. **我可以使用 PasteOptions 複製公式嗎？**
-   - 是的，調整 `PasteType` 在 `PasteOptions` 如果需要的話，包括公式。
-3. **如何有效率地處理大型 Excel 文件？**
-   - 使用串流和物件處置技術實現更好的記憶體管理。
-4. **在哪裡可以找到更多 Aspose.Cells 使用範例？**
-   - 查看他們的 [GitHub 儲存庫](https://github.com/aspose-cells/Aspose.Cells-for-.NET) 以獲得全面的例子。
-5. **如果我遇到問題，有哪些支援選項？**
-   - 訪問 [Aspose 論壇](https://forum.aspose.com/c/cells/9) 獲得社區和支持團隊的幫助。
+
+**什麼是 Aspose.Cells for .NET？**  
+它是一個為在 .NET 應用程式中處理 Excel 檔案提供全面功能的程式庫。
+
+**我可以使用 PasteOptions 複製公式嗎？**  
+是的，調整 `PasteType` 在 `PasteOptions` 如果需要的話，包括公式。
+
+**如何有效率地處理大型 Excel 文件？**  
+使用串流和物件處置技術實現更好的記憶體管理。
+
+**在哪裡可以找到更多 Aspose.Cells 使用範例？**  
+查看他們的 [GitHub 儲存庫](https://github.com/aspose-cells/Aspose.Cells-for-.NET) 以獲得全面的例子。
+
+**如果我遇到問題，有哪些支援選項？**  
+訪問 [Aspose 論壇](https://forum.aspose.com/c/cells/9) 獲得社區和支持團隊的幫助。
 
 ## 資源
 - **文件**：查看詳細指南 [Aspose.Cells文檔](https://reference.aspose.com/cells/net/)

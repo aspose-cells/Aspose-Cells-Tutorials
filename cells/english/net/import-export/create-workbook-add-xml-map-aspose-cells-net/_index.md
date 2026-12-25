@@ -160,20 +160,20 @@ By following this tutorial, you've learned how to create a new Excel workbook us
 
 ## FAQ Section (H2)
 
-1. **How do I handle large XML files with Aspose.Cells?**
-   - Consider breaking down larger XML files into smaller chunks or optimize the loading process to manage memory efficiently.
+**How do I handle large XML files with Aspose.Cells?**  
+Consider breaking down larger XML files into smaller chunks or optimize the loading process to manage memory efficiently.
 
-2. **Can I modify an existing workbook using Aspose.Cells?**
-   - Yes, you can open and edit workbooks by loading them using `Workbook.Load()` method before adding any new data.
+**Can I modify an existing workbook using Aspose.Cells?**  
+Yes, you can open and edit workbooks by loading them using `Workbook.Load()` method before adding any new data.
 
-3. **Is it possible to map multiple XML files into one workbook?**
-   - Absolutely! You can add as many XML maps as needed using the `XmlMaps.Add()` method for each file.
+**Is it possible to map multiple XML files into one workbook?**  
+Absolutely! You can add as many XML maps as needed using the `XmlMaps.Add()` method for each file.
 
-4. **What happens if my XML file path is incorrect?**
-   - The library will throw an exception, so ensure paths are accurate and accessible before running your code.
+**What happens if my XML file path is incorrect?**  
+The library will throw an exception, so ensure paths are accurate and accessible before running your code.
 
-5. **Can I use Aspose.Cells without a license?**
-   - You can run the library in evaluation mode with certain limitations; applying for a temporary or purchasing a license removes these restrictions.
+**Can I use Aspose.Cells without a license?**  
+You can run the library in evaluation mode with certain limitations; applying for a temporary or purchasing a license removes these restrictions.
 
 ## Resources
 

@@ -161,20 +161,20 @@ Bereksperimenlah dengan berbagai gaya dan kondisi untuk menyesuaikan presentasi 
 
 ## GYIK szekció (H2)
 
-1. **Mi az Aspose.Cells .NET-hez?**
-   - Pustaka untuk mengelola file Excel secara terprogram, menawarkan berbagai fungsi termasuk pemformatan bersyarat.
+**Mi az Aspose.Cells .NET-hez?**  
+Pustaka untuk mengelola file Excel secara terprogram, menawarkan berbagai fungsi termasuk pemformatan bersyarat.
 
-2. **Hogyan telepítsem az Aspose.Cells-t?**
-   - Gunakan pengelola paket NuGet atau .NET CLI seperti yang dijelaskan di bagian pengaturan.
+**Hogyan telepítsem az Aspose.Cells-t?**  
+Gunakan pengelola paket NuGet atau .NET CLI seperti yang dijelaskan di bagian pengaturan.
 
-3. **Bisakah saya menerapkan gaya yang berbeda pada baris yang bergantian?**
-   - Ya, sesuaikan `Style` objek dengan berbagai properti seperti warna font dan jenis pola.
+**Bisakah saya menerapkan gaya yang berbeda pada baris yang bergantian?**  
+Ya, sesuaikan `Style` objek dengan berbagai properti seperti warna font dan jenis pola.
 
-4. **Apa saja masalah umum saat menerapkan pemformatan bersyarat?**
-   - Rumus atau jalur yang salah dapat menyebabkan kesalahan; pastikan semua parameter ditetapkan dengan benar.
+**Apa saja masalah umum saat menerapkan pemformatan bersyarat?**  
+Rumus atau jalur yang salah dapat menyebabkan kesalahan; pastikan semua parameter ditetapkan dengan benar.
 
-5. **Bagaimana cara memperluas fungsi ini untuk skenario yang lebih kompleks?**
-   - Jelajahi dokumentasi Aspose.Cells untuk fitur-fitur lanjutan seperti validasi data, pembuatan bagan, dan tabel pivot.
+**Bagaimana cara memperluas fungsi ini untuk skenario yang lebih kompleks?**  
+Jelajahi dokumentasi Aspose.Cells untuk fitur-fitur lanjutan seperti validasi data, pembuatan bagan, dan tabel pivot.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

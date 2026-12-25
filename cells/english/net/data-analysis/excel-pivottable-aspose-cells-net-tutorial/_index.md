@@ -166,16 +166,21 @@ You've learned how to use Aspose.Cells for .NET to manage PivotTables efficientl
 **Call-to-Action:** Implement this solution in your next project and transform your Excel workflows!
 
 ## FAQ Section
-1. **How do I install Aspose.Cells for .NET?**
-   - Use NuGet package manager or the .NET CLI command as described above.
-2. **Can I use Aspose.Cells without a license?**
-   - Yes, start with a free trial to evaluate features.
-3. **What is the difference between grand totals and subtotals in PivotTables?**
-   - Grand totals provide an overall summary for all data rows, while subtotals offer summaries at different levels within your data hierarchy.
-4. **Is it possible to automate Excel tasks using Aspose.Cells?**
-   - Absolutely! Aspose.Cells allows extensive automation capabilities within Excel workbooks.
-5. **Where can I find more resources on Aspose.Cells?**
-   - Explore the [official documentation](https://reference.aspose.com/cells/net/) and community support forums for further guidance.
+
+**How do I install Aspose.Cells for .NET?**  
+Use NuGet package manager or the .NET CLI command as described above.
+
+**Can I use Aspose.Cells without a license?**  
+Yes, start with a free trial to evaluate features.
+
+**What is the difference between grand totals and subtotals in PivotTables?**  
+Grand totals provide an overall summary for all data rows, while subtotals offer summaries at different levels within your data hierarchy.
+
+**Is it possible to automate Excel tasks using Aspose.Cells?**  
+Absolutely! Aspose.Cells allows extensive automation capabilities within Excel workbooks.
+
+**Where can I find more resources on Aspose.Cells?**  
+Explore the [official documentation](https://reference.aspose.com/cells/net/) and community support forums for further guidance.
 
 ## Resources
 - Documentation: [Aspose.Cells .NET API Reference](https://reference.aspose.com/cells/net/)

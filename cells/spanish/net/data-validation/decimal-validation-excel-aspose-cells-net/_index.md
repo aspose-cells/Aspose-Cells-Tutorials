@@ -140,20 +140,20 @@ Los próximos pasos podrían incluir explorar características más avanzadas de
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cuál es el propósito de la validación celular?**
-   - Para garantizar que los datos ingresados en las celdas cumplan con criterios específicos, manteniendo la integridad de los datos.
-   
-2. **¿Puedo validar valores no decimales utilizando Aspose.Cells?**
-   - Sí, puedes aplicar y verificar diferentes tipos de validaciones como la longitud del texto o los formatos de fecha.
+**¿Cuál es el propósito de la validación celular?**  
+Para garantizar que los datos ingresados en las celdas cumplan con criterios específicos, manteniendo la integridad de los datos.
 
-3. **¿Cómo manejo múltiples reglas de validación en una sola celda?**
-   - Utilice el `ValidationCollection` para administrar múltiples reglas para una celda determinada.
+**¿Puedo validar valores no decimales utilizando Aspose.Cells?**  
+Sí, puedes aplicar y verificar diferentes tipos de validaciones como la longitud del texto o los formatos de fecha.
 
-4. **¿Cuáles son las opciones de licencia disponibles para Aspose.Cells?**
-   - Las opciones incluyen pruebas gratuitas, licencias temporales para fines de evaluación y compras comerciales para uso continuo.
+**¿Cómo manejo múltiples reglas de validación en una sola celda?**  
+Utilice el `ValidationCollection` para administrar múltiples reglas para una celda determinada.
 
-5. **¿Cómo optimizo el rendimiento al trabajar con archivos grandes de Excel?**
-   - Limite el acceso a los datos requeridos, administre la memoria de manera eficiente y utilice los métodos optimizados de Aspose.
+**¿Cuáles son las opciones de licencia disponibles para Aspose.Cells?**  
+Las opciones incluyen pruebas gratuitas, licencias temporales para fines de evaluación y compras comerciales para uso continuo.
+
+**¿Cómo optimizo el rendimiento al trabajar con archivos grandes de Excel?**  
+Limite el acceso a los datos requeridos, administre la memoria de manera eficiente y utilice los métodos optimizados de Aspose.
 
 ## Recursos
 

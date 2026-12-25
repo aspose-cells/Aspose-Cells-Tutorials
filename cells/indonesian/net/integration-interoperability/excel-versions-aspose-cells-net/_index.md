@@ -148,16 +148,21 @@ Anda telah mempelajari cara mengambil informasi versi dari file Excel secara efi
 Siap untuk mengambil langkah berikutnya? Terapkan solusi ini dalam proyek Anda dan jelajahi [Aspose dokumentáció](https://reference.aspose.com/cells/net/).
 
 ## GYIK szekció
-1. **Format apa yang didukung Aspose.Cells untuk pengambilan versi?**
-   - Format XLS dan XLSX.
-2. **Dapatkah saya menggunakan fitur ini dalam aplikasi web?**
-   - Ya, dapat diintegrasikan ke dalam aplikasi ASP.NET untuk mengelola file Excel secara daring.
-3. **Apakah saya memerlukan lisensi untuk penggunaan produksi?**
-   - Lisensi yang valid diperlukan untuk fungsionalitas penuh di lingkungan produksi.
-4. **Bagaimana jika informasi versi hilang dari file Excel?**
-   - `BuiltInDocumentProperties.Version` mungkin mengembalikan nilai null atau default.
-5. **Bagaimana saya dapat menangani lokal yang berbeda dalam string versi?**
-   - Gunakan fitur globalisasi .NET untuk memformat dan menginterpretasikan nomor versi dengan tepat.
+
+**Format apa yang didukung Aspose.Cells untuk pengambilan versi?**  
+Format XLS dan XLSX.
+
+**Dapatkah saya menggunakan fitur ini dalam aplikasi web?**  
+Ya, dapat diintegrasikan ke dalam aplikasi ASP.NET untuk mengelola file Excel secara daring.
+
+**Apakah saya memerlukan lisensi untuk penggunaan produksi?**  
+Lisensi yang valid diperlukan untuk fungsionalitas penuh di lingkungan produksi.
+
+**Bagaimana jika informasi versi hilang dari file Excel?**  
+`BuiltInDocumentProperties.Version` mungkin mengembalikan nilai null atau default.
+
+**Bagaimana saya dapat menangani lokal yang berbeda dalam string versi?**  
+Gunakan fitur globalisasi .NET untuk memformat dan menginterpretasikan nomor versi dengan tepat.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

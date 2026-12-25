@@ -153,16 +153,20 @@ Nous vous encourageons à essayer d'intégrer ces solutions à vos projets ! Po
 
 ## Section FAQ
 
-1. **Comment configurer Aspose.Cells pour Java à l'aide d'autres outils de construction ?**
-   - Vous pouvez utiliser Ivy ou télécharger manuellement le JAR et l'ajouter au classpath de votre projet.
-2. **Puis-je rechercher des formules dans plusieurs feuilles de calcul à la fois ?**
-   - Oui, parcourez toutes les feuilles de calcul et appliquez l'opération de recherche sur chacune d'elles.
-3. **Que faire si la syntaxe de la formule est incorrecte dans mon fichier Excel ?**
-   - Assurez-vous que vos fichiers Excel sont sans erreur avant d’exécuter le code pour éviter des résultats inattendus.
-4. **Comment gérer efficacement de grands ensembles de données avec Aspose.Cells ?**
-   - Utilisez les API de streaming et optimisez les techniques de chargement des classeurs.
-5. **Est-il possible de trouver des formules dans plusieurs classeurs ?**
-   - Oui, parcourez votre collection de classeurs de la même manière que vous traitez les feuilles de calcul.
+**Comment configurer Aspose.Cells pour Java à l'aide d'autres outils de construction ?**  
+Vous pouvez utiliser Ivy ou télécharger manuellement le JAR et l'ajouter au classpath de votre projet.
+
+**Puis-je rechercher des formules dans plusieurs feuilles de calcul à la fois ?**  
+Oui, parcourez toutes les feuilles de calcul et appliquez l'opération de recherche sur chacune d'elles.
+
+**Que faire si la syntaxe de la formule est incorrecte dans mon fichier Excel ?**  
+Assurez-vous que vos fichiers Excel sont sans erreur avant d’exécuter le code pour éviter des résultats inattendus.
+
+**Comment gérer efficacement de grands ensembles de données avec Aspose.Cells ?**  
+Utilisez les API de streaming et optimisez les techniques de chargement des classeurs.
+
+**Est-il possible de trouver des formules dans plusieurs classeurs ?**  
+Oui, parcourez votre collection de classeurs de la même manière que vous traitez les feuilles de calcul.
 
 ## Ressources
 - [Documentation Java d'Aspose.Cells](https://reference.aspose.com/cells/java/)

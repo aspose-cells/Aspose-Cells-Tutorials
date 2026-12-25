@@ -170,16 +170,21 @@ public class GetSetThemeColors {
 下一步包括尝试 Aspose.Cells 的其他功能，或将这些更改集成到您现有的项目中。您可以考虑探索图表操作或公式计算等其他功能。
 
 ## 常见问题解答部分
-1. **哪些版本的 Java 与 Aspose.Cells 兼容？**
-   - Aspose.Cells for Java 与 JDK 8 及更高版本兼容。
-2. **如何获得 Aspose.Cells 的临时许可证？**
-   - 申请临时执照 [这里](https://purchase。aspose.com/temporary-license/).
-3. **可以同时在多张工作表中更改主题颜色吗？**
-   - 是的，通过遍历每个工作表并应用更改。
-4. **以编程方式修改 Excel 文件时有哪些常见问题？**
-   - 常见问题包括工作簿未正确保存时的文件损坏或大文件的内存错误。
-5. **有没有办法在保存文档之前预览主题变化？**
-   - 虽然 Aspose.Cells 不提供直接预览功能，但您可以保存 Excel 文件的临时版本以用于测试目的。
+
+**哪些版本的 Java 与 Aspose.Cells 兼容？**  
+Aspose.Cells for Java 与 JDK 8 及更高版本兼容。
+
+**如何获得 Aspose.Cells 的临时许可证？**  
+申请临时执照 [这里](https://purchase。aspose.com/temporary-license/).
+
+**可以同时在多张工作表中更改主题颜色吗？**  
+是的，通过遍历每个工作表并应用更改。
+
+**以编程方式修改 Excel 文件时有哪些常见问题？**  
+常见问题包括工作簿未正确保存时的文件损坏或大文件的内存错误。
+
+**有没有办法在保存文档之前预览主题变化？**  
+虽然 Aspose.Cells 不提供直接预览功能，但您可以保存 Excel 文件的临时版本以用于测试目的。
 
 ## 资源
 - [Aspose.Cells文档](https://reference.aspose.com/cells/java/)

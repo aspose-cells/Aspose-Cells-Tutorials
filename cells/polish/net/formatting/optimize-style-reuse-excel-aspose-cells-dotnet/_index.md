@@ -136,20 +136,20 @@ Gotowy, aby przenieść swój styl Excela na wyższy poziom? Wdróż te techniki
 
 ## Sekcja FAQ
 
-1. **Czy mogę używać Aspose.Cells bez zakupu licencji?**  
-   Tak, możesz zacząć od bezpłatnego okresu próbnego lub poprosić o tymczasową licencję w celach ewaluacyjnych.
-   
-2. **Jak ponowne wykorzystanie stylów wpływa na wydajność pliku?**  
-   Ponowne wykorzystywanie stylów ogranicza redundancję i skraca czas ładowania dzięki minimalizacji wykorzystania zasobów.
+**Czy mogę używać Aspose.Cells bez zakupu licencji?**  
+Tak, możesz zacząć od bezpłatnego okresu próbnego lub poprosić o tymczasową licencję w celach ewaluacyjnych.
 
-3. **Jakie są najczęstsze problemy przy stosowaniu stylów?**  
-   Upewnij się, że odwołania do komórek są prawidłowe i sprawdź, czy `Style` obiekt jest poprawnie skonfigurowany przed zastosowaniem.
+**Jak ponowne wykorzystanie stylów wpływa na wydajność pliku?**  
+Ponowne wykorzystywanie stylów ogranicza redundancję i skraca czas ładowania dzięki minimalizacji wykorzystania zasobów.
 
-4. **Czy mogę stosować style do wielu arkuszy kalkulacyjnych jednocześnie?**  
-   Tak, przejrzyj każdy arkusz kalkulacyjny i zastosuj style w razie potrzeby, aby zachować spójność między dokumentami.
+**Jakie są najczęstsze problemy przy stosowaniu stylów?**  
+Upewnij się, że odwołania do komórek są prawidłowe i sprawdź, czy `Style` obiekt jest poprawnie skonfigurowany przed zastosowaniem.
 
-5. **Czy można przywrócić zastosowane style?**  
-   Możesz usunąć lub zastąpić style, stosując nowe konfiguracje do wybranych komórek.
+**Czy mogę stosować style do wielu arkuszy kalkulacyjnych jednocześnie?**  
+Tak, przejrzyj każdy arkusz kalkulacyjny i zastosuj style w razie potrzeby, aby zachować spójność między dokumentami.
+
+**Czy można przywrócić zastosowane style?**  
+Możesz usunąć lub zastąpić style, stosując nowe konfiguracje do wybranych komórek.
 
 ## Zasoby
 

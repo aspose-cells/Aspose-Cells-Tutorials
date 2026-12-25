@@ -125,16 +125,21 @@ Em seguida, explore outras opções de personalização de gráficos fornecidas 
 Pronto para experimentar? Mergulhe no [Documentação Aspose](https://reference.aspose.com/cells/net/) para obter informações mais detalhadas!
 
 ## Seção de perguntas frequentes
-1. **O que é Aspose.Cells para .NET?**
-   - Uma biblioteca que permite a manipulação de arquivos do Excel em aplicativos .NET, fornecendo recursos como criação de gráficos e inserção de imagens.
-2. **Posso adicionar várias imagens a um único gráfico?**
-   - Sim, itere sobre o `chart.Shapes` coleção para adicionar quantas imagens forem necessárias.
-3. **Como lidar com imagens grandes de forma eficiente?**
-   - Otimize suas imagens antes de adicioná-las e gerencie os recursos de fluxo de forma eficaz para evitar vazamentos de memória.
-4. **O Aspose.Cells é compatível com todas as versões do .NET?**
-   - Ele suporta vários frameworks .NET; verifique o [documentação](https://reference.aspose.com/cells/net/) para detalhes específicos de compatibilidade.
-5. **Quais são alguns problemas comuns ao adicionar imagens?**
-   - As armadilhas comuns incluem referências de caminho incorretas e vazamentos de memória por não fechar fluxos corretamente.
+
+**O que é Aspose.Cells para .NET?**  
+Uma biblioteca que permite a manipulação de arquivos do Excel em aplicativos .NET, fornecendo recursos como criação de gráficos e inserção de imagens.
+
+**Posso adicionar várias imagens a um único gráfico?**  
+Sim, itere sobre o `chart.Shapes` coleção para adicionar quantas imagens forem necessárias.
+
+**Como lidar com imagens grandes de forma eficiente?**  
+Otimize suas imagens antes de adicioná-las e gerencie os recursos de fluxo de forma eficaz para evitar vazamentos de memória.
+
+**O Aspose.Cells é compatível com todas as versões do .NET?**  
+Ele suporta vários frameworks .NET; verifique o [documentação](https://reference.aspose.com/cells/net/) para detalhes específicos de compatibilidade.
+
+**Quais são alguns problemas comuns ao adicionar imagens?**  
+As armadilhas comuns incluem referências de caminho incorretas e vazamentos de memória por não fechar fluxos corretamente.
 
 ## Recursos
 - **Documentação:** [Referência Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

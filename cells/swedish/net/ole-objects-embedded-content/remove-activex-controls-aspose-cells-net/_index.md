@@ -130,16 +130,21 @@ Att följa bästa praxis för .NET säkerställer smidig prestanda och effektivt
 Genom att följa den här guiden har du lärt dig hur du effektivt tar bort ActiveX-kontroller från Excel-arbetsböcker med hjälp av Aspose.Cells för .NET. Den här funktionen kan avsevärt förenkla ditt arbetsflöde när du hanterar komplexa kalkylblad. För att ytterligare förbättra dina kunskaper kan du utforska fler funktioner i Aspose.Cells-biblioteket och integrera dem i dina projekt.
 
 ## FAQ-sektion
-1. **Vad är en ActiveX-kontroll?**
-   - En ActiveX-kontroll är en programvarukomponent som används för att lägga till interaktiva element som knappar eller kombinationsrutor i Excel-filer.
-2. **Kan jag använda Aspose.Cells med .NET Core?**
-   - Ja, Aspose.Cells för .NET stöder .NET Core och senare versioner.
-3. **Kostar det något att använda Aspose.Cells?**
-   - En gratis provperiod är tillgänglig, men långvarig användning kräver köp av licens eller anskaffning av en tillfällig.
-4. **Hur hanterar jag fel när jag tar bort ActiveX-kontroller?**
-   - Använd try-catch-block för att hantera undantag och logga fel på ett smidigt sätt för felsökning.
-5. **Kan jag ta bort flera ActiveX-kontroller samtidigt?**
-   - Ja, iterera igenom `Shapes` insamling och tillämpa borttagningslogik efter behov.
+
+**Vad är en ActiveX-kontroll?**  
+En ActiveX-kontroll är en programvarukomponent som används för att lägga till interaktiva element som knappar eller kombinationsrutor i Excel-filer.
+
+**Kan jag använda Aspose.Cells med .NET Core?**  
+Ja, Aspose.Cells för .NET stöder .NET Core och senare versioner.
+
+**Kostar det något att använda Aspose.Cells?**  
+En gratis provperiod är tillgänglig, men långvarig användning kräver köp av licens eller anskaffning av en tillfällig.
+
+**Hur hanterar jag fel när jag tar bort ActiveX-kontroller?**  
+Använd try-catch-block för att hantera undantag och logga fel på ett smidigt sätt för felsökning.
+
+**Kan jag ta bort flera ActiveX-kontroller samtidigt?**  
+Ja, iterera igenom `Shapes` insamling och tillämpa borttagningslogik efter behov.
 
 ## Resurser
 - [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/)

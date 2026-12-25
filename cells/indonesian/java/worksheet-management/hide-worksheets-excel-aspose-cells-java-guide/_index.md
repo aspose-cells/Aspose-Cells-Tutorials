@@ -120,16 +120,21 @@ Anda kini telah mempelajari cara menyembunyikan lembar kerja dalam file Excel me
 - Jelajahi dokumentasi Aspose.Cells untuk membuka lebih banyak potensi.
 
 ## GYIK szekció
-1. **Bagaimana cara menginstal Aspose.Cells untuk Java?**
-   - Gunakan Maven atau Gradle untuk menambahkan dependensi, atau unduh file JAR dari [Aspose letöltések](https://releases.aspose.com/cells/java/).
-2. **Elrejthetek több munkalapot egyszerre?**
-   - Ya, ulangi melalui `WorksheetCollection` dan terapkan `setVisible(false)` untuk masing-masing.
-3. **Dalam format apa saya dapat menyimpan buku kerja saya?**
-   - Aspose.Cells mendukung berbagai format seperti XLSX, PDF, CSV, dll.
-4. **Apakah saya memerlukan lisensi untuk semua fitur?**
-   - Uji coba gratis atau lisensi sementara memungkinkan akses ke sebagian besar fungsi; namun, beberapa fitur lanjutan memerlukan lisensi berbayar.
-5. **Bagaimana saya dapat memecahkan masalah saat memuat buku kerja?**
-   - Pastikan jalur berkas sudah benar dan dapat diakses. Periksa izin baca pada sistem Anda.
+
+**Bagaimana cara menginstal Aspose.Cells untuk Java?**  
+Gunakan Maven atau Gradle untuk menambahkan dependensi, atau unduh file JAR dari [Aspose letöltések](https://releases.aspose.com/cells/java/).
+
+**Elrejthetek több munkalapot egyszerre?**  
+Ya, ulangi melalui `WorksheetCollection` dan terapkan `setVisible(false)` untuk masing-masing.
+
+**Dalam format apa saya dapat menyimpan buku kerja saya?**  
+Aspose.Cells mendukung berbagai format seperti XLSX, PDF, CSV, dll.
+
+**Apakah saya memerlukan lisensi untuk semua fitur?**  
+Uji coba gratis atau lisensi sementara memungkinkan akses ke sebagian besar fungsi; namun, beberapa fitur lanjutan memerlukan lisensi berbayar.
+
+**Bagaimana saya dapat memecahkan masalah saat memuat buku kerja?**  
+Pastikan jalur berkas sudah benar dan dapat diakses. Periksa izin baca pada sistem Anda.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

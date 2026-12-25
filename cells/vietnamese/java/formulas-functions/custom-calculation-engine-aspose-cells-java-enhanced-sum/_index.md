@@ -187,20 +187,20 @@ Bước tiếp theo, hãy cân nhắc khám phá các tính năng nâng cao hơn
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Cells Java là gì?**
-   - Aspose.Cells for Java là một thư viện cho phép bạn làm việc theo chương trình với các tệp Excel trong các ứng dụng Java.
+**Aspose.Cells Java là gì?**  
+Aspose.Cells for Java là một thư viện cho phép bạn làm việc theo chương trình với các tệp Excel trong các ứng dụng Java.
 
-2. **Làm thế nào để thiết lập thư viện Aspose.Cells?**
-   - Thiết lập bằng Maven hoặc Gradle bằng cách thêm phụ thuộc thích hợp vào tệp cấu hình dự án của bạn.
+**Làm thế nào để thiết lập thư viện Aspose.Cells?**  
+Thiết lập bằng Maven hoặc Gradle bằng cách thêm phụ thuộc thích hợp vào tệp cấu hình dự án của bạn.
 
-3. **Tôi có thể sửa đổi các hàm khác ngoài hàm SUM không?**
-   - Vâng, bạn có thể mở rộng `AbstractCalculationEngine` để tùy chỉnh bất kỳ chức năng nào được Excel hỗ trợ.
+**Tôi có thể sửa đổi các hàm khác ngoài hàm SUM không?**  
+Vâng, bạn có thể mở rộng `AbstractCalculationEngine` để tùy chỉnh bất kỳ chức năng nào được Excel hỗ trợ.
 
-4. **Một số vấn đề thường gặp với công cụ tùy chỉnh là gì?**
-   - Các vấn đề thường gặp bao gồm ghi đè phương thức không chính xác và sự cố tương thích do phiên bản thư viện lỗi thời.
+**Một số vấn đề thường gặp với công cụ tùy chỉnh là gì?**  
+Các vấn đề thường gặp bao gồm ghi đè phương thức không chính xác và sự cố tương thích do phiên bản thư viện lỗi thời.
 
-5. **Tôi có thể tìm thêm thông tin về Aspose.Cells cho Java ở đâu?**
-   - Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/cells/java/) để biết hướng dẫn chi tiết và tài liệu tham khảo API.
+**Tôi có thể tìm thêm thông tin về Aspose.Cells cho Java ở đâu?**  
+Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/cells/java/) để biết hướng dẫn chi tiết và tài liệu tham khảo API.
 
 ## Tài nguyên
 

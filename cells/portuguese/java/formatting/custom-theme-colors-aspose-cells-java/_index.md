@@ -110,16 +110,22 @@ Ao trabalhar com Aspose.Cells em Java, considere o seguinte para um desempenho i
 Neste tutorial, você aprendeu a implementar cores de tema personalizadas no Aspose.Cells com Java. Seguindo esses passos, você poderá criar relatórios do Excel visualmente atraentes e personalizados de acordo com suas necessidades. Para explorar mais a fundo, considere experimentar diferentes combinações de cores ou integrar o Aspose.Cells a fluxos de trabalho maiores de processamento de dados.
 **Próximos passos:** Explorar o [Documentação Aspose](https://reference.aspose.com/cells/java/) para recursos e funcionalidades mais avançados do Aspose.Cells.
 ## Seção de perguntas frequentes
-1. **Como configuro o Aspose.Cells para um novo projeto?**
-   - Use Maven ou Gradle para incluir a dependência e, em seguida, inicialize seu `Workbook` objeto conforme mostrado neste tutorial.
-2. **Posso usar temas personalizados em várias pastas de trabalho?**
-   - Sim, uma vez definido, você pode aplicar uma matriz de tema personalizada a qualquer instância de pasta de trabalho.
-3. **que devo fazer se minhas cores não aparecerem corretamente?**
-   - Certifique-se de que as atribuições de cores correspondam às posições dos elementos temáticos, conforme especificado pela documentação do Aspose.Cells.
-4. **Existe um limite para o número de temas personalizados que posso definir?**
-   - Embora você possa criar vários temas, gerenciá-los eficientemente em seu aplicativo é crucial para o desempenho.
-5. **Onde posso encontrar mais recursos ou suporte, se necessário?**
-   - Visita [Suporte Aspose](https://forum.aspose.com/c/cells/9) para obter assistência e recursos adicionais, como documentação e fóruns da comunidade.
+
+**Como configuro o Aspose.Cells para um novo projeto?**  
+Use Maven ou Gradle para incluir a dependência e, em seguida, inicialize seu `Workbook` objeto conforme mostrado neste tutorial.
+
+**Posso usar temas personalizados em várias pastas de trabalho?**  
+Sim, uma vez definido, você pode aplicar uma matriz de tema personalizada a qualquer instância de pasta de trabalho.
+
+**que devo fazer se minhas cores não aparecerem corretamente?**  
+Certifique-se de que as atribuições de cores correspondam às posições dos elementos temáticos, conforme especificado pela documentação do Aspose.Cells.
+
+**Existe um limite para o número de temas personalizados que posso definir?**  
+Embora você possa criar vários temas, gerenciá-los eficientemente em seu aplicativo é crucial para o desempenho.
+
+**Onde posso encontrar mais recursos ou suporte, se necessário?**  
+Visita [Suporte Aspose](https://forum.aspose.com/c/cells/9) para obter assistência e recursos adicionais, como documentação e fóruns da comunidade.
+
 ## Recursos
 - Documentação: [Referência Java Aspose.Cells](https://reference.aspose.com/cells/java/)
 - Baixe o Aspose.Cells: [Página de Lançamentos](https://releases.aspose.com/cells/java/)

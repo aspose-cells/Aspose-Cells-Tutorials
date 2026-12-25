@@ -169,16 +169,21 @@ System.out.println("CheckIfValidationInCellDropDown completed successfully");
 **号召性用语：** 在您的下一个项目中实施这些解决方案，看看它在高效管理 Excel 文件方面带来的不同！
 
 ## 常见问题解答部分
-1. **什么是 Aspose.Cells for Java？**
-   - 一个强大的库，用于以编程方式操作 Excel 文件，支持创建、编辑和验证 Excel 文档等各种功能。
-2. **如何为我的项目安装 Aspose.Cells？**
-   - 使用 Maven 或 Gradle（如上所示）将 Aspose.Cells 添加为项目配置文件中的依赖项。
-3. **我可以在不购买许可证的情况下使用 Aspose.Cells 吗？**
-   - 是的，您可以免费试用，但在您获得临时或购买许可证之前，某些功能可能会受到限制。
-4. **在 Excel 文件中使用下拉验证的主要好处是什么？**
-   - 下拉菜单通过将输入限制为预定义的选项来帮助确保一致且准确的数据输入。
-5. **如何解决验证下拉菜单时出现的问题？**
-   - 检查文件路径、工作表名称和单元格引用的正确性；请参阅 Aspose.Cells 文档以获取高级故障排除提示。
+
+**什么是 Aspose.Cells for Java？**  
+一个强大的库，用于以编程方式操作 Excel 文件，支持创建、编辑和验证 Excel 文档等各种功能。
+
+**如何为我的项目安装 Aspose.Cells？**  
+使用 Maven 或 Gradle（如上所示）将 Aspose.Cells 添加为项目配置文件中的依赖项。
+
+**我可以在不购买许可证的情况下使用 Aspose.Cells 吗？**  
+是的，您可以免费试用，但在您获得临时或购买许可证之前，某些功能可能会受到限制。
+
+**在 Excel 文件中使用下拉验证的主要好处是什么？**  
+下拉菜单通过将输入限制为预定义的选项来帮助确保一致且准确的数据输入。
+
+**如何解决验证下拉菜单时出现的问题？**  
+检查文件路径、工作表名称和单元格引用的正确性；请参阅 Aspose.Cells 文档以获取高级故障排除提示。
 
 ## 资源
 - [Aspose.Cells Java文档](https://reference.aspose.com/cells/java/)

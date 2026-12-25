@@ -187,20 +187,20 @@ In this tutorial, we've covered the creation and usage of union ranges in Excel 
 
 ## FAQ Section
 
-1. **What is a union range in Excel?**
-   - A union range allows you to treat multiple non-contiguous cell ranges as one, simplifying data manipulation tasks across different columns.
+**What is a union range in Excel?**  
+A union range allows you to treat multiple non-contiguous cell ranges as one, simplifying data manipulation tasks across different columns.
 
-2. **How do I install Aspose.Cells for .NET?**
-   - Use the provided installation commands via .NET CLI or NuGet Package Manager Console.
+**How do I install Aspose.Cells for .NET?**  
+Use the provided installation commands via .NET CLI or NuGet Package Manager Console.
 
-3. **Can I use Aspose.Cells with large datasets?**
-   - Yes, but consider processing in chunks to manage memory usage effectively.
+**Can I use Aspose.Cells with large datasets?**  
+Yes, but consider processing in chunks to manage memory usage effectively.
 
-4. **What if my union range spans multiple sheets?**
-   - Currently, union ranges are limited to cells within the same worksheet. For multi-sheet operations, consider alternative strategies or manual methods.
+**What if my union range spans multiple sheets?**  
+Currently, union ranges are limited to cells within the same worksheet. For multi-sheet operations, consider alternative strategies or manual methods.
 
-5. **Is there a limit on the number of ranges I can include in a union?**
-   - While Aspose.Cells does not explicitly limit the number of ranges, performance may degrade with an excessive number of large and complex unions.
+**Is there a limit on the number of ranges I can include in a union?**  
+While Aspose.Cells does not explicitly limit the number of ranges, performance may degrade with an excessive number of large and complex unions.
 
 ## Resources
 

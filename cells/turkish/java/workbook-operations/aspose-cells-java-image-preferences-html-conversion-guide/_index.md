@@ -134,17 +134,22 @@ Bu kılavuzu takip ederek, Aspose.Cells for Java kullanarak Excel dosyalarını 
 Daha detaylı araştırma için Aspose.Cells tarafından sağlanan diğer dönüştürme seçeneklerini incelemeyi veya PDF'ler ve elektronik tablolar üzerindeki yeteneklerini keşfetmeyi düşünebilirsiniz.
 
 ## SSS Bölümü
-1. **Excel'i HTML'e dönüştürürken karşılaşılan yaygın sorunlar nelerdir?**
-   - Tüm dosya yollarının doğru olduğundan emin olun.
-   - Görüntüler için Base64 kodlamasının etkinleştirildiğini doğrulayın.
-2. **Bu yöntemi büyük veri kümeleri için kullanabilir miyim?**
-   - Evet, ancak bellek kullanımını ve işlem sürelerini optimize etmeyi göz önünde bulundurun.
-3. **Grafikleri HTML çıktısına resim olarak nasıl gömerim?**
-   - Kullanmak `setExportImagesAsBase64(true)` Grafiklerin doğru şekilde yerleştirildiğinden emin olmak için.
-4. **Dönüştürdüğüm HTML tarayıcılarda düzgün görüntülenmezse ne olur?**
-   - HtmlSaveOptions ayarlarınızın tarayıcınızın gereksinimleriyle uyumlu olduğundan emin olun.
-5. **Çıktı HTML'indeki resimlerin görünümünü özelleştirmenin bir yolu var mı?**
-   - Oluşturulan HTML dosyasında CSS kullanarak stil ve düzen ayarlamaları yaparak özelleştirin.
+
+**Excel'i HTML'e dönüştürürken karşılaşılan yaygın sorunlar nelerdir?**  
+Tüm dosya yollarının doğru olduğundan emin olun.
+- Görüntüler için Base64 kodlamasının etkinleştirildiğini doğrulayın.
+
+**Bu yöntemi büyük veri kümeleri için kullanabilir miyim?**  
+Evet, ancak bellek kullanımını ve işlem sürelerini optimize etmeyi göz önünde bulundurun.
+
+**Grafikleri HTML çıktısına resim olarak nasıl gömerim?**  
+Kullanmak `setExportImagesAsBase64(true)` Grafiklerin doğru şekilde yerleştirildiğinden emin olmak için.
+
+**Dönüştürdüğüm HTML tarayıcılarda düzgün görüntülenmezse ne olur?**  
+HtmlSaveOptions ayarlarınızın tarayıcınızın gereksinimleriyle uyumlu olduğundan emin olun.
+
+**Çıktı HTML'indeki resimlerin görünümünü özelleştirmenin bir yolu var mı?**  
+Oluşturulan HTML dosyasında CSS kullanarak stil ve düzen ayarlamaları yaparak özelleştirin.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Cells Java Referansı](https://reference.aspose.com/cells/java/)

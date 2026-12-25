@@ -183,20 +183,20 @@ En este tutorial, aprendiste a usar Aspose.Cells para Java para mejorar los grá
 
 ## Sección de preguntas frecuentes (H2)
 
-1. **¿Cómo instalo Aspose.Cells para Java?** 
-   Siga las instrucciones de Maven o Gradle proporcionadas en la sección de configuración para agregarlo como una dependencia.
+**¿Cómo instalo Aspose.Cells para Java?**  
+Siga las instrucciones de Maven o Gradle proporcionadas en la sección de configuración para agregarlo como una dependencia.
 
-2. **¿Puedo utilizar Aspose.Cells sin comprar una licencia inmediatamente?**
-   Sí, puede descargar una prueba gratuita y obtener una licencia temporal desde el sitio web de Aspose.
+**¿Puedo utilizar Aspose.Cells sin comprar una licencia inmediatamente?**  
+Sí, puede descargar una prueba gratuita y obtener una licencia temporal desde el sitio web de Aspose.
 
-3. **¿Cuáles son algunos problemas comunes al configurar títulos de gráficos?**
-   Asegúrese de que el rango de datos esté especificado correctamente y que el objeto de gráfico esté instanciado correctamente.
+**¿Cuáles son algunos problemas comunes al configurar títulos de gráficos?**  
+Asegúrese de que el rango de datos esté especificado correctamente y que el objeto de gráfico esté instanciado correctamente.
 
-4. **¿Cómo personalizo los títulos de los ejes en mis gráficos?**
-   Usar `getCategoryAxis()` y `getValueAxis()` Métodos para acceder y establecer títulos para ambos ejes.
+**¿Cómo personalizo los títulos de los ejes en mis gráficos?**  
+Usar `getCategoryAxis()` y `getValueAxis()` Métodos para acceder y establecer títulos para ambos ejes.
 
-5. **¿Es posible cambiar los colores de las series dinámicamente según las condiciones?**
-   Sí, puedes usar lógica condicional dentro de tu código Java para establecer colores de series mediante programación.
+**¿Es posible cambiar los colores de las series dinámicamente según las condiciones?**  
+Sí, puedes usar lógica condicional dentro de tu código Java para establecer colores de series mediante programación.
 
 ## Recursos
 - **Documentación**: [API de Java de Aspose.Cells](https://reference.aspose.com/cells/java/)

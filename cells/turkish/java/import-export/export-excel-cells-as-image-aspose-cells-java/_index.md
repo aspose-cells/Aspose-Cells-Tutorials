@@ -177,20 +177,20 @@ Daha fazla keşif için Aspose.Cells'in zengin özellik setini daha derinlemesin
 
 ## SSS Bölümü
 
-1. **Java için Aspose.Cells'i nasıl yüklerim?**
-   - Bu kılavuzda gösterildiği gibi Maven veya Gradle aracılığıyla bağımlılığı ekleyin.
+**Java için Aspose.Cells'i nasıl yüklerim?**  
+Bu kılavuzda gösterildiği gibi Maven veya Gradle aracılığıyla bağımlılığı ekleyin.
 
-2. **JPEG dışındaki formatlara da aktarabilir miyim?**
-   - Evet, değiştir `setImageType()` Aspose.Cells tarafından desteklenen PNG veya BMP gibi formatlarla.
+**JPEG dışındaki formatlara da aktarabilir miyim?**  
+Evet, değiştir `setImageType()` Aspose.Cells tarafından desteklenen PNG veya BMP gibi formatlarla.
 
-3. **Baskı alanım görselin boyutuyla uyuşmuyorsa ne yapmalıyım?**
-   - Belirlediğiniz aralık ve kenar boşluklarının doğru olduğundan emin olun; istenilen çıktıyı elde etmek için gerektiği gibi ayarlayın.
+**Baskı alanım görselin boyutuyla uyuşmuyorsa ne yapmalıyım?**  
+Belirlediğiniz aralık ve kenar boşluklarının doğru olduğundan emin olun; istenilen çıktıyı elde etmek için gerektiği gibi ayarlayın.
 
-4. **Ücretsiz deneme lisansını nasıl alabilirim?**
-   - Ziyaret etmek [Aspose Ücretsiz Deneme](https://releases.aspose.com/cells/java/) sınırsız erişime başlamak için.
+**Ücretsiz deneme lisansını nasıl alabilirim?**  
+Ziyaret etmek [Aspose Ücretsiz Deneme](https://releases.aspose.com/cells/java/) sınırsız erişime başlamak için.
 
-5. **Aspose.Cells özellikleri hakkında daha fazla dokümanı nerede bulabilirim?**
-   - Kapsamlı keşfedin [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/java/).
+**Aspose.Cells özellikleri hakkında daha fazla dokümanı nerede bulabilirim?**  
+Kapsamlı keşfedin [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/java/).
 
 ## Kaynaklar
 

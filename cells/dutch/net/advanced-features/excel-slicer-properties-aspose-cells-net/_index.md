@@ -174,20 +174,20 @@ In deze tutorial heb je geleerd hoe je de eigenschappen van Excel-slicers kunt o
 
 ## FAQ-sectie
 
-1. **Wat is het verschil tussen vrij zwevende en vaste slicers?**
-   - Vrij zwevende slicers kunnen binnen het werkblad worden verplaatst, terwijl vaste slicers aan specifieke cellen verankerd blijven.
+**Wat is het verschil tussen vrij zwevende en vaste slicers?**  
+Vrij zwevende slicers kunnen binnen het werkblad worden verplaatst, terwijl vaste slicers aan specifieke cellen verankerd blijven.
 
-2. **Kan ik slicers gebruiken in Excel-bestanden zonder tabellen?**
-   - Slicers zijn meestal gekoppeld aan tabellen of draaitabellen. Mogelijk moet u uw gegevens eerst naar een tabelformaat converteren.
+**Kan ik slicers gebruiken in Excel-bestanden zonder tabellen?**  
+Slicers zijn meestal gekoppeld aan tabellen of draaitabellen. Mogelijk moet u uw gegevens eerst naar een tabelformaat converteren.
 
-3. **Hoe verkrijg ik een tijdelijke licentie voor Aspose.Cells?**
-   - Bezoek [Aspose's tijdelijke licentiepagina](https://purchase.aspose.com/temporary-license/) en volg de instructies.
+**Hoe verkrijg ik een tijdelijke licentie voor Aspose.Cells?**  
+Bezoek [Aspose's tijdelijke licentiepagina](https://purchase.aspose.com/temporary-license/) en volg de instructies.
 
-4. **Wat zijn enkele veelvoorkomende fouten bij het programmatisch toevoegen van slicers?**
-   - Zorg ervoor dat uw Excel-bestand geldige tabellen of draaitabellen bevat. Onjuiste tabelverwijzingen kunnen leiden tot runtime-uitzonderingen.
+**Wat zijn enkele veelvoorkomende fouten bij het programmatisch toevoegen van slicers?**  
+Zorg ervoor dat uw Excel-bestand geldige tabellen of draaitabellen bevat. Onjuiste tabelverwijzingen kunnen leiden tot runtime-uitzonderingen.
 
-5. **Kan ik slicerstijlen programmatisch wijzigen?**
-   - Ja, met Aspose.Cells kunt u slicerstijlen aanpassen met behulp van verschillende eigenschappen en methoden.
+**Kan ik slicerstijlen programmatisch wijzigen?**  
+Ja, met Aspose.Cells kunt u slicerstijlen aanpassen met behulp van verschillende eigenschappen en methoden.
 
 ## Bronnen
 - [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/)

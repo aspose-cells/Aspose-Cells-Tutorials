@@ -135,20 +135,20 @@ Nous vous encourageons à mettre en œuvre ces stratégies et à constater la di
 
 ## Section FAQ
 
-1. **Qu'est-ce que `OutOfMemoryException`?** 
-   Une erreur qui se produit lorsqu'un programme manque de mémoire système disponible pendant le chargement ou le traitement des données.
+**Qu'est-ce que `OutOfMemoryException`?**  
+Une erreur qui se produit lorsqu'un programme manque de mémoire système disponible pendant le chargement ou le traitement des données.
 
-2. **Comment Aspose.Cells aide-t-il à résoudre ce problème ?**
-   En configurant les paramètres de mémoire, il optimise la façon dont la mémoire est utilisée pendant les opérations sur les fichiers.
+**Comment Aspose.Cells aide-t-il à résoudre ce problème ?**  
+En configurant les paramètres de mémoire, il optimise la façon dont la mémoire est utilisée pendant les opérations sur les fichiers.
 
-3. **Puis-je utiliser Aspose.Cells gratuitement ?**
-   Oui, un essai gratuit est disponible [ici](https://releases.aspose.com/cells/net/).
+**Puis-je utiliser Aspose.Cells gratuitement ?**  
+Oui, un essai gratuit est disponible [ici](https://releases.aspose.com/cells/net/).
 
-4. **Que dois-je faire si je rencontre toujours des problèmes de mémoire après avoir configuré `MemoryPreference`?**
-   Vérifiez la disponibilité de la RAM de votre système et envisagez de traiter les données en blocs plus petits.
+**Que dois-je faire si je rencontre toujours des problèmes de mémoire après avoir configuré `MemoryPreference`?**  
+Vérifiez la disponibilité de la RAM de votre système et envisagez de traiter les données en blocs plus petits.
 
-5. **Où puis-je obtenir de l'aide pour Aspose.Cells ?**
-   Rejoignez le [Forum Aspose](https://forum.aspose.com/c/cells/9) pour poser des questions et partager des idées avec d'autres utilisateurs.
+**Où puis-je obtenir de l'aide pour Aspose.Cells ?**  
+Rejoignez le [Forum Aspose](https://forum.aspose.com/c/cells/9) pour poser des questions et partager des idées avec d'autres utilisateurs.
 
 ## Ressources
 - **Documentation**: Explorez les guides sur [Documentation Aspose](https://reference.aspose.com/cells/net/)

@@ -149,16 +149,20 @@ Experimentieren Sie mit anderen Stileigenschaften und erkunden Sie Integrationsm
 
 ## FAQ-Bereich
 
-1. **Was ist ein Anführungszeichenpräfix in Tabellenkalkulationen?**
-   - Ein Anführungszeichenpräfix wird verwendet, um Text in Anführungszeichen einzuschließen, was sich darauf auswirkt, wie Daten von Anwendungen wie Excel interpretiert werden.
-2. **Kann ich mit Aspose.Cells mehrere Stile gleichzeitig anwenden?**
-   - Ja, verwenden `StyleFlag` um zu steuern, welche Stileigenschaften bei Aktualisierungen angewendet werden.
-3. **Wie verwalte ich den Speicher, wenn ich in .NET mit großen Tabellen arbeite?**
-   - Entsorgen Sie Arbeitsmappen- und Arbeitsblattobjekte nach der Verwendung ordnungsgemäß, um Ressourcen freizugeben.
-4. **Wo finde ich weitere Beispiele zur Verwendung von Aspose.Cells für erweiterte Formatierung?**
-   - Der [Aspose-Dokumentation](https://reference.aspose.com/cells/net/) bietet umfangreiche Anleitungen und Codebeispiele.
-5. **Welche Vorteile bietet die Verwendung einer temporären Lizenz für Aspose.Cells?**
-   - Mit einer temporären Lizenz können Sie alle Funktionen ohne Einschränkungen testen und sich so leichter für einen Kauf entscheiden.
+**Was ist ein Anführungszeichenpräfix in Tabellenkalkulationen?**  
+Ein Anführungszeichenpräfix wird verwendet, um Text in Anführungszeichen einzuschließen, was sich darauf auswirkt, wie Daten von Anwendungen wie Excel interpretiert werden.
+
+**Kann ich mit Aspose.Cells mehrere Stile gleichzeitig anwenden?**  
+Ja, verwenden `StyleFlag` um zu steuern, welche Stileigenschaften bei Aktualisierungen angewendet werden.
+
+**Wie verwalte ich den Speicher, wenn ich in .NET mit großen Tabellen arbeite?**  
+Entsorgen Sie Arbeitsmappen- und Arbeitsblattobjekte nach der Verwendung ordnungsgemäß, um Ressourcen freizugeben.
+
+**Wo finde ich weitere Beispiele zur Verwendung von Aspose.Cells für erweiterte Formatierung?**  
+Der [Aspose-Dokumentation](https://reference.aspose.com/cells/net/) bietet umfangreiche Anleitungen und Codebeispiele.
+
+**Welche Vorteile bietet die Verwendung einer temporären Lizenz für Aspose.Cells?**  
+Mit einer temporären Lizenz können Sie alle Funktionen ohne Einschränkungen testen und sich so leichter für einen Kauf entscheiden.
 
 ## Ressourcen
 - [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/)

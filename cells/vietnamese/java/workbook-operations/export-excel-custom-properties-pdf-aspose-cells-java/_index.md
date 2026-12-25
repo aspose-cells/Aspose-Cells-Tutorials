@@ -131,20 +131,21 @@ Bạn đã học cách xuất các thuộc tính tùy chỉnh từ tệp Excel s
 **Các bước tiếp theo**:Thử nghiệm các chức năng khác của Aspose.Cells để mở rộng khả năng của ứng dụng Java của bạn.
 
 ## Phần Câu hỏi thường gặp
-1. **Sự khác biệt giữa thuộc tính tùy chỉnh trong Excel và thuộc tính chuẩn là gì?**
-   - Thuộc tính tùy chỉnh là các trường siêu dữ liệu do người dùng xác định được thêm vào để cung cấp thông tin cụ thể, trong khi thuộc tính tiêu chuẩn bao gồm các chi tiết tích hợp như tác giả và tiêu đề.
-   
-2. **Làm thế nào tôi có thể xử lý các tệp Excel lớn bằng Aspose.Cells một cách hiệu quả?**
-   - Sử dụng các kỹ thuật quản lý bộ nhớ như loại bỏ các đối tượng kịp thời để tránh sử dụng bộ nhớ quá mức.
 
-3. **Tôi có thể xuất các thuộc tính tùy chỉnh bằng phiên bản dùng thử của Aspose.Cells không?**
-   - Có, nhưng một số tính năng có thể bị hạn chế nếu không áp dụng tệp giấy phép hợp lệ.
+**Sự khác biệt giữa thuộc tính tùy chỉnh trong Excel và thuộc tính chuẩn là gì?**  
+Thuộc tính tùy chỉnh là các trường siêu dữ liệu do người dùng xác định được thêm vào để cung cấp thông tin cụ thể, trong khi thuộc tính tiêu chuẩn bao gồm các chi tiết tích hợp như tác giả và tiêu đề.
 
-4. **Lợi ích của việc xuất siêu dữ liệu Excel sang PDF là gì?**
-   - Nó cung cấp định dạng không thể chỉnh sửa để chia sẻ và lưu trữ siêu dữ liệu, đảm bảo tính nhất quán trên các nền tảng khác nhau.
+**Làm thế nào tôi có thể xử lý các tệp Excel lớn bằng Aspose.Cells một cách hiệu quả?**  
+Sử dụng các kỹ thuật quản lý bộ nhớ như loại bỏ các đối tượng kịp thời để tránh sử dụng bộ nhớ quá mức.
 
-5. **Có thể tự động hóa quy trình này ở chế độ hàng loạt không?**
-   - Chắc chắn rồi! Bạn có thể viết các bước này bằng Java để xử lý nhiều tệp theo cách lập trình.
+**Tôi có thể xuất các thuộc tính tùy chỉnh bằng phiên bản dùng thử của Aspose.Cells không?**  
+Có, nhưng một số tính năng có thể bị hạn chế nếu không áp dụng tệp giấy phép hợp lệ.
+
+**Lợi ích của việc xuất siêu dữ liệu Excel sang PDF là gì?**  
+Nó cung cấp định dạng không thể chỉnh sửa để chia sẻ và lưu trữ siêu dữ liệu, đảm bảo tính nhất quán trên các nền tảng khác nhau.
+
+**Có thể tự động hóa quy trình này ở chế độ hàng loạt không?**  
+Chắc chắn rồi! Bạn có thể viết các bước này bằng Java để xử lý nhiều tệp theo cách lập trình.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/java/)

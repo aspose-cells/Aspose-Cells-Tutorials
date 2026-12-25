@@ -160,20 +160,20 @@ Denemeye hazır mısınız? Bugün öğrendiklerinizi bir sonraki projenizde uyg
 
 ## SSS Bölümü
 
-1. **Java için Aspose.Cells'i kurmanın en iyi yolu nedir?**
-   - Derleme sürecinize kusursuz entegrasyon için Maven veya Gradle bağımlılıklarını kullanın.
+**Java için Aspose.Cells'i kurmanın en iyi yolu nedir?**  
+Derleme sürecinize kusursuz entegrasyon için Maven veya Gradle bağımlılıklarını kullanın.
 
-2. **İçeriğe göre satır yüksekliklerini dinamik olarak ayarlayabilir miyim?**
-   - Evet, içerik boyutunu analiz ederek satır yüksekliklerini programlı olarak hesaplayabilir ve ayarlayabilirsiniz.
+**İçeriğe göre satır yüksekliklerini dinamik olarak ayarlayabilir miyim?**  
+Evet, içerik boyutunu analiz ederek satır yüksekliklerini programlı olarak hesaplayabilir ve ayarlayabilirsiniz.
 
-3. **Excel dosyam verimli bir şekilde işlenemeyecek kadar büyükse ne yapmalıyım?**
-   - Çalışma kitabı yapısını iyileştirmeyi veya verileri parçalar halinde işlemeyi düşünün.
+**Excel dosyam verimli bir şekilde işlenemeyecek kadar büyükse ne yapmalıyım?**  
+Çalışma kitabı yapısını iyileştirmeyi veya verileri parçalar halinde işlemeyi düşünün.
 
-4. **Aspose.Cells için geçici lisansı nasıl edinebilirim?**
-   - Ziyaret edin [Geçici Lisans sayfası](https://purchase.aspose.com/temporary-license/) web sitelerinde.
+**Aspose.Cells için geçici lisansı nasıl edinebilirim?**  
+Ziyaret edin [Geçici Lisans sayfası](https://purchase.aspose.com/temporary-license/) web sitelerinde.
 
-5. **Java için Aspose.Cells kullanımına ilişkin daha fazla örneği nerede bulabilirim?**
-   - The [Aspose Belgeleri](https://reference.aspose.com/cells/java/) Ayrıntılı kılavuzlar ve kod örnekleri için harika bir kaynaktır.
+**Java için Aspose.Cells kullanımına ilişkin daha fazla örneği nerede bulabilirim?**  
+The [Aspose Belgeleri](https://reference.aspose.com/cells/java/) Ayrıntılı kılavuzlar ve kod örnekleri için harika bir kaynaktır.
 
 ## Kaynaklar
 

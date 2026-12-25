@@ -166,16 +166,21 @@ Ebben az oktatóanyagban megtanultad, hogyan csatlakoztathatsz egy Microsoft Acc
 Készen áll arra, hogy fejlessze adatkezelési képességeit? Hajtsa végre a fent vázolt lépéseket még ma!
 
 ## GYIK szekció
-1. **Hogyan kezelhetem a nagy adathalmazokat, amikor Accessből Excelbe importálok Java használatával?**
-   - Optimalizálja az SQL-lekérdezéseket, és fontolja meg a kötegelt feldolgozást a jobb teljesítmény érdekében.
-2. **Az Aspose.Cells más adatbázistípusokkal is működhet az MS Accessen kívül?**
-   - Igen, JDBC kapcsolatokon keresztül támogatja a különféle adatbázisokat.
-3. **Szükséges kereskedelmi licenc az Aspose.Cells éles használatához?**
-   - Éles környezetekhez kereskedelmi licenc ajánlott a korlátozások eltávolítása érdekében.
-4. **Milyen előnyei vannak az Aspose.Cells használatának a natív Excel könyvtárakkal szemben Java-ban?**
-   - Az Aspose.Cells fejlett funkciókat, jobb teljesítményt és platformfüggetlen kompatibilitást kínál.
-5. **Hogyan oldhatom meg az UCanAccess kapcsolódási problémáit?**
-   - Győződjön meg arról, hogy a JDBC illesztőprogram megfelelően van konfigurálva, és az adatbázis elérési útja pontos.
+
+**Hogyan kezelhetem a nagy adathalmazokat, amikor Accessből Excelbe importálok Java használatával?**  
+Optimalizálja az SQL-lekérdezéseket, és fontolja meg a kötegelt feldolgozást a jobb teljesítmény érdekében.
+
+**Az Aspose.Cells más adatbázistípusokkal is működhet az MS Accessen kívül?**  
+Igen, JDBC kapcsolatokon keresztül támogatja a különféle adatbázisokat.
+
+**Szükséges kereskedelmi licenc az Aspose.Cells éles használatához?**  
+Éles környezetekhez kereskedelmi licenc ajánlott a korlátozások eltávolítása érdekében.
+
+**Milyen előnyei vannak az Aspose.Cells használatának a natív Excel könyvtárakkal szemben Java-ban?**  
+Az Aspose.Cells fejlett funkciókat, jobb teljesítményt és platformfüggetlen kompatibilitást kínál.
+
+**Hogyan oldhatom meg az UCanAccess kapcsolódási problémáit?**  
+Győződjön meg arról, hogy a JDBC illesztőprogram megfelelően van konfigurálva, és az adatbázis elérési útja pontos.
 
 ## Erőforrás
 - [Aspose.Cells Java-dokumentációhoz](https://reference.aspose.com/cells/java/)

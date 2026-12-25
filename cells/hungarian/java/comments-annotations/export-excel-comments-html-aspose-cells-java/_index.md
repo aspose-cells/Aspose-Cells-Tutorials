@@ -165,25 +165,20 @@ Készen áll a kipróbálásra? Használja még ma ezt a megoldást!
 
 ## GYIK szekció
 
-1. **Mi a fő célja a megjegyzések Excelből HTML-be exportálásának?**
+**Mi a fő célja a megjegyzések Excelből HTML-be exportálásának?**  
+A megjegyzések exportálása javíthatja az adatok megértését azáltal, hogy közvetlenül a webes alkalmazásokon belül biztosít kontextust.
 
-   A megjegyzések exportálása javíthatja az adatok megértését azáltal, hogy közvetlenül a webes alkalmazásokon belül biztosít kontextust.
+**Testreszabhatom, hogy mely megjegyzések kerüljenek exportálásra?**  
+Igen, a munkafüzet mentés előtti módosításával, vagy további Aspose.Cells funkciók használatával az adatok szűrésére.
 
-2. **Testreszabhatom, hogy mely megjegyzések kerüljenek exportálásra?**
+**Ingyenesen használható az Aspose.Cells kereskedelmi projektekhez?**  
+Kereskedelmi környezetben a teljes funkcionalitás eléréséhez licencet kell vásárolnia, bár próbaverzió is elérhető.
 
-   Igen, a munkafüzet mentés előtti módosításával, vagy további Aspose.Cells funkciók használatával az adatok szűrésére.
+**Hogyan kezeljem a sok megjegyzést tartalmazó nagy Excel fájlokat?**  
+Használjon folyamatos átviteli módszereket és optimalizálja a memóriakezelési gyakorlatokat a teljesítményről szóló részben leírtak szerint.
 
-3. **Ingyenesen használható az Aspose.Cells kereskedelmi projektekhez?**
-
-   Kereskedelmi környezetben a teljes funkcionalitás eléréséhez licencet kell vásárolnia, bár próbaverzió is elérhető.
-
-4. **Hogyan kezeljem a sok megjegyzést tartalmazó nagy Excel fájlokat?**
-
-   Használjon folyamatos átviteli módszereket és optimalizálja a memóriakezelési gyakorlatokat a teljesítményről szóló részben leírtak szerint.
-
-5. **Hol találok további forrásokat az Aspose.Cells for Java-ról?**
-
-   Látogassa meg a [hivatalos dokumentáció](https://reference.aspose.com/cells/java/) vagy keressen közösségi fórumokat támogatásért.
+**Hol találok további forrásokat az Aspose.Cells for Java-ról?**  
+Látogassa meg a [hivatalos dokumentáció](https://reference.aspose.com/cells/java/) vagy keressen közösségi fórumokat támogatásért.
 
 ## Erőforrás
 

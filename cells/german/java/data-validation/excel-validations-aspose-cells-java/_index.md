@@ -122,16 +122,22 @@ Sie haben gelernt, wie Sie Excel-Arbeitsmappen laden, auf Arbeitsblätter zugrei
 - Experimentieren Sie mit verschiedenen Validierungsregeln, um ihre Auswirkungen auf die Datenintegrität zu verstehen.
 **Handlungsaufforderung:** Versuchen Sie, diese Lösungen in Ihren Projekten zu implementieren, um Ihre Excel-Aufgaben zu optimieren!
 ## FAQ-Bereich
-1. **Was ist Aspose.Cells für Java?**
-   - Es handelt sich um eine Bibliothek, die es Java-Anwendungen ermöglicht, Excel-Dateien programmgesteuert zu lesen, zu schreiben und zu bearbeiten.
-2. **Kann ich Aspose.Cells mit großen Arbeitsmappen verwenden?**
-   - Ja, aber denken Sie an Leistungsoptimierungen, wie das Laden nur der erforderlichen Blätter und eine effiziente Speicherverwaltung.
-3. **Wie wende ich mehrere Validierungen auf einen einzelnen Zellbereich an?**
-   - Zugriff auf verschiedene Validierungsobjekte innerhalb des Arbeitsblatts `Validations` Sammlung und konfigurieren Sie sie nach Bedarf.
-4. **Welche Excel-Dateitypen werden von Aspose.Cells für Java unterstützt?**
-   - Es unterstützt verschiedene Formate, darunter XLSX, XLSM, CSV und mehr.
-5. **Gibt es eine Möglichkeit, Validierungsaktualisierungen über mehrere Arbeitsmappen hinweg zu automatisieren?**
-   - Ja, skripten Sie diese Vorgänge in Ihrer Anwendungslogik, um sie massenhaft anzuwenden.
+
+**Was ist Aspose.Cells für Java?**  
+Es handelt sich um eine Bibliothek, die es Java-Anwendungen ermöglicht, Excel-Dateien programmgesteuert zu lesen, zu schreiben und zu bearbeiten.
+
+**Kann ich Aspose.Cells mit großen Arbeitsmappen verwenden?**  
+Ja, aber denken Sie an Leistungsoptimierungen, wie das Laden nur der erforderlichen Blätter und eine effiziente Speicherverwaltung.
+
+**Wie wende ich mehrere Validierungen auf einen einzelnen Zellbereich an?**  
+Zugriff auf verschiedene Validierungsobjekte innerhalb des Arbeitsblatts `Validations` Sammlung und konfigurieren Sie sie nach Bedarf.
+
+**Welche Excel-Dateitypen werden von Aspose.Cells für Java unterstützt?**  
+Es unterstützt verschiedene Formate, darunter XLSX, XLSM, CSV und mehr.
+
+**Gibt es eine Möglichkeit, Validierungsaktualisierungen über mehrere Arbeitsmappen hinweg zu automatisieren?**  
+Ja, skripten Sie diese Vorgänge in Ihrer Anwendungslogik, um sie massenhaft anzuwenden.
+
 ## Ressourcen
 - **Dokumentation:** [Aspose.Cells für Java-Dokumentation](https://reference.aspose.com/cells/java/)
 - **Download-Bibliothek:** [Aspose.Cells Downloads](https://releases.aspose.com/cells/java/)

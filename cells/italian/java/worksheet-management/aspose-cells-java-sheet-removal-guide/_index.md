@@ -163,20 +163,20 @@ Ora hai imparato come rimuovere un foglio di lavoro in base al suo nome utilizza
 
 ## Sezione FAQ
 
-1. **Qual è l'ultima versione di Aspose.Cells per Java?**
-   - Versione 25.3 al momento; controlla [Posare](https://reference.aspose.com/cells/java/) per aggiornamenti.
+**Qual è l'ultima versione di Aspose.Cells per Java?**  
+Versione 25.3 al momento; controlla [Posare](https://reference.aspose.com/cells/java/) per aggiornamenti.
 
-2. **Come gestisco le eccezioni quando rimuovo i fogli di lavoro?**
-   - Utilizzare blocchi try-catch per gestire `IOException` e altri potenziali errori.
+**Come gestisco le eccezioni quando rimuovo i fogli di lavoro?**  
+Utilizzare blocchi try-catch per gestire `IOException` e altri potenziali errori.
 
-3. **Posso rimuovere più fogli in un'unica operazione?**
-   - Sì, scorrere la raccolta di fogli di lavoro e applicare `removeAt()` secondo necessità.
+**Posso rimuovere più fogli in un'unica operazione?**  
+Sì, scorrere la raccolta di fogli di lavoro e applicare `removeAt()` secondo necessità.
 
-4. **Aspose.Cells è gratuito per uso commerciale?**
-   - È disponibile una versione di prova; per l'uso commerciale è richiesta una licenza.
+**Aspose.Cells è gratuito per uso commerciale?**  
+È disponibile una versione di prova; per l'uso commerciale è richiesta una licenza.
 
-5. **Dove posso trovare risorse aggiuntive su Aspose.Cells?**
-   - Visita [Documentazione di Aspose](https://reference.aspose.com/cells/java/) e altre risorse collegate sopra.
+**Dove posso trovare risorse aggiuntive su Aspose.Cells?**  
+Visita [Documentazione di Aspose](https://reference.aspose.com/cells/java/) e altre risorse collegate sopra.
 
 ## Risorse
 

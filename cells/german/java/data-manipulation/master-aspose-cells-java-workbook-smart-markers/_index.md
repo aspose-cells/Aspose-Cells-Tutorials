@@ -135,16 +135,21 @@ Herzlichen Glückwunsch! Sie beherrschen die Konfiguration einer Aspose.Cells-Ar
 Sind Sie bereit, Ihre Excel-Kenntnisse auf das nächste Level zu heben? Setzen Sie diese Techniken noch heute in Ihren Projekten ein!
 
 ## FAQ-Bereich
-1. **Was ist ein Smartmarker?**
-   - Smartmarker sind Platzhalter in einer Excel-Datei, die während der Verarbeitung dynamisch durch tatsächliche Daten ersetzt werden können.
-2. **Wie verarbeite ich große Datensätze mit Aspose.Cells?**
-   - Verarbeiten Sie Daten in kleineren Blöcken und nutzen Sie effiziente Speicherverwaltungsverfahren.
-3. **Kann ich Aspose.Cells für kommerzielle Projekte verwenden?**
-   - Ja, aber Sie müssen eine Lizenz für Produktionsumgebungen erwerben.
-4. **Was passiert, wenn das Speichern der Arbeitsmappe fehlschlägt?**
-   - Stellen Sie sicher, dass Ihr Ausgabepfad gültig ist, und überprüfen Sie die Dateiberechtigungen.
-5. **Gibt es Unterstützung für andere Dateiformate außer Excel?**
-   - Aspose.Cells unterstützt verschiedene Tabellenkalkulationsformate, darunter XLSX, XLSB, CSV usw.
+
+**Was ist ein Smartmarker?**  
+Smartmarker sind Platzhalter in einer Excel-Datei, die während der Verarbeitung dynamisch durch tatsächliche Daten ersetzt werden können.
+
+**Wie verarbeite ich große Datensätze mit Aspose.Cells?**  
+Verarbeiten Sie Daten in kleineren Blöcken und nutzen Sie effiziente Speicherverwaltungsverfahren.
+
+**Kann ich Aspose.Cells für kommerzielle Projekte verwenden?**  
+Ja, aber Sie müssen eine Lizenz für Produktionsumgebungen erwerben.
+
+**Was passiert, wenn das Speichern der Arbeitsmappe fehlschlägt?**  
+Stellen Sie sicher, dass Ihr Ausgabepfad gültig ist, und überprüfen Sie die Dateiberechtigungen.
+
+**Gibt es Unterstützung für andere Dateiformate außer Excel?**  
+Aspose.Cells unterstützt verschiedene Tabellenkalkulationsformate, darunter XLSX, XLSB, CSV usw.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/cells/java/)

@@ -155,20 +155,20 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara mengimpor objek kustom
 
 ## GYIK szekció
 
-1. **Bisakah saya mengimpor objek ke sel yang tidak digabungkan?**
-   - Ya, sesuaikan `ImportTableOptions` sesuai untuk melewati pemeriksaan sel yang digabungkan.
-   
-2. **Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells segítségével?**
-   - Memanfaatkan API streaming untuk menangani file Excel berukuran besar secara efisien.
+**Bisakah saya mengimpor objek ke sel yang tidak digabungkan?**  
+Ya, sesuaikan `ImportTableOptions` sesuai untuk melewati pemeriksaan sel yang digabungkan.
 
-3. **Bagaimana jika tipe data saya tidak cocok dengan kolom templat?**
-   - Pastikan properti objek kustom Anda selaras dengan format data yang diharapkan di Excel.
+**Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells segítségével?**  
+Memanfaatkan API streaming untuk menangani file Excel berukuran besar secara efisien.
 
-4. **Apakah ada batasan jumlah objek yang dapat saya impor?**
-   - Kinerja dapat bervariasi berdasarkan sumber daya sistem; ujilah dengan kumpulan data sampel terlebih dahulu.
+**Bagaimana jika tipe data saya tidak cocok dengan kolom templat?**  
+Pastikan properti objek kustom Anda selaras dengan format data yang diharapkan di Excel.
 
-5. **Bagaimana cara memecahkan masalah kesalahan selama impor?**
-   - Periksa integritas template dan pastikan konfigurasi yang tepat `ImportTableOptions`.
+**Apakah ada batasan jumlah objek yang dapat saya impor?**  
+Kinerja dapat bervariasi berdasarkan sumber daya sistem; ujilah dengan kumpulan data sampel terlebih dahulu.
+
+**Bagaimana cara memecahkan masalah kesalahan selama impor?**  
+Periksa integritas template dan pastikan konfigurasi yang tepat `ImportTableOptions`.
 
 ## Erőforrás
 

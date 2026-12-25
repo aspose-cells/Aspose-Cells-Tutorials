@@ -134,16 +134,21 @@ Sekarang, Anda seharusnya sudah memahami cara membagi kolom teks menggunakan Asp
 Cobalah dan lihat bagaimana fungsi ini dapat memperlancar tugas pemrosesan data Anda!
 
 ## GYIK szekció
-1. **Bisakah saya menggunakan koma sebagai pemisah?**
-   - Ya, cukup atur saja `opts.Separator = ',';` untuk memisahkan dengan koma.
-2. **Apa yang terjadi jika teks saya tidak memiliki pemisah?**
-   - Metode ini tidak akan membuat kolom tambahan untuk baris yang tidak memiliki pemisah.
-3. **Apakah mungkin untuk menyimpan dalam format selain XLSX?**
-   - Ya, Aspose.Cells mendukung banyak format file; sesuaikan `Save` metode yang sesuai.
-4. **Bagaimana cara menangani kesalahan selama konversi?**
-   - Terapkan blok try-catch di sekitar kode Anda untuk mengelola pengecualian dengan baik.
-5. **Bisakah fitur ini digunakan untuk pemrosesan data waktu nyata?**
-   - Meskipun memungkinkan, pertimbangan kinerja harus diperhitungkan untuk volume data yang besar.
+
+**Bisakah saya menggunakan koma sebagai pemisah?**  
+Ya, cukup atur saja `opts.Separator = ',';` untuk memisahkan dengan koma.
+
+**Apa yang terjadi jika teks saya tidak memiliki pemisah?**  
+Metode ini tidak akan membuat kolom tambahan untuk baris yang tidak memiliki pemisah.
+
+**Apakah mungkin untuk menyimpan dalam format selain XLSX?**  
+Ya, Aspose.Cells mendukung banyak format file; sesuaikan `Save` metode yang sesuai.
+
+**Bagaimana cara menangani kesalahan selama konversi?**  
+Terapkan blok try-catch di sekitar kode Anda untuk mengelola pengecualian dengan baik.
+
+**Bisakah fitur ini digunakan untuk pemrosesan data waktu nyata?**  
+Meskipun memungkinkan, pertimbangan kinerja harus diperhitungkan untuk volume data yang besar.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

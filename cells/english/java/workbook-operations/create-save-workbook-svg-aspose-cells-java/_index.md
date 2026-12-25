@@ -144,16 +144,21 @@ This tutorial covered how to create and manipulate workbooks with Aspose.Cells f
 - Explore Aspose.Cells documentation for advanced functionalities like formula calculations and pivot tables.
 
 ## FAQ Section
-1. **Can I use Aspose.Cells without a license?**
-   - Yes, you can use it in trial mode, which has limitations on processing capabilities.
-2. **How do I handle large datasets with Aspose.Cells?**
-   - Consider optimizing your data structure and using efficient memory management practices.
-3. **Is it possible to create charts in the workbook?**
-   - Absolutely! Aspose.Cells supports chart creation, allowing you to visualize data effectively.
-4. **Can multiple sheets be saved as SVG simultaneously?**
-   - Each sheet must be individually set as active before saving it to SVG format.
-5. **What are some common pitfalls when using Aspose.Cells for Java?**
-   - Forgetting to manage memory can lead to resource leaks; ensure you dispose of workbook objects properly.
+
+**Can I use Aspose.Cells without a license?**  
+Yes, you can use it in trial mode, which has limitations on processing capabilities.
+
+**How do I handle large datasets with Aspose.Cells?**  
+Consider optimizing your data structure and using efficient memory management practices.
+
+**Is it possible to create charts in the workbook?**  
+Absolutely! Aspose.Cells supports chart creation, allowing you to visualize data effectively.
+
+**Can multiple sheets be saved as SVG simultaneously?**  
+Each sheet must be individually set as active before saving it to SVG format.
+
+**What are some common pitfalls when using Aspose.Cells for Java?**  
+Forgetting to manage memory can lead to resource leaks; ensure you dispose of workbook objects properly.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/cells/java/)

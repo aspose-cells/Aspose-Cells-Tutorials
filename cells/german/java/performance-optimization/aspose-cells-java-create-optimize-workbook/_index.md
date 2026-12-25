@@ -149,16 +149,20 @@ Sind Sie bereit, diese Strategien in Ihren Projekten umzusetzen? Legen Sie noch 
 
 ## FAQ-Bereich
 
-1. **Wofür wird Aspose.Cells für Java verwendet?**
-   - Es handelt sich um eine leistungsstarke Bibliothek zur programmgesteuerten Verwaltung von Excel-Dateien, die sich perfekt für die Automatisierung von Aufgaben und die Integration in andere Anwendungen eignet.
-2. **Wie verwalte ich den Speicher bei der Verwendung von Aspose.Cells?**
-   - Rufen Sie immer die `dispose()` Methode nach Abschluss der Arbeitsmappenvorgänge, um Ressourcen freizugeben.
-3. **Kann ich Aspose.Cells verwenden, ohne eine Lizenz zu erwerben?**
-   - Ja, Sie können mit einem [kostenlose Testversion](https://releases.aspose.com/cells/java/) zu Auswertungszwecken.
-4. **Welche häufigen Probleme treten bei der Verwendung von Aspose.Cells auf?**
-   - Zu den üblichen Herausforderungen zählen Speicherverwaltung und Ressourcenlecks, die durch die ordnungsgemäße Entsorgung von Arbeitsmappeninstanzen gemildert werden können.
-5. **Wie integriere ich Aspose.Cells in andere Java-Anwendungen?**
-   - Verwenden Sie Maven oder Gradle, um Abhängigkeiten hinzuzufügen, und befolgen Sie die in diesem Handbuch beschriebenen Initialisierungsschritte.
+**Wofür wird Aspose.Cells für Java verwendet?**  
+Es handelt sich um eine leistungsstarke Bibliothek zur programmgesteuerten Verwaltung von Excel-Dateien, die sich perfekt für die Automatisierung von Aufgaben und die Integration in andere Anwendungen eignet.
+
+**Wie verwalte ich den Speicher bei der Verwendung von Aspose.Cells?**  
+Rufen Sie immer die `dispose()` Methode nach Abschluss der Arbeitsmappenvorgänge, um Ressourcen freizugeben.
+
+**Kann ich Aspose.Cells verwenden, ohne eine Lizenz zu erwerben?**  
+Ja, Sie können mit einem [kostenlose Testversion](https://releases.aspose.com/cells/java/) zu Auswertungszwecken.
+
+**Welche häufigen Probleme treten bei der Verwendung von Aspose.Cells auf?**  
+Zu den üblichen Herausforderungen zählen Speicherverwaltung und Ressourcenlecks, die durch die ordnungsgemäße Entsorgung von Arbeitsmappeninstanzen gemildert werden können.
+
+**Wie integriere ich Aspose.Cells in andere Java-Anwendungen?**  
+Verwenden Sie Maven oder Gradle, um Abhängigkeiten hinzuzufügen, und befolgen Sie die in diesem Handbuch beschriebenen Initialisierungsschritte.
 
 ## Ressourcen
 

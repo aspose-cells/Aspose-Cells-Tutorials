@@ -139,20 +139,20 @@ Fedezze fel az Aspose.Cells által kínált további funkciókat, mint például
 
 ## GYIK szekció
 
-1. **Hogyan biztosíthatom, hogy a PDF-em megfeleljen a meghatározott megfelelőségi szabványoknak?**
-   - Használat `PdfSaveOptions` a kívánt megfelelőségi szint beállításához, például `PdfA1b`.
+**Hogyan biztosíthatom, hogy a PDF-em megfeleljen a meghatározott megfelelőségi szabványoknak?**  
+Használat `PdfSaveOptions` a kívánt megfelelőségi szint beállításához, például `PdfA1b`.
 
-2. **Az Aspose.Cells hatékonyan tudja kezelni a nagy Excel fájlokat?**
-   - Igen, az Aspose.Cells teljesítményre van optimalizálva, és hatékonyan képes kezelni a nagy fájlokat.
+**Az Aspose.Cells hatékonyan tudja kezelni a nagy Excel fájlokat?**  
+Igen, az Aspose.Cells teljesítményre van optimalizálva, és hatékonyan képes kezelni a nagy fájlokat.
 
-3. **Szükséges licenc az Aspose.Cells használatához?**
-   - Bár ingyenes próbaverzióval is elkezdheted, a korlátozások nélküli teljes funkcionalitáshoz licenc szükséges.
+**Szükséges licenc az Aspose.Cells használatához?**  
+Bár ingyenes próbaverzióval is elkezdheted, a korlátozások nélküli teljes funkcionalitáshoz licenc szükséges.
 
-4. **Milyen előnyei vannak a PDF/A megfelelőség használatának?**
-   - A hosszú távú hozzáférhetőséget és megőrzést az archiválási szabványok betartásával biztosítja.
+**Milyen előnyei vannak a PDF/A megfelelőség használatának?**  
+A hosszú távú hozzáférhetőséget és megőrzést az archiválási szabványok betartásával biztosítja.
 
-5. **Hogyan javíthatom ki a mentési hibákat PDF-be konvertáláskor?**
-   - Ellenőrizze a fájlútvonalakat, biztosítsa a megfelelő inicializálást `Workbook` és `PdfSaveOptions`, és ellenőrizze a .NET környezet kompatibilitását.
+**Hogyan javíthatom ki a mentési hibákat PDF-be konvertáláskor?**  
+Ellenőrizze a fájlútvonalakat, biztosítsa a megfelelő inicializálást `Workbook` és `PdfSaveOptions`, és ellenőrizze a .NET környezet kompatibilitását.
 
 ## Erőforrás
 

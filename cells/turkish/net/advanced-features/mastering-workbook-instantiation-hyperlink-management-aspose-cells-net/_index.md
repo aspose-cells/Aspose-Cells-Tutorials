@@ -136,20 +136,20 @@ Daha gelişmiş işlevleri keşfedin [Aspose.Cells Belgeleri](https://reference.
 
 ## SSS Bölümü
 
-1. **Aspose.Cells'te Çalışma Kitabı Nedir?**
-   - A `Workbook` Birden fazla çalışma sayfası ve veri girişi içerebilen bir Excel dosyasını temsil eder.
-   
-2. **Bir çalışma sayfasına nasıl daha fazla köprü metni eklerim?**
-   - Kullanın `Hyperlinks.Add()` farklı hücre referansları ve URL'leri olan yöntem.
+**Aspose.Cells'te Çalışma Kitabı Nedir?**  
+A `Workbook` Birden fazla çalışma sayfası ve veri girişi içerebilen bir Excel dosyasını temsil eder.
 
-3. **Yeni çalışma kitapları oluşturmak yerine mevcut çalışma kitaplarını değiştirebilir miyim?**
-   - Evet, mevcut bir çalışma kitabını kullanarak yükleyin `new Workbook("existingFile.xlsx")`.
+**Bir çalışma sayfasına nasıl daha fazla köprü metni eklerim?**  
+Kullanın `Hyperlinks.Add()` farklı hücre referansları ve URL'leri olan yöntem.
 
-4. **Aspose.Cells'de köprü metni uzunluğu konusunda herhangi bir sınırlama var mı?**
-   - Genellikle kesin bir sınır yoktur, ancak metinleri öz tutmak iyi bir uygulamadır.
+**Yeni çalışma kitapları oluşturmak yerine mevcut çalışma kitaplarını değiştirebilir miyim?**  
+Evet, mevcut bir çalışma kitabını kullanarak yükleyin `new Workbook("existingFile.xlsx")`.
 
-5. **Bir çalışma kitabını kaydederken karşılaşılan yaygın sorunlar nelerdir?**
-   - Tüm veri işlemlerinin tamamlandığından ve çıktı dizininin doğru şekilde belirtildiğinden emin olun.
+**Aspose.Cells'de köprü metni uzunluğu konusunda herhangi bir sınırlama var mı?**  
+Genellikle kesin bir sınır yoktur, ancak metinleri öz tutmak iyi bir uygulamadır.
+
+**Bir çalışma kitabını kaydederken karşılaşılan yaygın sorunlar nelerdir?**  
+Tüm veri işlemlerinin tamamlandığından ve çıktı dizininin doğru şekilde belirtildiğinden emin olun.
 
 ## Kaynaklar
 

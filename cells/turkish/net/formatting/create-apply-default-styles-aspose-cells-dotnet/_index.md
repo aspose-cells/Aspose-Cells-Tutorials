@@ -150,20 +150,20 @@ Sonraki adımlar arasında Excel otomasyon projelerinizi daha da geliştirmek i�
 
 ## SSS Bölümü
 
-1. **Stilleri yalnızca belirli hücrelere nasıl uygularım?**
-   - Kullanabilirsiniz `StyleFlag` Bir hücrenin stilini ayarlarken hangi stil özniteliklerinin uygulanacağını belirtmek için.
+**Stilleri yalnızca belirli hücrelere nasıl uygularım?**  
+Kullanabilirsiniz `StyleFlag` Bir hücrenin stilini ayarlarken hangi stil özniteliklerinin uygulanacağını belirtmek için.
 
-2. **Aspose.Cells'i kullanarak varsayılan yazı tipini değiştirebilir miyim?**
-   - Evet, yazı tiplerini değiştirerek özelleştirebilirsiniz. `Font` Bir Style nesnesi içindeki özellik.
+**Aspose.Cells'i kullanarak varsayılan yazı tipini değiştirebilir miyim?**  
+Evet, yazı tiplerini değiştirerek özelleştirebilirsiniz. `Font` Bir Style nesnesi içindeki özellik.
 
-3. **Kaydettikten sonra stillerim uygulanmazsa ne olur?**
-   - Tüm değişiklikler ve stiller uygulandıktan sonra çalışma kitabının kaydedildiğinden emin olun.
+**Kaydettikten sonra stillerim uygulanmazsa ne olur?**  
+Tüm değişiklikler ve stiller uygulandıktan sonra çalışma kitabının kaydedildiğinden emin olun.
 
-4. **Aspose.Cells büyük Excel dosyalarını nasıl işler?**
-   - Kaynakları verimli bir şekilde yönetir, ancak performansı optimize etmek için çok büyük veri kümeleri için akış kullanmayı düşünün.
+**Aspose.Cells büyük Excel dosyalarını nasıl işler?**  
+Kaynakları verimli bir şekilde yönetir, ancak performansı optimize etmek için çok büyük veri kümeleri için akış kullanmayı düşünün.
 
-5. **Aspose.Cells ile koşullu stiller oluşturmak mümkün müdür?**
-   - Evet, kullanabilirsiniz `ConditionalFormatting` Belirli koşullara göre stiller uygulama özelliği.
+**Aspose.Cells ile koşullu stiller oluşturmak mümkün müdür?**  
+Evet, kullanabilirsiniz `ConditionalFormatting` Belirli koşullara göre stiller uygulama özelliği.
 
 ## Kaynaklar
 

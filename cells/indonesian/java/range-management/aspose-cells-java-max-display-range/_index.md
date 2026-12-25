@@ -94,16 +94,22 @@ Menguasai cara mengakses rentang tampilan maksimum lembar kerja di Java mengguna
 - Jelajahi fitur tambahan seperti pemformatan sel dan pembuatan bagan.
 Siap untuk menerapkannya? Cobalah menerapkan solusi ini pada proyek Anda berikutnya!
 ## GYIK szekció
-1. **Berapa rentang tampilan maksimum di Aspose.Cells untuk Java?**
-   - Ia merujuk pada blok sel bersebelahan terbesar yang terlihat pada satu layar atau halaman dalam lembar kerja Excel.
-2. **Használhatom az Aspose.Cells-t licenc nélkül?**
-   - Ya, tetapi dengan fungsionalitas terbatas selama periode evaluasi.
-3. **Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**
-   - Gunakan opsi streaming yang disediakan oleh Aspose.Cells untuk mengelola penggunaan memori secara efektif.
-4. **Apa saja masalah umum saat mengakses rentang tampilan?**
-   - Jalur berkas yang salah atau lisensi yang tidak dikonfigurasi dapat menyebabkan kesalahan.
-5. **Di mana saya dapat menemukan informasi lebih lanjut tentang Aspose.Cells untuk Java?**
-   - Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/java/) dan menjelajahi berbagai sumber daya yang tersedia di situs web mereka.
+
+**Berapa rentang tampilan maksimum di Aspose.Cells untuk Java?**  
+Ia merujuk pada blok sel bersebelahan terbesar yang terlihat pada satu layar atau halaman dalam lembar kerja Excel.
+
+**Használhatom az Aspose.Cells-t licenc nélkül?**  
+Ya, tetapi dengan fungsionalitas terbatas selama periode evaluasi.
+
+**Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**  
+Gunakan opsi streaming yang disediakan oleh Aspose.Cells untuk mengelola penggunaan memori secara efektif.
+
+**Apa saja masalah umum saat mengakses rentang tampilan?**  
+Jalur berkas yang salah atau lisensi yang tidak dikonfigurasi dapat menyebabkan kesalahan.
+
+**Di mana saya dapat menemukan informasi lebih lanjut tentang Aspose.Cells untuk Java?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/java/) dan menjelajahi berbagai sumber daya yang tersedia di situs web mereka.
+
 ## Erőforrás
 - **Dokumentáció:** [Referensi Java Aspose.Cells](https://reference.aspose.com/cells/java/)
 - **Letöltés:** [Aspose kiadások](https://releases.aspose.com/cells/java/)

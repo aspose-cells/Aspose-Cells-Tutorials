@@ -171,20 +171,20 @@ Consider exploring additional functionalities like chart manipulation or pivot t
 
 ## FAQ Section
 
-1. **How do I install Aspose.Cells for Java?** 
-   Add it as a dependency using Maven or Gradle by including the specified version in your build configuration file.
+**How do I install Aspose.Cells for Java?**  
+Add it as a dependency using Maven or Gradle by including the specified version in your build configuration file.
 
-2. **Can I use Aspose.Cells without purchasing a license?**
-   Yes, start with a free trial, but be aware of evaluation limitations. For full features, purchase a license or request a temporary one.
+**Can I use Aspose.Cells without purchasing a license?**  
+Yes, start with a free trial, but be aware of evaluation limitations. For full features, purchase a license or request a temporary one.
 
-3. **What are common issues when manipulating text boxes in Excel with Java?**
-   Common issues include incorrect path references to workbooks and forgetting to save changes after modifying the workbook.
+**What are common issues when manipulating text boxes in Excel with Java?**  
+Common issues include incorrect path references to workbooks and forgetting to save changes after modifying the workbook.
 
-4. **How do I handle multiple sheets within an Excel file using Aspose.Cells?**
-   Use `Workbook.getWorksheets()` to access all sheets, then iterate through them as needed.
+**How do I handle multiple sheets within an Excel file using Aspose.Cells?**  
+Use `Workbook.getWorksheets()` to access all sheets, then iterate through them as needed.
 
-5. **Is it possible to create new text boxes in Excel using Java?**
-   Yes, use the `addTextBox` method on a worksheet to add new text box controls programmatically.
+**Is it possible to create new text boxes in Excel using Java?**  
+Yes, use the `addTextBox` method on a worksheet to add new text box controls programmatically.
 
 ## Resources
 - **Documentation**: Explore detailed guides and 

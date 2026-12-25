@@ -135,20 +135,20 @@ Pronto para experimentar? Implemente esta solução em seus projetos hoje mesmo!
 
 ## Seção de perguntas frequentes
 
-1. **Qual é o principal caso de uso da classificação por cor de célula?**
-   - classificação por cor de célula é ideal para distinguir visualmente dados e automatizar tarefas com base em condições específicas.
+**Qual é o principal caso de uso da classificação por cor de célula?**  
+classificação por cor de célula é ideal para distinguir visualmente dados e automatizar tarefas com base em condições específicas.
 
-2. **Posso classificar várias colunas por cores diferentes simultaneamente?**
-   - Sim, você pode adicionar várias chaves ao `DataSorter` objeto, cada um com seus próprios critérios.
+**Posso classificar várias colunas por cores diferentes simultaneamente?**  
+Sim, você pode adicionar várias chaves ao `DataSorter` objeto, cada um com seus próprios critérios.
 
-3. **O que devo fazer se minha operação de classificação falhar?**
-   - Verifique se há problemas comuns, como referências de células incorretas ou tipos de dados não suportados no seu conjunto de dados.
+**O que devo fazer se minha operação de classificação falhar?**  
+Verifique se há problemas comuns, como referências de células incorretas ou tipos de dados não suportados no seu conjunto de dados.
 
-4. **É possível classificar dados sem usar Aspose.Cells?**
-   - Embora possível, o Aspose.Cells fornece uma solução mais eficiente e rica em recursos, adaptada para aplicativos .NET.
+**É possível classificar dados sem usar Aspose.Cells?**  
+Embora possível, o Aspose.Cells fornece uma solução mais eficiente e rica em recursos, adaptada para aplicativos .NET.
 
-5. **Como posso obter suporte se tiver algum problema?**
-   - Visite o [Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9) para obter assistência de especialistas e desenvolvedores da comunidade.
+**Como posso obter suporte se tiver algum problema?**  
+Visite o [Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9) para obter assistência de especialistas e desenvolvedores da comunidade.
 
 ## Recursos
 - **Documentação:** Explore guias detalhados em [Documentação do Aspose.Cells](https://reference.aspose.com/cells/net/).

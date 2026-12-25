@@ -146,16 +146,20 @@ Siguiendo esta guía, ha aprendido a eliminar paneles de hojas de Excel con Aspo
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo instalo Aspose.Cells para .NET?**
-   - Utilice el comando CLI .NET `dotnet add package Aspose.Cells` o la consola del administrador de paquetes con `Install-Package Aspose.Cells`.
-2. **¿Puedo eliminar paneles de varias hojas de trabajo a la vez?**
-   - Sí, recorra cada hoja de trabajo usando `Workbook.Worksheets` y aplicar `RemoveSplit()` A cada uno.
-3. **¿Qué pasa si mi archivo de Excel está protegido con contraseña?**
-   - Debe proporcionar la contraseña al cargar el libro de trabajo: `new Workbook("path", new LoadOptions { Password = "yourpassword" });`.
-4. **¿Cómo puedo manejar grandes conjuntos de datos de manera eficiente con Aspose.Cells?**
-   - Optimice su código administrando el uso de memoria, procesando datos por lotes y minimizando las operaciones de archivos.
-5. **¿Hay alguna manera de automatizar la eliminación de paneles en varios archivos?**
-   - Sí, implemente un bucle en su aplicación C# que itere sobre un directorio de archivos de Excel, aplicando la `RemoveSplit()` método para cada uno.
+**¿Cómo instalo Aspose.Cells para .NET?**  
+Utilice el comando CLI .NET `dotnet add package Aspose.Cells` o la consola del administrador de paquetes con `Install-Package Aspose.Cells`.
+
+**¿Puedo eliminar paneles de varias hojas de trabajo a la vez?**  
+Sí, recorra cada hoja de trabajo usando `Workbook.Worksheets` y aplicar `RemoveSplit()` A cada uno.
+
+**¿Qué pasa si mi archivo de Excel está protegido con contraseña?**  
+Debe proporcionar la contraseña al cargar el libro de trabajo: `new Workbook("path", new LoadOptions { Password = "yourpassword" });`.
+
+**¿Cómo puedo manejar grandes conjuntos de datos de manera eficiente con Aspose.Cells?**  
+Optimice su código administrando el uso de memoria, procesando datos por lotes y minimizando las operaciones de archivos.
+
+**¿Hay alguna manera de automatizar la eliminación de paneles en varios archivos?**  
+Sí, implemente un bucle en su aplicación C# que itere sobre un directorio de archivos de Excel, aplicando la `RemoveSplit()` método para cada uno.
 
 ## Recursos
 - [Documentación de Aspose.Cells](https://reference.aspose.com/cells/net/)

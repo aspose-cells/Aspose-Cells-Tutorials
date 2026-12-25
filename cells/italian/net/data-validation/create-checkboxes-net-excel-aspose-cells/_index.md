@@ -113,16 +113,21 @@ In questa guida abbiamo spiegato come migliorare i file Excel con caselle di con
 **Prossimi passi**: Sperimenta aggiungendo altri tipi di controlli o esplora le funzionalità avanzate di Aspose.Cells per migliorare ulteriormente i tuoi progetti.
 
 ## Sezione FAQ
-1. **Come faccio a installare Aspose.Cells per un progetto .NET Core?**
-   - Utilizzare il `.NET CLI` comando: `dotnet add package Aspose.Cells`.
-2. **Posso collegare più celle a una casella di controllo?**
-   - Sebbene non sia possibile collegare direttamente più celle, è possibile utilizzare VBA o script per ottenere funzionalità simili.
-3. **Cosa succede se la mia casella di controllo non viene visualizzata in Excel?**
-   - Controlla che l'indice del tuo foglio di lavoro sia corretto e che le dimensioni consentano la visibilità entro l'intervallo visibile del foglio di calcolo.
-4. **C'è un limite al numero di caselle di controllo che posso aggiungere?**
-   - Non ci sono limiti espliciti, ma controlli eccessivi possono compromettere le prestazioni; è importante gestire le risorse con saggezza.
-5. **Aspose.Cells per .NET può funzionare offline?**
-   - Sì, una volta installato e ottenuto il diritto di licenza, puoi utilizzarlo senza una connessione Internet.
+
+**Come faccio a installare Aspose.Cells per un progetto .NET Core?**  
+Utilizzare il `.NET CLI` comando: `dotnet add package Aspose.Cells`.
+
+**Posso collegare più celle a una casella di controllo?**  
+Sebbene non sia possibile collegare direttamente più celle, è possibile utilizzare VBA o script per ottenere funzionalità simili.
+
+**Cosa succede se la mia casella di controllo non viene visualizzata in Excel?**  
+Controlla che l'indice del tuo foglio di lavoro sia corretto e che le dimensioni consentano la visibilità entro l'intervallo visibile del foglio di calcolo.
+
+**C'è un limite al numero di caselle di controllo che posso aggiungere?**  
+Non ci sono limiti espliciti, ma controlli eccessivi possono compromettere le prestazioni; è importante gestire le risorse con saggezza.
+
+**Aspose.Cells per .NET può funzionare offline?**  
+Sì, una volta installato e ottenuto il diritto di licenza, puoi utilizzarlo senza una connessione Internet.
 
 ## Risorse
 - [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/net/)

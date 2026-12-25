@@ -141,20 +141,20 @@ Seguendo questa guida, hai imparato a gestire in modo efficiente i registri dell
 
 ## Sezione FAQ
 
-1. **Cosa succede se riscontro degli errori durante il salvataggio di una cartella di lavoro?**
-   - Assicurarsi che tutti i percorsi siano impostati correttamente e che le autorizzazioni consentano la scrittura sui file.
+**Cosa succede se riscontro degli errori durante il salvataggio di una cartella di lavoro?**  
+Assicurarsi che tutti i percorsi siano impostati correttamente e che le autorizzazioni consentano la scrittura sui file.
 
-2. **Come posso regolare dinamicamente il numero di giorni?**
-   - Modificare `DaysPreservingHistory` in base all'input dell'utente o a condizioni predefinite.
+**Come posso regolare dinamicamente il numero di giorni?**  
+Modificare `DaysPreservingHistory` in base all'input dell'utente o a condizioni predefinite.
 
-3. **È possibile disattivare completamente i registri di revisione?**
-   - Sì, impostando `DaysPreservingHistory` a 0, di fatto si disattiva la conservazione del registro.
+**È possibile disattivare completamente i registri di revisione?**  
+Sì, impostando `DaysPreservingHistory` a 0, di fatto si disattiva la conservazione del registro.
 
-4. **Posso applicare questa funzionalità nei processi batch?**
-   - Assolutamente! Può essere integrato negli script per l'elaborazione di più cartelle di lavoro.
+**Posso applicare questa funzionalità nei processi batch?**  
+Assolutamente! Può essere integrato negli script per l'elaborazione di più cartelle di lavoro.
 
-5. **Come posso gestire in modo efficiente file Excel di grandi dimensioni?**
-   - Sfrutta le funzionalità di Aspose.Cells progettate per l'ottimizzazione delle prestazioni con set di dati estesi.
+**Come posso gestire in modo efficiente file Excel di grandi dimensioni?**  
+Sfrutta le funzionalità di Aspose.Cells progettate per l'ottimizzazione delle prestazioni con set di dati estesi.
 
 ## Risorse
 

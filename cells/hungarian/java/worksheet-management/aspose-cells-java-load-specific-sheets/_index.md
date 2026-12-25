@@ -178,16 +178,20 @@ Készen állsz arra, hogy Java Excel-kezelési készségeidet a következő szin
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells Java-hoz?**
-   - Egy hatékony könyvtár Excel-fájlok programozott kezeléséhez, amely kiterjedt funkciókat kínál a fájlkezeléshez és az adatkezeléshez.
-2. **Hogyan kezelhetek nagy Excel fájlokat az Aspose.Cells segítségével?**
-   - Használjon szelektív betöltési technikákat, hogy adott munkalapokra vagy cellákra fókuszáljon, optimalizálva a memóriahasználatot.
-3. **Integrálható-e az Aspose.Cells más szoftverrendszerekkel?**
-   - Igen, integrálható adatbázisokkal, webes alkalmazásokkal és adatvizualizációs eszközökkel a fokozott funkcionalitás érdekében.
-4. **Milyen gyakori problémák merülnek fel az Aspose.Cells használatakor?**
-   - Gyakori problémák lehetnek a helytelen fájlelérési utak vagy formátumok; győződjön meg arról, hogy a konfigurációk megfelelnek a munkafüzet specifikációinak.
-5. **Hol találok további forrásokat az Aspose.Cells-szel kapcsolatban?**
-   - Látogatás [Aspose dokumentáció](https://reference.aspose.com/cells/java/) részletes útmutatókért és példákért.
+**Mi az Aspose.Cells Java-hoz?**  
+Egy hatékony könyvtár Excel-fájlok programozott kezeléséhez, amely kiterjedt funkciókat kínál a fájlkezeléshez és az adatkezeléshez.
+
+**Hogyan kezelhetek nagy Excel fájlokat az Aspose.Cells segítségével?**  
+Használjon szelektív betöltési technikákat, hogy adott munkalapokra vagy cellákra fókuszáljon, optimalizálva a memóriahasználatot.
+
+**Integrálható-e az Aspose.Cells más szoftverrendszerekkel?**  
+Igen, integrálható adatbázisokkal, webes alkalmazásokkal és adatvizualizációs eszközökkel a fokozott funkcionalitás érdekében.
+
+**Milyen gyakori problémák merülnek fel az Aspose.Cells használatakor?**  
+Gyakori problémák lehetnek a helytelen fájlelérési utak vagy formátumok; győződjön meg arról, hogy a konfigurációk megfelelnek a munkafüzet specifikációinak.
+
+**Hol találok további forrásokat az Aspose.Cells-szel kapcsolatban?**  
+Látogatás [Aspose dokumentáció](https://reference.aspose.com/cells/java/) részletes útmutatókért és példákért.
 
 ## Erőforrás
 - **Dokumentáció**: [Tudj meg többet](https://reference.aspose.com/cells/java/)

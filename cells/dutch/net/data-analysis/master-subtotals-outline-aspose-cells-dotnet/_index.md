@@ -140,20 +140,20 @@ Experimenteer verder door te experimenteren met verschillende consolidatiefuncti
 
 ## FAQ-sectie
 
-1. **Hoe installeer ik Aspose.Cells voor .NET?** 
-   Gebruik de .NET CLI of Package Manager zoals beschreven in het installatiegedeelte.
+**Hoe installeer ik Aspose.Cells voor .NET?**  
+Gebruik de .NET CLI of Package Manager zoals beschreven in het installatiegedeelte.
 
-2. **Kan ik subtotalen op meerdere kolommen tegelijk toepassen?**
-   Ja, specificeer extra kolomindexen in de `Subtotal` Arrayparameter van de methode.
+**Kan ik subtotalen op meerdere kolommen tegelijk toepassen?**  
+Ja, specificeer extra kolomindexen in de `Subtotal` Arrayparameter van de methode.
 
-3. **Wat als mijn subtotaalberekeningen onjuist zijn?**
-   Controleer nogmaals of de instellingen van uw celbereik en consolidatiefunctie nauwkeurig zijn.
+**Wat als mijn subtotaalberekeningen onjuist zijn?**  
+Controleer nogmaals of de instellingen van uw celbereik en consolidatiefunctie nauwkeurig zijn.
 
-4. **Hoe verkrijg ik een tijdelijk rijbewijs?**
-   Bezoek [Aspose's tijdelijke licentiepagina](https://purchase.aspose.com/temporary-license/) om er een aan te vragen.
+**Hoe verkrijg ik een tijdelijk rijbewijs?**  
+Bezoek [Aspose's tijdelijke licentiepagina](https://purchase.aspose.com/temporary-license/) om er een aan te vragen.
 
-5. **Waar kan ik meer voorbeelden van Aspose.Cells-functionaliteiten vinden?**
-   De [officiële documentatie en forums](https://forum.aspose.com/c/cells/9) zijn uitstekende bronnen voor verdere verkenning.
+**Waar kan ik meer voorbeelden van Aspose.Cells-functionaliteiten vinden?**  
+De [officiële documentatie en forums](https://forum.aspose.com/c/cells/9) zijn uitstekende bronnen voor verdere verkenning.
 
 ## Bronnen
 - **Documentatie**: [Aspose.Cells voor .NET-documentatie](https://reference.aspose.com/cells/net/)

@@ -183,23 +183,6 @@ I den här handledningen har du lärt dig hur du **java merge excel cells** för
 - Prova olika cellområden och observera hur layouten förändras.  
 - Utforska den [Aspose documentation](https://reference.aspose.com/cells/java/) för mer avancerade funktioner såsom villkorsstyrd formatering och formelinsättning.
 
-## FAQ Section
-
-1. **Kan jag sammanfoga icke‑intilliggande celler med Aspose.Cells?**  
-   - Nej, endast intilliggande cellområden kan sammanfogas.
-
-2. **Hur hanterar jag undantag under sammanfogning eller uppdelning?**  
-   - Använd try‑catch‑block för att hantera potentiella fel och säkerställa filintegritet.
-
-3. **Är det möjligt att återgå från sammanfogning utan att spara filen?**  
-   - Ändringarna är omedelbara i minnet men måste sparas för att bestå i Excel‑filen.
-
-4. **Vad gör jag om jag stöter på prestandaproblem med stora filer?**  
-   - Överväg att använda strömmar eller uppdatera din Aspose.Cells‑version för förbättrad effektivitet.
-
-5. **Var kan jag hitta fler resurser om Aspose.Cells‑funktioner?**  
-   - Besök den [Aspose documentation](https://reference.aspose.com/cells/java/) och utforska community‑forum för support.
-
 ## Frequently Asked Questions
 
 **Q: Stöder Aspose.Cells sammanfogning av celler i lösenordsskyddade arbetsböcker?**  
@@ -216,6 +199,21 @@ A: Använd `isMerged()`‑metoden på ett `Cell`‑objekt för att kontrollera o
 
 **Q: Hur ställer jag in justeringen av text i en sammanslagen rubrik?**  
 A: Efter sammanslagning, hämta den översta vänstra cellen och ändra dess `Style`‑egenskap (t.ex. `setHorizontalAlignment(HorizontalAlignmentType.CENTER)`).
+
+**Q: Kan jag sammanfoga icke‑intilliggande celler med Aspose.Cells?**  
+A: Nej, endast intilliggande cellområden kan sammanfogas.
+
+**Q: Hur hanterar jag undantag under sammanfogning eller uppdelning?**  
+A: Använd try‑catch‑block för att hantera potentiella fel och säkerställa filintegritet.
+
+**Q: Är det möjligt att återgå från sammanfogning utan att spara filen?**  
+A: Ändringarna är omedelbara i minnet men måste sparas för att bestå i Excel‑filen.
+
+**Q: Vad gör jag om jag stöter på prestandaproblem med stora filer?**  
+A: Överväg att använda strömmar eller uppdatera din Aspose.Cells‑version för förbättrad effektivitet.
+
+**Q: Var kan jag hitta fler resurser om Aspose.Cells‑funktioner?**  
+A: Besök den [Aspose documentation](https://reference.aspose.com/cells/java/) och utforska community‑forum för support.
 
 ## Resources
 - **Dokumentation:** Utforska detaljerade guider på [Aspose Documentation](https://reference.aspose.com/cells/java/).

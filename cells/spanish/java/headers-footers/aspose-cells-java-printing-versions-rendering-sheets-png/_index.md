@@ -146,20 +146,20 @@ Ya ha explorado dos potentes funciones de Aspose.Cells para Java: imprimir detal
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo obtengo una licencia de Aspose.Cells?**
-   - Visita [Página de compra de Aspose](https://purchase.aspose.com/buy) para opciones de licencia.
-   
-2. **¿Puedo utilizar Aspose.Cells sin una licencia?**
-   - Sí, pero con limitaciones. Considera empezar con una prueba gratuita.
+**¿Cómo obtengo una licencia de Aspose.Cells?**  
+Visita [Página de compra de Aspose](https://purchase.aspose.com/buy) para opciones de licencia.
 
-3. **¿Qué pasa si mi PNG renderizado está en blanco?**
-   - Asegurar `opts.setOutputBlankPageWhenNothingToPrint(true);` se establece como verdadero en su configuración.
+**¿Puedo utilizar Aspose.Cells sin una licencia?**  
+Sí, pero con limitaciones. Considera empezar con una prueba gratuita.
 
-4. **¿Cómo puedo solucionar problemas con la versión de la biblioteca?**
-   - Verifique que la versión correcta de Aspose.Cells esté especificada en el administrador de dependencias de su proyecto (Maven/Gradle).
+**¿Qué pasa si mi PNG renderizado está en blanco?**  
+Asegurar `opts.setOutputBlankPageWhenNothingToPrint(true);` se establece como verdadero en su configuración.
 
-5. **¿Existen consejos de rendimiento para archivos grandes de Excel?**
-   - Optimice procesando las hojas de trabajo individualmente y administrando la memoria de manera eficiente.
+**¿Cómo puedo solucionar problemas con la versión de la biblioteca?**  
+Verifique que la versión correcta de Aspose.Cells esté especificada en el administrador de dependencias de su proyecto (Maven/Gradle).
+
+**¿Existen consejos de rendimiento para archivos grandes de Excel?**  
+Optimice procesando las hojas de trabajo individualmente y administrando la memoria de manera eficiente.
 
 ## Recursos
 

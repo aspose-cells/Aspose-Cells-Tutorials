@@ -109,16 +109,21 @@ Ketika berhadapan dengan kumpulan data besar:
 Sekarang, Anda seharusnya sudah memiliki pemahaman yang kuat tentang cara mengimpor file CSV yang berisi rumus ke Excel menggunakan Aspose.Cells untuk .NET. Kemampuan ini sangat penting untuk menjaga integritas dan fungsionalitas data Anda saat beralih antarformat atau platform. Untuk lebih mengeksplorasi apa yang dapat dilakukan Aspose.Cells, pertimbangkan untuk bereksperimen dengan fitur lain seperti pembuatan bagan dan manipulasi data tingkat lanjut.
 
 ## GYIK szekció
-1. **Bisakah saya mengimpor file CSV yang berisi rumus ke Excel tanpa kehilangannya?**
-   - Ya, menggunakan `HasFormula` opsi di TxtLoadOptions memastikan rumus dipertahankan selama impor.
-2. **Bagaimana cara menangani file CSV besar dengan Aspose.Cells untuk .NET?**
-   - Sesuaikan pengaturan memori dan pertimbangkan untuk memproses data dalam beberapa bagian jika perlu untuk mengoptimalkan kinerja.
-3. **Apakah mungkin untuk mengimpor CSV mulai dari sel tertentu di Excel menggunakan Aspose.Cells?**
-   - Tentu saja, manfaatkan `ImportCSV` metode dengan indeks baris dan kolom yang ditentukan untuk mencapai hal ini.
-4. **Apa yang harus saya lakukan jika rumus saya tidak berfungsi setelah diimpor?**
-   - Periksa ulang konfigurasi TxtLoadOptions dan pastikan rumus Anda diformat dengan benar untuk kompatibilitas Excel.
-5. **Bisakah Aspose.Cells menangani file CSV dengan pembatas yang berbeda?**
-   - Ya, atur `Separator` properti di TxtLoadOptions untuk mencocokkan pembatas file Anda (misalnya, titik koma atau tab).
+
+**Bisakah saya mengimpor file CSV yang berisi rumus ke Excel tanpa kehilangannya?**  
+Ya, menggunakan `HasFormula` opsi di TxtLoadOptions memastikan rumus dipertahankan selama impor.
+
+**Bagaimana cara menangani file CSV besar dengan Aspose.Cells untuk .NET?**  
+Sesuaikan pengaturan memori dan pertimbangkan untuk memproses data dalam beberapa bagian jika perlu untuk mengoptimalkan kinerja.
+
+**Apakah mungkin untuk mengimpor CSV mulai dari sel tertentu di Excel menggunakan Aspose.Cells?**  
+Tentu saja, manfaatkan `ImportCSV` metode dengan indeks baris dan kolom yang ditentukan untuk mencapai hal ini.
+
+**Apa yang harus saya lakukan jika rumus saya tidak berfungsi setelah diimpor?**  
+Periksa ulang konfigurasi TxtLoadOptions dan pastikan rumus Anda diformat dengan benar untuk kompatibilitas Excel.
+
+**Bisakah Aspose.Cells menangani file CSV dengan pembatas yang berbeda?**  
+Ya, atur `Separator` properti di TxtLoadOptions untuk mencocokkan pembatas file Anda (misalnya, titik koma atau tab).
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

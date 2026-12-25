@@ -117,16 +117,21 @@ Az oktatóanyag követésével mostantól rendelkezel az eszközökkel Excel-mun
 Készen állsz a megoldás gyakorlatba ültetésére? Kísérletezz különböző típusú munkafüzetek és formátumok létrehozásával!
 
 ## GYIK szekció
-1. **Mi a munkafüzet ODS formátumban történő mentésének fő előnye?**
-   - Platformfüggetlen kompatibilitást és könnyű formátumbeállításokat kínál.
-2. **Átalakíthatok meglévő Excel fájlokat ODS formátumba az Aspose.Cells használatával?**
-   - Igen, betölthet egy meglévő XLSX fájlt, és ODS-ként mentheti el.
-3. **Vannak-e költségek az Aspose.Cells for .NET használatának?**
-   - Bár ingyenes próbaverzió áll rendelkezésre, a teljes funkciók használatához licenc vásárlása vagy ideiglenes licenc igénylése szükséges.
-4. **Hogyan kezeljem a nagy adathalmazokat az Aspose.Cells-ben a teljesítményproblémák elkerülése érdekében?**
-   - Hatékony adatfeldolgozási módszereket alkalmazzon, és biztosítsa az erőforrások megfelelő felhasználását.
-5. **Testreszabhatom egy ODS fájl tartalmát az Aspose.Cells segítségével?**
-   - Természetesen! Mentés előtt módosíthatod a munkalapokat, cellákat, stílusokat és egyebeket.
+
+**Mi a munkafüzet ODS formátumban történő mentésének fő előnye?**  
+Platformfüggetlen kompatibilitást és könnyű formátumbeállításokat kínál.
+
+**Átalakíthatok meglévő Excel fájlokat ODS formátumba az Aspose.Cells használatával?**  
+Igen, betölthet egy meglévő XLSX fájlt, és ODS-ként mentheti el.
+
+**Vannak-e költségek az Aspose.Cells for .NET használatának?**  
+Bár ingyenes próbaverzió áll rendelkezésre, a teljes funkciók használatához licenc vásárlása vagy ideiglenes licenc igénylése szükséges.
+
+**Hogyan kezeljem a nagy adathalmazokat az Aspose.Cells-ben a teljesítményproblémák elkerülése érdekében?**  
+Hatékony adatfeldolgozási módszereket alkalmazzon, és biztosítsa az erőforrások megfelelő felhasználását.
+
+**Testreszabhatom egy ODS fájl tartalmát az Aspose.Cells segítségével?**  
+Természetesen! Mentés előtt módosíthatod a munkalapokat, cellákat, stílusokat és egyebeket.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

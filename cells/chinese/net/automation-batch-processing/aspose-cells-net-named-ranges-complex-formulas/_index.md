@@ -140,20 +140,20 @@ book.Save(@"YOUR_OUTPUT_DIRECTORY\outputSettingComplexFormulaOfRange.xlsx");
 
 ## 常见问题解答部分
 
-1. **什么是 Aspose.Cells for .NET？**  
-   一个允许开发人员在 .NET 应用程序中以编程方式创建、操作和转换 Excel 文件的库。
+**什么是 Aspose.Cells for .NET？**  
+一个允许开发人员在 .NET 应用程序中以编程方式创建、操作和转换 Excel 文件的库。
 
-2. **我可以将 Aspose.Cells 与 ASP.NET 项目一起使用吗？**  
-   是的，它与基于 Web 的 .NET 应用程序无缝集成。
+**我可以将 Aspose.Cells 与 ASP.NET 项目一起使用吗？**  
+是的，它与基于 Web 的 .NET 应用程序无缝集成。
 
-3. **命名范围如何改善数据管理？**  
-   它们提供了一种通过名称引用特定单元格或单元格范围的方法，使公式更易于阅读和管理。
+**命名范围如何改善数据管理？**  
+它们提供了一种通过名称引用特定单元格或单元格范围的方法，使公式更易于阅读和管理。
 
-4. **在 Excel 工作簿中使用复杂公式有哪些好处？**  
-   复杂的公式可以实现电子表格中的高级计算和自动化，减少手动错误并提高效率。
+**在 Excel 工作簿中使用复杂公式有哪些好处？**  
+复杂的公式可以实现电子表格中的高级计算和自动化，减少手动错误并提高效率。
 
-5. **在哪里可以找到有关 Aspose.Cells for .NET 的更多信息？**  
-   访问 [Aspose 文档](https://reference.aspose.com/cells/net/) 以获取详细的指南和资源。
+**在哪里可以找到有关 Aspose.Cells for .NET 的更多信息？**  
+访问 [Aspose 文档](https://reference.aspose.com/cells/net/) 以获取详细的指南和资源。
 
 ## 资源
 

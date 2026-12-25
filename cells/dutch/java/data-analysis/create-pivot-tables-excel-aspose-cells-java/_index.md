@@ -181,20 +181,20 @@ De volgende stappen zijn het experimenteren met verschillende datasets en het ve
 
 ## FAQ-sectie
 
-1. **Kan ik Aspose.Cells voor Java gebruiken zonder licentie?**
-   - Ja, maar er zijn enkele beperkingen, zoals evaluatiewatermerken op gegenereerde documenten.
+**Kan ik Aspose.Cells voor Java gebruiken zonder licentie?**  
+Ja, maar er zijn enkele beperkingen, zoals evaluatiewatermerken op gegenereerde documenten.
 
-2. **Hoe verwerk ik grote datasets in Excel met Aspose.Cells?**
-   - Gebruik efficiënte technieken voor het laden van gegevens en optimaliseer het geheugenbeheer van uw Java-applicatie.
+**Hoe verwerk ik grote datasets in Excel met Aspose.Cells?**  
+Gebruik efficiënte technieken voor het laden van gegevens en optimaliseer het geheugenbeheer van uw Java-applicatie.
 
-3. **Is het mogelijk om meerdere draaitabellen in één werkmap te maken?**
-   - Jazeker, u kunt meerdere draaitabellen in verschillende werkbladen binnen één werkmap toevoegen.
+**Is het mogelijk om meerdere draaitabellen in één werkmap te maken?**  
+Jazeker, u kunt meerdere draaitabellen in verschillende werkbladen binnen één werkmap toevoegen.
 
-4. **Wat zijn de beste werkwijzen voor het opmaken van draaitabelvelden?**
-   - Gebruik de ingebouwde stijlen en opmaken van Aspose.Cells om consistentie en leesbaarheid te behouden.
+**Wat zijn de beste werkwijzen voor het opmaken van draaitabelvelden?**  
+Gebruik de ingebouwde stijlen en opmaken van Aspose.Cells om consistentie en leesbaarheid te behouden.
 
-5. **Hoe werk ik een bestaande draaitabel in Excel bij met Aspose.Cells?**
-   - Open het draaitabelobject, wijzig de eigenschappen of gegevensbronnen en sla de werkmap opnieuw op.
+**Hoe werk ik een bestaande draaitabel in Excel bij met Aspose.Cells?**  
+Open het draaitabelobject, wijzig de eigenschappen of gegevensbronnen en sla de werkmap opnieuw op.
 
 ## Bronnen
 

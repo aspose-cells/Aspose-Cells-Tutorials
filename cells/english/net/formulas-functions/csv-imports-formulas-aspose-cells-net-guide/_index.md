@@ -114,16 +114,21 @@ When dealing with large datasets:
 By now, you should have a solid understanding of how to import CSV files containing formulas into Excel using Aspose.Cells for .NET. This capability is crucial for maintaining the integrity and functionality of your data when transitioning between formats or platforms. To further explore what Aspose.Cells can do, consider experimenting with other features such as charting and advanced data manipulation.
 
 ## FAQ Section
-1. **Can I import CSV files that contain formulas into Excel without losing them?**
-   - Yes, using the `HasFormula` option in TxtLoadOptions ensures formulas are preserved during imports.
-2. **How do I handle large CSV files with Aspose.Cells for .NET?**
-   - Adjust memory settings and consider processing data in chunks if necessary to optimize performance.
-3. **Is it possible to import a CSV starting from a specific cell in Excel using Aspose.Cells?**
-   - Absolutely, utilize the `ImportCSV` method with specified row and column indices to achieve this.
-4. **What should I do if my formulas aren't working after importing?**
-   - Double-check the TxtLoadOptions configuration and ensure your formulas are correctly formatted for Excel compatibility.
-5. **Can Aspose.Cells handle CSV files with different delimiters?**
-   - Yes, set the `Separator` property in TxtLoadOptions to match your file's delimiter (e.g., semicolon or tab).
+
+**Can I import CSV files that contain formulas into Excel without losing them?**  
+Yes, using the `HasFormula` option in TxtLoadOptions ensures formulas are preserved during imports.
+
+**How do I handle large CSV files with Aspose.Cells for .NET?**  
+Adjust memory settings and consider processing data in chunks if necessary to optimize performance.
+
+**Is it possible to import a CSV starting from a specific cell in Excel using Aspose.Cells?**  
+Absolutely, utilize the `ImportCSV` method with specified row and column indices to achieve this.
+
+**What should I do if my formulas aren't working after importing?**  
+Double-check the TxtLoadOptions configuration and ensure your formulas are correctly formatted for Excel compatibility.
+
+**Can Aspose.Cells handle CSV files with different delimiters?**  
+Yes, set the `Separator` property in TxtLoadOptions to match your file's delimiter (e.g., semicolon or tab).
 
 ## Resources
 - [Aspose.Cells Documentation](https://reference.aspose.com/cells/net/)

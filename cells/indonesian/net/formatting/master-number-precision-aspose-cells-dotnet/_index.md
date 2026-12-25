@@ -137,20 +137,20 @@ Cobalah menerapkan solusi ini dalam proyek Anda hari ini untuk menjaga ketepatan
 
 ## GYIK szekció
 
-1. **Apa manfaat pengaturan angka penting?**
-   - Memastikan keakuratan numerik dengan mengendalikan berapa banyak digit bermakna yang disimpan, mengurangi kesalahan pembulatan dan ketidakkonsistenan data.
+**Apa manfaat pengaturan angka penting?**  
+Memastikan keakuratan numerik dengan mengendalikan berapa banyak digit bermakna yang disimpan, mengurangi kesalahan pembulatan dan ketidakkonsistenan data.
 
-2. **Bisakah saya mengubah angka penting setelah membuat buku kerja?**
-   - Ya, `CellsHelper.SignificantDigits` dapat diatur kapan saja sebelum menyimpan buku kerja Anda.
+**Bisakah saya mengubah angka penting setelah membuat buku kerja?**  
+Ya, `CellsHelper.SignificantDigits` dapat diatur kapan saja sebelum menyimpan buku kerja Anda.
 
-3. **Bagaimana Aspose.Cells menangani file Excel berukuran besar secara efisien?**
-   - Dengan menggunakan teknik yang menghemat memori dan memperbolehkan pemrosesan dalam potongan-potongan untuk mengelola penggunaan sumber daya secara efektif.
+**Bagaimana Aspose.Cells menangani file Excel berukuran besar secara efisien?**  
+Dengan menggunakan teknik yang menghemat memori dan memperbolehkan pemrosesan dalam potongan-potongan untuk mengelola penggunaan sumber daya secara efektif.
 
-4. **Az Aspose.Cells kompatibilis az összes .NET verzióval?**
-   - Ya, ini mendukung berbagai versi .NET Framework dan Core.
+**Az Aspose.Cells kompatibilis az összes .NET verzióval?**  
+Ya, ini mendukung berbagai versi .NET Framework dan Core.
 
-5. **Hol találok további forrásokat az Aspose.Cells for .NET-tel kapcsolatban?**
-   - Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/net/) dan jelajahi forum komunitas untuk panduan tambahan.
+**Hol találok további forrásokat az Aspose.Cells for .NET-tel kapcsolatban?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/net/) dan jelajahi forum komunitas untuk panduan tambahan.
 
 ## Erőforrás
 

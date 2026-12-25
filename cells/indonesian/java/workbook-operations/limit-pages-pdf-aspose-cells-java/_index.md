@@ -115,16 +115,20 @@ Untuk menambah pengetahuan Anda, jelajahi fitur-fitur tambahan yang ditawarkan o
 
 ## GYIK szekció
 
-1. **Hogyan kezdjem el az Aspose.Cells használatát?**
-   - Mulailah dengan mengunduh pustaka dan mengintegrasikannya ke proyek Java Anda menggunakan Maven atau Gradle.
-2. **Bisakah saya membatasi halaman ke rentang yang tidak berurutan?**
-   - Ya, Anda dapat mengatur indeks halaman tertentu untuk mencapai ini.
-3. **Bagaimana jika PDF saya masih berisi semua halaman?**
-   - Periksa kembali `PdfSaveOptions` konfigurasi untuk pengaturan indeks dan jumlah yang benar.
-4. **Apakah ada cara untuk melihat pratinjau PDF sebelum menyimpannya?**
-   - Anda mungkin memerlukan pustaka atau alat tambahan untuk melihat pratinjau, karena Aspose.Cells berfokus pada pembuatan dan manipulasi file.
-5. **Bagaimana saya dapat menangani masalah lisensi dengan Aspose.Cells?**
-   - Manfaatkan uji coba gratis untuk pengujian awal, lalu ajukan lisensi sementara jika diperlukan sebelum membeli.
+**Hogyan kezdjem el az Aspose.Cells használatát?**  
+Mulailah dengan mengunduh pustaka dan mengintegrasikannya ke proyek Java Anda menggunakan Maven atau Gradle.
+
+**Bisakah saya membatasi halaman ke rentang yang tidak berurutan?**  
+Ya, Anda dapat mengatur indeks halaman tertentu untuk mencapai ini.
+
+**Bagaimana jika PDF saya masih berisi semua halaman?**  
+Periksa kembali `PdfSaveOptions` konfigurasi untuk pengaturan indeks dan jumlah yang benar.
+
+**Apakah ada cara untuk melihat pratinjau PDF sebelum menyimpannya?**  
+Anda mungkin memerlukan pustaka atau alat tambahan untuk melihat pratinjau, karena Aspose.Cells berfokus pada pembuatan dan manipulasi file.
+
+**Bagaimana saya dapat menangani masalah lisensi dengan Aspose.Cells?**  
+Manfaatkan uji coba gratis untuk pengujian awal, lalu ajukan lisensi sementara jika diperlukan sebelum membeli.
 
 ## Erőforrás
 - **Dokumentáció**: [Dokumentasi Java Aspose.Cells](https://reference.aspose.com/cells/java/)

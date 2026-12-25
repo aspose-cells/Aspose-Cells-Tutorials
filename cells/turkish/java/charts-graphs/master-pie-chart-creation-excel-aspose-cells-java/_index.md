@@ -165,9 +165,12 @@ Performansı optimize etmek için:
 Bu kılavuzu takip ederek, Aspose.Cells for Java kullanarak Excel'de pasta grafikleri oluşturmayı, yapılandırmayı ve özelleştirmeyi öğrendiniz. Bu güçlü kitaplık, geliştiricilerin gelişmiş elektronik tablo işlevlerini Java uygulamalarına sorunsuz bir şekilde entegre etmelerini sağlar.
 Daha fazla araştırma için diğer grafik türlerini incelemeyi veya Aspose.Cells tarafından sunulan ek özellikler ile veri işleme yeteneklerinizi genişletmeyi düşünebilirsiniz.
 ## SSS Bölümü
-1. **Aspose.Cells'i ücretsiz kullanabilir miyim?**
-   - Evet, ücretsiz deneme mevcuttur. Sınırlamalar olmadan tam özellik erişimi için geçici lisans başvurusunda bulunabilirsiniz.
-2. **Aspose.Cells kullanarak başka grafik türleri oluşturmak mümkün müdür?**
-   - Kesinlikle! Ayarlayarak çubuk grafikler, çizgi grafikler ve daha fazlasını oluşturabilirsiniz. `ChartType`.
-3. **Excel'de Java ile büyük veri kümelerini nasıl işlerim?**
-   - Verimli veri yükleme tekniklerini kullanın ve çok büyük dosyalar için akış sağlamayı düşünün.
+
+**Aspose.Cells'i ücretsiz kullanabilir miyim?**  
+Evet, ücretsiz deneme mevcuttur. Sınırlamalar olmadan tam özellik erişimi için geçici lisans başvurusunda bulunabilirsiniz.
+
+**Aspose.Cells kullanarak başka grafik türleri oluşturmak mümkün müdür?**  
+Kesinlikle! Ayarlayarak çubuk grafikler, çizgi grafikler ve daha fazlasını oluşturabilirsiniz. `ChartType`.
+
+**Excel'de Java ile büyük veri kümelerini nasıl işlerim?**  
+Verimli veri yükleme tekniklerini kullanın ve çok büyük dosyalar için akış sağlamayı düşünün.

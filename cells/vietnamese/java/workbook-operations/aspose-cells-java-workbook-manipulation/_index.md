@@ -158,16 +158,21 @@ Bây giờ bạn đã nắm vững những điều cơ bản về việc tạo v
 Để được hỗ trợ hoặc phản hồi, hãy tham gia [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9).
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Cells dành cho Java là gì?**
-   - Đây là một thư viện mạnh mẽ để thao tác các tệp Excel theo chương trình trong các ứng dụng Java.
-2. **Làm thế nào để xử lý các tệp Excel lớn bằng Aspose.Cells?**
-   - Tối ưu hóa cài đặt bộ nhớ và sử dụng các phương pháp xử lý dữ liệu hiệu quả do thư viện cung cấp.
-3. **Tôi có thể định dạng ô bằng Aspose.Cells không?**
-   - Có, bạn có thể áp dụng nhiều tùy chọn định dạng khác nhau để cải thiện giao diện của bảng tính.
-4. **Có thể thêm công thức vào ô không?**
-   - Hoàn toàn có thể! Aspose.Cells hỗ trợ thêm và tính toán các công thức Excel trong sổ làm việc.
-5. **Tôi phải làm gì nếu phiên bản thư viện của tôi đã lỗi thời?**
-   - Kiểm tra [Trang tải xuống Aspose](https://releases.aspose.com/cells/java/) để cập nhật và nâng cấp các phụ thuộc của bạn cho phù hợp.
+
+**Aspose.Cells dành cho Java là gì?**  
+Đây là một thư viện mạnh mẽ để thao tác các tệp Excel theo chương trình trong các ứng dụng Java.
+
+**Làm thế nào để xử lý các tệp Excel lớn bằng Aspose.Cells?**  
+Tối ưu hóa cài đặt bộ nhớ và sử dụng các phương pháp xử lý dữ liệu hiệu quả do thư viện cung cấp.
+
+**Tôi có thể định dạng ô bằng Aspose.Cells không?**  
+Có, bạn có thể áp dụng nhiều tùy chọn định dạng khác nhau để cải thiện giao diện của bảng tính.
+
+**Có thể thêm công thức vào ô không?**  
+Hoàn toàn có thể! Aspose.Cells hỗ trợ thêm và tính toán các công thức Excel trong sổ làm việc.
+
+**Tôi phải làm gì nếu phiên bản thư viện của tôi đã lỗi thời?**  
+Kiểm tra [Trang tải xuống Aspose](https://releases.aspose.com/cells/java/) để cập nhật và nâng cấp các phụ thuộc của bạn cho phù hợp.
 
 ## Tài nguyên
 - **Tài liệu**: Khám phá hướng dẫn chi tiết tại [Tài liệu Java Aspose.Cells](https://reference.aspose.com/cells/java/).

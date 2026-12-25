@@ -160,20 +160,20 @@ Sẵn sàng nâng cao kỹ năng xử lý Java và Excel của bạn lên một 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Cells for Java được sử dụng để làm gì?**
-   - Đây là một thư viện mạnh mẽ để quản lý và thao tác các tệp Excel theo chương trình, cung cấp các tính năng như đọc, ghi và chuyển đổi dữ liệu Excel.
+**Aspose.Cells for Java được sử dụng để làm gì?**  
+Đây là một thư viện mạnh mẽ để quản lý và thao tác các tệp Excel theo chương trình, cung cấp các tính năng như đọc, ghi và chuyển đổi dữ liệu Excel.
 
-2. **Làm thế nào để cài đặt Aspose.Cells vào dự án Java của tôi?**
-   - Sử dụng Maven hoặc Gradle để bao gồm phần phụ thuộc như được hiển thị ở trên, đảm bảo bạn đã chỉ định đúng phiên bản.
+**Làm thế nào để cài đặt Aspose.Cells vào dự án Java của tôi?**  
+Sử dụng Maven hoặc Gradle để bao gồm phần phụ thuộc như được hiển thị ở trên, đảm bảo bạn đã chỉ định đúng phiên bản.
 
-3. **Tôi có thể chỉ tải các phạm vi cụ thể trong một bảng tính không?**
-   - Trong khi hướng dẫn này tập trung vào việc tải toàn bộ trang tính, Aspose.Cells cũng hỗ trợ tải các phạm vi ô cụ thể nếu cần.
+**Tôi có thể chỉ tải các phạm vi cụ thể trong một bảng tính không?**  
+Trong khi hướng dẫn này tập trung vào việc tải toàn bộ trang tính, Aspose.Cells cũng hỗ trợ tải các phạm vi ô cụ thể nếu cần.
 
-4. **Tôi phải làm gì nếu ứng dụng của tôi bị sập do vấn đề bộ nhớ?**
-   - Hãy cân nhắc sử dụng bộ lọc tùy chỉnh để giảm lượng dữ liệu được tải cùng lúc và điều chỉnh cài đặt bộ nhớ JVM cho phù hợp.
+**Tôi phải làm gì nếu ứng dụng của tôi bị sập do vấn đề bộ nhớ?**  
+Hãy cân nhắc sử dụng bộ lọc tùy chỉnh để giảm lượng dữ liệu được tải cùng lúc và điều chỉnh cài đặt bộ nhớ JVM cho phù hợp.
 
-5. **Tôi có thể tìm thêm tài nguyên về Aspose.Cells cho Java ở đâu?**
-   - Thăm nom [Tài liệu của Aspose](https://reference.aspose.com/cells/java/) để có hướng dẫn và ví dụ toàn diện.
+**Tôi có thể tìm thêm tài nguyên về Aspose.Cells cho Java ở đâu?**  
+Thăm nom [Tài liệu của Aspose](https://reference.aspose.com/cells/java/) để có hướng dẫn và ví dụ toàn diện.
 
 ## Tài nguyên
 

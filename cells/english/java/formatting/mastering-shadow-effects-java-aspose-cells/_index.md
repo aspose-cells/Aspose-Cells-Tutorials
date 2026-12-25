@@ -142,16 +142,20 @@ You now know how to apply shadow effects using Aspose.Cells for Java, allowing y
 
 ## FAQ Section
 
-1. **How do I apply shadow effects to multiple shapes?**
-   - Loop through the shape collection and apply the `ShadowEffect` to each shape.
-2. **Can I adjust shadow colors in Aspose.Cells?**
-   - Yes, use the `setColor()` method on `ShadowEffect`.
-3. **What if my workbook isn’t saving correctly after applying effects?**
-   - Ensure your file path is correct and that you have write permissions.
-4. **How do I handle large Excel files efficiently with Aspose.Cells?**
-   - Use memory-efficient techniques such as streaming data processing.
-5. **Is it possible to apply other visual effects using Aspose.Cells?**
-   - Absolutely! Explore gradient fills, 3D effects, and more in the [Aspose documentation](https://reference.aspose.com/cells/java/).
+**How do I apply shadow effects to multiple shapes?**  
+Loop through the shape collection and apply the `ShadowEffect` to each shape.
+
+**Can I adjust shadow colors in Aspose.Cells?**  
+Yes, use the `setColor()` method on `ShadowEffect`.
+
+**What if my workbook isn’t saving correctly after applying effects?**  
+Ensure your file path is correct and that you have write permissions.
+
+**How do I handle large Excel files efficiently with Aspose.Cells?**  
+Use memory-efficient techniques such as streaming data processing.
+
+**Is it possible to apply other visual effects using Aspose.Cells?**  
+Absolutely! Explore gradient fills, 3D effects, and more in the [Aspose documentation](https://reference.aspose.com/cells/java/).
 
 ## Resources
 

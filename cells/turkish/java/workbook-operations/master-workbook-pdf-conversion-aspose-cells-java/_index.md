@@ -171,16 +171,20 @@ Becerilerinizi daha da ileriye taşımaya hazır mısınız? [Aspose.Cells belge
 
 ## SSS Bölümü
 
-1. **Aspose.Cells Java'nın deneme sürümünü nasıl kurarım?**
-   - İndir [Aspose Ücretsiz Deneme Sayfası](https://releases.aspose.com/cells/java/).
-2. **Aspose.Cells for Java kullanarak belirli sayfaları PDF'e kaydedebilir miyim?**
-   - Evet, uygulayarak `IPageSavingCallback` arayüz.
-3. **Çalışma kitaplarını PDF olarak kaydederken karşılaşılan yaygın sorunlar nelerdir?**
-   - Dosya yolu hataları ve lisans kısıtlamaları sıklıkla karşılaşılan sorunlardır.
-4. **Aspose.Cells ile büyük Excel dosyalarını nasıl işlerim?**
-   - Bellek kullanımını optimize edin ve JVM ayarlarını buna göre yapılandırın.
-5. **Aspose.Cells Java için desteği nereden alabilirim?**
-   - Ziyaret edin [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9) yardım için.
+**Aspose.Cells Java'nın deneme sürümünü nasıl kurarım?**  
+İndir [Aspose Ücretsiz Deneme Sayfası](https://releases.aspose.com/cells/java/).
+
+**Aspose.Cells for Java kullanarak belirli sayfaları PDF'e kaydedebilir miyim?**  
+Evet, uygulayarak `IPageSavingCallback` arayüz.
+
+**Çalışma kitaplarını PDF olarak kaydederken karşılaşılan yaygın sorunlar nelerdir?**  
+Dosya yolu hataları ve lisans kısıtlamaları sıklıkla karşılaşılan sorunlardır.
+
+**Aspose.Cells ile büyük Excel dosyalarını nasıl işlerim?**  
+Bellek kullanımını optimize edin ve JVM ayarlarını buna göre yapılandırın.
+
+**Aspose.Cells Java için desteği nereden alabilirim?**  
+Ziyaret edin [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9) yardım için.
 
 ## Kaynaklar
 - **Belgeler:** Kapsamlı rehber [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/java)

@@ -156,20 +156,20 @@ För att fortsätta utforska Aspose.Cells funktioner, överväg att fördjupa di
 
 ## FAQ-sektion
 
-1. **Vad är smarta markörer?**
-   - Smarta markörer i Aspose.Cells för .NET fungerar som platshållare i Excel-mallar som automatiskt kan ersättas med faktiska data under bearbetningen.
+**Vad är smarta markörer?**  
+Smarta markörer i Aspose.Cells för .NET fungerar som platshållare i Excel-mallar som automatiskt kan ersättas med faktiska data under bearbetningen.
 
-2. **Hur hanterar jag stora datamängder effektivt?**
-   - Dela upp din datauppsättning i mindre bitar och bearbeta dem stegvis för att förhindra minnesöverskott.
+**Hur hanterar jag stora datamängder effektivt?**  
+Dela upp din datauppsättning i mindre bitar och bearbeta dem stegvis för att förhindra minnesöverskott.
 
-3. **Kan jag integrera Aspose.Cells med andra applikationer?**
-   - Ja, Aspose.Cells för .NET kan integreras med olika system som CRM eller ERP för att automatisera dataarbetsflöden.
+**Kan jag integrera Aspose.Cells med andra applikationer?**  
+Ja, Aspose.Cells för .NET kan integreras med olika system som CRM eller ERP för att automatisera dataarbetsflöden.
 
-4. **Finns det en gratisversion av Aspose.Cells?**
-   - En testversion finns tillgänglig som låter dig testa funktionerna, även om den har begränsningar jämfört med den fullständiga licensierade versionen.
+**Finns det en gratisversion av Aspose.Cells?**  
+En testversion finns tillgänglig som låter dig testa funktionerna, även om den har begränsningar jämfört med den fullständiga licensierade versionen.
 
-5. **Vad ska jag göra om smarta markörer inte bearbetas korrekt?**
-   - Dubbelkolla mallens platshållarsyntax och se till att den matchar din datakällstruktur korrekt.
+**Vad ska jag göra om smarta markörer inte bearbetas korrekt?**  
+Dubbelkolla mallens platshållarsyntax och se till att den matchar din datakällstruktur korrekt.
 
 ## Resurser
 

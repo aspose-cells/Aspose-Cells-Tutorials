@@ -193,20 +193,20 @@ Készen állsz kipróbálni? Kezdd el alkalmazni ezeket a technikákat a projekt
 
 ## GYIK szekció
 
-1. **Hogyan kezelhetem a nem támogatott OLE objektumformátumokat?**
-   - Ismeretlen vagy nem támogatott formátumok esetén használja a `FileFormatType.Unknown` esetet, és szükség szerint implementáljon egyéni logikát.
+**Hogyan kezelhetem a nem támogatott OLE objektumformátumokat?**  
+Ismeretlen vagy nem támogatott formátumok esetén használja a `FileFormatType.Unknown` esetet, és szükség szerint implementáljon egyéni logikát.
 
-2. **Az Aspose.Cells hatékonyan tudja kezelni a nagy Excel fájlokat?**
-   - Igen, teljesítményre van optimalizálva. A hatékonyság megőrzése érdekében érdemes lehet nagyon nagy adathalmazok esetén kötegelt feldolgozást alkalmazni.
+**Az Aspose.Cells hatékonyan tudja kezelni a nagy Excel fájlokat?**  
+Igen, teljesítményre van optimalizálva. A hatékonyság megőrzése érdekében érdemes lehet nagyon nagy adathalmazok esetén kötegelt feldolgozást alkalmazni.
 
-3. **Mi van, ha a kicsomagolt fájl formátuma helytelen?**
-   - Ellenőrizze kétszer a `FileFormatType` a switch utasításban, és ügyeljen a formátumok helyes megfeleltetésére.
+**Mi van, ha a kicsomagolt fájl formátuma helytelen?**  
+Ellenőrizze kétszer a `FileFormatType` a switch utasításban, és ügyeljen a formátumok helyes megfeleltetésére.
 
-4. **Ingyenesen használható az Aspose.Cells .NET?**
-   - Kezdheti egy 30 napos ingyenes próbaidőszakkal, és licenceket vásárolhat a hosszabb használathoz.
+**Ingyenesen használható az Aspose.Cells .NET?**  
+Kezdheti egy 30 napos ingyenes próbaidőszakkal, és licenceket vásárolhat a hosszabb használathoz.
 
-5. **Hogyan integrálhatom a kinyert OLE objektumokat más rendszerekbe?**
-   - Használjon szabványos fájl I/O műveleteket vagy integrációs eszközöket a fájlok kívánt rendszerre való áthelyezéséhez.
+**Hogyan integrálhatom a kinyert OLE objektumokat más rendszerekbe?**  
+Használjon szabványos fájl I/O műveleteket vagy integrációs eszközöket a fájlok kívánt rendszerre való áthelyezéséhez.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Cells .NET dokumentáció](https://reference.aspose.com/cells/net/)

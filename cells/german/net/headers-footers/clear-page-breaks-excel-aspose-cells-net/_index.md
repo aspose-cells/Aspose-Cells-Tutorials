@@ -122,16 +122,21 @@ In dieser Anleitung haben Sie gelernt, wie Sie mit Aspose.Cells für .NET alle S
 Wir empfehlen Ihnen, diese Lösung auszuprobieren und die umfangreichen Funktionen von Aspose.Cells zu erkunden. Viel Spaß beim Programmieren!
 
 ## FAQ-Bereich
-1. **Was ist Aspose.Cells für .NET?**
-   - Eine leistungsstarke Bibliothek zur programmgesteuerten Bearbeitung von Excel-Dateien mit C#.
-2. **Wie installiere ich Aspose.Cells in meinem Projekt?**
-   - Verwenden Sie die .NET-CLI oder den Paket-Manager, um es als Abhängigkeit hinzuzufügen.
-3. **Kann ich Aspose.Cells verwenden, ohne eine Lizenz zu erwerben?**
-   - Ja, beginnen Sie mit einer kostenlosen Testversion oder erwerben Sie eine temporäre Lizenz für erweiterten Zugriff.
-4. **Ist diese Methode mit allen Versionen von Excel-Dateien kompatibel?**
-   - Ja, Aspose.Cells unterstützt verschiedene Formate, einschließlich .xls und .xlsx.
-5. **Was passiert, wenn beim Speichern der Datei Fehler auftreten?**
-   - Stellen Sie sicher, dass die Verzeichnispfade korrekt sind und prüfen Sie, ob ausreichende Schreibberechtigungen vorhanden sind.
+
+**Was ist Aspose.Cells für .NET?**  
+Eine leistungsstarke Bibliothek zur programmgesteuerten Bearbeitung von Excel-Dateien mit C#.
+
+**Wie installiere ich Aspose.Cells in meinem Projekt?**  
+Verwenden Sie die .NET-CLI oder den Paket-Manager, um es als Abhängigkeit hinzuzufügen.
+
+**Kann ich Aspose.Cells verwenden, ohne eine Lizenz zu erwerben?**  
+Ja, beginnen Sie mit einer kostenlosen Testversion oder erwerben Sie eine temporäre Lizenz für erweiterten Zugriff.
+
+**Ist diese Methode mit allen Versionen von Excel-Dateien kompatibel?**  
+Ja, Aspose.Cells unterstützt verschiedene Formate, einschließlich .xls und .xlsx.
+
+**Was passiert, wenn beim Speichern der Datei Fehler auftreten?**  
+Stellen Sie sicher, dass die Verzeichnispfade korrekt sind und prüfen Sie, ob ausreichende Schreibberechtigungen vorhanden sind.
 
 ## Ressourcen
 - **Dokumentation:** [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/)

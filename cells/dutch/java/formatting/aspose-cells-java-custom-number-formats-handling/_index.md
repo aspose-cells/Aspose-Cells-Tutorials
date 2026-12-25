@@ -171,16 +171,21 @@ In deze tutorial heb je geleerd hoe je een werkmap maakt en configureert met Asp
 Ontdek de verdere functionaliteiten van Aspose.Cells, zoals geavanceerde gegevensanalyse of diagrammogelijkheden, om uw toepassingen te verbeteren.
 
 ## FAQ-sectie
-1. **Wat is Aspose.Cells voor Java?**
-   Aspose.Cells voor Java is een krachtige bibliotheek die is ontworpen om Excel-bestanden programmatisch te beheren in Java-toepassingen.
-2. **Kan ik Aspose.Cells gebruiken zonder licentie?**
-   Ja, u kunt het met beperkingen gebruiken door een gratis proeflicentie te verkrijgen van de [Aspose-website](https://releases.aspose.com/cells/java/).
-3. **Hoe ga ik om met ongeldige aangepaste getalnotaties?**
-   Implementeer uitzonderingsafhandeling rondom uw `setCustom` methodeaanroepen om fouten op een elegante manier te beheren.
-4. **Wat zijn enkele veelvoorkomende problemen bij het gebruik van Aspose.Cells?**
-   Veelvoorkomende uitdagingen zijn onder meer het beheren van grote datasets en het garanderen van geldige, aangepaste formaten. Deze kunnen worden opgelost door best practices voor prestatie-optimalisatie te volgen.
-5. **Is Aspose.Cells compatibel met alle Excel-versies?**
-   Ja, het ondersteunt een breed scala aan Excel-bestandsindelingen en -versies.
+
+**Wat is Aspose.Cells voor Java?**  
+Aspose.Cells voor Java is een krachtige bibliotheek die is ontworpen om Excel-bestanden programmatisch te beheren in Java-toepassingen.
+
+**Kan ik Aspose.Cells gebruiken zonder licentie?**  
+Ja, u kunt het met beperkingen gebruiken door een gratis proeflicentie te verkrijgen van de [Aspose-website](https://releases.aspose.com/cells/java/).
+
+**Hoe ga ik om met ongeldige aangepaste getalnotaties?**  
+Implementeer uitzonderingsafhandeling rondom uw `setCustom` methodeaanroepen om fouten op een elegante manier te beheren.
+
+**Wat zijn enkele veelvoorkomende problemen bij het gebruik van Aspose.Cells?**  
+Veelvoorkomende uitdagingen zijn onder meer het beheren van grote datasets en het garanderen van geldige, aangepaste formaten. Deze kunnen worden opgelost door best practices voor prestatie-optimalisatie te volgen.
+
+**Is Aspose.Cells compatibel met alle Excel-versies?**  
+Ja, het ondersteunt een breed scala aan Excel-bestandsindelingen en -versies.
 
 ## Bronnen
 - [Aspose.Cells-documentatie](https://reference.aspose.com/cells/java/)

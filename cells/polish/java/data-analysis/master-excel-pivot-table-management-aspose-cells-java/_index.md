@@ -178,20 +178,20 @@ Postępując zgodnie z tym przewodnikiem, masz teraz narzędzia potrzebne do efe
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Cells?**
-   - Biblioteka umożliwiająca programowe zarządzanie plikami Excela w różnych językach programowania, w tym Java.
-   
-2. **Jak obsługiwać wiele tabel przestawnych w arkuszu kalkulacyjnym?**
-   - Użyj struktur pętli, aby przejść przez kolekcję zwróconą przez `getPivotTables()`.
+**Czym jest Aspose.Cells?**  
+Biblioteka umożliwiająca programowe zarządzanie plikami Excela w różnych językach programowania, w tym Java.
 
-3. **Czy mogę dynamicznie aktualizować źródła danych tabel przestawnych?**
-   - Tak, Aspose.Cells pozwala na dynamiczną aktualizację zakresu źródeł danych tabel przestawnych.
-   
-4. **Czy jest jakaś różnica w wydajności pomiędzy usuwaniem tabel przestawnych według odniesienia i według pozycji?**
-   - Generalnie rzecz biorąc, w przypadku małych skoroszytów jest to pomijalne; jednak usuwanie odniesień do obiektów może być bardziej intuicyjne.
+**Jak obsługiwać wiele tabel przestawnych w arkuszu kalkulacyjnym?**  
+Użyj struktur pętli, aby przejść przez kolekcję zwróconą przez `getPivotTables()`.
 
-5. **Czy mogę efektywnie używać Aspose.Cells w przypadku dużych plików Excela?**
-   - Tak, stosowanie technik optymalizacji pamięci zapewnia wydajną obsługę większych plików.
+**Czy mogę dynamicznie aktualizować źródła danych tabel przestawnych?**  
+Tak, Aspose.Cells pozwala na dynamiczną aktualizację zakresu źródeł danych tabel przestawnych.
+
+**Czy jest jakaś różnica w wydajności pomiędzy usuwaniem tabel przestawnych według odniesienia i według pozycji?**  
+Generalnie rzecz biorąc, w przypadku małych skoroszytów jest to pomijalne; jednak usuwanie odniesień do obiektów może być bardziej intuicyjne.
+
+**Czy mogę efektywnie używać Aspose.Cells w przypadku dużych plików Excela?**  
+Tak, stosowanie technik optymalizacji pamięci zapewnia wydajną obsługę większych plików.
 
 ## Zasoby
 

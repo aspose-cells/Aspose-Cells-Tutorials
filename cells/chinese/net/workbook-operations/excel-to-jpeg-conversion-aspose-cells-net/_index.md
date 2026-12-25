@@ -123,16 +123,21 @@ bitmap.Save(outputDir + "SheetImage.out.jpg");
 下一步包括尝试不同的渲染选项，并探索 Aspose.Cells 的其他功能。更多详细信息，请参阅 [Aspose 文档](https://reference。aspose.com/cells/net/).
 
 ## 常见问题解答部分
-1. **我可以将 Excel 表转换为其他图像格式吗？**
-   - 是的，通过调整 `ImageType` 在 `ImageOrPrintOptions`，您可以输出PNG，BMP，GIF等。
-2. **如何处理大型 Excel 文件？**
-   - 考虑单独处理工作表或在转换之前优化数据以有效管理内存使用情况。
-3. **Aspose.Cells 需要许可证吗？**
-   - 虽然可以免费试用，但商业用途需要购买许可证。
-4. **这个过程可以在 .NET 应用程序中自动化吗？**
-   - 当然！将这些步骤集成到您的应用程序逻辑中，以实现批处理或事件驱动的转换。
-5. **如果遇到问题，我可以在哪里找到支持？**
-   - 这 [Aspose 论坛](https://forum.aspose.com/c/cells/9) 是向社区和 Aspose 员工寻求帮助的好地方。
+
+**我可以将 Excel 表转换为其他图像格式吗？**  
+是的，通过调整 `ImageType` 在 `ImageOrPrintOptions`，您可以输出PNG，BMP，GIF等。
+
+**如何处理大型 Excel 文件？**  
+考虑单独处理工作表或在转换之前优化数据以有效管理内存使用情况。
+
+**Aspose.Cells 需要许可证吗？**  
+虽然可以免费试用，但商业用途需要购买许可证。
+
+**这个过程可以在 .NET 应用程序中自动化吗？**  
+当然！将这些步骤集成到您的应用程序逻辑中，以实现批处理或事件驱动的转换。
+
+**如果遇到问题，我可以在哪里找到支持？**  
+这 [Aspose 论坛](https://forum.aspose.com/c/cells/9) 是向社区和 Aspose 员工寻求帮助的好地方。
 
 ## 资源
 - [文档](https://reference.aspose.com/cells/net/)

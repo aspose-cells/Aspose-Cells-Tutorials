@@ -135,20 +135,20 @@ Siap untuk mencobanya? Terapkan solusi ini dalam proyek Anda hari ini!
 
 ## GYIK szekció
 
-1. **Apa kegunaan utama penyortiran berdasarkan warna sel?**
-   - Penyortiran berdasarkan warna sel ideal untuk membedakan data secara visual dan mengotomatiskan tugas berdasarkan kondisi tertentu.
+**Apa kegunaan utama penyortiran berdasarkan warna sel?**  
+Penyortiran berdasarkan warna sel ideal untuk membedakan data secara visual dan mengotomatiskan tugas berdasarkan kondisi tertentu.
 
-2. **Bisakah saya mengurutkan beberapa kolom dengan warna berbeda secara bersamaan?**
-   - Ya, Anda dapat menambahkan beberapa kunci ke `DataSorter` objek, masing-masing dengan kriterianya sendiri.
+**Bisakah saya mengurutkan beberapa kolom dengan warna berbeda secara bersamaan?**  
+Ya, Anda dapat menambahkan beberapa kunci ke `DataSorter` objek, masing-masing dengan kriterianya sendiri.
 
-3. **Apa yang harus saya lakukan jika operasi penyortiran saya gagal?**
-   - Periksa masalah umum seperti referensi sel yang salah atau tipe data yang tidak didukung dalam kumpulan data Anda.
+**Apa yang harus saya lakukan jika operasi penyortiran saya gagal?**  
+Periksa masalah umum seperti referensi sel yang salah atau tipe data yang tidak didukung dalam kumpulan data Anda.
 
-4. **Apakah mungkin untuk mengurutkan data tanpa menggunakan Aspose.Cells?**
-   - Meskipun memungkinkan, Aspose.Cells menyediakan solusi yang lebih efisien dan kaya fitur yang dirancang untuk aplikasi .NET.
+**Apakah mungkin untuk mengurutkan data tanpa menggunakan Aspose.Cells?**  
+Meskipun memungkinkan, Aspose.Cells menyediakan solusi yang lebih efisien dan kaya fitur yang dirancang untuk aplikasi .NET.
 
-5. **Bagaimana saya bisa mendapatkan dukungan jika saya menghadapi masalah?**
-   - Látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9) untuk bantuan dari pakar dan pengembang komunitas.
+**Bagaimana saya bisa mendapatkan dukungan jika saya menghadapi masalah?**  
+Látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9) untuk bantuan dari pakar dan pengembang komunitas.
 
 ## Erőforrás
 - **Dokumentáció:** Jelajahi panduan terperinci di [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/).

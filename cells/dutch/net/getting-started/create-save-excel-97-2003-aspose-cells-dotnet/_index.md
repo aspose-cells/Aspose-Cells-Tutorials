@@ -209,21 +209,21 @@ Ontdek meer functies van Aspose.Cells door de [documentatie](https://reference.a
 
 ### Veelgestelde vragen
 
-1. **Kan ik werkboeken opslaan in andere formaten dan `.xls`?**
-   - Ja, Aspose.Cells ondersteunt verschillende formaten, waaronder `.xlsx`, `.csv`, `.pdf`, en meer.
+**Kan ik werkboeken opslaan in andere formaten dan `.xls`?**  
+Ja, Aspose.Cells ondersteunt verschillende formaten, waaronder `.xlsx`, `.csv`, `.pdf`, en meer.
 
-2. **Wat zijn de systeemvereisten voor het gebruik van Aspose.Cells?**
-   - Het draait op elke .NET-omgeving (Windows, Linux, macOS) met ondersteuning voor .NET Core, .NET Framework of .NET Standard.
+**Wat zijn de systeemvereisten voor het gebruik van Aspose.Cells?**  
+Het draait op elke .NET-omgeving (Windows, Linux, macOS) met ondersteuning voor .NET Core, .NET Framework of .NET Standard.
 
-3. **Hoe verwerk ik grote datasets in Excel-bestanden?**
-   - Gebruik efficiënte geheugenbeheertechnieken en overweeg asynchrone verwerking voor grote bestanden.
+**Hoe verwerk ik grote datasets in Excel-bestanden?**  
+Gebruik efficiënte geheugenbeheertechnieken en overweeg asynchrone verwerking voor grote bestanden.
 
-4. **Zit er een limiet aan het aantal vellen dat ik kan maken?**
-   - Er is geen strikte limiet, maar de prestaties kunnen afnemen bij een te groot aantal vellen of te veel data.
+**Zit er een limiet aan het aantal vellen dat ik kan maken?**  
+Er is geen strikte limiet, maar de prestaties kunnen afnemen bij een te groot aantal vellen of te veel data.
 
-5. **Wat moet ik doen als mijn opgeslagen bestand niet wordt geopend in Excel 97-2003?**
-   - Zorg ervoor dat u gebruikt `SaveFormat.Excel97To2003` en controleer de compatibiliteitsinstellingen op uw systeem.
-   - Controleer of u functies gebruikt die niet worden ondersteund in het 97-2003-formaat.
+**Wat moet ik doen als mijn opgeslagen bestand niet wordt geopend in Excel 97-2003?**  
+Zorg ervoor dat u gebruikt `SaveFormat.Excel97To2003` en controleer de compatibiliteitsinstellingen op uw systeem.
+- Controleer of u functies gebruikt die niet worden ondersteund in het 97-2003-formaat.
 
 Ontdek deze bronnen om uw begrip van Aspose.Cells te verdiepen:
 

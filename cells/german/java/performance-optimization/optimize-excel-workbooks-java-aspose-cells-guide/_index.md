@@ -185,10 +185,13 @@ In dieser Anleitung haben Sie gelernt, wie Sie Excel-Arbeitsmappen mit Aspose.Ce
 Bereit zum Einstieg? Implementieren Sie diese Lösung in Ihrem nächsten Projekt und erleben Sie die Leistungsfähigkeit der optimierten Excel-Verarbeitung!
 
 ## FAQ-Bereich
-1. **Was ist Aspose.Cells für Java?**
-   - Eine leistungsstarke Bibliothek zur programmgesteuerten Verwaltung von Excel-Dateien mit umfangreichen Funktionen zum Erstellen, Ändern und Speichern von Arbeitsmappen.
-2. **Wie verbessert LightCellsDataProvider die Leistung?**
-   - Es bietet eine speichereffiziente Möglichkeit, große Datensätze zu verarbeiten, indem Daten gestreamt werden, anstatt alles auf einmal in den Speicher zu laden.
-3. **Kann ich Aspose.Cells kostenlos nutzen?**
-   - Ja, Sie können eine temporäre Lizenz zu Evaluierungszwecken herunterladen oder eine Volllizenz für die kommerzielle Nutzung erwerben.
+
+**Was ist Aspose.Cells für Java?**  
+Eine leistungsstarke Bibliothek zur programmgesteuerten Verwaltung von Excel-Dateien mit umfangreichen Funktionen zum Erstellen, Ändern und Speichern von Arbeitsmappen.
+
+**Wie verbessert LightCellsDataProvider die Leistung?**  
+Es bietet eine speichereffiziente Möglichkeit, große Datensätze zu verarbeiten, indem Daten gestreamt werden, anstatt alles auf einmal in den Speicher zu laden.
+
+**Kann ich Aspose.Cells kostenlos nutzen?**  
+Ja, Sie können eine temporäre Lizenz zu Evaluierungszwecken herunterladen oder eine Volllizenz für die kommerzielle Nutzung erwerben.
 4. **Was sind die Hauptvorteile

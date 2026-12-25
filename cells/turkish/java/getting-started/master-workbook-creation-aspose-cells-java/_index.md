@@ -184,20 +184,20 @@ Bu eğitimde, Java için Aspose.Cells kullanarak bir çalışma kitabı oluştur
 
 ## SSS Bölümü
 
-1. **Aspose.Cells ile hangi Java sürümleri uyumludur?**
-   - Aspose.Cells Java 8 ve üzeri sürümlerle uyumludur.
-   
-2. **Aspose.Cells'i ticari projelerde kullanabilir miyim?**
-   - Evet, ancak ticari kullanım için lisans satın almanız gerekecektir.
+**Aspose.Cells ile hangi Java sürümleri uyumludur?**  
+Aspose.Cells Java 8 ve üzeri sürümlerle uyumludur.
 
-3. **Büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**
-   - Büyük veri kümelerini tamamen belleğe yüklemeden yönetmek için Aspose'un akış özelliklerini kullanın.
+**Aspose.Cells'i ticari projelerde kullanabilir miyim?**  
+Evet, ancak ticari kullanım için lisans satın almanız gerekecektir.
 
-4. **Aspose.Cells kullanarak koşullu biçimlendirme uygulamak mümkün müdür?**
-   - Evet, Aspose.Cells koşullu biçimlendirme de dahil olmak üzere çeşitli stil seçeneklerini destekler.
-   
-5. **Aspose.Cells Excel dosyalarında grafik oluşturabilir mi?**
-   - Kesinlikle! Grafik oluşturma ve özelleştirme için kapsamlı destek sağlar.
+**Büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**  
+Büyük veri kümelerini tamamen belleğe yüklemeden yönetmek için Aspose'un akış özelliklerini kullanın.
+
+**Aspose.Cells kullanarak koşullu biçimlendirme uygulamak mümkün müdür?**  
+Evet, Aspose.Cells koşullu biçimlendirme de dahil olmak üzere çeşitli stil seçeneklerini destekler.
+
+**Aspose.Cells Excel dosyalarında grafik oluşturabilir mi?**  
+Kesinlikle! Grafik oluşturma ve özelleştirme için kapsamlı destek sağlar.
 
 ## Kaynaklar
 

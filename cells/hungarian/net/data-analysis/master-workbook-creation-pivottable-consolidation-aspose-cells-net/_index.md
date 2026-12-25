@@ -169,20 +169,20 @@ Készen állsz arra, hogy az Excel automatizálásodat a következő szintre eme
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells .NET-hez?**
-   - Hatékony függvénykönyvtár Excel-fájlok kezeléséhez és automatizálásához .NET alkalmazásokban.
+**Mi az Aspose.Cells .NET-hez?**  
+Hatékony függvénykönyvtár Excel-fájlok kezeléséhez és automatizálásához .NET alkalmazásokban.
 
-2. **Hogyan alkalmazhatok különböző konszolidációs függvényeket egy kimutatásban?**
-   - Hozzáférés a `DataFields` a PivotTable gyűjteményéből, és állítsa be a kívánt függvényt, például `ConsolidationFunction.Average`.
+**Hogyan alkalmazhatok különböző konszolidációs függvényeket egy kimutatásban?**  
+Hozzáférés a `DataFields` a PivotTable gyűjteményéből, és állítsa be a kívánt függvényt, például `ConsolidationFunction.Average`.
 
-3. **Használhatom az Aspose.Cells for .NET-et más programozási nyelvekkel?**
-   - Igen, bár ez az oktatóanyag a C#-ra összpontosít, az Aspose.Cells Java, Python és más nyelvekhez is elérhető.
+**Használhatom az Aspose.Cells for .NET-et más programozási nyelvekkel?**  
+Igen, bár ez az oktatóanyag a C#-ra összpontosít, az Aspose.Cells Java, Python és más nyelvekhez is elérhető.
 
-4. **Milyen gyakori problémák merülhetnek fel munkafüzetek létrehozásakor?**
-   - Győződjön meg arról, hogy a fájlelérési utak helyesek, és kezelje a fájlhozzáférési engedélyekkel kapcsolatos kivételeket.
+**Milyen gyakori problémák merülhetnek fel munkafüzetek létrehozásakor?**  
+Győződjön meg arról, hogy a fájlelérési utak helyesek, és kezelje a fájlhozzáférési engedélyekkel kapcsolatos kivételeket.
 
-5. **Hogyan optimalizálhatom az Aspose.Cells teljesítményét az alkalmazásaimban?**
-   - A memória hatékony kezelése az objektumok megfelelő megsemmisítésével és az adatok kezelhető kötegekben történő feldolgozásával.
+**Hogyan optimalizálhatom az Aspose.Cells teljesítményét az alkalmazásaimban?**  
+A memória hatékony kezelése az objektumok megfelelő megsemmisítésével és az adatok kezelhető kötegekben történő feldolgozásával.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Cells .NET dokumentáció](https://reference.aspose.com/cells/net/)

@@ -124,16 +124,22 @@ Az Aspose.Cells for .NET használatával cellákhoz szegélyek hozzáadása egy 
 - Fedezze fel az Aspose.Cells további funkcióit, például a diagramokat vagy a képleteket.
 **Készen állsz a táblázataid fejlesztésére? Próbáld ki a szegélyek hozzáadását még ma az Aspose.Cells segítségével!**
 ## GYIK szekció
-1. **Mi az Aspose.Cells .NET-hez?**
-   - Egy olyan könyvtár, amely lehetővé teszi az Excel fájlok kezelését .NET alkalmazásokban a Microsoft Office telepítése nélkül.
-2. **Hogyan adhatok hozzá egyéni szegélystílusokat?**
-   - Használat `LineStyle` és `Color` ingatlanok a `Style.Borders` tömb a szegélyek testreszabásához.
-3. **Az Aspose.Cells hatékonyan tudja kezelni a nagy Excel fájlokat?**
-   - Igen, különféle lehetőségeket kínál a teljesítmény optimalizálására nagy adathalmazok esetén.
-4. **Hol találok további forrásokat az Aspose.Cells-szel kapcsolatban?**
-   - Látogatás [Aspose dokumentáció](https://reference.aspose.com/cells/net/) átfogó útmutatókért és API-referenciákért.
-5. **Van elérhető támogatás, ha problémákba ütközöm?**
-   - Igen, kérhetsz segítséget a [Aspose Fórum](https://forum.aspose.com/c/cells/9).
+
+**Mi az Aspose.Cells .NET-hez?**  
+Egy olyan könyvtár, amely lehetővé teszi az Excel fájlok kezelését .NET alkalmazásokban a Microsoft Office telepítése nélkül.
+
+**Hogyan adhatok hozzá egyéni szegélystílusokat?**  
+Használat `LineStyle` és `Color` ingatlanok a `Style.Borders` tömb a szegélyek testreszabásához.
+
+**Az Aspose.Cells hatékonyan tudja kezelni a nagy Excel fájlokat?**  
+Igen, különféle lehetőségeket kínál a teljesítmény optimalizálására nagy adathalmazok esetén.
+
+**Hol találok további forrásokat az Aspose.Cells-szel kapcsolatban?**  
+Látogatás [Aspose dokumentáció](https://reference.aspose.com/cells/net/) átfogó útmutatókért és API-referenciákért.
+
+**Van elérhető támogatás, ha problémákba ütközöm?**  
+Igen, kérhetsz segítséget a [Aspose Fórum](https://forum.aspose.com/c/cells/9).
+
 ## Erőforrás
 - **Dokumentáció**Részletes útmutatók itt: [Aspose dokumentáció](https://reference.aspose.com/cells/net/)
 - **Letöltés**Az Aspose.Cells használatának megkezdése innen: [itt](https://releases.aspose.com/cells/net/)

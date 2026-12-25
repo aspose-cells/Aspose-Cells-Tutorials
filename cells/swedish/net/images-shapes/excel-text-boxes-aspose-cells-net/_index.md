@@ -160,20 +160,21 @@ Genom att integrera Aspose.Cells för .NET kan du enkelt skapa och anpassa textr
 **Uppmaning till handling**Försök att implementera dessa lösningar i dina projekt och upplev de förbättrade funktionerna i Excel genom Aspose.Cells!
 
 ## Vanliga frågor (H2)
-1. **Hur installerar jag Aspose.Cells för .NET?**
-   - Använd antingen .NET CLI eller pakethanteraren som visas ovan för att lägga till den i ditt projekt.
 
-2. **Kan jag anpassa textrutetypsnitt med Aspose.Cells?**
-   - Ja, du kan ställa in teckensnittsegenskaper som färg, storlek och stil programmatiskt.
+**Hur installerar jag Aspose.Cells för .NET?**  
+Använd antingen .NET CLI eller pakethanteraren som visas ovan för att lägga till den i ditt projekt.
 
-3. **Vad är PlacementType i Aspose.Cells?**
-   - Den definierar hur en textruta beter sig i förhållande till kalkylbladet, till exempel FLYTANDE eller FLYTTA_OCH_STORLEK.
+**Kan jag anpassa textrutetypsnitt med Aspose.Cells?**  
+Ja, du kan ställa in teckensnittsegenskaper som färg, storlek och stil programmatiskt.
 
-4. **Hur lägger jag till hyperlänkar i textrutor?**
-   - Använda `addHyperlink` metoden på TextBox-objektet med önskad URL.
+**Vad är PlacementType i Aspose.Cells?**  
+Den definierar hur en textruta beter sig i förhållande till kalkylbladet, till exempel FLYTANDE eller FLYTTA_OCH_STORLEK.
 
-5. **Var kan jag hitta fler exempel på hur man använder Aspose.Cells för .NET?**
-   - Besök [Aspose-dokumentation](https://reference.aspose.com/cells/net/) och utforska olika handledningar och API-referenser.
+**Hur lägger jag till hyperlänkar i textrutor?**  
+Använda `addHyperlink` metoden på TextBox-objektet med önskad URL.
+
+**Var kan jag hitta fler exempel på hur man använder Aspose.Cells för .NET?**  
+Besök [Aspose-dokumentation](https://reference.aspose.com/cells/net/) och utforska olika handledningar och API-referenser.
 
 ## Resurser
 - **Dokumentation**: [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/)

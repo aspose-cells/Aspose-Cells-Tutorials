@@ -150,16 +150,20 @@ Gotowy do rozpoczęcia? Wdróż to rozwiązanie w swoim kolejnym projekcie i do�
 
 ## Sekcja FAQ
 
-1. **Do czego służy Aspose.Cells for .NET?**
-   - To potężna biblioteka służąca do programowego tworzenia, modyfikowania i konwertowania plików Excel.
-2. **Jak mogę efektywnie scalić dużą liczbę plików Excela?**
-   - Korzystaj z technik przetwarzania wsadowego, aby obsługiwać wiele plików jednocześnie, nie obciążając zasobów systemowych.
-3. **Co się stanie, jeśli scalony plik przekroczy limity arkuszy programu Excel?**
-   - Podczas scalania należy pamiętać o ograniczeniu liczby wierszy i kolumn na arkusz do 1 048 576.
-4. **Czy mogę używać Aspose.Cells dla .NET na dowolnej platformie?**
-   - Tak, jest kompatybilny z systemami Windows, Linux i macOS, pod warunkiem, że posiadasz obsługiwaną wersję środowiska .NET Framework.
-5. **Czy mogę liczyć na pomoc, jeśli wystąpią jakieś problemy?**
-   - Odwiedzać [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9) Aby uzyskać pomoc od społeczności i zespołu wsparcia Aspose.
+**Do czego służy Aspose.Cells for .NET?**  
+To potężna biblioteka służąca do programowego tworzenia, modyfikowania i konwertowania plików Excel.
+
+**Jak mogę efektywnie scalić dużą liczbę plików Excela?**  
+Korzystaj z technik przetwarzania wsadowego, aby obsługiwać wiele plików jednocześnie, nie obciążając zasobów systemowych.
+
+**Co się stanie, jeśli scalony plik przekroczy limity arkuszy programu Excel?**  
+Podczas scalania należy pamiętać o ograniczeniu liczby wierszy i kolumn na arkusz do 1 048 576.
+
+**Czy mogę używać Aspose.Cells dla .NET na dowolnej platformie?**  
+Tak, jest kompatybilny z systemami Windows, Linux i macOS, pod warunkiem, że posiadasz obsługiwaną wersję środowiska .NET Framework.
+
+**Czy mogę liczyć na pomoc, jeśli wystąpią jakieś problemy?**  
+Odwiedzać [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9) Aby uzyskać pomoc od społeczności i zespołu wsparcia Aspose.
 
 ## Zasoby
 

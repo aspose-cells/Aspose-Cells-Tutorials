@@ -170,16 +170,21 @@ Vous avez maintenant découvert comment charger, actualiser, trier, masquer des 
 Prêt à l'essayer ? Mettez en œuvre ces solutions et prenez le contrôle de la gestion de vos données Excel !
 
 ## Section FAQ
-1. **À quoi sert Aspose.Cells Java ?**
-   - C'est une bibliothèque permettant de gérer des fichiers Excel par programmation, idéale pour automatiser les tâches de données.
-2. **Comment gérer de grands ensembles de données avec Aspose.Cells ?**
-   - Optimisez en effaçant les données inutilisées et en configurant les paramètres de mémoire JVM.
-3. **Puis-je utiliser Aspose.Cells dans des environnements non Java ?**
-   - Il est disponible pour .NET et d'autres plates-formes ; cependant, ce didacticiel se concentre sur Java.
-4. **Que dois-je faire si mon tableau croisé dynamique ne s'actualise pas correctement ?**
-   - Assurez-vous que vos données sources sont mises à jour et vérifiez les paramètres de connexion du tableau croisé dynamique.
-5. **Comment puis-je personnaliser davantage le tri du tableau croisé dynamique ?**
-   - Explorer `PivotField` méthodes pour définir des champs spécifiques et des ordres de tri en fonction de vos besoins.
+
+**À quoi sert Aspose.Cells Java ?**  
+C'est une bibliothèque permettant de gérer des fichiers Excel par programmation, idéale pour automatiser les tâches de données.
+
+**Comment gérer de grands ensembles de données avec Aspose.Cells ?**  
+Optimisez en effaçant les données inutilisées et en configurant les paramètres de mémoire JVM.
+
+**Puis-je utiliser Aspose.Cells dans des environnements non Java ?**  
+Il est disponible pour .NET et d'autres plates-formes ; cependant, ce didacticiel se concentre sur Java.
+
+**Que dois-je faire si mon tableau croisé dynamique ne s'actualise pas correctement ?**  
+Assurez-vous que vos données sources sont mises à jour et vérifiez les paramètres de connexion du tableau croisé dynamique.
+
+**Comment puis-je personnaliser davantage le tri du tableau croisé dynamique ?**  
+Explorer `PivotField` méthodes pour définir des champs spécifiques et des ordres de tri en fonction de vos besoins.
 
 ## Ressources
 - **Documentation:** Accédez à des guides détaillés sur [Référence d'Aspose](https://reference.aspose.com/cells/java/).

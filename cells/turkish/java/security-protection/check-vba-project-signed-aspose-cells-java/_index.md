@@ -121,20 +121,20 @@ Excel çalışma kitaplarınızı güvence altına almaya hazır mısınız? Bu 
 
 ## SSS Bölümü
 
-1. **VBA proje imzası nedir?**
-   - Makro etkinleştirilmiş bir çalışma kitabının gerçekliğini ve bütünlüğünü doğrulayan dijital imza.
+**VBA proje imzası nedir?**  
+Makro etkinleştirilmiş bir çalışma kitabının gerçekliğini ve bütünlüğünü doğrulayan dijital imza.
 
-2. **Aspose.Cells'i ticari olmayan amaçlarla kullanabilir miyim?**
-   - Evet, kişisel veya eğitim projeleriniz için yeteneklerini keşfetmek üzere ücretsiz denemeye başlayabilirsiniz.
+**Aspose.Cells'i ticari olmayan amaçlarla kullanabilir miyim?**  
+Evet, kişisel veya eğitim projeleriniz için yeteneklerini keşfetmek üzere ücretsiz denemeye başlayabilirsiniz.
 
-3. **Aspose.Cells ile büyük Excel dosyalarını nasıl işlerim?**
-   - Nesneleri uygun şekilde bertaraf ederek bellek kullanımını optimize edin ve gerekirse dosyaları parçalar halinde işlemeyi göz önünde bulundurun.
+**Aspose.Cells ile büyük Excel dosyalarını nasıl işlerim?**  
+Nesneleri uygun şekilde bertaraf ederek bellek kullanımını optimize edin ve gerekirse dosyaları parçalar halinde işlemeyi göz önünde bulundurun.
 
-4. **Sorunla karşılaşırsam destek alabileceğim bir yer var mı?**
-   - Kesinlikle, topluluk desteği için Aspose forumlarına göz atın veya müşteri hizmetleriyle iletişime geçin.
+**Sorunla karşılaşırsam destek alabileceğim bir yer var mı?**  
+Kesinlikle, topluluk desteği için Aspose forumlarına göz atın veya müşteri hizmetleriyle iletişime geçin.
 
-5. **Aspose.Cells başka hangi belge biçimlerini işleyebilir?**
-   - Excel çalışma kitaplarının ötesinde CSV, ODS ve PDF gibi çeşitli dosya biçimlerini destekler.
+**Aspose.Cells başka hangi belge biçimlerini işleyebilir?**  
+Excel çalışma kitaplarının ötesinde CSV, ODS ve PDF gibi çeşitli dosya biçimlerini destekler.
 
 ## Kaynaklar
 

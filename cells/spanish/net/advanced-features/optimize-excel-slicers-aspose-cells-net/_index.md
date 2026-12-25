@@ -159,20 +159,20 @@ En este tutorial, aprendió a optimizar las segmentaciones de datos de Excel con
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Cells para .NET?**
-   - Una potente biblioteca para gestionar mediante programación archivos de Excel en entornos .NET.
+**¿Qué es Aspose.Cells para .NET?**  
+Una potente biblioteca para gestionar mediante programación archivos de Excel en entornos .NET.
 
-2. **¿Cómo instalo Aspose.Cells para mi proyecto?**
-   - Utilice la CLI de .NET o el Administrador de paquetes para agregarlo como una dependencia.
+**¿Cómo instalo Aspose.Cells para mi proyecto?**  
+Utilice la CLI de .NET o el Administrador de paquetes para agregarlo como una dependencia.
 
-3. **¿Puedo manipular libros grandes de manera eficiente con Aspose.Cells?**
-   - Sí, siguiendo las mejores prácticas para la gestión de memoria y el uso de recursos.
+**¿Puedo manipular libros grandes de manera eficiente con Aspose.Cells?**  
+Sí, siguiendo las mejores prácticas para la gestión de memoria y el uso de recursos.
 
-4. **¿Dónde puedo encontrar más ejemplos del uso de Aspose.Cells?**
-   - Consulte la documentación oficial y los ejemplos de código en su sitio web.
+**¿Dónde puedo encontrar más ejemplos del uso de Aspose.Cells?**  
+Consulte la documentación oficial y los ejemplos de código en su sitio web.
 
-5. **¿Qué pasa si encuentro problemas al configurar las segmentaciones de datos?**
-   - Consulte las preguntas frecuentes o busque ayuda en los foros de la comunidad.
+**¿Qué pasa si encuentro problemas al configurar las segmentaciones de datos?**  
+Consulte las preguntas frecuentes o busque ayuda en los foros de la comunidad.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/cells/net/)

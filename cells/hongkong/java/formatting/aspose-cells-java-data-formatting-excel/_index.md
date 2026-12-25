@@ -148,16 +148,20 @@ worksheet.getCells().getColumns().get(0).applyStyle(style, flag);
 
 ## 常見問題部分
 
-1. **什麼是 Aspose.Cells for Java？**
-   - 使用 Java 以程式設計方式管理 Excel 檔案的函式庫。
-2. **如何使用相同樣式格式化多行？**
-   - 循環遍歷每一行並使用 `applyStyle` 方法。
-3. **我可以在不購買許可證的情況下使用這個庫嗎？**
-   - 是的，您可以先免費試用，探索其功能。
-4. **是否可以一次格式化整個工作表？**
-   - 雖然不直接支援整個工作表，但可以有效地將樣式套用到行或列。
-5. **使用 Aspose.Cells 的系統需求是什麼？**
-   - 相容的 Java 環境（JDK 8+）和類似 IntelliJ IDEA 或 Eclipse 的 IDE。
+**什麼是 Aspose.Cells for Java？**  
+使用 Java 以程式設計方式管理 Excel 檔案的函式庫。
+
+**如何使用相同樣式格式化多行？**  
+循環遍歷每一行並使用 `applyStyle` 方法。
+
+**我可以在不購買許可證的情況下使用這個庫嗎？**  
+是的，您可以先免費試用，探索其功能。
+
+**是否可以一次格式化整個工作表？**  
+雖然不直接支援整個工作表，但可以有效地將樣式套用到行或列。
+
+**使用 Aspose.Cells 的系統需求是什麼？**  
+相容的 Java 環境（JDK 8+）和類似 IntelliJ IDEA 或 Eclipse 的 IDE。
 
 ## 資源
 

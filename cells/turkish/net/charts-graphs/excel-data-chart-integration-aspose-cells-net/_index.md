@@ -178,20 +178,20 @@ Daha gelişmiş özellikleri araştırarak veya Aspose.Cells'i daha büyük proj
 
 ## SSS Bölümü
 
-1. **Aspose.Cells for .NET'i nasıl kurarım?**
-   - Kurulum bölümünde gösterildiği gibi .NET CLI veya Paket Yöneticisini kullanın.
-   
-2. **Aspose.Cells'in ücretsiz deneme sürümünü kullanabilir miyim?**
-   - Evet, indirin ve özelliklerini sınırlama olmaksızın keşfedin.
+**Aspose.Cells for .NET'i nasıl kurarım?**  
+Kurulum bölümünde gösterildiği gibi .NET CLI veya Paket Yöneticisini kullanın.
 
-3. **Aspose.Cells ile hangi tür grafikler oluşturabilirim?**
-   - Sütun grafiklerinin yanı sıra, ChartType numaralandırmasını kullanarak çizgi, pasta, dağılım ve daha fazlasını oluşturabilirsiniz.
-   
-4. **Aspose.Cells'i kullanarak Excel'de büyük veri kümelerini nasıl verimli bir şekilde işleyebilirim?**
-   - Yalnızca değiştirilen hücreleri güncelleyerek ve toplu işlemleri kullanarak optimize edin.
+**Aspose.Cells'in ücretsiz deneme sürümünü kullanabilir miyim?**  
+Evet, indirin ve özelliklerini sınırlama olmaksızın keşfedin.
 
-5. **Çalışma kitabımı kaydederken hatalarla karşılaşırsam ne olur?**
-   - Dosya yolunuzun doğru olduğundan ve belirtilen dizine yazma izinlerinizin olduğundan emin olun.
+**Aspose.Cells ile hangi tür grafikler oluşturabilirim?**  
+Sütun grafiklerinin yanı sıra, ChartType numaralandırmasını kullanarak çizgi, pasta, dağılım ve daha fazlasını oluşturabilirsiniz.
+
+**Aspose.Cells'i kullanarak Excel'de büyük veri kümelerini nasıl verimli bir şekilde işleyebilirim?**  
+Yalnızca değiştirilen hücreleri güncelleyerek ve toplu işlemleri kullanarak optimize edin.
+
+**Çalışma kitabımı kaydederken hatalarla karşılaşırsam ne olur?**  
+Dosya yolunuzun doğru olduğundan ve belirtilen dizine yazma izinlerinizin olduğundan emin olun.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/cells/net/)

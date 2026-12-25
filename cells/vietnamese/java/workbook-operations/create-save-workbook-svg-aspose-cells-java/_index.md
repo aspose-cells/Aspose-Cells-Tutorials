@@ -139,16 +139,21 @@ Hướng dẫn này đề cập đến cách tạo và thao tác sổ làm việ
 - Khám phá tài liệu Aspose.Cells để biết các chức năng nâng cao như tính toán công thức và bảng trục.
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể sử dụng Aspose.Cells mà không cần giấy phép không?**
-   - Có, bạn có thể sử dụng ở chế độ dùng thử, chế độ này có giới hạn về khả năng xử lý.
-2. **Làm thế nào để xử lý các tập dữ liệu lớn bằng Aspose.Cells?**
-   - Hãy cân nhắc việc tối ưu hóa cấu trúc dữ liệu và sử dụng các biện pháp quản lý bộ nhớ hiệu quả.
-3. **Có thể tạo biểu đồ trong bảng tính không?**
-   - Chắc chắn rồi! Aspose.Cells hỗ trợ tạo biểu đồ, cho phép bạn trực quan hóa dữ liệu một cách hiệu quả.
-4. **Có thể lưu nhiều trang tính dưới dạng SVG cùng lúc không?**
-   - Mỗi trang tính phải được thiết lập riêng ở chế độ hoạt động trước khi lưu ở định dạng SVG.
-5. **Một số lỗi thường gặp khi sử dụng Aspose.Cells cho Java là gì?**
-   - Quên quản lý bộ nhớ có thể dẫn đến rò rỉ tài nguyên; hãy đảm bảo bạn loại bỏ các đối tượng trong sổ làm việc đúng cách.
+
+**Tôi có thể sử dụng Aspose.Cells mà không cần giấy phép không?**  
+Có, bạn có thể sử dụng ở chế độ dùng thử, chế độ này có giới hạn về khả năng xử lý.
+
+**Làm thế nào để xử lý các tập dữ liệu lớn bằng Aspose.Cells?**  
+Hãy cân nhắc việc tối ưu hóa cấu trúc dữ liệu và sử dụng các biện pháp quản lý bộ nhớ hiệu quả.
+
+**Có thể tạo biểu đồ trong bảng tính không?**  
+Chắc chắn rồi! Aspose.Cells hỗ trợ tạo biểu đồ, cho phép bạn trực quan hóa dữ liệu một cách hiệu quả.
+
+**Có thể lưu nhiều trang tính dưới dạng SVG cùng lúc không?**  
+Mỗi trang tính phải được thiết lập riêng ở chế độ hoạt động trước khi lưu ở định dạng SVG.
+
+**Một số lỗi thường gặp khi sử dụng Aspose.Cells cho Java là gì?**  
+Quên quản lý bộ nhớ có thể dẫn đến rò rỉ tài nguyên; hãy đảm bảo bạn loại bỏ các đối tượng trong sổ làm việc đúng cách.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/cells/java/)

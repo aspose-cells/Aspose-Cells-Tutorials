@@ -110,16 +110,22 @@ Az Aspose.Cells használatakor a teljesítmény optimalizálása kulcsfontosság
 Most már alapvető ismeretekkel rendelkezel az Excel-munkafüzetek létrehozásáról és mentéséről az Aspose.Cells segítségével Java nyelven. Készségeid további fejlesztéséhez fedezd fel a könyvtárban elérhető további funkciókat, például a képletszámítást, a diagramkészítést és a formázási lehetőségeket.
 következő lépések magukban foglalhatják ezen funkciók integrálását nagyobb projektekbe, vagy más könyvtárak feltárását átfogó adatkezelési megoldások érdekében.
 ## GYIK szekció
-1. **Mi az Aspose.Cells Java-hoz?**
-   - Ez egy olyan könyvtár, amely lehetővé teszi az Excel fájlok kezelését Java alkalmazásokban.
-2. **Hogyan telepíthetem az Aspose.Cells-t Gradle használatával?**
-   - Add hozzá a `aspose-cells` függőség a tiédtől `build.gradle`.
-3. **Létrehozhatok diagramokat az Aspose.Cells segítségével?**
-   - Igen, támogatja a diagramok létrehozását és testreszabását.
-4. **Van az Aspose.Cells ingyenes verziója?**
-   - Próbalicenc áll rendelkezésre a teljes funkciók korlátozás nélküli kipróbálásához.
-5. **Hogyan kezeljem a hibákat munkafüzetek mentésekor?**
-   - Győződjön meg arról, hogy a kimeneti könyvtár elérési útja helyes, és rendelkezik írási jogosultságokkal.
+
+**Mi az Aspose.Cells Java-hoz?**  
+Ez egy olyan könyvtár, amely lehetővé teszi az Excel fájlok kezelését Java alkalmazásokban.
+
+**Hogyan telepíthetem az Aspose.Cells-t Gradle használatával?**  
+Add hozzá a `aspose-cells` függőség a tiédtől `build.gradle`.
+
+**Létrehozhatok diagramokat az Aspose.Cells segítségével?**  
+Igen, támogatja a diagramok létrehozását és testreszabását.
+
+**Van az Aspose.Cells ingyenes verziója?**  
+Próbalicenc áll rendelkezésre a teljes funkciók korlátozás nélküli kipróbálásához.
+
+**Hogyan kezeljem a hibákat munkafüzetek mentésekor?**  
+Győződjön meg arról, hogy a kimeneti könyvtár elérési útja helyes, és rendelkezik írási jogosultságokkal.
+
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/java/)
 - [Letöltés](https://releases.aspose.com/cells/java/)

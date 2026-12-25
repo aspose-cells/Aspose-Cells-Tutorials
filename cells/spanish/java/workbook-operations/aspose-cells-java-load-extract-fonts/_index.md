@@ -137,16 +137,21 @@ Los problemas comunes pueden incluir rutas de archivo incorrectas o dependencias
 Ahora dominas los conceptos básicos del uso **Aspose.Cells para Java** Para cargar libros y extraer fuentes. Estas habilidades pueden optimizar significativamente sus procesos de gestión de datos y garantizar la coherencia entre los documentos de Excel. ¿Qué sigue? Considere explorar las funcionalidades avanzadas de Aspose.Cells, como la manipulación de gráficos y el cálculo de fórmulas, o integrar estas funciones en una aplicación más grande.
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo manejo diferentes formatos de archivos con Aspose.Cells?**
-   - Aspose.Cells admite varios formatos, incluidos XLSX, XLS y CSV. Consulte la [documentación](https://reference.aspose.com/cells/java/) para métodos específicos relacionados con cada formato.
-2. **¿Cuáles son algunos errores comunes al cargar libros de trabajo?**
-   - Los problemas comunes incluyen errores en la ruta de archivo o dependencias faltantes. Verifique siempre las rutas y asegúrese de que la compilación de su proyecto incluya Aspose.Cells.
-3. **¿Puedo extraer información de fuentes de archivos de Excel protegidos?**
-   - Sí, Aspose.Cells admite archivos protegidos con contraseña. Consulte la documentación para saber cómo desbloquear estos libros antes de la extracción.
-4. **¿Cómo personalizo los detalles de salida de la fuente?**
-   - Acceda a propiedades específicas de objetos Font dentro del bucle para obtener resultados personalizados como nombre y estilo.
-5. **¿Qué pasa si encuentro problemas de rendimiento con archivos grandes?**
-   - Optimice cargando selectivamente las hojas o rangos de datos necesarios y considere usar las funciones de uso eficiente de la memoria de Aspose.Cells.
+
+**¿Cómo manejo diferentes formatos de archivos con Aspose.Cells?**  
+Aspose.Cells admite varios formatos, incluidos XLSX, XLS y CSV. Consulte la [documentación](https://reference.aspose.com/cells/java/) para métodos específicos relacionados con cada formato.
+
+**¿Cuáles son algunos errores comunes al cargar libros de trabajo?**  
+Los problemas comunes incluyen errores en la ruta de archivo o dependencias faltantes. Verifique siempre las rutas y asegúrese de que la compilación de su proyecto incluya Aspose.Cells.
+
+**¿Puedo extraer información de fuentes de archivos de Excel protegidos?**  
+Sí, Aspose.Cells admite archivos protegidos con contraseña. Consulte la documentación para saber cómo desbloquear estos libros antes de la extracción.
+
+**¿Cómo personalizo los detalles de salida de la fuente?**  
+Acceda a propiedades específicas de objetos Font dentro del bucle para obtener resultados personalizados como nombre y estilo.
+
+**¿Qué pasa si encuentro problemas de rendimiento con archivos grandes?**  
+Optimice cargando selectivamente las hojas o rangos de datos necesarios y considere usar las funciones de uso eficiente de la memoria de Aspose.Cells.
 
 ## Recursos
 - [Documentación de Java de Aspose.Cells](https://reference.aspose.com/cells/java/)

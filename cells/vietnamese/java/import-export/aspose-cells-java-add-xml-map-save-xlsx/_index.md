@@ -115,16 +115,21 @@ Bây giờ bạn đã thành thạo các chức năng chính của Aspose.Cells 
 - Tham gia [Diễn đàn cộng đồng Aspose](https://forum.aspose.com/c/cells/9) để chia sẻ hiểu biết và học hỏi từ đồng nghiệp.
 
 ## Phần Câu hỏi thường gặp
-1. **Bản đồ XML trong Excel là gì?**
-   - Bản đồ XML liên kết các nguồn dữ liệu bên ngoài với các ô bảng tính, cho phép tải và xử lý dữ liệu động.
-2. **Làm thế nào để xử lý hiệu quả các tập dữ liệu lớn bằng Aspose.Cells?**
-   - Sử dụng các kỹ thuật tiết kiệm bộ nhớ như truyền phát hoặc xử lý dữ liệu theo từng phần.
-3. **Tôi có thể sử dụng Aspose.Cells cho các dự án thương mại không?**
-   - Có, hãy mua giấy phép đầy đủ để sử dụng trong môi trường thương mại mà không bị hạn chế.
-4. **Lợi ích của việc lưu bảng tính dưới dạng XLSX là gì?**
-   - Tệp XLSX hỗ trợ các tính năng nâng cao như macro và định dạng phong phú, phù hợp để phân tích dữ liệu toàn diện.
-5. **Aspose.Cells Java có tương thích với các ngôn ngữ lập trình khác không?**
-   - Mặc dù hướng dẫn này tập trung vào Java, Aspose cũng cung cấp các thư viện cho .NET, C++, v.v., đảm bảo khả năng tương thích đa nền tảng.
+
+**Bản đồ XML trong Excel là gì?**  
+Bản đồ XML liên kết các nguồn dữ liệu bên ngoài với các ô bảng tính, cho phép tải và xử lý dữ liệu động.
+
+**Làm thế nào để xử lý hiệu quả các tập dữ liệu lớn bằng Aspose.Cells?**  
+Sử dụng các kỹ thuật tiết kiệm bộ nhớ như truyền phát hoặc xử lý dữ liệu theo từng phần.
+
+**Tôi có thể sử dụng Aspose.Cells cho các dự án thương mại không?**  
+Có, hãy mua giấy phép đầy đủ để sử dụng trong môi trường thương mại mà không bị hạn chế.
+
+**Lợi ích của việc lưu bảng tính dưới dạng XLSX là gì?**  
+Tệp XLSX hỗ trợ các tính năng nâng cao như macro và định dạng phong phú, phù hợp để phân tích dữ liệu toàn diện.
+
+**Aspose.Cells Java có tương thích với các ngôn ngữ lập trình khác không?**  
+Mặc dù hướng dẫn này tập trung vào Java, Aspose cũng cung cấp các thư viện cho .NET, C++, v.v., đảm bảo khả năng tương thích đa nền tảng.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/java/)

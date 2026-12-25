@@ -167,20 +167,20 @@ Selamat! Anda telah mempelajari cara memasukkan baris secara efektif ke dalam bu
 
 ## GYIK szekció
 
-1. **Apa itu Aspose.Cells untuk Java?**
-   - Pustaka yang memungkinkan manipulasi terprogram file Excel tanpa perlu menginstal Microsoft Office.
-   
-2. **Bisakah saya memodifikasi aspek lain dari file Excel menggunakan Aspose.Cells?**
-   - Ya, Anda dapat memperbarui nilai sel, memformat sel, dan bahkan membuat bagan kompleks secara terprogram.
+**Apa itu Aspose.Cells untuk Java?**  
+Pustaka yang memungkinkan manipulasi terprogram file Excel tanpa perlu menginstal Microsoft Office.
 
-3. **Hogyan kezelhetek nagy Excel fájlokat az Aspose.Cells segítségével?**
-   - Proses dalam bagian yang lebih kecil atau gunakan teknik manajemen memori untuk mengoptimalkan kinerja.
+**Bisakah saya memodifikasi aspek lain dari file Excel menggunakan Aspose.Cells?**  
+Ya, Anda dapat memperbarui nilai sel, memformat sel, dan bahkan membuat bagan kompleks secara terprogram.
 
-4. **Apakah ada dukungan untuk format file lain selain .xls dan .xlsx?**
-   - Ya, Aspose.Cells mendukung berbagai format spreadsheet seperti CSV, JSON, dan banyak lagi.
+**Hogyan kezelhetek nagy Excel fájlokat az Aspose.Cells segítségével?**  
+Proses dalam bagian yang lebih kecil atau gunakan teknik manajemen memori untuk mengoptimalkan kinerja.
 
-5. **Bagaimana jika saya menemukan kesalahan selama implementasi?**
-   - Periksa dokumentasi di [Aspose dokumentáció](https://reference.aspose.com/cells/java/) atau hubungi forum komunitas untuk mendapatkan bantuan.
+**Apakah ada dukungan untuk format file lain selain .xls dan .xlsx?**  
+Ya, Aspose.Cells mendukung berbagai format spreadsheet seperti CSV, JSON, dan banyak lagi.
+
+**Bagaimana jika saya menemukan kesalahan selama implementasi?**  
+Periksa dokumentasi di [Aspose dokumentáció](https://reference.aspose.com/cells/java/) atau hubungi forum komunitas untuk mendapatkan bantuan.
 
 ## Erőforrás
 

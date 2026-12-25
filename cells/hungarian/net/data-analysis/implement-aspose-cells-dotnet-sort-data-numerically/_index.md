@@ -141,20 +141,20 @@ Készen áll a megoldás bevezetésére? Próbálja ki még ma!
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells for .NET használatának fő előnye az adatrendezéshez?**
-   - Robusztus keretrendszert biztosít az Excel-fájlok programozott kezeléséhez nagy teljesítménnyel és pontossággal, ami különösen hasznos nagy adathalmazok esetén.
+**Mi az Aspose.Cells for .NET használatának fő előnye az adatrendezéshez?**  
+Robusztus keretrendszert biztosít az Excel-fájlok programozott kezeléséhez nagy teljesítménnyel és pontossággal, ami különösen hasznos nagy adathalmazok esetén.
 
-2. **Rendezhetek adatokat több oszlopban egyszerre?**
-   - Igen, több kulcsot is hozzáadhatsz a rendező objektumodhoz a többoszlopos rendezés eléréséhez.
+**Rendezhetek adatokat több oszlopban egyszerre?**  
+Igen, több kulcsot is hozzáadhatsz a rendező objektumodhoz a többoszlopos rendezés eléréséhez.
 
-3. **Hogyan biztosíthatom, hogy az adataim numerikusan, és ne betűrendben legyenek rendezve?**
-   - Használd a `SortAsNumber` a DataSorter osztály tulajdonsága a numerikus rendezés kikényszerítéséhez.
+**Hogyan biztosíthatom, hogy az adataim numerikusan, és ne betűrendben legyenek rendezve?**  
+Használd a `SortAsNumber` a DataSorter osztály tulajdonsága a numerikus rendezés kikényszerítéséhez.
 
-4. **Mit tegyek, ha az adathalmazom túl nagy, és ez teljesítményproblémákat okoz?**
-   - Optimalizáljon a rendezett tartomány szűkítésével, és kezelje hatékonyan a memóriahasználatot.
+**Mit tegyek, ha az adathalmazom túl nagy, és ez teljesítményproblémákat okoz?**  
+Optimalizáljon a rendezett tartomány szűkítésével, és kezelje hatékonyan a memóriahasználatot.
 
-5. **Az Aspose.Cells kompatibilis az Excel fájlok összes verziójával?**
-   - Igen, számos Excel fájlformátumot támogat, beleértve a régebbi verziókat, például az XLS-t is.
+**Az Aspose.Cells kompatibilis az Excel fájlok összes verziójával?**  
+Igen, számos Excel fájlformátumot támogat, beleértve a régebbi verziókat, például az XLS-t is.
 
 ## Erőforrás
 - [Aspose.Cells .NET dokumentációhoz](https://reference.aspose.com/cells/net/)

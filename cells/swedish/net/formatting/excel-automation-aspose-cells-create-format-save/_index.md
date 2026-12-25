@@ -172,20 +172,20 @@ För att utforska Aspose.Cells funktioner ytterligare, överväg att dyka in i d
 
 ## FAQ-sektion
 
-1. **Hur får jag en tillfällig licens för Aspose.Cells?**
-   Besök [sida för tillfällig licens](https://purchase.aspose.com/temporary-license/) att ansöka.
+**Hur får jag en tillfällig licens för Aspose.Cells?**  
+Besök [sida för tillfällig licens](https://purchase.aspose.com/temporary-license/) att ansöka.
 
-2. **Kan jag använda Aspose.Cells med .NET Core eller .NET 5/6?**
-   Ja, Aspose.Cells stöder .NET Standard, vilket gör det kompatibelt med .NET Core och nyare versioner.
+**Kan jag använda Aspose.Cells med .NET Core eller .NET 5/6?**  
+Ja, Aspose.Cells stöder .NET Standard, vilket gör det kompatibelt med .NET Core och nyare versioner.
 
-3. **Vad är skillnaden mellan tvåfärgade och trefärgade skalor i villkorsstyrd formatering?**
-   Tvåfärgsskalor använder en gradient mellan två färger, medan trefärgsskalor inkluderar en mellanliggande färg för att representera medianvärden.
+**Vad är skillnaden mellan tvåfärgade och trefärgade skalor i villkorsstyrd formatering?**  
+Tvåfärgsskalor använder en gradient mellan två färger, medan trefärgsskalor inkluderar en mellanliggande färg för att representera medianvärden.
 
-4. **Hur kan jag felsöka fel när jag sparar en arbetsbok?**
-   Se till att sökvägarna för filer är korrekta, kontrollera skrivbehörigheterna i utdatakatalogen och verifiera att din Aspose.Cells-licens är giltig.
+**Hur kan jag felsöka fel när jag sparar en arbetsbok?**  
+Se till att sökvägarna för filer är korrekta, kontrollera skrivbehörigheterna i utdatakatalogen och verifiera att din Aspose.Cells-licens är giltig.
 
-5. **Var kan jag hitta support från communityn om jag stöter på problem med Aspose.Cells?**
-   De [Aspose-forum](https://forum.aspose.com/c/cells/9) är en utmärkt resurs för felsökning och tips från både utvecklare och Aspose-teamet.
+**Var kan jag hitta support från communityn om jag stöter på problem med Aspose.Cells?**  
+De [Aspose-forum](https://forum.aspose.com/c/cells/9) är en utmärkt resurs för felsökning och tips från både utvecklare och Aspose-teamet.
 
 ## Resurser
 - **Dokumentation**Omfattande guider och API-referenser på [Aspose-dokumentation](https://reference.aspose.com/cells/net/)

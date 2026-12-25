@@ -123,16 +123,20 @@ Anda telah mempelajari cara menggunakan Aspose.Cells dengan Java untuk menyembun
 
 ## GYIK szekció
 
-1. **Bisakah saya menyembunyikan beberapa baris atau kolom sekaligus?**
-   - Ya, Anda dapat melakukan pengulangan melalui indeks dan panggilan `hideRow()` vagy `hideColumn()` untuk masing-masing.
-2. **Apa yang terjadi pada data di baris/kolom tersembunyi?**
-   - Datanya tetap utuh tetapi tidak terlihat sampai tidak disembunyikan lagi.
-3. **Bagaimana cara menampilkan kembali baris atau kolom yang disembunyikan?**
-   - Használd a `unHideRow(index)` és `unHideColumn(index)` metode, masing-masing.
-4. **Apakah ada batasan saat menggunakan Aspose.Cells dengan file besar?**
-   - Meskipun efisien, kinerjanya dapat bervariasi berdasarkan sumber daya sistem dan ukuran file.
-5. **Bisakah saya menerapkan metode ini dalam aplikasi web?**
-   - Tentu saja! Aspose.Cells dapat diintegrasikan ke dalam aplikasi sisi server berbasis Java dengan mudah.
+**Bisakah saya menyembunyikan beberapa baris atau kolom sekaligus?**  
+Ya, Anda dapat melakukan pengulangan melalui indeks dan panggilan `hideRow()` vagy `hideColumn()` untuk masing-masing.
+
+**Apa yang terjadi pada data di baris/kolom tersembunyi?**  
+Datanya tetap utuh tetapi tidak terlihat sampai tidak disembunyikan lagi.
+
+**Bagaimana cara menampilkan kembali baris atau kolom yang disembunyikan?**  
+Használd a `unHideRow(index)` és `unHideColumn(index)` metode, masing-masing.
+
+**Apakah ada batasan saat menggunakan Aspose.Cells dengan file besar?**  
+Meskipun efisien, kinerjanya dapat bervariasi berdasarkan sumber daya sistem dan ukuran file.
+
+**Bisakah saya menerapkan metode ini dalam aplikasi web?**  
+Tentu saja! Aspose.Cells dapat diintegrasikan ke dalam aplikasi sisi server berbasis Java dengan mudah.
 
 ## Erőforrás
 - [Dokumentasi Aspose.Cells untuk Java](https://reference.aspose.com/cells/java/)

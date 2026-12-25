@@ -177,16 +177,20 @@ In diesem Tutorial haben wir untersucht, wie Aspose.Cells für Java verwendet we
 
 ## FAQ-Bereich
 
-1. **Wie ändere ich die Version von Aspose.Cells in Maven?**
-   - Aktualisieren Sie die `<version>` Tag in Ihrem `pom.xml`.
-2. **Kann ich nur bestimmte Operationen auf einem Arbeitsblatt einschränken?**
-   - Ja, mit Aspose.Cells können Sie die Berechtigungen für jeden Vorgang anpassen.
-3. **Was soll ich tun, wenn die Schutzeinstellungen nicht wie erwartet angewendet werden?**
-   - Stellen Sie sicher, dass alle Schutzmethoden aufgerufen werden, bevor Sie die Arbeitsmappe speichern, und überprüfen Sie die Dateipfade.
-4. **Gibt es Einschränkungen bei der Verwendung von Aspose.Cells mit Java?**
-   - Stellen Sie trotz der hohen Leistung sicher, dass Ihr System die Speicheranforderungen für große Dateien erfüllt.
-5. **Wie erhalte ich Unterstützung, wenn Probleme auftreten?**
-   - Besuchen [Aspose Support Forum](https://forum.aspose.com/c/cells/9) für die Unterstützung durch die Community und Experten.
+**Wie ändere ich die Version von Aspose.Cells in Maven?**  
+Aktualisieren Sie die `<version>` Tag in Ihrem `pom.xml`.
+
+**Kann ich nur bestimmte Operationen auf einem Arbeitsblatt einschränken?**  
+Ja, mit Aspose.Cells können Sie die Berechtigungen für jeden Vorgang anpassen.
+
+**Was soll ich tun, wenn die Schutzeinstellungen nicht wie erwartet angewendet werden?**  
+Stellen Sie sicher, dass alle Schutzmethoden aufgerufen werden, bevor Sie die Arbeitsmappe speichern, und überprüfen Sie die Dateipfade.
+
+**Gibt es Einschränkungen bei der Verwendung von Aspose.Cells mit Java?**  
+Stellen Sie trotz der hohen Leistung sicher, dass Ihr System die Speicheranforderungen für große Dateien erfüllt.
+
+**Wie erhalte ich Unterstützung, wenn Probleme auftreten?**  
+Besuchen [Aspose Support Forum](https://forum.aspose.com/c/cells/9) für die Unterstützung durch die Community und Experten.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose.Cells Java-Dokumentation](https://reference.aspose.com/cells/java/)

@@ -139,16 +139,21 @@ Ce tutoriel explique comment créer et manipuler des classeurs avec Aspose.Cells
 - Explorez la documentation Aspose.Cells pour des fonctionnalités avancées telles que les calculs de formules et les tableaux croisés dynamiques.
 
 ## Section FAQ
-1. **Puis-je utiliser Aspose.Cells sans licence ?**
-   - Oui, vous pouvez l'utiliser en mode d'essai, qui présente des limitations sur les capacités de traitement.
-2. **Comment gérer de grands ensembles de données avec Aspose.Cells ?**
-   - Envisagez d’optimiser votre structure de données et d’utiliser des pratiques efficaces de gestion de la mémoire.
-3. **Est-il possible de créer des graphiques dans le classeur ?**
-   - Absolument ! Aspose.Cells prend en charge la création de graphiques, vous permettant ainsi de visualiser efficacement vos données.
-4. **Plusieurs feuilles peuvent-elles être enregistrées simultanément au format SVG ?**
-   - Chaque feuille doit être définie individuellement comme active avant de l'enregistrer au format SVG.
-5. **Quels sont les pièges courants lors de l’utilisation d’Aspose.Cells pour Java ?**
-   - Oublier de gérer la mémoire peut entraîner des fuites de ressources ; assurez-vous de supprimer correctement les objets du classeur.
+
+**Puis-je utiliser Aspose.Cells sans licence ?**  
+Oui, vous pouvez l'utiliser en mode d'essai, qui présente des limitations sur les capacités de traitement.
+
+**Comment gérer de grands ensembles de données avec Aspose.Cells ?**  
+Envisagez d’optimiser votre structure de données et d’utiliser des pratiques efficaces de gestion de la mémoire.
+
+**Est-il possible de créer des graphiques dans le classeur ?**  
+Absolument ! Aspose.Cells prend en charge la création de graphiques, vous permettant ainsi de visualiser efficacement vos données.
+
+**Plusieurs feuilles peuvent-elles être enregistrées simultanément au format SVG ?**  
+Chaque feuille doit être définie individuellement comme active avant de l'enregistrer au format SVG.
+
+**Quels sont les pièges courants lors de l’utilisation d’Aspose.Cells pour Java ?**  
+Oublier de gérer la mémoire peut entraîner des fuites de ressources ; assurez-vous de supprimer correctement les objets du classeur.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/cells/java/)

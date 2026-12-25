@@ -144,20 +144,21 @@ Teraz wiesz, jak utworzyć i zapisać tabelę przestawną w pliku ODS przy użyc
 Następne kroki? Spróbuj zintegrować Aspose.Cells z innymi systemami lub zbadaj dodatkowe funkcjonalności w bibliotece. Miłego kodowania!
 
 ## Sekcja FAQ (H2)
-1. **Jak zintegrować Aspose.Cells z aplikacją internetową?**
-   - Użyj Aspose.Cells w kodzie po stronie serwera, aby wygenerować tabele przestawne, a następnie udostępnij je jako pliki ODS.
 
-2. **Czy mogę modyfikować istniejące tabele przestawne za pomocą Aspose.Cells?**
-   - Tak, dostęp do istniejących tabel przestawnych i ich edycja są możliwe poprzez odwołanie się do nich za pośrednictwem PivotTableCollection.
+**Jak zintegrować Aspose.Cells z aplikacją internetową?**  
+Użyj Aspose.Cells w kodzie po stronie serwera, aby wygenerować tabele przestawne, a następnie udostępnij je jako pliki ODS.
 
-3. **Jakie są najczęstsze problemy występujące przy zapisywaniu plików ODS?**
-   - Upewnij się, że ścieżka wyjściowa jest prawidłowa i dostępna; sprawdź, czy na dysku jest wystarczająco dużo miejsca.
+**Czy mogę modyfikować istniejące tabele przestawne za pomocą Aspose.Cells?**  
+Tak, dostęp do istniejących tabel przestawnych i ich edycja są możliwe poprzez odwołanie się do nich za pośrednictwem PivotTableCollection.
 
-4. **Czy można stosować style i formatowanie w Aspose.Cells?**
-   - Oczywiście, możesz dostosować style komórek, czcionki, obramowania i inne.
+**Jakie są najczęstsze problemy występujące przy zapisywaniu plików ODS?**  
+Upewnij się, że ścieżka wyjściowa jest prawidłowa i dostępna; sprawdź, czy na dysku jest wystarczająco dużo miejsca.
 
-5. **Jak obsługiwać duże zbiory danych za pomocą Aspose.Cells?**
-   - Zoptymalizuj wydajność, przetwarzając dane w blokach i wykorzystując efektywne metody zarządzania pamięcią.
+**Czy można stosować style i formatowanie w Aspose.Cells?**  
+Oczywiście, możesz dostosować style komórek, czcionki, obramowania i inne.
+
+**Jak obsługiwać duże zbiory danych za pomocą Aspose.Cells?**  
+Zoptymalizuj wydajność, przetwarzając dane w blokach i wykorzystując efektywne metody zarządzania pamięcią.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/)

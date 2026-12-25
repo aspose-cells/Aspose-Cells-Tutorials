@@ -147,20 +147,21 @@ Experimente más explorando otras funciones de Aspose.Cells, como la inserción 
 **Llamada a la acción**¡Pruebe implementar esta solución en sus proyectos y explore todo el potencial de Aspose.Cells!
 
 ## Sección de preguntas frecuentes (H2)
-1. **¿Cómo manejo archivos grandes de Excel con Aspose.Cells?**
-   - Utilice las API de transmisión y ajuste la configuración de JVM para una mejor gestión de la memoria.
-   
-2. **¿Puedo utilizar Aspose.Cells sin una licencia?**
-   - Sí, pero el resultado tendrá marcas de agua de evaluación. Considere obtener una licencia temporal o comprada.
 
-3. **¿Cuál es la diferencia entre las configuraciones de Maven y Gradle para Aspose.Cells?**
-   - Ambos administran dependencias; elija según la preferencia del sistema de compilación de su proyecto.
+**¿Cómo manejo archivos grandes de Excel con Aspose.Cells?**  
+Utilice las API de transmisión y ajuste la configuración de JVM para una mejor gestión de la memoria.
 
-4. **¿Cómo personalizo la lógica de inserción de columnas?**
-   - Utilice otros métodos en `Cells` Clase para manipular estructuras de libros de trabajo según sea necesario.
+**¿Puedo utilizar Aspose.Cells sin una licencia?**  
+Sí, pero el resultado tendrá marcas de agua de evaluación. Considere obtener una licencia temporal o comprada.
 
-5. **¿Existen alguna limitación al insertar columnas utilizando Aspose.Cells?**
-   - Asegúrese de que los valores de las celdas y las fórmulas se ajusten correctamente después de la inserción para evitar inconsistencias en los datos.
+**¿Cuál es la diferencia entre las configuraciones de Maven y Gradle para Aspose.Cells?**  
+Ambos administran dependencias; elija según la preferencia del sistema de compilación de su proyecto.
+
+**¿Cómo personalizo la lógica de inserción de columnas?**  
+Utilice otros métodos en `Cells` Clase para manipular estructuras de libros de trabajo según sea necesario.
+
+**¿Existen alguna limitación al insertar columnas utilizando Aspose.Cells?**  
+Asegúrese de que los valores de las celdas y las fórmulas se ajusten correctamente después de la inserción para evitar inconsistencias en los datos.
 
 ## Recursos
 - [Documentación de Aspose.Cells](https://reference.aspose.com/cells/java/)

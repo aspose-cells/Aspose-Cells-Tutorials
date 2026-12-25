@@ -134,20 +134,20 @@ Vous avez appris à ouvrir, consulter et modifier des classeurs Excel avec Aspos
 
 ## Section FAQ
 
-1. **Q : Comment définir les couleurs des onglets pour plusieurs feuilles de calcul ?**
-   - A : Boucle à travers le `Worksheets` collectionner et appliquer les couleurs individuellement en utilisant leur index ou leur nom.
+**Comment définir les couleurs des onglets pour plusieurs feuilles de calcul ?**  
+Boucle à travers le `Worksheets` collectionner et appliquer les couleurs individuellement en utilisant leur index ou leur nom.
 
-2. **Q : Puis-je utiliser n’importe quelle couleur ou y a-t-il des limitations ?**
-   - R : Vous pouvez utiliser n’importe quelle couleur disponible dans `System.Drawing.Color`, mais assurez-vous qu'il contraste bien pour la lisibilité.
+**Puis-je utiliser n’importe quelle couleur ou y a-t-il des limitations ?**  
+Vous pouvez utiliser n’importe quelle couleur disponible dans `System.Drawing.Color`, mais assurez-vous qu'il contraste bien pour la lisibilité.
 
-3. **Q : Que faire si mon fichier Excel est protégé par un mot de passe ?**
-   - A : Utilisez les méthodes de décryptage d’Aspose.Cells pour ouvrir le classeur avant d’effectuer des opérations.
+**Que faire si mon fichier Excel est protégé par un mot de passe ?**  
+Utilisez les méthodes de décryptage d’Aspose.Cells pour ouvrir le classeur avant d’effectuer des opérations.
 
-4. **Q : Comment gérer efficacement les fichiers Excel volumineux ?**
-   - A : Chargez uniquement les feuilles de calcul nécessaires et supprimez les objets rapidement pour gérer efficacement l’utilisation de la mémoire.
+**Comment gérer efficacement les fichiers Excel volumineux ?**  
+Chargez uniquement les feuilles de calcul nécessaires et supprimez les objets rapidement pour gérer efficacement l’utilisation de la mémoire.
 
-5. **Q : Existe-t-il des alternatives à la définition manuelle des couleurs des onglets ?**
-   - R : Bien qu'Aspose.Cells n'automatise pas cette opération, vous pouvez créer un script pour les paramètres de couleur en fonction de critères ou de métadonnées spécifiques dans votre classeur.
+**Existe-t-il des alternatives à la définition manuelle des couleurs des onglets ?**  
+Bien qu'Aspose.Cells n'automatise pas cette opération, vous pouvez créer un script pour les paramètres de couleur en fonction de critères ou de métadonnées spécifiques dans votre classeur.
 
 ## Ressources
 - **Documentation:** [Référence Aspose.Cells pour .NET](https://reference.aspose.com/cells/net/)

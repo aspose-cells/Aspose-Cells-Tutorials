@@ -164,20 +164,20 @@ För att ytterligare utforska funktionerna i Aspose.Cells kan du experimentera m
 
 ## Vanliga frågor (H2)
 
-1. **Vilka filformat kan jag extrahera som OLE-objekt?**
-   - Vanligt förekommande format inkluderar DOC, XLSX, PPT och PDF. Okända format sparas som JPG som standard.
-   
-2. **Hur hanterar jag stora Excel-filer med många inbäddade objekt?**
-   - Optimera prestandan genom att bearbeta i hanterbara bitar eller batcher.
+**Vilka filformat kan jag extrahera som OLE-objekt?**  
+Vanligt förekommande format inkluderar DOC, XLSX, PPT och PDF. Okända format sparas som JPG som standard.
 
-3. **Kan den här metoden extrahera bilder från Excel-ark?**
-   - Ja, bilder kan extraheras och sparas separat med hjälp av Aspose.Cells funktioner.
+**Hur hanterar jag stora Excel-filer med många inbäddade objekt?**  
+Optimera prestandan genom att bearbeta i hanterbara bitar eller batcher.
 
-4. **Finns det en gräns för antalet OLE-objekt som kan extraheras samtidigt?**
-   - Det finns ingen specifik gräns, men resursbegränsningar kan kräva batchbearbetning för stora antal.
+**Kan den här metoden extrahera bilder från Excel-ark?**  
+Ja, bilder kan extraheras och sparas separat med hjälp av Aspose.Cells funktioner.
 
-5. **Hur hanterar jag fel under extraktion?**
-   - Implementera try-catch-block runt din kod för att hantera undantag och säkerställa smidig exekvering.
+**Finns det en gräns för antalet OLE-objekt som kan extraheras samtidigt?**  
+Det finns ingen specifik gräns, men resursbegränsningar kan kräva batchbearbetning för stora antal.
+
+**Hur hanterar jag fel under extraktion?**  
+Implementera try-catch-block runt din kod för att hantera undantag och säkerställa smidig exekvering.
 
 ## Resurser
 

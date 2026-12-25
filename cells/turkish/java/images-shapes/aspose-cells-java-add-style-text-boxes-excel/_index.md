@@ -168,16 +168,21 @@ Resmi belgeleri inceleyerek ve daha gelişmiş özellikleri deneyerek Aspose.Cel
 Bu teknikleri bugün projelerinize uygulamayı deneyin ve sundukları gelişmiş işlevselliği deneyimleyin!
 
 ## SSS Bölümü
-1. **Java için Aspose.Cells'i nasıl yüklerim?**
-   - Projenize bağımlılık olarak eklemek için Maven veya Gradle kullanın ve 25.3 veya üzeri bir sürüme sahip olduğunuzdan emin olun.
-2. **Excel kurulu olmadan program aracılığıyla metin kutuları eklenebilir mi?**
-   - Evet, Aspose.Cells tüm işlemleri dahili olarak gerçekleştirir ve sunucuya Excel kurulumu gerektirmez.
-3. **Eklenecek metin kutusu sayısında bir sınır var mı?**
-   - Doğal bir sınır yoktur, ancak çok sayıda karmaşık şekil söz konusu olduğunda performans değişebilir.
-4. **Birden fazla metin kutusu için stilleri nasıl etkili bir şekilde yönetebilirim?**
-   - Tutarlılığı korumak ve gereksiz tekrarları azaltmak için stil nesnelerini kullanın ve bunları birden fazla metin kutusuna uygulayın.
-5. **Aspose.Cells kullanırken bellek yönetimi için en iyi uygulamalar nelerdir?**
-   - Çalışma kitaplarını ve kaynakları kullandıktan hemen sonra atın ve işlem sırasında bellek kullanımını izleyin.
+
+**Java için Aspose.Cells'i nasıl yüklerim?**  
+Projenize bağımlılık olarak eklemek için Maven veya Gradle kullanın ve 25.3 veya üzeri bir sürüme sahip olduğunuzdan emin olun.
+
+**Excel kurulu olmadan program aracılığıyla metin kutuları eklenebilir mi?**  
+Evet, Aspose.Cells tüm işlemleri dahili olarak gerçekleştirir ve sunucuya Excel kurulumu gerektirmez.
+
+**Eklenecek metin kutusu sayısında bir sınır var mı?**  
+Doğal bir sınır yoktur, ancak çok sayıda karmaşık şekil söz konusu olduğunda performans değişebilir.
+
+**Birden fazla metin kutusu için stilleri nasıl etkili bir şekilde yönetebilirim?**  
+Tutarlılığı korumak ve gereksiz tekrarları azaltmak için stil nesnelerini kullanın ve bunları birden fazla metin kutusuna uygulayın.
+
+**Aspose.Cells kullanırken bellek yönetimi için en iyi uygulamalar nelerdir?**  
+Çalışma kitaplarını ve kaynakları kullandıktan hemen sonra atın ve işlem sırasında bellek kullanımını izleyin.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/java/)

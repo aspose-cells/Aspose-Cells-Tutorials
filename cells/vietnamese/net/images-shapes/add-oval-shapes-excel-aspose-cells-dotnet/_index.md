@@ -215,16 +215,20 @@ Trong hướng dẫn này, chúng tôi đã khám phá cách thêm và định c
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi có thể sử dụng Aspose.Cells mà không cần giấy phép không?**
-   - Có, nhưng có một số hạn chế. Có phiên bản dùng thử để thử nghiệm.
-2. **Làm thế nào để thay đổi màu sắc của hình bầu dục?**
-   - Sử dụng `FillFormat` thuộc tính để tùy chỉnh màu sắc và kiểu tô.
-3. **Có thể thêm văn bản vào bên trong hình bầu dục không?**
-   - Có, bạn có thể chèn hình dạng văn bản vào hình bầu dục bằng API của Aspose.Cells.
-4. **Tôi có thể tự động hóa quy trình này cho nhiều tệp không?**
-   - Chắc chắn rồi, hãy lặp qua tập tin của bạn và áp dụng các phương pháp này theo cách lập trình.
-5. **Yêu cầu hệ thống để chạy Aspose.Cells là gì?**
-   - Nó hỗ trợ .NET Framework 2.0 trở lên, bao gồm .NET Core và .NET 5/6.
+**Tôi có thể sử dụng Aspose.Cells mà không cần giấy phép không?**  
+Có, nhưng có một số hạn chế. Có phiên bản dùng thử để thử nghiệm.
+
+**Làm thế nào để thay đổi màu sắc của hình bầu dục?**  
+Sử dụng `FillFormat` thuộc tính để tùy chỉnh màu sắc và kiểu tô.
+
+**Có thể thêm văn bản vào bên trong hình bầu dục không?**  
+Có, bạn có thể chèn hình dạng văn bản vào hình bầu dục bằng API của Aspose.Cells.
+
+**Tôi có thể tự động hóa quy trình này cho nhiều tệp không?**  
+Chắc chắn rồi, hãy lặp qua tập tin của bạn và áp dụng các phương pháp này theo cách lập trình.
+
+**Yêu cầu hệ thống để chạy Aspose.Cells là gì?**  
+Nó hỗ trợ .NET Framework 2.0 trở lên, bao gồm .NET Core và .NET 5/6.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/)

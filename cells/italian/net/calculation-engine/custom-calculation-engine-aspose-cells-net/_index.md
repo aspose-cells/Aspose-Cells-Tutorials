@@ -152,20 +152,20 @@ Pronti a portare le vostre competenze di integrazione con Excel a un livello sup
 
 ## Sezione FAQ
 
-1. **Posso applicare più motori di calcolo personalizzati contemporaneamente?**
-   - No, una cartella di lavoro può utilizzare un solo motore personalizzato per sessione di calcolo. Tuttavia, è possibile passare da un motore all'altro in base alle proprie esigenze.
+**Posso applicare più motori di calcolo personalizzati contemporaneamente?**  
+No, una cartella di lavoro può utilizzare un solo motore personalizzato per sessione di calcolo. Tuttavia, è possibile passare da un motore all'altro in base alle proprie esigenze.
 
-2. **Quali sono gli effetti sulle prestazioni derivanti dall'utilizzo di un motore di calcolo personalizzato?**
-   - La logica personalizzata può influire sulle prestazioni se non ottimizzata correttamente. Assicurati che i calcoli siano efficienti ed esegui test con set di dati di grandi dimensioni per identificare potenziali colli di bottiglia.
+**Quali sono gli effetti sulle prestazioni derivanti dall'utilizzo di un motore di calcolo personalizzato?**  
+La logica personalizzata può influire sulle prestazioni se non ottimizzata correttamente. Assicurati che i calcoli siano efficienti ed esegui test con set di dati di grandi dimensioni per identificare potenziali colli di bottiglia.
 
-3. **Come posso risolvere i problemi nel mio motore di calcolo personalizzato?**
-   - Utilizza la registrazione all'interno del tuo `Calculate` Metodo per tracciare i valori dei dati e il flusso logico, aiutandoti a identificare dove si verificano gli errori.
+**Come posso risolvere i problemi nel mio motore di calcolo personalizzato?**  
+Utilizza la registrazione all'interno del tuo `Calculate` Metodo per tracciare i valori dei dati e il flusso logico, aiutandoti a identificare dove si verificano gli errori.
 
-4. **È possibile estendere altre funzioni di Excel oltre a SOMMA?**
-   - Sì, puoi ignorare il `Calculate` metodo per qualsiasi nome di funzione controllando `data.FunctionName` rispetto alla formula desiderata.
+**È possibile estendere altre funzioni di Excel oltre a SOMMA?**  
+Sì, puoi ignorare il `Calculate` metodo per qualsiasi nome di funzione controllando `data.FunctionName` rispetto alla formula desiderata.
 
-5. **Dove posso trovare altri esempi di motori personalizzati?**
-   - La documentazione e i forum di Aspose.Cells sono ottime risorse per esplorare ulteriori casi d'uso e soluzioni della community.
+**Dove posso trovare altri esempi di motori personalizzati?**  
+La documentazione e i forum di Aspose.Cells sono ottime risorse per esplorare ulteriori casi d'uso e soluzioni della community.
 
 ## Risorse
 - [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/net/)

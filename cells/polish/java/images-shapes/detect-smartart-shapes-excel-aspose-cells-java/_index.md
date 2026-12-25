@@ -149,20 +149,20 @@ W tym samouczku nauczyłeś się, jak wykrywać kształty SmartArt w plikach Exc
 
 ## Sekcja FAQ
 
-1. **Jak radzić sobie z wieloma kształtami w arkuszu kalkulacyjnym?**
-   - Przeprowadź iterację po zbiorze kształtów, używając `ws.getShapes().toArray()` aby rozpatrzyć każdy z nich indywidualnie.
+**Jak radzić sobie z wieloma kształtami w arkuszu kalkulacyjnym?**  
+Przeprowadź iterację po zbiorze kształtów, używając `ws.getShapes().toArray()` aby rozpatrzyć każdy z nich indywidualnie.
 
-2. **Czy mogę wykrywać również inne rodzaje kształtów?**
-   - Tak, Aspose.Cells udostępnia metody takie jak `isChart()`, `isTextBox()`itp., do wykrywania różnych typów kształtów.
+**Czy mogę wykrywać również inne rodzaje kształtów?**  
+Tak, Aspose.Cells udostępnia metody takie jak `isChart()`, `isTextBox()`itp., do wykrywania różnych typów kształtów.
 
-3. **Co zrobić, jeśli mój plik Excel nie zawiera żadnych kształtów SmartArt?**
-   - Metoda zwróci wartość false, co oznacza, że w sprawdzanej kolekcji kształtów nie ma żadnych obiektów SmartArt.
+**Co zrobić, jeśli mój plik Excel nie zawiera żadnych kształtów SmartArt?**  
+Metoda zwróci wartość false, co oznacza, że w sprawdzanej kolekcji kształtów nie ma żadnych obiektów SmartArt.
 
-4. **Jak mogę zintegrować Aspose.Cells z innymi aplikacjami Java?**
-   - Użyj wszechstronnego interfejsu API Aspose, aby płynnie obsługiwać operacje programu Excel w swojej aplikacji.
+**Jak mogę zintegrować Aspose.Cells z innymi aplikacjami Java?**  
+Użyj wszechstronnego interfejsu API Aspose, aby płynnie obsługiwać operacje programu Excel w swojej aplikacji.
 
-5. **Czy istnieje ograniczenie rozmiaru plików Excel, które mogę przetwarzać?**
-   - Chociaż nie ma wyraźnego limitu rozmiaru pliku, przetwarzanie dużych plików może wymagać dodatkowych strategii zarządzania pamięcią.
+**Czy istnieje ograniczenie rozmiaru plików Excel, które mogę przetwarzać?**  
+Chociaż nie ma wyraźnego limitu rozmiaru pliku, przetwarzanie dużych plików może wymagać dodatkowych strategii zarządzania pamięcią.
 
 ## Zasoby
 

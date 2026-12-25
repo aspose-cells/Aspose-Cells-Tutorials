@@ -140,20 +140,20 @@ Probeer deze oplossing vandaag nog uit en ontdek hoeveel tijd u kunt besparen me
 
 ## FAQ-sectie (H2)
 
-1. **Hoe werk ik met grote Excel-bestanden met Aspose.Cells?** 
-   Overweeg om geheugenefficiënte technieken te gebruiken, zoals het streamen van gegevens of het optimaliseren van celtoegangspatronen.
-   
-2. **Kan ik Aspose.Cells voor .NET gebruiken zonder een licentie aan te schaffen?**
-   Ja, u kunt beginnen met een gratis proefperiode en later, indien nodig, een tijdelijke of volledige licentie aanschaffen.
+**Hoe werk ik met grote Excel-bestanden met Aspose.Cells?**  
+Overweeg om geheugenefficiënte technieken te gebruiken, zoals het streamen van gegevens of het optimaliseren van celtoegangspatronen.
 
-3. **Wat zijn veelvoorkomende fouten bij het toepassen van subtotalen?**
-   Zorg ervoor dat uw `CellArea` is correct gedefinieerd om uitzonderingen die buiten de grenzen vallen te voorkomen.
+**Kan ik Aspose.Cells voor .NET gebruiken zonder een licentie aan te schaffen?**  
+Ja, u kunt beginnen met een gratis proefperiode en later, indien nodig, een tijdelijke of volledige licentie aanschaffen.
 
-4. **Is Aspose.Cells compatibel met alle Excel-versies?**
-   Ja, het ondersteunt verschillende formaten, waaronder XLS, XLSX en CSV.
+**Wat zijn veelvoorkomende fouten bij het toepassen van subtotalen?**  
+Zorg ervoor dat uw `CellArea` is correct gedefinieerd om uitzonderingen die buiten de grenzen vallen te voorkomen.
 
-5. **Hoe kan ik bijdragen aan de Aspose-community of ondersteuning krijgen?**
-   Bezoek [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9) voor hulp of om uw inzichten te delen met andere gebruikers.
+**Is Aspose.Cells compatibel met alle Excel-versies?**  
+Ja, het ondersteunt verschillende formaten, waaronder XLS, XLSX en CSV.
+
+**Hoe kan ik bijdragen aan de Aspose-community of ondersteuning krijgen?**  
+Bezoek [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9) voor hulp of om uw inzichten te delen met andere gebruikers.
 
 ## Bronnen
 

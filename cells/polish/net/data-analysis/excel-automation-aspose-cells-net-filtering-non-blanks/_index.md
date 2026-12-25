@@ -108,16 +108,21 @@ Opanowałeś podstawy korzystania z Aspose.Cells dla .NET do automatyzacji zada�
 **Wezwanie do działania:** Wypróbuj to rozwiązanie już dziś i zwiększ swoją produktywność i dokładność!
 
 ## Sekcja FAQ
-1. **Jak najlepiej obsługiwać duże pliki Excela za pomocą Aspose.Cells?**
-   - Stosuj efektywne techniki zarządzania pamięcią, np. szybko pozbuj się przedmiotów.
-2. **Czy mogę zastosować filtry automatyczne w wielu kolumnach jednocześnie?**
-   - Tak, określ ich indeksy w kodzie dla różnych kolumn.
-3. **Jak obsługiwać wyjątki za pomocą Aspose.Cells?**
-   - Wdrażaj bloki try-catch, aby sprawnie zarządzać błędami podczas operacji na plikach lub manipulacji danymi.
-4. **Czy można używać Aspose.Cells bez licencji?**
-   - Wersja próbna jest dostępna, jednak ma pewne ograniczenia, jak np. znaki wodne w plikach wyjściowych.
-5. **Czy oprócz filtrowania mogę zautomatyzować inne zadania w programie Excel?**
-   - Oczywiście! Aspose.Cells oferuje szerokie możliwości odczytu, zapisu i manipulowania danymi Excela programowo.
+
+**Jak najlepiej obsługiwać duże pliki Excela za pomocą Aspose.Cells?**  
+Stosuj efektywne techniki zarządzania pamięcią, np. szybko pozbuj się przedmiotów.
+
+**Czy mogę zastosować filtry automatyczne w wielu kolumnach jednocześnie?**  
+Tak, określ ich indeksy w kodzie dla różnych kolumn.
+
+**Jak obsługiwać wyjątki za pomocą Aspose.Cells?**  
+Wdrażaj bloki try-catch, aby sprawnie zarządzać błędami podczas operacji na plikach lub manipulacji danymi.
+
+**Czy można używać Aspose.Cells bez licencji?**  
+Wersja próbna jest dostępna, jednak ma pewne ograniczenia, jak np. znaki wodne w plikach wyjściowych.
+
+**Czy oprócz filtrowania mogę zautomatyzować inne zadania w programie Excel?**  
+Oczywiście! Aspose.Cells oferuje szerokie możliwości odczytu, zapisu i manipulowania danymi Excela programowo.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/)

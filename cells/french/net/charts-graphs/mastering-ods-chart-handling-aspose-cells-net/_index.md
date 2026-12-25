@@ -146,20 +146,20 @@ Vous maîtrisez désormais les bases de la gestion des fichiers ODS avec Aspose.
 
 ## Section FAQ
 
-1. **Comment installer Aspose.Cells sur différents IDE ?**
-   Vous pouvez utiliser l’interface de ligne de commande .NET ou la console du gestionnaire de packages dans Visual Studio pour ajouter le package.
+**Comment installer Aspose.Cells sur différents IDE ?**  
+Vous pouvez utiliser l’interface de ligne de commande .NET ou la console du gestionnaire de packages dans Visual Studio pour ajouter le package.
 
-2. **Puis-je gérer plusieurs graphiques dans un seul fichier ODS ?**
-   Oui, itérer sur `worksheet.Charts` pour accéder à tous les graphiques disponibles.
+**Puis-je gérer plusieurs graphiques dans un seul fichier ODS ?**  
+Oui, itérer sur `worksheet.Charts` pour accéder à tous les graphiques disponibles.
 
-3. **Que se passe-t-il si l'indice du graphique est hors de portée ?**
-   Une exception sera levée. Assurez-vous que vos index sont dans les limites de la collection.
+**Que se passe-t-il si l'indice du graphique est hors de portée ?**  
+Une exception sera levée. Assurez-vous que vos index sont dans les limites de la collection.
 
-4. **Comment gérer des fichiers volumineux avec Aspose.Cells ?**
-   Optimisez en chargeant uniquement les pièces nécessaires et en éliminant les objets rapidement.
+**Comment gérer des fichiers volumineux avec Aspose.Cells ?**  
+Optimisez en chargeant uniquement les pièces nécessaires et en éliminant les objets rapidement.
 
-5. **Existe-t-il un moyen de gérer les exceptions dans le traitement des graphiques ?**
-   Implémentez des blocs try-catch autour de votre code pour une gestion robuste des erreurs.
+**Existe-t-il un moyen de gérer les exceptions dans le traitement des graphiques ?**  
+Implémentez des blocs try-catch autour de votre code pour une gestion robuste des erreurs.
 
 ## Ressources
 - [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/)

@@ -175,16 +175,20 @@ U beschikt nu over de vaardigheden om rijen en kolommen te groeperen en instelli
 
 ## FAQ-sectie
 
-1. **Hoe installeer ik Aspose.Cells voor Java?**
-   - Gebruik Maven of Gradle om de afhankelijkheid toe te voegen zoals hierboven in de installatiesectie is beschreven.
-2. **Kan ik Aspose.Cells gebruiken zonder licentie?**
-   - Ja, maar met beperkingen. Vraag een tijdelijke licentie aan voor volledige toegang.
-3. **Wat als mijn gegroepeerde rijen/kolommen standaard niet verborgen worden weergegeven?**
-   - Zorg ervoor dat de `hidden` parameter is ingesteld op true bij het aanroepen `groupRows()` of `groupColumns()`.
-4. **Hoe kan ik grote Excel-bestanden efficiënt verwerken?**
-   - Gebruik streams en optimaliseer uw code voor geheugengebruik zoals beschreven in het gedeelte over prestaties.
-5. **Waar kan ik ondersteuning vinden als ik problemen ondervind?**
-   - Bezoek Aspose's [ondersteuningsforum](https://forum.aspose.com/c/cells/9) om hulp van hun gemeenschap en experts.
+**Hoe installeer ik Aspose.Cells voor Java?**  
+Gebruik Maven of Gradle om de afhankelijkheid toe te voegen zoals hierboven in de installatiesectie is beschreven.
+
+**Kan ik Aspose.Cells gebruiken zonder licentie?**  
+Ja, maar met beperkingen. Vraag een tijdelijke licentie aan voor volledige toegang.
+
+**Wat als mijn gegroepeerde rijen/kolommen standaard niet verborgen worden weergegeven?**  
+Zorg ervoor dat de `hidden` parameter is ingesteld op true bij het aanroepen `groupRows()` of `groupColumns()`.
+
+**Hoe kan ik grote Excel-bestanden efficiënt verwerken?**  
+Gebruik streams en optimaliseer uw code voor geheugengebruik zoals beschreven in het gedeelte over prestaties.
+
+**Waar kan ik ondersteuning vinden als ik problemen ondervind?**  
+Bezoek Aspose's [ondersteuningsforum](https://forum.aspose.com/c/cells/9) om hulp van hun gemeenschap en experts.
 
 ## Bronnen
 - **Documentatie**: [Aspose.Cells Java-documentatie](https://reference.aspose.com/cells/java/)

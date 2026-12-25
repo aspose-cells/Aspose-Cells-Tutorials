@@ -127,20 +127,20 @@ workbook.save("YOUR_OUTPUT_DIRECTORY/IFMDA_out.xlsx");
 
 ## FAQ 섹션(H2)
 
-1. **질문: 배열을 가져올 때 null 값을 어떻게 처리하나요?**
-   - A: Aspose.Cells는 해당 값이 다음과 같은 경우 셀을 비워 둡니다. `null`.
+**배열을 가져올 때 null 값을 어떻게 처리하나요?**  
+Aspose.Cells는 해당 값이 다음과 같은 경우 셀을 비워 둡니다. `null`.
 
-2. **질문: "Sheet1"이 아닌 특정 시트로 배열을 가져올 수 있나요?**
-   - A: 예, 다음을 사용하여 시트를 만들거나 액세스합니다. `workbook.getWorksheets().add("SheetName")`.
+**"Sheet1"이 아닌 특정 시트로 배열을 가져올 수 있나요?**  
+예, 다음을 사용하여 시트를 만들거나 액세스합니다. `workbook.getWorksheets().add("SheetName")`.
 
-3. **질문: 대용량 데이터 세트를 가져올 때 흔히 발생하는 문제는 무엇인가요?**
-   - A: 메모리 소모는 빈번한 문제입니다. JVM에 적절한 메모리 할당이 이루어지도록 하세요.
+**대용량 데이터 세트를 가져올 때 흔히 발생하는 문제는 무엇인가요?**  
+메모리 소모는 빈번한 문제입니다. JVM에 적절한 메모리 할당이 이루어지도록 하세요.
 
-4. **질문: 배열에서 문자열이 아닌 데이터 유형을 지원합니까?**
-   - A: 네, Aspose.Cells는 정수, 날짜 등 다양한 데이터 유형을 지원합니다.
+**배열에서 문자열이 아닌 데이터 유형을 지원합니까?**  
+네, Aspose.Cells는 정수, 날짜 등 다양한 데이터 유형을 지원합니다.
 
-5. **질문: 배열을 가져온 후 셀 서식을 어떻게 지정하나요?**
-   - A: 사용하세요 `Style` 가져오기 후 서식을 적용할 개체 `cells.get(rowIndex, colIndex).setStyle(style)`.
+**배열을 가져온 후 셀 서식을 어떻게 지정하나요?**  
+사용하세요 `Style` 가져오기 후 서식을 적용할 개체 `cells.get(rowIndex, colIndex).setStyle(style)`.
 
 ## 자원
 - [Aspose.Cells Java 문서](https://reference.aspose.com/cells/java/)

@@ -184,17 +184,18 @@ Bu eğitimde, .NET için Aspose.Cells kullanarak .NET çalışma kitabı kürese
 Uygulamaya hazır mısınız? Bu çözümü bir sonraki projenizde deneyin ve kullanıcı etkileşimlerini nasıl dönüştürdüğünü görün!
 
 ## SSS Bölümü
-1. **Rusça dışındaki dillere de küreselleşme ayarlarını nasıl uygulayabilirim?**
-   Şuna benzer yeni sınıflar oluştur: `RussianGlobalization` Diğer diller için gerekli yöntemleri çevirilerle geçersiz kılma.
 
-2. **Bu eğitimde gösterilenlerin ötesinde hata mesajlarını özelleştirebilir miyim?**
-   Evet, switch ifadesini şu şekilde genişletin: `GetErrorValueString` Gerektiğinde ek Excel hatalarını ele almak için.
+**Rusça dışındaki dillere de küreselleşme ayarlarını nasıl uygulayabilirim?**  
+Şuna benzer yeni sınıflar oluştur: `RussianGlobalization` Diğer diller için gerekli yöntemleri çevirilerle geçersiz kılma.
 
-3. **Ayarları uyguladıktan sonra çalışma kitabı düzgün şekilde kaydedilmezse ne yapmalıyım?**
-   Tüm yolların doğru şekilde belirtildiğinden emin olun ve kaydetme işlemi sırasında herhangi bir istisna oluşup oluşmadığını kontrol edin.
+**Bu eğitimde gösterilenlerin ötesinde hata mesajlarını özelleştirebilir miyim?**  
+Evet, switch ifadesini şu şekilde genişletin: `GetErrorValueString` Gerektiğinde ek Excel hatalarını ele almak için.
 
-4. **Canlı verileri etkilemeden bu değişiklikleri nasıl test edebilirim?**
-   Dağıtımdan önce değişiklikleri doğrulamak için çalışma kitabınızın bir kopyasını kullanın veya bir geliştirme ortamında çalışın.
+**Ayarları uyguladıktan sonra çalışma kitabı düzgün şekilde kaydedilmezse ne yapmalıyım?**  
+Tüm yolların doğru şekilde belirtildiğinden emin olun ve kaydetme işlemi sırasında herhangi bir istisna oluşup oluşmadığını kontrol edin.
 
-5. **Aspose.Cells ile ilgili sorunlarla karşılaşırsam nereden destek alabilirim?**
-   Ziyaret edin [Aspose forumu](https://forum.aspose.com/c/cells/9) Ortak zorluklar konusunda topluluk ve profesyonel destek için.
+**Canlı verileri etkilemeden bu değişiklikleri nasıl test edebilirim?**  
+Dağıtımdan önce değişiklikleri doğrulamak için çalışma kitabınızın bir kopyasını kullanın veya bir geliştirme ortamında çalışın.
+
+**Aspose.Cells ile ilgili sorunlarla karşılaşırsam nereden destek alabilirim?**  
+Ziyaret edin [Aspose forumu](https://forum.aspose.com/c/cells/9) Ortak zorluklar konusunda topluluk ve profesyonel destek için.

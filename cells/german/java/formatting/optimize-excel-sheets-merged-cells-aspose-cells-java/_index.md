@@ -181,20 +181,20 @@ Entdecken Sie weitere Funktionen von Aspose.Cells, indem Sie in die umfangreiche
 
 ## FAQ-Bereich
 
-1. **Wie installiere ich Aspose.Cells für Java?**
-   - Verwenden Sie Maven oder Gradle wie oben gezeigt, um die Abhängigkeit zu Ihrem Projekt hinzuzufügen.
+**Wie installiere ich Aspose.Cells für Java?**  
+Verwenden Sie Maven oder Gradle wie oben gezeigt, um die Abhängigkeit zu Ihrem Projekt hinzuzufügen.
 
-2. **Was ist eine zusammengeführte Zelle?**
-   - Eine verbundene Zelle kombiniert zwei oder mehr Zellen zu einer, was für Überschriften und Titel nützlich ist.
+**Was ist eine zusammengeführte Zelle?**  
+Eine verbundene Zelle kombiniert zwei oder mehr Zellen zu einer, was für Überschriften und Titel nützlich ist.
 
-3. **Kann ich verbundene Zellen anders formatieren als andere?**
-   - Ja, wenden Sie mithilfe des Style-Objekts Stile speziell auf verbundene Zellen an.
+**Kann ich verbundene Zellen anders formatieren als andere?**  
+Ja, wenden Sie mithilfe des Style-Objekts Stile speziell auf verbundene Zellen an.
 
-4. **Wie verarbeite ich große Excel-Dateien mit Aspose.Cells?**
-   - Verwenden Sie Stapelverarbeitungstechniken und optimieren Sie die Speicherverwaltung wie vorgeschlagen.
+**Wie verarbeite ich große Excel-Dateien mit Aspose.Cells?**  
+Verwenden Sie Stapelverarbeitungstechniken und optimieren Sie die Speicherverwaltung wie vorgeschlagen.
 
-5. **Wo kann ich eine kostenlose Testversion von Aspose.Cells für Java erhalten?**
-   - Laden Sie es herunter von [Asposes Release-Seite](https://releases.aspose.com/cells/java/).
+**Wo kann ich eine kostenlose Testversion von Aspose.Cells für Java erhalten?**  
+Laden Sie es herunter von [Asposes Release-Seite](https://releases.aspose.com/cells/java/).
 
 ## Ressourcen
 - **Dokumentation**: Erfahren Sie mehr über die Bibliothek unter [Aspose Cells Dokumentation](https://reference.aspose.com/cells/java)

@@ -193,20 +193,20 @@ Pronto para experimentar? Comece a implementar essas técnicas em seus projetos 
 
 ## Seção de perguntas frequentes
 
-1. **Como lidar com formatos de objeto OLE não suportados?**
-   - Para formatos desconhecidos ou não suportados, use o `FileFormatType.Unknown` caso e implementar lógica personalizada conforme necessário.
+**Como lidar com formatos de objeto OLE não suportados?**  
+Para formatos desconhecidos ou não suportados, use o `FileFormatType.Unknown` caso e implementar lógica personalizada conforme necessário.
 
-2. **O Aspose.Cells pode manipular arquivos grandes do Excel com eficiência?**
-   - Sim, ele é otimizado para desempenho. Considere o processamento em lote para conjuntos de dados muito grandes para manter a eficiência.
+**O Aspose.Cells pode manipular arquivos grandes do Excel com eficiência?**  
+Sim, ele é otimizado para desempenho. Considere o processamento em lote para conjuntos de dados muito grandes para manter a eficiência.
 
-3. **E se o formato do arquivo extraído estiver incorreto?**
-   - Verifique novamente o `FileFormatType` na sua declaração switch e garanta o mapeamento correto dos formatos.
+**E se o formato do arquivo extraído estiver incorreto?**  
+Verifique novamente o `FileFormatType` na sua declaração switch e garanta o mapeamento correto dos formatos.
 
-4. **Aspose.Cells .NET é gratuito para uso?**
-   - Você pode começar com um teste gratuito de 30 dias e comprar licenças para uso estendido.
+**Aspose.Cells .NET é gratuito para uso?**  
+Você pode começar com um teste gratuito de 30 dias e comprar licenças para uso estendido.
 
-5. **Como integro objetos OLE extraídos em outros sistemas?**
-   - Use operações de E/S de arquivo padrão ou ferramentas de integração para mover arquivos para o sistema desejado.
+**Como integro objetos OLE extraídos em outros sistemas?**  
+Use operações de E/S de arquivo padrão ou ferramentas de integração para mover arquivos para o sistema desejado.
 
 ## Recursos
 - **Documentação:** [Documentação do Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

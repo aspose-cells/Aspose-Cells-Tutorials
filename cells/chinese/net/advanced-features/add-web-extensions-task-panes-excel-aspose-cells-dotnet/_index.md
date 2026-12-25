@@ -174,20 +174,20 @@ workbook.Save(outputDir + "AddWebExtension_Out.xlsx");
 
 ## 常见问题解答部分
 
-1. **Excel 中的 Web 扩展是什么？**
-   - Web 扩展将外部网站或应用程序集成到 Excel 工作簿中，允许用户无需离开 Excel 即可访问其他功能。
+**Excel 中的 Web 扩展是什么？**  
+Web 扩展将外部网站或应用程序集成到 Excel 工作簿中，允许用户无需离开 Excel 即可访问其他功能。
 
-2. **如何获得 Aspose.Cells 的许可证？**
-   - 通过申请临时许可证 [临时执照](https://purchase.aspose.com/temporary-license/) 页面。如需购买完整许可证，请访问 [购买 Aspose](https://purchase。aspose.com/buy).
+**如何获得 Aspose.Cells 的许可证？**  
+通过申请临时许可证 [临时执照](https://purchase.aspose.com/temporary-license/) 页面。如需购买完整许可证，请访问 [购买 Aspose](https://purchase。aspose.com/buy).
 
-3. **我可以向工作簿添加多个任务窗格吗？**
-   - 是的，您可以添加多个任务窗格并针对不同的 Web 扩展独立配置它们。
+**我可以向工作簿添加多个任务窗格吗？**  
+是的，您可以添加多个任务窗格并针对不同的 Web 扩展独立配置它们。
 
-4. **使用 Aspose.Cells for .NET 有什么限制吗？**
-   - 虽然 Aspose.Cells 提供了广泛的功能，但它需要适当的许可才能在试用期之后使用全部功能。
+**使用 Aspose.Cells for .NET 有什么限制吗？**  
+虽然 Aspose.Cells 提供了广泛的功能，但它需要适当的许可才能在试用期之后使用全部功能。
 
-5. **如何解决任务窗格可见性问题？**
-   - 确保 `IsVisible` 设置为 true 并验证您的 Excel 版本是否支持任务窗格。
+**如何解决任务窗格可见性问题？**  
+确保 `IsVisible` 设置为 true 并验证您的 Excel 版本是否支持任务窗格。
 
 ## 资源
 

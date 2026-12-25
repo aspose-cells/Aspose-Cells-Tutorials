@@ -115,16 +115,22 @@ When using Aspose.Cells, optimizing performance is crucial:
 You now have a foundational understanding of creating and saving Excel workbooks using Aspose.Cells in Java. To further enhance your skills, explore additional features like formula calculation, chart creation, and styling options available within the library.
 Next steps could involve integrating these functionalities into larger projects or exploring other libraries for comprehensive data management solutions.
 ## FAQ Section
-1. **What is Aspose.Cells for Java?**
-   - It's a library enabling Excel file manipulation in Java applications.
-2. **How do I install Aspose.Cells using Gradle?**
-   - Add the `aspose-cells` dependency to your `build.gradle`.
-3. **Can I create charts with Aspose.Cells?**
-   - Yes, it supports chart creation and customization.
-4. **Is there a free version of Aspose.Cells?**
-   - A trial license is available for testing full features without limitations.
-5. **How do I handle errors when saving workbooks?**
-   - Ensure your output directory path is correct and you have write permissions.
+
+**What is Aspose.Cells for Java?**  
+It's a library enabling Excel file manipulation in Java applications.
+
+**How do I install Aspose.Cells using Gradle?**  
+Add the `aspose-cells` dependency to your `build.gradle`.
+
+**Can I create charts with Aspose.Cells?**  
+Yes, it supports chart creation and customization.
+
+**Is there a free version of Aspose.Cells?**  
+A trial license is available for testing full features without limitations.
+
+**How do I handle errors when saving workbooks?**  
+Ensure your output directory path is correct and you have write permissions.
+
 ## Resources
 - [Documentation](https://reference.aspose.com/cells/java/)
 - [Download](https://releases.aspose.com/cells/java/)

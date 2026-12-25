@@ -156,20 +156,20 @@ Je hebt geleerd hoe je thema's kunt toepassen op een grafiekreeks met Aspose.Cel
 
 ## FAQ-sectie
 
-1. **Wat is het verschil tussen Accent_6 en andere ThemeColors?**
-   - Accent_6 is een van de verschillende vooraf gedefinieerde thema-kleuren in Aspose.Cells. Elk thema biedt een uniek kleurenpalet dat kan worden aangepast op basis van transparantie en intensiteit.
+**Wat is het verschil tussen Accent_6 en andere ThemeColors?**  
+Accent_6 is een van de verschillende vooraf gedefinieerde thema-kleuren in Aspose.Cells. Elk thema biedt een uniek kleurenpalet dat kan worden aangepast op basis van transparantie en intensiteit.
 
-2. **Kan ik thema's op meerdere grafiekseries tegelijk toepassen?**
-   - Ja, u kunt door de serieverzameling itereren en thema's toepassen op dezelfde manier als bij de eerste serie.
+**Kan ik thema's op meerdere grafiekseries tegelijk toepassen?**  
+Ja, u kunt door de serieverzameling itereren en thema's toepassen op dezelfde manier als bij de eerste serie.
 
-3. **Hoe verander ik het opvultype van een grafiekgebied?**
-   - Gebruik `setFillType(FillType)` Methode om verschillende opvulstijlen op te geven, zoals verloop- of patroonopvullingen.
+**Hoe verander ik het opvultype van een grafiekgebied?**  
+Gebruik `setFillType(FillType)` Methode om verschillende opvulstijlen op te geven, zoals verloop- of patroonopvullingen.
 
-4. **Is Aspose.Cells voor Java compatibel met alle versies van Excel-bestanden?**
-   - Ja, Aspose.Cells ondersteunt verschillende versies van Excel-indelingen, waaronder XLS en XLSX.
+**Is Aspose.Cells voor Java compatibel met alle versies van Excel-bestanden?**  
+Ja, Aspose.Cells ondersteunt verschillende versies van Excel-indelingen, waaronder XLS en XLSX.
 
-5. **Wat zijn enkele veelvoorkomende problemen bij het instellen van thema's?**
-   - Problemen kunnen ontstaan door onjuiste bestandspaden of niet-ondersteunde opvultypen. Zorg ervoor dat de paden correct zijn en gebruik ondersteunde opvulconfiguraties.
+**Wat zijn enkele veelvoorkomende problemen bij het instellen van thema's?**  
+Problemen kunnen ontstaan door onjuiste bestandspaden of niet-ondersteunde opvultypen. Zorg ervoor dat de paden correct zijn en gebruik ondersteunde opvulconfiguraties.
 
 ## Bronnen
 - **Documentatie:** [Aspose Cells Java-referentie](https://reference.aspose.com/cells/java/)

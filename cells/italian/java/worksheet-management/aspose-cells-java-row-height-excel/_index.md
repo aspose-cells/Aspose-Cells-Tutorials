@@ -160,20 +160,20 @@ Pronto a provarlo? Applica ciò che hai imparato oggi al tuo prossimo progetto!
 
 ## Sezione FAQ
 
-1. **Qual è il modo migliore per installare Aspose.Cells per Java?**
-   - Utilizza le dipendenze Maven o Gradle per un'integrazione perfetta nel tuo processo di build.
+**Qual è il modo migliore per installare Aspose.Cells per Java?**  
+Utilizza le dipendenze Maven o Gradle per un'integrazione perfetta nel tuo processo di build.
 
-2. **Posso impostare dinamicamente l'altezza delle righe in base al contenuto?**
-   - Sì, è possibile calcolare e regolare l'altezza delle righe a livello di programmazione analizzando le dimensioni del contenuto.
+**Posso impostare dinamicamente l'altezza delle righe in base al contenuto?**  
+Sì, è possibile calcolare e regolare l'altezza delle righe a livello di programmazione analizzando le dimensioni del contenuto.
 
-3. **Cosa succede se il mio file Excel è troppo grande per essere gestito in modo efficiente?**
-   - Si consiglia di ottimizzare la struttura della cartella di lavoro o di elaborare i dati in blocchi.
+**Cosa succede se il mio file Excel è troppo grande per essere gestito in modo efficiente?**  
+Si consiglia di ottimizzare la struttura della cartella di lavoro o di elaborare i dati in blocchi.
 
-4. **Come posso acquisire una licenza temporanea per Aspose.Cells?**
-   - Visita il [Pagina della licenza temporanea](https://purchase.aspose.com/temporary-license/) sul loro sito web.
+**Come posso acquisire una licenza temporanea per Aspose.Cells?**  
+Visita il [Pagina della licenza temporanea](https://purchase.aspose.com/temporary-license/) sul loro sito web.
 
-5. **Dove posso trovare altri esempi di utilizzo di Aspose.Cells per Java?**
-   - IL [Documentazione di Aspose](https://reference.aspose.com/cells/java/) è un'ottima risorsa per guide dettagliate ed esempi di codice.
+**Dove posso trovare altri esempi di utilizzo di Aspose.Cells per Java?**  
+IL [Documentazione di Aspose](https://reference.aspose.com/cells/java/) è un'ottima risorsa per guide dettagliate ed esempi di codice.
 
 ## Risorse
 

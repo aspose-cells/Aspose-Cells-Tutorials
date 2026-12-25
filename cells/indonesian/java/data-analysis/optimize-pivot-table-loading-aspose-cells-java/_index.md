@@ -132,16 +132,21 @@ Pertimbangkan untuk menjelajahi lebih banyak fitur Aspose.Cells seperti manipula
 **Cselekvésre ösztönzés**:Coba terapkan solusi ini dalam proyek Anda dan bagikan pengalaman Anda dengan kami!
 
 ## GYIK szekció
-1. **Apa itu Aspose.Cells untuk Java?**
-   - Pustaka untuk membuat, memodifikasi, dan memanipulasi file Excel secara terprogram dalam aplikasi Java.
-2. **Bagaimana cara mengatur uji coba gratis Aspose.Cells?**
-   - Unduh uji coba dari [Az Aspose kiadási oldala](https://releases.aspose.com/cells/java/).
-3. **Használhatom az Aspose.Cells-t kereskedelmi célokra?**
-   - Ya, setelah membeli lisensi melalui [Portal pembelian Aspose](https://purchase.aspose.com/buy).
-4. **Hol találok dokumentációt az Aspose.Cells-hez?**
-   - Látogassa meg a [halaman dokumentasi resmi](https://reference.aspose.com/cells/java/).
-5. **Mi van, ha problémákba ütközöm az Aspose.Cells használata közben?**
-   - Cari dukungan di [Forum Aspose](https://forum.aspose.com/c/cells/9) segítségért.
+
+**Apa itu Aspose.Cells untuk Java?**  
+Pustaka untuk membuat, memodifikasi, dan memanipulasi file Excel secara terprogram dalam aplikasi Java.
+
+**Bagaimana cara mengatur uji coba gratis Aspose.Cells?**  
+Unduh uji coba dari [Az Aspose kiadási oldala](https://releases.aspose.com/cells/java/).
+
+**Használhatom az Aspose.Cells-t kereskedelmi célokra?**  
+Ya, setelah membeli lisensi melalui [Portal pembelian Aspose](https://purchase.aspose.com/buy).
+
+**Hol találok dokumentációt az Aspose.Cells-hez?**  
+Látogassa meg a [halaman dokumentasi resmi](https://reference.aspose.com/cells/java/).
+
+**Mi van, ha problémákba ütközöm az Aspose.Cells használata közben?**  
+Cari dukungan di [Forum Aspose](https://forum.aspose.com/c/cells/9) segítségért.
 
 ## Erőforrás
 - **Dokumentáció**: [Dokumentasi Aspose.Cells untuk Java](https://reference.aspose.com/cells/java/)

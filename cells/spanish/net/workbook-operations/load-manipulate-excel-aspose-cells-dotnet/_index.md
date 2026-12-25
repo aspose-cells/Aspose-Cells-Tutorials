@@ -227,5 +227,5 @@ Explore más capacidades de Aspose.Cells consultando el [documentación](https:/
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo manejo archivos grandes de Excel?**
-   - Utilice el procesamiento por lotes y métodos asincrónicos para gestionar grandes conjuntos de datos de manera eficiente.
+**¿Cómo manejo archivos grandes de Excel?**  
+Utilice el procesamiento por lotes y métodos asincrónicos para gestionar grandes conjuntos de datos de manera eficiente.

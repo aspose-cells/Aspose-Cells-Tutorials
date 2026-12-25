@@ -141,16 +141,20 @@ Gotowy na udoskonalenie swoich umiejętności manipulacji skoroszytem? Eksperyme
 
 ## Sekcja FAQ
 
-1. **Jak zainstalować Aspose.Cells for Java w moim projekcie?**
-   - Użyj zależności Maven lub Gradle, jak pokazano wcześniej.
-2. **Czy mogę automatycznie dopasować wiele wierszy/kolumn jednocześnie?**
-   - Tak, przejrzyj indeksy wierszy i kolumn, aby zastosować `autoFitRow` I `autoFitColumn`.
-3. **Co zrobić, jeśli podczas zapisywania skoroszytu wystąpi błąd?**
-   - Upewnij się, że masz uprawnienia do zapisu w katalogu wyjściowym.
-4. **Czy Aspose.Cells Java jest darmowy?**
-   - Dostępna jest wersja próbna. Aby uzyskać pełny dostęp, należy zakupić wersję próbną lub uzyskać tymczasową licencję.
-5. **W jaki sposób Aspose.Cells efektywnie obsługuje duże pliki Excela?**
-   - Zapewnia zoptymalizowane metody i techniki zarządzania pamięcią.
+**Jak zainstalować Aspose.Cells for Java w moim projekcie?**  
+Użyj zależności Maven lub Gradle, jak pokazano wcześniej.
+
+**Czy mogę automatycznie dopasować wiele wierszy/kolumn jednocześnie?**  
+Tak, przejrzyj indeksy wierszy i kolumn, aby zastosować `autoFitRow` I `autoFitColumn`.
+
+**Co zrobić, jeśli podczas zapisywania skoroszytu wystąpi błąd?**  
+Upewnij się, że masz uprawnienia do zapisu w katalogu wyjściowym.
+
+**Czy Aspose.Cells Java jest darmowy?**  
+Dostępna jest wersja próbna. Aby uzyskać pełny dostęp, należy zakupić wersję próbną lub uzyskać tymczasową licencję.
+
+**W jaki sposób Aspose.Cells efektywnie obsługuje duże pliki Excela?**  
+Zapewnia zoptymalizowane metody i techniki zarządzania pamięcią.
 
 ## Zasoby
 

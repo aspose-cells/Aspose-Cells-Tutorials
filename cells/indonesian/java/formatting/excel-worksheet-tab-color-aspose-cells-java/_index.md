@@ -135,20 +135,21 @@ Dalam panduan ini, Anda mempelajari cara mengatur warna tab lembar kerja menggun
 Langkah selanjutnya termasuk bereksperimen dengan fitur lain yang ditawarkan oleh Aspose.Cells atau mengintegrasikannya ke dalam alur kerja pemrosesan data yang lebih besar. Cobalah menerapkan konsep ini dalam proyek Anda dan lihat perbedaannya!
 
 ## GYIK szekció
-1. **Bisakah saya menggunakan metode ini pada semua versi Excel?**
-   - Ya, Aspose.Cells mendukung berbagai format Excel.
 
-2. **Bagaimana cara mengubah warna tab untuk beberapa lembar kerja sekaligus?**
-   - Ulangi setiap lembar kerja menggunakan `workbook.getWorksheets()` dan menerapkan pengaturan warna secara individual.
+**Bisakah saya menggunakan metode ini pada semua versi Excel?**  
+Ya, Aspose.Cells mendukung berbagai format Excel.
 
-3. **Apakah ada batasan jumlah tab yang dapat saya warnai?**
-   - Keterbatasannya terutama bergantung pada sumber daya sistem Anda dan bukan pada Aspose.Cells itu sendiri.
+**Bagaimana cara mengubah warna tab untuk beberapa lembar kerja sekaligus?**  
+Ulangi setiap lembar kerja menggunakan `workbook.getWorksheets()` dan menerapkan pengaturan warna secara individual.
 
-4. **Pilihan penyesuaian apa lagi yang tersedia untuk lembar kerja?**
-   - Selain warna tab, Anda dapat menyesuaikan font, gaya, dan lainnya menggunakan Aspose.Cells.
+**Apakah ada batasan jumlah tab yang dapat saya warnai?**  
+Keterbatasannya terutama bergantung pada sumber daya sistem Anda dan bukan pada Aspose.Cells itu sendiri.
 
-5. **Bagaimana cara menangani pengecualian selama operasi file?**
-   - Terapkan blok try-catch di sekitar kode Anda untuk mengelola potensi kesalahan dengan baik.
+**Pilihan penyesuaian apa lagi yang tersedia untuk lembar kerja?**  
+Selain warna tab, Anda dapat menyesuaikan font, gaya, dan lainnya menggunakan Aspose.Cells.
+
+**Bagaimana cara menangani pengecualian selama operasi file?**  
+Terapkan blok try-catch di sekitar kode Anda untuk mengelola potensi kesalahan dengan baik.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

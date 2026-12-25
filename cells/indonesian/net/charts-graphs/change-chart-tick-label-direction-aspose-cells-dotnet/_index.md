@@ -150,20 +150,20 @@ Untuk penjelajahan lebih jauh, pertimbangkan untuk mendalami lebih jauh fitur pe
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells .NET-hez?**
-   - Ini adalah pustaka hebat yang digunakan untuk manipulasi lembar kerja, termasuk bagan.
+**Mi az Aspose.Cells .NET-hez?**  
+Ini adalah pustaka hebat yang digunakan untuk manipulasi lembar kerja, termasuk bagan.
 
-2. **Bisakah saya mengubah label centang pada beberapa grafik sekaligus?**
-   - Ya, ulangi kumpulan bagan di lembar kerja Anda untuk menerapkan perubahan pada semua bagan.
+**Bisakah saya mengubah label centang pada beberapa grafik sekaligus?**  
+Ya, ulangi kumpulan bagan di lembar kerja Anda untuk menerapkan perubahan pada semua bagan.
 
-3. **Apakah saya memerlukan lisensi untuk penggunaan komersial Aspose.Cells?**
-   - Pembelian atau lisensi sementara diperlukan untuk aplikasi komersial di luar batasan uji coba.
+**Apakah saya memerlukan lisensi untuk penggunaan komersial Aspose.Cells?**  
+Pembelian atau lisensi sementara diperlukan untuk aplikasi komersial di luar batasan uji coba.
 
-4. **Bagaimana saya dapat memecahkan masalah manipulasi grafik?**
-   - Pastikan Anda telah menetapkan indeks dan jalur bagan yang benar, dan lihat dokumentasi untuk parameter metode.
+**Bagaimana saya dapat memecahkan masalah manipulasi grafik?**  
+Pastikan Anda telah menetapkan indeks dan jalur bagan yang benar, dan lihat dokumentasi untuk parameter metode.
 
-5. **Bisakah Aspose.Cells menangani kumpulan data besar secara efisien?**
-   - Ya, ini dioptimalkan untuk kinerja tetapi pertimbangkan untuk memproses data dalam potongan-potongan yang mudah dikelola untuk hasil terbaik.
+**Bisakah Aspose.Cells menangani kumpulan data besar secara efisien?**  
+Ya, ini dioptimalkan untuk kinerja tetapi pertimbangkan untuk memproses data dalam potongan-potongan yang mudah dikelola untuk hasil terbaik.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Cells .NET dokumentáció](https://reference.aspose.com/cells/net/)

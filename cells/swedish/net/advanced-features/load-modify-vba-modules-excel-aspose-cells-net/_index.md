@@ -111,16 +111,21 @@ I den här handledningen har du lärt dig hur du laddar och modifierar VBA-modul
 Försök att implementera den här lösningen i ett verkligt scenario eller experimentera genom att lägga till ytterligare logik för att manipulera VBA-moduler baserat på specifika affärskrav.
 
 ## FAQ-sektion
-1. **Kan jag använda Aspose.Cells för .NET utan att köpa en licens?**
-   - Ja, du kan börja med en gratis provperiod för att testa bibliotekets fulla funktioner.
-2. **Hur hanterar jag fel när jag laddar Excel-filer?**
-   - Slå in din kod i try-catch-block och hantera undantag på lämpligt sätt, till exempel `FileLoadException`.
-3. **Är det möjligt att bara modifiera specifika typer av VBA-moduler?**
-   - Ja, du kan lägga till villkorliga kontroller för målmoduler baserat på deras namn eller andra egenskaper.
-4. **Vad händer om den angivna strängen inte finns i modulens kod?**
-   - Koden förblir oförändrad eftersom ingen ersättning utförs utan matchning.
-5. **Kan jag ändra VBA-projektreferenser med hjälp av Aspose.Cells?**
-   - Även om direkt manipulation av referenser inte stöds, kan du programmatiskt justera modulkoder för att ändra beteendet indirekt.
+
+**Kan jag använda Aspose.Cells för .NET utan att köpa en licens?**  
+Ja, du kan börja med en gratis provperiod för att testa bibliotekets fulla funktioner.
+
+**Hur hanterar jag fel när jag laddar Excel-filer?**  
+Slå in din kod i try-catch-block och hantera undantag på lämpligt sätt, till exempel `FileLoadException`.
+
+**Är det möjligt att bara modifiera specifika typer av VBA-moduler?**  
+Ja, du kan lägga till villkorliga kontroller för målmoduler baserat på deras namn eller andra egenskaper.
+
+**Vad händer om den angivna strängen inte finns i modulens kod?**  
+Koden förblir oförändrad eftersom ingen ersättning utförs utan matchning.
+
+**Kan jag ändra VBA-projektreferenser med hjälp av Aspose.Cells?**  
+Även om direkt manipulation av referenser inte stöds, kan du programmatiskt justera modulkoder för att ändra beteendet indirekt.
 
 ## Resurser
 - [Aspose.Cells för .NET-dokumentation](https://reference.aspose.com/cells/net/)

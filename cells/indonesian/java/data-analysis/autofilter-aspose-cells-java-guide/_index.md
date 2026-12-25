@@ -168,20 +168,20 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara memanfaatkan kekuatan 
 
 ## GYIK szekció
 
-1. **Apa kegunaan utama filter otomatis di Aspose.Cells?**  
-   Filter otomatis membantu mengelola kumpulan data Excel yang besar dengan menyembunyikan baris yang tidak relevan secara dinamis berdasarkan kriteria yang ditentukan.
+**Apa kegunaan utama filter otomatis di Aspose.Cells?**  
+Filter otomatis membantu mengelola kumpulan data Excel yang besar dengan menyembunyikan baris yang tidak relevan secara dinamis berdasarkan kriteria yang ditentukan.
 
-2. **Bagaimana cara menangani kesalahan saat menerapkan filter?**  
-   Pastikan indeks kolom yang benar digunakan dan tipe data cocok dengan kriteria filter untuk menghindari pengecualian runtime.
+**Bagaimana cara menangani kesalahan saat menerapkan filter?**  
+Pastikan indeks kolom yang benar digunakan dan tipe data cocok dengan kriteria filter untuk menghindari pengecualian runtime.
 
-3. **Bisakah filter otomatis diterapkan ke beberapa kolom secara bersamaan?**  
-   Ya, Anda dapat mengatur filter kompleks yang mencakup beberapa kolom menggunakan `addFilter` metode dengan parameter yang sesuai.
+**Bisakah filter otomatis diterapkan ke beberapa kolom secara bersamaan?**  
+Ya, Anda dapat mengatur filter kompleks yang mencakup beberapa kolom menggunakan `addFilter` metode dengan parameter yang sesuai.
 
-4. **Bagaimana jika saya perlu menerapkan logika filter khusus?**  
-   Aspose.Cells memungkinkan kondisi penyaringan khusus melalui API dan antarmuka skrip tingkat lanjut.
+**Bagaimana jika saya perlu menerapkan logika filter khusus?**  
+Aspose.Cells memungkinkan kondisi penyaringan khusus melalui API dan antarmuka skrip tingkat lanjut.
 
-5. **Bagaimana cara memastikan kinerja optimal saat bekerja dengan berkas Excel berukuran besar?**  
-   Gunakan pemrosesan batch, minimalkan penggunaan memori dengan menutup objek segera, dan segarkan filter secara selektif hanya bila diperlukan.
+**Bagaimana cara memastikan kinerja optimal saat bekerja dengan berkas Excel berukuran besar?**  
+Gunakan pemrosesan batch, minimalkan penggunaan memori dengan menutup objek segera, dan segarkan filter secara selektif hanya bila diperlukan.
 
 ## Erőforrás
 

@@ -134,17 +134,22 @@ Door deze handleiding te volgen, hebt u geleerd hoe u afbeeldingsvoorkeuren kunt
 Voor verdere verkenning kunt u de andere conversieopties bekijken die Aspose.Cells biedt, of de mogelijkheden ervan met PDF's en spreadsheets verkennen.
 
 ## FAQ-sectie
-1. **Wat zijn veelvoorkomende problemen bij het converteren van Excel naar HTML?**
-   - Zorg ervoor dat alle bestandspaden correct zijn.
-   - Controleer of Base64-codering is ingeschakeld voor afbeeldingen.
-2. **Kan ik deze methode gebruiken voor grote datasets?**
-   - Ja, maar denk erover na om het geheugengebruik en de verwerkingstijden te optimaliseren.
-3. **Hoe kan ik grafieken als afbeeldingen in de HTML-uitvoer insluiten?**
-   - Gebruik `setExportImagesAsBase64(true)` om ervoor te zorgen dat grafieken correct worden ingesloten.
-4. **Wat moet ik doen als mijn geconverteerde HTML-code niet goed wordt weergegeven in browsers?**
-   - Controleer of uw HtmlSaveOptions-instellingen overeenkomen met de vereisten van uw browser.
-5. **Is er een manier om het uiterlijk van afbeeldingen in de uitvoer-HTML aan te passen?**
-   - Pas de stijl en lay-out aan met CSS in het gegenereerde HTML-bestand.
+
+**Wat zijn veelvoorkomende problemen bij het converteren van Excel naar HTML?**  
+Zorg ervoor dat alle bestandspaden correct zijn.
+- Controleer of Base64-codering is ingeschakeld voor afbeeldingen.
+
+**Kan ik deze methode gebruiken voor grote datasets?**  
+Ja, maar denk erover na om het geheugengebruik en de verwerkingstijden te optimaliseren.
+
+**Hoe kan ik grafieken als afbeeldingen in de HTML-uitvoer insluiten?**  
+Gebruik `setExportImagesAsBase64(true)` om ervoor te zorgen dat grafieken correct worden ingesloten.
+
+**Wat moet ik doen als mijn geconverteerde HTML-code niet goed wordt weergegeven in browsers?**  
+Controleer of uw HtmlSaveOptions-instellingen overeenkomen met de vereisten van uw browser.
+
+**Is er een manier om het uiterlijk van afbeeldingen in de uitvoer-HTML aan te passen?**  
+Pas de stijl en lay-out aan met CSS in het gegenereerde HTML-bestand.
 
 ## Bronnen
 - **Documentatie**: [Aspose.Cells Java-referentie](https://reference.aspose.com/cells/java/)

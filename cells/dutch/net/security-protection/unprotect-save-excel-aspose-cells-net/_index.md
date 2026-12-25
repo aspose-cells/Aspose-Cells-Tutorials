@@ -142,20 +142,20 @@ Volgende stappen omvatten het verkennen van meer geavanceerde functionaliteiten,
 
 ## FAQ-sectie
 
-1. **Wat als het werkblad nog steeds beveiligd is na het uitvoeren `Unprotect()`?**
-   - Zorg ervoor dat er geen extra beveiligingen zijn, zoals wachtwoorden op werkmapniveau.
-   
-2. **Kan ik Excel-bestanden opslaan in andere formaten dan Excel 97-2003?**
-   - Ja, Aspose.Cells ondersteunt verschillende formaten, waaronder XLSX, CSV en meer.
+**Wat als het werkblad nog steeds beveiligd is na het uitvoeren `Unprotect()`?**  
+Zorg ervoor dat er geen extra beveiligingen zijn, zoals wachtwoorden op werkmapniveau.
 
-3. **Hoe kan ik grote Excel-bestanden efficiënt verwerken met Aspose.Cells?**
-   - Maak gebruik van geheugenefficiënte technieken, zoals het streamen van gegevens in plaats van het laden van hele werkmappen in het geheugen.
+**Kan ik Excel-bestanden opslaan in andere formaten dan Excel 97-2003?**  
+Ja, Aspose.Cells ondersteunt verschillende formaten, waaronder XLSX, CSV en meer.
 
-4. **Is het nodig om voor alle functionaliteiten een licentie te hebben?**
-   - Voor sommige geavanceerde functies is een geldige licentie vereist, maar u kunt de basisfuncties uitproberen met de gratis proefversie.
+**Hoe kan ik grote Excel-bestanden efficiënt verwerken met Aspose.Cells?**  
+Maak gebruik van geheugenefficiënte technieken, zoals het streamen van gegevens in plaats van het laden van hele werkmappen in het geheugen.
 
-5. **Wat moet ik doen als ik fouten tegenkom tijdens het bewerken van de werkmap?**
-   - Controleer de foutmeldingen op aanwijzingen en raadpleeg [Aspose's documentatie](https://reference.aspose.com/cells/net/) of [ondersteuningsforum](https://forum.aspose.com/c/cells/9).
+**Is het nodig om voor alle functionaliteiten een licentie te hebben?**  
+Voor sommige geavanceerde functies is een geldige licentie vereist, maar u kunt de basisfuncties uitproberen met de gratis proefversie.
+
+**Wat moet ik doen als ik fouten tegenkom tijdens het bewerken van de werkmap?**  
+Controleer de foutmeldingen op aanwijzingen en raadpleeg [Aspose's documentatie](https://reference.aspose.com/cells/net/) of [ondersteuningsforum](https://forum.aspose.com/c/cells/9).
 
 ## Bronnen
 

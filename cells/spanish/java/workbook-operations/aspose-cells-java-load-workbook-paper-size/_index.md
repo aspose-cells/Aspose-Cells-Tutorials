@@ -139,16 +139,21 @@ En este tutorial, ha aprendido a cargar libros desde un directorio, acceder a su
 Para explorar Aspose.Cells en profundidad, considere profundizar en su extensa documentación o experimentar con funciones más avanzadas, como la manipulación de datos y la creación de gráficos. Su siguiente paso podría ser integrar estas habilidades en una aplicación más grande u optimizar los flujos de trabajo existentes.
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.Cells para Java?**
-   - Una potente biblioteca para administrar archivos Excel mediante programación en aplicaciones Java.
-2. **¿Cómo configuro Aspose.Cells en mi proyecto?**
-   - Utilice Maven o Gradle para incluir la dependencia y configure su proyecto en consecuencia.
-3. **¿Puedo utilizar Aspose.Cells sin comprar una licencia?**
-   - Sí, puedes comenzar con una licencia de prueba gratuita disponible en su sitio web.
-4. **¿Cómo puedo verificar si el tamaño del papel de una hoja de cálculo es automático?**
-   - Utilice el `isAutomaticPaperSize()` método de la `PageSetup` clase de a `Worksheet`.
-5. **¿Cuáles son los problemas comunes al utilizar Aspose.Cells para Java?**
-   - Rutas de archivos incorrectas, dependencias faltantes y gestión inadecuada de los recursos.
+
+**¿Qué es Aspose.Cells para Java?**  
+Una potente biblioteca para administrar archivos Excel mediante programación en aplicaciones Java.
+
+**¿Cómo configuro Aspose.Cells en mi proyecto?**  
+Utilice Maven o Gradle para incluir la dependencia y configure su proyecto en consecuencia.
+
+**¿Puedo utilizar Aspose.Cells sin comprar una licencia?**  
+Sí, puedes comenzar con una licencia de prueba gratuita disponible en su sitio web.
+
+**¿Cómo puedo verificar si el tamaño del papel de una hoja de cálculo es automático?**  
+Utilice el `isAutomaticPaperSize()` método de la `PageSetup` clase de a `Worksheet`.
+
+**¿Cuáles son los problemas comunes al utilizar Aspose.Cells para Java?**  
+Rutas de archivos incorrectas, dependencias faltantes y gestión inadecuada de los recursos.
 
 ## Recursos
 Para obtener más información, explore estos recursos:

@@ -144,16 +144,21 @@ By following this guide, you’ve learned to harness the power of Aspose.Cells f
 **Next Steps**: Experiment with different configurations, explore additional Aspose.Cells features, and consider integrating this solution into larger workflows.
 
 ## FAQ Section
-1. **What is a sparkline in Excel?**
-   - Sparklines are tiny charts within a cell that show data trends at a glance.
-2. **Can I use Aspose.Cells for Java without a license?**
-   - Yes, but with limitations. A free trial or temporary license provides full functionality temporarily.
-3. **How do I update the sparkline range in an existing workbook?**
-   - Access the `SparklineGroup` and modify the data ranges using methods like `add`.
-4. **What are some common issues when starting with Aspose.Cells for Java?**
-   - Ensure all dependencies are correctly set up, and paths to files are accurate.
-5. **Where can I find more resources on Aspose.Cells for Java?**
-   - Visit the [official documentation](https://reference.aspose.com/cells/java/) and check out community forums for support.
+
+**What is a sparkline in Excel?**  
+Sparklines are tiny charts within a cell that show data trends at a glance.
+
+**Can I use Aspose.Cells for Java without a license?**  
+Yes, but with limitations. A free trial or temporary license provides full functionality temporarily.
+
+**How do I update the sparkline range in an existing workbook?**  
+Access the `SparklineGroup` and modify the data ranges using methods like `add`.
+
+**What are some common issues when starting with Aspose.Cells for Java?**  
+Ensure all dependencies are correctly set up, and paths to files are accurate.
+
+**Where can I find more resources on Aspose.Cells for Java?**  
+Visit the [official documentation](https://reference.aspose.com/cells/java/) and check out community forums for support.
 
 ## Resources
 - Documentation: [Aspose.Cells for Java Docs](https://reference.aspose.com/cells/java/)

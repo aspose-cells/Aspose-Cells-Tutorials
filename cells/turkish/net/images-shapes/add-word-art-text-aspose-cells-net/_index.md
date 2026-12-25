@@ -119,16 +119,21 @@ Artık Aspose.Cells for .NET kullanarak Excel dosyalarına yerleşik stillerle W
 Excel belgelerinizi geliştirmeye hazır mısınız? [Aspose.Cells belgeleri](https://reference.aspose.com/cells/net/) Daha gelişmiş özellikler için!
 
 ## SSS Bölümü
-1. **Word Art stillerini daha fazla özelleştirebilir miyim?**
-   - Yerleşik stiller hızlı bir başlangıç sunarken, Aspose.Cells ihtiyaç duymanız halinde ayrıntılı özelleştirmeye olanak tanır.
-2. **Sayfa başına Word Art öğelerinin sayısında bir sınırlama var mı?**
-   - Kesin bir sınır yoktur, ancak aşırı kullanımda performans düşebilir.
-3. **Aspose.Cells kütüphanemi nasıl güncellerim?**
-   - NuGet komutlarını kullanın veya en son sürümü şu adresten indirin: [Aspose'un sürüm sayfası](https://releases.aspose.com/cells/net/).
-4. **Word Art Excel Online'da kullanılabilir mi?**
-   - Evet, .xlsx gibi uyumlu bir formatta kaydettiğiniz sürece.
-5. **Aspose.Cells lisansım yoksa ne olur?**
-   - Kütüphane çalışmaya devam edecek ancak filigranlar ve bazı özelliklerde kısıtlamalar gibi kısıtlamalarla.
+
+**Word Art stillerini daha fazla özelleştirebilir miyim?**  
+Yerleşik stiller hızlı bir başlangıç sunarken, Aspose.Cells ihtiyaç duymanız halinde ayrıntılı özelleştirmeye olanak tanır.
+
+**Sayfa başına Word Art öğelerinin sayısında bir sınırlama var mı?**  
+Kesin bir sınır yoktur, ancak aşırı kullanımda performans düşebilir.
+
+**Aspose.Cells kütüphanemi nasıl güncellerim?**  
+NuGet komutlarını kullanın veya en son sürümü şu adresten indirin: [Aspose'un sürüm sayfası](https://releases.aspose.com/cells/net/).
+
+**Word Art Excel Online'da kullanılabilir mi?**  
+Evet, .xlsx gibi uyumlu bir formatta kaydettiğiniz sürece.
+
+**Aspose.Cells lisansım yoksa ne olur?**  
+Kütüphane çalışmaya devam edecek ancak filigranlar ve bazı özelliklerde kısıtlamalar gibi kısıtlamalarla.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/)

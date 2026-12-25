@@ -125,16 +125,21 @@ Tiếp theo, hãy khám phá các tùy chọn tùy chỉnh biểu đồ khác do
 Sẵn sàng để thử nó? Hãy lặn vào [Tài liệu Aspose](https://reference.aspose.com/cells/net/) để biết thêm thông tin chi tiết!
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Cells dành cho .NET là gì?**
-   - Một thư viện cho phép thao tác các tệp Excel trong các ứng dụng .NET, cung cấp các tính năng như tạo biểu đồ và chèn hình ảnh.
-2. **Tôi có thể thêm nhiều hình ảnh vào một biểu đồ không?**
-   - Vâng, lặp lại `chart.Shapes` bộ sưu tập để thêm nhiều hình ảnh tùy theo nhu cầu.
-3. **Làm thế nào để xử lý hình ảnh lớn một cách hiệu quả?**
-   - Tối ưu hóa hình ảnh trước khi thêm chúng và quản lý tài nguyên luồng hiệu quả để tránh rò rỉ bộ nhớ.
-4. **Aspose.Cells có tương thích với tất cả các phiên bản .NET không?**
-   - Nó hỗ trợ nhiều khuôn khổ .NET khác nhau; hãy kiểm tra [tài liệu](https://reference.aspose.com/cells/net/) để biết thông tin chi tiết về khả năng tương thích cụ thể.
-5. **Một số vấn đề thường gặp khi thêm hình ảnh là gì?**
-   - Những lỗi thường gặp bao gồm tham chiếu đường dẫn không chính xác và rò rỉ bộ nhớ do không đóng luồng đúng cách.
+
+**Aspose.Cells dành cho .NET là gì?**  
+Một thư viện cho phép thao tác các tệp Excel trong các ứng dụng .NET, cung cấp các tính năng như tạo biểu đồ và chèn hình ảnh.
+
+**Tôi có thể thêm nhiều hình ảnh vào một biểu đồ không?**  
+Vâng, lặp lại `chart.Shapes` bộ sưu tập để thêm nhiều hình ảnh tùy theo nhu cầu.
+
+**Làm thế nào để xử lý hình ảnh lớn một cách hiệu quả?**  
+Tối ưu hóa hình ảnh trước khi thêm chúng và quản lý tài nguyên luồng hiệu quả để tránh rò rỉ bộ nhớ.
+
+**Aspose.Cells có tương thích với tất cả các phiên bản .NET không?**  
+Nó hỗ trợ nhiều khuôn khổ .NET khác nhau; hãy kiểm tra [tài liệu](https://reference.aspose.com/cells/net/) để biết thông tin chi tiết về khả năng tương thích cụ thể.
+
+**Một số vấn đề thường gặp khi thêm hình ảnh là gì?**  
+Những lỗi thường gặp bao gồm tham chiếu đường dẫn không chính xác và rò rỉ bộ nhớ do không đóng luồng đúng cách.
 
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu tham khảo Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

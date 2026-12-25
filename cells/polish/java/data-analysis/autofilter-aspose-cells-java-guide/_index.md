@@ -168,20 +168,20 @@ Dzięki temu przewodnikowi nauczyłeś się, jak wykorzystać moc autofiltrów w
 
 ## Sekcja FAQ
 
-1. **Jaki jest główny przypadek użycia autofiltrów w Aspose.Cells?**  
-   Autofiltry pomagają zarządzać dużymi zbiorami danych programu Excel, dynamicznie ukrywając nieistotne wiersze na podstawie określonych kryteriów.
+**Jaki jest główny przypadek użycia autofiltrów w Aspose.Cells?**  
+Autofiltry pomagają zarządzać dużymi zbiorami danych programu Excel, dynamicznie ukrywając nieistotne wiersze na podstawie określonych kryteriów.
 
-2. **Jak radzić sobie z błędami podczas stosowania filtrów?**  
-   Upewnij się, że używane są prawidłowe indeksy kolumn i że typy danych odpowiadają kryteriom filtrowania, aby uniknąć wyjątków w czasie wykonywania.
+**Jak radzić sobie z błędami podczas stosowania filtrów?**  
+Upewnij się, że używane są prawidłowe indeksy kolumn i że typy danych odpowiadają kryteriom filtrowania, aby uniknąć wyjątków w czasie wykonywania.
 
-3. **Czy autofiltr można zastosować do wielu kolumn jednocześnie?**  
-   Tak, możesz skonfigurować złożone filtry obejmujące kilka kolumn za pomocą `addFilter` metoda z odpowiednimi parametrami.
+**Czy autofiltr można zastosować do wielu kolumn jednocześnie?**  
+Tak, możesz skonfigurować złożone filtry obejmujące kilka kolumn za pomocą `addFilter` metoda z odpowiednimi parametrami.
 
-4. **Co zrobić, jeśli muszę zastosować niestandardową logikę filtra?**  
-   Aspose.Cells umożliwia konfigurowanie niestandardowych warunków filtrowania za pomocą zaawansowanych interfejsów API i interfejsów skryptowych.
+**Co zrobić, jeśli muszę zastosować niestandardową logikę filtra?**  
+Aspose.Cells umożliwia konfigurowanie niestandardowych warunków filtrowania za pomocą zaawansowanych interfejsów API i interfejsów skryptowych.
 
-5. **Jak zapewnić optymalną wydajność pracy z dużymi plikami Excela?**  
-   Korzystaj z przetwarzania wsadowego, minimalizuj użycie pamięci, zamykając obiekty natychmiast i selektywnie odświeżaj filtry tylko wtedy, gdy jest to konieczne.
+**Jak zapewnić optymalną wydajność pracy z dużymi plikami Excela?**  
+Korzystaj z przetwarzania wsadowego, minimalizuj użycie pamięci, zamykając obiekty natychmiast i selektywnie odświeżaj filtry tylko wtedy, gdy jest to konieczne.
 
 ## Zasoby
 

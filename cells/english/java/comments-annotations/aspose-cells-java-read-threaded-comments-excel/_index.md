@@ -128,16 +128,21 @@ Explore other features of Aspose.Cells, such as creating or modifying comments, 
 Ready to dive deeper? Try implementing this solution in your own projects!
 
 ## FAQ Section
-1. **How do I handle multiple worksheets for threaded comments?**
-   - Loop through each worksheet using `workbook.getWorksheets().forEach()` and apply the same logic.
-2. **Can Aspose.Cells manage Excel files other than .xlsx?**
-   - Yes, it supports various formats including `.xls`, `.xlsm`, and more.
-3. **What if I encounter errors while reading comments?**
-   - Ensure that your file paths are correct and that you have the necessary permissions to read files.
-4. **How do I update or delete a threaded comment using Aspose.Cells?**
-   - Use `worksheet.getComments().add()` for updates, and `worksheet.getComments().removeAt(index)` for deletions.
-5. **Is there support for other programming languages besides Java?**
-   - Yes, Aspose.Cells is available in C#, .NET, Python, and more.
+
+**How do I handle multiple worksheets for threaded comments?**  
+Loop through each worksheet using `workbook.getWorksheets().forEach()` and apply the same logic.
+
+**Can Aspose.Cells manage Excel files other than .xlsx?**  
+Yes, it supports various formats including `.xls`, `.xlsm`, and more.
+
+**What if I encounter errors while reading comments?**  
+Ensure that your file paths are correct and that you have the necessary permissions to read files.
+
+**How do I update or delete a threaded comment using Aspose.Cells?**  
+Use `worksheet.getComments().add()` for updates, and `worksheet.getComments().removeAt(index)` for deletions.
+
+**Is there support for other programming languages besides Java?**  
+Yes, Aspose.Cells is available in C#, .NET, Python, and more.
 
 ## Resources
 - [Aspose.Cells Documentation](https://reference.aspose.com/cells/java/)

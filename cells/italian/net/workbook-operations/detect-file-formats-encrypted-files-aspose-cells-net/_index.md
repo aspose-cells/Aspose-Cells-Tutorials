@@ -122,16 +122,22 @@ Abbiamo esplorato come rilevare il formato dei file Excel crittografati utilizza
 - Esplora altre funzionalità di Aspose.Cells per migliorare ulteriormente le capacità della tua applicazione.
 **invito all'azione**: Prova a implementare questa soluzione nel tuo prossimo progetto: i tuoi processi di gestione dei dati ti ringrazieranno!
 ## Sezione FAQ
-1. **Quali formati di file può rilevare Aspose.Cells?**
-   - Aspose.Cells è in grado di rilevare vari formati di file Excel, tra cui XLSX, XLS e CSV.
-2. **Posso utilizzare Aspose.Cells per .NET con file crittografati diversi da Excel?**
-   - Questo tutorial tratta specificamente i file Excel crittografati utilizzando Aspose.Cells per .NET.
-3. **È necessaria una licenza per utilizzare Aspose.Cells per il rilevamento dei formati di file?**
-   - Per usufruire di tutte le funzionalità e rimuovere le limitazioni della versione di prova, si consiglia di acquistare una licenza, ma le funzionalità di base sono disponibili anche nella versione gratuita.
-4. **Come gestisco gli errori durante il rilevamento del formato?**
-   - Assicurati che la tua password sia corretta. Utilizza blocchi try-catch per gestire le eccezioni in modo efficiente.
-5. **Posso integrare Aspose.Cells con altre librerie di gestione dei file?**
-   - Sì, Aspose.Cells può funzionare insieme ad altre librerie per migliorare le capacità di elaborazione dei documenti.
+
+**Quali formati di file può rilevare Aspose.Cells?**  
+Aspose.Cells è in grado di rilevare vari formati di file Excel, tra cui XLSX, XLS e CSV.
+
+**Posso utilizzare Aspose.Cells per .NET con file crittografati diversi da Excel?**  
+Questo tutorial tratta specificamente i file Excel crittografati utilizzando Aspose.Cells per .NET.
+
+**È necessaria una licenza per utilizzare Aspose.Cells per il rilevamento dei formati di file?**  
+Per usufruire di tutte le funzionalità e rimuovere le limitazioni della versione di prova, si consiglia di acquistare una licenza, ma le funzionalità di base sono disponibili anche nella versione gratuita.
+
+**Come gestisco gli errori durante il rilevamento del formato?**  
+Assicurati che la tua password sia corretta. Utilizza blocchi try-catch per gestire le eccezioni in modo efficiente.
+
+**Posso integrare Aspose.Cells con altre librerie di gestione dei file?**  
+Sì, Aspose.Cells può funzionare insieme ad altre librerie per migliorare le capacità di elaborazione dei documenti.
+
 ## Risorse
 - [Documentazione](https://reference.aspose.com/cells/net/)
 - [Scaricamento](https://releases.aspose.com/cells/net/)

@@ -128,20 +128,21 @@ Pour une exploration plus approfondie, envisagez d’intégrer cette fonctionnal
 **Prochaines étapes**:Expérimentez différents effets visuels dans vos fichiers Excel et découvrez comment Aspose.Cells peut rationaliser votre flux de travail.
 
 ## Section FAQ
-1. **Comment configurer Aspose.Cells pour Java ?**
-   - Utilisez les dépendances Maven ou Gradle, comme indiqué ci-dessus, et assurez-vous d’avoir la configuration d’environnement correcte.
-   
-2. **Puis-je lire d'autres effets visuels en plus de la lueur dans les fichiers Excel à l'aide d'Aspose.Cells ?**
-   - Oui, Aspose.Cells prend en charge divers effets de forme comme l'ombre, la réflexion, etc.
 
-3. **Que faire si mon fichier Excel ne contient pas de formes avec un effet lumineux ?**
-   - Le code ne générera pas d’erreur ; il ne trouvera simplement aucune propriété à lire.
+**Comment configurer Aspose.Cells pour Java ?**  
+Utilisez les dépendances Maven ou Gradle, comme indiqué ci-dessus, et assurez-vous d’avoir la configuration d’environnement correcte.
 
-4. **Comment gérer efficacement les fichiers Excel volumineux ?**
-   - Utilisez les fonctionnalités d'optimisation de la mémoire d'Aspose.Cells et envisagez de traiter le classeur en segments plus petits si possible.
+**Puis-je lire d'autres effets visuels en plus de la lueur dans les fichiers Excel à l'aide d'Aspose.Cells ?**  
+Oui, Aspose.Cells prend en charge divers effets de forme comme l'ombre, la réflexion, etc.
 
-5. **Où puis-je obtenir de l’aide si je rencontre des problèmes avec Aspose.Cells ?**
-   - Visitez le [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9) pour obtenir des conseils auprès des experts de la communauté et du personnel d'Aspose.
+**Que faire si mon fichier Excel ne contient pas de formes avec un effet lumineux ?**  
+Le code ne générera pas d’erreur ; il ne trouvera simplement aucune propriété à lire.
+
+**Comment gérer efficacement les fichiers Excel volumineux ?**  
+Utilisez les fonctionnalités d'optimisation de la mémoire d'Aspose.Cells et envisagez de traiter le classeur en segments plus petits si possible.
+
+**Où puis-je obtenir de l’aide si je rencontre des problèmes avec Aspose.Cells ?**  
+Visitez le [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9) pour obtenir des conseils auprès des experts de la communauté et du personnel d'Aspose.
 
 ## Ressources
 - **Documentation**: [Documentation Java d'Aspose.Cells](https://reference.aspose.com/cells/java/)

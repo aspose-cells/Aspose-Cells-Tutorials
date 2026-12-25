@@ -184,17 +184,18 @@ I den här handledningen har du lärt dig hur du implementerar globaliseringsins
 Redo att implementera? Testa den här lösningen i ditt nästa projekt och se hur den förändrar användarinteraktioner!
 
 ## FAQ-sektion
-1. **Hur tillämpar jag globaliseringsinställningar på andra språk än ryska?**
-   Skapa nya klasser liknande `RussianGlobalization` för andra språk, åsidosätta de nödvändiga metoderna med översättningar.
 
-2. **Kan jag anpassa felmeddelanden utöver vad som visas i den här handledningen?**
-   Ja, utöka switch-satsen inom `GetErrorValueString` för att hantera ytterligare Excel-fel efter behov.
+**Hur tillämpar jag globaliseringsinställningar på andra språk än ryska?**  
+Skapa nya klasser liknande `RussianGlobalization` för andra språk, åsidosätta de nödvändiga metoderna med översättningar.
 
-3. **Vad ska jag göra om arbetsboken inte sparas korrekt efter att jag har tillämpat inställningarna?**
-   Se till att alla sökvägar är korrekt angivna och kontrollera om det finns några undantag som genereras under sparningen.
+**Kan jag anpassa felmeddelanden utöver vad som visas i den här handledningen?**  
+Ja, utöka switch-satsen inom `GetErrorValueString` för att hantera ytterligare Excel-fel efter behov.
 
-4. **Hur kan jag testa dessa ändringar utan att påverka livedata?**
-   Använd en kopia av din arbetsbok eller arbeta i en utvecklingsmiljö för att validera ändringar före distribution.
+**Vad ska jag göra om arbetsboken inte sparas korrekt efter att jag har tillämpat inställningarna?**  
+Se till att alla sökvägar är korrekt angivna och kontrollera om det finns några undantag som genereras under sparningen.
 
-5. **Var kan jag få support om jag stöter på problem med Aspose.Cells?**
-   Besök [Aspose-forumet](https://forum.aspose.com/c/cells/9) för stöd från samhället och professionellt kring gemensamma utmaningar.
+**Hur kan jag testa dessa ändringar utan att påverka livedata?**  
+Använd en kopia av din arbetsbok eller arbeta i en utvecklingsmiljö för att validera ändringar före distribution.
+
+**Var kan jag få support om jag stöter på problem med Aspose.Cells?**  
+Besök [Aspose-forumet](https://forum.aspose.com/c/cells/9) för stöd från samhället och professionellt kring gemensamma utmaningar.

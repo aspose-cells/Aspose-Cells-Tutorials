@@ -186,16 +186,20 @@ Com este tutorial, você aprendeu a criar, carregar e manipular arquivos do Exce
 
 ## Seção de perguntas frequentes
 
-1. **Posso estilizar várias tabelas dinâmicas de uma só vez?**
-   - Sim, itere por todas as tabelas dinâmicas em uma planilha e aplique estilos conforme necessário.
-2. **Como lidar com pastas de trabalho grandes sem problemas de desempenho?**
-   - Otimize processando dados em segmentos menores ou usando recursos como streaming para reduzir o consumo de memória.
-3. **É possível personalizar estilos de fonte junto com cores de fundo?**
-   - Com certeza, o Aspose.Cells permite uma estilização abrangente, incluindo fontes, bordas e muito mais.
-4. **E se o nome da planilha contiver caracteres especiais?**
-   - Garanta que seu código trate corretamente esses casos usando técnicas adequadas de codificação ou escape de strings.
-5. **Posso reverter uma tabela dinâmica ao seu estilo original depois de aplicar as alterações?**
-   - Reverter estilos requer armazenar o estado original antes de fazer alterações e restaurá-lo conforme necessário.
+**Posso estilizar várias tabelas dinâmicas de uma só vez?**  
+Sim, itere por todas as tabelas dinâmicas em uma planilha e aplique estilos conforme necessário.
+
+**Como lidar com pastas de trabalho grandes sem problemas de desempenho?**  
+Otimize processando dados em segmentos menores ou usando recursos como streaming para reduzir o consumo de memória.
+
+**É possível personalizar estilos de fonte junto com cores de fundo?**  
+Com certeza, o Aspose.Cells permite uma estilização abrangente, incluindo fontes, bordas e muito mais.
+
+**E se o nome da planilha contiver caracteres especiais?**  
+Garanta que seu código trate corretamente esses casos usando técnicas adequadas de codificação ou escape de strings.
+
+**Posso reverter uma tabela dinâmica ao seu estilo original depois de aplicar as alterações?**  
+Reverter estilos requer armazenar o estado original antes de fazer alterações e restaurá-lo conforme necessário.
 
 ## Recursos
 - [Documentação Java do Aspose.Cells](https://reference.aspose.com/cells/java/)

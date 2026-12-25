@@ -155,16 +155,21 @@ We hebben de basisprincipes behandeld voor het maken van een bellendiagram met A
 - Integreer deze functionaliteit in grotere C#-projecten of geautomatiseerde rapportagesystemen.
 
 ## FAQ-sectie
-1. **Wat is een bubbeldiagram?**
-   - In een bubbeldiagram worden drie dimensies van gegevens weergegeven. De X-as wordt voor de ene variabele gebruikt, de Y-as voor een andere variabele. De grootte van de bubbels vertegenwoordigt een derde dimensie.
-2. **Kan ik Aspose.Cells gebruiken zonder licentie?**
-   - Ja, u kunt het in de proefversie gebruiken, met enkele beperkingen. Voor volledige functionaliteit kunt u een tijdelijke of gekochte licentie overwegen.
-3. **Hoe verander ik de kleuren van bubbels?**
-   - De kleuren van de bellen kunnen worden aangepast met behulp van de `chart.NSeries[0].Area.ForegroundColor` eigenschap binnen Aspose.Cells.
-4. **Wordt Aspose.Cells op alle platforms ondersteund?**
-   - Aspose.Cells voor .NET ondersteunt Windows-, Linux- en macOS-omgevingen waarin .NET beschikbaar is.
-5. **Kan ik grafieken naar andere formaten exporteren?**
-   - Ja, Aspose.Cells maakt het mogelijk om grafieken te exporteren naar verschillende afbeeldingsformaten zoals PNG of JPEG met behulp van de `chart.ToImage()` methode.
+
+**Wat is een bubbeldiagram?**  
+In een bubbeldiagram worden drie dimensies van gegevens weergegeven. De X-as wordt voor de ene variabele gebruikt, de Y-as voor een andere variabele. De grootte van de bubbels vertegenwoordigt een derde dimensie.
+
+**Kan ik Aspose.Cells gebruiken zonder licentie?**  
+Ja, u kunt het in de proefversie gebruiken, met enkele beperkingen. Voor volledige functionaliteit kunt u een tijdelijke of gekochte licentie overwegen.
+
+**Hoe verander ik de kleuren van bubbels?**  
+De kleuren van de bellen kunnen worden aangepast met behulp van de `chart.NSeries[0].Area.ForegroundColor` eigenschap binnen Aspose.Cells.
+
+**Wordt Aspose.Cells op alle platforms ondersteund?**  
+Aspose.Cells voor .NET ondersteunt Windows-, Linux- en macOS-omgevingen waarin .NET beschikbaar is.
+
+**Kan ik grafieken naar andere formaten exporteren?**  
+Ja, Aspose.Cells maakt het mogelijk om grafieken te exporteren naar verschillende afbeeldingsformaten zoals PNG of JPEG met behulp van de `chart.ToImage()` methode.
 
 ## Bronnen
 - [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/)

@@ -177,16 +177,20 @@ In questo tutorial, abbiamo esplorato come Aspose.Cells per Java possa essere ut
 
 ## Sezione FAQ
 
-1. **Come faccio a cambiare la versione di Aspose.Cells in Maven?**
-   - Aggiornare il `<version>` tagga nel tuo `pom.xml`.
-2. **Posso limitare solo determinate operazioni su un foglio di lavoro?**
-   - Sì, Aspose.Cells consente di personalizzare le autorizzazioni per ogni operazione.
-3. **Cosa devo fare se le impostazioni di protezione non si applicano come previsto?**
-   - Assicurarsi che tutti i metodi di protezione siano stati chiamati prima di salvare la cartella di lavoro e verificare i percorsi dei file.
-4. **Ci sono limitazioni nell'utilizzo di Aspose.Cells con Java?**
-   - Anche se potente, assicurati che il tuo sistema soddisfi i requisiti di memoria per i file di grandi dimensioni.
-5. **Come posso ottenere supporto se riscontro dei problemi?**
-   - Visita [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9) per l'assistenza della comunità e degli esperti.
+**Come faccio a cambiare la versione di Aspose.Cells in Maven?**  
+Aggiornare il `<version>` tagga nel tuo `pom.xml`.
+
+**Posso limitare solo determinate operazioni su un foglio di lavoro?**  
+Sì, Aspose.Cells consente di personalizzare le autorizzazioni per ogni operazione.
+
+**Cosa devo fare se le impostazioni di protezione non si applicano come previsto?**  
+Assicurarsi che tutti i metodi di protezione siano stati chiamati prima di salvare la cartella di lavoro e verificare i percorsi dei file.
+
+**Ci sono limitazioni nell'utilizzo di Aspose.Cells con Java?**  
+Anche se potente, assicurati che il tuo sistema soddisfi i requisiti di memoria per i file di grandi dimensioni.
+
+**Come posso ottenere supporto se riscontro dei problemi?**  
+Visita [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9) per l'assistenza della comunità e degli esperti.
 
 ## Risorse
 - **Documentazione**: [Documentazione Java di Aspose.Cells](https://reference.aspose.com/cells/java/)

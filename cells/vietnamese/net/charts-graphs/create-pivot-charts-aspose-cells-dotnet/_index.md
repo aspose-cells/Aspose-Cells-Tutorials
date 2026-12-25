@@ -156,20 +156,20 @@ Sẵn sàng áp dụng kiến thức này vào thực tế? Hãy thử triển k
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Cells dành cho .NET là gì?**
-   - Một thư viện mạnh mẽ cho phép thao tác tệp Excel theo chương trình.
-   
-2. **Tôi có thể sử dụng Aspose.Cells với các ngôn ngữ lập trình khác không?**
-   - Có, nó hỗ trợ nhiều ngôn ngữ bao gồm Java và Python.
+**Aspose.Cells dành cho .NET là gì?**  
+Một thư viện mạnh mẽ cho phép thao tác tệp Excel theo chương trình.
 
-3. **Có giới hạn số lượng biểu đồ tôi có thể thêm không?**
-   - Về mặt lý thuyết là không; tuy nhiên, hãy cân nhắc đến tác động về hiệu suất đối với các bảng tính lớn.
+**Tôi có thể sử dụng Aspose.Cells với các ngôn ngữ lập trình khác không?**  
+Có, nó hỗ trợ nhiều ngôn ngữ bao gồm Java và Python.
 
-4. **Làm thế nào để cập nhật nguồn dữ liệu của biểu đồ trục hiện có?**
-   - Sử dụng `PivotSource` thuộc tính để thay đổi phạm vi dữ liệu được liên kết.
+**Có giới hạn số lượng biểu đồ tôi có thể thêm không?**  
+Về mặt lý thuyết là không; tuy nhiên, hãy cân nhắc đến tác động về hiệu suất đối với các bảng tính lớn.
 
-5. **Một số biện pháp tốt nhất để sử dụng Aspose.Cells trong các ứng dụng .NET là gì?**
-   - Xử lý ngoại lệ thường xuyên, quản lý bộ nhớ hiệu quả và cập nhật các phụ thuộc.
+**Làm thế nào để cập nhật nguồn dữ liệu của biểu đồ trục hiện có?**  
+Sử dụng `PivotSource` thuộc tính để thay đổi phạm vi dữ liệu được liên kết.
+
+**Một số biện pháp tốt nhất để sử dụng Aspose.Cells trong các ứng dụng .NET là gì?**  
+Xử lý ngoại lệ thường xuyên, quản lý bộ nhớ hiệu quả và cập nhật các phụ thuộc.
 
 ## Tài nguyên
 

@@ -170,5 +170,6 @@ den här handledningen har vi utforskat hur man kan utöka `AbstractCalculationE
 **Uppmaning till handling:** Försök att implementera den här lösningen i ditt nästa projekt och se hur den kan effektivisera dina Excel-bearbetningsuppgifter!
 
 ## FAQ-sektion
-1. **Vad är Aspose.Cells för Java?**
-   - Ett bibliotek som låter utvecklare skapa, modifiera och konvertera Excel-filer programmatiskt.
+
+**Vad är Aspose.Cells för Java?**  
+Ett bibliotek som låter utvecklare skapa, modifiera och konvertera Excel-filer programmatiskt.

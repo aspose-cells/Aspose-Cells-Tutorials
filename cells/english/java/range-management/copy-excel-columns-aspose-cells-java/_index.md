@@ -149,20 +149,20 @@ This tutorial has guided you through automating column copying in Excel using As
 
 ## FAQ Section
 
-1. **How do I handle errors when copying columns?**
-   - Ensure proper exception handling in your code for issues such as file not found or invalid column indices.
+**How do I handle errors when copying columns?**  
+Ensure proper exception handling in your code for issues such as file not found or invalid column indices.
 
-2. **Can I copy multiple columns at once?**
-   - Yes, iterate over the required column indices and use the `copyColumn` method for each one.
+**Can I copy multiple columns at once?**  
+Yes, iterate over the required column indices and use the `copyColumn` method for each one.
 
-3. **What are the system requirements for running Aspose.Cells?**
-   - A compatible Java environment (JDK 8+) and sufficient memory to handle your Excel workbooks are needed.
+**What are the system requirements for running Aspose.Cells?**  
+A compatible Java environment (JDK 8+) and sufficient memory to handle your Excel workbooks are needed.
 
-4. **Is there a limit on the number of columns I can copy?**
-   - No, but performance may vary depending on workbook size and system resources.
+**Is there a limit on the number of columns I can copy?**  
+No, but performance may vary depending on workbook size and system resources.
 
-5. **Can Aspose.Cells integrate with other data processing libraries in Java?**
-   - Yes, it’s compatible with various Java frameworks for data manipulation and analysis.
+**Can Aspose.Cells integrate with other data processing libraries in Java?**  
+Yes, it’s compatible with various Java frameworks for data manipulation and analysis.
 
 ## Resources
 

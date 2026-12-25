@@ -172,9 +172,12 @@ Az Aspose.Cells használatakor az optimális teljesítmény biztosítása érdek
 Megtanultad, hogyan kezelheted az Excel munkafüzeteket és szeletelőket az Aspose.Cells for Java segítségével. Ezen feladatok automatizálása növeli a termelékenységet és biztosítja az adatkezelési folyamatok pontosságát. Folytasd a könyvtár képességeinek felfedezését a fejlettebb funkciók és integrációk megismerésével.
 Következő lépések: Valósítson meg egy kis projektet ezen funkciók felhasználásával a megértés elmélyítése érdekében.
 ## GYIK szekció
-1. **Hogyan telepíthetem az Aspose.Cells-t Java-hoz?**
-   - Használj Maven vagy Gradle függőségeket a beállítási részben látható módon.
-2. **Mi az a szeletelő az Excelben?**
-   - A szeletelők interaktív módot kínálnak az adatok szűrésére és megjelenítésére a kimutatástáblázatokban.
-3. **Használhatom az Aspose.Cells-t licenc nélkül?**
-   - Igen, de korlátozásokkal. Fontolja meg ideiglenes vagy állandó licenc igénylését a teljes funkciók használatához.
+
+**Hogyan telepíthetem az Aspose.Cells-t Java-hoz?**  
+Használj Maven vagy Gradle függőségeket a beállítási részben látható módon.
+
+**Mi az a szeletelő az Excelben?**  
+A szeletelők interaktív módot kínálnak az adatok szűrésére és megjelenítésére a kimutatástáblázatokban.
+
+**Használhatom az Aspose.Cells-t licenc nélkül?**  
+Igen, de korlátozásokkal. Fontolja meg ideiglenes vagy állandó licenc igénylését a teljes funkciók használatához.

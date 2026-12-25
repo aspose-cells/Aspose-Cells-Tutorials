@@ -175,20 +175,20 @@ public class ExcelToHtmlConverter {
 
 ## 常見問題部分
 
-1. **什麼是 Aspose.Cells？**
-   - Aspose.Cells 是一個函式庫，允許開發人員使用各種程式語言（包括 Java）以程式設計方式處理 Excel 檔案。
-   
-2. **如何安裝 Aspose.Cells for Java？**
-   - 使用 Maven 或 Gradle 依賴管理工具，如上所示。
+**什麼是 Aspose.Cells？**  
+Aspose.Cells 是一個函式庫，允許開發人員使用各種程式語言（包括 Java）以程式設計方式處理 Excel 檔案。
 
-3. **我可以在商業應用中使用此解決方案嗎？**
-   - 是的，但您需要獲得 Aspose 的有效許可證才能避免評估限制。
+**如何安裝 Aspose.Cells for Java？**  
+使用 Maven 或 Gradle 依賴管理工具，如上所示。
 
-4. **為什麼可縮放的列寬很重要？**
-   - 它們確保您的 HTML 匯出能夠很好地適應不同的螢幕尺寸和解析度。
+**我可以在商業應用中使用此解決方案嗎？**  
+是的，但您需要獲得 Aspose 的有效許可證才能避免評估限制。
 
-5. **除了 Excel 之外，Aspose.Cells 還可以處理哪些格式？**
-   - 除了 Excel 檔案（XLS、XLSX）之外，它還支援 CSV、PDF 等。
+**為什麼可縮放的列寬很重要？**  
+它們確保您的 HTML 匯出能夠很好地適應不同的螢幕尺寸和解析度。
+
+**除了 Excel 之外，Aspose.Cells 還可以處理哪些格式？**  
+除了 Excel 檔案（XLS、XLSX）之外，它還支援 CSV、PDF 等。
 
 如需進一步探索和參考文獻，請訪問 [Aspose.Cells for Java文檔](https://reference。aspose.com/cells/java/).
 

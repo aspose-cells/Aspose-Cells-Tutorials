@@ -167,20 +167,20 @@ Xin chúc mừng! Bạn đã học được cách chèn hàng hiệu quả vào 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Cells dành cho Java là gì?**
-   - Một thư viện cho phép thao tác theo chương trình trên các tệp Excel mà không cần cài đặt Microsoft Office.
-   
-2. **Tôi có thể sửa đổi các khía cạnh khác của tệp Excel bằng Aspose.Cells không?**
-   - Có, bạn có thể cập nhật giá trị ô, định dạng ô và thậm chí tạo biểu đồ phức tạp theo chương trình.
+**Aspose.Cells dành cho Java là gì?**  
+Một thư viện cho phép thao tác theo chương trình trên các tệp Excel mà không cần cài đặt Microsoft Office.
 
-3. **Làm thế nào để xử lý các tệp Excel lớn bằng Aspose.Cells?**
-   - Xử lý theo từng phần nhỏ hơn hoặc sử dụng các kỹ thuật quản lý bộ nhớ để tối ưu hóa hiệu suất.
+**Tôi có thể sửa đổi các khía cạnh khác của tệp Excel bằng Aspose.Cells không?**  
+Có, bạn có thể cập nhật giá trị ô, định dạng ô và thậm chí tạo biểu đồ phức tạp theo chương trình.
 
-4. **Có hỗ trợ các định dạng tệp khác ngoài .xls và .xlsx không?**
-   - Có, Aspose.Cells hỗ trợ nhiều định dạng bảng tính như CSV, JSON, v.v.
+**Làm thế nào để xử lý các tệp Excel lớn bằng Aspose.Cells?**  
+Xử lý theo từng phần nhỏ hơn hoặc sử dụng các kỹ thuật quản lý bộ nhớ để tối ưu hóa hiệu suất.
 
-5. **Tôi phải làm sao nếu gặp lỗi trong quá trình triển khai?**
-   - Kiểm tra tài liệu tại [Tài liệu Aspose](https://reference.aspose.com/cells/java/) hoặc liên hệ với diễn đàn cộng đồng để được hỗ trợ.
+**Có hỗ trợ các định dạng tệp khác ngoài .xls và .xlsx không?**  
+Có, Aspose.Cells hỗ trợ nhiều định dạng bảng tính như CSV, JSON, v.v.
+
+**Tôi phải làm sao nếu gặp lỗi trong quá trình triển khai?**  
+Kiểm tra tài liệu tại [Tài liệu Aspose](https://reference.aspose.com/cells/java/) hoặc liên hệ với diễn đàn cộng đồng để được hỗ trợ.
 
 ## Tài nguyên
 

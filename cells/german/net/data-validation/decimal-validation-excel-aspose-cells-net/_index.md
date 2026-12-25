@@ -140,20 +140,20 @@ Zu den nächsten Schritten könnte die Erkundung erweiterter Funktionen von Aspo
 
 ## FAQ-Bereich
 
-1. **Was ist der Zweck der Zellvalidierung?**
-   - Um sicherzustellen, dass die in Zellen eingegebenen Daten bestimmte Kriterien erfüllen und die Datenintegrität gewahrt bleibt.
-   
-2. **Kann ich nicht-dezimale Werte mit Aspose.Cells validieren?**
-   - Ja, Sie können verschiedene Arten von Validierungen anwenden und überprüfen, beispielsweise Textlänge oder Datumsformate.
+**Was ist der Zweck der Zellvalidierung?**  
+Um sicherzustellen, dass die in Zellen eingegebenen Daten bestimmte Kriterien erfüllen und die Datenintegrität gewahrt bleibt.
 
-3. **Wie gehe ich mit mehreren Validierungsregeln in einer einzelnen Zelle um?**
-   - Verwenden Sie die `ValidationCollection` um mehrere Regeln für eine bestimmte Zelle zu verwalten.
+**Kann ich nicht-dezimale Werte mit Aspose.Cells validieren?**  
+Ja, Sie können verschiedene Arten von Validierungen anwenden und überprüfen, beispielsweise Textlänge oder Datumsformate.
 
-4. **Welche Lizenzierungsoptionen sind für Aspose.Cells verfügbar?**
-   - Zu den Optionen gehören kostenlose Testversionen, temporäre Lizenzen zu Evaluierungszwecken und kommerzielle Käufe für die fortlaufende Nutzung.
+**Wie gehe ich mit mehreren Validierungsregeln in einer einzelnen Zelle um?**  
+Verwenden Sie die `ValidationCollection` um mehrere Regeln für eine bestimmte Zelle zu verwalten.
 
-5. **Wie optimiere ich die Leistung beim Arbeiten mit großen Excel-Dateien?**
-   - Beschränken Sie den Zugriff auf erforderliche Daten, verwalten Sie den Speicher effizient und nutzen Sie die optimierten Methoden von Aspose.
+**Welche Lizenzierungsoptionen sind für Aspose.Cells verfügbar?**  
+Zu den Optionen gehören kostenlose Testversionen, temporäre Lizenzen zu Evaluierungszwecken und kommerzielle Käufe für die fortlaufende Nutzung.
+
+**Wie optimiere ich die Leistung beim Arbeiten mit großen Excel-Dateien?**  
+Beschränken Sie den Zugriff auf erforderliche Daten, verwalten Sie den Speicher effizient und nutzen Sie die optimierten Methoden von Aspose.
 
 ## Ressourcen
 

@@ -123,16 +123,21 @@ Entdecken Sie weitere Funktionen von Aspose.Cells, z. B. das Erstellen oder Änd
 Bereit, tiefer einzutauchen? Versuchen Sie, diese Lösung in Ihren eigenen Projekten zu implementieren!
 
 ## FAQ-Bereich
-1. **Wie gehe ich mit mehreren Arbeitsblättern für Thread-Kommentare um?**
-   - Durchlaufen Sie jedes Arbeitsblatt mit `workbook.getWorksheets().forEach()` und wenden Sie dieselbe Logik an.
-2. **Kann Aspose.Cells andere Excel-Dateien als .xlsx verwalten?**
-   - Ja, es unterstützt verschiedene Formate, darunter `.xls`, `.xlsm`und mehr.
-3. **Was passiert, wenn ich beim Lesen von Kommentaren auf Fehler stoße?**
-   - Stellen Sie sicher, dass Ihre Dateipfade korrekt sind und Sie über die erforderlichen Berechtigungen zum Lesen der Dateien verfügen.
-4. **Wie aktualisiere oder lösche ich einen Thread-Kommentar mit Aspose.Cells?**
-   - Verwenden `worksheet.getComments().add()` für Updates und `worksheet.getComments().removeAt(index)` für Löschungen.
-5. **Gibt es Unterstützung für andere Programmiersprachen außer Java?**
-   - Ja, Aspose.Cells ist in C#, .NET, Python und mehr verfügbar.
+
+**Wie gehe ich mit mehreren Arbeitsblättern für Thread-Kommentare um?**  
+Durchlaufen Sie jedes Arbeitsblatt mit `workbook.getWorksheets().forEach()` und wenden Sie dieselbe Logik an.
+
+**Kann Aspose.Cells andere Excel-Dateien als .xlsx verwalten?**  
+Ja, es unterstützt verschiedene Formate, darunter `.xls`, `.xlsm`und mehr.
+
+**Was passiert, wenn ich beim Lesen von Kommentaren auf Fehler stoße?**  
+Stellen Sie sicher, dass Ihre Dateipfade korrekt sind und Sie über die erforderlichen Berechtigungen zum Lesen der Dateien verfügen.
+
+**Wie aktualisiere oder lösche ich einen Thread-Kommentar mit Aspose.Cells?**  
+Verwenden `worksheet.getComments().add()` für Updates und `worksheet.getComments().removeAt(index)` für Löschungen.
+
+**Gibt es Unterstützung für andere Programmiersprachen außer Java?**  
+Ja, Aspose.Cells ist in C#, .NET, Python und mehr verfügbar.
 
 ## Ressourcen
 - [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/java/)

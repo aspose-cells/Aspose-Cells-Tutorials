@@ -139,16 +139,20 @@ Versuchen Sie, die Lösung in Ihrem nächsten Projekt zu implementieren und ersc
 
 ## FAQ-Bereich
 
-1. **Wie installiere ich Aspose.Cells für .NET?**
-   - Installieren Sie es über NuGet mit den bereitgestellten Befehlen.
-2. **Kann ich die Druckeinstellungen über die Seitenreihenfolge hinaus anpassen?**
-   - Ja, Aspose.Cells bietet umfangreiche Anpassungsoptionen, einschließlich Ränder, Ausrichtung und Skalierung.
-3. **Welche Probleme treten häufig beim Einrichten von Seitenreihenfolgen auf?**
-   - Stellen Sie sicher, dass die Dateipfade und die Bibliotheksinstallation korrekt sind, um Fehler zu vermeiden.
-4. **Gibt es Leistungseinbußen bei der Verwendung von Aspose.Cells für große Dateien?**
-   - Durch eine ordnungsgemäße Ressourcenverwaltung können potenzielle Leistungseinbußen minimiert werden.
-5. **Wo finde ich weitere Ressourcen zu den Funktionen von Aspose.Cells?**
-   - Besuchen Sie die [Aspose-Dokumentation](https://reference.aspose.com/cells/net/) für ausführliche Anleitungen und API-Referenzen.
+**Wie installiere ich Aspose.Cells für .NET?**  
+Installieren Sie es über NuGet mit den bereitgestellten Befehlen.
+
+**Kann ich die Druckeinstellungen über die Seitenreihenfolge hinaus anpassen?**  
+Ja, Aspose.Cells bietet umfangreiche Anpassungsoptionen, einschließlich Ränder, Ausrichtung und Skalierung.
+
+**Welche Probleme treten häufig beim Einrichten von Seitenreihenfolgen auf?**  
+Stellen Sie sicher, dass die Dateipfade und die Bibliotheksinstallation korrekt sind, um Fehler zu vermeiden.
+
+**Gibt es Leistungseinbußen bei der Verwendung von Aspose.Cells für große Dateien?**  
+Durch eine ordnungsgemäße Ressourcenverwaltung können potenzielle Leistungseinbußen minimiert werden.
+
+**Wo finde ich weitere Ressourcen zu den Funktionen von Aspose.Cells?**  
+Besuchen Sie die [Aspose-Dokumentation](https://reference.aspose.com/cells/net/) für ausführliche Anleitungen und API-Referenzen.
 
 ## Ressourcen
 - **Dokumentation**: [Erkunden Sie Aspose.Cells .NET-Dokumente](https://reference.aspose.com/cells/net/)

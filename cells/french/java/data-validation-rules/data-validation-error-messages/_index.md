@@ -77,24 +77,6 @@ Oui, vous pouvez intégrer des images ou des icônes dans les messages d’erreu
 
 Oui, Aspose.Cells pour Java vous permet de valider les données dans plusieurs cellules et de définir des messages d'erreur pour chaque règle de validation.
 
-## Conclusion
-
-Les messages d'erreur de validation des données sont essentiels pour améliorer l'expérience utilisateur et la qualité des données dans vos applications. Avec Aspose.Cells pour Java, vous pouvez facilement créer et personnaliser ces messages afin de fournir des retours utiles aux utilisateurs.
-
-## FAQ
-
-### Comment puis-je personnaliser davantage les messages d’erreur ?
-
-Vous pouvez formater les messages d’erreur à l’aide de balises HTML, ajouter des informations spécifiques au contexte et même localiser les messages pour différentes langues.
-
-### Puis-je utiliser des icônes ou des images dans les messages d’erreur ?
-
-Oui, vous pouvez intégrer des images ou des icônes dans les messages d’erreur pour les rendre plus attrayants visuellement et informatifs.
-
-### Est-il possible de valider des données dans plusieurs cellules simultanément ?
-
-Oui, Aspose.Cells pour Java vous permet de valider les données dans plusieurs cellules et de définir des messages d'erreur pour chaque règle de validation.
-
 ### Puis-je automatiser la génération de messages d’erreur de validation des données ?
 
 Oui, vous pouvez automatiser le processus de génération de messages d’erreur en fonction de règles de validation spécifiques à l’aide d’Aspose.Cells pour Java.
@@ -102,3 +84,7 @@ Oui, vous pouvez automatiser le processus de génération de messages d’erreur
 ### Comment puis-je gérer les erreurs de validation de manière élégante dans mon application ?
 
 Vous pouvez détecter les erreurs de validation et afficher des messages d'erreur personnalisés aux utilisateurs, les guidant pour corriger leur saisie.
+
+## Conclusion
+
+Les messages d'erreur de validation des données sont essentiels pour améliorer l'expérience utilisateur et la qualité des données dans vos applications. Avec Aspose.Cells pour Java, vous pouvez facilement créer et personnaliser ces messages afin de fournir des retours utiles aux utilisateurs.

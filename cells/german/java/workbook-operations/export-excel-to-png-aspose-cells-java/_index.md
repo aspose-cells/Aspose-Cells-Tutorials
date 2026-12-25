@@ -143,16 +143,21 @@ Entdecken Sie zusätzliche Funktionen von Aspose.Cells, wie z. B. PDF-Konvertier
 **Handlungsaufforderung:** Versuchen Sie noch heute, die Lösung zu implementieren, und sehen Sie, wie sie Ihre Datenverarbeitungsprozesse verändern kann!
 
 ## FAQ-Bereich
-1. **Was ist Aspose.Cells für Java?**
-   - Es handelt sich um eine Bibliothek zum programmgesteuerten Erstellen, Bearbeiten und Rendern von Excel-Tabellen.
-2. **Kann ich mehrere Blätter gleichzeitig exportieren?**
-   - Ja, Schleife durch die `getWorksheets()` Sammlung, um jedes Blatt einzeln zu rendern.
-3. **Ist es möglich, die Bildabmessungen dynamisch zu ändern?**
-   - Absolut! Anpassen `setDesiredSize(width, height)` basierend auf Ihren Anforderungen.
-4. **Wie gehe ich effizient mit großen Excel-Dateien um?**
-   - Nutzen Sie die speichereffizienten Methoden von Aspose.Cells und verwalten Sie die Garbage Collection von Java effektiv.
-5. **Wo finde ich weitere Ressourcen zu Aspose.Cells für Java?**
-   - Besuchen Sie die [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/java/) und erkunden Sie ihre Foren für Community-Support.
+
+**Was ist Aspose.Cells für Java?**  
+Es handelt sich um eine Bibliothek zum programmgesteuerten Erstellen, Bearbeiten und Rendern von Excel-Tabellen.
+
+**Kann ich mehrere Blätter gleichzeitig exportieren?**  
+Ja, Schleife durch die `getWorksheets()` Sammlung, um jedes Blatt einzeln zu rendern.
+
+**Ist es möglich, die Bildabmessungen dynamisch zu ändern?**  
+Absolut! Anpassen `setDesiredSize(width, height)` basierend auf Ihren Anforderungen.
+
+**Wie gehe ich effizient mit großen Excel-Dateien um?**  
+Nutzen Sie die speichereffizienten Methoden von Aspose.Cells und verwalten Sie die Garbage Collection von Java effektiv.
+
+**Wo finde ich weitere Ressourcen zu Aspose.Cells für Java?**  
+Besuchen Sie die [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/java/) und erkunden Sie ihre Foren für Community-Support.
 
 ## Ressourcen
 - **Dokumentation:** [Aspose.Cells für Java-Referenz](https://reference.aspose.com/cells/java/)

@@ -145,16 +145,21 @@ Bu eğitimde, Aspose.Cells for Java kullanarak Excel/ODS dosyalarını nasıl ol
 Grafik oluşturma, formül hesaplamaları ve çalışma kitabı koruma teknikleri gibi Aspose.Cells'in daha gelişmiş özelliklerini keşfedin. Katılın [Aspose Forum](https://forum.aspose.com/c/cells/9) Topluluk desteği ve en iyi uygulamalar üzerine tartışmalar için.
 
 ## SSS Bölümü
-1. **Java için Aspose.Cells nedir?**
-   - Java uygulamalarında Excel dosyalarının oluşturulmasına, düzenlenmesine ve biçimlendirilmesine olanak sağlayan bir kütüphane.
-2. **Aspose.Cells'i kullanmaya nasıl başlarım?**
-   - İndir [Aspose İndirme Sayfası](https://releases.aspose.com/cells/java/), Maven veya Gradle kullanarak ortamınızı kurun ve tam erişim için geçici bir lisans edinin.
-3. **Aspose.Cells büyük veri kümelerini verimli bir şekilde işleyebilir mi?**
-   - Evet, uygun JVM ayarı ve bellek yönetim teknikleriyle.
-4. **Aspose.Cells'i kullanarak hangi dosya formatlarıyla çalışabilirim?**
-   - Excel (XLS/XLSX) ve OpenDocument Spreadsheet (ODS) gibi.
-5. **ODS dosyasındaki hücrelere nasıl stil verebilirim?**
-   - Şu yöntemleri kullanın: `OdsPageBackground` renkleri, yazı tiplerini ve kenarlıkları programlı olarak ayarlamak için.
+
+**Java için Aspose.Cells nedir?**  
+Java uygulamalarında Excel dosyalarının oluşturulmasına, düzenlenmesine ve biçimlendirilmesine olanak sağlayan bir kütüphane.
+
+**Aspose.Cells'i kullanmaya nasıl başlarım?**  
+İndir [Aspose İndirme Sayfası](https://releases.aspose.com/cells/java/), Maven veya Gradle kullanarak ortamınızı kurun ve tam erişim için geçici bir lisans edinin.
+
+**Aspose.Cells büyük veri kümelerini verimli bir şekilde işleyebilir mi?**  
+Evet, uygun JVM ayarı ve bellek yönetim teknikleriyle.
+
+**Aspose.Cells'i kullanarak hangi dosya formatlarıyla çalışabilirim?**  
+Excel (XLS/XLSX) ve OpenDocument Spreadsheet (ODS) gibi.
+
+**ODS dosyasındaki hücrelere nasıl stil verebilirim?**  
+Şu yöntemleri kullanın: `OdsPageBackground` renkleri, yazı tiplerini ve kenarlıkları programlı olarak ayarlamak için.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Cells Java Belgeleri](https://reference.aspose.com/cells/java/)

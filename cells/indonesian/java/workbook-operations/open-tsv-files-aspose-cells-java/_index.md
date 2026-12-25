@@ -133,16 +133,20 @@ Jelajahi lebih banyak fitur Aspose.Cells untuk lebih menyempurnakan proyek Anda.
 
 ## GYIK szekció
 
-1. **Bagaimana cara menangani berkas TSV berukuran besar secara efisien?**
-   - Gunakan teknik streaming yang disediakan oleh Aspose.Cells untuk memproses data secara bertahap.
-2. **Bisakah saya mengonversi file TSV ke format lain menggunakan Aspose.Cells?**
-   - Ya, Anda dapat dengan mudah mengekspor Buku Kerja Anda ke berbagai format seperti XLSX atau CSV.
-3. **Apa batasan lisensi uji coba gratis?**
-   - Peringatan evaluasi mungkin muncul dalam dokumen yang dibuat dengan lisensi uji coba gratis.
-4. **Apakah Aspose.Cells Java cocok untuk pemrosesan data waktu nyata?**
-   - Meskipun unggul dalam pemrosesan batch, pertimbangkan pengoptimalan tambahan untuk aplikasi waktu nyata.
-5. **Bagaimana cara mengatasi kesalahan format file saat membuka file TSV?**
-   - Pastikan LoadOptions diatur dengan benar agar sesuai dengan format file Anda.
+**Bagaimana cara menangani berkas TSV berukuran besar secara efisien?**  
+Gunakan teknik streaming yang disediakan oleh Aspose.Cells untuk memproses data secara bertahap.
+
+**Bisakah saya mengonversi file TSV ke format lain menggunakan Aspose.Cells?**  
+Ya, Anda dapat dengan mudah mengekspor Buku Kerja Anda ke berbagai format seperti XLSX atau CSV.
+
+**Apa batasan lisensi uji coba gratis?**  
+Peringatan evaluasi mungkin muncul dalam dokumen yang dibuat dengan lisensi uji coba gratis.
+
+**Apakah Aspose.Cells Java cocok untuk pemrosesan data waktu nyata?**  
+Meskipun unggul dalam pemrosesan batch, pertimbangkan pengoptimalan tambahan untuk aplikasi waktu nyata.
+
+**Bagaimana cara mengatasi kesalahan format file saat membuka file TSV?**  
+Pastikan LoadOptions diatur dengan benar agar sesuai dengan format file Anda.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

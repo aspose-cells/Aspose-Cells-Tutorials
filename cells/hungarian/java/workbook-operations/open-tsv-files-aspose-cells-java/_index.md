@@ -133,16 +133,20 @@ Fedezze fel az Aspose.Cells további funkcióit projektjei további fejlesztés�
 
 ## GYIK szekció
 
-1. **Hogyan kezelhetem hatékonyan a nagy TSV fájlokat?**
-   - Az Aspose.Cells által biztosított streamelési technikák használata az adatok fokozatos feldolgozásához.
-2. **Átalakíthatok TSV fájlokat más formátumba az Aspose.Cells segítségével?**
-   - Igen, könnyedén exportálhatja a munkafüzetét különféle formátumokba, például XLSX vagy CSV.
-3. **Milyen korlátai vannak az ingyenes próbalicencnek?**
-   - Az ingyenes próbalicenccel létrehozott dokumentumokban figyelmeztetések jelenhetnek meg a kiértékeléssel kapcsolatban.
-4. **Alkalmas az Aspose.Cells Java valós idejű adatfeldolgozásra?**
-   - Bár kiválóan teljesít kötegelt feldolgozásban, érdemes további optimalizálásokat is fontolóra venni a valós idejű alkalmazásokhoz.
-5. **Hogyan oldhatom meg a fájlformátum-hibákat a TSV fájlok megnyitásakor?**
-   - Győződjön meg arról, hogy a LoadOptions paraméterek helyesen vannak beállítva, hogy megfeleljenek a fájl formátumának.
+**Hogyan kezelhetem hatékonyan a nagy TSV fájlokat?**  
+Az Aspose.Cells által biztosított streamelési technikák használata az adatok fokozatos feldolgozásához.
+
+**Átalakíthatok TSV fájlokat más formátumba az Aspose.Cells segítségével?**  
+Igen, könnyedén exportálhatja a munkafüzetét különféle formátumokba, például XLSX vagy CSV.
+
+**Milyen korlátai vannak az ingyenes próbalicencnek?**  
+Az ingyenes próbalicenccel létrehozott dokumentumokban figyelmeztetések jelenhetnek meg a kiértékeléssel kapcsolatban.
+
+**Alkalmas az Aspose.Cells Java valós idejű adatfeldolgozásra?**  
+Bár kiválóan teljesít kötegelt feldolgozásban, érdemes további optimalizálásokat is fontolóra venni a valós idejű alkalmazásokhoz.
+
+**Hogyan oldhatom meg a fájlformátum-hibákat a TSV fájlok megnyitásakor?**  
+Győződjön meg arról, hogy a LoadOptions paraméterek helyesen vannak beállítva, hogy megfeleljenek a fájl formátumának.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

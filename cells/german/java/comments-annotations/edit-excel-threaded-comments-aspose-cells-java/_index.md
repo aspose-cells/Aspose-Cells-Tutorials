@@ -135,16 +135,20 @@ Wenn Sie dieses Tutorial hilfreich fanden, setzen Sie die Techniken in Ihren Pro
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Cells?**
-   - Eine Bibliothek zur programmgesteuerten Verwaltung von Excel-Dateien.
-2. **Wie gehe ich mit Fehlern beim Bearbeiten von Kommentaren um?**
-   - Stellen Sie sicher, dass Ihre Dateipfade korrekt sind und das Arbeitsblatt/die Indizes vorhanden sind.
-3. **Kann ich Aspose.Cells ohne Lizenz verwenden?**
-   - Ja, mit Einschränkungen. Für erweiterte Funktionen können Sie eine temporäre oder Volllizenz erwerben.
-4. **Ist es möglich, andere Excel-Elemente mit Aspose.Cells zu bearbeiten?**
-   - Absolut! Aspose.Cells unterstützt die umfassende Manipulation verschiedener Excel-Komponenten.
-5. **Was sind die Best Practices für die Speicherverwaltung mit Aspose.Cells?**
-   - Weisen Sie ausreichend JVM-Speicher zu und verarbeiten Sie Arbeitsmappen effizient.
+**Was ist Aspose.Cells?**  
+Eine Bibliothek zur programmgesteuerten Verwaltung von Excel-Dateien.
+
+**Wie gehe ich mit Fehlern beim Bearbeiten von Kommentaren um?**  
+Stellen Sie sicher, dass Ihre Dateipfade korrekt sind und das Arbeitsblatt/die Indizes vorhanden sind.
+
+**Kann ich Aspose.Cells ohne Lizenz verwenden?**  
+Ja, mit Einschränkungen. Für erweiterte Funktionen können Sie eine temporäre oder Volllizenz erwerben.
+
+**Ist es möglich, andere Excel-Elemente mit Aspose.Cells zu bearbeiten?**  
+Absolut! Aspose.Cells unterstützt die umfassende Manipulation verschiedener Excel-Komponenten.
+
+**Was sind die Best Practices für die Speicherverwaltung mit Aspose.Cells?**  
+Weisen Sie ausreichend JVM-Speicher zu und verarbeiten Sie Arbeitsmappen effizient.
 
 ## Ressourcen
 

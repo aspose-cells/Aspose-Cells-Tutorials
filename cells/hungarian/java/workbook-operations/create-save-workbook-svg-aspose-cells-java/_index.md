@@ -139,16 +139,21 @@ Ez az oktatóanyag az Aspose.Cells for Java segítségével munkafüzetek létre
 - Böngészd át az Aspose.Cells dokumentációját a fejlett funkciókért, mint például a képletszámítások és a pivot táblák.
 
 ## GYIK szekció
-1. **Használhatom az Aspose.Cells-t licenc nélkül?**
-   - Igen, próbaverzióban használható, amely korlátozott feldolgozási képességekkel rendelkezik.
-2. **Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells segítségével?**
-   - Fontolja meg az adatstruktúra optimalizálását és a hatékony memóriakezelési gyakorlatok alkalmazását.
-3. **Lehetséges diagramokat létrehozni a munkafüzetben?**
-   - Abszolút! Az Aspose.Cells támogatja a diagramok létrehozását, lehetővé téve az adatok hatékony vizualizációját.
-4. **Több munkalap menthető egyszerre SVG formátumban?**
-   - Minden egyes munkalapot külön-külön aktívként kell beállítani, mielőtt SVG formátumba mentenéd.
-5. **Milyen gyakori buktatók vannak az Aspose.Cells Java-ban történő használatakor?**
-   - A memória kezelésének elmulasztása erőforrás-szivárgásokhoz vezethet; ügyeljen a munkafüzet-objektumok megfelelő megsemmisítésére.
+
+**Használhatom az Aspose.Cells-t licenc nélkül?**  
+Igen, próbaverzióban használható, amely korlátozott feldolgozási képességekkel rendelkezik.
+
+**Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells segítségével?**  
+Fontolja meg az adatstruktúra optimalizálását és a hatékony memóriakezelési gyakorlatok alkalmazását.
+
+**Lehetséges diagramokat létrehozni a munkafüzetben?**  
+Abszolút! Az Aspose.Cells támogatja a diagramok létrehozását, lehetővé téve az adatok hatékony vizualizációját.
+
+**Több munkalap menthető egyszerre SVG formátumban?**  
+Minden egyes munkalapot külön-külön aktívként kell beállítani, mielőtt SVG formátumba mentenéd.
+
+**Milyen gyakori buktatók vannak az Aspose.Cells Java-ban történő használatakor?**  
+A memória kezelésének elmulasztása erőforrás-szivárgásokhoz vezethet; ügyeljen a munkafüzet-objektumok megfelelő megsemmisítésére.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/java/)

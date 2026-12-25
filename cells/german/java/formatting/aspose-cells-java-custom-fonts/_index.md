@@ -164,20 +164,20 @@ Bereit zur Implementierung? Richten Sie Ihre Umgebung ein und beginnen Sie noch 
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Cells für Java?**
-   - Es handelt sich um eine leistungsstarke Bibliothek zum programmgesteuerten Erstellen, Ändern und Konvertieren von Excel-Dateien.
+**Was ist Aspose.Cells für Java?**  
+Es handelt sich um eine leistungsstarke Bibliothek zum programmgesteuerten Erstellen, Ändern und Konvertieren von Excel-Dateien.
 
-2. **Wie erhalte ich eine Lizenz für Aspose.Cells?**
-   - Sie können eine kostenlose Testversion erwerben oder eine Volllizenz erwerben von der [Aspose-Website](https://purchase.aspose.com/buy).
+**Wie erhalte ich eine Lizenz für Aspose.Cells?**  
+Sie können eine kostenlose Testversion erwerben oder eine Volllizenz erwerben von der [Aspose-Website](https://purchase.aspose.com/buy).
 
-3. **Kann ich in allen Arten von Excel-Dokumenten benutzerdefinierte Schriftarten verwenden?**
-   - Ja, benutzerdefinierte Schriftarten können auf verschiedene Dokumenttypen angewendet werden, solange sie von Aspose.Cells unterstützt werden.
+**Kann ich in allen Arten von Excel-Dokumenten benutzerdefinierte Schriftarten verwenden?**  
+Ja, benutzerdefinierte Schriftarten können auf verschiedene Dokumenttypen angewendet werden, solange sie von Aspose.Cells unterstützt werden.
 
-4. **Was soll ich tun, wenn eine Schriftart nicht richtig angezeigt wird?**
-   - Stellen Sie sicher, dass der Pfad zur Schriftartdatei korrekt ist und dass Ihre Anwendung darauf zugreifen kann.
+**Was soll ich tun, wenn eine Schriftart nicht richtig angezeigt wird?**  
+Stellen Sie sicher, dass der Pfad zur Schriftartdatei korrekt ist und dass Ihre Anwendung darauf zugreifen kann.
 
-5. **Gibt es Beschränkungen hinsichtlich der Anzahl der benutzerdefinierten Schriftarten, die ich verwenden kann?**
-   - Obwohl es keine explizite Begrenzung gibt, sollten Sie bei der Verwendung zahlreicher oder großer Schriftdateien auf die Systemressourcen achten.
+**Gibt es Beschränkungen hinsichtlich der Anzahl der benutzerdefinierten Schriftarten, die ich verwenden kann?**  
+Obwohl es keine explizite Begrenzung gibt, sollten Sie bei der Verwendung zahlreicher oder großer Schriftdateien auf die Systemressourcen achten.
 
 ## Ressourcen
 - [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/java/)

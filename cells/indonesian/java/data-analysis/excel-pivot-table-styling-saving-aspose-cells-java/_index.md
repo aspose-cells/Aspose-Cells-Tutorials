@@ -186,16 +186,20 @@ Melalui tutorial ini, Anda telah mempelajari cara membuat, memuat, dan memanipul
 
 ## GYIK szekció
 
-1. **Bisakah saya menata beberapa tabel pivot sekaligus?**
-   - Ya, ulangi semua tabel pivot dalam lembar kerja dan terapkan gaya sesuai kebutuhan.
-2. **Hogyan kezelhetek nagyméretű munkafüzeteket teljesítményproblémák nélkül?**
-   - Optimalkan dengan memproses data dalam segmen yang lebih kecil atau menggunakan fitur seperti streaming untuk mengurangi jejak memori.
-3. **Apakah mungkin untuk menyesuaikan gaya font dan warna latar belakang?**
-   - Tentu saja, Aspose.Cells memungkinkan gaya yang komprehensif, termasuk font, batas, dan banyak lagi.
-4. **Bagaimana jika nama lembar kerja mengandung karakter khusus?**
-   - Pastikan kode Anda menangani kasus seperti itu dengan benar dengan menggunakan teknik escape string atau encoding yang tepat.
-5. **Bisakah saya mengembalikan tabel pivot ke gaya aslinya setelah menerapkan perubahan?**
-   - Mengembalikan gaya memerlukan penyimpanan keadaan asli sebelum membuat perubahan, lalu memulihkannya sesuai kebutuhan.
+**Bisakah saya menata beberapa tabel pivot sekaligus?**  
+Ya, ulangi semua tabel pivot dalam lembar kerja dan terapkan gaya sesuai kebutuhan.
+
+**Hogyan kezelhetek nagyméretű munkafüzeteket teljesítményproblémák nélkül?**  
+Optimalkan dengan memproses data dalam segmen yang lebih kecil atau menggunakan fitur seperti streaming untuk mengurangi jejak memori.
+
+**Apakah mungkin untuk menyesuaikan gaya font dan warna latar belakang?**  
+Tentu saja, Aspose.Cells memungkinkan gaya yang komprehensif, termasuk font, batas, dan banyak lagi.
+
+**Bagaimana jika nama lembar kerja mengandung karakter khusus?**  
+Pastikan kode Anda menangani kasus seperti itu dengan benar dengan menggunakan teknik escape string atau encoding yang tepat.
+
+**Bisakah saya mengembalikan tabel pivot ke gaya aslinya setelah menerapkan perubahan?**  
+Mengembalikan gaya memerlukan penyimpanan keadaan asli sebelum membuat perubahan, lalu memulihkannya sesuai kebutuhan.
 
 ## Erőforrás
 - [Dokumentasi Java Aspose.Cells](https://reference.aspose.com/cells/java/)

@@ -150,16 +150,20 @@ Prêt à l'essayer ? Implémentez cette solution dans votre prochain projet et 
 
 ## Section FAQ
 
-1. **Comment gérer des fichiers CSV volumineux sans manquer de mémoire ?**
-   - Surveillez la taille du tas JVM et ajustez les configurations selon les besoins.
-2. **Aspose.Cells peut-il charger des fichiers CSV avec des délimiteurs non standard ?**
-   - Oui, configurer `LoadOptions` pour spécifier des délimiteurs personnalisés.
-3. **Que faire si mon fichier CSV contient des types de données complexes ?**
-   - Utilisez les fonctionnalités d’analyse avancées d’Aspose pour une représentation précise des données.
-4. **Comment convertir un fichier CSV chargé au format Excel ?**
-   - Après le chargement, utilisez le `Workbook.save()` méthode avec un format de sauvegarde approprié.
-5. **Aspose.Cells est-il gratuit à utiliser ?**
-   - Une licence temporaire est disponible pour évaluation ; achetez des licences pour une utilisation commerciale.
+**Comment gérer des fichiers CSV volumineux sans manquer de mémoire ?**  
+Surveillez la taille du tas JVM et ajustez les configurations selon les besoins.
+
+**Aspose.Cells peut-il charger des fichiers CSV avec des délimiteurs non standard ?**  
+Oui, configurer `LoadOptions` pour spécifier des délimiteurs personnalisés.
+
+**Que faire si mon fichier CSV contient des types de données complexes ?**  
+Utilisez les fonctionnalités d’analyse avancées d’Aspose pour une représentation précise des données.
+
+**Comment convertir un fichier CSV chargé au format Excel ?**  
+Après le chargement, utilisez le `Workbook.save()` méthode avec un format de sauvegarde approprié.
+
+**Aspose.Cells est-il gratuit à utiliser ?**  
+Une licence temporaire est disponible pour évaluation ; achetez des licences pour une utilisation commerciale.
 
 ## Ressources
 

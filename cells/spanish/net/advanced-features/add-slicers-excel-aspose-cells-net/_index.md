@@ -116,16 +116,22 @@ La integración de Aspose.Cells con otros sistemas puede automatizar la generaci
 Siguiendo esta guía, ha aprendido a cargar un archivo de Excel, acceder a sus elementos específicos y agregar segmentaciones de datos mediante programación con Aspose.Cells para .NET. Ahora que ya tiene estas habilidades, considere explorar más funciones de Aspose.Cells para mejorar su gestión de datos.
 **Próximos pasos:** Intente integrar estas técnicas en un proyecto más grande o explore funcionalidades adicionales de Aspose.Cells, como gráficos y tablas dinámicas.
 ## Sección de preguntas frecuentes
-1. **¿Cómo manejo archivos grandes de Excel con segmentaciones de datos?**
-   - Utilice métodos de uso eficiente de la memoria proporcionados por Aspose.Cells, como las API de transmisión.
-2. **¿Puedo agregar varias segmentaciones de datos a la misma tabla?**
-   - Sí, cree segmentaciones de datos adicionales llamando `worksheet.Slicers.Add()` con diferentes parámetros.
-3. **¿Qué pasa si mi segmentación de datos no aparece en Excel?**
-   - Asegúrese de que la ruta del directorio de salida sea correcta y que su libro de trabajo se guarde correctamente.
-4. **¿Puedo personalizar la apariencia de la segmentación de datos mediante programación?**
-   - Sí, Aspose.Cells permite la personalización de estilos de segmentación a través de propiedades adicionales.
-5. **¿Hay soporte para otros formatos de archivos con Aspose.Cells?**
-   - Sí, Aspose.Cells admite varios formatos de archivos, incluidos XLSX, CSV y más.
+
+**¿Cómo manejo archivos grandes de Excel con segmentaciones de datos?**  
+Utilice métodos de uso eficiente de la memoria proporcionados por Aspose.Cells, como las API de transmisión.
+
+**¿Puedo agregar varias segmentaciones de datos a la misma tabla?**  
+Sí, cree segmentaciones de datos adicionales llamando `worksheet.Slicers.Add()` con diferentes parámetros.
+
+**¿Qué pasa si mi segmentación de datos no aparece en Excel?**  
+Asegúrese de que la ruta del directorio de salida sea correcta y que su libro de trabajo se guarde correctamente.
+
+**¿Puedo personalizar la apariencia de la segmentación de datos mediante programación?**  
+Sí, Aspose.Cells permite la personalización de estilos de segmentación a través de propiedades adicionales.
+
+**¿Hay soporte para otros formatos de archivos con Aspose.Cells?**  
+Sí, Aspose.Cells admite varios formatos de archivos, incluidos XLSX, CSV y más.
+
 ## Recursos
 - [Documentación de Aspose.Cells](https://reference.aspose.com/cells/net/)
 - [Descargar Aspose.Cells para .NET](https://releases.aspose.com/cells/net/)

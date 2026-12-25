@@ -122,16 +122,22 @@ public class WorkbookFormulaLocalization {
 現在，您應該對如何使用自訂 Excel 公式有了深入的了解 `GlobalizationSettings` 在 Aspose.Cells for Java 中。此功能允許公式名稱與當地語言匹配，從而增強軟體在不同地區的適應性。為了進一步探索 Aspose.Cells 的功能，請考慮深入研究其廣泛的文件並嘗試更高級的功能。
 **後續步驟**：嘗試將此解決方案整合到您現有的專案中，或開發一個利用在地化公式來提高用戶參與度的小型應用程式。
 ## 常見問題部分
-1. **什麼是 `GlobalizationSettings` 在 Aspose.Cells 中？**
-   - 可依本地化需求自訂功能名稱，增強軟體跨地域的適應性。
-2. **如何使用 Maven 設定 Aspose.Cells？**
-   - 新增依賴項 `<artifactId>aspose-cells</artifactId>` 到你的 `pom.xml` 依賴項下的文件。
-3. **我可以免費使用 Aspose.Cells 嗎？**
-   - 是的，您可以從 Aspose 網站下載免費試用版並獲得臨時許可證以供評估。
-4. **使用 Aspose.Cells 時有哪些效能技巧？**
-   - 優化工作簿載入時間，使用 Java 最佳實踐有效管理內存，並快取公式結果以提高效能。
-5. **自訂公式在實際應用上有何幫助？**
-   - 透過將功能名稱與當地語言對齊，它確保軟體在不同地區都是用戶友好的，從而提高可用性和理解力。
+
+**什麼是 `GlobalizationSettings` 在 Aspose.Cells 中？**  
+可依本地化需求自訂功能名稱，增強軟體跨地域的適應性。
+
+**如何使用 Maven 設定 Aspose.Cells？**  
+新增依賴項 `<artifactId>aspose-cells</artifactId>` 到你的 `pom.xml` 依賴項下的文件。
+
+**我可以免費使用 Aspose.Cells 嗎？**  
+是的，您可以從 Aspose 網站下載免費試用版並獲得臨時許可證以供評估。
+
+**使用 Aspose.Cells 時有哪些效能技巧？**  
+優化工作簿載入時間，使用 Java 最佳實踐有效管理內存，並快取公式結果以提高效能。
+
+**自訂公式在實際應用上有何幫助？**  
+透過將功能名稱與當地語言對齊，它確保軟體在不同地區都是用戶友好的，從而提高可用性和理解力。
+
 ## 資源
 - [文件](https://reference.aspose.com/cells/java/)
 - [下載 Aspose.Cells for Java](https://releases.aspose.com/cells/java/)

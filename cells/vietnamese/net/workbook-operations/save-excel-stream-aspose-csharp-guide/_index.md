@@ -130,20 +130,20 @@ Bằng cách làm theo hướng dẫn này, bạn đã học được cách lưu
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Cells dành cho .NET là gì?**
-   - Đây là thư viện cung cấp các công cụ để tạo và thao tác các tệp Excel trong môi trường .NET.
+**Aspose.Cells dành cho .NET là gì?**  
+Đây là thư viện cung cấp các công cụ để tạo và thao tác các tệp Excel trong môi trường .NET.
 
-2. **Tôi có thể lưu nhiều trang tính cùng một lúc không?**
-   - Có, toàn bộ bảng tính, bao gồm tất cả các trang tính, có thể được lưu như hiển thị ở trên.
+**Tôi có thể lưu nhiều trang tính cùng một lúc không?**  
+Có, toàn bộ bảng tính, bao gồm tất cả các trang tính, có thể được lưu như hiển thị ở trên.
 
-3. **Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả?**
-   - Sử dụng luồng để tiết kiệm bộ nhớ và cân nhắc tối ưu hóa kích thước bộ đệm.
+**Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả?**  
+Sử dụng luồng để tiết kiệm bộ nhớ và cân nhắc tối ưu hóa kích thước bộ đệm.
 
-4. **Có giới hạn kích thước tệp khi sử dụng Aspose.Cells không?**
-   - Mặc dù không có giới hạn cứng, hiệu suất có thể thay đổi tùy theo tài nguyên hệ thống.
+**Có giới hạn kích thước tệp khi sử dụng Aspose.Cells không?**  
+Mặc dù không có giới hạn cứng, hiệu suất có thể thay đổi tùy theo tài nguyên hệ thống.
 
-5. **SaveFormat.Xlsx có thể lưu những định dạng nào?**
-   - Định dạng XLSX hỗ trợ các tính năng hiện đại của Excel và tương thích với Excel 2007 trở lên.
+**SaveFormat.Xlsx có thể lưu những định dạng nào?**  
+Định dạng XLSX hỗ trợ các tính năng hiện đại của Excel và tương thích với Excel 2007 trở lên.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/)

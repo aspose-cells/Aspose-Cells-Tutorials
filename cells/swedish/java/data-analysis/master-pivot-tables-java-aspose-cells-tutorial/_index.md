@@ -158,16 +158,21 @@ Genom att bemästra Aspose.Cells för Java kan du automatisera komplexa uppgifte
 **Uppmaning till handling:** Försök att implementera dessa tekniker i dina projekt idag och se en betydande förbättring i hanteringen av kalkylbladsdata!
 
 ## FAQ-sektion
-1. **Vad är Aspose.Cells för Java?**
-   - Det är ett kraftfullt bibliotek som låter dig manipulera Excel-filer programmatiskt i Java, och erbjuder omfattande funktioner för att arbeta med kalkylblad.
-2. **Hur installerar jag Aspose.Cells i mitt projekt?**
-   - Använd Maven eller Gradle som visas ovan för att lägga till beroendet och se till att din miljö är korrekt konfigurerad.
-3. **Kan jag använda Aspose.Cells utan att köpa en licens?**
-   - Ja, du kan börja med en gratis testlicens för att utforska dess funktioner innan du gör ett köp.
-4. **Vilka är några vanliga prestandaproblem när man använder stora Excel-filer?**
-   - Potentiella problem inkluderar minnesläckor och långsamma bearbetningstider; dessa kan mildras genom att optimera kod och hantera resurser effektivt.
-5. **Hur sparar jag ändringar som gjorts i en Excel-fil?**
-   - Använd `save` metod på en `Workbook` objektet och ange önskad utdatasökväg och filnamn.
+
+**Vad är Aspose.Cells för Java?**  
+Det är ett kraftfullt bibliotek som låter dig manipulera Excel-filer programmatiskt i Java, och erbjuder omfattande funktioner för att arbeta med kalkylblad.
+
+**Hur installerar jag Aspose.Cells i mitt projekt?**  
+Använd Maven eller Gradle som visas ovan för att lägga till beroendet och se till att din miljö är korrekt konfigurerad.
+
+**Kan jag använda Aspose.Cells utan att köpa en licens?**  
+Ja, du kan börja med en gratis testlicens för att utforska dess funktioner innan du gör ett köp.
+
+**Vilka är några vanliga prestandaproblem när man använder stora Excel-filer?**  
+Potentiella problem inkluderar minnesläckor och långsamma bearbetningstider; dessa kan mildras genom att optimera kod och hantera resurser effektivt.
+
+**Hur sparar jag ändringar som gjorts i en Excel-fil?**  
+Använd `save` metod på en `Workbook` objektet och ange önskad utdatasökväg och filnamn.
 
 ## Resurser
 - **Dokumentation:** [Aspose.Cells för Java-referens](https://reference.aspose.com/cells/java/)

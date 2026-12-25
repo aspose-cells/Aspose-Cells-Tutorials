@@ -178,16 +178,20 @@ Fedezze fel tovább ezeket a technikákat nagyobb alkalmazásokba integrálva, v
 
 ## GYIK szekció
 
-1. **Mire használják az Aspose.Cells for Java-t?**
-   - Ez egy hatékony függvénytár Excel-fájlok kezeléséhez, beleértve az adatok programozott létrehozását, módosítását és kinyerését.
-2. **Hogyan kezelhetek nagyméretű XML adathalmazokat a munkafüzetekben?**
-   - Fontold meg az adathalmaz kisebb részekre bontását vagy a séma optimalizálását a teljesítmény javítása érdekében.
-3. **Módosíthatom a meglévő XML részeket a hozzáadás után?**
-   - Igen, szükség szerint lekérheti és frissítheti őket az egyedi azonosítóik használatával.
-4. **Milyen gyakori problémák vannak az Aspose.Cells Java-val?**
-   - Licenckorlátozások próbaidőszakok alatt, memóriakezelés nagy adathalmazok esetén és verziókompatibilitás.
-5. **Hogyan kaphatok támogatást, ha problémákba ütközöm?**
-   - Látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9) segítségért mind az Aspose szakértőitől, mind a közösség tagjaitól.
+**Mire használják az Aspose.Cells for Java-t?**  
+Ez egy hatékony függvénytár Excel-fájlok kezeléséhez, beleértve az adatok programozott létrehozását, módosítását és kinyerését.
+
+**Hogyan kezelhetek nagyméretű XML adathalmazokat a munkafüzetekben?**  
+Fontold meg az adathalmaz kisebb részekre bontását vagy a séma optimalizálását a teljesítmény javítása érdekében.
+
+**Módosíthatom a meglévő XML részeket a hozzáadás után?**  
+Igen, szükség szerint lekérheti és frissítheti őket az egyedi azonosítóik használatával.
+
+**Milyen gyakori problémák vannak az Aspose.Cells Java-val?**  
+Licenckorlátozások próbaidőszakok alatt, memóriakezelés nagy adathalmazok esetén és verziókompatibilitás.
+
+**Hogyan kaphatok támogatást, ha problémákba ütközöm?**  
+Látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9) segítségért mind az Aspose szakértőitől, mind a közösség tagjaitól.
 
 ## Erőforrás
 - **Dokumentáció**Átfogó útmutatók és API-hivatkozások a következő címen: [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

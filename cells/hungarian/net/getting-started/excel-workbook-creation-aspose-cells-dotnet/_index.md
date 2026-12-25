@@ -159,16 +159,20 @@ Készen állsz a következő lépésre? [Próbáld meg implementálni az Aspose.
 
 ## GYIK szekció
 
-1. **Használhatom az Aspose.Cells for .NET-et az Excel régebbi verzióival?**
-   - Igen, az Excel formátumok széles skáláját támogatja, beleértve a régebbi formátumokat is.
-2. **Hogyan kezeljem a munkafüzet létrehozásakor fellépő hibákat?**
-   - Implementáljon try-catch blokkokat a kivételek szabályos kezeléséhez.
-3. **Van támogatás a feltételes formázáshoz?**
-   - Az Aspose.Cells kiterjedt funkciókat kínál a haladó formázáshoz, beleértve a feltételes formázást is.
-4. **Módosíthatom a meglévő Excel fájlokat?**
-   - Természetesen! A könyvtár által támogatott bármelyik Excel fájlt betöltheted és szerkesztheted.
-5. **Hol találok további dokumentációt az Aspose.Cells-ről?**
-   - Látogatás [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/) részletes útmutatásért.
+**Használhatom az Aspose.Cells for .NET-et az Excel régebbi verzióival?**  
+Igen, az Excel formátumok széles skáláját támogatja, beleértve a régebbi formátumokat is.
+
+**Hogyan kezeljem a munkafüzet létrehozásakor fellépő hibákat?**  
+Implementáljon try-catch blokkokat a kivételek szabályos kezeléséhez.
+
+**Van támogatás a feltételes formázáshoz?**  
+Az Aspose.Cells kiterjedt funkciókat kínál a haladó formázáshoz, beleértve a feltételes formázást is.
+
+**Módosíthatom a meglévő Excel fájlokat?**  
+Természetesen! A könyvtár által támogatott bármelyik Excel fájlt betöltheted és szerkesztheted.
+
+**Hol találok további dokumentációt az Aspose.Cells-ről?**  
+Látogatás [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/) részletes útmutatásért.
 
 ## Erőforrás
 - **Dokumentáció**https://reference.aspose.com/cells/net/

@@ -145,16 +145,21 @@ destination.Cells.CopyRows(source.Cells, 0, 0, source.Cells.MaxDisplayRange.RowC
 다음 단계로 나아갈 준비가 되셨나요? 공식 [선적 서류 비치](https://reference.aspose.com/cells/net/) 다양한 기능을 실험해보세요!
 
 ## FAQ 섹션
-1. **Aspose.Cells for .NET이란 무엇인가요?**
-   - .NET 애플리케이션에서 Excel 파일을 작업하는 데 필요한 포괄적인 기능을 제공하는 라이브러리입니다.
-2. **PasteOptions를 사용하여 수식을 복사할 수 있나요?**
-   - 네, 조정하세요 `PasteType` ~에 `PasteOptions` 필요한 경우 수식을 포함합니다.
-3. **대용량 Excel 파일을 효율적으로 처리하려면 어떻게 해야 하나요?**
-   - 더 나은 메모리 관리를 위해 스트리밍과 객체 폐기 기술을 활용하세요.
-4. **Aspose.Cells 사용에 대한 더 많은 예는 어디에서 볼 수 있나요?**
-   - 그들의 것을 확인하세요 [GitHub 저장소](https://github.com/aspose-cells/Aspose.Cells-for-.NET) 포괄적인 예를 보려면 여기를 클릭하세요.
-5. **문제가 발생하면 어떤 지원 옵션을 이용할 수 있나요?**
-   - 방문하세요 [Aspose 포럼](https://forum.aspose.com/c/cells/9) 커뮤니티와 지원팀으로부터 도움을 받으세요.
+
+**Aspose.Cells for .NET이란 무엇인가요?**  
+.NET 애플리케이션에서 Excel 파일을 작업하는 데 필요한 포괄적인 기능을 제공하는 라이브러리입니다.
+
+**PasteOptions를 사용하여 수식을 복사할 수 있나요?**  
+네, 조정하세요 `PasteType` ~에 `PasteOptions` 필요한 경우 수식을 포함합니다.
+
+**대용량 Excel 파일을 효율적으로 처리하려면 어떻게 해야 하나요?**  
+더 나은 메모리 관리를 위해 스트리밍과 객체 폐기 기술을 활용하세요.
+
+**Aspose.Cells 사용에 대한 더 많은 예는 어디에서 볼 수 있나요?**  
+그들의 것을 확인하세요 [GitHub 저장소](https://github.com/aspose-cells/Aspose.Cells-for-.NET) 포괄적인 예를 보려면 여기를 클릭하세요.
+
+**문제가 발생하면 어떤 지원 옵션을 이용할 수 있나요?**  
+방문하세요 [Aspose 포럼](https://forum.aspose.com/c/cells/9) 커뮤니티와 지원팀으로부터 도움을 받으세요.
 
 ## 자원
 - **선적 서류 비치**: 자세한 가이드를 살펴보세요 [Aspose.Cells 문서](https://reference.aspose.com/cells/net/)

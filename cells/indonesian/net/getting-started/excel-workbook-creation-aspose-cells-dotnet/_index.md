@@ -159,16 +159,20 @@ Készen állsz a következő lépésre? [Coba terapkan Aspose.Cells](https://rel
 
 ## GYIK szekció
 
-1. **Dapatkah saya menggunakan Aspose.Cells untuk .NET dengan versi Excel yang lebih lama?**
-   - Ya, ini mendukung berbagai format Excel, termasuk format lama.
-2. **Hogyan kezeljem a munkafüzet létrehozásakor fellépő hibákat?**
-   - Implementáljon try-catch blokkokat a kivételek szabályos kezeléséhez.
-3. **Apakah ada dukungan untuk pemformatan bersyarat?**
-   - Aspose.Cells menawarkan fitur ekstensif untuk penataan gaya tingkat lanjut, termasuk pemformatan bersyarat.
-4. **Bisakah saya memodifikasi file Excel yang ada?**
-   - Tentu saja! Anda dapat memuat dan mengedit berkas Excel apa pun yang didukung oleh pustaka tersebut.
-5. **Di mana saya dapat menemukan dokumentasi lebih lanjut tentang Aspose.Cells?**
-   - Látogatás [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/) untuk panduan terperinci.
+**Dapatkah saya menggunakan Aspose.Cells untuk .NET dengan versi Excel yang lebih lama?**  
+Ya, ini mendukung berbagai format Excel, termasuk format lama.
+
+**Hogyan kezeljem a munkafüzet létrehozásakor fellépő hibákat?**  
+Implementáljon try-catch blokkokat a kivételek szabályos kezeléséhez.
+
+**Apakah ada dukungan untuk pemformatan bersyarat?**  
+Aspose.Cells menawarkan fitur ekstensif untuk penataan gaya tingkat lanjut, termasuk pemformatan bersyarat.
+
+**Bisakah saya memodifikasi file Excel yang ada?**  
+Tentu saja! Anda dapat memuat dan mengedit berkas Excel apa pun yang didukung oleh pustaka tersebut.
+
+**Di mana saya dapat menemukan dokumentasi lebih lanjut tentang Aspose.Cells?**  
+Látogatás [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/) untuk panduan terperinci.
 
 ## Erőforrás
 - **Dokumentáció**: https://reference.aspose.com/sel/net/

@@ -149,20 +149,20 @@ Siguiendo esta guía, ha aprendido a ajustar texto eficazmente dentro de celdas 
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cuál es la mejor manera de ajustar dinámicamente el tamaño de las celdas con texto ajustado en Java usando Aspose.Cells?**
-   - Usar `autoFitRow` y `autoFitColumn` métodos para ajustar automáticamente los tamaños según el contenido.
+**¿Cuál es la mejor manera de ajustar dinámicamente el tamaño de las celdas con texto ajustado en Java usando Aspose.Cells?**  
+Usar `autoFitRow` y `autoFitColumn` métodos para ajustar automáticamente los tamaños según el contenido.
 
-2. **¿Puedo aplicar diferentes estilos a textos ajustados en múltiples celdas?**
-   - Sí, crea varios objetos de estilo y aplícalos individualmente según sea necesario.
+**¿Puedo aplicar diferentes estilos a textos ajustados en múltiples celdas?**  
+Sí, crea varios objetos de estilo y aplícalos individualmente según sea necesario.
 
-3. **¿Cómo manejo las excepciones al guardar un archivo Excel usando Aspose.Cells en Java?**
-   - Utilice bloques try-catch alrededor de la `save` Método para capturar cualquier IOException que pueda ocurrir.
+**¿Cómo manejo las excepciones al guardar un archivo Excel usando Aspose.Cells en Java?**  
+Utilice bloques try-catch alrededor de la `save` Método para capturar cualquier IOException que pueda ocurrir.
 
-4. **¿Hay alguna manera de obtener una vista previa de los cambios antes de guardar el libro con Aspose.Cells?**
-   - Si bien la vista previa directa no está disponible, puede revisar los valores y estilos de celda mediante programación antes de guardar.
+**¿Hay alguna manera de obtener una vista previa de los cambios antes de guardar el libro con Aspose.Cells?**  
+Si bien la vista previa directa no está disponible, puede revisar los valores y estilos de celda mediante programación antes de guardar.
 
-5. **¿Se puede aplicar un ajuste de texto de forma condicional según la longitud del contenido en Java usando Aspose.Cells?**
-   - Sí, implemente lógica que verifique la longitud del contenido y aplique el ajuste de texto en consecuencia.
+**¿Se puede aplicar un ajuste de texto de forma condicional según la longitud del contenido en Java usando Aspose.Cells?**  
+Sí, implemente lógica que verifique la longitud del contenido y aplique el ajuste de texto en consecuencia.
 
 ## Recursos
 

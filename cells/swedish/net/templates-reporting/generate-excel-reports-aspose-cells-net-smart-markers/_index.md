@@ -190,16 +190,21 @@ I den här handledningen lärde du dig hur du använder Aspose.Cells för .NET m
 **Nästa steg:** Utforska mer avancerade funktioner som diagram och pivottabeller med Aspose.Cells. Experimentera genom att integrera lösningen i större projekt för att se hur den passar in i dina databehandlingsarbetsflöden.
 
 ## FAQ-sektion
-1. **Vad är smarta markörer?**
-   - Smarta markörer är platshållare i Excel-ark som automatiskt binder till datakällor, vilket förenklar rapportgenerering.
-2. **Kan jag använda Aspose.Cells gratis?**
-   - Du kan börja med en gratis provperiod men behöver en licens för långvarig användning och ytterligare funktioner.
-3. **Hur uppdaterar jag mitt Aspose.Cells-bibliotek?**
-   - Använd NuGet Package Manager för att uppdatera ditt paket till den senaste versionen.
-4. **Vad bör jag tänka på när jag arbetar med stora datamängder?**
-   - Optimera minnesanvändningen genom att bearbeta data i bitar och kassera arbetsboksobjekt efter användning.
-5. **Kan smarta markörer användas med andra programmeringsspråk?**
-   - Ja, Aspose.Cells stöder flera plattformar, inklusive Java och Python, för liknande funktioner.
+
+**Vad är smarta markörer?**  
+Smarta markörer är platshållare i Excel-ark som automatiskt binder till datakällor, vilket förenklar rapportgenerering.
+
+**Kan jag använda Aspose.Cells gratis?**  
+Du kan börja med en gratis provperiod men behöver en licens för långvarig användning och ytterligare funktioner.
+
+**Hur uppdaterar jag mitt Aspose.Cells-bibliotek?**  
+Använd NuGet Package Manager för att uppdatera ditt paket till den senaste versionen.
+
+**Vad bör jag tänka på när jag arbetar med stora datamängder?**  
+Optimera minnesanvändningen genom att bearbeta data i bitar och kassera arbetsboksobjekt efter användning.
+
+**Kan smarta markörer användas med andra programmeringsspråk?**  
+Ja, Aspose.Cells stöder flera plattformar, inklusive Java och Python, för liknande funktioner.
 
 ## Resurser
 - [Aspose.Cells .NET-dokumentation](https://reference.aspose.com/cells/net/)

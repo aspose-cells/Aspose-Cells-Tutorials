@@ -146,20 +146,20 @@ Aspose.Cells'in tüm potansiyelini denemeye hazır mısınız? Bugün uygulamaya
 
 ## SSS Bölümü
 
-1. **Aspose.Cells lisansını nasıl alabilirim?**
-   - Ziyaret etmek [Aspose'un satın alma sayfası](https://purchase.aspose.com/buy) lisanslama seçenekleri için.
-   
-2. **Lisans olmadan Aspose.Cells'i kullanabilir miyim?**
-   - Evet, ancak sınırlamalarla. Ücretsiz denemeyle başlamayı düşünün.
+**Aspose.Cells lisansını nasıl alabilirim?**  
+Ziyaret etmek [Aspose'un satın alma sayfası](https://purchase.aspose.com/buy) lisanslama seçenekleri için.
 
-3. **Oluşturduğum PNG boşsa ne olur?**
-   - Emin olmak `opts.setOutputBlankPageWhenNothingToPrint(true);` Yapılandırmanızda true olarak ayarlanmıştır.
+**Lisans olmadan Aspose.Cells'i kullanabilir miyim?**  
+Evet, ancak sınırlamalarla. Ücretsiz denemeyle başlamayı düşünün.
 
-4. **Kütüphane sürüm sorunlarını nasıl giderebilirim?**
-   - Projenizin bağımlılık yöneticisinde (Maven/Gradle) doğru Aspose.Cells sürümünün belirtildiğini doğrulayın.
+**Oluşturduğum PNG boşsa ne olur?**  
+Emin olmak `opts.setOutputBlankPageWhenNothingToPrint(true);` Yapılandırmanızda true olarak ayarlanmıştır.
 
-5. **Büyük Excel dosyaları için performans ipuçları var mı?**
-   - Çalışma kağıtlarını tek tek işleyerek ve hafızayı verimli bir şekilde yöneterek optimize edin.
+**Kütüphane sürüm sorunlarını nasıl giderebilirim?**  
+Projenizin bağımlılık yöneticisinde (Maven/Gradle) doğru Aspose.Cells sürümünün belirtildiğini doğrulayın.
+
+**Büyük Excel dosyaları için performans ipuçları var mı?**  
+Çalışma kağıtlarını tek tek işleyerek ve hafızayı verimli bir şekilde yöneterek optimize edin.
 
 ## Kaynaklar
 

@@ -140,20 +140,20 @@ Utforska vidare genom att experimentera med olika konsolideringsfunktioner eller
 
 ## FAQ-sektion
 
-1. **Hur installerar jag Aspose.Cells för .NET?** 
-   Använd .NET CLI eller pakethanteraren som visas i installationsavsnittet.
+**Hur installerar jag Aspose.Cells för .NET?**  
+Använd .NET CLI eller pakethanteraren som visas i installationsavsnittet.
 
-2. **Kan jag tillämpa delsummor på flera kolumner samtidigt?**
-   Ja, ange ytterligare kolumnindex i `Subtotal` metodens arrayparameter.
+**Kan jag tillämpa delsummor på flera kolumner samtidigt?**  
+Ja, ange ytterligare kolumnindex i `Subtotal` metodens arrayparameter.
 
-3. **Vad händer om mina delsummeberäkningar är felaktiga?**
-   Dubbelkolla inställningarna för cellintervall och konsolideringsfunktion för att säkerställa noggrannhet.
+**Vad händer om mina delsummeberäkningar är felaktiga?**  
+Dubbelkolla inställningarna för cellintervall och konsolideringsfunktion för att säkerställa noggrannhet.
 
-4. **Hur får jag en tillfällig licens?**
-   Besök [Asposes tillfälliga licenssida](https://purchase.aspose.com/temporary-license/) att begära en.
+**Hur får jag en tillfällig licens?**  
+Besök [Asposes tillfälliga licenssida](https://purchase.aspose.com/temporary-license/) att begära en.
 
-5. **Var kan jag hitta fler exempel på Aspose.Cells-funktioner?**
-   De [officiell dokumentation och forum](https://forum.aspose.com/c/cells/9) är utmärkta resurser för vidare utforskning.
+**Var kan jag hitta fler exempel på Aspose.Cells-funktioner?**  
+De [officiell dokumentation och forum](https://forum.aspose.com/c/cells/9) är utmärkta resurser för vidare utforskning.
 
 ## Resurser
 - **Dokumentation**: [Aspose.Cells för .NET-dokumentation](https://reference.aspose.com/cells/net/)

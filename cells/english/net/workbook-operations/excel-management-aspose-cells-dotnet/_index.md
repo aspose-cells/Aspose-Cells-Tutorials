@@ -133,16 +133,21 @@ Throughout this tutorial, you've learned how to open and modify Excel files usin
 Try implementing the solution today to see how it simplifies your Excel file management tasks!
 
 ## FAQ Section
-1. **What is Aspose.Cells for .NET?**
-   - It's a powerful library enabling developers to work with Excel files in .NET applications seamlessly.
-2. **Can I use Aspose.Cells without purchasing a license?**
-   - Yes, you can start with a free trial and evaluate its features before making a purchase decision.
-3. **How do I hide multiple rows or columns?**
-   - Use loops to iterate over indices of the rows/columns you wish to hide.
-4. **What file formats does Aspose.Cells support?**
-   - It supports various Excel formats, including XLS, XLSX, and more.
-5. **Is there any documentation available for advanced features?**
-   - Yes, comprehensive documentation is available on their official site: [Aspose.Cells Documentation](https://reference.aspose.com/cells/net/).
+
+**What is Aspose.Cells for .NET?**  
+It's a powerful library enabling developers to work with Excel files in .NET applications seamlessly.
+
+**Can I use Aspose.Cells without purchasing a license?**  
+Yes, you can start with a free trial and evaluate its features before making a purchase decision.
+
+**How do I hide multiple rows or columns?**  
+Use loops to iterate over indices of the rows/columns you wish to hide.
+
+**What file formats does Aspose.Cells support?**  
+It supports various Excel formats, including XLS, XLSX, and more.
+
+**Is there any documentation available for advanced features?**  
+Yes, comprehensive documentation is available on their official site: [Aspose.Cells Documentation](https://reference.aspose.com/cells/net/).
 
 ## Resources
 - **Documentation**: Learn more at [Aspose.Cells Documentation](https://reference.aspose.com/cells/net/)

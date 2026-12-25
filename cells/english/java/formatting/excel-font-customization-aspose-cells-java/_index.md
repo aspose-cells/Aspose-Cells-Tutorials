@@ -155,20 +155,21 @@ You've successfully learned how to access and update font settings within specif
 - Experiment with integrating Aspose.Cells with databases for automated report generation.
 
 ## FAQ Section
-1. **What are the system requirements for using Aspose.Cells?**
-   - A machine running Java JDK and an IDE that supports Maven or Gradle projects.
 
-2. **Can I modify multiple font settings at once?**
-   - Yes, you can iterate over all `FontSetting` objects within a cell to apply changes collectively.
+**What are the system requirements for using Aspose.Cells?**  
+A machine running Java JDK and an IDE that supports Maven or Gradle projects.
 
-3. **Is it possible to revert font changes made using Aspose.Cells?**
-   - Absolutely, you can restore original fonts by saving the initial state before making modifications.
+**Can I modify multiple font settings at once?**  
+Yes, you can iterate over all `FontSetting` objects within a cell to apply changes collectively.
 
-4. **How do I handle errors during font updates in Excel files?**
-   - Implement exception handling around your code logic to catch and manage any runtime issues.
+**Is it possible to revert font changes made using Aspose.Cells?**  
+Absolutely, you can restore original fonts by saving the initial state before making modifications.
 
-5. **Can Aspose.Cells be used for large-scale data processing?**
-   - Yes, but consider optimizing resource usage as discussed earlier for best performance.
+**How do I handle errors during font updates in Excel files?**  
+Implement exception handling around your code logic to catch and manage any runtime issues.
+
+**Can Aspose.Cells be used for large-scale data processing?**  
+Yes, but consider optimizing resource usage as discussed earlier for best performance.
 
 ## Resources
 - [Aspose.Cells Documentation](https://reference.aspose.com/cells/java/)

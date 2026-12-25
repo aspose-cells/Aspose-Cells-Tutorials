@@ -153,20 +153,20 @@ Genom att följa den här handledningen har du lärt dig hur du skapar en ny Exc
 
 ## Vanliga frågor (H2)
 
-1. **Hur hanterar jag stora XML-filer med Aspose.Cells?**
-   - Överväg att dela upp större XML-filer i mindre bitar eller optimera inläsningsprocessen för att hantera minne effektivt.
+**Hur hanterar jag stora XML-filer med Aspose.Cells?**  
+Överväg att dela upp större XML-filer i mindre bitar eller optimera inläsningsprocessen för att hantera minne effektivt.
 
-2. **Kan jag ändra en befintlig arbetsbok med hjälp av Aspose.Cells?**
-   - Ja, du kan öppna och redigera arbetsböcker genom att läsa in dem med `Workbook.Load()` metod innan du lägger till några nya data.
+**Kan jag ändra en befintlig arbetsbok med hjälp av Aspose.Cells?**  
+Ja, du kan öppna och redigera arbetsböcker genom att läsa in dem med `Workbook.Load()` metod innan du lägger till några nya data.
 
-3. **Är det möjligt att mappa flera XML-filer till en arbetsbok?**
-   - Absolut! Du kan lägga till så många XML-mappningar som behövs med hjälp av `XmlMaps.Add()` metod för varje fil.
+**Är det möjligt att mappa flera XML-filer till en arbetsbok?**  
+Absolut! Du kan lägga till så många XML-mappningar som behövs med hjälp av `XmlMaps.Add()` metod för varje fil.
 
-4. **Vad händer om min XML-filsökväg är felaktig?**
-   - Biblioteket kommer att generera ett undantag, så se till att sökvägarna är korrekta och tillgängliga innan du kör din kod.
+**Vad händer om min XML-filsökväg är felaktig?**  
+Biblioteket kommer att generera ett undantag, så se till att sökvägarna är korrekta och tillgängliga innan du kör din kod.
 
-5. **Kan jag använda Aspose.Cells utan licens?**
-   - Du kan köra biblioteket i utvärderingsläge med vissa begränsningar; att ansöka om en tillfällig licens eller köpa en licens tar bort dessa begränsningar.
+**Kan jag använda Aspose.Cells utan licens?**  
+Du kan köra biblioteket i utvärderingsläge med vissa begränsningar; att ansöka om en tillfällig licens eller köpa en licens tar bort dessa begränsningar.
 
 ## Resurser
 

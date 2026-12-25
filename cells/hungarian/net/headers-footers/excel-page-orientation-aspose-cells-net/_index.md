@@ -159,16 +159,21 @@ Az Aspose.Cells képességeinek további felfedezéséhez érdemes lehet olyan f
 **Következő lépések:** Kísérletezz különböző oldalbeállításokkal, és fedezd fel az Aspose.Cells for .NET által biztosított egyéb funkciókat.
 
 ## GYIK szekció
-1. **Meg lehet változtatni egyszerre több munkalap tájolását?**
-   - Igen, ismételje meg a `Worksheets` gyűjtemény az egyes lapok egyenkénti módosításához.
-2. **Mi van, ha hibát tapasztalok a beállítás során?**
-   - Ellenőrizze a környezetét és a csomagtelepítéseket; a hibaelhárítási lépéseket az Aspose dokumentációjában találja.
-3. **Hogyan biztosíthatom a kompatibilitást a különböző Excel verziókkal?**
-   - Az Aspose.Cells számos Excel formátumot támogat. A biztonság érdekében tesztelje fájljait több verzióban.
-4. **Van elérhető támogatás, ha problémákba ütközöm?**
-   - Igen, látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9) közösségi szakértők és az Aspose munkatársainak segítségét kérem.
-5. **Az Aspose.Cells hatékonyan tudja kezelni a nagy Excel fájlokat?**
-   - Teljesítményre optimalizált; azonban az optimális feldolgozási sebesség érdekében érdemes lehet rendkívül nagy fájlokat bontani.
+
+**Meg lehet változtatni egyszerre több munkalap tájolását?**  
+Igen, ismételje meg a `Worksheets` gyűjtemény az egyes lapok egyenkénti módosításához.
+
+**Mi van, ha hibát tapasztalok a beállítás során?**  
+Ellenőrizze a környezetét és a csomagtelepítéseket; a hibaelhárítási lépéseket az Aspose dokumentációjában találja.
+
+**Hogyan biztosíthatom a kompatibilitást a különböző Excel verziókkal?**  
+Az Aspose.Cells számos Excel formátumot támogat. A biztonság érdekében tesztelje fájljait több verzióban.
+
+**Van elérhető támogatás, ha problémákba ütközöm?**  
+Igen, látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9) közösségi szakértők és az Aspose munkatársainak segítségét kérem.
+
+**Az Aspose.Cells hatékonyan tudja kezelni a nagy Excel fájlokat?**  
+Teljesítményre optimalizált; azonban az optimális feldolgozási sebesség érdekében érdemes lehet rendkívül nagy fájlokat bontani.
 
 ## Erőforrás
 További információ az Aspose.Cells .NET-hez való használatáról:

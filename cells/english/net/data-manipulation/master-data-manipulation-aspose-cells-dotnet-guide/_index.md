@@ -213,14 +213,14 @@ To further explore Aspose.Cells capabilities, consider:
 
 ## FAQ Section
 
-1. **Can I use Aspose.Cells for .NET without a license?**
-   - Yes, you can use it in trial mode with limitations or obtain a temporary license for full functionality.
+**Can I use Aspose.Cells for .NET without a license?**  
+Yes, you can use it in trial mode with limitations or obtain a temporary license for full functionality.
 
-2. **How do I handle large datasets efficiently?**
-   - Use batch processing and optimize your DataTable structure to manage memory usage effectively.
+**How do I handle large datasets efficiently?**  
+Use batch processing and optimize your DataTable structure to manage memory usage effectively.
 
-3. **Is Aspose.Cells compatible with all .NET versions?**
-   - Yes, it supports both .NET Framework and .NET Core/5+ versions.
+**Is Aspose.Cells compatible with all .NET versions?**  
+Yes, it supports both .NET Framework and .NET Core/5+ versions.
 
-4. **Can I customize the output format of my reports?**
-   - Absolutely! Aspose.Cells offers extensive formatting options to tailor your reports as needed.
+**Can I customize the output format of my reports?**  
+Absolutely! Aspose.Cells offers extensive formatting options to tailor your reports as needed.

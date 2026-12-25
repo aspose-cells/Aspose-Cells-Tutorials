@@ -196,13 +196,18 @@ Mit den grundlegenden Funktionen von Aspose.Cells für Java können Sie komplexe
 Entdecken Sie mehr, indem Sie in die umfangreichen [Dokumentation](https://reference.aspose.com/cells/java/) oder versuchen Sie, es in andere Java-Systeme zu integrieren, um die Funktionalität zu erweitern.
 
 ## FAQ-Bereich
-1. **Was ist Aspose.Cells für Java?**
-   - Es handelt sich um eine leistungsstarke Bibliothek zum Verwalten von Excel-Dateien in Java-Anwendungen, die die Datenmanipulation und Automatisierungsaufgaben erleichtert.
-2. **Wie lege ich Drucktitel mit Aspose.Cells fest?**
-   - Verwenden Sie die `PageSetup.setPrintTitleColumns()` Und `setPrintTitleRows()` Methoden zum Definieren von Spalten und Zeilen als Drucktitel.
-3. **Kann Aspose.Cells große Excel-Dateien effizient verarbeiten?**
-   - Ja, mit der richtigen Ressourcenverwaltung und unter Befolgung der Best Practices für die Speichernutzung.
-4. **Was sind einige gängige Anwendungsfälle für Aspose.Cells in Java?**
-   - Finanzberichte, Datenexport und dynamische Vorlagengenerierung sind beliebte Anwendungen.
-5. **Wie kann ich Probleme mit Aspose.Cells beheben?**
-   - Konsultieren Sie die [offizielle Dokumentation](https://reference.aspose.com/cells/java/) oder suchen Sie Unterstützung in den Community-Foren.
+
+**Was ist Aspose.Cells für Java?**  
+Es handelt sich um eine leistungsstarke Bibliothek zum Verwalten von Excel-Dateien in Java-Anwendungen, die die Datenmanipulation und Automatisierungsaufgaben erleichtert.
+
+**Wie lege ich Drucktitel mit Aspose.Cells fest?**  
+Verwenden Sie die `PageSetup.setPrintTitleColumns()` Und `setPrintTitleRows()` Methoden zum Definieren von Spalten und Zeilen als Drucktitel.
+
+**Kann Aspose.Cells große Excel-Dateien effizient verarbeiten?**  
+Ja, mit der richtigen Ressourcenverwaltung und unter Befolgung der Best Practices für die Speichernutzung.
+
+**Was sind einige gängige Anwendungsfälle für Aspose.Cells in Java?**  
+Finanzberichte, Datenexport und dynamische Vorlagengenerierung sind beliebte Anwendungen.
+
+**Wie kann ich Probleme mit Aspose.Cells beheben?**  
+Konsultieren Sie die [offizielle Dokumentation](https://reference.aspose.com/cells/java/) oder suchen Sie Unterstützung in den Community-Foren.

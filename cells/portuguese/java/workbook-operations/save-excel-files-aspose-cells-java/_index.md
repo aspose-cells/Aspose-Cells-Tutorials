@@ -143,20 +143,20 @@ Pronto para começar a salvar suas pastas de trabalho em vários formatos? Exper
 
 ## Seção de perguntas frequentes
 
-1. **Como configuro o Aspose.Cells para Java no meu sistema?**
-   - Siga as instruções de configuração do Maven ou Gradle fornecidas acima.
+**Como configuro o Aspose.Cells para Java no meu sistema?**  
+Siga as instruções de configuração do Maven ou Gradle fornecidas acima.
 
-2. **Posso salvar arquivos do Excel em formatos personalizados usando o Aspose.Cells?**
-   - Sim, o Aspose.Cells suporta vários formatos padrão e personalizados.
+**Posso salvar arquivos do Excel em formatos personalizados usando o Aspose.Cells?**  
+Sim, o Aspose.Cells suporta vários formatos padrão e personalizados.
 
-3. **O que devo fazer se encontrar um erro ao salvar um arquivo?**
-   - Certifique-se de que todas as dependências estejam configuradas corretamente e que sua licença esteja configurada corretamente.
+**O que devo fazer se encontrar um erro ao salvar um arquivo?**  
+Certifique-se de que todas as dependências estejam configuradas corretamente e que sua licença esteja configurada corretamente.
 
-4. **O Aspose.Cells é adequado para arquivos grandes do Excel?**
-   - Com certeza, com técnicas adequadas de gerenciamento de memória, ele lida com arquivos grandes de forma eficiente.
+**O Aspose.Cells é adequado para arquivos grandes do Excel?**  
+Com certeza, com técnicas adequadas de gerenciamento de memória, ele lida com arquivos grandes de forma eficiente.
 
-5. **Onde posso encontrar mais informações sobre os recursos do Aspose.Cells?**
-   - Visite o [Referência Java Aspose.Cells](https://reference.aspose.com/cells/java/) para guias e exemplos abrangentes.
+**Onde posso encontrar mais informações sobre os recursos do Aspose.Cells?**  
+Visite o [Referência Java Aspose.Cells](https://reference.aspose.com/cells/java/) para guias e exemplos abrangentes.
 
 ## Recursos
 - **Documentação**: [Referência Java Aspose.Cells](https://reference.aspose.com/cells/java/)

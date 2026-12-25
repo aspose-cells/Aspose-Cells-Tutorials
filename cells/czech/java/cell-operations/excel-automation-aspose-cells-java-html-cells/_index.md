@@ -168,20 +168,20 @@ workbook.save(outDir + "/DisplayBullets_out.xlsx");
 
 ## Sekce FAQ
 
-1. **Jak zacházet s velkými datovými sadami v Aspose.Cells pro Java?**  
-   - Používejte dávkové zpracování a techniky optimalizace paměti pro efektivní správu velkých sešitů.
+**Jak zacházet s velkými datovými sadami v Aspose.Cells pro Java?**  
+Používejte dávkové zpracování a techniky optimalizace paměti pro efektivní správu velkých sešitů.
 
-2. **Mohu přizpůsobit styly písma v HTML buňkách nad rámec ukázaného?**  
-   - Ano, `setHtmlString` podporuje širokou škálu možností CSS pro formátování bohatého textu.
+**Mohu přizpůsobit styly písma v HTML buňkách nad rámec ukázaného?**  
+Ano, `setHtmlString` podporuje širokou škálu možností CSS pro formátování bohatého textu.
 
-3. **Co když se sešit nepodaří uložit kvůli problémům s oprávněním?**  
-   - Zajistěte, aby vaše aplikace měla práva zápisu do určeného výstupního adresáře.
+**Co když se sešit nepodaří uložit kvůli problémům s oprávněním?**  
+Zajistěte, aby vaše aplikace měla práva zápisu do určeného výstupního adresáře.
 
-4. **Jak mohu převádět Excel soubory mezi různými formáty pomocí Aspose.Cells?**  
-   - Použijte metodu `save` s požadovanou příponou souboru (např. `.csv`, `.pdf`) nebo s formátově specifickými možnostmi uložení.
+**Jak mohu převádět Excel soubory mezi různými formáty pomocí Aspose.Cells?**  
+Použijte metodu `save` s požadovanou příponou souboru (např. `.csv`, `.pdf`) nebo s formátově specifickými možnostmi uložení.
 
-5. **Existuje podpora pro skriptovací jazyky kromě Javy s Aspose.Cells?**  
-   - Ano, Aspose.Cells je dostupný také pro .NET, Python a další platformy.
+**Existuje podpora pro skriptovací jazyky kromě Javy s Aspose.Cells?**  
+Ano, Aspose.Cells je dostupný také pro .NET, Python a další platformy.
 
 ## Často kladené otázky
 

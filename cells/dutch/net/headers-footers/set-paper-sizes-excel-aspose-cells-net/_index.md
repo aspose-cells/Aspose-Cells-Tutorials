@@ -177,16 +177,21 @@ In deze tutorial heb je geleerd hoe je verschillende papierformaten in Excel kun
 **Oproep tot actie**: Probeer deze oplossing in uw volgende project en ervaar de naadloze integratie van het aanpassen van het papierformaat!
 
 ## FAQ-sectie
-1. **Wat is Aspose.Cells?**
-   - Een bibliotheek voor het programmatisch beheren van Excel-bestanden, met geavanceerde manipulatiemogelijkheden.
-2. **Kan ik aangepaste papierformaten instellen die hier niet vermeld staan?**
-   - Ja, door gebruik te maken van `CustomPaperSize` in `PageSetup`.
-3. **Hoe werk ik efficiënt met grote werkmappen?**
-   - Laad alleen de werkbladen die u nodig heeft en maak gebruik van de geheugenbeheerfuncties van Aspose.
-4. **Wat zijn de voordelen van het gebruik van Aspose.Cells voor .NET?**
-   - Het vereenvoudigt het bewerken van Excel-bestanden, ondersteunt meerdere formaten en zorgt voor hoge prestaties.
-5. **Waar kan ik meer documentatie over Aspose.Cells vinden?**
-   - Bezoek [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/) voor uitgebreide handleidingen en voorbeelden.
+
+**Wat is Aspose.Cells?**  
+Een bibliotheek voor het programmatisch beheren van Excel-bestanden, met geavanceerde manipulatiemogelijkheden.
+
+**Kan ik aangepaste papierformaten instellen die hier niet vermeld staan?**  
+Ja, door gebruik te maken van `CustomPaperSize` in `PageSetup`.
+
+**Hoe werk ik efficiënt met grote werkmappen?**  
+Laad alleen de werkbladen die u nodig heeft en maak gebruik van de geheugenbeheerfuncties van Aspose.
+
+**Wat zijn de voordelen van het gebruik van Aspose.Cells voor .NET?**  
+Het vereenvoudigt het bewerken van Excel-bestanden, ondersteunt meerdere formaten en zorgt voor hoge prestaties.
+
+**Waar kan ik meer documentatie over Aspose.Cells vinden?**  
+Bezoek [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/) voor uitgebreide handleidingen en voorbeelden.
 
 ## Bronnen
 - **Documentatie**: [Aspose.Cells .NET-referentie](https://reference.aspose.com/cells/net/)

@@ -143,16 +143,21 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách tận dụng 
 Hãy thử áp dụng các kỹ thuật này ngay hôm nay và trải nghiệm sức mạnh của quá trình xử lý Excel tự động!
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Cells dành cho .NET là gì?**
-   - Một thư viện mạnh mẽ cho phép bạn làm việc với các tệp Excel theo cách lập trình trong môi trường .NET.
-2. **Làm thế nào để cài đặt Aspose.Cells cho .NET?**
-   - Sử dụng .NET CLI hoặc NuGet Package Manager như đã nêu chi tiết ở trên.
-3. **Tôi có thể tìm công thức bằng Aspose.Cells không?**
-   - Có, bạn có thể cấu hình tùy chọn tìm kiếm để tìm các công thức cụ thể trong tệp Excel của mình.
-4. **Một số vấn đề hiệu suất phổ biến với các tập dữ liệu lớn là gì?**
-   - Việc tìm kiếm trong phạm vi rộng lớn và quản lý bộ nhớ không hiệu quả có thể làm chậm thời gian xử lý.
-5. **Làm thế nào để mua giấy phép sử dụng Aspose.Cells?**
-   - Ghé thăm [Mua Aspose](https://purchase.aspose.com/buy) trang để tìm hiểu thêm về các tùy chọn cấp phép.
+
+**Aspose.Cells dành cho .NET là gì?**  
+Một thư viện mạnh mẽ cho phép bạn làm việc với các tệp Excel theo cách lập trình trong môi trường .NET.
+
+**Làm thế nào để cài đặt Aspose.Cells cho .NET?**  
+Sử dụng .NET CLI hoặc NuGet Package Manager như đã nêu chi tiết ở trên.
+
+**Tôi có thể tìm công thức bằng Aspose.Cells không?**  
+Có, bạn có thể cấu hình tùy chọn tìm kiếm để tìm các công thức cụ thể trong tệp Excel của mình.
+
+**Một số vấn đề hiệu suất phổ biến với các tập dữ liệu lớn là gì?**  
+Việc tìm kiếm trong phạm vi rộng lớn và quản lý bộ nhớ không hiệu quả có thể làm chậm thời gian xử lý.
+
+**Làm thế nào để mua giấy phép sử dụng Aspose.Cells?**  
+Ghé thăm [Mua Aspose](https://purchase.aspose.com/buy) trang để tìm hiểu thêm về các tùy chọn cấp phép.
 
 ## Tài nguyên
 - **Tài liệu:** Khám phá hướng dẫn chi tiết tại [Tài liệu Aspose](https://reference.aspose.com/cells/net/).

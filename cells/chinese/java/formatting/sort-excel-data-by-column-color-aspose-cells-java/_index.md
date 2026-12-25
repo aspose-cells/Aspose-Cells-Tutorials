@@ -150,16 +150,21 @@ workbook.save("path/to/your/output/file.xlsx");
 准备好提升你的 Excel 处理能力了吗？今天就试试这个解决方案吧！
 
 ## 常见问题解答部分
-1. **如何按不同顺序对多列进行排序？**
-   - 使用 `addKey` 该方法使用不同的参数多次定义每个排序标准。
-2. **我可以在没有许可证的情况下使用 Aspose.Cells for Java 吗？**
-   - 是的，但它在评估模式下运行，对处理的行数和单元格数量有限制。
-3. **使用 Maven/Gradle 设置 Aspose.Cells 时有哪些常见错误？**
-   - 确保您的 `pom.xml` 或者 `build.gradle` 文件具有为依赖项指定的正确版本。
-4. **如何为我的项目申请临时许可证？**
-   - 从下载临时许可证 [Aspose 网站](https://purchase.aspose.com/temporary-license/) 并使用 `setLicense` 方法如安装指南中所示。
-5. **是否可以根据其他单元格属性对数据进行排序？**
-   - 是的，Aspose.Cells 通过其多功能 API 支持按值、字体甚至自定义标准进行排序。
+
+**如何按不同顺序对多列进行排序？**  
+使用 `addKey` 该方法使用不同的参数多次定义每个排序标准。
+
+**我可以在没有许可证的情况下使用 Aspose.Cells for Java 吗？**  
+是的，但它在评估模式下运行，对处理的行数和单元格数量有限制。
+
+**使用 Maven/Gradle 设置 Aspose.Cells 时有哪些常见错误？**  
+确保您的 `pom.xml` 或者 `build.gradle` 文件具有为依赖项指定的正确版本。
+
+**如何为我的项目申请临时许可证？**  
+从下载临时许可证 [Aspose 网站](https://purchase.aspose.com/temporary-license/) 并使用 `setLicense` 方法如安装指南中所示。
+
+**是否可以根据其他单元格属性对数据进行排序？**  
+是的，Aspose.Cells 通过其多功能 API 支持按值、字体甚至自定义标准进行排序。
 
 ## 资源
 - [Aspose.Cells Java文档](https://reference.aspose.com/cells/java/)

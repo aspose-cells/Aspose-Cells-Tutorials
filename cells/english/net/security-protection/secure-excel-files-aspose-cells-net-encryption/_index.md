@@ -142,20 +142,21 @@ In this tutorial, you've learned how to secure your Excel files using strong enc
 Next, explore more features of Aspose.Cells or integrate it further into your applications for enhanced document management capabilities.
 
 ## FAQ Section (H2)
-1. **What is strong encryption?**
-   - Strong encryption refers to using complex algorithms and key lengths to secure data, making it difficult for unauthorized parties to decipher the content.
 
-2. **How do I obtain a temporary license for Aspose.Cells?**
-   - Visit [Aspose’s temporary license page](https://purchase.aspose.com/temporary-license/) to apply for a trial version with full feature access.
+**What is strong encryption?**  
+Strong encryption refers to using complex algorithms and key lengths to secure data, making it difficult for unauthorized parties to decipher the content.
 
-3. **Can I use Aspose.Cells in .NET Core projects?**
-   - Yes, Aspose.Cells is compatible with both .NET Framework and .NET Core applications.
+**How do I obtain a temporary license for Aspose.Cells?**  
+Visit [Aspose’s temporary license page](https://purchase.aspose.com/temporary-license/) to apply for a trial version with full feature access.
 
-4. **What are common errors when using encryption with Aspose.Cells?**
-   - Common issues include incorrect file paths or missing DLL references—ensure your project setup is correct.
+**Can I use Aspose.Cells in .NET Core projects?**  
+Yes, Aspose.Cells is compatible with both .NET Framework and .NET Core applications.
 
-5. **How does setting a password enhance Excel file security?**
-   - A password restricts access to the file, requiring authentication before it can be opened or modified.
+**What are common errors when using encryption with Aspose.Cells?**  
+Common issues include incorrect file paths or missing DLL references—ensure your project setup is correct.
+
+**How does setting a password enhance Excel file security?**  
+A password restricts access to the file, requiring authentication before it can be opened or modified.
 
 ## Resources
 - [Aspose.Cells Documentation](https://reference.aspose.com/cells/net/)

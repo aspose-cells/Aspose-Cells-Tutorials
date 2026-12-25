@@ -162,16 +162,21 @@ Chúng tôi đã đề cập đến cách sử dụng Aspose.Cells cho .NET đ�
 - Tích hợp Aspose.Cells vào các ứng dụng .NET lớn hơn để nâng cao chức năng.
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Cells là gì?**
-   - Aspose.Cells là một thư viện mạnh mẽ để quản lý và thao tác các tệp Excel trong các ứng dụng .NET.
-2. **Tôi có thể sử dụng Aspose.Cells trên Linux hoặc macOS không?**
-   - Có, Aspose.Cells hỗ trợ sử dụng đa nền tảng với .NET Core.
-3. **Có mất phí khi sử dụng bản dùng thử miễn phí của Aspose.Cells không?**
-   - Bản dùng thử miễn phí có đầy đủ chức năng nhưng bị giới hạn về kích thước tệp và tính năng.
-4. **Tôi phải xử lý lỗi trong tính toán công thức như thế nào?**
-   - Sử dụng các khối try-catch xung quanh logic tính toán của bạn và kiểm tra các ngoại lệ cụ thể do Aspose.Cells cung cấp.
-5. **Tôi có thể xuất sang định dạng khác ngoài Excel không?**
-   - Có, Aspose.Cells hỗ trợ xuất sang PDF, CSV, HTML, v.v.
+
+**Aspose.Cells là gì?**  
+Aspose.Cells là một thư viện mạnh mẽ để quản lý và thao tác các tệp Excel trong các ứng dụng .NET.
+
+**Tôi có thể sử dụng Aspose.Cells trên Linux hoặc macOS không?**  
+Có, Aspose.Cells hỗ trợ sử dụng đa nền tảng với .NET Core.
+
+**Có mất phí khi sử dụng bản dùng thử miễn phí của Aspose.Cells không?**  
+Bản dùng thử miễn phí có đầy đủ chức năng nhưng bị giới hạn về kích thước tệp và tính năng.
+
+**Tôi phải xử lý lỗi trong tính toán công thức như thế nào?**  
+Sử dụng các khối try-catch xung quanh logic tính toán của bạn và kiểm tra các ngoại lệ cụ thể do Aspose.Cells cung cấp.
+
+**Tôi có thể xuất sang định dạng khác ngoài Excel không?**  
+Có, Aspose.Cells hỗ trợ xuất sang PDF, CSV, HTML, v.v.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/cells/net/)

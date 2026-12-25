@@ -137,16 +137,21 @@ Agora, você já deve ter uma sólida compreensão de como usar o Aspose.Cells p
 **Chamada para ação:** Experimente implementar esta solução com seus conjuntos de dados hoje mesmo e veja a diferença que isso faz!
 
 ## Seção de perguntas frequentes
-1. **Como posso lidar com arquivos grandes do Excel sem ficar sem memória?** 
-   - Use o processamento em lote e otimize as configurações de memória do Java para gerenciar recursos de forma eficaz.
-2. **Posso excluir linhas em branco também usando Aspose.Cells?**
-   - Sim, use o `deleteBlankRows()` método semelhante a `deleteBlankColumns()` para gerenciamento de linhas.
-3. **O que devo fazer se encontrar erros durante a implementação?**
-   - Verifique dependências, caminhos de arquivo e certifique-se de que as versões corretas da biblioteca estejam sendo usadas. Consulte o [Documentação Aspose](https://reference.aspose.com/cells/java/) para orientação.
-4. **Aspose.Cells é compatível com todos os formatos do Excel?**
-   - Sim, ele suporta vários formatos, incluindo XLSX, XLS, CSV e mais.
-5. **Onde posso encontrar suporte se precisar de ajuda?**
-   - Visite o [Fóruns Aspose](https://forum.aspose.com/c/cells/9) para obter assistência da comunidade ou entre em contato diretamente com o suporte da Aspose.
+
+**Como posso lidar com arquivos grandes do Excel sem ficar sem memória?**  
+Use o processamento em lote e otimize as configurações de memória do Java para gerenciar recursos de forma eficaz.
+
+**Posso excluir linhas em branco também usando Aspose.Cells?**  
+Sim, use o `deleteBlankRows()` método semelhante a `deleteBlankColumns()` para gerenciamento de linhas.
+
+**O que devo fazer se encontrar erros durante a implementação?**  
+Verifique dependências, caminhos de arquivo e certifique-se de que as versões corretas da biblioteca estejam sendo usadas. Consulte o [Documentação Aspose](https://reference.aspose.com/cells/java/) para orientação.
+
+**Aspose.Cells é compatível com todos os formatos do Excel?**  
+Sim, ele suporta vários formatos, incluindo XLSX, XLS, CSV e mais.
+
+**Onde posso encontrar suporte se precisar de ajuda?**  
+Visite o [Fóruns Aspose](https://forum.aspose.com/c/cells/9) para obter assistência da comunidade ou entre em contato diretamente com o suporte da Aspose.
 
 ## Recursos
 - **Documentação:** Explore guias detalhados em [Documentação do Aspose.Cells](https://reference.aspose.com/cells/java/)

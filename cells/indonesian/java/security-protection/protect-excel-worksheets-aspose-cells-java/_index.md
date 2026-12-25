@@ -177,16 +177,20 @@ Dalam tutorial ini, kami mengeksplorasi bagaimana Aspose.Cells untuk Java dapat 
 
 ## GYIK szekció
 
-1. **Bagaimana cara mengubah versi Aspose.Cells di Maven?**
-   - Perbarui `<version>` tag di kamu `pom.xml`.
-2. **Bisakah saya membatasi hanya operasi tertentu pada lembar kerja?**
-   - Ya, Aspose.Cells memungkinkan Anda menyesuaikan izin untuk setiap operasi.
-3. **Apa yang harus saya lakukan jika pengaturan perlindungan tidak diterapkan seperti yang diharapkan?**
-   - Pastikan semua metode proteksi dipanggil sebelum menyimpan buku kerja dan verifikasi jalur berkas.
-4. **Apakah ada batasan dalam menggunakan Aspose.Cells dengan Java?**
-   - Meski tangguh, pastikan sistem Anda memenuhi persyaratan memori untuk file besar.
-5. **Bagaimana saya bisa mendapatkan dukungan jika saya mengalami masalah?**
-   - Látogatás [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9) közösségi és szakértői segítségért.
+**Bagaimana cara mengubah versi Aspose.Cells di Maven?**  
+Perbarui `<version>` tag di kamu `pom.xml`.
+
+**Bisakah saya membatasi hanya operasi tertentu pada lembar kerja?**  
+Ya, Aspose.Cells memungkinkan Anda menyesuaikan izin untuk setiap operasi.
+
+**Apa yang harus saya lakukan jika pengaturan perlindungan tidak diterapkan seperti yang diharapkan?**  
+Pastikan semua metode proteksi dipanggil sebelum menyimpan buku kerja dan verifikasi jalur berkas.
+
+**Apakah ada batasan dalam menggunakan Aspose.Cells dengan Java?**  
+Meski tangguh, pastikan sistem Anda memenuhi persyaratan memori untuk file besar.
+
+**Bagaimana saya bisa mendapatkan dukungan jika saya mengalami masalah?**  
+Látogatás [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9) közösségi és szakértői segítségért.
 
 ## Erőforrás
 - **Dokumentáció**: [Dokumentasi Java Aspose.Cells](https://reference.aspose.com/cells/java/)

@@ -186,16 +186,20 @@ Bu eğitimde, Aspose.Cells for Java kullanarak Excel dosyalarını etkili bir ş
 
 ## SSS Bölümü
 
-1. **Birden fazla pivot tabloyu aynı anda biçimlendirebilir miyim?**
-   - Evet, çalışma sayfasındaki tüm pivot tabloları yineleyin ve gerektiği gibi stiller uygulayın.
-2. **Büyük çalışma kitaplarını performans sorunları yaşamadan nasıl yönetebilirim?**
-   - Verileri daha küçük segmentlerde işleyerek veya bellek ayak izini azaltmak için akış gibi özellikleri kullanarak optimize edin.
-3. **Arka plan renklerinin yanı sıra yazı tiplerini de özelleştirmek mümkün mü?**
-   - Kesinlikle, Aspose.Cells yazı tipleri, kenarlıklar ve daha fazlası dahil olmak üzere kapsamlı bir stil oluşturmanıza olanak tanır.
-4. **Çalışma sayfasının adı özel karakterler içeriyorsa ne olur?**
-   - Uygun dize kaçış veya kodlama tekniklerini kullanarak kodunuzun bu tür durumları doğru şekilde ele aldığından emin olun.
-5. **Değişiklikleri uyguladıktan sonra pivot tabloyu orijinal stiline geri döndürebilir miyim?**
-   - Stilleri geri almak, değişiklik yapmadan önce orijinal durumu depolamayı ve gerektiğinde geri yüklemeyi gerektirir.
+**Birden fazla pivot tabloyu aynı anda biçimlendirebilir miyim?**  
+Evet, çalışma sayfasındaki tüm pivot tabloları yineleyin ve gerektiği gibi stiller uygulayın.
+
+**Büyük çalışma kitaplarını performans sorunları yaşamadan nasıl yönetebilirim?**  
+Verileri daha küçük segmentlerde işleyerek veya bellek ayak izini azaltmak için akış gibi özellikleri kullanarak optimize edin.
+
+**Arka plan renklerinin yanı sıra yazı tiplerini de özelleştirmek mümkün mü?**  
+Kesinlikle, Aspose.Cells yazı tipleri, kenarlıklar ve daha fazlası dahil olmak üzere kapsamlı bir stil oluşturmanıza olanak tanır.
+
+**Çalışma sayfasının adı özel karakterler içeriyorsa ne olur?**  
+Uygun dize kaçış veya kodlama tekniklerini kullanarak kodunuzun bu tür durumları doğru şekilde ele aldığından emin olun.
+
+**Değişiklikleri uyguladıktan sonra pivot tabloyu orijinal stiline geri döndürebilir miyim?**  
+Stilleri geri almak, değişiklik yapmadan önce orijinal durumu depolamayı ve gerektiğinde geri yüklemeyi gerektirir.
 
 ## Kaynaklar
 - [Aspose.Cells Java Belgeleri](https://reference.aspose.com/cells/java/)

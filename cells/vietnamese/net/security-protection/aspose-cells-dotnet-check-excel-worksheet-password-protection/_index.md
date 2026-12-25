@@ -131,20 +131,20 @@ Sẵn sàng bắt đầu chưa? Hãy thử triển khai giải pháp này vào d
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Cells for .NET được sử dụng để làm gì?** 
-   Aspose.Cells for .NET là một thư viện được thiết kế để thao tác với tệp Excel, bao gồm đọc, viết và sửa đổi bảng tính theo chương trình.
+**Aspose.Cells for .NET được sử dụng để làm gì?**  
+Aspose.Cells for .NET là một thư viện được thiết kế để thao tác với tệp Excel, bao gồm đọc, viết và sửa đổi bảng tính theo chương trình.
 
-2. **Làm thế nào để kiểm tra xem toàn bộ bảng tính có được bảo vệ bằng mật khẩu hay không?**
-   Bạn có thể sử dụng `Workbook.Settings.Password` để kiểm tra xem sổ làm việc có được đặt mật khẩu hay không.
+**Làm thế nào để kiểm tra xem toàn bộ bảng tính có được bảo vệ bằng mật khẩu hay không?**  
+Bạn có thể sử dụng `Workbook.Settings.Password` để kiểm tra xem sổ làm việc có được đặt mật khẩu hay không.
 
-3. **Aspose.Cells có thể xử lý các tệp Excel lớn một cách hiệu quả không?**
-   Có, nó hỗ trợ xử lý các tệp lớn với các kỹ thuật hiệu suất được tối ưu hóa.
+**Aspose.Cells có thể xử lý các tệp Excel lớn một cách hiệu quả không?**  
+Có, nó hỗ trợ xử lý các tệp lớn với các kỹ thuật hiệu suất được tối ưu hóa.
 
-4. **Có hỗ trợ cho các phiên bản .NET khác nhau không?**
-   Aspose.Cells tương thích với nhiều nền tảng .NET bao gồm .NET Core và .NET Framework.
+**Có hỗ trợ cho các phiên bản .NET khác nhau không?**  
+Aspose.Cells tương thích với nhiều nền tảng .NET bao gồm .NET Core và .NET Framework.
 
-5. **Tôi có thể tìm thêm ví dụ về cách sử dụng Aspose.Cells ở đâu?**
-   Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/cells/net/) để khám phá thêm các tính năng và trường hợp sử dụng.
+**Tôi có thể tìm thêm ví dụ về cách sử dụng Aspose.Cells ở đâu?**  
+Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/cells/net/) để khám phá thêm các tính năng và trường hợp sử dụng.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Aspose.Cells cho .NET](https://reference.aspose.com/cells/net/)

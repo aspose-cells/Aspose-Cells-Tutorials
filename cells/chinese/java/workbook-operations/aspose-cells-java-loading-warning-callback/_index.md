@@ -120,16 +120,21 @@ book.save(outDir + "/outputDuplicateDefinedName.xlsx");
 - 探索 Aspose.Cells 的其他功能，如格式化或图表操作。
 
 ## 常见问题解答部分
-1. **Aspose.Cells 中的警告回调是什么？**
-   - 它是一种捕获和处理在加载 Excel 文件期间发生的警告的机制。
-2. **我可以立即使用 Aspose.Cells for Java 而不购买许可证吗？**
-   - 是的，您可以先免费试用。
-3. **如何在我的项目中设置加载选项？**
-   - 使用 `LoadOptions` 并在加载工作簿之前设置所需的配置。
-4. **警告回调捕获哪些常见警告？**
-   - 重复定义的名称、不正确的数据格式等。
-5. **Aspose.Cells 是否与所有 Java IDE 兼容？**
-   - 是的，它与大多数流行的 Java 开发环境（如 IntelliJ IDEA 和 Eclipse）无缝集成。
+
+**Aspose.Cells 中的警告回调是什么？**  
+它是一种捕获和处理在加载 Excel 文件期间发生的警告的机制。
+
+**我可以立即使用 Aspose.Cells for Java 而不购买许可证吗？**  
+是的，您可以先免费试用。
+
+**如何在我的项目中设置加载选项？**  
+使用 `LoadOptions` 并在加载工作簿之前设置所需的配置。
+
+**警告回调捕获哪些常见警告？**  
+重复定义的名称、不正确的数据格式等。
+
+**Aspose.Cells 是否与所有 Java IDE 兼容？**  
+是的，它与大多数流行的 Java 开发环境（如 IntelliJ IDEA 和 Eclipse）无缝集成。
 
 ## 资源
 - **文档**： [Aspose.Cells for Java参考](https://reference.aspose.com/cells/java/)

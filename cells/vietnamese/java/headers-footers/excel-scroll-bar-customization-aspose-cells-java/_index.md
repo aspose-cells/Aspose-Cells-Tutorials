@@ -143,16 +143,21 @@ Bằng cách tận dụng Aspose.Cells for Java, bạn có thể dễ dàng tùy
 - Tham gia [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9) để được hỗ trợ và cập nhật cộng đồng
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để thiết lập Aspose.Cells trong dự án Java của tôi?**
-   - Sử dụng các phụ thuộc Maven hoặc Gradle để thêm Aspose.Cells, đảm bảo `pom.xml` hoặc `build.gradle` được cập nhật cho phù hợp.
-2. **Tôi có thể sử dụng tính năng này với các phiên bản tệp Excel khác (ví dụ: .xlsx) không?**
-   - Có, Aspose.Cells hỗ trợ nhiều định dạng tệp bao gồm `.xls` Và `.xlsx`.
-3. **Nếu thanh cuộn không ẩn như mong đợi thì sao?**
-   - Kiểm tra đường dẫn sổ làm việc, đảm bảo các phụ thuộc được cấu hình chính xác và tham khảo tài liệu Aspose để khắc phục sự cố.
-4. **Sử dụng Aspose.Cells có mất phí không?**
-   - Có bản dùng thử miễn phí; bạn cũng có thể lấy giấy phép tạm thời hoặc mua quyền truy cập đầy đủ tùy theo nhu cầu của mình.
-5. **Làm thế nào để tích hợp những cài đặt này vào ứng dụng Java hiện tại của tôi?**
-   - Kết hợp mã mẫu được cung cấp, điều chỉnh đường dẫn tệp và cài đặt theo yêu cầu để tích hợp liền mạch.
+
+**Làm thế nào để thiết lập Aspose.Cells trong dự án Java của tôi?**  
+Sử dụng các phụ thuộc Maven hoặc Gradle để thêm Aspose.Cells, đảm bảo `pom.xml` hoặc `build.gradle` được cập nhật cho phù hợp.
+
+**Tôi có thể sử dụng tính năng này với các phiên bản tệp Excel khác (ví dụ: .xlsx) không?**  
+Có, Aspose.Cells hỗ trợ nhiều định dạng tệp bao gồm `.xls` Và `.xlsx`.
+
+**Nếu thanh cuộn không ẩn như mong đợi thì sao?**  
+Kiểm tra đường dẫn sổ làm việc, đảm bảo các phụ thuộc được cấu hình chính xác và tham khảo tài liệu Aspose để khắc phục sự cố.
+
+**Sử dụng Aspose.Cells có mất phí không?**  
+Có bản dùng thử miễn phí; bạn cũng có thể lấy giấy phép tạm thời hoặc mua quyền truy cập đầy đủ tùy theo nhu cầu của mình.
+
+**Làm thế nào để tích hợp những cài đặt này vào ứng dụng Java hiện tại của tôi?**  
+Kết hợp mã mẫu được cung cấp, điều chỉnh đường dẫn tệp và cài đặt theo yêu cầu để tích hợp liền mạch.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/java/)

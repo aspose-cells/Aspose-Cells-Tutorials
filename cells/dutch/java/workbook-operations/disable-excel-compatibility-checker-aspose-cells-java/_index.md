@@ -109,16 +109,21 @@ Door deze handleiding te volgen, hebt u geleerd hoe u de compatibiliteitscontrol
 - Integreer Aspose.Cells in een groter Java-project om Excel-bewerkingen te automatiseren.
 
 ## FAQ-sectie
-1. **Wat is de compatibiliteitscontrole in Excel?**
-   - Hiermee worden gebruikers gewaarschuwd voor mogelijke problemen wanneer een Excel-bestand dat in nieuwere versies is gemaakt, in oudere versies wordt geopend.
-2. **Welk effect heeft het uitschakelen ervan op mijn bestanden?**
-   - Als u deze optie uitschakelt, worden er geen waarschuwingen weergegeven, maar worden niet-ondersteunde functies niet verwijderd. Deze kunnen fouten veroorzaken als u ze gebruikt.
-3. **Kan ik andere Aspose.Cells-functies nog steeds gebruiken nadat ik de compatibiliteitscontrole heb uitgeschakeld?**
-   - Ja, deze instelling heeft alleen invloed op compatibiliteitscontroles en niet op de toegang tot andere functies.
-4. **Is er sprake van prestatieverschil als de compatibiliteitscontrole is uitgeschakeld?**
-   - Als u deze optie uitschakelt, worden de prestaties mogelijk iets beter doordat extra controles tijdens het opslaan/laden van bestanden worden overgeslagen.
-5. **Heb ik een licentie nodig voor alle Aspose.Cells-functionaliteiten?**
-   - Om geavanceerde functies zonder beperkingen te gebruiken, hebt u een tijdelijke of volledige licentie nodig.
+
+**Wat is de compatibiliteitscontrole in Excel?**  
+Hiermee worden gebruikers gewaarschuwd voor mogelijke problemen wanneer een Excel-bestand dat in nieuwere versies is gemaakt, in oudere versies wordt geopend.
+
+**Welk effect heeft het uitschakelen ervan op mijn bestanden?**  
+Als u deze optie uitschakelt, worden er geen waarschuwingen weergegeven, maar worden niet-ondersteunde functies niet verwijderd. Deze kunnen fouten veroorzaken als u ze gebruikt.
+
+**Kan ik andere Aspose.Cells-functies nog steeds gebruiken nadat ik de compatibiliteitscontrole heb uitgeschakeld?**  
+Ja, deze instelling heeft alleen invloed op compatibiliteitscontroles en niet op de toegang tot andere functies.
+
+**Is er sprake van prestatieverschil als de compatibiliteitscontrole is uitgeschakeld?**  
+Als u deze optie uitschakelt, worden de prestaties mogelijk iets beter doordat extra controles tijdens het opslaan/laden van bestanden worden overgeslagen.
+
+**Heb ik een licentie nodig voor alle Aspose.Cells-functionaliteiten?**  
+Om geavanceerde functies zonder beperkingen te gebruiken, hebt u een tijdelijke of volledige licentie nodig.
 
 ## Bronnen
 - [Aspose.Cells Java-documentatie](https://reference.aspose.com/cells/java/)

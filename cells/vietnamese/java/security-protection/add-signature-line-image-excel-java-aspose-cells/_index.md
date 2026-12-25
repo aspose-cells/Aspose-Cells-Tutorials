@@ -153,16 +153,21 @@ Trong hướng dẫn này, chúng tôi đã khám phá cách thêm dòng chữ k
 Chúng tôi khuyến khích bạn thử triển khai các giải pháp này và xem chúng có thể hợp lý hóa quy trình làm việc của bạn như thế nào. Để được hỗ trợ thêm, hãy liên hệ với cộng đồng Aspose hoặc kiểm tra tài liệu toàn diện của họ.
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để thiết lập giấy phép tạm thời để thử nghiệm?**
-   - Thăm nom [Giấy phép tạm thời Aspose](https://purchase.aspose.com/temporary-license/) và làm theo hướng dẫn được cung cấp.
-2. **Tôi có thể thêm nhiều dòng chữ ký vào một hình ảnh không?**
-   - Hiện tại, Aspose.Cells hỗ trợ thêm một dòng chữ ký duy nhất cho mỗi đối tượng hình ảnh.
-3. **Aspose.Cells hỗ trợ những định dạng tệp nào?**
-   - Nó hỗ trợ nhiều định dạng Excel khác nhau bao gồm XLSX, XLSM và CSV.
-4. **Có thể chỉnh sửa hình ảnh hiện có trong Excel không?**
-   - Có, bạn có thể chỉnh sửa hình ảnh bằng cách sử dụng `getPictures()` phương pháp sau khi truy cập chúng.
-5. **Tôi có thể tìm tài liệu API chi tiết cho Aspose.Cells ở đâu?**
-   - Thăm nom [Tài liệu Aspose](https://reference.aspose.com/cells/java/) để có hướng dẫn và tài liệu tham khảo toàn diện.
+
+**Làm thế nào để thiết lập giấy phép tạm thời để thử nghiệm?**  
+Thăm nom [Giấy phép tạm thời Aspose](https://purchase.aspose.com/temporary-license/) và làm theo hướng dẫn được cung cấp.
+
+**Tôi có thể thêm nhiều dòng chữ ký vào một hình ảnh không?**  
+Hiện tại, Aspose.Cells hỗ trợ thêm một dòng chữ ký duy nhất cho mỗi đối tượng hình ảnh.
+
+**Aspose.Cells hỗ trợ những định dạng tệp nào?**  
+Nó hỗ trợ nhiều định dạng Excel khác nhau bao gồm XLSX, XLSM và CSV.
+
+**Có thể chỉnh sửa hình ảnh hiện có trong Excel không?**  
+Có, bạn có thể chỉnh sửa hình ảnh bằng cách sử dụng `getPictures()` phương pháp sau khi truy cập chúng.
+
+**Tôi có thể tìm tài liệu API chi tiết cho Aspose.Cells ở đâu?**  
+Thăm nom [Tài liệu Aspose](https://reference.aspose.com/cells/java/) để có hướng dẫn và tài liệu tham khảo toàn diện.
 
 ## Tài nguyên
 - **Tài liệu:** Khám phá hướng dẫn chi tiết tại [Tham khảo Aspose](https://reference.aspose.com/cells/java/).

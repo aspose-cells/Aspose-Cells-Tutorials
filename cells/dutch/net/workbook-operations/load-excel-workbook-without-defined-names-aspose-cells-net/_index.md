@@ -145,16 +145,20 @@ Door deze handleiding te volgen, hebt u geleerd hoe u een Excel-werkmap zonder v
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Cells voor .NET?**
-   - Een krachtige bibliotheek voor het programmatisch beheren van Excel-bestanden.
-2. **Hoe sluit ik benoemde bereiken uit bij het laden van een Excel-bestand?**
-   - Gebruik `LoadFilter` met `DefinedNames` ingesteld op false.
-3. **Kan ik Aspose.Cells gebruiken in een commercieel project?**
-   - Ja, maar voor productiegebruik hebt u een geldige licentie nodig.
-4. **Wat zijn de voordelen van het uitsluiten van gedefinieerde namen uit werkmappen?**
-   - Vermindert potentiële conflicten en stroomlijnt gegevensverwerkingstaken.
-5. **Hoe optimaliseer ik de prestaties bij het laden van grote Excel-bestanden?**
-   - Gebruik specifieke laadopties om de geladen gegevens te beperken en bronnen efficiënt te beheren.
+**Wat is Aspose.Cells voor .NET?**  
+Een krachtige bibliotheek voor het programmatisch beheren van Excel-bestanden.
+
+**Hoe sluit ik benoemde bereiken uit bij het laden van een Excel-bestand?**  
+Gebruik `LoadFilter` met `DefinedNames` ingesteld op false.
+
+**Kan ik Aspose.Cells gebruiken in een commercieel project?**  
+Ja, maar voor productiegebruik hebt u een geldige licentie nodig.
+
+**Wat zijn de voordelen van het uitsluiten van gedefinieerde namen uit werkmappen?**  
+Vermindert potentiële conflicten en stroomlijnt gegevensverwerkingstaken.
+
+**Hoe optimaliseer ik de prestaties bij het laden van grote Excel-bestanden?**  
+Gebruik specifieke laadopties om de geladen gegevens te beperken en bronnen efficiënt te beheren.
 
 ## Bronnen
 

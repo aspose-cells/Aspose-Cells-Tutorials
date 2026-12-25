@@ -146,20 +146,20 @@ Dzięki temu przewodnikowi nauczyłeś się, jak czytać pliki XML i dostosowywa
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Cells?**
-   - Biblioteka .NET do pracy z plikami Excela, oferująca funkcje takie jak programowe odczytywanie, zapisywanie i dostosowywanie dokumentów Excela.
+**Czym jest Aspose.Cells?**  
+Biblioteka .NET do pracy z plikami Excela, oferująca funkcje takie jak programowe odczytywanie, zapisywanie i dostosowywanie dokumentów Excela.
 
-2. **Jak rozpocząć bezpłatny okres próbny Aspose.Cells?**
-   - Pobierz [bezpłatny okres próbny](https://releases.aspose.com/cells/net/) na oficjalnej stronie internetowej, aby zapoznać się z jego funkcjonalnościami przed zakupem.
+**Jak rozpocząć bezpłatny okres próbny Aspose.Cells?**  
+Pobierz [bezpłatny okres próbny](https://releases.aspose.com/cells/net/) na oficjalnej stronie internetowej, aby zapoznać się z jego funkcjonalnościami przed zakupem.
 
-3. **Czy mogę dostosować inne części programu Excel oprócz wstążki?**
-   - Tak, Aspose.Cells pozwala na manipulowanie różnymi aspektami plików Excel, w tym formatowaniem komórek i przetwarzaniem danych.
+**Czy mogę dostosować inne części programu Excel oprócz wstążki?**  
+Tak, Aspose.Cells pozwala na manipulowanie różnymi aspektami plików Excel, w tym formatowaniem komórek i przetwarzaniem danych.
 
-4. **Czy można zautomatyzować ten proces dla wielu skoroszytów?**
-   - Oczywiście! Używaj pętli lub technik przetwarzania wsadowego w swoim kodzie, aby skutecznie stosować dostosowania XML w wielu plikach Excela.
+**Czy można zautomatyzować ten proces dla wielu skoroszytów?**  
+Oczywiście! Używaj pętli lub technik przetwarzania wsadowego w swoim kodzie, aby skutecznie stosować dostosowania XML w wielu plikach Excela.
 
-5. **Co powinienem zrobić, jeśli mój plik XML nie jest prawidłowo stosowany?**
-   - Sprawdź dwukrotnie strukturę XML i upewnij się, że ścieżki są poprawne. Zobacz Aspose.Cells [fora wsparcia](https://forum.aspose.com/c/cells/9) w celu uzyskania pomocy w konkretnych sprawach.
+**Co powinienem zrobić, jeśli mój plik XML nie jest prawidłowo stosowany?**  
+Sprawdź dwukrotnie strukturę XML i upewnij się, że ścieżki są poprawne. Zobacz Aspose.Cells [fora wsparcia](https://forum.aspose.com/c/cells/9) w celu uzyskania pomocy w konkretnych sprawach.
 
 ## Zasoby
 

@@ -146,16 +146,21 @@ Efektywna konfiguracja katalogów źródłowych i wyjściowych może usprawnić 
 Opanowując ładowanie plików tekstowych za pomocą niestandardowych separatorów i kodowań w Aspose.Cells dla .NET, możesz znacznie zwiększyć swoje możliwości przetwarzania danych. Poznaj je dalej, integrując te techniki z większymi przepływami pracy lub łącząc je z innymi bibliotekami Aspose, aby uzyskać kompleksowe rozwiązania do manipulacji plikami. Jesteś gotowy pójść o krok dalej? Zanurz się w naszych zasobach poniżej!
 
 ## Sekcja FAQ
-1. **Jak radzić sobie z różnymi separatorami w tym samym zestawie danych?**
-   - Użyj dynamicznej logiki analizy składniowej, aby wykryć i zastosować odpowiedni separator, jeśli to konieczne.
-2. **Co zrobić, jeśli moje pliki tekstowe nie są kodowane prawidłowo?**
-   - Sprawdź dokładnie oryginalne kodowanie pliku i upewnij się, że jest zgodne ze wskazanym kodowaniem. `Encoding` parametr.
-3. **Czy Aspose.Cells może wydajnie obsługiwać bardzo duże pliki CSV?**
-   - Tak, przy odpowiednim zarządzaniu pamięcią i opcjach przesyłania strumieniowego można efektywnie przetwarzać rozległe zbiory danych.
-4. **Czy istnieje sposób na zautomatyzowanie konfiguracji ścieżek katalogów na potrzeby przetwarzania wsadowego?**
-   - Wykorzystaj pliki konfiguracyjne i zmienne środowiskowe w celu usprawnienia konfiguracji ścieżek dla operacji na wielu plikach.
-5. **Jakie są wymagania systemowe dla korzystania z Aspose.Cells w systemie Linux?**
-   - Upewnij się, że środowisko .NET Core jest zainstalowane i zgodne z wersją dystrybucji.
+
+**Jak radzić sobie z różnymi separatorami w tym samym zestawie danych?**  
+Użyj dynamicznej logiki analizy składniowej, aby wykryć i zastosować odpowiedni separator, jeśli to konieczne.
+
+**Co zrobić, jeśli moje pliki tekstowe nie są kodowane prawidłowo?**  
+Sprawdź dokładnie oryginalne kodowanie pliku i upewnij się, że jest zgodne ze wskazanym kodowaniem. `Encoding` parametr.
+
+**Czy Aspose.Cells może wydajnie obsługiwać bardzo duże pliki CSV?**  
+Tak, przy odpowiednim zarządzaniu pamięcią i opcjach przesyłania strumieniowego można efektywnie przetwarzać rozległe zbiory danych.
+
+**Czy istnieje sposób na zautomatyzowanie konfiguracji ścieżek katalogów na potrzeby przetwarzania wsadowego?**  
+Wykorzystaj pliki konfiguracyjne i zmienne środowiskowe w celu usprawnienia konfiguracji ścieżek dla operacji na wielu plikach.
+
+**Jakie są wymagania systemowe dla korzystania z Aspose.Cells w systemie Linux?**  
+Upewnij się, że środowisko .NET Core jest zainstalowane i zgodne z wersją dystrybucji.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/)

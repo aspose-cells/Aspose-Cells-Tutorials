@@ -162,20 +162,21 @@ Teraz wiesz, jak dodawać niestandardowe etykiety do punktów danych w serii wyk
 Spróbuj zastosować to rozwiązanie w swoich projektach i poeksperymentuj z różnymi typami wykresów i konfiguracjami!
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.Cells dla .NET?**  
-   Jest to biblioteka umożliwiająca programistom programistyczną pracę z plikami Excela, oferująca funkcje takie jak czytanie, pisanie i modyfikowanie arkuszy kalkulacyjnych.
 
-2. **Czy mogę dodawać etykiety do wszystkich typów wykresów w Aspose.Cells?**  
-   Tak, możesz dostosowywać etykiety punktów danych na różnych typach wykresów, w tym na wykresach słupkowych, liniowych, kołowych i punktowych.
+**Czym jest Aspose.Cells dla .NET?**  
+Jest to biblioteka umożliwiająca programistom programistyczną pracę z plikami Excela, oferująca funkcje takie jak czytanie, pisanie i modyfikowanie arkuszy kalkulacyjnych.
 
-3. **Jak radzić sobie z dużymi zbiorami danych podczas dodawania niestandardowych etykiet?**  
-   Zoptymalizuj wydajność dzięki efektywnemu przetwarzaniu danych i wykorzystaniu funkcji Aspose.Cells przeznaczonych do obsługi dużych plików.
+**Czy mogę dodawać etykiety do wszystkich typów wykresów w Aspose.Cells?**  
+Tak, możesz dostosowywać etykiety punktów danych na różnych typach wykresów, w tym na wykresach słupkowych, liniowych, kołowych i punktowych.
 
-4. **Czy liczba niestandardowych etykiet, które mogę dodać, jest ograniczona?**  
-   Nie ma tu wyraźnych ograniczeń, ale należy pamiętać o ograniczeniach dotyczących wierszy i komórek w programie Excel, pracując z dużymi zbiorami danych.
+**Jak radzić sobie z dużymi zbiorami danych podczas dodawania niestandardowych etykiet?**  
+Zoptymalizuj wydajność dzięki efektywnemu przetwarzaniu danych i wykorzystaniu funkcji Aspose.Cells przeznaczonych do obsługi dużych plików.
 
-5. **Czy mogę zmienić formatowanie etykiet w Aspose.Cells?**  
-   Tak, Aspose.Cells oferuje opcje modyfikowania czcionek, kolorów i pozycji etykiet, aby dopasować je do własnych potrzeb stylistycznych.
+**Czy liczba niestandardowych etykiet, które mogę dodać, jest ograniczona?**  
+Nie ma tu wyraźnych ograniczeń, ale należy pamiętać o ograniczeniach dotyczących wierszy i komórek w programie Excel, pracując z dużymi zbiorami danych.
+
+**Czy mogę zmienić formatowanie etykiet w Aspose.Cells?**  
+Tak, Aspose.Cells oferuje opcje modyfikowania czcionek, kolorów i pozycji etykiet, aby dopasować je do własnych potrzeb stylistycznych.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/cells/net/)

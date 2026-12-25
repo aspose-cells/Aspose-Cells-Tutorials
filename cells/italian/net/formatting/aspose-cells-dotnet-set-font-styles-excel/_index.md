@@ -144,20 +144,20 @@ Pronti a migliorare i vostri file Excel? Iniziate a sperimentare con Aspose.Cell
 
 ## Sezione FAQ
 
-1. **A cosa serve Aspose.Cells per .NET?**
-   - Si tratta di una libreria progettata per creare, modificare e convertire fogli di calcolo Excel a livello di programmazione.
+**A cosa serve Aspose.Cells per .NET?**  
+Si tratta di una libreria progettata per creare, modificare e convertire fogli di calcolo Excel a livello di programmazione.
 
-2. **Posso cambiare uno stile di carattere diverso dal grassetto?**
-   - Sì! Puoi modificare vari aspetti come colore, dimensione e corsivo utilizzando metodi simili.
+**Posso cambiare uno stile di carattere diverso dal grassetto?**  
+Sì! Puoi modificare vari aspetti come colore, dimensione e corsivo utilizzando metodi simili.
 
-3. **Come faccio ad applicare più stili a celle diverse contemporaneamente?**
-   - Esegui un ciclo nell'intervallo di celle desiderato e applica le impostazioni di stile singolarmente o in blocco.
+**Come faccio ad applicare più stili a celle diverse contemporaneamente?**  
+Esegui un ciclo nell'intervallo di celle desiderato e applica le impostazioni di stile singolarmente o in blocco.
 
-4. **Aspose.Cells è compatibile con tutte le versioni di Excel?**
-   - Supporta un'ampia gamma, da Excel 97/2000 ai formati più recenti come XLSX.
+**Aspose.Cells è compatibile con tutte le versioni di Excel?**  
+Supporta un'ampia gamma, da Excel 97/2000 ai formati più recenti come XLSX.
 
-5. **Dove posso trovare altre risorse su Aspose.Cells per .NET?**
-   - Dai un'occhiata al [documentazione ufficiale](https://reference.aspose.com/cells/net/) e forum della comunità per guide dettagliate e supporto.
+**Dove posso trovare altre risorse su Aspose.Cells per .NET?**  
+Dai un'occhiata al [documentazione ufficiale](https://reference.aspose.com/cells/net/) e forum della comunità per guide dettagliate e supporto.
 
 ## Risorse
 - **Documentazione**: Guida completa all'utilizzo delle funzionalità di Aspose.Cells. [Visita qui](https://reference.aspose.com/cells/net/)

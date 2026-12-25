@@ -121,16 +121,21 @@ Ora hai imparato come rilevare i valori delle celle con un apice singolo come pr
 **Chiamata all'azione:** Prova a implementare questa soluzione nel tuo prossimo progetto per gestire senza problemi i valori delle celle con prefisso!
 
 ## Sezione FAQ
-1. **Che cos'è un prefisso costituito da virgolette singole?**
-   - Una virgoletta singola all'inizio del testo in Excel impedisce che venga riconosciuto come formula.
-2. **In che modo Aspose.Cells rileva questi prefissi?**
-   - Utilizza il `QuotePrefix` proprietà all'interno dello stile della cella per identificare i valori con prefisso.
-3. **Posso usare questo metodo per i dati numerici?**
-   - Sebbene sia possibile verificarlo, in genere le virgolette singole vengono utilizzate con il testo per impedire a Excel di interpretarlo come una formula.
-4. **Cosa succede se la mia versione di Aspose.Cells è obsoleta?**
-   - Controlla gli aggiornamenti tramite NuGet e assicurati che siano compatibili con la configurazione del tuo progetto.
-5. **Dove posso trovare altri esempi?**
-   - Visita [Documentazione di Aspose](https://reference.aspose.com/cells/net/) per guide e tutorial completi.
+
+**Che cos'è un prefisso costituito da virgolette singole?**  
+Una virgoletta singola all'inizio del testo in Excel impedisce che venga riconosciuto come formula.
+
+**In che modo Aspose.Cells rileva questi prefissi?**  
+Utilizza il `QuotePrefix` proprietà all'interno dello stile della cella per identificare i valori con prefisso.
+
+**Posso usare questo metodo per i dati numerici?**  
+Sebbene sia possibile verificarlo, in genere le virgolette singole vengono utilizzate con il testo per impedire a Excel di interpretarlo come una formula.
+
+**Cosa succede se la mia versione di Aspose.Cells è obsoleta?**  
+Controlla gli aggiornamenti tramite NuGet e assicurati che siano compatibili con la configurazione del tuo progetto.
+
+**Dove posso trovare altri esempi?**  
+Visita [Documentazione di Aspose](https://reference.aspose.com/cells/net/) per guide e tutorial completi.
 
 ## Risorse
 - [Documentazione](https://reference.aspose.com/cells/net/)

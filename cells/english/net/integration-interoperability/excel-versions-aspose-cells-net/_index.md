@@ -153,16 +153,21 @@ You've learned how to efficiently retrieve version information from Excel files 
 Ready to take the next step? Implement this solution in your projects and explore [Aspose Documentation](https://reference.aspose.com/cells/net/).
 
 ## FAQ Section
-1. **What formats does Aspose.Cells support for version retrieval?**
-   - Both XLS and XLSX formats.
-2. **Can I use this feature in a web application?**
-   - Yes, it can be integrated into ASP.NET applications to manage Excel files online.
-3. **Do I need a license for production use?**
-   - A valid license is required for full functionality in production environments.
-4. **What if the version information is missing from an Excel file?**
-   - `BuiltInDocumentProperties.Version` might return null or default values.
-5. **How can I handle different locales in version strings?**
-   - Use .NET's globalization features to format and interpret version numbers appropriately.
+
+**What formats does Aspose.Cells support for version retrieval?**  
+Both XLS and XLSX formats.
+
+**Can I use this feature in a web application?**  
+Yes, it can be integrated into ASP.NET applications to manage Excel files online.
+
+**Do I need a license for production use?**  
+A valid license is required for full functionality in production environments.
+
+**What if the version information is missing from an Excel file?**  
+`BuiltInDocumentProperties.Version` might return null or default values.
+
+**How can I handle different locales in version strings?**  
+Use .NET's globalization features to format and interpret version numbers appropriately.
 
 ## Resources
 - [Aspose.Cells Documentation](https://reference.aspose.com/cells/net/)

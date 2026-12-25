@@ -153,16 +153,21 @@ Dans ce tutoriel, nous avons découvert comment ajouter une ligne de signature �
 Nous vous encourageons à tester ces solutions et à découvrir comment elles peuvent optimiser vos flux de travail. Pour obtenir de l'aide, n'hésitez pas à contacter la communauté Aspose ou à consulter leur documentation complète.
 
 ## Section FAQ
-1. **Comment configurer une licence temporaire pour les tests ?**
-   - Visite [Licence temporaire Aspose](https://purchase.aspose.com/temporary-license/) et suivez les instructions fournies.
-2. **Puis-je ajouter plusieurs lignes de signature à une image ?**
-   - Actuellement, Aspose.Cells prend en charge l’ajout d’une seule ligne de signature par objet image.
-3. **Quels formats de fichiers Aspose.Cells prend-il en charge ?**
-   - Il prend en charge divers formats Excel, notamment XLSX, XLSM et CSV.
-4. **Est-il possible de manipuler des images existantes dans Excel ?**
-   - Oui, vous pouvez modifier les images en utilisant le `getPictures()` méthode après y avoir accédé.
-5. **Où puis-je trouver une documentation API détaillée pour Aspose.Cells ?**
-   - Visite [Documentation Aspose](https://reference.aspose.com/cells/java/) pour des guides et des références complets.
+
+**Comment configurer une licence temporaire pour les tests ?**  
+Visite [Licence temporaire Aspose](https://purchase.aspose.com/temporary-license/) et suivez les instructions fournies.
+
+**Puis-je ajouter plusieurs lignes de signature à une image ?**  
+Actuellement, Aspose.Cells prend en charge l’ajout d’une seule ligne de signature par objet image.
+
+**Quels formats de fichiers Aspose.Cells prend-il en charge ?**  
+Il prend en charge divers formats Excel, notamment XLSX, XLSM et CSV.
+
+**Est-il possible de manipuler des images existantes dans Excel ?**  
+Oui, vous pouvez modifier les images en utilisant le `getPictures()` méthode après y avoir accédé.
+
+**Où puis-je trouver une documentation API détaillée pour Aspose.Cells ?**  
+Visite [Documentation Aspose](https://reference.aspose.com/cells/java/) pour des guides et des références complets.
 
 ## Ressources
 - **Documentation:** Explorez des guides détaillés sur [Référence Aspose](https://reference.aspose.com/cells/java/).

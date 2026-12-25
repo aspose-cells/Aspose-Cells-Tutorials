@@ -169,20 +169,20 @@ Bạn đã sẵn sàng bắt đầu chưa? Hãy tự tin bước vào thế gi�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Cells dành cho .NET là gì?**
-   - Một thư viện cho phép các ứng dụng .NET đọc, ghi và thao tác các tệp Excel.
-   
-2. **Tôi có thể sử dụng Aspose.Cells trong các dự án thương mại không?**
-   - Có, nhưng cần phải mua giấy phép để sử dụng cho mục đích sản xuất.
+**Aspose.Cells dành cho .NET là gì?**  
+Một thư viện cho phép các ứng dụng .NET đọc, ghi và thao tác các tệp Excel.
 
-3. **Làm thế nào để áp dụng kiểu tùy chỉnh cho ô?**
-   - Sử dụng `Style` phương thức đối tượng để tùy chỉnh phông chữ, màu sắc và các thuộc tính khác.
+**Tôi có thể sử dụng Aspose.Cells trong các dự án thương mại không?**  
+Có, nhưng cần phải mua giấy phép để sử dụng cho mục đích sản xuất.
 
-4. **Có thể xử lý các tệp Excel lớn bằng Aspose.Cells không?**
-   - Hoàn toàn đúng. Nó được thiết kế để quản lý hiệu quả các tập dữ liệu lớn.
+**Làm thế nào để áp dụng kiểu tùy chỉnh cho ô?**  
+Sử dụng `Style` phương thức đối tượng để tùy chỉnh phông chữ, màu sắc và các thuộc tính khác.
 
-5. **Một số vấn đề thường gặp khi lưu tệp Excel là gì?**
-   - Đảm bảo các thư mục tồn tại, kiểm tra đường dẫn tệp để tìm lỗi và xác minh rằng các quyền cần thiết đã được thiết lập.
+**Có thể xử lý các tệp Excel lớn bằng Aspose.Cells không?**  
+Hoàn toàn đúng. Nó được thiết kế để quản lý hiệu quả các tập dữ liệu lớn.
+
+**Một số vấn đề thường gặp khi lưu tệp Excel là gì?**  
+Đảm bảo các thư mục tồn tại, kiểm tra đường dẫn tệp để tìm lỗi và xác minh rằng các quyền cần thiết đã được thiết lập.
 
 ## Tài nguyên
 

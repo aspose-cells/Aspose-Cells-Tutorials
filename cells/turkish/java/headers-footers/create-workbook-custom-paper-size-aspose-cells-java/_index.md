@@ -146,16 +146,21 @@ Bu eğitimde, Aspose.Cells for Java kullanarak çalışma kitapları oluşturmay
 Aspose.Cells'in özelliklerini daha fazla keşfetmek için, [belgeleme](https://reference.aspose.com/cells/java/) veya ihtiyaçlarınıza uygun farklı konfigürasyonları deneyin.
 
 ## SSS Bölümü
-1. **Varsayılan kağıt boyutunu nasıl değiştirebilirim?**
-   - Kullanmak `customPaperSize()` PageSetup sınıfındaki yöntem.
-2. **Aspose.Cells büyük Excel dosyalarını verimli bir şekilde yönetebilir mi?**
-   - Evet, büyük veri kümelerini optimize edilmiş performansla işlemek için tasarlanmıştır.
-3. **Aspose.Cells'i kullanmak için lisans gerekiyor mu?**
-   - Ücretsiz deneme sürümü mevcut; ancak ticari kullanım için lisans gerekiyor.
-4. **Java kullanarak bir Excel dosyasını PDF'ye nasıl dönüştürebilirim?**
-   - Kullanın `save()` yöntem ile `SaveFormat.PDF`.
-5. **Özel kağıt boyutlarını ayarlarken karşılaşılan yaygın sorunlar nelerdir?**
-   - Boyutların yazıcı yetenekleriyle uyumlu olduğundan emin olun ve ortam kurulumunuzu kontrol edin.
+
+**Varsayılan kağıt boyutunu nasıl değiştirebilirim?**  
+Kullanmak `customPaperSize()` PageSetup sınıfındaki yöntem.
+
+**Aspose.Cells büyük Excel dosyalarını verimli bir şekilde yönetebilir mi?**  
+Evet, büyük veri kümelerini optimize edilmiş performansla işlemek için tasarlanmıştır.
+
+**Aspose.Cells'i kullanmak için lisans gerekiyor mu?**  
+Ücretsiz deneme sürümü mevcut; ancak ticari kullanım için lisans gerekiyor.
+
+**Java kullanarak bir Excel dosyasını PDF'ye nasıl dönüştürebilirim?**  
+Kullanın `save()` yöntem ile `SaveFormat.PDF`.
+
+**Özel kağıt boyutlarını ayarlarken karşılaşılan yaygın sorunlar nelerdir?**  
+Boyutların yazıcı yetenekleriyle uyumlu olduğundan emin olun ve ortam kurulumunuzu kontrol edin.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/cells/java/)

@@ -178,16 +178,20 @@ För att utforska Aspose.Cells funktioner ytterligare eller fördjupa dig i dess
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Cells?**
-   - Aspose.Cells för .NET är ett bibliotek som låter utvecklare arbeta med Excel-filer programmatiskt.
-2. **Hur installerar jag Aspose.Cells i mitt projekt?**
-   - Du kan lägga till den via .NET CLI eller NuGet Package Manager som visats tidigare.
-3. **Kan jag använda Aspose.Cells gratis?**
-   - Ja, du kan ladda ner en testversion för att testa dess funktioner innan du köper en licens.
-4. **Vad är utsnitt i Excel?**
-   - Utsnittare erbjuder interaktiva filtreringskontroller som gör det enkelt att filtrera data i pivottabeller och diagram.
-5. **Finns det support tillgänglig om jag stöter på problem?**
-   - Ja, Aspose erbjuder support genom sina [forum](https://forum.aspose.com/c/cells/9).
+**Vad är Aspose.Cells?**  
+Aspose.Cells för .NET är ett bibliotek som låter utvecklare arbeta med Excel-filer programmatiskt.
+
+**Hur installerar jag Aspose.Cells i mitt projekt?**  
+Du kan lägga till den via .NET CLI eller NuGet Package Manager som visats tidigare.
+
+**Kan jag använda Aspose.Cells gratis?**  
+Ja, du kan ladda ner en testversion för att testa dess funktioner innan du köper en licens.
+
+**Vad är utsnitt i Excel?**  
+Utsnittare erbjuder interaktiva filtreringskontroller som gör det enkelt att filtrera data i pivottabeller och diagram.
+
+**Finns det support tillgänglig om jag stöter på problem?**  
+Ja, Aspose erbjuder support genom sina [forum](https://forum.aspose.com/c/cells/9).
 
 ## Resurser
 

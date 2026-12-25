@@ -166,20 +166,20 @@ Jangan ragu untuk menerapkan solusi ini dalam proyek Anda dan temukan manfaat va
 
 ## GYIK szekció
 
-1. **Hogyan telepíthetem az Aspose.Cells for .NET-et?**
-   - Gunakan .NET CLI atau Package Manager seperti yang ditunjukkan di atas.
+**Hogyan telepíthetem az Aspose.Cells for .NET-et?**  
+Gunakan .NET CLI atau Package Manager seperti yang ditunjukkan di atas.
 
-2. **Milyen licencelési lehetőségek vannak az Aspose.Cells-hez?**
-   - Pilihannya mencakup uji coba gratis, lisensi sementara, dan pembelian untuk penggunaan jangka panjang.
+**Milyen licencelési lehetőségek vannak az Aspose.Cells-hez?**  
+Pilihannya mencakup uji coba gratis, lisensi sementara, dan pembelian untuk penggunaan jangka panjang.
 
-3. **Dapatkah saya memvalidasi data dalam file Excel yang dibuat oleh perangkat lunak lain?**
-   - Ya, Aspose.Cells mendukung berbagai format Excel.
+**Dapatkah saya memvalidasi data dalam file Excel yang dibuat oleh perangkat lunak lain?**  
+Ya, Aspose.Cells mendukung berbagai format Excel.
 
-4. **Apakah mungkin untuk mengotomatiskan pemeriksaan validasi untuk beberapa sel secara bersamaan?**
-   - Meskipun tutorial ini berfokus pada sel tunggal, Anda dapat memperluas logika untuk menangani beberapa sel dan validasi.
+**Apakah mungkin untuk mengotomatiskan pemeriksaan validasi untuk beberapa sel secara bersamaan?**  
+Meskipun tutorial ini berfokus pada sel tunggal, Anda dapat memperluas logika untuk menangani beberapa sel dan validasi.
 
-5. **Bagaimana cara memecahkan masalah kesalahan dalam validasi data?**
-   - Pastikan berkas Excel Anda memiliki aturan validasi yang tepat dan periksa ulang kode Anda untuk konsistensi logis.
+**Bagaimana cara memecahkan masalah kesalahan dalam validasi data?**  
+Pastikan berkas Excel Anda memiliki aturan validasi yang tepat dan periksa ulang kode Anda untuk konsistensi logis.
 
 ## Erőforrás
 

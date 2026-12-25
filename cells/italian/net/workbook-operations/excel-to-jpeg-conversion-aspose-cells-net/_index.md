@@ -123,16 +123,21 @@ Seguendo questa guida, hai imparato come convertire efficacemente i fogli di lav
 I prossimi passi includono la sperimentazione di diverse opzioni di rendering e l'esplorazione di funzionalità aggiuntive di Aspose.Cells. Per informazioni più dettagliate, fare riferimento a [Documentazione di Aspose](https://reference.aspose.com/cells/net/).
 
 ## Sezione FAQ
-1. **Posso convertire i fogli Excel in altri formati immagine?**
-   - Sì, regolando `ImageType` In `ImageOrPrintOptions`, puoi esportare PNG, BMP, GIF e altro.
-2. **Come gestire file Excel di grandi dimensioni?**
-   - Si consiglia di elaborare i fogli singolarmente o di ottimizzare i dati prima della conversione per gestire in modo efficace l'utilizzo della memoria.
-3. **È richiesta una licenza per Aspose.Cells?**
-   - Sebbene sia disponibile una prova gratuita, per l'uso commerciale è necessario acquistare una licenza.
-4. **Questo processo può essere automatizzato nelle applicazioni .NET?**
-   - Assolutamente! Integra questi passaggi nella logica della tua applicazione per l'elaborazione batch o le conversioni basate su eventi.
-5. **Dove posso trovare supporto se riscontro problemi?**
-   - IL [Forum di Aspose](https://forum.aspose.com/c/cells/9) sono un ottimo posto per cercare aiuto dalla comunità e dallo staff di Aspose.
+
+**Posso convertire i fogli Excel in altri formati immagine?**  
+Sì, regolando `ImageType` In `ImageOrPrintOptions`, puoi esportare PNG, BMP, GIF e altro.
+
+**Come gestire file Excel di grandi dimensioni?**  
+Si consiglia di elaborare i fogli singolarmente o di ottimizzare i dati prima della conversione per gestire in modo efficace l'utilizzo della memoria.
+
+**È richiesta una licenza per Aspose.Cells?**  
+Sebbene sia disponibile una prova gratuita, per l'uso commerciale è necessario acquistare una licenza.
+
+**Questo processo può essere automatizzato nelle applicazioni .NET?**  
+Assolutamente! Integra questi passaggi nella logica della tua applicazione per l'elaborazione batch o le conversioni basate su eventi.
+
+**Dove posso trovare supporto se riscontro problemi?**  
+IL [Forum di Aspose](https://forum.aspose.com/c/cells/9) sono un ottimo posto per cercare aiuto dalla comunità e dallo staff di Aspose.
 
 ## Risorse
 - [Documentazione](https://reference.aspose.com/cells/net/)

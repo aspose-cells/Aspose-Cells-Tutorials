@@ -139,16 +139,20 @@ Wypróbuj wdrożenie rozwiązania w swoim kolejnym projekcie i odkryj nowy poten
 
 ## Sekcja FAQ
 
-1. **Jak zainstalować Aspose.Cells dla .NET?**
-   - Zainstaluj za pomocą NuGet, korzystając z dostarczonych poleceń.
-2. **Czy mogę dostosować ustawienia drukowania wykraczające poza kolejność stron?**
-   - Tak, Aspose.Cells oferuje rozbudowane opcje dostosowywania, obejmujące marginesy, orientację i skalowanie.
-3. **Jakie są najczęstsze problemy przy ustalaniu kolejności stron?**
-   - Upewnij się, że ścieżki plików i instalacja bibliotek są prawidłowe, aby zapobiec błędom.
-4. **Czy korzystanie z Aspose.Cells w przypadku dużych plików ma wpływ na wydajność?**
-   - Właściwe zarządzanie zasobami może zminimalizować potencjalny wpływ na wydajność.
-5. **Gdzie mogę znaleźć więcej materiałów na temat funkcji Aspose.Cells?**
-   - Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/cells/net/) Aby uzyskać szczegółowe przewodniki i odniesienia do API.
+**Jak zainstalować Aspose.Cells dla .NET?**  
+Zainstaluj za pomocą NuGet, korzystając z dostarczonych poleceń.
+
+**Czy mogę dostosować ustawienia drukowania wykraczające poza kolejność stron?**  
+Tak, Aspose.Cells oferuje rozbudowane opcje dostosowywania, obejmujące marginesy, orientację i skalowanie.
+
+**Jakie są najczęstsze problemy przy ustalaniu kolejności stron?**  
+Upewnij się, że ścieżki plików i instalacja bibliotek są prawidłowe, aby zapobiec błędom.
+
+**Czy korzystanie z Aspose.Cells w przypadku dużych plików ma wpływ na wydajność?**  
+Właściwe zarządzanie zasobami może zminimalizować potencjalny wpływ na wydajność.
+
+**Gdzie mogę znaleźć więcej materiałów na temat funkcji Aspose.Cells?**  
+Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/cells/net/) Aby uzyskać szczegółowe przewodniki i odniesienia do API.
 
 ## Zasoby
 - **Dokumentacja**: [Przeglądaj dokumentację Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

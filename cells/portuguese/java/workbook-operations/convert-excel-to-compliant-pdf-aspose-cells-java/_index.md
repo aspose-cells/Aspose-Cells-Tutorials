@@ -176,17 +176,17 @@ Pronto para colocar o que aprendeu em prática? Experimente implementar esta sol
 
 ## Seção de perguntas frequentes
 
-1. **O que é conformidade com PDF/A?**
-   - conformidade com o PDF/A garante que os documentos atendam aos padrões de preservação de longo prazo, tornando-os adequados para arquivamento.
+**O que é conformidade com PDF/A?**  
+conformidade com o PDF/A garante que os documentos atendam aos padrões de preservação de longo prazo, tornando-os adequados para arquivamento.
 
-2. **Posso converter vários arquivos do Excel de uma só vez usando o Aspose.Cells?**
-   - Sim, você pode percorrer um diretório de arquivos do Excel e aplicar uma lógica de conversão semelhante a cada um deles.
+**Posso converter vários arquivos do Excel de uma só vez usando o Aspose.Cells?**  
+Sim, você pode percorrer um diretório de arquivos do Excel e aplicar uma lógica de conversão semelhante a cada um deles.
 
-3. **Quais são os problemas comuns ao salvar PDFs com o Aspose.Cells?**
-   - Problemas comuns incluem caminhos de arquivo incorretos ou opções de salvamento mal configuradas, levando a erros durante a conversão.
+**Quais são os problemas comuns ao salvar PDFs com o Aspose.Cells?**  
+Problemas comuns incluem caminhos de arquivo incorretos ou opções de salvamento mal configuradas, levando a erros durante a conversão.
 
-4. **Como lidar com grandes conjuntos de dados no Excel usando o Aspose.Cells?**
-   - Utilize APIs de streaming e otimize as configurações de memória para melhor desempenho.
+**Como lidar com grandes conjuntos de dados no Excel usando o Aspose.Cells?**  
+Utilize APIs de streaming e otimize as configurações de memória para melhor desempenho.
 
-5. **Onde posso encontrar mais informações sobre os diferentes padrões PDF/A?**
-   - Você pode explorar o [Organização Internacional para Padronização (ISO)](https://www.iso.org/standards.html) site para documentação detalhada sobre vários níveis de conformidade com PDF/A.
+**Onde posso encontrar mais informações sobre os diferentes padrões PDF/A?**  
+Você pode explorar o [Organização Internacional para Padronização (ISO)](https://www.iso.org/standards.html) site para documentação detalhada sobre vários níveis de conformidade com PDF/A.

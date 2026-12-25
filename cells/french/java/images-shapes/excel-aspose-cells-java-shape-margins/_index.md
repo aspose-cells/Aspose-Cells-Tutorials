@@ -183,20 +183,21 @@ Dans les prochaines étapes, envisagez d’explorer des fonctionnalités plus av
 **Passez à l'action**:Essayez d’implémenter ces techniques dans vos projets dès aujourd’hui !
 
 ## Section FAQ (H2)
-1. **Comment vérifier la version d'Aspose.Cells installée ?**
-   - Utiliser `CellsHelper.getVersion()` pour afficher la version actuelle de la bibliothèque.
 
-2. **Puis-je ajuster les marges de toutes les formes d’un classeur à la fois ?**
-   - Oui, parcourez chaque feuille de calcul et accédez à ses formes à l'aide de boucles.
+**Comment vérifier la version d'Aspose.Cells installée ?**  
+Utiliser `CellsHelper.getVersion()` pour afficher la version actuelle de la bibliothèque.
 
-3. **Quels sont les problèmes courants lors de la définition des marges de forme ?**
-   - Assurez-vous que les chemins sont corrects et que le classeur est correctement chargé pour éviter `FileNotFoundException`.
+**Puis-je ajuster les marges de toutes les formes d’un classeur à la fois ?**  
+Oui, parcourez chaque feuille de calcul et accédez à ses formes à l'aide de boucles.
 
-4. **Est-il possible d'automatiser ce processus pour plusieurs fichiers ?**
-   - Absolument, utilisez les capacités d’E/S de fichiers de Java pour parcourir les répertoires de fichiers Excel.
+**Quels sont les problèmes courants lors de la définition des marges de forme ?**  
+Assurez-vous que les chemins sont corrects et que le classeur est correctement chargé pour éviter `FileNotFoundException`.
 
-5. **Comment puis-je contribuer au développement d'Aspose.Cells ou obtenir de l'aide ?**
-   - S'engager avec la communauté sur leur [forum d'assistance](https://forum.aspose.com/c/cells/9) pour l'aide et les contributions.
+**Est-il possible d'automatiser ce processus pour plusieurs fichiers ?**  
+Absolument, utilisez les capacités d’E/S de fichiers de Java pour parcourir les répertoires de fichiers Excel.
+
+**Comment puis-je contribuer au développement d'Aspose.Cells ou obtenir de l'aide ?**  
+S'engager avec la communauté sur leur [forum d'assistance](https://forum.aspose.com/c/cells/9) pour l'aide et les contributions.
 
 ## Ressources
 - **Documentation**: Explorez des guides détaillés sur [Documentation Java d'Aspose.Cells](https://reference.aspose.com/cells/java/)

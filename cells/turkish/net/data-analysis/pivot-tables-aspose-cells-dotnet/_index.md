@@ -191,17 +191,17 @@ Aspose.Cells for .NET kullanarak PivotTable'ları nasıl oluşturacağınızı v
 
 ## SSS Bölümü (H2)
 
-1. **Aspose.Cells ile büyük veri kümelerini nasıl işlerim?**
-   - Büyük veri kümeleri için performansı optimize etmek amacıyla daha küçük parçalar halinde işlemeyi düşünün.
+**Aspose.Cells ile büyük veri kümelerini nasıl işlerim?**  
+Büyük veri kümeleri için performansı optimize etmek amacıyla daha küçük parçalar halinde işlemeyi düşünün.
 
-2. **Aspose.Cells for .NET'i farklı platformlarda kullanabilir miyim?**
-   - Evet, çeşitli işletim sistemlerinde .NET Framework ve .NET Core uygulamalarını destekler.
+**Aspose.Cells for .NET'i farklı platformlarda kullanabilir miyim?**  
+Evet, çeşitli işletim sistemlerinde .NET Framework ve .NET Core uygulamalarını destekler.
 
-3. **Aspose.Cells için lisanslama seçenekleri nelerdir?**
-   - Ücretsiz deneme sürümü arasında seçim yapabilir, değerlendirme için geçici lisans talep edebilir veya uzun süreli kullanım için abonelik satın alabilirsiniz.
+**Aspose.Cells için lisanslama seçenekleri nelerdir?**  
+Ücretsiz deneme sürümü arasında seçim yapabilir, değerlendirme için geçici lisans talep edebilir veya uzun süreli kullanım için abonelik satın alabilirsiniz.
 
-4. **Ek kaynakları ve desteği nerede bulabilirim?**
-   - Keşfetmek [Aspose'un resmi belgeleri](https://docs.aspose.com/cells/net/) ve daha fazla yardım için topluluk forumuna katılın.
+**Ek kaynakları ve desteği nerede bulabilirim?**  
+Keşfetmek [Aspose'un resmi belgeleri](https://docs.aspose.com/cells/net/) ve daha fazla yardım için topluluk forumuna katılın.
 
 ## Anahtar Kelime Önerileri
 - "Aspose.Cells ile PivotTable'lar Oluşturun"

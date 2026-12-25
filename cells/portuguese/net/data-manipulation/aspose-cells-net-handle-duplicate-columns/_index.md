@@ -113,16 +113,22 @@ O Aspose.Cells para .NET pode ser usado em vários cenários:
 Neste tutorial, exploramos como o Aspose.Cells para .NET pode simplificar a criação de pastas de trabalho e o gerenciamento de dados em arquivos do Excel, além de lidar com colunas duplicadas de forma eficiente. Seja para automatizar relatórios ou integrar com outros sistemas, essas ferramentas são inestimáveis.
 **Próximos passos**Experimente recursos mais avançados do Aspose.Cells para aprimorar ainda mais suas tarefas de automação do Excel. Tente implementar a solução discutida aqui e explore funcionalidades adicionais.
 ## Seção de perguntas frequentes
-1. **Como lidar com grandes conjuntos de dados com o Aspose.Cells?**
-   - Otimize o uso da memória descartando objetos prontamente e usando estruturas de dados eficientes.
-2. **Posso usar o Aspose.Cells para .NET em ambientes de nuvem?**
-   - Sim, ele foi projetado para funcionar perfeitamente em diferentes plataformas.
-3. **Quais são as limitações de uma licença de teste gratuita?**
-   - Os testes gratuitos podem ter marcas d'água de avaliação ou restrições de uso.
-4. **Como lidar com erros durante a exportação de dados?**
-   - Implementar mecanismos de tratamento de erros e revisar `ExportTableOptions` configurações.
-5. **O Aspose.Cells é compatível com todas as versões do Excel?**
-   - Ele suporta uma ampla variedade de formatos do Excel, mas sempre verifique as últimas atualizações de compatibilidade.
+
+**Como lidar com grandes conjuntos de dados com o Aspose.Cells?**  
+Otimize o uso da memória descartando objetos prontamente e usando estruturas de dados eficientes.
+
+**Posso usar o Aspose.Cells para .NET em ambientes de nuvem?**  
+Sim, ele foi projetado para funcionar perfeitamente em diferentes plataformas.
+
+**Quais são as limitações de uma licença de teste gratuita?**  
+Os testes gratuitos podem ter marcas d'água de avaliação ou restrições de uso.
+
+**Como lidar com erros durante a exportação de dados?**  
+Implementar mecanismos de tratamento de erros e revisar `ExportTableOptions` configurações.
+
+**O Aspose.Cells é compatível com todas as versões do Excel?**  
+Ele suporta uma ampla variedade de formatos do Excel, mas sempre verifique as últimas atualizações de compatibilidade.
+
 ## Recursos
 - [Documentação](https://reference.aspose.com/cells/net/)
 - [Download](https://releases.aspose.com/cells/net/)

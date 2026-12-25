@@ -167,16 +167,21 @@ Postępując zgodnie z tym przewodnikiem, masz teraz narzędzia do efektywnego i
 Eksperymentuj z różnymi strukturami danych lub integruj Aspose.Cells z większymi projektami, aby uzyskać większą funkcjonalność.
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.Cells?**  
-   Potężna biblioteka do programistycznego zarządzania plikami Excel, idealna dla programistów Java.
-2. **Jak efektywnie obsługiwać duże zbiory danych?**  
-   Stosuj najlepsze praktyki zarządzania pamięcią i korzystaj z wydajnych funkcji obsługi danych programu Aspose.Cells.
-3. **Czy mogę zaimportować dane bez przesuwania pierwszego wiersza w dół?**  
-   Tak, skonfiguruj `ImportTableOptions` z `setShiftFirstRowDown(false)` aby zapobiec przesunięciom wierszy podczas importowania.
-4. **Czy korzystanie z Aspose.Cells wiąże się z jakimiś kosztami?**  
-   Mimo że istnieje aspekt komercyjny, możesz zacząć od bezpłatnego okresu próbnego, aby ocenić jego możliwości.
-5. **Gdzie mogę znaleźć więcej materiałów na temat Aspose.Cells dla Java?**  
-   Odwiedź oficjalną stronę [Dokumentacja Aspose](https://reference.aspose.com/cells/java/) oraz fora społecznościowe oferujące wsparcie i przykłady.
+
+**Czym jest Aspose.Cells?**  
+Potężna biblioteka do programistycznego zarządzania plikami Excel, idealna dla programistów Java.
+
+**Jak efektywnie obsługiwać duże zbiory danych?**  
+Stosuj najlepsze praktyki zarządzania pamięcią i korzystaj z wydajnych funkcji obsługi danych programu Aspose.Cells.
+
+**Czy mogę zaimportować dane bez przesuwania pierwszego wiersza w dół?**  
+Tak, skonfiguruj `ImportTableOptions` z `setShiftFirstRowDown(false)` aby zapobiec przesunięciom wierszy podczas importowania.
+
+**Czy korzystanie z Aspose.Cells wiąże się z jakimiś kosztami?**  
+Mimo że istnieje aspekt komercyjny, możesz zacząć od bezpłatnego okresu próbnego, aby ocenić jego możliwości.
+
+**Gdzie mogę znaleźć więcej materiałów na temat Aspose.Cells dla Java?**  
+Odwiedź oficjalną stronę [Dokumentacja Aspose](https://reference.aspose.com/cells/java/) oraz fora społecznościowe oferujące wsparcie i przykłady.
 
 ## Zasoby
 - **Dokumentacja:** [Aspose.Cells Odwołanie](https://reference.aspose.com/cells/java/)

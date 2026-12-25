@@ -135,16 +135,20 @@ A könyvtárban rejlő lehetőségek további felfedezéséhez érdemes lehet to
 
 ## GYIK szekció
 
-1. **Hogyan kezelhetek nagyméretű Excel-munkafüzeteket az Aspose.Cells segítségével?**
-   - Használjon hatékony memóriakezelési technikákat, például a használat utáni objektumok selejtezését.
-2. **Testreszabhatok további HTML mentési beállításokat?**
-   - Igen, fedezd fel `HtmlSaveOptions` további konfigurációkhoz, például CSS-stílusokhoz és metacímkékhez.
-3. **Mi van, ha az Excel-fájlom olyan képleteket tartalmaz, amelyeket HTML-ben kell megőrizni?**
-   - konvertálás előtt a munkafüzet kiértékelésével biztosítsa a képletek eredményeinek láthatóságát.
-4. **Hogyan szerezhetek állandó licencet az Aspose.Cells-hez?**
-   - Látogatás [Az Aspose vásárlási oldala](https://purchase.aspose.com/buy) hogy felmérje a licencelési lehetőségeket.
-5. **Mi van, ha a kimeneti HTML fájlom nem jelenik meg megfelelően a böngészőkben?**
-   - Ellenőrizd a böngésző kompatibilitását, és győződj meg arról, hogy a HTML mentési beállításaid megfelelően vannak beállítva.
+**Hogyan kezelhetek nagyméretű Excel-munkafüzeteket az Aspose.Cells segítségével?**  
+Használjon hatékony memóriakezelési technikákat, például a használat utáni objektumok selejtezését.
+
+**Testreszabhatok további HTML mentési beállításokat?**  
+Igen, fedezd fel `HtmlSaveOptions` további konfigurációkhoz, például CSS-stílusokhoz és metacímkékhez.
+
+**Mi van, ha az Excel-fájlom olyan képleteket tartalmaz, amelyeket HTML-ben kell megőrizni?**  
+konvertálás előtt a munkafüzet kiértékelésével biztosítsa a képletek eredményeinek láthatóságát.
+
+**Hogyan szerezhetek állandó licencet az Aspose.Cells-hez?**  
+Látogatás [Az Aspose vásárlási oldala](https://purchase.aspose.com/buy) hogy felmérje a licencelési lehetőségeket.
+
+**Mi van, ha a kimeneti HTML fájlom nem jelenik meg megfelelően a böngészőkben?**  
+Ellenőrizd a böngésző kompatibilitását, és győződj meg arról, hogy a HTML mentési beállításaid megfelelően vannak beállítva.
 
 ## Erőforrás
 

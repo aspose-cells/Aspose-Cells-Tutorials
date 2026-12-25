@@ -130,20 +130,21 @@ Vous savez maintenant comment formater des tableaux croisés dynamiques avec Asp
 Prêt à mettre cela en pratique ? Essayez-le et découvrez comment il peut transformer vos applications Excel !
 
 ## Section FAQ (H2)
-1. **Qu'est-ce qu'Aspose.Cells pour .NET ?**
-   - Une bibliothèque qui permet la manipulation de fichiers Excel dans les applications .NET, offrant des fonctionnalités telles que le formatage de tableaux croisés dynamiques.
 
-2. **Comment démarrer avec un essai gratuit d'Aspose.Cells ?**
-   - Visitez le [page d'essai gratuite](https://releases.aspose.com/cells/net/) pour télécharger et commencer à expérimenter avec Aspose.Cells.
+**Qu'est-ce qu'Aspose.Cells pour .NET ?**  
+Une bibliothèque qui permet la manipulation de fichiers Excel dans les applications .NET, offrant des fonctionnalités telles que le formatage de tableaux croisés dynamiques.
 
-3. **Puis-je formater d’autres éléments dans Excel à l’aide d’Aspose.Cells ?**
-   - Oui, vous pouvez formater des feuilles de calcul, des cellules, des graphiques et bien plus encore, offrant un contrôle étendu sur vos fichiers Excel.
+**Comment démarrer avec un essai gratuit d'Aspose.Cells ?**  
+Visitez le [page d'essai gratuite](https://releases.aspose.com/cells/net/) pour télécharger et commencer à expérimenter avec Aspose.Cells.
 
-4. **Quels sont les pièges courants lors de la mise en forme des tableaux croisés dynamiques ?**
-   - Assurez-vous que les styles n'entrent pas en conflit avec les formats existants ; enregistrez toujours les modifications pour préserver la mise en forme.
+**Puis-je formater d’autres éléments dans Excel à l’aide d’Aspose.Cells ?**  
+Oui, vous pouvez formater des feuilles de calcul, des cellules, des graphiques et bien plus encore, offrant un contrôle étendu sur vos fichiers Excel.
 
-5. **Aspose.Cells est-il compatible avec toutes les versions de .NET ?**
-   - Aspose.Cells prend en charge .NET Framework et .NET Core, garantissant ainsi la compatibilité entre différents environnements.
+**Quels sont les pièges courants lors de la mise en forme des tableaux croisés dynamiques ?**  
+Assurez-vous que les styles n'entrent pas en conflit avec les formats existants ; enregistrez toujours les modifications pour préserver la mise en forme.
+
+**Aspose.Cells est-il compatible avec toutes les versions de .NET ?**  
+Aspose.Cells prend en charge .NET Framework et .NET Core, garantissant ainsi la compatibilité entre différents environnements.
 
 ## Ressources
 - [Documentation d'Aspose.Cells pour .NET](https://reference.aspose.com/cells/net/)

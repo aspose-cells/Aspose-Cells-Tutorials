@@ -171,20 +171,20 @@ Aspose.Cells for .NET提供各种实际应用程序，包括：
 
 ## 常见问题解答部分
 
-1. **什么是 Aspose.Cells for .NET？**
-   - 一个允许开发人员在 C# 中创建、操作和转换 Excel 文件的库，而无需安装 Microsoft Office。
+**什么是 Aspose.Cells for .NET？**  
+一个允许开发人员在 C# 中创建、操作和转换 Excel 文件的库，而无需安装 Microsoft Office。
 
-2. **如何开始使用 Aspose.Cells？**
-   - 按照前面所述，通过 NuGet 包管理器或 .NET CLI 安装它。首先创建一个简单的工作簿来熟悉它的功能。
+**如何开始使用 Aspose.Cells？**  
+按照前面所述，通过 NuGet 包管理器或 .NET CLI 安装它。首先创建一个简单的工作簿来熟悉它的功能。
 
-3. **我可以将 Aspose.Cells 用于大型数据集吗？**
-   - 是的，它针对性能进行了优化，如果使用得当，可以有效地处理大型数据集。
+**我可以将 Aspose.Cells 用于大型数据集吗？**  
+是的，它针对性能进行了优化，如果使用得当，可以有效地处理大型数据集。
 
-4. **如果我遇到问题，可以获得支持吗？**
-   - 当然！访问 [Aspose 论坛](https://forum.aspose.com/c/cells/9) 获得社区和官方支持。
+**如果我遇到问题，可以获得支持吗？**  
+当然！访问 [Aspose 论坛](https://forum.aspose.com/c/cells/9) 获得社区和官方支持。
 
-5. **公式在 Aspose.Cells 中如何发挥作用？**
-   - 可以通过编程将公式分配给单元格，从而允许在 Excel 文件内进行动态计算。
+**公式在 Aspose.Cells 中如何发挥作用？**  
+可以通过编程将公式分配给单元格，从而允许在 Excel 文件内进行动态计算。
 
 ## 资源
 

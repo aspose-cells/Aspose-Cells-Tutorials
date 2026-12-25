@@ -162,20 +162,20 @@ Bằng cách làm theo hướng dẫn này, bạn đã biết cách bật chế 
 
 ## Phần Câu hỏi thường gặp (H2)
 
-1. **Aspose.Cells dành cho Java là gì?**
-   - Đây là một thư viện mạnh mẽ cho phép bạn tạo, sửa đổi và chuyển đổi các tệp Excel theo chương trình bằng Java.
-   
-2. **Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả bằng Aspose.Cells?**
-   - Sử dụng tính năng phát trực tuyến để xử lý dữ liệu theo từng phần thay vì tải toàn bộ sổ làm việc vào bộ nhớ.
+**Aspose.Cells dành cho Java là gì?**  
+Đây là một thư viện mạnh mẽ cho phép bạn tạo, sửa đổi và chuyển đổi các tệp Excel theo chương trình bằng Java.
 
-3. **Tôi có thể sử dụng Aspose.Cells cho mục đích thương mại không?**
-   - Có, nhưng bạn sẽ cần giấy phép hợp lệ nếu bạn muốn sử dụng sau thời gian dùng thử.
+**Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả bằng Aspose.Cells?**  
+Sử dụng tính năng phát trực tuyến để xử lý dữ liệu theo từng phần thay vì tải toàn bộ sổ làm việc vào bộ nhớ.
 
-4. **Tôi có được hỗ trợ nếu gặp sự cố với Aspose.Cells không?**
-   - Bạn có thể truy cập hỗ trợ thông qua [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9).
+**Tôi có thể sử dụng Aspose.Cells cho mục đích thương mại không?**  
+Có, nhưng bạn sẽ cần giấy phép hợp lệ nếu bạn muốn sử dụng sau thời gian dùng thử.
 
-5. **Aspose.Cells hỗ trợ những định dạng tệp nào?**
-   - Nó hỗ trợ nhiều định dạng liên quan đến Excel, bao gồm .xls, .xlsx, v.v.
+**Tôi có được hỗ trợ nếu gặp sự cố với Aspose.Cells không?**  
+Bạn có thể truy cập hỗ trợ thông qua [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9).
+
+**Aspose.Cells hỗ trợ những định dạng tệp nào?**  
+Nó hỗ trợ nhiều định dạng liên quan đến Excel, bao gồm .xls, .xlsx, v.v.
 
 ## Tài nguyên
 

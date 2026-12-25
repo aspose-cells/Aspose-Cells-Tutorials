@@ -133,16 +133,21 @@ Ebben az oktatóanyagban azt vizsgáltuk meg, hogyan egyszerűsítheti az Aspose
 **Következő lépések**Kísérletezz más Aspose.Cells funkciókkal, vagy fedezd fel a fejlettebb funkciókat, mint például az adatkezelés és a diagramgenerálás.
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells .NET-hez?**
-   - Egy olyan könyvtár, amely lehetővé teszi a fejlesztők számára Excel-fájlok programozott létrehozását, módosítását és konvertálását.
-2. **Hogyan alkalmazhatok védelmi beállításokat egy teljes munkafüzetre?**
-   - Védje az egyes lapokat a következővel: `worksheet.Protection` tulajdonságok, ahogy fentebb látható.
-3. **Használhatom az Aspose.Cells-t más programozási nyelvekkel?**
-   - Igen, az Aspose Java, C++ és más nyelvekhez kínál verziókat.
-4. **Milyen fájlformátumokat támogat az Aspose.Cells?**
-   - Támogatja az XLS, XLSX, CSV, HTML, PDF és sok más formátumot.
-5. **Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**
-   - FileStreams segítségével hatékonyan kezelheti a memóriahasználatot a feldolgozás során.
+
+**Mi az Aspose.Cells .NET-hez?**  
+Egy olyan könyvtár, amely lehetővé teszi a fejlesztők számára Excel-fájlok programozott létrehozását, módosítását és konvertálását.
+
+**Hogyan alkalmazhatok védelmi beállításokat egy teljes munkafüzetre?**  
+Védje az egyes lapokat a következővel: `worksheet.Protection` tulajdonságok, ahogy fentebb látható.
+
+**Használhatom az Aspose.Cells-t más programozási nyelvekkel?**  
+Igen, az Aspose Java, C++ és más nyelvekhez kínál verziókat.
+
+**Milyen fájlformátumokat támogat az Aspose.Cells?**  
+Támogatja az XLS, XLSX, CSV, HTML, PDF és sok más formátumot.
+
+**Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**  
+FileStreams segítségével hatékonyan kezelheti a memóriahasználatot a feldolgozás során.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells .NET dokumentációhoz](https://reference.aspose.com/cells/net/)

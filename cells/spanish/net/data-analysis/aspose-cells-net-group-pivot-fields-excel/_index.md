@@ -151,20 +151,20 @@ Este tutorial exploró cómo Aspose.Cells para .NET le permite agrupar eficiente
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo instalo Aspose.Cells para .NET?**
-   - Utilice el administrador de paquetes NuGet o los comandos CLI de .NET como se describe en la sección de configuración.
+**¿Cómo instalo Aspose.Cells para .NET?**  
+Utilice el administrador de paquetes NuGet o los comandos CLI de .NET como se describe en la sección de configuración.
 
-2. **¿Puedo agrupar campos por períodos personalizados usando Aspose.Cells?**
-   - Sí, especifique cualquier período de tiempo ajustando el `DateTime` Lista de tipos de rango y agrupación.
+**¿Puedo agrupar campos por períodos personalizados usando Aspose.Cells?**  
+Sí, especifique cualquier período de tiempo ajustando el `DateTime` Lista de tipos de rango y agrupación.
 
-3. **¿Qué debo hacer si mi tabla dinámica no se actualiza correctamente?**
-   - Asegúrese de que `RefreshDataFlag` se establece como verdadero antes de actualizar los datos y recalcularlos después.
+**¿Qué debo hacer si mi tabla dinámica no se actualiza correctamente?**  
+Asegúrese de que `RefreshDataFlag` se establece como verdadero antes de actualizar los datos y recalcularlos después.
 
-4. **¿Hay alguna manera de aplicar esto en escenarios de procesamiento por lotes?**
-   - Procese múltiples archivos de Excel u hojas de cálculo de forma iterativa dentro de la misma lógica de aplicación.
+**¿Hay alguna manera de aplicar esto en escenarios de procesamiento por lotes?**  
+Procese múltiples archivos de Excel u hojas de cálculo de forma iterativa dentro de la misma lógica de aplicación.
 
-5. **¿Dónde puedo obtener ayuda si tengo problemas?**
-   - Visita el foro de soporte oficial de Aspose para obtener ayuda con cualquier desafío técnico que encuentres.
+**¿Dónde puedo obtener ayuda si tengo problemas?**  
+Visita el foro de soporte oficial de Aspose para obtener ayuda con cualquier desafío técnico que encuentres.
 
 ## Recursos
 

@@ -156,20 +156,21 @@ Hướng dẫn này hướng dẫn bạn cách tạo và định dạng sổ là
 **Kêu gọi hành động**: Áp dụng những kỹ thuật này vào dự án tiếp theo của bạn để thấy sự khác biệt!
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi phải xử lý thế nào khi thiếu phông chữ khi chuyển đổi sang PDF?**
-   - Đảm bảo các phông chữ cần thiết được cài đặt trên hệ thống của bạn và sử dụng cài đặt thay thế phông chữ nếu cần.
-  
-2. **Tôi có thể chuyển đổi nhiều bảng tính cùng lúc không?**
-   - Có, lặp lại qua một tập hợp các đường dẫn sổ làm việc và áp dụng cùng một logic chuyển đổi để xử lý hàng loạt.
 
-3. **Sử dụng dấu gạch nối không ngắt trong các ô Excel là gì?**
-   - Dấu gạch nối không ngắt dòng sẽ ngăn chặn việc ngắt dòng tại thời điểm đó trong văn bản, hữu ích trong việc duy trì tính toàn vẹn của dữ liệu trong quá trình chuyển đổi.
+**Tôi phải xử lý thế nào khi thiếu phông chữ khi chuyển đổi sang PDF?**  
+Đảm bảo các phông chữ cần thiết được cài đặt trên hệ thống của bạn và sử dụng cài đặt thay thế phông chữ nếu cần.
 
-4. **Làm thế nào để tôi có được giấy phép Aspose.Cells tạm thời?**
-   - Nộp đơn xin giấy phép tạm thời thông qua họ [cổng thông tin mua hàng](https://purchase.aspose.com/temporary-license/).
+**Tôi có thể chuyển đổi nhiều bảng tính cùng lúc không?**  
+Có, lặp lại qua một tập hợp các đường dẫn sổ làm việc và áp dụng cùng một logic chuyển đổi để xử lý hàng loạt.
 
-5. **Lợi ích của việc sử dụng PdfSaveOptions với Aspose.Cells là gì?**
-   - Cho phép tùy chỉnh việc lưu tài liệu, bao gồm tùy chọn thay thế phông chữ và hiển thị.
+**Sử dụng dấu gạch nối không ngắt trong các ô Excel là gì?**  
+Dấu gạch nối không ngắt dòng sẽ ngăn chặn việc ngắt dòng tại thời điểm đó trong văn bản, hữu ích trong việc duy trì tính toàn vẹn của dữ liệu trong quá trình chuyển đổi.
+
+**Làm thế nào để tôi có được giấy phép Aspose.Cells tạm thời?**  
+Nộp đơn xin giấy phép tạm thời thông qua họ [cổng thông tin mua hàng](https://purchase.aspose.com/temporary-license/).
+
+**Lợi ích của việc sử dụng PdfSaveOptions với Aspose.Cells là gì?**  
+Cho phép tùy chỉnh việc lưu tài liệu, bao gồm tùy chọn thay thế phông chữ và hiển thị.
 
 ## Tài nguyên
 - **Tài liệu**: Khám phá hướng dẫn sử dụng chi tiết tại [Tài liệu Aspose](https://docs.aspose.com/cells/net/)

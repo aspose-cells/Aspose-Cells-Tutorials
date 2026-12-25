@@ -184,20 +184,20 @@ In questo tutorial, abbiamo esplorato la creazione di una cartella di lavoro uti
 
 ## Sezione FAQ
 
-1. **Quali versioni di Java sono compatibili con Aspose.Cells?**
-   - Aspose.Cells è compatibile con Java 8 e versioni successive.
-   
-2. **Posso utilizzare Aspose.Cells in progetti commerciali?**
-   - Sì, ma per uso commerciale sarà necessario acquistare una licenza.
+**Quali versioni di Java sono compatibili con Aspose.Cells?**  
+Aspose.Cells è compatibile con Java 8 e versioni successive.
 
-3. **Come posso gestire in modo efficiente file Excel di grandi dimensioni?**
-   - Utilizza le funzionalità di streaming di Aspose per gestire grandi set di dati senza caricarli completamente nella memoria.
+**Posso utilizzare Aspose.Cells in progetti commerciali?**  
+Sì, ma per uso commerciale sarà necessario acquistare una licenza.
 
-4. **È possibile applicare la formattazione condizionale utilizzando Aspose.Cells?**
-   - Sì, Aspose.Cells supporta varie opzioni di stile, tra cui la formattazione condizionale.
-   
-5. **Aspose.Cells può generare grafici nei file Excel?**
-   - Assolutamente sì! Offre un supporto completo per la creazione e la personalizzazione dei grafici.
+**Come posso gestire in modo efficiente file Excel di grandi dimensioni?**  
+Utilizza le funzionalità di streaming di Aspose per gestire grandi set di dati senza caricarli completamente nella memoria.
+
+**È possibile applicare la formattazione condizionale utilizzando Aspose.Cells?**  
+Sì, Aspose.Cells supporta varie opzioni di stile, tra cui la formattazione condizionale.
+
+**Aspose.Cells può generare grafici nei file Excel?**  
+Assolutamente sì! Offre un supporto completo per la creazione e la personalizzazione dei grafici.
 
 ## Risorse
 

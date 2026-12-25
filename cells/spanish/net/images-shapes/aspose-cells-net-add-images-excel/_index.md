@@ -131,13 +131,18 @@ Siguiendo esta guía, ha aprendido a usar Aspose.Cells para agregar y colocar im
 - Explore otras bibliotecas de Aspose para obtener soluciones integrales de gestión de documentos.
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo instalo Aspose.Cells en un entorno Linux?**
-   - Puede utilizar .NET Core para ejecutar aplicaciones C#, incluidas aquellas con el paquete Aspose.Cells.
-2. **¿Puedo agregar varias imágenes a una sola hoja de cálculo?**
-   - Sí, puedes llamar `worksheet.Pictures.Add` varias veces para diferentes imágenes y posiciones.
-3. **¿Qué formatos de imagen admite Aspose.Cells?**
-   - Se admiten formatos comunes como JPEG, PNG, BMP, etc.
-4. **¿Cómo puedo asegurarme de que mi libro de trabajo se guarde correctamente?**
-   - Verifique que la ruta del directorio de salida sea correcta y tenga permisos de escritura.
-5. **¿Puedo cambiar el tamaño de una imagen mediante programación?**
-   - Sí, usa propiedades como `picture.WidthScale` y `picture.HeightScale`.
+
+**¿Cómo instalo Aspose.Cells en un entorno Linux?**  
+Puede utilizar .NET Core para ejecutar aplicaciones C#, incluidas aquellas con el paquete Aspose.Cells.
+
+**¿Puedo agregar varias imágenes a una sola hoja de cálculo?**  
+Sí, puedes llamar `worksheet.Pictures.Add` varias veces para diferentes imágenes y posiciones.
+
+**¿Qué formatos de imagen admite Aspose.Cells?**  
+Se admiten formatos comunes como JPEG, PNG, BMP, etc.
+
+**¿Cómo puedo asegurarme de que mi libro de trabajo se guarde correctamente?**  
+Verifique que la ruta del directorio de salida sea correcta y tenga permisos de escritura.
+
+**¿Puedo cambiar el tamaño de una imagen mediante programación?**  
+Sí, usa propiedades como `picture.WidthScale` y `picture.HeightScale`.

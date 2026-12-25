@@ -177,16 +177,20 @@ Expérimentez avec des structures XML plus complexes ou d'autres formats pris en
 
 ## Section FAQ
 
-1. **Comment gérer les fichiers XML volumineux ?**
-   - Utilisez des analyseurs de streaming comme SAX pour plus d'efficacité.
-2. **Puis-je intégrer d’autres formats de données avec Aspose.Cells ?**
-   - Oui, il prend en charge CSV et JSON entre autres.
-3. **Que faire si la chaîne XML est mal formée ?**
-   - Implémentez la gestion des erreurs pour détecter les exceptions d’analyse.
-4. **Comment mettre à jour ma bibliothèque Aspose.Cells ?**
-   - Vérifiez les mises à jour dans votre outil de gestion des dépendances (Maven/Gradle).
-5. **Aspose.Cells est-il adapté aux applications d’entreprise ?**
-   - Absolument, il est conçu dans un souci de performance et d'évolutivité.
+**Comment gérer les fichiers XML volumineux ?**  
+Utilisez des analyseurs de streaming comme SAX pour plus d'efficacité.
+
+**Puis-je intégrer d’autres formats de données avec Aspose.Cells ?**  
+Oui, il prend en charge CSV et JSON entre autres.
+
+**Que faire si la chaîne XML est mal formée ?**  
+Implémentez la gestion des erreurs pour détecter les exceptions d’analyse.
+
+**Comment mettre à jour ma bibliothèque Aspose.Cells ?**  
+Vérifiez les mises à jour dans votre outil de gestion des dépendances (Maven/Gradle).
+
+**Aspose.Cells est-il adapté aux applications d’entreprise ?**  
+Absolument, il est conçu dans un souci de performance et d'évolutivité.
 
 ## Ressources
 

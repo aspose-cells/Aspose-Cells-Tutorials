@@ -173,16 +173,20 @@ Dans ce tutoriel, vous avez appris à charger un classeur Excel avec Aspose.Cell
 
 ## Section FAQ
 
-1. **Comment gérer des fichiers Excel volumineux avec Aspose.Cells ?**
-   - Utilisez des techniques efficaces de gestion de la mémoire et optimisez les opérations de lecture/écriture.
-2. **Puis-je modifier un fichier Excel existant à l'aide d'Aspose.Cells Java ?**
-   - Oui, vous pouvez charger le fichier, apporter des modifications et le réenregistrer sur le disque de manière transparente.
-3. **Quelle est la configuration système requise pour exécuter Aspose.Cells Java ?**
-   - Une version JDK 8 ou supérieure est recommandée avec l'IDE de votre choix.
-4. **Existe-t-il un moyen de gérer les erreurs lors du chargement du classeur ?**
-   - Implémentez la gestion des exceptions autour de votre code pour détecter et gérer efficacement tous les problèmes.
-5. **Comment puis-je vérifier si une plage nommée possède des liens externes ?**
-   - Utilisez le `getReferredAreas(true)` méthode et inspecter chaque `ReferredArea` pour les liens externes.
+**Comment gérer des fichiers Excel volumineux avec Aspose.Cells ?**  
+Utilisez des techniques efficaces de gestion de la mémoire et optimisez les opérations de lecture/écriture.
+
+**Puis-je modifier un fichier Excel existant à l'aide d'Aspose.Cells Java ?**  
+Oui, vous pouvez charger le fichier, apporter des modifications et le réenregistrer sur le disque de manière transparente.
+
+**Quelle est la configuration système requise pour exécuter Aspose.Cells Java ?**  
+Une version JDK 8 ou supérieure est recommandée avec l'IDE de votre choix.
+
+**Existe-t-il un moyen de gérer les erreurs lors du chargement du classeur ?**  
+Implémentez la gestion des exceptions autour de votre code pour détecter et gérer efficacement tous les problèmes.
+
+**Comment puis-je vérifier si une plage nommée possède des liens externes ?**  
+Utilisez le `getReferredAreas(true)` méthode et inspecter chaque `ReferredArea` pour les liens externes.
 
 ## Ressources
 - [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/java)

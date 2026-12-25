@@ -160,20 +160,20 @@ Siap untuk mencobanya? Terapkan apa yang telah Anda pelajari hari ini pada proye
 
 ## GYIK szekció
 
-1. **Apa cara terbaik untuk menginstal Aspose.Cells untuk Java?**
-   - Gunakan dependensi Maven atau Gradle untuk integrasi yang mulus ke dalam proses pembangunan Anda.
+**Apa cara terbaik untuk menginstal Aspose.Cells untuk Java?**  
+Gunakan dependensi Maven atau Gradle untuk integrasi yang mulus ke dalam proses pembangunan Anda.
 
-2. **Bisakah saya mengatur tinggi baris secara dinamis berdasarkan konten?**
-   - Ya, Anda dapat menghitung dan menyesuaikan tinggi baris secara terprogram dengan menganalisis ukuran konten.
+**Bisakah saya mengatur tinggi baris secara dinamis berdasarkan konten?**  
+Ya, Anda dapat menghitung dan menyesuaikan tinggi baris secara terprogram dengan menganalisis ukuran konten.
 
-3. **Bagaimana jika berkas Excel saya terlalu besar untuk ditangani secara efisien?**
-   - Pertimbangkan untuk mengoptimalkan struktur buku kerja atau memproses data dalam beberapa bagian.
+**Bagaimana jika berkas Excel saya terlalu besar untuk ditangani secara efisien?**  
+Pertimbangkan untuk mengoptimalkan struktur buku kerja atau memproses data dalam beberapa bagian.
 
-4. **Bagaimana cara memperoleh lisensi sementara untuk Aspose.Cells?**
-   - Látogassa meg a [Ideiglenes engedély oldal](https://purchase.aspose.com/temporary-license/) di situs web mereka.
+**Bagaimana cara memperoleh lisensi sementara untuk Aspose.Cells?**  
+Látogassa meg a [Ideiglenes engedély oldal](https://purchase.aspose.com/temporary-license/) di situs web mereka.
 
-5. **Di mana saya dapat menemukan lebih banyak contoh penggunaan Aspose.Cells untuk Java?**
-   - A [Aspose dokumentáció](https://reference.aspose.com/cells/java/) merupakan sumber yang bagus untuk panduan terperinci dan contoh kode.
+**Di mana saya dapat menemukan lebih banyak contoh penggunaan Aspose.Cells untuk Java?**  
+A [Aspose dokumentáció](https://reference.aspose.com/cells/java/) merupakan sumber yang bagus untuk panduan terperinci dan contoh kode.
 
 ## Erőforrás
 

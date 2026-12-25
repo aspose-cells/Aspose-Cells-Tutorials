@@ -110,16 +110,20 @@ Denemeye hazır mısınız? Ziyaret edin [Aspose belgeleri](https://reference.as
 
 ## SSS Bölümü
 
-1. **Yalnızca belirli sayfaları görüntüye nasıl dönüştürebilirim?**
-   - Kullanmak `WorkbookRender` Seçili çalışma sayfalarını işleme koymadan önce indeksleyerek.
-2. **Aspose.Cells büyük Excel dosyalarını verimli bir şekilde yönetebilir mi?**
-   - Evet, ancak optimum bellek yönetimini sağlayın ve mümkünse daha iyi performans için JVM ayarlarını düzenleyin.
-3. **TIFF dışında hangi dosya formatlarına aktarım yapabilirim?**
-   - Aspose.Cells PNG, JPEG ve BMP dahil olmak üzere birden fazla resim türünü destekler.
-4. **Aspose.Cells ile ilgili işleme sorunlarını nasıl giderebilirim?**
-   - Kontrol et `ImageOrPrintOptions` Yapılandırmayı yapın ve çalışma kitabının işlemeden önce düzgün bir şekilde yüklendiğinden emin olun.
-5. **Düzenli raporlama ihtiyaçları için bu süreci otomatikleştirmek mümkün müdür?**
-   - Kesinlikle! Aspose.Cells kullanarak komut dosyalarını planlayın ve raporları belirli aralıklarla dışa aktarın.
+**Yalnızca belirli sayfaları görüntüye nasıl dönüştürebilirim?**  
+Kullanmak `WorkbookRender` Seçili çalışma sayfalarını işleme koymadan önce indeksleyerek.
+
+**Aspose.Cells büyük Excel dosyalarını verimli bir şekilde yönetebilir mi?**  
+Evet, ancak optimum bellek yönetimini sağlayın ve mümkünse daha iyi performans için JVM ayarlarını düzenleyin.
+
+**TIFF dışında hangi dosya formatlarına aktarım yapabilirim?**  
+Aspose.Cells PNG, JPEG ve BMP dahil olmak üzere birden fazla resim türünü destekler.
+
+**Aspose.Cells ile ilgili işleme sorunlarını nasıl giderebilirim?**  
+Kontrol et `ImageOrPrintOptions` Yapılandırmayı yapın ve çalışma kitabının işlemeden önce düzgün bir şekilde yüklendiğinden emin olun.
+
+**Düzenli raporlama ihtiyaçları için bu süreci otomatikleştirmek mümkün müdür?**  
+Kesinlikle! Aspose.Cells kullanarak komut dosyalarını planlayın ve raporları belirli aralıklarla dışa aktarın.
 
 ## Kaynaklar
 - [Aspose Belgeleri](https://reference.aspose.com/cells/java/)

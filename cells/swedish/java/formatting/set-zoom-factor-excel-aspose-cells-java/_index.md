@@ -115,20 +115,21 @@ Du har lärt dig hur du ställer in zoomfaktorn för ett kalkylblad med Aspose.C
 Nästa steg kan innefatta att utforska mer komplexa Excel-manipulationer eller automatisera rapportgenereringsprocesser.
 
 ## FAQ-sektion
-1. **Vilken är den maximala zoomnivån jag kan ställa in med Aspose.Cells?**
-   - Du kan ställa in valfritt heltal mellan 10 och 400 som zoomfaktor.
 
-2. **Kan jag ändra zoomen på flera kalkylblad samtidigt?**
-   - Ja, iterera över din `WorksheetCollection` för att tillämpa ändringarna på alla ark.
+**Vilken är den maximala zoomnivån jag kan ställa in med Aspose.Cells?**  
+Du kan ställa in valfritt heltal mellan 10 och 400 som zoomfaktor.
 
-3. **Är det möjligt att återgå till standardzoomnivån programmatiskt?**
-   - Om du ställer in zoomfaktorn på 100 återställs standardvyn.
+**Kan jag ändra zoomen på flera kalkylblad samtidigt?**  
+Ja, iterera över din `WorksheetCollection` för att tillämpa ändringarna på alla ark.
 
-4. **Hur hanterar Aspose.Cells stora Excel-filer prestandamässigt?**
-   - Den är optimerad för prestanda, men överväg att dela upp mycket stora arbetsböcker i mindre om möjligt.
+**Är det möjligt att återgå till standardzoomnivån programmatiskt?**  
+Om du ställer in zoomfaktorn på 100 återställs standardvyn.
 
-5. **Kan jag använda den här funktionen med andra programmeringsspråk som stöds av Aspose.Cells?**
-   - Ja, liknande funktioner finns för .NET och andra plattformar som stöds av Aspose.Cells.
+**Hur hanterar Aspose.Cells stora Excel-filer prestandamässigt?**  
+Den är optimerad för prestanda, men överväg att dela upp mycket stora arbetsböcker i mindre om möjligt.
+
+**Kan jag använda den här funktionen med andra programmeringsspråk som stöds av Aspose.Cells?**  
+Ja, liknande funktioner finns för .NET och andra plattformar som stöds av Aspose.Cells.
 
 ## Resurser
 - **Dokumentation:** [Aspose.Cells Java-dokumentation](https://reference.aspose.com/cells/java/)

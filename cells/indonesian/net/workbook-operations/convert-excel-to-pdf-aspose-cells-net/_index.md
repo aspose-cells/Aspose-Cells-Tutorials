@@ -156,20 +156,21 @@ Ez az oktatóanyag végigvezetett az Excel-munkafüzetek létrehozásán és for
 **Cselekvésre ösztönzés**: Alkalmazd ezeket a technikákat a következő projektedben, hogy lásd, milyen különbséget jelentenek!
 
 ## GYIK szekció
-1. **Hogyan kezeljem a hiányzó betűtípusokat PDF-be konvertáláskor?**
-   - Győződjön meg arról, hogy a szükséges betűtípusok telepítve vannak a rendszerén, és szükség esetén használja a betűtípus-helyettesítési beállításokat.
-  
-2. **Konvertálhatok egyszerre több munkafüzetet?**
-   - Igen, végighaladhat a munkafüzet-elérési utak gyűjteményén, és ugyanazt az átalakítási logikát alkalmazhatja a kötegelt feldolgozáshoz.
 
-3. **Mi a nem törhető kötőjel használata az Excel cellákban?**
-   - nem törhető kötőjel megakadályozza a sortöréseket a szöveg ezen a pontján, ami hasznos az adatok integritásának megőrzése érdekében az átalakítások során.
+**Hogyan kezeljem a hiányzó betűtípusokat PDF-be konvertáláskor?**  
+Győződjön meg arról, hogy a szükséges betűtípusok telepítve vannak a rendszerén, és szükség esetén használja a betűtípus-helyettesítési beállításokat.
 
-4. **Hogyan szerezhetek ideiglenes Aspose.Cells licencet?**
-   - Ideiglenes engedélyt igényeljen rajtuk keresztül [vásárlási portál](https://purchase.aspose.com/temporary-license/).
+**Konvertálhatok egyszerre több munkafüzetet?**  
+Igen, végighaladhat a munkafüzet-elérési utak gyűjteményén, és ugyanazt az átalakítási logikát alkalmazhatja a kötegelt feldolgozáshoz.
 
-5. **Milyen előnyei vannak a PdfSaveOptions és az Aspose.Cells használatának?**
-   - Lehetővé teszi a dokumentummentés testreszabását, beleértve a betűtípus-helyettesítést és a renderelési beállításokat.
+**Mi a nem törhető kötőjel használata az Excel cellákban?**  
+nem törhető kötőjel megakadályozza a sortöréseket a szöveg ezen a pontján, ami hasznos az adatok integritásának megőrzése érdekében az átalakítások során.
+
+**Hogyan szerezhetek ideiglenes Aspose.Cells licencet?**  
+Ideiglenes engedélyt igényeljen rajtuk keresztül [vásárlási portál](https://purchase.aspose.com/temporary-license/).
+
+**Milyen előnyei vannak a PdfSaveOptions és az Aspose.Cells használatának?**  
+Lehetővé teszi a dokumentummentés testreszabását, beleértve a betűtípus-helyettesítést és a renderelési beállításokat.
 
 ## Erőforrás
 - **Dokumentáció**Részletes használati útmutatók itt: [Aspose dokumentáció](https://docs.aspose.com/cells/net/)

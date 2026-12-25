@@ -149,20 +149,20 @@ Siap untuk mempraktikkan pengetahuan ini? Lakukan eksperimen dengan membuat cont
 
 ## GYIK szekció
 
-1. **Apa cara terbaik untuk menyesuaikan ukuran sel secara dinamis dengan teks yang dibungkus di Java menggunakan Aspose.Cells?**
-   - Használat `autoFitRow` és `autoFitColumn` metode untuk menyesuaikan ukuran secara otomatis berdasarkan konten.
+**Apa cara terbaik untuk menyesuaikan ukuran sel secara dinamis dengan teks yang dibungkus di Java menggunakan Aspose.Cells?**  
+Használat `autoFitRow` és `autoFitColumn` metode untuk menyesuaikan ukuran secara otomatis berdasarkan konten.
 
-2. **Dapatkah saya menerapkan gaya yang berbeda pada teks yang dibungkus di beberapa sel?**
-   - Ya, buat berbagai objek Gaya dan terapkan secara individual sesuai kebutuhan.
+**Dapatkah saya menerapkan gaya yang berbeda pada teks yang dibungkus di beberapa sel?**  
+Ya, buat berbagai objek Gaya dan terapkan secara individual sesuai kebutuhan.
 
-3. **Bagaimana cara menangani pengecualian saat menyimpan file Excel menggunakan Aspose.Cells di Java?**
-   - Gunakan blok try-catch di sekitar `save` metode untuk menangkap IOExceptions yang mungkin terjadi.
+**Bagaimana cara menangani pengecualian saat menyimpan file Excel menggunakan Aspose.Cells di Java?**  
+Gunakan blok try-catch di sekitar `save` metode untuk menangkap IOExceptions yang mungkin terjadi.
 
-4. **Apakah ada cara untuk melihat perubahan sebelum menyimpan buku kerja dengan Aspose.Cells?**
-   - Meskipun pratinjau langsung tidak tersedia, Anda dapat meninjau nilai dan gaya sel secara terprogram sebelum menyimpan.
+**Apakah ada cara untuk melihat perubahan sebelum menyimpan buku kerja dengan Aspose.Cells?**  
+Meskipun pratinjau langsung tidak tersedia, Anda dapat meninjau nilai dan gaya sel secara terprogram sebelum menyimpan.
 
-5. **Bisakah pembungkusan teks diterapkan secara kondisional berdasarkan panjang konten di Java menggunakan Aspose.Cells?**
-   - Ya, terapkan logika yang memeriksa panjang konten dan terapkan pembungkusan teks sebagaimana mestinya.
+**Bisakah pembungkusan teks diterapkan secara kondisional berdasarkan panjang konten di Java menggunakan Aspose.Cells?**  
+Ya, terapkan logika yang memeriksa panjang konten dan terapkan pembungkusan teks sebagaimana mestinya.
 
 ## Erőforrás
 

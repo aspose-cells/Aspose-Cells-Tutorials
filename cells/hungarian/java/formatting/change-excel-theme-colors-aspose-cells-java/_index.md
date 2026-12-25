@@ -170,16 +170,21 @@ Ebben az oktatóanyagban azt vizsgáltuk meg, hogyan módosíthatók a téma sz�
 következő lépések közé tartozik az Aspose.Cells egyéb funkcióival való kísérletezés, vagy ezen változtatások integrálása a meglévő projektekbe. Érdemes lehet további funkciókat is megvizsgálni, például diagramkezelést vagy képletszámításokat.
 
 ## GYIK szekció
-1. **Mely Java verziók kompatibilisek az Aspose.Cells-szel?**
-   - Az Aspose.Cells for Java kompatibilis a JDK 8-as és újabb verzióival.
-2. **Hogyan szerezhetek ideiglenes licencet az Aspose.Cells-hez?**
-   - Ideiglenes engedély igénylése [itt](https://purchase.aspose.com/temporary-license/).
-3. **Módosíthatók a téma színei egyszerre több munkalapon is?**
-   - Igen, az egyes munkalapokon való végighaladva és a módosítások alkalmazásával.
-4. **Milyen gyakori problémák merülhetnek fel az Excel fájlok programozott módosításakor?**
-   - Gyakori problémák közé tartozik a fájlok sérülése, ha a munkafüzet nincs megfelelően mentve, vagy a memóriahibák nagy fájlok esetén.
-5. **Van mód a témamódosítások előnézetére a dokumentum mentése előtt?**
-   - Bár az Aspose.Cells nem biztosít közvetlen előnézeti funkciót, tesztelési célokra mentheti az Excel-fájl ideiglenes verzióit.
+
+**Mely Java verziók kompatibilisek az Aspose.Cells-szel?**  
+Az Aspose.Cells for Java kompatibilis a JDK 8-as és újabb verzióival.
+
+**Hogyan szerezhetek ideiglenes licencet az Aspose.Cells-hez?**  
+Ideiglenes engedély igénylése [itt](https://purchase.aspose.com/temporary-license/).
+
+**Módosíthatók a téma színei egyszerre több munkalapon is?**  
+Igen, az egyes munkalapokon való végighaladva és a módosítások alkalmazásával.
+
+**Milyen gyakori problémák merülhetnek fel az Excel fájlok programozott módosításakor?**  
+Gyakori problémák közé tartozik a fájlok sérülése, ha a munkafüzet nincs megfelelően mentve, vagy a memóriahibák nagy fájlok esetén.
+
+**Van mód a témamódosítások előnézetére a dokumentum mentése előtt?**  
+Bár az Aspose.Cells nem biztosít közvetlen előnézeti funkciót, tesztelési célokra mentheti az Excel-fájl ideiglenes verzióit.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

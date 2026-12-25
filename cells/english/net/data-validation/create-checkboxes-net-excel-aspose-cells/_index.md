@@ -118,16 +118,21 @@ In this guide, we explored how to enhance your Excel files with interactive chec
 **Next Steps**: Experiment by adding other types of controls or explore advanced features of Aspose.Cells to further improve your projects.
 
 ## FAQ Section
-1. **How do I install Aspose.Cells for a .NET Core project?**
-   - Use the `.NET CLI` command: `dotnet add package Aspose.Cells`.
-2. **Can I link multiple cells to one checkbox?**
-   - While you can't directly link multiple cells, you can use VBA or scripts to achieve similar functionality.
-3. **What if my checkbox doesn’t appear in Excel?**
-   - Check that your worksheet index is correct and ensure the dimensions allow visibility within the visible range of the spreadsheet.
-4. **Is there a limit to how many checkboxes I can add?**
-   - There are no explicit limits, but performance may degrade with excessive controls; manage resources wisely.
-5. **Can Aspose.Cells for .NET work offline?**
-   - Yes, once installed and licensed, you can use it without an internet connection.
+
+**How do I install Aspose.Cells for a .NET Core project?**  
+Use the `.NET CLI` command: `dotnet add package Aspose.Cells`.
+
+**Can I link multiple cells to one checkbox?**  
+While you can't directly link multiple cells, you can use VBA or scripts to achieve similar functionality.
+
+**What if my checkbox doesn’t appear in Excel?**  
+Check that your worksheet index is correct and ensure the dimensions allow visibility within the visible range of the spreadsheet.
+
+**Is there a limit to how many checkboxes I can add?**  
+There are no explicit limits, but performance may degrade with excessive controls; manage resources wisely.
+
+**Can Aspose.Cells for .NET work offline?**  
+Yes, once installed and licensed, you can use it without an internet connection.
 
 ## Resources
 - [Aspose.Cells Documentation](https://reference.aspose.com/cells/net/)

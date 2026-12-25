@@ -136,20 +136,20 @@ Vous avez appris à accéder aux projets VBA dans des classeurs Excel, à les pr
 
 ## Section FAQ
 
-1. **Comment obtenir une licence temporaire pour Aspose.Cells ?**
-   - Visite [ce lien](https://purchase.aspose.com/temporary-license/) pour demander un permis temporaire.
+**Comment obtenir une licence temporaire pour Aspose.Cells ?**  
+Visite [ce lien](https://purchase.aspose.com/temporary-license/) pour demander un permis temporaire.
 
-2. **Puis-je utiliser Aspose.Cells dans n’importe quelle application .NET ?**
-   - Oui, il prend en charge diverses applications .NET, notamment les projets Web et de bureau.
+**Puis-je utiliser Aspose.Cells dans n’importe quelle application .NET ?**  
+Oui, il prend en charge diverses applications .NET, notamment les projets Web et de bureau.
 
-3. **Existe-t-il un support pour les plates-formes 32 bits et 64 bits ?**
-   - Absolument ! Aspose.Cells fonctionne parfaitement sur différentes architectures de plateformes.
+**Existe-t-il un support pour les plates-formes 32 bits et 64 bits ?**  
+Absolument ! Aspose.Cells fonctionne parfaitement sur différentes architectures de plateformes.
 
-4. **Quels sont les avantages de protéger un projet VBA ?**
-   - Il empêche les modifications non autorisées, garantissant ainsi l'intégrité et la sécurité des données.
+**Quels sont les avantages de protéger un projet VBA ?**  
+Il empêche les modifications non autorisées, garantissant ainsi l'intégrité et la sécurité des données.
 
-5. **Comment puis-je optimiser les performances lors de l’utilisation de fichiers Excel volumineux ?**
-   - Mettez en œuvre les meilleures pratiques de gestion de la mémoire, telles que la suppression rapide des objets inutilisés.
+**Comment puis-je optimiser les performances lors de l’utilisation de fichiers Excel volumineux ?**  
+Mettez en œuvre les meilleures pratiques de gestion de la mémoire, telles que la suppression rapide des objets inutilisés.
 
 ## Ressources
 - [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/)

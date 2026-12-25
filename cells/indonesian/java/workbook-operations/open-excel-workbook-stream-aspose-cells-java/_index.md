@@ -139,20 +139,20 @@ Dalam panduan ini, kami telah membahas cara membuka buku kerja Excel dari aliran
 
 ## GYIK szekció
 
-1. **Apa keuntungan utama menggunakan Aspose.Cells untuk Java?**
-   - Menyediakan API komprehensif untuk manipulasi berkas Excel, mendukung format lama dan modern dengan mulus.
+**Apa keuntungan utama menggunakan Aspose.Cells untuk Java?**  
+Menyediakan API komprehensif untuk manipulasi berkas Excel, mendukung format lama dan modern dengan mulus.
 
-2. **Bisakah saya memproses berkas Excel tanpa menyimpannya ke disk terlebih dahulu?**
-   - Ya, Anda dapat memuat berkas langsung dari aliran, ideal untuk menangani data melalui jaringan atau aplikasi dalam memori.
+**Bisakah saya memproses berkas Excel tanpa menyimpannya ke disk terlebih dahulu?**  
+Ya, Anda dapat memuat berkas langsung dari aliran, ideal untuk menangani data melalui jaringan atau aplikasi dalam memori.
 
-3. **Apa saja masalah umum saat bekerja dengan aliran?**
-   - Lupa menutup aliran adalah kesalahan umum yang dapat menyebabkan kebocoran sumber daya.
+**Apa saja masalah umum saat bekerja dengan aliran?**  
+Lupa menutup aliran adalah kesalahan umum yang dapat menyebabkan kebocoran sumber daya.
 
-4. **Bagaimana cara menangani pengecualian selama operasi streaming?**
-   - Gunakan try-with-resources atau eksplisit `try-catch-finally` blok untuk memastikan sumber daya ditutup dengan benar jika terjadi kesalahan.
+**Bagaimana cara menangani pengecualian selama operasi streaming?**  
+Gunakan try-with-resources atau eksplisit `try-catch-finally` blok untuk memastikan sumber daya ditutup dengan benar jika terjadi kesalahan.
 
-5. **Apakah Aspose.Cells Java cocok untuk pemrosesan data skala besar?**
-   - Ya, penanganan dan manajemen memorinya yang efisien membuatnya ideal untuk aplikasi tingkat perusahaan.
+**Apakah Aspose.Cells Java cocok untuk pemrosesan data skala besar?**  
+Ya, penanganan dan manajemen memorinya yang efisien membuatnya ideal untuk aplikasi tingkat perusahaan.
 
 ## Erőforrás
 

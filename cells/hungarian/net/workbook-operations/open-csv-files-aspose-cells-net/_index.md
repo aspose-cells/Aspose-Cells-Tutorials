@@ -119,16 +119,21 @@ Ebben az oktatóanyagban megtanultad, hogyan nyithatsz meg hatékonyan CSV-fájl
 Készen állsz kipróbálni? Alkalmazd ezt a megoldást a következő projektedben!
 
 ## GYIK szekció
-1. **Hogyan kezelhetem hatékonyan a nagy CSV fájlokat?**
-   - Használjon streamelési lehetőségeket és kezelje a memóriát az adatok darabokban történő feldolgozásával.
-2. **Az Aspose.Cells a CSV-n kívül más fájlformátumokat is fel tud dolgozni?**
-   - Igen, számos táblázatformátumot támogat, beleértve az XLSX, XLS, ODS és egyebeket.
-3. **Van-e korlátozás az Aspose.Cells-szel megnyitható CSV fájlok méretére vonatkozóan?**
-   - Bár az Aspose.Cells rendkívül hatékony, győződjön meg arról, hogy a rendszere elegendő erőforrással rendelkezik a nagyon nagy fájlokhoz.
-4. **Milyen gyakori problémák merülhetnek fel CSV fájlok megnyitásakor?**
-   - A helytelen fájlelérési utak és az inkompatibilis elválasztójelek gyakori problémák; mindig ellenőrizze a fájlok integritását.
-5. **Hol találok további példákat az Aspose.Cells használatára C#-ban?**
-   - Ellenőrizze a hivatalos [Aspose dokumentáció](https://reference.aspose.com/cells/net/) részletes útmutatókért és kódmintákért.
+
+**Hogyan kezelhetem hatékonyan a nagy CSV fájlokat?**  
+Használjon streamelési lehetőségeket és kezelje a memóriát az adatok darabokban történő feldolgozásával.
+
+**Az Aspose.Cells a CSV-n kívül más fájlformátumokat is fel tud dolgozni?**  
+Igen, számos táblázatformátumot támogat, beleértve az XLSX, XLS, ODS és egyebeket.
+
+**Van-e korlátozás az Aspose.Cells-szel megnyitható CSV fájlok méretére vonatkozóan?**  
+Bár az Aspose.Cells rendkívül hatékony, győződjön meg arról, hogy a rendszere elegendő erőforrással rendelkezik a nagyon nagy fájlokhoz.
+
+**Milyen gyakori problémák merülhetnek fel CSV fájlok megnyitásakor?**  
+A helytelen fájlelérési utak és az inkompatibilis elválasztójelek gyakori problémák; mindig ellenőrizze a fájlok integritását.
+
+**Hol találok további példákat az Aspose.Cells használatára C#-ban?**  
+Ellenőrizze a hivatalos [Aspose dokumentáció](https://reference.aspose.com/cells/net/) részletes útmutatókért és kódmintákért.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells .NET dokumentáció](https://reference.aspose.com/cells/net/)

@@ -139,16 +139,21 @@ In deze tutorial leer je hoe je werkmappen kunt maken en bewerken met Aspose.Cel
 - Raadpleeg de Aspose.Cells-documentatie voor geavanceerde functionaliteiten zoals formuleberekeningen en draaitabellen.
 
 ## FAQ-sectie
-1. **Kan ik Aspose.Cells gebruiken zonder licentie?**
-   - Ja, u kunt het in de proefmodus gebruiken. Deze heeft echter beperkingen wat betreft de verwerkingsmogelijkheden.
-2. **Hoe ga ik om met grote datasets met Aspose.Cells?**
-   - Overweeg om uw gegevensstructuur te optimaliseren en efficiënte geheugenbeheerpraktijken te gebruiken.
-3. **Is het mogelijk om grafieken te maken in de werkmap?**
-   - Absoluut! Aspose.Cells ondersteunt het maken van diagrammen, zodat u gegevens effectief kunt visualiseren.
-4. **Kunnen meerdere vellen tegelijk als SVG worden opgeslagen?**
-   - Elk werkblad moet afzonderlijk als actief worden ingesteld voordat u het in SVG-formaat kunt opslaan.
-5. **Wat zijn enkele veelvoorkomende valkuilen bij het gebruik van Aspose.Cells voor Java?**
-   - Als u vergeet het geheugen te beheren, kunnen er resourcelekken ontstaan. Zorg ervoor dat u werkmapobjecten op de juiste manier verwijdert.
+
+**Kan ik Aspose.Cells gebruiken zonder licentie?**  
+Ja, u kunt het in de proefmodus gebruiken. Deze heeft echter beperkingen wat betreft de verwerkingsmogelijkheden.
+
+**Hoe ga ik om met grote datasets met Aspose.Cells?**  
+Overweeg om uw gegevensstructuur te optimaliseren en efficiënte geheugenbeheerpraktijken te gebruiken.
+
+**Is het mogelijk om grafieken te maken in de werkmap?**  
+Absoluut! Aspose.Cells ondersteunt het maken van diagrammen, zodat u gegevens effectief kunt visualiseren.
+
+**Kunnen meerdere vellen tegelijk als SVG worden opgeslagen?**  
+Elk werkblad moet afzonderlijk als actief worden ingesteld voordat u het in SVG-formaat kunt opslaan.
+
+**Wat zijn enkele veelvoorkomende valkuilen bij het gebruik van Aspose.Cells voor Java?**  
+Als u vergeet het geheugen te beheren, kunnen er resourcelekken ontstaan. Zorg ervoor dat u werkmapobjecten op de juiste manier verwijdert.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/cells/java/)

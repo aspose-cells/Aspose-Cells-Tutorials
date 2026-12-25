@@ -208,14 +208,14 @@ Aspose.Cells'in yeteneklerini daha fazla keşfetmek için şunları göz önünd
 
 ## SSS Bölümü
 
-1. **Lisans olmadan Aspose.Cells for .NET'i kullanabilir miyim?**
-   - Evet, kısıtlamalarla deneme modunda kullanabilir veya tam işlevsellik için geçici bir lisans alabilirsiniz.
+**Lisans olmadan Aspose.Cells for .NET'i kullanabilir miyim?**  
+Evet, kısıtlamalarla deneme modunda kullanabilir veya tam işlevsellik için geçici bir lisans alabilirsiniz.
 
-2. **Büyük veri kümelerini nasıl verimli bir şekilde yönetebilirim?**
-   - Bellek kullanımını etkili bir şekilde yönetmek için toplu işlemeyi kullanın ve DataTable yapınızı optimize edin.
+**Büyük veri kümelerini nasıl verimli bir şekilde yönetebilirim?**  
+Bellek kullanımını etkili bir şekilde yönetmek için toplu işlemeyi kullanın ve DataTable yapınızı optimize edin.
 
-3. **Aspose.Cells tüm .NET sürümleriyle uyumlu mudur?**
-   - Evet, hem .NET Framework hem de .NET Core/5+ sürümlerini destekliyor.
+**Aspose.Cells tüm .NET sürümleriyle uyumlu mudur?**  
+Evet, hem .NET Framework hem de .NET Core/5+ sürümlerini destekliyor.
 
-4. **Raporlarımın çıktı formatını özelleştirebilir miyim?**
-   - Kesinlikle! Aspose.Cells, raporlarınızı ihtiyaçlarınıza göre uyarlamanız için kapsamlı biçimlendirme seçenekleri sunar.
+**Raporlarımın çıktı formatını özelleştirebilir miyim?**  
+Kesinlikle! Aspose.Cells, raporlarınızı ihtiyaçlarınıza göre uyarlamanız için kapsamlı biçimlendirme seçenekleri sunar.

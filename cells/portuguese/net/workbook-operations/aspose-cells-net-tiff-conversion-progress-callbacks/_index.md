@@ -114,16 +114,22 @@ Para um desempenho ideal:
 Você aprendeu com sucesso a utilizar o Aspose.Cells para .NET para converter documentos do Excel em imagens TIFF com acompanhamento do progresso. Utilizando retornos de chamada, você pode controlar quais páginas são renderizadas e obter insights sobre o processo de conversão em tempo real.
 Pronto para colocar suas novas habilidades em prática? Experimente diferentes configurações e explore outras funcionalidades oferecidas pelo Aspose.Cells. Boa programação!
 ## Seção de perguntas frequentes
-1. **Para que é usado o Aspose.Cells for .NET?**
-   - É uma biblioteca projetada para criar, modificar e renderizar arquivos do Excel em vários formatos.
-2. **Como lidar com documentos grandes do Excel com o Aspose.Cells?**
-   - Otimize o uso de memória renderizando páginas seletivamente e descartando objetos quando não forem mais necessários.
-3. **Posso converter para outros formatos além de TIFF?**
-   - Sim, o Aspose.Cells suporta vários tipos de imagem, incluindo PNG, JPEG, BMP, etc.
-4. **Quais são os benefícios de usar retornos de chamada na conversão de documentos?**
-   - Os retornos de chamada fornecem monitoramento e controle em tempo real sobre quais páginas são convertidas, melhorando o desempenho e a flexibilidade.
-5. **Onde posso obter ajuda se tiver problemas com o Aspose.Cells?**
-   - Visite o [Fórum Aspose](https://forum.aspose.com/c/cells/9) para obter suporte ou consultar seu abrangente [documentação](https://reference.aspose.com/cells/net/).
+
+**Para que é usado o Aspose.Cells for .NET?**  
+É uma biblioteca projetada para criar, modificar e renderizar arquivos do Excel em vários formatos.
+
+**Como lidar com documentos grandes do Excel com o Aspose.Cells?**  
+Otimize o uso de memória renderizando páginas seletivamente e descartando objetos quando não forem mais necessários.
+
+**Posso converter para outros formatos além de TIFF?**  
+Sim, o Aspose.Cells suporta vários tipos de imagem, incluindo PNG, JPEG, BMP, etc.
+
+**Quais são os benefícios de usar retornos de chamada na conversão de documentos?**  
+Os retornos de chamada fornecem monitoramento e controle em tempo real sobre quais páginas são convertidas, melhorando o desempenho e a flexibilidade.
+
+**Onde posso obter ajuda se tiver problemas com o Aspose.Cells?**  
+Visite o [Fórum Aspose](https://forum.aspose.com/c/cells/9) para obter suporte ou consultar seu abrangente [documentação](https://reference.aspose.com/cells/net/).
+
 ## Recursos
 - **Documentação**: Explore guias detalhados e referências de API em [Documentação Aspose](https://reference.aspose.com/cells/net/)
 - **Download**: Obtenha a versão mais recente em [Lançamentos](https://releases.aspose.com/cells/net/)

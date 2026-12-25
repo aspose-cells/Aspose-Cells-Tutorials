@@ -260,20 +260,20 @@ En maîtrisant ces techniques, vous pouvez considérablement rationaliser vos fl
 
 ## Foire aux questions (FAQ)
 
-1.  **Qu'est-ce qu'Aspose.Cells pour Java ?**
-    * Aspose.Cells pour Java est une API Java robuste qui vous permet de créer, manipuler et convertir des fichiers Excel sans nécessiter l'installation de Microsoft Excel.
+**Qu'est-ce qu'Aspose.Cells pour Java ?**  
+Aspose.Cells pour Java est une API Java robuste qui vous permet de créer, manipuler et convertir des fichiers Excel sans nécessiter l'installation de Microsoft Excel.
 
-2.  **Puis-je appliquer une mise en forme conditionnelle aux tableaux que je crée ?**
-    * Oui, Aspose.Cells fournit une prise en charge complète de toutes les options de mise en forme conditionnelle d'Excel via son `FormatConditionCollection` API.
+**Puis-je appliquer une mise en forme conditionnelle aux tableaux que je crée ?**  
+Oui, Aspose.Cells fournit une prise en charge complète de toutes les options de mise en forme conditionnelle d'Excel via son `FormatConditionCollection` API.
 
-3.  **Quels types de graphiques sont pris en charge par Aspose.Cells pour Java ?**
-    * Aspose.Cells prend en charge une large gamme de types de graphiques Excel standard, notamment les graphiques à colonnes, à barres, à lignes, à secteurs, à aires, à nuages de points et bien d'autres.
+**Quels types de graphiques sont pris en charge par Aspose.Cells pour Java ?**  
+Aspose.Cells prend en charge une large gamme de types de graphiques Excel standard, notamment les graphiques à colonnes, à barres, à lignes, à secteurs, à aires, à nuages de points et bien d'autres.
 
-4.  **Est-il possible de protéger des parties spécifiques de mes classeurs Excel à l'aide d'Aspose.Cells ?**
-    * Absolument ! Vous pouvez appliquer différents niveaux de protection, notamment au niveau de la feuille, du classeur et même d'une plage de cellules spécifique, avec différents paramètres d'autorisation.
+**Est-il possible de protéger des parties spécifiques de mes classeurs Excel à l'aide d'Aspose.Cells ?**  
+Absolument ! Vous pouvez appliquer différents niveaux de protection, notamment au niveau de la feuille, du classeur et même d'une plage de cellules spécifique, avec différents paramètres d'autorisation.
 
-5.  **Aspose.Cells pour Java fonctionne-t-il avec différents formats de fichiers Excel ?**
-    * Oui, Aspose.Cells prend en charge un large éventail de formats de fichiers Excel, notamment XLS, XLSX, XLSM, XLSB, CSV et autres, pour les opérations de lecture et d'écriture.
+**Aspose.Cells pour Java fonctionne-t-il avec différents formats de fichiers Excel ?**  
+Oui, Aspose.Cells prend en charge un large éventail de formats de fichiers Excel, notamment XLS, XLSX, XLSM, XLSB, CSV et autres, pour les opérations de lecture et d'écriture.
 
 ## Ressources utiles
 

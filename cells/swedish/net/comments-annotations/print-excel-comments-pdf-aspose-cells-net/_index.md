@@ -114,20 +114,21 @@ Genom att följa den här guiden har du lärt dig hur du skriver ut kommentarer 
 **Nästa steg**Utforska ytterligare funktioner i Aspose.Cells, som datamanipulation eller diagramgenerering, för att ytterligare berika dina applikationer.
 
 ## FAQ-sektion
-1. **Hur installerar jag Aspose.Cells för .NET på mitt system?**
-   - Använd antingen .NET CLI eller pakethanteraren som visas ovan.
 
-2. **Kan jag skriva ut kommentarer inuti arket istället för i slutet?**
-   - Ja, använd `PrintCommentsType.PrintInPlace` för att uppnå denna effekt.
+**Hur installerar jag Aspose.Cells för .NET på mitt system?**  
+Använd antingen .NET CLI eller pakethanteraren som visas ovan.
 
-3. **Är Aspose.Cells gratis att använda?**
-   - En testversion är tillgänglig, men en licens krävs för längre tids användning.
+**Kan jag skriva ut kommentarer inuti arket istället för i slutet?**  
+Ja, använd `PrintCommentsType.PrintInPlace` för att uppnå denna effekt.
 
-4. **Vilka filformat kan jag exportera från Excel med Aspose.Cells?**
-   - Den stöder flera format inklusive PDF, XLSX, CSV och mer.
+**Är Aspose.Cells gratis att använda?**  
+En testversion är tillgänglig, men en licens krävs för längre tids användning.
 
-5. **Var kan jag hitta stöd om jag stöter på problem?**
-   - Besök det officiella Aspose-forumet för community- och professionell support.
+**Vilka filformat kan jag exportera från Excel med Aspose.Cells?**  
+Den stöder flera format inklusive PDF, XLSX, CSV och mer.
+
+**Var kan jag hitta stöd om jag stöter på problem?**  
+Besök det officiella Aspose-forumet för community- och professionell support.
 
 ## Resurser
 - [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/)

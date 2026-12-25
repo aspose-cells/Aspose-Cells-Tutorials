@@ -134,16 +134,21 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara menyempurnakan bagan E
 Siap untuk melangkah lebih jauh? Bereksperimenlah dengan berbagai jenis bagan dan penyesuaian, atau integrasikan bagan ini ke dalam alur kerja aplikasi yang lebih besar!
 
 ## GYIK szekció
-1. **Bagaimana cara menginstal Aspose.Cells untuk .NET jika saya menggunakan Visual Studio 2019?**
-   - Gunakan NuGet Package Manager untuk mencari dan menginstal `Aspose.Cells`.
-2. **Bisakah saya langsung menggunakan Aspose.Cells tanpa harus membeli lisensi?**
-   - Ya, Anda dapat memulai dengan uji coba gratis atau meminta lisensi sementara.
-3. **Apa saja jenis bagan lain yang didukung oleh Aspose.Cells untuk .NET?**
-   - Selain bagan Kolom, Aspose.Cells mendukung Pai, Garis, Batang, Area, dan banyak lagi.
-4. **Bagaimana cara memastikan bagan saya terlihat profesional dalam file Excel yang dibuat dengan Aspose.Cells?**
-   - Sesuaikan warna, gunakan garis kisi, dan manfaatkan opsi pemformatan seri untuk tampilan yang menawan.
-5. **Apakah ada batasan dalam penggunaan Aspose.Cells untuk .NET dalam hal ukuran atau kompleksitas data?**
-   - Meskipun Aspose.Cells menangani kumpulan data besar secara efisien, selalu pantau kinerja saat bekerja dengan bagan yang sangat rumit.
+
+**Bagaimana cara menginstal Aspose.Cells untuk .NET jika saya menggunakan Visual Studio 2019?**  
+Gunakan NuGet Package Manager untuk mencari dan menginstal `Aspose.Cells`.
+
+**Bisakah saya langsung menggunakan Aspose.Cells tanpa harus membeli lisensi?**  
+Ya, Anda dapat memulai dengan uji coba gratis atau meminta lisensi sementara.
+
+**Apa saja jenis bagan lain yang didukung oleh Aspose.Cells untuk .NET?**  
+Selain bagan Kolom, Aspose.Cells mendukung Pai, Garis, Batang, Area, dan banyak lagi.
+
+**Bagaimana cara memastikan bagan saya terlihat profesional dalam file Excel yang dibuat dengan Aspose.Cells?**  
+Sesuaikan warna, gunakan garis kisi, dan manfaatkan opsi pemformatan seri untuk tampilan yang menawan.
+
+**Apakah ada batasan dalam penggunaan Aspose.Cells untuk .NET dalam hal ukuran atau kompleksitas data?**  
+Meskipun Aspose.Cells menangani kumpulan data besar secara efisien, selalu pantau kinerja saat bekerja dengan bagan yang sangat rumit.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/net/)

@@ -182,16 +182,21 @@ Genom att implementera Aspose.Cells för Java kan du effektivt hantera HTML-mell
 Redo att ta dina Java-projekt till nästa nivå? Testa att implementera dessa lösningar idag och se vilken skillnad de gör i din datahantering!
 
 ## FAQ-sektion
-1. **Vad används Aspose.Cells för Java till?**
-   - Det är ett bibliotek utformat för att skapa, modifiera och konvertera Excel-filer i Java-applikationer.
-2. **Hur hanterar jag stora arbetsböcker med Aspose.Cells?**
-   - Optimera minnesanvändningen genom att bearbeta data i mindre bitar eller öka JVM-heapstorleken.
-3. **Kan jag använda Aspose.Cells utan att köpa en licens?**
-   - Ja, du kan börja med den kostnadsfria provperioden för att utforska dess funktioner, men ett köp krävs för långsiktig kommersiell användning.
-4. **Hur tar jag bort överflödiga mellanslag från HTML med hjälp av Java?**
-   - Använda `HtmlLoadOptions` och ställ in `deleteRedundantSpaces(true)` när du laddar ditt HTML-innehåll till en Aspose.Cells-arbetsbok.
-5. **Påverkar automatisk kolumnanpassning prestandan?**
-   - Automatisk anpassning kan vara resurskrävande för stora datamängder, så använd det med omsorg baserat på din datastorlek.
+
+**Vad används Aspose.Cells för Java till?**  
+Det är ett bibliotek utformat för att skapa, modifiera och konvertera Excel-filer i Java-applikationer.
+
+**Hur hanterar jag stora arbetsböcker med Aspose.Cells?**  
+Optimera minnesanvändningen genom att bearbeta data i mindre bitar eller öka JVM-heapstorleken.
+
+**Kan jag använda Aspose.Cells utan att köpa en licens?**  
+Ja, du kan börja med den kostnadsfria provperioden för att utforska dess funktioner, men ett köp krävs för långsiktig kommersiell användning.
+
+**Hur tar jag bort överflödiga mellanslag från HTML med hjälp av Java?**  
+Använda `HtmlLoadOptions` och ställ in `deleteRedundantSpaces(true)` när du laddar ditt HTML-innehåll till en Aspose.Cells-arbetsbok.
+
+**Påverkar automatisk kolumnanpassning prestandan?**  
+Automatisk anpassning kan vara resurskrävande för stora datamängder, så använd det med omsorg baserat på din datastorlek.
 
 ## Resurser
 - [Aspose.Cells Java-dokumentation](https://reference.aspose.com/cells/java/)

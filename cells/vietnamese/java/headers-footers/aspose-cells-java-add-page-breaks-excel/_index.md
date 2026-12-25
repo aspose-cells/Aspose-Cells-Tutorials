@@ -154,16 +154,21 @@ Bằng cách thành thạo các tính năng ngắt trang của Aspose.Cells for 
 - Thử nghiệm nhiều phương pháp khác nhau để xử lý hiệu quả các tập dữ liệu lớn.
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể thêm nhiều ngắt trang cùng lúc không?**
-   - Có, lặp lại qua các vị trí mong muốn của bạn và sử dụng `add()` phương pháp cho từng loại.
-2. **Điều gì xảy ra nếu tham chiếu ô không hợp lệ khi thêm ngắt trang?**
-   - Có thể xảy ra ngoại lệ; hãy đảm bảo rằng các tham chiếu ô là hợp lệ trong bối cảnh bảng tính.
-3. **Làm thế nào để xóa ngắt trang?**
-   - Sử dụng các phương pháp như `removeAt(int index)` để xóa các phần ngắt cụ thể khỏi bộ sưu tập.
-4. **Aspose.Cells Java có phù hợp để xử lý dữ liệu thời gian thực không?**
-   - Mặc dù có khả năng, hãy cân nhắc đến tác động về hiệu suất khi xử lý các tập dữ liệu lớn theo thời gian thực.
-5. **Thiết lập này có thể hoạt động với các ngôn ngữ khác không?**
-   - Có, Aspose cung cấp chức năng tương tự trên C#, Python và nhiều ngôn ngữ khác, vì vậy hãy xem tài liệu của họ để biết các triển khai cụ thể.
+
+**Tôi có thể thêm nhiều ngắt trang cùng lúc không?**  
+Có, lặp lại qua các vị trí mong muốn của bạn và sử dụng `add()` phương pháp cho từng loại.
+
+**Điều gì xảy ra nếu tham chiếu ô không hợp lệ khi thêm ngắt trang?**  
+Có thể xảy ra ngoại lệ; hãy đảm bảo rằng các tham chiếu ô là hợp lệ trong bối cảnh bảng tính.
+
+**Làm thế nào để xóa ngắt trang?**  
+Sử dụng các phương pháp như `removeAt(int index)` để xóa các phần ngắt cụ thể khỏi bộ sưu tập.
+
+**Aspose.Cells Java có phù hợp để xử lý dữ liệu thời gian thực không?**  
+Mặc dù có khả năng, hãy cân nhắc đến tác động về hiệu suất khi xử lý các tập dữ liệu lớn theo thời gian thực.
+
+**Thiết lập này có thể hoạt động với các ngôn ngữ khác không?**  
+Có, Aspose cung cấp chức năng tương tự trên C#, Python và nhiều ngôn ngữ khác, vì vậy hãy xem tài liệu của họ để biết các triển khai cụ thể.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/cells/java/)

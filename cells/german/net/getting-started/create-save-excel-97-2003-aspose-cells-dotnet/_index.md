@@ -209,21 +209,21 @@ Entdecken Sie weitere Funktionen von Aspose.Cells, indem Sie sich die [Dokumenta
 
 ### Häufig gestellte Fragen
 
-1. **Kann ich Arbeitsmappen in anderen Formaten speichern als `.xls`?**
-   - Ja, Aspose.Cells unterstützt verschiedene Formate, darunter `.xlsx`, `.csv`, `.pdf`und mehr.
+**Kann ich Arbeitsmappen in anderen Formaten speichern als `.xls`?**  
+Ja, Aspose.Cells unterstützt verschiedene Formate, darunter `.xlsx`, `.csv`, `.pdf`und mehr.
 
-2. **Was sind die Systemanforderungen für die Verwendung von Aspose.Cells?**
-   - Es läuft in jeder .NET-Umgebung (Windows, Linux, macOS) mit Unterstützung für .NET Core, .NET Framework oder .NET Standard.
+**Was sind die Systemanforderungen für die Verwendung von Aspose.Cells?**  
+Es läuft in jeder .NET-Umgebung (Windows, Linux, macOS) mit Unterstützung für .NET Core, .NET Framework oder .NET Standard.
 
-3. **Wie gehe ich mit großen Datensätzen in Excel-Dateien um?**
-   - Verwenden Sie effiziente Speicherverwaltungstechniken und ziehen Sie die asynchrone Verarbeitung großer Dateien in Betracht.
+**Wie gehe ich mit großen Datensätzen in Excel-Dateien um?**  
+Verwenden Sie effiziente Speicherverwaltungstechniken und ziehen Sie die asynchrone Verarbeitung großer Dateien in Betracht.
 
-4. **Gibt es eine Begrenzung für die Anzahl der Blätter, die ich erstellen kann?**
-   - Es gibt keine strikte Begrenzung, aber bei einer übermäßigen Anzahl von Blättern oder einem übermäßigen Datenvolumen kann die Leistung nachlassen.
+**Gibt es eine Begrenzung für die Anzahl der Blätter, die ich erstellen kann?**  
+Es gibt keine strikte Begrenzung, aber bei einer übermäßigen Anzahl von Blättern oder einem übermäßigen Datenvolumen kann die Leistung nachlassen.
 
-5. **Was soll ich tun, wenn meine gespeicherte Datei in Excel 97-2003 nicht geöffnet werden kann?**
-   - Stellen Sie sicher, dass Sie `SaveFormat.Excel97To2003` und überprüfen Sie die Kompatibilitätseinstellungen auf Ihrem System.
-   - Überprüfen Sie, ob Sie Funktionen verwenden, die im 97-2003-Format nicht unterstützt werden.
+**Was soll ich tun, wenn meine gespeicherte Datei in Excel 97-2003 nicht geöffnet werden kann?**  
+Stellen Sie sicher, dass Sie `SaveFormat.Excel97To2003` und überprüfen Sie die Kompatibilitätseinstellungen auf Ihrem System.
+- Überprüfen Sie, ob Sie Funktionen verwenden, die im 97-2003-Format nicht unterstützt werden.
 
 Erkunden Sie diese Ressourcen, um Ihr Verständnis von Aspose.Cells zu vertiefen:
 

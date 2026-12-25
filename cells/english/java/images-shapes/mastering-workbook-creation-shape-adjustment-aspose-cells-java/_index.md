@@ -153,20 +153,20 @@ Try implementing this solution in your next project and experience how Aspose.Ce
 
 ## FAQ Section
 
-1. **How do I handle large files efficiently?**
-   - Use streaming APIs provided by Aspose.Cells for processing large datasets without consuming excessive memory.
+**How do I handle large files efficiently?**  
+Use streaming APIs provided by Aspose.Cells for processing large datasets without consuming excessive memory.
 
-2. **Can I modify multiple shapes at once?**
-   - Yes, iterate through the `getShapes()` collection and apply changes to each shape programmatically.
+**Can I modify multiple shapes at once?**  
+Yes, iterate through the `getShapes()` collection and apply changes to each shape programmatically.
 
-3. **What if a shape type is not supported in Java?**
-   - Check [Aspose documentation](https://reference.aspose.com/cells/java/) for compatibility lists or consider alternative approaches like image overlays.
+**What if a shape type is not supported in Java?**  
+Check [Aspose documentation](https://reference.aspose.com/cells/java/) for compatibility lists or consider alternative approaches like image overlays.
 
-4. **How do I ensure my code runs on different operating systems?**
-   - Aspose.Cells abstracts OS-level file handling, making it cross-platform. Ensure your JDK is correctly set up on each system.
+**How do I ensure my code runs on different operating systems?**  
+Aspose.Cells abstracts OS-level file handling, making it cross-platform. Ensure your JDK is correctly set up on each system.
 
-5. **Is there a way to automate Excel tasks without coding?**
-   - While Aspose.Cells focuses on programmatic solutions, consider using VBA scripts for non-coding automation within Excel itself.
+**Is there a way to automate Excel tasks without coding?**  
+While Aspose.Cells focuses on programmatic solutions, consider using VBA scripts for non-coding automation within Excel itself.
 
 ## Resources
 - **Documentation**: [Aspose.Cells Java Reference](https://reference.aspose.com/cells/java/)

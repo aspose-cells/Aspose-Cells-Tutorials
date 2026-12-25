@@ -147,20 +147,20 @@ Daha derinlere dalmaya hazır mısınız? Bu çözümü bir sonraki projenizde u
 
 ## SSS Bölümü
 
-1. **Java için Aspose.Cells ne için kullanılır?**
-   - Excel dosyalarını programlı olarak düzenlemek için kullanılan, veri işleme ve otomasyon için ideal bir kütüphanedir.
+**Java için Aspose.Cells ne için kullanılır?**  
+Excel dosyalarını programlı olarak düzenlemek için kullanılan, veri işleme ve otomasyon için ideal bir kütüphanedir.
 
-2. **Birden fazla harici bağlantıyı nasıl yönetebilirim?**
-   - Üzerinden yineleme yapın `getDataConnections()` Her bağlantıyı ayrı ayrı yönetmek için dizi.
+**Birden fazla harici bağlantıyı nasıl yönetebilirim?**  
+Üzerinden yineleme yapın `getDataConnections()` Her bağlantıyı ayrı ayrı yönetmek için dizi.
 
-3. **Web dışı sorgu bağlantılarına erişebilir miyim?**
-   - Evet, onları belirli türlerine göre gruplandırın, benzer şekilde `WebQueryConnection`.
+**Web dışı sorgu bağlantılarına erişebilir miyim?**  
+Evet, onları belirli türlerine göre gruplandırın, benzer şekilde `WebQueryConnection`.
 
-4. **Çalışma kitabımın harici bağlantıları yoksa ne olur?**
-   - Kod boş bir dizi döndürecektir; Excel dosyanızın doğru şekilde ayarlandığından emin olun.
+**Çalışma kitabımın harici bağlantıları yoksa ne olur?**  
+Kod boş bir dizi döndürecektir; Excel dosyanızın doğru şekilde ayarlandığından emin olun.
 
-5. **Büyük çalışma kitaplarını nasıl verimli bir şekilde yönetebilirim?**
-   - Java ortamını optimize edin ve gelişmiş performans için verileri parçalar halinde işleyin.
+**Büyük çalışma kitaplarını nasıl verimli bir şekilde yönetebilirim?**  
+Java ortamını optimize edin ve gelişmiş performans için verileri parçalar halinde işleyin.
 
 ## Kaynaklar
 

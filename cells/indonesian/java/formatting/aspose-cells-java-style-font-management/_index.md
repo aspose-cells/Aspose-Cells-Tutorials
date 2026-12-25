@@ -136,16 +136,21 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara menginisialisasi buku 
 **Következő lépések**Bereksperimenlah dengan opsi gaya tambahan atau integrasikan Aspose.Cells ke dalam aplikasi yang lebih besar untuk melihat apa lagi yang dapat dilakukannya!
 
 ## GYIK szekció
-1. **Apa kegunaan utama Aspose.Cells untuk Java?**
-   - Memungkinkan manipulasi dan pengelolaan file Excel secara komprehensif dalam aplikasi Java.
-2. **Bagaimana cara memberi gaya pada beberapa sel sekaligus?**
-   - Beriterasi melalui rentang sel dan terapkan gaya secara terprogram.
-3. **Bisakah saya mengubah ukuran font menggunakan Aspose.Cells?**
-   - Ya, akses `Font` properti objek untuk menyesuaikan ukuran sesuai kebutuhan.
-4. **Bagaimana jika berkas Excel saya tidak dimuat dengan benar?**
-   - Periksa jalur berkas Anda dan pastikan Anda telah mengatur dependensi dengan benar.
-5. **Apakah ada cara untuk menerapkan gaya secara kondisional?**
-   - Memanfaatkan logika Java untuk menentukan kondisi di mana gaya harus diterapkan.
+
+**Apa kegunaan utama Aspose.Cells untuk Java?**  
+Memungkinkan manipulasi dan pengelolaan file Excel secara komprehensif dalam aplikasi Java.
+
+**Bagaimana cara memberi gaya pada beberapa sel sekaligus?**  
+Beriterasi melalui rentang sel dan terapkan gaya secara terprogram.
+
+**Bisakah saya mengubah ukuran font menggunakan Aspose.Cells?**  
+Ya, akses `Font` properti objek untuk menyesuaikan ukuran sesuai kebutuhan.
+
+**Bagaimana jika berkas Excel saya tidak dimuat dengan benar?**  
+Periksa jalur berkas Anda dan pastikan Anda telah mengatur dependensi dengan benar.
+
+**Apakah ada cara untuk menerapkan gaya secara kondisional?**  
+Memanfaatkan logika Java untuk menentukan kondisi di mana gaya harus diterapkan.
 
 ## Erőforrás
 Untuk informasi lebih lanjut, rujuk sumber daya berikut:

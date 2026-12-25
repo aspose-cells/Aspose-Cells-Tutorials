@@ -196,13 +196,18 @@ Door deze essentiële functies van Aspose.Cells voor Java onder de knie te krijg
 Ontdek meer door te duiken in de uitgebreide informatie van Aspose.Cells [documentatie](https://reference.aspose.com/cells/java/) of probeer het te integreren met andere Java-systemen voor verbeterde functionaliteit.
 
 ## FAQ-sectie
-1. **Wat is Aspose.Cells voor Java?**
-   - Het is een krachtige bibliotheek voor het beheren van Excel-bestanden in Java-toepassingen, waardoor gegevensbewerking en automatiseringstaken eenvoudiger worden.
-2. **Hoe stel ik afdruktitels in met Aspose.Cells?**
-   - Gebruik de `PageSetup.setPrintTitleColumns()` En `setPrintTitleRows()` Methoden om kolommen en rijen te definiëren als afdruktitels.
-3. **Kan Aspose.Cells grote Excel-bestanden efficiënt verwerken?**
-   - Ja, met goed resourcebeheer en door de aanbevolen procedures voor geheugengebruik te volgen.
-4. **Wat zijn enkele veelvoorkomende use cases voor Aspose.Cells in Java?**
-   - Populaire toepassingen zijn financiële rapportages, gegevensexport en het genereren van dynamische sjablonen.
-5. **Hoe kan ik problemen met Aspose.Cells oplossen?**
-   - Raadpleeg de [officiële documentatie](https://reference.aspose.com/cells/java/) of zoek ondersteuning op de communityforums.
+
+**Wat is Aspose.Cells voor Java?**  
+Het is een krachtige bibliotheek voor het beheren van Excel-bestanden in Java-toepassingen, waardoor gegevensbewerking en automatiseringstaken eenvoudiger worden.
+
+**Hoe stel ik afdruktitels in met Aspose.Cells?**  
+Gebruik de `PageSetup.setPrintTitleColumns()` En `setPrintTitleRows()` Methoden om kolommen en rijen te definiëren als afdruktitels.
+
+**Kan Aspose.Cells grote Excel-bestanden efficiënt verwerken?**  
+Ja, met goed resourcebeheer en door de aanbevolen procedures voor geheugengebruik te volgen.
+
+**Wat zijn enkele veelvoorkomende use cases voor Aspose.Cells in Java?**  
+Populaire toepassingen zijn financiële rapportages, gegevensexport en het genereren van dynamische sjablonen.
+
+**Hoe kan ik problemen met Aspose.Cells oplossen?**  
+Raadpleeg de [officiële documentatie](https://reference.aspose.com/cells/java/) of zoek ondersteuning op de communityforums.

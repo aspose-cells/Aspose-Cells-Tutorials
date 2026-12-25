@@ -119,16 +119,21 @@ Bây giờ bạn đã thành thạo cách tạo hình ảnh PNG trong suốt t�
 Hãy thử chuyển đổi các loại trang tính khác nhau và khám phá các tính năng tùy chỉnh bổ sung do Aspose.Cells cung cấp. Nếu bạn gặp bất kỳ thách thức nào, hãy tham khảo diễn đàn Aspose để được hỗ trợ.
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể chuyển đổi nhiều trang tính thành hình ảnh cùng lúc không?**
-   - Có, lặp lại từng bảng tính bằng cách sử dụng vòng lặp và áp dụng `SheetRender` cho mỗi người.
-2. **Tôi phải xử lý các định dạng hình ảnh khác nhau như thế nào?**
-   - Sử dụng `ImageOrPrintOptions.ImageType` để chỉ định định dạng mong muốn (ví dụ: JPEG, BMP).
-3. **Tôi phải làm gì nếu tệp PNG của tôi không hiển thị chính xác trên trang web?**
-   - Kiểm tra cài đặt độ trong suốt và đảm bảo trang web của bạn hỗ trợ độ trong suốt PNG.
-4. **Có thể xử lý hàng loạt nhiều tệp Excel không?**
-   - Hoàn toàn đúng. Sử dụng các thao tác hệ thống tệp để lặp qua các thư mục tệp Excel.
-5. **Làm thế nào để giảm kích thước hình ảnh đầu ra mà không làm giảm chất lượng?**
-   - Điều chỉnh độ phân giải hoặc nén hình ảnh sau khi tạo bằng thư viện bên ngoài.
+
+**Tôi có thể chuyển đổi nhiều trang tính thành hình ảnh cùng lúc không?**  
+Có, lặp lại từng bảng tính bằng cách sử dụng vòng lặp và áp dụng `SheetRender` cho mỗi người.
+
+**Tôi phải xử lý các định dạng hình ảnh khác nhau như thế nào?**  
+Sử dụng `ImageOrPrintOptions.ImageType` để chỉ định định dạng mong muốn (ví dụ: JPEG, BMP).
+
+**Tôi phải làm gì nếu tệp PNG của tôi không hiển thị chính xác trên trang web?**  
+Kiểm tra cài đặt độ trong suốt và đảm bảo trang web của bạn hỗ trợ độ trong suốt PNG.
+
+**Có thể xử lý hàng loạt nhiều tệp Excel không?**  
+Hoàn toàn đúng. Sử dụng các thao tác hệ thống tệp để lặp qua các thư mục tệp Excel.
+
+**Làm thế nào để giảm kích thước hình ảnh đầu ra mà không làm giảm chất lượng?**  
+Điều chỉnh độ phân giải hoặc nén hình ảnh sau khi tạo bằng thư viện bên ngoài.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

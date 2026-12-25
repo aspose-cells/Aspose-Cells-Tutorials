@@ -178,16 +178,20 @@ Trong hướng dẫn này, bạn đã học cách cập nhật các mục slicer
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Cells là gì?**
-   - Aspose.Cells for .NET là một thư viện cho phép các nhà phát triển làm việc với các tệp Excel theo cách lập trình.
-2. **Làm thế nào để cài đặt Aspose.Cells vào dự án của tôi?**
-   - Bạn có thể thêm nó thông qua .NET CLI hoặc NuGet Package Manager như đã trình bày trước đó.
-3. **Tôi có thể sử dụng Aspose.Cells miễn phí không?**
-   - Có, bạn có thể tải xuống phiên bản dùng thử để kiểm tra các tính năng trước khi mua giấy phép.
-4. **Slicer trong Excel là gì?**
-   - Bộ lọc cung cấp các điều khiển lọc tương tác giúp lọc dữ liệu trong bảng tổng hợp và biểu đồ dễ dàng.
-5. **Tôi có được hỗ trợ nếu gặp vấn đề không?**
-   - Có, Aspose cung cấp hỗ trợ thông qua [diễn đàn](https://forum.aspose.com/c/cells/9).
+**Aspose.Cells là gì?**  
+Aspose.Cells for .NET là một thư viện cho phép các nhà phát triển làm việc với các tệp Excel theo cách lập trình.
+
+**Làm thế nào để cài đặt Aspose.Cells vào dự án của tôi?**  
+Bạn có thể thêm nó thông qua .NET CLI hoặc NuGet Package Manager như đã trình bày trước đó.
+
+**Tôi có thể sử dụng Aspose.Cells miễn phí không?**  
+Có, bạn có thể tải xuống phiên bản dùng thử để kiểm tra các tính năng trước khi mua giấy phép.
+
+**Slicer trong Excel là gì?**  
+Bộ lọc cung cấp các điều khiển lọc tương tác giúp lọc dữ liệu trong bảng tổng hợp và biểu đồ dễ dàng.
+
+**Tôi có được hỗ trợ nếu gặp vấn đề không?**  
+Có, Aspose cung cấp hỗ trợ thông qua [diễn đàn](https://forum.aspose.com/c/cells/9).
 
 ## Tài nguyên
 

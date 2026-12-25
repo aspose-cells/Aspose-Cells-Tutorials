@@ -108,16 +108,21 @@ Megtanultad, hogyan nyithatsz meg egy Excel 2007 XLSX fájlt, és hogyan kérhet
 Készen állsz a továbblépésre? Kísérletezz az Aspose.Cells különböző képességeivel, és nézd meg, hogyan javíthatják Java alkalmazásaid teljesítményét.
 
 ## GYIK szekció
-1. **Mi a különbség az XLS és az XLSX fájlok között?**
-   - Az XLS egy régebbi Excel formátum, míg az XLSX egy újabb, XML-alapú formátum, amelyet az Excel 2007-ben vezettek be.
-2. **Használhatom az Aspose.Cells-t más táblázatformátumokkal, például CSV-vel vagy ODS-szel?**
-   - Igen, az Aspose.Cells az Excelen kívül számos más fájlformátumot is támogat.
-3. **Hogyan kezeljem a kivételeket fájlok megnyitásakor?**
-   - Használjon try-catch blokkokat a kivételek kezelésére, például `FileNotFoundException`.
-4. **Van-e méretkorlát az Aspose.Cells-szel feldolgozható Excel-fájlokra vonatkozóan?**
-   - A könyvtár nagy adathalmazok kezelésére készült, de a teljesítmény a rendszer erőforrásaitól függően változhat.
-5. **Módosíthatok egy Excel fájlt az Aspose.Cells-szel való megnyitás után?**
-   - Természetesen! Az Aspose.Cells gazdag funkciókészletével szerkesztheted és mentheted a munkafüzet módosításait.
+
+**Mi a különbség az XLS és az XLSX fájlok között?**  
+Az XLS egy régebbi Excel formátum, míg az XLSX egy újabb, XML-alapú formátum, amelyet az Excel 2007-ben vezettek be.
+
+**Használhatom az Aspose.Cells-t más táblázatformátumokkal, például CSV-vel vagy ODS-szel?**  
+Igen, az Aspose.Cells az Excelen kívül számos más fájlformátumot is támogat.
+
+**Hogyan kezeljem a kivételeket fájlok megnyitásakor?**  
+Használjon try-catch blokkokat a kivételek kezelésére, például `FileNotFoundException`.
+
+**Van-e méretkorlát az Aspose.Cells-szel feldolgozható Excel-fájlokra vonatkozóan?**  
+A könyvtár nagy adathalmazok kezelésére készült, de a teljesítmény a rendszer erőforrásaitól függően változhat.
+
+**Módosíthatok egy Excel fájlt az Aspose.Cells-szel való megnyitás után?**  
+Természetesen! Az Aspose.Cells gazdag funkciókészletével szerkesztheted és mentheted a munkafüzet módosításait.
 
 ## Erőforrás
 - [Aspose.Cells Java dokumentáció](https://reference.aspose.com/cells/java/)

@@ -187,20 +187,20 @@ Következő lépésként érdemes lehet megfontolni az Aspose.Cells fejlettebb f
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells Java-ban?**
-   - Az Aspose.Cells for Java egy olyan függvénytár, amely lehetővé teszi az Excel-fájlok programozott kezelését Java alkalmazásokban.
+**Mi az Aspose.Cells Java-ban?**  
+Az Aspose.Cells for Java egy olyan függvénytár, amely lehetővé teszi az Excel-fájlok programozott kezelését Java alkalmazásokban.
 
-2. **Hogyan tudom beállítani az Aspose.Cells könyvtárat?**
-   - A beállításhoz Maven vagy Gradle használatával a megfelelő függőség hozzáadásával végezd el a projekt konfigurációs fájlját.
+**Hogyan tudom beállítani az Aspose.Cells könyvtárat?**  
+A beállításhoz Maven vagy Gradle használatával a megfelelő függőség hozzáadásával végezd el a projekt konfigurációs fájlját.
 
-3. **Módosíthatok más függvényeket is a SZUM függvényen kívül?**
-   - Igen, meghosszabbíthatod a `AbstractCalculationEngine` az Excel által támogatott függvények testreszabásához.
+**Módosíthatok más függvényeket is a SZUM függvényen kívül?**  
+Igen, meghosszabbíthatod a `AbstractCalculationEngine` az Excel által támogatott függvények testreszabásához.
 
-4. **Milyen gyakori problémák vannak az egyedi motorokkal?**
-   - Gyakori problémák közé tartoznak a helytelen metódus-felülírások és az elavult könyvtárverziók miatti kompatibilitási problémák.
+**Milyen gyakori problémák vannak az egyedi motorokkal?**  
+Gyakori problémák közé tartoznak a helytelen metódus-felülírások és az elavult könyvtárverziók miatti kompatibilitási problémák.
 
-5. **Hol találok további információt az Aspose.Cells for Java-ról?**
-   - Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/java/) részletes útmutatókért és API-referenciákért.
+**Hol találok további információt az Aspose.Cells for Java-ról?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/java/) részletes útmutatókért és API-referenciákért.
 
 ## Erőforrás
 

@@ -171,16 +171,20 @@ By mastering row and column grouping in Aspose.Cells, you can significantly enha
 
 ## FAQ Section
 
-1. **How do I handle exceptions when using FileStream?**
-   - Use try-catch blocks around file operations to manage exceptions gracefully.
-2. **Can I group rows and columns in a single operation?**
-   - Yes, but it's often clearer to perform these actions separately for readability.
-3. **What if my file is too large to open quickly?**
-   - Consider using Aspose.Cells' streaming load options to handle large files more efficiently.
-4. **How do I restore hidden rows/columns?** 
-   - Use `worksheet.Cells.UngroupRows` or `worksheet.Cells.UngroupColumns`.
-5. **What are the licensing requirements for commercial use?**
-   - Commercial applications require a purchased license; refer to [Aspose Purchase](https://purchase.aspose.com/buy).
+**How do I handle exceptions when using FileStream?**  
+Use try-catch blocks around file operations to manage exceptions gracefully.
+
+**Can I group rows and columns in a single operation?**  
+Yes, but it's often clearer to perform these actions separately for readability.
+
+**What if my file is too large to open quickly?**  
+Consider using Aspose.Cells' streaming load options to handle large files more efficiently.
+
+**How do I restore hidden rows/columns?**  
+Use `worksheet.Cells.UngroupRows` or `worksheet.Cells.UngroupColumns`.
+
+**What are the licensing requirements for commercial use?**  
+Commercial applications require a purchased license; refer to [Aspose Purchase](https://purchase.aspose.com/buy).
 
 ## Resources
 

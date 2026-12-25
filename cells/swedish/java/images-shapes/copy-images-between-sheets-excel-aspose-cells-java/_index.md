@@ -176,16 +176,20 @@ För att ytterligare förstå, utforska fler funktioner i Aspose.Cells eller int
 
 ## FAQ-sektion
 
-1. **Hur uppdaterar jag skalan på en kopierad bild?**
-   - Du kan justera `WidthScale` och `HeightScale` parametrar i `add` metod för att ändra storleken proportionellt.
-2. **Kan jag kopiera flera bilder samtidigt?**
-   - Ja, loopa igenom samlingen med `getPictures().size()` och tillämpa kopieringslogiken för varje bild.
-3. **Vad händer om arbetsbladet inte finns?**
-   - Aspose.Cells kommer att utlösa ett undantag; hantera det genom att kontrollera om arket finns innan man försöker komma åt det.
-4. **Finns det något sätt att automatisera den här processen för flera arbetsböcker?**
-   - Implementera en loop som itererar genom alla filer i en katalog och tillämpa dessa steg på varje fil.
-5. **Hur kan jag åtgärda licensrelaterade fel?**
-   - Se till att din licensfils sökväg är korrekt och att du har initierat den innan du skapar några arbetsboksobjekt.
+**Hur uppdaterar jag skalan på en kopierad bild?**  
+Du kan justera `WidthScale` och `HeightScale` parametrar i `add` metod för att ändra storleken proportionellt.
+
+**Kan jag kopiera flera bilder samtidigt?**  
+Ja, loopa igenom samlingen med `getPictures().size()` och tillämpa kopieringslogiken för varje bild.
+
+**Vad händer om arbetsbladet inte finns?**  
+Aspose.Cells kommer att utlösa ett undantag; hantera det genom att kontrollera om arket finns innan man försöker komma åt det.
+
+**Finns det något sätt att automatisera den här processen för flera arbetsböcker?**  
+Implementera en loop som itererar genom alla filer i en katalog och tillämpa dessa steg på varje fil.
+
+**Hur kan jag åtgärda licensrelaterade fel?**  
+Se till att din licensfils sökväg är korrekt och att du har initierat den innan du skapar några arbetsboksobjekt.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/cells/java/)

@@ -128,20 +128,20 @@ book.Save($"{OutputDir}/output.html", saveOptions);
 
 ## 常見問題部分
 
-1. **如何安裝 Aspose.Cells？**
-   - 使用 .NET CLI 或套件管理器將 Aspose.Cells 新增到您的專案中。
+**如何安裝 Aspose.Cells？**  
+使用 .NET CLI 或套件管理器將 Aspose.Cells 新增到您的專案中。
 
-2. **什麼是 `SmoothingMode` 為了？**
-   - 它透過減少圖形和文字中的鋸齒邊緣來提高影像品質。
+**什麼是 `SmoothingMode` 為了？**  
+它透過減少圖形和文字中的鋸齒邊緣來提高影像品質。
 
-3. **我可以一次轉換多個電子表格嗎？**
-   - 是的，使用循環迭代目錄中的檔案進行批次處理。
+**我可以一次轉換多個電子表格嗎？**  
+是的，使用循環迭代目錄中的檔案進行批次處理。
 
-4. **如果我的影像仍然看起來像素化怎麼辦？**
-   - 確保 `TextRenderingHint` 設定為 `AntiAlias`。
+**如果我的影像仍然看起來像素化怎麼辦？**  
+確保 `TextRenderingHint` 設定為 `AntiAlias`。
 
-5. **Aspose.Cells 可以免費使用嗎？**
-   - 它提供試用版；可以購買或臨時許可證以延長使用期限。
+**Aspose.Cells 可以免費使用嗎？**  
+它提供試用版；可以購買或臨時許可證以延長使用期限。
 
 ## 資源
 

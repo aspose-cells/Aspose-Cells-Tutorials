@@ -106,16 +106,21 @@ Den här handledningen visade hur Aspose.Cells för .NET kan läsa in och spara 
 Experimentera med olika sparalternativ som erbjuds av `TxtSaveOptions` för att ytterligare skräddarsy dina utdata. Utforska Aspose.Cells dokumentation för mer avancerade funktioner.
 
 ## FAQ-sektion
-1. **Vilken är den största fördelen med att använda Aspose.Cells för .NET för CSV-konverteringar?**
-   - Förenklar komplexa Excel-manipulationer, inklusive beskärningsalternativ under konvertering.
-2. **Hur hanterar jag stora datamängder med Aspose.Cells?**
-   - Optimera minnesanvändningen och kassera objekt på rätt sätt för att bibehålla prestandan.
-3. **Kan jag automatisera konverteringsprocessen på ett schemalagt sätt?**
-   - Ja, integrera den här funktionen i skript eller applikationer som kan köras enligt ett schema.
-4. **Vilka andra filformat kan jag konvertera med Aspose.Cells?**
-   - Utöver CSV stöder den olika Excel-relaterade format som XLSX, XLSM och mer.
-5. **Finns det stöd för flertrådade operationer med Aspose.Cells?**
-   - Även om det inte är trådsäkert i sig, utforma din applikation för att hantera arbetsboksbearbetning i separata trådar noggrant.
+
+**Vilken är den största fördelen med att använda Aspose.Cells för .NET för CSV-konverteringar?**  
+Förenklar komplexa Excel-manipulationer, inklusive beskärningsalternativ under konvertering.
+
+**Hur hanterar jag stora datamängder med Aspose.Cells?**  
+Optimera minnesanvändningen och kassera objekt på rätt sätt för att bibehålla prestandan.
+
+**Kan jag automatisera konverteringsprocessen på ett schemalagt sätt?**  
+Ja, integrera den här funktionen i skript eller applikationer som kan köras enligt ett schema.
+
+**Vilka andra filformat kan jag konvertera med Aspose.Cells?**  
+Utöver CSV stöder den olika Excel-relaterade format som XLSX, XLSM och mer.
+
+**Finns det stöd för flertrådade operationer med Aspose.Cells?**  
+Även om det inte är trådsäkert i sig, utforma din applikation för att hantera arbetsboksbearbetning i separata trådar noggrant.
 
 ## Resurser
 - [Aspose.Cells .NET-dokumentation](https://reference.aspose.com/cells/net/)

@@ -151,16 +151,21 @@ Configuring source and output directories efficiently can streamline your data p
 By mastering the loading of text files with custom separators and encodings in Aspose.Cells for .NET, you can significantly enhance your data processing capabilities. Explore further by integrating these techniques into larger workflows or combining them with other Aspose libraries for comprehensive file manipulation solutions. Ready to take it a step further? Dive into our resources below!
 
 ## FAQ Section
-1. **How do I handle different separators in the same dataset?**
-   - Use dynamic parsing logic to detect and apply the correct separator as needed.
-2. **What if my text files are not encoding properly?**
-   - Double-check your file's original encoding and ensure it matches the specified `Encoding` parameter.
-3. **Can Aspose.Cells handle very large CSV files efficiently?**
-   - Yes, with proper memory management and streaming options, you can process extensive datasets effectively.
-4. **Is there a way to automate directory path configurations for batch processing?**
-   - Utilize configuration files or environment variables to streamline path setups for multiple file operations.
-5. **What are the system requirements for using Aspose.Cells on Linux?**
-   - Ensure .NET Core is installed and compatible with your distribution version.
+
+**How do I handle different separators in the same dataset?**  
+Use dynamic parsing logic to detect and apply the correct separator as needed.
+
+**What if my text files are not encoding properly?**  
+Double-check your file's original encoding and ensure it matches the specified `Encoding` parameter.
+
+**Can Aspose.Cells handle very large CSV files efficiently?**  
+Yes, with proper memory management and streaming options, you can process extensive datasets effectively.
+
+**Is there a way to automate directory path configurations for batch processing?**  
+Utilize configuration files or environment variables to streamline path setups for multiple file operations.
+
+**What are the system requirements for using Aspose.Cells on Linux?**  
+Ensure .NET Core is installed and compatible with your distribution version.
 
 ## Resources
 - [Aspose.Cells Documentation](https://reference.aspose.com/cells/net/)

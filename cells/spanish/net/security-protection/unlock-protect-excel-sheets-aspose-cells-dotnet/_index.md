@@ -176,16 +176,21 @@ Siguiendo esta guía, ha aprendido a desbloquear todas las columnas, bloquear co
 Como próximos pasos, explore funciones más avanzadas de Aspose.Cells o integre estas técnicas en aplicaciones más grandes para mejorar su productividad.
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo puedo empezar a utilizar Aspose.Cells?**
-   - Descargue la biblioteca a través de NuGet y configure un proyecto básico como se describe en esta guía.
-2. **¿Puedo desbloquear columnas sin afectar otras configuraciones?**
-   - Sí, ajustando únicamente el `IsLocked` propiedad dentro del estilo de cada columna.
-3. **¿Qué pasa si mi libro de trabajo no se guarda correctamente después de aplicar estilos?**
-   - Asegúrese de llamar al `Save` Método con parámetros y formato correctos.
-4. **¿Existen limitaciones para bloquear columnas en Aspose.Cells?**
-   - El bloqueo afecta únicamente las interacciones del usuario; no cifra ni protege los datos de forma inherente.
-5. **¿Cómo puedo proteger aún más mis hojas de trabajo?**
-   - Combine la protección a nivel de columna con la protección con contraseña a nivel de hoja utilizando la `Protect` método.
+
+**¿Cómo puedo empezar a utilizar Aspose.Cells?**  
+Descargue la biblioteca a través de NuGet y configure un proyecto básico como se describe en esta guía.
+
+**¿Puedo desbloquear columnas sin afectar otras configuraciones?**  
+Sí, ajustando únicamente el `IsLocked` propiedad dentro del estilo de cada columna.
+
+**¿Qué pasa si mi libro de trabajo no se guarda correctamente después de aplicar estilos?**  
+Asegúrese de llamar al `Save` Método con parámetros y formato correctos.
+
+**¿Existen limitaciones para bloquear columnas en Aspose.Cells?**  
+El bloqueo afecta únicamente las interacciones del usuario; no cifra ni protege los datos de forma inherente.
+
+**¿Cómo puedo proteger aún más mis hojas de trabajo?**  
+Combine la protección a nivel de columna con la protección con contraseña a nivel de hoja utilizando la `Protect` método.
 
 ## Recursos
 - [Documentación de Aspose.Cells](https://reference.aspose.com/cells/net/)

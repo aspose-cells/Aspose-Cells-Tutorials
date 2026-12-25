@@ -145,20 +145,20 @@ Klaar om je Excel-vaardigheden naar een hoger niveau te tillen? Implementeer dez
 
 ## FAQ-sectie
 
-1. **Hoe installeer ik Aspose.Cells in mijn project?**  
-   Gebruik .NET CLI of Package Manager zoals beschreven in het installatiegedeelte.
+**Hoe installeer ik Aspose.Cells in mijn project?**  
+Gebruik .NET CLI of Package Manager zoals beschreven in het installatiegedeelte.
 
-2. **Kan ik stijlen toepassen op hele rijen of kolommen?**  
-   Ja, door bereiken te definiëren die hele rijen of kolommen beslaan en stijlen op dezelfde manier als cellen toe te passen.
+**Kan ik stijlen toepassen op hele rijen of kolommen?**  
+Ja, door bereiken te definiëren die hele rijen of kolommen beslaan en stijlen op dezelfde manier als cellen toe te passen.
 
-3. **Wat als mijn stijlwijzigingen niet overeenkomen met de verwachtingen?**  
-   Zorg ervoor dat u uw werkmap opslaat nadat u wijzigingen hebt aangebracht met `workbook.Save()` methode.
+**Wat als mijn stijlwijzigingen niet overeenkomen met de verwachtingen?**  
+Zorg ervoor dat u uw werkmap opslaat nadat u wijzigingen hebt aangebracht met `workbook.Save()` methode.
 
-4. **Hoe werk ik met grote Excel-bestanden met Aspose.Cells?**  
-   Optimaliseer de prestaties door stijlen alleen toe te passen waar nodig en door het geheugen effectief te beheren.
+**Hoe werk ik met grote Excel-bestanden met Aspose.Cells?**  
+Optimaliseer de prestaties door stijlen alleen toe te passen waar nodig en door het geheugen effectief te beheren.
 
-5. **Zit er een limiet aan het aantal aangepaste stijlen dat ik kan maken?**  
-   Er is geen vaste limiet, maar ga verstandig om met stijlen om de overzichtelijkheid van uw spreadsheets te behouden.
+**Zit er een limiet aan het aantal aangepaste stijlen dat ik kan maken?**  
+Er is geen vaste limiet, maar ga verstandig om met stijlen om de overzichtelijkheid van uw spreadsheets te behouden.
 
 ## Bronnen
 

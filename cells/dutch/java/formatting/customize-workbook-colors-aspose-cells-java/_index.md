@@ -194,20 +194,20 @@ Probeer deze aanpassingen in uw projecten uit en zie hoe ze uw gegevenspresentat
 
 ## FAQ-sectie (H2)
 
-1. **Hoe installeer ik Aspose.Cells voor Java?**
-   - Gebruik Maven- of Gradle-afhankelijkheden zoals hierboven beschreven.
-   
-2. **Kan ik meer dan één kleur tegelijk aanpassen?**
-   - Ja, u kunt door de indexen heen bladeren om meerdere aangepaste kleuren toe te voegen.
+**Hoe installeer ik Aspose.Cells voor Java?**  
+Gebruik Maven- of Gradle-afhankelijkheden zoals hierboven beschreven.
 
-3. **Wat als de opgegeven index al bezet is?**
-   - Kies een beschikbare index of verwijder bestaande kleuren met behulp van `removePaletteColor`.
+**Kan ik meer dan één kleur tegelijk aanpassen?**  
+Ja, u kunt door de indexen heen bladeren om meerdere aangepaste kleuren toe te voegen.
 
-4. **Is Aspose.Cells compatibel met andere Java IDE's?**
-   - Het is compatibel met populaire IDE's zoals IntelliJ IDEA en Eclipse.
-   
-5. **Hoe ga ik om met fouten bij het benaderen van cellen?**
-   - Gebruik try-catch-blokken om uitzonderingen op een elegante manier te beheren.
+**Wat als de opgegeven index al bezet is?**  
+Kies een beschikbare index of verwijder bestaande kleuren met behulp van `removePaletteColor`.
+
+**Is Aspose.Cells compatibel met andere Java IDE's?**  
+Het is compatibel met populaire IDE's zoals IntelliJ IDEA en Eclipse.
+
+**Hoe ga ik om met fouten bij het benaderen van cellen?**  
+Gebruik try-catch-blokken om uitzonderingen op een elegante manier te beheren.
 
 ## Bronnen
 

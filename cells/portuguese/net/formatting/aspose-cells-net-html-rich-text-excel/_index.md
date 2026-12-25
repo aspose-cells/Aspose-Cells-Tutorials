@@ -172,20 +172,20 @@ Para continuar explorando o que o Aspose.Cells oferece, considere explorar recur
 
 ## Seção de perguntas frequentes
 
-1. **Posso usar formatação HTML para linhas ou colunas inteiras?**
-   - Embora células individuais suportem HTML, você pode aplicar estilos a várias células usando intervalos de células.
+**Posso usar formatação HTML para linhas ou colunas inteiras?**  
+Embora células individuais suportem HTML, você pode aplicar estilos a várias células usando intervalos de células.
 
-2. **Quais tipos de tags HTML são suportadas pelo Aspose.Cells?**
-   - Estilos básicos de texto e propriedades de fonte, como negrito, itálico, sublinhado, cor e família, são suportados.
+**Quais tipos de tags HTML são suportadas pelo Aspose.Cells?**  
+Estilos básicos de texto e propriedades de fonte, como negrito, itálico, sublinhado, cor e família, são suportados.
 
-3. **É possível mesclar células com formatação avançada no Excel?**
-   - Sim, você pode mesclar células usando o `Merge` método em um intervalo de células antes de aplicar estilos HTML.
+**É possível mesclar células com formatação avançada no Excel?**  
+Sim, você pode mesclar células usando o `Merge` método em um intervalo de células antes de aplicar estilos HTML.
 
-4. **Como posso lidar com arquivos grandes do Excel de forma eficiente com o Aspose.Cells?**
-   - Use técnicas eficientes de processamento de dados e aproveite os recursos de otimização de memória do Aspose.Cells para pastas de trabalho grandes.
+**Como posso lidar com arquivos grandes do Excel de forma eficiente com o Aspose.Cells?**  
+Use técnicas eficientes de processamento de dados e aproveite os recursos de otimização de memória do Aspose.Cells para pastas de trabalho grandes.
 
-5. **Posso aplicar formatação condicional junto com texto HTML nas células?**
-   - A formatação condicional pode ser aplicada separadamente dos estilos HTML, permitindo que você use ambos de forma eficaz.
+**Posso aplicar formatação condicional junto com texto HTML nas células?**  
+A formatação condicional pode ser aplicada separadamente dos estilos HTML, permitindo que você use ambos de forma eficaz.
 
 ## Recursos
 

@@ -146,16 +146,21 @@ Ebben az oktatóanyagban azt vizsgáltuk meg, hogyan kezelhetjük a munkafüzet-
 A következő lépések közé tartozik a különböző konfigurációkkal való kísérletezés, vagy ezen funkciók integrálása nagyobb projektekbe. Fedezze fel a [Aspose dokumentáció](https://reference.aspose.com/cells/java/) a fejlettebb képességekért.
 
 ## GYIK szekció
-1. **Hogyan ellenőrizhetem, hogy az Aspose.Cells licencem érvényes-e?**
-   - Győződjön meg arról, hogy a licencfájl elérési útja helyesen van beállítva, és hívja meg a `license.setLicense()` érvényesíteni.
-2. **Betölthetek egyszerre több munkafüzetet különböző szűrőkkel?**
-   - Igen, külön konfigurálás `LoadOptions` példányokat minden munkafüzethez szükség szerint.
-3. **Mit tegyek, ha a munkafüzet mentése sikertelen?**
-   - Ellenőrizze a fájlengedélyeket a kimeneti könyvtárban, és győződjön meg arról, hogy van elég lemezterület.
-4. **Hogyan zárhatok ki más elemeket, például megjegyzéseket vagy munkalapokat a betöltés során?**
-   - Használjon további szűrőket, például `LoadDataFilterOptions.COMMENTS` belül `LoadFilter`.
-5. **Milyen előnyei vannak az Aspose.Cells verziókezeléshez való használatának?**
-   - Leegyszerűsíti a nyomon követést és biztosítja a kompatibilitást a különböző környezetek között.
+
+**Hogyan ellenőrizhetem, hogy az Aspose.Cells licencem érvényes-e?**  
+Győződjön meg arról, hogy a licencfájl elérési útja helyesen van beállítva, és hívja meg a `license.setLicense()` érvényesíteni.
+
+**Betölthetek egyszerre több munkafüzetet különböző szűrőkkel?**  
+Igen, külön konfigurálás `LoadOptions` példányokat minden munkafüzethez szükség szerint.
+
+**Mit tegyek, ha a munkafüzet mentése sikertelen?**  
+Ellenőrizze a fájlengedélyeket a kimeneti könyvtárban, és győződjön meg arról, hogy van elég lemezterület.
+
+**Hogyan zárhatok ki más elemeket, például megjegyzéseket vagy munkalapokat a betöltés során?**  
+Használjon további szűrőket, például `LoadDataFilterOptions.COMMENTS` belül `LoadFilter`.
+
+**Milyen előnyei vannak az Aspose.Cells verziókezeléshez való használatának?**  
+Leegyszerűsíti a nyomon követést és biztosítja a kompatibilitást a különböző környezetek között.
 
 ## Erőforrás
 - [Aspose Cells dokumentáció](https://reference.aspose.com/cells/java/)

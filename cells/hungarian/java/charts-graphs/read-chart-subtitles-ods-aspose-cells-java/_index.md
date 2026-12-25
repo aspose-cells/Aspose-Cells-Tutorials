@@ -123,16 +123,21 @@ Ebben az oktatóanyagban megtanultad, hogyan lehet kinyerni és megjeleníteni a
 Az Aspose.Cells képességeinek további felfedezéséhez érdemes lehet belemerülni a fejlettebb funkciókba, mint például a cellaformázás és az adatkezelés.
 
 ## GYIK szekció
-1. **Mi van, ha a diagramomnak több alcíme van?**
-   - Az egyes feliratok eléréséhez használja a megfelelő indexeket a `chart.getSubTitle().get(index).getText()`.
-2. **Hogyan kezelhetem a különböző kódolású ODS fájlokat?**
-   - Az Aspose.Cells zökkenőmentesen kezeli a különféle fájlkódolásokat, de az optimális eredmény érdekében ügyeljen arra, hogy a környezeti beállítások megegyezzenek a fájl kódolásával.
-3. **Ez integrálható egy webes alkalmazásba?**
-   - Igen, az integrációhoz állítson be egy háttérszolgáltatást, amely az Aspose.Cells használatával dolgozza fel az ODS-fájlokat, és visszaadja a szükséges adatokat a frontendnek.
-4. **Milyen alternatívái vannak az Aspose.Cells-nek az ODS fájlok kezelésére Java-ban?**
-   - Az Apache POI egy másik olyan könyvtár, amely támogatja az ODS formátumokat, de előfordulhat, hogy nem kínálja az Aspose.Cells által kínált kiterjedt funkciókat.
-5. **Hogyan oldhatom meg az Aspose.Cells gyakori hibáit?**
-   - Ellenőrizze a [Aspose fórum](https://forum.aspose.com/c/cells/9) megoldásokért, és győződjön meg arról, hogy a függőségek megfelelően vannak konfigurálva.
+
+**Mi van, ha a diagramomnak több alcíme van?**  
+Az egyes feliratok eléréséhez használja a megfelelő indexeket a `chart.getSubTitle().get(index).getText()`.
+
+**Hogyan kezelhetem a különböző kódolású ODS fájlokat?**  
+Az Aspose.Cells zökkenőmentesen kezeli a különféle fájlkódolásokat, de az optimális eredmény érdekében ügyeljen arra, hogy a környezeti beállítások megegyezzenek a fájl kódolásával.
+
+**Ez integrálható egy webes alkalmazásba?**  
+Igen, az integrációhoz állítson be egy háttérszolgáltatást, amely az Aspose.Cells használatával dolgozza fel az ODS-fájlokat, és visszaadja a szükséges adatokat a frontendnek.
+
+**Milyen alternatívái vannak az Aspose.Cells-nek az ODS fájlok kezelésére Java-ban?**  
+Az Apache POI egy másik olyan könyvtár, amely támogatja az ODS formátumokat, de előfordulhat, hogy nem kínálja az Aspose.Cells által kínált kiterjedt funkciókat.
+
+**Hogyan oldhatom meg az Aspose.Cells gyakori hibáit?**  
+Ellenőrizze a [Aspose fórum](https://forum.aspose.com/c/cells/9) megoldásokért, és győződjön meg arról, hogy a függőségek megfelelően vannak konfigurálva.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/java/)

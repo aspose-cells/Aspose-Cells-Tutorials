@@ -145,16 +145,21 @@ workbook.save(outDir + "/ColoredBackground.ods", com.aspose.cells.SaveFormat.ODS
 استكشف المزيد من الميزات المتقدمة في Aspose.Cells، مثل إنشاء المخططات، وحساب الصيغ، وتقنيات حماية المصنفات. انضم إلى [منتدى أسبوزي](https://forum.aspose.com/c/cells/9) للحصول على دعم المجتمع والمناقشات حول أفضل الممارسات.
 
 ## قسم الأسئلة الشائعة
-1. **ما هو Aspose.Cells لـ Java؟**
-   - مكتبة تسمح بإنشاء ملفات Excel ومعالجتها وتصميمها في تطبيقات Java.
-2. **كيف أبدأ مع Aspose.Cells؟**
-   - تنزيل من [صفحة تنزيل Aspose](https://releases.aspose.com/cells/java/)قم بإعداد بيئتك باستخدام Maven أو Gradle، واحصل على ترخيص مؤقت للوصول الكامل.
-3. **هل يمكن لـ Aspose.Cells التعامل مع مجموعات البيانات الكبيرة بكفاءة؟**
-   - نعم، مع ضبط JVM المناسب وتقنيات إدارة الذاكرة.
-4. **ما هي تنسيقات الملفات التي يمكنني العمل عليها باستخدام Aspose.Cells؟**
-   - Excel (XLS/XLSX) وOpenDocument Spreadsheet (ODS)، وغيرها.
-5. **كيف أقوم بتنسيق الخلايا في ملف ODS؟**
-   - استخدم طرق مثل `OdsPageBackground` لتعيين الألوان والخطوط والحدود برمجيًا.
+
+**ما هو Aspose.Cells لـ Java؟**  
+مكتبة تسمح بإنشاء ملفات Excel ومعالجتها وتصميمها في تطبيقات Java.
+
+**كيف أبدأ مع Aspose.Cells؟**  
+تنزيل من [صفحة تنزيل Aspose](https://releases.aspose.com/cells/java/)قم بإعداد بيئتك باستخدام Maven أو Gradle، واحصل على ترخيص مؤقت للوصول الكامل.
+
+**هل يمكن لـ Aspose.Cells التعامل مع مجموعات البيانات الكبيرة بكفاءة؟**  
+نعم، مع ضبط JVM المناسب وتقنيات إدارة الذاكرة.
+
+**ما هي تنسيقات الملفات التي يمكنني العمل عليها باستخدام Aspose.Cells؟**  
+Excel (XLS/XLSX) وOpenDocument Spreadsheet (ODS)، وغيرها.
+
+**كيف أقوم بتنسيق الخلايا في ملف ODS؟**  
+استخدم طرق مثل `OdsPageBackground` لتعيين الألوان والخطوط والحدود برمجيًا.
 
 ## موارد
 - **التوثيق**: [توثيق Aspose.Cells في Java](https://reference.aspose.com/cells/java/)

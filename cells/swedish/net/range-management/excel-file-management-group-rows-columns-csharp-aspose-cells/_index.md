@@ -166,16 +166,20 @@ Genom att bemästra rad- och kolumngruppering i Aspose.Cells kan du avsevärt f�
 
 ## FAQ-sektion
 
-1. **Hur hanterar jag undantag när jag använder FileStream?**
-   - Använd try-catch-block runt filoperationer för att hantera undantag på ett smidigt sätt.
-2. **Kan jag gruppera rader och kolumner i en enda operation?**
-   - Ja, men det är ofta tydligare att utföra dessa åtgärder separat för läsbarhetens skull.
-3. **Vad händer om min fil är för stor för att öppnas snabbt?**
-   - Överväg att använda Aspose.Cells strömmande inläsningsalternativ för att hantera stora filer mer effektivt.
-4. **Hur återställer jag dolda rader/kolumner?** 
-   - Använda `wellerksheet.Cells.UngroupRows` or `worksheet.Cells.UngroupColumns`.
-5. **Vilka är licenskraven för kommersiell användning?**
-   - Kommersiella applikationer kräver en köpt licens; se [Aspose-köp](https://purchase.aspose.com/buy).
+**Hur hanterar jag undantag när jag använder FileStream?**  
+Använd try-catch-block runt filoperationer för att hantera undantag på ett smidigt sätt.
+
+**Kan jag gruppera rader och kolumner i en enda operation?**  
+Ja, men det är ofta tydligare att utföra dessa åtgärder separat för läsbarhetens skull.
+
+**Vad händer om min fil är för stor för att öppnas snabbt?**  
+Överväg att använda Aspose.Cells strömmande inläsningsalternativ för att hantera stora filer mer effektivt.
+
+**Hur återställer jag dolda rader/kolumner?**  
+Använda `wellerksheet.Cells.UngroupRows` or `worksheet.Cells.UngroupColumns`.
+
+**Vilka är licenskraven för kommersiell användning?**  
+Kommersiella applikationer kräver en köpt licens; se [Aspose-köp](https://purchase.aspose.com/buy).
 
 ## Resurser
 

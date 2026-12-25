@@ -141,26 +141,6 @@ Bei der Verwendung von Aspose.Cells sollten Sie berücksichtigen:
 ## Fazit
 Jetzt haben Sie ein funktionales Verständnis davon, **wie man ein vertrauliches Wasserzeichen zu Excel**‑Diagrammen mit Aspose.Cells für Java hinzuzufügen. Diese Funktion verbessert die visuelle Attraktivität und fügt Ihren Dokumenten eine Sicherheitsebene hinzu. Für weitere Erkundungen experimentieren Sie mit verschiedenen Texteffekten oder integrieren Sie diese Funktionalität in größere Anwendungen.
 
-## FAQ‑Abschnitt
-1. **Was ist Aspose.Cells?**  
-   - Eine leistungsstarke Bibliothek zur Verwaltung von Excel‑Dateien in Java.  
-2. **Wie beginne ich mit Aspose.Cells?**  
-   - Installieren Sie es über Maven/Gradle und richten Sie bei Bedarf eine Lizenz ein.  
-3. **Kann ich verschiedene Texteffekte zum Wasserzeichen hinzufügen?**  
-   - Ja, erkunden Sie die `MsoPresetTextEffect`‑Optionen für verschiedene Stile.  
-4. **Was sind häufige Probleme beim Einstellen der Transparenz?**  
-   - Stellen Sie sicher, dass der Transparenzwert zwischen 0 (undurchsichtig) und 1 (vollständig transparent) liegt.  
-5. **Wo finde ich weitere Ressourcen zu Aspose.Cells?**  
-   - Besuchen Sie ihre [Dokumentation](https://reference.aspose.com/cells/java/) für umfassende Anleitungen.
-
-## Ressourcen
-- [Dokumentation](https://reference.aspose.com/cells/java/)
-- [Neueste Version herunterladen](https://releases.aspose.com/cells/java/)
-- [Lizenz erwerben](https://purchase.aspose.com/buy)
-- [Kostenlose Testversion](https://releases.aspose.com/cells/java/)
-- [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
-- [Support‑Forum](https://forum.aspose.com/c/cells/9)
-
 ## Häufig gestellte Fragen
 
 **Q: Wird das Wasserzeichen in gedruckten Excel‑Blättern angezeigt?**  
@@ -177,6 +157,29 @@ A: Der Anstieg ist minimal, da nur ein einzelnes Shape‑Objekt hinzugefügt wir
 
 **Q: Wie entferne ich das Wasserzeichen später?**  
 A: Finden Sie das Shape über dessen Namen oder Index in `chart.getShapes()` und rufen Sie `shape.delete()` auf.
+
+**Q: Was ist Aspose.Cells?**  
+A: Eine leistungsstarke Bibliothek zur Verwaltung von Excel‑Dateien in Java.  
+
+**Q: Wie beginne ich mit Aspose.Cells?**  
+A: Installieren Sie es über Maven/Gradle und richten Sie bei Bedarf eine Lizenz ein.  
+
+**Q: Kann ich verschiedene Texteffekte zum Wasserzeichen hinzufügen?**  
+A: Ja, erkunden Sie die `MsoPresetTextEffect`‑Optionen für verschiedene Stile.  
+
+**Q: Was sind häufige Probleme beim Einstellen der Transparenz?**  
+A: Stellen Sie sicher, dass der Transparenzwert zwischen 0 (undurchsichtig) und 1 (vollständig transparent) liegt.  
+
+**Q: Wo finde ich weitere Ressourcen zu Aspose.Cells?**  
+A: Besuchen Sie ihre [Dokumentation](https://reference.aspose.com/cells/java/) für umfassende Anleitungen.
+
+## Ressourcen
+- [Dokumentation](https://reference.aspose.com/cells/java/)
+- [Neueste Version herunterladen](https://releases.aspose.com/cells/java/)
+- [Lizenz erwerben](https://purchase.aspose.com/buy)
+- [Kostenlose Testversion](https://releases.aspose.com/cells/java/)
+- [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
+- [Support‑Forum](https://forum.aspose.com/c/cells/9)
 
 ---
 

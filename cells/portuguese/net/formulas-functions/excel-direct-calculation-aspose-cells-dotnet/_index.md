@@ -110,16 +110,21 @@ Agora você aprendeu a implementar fórmulas de cálculo direto no Excel usando 
 **Próximos passos**: Explore outros recursos do Aspose.Cells, como importação/exportação de dados ou geração de gráficos para aprimorar ainda mais seus aplicativos.
 
 ## Seção de perguntas frequentes
-1. **O que é Aspose.Cells para .NET?**
-   - É uma biblioteca versátil que permite aos desenvolvedores trabalhar com arquivos do Excel programaticamente em ambientes .NET.
-2. **Posso usar o Aspose.Cells sem comprar uma licença?**
-   - Sim, você pode começar com um teste gratuito para explorar seus recursos.
-3. **Como lidar com grandes conjuntos de dados de forma eficiente com o Aspose.Cells?**
-   - Utilize práticas de gerenciamento de memória e otimize suas fórmulas para desempenho.
-4. **É possível integrar o Aspose.Cells com outros sistemas?**
-   - Com certeza, o Aspose.Cells suporta diversas integrações, melhorando sua funcionalidade em diversas aplicações.
-5. **O que devo fazer se minha fórmula não estiver calculando corretamente?**
-   - Verifique novamente as referências de células e certifique-se de que elas estejam dentro do escopo do intervalo de dados da sua planilha.
+
+**O que é Aspose.Cells para .NET?**  
+É uma biblioteca versátil que permite aos desenvolvedores trabalhar com arquivos do Excel programaticamente em ambientes .NET.
+
+**Posso usar o Aspose.Cells sem comprar uma licença?**  
+Sim, você pode começar com um teste gratuito para explorar seus recursos.
+
+**Como lidar com grandes conjuntos de dados de forma eficiente com o Aspose.Cells?**  
+Utilize práticas de gerenciamento de memória e otimize suas fórmulas para desempenho.
+
+**É possível integrar o Aspose.Cells com outros sistemas?**  
+Com certeza, o Aspose.Cells suporta diversas integrações, melhorando sua funcionalidade em diversas aplicações.
+
+**O que devo fazer se minha fórmula não estiver calculando corretamente?**  
+Verifique novamente as referências de células e certifique-se de que elas estejam dentro do escopo do intervalo de dados da sua planilha.
 
 ## Recursos
 Para leitura adicional e recursos, confira:

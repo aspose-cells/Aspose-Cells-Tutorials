@@ -146,16 +146,21 @@ Dengan mengikuti panduan ini, Anda dapat secara efektif menyajikan lembar Excel 
 Langkah selanjutnya dapat mencakup pengintegrasian kemampuan ini ke dalam aplikasi yang lebih besar atau mengotomatisasi proses pembuatan gambar.
 
 ## GYIK szekció
-1. **Bagaimana cara menangani berkas Excel berukuran besar saat merender gambar?**
-   - Pertimbangkan untuk memproses lembar secara individual untuk mengelola penggunaan memori secara efektif.
-2. **Bisakah saya merender sel tertentu, bukan seluruh lembar?**
-   - Ya, Anda dapat menentukan rentang sel menggunakan `SheetRender` pilihan untuk keluaran yang lebih terarah.
-3. **Format gambar apa yang didukung oleh Aspose.Cells?**
-   - Format seperti PNG, JPEG, dan BMP umum digunakan; lihat dokumentasi untuk daftar lengkap.
-4. **Hogyan javíthatom ki a renderelési hibákat?**
-   - Periksa jalur berkas, pastikan buku kerja dimuat dengan benar, dan validasi opsi render Anda.
-5. **Apakah mungkin untuk mengotomatiskan proses ini dalam mode batch?**
-   - Ya, dengan membuat skrip logika dan menggunakan kemampuan otomatisasi tugas .NET.
+
+**Bagaimana cara menangani berkas Excel berukuran besar saat merender gambar?**  
+Pertimbangkan untuk memproses lembar secara individual untuk mengelola penggunaan memori secara efektif.
+
+**Bisakah saya merender sel tertentu, bukan seluruh lembar?**  
+Ya, Anda dapat menentukan rentang sel menggunakan `SheetRender` pilihan untuk keluaran yang lebih terarah.
+
+**Format gambar apa yang didukung oleh Aspose.Cells?**  
+Format seperti PNG, JPEG, dan BMP umum digunakan; lihat dokumentasi untuk daftar lengkap.
+
+**Hogyan javíthatom ki a renderelési hibákat?**  
+Periksa jalur berkas, pastikan buku kerja dimuat dengan benar, dan validasi opsi render Anda.
+
+**Apakah mungkin untuk mengotomatiskan proses ini dalam mode batch?**  
+Ya, dengan membuat skrip logika dan menggunakan kemampuan otomatisasi tugas .NET.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

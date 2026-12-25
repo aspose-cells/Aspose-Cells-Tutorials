@@ -166,16 +166,20 @@ Durch die Beherrschung der Zeilen- und Spaltengruppierung in Aspose.Cells könne
 
 ## FAQ-Bereich
 
-1. **Wie gehe ich mit Ausnahmen bei der Verwendung von FileStream um?**
-   - Verwenden Sie Try-Catch-Blöcke um Dateivorgänge, um Ausnahmen ordnungsgemäß zu verwalten.
-2. **Kann ich Zeilen und Spalten in einem einzigen Vorgang gruppieren?**
-   - Ja, aber aus Gründen der Lesbarkeit ist es oft übersichtlicher, diese Aktionen separat auszuführen.
-3. **Was passiert, wenn meine Datei zu groß ist, um sie schnell zu öffnen?**
-   - Erwägen Sie die Verwendung der Streaming-Ladeoptionen von Aspose.Cells, um große Dateien effizienter zu verarbeiten.
-4. **Wie stelle ich ausgeblendete Zeilen/Spalten wieder her?** 
-   - Verwenden `woderksheet.Cells.UngroupRows` or `worksheet.Cells.UngroupColumns`.
-5. **Welche Lizenzanforderungen gelten für die kommerzielle Nutzung?**
-   - Für kommerzielle Anwendungen ist eine kostenpflichtige Lizenz erforderlich. Weitere Informationen finden Sie unter [Aspose Kauf](https://purchase.aspose.com/buy).
+**Wie gehe ich mit Ausnahmen bei der Verwendung von FileStream um?**  
+Verwenden Sie Try-Catch-Blöcke um Dateivorgänge, um Ausnahmen ordnungsgemäß zu verwalten.
+
+**Kann ich Zeilen und Spalten in einem einzigen Vorgang gruppieren?**  
+Ja, aber aus Gründen der Lesbarkeit ist es oft übersichtlicher, diese Aktionen separat auszuführen.
+
+**Was passiert, wenn meine Datei zu groß ist, um sie schnell zu öffnen?**  
+Erwägen Sie die Verwendung der Streaming-Ladeoptionen von Aspose.Cells, um große Dateien effizienter zu verarbeiten.
+
+**Wie stelle ich ausgeblendete Zeilen/Spalten wieder her?**  
+Verwenden `woderksheet.Cells.UngroupRows` or `worksheet.Cells.UngroupColumns`.
+
+**Welche Lizenzanforderungen gelten für die kommerzielle Nutzung?**  
+Für kommerzielle Anwendungen ist eine kostenpflichtige Lizenz erforderlich. Weitere Informationen finden Sie unter [Aspose Kauf](https://purchase.aspose.com/buy).
 
 ## Ressourcen
 

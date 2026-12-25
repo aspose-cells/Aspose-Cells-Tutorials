@@ -130,16 +130,21 @@ Anda kini telah menguasai pembuatan dan penyimpanan PivotTable menggunakan Aspos
 - Jelajahi kemampuan Aspose.Cells tambahan seperti pembuatan bagan dan pemformatan.
 
 ## GYIK szekció
-1. **Bagaimana cara menginstal Aspose.Cells untuk Java?**
-   - Gunakan Maven atau Gradle untuk menambahkan dependensi seperti yang ditunjukkan di bagian pengaturan.
-2. **Bisakah saya menggunakan Aspose.Cells versi gratis?**
-   - Ya, tersedia uji coba dengan fungsionalitas terbatas.
-3. **Milyen fájlformátumokat támogat az Aspose.Cells?**
-   - Mendukung berbagai format termasuk XLSX, CSV, dan ODS antara lain.
-4. **Apakah mungkin untuk membuat bagan di Aspose.Cells?**
-   - Tentu saja, Aspose.Cells memungkinkan kemampuan pembuatan grafik yang luas.
-5. **Bagaimana saya dapat mengoptimalkan kinerja dengan kumpulan data besar?**
-   - Optimalkan penggunaan memori dengan mengelola siklus hidup objek dan menggunakan struktur data yang efisien.
+
+**Bagaimana cara menginstal Aspose.Cells untuk Java?**  
+Gunakan Maven atau Gradle untuk menambahkan dependensi seperti yang ditunjukkan di bagian pengaturan.
+
+**Bisakah saya menggunakan Aspose.Cells versi gratis?**  
+Ya, tersedia uji coba dengan fungsionalitas terbatas.
+
+**Milyen fájlformátumokat támogat az Aspose.Cells?**  
+Mendukung berbagai format termasuk XLSX, CSV, dan ODS antara lain.
+
+**Apakah mungkin untuk membuat bagan di Aspose.Cells?**  
+Tentu saja, Aspose.Cells memungkinkan kemampuan pembuatan grafik yang luas.
+
+**Bagaimana saya dapat mengoptimalkan kinerja dengan kumpulan data besar?**  
+Optimalkan penggunaan memori dengan mengelola siklus hidup objek dan menggunakan struktur data yang efisien.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

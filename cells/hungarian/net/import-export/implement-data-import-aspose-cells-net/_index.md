@@ -174,20 +174,20 @@ Készen állsz a megoldás megvalósítására? Próbáld ki a következő proje
 
 ## GYIK szekció
 
-1. **Hogyan telepíthetem az Aspose.Cells for .NET-et a gépemre?**
-   - A megadott CLI vagy Package Manager parancsokkal adhatod hozzá az Aspose.Cells-t a projekt függőségeihez.
+**Hogyan telepíthetem az Aspose.Cells for .NET-et a gépemre?**  
+A megadott CLI vagy Package Manager parancsokkal adhatod hozzá az Aspose.Cells-t a projekt függőségeihez.
 
-2. **Használhatom ezt a módszert nagy adathalmazokkal?**
-   - Igen, de a zökkenőmentesebb működés érdekében érdemes megfontolni a teljesítményoptimalizálást, például a kötegelt feldolgozást és az aszinkron metódusokat.
+**Használhatom ezt a módszert nagy adathalmazokkal?**  
+Igen, de a zökkenőmentesebb működés érdekében érdemes megfontolni a teljesítményoptimalizálást, például a kötegelt feldolgozást és az aszinkron metódusokat.
 
-3. **Mi az `ImportTableOptions` mire használják az Aspose.Cells-ben?**
-   - Lehetővé teszi az adattáblák adatainak Excelbe importálásának testreszabását, például a mezőnevek megjelenítését vagy bizonyos oszlopok kiválasztását.
+**Mi az `ImportTableOptions` mire használják az Aspose.Cells-ben?**  
+Lehetővé teszi az adattáblák adatainak Excelbe importálásának testreszabását, például a mezőnevek megjelenítését vagy bizonyos oszlopok kiválasztását.
 
-4. **Lehetséges a munkafüzetet más formátumban is menteni, mint a `.xls`?**
-   - Természetesen! A munkafüzetet különféle formátumokban mentheti, például `.xlsx`, `.csv`stb., a fájlkiterjesztés módosításával a `Save` módszer.
+**Lehetséges a munkafüzetet más formátumban is menteni, mint a `.xls`?**  
+Természetesen! A munkafüzetet különféle formátumokban mentheti, például `.xlsx`, `.csv`stb., a fájlkiterjesztés módosításával a `Save` módszer.
 
-5. **Mit tegyek, ha a munkafüzet mentésekor nem létezik egy könyvtár?**
-   - A Directory.Exists és a Directory.CreateDirectory metódusok használatával győződjön meg arról, hogy a kimeneti elérési út létezik a fájl mentése előtt.
+**Mit tegyek, ha a munkafüzet mentésekor nem létezik egy könyvtár?**  
+A Directory.Exists és a Directory.CreateDirectory metódusok használatával győződjön meg arról, hogy a kimeneti elérési út létezik a fájl mentése előtt.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

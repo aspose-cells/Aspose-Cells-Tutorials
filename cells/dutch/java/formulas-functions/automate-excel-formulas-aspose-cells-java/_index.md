@@ -199,5 +199,6 @@ We hebben onderzocht hoe je een dynamische Excel-werkmap kunt maken met Aspose.C
 Experimenteer gerust en ontdek de uitgebreide mogelijkheden die Aspose.Cells biedt. Veel plezier met coderen!
 
 ## FAQ-sectie
-1. **Wat is een voortplantingsformule in Excel?**
-   Een voortplantingsformule wordt automatisch bijgewerkt wanneer er nieuwe gegevensrijen worden toegevoegd. Zo wordt voortdurende nauwkeurigheid gegarandeerd zonder handmatige tussenkomst.
+
+**Wat is een voortplantingsformule in Excel?**  
+Een voortplantingsformule wordt automatisch bijgewerkt wanneer er nieuwe gegevensrijen worden toegevoegd. Zo wordt voortdurende nauwkeurigheid gegarandeerd zonder handmatige tussenkomst.

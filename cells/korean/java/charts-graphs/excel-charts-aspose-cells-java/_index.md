@@ -217,20 +217,20 @@ Excel 실력을 한 단계 끌어올릴 준비가 되셨나요? 지금 바로 �
 
 ## FAQ 섹션
 
-1. **Java용 Aspose.Cells를 어떻게 설치하나요?**
-   - 위에 표시된 대로 Maven이나 Gradle 종속성을 사용합니다.
+**Java용 Aspose.Cells를 어떻게 설치하나요?**  
+위에 표시된 대로 Maven이나 Gradle 종속성을 사용합니다.
 
-2. **라이선스 없이 Aspose.Cells를 사용할 수 있나요?**
-   - 네, 하지만 제약이 있습니다. 전체 이용 권한을 얻으려면 임시 라이선스를 구매하는 것을 고려해 보세요.
+**라이선스 없이 Aspose.Cells를 사용할 수 있나요?**  
+네, 하지만 제약이 있습니다. 전체 이용 권한을 얻으려면 임시 라이선스를 구매하는 것을 고려해 보세요.
 
-3. **Aspose.Cells와 호환되는 Java 버전은 무엇입니까?**
-   - 버전 8 이상을 권장합니다.
+**Aspose.Cells와 호환되는 Java 버전은 무엇입니까?**  
+버전 8 이상을 권장합니다.
 
-4. **Aspose.Cells를 사용하여 Excel에서 차트 데이터를 어떻게 서식 지정합니까?**
-   - 사용하세요 `setValuesFormatCode` 특정 형식을 적용하는 방법.
+**Aspose.Cells를 사용하여 Excel에서 차트 데이터를 어떻게 서식 지정합니까?**  
+사용하세요 `setValuesFormatCode` 특정 형식을 적용하는 방법.
 
-5. **Java용 Aspose.Cells에 대한 추가 리소스는 어디에서 찾을 수 있나요?**
-   - 방문하세요 [공식 문서](https://reference.aspose.com/cells/java/) 그리고 [지원 포럼](https://forum.aspose.com/c/cells/9).
+**Java용 Aspose.Cells에 대한 추가 리소스는 어디에서 찾을 수 있나요?**  
+방문하세요 [공식 문서](https://reference.aspose.com/cells/java/) 그리고 [지원 포럼](https://forum.aspose.com/c/cells/9).
 
 ## 자원
 

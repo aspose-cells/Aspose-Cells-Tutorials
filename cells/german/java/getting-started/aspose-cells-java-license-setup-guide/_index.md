@@ -168,20 +168,20 @@ Sind Sie bereit, diese Lösungen in Ihren Projekten zu implementieren? Besuchen 
 
 ## FAQ-Bereich
 
-1. **Was passiert, wenn ich keine Lizenz für Aspose.Cells einrichte?**
-   - Ohne gültige Lizenz läuft Aspose.Cells im Evaluierungsmodus mit einigen Einschränkungen hinsichtlich Funktionen und Dateigröße.
+**Was passiert, wenn ich keine Lizenz für Aspose.Cells einrichte?**  
+Ohne gültige Lizenz läuft Aspose.Cells im Evaluierungsmodus mit einigen Einschränkungen hinsichtlich Funktionen und Dateigröße.
 
-2. **Kann ich meine Lizenz nach dem Kauf aktualisieren?**
-   - Ja, Sie können Ihre Lizenz über die Aspose-Website erneuern oder aktualisieren, um den Support zu verlängern oder Versionen zu aktualisieren.
+**Kann ich meine Lizenz nach dem Kauf aktualisieren?**  
+Ja, Sie können Ihre Lizenz über die Aspose-Website erneuern oder aktualisieren, um den Support zu verlängern oder Versionen zu aktualisieren.
 
-3. **Wo finde ich eine ausführliche Dokumentation zu erweiterten Funktionen?**
-   - Detaillierte Anleitungen und API-Referenzen finden Sie unter [Aspose-Dokumentation](https://reference.aspose.com/cells/java/).
+**Wo finde ich eine ausführliche Dokumentation zu erweiterten Funktionen?**  
+Detaillierte Anleitungen und API-Referenzen finden Sie unter [Aspose-Dokumentation](https://reference.aspose.com/cells/java/).
 
-4. **Was passiert, wenn meine Anwendung einen Lizenzierungsfehler ausgibt?**
-   - Überprüfen Sie den Pfad der Lizenzdatei, stellen Sie sicher, dass Ihre Aspose.Cells-Version mit Ihrer Lizenz kompatibel ist, und überprüfen Sie, ob Sie sie korrekt angewendet haben.
+**Was passiert, wenn meine Anwendung einen Lizenzierungsfehler ausgibt?**  
+Überprüfen Sie den Pfad der Lizenzdatei, stellen Sie sicher, dass Ihre Aspose.Cells-Version mit Ihrer Lizenz kompatibel ist, und überprüfen Sie, ob Sie sie korrekt angewendet haben.
 
-5. **Wie erhalte ich Unterstützung, wenn Probleme auftreten?**
-   - Besuchen Sie die [Aspose Support Forum](https://forum.aspose.com/c/cells/9) für die Unterstützung von Community-Mitgliedern und offiziellem Supportpersonal.
+**Wie erhalte ich Unterstützung, wenn Probleme auftreten?**  
+Besuchen Sie die [Aspose Support Forum](https://forum.aspose.com/c/cells/9) für die Unterstützung von Community-Mitgliedern und offiziellem Supportpersonal.
 
 ## Ressourcen
 - **Dokumentation**: Tauchen Sie tiefer in die Funktionen von Aspose.Cells ein unter [Aspose-Dokumentation](https://reference.aspose.com/cells/java/).

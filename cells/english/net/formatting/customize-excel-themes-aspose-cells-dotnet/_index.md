@@ -136,16 +136,21 @@ By following this tutorial, you've learned how to customize Excel themes using A
 
 ## FAQ Section
 ### Common Questions
-1. **What is the maximum number of colors I can use in a custom theme?**
-   - A theme can utilize up to 12 specific colors, as defined by Excel's theme structure.
-2. **Can I apply themes to multiple worksheets within an Excel file?**
-   - Yes, you can define and apply themes across all sheets in the workbook.
-3. **How do I update an existing theme with new colors?**
-   - Redefine your color array and call `CustomTheme` again on your workbook.
-4. **Are there any limitations when using Aspose.Cells for .NET?**
-   - While powerful, performance may vary based on system resources and file complexity.
-5. **Where can I get support if I encounter issues?**
-   - Visit the [Aspose Support Forum](https://forum.aspose.com/c/cells/9) for assistance.
+
+**What is the maximum number of colors I can use in a custom theme?**  
+A theme can utilize up to 12 specific colors, as defined by Excel's theme structure.
+
+**Can I apply themes to multiple worksheets within an Excel file?**  
+Yes, you can define and apply themes across all sheets in the workbook.
+
+**How do I update an existing theme with new colors?**  
+Redefine your color array and call `CustomTheme` again on your workbook.
+
+**Are there any limitations when using Aspose.Cells for .NET?**  
+While powerful, performance may vary based on system resources and file complexity.
+
+**Where can I get support if I encounter issues?**  
+Visit the [Aspose Support Forum](https://forum.aspose.com/c/cells/9) for assistance.
 
 ## Resources
 - **Documentation:** Explore detailed guides at [Aspose.Cells Documentation](https://reference.aspose.com/cells/net/)

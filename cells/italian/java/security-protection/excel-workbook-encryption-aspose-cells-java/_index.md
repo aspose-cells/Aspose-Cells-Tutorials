@@ -166,9 +166,11 @@ Successivamente, prova a implementare queste tecniche nei tuoi progetti o approf
 
 ## Sezione FAQ
 
-1. **Come posso garantire che il mio file Excel crittografato rimanga sicuro?**
-   - Utilizza password e impostazioni di crittografia complesse. Aggiornale regolarmente in base alle tue policy di sicurezza.
-2. **Cosa succede se gli utenti non riescono ad accedere al file Excel protetto?**
-   - Assicuratevi che abbiano la password corretta e verificate se è necessario impostare ulteriori autorizzazioni.
-3. **Posso usare Aspose.Cells per l'elaborazione batch di file?**
-   - Sì, supporta operazioni batch che possono aumentare significativamente la produttività quando si gestiscono più file.
+**Come posso garantire che il mio file Excel crittografato rimanga sicuro?**  
+Utilizza password e impostazioni di crittografia complesse. Aggiornale regolarmente in base alle tue policy di sicurezza.
+
+**Cosa succede se gli utenti non riescono ad accedere al file Excel protetto?**  
+Assicuratevi che abbiano la password corretta e verificate se è necessario impostare ulteriori autorizzazioni.
+
+**Posso usare Aspose.Cells per l'elaborazione batch di file?**  
+Sì, supporta operazioni batch che possono aumentare significativamente la produttività quando si gestiscono più file.

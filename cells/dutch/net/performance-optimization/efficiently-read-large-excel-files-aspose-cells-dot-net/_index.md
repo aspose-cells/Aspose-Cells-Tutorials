@@ -124,16 +124,21 @@ Door deze handleiding te volgen, hebt u geleerd hoe u grote Excel-bestanden effi
 U kunt deze oplossing gerust in uw projecten implementeren en het volledige potentieel van Aspose.Cells ontdekken!
 
 ## FAQ-sectie
-1. **Hoe gaat Aspose.Cells om met zeer grote Excel-bestanden?**
-   - Er worden geoptimaliseerde geheugeninstellingen gebruikt om gegevens efficiënt te laden zonder de systeembronnen te overbelasten.
-2. **Wat zijn enkele veelvoorkomende problemen bij het lezen van grote Excel-bestanden?**
-   - Problemen kunnen onder andere trage verwerkingstijden of applicatiecrashes zijn vanwege onvoldoende geheugenbeheer.
-3. **Kan ik Aspose.Cells gebruiken in een commercieel project?**
-   - Ja, nadat u de juiste licentie via de website van Aspose hebt gekocht.
-4. **Is het nodig om objecten handmatig te verwijderen bij gebruik van Aspose.Cells?**
-   - Het is een goede gewoonte om te bellen `Dispose()` op objecten om het geheugen effectief te beheren.
-5. **Hoe kan ik de prestaties bij het werken met grote Excel-bestanden verder verbeteren?**
-   - Overweeg om alleen essentiële gegevens te laden en gebruik de nieuwste versie van Aspose.Cells voor verbeteringen in de efficiëntie.
+
+**Hoe gaat Aspose.Cells om met zeer grote Excel-bestanden?**  
+Er worden geoptimaliseerde geheugeninstellingen gebruikt om gegevens efficiënt te laden zonder de systeembronnen te overbelasten.
+
+**Wat zijn enkele veelvoorkomende problemen bij het lezen van grote Excel-bestanden?**  
+Problemen kunnen onder andere trage verwerkingstijden of applicatiecrashes zijn vanwege onvoldoende geheugenbeheer.
+
+**Kan ik Aspose.Cells gebruiken in een commercieel project?**  
+Ja, nadat u de juiste licentie via de website van Aspose hebt gekocht.
+
+**Is het nodig om objecten handmatig te verwijderen bij gebruik van Aspose.Cells?**  
+Het is een goede gewoonte om te bellen `Dispose()` op objecten om het geheugen effectief te beheren.
+
+**Hoe kan ik de prestaties bij het werken met grote Excel-bestanden verder verbeteren?**  
+Overweeg om alleen essentiële gegevens te laden en gebruik de nieuwste versie van Aspose.Cells voor verbeteringen in de efficiëntie.
 
 ## Bronnen
 - **Documentatie**: [Aspose.Cells .NET-documentatie](https://reference.aspose.com/cells/net/)

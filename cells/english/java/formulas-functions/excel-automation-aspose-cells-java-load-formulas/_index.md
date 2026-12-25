@@ -149,16 +149,21 @@ By following this tutorial, you've learned how to load an Excel workbook, apply 
 Ready to put these skills into practice? Implement this solution in your projects and experience the power of Excel automation!
 
 ## FAQ Section
-1. **What is Aspose.Cells for Java?**
-   - A powerful library that enables programmatic manipulation of Excel files in Java applications.
-2. **How do I install Aspose.Cells using Maven or Gradle?**
-   - Refer to the setup section above for dependency configurations.
-3. **Can shared formulas be applied to any range size?**
-   - Yes, but ensure your system resources are adequate for large ranges.
-4. **What file formats does Aspose.Cells support?**
-   - Supports a wide array of Excel formats including XLSX, CSV, and more.
-5. **Where can I find further documentation on Aspose.Cells?**
-   - Visit the [Aspose documentation](https://reference.aspose.com/cells/java/) for comprehensive guides and API references.
+
+**What is Aspose.Cells for Java?**  
+A powerful library that enables programmatic manipulation of Excel files in Java applications.
+
+**How do I install Aspose.Cells using Maven or Gradle?**  
+Refer to the setup section above for dependency configurations.
+
+**Can shared formulas be applied to any range size?**  
+Yes, but ensure your system resources are adequate for large ranges.
+
+**What file formats does Aspose.Cells support?**  
+Supports a wide array of Excel formats including XLSX, CSV, and more.
+
+**Where can I find further documentation on Aspose.Cells?**  
+Visit the [Aspose documentation](https://reference.aspose.com/cells/java/) for comprehensive guides and API references.
 
 ## Resources
 - **Documentation:** [Aspose.Cells Java Reference](https://reference.aspose.com/cells/java/)

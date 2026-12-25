@@ -106,16 +106,21 @@ Seguendo questa guida, hai imparato come accedere a intervalli denominati specif
 Pronti a scoprire di più? Provate a implementare questa soluzione nei vostri progetti oggi stesso!
 
 ## Sezione FAQ
-1. **Che cos'è un intervallo denominato in Excel?**
-   - Un intervallo denominato è un'etichetta identificabile per una cella specifica o un gruppo di celle all'interno di una cartella di lavoro di Excel.
-2. **Come posso ottenere una licenza temporanea per Aspose.Cells?**
-   - Visita [Pagina della licenza temporanea di Aspose](https://purchase.aspose.com/temporary-license/) per richiederne uno.
-3. **Posso accedere a più intervalli denominati in un'unica operazione?**
-   - Sì, puoi scorrere tutti gli intervalli denominati utilizzando `workbook.Worksheets.Names` collezione.
-4. **Cosa succede se l'intervallo denominato non esiste?**
-   - IL `GetRangeByName()` il metodo restituirà `null`, consentendo di gestire tali casi con eleganza.
-5. **Come si confronta Aspose.Cells con altre librerie per la manipolazione di Excel?**
-   - Aspose.Cells offre funzionalità affidabili e supporto su più piattaforme, il che lo rende una scelta versatile.
+
+**Che cos'è un intervallo denominato in Excel?**  
+Un intervallo denominato è un'etichetta identificabile per una cella specifica o un gruppo di celle all'interno di una cartella di lavoro di Excel.
+
+**Come posso ottenere una licenza temporanea per Aspose.Cells?**  
+Visita [Pagina della licenza temporanea di Aspose](https://purchase.aspose.com/temporary-license/) per richiederne uno.
+
+**Posso accedere a più intervalli denominati in un'unica operazione?**  
+Sì, puoi scorrere tutti gli intervalli denominati utilizzando `workbook.Worksheets.Names` collezione.
+
+**Cosa succede se l'intervallo denominato non esiste?**  
+IL `GetRangeByName()` il metodo restituirà `null`, consentendo di gestire tali casi con eleganza.
+
+**Come si confronta Aspose.Cells con altre librerie per la manipolazione di Excel?**  
+Aspose.Cells offre funzionalità affidabili e supporto su più piattaforme, il che lo rende una scelta versatile.
 
 ## Risorse
 - [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/net/)

@@ -146,16 +146,21 @@ Bu özellikler şu gibi senaryolarda uygulanabilir:
 Adlandırılmış aralıklar oluşturmayı, bu aralıklara bağlı ComboBox'lar eklemeyi, hücreleri verilerle doldurmayı, dinamik formüller oluşturmayı ve Aspose.Cells for .NET kullanarak grafikleri yapılandırmayı öğrendiniz. Bu özellikler Excel raporlarınızın etkileşimini ve verimliliğini artırır. Uygulamalarınızı daha da zenginleştirmek için koşullu biçimlendirme veya pivot tablolar gibi ek işlevleri keşfedin.
 
 ## SSS Bölümü
-1. **Aspose.Cells for .NET nedir?** 
-   Geliştiricilerin Excel dosyalarını programlı bir şekilde oluşturmasını, değiştirmesini ve yönetmesini sağlayan bir kütüphane.
-2. **Aspose.Cells for .NET'i nasıl kurarım?**
-   Yukarıda gösterildiği gibi .NET CLI veya Paket Yöneticisini kullanın.
-3. **Lisans olmadan Aspose.Cells'i kullanabilir miyim?**
-   Evet, ancak sınırlamalarla. Tam işlevsellik için geçici bir lisans edinin.
-4. **Dinamik formüller nelerdir?**
-   Kullanıcı girdilerine veya veri değişikliklerine göre otomatik olarak ayarlanan formüller.
-5. **Excel'de Aspose.Cells kullanarak bir ComboBox'ı adlandırılmış bir aralığa nasıl bağlarım?**
-   Ayarla `InputRange` Yukarıda gösterildiği gibi, ComboBox'ın özelliğini aralığınızın adına atayın.
+
+**Aspose.Cells for .NET nedir?**  
+Geliştiricilerin Excel dosyalarını programlı bir şekilde oluşturmasını, değiştirmesini ve yönetmesini sağlayan bir kütüphane.
+
+**Aspose.Cells for .NET'i nasıl kurarım?**  
+Yukarıda gösterildiği gibi .NET CLI veya Paket Yöneticisini kullanın.
+
+**Lisans olmadan Aspose.Cells'i kullanabilir miyim?**  
+Evet, ancak sınırlamalarla. Tam işlevsellik için geçici bir lisans edinin.
+
+**Dinamik formüller nelerdir?**  
+Kullanıcı girdilerine veya veri değişikliklerine göre otomatik olarak ayarlanan formüller.
+
+**Excel'de Aspose.Cells kullanarak bir ComboBox'ı adlandırılmış bir aralığa nasıl bağlarım?**  
+Ayarla `InputRange` Yukarıda gösterildiği gibi, ComboBox'ın özelliğini aralığınızın adına atayın.
 
 ## Kaynaklar
 - [Aspose.Cells for .NET Belgeleri](https://reference.aspose.com/cells/net/)

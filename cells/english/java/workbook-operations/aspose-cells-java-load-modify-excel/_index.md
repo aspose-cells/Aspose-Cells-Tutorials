@@ -165,16 +165,20 @@ Ready to take on more? Try implementing this solution in your next project!
 
 ## FAQ Section
 
-1. **How do I install Aspose.Cells for Java using Maven?**  
-   Add the dependency snippet provided above into your `pom.xml`.
-2. **What is a 'ListObject' in Aspose.Cells?**  
-   A ListObject represents a table or list within an Excel worksheet.
-3. **Can I modify multiple tables in a workbook?**  
-   Yes, iterate through `worksheet.getListObjects()` to access and modify each table.
-4. **How do I handle large workbooks efficiently?**  
-   Use Java's garbage collection and process data in chunks where possible.
-5. **Where can I find more documentation on Aspose.Cells for Java?**  
-   Visit the [Aspose.Cells Documentation](https://reference.aspose.com/cells/java/) for comprehensive guides and API references.
+**How do I install Aspose.Cells for Java using Maven?**  
+Add the dependency snippet provided above into your `pom.xml`.
+
+**What is a 'ListObject' in Aspose.Cells?**  
+A ListObject represents a table or list within an Excel worksheet.
+
+**Can I modify multiple tables in a workbook?**  
+Yes, iterate through `worksheet.getListObjects()` to access and modify each table.
+
+**How do I handle large workbooks efficiently?**  
+Use Java's garbage collection and process data in chunks where possible.
+
+**Where can I find more documentation on Aspose.Cells for Java?**  
+Visit the [Aspose.Cells Documentation](https://reference.aspose.com/cells/java/) for comprehensive guides and API references.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/cells/java/)

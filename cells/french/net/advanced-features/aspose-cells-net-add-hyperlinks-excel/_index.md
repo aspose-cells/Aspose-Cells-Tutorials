@@ -133,16 +133,21 @@ Pour une exploration plus approfondie :
 Essayez d’implémenter ces solutions dans vos projets pour voir la puissance d’Aspose.Cells pour .NET !
 
 ## Section FAQ
-1. **Comment installer Aspose.Cells pour .NET ?**
-   - Utilisez .NET CLI ou Package Manager comme indiqué ci-dessus.
-2. **Puis-je utiliser Aspose.Cells sans licence ?**
-   - Oui, un essai gratuit est disponible. Pour une utilisation prolongée, achetez ou obtenez une licence temporaire.
-3. **Quels sont les avantages de l’ajout d’hyperliens dans les classeurs Excel ?**
-   - Ils améliorent la navigation et l’organisation des données dans vos fichiers.
-4. **Comment gérer des fichiers Excel volumineux avec Aspose.Cells ?**
-   - Optimisez l'utilisation de la mémoire en supprimant correctement les objets et en gérant les données efficacement.
-5. **Où puis-je trouver plus de ressources sur l’utilisation d’Aspose.Cells ?**
-   - Visitez le [Documentation Aspose](https://reference.aspose.com/cells/net/) pour des guides et des exemples complets.
+
+**Comment installer Aspose.Cells pour .NET ?**  
+Utilisez .NET CLI ou Package Manager comme indiqué ci-dessus.
+
+**Puis-je utiliser Aspose.Cells sans licence ?**  
+Oui, un essai gratuit est disponible. Pour une utilisation prolongée, achetez ou obtenez une licence temporaire.
+
+**Quels sont les avantages de l’ajout d’hyperliens dans les classeurs Excel ?**  
+Ils améliorent la navigation et l’organisation des données dans vos fichiers.
+
+**Comment gérer des fichiers Excel volumineux avec Aspose.Cells ?**  
+Optimisez l'utilisation de la mémoire en supprimant correctement les objets et en gérant les données efficacement.
+
+**Où puis-je trouver plus de ressources sur l’utilisation d’Aspose.Cells ?**  
+Visitez le [Documentation Aspose](https://reference.aspose.com/cells/net/) pour des guides et des exemples complets.
 
 ## Ressources
 - **Documentation:** [Référence de l'API Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

@@ -172,9 +172,12 @@ Para garantir o desempenho ideal ao usar Aspose.Cells:
 Você aprendeu a gerenciar pastas de trabalho e segmentações de dados do Excel com o Aspose.Cells para Java. Automatizar essas tarefas aumenta a produtividade e garante precisão nos seus processos de gerenciamento de dados. Continue explorando os recursos da biblioteca aprofundando-se em recursos e integrações mais avançados.
 Próximos passos: implemente um pequeno projeto usando essas funcionalidades para aprofundar seu entendimento.
 ## Seção de perguntas frequentes
-1. **Como instalo o Aspose.Cells para Java?**
-   - Use dependências do Maven ou Gradle, conforme mostrado na seção de configuração.
-2. **O que é um segmentador no Excel?**
-   - Um segmentador fornece uma maneira interativa de filtrar dados e visualizá-los em tabelas dinâmicas.
-3. **Posso usar o Aspose.Cells sem uma licença?**
-   - Sim, mas com limitações. Considere solicitar uma licença temporária ou permanente para todos os recursos.
+
+**Como instalo o Aspose.Cells para Java?**  
+Use dependências do Maven ou Gradle, conforme mostrado na seção de configuração.
+
+**O que é um segmentador no Excel?**  
+Um segmentador fornece uma maneira interativa de filtrar dados e visualizá-los em tabelas dinâmicas.
+
+**Posso usar o Aspose.Cells sem uma licença?**  
+Sim, mas com limitações. Considere solicitar uma licença temporária ou permanente para todos os recursos.

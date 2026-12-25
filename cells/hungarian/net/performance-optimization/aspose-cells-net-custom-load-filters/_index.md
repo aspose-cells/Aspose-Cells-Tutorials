@@ -179,20 +179,20 @@ Következő lépések:
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells?**  
-   Az Aspose.Cells egy olyan függvénykönyvtár, amely lehetővé teszi a fejlesztők számára, hogy Excel-fájlokat hozzanak létre, manipuláljanak és konvertáljanak programozottan .NET alkalmazásokban.
+**Mi az Aspose.Cells?**  
+Az Aspose.Cells egy olyan függvénykönyvtár, amely lehetővé teszi a fejlesztők számára, hogy Excel-fájlokat hozzanak létre, manipuláljanak és konvertáljanak programozottan .NET alkalmazásokban.
 
-2. **Hogyan alkalmazhatok egyéni szűrőket egy teljes munkafüzetre?**  
-   Használd a `LoadOptions` osztály a definícióddal `CustomLoadFilter`.
+**Hogyan alkalmazhatok egyéni szűrőket egy teljes munkafüzetre?**  
+Használd a `LoadOptions` osztály a definícióddal `CustomLoadFilter`.
 
-3. **Kizárhatok más komponenseket, például az adatellenőrzést a betöltésből?**  
-   Igen, beállítással `LoadDataFilterOptions` az egyéni szűrőlogikádban.
+**Kizárhatok más komponenseket, például az adatellenőrzést a betöltésből?**  
+Igen, beállítással `LoadDataFilterOptions` az egyéni szűrőlogikádban.
 
-4. **Milyen gyakori problémák merülnek fel az Excel-táblázatok képként való renderelésekor?**  
-   Győződjön meg arról, hogy a könyvtárak léteznek, és kezelje a renderelési folyamat során esetlegesen előforduló kivételeket a hatékony hibaelhárítás érdekében.
+**Milyen gyakori problémák merülnek fel az Excel-táblázatok képként való renderelésekor?**  
+Győződjön meg arról, hogy a könyvtárak léteznek, és kezelje a renderelési folyamat során esetlegesen előforduló kivételeket a hatékony hibaelhárítás érdekében.
 
-5. **Hogyan optimalizálhatom tovább a munkafüzet betöltési idejét?**  
-   Használjon stratégiailag egyéni betöltési szűrőket, és gondosan kezelje a memória-erőforrásokat.
+**Hogyan optimalizálhatom tovább a munkafüzet betöltési idejét?**  
+Használjon stratégiailag egyéni betöltési szűrőket, és gondosan kezelje a memória-erőforrásokat.
 
 ## Erőforrás
 

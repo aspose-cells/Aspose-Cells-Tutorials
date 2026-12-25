@@ -148,20 +148,20 @@ Die nächsten Schritte könnten das Erkunden zusätzlicher Aspose.Cells-Funktion
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Cells für Java?**
-   - Es handelt sich um eine leistungsstarke Bibliothek, mit der Sie Excel-Dateien programmgesteuert in Java-Anwendungen verwalten können.
+**Was ist Aspose.Cells für Java?**  
+Es handelt sich um eine leistungsstarke Bibliothek, mit der Sie Excel-Dateien programmgesteuert in Java-Anwendungen verwalten können.
 
-2. **Wie verarbeite ich große Datensätze mit Aspose.Cells?**
-   - Erhöhen Sie die Speicherzuweisung und nutzen Sie Streaming-Funktionen, um die Leistung zu verbessern.
+**Wie verarbeite ich große Datensätze mit Aspose.Cells?**  
+Erhöhen Sie die Speicherzuweisung und nutzen Sie Streaming-Funktionen, um die Leistung zu verbessern.
 
-3. **Kann ich die Methode zur Gesamtberechnung anpassen?**
-   - Ja, Sie können für verschiedene Spalten verschiedene Berechnungen wie SUMME, DURCHSCHNITT usw. festlegen.
+**Kann ich die Methode zur Gesamtberechnung anpassen?**  
+Ja, Sie können für verschiedene Spalten verschiedene Berechnungen wie SUMME, DURCHSCHNITT usw. festlegen.
 
-4. **Welche häufigen Probleme treten beim Einrichten von Aspose.Cells in meinem Projekt auf?**
-   - Stellen Sie die korrekte Versionierung und die Bibliothekspfade sicher und prüfen Sie, ob Abhängigkeitskonflikte vorliegen.
+**Welche häufigen Probleme treten beim Einrichten von Aspose.Cells in meinem Projekt auf?**  
+Stellen Sie die korrekte Versionierung und die Bibliothekspfade sicher und prüfen Sie, ob Abhängigkeitskonflikte vorliegen.
 
-5. **Wo finde ich weitere Beispiele zur Verwendung von Listenobjekten mit Aspose.Cells?**
-   - Besuchen Sie die [Aspose.Cells Java-Dokumentation](https://reference.aspose.com/cells/java/) für detaillierte Anleitungen und Beispiele.
+**Wo finde ich weitere Beispiele zur Verwendung von Listenobjekten mit Aspose.Cells?**  
+Besuchen Sie die [Aspose.Cells Java-Dokumentation](https://reference.aspose.com/cells/java/) für detaillierte Anleitungen und Beispiele.
 
 ## Ressourcen
 - **Dokumentation:** [Aspose.Cells Java-Dokumentation](https://reference.aspose.com/cells/java/)

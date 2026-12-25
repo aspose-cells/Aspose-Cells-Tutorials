@@ -137,16 +137,21 @@ Vanliga problem kan inkludera felaktiga sökvägar eller saknade beroenden. Se t
 Du har nu bemästrat grunderna i att använda **Aspose.Cells för Java** för att läsa in arbetsböcker och extrahera teckensnitt. Dessa färdigheter kan avsevärt effektivisera dina datahanteringsprocesser och säkerställa enhetlighet i Excel-dokument. Vad händer härnäst? Överväg att utforska avancerade Aspose.Cells-funktioner som diagrammanipulation, formelberäkningar eller att integrera dessa funktioner i en större applikation.
 
 ## FAQ-sektion
-1. **Hur hanterar jag olika filformat med Aspose.Cells?**
-   - Aspose.Cells stöder olika format inklusive XLSX, XLS och CSV. Se [dokumentation](https://reference.aspose.com/cells/java/) för specifika metoder relaterade till varje format.
-2. **Vilka är några vanliga fel när man laddar arbetsböcker?**
-   - Vanliga problem inkluderar fel i sökvägen eller saknade beroenden. Verifiera alltid sökvägar och se till att din projektversion inkluderar Aspose.Cells.
-3. **Kan jag extrahera teckensnittsinformation från skyddade Excel-filer?**
-   - Ja, Aspose.Cells kan hantera lösenordsskyddade filer. Se dokumentationen för metoder för att låsa upp dessa arbetsböcker före extrahering.
-4. **Hur anpassar jag detaljerna för teckensnittsutdata?**
-   - Få åtkomst till specifika egenskaper för teckensnittsobjekt i loopen för anpassade utdata som namn och stil.
-5. **Vad händer om jag stöter på prestandaproblem med stora filer?**
-   - Optimera genom att selektivt ladda nödvändiga ark eller dataintervall och överväg att använda Aspose.Cells minneseffektiva funktioner.
+
+**Hur hanterar jag olika filformat med Aspose.Cells?**  
+Aspose.Cells stöder olika format inklusive XLSX, XLS och CSV. Se [dokumentation](https://reference.aspose.com/cells/java/) för specifika metoder relaterade till varje format.
+
+**Vilka är några vanliga fel när man laddar arbetsböcker?**  
+Vanliga problem inkluderar fel i sökvägen eller saknade beroenden. Verifiera alltid sökvägar och se till att din projektversion inkluderar Aspose.Cells.
+
+**Kan jag extrahera teckensnittsinformation från skyddade Excel-filer?**  
+Ja, Aspose.Cells kan hantera lösenordsskyddade filer. Se dokumentationen för metoder för att låsa upp dessa arbetsböcker före extrahering.
+
+**Hur anpassar jag detaljerna för teckensnittsutdata?**  
+Få åtkomst till specifika egenskaper för teckensnittsobjekt i loopen för anpassade utdata som namn och stil.
+
+**Vad händer om jag stöter på prestandaproblem med stora filer?**  
+Optimera genom att selektivt ladda nödvändiga ark eller dataintervall och överväg att använda Aspose.Cells minneseffektiva funktioner.
 
 ## Resurser
 - [Aspose.Cells Java-dokumentation](https://reference.aspose.com/cells/java/)

@@ -166,16 +166,20 @@ Kami mendorong Anda untuk mengeksplorasi lebih jauh dan menerapkan solusi ini da
 
 ## GYIK szekció
 
-1. **Bisakah Aspose.Cells bekerja dengan format file lain?**
-   Ya, ia mendukung berbagai format termasuk CSV, JSON, XML, dan banyak lagi.
-2. **Apakah ada batasan ukuran buku kerja yang dapat saya tangani dalam memori?**
-   Satu-satunya batasannya adalah memori yang tersedia pada sistem Anda dan konfigurasi ruang tumpukan Java.
-3. **Bagaimana cara memecahkan masalah kinerja dengan Aspose.Cells?**
-   Pastikan alokasi memori yang tepat dan pertimbangkan untuk membuat profil aplikasi Anda guna menemukan hambatan.
-4. **Bisakah Aspose.Cells terintegrasi dengan layanan cloud?**
-   Ya, dapat digunakan bersama berbagai solusi penyimpanan cloud untuk penanganan berkas yang lancar.
-5. **Apa saja pilihan lisensi yang tersedia untuk Aspose.Cells?**
-   Pilihannya meliputi lisensi uji coba gratis, lisensi sementara untuk evaluasi, dan paket pembelian komersial.
+**Bisakah Aspose.Cells bekerja dengan format file lain?**  
+Ya, ia mendukung berbagai format termasuk CSV, JSON, XML, dan banyak lagi.
+
+**Apakah ada batasan ukuran buku kerja yang dapat saya tangani dalam memori?**  
+Satu-satunya batasannya adalah memori yang tersedia pada sistem Anda dan konfigurasi ruang tumpukan Java.
+
+**Bagaimana cara memecahkan masalah kinerja dengan Aspose.Cells?**  
+Pastikan alokasi memori yang tepat dan pertimbangkan untuk membuat profil aplikasi Anda guna menemukan hambatan.
+
+**Bisakah Aspose.Cells terintegrasi dengan layanan cloud?**  
+Ya, dapat digunakan bersama berbagai solusi penyimpanan cloud untuk penanganan berkas yang lancar.
+
+**Apa saja pilihan lisensi yang tersedia untuk Aspose.Cells?**  
+Pilihannya meliputi lisensi uji coba gratis, lisensi sementara untuk evaluasi, dan paket pembelian komersial.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

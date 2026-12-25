@@ -196,20 +196,20 @@ Mit Aspose.Cells für Java haben Sie gelernt, Spalten effektiv zu entsperren und
 
 ## FAQ-Bereich
 
-1. **Wie viele Spalten kann ich maximal freischalten?**
-   - Sie können bis zu 256 Spalten mit einer Schleife von 0 bis 255 entsperren.
+**Wie viele Spalten kann ich maximal freischalten?**  
+Sie können bis zu 256 Spalten mit einer Schleife von 0 bis 255 entsperren.
 
-2. **Wie wende ich Stile auf mehrere Arbeitsblätter gleichzeitig an?**
-   - Gehen Sie jedes Arbeitsblatt in Ihrer Arbeitsmappe durch und wenden Sie die gewünschten Stile einzeln an.
+**Wie wende ich Stile auf mehrere Arbeitsblätter gleichzeitig an?**  
+Gehen Sie jedes Arbeitsblatt in Ihrer Arbeitsmappe durch und wenden Sie die gewünschten Stile einzeln an.
 
-3. **Kann Aspose.Cells Zeilen und Spalten gleichzeitig schützen?**
-   - Ja, Sie können den Schutz für beide Dimensionen mithilfe entsprechender Methoden für Zeilen und Spalten festlegen.
+**Kann Aspose.Cells Zeilen und Spalten gleichzeitig schützen?**  
+Ja, Sie können den Schutz für beide Dimensionen mithilfe entsprechender Methoden für Zeilen und Spalten festlegen.
 
-4. **Welche häufigen Fehler gibt es beim Schutz von Arbeitsblättern?**
-   - Stellen Sie sicher, dass der Kennwortschutz nicht deaktiviert ist, wenn Sie den Zugriff weiter einschränken möchten.
+**Welche häufigen Fehler gibt es beim Schutz von Arbeitsblättern?**  
+Stellen Sie sicher, dass der Kennwortschutz nicht deaktiviert ist, wenn Sie den Zugriff weiter einschränken möchten.
 
-5. **Wie verarbeitet Aspose.Cells große Excel-Dateien in Java-Anwendungen?**
-   - Der Speicher wird effizient verwaltet. Sie sollten jedoch eine Optimierung Ihres Codes in Betracht ziehen, um die Verarbeitungszeit bei sehr großen Datensätzen zu verkürzen.
+**Wie verarbeitet Aspose.Cells große Excel-Dateien in Java-Anwendungen?**  
+Der Speicher wird effizient verwaltet. Sie sollten jedoch eine Optimierung Ihres Codes in Betracht ziehen, um die Verarbeitungszeit bei sehr großen Datensätzen zu verkürzen.
 
 ## Ressourcen
 - [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/java/)

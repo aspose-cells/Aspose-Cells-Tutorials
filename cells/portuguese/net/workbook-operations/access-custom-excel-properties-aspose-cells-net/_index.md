@@ -146,20 +146,20 @@ Experimente implementar essas soluções para ver como elas podem otimizar suas 
 
 ## Seção de perguntas frequentes
 
-1. **Como instalo o Aspose.Cells para .NET?**
-   - Instale via .NET CLI ou Gerenciador de Pacotes, conforme descrito anteriormente.
+**Como instalo o Aspose.Cells para .NET?**  
+Instale via .NET CLI ou Gerenciador de Pacotes, conforme descrito anteriormente.
 
-2. **Posso usar o Aspose.Cells sem uma licença?**
-   - Sim, mas com limitações. Obtenha uma licença de teste ou temporária para desbloquear todos os recursos.
+**Posso usar o Aspose.Cells sem uma licença?**  
+Sim, mas com limitações. Obtenha uma licença de teste ou temporária para desbloquear todos os recursos.
 
-3. **Quais são os erros comuns ao acessar propriedades?**
-   - Problemas comuns incluem caminhos de arquivo incorretos e nomes de propriedades inexistentes. Certifique-se de que sua configuração esteja correta antes de executar o código.
+**Quais são os erros comuns ao acessar propriedades?**  
+Problemas comuns incluem caminhos de arquivo incorretos e nomes de propriedades inexistentes. Certifique-se de que sua configuração esteja correta antes de executar o código.
 
-4. **Como posso integrar o Aspose.Cells com outros sistemas?**
-   - Ele suporta integração via APIs, permitindo que você se conecte com bancos de dados ou serviços web perfeitamente.
+**Como posso integrar o Aspose.Cells com outros sistemas?**  
+Ele suporta integração via APIs, permitindo que você se conecte com bancos de dados ou serviços web perfeitamente.
 
-5. **Há algum custo de desempenho ao acessar propriedades personalizadas com frequência?**
-   - Acessar propriedades personalizadas em massa pode ter implicações de desempenho; otimize lendo uma vez e armazenando os resultados em cache sempre que possível.
+**Há algum custo de desempenho ao acessar propriedades personalizadas com frequência?**  
+Acessar propriedades personalizadas em massa pode ter implicações de desempenho; otimize lendo uma vez e armazenando os resultados em cache sempre que possível.
 
 ## Recursos
 - [Documentação do Aspose.Cells](https://reference.aspose.com/cells/net/)

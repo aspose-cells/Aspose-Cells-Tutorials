@@ -116,16 +116,21 @@ Most már tudja, hogyan tilthatja le a szöveg tördelését az Excel-diagramok 
 Fedezze fel tovább [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/) és kísérletezzen más funkciókkal. Próbálja ki ezt a megoldást a projektjeiben még ma!
 
 ## GYIK szekció
-1. **Milyen előnyei vannak az Aspose.Cells .NET-hez való használatának?**
-   - Lehetővé teszi az Excel fájlok zökkenőmentes kezelését anélkül, hogy telepíteni kellene a Microsoft Office-t.
-2. **Hogyan frissíthetek az Aspose.Cells újabb verziójára?**
-   - Használd a NuGet-et, vagy töltsd le a hivatalos oldalról.
-3. **Használhatom az Aspose.Cells-t a kereskedelmi projektjeimben?**
-   - Igen, megfelelő engedéllyel; lásd [Aspose vásárlás](https://purchase.aspose.com/buy) a részletekért.
-4. **Mi van, ha a szöveg tördelése a beállítás után is látható? `IsTextWrapped` hamisnak lenni?**
-   - Győződj meg róla, hogy a diagramsorozatok frissítve és helyesen vannak mentve. Ellenőrizd újra a kódlogikát is.
-5. **Hol találok további példákat az Aspose.Cells funkcióira?**
-   - Felfedezés [Az Aspose hivatalos dokumentációja](https://reference.aspose.com/cells/net/) különféle használati esetekhez és kódmintákhoz.
+
+**Milyen előnyei vannak az Aspose.Cells .NET-hez való használatának?**  
+Lehetővé teszi az Excel fájlok zökkenőmentes kezelését anélkül, hogy telepíteni kellene a Microsoft Office-t.
+
+**Hogyan frissíthetek az Aspose.Cells újabb verziójára?**  
+Használd a NuGet-et, vagy töltsd le a hivatalos oldalról.
+
+**Használhatom az Aspose.Cells-t a kereskedelmi projektjeimben?**  
+Igen, megfelelő engedéllyel; lásd [Aspose vásárlás](https://purchase.aspose.com/buy) a részletekért.
+
+**Mi van, ha a szöveg tördelése a beállítás után is látható? `IsTextWrapped` hamisnak lenni?**  
+Győződj meg róla, hogy a diagramsorozatok frissítve és helyesen vannak mentve. Ellenőrizd újra a kódlogikát is.
+
+**Hol találok további példákat az Aspose.Cells funkcióira?**  
+Felfedezés [Az Aspose hivatalos dokumentációja](https://reference.aspose.com/cells/net/) különféle használati esetekhez és kódmintákhoz.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Cells .NET dokumentáció](https://reference.aspose.com/cells/net/)

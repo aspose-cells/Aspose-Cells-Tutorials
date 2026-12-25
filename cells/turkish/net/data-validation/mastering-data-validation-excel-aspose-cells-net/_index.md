@@ -172,20 +172,20 @@ Bu eğitim boyunca, dizinler oluşturmayı, çalışma sayfalarıyla yeni bir Ex
 
 ## SSS Bölümü
 
-1. **Tek bir hücreye birden fazla doğrulama kuralı uygulayabilir miyim?**
-   - Evet, ayrı doğrulamalar kullanarak farklı doğrulamalar ekleyebilirsiniz `Validation` Aynı çalışma sayfasındaki nesneler.
-   
-2. **Birden fazla çalışma sayfasındaki verileri tek bir çalışma kitabında doğrulamak mümkün müdür?**
-   - Kesinlikle! Her sayfaya indeksi veya ismi üzerinden erişin ve gerekli doğrulamaları ayrı ayrı uygulayın.
+**Tek bir hücreye birden fazla doğrulama kuralı uygulayabilir miyim?**  
+Evet, ayrı doğrulamalar kullanarak farklı doğrulamalar ekleyebilirsiniz `Validation` Aynı çalışma sayfasındaki nesneler.
 
-3. **Bir doğrulama kuralı ihlal edildiğinde istisnaları nasıl ele alırım?**
-   - Kodunuzun etrafında belirli Aspose.Cells istisnalarını yakalamak için try-catch bloklarını kullanın ve kullanıcıya buna göre geri bildirim sağlayın.
-   
-4. **Çalışma kitabım düzgün şekilde kaydedilmezse ne yapmalıyım?**
-   - Tüm yolların geçerli olduğundan emin olun ve izin sorunlarını kontrol edin. Sorunlar devam ederse, uyumlu bir dosya biçimi kullandığınızı doğrulayın.
+**Birden fazla çalışma sayfasındaki verileri tek bir çalışma kitabında doğrulamak mümkün müdür?**  
+Kesinlikle! Her sayfaya indeksi veya ismi üzerinden erişin ve gerekli doğrulamaları ayrı ayrı uygulayın.
 
-5. **Aspose.Cells karmaşık formüller içeren Excel dosyalarını işleyebilir mi?**
-   - Evet, Excel çalışma kitaplarında formül değerlendirme ve düzenlemeyi tam olarak destekler.
+**Bir doğrulama kuralı ihlal edildiğinde istisnaları nasıl ele alırım?**  
+Kodunuzun etrafında belirli Aspose.Cells istisnalarını yakalamak için try-catch bloklarını kullanın ve kullanıcıya buna göre geri bildirim sağlayın.
+
+**Çalışma kitabım düzgün şekilde kaydedilmezse ne yapmalıyım?**  
+Tüm yolların geçerli olduğundan emin olun ve izin sorunlarını kontrol edin. Sorunlar devam ederse, uyumlu bir dosya biçimi kullandığınızı doğrulayın.
+
+**Aspose.Cells karmaşık formüller içeren Excel dosyalarını işleyebilir mi?**  
+Evet, Excel çalışma kitaplarında formül değerlendirme ve düzenlemeyi tam olarak destekler.
 
 ## Kaynaklar
 

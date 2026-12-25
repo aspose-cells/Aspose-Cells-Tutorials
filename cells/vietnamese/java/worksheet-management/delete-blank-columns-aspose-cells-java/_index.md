@@ -137,16 +137,21 @@ Tối ưu hóa hiệu suất là điều quan trọng khi xử lý các tệp Ex
 **Kêu gọi hành động:** Hãy thử triển khai giải pháp này với tập dữ liệu của bạn ngay hôm nay và xem sự khác biệt mà nó tạo ra!
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để xử lý các tệp Excel lớn mà không bị hết bộ nhớ?** 
-   - Sử dụng xử lý hàng loạt và tối ưu hóa cài đặt bộ nhớ của Java để quản lý tài nguyên hiệu quả.
-2. **Tôi có thể xóa các hàng trống bằng Aspose.Cells không?**
-   - Vâng, sử dụng `deleteBlankRows()` phương pháp tương tự như `deleteBlankColumns()` để quản lý hàng.
-3. **Tôi phải làm gì nếu gặp lỗi trong quá trình triển khai?**
-   - Kiểm tra các phụ thuộc, đường dẫn tệp và đảm bảo sử dụng đúng phiên bản thư viện. Tham khảo [Tài liệu Aspose](https://reference.aspose.com/cells/java/) để được hướng dẫn.
-4. **Aspose.Cells có tương thích với tất cả các định dạng Excel không?**
-   - Có, nó hỗ trợ nhiều định dạng khác nhau bao gồm XLSX, XLS, CSV, v.v.
-5. **Tôi có thể tìm sự hỗ trợ ở đâu nếu cần giúp đỡ?**
-   - Ghé thăm [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9) để được cộng đồng hỗ trợ hoặc liên hệ trực tiếp với bộ phận hỗ trợ của Aspose.
+
+**Làm thế nào để xử lý các tệp Excel lớn mà không bị hết bộ nhớ?**  
+Sử dụng xử lý hàng loạt và tối ưu hóa cài đặt bộ nhớ của Java để quản lý tài nguyên hiệu quả.
+
+**Tôi có thể xóa các hàng trống bằng Aspose.Cells không?**  
+Vâng, sử dụng `deleteBlankRows()` phương pháp tương tự như `deleteBlankColumns()` để quản lý hàng.
+
+**Tôi phải làm gì nếu gặp lỗi trong quá trình triển khai?**  
+Kiểm tra các phụ thuộc, đường dẫn tệp và đảm bảo sử dụng đúng phiên bản thư viện. Tham khảo [Tài liệu Aspose](https://reference.aspose.com/cells/java/) để được hướng dẫn.
+
+**Aspose.Cells có tương thích với tất cả các định dạng Excel không?**  
+Có, nó hỗ trợ nhiều định dạng khác nhau bao gồm XLSX, XLS, CSV, v.v.
+
+**Tôi có thể tìm sự hỗ trợ ở đâu nếu cần giúp đỡ?**  
+Ghé thăm [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9) để được cộng đồng hỗ trợ hoặc liên hệ trực tiếp với bộ phận hỗ trợ của Aspose.
 
 ## Tài nguyên
 - **Tài liệu:** Khám phá hướng dẫn chi tiết tại [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/java/)

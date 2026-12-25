@@ -171,16 +171,20 @@ Considere explorar recursos adicionais do Aspose.Cells, como manipulação de gr
 
 ## Seção de perguntas frequentes
 
-1. **Como lidar com formatos de objeto OLE não suportados?**
-   - Use um formato padrão (como JPG) para objetos desconhecidos.
-2. **Posso extrair objetos OLE de várias planilhas?**
-   - Sim, itere em cada planilha na pasta de trabalho e repita o processo de extração.
-3. **O que acontece se um objeto OLE não for salvo corretamente?**
-   - Verifique as permissões do arquivo e certifique-se de que os caminhos do diretório de saída estejam corretos.
-4. **O Aspose.Cells é compatível com todas as versões do Excel?**
-   - O Aspose.Cells suporta uma ampla variedade de formatos do Excel, incluindo os mais antigos, como o XLS.
-5. **Como otimizar o desempenho ao lidar com arquivos grandes?**
-   - Considere processar em blocos ou usar técnicas de streaming de arquivos para gerenciar o uso de memória de forma eficaz.
+**Como lidar com formatos de objeto OLE não suportados?**  
+Use um formato padrão (como JPG) para objetos desconhecidos.
+
+**Posso extrair objetos OLE de várias planilhas?**  
+Sim, itere em cada planilha na pasta de trabalho e repita o processo de extração.
+
+**O que acontece se um objeto OLE não for salvo corretamente?**  
+Verifique as permissões do arquivo e certifique-se de que os caminhos do diretório de saída estejam corretos.
+
+**O Aspose.Cells é compatível com todas as versões do Excel?**  
+O Aspose.Cells suporta uma ampla variedade de formatos do Excel, incluindo os mais antigos, como o XLS.
+
+**Como otimizar o desempenho ao lidar com arquivos grandes?**  
+Considere processar em blocos ou usar técnicas de streaming de arquivos para gerenciar o uso de memória de forma eficaz.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/cells/java/)

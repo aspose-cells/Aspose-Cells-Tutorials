@@ -129,16 +129,22 @@ Adding borders to cells using Aspose.Cells for .NET is a straightforward process
 - Explore additional Aspose.Cells functionalities such as charts or formulas.
 **Ready to enhance your spreadsheets? Try adding borders using Aspose.Cells today!**
 ## FAQ Section
-1. **What is Aspose.Cells for .NET?**
-   - A library that allows manipulation of Excel files in .NET applications without needing Microsoft Office installed.
-2. **How do I add custom border styles?**
-   - Use `LineStyle` and `Color` properties within the `Style.Borders` array to customize borders.
-3. **Can Aspose.Cells handle large Excel files efficiently?**
-   - Yes, it offers various options for optimizing performance with large datasets.
-4. **Where can I find additional resources on Aspose.Cells?**
-   - Visit [Aspose Documentation](https://reference.aspose.com/cells/net/) for comprehensive guides and API references.
-5. **Is there support available if I encounter issues?**
-   - Yes, you can seek help on the [Aspose Forum](https://forum.aspose.com/c/cells/9).
+
+**What is Aspose.Cells for .NET?**  
+A library that allows manipulation of Excel files in .NET applications without needing Microsoft Office installed.
+
+**How do I add custom border styles?**  
+Use `LineStyle` and `Color` properties within the `Style.Borders` array to customize borders.
+
+**Can Aspose.Cells handle large Excel files efficiently?**  
+Yes, it offers various options for optimizing performance with large datasets.
+
+**Where can I find additional resources on Aspose.Cells?**  
+Visit [Aspose Documentation](https://reference.aspose.com/cells/net/) for comprehensive guides and API references.
+
+**Is there support available if I encounter issues?**  
+Yes, you can seek help on the [Aspose Forum](https://forum.aspose.com/c/cells/9).
+
 ## Resources
 - **Documentation**: Explore detailed guides at [Aspose Documentation](https://reference.aspose.com/cells/net/)
 - **Download**: Get started with Aspose.Cells from [here](https://releases.aspose.com/cells/net/)

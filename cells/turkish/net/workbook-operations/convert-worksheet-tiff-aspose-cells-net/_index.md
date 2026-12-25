@@ -119,20 +119,22 @@ Artık Aspose.Cells for .NET kullanarak bir Excel çalışma sayfasını TIFF g�
 
 Veri paylaşımını ve sunumunu nasıl geliştirdiğini görmek için bu çözümü bir sonraki projenizde uygulamayı deneyin!
 ## SSS Bölümü
-1. **Excel dosyalarını TIFF dışındaki formatlara nasıl dönüştürebilirim?**
-   - Ayarlayabilirsiniz `ImageType` mülkiyeti `ImageOrPrintOptions` JPEG veya PNG gibi çeşitli desteklenen türlere.
 
-2. **Çıktı görüntüm yüksek kalitede olmazsa ne olur?**
-   - Çözünürlük ayarlarınızın doğru şekilde yapılandırıldığından emin olun; genellikle yüksek kaliteli görüntüler için 300 DPI.
+**Excel dosyalarını TIFF dışındaki formatlara nasıl dönüştürebilirim?**  
+Ayarlayabilirsiniz `ImageType` mülkiyeti `ImageOrPrintOptions` JPEG veya PNG gibi çeşitli desteklenen türlere.
 
-3. **Lisans olmadan Aspose.Cells'i kullanabilir miyim?**
-   - Evet, ancak çıktıda filigran ve kullanım kısıtlamaları gibi sınırlamalarla.
+**Çıktı görüntüm yüksek kalitede olmazsa ne olur?**  
+Çözünürlük ayarlarınızın doğru şekilde yapılandırıldığından emin olun; genellikle yüksek kaliteli görüntüler için 300 DPI.
 
-4. **Excel sayfasında yalnızca belirli hücreleri veya aralıkları dönüştürmek mümkün müdür?**
-   - Belirli hücre aralıklarının doğrudan dönüştürülmesi desteklenmese de, işleme başlamadan önce çalışma sayfanızı buna göre değiştirebilirsiniz.
+**Lisans olmadan Aspose.Cells'i kullanabilir miyim?**  
+Evet, ancak çıktıda filigran ve kullanım kısıtlamaları gibi sınırlamalarla.
 
-5. **Aspose.Cells ile büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**
-   - Verileri parçalar halinde işleyerek ve Aspose.Cells'in performans ayarlarından yararlanarak bellek kullanımını optimize etmeyi düşünün.
+**Excel sayfasında yalnızca belirli hücreleri veya aralıkları dönüştürmek mümkün müdür?**  
+Belirli hücre aralıklarının doğrudan dönüştürülmesi desteklenmese de, işleme başlamadan önce çalışma sayfanızı buna göre değiştirebilirsiniz.
+
+**Aspose.Cells ile büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**  
+Verileri parçalar halinde işleyerek ve Aspose.Cells'in performans ayarlarından yararlanarak bellek kullanımını optimize etmeyi düşünün.
+
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/)
 - [.NET için Aspose.Cells'i indirin](https://releases.aspose.com/cells/net/)

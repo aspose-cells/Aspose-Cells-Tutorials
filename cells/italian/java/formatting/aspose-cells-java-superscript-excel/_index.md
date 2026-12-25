@@ -157,16 +157,20 @@ Implementa questa soluzione nel tuo prossimo progetto per semplificare le attivi
 
 ## Sezione FAQ
 
-1. **Come si applica la formattazione in pedice?**
-   - Simile all'apice, set `font.setSubscript(true)` sullo stile del carattere della cella.
-2. **Posso modificare la dimensione e il colore del carattere insieme all'apice?**
-   - Sì, modifica altre proprietà del `Font` oggetto come `setSize()` O `setColor()` prima di impostare lo stile.
-3. **Cosa succede se la mia cartella di lavoro non viene salvata correttamente?**
-   - Assicurati di disporre dei permessi di scrittura per la directory in cui l'applicazione sta tentando di salvare il file.
-4. **Come posso applicare l'apice a un intervallo di celle?**
-   - Eseguire l'iterazione sull'intervallo di celle desiderato e applicare lo stile singolarmente.
-5. **Aspose.Cells è gratuito?**
-   - Offre una prova gratuita con limitazioni. Per l'accesso completo, si consiglia di acquistare una licenza.
+**Come si applica la formattazione in pedice?**  
+Simile all'apice, set `font.setSubscript(true)` sullo stile del carattere della cella.
+
+**Posso modificare la dimensione e il colore del carattere insieme all'apice?**  
+Sì, modifica altre proprietà del `Font` oggetto come `setSize()` O `setColor()` prima di impostare lo stile.
+
+**Cosa succede se la mia cartella di lavoro non viene salvata correttamente?**  
+Assicurati di disporre dei permessi di scrittura per la directory in cui l'applicazione sta tentando di salvare il file.
+
+**Come posso applicare l'apice a un intervallo di celle?**  
+Eseguire l'iterazione sull'intervallo di celle desiderato e applicare lo stile singolarmente.
+
+**Aspose.Cells è gratuito?**  
+Offre una prova gratuita con limitazioni. Per l'accesso completo, si consiglia di acquistare una licenza.
 
 ## Risorse
 

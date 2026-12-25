@@ -158,20 +158,20 @@ Tutorial ini membahas teknik penting untuk membuat dan mengelola buku kerja Exce
 
 ## GYIK szekció
 
-1. **Mi a legjobb módja a nagy Excel fájlok kezelésének?**
-   - Gunakan metode yang hemat memori seperti streaming data saat bekerja dengan kumpulan data besar.
-   
-2. **Használhatom az Aspose.Cells-t felhőalapú környezetben?**
-   - Ya, Aspose menawarkan API cloud yang dapat diintegrasikan ke dalam aplikasi Anda.
+**Mi a legjobb módja a nagy Excel fájlok kezelésének?**  
+Gunakan metode yang hemat memori seperti streaming data saat bekerja dengan kumpulan data besar.
 
-3. **Bagaimana cara memecahkan masalah kesalahan saat menyimpan buku kerja?**
-   - Pastikan jalur berkas sudah benar dan izin ditetapkan dengan tepat untuk menulis berkas.
+**Használhatom az Aspose.Cells-t felhőalapú környezetben?**  
+Ya, Aspose menawarkan API cloud yang dapat diintegrasikan ke dalam aplikasi Anda.
 
-4. **Bagaimana jika hyperlink tidak berfungsi setelah disimpan?**
-   - Periksa kembali jalur target di `Hyperlinks.Add` dan pastikan itu valid setelah disimpan.
-   
-5. **Apakah Aspose.Cells cocok untuk aplikasi tingkat perusahaan?**
-   - Tentu saja, rangkaian fiturnya yang tangguh membuatnya ideal untuk menangani tugas Excel yang kompleks dalam skala besar.
+**Bagaimana cara memecahkan masalah kesalahan saat menyimpan buku kerja?**  
+Pastikan jalur berkas sudah benar dan izin ditetapkan dengan tepat untuk menulis berkas.
+
+**Bagaimana jika hyperlink tidak berfungsi setelah disimpan?**  
+Periksa kembali jalur target di `Hyperlinks.Add` dan pastikan itu valid setelah disimpan.
+
+**Apakah Aspose.Cells cocok untuk aplikasi tingkat perusahaan?**  
+Tentu saja, rangkaian fiturnya yang tangguh membuatnya ideal untuk menangani tugas Excel yang kompleks dalam skala besar.
 
 ## Erőforrás
 

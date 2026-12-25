@@ -136,16 +136,20 @@ Pour explorer davantage les capacités d'Aspose.Cells pour Java, envisagez de vo
 
 ## Section FAQ
 
-1. **Comment installer Aspose.Cells pour Java ?**
-   - Utilisez la gestion des dépendances Maven/Gradle comme indiqué dans la section de configuration.
-2. **Puis-je supprimer plusieurs lignes à la fois ?**
-   - Oui, en spécifiant un niveau supérieur `totalRows` paramètre dans le `deleteRows()` méthode.
-3. **Quel est l'impact de la mise en place `updateReference` à faux ?**
-   - Les références de cellules ne seront pas mises à jour ; cela peut conduire à des formules cassées si elles ne sont pas traitées avec précaution.
-4. **Comment gérer les exceptions lors des opérations sur les fichiers ?**
-   - Utilisez des blocs try-catch pour gérer les erreurs potentielles dans les processus de chargement/enregistrement de fichiers.
-5. **Aspose.Cells pour Java est-il adapté aux fichiers Excel volumineux ?**
-   - Oui, avec une gestion appropriée de la mémoire et des considérations de performances.
+**Comment installer Aspose.Cells pour Java ?**  
+Utilisez la gestion des dépendances Maven/Gradle comme indiqué dans la section de configuration.
+
+**Puis-je supprimer plusieurs lignes à la fois ?**  
+Oui, en spécifiant un niveau supérieur `totalRows` paramètre dans le `deleteRows()` méthode.
+
+**Quel est l'impact de la mise en place `updateReference` à faux ?**  
+Les références de cellules ne seront pas mises à jour ; cela peut conduire à des formules cassées si elles ne sont pas traitées avec précaution.
+
+**Comment gérer les exceptions lors des opérations sur les fichiers ?**  
+Utilisez des blocs try-catch pour gérer les erreurs potentielles dans les processus de chargement/enregistrement de fichiers.
+
+**Aspose.Cells pour Java est-il adapté aux fichiers Excel volumineux ?**  
+Oui, avec une gestion appropriée de la mémoire et des considérations de performances.
 
 ## Ressources
 - [Documentation d'Aspose.Cells pour Java](https://reference.aspose.com/cells/java/)

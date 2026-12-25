@@ -172,25 +172,20 @@ Ready to try it out? Implement this solution today!
 
 ## FAQ Section
 
-1. **What is the primary use of exporting comments from Excel to HTML?**
+**What is the primary use of exporting comments from Excel to HTML?**  
+Exporting comments can enhance data understanding by providing context directly within web-based applications.
 
-   Exporting comments can enhance data understanding by providing context directly within web-based applications.
+**Can I customize which comments are exported?**  
+Yes, by modifying the workbook before saving or using additional Aspose.Cells features for filtering data.
 
-2. **Can I customize which comments are exported?**
+**Is Aspose.Cells free to use for commercial projects?**  
+You'll need a purchased license for full functionality in commercial settings, though a trial version is available.
 
-   Yes, by modifying the workbook before saving or using additional Aspose.Cells features for filtering data.
+**How do I handle large Excel files with many comments?**  
+Utilize streaming methods and optimize memory management practices as described in the performance section.
 
-3. **Is Aspose.Cells free to use for commercial projects?**
-
-   You'll need a purchased license for full functionality in commercial settings, though a trial version is available.
-
-4. **How do I handle large Excel files with many comments?**
-
-   Utilize streaming methods and optimize memory management practices as described in the performance section.
-
-5. **Where can I find more resources on Aspose.Cells for Java?**
-
-   Visit the [official documentation](https://reference.aspose.com/cells/java/) or explore community forums for support.
+**Where can I find more resources on Aspose.Cells for Java?**  
+Visit the [official documentation](https://reference.aspose.com/cells/java/) or explore community forums for support.
 
 ## Resources
 

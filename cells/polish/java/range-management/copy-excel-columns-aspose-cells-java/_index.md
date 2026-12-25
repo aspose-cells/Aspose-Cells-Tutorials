@@ -144,20 +144,20 @@ Ten samouczek poprowadził Cię przez automatyzację kopiowania kolumn w program
 
 ## Sekcja FAQ
 
-1. **Jak poradzić sobie z błędami podczas kopiowania kolumn?**
-   - Zapewnij odpowiednią obsługę wyjątków w kodzie, np. w przypadku nieznalezienia pliku lub nieprawidłowych indeksów kolumn.
+**Jak poradzić sobie z błędami podczas kopiowania kolumn?**  
+Zapewnij odpowiednią obsługę wyjątków w kodzie, np. w przypadku nieznalezienia pliku lub nieprawidłowych indeksów kolumn.
 
-2. **Czy mogę skopiować wiele kolumn jednocześnie?**
-   - Tak, przejrzyj wymagane indeksy kolumn i użyj `copyColumn` metodę dla każdego z nich.
+**Czy mogę skopiować wiele kolumn jednocześnie?**  
+Tak, przejrzyj wymagane indeksy kolumn i użyj `copyColumn` metodę dla każdego z nich.
 
-3. **Jakie są wymagania systemowe do uruchomienia Aspose.Cells?**
-   - Wymagane jest zgodne środowisko Java (JDK 8+) i wystarczająca ilość pamięci do obsługi skoroszytów programu Excel.
+**Jakie są wymagania systemowe do uruchomienia Aspose.Cells?**  
+Wymagane jest zgodne środowisko Java (JDK 8+) i wystarczająca ilość pamięci do obsługi skoroszytów programu Excel.
 
-4. **Czy liczba kolumn, które mogę skopiować, jest ograniczona?**
-   - Nie, ale wydajność może się różnić w zależności od rozmiaru skoroszytu i zasobów systemowych.
+**Czy liczba kolumn, które mogę skopiować, jest ograniczona?**  
+Nie, ale wydajność może się różnić w zależności od rozmiaru skoroszytu i zasobów systemowych.
 
-5. **Czy Aspose.Cells można zintegrować z innymi bibliotekami przetwarzania danych w Javie?**
-   - Tak, jest kompatybilny z różnymi frameworkami Java służącymi do manipulacji danymi i ich analizy.
+**Czy Aspose.Cells można zintegrować z innymi bibliotekami przetwarzania danych w Javie?**  
+Tak, jest kompatybilny z różnymi frameworkami Java służącymi do manipulacji danymi i ich analizy.
 
 ## Zasoby
 

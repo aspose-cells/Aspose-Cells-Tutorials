@@ -123,20 +123,20 @@ string name = CellsHelper.CellIndexToName(row, column);
 
 ## 常见问题解答部分
 
-1. **主要用途是什么 `CellsHelper.CellIndexToName` 在 Aspose.Cells for .NET 中？**
-   - 它将基于零的行和列索引转换为 Excel 的人类可读的单元格引用，如“A1”。
+**主要用途是什么 `CellsHelper.CellIndexToName` 在 Aspose.Cells for .NET 中？**  
+它将基于零的行和列索引转换为 Excel 的人类可读的单元格引用，如“A1”。
 
-2. **我可以将此功能用于大型数据集而不会出现性能问题吗？**
-   - 是的，但请考虑批处理操作以优化资源使用。
+**我可以将此功能用于大型数据集而不会出现性能问题吗？**  
+是的，但请考虑批处理操作以优化资源使用。
 
-3. **如何获得 Aspose.Cells 的临时许可证？**
-   - 访问 [Aspose 网站](https://purchase.aspose.com/temporary-license/) 并按照说明获取临时许可证。
+**如何获得 Aspose.Cells 的临时许可证？**  
+访问 [Aspose 网站](https://purchase.aspose.com/temporary-license/) 并按照说明获取临时许可证。
 
-4. **有没有办法优雅地处理无效索引？**
-   - 调用前进行检查 `CellIndexToName` 以确保指数在有效范围内。
+**有没有办法优雅地处理无效索引？**  
+调用前进行检查 `CellIndexToName` 以确保指数在有效范围内。
 
-5. **此功能可以集成到现有的 .NET 应用程序中吗？**
-   - 当然！Aspose.Cells 旨在与任何 .NET 项目无缝集成。
+**此功能可以集成到现有的 .NET 应用程序中吗？**  
+当然！Aspose.Cells 旨在与任何 .NET 项目无缝集成。
 
 ## 资源
 

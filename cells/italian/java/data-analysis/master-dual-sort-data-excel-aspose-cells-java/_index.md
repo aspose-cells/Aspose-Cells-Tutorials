@@ -163,20 +163,21 @@ In questa guida, abbiamo esplorato come implementare la funzionalità di ordinam
 Per approfondire le potenzialità di Aspose.Cells, ti consigliamo di consultare la sua ampia documentazione o di sperimentare funzionalità aggiuntive.
 
 ## Sezione FAQ
-1. **Qual è il modo migliore per gestire file Excel di grandi dimensioni con Aspose.Cells per Java?**
-   - Si consiglia di utilizzare API di streaming per ridurre al minimo l'utilizzo della memoria.
 
-2. **Posso ordinare i dati in fogli di lavoro diversi all'interno della stessa cartella di lavoro?**
-   - Sì, specificare il foglio di lavoro di destinazione quando si chiama il `sort` metodo.
+**Qual è il modo migliore per gestire file Excel di grandi dimensioni con Aspose.Cells per Java?**  
+Si consiglia di utilizzare API di streaming per ridurre al minimo l'utilizzo della memoria.
 
-3. **Come posso risolvere gli errori di ordinamento?**
-   - Assicurati che gli indici delle celle e le definizioni degli intervalli siano corretti.
+**Posso ordinare i dati in fogli di lavoro diversi all'interno della stessa cartella di lavoro?**  
+Sì, specificare il foglio di lavoro di destinazione quando si chiama il `sort` metodo.
 
-4. **Aspose.Cells è compatibile con altri framework o librerie Java?**
-   - Si integra bene con vari strumenti di compilazione Java come Maven e Gradle.
+**Come posso risolvere gli errori di ordinamento?**  
+Assicurati che gli indici delle celle e le definizioni degli intervalli siano corretti.
 
-5. **Quali sono le opzioni di licenza per Aspose.Cells?**
-   - Ottieni una licenza temporanea per esplorare le funzionalità senza limitazioni oppure acquista una licenza permanente per un utilizzo a lungo termine.
+**Aspose.Cells è compatibile con altri framework o librerie Java?**  
+Si integra bene con vari strumenti di compilazione Java come Maven e Gradle.
+
+**Quali sono le opzioni di licenza per Aspose.Cells?**  
+Ottieni una licenza temporanea per esplorare le funzionalità senza limitazioni oppure acquista una licenza permanente per un utilizzo a lungo termine.
 
 ## Risorse
 - [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/java/)

@@ -148,16 +148,21 @@ Aspose.Cells可以集成到各种实际应用程序中：
 **号召性用语：** 今天就在您的项目中实施此解决方案并体验 Aspose.Cells 在文档处理方面的变革力量。
 
 ## 常见问题解答部分
-1. **什么是 Aspose.Cells .NET？**
-   - 一个强大的库，用于在 .NET 应用程序中以编程方式处理 Excel 文件。
-2. **如何使用 Aspose.Cells 设置 PDF 创建时间？**
-   - 使用 `PdfSaveOptions.CreatedTime` 在保存为 PDF 之前指定时间戳。
-3. **我可以在不购买许可证的情况下使用 Aspose.Cells 吗？**
-   - 是的，您可以先免费试用，但试用版有评估限制。建议在生产环境中使用临时或完整许可证。
-4. **我可以使用 Aspose.Cells 将哪些文件格式转换为 PDF？**
-   - 除了 Excel 文件，Aspose.Cells 还支持将 CSV 和 JSON 转换为 PDF 格式。
-5. **在哪里可以找到有关 Aspose.Cells .NET 的更多文档？**
-   - 完整的指南和 API 参考可在 [Aspose 文档](https://reference。aspose.com/cells/net/).
+
+**什么是 Aspose.Cells .NET？**  
+一个强大的库，用于在 .NET 应用程序中以编程方式处理 Excel 文件。
+
+**如何使用 Aspose.Cells 设置 PDF 创建时间？**  
+使用 `PdfSaveOptions.CreatedTime` 在保存为 PDF 之前指定时间戳。
+
+**我可以在不购买许可证的情况下使用 Aspose.Cells 吗？**  
+是的，您可以先免费试用，但试用版有评估限制。建议在生产环境中使用临时或完整许可证。
+
+**我可以使用 Aspose.Cells 将哪些文件格式转换为 PDF？**  
+除了 Excel 文件，Aspose.Cells 还支持将 CSV 和 JSON 转换为 PDF 格式。
+
+**在哪里可以找到有关 Aspose.Cells .NET 的更多文档？**  
+完整的指南和 API 参考可在 [Aspose 文档](https://reference。aspose.com/cells/net/).
 
 ## 资源
 - **文档：** 探索指南 [Aspose Cells .NET文档](https://reference.aspose.com/cells/net/)

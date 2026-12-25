@@ -187,16 +187,20 @@ Bước tiếp theo, hãy khám phá thêm các chức năng như xuất định
 
 ## Phần Câu hỏi thường gặp
 
-1. **Yêu cầu hệ thống để sử dụng Aspose.Cells là gì?**
-   - .NET Framework 4.0+ hoặc .NET Core/5+/6+.
-2. **Tôi có thể xuất biểu đồ từ bảng tính Excel sang HTML bằng Aspose.Cells không?**
-   - Có, biểu đồ được hỗ trợ khi xuất HTML.
-3. **Làm thế nào để khắc phục sự cố về giấy phép với Aspose.Cells?**
-   - Đảm bảo đường dẫn chính xác và có thể truy cập được; kiểm tra lỗi đánh máy hoặc lỗi quyền.
-4. **Tôi phải làm gì nếu việc xuất file của tôi không thành công do giới hạn kích thước tệp?**
-   - Hãy cân nhắc việc chia nhỏ các tệp lớn thành các phân đoạn nhỏ hơn trước khi xuất.
-5. **Làm thế nào để tôi có thể duy trì kiểu dáng trong khi xuất HTML?**
-   - Sử dụng `HtmlSaveOptions` để tùy chỉnh cài đặt giữ nguyên kiểu.
+**Yêu cầu hệ thống để sử dụng Aspose.Cells là gì?**  
+.NET Framework 4.0+ hoặc .NET Core/5+/6+.
+
+**Tôi có thể xuất biểu đồ từ bảng tính Excel sang HTML bằng Aspose.Cells không?**  
+Có, biểu đồ được hỗ trợ khi xuất HTML.
+
+**Làm thế nào để khắc phục sự cố về giấy phép với Aspose.Cells?**  
+Đảm bảo đường dẫn chính xác và có thể truy cập được; kiểm tra lỗi đánh máy hoặc lỗi quyền.
+
+**Tôi phải làm gì nếu việc xuất file của tôi không thành công do giới hạn kích thước tệp?**  
+Hãy cân nhắc việc chia nhỏ các tệp lớn thành các phân đoạn nhỏ hơn trước khi xuất.
+
+**Làm thế nào để tôi có thể duy trì kiểu dáng trong khi xuất HTML?**  
+Sử dụng `HtmlSaveOptions` để tùy chỉnh cài đặt giữ nguyên kiểu.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/)

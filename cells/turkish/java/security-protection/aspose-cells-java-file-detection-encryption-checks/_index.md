@@ -156,20 +156,20 @@ Bu becerileri uygulamaya koymaya hazır mısınız? Bunları bir sonraki projeni
 
 ## SSS Bölümü
 
-1. **Java için Aspose.Cells nedir?**
-   - Java'da elektronik tablo dosyalarıyla çalışmak için güçlü bir kütüphane.
-   
-2. **Aspose.Cells kullanarak bir dosyanın şifrelenip şifrelenmediğini nasıl kontrol edebilirim?**
-   - Kullanın `isEncrypted` yöntemden `FileFormatInfo` nesne.
+**Java için Aspose.Cells nedir?**  
+Java'da elektronik tablo dosyalarıyla çalışmak için güçlü bir kütüphane.
 
-3. **Birden fazla dosya formatını aynı anda tespit edebilir miyim?**
-   - Evet, her dosyaya biçim algılama uygulamak için bir dizin üzerinde yineleme yapın.
+**Aspose.Cells kullanarak bir dosyanın şifrelenip şifrelenmediğini nasıl kontrol edebilirim?**  
+Kullanın `isEncrypted` yöntemden `FileFormatInfo` nesne.
 
-4. **Dosya formatlarını algılarken karşılaşılan yaygın sorunlar nelerdir?**
-   - Doğru yolu ve geçerli dosya türlerini sağlayın; dosya erişim izinleriyle ilgili istisnaları kontrol edin.
+**Birden fazla dosya formatını aynı anda tespit edebilir miyim?**  
+Evet, her dosyaya biçim algılama uygulamak için bir dizin üzerinde yineleme yapın.
 
-5. **Aspose.Cells tüm Java sürümleriyle uyumlu mudur?**
-   - Java 8 ve üzeri sürümleri destekleyerek geniş uyumluluğu garanti eder.
+**Dosya formatlarını algılarken karşılaşılan yaygın sorunlar nelerdir?**  
+Doğru yolu ve geçerli dosya türlerini sağlayın; dosya erişim izinleriyle ilgili istisnaları kontrol edin.
+
+**Aspose.Cells tüm Java sürümleriyle uyumlu mudur?**  
+Java 8 ve üzeri sürümleri destekleyerek geniş uyumluluğu garanti eder.
 
 ## Kaynaklar
 

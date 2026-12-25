@@ -180,20 +180,20 @@ Chúng tôi khuyến khích bạn thử triển khai giải pháp được thả
 
 ## Phần Câu hỏi thường gặp
 
-1. **Phiên bản Java tối thiểu cần có cho Aspose.Cells là bao nhiêu?**  
-   - Khuyến khích sử dụng Java 8 trở lên.
+**Phiên bản Java tối thiểu cần có cho Aspose.Cells là bao nhiêu?**  
+Khuyến khích sử dụng Java 8 trở lên.
 
-2. **Tôi có thể sắp xếp dữ liệu trên nhiều cột không?**  
-   - Có, bằng cách thêm các khóa bổ sung vào bộ sắp xếp với `sorter.addKey()`.
+**Tôi có thể sắp xếp dữ liệu trên nhiều cột không?**  
+Có, bằng cách thêm các khóa bổ sung vào bộ sắp xếp với `sorter.addKey()`.
 
-3. **Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả?**  
-   - Sử dụng khả năng phát trực tuyến của Aspose.Cells và quản lý việc sử dụng bộ nhớ một cách cẩn thận.
+**Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả?**  
+Sử dụng khả năng phát trực tuyến của Aspose.Cells và quản lý việc sử dụng bộ nhớ một cách cẩn thận.
 
-4. **Có thể thực hiện thao tác sắp xếp trên dữ liệu từ các nguồn bên ngoài không?**  
-   - Chắc chắn rồi, bằng cách tải hoặc nhập dữ liệu bên ngoài vào một bảng tính trước.
+**Có thể thực hiện thao tác sắp xếp trên dữ liệu từ các nguồn bên ngoài không?**  
+Chắc chắn rồi, bằng cách tải hoặc nhập dữ liệu bên ngoài vào một bảng tính trước.
 
-5. **Một số lỗi thường gặp khi sử dụng Aspose.Cells cho Java là gì?**  
-   - Các vấn đề thường gặp bao gồm lỗi đường dẫn tệp và tham chiếu ô không chính xác. Đảm bảo đường dẫn chính xác và phạm vi được xác định chính xác.
+**Một số lỗi thường gặp khi sử dụng Aspose.Cells cho Java là gì?**  
+Các vấn đề thường gặp bao gồm lỗi đường dẫn tệp và tham chiếu ô không chính xác. Đảm bảo đường dẫn chính xác và phạm vi được xác định chính xác.
 
 ## Tài nguyên
 

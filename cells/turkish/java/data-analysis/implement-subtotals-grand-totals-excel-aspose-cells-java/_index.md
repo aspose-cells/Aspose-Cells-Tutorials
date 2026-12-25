@@ -171,20 +171,20 @@ Aspose.Cells özelliklerini daha ayrıntılı incelemek için şuraya göz atın
 
 ## SSS Bölümü
 
-1. **Java için Aspose.Cells nedir?**
-   - Aspose.Cells for Java, geliştiricilerin Microsoft Office'e ihtiyaç duymadan Excel dosyaları oluşturmalarına, değiştirmelerine ve dönüştürmelerine olanak tanıyan bir kütüphanedir.
+**Java için Aspose.Cells nedir?**  
+Aspose.Cells for Java, geliştiricilerin Microsoft Office'e ihtiyaç duymadan Excel dosyaları oluşturmalarına, değiştirmelerine ve dönüştürmelerine olanak tanıyan bir kütüphanedir.
 
-2. **Maven veya Gradle kullanarak Aspose.Cells'i nasıl kurarım?**
-   - Yukarıdaki "Kurulum" bölümünde gösterildiği gibi bağımlılığı ekleyin.
+**Maven veya Gradle kullanarak Aspose.Cells'i nasıl kurarım?**  
+Yukarıdaki "Kurulum" bölümünde gösterildiği gibi bağımlılığı ekleyin.
 
-3. **Ara toplam etiketlerini özelleştirebilir miyim?**
-   - Evet, ara toplamları uygulamadan önce küreselleştirme ayarlarını yaparak.
+**Ara toplam etiketlerini özelleştirebilir miyim?**  
+Evet, ara toplamları uygulamadan önce küreselleştirme ayarlarını yaparak.
 
-4. **Aspose.Cells'in ücretsiz deneme sürümünü nereden indirebilirim?**
-   - Ziyaret etmek [Aspose Sürümleri](https://releases.aspose.com/cells/java/).
+**Aspose.Cells'in ücretsiz deneme sürümünü nereden indirebilirim?**  
+Ziyaret etmek [Aspose Sürümleri](https://releases.aspose.com/cells/java/).
 
-5. **Uygulamamın büyük Excel dosyalarını işlemesi gerekirse ne olur?**
-   - Java bellek yönetiminizi optimize edin ve Aspose.Cells tarafından sağlanan verimli veri işleme yöntemlerini kullanın.
+**Uygulamamın büyük Excel dosyalarını işlemesi gerekirse ne olur?**  
+Java bellek yönetiminizi optimize edin ve Aspose.Cells tarafından sağlanan verimli veri işleme yöntemlerini kullanın.
 
 ## Kaynaklar
 

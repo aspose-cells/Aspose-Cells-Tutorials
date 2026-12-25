@@ -116,20 +116,20 @@ Bereit, das Gelernte anzuwenden? Versuchen Sie, diese Techniken in Ihrem nächst
 
 ## FAQ-Bereich
 
-1. **Wie installiere ich Aspose.Cells für .NET, wenn ich .NET CLI nicht verwende?** 
-   Sie können die Paket-Manager-Konsole in Visual Studio verwenden: `PM> NuGet\Install-Package Aspose.Cells`.
+**Wie installiere ich Aspose.Cells für .NET, wenn ich .NET CLI nicht verwende?**  
+Sie können die Paket-Manager-Konsole in Visual Studio verwenden: `PM> NuGet\Install-Package Aspose.Cells`.
 
-2. **Kann ich außer Textfeldern und Ovalen auch andere Formentypen kopieren?**
-   Absolut! Erkunden Sie verschiedene Indizes in der Formsammlung, um verschiedene Formtypen zu finden und zu kopieren.
+**Kann ich außer Textfeldern und Ovalen auch andere Formentypen kopieren?**  
+Absolut! Erkunden Sie verschiedene Indizes in der Formsammlung, um verschiedene Formtypen zu finden und zu kopieren.
 
-3. **Was passiert, wenn sich meine Arbeitsblattnamen von „Sheet1“ und „Result“ unterscheiden?**
-   Ersetzen Sie diese Zeichenfolgen im Code durch Ihre tatsächlichen Blattnamen.
+**Was passiert, wenn sich meine Arbeitsblattnamen von „Sheet1“ und „Result“ unterscheiden?**  
+Ersetzen Sie diese Zeichenfolgen im Code durch Ihre tatsächlichen Blattnamen.
 
-4. **Wie kann ich Hilfe erhalten, wenn ich auf Probleme stoße?**
-   Besuchen Sie die [Aspose.Cells Forum](https://forum.aspose.com/c/cells/9) für Unterstützung.
+**Wie kann ich Hilfe erhalten, wenn ich auf Probleme stoße?**  
+Besuchen Sie die [Aspose.Cells Forum](https://forum.aspose.com/c/cells/9) für Unterstützung.
 
-5. **Gibt es eine Begrenzung für die Anzahl der Formen, die ich gleichzeitig kopieren kann?**
-   Im Allgemeinen kann die Leistung bei sehr großen Dateien und zahlreichen Vorgängen nachlassen. Erwägen Sie bei Bedarf eine Optimierung.
+**Gibt es eine Begrenzung für die Anzahl der Formen, die ich gleichzeitig kopieren kann?**  
+Im Allgemeinen kann die Leistung bei sehr großen Dateien und zahlreichen Vorgängen nachlassen. Erwägen Sie bei Bedarf eine Optimierung.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/)

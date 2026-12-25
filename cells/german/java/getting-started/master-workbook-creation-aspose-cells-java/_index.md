@@ -184,20 +184,20 @@ In diesem Tutorial haben wir die Erstellung einer Arbeitsmappe mit Aspose.Cells 
 
 ## FAQ-Bereich
 
-1. **Welche Java-Versionen sind mit Aspose.Cells kompatibel?**
-   - Aspose.Cells ist mit Java 8 und höher kompatibel.
-   
-2. **Kann ich Aspose.Cells in kommerziellen Projekten verwenden?**
-   - Ja, aber für die kommerzielle Nutzung müssen Sie eine Lizenz erwerben.
+**Welche Java-Versionen sind mit Aspose.Cells kompatibel?**  
+Aspose.Cells ist mit Java 8 und höher kompatibel.
 
-3. **Wie gehe ich effizient mit großen Excel-Dateien um?**
-   - Verwenden Sie die Streaming-Funktionen von Aspose, um große Datensätze zu verwalten, ohne sie vollständig in den Speicher zu laden.
+**Kann ich Aspose.Cells in kommerziellen Projekten verwenden?**  
+Ja, aber für die kommerzielle Nutzung müssen Sie eine Lizenz erwerben.
 
-4. **Ist es möglich, mit Aspose.Cells eine bedingte Formatierung anzuwenden?**
-   - Ja, Aspose.Cells unterstützt verschiedene Gestaltungsoptionen, einschließlich bedingter Formatierung.
-   
-5. **Kann Aspose.Cells Diagramme in Excel-Dateien erstellen?**
-   - Absolut! Es bietet umfassende Unterstützung beim Erstellen und Anpassen von Diagrammen.
+**Wie gehe ich effizient mit großen Excel-Dateien um?**  
+Verwenden Sie die Streaming-Funktionen von Aspose, um große Datensätze zu verwalten, ohne sie vollständig in den Speicher zu laden.
+
+**Ist es möglich, mit Aspose.Cells eine bedingte Formatierung anzuwenden?**  
+Ja, Aspose.Cells unterstützt verschiedene Gestaltungsoptionen, einschließlich bedingter Formatierung.
+
+**Kann Aspose.Cells Diagramme in Excel-Dateien erstellen?**  
+Absolut! Es bietet umfassende Unterstützung beim Erstellen und Anpassen von Diagrammen.
 
 ## Ressourcen
 

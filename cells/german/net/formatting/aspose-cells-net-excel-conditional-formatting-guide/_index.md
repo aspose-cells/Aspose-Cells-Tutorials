@@ -150,20 +150,21 @@ Herzlichen Glückwunsch! Sie haben gelernt, wie Sie mit Aspose.Cells für .NET l
 **Nächste Schritte:** Experimentieren Sie mit verschiedenen Arten bedingter Formate und erkunden Sie die umfangreiche Dokumentation unter [Aspose-Dokumentation](https://reference.aspose.com/cells/net/).
 
 ## FAQ-Bereich
-1. **Wie kann ich mehrere Bedingungen auf einen Zellbereich anwenden?**
-   - Verwenden Sie zusätzliche `AddCondition()` fordert jede Regel innerhalb einer einzigen `FormatConditionCollection`.
 
-2. **Kann die bedingte Formatierung die Leistung bei großen Datensätzen beeinträchtigen?**
-   - Ja, begrenzen Sie nach Möglichkeit die Anzahl der Regeln und die Größe der Zellbereiche.
+**Wie kann ich mehrere Bedingungen auf einen Zellbereich anwenden?**  
+Verwenden Sie zusätzliche `AddCondition()` fordert jede Regel innerhalb einer einzigen `FormatConditionCollection`.
 
-3. **Ist es möglich, Aspose.Cells zu verwenden, ohne eine Lizenz zu erwerben?**
-   - Sie können eine kostenlose Testversion nutzen oder eine temporäre Lizenz zu Evaluierungszwecken anfordern.
+**Kann die bedingte Formatierung die Leistung bei großen Datensätzen beeinträchtigen?**  
+Ja, begrenzen Sie nach Möglichkeit die Anzahl der Regeln und die Größe der Zellbereiche.
 
-4. **Welche häufigen Fehler treten beim Einrichten von Aspose.Cells auf?**
-   - Stellen Sie sicher, dass alle Namespaces korrekt importiert und die Bibliothek ordnungsgemäß in Ihrem Projekt installiert ist.
+**Ist es möglich, Aspose.Cells zu verwenden, ohne eine Lizenz zu erwerben?**  
+Sie können eine kostenlose Testversion nutzen oder eine temporäre Lizenz zu Evaluierungszwecken anfordern.
 
-5. **Wie setze ich die bedingte Formatierung bei Bedarf zurück?**
-   - Entfernen Sie vorhandene Regeln mit `sheet.ConditionalFormattings.RemoveAt(index)` oder alles löschen mit `sheet.ConditionalFormattings.Clear()`.
+**Welche häufigen Fehler treten beim Einrichten von Aspose.Cells auf?**  
+Stellen Sie sicher, dass alle Namespaces korrekt importiert und die Bibliothek ordnungsgemäß in Ihrem Projekt installiert ist.
+
+**Wie setze ich die bedingte Formatierung bei Bedarf zurück?**  
+Entfernen Sie vorhandene Regeln mit `sheet.ConditionalFormattings.RemoveAt(index)` oder alles löschen mit `sheet.ConditionalFormattings.Clear()`.
 
 ## Ressourcen
 - [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/)

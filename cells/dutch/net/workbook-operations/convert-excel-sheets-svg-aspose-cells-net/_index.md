@@ -151,20 +151,20 @@ Je beheerst nu het converteren van Excel-sheets naar SVG-formaat met Aspose.Cell
 
 ## FAQ-sectie
 
-1. **Kan ik meerdere Excel-bestanden tegelijk converteren?**
-   - Ja, doorloop de bestanden en pas dezelfde logica toe.
+**Kan ik meerdere Excel-bestanden tegelijk converteren?**  
+Ja, doorloop de bestanden en pas dezelfde logica toe.
 
-2. **Wat moet ik doen als mijn SVG niet correct wordt weergegeven op een website?**
-   - Controleer of er CSS- of HTML-beperkingen zijn die de weergave kunnen beïnvloeden.
+**Wat moet ik doen als mijn SVG niet correct wordt weergegeven op een website?**  
+Controleer of er CSS- of HTML-beperkingen zijn die de weergave kunnen beïnvloeden.
 
-3. **Hoe werk ik efficiënt met grote werkmappen?**
-   - Verwerk werkbladen afzonderlijk om het geheugengebruik effectief te beheren.
+**Hoe werk ik efficiënt met grote werkmappen?**  
+Verwerk werkbladen afzonderlijk om het geheugengebruik effectief te beheren.
 
-4. **Is Aspose.Cells gratis te gebruiken?**
-   - Er is een proefversie beschikbaar, maar voor productiegebruik hebt u mogelijk een licentie nodig.
+**Is Aspose.Cells gratis te gebruiken?**  
+Er is een proefversie beschikbaar, maar voor productiegebruik hebt u mogelijk een licentie nodig.
 
-5. **Naar welke andere formaten kan Aspose.Cells exporteren?**
-   - Naast SVG ondersteunt het PDF, HTML en nog veel meer formaten.
+**Naar welke andere formaten kan Aspose.Cells exporteren?**  
+Naast SVG ondersteunt het PDF, HTML en nog veel meer formaten.
 
 ## Bronnen
 

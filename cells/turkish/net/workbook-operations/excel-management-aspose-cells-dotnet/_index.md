@@ -128,16 +128,21 @@ Bu eğitim boyunca, Aspose.Cells for .NET kullanarak Excel dosyalarını nasıl 
 Çözümü bugün uygulamaya koyarak Excel dosya yönetimi görevlerinizi ne kadar basitleştirdiğini görün!
 
 ## SSS Bölümü
-1. **Aspose.Cells for .NET nedir?**
-   - Geliştiricilerin .NET uygulamalarında Excel dosyalarıyla sorunsuz bir şekilde çalışmasını sağlayan güçlü bir kütüphanedir.
-2. **Lisans satın almadan Aspose.Cells'i kullanabilir miyim?**
-   - Evet, satın alma kararı vermeden önce ücretsiz denemeyle başlayabilir ve özelliklerini değerlendirebilirsiniz.
-3. **Birden fazla satırı veya sütunu nasıl gizlerim?**
-   - Gizlemek istediğiniz satır/sütunların dizinleri üzerinde yineleme yapmak için döngüleri kullanın.
-4. **Aspose.Cells hangi dosya formatlarını destekler?**
-   - XLS, XLSX ve daha fazlası dahil olmak üzere çeşitli Excel formatlarını destekler.
-5. **Gelişmiş özellikler için herhangi bir dokümantasyon mevcut mu?**
-   - Evet, kapsamlı dokümantasyona resmi sitelerinden ulaşabilirsiniz: [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/).
+
+**Aspose.Cells for .NET nedir?**  
+Geliştiricilerin .NET uygulamalarında Excel dosyalarıyla sorunsuz bir şekilde çalışmasını sağlayan güçlü bir kütüphanedir.
+
+**Lisans satın almadan Aspose.Cells'i kullanabilir miyim?**  
+Evet, satın alma kararı vermeden önce ücretsiz denemeyle başlayabilir ve özelliklerini değerlendirebilirsiniz.
+
+**Birden fazla satırı veya sütunu nasıl gizlerim?**  
+Gizlemek istediğiniz satır/sütunların dizinleri üzerinde yineleme yapmak için döngüleri kullanın.
+
+**Aspose.Cells hangi dosya formatlarını destekler?**  
+XLS, XLSX ve daha fazlası dahil olmak üzere çeşitli Excel formatlarını destekler.
+
+**Gelişmiş özellikler için herhangi bir dokümantasyon mevcut mu?**  
+Evet, kapsamlı dokümantasyona resmi sitelerinden ulaşabilirsiniz: [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/).
 
 ## Kaynaklar
 - **Belgeleme**: Daha fazla bilgi edinmek için: [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/)

@@ -129,16 +129,21 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara menonaktifkan skrip bi
 Jelajahi lebih banyak fitur Aspose.Cells dengan memeriksa [hivatalos dokumentáció](https://reference.aspose.com/cells/java/) atau bereksperimen dengan manipulasi buku kerja yang berbeda.
 
 ## GYIK szekció
-1. **Apa itu frame script?**
-   - Skrip bingkai adalah segmen kode JavaScript yang tertanam dalam berkas HTML yang dapat menjalankan berbagai fungsi saat dimuat di peramban.
-2. **Apakah saya masih dapat memanipulasi buku kerja setelah menonaktifkan ekspor skrip?**
-   - Ya, manipulasi buku kerja tidak bergantung pada pengaturan ekspor skrip.
-3. **Apakah saya perlu membeli Aspose.Cells untuk semua fitur?**
-   - Meskipun banyak fitur tersedia dalam mode uji coba, beberapa kemampuan lanjutan memerlukan lisensi.
-4. **Alkalmas az Aspose.Cells nagy adathalmazokhoz?**
-   - Tentu saja. Ia menangani buku kerja yang besar secara efisien dengan praktik manajemen sumber daya yang tepat.
-5. **Hol kaphatok támogatást, ha problémákba ütközöm?**
-   - Látogassa meg a [Aspose fórum](https://forum.aspose.com/c/cells/9) közösségi és szakmai támogatásért.
+
+**Apa itu frame script?**  
+Skrip bingkai adalah segmen kode JavaScript yang tertanam dalam berkas HTML yang dapat menjalankan berbagai fungsi saat dimuat di peramban.
+
+**Apakah saya masih dapat memanipulasi buku kerja setelah menonaktifkan ekspor skrip?**  
+Ya, manipulasi buku kerja tidak bergantung pada pengaturan ekspor skrip.
+
+**Apakah saya perlu membeli Aspose.Cells untuk semua fitur?**  
+Meskipun banyak fitur tersedia dalam mode uji coba, beberapa kemampuan lanjutan memerlukan lisensi.
+
+**Alkalmas az Aspose.Cells nagy adathalmazokhoz?**  
+Tentu saja. Ia menangani buku kerja yang besar secara efisien dengan praktik manajemen sumber daya yang tepat.
+
+**Hol kaphatok támogatást, ha problémákba ütközöm?**  
+Látogassa meg a [Aspose fórum](https://forum.aspose.com/c/cells/9) közösségi és szakmai támogatásért.
 
 ## Erőforrás
 - **Dokumentáció**: [Referensi Java Aspose.Cells](https://reference.aspose.com/cells/java/)

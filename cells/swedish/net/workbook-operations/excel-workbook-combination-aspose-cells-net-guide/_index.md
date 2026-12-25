@@ -139,16 +139,21 @@ Genom att följa den här guiden har du lärt dig hur du definierar, öppnar, ko
 För att ytterligare förbättra din expertis, utforska fler funktioner i Aspose.Cells eller integrera det med andra bibliotek för heltäckande lösningar. 
 
 ## FAQ-sektion
-1. **Vad är den primära användningen av Aspose.Cells för .NET?**
-   - Det används för att programmatiskt hantera och manipulera Excel-filer i .NET-applikationer.
-2. **Kan jag kombinera fler än två arbetsböcker samtidigt?**
-   - Ja, du kan loopa igenom flera `Workbook` objekt och kombinera dem sekventiellt.
-3. **Vad händer om sökvägen till utdatafilen inte finns?**
-   - Se till att katalogen finns innan du sparar den eller skapar den programmatiskt med hjälp av `Directory.CreateDirectory(outputDir);`.
-4. **Hur hanterar jag undantag under arbetsboksoperationer?**
-   - Implementera try-catch-block runt kritiska kodavsnitt för att hantera potentiella fel på ett smidigt sätt.
-5. **Finns det några saker att tänka på när man arbetar med stora arbetsböcker?**
-   - Ja, kassera föremålen omedelbart och överväg bearbetning i mindre partier om det behövs.
+
+**Vad är den primära användningen av Aspose.Cells för .NET?**  
+Det används för att programmatiskt hantera och manipulera Excel-filer i .NET-applikationer.
+
+**Kan jag kombinera fler än två arbetsböcker samtidigt?**  
+Ja, du kan loopa igenom flera `Workbook` objekt och kombinera dem sekventiellt.
+
+**Vad händer om sökvägen till utdatafilen inte finns?**  
+Se till att katalogen finns innan du sparar den eller skapar den programmatiskt med hjälp av `Directory.CreateDirectory(outputDir);`.
+
+**Hur hanterar jag undantag under arbetsboksoperationer?**  
+Implementera try-catch-block runt kritiska kodavsnitt för att hantera potentiella fel på ett smidigt sätt.
+
+**Finns det några saker att tänka på när man arbetar med stora arbetsböcker?**  
+Ja, kassera föremålen omedelbart och överväg bearbetning i mindre partier om det behövs.
 
 ## Resurser
 - [Aspose.Cells för .NET-dokumentation](https://reference.aspose.com/cells/net/)

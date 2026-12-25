@@ -136,16 +136,21 @@ Grâce à ce guide, vous avez acquis des informations précieuses sur l’optimi
 Les prochaines étapes incluent l’exploration de fonctionnalités plus avancées d’Aspose.Cells ou l’intégration de cette solution avec d’autres systèmes d’entreprise pour des capacités de visualisation de données améliorées.
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Cells .NET ?**
-   - Une bibliothèque puissante pour la gestion et la manipulation de fichiers Excel dans les applications .NET, offrant des fonctionnalités étendues au-delà des opérations Excel de base.
-2. **Puis-je redimensionner les graphiques de manière dynamique en fonction de la taille du contenu ?**
-   - Oui, vous pouvez configurer des éléments de graphique tels que des étiquettes de données pour adapter le contenu de manière dynamique à l'aide de l' `IsResizeShapeToFitText` propriété.
-3. **Comment gérer de grands ensembles de données avec Aspose.Cells ?**
-   - Envisagez de traiter les données par blocs et d’utiliser des structures de données efficaces pour gérer efficacement l’utilisation de la mémoire.
-4. **Existe-t-il des limitations lors de l’enregistrement de classeurs avec des graphiques optimisés ?**
-   - Assurez-vous que votre répertoire de sortie dispose des autorisations d’écriture nécessaires ; sinon, vous risquez de rencontrer des problèmes d’accès aux fichiers.
-5. **Quelles options de soutien sont disponibles si je rencontre des difficultés ?**
-   - Aspose fournit une documentation complète et un forum communautaire de soutien pour le dépannage ([Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9)).
+
+**Qu'est-ce qu'Aspose.Cells .NET ?**  
+Une bibliothèque puissante pour la gestion et la manipulation de fichiers Excel dans les applications .NET, offrant des fonctionnalités étendues au-delà des opérations Excel de base.
+
+**Puis-je redimensionner les graphiques de manière dynamique en fonction de la taille du contenu ?**  
+Oui, vous pouvez configurer des éléments de graphique tels que des étiquettes de données pour adapter le contenu de manière dynamique à l'aide de l' `IsResizeShapeToFitText` propriété.
+
+**Comment gérer de grands ensembles de données avec Aspose.Cells ?**  
+Envisagez de traiter les données par blocs et d’utiliser des structures de données efficaces pour gérer efficacement l’utilisation de la mémoire.
+
+**Existe-t-il des limitations lors de l’enregistrement de classeurs avec des graphiques optimisés ?**  
+Assurez-vous que votre répertoire de sortie dispose des autorisations d’écriture nécessaires ; sinon, vous risquez de rencontrer des problèmes d’accès aux fichiers.
+
+**Quelles options de soutien sont disponibles si je rencontre des difficultés ?**  
+Aspose fournit une documentation complète et un forum communautaire de soutien pour le dépannage ([Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9)).
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/cells/net/)

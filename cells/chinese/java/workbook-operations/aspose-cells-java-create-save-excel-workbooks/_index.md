@@ -190,8 +190,8 @@ workbook.save(outDir + "/SettingPageSetupProperties_out.xls");
 
 ## 常见问题解答部分
 
-1. **Aspose.Cells 所需的最低 Java 版本是多少？**
-   - JDK 8 或更高版本。
+**Aspose.Cells 所需的最低 Java 版本是多少？**  
+JDK 8 或更高版本。
 
-2. **我可以将 Aspose.Cells 与 Maven/Gradle 之外的其他构建工具一起使用吗？**
-   - 是的，您可以手动下载并将 JAR 文件添加到项目的类路径中。
+**我可以将 Aspose.Cells 与 Maven/Gradle 之外的其他构建工具一起使用吗？**  
+是的，您可以手动下载并将 JAR 文件添加到项目的类路径中。

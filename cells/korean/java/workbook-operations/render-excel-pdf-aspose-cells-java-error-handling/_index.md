@@ -119,16 +119,21 @@ Aspose.Cells를 사용할 때 최적의 성능을 얻으려면:
 이 튜토리얼에서는 Aspose.Cells for Java를 사용하여 Excel을 PDF로 변환하는 과정에서 발생하는 오류를 처리하는 방법을 자세히 설명했습니다. 이를 통해 원본 데이터에 사소한 문제가 발생하더라도 애플리케이션이 파일을 원활하게 처리할 수 있습니다. 다음 단계에서는 Aspose.Cells가 제공하는 PDF 서식 지정 및 차트 처리와 같은 고급 기능을 살펴보겠습니다.
 
 ## FAQ 섹션
-1. **Aspose.Cells에서 라이선스 문제가 발생하면 어떻게 해야 하나요?**
-   - 라이선스를 올바르게 적용했는지 확인하세요. 방문하세요. [Aspose 구매 페이지](https://purchase.aspose.com/buy) 면허 취득에 대한 자세한 내용은 다음을 참조하세요.
-2. **대용량 Excel 파일을 변환할 때 메모리 사용량을 최적화하려면 어떻게 해야 하나요?**
-   - 변환하기 전에 통합 문서를 더 작은 부분으로 나누거나 데이터를 최적화하세요.
-3. **특정 시트만 PDF로 변환할 수 있나요?**
-   - 예, 변환을 위한 특정 시트를 설정합니다. `PdfSaveOptions`.
-4. **Aspose.Cells for Java와 호환되는 Java 버전은 무엇입니까?**
-   - Aspose.Cells는 대부분의 최신 Java 버전을 지원합니다. [Aspose 문서](https://reference.aspose.com/cells/java/) 자세한 내용은.
-5. **더 많은 예와 지원은 어디에서 찾을 수 있나요?**
-   - 방문하세요 [Aspose 포럼](https://forum.aspose.com/c/cells/9) 또는 공식을 확인하세요 [선적 서류 비치](https://reference.aspose.com/cells/java/).
+
+**Aspose.Cells에서 라이선스 문제가 발생하면 어떻게 해야 하나요?**  
+라이선스를 올바르게 적용했는지 확인하세요. 방문하세요. [Aspose 구매 페이지](https://purchase.aspose.com/buy) 면허 취득에 대한 자세한 내용은 다음을 참조하세요.
+
+**대용량 Excel 파일을 변환할 때 메모리 사용량을 최적화하려면 어떻게 해야 하나요?**  
+변환하기 전에 통합 문서를 더 작은 부분으로 나누거나 데이터를 최적화하세요.
+
+**특정 시트만 PDF로 변환할 수 있나요?**  
+예, 변환을 위한 특정 시트를 설정합니다. `PdfSaveOptions`.
+
+**Aspose.Cells for Java와 호환되는 Java 버전은 무엇입니까?**  
+Aspose.Cells는 대부분의 최신 Java 버전을 지원합니다. [Aspose 문서](https://reference.aspose.com/cells/java/) 자세한 내용은.
+
+**더 많은 예와 지원은 어디에서 찾을 수 있나요?**  
+방문하세요 [Aspose 포럼](https://forum.aspose.com/c/cells/9) 또는 공식을 확인하세요 [선적 서류 비치](https://reference.aspose.com/cells/java/).
 
 ## 자원
 - **선적 서류 비치**: [Aspose.Cells Java 참조](https://reference.aspose.com/cells/java/)

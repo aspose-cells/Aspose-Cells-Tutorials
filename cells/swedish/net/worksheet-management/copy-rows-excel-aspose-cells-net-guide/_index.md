@@ -160,16 +160,20 @@ Vi uppmuntrar dig att prova den här lösningen och se hur den kan passa in i di
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Cells för .NET?**
-   - Ett bibliotek för att hantera Excel-filer i .NET-applikationer.
-2. **Kan jag använda den här metoden med stora Excel-filer?**
-   - Ja, men överväg de strategier för prestandaoptimering som diskuteras.
-3. **Hur hanterar jag undantag vid radkopiering?**
-   - Implementera try-catch-block för att hantera potentiella fel på ett smidigt sätt.
-4. **Krävs en licens för Aspose.Cells?**
-   - En gratis provperiod är tillgänglig; köp eller tillfälliga licenser krävs för produktionsanvändning.
-5. **Kan jag kopiera rader mellan olika kalkylblad?**
-   - Ja, genom att ange målarbetsarket i din kod.
+**Vad är Aspose.Cells för .NET?**  
+Ett bibliotek för att hantera Excel-filer i .NET-applikationer.
+
+**Kan jag använda den här metoden med stora Excel-filer?**  
+Ja, men överväg de strategier för prestandaoptimering som diskuteras.
+
+**Hur hanterar jag undantag vid radkopiering?**  
+Implementera try-catch-block för att hantera potentiella fel på ett smidigt sätt.
+
+**Krävs en licens för Aspose.Cells?**  
+En gratis provperiod är tillgänglig; köp eller tillfälliga licenser krävs för produktionsanvändning.
+
+**Kan jag kopiera rader mellan olika kalkylblad?**  
+Ja, genom att ange målarbetsarket i din kod.
 
 ## Resurser
 - [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/)

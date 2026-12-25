@@ -149,20 +149,20 @@ A munkafüzet-létrehozás és a tartományegyesítés elsajátításával **Asp
 
 ## GYIK szekció
 
-1. **Hogyan telepíthetem az Aspose.Cells for .NET-et?**  
-   Használja a NuGet CLI-t vagy a Package Manager Console-t a fent látható módon.
+**Hogyan telepíthetem az Aspose.Cells for .NET-et?**  
+Használja a NuGet CLI-t vagy a Package Manager Console-t a fent látható módon.
 
-2. **Egyesíthetek egyszerre több tartományt?**  
-   Igen, különálló `Range` objektumok minden egyesíteni kívánt szakaszhoz.
+**Egyesíthetek egyszerre több tartományt?**  
+Igen, különálló `Range` objektumok minden egyesíteni kívánt szakaszhoz.
 
-3. **Mi történik, ha a megadott könyvtár nem létezik?**  
-   A mentési művelet sikertelen lesz; győződjön meg arról, hogy a könyvtár elérési útja helyes és elérhető.
+**Mi történik, ha a megadott könyvtár nem létezik?**  
+A mentési művelet sikertelen lesz; győződjön meg arról, hogy a könyvtár elérési útja helyes és elérhető.
 
-4. **Van-e korlátozás arra vonatkozóan, hogy hány cellát egyesíthetek?**  
-   Az Aspose.Cells nagy tartományokat támogat, de a teljesítmény a rendszer erőforrásaitól függően változhat.
+**Van-e korlátozás arra vonatkozóan, hogy hány cellát egyesíthetek?**  
+Az Aspose.Cells nagy tartományokat támogat, de a teljesítmény a rendszer erőforrásaitól függően változhat.
 
-5. **Hogyan alkalmazhatok formázást az egyesített cellákra?**  
-   Használat `Style` az Aspose.Cells-ben elérhető objektumok testreszabhatók az egyesítés után.
+**Hogyan alkalmazhatok formázást az egyesített cellákra?**  
+Használat `Style` az Aspose.Cells-ben elérhető objektumok testreszabhatók az egyesítés után.
 
 ## Erőforrás
 

@@ -161,20 +161,20 @@ Experimenteer met verschillende stijlen en voorwaarden om uw gegevenspresentatie
 
 ## FAQ-sectie (H2)
 
-1. **Wat is Aspose.Cells voor .NET?**
-   - Een bibliotheek voor het programmatisch beheren van Excel-bestanden, met een breed scala aan functionaliteiten, waaronder voorwaardelijke opmaak.
+**Wat is Aspose.Cells voor .NET?**  
+Een bibliotheek voor het programmatisch beheren van Excel-bestanden, met een breed scala aan functionaliteiten, waaronder voorwaardelijke opmaak.
 
-2. **Hoe installeer ik Aspose.Cells?**
-   - Gebruik de NuGet-pakketbeheerder of .NET CLI zoals beschreven in het installatiegedeelte.
+**Hoe installeer ik Aspose.Cells?**  
+Gebruik de NuGet-pakketbeheerder of .NET CLI zoals beschreven in het installatiegedeelte.
 
-3. **Kan ik verschillende stijlen toepassen op afwisselende rijen?**
-   - Ja, pas de `Style` object met verschillende eigenschappen, zoals lettertypekleur en patroontype.
+**Kan ik verschillende stijlen toepassen op afwisselende rijen?**  
+Ja, pas de `Style` object met verschillende eigenschappen, zoals lettertypekleur en patroontype.
 
-4. **Wat zijn enkele veelvoorkomende problemen bij het toepassen van voorwaardelijke opmaak?**
-   - Onjuiste formules of paden kunnen tot fouten leiden. Zorg ervoor dat alle parameters correct zijn ingesteld.
+**Wat zijn enkele veelvoorkomende problemen bij het toepassen van voorwaardelijke opmaak?**  
+Onjuiste formules of paden kunnen tot fouten leiden. Zorg ervoor dat alle parameters correct zijn ingesteld.
 
-5. **Hoe kan ik deze functionaliteit uitbreiden voor complexere scenario's?**
-   - Raadpleeg de Aspose.Cells-documentatie voor geavanceerde functies zoals gegevensvalidatie, het maken van grafieken en draaitabellen.
+**Hoe kan ik deze functionaliteit uitbreiden voor complexere scenario's?**  
+Raadpleeg de Aspose.Cells-documentatie voor geavanceerde functies zoals gegevensvalidatie, het maken van grafieken en draaitabellen.
 
 ## Bronnen
 - [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/)

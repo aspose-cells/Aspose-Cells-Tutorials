@@ -211,16 +211,21 @@ Bây giờ bạn đã thành thạo việc thiết lập công thức mảng, á
 Sẵn sàng thực hiện bước tiếp theo? Hãy tìm hiểu sâu hơn về các chủ đề nâng cao hoặc tích hợp các giải pháp này vào các dự án hiện tại của bạn!
 
 ## Phần Câu hỏi thường gặp
-1. **Công thức mảng trong Excel là gì?**
-   - Công thức mảng thực hiện nhiều phép tính trên một hoặc nhiều mục trong một phạm vi.
-2. **Làm thế nào để áp dụng kiểu số bằng Aspose.Cells?**
-   - Sử dụng `setNumber` phương pháp trên đối tượng kiểu của ô để định dạng nó.
-3. **Tôi có thể tùy chỉnh logic tính toán bằng Aspose.Cells không?**
-   - Có, bằng cách thiết lập các chức năng tùy chỉnh và sử dụng `CalculationOptions`.
-4. **Lợi ích của chế độ tính toán thủ công là gì?**
-   - Nó nâng cao hiệu suất bằng cách ngăn chặn những tính toán lại không cần thiết.
-5. **Làm thế nào để lưu bảng tính dưới dạng PDF bằng Aspose.Cells?**
-   - Sử dụng `save` phương pháp với phần mở rộng tập tin thích hợp (`.pdf`).
+
+**Công thức mảng trong Excel là gì?**  
+Công thức mảng thực hiện nhiều phép tính trên một hoặc nhiều mục trong một phạm vi.
+
+**Làm thế nào để áp dụng kiểu số bằng Aspose.Cells?**  
+Sử dụng `setNumber` phương pháp trên đối tượng kiểu của ô để định dạng nó.
+
+**Tôi có thể tùy chỉnh logic tính toán bằng Aspose.Cells không?**  
+Có, bằng cách thiết lập các chức năng tùy chỉnh và sử dụng `CalculationOptions`.
+
+**Lợi ích của chế độ tính toán thủ công là gì?**  
+Nó nâng cao hiệu suất bằng cách ngăn chặn những tính toán lại không cần thiết.
+
+**Làm thế nào để lưu bảng tính dưới dạng PDF bằng Aspose.Cells?**  
+Sử dụng `save` phương pháp với phần mở rộng tập tin thích hợp (`.pdf`).
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/java/)

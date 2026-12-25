@@ -140,20 +140,20 @@ Explorez davantage en expérimentant différentes fonctions de consolidation ou 
 
 ## Section FAQ
 
-1. **Comment installer Aspose.Cells pour .NET ?** 
-   Utilisez l’interface de ligne de commande .NET ou le gestionnaire de packages comme indiqué dans la section de configuration.
+**Comment installer Aspose.Cells pour .NET ?**  
+Utilisez l’interface de ligne de commande .NET ou le gestionnaire de packages comme indiqué dans la section de configuration.
 
-2. **Puis-je appliquer des sous-totaux à plusieurs colonnes à la fois ?**
-   Oui, spécifiez des index de colonnes supplémentaires dans le `Subtotal` paramètre de tableau de la méthode.
+**Puis-je appliquer des sous-totaux à plusieurs colonnes à la fois ?**  
+Oui, spécifiez des index de colonnes supplémentaires dans le `Subtotal` paramètre de tableau de la méthode.
 
-3. **Que faire si mes calculs de sous-total sont incorrects ?**
-   Vérifiez à nouveau l'exactitude des paramètres de votre plage de cellules et de votre fonction de consolidation.
+**Que faire si mes calculs de sous-total sont incorrects ?**  
+Vérifiez à nouveau l'exactitude des paramètres de votre plage de cellules et de votre fonction de consolidation.
 
-4. **Comment obtenir un permis temporaire ?**
-   Visite [Page de licence temporaire d'Aspose](https://purchase.aspose.com/temporary-license/) pour en demander un.
+**Comment obtenir un permis temporaire ?**  
+Visite [Page de licence temporaire d'Aspose](https://purchase.aspose.com/temporary-license/) pour en demander un.
 
-5. **Où puis-je trouver plus d'exemples de fonctionnalités d'Aspose.Cells ?**
-   Le [documentation officielle et forums](https://forum.aspose.com/c/cells/9) sont d’excellentes ressources pour une exploration plus approfondie.
+**Où puis-je trouver plus d'exemples de fonctionnalités d'Aspose.Cells ?**  
+Le [documentation officielle et forums](https://forum.aspose.com/c/cells/9) sont d’excellentes ressources pour une exploration plus approfondie.
 
 ## Ressources
 - **Documentation**: [Documentation d'Aspose.Cells pour .NET](https://reference.aspose.com/cells/net/)

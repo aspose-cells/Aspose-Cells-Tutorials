@@ -135,20 +135,20 @@ Prêt à l'essayer ? Implémentez cette solution dans vos projets dès aujourd'
 
 ## Section FAQ
 
-1. **Quel est le cas d’utilisation principal du tri par couleur de cellule ?**
-   - Le tri par couleur de cellule est idéal pour distinguer visuellement les données et automatiser les tâches en fonction de conditions spécifiques.
+**Quel est le cas d’utilisation principal du tri par couleur de cellule ?**  
+Le tri par couleur de cellule est idéal pour distinguer visuellement les données et automatiser les tâches en fonction de conditions spécifiques.
 
-2. **Puis-je trier plusieurs colonnes par différentes couleurs simultanément ?**
-   - Oui, vous pouvez ajouter plusieurs clés au `DataSorter` objet, chacun avec ses propres critères.
+**Puis-je trier plusieurs colonnes par différentes couleurs simultanément ?**  
+Oui, vous pouvez ajouter plusieurs clés au `DataSorter` objet, chacun avec ses propres critères.
 
-3. **Que dois-je faire si mon opération de tri échoue ?**
-   - Recherchez les problèmes courants tels que les références de cellules incorrectes ou les types de données non pris en charge dans votre ensemble de données.
+**Que dois-je faire si mon opération de tri échoue ?**  
+Recherchez les problèmes courants tels que les références de cellules incorrectes ou les types de données non pris en charge dans votre ensemble de données.
 
-4. **Est-il possible de trier des données sans utiliser Aspose.Cells ?**
-   - Bien que possible, Aspose.Cells fournit une solution plus efficace et riche en fonctionnalités adaptée aux applications .NET.
+**Est-il possible de trier des données sans utiliser Aspose.Cells ?**  
+Bien que possible, Aspose.Cells fournit une solution plus efficace et riche en fonctionnalités adaptée aux applications .NET.
 
-5. **Comment puis-je obtenir de l’aide si je rencontre un problème ?**
-   - Visitez le [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9) pour obtenir l'aide des experts et des développeurs de la communauté.
+**Comment puis-je obtenir de l’aide si je rencontre un problème ?**  
+Visitez le [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9) pour obtenir l'aide des experts et des développeurs de la communauté.
 
 ## Ressources
 - **Documentation:** Explorez des guides détaillés sur [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/).

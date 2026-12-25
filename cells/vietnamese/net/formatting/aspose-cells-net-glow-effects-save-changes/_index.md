@@ -148,16 +148,21 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách tải và tha
 - Tham gia cộng đồng để được hỗ trợ và có ý tưởng mới thông qua diễn đàn.
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Cells là gì?**
-   - Một thư viện .NET mạnh mẽ để làm việc với các tệp Excel theo cách lập trình, cung cấp các tính năng vượt trội hơn những tính năng có sẵn trong Excel.
-2. **Làm thế nào tôi có thể áp dụng các hiệu ứng hình ảnh khác nhau cho hình dạng?**
-   - Ngoài ánh sáng, hãy khám phá các đặc tính như bóng tối và sự phản chiếu bên dưới `Shape` lớp học.
-3. **Aspose.Cells có thể xử lý các tệp Excel lớn một cách hiệu quả không?**
-   - Có, với các biện pháp quản lý bộ nhớ phù hợp, nó có thể xử lý các tệp lớn một cách hiệu quả.
-4. **Tôi phải làm gì nếu gặp lỗi khi lưu bảng tính?**
-   - Đảm bảo đường dẫn tệp chính xác và bạn có quyền ghi vào thư mục đã chỉ định.
-5. **Có cách nào để áp dụng hiệu ứng có điều kiện không?**
-   - Bạn có thể sử dụng logic C# để áp dụng các điều kiện trước khi sửa đổi thuộc tính hình dạng, nâng cao khả năng tùy chỉnh.
+
+**Aspose.Cells là gì?**  
+Một thư viện .NET mạnh mẽ để làm việc với các tệp Excel theo cách lập trình, cung cấp các tính năng vượt trội hơn những tính năng có sẵn trong Excel.
+
+**Làm thế nào tôi có thể áp dụng các hiệu ứng hình ảnh khác nhau cho hình dạng?**  
+Ngoài ánh sáng, hãy khám phá các đặc tính như bóng tối và sự phản chiếu bên dưới `Shape` lớp học.
+
+**Aspose.Cells có thể xử lý các tệp Excel lớn một cách hiệu quả không?**  
+Có, với các biện pháp quản lý bộ nhớ phù hợp, nó có thể xử lý các tệp lớn một cách hiệu quả.
+
+**Tôi phải làm gì nếu gặp lỗi khi lưu bảng tính?**  
+Đảm bảo đường dẫn tệp chính xác và bạn có quyền ghi vào thư mục đã chỉ định.
+
+**Có cách nào để áp dụng hiệu ứng có điều kiện không?**  
+Bạn có thể sử dụng logic C# để áp dụng các điều kiện trước khi sửa đổi thuộc tính hình dạng, nâng cao khả năng tùy chỉnh.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/cells/net/)

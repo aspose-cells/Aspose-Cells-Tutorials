@@ -110,16 +110,22 @@ Kini Anda memiliki dasar yang kuat untuk menggunakan Aspose.Cells for Java guna 
 **Cselekvésre ösztönzés:**
 Cobalah menerapkan solusi ini dalam proyek Anda untuk melihat bagaimana solusi ini dapat mengubah kemampuan penanganan dan pelaporan data Anda!
 ## GYIK szekció
-1. **Apa kegunaan utama Aspose.Cells untuk Java?**
-   - Digunakan untuk membuat, memodifikasi, dan mengelola file Excel secara terprogram dalam Java.
-2. **Bisakah saya menyesuaikan gaya sel di luar teks tebal?**
-   - Ya, Anda dapat menerapkan berbagai opsi gaya seperti ukuran font, warna, perataan, dll.
-3. **Bagaimana kotak kombo bekerja dengan sel yang terhubung?**
-   - Sel yang ditautkan mengambil nilai yang dipilih dari kotak kombo untuk digunakan di tempat lain dalam lembar kerja Anda.
-4. **Apakah mungkin untuk memodifikasi berkas Excel yang ada menggunakan Aspose.Cells?**
-   - Tentu saja! Anda dapat memuat dan memanipulasi berkas yang sudah ada seperti halnya Anda membuat berkas baru.
-5. **Hogyan kezelhetek nagy adathalmazokat hatékonyan az Aspose.Cells segítségével?**
-   - Optimalkan dengan memecah tugas menjadi operasi yang lebih kecil, kelola gaya sel dengan cermat, dan manfaatkan struktur data yang efisien.
+
+**Apa kegunaan utama Aspose.Cells untuk Java?**  
+Digunakan untuk membuat, memodifikasi, dan mengelola file Excel secara terprogram dalam Java.
+
+**Bisakah saya menyesuaikan gaya sel di luar teks tebal?**  
+Ya, Anda dapat menerapkan berbagai opsi gaya seperti ukuran font, warna, perataan, dll.
+
+**Bagaimana kotak kombo bekerja dengan sel yang terhubung?**  
+Sel yang ditautkan mengambil nilai yang dipilih dari kotak kombo untuk digunakan di tempat lain dalam lembar kerja Anda.
+
+**Apakah mungkin untuk memodifikasi berkas Excel yang ada menggunakan Aspose.Cells?**  
+Tentu saja! Anda dapat memuat dan memanipulasi berkas yang sudah ada seperti halnya Anda membuat berkas baru.
+
+**Hogyan kezelhetek nagy adathalmazokat hatékonyan az Aspose.Cells segítségével?**  
+Optimalkan dengan memecah tugas menjadi operasi yang lebih kecil, kelola gaya sel dengan cermat, dan manfaatkan struktur data yang efisien.
+
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)
 - [Unduh Aspose.Cells untuk Java](https://releases.aspose.com/cells/java/)

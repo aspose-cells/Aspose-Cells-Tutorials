@@ -187,20 +187,20 @@ Dans les prochaines étapes, envisagez d’explorer des fonctionnalités plus av
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Cells Java ?**
-   - Aspose.Cells pour Java est une bibliothèque qui vous permet de travailler par programmation avec des fichiers Excel dans des applications Java.
+**Qu'est-ce qu'Aspose.Cells Java ?**  
+Aspose.Cells pour Java est une bibliothèque qui vous permet de travailler par programmation avec des fichiers Excel dans des applications Java.
 
-2. **Comment configurer la bibliothèque Aspose.Cells ?**
-   - Configurez-le à l'aide de Maven ou Gradle en ajoutant la dépendance appropriée à votre fichier de configuration de projet.
+**Comment configurer la bibliothèque Aspose.Cells ?**  
+Configurez-le à l'aide de Maven ou Gradle en ajoutant la dépendance appropriée à votre fichier de configuration de projet.
 
-3. **Puis-je modifier d'autres fonctions en plus de SOMME ?**
-   - Oui, vous pouvez prolonger le `AbstractCalculationEngine` pour personnaliser n'importe quelle fonction prise en charge par Excel.
+**Puis-je modifier d'autres fonctions en plus de SOMME ?**  
+Oui, vous pouvez prolonger le `AbstractCalculationEngine` pour personnaliser n'importe quelle fonction prise en charge par Excel.
 
-4. **Quels sont les problèmes courants avec les moteurs personnalisés ?**
-   - Les problèmes courants incluent des remplacements de méthodes incorrects et des problèmes de compatibilité dus à des versions de bibliothèque obsolètes.
+**Quels sont les problèmes courants avec les moteurs personnalisés ?**  
+Les problèmes courants incluent des remplacements de méthodes incorrects et des problèmes de compatibilité dus à des versions de bibliothèque obsolètes.
 
-5. **Où puis-je trouver plus d'informations sur Aspose.Cells pour Java ?**
-   - Visitez le [Documentation Aspose](https://reference.aspose.com/cells/java/) pour des guides détaillés et des références API.
+**Où puis-je trouver plus d'informations sur Aspose.Cells pour Java ?**  
+Visitez le [Documentation Aspose](https://reference.aspose.com/cells/java/) pour des guides détaillés et des références API.
 
 ## Ressources
 

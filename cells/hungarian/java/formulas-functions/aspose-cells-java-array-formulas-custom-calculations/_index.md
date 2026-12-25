@@ -211,16 +211,21 @@ Most már elsajátítottad a tömbképletek beállítását, a számstílusok al
 Készen állsz a következő lépésre? Merülj el a bonyolultabb témákban, vagy integráld ezeket a megoldásokat a jelenlegi projektjeidbe!
 
 ## GYIK szekció
-1. **Mi az a tömbképlet az Excelben?**
-   - tömbképletek több számítást végeznek egy tartomány egy vagy több elemén.
-2. **Hogyan alkalmazhatok számstílusokat az Aspose.Cells használatával?**
-   - Használd a `setNumber` metódus egy cella stílusobjektumán a formázáshoz.
-3. **Testreszabhatom a számítási logikát az Aspose.Cells segítségével?**
-   - Igen, egyéni függvények beállításával és használatával `CalculationOptions`.
-4. **Milyen előnyei vannak a manuális számítási módnak?**
-   - Javítja a teljesítményt azáltal, hogy megakadályozza a felesleges újraszámításokat.
-5. **Hogyan menthetek el egy munkafüzetet PDF formátumban az Aspose.Cells használatával?**
-   - Használd a `save` metódus a megfelelő fájlkiterjesztéssel (`.pdf`).
+
+**Mi az a tömbképlet az Excelben?**  
+tömbképletek több számítást végeznek egy tartomány egy vagy több elemén.
+
+**Hogyan alkalmazhatok számstílusokat az Aspose.Cells használatával?**  
+Használd a `setNumber` metódus egy cella stílusobjektumán a formázáshoz.
+
+**Testreszabhatom a számítási logikát az Aspose.Cells segítségével?**  
+Igen, egyéni függvények beállításával és használatával `CalculationOptions`.
+
+**Milyen előnyei vannak a manuális számítási módnak?**  
+Javítja a teljesítményt azáltal, hogy megakadályozza a felesleges újraszámításokat.
+
+**Hogyan menthetek el egy munkafüzetet PDF formátumban az Aspose.Cells használatával?**  
+Használd a `save` metódus a megfelelő fájlkiterjesztéssel (`.pdf`).
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

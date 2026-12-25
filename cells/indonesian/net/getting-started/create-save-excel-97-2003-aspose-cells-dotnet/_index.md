@@ -209,21 +209,21 @@ Jelajahi lebih banyak fitur Aspose.Cells dengan memeriksa [dokumentáció](https
 
 ### Pertanyaan Umum
 
-1. **Bisakah saya menyimpan buku kerja dalam format selain `.xls`?**
-   - Ya, Aspose.Cells mendukung berbagai format termasuk `.xlsx`, `.csv`, `.pdf`, és még sok más.
+**Bisakah saya menyimpan buku kerja dalam format selain `.xls`?**  
+Ya, Aspose.Cells mendukung berbagai format termasuk `.xlsx`, `.csv`, `.pdf`, és még sok más.
 
-2. **Milyen rendszerkövetelmények szükségesek az Aspose.Cells használatához?**
-   - Berjalan pada lingkungan .NET apa pun (Windows, Linux, macOS) dengan dukungan untuk .NET Core, .NET Framework, atau .NET Standard.
+**Milyen rendszerkövetelmények szükségesek az Aspose.Cells használatához?**  
+Berjalan pada lingkungan .NET apa pun (Windows, Linux, macOS) dengan dukungan untuk .NET Core, .NET Framework, atau .NET Standard.
 
-3. **Bagaimana cara menangani kumpulan data besar dalam file Excel?**
-   - Gunakan teknik manajemen memori yang efisien dan pertimbangkan pemrosesan asinkron untuk file besar.
+**Bagaimana cara menangani kumpulan data besar dalam file Excel?**  
+Gunakan teknik manajemen memori yang efisien dan pertimbangkan pemrosesan asinkron untuk file besar.
 
-4. **Apakah ada batasan jumlah lembar yang dapat saya buat?**
-   - Tidak ada batasan yang ketat, tetapi kinerja dapat menurun jika jumlah lembar atau volume data terlalu banyak.
+**Apakah ada batasan jumlah lembar yang dapat saya buat?**  
+Tidak ada batasan yang ketat, tetapi kinerja dapat menurun jika jumlah lembar atau volume data terlalu banyak.
 
-5. **Apa yang harus saya lakukan jika file simpanan saya tidak dapat dibuka di Excel 97-2003?**
-   - Pastikan Anda menggunakan `SaveFormat.Excel97To2003` dan memverifikasi pengaturan kompatibilitas pada sistem Anda.
-   - Periksa apakah Anda menggunakan fitur yang tidak didukung dalam format 97-2003.
+**Apa yang harus saya lakukan jika file simpanan saya tidak dapat dibuka di Excel 97-2003?**  
+Pastikan Anda menggunakan `SaveFormat.Excel97To2003` dan memverifikasi pengaturan kompatibilitas pada sistem Anda.
+- Periksa apakah Anda menggunakan fitur yang tidak didukung dalam format 97-2003.
 
 Jelajahi sumber daya ini untuk memperdalam pemahaman Anda tentang Aspose.Cells:
 

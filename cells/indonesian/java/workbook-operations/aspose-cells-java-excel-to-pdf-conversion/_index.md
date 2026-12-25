@@ -158,20 +158,20 @@ Bereksperimenlah dengan fitur tambahan Aspose.Cells seperti konversi bagan atau 
 
 ## GYIK szekció
 
-1. **Bagaimana cara memperbarui Aspose.Cells untuk Java?**
-   - Perbarui dengan mengubah nomor versi pada konfigurasi alat pembangunan Anda dan mengimpor ulang dependensi.
+**Bagaimana cara memperbarui Aspose.Cells untuk Java?**  
+Perbarui dengan mengubah nomor versi pada konfigurasi alat pembangunan Anda dan mengimpor ulang dependensi.
 
-2. **Bisakah saya mengonversi beberapa lembar Excel menjadi satu PDF?**
-   - Ya, konfigurasikan opsi penyimpanan PDF untuk menggabungkan semua lembar kerja menjadi satu dokumen.
+**Bisakah saya mengonversi beberapa lembar Excel menjadi satu PDF?**  
+Ya, konfigurasikan opsi penyimpanan PDF untuk menggabungkan semua lembar kerja menjadi satu dokumen.
 
-3. **Mi a legjobb módja a nagy Excel fájlok kezelésének?**
-   - Gunakan fitur pengoptimalan memori Aspose.Cells dan pertimbangkan pemrosesan dalam potongan yang lebih kecil.
+**Mi a legjobb módja a nagy Excel fájlok kezelésének?**  
+Gunakan fitur pengoptimalan memori Aspose.Cells dan pertimbangkan pemrosesan dalam potongan yang lebih kecil.
 
-4. **Van-e korlátozás a konvertálandó fájlok méretére?**
-   - Tidak ada batasan yang melekat, tetapi kinerja dapat menurun jika file berukuran sangat besar; optimalkan pendekatan Anda sebagaimana mestinya.
+**Van-e korlátozás a konvertálandó fájlok méretére?**  
+Tidak ada batasan yang melekat, tetapi kinerja dapat menurun jika file berukuran sangat besar; optimalkan pendekatan Anda sebagaimana mestinya.
 
-5. **Bagaimana cara mendapatkan dukungan jika saya mengalami masalah?**
-   - Látogatás [Forum Aspose](https://forum.aspose.com/c/cells/9) atau periksa [dokumentáció](https://reference.aspose.com/cells/java/) hibaelhárítási tippekért.
+**Bagaimana cara mendapatkan dukungan jika saya mengalami masalah?**  
+Látogatás [Forum Aspose](https://forum.aspose.com/c/cells/9) atau periksa [dokumentáció](https://reference.aspose.com/cells/java/) hibaelhárítási tippekért.
 
 ## Erőforrás
 

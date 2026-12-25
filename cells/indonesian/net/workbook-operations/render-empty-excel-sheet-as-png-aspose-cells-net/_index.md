@@ -129,20 +129,20 @@ Készen állsz a megoldás megvalósítására? Merülj el mélyebben az Aspose.
 
 ## GYIK szekció
 
-1. **Mi van, ha több munkalapot szeretnék képként megjeleníteni?**
-   - Egyszerűen végig kell menni a munkafüzet minden egyes munkalapján, és alkalmazni kell a `SheetRender` egyénileg feldolgozni.
+**Mi van, ha több munkalapot szeretnék képként megjeleníteni?**  
+Egyszerűen végig kell menni a munkafüzet minden egyes munkalapján, és alkalmazni kell a `SheetRender` egyénileg feldolgozni.
 
-2. **Testreszabhatom a kimeneti kép méretét?**
-   - Igen, a méretek módosítása olyan tulajdonságokkal, mint a `HorizontalResolution` és `VerticalResolution`.
+**Testreszabhatom a kimeneti kép méretét?**  
+Igen, a méretek módosítása olyan tulajdonságokkal, mint a `HorizontalResolution` és `VerticalResolution`.
 
-3. **Van-e korlátozás a megjeleníthető lapok számára?**
-   - Nincsenek inherens korlátok, de győződjön meg arról, hogy a rendszer elegendő erőforrással rendelkezik a nagy munkafüzetek kezeléséhez.
+**Van-e korlátozás a megjeleníthető lapok számára?**  
+Nincsenek inherens korlátok, de győződjön meg arról, hogy a rendszer elegendő erőforrással rendelkezik a nagy munkafüzetek kezeléséhez.
 
-4. **Hogyan oldhatom meg a renderelési hibákat az Aspose.Cells segítségével?**
-   - Ellenőrizze a kivételüzeneteket a jelekért, és szükség esetén tekintse meg a hivatalos dokumentációt vagy a támogatási fórumokat.
+**Hogyan oldhatom meg a renderelési hibákat az Aspose.Cells segítségével?**  
+Ellenőrizze a kivételüzeneteket a jelekért, és szükség esetén tekintse meg a hivatalos dokumentációt vagy a támogatási fórumokat.
 
-5. **Használhatom ezt a módszert egy webes alkalmazásban?**
-   - Feltétlenül! Gondoskodjon megfelelő erőforrás-kezelésről a memóriaszivárgások elkerülése érdekében.
+**Használhatom ezt a módszert egy webes alkalmazásban?**  
+Feltétlenül! Gondoskodjon megfelelő erőforrás-kezelésről a memóriaszivárgások elkerülése érdekében.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

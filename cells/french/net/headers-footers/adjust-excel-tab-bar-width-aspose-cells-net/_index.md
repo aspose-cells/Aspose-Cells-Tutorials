@@ -154,20 +154,20 @@ Nous vous encourageons à mettre en œuvre ces solutions dans vos propres projet
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Cells pour .NET ?**
-   - Une bibliothèque complète pour la gestion programmatique des fichiers Excel, offrant une large gamme de fonctionnalités au-delà des ajustements de largeur des onglets.
+**Qu'est-ce qu'Aspose.Cells pour .NET ?**  
+Une bibliothèque complète pour la gestion programmatique des fichiers Excel, offrant une large gamme de fonctionnalités au-delà des ajustements de largeur des onglets.
 
-2. **Puis-je ajuster la largeur de la barre d'onglets à n'importe quelle taille ?**
-   - Oui, vous pouvez spécifier n’importe quelle valeur de pixel en utilisant `SheetTabBarWidth`, bien que des tailles extrêmement grandes puissent affecter la facilité d'utilisation.
+**Puis-je ajuster la largeur de la barre d'onglets à n'importe quelle taille ?**  
+Oui, vous pouvez spécifier n’importe quelle valeur de pixel en utilisant `SheetTabBarWidth`, bien que des tailles extrêmement grandes puissent affecter la facilité d'utilisation.
 
-3. **Est-il possible de masquer des onglets spécifiques ?**
-   - Alors qu'Aspose.Cells permet le contrôle de la visibilité de tous les onglets via `ShowTabs`, masquer des onglets individuels nécessite des solutions personnalisées.
+**Est-il possible de masquer des onglets spécifiques ?**  
+Alors qu'Aspose.Cells permet le contrôle de la visibilité de tous les onglets via `ShowTabs`, masquer des onglets individuels nécessite des solutions personnalisées.
 
-4. **Comment le réglage de la largeur de la barre d’onglets affecte-t-il les performances ?**
-   - Une gestion appropriée des largeurs d'onglets peut améliorer l'expérience utilisateur sans inconvénients significatifs en termes de performances ; cependant, tenez compte de la complexité et de la taille globales du classeur.
+**Comment le réglage de la largeur de la barre d’onglets affecte-t-il les performances ?**  
+Une gestion appropriée des largeurs d'onglets peut améliorer l'expérience utilisateur sans inconvénients significatifs en termes de performances ; cependant, tenez compte de la complexité et de la taille globales du classeur.
 
-5. **Quelles autres fonctionnalités Aspose.Cells offre-t-il pour la manipulation d'Excel ?**
-   - Les fonctionnalités incluent l'importation/exportation de données, le formatage des cellules, la création de graphiques et bien plus encore.
+**Quelles autres fonctionnalités Aspose.Cells offre-t-il pour la manipulation d'Excel ?**  
+Les fonctionnalités incluent l'importation/exportation de données, le formatage des cellules, la création de graphiques et bien plus encore.
 
 ## Ressources
 

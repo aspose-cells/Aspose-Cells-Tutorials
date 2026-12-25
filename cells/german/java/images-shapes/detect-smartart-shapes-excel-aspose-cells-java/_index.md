@@ -149,20 +149,20 @@ In diesem Tutorial haben Sie gelernt, wie Sie SmartArt-Formen in Excel-Dateien m
 
 ## FAQ-Bereich
 
-1. **Wie gehe ich mit mehreren Formen in einem Arbeitsblatt um?**
-   - Iterieren Sie über die Sammlung von Formen mit `ws.getShapes().toArray()` jeden einzeln zu verarbeiten.
+**Wie gehe ich mit mehreren Formen in einem Arbeitsblatt um?**  
+Iterieren Sie über die Sammlung von Formen mit `ws.getShapes().toArray()` jeden einzeln zu verarbeiten.
 
-2. **Kann ich auch andere Formen erkennen?**
-   - Ja, Aspose.Cells bietet Methoden wie `isChart()`, `isTextBox()`usw. zum Erkennen verschiedener Formtypen.
+**Kann ich auch andere Formen erkennen?**  
+Ja, Aspose.Cells bietet Methoden wie `isChart()`, `isTextBox()`usw. zum Erkennen verschiedener Formtypen.
 
-3. **Was ist, wenn meine Excel-Datei keine SmartArt-Formen enthält?**
-   - Die Methode gibt „false“ zurück, was bedeutet, dass in der untersuchten Formensammlung kein SmartArt vorhanden ist.
+**Was ist, wenn meine Excel-Datei keine SmartArt-Formen enthält?**  
+Die Methode gibt „false“ zurück, was bedeutet, dass in der untersuchten Formensammlung kein SmartArt vorhanden ist.
 
-4. **Wie kann ich Aspose.Cells in andere Java-Anwendungen integrieren?**
-   - Verwenden Sie die umfassende API von Aspose, um Excel-Vorgänge nahtlos in Ihrer Anwendung abzuwickeln.
+**Wie kann ich Aspose.Cells in andere Java-Anwendungen integrieren?**  
+Verwenden Sie die umfassende API von Aspose, um Excel-Vorgänge nahtlos in Ihrer Anwendung abzuwickeln.
 
-5. **Gibt es eine Größenbeschränkung für die Excel-Dateien, die ich verarbeiten kann?**
-   - Obwohl es keine explizite Dateigrößenbeschränkung gibt, kann die Verarbeitung großer Dateien zusätzliche Speicherverwaltungsstrategien erfordern.
+**Gibt es eine Größenbeschränkung für die Excel-Dateien, die ich verarbeiten kann?**  
+Obwohl es keine explizite Dateigrößenbeschränkung gibt, kann die Verarbeitung großer Dateien zusätzliche Speicherverwaltungsstrategien erfordern.
 
 ## Ressourcen
 

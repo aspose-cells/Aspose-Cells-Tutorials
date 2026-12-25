@@ -183,20 +183,21 @@ Bir sonraki adım olarak Aspose.Cells'in daha gelişmiş özelliklerini keşfetm
 **Harekete Geçin**:Bu teknikleri bugün projelerinizde uygulamaya çalışın!
 
 ## SSS Bölümü (H2)
-1. **Yüklü Aspose.Cells sürümünü nasıl kontrol edebilirim?**
-   - Kullanmak `CellsHelper.getVersion()` Mevcut kütüphane sürümünü görüntülemek için.
 
-2. **Bir çalışma kitabındaki tüm şekillerin kenar boşluklarını aynı anda ayarlayabilir miyim?**
-   - Evet, her çalışma sayfasını yineleyin ve döngüleri kullanarak şekillerine erişin.
+**Yüklü Aspose.Cells sürümünü nasıl kontrol edebilirim?**  
+Kullanmak `CellsHelper.getVersion()` Mevcut kütüphane sürümünü görüntülemek için.
 
-3. **Şekil kenar boşluklarını ayarlarken karşılaşılan yaygın sorunlar nelerdir?**
-   - Yolların doğru olduğundan ve çalışma kitabının düzgün bir şekilde yüklendiğinden emin olun; böylece hatalardan kaçınabilirsiniz `FileNotFoundException`.
+**Bir çalışma kitabındaki tüm şekillerin kenar boşluklarını aynı anda ayarlayabilir miyim?**  
+Evet, her çalışma sayfasını yineleyin ve döngüleri kullanarak şekillerine erişin.
 
-4. **Bu işlemi birden fazla dosya için otomatikleştirmek mümkün müdür?**
-   - Kesinlikle, Excel dosyalarının dizinleri arasında yineleme yapmak için Java'nın dosya G/Ç yeteneklerini kullanın.
+**Şekil kenar boşluklarını ayarlarken karşılaşılan yaygın sorunlar nelerdir?**  
+Yolların doğru olduğundan ve çalışma kitabının düzgün bir şekilde yüklendiğinden emin olun; böylece hatalardan kaçınabilirsiniz `FileNotFoundException`.
 
-5. **Aspose.Cells gelişimine nasıl katkıda bulunabilirim veya yardım alabilirim?**
-   - Toplulukla etkileşim kurun [destek forumu](https://forum.aspose.com/c/cells/9) yardım ve katkılarınız için.
+**Bu işlemi birden fazla dosya için otomatikleştirmek mümkün müdür?**  
+Kesinlikle, Excel dosyalarının dizinleri arasında yineleme yapmak için Java'nın dosya G/Ç yeteneklerini kullanın.
+
+**Aspose.Cells gelişimine nasıl katkıda bulunabilirim veya yardım alabilirim?**  
+Toplulukla etkileşim kurun [destek forumu](https://forum.aspose.com/c/cells/9) yardım ve katkılarınız için.
 
 ## Kaynaklar
 - **Belgeleme**: Ayrıntılı kılavuzları keşfedin [Aspose.Cells Java Belgeleri](https://reference.aspose.com/cells/java/)

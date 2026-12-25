@@ -158,20 +158,20 @@ import com.aspose.cells.*;
 
 ## 常见问题解答部分
 
-1. **如何更新 Aspose.Cells for Java？**
-   - 通过更改构建工具配置中的版本号并重新导入依赖项进行更新。
+**如何更新 Aspose.Cells for Java？**  
+通过更改构建工具配置中的版本号并重新导入依赖项进行更新。
 
-2. **我可以将多个 Excel 表转换为一个 PDF 吗？**
-   - 是的，配置 PDF 保存选项以将所有工作表合并为一个文档。
+**我可以将多个 Excel 表转换为一个 PDF 吗？**  
+是的，配置 PDF 保存选项以将所有工作表合并为一个文档。
 
-3. **处理大型 Excel 文件的最佳方法是什么？**
-   - 使用 Aspose.Cells 的内存优化功能并考虑以更小的块进行处理。
+**处理大型 Excel 文件的最佳方法是什么？**  
+使用 Aspose.Cells 的内存优化功能并考虑以更小的块进行处理。
 
-4. **转换的文件大小有限制吗？**
-   - 没有固有的限制，但文件非常大时性能可能会下降；相应地优化您的方法。
+**转换的文件大小有限制吗？**  
+没有固有的限制，但文件非常大时性能可能会下降；相应地优化您的方法。
 
-5. **如果遇到问题，如何获得支持？**
-   - 访问 [Aspose 的论坛](https://forum.aspose.com/c/cells/9) 或检查 [文档](https://reference.aspose.com/cells/java/) 以获得故障排除提示。
+**如果遇到问题，如何获得支持？**  
+访问 [Aspose 的论坛](https://forum.aspose.com/c/cells/9) 或检查 [文档](https://reference.aspose.com/cells/java/) 以获得故障排除提示。
 
 ## 资源
 

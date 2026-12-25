@@ -191,17 +191,17 @@ Sikeresen megtanultad, hogyan hozhatsz létre és formázhatsz kimutatástáblá
 
 ## GYIK szekció (H2)
 
-1. **Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells segítségével?**
-   - Nagy adathalmazok esetén érdemes kisebb darabokban feldolgozni a teljesítmény optimalizálása érdekében.
+**Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells segítségével?**  
+Nagy adathalmazok esetén érdemes kisebb darabokban feldolgozni a teljesítmény optimalizálása érdekében.
 
-2. **Használhatom az Aspose.Cells for .NET-et különböző platformokon?**
-   - Igen, támogatja a .NET Framework és a .NET Core alkalmazásokat különböző operációs rendszereken.
+**Használhatom az Aspose.Cells for .NET-et különböző platformokon?**  
+Igen, támogatja a .NET Framework és a .NET Core alkalmazásokat különböző operációs rendszereken.
 
-3. **Milyen licencelési lehetőségek vannak az Aspose.Cells-hez?**
-   - Választhat az ingyenes próbaverzió, ideiglenes licenc igénylése kiértékeléshez, vagy előfizetés vásárlása hosszú távú használatra.
+**Milyen licencelési lehetőségek vannak az Aspose.Cells-hez?**  
+Választhat az ingyenes próbaverzió, ideiglenes licenc igénylése kiértékeléshez, vagy előfizetés vásárlása hosszú távú használatra.
 
-4. **Hol találok további forrásokat és támogatást?**
-   - Felfedezés [Az Aspose hivatalos dokumentációja](https://docs.aspose.com/cells/net/) és csatlakozz a közösségi fórumhoz további segítségért.
+**Hol találok további forrásokat és támogatást?**  
+Felfedezés [Az Aspose hivatalos dokumentációja](https://docs.aspose.com/cells/net/) és csatlakozz a közösségi fórumhoz további segítségért.
 
 ## Kulcsszóajánlások
 - "Kiváló táblázatok létrehozása az Aspose.Cells segítségével"

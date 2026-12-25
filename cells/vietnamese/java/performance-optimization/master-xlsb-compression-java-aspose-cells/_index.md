@@ -164,20 +164,20 @@ Sẵn sàng để thử nó? Hãy đến [Tài liệu chính thức của Aspose
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi có thể sử dụng Aspose.Cells mà không cần giấy phép không?**
-   - Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí bao gồm đầy đủ chức năng trong 30 ngày.
+**Tôi có thể sử dụng Aspose.Cells mà không cần giấy phép không?**  
+Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí bao gồm đầy đủ chức năng trong 30 ngày.
 
-2. **Làm thế nào để xử lý các tập dữ liệu lớn một cách hiệu quả?**
-   - Hãy cân nhắc sử dụng xử lý hàng loạt và mức nén phù hợp để tối ưu hóa hiệu suất.
+**Làm thế nào để xử lý các tập dữ liệu lớn một cách hiệu quả?**  
+Hãy cân nhắc sử dụng xử lý hàng loạt và mức nén phù hợp để tối ưu hóa hiệu suất.
 
-3. **Aspose.Cells có tương thích với tất cả các phiên bản Java không?**
-   - Yêu cầu JDK 8 trở lên, đảm bảo khả năng tương thích trên các môi trường Java hiện đại.
+**Aspose.Cells có tương thích với tất cả các phiên bản Java không?**  
+Yêu cầu JDK 8 trở lên, đảm bảo khả năng tương thích trên các môi trường Java hiện đại.
 
-4. **Lợi ích của việc sử dụng nén LEVEL_9 là gì?**
-   - Giảm kích thước tệp tối đa, lý tưởng cho mục đích lưu trữ và lưu trữ lâu dài.
+**Lợi ích của việc sử dụng nén LEVEL_9 là gì?**  
+Giảm kích thước tệp tối đa, lý tưởng cho mục đích lưu trữ và lưu trữ lâu dài.
 
-5. **Tôi có thể tìm thêm tài nguyên về Aspose.Cells ở đâu?**
-   - Thăm nom [Tài liệu chính thức của Aspose](https://reference.aspose.com/cells/java/) và diễn đàn hỗ trợ để có hướng dẫn toàn diện và hỗ trợ cộng đồng.
+**Tôi có thể tìm thêm tài nguyên về Aspose.Cells ở đâu?**  
+Thăm nom [Tài liệu chính thức của Aspose](https://reference.aspose.com/cells/java/) và diễn đàn hỗ trợ để có hướng dẫn toàn diện và hỗ trợ cộng đồng.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/cells/java/)

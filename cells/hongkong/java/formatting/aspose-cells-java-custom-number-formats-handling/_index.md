@@ -171,16 +171,21 @@ Aspose.Cells 在各種實際場景中提供了靈活性：
 探索 Aspose.Cells 提供的更多功能，例如進階資料分析或圖表功能，以增強您的應用程式。
 
 ## 常見問題部分
-1. **什麼是 Aspose.Cells for Java？**
-   Aspose.Cells for Java 是一個功能強大的程式庫，旨在在 Java 應用程式中以程式設計方式管理 Excel 檔案。
-2. **我可以在沒有許可證的情況下使用 Aspose.Cells 嗎？**
-   是的，您可以透過從 [Aspose 網站](https://releases。aspose.com/cells/java/).
-3. **如何處理無效的自訂數字格式？**
-   實施異常處理 `setCustom` 方法呼叫來優雅地管理錯誤。
-4. **使用 Aspose.Cells 時有哪些常見問題？**
-   常見的挑戰包括管理大型資料集和確保有效的自訂格式；可以透過遵循效能最佳化的最佳實踐來緩解這些問題。
-5. **Aspose.Cells 是否與所有 Excel 版本相容？**
-   是的，它支援多種 Excel 文件格式和版本。
+
+**什麼是 Aspose.Cells for Java？**  
+Aspose.Cells for Java 是一個功能強大的程式庫，旨在在 Java 應用程式中以程式設計方式管理 Excel 檔案。
+
+**我可以在沒有許可證的情況下使用 Aspose.Cells 嗎？**  
+是的，您可以透過從 [Aspose 網站](https://releases。aspose.com/cells/java/).
+
+**如何處理無效的自訂數字格式？**  
+實施異常處理 `setCustom` 方法呼叫來優雅地管理錯誤。
+
+**使用 Aspose.Cells 時有哪些常見問題？**  
+常見的挑戰包括管理大型資料集和確保有效的自訂格式；可以透過遵循效能最佳化的最佳實踐來緩解這些問題。
+
+**Aspose.Cells 是否與所有 Excel 版本相容？**  
+是的，它支援多種 Excel 文件格式和版本。
 
 ## 資源
 - [Aspose.Cells文檔](https://reference.aspose.com/cells/java/)

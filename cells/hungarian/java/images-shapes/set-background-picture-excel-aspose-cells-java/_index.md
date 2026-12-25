@@ -136,16 +136,21 @@ Ebben az oktatóanyagban azt vizsgáltuk meg, hogyan állíthatunk be háttérk�
 **Következő lépések**Fedezzen fel további testreszabási lehetőségeket az Aspose.Cells segítségével, vagy próbálja meg integrálni ezt a funkciót a meglévő projektjeibe.
 
 ## GYIK szekció
-1. **Hogyan használhatom az Aspose.Cells-t nagy Excel fájlokhoz?**
-   - Optimalizálja a memóriahasználatot a következővel: `Workbook` objektumok hatékony kezelése és a képek méretének minimalizálása.
-2. **Beállíthatok háttérképet egyszerre több munkalapon?**
-   - Igen, haladj végig a munkalapgyűjteményen, és szükség szerint alkalmazz képeket.
-3. **Milyen formátumok támogatottak a háttérképek esetében?**
-   - Az olyan elterjedt képformátumok támogatottak, mint a PNG, JPEG és BMP.
-4. **Hogyan oldhatom meg a hibákat az Aspose.Cells Java-ban?**
-   - Ellenőrizze a naplókat, és győződjön meg arról, hogy a környezete megfelel az összes beállítási követelménynek.
-5. **Van-e korlátozás az Excel fájl méretére az Aspose.Cells használatakor?**
-   - Bár a teljesítmény romolhat nagyon nagy fájlok esetén, nincsenek szigorú korlátok; optimalizálj a jobb eredmények érdekében.
+
+**Hogyan használhatom az Aspose.Cells-t nagy Excel fájlokhoz?**  
+Optimalizálja a memóriahasználatot a következővel: `Workbook` objektumok hatékony kezelése és a képek méretének minimalizálása.
+
+**Beállíthatok háttérképet egyszerre több munkalapon?**  
+Igen, haladj végig a munkalapgyűjteményen, és szükség szerint alkalmazz képeket.
+
+**Milyen formátumok támogatottak a háttérképek esetében?**  
+Az olyan elterjedt képformátumok támogatottak, mint a PNG, JPEG és BMP.
+
+**Hogyan oldhatom meg a hibákat az Aspose.Cells Java-ban?**  
+Ellenőrizze a naplókat, és győződjön meg arról, hogy a környezete megfelel az összes beállítási követelménynek.
+
+**Van-e korlátozás az Excel fájl méretére az Aspose.Cells használatakor?**  
+Bár a teljesítmény romolhat nagyon nagy fájlok esetén, nincsenek szigorú korlátok; optimalizálj a jobb eredmények érdekében.
 
 ## Erőforrás
 - [Aspose.Cells Java dokumentáció](https://reference.aspose.com/cells/java/)

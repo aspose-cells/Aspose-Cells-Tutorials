@@ -162,20 +162,21 @@ Vous savez maintenant comment ajouter des étiquettes personnalisées aux points
 Essayez d’implémenter cette solution dans vos projets et expérimentez différents types et configurations de graphiques !
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Cells pour .NET ?**  
-   Il s'agit d'une bibliothèque qui permet aux développeurs de travailler avec des fichiers Excel par programmation, offrant des fonctionnalités telles que la lecture, l'écriture et la modification de feuilles de calcul.
 
-2. **Puis-je ajouter des étiquettes à tous les types de graphiques dans Aspose.Cells ?**  
-   Oui, vous pouvez personnaliser les étiquettes des points de données dans différents types de graphiques, notamment les graphiques à barres, à courbes, à secteurs et à nuages de points.
+**Qu'est-ce qu'Aspose.Cells pour .NET ?**  
+Il s'agit d'une bibliothèque qui permet aux développeurs de travailler avec des fichiers Excel par programmation, offrant des fonctionnalités telles que la lecture, l'écriture et la modification de feuilles de calcul.
 
-3. **Comment gérer de grands ensembles de données lors de l’ajout d’étiquettes personnalisées ?**  
-   Optimisez les performances en traitant les données efficacement et en utilisant les fonctionnalités d'Aspose.Cells conçues pour la gestion de fichiers volumineux.
+**Puis-je ajouter des étiquettes à tous les types de graphiques dans Aspose.Cells ?**  
+Oui, vous pouvez personnaliser les étiquettes des points de données dans différents types de graphiques, notamment les graphiques à barres, à courbes, à secteurs et à nuages de points.
 
-4. **Existe-t-il une limite au nombre d’étiquettes personnalisées que je peux ajouter ?**  
-   Il n'y a pas de limites explicites, mais vous devez tenir compte des contraintes de ligne et de cellule d'Excel lorsque vous traitez des ensembles de données volumineux.
+**Comment gérer de grands ensembles de données lors de l’ajout d’étiquettes personnalisées ?**  
+Optimisez les performances en traitant les données efficacement et en utilisant les fonctionnalités d'Aspose.Cells conçues pour la gestion de fichiers volumineux.
 
-5. **Puis-je modifier la mise en forme des étiquettes dans Aspose.Cells ?**  
-   Oui, Aspose.Cells fournit des options permettant de modifier les polices, les couleurs et les positions des étiquettes en fonction de vos besoins de style.
+**Existe-t-il une limite au nombre d’étiquettes personnalisées que je peux ajouter ?**  
+Il n'y a pas de limites explicites, mais vous devez tenir compte des contraintes de ligne et de cellule d'Excel lorsque vous traitez des ensembles de données volumineux.
+
+**Puis-je modifier la mise en forme des étiquettes dans Aspose.Cells ?**  
+Oui, Aspose.Cells fournit des options permettant de modifier les polices, les couleurs et les positions des étiquettes en fonction de vos besoins de style.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/cells/net/)

@@ -175,20 +175,20 @@ Sonraki adımlar arasında Aspose.Cells'in diğer özelliklerini keşfetmek veya
 
 ## SSS Bölümü
 
-1. **Aspose.Cells Nedir?**
-   - Aspose.Cells, geliştiricilerin Java da dahil olmak üzere çeşitli programlama dillerinde Excel dosyalarıyla programlı bir şekilde çalışmasına olanak tanıyan bir kütüphanedir.
-   
-2. **Java için Aspose.Cells'i nasıl yüklerim?**
-   - Yukarıda gösterildiği gibi Maven veya Gradle bağımlılık yönetim araçlarını kullanın.
+**Aspose.Cells Nedir?**  
+Aspose.Cells, geliştiricilerin Java da dahil olmak üzere çeşitli programlama dillerinde Excel dosyalarıyla programlı bir şekilde çalışmasına olanak tanıyan bir kütüphanedir.
 
-3. **Bu çözümü ticari uygulamalarda kullanabilir miyim?**
-   - Evet, ancak değerlendirme sınırlamalarından kaçınmak için Aspose'dan geçerli bir lisansa ihtiyacınız olacak.
+**Java için Aspose.Cells'i nasıl yüklerim?**  
+Yukarıda gösterildiği gibi Maven veya Gradle bağımlılık yönetim araçlarını kullanın.
 
-4. **Ölçeklenebilir sütun genişlikleri neden önemlidir?**
-   - HTML dışa aktarımlarınızın farklı ekran boyutlarına ve çözünürlüklere iyi uyum sağlamasını sağlarlar.
+**Bu çözümü ticari uygulamalarda kullanabilir miyim?**  
+Evet, ancak değerlendirme sınırlamalarından kaçınmak için Aspose'dan geçerli bir lisansa ihtiyacınız olacak.
 
-5. **Aspose.Cells Excel dışında hangi formatları işleyebilir?**
-   - Excel dosyalarının (XLS, XLSX) yanı sıra CSV, PDF ve daha fazlasını destekler.
+**Ölçeklenebilir sütun genişlikleri neden önemlidir?**  
+HTML dışa aktarımlarınızın farklı ekran boyutlarına ve çözünürlüklere iyi uyum sağlamasını sağlarlar.
+
+**Aspose.Cells Excel dışında hangi formatları işleyebilir?**  
+Excel dosyalarının (XLS, XLSX) yanı sıra CSV, PDF ve daha fazlasını destekler.
 
 Daha fazla araştırma ve belge için şu adresi ziyaret edin: [Java için Aspose.Cells Belgeleri](https://reference.aspose.com/cells/java/).
 

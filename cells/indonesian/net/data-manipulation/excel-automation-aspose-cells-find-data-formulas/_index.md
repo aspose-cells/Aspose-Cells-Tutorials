@@ -143,16 +143,21 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara memanfaatkan Aspose.Ce
 Cobalah menerapkan teknik ini hari ini dan rasakan sendiri kekuatan pemrosesan Excel otomatis!
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells .NET-hez?**
-   - Pustaka canggih yang memungkinkan Anda bekerja dengan berkas Excel secara terprogram dalam lingkungan .NET.
-2. **Hogyan telepíthetem az Aspose.Cells for .NET-et?**
-   - Gunakan .NET CLI atau NuGet Package Manager seperti yang dijelaskan di atas.
-3. **Bisakah saya menemukan rumus menggunakan Aspose.Cells?**
-   - Ya, Anda dapat mengonfigurasi opsi pencarian untuk menemukan rumus tertentu dalam file Excel Anda.
-4. **Apa saja masalah kinerja umum dengan kumpulan data besar?**
-   - Pencarian melalui rentang yang luas dan manajemen memori yang tidak efisien dapat memperlambat waktu pemrosesan.
-5. **Hogyan vásárolhatok licencet az Aspose.Cells-hez?**
-   - Látogassa meg a [Aspose vásárlás](https://purchase.aspose.com/buy) halaman untuk mempelajari lebih lanjut tentang pilihan lisensi.
+
+**Mi az Aspose.Cells .NET-hez?**  
+Pustaka canggih yang memungkinkan Anda bekerja dengan berkas Excel secara terprogram dalam lingkungan .NET.
+
+**Hogyan telepíthetem az Aspose.Cells for .NET-et?**  
+Gunakan .NET CLI atau NuGet Package Manager seperti yang dijelaskan di atas.
+
+**Bisakah saya menemukan rumus menggunakan Aspose.Cells?**  
+Ya, Anda dapat mengonfigurasi opsi pencarian untuk menemukan rumus tertentu dalam file Excel Anda.
+
+**Apa saja masalah kinerja umum dengan kumpulan data besar?**  
+Pencarian melalui rentang yang luas dan manajemen memori yang tidak efisien dapat memperlambat waktu pemrosesan.
+
+**Hogyan vásárolhatok licencet az Aspose.Cells-hez?**  
+Látogassa meg a [Aspose vásárlás](https://purchase.aspose.com/buy) halaman untuk mempelajari lebih lanjut tentang pilihan lisensi.
 
 ## Erőforrás
 - **Dokumentáció:** Jelajahi panduan terperinci di [Aspose dokumentáció](https://reference.aspose.com/cells/net/).

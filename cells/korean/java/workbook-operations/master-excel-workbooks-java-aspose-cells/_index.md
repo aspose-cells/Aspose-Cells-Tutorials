@@ -164,20 +164,20 @@ Java에서 Aspose.Cells를 사용할 때 성능을 최적화하기 위해 다음
 
 ## FAQ 섹션
 
-1. **Aspose.Cells for Java는 무엇에 사용되나요?**  
-   Java 애플리케이션에서 Excel 스프레드시트를 프로그래밍 방식으로 조작할 수 있는 강력한 라이브러리입니다.
+**Aspose.Cells for Java는 무엇에 사용되나요?**  
+Java 애플리케이션에서 Excel 스프레드시트를 프로그래밍 방식으로 조작할 수 있는 강력한 라이브러리입니다.
 
-2. **Aspose.Cells에 대한 임시 라이선스를 얻으려면 어떻게 해야 하나요?**  
-   방문하세요 [Aspose 웹사이트](https://purchase.aspose.com/temporary-license/) 그리고 지시에 따라 임시 면허를 요청하세요.
+**Aspose.Cells에 대한 임시 라이선스를 얻으려면 어떻게 해야 하나요?**  
+방문하세요 [Aspose 웹사이트](https://purchase.aspose.com/temporary-license/) 그리고 지시에 따라 임시 면허를 요청하세요.
 
-3. **Aspose.Cells는 대용량 Excel 파일을 효율적으로 처리할 수 있나요?**  
-   네, 최적화된 성능으로 대규모 데이터 세트를 관리하도록 설계되었습니다.
+**Aspose.Cells는 대용량 Excel 파일을 효율적으로 처리할 수 있나요?**  
+네, 최적화된 성능으로 대규모 데이터 세트를 관리하도록 설계되었습니다.
 
-4. **Aspose.Cells for Java 25.3과 호환되는 Java 버전은 무엇입니까?**  
-   호환성과 최적의 성능을 위해 Java 8 이상을 권장합니다.
+**Aspose.Cells for Java 25.3과 호환되는 Java 버전은 무엇입니까?**  
+호환성과 최적의 성능을 위해 Java 8 이상을 권장합니다.
 
-5. **Java에서 Aspose.Cells를 사용하는 더 많은 예제는 어디에서 볼 수 있나요?**  
-   그만큼 [Aspose 문서](https://reference.aspose.com/cells/java/) 포괄적인 가이드와 코드 샘플을 제공합니다.
+**Java에서 Aspose.Cells를 사용하는 더 많은 예제는 어디에서 볼 수 있나요?**  
+그만큼 [Aspose 문서](https://reference.aspose.com/cells/java/) 포괄적인 가이드와 코드 샘플을 제공합니다.
 
 ## 자원
 

@@ -131,16 +131,21 @@ Poznaj dodatkowe funkcje pakietu Aspose.Cells, takie jak sprawdzanie poprawnośc
 Spróbuj wdrożyć te rozwiązania w swoim kolejnym projekcie i zobacz, jak mogą usprawnić Twoje procesy raportowania!
 
 ## Sekcja FAQ
-1. **Jak zmienić język dla sum?**
-   - Rozszerzyć `GlobalizationSettings` i nadpisać metody takie jak `getTotalName`.
-2. **Do czego służy Aspose.Cells?**
-   - To potężna biblioteka do zarządzania plikami Excel w Java, oferująca funkcje takie jak czytanie, pisanie i dostosowywanie arkuszy kalkulacyjnych.
-3. **Czy mogę używać Aspose.Cells z innymi językami JVM?**
-   - Tak, można go zintegrować z projektami wykorzystującymi Kotlin lub Scala.
-4. **Jakie są korzyści ze stosowania Aspose.Cells zamiast Apache POI?**
-   - Aspose.Cells oferuje zaawansowane funkcje, takie jak lepsza wydajność i szerszy zestaw funkcjonalności do skomplikowanych operacji w programie Excel.
-5. **Jak rozwiązywać problemy z Aspose.Cells?**
-   - Sprawdź konfigurację licencji, upewnij się, że używasz prawidłowej wersji i skonsultuj się z [Forum Aspose](https://forum.aspose.com/c/cells/9) o wsparcie.
+
+**Jak zmienić język dla sum?**  
+Rozszerzyć `GlobalizationSettings` i nadpisać metody takie jak `getTotalName`.
+
+**Do czego służy Aspose.Cells?**  
+To potężna biblioteka do zarządzania plikami Excel w Java, oferująca funkcje takie jak czytanie, pisanie i dostosowywanie arkuszy kalkulacyjnych.
+
+**Czy mogę używać Aspose.Cells z innymi językami JVM?**  
+Tak, można go zintegrować z projektami wykorzystującymi Kotlin lub Scala.
+
+**Jakie są korzyści ze stosowania Aspose.Cells zamiast Apache POI?**  
+Aspose.Cells oferuje zaawansowane funkcje, takie jak lepsza wydajność i szerszy zestaw funkcjonalności do skomplikowanych operacji w programie Excel.
+
+**Jak rozwiązywać problemy z Aspose.Cells?**  
+Sprawdź konfigurację licencji, upewnij się, że używasz prawidłowej wersji i skonsultuj się z [Forum Aspose](https://forum.aspose.com/c/cells/9) o wsparcie.
 
 ## Zasoby
 - **Dokumentacja**: https://reference.aspose.com/cells/java/

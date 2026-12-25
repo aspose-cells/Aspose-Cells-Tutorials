@@ -166,16 +166,21 @@ Neste tutorial, você aprendeu a conectar um banco de dados Microsoft Access usa
 Pronto para aprimorar suas capacidades de processamento de dados? Implemente as etapas descritas acima hoje mesmo!
 
 ## Seção de perguntas frequentes
-1. **Como lidar com grandes conjuntos de dados ao importar do Access para o Excel usando Java?**
-   - Otimize as consultas SQL e considere o processamento em lotes para melhor desempenho.
-2. **O Aspose.Cells pode funcionar com outros tipos de banco de dados além do MS Access?**
-   - Sim, ele suporta vários bancos de dados por meio de conexões JDBC.
-3. **É necessária uma licença comercial para uso em produção do Aspose.Cells?**
-   - Uma licença comercial é recomendada para ambientes de produção para remover limitações.
-4. **Quais são os benefícios de usar Aspose.Cells em vez de bibliotecas nativas do Excel em Java?**
-   - O Aspose.Cells oferece recursos avançados, melhor desempenho e compatibilidade entre plataformas.
-5. **Como posso solucionar problemas de conexão com o UCanAccess?**
-   - Certifique-se de que o driver JDBC esteja configurado corretamente e que o caminho do banco de dados esteja correto.
+
+**Como lidar com grandes conjuntos de dados ao importar do Access para o Excel usando Java?**  
+Otimize as consultas SQL e considere o processamento em lotes para melhor desempenho.
+
+**O Aspose.Cells pode funcionar com outros tipos de banco de dados além do MS Access?**  
+Sim, ele suporta vários bancos de dados por meio de conexões JDBC.
+
+**É necessária uma licença comercial para uso em produção do Aspose.Cells?**  
+Uma licença comercial é recomendada para ambientes de produção para remover limitações.
+
+**Quais são os benefícios de usar Aspose.Cells em vez de bibliotecas nativas do Excel em Java?**  
+O Aspose.Cells oferece recursos avançados, melhor desempenho e compatibilidade entre plataformas.
+
+**Como posso solucionar problemas de conexão com o UCanAccess?**  
+Certifique-se de que o driver JDBC esteja configurado corretamente e que o caminho do banco de dados esteja correto.
 
 ## Recursos
 - [Documentação do Aspose.Cells para Java](https://reference.aspose.com/cells/java/)

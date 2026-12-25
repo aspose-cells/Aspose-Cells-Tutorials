@@ -153,16 +153,21 @@ Bu eğitimde, Aspose.Cells for Java'yı kullanarak bir Excel çalışma sayfası
 - Karmaşık veri kümelerini işleyebilmek için bu işlemleri daha büyük uygulamalara entegre edin.
 
 ## SSS Bölümü
-1. **Maven/Gradle olmayan bir proje için Aspose.Cells'i nasıl kurarım?**
-   - JAR dosyasını şuradan indirin: [Aspose'un indirme sayfası](https://releases.aspose.com/cells/java/) ve bunu sınıf yolunuza ekleyin.
-2. **Aspose.Cells ile belirli koşullara bağlı olarak satırları silebilir miyim?**
-   - Evet, satırları programlı olarak silmeden önce koşulları kontrol etmek için hücreler arasında yineleme yapın.
-3. **Aynı anda silebileceğim satır sayısında bir sınır var mı?**
-   - Pratik sınırlar makinenizin kaynaklarına bağlıdır; Aspose.Cells, uygun bellek yönetimiyle büyük veri kümelerini verimli bir şekilde işler.
-4. **Aspose.Cells kullanarak birden fazla sayfadan oluşan Excel dosyalarını nasıl işlerim?**
-   - Yukarıda gösterilen yöntemlere benzer şekilde, her sayfaya indeks veya isimle erişin ve gerektiği gibi işlemler gerçekleştirin.
-5. **Excel dosyalarındaki satırları program aracılığıyla silerken karşılaşılan yaygın sorunlar nelerdir?**
-   - Büyük ölçekli işlemler sırasında karşılaşılan sorunlar arasında hatalı satır dizinleri, dosya erişim izinleri ve bellek kısıtlamaları yer alıyor.
+
+**Maven/Gradle olmayan bir proje için Aspose.Cells'i nasıl kurarım?**  
+JAR dosyasını şuradan indirin: [Aspose'un indirme sayfası](https://releases.aspose.com/cells/java/) ve bunu sınıf yolunuza ekleyin.
+
+**Aspose.Cells ile belirli koşullara bağlı olarak satırları silebilir miyim?**  
+Evet, satırları programlı olarak silmeden önce koşulları kontrol etmek için hücreler arasında yineleme yapın.
+
+**Aynı anda silebileceğim satır sayısında bir sınır var mı?**  
+Pratik sınırlar makinenizin kaynaklarına bağlıdır; Aspose.Cells, uygun bellek yönetimiyle büyük veri kümelerini verimli bir şekilde işler.
+
+**Aspose.Cells kullanarak birden fazla sayfadan oluşan Excel dosyalarını nasıl işlerim?**  
+Yukarıda gösterilen yöntemlere benzer şekilde, her sayfaya indeks veya isimle erişin ve gerektiği gibi işlemler gerçekleştirin.
+
+**Excel dosyalarındaki satırları program aracılığıyla silerken karşılaşılan yaygın sorunlar nelerdir?**  
+Büyük ölçekli işlemler sırasında karşılaşılan sorunlar arasında hatalı satır dizinleri, dosya erişim izinleri ve bellek kısıtlamaları yer alıyor.
 
 ## Kaynaklar
 - [Java için Aspose.Cells Belgeleri](https://reference.aspose.com/cells/java/)

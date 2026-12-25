@@ -144,20 +144,20 @@ Gotowy, aby to wypróbować? Wdróż to rozwiązanie w swoich projektach już dz
 
 ## Sekcja FAQ
 
-1. **Do czego służy Aspose.Cells for Java?**
-   - Jest to biblioteka do przetwarzania plików Excel, oferująca takie funkcje, jak ich odczytywanie, zapisywanie i konwertowanie do różnych formatów, w tym HTML.
+**Do czego służy Aspose.Cells for Java?**  
+Jest to biblioteka do przetwarzania plików Excel, oferująca takie funkcje, jak ich odczytywanie, zapisywanie i konwertowanie do różnych formatów, w tym HTML.
 
-2. **Czy mogę przekonwertować wiele arkuszy kalkulacyjnych jednocześnie?**
-   - Tak, konfigurując HtmlSaveOptions, możesz zarządzać sposobem eksportowania każdego arkusza do formatu HTML.
+**Czy mogę przekonwertować wiele arkuszy kalkulacyjnych jednocześnie?**  
+Tak, konfigurując HtmlSaveOptions, możesz zarządzać sposobem eksportowania każdego arkusza do formatu HTML.
 
-3. **Jak wydajnie obsługiwać duże pliki Excela?**
-   - Wykorzystuj strategie zarządzania pamięcią i rozważ przesyłanie strumieniowe danych w przypadku pracy z dużymi zbiorami danych.
+**Jak wydajnie obsługiwać duże pliki Excela?**  
+Wykorzystuj strategie zarządzania pamięcią i rozważ przesyłanie strumieniowe danych w przypadku pracy z dużymi zbiorami danych.
 
-4. **Co się stanie, jeśli proces konwersji się nie powiedzie?**
-   - Upewnij się, że wszystkie ścieżki plików są poprawne i sprawdź, czy uprawnienia są wystarczające. Przejrzyj dzienniki błędów pod kątem konkretnych problemów.
+**Co się stanie, jeśli proces konwersji się nie powiedzie?**  
+Upewnij się, że wszystkie ścieżki plików są poprawne i sprawdź, czy uprawnienia są wystarczające. Przejrzyj dzienniki błędów pod kątem konkretnych problemów.
 
-5. **Czy istnieje sposób na stylizowanie wyjścia HTML?**
-   - Tak, użyj CSS w plikach HTML lub zmodyfikuj HtmlSaveOptions, aby uzyskać większą kontrolę nad wyglądem.
+**Czy istnieje sposób na stylizowanie wyjścia HTML?**  
+Tak, użyj CSS w plikach HTML lub zmodyfikuj HtmlSaveOptions, aby uzyskać większą kontrolę nad wyglądem.
 
 ## Zasoby
 

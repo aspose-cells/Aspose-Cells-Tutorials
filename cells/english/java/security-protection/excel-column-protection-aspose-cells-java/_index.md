@@ -201,20 +201,20 @@ By mastering Aspose.Cells for Java, you've learned how to unlock and lock column
 
 ## FAQ Section
 
-1. **What is the maximum number of columns I can unlock?**
-   - You can unlock up to 256 columns using a loop from 0 to 255.
+**What is the maximum number of columns I can unlock?**  
+You can unlock up to 256 columns using a loop from 0 to 255.
 
-2. **How do I apply styles to multiple worksheets at once?**
-   - Loop through each worksheet in your workbook and apply the desired styles individually.
+**How do I apply styles to multiple worksheets at once?**  
+Loop through each worksheet in your workbook and apply the desired styles individually.
 
-3. **Can Aspose.Cells protect both rows and columns simultaneously?**
-   - Yes, you can set protection on both dimensions using appropriate methods for rows and columns.
+**Can Aspose.Cells protect both rows and columns simultaneously?**  
+Yes, you can set protection on both dimensions using appropriate methods for rows and columns.
 
-4. **What are some common pitfalls when protecting worksheets?**
-   - Ensure that password protection is not disabled if you wish to restrict access further.
+**What are some common pitfalls when protecting worksheets?**  
+Ensure that password protection is not disabled if you wish to restrict access further.
 
-5. **How does Aspose.Cells handle large Excel files in Java applications?**
-   - It efficiently manages memory, but consider optimizing your code to reduce processing time on very large datasets.
+**How does Aspose.Cells handle large Excel files in Java applications?**  
+It efficiently manages memory, but consider optimizing your code to reduce processing time on very large datasets.
 
 ## Resources
 - [Aspose.Cells Documentation](https://reference.aspose.com/cells/java/)

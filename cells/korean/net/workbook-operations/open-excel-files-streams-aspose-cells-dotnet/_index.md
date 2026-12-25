@@ -113,16 +113,20 @@ using (FileStream fstream = new FileStream(dataDir + "Book2.xls", FileMode.Open)
 
 ## FAQ 섹션
 
-1. **대용량 Excel 파일을 효율적으로 처리하려면 어떻게 해야 하나요?**
-   - 대용량 파일을 처리하는 동안 스트림을 사용하여 메모리 사용량을 효과적으로 관리합니다.
-2. **Aspose.Cells를 상업용 프로젝트에 사용할 수 있나요?**
-   - 네, 하지만 상업용 애플리케이션에서 모든 기능을 사용하려면 라이선스를 구매해야 합니다.
-3. **Aspose.Cells에서 스트림을 사용하면 어떤 이점이 있나요?**
-   - 스트림을 사용하면 전체 콘텐츠를 한 번에 메모리에 로드하지 않고도 효율적으로 파일을 처리할 수 있습니다.
-4. **.NET Core에서 Aspose.Cells를 사용하려면 특별한 구성이 필요합니까?**
-   - 호환성을 보장하지만 일반적으로 Aspose.Cells는 .NET Framework와 .NET Core 환경에서 원활하게 작동합니다.
-5. **Aspose.Cells를 사용한 더 많은 예는 어디에서 볼 수 있나요?**
-   - 방문하세요 [Aspose 문서](https://reference.aspose.com/cells/net/) 포괄적인 가이드와 코드 샘플을 확인하세요.
+**대용량 Excel 파일을 효율적으로 처리하려면 어떻게 해야 하나요?**  
+대용량 파일을 처리하는 동안 스트림을 사용하여 메모리 사용량을 효과적으로 관리합니다.
+
+**Aspose.Cells를 상업용 프로젝트에 사용할 수 있나요?**  
+네, 하지만 상업용 애플리케이션에서 모든 기능을 사용하려면 라이선스를 구매해야 합니다.
+
+**Aspose.Cells에서 스트림을 사용하면 어떤 이점이 있나요?**  
+스트림을 사용하면 전체 콘텐츠를 한 번에 메모리에 로드하지 않고도 효율적으로 파일을 처리할 수 있습니다.
+
+**.NET Core에서 Aspose.Cells를 사용하려면 특별한 구성이 필요합니까?**  
+호환성을 보장하지만 일반적으로 Aspose.Cells는 .NET Framework와 .NET Core 환경에서 원활하게 작동합니다.
+
+**Aspose.Cells를 사용한 더 많은 예는 어디에서 볼 수 있나요?**  
+방문하세요 [Aspose 문서](https://reference.aspose.com/cells/net/) 포괄적인 가이드와 코드 샘플을 확인하세요.
 
 ## 자원
 - [선적 서류 비치](https://reference.aspose.com/cells/net/)

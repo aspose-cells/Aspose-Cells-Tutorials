@@ -151,20 +151,21 @@ In questo tutorial, abbiamo esplorato come utilizzare Aspose.Cells in Java per i
 **Prossimi passi**Prova a implementare queste funzionalità in un progetto reale o sperimenta le opzioni di stile aggiuntive disponibili in Aspose.Cells.
 
 ## Sezione FAQ
-1. **Qual è l'utilizzo principale di Aspose.Cells per Java?**
-   - Viene utilizzato per creare, modificare e formattare file Excel a livello di programmazione.
 
-2. **Posso applicare stili a interi fogli di lavoro?**
-   - Sì, puoi applicare stili a intervalli specifici o a fogli interi.
+**Qual è l'utilizzo principale di Aspose.Cells per Java?**  
+Viene utilizzato per creare, modificare e formattare file Excel a livello di programmazione.
 
-3. **Come posso gestire set di dati di grandi dimensioni con Aspose.Cells?**
-   - Ottimizza gestendo i dati in blocchi e utilizzando pratiche efficienti di gestione della memoria.
+**Posso applicare stili a interi fogli di lavoro?**  
+Sì, puoi applicare stili a intervalli specifici o a fogli interi.
 
-4. **È possibile esportare file Excel formattati in altri formati?**
-   - Aspose.Cells supporta l'esportazione in vari formati di file come PDF, CSV, ecc.
+**Come posso gestire set di dati di grandi dimensioni con Aspose.Cells?**  
+Ottimizza gestendo i dati in blocchi e utilizzando pratiche efficienti di gestione della memoria.
 
-5. **Quali sono alcuni problemi comuni durante lo styling delle celle?**
-   - Assicurarsi che gli stili siano configurati correttamente con proprietà valide e che i bordi/stili non si sovrappongano in modo imprevisto.
+**È possibile esportare file Excel formattati in altri formati?**  
+Aspose.Cells supporta l'esportazione in vari formati di file come PDF, CSV, ecc.
+
+**Quali sono alcuni problemi comuni durante lo styling delle celle?**  
+Assicurarsi che gli stili siano configurati correttamente con proprietà valide e che i bordi/stili non si sovrappongano in modo imprevisto.
 
 ## Risorse
 - **Documentazione**: [Riferimento Java per Aspose.Cells](https://reference.aspose.com/cells/java/)

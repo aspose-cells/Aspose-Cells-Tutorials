@@ -146,16 +146,21 @@ In diesem Tutorial haben wir gezeigt, wie Sie mit Aspose.Cells für .NET Seitenr
 Probieren Sie es doch einfach mal aus! Implementieren Sie diese Lösungen noch heute in Ihren eigenen Anwendungen!
 
 ## FAQ-Bereich
-1. **Kann ich Aspose.Cells mit .NET Core verwenden?**
-   - Ja, Aspose.Cells unterstützt sowohl .NET Framework- als auch .NET Core-Anwendungen.
-2. **Wie gehe ich mit Ausnahmen beim Festlegen von Seitenrändern um?**
-   - Umfassen Sie Ihren Code in Try-Catch-Blöcken, um potenzielle Fehler elegant zu bewältigen.
-3. **Ist es möglich, für Ränder andere benutzerdefinierte Einheiten als Zoll festzulegen?**
-   - Ja, Aspose.Cells unterstützt verschiedene Maßeinheiten. Weitere Einzelheiten finden Sie in der Dokumentation.
-4. **Was soll ich tun, wenn sich das Layout meines Dokuments nach dem Festlegen der Ränder unerwartet ändert?**
-   - Überprüfen Sie, ob alle Randeinstellungen richtig angewendet wurden, und suchen Sie nach widersprüchlichen Stilen oder Formaten.
-5. **Wie kann ich die Excel-Berichterstellung mit Aspose.Cells automatisieren?**
-   - Verwenden Sie die API von Aspose.Cells, um Excel-Dateien basierend auf Ihren Datenanforderungen programmgesteuert zu erstellen, zu ändern und zu speichern.
+
+**Kann ich Aspose.Cells mit .NET Core verwenden?**  
+Ja, Aspose.Cells unterstützt sowohl .NET Framework- als auch .NET Core-Anwendungen.
+
+**Wie gehe ich mit Ausnahmen beim Festlegen von Seitenrändern um?**  
+Umfassen Sie Ihren Code in Try-Catch-Blöcken, um potenzielle Fehler elegant zu bewältigen.
+
+**Ist es möglich, für Ränder andere benutzerdefinierte Einheiten als Zoll festzulegen?**  
+Ja, Aspose.Cells unterstützt verschiedene Maßeinheiten. Weitere Einzelheiten finden Sie in der Dokumentation.
+
+**Was soll ich tun, wenn sich das Layout meines Dokuments nach dem Festlegen der Ränder unerwartet ändert?**  
+Überprüfen Sie, ob alle Randeinstellungen richtig angewendet wurden, und suchen Sie nach widersprüchlichen Stilen oder Formaten.
+
+**Wie kann ich die Excel-Berichterstellung mit Aspose.Cells automatisieren?**  
+Verwenden Sie die API von Aspose.Cells, um Excel-Dateien basierend auf Ihren Datenanforderungen programmgesteuert zu erstellen, zu ändern und zu speichern.
 
 ## Ressourcen
 - [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/)

@@ -227,5 +227,5 @@ Explorez d'autres fonctionnalités d'Aspose.Cells en consultant le [documentatio
 
 ## Section FAQ
 
-1. **Comment gérer des fichiers Excel volumineux ?**
-   - Utilisez le traitement par lots et les méthodes asynchrones pour gérer efficacement de grands ensembles de données.
+**Comment gérer des fichiers Excel volumineux ?**  
+Utilisez le traitement par lots et les méthodes asynchrones pour gérer efficacement de grands ensembles de données.

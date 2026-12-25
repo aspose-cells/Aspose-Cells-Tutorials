@@ -158,16 +158,21 @@ Nauczyłeś się, jak ustawić domyślną czcionkę podczas konwersji plików Ex
 **Następne kroki**: Spróbuj wdrożyć to rozwiązanie w swoich projektach i dostosuj je do swoich konkretnych potrzeb.
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.Cells dla .NET?**
-   - Biblioteka umożliwiająca manipulowanie plikami Excel i konwersję ich w aplikacjach .NET.
-2. **Jak zainstalować Aspose.Cells?**
-   - Użyj Menedżera pakietów NuGet lub interfejsu wiersza poleceń .NET, jak pokazano powyżej.
-3. **Czy mogę używać tej funkcji w starszych wersjach platformy .NET?**
-   - Aby zapewnić zgodność, sprawdź wymagania systemowe biblioteki.
-4. **Co zrobić, jeśli moja domyślna czcionka nie jest obsługiwana we wszystkich systemach?**
-   - Zostanie użyta określona czcionka domyślna, co zapewni spójność na różnych platformach.
-5. **Gdzie mogę znaleźć więcej materiałów i pomocy dla Aspose.Cells?**
-   - Odnieś się do [Dokumentacja Aspose](https://reference.aspose.com/cells/net/) lub [Forum wsparcia](https://forum.aspose.com/c/cells/9).
+
+**Czym jest Aspose.Cells dla .NET?**  
+Biblioteka umożliwiająca manipulowanie plikami Excel i konwersję ich w aplikacjach .NET.
+
+**Jak zainstalować Aspose.Cells?**  
+Użyj Menedżera pakietów NuGet lub interfejsu wiersza poleceń .NET, jak pokazano powyżej.
+
+**Czy mogę używać tej funkcji w starszych wersjach platformy .NET?**  
+Aby zapewnić zgodność, sprawdź wymagania systemowe biblioteki.
+
+**Co zrobić, jeśli moja domyślna czcionka nie jest obsługiwana we wszystkich systemach?**  
+Zostanie użyta określona czcionka domyślna, co zapewni spójność na różnych platformach.
+
+**Gdzie mogę znaleźć więcej materiałów i pomocy dla Aspose.Cells?**  
+Odnieś się do [Dokumentacja Aspose](https://reference.aspose.com/cells/net/) lub [Forum wsparcia](https://forum.aspose.com/c/cells/9).
 
 ## Zasoby
 - **Dokumentacja**: [Aspose.Cells .NET Dokumentacja](https://reference.aspose.com/cells/net/)

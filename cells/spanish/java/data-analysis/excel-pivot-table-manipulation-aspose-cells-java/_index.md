@@ -189,15 +189,19 @@ En este tutorial, aprendiste a usar Aspose.Cells para Java para cargar libros, a
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo cargo un archivo Excel sin especificar su ruta?**
-   - Utilice transmisiones o URL en lugar de rutas de archivos directas.
-2. **¿Puede Aspose.Cells manejar archivos Excel muy grandes de manera eficiente?**
-   - Sí, está optimizado para el rendimiento con grandes conjuntos de datos, pero tenga en cuenta las mejores prácticas de administración de memoria.
-3. **¿Cuáles son los errores más comunes al configurar tablas dinámicas?**
-   - Asegúrese de que los índices de campo coincidan con su estructura de datos y evite configurar opciones conflictivas (por ejemplo, ordenar y filtrar en el mismo campo).
-4. **¿Cómo resuelvo errores de licencia en Aspose.Cells?**
-   - Verifique nuevamente la ruta a su archivo de licencia o comuníquese con el soporte de Aspose para obtener ayuda.
-5. **¿Puedo usar Aspose.Cells con otros marcos de Java como Spring Boot?**
-   - ¡Por supuesto! Se integra perfectamente con diversos entornos y frameworks Java.
+**¿Cómo cargo un archivo Excel sin especificar su ruta?**  
+Utilice transmisiones o URL en lugar de rutas de archivos directas.
+
+**¿Puede Aspose.Cells manejar archivos Excel muy grandes de manera eficiente?**  
+Sí, está optimizado para el rendimiento con grandes conjuntos de datos, pero tenga en cuenta las mejores prácticas de administración de memoria.
+
+**¿Cuáles son los errores más comunes al configurar tablas dinámicas?**  
+Asegúrese de que los índices de campo coincidan con su estructura de datos y evite configurar opciones conflictivas (por ejemplo, ordenar y filtrar en el mismo campo).
+
+**¿Cómo resuelvo errores de licencia en Aspose.Cells?**  
+Verifique nuevamente la ruta a su archivo de licencia o comuníquese con el soporte de Aspose para obtener ayuda.
+
+**¿Puedo usar Aspose.Cells con otros marcos de Java como Spring Boot?**  
+¡Por supuesto! Se integra perfectamente con diversos entornos y frameworks Java.
 
 Explora más en [Recursos oficiales de Aspose](https://releases.aspose.com/cells/java/) y si necesitas ayuda no dudes en preguntar a la comunidad en su [foro de soporte](https://forum.aspose.com/c/cells/9)¡Feliz codificación!

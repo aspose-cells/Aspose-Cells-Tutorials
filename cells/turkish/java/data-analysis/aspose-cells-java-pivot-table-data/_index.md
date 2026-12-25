@@ -151,20 +151,20 @@ Aspose.Cells'in ek özelliklerini ve yeteneklerini inceleyerek daha fazlasını 
 
 ## SSS Bölümü
 
-1. **Aspose.Cells'in son sürümü nedir?**
-   - Bu yazının yazıldığı tarih itibariyle en son kararlı sürüm 25.3 sürümüdür.
+**Aspose.Cells'in son sürümü nedir?**  
+Bu yazının yazıldığı tarih itibariyle en son kararlı sürüm 25.3 sürümüdür.
 
-2. **Aspose.Cells ile büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**
-   - Büyük dosyaları sorunsuz bir şekilde işlemek için akış yeteneklerini kullanın ve verimli bellek yönetimini sağlayın.
+**Aspose.Cells ile büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**  
+Büyük dosyaları sorunsuz bir şekilde işlemek için akış yeteneklerini kullanın ve verimli bellek yönetimini sağlayın.
 
-3. **Bir çalışma kitabındaki birden fazla çalışma sayfasından pivot tablolara erişebilir miyim?**
-   - Evet, çalışma sayfası koleksiyonunda yineleme yapın ve gerektiğinde her pivot tabloyu alın.
+**Bir çalışma kitabındaki birden fazla çalışma sayfasından pivot tablolara erişebilir miyim?**  
+Evet, çalışma sayfası koleksiyonunda yineleme yapın ve gerektiğinde her pivot tabloyu alın.
 
-4. **Aspose.Cells kullanarak pivot tablo içindeki verileri değiştirmenin bir yolu var mı?**
-   - Pivot tablo yapısının doğrudan değiştirilmesi sınırlı olsa da, pivot tablodaki değişiklikleri yansıtacak şekilde kaynak verileri güncelleyebilirsiniz.
+**Aspose.Cells kullanarak pivot tablo içindeki verileri değiştirmenin bir yolu var mı?**  
+Pivot tablo yapısının doğrudan değiştirilmesi sınırlı olsa da, pivot tablodaki değişiklikleri yansıtacak şekilde kaynak verileri güncelleyebilirsiniz.
 
-5. **Aspose.Cells for Java ile ilgili lisans sorunlarını nasıl çözebilirim?**
-   - Lisans dosya yolunuzun doğru olduğundan ve başlatma bölümünde gösterildiği gibi düzgün şekilde ayarlandığından emin olun.
+**Aspose.Cells for Java ile ilgili lisans sorunlarını nasıl çözebilirim?**  
+Lisans dosya yolunuzun doğru olduğundan ve başlatma bölümünde gösterildiği gibi düzgün şekilde ayarlandığından emin olun.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/java/)

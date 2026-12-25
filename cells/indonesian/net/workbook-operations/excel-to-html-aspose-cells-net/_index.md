@@ -106,16 +106,21 @@ Most már elsajátítottad az Excel-fájlok HTML-be konvertálását az Aspose.C
 Készen állsz arra, hogy elkezdd alkalmazni ezeket a technikákat a projektjeidben? Próbáld ki, és nézd meg, hogyan alakíthatja át az Aspose.Cells az adatkezelési képességeidet!
 
 ## GYIK szekció
-1. **Hogyan kezelhetek nagy Excel fájlokat az Aspose.Cells segítségével?**
-   - Az Aspose.Cells által biztosított streamelési metódusok használata a memória hatékony kezeléséhez.
-2. **Testreszabhatom a HTML kimeneti formátumot?**
-   - Igen, az Aspose.Cells különféle beállításokat kínál a HTML-kimenet megjelenésének és szerkezetének finomhangolásához.
-3. **Az Aspose.Cells kompatibilis a .NET összes verziójával?**
-   - Számos .NET keretrendszert támogat, biztosítva a kompatibilitást a különböző környezetekben.
-4. **Mi történik, ha makrókat tartalmaz az Excel fájlom?**
-   - Az Aspose.Cells bizonyos mértékig megőrzi a makrók funkcionalitását a HTML-ben, de a teljes interaktivitás nem biztos, hogy támogatott.
-5. **Hogyan javíthatom ki a konverziós hibákat?**
-   - Tekintse át a hibaüzeneteket, és forduljon a [Aspose támogatási fórumok](https://forum.aspose.com/c/cells/9) útmutatásért.
+
+**Hogyan kezelhetek nagy Excel fájlokat az Aspose.Cells segítségével?**  
+Az Aspose.Cells által biztosított streamelési metódusok használata a memória hatékony kezeléséhez.
+
+**Testreszabhatom a HTML kimeneti formátumot?**  
+Igen, az Aspose.Cells különféle beállításokat kínál a HTML-kimenet megjelenésének és szerkezetének finomhangolásához.
+
+**Az Aspose.Cells kompatibilis a .NET összes verziójával?**  
+Számos .NET keretrendszert támogat, biztosítva a kompatibilitást a különböző környezetekben.
+
+**Mi történik, ha makrókat tartalmaz az Excel fájlom?**  
+Az Aspose.Cells bizonyos mértékig megőrzi a makrók funkcionalitását a HTML-ben, de a teljes interaktivitás nem biztos, hogy támogatott.
+
+**Hogyan javíthatom ki a konverziós hibákat?**  
+Tekintse át a hibaüzeneteket, és forduljon a [Aspose támogatási fórumok](https://forum.aspose.com/c/cells/9) útmutatásért.
 
 ## Erőforrás
 - **Dokumentáció**Részletes útmutatók itt: [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

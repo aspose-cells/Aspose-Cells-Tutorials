@@ -160,16 +160,21 @@ Bu eğitimde, özel yükleme filtrelerini uygulamak ve Excel sayfalarını resim
 Sonraki adımlar arasında Aspose.Cells'in diğer özelliklerini denemek veya sorunsuz veri işleme için mevcut projelerinize entegre etmek yer alıyor.
 
 ## SSS Bölümü
-1. **Özel yük filtresi nedir?**
-   - Özel yükleme filtresi, Excel çalışma kitabının hangi bölümlerinin yükleneceğini kontrol etmenizi sağlayarak verimliliği artırır.
-2. **Çalışma sayfalarını PNG dışındaki formatlarda dışa aktarabilir miyim?**
-   - Evet, Aspose.Cells çeşitli görüntü türlerini destekler; `setImageType` Parametreyi buna göre ayarlayın.
-3. **Büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**
-   - Yalnızca gerekli verileri yüklemek ve bellek ayarlarını etkili bir şekilde yönetmek için özel yükleme filtrelerini kullanın.
-4. **Birden fazla filtreyi aynı anda uygulamak mümkün müdür?**
-   - Kesinlikle, birden fazla koşulu yapılandırın `startSheet` kapsamlı kontrol yöntemi.
-5. **Çalışma kitabım düzgün yüklenmiyorsa ne yapmalıyım?**
-   - Filtre yapılandırmalarınızı iki kez kontrol edin ve dosya yollarının doğru olduğundan emin olun.
+
+**Özel yük filtresi nedir?**  
+Özel yükleme filtresi, Excel çalışma kitabının hangi bölümlerinin yükleneceğini kontrol etmenizi sağlayarak verimliliği artırır.
+
+**Çalışma sayfalarını PNG dışındaki formatlarda dışa aktarabilir miyim?**  
+Evet, Aspose.Cells çeşitli görüntü türlerini destekler; `setImageType` Parametreyi buna göre ayarlayın.
+
+**Büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**  
+Yalnızca gerekli verileri yüklemek ve bellek ayarlarını etkili bir şekilde yönetmek için özel yükleme filtrelerini kullanın.
+
+**Birden fazla filtreyi aynı anda uygulamak mümkün müdür?**  
+Kesinlikle, birden fazla koşulu yapılandırın `startSheet` kapsamlı kontrol yöntemi.
+
+**Çalışma kitabım düzgün yüklenmiyorsa ne yapmalıyım?**  
+Filtre yapılandırmalarınızı iki kez kontrol edin ve dosya yollarının doğru olduğundan emin olun.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/java/)

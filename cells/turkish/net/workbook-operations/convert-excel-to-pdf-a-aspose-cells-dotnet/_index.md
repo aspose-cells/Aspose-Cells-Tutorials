@@ -139,20 +139,20 @@ Aspose.Cells tarafından sağlanan veri işleme ve grafik oluşturma gibi diğer
 
 ## SSS Bölümü
 
-1. **PDF'imin belirli uyumluluk standartlarını karşıladığından nasıl emin olabilirim?**
-   - Kullanmak `PdfSaveOptions` İstenilen uyumluluk düzeyini ayarlamak için, örneğin `PdfA1b`.
+**PDF'imin belirli uyumluluk standartlarını karşıladığından nasıl emin olabilirim?**  
+Kullanmak `PdfSaveOptions` İstenilen uyumluluk düzeyini ayarlamak için, örneğin `PdfA1b`.
 
-2. **Aspose.Cells büyük Excel dosyalarını verimli bir şekilde yönetebilir mi?**
-   - Evet, Aspose.Cells performans için optimize edilmiştir ve büyük dosyaları etkili bir şekilde yönetebilir.
+**Aspose.Cells büyük Excel dosyalarını verimli bir şekilde yönetebilir mi?**  
+Evet, Aspose.Cells performans için optimize edilmiştir ve büyük dosyaları etkili bir şekilde yönetebilir.
 
-3. **Aspose.Cells'i kullanmak için lisans gerekiyor mu?**
-   - Ücretsiz deneme sürümüyle başlayabilirsiniz ancak sınırlama olmaksızın tam işlevsellik için lisansa ihtiyacınız var.
+**Aspose.Cells'i kullanmak için lisans gerekiyor mu?**  
+Ücretsiz deneme sürümüyle başlayabilirsiniz ancak sınırlama olmaksızın tam işlevsellik için lisansa ihtiyacınız var.
 
-4. **PDF/A uyumluluğunu kullanmanın faydaları nelerdir?**
-   - Arşiv standartlarına bağlı kalarak uzun vadeli erişilebilirliği ve korumayı sağlar.
+**PDF/A uyumluluğunu kullanmanın faydaları nelerdir?**  
+Arşiv standartlarına bağlı kalarak uzun vadeli erişilebilirliği ve korumayı sağlar.
 
-5. **PDF'ye dönüştürürken kaydetme hatalarını nasıl giderebilirim?**
-   - Dosya yollarını kontrol edin, düzgün bir şekilde başlatıldığından emin olun `Workbook` Ve `PdfSaveOptions`ve .NET ortamı uyumluluğunu doğrulayın.
+**PDF'ye dönüştürürken kaydetme hatalarını nasıl giderebilirim?**  
+Dosya yollarını kontrol edin, düzgün bir şekilde başlatıldığından emin olun `Workbook` Ve `PdfSaveOptions`ve .NET ortamı uyumluluğunu doğrulayın.
 
 ## Kaynaklar
 

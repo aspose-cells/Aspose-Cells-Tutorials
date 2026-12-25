@@ -147,16 +147,21 @@ Przeszliśmy przez otwieranie, modyfikowanie i zapisywanie plików Excela przy u
 **Następne kroki:** Spróbuj wdrożyć niestandardową funkcję lub zintegrować Aspose.Cells ze swoimi bieżącymi aplikacjami, aby zobaczyć rzeczywiste korzyści.
 
 ## Sekcja FAQ
-1. **P: Czym jest Aspose.Cells?**
-   A: Aspose.Cells to zaawansowana biblioteka .NET służąca do programowego zarządzania plikami Excel, oferująca rozbudowane funkcje automatyzacji i manipulacji.
-2. **P: Czy mogę używać Aspose.Cells z .NET Core?**
-   O: Tak, Aspose.Cells obsługuje zarówno aplikacje .NET Framework, jak i .NET Core.
-3. **P: Jak wydajnie obsługiwać duże pliki Excela?**
-   A: Użyj FileStream do odczytu/zapisu danych w blokach, co pozwoli zmniejszyć obciążenie pamięci.
-4. **P: Jakie są najczęstsze problemy występujące podczas kopiowania formatowania warunkowego?**
-   A: Upewnij się, że zakresy źródłowe i docelowe mają zgodne struktury komórek, aby uniknąć błędów podczas procesu kopiowania.
-5. **P: Gdzie mogę znaleźć więcej materiałów na temat Aspose.Cells?**
-   A: Odwiedź [Oficjalna dokumentacja Aspose](https://reference.aspose.com/cells/net/) aby uzyskać szczegółowe przewodniki i samouczki.
+
+**Czym jest Aspose.Cells?**  
+Aspose.Cells to zaawansowana biblioteka .NET służąca do programowego zarządzania plikami Excel, oferująca rozbudowane funkcje automatyzacji i manipulacji.
+
+**Czy mogę używać Aspose.Cells z .NET Core?**  
+Tak, Aspose.Cells obsługuje zarówno aplikacje .NET Framework, jak i .NET Core.
+
+**Jak wydajnie obsługiwać duże pliki Excela?**  
+Użyj FileStream do odczytu/zapisu danych w blokach, co pozwoli zmniejszyć obciążenie pamięci.
+
+**Jakie są najczęstsze problemy występujące podczas kopiowania formatowania warunkowego?**  
+Upewnij się, że zakresy źródłowe i docelowe mają zgodne struktury komórek, aby uniknąć błędów podczas procesu kopiowania.
+
+**Gdzie mogę znaleźć więcej materiałów na temat Aspose.Cells?**  
+Odwiedź [Oficjalna dokumentacja Aspose](https://reference.aspose.com/cells/net/) aby uzyskać szczegółowe przewodniki i samouczki.
 
 ## Zasoby
 - **Dokumentacja:** Zapoznaj się ze szczegółowymi odniesieniami API na stronie [Dokumentacja Aspose](https://reference.aspose.com/cells/net/)

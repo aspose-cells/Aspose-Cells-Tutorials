@@ -122,16 +122,21 @@ En suivant ce guide, vous avez appris à ouvrir et manipuler efficacement des fi
 Pour optimiser vos capacités, explorez les fonctionnalités supplémentaires d'Aspose.Cells ou intégrez-le à d'autres systèmes, comme des bases de données ou des applications web. Les possibilités sont vastes !
 
 ## Section FAQ
-1. **Comment gérer des fichiers Excel volumineux ?** 
-   Envisagez de traiter le fichier en morceaux et d’utiliser les méthodes optimisées d’Aspose pour gérer de grands ensembles de données.
-2. **Puis-je également utiliser cette méthode pour les fichiers .xlsx ?**
-   Oui, Aspose.Cells prend en charge les deux `.xls` et `.xlsx` formats de manière transparente.
-3. **Que se passe-t-il si mon fichier Excel est verrouillé par un autre processus ?**
-   Assurez-vous qu'aucune autre application ou processus n'utilise le fichier simultanément pour éviter les erreurs de flux.
-4. **Existe-t-il un moyen de prévisualiser les sauts de page directement dans les applications .NET ?**
-   Bien qu'Aspose.Cells ne fournisse pas de visualisation directe, vous pouvez activer `IsPageBreakPreview` pour le rendu Excel dans des visionneuses compatibles.
-5. **Où puis-je trouver plus de ressources sur Aspose.Cells ?**
-   Visitez le [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/) et un forum d'assistance pour des conseils supplémentaires.
+
+**Comment gérer des fichiers Excel volumineux ?**  
+Envisagez de traiter le fichier en morceaux et d’utiliser les méthodes optimisées d’Aspose pour gérer de grands ensembles de données.
+
+**Puis-je également utiliser cette méthode pour les fichiers .xlsx ?**  
+Oui, Aspose.Cells prend en charge les deux `.xls` et `.xlsx` formats de manière transparente.
+
+**Que se passe-t-il si mon fichier Excel est verrouillé par un autre processus ?**  
+Assurez-vous qu'aucune autre application ou processus n'utilise le fichier simultanément pour éviter les erreurs de flux.
+
+**Existe-t-il un moyen de prévisualiser les sauts de page directement dans les applications .NET ?**  
+Bien qu'Aspose.Cells ne fournisse pas de visualisation directe, vous pouvez activer `IsPageBreakPreview` pour le rendu Excel dans des visionneuses compatibles.
+
+**Où puis-je trouver plus de ressources sur Aspose.Cells ?**  
+Visitez le [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/) et un forum d'assistance pour des conseils supplémentaires.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/cells/net/)

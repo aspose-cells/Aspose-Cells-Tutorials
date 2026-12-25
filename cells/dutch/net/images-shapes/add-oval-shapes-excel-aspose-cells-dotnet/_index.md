@@ -215,16 +215,20 @@ In deze tutorial hebben we onderzocht hoe je ovale vormen kunt toevoegen en conf
 
 ## FAQ-sectie
 
-1. **Kan ik Aspose.Cells gebruiken zonder licentie?**
-   - Ja, maar met enkele beperkingen. Er is een proefversie beschikbaar voor testdoeleinden.
-2. **Hoe verander ik de kleur van een ovale vorm?**
-   - Gebruik de `FillFormat` eigenschap om de vulkleur en -stijl aan te passen.
-3. **Is het mogelijk om tekst in een ovale vorm toe te voegen?**
-   - Ja, u kunt tekstvormen in ovalen invoegen met behulp van de API van Aspose.Cells.
-4. **Kan ik dit proces voor meerdere bestanden automatiseren?**
-   - Zeker, loop door je bestandenset en pas deze methoden programmatisch toe.
-5. **Wat zijn de systeemvereisten voor het uitvoeren van Aspose.Cells?**
-   - Het ondersteunt .NET Framework 2.0 en hoger, inclusief .NET Core en .NET 5/6.
+**Kan ik Aspose.Cells gebruiken zonder licentie?**  
+Ja, maar met enkele beperkingen. Er is een proefversie beschikbaar voor testdoeleinden.
+
+**Hoe verander ik de kleur van een ovale vorm?**  
+Gebruik de `FillFormat` eigenschap om de vulkleur en -stijl aan te passen.
+
+**Is het mogelijk om tekst in een ovale vorm toe te voegen?**  
+Ja, u kunt tekstvormen in ovalen invoegen met behulp van de API van Aspose.Cells.
+
+**Kan ik dit proces voor meerdere bestanden automatiseren?**  
+Zeker, loop door je bestandenset en pas deze methoden programmatisch toe.
+
+**Wat zijn de systeemvereisten voor het uitvoeren van Aspose.Cells?**  
+Het ondersteunt .NET Framework 2.0 en hoger, inclusief .NET Core en .NET 5/6.
 
 ## Bronnen
 - [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/)

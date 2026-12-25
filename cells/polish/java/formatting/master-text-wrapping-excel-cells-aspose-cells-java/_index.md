@@ -149,20 +149,20 @@ Gotowy, aby wykorzystać tę wiedzę w praktyce? Eksperymentuj, tworząc przykł
 
 ## Sekcja FAQ
 
-1. **Jaki jest najlepszy sposób dynamicznego dostosowywania rozmiarów komórek przy użyciu zawiniętego tekstu w Javie za pomocą Aspose.Cells?**
-   - Używać `autoFitRow` I `autoFitColumn` metody automatycznego dostosowywania rozmiarów na podstawie zawartości.
+**Jaki jest najlepszy sposób dynamicznego dostosowywania rozmiarów komórek przy użyciu zawiniętego tekstu w Javie za pomocą Aspose.Cells?**  
+Używać `autoFitRow` I `autoFitColumn` metody automatycznego dostosowywania rozmiarów na podstawie zawartości.
 
-2. **Czy mogę zastosować różne style do zawiniętych tekstów w wielu komórkach?**
-   - Tak, twórz różne obiekty stylów i stosuj je indywidualnie według potrzeb.
+**Czy mogę zastosować różne style do zawiniętych tekstów w wielu komórkach?**  
+Tak, twórz różne obiekty stylów i stosuj je indywidualnie według potrzeb.
 
-3. **Jak obsługiwać wyjątki podczas zapisywania pliku Excel za pomocą Aspose.Cells w Javie?**
-   - Użyj bloków try-catch wokół `save` metodę wychwytującą wszelkie wyjątki IOException, które mogą wystąpić.
+**Jak obsługiwać wyjątki podczas zapisywania pliku Excel za pomocą Aspose.Cells w Javie?**  
+Użyj bloków try-catch wokół `save` metodę wychwytującą wszelkie wyjątki IOException, które mogą wystąpić.
 
-4. **Czy istnieje możliwość podglądu zmian przed zapisaniem skoroszytu za pomocą Aspose.Cells?**
-   - Choć bezpośredni podgląd jest niedostępny, przed zapisaniem można programowo przejrzeć wartości i style komórek.
+**Czy istnieje możliwość podglądu zmian przed zapisaniem skoroszytu za pomocą Aspose.Cells?**  
+Choć bezpośredni podgląd jest niedostępny, przed zapisaniem można programowo przejrzeć wartości i style komórek.
 
-5. **Czy zawijanie tekstu można stosować warunkowo w zależności od długości zawartości w Javie przy użyciu Aspose.Cells?**
-   - Tak, należy wdrożyć logikę sprawdzającą długość treści i odpowiednio stosującą zawijanie tekstu.
+**Czy zawijanie tekstu można stosować warunkowo w zależności od długości zawartości w Javie przy użyciu Aspose.Cells?**  
+Tak, należy wdrożyć logikę sprawdzającą długość treści i odpowiednio stosującą zawijanie tekstu.
 
 ## Zasoby
 

@@ -119,20 +119,22 @@ Sie haben nun gelernt, wie Sie mit Aspose.Cells für .NET ein Excel-Arbeitsblatt
 
 Versuchen Sie, diese Lösung in Ihrem nächsten Projekt zu implementieren, um zu sehen, wie sie den Datenaustausch und die Datenpräsentation verbessert!
 ## FAQ-Bereich
-1. **Wie kann ich Excel-Dateien in andere Formate als TIFF konvertieren?**
-   - Sie können die `ImageType` Eigentum von `ImageOrPrintOptions` in verschiedene unterstützte Typen wie JPEG oder PNG.
 
-2. **Was ist, wenn mein Ausgabebild keine hohe Qualität aufweist?**
-   - Stellen Sie sicher, dass Ihre Auflösungseinstellungen richtig konfiguriert sind, normalerweise 300 DPI für qualitativ hochwertige Bilder.
+**Wie kann ich Excel-Dateien in andere Formate als TIFF konvertieren?**  
+Sie können die `ImageType` Eigentum von `ImageOrPrintOptions` in verschiedene unterstützte Typen wie JPEG oder PNG.
 
-3. **Kann ich Aspose.Cells ohne Lizenz verwenden?**
-   - Ja, allerdings mit Einschränkungen wie einem Wasserzeichen auf der Ausgabe und Nutzungsbeschränkungen.
+**Was ist, wenn mein Ausgabebild keine hohe Qualität aufweist?**  
+Stellen Sie sicher, dass Ihre Auflösungseinstellungen richtig konfiguriert sind, normalerweise 300 DPI für qualitativ hochwertige Bilder.
 
-4. **Ist es möglich, nur bestimmte Zellen oder Bereiche in einem Excel-Blatt zu konvertieren?**
-   - Obwohl die direkte Konvertierung bestimmter Zellbereiche nicht unterstützt wird, können Sie Ihr Arbeitsblatt vor dem Rendern entsprechend ändern.
+**Kann ich Aspose.Cells ohne Lizenz verwenden?**  
+Ja, allerdings mit Einschränkungen wie einem Wasserzeichen auf der Ausgabe und Nutzungsbeschränkungen.
 
-5. **Wie verarbeite ich große Excel-Dateien effizient mit Aspose.Cells?**
-   - Erwägen Sie eine Optimierung der Speichernutzung, indem Sie Daten in Blöcken verarbeiten und die Leistungseinstellungen von Aspose.Cells nutzen.
+**Ist es möglich, nur bestimmte Zellen oder Bereiche in einem Excel-Blatt zu konvertieren?**  
+Obwohl die direkte Konvertierung bestimmter Zellbereiche nicht unterstützt wird, können Sie Ihr Arbeitsblatt vor dem Rendern entsprechend ändern.
+
+**Wie verarbeite ich große Excel-Dateien effizient mit Aspose.Cells?**  
+Erwägen Sie eine Optimierung der Speichernutzung, indem Sie Daten in Blöcken verarbeiten und die Leistungseinstellungen von Aspose.Cells nutzen.
+
 ## Ressourcen
 - [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/)
 - [Laden Sie Aspose.Cells für .NET herunter](https://releases.aspose.com/cells/net/)

@@ -132,16 +132,20 @@ Készen állsz arra, hogy továbbfejlesszed automatizálási készségeidet? Mer
 
 ## GYIK szekció
 
-1. **Hogyan kezdhetem el az Aspose.Cells használatát Java-ban?** 
-   Add hozzá a könyvtárfüggőséget Maven vagy Gradle használatával, majd szerezz be egy licencet az Aspose-tól.
-2. **Alkalmazhatok egyszerre több szűrőt?**
-   Igen, láncolj össze különböző szűrőfeltételeket az adathalmaz további finomításához.
-3. **Mi van, ha az adataim szűrése nem a várt módon történik?**
-   Győződjön meg arról, hogy a tartomány helyesen van beállítva, és hogy a szöveg pontosan megegyezik a kis- és nagybetűk megkülönböztetésével.
-4. **Alkalmas az Aspose.Cells nagyméretű alkalmazásokhoz?**
-   Abszolút! Robusztus kialakításra tervezték, így ideális vállalati megoldásokhoz.
-5. **Hol találok további példákat az automatikus szűrők használatára?**
-   Fedezd fel a hivatalos dokumentációt és a közösségi fórumokat a haladó használati esetekért és kódpéldákért.
+**Hogyan kezdhetem el az Aspose.Cells használatát Java-ban?**  
+Add hozzá a könyvtárfüggőséget Maven vagy Gradle használatával, majd szerezz be egy licencet az Aspose-tól.
+
+**Alkalmazhatok egyszerre több szűrőt?**  
+Igen, láncolj össze különböző szűrőfeltételeket az adathalmaz további finomításához.
+
+**Mi van, ha az adataim szűrése nem a várt módon történik?**  
+Győződjön meg arról, hogy a tartomány helyesen van beállítva, és hogy a szöveg pontosan megegyezik a kis- és nagybetűk megkülönböztetésével.
+
+**Alkalmas az Aspose.Cells nagyméretű alkalmazásokhoz?**  
+Abszolút! Robusztus kialakításra tervezték, így ideális vállalati megoldásokhoz.
+
+**Hol találok további példákat az automatikus szűrők használatára?**  
+Fedezd fel a hivatalos dokumentációt és a közösségi fórumokat a haladó használati esetekért és kódpéldákért.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

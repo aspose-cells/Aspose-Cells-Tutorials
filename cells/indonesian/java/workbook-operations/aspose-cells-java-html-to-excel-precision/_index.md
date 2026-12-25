@@ -137,16 +137,21 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara memuat file HTML secar
 **Következő lépések**: Bereksperimen dengan konfigurasi yang berbeda `HtmlLoadOptions` untuk menyesuaikan proses penguraian HTML dengan kebutuhan spesifik Anda. Pelajari lebih lanjut dokumentasi Aspose untuk fungsi lanjutan.
 
 ## GYIK szekció
-1. **Bagaimana cara menangani file HTML besar dengan Aspose.Cells?**
-   - Memecah dokumen HTML yang besar atau meningkatkan ukuran tumpukan Java untuk kinerja yang lebih baik.
-2. **Bisakah saya mengurai tag HTML nonstandar menggunakan Aspose.Cells?**
-   - Sesuaikan HtmlLoadOptions untuk mengakomodasi persyaratan penguraian tertentu.
-3. **Apakah mungkin untuk mengonversi beberapa berkas HTML sekaligus?**
-   - Terapkan pemrosesan batch dengan mengulangi daftar file dan menerapkan operasi muat dan simpan yang sama.
-4. **Bagaimana cara mengelola lisensi untuk Aspose.Cells di aplikasi saya?**
-   - Ikuti dokumentasi lisensi Aspose untuk menanamkan atau menerapkan lisensi Anda secara terprogram dalam proyek Java Anda.
-5. **Apa saja masalah umum saat memuat HTML dengan Aspose.Cells?**
-   - Tag yang tidak cocok dan atribut yang tidak didukung dapat menyebabkan kesalahan penguraian; pastikan HTML Anda terbentuk dengan baik sebelum konversi.
+
+**Bagaimana cara menangani file HTML besar dengan Aspose.Cells?**  
+Memecah dokumen HTML yang besar atau meningkatkan ukuran tumpukan Java untuk kinerja yang lebih baik.
+
+**Bisakah saya mengurai tag HTML nonstandar menggunakan Aspose.Cells?**  
+Sesuaikan HtmlLoadOptions untuk mengakomodasi persyaratan penguraian tertentu.
+
+**Apakah mungkin untuk mengonversi beberapa berkas HTML sekaligus?**  
+Terapkan pemrosesan batch dengan mengulangi daftar file dan menerapkan operasi muat dan simpan yang sama.
+
+**Bagaimana cara mengelola lisensi untuk Aspose.Cells di aplikasi saya?**  
+Ikuti dokumentasi lisensi Aspose untuk menanamkan atau menerapkan lisensi Anda secara terprogram dalam proyek Java Anda.
+
+**Apa saja masalah umum saat memuat HTML dengan Aspose.Cells?**  
+Tag yang tidak cocok dan atribut yang tidak didukung dapat menyebabkan kesalahan penguraian; pastikan HTML Anda terbentuk dengan baik sebelum konversi.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

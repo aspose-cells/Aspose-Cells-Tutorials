@@ -113,16 +113,21 @@ Trong hướng dẫn này, chúng tôi đã khám phá cách tăng cường các
 **Các bước tiếp theo**:Thử nghiệm bằng cách thêm các loại điều khiển khác hoặc khám phá các tính năng nâng cao của Aspose.Cells để cải thiện thêm các dự án của bạn.
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để cài đặt Aspose.Cells cho dự án .NET Core?**
-   - Sử dụng `.NET CLI` yêu cầu: `dotnet add package Aspose.Cells`.
-2. **Tôi có thể liên kết nhiều ô vào một hộp kiểm không?**
-   - Mặc dù bạn không thể liên kết trực tiếp nhiều ô, bạn có thể sử dụng VBA hoặc tập lệnh để đạt được chức năng tương tự.
-3. **Nếu hộp kiểm của tôi không xuất hiện trong Excel thì sao?**
-   - Kiểm tra xem chỉ mục bảng tính của bạn có chính xác không và đảm bảo kích thước cho phép hiển thị trong phạm vi hiển thị của bảng tính.
-4. **Có giới hạn số lượng hộp kiểm tôi có thể thêm không?**
-   - Không có giới hạn rõ ràng, nhưng hiệu suất có thể giảm sút khi kiểm soát quá mức; hãy quản lý tài nguyên một cách khôn ngoan.
-5. **Aspose.Cells cho .NET có thể hoạt động ngoại tuyến không?**
-   - Có, sau khi cài đặt và cấp phép, bạn có thể sử dụng mà không cần kết nối internet.
+
+**Làm thế nào để cài đặt Aspose.Cells cho dự án .NET Core?**  
+Sử dụng `.NET CLI` yêu cầu: `dotnet add package Aspose.Cells`.
+
+**Tôi có thể liên kết nhiều ô vào một hộp kiểm không?**  
+Mặc dù bạn không thể liên kết trực tiếp nhiều ô, bạn có thể sử dụng VBA hoặc tập lệnh để đạt được chức năng tương tự.
+
+**Nếu hộp kiểm của tôi không xuất hiện trong Excel thì sao?**  
+Kiểm tra xem chỉ mục bảng tính của bạn có chính xác không và đảm bảo kích thước cho phép hiển thị trong phạm vi hiển thị của bảng tính.
+
+**Có giới hạn số lượng hộp kiểm tôi có thể thêm không?**  
+Không có giới hạn rõ ràng, nhưng hiệu suất có thể giảm sút khi kiểm soát quá mức; hãy quản lý tài nguyên một cách khôn ngoan.
+
+**Aspose.Cells cho .NET có thể hoạt động ngoại tuyến không?**  
+Có, sau khi cài đặt và cấp phép, bạn có thể sử dụng mà không cần kết nối internet.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/)

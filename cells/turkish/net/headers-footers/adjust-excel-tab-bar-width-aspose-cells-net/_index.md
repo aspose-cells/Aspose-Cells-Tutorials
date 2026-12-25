@@ -154,20 +154,20 @@ Bu çözümleri kendi projelerinizde uygulamanızı ve faydalarını ilk elden d
 
 ## SSS Bölümü
 
-1. **Aspose.Cells for .NET nedir?**
-   - Excel dosyalarını programatik olarak yönetmek için sekme genişliği ayarlamalarının ötesinde geniş bir özellik yelpazesi sunan kapsamlı bir kütüphane.
+**Aspose.Cells for .NET nedir?**  
+Excel dosyalarını programatik olarak yönetmek için sekme genişliği ayarlamalarının ötesinde geniş bir özellik yelpazesi sunan kapsamlı bir kütüphane.
 
-2. **Sekme çubuğunun genişliğini istediğim boyuta ayarlayabilir miyim?**
-   - Evet, herhangi bir piksel değerini kullanarak belirtebilirsiniz `SheetTabBarWidth`Ancak aşırı büyük boyutlar kullanılabilirliği etkileyebilir.
+**Sekme çubuğunun genişliğini istediğim boyuta ayarlayabilir miyim?**  
+Evet, herhangi bir piksel değerini kullanarak belirtebilirsiniz `SheetTabBarWidth`Ancak aşırı büyük boyutlar kullanılabilirliği etkileyebilir.
 
-3. **Belirli sekmeleri gizlemek mümkün mü?**
-   - Aspose.Cells, tüm sekmeler için görünürlük denetimine izin verirken `ShowTabs`, bireysel sekmeleri gizlemek özel çözümler gerektirir.
+**Belirli sekmeleri gizlemek mümkün mü?**  
+Aspose.Cells, tüm sekmeler için görünürlük denetimine izin verirken `ShowTabs`, bireysel sekmeleri gizlemek özel çözümler gerektirir.
 
-4. **Sekme çubuğu genişliğini ayarlamanın performansı nasıl etkiler?**
-   - Sekme genişliklerini düzgün bir şekilde yönetmek, önemli performans dezavantajlarına yol açmadan kullanıcı deneyimini iyileştirebilir; ancak genel çalışma kitabı karmaşıklığını ve boyutunu göz önünde bulundurun.
+**Sekme çubuğu genişliğini ayarlamanın performansı nasıl etkiler?**  
+Sekme genişliklerini düzgün bir şekilde yönetmek, önemli performans dezavantajlarına yol açmadan kullanıcı deneyimini iyileştirebilir; ancak genel çalışma kitabı karmaşıklığını ve boyutunu göz önünde bulundurun.
 
-5. **Aspose.Cells Excel manipülasyonu için başka hangi özellikleri sunuyor?**
-   - Özellikleri arasında veri içe/dışa aktarma, hücre biçimlendirme, grafik oluşturma ve çok daha fazlası yer almaktadır.
+**Aspose.Cells Excel manipülasyonu için başka hangi özellikleri sunuyor?**  
+Özellikleri arasında veri içe/dışa aktarma, hücre biçimlendirme, grafik oluşturma ve çok daha fazlası yer almaktadır.
 
 ## Kaynaklar
 

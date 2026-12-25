@@ -137,16 +137,20 @@ Teraz wiesz, jak stosować efekty cienia za pomocą Aspose.Cells dla Java, co po
 
 ## Sekcja FAQ
 
-1. **Jak zastosować efekty cienia do wielu kształtów?**
-   - Przejrzyj zbiór kształtów i zastosuj `ShadowEffect` do każdego kształtu.
-2. **Czy mogę dostosować kolory cieni w Aspose.Cells?**
-   - Tak, użyj `setColor()` metoda na `ShadowEffect`.
-3. **Co zrobić, jeśli mój skoroszyt nie jest zapisywany prawidłowo po zastosowaniu efektów?**
-   - Sprawdź, czy ścieżka do pliku jest prawidłowa i czy masz uprawnienia do zapisu.
-4. **Jak efektywnie obsługiwać duże pliki Excela za pomocą Aspose.Cells?**
-   - Stosuj techniki oszczędzające pamięć, takie jak strumieniowe przetwarzanie danych.
-5. **Czy można zastosować inne efekty wizualne używając Aspose.Cells?**
-   - Oczywiście! Odkryj wypełnienia gradientowe, efekty 3D i więcej w [Dokumentacja Aspose](https://reference.aspose.com/cells/java/).
+**Jak zastosować efekty cienia do wielu kształtów?**  
+Przejrzyj zbiór kształtów i zastosuj `ShadowEffect` do każdego kształtu.
+
+**Czy mogę dostosować kolory cieni w Aspose.Cells?**  
+Tak, użyj `setColor()` metoda na `ShadowEffect`.
+
+**Co zrobić, jeśli mój skoroszyt nie jest zapisywany prawidłowo po zastosowaniu efektów?**  
+Sprawdź, czy ścieżka do pliku jest prawidłowa i czy masz uprawnienia do zapisu.
+
+**Jak efektywnie obsługiwać duże pliki Excela za pomocą Aspose.Cells?**  
+Stosuj techniki oszczędzające pamięć, takie jak strumieniowe przetwarzanie danych.
+
+**Czy można zastosować inne efekty wizualne używając Aspose.Cells?**  
+Oczywiście! Odkryj wypełnienia gradientowe, efekty 3D i więcej w [Dokumentacja Aspose](https://reference.aspose.com/cells/java/).
 
 ## Zasoby
 

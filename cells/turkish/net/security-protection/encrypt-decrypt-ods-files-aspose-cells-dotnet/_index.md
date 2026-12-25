@@ -162,20 +162,20 @@ Daha ayrıntılı belgeler ve kaynaklar için şu adresi ziyaret edin: [Aspose.C
 
 ## SSS Bölümü
 
-1. **Excel'de ODS şifrelemesi ile parola koruması arasındaki fark nedir?**
-   Her iki yöntem de erişimi kısıtlasa da Aspose.Cells, ODS dosyaları üzerinde programlı kontrol için sağlam bir API sağlar.
+**Excel'de ODS şifrelemesi ile parola koruması arasındaki fark nedir?**  
+Her iki yöntem de erişimi kısıtlasa da Aspose.Cells, ODS dosyaları üzerinde programlı kontrol için sağlam bir API sağlar.
 
-2. **Aspose.Cells'i PDF'leri şifrelemek için de kullanabilir miyim?**
-   Evet, Aspose.Cells, kardeş kütüphanesi Aspose.PDF for .NET ile PDF'ler de dahil olmak üzere çeşitli dosya formatlarını işleyebilir.
+**Aspose.Cells'i PDF'leri şifrelemek için de kullanabilir miyim?**  
+Evet, Aspose.Cells, kardeş kütüphanesi Aspose.PDF for .NET ile PDF'ler de dahil olmak üzere çeşitli dosya formatlarını işleyebilir.
 
-3. **Başarısız şifreleme girişimlerini nasıl giderebilirim?**
-   Şifrenizin doğruluğunu kontrol edin ve dosya yolunun doğru olduğundan emin olun.
+**Başarısız şifreleme girişimlerini nasıl giderebilirim?**  
+Şifrenizin doğruluğunu kontrol edin ve dosya yolunun doğru olduğundan emin olun.
 
-4. **Aspose.Cells'i bulut servisleriyle entegre etmek mümkün mü?**
-   Kesinlikle! Gelişmiş veri yönetimi için AWS S3 veya Azure Blob Storage gibi bulut depolama çözümleriyle sorunsuz bir şekilde entegre olabilirsiniz.
+**Aspose.Cells'i bulut servisleriyle entegre etmek mümkün mü?**  
+Kesinlikle! Gelişmiş veri yönetimi için AWS S3 veya Azure Blob Storage gibi bulut depolama çözümleriyle sorunsuz bir şekilde entegre olabilirsiniz.
 
-5. **Şifresi çözülen dosyam bozuk görünüyorsa ne yapmalıyım?**
-   Şifreyi doğrulayın ve şifre çözme işlemi sırasında herhangi bir hata oluşmadığından emin olun. Dosya bütünlüğünü test etmek için yeniden şifrelemeyi ve şifre çözmeyi düşünün.
+**Şifresi çözülen dosyam bozuk görünüyorsa ne yapmalıyım?**  
+Şifreyi doğrulayın ve şifre çözme işlemi sırasında herhangi bir hata oluşmadığından emin olun. Dosya bütünlüğünü test etmek için yeniden şifrelemeyi ve şifre çözmeyi düşünün.
 
 ## Kaynaklar
 

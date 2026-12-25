@@ -171,16 +171,20 @@ Je beheerst nu het bijwerken van RTF-cellen met Aspose.Cells voor .NET. Deze fun
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Cells voor .NET?**
-   - Een bibliotheek die is ontworpen voor het programmatisch maken, bewerken en converteren van Excel-bestanden met behulp van C#.
-2. **Kan ik Aspose.Cells gebruiken zonder licentie?**
-   - Ja, maar met beperkingen. Neem een tijdelijke of volledige licentie voor onbeperkte toegang tot alle functies.
-3. **Hoe installeer ik Aspose.Cells in mijn project?**
-   - Gebruik .NET CLI: `dotnet add package Aspose.Cells` of Pakketbeheerder: `NuGet\Install-Package Aspose.Cells`.
-4. **Wat zijn enkele veelvoorkomende problemen bij het bijwerken van Rich Text-cellen?**
-   - Vergeten wijzigingen toe te passen met behulp van `SetCharacters()` is een veelvoorkomende omissie.
-5. **Hoe kan ik de prestaties van grote Excel-bestanden optimaliseren?**
-   - Maak gebruik van batchverwerking en zorg voor een goed beheer van bronnen door objecten na gebruik weg te gooien.
+**Wat is Aspose.Cells voor .NET?**  
+Een bibliotheek die is ontworpen voor het programmatisch maken, bewerken en converteren van Excel-bestanden met behulp van C#.
+
+**Kan ik Aspose.Cells gebruiken zonder licentie?**  
+Ja, maar met beperkingen. Neem een tijdelijke of volledige licentie voor onbeperkte toegang tot alle functies.
+
+**Hoe installeer ik Aspose.Cells in mijn project?**  
+Gebruik .NET CLI: `dotnet add package Aspose.Cells` of Pakketbeheerder: `NuGet\Install-Package Aspose.Cells`.
+
+**Wat zijn enkele veelvoorkomende problemen bij het bijwerken van Rich Text-cellen?**  
+Vergeten wijzigingen toe te passen met behulp van `SetCharacters()` is een veelvoorkomende omissie.
+
+**Hoe kan ik de prestaties van grote Excel-bestanden optimaliseren?**  
+Maak gebruik van batchverwerking en zorg voor een goed beheer van bronnen door objecten na gebruik weg te gooien.
 
 ## Bronnen
 

@@ -146,16 +146,21 @@ Dalam tutorial ini, kami telah mempelajari cara mengatur margin halaman mengguna
 Mengapa tidak mencobanya? Mulailah menerapkan solusi ini dalam aplikasi Anda hari ini!
 
 ## GYIK szekció
-1. **Használhatom az Aspose.Cells-t .NET Core-ral?**
-   - Ya, Aspose.Cells mendukung aplikasi .NET Framework dan .NET Core.
-2. **Bagaimana cara menangani pengecualian saat mengatur margin halaman?**
-   - Bungkus kode Anda dalam blok try-catch untuk mengelola potensi kesalahan dengan baik.
-3. **Apakah mungkin untuk menetapkan unit khusus untuk margin selain inci?**
-   - Ya, Aspose.Cells mendukung berbagai unit pengukuran; lihat dokumentasi untuk detail lebih lanjut.
-4. **Apa yang harus saya lakukan jika tata letak dokumen saya berubah tiba-tiba setelah mengatur margin?**
-   - Verifikasi bahwa semua pengaturan margin diterapkan dengan benar dan periksa apakah ada gaya atau format yang bertentangan.
-5. **Bagaimana saya dapat mengotomatiskan pembuatan laporan Excel dengan Aspose.Cells?**
-   - Gunakan API Aspose.Cells untuk membuat, memodifikasi, dan menyimpan file Excel secara terprogram berdasarkan kebutuhan data Anda.
+
+**Használhatom az Aspose.Cells-t .NET Core-ral?**  
+Ya, Aspose.Cells mendukung aplikasi .NET Framework dan .NET Core.
+
+**Bagaimana cara menangani pengecualian saat mengatur margin halaman?**  
+Bungkus kode Anda dalam blok try-catch untuk mengelola potensi kesalahan dengan baik.
+
+**Apakah mungkin untuk menetapkan unit khusus untuk margin selain inci?**  
+Ya, Aspose.Cells mendukung berbagai unit pengukuran; lihat dokumentasi untuk detail lebih lanjut.
+
+**Apa yang harus saya lakukan jika tata letak dokumen saya berubah tiba-tiba setelah mengatur margin?**  
+Verifikasi bahwa semua pengaturan margin diterapkan dengan benar dan periksa apakah ada gaya atau format yang bertentangan.
+
+**Bagaimana saya dapat mengotomatiskan pembuatan laporan Excel dengan Aspose.Cells?**  
+Gunakan API Aspose.Cells untuk membuat, memodifikasi, dan menyimpan file Excel secara terprogram berdasarkan kebutuhan data Anda.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

@@ -170,9 +170,12 @@ To optimize performance:
 By following this guide, you’ve learned to create, configure, and customize pie charts in Excel using Aspose.Cells for Java. This powerful library empowers developers to integrate advanced spreadsheet functionalities within their Java applications seamlessly.
 For further exploration, consider delving into other chart types or extending your data manipulation capabilities with additional features offered by Aspose.Cells.
 ## FAQ Section
-1. **Can I use Aspose.Cells for free?**
-   - Yes, a free trial is available. For full feature access without limitations, you can apply for a temporary license.
-2. **Is it possible to create other chart types using Aspose.Cells?**
-   - Absolutely! You can create bar charts, line graphs, and more by adjusting the `ChartType`.
-3. **How do I handle large datasets in Excel with Java?**
-   - Use efficient data loading techniques and consider streaming for very large files.
+
+**Can I use Aspose.Cells for free?**  
+Yes, a free trial is available. For full feature access without limitations, you can apply for a temporary license.
+
+**Is it possible to create other chart types using Aspose.Cells?**  
+Absolutely! You can create bar charts, line graphs, and more by adjusting the `ChartType`.
+
+**How do I handle large datasets in Excel with Java?**  
+Use efficient data loading techniques and consider streaming for very large files.

@@ -139,16 +139,21 @@ Este tutorial exploró cómo implementar subtotales personalizados con Aspose.Ce
 **Próximos pasos:** Experimente más agregando otras funciones de consolidación o integrando estas funcionalidades en aplicaciones más grandes.
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.Cells para .NET?**
-   - Es una biblioteca que permite a los desarrolladores trabajar con archivos de Excel mediante programación sin necesidad de tener instalado Microsoft Office.
-2. **¿Cómo manejo los errores al calcular fórmulas?**
-   - Asegúrese de que todos los rangos de celdas estén correctamente especificados y verifique si hay referencias circulares en su libro de trabajo.
-3. **¿Puedo aplicar etiquetas de subtotales personalizadas para diferentes funciones?**
-   - Sí, extender el `GetTotalName` método para manejar varios tipos de funciones de consolidación más allá de los promedios.
-4. **¿Aspose.Cells es de uso gratuito?**
-   - Hay una versión de prueba disponible con acceso completo a todas las funciones durante 30 días. Para continuar usándola, se requiere la compra de una licencia.
-5. **¿Puedo procesar varios libros de trabajo a la vez usando esta biblioteca?**
-   - Sí, iterando sobre cada libro de trabajo en un bucle y aplicando operaciones similares a las demostradas anteriormente.
+
+**¿Qué es Aspose.Cells para .NET?**  
+Es una biblioteca que permite a los desarrolladores trabajar con archivos de Excel mediante programación sin necesidad de tener instalado Microsoft Office.
+
+**¿Cómo manejo los errores al calcular fórmulas?**  
+Asegúrese de que todos los rangos de celdas estén correctamente especificados y verifique si hay referencias circulares en su libro de trabajo.
+
+**¿Puedo aplicar etiquetas de subtotales personalizadas para diferentes funciones?**  
+Sí, extender el `GetTotalName` método para manejar varios tipos de funciones de consolidación más allá de los promedios.
+
+**¿Aspose.Cells es de uso gratuito?**  
+Hay una versión de prueba disponible con acceso completo a todas las funciones durante 30 días. Para continuar usándola, se requiere la compra de una licencia.
+
+**¿Puedo procesar varios libros de trabajo a la vez usando esta biblioteca?**  
+Sí, iterando sobre cada libro de trabajo en un bucle y aplicando operaciones similares a las demostradas anteriormente.
 
 ## Recursos
 - [Documentación de Aspose.Cells](https://reference.aspose.com/cells/net/)

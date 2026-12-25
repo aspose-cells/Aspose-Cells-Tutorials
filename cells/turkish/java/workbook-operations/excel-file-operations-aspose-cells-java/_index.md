@@ -165,16 +165,20 @@ Bu çözümleri projelerinize uygulamayı deneyin ve iş akışınızı ne kadar
 
 ## SSS Bölümü
 
-1. **Excel işlemlerinde Java için Aspose.Cells kullanmanın avantajı nedir?**
-   - Karmaşık elektronik tablo görevlerini etkin bir şekilde halletmek için sağlam bir API sağlar.
-2. **Dosyaları ';' dışında farklı ayırıcılarla kaydedebilir miyim?**
-   - Evet, `TxtSaveOptions` Herhangi bir karakterin ayırıcı olarak özelleştirilmesine olanak tanır.
-3. **Çalışma kitabım yavaş yükleniyorsa ne yapmalıyım?**
-   - Excel dosyanızın boyutunu kontrol edin ve uygulamanızdaki bellek kullanımını optimize etmeyi düşünün.
-4. **Aspose.Cells Java desteğini nasıl alabilirim?**
-   - Ziyaret edin [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9) yardım için.
-5. **Bellek sorunları yaşamadan büyük Excel dosyalarını yönetmenin bir yolu var mı?**
-   - Daha büyük veri kümelerini yönetmek için akış API'lerini kullanın ve kaynakları verimli bir şekilde yönetin.
+**Excel işlemlerinde Java için Aspose.Cells kullanmanın avantajı nedir?**  
+Karmaşık elektronik tablo görevlerini etkin bir şekilde halletmek için sağlam bir API sağlar.
+
+**Dosyaları ';' dışında farklı ayırıcılarla kaydedebilir miyim?**  
+Evet, `TxtSaveOptions` Herhangi bir karakterin ayırıcı olarak özelleştirilmesine olanak tanır.
+
+**Çalışma kitabım yavaş yükleniyorsa ne yapmalıyım?**  
+Excel dosyanızın boyutunu kontrol edin ve uygulamanızdaki bellek kullanımını optimize etmeyi düşünün.
+
+**Aspose.Cells Java desteğini nasıl alabilirim?**  
+Ziyaret edin [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9) yardım için.
+
+**Bellek sorunları yaşamadan büyük Excel dosyalarını yönetmenin bir yolu var mı?**  
+Daha büyük veri kümelerini yönetmek için akış API'lerini kullanın ve kaynakları verimli bir şekilde yönetin.
 
 ## Kaynaklar
 

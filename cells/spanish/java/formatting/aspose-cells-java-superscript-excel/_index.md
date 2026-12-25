@@ -157,16 +157,20 @@ Implemente esta solución en su próximo proyecto para optimizar el procesamient
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo aplico el formato de subíndice?**
-   - Similar al superíndice, conjunto `font.setSubscript(true)` en el estilo de fuente de la celda.
-2. **¿Puedo cambiar el tamaño y el color de la fuente junto con el superíndice?**
-   - Sí, modificar otras propiedades del `Font` objeto como `setSize()` o `setColor()` antes de establecer el estilo.
-3. **¿Qué pasa si mi libro de trabajo no se guarda correctamente?**
-   - Asegúrese de tener permisos de escritura para el directorio donde su aplicación intenta guardar el archivo.
-4. **¿Cómo puedo aplicar superíndice a un rango de celdas?**
-   - Itere sobre el rango de celdas deseado y aplique el estilo individualmente.
-5. **¿Aspose.Cells es gratuito?**
-   - Ofrece una prueba gratuita con limitaciones. Para acceder a todo el contenido, considere comprar una licencia.
+**¿Cómo aplico el formato de subíndice?**  
+Similar al superíndice, conjunto `font.setSubscript(true)` en el estilo de fuente de la celda.
+
+**¿Puedo cambiar el tamaño y el color de la fuente junto con el superíndice?**  
+Sí, modificar otras propiedades del `Font` objeto como `setSize()` o `setColor()` antes de establecer el estilo.
+
+**¿Qué pasa si mi libro de trabajo no se guarda correctamente?**  
+Asegúrese de tener permisos de escritura para el directorio donde su aplicación intenta guardar el archivo.
+
+**¿Cómo puedo aplicar superíndice a un rango de celdas?**  
+Itere sobre el rango de celdas deseado y aplique el estilo individualmente.
+
+**¿Aspose.Cells es gratuito?**  
+Ofrece una prueba gratuita con limitaciones. Para acceder a todo el contenido, considere comprar una licencia.
 
 ## Recursos
 

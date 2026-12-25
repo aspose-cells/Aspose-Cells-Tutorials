@@ -160,20 +160,20 @@ Artık Excel görevlerini otomatikleştirmek için güçlü bir araç olan Java 
 
 ## SSS Bölümü
 
-1. **Adlandırılmış bir aralığı nasıl güncellerim?**
-   - Erişim `Name` nesne kullanarak `getNames().get(index)` ve onu değiştir `RefersTo` mülk.
-   
-2. **Adlandırılmış aralıklar birden fazla hücreye yayılabilir mi?**
-   - Evet, ayarlayabilirsiniz `RefersTo` bir hücre aralığına benzer `"=Sheet1!$A$3:$B$10"`.
+**Adlandırılmış bir aralığı nasıl güncellerim?**  
+Erişim `Name` nesne kullanarak `getNames().get(index)` ve onu değiştir `RefersTo` mülk.
 
-3. **Formülüm otomatik olarak güncellenmezse ne olur?**
-   - Aradığınızdan emin olun `book.calculateFormula()` Değerleri veya formülleri ayarladıktan sonra.
+**Adlandırılmış aralıklar birden fazla hücreye yayılabilir mi?**  
+Evet, ayarlayabilirsiniz `RefersTo` bir hücre aralığına benzer `"=Sheet1!$A$3:$B$10"`.
 
-4. **Adlandırılmış bir aralığı nasıl kaldırabilirim?**
-   - Kullanmak `worksheets.getNames().remove(index)` Neresi `index` adlandırılmış aralığın koleksiyondaki pozisyonudur.
+**Formülüm otomatik olarak güncellenmezse ne olur?**  
+Aradığınızdan emin olun `book.calculateFormula()` Değerleri veya formülleri ayarladıktan sonra.
 
-5. **Adlandırılmış aralıkların sayısında herhangi bir sınırlama var mı?**
-   - Teknik olarak sınırlı olsa da, pratik kısıtlamalar çalışma kitabınızın karmaşıklığına ve boyutuna bağlıdır.
+**Adlandırılmış bir aralığı nasıl kaldırabilirim?**  
+Kullanmak `worksheets.getNames().remove(index)` Neresi `index` adlandırılmış aralığın koleksiyondaki pozisyonudur.
+
+**Adlandırılmış aralıkların sayısında herhangi bir sınırlama var mı?**  
+Teknik olarak sınırlı olsa da, pratik kısıtlamalar çalışma kitabınızın karmaşıklığına ve boyutuna bağlıdır.
 
 ## Kaynaklar
 

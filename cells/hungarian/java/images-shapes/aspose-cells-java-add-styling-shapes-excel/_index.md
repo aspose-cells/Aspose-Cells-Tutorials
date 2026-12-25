@@ -149,20 +149,20 @@ Kísérletezz különböző alakzattípusokkal és stílusokkal, vagy integráld
 
 ## GYIK szekció
 
-1. **Az Aspose.Cells mely verziói kompatibilisek a Java 11-gyel?**
-   - 25.3-as és újabb verzióknak kompatibilisnek kell lenniük, de mindig ellenőrizd a kiadási megjegyzéseket az esetleges konkrét követelményekkel kapcsolatban.
-   
-2. **Hogyan alkalmazhatok színátmenetes kitöltést téglalapokon kívül más alakzatokra is?**
-   - A módszer `setOneColorGradient` hasonlóan alkalmazható a kitöltéseket támogató különböző alakzattípusokra.
+**Az Aspose.Cells mely verziói kompatibilisek a Java 11-gyel?**  
+25.3-as és újabb verzióknak kompatibilisnek kell lenniük, de mindig ellenőrizd a kiadási megjegyzéseket az esetleges konkrét követelményekkel kapcsolatban.
 
-3. **Az Aspose.Cells hatékonyan tudja kezelni a nagy Excel fájlokat?**
-   - Igen, megfelelő memóriakezeléssel és könyvtárfrissítésekkel jól kezeli a nagy fájlokat.
+**Hogyan alkalmazhatok színátmenetes kitöltést téglalapokon kívül más alakzatokra is?**  
+A módszer `setOneColorGradient` hasonlóan alkalmazható a kitöltéseket támogató különböző alakzattípusokra.
 
-4. **Milyen gyakori problémák merülnek fel az alakzatok formázásakor az Aspose.Cells-ben?**
-   - Gyakori hibák közé tartozik a helytelen koordinátabeállítások vagy a stílusok alkalmazásának elmulasztása a munkafüzet mentése előtt.
+**Az Aspose.Cells hatékonyan tudja kezelni a nagy Excel fájlokat?**  
+Igen, megfelelő memóriakezeléssel és könyvtárfrissítésekkel jól kezeli a nagy fájlokat.
 
-5. **Hogyan járulhatok hozzá az Aspose.Cells dokumentációjának vagy funkcióinak fejlesztéséhez?**
-   - Lépjen kapcsolatba a közösséggel a saját oldalukon [támogató fórum](https://forum.aspose.com/c/cells/9) és ossza meg visszajelzéseit vagy javaslatait a fejlesztésekre.
+**Milyen gyakori problémák merülnek fel az alakzatok formázásakor az Aspose.Cells-ben?**  
+Gyakori hibák közé tartozik a helytelen koordinátabeállítások vagy a stílusok alkalmazásának elmulasztása a munkafüzet mentése előtt.
+
+**Hogyan járulhatok hozzá az Aspose.Cells dokumentációjának vagy funkcióinak fejlesztéséhez?**  
+Lépjen kapcsolatba a közösséggel a saját oldalukon [támogató fórum](https://forum.aspose.com/c/cells/9) és ossza meg visszajelzéseit vagy javaslatait a fejlesztésekre.
 
 ## Erőforrás
 - **Dokumentáció:** Részletes útmutatók megtekintése itt: [Aspose dokumentáció](https://reference.aspose.com/cells/java/).

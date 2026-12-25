@@ -139,16 +139,21 @@ den här guiden har du lärt dig hur du öppnar och rensar CSV-filer med Aspose.
 Redo att dyka djupare? Försök att implementera dessa lösningar i ditt nästa projekt!
 
 ## FAQ-sektion
-1. **Kan jag ladda CSV-filer direkt från en URL?**
-   - Ja, du kan strömma filen till ett arbetsboksobjekt med hjälp av `Workbook` konstruktor som accepterar en InputStream.
-2. **Vilken teckenkodning stöder Aspose.Cells?**
-   - Den stöder olika kodningar inklusive UTF-8, ISO-8859-1 och mer.
-3. **Hur hanterar jag stora CSV-filer effektivt?**
-   - Bearbeta i bitar eller använd parallella bearbetningstekniker för att optimera minnesanvändningen.
-4. **Finns det en gratisversion av Aspose.Cells för Java?**
-   - Ja, du kan börja med en gratis provperiod för att utforska dess funktioner.
-5. **Kan Aspose.Cells konvertera mellan olika filformat förutom CSV?**
-   - Absolut! Den stöder en mängd olika format som XLSX, PDF och mer.
+
+**Kan jag ladda CSV-filer direkt från en URL?**  
+Ja, du kan strömma filen till ett arbetsboksobjekt med hjälp av `Workbook` konstruktor som accepterar en InputStream.
+
+**Vilken teckenkodning stöder Aspose.Cells?**  
+Den stöder olika kodningar inklusive UTF-8, ISO-8859-1 och mer.
+
+**Hur hanterar jag stora CSV-filer effektivt?**  
+Bearbeta i bitar eller använd parallella bearbetningstekniker för att optimera minnesanvändningen.
+
+**Finns det en gratisversion av Aspose.Cells för Java?**  
+Ja, du kan börja med en gratis provperiod för att utforska dess funktioner.
+
+**Kan Aspose.Cells konvertera mellan olika filformat förutom CSV?**  
+Absolut! Den stöder en mängd olika format som XLSX, PDF och mer.
 
 ## Resurser
 - [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/java/)

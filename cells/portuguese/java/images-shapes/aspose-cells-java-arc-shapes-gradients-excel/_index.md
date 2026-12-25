@@ -170,16 +170,21 @@ Agora você aprendeu a adicionar formas de arco com preenchimentos de gradiente 
 **Próximos passos:** Experimente adicionar formas diferentes ou integrar seus arquivos do Excel em projetos maiores.
 
 ## Seção de perguntas frequentes
-1. **Como começo a usar o Aspose.Cells para Java?**
-   - Instale a biblioteca via Maven/Gradle e aplique uma licença, se necessário.
-2. **Posso adicionar outras formas além de arcos?**
-   - Sim, explore `MsoDrawingType` para várias opções.
-3. **Quais são as melhores práticas para gerenciar arquivos grandes do Excel?**
-   - Use APIs de streaming para manipular dados de forma eficiente.
-4. **Como posso personalizar ainda mais os gradientes?**
-   - Experimente diferentes estilos de gradiente e interrupções de cor.
-5. **O Aspose.Cells Java é gratuito?**
-   - Uma versão de teste está disponível, mas pode ser necessária uma licença para funcionalidade completa.
+
+**Como começo a usar o Aspose.Cells para Java?**  
+Instale a biblioteca via Maven/Gradle e aplique uma licença, se necessário.
+
+**Posso adicionar outras formas além de arcos?**  
+Sim, explore `MsoDrawingType` para várias opções.
+
+**Quais são as melhores práticas para gerenciar arquivos grandes do Excel?**  
+Use APIs de streaming para manipular dados de forma eficiente.
+
+**Como posso personalizar ainda mais os gradientes?**  
+Experimente diferentes estilos de gradiente e interrupções de cor.
+
+**O Aspose.Cells Java é gratuito?**  
+Uma versão de teste está disponível, mas pode ser necessária uma licença para funcionalidade completa.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/cells/java/)

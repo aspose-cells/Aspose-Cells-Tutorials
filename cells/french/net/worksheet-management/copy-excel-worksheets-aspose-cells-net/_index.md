@@ -161,16 +161,20 @@ Prêt à l'essayer ? Implémentez la solution dans votre prochain projet et con
 
 ## Section FAQ
 
-1. **Puis-je copier des cellules formatées à l'aide d'Aspose.Cells ?**
-   - Oui, la mise en forme des cellules est conservée lors de la copie de feuilles de calcul.
-2. **Comment gérer les erreurs lors du chargement d'un fichier ?**
-   - Assurez-vous que vos chemins de fichiers sont corrects et utilisez des blocs try-catch pour gérer les exceptions.
-3. **Est-il possible de copier des règles de mise en forme conditionnelle ?**
-   - Absolument ! Aspose.Cells prend en charge la copie de tous les éléments d'une feuille de calcul, y compris les formats conditionnels.
-4. **Puis-je automatiser ce processus pour plusieurs fichiers ?**
-   - Oui, vous pouvez parcourir un répertoire de classeurs et appliquer la même logique par programmation.
-5. **Que faire si mon classeur contient plusieurs feuilles à copier ?**
-   - Itérer sur le `Worksheets` collecte et utilisation des `Copy` méthode sur chaque feuille de travail selon les besoins.
+**Puis-je copier des cellules formatées à l'aide d'Aspose.Cells ?**  
+Oui, la mise en forme des cellules est conservée lors de la copie de feuilles de calcul.
+
+**Comment gérer les erreurs lors du chargement d'un fichier ?**  
+Assurez-vous que vos chemins de fichiers sont corrects et utilisez des blocs try-catch pour gérer les exceptions.
+
+**Est-il possible de copier des règles de mise en forme conditionnelle ?**  
+Absolument ! Aspose.Cells prend en charge la copie de tous les éléments d'une feuille de calcul, y compris les formats conditionnels.
+
+**Puis-je automatiser ce processus pour plusieurs fichiers ?**  
+Oui, vous pouvez parcourir un répertoire de classeurs et appliquer la même logique par programmation.
+
+**Que faire si mon classeur contient plusieurs feuilles à copier ?**  
+Itérer sur le `Worksheets` collecte et utilisation des `Copy` méthode sur chaque feuille de travail selon les besoins.
 
 ## Ressources
 - [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/)

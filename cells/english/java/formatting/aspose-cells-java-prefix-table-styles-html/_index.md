@@ -160,16 +160,21 @@ This tutorial demonstrated how to use Aspose.Cells for Java to format workbook c
 - Explore additional Aspose.Cells features to further customize outputs.
 
 ## FAQ Section
-1. **What is Aspose.Cells for Java?** 
-   A library enabling developers to manage and convert Excel files within Java applications.
-2. **How do I add more styles to my cells?**
-   Use the `Style` class to adjust formatting options like font size, background color, borders, etc.
-3. **Can I apply different CSS IDs for each table in a workbook?**
-   Yes, set unique CSS IDs using `setTableCssId` for individual sheets or tables as needed.
-4. **What if my Java project doesn't use Maven or Gradle?**
-   Download the JAR files directly from Aspose's [download page](https://releases.aspose.com/cells/java/) and include them in your project build path.
-5. **How do I handle large Excel files efficiently?**
-   Optimize by using streams, processing data in chunks, or leveraging parallel processing where possible.
+
+**What is Aspose.Cells for Java?**  
+A library enabling developers to manage and convert Excel files within Java applications.
+
+**How do I add more styles to my cells?**  
+Use the `Style` class to adjust formatting options like font size, background color, borders, etc.
+
+**Can I apply different CSS IDs for each table in a workbook?**  
+Yes, set unique CSS IDs using `setTableCssId` for individual sheets or tables as needed.
+
+**What if my Java project doesn't use Maven or Gradle?**  
+Download the JAR files directly from Aspose's [download page](https://releases.aspose.com/cells/java/) and include them in your project build path.
+
+**How do I handle large Excel files efficiently?**  
+Optimize by using streams, processing data in chunks, or leveraging parallel processing where possible.
 
 ## Resources
 - **Documentation:** [Aspose.Cells Java Reference](https://reference.aspose.com/cells/java/)

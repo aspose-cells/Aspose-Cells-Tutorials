@@ -126,16 +126,21 @@ Artık, Java için Aspose.Cells kullanarak grafik açıklamalarını özelleşti
 **Sonraki Adımlar**: Bu çözümü bir sonraki projenizde uygulamayı deneyin veya Aspose.Cells'te bulunan daha gelişmiş özelleştirme seçeneklerini keşfedin.
 
 ## SSS Bölümü
-1. **Geçici lisans başvurusu nasıl yapılır?**
-   - Ziyaret edin [Aspose Geçici Lisans](https://purchase.aspose.com/temporary-license/) sayfasına gidin ve kodunuzda uygulamak için talimatları izleyin.
-2. **Bu özelliği farklı versiyonlardaki Excel dosyalarıyla kullanabilir miyim?**
-   - Evet, Aspose.Cells XLSX, XLS vb. dahil olmak üzere çeşitli Excel formatlarını destekler.
-3. **Grafik endeksim yanlışsa ne yapmalıyım?**
-   - Doğru endekse göre doğru grafiğe eriştiğinizden emin olmak için çalışma kitabını iki kez kontrol edin.
-4. **Büyük veri kümeleri için performansı nasıl optimize edebilirim?**
-   - Aspose.Cells'in akış seçeneklerini kullanmayı ve verilerinizin yalnızca gerekli kısımlarını yüklemeyi düşünün.
-5. **Aspose.Cells hakkında daha fazla dokümanı nerede bulabilirim?**
-   - Ziyaret etmek [Aspose Belgeleri](https://reference.aspose.com/cells/java/) kapsamlı kılavuzlar ve API referansları için.
+
+**Geçici lisans başvurusu nasıl yapılır?**  
+Ziyaret edin [Aspose Geçici Lisans](https://purchase.aspose.com/temporary-license/) sayfasına gidin ve kodunuzda uygulamak için talimatları izleyin.
+
+**Bu özelliği farklı versiyonlardaki Excel dosyalarıyla kullanabilir miyim?**  
+Evet, Aspose.Cells XLSX, XLS vb. dahil olmak üzere çeşitli Excel formatlarını destekler.
+
+**Grafik endeksim yanlışsa ne yapmalıyım?**  
+Doğru endekse göre doğru grafiğe eriştiğinizden emin olmak için çalışma kitabını iki kez kontrol edin.
+
+**Büyük veri kümeleri için performansı nasıl optimize edebilirim?**  
+Aspose.Cells'in akış seçeneklerini kullanmayı ve verilerinizin yalnızca gerekli kısımlarını yüklemeyi düşünün.
+
+**Aspose.Cells hakkında daha fazla dokümanı nerede bulabilirim?**  
+Ziyaret etmek [Aspose Belgeleri](https://reference.aspose.com/cells/java/) kapsamlı kılavuzlar ve API referansları için.
 
 ## Kaynaklar
 - **Belgeleme**: Tüm yetenekleri keşfedin [Aspose Hücreleri Java Referansı](https://reference.aspose.com/cells/java/).

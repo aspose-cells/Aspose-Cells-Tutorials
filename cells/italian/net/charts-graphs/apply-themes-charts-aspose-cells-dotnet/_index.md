@@ -131,16 +131,21 @@ In questa guida, hai imparato come sfruttare Aspose.Cells per .NET per applicare
 Inizia a mettere in pratica queste tecniche oggi stesso!
 
 ## Sezione FAQ
-1. **Come posso iniziare a usare Aspose.Cells per .NET?**
-   - Installalo tramite NuGet, come descritto sopra, e inizia esplorando la sua documentazione completa.
-2. **Posso applicare i temi a tutte le serie di grafici contemporaneamente?**
-   - Sì, ripeti `chart.NSeries` per applicare colori tematici a più serie.
-3. **Quali formati di file supporta Aspose.Cells per le applicazioni tematiche?**
-   - Principalmente file Excel (.xlsx), ma supporta anche molti altri formati.
-4. **Come posso risolvere i problemi di rendering dei grafici?**
-   - Controllare l'output della console per eventuali errori, assicurarsi che i percorsi siano corretti e consultare la documentazione di Aspose.Cells per indicazioni.
-5. **Esiste una community o un forum di supporto per ricevere aiuto?**
-   - Visita [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9) per interagire con altri utenti e trovare soluzioni.
+
+**Come posso iniziare a usare Aspose.Cells per .NET?**  
+Installalo tramite NuGet, come descritto sopra, e inizia esplorando la sua documentazione completa.
+
+**Posso applicare i temi a tutte le serie di grafici contemporaneamente?**  
+Sì, ripeti `chart.NSeries` per applicare colori tematici a più serie.
+
+**Quali formati di file supporta Aspose.Cells per le applicazioni tematiche?**  
+Principalmente file Excel (.xlsx), ma supporta anche molti altri formati.
+
+**Come posso risolvere i problemi di rendering dei grafici?**  
+Controllare l'output della console per eventuali errori, assicurarsi che i percorsi siano corretti e consultare la documentazione di Aspose.Cells per indicazioni.
+
+**Esiste una community o un forum di supporto per ricevere aiuto?**  
+Visita [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9) per interagire con altri utenti e trovare soluzioni.
 
 ## Risorse
 - **Documentazione**: Esplora tutte le funzionalità di Aspose.Cells su [Documentazione di Aspose](https://reference.aspose.com/cells/net/).

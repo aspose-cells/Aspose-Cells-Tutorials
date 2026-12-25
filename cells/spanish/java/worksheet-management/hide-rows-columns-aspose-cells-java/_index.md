@@ -123,16 +123,20 @@ Ha aprendido a usar Aspose.Cells con Java para ocultar filas y columnas específ
 
 ## Sección de preguntas frecuentes
 
-1. **¿Puedo ocultar varias filas o columnas a la vez?**
-   - Sí, puedes recorrer los índices y llamar `hideRow()` o `hideColumn()` para cada uno.
-2. **¿Qué sucede con los datos en filas/columnas ocultas?**
-   - Los datos permanecen intactos pero se vuelven invisibles hasta que se revelan.
-3. **¿Cómo puedo mostrar una fila o columna?**
-   - Utilice el `unHideRow(index)` y `unHideColumn(index)` métodos, respectivamente.
-4. **¿Existen limitaciones al utilizar Aspose.Cells con archivos grandes?**
-   - Si bien es eficiente, el rendimiento puede variar según los recursos del sistema y el tamaño del archivo.
-5. **¿Puedo aplicar este método en una aplicación web?**
-   - ¡Por supuesto! Aspose.Cells se integra perfectamente en aplicaciones del lado del servidor basadas en Java.
+**¿Puedo ocultar varias filas o columnas a la vez?**  
+Sí, puedes recorrer los índices y llamar `hideRow()` o `hideColumn()` para cada uno.
+
+**¿Qué sucede con los datos en filas/columnas ocultas?**  
+Los datos permanecen intactos pero se vuelven invisibles hasta que se revelan.
+
+**¿Cómo puedo mostrar una fila o columna?**  
+Utilice el `unHideRow(index)` y `unHideColumn(index)` métodos, respectivamente.
+
+**¿Existen limitaciones al utilizar Aspose.Cells con archivos grandes?**  
+Si bien es eficiente, el rendimiento puede variar según los recursos del sistema y el tamaño del archivo.
+
+**¿Puedo aplicar este método en una aplicación web?**  
+¡Por supuesto! Aspose.Cells se integra perfectamente en aplicaciones del lado del servidor basadas en Java.
 
 ## Recursos
 - [Documentación de Aspose.Cells para Java](https://reference.aspose.com/cells/java/)

@@ -127,16 +127,21 @@ Esta etapa grava o arquivo PDF otimizado no diretório especificado.
 Seguindo este guia, você aprendeu como carregar um arquivo Excel em um `Workbook` objeto e salve-o como um PDF otimizado usando o Aspose.Cells para Java. Essas habilidades são inestimáveis em muitos cenários profissionais onde eficiência e qualidade são primordiais. Pronto para aprimorar suas habilidades? Explore os recursos mais avançados do Aspose.Cells!
 
 ## Seção de perguntas frequentes
-1. **Qual é a versão mínima do JDK necessária para o Aspose.Cells?**
-   - JDK 8 ou superior.
-2. **Como reduzo o tamanho do arquivo PDF usando o Aspose.Cells?**
-   - Usar `PdfSaveOptions` com tipos de otimização como `MINIMUM_SIZE`.
-3. **O Aspose.Cells pode manipular arquivos complexos do Excel com macros?**
-   - Sim, mas certos recursos podem exigir uma licença paga para funcionalidade completa.
-4. **Existe um limite para o número de planilhas que posso converter para PDF?**
-   - Não há limite inerente, mas o desempenho pode variar com base nos recursos do sistema.
-5. **Como solucionar problemas de caminho de arquivo no Aspose.Cells?**
-   - Certifique-se de que todos os diretórios estejam especificados corretamente e acessíveis pelo seu aplicativo Java.
+
+**Qual é a versão mínima do JDK necessária para o Aspose.Cells?**  
+JDK 8 ou superior.
+
+**Como reduzo o tamanho do arquivo PDF usando o Aspose.Cells?**  
+Usar `PdfSaveOptions` com tipos de otimização como `MINIMUM_SIZE`.
+
+**O Aspose.Cells pode manipular arquivos complexos do Excel com macros?**  
+Sim, mas certos recursos podem exigir uma licença paga para funcionalidade completa.
+
+**Existe um limite para o número de planilhas que posso converter para PDF?**  
+Não há limite inerente, mas o desempenho pode variar com base nos recursos do sistema.
+
+**Como solucionar problemas de caminho de arquivo no Aspose.Cells?**  
+Certifique-se de que todos os diretórios estejam especificados corretamente e acessíveis pelo seu aplicativo Java.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/cells/java/)

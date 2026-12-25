@@ -172,16 +172,21 @@ Az Aspose.Cells használatakor vegye figyelembe a következőket:
 Ez az oktatóanyag bemutatta, hogyan használható az Aspose.Cells Java-ban Excel-fájlok betöltésére, munkalapok elérésére, PDF-könyvjelzők létrehozására és a munkafüzet navigálható PDF formátumban történő mentésére. Ezek a lépések hatékony adatkezelést tesznek lehetővé, és javítják a felhasználói interakciót az összetett táblázatokkal. Fedezze fel az Aspose.Cells további funkcióit további kísérletezéssel.
 
 ## GYIK szekció
-1. **Hogyan kezeljem a nagy Excel fájlokat?**
-   - Bontsd le a műveleteket kisebb feladatokra, és alkalmazz hatékony memóriagyakorlatokat.
-2. **Testreszabhatom a könyvjelzők megjelenését PDF-ekben?**
-   - A megjelenés módosítása a következő opciókkal lehetséges: `PdfSaveOptions`.
-3. **Az Aspose.Cells Java kompatibilis az Excel összes verziójával?**
-   - Igen, támogatja a különböző verziókat, beleértve a régebbi formátumokat is, mint például `.xls` és az újabbak, mint például `.xlsx`.
-4. **Mi van, ha hibákba ütközöm a PDF konvertálás során?**
-   - Ellenőrizd a metódusok által kiváltott kivételeket, és győződj meg róla, hogy a függvénykönyvtárad verziója naprakész.
-5. **Hogyan férhetek hozzá az Aspose.Cells ügyfélszolgálatához?**
-   - Látogatás [Aspose támogatói fóruma](https://forum.aspose.com/c/cells/9) segítségért problémák vagy kérdések esetén.
+
+**Hogyan kezeljem a nagy Excel fájlokat?**  
+Bontsd le a műveleteket kisebb feladatokra, és alkalmazz hatékony memóriagyakorlatokat.
+
+**Testreszabhatom a könyvjelzők megjelenését PDF-ekben?**  
+A megjelenés módosítása a következő opciókkal lehetséges: `PdfSaveOptions`.
+
+**Az Aspose.Cells Java kompatibilis az Excel összes verziójával?**  
+Igen, támogatja a különböző verziókat, beleértve a régebbi formátumokat is, mint például `.xls` és az újabbak, mint például `.xlsx`.
+
+**Mi van, ha hibákba ütközöm a PDF konvertálás során?**  
+Ellenőrizd a metódusok által kiváltott kivételeket, és győződj meg róla, hogy a függvénykönyvtárad verziója naprakész.
+
+**Hogyan férhetek hozzá az Aspose.Cells ügyfélszolgálatához?**  
+Látogatás [Aspose támogatói fóruma](https://forum.aspose.com/c/cells/9) segítségért problémák vagy kérdések esetén.
 
 ## Erőforrás
 - Dokumentáció: [Aspose.Cells Java referencia](https://reference.aspose.com/cells/java/)

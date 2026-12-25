@@ -146,16 +146,21 @@ I den här handledningen har vi utforskat hur man skapar arbetsböcker, anpassar
 För att utforska Aspose.Cells funktioner ytterligare, fördjupa dig i [dokumentation](https://reference.aspose.com/cells/java/) eller experimentera med olika konfigurationer för att passa dina behov.
 
 ## FAQ-sektion
-1. **Hur ändrar jag standardpappersstorleken?**
-   - Använda `customPaperSize()` metoden i PageSetup-klassen.
-2. **Kan Aspose.Cells hantera stora Excel-filer effektivt?**
-   - Ja, den är utformad för att hantera stora datamängder med optimerad prestanda.
-3. **Krävs en licens för att använda Aspose.Cells?**
-   - En gratis provperiod är tillgänglig, men en licens krävs för kommersiellt bruk.
-4. **Hur konverterar jag en Excel-fil till PDF med hjälp av Java?**
-   - Använd `save()` metod med `SaveFormat.PDF`.
-5. **Vilka är några vanliga problem när man ställer in anpassade pappersstorlekar?**
-   - Se till att måtten överensstämmer med skrivarens kapacitet och kontrollera din miljökonfiguration.
+
+**Hur ändrar jag standardpappersstorleken?**  
+Använda `customPaperSize()` metoden i PageSetup-klassen.
+
+**Kan Aspose.Cells hantera stora Excel-filer effektivt?**  
+Ja, den är utformad för att hantera stora datamängder med optimerad prestanda.
+
+**Krävs en licens för att använda Aspose.Cells?**  
+En gratis provperiod är tillgänglig, men en licens krävs för kommersiellt bruk.
+
+**Hur konverterar jag en Excel-fil till PDF med hjälp av Java?**  
+Använd `save()` metod med `SaveFormat.PDF`.
+
+**Vilka är några vanliga problem när man ställer in anpassade pappersstorlekar?**  
+Se till att måtten överensstämmer med skrivarens kapacitet och kontrollera din miljökonfiguration.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/cells/java/)

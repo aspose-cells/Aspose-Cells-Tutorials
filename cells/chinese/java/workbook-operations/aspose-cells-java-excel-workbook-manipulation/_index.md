@@ -134,16 +134,21 @@ Aspose.Cells for Java 与数据库和 Web 服务完美集成，增强了其在�
 **后续步骤**：尝试 Aspose.Cells 的其他功能，例如图表操作或数据验证，以加深您的理解。
 
 ## 常见问题解答部分
-1. **如何高效地处理大型 Excel 文件？**
-   - 利用 Aspose.Cells 提供的流和内存管理技术。
-2. **我可以在 Web 应用程序中使用 Aspose.Cells for Java 吗？**
-   - 是的，它与大多数服务器端技术无缝集成。
-3. **我可以将 Aspose.Cells 工作簿保存为哪些格式？**
-   - 格式包括 PDF、XLSX、CSV 等。
-4. **如何处理依赖于外部数据源的公式？**
-   - 确保外部引用可访问或提供虚拟值以供测试。
-5. **有免费版本的 Aspose.Cells Java 吗？**
-   - 试用版功能有限。购买后即可获得完整访问权限。
+
+**如何高效地处理大型 Excel 文件？**  
+利用 Aspose.Cells 提供的流和内存管理技术。
+
+**我可以在 Web 应用程序中使用 Aspose.Cells for Java 吗？**  
+是的，它与大多数服务器端技术无缝集成。
+
+**我可以将 Aspose.Cells 工作簿保存为哪些格式？**  
+格式包括 PDF、XLSX、CSV 等。
+
+**如何处理依赖于外部数据源的公式？**  
+确保外部引用可访问或提供虚拟值以供测试。
+
+**有免费版本的 Aspose.Cells Java 吗？**  
+试用版功能有限。购买后即可获得完整访问权限。
 
 ## 资源
 - **文档**： [Aspose Cells 文档](https://reference.aspose.com/cells/java/)

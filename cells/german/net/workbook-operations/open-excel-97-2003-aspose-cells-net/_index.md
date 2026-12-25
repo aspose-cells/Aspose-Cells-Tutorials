@@ -152,20 +152,20 @@ Versuchen Sie, diese Lösung in Ihren Projekten zu implementieren und sehen Sie,
 
 ## FAQ-Bereich (H2)
 
-1. **Wie konvertiere ich eine Excel 97-2003-Datei in ein neueres Format?**
-   - Verwenden Sie die `Workbook.Save` Methode mit einem anderen Dateiformat, wie `SaveFormat.Xlsx`.
+**Wie konvertiere ich eine Excel 97-2003-Datei in ein neueres Format?**  
+Verwenden Sie die `Workbook.Save` Methode mit einem anderen Dateiformat, wie `SaveFormat.Xlsx`.
 
-2. **Kann Aspose.Cells beschädigte Excel-Dateien verarbeiten?**
-   - Es bietet eine robuste Fehlerbehandlung, stellt aber vor der Verarbeitung immer die Datenintegrität sicher.
+**Kann Aspose.Cells beschädigte Excel-Dateien verarbeiten?**  
+Es bietet eine robuste Fehlerbehandlung, stellt aber vor der Verarbeitung immer die Datenintegrität sicher.
 
-3. **Gibt es Unterstützung für Multithreading in Aspose.Cells?**
-   - Obwohl Aspose.Cells threadsicher ist, sollten Vorgänge an derselben Arbeitsmappeninstanz sorgfältig verwaltet werden.
+**Gibt es Unterstützung für Multithreading in Aspose.Cells?**  
+Obwohl Aspose.Cells threadsicher ist, sollten Vorgänge an derselben Arbeitsmappeninstanz sorgfältig verwaltet werden.
 
-4. **Welche Probleme treten häufig beim Öffnen von Excel-Dateien mit Aspose.Cells auf?**
-   - Falsche Dateipfade und nicht unterstützte Formate können Fehler verursachen. Stellen Sie sicher, dass `LoadOptions` verwendet werden.
+**Welche Probleme treten häufig beim Öffnen von Excel-Dateien mit Aspose.Cells auf?**  
+Falsche Dateipfade und nicht unterstützte Formate können Fehler verursachen. Stellen Sie sicher, dass `LoadOptions` verwendet werden.
 
-5. **Wie aktualisiere ich meine Testlizenz auf eine Vollversion?**
-   - Besuchen [Asposes Kaufseite](https://purchase.aspose.com/buy) um eine Lizenz zu erwerben oder wenden Sie sich für weitere Einzelheiten an den Vertrieb.
+**Wie aktualisiere ich meine Testlizenz auf eine Vollversion?**  
+Besuchen [Asposes Kaufseite](https://purchase.aspose.com/buy) um eine Lizenz zu erwerben oder wenden Sie sich für weitere Einzelheiten an den Vertrieb.
 
 ## Ressourcen
 

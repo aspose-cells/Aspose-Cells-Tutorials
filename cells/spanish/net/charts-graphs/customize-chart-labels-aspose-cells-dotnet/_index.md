@@ -127,16 +127,21 @@ Ya domina la personalización de etiquetas de gráficos en archivos de Excel con
 ¿Próximos pasos? Explora más de lo que ofrece Aspose.Cells consultando su completa documentación o experimentando con otras funciones, como los tipos de gráficos y el formato avanzado.
 
 ## Sección de preguntas frecuentes
-1. **¿Para qué se utiliza Aspose.Cells para .NET?**
-   - Es una biblioteca para automatizar tareas de Excel en aplicaciones .NET, incluida la creación, modificación y exportación de hojas de cálculo.
-2. **¿Puedo personalizar otros gráficos además de los circulares?**
-   - Sí, el enfoque se puede adaptar para gráficos de barras, de líneas y tipos de gráficos más complejos.
-3. **¿Cómo funciona la localización con Aspose.Cells?**
-   - Mediante el uso `GlobalizationSettings`Puede adaptar el contenido en función de la configuración cultural definida por los identificadores locales (LCID).
-4. **¿Es posible gestionar archivos grandes de Excel de manera eficiente?**
-   - Por supuesto, Aspose.Cells admite varias técnicas de optimización para manejar grandes conjuntos de datos.
-5. **¿Qué debo hacer si las etiquetas del gráfico no cambian como se esperaba?**
-   - Vuelve a comprobar tu `GetOtherName` lógica del método y garantizar que la configuración regional del sistema del libro de trabajo coincida con sus expectativas.
+
+**¿Para qué se utiliza Aspose.Cells para .NET?**  
+Es una biblioteca para automatizar tareas de Excel en aplicaciones .NET, incluida la creación, modificación y exportación de hojas de cálculo.
+
+**¿Puedo personalizar otros gráficos además de los circulares?**  
+Sí, el enfoque se puede adaptar para gráficos de barras, de líneas y tipos de gráficos más complejos.
+
+**¿Cómo funciona la localización con Aspose.Cells?**  
+Mediante el uso `GlobalizationSettings`Puede adaptar el contenido en función de la configuración cultural definida por los identificadores locales (LCID).
+
+**¿Es posible gestionar archivos grandes de Excel de manera eficiente?**  
+Por supuesto, Aspose.Cells admite varias técnicas de optimización para manejar grandes conjuntos de datos.
+
+**¿Qué debo hacer si las etiquetas del gráfico no cambian como se esperaba?**  
+Vuelve a comprobar tu `GetOtherName` lógica del método y garantizar que la configuración regional del sistema del libro de trabajo coincida con sus expectativas.
 
 ## Recursos
 - [Documentación de Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

@@ -158,20 +158,20 @@ Bu çözümü uygulamaya hazır mısınız? Bugün deneyin ve Aspose.Cells'in Ex
 
 ## SSS Bölümü
 
-1. **Aspose.Cells for .NET kullanmanın temel faydası nedir?**
-   - Birden fazla dosya formatına güçlü destek sağlar ve bu da onu platformlar arası veri paylaşımı için ideal hale getirir.
+**Aspose.Cells for .NET kullanmanın temel faydası nedir?**  
+Birden fazla dosya formatına güçlü destek sağlar ve bu da onu platformlar arası veri paylaşımı için ideal hale getirir.
 
-2. **Büyük çalışma kitaplarını performans sorunları yaşamadan nasıl yönetebilirim?**
-   - Nesneleri elden çıkararak ve dosyaları toplu olarak işleyerek bellek kullanımını optimize edin.
+**Büyük çalışma kitaplarını performans sorunları yaşamadan nasıl yönetebilirim?**  
+Nesneleri elden çıkararak ve dosyaları toplu olarak işleyerek bellek kullanımını optimize edin.
 
-3. **Aspose.Cells Excel dosyalarını resim formatına dönüştürebilir mi?**
-   - Evet, PNG ve JPEG gibi çeşitli resim formatlarına dönüşümü destekliyor.
+**Aspose.Cells Excel dosyalarını resim formatına dönüştürebilir mi?**  
+Evet, PNG ve JPEG gibi çeşitli resim formatlarına dönüşümü destekliyor.
 
-4. **Farklı formatlardaki dosyaları otomatik olarak kaydetmenin bir yolu var mı?**
-   - Dosyaları programlı olarak toplu olarak dönüştürmek için işlemi C# kullanarak betikleyebilirsiniz.
+**Farklı formatlardaki dosyaları otomatik olarak kaydetmenin bir yolu var mı?**  
+Dosyaları programlı olarak toplu olarak dönüştürmek için işlemi C# kullanarak betikleyebilirsiniz.
 
-5. **Geliştirme sırasında lisansım sona ererse ne yapmalıyım?**
-   - Kesintisiz testlere devam edebilmek için geçici lisans başvurusunda bulunun.
+**Geliştirme sırasında lisansım sona ererse ne yapmalıyım?**  
+Kesintisiz testlere devam edebilmek için geçici lisans başvurusunda bulunun.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/)

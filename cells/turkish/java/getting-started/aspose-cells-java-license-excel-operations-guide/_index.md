@@ -185,20 +185,20 @@ Artık Java'da Aspose.Cells'i nasıl kuracağınızı, Excel dosyalarını nası
 
 ## SSS Bölümü
 
-1. **Aspose.Cells için lisans nasıl alabilirim?**
-   - Aspose web sitesi üzerinden ücretsiz denemeye başlayabilir veya geçici lisans başvurusunda bulunabilirsiniz.
+**Aspose.Cells için lisans nasıl alabilirim?**  
+Aspose web sitesi üzerinden ücretsiz denemeye başlayabilir veya geçici lisans başvurusunda bulunabilirsiniz.
 
-2. **Java'da Aspose.Cells'i kullanmak için sistem gereksinimleri nelerdir?**
-   - Uyumlu bir JDK sürümü ve Maven veya Gradle'ı destekleyen bir IDE gereklidir.
+**Java'da Aspose.Cells'i kullanmak için sistem gereksinimleri nelerdir?**  
+Uyumlu bir JDK sürümü ve Maven veya Gradle'ı destekleyen bir IDE gereklidir.
 
-3. **Excel dosyalarını PDF'ye dönüştürmek için Aspose.Cells'i kullanabilir miyim?**
-   - Evet, Aspose.Cells Excel dosyalarının PDF olarak kaydedilmesini destekler.
+**Excel dosyalarını PDF'ye dönüştürmek için Aspose.Cells'i kullanabilir miyim?**  
+Evet, Aspose.Cells Excel dosyalarının PDF olarak kaydedilmesini destekler.
 
-4. **Aspose.Cells kullanarak Excel dosyasındaki grafikleri değiştirmek mümkün müdür?**
-   - Kesinlikle, çalışma sayfalarınızdaki grafik verilerine erişebilir ve bunları düzenleyebilirsiniz.
+**Aspose.Cells kullanarak Excel dosyasındaki grafikleri değiştirmek mümkün müdür?**  
+Kesinlikle, çalışma sayfalarınızdaki grafik verilerine erişebilir ve bunları düzenleyebilirsiniz.
 
-5. **Aspose.Cells ile büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**
-   - Daha iyi performans için akış tabanlı işlemleri kullanın ve kaynakları özenle yönetin.
+**Aspose.Cells ile büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**  
+Daha iyi performans için akış tabanlı işlemleri kullanın ve kaynakları özenle yönetin.
 
 ## Kaynaklar
 

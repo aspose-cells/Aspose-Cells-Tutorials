@@ -175,20 +175,20 @@ Bây giờ bạn đã biết cách đọc và xử lý hiệu quả các tệp C
 
 ## Phần Câu hỏi thường gặp
 
-1. **Nếu tệp CSV của tôi vẫn hiển thị sự cố mã hóa thì sao?**
-   - Đảm bảo rằng tất cả các mã hóa ký tự đều được xác định và hỗ trợ chính xác bởi cài đặt TxtLoadOptions.
-   
-2. **Tôi có thể xử lý các tệp CSV lớn một cách hiệu quả bằng Aspose.Cells không?**
-   - Có, sử dụng các chiến lược như xử lý khối hoặc tối ưu hóa việc sử dụng bộ nhớ có thể giúp quản lý các tập dữ liệu lớn một cách hiệu quả.
+**Nếu tệp CSV của tôi vẫn hiển thị sự cố mã hóa thì sao?**  
+Đảm bảo rằng tất cả các mã hóa ký tự đều được xác định và hỗ trợ chính xác bởi cài đặt TxtLoadOptions.
 
-3. **Có thể xử lý các định dạng tệp khác ngoài CSV không?**
-   - Chắc chắn rồi! Aspose.Cells hỗ trợ nhiều loại tệp khác nhau bao gồm cả sổ làm việc Excel và bạn có thể chuyển đổi giữa chúng một cách liền mạch.
+**Tôi có thể xử lý các tệp CSV lớn một cách hiệu quả bằng Aspose.Cells không?**  
+Có, sử dụng các chiến lược như xử lý khối hoặc tối ưu hóa việc sử dụng bộ nhớ có thể giúp quản lý các tập dữ liệu lớn một cách hiệu quả.
 
-4. **Làm thế nào để tích hợp giải pháp này với đường truyền dữ liệu hiện có?**
-   - Aspose.Cells có thể là một phần trong quy trình ETL của bạn; hãy đảm bảo logic ứng dụng của bạn phù hợp với khả năng tích hợp liền mạch của thư viện.
+**Có thể xử lý các định dạng tệp khác ngoài CSV không?**  
+Chắc chắn rồi! Aspose.Cells hỗ trợ nhiều loại tệp khác nhau bao gồm cả sổ làm việc Excel và bạn có thể chuyển đổi giữa chúng một cách liền mạch.
 
-5. **Một số lỗi thường gặp khi sử dụng Aspose.Cells cho .NET là gì?**
-   - Các vấn đề thường gặp bao gồm xử lý đường dẫn không chính xác và bỏ qua việc thiết lập các tùy chọn mã hóa phù hợp, có thể dẫn đến hỏng dữ liệu hoặc lỗi.
+**Làm thế nào để tích hợp giải pháp này với đường truyền dữ liệu hiện có?**  
+Aspose.Cells có thể là một phần trong quy trình ETL của bạn; hãy đảm bảo logic ứng dụng của bạn phù hợp với khả năng tích hợp liền mạch của thư viện.
+
+**Một số lỗi thường gặp khi sử dụng Aspose.Cells cho .NET là gì?**  
+Các vấn đề thường gặp bao gồm xử lý đường dẫn không chính xác và bỏ qua việc thiết lập các tùy chọn mã hóa phù hợp, có thể dẫn đến hỏng dữ liệu hoặc lỗi.
 
 ## Tài nguyên
 

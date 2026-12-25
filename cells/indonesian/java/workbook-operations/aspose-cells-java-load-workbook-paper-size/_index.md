@@ -139,16 +139,21 @@ Sepanjang tutorial ini, Anda telah mempelajari cara memuat buku kerja dari direk
 Untuk lebih mengeksplorasi Aspose.Cells, pertimbangkan untuk mempelajari dokumentasinya yang lengkap atau bereksperimen dengan fitur yang lebih canggih seperti manipulasi data dan pembuatan bagan. Langkah Anda berikutnya dapat berupa mengintegrasikan keterampilan ini ke dalam aplikasi yang lebih besar atau mengoptimalkan alur kerja yang ada.
 
 ## GYIK szekció
-1. **Apa itu Aspose.Cells untuk Java?**
-   - Pustaka yang canggih untuk mengelola berkas Excel secara terprogram dalam aplikasi Java.
-2. **Hogyan tudom beállítani az Aspose.Cells-t a projektemben?**
-   - Gunakan Maven atau Gradle untuk menyertakan dependensi dan konfigurasikan proyek Anda sebagaimana mestinya.
-3. **Használhatom az Aspose.Cells-t licenc vásárlása nélkül?**
-   - Ya, Anda dapat memulai dengan lisensi uji coba gratis yang tersedia di situs web mereka.
-4. **Bagaimana cara memeriksa apakah ukuran kertas lembar kerja otomatis?**
-   - Használd a `isAutomaticPaperSize()` metode dari `PageSetup` kelas dari suatu `Worksheet`.
-5. **Apa masalah umum saat menggunakan Aspose.Cells untuk Java?**
-   - Jalur berkas salah, dependensi hilang, dan tidak mengelola sumber daya dengan benar.
+
+**Apa itu Aspose.Cells untuk Java?**  
+Pustaka yang canggih untuk mengelola berkas Excel secara terprogram dalam aplikasi Java.
+
+**Hogyan tudom beállítani az Aspose.Cells-t a projektemben?**  
+Gunakan Maven atau Gradle untuk menyertakan dependensi dan konfigurasikan proyek Anda sebagaimana mestinya.
+
+**Használhatom az Aspose.Cells-t licenc vásárlása nélkül?**  
+Ya, Anda dapat memulai dengan lisensi uji coba gratis yang tersedia di situs web mereka.
+
+**Bagaimana cara memeriksa apakah ukuran kertas lembar kerja otomatis?**  
+Használd a `isAutomaticPaperSize()` metode dari `PageSetup` kelas dari suatu `Worksheet`.
+
+**Apa masalah umum saat menggunakan Aspose.Cells untuk Java?**  
+Jalur berkas salah, dependensi hilang, dan tidak mengelola sumber daya dengan benar.
 
 ## Erőforrás
 Untuk informasi lebih lanjut, jelajahi sumber daya berikut:

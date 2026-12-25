@@ -126,16 +126,21 @@ Dalam tutorial ini, kami telah membahas cara mengekstrak dan menyimpan gambar la
 Siap untuk mencobanya? Pelajari dokumentasinya dan mulailah menerapkannya!
 
 ## GYIK szekció
-1. **Mire használják az Aspose.Cells for .NET-et?**
-   - Ini adalah pustaka untuk membuat, memanipulasi, dan mengonversi berkas spreadsheet dalam aplikasi .NET.
-2. **Dapatkah saya menggunakan Aspose.Cells dengan format file yang berbeda?**
-   - Ya, ini mendukung berbagai format termasuk XLSX, CSV, ODS, dan banyak lagi.
-3. **Apakah ada biaya yang dikenakan saat menggunakan Aspose.Cells?**
-   - Anda dapat memulai dengan uji coba gratis; untuk akses penuh, pembelian atau lisensi sementara tersedia.
-4. **Bagaimana cara menangani file besar secara efisien di .NET dengan Aspose.Cells?**
-   - Gunakan teknik yang menghemat memori seperti membuang objek dan aliran dengan benar.
-5. **Bisakah saya mengekstrak gambar dari bagian lain spreadsheet selain latar belakang?**
-   - Ya, Aspose.Cells memungkinkan ekstraksi gambar yang tertanam dalam sel atau sebagai bagian dari bagan.
+
+**Mire használják az Aspose.Cells for .NET-et?**  
+Ini adalah pustaka untuk membuat, memanipulasi, dan mengonversi berkas spreadsheet dalam aplikasi .NET.
+
+**Dapatkah saya menggunakan Aspose.Cells dengan format file yang berbeda?**  
+Ya, ini mendukung berbagai format termasuk XLSX, CSV, ODS, dan banyak lagi.
+
+**Apakah ada biaya yang dikenakan saat menggunakan Aspose.Cells?**  
+Anda dapat memulai dengan uji coba gratis; untuk akses penuh, pembelian atau lisensi sementara tersedia.
+
+**Bagaimana cara menangani file besar secara efisien di .NET dengan Aspose.Cells?**  
+Gunakan teknik yang menghemat memori seperti membuang objek dan aliran dengan benar.
+
+**Bisakah saya mengekstrak gambar dari bagian lain spreadsheet selain latar belakang?**  
+Ya, Aspose.Cells memungkinkan ekstraksi gambar yang tertanam dalam sel atau sebagai bagian dari bagan.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

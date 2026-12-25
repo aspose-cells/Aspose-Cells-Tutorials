@@ -184,23 +184,6 @@ Dans ce tutoriel, vous avez appris comment **java merge excel cells** pour **cre
 - Essayez différentes plages de cellules et observez comment la mise en page change.  
 - Explorez la [documentation Aspose](https://reference.aspose.com/cells/java/) pour des fonctionnalités avancées telles que la mise en forme conditionnelle et l’insertion de formules.
 
-## Section FAQ
-
-1. **Puis‑je fusionner des cellules non contiguës avec Aspose.Cells ?**  
-   - Non, seules les plages de cellules contiguës peuvent être fusionnées.
-
-2. **Comment gérer les exceptions lors de la fusion ou de la dés‑fusion ?**  
-   - Utilisez des blocs try‑catch pour gérer les erreurs potentielles et garantir l’intégrité du fichier.
-
-3. **Est‑il possible d’annuler la fusion sans enregistrer le fichier ?**  
-   - Les modifications sont immédiates en mémoire mais doivent être enregistrées pour persister dans le fichier Excel.
-
-4. **Que faire en cas de problèmes de performance avec de gros fichiers ?**  
-   - Envisagez d’utiliser des flux ou de mettre à jour votre version d’Aspose.Cells pour une meilleure efficacité.
-
-5. **Où trouver plus de ressources sur les fonctionnalités d’Aspose.Cells ?**  
-   - Visitez la [documentation Aspose](https://reference.aspose.com/cells/java/) et parcourez les forums communautaires pour obtenir de l’aide.
-
 ## Questions fréquemment posées
 
 **Q : Aspose.Cells prend‑il en charge la fusion de cellules dans des classeurs protégés par mot de passe ?**  
@@ -217,6 +200,21 @@ R : Utilisez la méthode `isMerged()` sur un objet `Cell` pour vérifier s’i
 
 **Q : Comment définir l’alignement du texte à l’intérieur d’un en‑tête fusionné ?**  
 R : Après la fusion, récupérez la cellule en haut à gauche et modifiez sa propriété `Style` (par ex. `setHorizontalAlignment(HorizontalAlignmentType.CENTER)`).
+
+**Q: Puis‑je fusionner des cellules non contiguës avec Aspose.Cells ?**  
+R: Non, seules les plages de cellules contiguës peuvent être fusionnées.
+
+**Q: Comment gérer les exceptions lors de la fusion ou de la dés‑fusion ?**  
+R: Utilisez des blocs try‑catch pour gérer les erreurs potentielles et garantir l’intégrité du fichier.
+
+**Q: Est‑il possible d’annuler la fusion sans enregistrer le fichier ?**  
+R: Les modifications sont immédiates en mémoire mais doivent être enregistrées pour persister dans le fichier Excel.
+
+**Q: Que faire en cas de problèmes de performance avec de gros fichiers ?**  
+R: Envisagez d’utiliser des flux ou de mettre à jour votre version d’Aspose.Cells pour une meilleure efficacité.
+
+**Q: Où trouver plus de ressources sur les fonctionnalités d’Aspose.Cells ?**  
+R: Visitez la [documentation Aspose](https://reference.aspose.com/cells/java/) et parcourez les forums communautaires pour obtenir de l’aide.
 
 ## Ressources
 - **Documentation :** Explorez les guides détaillés sur [Aspose Documentation](https://reference.aspose.com/cells/java/).  

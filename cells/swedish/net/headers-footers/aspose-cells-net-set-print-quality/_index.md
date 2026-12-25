@@ -144,20 +144,20 @@ Agera idag och implementera denna kraftfulla funktion i dina projekt!
 
 ## FAQ-sektion
 
-1. **Vilken är den maximala utskriftskvaliteten jag kan ställa in?**
-   - Du kan ställa in upp till 600 dpi, vilket ger högupplösta utskrifter för detaljerade dokument.
+**Vilken är den maximala utskriftskvaliteten jag kan ställa in?**  
+Du kan ställa in upp till 600 dpi, vilket ger högupplösta utskrifter för detaljerade dokument.
 
-2. **Kan jag använda Aspose.Cells utan att köpa en licens?**
-   - Ja, du kan börja med en gratis provperiod eller tillfällig licens, men det har begränsningar vad gäller funktioner och användningstid.
+**Kan jag använda Aspose.Cells utan att köpa en licens?**  
+Ja, du kan börja med en gratis provperiod eller tillfällig licens, men det har begränsningar vad gäller funktioner och användningstid.
 
-3. **Hur hanterar jag stora Excel-filer effektivt i .NET med hjälp av Aspose.Cells?**
-   - Använd effektiva minneshanteringstekniker som objekthantering och strömbehandling för att optimera prestanda.
+**Hur hanterar jag stora Excel-filer effektivt i .NET med hjälp av Aspose.Cells?**  
+Använd effektiva minneshanteringstekniker som objekthantering och strömbehandling för att optimera prestanda.
 
-4. **Finns det stöd för andra filformat förutom Excel?**
-   - Ja, Aspose.Cells stöder olika format inklusive CSV, JSON, PDF och mer.
+**Finns det stöd för andra filformat förutom Excel?**  
+Ja, Aspose.Cells stöder olika format inklusive CSV, JSON, PDF och mer.
 
-5. **Kan jag ändra utskriftsinställningar programmatiskt i befintliga filer?**
-   - Absolut! Du kan läsa in en befintlig arbetsbok och justera dess utskriftskvalitet enligt ovan.
+**Kan jag ändra utskriftsinställningar programmatiskt i befintliga filer?**  
+Absolut! Du kan läsa in en befintlig arbetsbok och justera dess utskriftskvalitet enligt ovan.
 
 ## Resurser
 - [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/)

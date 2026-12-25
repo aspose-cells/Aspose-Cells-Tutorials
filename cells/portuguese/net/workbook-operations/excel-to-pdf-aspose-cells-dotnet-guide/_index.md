@@ -127,20 +127,20 @@ Pronto para experimentar? Comece integrando o Aspose.Cells ao seu próximo proje
 
 ## Seção de perguntas frequentes
 
-1. **Qual é o principal caso de uso do Aspose.Cells?**
-   - Converter arquivos do Excel para vários formatos, incluindo PDF.
-   
-2. **Posso converter várias planilhas de uma pasta de trabalho em arquivos PDF separados?**
-   - Sim, iterando em cada planilha e salvando-as individualmente.
+**Qual é o principal caso de uso do Aspose.Cells?**  
+Converter arquivos do Excel para vários formatos, incluindo PDF.
 
-3. **É possível personalizar a saída do PDF (por exemplo, adicionando marcas d'água)?**
-   - O Aspose.Cells oferece opções de personalização, como definir propriedades de configuração de página antes da conversão.
+**Posso converter várias planilhas de uma pasta de trabalho em arquivos PDF separados?**  
+Sim, iterando em cada planilha e salvando-as individualmente.
 
-4. **Como o Aspose.Cells lida com arquivos grandes do Excel?**
-   - Ele gerencia o uso de memória com eficiência, mas o desempenho pode ser otimizado simplificando seus documentos do Excel sempre que possível.
+**É possível personalizar a saída do PDF (por exemplo, adicionando marcas d'água)?**  
+O Aspose.Cells oferece opções de personalização, como definir propriedades de configuração de página antes da conversão.
 
-5. **Quais são as limitações de usar uma licença de teste gratuita?**
-   - A versão de teste pode ter restrições quanto ao tamanho do arquivo ou aos recursos de conversão; considere obter uma licença temporária para obter a funcionalidade completa durante o teste.
+**Como o Aspose.Cells lida com arquivos grandes do Excel?**  
+Ele gerencia o uso de memória com eficiência, mas o desempenho pode ser otimizado simplificando seus documentos do Excel sempre que possível.
+
+**Quais são as limitações de usar uma licença de teste gratuita?**  
+A versão de teste pode ter restrições quanto ao tamanho do arquivo ou aos recursos de conversão; considere obter uma licença temporária para obter a funcionalidade completa durante o teste.
 
 ## Recursos
 

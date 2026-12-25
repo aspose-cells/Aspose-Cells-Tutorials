@@ -198,20 +198,20 @@ Ready to give it a try? Start implementing these techniques in your projects tod
 
 ## FAQ Section
 
-1. **How do I handle unsupported OLE object formats?**
-   - For unknown or unsupported formats, use the `FileFormatType.Unknown` case and implement custom logic as needed.
+**How do I handle unsupported OLE object formats?**  
+For unknown or unsupported formats, use the `FileFormatType.Unknown` case and implement custom logic as needed.
 
-2. **Can Aspose.Cells handle large Excel files efficiently?**
-   - Yes, it's optimized for performance. Consider batch processing for very large datasets to maintain efficiency.
+**Can Aspose.Cells handle large Excel files efficiently?**  
+Yes, it's optimized for performance. Consider batch processing for very large datasets to maintain efficiency.
 
-3. **What if my extracted file format is incorrect?**
-   - Double-check the `FileFormatType` in your switch statement and ensure correct mapping of formats.
+**What if my extracted file format is incorrect?**  
+Double-check the `FileFormatType` in your switch statement and ensure correct mapping of formats.
 
-4. **Is Aspose.Cells .NET free to use?**
-   - You can start with a 30-day free trial, and purchase licenses for extended usage.
+**Is Aspose.Cells .NET free to use?**  
+You can start with a 30-day free trial, and purchase licenses for extended usage.
 
-5. **How do I integrate extracted OLE objects into other systems?**
-   - Use standard file I/O operations or integration tools to move files to your desired system.
+**How do I integrate extracted OLE objects into other systems?**  
+Use standard file I/O operations or integration tools to move files to your desired system.
 
 ## Resources
 - **Documentation:** [Aspose.Cells .NET Documentation](https://reference.aspose.com/cells/net/)

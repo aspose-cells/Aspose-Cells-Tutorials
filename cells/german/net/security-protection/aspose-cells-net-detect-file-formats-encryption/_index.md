@@ -133,16 +133,21 @@ Sie können nun Dateiformate erkennen und den Verschlüsselungsstatus mit Aspose
 Versuchen Sie noch heute, diese Techniken in Ihren Projekten zu implementieren und sehen Sie, welchen Unterschied sie machen können!
 
 ## FAQ-Bereich
-1. **Wie gehe ich mit nicht unterstützten Dateiformaten um?**
-   - Überprüfen Sie die Aspose.Cells-Dokumentation auf Aktualisierungen der unterstützten Formate oder konvertieren Sie Dateien mithilfe von Tools von Drittanbietern in ein kompatibles Format.
-2. **Kann ich Verschlüsselungsprüfungen in Stapelprozessen automatisieren?**
-   - Ja, verwenden Sie Schleifen und Sammlungen, um mehrere Dateien gleichzeitig zu verarbeiten und stellen Sie sicher, dass der Verschlüsselungsstatus jeder einzelnen Datei überprüft wird.
-3. **Was passiert, wenn meine Anwendung beim Erkennen von Dateiformaten abstürzt?**
-   - Stellen Sie sicher, dass Sie die neueste Version von Aspose.Cells verwenden. Überprüfen Sie die Fehlerprotokolle auf spezifische Probleme im Zusammenhang mit Dateipfaden oder nicht unterstützten Formaten.
-4. **Ist es möglich, Aspose.Cells mit anderen Datendiensten zu integrieren?**
-   - Auf jeden Fall! Nutzen Sie APIs und SDKs von Diensten wie Azure, AWS oder Google Cloud, um die Funktionalität zu erweitern.
-5. **Wie lange ist die kostenlose Testversion von Aspose.Cells gültig?**
-   - Die kostenlose Testversion bietet Ihnen für einen begrenzten Zeitraum (in der Regel 30 Tage) vollen Zugriff auf alle Funktionen. Anschließend empfiehlt sich der Erwerb einer temporären Lizenz zur längeren Evaluierung.
+
+**Wie gehe ich mit nicht unterstützten Dateiformaten um?**  
+Überprüfen Sie die Aspose.Cells-Dokumentation auf Aktualisierungen der unterstützten Formate oder konvertieren Sie Dateien mithilfe von Tools von Drittanbietern in ein kompatibles Format.
+
+**Kann ich Verschlüsselungsprüfungen in Stapelprozessen automatisieren?**  
+Ja, verwenden Sie Schleifen und Sammlungen, um mehrere Dateien gleichzeitig zu verarbeiten und stellen Sie sicher, dass der Verschlüsselungsstatus jeder einzelnen Datei überprüft wird.
+
+**Was passiert, wenn meine Anwendung beim Erkennen von Dateiformaten abstürzt?**  
+Stellen Sie sicher, dass Sie die neueste Version von Aspose.Cells verwenden. Überprüfen Sie die Fehlerprotokolle auf spezifische Probleme im Zusammenhang mit Dateipfaden oder nicht unterstützten Formaten.
+
+**Ist es möglich, Aspose.Cells mit anderen Datendiensten zu integrieren?**  
+Auf jeden Fall! Nutzen Sie APIs und SDKs von Diensten wie Azure, AWS oder Google Cloud, um die Funktionalität zu erweitern.
+
+**Wie lange ist die kostenlose Testversion von Aspose.Cells gültig?**  
+Die kostenlose Testversion bietet Ihnen für einen begrenzten Zeitraum (in der Regel 30 Tage) vollen Zugriff auf alle Funktionen. Anschließend empfiehlt sich der Erwerb einer temporären Lizenz zur längeren Evaluierung.
 
 ## Ressourcen
 - [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/)

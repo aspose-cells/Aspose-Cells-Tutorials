@@ -122,16 +122,22 @@ Vous avez appris à charger des classeurs Excel, à accéder aux feuilles de cal
 - Expérimentez différentes règles de validation pour comprendre leur impact sur l’intégrité des données.
 **Appel à l'action :** Essayez d’implémenter ces solutions dans vos projets pour rationaliser vos tâches Excel !
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Cells pour Java ?**
-   - Il s'agit d'une bibliothèque permettant aux applications Java de lire, d'écrire et de manipuler des fichiers Excel par programmation.
-2. **Puis-je utiliser Aspose.Cells avec de grands classeurs ?**
-   - Oui, mais pensez aux optimisations de performances comme le chargement uniquement des feuilles nécessaires et une gestion efficace de la mémoire.
-3. **Comment appliquer plusieurs validations à une seule zone de cellule ?**
-   - Accéder à différents objets de validation dans la feuille de calcul `Validations` collection et les configurer selon les besoins.
-4. **Quels types de fichiers Excel sont pris en charge par Aspose.Cells pour Java ?**
-   - Il prend en charge divers formats, notamment XLSX, XLSM, CSV, etc.
-5. **Existe-t-il un moyen d’automatiser les mises à jour de validation sur plusieurs classeurs ?**
-   - Oui, écrivez ces opérations dans la logique de votre application pour les appliquer en masse.
+
+**Qu'est-ce qu'Aspose.Cells pour Java ?**  
+Il s'agit d'une bibliothèque permettant aux applications Java de lire, d'écrire et de manipuler des fichiers Excel par programmation.
+
+**Puis-je utiliser Aspose.Cells avec de grands classeurs ?**  
+Oui, mais pensez aux optimisations de performances comme le chargement uniquement des feuilles nécessaires et une gestion efficace de la mémoire.
+
+**Comment appliquer plusieurs validations à une seule zone de cellule ?**  
+Accéder à différents objets de validation dans la feuille de calcul `Validations` collection et les configurer selon les besoins.
+
+**Quels types de fichiers Excel sont pris en charge par Aspose.Cells pour Java ?**  
+Il prend en charge divers formats, notamment XLSX, XLSM, CSV, etc.
+
+**Existe-t-il un moyen d’automatiser les mises à jour de validation sur plusieurs classeurs ?**  
+Oui, écrivez ces opérations dans la logique de votre application pour les appliquer en masse.
+
 ## Ressources
 - **Documentation:** [Documentation d'Aspose.Cells pour Java](https://reference.aspose.com/cells/java/)
 - **Télécharger la bibliothèque :** [Téléchargements d'Aspose.Cells](https://releases.aspose.com/cells/java/)

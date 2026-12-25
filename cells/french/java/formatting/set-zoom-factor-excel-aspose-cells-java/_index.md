@@ -115,20 +115,21 @@ Vous avez appris à définir le facteur de zoom d'une feuille de calcul avec Asp
 Les prochaines étapes pourraient inclure l’exploration de manipulations Excel plus complexes ou l’automatisation des processus de génération de rapports.
 
 ## Section FAQ
-1. **Quel est le niveau de zoom maximal que je peux définir avec Aspose.Cells ?**
-   - Vous pouvez définir n'importe quelle valeur entière comprise entre 10 et 400 comme facteur de zoom.
 
-2. **Puis-je modifier le zoom de plusieurs feuilles de calcul à la fois ?**
-   - Oui, itérez sur votre `WorksheetCollection` pour appliquer les modifications à toutes les feuilles.
+**Quel est le niveau de zoom maximal que je peux définir avec Aspose.Cells ?**  
+Vous pouvez définir n'importe quelle valeur entière comprise entre 10 et 400 comme facteur de zoom.
 
-3. **Est-il possible de revenir au niveau de zoom par défaut par programmation ?**
-   - Le fait de remettre le facteur de zoom à 100 restaure la vue par défaut.
+**Puis-je modifier le zoom de plusieurs feuilles de calcul à la fois ?**  
+Oui, itérez sur votre `WorksheetCollection` pour appliquer les modifications à toutes les feuilles.
 
-4. **Comment Aspose.Cells gère-t-il les fichiers Excel volumineux en termes de performances ?**
-   - Il est optimisé pour les performances, mais pensez à diviser les très gros classeurs en classeurs plus petits si possible.
+**Est-il possible de revenir au niveau de zoom par défaut par programmation ?**  
+Le fait de remettre le facteur de zoom à 100 restaure la vue par défaut.
 
-5. **Puis-je utiliser cette fonctionnalité avec d’autres langages de programmation pris en charge par Aspose.Cells ?**
-   - Oui, des fonctionnalités similaires existent pour .NET et d’autres plates-formes prises en charge par Aspose.Cells.
+**Comment Aspose.Cells gère-t-il les fichiers Excel volumineux en termes de performances ?**  
+Il est optimisé pour les performances, mais pensez à diviser les très gros classeurs en classeurs plus petits si possible.
+
+**Puis-je utiliser cette fonctionnalité avec d’autres langages de programmation pris en charge par Aspose.Cells ?**  
+Oui, des fonctionnalités similaires existent pour .NET et d’autres plates-formes prises en charge par Aspose.Cells.
 
 ## Ressources
 - **Documentation:** [Documentation Java d'Aspose.Cells](https://reference.aspose.com/cells/java/)

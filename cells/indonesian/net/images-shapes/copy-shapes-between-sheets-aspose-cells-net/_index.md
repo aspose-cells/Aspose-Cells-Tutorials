@@ -204,18 +204,14 @@ Untuk eksplorasi lebih lanjut, kunjungi dokumentasi mereka di [situs web resmi](
 
 ## GYIK szekció
 
-1. **Apa yang saya perlukan untuk menginstal Aspose.Cells di proyek .NET saya?**
-   
-   Gunakan perintah .NET CLI atau Konsol Manajer Paket yang disediakan untuk menambahkan Aspose.Cells ke proyek Anda.
+**Apa yang saya perlukan untuk menginstal Aspose.Cells di proyek .NET saya?**  
+Gunakan perintah .NET CLI atau Konsol Manajer Paket yang disediakan untuk menambahkan Aspose.Cells ke proyek Anda.
 
-2. **Dapatkah saya menggunakan Aspose.Cells dengan versi Visual Studio yang lebih lama?**
-   
-   Ya, ini kompatibel dengan sebagian besar versi Visual Studio terbaru; periksa kompatibilitas versi tertentu pada halaman dokumentasi mereka.
+**Dapatkah saya menggunakan Aspose.Cells dengan versi Visual Studio yang lebih lama?**  
+Ya, ini kompatibel dengan sebagian besar versi Visual Studio terbaru; periksa kompatibilitas versi tertentu pada halaman dokumentasi mereka.
 
-3. **Bagaimana cara mengelola penggunaan memori secara efektif saat bekerja dengan file Excel besar di .NET?**
-   
-   Buang benda-benda dan tutup aliran air setelah digunakan. Pertimbangkan untuk memproses data dalam potongan-potongan jika kinerja menjadi masalah.
+**Bagaimana cara mengelola penggunaan memori secara efektif saat bekerja dengan file Excel besar di .NET?**  
+Buang benda-benda dan tutup aliran air setelah digunakan. Pertimbangkan untuk memproses data dalam potongan-potongan jika kinerja menjadi masalah.
 
-4. **Bisakah Aspose.Cells menangani bentuk kompleks seperti gambar dan bagan?**
-   
-   Ya, mendukung penyalinan berbagai bentuk, termasuk gambar, bagan, dan kotak teks.
+**Bisakah Aspose.Cells menangani bentuk kompleks seperti gambar dan bagan?**  
+Ya, mendukung penyalinan berbagai bentuk, termasuk gambar, bagan, dan kotak teks.

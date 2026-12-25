@@ -140,16 +140,21 @@ Agora, você já deve ter um conhecimento sólido de como criar, salvar e baixar
 Incentivamos você a tentar implementar essas soluções em seus projetos, explorar outras funcionalidades e participar da [Fórum Aspose](https://forum.aspose.com/c/cells/9) para apoio e discussões da comunidade.
 
 ## Seção de perguntas frequentes
-1. **Como lidar com grandes conjuntos de dados com Aspose.Cells?**
-   - Use técnicas eficientes de processamento de dados e considere dividir as tarefas em operações menores para gerenciar a memória de forma eficaz.
-2. **Aspose.Cells pode ser usado em aplicativos web?**
-   - Com certeza, ele se integra perfeitamente com ambientes ASP.NET para manipulação robusta de arquivos Excel no lado do servidor.
-3. **Quais são as opções de licenciamento para o Aspose.Cells?**
-   - As opções variam de uma licença de teste gratuita a licenças comerciais temporárias e completas. Visite [Licenciamento Aspose](https://purchase.aspose.com/buy) para maiores informações.
-4. **Há suporte disponível caso eu encontre problemas com o Aspose.Cells?**
-   - Sim, você pode acessar a documentação detalhada em [Documentação Aspose](https://reference.aspose.com/cells/net/) e faça perguntas no fórum da comunidade.
-5. **Quais são algumas práticas recomendadas ao usar o Aspose.Cells para geração de PDF?**
-   - Usar `PdfSaveOptions` para ajustar suas configurações de saída e garantir desempenho ideal gerenciando recursos de forma eficaz.
+
+**Como lidar com grandes conjuntos de dados com Aspose.Cells?**  
+Use técnicas eficientes de processamento de dados e considere dividir as tarefas em operações menores para gerenciar a memória de forma eficaz.
+
+**Aspose.Cells pode ser usado em aplicativos web?**  
+Com certeza, ele se integra perfeitamente com ambientes ASP.NET para manipulação robusta de arquivos Excel no lado do servidor.
+
+**Quais são as opções de licenciamento para o Aspose.Cells?**  
+As opções variam de uma licença de teste gratuita a licenças comerciais temporárias e completas. Visite [Licenciamento Aspose](https://purchase.aspose.com/buy) para maiores informações.
+
+**Há suporte disponível caso eu encontre problemas com o Aspose.Cells?**  
+Sim, você pode acessar a documentação detalhada em [Documentação Aspose](https://reference.aspose.com/cells/net/) e faça perguntas no fórum da comunidade.
+
+**Quais são algumas práticas recomendadas ao usar o Aspose.Cells para geração de PDF?**  
+Usar `PdfSaveOptions` para ajustar suas configurações de saída e garantir desempenho ideal gerenciando recursos de forma eficaz.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/cells/net/)

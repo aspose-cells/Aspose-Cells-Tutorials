@@ -198,20 +198,20 @@ Bu çözümleri uygulamaya hazır mısınız? Tarafından sağlanan belgelere g�
 
 ## SSS Bölümü
 
-1. **Aspose.Cells ile büyük Excel dosyalarını nasıl işlerim?**  
-   Belleği verimli bir şekilde yönetmek için akış API'lerini kullanın veya verileri parçalar halinde işleyin.
+**Aspose.Cells ile büyük Excel dosyalarını nasıl işlerim?**  
+Belleği verimli bir şekilde yönetmek için akış API'lerini kullanın veya verileri parçalar halinde işleyin.
 
-2. **Birden fazla çalışma sayfasını aynı anda dışa aktarabilir miyim?**  
-   Evet, yinelemeyi deneyin `WorksheetCollection` ve ayarları tek tek uygulayın.
+**Birden fazla çalışma sayfasını aynı anda dışa aktarabilir miyim?**  
+Evet, yinelemeyi deneyin `WorksheetCollection` ve ayarları tek tek uygulayın.
 
-3. **Yazdırma alanım yanlış şekilde dışa aktarılırsa ne yapmalıyım?**  
-   Kaydetmeden önce aralık sözdiziminizi iki kez kontrol edin ve doğru ayarlandığından emin olun.
+**Yazdırma alanım yanlış şekilde dışa aktarılırsa ne yapmalıyım?**  
+Kaydetmeden önce aralık sözdiziminizi iki kez kontrol edin ve doğru ayarlandığından emin olun.
 
-4. **Aspose.Cells tüm Excel formatlarıyla uyumlu mudur?**  
-   Evet, XLS, XLSX, CSV gibi çeşitli formatları destekler.
+**Aspose.Cells tüm Excel formatlarıyla uyumlu mudur?**  
+Evet, XLS, XLSX, CSV gibi çeşitli formatları destekler.
 
-5. **Aspose.Cells Java için ek örnekleri nerede bulabilirim?**  
-   Ziyaret edin [resmi belgeler](https://reference.aspose.com/cells/java/) veya kod örneklerini inceleyin [GitHub deposu](https://github.com/aspose-cells/Aspose.Cells-for-Java).
+**Aspose.Cells Java için ek örnekleri nerede bulabilirim?**  
+Ziyaret edin [resmi belgeler](https://reference.aspose.com/cells/java/) veya kod örneklerini inceleyin [GitHub deposu](https://github.com/aspose-cells/Aspose.Cells-for-Java).
 
 ## Kaynaklar
 

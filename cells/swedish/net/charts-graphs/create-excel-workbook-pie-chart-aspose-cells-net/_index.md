@@ -208,20 +208,20 @@ Att skapa Excel-arbetsböcker med cirkeldiagram med Aspose.Cells för .NET är e
 
 ## FAQ-sektion
 
-1. **Hur installerar jag Aspose.Cells för .NET?**
-   - Använd .NET CLI eller pakethanteraren enligt beskrivningen i installationsavsnittet.
+**Hur installerar jag Aspose.Cells för .NET?**  
+Använd .NET CLI eller pakethanteraren enligt beskrivningen i installationsavsnittet.
 
-2. **Kan jag använda Aspose.Cells gratis?**
-   - En gratis provperiod är tillgänglig, men en licens krävs för utökade funktioner och kommersiell användning.
+**Kan jag använda Aspose.Cells gratis?**  
+En gratis provperiod är tillgänglig, men en licens krävs för utökade funktioner och kommersiell användning.
 
-3. **Vilka diagramtyper kan jag skapa med Aspose.Cells?**
-   - Förutom cirkeldiagram kan du skapa stapeldiagram, linjediagram, spridningsdiagram, ytdiagram och mer med Aspose.Cells.
+**Vilka diagramtyper kan jag skapa med Aspose.Cells?**  
+Förutom cirkeldiagram kan du skapa stapeldiagram, linjediagram, spridningsdiagram, ytdiagram och mer med Aspose.Cells.
 
-4. **Hur hanterar jag stora datamängder i Excel med Aspose.Cells?**
-   - Använd bibliotekets effektiva datahanteringsfunktioner för att hantera och bearbeta stora datamängder effektivt.
+**Hur hanterar jag stora datamängder i Excel med Aspose.Cells?**  
+Använd bibliotekets effektiva datahanteringsfunktioner för att hantera och bearbeta stora datamängder effektivt.
 
-5. **Är Aspose.Cells kompatibelt med alla versioner av .NET?**
-   - Ja, den är kompatibel med ett brett utbud av .NET Frameworks och .NET Core-versioner.
+**Är Aspose.Cells kompatibelt med alla versioner av .NET?**  
+Ja, den är kompatibel med ett brett utbud av .NET Frameworks och .NET Core-versioner.
 
 ## Nyckelordsrekommendationer
 - "Aspose.Cells för .NET"

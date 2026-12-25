@@ -134,20 +134,20 @@ Now that you've learned how to effectively find cells containing numbers and str
 
 ## FAQ Section
 
-1. **What is Aspose.Cells for .NET used for?**
-   - It's a library for managing Excel files, including creating, modifying, and extracting data programmatically.
+**What is Aspose.Cells for .NET used for?**  
+It's a library for managing Excel files, including creating, modifying, and extracting data programmatically.
 
-2. **How do I install Aspose.Cells in my .NET project?**
-   - Use the .NET CLI or Package Manager Console commands provided above to add it as a dependency.
+**How do I install Aspose.Cells in my .NET project?**  
+Use the .NET CLI or Package Manager Console commands provided above to add it as a dependency.
 
-3. **Can I search for cells using partial strings?**
-   - Yes, by setting `opts.LookAtType` to `LookAtType.Contains`.
+**Can I search for cells using partial strings?**  
+Yes, by setting `opts.LookAtType` to `LookAtType.Contains`.
 
-4. **What should I do if my search returns no results?**
-   - Double-check the data type and values you're searching for; ensure they exist in your dataset.
+**What should I do if my search returns no results?**  
+Double-check the data type and values you're searching for; ensure they exist in your dataset.
 
-5. **Is Aspose.Cells only for .NET applications?**
-   - While this tutorial focuses on .NET, Aspose also provides libraries for other platforms like Java and Python.
+**Is Aspose.Cells only for .NET applications?**  
+While this tutorial focuses on .NET, Aspose also provides libraries for other platforms like Java and Python.
 
 ## Resources
 - [Aspose.Cells Documentation](https://reference.aspose.com/cells/net/)

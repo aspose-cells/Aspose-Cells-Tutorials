@@ -155,16 +155,21 @@ Deze tutorial demonstreerde hoe je Aspose.Cells voor Java kunt gebruiken om werk
 - Ontdek de extra functies van Aspose.Cells om de uitvoer verder aan te passen.
 
 ## FAQ-sectie
-1. **Wat is Aspose.Cells voor Java?** 
-   Een bibliotheek waarmee ontwikkelaars Excel-bestanden in Java-toepassingen kunnen beheren en converteren.
-2. **Hoe voeg ik meer stijlen toe aan mijn cellen?**
-   Gebruik de `Style` klasse om opmaakopties zoals lettergrootte, achtergrondkleur, randen, etc. aan te passen.
-3. **Kan ik verschillende CSS-ID's toepassen voor elke tabel in een werkmap?**
-   Ja, stel unieke CSS-ID's in met `setTableCssId` voor afzonderlijke vellen of tabellen, indien nodig.
-4. **Wat als mijn Java-project Maven of Gradle niet gebruikt?**
-   Download de JAR-bestanden rechtstreeks van Aspose's [downloadpagina](https://releases.aspose.com/cells/java/) en neem ze op in het bouwpad van uw project.
-5. **Hoe kan ik grote Excel-bestanden efficiënt verwerken?**
-   Optimaliseer door gebruik te maken van streams, gegevens in delen te verwerken of waar mogelijk parallelle verwerking te benutten.
+
+**Wat is Aspose.Cells voor Java?**  
+Een bibliotheek waarmee ontwikkelaars Excel-bestanden in Java-toepassingen kunnen beheren en converteren.
+
+**Hoe voeg ik meer stijlen toe aan mijn cellen?**  
+Gebruik de `Style` klasse om opmaakopties zoals lettergrootte, achtergrondkleur, randen, etc. aan te passen.
+
+**Kan ik verschillende CSS-ID's toepassen voor elke tabel in een werkmap?**  
+Ja, stel unieke CSS-ID's in met `setTableCssId` voor afzonderlijke vellen of tabellen, indien nodig.
+
+**Wat als mijn Java-project Maven of Gradle niet gebruikt?**  
+Download de JAR-bestanden rechtstreeks van Aspose's [downloadpagina](https://releases.aspose.com/cells/java/) en neem ze op in het bouwpad van uw project.
+
+**Hoe kan ik grote Excel-bestanden efficiënt verwerken?**  
+Optimaliseer door gebruik te maken van streams, gegevens in delen te verwerken of waar mogelijk parallelle verwerking te benutten.
 
 ## Bronnen
 - **Documentatie:** [Aspose.Cells Java-referentie](https://reference.aspose.com/cells/java/)

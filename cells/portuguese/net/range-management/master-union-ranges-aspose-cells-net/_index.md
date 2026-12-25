@@ -132,16 +132,21 @@ Parabéns! Você dominou como executar e estilizar operações de união em inte
 Pronto para dar o próximo passo? Implemente essas técnicas em seus projetos hoje mesmo!
 
 ## Seção de perguntas frequentes
-1. **Como posso aplicar um estilo a vários intervalos não contíguos?**
-   - Use o `Union` método para combiná-los e então aplicar estilos conforme demonstrado acima.
-2. **E se minha operação de união retornar intervalos sobrepostos?**
-   - O `Union` O método lida com sobreposições por meio da mesclagem em blocos contíguos.
-3. **Posso aplicar formatação condicional usando Aspose.Cells?**
-   - Sim, explore o `ConditionalFormatting` classe para estilo avançado baseado em valores de células.
-4. **Como lidar com arquivos muito grandes do Excel com o Aspose.Cells?**
-   - Considere processar em lotes e otimizar seu código para melhorar o desempenho.
-5. **É possível integrar operações Aspose.Cells em um aplicativo web?**
-   - Com certeza, desde que o ambiente do servidor suporte aplicativos .NET.
+
+**Como posso aplicar um estilo a vários intervalos não contíguos?**  
+Use o `Union` método para combiná-los e então aplicar estilos conforme demonstrado acima.
+
+**E se minha operação de união retornar intervalos sobrepostos?**  
+O `Union` O método lida com sobreposições por meio da mesclagem em blocos contíguos.
+
+**Posso aplicar formatação condicional usando Aspose.Cells?**  
+Sim, explore o `ConditionalFormatting` classe para estilo avançado baseado em valores de células.
+
+**Como lidar com arquivos muito grandes do Excel com o Aspose.Cells?**  
+Considere processar em lotes e otimizar seu código para melhorar o desempenho.
+
+**É possível integrar operações Aspose.Cells em um aplicativo web?**  
+Com certeza, desde que o ambiente do servidor suporte aplicativos .NET.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/cells/net/)

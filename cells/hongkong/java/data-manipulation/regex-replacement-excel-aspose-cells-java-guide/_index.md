@@ -146,16 +146,20 @@ workbook.save(outDir + "/RegexReplace_out.xlsx");
 
 ## 常見問題部分
 
-1. **如何配置正規表示式選項以區分大小寫？**
-   - 使用 `replace.setCaseSensitive(true);` 啟用區分大小寫的替換。
-2. **我可以替換工作簿中多個工作表上的文字嗎？**
-   - 是的，提供的程式碼片段會取代整個工作簿中所有可存取儲存格的文字。
-3. **如果我的正規表示式模式沒有如預期般運作怎麼辦？**
-   - 仔細檢查您的模式語法並確保它正確地轉義為 Java 的正規表示式引擎。
-4. **在哪裡可以找到有關 Aspose.Cells 的其他資源？**
-   - 訪問 [Aspose 文檔](https://reference.aspose.com/cells/java/) 以獲得全面的指南和範例。
-5. **有沒有辦法在不購買許可證的情況下測試我的實作？**
-   - 是的，請先從免費試用開始 [取得免費試用](https://releases。aspose.com/cells/java/).
+**如何配置正規表示式選項以區分大小寫？**  
+使用 `replace.setCaseSensitive(true);` 啟用區分大小寫的替換。
+
+**我可以替換工作簿中多個工作表上的文字嗎？**  
+是的，提供的程式碼片段會取代整個工作簿中所有可存取儲存格的文字。
+
+**如果我的正規表示式模式沒有如預期般運作怎麼辦？**  
+仔細檢查您的模式語法並確保它正確地轉義為 Java 的正規表示式引擎。
+
+**在哪裡可以找到有關 Aspose.Cells 的其他資源？**  
+訪問 [Aspose 文檔](https://reference.aspose.com/cells/java/) 以獲得全面的指南和範例。
+
+**有沒有辦法在不購買許可證的情況下測試我的實作？**  
+是的，請先從免費試用開始 [取得免費試用](https://releases。aspose.com/cells/java/).
 
 ## 資源
 - 文件: [Aspose.Cells Java文檔](https://reference.aspose.com/cells/java/)

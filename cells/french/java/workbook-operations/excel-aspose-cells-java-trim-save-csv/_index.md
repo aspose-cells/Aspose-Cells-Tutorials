@@ -129,16 +129,21 @@ Nous avons exploré comment exploiter les puissantes fonctionnalités d'Aspose.C
 Pour une exploration plus approfondie, envisagez de plonger dans des fonctionnalités plus avancées offertes par Aspose.Cells.
 
 ## Section FAQ
-1. **Quelle est la configuration système requise pour utiliser Aspose.Cells en Java ?**
-   - JDK 8 ou supérieur et tout IDE moderne comme IntelliJ IDEA ou Eclipse.
-2. **Comment puis-je obtenir un essai gratuit d'Aspose.Cells pour Java ?**
-   - Téléchargez-le directement depuis [Page des sorties d'Aspose](https://releases.aspose.com/cells/java/).
-3. **Aspose.Cells peut-il gérer efficacement les fichiers Excel volumineux ?**
-   - Oui, mais la surveillance de l’utilisation de la mémoire et l’optimisation des chemins de code sont cruciales.
-4. **Dans quels formats puis-je convertir Excel à l'aide d'Aspose.Cells ?**
-   - Outre le format CSV, vous pouvez enregistrer au format XLSX, PDF, HTML, etc.
-5. **Comment gérer les lignes et les colonnes vides lors de l'enregistrement au format CSV ?**
-   - Utiliser `TxtSaveOptions` avec `setTrimLeadingBlankRowAndColumn(true)` pour les options de coupe.
+
+**Quelle est la configuration système requise pour utiliser Aspose.Cells en Java ?**  
+JDK 8 ou supérieur et tout IDE moderne comme IntelliJ IDEA ou Eclipse.
+
+**Comment puis-je obtenir un essai gratuit d'Aspose.Cells pour Java ?**  
+Téléchargez-le directement depuis [Page des sorties d'Aspose](https://releases.aspose.com/cells/java/).
+
+**Aspose.Cells peut-il gérer efficacement les fichiers Excel volumineux ?**  
+Oui, mais la surveillance de l’utilisation de la mémoire et l’optimisation des chemins de code sont cruciales.
+
+**Dans quels formats puis-je convertir Excel à l'aide d'Aspose.Cells ?**  
+Outre le format CSV, vous pouvez enregistrer au format XLSX, PDF, HTML, etc.
+
+**Comment gérer les lignes et les colonnes vides lors de l'enregistrement au format CSV ?**  
+Utiliser `TxtSaveOptions` avec `setTrimLeadingBlankRowAndColumn(true)` pour les options de coupe.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/cells/java/)

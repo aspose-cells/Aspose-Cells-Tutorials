@@ -146,20 +146,20 @@ Bây giờ bạn đã nắm vững những điều cơ bản về xử lý tệp
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để cài đặt Aspose.Cells trên các IDE khác nhau?**
-   Bạn có thể sử dụng .NET CLI hoặc Package Manager Console trong Visual Studio để thêm gói.
+**Làm thế nào để cài đặt Aspose.Cells trên các IDE khác nhau?**  
+Bạn có thể sử dụng .NET CLI hoặc Package Manager Console trong Visual Studio để thêm gói.
 
-2. **Tôi có thể xử lý nhiều biểu đồ trong một tệp ODS không?**
-   Vâng, lặp lại `worksheet.Charts` để truy cập tất cả các biểu đồ có sẵn.
+**Tôi có thể xử lý nhiều biểu đồ trong một tệp ODS không?**  
+Vâng, lặp lại `worksheet.Charts` để truy cập tất cả các biểu đồ có sẵn.
 
-3. **Điều gì xảy ra nếu chỉ số biểu đồ nằm ngoài phạm vi?**
-   Sẽ có ngoại lệ được đưa ra. Đảm bảo rằng các chỉ mục của bạn nằm trong giới hạn của bộ sưu tập.
+**Điều gì xảy ra nếu chỉ số biểu đồ nằm ngoài phạm vi?**  
+Sẽ có ngoại lệ được đưa ra. Đảm bảo rằng các chỉ mục của bạn nằm trong giới hạn của bộ sưu tập.
 
-4. **Làm thế nào để quản lý các tệp lớn bằng Aspose.Cells?**
-   Tối ưu hóa bằng cách chỉ tải những phần cần thiết và loại bỏ các vật thể ngay lập tức.
+**Làm thế nào để quản lý các tệp lớn bằng Aspose.Cells?**  
+Tối ưu hóa bằng cách chỉ tải những phần cần thiết và loại bỏ các vật thể ngay lập tức.
 
-5. **Có cách nào để xử lý các ngoại lệ trong quá trình xử lý biểu đồ không?**
-   Triển khai các khối try-catch xung quanh mã của bạn để xử lý lỗi hiệu quả.
+**Có cách nào để xử lý các ngoại lệ trong quá trình xử lý biểu đồ không?**  
+Triển khai các khối try-catch xung quanh mã của bạn để xử lý lỗi hiệu quả.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/)

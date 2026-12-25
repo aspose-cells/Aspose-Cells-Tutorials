@@ -176,16 +176,21 @@ Sperimenta funzionalità aggiuntive, come la convalida dei dati o la generazione
 Prova a implementare la soluzione oggi stesso e scopri di più su cosa Aspose.Cells per Java ha da offrire!
 
 ## Sezione FAQ
-1. **Che cos'è Aspose.Cells per Java?**
-   - Una libreria che consente di leggere, scrivere e manipolare file Excel nelle applicazioni Java.
-2. **Come posso iniziare a usare Aspose.Cells?**
-   - Scarica la libreria da [Download di Aspose](https://releases.aspose.com/cells/java/), aggiungilo come dipendenza e segui questo tutorial per la configurazione iniziale.
-3. **Posso usare Aspose.Cells senza licenza?**
-   - Sì, ma con delle limitazioni. Ottieni una licenza temporanea o permanente per sbloccare tutte le funzionalità.
-4. **Quali formati di file supporta Aspose.Cells?**
-   - Supporta vari formati Excel, tra cui XLS, XLSX, CSV e altri.
-5. **Dove posso trovare la documentazione per Aspose.Cells Java?**
-   - Visita il [Documentazione di Aspose](https://reference.aspose.com/cells/java/) per guide complete e riferimenti API.
+
+**Che cos'è Aspose.Cells per Java?**  
+Una libreria che consente di leggere, scrivere e manipolare file Excel nelle applicazioni Java.
+
+**Come posso iniziare a usare Aspose.Cells?**  
+Scarica la libreria da [Download di Aspose](https://releases.aspose.com/cells/java/), aggiungilo come dipendenza e segui questo tutorial per la configurazione iniziale.
+
+**Posso usare Aspose.Cells senza licenza?**  
+Sì, ma con delle limitazioni. Ottieni una licenza temporanea o permanente per sbloccare tutte le funzionalità.
+
+**Quali formati di file supporta Aspose.Cells?**  
+Supporta vari formati Excel, tra cui XLS, XLSX, CSV e altri.
+
+**Dove posso trovare la documentazione per Aspose.Cells Java?**  
+Visita il [Documentazione di Aspose](https://reference.aspose.com/cells/java/) per guide complete e riferimenti API.
 
 ## Risorse
 - **Documentazione:** [Riferimento Java per Aspose Cells](https://reference.aspose.com/cells/java/)

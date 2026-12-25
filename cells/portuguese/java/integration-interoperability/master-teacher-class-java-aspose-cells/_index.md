@@ -125,12 +125,14 @@ Seguindo este guia, você aprendeu a implementar um `Teacher` classe que se este
 
 ## Seção de perguntas frequentes
 
-1. **Como posso garantir a compatibilidade entre as versões do JDK e do Aspose.Cells?**
-   - Sempre verifique a documentação da biblioteca para versões compatíveis do JDK.
-2. **Posso gerenciar várias turmas de alunos (por exemplo, séries diferentes) usando essa estrutura?**
-   - Sim, estendendo seu `Teacher` classe para incluir atributos ou métodos adicionais.
-3. **Quais são algumas armadilhas comuns ao integrar o Aspose.Cells?**
-   - Certifique-se de que todas as dependências sejam adicionadas corretamente e que as licenças estejam configuradas corretamente.
+**Como posso garantir a compatibilidade entre as versões do JDK e do Aspose.Cells?**  
+Sempre verifique a documentação da biblioteca para versões compatíveis do JDK.
+
+**Posso gerenciar várias turmas de alunos (por exemplo, séries diferentes) usando essa estrutura?**  
+Sim, estendendo seu `Teacher` classe para incluir atributos ou métodos adicionais.
+
+**Quais são algumas armadilhas comuns ao integrar o Aspose.Cells?**  
+Certifique-se de que todas as dependências sejam adicionadas corretamente e que as licenças estejam configuradas corretamente.
 
 ## Recursos
 - [Documentação do Aspose.Cells para Java](https://reference.aspose.com/cells/java/)

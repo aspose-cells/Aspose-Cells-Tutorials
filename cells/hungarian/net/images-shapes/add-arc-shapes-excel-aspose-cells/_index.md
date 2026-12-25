@@ -161,20 +161,20 @@ További kutatás céljából érdemes lehet ezt a funkciót nagyobb alkalmazás
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells?**
-   - Egy hatékony függvénytár Excel-fájlok programozott kezeléséhez .NET környezetekben.
+**Mi az Aspose.Cells?**  
+Egy hatékony függvénytár Excel-fájlok programozott kezeléséhez .NET környezetekben.
 
-2. **Hozzáadhatok más alakzatokat is az íveken kívül?**
-   - Igen, `Aspose.Cells` széleskörű alakzatokat támogat, beleértve a téglalapokat, köröket és egyebeket.
+**Hozzáadhatok más alakzatokat is az íveken kívül?**  
+Igen, `Aspose.Cells` széleskörű alakzatokat támogat, beleértve a téglalapokat, köröket és egyebeket.
 
-3. **Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells segítségével?**
-   - Használjon memóriakezelési technikákat, például objektumeldobást és adatfolyam-kezelést a teljesítmény javítása érdekében.
+**Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells segítségével?**  
+Használjon memóriakezelési technikákat, például objektumeldobást és adatfolyam-kezelést a teljesítmény javítása érdekében.
 
-4. **Használható ez a módszer felhőalapú Excel-fájlokhoz?**
-   - Igen, de további konfigurációra lesz szükséged a felhőalapú tárolási API-k eléréséhez.
+**Használható ez a módszer felhőalapú Excel-fájlokhoz?**  
+Igen, de további konfigurációra lesz szükséged a felhőalapú tárolási API-k eléréséhez.
 
-5. **Milyen előnyei vannak az Aspose.Cells használatának a natív Excel interophoz képest?**
-   - Nagyobb megbízhatóság különböző környezetekben és kisebb függőség a Microsoft Office telepítésektől.
+**Milyen előnyei vannak az Aspose.Cells használatának a natív Excel interophoz képest?**  
+Nagyobb megbízhatóság különböző környezetekben és kisebb függőség a Microsoft Office telepítésektől.
 
 ## Erőforrás
 

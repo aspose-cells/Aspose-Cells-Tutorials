@@ -153,16 +153,20 @@ Megtanultad, hogyan automatizálhatod az adatbevitelt az Excelbe az Aspose.Cells
 
 ## GYIK szekció
 
-1. **Hogyan telepíthetem az Aspose.Cells for .NET-et?**
-   - Használja a NuGetet vagy a .NET CLI-t a korábban bemutatott módon, hogy hozzáadja a projekthez.
-2. **Használhatom ezt a könyvtárat más programozási nyelvekkel?**
-   - Igen, az Aspose hasonló könyvtárakat kínál Java, C++ és más nyelvekhez.
-3. **Milyen fájlformátumokat támogat az Aspose.Cells?**
-   - Több formátumot is támogat, beleértve az XLSX-et, a CSV-t és a PDF-et.
-4. **Van-e korlátozás az importálható adatok mennyiségére?**
-   - Bár nincsenek szigorú korlátok, a nagy adathalmazok memóriahasználatával érdemes foglalkozni.
-5. **Vissza lehet exportálni az adatokat az Excelből?**
-   - Igen, az Aspose.Cells lehetővé teszi az Excel fájlok olvasását is.
+**Hogyan telepíthetem az Aspose.Cells for .NET-et?**  
+Használja a NuGetet vagy a .NET CLI-t a korábban bemutatott módon, hogy hozzáadja a projekthez.
+
+**Használhatom ezt a könyvtárat más programozási nyelvekkel?**  
+Igen, az Aspose hasonló könyvtárakat kínál Java, C++ és más nyelvekhez.
+
+**Milyen fájlformátumokat támogat az Aspose.Cells?**  
+Több formátumot is támogat, beleértve az XLSX-et, a CSV-t és a PDF-et.
+
+**Van-e korlátozás az importálható adatok mennyiségére?**  
+Bár nincsenek szigorú korlátok, a nagy adathalmazok memóriahasználatával érdemes foglalkozni.
+
+**Vissza lehet exportálni az adatokat az Excelből?**  
+Igen, az Aspose.Cells lehetővé teszi az Excel fájlok olvasását is.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/net/)

@@ -116,20 +116,20 @@ Ya aprendió a automatizar el proceso de copia de formas entre hojas de cálculo
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo instalo Aspose.Cells para .NET si no uso .NET CLI?** 
-   Puede utilizar la consola del Administrador de paquetes dentro de Visual Studio: `PM> NuGet\Install-Package Aspose.Cells`.
+**¿Cómo instalo Aspose.Cells para .NET si no uso .NET CLI?**  
+Puede utilizar la consola del Administrador de paquetes dentro de Visual Studio: `PM> NuGet\Install-Package Aspose.Cells`.
 
-2. **¿Puedo copiar otros tipos de formas además de cuadros de texto y óvalos?**
-   ¡Por supuesto! Explora diferentes índices en la colección de formas para encontrar y copiar varios tipos de formas.
+**¿Puedo copiar otros tipos de formas además de cuadros de texto y óvalos?**  
+¡Por supuesto! Explora diferentes índices en la colección de formas para encontrar y copiar varios tipos de formas.
 
-3. **¿Qué pasa si los nombres de mis hojas de trabajo difieren de "Hoja1" y "Resultado"?**
-   Reemplace estas cadenas con los nombres de las hojas reales dentro del código.
+**¿Qué pasa si los nombres de mis hojas de trabajo difieren de "Hoja1" y "Resultado"?**  
+Reemplace estas cadenas con los nombres de las hojas reales dentro del código.
 
-4. **¿Cómo puedo obtener ayuda si encuentro problemas?**
-   Visita el [Foro de Aspose.Cells](https://forum.aspose.com/c/cells/9) para soporte.
+**¿Cómo puedo obtener ayuda si encuentro problemas?**  
+Visita el [Foro de Aspose.Cells](https://forum.aspose.com/c/cells/9) para soporte.
 
-5. **¿Existe un límite en la cantidad de formas que puedo copiar a la vez?**
-   Generalmente, el rendimiento puede degradarse con archivos muy grandes y numerosas operaciones; considere optimizar según sea necesario.
+**¿Existe un límite en la cantidad de formas que puedo copiar a la vez?**  
+Generalmente, el rendimiento puede degradarse con archivos muy grandes y numerosas operaciones; considere optimizar según sea necesario.
 
 ## Recursos
 - **Documentación**: [Documentación de Aspose.Cells](https://reference.aspose.com/cells/net/)

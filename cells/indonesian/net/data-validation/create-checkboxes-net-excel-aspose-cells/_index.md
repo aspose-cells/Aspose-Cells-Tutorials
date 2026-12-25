@@ -113,16 +113,21 @@ Dalam panduan ini, kami menjajaki cara menyempurnakan file Excel Anda dengan kot
 **Következő lépések**: Bereksperimenlah dengan menambahkan jenis kontrol lain atau jelajahi fitur-fitur lanjutan Aspose.Cells untuk lebih meningkatkan proyek Anda.
 
 ## GYIK szekció
-1. **Bagaimana cara menginstal Aspose.Cells untuk proyek .NET Core?**
-   - Használd a `.NET CLI` memerintah: `dotnet add package Aspose.Cells`.
-2. **Bisakah saya menautkan beberapa sel ke satu kotak centang?**
-   - Meskipun Anda tidak dapat menautkan beberapa sel secara langsung, Anda dapat menggunakan VBA atau skrip untuk mencapai fungsi serupa.
-3. **Bagaimana jika kotak centang saya tidak muncul di Excel?**
-   - Periksa apakah indeks lembar kerja Anda sudah benar dan pastikan dimensinya memungkinkan visibilitas dalam rentang yang terlihat pada lembar kerja.
-4. **Apakah ada batasan berapa banyak kotak centang yang dapat saya tambahkan?**
-   - Tidak ada batasan yang jelas, tetapi kinerja dapat menurun jika kontrolnya berlebihan; kelola sumber daya dengan bijak.
-5. **Bisakah Aspose.Cells untuk .NET bekerja secara offline?**
-   - Ya, setelah diinstal dan dilisensikan, Anda dapat menggunakannya tanpa koneksi internet.
+
+**Bagaimana cara menginstal Aspose.Cells untuk proyek .NET Core?**  
+Használd a `.NET CLI` memerintah: `dotnet add package Aspose.Cells`.
+
+**Bisakah saya menautkan beberapa sel ke satu kotak centang?**  
+Meskipun Anda tidak dapat menautkan beberapa sel secara langsung, Anda dapat menggunakan VBA atau skrip untuk mencapai fungsi serupa.
+
+**Bagaimana jika kotak centang saya tidak muncul di Excel?**  
+Periksa apakah indeks lembar kerja Anda sudah benar dan pastikan dimensinya memungkinkan visibilitas dalam rentang yang terlihat pada lembar kerja.
+
+**Apakah ada batasan berapa banyak kotak centang yang dapat saya tambahkan?**  
+Tidak ada batasan yang jelas, tetapi kinerja dapat menurun jika kontrolnya berlebihan; kelola sumber daya dengan bijak.
+
+**Bisakah Aspose.Cells untuk .NET bekerja secara offline?**  
+Ya, setelah diinstal dan dilisensikan, Anda dapat menggunakannya tanpa koneksi internet.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

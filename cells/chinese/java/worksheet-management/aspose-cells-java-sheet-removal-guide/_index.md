@@ -163,20 +163,20 @@ fstream.close();
 
 ## 常见问题解答部分
 
-1. **Aspose.Cells for Java 的最新版本是什么？**
-   - 目前版本为 25.3；检查 [Aspose](https://reference.aspose.com/cells/java/) 获取更新。
+**Aspose.Cells for Java 的最新版本是什么？**  
+目前版本为 25.3；检查 [Aspose](https://reference.aspose.com/cells/java/) 获取更新。
 
-2. **删除工作表时如何处理异常？**
-   - 使用 try-catch 块来管理 `IOException` 以及其他潜在错误。
+**删除工作表时如何处理异常？**  
+使用 try-catch 块来管理 `IOException` 以及其他潜在错误。
 
-3. **我可以在一次操作中移除多张纸张吗？**
-   - 是的，遍历工作表集合并应用 `removeAt()` 根据需要。
+**我可以在一次操作中移除多张纸张吗？**  
+是的，遍历工作表集合并应用 `removeAt()` 根据需要。
 
-4. **Aspose.Cells 可以免费用于商业用途吗？**
-   - 有试用版可用；商业使用需要许可证。
+**Aspose.Cells 可以免费用于商业用途吗？**  
+有试用版可用；商业使用需要许可证。
 
-5. **在哪里可以找到有关 Aspose.Cells 的其他资源？**
-   - 访问 [Aspose 文档](https://reference.aspose.com/cells/java/) 以及上述其他链接资源。
+**在哪里可以找到有关 Aspose.Cells 的其他资源？**  
+访问 [Aspose 文档](https://reference.aspose.com/cells/java/) 以及上述其他链接资源。
 
 ## 资源
 

@@ -120,16 +120,21 @@ Ya domina los conceptos básicos de creación y diseño de libros de Excel con A
 - Explore otros formatos de archivos compatibles con Aspose.Cells.
 ¿Listo para afrontar el próximo reto? ¡Intenta implementar una solución en tu proyecto hoy mismo!
 ## Sección de preguntas frecuentes
-1. **¿Cómo instalo Aspose.Cells para Java?**
-   - Utilice la gestión de dependencias Maven o Gradle como se describe anteriormente.
-2. **¿Puedo aplicar estilo a celdas mediante programación con Aspose.Cells?**
-   - Sí, puedes aplicar varios estilos, incluidas fuentes, colores y bordes, para mejorar la apariencia de tu libro de trabajo.
-3. **¿Es posible guardar archivos de Excel en formatos distintos a PDF?**
-   - ¡Por supuesto! Aspose.Cells admite múltiples formatos de archivo, como XLSX, CSV, HTML y más.
-4. **¿Cómo manejo conjuntos de datos grandes con Aspose.Cells?**
-   - Considere utilizar API de transmisión o procesar datos en lotes para una gestión eficiente de la memoria.
-5. **¿Cuáles son algunos errores comunes al diseñar células?**
-   - Asegúrese de que los objetos de estilo estén clonados correctamente antes de aplicarlos a varias celdas para evitar cambios no deseados.
+
+**¿Cómo instalo Aspose.Cells para Java?**  
+Utilice la gestión de dependencias Maven o Gradle como se describe anteriormente.
+
+**¿Puedo aplicar estilo a celdas mediante programación con Aspose.Cells?**  
+Sí, puedes aplicar varios estilos, incluidas fuentes, colores y bordes, para mejorar la apariencia de tu libro de trabajo.
+
+**¿Es posible guardar archivos de Excel en formatos distintos a PDF?**  
+¡Por supuesto! Aspose.Cells admite múltiples formatos de archivo, como XLSX, CSV, HTML y más.
+
+**¿Cómo manejo conjuntos de datos grandes con Aspose.Cells?**  
+Considere utilizar API de transmisión o procesar datos en lotes para una gestión eficiente de la memoria.
+
+**¿Cuáles son algunos errores comunes al diseñar células?**  
+Asegúrese de que los objetos de estilo estén clonados correctamente antes de aplicarlos a varias celdas para evitar cambios no deseados.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/cells/java/)

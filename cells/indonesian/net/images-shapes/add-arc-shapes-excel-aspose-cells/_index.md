@@ -161,20 +161,20 @@ Untuk eksplorasi lebih lanjut, pertimbangkan untuk mengintegrasikan fungsi ini d
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells?**
-   - Egy hatékony függvénytár Excel-fájlok programozott kezeléséhez .NET környezetekben.
+**Mi az Aspose.Cells?**  
+Egy hatékony függvénytár Excel-fájlok programozott kezeléséhez .NET környezetekben.
 
-2. **Bisakah saya menambahkan bentuk lain selain busur?**
-   - Ya, `Aspose.Cells` mendukung berbagai macam bentuk termasuk persegi panjang, lingkaran, dan banyak lagi.
+**Bisakah saya menambahkan bentuk lain selain busur?**  
+Ya, `Aspose.Cells` mendukung berbagai macam bentuk termasuk persegi panjang, lingkaran, dan banyak lagi.
 
-3. **Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells segítségével?**
-   - Gunakan teknik manajemen memori seperti membuang objek dan streaming untuk meningkatkan kinerja.
+**Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells segítségével?**  
+Gunakan teknik manajemen memori seperti membuang objek dan streaming untuk meningkatkan kinerja.
 
-4. **Bisakah metode ini digunakan untuk file Excel di penyimpanan cloud?**
-   - Ya, tetapi Anda memerlukan konfigurasi tambahan untuk mengakses API penyimpanan cloud.
+**Bisakah metode ini digunakan untuk file Excel di penyimpanan cloud?**  
+Ya, tetapi Anda memerlukan konfigurasi tambahan untuk mengakses API penyimpanan cloud.
 
-5. **Apa keuntungan memakai Aspose.Cells dibanding interop Excel asli?**
-   - Keandalan yang lebih tinggi di berbagai lingkungan dan mengurangi ketergantungan pada instalasi Microsoft Office.
+**Apa keuntungan memakai Aspose.Cells dibanding interop Excel asli?**  
+Keandalan yang lebih tinggi di berbagai lingkungan dan mengurangi ketergantungan pada instalasi Microsoft Office.
 
 ## Erőforrás
 

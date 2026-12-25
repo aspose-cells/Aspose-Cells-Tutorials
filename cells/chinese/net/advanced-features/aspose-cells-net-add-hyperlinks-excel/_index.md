@@ -133,16 +133,21 @@ Aspose.Cells for .NET 的功能远不止简单的超链接创建。以下是一�
 尝试在您的项目中实施这些解决方案，以了解 Aspose.Cells for .NET 的强大功能！
 
 ## 常见问题解答部分
-1. **如何安装 Aspose.Cells for .NET？**
-   - 使用 .NET CLI 或包管理器，如上所示。
-2. **我可以在没有许可证的情况下使用 Aspose.Cells 吗？**
-   - 是的，可以免费试用。如需延长使用时间，请购买或获取临时许可证。
-3. **在 Excel 工作簿中添加超链接有什么好处？**
-   - 它们增强了文件内的导航和数据组织。
-4. **如何使用 Aspose.Cells 管理大型 Excel 文件？**
-   - 通过正确处置对象和有效处理数据来优化内存使用。
-5. **在哪里可以找到有关使用 Aspose.Cells 的更多资源？**
-   - 访问 [Aspose 文档](https://reference.aspose.com/cells/net/) 以获得全面的指南和示例。
+
+**如何安装 Aspose.Cells for .NET？**  
+使用 .NET CLI 或包管理器，如上所示。
+
+**我可以在没有许可证的情况下使用 Aspose.Cells 吗？**  
+是的，可以免费试用。如需延长使用时间，请购买或获取临时许可证。
+
+**在 Excel 工作簿中添加超链接有什么好处？**  
+它们增强了文件内的导航和数据组织。
+
+**如何使用 Aspose.Cells 管理大型 Excel 文件？**  
+通过正确处置对象和有效处理数据来优化内存使用。
+
+**在哪里可以找到有关使用 Aspose.Cells 的更多资源？**  
+访问 [Aspose 文档](https://reference.aspose.com/cells/net/) 以获得全面的指南和示例。
 
 ## 资源
 - **文档：** [Aspose.Cells .NET API参考](https://reference.aspose.com/cells/net/)

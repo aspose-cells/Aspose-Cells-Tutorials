@@ -144,20 +144,20 @@ Para una mayor exploración, considere experimentar con características más av
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Cells?**
-   - Aspose.Cells es una biblioteca que permite a las aplicaciones Java leer, escribir y manipular archivos de Excel mediante programación.
+**¿Qué es Aspose.Cells?**  
+Aspose.Cells es una biblioteca que permite a las aplicaciones Java leer, escribir y manipular archivos de Excel mediante programación.
 
-2. **¿Puedo importar datos a varias hojas de trabajo?**
-   - Sí, puede acceder a cualquier hoja de cálculo por su índice o nombre y utilizar el `importArrayList` método en consecuencia.
+**¿Puedo importar datos a varias hojas de trabajo?**  
+Sí, puede acceder a cualquier hoja de cálculo por su índice o nombre y utilizar el `importArrayList` método en consecuencia.
 
-3. **¿Existe soporte para otras colecciones además de ArrayList?**
-   - Aspose.Cells admite la importación desde varias colecciones de Java como Lista, Vector, etc.
+**¿Existe soporte para otras colecciones además de ArrayList?**  
+Aspose.Cells admite la importación desde varias colecciones de Java como Lista, Vector, etc.
 
-4. **¿Cómo manejo conjuntos de datos grandes con Aspose.Cells?**
-   - Optimice la configuración de JVM y procese los datos en lotes para administrar la memoria de manera eficiente.
+**¿Cómo manejo conjuntos de datos grandes con Aspose.Cells?**  
+Optimice la configuración de JVM y procese los datos en lotes para administrar la memoria de manera eficiente.
 
-5. **¿Dónde puedo obtener ayuda si tengo problemas?**
-   - Visita el [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9) para obtener ayuda de miembros de la comunidad y expertos.
+**¿Dónde puedo obtener ayuda si tengo problemas?**  
+Visita el [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9) para obtener ayuda de miembros de la comunidad y expertos.
 
 ## Recursos
 

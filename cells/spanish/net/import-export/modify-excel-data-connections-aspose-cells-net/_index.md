@@ -144,16 +144,20 @@ Ya domina la modificación de conexiones de datos de Excel con Aspose.Cells .NET
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo manejo múltiples conexiones de datos?**
-   - Acceda a ellos mediante un índice, como `workbook.DataConnections[1]`y, si es necesario, iterar sobre todas las conexiones.
-2. **¿Puedo cambiar el tipo de fuente de datos dinámicamente?**
-   - Sí, ajustando propiedades como `ConnectionInfo` basado en la lógica de su aplicación.
-3. **¿Qué sucede si una conexión de datos no se actualiza?**
-   - Asegúrese de que las rutas y los permisos sean correctos; registre cualquier excepción para solucionar problemas.
-4. **¿Es posible automatizar estas modificaciones en procesos por lotes?**
-   - Por supuesto, integre este código en scripts por lotes o tareas programadas para actualizaciones automáticas.
-5. **¿Cómo puedo depurar problemas con Aspose.Cells?**
-   - Utilice el registro ampliamente y consulte la [Foros de Aspose](https://forum.aspose.com/c/cells/9) para el apoyo de la comunidad.
+**¿Cómo manejo múltiples conexiones de datos?**  
+Acceda a ellos mediante un índice, como `workbook.DataConnections[1]`y, si es necesario, iterar sobre todas las conexiones.
+
+**¿Puedo cambiar el tipo de fuente de datos dinámicamente?**  
+Sí, ajustando propiedades como `ConnectionInfo` basado en la lógica de su aplicación.
+
+**¿Qué sucede si una conexión de datos no se actualiza?**  
+Asegúrese de que las rutas y los permisos sean correctos; registre cualquier excepción para solucionar problemas.
+
+**¿Es posible automatizar estas modificaciones en procesos por lotes?**  
+Por supuesto, integre este código en scripts por lotes o tareas programadas para actualizaciones automáticas.
+
+**¿Cómo puedo depurar problemas con Aspose.Cells?**  
+Utilice el registro ampliamente y consulte la [Foros de Aspose](https://forum.aspose.com/c/cells/9) para el apoyo de la comunidad.
 
 ## Recursos
 

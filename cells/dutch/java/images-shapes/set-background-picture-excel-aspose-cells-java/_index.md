@@ -136,16 +136,21 @@ In deze tutorial hebben we uitgelegd hoe je een achtergrondafbeelding voor een E
 **Volgende stappen**: Ontdek verdere aanpassingsopties met Aspose.Cells of probeer deze functie te integreren in uw bestaande projecten.
 
 ## FAQ-sectie
-1. **Hoe gebruik ik Aspose.Cells voor grote Excel-bestanden?**
-   - Optimaliseer het geheugengebruik door gebruik te maken van `Workbook` objecten efficiënt en de beeldgroottes tot een minimum beperkt.
-2. **Kan ik een achtergrondafbeelding op meerdere werkbladen tegelijk instellen?**
-   - Ja, u kunt door de werkbladverzameling heen lopen en indien nodig afbeeldingen toepassen.
-3. **Welke formaten worden ondersteund voor achtergrondafbeeldingen?**
-   - Veelgebruikte afbeeldingformaten zoals PNG, JPEG en BMP worden ondersteund.
-4. **Hoe los ik fouten op in Aspose.Cells Java?**
-   - Controleer de logboeken en zorg ervoor dat uw omgeving aan alle installatievereisten voldoet.
-5. **Is er een limiet aan de grootte van het Excel-bestand bij gebruik van Aspose.Cells?**
-   - Hoewel de prestaties bij zeer grote bestanden kunnen afnemen, bestaat er geen vaste limiet. Optimaliseer voor betere resultaten.
+
+**Hoe gebruik ik Aspose.Cells voor grote Excel-bestanden?**  
+Optimaliseer het geheugengebruik door gebruik te maken van `Workbook` objecten efficiënt en de beeldgroottes tot een minimum beperkt.
+
+**Kan ik een achtergrondafbeelding op meerdere werkbladen tegelijk instellen?**  
+Ja, u kunt door de werkbladverzameling heen lopen en indien nodig afbeeldingen toepassen.
+
+**Welke formaten worden ondersteund voor achtergrondafbeeldingen?**  
+Veelgebruikte afbeeldingformaten zoals PNG, JPEG en BMP worden ondersteund.
+
+**Hoe los ik fouten op in Aspose.Cells Java?**  
+Controleer de logboeken en zorg ervoor dat uw omgeving aan alle installatievereisten voldoet.
+
+**Is er een limiet aan de grootte van het Excel-bestand bij gebruik van Aspose.Cells?**  
+Hoewel de prestaties bij zeer grote bestanden kunnen afnemen, bestaat er geen vaste limiet. Optimaliseer voor betere resultaten.
 
 ## Bronnen
 - [Aspose.Cells Java-documentatie](https://reference.aspose.com/cells/java/)

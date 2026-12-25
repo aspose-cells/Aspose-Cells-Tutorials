@@ -143,16 +143,21 @@ Agora, você já deve ter uma boa noção de como extrair dados de temas de past
 Tente implementar essas técnicas em um projeto pequeno para consolidar sua compreensão. Experimente diferentes arquivos do Excel para explorar toda a gama de opções de estilo disponíveis no Aspose.Cells para .NET.
 
 ## Seção de perguntas frequentes
-1. **Posso extrair dados temáticos de várias pastas de trabalho de uma só vez?**
-   - Sim, você pode iterar sobre uma coleção de objetos de pasta de trabalho e aplicar uma lógica de extração semelhante.
-2. **E se meu arquivo não tiver nenhum tema aplicado?**
-   - código indicará a ausência de informações sobre o tema, exibindo mensagens padrão como "O tema não tem cor de primeiro plano definida".
-3. **O Aspose.Cells para .NET é compatível com todas as versões de arquivos do Excel?**
-   - Sim, ele suporta uma ampla variedade de formatos do Excel, incluindo XLSX e XLSB.
-4. **Como lidar com erros durante a extração do tema?**
-   - Implemente blocos try-catch em seu código para gerenciar exceções com elegância.
-5. **Onde posso encontrar mais informações sobre o Aspose.Cells para .NET?**
-   - Confira a documentação oficial: [Documentação do Aspose.Cells](https://reference.aspose.com/cells/net/).
+
+**Posso extrair dados temáticos de várias pastas de trabalho de uma só vez?**  
+Sim, você pode iterar sobre uma coleção de objetos de pasta de trabalho e aplicar uma lógica de extração semelhante.
+
+**E se meu arquivo não tiver nenhum tema aplicado?**  
+código indicará a ausência de informações sobre o tema, exibindo mensagens padrão como "O tema não tem cor de primeiro plano definida".
+
+**O Aspose.Cells para .NET é compatível com todas as versões de arquivos do Excel?**  
+Sim, ele suporta uma ampla variedade de formatos do Excel, incluindo XLSX e XLSB.
+
+**Como lidar com erros durante a extração do tema?**  
+Implemente blocos try-catch em seu código para gerenciar exceções com elegância.
+
+**Onde posso encontrar mais informações sobre o Aspose.Cells para .NET?**  
+Confira a documentação oficial: [Documentação do Aspose.Cells](https://reference.aspose.com/cells/net/).
 
 ## Recursos
 - **Documentação:** [Documentação do Aspose.Cells](https://reference.aspose.com/cells/net/)

@@ -145,16 +145,20 @@ wb.Save(OutputDir + "/outputFilterDefinedNamesWhileLoadingWorkbook.xlsx");
 
 ## 常見問題部分
 
-1. **什麼是 Aspose.Cells for .NET？**
-   - 一個用於以程式設計方式管理 Excel 檔案的強大函式庫。
-2. **如何在載入 Excel 檔案時排除命名範圍？**
-   - 使用 `LoadFilter` 和 `DefinedNames` 設定為 false。
-3. **我可以在商業專案中使用 Aspose.Cells 嗎？**
-   - 是的，但您需要有效的生產使用許可證。
-4. **從工作簿中排除定義的名稱有什麼好處？**
-   - 減少潛在衝突並簡化資料處理任務。
-5. **如何優化載入大型 Excel 檔案時的效能？**
-   - 利用特定的載入選項來限制載入的資料並有效地管理資源。
+**什麼是 Aspose.Cells for .NET？**  
+一個用於以程式設計方式管理 Excel 檔案的強大函式庫。
+
+**如何在載入 Excel 檔案時排除命名範圍？**  
+使用 `LoadFilter` 和 `DefinedNames` 設定為 false。
+
+**我可以在商業專案中使用 Aspose.Cells 嗎？**  
+是的，但您需要有效的生產使用許可證。
+
+**從工作簿中排除定義的名稱有什麼好處？**  
+減少潛在衝突並簡化資料處理任務。
+
+**如何優化載入大型 Excel 檔案時的效能？**  
+利用特定的載入選項來限制載入的資料並有效地管理資源。
 
 ## 資源
 

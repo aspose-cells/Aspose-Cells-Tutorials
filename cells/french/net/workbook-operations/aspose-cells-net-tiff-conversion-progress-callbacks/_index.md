@@ -114,16 +114,22 @@ Pour des performances optimales :
 Vous avez appris à utiliser Aspose.Cells pour .NET pour convertir des documents Excel en images TIFF avec suivi de la progression. Grâce aux rappels, vous pouvez contrôler les pages affichées et obtenir un aperçu du processus de conversion en temps réel.
 Prêt à mettre vos nouvelles compétences en pratique ? Expérimentez différentes configurations et explorez les fonctionnalités d'Aspose.Cells. Bon codage !
 ## Section FAQ
-1. **À quoi sert Aspose.Cells pour .NET ?**
-   - Il s'agit d'une bibliothèque conçue pour créer, modifier et restituer des fichiers Excel dans divers formats.
-2. **Comment gérer des documents Excel volumineux avec Aspose.Cells ?**
-   - Optimisez l'utilisation de la mémoire en rendant les pages de manière sélective et en supprimant les objets lorsqu'ils ne sont plus nécessaires.
-3. **Puis-je convertir vers d’autres formats que TIFF ?**
-   - Oui, Aspose.Cells prend en charge plusieurs types d'images, notamment PNG, JPEG, BMP, etc.
-4. **Quels sont les avantages de l’utilisation de rappels dans la conversion de documents ?**
-   - Les rappels permettent une surveillance et un contrôle en temps réel des pages converties, améliorant ainsi les performances et la flexibilité.
-5. **Où puis-je obtenir de l’aide si je rencontre des problèmes avec Aspose.Cells ?**
-   - Visitez le [Forum Aspose](https://forum.aspose.com/c/cells/9) pour obtenir de l'aide ou consulter leur site complet [documentation](https://reference.aspose.com/cells/net/).
+
+**À quoi sert Aspose.Cells pour .NET ?**  
+Il s'agit d'une bibliothèque conçue pour créer, modifier et restituer des fichiers Excel dans divers formats.
+
+**Comment gérer des documents Excel volumineux avec Aspose.Cells ?**  
+Optimisez l'utilisation de la mémoire en rendant les pages de manière sélective et en supprimant les objets lorsqu'ils ne sont plus nécessaires.
+
+**Puis-je convertir vers d’autres formats que TIFF ?**  
+Oui, Aspose.Cells prend en charge plusieurs types d'images, notamment PNG, JPEG, BMP, etc.
+
+**Quels sont les avantages de l’utilisation de rappels dans la conversion de documents ?**  
+Les rappels permettent une surveillance et un contrôle en temps réel des pages converties, améliorant ainsi les performances et la flexibilité.
+
+**Où puis-je obtenir de l’aide si je rencontre des problèmes avec Aspose.Cells ?**  
+Visitez le [Forum Aspose](https://forum.aspose.com/c/cells/9) pour obtenir de l'aide ou consulter leur site complet [documentation](https://reference.aspose.com/cells/net/).
+
 ## Ressources
 - **Documentation**: Explorez des guides détaillés et des références API sur [Documentation Aspose](https://reference.aspose.com/cells/net/)
 - **Télécharger**: Obtenez la dernière version à partir de [Communiqués](https://releases.aspose.com/cells/net/)

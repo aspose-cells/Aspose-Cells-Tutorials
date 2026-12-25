@@ -144,20 +144,20 @@ Các bước tiếp theo có thể bao gồm khám phá các loại cảnh báo 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Cảnh báo thay thế phông chữ là gì?**
-   - Tính năng này sẽ cảnh báo bạn khi phông chữ được chỉ định không khả dụng trong quá trình chuyển đổi và phông chữ thay thế được sử dụng.
+**Cảnh báo thay thế phông chữ là gì?**  
+Tính năng này sẽ cảnh báo bạn khi phông chữ được chỉ định không khả dụng trong quá trình chuyển đổi và phông chữ thay thế được sử dụng.
 
-2. **Làm thế nào để tôi áp dụng giấy phép tạm thời cho Aspose.Cells?**
-   - Xin giấy phép tạm thời của bạn từ [Giấy phép tạm thời Aspose](https://purchase.aspose.com/temporary-license/) và đưa nó vào thiết lập dự án của bạn.
+**Làm thế nào để tôi áp dụng giấy phép tạm thời cho Aspose.Cells?**  
+Xin giấy phép tạm thời của bạn từ [Giấy phép tạm thời Aspose](https://purchase.aspose.com/temporary-license/) và đưa nó vào thiết lập dự án của bạn.
 
-3. **Tôi có thể sử dụng tính năng này với các định dạng tệp khác ngoài PDF không?**
-   - Có, có thể sử dụng các lệnh gọi lại tương tự cho các định dạng đầu ra khác nhau được Aspose.Cells hỗ trợ.
+**Tôi có thể sử dụng tính năng này với các định dạng tệp khác ngoài PDF không?**  
+Có, có thể sử dụng các lệnh gọi lại tương tự cho các định dạng đầu ra khác nhau được Aspose.Cells hỗ trợ.
 
-4. **Tôi phải làm gì nếu không có cảnh báo nào được hiển thị trong quá trình chuyển đổi?**
-   - Đảm bảo rằng `WarningCallback` được thiết lập chính xác trong tùy chọn lưu của bạn và xác minh rằng thực sự có sự thay thế phông chữ đang diễn ra.
+**Tôi phải làm gì nếu không có cảnh báo nào được hiển thị trong quá trình chuyển đổi?**  
+Đảm bảo rằng `WarningCallback` được thiết lập chính xác trong tùy chọn lưu của bạn và xác minh rằng thực sự có sự thay thế phông chữ đang diễn ra.
 
-5. **Tôi có thể tìm thêm ví dụ về cách sử dụng Aspose.Cells cho Java ở đâu?**
-   - Kiểm tra [Tài liệu Aspose](https://reference.aspose.com/cells/java/) để có hướng dẫn toàn diện và mẫu mã.
+**Tôi có thể tìm thêm ví dụ về cách sử dụng Aspose.Cells cho Java ở đâu?**  
+Kiểm tra [Tài liệu Aspose](https://reference.aspose.com/cells/java/) để có hướng dẫn toàn diện và mẫu mã.
 
 ## Tài nguyên
 

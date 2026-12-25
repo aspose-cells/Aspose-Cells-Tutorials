@@ -119,16 +119,21 @@ Artık Aspose.Cells .NET kullanarak Excel'den şeffaf PNG görüntüleri oluştu
 Farklı sayfa türlerini dönüştürmeyi deneyin ve Aspose.Cells tarafından sunulan ek özelleştirme özelliklerini keşfedin. Herhangi bir zorlukla karşılaşırsanız, destek için Aspose forumuna başvurun.
 
 ## SSS Bölümü
-1. **Birden fazla çalışma sayfasını aynı anda görsele dönüştürebilir miyim?**
-   - Evet, bir döngü kullanarak her çalışma sayfası üzerinde yineleme yapın ve uygulayın `SheetRender` her biri için.
-2. **Farklı resim formatlarını nasıl işlerim?**
-   - Kullanmak `ImageOrPrintOptions.ImageType` İstenilen formatı (örneğin JPEG, BMP) belirtmek için.
-3. **PNG'lerim bir web sitesinde düzgün görüntülenmiyorsa ne yapmalıyım?**
-   - Şeffaflık ayarlarınızı kontrol edin ve web sayfanızın PNG şeffaflığını desteklediğinden emin olun.
-4. **Birden fazla Excel dosyasını toplu olarak işlemek mümkün müdür?**
-   - Kesinlikle. Excel dosyalarının dizinleri arasında yineleme yapmak için dosya sistemi işlemlerini kullanın.
-5. **Kaliteyi kaybetmeden çıktı resminin boyutunu nasıl küçültebilirim?**
-   - Harici bir kütüphane kullanarak çözünürlüğü ayarlayın veya görüntüyü sıkıştırın.
+
+**Birden fazla çalışma sayfasını aynı anda görsele dönüştürebilir miyim?**  
+Evet, bir döngü kullanarak her çalışma sayfası üzerinde yineleme yapın ve uygulayın `SheetRender` her biri için.
+
+**Farklı resim formatlarını nasıl işlerim?**  
+Kullanmak `ImageOrPrintOptions.ImageType` İstenilen formatı (örneğin JPEG, BMP) belirtmek için.
+
+**PNG'lerim bir web sitesinde düzgün görüntülenmiyorsa ne yapmalıyım?**  
+Şeffaflık ayarlarınızı kontrol edin ve web sayfanızın PNG şeffaflığını desteklediğinden emin olun.
+
+**Birden fazla Excel dosyasını toplu olarak işlemek mümkün müdür?**  
+Kesinlikle. Excel dosyalarının dizinleri arasında yineleme yapmak için dosya sistemi işlemlerini kullanın.
+
+**Kaliteyi kaybetmeden çıktı resminin boyutunu nasıl küçültebilirim?**  
+Harici bir kütüphane kullanarak çözünürlüğü ayarlayın veya görüntüyü sıkıştırın.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Cells .NET Belgeleri](https://reference.aspose.com/cells/net/)

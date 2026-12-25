@@ -146,16 +146,21 @@ Door de bron- en uitvoermappen efficiënt te configureren, kunt u uw gegevensver
 Door het laden van tekstbestanden met aangepaste scheidingstekens en coderingen in Aspose.Cells voor .NET onder de knie te krijgen, kunt u uw gegevensverwerkingsmogelijkheden aanzienlijk verbeteren. Ontdek meer door deze technieken te integreren in grotere workflows of ze te combineren met andere Aspose-bibliotheken voor uitgebreide oplossingen voor bestandsmanipulatie. Klaar om een stap verder te gaan? Duik in onze bronnen hieronder!
 
 ## FAQ-sectie
-1. **Hoe ga ik om met verschillende scheidingstekens in dezelfde dataset?**
-   - Gebruik dynamische parseerlogica om indien nodig het juiste scheidingsteken te detecteren en toe te passen.
-2. **Wat moet ik doen als mijn tekstbestanden niet goed zijn gecodeerd?**
-   - Controleer de originele codering van uw bestand nogmaals en zorg ervoor dat deze overeenkomt met de opgegeven `Encoding` parameter.
-3. **Kan Aspose.Cells zeer grote CSV-bestanden efficiënt verwerken?**
-   - Ja, met het juiste geheugenbeheer en de streamingopties kunt u grote datasets effectief verwerken.
-4. **Is er een manier om de configuratie van directorypaden te automatiseren voor batchverwerking?**
-   - Gebruik configuratiebestanden of omgevingsvariabelen om padinstellingen voor meerdere bestandsbewerkingen te stroomlijnen.
-5. **Wat zijn de systeemvereisten voor het gebruik van Aspose.Cells op Linux?**
-   - Zorg ervoor dat .NET Core is geïnstalleerd en compatibel is met uw distributieversie.
+
+**Hoe ga ik om met verschillende scheidingstekens in dezelfde dataset?**  
+Gebruik dynamische parseerlogica om indien nodig het juiste scheidingsteken te detecteren en toe te passen.
+
+**Wat moet ik doen als mijn tekstbestanden niet goed zijn gecodeerd?**  
+Controleer de originele codering van uw bestand nogmaals en zorg ervoor dat deze overeenkomt met de opgegeven `Encoding` parameter.
+
+**Kan Aspose.Cells zeer grote CSV-bestanden efficiënt verwerken?**  
+Ja, met het juiste geheugenbeheer en de streamingopties kunt u grote datasets effectief verwerken.
+
+**Is er een manier om de configuratie van directorypaden te automatiseren voor batchverwerking?**  
+Gebruik configuratiebestanden of omgevingsvariabelen om padinstellingen voor meerdere bestandsbewerkingen te stroomlijnen.
+
+**Wat zijn de systeemvereisten voor het gebruik van Aspose.Cells op Linux?**  
+Zorg ervoor dat .NET Core is geïnstalleerd en compatibel is met uw distributieversie.
 
 ## Bronnen
 - [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/)

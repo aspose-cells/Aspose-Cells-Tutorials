@@ -142,20 +142,20 @@ Os próximos passos incluem explorar funcionalidades mais avançadas, como forma
 
 ## Seção de perguntas frequentes
 
-1. **E se a planilha ainda estiver protegida após a execução `Unprotect()`?**
-   - Certifique-se de que não haja proteções adicionais, como senhas no nível da pasta de trabalho.
-   
-2. **Posso salvar arquivos do Excel em formatos diferentes do Excel 97-2003?**
-   - Sim, o Aspose.Cells suporta vários formatos, incluindo XLSX, CSV e mais.
+**E se a planilha ainda estiver protegida após a execução `Unprotect()`?**  
+Certifique-se de que não haja proteções adicionais, como senhas no nível da pasta de trabalho.
 
-3. **Como posso lidar com arquivos grandes do Excel de forma eficiente com o Aspose.Cells?**
-   - Utilize práticas de eficiência de memória, como streaming de dados, em vez de carregar pastas de trabalho inteiras na memória.
+**Posso salvar arquivos do Excel em formatos diferentes do Excel 97-2003?**  
+Sim, o Aspose.Cells suporta vários formatos, incluindo XLSX, CSV e mais.
 
-4. **É necessário ter uma licença para todas as funcionalidades?**
-   - Alguns recursos avançados exigem uma licença válida, mas operações básicas podem ser testadas usando a versão de teste gratuita.
+**Como posso lidar com arquivos grandes do Excel de forma eficiente com o Aspose.Cells?**  
+Utilize práticas de eficiência de memória, como streaming de dados, em vez de carregar pastas de trabalho inteiras na memória.
 
-5. **E se eu encontrar erros durante a manipulação da pasta de trabalho?**
-   - Verifique as mensagens de erro para obter pistas e consulte [Documentação do Aspose](https://reference.aspose.com/cells/net/) ou [fórum de suporte](https://forum.aspose.com/c/cells/9).
+**É necessário ter uma licença para todas as funcionalidades?**  
+Alguns recursos avançados exigem uma licença válida, mas operações básicas podem ser testadas usando a versão de teste gratuita.
+
+**E se eu encontrar erros durante a manipulação da pasta de trabalho?**  
+Verifique as mensagens de erro para obter pistas e consulte [Documentação do Aspose](https://reference.aspose.com/cells/net/) ou [fórum de suporte](https://forum.aspose.com/c/cells/9).
 
 ## Recursos
 

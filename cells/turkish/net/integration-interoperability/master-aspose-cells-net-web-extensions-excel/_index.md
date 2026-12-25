@@ -150,20 +150,20 @@ Excel uygulamalarınızı geliştirmeye hazır mısınız? Bu çözümü bugün 
 
 ## SSS Bölümü
 
-1. **Aspose.Cells for .NET nedir?**
-   Aspose.Cells for .NET, geliştiricilerin .NET ortamında Excel dosyalarını program aracılığıyla oluşturmalarına, değiştirmelerine ve yönetmelerine olanak tanıyan bir kütüphanedir.
+**Aspose.Cells for .NET nedir?**  
+Aspose.Cells for .NET, geliştiricilerin .NET ortamında Excel dosyalarını program aracılığıyla oluşturmalarına, değiştirmelerine ve yönetmelerine olanak tanıyan bir kütüphanedir.
 
-2. **Aspose.Cells ile Excel'in eski sürümlerindeki web uzantılarına erişebilir miyim?**
-   Web uzantılarına erişim için Aspose.Cells for .NET'in 22.3 veya üzeri sürümü gereklidir.
+**Aspose.Cells ile Excel'in eski sürümlerindeki web uzantılarına erişebilir miyim?**  
+Web uzantılarına erişim için Aspose.Cells for .NET'in 22.3 veya üzeri sürümü gereklidir.
 
-3. **Aspose.Cells için geçici lisans nasıl ayarlarım?**
-   Ziyaret etmek [Aspose Geçici Lisans](https://purchase.aspose.com/temporary-license/) Birini talep etmek.
+**Aspose.Cells için geçici lisans nasıl ayarlarım?**  
+Ziyaret etmek [Aspose Geçici Lisans](https://purchase.aspose.com/temporary-license/) Birini talep etmek.
 
-4. **Görev bölmelerine erişirken karşılaşılan yaygın sorunlar nelerdir?**
-   Excel dosyanızın geçerli web uzantıları içerdiğinden ve kodunuzdaki yolların doğru şekilde yapılandırıldığından emin olun.
+**Görev bölmelerine erişirken karşılaşılan yaygın sorunlar nelerdir?**  
+Excel dosyanızın geçerli web uzantıları içerdiğinden ve kodunuzdaki yolların doğru şekilde yapılandırıldığından emin olun.
 
-5. **Aspose.Cells for .NET hakkında daha fazla kaynağı nerede bulabilirim?**
-   Ziyaret etmek [Aspose Belgeleri](https://reference.aspose.com/cells/net/) kapsamlı kılavuzlar ve API referansları için.
+**Aspose.Cells for .NET hakkında daha fazla kaynağı nerede bulabilirim?**  
+Ziyaret etmek [Aspose Belgeleri](https://reference.aspose.com/cells/net/) kapsamlı kılavuzlar ve API referansları için.
 
 ## Kaynaklar
 - **Belgeleme**: Ayrıntılı kılavuzları keşfedin [Aspose Belgeleri](https://reference.aspose.com/cells/net/).

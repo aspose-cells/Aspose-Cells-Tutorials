@@ -148,20 +148,20 @@ Aspose.Cells for Java kullanarak Excel çalışma kitaplarında yazdırma emirle
 
 ## SSS Bölümü
 
-1. **Java için Aspose.Cells'in birincil kullanımı nedir?**
-   - Microsoft Office'in kurulmasına gerek kalmadan Excel dosyalarını programlı olarak oluşturmak, değiştirmek ve yönetmek için kullanılır.
+**Java için Aspose.Cells'in birincil kullanımı nedir?**  
+Microsoft Office'in kurulmasına gerek kalmadan Excel dosyalarını programlı olarak oluşturmak, değiştirmek ve yönetmek için kullanılır.
 
-2. **Birden fazla çalışma sayfası için yazdırma ayarlarını özelleştirebilir miyim?**
-   - Evet, üzerinde yineleme yapabilirsiniz `WorksheetCollection` Yapılandırmaları tek tek veya toplu olarak uygulamak.
+**Birden fazla çalışma sayfası için yazdırma ayarlarını özelleştirebilir miyim?**  
+Evet, üzerinde yineleme yapabilirsiniz `WorksheetCollection` Yapılandırmaları tek tek veya toplu olarak uygulamak.
 
-3. **Aspose.Cells büyük veri kümelerini nasıl verimli bir şekilde işler?**
-   - Performans düşüşü olmadan büyük veri kümelerini yönetmek için bellek açısından verimli işlemleri ve toplu işleme tekniklerini destekler.
+**Aspose.Cells büyük veri kümelerini nasıl verimli bir şekilde işler?**  
+Performans düşüşü olmadan büyük veri kümelerini yönetmek için bellek açısından verimli işlemleri ve toplu işleme tekniklerini destekler.
 
-4. **Baskı sırası ayarlarım beklendiği gibi uygulanmazsa ne olur?**
-   - Doğru ayarı yaptığınızdan emin olun `PrintOrderType` ve değişikliklerden sonra çalışma kitabını kaydedin. Excel dosyalarınızda geçersiz kılınan yapılandırmaları kontrol edin.
+**Baskı sırası ayarlarım beklendiği gibi uygulanmazsa ne olur?**  
+Doğru ayarı yaptığınızdan emin olun `PrintOrderType` ve değişikliklerden sonra çalışma kitabını kaydedin. Excel dosyalarınızda geçersiz kılınan yapılandırmaları kontrol edin.
 
-5. **Aspose.Cells web uygulamaları için uygun mudur?**
-   - Kesinlikle, sunucu tarafındaki Java ortamlarıyla sorunsuz çalışacak şekilde tasarlanmıştır.
+**Aspose.Cells web uygulamaları için uygun mudur?**  
+Kesinlikle, sunucu tarafındaki Java ortamlarıyla sorunsuz çalışacak şekilde tasarlanmıştır.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/cells/java/)

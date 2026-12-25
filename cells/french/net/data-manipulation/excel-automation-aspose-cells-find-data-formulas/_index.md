@@ -143,16 +143,21 @@ En suivant ce guide, vous avez appris à exploiter Aspose.Cells pour .NET afin d
 Essayez de mettre en œuvre ces techniques dès aujourd’hui et découvrez de première main la puissance du traitement automatisé d’Excel !
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Cells pour .NET ?**
-   - Une bibliothèque puissante qui vous permet de travailler avec des fichiers Excel par programmation dans un environnement .NET.
-2. **Comment installer Aspose.Cells pour .NET ?**
-   - Utilisez soit l’interface de ligne de commande .NET, soit le gestionnaire de packages NuGet comme détaillé ci-dessus.
-3. **Puis-je trouver des formules en utilisant Aspose.Cells ?**
-   - Oui, vous pouvez configurer des options de recherche pour localiser des formules spécifiques dans vos fichiers Excel.
-4. **Quels sont les problèmes de performances courants avec les grands ensembles de données ?**
-   - La recherche dans de vastes plages et une gestion inefficace de la mémoire peuvent ralentir les temps de traitement.
-5. **Comment acheter une licence pour Aspose.Cells ?**
-   - Visitez le [Achat Aspose](https://purchase.aspose.com/buy) page pour en savoir plus sur les options de licence.
+
+**Qu'est-ce qu'Aspose.Cells pour .NET ?**  
+Une bibliothèque puissante qui vous permet de travailler avec des fichiers Excel par programmation dans un environnement .NET.
+
+**Comment installer Aspose.Cells pour .NET ?**  
+Utilisez soit l’interface de ligne de commande .NET, soit le gestionnaire de packages NuGet comme détaillé ci-dessus.
+
+**Puis-je trouver des formules en utilisant Aspose.Cells ?**  
+Oui, vous pouvez configurer des options de recherche pour localiser des formules spécifiques dans vos fichiers Excel.
+
+**Quels sont les problèmes de performances courants avec les grands ensembles de données ?**  
+La recherche dans de vastes plages et une gestion inefficace de la mémoire peuvent ralentir les temps de traitement.
+
+**Comment acheter une licence pour Aspose.Cells ?**  
+Visitez le [Achat Aspose](https://purchase.aspose.com/buy) page pour en savoir plus sur les options de licence.
 
 ## Ressources
 - **Documentation:** Explorez des guides détaillés sur [Documentation Aspose](https://reference.aspose.com/cells/net/).

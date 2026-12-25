@@ -158,28 +158,23 @@ Az Aspose.Cells képességeinek további felfedezéséhez érdemes áttanulmány
 
 ## GYIK szekció
 
-1. **Hogyan tudok egyszerre több sort törölni?**
-   
-   Használd a `DeleteRows` metódus, megadva a kezdőindexet és a törlendő sorok számát:
-   ```csharp
+**Hogyan tudok egyszerre több sort törölni?**  
+Használd a `DeleteRows` metódus, megadva a kezdőindexet és a törlendő sorok számát:
+```csharp
    worksheet.Cells.DeleteRows(2, 3); // Töröl 3 sort a 2. sorindextől kezdve
    ```
 
-2. **Az Aspose.Cells hatékonyan tudja kezelni a nagy Excel fájlokat?**
-   
-   Igen, a teljesítményt hatékony memóriakezelési technikákkal terveztük.
+**Az Aspose.Cells hatékonyan tudja kezelni a nagy Excel fájlokat?**  
+Igen, a teljesítményt hatékony memóriakezelési technikákkal terveztük.
 
-3. **Milyen licencelési lehetőségek vannak az Aspose.Cells-hez?**
-   
-   Ingyenes próbaverzióval kezdhetsz, és igény szerint vásárolhatsz licenceket.
+**Milyen licencelési lehetőségek vannak az Aspose.Cells-hez?**  
+Ingyenes próbaverzióval kezdhetsz, és igény szerint vásárolhatsz licenceket.
 
-4. **Van elérhető támogatás, ha problémákba ütközöm?**
-   
-   A [Aspose fórum](https://forum.aspose.com/c/cells/9) kiváló forrás a közösségi támogatáshoz és segítségnyújtáshoz.
+**Van elérhető támogatás, ha problémákba ütközöm?**  
+A [Aspose fórum](https://forum.aspose.com/c/cells/9) kiváló forrás a közösségi támogatáshoz és segítségnyújtáshoz.
 
-5. **Hogyan formázzam a cellákat sorok törlése után?**
-   
-   Használd a `Cells` tulajdonsággal elérheti és szükség szerint formázhatja a munkalap celláit.
+**Hogyan formázzam a cellákat sorok törlése után?**  
+Használd a `Cells` tulajdonsággal elérheti és szükség szerint formázhatja a munkalap celláit.
 
 ## Erőforrás
 

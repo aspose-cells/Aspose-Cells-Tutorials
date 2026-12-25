@@ -147,16 +147,21 @@ using Aspose.Cells;
 **后续步骤：** 尝试实现自定义功能或将 Aspose.Cells 与您当前的应用程序集成以查看实际优势。
 
 ## 常见问题解答部分
-1. **问：什么是 Aspose.Cells？**
-   答：Aspose.Cells 是一个功能强大的 .NET 库，用于以编程方式管理 Excel 文件，提供广泛的自动化和操作功能。
-2. **问：我可以将 Aspose.Cells 与 .NET Core 一起使用吗？**
-   答：是的，Aspose.Cells 同时支持 .NET Framework 和 .NET Core 应用程序。
-3. **问：如何高效地处理大型 Excel 文件？**
-   答：使用FileStream分块读写数据，减少内存开销。
-4. **问：复制条件格式时有哪些常见问题？**
-   答：确保源范围和目标范围具有兼容的单元格结构，以避免复制过程中出现错误。
-5. **问：在哪里可以找到有关 Aspose.Cells 的更多资源？**
-   答：参观 [Aspose的官方文档](https://reference.aspose.com/cells/net/) 以获得详细的指南和教程。
+
+**什么是 Aspose.Cells？**  
+Aspose.Cells 是一个功能强大的 .NET 库，用于以编程方式管理 Excel 文件，提供广泛的自动化和操作功能。
+
+**我可以将 Aspose.Cells 与 .NET Core 一起使用吗？**  
+是的，Aspose.Cells 同时支持 .NET Framework 和 .NET Core 应用程序。
+
+**如何高效地处理大型 Excel 文件？**  
+使用FileStream分块读写数据，减少内存开销。
+
+**复制条件格式时有哪些常见问题？**  
+确保源范围和目标范围具有兼容的单元格结构，以避免复制过程中出现错误。
+
+**在哪里可以找到有关 Aspose.Cells 的更多资源？**  
+参观 [Aspose的官方文档](https://reference.aspose.com/cells/net/) 以获得详细的指南和教程。
 
 ## 资源
 - **文档：** 探索详细的 API 参考 [Aspose 文档](https://reference.aspose.com/cells/net/)

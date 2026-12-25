@@ -170,16 +170,21 @@ Opanowałeś już tworzenie, odblokowywanie i blokowanie komórek w skoroszytach
 Poznaj więcej funkcji biblioteki Aspose.Cells, aby zwiększyć możliwości obsługi danych w języku Java.
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.Cells dla Java?**
-   - Potężna biblioteka umożliwiająca programowe tworzenie i modyfikowanie plików Excela przy użyciu języka Java.
-2. **Jak odblokować wszystkie komórki w arkuszu?**
-   - Przechodź przez kolumny lub wiersze, stosując `style.setLocked(false)` do każdego.
-3. **Czy mogę zablokować konkretne zakresy komórek zamiast pojedynczych komórek?**
-   - Tak, poprzez dostęp do zakresu i ustawienie stylów w sposób podobny do blokowania pojedynczych komórek.
-4. **Gdzie mogę znaleźć dokumentację biblioteki Java Aspose.Cells?**
-   - Odwiedzać [Dokumentacja Aspose Cells](https://reference.aspose.com/cells/java/).
-5. **Jak efektywnie obsługiwać duże pliki Excela za pomocą Aspose.Cells?**
-   - Stosuj techniki zarządzania pamięcią, takie jak usuwanie obiektów skoroszytu, gdy nie są już potrzebne.
+
+**Czym jest Aspose.Cells dla Java?**  
+Potężna biblioteka umożliwiająca programowe tworzenie i modyfikowanie plików Excela przy użyciu języka Java.
+
+**Jak odblokować wszystkie komórki w arkuszu?**  
+Przechodź przez kolumny lub wiersze, stosując `style.setLocked(false)` do każdego.
+
+**Czy mogę zablokować konkretne zakresy komórek zamiast pojedynczych komórek?**  
+Tak, poprzez dostęp do zakresu i ustawienie stylów w sposób podobny do blokowania pojedynczych komórek.
+
+**Gdzie mogę znaleźć dokumentację biblioteki Java Aspose.Cells?**  
+Odwiedzać [Dokumentacja Aspose Cells](https://reference.aspose.com/cells/java/).
+
+**Jak efektywnie obsługiwać duże pliki Excela za pomocą Aspose.Cells?**  
+Stosuj techniki zarządzania pamięcią, takie jak usuwanie obiektów skoroszytu, gdy nie są już potrzebne.
 
 ## Zasoby
 - **Dokumentacja**: [Aspose Cells Java Reference](https://reference.aspose.com/cells/java/)

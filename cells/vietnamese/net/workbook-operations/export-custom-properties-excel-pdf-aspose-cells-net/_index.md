@@ -179,20 +179,20 @@ Sẵn sàng nâng cao kỹ năng của bạn lên một tầm cao mới? Hãy th
 
 ## Phần Câu hỏi thường gặp
 
-1. **Thuộc tính tùy chỉnh trong Excel là gì?**
-   - Thuộc tính tùy chỉnh là các phần tử siêu dữ liệu được thêm vào tệp Excel để lưu trữ thông tin bổ sung ngoài dữ liệu chuẩn.
-   
-2. **Tôi có thể chỉ xuất những thuộc tính tùy chỉnh cụ thể không?**
-   - Có, bạn có thể cấu hình các thuộc tính nào sẽ bao gồm bằng cách sử dụng `PdfSaveOptions`.
-   
-3. **Aspose.Cells có được sử dụng miễn phí vô thời hạn không?**
-   - Có phiên bản dùng thử, nhưng để có quyền truy cập đầy đủ thì cần phải mua giấy phép hoặc đăng ký giấy phép tạm thời.
+**Thuộc tính tùy chỉnh trong Excel là gì?**  
+Thuộc tính tùy chỉnh là các phần tử siêu dữ liệu được thêm vào tệp Excel để lưu trữ thông tin bổ sung ngoài dữ liệu chuẩn.
 
-4. **Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả bằng Aspose.Cells?**
-   - Sử dụng các kỹ thuật phát trực tuyến và tối ưu hóa cài đặt PdfSaveOptions để có hiệu suất tốt hơn.
+**Tôi có thể chỉ xuất những thuộc tính tùy chỉnh cụ thể không?**  
+Có, bạn có thể cấu hình các thuộc tính nào sẽ bao gồm bằng cách sử dụng `PdfSaveOptions`.
 
-5. **Tôi có thể tìm sự hỗ trợ ở đâu nếu gặp vấn đề?**
-   - Ghé thăm [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9) để được cộng đồng và chuyên gia hỗ trợ.
+**Aspose.Cells có được sử dụng miễn phí vô thời hạn không?**  
+Có phiên bản dùng thử, nhưng để có quyền truy cập đầy đủ thì cần phải mua giấy phép hoặc đăng ký giấy phép tạm thời.
+
+**Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả bằng Aspose.Cells?**  
+Sử dụng các kỹ thuật phát trực tuyến và tối ưu hóa cài đặt PdfSaveOptions để có hiệu suất tốt hơn.
+
+**Tôi có thể tìm sự hỗ trợ ở đâu nếu gặp vấn đề?**  
+Ghé thăm [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9) để được cộng đồng và chuyên gia hỗ trợ.
 
 ## Tài nguyên
 

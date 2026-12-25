@@ -139,16 +139,21 @@ Este tutorial explorou como implementar subtotais personalizados com Aspose.Cell
 **Próximos passos:** Experimente ainda mais adicionando outras funções de consolidação ou integrando essas funcionalidades em aplicativos maiores.
 
 ## Seção de perguntas frequentes
-1. **O que é Aspose.Cells para .NET?**
-   - É uma biblioteca que permite aos desenvolvedores trabalhar com arquivos do Excel programaticamente sem precisar instalar o Microsoft Office.
-2. **Como lidar com erros ao calcular fórmulas?**
-   - Certifique-se de que todos os intervalos de células estejam especificados corretamente e verifique se há referências circulares na sua pasta de trabalho.
-3. **Posso aplicar rótulos de subtotal personalizados para diferentes funções?**
-   - Sim, estenda o `GetTotalName` método para lidar com vários tipos de funções de consolidação além de apenas médias.
-4. **O Aspose.Cells é gratuito?**
-   - Uma versão de teste está disponível com acesso a todos os recursos por 30 dias. Para uso contínuo, é necessário adquirir uma licença.
-5. **Posso processar várias pastas de trabalho ao mesmo tempo usando esta biblioteca?**
-   - Sim, iterando sobre cada pasta de trabalho em um loop e aplicando operações semelhantes às demonstradas acima.
+
+**O que é Aspose.Cells para .NET?**  
+É uma biblioteca que permite aos desenvolvedores trabalhar com arquivos do Excel programaticamente sem precisar instalar o Microsoft Office.
+
+**Como lidar com erros ao calcular fórmulas?**  
+Certifique-se de que todos os intervalos de células estejam especificados corretamente e verifique se há referências circulares na sua pasta de trabalho.
+
+**Posso aplicar rótulos de subtotal personalizados para diferentes funções?**  
+Sim, estenda o `GetTotalName` método para lidar com vários tipos de funções de consolidação além de apenas médias.
+
+**O Aspose.Cells é gratuito?**  
+Uma versão de teste está disponível com acesso a todos os recursos por 30 dias. Para uso contínuo, é necessário adquirir uma licença.
+
+**Posso processar várias pastas de trabalho ao mesmo tempo usando esta biblioteca?**  
+Sim, iterando sobre cada pasta de trabalho em um loop e aplicando operações semelhantes às demonstradas acima.
 
 ## Recursos
 - [Documentação do Aspose.Cells](https://reference.aspose.com/cells/net/)

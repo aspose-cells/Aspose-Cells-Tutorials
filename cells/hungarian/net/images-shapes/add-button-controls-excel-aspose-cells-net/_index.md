@@ -136,20 +136,21 @@ Az útmutató követésével megtanultad, hogyan integrálhatsz interaktív gomb
 Készen állsz kipróbálni? Alkalmazd ezeket a technikákat a projektjeidben, és tapasztald meg az automatizált Excel-funkciók erejét!
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells .NET-hez?** 
-   Egy olyan könyvtár, amely lehetővé teszi a fejlesztők számára Excel-fájlok programozott létrehozását, módosítását és konvertálását.
 
-2. **Hogyan telepíthetem az Aspose.Cells for .NET-et?**
-   Használja a NuGet csomagkezelőt vagy a .NET parancssori felületet (CLI) az ebben az oktatóanyagban látható módon.
+**Mi az Aspose.Cells .NET-hez?**  
+Egy olyan könyvtár, amely lehetővé teszi a fejlesztők számára Excel-fájlok programozott létrehozását, módosítását és konvertálását.
 
-3. **Használhatok gombokat az Excelben programozási ismeretek nélkül?**
-   Bár az Aspose.Cells némi kódolást igényel, hatékony automatizálást tesz lehetővé, amelyet bárki használhat, aki hajlandó elsajátítani az alapvető C# fogalmakat.
+**Hogyan telepíthetem az Aspose.Cells for .NET-et?**  
+Használja a NuGet csomagkezelőt vagy a .NET parancssori felületet (CLI) az ebben az oktatóanyagban látható módon.
 
-4. **Milyen gyakori problémák merülnek fel a gombvezérlők hozzáadásakor?**
-   Győződjön meg arról, hogy a fájlok mentési útvonala helyes, és hogy a betűtípusok vagy erőforrások elérhetők a rendszeren.
+**Használhatok gombokat az Excelben programozási ismeretek nélkül?**  
+Bár az Aspose.Cells némi kódolást igényel, hatékony automatizálást tesz lehetővé, amelyet bárki használhat, aki hajlandó elsajátítani az alapvető C# fogalmakat.
 
-5. **Hol találok további forrásokat az Aspose.Cells-ről?**
-   Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/net/) részletes útmutatókért és API-referenciákért.
+**Milyen gyakori problémák merülnek fel a gombvezérlők hozzáadásakor?**  
+Győződjön meg arról, hogy a fájlok mentési útvonala helyes, és hogy a betűtípusok vagy erőforrások elérhetők a rendszeren.
+
+**Hol találok további forrásokat az Aspose.Cells-ről?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/net/) részletes útmutatókért és API-referenciákért.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/net/)

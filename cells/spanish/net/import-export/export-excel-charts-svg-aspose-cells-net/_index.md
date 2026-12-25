@@ -101,16 +101,21 @@ Siguiendo esta guía, aprendió a exportar gráficos de Excel como SVG con Aspos
 Para explorar más a fondo lo que Aspose.Cells puede ofrecer, considere consultar su documentación o experimentar con funciones de gráficos adicionales.
 
 ## Sección de preguntas frecuentes
-1. **¿Puedo exportar varios gráficos desde una sola hoja de cálculo?**
-   - Sí, iterar sobre el `Charts` colección para acceder a cada gráfico individualmente.
-2. **¿Para qué se utiliza SVGFitToViewPort?**
-   - Asegura que el SVG exportado se ajuste a las dimensiones de la ventana gráfica, preservando las relaciones de aspecto.
-3. **¿Cómo puedo manejar archivos grandes de Excel de manera eficiente?**
-   - Utilice secuencias y métodos que hagan un uso eficiente de la memoria al procesar conjuntos de datos más grandes.
-4. **¿Aspose.Cells es compatible con todas las versiones .NET?**
-   - Sí, es compatible con varias versiones de .NET Framework y .NET Core.
-5. **¿Cuáles son los beneficios de usar SVG sobre otros formatos como PNG?**
-   - Los archivos SVG son escalables sin perder calidad y generalmente tienen tamaños de archivo más pequeños para gráficos vectoriales.
+
+**¿Puedo exportar varios gráficos desde una sola hoja de cálculo?**  
+Sí, iterar sobre el `Charts` colección para acceder a cada gráfico individualmente.
+
+**¿Para qué se utiliza SVGFitToViewPort?**  
+Asegura que el SVG exportado se ajuste a las dimensiones de la ventana gráfica, preservando las relaciones de aspecto.
+
+**¿Cómo puedo manejar archivos grandes de Excel de manera eficiente?**  
+Utilice secuencias y métodos que hagan un uso eficiente de la memoria al procesar conjuntos de datos más grandes.
+
+**¿Aspose.Cells es compatible con todas las versiones .NET?**  
+Sí, es compatible con varias versiones de .NET Framework y .NET Core.
+
+**¿Cuáles son los beneficios de usar SVG sobre otros formatos como PNG?**  
+Los archivos SVG son escalables sin perder calidad y generalmente tienen tamaños de archivo más pequeños para gráficos vectoriales.
 
 ## Recursos
 - [Documentación de Aspose.Cells](https://reference.aspose.com/cells/net/)

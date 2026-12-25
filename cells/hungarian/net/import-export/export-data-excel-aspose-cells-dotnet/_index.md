@@ -134,16 +134,20 @@ Ez az útmutató bemutatta, hogyan exportálhat adatokat Excelből az Aspose.Cel
 
 ## GYIK szekció (H2)
 
-1. **Mi az Aspose.Cells?**
-   - Átfogó könyvtár Excel fájlok .NET környezetekben történő kezeléséhez.
-2. **Hogyan szerezhetek ingyenes próbalicencet?**
-   - Látogassa meg a [Aspose ideiglenes licencoldal](https://purchase.aspose.com/temporary-license/) hogy kérjen egyet.
-3. **Exportálhatok adatokat egyszerre több munkalapról?**
-   - Igen, ismételje meg újra `Workbook.Worksheets` és minden munkalaphoz hasonló logikát használjon.
-4. **Milyen fájlformátumokat támogat az Aspose.Cells?**
-   - Számos formátumot támogat, beleértve az XLS, XLSX, CSV és egyebeket.
-5. **Hogyan kezeljem a kivételeket fájlokkal való munka közben?**
-   - Implementáljon try-catch blokkokat a fájlműveletek köré a hibák szabályos kezelése érdekében.
+**Mi az Aspose.Cells?**  
+Átfogó könyvtár Excel fájlok .NET környezetekben történő kezeléséhez.
+
+**Hogyan szerezhetek ingyenes próbalicencet?**  
+Látogassa meg a [Aspose ideiglenes licencoldal](https://purchase.aspose.com/temporary-license/) hogy kérjen egyet.
+
+**Exportálhatok adatokat egyszerre több munkalapról?**  
+Igen, ismételje meg újra `Workbook.Worksheets` és minden munkalaphoz hasonló logikát használjon.
+
+**Milyen fájlformátumokat támogat az Aspose.Cells?**  
+Számos formátumot támogat, beleértve az XLS, XLSX, CSV és egyebeket.
+
+**Hogyan kezeljem a kivételeket fájlokkal való munka közben?**  
+Implementáljon try-catch blokkokat a fájlműveletek köré a hibák szabályos kezelése érdekében.
 
 ## Erőforrások (H2)
 

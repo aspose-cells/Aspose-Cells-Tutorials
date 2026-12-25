@@ -162,20 +162,20 @@ Mengedit komentar berulir di Excel dengan Aspose.Cells menyederhanakan kolaboras
 
 ## GYIK szekció
 
-1. **Apa keuntungan menggunakan Aspose.Cells untuk mengedit komentar berulir?**
-   - Mengotomatiskan tugas-tugas yang berulang, menghemat waktu dan mengurangi kesalahan dibandingkan dengan pengeditan manual.
-   
-2. **Bisakah saya mengedit beberapa komentar berulir sekaligus?**
-   - Meskipun tutorial ini berfokus pada komentar sel tunggal, Anda dapat melakukan pengulangan melalui sel atau lembar kerja untuk menerapkan logika serupa.
+**Apa keuntungan menggunakan Aspose.Cells untuk mengedit komentar berulir?**  
+Mengotomatiskan tugas-tugas yang berulang, menghemat waktu dan mengurangi kesalahan dibandingkan dengan pengeditan manual.
 
-3. **Apakah Aspose.Cells .NET kompatibel dengan semua format file Excel?**
-   - Ya, ini mendukung berbagai format seperti XLSX, XLS, dan CSV.
-   
-4. **Bagaimana cara menangani perizinan untuk aplikasi komersial?**
-   - Beli lisensi penuh melalui [Aspose vásárlási oldal](https://purchase.aspose.com/buy).
+**Bisakah saya mengedit beberapa komentar berulir sekaligus?**  
+Meskipun tutorial ini berfokus pada komentar sel tunggal, Anda dapat melakukan pengulangan melalui sel atau lembar kerja untuk menerapkan logika serupa.
 
-5. **Bagaimana jika komentar berulir saya perlu diakses oleh pengguna dengan versi Excel yang berbeda?**
-   - Aspose.Cells memastikan kompatibilitas di berbagai versi Excel, menawarkan fungsionalitas yang konsisten.
+**Apakah Aspose.Cells .NET kompatibel dengan semua format file Excel?**  
+Ya, ini mendukung berbagai format seperti XLSX, XLS, dan CSV.
+
+**Bagaimana cara menangani perizinan untuk aplikasi komersial?**  
+Beli lisensi penuh melalui [Aspose vásárlási oldal](https://purchase.aspose.com/buy).
+
+**Bagaimana jika komentar berulir saya perlu diakses oleh pengguna dengan versi Excel yang berbeda?**  
+Aspose.Cells memastikan kompatibilitas di berbagai versi Excel, menawarkan fungsionalitas yang konsisten.
 
 ## Erőforrás
 

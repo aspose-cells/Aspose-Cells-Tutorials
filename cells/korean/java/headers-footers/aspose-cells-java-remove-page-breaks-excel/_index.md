@@ -119,16 +119,21 @@ vPageBreaks.removeAt(0); // 첫 번째 세로 페이지 나누기 제거
 이 튜토리얼에서는 Aspose.Cells Java를 사용하여 Excel 파일에서 페이지 나누기를 효율적으로 관리하고 제거하는 방법을 알아보았습니다. 설명된 단계를 따라 하면 문서 처리 프로세스를 원활하게 자동화할 수 있습니다. 더 자세히 알아보려면 Aspose.Cells의 고급 기능을 살펴보거나 다른 시스템과 통합하여 강력한 솔루션을 구축하는 것을 고려해 보세요.
 
 ## FAQ 섹션
-1. **Java용 Aspose.Cells란 무엇인가요?**
-   - Java에서 Excel 파일을 프로그래밍 방식으로 관리하고 조작하기 위한 포괄적인 라이브러리입니다.
-2. **여러 개의 페이지 나누기를 한 번에 제거하려면 어떻게 해야 하나요?**
-   - 반복하다 `H또는izontalPageBreakCollection` or `VerticalPageBreakCollection`, 호출 `removeAt()` 삭제하려는 각 인덱스에 대해.
-3. **Aspose.Cells는 대용량 Excel 파일을 효율적으로 처리할 수 있나요?**
-   - 네, 성능을 염두에 두고 설계되었으며 적절한 최적화 기술을 사용하면 대규모 통합 문서도 효과적으로 관리할 수 있습니다.
-4. **Aspose.Cells 기능에 대한 추가 문서는 어디에서 찾을 수 있나요?**
-   - 방문하세요 [Aspose.Cells Java 문서](https://reference.aspose.com/cells/java/) 자세한 가이드와 API 참조는 여기에서 확인하세요.
-5. **Aspose 제품에 대한 커뮤니티 지원 포럼이 있나요?**
-   - 예, 다음을 통해 지원에 액세스할 수 있습니다. [Aspose 포럼](https://forum.aspose.com/c/cells/9).
+
+**Java용 Aspose.Cells란 무엇인가요?**  
+Java에서 Excel 파일을 프로그래밍 방식으로 관리하고 조작하기 위한 포괄적인 라이브러리입니다.
+
+**여러 개의 페이지 나누기를 한 번에 제거하려면 어떻게 해야 하나요?**  
+반복하다 `H또는izontalPageBreakCollection` or `VerticalPageBreakCollection`, 호출 `removeAt()` 삭제하려는 각 인덱스에 대해.
+
+**Aspose.Cells는 대용량 Excel 파일을 효율적으로 처리할 수 있나요?**  
+네, 성능을 염두에 두고 설계되었으며 적절한 최적화 기술을 사용하면 대규모 통합 문서도 효과적으로 관리할 수 있습니다.
+
+**Aspose.Cells 기능에 대한 추가 문서는 어디에서 찾을 수 있나요?**  
+방문하세요 [Aspose.Cells Java 문서](https://reference.aspose.com/cells/java/) 자세한 가이드와 API 참조는 여기에서 확인하세요.
+
+**Aspose 제품에 대한 커뮤니티 지원 포럼이 있나요?**  
+예, 다음을 통해 지원에 액세스할 수 있습니다. [Aspose 포럼](https://forum.aspose.com/c/cells/9).
 
 ## 자원
 - **선적 서류 비치**: [Aspose.Cells Java 문서](https://reference.aspose.com/cells/java/)

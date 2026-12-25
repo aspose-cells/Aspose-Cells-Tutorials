@@ -127,20 +127,21 @@ Dzięki temu przewodnikowi nauczyłeś się, jak skutecznie używać Aspose.Cell
 Poznaj więcej funkcji pakietu Aspose.Cells, zapoznając się z jego obszerną dokumentacją i eksperymentując z bardziej złożonymi opcjami stylizacji.
 
 ## Sekcja FAQ (H2)
-1. **Czym są kolory tematyczne?**
-   - Kolory motywu to wstępnie zdefiniowane palety kolorów, które zapewniają spójność wizualną w różnych wersjach dokumentów programu Excel.
 
-2. **Jak zastosować wiele stylów do komórki?**
-   - Przed zastosowaniem właściwości stylu łańcucha połącz je za pomocą `SetStyle()`.
+**Czym są kolory tematyczne?**  
+Kolory motywu to wstępnie zdefiniowane palety kolorów, które zapewniają spójność wizualną w różnych wersjach dokumentów programu Excel.
 
-3. **Czy mogę używać Aspose.Cells z .NET Core?**
-   - Tak, Aspose.Cells jest kompatybilny zarówno z aplikacjami .NET Framework, jak i .NET Core.
+**Jak zastosować wiele stylów do komórki?**  
+Przed zastosowaniem właściwości stylu łańcucha połącz je za pomocą `SetStyle()`.
 
-4. **Co zrobić, jeśli mój plik nie zostanie zapisany prawidłowo?**
-   - Upewnij się, że masz odpowiednie uprawnienia do zapisywania plików na dysku i że w kodzie nie ma błędów składniowych.
+**Czy mogę używać Aspose.Cells z .NET Core?**  
+Tak, Aspose.Cells jest kompatybilny zarówno z aplikacjami .NET Framework, jak i .NET Core.
 
-5. **Czy można zautomatyzować generowanie raportów w programie Excel za pomocą Aspose.Cells?**
-   - Oczywiście! Aspose.Cells zapewnia solidne ramy do automatyzacji różnych zadań w programie Excel, w tym generowania raportów.
+**Co zrobić, jeśli mój plik nie zostanie zapisany prawidłowo?**  
+Upewnij się, że masz odpowiednie uprawnienia do zapisywania plików na dysku i że w kodzie nie ma błędów składniowych.
+
+**Czy można zautomatyzować generowanie raportów w programie Excel za pomocą Aspose.Cells?**  
+Oczywiście! Aspose.Cells zapewnia solidne ramy do automatyzacji różnych zadań w programie Excel, w tym generowania raportów.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/cells/net/)

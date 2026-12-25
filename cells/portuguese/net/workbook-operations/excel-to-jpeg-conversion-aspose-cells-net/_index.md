@@ -123,16 +123,21 @@ Seguindo este guia, você aprendeu a converter planilhas do Excel em imagens JPE
 Os próximos passos incluem experimentar diferentes opções de renderização e explorar recursos adicionais do Aspose.Cells. Para obter informações mais detalhadas, consulte o [Documentação Aspose](https://reference.aspose.com/cells/net/).
 
 ## Seção de perguntas frequentes
-1. **Posso converter planilhas do Excel para outros formatos de imagem?**
-   - Sim, ajustando `ImageType` em `ImageOrPrintOptions`, você pode gerar PNG, BMP, GIF e muito mais.
-2. **Como lidar com arquivos grandes do Excel?**
-   - Considere processar planilhas individualmente ou otimizar os dados antes da conversão para gerenciar o uso de memória de forma eficaz.
-3. **É necessária uma licença para o Aspose.Cells?**
-   - Embora haja um teste gratuito disponível, o uso comercial exige a compra de uma licença.
-4. **Esse processo pode ser automatizado em aplicativos .NET?**
-   - Com certeza! Integre essas etapas à lógica do seu aplicativo para processamento em lote ou conversões orientadas a eventos.
-5. **Onde posso encontrar suporte se tiver problemas?**
-   - O [Fóruns Aspose](https://forum.aspose.com/c/cells/9) são um ótimo lugar para buscar ajuda da comunidade e da equipe da Aspose.
+
+**Posso converter planilhas do Excel para outros formatos de imagem?**  
+Sim, ajustando `ImageType` em `ImageOrPrintOptions`, você pode gerar PNG, BMP, GIF e muito mais.
+
+**Como lidar com arquivos grandes do Excel?**  
+Considere processar planilhas individualmente ou otimizar os dados antes da conversão para gerenciar o uso de memória de forma eficaz.
+
+**É necessária uma licença para o Aspose.Cells?**  
+Embora haja um teste gratuito disponível, o uso comercial exige a compra de uma licença.
+
+**Esse processo pode ser automatizado em aplicativos .NET?**  
+Com certeza! Integre essas etapas à lógica do seu aplicativo para processamento em lote ou conversões orientadas a eventos.
+
+**Onde posso encontrar suporte se tiver problemas?**  
+O [Fóruns Aspose](https://forum.aspose.com/c/cells/9) são um ótimo lugar para buscar ajuda da comunidade e da equipe da Aspose.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/cells/net/)

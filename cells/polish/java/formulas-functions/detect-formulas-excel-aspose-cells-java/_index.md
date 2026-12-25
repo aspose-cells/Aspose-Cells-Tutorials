@@ -153,16 +153,20 @@ Zachęcamy do wypróbowania tych rozwiązań w swoich projektach! Aby uzyskać w
 
 ## Sekcja FAQ
 
-1. **Jak skonfigurować Aspose.Cells dla Java przy użyciu innych narzędzi do kompilacji?**
-   - Możesz użyć Ivy lub ręcznie pobrać plik JAR i dodać go do ścieżki klas swojego projektu.
-2. **Czy mogę wyszukiwać formuły w wielu arkuszach jednocześnie?**
-   - Tak, przejrzyj wszystkie arkusze i zastosuj operację wyszukiwania w każdym z nich.
-3. **Co zrobić, jeśli składnia formuły w pliku Excel jest nieprawidłowa?**
-   - Przed uruchomieniem kodu upewnij się, że pliki Excela nie zawierają błędów, aby uniknąć nieoczekiwanych rezultatów.
-4. **Jak efektywnie obsługiwać duże zbiory danych za pomocą Aspose.Cells?**
-   - Wykorzystaj interfejsy API przesyłania strumieniowego i zoptymalizuj techniki ładowania skoroszytów.
-5. **Czy można znaleźć formuły w wielu skoroszytach?**
-   - Tak, przeglądaj swoją kolekcję skoroszytów w sposób podobny do tego, w jaki przetwarzasz arkusze kalkulacyjne.
+**Jak skonfigurować Aspose.Cells dla Java przy użyciu innych narzędzi do kompilacji?**  
+Możesz użyć Ivy lub ręcznie pobrać plik JAR i dodać go do ścieżki klas swojego projektu.
+
+**Czy mogę wyszukiwać formuły w wielu arkuszach jednocześnie?**  
+Tak, przejrzyj wszystkie arkusze i zastosuj operację wyszukiwania w każdym z nich.
+
+**Co zrobić, jeśli składnia formuły w pliku Excel jest nieprawidłowa?**  
+Przed uruchomieniem kodu upewnij się, że pliki Excela nie zawierają błędów, aby uniknąć nieoczekiwanych rezultatów.
+
+**Jak efektywnie obsługiwać duże zbiory danych za pomocą Aspose.Cells?**  
+Wykorzystaj interfejsy API przesyłania strumieniowego i zoptymalizuj techniki ładowania skoroszytów.
+
+**Czy można znaleźć formuły w wielu skoroszytach?**  
+Tak, przeglądaj swoją kolekcję skoroszytów w sposób podobny do tego, w jaki przetwarzasz arkusze kalkulacyjne.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells Java](https://reference.aspose.com/cells/java/)

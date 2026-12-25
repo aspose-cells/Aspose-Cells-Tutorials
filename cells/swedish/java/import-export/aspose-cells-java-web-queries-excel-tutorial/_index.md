@@ -147,20 +147,20 @@ Redo att dyka djupare? Implementera den här lösningen i ditt nästa projekt!
 
 ## FAQ-sektion
 
-1. **Vad används Aspose.Cells för Java till?**
-   - Det är ett bibliotek för att manipulera Excel-filer programmatiskt, idealiskt för databehandling och automatisering.
+**Vad används Aspose.Cells för Java till?**  
+Det är ett bibliotek för att manipulera Excel-filer programmatiskt, idealiskt för databehandling och automatisering.
 
-2. **Hur hanterar jag flera externa anslutningar?**
-   - Iterera genom `getDataConnections()` array för att hantera varje anslutning individuellt.
+**Hur hanterar jag flera externa anslutningar?**  
+Iterera genom `getDataConnections()` array för att hantera varje anslutning individuellt.
 
-3. **Kan jag komma åt frågekopplingar som inte är webbanslutna?**
-   - Ja, konvertera dem till deras specifika typer, ungefär som `WebQueryConnection`.
+**Kan jag komma åt frågekopplingar som inte är webbanslutna?**  
+Ja, konvertera dem till deras specifika typer, ungefär som `WebQueryConnection`.
 
-4. **Vad händer om min arbetsbok inte har externa anslutningar?**
-   - Koden returnerar en tom array; se till att din Excel-fil är korrekt konfigurerad.
+**Vad händer om min arbetsbok inte har externa anslutningar?**  
+Koden returnerar en tom array; se till att din Excel-fil är korrekt konfigurerad.
 
-5. **Hur hanterar jag stora arbetsböcker effektivt?**
-   - Optimera Java-miljön och bearbeta data i bitar för förbättrad prestanda.
+**Hur hanterar jag stora arbetsböcker effektivt?**  
+Optimera Java-miljön och bearbeta data i bitar för förbättrad prestanda.
 
 ## Resurser
 

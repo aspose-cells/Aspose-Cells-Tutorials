@@ -156,20 +156,20 @@ Para continuar explorando las características de Aspose.Cells, considere profun
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué son los marcadores inteligentes?**
-   - Los marcadores inteligentes en Aspose.Cells para .NET actúan como marcadores de posición en las plantillas de Excel que pueden reemplazarse automáticamente con datos reales durante el procesamiento.
+**¿Qué son los marcadores inteligentes?**  
+Los marcadores inteligentes en Aspose.Cells para .NET actúan como marcadores de posición en las plantillas de Excel que pueden reemplazarse automáticamente con datos reales durante el procesamiento.
 
-2. **¿Cómo puedo manejar grandes conjuntos de datos de manera eficiente?**
-   - Divida su conjunto de datos en fragmentos más pequeños y proceselos de forma incremental para evitar el desbordamiento de memoria.
+**¿Cómo puedo manejar grandes conjuntos de datos de manera eficiente?**  
+Divida su conjunto de datos en fragmentos más pequeños y proceselos de forma incremental para evitar el desbordamiento de memoria.
 
-3. **¿Puedo integrar Aspose.Cells con otras aplicaciones?**
-   - Sí, Aspose.Cells para .NET se puede integrar con varios sistemas como CRM o ERP para automatizar los flujos de trabajo de datos.
+**¿Puedo integrar Aspose.Cells con otras aplicaciones?**  
+Sí, Aspose.Cells para .NET se puede integrar con varios sistemas como CRM o ERP para automatizar los flujos de trabajo de datos.
 
-4. **¿Existe una versión gratuita de Aspose.Cells?**
-   - Hay una versión de prueba disponible que le permite probar las funciones, aunque tiene limitaciones en comparación con la versión con licencia completa.
+**¿Existe una versión gratuita de Aspose.Cells?**  
+Hay una versión de prueba disponible que le permite probar las funciones, aunque tiene limitaciones en comparación con la versión con licencia completa.
 
-5. **¿Qué debo hacer si los marcadores inteligentes no se procesan correctamente?**
-   - Verifique nuevamente la sintaxis del marcador de posición de su plantilla y asegúrese de que coincida exactamente con la estructura de su fuente de datos.
+**¿Qué debo hacer si los marcadores inteligentes no se procesan correctamente?**  
+Verifique nuevamente la sintaxis del marcador de posición de su plantilla y asegúrese de que coincida exactamente con la estructura de su fuente de datos.
 
 ## Recursos
 

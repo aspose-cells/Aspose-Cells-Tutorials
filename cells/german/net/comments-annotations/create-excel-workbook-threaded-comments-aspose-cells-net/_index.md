@@ -120,16 +120,20 @@ Für weitere Informationen können Sie sich mit den erweiterten Funktionen von A
 
 ## FAQ-Bereich
 
-1. **Kann ich Aspose.Cells ohne Lizenz verwenden?**
-   - Ja, allerdings mit Einschränkungen. Für den vollen Funktionsumfang können Sie eine temporäre oder Volllizenz beantragen.
-2. **Was sind die wichtigsten Vorteile der Verwendung von Thread-Kommentaren?**
-   - Mithilfe von Thread-Kommentaren können mehrere Benutzer Notizen und Feedback zu bestimmten Zellen hinzufügen, ohne die Eingaben der anderen zu überschreiben.
-3. **Wie verarbeite ich große Excel-Dateien mit Aspose.Cells?**
-   - Nutzen Sie Batchverarbeitungs- und Speicherverwaltungsstrategien, um die Ressourcennutzung effizient zu verwalten.
-4. **Gibt es Alternativen zu Aspose.Cells für .NET?**
-   - Obwohl es andere Bibliotheken gibt, ist Aspose.Cells für seinen umfangreichen Funktionsumfang und seine robuste Leistung bekannt.
-5. **Kann ich das Erscheinungsbild von Kommentaren anpassen?**
-   - Ja, Sie können zusätzliche Funktionen in Aspose.Cells verwenden, um Kommentare nach Bedarf zu formatieren und zu gestalten.
+**Kann ich Aspose.Cells ohne Lizenz verwenden?**  
+Ja, allerdings mit Einschränkungen. Für den vollen Funktionsumfang können Sie eine temporäre oder Volllizenz beantragen.
+
+**Was sind die wichtigsten Vorteile der Verwendung von Thread-Kommentaren?**  
+Mithilfe von Thread-Kommentaren können mehrere Benutzer Notizen und Feedback zu bestimmten Zellen hinzufügen, ohne die Eingaben der anderen zu überschreiben.
+
+**Wie verarbeite ich große Excel-Dateien mit Aspose.Cells?**  
+Nutzen Sie Batchverarbeitungs- und Speicherverwaltungsstrategien, um die Ressourcennutzung effizient zu verwalten.
+
+**Gibt es Alternativen zu Aspose.Cells für .NET?**  
+Obwohl es andere Bibliotheken gibt, ist Aspose.Cells für seinen umfangreichen Funktionsumfang und seine robuste Leistung bekannt.
+
+**Kann ich das Erscheinungsbild von Kommentaren anpassen?**  
+Ja, Sie können zusätzliche Funktionen in Aspose.Cells verwenden, um Kommentare nach Bedarf zu formatieren und zu gestalten.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/)

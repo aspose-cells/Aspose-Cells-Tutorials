@@ -129,16 +129,22 @@ void Run() throws Exception {
 - 探索其他 Aspose.Cells 功能以獲得更高級的文件處理功能。
 準備好開始實施了嗎？深入了解下面的資源以獲得進一步的指導和支持！
 ## 常見問題部分
-1. **Aspose.Cells for Java 用於什麼？**
-   - 它是一個允許操作 Excel 文件的庫，包括使用自訂資源管理轉換為 PDF。
-2. **如何在 Excel 到 PDF 的轉換中處理大圖像？**
-   - 嵌入圖像之前，請先優化圖像尺寸 `IStreamProvider`。
-3. **我可以不購買許可證就立即使用 Aspose.Cells 嗎？**
-   - 是的，您可以先免費試用來評估其功能。
-4. **將 Excel 檔案轉換為 PDF 時有哪些常見問題？**
-   - 資源管理不善、檔案路徑不正確以及記憶體分配不足都是常見的陷阱。
-5. **如何將 Aspose.Cells 整合到我現有的 Java 專案中？**
-   - 依照設定部分所述，使用 Maven 或 Gradle 進行依賴管理。
+
+**Aspose.Cells for Java 用於什麼？**  
+它是一個允許操作 Excel 文件的庫，包括使用自訂資源管理轉換為 PDF。
+
+**如何在 Excel 到 PDF 的轉換中處理大圖像？**  
+嵌入圖像之前，請先優化圖像尺寸 `IStreamProvider`。
+
+**我可以不購買許可證就立即使用 Aspose.Cells 嗎？**  
+是的，您可以先免費試用來評估其功能。
+
+**將 Excel 檔案轉換為 PDF 時有哪些常見問題？**  
+資源管理不善、檔案路徑不正確以及記憶體分配不足都是常見的陷阱。
+
+**如何將 Aspose.Cells 整合到我現有的 Java 專案中？**  
+依照設定部分所述，使用 Maven 或 Gradle 進行依賴管理。
+
 ## 資源
 - **文件:** [Aspose.Cells文檔](https://reference.aspose.com/cells/java/)
 - **下載：** [Aspose.Cells 發布](https://releases.aspose.com/cells/java/)

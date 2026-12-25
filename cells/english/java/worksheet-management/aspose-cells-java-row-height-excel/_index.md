@@ -165,20 +165,20 @@ Ready to try it out? Implement what you've learned today in your next project!
 
 ## FAQ Section
 
-1. **What is the best way to install Aspose.Cells for Java?**
-   - Use Maven or Gradle dependencies for seamless integration into your build process.
+**What is the best way to install Aspose.Cells for Java?**  
+Use Maven or Gradle dependencies for seamless integration into your build process.
 
-2. **Can I set row heights dynamically based on content?**
-   - Yes, you can calculate and adjust row heights programmatically by analyzing content size.
+**Can I set row heights dynamically based on content?**  
+Yes, you can calculate and adjust row heights programmatically by analyzing content size.
 
-3. **What if my Excel file is too large to handle efficiently?**
-   - Consider optimizing the workbook structure or processing data in chunks.
+**What if my Excel file is too large to handle efficiently?**  
+Consider optimizing the workbook structure or processing data in chunks.
 
-4. **How do I acquire a temporary license for Aspose.Cells?**
-   - Visit the [Temporary License page](https://purchase.aspose.com/temporary-license/) on their website.
+**How do I acquire a temporary license for Aspose.Cells?**  
+Visit the [Temporary License page](https://purchase.aspose.com/temporary-license/) on their website.
 
-5. **Where can I find more examples of using Aspose.Cells for Java?**
-   - The [Aspose Documentation](https://reference.aspose.com/cells/java/) is a great resource for detailed guides and code samples.
+**Where can I find more examples of using Aspose.Cells for Java?**  
+The [Aspose Documentation](https://reference.aspose.com/cells/java/) is a great resource for detailed guides and code samples.
 
 ## Resources
 

@@ -118,16 +118,21 @@ Aspose.Cells for Java kullanarak Excel sekme görünürlüğünü nasıl değiş
 **Sonraki Adımlar**: Bu yeni yetenekle sekme görüntüleme işlevselliğini daha büyük bir uygulamaya entegre edin veya rapor oluşturma sürecinizi otomatikleştirin!
 
 ## SSS Bölümü
-1. **Sekmeleri göstermek yerine nasıl gizlerim?**
-   - Ayarlamak `showTabs` ile `false`: `workbook.getSettings().setShowTabs(false);`
-2. **Aspose.Cells hangi dosya formatlarını destekler?**
-   - XLS, XLSX, CSV gibi çeşitli formatları destekler.
-3. **Aspose.Cells'i diğer Java kütüphaneleriyle birlikte kullanabilir miyim?**
-   - Evet, veritabanı bağlantısı veya web servisi oluşturma gibi görevler için kütüphanelerle iyi bir şekilde entegre olur.
-4. **Ya başvurum bir hata verirse? `FileNotFoundException` Excel dosyası yüklenirken?**
-   - Dosya yolunun doğru olduğundan ve dosyanın belirtilen konumda bulunduğundan emin olun.
-5. **Büyük dosyaları işlerken performansı nasıl optimize edebilirim?**
-   - Tüm çalışma kitaplarını belleğe yüklemek yerine, verileri parçalar halinde işlemek için Aspose.Cells'in akış API'sini kullanmayı düşünün.
+
+**Sekmeleri göstermek yerine nasıl gizlerim?**  
+Ayarlamak `showTabs` ile `false`: `workbook.getSettings().setShowTabs(false);`
+
+**Aspose.Cells hangi dosya formatlarını destekler?**  
+XLS, XLSX, CSV gibi çeşitli formatları destekler.
+
+**Aspose.Cells'i diğer Java kütüphaneleriyle birlikte kullanabilir miyim?**  
+Evet, veritabanı bağlantısı veya web servisi oluşturma gibi görevler için kütüphanelerle iyi bir şekilde entegre olur.
+
+**Ya başvurum bir hata verirse? `FileNotFoundException` Excel dosyası yüklenirken?**  
+Dosya yolunun doğru olduğundan ve dosyanın belirtilen konumda bulunduğundan emin olun.
+
+**Büyük dosyaları işlerken performansı nasıl optimize edebilirim?**  
+Tüm çalışma kitaplarını belleğe yüklemek yerine, verileri parçalar halinde işlemek için Aspose.Cells'in akış API'sini kullanmayı düşünün.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/cells/java/)

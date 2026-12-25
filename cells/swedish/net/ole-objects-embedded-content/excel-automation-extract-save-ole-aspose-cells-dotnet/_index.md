@@ -193,20 +193,20 @@ Redo att prova? Börja implementera dessa tekniker i dina projekt idag!
 
 ## FAQ-sektion
 
-1. **Hur hanterar jag OLE-objektformat som inte stöds?**
-   - För okända eller oanvända format, använd `FileFormatType.Unknown` fall och implementera anpassad logik efter behov.
+**Hur hanterar jag OLE-objektformat som inte stöds?**  
+För okända eller oanvända format, använd `FileFormatType.Unknown` fall och implementera anpassad logik efter behov.
 
-2. **Kan Aspose.Cells hantera stora Excel-filer effektivt?**
-   - Ja, den är optimerad för prestanda. Överväg batchbearbetning för mycket stora datamängder för att bibehålla effektiviteten.
+**Kan Aspose.Cells hantera stora Excel-filer effektivt?**  
+Ja, den är optimerad för prestanda. Överväg batchbearbetning för mycket stora datamängder för att bibehålla effektiviteten.
 
-3. **Vad händer om mitt extraherade filformat är felaktigt?**
-   - Dubbelkolla `FileFormatType` i din switch-sats och säkerställ korrekt mappning av format.
+**Vad händer om mitt extraherade filformat är felaktigt?**  
+Dubbelkolla `FileFormatType` i din switch-sats och säkerställ korrekt mappning av format.
 
-4. **Är Aspose.Cells .NET gratis att använda?**
-   - Du kan börja med en 30-dagars gratis provperiod och köpa licenser för utökad användning.
+**Är Aspose.Cells .NET gratis att använda?**  
+Du kan börja med en 30-dagars gratis provperiod och köpa licenser för utökad användning.
 
-5. **Hur integrerar jag extraherade OLE-objekt i andra system?**
-   - Använd vanliga fil-I/O-operationer eller integrationsverktyg för att flytta filer till önskat system.
+**Hur integrerar jag extraherade OLE-objekt i andra system?**  
+Använd vanliga fil-I/O-operationer eller integrationsverktyg för att flytta filer till önskat system.
 
 ## Resurser
 - **Dokumentation:** [Aspose.Cells .NET-dokumentation](https://reference.aspose.com/cells/net/)

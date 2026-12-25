@@ -150,20 +150,20 @@ Kolejne kroki obejmują zapoznanie się z bardziej zaawansowanymi funkcjami paki
 
 ## Sekcja FAQ
 
-1. **Jak stosować style tylko do określonych komórek?**
-   - Możesz użyć `StyleFlag` aby określić, które atrybuty stylu należy zastosować podczas ustawiania stylu komórki.
+**Jak stosować style tylko do określonych komórek?**  
+Możesz użyć `StyleFlag` aby określić, które atrybuty stylu należy zastosować podczas ustawiania stylu komórki.
 
-2. **Czy mogę zmienić domyślną czcionkę za pomocą Aspose.Cells?**
-   - Tak, możesz dostosować czcionki, modyfikując `Font` Właściwość w obiekcie Style.
+**Czy mogę zmienić domyślną czcionkę za pomocą Aspose.Cells?**  
+Tak, możesz dostosować czcionki, modyfikując `Font` Właściwość w obiekcie Style.
 
-3. **Co zrobić, jeśli po zapisaniu moje style nie zostaną zastosowane?**
-   - Upewnij się, że skoroszyt został zapisany po zastosowaniu wszystkich zmian i stylów.
+**Co zrobić, jeśli po zapisaniu moje style nie zostaną zastosowane?**  
+Upewnij się, że skoroszyt został zapisany po zastosowaniu wszystkich zmian i stylów.
 
-4. **W jaki sposób Aspose.Cells obsługuje duże pliki Excela?**
-   - Pozwala na wydajne zarządzanie zasobami, ale w przypadku bardzo dużych zestawów danych warto rozważyć wykorzystanie przesyłania strumieniowego w celu optymalizacji wydajności.
+**W jaki sposób Aspose.Cells obsługuje duże pliki Excela?**  
+Pozwala na wydajne zarządzanie zasobami, ale w przypadku bardzo dużych zestawów danych warto rozważyć wykorzystanie przesyłania strumieniowego w celu optymalizacji wydajności.
 
-5. **Czy można tworzyć style warunkowe za pomocą Aspose.Cells?**
-   - Tak, możesz użyć `ConditionalFormatting` funkcja umożliwiająca stosowanie stylów na podstawie określonych warunków.
+**Czy można tworzyć style warunkowe za pomocą Aspose.Cells?**  
+Tak, możesz użyć `ConditionalFormatting` funkcja umożliwiająca stosowanie stylów na podstawie określonych warunków.
 
 ## Zasoby
 

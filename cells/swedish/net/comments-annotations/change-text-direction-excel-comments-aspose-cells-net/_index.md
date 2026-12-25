@@ -142,16 +142,20 @@ Redo att ta dina Excel-anpassningskunskaper vidare? Testa att implementera den h
 
 ## FAQ-sektion
 
-1. **Vad är det primära användningsfallet för att ändra textriktning i kommentarer?**
-   - Idealisk för flerspråkiga dokument och stöd för RTL-språk.
-2. **Kan jag ändra textjustering utan att ändra textriktningen?**
-   - Ja, både vertikala och horisontella justeringar kan konfigureras oberoende av varandra.
-3. **Är Aspose.Cells gratis att använda?**
-   - En testversion finns tillgänglig; alla funktioner kräver köp av licens eller en tillfällig licensansökan.
-4. **Vad ska jag göra om mina ändringar inte sparas korrekt?**
-   - Kontrollera skrivbehörigheterna i katalogen där du sparar filen.
-5. **Hur kan jag integrera Aspose.Cells effektivt med andra system?**
-   - Utnyttja dess API för att sömlöst ansluta till databaser, CRM-verktyg eller rapporteringsplattformar.
+**Vad är det primära användningsfallet för att ändra textriktning i kommentarer?**  
+Idealisk för flerspråkiga dokument och stöd för RTL-språk.
+
+**Kan jag ändra textjustering utan att ändra textriktningen?**  
+Ja, både vertikala och horisontella justeringar kan konfigureras oberoende av varandra.
+
+**Är Aspose.Cells gratis att använda?**  
+En testversion finns tillgänglig; alla funktioner kräver köp av licens eller en tillfällig licensansökan.
+
+**Vad ska jag göra om mina ändringar inte sparas korrekt?**  
+Kontrollera skrivbehörigheterna i katalogen där du sparar filen.
+
+**Hur kan jag integrera Aspose.Cells effektivt med andra system?**  
+Utnyttja dess API för att sömlöst ansluta till databaser, CRM-verktyg eller rapporteringsplattformar.
 
 ## Resurser
 

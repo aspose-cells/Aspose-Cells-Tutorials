@@ -129,16 +129,21 @@ Genom att följa den här guiden har du lärt dig hur du effektivt inaktiverar r
 Utforska fler funktioner i Aspose.Cells genom att kontrollera [officiell dokumentation](https://reference.aspose.com/cells/java/) eller experimentera med olika manipulationer av arbetsböcker.
 
 ## FAQ-sektion
-1. **Vad är ramskript?**
-   - Ramskript är JavaScript-kodsegment inbäddade i HTML-filer som kan utföra olika funktioner när de laddas i en webbläsare.
-2. **Kan jag fortfarande manipulera arbetsböcker efter att jag har inaktiverat skriptexport?**
-   - Ja, manipulation av arbetsböcker är oberoende av skriptets exportinställningar.
-3. **Behöver jag köpa Aspose.Cells för alla funktioner?**
-   - Även om många funktioner är tillgängliga i testläge kräver vissa avancerade funktioner en licens.
-4. **Är Aspose.Cells lämplig för stora datamängder?**
-   - Absolut. Den hanterar stora arbetsböcker effektivt med korrekta resurshanteringsmetoder.
-5. **Var kan jag få stöd om jag stöter på problem?**
-   - Besök [Aspose-forumet](https://forum.aspose.com/c/cells/9) för stöd från samhället och professionellt.
+
+**Vad är ramskript?**  
+Ramskript är JavaScript-kodsegment inbäddade i HTML-filer som kan utföra olika funktioner när de laddas i en webbläsare.
+
+**Kan jag fortfarande manipulera arbetsböcker efter att jag har inaktiverat skriptexport?**  
+Ja, manipulation av arbetsböcker är oberoende av skriptets exportinställningar.
+
+**Behöver jag köpa Aspose.Cells för alla funktioner?**  
+Även om många funktioner är tillgängliga i testläge kräver vissa avancerade funktioner en licens.
+
+**Är Aspose.Cells lämplig för stora datamängder?**  
+Absolut. Den hanterar stora arbetsböcker effektivt med korrekta resurshanteringsmetoder.
+
+**Var kan jag få stöd om jag stöter på problem?**  
+Besök [Aspose-forumet](https://forum.aspose.com/c/cells/9) för stöd från samhället och professionellt.
 
 ## Resurser
 - **Dokumentation**: [Aspose.Cells Java-referens](https://reference.aspose.com/cells/java/)

@@ -137,20 +137,20 @@ Készen állsz átalakítani Excel munkafolyamataidat? Kezdd el az automatizál�
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells használatának előnye a hagyományos Interoppal szemben?**
-   - Az Aspose.Cells fokozott teljesítményt és rugalmasságot kínál, és nem igényli a szerveren telepített Microsoft Office alkalmazást.
+**Mi az Aspose.Cells használatának előnye a hagyományos Interoppal szemben?**  
+Az Aspose.Cells fokozott teljesítményt és rugalmasságot kínál, és nem igényli a szerveren telepített Microsoft Office alkalmazást.
 
-2. **Automatizálhatom az Excel-feladatokat aktív Excel-telepítés nélkül?**
-   - Igen, az Aspose.Cells for .NET segítségével a legtöbb műveletet az Exceltől függetlenül is elvégezheti.
+**Automatizálhatom az Excel-feladatokat aktív Excel-telepítés nélkül?**  
+Igen, az Aspose.Cells for .NET segítségével a legtöbb műveletet az Exceltől függetlenül is elvégezheti.
 
-3. **Hogyan kezeljem a kivételeket az automatizálási szkriptemben?**
-   - Használj try-catch blokkokat a hibák hatékony rögzítésére és kezelésére, biztosítva ezzel az alkalmazásod robusztusságát.
+**Hogyan kezeljem a kivételeket az automatizálási szkriptemben?**  
+Használj try-catch blokkokat a hibák hatékony rögzítésére és kezelésére, biztosítva ezzel az alkalmazásod robusztusságát.
 
-4. **Milyen gyakori problémák merülnek fel fájlok Interop használatával történő megnyitásakor?**
-   - Gyakran előfordulnak fájlzárolások vagy jogosultsági problémák; győződjön meg arról, hogy más folyamat nem fér hozzá a fájlhoz egyidejűleg.
+**Milyen gyakori problémák merülnek fel fájlok Interop használatával történő megnyitásakor?**  
+Gyakran előfordulnak fájlzárolások vagy jogosultsági problémák; győződjön meg arról, hogy más folyamat nem fér hozzá a fájlhoz egyidejűleg.
 
-5. **Használhatom az Aspose.Cells-t többszálú környezetben?**
-   - Igen, de ne feledd, hogy az Aspose.Cells objektumok alapértelmezés szerint nem szálbiztosak, ezért a hozzáférést megfelelően kell kezelni.
+**Használhatom az Aspose.Cells-t többszálú környezetben?**  
+Igen, de ne feledd, hogy az Aspose.Cells objektumok alapértelmezés szerint nem szálbiztosak, ezért a hozzáférést megfelelően kell kezelni.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

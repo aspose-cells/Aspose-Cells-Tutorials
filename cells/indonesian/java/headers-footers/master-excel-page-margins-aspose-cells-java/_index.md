@@ -156,13 +156,17 @@ Panduan ini telah membekali Anda dengan pengetahuan untuk mengatur margin halama
 
 ## GYIK szekció
 
-1. **Apa kegunaan utama Aspose.Cells untuk Java?**
-   - Memungkinkan manipulasi terprogram pada berkas Excel, termasuk membuat, mengedit, dan memformat buku kerja.
-2. **Bagaimana cara mengatur margin dalam sentimeter, bukan inci?**
-   - Ubah nilai Anda dari sentimeter ke inci menggunakan faktor konversi (1 inci = 2,54 cm) sebelum mengaturnya dengan `PageSetup`.
-3. **Az Aspose.Cells hatékonyan tudja kezelni a nagy Excel fájlokat?**
-   - Ya, ini dirancang untuk mengelola file besar secara efektif; namun, mengoptimalkan penggunaan memori disarankan untuk kumpulan data yang sangat besar.
-4. **Milyen előnyei vannak az Aspose.Cells használatának más könyvtárakkal szemben?**
-   - Aplikasi ini menawarkan fungsionalitas komprehensif dengan kinerja tinggi dan dukungan untuk berbagai format Excel, membuatnya serbaguna untuk berbagai kebutuhan.
-5. **Bagaimana cara mengatasi kesalahan terkait hilangnya dependensi pada proyek saya?**
-   - Pastikan konfigurasi build Anda (Maven atau Gradle) menyertakan entri dependensi yang benar untuk Aspose.Cells.
+**Apa kegunaan utama Aspose.Cells untuk Java?**  
+Memungkinkan manipulasi terprogram pada berkas Excel, termasuk membuat, mengedit, dan memformat buku kerja.
+
+**Bagaimana cara mengatur margin dalam sentimeter, bukan inci?**  
+Ubah nilai Anda dari sentimeter ke inci menggunakan faktor konversi (1 inci = 2,54 cm) sebelum mengaturnya dengan `PageSetup`.
+
+**Az Aspose.Cells hatékonyan tudja kezelni a nagy Excel fájlokat?**  
+Ya, ini dirancang untuk mengelola file besar secara efektif; namun, mengoptimalkan penggunaan memori disarankan untuk kumpulan data yang sangat besar.
+
+**Milyen előnyei vannak az Aspose.Cells használatának más könyvtárakkal szemben?**  
+Aplikasi ini menawarkan fungsionalitas komprehensif dengan kinerja tinggi dan dukungan untuk berbagai format Excel, membuatnya serbaguna untuk berbagai kebutuhan.
+
+**Bagaimana cara mengatasi kesalahan terkait hilangnya dependensi pada proyek saya?**  
+Pastikan konfigurasi build Anda (Maven atau Gradle) menyertakan entri dependensi yang benar untuk Aspose.Cells.

@@ -185,16 +185,20 @@ For further exploration, consider diving deeper into other functionalities offer
 
 ## FAQ Section
 
-1. **Can I use Aspose.Cells without a license?**
-   - Yes, but the evaluation version has limitations on functionality and file size.
-2. **How do I handle multiple digital signatures in one spreadsheet?**
-   - Use the `DigitalSignatureCollection` to iterate through each signature for validation.
-3. **What if my signature is invalid?**
-   - Investigate further by checking the certificate details or consulting with your IT department.
-4. **Can Aspose.Cells validate Excel files on a server?**
-   - Absolutely, it's designed for both desktop and server-side applications.
-5. **Is there support for other spreadsheet formats besides Excel?**
-   - Yes, Aspose.Cells supports various formats including XLSX, CSV, and more.
+**Can I use Aspose.Cells without a license?**  
+Yes, but the evaluation version has limitations on functionality and file size.
+
+**How do I handle multiple digital signatures in one spreadsheet?**  
+Use the `DigitalSignatureCollection` to iterate through each signature for validation.
+
+**What if my signature is invalid?**  
+Investigate further by checking the certificate details or consulting with your IT department.
+
+**Can Aspose.Cells validate Excel files on a server?**  
+Absolutely, it's designed for both desktop and server-side applications.
+
+**Is there support for other spreadsheet formats besides Excel?**  
+Yes, Aspose.Cells supports various formats including XLSX, CSV, and more.
 
 ## Resources
 - [Aspose.Cells Documentation](https://reference.aspose.com/cells/java/)

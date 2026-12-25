@@ -141,16 +141,20 @@ Các bước tiếp theo có thể bao gồm khám phá các tính năng khác n
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Cells là gì?**
-   - Một thư viện mạnh mẽ để quản lý tài liệu Excel trong các ứng dụng Java.
-2. **Làm thế nào để hiển thị các ô trống là "N/A"?**
-   - Sử dụng `setDisplayNullString(true)` Và `setNullString("N/A")`.
-3. **Tôi có thể sử dụng Aspose.Cells mà không cần giấy phép không?**
-   - Có, nhưng có giới hạn. Hãy cân nhắc giấy phép tạm thời hoặc đầy đủ cho các tính năng mở rộng.
-4. **Tôi có thể nhận được hỗ trợ ở đâu nếu gặp vấn đề?**
-   - Ghé thăm [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9) để được cộng đồng và chính quyền hỗ trợ.
-5. **Aspose.Cells có tương thích với tất cả các phiên bản Excel không?**
-   - Có, nó hỗ trợ nhiều định dạng Excel bao gồm .xls và .xlsx.
+**Aspose.Cells là gì?**  
+Một thư viện mạnh mẽ để quản lý tài liệu Excel trong các ứng dụng Java.
+
+**Làm thế nào để hiển thị các ô trống là "N/A"?**  
+Sử dụng `setDisplayNullString(true)` Và `setNullString("N/A")`.
+
+**Tôi có thể sử dụng Aspose.Cells mà không cần giấy phép không?**  
+Có, nhưng có giới hạn. Hãy cân nhắc giấy phép tạm thời hoặc đầy đủ cho các tính năng mở rộng.
+
+**Tôi có thể nhận được hỗ trợ ở đâu nếu gặp vấn đề?**  
+Ghé thăm [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9) để được cộng đồng và chính quyền hỗ trợ.
+
+**Aspose.Cells có tương thích với tất cả các phiên bản Excel không?**  
+Có, nó hỗ trợ nhiều định dạng Excel bao gồm .xls và .xlsx.
 
 ## Tài nguyên
 

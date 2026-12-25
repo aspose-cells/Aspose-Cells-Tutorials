@@ -145,20 +145,21 @@ tym samouczku dowiedziałeś się, jak wykorzystać moc Aspose.Cells .NET do wyd
 Gotowy, aby przenieść swoje umiejętności zarządzania Excelem na wyższy poziom? Spróbuj wdrożyć te rozwiązania w swoich projektach już dziś!
 
 ## Sekcja FAQ (H2)
-1. **Do czego służy Aspose.Cells for .NET?**
-   - Jest to biblioteka umożliwiająca programowe zarządzanie i manipulowanie plikami Excela.
 
-2. **Czy mogę wyświetlić formuły tylko dla określonych komórek, a nie dla całego arkusza kalkulacyjnego?**
-   - Tak, poprzez ustawienie `ShowFormulas` na poszczególnych zakresach komórek w obiekcie arkusza kalkulacyjnego.
+**Do czego służy Aspose.Cells for .NET?**  
+Jest to biblioteka umożliwiająca programowe zarządzanie i manipulowanie plikami Excela.
 
-3. **Jak obsługiwać duże pliki Excela za pomocą Aspose.Cells?**
-   - Zoptymalizuj wykorzystanie pamięci, przetwarzając dane w blokach i szybko zwalniając zasoby.
+**Czy mogę wyświetlić formuły tylko dla określonych komórek, a nie dla całego arkusza kalkulacyjnego?**  
+Tak, poprzez ustawienie `ShowFormulas` na poszczególnych zakresach komórek w obiekcie arkusza kalkulacyjnego.
 
-4. **Czy istnieje sposób, aby przywrócić widoczność formuł do wartości?**
-   - Po prostu ustaw `worksheet.ShowFormulas = false;` aby je ponownie ukryć.
+**Jak obsługiwać duże pliki Excela za pomocą Aspose.Cells?**  
+Zoptymalizuj wykorzystanie pamięci, przetwarzając dane w blokach i szybko zwalniając zasoby.
 
-5. **Jakie są najczęstsze problemy występujące podczas ładowania skoroszytów?**
-   - Upewnij się, że ścieżki plików są poprawne i obsługuj wyjątki, takie jak `FileNotFoundException`.
+**Czy istnieje sposób, aby przywrócić widoczność formuł do wartości?**  
+Po prostu ustaw `worksheet.ShowFormulas = false;` aby je ponownie ukryć.
+
+**Jakie są najczęstsze problemy występujące podczas ładowania skoroszytów?**  
+Upewnij się, że ścieżki plików są poprawne i obsługuj wyjątki, takie jak `FileNotFoundException`.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

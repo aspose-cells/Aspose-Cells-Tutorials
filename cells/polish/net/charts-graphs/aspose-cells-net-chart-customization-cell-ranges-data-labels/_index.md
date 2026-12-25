@@ -132,20 +132,20 @@ Wypróbuj te techniki i zobacz, jak mogą usprawnić działanie Twoich aplikacji
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Cells dla .NET?**
-   - Potężna biblioteka umożliwiająca programowe zarządzanie i manipulowanie plikami Excela, z obsługą różnych funkcji, w tym dostosowywania wykresów.
+**Czym jest Aspose.Cells dla .NET?**  
+Potężna biblioteka umożliwiająca programowe zarządzanie i manipulowanie plikami Excela, z obsługą różnych funkcji, w tym dostosowywania wykresów.
 
-2. **Jak skonfigurować tymczasową licencję dla Aspose.Cells?**
-   - O licencję tymczasową możesz się ubiegać za pośrednictwem [Strona internetowa Aspose](https://purchase.aspose.com/temporary-license/).
+**Jak skonfigurować tymczasową licencję dla Aspose.Cells?**  
+O licencję tymczasową możesz się ubiegać za pośrednictwem [Strona internetowa Aspose](https://purchase.aspose.com/temporary-license/).
 
-3. **Czy mogę używać Aspose.Cells do tworzenia wykresów od podstaw?**
-   - Tak, można programowo tworzyć i modyfikować wykresy programu Excel przy użyciu Aspose.Cells.
+**Czy mogę używać Aspose.Cells do tworzenia wykresów od podstaw?**  
+Tak, można programowo tworzyć i modyfikować wykresy programu Excel przy użyciu Aspose.Cells.
 
-4. **Jakie są najczęstsze problemy z wydajnością Aspose.Cells?**
-   - Obsługa dużych plików i wykorzystanie pamięci mogą mieć wpływ na wydajność. Zaleca się optymalizację kodu pod kątem efektywności.
+**Jakie są najczęstsze problemy z wydajnością Aspose.Cells?**  
+Obsługa dużych plików i wykorzystanie pamięci mogą mieć wpływ na wydajność. Zaleca się optymalizację kodu pod kątem efektywności.
 
-5. **Jak rozwiązać problemy z wyświetlaniem etykiet danych na wykresie?**
-   - Upewnij się, że określony zakres komórek jest poprawny, sprawdź, czy `ShowCellRange` jest ustawiona na true i sprawdź nazwę arkusza używaną w `LinkedSource`.
+**Jak rozwiązać problemy z wyświetlaniem etykiet danych na wykresie?**  
+Upewnij się, że określony zakres komórek jest poprawny, sprawdź, czy `ShowCellRange` jest ustawiona na true i sprawdź nazwę arkusza używaną w `LinkedSource`.
 
 ## Zasoby
 

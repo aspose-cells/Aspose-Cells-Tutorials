@@ -159,16 +159,20 @@ Sẵn sàng thực hiện bước tiếp theo chưa? [Hãy thử triển khai As
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi có thể sử dụng Aspose.Cells cho .NET với các phiên bản Excel cũ hơn không?**
-   - Có, nó hỗ trợ nhiều định dạng Excel, bao gồm cả những định dạng cũ.
-2. **Tôi phải xử lý lỗi như thế nào trong quá trình tạo bảng tính?**
-   - Triển khai các khối try-catch để quản lý ngoại lệ một cách khéo léo.
-3. **Có hỗ trợ định dạng có điều kiện không?**
-   - Aspose.Cells cung cấp nhiều tính năng mở rộng để tạo kiểu nâng cao, bao gồm định dạng có điều kiện.
-4. **Tôi có thể sửa đổi các tệp Excel hiện có không?**
-   - Hoàn toàn được! Bạn có thể tải và chỉnh sửa bất kỳ tệp Excel nào được thư viện hỗ trợ.
-5. **Tôi có thể tìm thêm tài liệu về Aspose.Cells ở đâu?**
-   - Thăm nom [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/) để được hướng dẫn chi tiết.
+**Tôi có thể sử dụng Aspose.Cells cho .NET với các phiên bản Excel cũ hơn không?**  
+Có, nó hỗ trợ nhiều định dạng Excel, bao gồm cả những định dạng cũ.
+
+**Tôi phải xử lý lỗi như thế nào trong quá trình tạo bảng tính?**  
+Triển khai các khối try-catch để quản lý ngoại lệ một cách khéo léo.
+
+**Có hỗ trợ định dạng có điều kiện không?**  
+Aspose.Cells cung cấp nhiều tính năng mở rộng để tạo kiểu nâng cao, bao gồm định dạng có điều kiện.
+
+**Tôi có thể sửa đổi các tệp Excel hiện có không?**  
+Hoàn toàn được! Bạn có thể tải và chỉnh sửa bất kỳ tệp Excel nào được thư viện hỗ trợ.
+
+**Tôi có thể tìm thêm tài liệu về Aspose.Cells ở đâu?**  
+Thăm nom [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/) để được hướng dẫn chi tiết.
 
 ## Tài nguyên
 - **Tài liệu**: https://reference.aspose.com/cells/net/

@@ -153,16 +153,20 @@ En este tutorial, aprendió a detectar celdas que contienen fórmulas específic
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo configuro Aspose.Cells para Java usando otras herramientas de compilación?**
-   - Puedes usar Ivy o descargar manualmente el JAR y agregarlo al classpath de tu proyecto.
-2. **¿Puedo buscar fórmulas en varias hojas de trabajo a la vez?**
-   - Sí, itere sobre todas las hojas de trabajo y aplique la operación de búsqueda en cada una.
-3. **¿Qué pasa si la sintaxis de la fórmula es incorrecta en mi archivo de Excel?**
-   - Asegúrese de que sus archivos de Excel estén libres de errores antes de ejecutar el código para evitar resultados inesperados.
-4. **¿Cómo puedo manejar grandes conjuntos de datos de manera eficiente con Aspose.Cells?**
-   - Utilice API de transmisión y optimice las técnicas de carga de libros de trabajo.
-5. **¿Es posible encontrar fórmulas en varios libros de trabajo?**
-   - Sí, itere a través de su colección de libros de trabajo de manera similar a como procesa las hojas de trabajo.
+**¿Cómo configuro Aspose.Cells para Java usando otras herramientas de compilación?**  
+Puedes usar Ivy o descargar manualmente el JAR y agregarlo al classpath de tu proyecto.
+
+**¿Puedo buscar fórmulas en varias hojas de trabajo a la vez?**  
+Sí, itere sobre todas las hojas de trabajo y aplique la operación de búsqueda en cada una.
+
+**¿Qué pasa si la sintaxis de la fórmula es incorrecta en mi archivo de Excel?**  
+Asegúrese de que sus archivos de Excel estén libres de errores antes de ejecutar el código para evitar resultados inesperados.
+
+**¿Cómo puedo manejar grandes conjuntos de datos de manera eficiente con Aspose.Cells?**  
+Utilice API de transmisión y optimice las técnicas de carga de libros de trabajo.
+
+**¿Es posible encontrar fórmulas en varios libros de trabajo?**  
+Sí, itere a través de su colección de libros de trabajo de manera similar a como procesa las hojas de trabajo.
 
 ## Recursos
 - [Documentación de Java de Aspose.Cells](https://reference.aspose.com/cells/java/)

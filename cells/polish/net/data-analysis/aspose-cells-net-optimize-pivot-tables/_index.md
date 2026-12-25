@@ -129,20 +129,20 @@ Gotowy na udoskonalenie swoich możliwości analizy danych? Wdróż rozwiązanie
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Cells dla .NET?**
-   - Jest to biblioteka umożliwiająca programistom programową pracę z plikami Excela.
+**Czym jest Aspose.Cells dla .NET?**  
+Jest to biblioteka umożliwiająca programistom programową pracę z plikami Excela.
 
-2. **Jak efektywnie obsługiwać duże zbiory danych za pomocą Aspose.Cells?**
-   - Optymalizacja przetwarzania danych i stosowanie się do najlepszych praktyk zarządzania pamięcią.
+**Jak efektywnie obsługiwać duże zbiory danych za pomocą Aspose.Cells?**  
+Optymalizacja przetwarzania danych i stosowanie się do najlepszych praktyk zarządzania pamięcią.
 
-3. **Czy mogę dostosować w tabelach przestawnych coś więcej niż tylko ciągi puste?**
-   - Tak, sprawdź różne właściwości, takie jak `DisplayNullString` celu dalszej personalizacji.
+**Czy mogę dostosować w tabelach przestawnych coś więcej niż tylko ciągi puste?**  
+Tak, sprawdź różne właściwości, takie jak `DisplayNullString` celu dalszej personalizacji.
 
-4. **Czy do korzystania z Aspose.Cells wymagana jest licencja?**
-   - Dostępna jest bezpłatna wersja próbna, jednak aby korzystać z usługi po zakończeniu okresu próbnego, wymagana jest licencja.
+**Czy do korzystania z Aspose.Cells wymagana jest licencja?**  
+Dostępna jest bezpłatna wersja próbna, jednak aby korzystać z usługi po zakończeniu okresu próbnego, wymagana jest licencja.
 
-5. **Gdzie mogę znaleźć więcej materiałów na temat korzystania z Aspose.Cells dla .NET?**
-   - Odwiedź ich [dokumentacja](https://reference.aspose.com/cells/net/) i zapoznaj się z innymi linkami udostępnionymi w tym przewodniku.
+**Gdzie mogę znaleźć więcej materiałów na temat korzystania z Aspose.Cells dla .NET?**  
+Odwiedź ich [dokumentacja](https://reference.aspose.com/cells/net/) i zapoznaj się z innymi linkami udostępnionymi w tym przewodniku.
 
 ## Zasoby
 

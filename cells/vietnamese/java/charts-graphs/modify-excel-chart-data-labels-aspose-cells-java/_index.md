@@ -170,20 +170,20 @@ Khám phá các tính năng bổ sung do Aspose.Cells cung cấp, chẳng hạn 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để xử lý các bảng tính lớn bằng Aspose.Cells?**
-   - Sử dụng tính năng phát trực tuyến và tối ưu hóa việc sử dụng bộ nhớ bằng cách xử lý từng trang tính một.
-   
-2. **Tôi có thể sửa đổi biểu đồ trong tệp Excel mà không cần mở chúng không?**
-   - Có, Aspose.Cells cho phép bạn thao tác nội dung Excel theo chương trình.
+**Làm thế nào để xử lý các bảng tính lớn bằng Aspose.Cells?**  
+Sử dụng tính năng phát trực tuyến và tối ưu hóa việc sử dụng bộ nhớ bằng cách xử lý từng trang tính một.
 
-3. **Nếu nhãn dữ liệu của tôi vượt quá kích thước biểu đồ thì sao?**
-   - Điều chỉnh tùy chọn định dạng nhãn hoặc xem xét các phương pháp trực quan hóa thay thế.
+**Tôi có thể sửa đổi biểu đồ trong tệp Excel mà không cần mở chúng không?**  
+Có, Aspose.Cells cho phép bạn thao tác nội dung Excel theo chương trình.
 
-4. **Có hỗ trợ các định dạng tệp khác ngoài XLS và XLSX không?**
-   - Có, Aspose.Cells hỗ trợ nhiều định dạng bảng tính.
+**Nếu nhãn dữ liệu của tôi vượt quá kích thước biểu đồ thì sao?**  
+Điều chỉnh tùy chọn định dạng nhãn hoặc xem xét các phương pháp trực quan hóa thay thế.
 
-5. **Làm thế nào để quản lý giấy phép trong môi trường sản xuất?**
-   - Sử dụng giấy phép đã mua để đảm bảo quyền truy cập không bị gián đoạn vào tất cả các tính năng.
+**Có hỗ trợ các định dạng tệp khác ngoài XLS và XLSX không?**  
+Có, Aspose.Cells hỗ trợ nhiều định dạng bảng tính.
+
+**Làm thế nào để quản lý giấy phép trong môi trường sản xuất?**  
+Sử dụng giấy phép đã mua để đảm bảo quyền truy cập không bị gián đoạn vào tất cả các tính năng.
 
 ## Tài nguyên
 

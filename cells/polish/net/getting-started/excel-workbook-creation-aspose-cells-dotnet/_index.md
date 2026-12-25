@@ -159,16 +159,20 @@ Gotowy na kolejny krok? [Spróbuj zaimplementować Aspose.Cells](https://release
 
 ## Sekcja FAQ
 
-1. **Czy mogę używać Aspose.Cells dla .NET ze starszymi wersjami programu Excel?**
-   - Tak, obsługuje szeroką gamę formatów Excela, także te starsze.
-2. **Jak radzić sobie z błędami podczas tworzenia skoroszytu?**
-   - Zaimplementuj bloki try-catch, aby sprawnie zarządzać wyjątkami.
-3. **Czy istnieje wsparcie dla formatowania warunkowego?**
-   - Aspose.Cells oferuje rozbudowane funkcje zaawansowanego stylizowania, w tym formatowanie warunkowe.
-4. **Czy mogę modyfikować istniejące pliki Excel?**
-   - Oczywiście! Możesz załadować i edytować dowolny plik Excel obsługiwany przez bibliotekę.
-5. **Gdzie znajdę więcej dokumentacji na temat Aspose.Cells?**
-   - Odwiedzać [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/) Aby uzyskać szczegółowe wskazówki.
+**Czy mogę używać Aspose.Cells dla .NET ze starszymi wersjami programu Excel?**  
+Tak, obsługuje szeroką gamę formatów Excela, także te starsze.
+
+**Jak radzić sobie z błędami podczas tworzenia skoroszytu?**  
+Zaimplementuj bloki try-catch, aby sprawnie zarządzać wyjątkami.
+
+**Czy istnieje wsparcie dla formatowania warunkowego?**  
+Aspose.Cells oferuje rozbudowane funkcje zaawansowanego stylizowania, w tym formatowanie warunkowe.
+
+**Czy mogę modyfikować istniejące pliki Excel?**  
+Oczywiście! Możesz załadować i edytować dowolny plik Excel obsługiwany przez bibliotekę.
+
+**Gdzie znajdę więcej dokumentacji na temat Aspose.Cells?**  
+Odwiedzać [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/) Aby uzyskać szczegółowe wskazówki.
 
 ## Zasoby
 - **Dokumentacja**: https://reference.aspose.com/cells/net/

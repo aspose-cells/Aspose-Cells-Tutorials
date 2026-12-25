@@ -146,20 +146,20 @@ Console.WriteLine("Metadata Custom Property MyTest: " + w.CustomDocumentProperti
 
 ## 常见问题解答部分
 
-1. **Excel 文件中的元数据是什么？**
-   - 元数据包括有关 Excel 文件的信息，例如作者详细信息、创建日期以及为特定目的添加的自定义属性。
+**Excel 文件中的元数据是什么？**  
+元数据包括有关 Excel 文件的信息，例如作者详细信息、创建日期以及为特定目的添加的自定义属性。
 
-2. **如何向 Aspose.Cells 添加临时许可证？**
-   - 访问 [临时执照页面](https://purchase.aspose.com/temporary-license/) 申请一个。请按照那里提供的说明操作。
+**如何向 Aspose.Cells 添加临时许可证？**  
+访问 [临时执照页面](https://purchase.aspose.com/temporary-license/) 申请一个。请按照那里提供的说明操作。
 
-3. **我可以将 Aspose.Cells 与 .NET Core 项目一起使用吗？**
-   - 是的，Aspose.Cells 与 .NET Framework 和 .NET Core 应用程序兼容。
+**我可以将 Aspose.Cells 与 .NET Core 项目一起使用吗？**  
+是的，Aspose.Cells 与 .NET Framework 和 .NET Core 应用程序兼容。
 
-4. **设置元数据时常见问题有哪些？**
-   - 确保您的文件路径正确并且您具有在这些位置读取/写入文件的必要权限。
+**设置元数据时常见问题有哪些？**  
+确保您的文件路径正确并且您具有在这些位置读取/写入文件的必要权限。
 
-5. **如何删除自定义文档属性？**
-   - 使用 `meta.CustomDocumentProperties.Remove("PropertyName")` 删除特定属性。
+**如何删除自定义文档属性？**  
+使用 `meta.CustomDocumentProperties.Remove("PropertyName")` 删除特定属性。
 
 ## 资源
 

@@ -185,20 +185,20 @@ Anda kini telah mempelajari cara menyiapkan Aspose.Cells di Java, membuka dan me
 
 ## GYIK szekció
 
-1. **Bagaimana cara mendapatkan lisensi untuk Aspose.Cells?**
-   - Anda dapat memulai dengan uji coba gratis atau mengajukan lisensi sementara di situs web Aspose.
+**Bagaimana cara mendapatkan lisensi untuk Aspose.Cells?**  
+Anda dapat memulai dengan uji coba gratis atau mengajukan lisensi sementara di situs web Aspose.
 
-2. **Apa persyaratan sistem untuk menggunakan Aspose.Cells di Java?**
-   - Diperlukan versi JDK yang kompatibel dan IDE yang mendukung Maven atau Gradle.
+**Apa persyaratan sistem untuk menggunakan Aspose.Cells di Java?**  
+Diperlukan versi JDK yang kompatibel dan IDE yang mendukung Maven atau Gradle.
 
-3. **Dapatkah saya menggunakan Aspose.Cells untuk mengonversi file Excel ke PDF?**
-   - Ya, Aspose.Cells mendukung penyimpanan file Excel sebagai PDF di antara format lainnya.
+**Dapatkah saya menggunakan Aspose.Cells untuk mengonversi file Excel ke PDF?**  
+Ya, Aspose.Cells mendukung penyimpanan file Excel sebagai PDF di antara format lainnya.
 
-4. **Apakah mungkin untuk memodifikasi grafik dalam berkas Excel menggunakan Aspose.Cells?**
-   - Tentu saja, Anda dapat mengakses dan memanipulasi data bagan dalam lembar kerja Anda.
+**Apakah mungkin untuk memodifikasi grafik dalam berkas Excel menggunakan Aspose.Cells?**  
+Tentu saja, Anda dapat mengakses dan memanipulasi data bagan dalam lembar kerja Anda.
 
-5. **Hogyan kezelhetek nagyméretű Excel fájlokat hatékonyan az Aspose.Cells segítségével?**
-   - Gunakan operasi berbasis aliran dan kelola sumber daya dengan cermat untuk kinerja yang lebih baik.
+**Hogyan kezelhetek nagyméretű Excel fájlokat hatékonyan az Aspose.Cells segítségével?**  
+Gunakan operasi berbasis aliran dan kelola sumber daya dengan cermat untuk kinerja yang lebih baik.
 
 ## Erőforrás
 

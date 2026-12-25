@@ -130,16 +130,21 @@ System.out.println("Excel to HTML conversion performed successfully.");
 為了進一步探索 Aspose.Cells 的功能，請考慮深入研究其他檔案格式和進階功能，如圖表和公式評估。
 
 ## 常見問題部分
-1. **我可以一次轉換多個檔案嗎？**
-   - 是的，循環遍歷檔案目錄並將轉換過程套用至每個檔案。
-2. **如何確保 HTML 中的圖像高品質？**
-   - 使用 `options.setExportImagesAsBase64(true);` 用於將圖像直接嵌入 HTML 檔案中。
-3. **如果我的 Excel 檔案有巨集怎麼辦？**
-   - Aspose.Cells 專注於資料和結構，因此巨集不會轉換為 HTML。
-4. **有沒有辦法在 HTML 輸出中自訂表格樣式？**
-   - 是的，透過在轉換後將額外的 CSS 樣式嵌入到您的 HTML 檔案中。
-5. **我可以先不開啟 Excel 檔案來轉換它們嗎？**
-   - 當然，只要可以透過路徑或 URL 存取它們，Aspose.Cells 就可以直接處理它們。
+
+**我可以一次轉換多個檔案嗎？**  
+是的，循環遍歷檔案目錄並將轉換過程套用至每個檔案。
+
+**如何確保 HTML 中的圖像高品質？**  
+使用 `options.setExportImagesAsBase64(true);` 用於將圖像直接嵌入 HTML 檔案中。
+
+**如果我的 Excel 檔案有巨集怎麼辦？**  
+Aspose.Cells 專注於資料和結構，因此巨集不會轉換為 HTML。
+
+**有沒有辦法在 HTML 輸出中自訂表格樣式？**  
+是的，透過在轉換後將額外的 CSS 樣式嵌入到您的 HTML 檔案中。
+
+**我可以先不開啟 Excel 檔案來轉換它們嗎？**  
+當然，只要可以透過路徑或 URL 存取它們，Aspose.Cells 就可以直接處理它們。
 
 ## 資源
 欲了解更多資訊和資源，請查看以下連結：

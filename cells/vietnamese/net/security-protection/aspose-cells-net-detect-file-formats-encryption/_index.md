@@ -133,16 +133,21 @@ Bây giờ bạn đã có kỹ năng phát hiện định dạng tệp và kiể
 Hãy thử áp dụng những kỹ thuật này vào dự án của bạn ngay hôm nay và xem sự khác biệt mà chúng mang lại!
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi phải xử lý các định dạng tệp không được hỗ trợ như thế nào?**
-   - Kiểm tra tài liệu Aspose.Cells để biết thông tin cập nhật về các định dạng được hỗ trợ hoặc chuyển đổi tệp sang định dạng tương thích bằng các công cụ của bên thứ ba.
-2. **Tôi có thể tự động kiểm tra mã hóa trong các quy trình hàng loạt không?**
-   - Có, hãy sử dụng vòng lặp và bộ sưu tập để xử lý nhiều tệp cùng lúc, đảm bảo mỗi tệp đều được kiểm tra trạng thái mã hóa.
-3. **Phải làm sao nếu ứng dụng của tôi gặp sự cố khi phát hiện định dạng tệp?**
-   - Đảm bảo bạn đang sử dụng phiên bản mới nhất của Aspose.Cells. Xem lại nhật ký lỗi để biết các vấn đề cụ thể liên quan đến đường dẫn tệp hoặc định dạng không được hỗ trợ.
-4. **Có thể tích hợp Aspose.Cells với các dịch vụ dữ liệu khác không?**
-   - Chắc chắn rồi! Sử dụng API và SDK do các dịch vụ như Azure, AWS hoặc Google Cloud cung cấp để nâng cao chức năng.
-5. **Bản dùng thử miễn phí Aspose.Cells có giá trị trong bao lâu?**
-   - Bản dùng thử miễn phí cung cấp quyền truy cập đầy đủ vào các tính năng trong thời gian giới hạn, thường là 30 ngày. Sau đó, hãy cân nhắc việc xin giấy phép tạm thời để đánh giá mở rộng.
+
+**Tôi phải xử lý các định dạng tệp không được hỗ trợ như thế nào?**  
+Kiểm tra tài liệu Aspose.Cells để biết thông tin cập nhật về các định dạng được hỗ trợ hoặc chuyển đổi tệp sang định dạng tương thích bằng các công cụ của bên thứ ba.
+
+**Tôi có thể tự động kiểm tra mã hóa trong các quy trình hàng loạt không?**  
+Có, hãy sử dụng vòng lặp và bộ sưu tập để xử lý nhiều tệp cùng lúc, đảm bảo mỗi tệp đều được kiểm tra trạng thái mã hóa.
+
+**Phải làm sao nếu ứng dụng của tôi gặp sự cố khi phát hiện định dạng tệp?**  
+Đảm bảo bạn đang sử dụng phiên bản mới nhất của Aspose.Cells. Xem lại nhật ký lỗi để biết các vấn đề cụ thể liên quan đến đường dẫn tệp hoặc định dạng không được hỗ trợ.
+
+**Có thể tích hợp Aspose.Cells với các dịch vụ dữ liệu khác không?**  
+Chắc chắn rồi! Sử dụng API và SDK do các dịch vụ như Azure, AWS hoặc Google Cloud cung cấp để nâng cao chức năng.
+
+**Bản dùng thử miễn phí Aspose.Cells có giá trị trong bao lâu?**  
+Bản dùng thử miễn phí cung cấp quyền truy cập đầy đủ vào các tính năng trong thời gian giới hạn, thường là 30 ngày. Sau đó, hãy cân nhắc việc xin giấy phép tạm thời để đánh giá mở rộng.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/)

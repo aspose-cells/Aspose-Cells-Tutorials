@@ -141,20 +141,20 @@ Sẵn sàng bắt đầu chuyển đổi? Triển khai giải pháp này vào d�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm sao để đảm bảo tất cả các ký tự Unicode được hiển thị chính xác?**
-   - Xác minh mã hóa trong tệp Excel nguồn của bạn và sử dụng phiên bản mới nhất của Aspose.Cells.
+**Làm sao để đảm bảo tất cả các ký tự Unicode được hiển thị chính xác?**  
+Xác minh mã hóa trong tệp Excel nguồn của bạn và sử dụng phiên bản mới nhất của Aspose.Cells.
 
-2. **Aspose.Cells có thể xử lý các tệp lớn một cách hiệu quả không?**
-   - Có, nhưng hãy cân nhắc tối ưu hóa việc sử dụng bộ nhớ như mô tả ở trên để có hiệu suất tốt nhất.
+**Aspose.Cells có thể xử lý các tệp lớn một cách hiệu quả không?**  
+Có, nhưng hãy cân nhắc tối ưu hóa việc sử dụng bộ nhớ như mô tả ở trên để có hiệu suất tốt nhất.
 
-3. **Có cần giấy phép để sử dụng Aspose.Cells cho .NET không?**
-   - Nên dùng giấy phép để có đầy đủ chức năng mà không có giới hạn; tuy nhiên, bạn cũng có thể dùng thử miễn phí hoặc xin giấy phép tạm thời.
+**Có cần giấy phép để sử dụng Aspose.Cells cho .NET không?**  
+Nên dùng giấy phép để có đầy đủ chức năng mà không có giới hạn; tuy nhiên, bạn cũng có thể dùng thử miễn phí hoặc xin giấy phép tạm thời.
 
-4. **Tôi có thể tích hợp Aspose.Cells với các hệ thống khác như CRM hoặc ERP không?**
-   - Chắc chắn rồi! Nó cung cấp khả năng tích hợp liền mạch.
+**Tôi có thể tích hợp Aspose.Cells với các hệ thống khác như CRM hoặc ERP không?**  
+Chắc chắn rồi! Nó cung cấp khả năng tích hợp liền mạch.
 
-5. **Tôi phải làm gì nếu các ký tự Unicode của tôi không xuất hiện trong đầu ra PDF?**
-   - Kiểm tra các vấn đề mã hóa trong tệp Excel của bạn và đảm bảo thư viện Aspose.Cells của bạn được cập nhật.
+**Tôi phải làm gì nếu các ký tự Unicode của tôi không xuất hiện trong đầu ra PDF?**  
+Kiểm tra các vấn đề mã hóa trong tệp Excel của bạn và đảm bảo thư viện Aspose.Cells của bạn được cập nhật.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/)

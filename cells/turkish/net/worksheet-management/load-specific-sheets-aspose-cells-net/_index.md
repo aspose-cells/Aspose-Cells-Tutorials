@@ -142,20 +142,20 @@ Bu kılavuzda, nasıl kullanılacağını öğrendiniz **.NET için Aspose.Cells
 
 ## SSS Bölümü
 
-1. **Yalnızca belirli sayfaların yüklendiğinden nasıl emin olabilirim?** 
-   Özel bir tane kullan `LoadFilter` isimlerine veya diğer kriterlere göre hangi sayfaların işleneceğini belirlemek için.
+**Yalnızca belirli sayfaların yüklendiğinden nasıl emin olabilirim?**  
+Özel bir tane kullan `LoadFilter` isimlerine veya diğer kriterlere göre hangi sayfaların işleneceğini belirlemek için.
 
-2. **Aspose.Cells kullanarak birden fazla belirli sayfayı yükleyebilir miyim?**
-   Evet, değiştirin `StartSheet` Özel filtrenizde birden fazla sayfa yüklemek için ek koşullar eklemek üzere bir yöntem.
+**Aspose.Cells kullanarak birden fazla belirli sayfayı yükleyebilir miyim?**  
+Evet, değiştirin `StartSheet` Özel filtrenizde birden fazla sayfa yüklemek için ek koşullar eklemek üzere bir yöntem.
 
-3. **LoadFilter'da belirtilen bir sayfa mevcut değilse ne olur?**
-   Çalışma kitabı yine de başarıyla yüklenecek, ancak var olmayan sayfa işleme dahil edilmeyecek.
+**LoadFilter'da belirtilen bir sayfa mevcut değilse ne olur?**  
+Çalışma kitabı yine de başarıyla yüklenecek, ancak var olmayan sayfa işleme dahil edilmeyecek.
 
-4. **Çalışma sayfasında belirli aralıklardan veri yüklemek mümkün müdür?**
-   Evet, sürenizi uzatabilirsiniz `LoadFilter` Belirli hücre aralıkları için yükleme seçeneklerini belirtme mantığı.
+**Çalışma sayfasında belirli aralıklardan veri yüklemek mümkün müdür?**  
+Evet, sürenizi uzatabilirsiniz `LoadFilter` Belirli hücre aralıkları için yükleme seçeneklerini belirtme mantığı.
 
-5. **Aspose.Cells ile lisanslamayı nasıl hallederim?**
-   Ücretsiz deneme lisansı edinin veya şu adresten satın alın: [Aspose web sitesi](https://purchase.aspose.com/buy) Değerlendirme sınırlamalarını kaldırmak için.
+**Aspose.Cells ile lisanslamayı nasıl hallederim?**  
+Ücretsiz deneme lisansı edinin veya şu adresten satın alın: [Aspose web sitesi](https://purchase.aspose.com/buy) Değerlendirme sınırlamalarını kaldırmak için.
 
 ## Kaynaklar
 

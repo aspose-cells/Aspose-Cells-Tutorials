@@ -102,16 +102,22 @@ För att säkerställa optimal prestanda när du använder Aspose.Cells Java:
 Den här guiden behandlade hur man kopierar flera kolumner i ett kalkylblad med Aspose.Cells Java, från att konfigurera din miljö till att implementera koden. Automatisera repetitiva uppgifter i Excel och effektivisera dina datahanteringsprocesser.
 **Nästa steg**Utforska andra funktioner i Aspose.Cells för Java, som villkorsstyrd formatering eller diagramskapande, för att ytterligare förbättra dina automatiseringsfärdigheter i Excel.
 ## FAQ-sektion
-1. **Hur åtgärdar jag fel när jag kopierar kolumner?**
-   - Se till att käll- och destinationsindexen är korrekta och inom ramen för tillgängliga data.
-2. **Kan jag kopiera kolumner mellan olika kalkylblad med Aspose.Cells?**
-   - Ja, genom att öppna ett annat arbetsblad `Cells` samling på samma sätt som vi öppnade arket "Kolumner".
-3. **Vad ska jag göra om mina kopierade kolumner innehåller formler som behöver uppdateras?**
-   - Beräkna om eller uppdatera beroende celler efter kopiering med hjälp av arbetsboksmetoder som `calculateFormula()`.
-4. **Finns det en gräns för hur många kolumner jag kan kopiera?**
-   - Generellt sett finns ingen hård gräns förutom minnesbegränsningar och Excels kolumngränser (t.ex. 16 384 i moderna versioner).
-5. **Hur integrerar jag den här funktionen i en befintlig Java-applikation?**
-   - Importera Aspose.Cells-klasser, initiera en `Workbook` objektet med din filsökväg och tillämpa metoderna som visas.
+
+**Hur åtgärdar jag fel när jag kopierar kolumner?**  
+Se till att käll- och destinationsindexen är korrekta och inom ramen för tillgängliga data.
+
+**Kan jag kopiera kolumner mellan olika kalkylblad med Aspose.Cells?**  
+Ja, genom att öppna ett annat arbetsblad `Cells` samling på samma sätt som vi öppnade arket "Kolumner".
+
+**Vad ska jag göra om mina kopierade kolumner innehåller formler som behöver uppdateras?**  
+Beräkna om eller uppdatera beroende celler efter kopiering med hjälp av arbetsboksmetoder som `calculateFormula()`.
+
+**Finns det en gräns för hur många kolumner jag kan kopiera?**  
+Generellt sett finns ingen hård gräns förutom minnesbegränsningar och Excels kolumngränser (t.ex. 16 384 i moderna versioner).
+
+**Hur integrerar jag den här funktionen i en befintlig Java-applikation?**  
+Importera Aspose.Cells-klasser, initiera en `Workbook` objektet med din filsökväg och tillämpa metoderna som visas.
+
 ## Resurser
 - [Aspose.Cells för Java-dokumentation](https://reference.aspose.com/cells/java/)
 - [Ladda ner senaste utgåvan](https://releases.aspose.com/cells/java/)

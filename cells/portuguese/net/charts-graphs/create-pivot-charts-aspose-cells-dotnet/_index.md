@@ -156,20 +156,20 @@ Pronto para colocar esse conhecimento em prática? Experimente implementar uma s
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.Cells para .NET?**
-   - Uma biblioteca poderosa que permite manipulação programática de arquivos do Excel.
-   
-2. **Posso usar o Aspose.Cells com outras linguagens de programação?**
-   - Sim, ele suporta várias linguagens, incluindo Java e Python.
+**O que é Aspose.Cells para .NET?**  
+Uma biblioteca poderosa que permite manipulação programática de arquivos do Excel.
 
-3. **Existe um limite para o número de gráficos que posso adicionar?**
-   - Teoricamente não; no entanto, considere as implicações de desempenho para pastas de trabalho grandes.
+**Posso usar o Aspose.Cells com outras linguagens de programação?**  
+Sim, ele suporta várias linguagens, incluindo Java e Python.
 
-4. **Como atualizo a fonte de dados de um gráfico dinâmico existente?**
-   - Use o `PivotSource` propriedade para alterar o intervalo de dados vinculado.
+**Existe um limite para o número de gráficos que posso adicionar?**  
+Teoricamente não; no entanto, considere as implicações de desempenho para pastas de trabalho grandes.
 
-5. **Quais são algumas práticas recomendadas para usar Aspose.Cells em aplicativos .NET?**
-   - Manipule exceções regularmente, gerencie a memória com eficiência e mantenha as dependências atualizadas.
+**Como atualizo a fonte de dados de um gráfico dinâmico existente?**  
+Use o `PivotSource` propriedade para alterar o intervalo de dados vinculado.
+
+**Quais são algumas práticas recomendadas para usar Aspose.Cells em aplicativos .NET?**  
+Manipule exceções regularmente, gerencie a memória com eficiência e mantenha as dependências atualizadas.
 
 ## Recursos
 

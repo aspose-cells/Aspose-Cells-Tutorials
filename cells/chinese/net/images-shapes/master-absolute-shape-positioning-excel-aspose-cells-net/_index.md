@@ -109,16 +109,21 @@ Console.WriteLine("Absolute Position of this Shape is ({0}, {1})", shape.LeftToC
 准备好进一步提升你的技能了吗？在你的下一个项目中实施这些解决方案，看看它们会带来什么变化！
 
 ## 常见问题解答部分
-1. **什么是 Aspose.Cells for .NET？**
-   - 用于在 .NET 应用程序中管理 Excel 文件的综合库，提供包括形状定位在内的广泛功能。
-2. **我可以将 Aspose.Cells 与 .NET Core 一起使用吗？**
-   - 是的，Aspose.Cells 同时支持 .NET Framework 和 .NET Core 项目。
-3. **如何一次性调整多个形状的位置？**
-   - 利用循环遍历工作表中的形状集合以进行批处理。
-4. **Excel 文件中形状定位的一些常见用途有哪些？**
-   - 设计模板、定制报告并增强数据可视化。
-5. **如果我遇到问题，可以获得支持吗？**
-   - 是的，Aspose 提供详细的文档和活跃的用户论坛，用于故障排除和提示。
+
+**什么是 Aspose.Cells for .NET？**  
+用于在 .NET 应用程序中管理 Excel 文件的综合库，提供包括形状定位在内的广泛功能。
+
+**我可以将 Aspose.Cells 与 .NET Core 一起使用吗？**  
+是的，Aspose.Cells 同时支持 .NET Framework 和 .NET Core 项目。
+
+**如何一次性调整多个形状的位置？**  
+利用循环遍历工作表中的形状集合以进行批处理。
+
+**Excel 文件中形状定位的一些常见用途有哪些？**  
+设计模板、定制报告并增强数据可视化。
+
+**如果我遇到问题，可以获得支持吗？**  
+是的，Aspose 提供详细的文档和活跃的用户论坛，用于故障排除和提示。
 
 ## 资源
 - [文档](https://reference.aspose.com/cells/net/)

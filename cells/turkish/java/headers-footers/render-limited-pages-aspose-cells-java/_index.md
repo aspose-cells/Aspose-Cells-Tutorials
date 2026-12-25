@@ -145,16 +145,21 @@ Excel dosyasından sınırlı sıralı sayfaların nasıl oluşturulacağını b
 - Veri işleme ve grafik oluşturma gibi diğer Aspose.Cells yeteneklerini keşfedin.
 
 ## SSS Bölümü
-1. **Sıralı olmayan sayfaları nasıl oluştururum?**
-   - Birden fazla kullan `ImageOrPrintOptions` yapılandırmaları ve bunların arasında döngü oluşturarak ardışık olmayan işlemeyi elde edin.
-2. **Bu yöntemi büyük Excel dosyalarında kullanabilir miyim?**
-   - Evet, ancak sistem kaynaklarınızın daha büyük çalışma kitaplarını verimli bir şekilde işlemek için yeterli olduğundan emin olun.
-3. **PNG dışındaki formatlara dönüştürmek mümkün müdür?**
-   - Kesinlikle! Aspose.Cells JPEG ve BMP gibi birden fazla resim formatını destekler.
-4. **Bir işleme hatasıyla karşılaşırsam ne olur?**
-   - Çalışma kitabınızın sayfa düzeni ayarlarını kontrol edin ve bunların oluşturma seçeneklerinizle eşleştiğinden emin olun.
-5. **Performansı daha fazla nasıl optimize edebilirim?**
-   - JVM bellek parametreleriyle deneyler yapın ve büyük çalışma kitaplarını işleme için daha küçük parçalara ayırmayı düşünün.
+
+**Sıralı olmayan sayfaları nasıl oluştururum?**  
+Birden fazla kullan `ImageOrPrintOptions` yapılandırmaları ve bunların arasında döngü oluşturarak ardışık olmayan işlemeyi elde edin.
+
+**Bu yöntemi büyük Excel dosyalarında kullanabilir miyim?**  
+Evet, ancak sistem kaynaklarınızın daha büyük çalışma kitaplarını verimli bir şekilde işlemek için yeterli olduğundan emin olun.
+
+**PNG dışındaki formatlara dönüştürmek mümkün müdür?**  
+Kesinlikle! Aspose.Cells JPEG ve BMP gibi birden fazla resim formatını destekler.
+
+**Bir işleme hatasıyla karşılaşırsam ne olur?**  
+Çalışma kitabınızın sayfa düzeni ayarlarını kontrol edin ve bunların oluşturma seçeneklerinizle eşleştiğinden emin olun.
+
+**Performansı daha fazla nasıl optimize edebilirim?**  
+JVM bellek parametreleriyle deneyler yapın ve büyük çalışma kitaplarını işleme için daha küçük parçalara ayırmayı düşünün.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/cells/java/)

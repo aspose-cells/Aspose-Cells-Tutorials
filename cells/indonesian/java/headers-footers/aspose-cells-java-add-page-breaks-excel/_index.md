@@ -154,16 +154,21 @@ Dengan menguasai fitur pemisah halaman Aspose.Cells for Java, Anda dapat meningk
 - Bereksperimenlah dengan berbagai metode untuk menangani kumpulan data besar secara efisien.
 
 ## GYIK szekció
-1. **Bisakah saya menambahkan beberapa jeda halaman sekaligus?**
-   - Ya, ulangi lokasi yang Anda inginkan dan gunakan `add()` módszer mindegyikhez.
-2. **Apa yang terjadi jika referensi sel tidak valid saat menambahkan hentian halaman?**
-   - Pengecualian mungkin terjadi; pastikan bahwa referensi sel valid dalam konteks lembar kerja.
-3. **Bagaimana cara menghapus jeda halaman?**
-   - Gunakan metode seperti `removeAt(int index)` untuk menghapus jeda tertentu dari koleksi.
-4. **Apakah Aspose.Cells Java cocok untuk manipulasi data waktu nyata?**
-   - Meskipun mampu, pertimbangkan implikasi kinerja saat memproses kumpulan data besar secara real time.
-5. **Apakah pengaturan ini dapat berfungsi dengan bahasa lain?**
-   - Ya, Aspose menyediakan fungsionalitas serupa di C#, Python, dan lainnya, jadi periksa dokumentasi mereka untuk implementasi spesifik.
+
+**Bisakah saya menambahkan beberapa jeda halaman sekaligus?**  
+Ya, ulangi lokasi yang Anda inginkan dan gunakan `add()` módszer mindegyikhez.
+
+**Apa yang terjadi jika referensi sel tidak valid saat menambahkan hentian halaman?**  
+Pengecualian mungkin terjadi; pastikan bahwa referensi sel valid dalam konteks lembar kerja.
+
+**Bagaimana cara menghapus jeda halaman?**  
+Gunakan metode seperti `removeAt(int index)` untuk menghapus jeda tertentu dari koleksi.
+
+**Apakah Aspose.Cells Java cocok untuk manipulasi data waktu nyata?**  
+Meskipun mampu, pertimbangkan implikasi kinerja saat memproses kumpulan data besar secara real time.
+
+**Apakah pengaturan ini dapat berfungsi dengan bahasa lain?**  
+Ya, Aspose menyediakan fungsionalitas serupa di C#, Python, dan lainnya, jadi periksa dokumentasi mereka untuk implementasi spesifik.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/java/)

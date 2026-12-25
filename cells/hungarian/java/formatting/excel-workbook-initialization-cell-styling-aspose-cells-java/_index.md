@@ -167,16 +167,21 @@ Nagy adathalmazok kezelésekor a teljesítmény optimalizálása kulcsfontosság
 Sikeresen elvégezted egy Excel-munkafüzet inicializálásának, egy munkalap hozzáadásának és a cellastílusok testreszabásának folyamatát az Aspose.Cells for Java segítségével. Ez a könyvtár lehetővé teszi a táblázatkezelők speciális manipulációit közvetlenül a Java-alkalmazásokból, Microsoft Office nélkül. Fedezd fel a témát részletesebben a következővel: [Aspose dokumentáció](https://reference.aspose.com/cells/java/) további funkciókért.
 
 ## GYIK szekció
-1. **Használhatom az Aspose.Cells-t más programozási nyelvekkel?**
-   Igen, elérhető .NET, C++, Python és más nyelveken.
-2. **Szükséges licenc az Aspose.Cells for Java éles környezetben történő használatához?**
-   Kereskedelmi alkalmazásokhoz, értékelési korlátozások nélkül, megvásárolt licenc szükséges.
-3. **Módosíthatom a meglévő Excel fájlokat az Aspose.Cells segítségével?**
-   Természetesen! A meglévő fájlokat ugyanúgy megnyithatod és szerkesztheted, mint az újakat.
-4. **Az Aspose.Cells támogatja az összes Excel formátumot?**
-   Igen, támogatja az XLS, XLSX, CSV és egyebeket, így zökkenőmentes fájlkonvertálást tesz lehetővé.
-5. **Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells segítségével?**
-   Használjon folyamatos átviteli módszereket és optimalizálja a memóriakezelést a nagy fájlok hatékony feldolgozása érdekében.
+
+**Használhatom az Aspose.Cells-t más programozási nyelvekkel?**  
+Igen, elérhető .NET, C++, Python és más nyelveken.
+
+**Szükséges licenc az Aspose.Cells for Java éles környezetben történő használatához?**  
+Kereskedelmi alkalmazásokhoz, értékelési korlátozások nélkül, megvásárolt licenc szükséges.
+
+**Módosíthatom a meglévő Excel fájlokat az Aspose.Cells segítségével?**  
+Természetesen! A meglévő fájlokat ugyanúgy megnyithatod és szerkesztheted, mint az újakat.
+
+**Az Aspose.Cells támogatja az összes Excel formátumot?**  
+Igen, támogatja az XLS, XLSX, CSV és egyebeket, így zökkenőmentes fájlkonvertálást tesz lehetővé.
+
+**Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells segítségével?**  
+Használjon folyamatos átviteli módszereket és optimalizálja a memóriakezelést a nagy fájlok hatékony feldolgozása érdekében.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

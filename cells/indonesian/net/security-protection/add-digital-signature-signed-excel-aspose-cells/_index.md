@@ -137,16 +137,21 @@ Anda kini telah menguasai cara menambahkan tanda tangan digital ke berkas Excel 
 Siap untuk mengembangkan keterampilan Anda lebih jauh? Cobalah menerapkan solusi ini dalam proyek Anda berikutnya!
 
 ## GYIK szekció
-1. **Apa itu tanda tangan digital dalam file Excel?**
-   - Tanda tangan digital mengonfirmasi keaslian dan integritas berkas Excel, mirip dengan penandatanganan dokumen secara digital.
-2. **Bisakah saya menghapus atau mengedit tanda tangan yang ada dengan Aspose.Cells?**
-   - Aspose.Cells memungkinkan Anda untuk mengelola tetapi tidak langsung menghapus tanda tangan; sebagai gantinya, menandatangani ulang dokumen jika diperlukan.
-3. **Seberapa amankah proses tanda tangan digital di Aspose.Cells?**
-   - Ia menggunakan metode enkripsi standar industri untuk memastikan keamanan yang tinggi.
-4. **Apa saja masalah umum saat menambahkan tanda tangan digital?**
-   - Jalur sertifikat atau kata sandi yang salah dapat menyebabkan kesalahan autentikasi.
-5. **Ingyenesen használhatom az Aspose.Cells-t?**
-   - Ya, dengan uji coba gratis yang tersedia; namun, lisensi diperlukan untuk penggunaan komersial.
+
+**Apa itu tanda tangan digital dalam file Excel?**  
+Tanda tangan digital mengonfirmasi keaslian dan integritas berkas Excel, mirip dengan penandatanganan dokumen secara digital.
+
+**Bisakah saya menghapus atau mengedit tanda tangan yang ada dengan Aspose.Cells?**  
+Aspose.Cells memungkinkan Anda untuk mengelola tetapi tidak langsung menghapus tanda tangan; sebagai gantinya, menandatangani ulang dokumen jika diperlukan.
+
+**Seberapa amankah proses tanda tangan digital di Aspose.Cells?**  
+Ia menggunakan metode enkripsi standar industri untuk memastikan keamanan yang tinggi.
+
+**Apa saja masalah umum saat menambahkan tanda tangan digital?**  
+Jalur sertifikat atau kata sandi yang salah dapat menyebabkan kesalahan autentikasi.
+
+**Ingyenesen használhatom az Aspose.Cells-t?**  
+Ya, dengan uji coba gratis yang tersedia; namun, lisensi diperlukan untuk penggunaan komersial.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

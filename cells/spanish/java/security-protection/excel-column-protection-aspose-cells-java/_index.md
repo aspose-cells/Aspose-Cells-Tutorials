@@ -196,20 +196,20 @@ Al dominar Aspose.Cells para Java, ha aprendido a desbloquear y bloquear columna
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cuál es el número máximo de columnas que puedo desbloquear?**
-   - Puede desbloquear hasta 256 columnas utilizando un bucle de 0 a 255.
+**¿Cuál es el número máximo de columnas que puedo desbloquear?**  
+Puede desbloquear hasta 256 columnas utilizando un bucle de 0 a 255.
 
-2. **¿Cómo puedo aplicar estilos a varias hojas de trabajo a la vez?**
-   - Recorra cada hoja de trabajo de su libro y aplique los estilos deseados individualmente.
+**¿Cómo puedo aplicar estilos a varias hojas de trabajo a la vez?**  
+Recorra cada hoja de trabajo de su libro y aplique los estilos deseados individualmente.
 
-3. **¿Puede Aspose.Cells proteger filas y columnas simultáneamente?**
-   - Sí, puede configurar la protección en ambas dimensiones utilizando métodos apropiados para filas y columnas.
+**¿Puede Aspose.Cells proteger filas y columnas simultáneamente?**  
+Sí, puede configurar la protección en ambas dimensiones utilizando métodos apropiados para filas y columnas.
 
-4. **¿Cuáles son algunos errores comunes a la hora de proteger hojas de trabajo?**
-   - Asegúrese de que la protección con contraseña no esté deshabilitada si desea restringir aún más el acceso.
+**¿Cuáles son algunos errores comunes a la hora de proteger hojas de trabajo?**  
+Asegúrese de que la protección con contraseña no esté deshabilitada si desea restringir aún más el acceso.
 
-5. **¿Cómo maneja Aspose.Cells archivos grandes de Excel en aplicaciones Java?**
-   - Administra la memoria de manera eficiente, pero considere optimizar su código para reducir el tiempo de procesamiento en conjuntos de datos muy grandes.
+**¿Cómo maneja Aspose.Cells archivos grandes de Excel en aplicaciones Java?**  
+Administra la memoria de manera eficiente, pero considere optimizar su código para reducir el tiempo de procesamiento en conjuntos de datos muy grandes.
 
 ## Recursos
 - [Documentación de Aspose.Cells](https://reference.aspose.com/cells/java/)

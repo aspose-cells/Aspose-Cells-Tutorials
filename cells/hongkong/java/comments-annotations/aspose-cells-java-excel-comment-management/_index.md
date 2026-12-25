@@ -155,13 +155,18 @@ Aspose.Cells for Java可以應用在各種場景上：
 - 深入了解大規模 Excel 處理的效能調整。
 **號召性用語：** 嘗試在您的下一個 Java 專案中實施此解決方案，看看它如何提高生產力！
 ## 常見問題部分
-1. **如何處理載入工作簿時的錯誤？**
-   - 確保檔案路徑正確，並使用 try-catch 區塊來優雅地管理異常。
-2. **Aspose.Cells 可以處理基於雲端的 Excel 檔案嗎？**
-   - 是的，透過與 AWS S3 或 Azure Blob Storage 等雲端儲存解決方案整合。
-3. **如果我需要從工作表中刪除所有評論怎麼辦？**
-   - 迭代 `CommentCollection` 並使用 `removeAt(index)` 對於每條評論。
-4. **是否可以透過程式設計添加新的線程評論？**
-   - 是的，使用類似方法 `addThreadedComment(String cellName, String text)` 在 `CommentCollection`。
-5. **如何有效率地處理大型工作簿？**
-   - 僅載入必要的工作表並透過分塊處理資料來優化記憶體使用。
+
+**如何處理載入工作簿時的錯誤？**  
+確保檔案路徑正確，並使用 try-catch 區塊來優雅地管理異常。
+
+**Aspose.Cells 可以處理基於雲端的 Excel 檔案嗎？**  
+是的，透過與 AWS S3 或 Azure Blob Storage 等雲端儲存解決方案整合。
+
+**如果我需要從工作表中刪除所有評論怎麼辦？**  
+迭代 `CommentCollection` 並使用 `removeAt(index)` 對於每條評論。
+
+**是否可以透過程式設計添加新的線程評論？**  
+是的，使用類似方法 `addThreadedComment(String cellName, String text)` 在 `CommentCollection`。
+
+**如何有效率地處理大型工作簿？**  
+僅載入必要的工作表並透過分塊處理資料來優化記憶體使用。

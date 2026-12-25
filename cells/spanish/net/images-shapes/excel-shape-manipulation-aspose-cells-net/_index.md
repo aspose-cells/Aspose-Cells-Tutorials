@@ -145,20 +145,20 @@ Al dominar la manipulación de formas con Aspose.Cells para .NET, ha descubierto
 
 ## Sección de preguntas frecuentes (H2)
 
-1. **¿Qué es Aspose.Cells para .NET?**
-   - Es una potente biblioteca para administrar y manipular archivos de Excel mediante programación utilizando C#.
-   
-2. **¿Cómo cambio el orden Z de varias formas a la vez?**
-   - Recorra su colección de formas y aplique `ToFrontOrBack()` individualmente a cada uno.
+**¿Qué es Aspose.Cells para .NET?**  
+Es una potente biblioteca para administrar y manipular archivos de Excel mediante programación utilizando C#.
 
-3. **¿Puedo usar Aspose.Cells para .NET con otros lenguajes de programación?**
-   - Sí, es compatible con varias plataformas, incluidas Java, Python y más.
+**¿Cómo cambio el orden Z de varias formas a la vez?**  
+Recorra su colección de formas y aplique `ToFrontOrBack()` individualmente a cada uno.
 
-4. **¿Qué pasa si mis cambios no se reflejan después de guardar el archivo?**
-   - Verifique nuevamente que está accediendo y modificando las formas correctas.
+**¿Puedo usar Aspose.Cells para .NET con otros lenguajes de programación?**  
+Sí, es compatible con varias plataformas, incluidas Java, Python y más.
 
-5. **¿Cómo obtengo una licencia temporal para pruebas extendidas?**
-   - Visita [Página de licencia temporal de Aspose](https://purchase.aspose.com/temporary-license/) para solicitar uno.
+**¿Qué pasa si mis cambios no se reflejan después de guardar el archivo?**  
+Verifique nuevamente que está accediendo y modificando las formas correctas.
+
+**¿Cómo obtengo una licencia temporal para pruebas extendidas?**  
+Visita [Página de licencia temporal de Aspose](https://purchase.aspose.com/temporary-license/) para solicitar uno.
 
 ## Recursos
 

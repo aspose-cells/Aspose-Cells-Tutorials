@@ -221,17 +221,17 @@ Aspose.Cells'in neler sunabileceğini keşfetmeye devam etmek için veri işleme
 
 ## SSS Bölümü
 
-1. **Aspose.Cells'in hangi sürümünü kullanmalıyım?**
-   - En güncel özelliklere ve hata düzeltmelerine sahip olduğunuzdan emin olmak için en son kararlı sürümü yüklemeniz önerilir.
+**Aspose.Cells'in hangi sürümünü kullanmalıyım?**  
+En güncel özelliklere ve hata düzeltmelerine sahip olduğunuzdan emin olmak için en son kararlı sürümü yüklemeniz önerilir.
 
-2. **Özel ayrıştırıcılarla farklı tarih biçimlerini ayrıştırabilir miyim?**
-   - Evet, ayarlayarak `SimpleDateFormat` senin içinde `DateParser`.
+**Özel ayrıştırıcılarla farklı tarih biçimlerini ayrıştırabilir miyim?**  
+Evet, ayarlayarak `SimpleDateFormat` senin içinde `DateParser`.
 
-3. **Ayrıştırma sırasında oluşan hataları nasıl çözerim?**
-   - İstisnaları zarif bir şekilde yönetmek için özel ayrıştırıcı yöntemlerinizde hata işlemeyi uygulayın.
+**Ayrıştırma sırasında oluşan hataları nasıl çözerim?**  
+İstisnaları zarif bir şekilde yönetmek için özel ayrıştırıcı yöntemlerinizde hata işlemeyi uygulayın.
 
-4. **Aspose.Cells'i kullanarak diğer dosya formatlarını yüklemek mümkün müdür?**
-   - Kesinlikle! Aspose.Cells, XLS, XLSX ve daha fazlası dahil olmak üzere çok çeşitli dosya formatlarını destekler.
+**Aspose.Cells'i kullanarak diğer dosya formatlarını yüklemek mümkün müdür?**  
+Kesinlikle! Aspose.Cells, XLS, XLSX ve daha fazlası dahil olmak üzere çok çeşitli dosya formatlarını destekler.
 
-5. **Sorun yaşarsam nereden destek alabilirim?**
-   - Ziyaret edin [Aspose Forum](https://forum.aspose.com/) Topluluk uzmanlarından yardım isteyin.
+**Sorun yaşarsam nereden destek alabilirim?**  
+Ziyaret edin [Aspose Forum](https://forum.aspose.com/) Topluluk uzmanlarından yardım isteyin.

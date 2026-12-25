@@ -181,20 +181,20 @@ Dans ce tutoriel, vous avez appris à exploiter Aspose.Cells pour Java pour expo
 
 ## Section FAQ
 
-1. **Comment installer Aspose.Cells pour un type de projet différent ?**
-   - Reportez-vous aux guides de configuration Maven/Gradle et ajustez-les en fonction de votre outil de construction.
+**Comment installer Aspose.Cells pour un type de projet différent ?**  
+Reportez-vous aux guides de configuration Maven/Gradle et ajustez-les en fonction de votre outil de construction.
 
-2. **Puis-je exporter des barres de données vers des formats autres que PNG ?**
-   - Oui, modifier `ImageOrPrintOptions` pour utiliser d'autres types d'images pris en charge comme JPEG ou BMP.
+**Puis-je exporter des barres de données vers des formats autres que PNG ?**  
+Oui, modifier `ImageOrPrintOptions` pour utiliser d'autres types d'images pris en charge comme JPEG ou BMP.
 
-3. **Quelles sont les alternatives si Aspose.Cells est trop cher ?**
-   - Envisagez des bibliothèques open source comme Apache POI pour les besoins de manipulation Excel de base.
+**Quelles sont les alternatives si Aspose.Cells est trop cher ?**  
+Envisagez des bibliothèques open source comme Apache POI pour les besoins de manipulation Excel de base.
 
-4. **Comment résoudre les problèmes de visibilité de la barre de données ?**
-   - Assurez-vous que la plage de cellules spécifiée pour la mise en forme conditionnelle s'aligne correctement et contient des valeurs numériques.
+**Comment résoudre les problèmes de visibilité de la barre de données ?**  
+Assurez-vous que la plage de cellules spécifiée pour la mise en forme conditionnelle s'aligne correctement et contient des valeurs numériques.
 
-5. **Puis-je appliquer plusieurs types de mise en forme conditionnelle ?**
-   - Absolument, Aspose.Cells prend en charge l'empilement de différents formats sur la même cellule ou plage.
+**Puis-je appliquer plusieurs types de mise en forme conditionnelle ?**  
+Absolument, Aspose.Cells prend en charge l'empilement de différents formats sur la même cellule ou plage.
 
 ## Ressources
 

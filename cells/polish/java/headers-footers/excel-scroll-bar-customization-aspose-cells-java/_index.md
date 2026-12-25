@@ -143,16 +143,21 @@ Wykorzystując Aspose.Cells dla Java, możesz łatwo dostosować ustawienia pask
 - Dołącz do [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9) w celu uzyskania pomocy społecznej i aktualizacji
 
 ## Sekcja FAQ
-1. **Jak skonfigurować Aspose.Cells w moim projekcie Java?**
-   - Użyj zależności Maven lub Gradle, aby dodać Aspose.Cells, zapewniając `pom.xml` Lub `build.gradle` jest odpowiednio aktualizowany.
-2. **Czy mogę używać tej funkcji w przypadku innych wersji plików Excela (np. .xlsx)?**
-   - Tak, Aspose.Cells obsługuje wiele formatów plików, w tym: `.xls` I `.xlsx`.
-3. **Co się stanie, jeśli paski przewijania nie ukryją się tak, jak powinny?**
-   - Sprawdź ścieżkę skoroszytu, upewnij się, że zależności są poprawnie skonfigurowane i zapoznaj się z dokumentacją Aspose w celu rozwiązania problemów.
-4. **Czy korzystanie z Aspose.Cells wiąże się z kosztami?**
-   - Dostępna jest bezpłatna wersja próbna; możesz również uzyskać tymczasową licencję lub zakupić pełny dostęp, zależnie od swoich potrzeb.
-5. **Jak zintegrować te ustawienia z moją istniejącą aplikacją Java?**
-   - Użyj dostarczonego przykładowego kodu, dostosowując ścieżki plików i ustawienia zgodnie z potrzebami, aby zapewnić bezproblemową integrację.
+
+**Jak skonfigurować Aspose.Cells w moim projekcie Java?**  
+Użyj zależności Maven lub Gradle, aby dodać Aspose.Cells, zapewniając `pom.xml` Lub `build.gradle` jest odpowiednio aktualizowany.
+
+**Czy mogę używać tej funkcji w przypadku innych wersji plików Excela (np. .xlsx)?**  
+Tak, Aspose.Cells obsługuje wiele formatów plików, w tym: `.xls` I `.xlsx`.
+
+**Co się stanie, jeśli paski przewijania nie ukryją się tak, jak powinny?**  
+Sprawdź ścieżkę skoroszytu, upewnij się, że zależności są poprawnie skonfigurowane i zapoznaj się z dokumentacją Aspose w celu rozwiązania problemów.
+
+**Czy korzystanie z Aspose.Cells wiąże się z kosztami?**  
+Dostępna jest bezpłatna wersja próbna; możesz również uzyskać tymczasową licencję lub zakupić pełny dostęp, zależnie od swoich potrzeb.
+
+**Jak zintegrować te ustawienia z moją istniejącą aplikacją Java?**  
+Użyj dostarczonego przykładowego kodu, dostosowując ścieżki plików i ustawienia zgodnie z potrzebami, aby zapewnić bezproblemową integrację.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/java/)

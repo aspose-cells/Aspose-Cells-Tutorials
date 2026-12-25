@@ -136,20 +136,20 @@ Pronti ad approfondire? Iniziate a implementare queste tecniche nei vostri proge
 
 ## Sezione FAQ
 
-1. **Qual è la versione minima .NET richiesta per Aspose.Cells?**
-   - Supporta .NET Framework 4.0+ e .NET Standard 2.0.
+**Qual è la versione minima .NET richiesta per Aspose.Cells?**  
+Supporta .NET Framework 4.0+ e .NET Standard 2.0.
 
-2. **Una volta installato Aspose.Cells, posso utilizzarlo senza una connessione Internet?**
-   - Sì, tutte le funzionalità sono fruibili offline dopo l'installazione.
+**Una volta installato Aspose.Cells, posso utilizzarlo senza una connessione Internet?**  
+Sì, tutte le funzionalità sono fruibili offline dopo l'installazione.
 
-3. **Esiste un modo per gestire automaticamente i link esterni non funzionanti?**
-   - È possibile scrivere una logica personalizzata utilizzando `IsReferred` proprietà per gestire questi scenari.
+**Esiste un modo per gestire automaticamente i link esterni non funzionanti?**  
+È possibile scrivere una logica personalizzata utilizzando `IsReferred` proprietà per gestire questi scenari.
 
-4. **Come si confronta Aspose.Cells con altre librerie per la gestione dei file Excel?**
-   - Offre funzionalità e supporto completi, rendendolo ideale per le soluzioni aziendali.
+**Come si confronta Aspose.Cells con altre librerie per la gestione dei file Excel?**  
+Offre funzionalità e supporto completi, rendendolo ideale per le soluzioni aziendali.
 
-5. **Posso utilizzare Aspose.Cells per scopi commerciali?**
-   - Sì, ma per un utilizzo commerciale a lungo termine è necessaria una licenza acquistata.
+**Posso utilizzare Aspose.Cells per scopi commerciali?**  
+Sì, ma per un utilizzo commerciale a lungo termine è necessaria una licenza acquistata.
 
 ## Risorse
 

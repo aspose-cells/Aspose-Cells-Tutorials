@@ -126,16 +126,22 @@ Aby jeszcze bardziej poszerzyć swoją wiedzę specjalistyczną:
 - Eksperymentuj z innymi językami programowania obsługiwanymi przez Aspose.Cells.
 - Dołącz do społeczności na [Fora Aspose](https://forum.aspose.com/c/cells/9) aby dzielić się swoimi spostrzeżeniami i uzyskać wsparcie.
 ## Sekcja FAQ
-1. **Jak radzić sobie z błędami ochrony skoroszytu?**
-   - Upewnij się, że hasło jest poprawne i takie samo, jak użyte podczas ochrony.
-2. **Czy Aspose.Cells może chronić skoroszyty, które nie są udostępniane?**
-   - Tak, użyj `Protect` metoda dla pojedynczych arkuszy lub całych skoroszytów.
-3. **Jakie są najczęstsze problemy z wydajnością dużych plików programu Excel?**
-   - Duże pliki mogą spowolnić przetwarzanie, dlatego warto rozważyć podzielenie danych na kilka arkuszy lub plików.
-4. **Jak ustawić właściwości niestandardowe w skoroszycie?**
-   - Użyj `Workbook.Properties` kolekcja umożliwiająca dodawanie i modyfikowanie metadanych.
-5. **Czy Aspose.Cells jest kompatybilny ze wszystkimi wersjami .NET?**
-   - Tak, obsługuje różne struktury .NET; sprawdź zgodność na [Strona internetowa Aspose](https://reference.aspose.com/cells/net/).
+
+**Jak radzić sobie z błędami ochrony skoroszytu?**  
+Upewnij się, że hasło jest poprawne i takie samo, jak użyte podczas ochrony.
+
+**Czy Aspose.Cells może chronić skoroszyty, które nie są udostępniane?**  
+Tak, użyj `Protect` metoda dla pojedynczych arkuszy lub całych skoroszytów.
+
+**Jakie są najczęstsze problemy z wydajnością dużych plików programu Excel?**  
+Duże pliki mogą spowolnić przetwarzanie, dlatego warto rozważyć podzielenie danych na kilka arkuszy lub plików.
+
+**Jak ustawić właściwości niestandardowe w skoroszycie?**  
+Użyj `Workbook.Properties` kolekcja umożliwiająca dodawanie i modyfikowanie metadanych.
+
+**Czy Aspose.Cells jest kompatybilny ze wszystkimi wersjami .NET?**  
+Tak, obsługuje różne struktury .NET; sprawdź zgodność na [Strona internetowa Aspose](https://reference.aspose.com/cells/net/).
+
 ## Zasoby
 - **Dokumentacja:** Zapoznaj się ze szczegółowymi przewodnikami i odniesieniami do API na stronie [Dokumentacja Aspose](https://reference.aspose.com/cells/net/).
 - **Pobierać:** Uzyskaj dostęp do najnowszych wersji Aspose.Cells dla .NET [Tutaj](https://releases.aspose.com/cells/net/).

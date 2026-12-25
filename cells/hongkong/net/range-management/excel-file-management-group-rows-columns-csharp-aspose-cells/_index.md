@@ -166,16 +166,20 @@ using (FileStream fstream = new FileStream(SourceDir + "/book1.xls", FileMode.Op
 
 ## 常見問題部分
 
-1. **使用 FileStream 時如何處理異常？**
-   - 在檔案操作中使用 try-catch 區塊來優雅地管理異常。
-2. **我可以透過一次操作對行和列進行分組嗎？**
-   - 是的，但為了方便閱讀，分別執行這些操作通常更清楚。
-3. **如果我的文件太大而無法快速開啟怎麼辦？**
-   - 考慮使用 Aspose.Cells 的串流加載選項來更有效地處理大型檔案。
-4. **如何恢復隱藏的行/列？** 
-   - 使用 `w或者ksheet。Cells.UngroupRows` or `worksheet.Cells.UngroupColumns`.
-5. **商業用途的授權要求是什麼？**
-   - 商業應用需要購買許可證；參考 [Aspose 購買](https://purchase。aspose.com/buy).
+**使用 FileStream 時如何處理異常？**  
+在檔案操作中使用 try-catch 區塊來優雅地管理異常。
+
+**我可以透過一次操作對行和列進行分組嗎？**  
+是的，但為了方便閱讀，分別執行這些操作通常更清楚。
+
+**如果我的文件太大而無法快速開啟怎麼辦？**  
+考慮使用 Aspose.Cells 的串流加載選項來更有效地處理大型檔案。
+
+**如何恢復隱藏的行/列？**  
+使用 `w或者ksheet。Cells.UngroupRows` or `worksheet.Cells.UngroupColumns`.
+
+**商業用途的授權要求是什麼？**  
+商業應用需要購買許可證；參考 [Aspose 購買](https://purchase。aspose.com/buy).
 
 ## 資源
 

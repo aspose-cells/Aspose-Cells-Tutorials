@@ -200,20 +200,20 @@ In questo tutorial, hai imparato come sfruttare Aspose.Cells per Java per esegui
 
 ## Sezione FAQ (H2)
 
-1. **Come faccio a installare Aspose.Cells per Java?**
-   Aggiungi la dipendenza alla configurazione dello strumento di compilazione del tuo progetto.
+**Come faccio a installare Aspose.Cells per Java?**  
+Aggiungi la dipendenza alla configurazione dello strumento di compilazione del tuo progetto.
 
-2. **Posso usare Aspose.Cells con file Excel contenenti macro?**
-   Sì, ma ricorda che la funzionalità macro non viene elaborata da Aspose.Cells.
+**Posso usare Aspose.Cells con file Excel contenenti macro?**  
+Sì, ma ricorda che la funzionalità macro non viene elaborata da Aspose.Cells.
 
-3. **Quali sono i principali vantaggi dell'utilizzo di Aspose.Cells per Java?**
-   Offre un supporto completo per la lettura, la scrittura e la manipolazione di file Excel a livello di programmazione.
+**Quali sono i principali vantaggi dell'utilizzo di Aspose.Cells per Java?**  
+Offre un supporto completo per la lettura, la scrittura e la manipolazione di file Excel a livello di programmazione.
 
-4. **Come posso gestire in modo efficiente file Excel di grandi dimensioni con Aspose.Cells?**
-   Elaborare i dati in blocchi più piccoli per gestire in modo efficace l'utilizzo della memoria.
+**Come posso gestire in modo efficiente file Excel di grandi dimensioni con Aspose.Cells?**  
+Elaborare i dati in blocchi più piccoli per gestire in modo efficace l'utilizzo della memoria.
 
-5. **Cosa dovrei considerare quando imposto le impostazioni di globalizzazione?**
-   Comprendere i requisiti locali dei set di dati per garantire una formattazione corretta.
+**Cosa dovrei considerare quando imposto le impostazioni di globalizzazione?**  
+Comprendere i requisiti locali dei set di dati per garantire una formattazione corretta.
 
 ## Risorse
 - [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/java)

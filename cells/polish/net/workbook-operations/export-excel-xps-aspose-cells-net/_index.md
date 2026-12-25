@@ -176,20 +176,20 @@ W tym przewodniku nauczyłeś się, jak skutecznie używać Aspose.Cells dla .NE
 
 ## Sekcja FAQ
 
-1. **Jaka jest różnica między XPS i PDF?**
-   - Oba formaty dokumentów mają stały układ, ale XPS jest bardziej zbliżony do architektury drukowania systemu Windows.
+**Jaka jest różnica między XPS i PDF?**  
+Oba formaty dokumentów mają stały układ, ale XPS jest bardziej zbliżony do architektury drukowania systemu Windows.
 
-2. **Czy mogę przekonwertować pliki Excel na inne formaty obrazów za pomocą Aspose.Cells?**
-   - Tak, możesz skonfigurować `ImageOrPrintOptions` zapisywać w różnych formatach obrazu, takich jak PNG lub JPEG.
+**Czy mogę przekonwertować pliki Excel na inne formaty obrazów za pomocą Aspose.Cells?**  
+Tak, możesz skonfigurować `ImageOrPrintOptions` zapisywać w różnych formatach obrazu, takich jak PNG lub JPEG.
 
-3. **Jak radzić sobie z licencjonowaniem aplikacji na dużą skalę?**
-   - W przypadku zastosowań korporacyjnych należy rozważyć zakup licencji komercyjnej od [Postawić](https://purchase.aspose.com/buy).
+**Jak radzić sobie z licencjonowaniem aplikacji na dużą skalę?**  
+W przypadku zastosowań korporacyjnych należy rozważyć zakup licencji komercyjnej od [Postawić](https://purchase.aspose.com/buy).
 
-4. **Czy istnieją jakieś ograniczenia przy renderowaniu dużych skoroszytów?**
-   - Renderowanie bardzo dużych skoroszytów może wymagać optymalizacji w celu efektywnego zarządzania wykorzystaniem pamięci.
+**Czy istnieją jakieś ograniczenia przy renderowaniu dużych skoroszytów?**  
+Renderowanie bardzo dużych skoroszytów może wymagać optymalizacji w celu efektywnego zarządzania wykorzystaniem pamięci.
 
-5. **Jak rozwiązywać problemy z Aspose.Cells?**
-   - Zapoznaj się z kompleksową dokumentacją lub skontaktuj się z [Forum społeczności Aspose](https://forum.aspose.com/c/cells/9) o wsparcie.
+**Jak rozwiązywać problemy z Aspose.Cells?**  
+Zapoznaj się z kompleksową dokumentacją lub skontaktuj się z [Forum społeczności Aspose](https://forum.aspose.com/c/cells/9) o wsparcie.
 
 ## Zasoby
 

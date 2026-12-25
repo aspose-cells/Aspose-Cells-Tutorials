@@ -168,20 +168,20 @@ Excel iş akışlarınızı geliştirmeye hazır mısınız? Bu teknikleri uygul
 
 ## SSS Bölümü
 
-1. **Aspose.Cells for Java'nın en son sürümü nedir?**
-   - Mevcut kararlı sürüm 25.3'tür, ancak her zaman kontrol edin [Aspose'un web sitesi](https://releases.aspose.com/cells/java/) güncellemeler için.
+**Aspose.Cells for Java'nın en son sürümü nedir?**  
+Mevcut kararlı sürüm 25.3'tür, ancak her zaman kontrol edin [Aspose'un web sitesi](https://releases.aspose.com/cells/java/) güncellemeler için.
 
-2. **Aspose.Cells ile ilgili lisans sorunlarını nasıl çözebilirim?**
-   - Lisans dosyanızın projenizde doğru şekilde yapılandırıldığından emin olun. Ziyaret edin [lisans sayfası](https://purchase.aspose.com/temporary-license/) Geçici veya kalıcı bir çözüme ihtiyacınız varsa.
+**Aspose.Cells ile ilgili lisans sorunlarını nasıl çözebilirim?**  
+Lisans dosyanızın projenizde doğru şekilde yapılandırıldığından emin olun. Ziyaret edin [lisans sayfası](https://purchase.aspose.com/temporary-license/) Geçici veya kalıcı bir çözüme ihtiyacınız varsa.
 
-3. **Tek bir hücre aralığına birden fazla stil uygulayabilir miyim?**
-   - Evet, ek oluştur ve yapılandır `Style` nesneleri kullanmadan önce ihtiyaç duyulduğu şekilde kullanın `applyStyle()`.
+**Tek bir hücre aralığına birden fazla stil uygulayabilir miyim?**  
+Evet, ek oluştur ve yapılandır `Style` nesneleri kullanmadan önce ihtiyaç duyulduğu şekilde kullanın `applyStyle()`.
 
-4. **Büyük Excel dosyalarının biçimlendirilmesinin performans üzerindeki etkileri nelerdir?**
-   - Bellek kullanımına dikkat edin; büyük veri kümelerini parçalar halinde işlemeyi veya kaynak yönetimini şu yöntemlerle optimize etmeyi düşünün: `Workbook.dispose()`.
+**Büyük Excel dosyalarının biçimlendirilmesinin performans üzerindeki etkileri nelerdir?**  
+Bellek kullanımına dikkat edin; büyük veri kümelerini parçalar halinde işlemeyi veya kaynak yönetimini şu yöntemlerle optimize etmeyi düşünün: `Workbook.dispose()`.
 
-5. **Aspose.Cells Java ticari uygulamalar için uygun mudur?**
-   - Kesinlikle, sağlam özellikleri ve güvenilir performansı nedeniyle kurumsal ortamlarda yaygın olarak kullanılır. Lisanslama ayrıntıları için şu adresi ziyaret edin: [Aspose'un satın alma sayfası](https://purchase.aspose.com/buy).
+**Aspose.Cells Java ticari uygulamalar için uygun mudur?**  
+Kesinlikle, sağlam özellikleri ve güvenilir performansı nedeniyle kurumsal ortamlarda yaygın olarak kullanılır. Lisanslama ayrıntıları için şu adresi ziyaret edin: [Aspose'un satın alma sayfası](https://purchase.aspose.com/buy).
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose Hücreleri Belgeleri](https://reference.aspose.com/cells/java/)

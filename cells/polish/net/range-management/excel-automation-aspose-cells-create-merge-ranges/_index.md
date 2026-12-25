@@ -149,20 +149,20 @@ Dzięki opanowaniu tworzenia skoroszytów i łączenia zakresów **Aspose.Cells 
 
 ## Sekcja FAQ
 
-1. **Jak zainstalować Aspose.Cells dla .NET?**  
-   Użyj NuGet CLI lub konsoli Menedżera pakietów, jak pokazano powyżej.
+**Jak zainstalować Aspose.Cells dla .NET?**  
+Użyj NuGet CLI lub konsoli Menedżera pakietów, jak pokazano powyżej.
 
-2. **Czy mogę połączyć wiele zakresów jednocześnie?**  
-   Tak, poprzez tworzenie osobnych `Range` obiekty dla każdej sekcji, którą chcesz połączyć.
+**Czy mogę połączyć wiele zakresów jednocześnie?**  
+Tak, poprzez tworzenie osobnych `Range` obiekty dla każdej sekcji, którą chcesz połączyć.
 
-3. **Co się stanie, jeśli wskazany katalog nie istnieje?**  
-   Operacja zapisu nie powiedzie się. Upewnij się, że ścieżka do katalogu jest prawidłowa i dostępna.
+**Co się stanie, jeśli wskazany katalog nie istnieje?**  
+Operacja zapisu nie powiedzie się. Upewnij się, że ścieżka do katalogu jest prawidłowa i dostępna.
 
-4. **Czy istnieje limit liczby komórek, które mogę połączyć?**  
-   Aspose.Cells obsługuje duże zakresy, ale wydajność może się różnić w zależności od zasobów systemowych.
+**Czy istnieje limit liczby komórek, które mogę połączyć?**  
+Aspose.Cells obsługuje duże zakresy, ale wydajność może się różnić w zależności od zasobów systemowych.
 
-5. **Jak zastosować formatowanie do połączonych komórek?**  
-   Używać `Style` obiekty dostępne w Aspose.Cells do personalizacji po scaleniu.
+**Jak zastosować formatowanie do połączonych komórek?**  
+Używać `Style` obiekty dostępne w Aspose.Cells do personalizacji po scaleniu.
 
 ## Zasoby
 

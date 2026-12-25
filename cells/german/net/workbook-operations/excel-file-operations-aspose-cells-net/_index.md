@@ -211,20 +211,20 @@ In dieser Anleitung haben Sie gelernt, wie Sie Excel-Dateien mit Aspose.Cells f�
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Cells für .NET?**
-   - Es handelt sich um eine leistungsstarke Bibliothek, die die programmgesteuerte Bearbeitung von Excel-Dateien ermöglicht und Funktionen wie Lesen, Schreiben, Bearbeiten und Konvertieren zwischen verschiedenen Formaten bietet.
+**Was ist Aspose.Cells für .NET?**  
+Es handelt sich um eine leistungsstarke Bibliothek, die die programmgesteuerte Bearbeitung von Excel-Dateien ermöglicht und Funktionen wie Lesen, Schreiben, Bearbeiten und Konvertieren zwischen verschiedenen Formaten bietet.
 
-2. **Wie installiere ich Aspose.Cells in meinem Projekt?**
-   - Verwenden Sie den NuGet-Paket-Manager oder die .NET-CLI, um es wie zuvor beschrieben hinzuzufügen.
+**Wie installiere ich Aspose.Cells in meinem Projekt?**  
+Verwenden Sie den NuGet-Paket-Manager oder die .NET-CLI, um es wie zuvor beschrieben hinzuzufügen.
 
-3. **Kann ich Aspose.Cells für kommerzielle Zwecke verwenden?**
-   - Ja, für die kommerzielle Nutzung ist jedoch eine Lizenz erforderlich. Sie können eine kostenlose Testversion oder eine temporäre Lizenz erwerben, um die Funktionen zu testen.
+**Kann ich Aspose.Cells für kommerzielle Zwecke verwenden?**  
+Ja, für die kommerzielle Nutzung ist jedoch eine Lizenz erforderlich. Sie können eine kostenlose Testversion oder eine temporäre Lizenz erwerben, um die Funktionen zu testen.
 
-4. **Ist Aspose.Cells mit allen Excel-Versionen kompatibel?**
-   - Aspose.Cells unterstützt eine breite Palette von Excel-Formaten, darunter unter anderem XLSX, XLS und CSV.
+**Ist Aspose.Cells mit allen Excel-Versionen kompatibel?**  
+Aspose.Cells unterstützt eine breite Palette von Excel-Formaten, darunter unter anderem XLSX, XLS und CSV.
 
-5. **Was sollte ich tun, wenn Leistungsprobleme auftreten?**
-   - Überprüfen Sie Ihren Code auf effiziente Speichernutzung, überlegen Sie, die Sortierlogik zu optimieren, oder konsultieren Sie die [Aspose-Dokumentation](https://reference.aspose.com/cells/net/) für bewährte Vorgehensweisen.
+**Was sollte ich tun, wenn Leistungsprobleme auftreten?**  
+Überprüfen Sie Ihren Code auf effiziente Speichernutzung, überlegen Sie, die Sortierlogik zu optimieren, oder konsultieren Sie die [Aspose-Dokumentation](https://reference.aspose.com/cells/net/) für bewährte Vorgehensweisen.
 
 ## Ressourcen
 

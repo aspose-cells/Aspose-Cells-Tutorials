@@ -149,20 +149,20 @@ Redo att implementera den här lösningen i dina projekt? Börja idag!
 
 ## FAQ-sektion
 
-1. **Hur installerar jag Aspose.Cells för .NET?**
-   - Använd NuGet Package Manager eller .NET CLI enligt beskrivningen ovan.
+**Hur installerar jag Aspose.Cells för .NET?**  
+Använd NuGet Package Manager eller .NET CLI enligt beskrivningen ovan.
 
-2. **Kan jag använda Aspose.Cells med både .NET Framework och .NET Core?**
-   - Ja, det stöder flera ramverk inklusive .NET Core och .NET 5/6+.
+**Kan jag använda Aspose.Cells med både .NET Framework och .NET Core?**  
+Ja, det stöder flera ramverk inklusive .NET Core och .NET 5/6+.
 
-3. **Vilka avgränsare kan jag använda när jag sparar textfiler?**
-   - Vanliga avgränsare inkluderar kommatecken (`,`), semikolon (`;`), flikar (`\t`), etc.
+**Vilka avgränsare kan jag använda när jag sparar textfiler?**  
+Vanliga avgränsare inkluderar kommatecken (`,`), semikolon (`;`), flikar (`\t`), etc.
 
-4. **Finns det en gratisversion av Aspose.Cells för testning?**
-   - En testversion finns tillgänglig, och du kan också begära en tillfällig licens.
+**Finns det en gratisversion av Aspose.Cells för testning?**  
+En testversion finns tillgänglig, och du kan också begära en tillfällig licens.
 
-5. **Vad ska jag göra om jag stöter på fel under filkonverteringen?**
-   - Kontrollera dina katalogsökvägar, se till att Excel-filen är tillgänglig och verifiera att avgränsartecknet är giltigt.
+**Vad ska jag göra om jag stöter på fel under filkonverteringen?**  
+Kontrollera dina katalogsökvägar, se till att Excel-filen är tillgänglig och verifiera att avgränsartecknet är giltigt.
 
 ## Resurser
 

@@ -119,16 +119,22 @@ Phần này trình bày cách định dạng ô bằng nhiều tùy chọn đị
 Bằng cách làm theo hướng dẫn này, giờ đây bạn đã có các công cụ để định dạng hiệu quả các ô trong tệp Excel bằng Aspose.Cells for Java. Điều này không chỉ cải thiện cách trình bày dữ liệu của bạn mà còn tiết kiệm thời gian so với việc điều chỉnh thủ công. Khám phá thêm các tính năng của Aspose.Cells bằng cách truy cập [tài liệu](https://reference.aspose.com/cells/java/).
 Bạn đã sẵn sàng bắt đầu tạo kiểu cho bảng tính Excel của mình chưa? Hãy thử và khám phá các khả năng!
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để thiết lập phông chữ tùy chỉnh trong ô?**
-   - Sử dụng `Font` các phương thức lớp như `setFontName()` Và `setBold()`.
-2. **Tôi có thể áp dụng kiểu có điều kiện dựa trên giá trị ô không?**
-   - Có, hãy sử dụng logic Java để xác định điều kiện trước khi áp dụng kiểu.
-3. **Nếu bảng tính của tôi có nhiều trang tính thì sao?**
-   - Truy cập chúng bằng cách sử dụng `getWorksheets().get(index)` phương pháp.
-4. **Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả?**
-   - Xử lý dữ liệu theo từng phần và tối ưu hóa việc sử dụng bộ nhớ với các tính năng phát trực tuyến của Aspose.
-5. **Tôi có thể tìm thêm các tùy chọn kiểu dáng ở đâu?**
-   - Tham khảo [Tài liệu Aspose.Cells cho Java](https://reference.aspose.com/cells/java/).
+
+**Làm thế nào để thiết lập phông chữ tùy chỉnh trong ô?**  
+Sử dụng `Font` các phương thức lớp như `setFontName()` Và `setBold()`.
+
+**Tôi có thể áp dụng kiểu có điều kiện dựa trên giá trị ô không?**  
+Có, hãy sử dụng logic Java để xác định điều kiện trước khi áp dụng kiểu.
+
+**Nếu bảng tính của tôi có nhiều trang tính thì sao?**  
+Truy cập chúng bằng cách sử dụng `getWorksheets().get(index)` phương pháp.
+
+**Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả?**  
+Xử lý dữ liệu theo từng phần và tối ưu hóa việc sử dụng bộ nhớ với các tính năng phát trực tuyến của Aspose.
+
+**Tôi có thể tìm thêm các tùy chọn kiểu dáng ở đâu?**  
+Tham khảo [Tài liệu Aspose.Cells cho Java](https://reference.aspose.com/cells/java/).
+
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/cells/java/)
 - [Tải xuống Thư viện](https://releases.aspose.com/cells/java/)

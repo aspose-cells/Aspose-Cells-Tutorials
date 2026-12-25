@@ -143,20 +143,20 @@ Je zou nu een goed begrip moeten hebben van hoe je gegevens uit Excel kunt expor
 
 ## FAQ-sectie
 
-1. **Wat zijn de systeemvereisten voor het gebruik van Aspose.Cells .NET?**
-   - Een Windows-omgeving met .NET Framework of .NET Core geïnstalleerd.
-   
-2. **Kan ik Aspose.Cells gebruiken om grote Excel-bestanden efficiënt te verwerken?**
-   - Ja, het is ontworpen om grote datasets te beheren met geoptimaliseerd geheugengebruik.
+**Wat zijn de systeemvereisten voor het gebruik van Aspose.Cells .NET?**  
+Een Windows-omgeving met .NET Framework of .NET Core geïnstalleerd.
 
-3. **Is er ondersteuning voor het lezen en schrijven van Excel-formules met Aspose.Cells?**
-   - Absoluut! Aspose.Cells ondersteunt een breed scala aan Excel-functionaliteiten, waaronder formuleberekeningen.
+**Kan ik Aspose.Cells gebruiken om grote Excel-bestanden efficiënt te verwerken?**  
+Ja, het is ontworpen om grote datasets te beheren met geoptimaliseerd geheugengebruik.
 
-4. **Hoe ga ik om met verborgen rijen/kolommen bij het exporteren van gegevenstabellen?**
-   - Gebruik de `PlotVisibleColumns` optie om ze uit te sluiten van uw export.
+**Is er ondersteuning voor het lezen en schrijven van Excel-formules met Aspose.Cells?**  
+Absoluut! Aspose.Cells ondersteunt een breed scala aan Excel-functionaliteiten, waaronder formuleberekeningen.
 
-5. **Welke licentietypen zijn beschikbaar voor Aspose.Cells .NET?**
-   - U kunt kiezen uit een tijdelijke licentie, een gratis proefversie of een volledige licentie kopen voor commercieel gebruik.
+**Hoe ga ik om met verborgen rijen/kolommen bij het exporteren van gegevenstabellen?**  
+Gebruik de `PlotVisibleColumns` optie om ze uit te sluiten van uw export.
+
+**Welke licentietypen zijn beschikbaar voor Aspose.Cells .NET?**  
+U kunt kiezen uit een tijdelijke licentie, een gratis proefversie of een volledige licentie kopen voor commercieel gebruik.
 
 ## Bronnen
 

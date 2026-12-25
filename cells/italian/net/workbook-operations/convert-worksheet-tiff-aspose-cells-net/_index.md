@@ -119,20 +119,22 @@ Ora hai imparato come convertire un foglio di lavoro Excel in un'immagine TIFF u
 
 Prova a implementare questa soluzione nel tuo prossimo progetto per vedere come migliora la condivisione e la presentazione dei dati!
 ## Sezione FAQ
-1. **Come posso convertire i file Excel in formati diversi da TIFF?**
-   - Puoi impostare il `ImageType` proprietà di `ImageOrPrintOptions` a vari tipi supportati come JPEG o PNG.
 
-2. **Cosa succede se l'immagine in uscita non è di alta qualità?**
-   - Assicurati che le impostazioni di risoluzione siano configurate correttamente, in genere 300 DPI per immagini di alta qualità.
+**Come posso convertire i file Excel in formati diversi da TIFF?**  
+Puoi impostare il `ImageType` proprietà di `ImageOrPrintOptions` a vari tipi supportati come JPEG o PNG.
 
-3. **Posso usare Aspose.Cells senza licenza?**
-   - Sì, ma con limitazioni quali una filigrana sull'output e restrizioni d'uso.
+**Cosa succede se l'immagine in uscita non è di alta qualità?**  
+Assicurati che le impostazioni di risoluzione siano configurate correttamente, in genere 300 DPI per immagini di alta qualità.
 
-4. **È possibile convertire solo celle o intervalli specifici in un foglio Excel?**
-   - Sebbene la conversione diretta di intervalli di celle specifici non sia supportata, è possibile modificare il foglio di lavoro di conseguenza prima del rendering.
+**Posso usare Aspose.Cells senza licenza?**  
+Sì, ma con limitazioni quali una filigrana sull'output e restrizioni d'uso.
 
-5. **Come posso gestire in modo efficiente file Excel di grandi dimensioni con Aspose.Cells?**
-   - Si consiglia di ottimizzare l'utilizzo della memoria elaborando i dati in blocchi e sfruttando le impostazioni delle prestazioni di Aspose.Cells.
+**È possibile convertire solo celle o intervalli specifici in un foglio Excel?**  
+Sebbene la conversione diretta di intervalli di celle specifici non sia supportata, è possibile modificare il foglio di lavoro di conseguenza prima del rendering.
+
+**Come posso gestire in modo efficiente file Excel di grandi dimensioni con Aspose.Cells?**  
+Si consiglia di ottimizzare l'utilizzo della memoria elaborando i dati in blocchi e sfruttando le impostazioni delle prestazioni di Aspose.Cells.
+
 ## Risorse
 - [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/net/)
 - [Scarica Aspose.Cells per .NET](https://releases.aspose.com/cells/net/)

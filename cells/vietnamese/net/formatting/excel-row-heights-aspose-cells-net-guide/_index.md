@@ -146,16 +146,20 @@ Bây giờ bạn đã biết cách sử dụng Aspose.Cells .NET để thiết l
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi có thể thiết lập chiều cao khác nhau cho các hàng cụ thể bằng Aspose.Cells không?**
-   - Vâng, sử dụng `SetRowHeight()` phương pháp điều chỉnh từng hàng riêng lẻ.
-2. **Có mất bất kỳ chi phí nào khi sử dụng Aspose.Cells cho .NET trong ứng dụng thương mại không?**
-   - Cần phải có giấy phép để sử dụng cho mục đích thương mại sau thời gian dùng thử.
-3. **Aspose.Cells hỗ trợ những định dạng tệp nào?**
-   - Nó hỗ trợ nhiều định dạng Excel khác nhau, bao gồm XLS và XLSX.
-4. **Làm thế nào để khắc phục lỗi với Aspose.Cells?**
-   - Kiểm tra tài liệu chính thức và diễn đàn để biết các vấn đề phổ biến và giải pháp.
-5. **Aspose.Cells có thể hoạt động ngoại tuyến không?**
-   - Có, sau khi cài đặt, bạn không cần kết nối Internet để sử dụng các tính năng của nó.
+**Tôi có thể thiết lập chiều cao khác nhau cho các hàng cụ thể bằng Aspose.Cells không?**  
+Vâng, sử dụng `SetRowHeight()` phương pháp điều chỉnh từng hàng riêng lẻ.
+
+**Có mất bất kỳ chi phí nào khi sử dụng Aspose.Cells cho .NET trong ứng dụng thương mại không?**  
+Cần phải có giấy phép để sử dụng cho mục đích thương mại sau thời gian dùng thử.
+
+**Aspose.Cells hỗ trợ những định dạng tệp nào?**  
+Nó hỗ trợ nhiều định dạng Excel khác nhau, bao gồm XLS và XLSX.
+
+**Làm thế nào để khắc phục lỗi với Aspose.Cells?**  
+Kiểm tra tài liệu chính thức và diễn đàn để biết các vấn đề phổ biến và giải pháp.
+
+**Aspose.Cells có thể hoạt động ngoại tuyến không?**  
+Có, sau khi cài đặt, bạn không cần kết nối Internet để sử dụng các tính năng của nó.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/)

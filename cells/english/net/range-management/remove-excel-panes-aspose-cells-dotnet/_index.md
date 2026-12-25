@@ -151,16 +151,20 @@ By following this guide, you have learned how to remove panes from Excel sheets 
 
 ## FAQ Section
 
-1. **How do I install Aspose.Cells for .NET?**
-   - Use the .NET CLI command `dotnet add package Aspose.Cells` or the Package Manager Console with `Install-Package Aspose.Cells`.
-2. **Can I remove panes from multiple worksheets at once?**
-   - Yes, loop through each worksheet using `Workbook.Worksheets` and apply `RemoveSplit()` to each.
-3. **What if my Excel file is password-protected?**
-   - You need to provide the password when loading the workbook: `new Workbook("path", new LoadOptions { Password = "yourpassword" });`.
-4. **How do I handle large datasets efficiently with Aspose.Cells?**
-   - Optimize your code by managing memory usage, batch processing data, and minimizing file operations.
-5. **Is there a way to automate pane removal across multiple files?**
-   - Yes, implement a loop in your C# application that iterates over a directory of Excel files, applying the `RemoveSplit()` method to each.
+**How do I install Aspose.Cells for .NET?**  
+Use the .NET CLI command `dotnet add package Aspose.Cells` or the Package Manager Console with `Install-Package Aspose.Cells`.
+
+**Can I remove panes from multiple worksheets at once?**  
+Yes, loop through each worksheet using `Workbook.Worksheets` and apply `RemoveSplit()` to each.
+
+**What if my Excel file is password-protected?**  
+You need to provide the password when loading the workbook: `new Workbook("path", new LoadOptions { Password = "yourpassword" });`.
+
+**How do I handle large datasets efficiently with Aspose.Cells?**  
+Optimize your code by managing memory usage, batch processing data, and minimizing file operations.
+
+**Is there a way to automate pane removal across multiple files?**  
+Yes, implement a loop in your C# application that iterates over a directory of Excel files, applying the `RemoveSplit()` method to each.
 
 ## Resources
 - [Aspose.Cells Documentation](https://reference.aspose.com/cells/net/)

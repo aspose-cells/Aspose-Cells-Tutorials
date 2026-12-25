@@ -124,16 +124,22 @@ Dodawanie obramowań do komórek za pomocą Aspose.Cells dla .NET to prosty proc
 - Poznaj dodatkowe funkcjonalności pakietu Aspose.Cells, takie jak wykresy i formuły.
 **Gotowy na ulepszenie swoich arkuszy kalkulacyjnych? Spróbuj dodać obramowania za pomocą Aspose.Cells już dziś!**
 ## Sekcja FAQ
-1. **Czym jest Aspose.Cells dla .NET?**
-   - Biblioteka umożliwiająca przetwarzanie plików Excel w aplikacjach .NET bez konieczności instalowania pakietu Microsoft Office.
-2. **Jak dodać niestandardowe style obramowania?**
-   - Używać `LineStyle` I `Color` nieruchomości w ramach `Style.Borders` Tablica umożliwiająca dostosowanie obramowań.
-3. **Czy Aspose.Cells może wydajnie obsługiwać duże pliki Excela?**
-   - Tak, oferuje różne opcje optymalizacji wydajności w przypadku dużych zbiorów danych.
-4. **Gdzie mogę znaleźć dodatkowe materiały na temat Aspose.Cells?**
-   - Odwiedzać [Dokumentacja Aspose](https://reference.aspose.com/cells/net/) aby uzyskać kompleksowe przewodniki i odniesienia do API.
-5. **Czy mogę liczyć na pomoc, jeśli wystąpią jakieś problemy?**
-   - Tak, możesz szukać pomocy na [Forum Aspose](https://forum.aspose.com/c/cells/9).
+
+**Czym jest Aspose.Cells dla .NET?**  
+Biblioteka umożliwiająca przetwarzanie plików Excel w aplikacjach .NET bez konieczności instalowania pakietu Microsoft Office.
+
+**Jak dodać niestandardowe style obramowania?**  
+Używać `LineStyle` I `Color` nieruchomości w ramach `Style.Borders` Tablica umożliwiająca dostosowanie obramowań.
+
+**Czy Aspose.Cells może wydajnie obsługiwać duże pliki Excela?**  
+Tak, oferuje różne opcje optymalizacji wydajności w przypadku dużych zbiorów danych.
+
+**Gdzie mogę znaleźć dodatkowe materiały na temat Aspose.Cells?**  
+Odwiedzać [Dokumentacja Aspose](https://reference.aspose.com/cells/net/) aby uzyskać kompleksowe przewodniki i odniesienia do API.
+
+**Czy mogę liczyć na pomoc, jeśli wystąpią jakieś problemy?**  
+Tak, możesz szukać pomocy na [Forum Aspose](https://forum.aspose.com/c/cells/9).
+
 ## Zasoby
 - **Dokumentacja**:Przeglądaj szczegółowe przewodniki na [Dokumentacja Aspose](https://reference.aspose.com/cells/net/)
 - **Pobierać**: Rozpocznij pracę z Aspose.Cells od [Tutaj](https://releases.aspose.com/cells/net/)

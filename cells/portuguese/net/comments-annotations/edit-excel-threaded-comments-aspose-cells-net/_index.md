@@ -162,20 +162,20 @@ Editar comentários encadeados no Excel com o Aspose.Cells simplifica a colabora
 
 ## Seção de perguntas frequentes
 
-1. **Qual é a vantagem de usar Aspose.Cells para editar comentários encadeados?**
-   - Automatiza tarefas repetitivas, economizando tempo e reduzindo erros em comparação com edições manuais.
-   
-2. **Posso editar vários comentários encadeados de uma só vez?**
-   - Embora este tutorial se concentre em comentários de célula única, você pode percorrer células ou planilhas para aplicar uma lógica semelhante.
+**Qual é a vantagem de usar Aspose.Cells para editar comentários encadeados?**  
+Automatiza tarefas repetitivas, economizando tempo e reduzindo erros em comparação com edições manuais.
 
-3. **O Aspose.Cells .NET é compatível com todos os formatos de arquivo do Excel?**
-   - Sim, ele suporta vários formatos como XLSX, XLS e CSV.
-   
-4. **Como lidar com o licenciamento de um aplicativo comercial?**
-   - Compre uma licença completa através do [Página de compra Aspose](https://purchase.aspose.com/buy).
+**Posso editar vários comentários encadeados de uma só vez?**  
+Embora este tutorial se concentre em comentários de célula única, você pode percorrer células ou planilhas para aplicar uma lógica semelhante.
 
-5. **E se meus comentários encadeados precisarem ser acessados por usuários com versões diferentes do Excel?**
-   - O Aspose.Cells garante compatibilidade entre várias versões do Excel, oferecendo funcionalidade consistente.
+**O Aspose.Cells .NET é compatível com todos os formatos de arquivo do Excel?**  
+Sim, ele suporta vários formatos como XLSX, XLS e CSV.
+
+**Como lidar com o licenciamento de um aplicativo comercial?**  
+Compre uma licença completa através do [Página de compra Aspose](https://purchase.aspose.com/buy).
+
+**E se meus comentários encadeados precisarem ser acessados por usuários com versões diferentes do Excel?**  
+O Aspose.Cells garante compatibilidade entre várias versões do Excel, oferecendo funcionalidade consistente.
 
 ## Recursos
 

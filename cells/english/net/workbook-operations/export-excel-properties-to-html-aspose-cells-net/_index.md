@@ -150,20 +150,20 @@ Ready to try it out? Implement the solution in your projects today!
 
 ## FAQ Section
 
-1. **Can I export only specific worksheets to HTML?**  
-   Yes, you can configure `HtmlSaveOptions` to export selected worksheets using worksheet indices.
+**Can I export only specific worksheets to HTML?**  
+Yes, you can configure `HtmlSaveOptions` to export selected worksheets using worksheet indices.
 
-2. **What if my Excel file contains charts and images? How are they handled during export?**  
-   Charts and images are automatically converted into their HTML equivalents for web compatibility.
+**What if my Excel file contains charts and images? How are they handled during export?**  
+Charts and images are automatically converted into their HTML equivalents for web compatibility.
 
-3. **Is it possible to maintain the original formatting in HTML?**  
-   Aspose.Cells aims to preserve as much formatting as possible, but complex Excel features may need manual adjustments post-export.
+**Is it possible to maintain the original formatting in HTML?**  
+Aspose.Cells aims to preserve as much formatting as possible, but complex Excel features may need manual adjustments post-export.
 
-4. **How do I handle large files without running out of memory?**  
-   Consider processing files in chunks or using Aspose.Cells' streaming capabilities if available for your version.
+**How do I handle large files without running out of memory?**  
+Consider processing files in chunks or using Aspose.Cells' streaming capabilities if available for your version.
 
-5. **Where can I find more advanced customization options for HTML export?**  
-   Visit the [Aspose.Cells Documentation](https://reference.aspose.com/cells/net/) for a comprehensive list of features and settings.
+**Where can I find more advanced customization options for HTML export?**  
+Visit the [Aspose.Cells Documentation](https://reference.aspose.com/cells/net/) for a comprehensive list of features and settings.
 
 ## Resources
 - **Documentation**: [Aspose.Cells .NET Reference](https://reference.aspose.com/cells/net/)

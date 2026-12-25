@@ -164,16 +164,21 @@ Aby rozwinąć swoje umiejętności:
 - Zintegruj Aspose.Cells z szerszymi aplikacjami, aby wykorzystać jego pełny potencjał.
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.Cells dla .NET?**
-   - Solidna biblioteka do zarządzania plikami Excel w aplikacjach .NET, umożliwiająca programowe tworzenie i stylizowanie skoroszytów.
-2. **Jak zainstalować Aspose.Cells dla .NET?**
-   - Aby dodać pakiet do projektu, należy użyć menedżera pakietów NuGet lub interfejsu wiersza poleceń .NET, jak pokazano wcześniej.
-3. **Czy mogę zastosować style do wielu komórek jednocześnie?**
-   - Tak, poprzez utworzenie obiektu stylu i zastosowanie go do poszczególnych komórek.
-4. **Jakie są typowe zastosowania Aspose.Cells w aplikacjach biznesowych?**
-   - Popularnymi przypadkami użycia są sprawozdawczość finansowa, analiza danych i zarządzanie zapasami.
-5. **Jak zapisać plik Excela za pomocą Aspose.Cells?**
-   - Użyj `Save` metody obiektu Workbook, aby zachować skoroszyt w wybranej lokalizacji.
+
+**Czym jest Aspose.Cells dla .NET?**  
+Solidna biblioteka do zarządzania plikami Excel w aplikacjach .NET, umożliwiająca programowe tworzenie i stylizowanie skoroszytów.
+
+**Jak zainstalować Aspose.Cells dla .NET?**  
+Aby dodać pakiet do projektu, należy użyć menedżera pakietów NuGet lub interfejsu wiersza poleceń .NET, jak pokazano wcześniej.
+
+**Czy mogę zastosować style do wielu komórek jednocześnie?**  
+Tak, poprzez utworzenie obiektu stylu i zastosowanie go do poszczególnych komórek.
+
+**Jakie są typowe zastosowania Aspose.Cells w aplikacjach biznesowych?**  
+Popularnymi przypadkami użycia są sprawozdawczość finansowa, analiza danych i zarządzanie zapasami.
+
+**Jak zapisać plik Excela za pomocą Aspose.Cells?**  
+Użyj `Save` metody obiektu Workbook, aby zachować skoroszyt w wybranej lokalizacji.
 
 ## Zasoby
 Więcej informacji:

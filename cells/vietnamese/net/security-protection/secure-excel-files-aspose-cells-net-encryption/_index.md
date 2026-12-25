@@ -137,20 +137,21 @@ Trong hướng dẫn này, bạn đã học cách bảo mật các tệp Excel c
 Tiếp theo, hãy khám phá thêm các tính năng của Aspose.Cells hoặc tích hợp thêm vào ứng dụng của bạn để nâng cao khả năng quản lý tài liệu.
 
 ## Phần Câu hỏi thường gặp (H2)
-1. **Mã hóa mạnh là gì?**
-   - Mã hóa mạnh nghĩa là sử dụng các thuật toán phức tạp và độ dài khóa để bảo mật dữ liệu, khiến những bên không được phép khó có thể giải mã nội dung.
 
-2. **Làm thế nào để tôi có được giấy phép tạm thời cho Aspose.Cells?**
-   - Thăm nom [Trang giấy phép tạm thời của Aspose](https://purchase.aspose.com/temporary-license/) để đăng ký dùng thử phiên bản có đầy đủ tính năng.
+**Mã hóa mạnh là gì?**  
+Mã hóa mạnh nghĩa là sử dụng các thuật toán phức tạp và độ dài khóa để bảo mật dữ liệu, khiến những bên không được phép khó có thể giải mã nội dung.
 
-3. **Tôi có thể sử dụng Aspose.Cells trong các dự án .NET Core không?**
-   - Có, Aspose.Cells tương thích với cả ứng dụng .NET Framework và .NET Core.
+**Làm thế nào để tôi có được giấy phép tạm thời cho Aspose.Cells?**  
+Thăm nom [Trang giấy phép tạm thời của Aspose](https://purchase.aspose.com/temporary-license/) để đăng ký dùng thử phiên bản có đầy đủ tính năng.
 
-4. **Những lỗi thường gặp khi sử dụng mã hóa với Aspose.Cells là gì?**
-   - Các vấn đề thường gặp bao gồm đường dẫn tệp không chính xác hoặc thiếu tham chiếu DLL—hãy đảm bảo thiết lập dự án của bạn là chính xác.
+**Tôi có thể sử dụng Aspose.Cells trong các dự án .NET Core không?**  
+Có, Aspose.Cells tương thích với cả ứng dụng .NET Framework và .NET Core.
 
-5. **Đặt mật khẩu có thể tăng cường tính bảo mật cho tệp Excel như thế nào?**
-   - Mật khẩu hạn chế quyền truy cập vào tệp, yêu cầu xác thực trước khi có thể mở hoặc sửa đổi tệp.
+**Những lỗi thường gặp khi sử dụng mã hóa với Aspose.Cells là gì?**  
+Các vấn đề thường gặp bao gồm đường dẫn tệp không chính xác hoặc thiếu tham chiếu DLL—hãy đảm bảo thiết lập dự án của bạn là chính xác.
+
+**Đặt mật khẩu có thể tăng cường tính bảo mật cho tệp Excel như thế nào?**  
+Mật khẩu hạn chế quyền truy cập vào tệp, yêu cầu xác thực trước khi có thể mở hoặc sửa đổi tệp.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/)

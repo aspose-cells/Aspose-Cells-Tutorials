@@ -148,20 +148,20 @@ Spróbuj zastosować to rozwiązanie w swoim kolejnym projekcie i przekonaj się
 
 ## Sekcja FAQ
 
-1. **Jak wydajnie obsługiwać duże pliki?**
-   - Użyj interfejsów API przesyłania strumieniowego udostępnianych przez Aspose.Cells do przetwarzania dużych zestawów danych bez nadmiernego wykorzystywania pamięci.
+**Jak wydajnie obsługiwać duże pliki?**  
+Użyj interfejsów API przesyłania strumieniowego udostępnianych przez Aspose.Cells do przetwarzania dużych zestawów danych bez nadmiernego wykorzystywania pamięci.
 
-2. **Czy mogę modyfikować wiele kształtów jednocześnie?**
-   - Tak, powtórz `getShapes()` kolekcję i programowo stosować zmiany do każdego kształtu.
+**Czy mogę modyfikować wiele kształtów jednocześnie?**  
+Tak, powtórz `getShapes()` kolekcję i programowo stosować zmiany do każdego kształtu.
 
-3. **Co zrobić, jeśli typ kształtu nie jest obsługiwany w Javie?**
-   - Sprawdzać [Dokumentacja Aspose](https://reference.aspose.com/cells/java/) aby uzyskać listy zgodności lub rozważyć alternatywne rozwiązania, takie jak nakładanie obrazów.
+**Co zrobić, jeśli typ kształtu nie jest obsługiwany w Javie?**  
+Sprawdzać [Dokumentacja Aspose](https://reference.aspose.com/cells/java/) aby uzyskać listy zgodności lub rozważyć alternatywne rozwiązania, takie jak nakładanie obrazów.
 
-4. **Jak mogę mieć pewność, że mój kod będzie działał w różnych systemach operacyjnych?**
-   - Aspose.Cells abstrahuje obsługę plików na poziomie systemu operacyjnego, dzięki czemu jest wieloplatformowy. Upewnij się, że JDK jest poprawnie skonfigurowany w każdym systemie.
+**Jak mogę mieć pewność, że mój kod będzie działał w różnych systemach operacyjnych?**  
+Aspose.Cells abstrahuje obsługę plików na poziomie systemu operacyjnego, dzięki czemu jest wieloplatformowy. Upewnij się, że JDK jest poprawnie skonfigurowany w każdym systemie.
 
-5. **Czy istnieje sposób na automatyzację zadań w programie Excel bez kodowania?**
-   - Chociaż Aspose.Cells skupia się na rozwiązaniach programistycznych, warto rozważyć użycie skryptów VBA do automatyzacji zadań bez konieczności kodowania w samym programie Excel.
+**Czy istnieje sposób na automatyzację zadań w programie Excel bez kodowania?**  
+Chociaż Aspose.Cells skupia się na rozwiązaniach programistycznych, warto rozważyć użycie skryptów VBA do automatyzacji zadań bez konieczności kodowania w samym programie Excel.
 
 ## Zasoby
 - **Dokumentacja**: [Aspose.Cells Dokumentacja Java](https://reference.aspose.com/cells/java/)

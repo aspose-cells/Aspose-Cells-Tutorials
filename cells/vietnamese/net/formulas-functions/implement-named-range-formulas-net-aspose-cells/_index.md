@@ -146,16 +146,20 @@ Bây giờ bạn đã học cách triển khai các công thức phạm vi đư�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để xử lý các ngôn ngữ khác nhau trong Excel bằng Aspose.Cells?**
-   - Tùy chỉnh các công thức bằng cách sử dụng các hàm như `INDIRECT` thích ứng với bối cảnh địa phương.
-2. **Tôi có thể tự động hóa nhiều bảng tính cùng một lúc không?**
-   - Có, bằng cách lặp lại các tập hợp sổ làm việc và áp dụng cùng một logic.
-3. **Nếu công thức của tôi không được đánh giá chính xác bằng tiếng Đức thì sao?**
-   - Kiểm tra các biến thể cú pháp riêng biệt của từng ngôn ngữ hoặc sử dụng các hàm tích hợp của Aspose.Cells để bản địa hóa.
-4. **Có ảnh hưởng đến hiệu suất khi sử dụng các phạm vi được đặt tên với công thức không?**
-   - Nói chung là tối thiểu, nhưng đảm bảo sử dụng bộ nhớ hiệu quả và tránh tính toán lại không cần thiết.
-5. **Làm thế nào để mở rộng giải pháp này sang các ngôn ngữ khác ngoài tiếng Đức?**
-   - Điều chỉnh chuỗi công thức để phù hợp với yêu cầu cụ thể của từng địa phương.
+**Làm thế nào để xử lý các ngôn ngữ khác nhau trong Excel bằng Aspose.Cells?**  
+Tùy chỉnh các công thức bằng cách sử dụng các hàm như `INDIRECT` thích ứng với bối cảnh địa phương.
+
+**Tôi có thể tự động hóa nhiều bảng tính cùng một lúc không?**  
+Có, bằng cách lặp lại các tập hợp sổ làm việc và áp dụng cùng một logic.
+
+**Nếu công thức của tôi không được đánh giá chính xác bằng tiếng Đức thì sao?**  
+Kiểm tra các biến thể cú pháp riêng biệt của từng ngôn ngữ hoặc sử dụng các hàm tích hợp của Aspose.Cells để bản địa hóa.
+
+**Có ảnh hưởng đến hiệu suất khi sử dụng các phạm vi được đặt tên với công thức không?**  
+Nói chung là tối thiểu, nhưng đảm bảo sử dụng bộ nhớ hiệu quả và tránh tính toán lại không cần thiết.
+
+**Làm thế nào để mở rộng giải pháp này sang các ngôn ngữ khác ngoài tiếng Đức?**  
+Điều chỉnh chuỗi công thức để phù hợp với yêu cầu cụ thể của từng địa phương.
 
 ## Tài nguyên
 

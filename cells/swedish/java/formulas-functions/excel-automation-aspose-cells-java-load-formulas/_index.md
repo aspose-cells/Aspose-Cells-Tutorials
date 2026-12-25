@@ -144,16 +144,21 @@ Genom att följa den här handledningen har du lärt dig hur du laddar en Excel-
 Redo att omsätta dessa färdigheter i praktiken? Implementera den här lösningen i dina projekt och upplev kraften i Excel-automatisering!
 
 ## FAQ-sektion
-1. **Vad är Aspose.Cells för Java?**
-   - Ett kraftfullt bibliotek som möjliggör programmatisk manipulation av Excel-filer i Java-applikationer.
-2. **Hur installerar jag Aspose.Cells med hjälp av Maven eller Gradle?**
-   - Se installationsavsnittet ovan för beroendekonfigurationer.
-3. **Kan delade formler tillämpas på alla intervallstorlekar?**
-   - Ja, men se till att dina systemresurser är tillräckliga för stora intervall.
-4. **Vilka filformat stöder Aspose.Cells?**
-   - Stöder ett brett utbud av Excel-format, inklusive XLSX, CSV och mer.
-5. **Var kan jag hitta ytterligare dokumentation om Aspose.Cells?**
-   - Besök [Aspose-dokumentation](https://reference.aspose.com/cells/java/) för omfattande guider och API-referenser.
+
+**Vad är Aspose.Cells för Java?**  
+Ett kraftfullt bibliotek som möjliggör programmatisk manipulation av Excel-filer i Java-applikationer.
+
+**Hur installerar jag Aspose.Cells med hjälp av Maven eller Gradle?**  
+Se installationsavsnittet ovan för beroendekonfigurationer.
+
+**Kan delade formler tillämpas på alla intervallstorlekar?**  
+Ja, men se till att dina systemresurser är tillräckliga för stora intervall.
+
+**Vilka filformat stöder Aspose.Cells?**  
+Stöder ett brett utbud av Excel-format, inklusive XLSX, CSV och mer.
+
+**Var kan jag hitta ytterligare dokumentation om Aspose.Cells?**  
+Besök [Aspose-dokumentation](https://reference.aspose.com/cells/java/) för omfattande guider och API-referenser.
 
 ## Resurser
 - **Dokumentation:** [Aspose.Cells Java-referens](https://reference.aspose.com/cells/java/)

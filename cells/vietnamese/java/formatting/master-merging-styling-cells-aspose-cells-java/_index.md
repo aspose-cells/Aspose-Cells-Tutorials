@@ -144,16 +144,21 @@ Trong hướng dẫn này, chúng tôi đã đề cập đến cách hợp nhấ
 **Các bước tiếp theo:** Khám phá các chức năng bổ sung như thao tác biểu đồ, định dạng có điều kiện và xác thực dữ liệu với Aspose.Cells để nâng cao khả năng xử lý Excel của bạn.
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể nhập các ô trên nhiều trang tính không?**
-   - Có, nhưng bạn cần xử lý từng trang tính riêng biệt trong cùng một sổ làm việc.
-2. **Tính năng ngắt dòng văn bản có khả dụng cho tất cả các loại ô không?**
-   - Tính năng ngắt dòng văn bản chủ yếu được thiết kế cho các ô chứa văn bản và có thể không ảnh hưởng đến các ô công thức hoặc hình ảnh.
-3. **Tính năng tự động điều chỉnh ảnh hưởng như thế nào đến hiệu suất với các tập dữ liệu lớn?**
-   - Trong khi tính năng tự động điều chỉnh giúp tăng khả năng đọc, nó có thể làm tăng thời gian xử lý dữ liệu lớn; hãy tối ưu hóa bằng cách sử dụng tính năng này một cách có chọn lọc.
-4. **Tôi có thể hoàn tác thao tác hợp nhất trong mã không?**
-   - Có, bạn có thể hủy hợp nhất các ô bằng cách sử dụng `range.unMerge()` nếu cần.
-5. **Một số vấn đề thường gặp khi định dạng các ô đã hợp nhất là gì?**
-   - Đảm bảo các kiểu được áp dụng sau khi hợp nhất để tránh sai lệch hoặc định dạng không chính xác.
+
+**Tôi có thể nhập các ô trên nhiều trang tính không?**  
+Có, nhưng bạn cần xử lý từng trang tính riêng biệt trong cùng một sổ làm việc.
+
+**Tính năng ngắt dòng văn bản có khả dụng cho tất cả các loại ô không?**  
+Tính năng ngắt dòng văn bản chủ yếu được thiết kế cho các ô chứa văn bản và có thể không ảnh hưởng đến các ô công thức hoặc hình ảnh.
+
+**Tính năng tự động điều chỉnh ảnh hưởng như thế nào đến hiệu suất với các tập dữ liệu lớn?**  
+Trong khi tính năng tự động điều chỉnh giúp tăng khả năng đọc, nó có thể làm tăng thời gian xử lý dữ liệu lớn; hãy tối ưu hóa bằng cách sử dụng tính năng này một cách có chọn lọc.
+
+**Tôi có thể hoàn tác thao tác hợp nhất trong mã không?**  
+Có, bạn có thể hủy hợp nhất các ô bằng cách sử dụng `range.unMerge()` nếu cần.
+
+**Một số vấn đề thường gặp khi định dạng các ô đã hợp nhất là gì?**  
+Đảm bảo các kiểu được áp dụng sau khi hợp nhất để tránh sai lệch hoặc định dạng không chính xác.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/cells/java/)

@@ -144,20 +144,20 @@ Ce tutoriel vous explique comment automatiser la copie de colonnes dans Excel av
 
 ## Section FAQ
 
-1. **Comment gérer les erreurs lors de la copie de colonnes ?**
-   - Assurez une gestion appropriée des exceptions dans votre code pour les problèmes tels que les fichiers introuvables ou les index de colonnes non valides.
+**Comment gérer les erreurs lors de la copie de colonnes ?**  
+Assurez une gestion appropriée des exceptions dans votre code pour les problèmes tels que les fichiers introuvables ou les index de colonnes non valides.
 
-2. **Puis-je copier plusieurs colonnes à la fois ?**
-   - Oui, parcourez les indices de colonne requis et utilisez le `copyColumn` méthode pour chacun.
+**Puis-je copier plusieurs colonnes à la fois ?**  
+Oui, parcourez les indices de colonne requis et utilisez le `copyColumn` méthode pour chacun.
 
-3. **Quelle est la configuration système requise pour exécuter Aspose.Cells ?**
-   - Un environnement Java compatible (JDK 8+) et une mémoire suffisante pour gérer vos classeurs Excel sont nécessaires.
+**Quelle est la configuration système requise pour exécuter Aspose.Cells ?**  
+Un environnement Java compatible (JDK 8+) et une mémoire suffisante pour gérer vos classeurs Excel sont nécessaires.
 
-4. **Y a-t-il une limite au nombre de colonnes que je peux copier ?**
-   - Non, mais les performances peuvent varier en fonction de la taille du classeur et des ressources système.
+**Y a-t-il une limite au nombre de colonnes que je peux copier ?**  
+Non, mais les performances peuvent varier en fonction de la taille du classeur et des ressources système.
 
-5. **Aspose.Cells peut-il s'intégrer à d'autres bibliothèques de traitement de données en Java ?**
-   - Oui, il est compatible avec divers frameworks Java pour la manipulation et l'analyse des données.
+**Aspose.Cells peut-il s'intégrer à d'autres bibliothèques de traitement de données en Java ?**  
+Oui, il est compatible avec divers frameworks Java pour la manipulation et l'analyse des données.
 
 ## Ressources
 

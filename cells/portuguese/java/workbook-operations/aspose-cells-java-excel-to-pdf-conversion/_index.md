@@ -158,20 +158,20 @@ Experimente recursos adicionais do Aspose.Cells, como conversão de gráficos ou
 
 ## Seção de perguntas frequentes
 
-1. **Como atualizo o Aspose.Cells para Java?**
-   - Atualize alterando o número da versão na configuração da sua ferramenta de compilação e reimportando as dependências.
+**Como atualizo o Aspose.Cells para Java?**  
+Atualize alterando o número da versão na configuração da sua ferramenta de compilação e reimportando as dependências.
 
-2. **Posso converter várias planilhas do Excel em um único PDF?**
-   - Sim, configure as opções de salvamento de PDF para combinar todas as planilhas em um documento.
+**Posso converter várias planilhas do Excel em um único PDF?**  
+Sim, configure as opções de salvamento de PDF para combinar todas as planilhas em um documento.
 
-3. **Qual é a melhor maneira de lidar com arquivos grandes do Excel?**
-   - Use os recursos de otimização de memória do Aspose.Cells e considere processar em partes menores.
+**Qual é a melhor maneira de lidar com arquivos grandes do Excel?**  
+Use os recursos de otimização de memória do Aspose.Cells e considere processar em partes menores.
 
-4. **Existe um limite para o tamanho do arquivo para conversão?**
-   - Não há limites inerentes, mas o desempenho pode cair com arquivos muito grandes; otimize sua abordagem adequadamente.
+**Existe um limite para o tamanho do arquivo para conversão?**  
+Não há limites inerentes, mas o desempenho pode cair com arquivos muito grandes; otimize sua abordagem adequadamente.
 
-5. **Como obtenho suporte se tiver problemas?**
-   - Visita [Fórum do Aspose](https://forum.aspose.com/c/cells/9) ou verifique o [documentação](https://reference.aspose.com/cells/java/) para dicas de solução de problemas.
+**Como obtenho suporte se tiver problemas?**  
+Visita [Fórum do Aspose](https://forum.aspose.com/c/cells/9) ou verifique o [documentação](https://reference.aspose.com/cells/java/) para dicas de solução de problemas.
 
 ## Recursos
 

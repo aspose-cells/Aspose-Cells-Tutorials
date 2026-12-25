@@ -147,16 +147,21 @@ Bây giờ bạn đã thành thạo quy trình tách ô bằng Aspose.Cells for 
 Sẵn sàng nâng cao kỹ năng của bạn hơn nữa? Hãy thử áp dụng giải pháp này vào dự án tiếp theo của bạn!
 
 ## Phần Câu hỏi thường gặp
-1. **Công dụng chính của Aspose.Cells cho Java là gì?**
-   - Nó được sử dụng để đọc, ghi và thao tác các tệp Excel theo chương trình.
-2. **Tôi có thể hủy hợp nhất tất cả các ô cùng một lúc không?**
-   - Có, bằng cách lặp lại tất cả các vùng ô đã hợp nhất như được hiển thị trong hướng dẫn này.
-3. **Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả?**
-   - Tối ưu hóa việc sử dụng bộ nhớ bằng cách xử lý dữ liệu thành các phân đoạn nhỏ hơn.
-4. **Có cần giấy phép để sử dụng Aspose.Cells Java không?**
-   - Có bản dùng thử miễn phí; tuy nhiên, để sử dụng rộng rãi, bạn nên mua giấy phép.
-5. **Tôi có thể tìm thêm tài nguyên về Aspose.Cells ở đâu?**
-   - Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/cells/java/) để có hướng dẫn và ví dụ toàn diện.
+
+**Công dụng chính của Aspose.Cells cho Java là gì?**  
+Nó được sử dụng để đọc, ghi và thao tác các tệp Excel theo chương trình.
+
+**Tôi có thể hủy hợp nhất tất cả các ô cùng một lúc không?**  
+Có, bằng cách lặp lại tất cả các vùng ô đã hợp nhất như được hiển thị trong hướng dẫn này.
+
+**Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả?**  
+Tối ưu hóa việc sử dụng bộ nhớ bằng cách xử lý dữ liệu thành các phân đoạn nhỏ hơn.
+
+**Có cần giấy phép để sử dụng Aspose.Cells Java không?**  
+Có bản dùng thử miễn phí; tuy nhiên, để sử dụng rộng rãi, bạn nên mua giấy phép.
+
+**Tôi có thể tìm thêm tài nguyên về Aspose.Cells ở đâu?**  
+Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/cells/java/) để có hướng dẫn và ví dụ toàn diện.
 
 ## Tài nguyên
 - **Tài liệu:** Khám phá hướng dẫn chi tiết tại [Tài liệu Aspose](https://reference.aspose.com/cells/java/).

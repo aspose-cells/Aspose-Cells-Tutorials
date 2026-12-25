@@ -145,16 +145,21 @@ Agora você entende como utilizar `CopyOptions` e `PasteOptions` com Aspose.Cell
 Pronto para dar o próximo passo? Mergulhe fundo no oficial [documentação](https://reference.aspose.com/cells/net/) e experimente diferentes recursos!
 
 ## Seção de perguntas frequentes
-1. **O que é Aspose.Cells para .NET?**
-   - É uma biblioteca que fornece funcionalidades abrangentes para trabalhar com arquivos do Excel em aplicativos .NET.
-2. **Posso usar PasteOptions para copiar fórmulas?**
-   - Sim, ajuste o `PasteType` em `PasteOptions` para incluir fórmulas, se necessário.
-3. **Como lidar com arquivos grandes do Excel de forma eficiente?**
-   - Utilize técnicas de streaming e descarte de objetos para melhor gerenciamento de memória.
-4. **Onde posso encontrar mais exemplos de uso do Aspose.Cells?**
-   - Confira seus [Repositório GitHub](https://github.com/aspose-cells/Aspose.Cells-for-.NET) para exemplos abrangentes.
-5. **Quais opções de suporte estão disponíveis se eu tiver problemas?**
-   - Visite o [Fórum Aspose](https://forum.aspose.com/c/cells/9) para obter ajuda da comunidade e da equipe de suporte.
+
+**O que é Aspose.Cells para .NET?**  
+É uma biblioteca que fornece funcionalidades abrangentes para trabalhar com arquivos do Excel em aplicativos .NET.
+
+**Posso usar PasteOptions para copiar fórmulas?**  
+Sim, ajuste o `PasteType` em `PasteOptions` para incluir fórmulas, se necessário.
+
+**Como lidar com arquivos grandes do Excel de forma eficiente?**  
+Utilize técnicas de streaming e descarte de objetos para melhor gerenciamento de memória.
+
+**Onde posso encontrar mais exemplos de uso do Aspose.Cells?**  
+Confira seus [Repositório GitHub](https://github.com/aspose-cells/Aspose.Cells-for-.NET) para exemplos abrangentes.
+
+**Quais opções de suporte estão disponíveis se eu tiver problemas?**  
+Visite o [Fórum Aspose](https://forum.aspose.com/c/cells/9) para obter ajuda da comunidade e da equipe de suporte.
 
 ## Recursos
 - **Documentação**: Explore guias detalhados em [Documentação do Aspose.Cells](https://reference.aspose.com/cells/net/)

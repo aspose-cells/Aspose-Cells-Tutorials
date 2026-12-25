@@ -129,20 +129,20 @@ Seguindo este guia, você aprendeu a gerenciar com eficiência objetos OLE incor
 
 ## Seção de perguntas frequentes
 
-1. **O que é um objeto OLE?**
-   - Um objeto OLE (Object Linking and Embedding) permite incorporar conteúdo de aplicativos como o PowerPoint em documentos do Excel.
+**O que é um objeto OLE?**  
+Um objeto OLE (Object Linking and Embedding) permite incorporar conteúdo de aplicativos como o PowerPoint em documentos do Excel.
 
-2. **Como posso manipular vários objetos OLE em uma planilha?**
-   - Iterar sobre o `ws.OleObjects` coleção para gerenciar cada item incorporado individualmente.
+**Como posso manipular vários objetos OLE em uma planilha?**  
+Iterar sobre o `ws.OleObjects` coleção para gerenciar cada item incorporado individualmente.
 
-3. **E se meu GUID estiver incorreto ou não for reconhecido?**
-   - Certifique-se de que o formato do seu GUID esteja de acordo com as convenções padrão e corresponda aos identificadores de aplicativo válidos.
+**E se meu GUID estiver incorreto ou não for reconhecido?**  
+Certifique-se de que o formato do seu GUID esteja de acordo com as convenções padrão e corresponda aos identificadores de aplicativo válidos.
 
-4. **Posso usar o Aspose.Cells em um projeto comercial?**
-   - Sim, após adquirir a licença necessária de [Aspose Compra](https://purchase.aspose.com/buy).
+**Posso usar o Aspose.Cells em um projeto comercial?**  
+Sim, após adquirir a licença necessária de [Aspose Compra](https://purchase.aspose.com/buy).
 
-5. **Como posso relatar problemas ou buscar suporte?**
-   - Visite o [Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9) para assistência.
+**Como posso relatar problemas ou buscar suporte?**  
+Visite o [Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9) para assistência.
 
 ## Recursos
 - **Documentação**: Guias abrangentes e referências de API estão disponíveis em [Documentação Aspose](https://reference.aspose.com/cells/net/).

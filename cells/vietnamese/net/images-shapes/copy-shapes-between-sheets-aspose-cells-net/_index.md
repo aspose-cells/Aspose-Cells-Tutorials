@@ -204,18 +204,14 @@ Trong hướng dẫn này, bạn đã học cách sao chép hiệu quả các h�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi cần gì để cài đặt Aspose.Cells vào dự án .NET của mình?**
-   
-   Sử dụng lệnh .NET CLI hoặc Package Manager Console được cung cấp để thêm Aspose.Cells vào dự án của bạn.
+**Tôi cần gì để cài đặt Aspose.Cells vào dự án .NET của mình?**  
+Sử dụng lệnh .NET CLI hoặc Package Manager Console được cung cấp để thêm Aspose.Cells vào dự án của bạn.
 
-2. **Tôi có thể sử dụng Aspose.Cells với các phiên bản Visual Studio cũ hơn không?**
-   
-   Có, nó tương thích với hầu hết các phiên bản mới nhất của Visual Studio; hãy kiểm tra khả năng tương thích của phiên bản cụ thể trên trang tài liệu của họ.
+**Tôi có thể sử dụng Aspose.Cells với các phiên bản Visual Studio cũ hơn không?**  
+Có, nó tương thích với hầu hết các phiên bản mới nhất của Visual Studio; hãy kiểm tra khả năng tương thích của phiên bản cụ thể trên trang tài liệu của họ.
 
-3. **Làm thế nào để quản lý việc sử dụng bộ nhớ hiệu quả khi làm việc với các tệp Excel lớn trong .NET?**
-   
-   Loại bỏ các đối tượng và đóng luồng sau khi sử dụng. Cân nhắc xử lý dữ liệu theo từng phần nếu hiệu suất là vấn đề.
+**Làm thế nào để quản lý việc sử dụng bộ nhớ hiệu quả khi làm việc với các tệp Excel lớn trong .NET?**  
+Loại bỏ các đối tượng và đóng luồng sau khi sử dụng. Cân nhắc xử lý dữ liệu theo từng phần nếu hiệu suất là vấn đề.
 
-4. **Aspose.Cells có thể xử lý các hình dạng phức tạp như hình ảnh và biểu đồ không?**
-   
-   Có, nó hỗ trợ sao chép nhiều loại hình dạng, bao gồm hình ảnh, biểu đồ và hộp văn bản.
+**Aspose.Cells có thể xử lý các hình dạng phức tạp như hình ảnh và biểu đồ không?**  
+Có, nó hỗ trợ sao chép nhiều loại hình dạng, bao gồm hình ảnh, biểu đồ và hộp văn bản.

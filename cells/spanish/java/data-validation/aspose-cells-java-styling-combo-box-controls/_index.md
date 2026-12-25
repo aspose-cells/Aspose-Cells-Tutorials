@@ -110,16 +110,22 @@ Ahora cuenta con una base sólida para usar Aspose.Cells para Java y crear hojas
 **Llamada a la acción:**
 ¡Pruebe implementar estas soluciones en sus proyectos para ver cómo pueden transformar sus capacidades de manejo y generación de informes de datos!
 ## Sección de preguntas frecuentes
-1. **¿Cuál es el uso principal de Aspose.Cells para Java?**
-   - Se utiliza para crear, modificar y administrar archivos de Excel mediante programación en Java.
-2. **¿Puedo personalizar el estilo de las celdas más allá del texto en negrita?**
-   - Sí, puedes aplicar varias opciones de estilo como tamaño de fuente, color, alineación, etc.
-3. **¿Cómo funcionan los cuadros combinados con celdas vinculadas?**
-   - Las celdas vinculadas recuperan valores seleccionados del cuadro combinado para usarlos en otra parte de la hoja de cálculo.
-4. **¿Es posible modificar un archivo Excel existente utilizando Aspose.Cells?**
-   - ¡Por supuesto! Puedes cargar y manipular archivos existentes como si crearas archivos nuevos.
-5. **¿Cómo puedo manejar grandes conjuntos de datos de manera eficiente con Aspose.Cells?**
-   - Optimice dividiendo las tareas en operaciones más pequeñas, administrando cuidadosamente los estilos de celda y utilizando estructuras de datos eficientes.
+
+**¿Cuál es el uso principal de Aspose.Cells para Java?**  
+Se utiliza para crear, modificar y administrar archivos de Excel mediante programación en Java.
+
+**¿Puedo personalizar el estilo de las celdas más allá del texto en negrita?**  
+Sí, puedes aplicar varias opciones de estilo como tamaño de fuente, color, alineación, etc.
+
+**¿Cómo funcionan los cuadros combinados con celdas vinculadas?**  
+Las celdas vinculadas recuperan valores seleccionados del cuadro combinado para usarlos en otra parte de la hoja de cálculo.
+
+**¿Es posible modificar un archivo Excel existente utilizando Aspose.Cells?**  
+¡Por supuesto! Puedes cargar y manipular archivos existentes como si crearas archivos nuevos.
+
+**¿Cómo puedo manejar grandes conjuntos de datos de manera eficiente con Aspose.Cells?**  
+Optimice dividiendo las tareas en operaciones más pequeñas, administrando cuidadosamente los estilos de celda y utilizando estructuras de datos eficientes.
+
 ## Recursos
 - [Documentación de Aspose.Cells](https://reference.aspose.com/cells/java/)
 - [Descargar Aspose.Cells para Java](https://releases.aspose.com/cells/java/)

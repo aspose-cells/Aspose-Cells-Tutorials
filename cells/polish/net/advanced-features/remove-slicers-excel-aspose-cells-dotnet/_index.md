@@ -138,20 +138,20 @@ Poznaj inne funkcje pakietu Aspose.Cells, takie jak tworzenie dynamicznych wykre
 
 ## Sekcja FAQ
 
-1. **Czym jest slicer w programie Excel?**
-   - Krajalnica to filtr wizualny umożliwiający użytkownikom łatwe filtrowanie danych w tabelach przestawnych poprzez klikanie elementów, które chcą uwzględnić lub wykluczyć.
+**Czym jest slicer w programie Excel?**  
+Krajalnica to filtr wizualny umożliwiający użytkownikom łatwe filtrowanie danych w tabelach przestawnych poprzez klikanie elementów, które chcą uwzględnić lub wykluczyć.
 
-2. **Czy mogę usunąć wiele fragmentatorów jednocześnie za pomocą Aspose.Cells dla .NET?**
-   - Tak, powtórz `Slicers` zbieranie i wykorzystywanie `Remove` metoda w pętli.
+**Czy mogę usunąć wiele fragmentatorów jednocześnie za pomocą Aspose.Cells dla .NET?**  
+Tak, powtórz `Slicers` zbieranie i wykorzystywanie `Remove` metoda w pętli.
 
-3. **Czy korzystanie z Aspose.Cells dla .NET wiąże się z jakimiś kosztami licencyjnymi?**
-   - Dostępna jest bezpłatna wersja próbna, jednak warto rozważyć nabycie tymczasowej lub pełnej licencji na rozszerzone funkcje.
+**Czy korzystanie z Aspose.Cells dla .NET wiąże się z jakimiś kosztami licencyjnymi?**  
+Dostępna jest bezpłatna wersja próbna, jednak warto rozważyć nabycie tymczasowej lub pełnej licencji na rozszerzone funkcje.
 
-4. **Jak radzić sobie z błędami podczas usuwania fragmentatorów?**
-   - Przed próbą usunięcia upewnij się, że ścieżki skoroszytu i arkusza kalkulacyjnego są poprawne i sprawdź, czy fragmentatory istnieją.
+**Jak radzić sobie z błędami podczas usuwania fragmentatorów?**  
+Przed próbą usunięcia upewnij się, że ścieżki skoroszytu i arkusza kalkulacyjnego są poprawne i sprawdź, czy fragmentatory istnieją.
 
-5. **Czy Aspose.Cells można używać w środowiskach innych niż .NET?**
-   - Aspose.Cells jest przeznaczony dla aplikacji .NET, ale istnieją równoważne biblioteki dla innych platform, takich jak Java czy Python.
+**Czy Aspose.Cells można używać w środowiskach innych niż .NET?**  
+Aspose.Cells jest przeznaczony dla aplikacji .NET, ale istnieją równoważne biblioteki dla innych platform, takich jak Java czy Python.
 
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/)

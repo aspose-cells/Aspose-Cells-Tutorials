@@ -155,20 +155,20 @@ Door deze handleiding te volgen, hebt u geleerd hoe u effectief aangepaste objec
 
 ## FAQ-sectie
 
-1. **Kan ik objecten importeren in niet-samengevoegde cellen?**
-   - Ja, aanpassen `ImportTableOptions` om samengevoegde celcontroles over te slaan.
-   
-2. **Hoe ga ik om met grote datasets met Aspose.Cells?**
-   - Gebruik de streaming-API om grote Excel-bestanden efficiënt te verwerken.
+**Kan ik objecten importeren in niet-samengevoegde cellen?**  
+Ja, aanpassen `ImportTableOptions` om samengevoegde celcontroles over te slaan.
 
-3. **Wat als mijn gegevenstypen niet overeenkomen met de sjabloonkolommen?**
-   - Zorg ervoor dat uw aangepaste objecteigenschappen overeenkomen met de verwachte gegevensindelingen in Excel.
+**Hoe ga ik om met grote datasets met Aspose.Cells?**  
+Gebruik de streaming-API om grote Excel-bestanden efficiënt te verwerken.
 
-4. **Zit er een limiet aan het aantal objecten dat ik kan importeren?**
-   - Prestaties kunnen variëren afhankelijk van systeembronnen. Test eerst met voorbeelddatasets.
+**Wat als mijn gegevenstypen niet overeenkomen met de sjabloonkolommen?**  
+Zorg ervoor dat uw aangepaste objecteigenschappen overeenkomen met de verwachte gegevensindelingen in Excel.
 
-5. **Hoe los ik fouten tijdens het importeren op?**
-   - Controleer de integriteit van de sjabloon en zorg voor een juiste configuratie van `ImportTableOptions`.
+**Zit er een limiet aan het aantal objecten dat ik kan importeren?**  
+Prestaties kunnen variëren afhankelijk van systeembronnen. Test eerst met voorbeelddatasets.
+
+**Hoe los ik fouten tijdens het importeren op?**  
+Controleer de integriteit van de sjabloon en zorg voor een juiste configuratie van `ImportTableOptions`.
 
 ## Bronnen
 

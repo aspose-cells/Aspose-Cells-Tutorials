@@ -176,16 +176,21 @@ Aspose.Cells for Java 可用于各种实际场景：
 立即尝试实施该解决方案并探索有关 Aspose.Cells for Java 提供的更多信息！
 
 ## 常见问题解答部分
-1. **什么是 Aspose.Cells for Java？**
-   - 一个允许您在 Java 应用程序中读取、写入和操作 Excel 文件的库。
-2. **如何开始使用 Aspose.Cells？**
-   - 下载库 [Aspose 下载](https://releases.aspose.com/cells/java/)，将其添加为依赖项，然后按照本教程进行初始设置。
-3. **我可以在没有许可证的情况下使用 Aspose.Cells 吗？**
-   - 是的，但有限制。获取临时或永久许可证即可解锁全部功能。
-4. **Aspose.Cells 支持哪些文件格式？**
-   - 它支持各种 Excel 格式，包括 XLS、XLSX、CSV 等。
-5. **在哪里可以找到 Aspose.Cells Java 的文档？**
-   - 访问 [Aspose 文档](https://reference.aspose.com/cells/java/) 以获得全面的指南和 API 参考。
+
+**什么是 Aspose.Cells for Java？**  
+一个允许您在 Java 应用程序中读取、写入和操作 Excel 文件的库。
+
+**如何开始使用 Aspose.Cells？**  
+下载库 [Aspose 下载](https://releases.aspose.com/cells/java/)，将其添加为依赖项，然后按照本教程进行初始设置。
+
+**我可以在没有许可证的情况下使用 Aspose.Cells 吗？**  
+是的，但有限制。获取临时或永久许可证即可解锁全部功能。
+
+**Aspose.Cells 支持哪些文件格式？**  
+它支持各种 Excel 格式，包括 XLS、XLSX、CSV 等。
+
+**在哪里可以找到 Aspose.Cells Java 的文档？**  
+访问 [Aspose 文档](https://reference.aspose.com/cells/java/) 以获得全面的指南和 API 参考。
 
 ## 资源
 - **文档：** [Aspose Cells Java 参考](https://reference.aspose.com/cells/java/)

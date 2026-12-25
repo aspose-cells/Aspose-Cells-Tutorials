@@ -139,20 +139,20 @@ wb.Save(outputDir + "/RefreshAndCalculatePivotTable_out.pdf", SaveFormat.Pdf);
 
 ## SSS Bölümü
 
-1. **Aspose.Cells ile büyük Excel dosyalarını nasıl işlerim?**
-   - Akışlarla çalışmak ve nesneleri derhal elden çıkarmak gibi hafızayı verimli kullanan yöntemleri kullanın.
+**Aspose.Cells ile büyük Excel dosyalarını nasıl işlerim?**  
+Akışlarla çalışmak ve nesneleri derhal elden çıkarmak gibi hafızayı verimli kullanan yöntemleri kullanın.
 
-2. **Excel dosyalarını PDF dışında başka formatlara dönüştürebilir miyim?**
-   - Evet, Aspose.Cells XLSX, CSV, HTML gibi çeşitli formatları destekler.
+**Excel dosyalarını PDF dışında başka formatlara dönüştürebilir miyim?**  
+Evet, Aspose.Cells XLSX, CSV, HTML gibi çeşitli formatları destekler.
 
-3. **Pivot tablomda yeniden hesaplanması gereken formüller varsa ne yapmalıyım?**
-   - Aradığınızdan emin olun `pt.CalculateData()` Doğru sonuçlar için verileri yeniledikten sonra.
+**Pivot tablomda yeniden hesaplanması gereken formüller varsa ne yapmalıyım?**  
+Aradığınızdan emin olun `pt.CalculateData()` Doğru sonuçlar için verileri yeniledikten sonra.
 
-4. **Excel dosya güncellemelerini zamanlanmış bir şekilde otomatikleştirmenin bir yolu var mı?**
-   - Evet, kodunuzu toplu iş komut dosyalarına entegre edin veya görev zamanlayıcıları kullanın.
+**Excel dosya güncellemelerini zamanlanmış bir şekilde otomatikleştirmenin bir yolu var mı?**  
+Evet, kodunuzu toplu iş komut dosyalarına entegre edin veya görev zamanlayıcıları kullanın.
 
-5. **Aspose.Cells ile birden fazla hücreyi aynı anda değiştirebilir miyim?**
-   - Kesinlikle! Verimlilik için hücre aralıklarını kullanın ve değişiklikleri toplu olarak uygulayın.
+**Aspose.Cells ile birden fazla hücreyi aynı anda değiştirebilir miyim?**  
+Kesinlikle! Verimlilik için hücre aralıklarını kullanın ve değişiklikleri toplu olarak uygulayın.
 
 ## Kaynaklar
 - **Belgeler:** [Aspose Hücreleri Belgeleri](https://reference.aspose.com/cells/net/)

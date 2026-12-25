@@ -150,20 +150,20 @@ Redo att förbättra dina Excel-program? Testa att implementera den här lösnin
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Cells för .NET?**
-   Aspose.Cells för .NET är ett bibliotek som låter utvecklare skapa, modifiera och hantera Excel-filer programmatiskt i .NET-miljön.
+**Vad är Aspose.Cells för .NET?**  
+Aspose.Cells för .NET är ett bibliotek som låter utvecklare skapa, modifiera och hantera Excel-filer programmatiskt i .NET-miljön.
 
-2. **Kan jag komma åt webbtillägg i äldre versioner av Excel med Aspose.Cells?**
-   Åtkomst till webbtillägg kräver version 22.3 eller senare av Aspose.Cells för .NET.
+**Kan jag komma åt webbtillägg i äldre versioner av Excel med Aspose.Cells?**  
+Åtkomst till webbtillägg kräver version 22.3 eller senare av Aspose.Cells för .NET.
 
-3. **Hur skapar jag en tillfällig licens för Aspose.Cells?**
-   Besök [Aspose tillfällig licens](https://purchase.aspose.com/temporary-license/) att begära en.
+**Hur skapar jag en tillfällig licens för Aspose.Cells?**  
+Besök [Aspose tillfällig licens](https://purchase.aspose.com/temporary-license/) att begära en.
 
-4. **Vilka är några vanliga problem när man öppnar aktivitetsfönster?**
-   Se till att din Excel-fil innehåller giltiga webbtillägg och att sökvägarna i din kod är korrekt konfigurerade.
+**Vilka är några vanliga problem när man öppnar aktivitetsfönster?**  
+Se till att din Excel-fil innehåller giltiga webbtillägg och att sökvägarna i din kod är korrekt konfigurerade.
 
-5. **Var kan jag hitta fler resurser om Aspose.Cells för .NET?**
-   Besök [Aspose-dokumentation](https://reference.aspose.com/cells/net/) för omfattande guider och API-referenser.
+**Var kan jag hitta fler resurser om Aspose.Cells för .NET?**  
+Besök [Aspose-dokumentation](https://reference.aspose.com/cells/net/) för omfattande guider och API-referenser.
 
 ## Resurser
 - **Dokumentation**Utforska detaljerade guider på [Aspose-dokumentation](https://reference.aspose.com/cells/net/).

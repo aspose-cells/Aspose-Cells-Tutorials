@@ -150,20 +150,21 @@ Sikeresen megtanultad, hogyan érheted el és frissítheted a betűtípus-beáll
 - Kísérletezz az Aspose.Cells adatbázisokkal való integrálásával az automatikus jelentéskészítéshez.
 
 ## GYIK szekció
-1. **Milyen rendszerkövetelmények szükségesek az Aspose.Cells használatához?**
-   - Egy Java JDK-t futtató gép és egy Maven vagy Gradle projekteket támogató IDE.
 
-2. **Módosíthatok egyszerre több betűtípus-beállítást?**
-   - Igen, végigmehetsz az összesen `FontSetting` cellán belüli objektumok a módosítások kollektív alkalmazásához.
+**Milyen rendszerkövetelmények szükségesek az Aspose.Cells használatához?**  
+Egy Java JDK-t futtató gép és egy Maven vagy Gradle projekteket támogató IDE.
 
-3. **Lehetséges az Aspose.Cells segítségével végrehajtott betűtípus-módosítások visszaállítása?**
-   - Természetesen visszaállíthatod az eredeti betűtípusokat a kezdeti állapot mentésével a módosítások elvégzése előtt.
+**Módosíthatok egyszerre több betűtípus-beállítást?**  
+Igen, végigmehetsz az összesen `FontSetting` cellán belüli objektumok a módosítások kollektív alkalmazásához.
 
-4. **Hogyan kezelhetem a betűtípus-frissítések során fellépő hibákat az Excel-fájlokban?**
-   - Implementálj kivételkezelést a kódlogikád köré, hogy észrevedd és kezelhesd a futásidejű problémákat.
+**Lehetséges az Aspose.Cells segítségével végrehajtott betűtípus-módosítások visszaállítása?**  
+Természetesen visszaállíthatod az eredeti betűtípusokat a kezdeti állapot mentésével a módosítások elvégzése előtt.
 
-5. **Használható az Aspose.Cells nagyméretű adatfeldolgozásra?**
-   - Igen, de a legjobb teljesítmény érdekében érdemes lehet optimalizálni az erőforrás-felhasználást a korábban tárgyaltak szerint.
+**Hogyan kezelhetem a betűtípus-frissítések során fellépő hibákat az Excel-fájlokban?**  
+Implementálj kivételkezelést a kódlogikád köré, hogy észrevedd és kezelhesd a futásidejű problémákat.
+
+**Használható az Aspose.Cells nagyméretű adatfeldolgozásra?**  
+Igen, de a legjobb teljesítmény érdekében érdemes lehet optimalizálni az erőforrás-felhasználást a korábban tárgyaltak szerint.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

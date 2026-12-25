@@ -161,20 +161,20 @@ Bereksperimenlah dengan mengintegrasikan teknik-teknik ini ke dalam proyek Anda 
 
 ## GYIK szekció
 
-1. **Bisakah saya menambahkan beberapa kotak teks?**
-   - Igen, használom `sheet.TextBoxes.Add()` berulang kali dengan posisi dan nama yang berbeda.
-   
-2. **Bagaimana cara mengubah properti kotak teks?**
-   - Akses kotak teks melalui indeks atau nama dan ubah properti seperti `.Text`, `.Width`, `.Height`.
-   
-3. **Apakah ada batasan berapa banyak kotak teks yang dapat saya tambahkan?**
-   - Secara praktis, ini dibatasi oleh sumber daya sistem dan pertimbangan kinerja.
+**Bisakah saya menambahkan beberapa kotak teks?**  
+Igen, használom `sheet.TextBoxes.Add()` berulang kali dengan posisi dan nama yang berbeda.
 
-4. **Bagaimana jika kotak teks bernama saya tidak ditemukan?**
-   - Pastikan nama dieja dengan benar dan telah ditetapkan sebelum mencoba mengaksesnya.
+**Bagaimana cara mengubah properti kotak teks?**  
+Akses kotak teks melalui indeks atau nama dan ubah properti seperti `.Text`, `.Width`, `.Height`.
 
-5. **Bisakah saya menggunakan ini dalam aplikasi web?**
-   - Ya, Aspose.Cells untuk .NET dapat diintegrasikan ke dalam aplikasi sisi server untuk pembuatan file Excel yang dinamis.
+**Apakah ada batasan berapa banyak kotak teks yang dapat saya tambahkan?**  
+Secara praktis, ini dibatasi oleh sumber daya sistem dan pertimbangan kinerja.
+
+**Bagaimana jika kotak teks bernama saya tidak ditemukan?**  
+Pastikan nama dieja dengan benar dan telah ditetapkan sebelum mencoba mengaksesnya.
+
+**Bisakah saya menggunakan ini dalam aplikasi web?**  
+Ya, Aspose.Cells untuk .NET dapat diintegrasikan ke dalam aplikasi sisi server untuk pembuatan file Excel yang dinamis.
 
 ## Erőforrás
 

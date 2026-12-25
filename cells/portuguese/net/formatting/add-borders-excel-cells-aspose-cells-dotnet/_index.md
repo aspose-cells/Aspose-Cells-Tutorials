@@ -124,16 +124,22 @@ Adicionar bordas a células usando o Aspose.Cells para .NET é um processo simpl
 - Explore funcionalidades adicionais do Aspose.Cells, como gráficos ou fórmulas.
 **Pronto para aprimorar suas planilhas? Experimente adicionar bordas usando o Aspose.Cells hoje mesmo!**
 ## Seção de perguntas frequentes
-1. **O que é Aspose.Cells para .NET?**
-   - Uma biblioteca que permite a manipulação de arquivos do Excel em aplicativos .NET sem a necessidade de instalar o Microsoft Office.
-2. **Como adiciono estilos de borda personalizados?**
-   - Usar `LineStyle` e `Color` propriedades dentro do `Style.Borders` matriz para personalizar bordas.
-3. **O Aspose.Cells pode manipular arquivos grandes do Excel com eficiência?**
-   - Sim, ele oferece várias opções para otimizar o desempenho com grandes conjuntos de dados.
-4. **Onde posso encontrar recursos adicionais no Aspose.Cells?**
-   - Visita [Documentação Aspose](https://reference.aspose.com/cells/net/) para guias abrangentes e referências de API.
-5. **Há suporte disponível caso eu encontre problemas?**
-   - Sim, você pode procurar ajuda no [Fórum Aspose](https://forum.aspose.com/c/cells/9).
+
+**O que é Aspose.Cells para .NET?**  
+Uma biblioteca que permite a manipulação de arquivos do Excel em aplicativos .NET sem a necessidade de instalar o Microsoft Office.
+
+**Como adiciono estilos de borda personalizados?**  
+Usar `LineStyle` e `Color` propriedades dentro do `Style.Borders` matriz para personalizar bordas.
+
+**O Aspose.Cells pode manipular arquivos grandes do Excel com eficiência?**  
+Sim, ele oferece várias opções para otimizar o desempenho com grandes conjuntos de dados.
+
+**Onde posso encontrar recursos adicionais no Aspose.Cells?**  
+Visita [Documentação Aspose](https://reference.aspose.com/cells/net/) para guias abrangentes e referências de API.
+
+**Há suporte disponível caso eu encontre problemas?**  
+Sim, você pode procurar ajuda no [Fórum Aspose](https://forum.aspose.com/c/cells/9).
+
 ## Recursos
 - **Documentação**: Explore guias detalhados em [Documentação Aspose](https://reference.aspose.com/cells/net/)
 - **Download**: Comece com Aspose.Cells de [aqui](https://releases.aspose.com/cells/net/)

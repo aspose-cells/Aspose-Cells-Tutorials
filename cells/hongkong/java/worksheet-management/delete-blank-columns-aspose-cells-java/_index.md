@@ -137,16 +137,21 @@ workbook.save(dataDir + "DBlankColumns_out.xlsx");
 **號召性用語：** 今天嘗試使用您的資料集實施此解決方案，看看它帶來的不同！
 
 ## 常見問題部分
-1. **如何處理大型 Excel 檔案而不耗盡記憶體？** 
-   - 使用批次並優化Java的記憶體設定來有效管理資源。
-2. **我可以使用 Aspose.Cells 刪除空白行嗎？**
-   - 是的，使用 `deleteBlankRows()` 方法類似 `deleteBlankColumns()` 用於行管理。
-3. **執行過程中遇到錯誤怎麼辦？**
-   - 檢查依賴項、檔案路徑並確保使用正確的庫版本。諮詢 [Aspose 文檔](https://reference.aspose.com/cells/java/) 尋求指導。
-4. **Aspose.Cells 是否與所有 Excel 格式相容？**
-   - 是的，它支援各種格式，包括 XLSX、XLS、CSV 等。
-5. **如果我需要幫助，我可以在哪裡找到支援？**
-   - 訪問 [Aspose 論壇](https://forum.aspose.com/c/cells/9) 尋求社區協助或直接聯繫 Aspose 支援。
+
+**如何處理大型 Excel 檔案而不耗盡記憶體？**  
+使用批次並優化Java的記憶體設定來有效管理資源。
+
+**我可以使用 Aspose.Cells 刪除空白行嗎？**  
+是的，使用 `deleteBlankRows()` 方法類似 `deleteBlankColumns()` 用於行管理。
+
+**執行過程中遇到錯誤怎麼辦？**  
+檢查依賴項、檔案路徑並確保使用正確的庫版本。諮詢 [Aspose 文檔](https://reference.aspose.com/cells/java/) 尋求指導。
+
+**Aspose.Cells 是否與所有 Excel 格式相容？**  
+是的，它支援各種格式，包括 XLSX、XLS、CSV 等。
+
+**如果我需要幫助，我可以在哪裡找到支援？**  
+訪問 [Aspose 論壇](https://forum.aspose.com/c/cells/9) 尋求社區協助或直接聯繫 Aspose 支援。
 
 ## 資源
 - **文件:** 詳細指南請見 [Aspose.Cells文檔](https://reference.aspose.com/cells/java/)

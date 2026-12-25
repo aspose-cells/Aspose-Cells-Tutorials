@@ -138,16 +138,21 @@ Wanneer u met grote datasets werkt, dient u rekening te houden met het volgende:
 Je beheerst nu het maken en stylen van Excel-werkmappen met Aspose.Cells voor Java. Door deze stappen te volgen, kun je je Excel-bestandsbeheertaken efficiënt automatiseren en verbeteren. Om verder te ontdekken wat Aspose.Cells te bieden heeft, kun je de documentatie doornemen of geavanceerde functies uitproberen, zoals het maken van grafieken en draaitabellen.
 
 ## FAQ-sectie
-1. **Hoe stel ik superscript in in plaats van subscript?**
-   - Gebruik `font.setSuperscript(true);` in plaats van `setSubscript()`.
-2. **Kan Aspose.Cells grote Excel-bestanden efficiënt verwerken?**
-   - Ja, het is geoptimaliseerd voor het verwerken van grote datasets met een minimale geheugenvoetafdruk.
-3. **Is er een manier om voorwaardelijke opmaak toe te passen met Aspose.Cells Java?**
-   - Ja, Aspose.Cells ondersteunt voorwaardelijke opmaak, waardoor u cellen dynamisch kunt opmaken op basis van hun waarden.
-4. **Hoe kan ik de werkmap in verschillende formaten opslaan?**
-   - Gebruik `workbook.save("path/to/file", SaveFormat.XLSX);` waar `SaveFormat` geeft het gewenste formaat aan.
-5. **Kan Aspose.Cells worden geïntegreerd met Java-frameworks zoals Spring of Hibernate?**
-   - Absoluut, het integreert naadloos in elke Java-gebaseerde applicatieomgeving.
+
+**Hoe stel ik superscript in in plaats van subscript?**  
+Gebruik `font.setSuperscript(true);` in plaats van `setSubscript()`.
+
+**Kan Aspose.Cells grote Excel-bestanden efficiënt verwerken?**  
+Ja, het is geoptimaliseerd voor het verwerken van grote datasets met een minimale geheugenvoetafdruk.
+
+**Is er een manier om voorwaardelijke opmaak toe te passen met Aspose.Cells Java?**  
+Ja, Aspose.Cells ondersteunt voorwaardelijke opmaak, waardoor u cellen dynamisch kunt opmaken op basis van hun waarden.
+
+**Hoe kan ik de werkmap in verschillende formaten opslaan?**  
+Gebruik `workbook.save("path/to/file", SaveFormat.XLSX);` waar `SaveFormat` geeft het gewenste formaat aan.
+
+**Kan Aspose.Cells worden geïntegreerd met Java-frameworks zoals Spring of Hibernate?**  
+Absoluut, het integreert naadloos in elke Java-gebaseerde applicatieomgeving.
 
 ## Bronnen
 - **Documentatie**: [Aspose.Cells voor Java-referentie](https://reference.aspose.com/cells/java/)

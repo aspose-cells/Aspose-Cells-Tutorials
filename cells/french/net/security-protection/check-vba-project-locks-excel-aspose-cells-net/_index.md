@@ -125,16 +125,21 @@ Ensuite, envisagez d’explorer les fonctionnalités supplémentaires offertes p
 **Appel à l'action**:Mettez en œuvre ces étapes dans votre environnement dès aujourd’hui !
 
 ## Section FAQ
-1. **Que signifie « verrouillé pour visualisation » ?**
-   - Cela signifie que le projet VBA ne peut pas être visualisé sans mot de passe.
-2. **Comment puis-je déverrouiller un projet VBA si nécessaire ?**
-   - Vous devez disposer des autorisations appropriées et éventuellement du mot de passe pour le déverrouiller.
-3. **Aspose.Cells peut-il gérer efficacement les fichiers Excel volumineux ?**
-   - Oui, avec des techniques de gestion de la mémoire appropriées, il les gère bien.
-4. **Cette fonctionnalité est-elle disponible dans toutes les versions d'Aspose.Cells pour .NET ?**
-   - Oui, mais assurez-vous d’utiliser une version qui prend en charge les projets VBA (consultez la documentation).
-5. **Que dois-je faire si mon fichier génère une exception ?**
-   - Assurez-vous que votre fichier est correctement formaté et contient un projet VBA.
+
+**Que signifie « verrouillé pour visualisation » ?**  
+Cela signifie que le projet VBA ne peut pas être visualisé sans mot de passe.
+
+**Comment puis-je déverrouiller un projet VBA si nécessaire ?**  
+Vous devez disposer des autorisations appropriées et éventuellement du mot de passe pour le déverrouiller.
+
+**Aspose.Cells peut-il gérer efficacement les fichiers Excel volumineux ?**  
+Oui, avec des techniques de gestion de la mémoire appropriées, il les gère bien.
+
+**Cette fonctionnalité est-elle disponible dans toutes les versions d'Aspose.Cells pour .NET ?**  
+Oui, mais assurez-vous d’utiliser une version qui prend en charge les projets VBA (consultez la documentation).
+
+**Que dois-je faire si mon fichier génère une exception ?**  
+Assurez-vous que votre fichier est correctement formaté et contient un projet VBA.
 
 ## Ressources
 Pour plus d'informations détaillées :

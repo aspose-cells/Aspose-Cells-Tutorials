@@ -125,16 +125,21 @@ Du har lärt dig hur man använder villkorsstyrd formatering med streckade kante
 - Experimentera med olika kantstilar och färger för dina projekt.
 
 ## FAQ-sektion
-1. **Vad är Aspose.Cells?**
-   - Ett bibliotek som låter utvecklare skapa, manipulera och formatera Excel-filer programmatiskt.
-2. **Hur installerar jag Aspose.Cells för .NET?**
-   - Använd .NET CLI eller pakethanterarkonsolen som visas ovan.
-3. **Kan jag tillämpa flera villkor i ett enda intervall?**
-   - Ja, lägg till flera villkorsstyrda format i olika områden inom samma ark.
-4. **Vilka är vanliga problem med villkorsstyrd formatering?**
-   - Felaktiga intervall och felkonfigurerade villkor är vanliga. Dubbelkolla dessa inställningar.
-5. **Hur hanterar Aspose.Cells stora datamängder?**
-   - Utformad för effektiv minneshantering, men övervaka prestanda med omfattande data.
+
+**Vad är Aspose.Cells?**  
+Ett bibliotek som låter utvecklare skapa, manipulera och formatera Excel-filer programmatiskt.
+
+**Hur installerar jag Aspose.Cells för .NET?**  
+Använd .NET CLI eller pakethanterarkonsolen som visas ovan.
+
+**Kan jag tillämpa flera villkor i ett enda intervall?**  
+Ja, lägg till flera villkorsstyrda format i olika områden inom samma ark.
+
+**Vilka är vanliga problem med villkorsstyrd formatering?**  
+Felaktiga intervall och felkonfigurerade villkor är vanliga. Dubbelkolla dessa inställningar.
+
+**Hur hanterar Aspose.Cells stora datamängder?**  
+Utformad för effektiv minneshantering, men övervaka prestanda med omfattande data.
 
 ## Resurser
 - **Dokumentation**: [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/)

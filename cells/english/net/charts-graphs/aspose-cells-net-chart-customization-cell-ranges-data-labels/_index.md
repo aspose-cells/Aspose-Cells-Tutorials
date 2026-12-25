@@ -137,20 +137,20 @@ Try implementing these techniques and see how they can enhance your Excel-based 
 
 ## FAQ Section
 
-1. **What is Aspose.Cells for .NET?**
-   - A powerful library to manage and manipulate Excel files programmatically with support for various features, including chart customization.
+**What is Aspose.Cells for .NET?**  
+A powerful library to manage and manipulate Excel files programmatically with support for various features, including chart customization.
 
-2. **How do I set up a temporary license for Aspose.Cells?**
-   - You can apply for a temporary license through the [Aspose website](https://purchase.aspose.com/temporary-license/).
+**How do I set up a temporary license for Aspose.Cells?**  
+You can apply for a temporary license through the [Aspose website](https://purchase.aspose.com/temporary-license/).
 
-3. **Can I use Aspose.Cells to create charts from scratch?**
-   - Yes, you can programmatically create and manipulate Excel charts using Aspose.Cells.
+**Can I use Aspose.Cells to create charts from scratch?**  
+Yes, you can programmatically create and manipulate Excel charts using Aspose.Cells.
 
-4. **What are some common performance issues with Aspose.Cells?**
-   - Large file handling and memory usage might affect performance; optimizing your code for efficiency is recommended.
+**What are some common performance issues with Aspose.Cells?**  
+Large file handling and memory usage might affect performance; optimizing your code for efficiency is recommended.
 
-5. **How do I troubleshoot data label display issues in my chart?**
-   - Ensure the cell range specified is correct, check that `ShowCellRange` is set to true, and verify the sheet name used in the `LinkedSource`.
+**How do I troubleshoot data label display issues in my chart?**  
+Ensure the cell range specified is correct, check that `ShowCellRange` is set to true, and verify the sheet name used in the `LinkedSource`.
 
 ## Resources
 

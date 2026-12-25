@@ -123,16 +123,20 @@ Khám phá thêm các chức năng của Aspose.Cells bằng cách tìm hiểu t
 
 ## Phần Câu hỏi thường gặp
 
-1. **Sự khác biệt giữa câu lệnh Dispose và 'using' là gì?**
-   - `Dispose` giải phóng tài nguyên theo cách thủ công, trong khi 'using' xử lý việc loại bỏ tự động khi phạm vi kết thúc.
-2. **Tôi có thể sử dụng Aspose.Cells mà không cần giấy phép không?**
-   - Có, nhưng có giới hạn. Hãy cân nhắc việc dùng thử miễn phí hoặc giấy phép tạm thời để có quyền truy cập đầy đủ.
-3. **Quản lý tài nguyên ảnh hưởng đến hiệu suất như thế nào?**
-   - Quản lý hợp lý sẽ ngăn ngừa rò rỉ bộ nhớ, đảm bảo các ứng dụng chạy hiệu quả và trơn tru.
-4. **Những vấn đề thường gặp khi quản lý tài nguyên trong Aspose.Cells là gì?**
-   - Quên xóa các đối tượng theo cách thủ công có thể dẫn đến rò rỉ bộ nhớ; sử dụng câu lệnh 'using' sẽ giảm thiểu rủi ro này.
-5. **Tôi có thể tìm thêm ví dụ về cách sử dụng Aspose.Cells ở đâu?**
-   - Tài liệu chính thức và kho lưu trữ GitHub cung cấp nhiều mẫu mã và trường hợp sử dụng.
+**Sự khác biệt giữa câu lệnh Dispose và 'using' là gì?**  
+`Dispose` giải phóng tài nguyên theo cách thủ công, trong khi 'using' xử lý việc loại bỏ tự động khi phạm vi kết thúc.
+
+**Tôi có thể sử dụng Aspose.Cells mà không cần giấy phép không?**  
+Có, nhưng có giới hạn. Hãy cân nhắc việc dùng thử miễn phí hoặc giấy phép tạm thời để có quyền truy cập đầy đủ.
+
+**Quản lý tài nguyên ảnh hưởng đến hiệu suất như thế nào?**  
+Quản lý hợp lý sẽ ngăn ngừa rò rỉ bộ nhớ, đảm bảo các ứng dụng chạy hiệu quả và trơn tru.
+
+**Những vấn đề thường gặp khi quản lý tài nguyên trong Aspose.Cells là gì?**  
+Quên xóa các đối tượng theo cách thủ công có thể dẫn đến rò rỉ bộ nhớ; sử dụng câu lệnh 'using' sẽ giảm thiểu rủi ro này.
+
+**Tôi có thể tìm thêm ví dụ về cách sử dụng Aspose.Cells ở đâu?**  
+Tài liệu chính thức và kho lưu trữ GitHub cung cấp nhiều mẫu mã và trường hợp sử dụng.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/)

@@ -126,16 +126,21 @@ tym samouczku przyjrzeliśmy się, jak używać Aspose.Cells dla .NET do kafelko
 **Wezwanie do działania:** Spróbuj zastosować to rozwiązanie w swoim kolejnym projekcie i zobacz, jak zmieni ono Twoje raporty w programie Excel!
 
 ## Sekcja FAQ
-1. **Jakie jest główne zastosowanie kafelkowania obrazu jako tekstury?**
-   - Aby zwiększyć atrakcyjność wizualną i rozpoznawalność marki, powtarzaj wzory wewnątrz kształtów.
-2. **Czy mogę używać tekstur w dowolnym formacie obrazu?**
-   - Tak, Aspose.Cells obsługuje różne formaty, takie jak PNG, JPEG, BMP itp., ze wsparciem przezroczystości w plikach PNG.
-3. **Jak wydajnie obsługiwać duże pliki Excela?**
-   - Wykorzystaj funkcje, takie jak ustawienia optymalizacji pamięci i przetwarzanie wsadowe, aby efektywnie zarządzać wykorzystaniem zasobów.
-4. **Jakie są opcje licencjonowania Aspose.Cells?**
-   - Można skorzystać z bezpłatnej wersji próbnej, tymczasowej licencji do celów testowych lub zakupić pełną licencję do użytku produkcyjnego.
-5. **Gdzie mogę znaleźć więcej materiałów na temat Aspose.Cells?**
-   - Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/cells/net/) oraz fora społecznościowe, na których można znaleźć szczegółowe przewodniki i wsparcie.
+
+**Jakie jest główne zastosowanie kafelkowania obrazu jako tekstury?**  
+Aby zwiększyć atrakcyjność wizualną i rozpoznawalność marki, powtarzaj wzory wewnątrz kształtów.
+
+**Czy mogę używać tekstur w dowolnym formacie obrazu?**  
+Tak, Aspose.Cells obsługuje różne formaty, takie jak PNG, JPEG, BMP itp., ze wsparciem przezroczystości w plikach PNG.
+
+**Jak wydajnie obsługiwać duże pliki Excela?**  
+Wykorzystaj funkcje, takie jak ustawienia optymalizacji pamięci i przetwarzanie wsadowe, aby efektywnie zarządzać wykorzystaniem zasobów.
+
+**Jakie są opcje licencjonowania Aspose.Cells?**  
+Można skorzystać z bezpłatnej wersji próbnej, tymczasowej licencji do celów testowych lub zakupić pełną licencję do użytku produkcyjnego.
+
+**Gdzie mogę znaleźć więcej materiałów na temat Aspose.Cells?**  
+Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/cells/net/) oraz fora społecznościowe, na których można znaleźć szczegółowe przewodniki i wsparcie.
 
 ## Zasoby
 - **Dokumentacja:** [Aspose.Cells .NET Dokumentacja](https://reference.aspose.com/cells/net/)

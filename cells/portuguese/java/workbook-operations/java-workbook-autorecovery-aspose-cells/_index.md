@@ -155,16 +155,21 @@ Neste tutorial, você aprendeu a gerenciar com eficiência as configurações de
 Pronto para assumir o controle dos seus arquivos do Excel? Experimente implementar esta solução no seu próximo projeto!
 
 ## Seção de perguntas frequentes
-1. **O que é Aspose.Cells para Java?**
-   - Uma biblioteca poderosa que permite que você trabalhe com arquivos do Excel programaticamente em Java, oferecendo recursos abrangentes além da manipulação básica de arquivos.
-2. **Como lidar com arquivos grandes do Excel de forma eficiente?**
-   - Use APIs de streaming fornecidas pelo Aspose.Cells e otimize o uso de memória processando dados em blocos.
-3. **Posso personalizar o formato de saída dos arquivos Excel salvos?**
-   - Sim, você pode definir várias opções de salvamento para controlar aspectos como compactação, formatação e muito mais.
-4. **O que é uma licença temporária para o Aspose.Cells?**
-   - Uma licença gratuita que concede acesso total a todos os recursos para fins de avaliação, sem limitações durante seu período de validade.
-5. **Como integro o Aspose.Cells com outros sistemas?**
-   - Utilize a API robusta da biblioteca para conectar e automatizar tarefas entre pastas de trabalho do Excel e seus aplicativos ou bancos de dados.
+
+**O que é Aspose.Cells para Java?**  
+Uma biblioteca poderosa que permite que você trabalhe com arquivos do Excel programaticamente em Java, oferecendo recursos abrangentes além da manipulação básica de arquivos.
+
+**Como lidar com arquivos grandes do Excel de forma eficiente?**  
+Use APIs de streaming fornecidas pelo Aspose.Cells e otimize o uso de memória processando dados em blocos.
+
+**Posso personalizar o formato de saída dos arquivos Excel salvos?**  
+Sim, você pode definir várias opções de salvamento para controlar aspectos como compactação, formatação e muito mais.
+
+**O que é uma licença temporária para o Aspose.Cells?**  
+Uma licença gratuita que concede acesso total a todos os recursos para fins de avaliação, sem limitações durante seu período de validade.
+
+**Como integro o Aspose.Cells com outros sistemas?**  
+Utilize a API robusta da biblioteca para conectar e automatizar tarefas entre pastas de trabalho do Excel e seus aplicativos ou bancos de dados.
 
 ## Recursos
 - **Documentação**: Explore guias abrangentes em [Documentação do Aspose.Cells](https://reference.aspose.com/cells/java/).

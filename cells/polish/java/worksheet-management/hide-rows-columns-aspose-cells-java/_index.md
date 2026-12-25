@@ -123,16 +123,20 @@ Nauczyłeś się, jak używać Aspose.Cells z Javą, aby ukryć określone wiers
 
 ## Sekcja FAQ
 
-1. **Czy mogę ukryć wiele wierszy lub kolumn jednocześnie?**
-   - Tak, możesz przechodzić przez indeksy i wywoływać `hideRow()` Lub `hideColumn()` dla każdego.
-2. **Co dzieje się z danymi w ukrytych wierszach/kolumnach?**
-   - Dane pozostają nienaruszone, lecz stają się niewidoczne do momentu ich odkrycia.
-3. **Jak pokazać ukryty wiersz lub kolumnę?**
-   - Użyj `unHideRow(index)` I `unHideColumn(index)` odpowiednio metod.
-4. **Czy istnieją jakieś ograniczenia przy stosowaniu Aspose.Cells z dużymi plikami?**
-   - Mimo że jest to wydajne, wydajność może się różnić w zależności od zasobów systemowych i rozmiaru pliku.
-5. **Czy mogę zastosować tę metodę w aplikacji internetowej?**
-   - Oczywiście! Aspose.Cells można bezproblemowo zintegrować z aplikacjami serwerowymi opartymi na Javie.
+**Czy mogę ukryć wiele wierszy lub kolumn jednocześnie?**  
+Tak, możesz przechodzić przez indeksy i wywoływać `hideRow()` Lub `hideColumn()` dla każdego.
+
+**Co dzieje się z danymi w ukrytych wierszach/kolumnach?**  
+Dane pozostają nienaruszone, lecz stają się niewidoczne do momentu ich odkrycia.
+
+**Jak pokazać ukryty wiersz lub kolumnę?**  
+Użyj `unHideRow(index)` I `unHideColumn(index)` odpowiednio metod.
+
+**Czy istnieją jakieś ograniczenia przy stosowaniu Aspose.Cells z dużymi plikami?**  
+Mimo że jest to wydajne, wydajność może się różnić w zależności od zasobów systemowych i rozmiaru pliku.
+
+**Czy mogę zastosować tę metodę w aplikacji internetowej?**  
+Oczywiście! Aspose.Cells można bezproblemowo zintegrować z aplikacjami serwerowymi opartymi na Javie.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells dla Java](https://reference.aspose.com/cells/java/)

@@ -140,20 +140,20 @@ workbook.Save(outputDir + "outputApplyingSubtotalChangeSummaryDirection.xlsx");
 
 ## FAQ 섹션
 
-1. **.NET용 Aspose.Cells를 어떻게 설치하나요?** 
-   설정 섹션에 표시된 대로 .NET CLI 또는 패키지 관리자를 사용하세요.
+**.NET용 Aspose.Cells를 어떻게 설치하나요?**  
+설정 섹션에 표시된 대로 .NET CLI 또는 패키지 관리자를 사용하세요.
 
-2. **여러 열에 소계를 한 번에 적용할 수 있나요?**
-   예, 추가 열 인덱스를 지정합니다. `Subtotal` 메서드의 배열 매개변수.
+**여러 열에 소계를 한 번에 적용할 수 있나요?**  
+예, 추가 열 인덱스를 지정합니다. `Subtotal` 메서드의 배열 매개변수.
 
-3. **소계 계산이 틀렸다면 어떻게 해야 하나요?**
-   정확성을 위해 셀 범위와 통합 기능 설정을 다시 한번 확인하세요.
+**소계 계산이 틀렸다면 어떻게 해야 하나요?**  
+정확성을 위해 셀 범위와 통합 기능 설정을 다시 한번 확인하세요.
 
-4. **임시면허는 어떻게 받을 수 있나요?**
-   방문하다 [Aspose의 임시 라이센스 페이지](https://purchase.aspose.com/temporary-license/) 요청하려면.
+**임시면허는 어떻게 받을 수 있나요?**  
+방문하다 [Aspose의 임시 라이센스 페이지](https://purchase.aspose.com/temporary-license/) 요청하려면.
 
-5. **Aspose.Cells 기능에 대한 더 많은 예는 어디에서 볼 수 있나요?**
-   그만큼 [공식 문서 및 포럼](https://forum.aspose.com/c/cells/9) 추가적으로 탐색하기 위한 훌륭한 자료입니다.
+**Aspose.Cells 기능에 대한 더 많은 예는 어디에서 볼 수 있나요?**  
+그만큼 [공식 문서 및 포럼](https://forum.aspose.com/c/cells/9) 추가적으로 탐색하기 위한 훌륭한 자료입니다.
 
 ## 자원
 - **선적 서류 비치**: [.NET용 Aspose.Cells 문서](https://reference.aspose.com/cells/net/)

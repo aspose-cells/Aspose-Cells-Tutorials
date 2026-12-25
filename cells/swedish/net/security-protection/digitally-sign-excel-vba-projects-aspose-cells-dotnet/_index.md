@@ -159,20 +159,21 @@ Du har framgångsrikt lärt dig hur man digitalt signerar VBA-projekt i Excel-fi
 Redo att implementera den här lösningen? Gå till de officiella resurserna nedan för mer information!
 
 ## FAQ-sektion
-1. **Vad är en digital signatur i Excel VBA-projekt?**
-   - En digital signatur verifierar att en Excel-fils VBA-projekt inte har ändrats sedan den signerades, vilket säkerställer dataintegritet och äkthet.
 
-2. **Kan jag använda Aspose.Cells för att signera flera filer digitalt samtidigt?**
-   - Ja, ni kan automatisera processen med hjälp av batchskript eller integrera med era befintliga system för bulkbearbetning.
+**Vad är en digital signatur i Excel VBA-projekt?**  
+En digital signatur verifierar att en Excel-fils VBA-projekt inte har ändrats sedan den signerades, vilket säkerställer dataintegritet och äkthet.
 
-3. **Vad ska jag göra om mitt certifikatlösenord är borttappat?**
-   - Kontakta den utfärdande certifikatutfärdaren (CA) om möjligt; annars generera ett nytt certifikat och signera filerna på nytt.
+**Kan jag använda Aspose.Cells för att signera flera filer digitalt samtidigt?**  
+Ja, ni kan automatisera processen med hjälp av batchskript eller integrera med era befintliga system för bulkbearbetning.
 
-4. **Hur påverkar digital signering prestandan för Excel-filer?**
-   - Digitala signaturer har minimal påverkan på prestanda men lägger till ett viktigt säkerhetslager utan att påverka användbarheten.
+**Vad ska jag göra om mitt certifikatlösenord är borttappat?**  
+Kontakta den utfärdande certifikatutfärdaren (CA) om möjligt; annars generera ett nytt certifikat och signera filerna på nytt.
 
-5. **Finns det några begränsningar för digitalt signerade VBA-projekt?**
-   - När VBA-koden väl är signerad kan den inte ändras om den inte signeras på nytt med en ny signatur, vilket kanske inte alltid är möjligt vid frekventa uppdateringar.
+**Hur påverkar digital signering prestandan för Excel-filer?**  
+Digitala signaturer har minimal påverkan på prestanda men lägger till ett viktigt säkerhetslager utan att påverka användbarheten.
+
+**Finns det några begränsningar för digitalt signerade VBA-projekt?**  
+När VBA-koden väl är signerad kan den inte ändras om den inte signeras på nytt med en ny signatur, vilket kanske inte alltid är möjligt vid frekventa uppdateringar.
 
 ## Resurser
 - [Aspose.Cells-dokumentation](https://docs.aspose.com/cells/net/)

@@ -174,20 +174,20 @@ Bu çözümü uygulamaya hazır mısınız? Bir sonraki projenizde deneyin!
 
 ## SSS Bölümü
 
-1. **Aspose.Cells for .NET'i makineme nasıl yüklerim?**
-   - Aspose.Cells'i proje bağımlılıklarınıza eklemek için sağlanan CLI veya Paket Yöneticisi komutlarını kullanın.
+**Aspose.Cells for .NET'i makineme nasıl yüklerim?**  
+Aspose.Cells'i proje bağımlılıklarınıza eklemek için sağlanan CLI veya Paket Yöneticisi komutlarını kullanın.
 
-2. **Bu yöntemi büyük veri kümelerinde kullanabilir miyim?**
-   - Evet, ancak daha sorunsuz bir çalışma için toplu işlem ve asenkron yöntemler gibi performans iyileştirmelerini göz önünde bulundurun.
+**Bu yöntemi büyük veri kümelerinde kullanabilir miyim?**  
+Evet, ancak daha sorunsuz bir çalışma için toplu işlem ve asenkron yöntemler gibi performans iyileştirmelerini göz önünde bulundurun.
 
-3. **Nedir? `ImportTableOptions` Aspose.Cells'de ne için kullanılır?**
-   - Veri tablosundaki verilerin Excel'e nasıl aktarılacağını özelleştirmenize (örneğin alan adlarını gösterme veya belirli sütunları seçme) olanak tanır.
+**Nedir? `ImportTableOptions` Aspose.Cells'de ne için kullanılır?**  
+Veri tablosundaki verilerin Excel'e nasıl aktarılacağını özelleştirmenize (örneğin alan adlarını gösterme veya belirli sütunları seçme) olanak tanır.
 
-4. **Çalışma kitabını aşağıdaki biçimlerden farklı bir biçimde kaydetmek mümkün müdür? `.xls`?**
-   - Kesinlikle! Çalışma kitabınızı çeşitli biçimlerde kaydedebilirsiniz: `.xlsx`, `.csv`, vb. dosya uzantısını değiştirerek `Save` yöntem.
+**Çalışma kitabını aşağıdaki biçimlerden farklı bir biçimde kaydetmek mümkün müdür? `.xls`?**  
+Kesinlikle! Çalışma kitabınızı çeşitli biçimlerde kaydedebilirsiniz: `.xlsx`, `.csv`, vb. dosya uzantısını değiştirerek `Save` yöntem.
 
-5. **Çalışma kitabımı kaydetmeye çalışırken bir dizin yoksa ne yapmalıyım?**
-   - Dosyanızı kaydetmeden önce çıktı yolunun mevcut olduğundan emin olmak için Directory.Exists ve Directory.CreateDirectory yöntemlerini kullanın.
+**Çalışma kitabımı kaydetmeye çalışırken bir dizin yoksa ne yapmalıyım?**  
+Dosyanızı kaydetmeden önce çıktı yolunun mevcut olduğundan emin olmak için Directory.Exists ve Directory.CreateDirectory yöntemlerini kullanın.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/)

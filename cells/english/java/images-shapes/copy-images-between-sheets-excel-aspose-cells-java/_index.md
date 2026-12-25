@@ -181,16 +181,20 @@ To further your understanding, explore more features of Aspose.Cells or integrat
 
 ## FAQ Section
 
-1. **How do I update the scale of a copied picture?**
-   - You can adjust the `WidthScale` and `HeightScale` parameters in the `add` method to change the size proportionally.
-2. **Can I copy multiple pictures at once?**
-   - Yes, loop through the collection using `getPictures().size()` and apply the copying logic for each picture.
-3. **What if the worksheet doesn't exist?**
-   - Aspose.Cells will throw an exception; handle it by checking if the sheet exists before attempting to access it.
-4. **Is there a way to automate this process for multiple workbooks?**
-   - Implement a loop that iterates through all files in a directory, applying these steps to each file.
-5. **How can I resolve license-related errors?**
-   - Ensure your license file path is correct and that you've initialized it before creating any Workbook objects.
+**How do I update the scale of a copied picture?**  
+You can adjust the `WidthScale` and `HeightScale` parameters in the `add` method to change the size proportionally.
+
+**Can I copy multiple pictures at once?**  
+Yes, loop through the collection using `getPictures().size()` and apply the copying logic for each picture.
+
+**What if the worksheet doesn't exist?**  
+Aspose.Cells will throw an exception; handle it by checking if the sheet exists before attempting to access it.
+
+**Is there a way to automate this process for multiple workbooks?**  
+Implement a loop that iterates through all files in a directory, applying these steps to each file.
+
+**How can I resolve license-related errors?**  
+Ensure your license file path is correct and that you've initialized it before creating any Workbook objects.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/cells/java/)

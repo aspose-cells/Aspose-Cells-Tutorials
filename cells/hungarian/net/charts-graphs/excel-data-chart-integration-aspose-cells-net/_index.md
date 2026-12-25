@@ -178,20 +178,20 @@ Fontold meg a további felfedezést a fejlettebb funkciók megismerésével vagy
 
 ## GYIK szekció
 
-1. **Hogyan telepíthetem az Aspose.Cells for .NET-et?**
-   - Használja a .NET CLI-t vagy a csomagkezelőt a beállítási részben látható módon.
-   
-2. **Használhatom az Aspose.Cells ingyenes próbaverzióját?**
-   - Igen, töltse le és fedezze fel a funkcióit korlátozások nélkül.
+**Hogyan telepíthetem az Aspose.Cells for .NET-et?**  
+Használja a .NET CLI-t vagy a csomagkezelőt a beállítási részben látható módon.
 
-3. **Milyen típusú diagramokat hozhatok létre az Aspose.Cells segítségével?**
-   - Az oszlopdiagramok mellett vonal-, kör-, szórt- és egyéb diagramokat is létrehozhat a ChartType felsorolás segítségével.
-   
-4. **Hogyan kezelhetek nagy adathalmazokat hatékonyan Excelben az Aspose.Cells használatával?**
-   - Optimalizálás csak a módosított cellák frissítésével és kötegelt műveletek használatával.
+**Használhatom az Aspose.Cells ingyenes próbaverzióját?**  
+Igen, töltse le és fedezze fel a funkcióit korlátozások nélkül.
 
-5. **Mi van, ha hibákba ütközöm a munkafüzet mentése közben?**
-   - Győződjön meg arról, hogy a fájl elérési útja helyes, és hogy rendelkezik írási jogosultsággal a megadott könyvtárhoz.
+**Milyen típusú diagramokat hozhatok létre az Aspose.Cells segítségével?**  
+Az oszlopdiagramok mellett vonal-, kör-, szórt- és egyéb diagramokat is létrehozhat a ChartType felsorolás segítségével.
+
+**Hogyan kezelhetek nagy adathalmazokat hatékonyan Excelben az Aspose.Cells használatával?**  
+Optimalizálás csak a módosított cellák frissítésével és kötegelt műveletek használatával.
+
+**Mi van, ha hibákba ütközöm a munkafüzet mentése közben?**  
+Győződjön meg arról, hogy a fájl elérési útja helyes, és hogy rendelkezik írási jogosultsággal a megadott könyvtárhoz.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/net/)

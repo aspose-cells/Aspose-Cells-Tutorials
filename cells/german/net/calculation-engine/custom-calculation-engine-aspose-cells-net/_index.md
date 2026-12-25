@@ -152,20 +152,20 @@ Sind Sie bereit, Ihre Excel-Integrationsfähigkeiten auf die nächste Stufe zu h
 
 ## FAQ-Bereich
 
-1. **Kann ich mehrere benutzerdefinierte Berechnungsmodule gleichzeitig anwenden?**
-   - Nein, eine Arbeitsmappe kann pro Berechnungssitzung nur eine benutzerdefinierte Engine verwenden. Sie können jedoch bei Bedarf zwischen verschiedenen Engines wechseln.
+**Kann ich mehrere benutzerdefinierte Berechnungsmodule gleichzeitig anwenden?**  
+Nein, eine Arbeitsmappe kann pro Berechnungssitzung nur eine benutzerdefinierte Engine verwenden. Sie können jedoch bei Bedarf zwischen verschiedenen Engines wechseln.
 
-2. **Welche Auswirkungen hat die Verwendung einer benutzerdefinierten Berechnungs-Engine auf die Leistung?**
-   - Benutzerdefinierte Logik kann die Leistung beeinträchtigen, wenn sie nicht richtig optimiert ist. Stellen Sie effiziente Berechnungen sicher und testen Sie mit großen Datensätzen, um potenzielle Engpässe zu identifizieren.
+**Welche Auswirkungen hat die Verwendung einer benutzerdefinierten Berechnungs-Engine auf die Leistung?**  
+Benutzerdefinierte Logik kann die Leistung beeinträchtigen, wenn sie nicht richtig optimiert ist. Stellen Sie effiziente Berechnungen sicher und testen Sie mit großen Datensätzen, um potenzielle Engpässe zu identifizieren.
 
-3. **Wie debugge ich Probleme in meiner benutzerdefinierten Berechnungs-Engine?**
-   - Verwenden Sie die Protokollierung in Ihrem `Calculate` Methode zum Verfolgen von Datenwerten und Logikflüssen, die Ihnen dabei hilft, Fehler zu identifizieren.
+**Wie debugge ich Probleme in meiner benutzerdefinierten Berechnungs-Engine?**  
+Verwenden Sie die Protokollierung in Ihrem `Calculate` Methode zum Verfolgen von Datenwerten und Logikflüssen, die Ihnen dabei hilft, Fehler zu identifizieren.
 
-4. **Ist es möglich, neben SUM noch andere Excel-Funktionen zu erweitern?**
-   - Ja, Sie können die `Calculate` Methode für jeden Funktionsnamen, indem Sie `data.FunctionName` gegen die gewünschte Formel.
+**Ist es möglich, neben SUM noch andere Excel-Funktionen zu erweitern?**  
+Ja, Sie können die `Calculate` Methode für jeden Funktionsnamen, indem Sie `data.FunctionName` gegen die gewünschte Formel.
 
-5. **Wo finde ich weitere Beispiele für benutzerdefinierte Engines?**
-   - Die Dokumentation und Foren von Aspose.Cells sind großartige Ressourcen, um zusätzliche Anwendungsfälle und Community-Lösungen zu erkunden.
+**Wo finde ich weitere Beispiele für benutzerdefinierte Engines?**  
+Die Dokumentation und Foren von Aspose.Cells sind großartige Ressourcen, um zusätzliche Anwendungsfälle und Community-Lösungen zu erkunden.
 
 ## Ressourcen
 - [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/)

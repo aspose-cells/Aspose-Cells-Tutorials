@@ -112,16 +112,21 @@ Seguendo questo tutorial, hai imparato a creare e configurare cartelle di lavoro
 **Prova ad implementare queste tecniche** nei tuoi progetti oggi stesso e sfrutta appieno il potenziale della gestione di grandi set di dati con facilità!
 
 ## Sezione FAQ
-1. **Come faccio a gestire le impostazioni di memoria per più fogli di lavoro?**
-   - Fare domanda a `MEMORY_PREFERENCE` individualmente alla raccolta di celle di ogni foglio di lavoro, come mostrato sopra.
-2. **Qual è la procedura migliore per gestire fogli di calcolo di grandi dimensioni?**
-   - Utilizzare le API di streaming e impostare la preferenza di memoria della cartella di lavoro per ottimizzare l'utilizzo delle risorse.
-3. **Posso passare dinamicamente da un'impostazione di memoria all'altra?**
-   - Sì, regola il `MemorySetting` in base alle attuali esigenze di elaborazione dati della tua applicazione.
-4. **Cosa succede se la mia applicazione riscontra ancora problemi di prestazioni?**
-   - Rivedi l'allocazione delle risorse, semplifica le operazioni sui dati e valuta l'aggiornamento dell'hardware per ottenere prestazioni migliori.
-5. **Dove posso trovare una documentazione più dettagliata sulle funzionalità di Aspose.Cells?**
-   - Visita [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/java/) per guide complete e riferimenti API.
+
+**Come faccio a gestire le impostazioni di memoria per più fogli di lavoro?**  
+Fare domanda a `MEMORY_PREFERENCE` individualmente alla raccolta di celle di ogni foglio di lavoro, come mostrato sopra.
+
+**Qual è la procedura migliore per gestire fogli di calcolo di grandi dimensioni?**  
+Utilizzare le API di streaming e impostare la preferenza di memoria della cartella di lavoro per ottimizzare l'utilizzo delle risorse.
+
+**Posso passare dinamicamente da un'impostazione di memoria all'altra?**  
+Sì, regola il `MemorySetting` in base alle attuali esigenze di elaborazione dati della tua applicazione.
+
+**Cosa succede se la mia applicazione riscontra ancora problemi di prestazioni?**  
+Rivedi l'allocazione delle risorse, semplifica le operazioni sui dati e valuta l'aggiornamento dell'hardware per ottenere prestazioni migliori.
+
+**Dove posso trovare una documentazione più dettagliata sulle funzionalità di Aspose.Cells?**  
+Visita [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/java/) per guide complete e riferimenti API.
 
 ## Risorse
 - **Documentazione:** [Guida completa](https://reference.aspose.com/cells/java/)

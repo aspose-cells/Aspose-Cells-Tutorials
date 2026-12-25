@@ -160,20 +160,20 @@ Most már elsajátítottad az elnevezett tartományok létrehozását és haszn�
 
 ## GYIK szekció
 
-1. **Hogyan frissíthetek egy elnevezett tartományt?**
-   - Hozzáférés a `Name` objektum használatával `getNames().get(index)` és módosítsa annak `RefersTo` ingatlan.
-   
-2. **Átfoghatnak-e elnevezett tartományok több cellát?**
-   - Igen, beállíthatja `RefersTo` egy cellatartományba, mint például `"=Sheet1!$A$3:$B$10"`.
+**Hogyan frissíthetek egy elnevezett tartományt?**  
+Hozzáférés a `Name` objektum használatával `getNames().get(index)` és módosítsa annak `RefersTo` ingatlan.
 
-3. **Mi van, ha a képletem nem frissül automatikusan?**
-   - Mindenképpen hívd fel `book.calculateFormula()` értékek vagy képletek beállítása után.
+**Átfoghatnak-e elnevezett tartományok több cellát?**  
+Igen, beállíthatja `RefersTo` egy cellatartományba, mint például `"=Sheet1!$A$3:$B$10"`.
 
-4. **Hogyan távolíthatok el egy elnevezett tartományt?**
-   - Használat `worksheets.getNames().remove(index)` ahol `index` a megnevezett tartomány pozíciója a gyűjteményben.
+**Mi van, ha a képletem nem frissül automatikusan?**  
+Mindenképpen hívd fel `book.calculateFormula()` értékek vagy képletek beállítása után.
 
-5. **Van-e korlátozás a névvel ellátott tartományok számára?**
-   - Bár technikailag korlátozottak, a gyakorlati korlátok a munkafüzet összetettségétől és méretétől függenek.
+**Hogyan távolíthatok el egy elnevezett tartományt?**  
+Használat `worksheets.getNames().remove(index)` ahol `index` a megnevezett tartomány pozíciója a gyűjteményben.
+
+**Van-e korlátozás a névvel ellátott tartományok számára?**  
+Bár technikailag korlátozottak, a gyakorlati korlátok a munkafüzet összetettségétől és méretétől függenek.
 
 ## Erőforrás
 

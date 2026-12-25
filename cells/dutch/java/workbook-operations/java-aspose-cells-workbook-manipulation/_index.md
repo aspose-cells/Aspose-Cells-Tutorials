@@ -163,16 +163,21 @@ Je beheerst nu de essentiële functies van Aspose.Cells voor Java, van het initi
 Klaar om er dieper in te duiken? Probeer deze functies eens in je volgende project!
 
 ## FAQ-sectie
-1. **Wat is Aspose.Cells voor Java?**
-   - Een bibliotheek die uitgebreide mogelijkheden biedt voor het werken met Excel-bestanden in Java-toepassingen.
-2. **Hoe installeer ik Aspose.Cells met Maven?**
-   - Voeg het hierboven verstrekte afhankelijkheidsfragment toe aan uw `pom.xml`.
-3. **Kan ik Aspose.Cells gratis gebruiken?**
-   - U kunt beginnen met een gratis proefperiode en een tijdelijke licentie aanschaffen voor uitgebreide evaluatie.
-4. **Welke bestandsformaten worden ondersteund door Aspose.Cells?**
-   - Het ondersteunt een breed scala aan Excel-indelingen, waaronder `.xls`, `.xlsx`, en meer.
-5. **Hoe kan ik rijen in Aspose.Cells degroeperen?**
-   - Gebruik de `ungroupRows(int firstRow, int totalRows)` methode op uw `Cells` voorwerp.
+
+**Wat is Aspose.Cells voor Java?**  
+Een bibliotheek die uitgebreide mogelijkheden biedt voor het werken met Excel-bestanden in Java-toepassingen.
+
+**Hoe installeer ik Aspose.Cells met Maven?**  
+Voeg het hierboven verstrekte afhankelijkheidsfragment toe aan uw `pom.xml`.
+
+**Kan ik Aspose.Cells gratis gebruiken?**  
+U kunt beginnen met een gratis proefperiode en een tijdelijke licentie aanschaffen voor uitgebreide evaluatie.
+
+**Welke bestandsformaten worden ondersteund door Aspose.Cells?**  
+Het ondersteunt een breed scala aan Excel-indelingen, waaronder `.xls`, `.xlsx`, en meer.
+
+**Hoe kan ik rijen in Aspose.Cells degroeperen?**  
+Gebruik de `ungroupRows(int firstRow, int totalRows)` methode op uw `Cells` voorwerp.
 
 ## Bronnen
 - [Aspose.Cells-documentatie](https://reference.aspose.com/cells/java/)

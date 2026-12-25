@@ -166,16 +166,20 @@ A következő lépések magukban foglalhatják a speciális funkciók, például
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells?**
-   - Egy .NET könyvtár Excel fájlok kezeléséhez Microsoft Office telepítése nélkül.
-2. **Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells-ben?**
-   - Használja ki a könyvtárban elérhető streamelési és adattömb-feldolgozási funkciókat.
-3. **Szerkeszthetek meglévő Excel munkafüzeteket az Aspose.Cells segítségével?**
-   - Igen, programozottan betöltheti és módosíthatja egy meglévő munkafüzet bármely részét.
-4. **Van támogatás a különböző Excel fájlformátumokhoz?**
-   - Teljesen! Az Aspose.Cells számos formátumot támogat, beleértve a következőket: `.xls`, `.xlsx`, és még sok más.
-5. **Hol találok részletes dokumentációt az Aspose.Cells-ről?**
-   - Részletes API-referenciák és útmutatók állnak rendelkezésre [itt](https://reference.aspose.com/cells/net/).
+**Mi az Aspose.Cells?**  
+Egy .NET könyvtár Excel fájlok kezeléséhez Microsoft Office telepítése nélkül.
+
+**Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells-ben?**  
+Használja ki a könyvtárban elérhető streamelési és adattömb-feldolgozási funkciókat.
+
+**Szerkeszthetek meglévő Excel munkafüzeteket az Aspose.Cells segítségével?**  
+Igen, programozottan betöltheti és módosíthatja egy meglévő munkafüzet bármely részét.
+
+**Van támogatás a különböző Excel fájlformátumokhoz?**  
+Teljesen! Az Aspose.Cells számos formátumot támogat, beleértve a következőket: `.xls`, `.xlsx`, és még sok más.
+
+**Hol találok részletes dokumentációt az Aspose.Cells-ről?**  
+Részletes API-referenciák és útmutatók állnak rendelkezésre [itt](https://reference.aspose.com/cells/net/).
 
 ## Erőforrás
 - **Dokumentáció**Részletes információkért látogasson el a következő oldalra: [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/).

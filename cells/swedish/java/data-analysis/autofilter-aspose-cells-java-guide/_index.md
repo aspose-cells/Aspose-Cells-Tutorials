@@ -168,20 +168,20 @@ Genom att följa den här guiden har du lärt dig hur du utnyttjar kraften hos a
 
 ## FAQ-sektion
 
-1. **Vad är det primära användningsfallet för autofilter i Aspose.Cells?**  
-   Autofilter hjälper till att hantera stora Excel-datamängder genom att dynamiskt dölja irrelevanta rader baserat på angivna kriterier.
+**Vad är det primära användningsfallet för autofilter i Aspose.Cells?**  
+Autofilter hjälper till att hantera stora Excel-datamängder genom att dynamiskt dölja irrelevanta rader baserat på angivna kriterier.
 
-2. **Hur hanterar jag fel när jag använder filter?**  
-   Säkerställ att korrekta kolumnindex används och att datatyper matchar filterkriterier för att undvika körtidsundantag.
+**Hur hanterar jag fel när jag använder filter?**  
+Säkerställ att korrekta kolumnindex används och att datatyper matchar filterkriterier för att undvika körtidsundantag.
 
-3. **Kan autofilter tillämpas på flera kolumner samtidigt?**  
-   Ja, du kan ställa in komplexa filter som sträcker sig över flera kolumner med hjälp av `addFilter` metod med lämpliga parametrar.
+**Kan autofilter tillämpas på flera kolumner samtidigt?**  
+Ja, du kan ställa in komplexa filter som sträcker sig över flera kolumner med hjälp av `addFilter` metod med lämpliga parametrar.
 
-4. **Vad händer om jag behöver tillämpa anpassad filterlogik?**  
-   Aspose.Cells möjliggör anpassade filtreringsvillkor genom avancerade API:er och skriptgränssnitt.
+**Vad händer om jag behöver tillämpa anpassad filterlogik?**  
+Aspose.Cells möjliggör anpassade filtreringsvillkor genom avancerade API:er och skriptgränssnitt.
 
-5. **Hur säkerställer jag optimal prestanda när jag arbetar med stora Excel-filer?**  
-   Använd batchbearbetning, minimera minnesanvändningen genom att stänga objekt snabbt och uppdatera filter selektivt endast vid behov.
+**Hur säkerställer jag optimal prestanda när jag arbetar med stora Excel-filer?**  
+Använd batchbearbetning, minimera minnesanvändningen genom att stänga objekt snabbt och uppdatera filter selektivt endast vid behov.
 
 ## Resurser
 

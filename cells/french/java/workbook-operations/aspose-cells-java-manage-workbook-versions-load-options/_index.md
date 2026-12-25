@@ -146,16 +146,21 @@ Dans ce tutoriel, nous avons exploré la gestion des versions de classeurs et l'
 Les prochaines étapes incluent l'expérimentation de différentes configurations ou l'intégration de ces fonctionnalités dans des projets plus vastes. Explorez [Documentation Aspose](https://reference.aspose.com/cells/java/) pour des fonctionnalités plus avancées.
 
 ## Section FAQ
-1. **Comment vérifier si ma licence Aspose.Cells est valide ?**
-   - Assurez-vous que le chemin de votre fichier de licence est correctement défini et appelez `license.setLicense()` pour valider.
-2. **Puis-je charger plusieurs classeurs avec différents filtres simultanément ?**
-   - Oui, configurer séparément `LoadOptions` instances pour chaque classeur selon les besoins.
-3. **Que dois-je faire si le classeur ne parvient pas à être enregistré ?**
-   - Vérifiez les autorisations des fichiers dans votre répertoire de sortie et assurez-vous qu'il y a suffisamment d'espace disque.
-4. **Comment puis-je exclure d'autres éléments comme des commentaires ou des feuilles de calcul lors du chargement ?**
-   - Utilisez des filtres supplémentaires comme `LoadDataFilterOptions.COMMENTS` dans `LoadFilter`.
-5. **Quels sont les avantages de l’utilisation d’Aspose.Cells pour la gestion des versions ?**
-   - Il simplifie le suivi et garantit la compatibilité entre différents environnements.
+
+**Comment vérifier si ma licence Aspose.Cells est valide ?**  
+Assurez-vous que le chemin de votre fichier de licence est correctement défini et appelez `license.setLicense()` pour valider.
+
+**Puis-je charger plusieurs classeurs avec différents filtres simultanément ?**  
+Oui, configurer séparément `LoadOptions` instances pour chaque classeur selon les besoins.
+
+**Que dois-je faire si le classeur ne parvient pas à être enregistré ?**  
+Vérifiez les autorisations des fichiers dans votre répertoire de sortie et assurez-vous qu'il y a suffisamment d'espace disque.
+
+**Comment puis-je exclure d'autres éléments comme des commentaires ou des feuilles de calcul lors du chargement ?**  
+Utilisez des filtres supplémentaires comme `LoadDataFilterOptions.COMMENTS` dans `LoadFilter`.
+
+**Quels sont les avantages de l’utilisation d’Aspose.Cells pour la gestion des versions ?**  
+Il simplifie le suivi et garantit la compatibilité entre différents environnements.
 
 ## Ressources
 - [Documentation des cellules Aspose](https://reference.aspose.com/cells/java/)

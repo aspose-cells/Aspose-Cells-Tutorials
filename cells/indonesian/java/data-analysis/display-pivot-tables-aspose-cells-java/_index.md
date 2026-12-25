@@ -155,20 +155,20 @@ Jelajahi fitur Aspose.Cells yang lebih canggih dengan menyelami fitur-fiturnya y
 
 ## GYIK szekció
 
-1. **Bagaimana cara menginstal Aspose.Cells untuk Java?**
-   - Gunakan Maven atau Gradle untuk menambahkan dependensi dan pastikan lingkungan Anda disiapkan dengan benar.
+**Bagaimana cara menginstal Aspose.Cells untuk Java?**  
+Gunakan Maven atau Gradle untuk menambahkan dependensi dan pastikan lingkungan Anda disiapkan dengan benar.
 
-2. **Használhatom az Aspose.Cells-t licenc nélkül?**
-   - Ya, tetapi ada batasannya. Pertimbangkan untuk mengajukan lisensi sementara untuk akses penuh.
+**Használhatom az Aspose.Cells-t licenc nélkül?**  
+Ya, tetapi ada batasannya. Pertimbangkan untuk mengajukan lisensi sementara untuk akses penuh.
 
-3. **Dalam bentuk apa tabel pivot dapat ditampilkan menggunakan Aspose.Cells Java?**
-   - Bentuk Kompak, Garis Besar, dan Tabular didukung.
+**Dalam bentuk apa tabel pivot dapat ditampilkan menggunakan Aspose.Cells Java?**  
+Bentuk Kompak, Garis Besar, dan Tabular didukung.
 
-4. **Bagaimana cara memecahkan masalah umum dengan Aspose.Cells?**
-   - Ellenőrizze a [támogató fórum](https://forum.aspose.com/c/cells/9) untuk solusi masalah umum.
+**Bagaimana cara memecahkan masalah umum dengan Aspose.Cells?**  
+Ellenőrizze a [támogató fórum](https://forum.aspose.com/c/cells/9) untuk solusi masalah umum.
 
-5. **Apakah Aspose.Cells Java cocok untuk kumpulan data besar?**
-   - Ya, tetapi pastikan sistem Anda memiliki sumber daya yang cukup dan ikuti praktik terbaik untuk kinerja optimal.
+**Apakah Aspose.Cells Java cocok untuk kumpulan data besar?**  
+Ya, tetapi pastikan sistem Anda memiliki sumber daya yang cukup dan ikuti praktik terbaik untuk kinerja optimal.
 
 ## Erőforrás
 - **Dokumentáció:** [Dokumentasi Aspose.Cells untuk Java](https://reference.aspose.com/cells/java/)

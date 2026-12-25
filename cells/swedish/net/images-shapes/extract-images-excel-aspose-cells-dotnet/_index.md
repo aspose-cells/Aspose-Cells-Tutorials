@@ -110,16 +110,21 @@ Nästa steg? Utforska ytterligare funktioner i Aspose.Cells, som att manipulera 
 **Uppmaning till handling:** Implementera den här lösningen i dina projekt idag!
 
 ## FAQ-sektion
-1. **Hur extraherar jag bilder från flera kalkylblad samtidigt?**
-   - Iterera igenom varje kalkylblad med hjälp av en loop och tillämpa extraheringslogiken på alla hittade bilder.
-2. **Kan jag extrahera andra bilder än JPEG-filer?**
-   - Ja, ändra `ImageType` i `ImageOrPrintOptions` till format som PNG eller BMP.
-3. **Vad händer om min Excel-fil inte innehåller några bilder?**
-   - Se till att arbetsbladet har inbäddade bilder; annars hanteras fall där inga bilder finns.
-4. **Hur konfigurerar jag Aspose.Cells i Linux?**
-   - Följ liknande installationssteg med .NET Core och säkerställ kompatibilitet med din Linuxdistribution.
-5. **Vad är skillnaden mellan en tillfällig licens och en köpt?**
-   - En tillfällig licens tillåter testning under en begränsad tid, medan en köpt licens ger fullständig åtkomst.
+
+**Hur extraherar jag bilder från flera kalkylblad samtidigt?**  
+Iterera igenom varje kalkylblad med hjälp av en loop och tillämpa extraheringslogiken på alla hittade bilder.
+
+**Kan jag extrahera andra bilder än JPEG-filer?**  
+Ja, ändra `ImageType` i `ImageOrPrintOptions` till format som PNG eller BMP.
+
+**Vad händer om min Excel-fil inte innehåller några bilder?**  
+Se till att arbetsbladet har inbäddade bilder; annars hanteras fall där inga bilder finns.
+
+**Hur konfigurerar jag Aspose.Cells i Linux?**  
+Följ liknande installationssteg med .NET Core och säkerställ kompatibilitet med din Linuxdistribution.
+
+**Vad är skillnaden mellan en tillfällig licens och en köpt?**  
+En tillfällig licens tillåter testning under en begränsad tid, medan en köpt licens ger fullständig åtkomst.
 
 ## Resurser
 - [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/)

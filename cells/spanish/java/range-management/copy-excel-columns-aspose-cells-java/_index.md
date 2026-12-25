@@ -144,20 +144,20 @@ Este tutorial le ha guiado a través de la automatización de la copia de column
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo manejo los errores al copiar columnas?**
-   - Asegúrese de que haya un manejo adecuado de excepciones en su código para problemas como archivos no encontrados o índices de columnas no válidos.
+**¿Cómo manejo los errores al copiar columnas?**  
+Asegúrese de que haya un manejo adecuado de excepciones en su código para problemas como archivos no encontrados o índices de columnas no válidos.
 
-2. **¿Puedo copiar varias columnas a la vez?**
-   - Sí, itere sobre los índices de columna requeridos y utilice el `copyColumn` método para cada uno.
+**¿Puedo copiar varias columnas a la vez?**  
+Sí, itere sobre los índices de columna requeridos y utilice el `copyColumn` método para cada uno.
 
-3. **¿Cuáles son los requisitos del sistema para ejecutar Aspose.Cells?**
-   - Se necesita un entorno Java compatible (JDK 8+) y suficiente memoria para manejar sus libros de Excel.
+**¿Cuáles son los requisitos del sistema para ejecutar Aspose.Cells?**  
+Se necesita un entorno Java compatible (JDK 8+) y suficiente memoria para manejar sus libros de Excel.
 
-4. **¿Existe un límite en la cantidad de columnas que puedo copiar?**
-   - No, pero el rendimiento puede variar según el tamaño del libro de trabajo y los recursos del sistema.
+**¿Existe un límite en la cantidad de columnas que puedo copiar?**  
+No, pero el rendimiento puede variar según el tamaño del libro de trabajo y los recursos del sistema.
 
-5. **¿Puede Aspose.Cells integrarse con otras bibliotecas de procesamiento de datos en Java?**
-   - Sí, es compatible con varios marcos de Java para manipulación y análisis de datos.
+**¿Puede Aspose.Cells integrarse con otras bibliotecas de procesamiento de datos en Java?**  
+Sí, es compatible con varios marcos de Java para manipulación y análisis de datos.
 
 ## Recursos
 

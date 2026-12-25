@@ -143,20 +143,20 @@ Sie sollten nun ein solides Verständnis für den Datenexport aus Excel mit Aspo
 
 ## FAQ-Bereich
 
-1. **Was sind die Systemanforderungen für die Verwendung von Aspose.Cells .NET?**
-   - Eine Windows-Umgebung mit installiertem .NET Framework oder .NET Core.
-   
-2. **Kann ich Aspose.Cells verwenden, um große Excel-Dateien effizient zu verarbeiten?**
-   - Ja, es ist für die Verwaltung umfangreicher Datensätze bei optimierter Speichernutzung konzipiert.
+**Was sind die Systemanforderungen für die Verwendung von Aspose.Cells .NET?**  
+Eine Windows-Umgebung mit installiertem .NET Framework oder .NET Core.
 
-3. **Gibt es Unterstützung für das Lesen und Schreiben von Excel-Formeln mit Aspose.Cells?**
-   - Absolut! Aspose.Cells unterstützt eine breite Palette von Excel-Funktionen, einschließlich Formelberechnungen.
+**Kann ich Aspose.Cells verwenden, um große Excel-Dateien effizient zu verarbeiten?**  
+Ja, es ist für die Verwaltung umfangreicher Datensätze bei optimierter Speichernutzung konzipiert.
 
-4. **Wie gehe ich beim Exportieren von Datentabellen mit ausgeblendeten Zeilen/Spalten um?**
-   - Verwenden Sie die `PlotVisibleColumns` Option, sie von Ihrem Export auszuschließen.
+**Gibt es Unterstützung für das Lesen und Schreiben von Excel-Formeln mit Aspose.Cells?**  
+Absolut! Aspose.Cells unterstützt eine breite Palette von Excel-Funktionen, einschließlich Formelberechnungen.
 
-5. **Welche Lizenztypen sind für Aspose.Cells .NET verfügbar?**
-   - Sie können zwischen einer temporären Lizenz oder einer kostenlosen Testversion wählen oder eine Volllizenz für die kommerzielle Nutzung erwerben.
+**Wie gehe ich beim Exportieren von Datentabellen mit ausgeblendeten Zeilen/Spalten um?**  
+Verwenden Sie die `PlotVisibleColumns` Option, sie von Ihrem Export auszuschließen.
+
+**Welche Lizenztypen sind für Aspose.Cells .NET verfügbar?**  
+Sie können zwischen einer temporären Lizenz oder einer kostenlosen Testversion wählen oder eine Volllizenz für die kommerzielle Nutzung erwerben.
 
 ## Ressourcen
 

@@ -127,16 +127,21 @@ workbook.Save(Path.Combine(outputDirectory, "book1.out.xls"), SaveFormat.Excel97
 **後續步驟**：嘗試圖表建立或資料透視表等附加功能，以進一步增強您的 Excel 自動化解決方案。
 
 ## 常見問題部分
-1. **如何使用 Aspose.Cells 處理大型資料集？**
-   - 使用串流 API，並透過盡可能分塊載入資料來優化記憶體使用量。
-2. **我可以廣泛地自訂單元格格式嗎？**
-   - 是的，Aspose.Cells 提供了一套全面的樣式選項來自訂您的 Excel 表。
-3. **Aspose.Cells 是否需要安裝 Microsoft Office？**
-   - 不，Aspose.Cells 是獨立的，不需要在機器上安裝 Microsoft Office。
-4. **我如何提供回饋或報告錯誤？**
-   - 訪問 [Aspose 支援論壇](https://forum.aspose.com/c/cells/9) 尋求協助和功能請求。
-5. **儲存 Excel 檔案時有哪些常見的陷阱？**
-   - 確保檔案路徑有效，並處理儲存作業期間與磁碟空間或權限相關的異常。
+
+**如何使用 Aspose.Cells 處理大型資料集？**  
+使用串流 API，並透過盡可能分塊載入資料來優化記憶體使用量。
+
+**我可以廣泛地自訂單元格格式嗎？**  
+是的，Aspose.Cells 提供了一套全面的樣式選項來自訂您的 Excel 表。
+
+**Aspose.Cells 是否需要安裝 Microsoft Office？**  
+不，Aspose.Cells 是獨立的，不需要在機器上安裝 Microsoft Office。
+
+**我如何提供回饋或報告錯誤？**  
+訪問 [Aspose 支援論壇](https://forum.aspose.com/c/cells/9) 尋求協助和功能請求。
+
+**儲存 Excel 檔案時有哪些常見的陷阱？**  
+確保檔案路徑有效，並處理儲存作業期間與磁碟空間或權限相關的異常。
 
 ## 資源
 - **文件**： [Aspose.Cells .NET文檔](https://reference.aspose.com/cells/net/)

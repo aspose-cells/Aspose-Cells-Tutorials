@@ -144,20 +144,20 @@ I prossimi passi potrebbero includere l'esplorazione di altri tipi di avviso o l
 
 ## Sezione FAQ
 
-1. **Che cos'è un avviso di sostituzione del font?**
-   - Ti avvisa quando un font specificato non è disponibile durante la conversione e al suo posto viene utilizzato un sostituto.
+**Che cos'è un avviso di sostituzione del font?**  
+Ti avvisa quando un font specificato non è disponibile durante la conversione e al suo posto viene utilizzato un sostituto.
 
-2. **Come posso applicare una licenza temporanea per Aspose.Cells?**
-   - Ottieni la tua licenza temporanea da [Licenza temporanea Aspose](https://purchase.aspose.com/temporary-license/) e includilo nella configurazione del tuo progetto.
+**Come posso applicare una licenza temporanea per Aspose.Cells?**  
+Ottieni la tua licenza temporanea da [Licenza temporanea Aspose](https://purchase.aspose.com/temporary-license/) e includilo nella configurazione del tuo progetto.
 
-3. **Posso utilizzare questa funzionalità con altri formati di file oltre al PDF?**
-   - Sì, callback simili possono essere utilizzati per diversi formati di output supportati da Aspose.Cells.
+**Posso utilizzare questa funzionalità con altri formati di file oltre al PDF?**  
+Sì, callback simili possono essere utilizzati per diversi formati di output supportati da Aspose.Cells.
 
-4. **Cosa devo fare se durante la conversione non vengono visualizzati avvisi?**
-   - Assicurare che il `WarningCallback` sia impostato correttamente nelle opzioni di salvataggio e verifica che siano effettivamente in corso sostituzioni di font.
+**Cosa devo fare se durante la conversione non vengono visualizzati avvisi?**  
+Assicurare che il `WarningCallback` sia impostato correttamente nelle opzioni di salvataggio e verifica che siano effettivamente in corso sostituzioni di font.
 
-5. **Dove posso trovare altri esempi di utilizzo di Aspose.Cells per Java?**
-   - Guardare [Documentazione di Aspose](https://reference.aspose.com/cells/java/) per guide complete ed esempi di codice.
+**Dove posso trovare altri esempi di utilizzo di Aspose.Cells per Java?**  
+Guardare [Documentazione di Aspose](https://reference.aspose.com/cells/java/) per guide complete ed esempi di codice.
 
 ## Risorse
 

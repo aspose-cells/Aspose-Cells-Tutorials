@@ -157,16 +157,21 @@ Bu eğitimde, Excel dosyalarında koşullu biçimlendirme kurallarını dinamik 
 Sonraki adımlar arasında farklı koşul tiplerini denemek ve Aspose.Cells kütüphanesinin sunduğu diğer özellikleri keşfetmek yer alıyor.
 
 ## SSS Bölümü
-1. **Java için Aspose.Cells nedir?** 
-   Excel dosyalarını Java'da programlı olarak yönetmek için güçlü bir kütüphane.
-2. **Birden fazla koşullu biçimlendirme kuralı uygulayabilir miyim?**
-   Evet, ihtiyacınız olduğu kadar çok kural ekleyebilirsiniz `ConditionalFormattingCollection`.
-3. **Aspose.Cells ile büyük veri kümelerini nasıl işlerim?**
-   Uygulanan koşulların sayısını sınırlayarak ve bellek kullanımını etkin bir şekilde yöneterek optimize edin.
-4. **Java için Aspose.Cells'i kullanmanın bir maliyeti var mı?**
-   Ücretsiz deneme imkânı sunmasına rağmen, uzun süreli kullanım için lisans satın alınması gerekiyor.
-5. **Aspose.Cells for Java hakkında daha fazla kaynağı nerede bulabilirim?**
-   Ziyaret edin [resmi belgeler](https://reference.aspose.com/cells/java/) ve destek forumu.
+
+**Java için Aspose.Cells nedir?**  
+Excel dosyalarını Java'da programlı olarak yönetmek için güçlü bir kütüphane.
+
+**Birden fazla koşullu biçimlendirme kuralı uygulayabilir miyim?**  
+Evet, ihtiyacınız olduğu kadar çok kural ekleyebilirsiniz `ConditionalFormattingCollection`.
+
+**Aspose.Cells ile büyük veri kümelerini nasıl işlerim?**  
+Uygulanan koşulların sayısını sınırlayarak ve bellek kullanımını etkin bir şekilde yöneterek optimize edin.
+
+**Java için Aspose.Cells'i kullanmanın bir maliyeti var mı?**  
+Ücretsiz deneme imkânı sunmasına rağmen, uzun süreli kullanım için lisans satın alınması gerekiyor.
+
+**Aspose.Cells for Java hakkında daha fazla kaynağı nerede bulabilirim?**  
+Ziyaret edin [resmi belgeler](https://reference.aspose.com/cells/java/) ve destek forumu.
 
 ## Kaynaklar
 - Belgeler: [Aspose.Cells Java Referansı](https://reference.aspose.com/cells/java/)

@@ -155,20 +155,20 @@ Genom att följa den här guiden har du lärt dig hur du effektivt importerar an
 
 ## FAQ-sektion
 
-1. **Kan jag importera objekt till celler som inte är sammanfogade?**
-   - Ja, justera `ImportTableOptions` för att hoppa över sammanslagna cellkontroller.
-   
-2. **Hur hanterar jag stora datamängder med Aspose.Cells?**
-   - Använd streaming-API:et för att hantera massiva Excel-filer effektivt.
+**Kan jag importera objekt till celler som inte är sammanfogade?**  
+Ja, justera `ImportTableOptions` för att hoppa över sammanslagna cellkontroller.
 
-3. **Vad händer om mina datatyper inte matchar mallkolumnerna?**
-   - Se till att dina anpassade objektegenskaper överensstämmer med de förväntade dataformaten i Excel.
+**Hur hanterar jag stora datamängder med Aspose.Cells?**  
+Använd streaming-API:et för att hantera massiva Excel-filer effektivt.
 
-4. **Finns det en gräns för hur många objekt jag kan importera?**
-   - Prestandan kan variera beroende på systemresurser; testa först med exempeldatauppsättningar.
+**Vad händer om mina datatyper inte matchar mallkolumnerna?**  
+Se till att dina anpassade objektegenskaper överensstämmer med de förväntade dataformaten i Excel.
 
-5. **Hur felsöker jag fel under import?**
-   - Kontrollera mallens integritet och säkerställ att konfigurationen är korrekt `ImportTableOptions`.
+**Finns det en gräns för hur många objekt jag kan importera?**  
+Prestandan kan variera beroende på systemresurser; testa först med exempeldatauppsättningar.
+
+**Hur felsöker jag fel under import?**  
+Kontrollera mallens integritet och säkerställ att konfigurationen är korrekt `ImportTableOptions`.
 
 ## Resurser
 

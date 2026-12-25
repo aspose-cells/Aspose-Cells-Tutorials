@@ -187,20 +187,20 @@ Dalam tutorial ini, kami membahas cara memuat buku kerja Excel, mengakses dan me
 
 ## GYIK szekció
 
-1. **Apa itu proyek VBA?**
-   - Proyek VBA adalah kumpulan makro, modul, dan prosedur yang digunakan untuk mengotomatisasi tugas dalam file Excel.
+**Apa itu proyek VBA?**  
+Proyek VBA adalah kumpulan makro, modul, dan prosedur yang digunakan untuk mengotomatisasi tugas dalam file Excel.
 
-2. **Bagaimana saya bisa melindungi buku kerja saya tanpa Aspose.Cells?**
-   - Meskipun fitur perlindungan asli tersedia, Aspose.Cells menawarkan kontrol tingkat lanjut atas pengaturan keamanan.
+**Bagaimana saya bisa melindungi buku kerja saya tanpa Aspose.Cells?**  
+Meskipun fitur perlindungan asli tersedia, Aspose.Cells menawarkan kontrol tingkat lanjut atas pengaturan keamanan.
 
-3. **Dapatkah saya menggunakan Aspose.Cells untuk Java dengan format spreadsheet lain?**
-   - Ya, Aspose.Cells mendukung berbagai format termasuk XLS, XLSX, dan banyak lagi.
+**Dapatkah saya menggunakan Aspose.Cells untuk Java dengan format spreadsheet lain?**  
+Ya, Aspose.Cells mendukung berbagai format termasuk XLS, XLSX, dan banyak lagi.
 
-4. **Apa keuntungan menggunakan lisensi sementara untuk Aspose.Cells?**
-   - Lisensi sementara memungkinkan Anda menjelajahi fitur lengkap tanpa batasan selama evaluasi.
+**Apa keuntungan menggunakan lisensi sementara untuk Aspose.Cells?**  
+Lisensi sementara memungkinkan Anda menjelajahi fitur lengkap tanpa batasan selama evaluasi.
 
-5. **Di mana saya dapat menemukan dukungan tambahan jika diperlukan?**
-   - Látogassa meg a [Aspose.Cells Fórum](https://forum.aspose.com/c/cells/9) a közösségi és hivatalos támogatásért.
+**Di mana saya dapat menemukan dukungan tambahan jika diperlukan?**  
+Látogassa meg a [Aspose.Cells Fórum](https://forum.aspose.com/c/cells/9) a közösségi és hivatalos támogatásért.
 
 ## Erőforrás
 - **Dokumentáció**: [Dokumentasi Java Aspose.Cells](https://docs.aspose.com/cells/java/)

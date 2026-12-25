@@ -166,20 +166,20 @@ Excel otomasyon projelerinizi geliştirmek için grafik düzenleme veya pivot ta
 
 ## SSS Bölümü
 
-1. **Java için Aspose.Cells'i nasıl yüklerim?** 
-   Belirtilen sürümü yapı yapılandırma dosyanıza ekleyerek Maven veya Gradle kullanarak bağımlılık olarak ekleyin.
+**Java için Aspose.Cells'i nasıl yüklerim?**  
+Belirtilen sürümü yapı yapılandırma dosyanıza ekleyerek Maven veya Gradle kullanarak bağımlılık olarak ekleyin.
 
-2. **Lisans satın almadan Aspose.Cells'i kullanabilir miyim?**
-   Evet, ücretsiz denemeyle başlayın ancak değerlendirme sınırlamalarının farkında olun. Tam özellikler için bir lisans satın alın veya geçici bir lisans talep edin.
+**Lisans satın almadan Aspose.Cells'i kullanabilir miyim?**  
+Evet, ücretsiz denemeyle başlayın ancak değerlendirme sınırlamalarının farkında olun. Tam özellikler için bir lisans satın alın veya geçici bir lisans talep edin.
 
-3. **Excel'de Java ile metin kutularını düzenlerken karşılaşılan yaygın sorunlar nelerdir?**
-   Yaygın sorunlar arasında çalışma kitaplarına yanlış yol referansları ve çalışma kitabını değiştirdikten sonra değişiklikleri kaydetmeyi unutmak yer alır.
+**Excel'de Java ile metin kutularını düzenlerken karşılaşılan yaygın sorunlar nelerdir?**  
+Yaygın sorunlar arasında çalışma kitaplarına yanlış yol referansları ve çalışma kitabını değiştirdikten sonra değişiklikleri kaydetmeyi unutmak yer alır.
 
-4. **Aspose.Cells kullanarak bir Excel dosyasındaki birden fazla sayfayı nasıl işlerim?**
-   Kullanmak `Workbook.getWorksheets()` tüm sayfalara erişmek için, daha sonra gerektiği gibi bunlar arasında yineleme yapın.
+**Aspose.Cells kullanarak bir Excel dosyasındaki birden fazla sayfayı nasıl işlerim?**  
+Kullanmak `Workbook.getWorksheets()` tüm sayfalara erişmek için, daha sonra gerektiği gibi bunlar arasında yineleme yapın.
 
-5. **Excel'de Java kullanarak yeni metin kutuları oluşturmak mümkün müdür?**
-   Evet, kullanın `addTextBox` Bir çalışma sayfasında yeni metin kutusu denetimlerini programlı olarak ekleme yöntemi.
+**Excel'de Java kullanarak yeni metin kutuları oluşturmak mümkün müdür?**  
+Evet, kullanın `addTextBox` Bir çalışma sayfasında yeni metin kutusu denetimlerini programlı olarak ekleme yöntemi.
 
 ## Kaynaklar
 - **Belgeleme**: Ayrıntılı kılavuzları keşfedin ve 

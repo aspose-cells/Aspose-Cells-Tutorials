@@ -129,16 +129,21 @@ Poznaj dodatkowe funkcje pakietu Aspose.Cells, takie jak tworzenie wykresów lub
 **Spróbuj wdrożyć te rozwiązania już dziś** i zobacz, jak mogą one odmienić Twoje możliwości obsługi programu Excel w środowisku .NET!
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.Cells dla .NET?**
-   - Jest to biblioteka umożliwiająca programistom programową pracę z plikami Excela w aplikacjach .NET.
-2. **Jak zainstalować Aspose.Cells?**
-   - Użyj interfejsu wiersza poleceń .NET CLI lub Menedżera pakietów, tak jak pokazano w sekcji konfiguracji powyżej.
-3. **Czy mogę stosować tę metodę w przypadku arkuszy chronionych hasłem?**
-   - Tak, ale będziesz musiał odblokować arkusz korzystając z dodatkowych metod udostępnianych przez Aspose.Cells.
-4. **Co zrobić, jeśli nazwa mojego arkusza kalkulacyjnego zawiera spacje?**
-   - Podczas uzyskiwania dostępu do arkusza należy ująć jego nazwę w cudzysłów: `workbook.Worksheets["Sheet Name"]`.
-5. **Czy liczba arkuszy kalkulacyjnych, do których mogę uzyskać dostęp w ten sposób, jest ograniczona?**
-   - Nie ma tu żadnego ograniczenia, ale wydajność może być obniżona w przypadku bardzo dużych plików lub dużej liczby arkuszy.
+
+**Czym jest Aspose.Cells dla .NET?**  
+Jest to biblioteka umożliwiająca programistom programową pracę z plikami Excela w aplikacjach .NET.
+
+**Jak zainstalować Aspose.Cells?**  
+Użyj interfejsu wiersza poleceń .NET CLI lub Menedżera pakietów, tak jak pokazano w sekcji konfiguracji powyżej.
+
+**Czy mogę stosować tę metodę w przypadku arkuszy chronionych hasłem?**  
+Tak, ale będziesz musiał odblokować arkusz korzystając z dodatkowych metod udostępnianych przez Aspose.Cells.
+
+**Co zrobić, jeśli nazwa mojego arkusza kalkulacyjnego zawiera spacje?**  
+Podczas uzyskiwania dostępu do arkusza należy ująć jego nazwę w cudzysłów: `workbook.Worksheets["Sheet Name"]`.
+
+**Czy liczba arkuszy kalkulacyjnych, do których mogę uzyskać dostęp w ten sposób, jest ograniczona?**  
+Nie ma tu żadnego ograniczenia, ale wydajność może być obniżona w przypadku bardzo dużych plików lub dużej liczby arkuszy.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/cells/net/)

@@ -144,20 +144,20 @@ Untuk eksplorasi lebih lanjut, pertimbangkan untuk bereksperimen dengan fitur As
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells?**
-   - Aspose.Cells adalah pustaka yang memungkinkan aplikasi Java untuk membaca, menulis, dan memanipulasi file Excel secara terprogram.
+**Mi az Aspose.Cells?**  
+Aspose.Cells adalah pustaka yang memungkinkan aplikasi Java untuk membaca, menulis, dan memanipulasi file Excel secara terprogram.
 
-2. **Bisakah saya mengimpor data ke beberapa lembar kerja?**
-   - Ya, Anda dapat mengakses lembar kerja apa pun berdasarkan indeks atau namanya dan menggunakan `importArrayList` metode yang sesuai.
+**Bisakah saya mengimpor data ke beberapa lembar kerja?**  
+Ya, Anda dapat mengakses lembar kerja apa pun berdasarkan indeks atau namanya dan menggunakan `importArrayList` metode yang sesuai.
 
-3. **Apakah ada dukungan untuk koleksi lain selain ArrayList?**
-   - Aspose.Cells mendukung impor dari berbagai koleksi Java seperti Daftar, Vektor, dll.
+**Apakah ada dukungan untuk koleksi lain selain ArrayList?**  
+Aspose.Cells mendukung impor dari berbagai koleksi Java seperti Daftar, Vektor, dll.
 
-4. **Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells segítségével?**
-   - Optimalkan pengaturan JVM dan proses data secara batch untuk mengelola memori secara efisien.
+**Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells segítségével?**  
+Optimalkan pengaturan JVM dan proses data secara batch untuk mengelola memori secara efisien.
 
-5. **Di mana saya bisa mendapatkan bantuan jika saya mengalami masalah?**
-   - Látogassa meg a [Aspose támogatói fórum](https://forum.aspose.com/c/cells/9) untuk bantuan dari anggota masyarakat dan para ahli.
+**Di mana saya bisa mendapatkan bantuan jika saya mengalami masalah?**  
+Látogassa meg a [Aspose támogatói fórum](https://forum.aspose.com/c/cells/9) untuk bantuan dari anggota masyarakat dan para ahli.
 
 ## Erőforrás
 

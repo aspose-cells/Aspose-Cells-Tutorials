@@ -124,16 +124,22 @@ Ajouter des bordures aux cellules avec Aspose.Cells pour .NET est un processus s
 - Explorez des fonctionnalités supplémentaires d'Aspose.Cells telles que des graphiques ou des formules.
 **Prêt à améliorer vos feuilles de calcul ? Essayez d'ajouter des bordures avec Aspose.Cells dès aujourd'hui !**
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Cells pour .NET ?**
-   - Une bibliothèque qui permet la manipulation de fichiers Excel dans des applications .NET sans avoir besoin d'installer Microsoft Office.
-2. **Comment ajouter des styles de bordure personnalisés ?**
-   - Utiliser `LineStyle` et `Color` propriétés au sein du `Style.Borders` tableau pour personnaliser les bordures.
-3. **Aspose.Cells peut-il gérer efficacement les fichiers Excel volumineux ?**
-   - Oui, il offre diverses options pour optimiser les performances avec de grands ensembles de données.
-4. **Où puis-je trouver des ressources supplémentaires sur Aspose.Cells ?**
-   - Visite [Documentation Aspose](https://reference.aspose.com/cells/net/) pour des guides complets et des références API.
-5. **Existe-t-il une assistance disponible si je rencontre des problèmes ?**
-   - Oui, vous pouvez demander de l'aide sur le [Forum Aspose](https://forum.aspose.com/c/cells/9).
+
+**Qu'est-ce qu'Aspose.Cells pour .NET ?**  
+Une bibliothèque qui permet la manipulation de fichiers Excel dans des applications .NET sans avoir besoin d'installer Microsoft Office.
+
+**Comment ajouter des styles de bordure personnalisés ?**  
+Utiliser `LineStyle` et `Color` propriétés au sein du `Style.Borders` tableau pour personnaliser les bordures.
+
+**Aspose.Cells peut-il gérer efficacement les fichiers Excel volumineux ?**  
+Oui, il offre diverses options pour optimiser les performances avec de grands ensembles de données.
+
+**Où puis-je trouver des ressources supplémentaires sur Aspose.Cells ?**  
+Visite [Documentation Aspose](https://reference.aspose.com/cells/net/) pour des guides complets et des références API.
+
+**Existe-t-il une assistance disponible si je rencontre des problèmes ?**  
+Oui, vous pouvez demander de l'aide sur le [Forum Aspose](https://forum.aspose.com/c/cells/9).
+
 ## Ressources
 - **Documentation**: Explorez des guides détaillés sur [Documentation Aspose](https://reference.aspose.com/cells/net/)
 - **Télécharger**:Démarrez avec Aspose.Cells à partir de [ici](https://releases.aspose.com/cells/net/)

@@ -119,16 +119,21 @@ Ora hai imparato ad aggiungere testo WordArt con stili predefiniti nei file Exce
 Pronti a migliorare i vostri documenti Excel? Immergetevi in [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/net/) per funzionalità più avanzate!
 
 ## Sezione FAQ
-1. **Posso personalizzare ulteriormente gli stili di Word Art?**
-   - Mentre gli stili predefiniti consentono un avvio rapido, Aspose.Cells consente una personalizzazione dettagliata, se necessario.
-2. **C'è un limite al numero di elementi Word Art per foglio?**
-   - Non esiste un limite massimo, ma le prestazioni potrebbero peggiorare in caso di utilizzo eccessivo.
-3. **Come posso aggiornare la mia libreria Aspose.Cells?**
-   - Utilizzare i comandi NuGet o scaricare l'ultima versione da [Pagina delle release di Aspose](https://releases.aspose.com/cells/net/).
-4. **Word Art può essere utilizzato in Excel Online?**
-   - Sì, a patto che lo salvi in un formato compatibile come .xlsx.
-5. **Cosa succede se non ho una licenza per Aspose.Cells?**
-   - La libreria continuerà a funzionare, ma con alcune limitazioni, come filigrane e restrizioni su determinate funzionalità.
+
+**Posso personalizzare ulteriormente gli stili di Word Art?**  
+Mentre gli stili predefiniti consentono un avvio rapido, Aspose.Cells consente una personalizzazione dettagliata, se necessario.
+
+**C'è un limite al numero di elementi Word Art per foglio?**  
+Non esiste un limite massimo, ma le prestazioni potrebbero peggiorare in caso di utilizzo eccessivo.
+
+**Come posso aggiornare la mia libreria Aspose.Cells?**  
+Utilizzare i comandi NuGet o scaricare l'ultima versione da [Pagina delle release di Aspose](https://releases.aspose.com/cells/net/).
+
+**Word Art può essere utilizzato in Excel Online?**  
+Sì, a patto che lo salvi in un formato compatibile come .xlsx.
+
+**Cosa succede se non ho una licenza per Aspose.Cells?**  
+La libreria continuerà a funzionare, ma con alcune limitazioni, come filigrane e restrizioni su determinate funzionalità.
 
 ## Risorse
 - **Documentazione**: [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/net/)

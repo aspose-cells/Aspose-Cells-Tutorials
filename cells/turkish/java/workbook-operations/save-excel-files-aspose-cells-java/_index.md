@@ -143,20 +143,20 @@ Bu eğitimde, Aspose.Cells Java kullanarak Excel dosyalarının birden fazla bi�
 
 ## SSS Bölümü
 
-1. **Aspose.Cells for Java'yı sistemimde nasıl kurarım?**
-   - Yukarıda verilen Maven veya Gradle kurulum talimatlarını izleyin.
+**Aspose.Cells for Java'yı sistemimde nasıl kurarım?**  
+Yukarıda verilen Maven veya Gradle kurulum talimatlarını izleyin.
 
-2. **Aspose.Cells kullanarak Excel dosyalarını özel formatlarda kaydedebilir miyim?**
-   - Evet, Aspose.Cells çeşitli standart ve özel formatları destekler.
+**Aspose.Cells kullanarak Excel dosyalarını özel formatlarda kaydedebilir miyim?**  
+Evet, Aspose.Cells çeşitli standart ve özel formatları destekler.
 
-3. **Bir dosyayı kaydederken hatayla karşılaşırsam ne yapmalıyım?**
-   - Tüm bağımlılıkların doğru şekilde ayarlandığından ve lisansınızın düzgün şekilde yapılandırıldığından emin olun.
+**Bir dosyayı kaydederken hatayla karşılaşırsam ne yapmalıyım?**  
+Tüm bağımlılıkların doğru şekilde ayarlandığından ve lisansınızın düzgün şekilde yapılandırıldığından emin olun.
 
-4. **Aspose.Cells büyük Excel dosyaları için uygun mudur?**
-   - Kesinlikle, doğru bellek yönetim teknikleriyle büyük dosyaları verimli bir şekilde yönetir.
+**Aspose.Cells büyük Excel dosyaları için uygun mudur?**  
+Kesinlikle, doğru bellek yönetim teknikleriyle büyük dosyaları verimli bir şekilde yönetir.
 
-5. **Aspose.Cells özellikleri hakkında daha fazla bilgiyi nerede bulabilirim?**
-   - Ziyaret edin [Aspose.Cells Java Referansı](https://reference.aspose.com/cells/java/) Kapsamlı kılavuzlar ve örnekler için.
+**Aspose.Cells özellikleri hakkında daha fazla bilgiyi nerede bulabilirim?**  
+Ziyaret edin [Aspose.Cells Java Referansı](https://reference.aspose.com/cells/java/) Kapsamlı kılavuzlar ve örnekler için.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Cells Java Referansı](https://reference.aspose.com/cells/java/)

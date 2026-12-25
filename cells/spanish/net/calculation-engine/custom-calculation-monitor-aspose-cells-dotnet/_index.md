@@ -154,20 +154,20 @@ Siguiendo esta guía, ahora cuenta con las herramientas para crear una clase de 
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es un monitor de cálculo?**
-   - Una herramienta para controlar cuándo se recalculan las fórmulas de Excel, lo que permite realizar optimizaciones para celdas u hojas específicas.
+**¿Qué es un monitor de cálculo?**  
+Una herramienta para controlar cuándo se recalculan las fórmulas de Excel, lo que permite realizar optimizaciones para celdas u hojas específicas.
 
-2. **¿Cómo puedo manejar interrupciones de celdas múltiples?**
-   - Extender el `if` condición en `BeforeCalculate` para hacer coincidir celdas adicionales utilizando operadores lógicos como `||`.
+**¿Cómo puedo manejar interrupciones de celdas múltiples?**  
+Extender el `if` condición en `BeforeCalculate` para hacer coincidir celdas adicionales utilizando operadores lógicos como `||`.
 
-3. **¿Puede Aspose.Cells gestionar libros de trabajo grandes de manera eficiente?**
-   - Sí, con técnicas adecuadas de gestión y optimización de memoria.
+**¿Puede Aspose.Cells gestionar libros de trabajo grandes de manera eficiente?**  
+Sí, con técnicas adecuadas de gestión y optimización de memoria.
 
-4. **¿Dónde puedo encontrar más ejemplos del uso de Aspose.Cells?**
-   - El [Documentación de Aspose](https://reference.aspose.com/cells/net/) Proporciona guías completas y ejemplos de código.
+**¿Dónde puedo encontrar más ejemplos del uso de Aspose.Cells?**  
+El [Documentación de Aspose](https://reference.aspose.com/cells/net/) Proporciona guías completas y ejemplos de código.
 
-5. **¿Qué pasa si mi licencia no está configurada correctamente?**
-   - Asegúrese de que su archivo de licencia esté referenciado correctamente en su proyecto o solicite una licencia temporal para realizar pruebas.
+**¿Qué pasa si mi licencia no está configurada correctamente?**  
+Asegúrese de que su archivo de licencia esté referenciado correctamente en su proyecto o solicite una licencia temporal para realizar pruebas.
 
 ## Recursos
 - **Documentación**: [Documentación de Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

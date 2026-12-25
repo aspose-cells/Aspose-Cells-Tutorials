@@ -154,20 +154,20 @@ Dengan mengikuti panduan ini, Anda kini memiliki alat untuk membuat kelas monito
 
 ## GYIK szekció
 
-1. **Apa itu Monitor Kalkulasi?**
-   - Alat untuk mengontrol kapan rumus Excel dihitung ulang, memungkinkan pengoptimalan untuk sel atau lembar tertentu.
+**Apa itu Monitor Kalkulasi?**  
+Alat untuk mengontrol kapan rumus Excel dihitung ulang, memungkinkan pengoptimalan untuk sel atau lembar tertentu.
 
-2. **Bagaimana cara menangani beberapa gangguan sel?**
-   - Memperpanjang `if` kondisi di `BeforeCalculate` untuk mencocokkan sel tambahan menggunakan operator logika seperti `||`.
+**Bagaimana cara menangani beberapa gangguan sel?**  
+Memperpanjang `if` kondisi di `BeforeCalculate` untuk mencocokkan sel tambahan menggunakan operator logika seperti `||`.
 
-3. **Bisakah Aspose.Cells menangani buku kerja besar secara efisien?**
-   - Ya, dengan manajemen memori dan teknik pengoptimalan yang tepat.
+**Bisakah Aspose.Cells menangani buku kerja besar secara efisien?**  
+Ya, dengan manajemen memori dan teknik pengoptimalan yang tepat.
 
-4. **Hol találok további példákat az Aspose.Cells használatára?**
-   - A [Aspose dokumentáció](https://reference.aspose.com/cells/net/) menyediakan panduan lengkap dan contoh kode.
+**Hol találok további példákat az Aspose.Cells használatára?**  
+A [Aspose dokumentáció](https://reference.aspose.com/cells/net/) menyediakan panduan lengkap dan contoh kode.
 
-5. **Bagaimana jika lisensi saya tidak diatur dengan benar?**
-   - Pastikan berkas lisensi Anda direferensikan dengan benar dalam proyek Anda, atau minta lisensi sementara untuk pengujian.
+**Bagaimana jika lisensi saya tidak diatur dengan benar?**  
+Pastikan berkas lisensi Anda direferensikan dengan benar dalam proyek Anda, atau minta lisensi sementara untuk pengujian.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells .NET dokumentáció](https://reference.aspose.com/cells/net/)

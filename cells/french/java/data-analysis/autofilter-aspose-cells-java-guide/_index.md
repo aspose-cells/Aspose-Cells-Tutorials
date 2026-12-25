@@ -168,20 +168,20 @@ En suivant ce guide, vous avez appris à exploiter la puissance des filtres auto
 
 ## Section FAQ
 
-1. **Quel est le cas d’utilisation principal des filtres automatiques dans Aspose.Cells ?**  
-   Les filtres automatiques aident à gérer de grands ensembles de données Excel en masquant dynamiquement les lignes non pertinentes en fonction de critères spécifiés.
+**Quel est le cas d’utilisation principal des filtres automatiques dans Aspose.Cells ?**  
+Les filtres automatiques aident à gérer de grands ensembles de données Excel en masquant dynamiquement les lignes non pertinentes en fonction de critères spécifiés.
 
-2. **Comment gérer les erreurs lors de l’application de filtres ?**  
-   Assurez-vous que les index de colonne corrects sont utilisés et que les types de données correspondent aux critères de filtre pour éviter les exceptions d'exécution.
+**Comment gérer les erreurs lors de l’application de filtres ?**  
+Assurez-vous que les index de colonne corrects sont utilisés et que les types de données correspondent aux critères de filtre pour éviter les exceptions d'exécution.
 
-3. **Le filtre automatique peut-il être appliqué à plusieurs colonnes simultanément ?**  
-   Oui, vous pouvez configurer des filtres complexes couvrant plusieurs colonnes à l'aide de l' `addFilter` méthode avec des paramètres appropriés.
+**Le filtre automatique peut-il être appliqué à plusieurs colonnes simultanément ?**  
+Oui, vous pouvez configurer des filtres complexes couvrant plusieurs colonnes à l'aide de l' `addFilter` méthode avec des paramètres appropriés.
 
-4. **Que faire si je dois appliquer une logique de filtre personnalisée ?**  
-   Aspose.Cells permet des conditions de filtrage personnalisées via des API avancées et des interfaces de script.
+**Que faire si je dois appliquer une logique de filtre personnalisée ?**  
+Aspose.Cells permet des conditions de filtrage personnalisées via des API avancées et des interfaces de script.
 
-5. **Comment garantir des performances optimales lorsque je travaille avec des fichiers Excel volumineux ?**  
-   Utilisez le traitement par lots, minimisez l'utilisation de la mémoire en fermant rapidement les objets et actualisez sélectivement les filtres uniquement lorsque cela est nécessaire.
+**Comment garantir des performances optimales lorsque je travaille avec des fichiers Excel volumineux ?**  
+Utilisez le traitement par lots, minimisez l'utilisation de la mémoire en fermant rapidement les objets et actualisez sélectivement les filtres uniquement lorsque cela est nécessaire.
 
 ## Ressources
 

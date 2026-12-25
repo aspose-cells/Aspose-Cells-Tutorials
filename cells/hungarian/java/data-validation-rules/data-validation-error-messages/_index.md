@@ -77,24 +77,6 @@ Igen, beágyazhat képeket vagy ikonokat a hibaüzenetekbe, hogy vizuálisan von
 
 Igen, az Aspose.Cells for Java lehetővé teszi több cellában lévő adatok validálását, és hibaüzenetek definiálását minden validációs szabályhoz.
 
-## Következtetés
-
-Az adatérvényesítési hibaüzenetek elengedhetetlenek a felhasználói élmény és az adatminőség javításához az alkalmazásokban. Az Aspose.Cells for Java segítségével könnyedén létrehozhatja és testreszabhatja ezeket az üzeneteket, hogy értékes visszajelzést nyújtson a felhasználóknak.
-
-## GYIK
-
-### Hogyan tudom tovább testreszabni a hibaüzeneteket?
-
-A hibaüzeneteket HTML-címkékkel formázhatja, kontextusspecifikus információkat adhat hozzá, sőt, akár különböző nyelvekre is lokalizálhatja az üzeneteket.
-
-### Használhatok ikonokat vagy képeket a hibaüzenetekben?
-
-Igen, beágyazhat képeket vagy ikonokat a hibaüzenetekbe, hogy vizuálisan vonzóbbak és informatívabbak legyenek.
-
-### Lehetséges egyszerre több cellában lévő adatokat validálni?
-
-Igen, az Aspose.Cells for Java lehetővé teszi több cellában lévő adatok validálását, és hibaüzenetek definiálását minden validációs szabályhoz.
-
 ### Automatizálhatom az adatérvényesítési hibaüzenetek generálását?
 
 Igen, automatizálhatja a hibaüzenetek generálásának folyamatát adott érvényesítési szabályok alapján az Aspose.Cells for Java használatával.
@@ -102,3 +84,7 @@ Igen, automatizálhatja a hibaüzenetek generálásának folyamatát adott érv�
 ### Hogyan kezelhetem szabályosan az érvényesítési hibákat az alkalmazásomban?
 
 Érvényesítési hibákat észlelhet, és személyre szabott hibaüzeneteket jeleníthet meg a felhasználóknak, amelyek segítenek nekik a bevitel javításában.
+
+## Következtetés
+
+Az adatérvényesítési hibaüzenetek elengedhetetlenek a felhasználói élmény és az adatminőség javításához az alkalmazásokban. Az Aspose.Cells for Java segítségével könnyedén létrehozhatja és testreszabhatja ezeket az üzeneteket, hogy értékes visszajelzést nyújtson a felhasználóknak.

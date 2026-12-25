@@ -175,20 +175,20 @@ Para llevar esto más allá, considere explorar otras características de Aspose
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué pasa si mi archivo CSV todavía muestra problemas de codificación?**
-   - Asegúrese de que todas las codificaciones de caracteres estén correctamente identificadas y admitidas por la configuración de TxtLoadOptions.
-   
-2. **¿Puedo procesar archivos CSV grandes de manera eficiente con Aspose.Cells?**
-   - Sí, el uso de estrategias como el procesamiento de fragmentos o la optimización del uso de la memoria puede ayudar a gestionar conjuntos de datos más grandes de manera eficaz.
+**¿Qué pasa si mi archivo CSV todavía muestra problemas de codificación?**  
+Asegúrese de que todas las codificaciones de caracteres estén correctamente identificadas y admitidas por la configuración de TxtLoadOptions.
 
-3. **¿Es posible manejar otros formatos de archivos además de CSV?**
-   - ¡Por supuesto! Aspose.Cells admite varios tipos de archivos, incluidos libros de Excel, y permite convertirlos sin problemas.
+**¿Puedo procesar archivos CSV grandes de manera eficiente con Aspose.Cells?**  
+Sí, el uso de estrategias como el procesamiento de fragmentos o la optimización del uso de la memoria puede ayudar a gestionar conjuntos de datos más grandes de manera eficaz.
 
-4. **¿Cómo integro esta solución con los canales de datos existentes?**
-   - Aspose.Cells puede ser parte de su proceso ETL; asegúrese de que la lógica de su aplicación se adapte a las capacidades de la biblioteca para una integración perfecta.
+**¿Es posible manejar otros formatos de archivos además de CSV?**  
+¡Por supuesto! Aspose.Cells admite varios tipos de archivos, incluidos libros de Excel, y permite convertirlos sin problemas.
 
-5. **¿Cuáles son algunos errores comunes al utilizar Aspose.Cells para .NET?**
-   - Los problemas comunes incluyen el manejo incorrecto de la ruta y la falta de configuración de las opciones de codificación adecuadas, lo que puede provocar errores o corrupción de datos.
+**¿Cómo integro esta solución con los canales de datos existentes?**  
+Aspose.Cells puede ser parte de su proceso ETL; asegúrese de que la lógica de su aplicación se adapte a las capacidades de la biblioteca para una integración perfecta.
+
+**¿Cuáles son algunos errores comunes al utilizar Aspose.Cells para .NET?**  
+Los problemas comunes incluyen el manejo incorrecto de la ruta y la falta de configuración de las opciones de codificación adecuadas, lo que puede provocar errores o corrupción de datos.
 
 ## Recursos
 

@@ -162,20 +162,20 @@ Ausführlichere Dokumentationen und Ressourcen finden Sie im [Aspose.Cells-Dokum
 
 ## FAQ-Bereich
 
-1. **Was ist der Unterschied zwischen ODS-Verschlüsselung und Kennwortschutz in Excel?**
-   Während beide Methoden den Zugriff einschränken, bietet Aspose.Cells eine robuste API für die programmgesteuerte Steuerung von ODS-Dateien.
+**Was ist der Unterschied zwischen ODS-Verschlüsselung und Kennwortschutz in Excel?**  
+Während beide Methoden den Zugriff einschränken, bietet Aspose.Cells eine robuste API für die programmgesteuerte Steuerung von ODS-Dateien.
 
-2. **Kann ich Aspose.Cells auch zum Verschlüsseln von PDFs verwenden?**
-   Ja, Aspose.Cells kann mit seiner Schwesterbibliothek Aspose.PDF für .NET verschiedene Dateiformate verarbeiten, einschließlich PDFs.
+**Kann ich Aspose.Cells auch zum Verschlüsseln von PDFs verwenden?**  
+Ja, Aspose.Cells kann mit seiner Schwesterbibliothek Aspose.PDF für .NET verschiedene Dateiformate verarbeiten, einschließlich PDFs.
 
-3. **Wie behebe ich Probleme mit fehlgeschlagenen Verschlüsselungsversuchen?**
-   Überprüfen Sie die Richtigkeit Ihres Passworts und stellen Sie sicher, dass der Dateipfad richtig ist.
+**Wie behebe ich Probleme mit fehlgeschlagenen Verschlüsselungsversuchen?**  
+Überprüfen Sie die Richtigkeit Ihres Passworts und stellen Sie sicher, dass der Dateipfad richtig ist.
 
-4. **Ist es möglich, Aspose.Cells in Cloud-Dienste zu integrieren?**
-   Absolut! Sie können nahtlos in Cloud-Speicherlösungen wie AWS S3 oder Azure Blob Storage integrieren und so Ihr Datenmanagement optimieren.
+**Ist es möglich, Aspose.Cells in Cloud-Dienste zu integrieren?**  
+Absolut! Sie können nahtlos in Cloud-Speicherlösungen wie AWS S3 oder Azure Blob Storage integrieren und so Ihr Datenmanagement optimieren.
 
-5. **Was soll ich tun, wenn meine entschlüsselte Datei beschädigt zu sein scheint?**
-   Überprüfen Sie das Passwort und stellen Sie sicher, dass während des Entschlüsselungsprozesses keine Fehler aufgetreten sind. Erwägen Sie eine erneute Ver- und Entschlüsselung, um die Dateiintegrität zu testen.
+**Was soll ich tun, wenn meine entschlüsselte Datei beschädigt zu sein scheint?**  
+Überprüfen Sie das Passwort und stellen Sie sicher, dass während des Entschlüsselungsprozesses keine Fehler aufgetreten sind. Erwägen Sie eine erneute Ver- und Entschlüsselung, um die Dateiintegrität zu testen.
 
 ## Ressourcen
 

@@ -202,20 +202,20 @@ Try implementing these customizations in your projects and see how they elevate 
 
 ## FAQ Section (H2)
 
-1. **How do I install Aspose.Cells for Java?**
-   - Use Maven or Gradle dependencies as outlined above.
-   
-2. **Can I customize more than one color at a time?**
-   - Yes, loop through indices to add multiple custom colors.
+**How do I install Aspose.Cells for Java?**  
+Use Maven or Gradle dependencies as outlined above.
 
-3. **What if the specified index is already occupied?**
-   - Choose an available index or remove existing colors using `removePaletteColor`.
+**Can I customize more than one color at a time?**  
+Yes, loop through indices to add multiple custom colors.
 
-4. **Is Aspose.Cells compatible with other Java IDEs?**
-   - It’s compatible across popular IDEs like IntelliJ IDEA and Eclipse.
-   
-5. **How do I handle errors when accessing cells?**
-   - Use try-catch blocks to gracefully manage exceptions.
+**What if the specified index is already occupied?**  
+Choose an available index or remove existing colors using `removePaletteColor`.
+
+**Is Aspose.Cells compatible with other Java IDEs?**  
+It’s compatible across popular IDEs like IntelliJ IDEA and Eclipse.
+
+**How do I handle errors when accessing cells?**  
+Use try-catch blocks to gracefully manage exceptions.
 
 ## Resources
 

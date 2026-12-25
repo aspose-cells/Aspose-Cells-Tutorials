@@ -146,20 +146,20 @@ Seguendo questa guida, hai imparato a leggere file XML e a personalizzare le bar
 
 ## Sezione FAQ
 
-1. **Che cosa è Aspose.Cells?**
-   - Una libreria .NET per lavorare con file Excel, che offre funzionalità come la lettura, la scrittura e la personalizzazione di documenti Excel a livello di programmazione.
+**Che cosa è Aspose.Cells?**  
+Una libreria .NET per lavorare con file Excel, che offre funzionalità come la lettura, la scrittura e la personalizzazione di documenti Excel a livello di programmazione.
 
-2. **Come posso iniziare a provare gratuitamente Aspose.Cells?**
-   - Scarica un [prova gratuita](https://releases.aspose.com/cells/net/) dal sito ufficiale per esplorarne le funzionalità prima di acquistarlo.
+**Come posso iniziare a provare gratuitamente Aspose.Cells?**  
+Scarica un [prova gratuita](https://releases.aspose.com/cells/net/) dal sito ufficiale per esplorarne le funzionalità prima di acquistarlo.
 
-3. **Posso personalizzare altre parti di Excel oltre alla barra multifunzione?**
-   - Sì, Aspose.Cells consente di manipolare vari aspetti dei file Excel, tra cui la formattazione delle celle e l'elaborazione dei dati.
+**Posso personalizzare altre parti di Excel oltre alla barra multifunzione?**  
+Sì, Aspose.Cells consente di manipolare vari aspetti dei file Excel, tra cui la formattazione delle celle e l'elaborazione dei dati.
 
-4. **È possibile automatizzare questo processo per più cartelle di lavoro?**
-   - Assolutamente! Utilizza cicli o tecniche di elaborazione batch nel tuo codice per applicare in modo efficiente le personalizzazioni XML a numerosi file Excel.
+**È possibile automatizzare questo processo per più cartelle di lavoro?**  
+Assolutamente! Utilizza cicli o tecniche di elaborazione batch nel tuo codice per applicare in modo efficiente le personalizzazioni XML a numerosi file Excel.
 
-5. **Cosa devo fare se il mio file XML non viene applicato correttamente?**
-   - Ricontrolla la struttura XML e assicurati che i percorsi siano corretti. Fai riferimento ad Aspose.Cells [forum di supporto](https://forum.aspose.com/c/cells/9) per ricevere assistenza su problemi specifici.
+**Cosa devo fare se il mio file XML non viene applicato correttamente?**  
+Ricontrolla la struttura XML e assicurati che i percorsi siano corretti. Fai riferimento ad Aspose.Cells [forum di supporto](https://forum.aspose.com/c/cells/9) per ricevere assistenza su problemi specifici.
 
 ## Risorse
 

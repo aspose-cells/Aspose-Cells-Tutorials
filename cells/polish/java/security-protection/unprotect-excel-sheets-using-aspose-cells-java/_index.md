@@ -148,16 +148,20 @@ Gotowy na podjęcie kolejnych wyzwań? Wdróż to rozwiązanie i zobacz, jak pop
 
 ## Sekcja FAQ
 
-1. **Czy mogę usunąć zabezpieczenie wielu arkuszy jednocześnie?**
-   - Tak, przejdź przez pętlę `WorksheetCollection` aby uzyskać dostęp i usunąć zabezpieczenie każdego arkusza osobno.
-2. **Co się stanie jeśli hasło będzie nieprawidłowe?**
-   - Zostanie zgłoszony wyjątek; należy obsłużyć ten scenariusz, stosując odpowiednią logikę obsługi błędów.
-3. **Czy można ponownie zabezpieczyć arkusz po usunięciu ochrony?**
-   - Oczywiście! Użyj `worksheet.protect("password")` aby ponownie zastosować ochronę.
-4. **Czy mogę używać Aspose.Cells bez konieczności zakupu licencji w celach komercyjnych?**
-   - Do użytku komercyjnego po okresie próbnym wymagana jest licencja tymczasowa lub zakupiona.
-5. **Jakie są najczęstsze problemy z integracją Aspose.Cells?**
-   - Efektywne zarządzanie dużymi plikami i zapewnienie kompatybilności różnych wersji programu Excel może być trudne, ale możliwe do wykonania przy zastosowaniu najlepszych praktyk.
+**Czy mogę usunąć zabezpieczenie wielu arkuszy jednocześnie?**  
+Tak, przejdź przez pętlę `WorksheetCollection` aby uzyskać dostęp i usunąć zabezpieczenie każdego arkusza osobno.
+
+**Co się stanie jeśli hasło będzie nieprawidłowe?**  
+Zostanie zgłoszony wyjątek; należy obsłużyć ten scenariusz, stosując odpowiednią logikę obsługi błędów.
+
+**Czy można ponownie zabezpieczyć arkusz po usunięciu ochrony?**  
+Oczywiście! Użyj `worksheet.protect("password")` aby ponownie zastosować ochronę.
+
+**Czy mogę używać Aspose.Cells bez konieczności zakupu licencji w celach komercyjnych?**  
+Do użytku komercyjnego po okresie próbnym wymagana jest licencja tymczasowa lub zakupiona.
+
+**Jakie są najczęstsze problemy z integracją Aspose.Cells?**  
+Efektywne zarządzanie dużymi plikami i zapewnienie kompatybilności różnych wersji programu Excel może być trudne, ale możliwe do wykonania przy zastosowaniu najlepszych praktyk.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/java/)

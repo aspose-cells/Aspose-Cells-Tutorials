@@ -134,16 +134,21 @@ Artık, Aspose.Cells for .NET kullanarak metin sütunlarını nasıl böleceğin
 Deneyin ve bu işlevselliğin veri işleme görevlerinizi nasıl kolaylaştırabileceğini görün!
 
 ## SSS Bölümü
-1. **Ayırıcı olarak virgül kullanabilir miyim?**
-   - Evet, basitçe ayarlayın `opts.Separator = ',';` virgülle ayırmak.
-2. **Metnimde ayırıcı yoksa ne olur?**
-   - Bu yöntem, ayırıcısı olmayan satırlar için ek sütunlar oluşturmaz.
-3. **XLSX dışındaki formatlarda kaydetmek mümkün müdür?**
-   - Evet, Aspose.Cells birden fazla dosya biçimini destekler; `Save` Yöntemi buna göre belirleyin.
-4. **Dönüştürme sırasında oluşan hataları nasıl düzeltebilirim?**
-   - İstisnaları zarif bir şekilde yönetmek için kodunuzun etrafına try-catch blokları uygulayın.
-5. **Bu özellik gerçek zamanlı veri işleme için kullanılabilir mi?**
-   - Mümkün olmakla birlikte, büyük veri hacimleri için performans hususlarının da dikkate alınması gerekir.
+
+**Ayırıcı olarak virgül kullanabilir miyim?**  
+Evet, basitçe ayarlayın `opts.Separator = ',';` virgülle ayırmak.
+
+**Metnimde ayırıcı yoksa ne olur?**  
+Bu yöntem, ayırıcısı olmayan satırlar için ek sütunlar oluşturmaz.
+
+**XLSX dışındaki formatlarda kaydetmek mümkün müdür?**  
+Evet, Aspose.Cells birden fazla dosya biçimini destekler; `Save` Yöntemi buna göre belirleyin.
+
+**Dönüştürme sırasında oluşan hataları nasıl düzeltebilirim?**  
+İstisnaları zarif bir şekilde yönetmek için kodunuzun etrafına try-catch blokları uygulayın.
+
+**Bu özellik gerçek zamanlı veri işleme için kullanılabilir mi?**  
+Mümkün olmakla birlikte, büyük veri hacimleri için performans hususlarının da dikkate alınması gerekir.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/)

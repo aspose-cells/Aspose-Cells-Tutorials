@@ -160,20 +160,20 @@ Utforska ytterligare funktioner i Aspose.Cells genom att fördjupa dig i dokumen
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Cells för .NET?**
-   - Ett kraftfullt bibliotek utformat för manipulering av Excel-filer i .NET-applikationer.
+**Vad är Aspose.Cells för .NET?**  
+Ett kraftfullt bibliotek utformat för manipulering av Excel-filer i .NET-applikationer.
 
-2. **Hur installerar jag Aspose.Cells i mitt projekt?**
-   - Använd .NET CLI eller pakethanteraren som visats tidigare.
+**Hur installerar jag Aspose.Cells i mitt projekt?**  
+Använd .NET CLI eller pakethanteraren som visats tidigare.
 
-3. **Kan jag bara konvertera en del av en Excel-tabell till ett område?**
-   - Ja, genom att använda `TableToRangeOptions` för att ange anpassade konfigurationer.
+**Kan jag bara konvertera en del av en Excel-tabell till ett område?**  
+Ja, genom att använda `TableToRangeOptions` för att ange anpassade konfigurationer.
 
-4. **Vad ska jag göra om mina katalogsökvägar är felaktiga?**
-   - Verifiera och korrigera sökvägarna i din kod innan körning.
+**Vad ska jag göra om mina katalogsökvägar är felaktiga?**  
+Verifiera och korrigera sökvägarna i din kod innan körning.
 
-5. **Finns det några begränsningar när man konverterar tabeller till intervall?**
-   - Se till att du förstår tabellstrukturer eftersom de kan ändras efter konvertering.
+**Finns det några begränsningar när man konverterar tabeller till intervall?**  
+Se till att du förstår tabellstrukturer eftersom de kan ändras efter konvertering.
 
 ## Resurser
 

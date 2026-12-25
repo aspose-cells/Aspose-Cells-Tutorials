@@ -164,20 +164,20 @@ Bước tiếp theo, hãy cân nhắc tìm hiểu sâu hơn về các chức nă
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Cells for Java được sử dụng để làm gì?**  
-   Đây là một thư viện mạnh mẽ để thao tác bảng tính Excel theo chương trình trong các ứng dụng Java.
+**Aspose.Cells for Java được sử dụng để làm gì?**  
+Đây là một thư viện mạnh mẽ để thao tác bảng tính Excel theo chương trình trong các ứng dụng Java.
 
-2. **Làm thế nào để tôi có được giấy phép tạm thời cho Aspose.Cells?**  
-   Ghé thăm [Trang web Aspose](https://purchase.aspose.com/temporary-license/) và làm theo hướng dẫn để yêu cầu cấp giấy phép tạm thời.
+**Làm thế nào để tôi có được giấy phép tạm thời cho Aspose.Cells?**  
+Ghé thăm [Trang web Aspose](https://purchase.aspose.com/temporary-license/) và làm theo hướng dẫn để yêu cầu cấp giấy phép tạm thời.
 
-3. **Aspose.Cells có thể xử lý các tệp Excel lớn một cách hiệu quả không?**  
-   Có, nó được thiết kế để quản lý các tập dữ liệu lớn với hiệu suất được tối ưu hóa.
+**Aspose.Cells có thể xử lý các tệp Excel lớn một cách hiệu quả không?**  
+Có, nó được thiết kế để quản lý các tập dữ liệu lớn với hiệu suất được tối ưu hóa.
 
-4. **Phiên bản Java nào tương thích với Aspose.Cells cho Java 25.3?**  
-   Nên sử dụng Java 8 trở lên để có khả năng tương thích và hiệu suất tối ưu.
+**Phiên bản Java nào tương thích với Aspose.Cells cho Java 25.3?**  
+Nên sử dụng Java 8 trở lên để có khả năng tương thích và hiệu suất tối ưu.
 
-5. **Tôi có thể tìm thêm ví dụ về cách sử dụng Aspose.Cells cho Java ở đâu?**  
-   Các [Tài liệu Aspose](https://reference.aspose.com/cells/java/) cung cấp hướng dẫn toàn diện và mẫu mã.
+**Tôi có thể tìm thêm ví dụ về cách sử dụng Aspose.Cells cho Java ở đâu?**  
+Các [Tài liệu Aspose](https://reference.aspose.com/cells/java/) cung cấp hướng dẫn toàn diện và mẫu mã.
 
 ## Tài nguyên
 

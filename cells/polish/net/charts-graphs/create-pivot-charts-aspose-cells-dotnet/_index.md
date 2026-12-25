@@ -156,20 +156,20 @@ Gotowy, aby wykorzystać tę wiedzę w praktyce? Spróbuj wdrożyć niestandardo
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Cells dla .NET?**
-   - Potężna biblioteka umożliwiająca programową manipulację plikami Excela.
-   
-2. **Czy mogę używać Aspose.Cells z innymi językami programowania?**
-   - Tak, obsługuje wiele języków, w tym Java i Python.
+**Czym jest Aspose.Cells dla .NET?**  
+Potężna biblioteka umożliwiająca programową manipulację plikami Excela.
 
-3. **Czy liczba wykresów, które mogę dodać, jest ograniczona?**
-   - Teoretycznie nie, należy jednak wziąć pod uwagę wpływ na wydajność dużych skoroszytów.
+**Czy mogę używać Aspose.Cells z innymi językami programowania?**  
+Tak, obsługuje wiele języków, w tym Java i Python.
 
-4. **Jak zaktualizować źródło danych istniejącego wykresu przestawnego?**
-   - Użyj `PivotSource` Właściwość umożliwiająca zmianę zakresu powiązanych danych.
+**Czy liczba wykresów, które mogę dodać, jest ograniczona?**  
+Teoretycznie nie, należy jednak wziąć pod uwagę wpływ na wydajność dużych skoroszytów.
 
-5. **Jakie są najlepsze praktyki korzystania z Aspose.Cells w aplikacjach .NET?**
-   - Regularnie obsługuj wyjątki, efektywnie zarządzaj pamięcią i aktualizuj zależności.
+**Jak zaktualizować źródło danych istniejącego wykresu przestawnego?**  
+Użyj `PivotSource` Właściwość umożliwiająca zmianę zakresu powiązanych danych.
+
+**Jakie są najlepsze praktyki korzystania z Aspose.Cells w aplikacjach .NET?**  
+Regularnie obsługuj wyjątki, efektywnie zarządzaj pamięcią i aktualizuj zależności.
 
 ## Zasoby
 

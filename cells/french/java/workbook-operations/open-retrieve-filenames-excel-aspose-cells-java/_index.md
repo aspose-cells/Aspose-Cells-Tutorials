@@ -108,16 +108,21 @@ Vous avez appris à ouvrir un fichier XLSX Excel 2007 et à récupérer son nom 
 Prêt à aller plus loin ? Expérimentez différentes fonctionnalités d'Aspose.Cells et découvrez comment elles peuvent améliorer vos applications Java.
 
 ## Section FAQ
-1. **Quelle est la différence entre les fichiers XLS et XLSX ?**
-   - XLS est un ancien format Excel, tandis que XLSX est un nouveau format basé sur XML introduit dans Excel 2007.
-2. **Puis-je utiliser Aspose.Cells avec d'autres formats de feuille de calcul comme CSV ou ODS ?**
-   - Oui, Aspose.Cells prend en charge divers formats de fichiers au-delà d'Excel.
-3. **Comment gérer les exceptions lors de l’ouverture de fichiers ?**
-   - Utilisez des blocs try-catch pour gérer les exceptions telles que `FileNotFoundException`.
-4. **Existe-t-il une limite à la taille des fichiers Excel que je peux traiter avec Aspose.Cells ?**
-   - La bibliothèque est conçue pour gérer de grands ensembles de données, mais les performances peuvent varier en fonction des ressources de votre système.
-5. **Puis-je modifier un fichier Excel après l'avoir ouvert avec Aspose.Cells ?**
-   - Absolument ! Vous pouvez modifier et enregistrer les modifications apportées au classeur grâce aux nombreuses fonctionnalités d'Aspose.Cells.
+
+**Quelle est la différence entre les fichiers XLS et XLSX ?**  
+XLS est un ancien format Excel, tandis que XLSX est un nouveau format basé sur XML introduit dans Excel 2007.
+
+**Puis-je utiliser Aspose.Cells avec d'autres formats de feuille de calcul comme CSV ou ODS ?**  
+Oui, Aspose.Cells prend en charge divers formats de fichiers au-delà d'Excel.
+
+**Comment gérer les exceptions lors de l’ouverture de fichiers ?**  
+Utilisez des blocs try-catch pour gérer les exceptions telles que `FileNotFoundException`.
+
+**Existe-t-il une limite à la taille des fichiers Excel que je peux traiter avec Aspose.Cells ?**  
+La bibliothèque est conçue pour gérer de grands ensembles de données, mais les performances peuvent varier en fonction des ressources de votre système.
+
+**Puis-je modifier un fichier Excel après l'avoir ouvert avec Aspose.Cells ?**  
+Absolument ! Vous pouvez modifier et enregistrer les modifications apportées au classeur grâce aux nombreuses fonctionnalités d'Aspose.Cells.
 
 ## Ressources
 - [Documentation Java d'Aspose.Cells](https://reference.aspose.com/cells/java/)

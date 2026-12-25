@@ -135,16 +135,21 @@ I den här handledningen har du lärt dig hur du ställer in radhöjder i ett Ex
 Experimentera med andra Aspose.Cells-funktioner för att ytterligare automatisera och optimera dina kalkylbladsuppgifter. Fördjupa dig i deras dokumentation för mer avancerade funktioner!
 
 ## FAQ-sektion
-1. **Hur ställer jag in individuella radhöjder?**
-   - Använda `getCells().setRowHeight(row, height)` metod där `row` är indexet och `height` i poäng.
-2. **Kan jag justera kolumnbredderna på liknande sätt?**
-   - Ja, använd `setColumnWidth(columnIndex, widthInPoints)` för kolumner.
-3. **Vad händer om min Aspose.Cells-version är föråldrad?**
-   - Uppdatera dina beroenden till den senaste stabila versionen för att få tillgång till nya funktioner och buggfixar.
-4. **Hur hanterar jag undantag under filoperationer?**
-   - Implementera try-catch-block runt filoperationer för att hantera fel på ett smidigt sätt.
-5. **Var kan jag hitta fler exempel på hur man använder Aspose.Cells?**
-   - Utforska den officiella [Aspose.Cells Java-referens](https://reference.aspose.com/cells/java/) för omfattande guider och kodexempel.
+
+**Hur ställer jag in individuella radhöjder?**  
+Använda `getCells().setRowHeight(row, height)` metod där `row` är indexet och `height` i poäng.
+
+**Kan jag justera kolumnbredderna på liknande sätt?**  
+Ja, använd `setColumnWidth(columnIndex, widthInPoints)` för kolumner.
+
+**Vad händer om min Aspose.Cells-version är föråldrad?**  
+Uppdatera dina beroenden till den senaste stabila versionen för att få tillgång till nya funktioner och buggfixar.
+
+**Hur hanterar jag undantag under filoperationer?**  
+Implementera try-catch-block runt filoperationer för att hantera fel på ett smidigt sätt.
+
+**Var kan jag hitta fler exempel på hur man använder Aspose.Cells?**  
+Utforska den officiella [Aspose.Cells Java-referens](https://reference.aspose.com/cells/java/) för omfattande guider och kodexempel.
 
 ## Resurser
 - **Dokumentation**: [Aspose.Cells Java-referens](https://reference.aspose.com/cells/java/)

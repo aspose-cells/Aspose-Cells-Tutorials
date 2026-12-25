@@ -183,11 +183,12 @@ W tym przewodniku dowiedziałeś się, jak wykluczyć makra VBA z skoroszytów p
 Gotowy do wdrożenia tego rozwiązania? Zacznij od bezpłatnego okresu próbnego już dziś!
 
 ## Sekcja FAQ
-1. **Jak skonfigurować Aspose.Cells bez Mavena lub Gradle?**
-   - Pobierz plik JAR z [Pobieranie Aspose](https://releases.aspose.com/cells/java/)i ręcznie dodaj go do ścieżki kompilacji swojego projektu.
 
-2. **Czy mogę wykluczyć inne komponenty oprócz makr VBA?**
-   - Tak, dostosuj `LoadFilter` opcje umożliwiające odpowiednie filtrowanie różnych komponentów skoroszytu.
+**Jak skonfigurować Aspose.Cells bez Mavena lub Gradle?**  
+Pobierz plik JAR z [Pobieranie Aspose](https://releases.aspose.com/cells/java/)i ręcznie dodaj go do ścieżki kompilacji swojego projektu.
 
-3. **Co zrobić, jeśli po filtrowaniu mój skoroszyt nadal zawiera kod VBA?**
-   - Upewnij się, że ścieżka do pliku jest prawidłowa i sprawdź, czy `LoadOptions` są poprawnie skonfigurowane.
+**Czy mogę wykluczyć inne komponenty oprócz makr VBA?**  
+Tak, dostosuj `LoadFilter` opcje umożliwiające odpowiednie filtrowanie różnych komponentów skoroszytu.
+
+**Co zrobić, jeśli po filtrowaniu mój skoroszyt nadal zawiera kod VBA?**  
+Upewnij się, że ścieżka do pliku jest prawidłowa i sprawdź, czy `LoadOptions` są poprawnie skonfigurowane.

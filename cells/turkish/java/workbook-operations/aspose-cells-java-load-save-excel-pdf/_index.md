@@ -126,16 +126,21 @@ Bu eğitimde, grafik verilerini hariç tutarak Excel çalışma kitaplarını na
 Sonraki adımlar arasında Aspose.Cells'in daha gelişmiş özelliklerini keşfetmek veya bu çözümü daha büyük uygulamalara entegre etmek yer alıyor.
 
 ## SSS Bölümü
-1. **'Dosya bulunamadı' hatasıyla karşılaşırsam ne olur?**
-   - Dosya yollarının doğru olduğundan emin olun `dataDir` Ve `outDir` doğru şekilde ayarlanmıştır.
-2. **Belirli sayfaları PDF olarak nasıl kaydedebilirim?**
-   - Faydalanmak `Workbook.save(String fileName, int[] sheetIndexes, PdfSaveOptions opts)` sayfa dizinlerini belirtmek için.
-3. **Grafikleri hariç tutmanın dışında filtre uygulamanın bir yolu var mı?**
-   - Evet, değiştirin `LoadFilter` farklı çalışma kitabı bileşenlerini hariç tutma veya dahil etme seçenekleri.
-4. **Aspose.Cells for Java'yı ticari projelerde kullanabilir miyim?**
-   - Kesinlikle! Projenizin ihtiyaçlarına uygun lisansı Aspose'dan satın alabilirsiniz.
-5. **Büyük çalışma kitaplarını nasıl verimli bir şekilde yönetebilirim?**
-   - Bellek kullanımını etkili bir şekilde yönetmek için akış API'lerini kullanmayı ve uygun yükleme seçeneklerini ayarlamayı düşünün.
+
+**'Dosya bulunamadı' hatasıyla karşılaşırsam ne olur?**  
+Dosya yollarının doğru olduğundan emin olun `dataDir` Ve `outDir` doğru şekilde ayarlanmıştır.
+
+**Belirli sayfaları PDF olarak nasıl kaydedebilirim?**  
+Faydalanmak `Workbook.save(String fileName, int[] sheetIndexes, PdfSaveOptions opts)` sayfa dizinlerini belirtmek için.
+
+**Grafikleri hariç tutmanın dışında filtre uygulamanın bir yolu var mı?**  
+Evet, değiştirin `LoadFilter` farklı çalışma kitabı bileşenlerini hariç tutma veya dahil etme seçenekleri.
+
+**Aspose.Cells for Java'yı ticari projelerde kullanabilir miyim?**  
+Kesinlikle! Projenizin ihtiyaçlarına uygun lisansı Aspose'dan satın alabilirsiniz.
+
+**Büyük çalışma kitaplarını nasıl verimli bir şekilde yönetebilirim?**  
+Bellek kullanımını etkili bir şekilde yönetmek için akış API'lerini kullanmayı ve uygun yükleme seçeneklerini ayarlamayı düşünün.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/cells/java/)

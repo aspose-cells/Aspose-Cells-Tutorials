@@ -129,16 +129,21 @@ Seguendo questa guida, hai imparato come disabilitare efficacemente gli script d
 Esplora altre funzionalità di Aspose.Cells controllando [documentazione ufficiale](https://reference.aspose.com/cells/java/) o sperimentando diverse manipolazioni della cartella di lavoro.
 
 ## Sezione FAQ
-1. **Cosa sono i frame script?**
-   - Gli script frame sono segmenti di codice JavaScript incorporati nei file HTML che possono eseguire varie funzioni quando caricati in un browser.
-2. **Posso continuare a manipolare le cartelle di lavoro dopo aver disabilitato le esportazioni degli script?**
-   - Sì, la manipolazione della cartella di lavoro è indipendente dalle impostazioni di esportazione dello script.
-3. **Devo acquistare Aspose.Cells per usufruire di tutte le funzionalità?**
-   - Sebbene molte funzionalità siano disponibili in modalità di prova, alcune funzionalità avanzate richiedono una licenza.
-4. **Aspose.Cells è adatto a set di dati di grandi dimensioni?**
-   - Assolutamente sì. Gestisce in modo efficiente cartelle di lavoro di grandi dimensioni con adeguate pratiche di gestione delle risorse.
-5. **Dove posso ottenere supporto se riscontro problemi?**
-   - Visita il [Forum di Aspose](https://forum.aspose.com/c/cells/9) per il supporto della comunità e dei professionisti.
+
+**Cosa sono i frame script?**  
+Gli script frame sono segmenti di codice JavaScript incorporati nei file HTML che possono eseguire varie funzioni quando caricati in un browser.
+
+**Posso continuare a manipolare le cartelle di lavoro dopo aver disabilitato le esportazioni degli script?**  
+Sì, la manipolazione della cartella di lavoro è indipendente dalle impostazioni di esportazione dello script.
+
+**Devo acquistare Aspose.Cells per usufruire di tutte le funzionalità?**  
+Sebbene molte funzionalità siano disponibili in modalità di prova, alcune funzionalità avanzate richiedono una licenza.
+
+**Aspose.Cells è adatto a set di dati di grandi dimensioni?**  
+Assolutamente sì. Gestisce in modo efficiente cartelle di lavoro di grandi dimensioni con adeguate pratiche di gestione delle risorse.
+
+**Dove posso ottenere supporto se riscontro problemi?**  
+Visita il [Forum di Aspose](https://forum.aspose.com/c/cells/9) per il supporto della comunità e dei professionisti.
 
 ## Risorse
 - **Documentazione**: [Riferimento Java per Aspose.Cells](https://reference.aspose.com/cells/java/)

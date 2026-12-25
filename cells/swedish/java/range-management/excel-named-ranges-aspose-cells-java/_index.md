@@ -160,20 +160,20 @@ Du har nu bemästrat hur du skapar och använder namngivna områden med Aspose.C
 
 ## FAQ-sektion
 
-1. **Hur uppdaterar jag ett namngivet område?**
-   - Åtkomst till `Name` objekt med hjälp av `getNames().get(index)` och modifiera dess `RefersTo` egendom.
-   
-2. **Kan namngivna områden sträcka sig över flera celler?**
-   - Ja, du kan ställa in `RefersTo` till ett cellområde som `"=Sheet1!$A$3:$B$10"`.
+**Hur uppdaterar jag ett namngivet område?**  
+Åtkomst till `Name` objekt med hjälp av `getNames().get(index)` och modifiera dess `RefersTo` egendom.
 
-3. **Vad händer om min formel inte uppdateras automatiskt?**
-   - Se till att du ringer `book.calculateFormula()` efter att ha ställt in värden eller formler.
+**Kan namngivna områden sträcka sig över flera celler?**  
+Ja, du kan ställa in `RefersTo` till ett cellområde som `"=Sheet1!$A$3:$B$10"`.
 
-4. **Hur tar jag bort ett namngivet område?**
-   - Använda `worksheets.getNames().remove(index)` där `index` är positionen för det namngivna området i samlingen.
+**Vad händer om min formel inte uppdateras automatiskt?**  
+Se till att du ringer `book.calculateFormula()` efter att ha ställt in värden eller formler.
 
-5. **Finns det någon gräns för antalet namngivna intervall?**
-   - Även om de är tekniskt begränsade, beror praktiska begränsningar på din arbetsbok's komplexitet och storlek.
+**Hur tar jag bort ett namngivet område?**  
+Använda `worksheets.getNames().remove(index)` där `index` är positionen för det namngivna området i samlingen.
+
+**Finns det någon gräns för antalet namngivna intervall?**  
+Även om de är tekniskt begränsade, beror praktiska begränsningar på din arbetsbok's komplexitet och storlek.
 
 ## Resurser
 

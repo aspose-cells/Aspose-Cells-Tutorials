@@ -170,16 +170,21 @@ In diesem Tutorial haben wir untersucht, wie man Designfarben in Excel mit Aspos
 Als Nächstes können Sie mit weiteren Funktionen von Aspose.Cells experimentieren oder die Änderungen in Ihre bestehenden Projekte integrieren. Erwägen Sie die Nutzung zusätzlicher Funktionen wie Diagrammbearbeitung oder Formelberechnungen.
 
 ## FAQ-Bereich
-1. **Welche Java-Versionen sind mit Aspose.Cells kompatibel?**
-   - Aspose.Cells für Java ist mit JDK 8 und höher kompatibel.
-2. **Wie erhalte ich eine temporäre Lizenz für Aspose.Cells?**
-   - Beantragen Sie eine vorläufige Lizenz [Hier](https://purchase.aspose.com/temporary-license/).
-3. **Können Designfarben in mehreren Blättern gleichzeitig geändert werden?**
-   - Ja, indem Sie jedes Arbeitsblatt durchlaufen und Änderungen anwenden.
-4. **Welche Probleme treten häufig beim programmgesteuerten Ändern von Excel-Dateien auf?**
-   - Zu den häufigsten Problemen zählen Dateibeschädigungen, wenn die Arbeitsmappe nicht richtig gespeichert wird, oder Speicherfehler bei großen Dateien.
-5. **Gibt es eine Möglichkeit, Designänderungen vor dem Speichern des Dokuments in der Vorschau anzuzeigen?**
-   - Obwohl Aspose.Cells keine direkte Vorschaufunktion bietet, können Sie temporäre Versionen Ihrer Excel-Datei zu Testzwecken speichern.
+
+**Welche Java-Versionen sind mit Aspose.Cells kompatibel?**  
+Aspose.Cells für Java ist mit JDK 8 und höher kompatibel.
+
+**Wie erhalte ich eine temporäre Lizenz für Aspose.Cells?**  
+Beantragen Sie eine vorläufige Lizenz [Hier](https://purchase.aspose.com/temporary-license/).
+
+**Können Designfarben in mehreren Blättern gleichzeitig geändert werden?**  
+Ja, indem Sie jedes Arbeitsblatt durchlaufen und Änderungen anwenden.
+
+**Welche Probleme treten häufig beim programmgesteuerten Ändern von Excel-Dateien auf?**  
+Zu den häufigsten Problemen zählen Dateibeschädigungen, wenn die Arbeitsmappe nicht richtig gespeichert wird, oder Speicherfehler bei großen Dateien.
+
+**Gibt es eine Möglichkeit, Designänderungen vor dem Speichern des Dokuments in der Vorschau anzuzeigen?**  
+Obwohl Aspose.Cells keine direkte Vorschaufunktion bietet, können Sie temporäre Versionen Ihrer Excel-Datei zu Testzwecken speichern.
 
 ## Ressourcen
 - [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/java/)

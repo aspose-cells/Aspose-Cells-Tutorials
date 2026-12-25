@@ -167,16 +167,21 @@ Zu den nächsten Schritten gehört die Erkundung erweiterter Funktionen von Aspo
 **Sind Sie bereit, die Implementierung dieser Techniken auszuprobieren?** Gehen Sie zu [Aspose-Dokumentation](https://reference.aspose.com/cells/java/) für weitere Informationen und laden Sie die Bibliothek von ihrem [offiziellen Website](https://releases.aspose.com/cells/java/).
 
 ## FAQ-Bereich
-1. **Wofür wird Aspose.Cells für Java verwendet?**
-   - Es ist eine leistungsstarke Bibliothek zum Erstellen, Ändern und Konvertieren von Excel-Dateien in Java-Anwendungen.
-2. **Kann ich Aspose.Cells verwenden, ohne eine Lizenz zu erwerben?**
-   - Ja, Sie können es mit eingeschränkter Funktionalität mithilfe einer kostenlosen Testversion oder einer temporären Lizenz verwenden.
-3. **Wie wende ich Stile auf mehrere Zellen gleichzeitig an?**
-   - Verwenden Sie Schleifen oder Bereichsobjekte, um Stile effizient auf einen Zellbereich anzuwenden.
-4. **Gibt es Unterstützung für andere Dateiformate außer Excel?**
-   - Aspose.Cells unterstützt verschiedene Formate wie CSV, ODS und mehr.
-5. **Welche Vorteile bietet das Zusammenführen von Zellen in Excel-Dateien?**
-   - Durch das Zusammenführen wird die Lesbarkeit verbessert, indem Informationen in einzelnen Zellen zusammengefasst werden. Dies ist ideal für Überschriften oder kombinierte Datenfelder.
+
+**Wofür wird Aspose.Cells für Java verwendet?**  
+Es ist eine leistungsstarke Bibliothek zum Erstellen, Ändern und Konvertieren von Excel-Dateien in Java-Anwendungen.
+
+**Kann ich Aspose.Cells verwenden, ohne eine Lizenz zu erwerben?**  
+Ja, Sie können es mit eingeschränkter Funktionalität mithilfe einer kostenlosen Testversion oder einer temporären Lizenz verwenden.
+
+**Wie wende ich Stile auf mehrere Zellen gleichzeitig an?**  
+Verwenden Sie Schleifen oder Bereichsobjekte, um Stile effizient auf einen Zellbereich anzuwenden.
+
+**Gibt es Unterstützung für andere Dateiformate außer Excel?**  
+Aspose.Cells unterstützt verschiedene Formate wie CSV, ODS und mehr.
+
+**Welche Vorteile bietet das Zusammenführen von Zellen in Excel-Dateien?**  
+Durch das Zusammenführen wird die Lesbarkeit verbessert, indem Informationen in einzelnen Zellen zusammengefasst werden. Dies ist ideal für Überschriften oder kombinierte Datenfelder.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/cells/java/)

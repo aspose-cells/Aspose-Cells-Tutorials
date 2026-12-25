@@ -175,16 +175,20 @@ Az Aspose.Cells funkcióinak további felfedezéséhez érdemes lehet belemerül
 
 ## GYIK szekció
 
-1. **Mire használják az IStreamProvider-t?**
-   - A fájlexportálás során az egyéni adatfolyam-feldolgozás kezelésére szolgál, így szabályozható az adatok írásának módja és helye.
-2. **Hogyan telepítem az Aspose.Cells-t egy Maven projektbe?**
-   - Adja hozzá a fent megadott függőségi kódrészletet a `pom.xml`.
-3. **Exportálhatok Excel fájlokat HTML-től eltérő formátumba?**
-   - Igen, az Aspose.Cells több fájlformátumot is támogat, például PDF-et, CSV-t és egyebeket.
-4. **Milyen előnyei vannak az Aspose.Cells Java-ban való használatának?**
-   - Kiterjedt funkcionalitást, nagy teljesítményt és egyszerű használatot kínál az Excel fájlok Java alkalmazásokban történő kezeléséhez.
-5. **Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**
-   - Optimalizálja a streamszolgáltató implementációját a memóriahasználat hatékony kezelése érdekében, és szükség esetén fontolja meg az adatok darabokban történő feldolgozását.
+**Mire használják az IStreamProvider-t?**  
+A fájlexportálás során az egyéni adatfolyam-feldolgozás kezelésére szolgál, így szabályozható az adatok írásának módja és helye.
+
+**Hogyan telepítem az Aspose.Cells-t egy Maven projektbe?**  
+Adja hozzá a fent megadott függőségi kódrészletet a `pom.xml`.
+
+**Exportálhatok Excel fájlokat HTML-től eltérő formátumba?**  
+Igen, az Aspose.Cells több fájlformátumot is támogat, például PDF-et, CSV-t és egyebeket.
+
+**Milyen előnyei vannak az Aspose.Cells Java-ban való használatának?**  
+Kiterjedt funkcionalitást, nagy teljesítményt és egyszerű használatot kínál az Excel fájlok Java alkalmazásokban történő kezeléséhez.
+
+**Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**  
+Optimalizálja a streamszolgáltató implementációját a memóriahasználat hatékony kezelése érdekében, és szükség esetén fontolja meg az adatok darabokban történő feldolgozását.
 
 ## Erőforrás
 

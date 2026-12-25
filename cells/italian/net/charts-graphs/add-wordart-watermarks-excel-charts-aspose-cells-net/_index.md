@@ -166,16 +166,20 @@ In questo tutorial abbiamo spiegato come aggiungere filigrane WordArt ai grafici
 
 ## Sezione FAQ
 
-1. **Che cos'è Aspose.Cells per .NET?**
-   - Una libreria che consente agli sviluppatori di creare, manipolare e convertire file Excel nelle applicazioni .NET.
-2. **Come posso ottenere una licenza temporanea per Aspose.Cells?**
-   - Visita il [Sito web di Aspose](https://purchase.aspose.com/temporary-license/) per richiedere una licenza temporanea.
-3. **Posso aggiungere filigrane a più grafici contemporaneamente?**
-   - Sì, scorri i grafici nel tuo foglio di lavoro e applica frammenti di codice simili a ciascun grafico.
-4. **Quali formati supporta Aspose.Cells per il salvataggio dei file?**
-   - Supporta vari formati di file Excel come XLSX, XLS, CSV, tra gli altri.
-5. **Come posso assicurarmi che la mia filigrana sia visibile ma non invadente?**
-   - Regola la trasparenza e la dimensione del carattere del WordArt per ottenere un equilibrio tra visibilità e sottigliezza.
+**Che cos'è Aspose.Cells per .NET?**  
+Una libreria che consente agli sviluppatori di creare, manipolare e convertire file Excel nelle applicazioni .NET.
+
+**Come posso ottenere una licenza temporanea per Aspose.Cells?**  
+Visita il [Sito web di Aspose](https://purchase.aspose.com/temporary-license/) per richiedere una licenza temporanea.
+
+**Posso aggiungere filigrane a più grafici contemporaneamente?**  
+Sì, scorri i grafici nel tuo foglio di lavoro e applica frammenti di codice simili a ciascun grafico.
+
+**Quali formati supporta Aspose.Cells per il salvataggio dei file?**  
+Supporta vari formati di file Excel come XLSX, XLS, CSV, tra gli altri.
+
+**Come posso assicurarmi che la mia filigrana sia visibile ma non invadente?**  
+Regola la trasparenza e la dimensione del carattere del WordArt per ottenere un equilibrio tra visibilità e sottigliezza.
 
 ## Risorse
 - [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/net/)

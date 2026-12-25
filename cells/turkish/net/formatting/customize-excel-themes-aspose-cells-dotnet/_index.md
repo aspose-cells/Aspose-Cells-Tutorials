@@ -131,16 +131,21 @@ Bu öğreticiyi takip ederek, Aspose.Cells for .NET kullanarak Excel temaların�
 
 ## SSS Bölümü
 ### Sık Sorulan Sorular
-1. **Özel bir temada kullanabileceğim maksimum renk sayısı nedir?**
-   - Excel'in tema yapısı tarafından tanımlandığı gibi, bir temada en fazla 12 belirli renk kullanılabilir.
-2. **Excel dosyasındaki birden fazla çalışma sayfasına tema uygulayabilir miyim?**
-   - Evet, çalışma kitabındaki tüm sayfalara temalar tanımlayabilir ve uygulayabilirsiniz.
-3. **Mevcut bir temayı yeni renklerle nasıl güncellerim?**
-   - Renk dizinizi yeniden tanımlayın ve arayın `CustomTheme` yine çalışma kitabınıza.
-4. **Aspose.Cells for .NET kullanırken herhangi bir sınırlama var mı?**
-   - Güçlü olmasına rağmen, performans sistem kaynaklarına ve dosya karmaşıklığına bağlı olarak değişebilir.
-5. **Sorun yaşarsam nereden destek alabilirim?**
-   - Ziyaret edin [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9) yardım için.
+
+**Özel bir temada kullanabileceğim maksimum renk sayısı nedir?**  
+Excel'in tema yapısı tarafından tanımlandığı gibi, bir temada en fazla 12 belirli renk kullanılabilir.
+
+**Excel dosyasındaki birden fazla çalışma sayfasına tema uygulayabilir miyim?**  
+Evet, çalışma kitabındaki tüm sayfalara temalar tanımlayabilir ve uygulayabilirsiniz.
+
+**Mevcut bir temayı yeni renklerle nasıl güncellerim?**  
+Renk dizinizi yeniden tanımlayın ve arayın `CustomTheme` yine çalışma kitabınıza.
+
+**Aspose.Cells for .NET kullanırken herhangi bir sınırlama var mı?**  
+Güçlü olmasına rağmen, performans sistem kaynaklarına ve dosya karmaşıklığına bağlı olarak değişebilir.
+
+**Sorun yaşarsam nereden destek alabilirim?**  
+Ziyaret edin [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9) yardım için.
 
 ## Kaynaklar
 - **Belgeler:** Ayrıntılı kılavuzları keşfedin [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/)

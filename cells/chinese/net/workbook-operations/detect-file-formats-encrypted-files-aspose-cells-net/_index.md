@@ -122,16 +122,22 @@ public static void Run()
 - 探索 Aspose.Cells 的其他功能以进一步增强应用程序的功能。
 **号召性用语**：尝试在您的下一个项目中实施此解决方案 - 您的数据处理流程将感谢您！
 ## 常见问题解答部分
-1. **Aspose.Cells 可以检测哪些文件格式？**
-   - Aspose.Cells 可以检测各种 Excel 文件格式，包括 XLSX、XLS 和 CSV。
-2. **我可以将 Aspose.Cells for .NET 与 Excel 以外的加密文件一起使用吗？**
-   - 本教程专门介绍使用 Aspose.Cells for .NET 加密的 Excel 文件。
-3. **使用 Aspose.Cells 检测文件格式是否需要许可证？**
-   - 建议获得许可证才能使用全部功能并消除试用限制，但免费版本提供基本功能。
-4. **如何处理格式检测过程中的错误？**
-   - 确保您的密码正确。使用 try-catch 块来优雅地处理异常。
-5. **我可以将 Aspose.Cells 与其他文件处理库集成吗？**
-   - 是的，Aspose.Cells 可以与其他库一起工作以增强文档处理能力。
+
+**Aspose.Cells 可以检测哪些文件格式？**  
+Aspose.Cells 可以检测各种 Excel 文件格式，包括 XLSX、XLS 和 CSV。
+
+**我可以将 Aspose.Cells for .NET 与 Excel 以外的加密文件一起使用吗？**  
+本教程专门介绍使用 Aspose.Cells for .NET 加密的 Excel 文件。
+
+**使用 Aspose.Cells 检测文件格式是否需要许可证？**  
+建议获得许可证才能使用全部功能并消除试用限制，但免费版本提供基本功能。
+
+**如何处理格式检测过程中的错误？**  
+确保您的密码正确。使用 try-catch 块来优雅地处理异常。
+
+**我可以将 Aspose.Cells 与其他文件处理库集成吗？**  
+是的，Aspose.Cells 可以与其他库一起工作以增强文档处理能力。
+
 ## 资源
 - [文档](https://reference.aspose.com/cells/net/)
 - [下载](https://releases.aspose.com/cells/net/)

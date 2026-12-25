@@ -127,16 +127,21 @@ Bây giờ bạn đã thành thạo cách tùy chỉnh nhãn biểu đồ trong 
 Bước tiếp theo? Khám phá thêm những gì Aspose.Cells cung cấp bằng cách tìm hiểu tài liệu toàn diện hoặc thử nghiệm các tính năng khác như kiểu biểu đồ và định dạng nâng cao.
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Cells for .NET được sử dụng để làm gì?**
-   - Đây là thư viện dùng để tự động hóa các tác vụ Excel trong các ứng dụng .NET, bao gồm tạo, sửa đổi và xuất bảng tính.
-2. **Tôi có thể tùy chỉnh biểu đồ khác ngoài biểu đồ hình tròn không?**
-   - Có, phương pháp này có thể áp dụng cho biểu đồ thanh, biểu đồ đường và các loại biểu đồ phức tạp hơn.
-3. **Bản địa hóa hoạt động như thế nào với Aspose.Cells?**
-   - Bằng cách sử dụng `GlobalizationSettings`bạn có thể tùy chỉnh nội dung dựa trên các thiết lập văn hóa được xác định bởi mã định danh địa phương (LCID).
-4. **Có thể xử lý các tệp Excel lớn một cách hiệu quả không?**
-   - Hoàn toàn có thể, Aspose.Cells hỗ trợ nhiều kỹ thuật tối ưu hóa khác nhau để xử lý các tập dữ liệu lớn.
-5. **Tôi phải làm gì nếu nhãn biểu đồ không thay đổi như mong đợi?**
-   - Kiểm tra lại của bạn `GetOtherName` phương pháp logic và đảm bảo ngôn ngữ hệ thống của sổ làm việc phù hợp với mong đợi của bạn.
+
+**Aspose.Cells for .NET được sử dụng để làm gì?**  
+Đây là thư viện dùng để tự động hóa các tác vụ Excel trong các ứng dụng .NET, bao gồm tạo, sửa đổi và xuất bảng tính.
+
+**Tôi có thể tùy chỉnh biểu đồ khác ngoài biểu đồ hình tròn không?**  
+Có, phương pháp này có thể áp dụng cho biểu đồ thanh, biểu đồ đường và các loại biểu đồ phức tạp hơn.
+
+**Bản địa hóa hoạt động như thế nào với Aspose.Cells?**  
+Bằng cách sử dụng `GlobalizationSettings`bạn có thể tùy chỉnh nội dung dựa trên các thiết lập văn hóa được xác định bởi mã định danh địa phương (LCID).
+
+**Có thể xử lý các tệp Excel lớn một cách hiệu quả không?**  
+Hoàn toàn có thể, Aspose.Cells hỗ trợ nhiều kỹ thuật tối ưu hóa khác nhau để xử lý các tập dữ liệu lớn.
+
+**Tôi phải làm gì nếu nhãn biểu đồ không thay đổi như mong đợi?**  
+Kiểm tra lại của bạn `GetOtherName` phương pháp logic và đảm bảo ngôn ngữ hệ thống của sổ làm việc phù hợp với mong đợi của bạn.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

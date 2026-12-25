@@ -129,16 +129,21 @@ W tym samouczku nauczyłeś się, jak załadować skoroszyt programu Excel i wye
 Rozważ zapoznanie się z dodatkowymi funkcjami, takimi jak odczytywanie, modyfikowanie lub zapisywanie plików Excel w różnych formatach przy użyciu Aspose.Cells.
 
 ## Sekcja FAQ
-1. **Czy mogę używać Aspose.Cells dla Java bez licencji?**
-   - Tak, możesz zacząć od bezpłatnego okresu próbnego, ale może on mieć ograniczenia. Rozważ uzyskanie tymczasowej lub komercyjnej licencji na pełną funkcjonalność.
-2. **Jakie inne formaty plików obsługuje Aspose.Cells?**
-   - Oprócz plików Excel, Aspose.Cells obsługuje pliki CSV, ODS i inne. Zapoznaj się z [dokumentacja](https://reference.aspose.com/cells/java/) Więcej szczegółów.
-3. **Jak efektywnie obsługiwać duże zbiory danych w Javie, używając Aspose.Cells?**
-   - Przydziel odpowiednią ilość pamięci i rozważ przetwarzanie danych w mniejszych fragmentach lub partiach.
-4. **Czy podczas eksportowania danych dostępne jest wsparcie dla niestandardowych struktur XML?**
-   - Tak, możesz dostosować dane wyjściowe XML według własnych potrzeb, manipulując skoroszytem i jego zawartością przed eksportem.
-5. **Gdzie mogę uzyskać pomoc, jeśli napotkam problemy?**
-   - Aby uzyskać pomoc, odwiedź stronę [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9) gdzie możesz zadać pytania i znaleźć rozwiązania od innych użytkowników.
+
+**Czy mogę używać Aspose.Cells dla Java bez licencji?**  
+Tak, możesz zacząć od bezpłatnego okresu próbnego, ale może on mieć ograniczenia. Rozważ uzyskanie tymczasowej lub komercyjnej licencji na pełną funkcjonalność.
+
+**Jakie inne formaty plików obsługuje Aspose.Cells?**  
+Oprócz plików Excel, Aspose.Cells obsługuje pliki CSV, ODS i inne. Zapoznaj się z [dokumentacja](https://reference.aspose.com/cells/java/) Więcej szczegółów.
+
+**Jak efektywnie obsługiwać duże zbiory danych w Javie, używając Aspose.Cells?**  
+Przydziel odpowiednią ilość pamięci i rozważ przetwarzanie danych w mniejszych fragmentach lub partiach.
+
+**Czy podczas eksportowania danych dostępne jest wsparcie dla niestandardowych struktur XML?**  
+Tak, możesz dostosować dane wyjściowe XML według własnych potrzeb, manipulując skoroszytem i jego zawartością przed eksportem.
+
+**Gdzie mogę uzyskać pomoc, jeśli napotkam problemy?**  
+Aby uzyskać pomoc, odwiedź stronę [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9) gdzie możesz zadać pytania i znaleźć rozwiązania od innych użytkowników.
 
 ## Zasoby
 - **Dokumentacja**:Przeglądaj szczegółowe przewodniki i odniesienia do API na stronie [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/java/).

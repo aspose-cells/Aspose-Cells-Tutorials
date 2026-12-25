@@ -137,16 +137,21 @@ Sekarang, Anda seharusnya sudah memiliki pemahaman yang kuat tentang cara menggu
 **Cselekvésre ösztönzés:** Cobalah menerapkan solusi ini dengan kumpulan data Anda hari ini, dan lihat perbedaannya!
 
 ## GYIK szekció
-1. **Bagaimana cara menangani file Excel yang besar tanpa kehabisan memori?** 
-   - Gunakan pemrosesan batch dan optimalkan pengaturan memori Java untuk mengelola sumber daya secara efektif.
-2. **Bisakah saya menghapus baris kosong juga menggunakan Aspose.Cells?**
-   - Igen, használd a `deleteBlankRows()` metode yang mirip dengan `deleteBlankColumns()` untuk manajemen baris.
-3. **Apa yang harus saya lakukan jika saya menemui kesalahan selama implementasi?**
-   - Periksa dependensi, jalur file, dan pastikan versi pustaka yang benar digunakan. Konsultasikan [Aspose dokumentáció](https://reference.aspose.com/cells/java/) útmutatásért.
-4. **Apakah Aspose.Cells kompatibel dengan semua format Excel?**
-   - Ya, ini mendukung berbagai format termasuk XLSX, XLS, CSV, dan banyak lagi.
-5. **Di mana saya dapat menemukan dukungan jika saya memerlukan bantuan?**
-   - Látogassa meg a [Aspose fórumok](https://forum.aspose.com/c/cells/9) untuk bantuan komunitas atau hubungi dukungan Aspose secara langsung.
+
+**Bagaimana cara menangani file Excel yang besar tanpa kehabisan memori?**  
+Gunakan pemrosesan batch dan optimalkan pengaturan memori Java untuk mengelola sumber daya secara efektif.
+
+**Bisakah saya menghapus baris kosong juga menggunakan Aspose.Cells?**  
+Igen, használd a `deleteBlankRows()` metode yang mirip dengan `deleteBlankColumns()` untuk manajemen baris.
+
+**Apa yang harus saya lakukan jika saya menemui kesalahan selama implementasi?**  
+Periksa dependensi, jalur file, dan pastikan versi pustaka yang benar digunakan. Konsultasikan [Aspose dokumentáció](https://reference.aspose.com/cells/java/) útmutatásért.
+
+**Apakah Aspose.Cells kompatibel dengan semua format Excel?**  
+Ya, ini mendukung berbagai format termasuk XLSX, XLS, CSV, dan banyak lagi.
+
+**Di mana saya dapat menemukan dukungan jika saya memerlukan bantuan?**  
+Látogassa meg a [Aspose fórumok](https://forum.aspose.com/c/cells/9) untuk bantuan komunitas atau hubungi dukungan Aspose secara langsung.
 
 ## Erőforrás
 - **Dokumentáció:** Jelajahi panduan terperinci di [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

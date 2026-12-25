@@ -114,16 +114,21 @@ By following this guide, you've learned how to disable the compatibility checker
 - Integrate Aspose.Cells into a larger Java project to automate Excel operations.
 
 ## FAQ Section
-1. **What is the compatibility checker in Excel?**
-   - It alerts users about potential issues when an Excel file created in newer versions is opened in older ones.
-2. **How does disabling it affect my files?**
-   - Disabling it prevents warnings but doesn't remove unsupported features, which might cause errors if used.
-3. **Can I still use other Aspose.Cells features after disabling the compatibility checker?**
-   - Yes, this setting only affects compatibility checks and not access to other features.
-4. **Is there a performance difference when the compatibility checker is disabled?**
-   - Disabling it may slightly improve performance by skipping additional checks during file saving/loading.
-5. **Do I need a license for all Aspose.Cells functionalities?**
-   - A temporary or full license is required to use advanced features without limitations.
+
+**What is the compatibility checker in Excel?**  
+It alerts users about potential issues when an Excel file created in newer versions is opened in older ones.
+
+**How does disabling it affect my files?**  
+Disabling it prevents warnings but doesn't remove unsupported features, which might cause errors if used.
+
+**Can I still use other Aspose.Cells features after disabling the compatibility checker?**  
+Yes, this setting only affects compatibility checks and not access to other features.
+
+**Is there a performance difference when the compatibility checker is disabled?**  
+Disabling it may slightly improve performance by skipping additional checks during file saving/loading.
+
+**Do I need a license for all Aspose.Cells functionalities?**  
+A temporary or full license is required to use advanced features without limitations.
 
 ## Resources
 - [Aspose.Cells Java Documentation](https://reference.aspose.com/cells/java/)

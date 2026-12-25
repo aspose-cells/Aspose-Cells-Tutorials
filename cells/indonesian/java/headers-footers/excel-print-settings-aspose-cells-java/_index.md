@@ -168,11 +168,15 @@ Dengan menguasai fitur pengaturan cetak ini menggunakan Aspose.Cells Java, Anda 
 **Következő lépések**: Bereksperimenlah dengan pengaturan yang berbeda untuk melihat bagaimana pengaturan tersebut memengaruhi kasus penggunaan spesifik Anda. Pertimbangkan untuk menjelajahi fitur yang lebih canggih yang tersedia di Aspose.Cells untuk penyesuaian lebih lanjut.
 
 ## GYIK szekció
-1. **Dapatkah saya mengatur area cetak secara dinamis berdasarkan data?**
-   - Ya, Anda dapat menentukan dan mengatur area cetak secara terprogram menggunakan logika berbasis data.
-2. **Bagaimana cara menangani beberapa lembar kerja dengan pengaturan cetak yang berbeda?**
-   - Anda dapat mengulang setiap lembar kerja di buku kerja Anda dan menerapkan pengaturan cetak tertentu sesuai kebutuhan.
-3. **Bagaimana jika dokumen cetak saya terlihat tidak benar?**
-   - Periksa konfigurasi pengaturan cetak Anda, seperti ukuran halaman, orientasi, dan margin, untuk memastikan semuanya sesuai dengan harapan Anda.
-4. **Apakah Aspose.Cells cocok untuk pemrosesan Excel skala besar?**
-   - Tentu saja! Dirancang untuk menangani kumpulan data besar secara efisien.
+
+**Dapatkah saya mengatur area cetak secara dinamis berdasarkan data?**  
+Ya, Anda dapat menentukan dan mengatur area cetak secara terprogram menggunakan logika berbasis data.
+
+**Bagaimana cara menangani beberapa lembar kerja dengan pengaturan cetak yang berbeda?**  
+Anda dapat mengulang setiap lembar kerja di buku kerja Anda dan menerapkan pengaturan cetak tertentu sesuai kebutuhan.
+
+**Bagaimana jika dokumen cetak saya terlihat tidak benar?**  
+Periksa konfigurasi pengaturan cetak Anda, seperti ukuran halaman, orientasi, dan margin, untuk memastikan semuanya sesuai dengan harapan Anda.
+
+**Apakah Aspose.Cells cocok untuk pemrosesan Excel skala besar?**  
+Tentu saja! Dirancang untuk menangani kumpulan data besar secara efisien.

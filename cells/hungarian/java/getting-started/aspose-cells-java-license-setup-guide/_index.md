@@ -168,20 +168,20 @@ Készen állsz arra, hogy ezeket a megoldásokat megvalósítsd a projektjeidben
 
 ## GYIK szekció
 
-1. **Mi történik, ha nem állítok be licencet az Aspose.Cells-hez?**
-   - Érvényes licenc nélkül az Aspose.Cells próbaverziós módban működik, bizonyos funkciókra és fájlméretre vonatkozó korlátozásokkal.
+**Mi történik, ha nem állítok be licencet az Aspose.Cells-hez?**  
+Érvényes licenc nélkül az Aspose.Cells próbaverziós módban működik, bizonyos funkciókra és fájlméretre vonatkozó korlátozásokkal.
 
-2. **Frissíthetem a licencemet a vásárlás után?**
-   - Igen, megújíthatja vagy frissítheti licencét az Aspose weboldalán keresztül a támogatás meghosszabbításához vagy a verziók frissítéséhez.
+**Frissíthetem a licencemet a vásárlás után?**  
+Igen, megújíthatja vagy frissítheti licencét az Aspose weboldalán keresztül a támogatás meghosszabbításához vagy a verziók frissítéséhez.
 
-3. **Hol találok részletes dokumentációt a speciális funkciókról?**
-   - Részletes útmutatók és API-referenciák érhetők el a következő címen: [Aspose dokumentáció](https://reference.aspose.com/cells/java/).
+**Hol találok részletes dokumentációt a speciális funkciókról?**  
+Részletes útmutatók és API-referenciák érhetők el a következő címen: [Aspose dokumentáció](https://reference.aspose.com/cells/java/).
 
-4. **Mi van, ha az alkalmazásom licencelési hibát dob?**
-   - Ellenőrizd a licencfájl elérési útját, győződj meg arról, hogy az Aspose.Cells verziója kompatibilis a licenccel, és ellenőrizd, hogy helyesen alkalmaztad-e.
+**Mi van, ha az alkalmazásom licencelési hibát dob?**  
+Ellenőrizd a licencfájl elérési útját, győződj meg arról, hogy az Aspose.Cells verziója kompatibilis a licenccel, és ellenőrizd, hogy helyesen alkalmaztad-e.
 
-5. **Hogyan kaphatok támogatást, ha problémákba ütközöm?**
-   - Látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9) segítségért a közösség tagjaitól és a hivatalos támogató személyzettől.
+**Hogyan kaphatok támogatást, ha problémákba ütközöm?**  
+Látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9) segítségért a közösség tagjaitól és a hivatalos támogató személyzettől.
 
 ## Erőforrás
 - **Dokumentáció**Merüljön el mélyebben az Aspose.Cells funkcióiban a következő címen: [Aspose dokumentáció](https://reference.aspose.com/cells/java/).

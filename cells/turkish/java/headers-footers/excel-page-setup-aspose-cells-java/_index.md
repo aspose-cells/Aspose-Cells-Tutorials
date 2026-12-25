@@ -202,20 +202,20 @@ Bu çözümü uygulamaya hazır mısınız? Bugün bir Excel dosyası yapıland�
 
 ## SSS Bölümü
 
-1. **Java için Aspose.Cells kullanmanın başlıca faydaları nelerdir?**
-   - Karmaşık Excel işlemlerini basitleştirir, performansı artırır ve kapsamlı biçimlendirme seçenekleri sunar.
+**Java için Aspose.Cells kullanmanın başlıca faydaları nelerdir?**  
+Karmaşık Excel işlemlerini basitleştirir, performansı artırır ve kapsamlı biçimlendirme seçenekleri sunar.
 
-2. **Aspose.Cells'i bulut uygulamalarıyla kullanabilir miyim?**
-   - Evet! Aspose, bulut tabanlı çözümlere entegrasyona olanak tanıyan bir Bulut API'si sunuyor.
+**Aspose.Cells'i bulut uygulamalarıyla kullanabilir miyim?**  
+Evet! Aspose, bulut tabanlı çözümlere entegrasyona olanak tanıyan bir Bulut API'si sunuyor.
 
-3. **Büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**
-   - Verileri parçalar halinde işleyin ve bellek kullanımını etkili bir şekilde yönetmek için akışlardan yararlanın.
+**Büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**  
+Verileri parçalar halinde işleyin ve bellek kullanımını etkili bir şekilde yönetmek için akışlardan yararlanın.
 
-4. **Aspose.Cells kullanılarak Excel belgelerinde birden fazla dil desteği var mı?**
-   - Kesinlikle, çalışma sayfası veya çalışma kitabı seviyesine göre farklı dil ayarları uygulayabilirsiniz.
+**Aspose.Cells kullanılarak Excel belgelerinde birden fazla dil desteği var mı?**  
+Kesinlikle, çalışma sayfası veya çalışma kitabı seviyesine göre farklı dil ayarları uygulayabilirsiniz.
 
-5. **Sayfa seçeneklerini ayarlarken hatayla karşılaşırsam ne olur?**
-   - Resmi kontrol edin [Aspose Forum](https://forum.aspose.com/c/cells/9) Sorun giderme ipuçları ve topluluk desteği için.
+**Sayfa seçeneklerini ayarlarken hatayla karşılaşırsam ne olur?**  
+Resmi kontrol edin [Aspose Forum](https://forum.aspose.com/c/cells/9) Sorun giderme ipuçları ve topluluk desteği için.
 
 ## Kaynaklar
 

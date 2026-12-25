@@ -170,18 +170,6 @@ Ahora ha dominado **cómo copiar un gráfico** entre hojas de cálculo usando As
 
 ¿Listo para poner su conocimiento en práctica? [Intente implementar la solución ahora](https://reference.aspose.com/cells/java/).
 
-## Sección de preguntas frecuentes
-1. **¿Para qué se usa Aspose.Cells para Java?**  
-   - Es una biblioteca que le permite crear, modificar y convertir archivos Excel programáticamente.  
-2. **¿Puedo usar Aspose.Cells en aplicaciones comerciales?**  
-   - Sí, pero asegúrese de tener la licencia adecuada.  
-3. **¿Cómo manejo archivos Excel grandes con Aspose.Cells?**  
-   - Use técnicas de gestión de memoria como disponer de objetos no utilizados.  
-4. **¿Es posible copiar gráficos entre libros de trabajo?**  
-   - Aunque este tutorial cubre la copia dentro de un libro, se aplican métodos similares para operaciones entre libros.  
-5. **¿Cuáles son los requisitos del sistema para usar Aspose.Cells?**  
-   - Un SDK de Java compatible y un IDE que soporte desarrollo Java.  
-
 ## Preguntas frecuentes
 
 **P: ¿El método `addCopy` conserva el formato del gráfico?**  
@@ -198,6 +186,21 @@ Ahora ha dominado **cómo copiar un gráfico** entre hojas de cálculo usando As
 
 **P: ¿Qué versiones de Java son compatibles?**  
 **R:** Aspose.Cells para Java es compatible con JDK 8 y posteriores.
+
+**P: ¿Para qué se usa Aspose.Cells para Java?**  
+**R:** Es una biblioteca que le permite crear, modificar y convertir archivos Excel programáticamente.  
+
+**P: ¿Puedo usar Aspose.Cells en aplicaciones comerciales?**  
+**R:** Sí, pero asegúrese de tener la licencia adecuada.  
+
+**P: ¿Cómo manejo archivos Excel grandes con Aspose.Cells?**  
+**R:** Use técnicas de gestión de memoria como disponer de objetos no utilizados.  
+
+**P: ¿Es posible copiar gráficos entre libros de trabajo?**  
+**R:** Aunque este tutorial cubre la copia dentro de un libro, se aplican métodos similares para operaciones entre libros.  
+
+**P: ¿Cuáles son los requisitos del sistema para usar Aspose.Cells?**  
+**R:** Un SDK de Java compatible y un IDE que soporte desarrollo Java.  
 
 ## Recursos
 - [Documentación de Aspose.Cells](https://reference.aspose.com/cells/java/)

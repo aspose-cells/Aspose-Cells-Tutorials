@@ -167,16 +167,21 @@ wbk.save(outDir + "mergingcells_out.ods");
 **準備好嘗試實施這些技術了嗎？** 前往 [Aspose 文檔](https://reference.aspose.com/cells/java/) 進一步閱讀並從他們的圖書館下載 [官方網站](https://releases。aspose.com/cells/java/).
 
 ## 常見問題部分
-1. **Aspose.Cells for Java 用於什麼？**
-   - 它是一個用於在 Java 應用程式中建立、修改和轉換 Excel 檔案的強大程式庫。
-2. **我可以在不購買許可證的情況下使用 Aspose.Cells 嗎？**
-   - 是的，您可以使用免費試用版或臨時授權來使用其有限的功能。
-3. **如何一次將樣式套用到多個儲存格？**
-   - 使用循環或範圍物件可以有效地將樣式套用至儲存格範圍。
-4. **除了 Excel 之外，還支援其他文件格式嗎？**
-   - Aspose.Cells 支援各種格式，如 CSV、ODS 等。
-5. **在 Excel 檔案中合併儲存格有什麼好處？**
-   - 合併透過將資訊整合到單一儲存格中來提高可讀性，非常適合標題或組合資料欄位。
+
+**Aspose.Cells for Java 用於什麼？**  
+它是一個用於在 Java 應用程式中建立、修改和轉換 Excel 檔案的強大程式庫。
+
+**我可以在不購買許可證的情況下使用 Aspose.Cells 嗎？**  
+是的，您可以使用免費試用版或臨時授權來使用其有限的功能。
+
+**如何一次將樣式套用到多個儲存格？**  
+使用循環或範圍物件可以有效地將樣式套用至儲存格範圍。
+
+**除了 Excel 之外，還支援其他文件格式嗎？**  
+Aspose.Cells 支援各種格式，如 CSV、ODS 等。
+
+**在 Excel 檔案中合併儲存格有什麼好處？**  
+合併透過將資訊整合到單一儲存格中來提高可讀性，非常適合標題或組合資料欄位。
 
 ## 資源
 - [文件](https://reference.aspose.com/cells/java/)

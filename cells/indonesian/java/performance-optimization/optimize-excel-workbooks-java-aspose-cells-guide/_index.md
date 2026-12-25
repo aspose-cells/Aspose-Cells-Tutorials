@@ -185,10 +185,13 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara mengelola dan mengopti
 Siap untuk memulai? Terapkan solusi ini pada proyek Anda berikutnya dan rasakan kekuatan penanganan Excel yang optimal!
 
 ## GYIK szekció
-1. **Apa itu Aspose.Cells untuk Java?**
-   - Pustaka yang canggih untuk mengelola file Excel secara terprogram, menawarkan fitur ekstensif untuk pembuatan, modifikasi, dan penyimpanan buku kerja.
-2. **Bagaimana LightCellsDataProvider meningkatkan kinerja?**
-   - Menyediakan cara yang hemat memori untuk menangani kumpulan data besar dengan mengalirkan data alih-alih memuat semuanya ke dalam memori sekaligus.
-3. **Ingyenesen használhatom az Aspose.Cells-t?**
-   - Ya, Anda dapat mengunduh lisensi sementara untuk tujuan evaluasi atau membeli lisensi penuh untuk penggunaan komersial.
+
+**Apa itu Aspose.Cells untuk Java?**  
+Pustaka yang canggih untuk mengelola file Excel secara terprogram, menawarkan fitur ekstensif untuk pembuatan, modifikasi, dan penyimpanan buku kerja.
+
+**Bagaimana LightCellsDataProvider meningkatkan kinerja?**  
+Menyediakan cara yang hemat memori untuk menangani kumpulan data besar dengan mengalirkan data alih-alih memuat semuanya ke dalam memori sekaligus.
+
+**Ingyenesen használhatom az Aspose.Cells-t?**  
+Ya, Anda dapat mengunduh lisensi sementara untuk tujuan evaluasi atau membeli lisensi penuh untuk penggunaan komersial.
 4. **Apa manfaat utamanya?

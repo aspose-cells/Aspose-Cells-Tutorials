@@ -155,16 +155,20 @@ Essayez de mettre en œuvre la solution vous-même avec un essai gratuit et expl
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Cells pour Java ?**
-   - Il s'agit d'une bibliothèque robuste qui permet le traitement de feuilles de calcul dans les applications Java.
-2. **Puis-je également utiliser Aspose.Cells pour convertir des fichiers Excel ?**
-   - Oui, il prend en charge divers formats, notamment Excel et Numbers.
-3. **L’utilisation d’Aspose.Cells entraîne-t-elle des frais ?**
-   - Un essai gratuit est disponible ; pour les fonctionnalités étendues, l'achat d'une licence est requis.
-4. **Comment gérer les erreurs lors du chargement d’une feuille de calcul ?**
-   - Assurez-vous que le chemin du fichier est correct et que vous utilisez des formats pris en charge.
-5. **Quelle est la configuration système requise pour exécuter Aspose.Cells ?**
-   - Java 8 ou supérieur est recommandé ; aucune contrainte matérielle spécifique au-delà des besoins typiques de l'application.
+**Qu'est-ce qu'Aspose.Cells pour Java ?**  
+Il s'agit d'une bibliothèque robuste qui permet le traitement de feuilles de calcul dans les applications Java.
+
+**Puis-je également utiliser Aspose.Cells pour convertir des fichiers Excel ?**  
+Oui, il prend en charge divers formats, notamment Excel et Numbers.
+
+**L’utilisation d’Aspose.Cells entraîne-t-elle des frais ?**  
+Un essai gratuit est disponible ; pour les fonctionnalités étendues, l'achat d'une licence est requis.
+
+**Comment gérer les erreurs lors du chargement d’une feuille de calcul ?**  
+Assurez-vous que le chemin du fichier est correct et que vous utilisez des formats pris en charge.
+
+**Quelle est la configuration système requise pour exécuter Aspose.Cells ?**  
+Java 8 ou supérieur est recommandé ; aucune contrainte matérielle spécifique au-delà des besoins typiques de l'application.
 
 ## Ressources
 

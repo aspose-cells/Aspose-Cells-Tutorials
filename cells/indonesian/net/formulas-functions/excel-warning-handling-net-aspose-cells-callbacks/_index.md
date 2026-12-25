@@ -147,20 +147,20 @@ Siap untuk menyempurnakan aplikasi Anda? Pelajari lebih dalam dokumentasi Aspose
 
 ## GYIK szekció
 
-1. **Apa penggunaan utama IWarningCallback di Aspose.Cells?**
-   - Digunakan untuk menangkap dan menangani peringatan selama operasi buku kerja, seperti memuat berkas dengan nama duplikat.
+**Apa penggunaan utama IWarningCallback di Aspose.Cells?**  
+Digunakan untuk menangkap dan menangani peringatan selama operasi buku kerja, seperti memuat berkas dengan nama duplikat.
 
-2. **Bisakah saya menangani beberapa jenis peringatan?**
-   - Ya, Anda dapat memperluas `Warning` metode untuk mengelola berbagai jenis peringatan dengan memeriksa terhadap berbagai jenis `WarningType` értékek.
+**Bisakah saya menangani beberapa jenis peringatan?**  
+Ya, Anda dapat memperluas `Warning` metode untuk mengelola berbagai jenis peringatan dengan memeriksa terhadap berbagai jenis `WarningType` értékek.
 
-3. **Hogyan szerezhetek ideiglenes licencet az Aspose.Cells-hez?**
-   - Látogassa meg a [ideiglenes licencoldal](https://purchase.aspose.com/temporary-license/) és kövesse a megadott utasításokat.
+**Hogyan szerezhetek ideiglenes licencet az Aspose.Cells-hez?**  
+Látogassa meg a [ideiglenes licencoldal](https://purchase.aspose.com/temporary-license/) és kövesse a megadott utasításokat.
 
-4. **Apa yang perlu saya pertimbangkan saat mengintegrasikan solusi ini ke aplikasi yang sudah ada?**
-   - Pastikan mekanisme penanganan kesalahan dan pencatatan aplikasi Anda kompatibel dengan manajemen peringatan Aspose.Cells.
+**Apa yang perlu saya pertimbangkan saat mengintegrasikan solusi ini ke aplikasi yang sudah ada?**  
+Pastikan mekanisme penanganan kesalahan dan pencatatan aplikasi Anda kompatibel dengan manajemen peringatan Aspose.Cells.
 
-5. **Apakah ada batasan berapa banyak file Excel yang dapat diproses secara bersamaan menggunakan Aspose.Cells?**
-   - Meskipun tidak ada batasan yang melekat, kinerja akan bergantung pada sumber daya sistem dan praktik manajemen memori.
+**Apakah ada batasan berapa banyak file Excel yang dapat diproses secara bersamaan menggunakan Aspose.Cells?**  
+Meskipun tidak ada batasan yang melekat, kinerja akan bergantung pada sumber daya sistem dan praktik manajemen memori.
 
 ## Erőforrás
 

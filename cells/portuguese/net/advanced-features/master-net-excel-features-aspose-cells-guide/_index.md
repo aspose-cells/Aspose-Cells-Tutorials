@@ -159,20 +159,21 @@ book.Save(outputFilePath);
 Ao seguir este guia, você adquiriu insights sobre como configurar diretórios, criar pastas de trabalho, gerenciar intervalos protegidos e salvar arquivos usando o Aspose.Cells para .NET. Essas habilidades são cruciais para qualquer desenvolvedor que trabalhe com Excel em um ambiente .NET. Para explorar melhor os recursos do Aspose.Cells, considere explorar suas [documentação](https://reference.aspose.com/cells/net/) ou experimentar outros recursos.
 
 ## Seção de perguntas frequentes
-1. **Como instalo o Aspose.Cells para .NET?**
-   - Use o comando .NET CLI `dotnet add package Aspose.Cells` ou do Gerenciador de Pacotes `Install-Package Aspose.Cells`.
-   
-2. **Posso proteger uma pasta de trabalho inteira, não apenas uma planilha?**
-   - Sim, você pode aplicar proteção nos níveis de planilha e pasta de trabalho usando métodos semelhantes.
-   
-3. **Quais são alguns problemas comuns ao configurar diretórios?**
-   - Garanta que os caminhos estejam corretamente definidos e acessíveis ao ambiente de execução do seu aplicativo.
-   
-4. **Como obtenho uma licença de teste gratuita para o Aspose.Cells?**
-   - Visite o [Licença Temporária](https://purchase.aspose.com/temporary-license/) página para solicitar uma licença temporária.
-   
-5. **Aspose.Cells pode ser usado em aplicativos web?**
-   - Com certeza! O Aspose.Cells é compatível com vários ambientes .NET, incluindo ASP.NET para desenvolvimento de aplicativos web.
+
+**Como instalo o Aspose.Cells para .NET?**  
+Use o comando .NET CLI `dotnet add package Aspose.Cells` ou do Gerenciador de Pacotes `Install-Package Aspose.Cells`.
+
+**Posso proteger uma pasta de trabalho inteira, não apenas uma planilha?**  
+Sim, você pode aplicar proteção nos níveis de planilha e pasta de trabalho usando métodos semelhantes.
+
+**Quais são alguns problemas comuns ao configurar diretórios?**  
+Garanta que os caminhos estejam corretamente definidos e acessíveis ao ambiente de execução do seu aplicativo.
+
+**Como obtenho uma licença de teste gratuita para o Aspose.Cells?**  
+Visite o [Licença Temporária](https://purchase.aspose.com/temporary-license/) página para solicitar uma licença temporária.
+
+**Aspose.Cells pode ser usado em aplicativos web?**  
+Com certeza! O Aspose.Cells é compatível com vários ambientes .NET, incluindo ASP.NET para desenvolvimento de aplicativos web.
 
 ## Recursos
 - **Documentação**: [Documentação do Aspose.Cells para .NET](https://reference.aspose.com/cells/net/)

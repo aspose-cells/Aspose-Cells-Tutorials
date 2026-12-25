@@ -129,20 +129,20 @@ Ora che hai imparato a trovare efficacemente celle contenenti numeri e stringhe 
 
 ## Sezione FAQ
 
-1. **A cosa serve Aspose.Cells per .NET?**
-   - È una libreria per la gestione dei file Excel, che consente di creare, modificare ed estrarre dati a livello di programmazione.
+**A cosa serve Aspose.Cells per .NET?**  
+È una libreria per la gestione dei file Excel, che consente di creare, modificare ed estrarre dati a livello di programmazione.
 
-2. **Come faccio a installare Aspose.Cells nel mio progetto .NET?**
-   - Per aggiungerlo come dipendenza, utilizzare i comandi .NET CLI o Package Manager Console forniti sopra.
+**Come faccio a installare Aspose.Cells nel mio progetto .NET?**  
+Per aggiungerlo come dipendenza, utilizzare i comandi .NET CLI o Package Manager Console forniti sopra.
 
-3. **Posso cercare celle utilizzando stringhe parziali?**
-   - Sì, impostando `opts.LookAtType` A `LookAtType.Contains`.
+**Posso cercare celle utilizzando stringhe parziali?**  
+Sì, impostando `opts.LookAtType` A `LookAtType.Contains`.
 
-4. **Cosa devo fare se la mia ricerca non restituisce risultati?**
-   - Controlla attentamente il tipo di dati e i valori che stai cercando; assicurati che siano presenti nel tuo set di dati.
+**Cosa devo fare se la mia ricerca non restituisce risultati?**  
+Controlla attentamente il tipo di dati e i valori che stai cercando; assicurati che siano presenti nel tuo set di dati.
 
-5. **Aspose.Cells è solo per applicazioni .NET?**
-   - Sebbene questo tutorial si concentri su .NET, Aspose fornisce anche librerie per altre piattaforme come Java e Python.
+**Aspose.Cells è solo per applicazioni .NET?**  
+Sebbene questo tutorial si concentri su .NET, Aspose fornisce anche librerie per altre piattaforme come Java e Python.
 
 ## Risorse
 - [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/net/)

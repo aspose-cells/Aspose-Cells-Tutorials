@@ -184,20 +184,21 @@ workbook.save(outDir + "/MVBAorMacroCode_out.xlsm");
 **Eylem Çağrısı:** Aspose.Cells for Java ücretsiz denemesini bugün indirin ve VBA iş akışlarınızı otomatikleştirmeye başlayın!
 
 ## SSS Bölümü (H2)
-1. **Excel dosyalarında VBA modülü olmayan durumları nasıl yönetirim?**  
-   Çalışma kitabınızda herhangi bir VBA projesi yoksa, `getVbaProject()` çağrısı `null` dönecektir.
 
-2. **Bu yöntemle birden fazla çalışma kitabını aynı anda değiştirebilir miyim?**  
-   Evet, dosya yolu koleksiyonunu döngüyle işleyerek aynı mantığı her bir çalışma kitabına uygulayabilirsiniz.
+**Excel dosyalarında VBA modülü olmayan durumları nasıl yönetirim?**  
+Çalışma kitabınızda herhangi bir VBA projesi yoksa, `getVbaProject()` çağrısı `null` dönecektir.
 
-3. **Aspose.Cells for Java ile hangi Java sürümleri uyumludur?**  
-   En iyi performans ve uyumluluk için JDK 8 veya daha yeni bir sürüm önerilir.
+**Bu yöntemle birden fazla çalışma kitabını aynı anda değiştirebilir miyim?**  
+Evet, dosya yolu koleksiyonunu döngüyle işleyerek aynı mantığı her bir çalışma kitabına uygulayabilirsiniz.
 
-4. **Çalışma kitabımda hiç VBA modülü yoksa yeni bir modül oluşturabilir miyim?**  
-   Kesinlikle. Yeni bir modül oluşturmak için `workbook.getVbaProject().addModule("ModuleName")` kullanın.
+**Aspose.Cells for Java ile hangi Java sürümleri uyumludur?**  
+En iyi performans ve uyumluluk için JDK 8 veya daha yeni bir sürüm önerilir.
 
-5. **Excel dosyalarına programlı erişimde dosya izinleri nasıl yönetilir?**  
-   Uygulamanızın hedef dizinlerde okuma/yazma izinlerine sahip olduğundan ve dosyaların başka bir süreç tarafından kilitli olmadığından emin olun.
+**Çalışma kitabımda hiç VBA modülü yoksa yeni bir modül oluşturabilir miyim?**  
+Kesinlikle. Yeni bir modül oluşturmak için `workbook.getVbaProject().addModule("ModuleName")` kullanın.
+
+**Excel dosyalarına programlı erişimde dosya izinleri nasıl yönetilir?**  
+Uygulamanızın hedef dizinlerde okuma/yazma izinlerine sahip olduğundan ve dosyaların başka bir süreç tarafından kilitli olmadığından emin olun.
 
 ## Kaynaklar
 - [Aspose.Cells Java Documentation](https://reference.aspose.com/cells/java/)

@@ -182,14 +182,14 @@ Javasoljuk, hogy próbálja meg megvalósítani ezeket a megoldásokat a projekt
 
 ## GYIK szekció
 
-1. **Hogyan szerezhetek ideiglenes jogosítványt?**
-   - Látogatás [Az Aspose ideiglenes engedély oldala](https://purchase.aspose.com/temporary-license/) és kövesse az utasításokat az ingyenes próbaverzió igényléséhez.
+**Hogyan szerezhetek ideiglenes jogosítványt?**  
+Látogatás [Az Aspose ideiglenes engedély oldala](https://purchase.aspose.com/temporary-license/) és kövesse az utasításokat az ingyenes próbaverzió igényléséhez.
 
-2. **Használhatok egyéni betűtípusokat Excel fájlokban anélkül, hogy PDF-ként menteném őket?**
-   - Igen, az egyéni betűtípusok közvetlenül használhatók az Excel-munkafüzetekben renderelési célokra.
+**Használhatok egyéni betűtípusokat Excel fájlokban anélkül, hogy PDF-ként menteném őket?**  
+Igen, az egyéni betűtípusok közvetlenül használhatók az Excel-munkafüzetekben renderelési célokra.
 
-3. **Mi van, ha az egyéni betűtípusok könyvtára helytelen?**
-   - Győződjön meg arról, hogy az elérési út pontos; ellenkező esetben az alapértelmezett betűtípusok kerülhetnek felhasználásra, ami inkonzisztenciákhoz vezethet.
+**Mi van, ha az egyéni betűtípusok könyvtára helytelen?**  
+Győződjön meg arról, hogy az elérési út pontos; ellenkező esetben az alapértelmezett betűtípusok kerülhetnek felhasználásra, ami inkonzisztenciákhoz vezethet.
 
-4. **Hogyan frissíthetem az Aspose.Cells fájlt Mavenben?**
-   - Változtassa meg a verziószámot a `pom.xml` fájlt a legújabb kiadásra és a függőségek frissítésére.
+**Hogyan frissíthetem az Aspose.Cells fájlt Mavenben?**  
+Változtassa meg a verziószámot a `pom.xml` fájlt a legújabb kiadásra és a függőségek frissítésére.

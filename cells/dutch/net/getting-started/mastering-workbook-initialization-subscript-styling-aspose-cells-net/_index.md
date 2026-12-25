@@ -141,20 +141,20 @@ Je hebt geleerd hoe je een werkmap initialiseert en subscript-stijlen toepast me
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Cells voor .NET?**
-   - Een bibliotheek waarmee ontwikkelaars Excel-bestanden programmatisch kunnen lezen, schrijven en bewerken in .NET-toepassingen.
+**Wat is Aspose.Cells voor .NET?**  
+Een bibliotheek waarmee ontwikkelaars Excel-bestanden programmatisch kunnen lezen, schrijven en bewerken in .NET-toepassingen.
 
-2. **Hoe pas ik superscript-stijl toe in plaats van subscript?**
-   - Stel de `style.Font.IsSuperscript` eigendom van `true`.
+**Hoe pas ik superscript-stijl toe in plaats van subscript?**  
+Stel de `style.Font.IsSuperscript` eigendom van `true`.
 
-3. **Kan Aspose.Cells grote Excel-bestanden efficiënt verwerken?**
-   - Ja, met de juiste geheugenbeheer- en batchverwerkingstechnieken.
+**Kan Aspose.Cells grote Excel-bestanden efficiënt verwerken?**  
+Ja, met de juiste geheugenbeheer- en batchverwerkingstechnieken.
 
-4. **Is er een gratis versie van Aspose.Cells voor .NET?**
-   - Er is een beperkte proeflicentie beschikbaar, maar voor volledige functionaliteit in productieomgevingen is een betaalde licentie vereist.
+**Is er een gratis versie van Aspose.Cells voor .NET?**  
+Er is een beperkte proeflicentie beschikbaar, maar voor volledige functionaliteit in productieomgevingen is een betaalde licentie vereist.
 
-5. **Hoe converteer ik een Excel-bestand naar een ander formaat met Aspose.Cells?**
-   - Gebruik de `Workbook.Save()` methode waarbij het gewenste uitvoerformaat is opgegeven.
+**Hoe converteer ik een Excel-bestand naar een ander formaat met Aspose.Cells?**  
+Gebruik de `Workbook.Save()` methode waarbij het gewenste uitvoerformaat is opgegeven.
 
 ## Bronnen
 

@@ -167,23 +167,6 @@ workbook.save(outDir + "/DisplayBullets_out.xlsx");
 - **HTML không hiển thị** – Đảm bảo HTML hợp lệ và sử dụng các thuộc tính CSS được hỗ trợ; Aspose.Cells không hỗ trợ mọi quy tắc CSS.  
 - **Dấu đầu dòng không hiển thị** – Phông chữ Wingdings phải có sẵn trên máy tính nơi mở file Excel.
 
-## Phần Hỏi Đáp (FAQ)
-
-1. **Làm thế nào để xử lý các tập dữ liệu lớn với Aspose.Cells cho Java?**  
-   - Sử dụng xử lý theo lô và các kỹ thuật tối ưu bộ nhớ để quản lý workbook lớn một cách hiệu quả.
-
-2. **Tôi có thể tùy chỉnh kiểu phông chữ trong các ô HTML vượt quá những gì được trình bày ở đây không?**  
-   - Có, `setHtmlString` hỗ trợ một loạt các tùy chọn CSS cho việc định dạng văn bản phong phú.
-
-3. **Nếu workbook không lưu được do lỗi quyền, tôi nên làm gì?**  
-   - Đảm bảo ứng dụng của bạn có quyền ghi vào thư mục đầu ra đã chỉ định.
-
-4. **Làm sao để chuyển đổi file Excel giữa các định dạng khác nhau bằng Aspose.Cells?**  
-   - Sử dụng phương thức `save` với phần mở rộng file mong muốn (ví dụ: `.csv`, `.pdf`) hoặc các tùy chọn lưu riêng cho từng định dạng.
-
-5. **Có hỗ trợ các ngôn ngữ kịch bản khác ngoài Java với Aspose.Cells không?**  
-   - Có, Aspose.Cells có sẵn cho .NET, Python và các nền tảng khác.
-
 ## Câu hỏi thường gặp
 
 **H: Làm thế nào để **embed html in excel** các ô mà không dùng Wingdings cho dấu đầu dòng?**  
@@ -197,6 +180,21 @@ workbook.save(outDir + "/DisplayBullets_out.xlsx");
 
 **H: Phương pháp này có hoạt động với **generate excel file java** trên các nền tảng đám mây không?**  
 Đ: Hoàn toàn có thể. Thư viện thuần Java và hoạt động trong bất kỳ môi trường nào có JRE, bao gồm AWS Lambda, Azure Functions và Google Cloud Run.
+
+**H: Làm thế nào để xử lý các tập dữ liệu lớn với Aspose.Cells cho Java?**  
+Sử dụng xử lý theo lô và các kỹ thuật tối ưu bộ nhớ để quản lý workbook lớn một cách hiệu quả.
+
+**H: Tôi có thể tùy chỉnh kiểu phông chữ trong các ô HTML vượt quá những gì được trình bày ở đây không?**  
+Có, `setHtmlString` hỗ trợ một loạt các tùy chọn CSS cho việc định dạng văn bản phong phú.
+
+**H: Nếu workbook không lưu được do lỗi quyền, tôi nên làm gì?**  
+Đảm bảo ứng dụng của bạn có quyền ghi vào thư mục đầu ra đã chỉ định.
+
+**H: Làm sao để chuyển đổi file Excel giữa các định dạng khác nhau bằng Aspose.Cells?**  
+Sử dụng phương thức `save` với phần mở rộng file mong muốn (ví dụ: `.csv`, `.pdf`) hoặc các tùy chọn lưu riêng cho từng định dạng.
+
+**H: Có hỗ trợ các ngôn ngữ kịch bản khác ngoài Java với Aspose.Cells không?**  
+Có, Aspose.Cells có sẵn cho .NET, Python và các nền tảng khác.
 
 ## Tài nguyên
 

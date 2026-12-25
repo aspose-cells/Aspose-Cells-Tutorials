@@ -127,16 +127,21 @@ Met deze stap wordt uw geoptimaliseerde PDF-bestand naar de opgegeven directory 
 Door deze handleiding te volgen, hebt u geleerd hoe u een Excel-bestand in een `Workbook` object en sla het op als een geoptimaliseerde PDF met Aspose.Cells voor Java. Deze vaardigheden zijn van onschatbare waarde in veel professionele scenario's waar efficiëntie en kwaliteit voorop staan. Klaar om je vaardigheden verder te ontwikkelen? Ontdek de meer geavanceerde functies van Aspose.Cells!
 
 ## FAQ-sectie
-1. **Wat is de minimale versie van JDK die vereist is voor Aspose.Cells?**
-   - JDK 8 of hoger.
-2. **Hoe kan ik de PDF-bestandsgrootte verkleinen met Aspose.Cells?**
-   - Gebruik `PdfSaveOptions` met optimalisatietypen zoals `MINIMUM_SIZE`.
-3. **Kan Aspose.Cells complexe Excel-bestanden met macro's verwerken?**
-   - Ja, maar voor bepaalde functies is mogelijk een betaalde licentie vereist om de volledige functionaliteit te kunnen gebruiken.
-4. **Zit er een limiet aan het aantal werkbladen dat ik naar PDF kan converteren?**
-   - Er is geen inherente limiet, maar de prestaties kunnen variëren afhankelijk van de systeembronnen.
-5. **Hoe los ik problemen met het bestandspad in Aspose.Cells op?**
-   - Zorg ervoor dat alle mappen correct zijn gespecificeerd en toegankelijk zijn voor uw Java-toepassing.
+
+**Wat is de minimale versie van JDK die vereist is voor Aspose.Cells?**  
+JDK 8 of hoger.
+
+**Hoe kan ik de PDF-bestandsgrootte verkleinen met Aspose.Cells?**  
+Gebruik `PdfSaveOptions` met optimalisatietypen zoals `MINIMUM_SIZE`.
+
+**Kan Aspose.Cells complexe Excel-bestanden met macro's verwerken?**  
+Ja, maar voor bepaalde functies is mogelijk een betaalde licentie vereist om de volledige functionaliteit te kunnen gebruiken.
+
+**Zit er een limiet aan het aantal werkbladen dat ik naar PDF kan converteren?**  
+Er is geen inherente limiet, maar de prestaties kunnen variëren afhankelijk van de systeembronnen.
+
+**Hoe los ik problemen met het bestandspad in Aspose.Cells op?**  
+Zorg ervoor dat alle mappen correct zijn gespecificeerd en toegankelijk zijn voor uw Java-toepassing.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/cells/java/)

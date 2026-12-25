@@ -158,16 +158,22 @@ Workbook workbook = new Workbook();
 - 探索 Aspose.Cells for .NET 中可用的其他文件操作。
 **号召性用语：** 尝试在您的下一个项目中实施这些解决方案以简化数据处理流程！
 ## 常见问题解答部分
-1. **使用 Aspose.Cells 我可以将 Excel 工作簿保存为哪些格式？**
-   - XLS、XLSX、XLSB、ODS、PDF、HTML 和 SpreadsheetML。
-2. **使用 Aspose.Cells for .NET 是否需要付费？**
-   - 是的，虽然它提供免费试用，但您可能需要购买许可证才能延长使用时间。
-3. **我可以用这些格式保存包含复杂公式的工作簿吗？**
-   - 大多数格式都保留公式；但是，有些格式（如 PDF）不支持交互元素。
-4. **如何高效地管理大型 Excel 文件？**
-   - 使用专为增强性能而设计的 Aspose.Cells 功能来优化您的代码。
-5. **如果我保存的文件无法以其他格式正确显示，我该怎么办？**
-   - 验证所有数据是否与目标格式兼容并根据需要调整设置。
+
+**使用 Aspose.Cells 我可以将 Excel 工作簿保存为哪些格式？**  
+XLS、XLSX、XLSB、ODS、PDF、HTML 和 SpreadsheetML。
+
+**使用 Aspose.Cells for .NET 是否需要付费？**  
+是的，虽然它提供免费试用，但您可能需要购买许可证才能延长使用时间。
+
+**我可以用这些格式保存包含复杂公式的工作簿吗？**  
+大多数格式都保留公式；但是，有些格式（如 PDF）不支持交互元素。
+
+**如何高效地管理大型 Excel 文件？**  
+使用专为增强性能而设计的 Aspose.Cells 功能来优化您的代码。
+
+**如果我保存的文件无法以其他格式正确显示，我该怎么办？**  
+验证所有数据是否与目标格式兼容并根据需要调整设置。
+
 ## 资源
 - **文档：** [Aspose.Cells .NET文档](https://reference.aspose.com/cells/net/)
 - **下载：** [Aspose.Cells 发布](https://releases.aspose.com/cells/net/)

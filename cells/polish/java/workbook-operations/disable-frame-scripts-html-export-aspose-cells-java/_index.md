@@ -129,16 +129,21 @@ Dzięki temu przewodnikowi nauczyłeś się, jak skutecznie wyłączać skrypty 
 Odkryj więcej funkcji Aspose.Cells, sprawdzając [oficjalna dokumentacja](https://reference.aspose.com/cells/java/) lub eksperymentując z różnymi manipulacjami w skoroszycie.
 
 ## Sekcja FAQ
-1. **Czym są skrypty ramkowe?**
-   - Skrypty ramkowe to segmenty kodu JavaScript osadzone w plikach HTML, które po załadowaniu w przeglądarce mogą wykonywać różne funkcje.
-2. **Czy po wyłączeniu eksportu skryptów nadal będę mógł manipulować skoroszytami?**
-   - Tak, manipulowanie skoroszytem jest niezależne od ustawień eksportu skryptu.
-3. **Czy muszę kupić Aspose.Cells, aby korzystać ze wszystkich funkcji?**
-   - Chociaż wiele funkcji jest dostępnych w trybie próbnym, niektóre zaawansowane możliwości wymagają licencji.
-4. **Czy Aspose.Cells nadaje się do dużych zbiorów danych?**
-   - Zdecydowanie. Obsługuje duże skoroszyty wydajnie przy użyciu właściwych praktyk zarządzania zasobami.
-5. **Gdzie mogę uzyskać pomoc, jeśli napotkam problemy?**
-   - Odwiedź [Forum Aspose](https://forum.aspose.com/c/cells/9) o wsparcie społeczności i profesjonalistów.
+
+**Czym są skrypty ramkowe?**  
+Skrypty ramkowe to segmenty kodu JavaScript osadzone w plikach HTML, które po załadowaniu w przeglądarce mogą wykonywać różne funkcje.
+
+**Czy po wyłączeniu eksportu skryptów nadal będę mógł manipulować skoroszytami?**  
+Tak, manipulowanie skoroszytem jest niezależne od ustawień eksportu skryptu.
+
+**Czy muszę kupić Aspose.Cells, aby korzystać ze wszystkich funkcji?**  
+Chociaż wiele funkcji jest dostępnych w trybie próbnym, niektóre zaawansowane możliwości wymagają licencji.
+
+**Czy Aspose.Cells nadaje się do dużych zbiorów danych?**  
+Zdecydowanie. Obsługuje duże skoroszyty wydajnie przy użyciu właściwych praktyk zarządzania zasobami.
+
+**Gdzie mogę uzyskać pomoc, jeśli napotkam problemy?**  
+Odwiedź [Forum Aspose](https://forum.aspose.com/c/cells/9) o wsparcie społeczności i profesjonalistów.
 
 ## Zasoby
 - **Dokumentacja**: [Aspose.Cells Dokumentacja Java](https://reference.aspose.com/cells/java/)

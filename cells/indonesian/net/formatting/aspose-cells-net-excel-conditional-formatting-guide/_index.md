@@ -150,20 +150,21 @@ Selamat! Anda telah mempelajari cara menggunakan Aspose.Cells for .NET untuk men
 **Következő lépések:** Bereksperimenlah dengan berbagai jenis format bersyarat dan jelajahi dokumentasi ekstensif di [Aspose dokumentáció](https://reference.aspose.com/cells/net/).
 
 ## GYIK szekció
-1. **Bagaimana saya dapat menerapkan beberapa kondisi pada satu rentang sel?**
-   - Gunakan tambahan `AddCondition()` menyerukan setiap aturan dalam satu `FormatConditionCollection`.
 
-2. **Bisakah pemformatan bersyarat memengaruhi kinerja dengan kumpulan data besar?**
-   - Ya, batasi jumlah aturan dan ukuran rentang sel jika memungkinkan.
+**Bagaimana saya dapat menerapkan beberapa kondisi pada satu rentang sel?**  
+Gunakan tambahan `AddCondition()` menyerukan setiap aturan dalam satu `FormatConditionCollection`.
 
-3. **Apakah mungkin menggunakan Aspose.Cells tanpa membeli lisensi?**
-   - Anda dapat menggunakan uji coba gratis atau meminta lisensi sementara untuk tujuan evaluasi.
+**Bisakah pemformatan bersyarat memengaruhi kinerja dengan kumpulan data besar?**  
+Ya, batasi jumlah aturan dan ukuran rentang sel jika memungkinkan.
 
-4. **Apa saja kesalahan umum saat menyiapkan Aspose.Cells?**
-   - Pastikan semua namespace diimpor dengan benar dan pustaka terpasang dengan benar di proyek Anda.
+**Apakah mungkin menggunakan Aspose.Cells tanpa membeli lisensi?**  
+Anda dapat menggunakan uji coba gratis atau meminta lisensi sementara untuk tujuan evaluasi.
 
-5. **Bagaimana cara mengatur ulang pemformatan bersyarat jika diperlukan?**
-   - Hapus aturan yang ada menggunakan `sheet.ConditionalFormattings.RemoveAt(index)` atau hapus semua dengan `sheet.ConditionalFormattings.Clear()`.
+**Apa saja kesalahan umum saat menyiapkan Aspose.Cells?**  
+Pastikan semua namespace diimpor dengan benar dan pustaka terpasang dengan benar di proyek Anda.
+
+**Bagaimana cara mengatur ulang pemformatan bersyarat jika diperlukan?**  
+Hapus aturan yang ada menggunakan `sheet.ConditionalFormattings.RemoveAt(index)` atau hapus semua dengan `sheet.ConditionalFormattings.Clear()`.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

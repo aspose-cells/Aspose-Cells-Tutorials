@@ -162,20 +162,20 @@ In diesem Tutorial haben Sie gelernt, wie Sie die Seitenumbruchvorschau in Excel
 
 ## FAQ-Bereich (H2)
 
-1. **Was ist Aspose.Cells für Java?**
-   - Es handelt sich um eine leistungsstarke Bibliothek, mit der Sie Excel-Dateien programmgesteuert mit Java erstellen, ändern und konvertieren können.
-   
-2. **Wie verarbeite ich große Excel-Dateien effizient mit Aspose.Cells?**
-   - Verwenden Sie Streaming-Funktionen, um Daten in Blöcken zu verarbeiten, anstatt ganze Arbeitsmappen in den Speicher zu laden.
+**Was ist Aspose.Cells für Java?**  
+Es handelt sich um eine leistungsstarke Bibliothek, mit der Sie Excel-Dateien programmgesteuert mit Java erstellen, ändern und konvertieren können.
 
-3. **Kann ich Aspose.Cells für kommerzielle Zwecke verwenden?**
-   - Ja, aber Sie benötigen eine gültige Lizenz, wenn Sie es über den Testzeitraum hinaus verwenden möchten.
+**Wie verarbeite ich große Excel-Dateien effizient mit Aspose.Cells?**  
+Verwenden Sie Streaming-Funktionen, um Daten in Blöcken zu verarbeiten, anstatt ganze Arbeitsmappen in den Speicher zu laden.
 
-4. **Gibt es Support, wenn ich Probleme mit Aspose.Cells habe?**
-   - Sie erhalten Support über die [Aspose Forum](https://forum.aspose.com/c/cells/9).
+**Kann ich Aspose.Cells für kommerzielle Zwecke verwenden?**  
+Ja, aber Sie benötigen eine gültige Lizenz, wenn Sie es über den Testzeitraum hinaus verwenden möchten.
 
-5. **Welche Dateiformate unterstützt Aspose.Cells?**
-   - Es unterstützt eine breite Palette von Excel-bezogenen Formaten, darunter .xls, .xlsx und mehr.
+**Gibt es Support, wenn ich Probleme mit Aspose.Cells habe?**  
+Sie erhalten Support über die [Aspose Forum](https://forum.aspose.com/c/cells/9).
+
+**Welche Dateiformate unterstützt Aspose.Cells?**  
+Es unterstützt eine breite Palette von Excel-bezogenen Formaten, darunter .xls, .xlsx und mehr.
 
 ## Ressourcen
 

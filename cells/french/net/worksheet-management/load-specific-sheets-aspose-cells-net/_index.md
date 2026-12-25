@@ -142,20 +142,20 @@ Dans ce guide, vous avez appris à utiliser **Aspose.Cells pour .NET** Pour char
 
 ## Section FAQ
 
-1. **Comment puis-je m'assurer que seules des feuilles spécifiques sont chargées ?** 
-   Utiliser une coutume `LoadFilter` pour spécifier quelles feuilles doivent être traitées en fonction de leurs noms ou d'autres critères.
+**Comment puis-je m'assurer que seules des feuilles spécifiques sont chargées ?**  
+Utiliser une coutume `LoadFilter` pour spécifier quelles feuilles doivent être traitées en fonction de leurs noms ou d'autres critères.
 
-2. **Puis-je charger plusieurs feuilles spécifiques à l'aide d'Aspose.Cells ?**
-   Oui, modifiez le `StartSheet` méthode dans votre filtre personnalisé pour inclure des conditions supplémentaires pour le chargement de plusieurs feuilles.
+**Puis-je charger plusieurs feuilles spécifiques à l'aide d'Aspose.Cells ?**  
+Oui, modifiez le `StartSheet` méthode dans votre filtre personnalisé pour inclure des conditions supplémentaires pour le chargement de plusieurs feuilles.
 
-3. **Que se passe-t-il si une feuille n'existe pas lorsqu'elle est spécifiée dans LoadFilter ?**
-   Le classeur sera toujours chargé avec succès, mais la feuille inexistante ne sera pas incluse dans le traitement.
+**Que se passe-t-il si une feuille n'existe pas lorsqu'elle est spécifiée dans LoadFilter ?**  
+Le classeur sera toujours chargé avec succès, mais la feuille inexistante ne sera pas incluse dans le traitement.
 
-4. **Est-il possible de charger des données à partir de plages spécifiques dans une feuille de calcul ?**
-   Oui, vous pouvez prolonger votre `LoadFilter` logique permettant de spécifier les options de chargement pour des plages de cellules particulières.
+**Est-il possible de charger des données à partir de plages spécifiques dans une feuille de calcul ?**  
+Oui, vous pouvez prolonger votre `LoadFilter` logique permettant de spécifier les options de chargement pour des plages de cellules particulières.
 
-5. **Comment gérer les licences avec Aspose.Cells ?**
-   Obtenez une licence d'essai gratuite ou achetez-en une via le [Site Web d'Aspose](https://purchase.aspose.com/buy) pour supprimer les limitations d’évaluation.
+**Comment gérer les licences avec Aspose.Cells ?**  
+Obtenez une licence d'essai gratuite ou achetez-en une via le [Site Web d'Aspose](https://purchase.aspose.com/buy) pour supprimer les limitations d’évaluation.
 
 ## Ressources
 

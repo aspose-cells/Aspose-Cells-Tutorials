@@ -159,16 +159,21 @@ Aspose.Cells for .NET을 활용하여 통합 문서 작업을 자동화하고, �
 다음 단계로는 이러한 자동화 작업을 보다 큰 워크플로에 통합하거나 라이브러리에서 지원하는 다른 고급 Excel 작업을 탐색하는 것이 포함될 수 있습니다.
 
 ## FAQ 섹션
-1. **.NET에서 Aspose.Cells의 주요 용도는 무엇입니까?**
-   - Excel 파일을 프로그래밍 방식으로 자동화하고 조작하여 데이터 관리 작업의 생산성을 향상시키는 데 사용됩니다.
-2. **다양한 언어로 소계 이름을 사용자 지정하려면 어떻게 해야 하나요?**
-   - 사용자 정의 구현 `GlobalizationSettings` 클래스 및 오버라이드 메서드와 같은 `GetTotalName`.
-3. **어떤 성능 고려사항을 염두에 두어야 합니까?**
-   - 대용량 Excel 파일을 처리할 때 효율적인 메모리 관리와 최소한의 작업이 중요합니다.
-4. **Aspose.Cells는 통합 문서 내의 복잡한 계산을 처리할 수 있나요?**
-   - 네, 소계 계산과 사용자 정의 수식을 포함한 광범위한 기능을 지원합니다.
-5. **Aspose.Cells에 대해 자세히 알아볼 수 있는 추가 자료는 어디에서 찾을 수 있나요?**
-   - 방문하세요 [Aspose.Cells .NET 문서](https://reference.aspose.com/cells/net/) 그리고 사용 가능한 것을 탐색하세요 [다운로드](https://releases.aspose.com/cells/net/).
+
+**.NET에서 Aspose.Cells의 주요 용도는 무엇입니까?**  
+Excel 파일을 프로그래밍 방식으로 자동화하고 조작하여 데이터 관리 작업의 생산성을 향상시키는 데 사용됩니다.
+
+**다양한 언어로 소계 이름을 사용자 지정하려면 어떻게 해야 하나요?**  
+사용자 정의 구현 `GlobalizationSettings` 클래스 및 오버라이드 메서드와 같은 `GetTotalName`.
+
+**어떤 성능 고려사항을 염두에 두어야 합니까?**  
+대용량 Excel 파일을 처리할 때 효율적인 메모리 관리와 최소한의 작업이 중요합니다.
+
+**Aspose.Cells는 통합 문서 내의 복잡한 계산을 처리할 수 있나요?**  
+네, 소계 계산과 사용자 정의 수식을 포함한 광범위한 기능을 지원합니다.
+
+**Aspose.Cells에 대해 자세히 알아볼 수 있는 추가 자료는 어디에서 찾을 수 있나요?**  
+방문하세요 [Aspose.Cells .NET 문서](https://reference.aspose.com/cells/net/) 그리고 사용 가능한 것을 탐색하세요 [다운로드](https://releases.aspose.com/cells/net/).
 
 ## 자원
 - 선적 서류 비치: [Aspose.Cells .NET 문서](https://reference.aspose.com/cells/net/)

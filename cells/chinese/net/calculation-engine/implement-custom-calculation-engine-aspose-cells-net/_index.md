@@ -155,20 +155,20 @@ public class ReturnRangeOfValuesUsingAbstractCalculationEngine
 
 ## 常见问题解答部分
 
-1. **如何安装 Aspose.Cells for .NET？**
-   - 使用 .NET CLI 或包管理器，如设置部分所述。
+**如何安装 Aspose.Cells for .NET？**  
+使用 .NET CLI 或包管理器，如设置部分所述。
 
-2. **我可以免费试用 Aspose.Cells 吗？**
-   - 是的，下载并通过免费试用探索有限的功能。
+**我可以免费试用 Aspose.Cells 吗？**  
+是的，下载并通过免费试用探索有限的功能。
 
-3. **什么是 `CalcModeType.Manual` 用途？**
-   - 它将工作簿设置为手动计算模式，允许控制何时重新计算公式。
+**什么是 `CalcModeType.Manual` 用途？**  
+它将工作簿设置为手动计算模式，允许控制何时重新计算公式。
 
-4. **如何以不同的格式保存我的工作簿？**
-   - 使用 `Save` Workbook 类的方法并指定所需的文件格式。
+**如何以不同的格式保存我的工作簿？**  
+使用 `Save` Workbook 类的方法并指定所需的文件格式。
 
-5. **此功能可以与其他 .NET 应用程序集成吗？**
-   - 当然！Aspose.Cells 可以集成到任何支持 .NET 库的应用程序中。
+**此功能可以与其他 .NET 应用程序集成吗？**  
+当然！Aspose.Cells 可以集成到任何支持 .NET 库的应用程序中。
 
 ## 资源
 - [Aspose.Cells文档](https://reference.aspose.com/cells/net/)

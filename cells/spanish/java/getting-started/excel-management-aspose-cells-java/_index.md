@@ -176,16 +176,21 @@ Experimente con funcionalidades adicionales como la validación de datos o la ge
 ¡Pruebe implementar la solución hoy y explore más sobre lo que Aspose.Cells para Java tiene para ofrecer!
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.Cells para Java?**
-   - Una biblioteca que le permite leer, escribir y manipular archivos Excel en aplicaciones Java.
-2. **¿Cómo puedo empezar a utilizar Aspose.Cells?**
-   - Descargue la biblioteca desde [Descargas de Aspose](https://releases.aspose.com/cells/java/), agréguelo como una dependencia y siga este tutorial para la configuración inicial.
-3. **¿Puedo utilizar Aspose.Cells sin una licencia?**
-   - Sí, pero con limitaciones. Obtén una licencia temporal o permanente para desbloquear todas las funciones.
-4. **¿Qué formatos de archivos admite Aspose.Cells?**
-   - Admite varios formatos de Excel, incluidos XLS, XLSX, CSV y más.
-5. **¿Dónde puedo encontrar documentación para Aspose.Cells Java?**
-   - Visita el [Documentación de Aspose](https://reference.aspose.com/cells/java/) para guías completas y referencias API.
+
+**¿Qué es Aspose.Cells para Java?**  
+Una biblioteca que le permite leer, escribir y manipular archivos Excel en aplicaciones Java.
+
+**¿Cómo puedo empezar a utilizar Aspose.Cells?**  
+Descargue la biblioteca desde [Descargas de Aspose](https://releases.aspose.com/cells/java/), agréguelo como una dependencia y siga este tutorial para la configuración inicial.
+
+**¿Puedo utilizar Aspose.Cells sin una licencia?**  
+Sí, pero con limitaciones. Obtén una licencia temporal o permanente para desbloquear todas las funciones.
+
+**¿Qué formatos de archivos admite Aspose.Cells?**  
+Admite varios formatos de Excel, incluidos XLS, XLSX, CSV y más.
+
+**¿Dónde puedo encontrar documentación para Aspose.Cells Java?**  
+Visita el [Documentación de Aspose](https://reference.aspose.com/cells/java/) para guías completas y referencias API.
 
 ## Recursos
 - **Documentación:** [Referencia de Java de Aspose Cells](https://reference.aspose.com/cells/java/)

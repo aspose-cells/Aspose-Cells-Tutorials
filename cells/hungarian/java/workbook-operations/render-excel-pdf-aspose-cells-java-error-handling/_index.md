@@ -119,16 +119,21 @@ Az optimális teljesítmény érdekében az Aspose.Cells használatakor:
 Ez az oktatóanyag részletes megközelítést kínál az Excel PDF-be konvertálása során előforduló hibák kezeléséhez az Aspose.Cells for Java használatával. Ez biztosítja, hogy az alkalmazás zökkenőmentesen dolgozza fel a fájlokat, még akkor is, ha kisebb problémák merülnek fel a forrásadatokban. Következő lépésként ismerkedjen meg az Aspose.Cells által kínált fejlettebb funkciókkal, például a formázással és a diagramkezeléssel PDF-ekben.
 
 ## GYIK szekció
-1. **Mi van, ha licencelési problémákba ütközöm az Aspose.Cells használatával?**
-   - Győződjön meg róla, hogy helyesen igényelte a licencét. Látogasson el ide: [Az Aspose vásárlási oldala](https://purchase.aspose.com/buy) további részletekért a jogosítvány megszerzésével kapcsolatban.
-2. **Hogyan optimalizálhatom a memóriahasználatot nagy Excel fájlok konvertálásakor?**
-   - Bontsd le a munkafüzetet kisebb részekre, vagy optimalizáld az adatokat a konvertálás előtt.
-3. **Csak bizonyos munkalapokat konvertálhatok PDF-be?**
-   - Igen, állítson be konkrét lapokat az átalakításhoz a következővel: `PdfSaveOptions`.
-4. **Mely Java verziók kompatibilisek az Aspose.Cells for Java programmal?**
-   - Az Aspose.Cells a legtöbb modern Java verziót támogatja. Ellenőrizze a [Aspose dokumentáció](https://reference.aspose.com/cells/java/) a részletekért.
-5. **Hol találok további példákat és támogatást?**
-   - Látogassa meg a [Aspose fórum](https://forum.aspose.com/c/cells/9) vagy ellenőrizd a hivatalos [dokumentáció](https://reference.aspose.com/cells/java/).
+
+**Mi van, ha licencelési problémákba ütközöm az Aspose.Cells használatával?**  
+Győződjön meg róla, hogy helyesen igényelte a licencét. Látogasson el ide: [Az Aspose vásárlási oldala](https://purchase.aspose.com/buy) további részletekért a jogosítvány megszerzésével kapcsolatban.
+
+**Hogyan optimalizálhatom a memóriahasználatot nagy Excel fájlok konvertálásakor?**  
+Bontsd le a munkafüzetet kisebb részekre, vagy optimalizáld az adatokat a konvertálás előtt.
+
+**Csak bizonyos munkalapokat konvertálhatok PDF-be?**  
+Igen, állítson be konkrét lapokat az átalakításhoz a következővel: `PdfSaveOptions`.
+
+**Mely Java verziók kompatibilisek az Aspose.Cells for Java programmal?**  
+Az Aspose.Cells a legtöbb modern Java verziót támogatja. Ellenőrizze a [Aspose dokumentáció](https://reference.aspose.com/cells/java/) a részletekért.
+
+**Hol találok további példákat és támogatást?**  
+Látogassa meg a [Aspose fórum](https://forum.aspose.com/c/cells/9) vagy ellenőrizd a hivatalos [dokumentáció](https://reference.aspose.com/cells/java/).
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells Java referencia](https://reference.aspose.com/cells/java/)

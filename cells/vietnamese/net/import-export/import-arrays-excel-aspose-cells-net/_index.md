@@ -153,16 +153,20 @@ Bạn đã học cách tự động nhập dữ liệu vào Excel bằng Aspose.
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để cài đặt Aspose.Cells cho .NET?**
-   - Sử dụng NuGet hoặc .NET CLI như đã trình bày trước đó để thêm vào dự án của bạn.
-2. **Tôi có thể sử dụng thư viện này với các ngôn ngữ lập trình khác không?**
-   - Có, Aspose cung cấp các thư viện tương tự cho Java, C++, v.v.
-3. **Aspose.Cells hỗ trợ những định dạng tệp nào?**
-   - Nó hỗ trợ nhiều định dạng bao gồm XLSX, CSV và PDF.
-4. **Có giới hạn dữ liệu tôi có thể nhập không?**
-   - Mặc dù không có giới hạn nghiêm ngặt, hãy lưu ý đến việc sử dụng bộ nhớ đối với các tập dữ liệu lớn.
-5. **Tôi có thể xuất dữ liệu từ Excel trở lại không?**
-   - Có, Aspose.Cells cũng cho phép đọc từ tệp Excel.
+**Làm thế nào để cài đặt Aspose.Cells cho .NET?**  
+Sử dụng NuGet hoặc .NET CLI như đã trình bày trước đó để thêm vào dự án của bạn.
+
+**Tôi có thể sử dụng thư viện này với các ngôn ngữ lập trình khác không?**  
+Có, Aspose cung cấp các thư viện tương tự cho Java, C++, v.v.
+
+**Aspose.Cells hỗ trợ những định dạng tệp nào?**  
+Nó hỗ trợ nhiều định dạng bao gồm XLSX, CSV và PDF.
+
+**Có giới hạn dữ liệu tôi có thể nhập không?**  
+Mặc dù không có giới hạn nghiêm ngặt, hãy lưu ý đến việc sử dụng bộ nhớ đối với các tập dữ liệu lớn.
+
+**Tôi có thể xuất dữ liệu từ Excel trở lại không?**  
+Có, Aspose.Cells cũng cho phép đọc từ tệp Excel.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/cells/net/)

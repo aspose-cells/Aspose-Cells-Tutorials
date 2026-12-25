@@ -140,20 +140,20 @@ Versuchen Sie noch heute, diese Lösung zu implementieren, und sehen Sie, wie vi
 
 ## FAQ-Bereich (H2)
 
-1. **Wie verarbeite ich große Excel-Dateien mit Aspose.Cells?** 
-   Erwägen Sie die Verwendung speichereffizienter Verfahren wie Datenstreaming oder die Optimierung von Zellenzugriffsmustern.
-   
-2. **Kann ich Aspose.Cells für .NET verwenden, ohne eine Lizenz zu erwerben?**
-   Ja, Sie können mit einer kostenlosen Testversion beginnen und später je nach Bedarf eine temporäre oder Volllizenz erwerben.
+**Wie verarbeite ich große Excel-Dateien mit Aspose.Cells?**  
+Erwägen Sie die Verwendung speichereffizienter Verfahren wie Datenstreaming oder die Optimierung von Zellenzugriffsmustern.
 
-3. **Welche Fehler treten häufig beim Anwenden von Zwischensummen auf?**
-   Stellen Sie sicher, dass Ihre `CellArea` ist richtig definiert, um Ausnahmen außerhalb der Grenzen zu vermeiden.
+**Kann ich Aspose.Cells für .NET verwenden, ohne eine Lizenz zu erwerben?**  
+Ja, Sie können mit einer kostenlosen Testversion beginnen und später je nach Bedarf eine temporäre oder Volllizenz erwerben.
 
-4. **Ist Aspose.Cells mit allen Excel-Versionen kompatibel?**
-   Ja, es unterstützt verschiedene Formate, darunter XLS, XLSX und CSV.
+**Welche Fehler treten häufig beim Anwenden von Zwischensummen auf?**  
+Stellen Sie sicher, dass Ihre `CellArea` ist richtig definiert, um Ausnahmen außerhalb der Grenzen zu vermeiden.
 
-5. **Wie kann ich zur Aspose-Community beitragen oder Unterstützung erhalten?**
-   Besuchen [Aspose Support Forum](https://forum.aspose.com/c/cells/9) um Hilfe zu erhalten oder Ihre Erkenntnisse mit anderen Benutzern zu teilen.
+**Ist Aspose.Cells mit allen Excel-Versionen kompatibel?**  
+Ja, es unterstützt verschiedene Formate, darunter XLS, XLSX und CSV.
+
+**Wie kann ich zur Aspose-Community beitragen oder Unterstützung erhalten?**  
+Besuchen [Aspose Support Forum](https://forum.aspose.com/c/cells/9) um Hilfe zu erhalten oder Ihre Erkenntnisse mit anderen Benutzern zu teilen.
 
 ## Ressourcen
 

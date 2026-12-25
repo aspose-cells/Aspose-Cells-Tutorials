@@ -135,16 +135,20 @@ Ha hasznosnak találta ezt az oktatóanyagot, próbálja ki ezeket a technikáka
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells?**
-   - Egy könyvtár Excel-fájlok programozott kezeléséhez.
-2. **Hogyan kezeljem a hibákat a megjegyzések szerkesztésekor?**
-   - Győződjön meg arról, hogy a fájlelérési utak helyesek, és a munkalapok/indexek léteznek.
-3. **Használhatom az Aspose.Cells-t licenc nélkül?**
-   - Igen, korlátozásokkal. Fontolja meg ideiglenes vagy teljes licenc beszerzését a kibővített funkciókhoz.
-4. **Lehetséges más Excel elemeket szerkeszteni az Aspose.Cells használatával?**
-   - Abszolút! Az Aspose.Cells támogatja a különféle Excel-összetevők átfogó kezelését.
-5. **Melyek a memóriakezelés legjobb gyakorlatai az Aspose.Cells használatával?**
-   - Elegendő JVM memória lefoglalása és a munkafüzetek hatékony feldolgozása.
+**Mi az Aspose.Cells?**  
+Egy könyvtár Excel-fájlok programozott kezeléséhez.
+
+**Hogyan kezeljem a hibákat a megjegyzések szerkesztésekor?**  
+Győződjön meg arról, hogy a fájlelérési utak helyesek, és a munkalapok/indexek léteznek.
+
+**Használhatom az Aspose.Cells-t licenc nélkül?**  
+Igen, korlátozásokkal. Fontolja meg ideiglenes vagy teljes licenc beszerzését a kibővített funkciókhoz.
+
+**Lehetséges más Excel elemeket szerkeszteni az Aspose.Cells használatával?**  
+Abszolút! Az Aspose.Cells támogatja a különféle Excel-összetevők átfogó kezelését.
+
+**Melyek a memóriakezelés legjobb gyakorlatai az Aspose.Cells használatával?**  
+Elegendő JVM memória lefoglalása és a munkafüzetek hatékony feldolgozása.
 
 ## Erőforrás
 

@@ -94,16 +94,22 @@ Wenn Sie mit Aspose.Cells den maximalen Anzeigebereich eines Arbeitsblatts in Ja
 - Entdecken Sie zusätzliche Funktionen wie Zellenformatierung und Diagrammerstellung.
 Bereit, dies in die Praxis umzusetzen? Versuchen Sie, die Lösung in Ihrem nächsten Projekt zu implementieren!
 ## FAQ-Bereich
-1. **Was ist der maximale Anzeigebereich in Aspose.Cells für Java?**
-   - Es bezieht sich auf den größten zusammenhängenden Zellenblock, der auf einem einzelnen Bildschirm oder einer Seite in einem Excel-Arbeitsblatt sichtbar ist.
-2. **Kann ich Aspose.Cells ohne Lizenz verwenden?**
-   - Ja, aber mit eingeschränkter Funktionalität während der Evaluierungsphase.
-3. **Wie gehe ich effizient mit großen Excel-Dateien um?**
-   - Verwenden Sie die von Aspose.Cells bereitgestellten Streaming-Optionen, um die Speichernutzung effektiv zu verwalten.
-4. **Welche Probleme treten häufig beim Zugriff auf Anzeigebereiche auf?**
-   - Falsche Dateipfade oder nicht konfigurierte Lizenzen können zu Fehlern führen.
-5. **Wo finde ich weitere Informationen zu Aspose.Cells für Java?**
-   - Besuchen Sie die [Aspose-Dokumentation](https://reference.aspose.com/cells/java/) und erkunden Sie die verschiedenen auf ihrer Website verfügbaren Ressourcen.
+
+**Was ist der maximale Anzeigebereich in Aspose.Cells für Java?**  
+Es bezieht sich auf den größten zusammenhängenden Zellenblock, der auf einem einzelnen Bildschirm oder einer Seite in einem Excel-Arbeitsblatt sichtbar ist.
+
+**Kann ich Aspose.Cells ohne Lizenz verwenden?**  
+Ja, aber mit eingeschränkter Funktionalität während der Evaluierungsphase.
+
+**Wie gehe ich effizient mit großen Excel-Dateien um?**  
+Verwenden Sie die von Aspose.Cells bereitgestellten Streaming-Optionen, um die Speichernutzung effektiv zu verwalten.
+
+**Welche Probleme treten häufig beim Zugriff auf Anzeigebereiche auf?**  
+Falsche Dateipfade oder nicht konfigurierte Lizenzen können zu Fehlern führen.
+
+**Wo finde ich weitere Informationen zu Aspose.Cells für Java?**  
+Besuchen Sie die [Aspose-Dokumentation](https://reference.aspose.com/cells/java/) und erkunden Sie die verschiedenen auf ihrer Website verfügbaren Ressourcen.
+
 ## Ressourcen
 - **Dokumentation:** [Aspose.Cells Java-Referenz](https://reference.aspose.com/cells/java/)
 - **Herunterladen:** [Aspose-Veröffentlichungen](https://releases.aspose.com/cells/java/)

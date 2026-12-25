@@ -142,20 +142,20 @@ Ebben az útmutatóban megtanultad, hogyan kell használni **Aspose.Cells .NET-h
 
 ## GYIK szekció
 
-1. **Hogyan biztosíthatom, hogy csak bizonyos lapok legyenek betöltve?** 
-   Használjon egyéni `LoadFilter` hogy meg lehessen adni, mely lapokat kell feldolgozni a nevük vagy más kritériumok alapján.
+**Hogyan biztosíthatom, hogy csak bizonyos lapok legyenek betöltve?**  
+Használjon egyéni `LoadFilter` hogy meg lehessen adni, mely lapokat kell feldolgozni a nevük vagy más kritériumok alapján.
 
-2. **Betölthetek több adott munkalapot az Aspose.Cells használatával?**
-   Igen, módosítsa a `StartSheet` metódust az egyéni szűrőben, hogy további feltételeket tartalmazzon több munkalap betöltéséhez.
+**Betölthetek több adott munkalapot az Aspose.Cells használatával?**  
+Igen, módosítsa a `StartSheet` metódust az egyéni szűrőben, hogy további feltételeket tartalmazzon több munkalap betöltéséhez.
 
-3. **Mi történik, ha egy munkalap nem létezik, amikor meg van adva a LoadFilterben?**
-   A munkafüzet továbbra is sikeresen betöltődik, de a nem létező munkalap nem kerül be a feldolgozásba.
+**Mi történik, ha egy munkalap nem létezik, amikor meg van adva a LoadFilterben?**  
+A munkafüzet továbbra is sikeresen betöltődik, de a nem létező munkalap nem kerül be a feldolgozásba.
 
-4. **Lehetséges adatokat betölteni egy munkalapon belüli megadott tartományokból?**
-   Igen, meghosszabbíthatod a `LoadFilter` logika az adott cellatartományok betöltési beállításainak megadásához.
+**Lehetséges adatokat betölteni egy munkalapon belüli megadott tartományokból?**  
+Igen, meghosszabbíthatod a `LoadFilter` logika az adott cellatartományok betöltési beállításainak megadásához.
 
-5. **Hogyan kezeljem a licencelést az Aspose.Cells segítségével?**
-   Szerezzen be egy ingyenes próbalicencet, vagy vásároljon egyet a következő címen: [Aspose weboldal](https://purchase.aspose.com/buy) az értékelési korlátok megszüntetése érdekében.
+**Hogyan kezeljem a licencelést az Aspose.Cells segítségével?**  
+Szerezzen be egy ingyenes próbalicencet, vagy vásároljon egyet a következő címen: [Aspose weboldal](https://purchase.aspose.com/buy) az értékelési korlátok megszüntetése érdekében.
 
 ## Erőforrás
 

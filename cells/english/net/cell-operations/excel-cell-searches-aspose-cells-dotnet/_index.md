@@ -197,20 +197,20 @@ Ready to get started? Explore our resources and begin implementing these solutio
 
 ## FAQ Section
 
-1. **What is Aspose.Cells for .NET?**
-   - A library that allows you to work with Excel files in your .NET applications, offering a wide range of functionalities including cell searching.
+**What is Aspose.Cells for .NET?**  
+A library that allows you to work with Excel files in your .NET applications, offering a wide range of functionalities including cell searching.
 
-2. **How do I install Aspose.Cells in my project?**
-   - Use the .NET CLI or Package Manager as shown above to add it to your project dependencies.
+**How do I install Aspose.Cells in my project?**  
+Use the .NET CLI or Package Manager as shown above to add it to your project dependencies.
 
-3. **Can I use Aspose.Cells for free?**
-   - Yes, you can start with a free trial, but you'll need a license for full functionality and support.
+**Can I use Aspose.Cells for free?**  
+Yes, you can start with a free trial, but you'll need a license for full functionality and support.
 
-4. **What are some common issues when using FindOptions?**
-   - Ensure that the `LookInType` and `LookAtType` settings align with your search criteria to avoid unexpected results.
+**What are some common issues when using FindOptions?**  
+Ensure that the `LookInType` and `LookAtType` settings align with your search criteria to avoid unexpected results.
 
-5. **How do I optimize performance when searching large Excel files?**
-   - Focus on targeted searches, manage memory wisely, and use efficient coding practices.
+**How do I optimize performance when searching large Excel files?**  
+Focus on targeted searches, manage memory wisely, and use efficient coding practices.
 
 ## Resources
 

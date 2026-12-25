@@ -146,16 +146,21 @@ Door deze handleiding te volgen, kunt u Excel-sheets effectief als afbeeldingen 
 Volgende stappen kunnen bestaan uit het integreren van deze mogelijkheden in grotere toepassingen of het automatiseren van processen voor het genereren van beelden.
 
 ## FAQ-sectie
-1. **Hoe ga ik om met grote Excel-bestanden bij het renderen van afbeeldingen?**
-   - Overweeg om werkbladen individueel te verwerken om het geheugengebruik effectief te beheren.
-2. **Kan ik specifieke cellen weergeven in plaats van een heel werkblad?**
-   - Ja, u kunt celbereiken opgeven met behulp van de `SheetRender` opties voor meer gerichte uitkomsten.
-3. **Welke afbeeldingformaten worden door Aspose.Cells ondersteund?**
-   - Veelgebruikte formaten zijn PNG, JPEG en BMP. Raadpleeg de documentatie voor een volledige lijst.
-4. **Hoe los ik renderingfouten op?**
-   - Controleer de bestandspaden, zorg dat de werkmap correct is geladen en valideer uw renderopties.
-5. **Is het mogelijk om dit proces in batchmodus te automatiseren?**
-   - Ja, door de logica te scripten en de taakautomatiseringsmogelijkheden van .NET te gebruiken.
+
+**Hoe ga ik om met grote Excel-bestanden bij het renderen van afbeeldingen?**  
+Overweeg om werkbladen individueel te verwerken om het geheugengebruik effectief te beheren.
+
+**Kan ik specifieke cellen weergeven in plaats van een heel werkblad?**  
+Ja, u kunt celbereiken opgeven met behulp van de `SheetRender` opties voor meer gerichte uitkomsten.
+
+**Welke afbeeldingformaten worden door Aspose.Cells ondersteund?**  
+Veelgebruikte formaten zijn PNG, JPEG en BMP. Raadpleeg de documentatie voor een volledige lijst.
+
+**Hoe los ik renderingfouten op?**  
+Controleer de bestandspaden, zorg dat de werkmap correct is geladen en valideer uw renderopties.
+
+**Is het mogelijk om dit proces in batchmodus te automatiseren?**  
+Ja, door de logica te scripten en de taakautomatiseringsmogelijkheden van .NET te gebruiken.
 
 ## Bronnen
 - [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/)

@@ -187,16 +187,20 @@ Entdecken Sie im nächsten Schritt weitere Funktionen wie bedingte Formatierungs
 
 ## FAQ-Bereich
 
-1. **Was sind die Systemanforderungen für die Verwendung von Aspose.Cells?**
-   - .NET Framework 4.0+ oder .NET Core/5+/6+.
-2. **Kann ich mit Aspose.Cells Diagramme aus Excel-Tabellen in HTML exportieren?**
-   - Ja, Diagramme werden in HTML-Exporten unterstützt.
-3. **Wie behebe ich Lizenzprobleme mit Aspose.Cells?**
-   - Stellen Sie sicher, dass der Pfad richtig und zugänglich ist. Suchen Sie nach Tippfehlern oder Berechtigungsfehlern.
-4. **Was soll ich tun, wenn mein Export aufgrund von Dateigrößenbeschränkungen fehlschlägt?**
-   - Erwägen Sie, große Dateien vor dem Exportieren in kleinere Segmente aufzuteilen.
-5. **Wie kann ich Stile beim HTML-Export beibehalten?**
-   - Verwenden `HtmlSaveOptions` um die Einstellungen zur Stilerhaltung anzupassen.
+**Was sind die Systemanforderungen für die Verwendung von Aspose.Cells?**  
+.NET Framework 4.0+ oder .NET Core/5+/6+.
+
+**Kann ich mit Aspose.Cells Diagramme aus Excel-Tabellen in HTML exportieren?**  
+Ja, Diagramme werden in HTML-Exporten unterstützt.
+
+**Wie behebe ich Lizenzprobleme mit Aspose.Cells?**  
+Stellen Sie sicher, dass der Pfad richtig und zugänglich ist. Suchen Sie nach Tippfehlern oder Berechtigungsfehlern.
+
+**Was soll ich tun, wenn mein Export aufgrund von Dateigrößenbeschränkungen fehlschlägt?**  
+Erwägen Sie, große Dateien vor dem Exportieren in kleinere Segmente aufzuteilen.
+
+**Wie kann ich Stile beim HTML-Export beibehalten?**  
+Verwenden `HtmlSaveOptions` um die Einstellungen zur Stilerhaltung anzupassen.
 
 ## Ressourcen
 - [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/)

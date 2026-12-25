@@ -121,20 +121,20 @@ Du har nu lärt dig hur du använder Aspose.Cells för Java för att kontrollera
 
 ## FAQ-sektion
 
-1. **Vad är en VBA-projektsignatur?**
-   - En digital signatur som bekräftar äktheten och integriteten hos en makroaktiverad arbetsbok.
+**Vad är en VBA-projektsignatur?**  
+En digital signatur som bekräftar äktheten och integriteten hos en makroaktiverad arbetsbok.
 
-2. **Kan jag använda Aspose.Cells för icke-kommersiella ändamål?**
-   - Ja, du kan börja med en gratis provperiod för att utforska dess möjligheter för personliga eller utbildningsprojekt.
+**Kan jag använda Aspose.Cells för icke-kommersiella ändamål?**  
+Ja, du kan börja med en gratis provperiod för att utforska dess möjligheter för personliga eller utbildningsprojekt.
 
-3. **Hur hanterar jag stora Excel-filer med Aspose.Cells?**
-   - Optimera minnesanvändningen genom att kassera objekt på lämpligt sätt och överväg att bearbeta filer i bitar om det behövs.
+**Hur hanterar jag stora Excel-filer med Aspose.Cells?**  
+Optimera minnesanvändningen genom att kassera objekt på lämpligt sätt och överväg att bearbeta filer i bitar om det behövs.
 
-4. **Finns det support tillgänglig om jag stöter på problem?**
-   - Absolut, kolla in Aspose-forumen för communitysupport eller kontakta deras kundtjänst.
+**Finns det support tillgänglig om jag stöter på problem?**  
+Absolut, kolla in Aspose-forumen för communitysupport eller kontakta deras kundtjänst.
 
-5. **Vilka andra dokumentformat kan Aspose.Cells hantera?**
-   - Utöver Excel-arbetsböcker stöder den olika filformat som CSV, ODS och PDF.
+**Vilka andra dokumentformat kan Aspose.Cells hantera?**  
+Utöver Excel-arbetsböcker stöder den olika filformat som CSV, ODS och PDF.
 
 ## Resurser
 

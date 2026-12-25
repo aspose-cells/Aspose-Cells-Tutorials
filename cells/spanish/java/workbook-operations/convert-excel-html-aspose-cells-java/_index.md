@@ -130,16 +130,21 @@ Siguiendo esta guía, ha aprendido a convertir archivos de Excel a HTML con Aspo
 Para explorar más a fondo las capacidades de Aspose.Cells, considere profundizar en otros formatos de archivos y funciones avanzadas como gráficos y evaluación de fórmulas.
 
 ## Sección de preguntas frecuentes
-1. **¿Puedo convertir varios archivos a la vez?**
-   - Sí, recorra su directorio de archivos y aplique el proceso de conversión a cada uno.
-2. **¿Cómo puedo garantizar imágenes de alta calidad en HTML?**
-   - Usar `options.setExportImagesAsBase64(true);` para incrustar imágenes directamente dentro del archivo HTML.
-3. **¿Qué pasa si mi archivo de Excel tiene macros?**
-   - Aspose.Cells se centra en los datos y la estructura, por lo que las macros no se convierten a HTML.
-4. **¿Hay alguna forma de personalizar los estilos de tabla en la salida HTML?**
-   - Sí, a través de estilos CSS adicionales incrustados en su archivo HTML después de la conversión.
-5. **¿Puedo convertir archivos de Excel sin abrirlos primero?**
-   - Por supuesto, siempre que sean accesibles por ruta o URL, Aspose.Cells puede procesarlos directamente.
+
+**¿Puedo convertir varios archivos a la vez?**  
+Sí, recorra su directorio de archivos y aplique el proceso de conversión a cada uno.
+
+**¿Cómo puedo garantizar imágenes de alta calidad en HTML?**  
+Usar `options.setExportImagesAsBase64(true);` para incrustar imágenes directamente dentro del archivo HTML.
+
+**¿Qué pasa si mi archivo de Excel tiene macros?**  
+Aspose.Cells se centra en los datos y la estructura, por lo que las macros no se convierten a HTML.
+
+**¿Hay alguna forma de personalizar los estilos de tabla en la salida HTML?**  
+Sí, a través de estilos CSS adicionales incrustados en su archivo HTML después de la conversión.
+
+**¿Puedo convertir archivos de Excel sin abrirlos primero?**  
+Por supuesto, siempre que sean accesibles por ruta o URL, Aspose.Cells puede procesarlos directamente.
 
 ## Recursos
 Para obtener más información y recursos, consulte los siguientes enlaces:

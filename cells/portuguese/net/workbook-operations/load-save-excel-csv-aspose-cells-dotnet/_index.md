@@ -106,16 +106,21 @@ Este tutorial demonstrou como o Aspose.Cells para .NET pode carregar e salvar pa
 Experimente diferentes opções de economia oferecidas por `TxtSaveOptions` para personalizar ainda mais suas saídas. Explore a documentação do Aspose.Cells para recursos mais avançados.
 
 ## Seção de perguntas frequentes
-1. **Qual é a principal vantagem de usar o Aspose.Cells for .NET para conversões de CSV?**
-   - Simplifica manipulações complexas do Excel, incluindo opções de corte durante a conversão.
-2. **Como lidar com grandes conjuntos de dados com o Aspose.Cells?**
-   - Otimize o uso da memória e descarte objetos adequadamente para manter o desempenho.
-3. **Posso automatizar o processo de conversão de forma programada?**
-   - Sim, integre essa funcionalidade em scripts ou aplicativos que podem ser executados conforme um cronograma.
-4. **Quais outros formatos de arquivo posso converter usando o Aspose.Cells?**
-   - Além do CSV, ele suporta vários formatos relacionados ao Excel, como XLSX, XLSM e muito mais.
-5. **Há suporte para operações multithread com Aspose.Cells?**
-   - Embora não seja inerentemente seguro para threads, projete seu aplicativo para manipular cuidadosamente o processamento da pasta de trabalho em threads separados.
+
+**Qual é a principal vantagem de usar o Aspose.Cells for .NET para conversões de CSV?**  
+Simplifica manipulações complexas do Excel, incluindo opções de corte durante a conversão.
+
+**Como lidar com grandes conjuntos de dados com o Aspose.Cells?**  
+Otimize o uso da memória e descarte objetos adequadamente para manter o desempenho.
+
+**Posso automatizar o processo de conversão de forma programada?**  
+Sim, integre essa funcionalidade em scripts ou aplicativos que podem ser executados conforme um cronograma.
+
+**Quais outros formatos de arquivo posso converter usando o Aspose.Cells?**  
+Além do CSV, ele suporta vários formatos relacionados ao Excel, como XLSX, XLSM e muito mais.
+
+**Há suporte para operações multithread com Aspose.Cells?**  
+Embora não seja inerentemente seguro para threads, projete seu aplicativo para manipular cuidadosamente o processamento da pasta de trabalho em threads separados.
 
 ## Recursos
 - [Documentação do Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

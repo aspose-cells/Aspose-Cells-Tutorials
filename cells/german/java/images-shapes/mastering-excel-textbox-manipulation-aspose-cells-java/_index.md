@@ -166,20 +166,20 @@ Nutzen Sie zusätzliche Funktionen wie Diagrammbearbeitung oder die Anpassung vo
 
 ## FAQ-Bereich
 
-1. **Wie installiere ich Aspose.Cells für Java?** 
-   Fügen Sie es mit Maven oder Gradle als Abhängigkeit hinzu, indem Sie die angegebene Version in Ihre Build-Konfigurationsdatei aufnehmen.
+**Wie installiere ich Aspose.Cells für Java?**  
+Fügen Sie es mit Maven oder Gradle als Abhängigkeit hinzu, indem Sie die angegebene Version in Ihre Build-Konfigurationsdatei aufnehmen.
 
-2. **Kann ich Aspose.Cells verwenden, ohne eine Lizenz zu erwerben?**
-   Ja, starten Sie mit einer kostenlosen Testversion. Beachten Sie jedoch die Einschränkungen der Testversion. Für den vollen Funktionsumfang erwerben Sie eine Lizenz oder fordern Sie eine temporäre Lizenz an.
+**Kann ich Aspose.Cells verwenden, ohne eine Lizenz zu erwerben?**  
+Ja, starten Sie mit einer kostenlosen Testversion. Beachten Sie jedoch die Einschränkungen der Testversion. Für den vollen Funktionsumfang erwerben Sie eine Lizenz oder fordern Sie eine temporäre Lizenz an.
 
-3. **Welche Probleme treten häufig bei der Bearbeitung von Textfeldern in Excel mit Java auf?**
-   Zu den häufigsten Problemen zählen falsche Pfadangaben zu Arbeitsmappen und das Vergessen, Änderungen nach der Bearbeitung der Arbeitsmappe zu speichern.
+**Welche Probleme treten häufig bei der Bearbeitung von Textfeldern in Excel mit Java auf?**  
+Zu den häufigsten Problemen zählen falsche Pfadangaben zu Arbeitsmappen und das Vergessen, Änderungen nach der Bearbeitung der Arbeitsmappe zu speichern.
 
-4. **Wie verarbeite ich mehrere Blätter innerhalb einer Excel-Datei mit Aspose.Cells?**
-   Verwenden `Workbook.getWorksheets()` um auf alle Blätter zuzugreifen und sie dann nach Bedarf zu durchlaufen.
+**Wie verarbeite ich mehrere Blätter innerhalb einer Excel-Datei mit Aspose.Cells?**  
+Verwenden `Workbook.getWorksheets()` um auf alle Blätter zuzugreifen und sie dann nach Bedarf zu durchlaufen.
 
-5. **Ist es möglich, mit Java neue Textfelder in Excel zu erstellen?**
-   Ja, verwenden Sie die `addTextBox` -Methode auf einem Arbeitsblatt, um programmgesteuert neue Textfeld-Steuerelemente hinzuzufügen.
+**Ist es möglich, mit Java neue Textfelder in Excel zu erstellen?**  
+Ja, verwenden Sie die `addTextBox` -Methode auf einem Arbeitsblatt, um programmgesteuert neue Textfeld-Steuerelemente hinzuzufügen.
 
 ## Ressourcen
 - **Dokumentation**: Entdecken Sie detaillierte Anleitungen und 

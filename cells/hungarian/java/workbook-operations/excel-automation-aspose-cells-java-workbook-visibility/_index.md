@@ -195,20 +195,20 @@ Mostanra már alaposan ismernie kell az Excel-munkafüzetek létrehozásának é
 
 ## GYIK szekció
 
-1. **Hogyan kezdhetem el az Aspose.Cells használatát Java-ban?**
-   - Kezd azzal, hogy Maven vagy Gradle segítségével hozzáadod a könyvtárat a projektedhez, és felfedezed a [Aspose dokumentáció](https://reference.aspose.com/cells/java/).
+**Hogyan kezdhetem el az Aspose.Cells használatát Java-ban?**  
+Kezd azzal, hogy Maven vagy Gradle segítségével hozzáadod a könyvtárat a projektedhez, és felfedezed a [Aspose dokumentáció](https://reference.aspose.com/cells/java/).
 
-2. **Használhatom az Aspose.Cells-t kereskedelmi alkalmazásban?**
-   - Igen, de hosszú távú használathoz licencet kell vásárolnia.
+**Használhatom az Aspose.Cells-t kereskedelmi alkalmazásban?**  
+Igen, de hosszú távú használathoz licencet kell vásárolnia.
 
-3. **Milyen gyakori problémák merülnek fel az Aspose.Cells használatakor?**
-   - Gyakori problémák lehetnek a helytelen könyvtárverziók vagy a nem megfelelő inicializálás. Győződjön meg arról, hogy a beállítás megfelel a dokumentációs irányelveknek.
+**Milyen gyakori problémák merülnek fel az Aspose.Cells használatakor?**  
+Gyakori problémák lehetnek a helytelen könyvtárverziók vagy a nem megfelelő inicializálás. Győződjön meg arról, hogy a beállítás megfelel a dokumentációs irányelveknek.
 
-4. **Hogyan optimalizálhatom a teljesítményt nagy Excel fájlokkal?**
-   - Használjon streaming API-kat és kezelje a memóriát az objektumok megfelelő megsemmisítésével.
+**Hogyan optimalizálhatom a teljesítményt nagy Excel fájlokkal?**  
+Használjon streaming API-kat és kezelje a memóriát az objektumok megfelelő megsemmisítésével.
 
-5. **Van elérhető támogatás a hibaelhárításhoz?**
-   - Az Aspose egy [támogató fórum](https://forum.aspose.com/c/cells/9) ahol kérdéseket tehetsz fel és segítséget kaphatsz a közösségtől és a fejlesztőktől.
+**Van elérhető támogatás a hibaelhárításhoz?**  
+Az Aspose egy [támogató fórum](https://forum.aspose.com/c/cells/9) ahol kérdéseket tehetsz fel és segítséget kaphatsz a közösségtől és a fejlesztőktől.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

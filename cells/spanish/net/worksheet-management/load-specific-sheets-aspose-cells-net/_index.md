@@ -142,20 +142,20 @@ En esta guía, has aprendido a utilizar **Aspose.Cells para .NET** Para cargar e
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo puedo asegurarme de que sólo se carguen hojas específicas?** 
-   Utilice una costumbre `LoadFilter` para especificar qué hojas deben procesarse en función de sus nombres u otros criterios.
+**¿Cómo puedo asegurarme de que sólo se carguen hojas específicas?**  
+Utilice una costumbre `LoadFilter` para especificar qué hojas deben procesarse en función de sus nombres u otros criterios.
 
-2. **¿Puedo cargar varias hojas específicas usando Aspose.Cells?**
-   Sí, modificar el `StartSheet` método en su filtro personalizado para incluir condiciones adicionales para cargar varias hojas.
+**¿Puedo cargar varias hojas específicas usando Aspose.Cells?**  
+Sí, modificar el `StartSheet` método en su filtro personalizado para incluir condiciones adicionales para cargar varias hojas.
 
-3. **¿Qué sucede si una hoja no existe cuando se especifica en LoadFilter?**
-   El libro de trabajo se cargará correctamente, pero la hoja inexistente no se incluirá en el procesamiento.
+**¿Qué sucede si una hoja no existe cuando se especifica en LoadFilter?**  
+El libro de trabajo se cargará correctamente, pero la hoja inexistente no se incluirá en el procesamiento.
 
-4. **¿Es posible cargar datos de rangos específicos dentro de una hoja de cálculo?**
-   Sí, puedes extender tu `LoadFilter` lógica para especificar opciones de carga para rangos de celdas particulares.
+**¿Es posible cargar datos de rangos específicos dentro de una hoja de cálculo?**  
+Sí, puedes extender tu `LoadFilter` lógica para especificar opciones de carga para rangos de celdas particulares.
 
-5. **¿Cómo manejo las licencias con Aspose.Cells?**
-   Obtenga una licencia de prueba gratuita o compre una a través de [Sitio web de Aspose](https://purchase.aspose.com/buy) para eliminar las limitaciones de evaluación.
+**¿Cómo manejo las licencias con Aspose.Cells?**  
+Obtenga una licencia de prueba gratuita o compre una a través de [Sitio web de Aspose](https://purchase.aspose.com/buy) para eliminar las limitaciones de evaluación.
 
 ## Recursos
 

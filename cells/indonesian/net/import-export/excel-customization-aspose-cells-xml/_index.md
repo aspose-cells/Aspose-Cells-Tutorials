@@ -146,20 +146,20 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara membaca file XML dan m
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells?**
-   - Pustaka .NET untuk bekerja dengan berkas Excel, menawarkan fitur seperti membaca, menulis, dan menyesuaikan dokumen Excel secara terprogram.
+**Mi az Aspose.Cells?**  
+Pustaka .NET untuk bekerja dengan berkas Excel, menawarkan fitur seperti membaca, menulis, dan menyesuaikan dokumen Excel secara terprogram.
 
-2. **Bagaimana cara memulai uji coba gratis Aspose.Cells?**
-   - Unduh [ingyenes próba](https://releases.aspose.com/cells/net/) dari situs web resmi untuk mengetahui fungsinya sebelum membeli.
+**Bagaimana cara memulai uji coba gratis Aspose.Cells?**  
+Unduh [ingyenes próba](https://releases.aspose.com/cells/net/) dari situs web resmi untuk mengetahui fungsinya sebelum membeli.
 
-3. **Bisakah saya menyesuaikan bagian Excel lainnya selain pita?**
-   - Ya, Aspose.Cells memungkinkan Anda memanipulasi berbagai aspek file Excel, termasuk pemformatan sel dan pemrosesan data.
+**Bisakah saya menyesuaikan bagian Excel lainnya selain pita?**  
+Ya, Aspose.Cells memungkinkan Anda memanipulasi berbagai aspek file Excel, termasuk pemformatan sel dan pemrosesan data.
 
-4. **Apakah mungkin untuk mengotomatiskan proses ini untuk beberapa buku kerja?**
-   - Tentu saja! Gunakan teknik pemrosesan loop atau batch dalam kode Anda untuk menerapkan kustomisasi XML di berbagai file Excel secara efisien.
+**Apakah mungkin untuk mengotomatiskan proses ini untuk beberapa buku kerja?**  
+Tentu saja! Gunakan teknik pemrosesan loop atau batch dalam kode Anda untuk menerapkan kustomisasi XML di berbagai file Excel secara efisien.
 
-5. **Apa yang harus saya lakukan jika berkas XML saya tidak diterapkan dengan benar?**
-   - Periksa kembali struktur XML dan pastikan jalurnya benar. Lihat Aspose.Cells [támogatási fórumok](https://forum.aspose.com/c/cells/9) untuk bantuan dengan masalah tertentu.
+**Apa yang harus saya lakukan jika berkas XML saya tidak diterapkan dengan benar?**  
+Periksa kembali struktur XML dan pastikan jalurnya benar. Lihat Aspose.Cells [támogatási fórumok](https://forum.aspose.com/c/cells/9) untuk bantuan dengan masalah tertentu.
 
 ## Erőforrás
 

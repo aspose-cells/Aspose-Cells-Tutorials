@@ -163,16 +163,21 @@ Vous maîtrisez désormais l'art de la mise en forme des colonnes dans Excel gr�
 **Appel à l'action :** Essayez d’implémenter ces techniques dans vos projets pour améliorer votre présentation de données !
 
 ## Section FAQ
-1. **Comment appliquer plusieurs styles à la fois ?**
-   - Utilisez le `StyleFlag` classe pour spécifier les attributs de style que vous souhaitez appliquer collectivement.
-2. **Aspose.Cells peut-il formater des lignes ainsi que des colonnes ?**
-   - Oui, des méthodes similaires sont disponibles pour le formatage des lignes à l'aide de `Cells.Rows` collection.
-3. **Est-il possible d'enregistrer des fichiers dans des formats autres que .xls ?**
-   - Absolument ! Aspose.Cells prend en charge divers formats Excel, comme .xlsx et .xlsm, entre autres.
-4. **Que faire si je rencontre une erreur lors de l'installation ?**
-   - Assurez-vous que votre projet cible une version compatible de .NET Framework et vérifiez les éventuels conflits de packages ou problèmes de réseau.
-5. **Comment puis-je personnaliser davantage les bordures des cellules ?**
-   - Explorer `BorderType` des options telles que TopBorder, LeftBorder, etc., pour appliquer différents styles sur différents côtés des cellules.
+
+**Comment appliquer plusieurs styles à la fois ?**  
+Utilisez le `StyleFlag` classe pour spécifier les attributs de style que vous souhaitez appliquer collectivement.
+
+**Aspose.Cells peut-il formater des lignes ainsi que des colonnes ?**  
+Oui, des méthodes similaires sont disponibles pour le formatage des lignes à l'aide de `Cells.Rows` collection.
+
+**Est-il possible d'enregistrer des fichiers dans des formats autres que .xls ?**  
+Absolument ! Aspose.Cells prend en charge divers formats Excel, comme .xlsx et .xlsm, entre autres.
+
+**Que faire si je rencontre une erreur lors de l'installation ?**  
+Assurez-vous que votre projet cible une version compatible de .NET Framework et vérifiez les éventuels conflits de packages ou problèmes de réseau.
+
+**Comment puis-je personnaliser davantage les bordures des cellules ?**  
+Explorer `BorderType` des options telles que TopBorder, LeftBorder, etc., pour appliquer différents styles sur différents côtés des cellules.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/cells/net/)

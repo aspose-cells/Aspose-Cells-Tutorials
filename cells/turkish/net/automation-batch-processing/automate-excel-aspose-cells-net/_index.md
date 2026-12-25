@@ -129,16 +129,20 @@ Aspose.Cells for .NET ile Excel dosyalarını nasıl düzenleyeceğinizi ve öze
 
 ## SSS Bölümü
 
-1. **Aspose.Cells Nedir?**
-   - .NET uygulamalarında Excel dosyalarıyla çalışmak için güçlü bir kütüphane.
-2. **Lisans satın almadan kullanabilir miyim?**
-   - Evet, ücretsiz denemeyle başlayabilir ve daha sonra geçici veya tam lisans satın alabilirsiniz.
-3. **Büyük veri kümelerini verimli bir şekilde nasıl işlerim?**
-   - Belleği daha iyi yönetmek için Aspose.Cells'in akış yeteneklerini kullanın.
-4. **Aspose.Cells ile çalışırken karşılaşılan yaygın sorunlar nelerdir?**
-   - Nesnelerin uygun şekilde bertaraf edilmesini sağlayın ve sorunsuz bir çalışma için istisnaları yönetin.
-5. **Aspose.Cells'i diğer sistemlerle entegre edebilir miyim?**
-   - Kesinlikle, CSV, JSON gibi çeşitli veri içe/dışa aktarma formatlarını destekler.
+**Aspose.Cells Nedir?**  
+.NET uygulamalarında Excel dosyalarıyla çalışmak için güçlü bir kütüphane.
+
+**Lisans satın almadan kullanabilir miyim?**  
+Evet, ücretsiz denemeyle başlayabilir ve daha sonra geçici veya tam lisans satın alabilirsiniz.
+
+**Büyük veri kümelerini verimli bir şekilde nasıl işlerim?**  
+Belleği daha iyi yönetmek için Aspose.Cells'in akış yeteneklerini kullanın.
+
+**Aspose.Cells ile çalışırken karşılaşılan yaygın sorunlar nelerdir?**  
+Nesnelerin uygun şekilde bertaraf edilmesini sağlayın ve sorunsuz bir çalışma için istisnaları yönetin.
+
+**Aspose.Cells'i diğer sistemlerle entegre edebilir miyim?**  
+Kesinlikle, CSV, JSON gibi çeşitli veri içe/dışa aktarma formatlarını destekler.
 
 ## Kaynaklar
 - [Aspose.Cells .NET Belgeleri](https://reference.aspose.com/cells/net/)

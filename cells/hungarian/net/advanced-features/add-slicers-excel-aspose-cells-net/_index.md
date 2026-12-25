@@ -116,16 +116,22 @@ Az Aspose.Cells más rendszerekkel való integrálása automatizálhatja a jelen
 Az útmutató követésével megtanultad, hogyan tölthetsz be egy Excel-fájlt, hogyan érheted el a benne lévő bizonyos elemeket, és hogyan adhatsz hozzá szeletelőket programozottan az Aspose.Cells for .NET használatával. Most, hogy elsajátítottad ezeket a készségeket, érdemes lehet az Aspose.Cells további funkcióit is felfedezni az adatkezelési képességeid fejlesztése érdekében.
 **Következő lépések:** Próbáld meg integrálni ezeket a technikákat egy nagyobb projektbe, vagy fedezd fel az Aspose.Cells további funkcióit, például a diagramokat és a pivot táblákat.
 ## GYIK szekció
-1. **Hogyan kezelhetek nagy Excel fájlokat szeletelőkkel?**
-   - Használj az Aspose.Cells által biztosított memóriahatékony metódusokat, például a streaming API-kat.
-2. **Hozzáadhatok több szeletelőt ugyanahhoz a táblázathoz?**
-   - Igen, további szeletelők létrehozása meghívással `worksheet.Slicers.Add()` különböző paraméterekkel.
-3. **Mi van, ha a szeletelőm nem jelenik meg az Excelben?**
-   - Győződjön meg arról, hogy a kimeneti könyvtár elérési útja helyes, és hogy a munkafüzet mentése sikeres.
-4. **Testreszabhatom a szeletelő megjelenését programozottan?**
-   - Igen, az Aspose.Cells lehetővé teszi a szeletelő stílusok testreszabását további tulajdonságokon keresztül.
-5. **Támogatja az Aspose.Cells más fájlformátumokat is?**
-   - Igen, az Aspose.Cells különféle fájlformátumokat támogat, beleértve az XLSX-et, a CSV-t és egyebeket.
+
+**Hogyan kezelhetek nagy Excel fájlokat szeletelőkkel?**  
+Használj az Aspose.Cells által biztosított memóriahatékony metódusokat, például a streaming API-kat.
+
+**Hozzáadhatok több szeletelőt ugyanahhoz a táblázathoz?**  
+Igen, további szeletelők létrehozása meghívással `worksheet.Slicers.Add()` különböző paraméterekkel.
+
+**Mi van, ha a szeletelőm nem jelenik meg az Excelben?**  
+Győződjön meg arról, hogy a kimeneti könyvtár elérési útja helyes, és hogy a munkafüzet mentése sikeres.
+
+**Testreszabhatom a szeletelő megjelenését programozottan?**  
+Igen, az Aspose.Cells lehetővé teszi a szeletelő stílusok testreszabását további tulajdonságokon keresztül.
+
+**Támogatja az Aspose.Cells más fájlformátumokat is?**  
+Igen, az Aspose.Cells különféle fájlformátumokat támogat, beleértve az XLSX-et, a CSV-t és egyebeket.
+
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)
 - [Aspose.Cells letöltése .NET-hez](https://releases.aspose.com/cells/net/)

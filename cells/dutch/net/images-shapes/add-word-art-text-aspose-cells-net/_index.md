@@ -119,16 +119,21 @@ Je beheerst nu hoe je WordArt-tekst met ingebouwde stijlen kunt toevoegen aan Ex
 Klaar om je Excel-documenten te verbeteren? Duik erin. [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/) voor meer geavanceerde functies!
 
 ## FAQ-sectie
-1. **Kan ik de stijl van WordArt verder aanpassen?**
-   - Hoewel ingebouwde stijlen een snelle start mogelijk maken, biedt Aspose.Cells de mogelijkheid tot gedetailleerde aanpassing indien nodig.
-2. **Zit er een limiet aan het aantal WordArt-elementen per vel?**
-   - Er is geen vaste limiet, maar de prestaties kunnen bij overmatig gebruik afnemen.
-3. **Hoe werk ik mijn Aspose.Cells-bibliotheek bij?**
-   - Gebruik NuGet-opdrachten of download de nieuwste versie van [Aspose's releasepagina](https://releases.aspose.com/cells/net/).
-4. **Kan WordArt gebruikt worden in Excel Online?**
-   - Ja, zolang u het opslaat in een compatibel formaat, zoals .xlsx.
-5. **Wat gebeurt er als ik geen licentie voor Aspose.Cells heb?**
-   - De bibliotheek blijft functioneren, maar met beperkingen, zoals watermerken en restricties op bepaalde functies.
+
+**Kan ik de stijl van WordArt verder aanpassen?**  
+Hoewel ingebouwde stijlen een snelle start mogelijk maken, biedt Aspose.Cells de mogelijkheid tot gedetailleerde aanpassing indien nodig.
+
+**Zit er een limiet aan het aantal WordArt-elementen per vel?**  
+Er is geen vaste limiet, maar de prestaties kunnen bij overmatig gebruik afnemen.
+
+**Hoe werk ik mijn Aspose.Cells-bibliotheek bij?**  
+Gebruik NuGet-opdrachten of download de nieuwste versie van [Aspose's releasepagina](https://releases.aspose.com/cells/net/).
+
+**Kan WordArt gebruikt worden in Excel Online?**  
+Ja, zolang u het opslaat in een compatibel formaat, zoals .xlsx.
+
+**Wat gebeurt er als ik geen licentie voor Aspose.Cells heb?**  
+De bibliotheek blijft functioneren, maar met beperkingen, zoals watermerken en restricties op bepaalde functies.
 
 ## Bronnen
 - **Documentatie**: [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/)

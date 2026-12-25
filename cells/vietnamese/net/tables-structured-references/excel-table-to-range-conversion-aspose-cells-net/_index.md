@@ -160,20 +160,20 @@ Khám phá các tính năng bổ sung của Aspose.Cells bằng cách tìm hiể
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Cells dành cho .NET là gì?**
-   - Một thư viện mạnh mẽ được thiết kế để xử lý tệp Excel trong các ứng dụng .NET.
+**Aspose.Cells dành cho .NET là gì?**  
+Một thư viện mạnh mẽ được thiết kế để xử lý tệp Excel trong các ứng dụng .NET.
 
-2. **Làm thế nào để cài đặt Aspose.Cells vào dự án của tôi?**
-   - Sử dụng .NET CLI hoặc Package Manager như đã trình bày trước đó.
+**Làm thế nào để cài đặt Aspose.Cells vào dự án của tôi?**  
+Sử dụng .NET CLI hoặc Package Manager như đã trình bày trước đó.
 
-3. **Tôi có thể chuyển đổi chỉ một phần của bảng Excel thành một phạm vi không?**
-   - Có, bằng cách sử dụng `TableToRangeOptions` để chỉ định cấu hình tùy chỉnh.
+**Tôi có thể chuyển đổi chỉ một phần của bảng Excel thành một phạm vi không?**  
+Có, bằng cách sử dụng `TableToRangeOptions` để chỉ định cấu hình tùy chỉnh.
 
-4. **Tôi phải làm gì nếu đường dẫn thư mục của tôi không chính xác?**
-   - Kiểm tra và sửa đường dẫn trong mã của bạn trước khi thực thi.
+**Tôi phải làm gì nếu đường dẫn thư mục của tôi không chính xác?**  
+Kiểm tra và sửa đường dẫn trong mã của bạn trước khi thực thi.
 
-5. **Có bất kỳ hạn chế nào khi chuyển đổi bảng thành phạm vi không?**
-   - Đảm bảo bạn hiểu cấu trúc bảng vì chúng có thể thay đổi sau khi chuyển đổi.
+**Có bất kỳ hạn chế nào khi chuyển đổi bảng thành phạm vi không?**  
+Đảm bảo bạn hiểu cấu trúc bảng vì chúng có thể thay đổi sau khi chuyển đổi.
 
 ## Tài nguyên
 

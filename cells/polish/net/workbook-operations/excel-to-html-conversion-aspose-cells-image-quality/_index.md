@@ -128,20 +128,20 @@ Następne kroki obejmują eksplorację dodatkowych funkcji Aspose.Cells lub inte
 
 ## Sekcja FAQ
 
-1. **Jak zainstalować Aspose.Cells?**
-   - Za pomocą interfejsu wiersza poleceń .NET CLI lub Menedżera pakietów dodaj Aspose.Cells do swojego projektu.
+**Jak zainstalować Aspose.Cells?**  
+Za pomocą interfejsu wiersza poleceń .NET CLI lub Menedżera pakietów dodaj Aspose.Cells do swojego projektu.
 
-2. **Co to jest `SmoothingMode` Do?**
-   - Poprawia jakość obrazu poprzez redukcję postrzępionych krawędzi w grafikach i tekście.
+**Co to jest `SmoothingMode` Do?**  
+Poprawia jakość obrazu poprzez redukcję postrzępionych krawędzi w grafikach i tekście.
 
-3. **Czy mogę przekonwertować wiele arkuszy kalkulacyjnych jednocześnie?**
-   - Tak, można iterować po plikach w katalogu, używając pętli do przetwarzania wsadowego.
+**Czy mogę przekonwertować wiele arkuszy kalkulacyjnych jednocześnie?**  
+Tak, można iterować po plikach w katalogu, używając pętli do przetwarzania wsadowego.
 
-4. **Co zrobić, jeśli moje zdjęcia nadal wyglądają na pikselowate?**
-   - Zapewnić `TextRenderingHint` jest ustawiony na `AntiAlias`.
+**Co zrobić, jeśli moje zdjęcia nadal wyglądają na pikselowate?**  
+Zapewnić `TextRenderingHint` jest ustawiony na `AntiAlias`.
 
-5. **Czy korzystanie z Aspose.Cells jest bezpłatne?**
-   - Dostępna jest wersja próbna; można ją nabyć lub nabyć licencję tymczasową w celu dłuższego użytkowania.
+**Czy korzystanie z Aspose.Cells jest bezpłatne?**  
+Dostępna jest wersja próbna; można ją nabyć lub nabyć licencję tymczasową w celu dłuższego użytkowania.
 
 ## Zasoby
 

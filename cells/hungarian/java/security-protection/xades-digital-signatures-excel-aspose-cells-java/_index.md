@@ -153,16 +153,20 @@ Készen áll dokumentumai biztonságának fokozására? Kezdje el a megvalósít
 
 ## GYIK szekció
 
-1. **Mire használják az Aspose.Cells for Java-t?**
-   - Az Aspose.Cells for Java egy olyan könyvtár, amelyet Excel fájlok létrehozására, módosítására és konvertálására terveztek Java alkalmazásokban.
-2. **Hogyan állíthatom be az Aspose.Cells Maven függőségét?**
-   - Adja hozzá a releváns `<dependency>` belépés az Önhöz `pom.xml` fájlt, ahogy fentebb látható.
-3. **Aláírhatok egyszerre több dokumentumot az XAdES-szel?**
-   - Bár ez az oktatóanyag egyetlen dokumentumot tárgyal, kiterjeszthető több Excel-fájl kötegelt feldolgozására ciklusok és hasonló logika használatával.
-4. **Hol kaphatok támogatást az Aspose.Cells-zel kapcsolatos problémákhoz?**
-   - Látogassa meg a [Aspose fórum](https://forum.aspose.com/c/cells/9) a közösségi és hivatalos támogatásért.
-5. **Van-e költsége az Aspose.Cells használatának?**
-   - Ingyenes próbaverzió érhető el, de a hosszú távú használathoz licenc vásárlása vagy ideiglenes licenc beszerzése szükséges.
+**Mire használják az Aspose.Cells for Java-t?**  
+Az Aspose.Cells for Java egy olyan könyvtár, amelyet Excel fájlok létrehozására, módosítására és konvertálására terveztek Java alkalmazásokban.
+
+**Hogyan állíthatom be az Aspose.Cells Maven függőségét?**  
+Adja hozzá a releváns `<dependency>` belépés az Önhöz `pom.xml` fájlt, ahogy fentebb látható.
+
+**Aláírhatok egyszerre több dokumentumot az XAdES-szel?**  
+Bár ez az oktatóanyag egyetlen dokumentumot tárgyal, kiterjeszthető több Excel-fájl kötegelt feldolgozására ciklusok és hasonló logika használatával.
+
+**Hol kaphatok támogatást az Aspose.Cells-zel kapcsolatos problémákhoz?**  
+Látogassa meg a [Aspose fórum](https://forum.aspose.com/c/cells/9) a közösségi és hivatalos támogatásért.
+
+**Van-e költsége az Aspose.Cells használatának?**  
+Ingyenes próbaverzió érhető el, de a hosszú távú használathoz licenc vásárlása vagy ideiglenes licenc beszerzése szükséges.
 
 ## Erőforrás
 - Dokumentáció: [Aspose.Cells Java referencia](https://reference.aspose.com/cells/java/)

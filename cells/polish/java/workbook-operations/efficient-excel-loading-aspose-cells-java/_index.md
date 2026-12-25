@@ -129,16 +129,21 @@ Teraz wiesz, jak wykorzystać Aspose.Cells for Java do ładowania plików Excel,
 Gotowy do rozpoczęcia? Spróbuj wdrożyć to rozwiązanie w swoim kolejnym projekcie Java!
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.Cells dla Java?**
-   - Aspose.Cells to potężna biblioteka umożliwiająca programistom programistyczną pracę z plikami Excel, oferująca szerokie możliwości manipulowania danymi.
-2. **Czy mogę używać Aspose.Cells za darmo?**
-   - Tak, możesz zacząć od bezpłatnego okresu próbnego, a następnie poprosić o tymczasową licencję, aby poznać funkcje bez ograniczeń.
-3. **Jak wykluczyć określone elementy, np. wykresy, podczas ładowania pliku Excel?**
-   - Używać `LoadDataFilterOptions` w powiązaniu z `setLoadDataFilterOptions` metoda określająca, które części pliku Excela powinny zostać załadowane, a które zignorowane.
-4. **Jakie są najczęstsze problemy podczas korzystania z Aspose.Cells dla Java?**
-   - Typowe problemy obejmują nieprawidłowe wersje bibliotek, nieprawidłowo skonfigurowane ścieżki i niewystarczające ustawienia licencjonowania. Upewnij się, że środowisko jest poprawnie skonfigurowane i w razie potrzeby zapoznaj się z dokumentacją.
-5. **Jak mogę zoptymalizować wydajność przetwarzania dużych plików Excel?**
-   - Wyeliminuj zbędne elementy, takie jak wykresy, aby zmniejszyć wykorzystanie pamięci, efektywnie zarządzaj zasobami i rozważ podzielenie zadań na mniejsze procesy w celu lepszej obsługi.
+
+**Czym jest Aspose.Cells dla Java?**  
+Aspose.Cells to potężna biblioteka umożliwiająca programistom programistyczną pracę z plikami Excel, oferująca szerokie możliwości manipulowania danymi.
+
+**Czy mogę używać Aspose.Cells za darmo?**  
+Tak, możesz zacząć od bezpłatnego okresu próbnego, a następnie poprosić o tymczasową licencję, aby poznać funkcje bez ograniczeń.
+
+**Jak wykluczyć określone elementy, np. wykresy, podczas ładowania pliku Excel?**  
+Używać `LoadDataFilterOptions` w powiązaniu z `setLoadDataFilterOptions` metoda określająca, które części pliku Excela powinny zostać załadowane, a które zignorowane.
+
+**Jakie są najczęstsze problemy podczas korzystania z Aspose.Cells dla Java?**  
+Typowe problemy obejmują nieprawidłowe wersje bibliotek, nieprawidłowo skonfigurowane ścieżki i niewystarczające ustawienia licencjonowania. Upewnij się, że środowisko jest poprawnie skonfigurowane i w razie potrzeby zapoznaj się z dokumentacją.
+
+**Jak mogę zoptymalizować wydajność przetwarzania dużych plików Excel?**  
+Wyeliminuj zbędne elementy, takie jak wykresy, aby zmniejszyć wykorzystanie pamięci, efektywnie zarządzaj zasobami i rozważ podzielenie zadań na mniejsze procesy w celu lepszej obsługi.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/java/)

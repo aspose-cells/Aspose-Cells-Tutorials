@@ -148,16 +148,21 @@ Sie haben gelernt, wie Sie mit Aspose.Cells für .NET effizient Versionsinformat
 Bereit für den nächsten Schritt? Implementieren Sie diese Lösung in Ihren Projekten und erkunden Sie [Aspose-Dokumentation](https://reference.aspose.com/cells/net/).
 
 ## FAQ-Bereich
-1. **Welche Formate unterstützt Aspose.Cells für den Versionsabruf?**
-   - Sowohl XLS- als auch XLSX-Formate.
-2. **Kann ich diese Funktion in einer Webanwendung verwenden?**
-   - Ja, es kann in ASP.NET-Anwendungen integriert werden, um Excel-Dateien online zu verwalten.
-3. **Benötige ich für den Produktionseinsatz eine Lizenz?**
-   - Für die volle Funktionalität in Produktionsumgebungen ist eine gültige Lizenz erforderlich.
-4. **Was passiert, wenn in einer Excel-Datei die Versionsinformationen fehlen?**
-   - `BuiltInDocumentProperties.Version` könnte Null- oder Standardwerte zurückgeben.
-5. **Wie kann ich unterschiedliche Gebietsschemas in Versionszeichenfolgen handhaben?**
-   - Verwenden Sie die Globalisierungsfunktionen von .NET, um Versionsnummern entsprechend zu formatieren und zu interpretieren.
+
+**Welche Formate unterstützt Aspose.Cells für den Versionsabruf?**  
+Sowohl XLS- als auch XLSX-Formate.
+
+**Kann ich diese Funktion in einer Webanwendung verwenden?**  
+Ja, es kann in ASP.NET-Anwendungen integriert werden, um Excel-Dateien online zu verwalten.
+
+**Benötige ich für den Produktionseinsatz eine Lizenz?**  
+Für die volle Funktionalität in Produktionsumgebungen ist eine gültige Lizenz erforderlich.
+
+**Was passiert, wenn in einer Excel-Datei die Versionsinformationen fehlen?**  
+`BuiltInDocumentProperties.Version` könnte Null- oder Standardwerte zurückgeben.
+
+**Wie kann ich unterschiedliche Gebietsschemas in Versionszeichenfolgen handhaben?**  
+Verwenden Sie die Globalisierungsfunktionen von .NET, um Versionsnummern entsprechend zu formatieren und zu interpretieren.
 
 ## Ressourcen
 - [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/)

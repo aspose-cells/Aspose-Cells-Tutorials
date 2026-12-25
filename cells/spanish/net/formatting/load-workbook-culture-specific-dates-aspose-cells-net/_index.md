@@ -163,17 +163,18 @@ Los próximos pasos incluyen explorar más características de Aspose.Cells o in
 **Intente implementar esta solución** ¡Únase hoy a su proyecto y experimente la facilidad de manejar conjuntos de datos globales!
 
 ## Sección de preguntas frecuentes
-1. **Qué es `CultureInfo`?**
-   - Es una clase .NET que proporciona información de formato específica de la cultura, crucial para el análisis de fecha y hora.
 
-2. **¿Puedo utilizar Aspose.Cells con otros lenguajes de programación?**
-   - Sí, Aspose.Cells admite múltiples plataformas e idiomas, incluidos Java, Python, etc.
+**Qué es `CultureInfo`?**  
+Es una clase .NET que proporciona información de formato específica de la cultura, crucial para el análisis de fecha y hora.
 
-3. **¿Cómo manejo diferentes configuraciones regionales en Aspose.Cells?**
-   - Configurar `CultureInfo` como se muestra para administrar formatos de fecha específicos de la configuración regional.
+**¿Puedo utilizar Aspose.Cells con otros lenguajes de programación?**  
+Sí, Aspose.Cells admite múltiples plataformas e idiomas, incluidos Java, Python, etc.
 
-4. **¿Existe un límite en la cantidad de libros de trabajo que puedo procesar a la vez?**
-   - El procesamiento de grandes cantidades debe gestionarse mediante procesamiento por lotes y técnicas de optimización de memoria.
+**¿Cómo manejo diferentes configuraciones regionales en Aspose.Cells?**  
+Configurar `CultureInfo` como se muestra para administrar formatos de fecha específicos de la configuración regional.
 
-5. **¿Dónde puedo encontrar más recursos sobre Aspose.Cells?**
-   - Visita el [documentación oficial](https://reference.aspose.com/cells/net/) para guías completas y referencias API.
+**¿Existe un límite en la cantidad de libros de trabajo que puedo procesar a la vez?**  
+El procesamiento de grandes cantidades debe gestionarse mediante procesamiento por lotes y técnicas de optimización de memoria.
+
+**¿Dónde puedo encontrar más recursos sobre Aspose.Cells?**  
+Visita el [documentación oficial](https://reference.aspose.com/cells/net/) para guías completas y referencias API.

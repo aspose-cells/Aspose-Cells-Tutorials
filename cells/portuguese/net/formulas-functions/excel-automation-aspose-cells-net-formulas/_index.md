@@ -171,20 +171,20 @@ Pronto para colocar seus novos conhecimentos em prática? Experimente implementa
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.Cells para .NET?**
-   - Uma biblioteca que permite aos desenvolvedores criar, manipular e converter arquivos do Excel em C# sem precisar instalar o Microsoft Office.
+**O que é Aspose.Cells para .NET?**  
+Uma biblioteca que permite aos desenvolvedores criar, manipular e converter arquivos do Excel em C# sem precisar instalar o Microsoft Office.
 
-2. **Como posso começar a usar o Aspose.Cells?**
-   - Instale-o por meio do gerenciador de pacotes NuGet ou da CLI .NET, conforme descrito anteriormente. Comece criando uma pasta de trabalho simples para se familiarizar com seus recursos.
+**Como posso começar a usar o Aspose.Cells?**  
+Instale-o por meio do gerenciador de pacotes NuGet ou da CLI .NET, conforme descrito anteriormente. Comece criando uma pasta de trabalho simples para se familiarizar com seus recursos.
 
-3. **Posso usar o Aspose.Cells para grandes conjuntos de dados?**
-   - Sim, ele é otimizado para desempenho e pode lidar com grandes conjuntos de dados de forma eficiente quando usado corretamente.
+**Posso usar o Aspose.Cells para grandes conjuntos de dados?**  
+Sim, ele é otimizado para desempenho e pode lidar com grandes conjuntos de dados de forma eficiente quando usado corretamente.
 
-4. **Há suporte disponível caso eu encontre problemas?**
-   - Com certeza! Visite o [Fórum Aspose](https://forum.aspose.com/c/cells/9) para apoio comunitário e oficial.
+**Há suporte disponível caso eu encontre problemas?**  
+Com certeza! Visite o [Fórum Aspose](https://forum.aspose.com/c/cells/9) para apoio comunitário e oficial.
 
-5. **Como as fórmulas funcionam no Aspose.Cells?**
-   - Fórmulas podem ser atribuídas às células programaticamente, permitindo cálculos dinâmicos dentro dos seus arquivos do Excel.
+**Como as fórmulas funcionam no Aspose.Cells?**  
+Fórmulas podem ser atribuídas às células programaticamente, permitindo cálculos dinâmicos dentro dos seus arquivos do Excel.
 
 ## Recursos
 

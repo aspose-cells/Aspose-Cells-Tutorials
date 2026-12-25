@@ -138,16 +138,21 @@ Postępując zgodnie z tym przewodnikiem, nauczyłeś się, jak ulepszyć swoje 
 **Następne kroki:** Eksperymentuj z różnymi ustawieniami strony lub zintegruj tę funkcjonalność z większymi projektami, aby uzyskać kompleksowe zrozumienie.
 
 ## Sekcja FAQ
-1. **Jaki jest cel używania "&G" w nagłówkach?**
-   - Służy do wstawiania obrazów do nagłówków dokumentów Excel, co poprawia ich estetykę.
-2. **Jak mogę mieć pewność, że skoroszyt zostanie zapisany prawidłowo?**
-   - Sprawdź ścieżkę i uprawnienia katalogu wyjściowego; zapisz pliki z rozszerzeniami obsługiwanymi przez Aspose.Cells (np. `.xls`, `.xlsx`).
-3. **Czy mogę użyć tego kodu w programie Excel do dużych zbiorów danych?**
-   - Tak, ale warto rozważyć optymalizację obrazów i zarządzanie wykorzystaniem pamięci, aby utrzymać wydajność.
-4. **Co zrobić, jeśli po zapisaniu mój obraz się nie wyświetla?**
-   - Sprawdź, czy ścieżka do obrazu jest prawidłowa i czy jego format jest obsługiwany przez program Excel.
-5. **Czy Aspose.Cells Java jest kompatybilny ze wszystkimi systemami operacyjnymi?**
-   - Aspose.Cells for Java działa na każdej platformie obsługującej Javę, w tym Windows, macOS i Linux.
+
+**Jaki jest cel używania "&G" w nagłówkach?**  
+Służy do wstawiania obrazów do nagłówków dokumentów Excel, co poprawia ich estetykę.
+
+**Jak mogę mieć pewność, że skoroszyt zostanie zapisany prawidłowo?**  
+Sprawdź ścieżkę i uprawnienia katalogu wyjściowego; zapisz pliki z rozszerzeniami obsługiwanymi przez Aspose.Cells (np. `.xls`, `.xlsx`).
+
+**Czy mogę użyć tego kodu w programie Excel do dużych zbiorów danych?**  
+Tak, ale warto rozważyć optymalizację obrazów i zarządzanie wykorzystaniem pamięci, aby utrzymać wydajność.
+
+**Co zrobić, jeśli po zapisaniu mój obraz się nie wyświetla?**  
+Sprawdź, czy ścieżka do obrazu jest prawidłowa i czy jego format jest obsługiwany przez program Excel.
+
+**Czy Aspose.Cells Java jest kompatybilny ze wszystkimi systemami operacyjnymi?**  
+Aspose.Cells for Java działa na każdej platformie obsługującej Javę, w tym Windows, macOS i Linux.
 
 ## Zasoby
 - [Dokumentacja Aspose](https://reference.aspose.com/cells/java/)

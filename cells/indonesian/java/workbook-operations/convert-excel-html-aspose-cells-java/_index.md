@@ -130,16 +130,21 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara mengonversi file Excel
 Untuk lebih mengeksplorasi kemampuan Aspose.Cells, pertimbangkan untuk mencoba format file lain dan fitur-fitur lanjutan seperti pembuatan bagan dan evaluasi rumus.
 
 ## GYIK szekció
-1. **Bisakah saya mengonversi beberapa file sekaligus?**
-   - Ya, ulangi direktori file Anda dan terapkan proses konversi ke setiap file.
-2. **Bagaimana saya bisa memastikan gambar berkualitas tinggi dalam HTML?**
-   - Használat `options.setExportImagesAsBase64(true);` untuk menanamkan gambar langsung dalam berkas HTML.
-3. **Bagaimana jika file Excel saya memiliki makro?**
-   - Aspose.Cells berfokus pada data dan struktur, jadi makro tidak diubah ke HTML.
-4. **Apakah ada cara untuk menyesuaikan gaya tabel dalam keluaran HTML?**
-   - Ya, melalui gaya CSS tambahan yang disematkan ke file HTML Anda pasca-konversi.
-5. **Bisakah saya mengonversi file Excel tanpa membukanya terlebih dahulu?**
-   - Tentu saja, selama dapat diakses melalui jalur atau URL, Aspose.Cells dapat memprosesnya secara langsung.
+
+**Bisakah saya mengonversi beberapa file sekaligus?**  
+Ya, ulangi direktori file Anda dan terapkan proses konversi ke setiap file.
+
+**Bagaimana saya bisa memastikan gambar berkualitas tinggi dalam HTML?**  
+Használat `options.setExportImagesAsBase64(true);` untuk menanamkan gambar langsung dalam berkas HTML.
+
+**Bagaimana jika file Excel saya memiliki makro?**  
+Aspose.Cells berfokus pada data dan struktur, jadi makro tidak diubah ke HTML.
+
+**Apakah ada cara untuk menyesuaikan gaya tabel dalam keluaran HTML?**  
+Ya, melalui gaya CSS tambahan yang disematkan ke file HTML Anda pasca-konversi.
+
+**Bisakah saya mengonversi file Excel tanpa membukanya terlebih dahulu?**  
+Tentu saja, selama dapat diakses melalui jalur atau URL, Aspose.Cells dapat memprosesnya secara langsung.
 
 ## Erőforrás
 Untuk informasi dan sumber daya lebih lanjut, lihat tautan berikut:

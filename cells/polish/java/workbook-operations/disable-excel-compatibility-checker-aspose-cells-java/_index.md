@@ -109,16 +109,21 @@ Postępując zgodnie z tym przewodnikiem, dowiedziałeś się, jak wyłączyć s
 - Zintegruj Aspose.Cells z większym projektem Java, aby zautomatyzować operacje w programie Excel.
 
 ## Sekcja FAQ
-1. **Czym jest narzędzie sprawdzające zgodność w programie Excel?**
-   - Informuje użytkowników o potencjalnych problemach w przypadku otwarcia pliku Excela utworzonego w nowszej wersji w starszej wersji.
-2. **Jak wyłączenie tej opcji wpłynie na moje pliki?**
-   - Wyłączenie tej opcji zapobiega wyświetlaniu ostrzeżeń, ale nie usuwa nieobsługiwanych funkcji, które mogą powodować błędy w przypadku ich użycia.
-3. **Czy po wyłączeniu sprawdzania zgodności nadal będę mógł korzystać z innych funkcji Aspose.Cells?**
-   - Tak, to ustawienie ma wpływ wyłącznie na sprawdzanie zgodności i nie ma wpływu na dostęp do innych funkcji.
-4. **Czy jest różnica w wydajności, gdy wyłączone jest sprawdzanie zgodności?**
-   - Wyłączenie tej opcji może nieznacznie poprawić wydajność, pomijając dodatkowe sprawdzanie podczas zapisywania/ładowania plików.
-5. **Czy potrzebuję licencji na wszystkie funkcjonalności Aspose.Cells?**
-   - Aby korzystać z zaawansowanych funkcji bez ograniczeń, wymagana jest licencja tymczasowa lub pełna.
+
+**Czym jest narzędzie sprawdzające zgodność w programie Excel?**  
+Informuje użytkowników o potencjalnych problemach w przypadku otwarcia pliku Excela utworzonego w nowszej wersji w starszej wersji.
+
+**Jak wyłączenie tej opcji wpłynie na moje pliki?**  
+Wyłączenie tej opcji zapobiega wyświetlaniu ostrzeżeń, ale nie usuwa nieobsługiwanych funkcji, które mogą powodować błędy w przypadku ich użycia.
+
+**Czy po wyłączeniu sprawdzania zgodności nadal będę mógł korzystać z innych funkcji Aspose.Cells?**  
+Tak, to ustawienie ma wpływ wyłącznie na sprawdzanie zgodności i nie ma wpływu na dostęp do innych funkcji.
+
+**Czy jest różnica w wydajności, gdy wyłączone jest sprawdzanie zgodności?**  
+Wyłączenie tej opcji może nieznacznie poprawić wydajność, pomijając dodatkowe sprawdzanie podczas zapisywania/ładowania plików.
+
+**Czy potrzebuję licencji na wszystkie funkcjonalności Aspose.Cells?**  
+Aby korzystać z zaawansowanych funkcji bez ograniczeń, wymagana jest licencja tymczasowa lub pełna.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells Java](https://reference.aspose.com/cells/java/)

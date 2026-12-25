@@ -127,16 +127,21 @@ workbook.Save(Path.Combine(outputDirectory, "book1.out.xls"), SaveFormat.Excel97
 **다음 단계**: 차트 생성이나 피벗 테이블과 같은 추가 기능을 실험해 Excel 자동화 솔루션을 더욱 향상시켜 보세요.
 
 ## FAQ 섹션
-1. **Aspose.Cells를 사용하여 대용량 데이터 세트를 어떻게 처리하나요?**
-   - 스트리밍 API를 사용하고 가능하면 데이터를 청크로 로드하여 메모리 사용을 최적화하세요.
-2. **셀 서식을 광범위하게 사용자 지정할 수 있나요?**
-   - 네, Aspose.Cells는 Excel 시트를 맞춤화할 수 있는 포괄적인 스타일링 옵션을 제공합니다.
-3. **Aspose.Cells를 사용하려면 Microsoft Office를 설치해야 합니까?**
-   - 아니요, Aspose.Cells는 독립적이므로 컴퓨터에 Microsoft Office를 설치할 필요가 없습니다.
-4. **피드백을 제공하거나 버그를 보고하려면 어떻게 해야 하나요?**
-   - 방문하세요 [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9) 도움과 기능 요청을 위해.
-5. **Excel 파일을 저장할 때 흔히 저지르는 실수는 무엇인가요?**
-   - 저장 작업 중 파일 경로가 유효한지 확인하고 디스크 공간이나 권한과 관련된 예외를 처리합니다.
+
+**Aspose.Cells를 사용하여 대용량 데이터 세트를 어떻게 처리하나요?**  
+스트리밍 API를 사용하고 가능하면 데이터를 청크로 로드하여 메모리 사용을 최적화하세요.
+
+**셀 서식을 광범위하게 사용자 지정할 수 있나요?**  
+네, Aspose.Cells는 Excel 시트를 맞춤화할 수 있는 포괄적인 스타일링 옵션을 제공합니다.
+
+**Aspose.Cells를 사용하려면 Microsoft Office를 설치해야 합니까?**  
+아니요, Aspose.Cells는 독립적이므로 컴퓨터에 Microsoft Office를 설치할 필요가 없습니다.
+
+**피드백을 제공하거나 버그를 보고하려면 어떻게 해야 하나요?**  
+방문하세요 [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9) 도움과 기능 요청을 위해.
+
+**Excel 파일을 저장할 때 흔히 저지르는 실수는 무엇인가요?**  
+저장 작업 중 파일 경로가 유효한지 확인하고 디스크 공간이나 권한과 관련된 예외를 처리합니다.
 
 ## 자원
 - **선적 서류 비치**: [Aspose.Cells .NET 설명서](https://reference.aspose.com/cells/net/)

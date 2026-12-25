@@ -167,20 +167,20 @@ Poznaj dalsze funkcjonalności Aspose.Cells lub zintegruj to rozwiązanie z wię
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Cells dla .NET?**
-   - Biblioteka umożliwiająca zarządzanie plikami Excel w aplikacjach .NET.
+**Czym jest Aspose.Cells dla .NET?**  
+Biblioteka umożliwiająca zarządzanie plikami Excel w aplikacjach .NET.
 
-2. **Jak dodać hiperłącza do komórek za pomocą Aspose.Cells?**
-   - Użyj `Hyperlinks.Add` metoda określająca lokalizację komórki i adres URL.
+**Jak dodać hiperłącza do komórek za pomocą Aspose.Cells?**  
+Użyj `Hyperlinks.Add` metoda określająca lokalizację komórki i adres URL.
 
-3. **Czy mogę zmieniać kolory hiperłączy za pomocą Aspose.Cells?**
-   - Tak, poprzez zmianę koloru czcionki tekstu powiązanego w komórce.
+**Czy mogę zmieniać kolory hiperłączy za pomocą Aspose.Cells?**  
+Tak, poprzez zmianę koloru czcionki tekstu powiązanego w komórce.
 
-4. **Jakie są najczęstsze problemy występujące przy zapisywaniu skoroszytów?**
-   - Sprawdź, czy ścieżki są poprawne i czy uprawnienia do zapisu plików są ustawione.
+**Jakie są najczęstsze problemy występujące przy zapisywaniu skoroszytów?**  
+Sprawdź, czy ścieżki są poprawne i czy uprawnienia do zapisu plików są ustawione.
 
-5. **Gdzie mogę znaleźć więcej materiałów na temat Aspose.Cells?**
-   - Odwiedzać [Dokumentacja Aspose](https://reference.aspose.com/cells/net/).
+**Gdzie mogę znaleźć więcej materiałów na temat Aspose.Cells?**  
+Odwiedzać [Dokumentacja Aspose](https://reference.aspose.com/cells/net/).
 
 ## Zasoby
 

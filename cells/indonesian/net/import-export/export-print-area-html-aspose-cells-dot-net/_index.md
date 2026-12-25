@@ -163,20 +163,20 @@ Ambil langkah berikutnya: coba terapkan solusi ini di lingkungan Anda sendiri da
 
 ## GYIK szekció
 
-1. **Apa persyaratan sistem untuk menggunakan Aspose.Cells dengan .NET?**
-   - Versi yang kompatibel dari .NET Framework (4.7.2+) dan Visual Studio atau IDE serupa.
-   
-2. **Bisakah saya mengekspor seluruh lembar kerja ke HTML, bukan hanya area cetak?**
-   - Ya, sudah diatur `ExportPrintAreaOnly` untuk salah dalam `HtmlSaveOptions`.
+**Apa persyaratan sistem untuk menggunakan Aspose.Cells dengan .NET?**  
+Versi yang kompatibel dari .NET Framework (4.7.2+) dan Visual Studio atau IDE serupa.
 
-3. **Bagaimana saya dapat menangani file Excel yang besar tanpa mengalami masalah memori?**
-   - Gunakan teknik pemrosesan data yang efisien dan kelola sumber daya dengan membuang objek dengan benar.
+**Bisakah saya mengekspor seluruh lembar kerja ke HTML, bukan hanya area cetak?**  
+Ya, sudah diatur `ExportPrintAreaOnly` untuk salah dalam `HtmlSaveOptions`.
 
-4. **Apakah mungkin untuk menerapkan gaya khusus selama ekspor HTML?**
-   - Ya, Anda dapat mengonfigurasi gaya menggunakan properti yang tersedia di `HtmlSaveOptions`.
+**Bagaimana saya dapat menangani file Excel yang besar tanpa mengalami masalah memori?**  
+Gunakan teknik pemrosesan data yang efisien dan kelola sumber daya dengan membuang objek dengan benar.
 
-5. **Dukungan apa yang tersedia jika saya mengalami masalah dengan Aspose.Cells?**
-   - Kunjungi forum Aspose atau lihat dokumentasinya untuk pemecahan masalah dan bantuan komunitas.
+**Apakah mungkin untuk menerapkan gaya khusus selama ekspor HTML?**  
+Ya, Anda dapat mengonfigurasi gaya menggunakan properti yang tersedia di `HtmlSaveOptions`.
+
+**Dukungan apa yang tersedia jika saya mengalami masalah dengan Aspose.Cells?**  
+Kunjungi forum Aspose atau lihat dokumentasinya untuk pemecahan masalah dan bantuan komunitas.
 
 ## Erőforrás
 

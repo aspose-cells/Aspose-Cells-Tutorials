@@ -198,20 +198,20 @@ Sẵn sàng triển khai các giải pháp này? Hãy tìm hiểu tài liệu đ
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để xử lý các tệp Excel lớn bằng Aspose.Cells?**  
-   Sử dụng API phát trực tuyến hoặc xử lý dữ liệu theo từng phần để quản lý bộ nhớ hiệu quả.
+**Làm thế nào để xử lý các tệp Excel lớn bằng Aspose.Cells?**  
+Sử dụng API phát trực tuyến hoặc xử lý dữ liệu theo từng phần để quản lý bộ nhớ hiệu quả.
 
-2. **Tôi có thể xuất nhiều bảng tính cùng một lúc không?**  
-   Vâng, lặp lại thông qua `WorksheetCollection` và áp dụng các cài đặt riêng lẻ.
+**Tôi có thể xuất nhiều bảng tính cùng một lúc không?**  
+Vâng, lặp lại thông qua `WorksheetCollection` và áp dụng các cài đặt riêng lẻ.
 
-3. **Tôi phải làm gì nếu vùng in của tôi xuất ra không chính xác?**  
-   Kiểm tra lại cú pháp phạm vi và đảm bảo nó được thiết lập chính xác trước khi lưu.
+**Tôi phải làm gì nếu vùng in của tôi xuất ra không chính xác?**  
+Kiểm tra lại cú pháp phạm vi và đảm bảo nó được thiết lập chính xác trước khi lưu.
 
-4. **Aspose.Cells có tương thích với tất cả các định dạng Excel không?**  
-   Có, nó hỗ trợ nhiều định dạng khác nhau như XLS, XLSX, CSV, v.v.
+**Aspose.Cells có tương thích với tất cả các định dạng Excel không?**  
+Có, nó hỗ trợ nhiều định dạng khác nhau như XLS, XLSX, CSV, v.v.
 
-5. **Tôi có thể tìm thêm ví dụ về Aspose.Cells Java ở đâu?**  
-   Ghé thăm [tài liệu chính thức](https://reference.aspose.com/cells/java/) hoặc khám phá các mẫu mã trên [Kho lưu trữ GitHub](https://github.com/aspose-cells/Aspose.Cells-for-Java).
+**Tôi có thể tìm thêm ví dụ về Aspose.Cells Java ở đâu?**  
+Ghé thăm [tài liệu chính thức](https://reference.aspose.com/cells/java/) hoặc khám phá các mẫu mã trên [Kho lưu trữ GitHub](https://github.com/aspose-cells/Aspose.Cells-for-Java).
 
 ## Tài nguyên
 

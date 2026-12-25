@@ -130,16 +130,21 @@ Je hebt nu geleerd hoe je Excel Autofilter "EndsWith" implementeert met Aspose.C
 Experimenteer vervolgens met verschillende filtercriteria of integreer deze functionaliteit in grotere toepassingen om te zien hoe u uw workflows kunt stroomlijnen.
 
 ## FAQ-sectie
-1. **Kan ik Autofilter gebruiken voor andere kolommen dan de eerste?**
-   - Ja! Pas de kolomindex aan in `worksheet.AutoFilter.Custom(0,...)` overeenkomstig.
-2. **Hoe pas ik meerdere filtercriteria tegelijkertijd toe?**
-   - Gebruik de `Add` Methode om verschillende filters te combineren met behulp van logische operatoren zoals EN/OF.
-3. **Wat als mijn dataset uitzonderlijk groot is?**
-   - Overweeg om gegevens in delen te verwerken of uw filterlogica te optimaliseren voor prestaties.
-4. **Is Aspose.Cells gratis te gebruiken?**
-   - Er is een gratis proefversie beschikbaar, maar om volledige toegang tot de functies te krijgen, hebt u een licentie nodig.
-5. **Kan ik filters toepassen zonder de exacte tekenreekslengte te kennen?**
-   - Autofilter is ontworpen om te werken met specifieke criteria, zoals 'Eindigt op'. Zorg er dus voor dat uw criteria overeenkomen met de verwachte gegevenspatronen.
+
+**Kan ik Autofilter gebruiken voor andere kolommen dan de eerste?**  
+Ja! Pas de kolomindex aan in `worksheet.AutoFilter.Custom(0,...)` overeenkomstig.
+
+**Hoe pas ik meerdere filtercriteria tegelijkertijd toe?**  
+Gebruik de `Add` Methode om verschillende filters te combineren met behulp van logische operatoren zoals EN/OF.
+
+**Wat als mijn dataset uitzonderlijk groot is?**  
+Overweeg om gegevens in delen te verwerken of uw filterlogica te optimaliseren voor prestaties.
+
+**Is Aspose.Cells gratis te gebruiken?**  
+Er is een gratis proefversie beschikbaar, maar om volledige toegang tot de functies te krijgen, hebt u een licentie nodig.
+
+**Kan ik filters toepassen zonder de exacte tekenreekslengte te kennen?**  
+Autofilter is ontworpen om te werken met specifieke criteria, zoals 'Eindigt op'. Zorg er dus voor dat uw criteria overeenkomen met de verwachte gegevenspatronen.
 
 ## Bronnen
 Voor verdere verkenning en ondersteuning:

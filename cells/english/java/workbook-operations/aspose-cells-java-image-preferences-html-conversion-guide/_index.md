@@ -139,17 +139,22 @@ By following this guide, you've learned how to set image preferences when conver
 For further exploration, consider diving into other conversion options provided by Aspose.Cells or exploring its capabilities with PDFs and spreadsheets.
 
 ## FAQ Section
-1. **What are common issues when converting Excel to HTML?**
-   - Ensure all file paths are correct.
-   - Verify that Base64 encoding is enabled for images.
-2. **Can I use this method for large datasets?**
-   - Yes, but consider optimizing memory usage and processing times.
-3. **How do I embed charts as images in the HTML output?**
-   - Use `setExportImagesAsBase64(true)` to ensure charts are embedded correctly.
-4. **What if my converted HTML doesn't display properly in browsers?**
-   - Check that your HtmlSaveOptions settings align with your browser's requirements.
-5. **Is there a way to customize the appearance of images in the output HTML?**
-   - Customize using CSS within the generated HTML file for styling and layout adjustments.
+
+**What are common issues when converting Excel to HTML?**  
+Ensure all file paths are correct.
+- Verify that Base64 encoding is enabled for images.
+
+**Can I use this method for large datasets?**  
+Yes, but consider optimizing memory usage and processing times.
+
+**How do I embed charts as images in the HTML output?**  
+Use `setExportImagesAsBase64(true)` to ensure charts are embedded correctly.
+
+**What if my converted HTML doesn't display properly in browsers?**  
+Check that your HtmlSaveOptions settings align with your browser's requirements.
+
+**Is there a way to customize the appearance of images in the output HTML?**  
+Customize using CSS within the generated HTML file for styling and layout adjustments.
 
 ## Resources
 - **Documentation**: [Aspose.Cells Java Reference](https://reference.aspose.com/cells/java/)

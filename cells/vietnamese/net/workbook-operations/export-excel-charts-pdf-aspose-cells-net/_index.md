@@ -126,16 +126,20 @@ Khám phá các tính năng bổ sung của Aspose.Cells, chẳng hạn như t�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để tôi có được giấy phép tạm thời cho Aspose.Cells?**
-   - Ghé thăm [trang giấy phép tạm thời](https://purchase.aspose.com/temporary-license/) để áp dụng.
-2. **Tôi có thể xuất nhiều biểu đồ cùng lúc không?**
-   - Vâng, lặp lại thông qua `Charts` bộ sưu tập trong bảng tính của bạn và xuất từng bộ sưu tập.
-3. **Ngoài PDF, Aspose.Cells có thể xuất sang những định dạng tệp nào?**
-   - Nó hỗ trợ nhiều định dạng khác nhau bao gồm XPS, HTML, CSV, v.v.
-4. **Làm thế nào để xử lý các tệp Excel lớn mà không gặp vấn đề về hiệu suất?**
-   - Tối ưu hóa việc sử dụng tài nguyên bằng cách xử lý dữ liệu thành từng phần và sử dụng các kỹ thuật quản lý bộ nhớ hiệu quả.
-5. **Có cách nào để tùy chỉnh đầu ra PDF không?**
-   - Aspose.Cells cho phép tùy chỉnh cài đặt PDF thông qua các tùy chọn cấu hình bổ sung có trong tài liệu hướng dẫn của họ.
+**Làm thế nào để tôi có được giấy phép tạm thời cho Aspose.Cells?**  
+Ghé thăm [trang giấy phép tạm thời](https://purchase.aspose.com/temporary-license/) để áp dụng.
+
+**Tôi có thể xuất nhiều biểu đồ cùng lúc không?**  
+Vâng, lặp lại thông qua `Charts` bộ sưu tập trong bảng tính của bạn và xuất từng bộ sưu tập.
+
+**Ngoài PDF, Aspose.Cells có thể xuất sang những định dạng tệp nào?**  
+Nó hỗ trợ nhiều định dạng khác nhau bao gồm XPS, HTML, CSV, v.v.
+
+**Làm thế nào để xử lý các tệp Excel lớn mà không gặp vấn đề về hiệu suất?**  
+Tối ưu hóa việc sử dụng tài nguyên bằng cách xử lý dữ liệu thành từng phần và sử dụng các kỹ thuật quản lý bộ nhớ hiệu quả.
+
+**Có cách nào để tùy chỉnh đầu ra PDF không?**  
+Aspose.Cells cho phép tùy chỉnh cài đặt PDF thông qua các tùy chọn cấu hình bổ sung có trong tài liệu hướng dẫn của họ.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/)

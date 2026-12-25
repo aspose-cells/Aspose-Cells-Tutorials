@@ -116,16 +116,21 @@ Deze handleiding heeft u begeleid bij het gebruik van Aspose.Cells voor .NET om 
 Probeer deze technieken vandaag nog uit en verbeter de manier waarop u Excel-bestanden in .NET beheert!
 
 ## FAQ-sectie
-1. **Wat is het XLSB-formaat?**
-   - XLSB, of Excel Binary Workbook, is een binair formaat dat samen met Excel 2007 werd geïntroduceerd om de bestandsgrootte te verkleinen en de prestaties te verbeteren.
-2. **Kan ik werkbladen individueel opslaan als XLSB?**
-   - Ja, u kunt afzonderlijke werkbladen opslaan door voor elk werkblad een aparte werkmap te maken voordat u ze in XLSB-formaat opslaat.
-3. **Is Aspose.Cells gratis te gebruiken?**
-   - Er is een proefversie beschikbaar, maar voor volledige functionaliteit en commercieel gebruik is een licentie vereist.
-4. **Waarin verschilt XLSB van het traditionele XLSX-formaat?**
-   - XLSB-bestanden zijn doorgaans kleiner en worden sneller geladen dan XLSX vanwege hun binaire aard.
-5. **Wat zijn enkele veelvoorkomende problemen bij het opslaan als XLSB?**
-   - Zorg ervoor dat uw gegevens compatibel zijn met de specificaties van Excel, met name wat betreft formules en macro's. Deze werken mogelijk niet hetzelfde in het XLSB-formaat.
+
+**Wat is het XLSB-formaat?**  
+XLSB, of Excel Binary Workbook, is een binair formaat dat samen met Excel 2007 werd geïntroduceerd om de bestandsgrootte te verkleinen en de prestaties te verbeteren.
+
+**Kan ik werkbladen individueel opslaan als XLSB?**  
+Ja, u kunt afzonderlijke werkbladen opslaan door voor elk werkblad een aparte werkmap te maken voordat u ze in XLSB-formaat opslaat.
+
+**Is Aspose.Cells gratis te gebruiken?**  
+Er is een proefversie beschikbaar, maar voor volledige functionaliteit en commercieel gebruik is een licentie vereist.
+
+**Waarin verschilt XLSB van het traditionele XLSX-formaat?**  
+XLSB-bestanden zijn doorgaans kleiner en worden sneller geladen dan XLSX vanwege hun binaire aard.
+
+**Wat zijn enkele veelvoorkomende problemen bij het opslaan als XLSB?**  
+Zorg ervoor dat uw gegevens compatibel zijn met de specificaties van Excel, met name wat betreft formules en macro's. Deze werken mogelijk niet hetzelfde in het XLSB-formaat.
 
 ## Bronnen
 Voor meer informatie over Aspose.Cells voor .NET:

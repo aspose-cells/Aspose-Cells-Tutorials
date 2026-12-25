@@ -154,20 +154,20 @@ Prêt à passer à l'étape suivante ? Mettez en œuvre ces techniques dans vos
 
 ## Section FAQ
 
-1. **Comment gérer efficacement les fichiers Excel volumineux ?**
-   - Utilisez les options de streaming fournies par Aspose.Cells pour traiter de grands ensembles de données de manière incrémentielle.
+**Comment gérer efficacement les fichiers Excel volumineux ?**  
+Utilisez les options de streaming fournies par Aspose.Cells pour traiter de grands ensembles de données de manière incrémentielle.
 
-2. **Puis-je utiliser Aspose.Cells pour des applications multiplateformes ?**
-   - Oui, à condition que la plateforme prenne en charge les environnements d’exécution .NET tels que .NET Core ou Mono.
+**Puis-je utiliser Aspose.Cells pour des applications multiplateformes ?**  
+Oui, à condition que la plateforme prenne en charge les environnements d’exécution .NET tels que .NET Core ou Mono.
 
-3. **Quels sont les problèmes courants liés à la récupération de connexion SQL ?**
-   - Assurez-vous que toutes les connexions dans Excel sont correctement définies et compatibles avec la configuration de votre base de données.
+**Quels sont les problèmes courants liés à la récupération de connexion SQL ?**  
+Assurez-vous que toutes les connexions dans Excel sont correctement définies et compatibles avec la configuration de votre base de données.
 
-4. **Comment résoudre les erreurs liées aux licences ?**
-   - Vérifiez que le chemin du fichier de licence est correct et accessible pendant l’exécution.
+**Comment résoudre les erreurs liées aux licences ?**  
+Vérifiez que le chemin du fichier de licence est correct et accessible pendant l’exécution.
 
-5. **Est-il possible de mettre à jour les connexions de données existantes par programmation ?**
-   - Oui, vous pouvez modifier les détails de connexion à l’aide des méthodes API Aspose.Cells.
+**Est-il possible de mettre à jour les connexions de données existantes par programmation ?**  
+Oui, vous pouvez modifier les détails de connexion à l’aide des méthodes API Aspose.Cells.
 
 ## Ressources
 - **Documentation**: [Documentation d'Aspose.Cells pour .NET](https://reference.aspose.com/cells/net/)

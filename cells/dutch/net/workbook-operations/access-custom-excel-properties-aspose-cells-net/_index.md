@@ -146,20 +146,20 @@ Probeer deze oplossingen eens uit en zie hoe ze uw Excel-taken kunnen stroomlijn
 
 ## FAQ-sectie
 
-1. **Hoe installeer ik Aspose.Cells voor .NET?**
-   - Installeer via .NET CLI of Package Manager zoals eerder beschreven.
+**Hoe installeer ik Aspose.Cells voor .NET?**  
+Installeer via .NET CLI of Package Manager zoals eerder beschreven.
 
-2. **Kan ik Aspose.Cells gebruiken zonder licentie?**
-   - Ja, maar met beperkingen. Koop een proefversie of tijdelijke licentie om alle functies te ontgrendelen.
+**Kan ik Aspose.Cells gebruiken zonder licentie?**  
+Ja, maar met beperkingen. Koop een proefversie of tijdelijke licentie om alle functies te ontgrendelen.
 
-3. **Wat zijn veelvoorkomende fouten bij het benaderen van eigenschappen?**
-   - Veelvoorkomende problemen zijn onder andere onjuiste bestandspaden en niet-bestaande eigenschapsnamen. Controleer of uw configuratie correct is voordat u de code uitvoert.
+**Wat zijn veelvoorkomende fouten bij het benaderen van eigenschappen?**  
+Veelvoorkomende problemen zijn onder andere onjuiste bestandspaden en niet-bestaande eigenschapsnamen. Controleer of uw configuratie correct is voordat u de code uitvoert.
 
-4. **Hoe kan ik Aspose.Cells integreren met andere systemen?**
-   - Het ondersteunt integratie via API's, zodat u naadloos verbinding kunt maken met databases of webservices.
+**Hoe kan ik Aspose.Cells integreren met andere systemen?**  
+Het ondersteunt integratie via API's, zodat u naadloos verbinding kunt maken met databases of webservices.
 
-5. **Zijn er prestatiekosten verbonden aan het frequent benaderen van aangepaste eigenschappen?**
-   - Het in bulk benaderen van aangepaste eigenschappen kan gevolgen hebben voor de prestaties. Optimaliseer dit door de resultaten één keer te lezen en deze, indien mogelijk, te cachen.
+**Zijn er prestatiekosten verbonden aan het frequent benaderen van aangepaste eigenschappen?**  
+Het in bulk benaderen van aangepaste eigenschappen kan gevolgen hebben voor de prestaties. Optimaliseer dit door de resultaten één keer te lezen en deze, indien mogelijk, te cachen.
 
 ## Bronnen
 - [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/)

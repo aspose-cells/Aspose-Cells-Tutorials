@@ -76,16 +76,22 @@ Bu eğitimde, Aspose.Cells for .NET kullanarak Excel dilimleyicilerini PDF'ye ak
 - Aspose.Cells tarafından desteklenen farklı dosya formatlarını deneyin.
 Uygulamaya başlamaya hazır mısınız? Çözümü bugün deneyin ve üretkenliğinizi nasıl artırabileceğini görün!
 ## SSS Bölümü
-1. **Aspose.Cells'i ücretsiz kullanabilir miyim?**
-   - Evet, ücretsiz denemeyle başlayabilirsiniz. Genişletilmiş özellikler için geçici bir lisans satın almayı veya edinmeyi düşünün.
-2. **Aspose.Cells tüm Excel sürümleriyle uyumlu mudur?**
-   - Aspose.Cells, .xlsx ve .xls gibi eski sürümler de dahil olmak üzere çeşitli Excel formatlarını destekler.
-3. **Büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**
-   - Verimli dizin yollarını kullanarak ve bellek kullanımını uygun şekilde yöneterek dosya işlemeyi optimize edin.
-4. **Dışa aktarılan PDF'i özelleştirebilir miyim?**
-   - Bu eğitim doğrudan dışa aktarmaya odaklanırken, Aspose.Cells kapsamlı API'si aracılığıyla özelleştirme seçenekleri sunuyor.
-5. **Aspose.Cells için daha fazla kaynağı nerede bulabilirim?**
-   - Keşfetmek [Aspose'un belgeleri](https://reference.aspose.com/cells/net/) ve detaylı rehberlik için destek forumları.
+
+**Aspose.Cells'i ücretsiz kullanabilir miyim?**  
+Evet, ücretsiz denemeyle başlayabilirsiniz. Genişletilmiş özellikler için geçici bir lisans satın almayı veya edinmeyi düşünün.
+
+**Aspose.Cells tüm Excel sürümleriyle uyumlu mudur?**  
+Aspose.Cells, .xlsx ve .xls gibi eski sürümler de dahil olmak üzere çeşitli Excel formatlarını destekler.
+
+**Büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**  
+Verimli dizin yollarını kullanarak ve bellek kullanımını uygun şekilde yöneterek dosya işlemeyi optimize edin.
+
+**Dışa aktarılan PDF'i özelleştirebilir miyim?**  
+Bu eğitim doğrudan dışa aktarmaya odaklanırken, Aspose.Cells kapsamlı API'si aracılığıyla özelleştirme seçenekleri sunuyor.
+
+**Aspose.Cells için daha fazla kaynağı nerede bulabilirim?**  
+Keşfetmek [Aspose'un belgeleri](https://reference.aspose.com/cells/net/) ve detaylı rehberlik için destek forumları.
+
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Cells .NET Belgeleri](https://reference.aspose.com/cells/net/)
 - **İndirmek**: [Aspose.Cells Sürümleri](https://releases.aspose.com/cells/net/)

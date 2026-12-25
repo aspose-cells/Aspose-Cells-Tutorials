@@ -126,16 +126,22 @@ Büyük veri kümeleriyle çalışırken şu ipuçlarını göz önünde bulundu
 Artık Aspose.Cells for Java kullanarak Excel sayfalarını resim olarak dışa aktarma konusunda ustalaştınız. Bu beceri, karmaşık elektronik tabloları sunumlar veya raporlar için uygun görsel olarak çekici resimlere dönüştürmenizi sağlar. Aspose.Cells'in diğer özelliklerini keşfetmeye devam edin ve gelişmiş veri yönetimi yetenekleri için diğer sistemlerle entegre etmeyi düşünün.
 Bu çözümleri projelerinizde uygulamaya hazır mısınız? Sağlanan kod parçacıklarını deneyin ve daha fazla belgeyi şu adreste inceleyin: [Aspose'un Belgeler Sayfası](https://reference.aspose.com/cells/java/).
 ## SSS Bölümü
-1. **Resim formatını JPEG'den PNG'ye nasıl değiştirebilirim?**
-   - Değiştir `setImageType(ImageType.PNG);` görüntü seçenekleri yapılandırmasında.
-2. **Birden fazla çalışma sayfasını ayrı görsellere aktarabilir miyim?**
-   - Evet, her çalışma sayfasını kullanarak dolaşın `getWorksheets().toArray()` ve bunları ayrı ayrı sunacağız.
-3. **Ya dışa aktardığım görsellerin kalitesi düşük olursa?**
-   - Daha iyi netlik için çözünürlük ayarlarını artırın.
-4. **Aspose.Cells ile büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**
-   - Sayfaları tek tek yüklemeyi veya bellek kullanımını yönetmek için akış özelliklerini kullanmayı düşünün.
-5. **Bu süreç toplu komut dosyalarında otomatikleştirilebilir mi?**
-   - Evet, otomasyon amaçları için Java kodunuzu kabuk veya toplu komut dosyalarına sarın.
+
+**Resim formatını JPEG'den PNG'ye nasıl değiştirebilirim?**  
+Değiştir `setImageType(ImageType.PNG);` görüntü seçenekleri yapılandırmasında.
+
+**Birden fazla çalışma sayfasını ayrı görsellere aktarabilir miyim?**  
+Evet, her çalışma sayfasını kullanarak dolaşın `getWorksheets().toArray()` ve bunları ayrı ayrı sunacağız.
+
+**Ya dışa aktardığım görsellerin kalitesi düşük olursa?**  
+Daha iyi netlik için çözünürlük ayarlarını artırın.
+
+**Aspose.Cells ile büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**  
+Sayfaları tek tek yüklemeyi veya bellek kullanımını yönetmek için akış özelliklerini kullanmayı düşünün.
+
+**Bu süreç toplu komut dosyalarında otomatikleştirilebilir mi?**  
+Evet, otomasyon amaçları için Java kodunuzu kabuk veya toplu komut dosyalarına sarın.
+
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/cells/java/)
 - [Aspose.Cells'i indirin](https://releases.aspose.com/cells/java/)

@@ -144,20 +144,20 @@ System.out.println("Conversion to accessible PDF completed successfully!");
 
 ## 常见问题解答部分
 
-1. **什么是 Aspose.Cells for Java？**
-   - 它是一个功能强大的库，支持文件格式转换，包括 Excel 到 PDF，并具有可访问性合规性等高级选项。
+**什么是 Aspose.Cells for Java？**  
+它是一个功能强大的库，支持文件格式转换，包括 Excel 到 PDF，并具有可访问性合规性等高级选项。
 
-2. **如何使用 Aspose.Cells 高效处理大文件？**
-   - 增加 JVM 的内存分配并使用高效的数据结构来有效地管理资源。
+**如何使用 Aspose.Cells 高效处理大文件？**  
+增加 JVM 的内存分配并使用高效的数据结构来有效地管理资源。
 
-3. **我可以进一步自定义输出 PDF 吗？**
-   - 是的， `PdfSaveOptions` 提供了多种设置来调整输出，从合规级别到加密选项。
+**我可以进一步自定义输出 PDF 吗？**  
+是的， `PdfSaveOptions` 提供了多种设置来调整输出，从合规级别到加密选项。
 
-4. **如果我在实施过程中遇到问题，可以得到支持吗？**
-   - Aspose 提供了大量文档和社区论坛，用于故障排除和建议。
+**如果我在实施过程中遇到问题，可以得到支持吗？**  
+Aspose 提供了大量文档和社区论坛，用于故障排除和建议。
 
-5. **使用 Aspose.Cells 是否需要任何费用？**
-   - 虽然它提供免费试用，但继续使用需要购买许可证或获取临时许可证以用于评估目的。
+**使用 Aspose.Cells 是否需要任何费用？**  
+虽然它提供免费试用，但继续使用需要购买许可证或获取临时许可证以用于评估目的。
 
 ## 资源
 - [Aspose.Cells文档](https://reference.aspose.com/cells/java/)

@@ -141,20 +141,20 @@ Att ta bort en kolumn från ett Excel-ark med Aspose.Cells i C# är effektivt oc
 
 ## FAQ-sektion
 
-1. **Hur ansöker jag om en licens i Aspose.Cells?**
-   - Skaffa ett tillfälligt eller fullständigt körkort från [Aspose](https://purchase.aspose.com/buy) och ställ in den med hjälp av `License` klassen innan man skapar `Workbook` objekt.
+**Hur ansöker jag om en licens i Aspose.Cells?**  
+Skaffa ett tillfälligt eller fullständigt körkort från [Aspose](https://purchase.aspose.com/buy) och ställ in den med hjälp av `License` klassen innan man skapar `Workbook` objekt.
 
-2. **Kan jag ta bort flera kolumner samtidigt?**
-   - Ja, använd överbelastad metod `DeleteColumns(startIndex, totalColumns, updateReference)` för att ta bort flera sammanhängande kolumner.
+**Kan jag ta bort flera kolumner samtidigt?**  
+Ja, använd överbelastad metod `DeleteColumns(startIndex, totalColumns, updateReference)` för att ta bort flera sammanhängande kolumner.
 
-3. **Vad händer om kolumnindexet är utanför intervallet?**
-   - Aspose.Cells kommer att utlösa ett undantag; säkerställ giltiga index innan borttagning.
+**Vad händer om kolumnindexet är utanför intervallet?**  
+Aspose.Cells kommer att utlösa ett undantag; säkerställ giltiga index innan borttagning.
 
-4. **Finns det något sätt att förhandsgranska ändringarna innan man sparar dem?**
-   - Även om direkta förhandsgranskningar inte är tillgängliga kan du använda tillfälliga filsökvägar för mellanliggande sparningar och granska dem manuellt.
+**Finns det något sätt att förhandsgranska ändringarna innan man sparar dem?**  
+Även om direkta förhandsgranskningar inte är tillgängliga kan du använda tillfälliga filsökvägar för mellanliggande sparningar och granska dem manuellt.
 
-5. **Hur hanterar jag stora Excel-filer effektivt?**
-   - Använd Asposes minnesoptimeringsfunktioner och stäng alla strömmar omedelbart efter bearbetning.
+**Hur hanterar jag stora Excel-filer effektivt?**  
+Använd Asposes minnesoptimeringsfunktioner och stäng alla strömmar omedelbart efter bearbetning.
 
 ## Resurser
 

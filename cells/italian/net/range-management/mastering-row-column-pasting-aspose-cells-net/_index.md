@@ -145,16 +145,21 @@ Ora capisci come utilizzare `CopyOptions` E `PasteOptions` Con Aspose.Cells per 
 Pronti a fare il passo successivo? Approfondite la conoscenza ufficiale [documentazione](https://reference.aspose.com/cells/net/) e sperimenta diverse funzionalità!
 
 ## Sezione FAQ
-1. **Che cos'è Aspose.Cells per .NET?**
-   - Si tratta di una libreria che fornisce funzionalità complete per lavorare con file Excel nelle applicazioni .NET.
-2. **Posso usare PasteOptions per copiare le formule?**
-   - Sì, regola il `PasteType` In `PasteOptions` per includere formule se necessario.
-3. **Come posso gestire in modo efficiente file Excel di grandi dimensioni?**
-   - Utilizzare tecniche di streaming e di eliminazione degli oggetti per una migliore gestione della memoria.
-4. **Dove posso trovare altri esempi di utilizzo di Aspose.Cells?**
-   - Dai un'occhiata al loro [Repository GitHub](https://github.com/aspose-cells/Aspose.Cells-for-.NET) per esempi esaustivi.
-5. **Quali opzioni di supporto sono disponibili se riscontro problemi?**
-   - Visita il [Forum di Aspose](https://forum.aspose.com/c/cells/9) per ricevere aiuto dalla community e dal team di supporto.
+
+**Che cos'è Aspose.Cells per .NET?**  
+Si tratta di una libreria che fornisce funzionalità complete per lavorare con file Excel nelle applicazioni .NET.
+
+**Posso usare PasteOptions per copiare le formule?**  
+Sì, regola il `PasteType` In `PasteOptions` per includere formule se necessario.
+
+**Come posso gestire in modo efficiente file Excel di grandi dimensioni?**  
+Utilizzare tecniche di streaming e di eliminazione degli oggetti per una migliore gestione della memoria.
+
+**Dove posso trovare altri esempi di utilizzo di Aspose.Cells?**  
+Dai un'occhiata al loro [Repository GitHub](https://github.com/aspose-cells/Aspose.Cells-for-.NET) per esempi esaustivi.
+
+**Quali opzioni di supporto sono disponibili se riscontro problemi?**  
+Visita il [Forum di Aspose](https://forum.aspose.com/c/cells/9) per ricevere aiuto dalla community e dal team di supporto.
 
 ## Risorse
 - **Documentazione**: Esplora le guide dettagliate su [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/net/)

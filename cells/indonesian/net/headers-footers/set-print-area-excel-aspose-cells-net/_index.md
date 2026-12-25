@@ -126,16 +126,21 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara mengatur area cetak te
 Siap untuk menyelami lebih dalam? Terapkan teknik-teknik ini dalam proyek Anda, dan lihat bagaimana teknik-teknik ini dapat mengubah penanganan berkas Excel Anda!
 
 ## GYIK szekció
-1. **Bagaimana cara menginstal Aspose.Cells pada proyek saya?**
-   - Gunakan NuGet Package Manager atau .NET CLI seperti yang ditunjukkan di atas untuk mengintegrasikan Aspose.Cells ke dalam solusi Anda.
-2. **Ingyenesen használhatom az Aspose.Cells-t?**
-   - Ya, uji coba gratis tersedia dengan fungsionalitas terbatas. Pertimbangkan untuk meminta lisensi sementara untuk akses penuh selama pengembangan.
-3. **Apa saja masalah umum saat mengatur area cetak?**
-   - Pastikan indeks lembar kerja dan rentang sel ditentukan dalam `PrintArea` benar untuk menghindari kesalahan.
-4. **Bagaimana cara menangani manajemen memori dengan Aspose.Cells?**
-   - Buang objek Buku Kerja dengan benar setelah digunakan, terutama dalam aplikasi berskala besar, untuk mencegah kebocoran memori.
-5. **Fitur apa lagi yang ditawarkan Aspose.Cells?**
-   - Selain mengatur area cetak, fitur ini juga mencakup impor/ekspor data, pembuatan bagan, dan dukungan rumus Excel tingkat lanjut.
+
+**Bagaimana cara menginstal Aspose.Cells pada proyek saya?**  
+Gunakan NuGet Package Manager atau .NET CLI seperti yang ditunjukkan di atas untuk mengintegrasikan Aspose.Cells ke dalam solusi Anda.
+
+**Ingyenesen használhatom az Aspose.Cells-t?**  
+Ya, uji coba gratis tersedia dengan fungsionalitas terbatas. Pertimbangkan untuk meminta lisensi sementara untuk akses penuh selama pengembangan.
+
+**Apa saja masalah umum saat mengatur area cetak?**  
+Pastikan indeks lembar kerja dan rentang sel ditentukan dalam `PrintArea` benar untuk menghindari kesalahan.
+
+**Bagaimana cara menangani manajemen memori dengan Aspose.Cells?**  
+Buang objek Buku Kerja dengan benar setelah digunakan, terutama dalam aplikasi berskala besar, untuk mencegah kebocoran memori.
+
+**Fitur apa lagi yang ditawarkan Aspose.Cells?**  
+Selain mengatur area cetak, fitur ini juga mencakup impor/ekspor data, pembuatan bagan, dan dukungan rumus Excel tingkat lanjut.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Cells .NET referencia](https://reference.aspose.com/cells/net/)

@@ -135,20 +135,20 @@ Você aprendeu a converter um gráfico do Excel para SVG usando o Aspose.Cells p
 
 ## Seção de perguntas frequentes
 
-1. **O que é SVG?**
-   - SVG significa Scalable Vector Graphics, um formato que garante que as imagens sejam dimensionadas sem perda de qualidade.
+**O que é SVG?**  
+SVG significa Scalable Vector Graphics, um formato que garante que as imagens sejam dimensionadas sem perda de qualidade.
 
-2. **Posso converter vários gráficos de uma só vez?**
-   - Sim, itere através do `Charts` coleção e aplicar a lógica de conversão a cada gráfico.
+**Posso converter vários gráficos de uma só vez?**  
+Sim, itere através do `Charts` coleção e aplicar a lógica de conversão a cada gráfico.
 
-3. **Como lidar com exceções durante a conversão?**
-   - Use blocos try-catch em seu código para gerenciar possíveis erros com elegância.
+**Como lidar com exceções durante a conversão?**  
+Use blocos try-catch em seu código para gerenciar possíveis erros com elegância.
 
-4. **O Aspose.Cells é gratuito para uso comercial?**
-   - Uma versão de teste está disponível, mas é necessário adquirir uma licença para aplicativos comerciais.
+**O Aspose.Cells é gratuito para uso comercial?**  
+Uma versão de teste está disponível, mas é necessário adquirir uma licença para aplicativos comerciais.
 
-5. **Em quais outros formatos posso salvar meus gráficos?**
-   - O Aspose.Cells suporta vários formatos de imagem e documento, incluindo PNG, JPEG, PDF, etc.
+**Em quais outros formatos posso salvar meus gráficos?**  
+O Aspose.Cells suporta vários formatos de imagem e documento, incluindo PNG, JPEG, PDF, etc.
 
 ## Recursos
 

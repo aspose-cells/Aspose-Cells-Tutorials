@@ -168,13 +168,18 @@ Deze tutorial behandelt het converteren van Excel-sheets naar SVG-formaat met As
 Probeer deze stappen uit met een voorbeeldwerkboek uit je eigen projecten! Ontdek het verder door SVG-uitvoer te integreren in webapplicaties of ontwerptools.
 
 ## FAQ-sectie
-1. **Wat is Aspose.Cells voor Java?**
-   - Een bibliotheek voor het programmatisch lezen, schrijven en bewerken van Excel-bestanden in Java.
-2. **Hoe verkrijg ik een Aspose.Cells-licentie?**
-   - U kunt een gratis proefversie krijgen of een licentie kopen bij [De website van Aspose](https://purchase.aspose.com/buy).
-3. **Kunnen SVG's worden geschaald zonder kwaliteitsverlies?**
-   - Ja, SVG is vectorgebaseerd en behoudt de helderheid van het beeld op elke schaal.
-4. **Welke formaten ondersteunt Aspose.Cells voor uitvoer?**
-   - Naast SVG ondersteunt het verschillende andere afbeeldingformaten, zoals PNG, JPEG en PDF.
-5. **Hoe ga ik om met grote Excel-bestanden bij het gebruik van Java?**
-   - Optimaliseer het geheugenbeheer en overweeg batchverwerking om grote bestanden efficiënt te verwerken.
+
+**Wat is Aspose.Cells voor Java?**  
+Een bibliotheek voor het programmatisch lezen, schrijven en bewerken van Excel-bestanden in Java.
+
+**Hoe verkrijg ik een Aspose.Cells-licentie?**  
+U kunt een gratis proefversie krijgen of een licentie kopen bij [De website van Aspose](https://purchase.aspose.com/buy).
+
+**Kunnen SVG's worden geschaald zonder kwaliteitsverlies?**  
+Ja, SVG is vectorgebaseerd en behoudt de helderheid van het beeld op elke schaal.
+
+**Welke formaten ondersteunt Aspose.Cells voor uitvoer?**  
+Naast SVG ondersteunt het verschillende andere afbeeldingformaten, zoals PNG, JPEG en PDF.
+
+**Hoe ga ik om met grote Excel-bestanden bij het gebruik van Java?**  
+Optimaliseer het geheugenbeheer en overweeg batchverwerking om grote bestanden efficiënt te verwerken.

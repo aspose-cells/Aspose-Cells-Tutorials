@@ -166,16 +166,21 @@ wb.save(outDir + "/outputImportResultSet.xlsx");
 准备好提升您的数据处理能力了吗？立即执行上述步骤！
 
 ## 常见问题解答部分
-1. **使用 Java 从 Access 导入 Excel 时如何处理大型数据集？**
-   - 优化 SQL 查询并考虑批量处理以获得更好的性能。
-2. **Aspose.Cells 除了可以与 MS Access 一起使用其他数据库类型吗？**
-   - 是的，它通过 JDBC 连接支持各种数据库。
-3. **生产使用 Aspose.Cells 是否需要商业许可证？**
-   - 建议在生产环境中使用商业许可证以消除限制。
-4. **与 Java 中的原生 Excel 库相比，使用 Aspose.Cells 有哪些好处？**
-   - Aspose.Cells 提供高级功能、更好的性能和跨平台兼容性。
-5. **如何解决 UCanAccess 的连接问题？**
-   - 确保JDBC驱动程序配置正确并且数据库路径准确。
+
+**使用 Java 从 Access 导入 Excel 时如何处理大型数据集？**  
+优化 SQL 查询并考虑批量处理以获得更好的性能。
+
+**Aspose.Cells 除了可以与 MS Access 一起使用其他数据库类型吗？**  
+是的，它通过 JDBC 连接支持各种数据库。
+
+**生产使用 Aspose.Cells 是否需要商业许可证？**  
+建议在生产环境中使用商业许可证以消除限制。
+
+**与 Java 中的原生 Excel 库相比，使用 Aspose.Cells 有哪些好处？**  
+Aspose.Cells 提供高级功能、更好的性能和跨平台兼容性。
+
+**如何解决 UCanAccess 的连接问题？**  
+确保JDBC驱动程序配置正确并且数据库路径准确。
 
 ## 资源
 - [Aspose.Cells for Java文档](https://reference.aspose.com/cells/java/)

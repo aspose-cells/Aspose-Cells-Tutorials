@@ -122,16 +122,21 @@ Az XML-térképadatok Excelben történő lekérdezésére szolgáló Aspose.Cel
 **Következő lépések**Kísérletezzen különböző XML elérési utakkal, és fedezze fel az Aspose.Cells további funkcióit, hogy teljes mértékben kihasználhassa a benne rejlő lehetőségeket.
 
 ## GYIK szekció
-1. **Hogyan kezelhetek nagy Excel fájlokat az Aspose.Cells segítségével?**
-   - Fontolja meg a lekérdezések optimalizálását és a memória hatékony kezelését a teljesítménybeli szűk keresztmetszetek megelőzése érdekében.
-2. **Használhatom az Aspose.Cells-t Java-ban licenc vásárlása nélkül?**
-   - Igen, ingyenes próbalicenccel kezdhet, hogy kiértékelje a funkciókat, mielőtt elkötelezné magát a vásárlás mellett.
-3. **Milyen gyakori problémák merülnek fel XML-térképek lekérdezésekor?**
-   - Győződjön meg arról, hogy az elérési utak helyesen vannak megadva, és hogy az XML-megfeleltetés megfelelően van csatolva az Excel-fájlban.
-4. **Hogyan integrálhatom az Aspose.Cells-t más Java alkalmazásokkal?**
-   - Használja az API-ját az adatok kinyerésére, amelyeket aztán zökkenőmentesen feldolgozhat vagy átvihet más rendszerekre.
-5. **Hol találok további forrásokat az Aspose.Cells Java-ban való használatáról?**
-   - Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/java/) és fedezzen fel különféle útmutatókat és példákat.
+
+**Hogyan kezelhetek nagy Excel fájlokat az Aspose.Cells segítségével?**  
+Fontolja meg a lekérdezések optimalizálását és a memória hatékony kezelését a teljesítménybeli szűk keresztmetszetek megelőzése érdekében.
+
+**Használhatom az Aspose.Cells-t Java-ban licenc vásárlása nélkül?**  
+Igen, ingyenes próbalicenccel kezdhet, hogy kiértékelje a funkciókat, mielőtt elkötelezné magát a vásárlás mellett.
+
+**Milyen gyakori problémák merülnek fel XML-térképek lekérdezésekor?**  
+Győződjön meg arról, hogy az elérési utak helyesen vannak megadva, és hogy az XML-megfeleltetés megfelelően van csatolva az Excel-fájlban.
+
+**Hogyan integrálhatom az Aspose.Cells-t más Java alkalmazásokkal?**  
+Használja az API-ját az adatok kinyerésére, amelyeket aztán zökkenőmentesen feldolgozhat vagy átvihet más rendszerekre.
+
+**Hol találok további forrásokat az Aspose.Cells Java-ban való használatáról?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/java/) és fedezzen fel különféle útmutatókat és példákat.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose Cells Java dokumentáció](https://reference.aspose.com/cells/java/)

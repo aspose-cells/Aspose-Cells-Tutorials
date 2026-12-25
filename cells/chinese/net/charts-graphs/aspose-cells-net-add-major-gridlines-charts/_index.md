@@ -134,16 +134,21 @@ workbook.Save("outputMajorGridlinesOfChart.xlsx");
 准备好更进一步了吗？尝试不同的图表类型和自定义功能，或者将这些图表集成到更大的应用程序工作流程中！
 
 ## 常见问题解答部分
-1. **如果我使用的是 Visual Studio 2019，如何安装 Aspose.Cells for .NET？**
-   - 使用 NuGet 包管理器搜索并安装 `Aspose。Cells`.
-2. **我可以不购买许可证就立即使用 Aspose.Cells 吗？**
-   - 是的，您可以先免费试用，或者申请临时许可证。
-3. **Aspose.Cells for .NET 支持哪些其他图表类型？**
-   - 除了柱形图，Aspose.Cells 还支持饼图、折线图、条形图、面积图等。
-4. **如何确保使用 Aspose.Cells 生成的 Excel 文件中的图表看起来很专业？**
-   - 自定义颜色、使用网格线并利用系列格式选项来获得精美的外观。
-5. **在数据大小或复杂性方面，使用 Aspose.Cells for .NET 有什么限制吗？**
-   - 虽然 Aspose.Cells 可以有效地处理大型数据集，但在处理非常复杂的图表时始终要监控性能。
+
+**如果我使用的是 Visual Studio 2019，如何安装 Aspose.Cells for .NET？**  
+使用 NuGet 包管理器搜索并安装 `Aspose。Cells`.
+
+**我可以不购买许可证就立即使用 Aspose.Cells 吗？**  
+是的，您可以先免费试用，或者申请临时许可证。
+
+**Aspose.Cells for .NET 支持哪些其他图表类型？**  
+除了柱形图，Aspose.Cells 还支持饼图、折线图、条形图、面积图等。
+
+**如何确保使用 Aspose.Cells 生成的 Excel 文件中的图表看起来很专业？**  
+自定义颜色、使用网格线并利用系列格式选项来获得精美的外观。
+
+**在数据大小或复杂性方面，使用 Aspose.Cells for .NET 有什么限制吗？**  
+虽然 Aspose.Cells 可以有效地处理大型数据集，但在处理非常复杂的图表时始终要监控性能。
 
 ## 资源
 - [文档](https://reference.aspose.com/cells/net/)

@@ -190,16 +190,21 @@ Bu eğitimde, dinamik Excel raporları oluşturmak için Akıllı İşaretleyici
 **Sonraki Adımlar:** Aspose.Cells ile grafik ve pivot tablolar gibi daha gelişmiş özellikleri keşfedin. Çözümü daha büyük projelere entegre ederek deneyin ve veri işleme iş akışlarınıza nasıl uyduğunu görün.
 
 ## SSS Bölümü
-1. **Akıllı Markerlar Nedir?**
-   - Akıllı işaretleyiciler, Excel sayfalarındaki veri kaynaklarına otomatik olarak bağlanan ve rapor oluşturmayı basitleştiren yer tutuculardır.
-2. **Aspose.Cells'i ücretsiz kullanabilir miyim?**
-   - Ücretsiz deneme ile başlayabilirsiniz ancak uzun süreli kullanım ve ek özellikler için lisansa ihtiyacınız olacak.
-3. **Aspose.Cells kütüphanemi nasıl güncellerim?**
-   - Paketinizi en son sürüme güncellemek için NuGet Paket Yöneticisini kullanın.
-4. **Büyük veri kümeleriyle çalışırken nelere dikkat etmeliyim?**
-   - Verileri parçalar halinde işleyerek bellek kullanımını optimize edin ve çalışma kitabı nesnelerini kullanımdan sonra atın.
-5. **Akıllı İşaretleyiciler diğer programlama dilleriyle birlikte kullanılabilir mi?**
-   - Evet, Aspose.Cells benzer işlevler için Java ve Python da dahil olmak üzere birden fazla platformu destekler.
+
+**Akıllı Markerlar Nedir?**  
+Akıllı işaretleyiciler, Excel sayfalarındaki veri kaynaklarına otomatik olarak bağlanan ve rapor oluşturmayı basitleştiren yer tutuculardır.
+
+**Aspose.Cells'i ücretsiz kullanabilir miyim?**  
+Ücretsiz deneme ile başlayabilirsiniz ancak uzun süreli kullanım ve ek özellikler için lisansa ihtiyacınız olacak.
+
+**Aspose.Cells kütüphanemi nasıl güncellerim?**  
+Paketinizi en son sürüme güncellemek için NuGet Paket Yöneticisini kullanın.
+
+**Büyük veri kümeleriyle çalışırken nelere dikkat etmeliyim?**  
+Verileri parçalar halinde işleyerek bellek kullanımını optimize edin ve çalışma kitabı nesnelerini kullanımdan sonra atın.
+
+**Akıllı İşaretleyiciler diğer programlama dilleriyle birlikte kullanılabilir mi?**  
+Evet, Aspose.Cells benzer işlevler için Java ve Python da dahil olmak üzere birden fazla platformu destekler.
 
 ## Kaynaklar
 - [Aspose.Cells .NET Belgeleri](https://reference.aspose.com/cells/net/)

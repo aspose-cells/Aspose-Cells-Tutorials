@@ -145,16 +145,20 @@ Pour une exploration plus approfondie, envisagez de plonger plus profondément d
 
 ## Section FAQ
 
-1. **Comment configurer Aspose.Cells pour un projet à grande échelle ?**
-   - Utilisez des outils de gestion des dépendances comme Maven ou Gradle et tenez compte des meilleures pratiques en matière de performances.
-2. **Puis-je manipuler plusieurs tables à la fois ?**
-   - Oui, parcourez les cellules et accédez à chaque tableau selon vos besoins en utilisant des méthodes similaires.
-3. **Que faire si je rencontre des erreurs lors de l’accès aux cellules ?**
-   - Vérifiez les indices des cellules et assurez-vous que le classeur contient la structure attendue.
-4. **Est-il possible d'intégrer Aspose.Cells avec des applications Web ?**
-   - Absolument ! Aspose.Cells peut être intégré aux frameworks Web Java pour le traitement côté serveur des fichiers Excel.
-5. **Comment optimiser l’utilisation de la mémoire lorsque je travaille avec des fichiers Excel volumineux ?**
-   - Éliminez les objets inutiles et utilisez les structures de données optimisées fournies par Aspose.Cells.
+**Comment configurer Aspose.Cells pour un projet à grande échelle ?**  
+Utilisez des outils de gestion des dépendances comme Maven ou Gradle et tenez compte des meilleures pratiques en matière de performances.
+
+**Puis-je manipuler plusieurs tables à la fois ?**  
+Oui, parcourez les cellules et accédez à chaque tableau selon vos besoins en utilisant des méthodes similaires.
+
+**Que faire si je rencontre des erreurs lors de l’accès aux cellules ?**  
+Vérifiez les indices des cellules et assurez-vous que le classeur contient la structure attendue.
+
+**Est-il possible d'intégrer Aspose.Cells avec des applications Web ?**  
+Absolument ! Aspose.Cells peut être intégré aux frameworks Web Java pour le traitement côté serveur des fichiers Excel.
+
+**Comment optimiser l’utilisation de la mémoire lorsque je travaille avec des fichiers Excel volumineux ?**  
+Éliminez les objets inutiles et utilisez les structures de données optimisées fournies par Aspose.Cells.
 
 ## Ressources
 

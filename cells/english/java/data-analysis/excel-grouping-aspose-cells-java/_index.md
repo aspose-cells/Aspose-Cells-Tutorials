@@ -159,16 +159,21 @@ In this tutorial, we've walked through the steps of grouping and hiding rows and
 **Next Steps:** Experiment with different groupings or integrate these features into your existing Java applications.
 
 ## FAQ Section
-1. **What is the purpose of grouping rows/columns?**
-   - Grouping organizes data for better readability and analysis.
-2. **Can I ungroup rows after they are grouped?**
-   - Yes, you can use `cells.ungroupRows()` or `cells.ungroupColumns()` to reverse the grouping.
-3. **What happens if I try to group non-adjacent rows/columns?**
-   - Grouping only applies to contiguous ranges; attempting to group non-adjacent ones will result in an error.
-4. **How can I ensure my license is correctly set up for Aspose.Cells?**
-   - Follow the instructions on the Aspose website to download and apply your license file correctly.
-5. **Is it possible to group rows/columns across multiple worksheets?**
-   - While you can iterate over multiple sheets, grouping is performed per worksheet instance.
+
+**What is the purpose of grouping rows/columns?**  
+Grouping organizes data for better readability and analysis.
+
+**Can I ungroup rows after they are grouped?**  
+Yes, you can use `cells.ungroupRows()` or `cells.ungroupColumns()` to reverse the grouping.
+
+**What happens if I try to group non-adjacent rows/columns?**  
+Grouping only applies to contiguous ranges; attempting to group non-adjacent ones will result in an error.
+
+**How can I ensure my license is correctly set up for Aspose.Cells?**  
+Follow the instructions on the Aspose website to download and apply your license file correctly.
+
+**Is it possible to group rows/columns across multiple worksheets?**  
+While you can iterate over multiple sheets, grouping is performed per worksheet instance.
 
 ## Resources
 - [Aspose.Cells Java Documentation](https://reference.aspose.com/cells/java/)

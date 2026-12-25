@@ -155,16 +155,20 @@ Coba terapkan solusinya sendiri dengan uji coba gratis, dan jelajahi lebih lanju
 
 ## GYIK szekció
 
-1. **Apa itu Aspose.Cells untuk Java?**
-   - Ini adalah pustaka tangguh yang memungkinkan pemrosesan lembar kerja dalam aplikasi Java.
-2. **Dapatkah saya menggunakan Aspose.Cells untuk mengonversi file Excel juga?**
-   - Ya, ini mendukung berbagai format termasuk Excel dan Numbers.
-3. **Apakah ada biaya yang dikenakan saat menggunakan Aspose.Cells?**
-   - Uji coba gratis tersedia; untuk fitur yang diperluas, diperlukan pembelian lisensi.
-4. **Bagaimana cara menangani kesalahan saat memuat lembar kerja?**
-   - Pastikan jalur berkas benar dan Anda menggunakan format yang didukung.
-5. **Milyen rendszerkövetelmények szükségesek az Aspose.Cells futtatásához?**
-   - Direkomendasikan menggunakan Java 8 atau yang lebih tinggi; tidak ada kendala perangkat keras khusus di luar kebutuhan aplikasi umum.
+**Apa itu Aspose.Cells untuk Java?**  
+Ini adalah pustaka tangguh yang memungkinkan pemrosesan lembar kerja dalam aplikasi Java.
+
+**Dapatkah saya menggunakan Aspose.Cells untuk mengonversi file Excel juga?**  
+Ya, ini mendukung berbagai format termasuk Excel dan Numbers.
+
+**Apakah ada biaya yang dikenakan saat menggunakan Aspose.Cells?**  
+Uji coba gratis tersedia; untuk fitur yang diperluas, diperlukan pembelian lisensi.
+
+**Bagaimana cara menangani kesalahan saat memuat lembar kerja?**  
+Pastikan jalur berkas benar dan Anda menggunakan format yang didukung.
+
+**Milyen rendszerkövetelmények szükségesek az Aspose.Cells futtatásához?**  
+Direkomendasikan menggunakan Java 8 atau yang lebih tinggi; tidak ada kendala perangkat keras khusus di luar kebutuhan aplikasi umum.
 
 ## Erőforrás
 

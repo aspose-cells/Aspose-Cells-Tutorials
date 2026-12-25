@@ -146,16 +146,21 @@ En suivant ce guide, vous pouvez afficher efficacement des feuilles Excel sous f
 Les prochaines étapes pourraient inclure l’intégration de ces capacités dans des applications plus vastes ou l’automatisation des processus de génération d’images.
 
 ## Section FAQ
-1. **Comment gérer les fichiers Excel volumineux lors du rendu d'images ?**
-   - Envisagez de traiter les feuilles individuellement pour gérer efficacement l’utilisation de la mémoire.
-2. **Puis-je afficher des cellules spécifiques au lieu d'une feuille entière ?**
-   - Oui, vous pouvez spécifier des plages de cellules à l'aide de l' `SheetRender` options pour des résultats plus ciblés.
-3. **Quels formats d'image sont pris en charge par Aspose.Cells ?**
-   - Les formats tels que PNG, JPEG et BMP sont couramment utilisés ; reportez-vous à la documentation pour une liste complète.
-4. **Comment résoudre les erreurs de rendu ?**
-   - Vérifiez les chemins d’accès aux fichiers, assurez-vous que le classeur est correctement chargé et validez vos options de rendu.
-5. **Est-il possible d'automatiser ce processus en mode batch ?**
-   - Oui, en écrivant la logique et en utilisant les capacités d'automatisation des tâches de .NET.
+
+**Comment gérer les fichiers Excel volumineux lors du rendu d'images ?**  
+Envisagez de traiter les feuilles individuellement pour gérer efficacement l’utilisation de la mémoire.
+
+**Puis-je afficher des cellules spécifiques au lieu d'une feuille entière ?**  
+Oui, vous pouvez spécifier des plages de cellules à l'aide de l' `SheetRender` options pour des résultats plus ciblés.
+
+**Quels formats d'image sont pris en charge par Aspose.Cells ?**  
+Les formats tels que PNG, JPEG et BMP sont couramment utilisés ; reportez-vous à la documentation pour une liste complète.
+
+**Comment résoudre les erreurs de rendu ?**  
+Vérifiez les chemins d’accès aux fichiers, assurez-vous que le classeur est correctement chargé et validez vos options de rendu.
+
+**Est-il possible d'automatiser ce processus en mode batch ?**  
+Oui, en écrivant la logique et en utilisant les capacités d'automatisation des tâches de .NET.
 
 ## Ressources
 - [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/)

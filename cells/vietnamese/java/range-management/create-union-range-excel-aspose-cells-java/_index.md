@@ -140,20 +140,20 @@ Bạn đã học thành công cách triển khai tính năng "Create Union Range
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi phải xử lý các trường hợp ngoại lệ như thế nào khi tạo phạm vi hợp nhất?**
-   - Sử dụng các khối try-catch xung quanh mã của bạn để quản lý các lỗi tiềm ẩn một cách khéo léo.
+**Tôi phải xử lý các trường hợp ngoại lệ như thế nào khi tạo phạm vi hợp nhất?**  
+Sử dụng các khối try-catch xung quanh mã của bạn để quản lý các lỗi tiềm ẩn một cách khéo léo.
 
-2. **Tôi có thể hợp nhất các phạm vi từ nhiều trang tính khác nhau bằng Aspose.Cells không?**
-   - Không, phạm vi hợp nhất phải nằm trong cùng một bảng tính.
+**Tôi có thể hợp nhất các phạm vi từ nhiều trang tính khác nhau bằng Aspose.Cells không?**  
+Không, phạm vi hợp nhất phải nằm trong cùng một bảng tính.
 
-3. **Điều gì xảy ra nếu các phạm vi được chỉ định chồng lấn nhau trong một hợp nhất?**
-   - Các ô chồng lấn sẽ chứa giá trị được đặt cho phạm vi hợp nhất.
+**Điều gì xảy ra nếu các phạm vi được chỉ định chồng lấn nhau trong một hợp nhất?**  
+Các ô chồng lấn sẽ chứa giá trị được đặt cho phạm vi hợp nhất.
 
-4. **Có hỗ trợ việc kết hợp các hình dạng không phải hình chữ nhật không?**
-   - Có, Aspose.Cells xử lý các hợp nhất hình dạng phức tạp một cách liền mạch.
+**Có hỗ trợ việc kết hợp các hình dạng không phải hình chữ nhật không?**  
+Có, Aspose.Cells xử lý các hợp nhất hình dạng phức tạp một cách liền mạch.
 
-5. **Làm thế nào để cập nhật phạm vi hợp nhất hiện có một cách linh hoạt?**
-   - Tạo lại hoặc sửa đổi của bạn `UnionRange` đối tượng khi cần và lưu các thay đổi bằng cách sử dụng sổ làm việc `save` phương pháp.
+**Làm thế nào để cập nhật phạm vi hợp nhất hiện có một cách linh hoạt?**  
+Tạo lại hoặc sửa đổi của bạn `UnionRange` đối tượng khi cần và lưu các thay đổi bằng cách sử dụng sổ làm việc `save` phương pháp.
 
 ## Tài nguyên
 

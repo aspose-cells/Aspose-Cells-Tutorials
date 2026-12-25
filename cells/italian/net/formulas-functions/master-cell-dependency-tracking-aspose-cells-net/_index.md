@@ -126,16 +126,21 @@ Hai imparato a utilizzare Aspose.Cells .NET per tracciare le celle dipendenti in
 Esplora l'integrazione di queste tecniche in applicazioni più grandi o approfondisci le funzionalità di Aspose.Cells come la manipolazione dei grafici o la formattazione avanzata.
 
 ## Sezione FAQ
-1. **Qual è lo scopo principale del tracciamento delle dipendenze cellulari?**
-   - Comprensione delle interconnessioni dei dati che influiscono sui calcoli all'interno di una cartella di lavoro di Excel.
-2. **Posso tracciare le dipendenze di più celle contemporaneamente?**
-   - Sì, esegui l'iterazione su un intervallo e applica controlli di dipendenza a ogni cella.
-3. **Cosa devo fare se la libreria Aspose.Cells non viene riconosciuta?**
-   - Assicurare la corretta installazione tramite NuGet e i riferimenti al progetto appropriati.
-4. **Ci sono costi associati all'utilizzo di Aspose.Cells per .NET?**
-   - È disponibile una prova gratuita, ma per un utilizzo a lungo termine è necessario acquistare una licenza.
-5. **Come gestisco gli errori durante il tracciamento delle dipendenze?**
-   - Implementare blocchi try-catch per gestire le eccezioni e garantire un'esecuzione fluida.
+
+**Qual è lo scopo principale del tracciamento delle dipendenze cellulari?**  
+Comprensione delle interconnessioni dei dati che influiscono sui calcoli all'interno di una cartella di lavoro di Excel.
+
+**Posso tracciare le dipendenze di più celle contemporaneamente?**  
+Sì, esegui l'iterazione su un intervallo e applica controlli di dipendenza a ogni cella.
+
+**Cosa devo fare se la libreria Aspose.Cells non viene riconosciuta?**  
+Assicurare la corretta installazione tramite NuGet e i riferimenti al progetto appropriati.
+
+**Ci sono costi associati all'utilizzo di Aspose.Cells per .NET?**  
+È disponibile una prova gratuita, ma per un utilizzo a lungo termine è necessario acquistare una licenza.
+
+**Come gestisco gli errori durante il tracciamento delle dipendenze?**  
+Implementare blocchi try-catch per gestire le eccezioni e garantire un'esecuzione fluida.
 
 ## Risorse
 - [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/net/)

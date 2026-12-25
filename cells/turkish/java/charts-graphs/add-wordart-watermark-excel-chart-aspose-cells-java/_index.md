@@ -140,26 +140,6 @@ Aspose.Cells kullanırken şunları göz önünde bulundurun:
 Artık Aspose.Cells for Java kullanarak **Excel grafiğine gizli bir filigran ekleme** konusunda işlevsel bir anlayışa sahipsiniz. Bu özellik görsel çekiciliği artırır ve belgelerinize bir güvenlik katmanı ekler. Daha fazla keşif için farklı metin efektleriyle denemeler yapın veya bu işlevi daha büyük uygulamalara entegre edin.
 
 ## Sık Sorulan Sorular
-1. **Aspose.Cells nedir?**  
-   - Java'da Excel dosyalarını yönetmek için güçlü bir kütüphane.  
-2. **Aspose.Cells ile nasıl başlayabilirim?**  
-   - Maven/Gradle üzerinden kurun ve gerekirse bir lisans ayarlayın.  
-3. **Filigrana farklı metin efektleri ekleyebilir miyim?**  
-   - Evet, çeşitli stiller için `MsoPresetTextEffect` seçeneklerini keşfedin.  
-4. **Şeffaflık ayarlarken yaygın sorunlar nelerdir?**  
-   - Şeffaflık seviyesinin 0 (opak) ile 1 (tamamen şeffaf) arasında olduğundan emin olun.  
-5. **Aspose.Cells hakkında daha fazla kaynağı nerede bulabilirim?**  
-   - Kapsamlı kılavuzlar için [Dokümantasyon](https://reference.aspose.com/cells/java/) sayfasını ziyaret edin.
-
-## Kaynaklar
-- [Dokümantasyon](https://reference.aspose.com/cells/java/)
-- [En Son Sürümü İndir](https://releases.aspose.com/cells/java/)
-- [Lisans Satın Al](https://purchase.aspose.com/buy)
-- [Ücretsiz Deneme](https://releases.aspose.com/cells/java/)
-- [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
-- [Destek Forumu](https://forum.aspose.com/c/cells/9)
-
-## Sık Sorulan Sorular
 
 **S: Filigran, yazdırılan Excel sayfalarında görünür mü?**  
 Evet, WordArt şekli grafiğin bir parçasıdır ve grafik verileriyle birlikte yazdırılır.
@@ -175,6 +155,29 @@ Artış minimaldir, çünkü sadece tek bir şekil nesnesi eklenir.
 
 **S: Filigranı daha sonra nasıl kaldırabilirim?**  
 Şekli `chart.getShapes()` içinde adı veya indeksiyle bulun ve `shape.delete()` çağırın.
+
+**S: Aspose.Cells nedir?**  
+Java'da Excel dosyalarını yönetmek için güçlü bir kütüphane.  
+
+**S: Aspose.Cells ile nasıl başlayabilirim?**  
+Maven/Gradle üzerinden kurun ve gerekirse bir lisans ayarlayın.  
+
+**S: Filigrana farklı metin efektleri ekleyebilir miyim?**  
+Evet, çeşitli stiller için `MsoPresetTextEffect` seçeneklerini keşfedin.  
+
+**S: Şeffaflık ayarlarken yaygın sorunlar nelerdir?**  
+Şeffaflık seviyesinin 0 (opak) ile 1 (tamamen şeffaf) arasında olduğundan emin olun.  
+
+**S: Aspose.Cells hakkında daha fazla kaynağı nerede bulabilirim?**  
+Kapsamlı kılavuzlar için [Dokümantasyon](https://reference.aspose.com/cells/java/) sayfasını ziyaret edin.
+
+## Kaynaklar
+- [Dokümantasyon](https://reference.aspose.com/cells/java/)
+- [En Son Sürümü İndir](https://releases.aspose.com/cells/java/)
+- [Lisans Satın Al](https://purchase.aspose.com/buy)
+- [Ücretsiz Deneme](https://releases.aspose.com/cells/java/)
+- [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
+- [Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 ---
 

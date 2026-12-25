@@ -137,16 +137,21 @@ Seguindo este guia, você aprendeu a gerenciar linhas com eficiência no Excel u
 Como próximos passos, considere explorar outros recursos do Aspose.Cells, como formatação de células ou geração de gráficos, para expandir ainda mais seu kit de ferramentas de gerenciamento do Excel.
 
 ## Seção de perguntas frequentes
-1. **O que é Aspose.Cells?** 
-   Aspose.Cells é uma biblioteca poderosa para gerenciar arquivos do Excel programaticamente em várias linguagens de programação, incluindo Java.
-2. **Posso usar o Aspose.Cells com outros formatos de planilha?**
-   Sim, o Aspose.Cells suporta vários formatos como XLSX, CSV e PDF, entre outros.
-3. **Como lidar com exceções ao inserir ou excluir linhas?**
-   Sempre encapsule suas operações em blocos try-catch para gerenciar possíveis erros com elegância.
-4. **Existe um limite para o número de linhas que podem ser inseridas ou excluídas?**
-   Embora o Aspose.Cells suporte grandes conjuntos de dados, o desempenho pode variar dependendo dos recursos do sistema e da complexidade do arquivo Excel.
-5. **Posso automatizar esses processos para vários arquivos de uma só vez?**
-   Sim, você pode percorrer vários arquivos em seu aplicativo para aplicar operações de linha programaticamente.
+
+**O que é Aspose.Cells?**  
+Aspose.Cells é uma biblioteca poderosa para gerenciar arquivos do Excel programaticamente em várias linguagens de programação, incluindo Java.
+
+**Posso usar o Aspose.Cells com outros formatos de planilha?**  
+Sim, o Aspose.Cells suporta vários formatos como XLSX, CSV e PDF, entre outros.
+
+**Como lidar com exceções ao inserir ou excluir linhas?**  
+Sempre encapsule suas operações em blocos try-catch para gerenciar possíveis erros com elegância.
+
+**Existe um limite para o número de linhas que podem ser inseridas ou excluídas?**  
+Embora o Aspose.Cells suporte grandes conjuntos de dados, o desempenho pode variar dependendo dos recursos do sistema e da complexidade do arquivo Excel.
+
+**Posso automatizar esses processos para vários arquivos de uma só vez?**  
+Sim, você pode percorrer vários arquivos em seu aplicativo para aplicar operações de linha programaticamente.
 
 ## Recursos
 - [Documentação do Aspose.Cells](https://reference.aspose.com/cells/java/)

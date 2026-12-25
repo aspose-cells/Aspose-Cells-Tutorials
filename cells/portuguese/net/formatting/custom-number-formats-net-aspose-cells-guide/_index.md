@@ -137,16 +137,21 @@ Seguindo este guia, você aprendeu a implementar formatos numéricos personaliza
 **Próximos passos**Experimente outras opções de formatação disponíveis no Aspose.Cells, como formatação condicional ou aprimoramentos de gráficos.
 
 ## Seção de perguntas frequentes
-1. **Como obtenho uma licença temporária para o Aspose.Cells?**
-   - Inscreva-se no [Página de Licença Temporária](https://purchase.aspose.com/temporary-license/).
-2. **Quais formatos são suportados para estilos numéricos personalizados no Aspose.Cells?**
-   - Data, porcentagem, moeda e muito mais, usando strings de formato padrão do Excel.
-3. **Posso usar o Aspose.Cells com outras linguagens .NET, como VB.NET?**
-   - Sim, a biblioteca é compatível com todas as linguagens suportadas pelo .NET.
-4. **O que devo fazer se meus números formatados não forem exibidos corretamente?**
-   - Verifique novamente se há erros de digitação ou sintaxe na sequência de caracteres de formato numérico personalizada.
-5. **Onde posso encontrar mais exemplos de uso do Aspose.Cells?**
-   - Explore documentação detalhada e códigos de exemplo em [Documentação Aspose](https://reference.aspose.com/cells/net/).
+
+**Como obtenho uma licença temporária para o Aspose.Cells?**  
+Inscreva-se no [Página de Licença Temporária](https://purchase.aspose.com/temporary-license/).
+
+**Quais formatos são suportados para estilos numéricos personalizados no Aspose.Cells?**  
+Data, porcentagem, moeda e muito mais, usando strings de formato padrão do Excel.
+
+**Posso usar o Aspose.Cells com outras linguagens .NET, como VB.NET?**  
+Sim, a biblioteca é compatível com todas as linguagens suportadas pelo .NET.
+
+**O que devo fazer se meus números formatados não forem exibidos corretamente?**  
+Verifique novamente se há erros de digitação ou sintaxe na sequência de caracteres de formato numérico personalizada.
+
+**Onde posso encontrar mais exemplos de uso do Aspose.Cells?**  
+Explore documentação detalhada e códigos de exemplo em [Documentação Aspose](https://reference.aspose.com/cells/net/).
 
 ## Recursos
 - [Documentação do Aspose.Cells para .NET](https://reference.aspose.com/cells/net/)

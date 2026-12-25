@@ -131,20 +131,21 @@ Ez az oktatóanyag a .NET munkafüzetek és munkalapok memória-használatának 
 **Cselekvésre ösztönzés:** Próbálja ki ezeket a megoldásokat, hogy első kézből tapasztalja meg a hatékonyságnövekedést!
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells?**
-   - Egy .NET könyvtár Excel fájlokkal való munkához, amely hatékony memóriaoptimalizálási funkciókat kínál.
 
-2. **Hogyan szerezhetek Aspose.Cells licencet?**
-   - Szerezzen be ingyenes próbaverziót vagy ideiglenes licencet a következőtől: [Aspose vásárlás](https://purchase.aspose.com/temporary-license/).
+**Mi az Aspose.Cells?**  
+Egy .NET könyvtár Excel fájlokkal való munkához, amely hatékony memóriaoptimalizálási funkciókat kínál.
 
-3. **Használhatom az Aspose.Cells-t kereskedelmi projektekben?**
-   - Igen, de kereskedelmi célú felhasználáshoz licencet kell vásárolnia.
+**Hogyan szerezhetek Aspose.Cells licencet?**  
+Szerezzen be ingyenes próbaverziót vagy ideiglenes licencet a következőtől: [Aspose vásárlás](https://purchase.aspose.com/temporary-license/).
 
-4. **Milyen gyakori problémák merülnek fel a memória-beállítások beállításakor?**
-   - Győződjön meg a megfelelő könyvtárkonfigurációról, és ellenőrizze a könyvtárak elérési útját.
+**Használhatom az Aspose.Cells-t kereskedelmi projektekben?**  
+Igen, de kereskedelmi célú felhasználáshoz licencet kell vásárolnia.
 
-5. **Hol találok további forrásokat az Aspose.Cells használatával kapcsolatban?**
-   - Látogatás [Aspose dokumentáció](https://reference.aspose.com/cells/net/) átfogó útmutatókért és példákért.
+**Milyen gyakori problémák merülnek fel a memória-beállítások beállításakor?**  
+Győződjön meg a megfelelő könyvtárkonfigurációról, és ellenőrizze a könyvtárak elérési útját.
+
+**Hol találok további forrásokat az Aspose.Cells használatával kapcsolatban?**  
+Látogatás [Aspose dokumentáció](https://reference.aspose.com/cells/net/) átfogó útmutatókért és példákért.
 
 ## Erőforrás
 - **Dokumentáció:** Átfogó útmutatók és API-referenciák a következő címen: [Aspose dokumentáció](https://reference.aspose.com/cells/net/).

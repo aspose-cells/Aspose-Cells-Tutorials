@@ -226,16 +226,20 @@ Prêt à approfondir ? Essayez d'implémenter ces solutions dans vos projets et
 
 ## Section FAQ
 
-1. **À quoi sert Aspose.Cells .NET ?**
-   - C'est une bibliothèque puissante pour gérer les fichiers Excel par programmation, idéale pour les tâches de manipulation de données.
-2. **Puis-je formater des cellules dans un classeur existant à l’aide d’Aspose.Cells ?**
-   - Oui, vous pouvez appliquer des styles aux cellules de n’importe quel classeur chargé.
-3. **Comment gérer de grands ensembles de données avec Aspose.Cells ?**
-   - Utilisez les meilleures pratiques de gestion de la mémoire et exportez uniquement les parties nécessaires des données.
-4. **Est-il possible d'exporter des lignes ou des colonnes spécifiques à l'aide d'Aspose.Cells ?**
-   - Absolument, vous pouvez spécifier la plage lors de l'exportation des tables de données.
-5. **Quels sont les problèmes courants rencontrés lors de l’utilisation d’Aspose.Cells ?**
-   - Les problèmes courants incluent des paramètres de chemin incorrects et des exceptions non gérées en raison de dépendances de bibliothèque manquantes.
+**À quoi sert Aspose.Cells .NET ?**  
+C'est une bibliothèque puissante pour gérer les fichiers Excel par programmation, idéale pour les tâches de manipulation de données.
+
+**Puis-je formater des cellules dans un classeur existant à l’aide d’Aspose.Cells ?**  
+Oui, vous pouvez appliquer des styles aux cellules de n’importe quel classeur chargé.
+
+**Comment gérer de grands ensembles de données avec Aspose.Cells ?**  
+Utilisez les meilleures pratiques de gestion de la mémoire et exportez uniquement les parties nécessaires des données.
+
+**Est-il possible d'exporter des lignes ou des colonnes spécifiques à l'aide d'Aspose.Cells ?**  
+Absolument, vous pouvez spécifier la plage lors de l'exportation des tables de données.
+
+**Quels sont les problèmes courants rencontrés lors de l’utilisation d’Aspose.Cells ?**  
+Les problèmes courants incluent des paramètres de chemin incorrects et des exceptions non gérées en raison de dépendances de bibliothèque manquantes.
 
 ## Ressources
 

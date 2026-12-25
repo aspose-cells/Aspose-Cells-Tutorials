@@ -153,16 +153,20 @@ Prêt à améliorer la sécurité de vos documents ? Commencez dès aujourd'hui
 
 ## Section FAQ
 
-1. **À quoi sert Aspose.Cells pour Java ?**
-   - Aspose.Cells pour Java est une bibliothèque conçue pour créer, modifier et convertir des fichiers Excel dans des applications Java.
-2. **Comment configurer la dépendance Maven pour Aspose.Cells ?**
-   - Ajoutez les éléments pertinents `<dependency>` entrée dans votre `pom.xml` fichier comme indiqué ci-dessus.
-3. **Puis-je signer plusieurs documents à la fois avec XAdES ?**
-   - Bien que ce didacticiel couvre un seul document, vous pouvez l'étendre pour traiter par lots plusieurs fichiers Excel à l'aide de boucles et d'une logique similaire.
-4. **Où puis-je obtenir de l'aide pour les problèmes liés à Aspose.Cells ?**
-   - Visitez le [Forum Aspose](https://forum.aspose.com/c/cells/9) pour le soutien communautaire et officiel.
-5. **L'utilisation d'Aspose.Cells est-elle payante ?**
-   - Un essai gratuit est disponible, mais une utilisation à long terme nécessite l'achat d'une licence ou l'obtention d'une licence temporaire.
+**À quoi sert Aspose.Cells pour Java ?**  
+Aspose.Cells pour Java est une bibliothèque conçue pour créer, modifier et convertir des fichiers Excel dans des applications Java.
+
+**Comment configurer la dépendance Maven pour Aspose.Cells ?**  
+Ajoutez les éléments pertinents `<dependency>` entrée dans votre `pom.xml` fichier comme indiqué ci-dessus.
+
+**Puis-je signer plusieurs documents à la fois avec XAdES ?**  
+Bien que ce didacticiel couvre un seul document, vous pouvez l'étendre pour traiter par lots plusieurs fichiers Excel à l'aide de boucles et d'une logique similaire.
+
+**Où puis-je obtenir de l'aide pour les problèmes liés à Aspose.Cells ?**  
+Visitez le [Forum Aspose](https://forum.aspose.com/c/cells/9) pour le soutien communautaire et officiel.
+
+**L'utilisation d'Aspose.Cells est-elle payante ?**  
+Un essai gratuit est disponible, mais une utilisation à long terme nécessite l'achat d'une licence ou l'obtention d'une licence temporaire.
 
 ## Ressources
 - Documentation: [Référence Java Aspose.Cells](https://reference.aspose.com/cells/java/)

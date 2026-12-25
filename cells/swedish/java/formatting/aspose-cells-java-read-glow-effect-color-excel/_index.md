@@ -128,20 +128,21 @@ För vidare utforskning, överväg att integrera denna funktionalitet i större 
 **Nästa steg**Experimentera med olika visuella effekter i dina Excel-filer och se hur Aspose.Cells kan effektivisera ditt arbetsflöde.
 
 ## FAQ-sektion
-1. **Hur konfigurerar jag Aspose.Cells för Java?**
-   - Använd Maven- eller Gradle-beroenden, som visas ovan, och se till att du har rätt miljökonfiguration.
-   
-2. **Kan jag läsa andra visuella effekter förutom glöd i Excel-filer med Aspose.Cells?**
-   - Ja, Aspose.Cells stöder olika formeffekter som skugga, reflektion etc.
 
-3. **Vad händer om min Excel-fil inte innehåller former med en glödeffekt?**
-   - Koden kommer inte att ge ett fel; den hittar helt enkelt inga egenskaper att läsa.
+**Hur konfigurerar jag Aspose.Cells för Java?**  
+Använd Maven- eller Gradle-beroenden, som visas ovan, och se till att du har rätt miljökonfiguration.
 
-4. **Hur hanterar jag stora Excel-filer effektivt?**
-   - Använd Aspose.Cells minnesoptimeringsfunktioner och överväg att bearbeta arbetsboken i mindre segment om möjligt.
+**Kan jag läsa andra visuella effekter förutom glöd i Excel-filer med Aspose.Cells?**  
+Ja, Aspose.Cells stöder olika formeffekter som skugga, reflektion etc.
 
-5. **Var kan jag få hjälp om jag stöter på problem med Aspose.Cells?**
-   - Besök [Aspose Supportforum](https://forum.aspose.com/c/cells/9) för vägledning från experter i samhället och Aspose-personal.
+**Vad händer om min Excel-fil inte innehåller former med en glödeffekt?**  
+Koden kommer inte att ge ett fel; den hittar helt enkelt inga egenskaper att läsa.
+
+**Hur hanterar jag stora Excel-filer effektivt?**  
+Använd Aspose.Cells minnesoptimeringsfunktioner och överväg att bearbeta arbetsboken i mindre segment om möjligt.
+
+**Var kan jag få hjälp om jag stöter på problem med Aspose.Cells?**  
+Besök [Aspose Supportforum](https://forum.aspose.com/c/cells/9) för vägledning från experter i samhället och Aspose-personal.
 
 ## Resurser
 - **Dokumentation**: [Aspose.Cells Java-dokumentation](https://reference.aspose.com/cells/java/)

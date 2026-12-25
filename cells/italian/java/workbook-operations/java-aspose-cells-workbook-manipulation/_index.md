@@ -163,16 +163,21 @@ Ora hai acquisito padronanza delle funzionalità essenziali di Aspose.Cells per 
 Pronti ad approfondire? Provate a implementare queste funzionalità nel vostro prossimo progetto!
 
 ## Sezione FAQ
-1. **Che cos'è Aspose.Cells per Java?**
-   - Una libreria che fornisce funzionalità complete per lavorare con file Excel nelle applicazioni Java.
-2. **Come faccio a installare Aspose.Cells utilizzando Maven?**
-   - Aggiungi il frammento di dipendenza fornito sopra al tuo `pom.xml`.
-3. **Posso usare Aspose.Cells gratuitamente?**
-   - È possibile iniziare con una prova gratuita e ottenere una licenza temporanea per una valutazione estesa.
-4. **Quali formati di file sono supportati da Aspose.Cells?**
-   - Supporta un'ampia gamma di formati Excel, inclusi `.xls`, `.xlsx`e altro ancora.
-5. **Come faccio a separare le righe in Aspose.Cells?**
-   - Utilizzare il `ungroupRows(int firstRow, int totalRows)` metodo sul tuo `Cells` oggetto.
+
+**Che cos'è Aspose.Cells per Java?**  
+Una libreria che fornisce funzionalità complete per lavorare con file Excel nelle applicazioni Java.
+
+**Come faccio a installare Aspose.Cells utilizzando Maven?**  
+Aggiungi il frammento di dipendenza fornito sopra al tuo `pom.xml`.
+
+**Posso usare Aspose.Cells gratuitamente?**  
+È possibile iniziare con una prova gratuita e ottenere una licenza temporanea per una valutazione estesa.
+
+**Quali formati di file sono supportati da Aspose.Cells?**  
+Supporta un'ampia gamma di formati Excel, inclusi `.xls`, `.xlsx`e altro ancora.
+
+**Come faccio a separare le righe in Aspose.Cells?**  
+Utilizzare il `ungroupRows(int firstRow, int totalRows)` metodo sul tuo `Cells` oggetto.
 
 ## Risorse
 - [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/java/)

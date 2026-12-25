@@ -166,16 +166,20 @@ Sonraki adımlar, hücreleri biçimlendirmek veya grafikleri programlı olarak e
 
 ## SSS Bölümü
 
-1. **Aspose.Cells Nedir?**
-   - Microsoft Office'in kurulmasına gerek kalmadan Excel dosyalarını yönetmek için bir .NET kütüphanesi.
-2. **Aspose.Cells'te büyük veri kümelerini nasıl işlerim?**
-   - Kütüphanede bulunan akış ve parça işleme özelliklerini kullanın.
-3. **Mevcut Excel çalışma kitaplarını Aspose.Cells ile düzenleyebilir miyim?**
-   - Evet, mevcut bir çalışma kitabının herhangi bir bölümünü program aracılığıyla yükleyebilir ve değiştirebilirsiniz.
-4. **Farklı Excel dosya formatları için destek var mı?**
-   - Kesinlikle! Aspose.Cells, aşağıdakiler de dahil olmak üzere çok çeşitli formatları destekler: `.xls`, `.xlsx`ve daha fazlası.
-5. **Aspose.Cells hakkında gelişmiş dokümanları nerede bulabilirim?**
-   - Ayrıntılı API referansları ve kılavuzları mevcuttur [Burada](https://reference.aspose.com/cells/net/).
+**Aspose.Cells Nedir?**  
+Microsoft Office'in kurulmasına gerek kalmadan Excel dosyalarını yönetmek için bir .NET kütüphanesi.
+
+**Aspose.Cells'te büyük veri kümelerini nasıl işlerim?**  
+Kütüphanede bulunan akış ve parça işleme özelliklerini kullanın.
+
+**Mevcut Excel çalışma kitaplarını Aspose.Cells ile düzenleyebilir miyim?**  
+Evet, mevcut bir çalışma kitabının herhangi bir bölümünü program aracılığıyla yükleyebilir ve değiştirebilirsiniz.
+
+**Farklı Excel dosya formatları için destek var mı?**  
+Kesinlikle! Aspose.Cells, aşağıdakiler de dahil olmak üzere çok çeşitli formatları destekler: `.xls`, `.xlsx`ve daha fazlası.
+
+**Aspose.Cells hakkında gelişmiş dokümanları nerede bulabilirim?**  
+Ayrıntılı API referansları ve kılavuzları mevcuttur [Burada](https://reference.aspose.com/cells/net/).
 
 ## Kaynaklar
 - **Belgeleme**:Kapsamlı ayrıntılara şu adresten ulaşılabilir: [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/).

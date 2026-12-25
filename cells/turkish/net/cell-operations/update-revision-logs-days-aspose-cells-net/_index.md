@@ -141,20 +141,20 @@ Bu kılavuzu takip ederek, Aspose.Cells for .NET kullanarak paylaşılan çalı�
 
 ## SSS Bölümü
 
-1. **Çalışma kitabını kaydederken hatalarla karşılaşırsam ne olur?**
-   - Tüm yolların doğru ayarlandığından ve izinlerin dosya yazmaya izin verdiğinden emin olun.
+**Çalışma kitabını kaydederken hatalarla karşılaşırsam ne olur?**  
+Tüm yolların doğru ayarlandığından ve izinlerin dosya yazmaya izin verdiğinden emin olun.
 
-2. **Gün sayısını dinamik olarak nasıl ayarlayabilirim?**
-   - Değiştir `DaysPreservingHistory` kullanıcı girdisine veya önceden tanımlanmış koşullara dayalı.
+**Gün sayısını dinamik olarak nasıl ayarlayabilirim?**  
+Değiştir `DaysPreservingHistory` kullanıcı girdisine veya önceden tanımlanmış koşullara dayalı.
 
-3. **Revizyon kayıtlarını tamamen devre dışı bırakmak mümkün müdür?**
-   - Evet, ayarlayarak `DaysPreservingHistory` 0'a ayarladığınızda, günlük saklama özelliğini etkin bir şekilde devre dışı bırakırsınız.
+**Revizyon kayıtlarını tamamen devre dışı bırakmak mümkün müdür?**  
+Evet, ayarlayarak `DaysPreservingHistory` 0'a ayarladığınızda, günlük saklama özelliğini etkin bir şekilde devre dışı bırakırsınız.
 
-4. **Bu özelliği toplu işlemlerde uygulayabilir miyim?**
-   - Kesinlikle! Bu, birden fazla çalışma kitabını işlemek için betiklere entegre edilebilir.
+**Bu özelliği toplu işlemlerde uygulayabilir miyim?**  
+Kesinlikle! Bu, birden fazla çalışma kitabını işlemek için betiklere entegre edilebilir.
 
-5. **Büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**
-   - Kapsamlı veri kümeleriyle performans optimizasyonu için tasarlanmış Aspose.Cells'in özelliklerini kullanın.
+**Büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**  
+Kapsamlı veri kümeleriyle performans optimizasyonu için tasarlanmış Aspose.Cells'in özelliklerini kullanın.
 
 ## Kaynaklar
 

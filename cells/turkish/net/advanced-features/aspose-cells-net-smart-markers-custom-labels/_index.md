@@ -156,20 +156,20 @@ Aspose.Cells özelliklerini keşfetmeye devam etmek için zengin dokümantasyonu
 
 ## SSS Bölümü
 
-1. **Akıllı Markerlar Nedir?**
-   - Aspose.Cells for .NET'teki Akıllı İşaretleyiciler, işleme sırasında gerçek verilerle otomatik olarak değiştirilebilen Excel şablonlarındaki yer tutucular gibi davranır.
+**Akıllı Markerlar Nedir?**  
+Aspose.Cells for .NET'teki Akıllı İşaretleyiciler, işleme sırasında gerçek verilerle otomatik olarak değiştirilebilen Excel şablonlarındaki yer tutucular gibi davranır.
 
-2. **Büyük veri kümelerini nasıl verimli bir şekilde yönetebilirim?**
-   - Veri kümenizi daha küçük parçalara bölün ve bellek taşmasını önlemek için bunları artımlı olarak işleyin.
+**Büyük veri kümelerini nasıl verimli bir şekilde yönetebilirim?**  
+Veri kümenizi daha küçük parçalara bölün ve bellek taşmasını önlemek için bunları artımlı olarak işleyin.
 
-3. **Aspose.Cells'i diğer uygulamalarla entegre edebilir miyim?**
-   - Evet, Aspose.Cells for .NET, veri iş akışlarını otomatikleştirmek için CRM veya ERP gibi çeşitli sistemlerle entegre edilebilir.
+**Aspose.Cells'i diğer uygulamalarla entegre edebilir miyim?**  
+Evet, Aspose.Cells for .NET, veri iş akışlarını otomatikleştirmek için CRM veya ERP gibi çeşitli sistemlerle entegre edilebilir.
 
-4. **Aspose.Cells'in ücretsiz bir versiyonu var mı?**
-   - Özelliklerini test etmenize olanak tanıyan bir deneme sürümü de mevcut, ancak tam lisanslı sürüme kıyasla bazı kısıtlamaları var.
+**Aspose.Cells'in ücretsiz bir versiyonu var mı?**  
+Özelliklerini test etmenize olanak tanıyan bir deneme sürümü de mevcut, ancak tam lisanslı sürüme kıyasla bazı kısıtlamaları var.
 
-5. **Akıllı İşaretleyiciler düzgün işlenmiyorsa ne yapmalıyım?**
-   - Şablonunuzun yer tutucu sözdizimini iki kez kontrol edin ve veri kaynağı yapınızla doğru bir şekilde eşleştiğinden emin olun.
+**Akıllı İşaretleyiciler düzgün işlenmiyorsa ne yapmalıyım?**  
+Şablonunuzun yer tutucu sözdizimini iki kez kontrol edin ve veri kaynağı yapınızla doğru bir şekilde eşleştiğinden emin olun.
 
 ## Kaynaklar
 

@@ -181,20 +181,20 @@ Fedezze fel az Aspose.Cells további funkcióit a kiterjedt dokumentációjának
 
 ## GYIK szekció
 
-1. **Hogyan telepíthetem az Aspose.Cells-t Java-hoz?**
-   - Használd a Mavent vagy a Gradle-t a fent látható módon, hogy hozzáadd a függőséget a projektedhez.
+**Hogyan telepíthetem az Aspose.Cells-t Java-hoz?**  
+Használd a Mavent vagy a Gradle-t a fent látható módon, hogy hozzáadd a függőséget a projektedhez.
 
-2. **Mi az az egyesített cella?**
-   - Az egyesített cella két vagy több cellát egyesít egyetlen cellává, ami hasznos címsorok és címek esetén.
+**Mi az az egyesített cella?**  
+Az egyesített cella két vagy több cellát egyesít egyetlen cellává, ami hasznos címsorok és címek esetén.
 
-3. **Eltérő stílusban tudom az egyesített cellákat a többitől?**
-   - Igen, alkalmazzon stílusokat kifejezetten az egyesített cellákra a Style objektum használatával.
+**Eltérő stílusban tudom az egyesített cellákat a többitől?**  
+Igen, alkalmazzon stílusokat kifejezetten az egyesített cellákra a Style objektum használatával.
 
-4. **Hogyan kezelhetek nagy Excel fájlokat az Aspose.Cells segítségével?**
-   - Használjon kötegelt feldolgozási technikákat, és optimalizálja a memóriakezelést a javaslatok szerint.
+**Hogyan kezelhetek nagy Excel fájlokat az Aspose.Cells segítségével?**  
+Használjon kötegelt feldolgozási technikákat, és optimalizálja a memóriakezelést a javaslatok szerint.
 
-5. **Hol tudom ingyenesen kipróbálni az Aspose.Cells for Java programot?**
-   - Töltsd le innen [Az Aspose kiadási oldala](https://releases.aspose.com/cells/java/).
+**Hol tudom ingyenesen kipróbálni az Aspose.Cells for Java programot?**  
+Töltsd le innen [Az Aspose kiadási oldala](https://releases.aspose.com/cells/java/).
 
 ## Erőforrás
 - **Dokumentáció**Tudjon meg többet a könyvtárról a következő címen: [Aspose Cells dokumentáció](https://reference.aspose.com/cells/java)

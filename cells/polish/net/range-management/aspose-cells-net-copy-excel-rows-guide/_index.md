@@ -138,20 +138,20 @@ Teraz wiesz, jak skutecznie kopiować wiersze w programie Excel za pomocą Aspos
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Cells dla .NET?**
-   - To potężna biblioteka do edycji plików Excela, umożliwiająca programowe tworzenie, modyfikowanie i konwersję arkuszy kalkulacyjnych.
+**Czym jest Aspose.Cells dla .NET?**  
+To potężna biblioteka do edycji plików Excela, umożliwiająca programowe tworzenie, modyfikowanie i konwersję arkuszy kalkulacyjnych.
 
-2. **Czy mogę skopiować więcej niż jeden wiersz na raz?**
-   - Tak, dostosuj warunki pętli, aby określić wiele wierszy.
+**Czy mogę skopiować więcej niż jeden wiersz na raz?**  
+Tak, dostosuj warunki pętli, aby określić wiele wierszy.
 
-3. **Jak radzić sobie z błędami w czasie wykonywania?**
-   - Zaimplementuj w kodzie bloki try-catch, aby sprawnie zarządzać wyjątkami.
+**Jak radzić sobie z błędami w czasie wykonywania?**  
+Zaimplementuj w kodzie bloki try-catch, aby sprawnie zarządzać wyjątkami.
 
-4. **Czy ta metoda nadaje się do dużych plików Excela?**
-   - Aspose.Cells pozwala wydajnie obsługiwać duże pliki, ale zawsze należy pamiętać o stosowaniu zasad zarządzania pamięcią.
+**Czy ta metoda nadaje się do dużych plików Excela?**  
+Aspose.Cells pozwala wydajnie obsługiwać duże pliki, ale zawsze należy pamiętać o stosowaniu zasad zarządzania pamięcią.
 
-5. **Gdzie mogę znaleźć więcej materiałów na temat Aspose.Cells?**
-   - Odwiedzać [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/) i dowiedz się więcej, korzystając z forów wsparcia.
+**Gdzie mogę znaleźć więcej materiałów na temat Aspose.Cells?**  
+Odwiedzać [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/) i dowiedz się więcej, korzystając z forów wsparcia.
 
 ## Zasoby
 

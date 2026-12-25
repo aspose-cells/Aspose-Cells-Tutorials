@@ -137,16 +137,20 @@ Ora sai come applicare effetti ombra utilizzando Aspose.Cells per Java, permette
 
 ## Sezione FAQ
 
-1. **Come applico gli effetti ombra a più forme?**
-   - Passa attraverso la raccolta di forme e applica il `ShadowEffect` a ogni forma.
-2. **Posso regolare i colori delle ombre in Aspose.Cells?**
-   - Sì, usa il `setColor()` metodo su `ShadowEffect`.
-3. **Cosa succede se la mia cartella di lavoro non viene salvata correttamente dopo aver applicato gli effetti?**
-   - Assicurati che il percorso del file sia corretto e di avere i permessi di scrittura.
-4. **Come posso gestire in modo efficiente file Excel di grandi dimensioni con Aspose.Cells?**
-   - Utilizzare tecniche che consentono di utilizzare molta memoria, come l'elaborazione dei dati in streaming.
-5. **È possibile applicare altri effetti visivi utilizzando Aspose.Cells?**
-   - Assolutamente! Esplora riempimenti sfumati, effetti 3D e altro ancora in [Documentazione di Aspose](https://reference.aspose.com/cells/java/).
+**Come applico gli effetti ombra a più forme?**  
+Passa attraverso la raccolta di forme e applica il `ShadowEffect` a ogni forma.
+
+**Posso regolare i colori delle ombre in Aspose.Cells?**  
+Sì, usa il `setColor()` metodo su `ShadowEffect`.
+
+**Cosa succede se la mia cartella di lavoro non viene salvata correttamente dopo aver applicato gli effetti?**  
+Assicurati che il percorso del file sia corretto e di avere i permessi di scrittura.
+
+**Come posso gestire in modo efficiente file Excel di grandi dimensioni con Aspose.Cells?**  
+Utilizzare tecniche che consentono di utilizzare molta memoria, come l'elaborazione dei dati in streaming.
+
+**È possibile applicare altri effetti visivi utilizzando Aspose.Cells?**  
+Assolutamente! Esplora riempimenti sfumati, effetti 3D e altro ancora in [Documentazione di Aspose](https://reference.aspose.com/cells/java/).
 
 ## Risorse
 

@@ -140,20 +140,20 @@ Para una mayor exploración, considere profundizar en funciones más avanzadas c
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo manejo las excepciones al crear un rango de unión?**
-   - Utilice bloques try-catch alrededor de su código para gestionar posibles errores con elegancia.
+**¿Cómo manejo las excepciones al crear un rango de unión?**  
+Utilice bloques try-catch alrededor de su código para gestionar posibles errores con elegancia.
 
-2. **¿Puedo fusionar rangos de diferentes hojas usando Aspose.Cells?**
-   - No, los rangos de unión deben estar dentro de la misma hoja de cálculo.
+**¿Puedo fusionar rangos de diferentes hojas usando Aspose.Cells?**  
+No, los rangos de unión deben estar dentro de la misma hoja de cálculo.
 
-3. **¿Qué sucede si los rangos especificados se superponen en una unión?**
-   - Las celdas superpuestas contendrán el valor establecido para el rango de unión.
+**¿Qué sucede si los rangos especificados se superponen en una unión?**  
+Las celdas superpuestas contendrán el valor establecido para el rango de unión.
 
-4. **¿Existe soporte para fusionar formas no rectangulares?**
-   - Sí, Aspose.Cells maneja uniones de formas complejas sin problemas.
+**¿Existe soporte para fusionar formas no rectangulares?**  
+Sí, Aspose.Cells maneja uniones de formas complejas sin problemas.
 
-5. **¿Cómo actualizo dinámicamente los rangos de unión existentes?**
-   - Recrea o modifica tu `UnionRange` objeto según sea necesario y guarde los cambios usando el libro de trabajo `save` método.
+**¿Cómo actualizo dinámicamente los rangos de unión existentes?**  
+Recrea o modifica tu `UnionRange` objeto según sea necesario y guarde los cambios usando el libro de trabajo `save` método.
 
 ## Recursos
 

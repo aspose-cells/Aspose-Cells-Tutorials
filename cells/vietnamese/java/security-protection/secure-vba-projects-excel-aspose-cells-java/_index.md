@@ -187,20 +187,20 @@ Trong hướng dẫn này, chúng tôi đã đề cập đến cách tải sổ 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Dự án VBA là gì?**
-   - Dự án VBA là tập hợp các macro, mô-đun và quy trình được sử dụng để tự động hóa các tác vụ trong tệp Excel.
+**Dự án VBA là gì?**  
+Dự án VBA là tập hợp các macro, mô-đun và quy trình được sử dụng để tự động hóa các tác vụ trong tệp Excel.
 
-2. **Làm thế nào tôi có thể bảo vệ bảng tính của mình mà không cần Aspose.Cells?**
-   - Mặc dù có các tính năng bảo vệ gốc, Aspose.Cells vẫn cung cấp khả năng kiểm soát nâng cao đối với các cài đặt bảo mật.
+**Làm thế nào tôi có thể bảo vệ bảng tính của mình mà không cần Aspose.Cells?**  
+Mặc dù có các tính năng bảo vệ gốc, Aspose.Cells vẫn cung cấp khả năng kiểm soát nâng cao đối với các cài đặt bảo mật.
 
-3. **Tôi có thể sử dụng Aspose.Cells for Java với các định dạng bảng tính khác không?**
-   - Có, Aspose.Cells hỗ trợ nhiều định dạng bao gồm XLS, XLSX, v.v.
+**Tôi có thể sử dụng Aspose.Cells for Java với các định dạng bảng tính khác không?**  
+Có, Aspose.Cells hỗ trợ nhiều định dạng bao gồm XLS, XLSX, v.v.
 
-4. **Lợi ích của việc sử dụng giấy phép tạm thời cho Aspose.Cells là gì?**
-   - Giấy phép tạm thời cho phép bạn khám phá đầy đủ tính năng mà không bị giới hạn trong quá trình đánh giá.
+**Lợi ích của việc sử dụng giấy phép tạm thời cho Aspose.Cells là gì?**  
+Giấy phép tạm thời cho phép bạn khám phá đầy đủ tính năng mà không bị giới hạn trong quá trình đánh giá.
 
-5. **Tôi có thể tìm thêm sự hỗ trợ ở đâu nếu cần?**
-   - Ghé thăm [Diễn đàn Aspose.Cells](https://forum.aspose.com/c/cells/9) để được cộng đồng và chính quyền hỗ trợ.
+**Tôi có thể tìm thêm sự hỗ trợ ở đâu nếu cần?**  
+Ghé thăm [Diễn đàn Aspose.Cells](https://forum.aspose.com/c/cells/9) để được cộng đồng và chính quyền hỗ trợ.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Java Aspose.Cells](https://docs.aspose.com/cells/java/)

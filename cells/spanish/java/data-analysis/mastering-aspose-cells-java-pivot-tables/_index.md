@@ -170,16 +170,21 @@ Ya ha explorado cómo cargar, actualizar, ordenar, ocultar filas específicas en
 ¿Listo para probarlo? ¡Implementa estas soluciones y toma el control de la gestión de tus datos de Excel!
 
 ## Sección de preguntas frecuentes
-1. **¿Para qué se utiliza Aspose.Cells Java?**
-   - Es una biblioteca para gestionar archivos Excel de forma programática, ideal para automatizar tareas de datos.
-2. **¿Cómo manejo conjuntos de datos grandes con Aspose.Cells?**
-   - Optimice borrando datos no utilizados y configurando los ajustes de memoria de JVM.
-3. **¿Puedo utilizar Aspose.Cells en entornos que no sean Java?**
-   - Está disponible para .NET y otras plataformas; sin embargo, este tutorial se centra en Java.
-4. **¿Qué debo hacer si mi tabla dinámica no se actualiza correctamente?**
-   - Asegúrese de que sus datos de origen estén actualizados y verifique la configuración de conexión de la tabla dinámica.
-5. **¿Cómo puedo personalizar aún más la ordenación de la tabla dinámica?**
-   - Explorar `PivotField` métodos para establecer campos específicos y ordenar órdenes según sus necesidades.
+
+**¿Para qué se utiliza Aspose.Cells Java?**  
+Es una biblioteca para gestionar archivos Excel de forma programática, ideal para automatizar tareas de datos.
+
+**¿Cómo manejo conjuntos de datos grandes con Aspose.Cells?**  
+Optimice borrando datos no utilizados y configurando los ajustes de memoria de JVM.
+
+**¿Puedo utilizar Aspose.Cells en entornos que no sean Java?**  
+Está disponible para .NET y otras plataformas; sin embargo, este tutorial se centra en Java.
+
+**¿Qué debo hacer si mi tabla dinámica no se actualiza correctamente?**  
+Asegúrese de que sus datos de origen estén actualizados y verifique la configuración de conexión de la tabla dinámica.
+
+**¿Cómo puedo personalizar aún más la ordenación de la tabla dinámica?**  
+Explorar `PivotField` métodos para establecer campos específicos y ordenar órdenes según sus necesidades.
 
 ## Recursos
 - **Documentación:** Acceda a guías detalladas en [Referencia de Aspose](https://reference.aspose.com/cells/java/).

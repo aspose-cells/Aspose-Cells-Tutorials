@@ -163,20 +163,20 @@ Bước tiếp theo? Thử nghiệm với các cấu hình dòng khác nhau và 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi có thể thay đổi màu sắc của đầu mũi tên không?**
-   - Có, bạn có thể tùy chỉnh cả màu đường kẻ và màu đầu mũi tên bằng cách thiết lập `SolidFill.Color`.
+**Tôi có thể thay đổi màu sắc của đầu mũi tên không?**  
+Có, bạn có thể tùy chỉnh cả màu đường kẻ và màu đầu mũi tên bằng cách thiết lập `SolidFill.Color`.
 
-2. **Làm thế nào để thêm nhiều dòng có đầu mũi tên khác nhau?**
-   - Thêm mỗi dòng bằng cách sử dụng `worksheet.Shapes.AddLine` phương pháp cấu hình từng đầu mũi tên riêng lẻ.
+**Làm thế nào để thêm nhiều dòng có đầu mũi tên khác nhau?**  
+Thêm mỗi dòng bằng cách sử dụng `worksheet.Shapes.AddLine` phương pháp cấu hình từng đầu mũi tên riêng lẻ.
 
-3. **Thực hành tốt nhất để quản lý bộ nhớ trong .NET khi sử dụng Aspose.Cells là gì?**
-   - Loại bỏ các đối tượng và sử dụng các thao tác tệp hiệu quả để giảm thiểu việc sử dụng tài nguyên.
+**Thực hành tốt nhất để quản lý bộ nhớ trong .NET khi sử dụng Aspose.Cells là gì?**  
+Loại bỏ các đối tượng và sử dụng các thao tác tệp hiệu quả để giảm thiểu việc sử dụng tài nguyên.
 
-4. **Có thể thêm các hình dạng khác cùng với các đường thẳng không?**
-   - Chắc chắn rồi! Aspose.Cells hỗ trợ nhiều hình dạng khác nhau bao gồm hình chữ nhật, hình elip, v.v.
+**Có thể thêm các hình dạng khác cùng với các đường thẳng không?**  
+Chắc chắn rồi! Aspose.Cells hỗ trợ nhiều hình dạng khác nhau bao gồm hình chữ nhật, hình elip, v.v.
 
-5. **Tôi có thể xin giấy phép tạm thời để đánh giá như thế nào?**
-   - Ghé thăm [Trang web Aspose](https://purchase.aspose.com/temporary-license/) để yêu cầu cấp giấy phép tạm thời.
+**Tôi có thể xin giấy phép tạm thời để đánh giá như thế nào?**  
+Ghé thăm [Trang web Aspose](https://purchase.aspose.com/temporary-license/) để yêu cầu cấp giấy phép tạm thời.
 
 ## Tài nguyên
 

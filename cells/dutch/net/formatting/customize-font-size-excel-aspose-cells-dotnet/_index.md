@@ -106,16 +106,22 @@ Volgende stappen:
 - Experimenteer met andere stylingopties zoals kleur, vetgedrukte of cursieve lettertypen
 Klaar om dieper te duiken? Probeer deze oplossingen vandaag nog in uw projecten te implementeren!
 ## FAQ-sectie (H2)
-1. **Hoe kan ik het lettertype en de lettergrootte wijzigen?**
-   - Gebruik `style.Font.Bold`, `style.Font.Italic` voor vetgedrukte en cursieve stijlen.
-2. **Wat als het aanmaken van de directory mislukt?**
-   - Controleer de bestandsrechten en schijfruimteproblemen.
-3. **Kan Aspose.Cells grote Excel-bestanden efficiënt verwerken?**
-   - Ja, het is geoptimaliseerd voor het verwerken van complexe spreadsheets met hoge prestaties.
-4. **Is er ondersteuning voor andere programmeertalen naast C#?**
-   - Aspose.Cells ondersteunt diverse .NET-compatibele talen en heeft ook bibliotheken voor Java, Python, etc.
-5. **Hoe pas ik stijlen op meerdere cellen tegelijk toe?**
-   - Gebruik een lus of bereikselectie om stijlen tegelijkertijd op meerdere cellen toe te passen.
+
+**Hoe kan ik het lettertype en de lettergrootte wijzigen?**  
+Gebruik `style.Font.Bold`, `style.Font.Italic` voor vetgedrukte en cursieve stijlen.
+
+**Wat als het aanmaken van de directory mislukt?**  
+Controleer de bestandsrechten en schijfruimteproblemen.
+
+**Kan Aspose.Cells grote Excel-bestanden efficiënt verwerken?**  
+Ja, het is geoptimaliseerd voor het verwerken van complexe spreadsheets met hoge prestaties.
+
+**Is er ondersteuning voor andere programmeertalen naast C#?**  
+Aspose.Cells ondersteunt diverse .NET-compatibele talen en heeft ook bibliotheken voor Java, Python, etc.
+
+**Hoe pas ik stijlen op meerdere cellen tegelijk toe?**  
+Gebruik een lus of bereikselectie om stijlen tegelijkertijd op meerdere cellen toe te passen.
+
 ## Bronnen
 - [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/)
 - [Download Aspose.Cellen](https://releases.aspose.com/cells/net/)

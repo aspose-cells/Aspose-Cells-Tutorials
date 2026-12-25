@@ -148,16 +148,21 @@ Pour une exploration plus approfondie, envisagez de plonger plus profondément d
 - Engagez-vous avec la communauté pour obtenir du soutien et de nouvelles idées via les forums.
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Cells ?**
-   - Une puissante bibliothèque .NET permettant de travailler avec des fichiers Excel par programmation, offrant des fonctionnalités au-delà de celles disponibles dans Excel lui-même.
-2. **Comment puis-je appliquer différents effets visuels aux formes ?**
-   - Au-delà de la lueur, explorez des propriétés comme l'ombre et la réflexion sous la `Shape` classe.
-3. **Aspose.Cells peut-il gérer efficacement les fichiers Excel volumineux ?**
-   - Oui, avec des pratiques de gestion de la mémoire appropriées, il gère efficacement les fichiers volumineux.
-4. **Que faire si je rencontre des erreurs lors de l’enregistrement d’un classeur ?**
-   - Assurez-vous que les chemins d’accès aux fichiers sont corrects et que vous disposez des autorisations d’écriture sur le répertoire spécifié.
-5. **Existe-t-il un moyen d’appliquer des effets de manière conditionnelle ?**
-   - Vous pouvez utiliser la logique C# pour appliquer des conditions avant de modifier les propriétés de forme, améliorant ainsi la personnalisation.
+
+**Qu'est-ce qu'Aspose.Cells ?**  
+Une puissante bibliothèque .NET permettant de travailler avec des fichiers Excel par programmation, offrant des fonctionnalités au-delà de celles disponibles dans Excel lui-même.
+
+**Comment puis-je appliquer différents effets visuels aux formes ?**  
+Au-delà de la lueur, explorez des propriétés comme l'ombre et la réflexion sous la `Shape` classe.
+
+**Aspose.Cells peut-il gérer efficacement les fichiers Excel volumineux ?**  
+Oui, avec des pratiques de gestion de la mémoire appropriées, il gère efficacement les fichiers volumineux.
+
+**Que faire si je rencontre des erreurs lors de l’enregistrement d’un classeur ?**  
+Assurez-vous que les chemins d’accès aux fichiers sont corrects et que vous disposez des autorisations d’écriture sur le répertoire spécifié.
+
+**Existe-t-il un moyen d’appliquer des effets de manière conditionnelle ?**  
+Vous pouvez utiliser la logique C# pour appliquer des conditions avant de modifier les propriétés de forme, améliorant ainsi la personnalisation.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/cells/net/)

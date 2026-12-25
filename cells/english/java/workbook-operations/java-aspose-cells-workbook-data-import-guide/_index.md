@@ -172,16 +172,21 @@ By following this guide, you now have the tools to effectively import and manage
 Explore further by experimenting with different data structures or integrating Aspose.Cells into larger projects for enhanced functionality.
 
 ## FAQ Section
-1. **What is Aspose.Cells?**  
-   A powerful library for managing Excel files programmatically, ideal for Java developers.
-2. **How do I handle large datasets efficiently?**  
-   Use memory management best practices and leverage Aspose.Cells' efficient data handling features.
-3. **Can I import data without shifting the first row down?**  
-   Yes, configure `ImportTableOptions` with `setShiftFirstRowDown(false)` to prevent row shifts during import.
-4. **Is there a cost associated with using Aspose.Cells?**  
-   While there is a commercial aspect, you can start with a free trial to evaluate its capabilities.
-5. **Where can I find more resources on Aspose.Cells for Java?**  
-   Visit the official [Aspose documentation](https://reference.aspose.com/cells/java/) and community forums for support and examples.
+
+**What is Aspose.Cells?**  
+A powerful library for managing Excel files programmatically, ideal for Java developers.
+
+**How do I handle large datasets efficiently?**  
+Use memory management best practices and leverage Aspose.Cells' efficient data handling features.
+
+**Can I import data without shifting the first row down?**  
+Yes, configure `ImportTableOptions` with `setShiftFirstRowDown(false)` to prevent row shifts during import.
+
+**Is there a cost associated with using Aspose.Cells?**  
+While there is a commercial aspect, you can start with a free trial to evaluate its capabilities.
+
+**Where can I find more resources on Aspose.Cells for Java?**  
+Visit the official [Aspose documentation](https://reference.aspose.com/cells/java/) and community forums for support and examples.
 
 ## Resources
 - **Documentation:** [Aspose.Cells Reference](https://reference.aspose.com/cells/java/)

@@ -109,16 +109,21 @@ Ora hai imparato a gestire e visualizzare il posizionamento assoluto delle forme
 Pronti a mettere a frutto le vostre competenze? Implementate queste soluzioni nel vostro prossimo progetto e scoprite la differenza!
 
 ## Sezione FAQ
-1. **Che cos'è Aspose.Cells per .NET?**
-   - Una libreria completa per la gestione dei file Excel nelle applicazioni .NET, che offre una vasta gamma di funzionalità, tra cui il posizionamento delle forme.
-2. **Posso usare Aspose.Cells con .NET Core?**
-   - Sì, Aspose.Cells supporta sia i progetti .NET Framework che .NET Core.
-3. **Come posso regolare la posizione di più forme contemporaneamente?**
-   - Utilizzare cicli per scorrere una raccolta di forme all'interno di un foglio di lavoro per l'elaborazione in batch.
-4. **Quali sono alcuni utilizzi comuni del posizionamento delle forme nei file Excel?**
-   - Progettazione di modelli, personalizzazione di report e miglioramento delle visualizzazioni dei dati.
-5. **C'è supporto disponibile se riscontro problemi?**
-   - Sì, Aspose offre una documentazione dettagliata e un forum utente attivo per la risoluzione dei problemi e per suggerimenti.
+
+**Che cos'è Aspose.Cells per .NET?**  
+Una libreria completa per la gestione dei file Excel nelle applicazioni .NET, che offre una vasta gamma di funzionalità, tra cui il posizionamento delle forme.
+
+**Posso usare Aspose.Cells con .NET Core?**  
+Sì, Aspose.Cells supporta sia i progetti .NET Framework che .NET Core.
+
+**Come posso regolare la posizione di più forme contemporaneamente?**  
+Utilizzare cicli per scorrere una raccolta di forme all'interno di un foglio di lavoro per l'elaborazione in batch.
+
+**Quali sono alcuni utilizzi comuni del posizionamento delle forme nei file Excel?**  
+Progettazione di modelli, personalizzazione di report e miglioramento delle visualizzazioni dei dati.
+
+**C'è supporto disponibile se riscontro problemi?**  
+Sì, Aspose offre una documentazione dettagliata e un forum utente attivo per la risoluzione dei problemi e per suggerimenti.
 
 ## Risorse
 - [Documentazione](https://reference.aspose.com/cells/net/)

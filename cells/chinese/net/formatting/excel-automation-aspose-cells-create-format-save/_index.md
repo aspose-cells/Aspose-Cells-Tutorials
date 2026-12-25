@@ -172,20 +172,20 @@ workbook.Save(outputDir + "output_out.xlsx");
 
 ## 常见问题解答部分
 
-1. **如何获得 Aspose.Cells 的临时许可证？**
-   访问 [临时执照页面](https://purchase.aspose.com/temporary-license/) 申请。
+**如何获得 Aspose.Cells 的临时许可证？**  
+访问 [临时执照页面](https://purchase.aspose.com/temporary-license/) 申请。
 
-2. **我可以将 Aspose.Cells 与 .NET Core 或 .NET 5/6 一起使用吗？**
-   是的，Aspose.Cells 支持 .NET 标准，使其与 .NET Core 和较新版本兼容。
+**我可以将 Aspose.Cells 与 .NET Core 或 .NET 5/6 一起使用吗？**  
+是的，Aspose.Cells 支持 .NET 标准，使其与 .NET Core 和较新版本兼容。
 
-3. **条件格式中的双色和三色标度有什么区别？**
-   双色标度使用两种颜色之间的渐变，而三色标度包括中间颜色来表示中值。
+**条件格式中的双色和三色标度有什么区别？**  
+双色标度使用两种颜色之间的渐变，而三色标度包括中间颜色来表示中值。
 
-4. **如何解决工作簿保存过程中的错误？**
-   确保文件路径正确，检查输出目录的写入权限，并验证您的 Aspose.Cells 许可证是否有效。
+**如何解决工作簿保存过程中的错误？**  
+确保文件路径正确，检查输出目录的写入权限，并验证您的 Aspose.Cells 许可证是否有效。
 
-5. **如果我遇到 Aspose.Cells 的问题，我可以在哪里找到社区支持？**
-   这 [Aspose 论坛](https://forum.aspose.com/c/cells/9) 是来自开发人员和 Aspose 团队的故障排除和提示的重要资源。
+**如果我遇到 Aspose.Cells 的问题，我可以在哪里找到社区支持？**  
+这 [Aspose 论坛](https://forum.aspose.com/c/cells/9) 是来自开发人员和 Aspose 团队的故障排除和提示的重要资源。
 
 ## 资源
 - **文档**：综合指南和 API 参考 [Aspose 文档](https://reference.aspose.com/cells/net/)

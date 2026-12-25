@@ -139,16 +139,20 @@ workbook.Save("outputIntersectionOfRanges.xlsx");
 
 ## 常見問題部分
 
-1. **什麼是 Aspose.Cells？**
-   - 用於在 .NET 環境中以程式設計方式管理 Excel 檔案的程式庫。
-2. **如何安裝 Aspose.Cells？**
-   - 依照示範使用 NuGet 套件管理器或 .NET CLI。
-3. **此方法可以處理大型 Excel 表嗎？**
-   - 是的，透過適當的記憶體管理和高效的範圍處理。
-4. **有哪些樣式選項可供選擇？**
-   - 使用各種屬性進行自訂，例如 `ForegroundColor`， `PatternType`， ETC。
-5. **Aspose.Cells 可以免費使用嗎？**
-   - 有試用版可用；為了延長使用時間，需要購買許可證。
+**什麼是 Aspose.Cells？**  
+用於在 .NET 環境中以程式設計方式管理 Excel 檔案的程式庫。
+
+**如何安裝 Aspose.Cells？**  
+依照示範使用 NuGet 套件管理器或 .NET CLI。
+
+**此方法可以處理大型 Excel 表嗎？**  
+是的，透過適當的記憶體管理和高效的範圍處理。
+
+**有哪些樣式選項可供選擇？**  
+使用各種屬性進行自訂，例如 `ForegroundColor`， `PatternType`， ETC。
+
+**Aspose.Cells 可以免費使用嗎？**  
+有試用版可用；為了延長使用時間，需要購買許可證。
 
 ## 資源
 - [Aspose.Cells文檔](https://reference.aspose.com/cells/net/)

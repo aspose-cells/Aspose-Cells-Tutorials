@@ -166,20 +166,20 @@ Bu eğitimde, .NET'te hem ODF 1.2 hem de 1.1 spesifikasyonlarıyla Aspose.Cells 
 
 ## SSS Bölümü
 
-1. **ODS Nedir?**
-   - ODS (OpenDocument Spreadsheet), özellikle LibreOffice ve OpenOffice tabanlı elektronik tablo uygulamaları tarafından kullanılan açık bir XML dosya biçimidir.
+**ODS Nedir?**  
+ODS (OpenDocument Spreadsheet), özellikle LibreOffice ve OpenOffice tabanlı elektronik tablo uygulamaları tarafından kullanılan açık bir XML dosya biçimidir.
 
-2. **Aspose.Cells for .NET'i nasıl kurarım?**
-   - Bu eğitimde gösterildiği gibi NuGet Paket Yöneticisini veya .NET CLI'yi kullanın.
+**Aspose.Cells for .NET'i nasıl kurarım?**  
+Bu eğitimde gösterildiği gibi NuGet Paket Yöneticisini veya .NET CLI'yi kullanın.
 
-3. **ODF özellikleri nelerdir?**
-   - ODF (OpenDocument Format), elektronik tablolar, metin belgeleri ve sunumlar dahil olmak üzere belge dosyaları için bir standarttır.
+**ODF özellikleri nelerdir?**  
+ODF (OpenDocument Format), elektronik tablolar, metin belgeleri ve sunumlar dahil olmak üzere belge dosyaları için bir standarttır.
 
-4. **Aspose.Cells'i diğer elektronik tablo formatlarıyla birlikte kullanabilir miyim?**
-   - Evet, Aspose.Cells XLSX, CSV, PDF gibi birden fazla formatı destekler.
+**Aspose.Cells'i diğer elektronik tablo formatlarıyla birlikte kullanabilir miyim?**  
+Evet, Aspose.Cells XLSX, CSV, PDF gibi birden fazla formatı destekler.
 
-5. **ODS dosyam doğru şekilde kaydedilmezse ne olur?**
-   - Dizin yollarınızın doğru olduğundan ve gerekli yazma izinlerine sahip olduğunuzdan emin olun. Kodunuzda herhangi bir istisna olup olmadığını kontrol edin.
+**ODS dosyam doğru şekilde kaydedilmezse ne olur?**  
+Dizin yollarınızın doğru olduğundan ve gerekli yazma izinlerine sahip olduğunuzdan emin olun. Kodunuzda herhangi bir istisna olup olmadığını kontrol edin.
 
 ## Kaynaklar
 

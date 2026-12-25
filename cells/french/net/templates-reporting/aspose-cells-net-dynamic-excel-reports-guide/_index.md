@@ -155,20 +155,21 @@ Découvrez des fonctionnalités supplémentaires telles que les règles de mise 
 Essayez de mettre en œuvre ces étapes pour améliorer vos capacités de création de rapports Excel dès aujourd’hui !
 
 ## Section FAQ
-1. **Comment installer Aspose.Cells pour .NET ?**
-   - Installer via le gestionnaire de packages NuGet en utilisant `dotnet add package Aspose.Cells`.
 
-2. **Puis-je utiliser Aspose.Cells sans licence ?**
-   - Oui, vous pouvez commencer avec un essai gratuit, mais il existe des limitations de fonctionnalités.
+**Comment installer Aspose.Cells pour .NET ?**  
+Installer via le gestionnaire de packages NuGet en utilisant `dotnet add package Aspose.Cells`.
 
-3. **Quels types d’icônes puis-je ajouter aux cellules ?**
-   - Feux de circulation, flèches, étoiles, symboles et drapeaux utilisant `ConditionalFormattingIcon`.
+**Puis-je utiliser Aspose.Cells sans licence ?**  
+Oui, vous pouvez commencer avec un essai gratuit, mais il existe des limitations de fonctionnalités.
 
-4. **Comment gérer de grands ensembles de données dans Aspose.Cells ?**
-   - Utilisez des pratiques efficaces de gestion de la mémoire et optimisez votre classeur.
+**Quels types d’icônes puis-je ajouter aux cellules ?**  
+Feux de circulation, flèches, étoiles, symboles et drapeaux utilisant `ConditionalFormattingIcon`.
 
-5. **Est-il possible d'intégrer Aspose.Cells avec d'autres systèmes ?**
-   - Oui, Aspose.Cells peut être intégré à diverses plates-formes pour un traitement amélioré des données.
+**Comment gérer de grands ensembles de données dans Aspose.Cells ?**  
+Utilisez des pratiques efficaces de gestion de la mémoire et optimisez votre classeur.
+
+**Est-il possible d'intégrer Aspose.Cells avec d'autres systèmes ?**  
+Oui, Aspose.Cells peut être intégré à diverses plates-formes pour un traitement amélioré des données.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/cells/net/)

@@ -159,16 +159,21 @@ Sẵn sàng thực hiện bước tiếp theo? Hãy thử triển khai các gi�
 ## Phần Câu hỏi thường gặp
 
 ### Những câu hỏi thường gặp:
-1. **Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả bằng Aspose.Cells?**
-   - Sử dụng kỹ thuật xử lý hàng loạt và quản lý bộ nhớ để tối ưu hóa hiệu suất.
-2. **Tôi có thể làm mới bảng truy vấn theo chương trình không?**
-   - Có, bạn có thể sử dụng `QueryTable.refresh()` phương pháp cập nhật dữ liệu khi cần thiết.
-3. **Sự khác biệt giữa giấy phép tạm thời và giấy phép mua là gì?**
-   - Giấy phép tạm thời loại bỏ những hạn chế đánh giá cho mục đích thử nghiệm, trong khi giấy phép đã mua cung cấp quyền truy cập đầy đủ mà không có hạn chế.
-4. **Aspose.Cells Java có tương thích với mọi phiên bản tệp Excel không?**
-   - Có, nó hỗ trợ nhiều định dạng tệp Excel khác nhau bao gồm XLS, XLSX, v.v.
-5. **Làm thế nào để giải quyết các sự cố thường gặp khi tải bảng tính?**
-   - Đảm bảo đường dẫn tệp chính xác, kiểm tra xem tệp có bị hỏng không hoặc cập nhật lên phiên bản Aspose.Cells mới nhất để sửa lỗi.
+
+**Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả bằng Aspose.Cells?**  
+Sử dụng kỹ thuật xử lý hàng loạt và quản lý bộ nhớ để tối ưu hóa hiệu suất.
+
+**Tôi có thể làm mới bảng truy vấn theo chương trình không?**  
+Có, bạn có thể sử dụng `QueryTable.refresh()` phương pháp cập nhật dữ liệu khi cần thiết.
+
+**Sự khác biệt giữa giấy phép tạm thời và giấy phép mua là gì?**  
+Giấy phép tạm thời loại bỏ những hạn chế đánh giá cho mục đích thử nghiệm, trong khi giấy phép đã mua cung cấp quyền truy cập đầy đủ mà không có hạn chế.
+
+**Aspose.Cells Java có tương thích với mọi phiên bản tệp Excel không?**  
+Có, nó hỗ trợ nhiều định dạng tệp Excel khác nhau bao gồm XLS, XLSX, v.v.
+
+**Làm thế nào để giải quyết các sự cố thường gặp khi tải bảng tính?**  
+Đảm bảo đường dẫn tệp chính xác, kiểm tra xem tệp có bị hỏng không hoặc cập nhật lên phiên bản Aspose.Cells mới nhất để sửa lỗi.
 
 ## Tài nguyên
 - [Tài liệu Java Aspose.Cells](https://reference.aspose.com/cells/java/)

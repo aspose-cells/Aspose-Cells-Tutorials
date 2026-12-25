@@ -141,16 +141,21 @@ Chúng tôi đã đề cập đến cách triển khai bản xem trước khi in
 Sẵn sàng tiến xa hơn nữa? Hãy thử triển khai các giải pháp này vào dự án của bạn ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Cells dành cho .NET là gì?**
-   - Một thư viện toàn diện cho phép các nhà phát triển quản lý các tệp Excel theo chương trình trong các ứng dụng .NET.
-2. **Tôi có thể sử dụng Aspose.Cells mà không cần mua nếu nhu cầu của tôi bị hạn chế không?**
-   - Có, bạn có thể bắt đầu với phiên bản dùng thử miễn phí và đánh giá các tính năng của nó trước khi mua giấy phép đầy đủ.
-3. **Có thể tùy chỉnh tùy chọn in trong Aspose.Cells không?**
-   - Chắc chắn rồi! Bạn có thể điều chỉnh nhiều cài đặt khác nhau bằng cách sử dụng `ImageOrPrintOptions` lớp học phù hợp với yêu cầu cụ thể của bạn.
-4. **Làm thế nào để xử lý các tệp Excel lớn bằng Aspose.Cells?**
-   - Sử dụng các biện pháp quản lý bộ nhớ hiệu quả và cân nhắc chia nhỏ các tệp lớn thành các phân đoạn nhỏ hơn nếu cần.
-5. **Có hạn chế nào khi tạo bản xem trước khi in không?**
-   - Mặc dù Aspose.Cells rất mạnh mẽ, hãy đảm bảo bạn tuân thủ các điều khoản cấp phép cho mục đích thương mại để mở khóa đầy đủ các tính năng.
+
+**Aspose.Cells dành cho .NET là gì?**  
+Một thư viện toàn diện cho phép các nhà phát triển quản lý các tệp Excel theo chương trình trong các ứng dụng .NET.
+
+**Tôi có thể sử dụng Aspose.Cells mà không cần mua nếu nhu cầu của tôi bị hạn chế không?**  
+Có, bạn có thể bắt đầu với phiên bản dùng thử miễn phí và đánh giá các tính năng của nó trước khi mua giấy phép đầy đủ.
+
+**Có thể tùy chỉnh tùy chọn in trong Aspose.Cells không?**  
+Chắc chắn rồi! Bạn có thể điều chỉnh nhiều cài đặt khác nhau bằng cách sử dụng `ImageOrPrintOptions` lớp học phù hợp với yêu cầu cụ thể của bạn.
+
+**Làm thế nào để xử lý các tệp Excel lớn bằng Aspose.Cells?**  
+Sử dụng các biện pháp quản lý bộ nhớ hiệu quả và cân nhắc chia nhỏ các tệp lớn thành các phân đoạn nhỏ hơn nếu cần.
+
+**Có hạn chế nào khi tạo bản xem trước khi in không?**  
+Mặc dù Aspose.Cells rất mạnh mẽ, hãy đảm bảo bạn tuân thủ các điều khoản cấp phép cho mục đích thương mại để mở khóa đầy đủ các tính năng.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/cells/net/)

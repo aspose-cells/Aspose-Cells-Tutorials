@@ -134,16 +134,20 @@ Sonraki adımlar arasında Aspose.Cells'in diğer özelliklerini keşfetmek veya
 
 ## SSS Bölümü
 
-1. **Lisans olmadan Aspose.Cells'i kullanabilir miyim?** 
-   Evet, ancak ücretsiz denemenin sınırlamaları var. Tam işlevsellik için geçici bir lisans almayı düşünün.
-2. **Büyük Excel dosyalarını nasıl idare edebilirim?**
-   Sayfaları tek tek işleyerek ve bellek kullanımını dikkatli bir şekilde yöneterek performansı optimize edin.
-3. **Ya PDF çıktım hala sayfa başına çok sayfalıysa?**
-   Bunu iki kez kontrol edin `OnePagePerSheet` senin içinde `PdfSaveOptions` true olarak ayarlanmıştır.
-4. **Aspose.Cells'i diğer sistemlerle entegre edebilir miyim?**
-   Evet, API'si çeşitli uygulamalara ve iş akışlarına kusursuz entegrasyona olanak tanır.
-5. **Aspose.Cells için sistem gereksinimleri nelerdir?**
-   Uyumlu bir .NET ortamınız olduğundan emin olun. Ayrıntılar için bkz. [Aspose Belgeleri](https://reference.aspose.com/cells/net/).
+**Lisans olmadan Aspose.Cells'i kullanabilir miyim?**  
+Evet, ancak ücretsiz denemenin sınırlamaları var. Tam işlevsellik için geçici bir lisans almayı düşünün.
+
+**Büyük Excel dosyalarını nasıl idare edebilirim?**  
+Sayfaları tek tek işleyerek ve bellek kullanımını dikkatli bir şekilde yöneterek performansı optimize edin.
+
+**Ya PDF çıktım hala sayfa başına çok sayfalıysa?**  
+Bunu iki kez kontrol edin `OnePagePerSheet` senin içinde `PdfSaveOptions` true olarak ayarlanmıştır.
+
+**Aspose.Cells'i diğer sistemlerle entegre edebilir miyim?**  
+Evet, API'si çeşitli uygulamalara ve iş akışlarına kusursuz entegrasyona olanak tanır.
+
+**Aspose.Cells için sistem gereksinimleri nelerdir?**  
+Uyumlu bir .NET ortamınız olduğundan emin olun. Ayrıntılar için bkz. [Aspose Belgeleri](https://reference.aspose.com/cells/net/).
 
 ## Kaynaklar
 

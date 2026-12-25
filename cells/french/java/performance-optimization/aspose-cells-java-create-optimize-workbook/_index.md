@@ -149,16 +149,20 @@ Prêt à mettre en œuvre ces stratégies dans vos projets ? Commencez dès auj
 
 ## Section FAQ
 
-1. **À quoi sert Aspose.Cells pour Java ?**
-   - C'est une bibliothèque puissante pour gérer les fichiers Excel par programmation, parfaite pour automatiser les tâches et s'intégrer à d'autres applications.
-2. **Comment gérer la mémoire lors de l'utilisation d'Aspose.Cells ?**
-   - Appelez toujours le `dispose()` méthode après avoir terminé les opérations du classeur pour libérer des ressources.
-3. **Puis-je utiliser Aspose.Cells sans acheter de licence ?**
-   - Oui, vous pouvez commencer avec un [essai gratuit](https://releases.aspose.com/cells/java/) à des fins d'évaluation.
-4. **Quels sont les problèmes courants lors de l’utilisation d’Aspose.Cells ?**
-   - Les défis courants incluent la gestion de la mémoire et les fuites de ressources, qui peuvent être atténuées par une élimination appropriée des instances de classeur.
-5. **Comment intégrer Aspose.Cells avec d’autres applications Java ?**
-   - Utilisez Maven ou Gradle pour ajouter des dépendances et suivez les étapes d’initialisation décrites dans ce guide.
+**À quoi sert Aspose.Cells pour Java ?**  
+C'est une bibliothèque puissante pour gérer les fichiers Excel par programmation, parfaite pour automatiser les tâches et s'intégrer à d'autres applications.
+
+**Comment gérer la mémoire lors de l'utilisation d'Aspose.Cells ?**  
+Appelez toujours le `dispose()` méthode après avoir terminé les opérations du classeur pour libérer des ressources.
+
+**Puis-je utiliser Aspose.Cells sans acheter de licence ?**  
+Oui, vous pouvez commencer avec un [essai gratuit](https://releases.aspose.com/cells/java/) à des fins d'évaluation.
+
+**Quels sont les problèmes courants lors de l’utilisation d’Aspose.Cells ?**  
+Les défis courants incluent la gestion de la mémoire et les fuites de ressources, qui peuvent être atténuées par une élimination appropriée des instances de classeur.
+
+**Comment intégrer Aspose.Cells avec d’autres applications Java ?**  
+Utilisez Maven ou Gradle pour ajouter des dépendances et suivez les étapes d’initialisation décrites dans ce guide.
 
 ## Ressources
 

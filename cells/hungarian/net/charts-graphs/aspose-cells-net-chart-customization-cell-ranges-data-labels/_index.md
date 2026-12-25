@@ -132,20 +132,20 @@ Próbáld ki ezeket a technikákat, és nézd meg, hogyan javíthatják Excel-al
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells .NET-hez?**
-   - Egy hatékony könyvtár Excel-fájlok programozott kezeléséhez és manipulálásához, amely különféle funkciókat támogat, beleértve a diagramok testreszabását is.
+**Mi az Aspose.Cells .NET-hez?**  
+Egy hatékony könyvtár Excel-fájlok programozott kezeléséhez és manipulálásához, amely különféle funkciókat támogat, beleértve a diagramok testreszabását is.
 
-2. **Hogyan állíthatok be ideiglenes licencet az Aspose.Cells-hez?**
-   - Ideiglenes engedélyt igényelhet a következő címen: [Aspose weboldal](https://purchase.aspose.com/temporary-license/).
+**Hogyan állíthatok be ideiglenes licencet az Aspose.Cells-hez?**  
+Ideiglenes engedélyt igényelhet a következő címen: [Aspose weboldal](https://purchase.aspose.com/temporary-license/).
 
-3. **Használhatom az Aspose.Cells-t diagramok létrehozására a nulláról?**
-   - Igen, programozottan hozhat létre és manipulálhat Excel-diagramokat az Aspose.Cells segítségével.
+**Használhatom az Aspose.Cells-t diagramok létrehozására a nulláról?**  
+Igen, programozottan hozhat létre és manipulálhat Excel-diagramokat az Aspose.Cells segítségével.
 
-4. **Milyen gyakori teljesítményproblémák vannak az Aspose.Cells használatával?**
-   - A nagy fájlkezelés és a memóriahasználat befolyásolhatja a teljesítményt; a hatékonyság érdekében ajánlott optimalizálni a kódot.
+**Milyen gyakori teljesítményproblémák vannak az Aspose.Cells használatával?**  
+A nagy fájlkezelés és a memóriahasználat befolyásolhatja a teljesítményt; a hatékonyság érdekében ajánlott optimalizálni a kódot.
 
-5. **Hogyan oldhatom meg az adatfeliratok megjelenítésével kapcsolatos problémákat a diagramomban?**
-   - Győződjön meg arról, hogy a megadott cellatartomány helyes, ellenőrizze, hogy `ShowCellRange` értéke igaz, és ellenőrizze a használt munkalap nevét. `LinkedSource`.
+**Hogyan oldhatom meg az adatfeliratok megjelenítésével kapcsolatos problémákat a diagramomban?**  
+Győződjön meg arról, hogy a megadott cellatartomány helyes, ellenőrizze, hogy `ShowCellRange` értéke igaz, és ellenőrizze a használt munkalap nevét. `LinkedSource`.
 
 ## Erőforrás
 

@@ -129,16 +129,21 @@ Dzięki temu przewodnikowi nauczyłeś się, jak tworzyć i zarządzać skoroszy
 **Następne kroki:** Eksperymentuj z różnymi funkcjami Aspose.Cells, aby jeszcze bardziej udoskonalić swoje aplikacje.
 
 ## Sekcja FAQ (H2)
-1. **Jak rozwiązywać problemy z zapisywaniem skoroszytu?**
-   - Sprawdź, czy katalog wyjściowy istnieje i ma uprawnienia do zapisu.
-2. **Czy mogę używać zakresów nazwanych w wielu arkuszach?**
-   - Tak, zdefiniuj zakres za pomocą nazw arkuszy w `setRefersTo` metoda.
-3. **Jaki jest najlepszy sposób obsługi dużych plików Excela za pomocą Aspose.Cells?**
-   - Aby zminimalizować wykorzystanie pamięci, korzystaj z interfejsów API przesyłania strumieniowego lub przetwarzaj dane w blokach.
-4. **Czy istnieje limit liczby zakresów nazwanych, które mogę utworzyć?**
-   - Choć nie ma sztywnych ograniczeń, zaleca się efektywne zarządzanie nimi ze względu na wydajność.
-5. **Jak zaktualizować istniejący skoroszyt za pomocą Aspose.Cells?**
-   - Załaduj skoroszyt do `Workbook` obiekt i zastosuj zmiany przed zapisaniem.
+
+**Jak rozwiązywać problemy z zapisywaniem skoroszytu?**  
+Sprawdź, czy katalog wyjściowy istnieje i ma uprawnienia do zapisu.
+
+**Czy mogę używać zakresów nazwanych w wielu arkuszach?**  
+Tak, zdefiniuj zakres za pomocą nazw arkuszy w `setRefersTo` metoda.
+
+**Jaki jest najlepszy sposób obsługi dużych plików Excela za pomocą Aspose.Cells?**  
+Aby zminimalizować wykorzystanie pamięci, korzystaj z interfejsów API przesyłania strumieniowego lub przetwarzaj dane w blokach.
+
+**Czy istnieje limit liczby zakresów nazwanych, które mogę utworzyć?**  
+Choć nie ma sztywnych ograniczeń, zaleca się efektywne zarządzanie nimi ze względu na wydajność.
+
+**Jak zaktualizować istniejący skoroszyt za pomocą Aspose.Cells?**  
+Załaduj skoroszyt do `Workbook` obiekt i zastosuj zmiany przed zapisaniem.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/java/)

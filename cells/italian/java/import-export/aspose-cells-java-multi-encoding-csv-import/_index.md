@@ -123,16 +123,21 @@ Abbiamo esplorato come Aspose.Cells Java semplifichi la gestione di file CSV mul
 Prova a implementare questa soluzione oggi stesso e semplifica i tuoi processi di importazione dati!
 
 ## Sezione FAQ
-1. **Cosa succede se il mio file CSV non si carica correttamente?**
-   - Garantire `setMultiEncoded(true)` viene utilizzato se il file contiene più codifiche.
-2. **Posso gestire formati di file diversi con Aspose.Cells?**
-   - Sì, Aspose.Cells supporta vari formati, tra cui XLSX, CSV e altri.
-3. **C'è qualche differenza di prestazioni tra l'utilizzo di TxtLoadOptions per file a codifica singola e multi-codifica?**
-   - Le opzioni multi-codifica possono aumentare leggermente i tempi di elaborazione a causa del rilevamento aggiuntivo della codifica, ma sono necessarie per la corretta interpretazione dei dati.
-4. **Posso usare Aspose.Cells senza licenza?**
-   - È disponibile una prova gratuita ed è anche possibile richiedere una licenza temporanea.
-5. **Dove posso trovare altri esempi di utilizzo di Aspose.Cells con Java?**
-   - Visita il [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/java/) ed esplorare vari esempi di codice.
+
+**Cosa succede se il mio file CSV non si carica correttamente?**  
+Garantire `setMultiEncoded(true)` viene utilizzato se il file contiene più codifiche.
+
+**Posso gestire formati di file diversi con Aspose.Cells?**  
+Sì, Aspose.Cells supporta vari formati, tra cui XLSX, CSV e altri.
+
+**C'è qualche differenza di prestazioni tra l'utilizzo di TxtLoadOptions per file a codifica singola e multi-codifica?**  
+Le opzioni multi-codifica possono aumentare leggermente i tempi di elaborazione a causa del rilevamento aggiuntivo della codifica, ma sono necessarie per la corretta interpretazione dei dati.
+
+**Posso usare Aspose.Cells senza licenza?**  
+È disponibile una prova gratuita ed è anche possibile richiedere una licenza temporanea.
+
+**Dove posso trovare altri esempi di utilizzo di Aspose.Cells con Java?**  
+Visita il [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/java/) ed esplorare vari esempi di codice.
 
 ## Risorse
 - **Documentazione**: [Riferimento API Java di Aspose.Cells](https://reference.aspose.com/cells/java/)

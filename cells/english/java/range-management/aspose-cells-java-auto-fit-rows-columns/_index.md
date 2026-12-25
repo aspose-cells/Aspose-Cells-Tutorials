@@ -146,16 +146,20 @@ Ready to enhance your workbook manipulation skills? Experiment with other Aspose
 
 ## FAQ Section
 
-1. **How do I install Aspose.Cells for Java in my project?**
-   - Use Maven or Gradle dependencies as shown earlier.
-2. **Can I auto-fit multiple rows/columns at once?**
-   - Yes, loop through the row and column indices to apply `autoFitRow` and `autoFitColumn`.
-3. **What if I encounter an error while saving a workbook?**
-   - Ensure you have write permissions for the output directory.
-4. **Is Aspose.Cells Java free to use?**
-   - A trial version is available; purchase or obtain a temporary license for full access.
-5. **How does Aspose.Cells handle large Excel files efficiently?**
-   - It provides optimized methods and memory management techniques.
+**How do I install Aspose.Cells for Java in my project?**  
+Use Maven or Gradle dependencies as shown earlier.
+
+**Can I auto-fit multiple rows/columns at once?**  
+Yes, loop through the row and column indices to apply `autoFitRow` and `autoFitColumn`.
+
+**What if I encounter an error while saving a workbook?**  
+Ensure you have write permissions for the output directory.
+
+**Is Aspose.Cells Java free to use?**  
+A trial version is available; purchase or obtain a temporary license for full access.
+
+**How does Aspose.Cells handle large Excel files efficiently?**  
+It provides optimized methods and memory management techniques.
 
 ## Resources
 

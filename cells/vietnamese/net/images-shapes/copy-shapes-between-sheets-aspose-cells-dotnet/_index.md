@@ -116,20 +116,20 @@ Bạn đã sẵn sàng áp dụng những gì đã học chưa? Hãy thử áp d
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để cài đặt Aspose.Cells cho .NET nếu tôi không sử dụng .NET CLI?** 
-   Bạn có thể sử dụng Package Manager Console trong Visual Studio: `PM> NuGet\Install-Package Aspose.Cells`.
+**Làm thế nào để cài đặt Aspose.Cells cho .NET nếu tôi không sử dụng .NET CLI?**  
+Bạn có thể sử dụng Package Manager Console trong Visual Studio: `PM> NuGet\Install-Package Aspose.Cells`.
 
-2. **Tôi có thể sao chép các loại hình dạng khác ngoài hộp văn bản và hình bầu dục không?**
-   Chắc chắn rồi! Khám phá các chỉ số khác nhau trong bộ sưu tập hình dạng để tìm và sao chép nhiều loại hình dạng khác nhau.
+**Tôi có thể sao chép các loại hình dạng khác ngoài hộp văn bản và hình bầu dục không?**  
+Chắc chắn rồi! Khám phá các chỉ số khác nhau trong bộ sưu tập hình dạng để tìm và sao chép nhiều loại hình dạng khác nhau.
 
-3. **Nếu tên bảng tính của tôi khác "Sheet1" và "Result" thì sao?**
-   Thay thế các chuỗi này bằng tên trang tính thực tế của bạn trong mã.
+**Nếu tên bảng tính của tôi khác "Sheet1" và "Result" thì sao?**  
+Thay thế các chuỗi này bằng tên trang tính thực tế của bạn trong mã.
 
-4. **Tôi có thể nhận được trợ giúp như thế nào nếu gặp vấn đề?**
-   Ghé thăm [Diễn đàn Aspose.Cells](https://forum.aspose.com/c/cells/9) để được hỗ trợ.
+**Tôi có thể nhận được trợ giúp như thế nào nếu gặp vấn đề?**  
+Ghé thăm [Diễn đàn Aspose.Cells](https://forum.aspose.com/c/cells/9) để được hỗ trợ.
 
-5. **Có giới hạn số lượng hình dạng tôi có thể sao chép cùng một lúc không?**
-   Nhìn chung, hiệu suất có thể giảm sút với các tệp rất lớn và nhiều thao tác; hãy cân nhắc việc tối ưu hóa khi cần thiết.
+**Có giới hạn số lượng hình dạng tôi có thể sao chép cùng một lúc không?**  
+Nhìn chung, hiệu suất có thể giảm sút với các tệp rất lớn và nhiều thao tác; hãy cân nhắc việc tối ưu hóa khi cần thiết.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/)

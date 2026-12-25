@@ -191,17 +191,17 @@ Je hebt succesvol geleerd hoe je draaitabellen maakt en opmaakt met Aspose.Cells
 
 ## FAQ-sectie (H2)
 
-1. **Hoe ga ik om met grote datasets met Aspose.Cells?**
-   - Overweeg bij grote datasets de verwerking in kleinere delen om de prestaties te optimaliseren.
+**Hoe ga ik om met grote datasets met Aspose.Cells?**  
+Overweeg bij grote datasets de verwerking in kleinere delen om de prestaties te optimaliseren.
 
-2. **Kan ik Aspose.Cells voor .NET op verschillende platforms gebruiken?**
-   - Ja, het ondersteunt .NET Framework- en .NET Core-toepassingen op verschillende besturingssystemen.
+**Kan ik Aspose.Cells voor .NET op verschillende platforms gebruiken?**  
+Ja, het ondersteunt .NET Framework- en .NET Core-toepassingen op verschillende besturingssystemen.
 
-3. **Wat zijn de licentieopties voor Aspose.Cells?**
-   - U kunt kiezen tussen een gratis proefversie, een tijdelijke licentie aanvragen ter evaluatie of een abonnement kopen voor langdurig gebruik.
+**Wat zijn de licentieopties voor Aspose.Cells?**  
+U kunt kiezen tussen een gratis proefversie, een tijdelijke licentie aanvragen ter evaluatie of een abonnement kopen voor langdurig gebruik.
 
-4. **Waar kan ik aanvullende informatie en ondersteuning vinden?**
-   - Ontdekken [Officiële documentatie van Aspose](https://docs.aspose.com/cells/net/) en word lid van het communityforum voor verdere hulp.
+**Waar kan ik aanvullende informatie en ondersteuning vinden?**  
+Ontdekken [Officiële documentatie van Aspose](https://docs.aspose.com/cells/net/) en word lid van het communityforum voor verdere hulp.
 
 ## Aanbevelingen voor trefwoorden
 - "Maak draaitabellen met Aspose.Cells"

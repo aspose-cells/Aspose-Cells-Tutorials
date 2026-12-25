@@ -171,7 +171,9 @@ Bu eğitim, Aspose.Cells .NET ile dinamik çalışma kitapları oluşturma konus
 **Harekete Geçme Çağrısı:** Bu çözümleri bir sonraki projenizde uygulamayı deneyin ve Excel dosyalarını program aracılığıyla yönetmenin kolaylığını deneyimleyin!
 
 ## SSS Bölümü
-1. **Aspose.Cells for .NET nedir?**
-   - Geliştiricilerin .NET ortamında Excel elektronik tablolarıyla çalışmasına olanak tanıyan, çalışma kitabı oluşturma, veri işleme ve formül hesaplamaları gibi özellikler sunan güçlü bir kütüphane.
-2. **Aspose.Cells for .NET'i nasıl kurarım?**
-   - Yukarıda verilen .NET CLI veya Paket Yöneticisi Konsolu komutlarını kullanın.
+
+**Aspose.Cells for .NET nedir?**  
+Geliştiricilerin .NET ortamında Excel elektronik tablolarıyla çalışmasına olanak tanıyan, çalışma kitabı oluşturma, veri işleme ve formül hesaplamaları gibi özellikler sunan güçlü bir kütüphane.
+
+**Aspose.Cells for .NET'i nasıl kurarım?**  
+Yukarıda verilen .NET CLI veya Paket Yöneticisi Konsolu komutlarını kullanın.

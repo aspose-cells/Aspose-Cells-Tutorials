@@ -127,16 +127,21 @@ Neste tutorial, você aprendeu a gerenciar diretórios e criar, manipular e salv
 **Próximos passos**: Experimente funcionalidades adicionais, como criação de gráficos ou tabelas dinâmicas, para aprimorar ainda mais suas soluções de automação do Excel.
 
 ## Seção de perguntas frequentes
-1. **Como lidar com grandes conjuntos de dados com o Aspose.Cells?**
-   - Use APIs de streaming e otimize o uso de memória carregando dados em blocos sempre que possível.
-2. **Posso personalizar extensivamente a formatação das células?**
-   - Sim, o Aspose.Cells oferece um conjunto abrangente de opções de estilo para personalizar suas planilhas do Excel.
-3. **É necessário ter o Microsoft Office instalado para o Aspose.Cells?**
-   - Não, o Aspose.Cells é independente e não requer que o Microsoft Office esteja instalado na máquina.
-4. **Como posso contribuir com feedback ou relatar bugs?**
-   - Visite o [Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9) para assistência e solicitações de recursos.
-5. **Quais são algumas armadilhas comuns ao salvar arquivos do Excel?**
-   - Certifique-se de que os caminhos dos arquivos sejam válidos e trate exceções relacionadas ao espaço em disco ou permissões durante a operação de salvamento.
+
+**Como lidar com grandes conjuntos de dados com o Aspose.Cells?**  
+Use APIs de streaming e otimize o uso de memória carregando dados em blocos sempre que possível.
+
+**Posso personalizar extensivamente a formatação das células?**  
+Sim, o Aspose.Cells oferece um conjunto abrangente de opções de estilo para personalizar suas planilhas do Excel.
+
+**É necessário ter o Microsoft Office instalado para o Aspose.Cells?**  
+Não, o Aspose.Cells é independente e não requer que o Microsoft Office esteja instalado na máquina.
+
+**Como posso contribuir com feedback ou relatar bugs?**  
+Visite o [Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9) para assistência e solicitações de recursos.
+
+**Quais são algumas armadilhas comuns ao salvar arquivos do Excel?**  
+Certifique-se de que os caminhos dos arquivos sejam válidos e trate exceções relacionadas ao espaço em disco ou permissões durante a operação de salvamento.
 
 ## Recursos
 - **Documentação**: [Documentação do Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

@@ -135,20 +135,20 @@ Anda telah mempelajari cara mengonversi bagan Excel menjadi SVG menggunakan Aspo
 
 ## GYIK szekció
 
-1. **Apa itu SVG?**
-   - SVG adalah singkatan dari Scalable Vector Graphics, sebuah format yang memastikan gambar berskala tanpa kehilangan kualitas.
+**Apa itu SVG?**  
+SVG adalah singkatan dari Scalable Vector Graphics, sebuah format yang memastikan gambar berskala tanpa kehilangan kualitas.
 
-2. **Több diagramot is konvertálhatok egyszerre?**
-   - Igen, ismételje meg a `Charts` kumpulkan dan terapkan logika konversi ke setiap bagan.
+**Több diagramot is konvertálhatok egyszerre?**  
+Igen, ismételje meg a `Charts` kumpulkan dan terapkan logika konversi ke setiap bagan.
 
-3. **Hogyan kezeljem a kivételeket az átalakítás során?**
-   - Gunakan blok try-catch di sekitar kode Anda untuk mengelola potensi kesalahan dengan baik.
+**Hogyan kezeljem a kivételeket az átalakítás során?**  
+Gunakan blok try-catch di sekitar kode Anda untuk mengelola potensi kesalahan dengan baik.
 
-4. **Ingyenes az Aspose.Cells kereskedelmi célú felhasználása?**
-   - Versi uji coba tersedia, tetapi lisensi harus dibeli untuk aplikasi komersial.
+**Ingyenes az Aspose.Cells kereskedelmi célú felhasználása?**  
+Versi uji coba tersedia, tetapi lisensi harus dibeli untuk aplikasi komersial.
 
-5. **Format apa lagi yang dapat saya gunakan untuk menyimpan grafik saya?**
-   - Aspose.Cells mendukung berbagai format gambar dan dokumen, termasuk PNG, JPEG, PDF, dll.
+**Format apa lagi yang dapat saya gunakan untuk menyimpan grafik saya?**  
+Aspose.Cells mendukung berbagai format gambar dan dokumen, termasuk PNG, JPEG, PDF, dll.
 
 ## Erőforrás
 

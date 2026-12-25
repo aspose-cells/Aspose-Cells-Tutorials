@@ -128,16 +128,21 @@ Ao longo deste tutorial, você aprendeu a abrir e modificar arquivos do Excel us
 Experimente implementar a solução hoje mesmo para ver como ela simplifica suas tarefas de gerenciamento de arquivos do Excel!
 
 ## Seção de perguntas frequentes
-1. **O que é Aspose.Cells para .NET?**
-   - É uma biblioteca poderosa que permite que desenvolvedores trabalhem com arquivos do Excel em aplicativos .NET sem problemas.
-2. **Posso usar o Aspose.Cells sem comprar uma licença?**
-   - Sim, você pode começar com um teste gratuito e avaliar seus recursos antes de tomar uma decisão de compra.
-3. **Como ocultar várias linhas ou colunas?**
-   - Use loops para iterar sobre os índices das linhas/colunas que você deseja ocultar.
-4. **Quais formatos de arquivo o Aspose.Cells suporta?**
-   - Ele suporta vários formatos do Excel, incluindo XLS, XLSX e mais.
-5. **Existe alguma documentação disponível para recursos avançados?**
-   - Sim, a documentação completa está disponível no site oficial: [Documentação do Aspose.Cells](https://reference.aspose.com/cells/net/).
+
+**O que é Aspose.Cells para .NET?**  
+É uma biblioteca poderosa que permite que desenvolvedores trabalhem com arquivos do Excel em aplicativos .NET sem problemas.
+
+**Posso usar o Aspose.Cells sem comprar uma licença?**  
+Sim, você pode começar com um teste gratuito e avaliar seus recursos antes de tomar uma decisão de compra.
+
+**Como ocultar várias linhas ou colunas?**  
+Use loops para iterar sobre os índices das linhas/colunas que você deseja ocultar.
+
+**Quais formatos de arquivo o Aspose.Cells suporta?**  
+Ele suporta vários formatos do Excel, incluindo XLS, XLSX e mais.
+
+**Existe alguma documentação disponível para recursos avançados?**  
+Sim, a documentação completa está disponível no site oficial: [Documentação do Aspose.Cells](https://reference.aspose.com/cells/net/).
 
 ## Recursos
 - **Documentação**: Saiba mais em [Documentação do Aspose.Cells](https://reference.aspose.com/cells/net/)

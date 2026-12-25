@@ -123,16 +123,21 @@ A lo largo de esta guía, hemos explorado cómo Aspose.Cells para .NET simplific
 **Próximos pasos:** Explore funciones adicionales como opciones de exportación de datos o manipulación de estilos para aprovechar aún más el poder de Aspose.Cells.
 
 ## Sección de preguntas frecuentes
-1. **¿Cuál es la diferencia entre una licencia temporal y una compra completa?**
-   - Una licencia temporal permite realizar pruebas extendidas con acceso completo a las funciones, mientras que una licencia comprada admite el uso de producción sin limitaciones de tiempo.
-2. **¿Puedo cargar varios libros de trabajo simultáneamente?**
-   - Sí, pero tenga cuidado con el uso de la memoria. Cada `Workbook` La instancia consume recursos.
-3. **¿Cómo puedo rastrear precedentes para un rango completo en lugar de una sola celda?**
-   - Utilice el `GetPrecedents()` método en cada celda dentro del rango deseado o iterar sobre las celdas programáticamente.
-4. **¿Qué pasa si mi libro de trabajo no se carga correctamente?**
-   - Asegúrese de que las rutas de archivo sean correctas y de tener permisos suficientes para leer archivos. Además, verifique si hay problemas de compatibilidad con las versiones de Excel.
-5. **¿Es Aspose.Cells .NET adecuado para aplicaciones empresariales a gran escala?**
-   - Sí, sus optimizaciones de rendimiento y su amplio conjunto de funciones lo hacen ideal para proyectos de nivel empresarial que requieren capacidades sólidas de manejo de datos.
+
+**¿Cuál es la diferencia entre una licencia temporal y una compra completa?**  
+Una licencia temporal permite realizar pruebas extendidas con acceso completo a las funciones, mientras que una licencia comprada admite el uso de producción sin limitaciones de tiempo.
+
+**¿Puedo cargar varios libros de trabajo simultáneamente?**  
+Sí, pero tenga cuidado con el uso de la memoria. Cada `Workbook` La instancia consume recursos.
+
+**¿Cómo puedo rastrear precedentes para un rango completo en lugar de una sola celda?**  
+Utilice el `GetPrecedents()` método en cada celda dentro del rango deseado o iterar sobre las celdas programáticamente.
+
+**¿Qué pasa si mi libro de trabajo no se carga correctamente?**  
+Asegúrese de que las rutas de archivo sean correctas y de tener permisos suficientes para leer archivos. Además, verifique si hay problemas de compatibilidad con las versiones de Excel.
+
+**¿Es Aspose.Cells .NET adecuado para aplicaciones empresariales a gran escala?**  
+Sí, sus optimizaciones de rendimiento y su amplio conjunto de funciones lo hacen ideal para proyectos de nivel empresarial que requieren capacidades sólidas de manejo de datos.
 
 ## Recursos
 - [Documentación de Aspose.Cells](https://reference.aspose.com/cells/net/)

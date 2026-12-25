@@ -160,20 +160,21 @@ workbook.save(outputDir + "book2.out.xls");
 **号召性用语**：尝试在您的项目中实施这些解决方案，并通过 Aspose.Cells 体验 Excel 的增强功能！
 
 ## 常见问题解答部分（H2）
-1. **如何安装 Aspose.Cells for .NET？**
-   - 使用如上所示的 .NET CLI 或包管理器将其添加到您的项目中。
 
-2. **我可以使用 Aspose.Cells 自定义文本框字体吗？**
-   - 是的，您可以通过编程设置字体属性，如颜色、大小和样式。
+**如何安装 Aspose.Cells for .NET？**  
+使用如上所示的 .NET CLI 或包管理器将其添加到您的项目中。
 
-3. **Aspose.Cells 中的 PlacementType 是什么？**
-   - 它定义文本框相对于工作表的行为方式，例如 FREE_FLOATING 或 MOVE_AND_SIZE。
+**我可以使用 Aspose.Cells 自定义文本框字体吗？**  
+是的，您可以通过编程设置字体属性，如颜色、大小和样式。
 
-4. **如何向文本框添加超链接？**
-   - 使用 `addHyperlink` 使用所需 URL 对 TextBox 对象执行方法。
+**Aspose.Cells 中的 PlacementType 是什么？**  
+它定义文本框相对于工作表的行为方式，例如 FREE_FLOATING 或 MOVE_AND_SIZE。
 
-5. **在哪里可以找到更多使用 Aspose.Cells for .NET 的示例？**
-   - 访问 [Aspose 文档](https://reference.aspose.com/cells/net/) 并探索各种教程和 API 参考。
+**如何向文本框添加超链接？**  
+使用 `addHyperlink` 使用所需 URL 对 TextBox 对象执行方法。
+
+**在哪里可以找到更多使用 Aspose.Cells for .NET 的示例？**  
+访问 [Aspose 文档](https://reference.aspose.com/cells/net/) 并探索各种教程和 API 参考。
 
 ## 资源
 - **文档**： [Aspose.Cells文档](https://reference.aspose.com/cells/net/)

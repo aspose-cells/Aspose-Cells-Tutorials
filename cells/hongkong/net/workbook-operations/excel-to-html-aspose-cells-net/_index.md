@@ -106,16 +106,21 @@ wb.Save(outputPath, SaveFormat.Html);
 準備好在您的專案中開始實施這些技術了嗎？試試一下，看看 Aspose.Cells 如何改變您的資料處理能力！
 
 ## 常見問題部分
-1. **如何使用 Aspose.Cells 處理大型 Excel 檔案？**
-   - 使用 Aspose.Cells 提供的串流方法來有效地管理記憶體。
-2. **我可以自訂 HTML 輸出格式嗎？**
-   - 是的，Aspose.Cells 提供各種設定來調整 HTML 輸出的外觀和結構。
-3. **Aspose.Cells 是否與所有版本的 .NET 相容？**
-   - 它支援廣泛的.NET框架，確保跨不同環境的兼容性。
-4. **如果我的 Excel 檔案包含巨集會發生什麼事？**
-   - Aspose.Cells 將在一定程度上保留 HTML 中的巨集功能，但可能不支援完全互動性。
-5. **如何解決轉換錯誤？**
-   - 查看錯誤訊息並查閱 [Aspose 支援論壇](https://forum.aspose.com/c/cells/9) 尋求指導。
+
+**如何使用 Aspose.Cells 處理大型 Excel 檔案？**  
+使用 Aspose.Cells 提供的串流方法來有效地管理記憶體。
+
+**我可以自訂 HTML 輸出格式嗎？**  
+是的，Aspose.Cells 提供各種設定來調整 HTML 輸出的外觀和結構。
+
+**Aspose.Cells 是否與所有版本的 .NET 相容？**  
+它支援廣泛的.NET框架，確保跨不同環境的兼容性。
+
+**如果我的 Excel 檔案包含巨集會發生什麼事？**  
+Aspose.Cells 將在一定程度上保留 HTML 中的巨集功能，但可能不支援完全互動性。
+
+**如何解決轉換錯誤？**  
+查看錯誤訊息並查閱 [Aspose 支援論壇](https://forum.aspose.com/c/cells/9) 尋求指導。
 
 ## 資源
 - **文件**：查看詳細指南 [Aspose.Cells文檔](https://reference.aspose.com/cells/net/)

@@ -162,16 +162,21 @@ W tym samouczku zbadaliśmy, jak tworzyć, uzyskiwać dostęp i formatować skor
 Aby pogłębić swoją wiedzę na temat Aspose.Cells, zapoznaj się z [oficjalna dokumentacja](https://reference.aspose.com/cells/java/) lub spróbuj samodzielnie wdrożyć bardziej złożone scenariusze. Nie wahaj się dołączyć do [Forum Aspose](https://forum.aspose.com/c/cells/9) aby uzyskać wsparcie społeczności i dodatkowe informacje.
 
 ## Sekcja FAQ
-1. **Jak zainstalować Aspose.Cells w moim projekcie Java?**
-   - Użyj zależności Maven lub Gradle, jak opisano wcześniej.
-2. **Czy mogę formatować komórki bez używania stylów?**
-   - Choć formatowanie bezpośrednie jest możliwe, korzystanie ze stylów zapewnia spójność całego skoroszytu.
-3. **Jakie są korzyści z korzystania z licencji tymczasowej?**
-   - Tymczasowa licencja usuwa ograniczenia ewaluacyjne, umożliwiając pełny dostęp do funkcji w celach testowych.
-4. **Jak obsługiwać duże zbiory danych za pomocą Aspose.Cells?**
-   - Optymalizacja wykorzystania pamięci i wykorzystanie technik stronicowania w celu efektywnego zarządzania wydajnością.
-5. **Czy Aspose.Cells obsługuje wielowątkowość?**
-   - Operacje Aspose.Cells są bezpieczne dla wątków, jednak w zależności od implementacji konieczne może okazać się zastosowanie określonych wzorców projektowych.
+
+**Jak zainstalować Aspose.Cells w moim projekcie Java?**  
+Użyj zależności Maven lub Gradle, jak opisano wcześniej.
+
+**Czy mogę formatować komórki bez używania stylów?**  
+Choć formatowanie bezpośrednie jest możliwe, korzystanie ze stylów zapewnia spójność całego skoroszytu.
+
+**Jakie są korzyści z korzystania z licencji tymczasowej?**  
+Tymczasowa licencja usuwa ograniczenia ewaluacyjne, umożliwiając pełny dostęp do funkcji w celach testowych.
+
+**Jak obsługiwać duże zbiory danych za pomocą Aspose.Cells?**  
+Optymalizacja wykorzystania pamięci i wykorzystanie technik stronicowania w celu efektywnego zarządzania wydajnością.
+
+**Czy Aspose.Cells obsługuje wielowątkowość?**  
+Operacje Aspose.Cells są bezpieczne dla wątków, jednak w zależności od implementacji konieczne może okazać się zastosowanie określonych wzorców projektowych.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/cells/java/)

@@ -137,16 +137,20 @@ Untuk penjelajahan lebih jauh, pertimbangkan untuk mendalami fitur-fitur Aspose.
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells .NET-hez?**
-   - Pustaka yang dirancang untuk memanipulasi berkas Excel secara terprogram dalam aplikasi .NET.
-2. **Hogyan kezelhetek nagy Excel fájlokat az Aspose.Cells segítségével?**
-   - Memproses data dalam potongan-potongan dan memastikan praktik manajemen memori yang efisien diikuti.
-3. **Dapatkah saya menggunakan Aspose.Cells tanpa lisensi untuk produksi?**
-   - Lisensi sementara atau yang dibeli diperlukan untuk penggunaan komersial di luar masa uji coba.
-4. **Bagaimana jika indeks grafik saya tidak ada?**
-   - Pastikan kode Anda memeriksa apakah bagan tersebut ada sebelum mengaksesnya untuk menghindari kesalahan runtime.
-5. **Bagaimana saya dapat menyesuaikan label sumbu lebih lanjut?**
-   - Jelajahi dokumentasi Aspose.Cells untuk metode yang memungkinkan kustomisasi elemen bagan secara mendetail.
+**Mi az Aspose.Cells .NET-hez?**  
+Pustaka yang dirancang untuk memanipulasi berkas Excel secara terprogram dalam aplikasi .NET.
+
+**Hogyan kezelhetek nagy Excel fájlokat az Aspose.Cells segítségével?**  
+Memproses data dalam potongan-potongan dan memastikan praktik manajemen memori yang efisien diikuti.
+
+**Dapatkah saya menggunakan Aspose.Cells tanpa lisensi untuk produksi?**  
+Lisensi sementara atau yang dibeli diperlukan untuk penggunaan komersial di luar masa uji coba.
+
+**Bagaimana jika indeks grafik saya tidak ada?**  
+Pastikan kode Anda memeriksa apakah bagan tersebut ada sebelum mengaksesnya untuk menghindari kesalahan runtime.
+
+**Bagaimana saya dapat menyesuaikan label sumbu lebih lanjut?**  
+Jelajahi dokumentasi Aspose.Cells untuk metode yang memungkinkan kustomisasi elemen bagan secara mendetail.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

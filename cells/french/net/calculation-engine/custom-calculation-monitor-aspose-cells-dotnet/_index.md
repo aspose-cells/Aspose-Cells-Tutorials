@@ -154,20 +154,20 @@ En suivant ce guide, vous disposez désormais des outils nécessaires pour crée
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'un moniteur de calcul ?**
-   - Un outil permettant de contrôler le moment où les formules Excel sont recalculées, permettant des optimisations pour des cellules ou des feuilles spécifiques.
+**Qu'est-ce qu'un moniteur de calcul ?**  
+Un outil permettant de contrôler le moment où les formules Excel sont recalculées, permettant des optimisations pour des cellules ou des feuilles spécifiques.
 
-2. **Comment gérer les interruptions de plusieurs cellules ?**
-   - Prolonger le `if` état dans `BeforeCalculate` pour faire correspondre des cellules supplémentaires à l'aide d'opérateurs logiques tels que `||`.
+**Comment gérer les interruptions de plusieurs cellules ?**  
+Prolonger le `if` état dans `BeforeCalculate` pour faire correspondre des cellules supplémentaires à l'aide d'opérateurs logiques tels que `||`.
 
-3. **Aspose.Cells peut-il gérer efficacement les grands classeurs ?**
-   - Oui, avec des techniques appropriées de gestion de la mémoire et d’optimisation.
+**Aspose.Cells peut-il gérer efficacement les grands classeurs ?**  
+Oui, avec des techniques appropriées de gestion de la mémoire et d’optimisation.
 
-4. **Où puis-je trouver plus d'exemples d'utilisation d'Aspose.Cells ?**
-   - Le [Documentation Aspose](https://reference.aspose.com/cells/net/) fournit des guides complets et des exemples de code.
+**Où puis-je trouver plus d'exemples d'utilisation d'Aspose.Cells ?**  
+Le [Documentation Aspose](https://reference.aspose.com/cells/net/) fournit des guides complets et des exemples de code.
 
-5. **Que faire si ma licence n’est pas configurée correctement ?**
-   - Assurez-vous que votre fichier de licence est correctement référencé dans votre projet ou demandez une licence temporaire pour les tests.
+**Que faire si ma licence n’est pas configurée correctement ?**  
+Assurez-vous que votre fichier de licence est correctement référencé dans votre projet ou demandez une licence temporaire pour les tests.
 
 ## Ressources
 - **Documentation**: [Documentation Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

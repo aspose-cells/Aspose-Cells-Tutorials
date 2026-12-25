@@ -120,16 +120,20 @@ Den här handledningen behandlade hur man konfigurerar och använder en versions
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Cells för .NET?**
-   - Ett kraftfullt bibliotek för att bearbeta Excel-filer i .NET-applikationer.
-2. **Hur installerar jag Aspose.Cells med hjälp av NuGet?**
-   - Använda `dotnet add package Aspose.Cells` eller `Install-Package Aspose.Cells` i pakethanterarkonsolen.
-3. **Varför kontrollera versionsnumret på ett bibliotek?**
-   - För att säkerställa kompatibilitet och identifiera potentiella problem som uppstår på grund av avvikelser mellan olika programvaruversioner.
-4. **Kan jag använda Aspose.Cells gratis?**
-   - Ja, det finns en gratis provperiod tillgänglig för att testa dess funktioner innan du köper en licens.
-5. **Vilka är några vanliga problem med att använda Aspose.Cells i .NET-projekt?**
-   - Vanliga problem inkluderar saknade beroenden eller felaktiga versionsreferenser, vilket kan lösas genom att säkerställa korrekt paketinstallation och hantering.
+**Vad är Aspose.Cells för .NET?**  
+Ett kraftfullt bibliotek för att bearbeta Excel-filer i .NET-applikationer.
+
+**Hur installerar jag Aspose.Cells med hjälp av NuGet?**  
+Använda `dotnet add package Aspose.Cells` eller `Install-Package Aspose.Cells` i pakethanterarkonsolen.
+
+**Varför kontrollera versionsnumret på ett bibliotek?**  
+För att säkerställa kompatibilitet och identifiera potentiella problem som uppstår på grund av avvikelser mellan olika programvaruversioner.
+
+**Kan jag använda Aspose.Cells gratis?**  
+Ja, det finns en gratis provperiod tillgänglig för att testa dess funktioner innan du köper en licens.
+
+**Vilka är några vanliga problem med att använda Aspose.Cells i .NET-projekt?**  
+Vanliga problem inkluderar saknade beroenden eller felaktiga versionsreferenser, vilket kan lösas genom att säkerställa korrekt paketinstallation och hantering.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/cells/net/)

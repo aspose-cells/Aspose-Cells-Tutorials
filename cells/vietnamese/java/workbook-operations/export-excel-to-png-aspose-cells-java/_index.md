@@ -143,16 +143,21 @@ Khám phá các tính năng bổ sung của Aspose.Cells, chẳng hạn như chu
 **Kêu gọi hành động:** Hãy thử triển khai giải pháp này ngay hôm nay và xem nó có thể biến đổi quy trình xử lý dữ liệu của bạn như thế nào!
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Cells dành cho Java là gì?**
-   - Đây là thư viện được thiết kế để tạo, xử lý và hiển thị bảng tính Excel theo chương trình.
-2. **Tôi có thể xuất nhiều trang tính cùng lúc không?**
-   - Vâng, lặp lại qua `getWorksheets()` bộ sưu tập để hiển thị từng trang riêng lẻ.
-3. **Có thể thay đổi kích thước hình ảnh một cách linh hoạt không?**
-   - Chắc chắn rồi! Điều chỉnh `setDesiredSize(width, height)` dựa trên yêu cầu của bạn.
-4. **Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả?**
-   - Sử dụng các phương pháp tiết kiệm bộ nhớ của Aspose.Cells và quản lý việc thu gom rác của Java một cách hiệu quả.
-5. **Tôi có thể tìm thêm tài nguyên về Aspose.Cells cho Java ở đâu?**
-   - Ghé thăm [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/java/) và khám phá diễn đàn của họ để nhận được sự hỗ trợ từ cộng đồng.
+
+**Aspose.Cells dành cho Java là gì?**  
+Đây là thư viện được thiết kế để tạo, xử lý và hiển thị bảng tính Excel theo chương trình.
+
+**Tôi có thể xuất nhiều trang tính cùng lúc không?**  
+Vâng, lặp lại qua `getWorksheets()` bộ sưu tập để hiển thị từng trang riêng lẻ.
+
+**Có thể thay đổi kích thước hình ảnh một cách linh hoạt không?**  
+Chắc chắn rồi! Điều chỉnh `setDesiredSize(width, height)` dựa trên yêu cầu của bạn.
+
+**Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả?**  
+Sử dụng các phương pháp tiết kiệm bộ nhớ của Aspose.Cells và quản lý việc thu gom rác của Java một cách hiệu quả.
+
+**Tôi có thể tìm thêm tài nguyên về Aspose.Cells cho Java ở đâu?**  
+Ghé thăm [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/java/) và khám phá diễn đàn của họ để nhận được sự hỗ trợ từ cộng đồng.
 
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu tham khảo Aspose.Cells cho Java](https://reference.aspose.com/cells/java/)

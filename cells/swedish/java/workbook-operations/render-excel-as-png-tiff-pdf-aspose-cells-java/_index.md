@@ -158,16 +158,21 @@ I det här avsnittet ska vi utforska hur man renderar Excel-filer till PNG-, TIF
 Du har nu lärt dig hur du konverterar Excel-filer till PNG-, TIFF- och PDF-format med Aspose.Cells för Java. Dessa färdigheter kommer att förbättra dina datapresentationsmöjligheter avsevärt. För att utforska fler funktioner i Aspose.Cells, se deras [dokumentation](https://reference.aspose.com/cells/java/) eller prova en gratis provperiod.
 
 ## FAQ-sektion
-1. **Hur hanterar jag stora Excel-filer?**
-   - Överväg att dela upp stora arbetsböcker i mindre för effektivare bearbetning.
-2. **Kan jag anpassa bildupplösningen vid rendering?**
-   - Ja, justera DPI-inställningarna i `ImageOrPrintOptions`.
-3. **Vad händer om mitt standardteckensnitt inte är tillgängligt på alla system?**
-   - Se till att det valda standardteckensnittet är installerat på alla målsystem.
-4. **Hur ansöker jag om en tillfällig licens?**
-   - Besök [Asposes tillfälliga licenssida](https://purchase.aspose.com/temporary-license/) för instruktioner.
-5. **Var kan jag hitta stöd om jag stöter på problem?**
-   - Använd [Aspose-forum](https://forum.aspose.com/c/cells/9) att söka hjälp från samhället och Aspose-experter.
+
+**Hur hanterar jag stora Excel-filer?**  
+Överväg att dela upp stora arbetsböcker i mindre för effektivare bearbetning.
+
+**Kan jag anpassa bildupplösningen vid rendering?**  
+Ja, justera DPI-inställningarna i `ImageOrPrintOptions`.
+
+**Vad händer om mitt standardteckensnitt inte är tillgängligt på alla system?**  
+Se till att det valda standardteckensnittet är installerat på alla målsystem.
+
+**Hur ansöker jag om en tillfällig licens?**  
+Besök [Asposes tillfälliga licenssida](https://purchase.aspose.com/temporary-license/) för instruktioner.
+
+**Var kan jag hitta stöd om jag stöter på problem?**  
+Använd [Aspose-forum](https://forum.aspose.com/c/cells/9) att söka hjälp från samhället och Aspose-experter.
 
 ## Resurser
 - **Dokumentation:** [Aspose.Cells Java-dokumentation](https://reference.aspose.com/cells/java/)

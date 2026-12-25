@@ -199,20 +199,20 @@ Redo att implementera dessa lösningar? Testa det och se hur Aspose.Cells för .
 
 ## FAQ-sektion
 
-1. **Hur får jag en tillfällig licens för Aspose.Cells?**
-   - Besök [Sida för tillfällig licens](https://purchase.aspose.com/temporary-license/) och följ instruktionerna för att ansöka.
+**Hur får jag en tillfällig licens för Aspose.Cells?**  
+Besök [Sida för tillfällig licens](https://purchase.aspose.com/temporary-license/) och följ instruktionerna för att ansöka.
 
-2. **Kan jag låsa bara specifika rader istället för hela kolumner?**
-   - Ja, använd `sheet.Cells.Rows[index].SetStyle(lockStyle);` för att låsa enskilda rader.
+**Kan jag låsa bara specifika rader istället för hela kolumner?**  
+Ja, använd `sheet.Cells.Rows[index].SetStyle(lockStyle);` för att låsa enskilda rader.
 
-3. **Vad händer om jag försöker låsa upp en cell som redan är upplåst?**
-   - Operationen har ingen negativ effekt; den bekräftar bara cellens tillstånd.
+**Vad händer om jag försöker låsa upp en cell som redan är upplåst?**  
+Operationen har ingen negativ effekt; den bekräftar bara cellens tillstånd.
 
-4. **Finns det en gräns för hur många celler jag kan låsa i ett kalkylblad?**
-   - Aspose.Cells har inga specifika begränsningar, men tar hänsyn till prestandakonsekvenser när man låser flera celler.
+**Finns det en gräns för hur många celler jag kan låsa i ett kalkylblad?**  
+Aspose.Cells har inga specifika begränsningar, men tar hänsyn till prestandakonsekvenser när man låser flera celler.
 
-5. **Kan jag integrera Aspose.Cells med andra programmeringsspråk eller plattformar?**
-   - Ja, Aspose.Cells är tillgängligt för olika plattformar, inklusive Java, Python och mer.
+**Kan jag integrera Aspose.Cells med andra programmeringsspråk eller plattformar?**  
+Ja, Aspose.Cells är tillgängligt för olika plattformar, inklusive Java, Python och mer.
 
 ## Resurser
 

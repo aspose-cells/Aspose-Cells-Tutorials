@@ -125,16 +125,20 @@ Aspose.Cells for .NET 可用于各个领域：
 
 ## 常见问题解答部分
 
-1. **什么是 Aspose.Cells for .NET？** 
-   一个强大的库，用于在 .NET 应用程序中以编程方式创建、修改和转换 Excel 文件。
-2. **我可以试用 Aspose.Cells 吗？**
-   是的，下载免费试用版来测试 Aspose.Cells 的功能 [这里](https://releases。aspose.com/cells/net/).
-3. **如何使用 Aspose.Cells 高效处理大型 Excel 文件？**
-   使用特定范围进行数据导出并通过适当处置对象来管理内存。
-4. **是否可以仅从 Excel 表中导出可见的行？**
-   当然，使用 `ExportTableOptions` 你可以设置 `PlotVisibleRows` 为真。
-5. **如果我遇到 Aspose.Cells for .NET 的问题，我可以在哪里获得支持？**
-   访问 [Aspose 论坛](https://forum.aspose.com/c/cells/9) 获得社区和官方支持。
+**什么是 Aspose.Cells for .NET？**  
+一个强大的库，用于在 .NET 应用程序中以编程方式创建、修改和转换 Excel 文件。
+
+**我可以试用 Aspose.Cells 吗？**  
+是的，下载免费试用版来测试 Aspose.Cells 的功能 [这里](https://releases。aspose.com/cells/net/).
+
+**如何使用 Aspose.Cells 高效处理大型 Excel 文件？**  
+使用特定范围进行数据导出并通过适当处置对象来管理内存。
+
+**是否可以仅从 Excel 表中导出可见的行？**  
+当然，使用 `ExportTableOptions` 你可以设置 `PlotVisibleRows` 为真。
+
+**如果我遇到 Aspose.Cells for .NET 的问题，我可以在哪里获得支持？**  
+访问 [Aspose 论坛](https://forum.aspose.com/c/cells/9) 获得社区和官方支持。
 
 ## 资源
 

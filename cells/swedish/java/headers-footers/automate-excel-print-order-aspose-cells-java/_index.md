@@ -148,20 +148,20 @@ Du har lärt dig hur du automatiserar konfigurationen av utskriftsordrar i Excel
 
 ## FAQ-sektion
 
-1. **Vad är den primära användningen av Aspose.Cells för Java?**
-   - Den används för att skapa, modifiera och hantera Excel-filer programmatiskt utan att Microsoft Office behöver installeras.
+**Vad är den primära användningen av Aspose.Cells för Java?**  
+Den används för att skapa, modifiera och hantera Excel-filer programmatiskt utan att Microsoft Office behöver installeras.
 
-2. **Kan jag anpassa utskriftsinställningar för flera kalkylblad?**
-   - Ja, du kan iterera över `WorksheetCollection` för att tillämpa konfigurationer individuellt eller i bulk.
+**Kan jag anpassa utskriftsinställningar för flera kalkylblad?**  
+Ja, du kan iterera över `WorksheetCollection` för att tillämpa konfigurationer individuellt eller i bulk.
 
-3. **Hur hanterar Aspose.Cells stora datamängder effektivt?**
-   - Den stöder minneseffektiva operationer och batchbehandlingstekniker för att hantera stora datamängder utan prestandaförsämring.
+**Hur hanterar Aspose.Cells stora datamängder effektivt?**  
+Den stöder minneseffektiva operationer och batchbehandlingstekniker för att hantera stora datamängder utan prestandaförsämring.
 
-4. **Vad händer om mina inställningar för utskriftsbeställning inte gäller som förväntat?**
-   - Se till att du ställer in rätt `PrintOrderType` och spara arbetsboken efter ändringarna. Kontrollera om det finns några åsidosättande konfigurationer i dina Excel-filer.
+**Vad händer om mina inställningar för utskriftsbeställning inte gäller som förväntat?**  
+Se till att du ställer in rätt `PrintOrderType` och spara arbetsboken efter ändringarna. Kontrollera om det finns några åsidosättande konfigurationer i dina Excel-filer.
 
-5. **Är Aspose.Cells lämpligt för webbapplikationer?**
-   - Absolut, den är utformad för att fungera sömlöst med serversidiga Java-miljöer.
+**Är Aspose.Cells lämpligt för webbapplikationer?**  
+Absolut, den är utformad för att fungera sömlöst med serversidiga Java-miljöer.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/cells/java/)

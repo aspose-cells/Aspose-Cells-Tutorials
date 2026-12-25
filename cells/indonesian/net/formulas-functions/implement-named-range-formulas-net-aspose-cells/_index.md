@@ -146,16 +146,20 @@ Anda kini telah mempelajari cara mengimplementasikan rumus rentang bernama dalam
 
 ## GYIK szekció
 
-1. **Bagaimana cara menangani lokal yang berbeda di Excel dengan Aspose.Cells?**
-   - Sesuaikan rumus menggunakan fungsi seperti `INDIRECT` yang beradaptasi dengan pengaturan lokal.
-2. **Bisakah saya mengotomatiskan beberapa buku kerja sekaligus?**
-   - Ya, dengan mengulangi kumpulan buku kerja dan menerapkan logika yang sama.
-3. **Bagaimana jika rumus saya tidak terevaluasi dengan benar dalam bahasa Jerman?**
-   - Periksa variasi sintaksis khusus lokal atau gunakan fungsi bawaan Aspose.Cells untuk lokalisasi.
-4. **Apakah ada biaya kinerja untuk menggunakan rentang bernama dengan rumus?**
-   - Umumnya minimal, tetapi memastikan penggunaan memori yang efisien dan menghindari perhitungan ulang yang tidak perlu.
-5. **Bagaimana cara memperluas solusi ini ke lokal lain di luar bahasa Jerman?**
-   - Sesuaikan rangkaian rumus agar sesuai dengan persyaratan spesifik setiap lokal.
+**Bagaimana cara menangani lokal yang berbeda di Excel dengan Aspose.Cells?**  
+Sesuaikan rumus menggunakan fungsi seperti `INDIRECT` yang beradaptasi dengan pengaturan lokal.
+
+**Bisakah saya mengotomatiskan beberapa buku kerja sekaligus?**  
+Ya, dengan mengulangi kumpulan buku kerja dan menerapkan logika yang sama.
+
+**Bagaimana jika rumus saya tidak terevaluasi dengan benar dalam bahasa Jerman?**  
+Periksa variasi sintaksis khusus lokal atau gunakan fungsi bawaan Aspose.Cells untuk lokalisasi.
+
+**Apakah ada biaya kinerja untuk menggunakan rentang bernama dengan rumus?**  
+Umumnya minimal, tetapi memastikan penggunaan memori yang efisien dan menghindari perhitungan ulang yang tidak perlu.
+
+**Bagaimana cara memperluas solusi ini ke lokal lain di luar bahasa Jerman?**  
+Sesuaikan rangkaian rumus agar sesuai dengan persyaratan spesifik setiap lokal.
 
 ## Erőforrás
 

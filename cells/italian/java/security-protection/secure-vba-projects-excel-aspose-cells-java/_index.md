@@ -187,20 +187,20 @@ In questo tutorial, abbiamo spiegato come caricare una cartella di lavoro di Exc
 
 ## Sezione FAQ
 
-1. **Che cos'è un progetto VBA?**
-   - Un progetto VBA è una raccolta di macro, moduli e procedure utilizzate per automatizzare le attività nei file Excel.
+**Che cos'è un progetto VBA?**  
+Un progetto VBA è una raccolta di macro, moduli e procedure utilizzate per automatizzare le attività nei file Excel.
 
-2. **Come posso proteggere la mia cartella di lavoro senza Aspose.Cells?**
-   - Sebbene esistano funzionalità di protezione native, Aspose.Cells offre un controllo avanzato sulle impostazioni di sicurezza.
+**Come posso proteggere la mia cartella di lavoro senza Aspose.Cells?**  
+Sebbene esistano funzionalità di protezione native, Aspose.Cells offre un controllo avanzato sulle impostazioni di sicurezza.
 
-3. **Posso usare Aspose.Cells per Java con altri formati di fogli di calcolo?**
-   - Sì, Aspose.Cells supporta numerosi formati, tra cui XLS, XLSX e altri.
+**Posso usare Aspose.Cells per Java con altri formati di fogli di calcolo?**  
+Sì, Aspose.Cells supporta numerosi formati, tra cui XLS, XLSX e altri.
 
-4. **Quali sono i vantaggi dell'utilizzo di una licenza temporanea per Aspose.Cells?**
-   - Una licenza temporanea consente di esplorare tutte le funzionalità senza limitazioni durante la fase di valutazione.
+**Quali sono i vantaggi dell'utilizzo di una licenza temporanea per Aspose.Cells?**  
+Una licenza temporanea consente di esplorare tutte le funzionalità senza limitazioni durante la fase di valutazione.
 
-5. **Dove posso trovare ulteriore supporto se necessario?**
-   - Visita il [Forum Aspose.Cells](https://forum.aspose.com/c/cells/9) per il supporto della comunità e delle autorità.
+**Dove posso trovare ulteriore supporto se necessario?**  
+Visita il [Forum Aspose.Cells](https://forum.aspose.com/c/cells/9) per il supporto della comunità e delle autorità.
 
 ## Risorse
 - **Documentazione**: [Documentazione Java di Aspose.Cells](https://docs.aspose.com/cells/java/)

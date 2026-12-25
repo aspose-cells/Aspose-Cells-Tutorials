@@ -133,16 +133,21 @@ Nauczyłeś się, jak wstawiać kolumny do pliku Excela za pomocą Aspose.Cells 
 - Zintegruj tę funkcjonalność z większym projektem automatyzacji.
 
 ## Sekcja FAQ
-1. **Jaki jest główny przypadek użycia Aspose.Cells?**
-   - Automatyzacja operacji na plikach Excel bez konieczności instalowania pakietu Microsoft Office na serwerze.
-2. **Czy mogę używać Aspose.Cells w środowisku chmurowym?**
-   - Tak, obsługuje różne środowiska, w tym aplikacje .NET Core i usługi sieciowe.
-3. **Jak efektywnie obsługiwać duże zbiory danych za pomocą Aspose.Cells?**
-   - Stosuj techniki przetwarzania wsadowego i optymalizuj wykorzystanie pamięci, szybko usuwając obiekty.
-4. **Jakie typy plików Excel można modyfikować za pomocą Aspose.Cells?**
-   - Możesz pracować z plikami XLS, XLSX i innymi obsługiwanymi formatami.
-5. **Czy istnieje możliwość wypróbowania Aspose.Cells przed zakupem?**
-   - Tak, możesz zacząć od bezpłatnego okresu próbnego [strona wydania](https://releases.aspose.com/cells/net/).
+
+**Jaki jest główny przypadek użycia Aspose.Cells?**  
+Automatyzacja operacji na plikach Excel bez konieczności instalowania pakietu Microsoft Office na serwerze.
+
+**Czy mogę używać Aspose.Cells w środowisku chmurowym?**  
+Tak, obsługuje różne środowiska, w tym aplikacje .NET Core i usługi sieciowe.
+
+**Jak efektywnie obsługiwać duże zbiory danych za pomocą Aspose.Cells?**  
+Stosuj techniki przetwarzania wsadowego i optymalizuj wykorzystanie pamięci, szybko usuwając obiekty.
+
+**Jakie typy plików Excel można modyfikować za pomocą Aspose.Cells?**  
+Możesz pracować z plikami XLS, XLSX i innymi obsługiwanymi formatami.
+
+**Czy istnieje możliwość wypróbowania Aspose.Cells przed zakupem?**  
+Tak, możesz zacząć od bezpłatnego okresu próbnego [strona wydania](https://releases.aspose.com/cells/net/).
 
 ## Zasoby
 - **Dokumentacja**:Aby uzyskać szczegółowe informacje na temat interfejsu API, odwiedź stronę [Dokumentacja Aspose'a](https://reference.aspose.com/cells/net/).

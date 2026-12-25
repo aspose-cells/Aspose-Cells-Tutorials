@@ -117,16 +117,21 @@ Ya aprendió a cargar, modificar y guardar libros de Excel con Aspose.Cells en .
 ¡Explore otras funciones como la creación de gráficos o la aplicación de estilos mediante programación con Aspose.Cells!
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo manejo las excepciones al cargar un libro de trabajo?**
-   - Utilice bloques try-catch para gestionar posibles problemas de acceso a archivos o rutas no válidas.
-2. **¿Puedo modificar varias tablas dinámicas en un libro de trabajo?**
-   - Sí, iterar a través de la `PivotTables` recopilación y aplicar cambios según sea necesario.
-3. **¿Cuáles son algunas prácticas recomendadas para usar Aspose.Cells con archivos grandes de Excel?**
-   - Considere utilizar métodos de transmisión para reducir el uso de memoria y mejorar el rendimiento.
-4. **¿Es posible agregar nuevas tablas dinámicas mediante programación?**
-   - ¡Por supuesto! Usa el `Worksheet.PivotTables.Add` método para crear nuevos.
-5. **¿Cómo puedo aplicar formato condicional a las celdas de una tabla dinámica?**
-   - Utilice la extensa API de Aspose.Cells para diseñar y dar formato al contenido de Excel según sea necesario.
+
+**¿Cómo manejo las excepciones al cargar un libro de trabajo?**  
+Utilice bloques try-catch para gestionar posibles problemas de acceso a archivos o rutas no válidas.
+
+**¿Puedo modificar varias tablas dinámicas en un libro de trabajo?**  
+Sí, iterar a través de la `PivotTables` recopilación y aplicar cambios según sea necesario.
+
+**¿Cuáles son algunas prácticas recomendadas para usar Aspose.Cells con archivos grandes de Excel?**  
+Considere utilizar métodos de transmisión para reducir el uso de memoria y mejorar el rendimiento.
+
+**¿Es posible agregar nuevas tablas dinámicas mediante programación?**  
+¡Por supuesto! Usa el `Worksheet.PivotTables.Add` método para crear nuevos.
+
+**¿Cómo puedo aplicar formato condicional a las celdas de una tabla dinámica?**  
+Utilice la extensa API de Aspose.Cells para diseñar y dar formato al contenido de Excel según sea necesario.
 
 ## Recursos
 - [Documentación de Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

@@ -121,16 +121,21 @@ Jelajahi fitur tambahan Aspose.Cells, seperti membuat bagan dinamis atau mengint
 Siap untuk mengembangkan keterampilan Anda lebih jauh? Terapkan teknik-teknik ini dalam proyek Anda hari ini!
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells?**
-   - Egy könyvtár Excel-fájlok programozott kezeléséhez.
-2. **Bagaimana cara menangani kumpulan data besar dengan tautan eksternal?**
-   - Mengoptimalkan pengaturan memori dan memproses data dalam potongan-potongan.
-3. **Használhatom az Aspose.Cells-t .NET Core projektekben?**
-   - Ya, ini mendukung .NET Framework dan .NET Core.
-4. **Apa saja kesalahan umum saat bekerja dengan tautan eksternal?**
-   - File yang hilang atau jalur yang salah dapat menimbulkan masalah.
-5. **Bagaimana cara mengajukan lisensi sementara untuk pengembangan?**
-   - Minta satu dari situs web Aspose untuk membuka fitur lengkap selama pengujian.
+
+**Mi az Aspose.Cells?**  
+Egy könyvtár Excel-fájlok programozott kezeléséhez.
+
+**Bagaimana cara menangani kumpulan data besar dengan tautan eksternal?**  
+Mengoptimalkan pengaturan memori dan memproses data dalam potongan-potongan.
+
+**Használhatom az Aspose.Cells-t .NET Core projektekben?**  
+Ya, ini mendukung .NET Framework dan .NET Core.
+
+**Apa saja kesalahan umum saat bekerja dengan tautan eksternal?**  
+File yang hilang atau jalur yang salah dapat menimbulkan masalah.
+
+**Bagaimana cara mengajukan lisensi sementara untuk pengembangan?**  
+Minta satu dari situs web Aspose untuk membuka fitur lengkap selama pengujian.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/net/)

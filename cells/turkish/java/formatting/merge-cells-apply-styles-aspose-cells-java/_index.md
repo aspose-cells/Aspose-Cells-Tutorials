@@ -167,16 +167,21 @@ Sonraki adımlar arasında Aspose.Cells'in daha gelişmiş özelliklerini keşfe
 **Bu teknikleri uygulamaya hazır mısınız?** Şuraya doğru ilerleyin: [Aspose belgeleri](https://reference.aspose.com/cells/java/) daha fazla bilgi edinmek ve kütüphaneyi indirmek için [resmi site](https://releases.aspose.com/cells/java/).
 
 ## SSS Bölümü
-1. **Java için Aspose.Cells ne için kullanılır?**
-   - Java uygulamalarında Excel dosyaları oluşturmak, değiştirmek ve dönüştürmek için güçlü bir kütüphanedir.
-2. **Lisans satın almadan Aspose.Cells'i kullanabilir miyim?**
-   - Evet, ücretsiz deneme veya geçici lisans kullanarak sınırlı işlevlerle kullanabilirsiniz.
-3. **Birden fazla hücreye aynı anda nasıl stil uygulayabilirim?**
-   - Hücre aralıklarına stilleri etkili bir şekilde uygulamak için döngüleri veya aralık nesnelerini kullanın.
-4. **Excel dışında başka dosya formatları için destek var mı?**
-   - Aspose.Cells CSV, ODS ve daha fazlası gibi çeşitli formatları destekler.
-5. **Excel dosyalarında hücreleri birleştirmenin faydaları nelerdir?**
-   - Birleştirme, bilgileri tek hücrelerde birleştirerek okunabilirliği artırır; başlıklar veya birleştirilmiş veri alanları için idealdir.
+
+**Java için Aspose.Cells ne için kullanılır?**  
+Java uygulamalarında Excel dosyaları oluşturmak, değiştirmek ve dönüştürmek için güçlü bir kütüphanedir.
+
+**Lisans satın almadan Aspose.Cells'i kullanabilir miyim?**  
+Evet, ücretsiz deneme veya geçici lisans kullanarak sınırlı işlevlerle kullanabilirsiniz.
+
+**Birden fazla hücreye aynı anda nasıl stil uygulayabilirim?**  
+Hücre aralıklarına stilleri etkili bir şekilde uygulamak için döngüleri veya aralık nesnelerini kullanın.
+
+**Excel dışında başka dosya formatları için destek var mı?**  
+Aspose.Cells CSV, ODS ve daha fazlası gibi çeşitli formatları destekler.
+
+**Excel dosyalarında hücreleri birleştirmenin faydaları nelerdir?**  
+Birleştirme, bilgileri tek hücrelerde birleştirerek okunabilirliği artırır; başlıklar veya birleştirilmiş veri alanları için idealdir.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/cells/java/)

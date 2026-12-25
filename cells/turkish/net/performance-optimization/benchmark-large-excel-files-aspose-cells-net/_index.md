@@ -164,16 +164,20 @@ Veri işleme kapasitenizi daha da artırmak için Aspose.Cells'in ek özellikler
 
 ## SSS Bölümü
 
-1. **Aspose.Cells ile çok büyük dosyaları nasıl idare edebilirim?**
-   - Daha iyi kullanım için parça işlemeyi kullanın ve bellek kullanımını optimize edin.
-2. **Aspose.Cells web uygulamalarına entegre edilebilir mi?**
-   - Evet, arka uç işleme görevleri için sorunsuz bir şekilde entegre edilebilir.
-3. **Aspose.Cells için lisanslama seçenekleri nelerdir?**
-   - Seçenekler arasında ücretsiz deneme, geçici lisanslar veya abonelik satın alma yer alıyor.
-4. **Sorunla karşılaşırsam destek alabileceğim bir yer var mı?**
-   - Yardımı şu adreste bulabilirsiniz: [Aspose Forum](https://forum.aspose.com/c/cells/9).
-5. **Aspose.Cells farklı Excel formatlarını işleyebilir mi?**
-   - Evet, XLSX, XLSB ve CSV dahil olmak üzere çeşitli formatları destekler.
+**Aspose.Cells ile çok büyük dosyaları nasıl idare edebilirim?**  
+Daha iyi kullanım için parça işlemeyi kullanın ve bellek kullanımını optimize edin.
+
+**Aspose.Cells web uygulamalarına entegre edilebilir mi?**  
+Evet, arka uç işleme görevleri için sorunsuz bir şekilde entegre edilebilir.
+
+**Aspose.Cells için lisanslama seçenekleri nelerdir?**  
+Seçenekler arasında ücretsiz deneme, geçici lisanslar veya abonelik satın alma yer alıyor.
+
+**Sorunla karşılaşırsam destek alabileceğim bir yer var mı?**  
+Yardımı şu adreste bulabilirsiniz: [Aspose Forum](https://forum.aspose.com/c/cells/9).
+
+**Aspose.Cells farklı Excel formatlarını işleyebilir mi?**  
+Evet, XLSX, XLSB ve CSV dahil olmak üzere çeşitli formatları destekler.
 
 ## Kaynaklar
 

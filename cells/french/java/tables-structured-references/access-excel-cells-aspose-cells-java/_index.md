@@ -124,16 +124,21 @@ Vous avez maintenant appris à accéder aux cellules par leur nom avec Aspose.Ce
 Explorez les fonctionnalités supplémentaires d'Aspose.Cells, telles que la création de graphiques ou l'automatisation des mises à jour de fichiers Excel dans vos applications Java.
 
 ## Section FAQ
-1. **Quel est l’avantage d’accéder aux cellules par leur nom ?**
-   - Cela rend le code plus lisible et plus facile à maintenir.
-2. **Puis-je utiliser Aspose.Cells sans licence complète ?**
-   - Oui, vous pouvez commencer avec une licence d’essai gratuite à des fins d’évaluation.
-3. **Comment gérer les plages nommées dans Aspose.Cells ?**
-   - Les plages nommées doivent être prédéfinies dans Excel ou créées par programmation à l'aide de l'API d'Aspose.
-4. **Quelles sont les meilleures pratiques de gestion de la mémoire lorsque vous travaillez avec des fichiers volumineux ?**
-   - Éliminez les objets de manière appropriée et envisagez de traiter les données par lots.
-5. **Aspose.Cells peut-il s'intégrer à d'autres bibliothèques Java ?**
-   - Oui, il s’intègre bien avec divers frameworks et bibliothèques Java.
+
+**Quel est l’avantage d’accéder aux cellules par leur nom ?**  
+Cela rend le code plus lisible et plus facile à maintenir.
+
+**Puis-je utiliser Aspose.Cells sans licence complète ?**  
+Oui, vous pouvez commencer avec une licence d’essai gratuite à des fins d’évaluation.
+
+**Comment gérer les plages nommées dans Aspose.Cells ?**  
+Les plages nommées doivent être prédéfinies dans Excel ou créées par programmation à l'aide de l'API d'Aspose.
+
+**Quelles sont les meilleures pratiques de gestion de la mémoire lorsque vous travaillez avec des fichiers volumineux ?**  
+Éliminez les objets de manière appropriée et envisagez de traiter les données par lots.
+
+**Aspose.Cells peut-il s'intégrer à d'autres bibliothèques Java ?**  
+Oui, il s’intègre bien avec divers frameworks et bibliothèques Java.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/cells/java/)

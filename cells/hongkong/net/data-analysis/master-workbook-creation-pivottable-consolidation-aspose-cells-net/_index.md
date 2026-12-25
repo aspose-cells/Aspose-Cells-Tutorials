@@ -169,20 +169,20 @@ Aspose.Cells for .NET 可用於各種實際場景：
 
 ## 常見問題部分
 
-1. **什麼是 Aspose.Cells for .NET？**
-   - 用於在 .NET 應用程式中管理和自動化 Excel 檔案的強大程式庫。
+**什麼是 Aspose.Cells for .NET？**  
+用於在 .NET 應用程式中管理和自動化 Excel 檔案的強大程式庫。
 
-2. **如何在資料透視表中應用不同的合併函數？**
-   - 訪問 `DataFields` 資料透視表的集合並設定所需的函數，例如 `ConsolidationFunction。Average`.
+**如何在資料透視表中應用不同的合併函數？**  
+訪問 `DataFields` 資料透視表的集合並設定所需的函數，例如 `ConsolidationFunction。Average`.
 
-3. **我可以將 Aspose.Cells for .NET 與其他程式語言一起使用嗎？**
-   - 是的，雖然本教學重點介紹 C#，但 Aspose.Cells 也適用於 Java、Python 等。
+**我可以將 Aspose.Cells for .NET 與其他程式語言一起使用嗎？**  
+是的，雖然本教學重點介紹 C#，但 Aspose.Cells 也適用於 Java、Python 等。
 
-4. **建立工作簿時有哪些常見問題？**
-   - 確保檔案路徑正確並處理與檔案存取權限相關的異常。
+**建立工作簿時有哪些常見問題？**  
+確保檔案路徑正確並處理與檔案存取權限相關的異常。
 
-5. **如何在我的應用程式中優化 Aspose.Cells 的效能？**
-   - 透過正確處置物件並以可管理的批次處理資料來有效地管理記憶體。
+**如何在我的應用程式中優化 Aspose.Cells 的效能？**  
+透過正確處置物件並以可管理的批次處理資料來有效地管理記憶體。
 
 ## 資源
 - **文件:** [Aspose.Cells .NET文檔](https://reference.aspose.com/cells/net/)

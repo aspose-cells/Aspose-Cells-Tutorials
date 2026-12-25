@@ -153,16 +153,22 @@ Dalam tutorial ini, kami telah mengeksplorasi bagaimana Aspose.Cells untuk Java 
 - Integrasikan Aspose.Cells ke dalam proyek yang lebih besar
 Siap untuk mencobanya? Terjunlah ke dalam [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/) untuk wawasan lebih dalam!
 ## GYIK szekció (H2)
-1. **Bagaimana cara menginstal Aspose.Cells di proyek Java saya?**
-   - Gunakan dependensi Maven atau Gradle seperti yang ditunjukkan di atas.
-2. **Bisakah saya menata beberapa sel secara bersamaan?**
-   - Ya, ulangi koleksi sel dan terapkan gaya menggunakan loop.
-3. **Apa saja masalah umum saat mengakses tabel pivot?**
-   - Pastikan buku kerja berisi tabel pivot sebelum mencoba mengakses untuk menghindari `NullPointerException`.
-4. **Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**
-   - Pertimbangkan untuk membaca dan memproses data dalam potongan-potongan atau mengoptimalkan penggunaan memori dengan membuang objek segera.
-5. **Hol kaphatok támogatást, ha problémákba ütközöm?**
-   - Látogatás [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9) untuk bantuan dari masyarakat dan para ahli.
+
+**Bagaimana cara menginstal Aspose.Cells di proyek Java saya?**  
+Gunakan dependensi Maven atau Gradle seperti yang ditunjukkan di atas.
+
+**Bisakah saya menata beberapa sel secara bersamaan?**  
+Ya, ulangi koleksi sel dan terapkan gaya menggunakan loop.
+
+**Apa saja masalah umum saat mengakses tabel pivot?**  
+Pastikan buku kerja berisi tabel pivot sebelum mencoba mengakses untuk menghindari `NullPointerException`.
+
+**Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**  
+Pertimbangkan untuk membaca dan memproses data dalam potongan-potongan atau mengoptimalkan penggunaan memori dengan membuang objek segera.
+
+**Hol kaphatok támogatást, ha problémákba ütközöm?**  
+Látogatás [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9) untuk bantuan dari masyarakat dan para ahli.
+
 ## Erőforrás
 - **Dokumentáció:** Jelajahi lebih lanjut di [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)
 - **Letöltés:** Dapatkan versi terbaru [itt](https://releases.aspose.com/cells/java/)

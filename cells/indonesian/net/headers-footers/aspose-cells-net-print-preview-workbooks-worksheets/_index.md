@@ -141,16 +141,21 @@ Kami telah membahas cara menerapkan pratinjau cetak di buku kerja dan lembar ker
 Siap untuk melangkah lebih jauh? Cobalah menerapkan solusi ini dalam proyek Anda hari ini!
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells .NET-hez?**
-   - Pustaka lengkap yang memungkinkan pengembang mengelola file Excel secara terprogram dalam aplikasi .NET.
-2. **Dapatkah saya menggunakan Aspose.Cells tanpa pembelian jika kebutuhan saya terbatas?**
-   - Ya, Anda dapat memulai dengan versi uji coba gratis dan mengevaluasi fitur-fiturnya sebelum membeli lisensi penuh.
-3. **Apakah mungkin untuk menyesuaikan opsi cetak di Aspose.Cells?**
-   - Tentu saja! Anda dapat menyesuaikan berbagai pengaturan menggunakan `ImageOrPrintOptions` kelas yang sesuai dengan kebutuhan spesifik Anda.
-4. **Hogyan kezelhetek nagy Excel fájlokat az Aspose.Cells segítségével?**
-   - Manfaatkan praktik manajemen memori yang efisien dan pertimbangkan untuk memecah file besar menjadi segmen yang lebih kecil jika perlu.
-5. **Apakah ada batasan saat membuat pratinjau cetak?**
-   - Meskipun Aspose.Cells hebat, pastikan Anda mematuhi persyaratan lisensi untuk penggunaan komersial guna membuka kemampuan penuh.
+
+**Mi az Aspose.Cells .NET-hez?**  
+Pustaka lengkap yang memungkinkan pengembang mengelola file Excel secara terprogram dalam aplikasi .NET.
+
+**Dapatkah saya menggunakan Aspose.Cells tanpa pembelian jika kebutuhan saya terbatas?**  
+Ya, Anda dapat memulai dengan versi uji coba gratis dan mengevaluasi fitur-fiturnya sebelum membeli lisensi penuh.
+
+**Apakah mungkin untuk menyesuaikan opsi cetak di Aspose.Cells?**  
+Tentu saja! Anda dapat menyesuaikan berbagai pengaturan menggunakan `ImageOrPrintOptions` kelas yang sesuai dengan kebutuhan spesifik Anda.
+
+**Hogyan kezelhetek nagy Excel fájlokat az Aspose.Cells segítségével?**  
+Manfaatkan praktik manajemen memori yang efisien dan pertimbangkan untuk memecah file besar menjadi segmen yang lebih kecil jika perlu.
+
+**Apakah ada batasan saat membuat pratinjau cetak?**  
+Meskipun Aspose.Cells hebat, pastikan Anda mematuhi persyaratan lisensi untuk penggunaan komersial guna membuka kemampuan penuh.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/net/)

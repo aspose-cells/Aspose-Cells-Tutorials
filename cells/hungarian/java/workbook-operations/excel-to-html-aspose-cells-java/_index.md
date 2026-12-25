@@ -114,16 +114,21 @@ Az Aspose.Cells for Java használatával könnyedén konvertálhatsz Excel tábl
 Készen állsz a saját táblázataid konvertálására? Kezdd azzal, hogy integrálod a fent vázolt lépéseket a projektedbe még ma!
 
 ## GYIK szekció
-1. **Mire használják az Aspose.Cells for Java-t?**
-   - Ez egy olyan könyvtár, amely megkönnyíti az Excel fájlok létrehozását, kezelését és konvertálását Java alkalmazásokban.
-2. **Hogyan biztosíthatom, hogy a HTML kimenetem megtartsa a formázást?**
-   - Használat `HtmlSaveOptions` -vel `setPresentationPreference(true)` a HTML-fájl vizuális megjelenítésének javítása érdekében.
-3. **Az Aspose.Cells hatékonyan tudja kezelni a nagy Excel fájlokat?**
-   - Igen, streaming API-k használatával és a memóriakezelés optimalizálásával Java-ban.
-4. **Lehetséges több munkalapot külön HTML oldalakká konvertálni?**
-   - Bár itt közvetlenül nem tárgyaljuk, végigmehetsz az egyes munkalapokon, és egyenként mentheted őket a hozzájuk tartozó beállításokkal.
-5. **Hogyan oldhatom meg az Aspose.Cells gyakori problémáit?**
-   - Ellenőrizze a [Aspose támogatói fórum](https://forum.aspose.com/c/cells/9) megoldásokért, vagy forduljon az ügyfélszolgálatukhoz.
+
+**Mire használják az Aspose.Cells for Java-t?**  
+Ez egy olyan könyvtár, amely megkönnyíti az Excel fájlok létrehozását, kezelését és konvertálását Java alkalmazásokban.
+
+**Hogyan biztosíthatom, hogy a HTML kimenetem megtartsa a formázást?**  
+Használat `HtmlSaveOptions` -vel `setPresentationPreference(true)` a HTML-fájl vizuális megjelenítésének javítása érdekében.
+
+**Az Aspose.Cells hatékonyan tudja kezelni a nagy Excel fájlokat?**  
+Igen, streaming API-k használatával és a memóriakezelés optimalizálásával Java-ban.
+
+**Lehetséges több munkalapot külön HTML oldalakká konvertálni?**  
+Bár itt közvetlenül nem tárgyaljuk, végigmehetsz az egyes munkalapokon, és egyenként mentheted őket a hozzájuk tartozó beállításokkal.
+
+**Hogyan oldhatom meg az Aspose.Cells gyakori problémáit?**  
+Ellenőrizze a [Aspose támogatói fórum](https://forum.aspose.com/c/cells/9) megoldásokért, vagy forduljon az ügyfélszolgálatukhoz.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells Java referencia](https://reference.aspose.com/cells/java/)

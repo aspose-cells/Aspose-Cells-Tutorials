@@ -126,16 +126,22 @@ Houd bij het werken met grote datasets rekening met de volgende tips:
 Je beheerst nu het exporteren van Excel-sheets als afbeeldingen met Aspose.Cells voor Java. Deze vaardigheid stelt je in staat om complexe spreadsheets om te zetten in visueel aantrekkelijke afbeeldingen, geschikt voor presentaties of rapporten. Ontdek de andere functies van Aspose.Cells en overweeg om het te integreren met andere systemen voor verbeterde mogelijkheden voor gegevensbeheer.
 Klaar om deze oplossingen in uw projecten te implementeren? Probeer de meegeleverde codefragmenten en bekijk de verdere documentatie op [Aspose's documentatiepagina](https://reference.aspose.com/cells/java/).
 ## FAQ-sectie
-1. **Hoe verander ik het afbeeldingsformaat van JPEG naar PNG?**
-   - Bewerken `setImageType(ImageType.PNG);` in de configuratie van de afbeeldingsopties.
-2. **Kan ik meerdere werkbladen exporteren naar afzonderlijke afbeeldingen?**
-   - Ja, loop door elk werkblad met behulp van `getWorksheets().toArray()` en ze individueel weergeven.
-3. **Wat als mijn geëxporteerde afbeeldingen van lage kwaliteit zijn?**
-   - Verhoog de resolutie-instellingen voor een betere helderheid.
-4. **Hoe kan ik grote Excel-bestanden efficiënt verwerken met Aspose.Cells?**
-   - U kunt overwegen om werkbladen één voor één te laden of streamingfuncties te gebruiken om het geheugengebruik te beheren.
-5. **Kan dit proces geautomatiseerd worden in batch-scripts?**
-   - Ja, u kunt uw Java-code in shell- of batchscripts wikkelen voor automatiseringsdoeleinden.
+
+**Hoe verander ik het afbeeldingsformaat van JPEG naar PNG?**  
+Bewerken `setImageType(ImageType.PNG);` in de configuratie van de afbeeldingsopties.
+
+**Kan ik meerdere werkbladen exporteren naar afzonderlijke afbeeldingen?**  
+Ja, loop door elk werkblad met behulp van `getWorksheets().toArray()` en ze individueel weergeven.
+
+**Wat als mijn geëxporteerde afbeeldingen van lage kwaliteit zijn?**  
+Verhoog de resolutie-instellingen voor een betere helderheid.
+
+**Hoe kan ik grote Excel-bestanden efficiënt verwerken met Aspose.Cells?**  
+U kunt overwegen om werkbladen één voor één te laden of streamingfuncties te gebruiken om het geheugengebruik te beheren.
+
+**Kan dit proces geautomatiseerd worden in batch-scripts?**  
+Ja, u kunt uw Java-code in shell- of batchscripts wikkelen voor automatiseringsdoeleinden.
+
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/cells/java/)
 - [Download Aspose.Cellen](https://releases.aspose.com/cells/java/)

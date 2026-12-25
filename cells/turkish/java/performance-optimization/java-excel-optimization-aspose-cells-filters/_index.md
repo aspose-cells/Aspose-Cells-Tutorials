@@ -160,20 +160,20 @@ Java ve Excel işleme becerilerinizi bir üst seviyeye taşımaya hazır mısın
 
 ## SSS Bölümü
 
-1. **Java için Aspose.Cells ne için kullanılır?**
-   - Excel dosyalarını programlı olarak yönetmek ve düzenlemek için güçlü bir kütüphanedir; Excel verilerini okuma, yazma ve dönüştürme gibi özellikler sunar.
+**Java için Aspose.Cells ne için kullanılır?**  
+Excel dosyalarını programlı olarak yönetmek ve düzenlemek için güçlü bir kütüphanedir; Excel verilerini okuma, yazma ve dönüştürme gibi özellikler sunar.
 
-2. **Java projeme Aspose.Cells'i nasıl yüklerim?**
-   - Yukarıda gösterildiği gibi bağımlılığı eklemek için Maven veya Gradle'ı kullanın ve doğru sürümü belirttiğinizden emin olun.
+**Java projeme Aspose.Cells'i nasıl yüklerim?**  
+Yukarıda gösterildiği gibi bağımlılığı eklemek için Maven veya Gradle'ı kullanın ve doğru sürümü belirttiğinizden emin olun.
 
-3. **Bir çalışma sayfasında yalnızca belirli aralıkları yükleyebilir miyim?**
-   - Bu eğitim tüm sayfaları yüklemeye odaklansa da, Aspose.Cells gerektiğinde belirli hücre aralıklarının yüklenmesini de destekler.
+**Bir çalışma sayfasında yalnızca belirli aralıkları yükleyebilir miyim?**  
+Bu eğitim tüm sayfaları yüklemeye odaklansa da, Aspose.Cells gerektiğinde belirli hücre aralıklarının yüklenmesini de destekler.
 
-4. **Uygulamam bellek sorunları nedeniyle çökerse ne yapmalıyım?**
-   - Aynı anda yüklenen veri miktarını azaltmak için özel filtreler kullanmayı düşünün ve JVM bellek ayarlarını buna göre ayarlayın.
+**Uygulamam bellek sorunları nedeniyle çökerse ne yapmalıyım?**  
+Aynı anda yüklenen veri miktarını azaltmak için özel filtreler kullanmayı düşünün ve JVM bellek ayarlarını buna göre ayarlayın.
 
-5. **Aspose.Cells for Java hakkında daha fazla kaynağı nerede bulabilirim?**
-   - Ziyaret etmek [Aspose'un belgeleri](https://reference.aspose.com/cells/java/) Kapsamlı kılavuzlar ve örnekler için.
+**Aspose.Cells for Java hakkında daha fazla kaynağı nerede bulabilirim?**  
+Ziyaret etmek [Aspose'un belgeleri](https://reference.aspose.com/cells/java/) Kapsamlı kılavuzlar ve örnekler için.
 
 ## Kaynaklar
 

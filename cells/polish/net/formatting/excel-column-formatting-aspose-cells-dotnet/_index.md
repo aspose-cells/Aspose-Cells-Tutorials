@@ -163,16 +163,21 @@ Opanowałeś już sztukę formatowania kolumn w programie Excel przy użyciu Asp
 **Wezwanie do działania:** Spróbuj zastosować te techniki w swoich projektach, aby podnieść jakość prezentacji danych!
 
 ## Sekcja FAQ
-1. **Jak zastosować wiele stylów jednocześnie?**
-   - Użyj `StyleFlag` klasę, aby określić, które atrybuty stylu chcesz zastosować zbiorczo.
-2. **Czy Aspose.Cells może formatować wiersze i kolumny?**
-   - Tak, podobne metody są dostępne w przypadku formatowania wierszy za pomocą `Cells.Rows` kolekcja.
-3. **Czy można zapisywać pliki w innych formatach niż .xls?**
-   - Oczywiście! Aspose.Cells obsługuje różne formaty Excela, takie jak .xlsx i .xlsm, między innymi.
-4. **Co zrobić, jeśli podczas instalacji wystąpi błąd?**
-   - Upewnij się, że Twój projekt jest ukierunkowany na zgodną wersję środowiska .NET Framework i sprawdź, czy nie występują konflikty pakietów lub problemy z siecią.
-5. **W jaki sposób mogę jeszcze bardziej dostosować obramowania komórek?**
-   - Badać `BorderType` opcje takie jak TopBorder, LeftBorder itd., umożliwiające zastosowanie różnych stylów po różnych stronach komórek.
+
+**Jak zastosować wiele stylów jednocześnie?**  
+Użyj `StyleFlag` klasę, aby określić, które atrybuty stylu chcesz zastosować zbiorczo.
+
+**Czy Aspose.Cells może formatować wiersze i kolumny?**  
+Tak, podobne metody są dostępne w przypadku formatowania wierszy za pomocą `Cells.Rows` kolekcja.
+
+**Czy można zapisywać pliki w innych formatach niż .xls?**  
+Oczywiście! Aspose.Cells obsługuje różne formaty Excela, takie jak .xlsx i .xlsm, między innymi.
+
+**Co zrobić, jeśli podczas instalacji wystąpi błąd?**  
+Upewnij się, że Twój projekt jest ukierunkowany na zgodną wersję środowiska .NET Framework i sprawdź, czy nie występują konflikty pakietów lub problemy z siecią.
+
+**W jaki sposób mogę jeszcze bardziej dostosować obramowania komórek?**  
+Badać `BorderType` opcje takie jak TopBorder, LeftBorder itd., umożliwiające zastosowanie różnych stylów po różnych stronach komórek.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/cells/net/)

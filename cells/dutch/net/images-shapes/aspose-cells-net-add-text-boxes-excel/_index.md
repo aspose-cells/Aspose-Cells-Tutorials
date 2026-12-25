@@ -161,20 +161,20 @@ Experimenteer door deze technieken in uw projecten te integreren of verken meer 
 
 ## FAQ-sectie
 
-1. **Kan ik meerdere tekstvakken toevoegen?**
-   - Ja, gebruik `sheet.TextBoxes.Add()` herhaaldelijk met verschillende posities en namen.
-   
-2. **Hoe wijzig ik de eigenschappen van het tekstvak?**
-   - Toegang tot het tekstvak via index of naam en wijziging van eigenschappen zoals `.Text`, `.Width`, `.Height`.
-   
-3. **Is er een limiet aan het aantal tekstvakken dat ik kan toevoegen?**
-   - In de praktijk worden de beperkingen bepaald door de systeembronnen en prestatieoverwegingen.
+**Kan ik meerdere tekstvakken toevoegen?**  
+Ja, gebruik `sheet.TextBoxes.Add()` herhaaldelijk met verschillende posities en namen.
 
-4. **Wat moet ik doen als het tekstvak dat ik heb benoemd, niet wordt gevonden?**
-   - Controleer of de naam correct is gespeld en is ingesteld voordat u deze probeert te openen.
+**Hoe wijzig ik de eigenschappen van het tekstvak?**  
+Toegang tot het tekstvak via index of naam en wijziging van eigenschappen zoals `.Text`, `.Width`, `.Height`.
 
-5. **Kan ik dit gebruiken in een webapplicatie?**
-   - Ja, Aspose.Cells voor .NET kan worden geïntegreerd in server-side applicaties voor dynamische Excel-bestandsgeneratie.
+**Is er een limiet aan het aantal tekstvakken dat ik kan toevoegen?**  
+In de praktijk worden de beperkingen bepaald door de systeembronnen en prestatieoverwegingen.
+
+**Wat moet ik doen als het tekstvak dat ik heb benoemd, niet wordt gevonden?**  
+Controleer of de naam correct is gespeld en is ingesteld voordat u deze probeert te openen.
+
+**Kan ik dit gebruiken in een webapplicatie?**  
+Ja, Aspose.Cells voor .NET kan worden geïntegreerd in server-side applicaties voor dynamische Excel-bestandsgeneratie.
 
 ## Bronnen
 

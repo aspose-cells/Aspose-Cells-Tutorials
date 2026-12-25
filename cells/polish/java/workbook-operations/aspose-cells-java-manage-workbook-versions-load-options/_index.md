@@ -146,16 +146,21 @@ W tym samouczku zbadaliśmy, jak zarządzać wersjami skoroszytu i stosować okr
 Następne kroki obejmują eksperymentowanie z różnymi konfiguracjami lub integrowanie tych funkcji w większych projektach. Poznaj [Dokumentacja Aspose](https://reference.aspose.com/cells/java/) dla bardziej zaawansowanych możliwości.
 
 ## Sekcja FAQ
-1. **Jak sprawdzić, czy moja licencja Aspose.Cells jest ważna?**
-   - Upewnij się, że ścieżka do pliku licencji jest prawidłowo ustawiona i wywołaj `license.setLicense()` potwierdzić.
-2. **Czy mogę załadować wiele skoroszytów jednocześnie z różnymi filtrami?**
-   - Tak, skonfiguruj osobno `LoadOptions` wystąpienia dla każdego skoroszytu w razie potrzeby.
-3. **Co zrobić, jeśli nie uda się zapisać skoroszytu?**
-   - Sprawdź uprawnienia plików w katalogu wyjściowym i upewnij się, że jest wystarczająco dużo miejsca na dysku.
-4. **Jak mogę wykluczyć inne elementy, takie jak komentarze lub arkusze kalkulacyjne, podczas ładowania?**
-   - Użyj dodatkowych filtrów, takich jak `LoadDataFilterOptions.COMMENTS` w `LoadFilter`.
-5. **Jakie są korzyści ze stosowania Aspose.Cells do zarządzania wersjami?**
-   - Ułatwia śledzenie i zapewnia kompatybilność w różnych środowiskach.
+
+**Jak sprawdzić, czy moja licencja Aspose.Cells jest ważna?**  
+Upewnij się, że ścieżka do pliku licencji jest prawidłowo ustawiona i wywołaj `license.setLicense()` potwierdzić.
+
+**Czy mogę załadować wiele skoroszytów jednocześnie z różnymi filtrami?**  
+Tak, skonfiguruj osobno `LoadOptions` wystąpienia dla każdego skoroszytu w razie potrzeby.
+
+**Co zrobić, jeśli nie uda się zapisać skoroszytu?**  
+Sprawdź uprawnienia plików w katalogu wyjściowym i upewnij się, że jest wystarczająco dużo miejsca na dysku.
+
+**Jak mogę wykluczyć inne elementy, takie jak komentarze lub arkusze kalkulacyjne, podczas ładowania?**  
+Użyj dodatkowych filtrów, takich jak `LoadDataFilterOptions.COMMENTS` w `LoadFilter`.
+
+**Jakie są korzyści ze stosowania Aspose.Cells do zarządzania wersjami?**  
+Ułatwia śledzenie i zapewnia kompatybilność w różnych środowiskach.
 
 ## Zasoby
 - [Dokumentacja Aspose Cells](https://reference.aspose.com/cells/java/)

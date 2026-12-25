@@ -157,16 +157,20 @@ Implementálja ezt a megoldást a következő projektjében a dokumentumfeldolgo
 
 ## GYIK szekció
 
-1. **Hogyan alkalmazhatok alsó index formázást?**
-   - Hasonló a felső indexhez, halmaz `font.setSubscript(true)` a cella betűstílusán.
-2. **Módosíthatom a betűméretet és -színt a felső index mellett?**
-   - Igen, módosítsa a(z) egyéb tulajdonságait `Font` tárgy, mint például `setSize()` vagy `setColor()` a stílus beállítása előtt.
-3. **Mi van, ha a munkafüzetem nem menti el megfelelően?**
-   - Győződjön meg arról, hogy rendelkezik írási jogosultságokkal ahhoz a könyvtárhoz, ahová az alkalmazás megpróbálja menteni a fájlt.
-4. **Hogyan alkalmazhatok felső indexet cellatartományra?**
-   - Ismételje meg a kívánt cellatartományt, és alkalmazza a stílusokat egyenként.
-5. **Ingyenes az Aspose.Cells?**
-   - Ingyenes próbaverziót kínál korlátozásokkal. A teljes hozzáféréshez érdemes licencet vásárolni.
+**Hogyan alkalmazhatok alsó index formázást?**  
+Hasonló a felső indexhez, halmaz `font.setSubscript(true)` a cella betűstílusán.
+
+**Módosíthatom a betűméretet és -színt a felső index mellett?**  
+Igen, módosítsa a(z) egyéb tulajdonságait `Font` tárgy, mint például `setSize()` vagy `setColor()` a stílus beállítása előtt.
+
+**Mi van, ha a munkafüzetem nem menti el megfelelően?**  
+Győződjön meg arról, hogy rendelkezik írási jogosultságokkal ahhoz a könyvtárhoz, ahová az alkalmazás megpróbálja menteni a fájlt.
+
+**Hogyan alkalmazhatok felső indexet cellatartományra?**  
+Ismételje meg a kívánt cellatartományt, és alkalmazza a stílusokat egyenként.
+
+**Ingyenes az Aspose.Cells?**  
+Ingyenes próbaverziót kínál korlátozásokkal. A teljes hozzáféréshez érdemes licencet vásárolni.
 
 ## Erőforrás
 

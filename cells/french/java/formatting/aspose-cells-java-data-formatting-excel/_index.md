@@ -148,16 +148,20 @@ Vous savez maintenant comment appliquer des formats numériques et de date perso
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Cells pour Java ?**
-   - Une bibliothèque pour gérer les fichiers Excel par programmation en Java.
-2. **Comment formater plusieurs lignes avec le même style ?**
-   - Parcourez chaque rangée et appliquez le style en utilisant le `applyStyle` méthode.
-3. **Puis-je utiliser cette bibliothèque sans acheter de licence ?**
-   - Oui, vous pouvez commencer par un essai gratuit pour explorer ses fonctionnalités.
-4. **Est-il possible de formater des feuilles entières à la fois ?**
-   - Bien que cela ne soit pas directement pris en charge pour des feuilles entières, appliquez efficacement des styles aux lignes ou aux colonnes.
-5. **Quelle est la configuration système requise pour utiliser Aspose.Cells ?**
-   - Un environnement Java compatible (JDK 8+) et un IDE comme IntelliJ IDEA ou Eclipse.
+**Qu'est-ce qu'Aspose.Cells pour Java ?**  
+Une bibliothèque pour gérer les fichiers Excel par programmation en Java.
+
+**Comment formater plusieurs lignes avec le même style ?**  
+Parcourez chaque rangée et appliquez le style en utilisant le `applyStyle` méthode.
+
+**Puis-je utiliser cette bibliothèque sans acheter de licence ?**  
+Oui, vous pouvez commencer par un essai gratuit pour explorer ses fonctionnalités.
+
+**Est-il possible de formater des feuilles entières à la fois ?**  
+Bien que cela ne soit pas directement pris en charge pour des feuilles entières, appliquez efficacement des styles aux lignes ou aux colonnes.
+
+**Quelle est la configuration système requise pour utiliser Aspose.Cells ?**  
+Un environnement Java compatible (JDK 8+) et un IDE comme IntelliJ IDEA ou Eclipse.
 
 ## Ressources
 

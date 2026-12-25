@@ -138,20 +138,20 @@ Jelajahi fitur Aspose.Cells lainnya seperti membuat bagan dinamis atau mengotoma
 
 ## GYIK szekció
 
-1. **Apa itu slicer di Excel?**
-   - Slicer adalah filter visual yang memungkinkan pengguna untuk dengan mudah memfilter data dalam tabel pivot dengan mengklik item yang ingin disertakan atau dikecualikan.
+**Apa itu slicer di Excel?**  
+Slicer adalah filter visual yang memungkinkan pengguna untuk dengan mudah memfilter data dalam tabel pivot dengan mengklik item yang ingin disertakan atau dikecualikan.
 
-2. **Bisakah saya menghapus beberapa pemotong sekaligus dengan Aspose.Cells untuk .NET?**
-   - Ya, ulangi lagi `Slicers` gyűjtés és felhasználás `Remove` metode dalam satu lingkaran.
+**Bisakah saya menghapus beberapa pemotong sekaligus dengan Aspose.Cells untuk .NET?**  
+Ya, ulangi lagi `Slicers` gyűjtés és felhasználás `Remove` metode dalam satu lingkaran.
 
-3. **Apakah ada biaya lisensi untuk menggunakan Aspose.Cells untuk .NET?**
-   - Uji coba gratis tersedia; namun, pertimbangkan untuk memperoleh lisensi sementara atau penuh untuk fitur yang diperluas.
+**Apakah ada biaya lisensi untuk menggunakan Aspose.Cells untuk .NET?**  
+Uji coba gratis tersedia; namun, pertimbangkan untuk memperoleh lisensi sementara atau penuh untuk fitur yang diperluas.
 
-4. **Bagaimana cara menangani kesalahan saat melepas pemotong?**
-   - Pastikan jalur buku kerja dan lembar kerja sudah benar dan verifikasi bahwa pemotong ada sebelum mencoba menghapusnya.
+**Bagaimana cara menangani kesalahan saat melepas pemotong?**  
+Pastikan jalur buku kerja dan lembar kerja sudah benar dan verifikasi bahwa pemotong ada sebelum mencoba menghapusnya.
 
-5. **Bisakah Aspose.Cells digunakan di lingkungan non-.NET?**
-   - Aspose.Cells dirancang untuk aplikasi .NET, tetapi ada pustaka yang setara untuk platform lain seperti Java atau Python.
+**Bisakah Aspose.Cells digunakan di lingkungan non-.NET?**  
+Aspose.Cells dirancang untuk aplikasi .NET, tetapi ada pustaka yang setara untuk platform lain seperti Java atau Python.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

@@ -211,16 +211,21 @@ Vous maîtrisez désormais la définition de formules matricielles, l'applicatio
 Prêt à passer à l'étape suivante ? Explorez des sujets plus avancés ou intégrez ces solutions à vos projets actuels !
 
 ## Section FAQ
-1. **Qu'est-ce qu'une formule matricielle dans Excel ?**
-   - Les formules matricielles effectuent plusieurs calculs sur un ou plusieurs éléments d'une plage.
-2. **Comment appliquer des styles numériques à l'aide d'Aspose.Cells ?**
-   - Utilisez le `setNumber` méthode sur l'objet de style d'une cellule pour le formater.
-3. **Puis-je personnaliser la logique de calcul avec Aspose.Cells ?**
-   - Oui, en configurant des fonctions personnalisées et en utilisant `CalculationOptions`.
-4. **Quels sont les avantages du mode de calcul manuel ?**
-   - Il améliore les performances en évitant les recalculs inutiles.
-5. **Comment enregistrer un classeur au format PDF à l'aide d'Aspose.Cells ?**
-   - Utilisez le `save` méthode avec l'extension de fichier appropriée (`.pdf`).
+
+**Qu'est-ce qu'une formule matricielle dans Excel ?**  
+Les formules matricielles effectuent plusieurs calculs sur un ou plusieurs éléments d'une plage.
+
+**Comment appliquer des styles numériques à l'aide d'Aspose.Cells ?**  
+Utilisez le `setNumber` méthode sur l'objet de style d'une cellule pour le formater.
+
+**Puis-je personnaliser la logique de calcul avec Aspose.Cells ?**  
+Oui, en configurant des fonctions personnalisées et en utilisant `CalculationOptions`.
+
+**Quels sont les avantages du mode de calcul manuel ?**  
+Il améliore les performances en évitant les recalculs inutiles.
+
+**Comment enregistrer un classeur au format PDF à l'aide d'Aspose.Cells ?**  
+Utilisez le `save` méthode avec l'extension de fichier appropriée (`.pdf`).
 
 ## Ressources
 - [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/java/)

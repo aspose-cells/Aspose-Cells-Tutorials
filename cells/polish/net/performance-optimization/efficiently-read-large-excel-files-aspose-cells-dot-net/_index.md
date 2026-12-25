@@ -124,16 +124,21 @@ Dzięki temu przewodnikowi nauczyłeś się, jak wydajnie odczytywać duże plik
 Zachęcamy do wdrożenia tego rozwiązania w swoich projektach i odkrycia pełnego potencjału Aspose.Cells!
 
 ## Sekcja FAQ
-1. **W jaki sposób Aspose.Cells obsługuje bardzo duże pliki Excela?**
-   - Wykorzystuje zoptymalizowane ustawienia pamięci w celu efektywnego ładowania danych bez przeciążania zasobów systemowych.
-2. **Jakie są najczęstsze problemy przy odczycie dużych plików Excela?**
-   - Problemy mogą obejmować długi czas przetwarzania lub awarie aplikacji spowodowane niewystarczającym zarządzaniem pamięcią.
-3. **Czy mogę używać Aspose.Cells w projekcie komercyjnym?**
-   - Tak, po zakupieniu odpowiedniej licencji na stronie internetowej Aspose.
-4. **Czy konieczne jest ręczne usuwanie obiektów podczas korzystania z Aspose.Cells?**
-   - Dobrą praktyką jest dzwonienie `Dispose()` na obiektach w celu efektywnego zarządzania pamięcią.
-5. **Jak mogę jeszcze bardziej usprawnić pracę z dużymi plikami Excela?**
-   - Rozważ załadowanie tylko niezbędnych danych i użyj najnowszej wersji Aspose.Cells, aby zwiększyć wydajność.
+
+**W jaki sposób Aspose.Cells obsługuje bardzo duże pliki Excela?**  
+Wykorzystuje zoptymalizowane ustawienia pamięci w celu efektywnego ładowania danych bez przeciążania zasobów systemowych.
+
+**Jakie są najczęstsze problemy przy odczycie dużych plików Excela?**  
+Problemy mogą obejmować długi czas przetwarzania lub awarie aplikacji spowodowane niewystarczającym zarządzaniem pamięcią.
+
+**Czy mogę używać Aspose.Cells w projekcie komercyjnym?**  
+Tak, po zakupieniu odpowiedniej licencji na stronie internetowej Aspose.
+
+**Czy konieczne jest ręczne usuwanie obiektów podczas korzystania z Aspose.Cells?**  
+Dobrą praktyką jest dzwonienie `Dispose()` na obiektach w celu efektywnego zarządzania pamięcią.
+
+**Jak mogę jeszcze bardziej usprawnić pracę z dużymi plikami Excela?**  
+Rozważ załadowanie tylko niezbędnych danych i użyj najnowszej wersji Aspose.Cells, aby zwiększyć wydajność.
 
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

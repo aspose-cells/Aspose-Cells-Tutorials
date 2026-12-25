@@ -151,20 +151,20 @@ Du har nu bemästrat konverteringen av Excel-ark till SVG-format med hjälp av A
 
 ## FAQ-sektion
 
-1. **Kan jag konvertera flera Excel-filer samtidigt?**
-   - Ja, loopa igenom filerna och använd samma logik.
+**Kan jag konvertera flera Excel-filer samtidigt?**  
+Ja, loopa igenom filerna och använd samma logik.
 
-2. **Vad händer om min SVG inte visas korrekt på en webbplats?**
-   - Kontrollera om det finns några CSS- eller HTML-begränsningar som kan påverka renderingen.
+**Vad händer om min SVG inte visas korrekt på en webbplats?**  
+Kontrollera om det finns några CSS- eller HTML-begränsningar som kan påverka renderingen.
 
-3. **Hur hanterar jag stora arbetsböcker effektivt?**
-   - Bearbeta ark individuellt för att hantera minnesanvändningen effektivt.
+**Hur hanterar jag stora arbetsböcker effektivt?**  
+Bearbeta ark individuellt för att hantera minnesanvändningen effektivt.
 
-4. **Är Aspose.Cells gratis att använda?**
-   - En testversion finns tillgänglig, men du kan behöva en licens för produktionsanvändning.
+**Är Aspose.Cells gratis att använda?**  
+En testversion finns tillgänglig, men du kan behöva en licens för produktionsanvändning.
 
-5. **Vilka andra format kan Aspose.Cells exportera till?**
-   - Förutom SVG stöder den PDF, HTML och många fler format.
+**Vilka andra format kan Aspose.Cells exportera till?**  
+Förutom SVG stöder den PDF, HTML och många fler format.
 
 ## Resurser
 

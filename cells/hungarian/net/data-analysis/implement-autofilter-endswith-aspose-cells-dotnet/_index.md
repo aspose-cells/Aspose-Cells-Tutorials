@@ -130,16 +130,21 @@ Most már megtanultad, hogyan implementálhatod az Excel Autofilter "EndsWith" f
 Következő lépésként kísérletezzen különböző szűrőfeltételekkel, vagy integrálja ezt a funkciót nagyobb alkalmazásokba, hogy lássa, hogyan egyszerűsítheti a munkafolyamatait.
 
 ## GYIK szekció
-1. **Használhatom az automatikus szűrőt az elsőn kívüli oszlopokhoz is?**
-   - Igen! Módosítsa az oszlopindexet a következőben: `worksheet.AutoFilter.Custom(0,...)` ennek megfelelően.
-2. **Hogyan alkalmazhatok egyszerre több szűrőfeltételt?**
-   - Használd a `Add` módszer különböző szűrők kombinálására logikai operátorok, például ÉS/VAGY használatával.
-3. **Mi van, ha az adathalmazom kivételesen nagy?**
-   - Fontolja meg az adatok darabokban történő feldolgozását, vagy a szűrőlogika optimalizálását a teljesítmény érdekében.
-4. **Ingyenesen használható az Aspose.Cells?**
-   - Ingyenes próbaverzió érhető el, de a teljes funkcionalitás eléréséhez licenc szükséges.
-5. **Alkalmazhatok szűrőket a karakterlánc pontos hosszának ismerete nélkül?**
-   - Az automatikus szűrő úgy lett kialakítva, hogy adott feltételekkel, például az „EndsWith”-tel működjön, ezért győződjön meg arról, hogy a feltételek megfelelnek a várt adatmintáknak.
+
+**Használhatom az automatikus szűrőt az elsőn kívüli oszlopokhoz is?**  
+Igen! Módosítsa az oszlopindexet a következőben: `worksheet.AutoFilter.Custom(0,...)` ennek megfelelően.
+
+**Hogyan alkalmazhatok egyszerre több szűrőfeltételt?**  
+Használd a `Add` módszer különböző szűrők kombinálására logikai operátorok, például ÉS/VAGY használatával.
+
+**Mi van, ha az adathalmazom kivételesen nagy?**  
+Fontolja meg az adatok darabokban történő feldolgozását, vagy a szűrőlogika optimalizálását a teljesítmény érdekében.
+
+**Ingyenesen használható az Aspose.Cells?**  
+Ingyenes próbaverzió érhető el, de a teljes funkcionalitás eléréséhez licenc szükséges.
+
+**Alkalmazhatok szűrőket a karakterlánc pontos hosszának ismerete nélkül?**  
+Az automatikus szűrő úgy lett kialakítva, hogy adott feltételekkel, például az „EndsWith”-tel működjön, ezért győződjön meg arról, hogy a feltételek megfelelnek a várt adatmintáknak.
 
 ## Erőforrás
 További információkért és támogatásért:

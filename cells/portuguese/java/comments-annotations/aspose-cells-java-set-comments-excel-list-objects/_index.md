@@ -144,16 +144,21 @@ Parabéns! Você aprendeu a definir comentários em objetos de lista do Excel us
 **Próximos passos:** Tente implementar esses recursos em seus projetos para otimizar os processos de gerenciamento de dados.
 
 ## Seção de perguntas frequentes
-1. **Como posso solicitar uma licença para o Aspose.Cells?**
-   - Baixe o arquivo de licença e use o `License` classe como mostrado anteriormente.
-2. **Posso definir comentários em vários objetos de lista ao mesmo tempo?**
-   - Sim, itere sobre todos os objetos da lista na sua planilha usando um loop.
-3. **Quais são os problemas comuns ao definir comentários?**
-   - Certifique-se de que a pasta de trabalho não seja somente leitura e verifique se há diretórios de dados válidos.
-4. **O Aspose.Cells é compatível com outras estruturas Java?**
-   - Com certeza! Integra-se bem com Maven, Gradle e vários IDEs.
-5. **Como lidar com grandes conjuntos de dados de forma eficiente?**
-   - Utilize o processamento em lote e gerencie as configurações de memória adequadamente.
+
+**Como posso solicitar uma licença para o Aspose.Cells?**  
+Baixe o arquivo de licença e use o `License` classe como mostrado anteriormente.
+
+**Posso definir comentários em vários objetos de lista ao mesmo tempo?**  
+Sim, itere sobre todos os objetos da lista na sua planilha usando um loop.
+
+**Quais são os problemas comuns ao definir comentários?**  
+Certifique-se de que a pasta de trabalho não seja somente leitura e verifique se há diretórios de dados válidos.
+
+**O Aspose.Cells é compatível com outras estruturas Java?**  
+Com certeza! Integra-se bem com Maven, Gradle e vários IDEs.
+
+**Como lidar com grandes conjuntos de dados de forma eficiente?**  
+Utilize o processamento em lote e gerencie as configurações de memória adequadamente.
 
 ## Recursos
 - [Documentação do Aspose.Cells](https://reference.aspose.com/cells/java/)

@@ -110,16 +110,22 @@ Podczas korzystania z Aspose.Cells optymalizacja wydajności jest kluczowa:
 Masz teraz podstawową wiedzę na temat tworzenia i zapisywania skoroszytów programu Excel przy użyciu Aspose.Cells w Javie. Aby jeszcze bardziej rozwinąć swoje umiejętności, zapoznaj się z dodatkowymi funkcjami, takimi jak obliczanie formuł, tworzenie wykresów i opcje stylów dostępne w bibliotece.
 Kolejne kroki mogą obejmować integrację tych funkcjonalności w ramach większych projektów lub poszukiwanie innych bibliotek w celu znalezienia kompleksowych rozwiązań do zarządzania danymi.
 ## Sekcja FAQ
-1. **Czym jest Aspose.Cells dla Java?**
-   - Jest to biblioteka umożliwiająca manipulowanie plikami Excela w aplikacjach Java.
-2. **Jak zainstalować Aspose.Cells za pomocą Gradle?**
-   - Dodaj `aspose-cells` zależność od ciebie `build.gradle`.
-3. **Czy mogę tworzyć wykresy za pomocą Aspose.Cells?**
-   - Tak, obsługuje tworzenie i dostosowywanie wykresów.
-4. **Czy istnieje darmowa wersja Aspose.Cells?**
-   - Dostępna jest licencja próbna umożliwiająca przetestowanie wszystkich funkcji bez ograniczeń.
-5. **Jak radzić sobie z błędami podczas zapisywania skoroszytów?**
-   - Sprawdź, czy ścieżka do katalogu wyjściowego jest prawidłowa i czy posiadasz uprawnienia do zapisu.
+
+**Czym jest Aspose.Cells dla Java?**  
+Jest to biblioteka umożliwiająca manipulowanie plikami Excela w aplikacjach Java.
+
+**Jak zainstalować Aspose.Cells za pomocą Gradle?**  
+Dodaj `aspose-cells` zależność od ciebie `build.gradle`.
+
+**Czy mogę tworzyć wykresy za pomocą Aspose.Cells?**  
+Tak, obsługuje tworzenie i dostosowywanie wykresów.
+
+**Czy istnieje darmowa wersja Aspose.Cells?**  
+Dostępna jest licencja próbna umożliwiająca przetestowanie wszystkich funkcji bez ograniczeń.
+
+**Jak radzić sobie z błędami podczas zapisywania skoroszytów?**  
+Sprawdź, czy ścieżka do katalogu wyjściowego jest prawidłowa i czy posiadasz uprawnienia do zapisu.
+
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/cells/java/)
 - [Pobierać](https://releases.aspose.com/cells/java/)

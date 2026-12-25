@@ -137,16 +137,20 @@ Daha fazla keşif için Aspose.Cells'in daha gelişmiş özelliklerini incelemey
 
 ## SSS Bölümü
 
-1. **Aspose.Cells for .NET nedir?**
-   - .NET uygulamalarında Excel dosyalarını programlı olarak işlemek için tasarlanmış bir kütüphane.
-2. **Aspose.Cells ile büyük Excel dosyalarını nasıl işlerim?**
-   - Verileri parçalar halinde işleyin ve verimli bellek yönetimi uygulamalarının takip edildiğinden emin olun.
-3. **Lisans olmadan Aspose.Cells'i üretim amaçlı kullanabilir miyim?**
-   - Deneme süresinden sonra ticari kullanım için geçici veya satın alınmış lisans gerekmektedir.
-4. **Ya grafik endeksim yoksa?**
-   - Çalışma zamanı hatalarından kaçınmak için, kodunuzun erişmeden önce grafiğin var olup olmadığını kontrol ettiğinden emin olun.
-5. **Eksen etiketlerini daha fazla nasıl özelleştirebilirim?**
-   - Grafik öğelerinin ayrıntılı özelleştirilmesine olanak tanıyan yöntemler için Aspose.Cells belgelerini inceleyin.
+**Aspose.Cells for .NET nedir?**  
+.NET uygulamalarında Excel dosyalarını programlı olarak işlemek için tasarlanmış bir kütüphane.
+
+**Aspose.Cells ile büyük Excel dosyalarını nasıl işlerim?**  
+Verileri parçalar halinde işleyin ve verimli bellek yönetimi uygulamalarının takip edildiğinden emin olun.
+
+**Lisans olmadan Aspose.Cells'i üretim amaçlı kullanabilir miyim?**  
+Deneme süresinden sonra ticari kullanım için geçici veya satın alınmış lisans gerekmektedir.
+
+**Ya grafik endeksim yoksa?**  
+Çalışma zamanı hatalarından kaçınmak için, kodunuzun erişmeden önce grafiğin var olup olmadığını kontrol ettiğinden emin olun.
+
+**Eksen etiketlerini daha fazla nasıl özelleştirebilirim?**  
+Grafik öğelerinin ayrıntılı özelleştirilmesine olanak tanıyan yöntemler için Aspose.Cells belgelerini inceleyin.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/)

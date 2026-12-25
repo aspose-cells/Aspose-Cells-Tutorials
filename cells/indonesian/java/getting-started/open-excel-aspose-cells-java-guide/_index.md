@@ -123,19 +123,19 @@ Siap untuk memulai? Coba terapkan langkah-langkah ini pada proyek Java Anda beri
 
 ## GYIK szekció
 
-1. **Ingyenesen használhatom az Aspose.Cells-t?**
-   - Ya, Anda bisa mendapatkan lisensi sementara atau mencoba perpustakaan dengan batasan selama masa uji cobanya.
+**Ingyenesen használhatom az Aspose.Cells-t?**  
+Ya, Anda bisa mendapatkan lisensi sementara atau mencoba perpustakaan dengan batasan selama masa uji cobanya.
 
-2. **Format Excel apa yang didukung oleh Aspose.Cells?**
-   - Mendukung file .xls dan .xlsx, antara lain.
+**Format Excel apa yang didukung oleh Aspose.Cells?**  
+Mendukung file .xls dan .xlsx, antara lain.
 
-3. **Bagaimana cara menangani kumpulan data besar secara efisien?**
-   - Gunakan aliran untuk mengelola penggunaan memori secara efektif.
+**Bagaimana cara menangani kumpulan data besar secara efisien?**  
+Gunakan aliran untuk mengelola penggunaan memori secara efektif.
 
-4. **Apakah Aspose.Cells kompatibel dengan semua versi Java?**
-   - Bekerja paling baik dengan JDK 8 atau lebih tinggi.
+**Apakah Aspose.Cells kompatibel dengan semua versi Java?**  
+Bekerja paling baik dengan JDK 8 atau lebih tinggi.
 
-5. **Bagaimana jika berkas Excel saya dilindungi kata sandi?**
-   - Aspose.Cells dapat membuka kunci berkas menggunakan pemanggilan metode yang tepat.
+**Bagaimana jika berkas Excel saya dilindungi kata sandi?**  
+Aspose.Cells dapat membuka kunci berkas menggunakan pemanggilan metode yang tepat.
 
 Untuk informasi lebih rinci, lihat [Aspose dokumentáció](https://reference.aspose.com/cells/java/) dan jelajahi sumber daya tambahan untuk memperluas pemahaman Anda tentang pustaka hebat ini.

@@ -153,16 +153,21 @@ Dans ce guide, vous avez appris à charger, trier par couleur et enregistrer des
 Explorez les fonctionnalités supplémentaires d'Aspose.Cells, telles que le filtrage des données et la génération de graphiques, pour améliorer davantage vos applications.
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Cells ?**
-   - Une bibliothèque puissante pour manipuler des fichiers Excel en Java.
-2. **Puis-je trier selon d'autres critères que la couleur ?**
-   - Oui, vous pouvez trier en fonction du texte, des nombres, des dates, etc.
-3. **Comment gérer efficacement de grands ensembles de données ?**
-   - Optimisez les plages de tri et gérez efficacement l'utilisation de la mémoire.
-4. **Que faire si les couleurs des cellules ne sont pas cohérentes dans mes données ?**
-   - Assurez l’uniformité de votre ensemble de données avant d’appliquer le tri basé sur les couleurs.
-5. **Existe-t-il une limite au nombre de fichiers que je peux traiter avec Aspose.Cells ?**
-   - La capacité de traitement dépend des ressources système ; optimisez-la pour les grands ensembles de données.
+
+**Qu'est-ce qu'Aspose.Cells ?**  
+Une bibliothèque puissante pour manipuler des fichiers Excel en Java.
+
+**Puis-je trier selon d'autres critères que la couleur ?**  
+Oui, vous pouvez trier en fonction du texte, des nombres, des dates, etc.
+
+**Comment gérer efficacement de grands ensembles de données ?**  
+Optimisez les plages de tri et gérez efficacement l'utilisation de la mémoire.
+
+**Que faire si les couleurs des cellules ne sont pas cohérentes dans mes données ?**  
+Assurez l’uniformité de votre ensemble de données avant d’appliquer le tri basé sur les couleurs.
+
+**Existe-t-il une limite au nombre de fichiers que je peux traiter avec Aspose.Cells ?**  
+La capacité de traitement dépend des ressources système ; optimisez-la pour les grands ensembles de données.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/cells/java/)

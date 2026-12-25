@@ -195,20 +195,20 @@ Artık Java'da Aspose.Cells kullanarak Excel çalışma kitaplarının nasıl ol
 
 ## SSS Bölümü
 
-1. **Java için Aspose.Cells'i nasıl kullanmaya başlarım?**
-   - Maven veya Gradle aracılığıyla projenize kütüphaneyi ekleyerek başlayın ve keşfedin [Aspose belgeleri](https://reference.aspose.com/cells/java/).
+**Java için Aspose.Cells'i nasıl kullanmaya başlarım?**  
+Maven veya Gradle aracılığıyla projenize kütüphaneyi ekleyerek başlayın ve keşfedin [Aspose belgeleri](https://reference.aspose.com/cells/java/).
 
-2. **Aspose.Cells'i ticari bir uygulamada kullanabilir miyim?**
-   - Evet, ancak uzun süreli kullanım için lisans satın almanız gerekecektir.
+**Aspose.Cells'i ticari bir uygulamada kullanabilir miyim?**  
+Evet, ancak uzun süreli kullanım için lisans satın almanız gerekecektir.
 
-3. **Aspose.Cells kullanırken karşılaşılan yaygın sorunlar nelerdir?**
-   - Yaygın sorunlar arasında yanlış kitaplık sürümleri veya uygunsuz başlatma yer alır. Kurulumunuzun dokümantasyon yönergeleriyle eşleştiğinden emin olun.
+**Aspose.Cells kullanırken karşılaşılan yaygın sorunlar nelerdir?**  
+Yaygın sorunlar arasında yanlış kitaplık sürümleri veya uygunsuz başlatma yer alır. Kurulumunuzun dokümantasyon yönergeleriyle eşleştiğinden emin olun.
 
-4. **Büyük Excel dosyalarında performansı nasıl optimize edebilirim?**
-   - Akış API'lerini kullanın ve nesneleri doğru şekilde bertaraf ederek belleği yönetin.
+**Büyük Excel dosyalarında performansı nasıl optimize edebilirim?**  
+Akış API'lerini kullanın ve nesneleri doğru şekilde bertaraf ederek belleği yönetin.
 
-5. **Sorun giderme için destek mevcut mu?**
-   - Aspose bir teklif sunuyor [destek forumu](https://forum.aspose.com/c/cells/9) Topluluk ve geliştiricilerden soru sorabileceğiniz ve yardım alabileceğiniz bir yer.
+**Sorun giderme için destek mevcut mu?**  
+Aspose bir teklif sunuyor [destek forumu](https://forum.aspose.com/c/cells/9) Topluluk ve geliştiricilerden soru sorabileceğiniz ve yardım alabileceğiniz bir yer.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/java/)

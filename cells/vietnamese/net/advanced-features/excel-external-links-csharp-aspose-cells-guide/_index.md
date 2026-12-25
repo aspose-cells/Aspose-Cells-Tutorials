@@ -121,16 +121,21 @@ Khám phá các tính năng bổ sung của Aspose.Cells, chẳng hạn như t�
 Sẵn sàng nâng cao kỹ năng của bạn hơn nữa? Áp dụng các kỹ thuật này vào dự án của bạn ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Cells là gì?**
-   - Một thư viện để quản lý các tập tin Excel theo chương trình.
-2. **Làm thế nào để xử lý các tập dữ liệu lớn có liên kết ngoài?**
-   - Tối ưu hóa cài đặt bộ nhớ và xử lý dữ liệu theo từng phần.
-3. **Tôi có thể sử dụng Aspose.Cells trong các dự án .NET Core không?**
-   - Có, nó hỗ trợ cả .NET Framework và .NET Core.
-4. **Những lỗi thường gặp khi làm việc với liên kết ngoài là gì?**
-   - Các tệp bị thiếu hoặc đường dẫn không chính xác có thể gây ra sự cố.
-5. **Tôi có thể xin giấy phép phát triển tạm thời như thế nào?**
-   - Yêu cầu một bản từ trang web Aspose để mở khóa đầy đủ tính năng trong quá trình thử nghiệm.
+
+**Aspose.Cells là gì?**  
+Một thư viện để quản lý các tập tin Excel theo chương trình.
+
+**Làm thế nào để xử lý các tập dữ liệu lớn có liên kết ngoài?**  
+Tối ưu hóa cài đặt bộ nhớ và xử lý dữ liệu theo từng phần.
+
+**Tôi có thể sử dụng Aspose.Cells trong các dự án .NET Core không?**  
+Có, nó hỗ trợ cả .NET Framework và .NET Core.
+
+**Những lỗi thường gặp khi làm việc với liên kết ngoài là gì?**  
+Các tệp bị thiếu hoặc đường dẫn không chính xác có thể gây ra sự cố.
+
+**Tôi có thể xin giấy phép phát triển tạm thời như thế nào?**  
+Yêu cầu một bản từ trang web Aspose để mở khóa đầy đủ tính năng trong quá trình thử nghiệm.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/cells/net/)

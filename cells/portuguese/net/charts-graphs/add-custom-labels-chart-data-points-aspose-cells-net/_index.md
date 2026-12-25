@@ -162,20 +162,21 @@ Agora você aprendeu a adicionar rótulos personalizados a pontos de dados em um
 Tente implementar esta solução em seus projetos e experimente diferentes tipos e configurações de gráficos!
 
 ## Seção de perguntas frequentes
-1. **O que é Aspose.Cells para .NET?**  
-   É uma biblioteca que permite aos desenvolvedores trabalhar com arquivos do Excel programaticamente, oferecendo recursos como leitura, escrita e modificação de planilhas.
 
-2. **Posso adicionar rótulos a todos os tipos de gráficos no Aspose.Cells?**  
-   Sim, você pode personalizar rótulos de pontos de dados em vários tipos de gráficos, incluindo gráficos de barras, linhas, pizza e dispersão.
+**O que é Aspose.Cells para .NET?**  
+É uma biblioteca que permite aos desenvolvedores trabalhar com arquivos do Excel programaticamente, oferecendo recursos como leitura, escrita e modificação de planilhas.
 
-3. **Como lidar com grandes conjuntos de dados ao adicionar rótulos personalizados?**  
-   Otimize o desempenho processando dados de forma eficiente e usando os recursos do Aspose.Cells projetados para lidar com arquivos grandes.
+**Posso adicionar rótulos a todos os tipos de gráficos no Aspose.Cells?**  
+Sim, você pode personalizar rótulos de pontos de dados em vários tipos de gráficos, incluindo gráficos de barras, linhas, pizza e dispersão.
 
-4. **Existe um limite para o número de etiquetas personalizadas que posso adicionar?**  
-   Não há limites explícitos, mas você deve estar ciente das restrições de linhas e células do Excel ao lidar com conjuntos de dados extensos.
+**Como lidar com grandes conjuntos de dados ao adicionar rótulos personalizados?**  
+Otimize o desempenho processando dados de forma eficiente e usando os recursos do Aspose.Cells projetados para lidar com arquivos grandes.
 
-5. **Posso alterar a formatação de rótulos no Aspose.Cells?**  
-   Sim, o Aspose.Cells oferece opções para modificar fontes, cores e posições de rótulos para atender às suas necessidades de estilo.
+**Existe um limite para o número de etiquetas personalizadas que posso adicionar?**  
+Não há limites explícitos, mas você deve estar ciente das restrições de linhas e células do Excel ao lidar com conjuntos de dados extensos.
+
+**Posso alterar a formatação de rótulos no Aspose.Cells?**  
+Sim, o Aspose.Cells oferece opções para modificar fontes, cores e posições de rótulos para atender às suas necessidades de estilo.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/cells/net/)

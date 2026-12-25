@@ -130,16 +130,21 @@ Anda kini telah mempelajari cara menerapkan Excel Autofilter "EndsWith" mengguna
 Sebagai langkah berikutnya, bereksperimenlah dengan kriteria filter yang berbeda atau integrasikan fungsi ini ke dalam aplikasi yang lebih besar untuk melihat bagaimana fungsi ini dapat menyederhanakan alur kerja Anda.
 
 ## GYIK szekció
-1. **Bisakah saya menggunakan Filter Otomatis untuk kolom selain yang pertama?**
-   - Ya! Sesuaikan indeks kolom di `worksheet.AutoFilter.Custom(0,...)` ennek megfelelően.
-2. **Bagaimana cara menerapkan beberapa kriteria filter secara bersamaan?**
-   - Használd a `Add` metode untuk menggabungkan berbagai filter menggunakan operator logika seperti AND/OR.
-3. **Bagaimana jika kumpulan data saya sangat besar?**
-   - Pertimbangkan untuk memproses data dalam potongan atau mengoptimalkan logika filter Anda untuk kinerja.
-4. **Ingyenesen használható az Aspose.Cells?**
-   - Tersedia uji coba gratis, tetapi akses fitur penuh memerlukan lisensi.
-5. **Bisakah saya menerapkan filter tanpa mengetahui panjang string yang tepat?**
-   - Filter Otomatis dirancang untuk bekerja dengan kriteria tertentu seperti "EndsWith", jadi pastikan kriteria Anda cocok dengan pola data yang diharapkan.
+
+**Bisakah saya menggunakan Filter Otomatis untuk kolom selain yang pertama?**  
+Ya! Sesuaikan indeks kolom di `worksheet.AutoFilter.Custom(0,...)` ennek megfelelően.
+
+**Bagaimana cara menerapkan beberapa kriteria filter secara bersamaan?**  
+Használd a `Add` metode untuk menggabungkan berbagai filter menggunakan operator logika seperti AND/OR.
+
+**Bagaimana jika kumpulan data saya sangat besar?**  
+Pertimbangkan untuk memproses data dalam potongan atau mengoptimalkan logika filter Anda untuk kinerja.
+
+**Ingyenesen használható az Aspose.Cells?**  
+Tersedia uji coba gratis, tetapi akses fitur penuh memerlukan lisensi.
+
+**Bisakah saya menerapkan filter tanpa mengetahui panjang string yang tepat?**  
+Filter Otomatis dirancang untuk bekerja dengan kriteria tertentu seperti "EndsWith", jadi pastikan kriteria Anda cocok dengan pola data yang diharapkan.
 
 ## Erőforrás
 További információkért és támogatásért:

@@ -157,16 +157,22 @@ wb.save(outDir + "/ModifyPivotTableQuickStyle_out.xlsx");
 Bằng cách làm theo hướng dẫn này, bạn đã học cách cải thiện báo cáo Excel của mình bằng Aspose.Cells for Java. Các kỹ thuật này cung cấp sự rõ ràng và hấp dẫn trực quan cho các bài thuyết trình dữ liệu của bạn, giúp chúng trở nên sâu sắc và chuyên nghiệp hơn.
 **Các bước tiếp theo:** Hãy thử nghiệm bằng cách tích hợp các kiểu này vào dự án của riêng bạn hoặc mở rộng chức năng bằng các tùy chỉnh bổ sung có sẵn trong thư viện Aspose.Cells.
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để thay đổi kích thước phông chữ cùng với màu sắc?**
-   - Sử dụng `style.getFont().setSize(int size)` để điều chỉnh kích thước phông chữ cùng với việc thiết lập màu sắc.
-2. **Tôi có thể áp dụng những kiểu này cho nhiều bảng trục cùng lúc không?**
-   - Có, lặp lại tất cả các bảng tổng hợp trong một bảng tính và áp dụng kiểu mong muốn theo chương trình.
-3. **Một số biện pháp tốt nhất để quản lý các tệp Excel lớn bằng Aspose.Cells là gì?**
-   - Chỉ tải dữ liệu cần thiết vào bộ nhớ, sử dụng API phát trực tuyến nếu có và xóa các đối tượng không sử dụng theo định kỳ.
-4. **Có thể xuất tệp Excel đã định dạng sang PDF hoặc hình ảnh không?**
-   - Hoàn toàn có thể, Aspose.Cells hỗ trợ xuất tài liệu theo kiểu trực tiếp sang các định dạng như PDF và tệp hình ảnh.
-5. **Tôi có thể tự động hóa kiểu dáng trong các quy trình hàng loạt không?**
-   - Có, việc viết kịch bản áp dụng các kiểu trên nhiều tệp rất hiệu quả với Aspose.Cells, giúp tăng năng suất.
+
+**Làm thế nào để thay đổi kích thước phông chữ cùng với màu sắc?**  
+Sử dụng `style.getFont().setSize(int size)` để điều chỉnh kích thước phông chữ cùng với việc thiết lập màu sắc.
+
+**Tôi có thể áp dụng những kiểu này cho nhiều bảng trục cùng lúc không?**  
+Có, lặp lại tất cả các bảng tổng hợp trong một bảng tính và áp dụng kiểu mong muốn theo chương trình.
+
+**Một số biện pháp tốt nhất để quản lý các tệp Excel lớn bằng Aspose.Cells là gì?**  
+Chỉ tải dữ liệu cần thiết vào bộ nhớ, sử dụng API phát trực tuyến nếu có và xóa các đối tượng không sử dụng theo định kỳ.
+
+**Có thể xuất tệp Excel đã định dạng sang PDF hoặc hình ảnh không?**  
+Hoàn toàn có thể, Aspose.Cells hỗ trợ xuất tài liệu theo kiểu trực tiếp sang các định dạng như PDF và tệp hình ảnh.
+
+**Tôi có thể tự động hóa kiểu dáng trong các quy trình hàng loạt không?**  
+Có, việc viết kịch bản áp dụng các kiểu trên nhiều tệp rất hiệu quả với Aspose.Cells, giúp tăng năng suất.
+
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/java/)
 - [Tải xuống Aspose.Cells cho Java](https://releases.aspose.com/cells/java)

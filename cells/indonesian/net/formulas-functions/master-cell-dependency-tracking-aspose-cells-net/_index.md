@@ -126,16 +126,21 @@ Anda telah mempelajari cara menggunakan Aspose.Cells .NET untuk melacak sel depe
 Jelajahi integrasi teknik ini ke dalam aplikasi yang lebih besar atau pelajari lebih dalam fitur Aspose.Cells seperti manipulasi bagan atau pemformatan tingkat lanjut.
 
 ## GYIK szekció
-1. **Apa kegunaan utama penelusuran ketergantungan sel?**
-   - Memahami interkoneksi data yang memengaruhi perhitungan dalam buku kerja Excel.
-2. **Bisakah saya melacak ketergantungan untuk beberapa sel sekaligus?**
-   - Ya, ulangi pada suatu rentang dan terapkan pemeriksaan ketergantungan pada setiap sel.
-3. **Apa yang harus saya lakukan jika pustaka Aspose.Cells tidak dikenali?**
-   - Pastikan instalasi yang benar melalui NuGet dan referensi proyek yang tepat.
-4. **Vannak-e költségek az Aspose.Cells for .NET használatának?**
-   - Uji coba gratis tersedia, tetapi pembelian lisensi diperlukan untuk penggunaan jangka panjang.
-5. **Bagaimana cara menangani kesalahan saat melacak ketergantungan?**
-   - Terapkan blok try-catch untuk mengelola pengecualian dan memastikan eksekusi yang lancar.
+
+**Apa kegunaan utama penelusuran ketergantungan sel?**  
+Memahami interkoneksi data yang memengaruhi perhitungan dalam buku kerja Excel.
+
+**Bisakah saya melacak ketergantungan untuk beberapa sel sekaligus?**  
+Ya, ulangi pada suatu rentang dan terapkan pemeriksaan ketergantungan pada setiap sel.
+
+**Apa yang harus saya lakukan jika pustaka Aspose.Cells tidak dikenali?**  
+Pastikan instalasi yang benar melalui NuGet dan referensi proyek yang tepat.
+
+**Vannak-e költségek az Aspose.Cells for .NET használatának?**  
+Uji coba gratis tersedia, tetapi pembelian lisensi diperlukan untuk penggunaan jangka panjang.
+
+**Bagaimana cara menangani kesalahan saat melacak ketergantungan?**  
+Terapkan blok try-catch untuk mengelola pengecualian dan memastikan eksekusi yang lancar.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

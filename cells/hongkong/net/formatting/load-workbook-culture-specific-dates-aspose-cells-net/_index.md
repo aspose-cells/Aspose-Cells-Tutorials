@@ -163,17 +163,18 @@ class LoadWorkbookWithSpecificCultureInfoDateFormat
 **嘗試實施此解決方案** 今天在您的專案中體驗處理全球資料集的輕鬆！
 
 ## 常見問題部分
-1. **什麼是 `CultureInfo`？**
-   - 它是一個 .NET 類，提供特定文化的格式訊息，對於日期時間解析至關重要。
 
-2. **我可以將 Aspose.Cells 與其他程式語言一起使用嗎？**
-   - 是的，Aspose.Cells 支援多種平台和語言，包括 Java、Python 等。
+**什麼是 `CultureInfo`？**  
+它是一個 .NET 類，提供特定文化的格式訊息，對於日期時間解析至關重要。
 
-3. **如何處理 Aspose.Cells 中的不同語言環境？**
-   - 配置 `CultureInfo` 如圖所示，管理特定於語言環境的日期格式。
+**我可以將 Aspose.Cells 與其他程式語言一起使用嗎？**  
+是的，Aspose.Cells 支援多種平台和語言，包括 Java、Python 等。
 
-4. **我一次可以處理的工作簿數量有限制嗎？**
-   - 處理大量資料應該透過批次和記憶體優化技術來管理。
+**如何處理 Aspose.Cells 中的不同語言環境？**  
+配置 `CultureInfo` 如圖所示，管理特定於語言環境的日期格式。
 
-5. **在哪裡可以找到更多有關 Aspose.Cells 的資源？**
-   - 訪問 [官方文檔](https://reference.aspose.com/cells/net/) 以獲得全面的指南和 API 參考。
+**我一次可以處理的工作簿數量有限制嗎？**  
+處理大量資料應該透過批次和記憶體優化技術來管理。
+
+**在哪裡可以找到更多有關 Aspose.Cells 的資源？**  
+訪問 [官方文檔](https://reference.aspose.com/cells/net/) 以獲得全面的指南和 API 參考。

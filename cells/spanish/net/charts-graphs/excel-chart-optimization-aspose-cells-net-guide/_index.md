@@ -136,16 +136,21 @@ A través de esta guía, ha adquirido conocimientos valiosos sobre cómo optimiz
 Los próximos pasos incluyen explorar funcionalidades más avanzadas de Aspose.Cells o integrar esta solución con otros sistemas comerciales para mejorar las capacidades de visualización de datos.
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.Cells .NET?**
-   - Una potente biblioteca para administrar y manipular archivos de Excel en aplicaciones .NET, que ofrece amplias funciones más allá de las operaciones básicas de Excel.
-2. **¿Puedo cambiar el tamaño de los gráficos dinámicamente en función del tamaño del contenido?**
-   - Sí, puede configurar elementos del gráfico, como etiquetas de datos, para que se ajusten al contenido dinámicamente mediante el `IsResizeShapeToFitText` propiedad.
-3. **¿Cómo manejo conjuntos de datos grandes con Aspose.Cells?**
-   - Considere procesar datos en fragmentos y utilizar estructuras de datos eficientes para administrar el uso de la memoria de manera efectiva.
-4. **¿Existen limitaciones al guardar libros de trabajo con gráficos optimizados?**
-   - Asegúrese de que su directorio de salida tenga los permisos de escritura necesarios; de lo contrario, podría encontrar problemas de acceso a archivos.
-5. **¿Qué opciones de apoyo están disponibles si enfrento desafíos?**
-   - Aspose proporciona documentación completa y un foro comunitario de apoyo para la resolución de problemas ([Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9)).
+
+**¿Qué es Aspose.Cells .NET?**  
+Una potente biblioteca para administrar y manipular archivos de Excel en aplicaciones .NET, que ofrece amplias funciones más allá de las operaciones básicas de Excel.
+
+**¿Puedo cambiar el tamaño de los gráficos dinámicamente en función del tamaño del contenido?**  
+Sí, puede configurar elementos del gráfico, como etiquetas de datos, para que se ajusten al contenido dinámicamente mediante el `IsResizeShapeToFitText` propiedad.
+
+**¿Cómo manejo conjuntos de datos grandes con Aspose.Cells?**  
+Considere procesar datos en fragmentos y utilizar estructuras de datos eficientes para administrar el uso de la memoria de manera efectiva.
+
+**¿Existen limitaciones al guardar libros de trabajo con gráficos optimizados?**  
+Asegúrese de que su directorio de salida tenga los permisos de escritura necesarios; de lo contrario, podría encontrar problemas de acceso a archivos.
+
+**¿Qué opciones de apoyo están disponibles si enfrento desafíos?**  
+Aspose proporciona documentación completa y un foro comunitario de apoyo para la resolución de problemas ([Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9)).
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/cells/net/)

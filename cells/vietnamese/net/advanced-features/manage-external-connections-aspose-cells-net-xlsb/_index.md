@@ -140,20 +140,21 @@ Trong hướng dẫn này, bạn đã học cách tận dụng Aspose.Cells cho 
 Hãy thử triển khai giải pháp này vào dự án của bạn ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp
-1. **Tệp XLSB là gì?**
-   - Tệp XLSB (Excel Binary Workbook) là phiên bản nhị phân của định dạng .xls hoặc .xlsx truyền thống, được tối ưu hóa để tăng hiệu suất.
 
-2. **Aspose.Cells có thể xử lý các loại tệp Excel khác không?**
-   - Có, nó hỗ trợ nhiều định dạng Excel khác nhau bao gồm .xls, .xlsx và .xlsm.
+**Tệp XLSB là gì?**  
+Tệp XLSB (Excel Binary Workbook) là phiên bản nhị phân của định dạng .xls hoặc .xlsx truyền thống, được tối ưu hóa để tăng hiệu suất.
 
-3. **Làm thế nào để khắc phục sự cố kết nối trong tệp XLSB?**
-   - Xác minh tính chính xác của chuỗi kết nối cơ sở dữ liệu và đảm bảo rằng tất cả trình điều khiển cần thiết đã được cài đặt.
+**Aspose.Cells có thể xử lý các loại tệp Excel khác không?**  
+Có, nó hỗ trợ nhiều định dạng Excel khác nhau bao gồm .xls, .xlsx và .xlsm.
 
-4. **Nếu những sửa đổi của tôi không được lưu đúng cách thì sao?**
-   - Kiểm tra quyền ghi vào thư mục đầu ra và xác thực đường dẫn tệp.
+**Làm thế nào để khắc phục sự cố kết nối trong tệp XLSB?**  
+Xác minh tính chính xác của chuỗi kết nối cơ sở dữ liệu và đảm bảo rằng tất cả trình điều khiển cần thiết đã được cài đặt.
 
-5. **Có hỗ trợ sửa đổi nhiều kết nối cùng lúc không?**
-   - Vâng, bạn có thể lặp lại `wb.DataConnections` để sửa đổi nhiều mục trong một vòng lặp.
+**Nếu những sửa đổi của tôi không được lưu đúng cách thì sao?**  
+Kiểm tra quyền ghi vào thư mục đầu ra và xác thực đường dẫn tệp.
+
+**Có hỗ trợ sửa đổi nhiều kết nối cùng lúc không?**  
+Vâng, bạn có thể lặp lại `wb.DataConnections` để sửa đổi nhiều mục trong một vòng lặp.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/)

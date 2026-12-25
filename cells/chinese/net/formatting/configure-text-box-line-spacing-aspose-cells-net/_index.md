@@ -136,17 +136,18 @@ wb.Save(outputDir + "/outputSetTextboxOrShapeParagraphLineSpacing.xlsx", SaveFor
 下一步可能包括将这些技术集成到更大的数据处理工作流程中，或探索其他 Aspose 库以获得全面的文档管理解决方案。
 
 ## 常见问题解答部分
-1. **如何安装 Aspose.Cells？**
-   - 使用 NuGet 包管理器或 .NET CLI，如设置部分所示。
-   
-2. **我可以使用 Aspose.Cells 的免费试用版吗？**
-   - 是的，您可以先免费试用来评估其功能。
 
-3. **我可以使用 Aspose.Cells 处理哪些类型的文档？**
-   - 主要为 Excel 文件 (.xlsx)，但它支持多种格式的转换和操作。
+**如何安装 Aspose.Cells？**  
+使用 NuGet 包管理器或 .NET CLI，如设置部分所示。
 
-4. **是否支持 .NET Core 或 .NET Framework？**
-   - Aspose.Cells 与 .NET Core 和 .NET Framework 项目兼容。
+**我可以使用 Aspose.Cells 的免费试用版吗？**  
+是的，您可以先免费试用来评估其功能。
 
-5. **如何设置形状内的文本格式？**
-   - 访问 `TextBody` 形状的属性来修改文本属性，如行距，如本教程中演示的那样。
+**我可以使用 Aspose.Cells 处理哪些类型的文档？**  
+主要为 Excel 文件 (.xlsx)，但它支持多种格式的转换和操作。
+
+**是否支持 .NET Core 或 .NET Framework？**  
+Aspose.Cells 与 .NET Core 和 .NET Framework 项目兼容。
+
+**如何设置形状内的文本格式？**  
+访问 `TextBody` 形状的属性来修改文本属性，如行距，如本教程中演示的那样。

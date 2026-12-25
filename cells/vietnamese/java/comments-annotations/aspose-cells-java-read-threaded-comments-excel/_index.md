@@ -123,16 +123,21 @@ Khám phá các tính năng khác của Aspose.Cells, chẳng hạn như tạo h
 Sẵn sàng để tìm hiểu sâu hơn? Hãy thử triển khai giải pháp này vào dự án của riêng bạn!
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi phải xử lý nhiều bảng tính cho các bình luận có chủ đề như thế nào?**
-   - Lặp lại qua từng trang tính bằng cách sử dụng `workbook.getWorksheets().forEach()` và áp dụng cùng một logic.
-2. **Aspose.Cells có thể quản lý các tệp Excel khác ngoài .xlsx không?**
-   - Có, nó hỗ trợ nhiều định dạng bao gồm `.xls`, `.xlsm`và nhiều hơn nữa.
-3. **Tôi phải làm sao nếu gặp lỗi khi đọc bình luận?**
-   - Đảm bảo đường dẫn tệp của bạn chính xác và bạn có đủ quyền cần thiết để đọc tệp.
-4. **Làm thế nào để cập nhật hoặc xóa bình luận có chủ đề bằng Aspose.Cells?**
-   - Sử dụng `worksheet.getComments().add()` để cập nhật và `worksheet.getComments().removeAt(index)` để xóa.
-5. **Có hỗ trợ cho các ngôn ngữ lập trình khác ngoài Java không?**
-   - Có, Aspose.Cells có sẵn bằng C#, .NET, Python và nhiều ngôn ngữ khác.
+
+**Tôi phải xử lý nhiều bảng tính cho các bình luận có chủ đề như thế nào?**  
+Lặp lại qua từng trang tính bằng cách sử dụng `workbook.getWorksheets().forEach()` và áp dụng cùng một logic.
+
+**Aspose.Cells có thể quản lý các tệp Excel khác ngoài .xlsx không?**  
+Có, nó hỗ trợ nhiều định dạng bao gồm `.xls`, `.xlsm`và nhiều hơn nữa.
+
+**Tôi phải làm sao nếu gặp lỗi khi đọc bình luận?**  
+Đảm bảo đường dẫn tệp của bạn chính xác và bạn có đủ quyền cần thiết để đọc tệp.
+
+**Làm thế nào để cập nhật hoặc xóa bình luận có chủ đề bằng Aspose.Cells?**  
+Sử dụng `worksheet.getComments().add()` để cập nhật và `worksheet.getComments().removeAt(index)` để xóa.
+
+**Có hỗ trợ cho các ngôn ngữ lập trình khác ngoài Java không?**  
+Có, Aspose.Cells có sẵn bằng C#, .NET, Python và nhiều ngôn ngữ khác.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/java/)

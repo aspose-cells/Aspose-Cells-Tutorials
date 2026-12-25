@@ -140,20 +140,20 @@ Kami mendorong Anda untuk menerapkan apa yang telah Anda pelajari hari ini dan m
 
 ## GYIK szekció
 
-1. **Apa itu Aspose.Cells untuk Java?**
-   - Ini adalah pustaka yang memungkinkan pengembang untuk mengelola berkas Excel secara terprogram dalam aplikasi Java.
+**Apa itu Aspose.Cells untuk Java?**  
+Ini adalah pustaka yang memungkinkan pengembang untuk mengelola berkas Excel secara terprogram dalam aplikasi Java.
 
-2. **Bagaimana cara mengatur uji coba gratis Aspose.Cells?**
-   - Unduh dari [Halaman Uji Coba Gratis Aspose](https://releases.aspose.com/cells/java/).
+**Bagaimana cara mengatur uji coba gratis Aspose.Cells?**  
+Unduh dari [Halaman Uji Coba Gratis Aspose](https://releases.aspose.com/cells/java/).
 
-3. **Használhatom az Aspose.Cells-t más programozási nyelvekkel?**
-   - Ya, Aspose menawarkan pustaka serupa untuk .NET, C++, dan banyak lagi.
+**Használhatom az Aspose.Cells-t más programozási nyelvekkel?**  
+Ya, Aspose menawarkan pustaka serupa untuk .NET, C++, dan banyak lagi.
 
-4. **Apakah ada biaya kinerja untuk penggunaan enkripsi dalam file Excel?**
-   - Enkripsi sedikit meningkatkan ukuran file dan waktu muat tetapi memberikan perlindungan data yang penting.
+**Apakah ada biaya kinerja untuk penggunaan enkripsi dalam file Excel?**  
+Enkripsi sedikit meningkatkan ukuran file dan waktu muat tetapi memberikan perlindungan data yang penting.
 
-5. **Hol találok további példákat az Aspose.Cells használatára?**
-   - Ellenőrizze a [Aspose dokumentáció](https://reference.aspose.com/cells/java/) átfogó útmutatókért és kódmintákért.
+**Hol találok további példákat az Aspose.Cells használatára?**  
+Ellenőrizze a [Aspose dokumentáció](https://reference.aspose.com/cells/java/) átfogó útmutatókért és kódmintákért.
 
 ## Erőforrás
 

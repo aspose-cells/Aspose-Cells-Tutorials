@@ -144,16 +144,20 @@ Agora você já domina como modificar conexões de dados do Excel usando o Aspos
 
 ## Seção de perguntas frequentes
 
-1. **Como lidar com múltiplas conexões de dados?**
-   - Acesse-os usando um índice, como `workbook.DataConnections[1]`e itere sobre todas as conexões, se necessário.
-2. **Posso alterar o tipo de fonte de dados dinamicamente?**
-   - Sim, ajustando propriedades como `ConnectionInfo` com base na lógica do seu aplicativo.
-3. **O que acontece se uma conexão de dados não for atualizada?**
-   - Certifique-se de que os caminhos e permissões estejam corretos; registre quaisquer exceções para solução de problemas.
-4. **É possível automatizar essas modificações em processos em lote?**
-   - Com certeza, integre esse código em scripts em lote ou tarefas agendadas para atualizações automatizadas.
-5. **Como depuro problemas com Aspose.Cells?**
-   - Use o registro extensivamente e consulte o [Fóruns Aspose](https://forum.aspose.com/c/cells/9) para apoio da comunidade.
+**Como lidar com múltiplas conexões de dados?**  
+Acesse-os usando um índice, como `workbook.DataConnections[1]`e itere sobre todas as conexões, se necessário.
+
+**Posso alterar o tipo de fonte de dados dinamicamente?**  
+Sim, ajustando propriedades como `ConnectionInfo` com base na lógica do seu aplicativo.
+
+**O que acontece se uma conexão de dados não for atualizada?**  
+Certifique-se de que os caminhos e permissões estejam corretos; registre quaisquer exceções para solução de problemas.
+
+**É possível automatizar essas modificações em processos em lote?**  
+Com certeza, integre esse código em scripts em lote ou tarefas agendadas para atualizações automatizadas.
+
+**Como depuro problemas com Aspose.Cells?**  
+Use o registro extensivamente e consulte o [Fóruns Aspose](https://forum.aspose.com/c/cells/9) para apoio da comunidade.
 
 ## Recursos
 

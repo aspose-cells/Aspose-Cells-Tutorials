@@ -99,16 +99,22 @@ Wanneer u met grote datasets in Aspose.Cells werkt, moet u rekening houden met h
 In deze tutorial hebben we onderzocht hoe je aangepaste scheidingstekens voor getallen kunt implementeren met Aspose.Cells voor Java. Deze functionaliteit is cruciaal voor het garanderen van de helderheid en nauwkeurigheid van gegevens in diverse internationale formaten. Met deze vaardigheden kun je de leesbaarheid van je Excel-bestanden verbeteren, afgestemd op verschillende regionale voorkeuren.
 Als volgende stap kunt u overwegen om andere opmaakfuncties van Aspose.Cells te verkennen of Aspose.Cells te integreren in grotere projecten die geavanceerde mogelijkheden voor spreadsheetmanipulatie vereisen.
 ## FAQ-sectie
-1. **Hoe installeer ik Aspose.Cells voor Java?**
-   - Voeg de afhankelijkheid toe via Maven of Gradle zoals beschreven in het installatiegedeelte.
-2. **Kan ik scheidingstekens wijzigen nadat ik een werkmap heb gemaakt?**
-   - Ja, u kunt op elk gewenst moment, voordat u de werkmap opslaat, aangepaste scheidingstekens instellen.
-3. **In welke andere formaten kan ik mijn werkmap opslaan?**
-   - Aspose.Cells ondersteunt verschillende formaten, waaronder XLSX, CSV en PDF.
-4. **Zijn er beperkingen aan de gratis proefperiode van Aspose.Cells?**
-   - Er kunnen voor de gratis proefperiode beperkingen gelden. Overweeg een tijdelijke licentie aan te schaffen voor volledige toegang tijdens de evaluatieperiode.
-5. **Hoe los ik opmaakproblemen in Excel-bestanden op?**
-   - Zorg ervoor dat uw aangepaste opmaakreeksen correct zijn en controleer of ze overeenkomen met de regionale instellingen die de eindgebruikers verwachten.
+
+**Hoe installeer ik Aspose.Cells voor Java?**  
+Voeg de afhankelijkheid toe via Maven of Gradle zoals beschreven in het installatiegedeelte.
+
+**Kan ik scheidingstekens wijzigen nadat ik een werkmap heb gemaakt?**  
+Ja, u kunt op elk gewenst moment, voordat u de werkmap opslaat, aangepaste scheidingstekens instellen.
+
+**In welke andere formaten kan ik mijn werkmap opslaan?**  
+Aspose.Cells ondersteunt verschillende formaten, waaronder XLSX, CSV en PDF.
+
+**Zijn er beperkingen aan de gratis proefperiode van Aspose.Cells?**  
+Er kunnen voor de gratis proefperiode beperkingen gelden. Overweeg een tijdelijke licentie aan te schaffen voor volledige toegang tijdens de evaluatieperiode.
+
+**Hoe los ik opmaakproblemen in Excel-bestanden op?**  
+Zorg ervoor dat uw aangepaste opmaakreeksen correct zijn en controleer of ze overeenkomen met de regionale instellingen die de eindgebruikers verwachten.
+
 ## Bronnen
 Voor meer informatie kunt u de volgende bronnen raadplegen:
 - [Aspose.Cells-documentatie](https://reference.aspose.com/cells/java/)

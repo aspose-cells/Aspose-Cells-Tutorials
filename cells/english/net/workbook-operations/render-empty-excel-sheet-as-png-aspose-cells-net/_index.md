@@ -134,20 +134,20 @@ Ready to try implementing the solution? Dive deeper by exploring more features o
 
 ## FAQ Section
 
-1. **What if I want to render multiple sheets as images?**
-   - Simply loop through each worksheet in your workbook and apply the `SheetRender` process individually.
+**What if I want to render multiple sheets as images?**  
+Simply loop through each worksheet in your workbook and apply the `SheetRender` process individually.
 
-2. **Can I customize the size of the output image?**
-   - Yes, adjust the dimensions using properties like `HorizontalResolution` and `VerticalResolution`.
+**Can I customize the size of the output image?**  
+Yes, adjust the dimensions using properties like `HorizontalResolution` and `VerticalResolution`.
 
-3. **Is there a limit to the number of sheets I can render?**
-   - No inherent limit exists, but ensure your system has enough resources to handle large workbooks.
+**Is there a limit to the number of sheets I can render?**  
+No inherent limit exists, but ensure your system has enough resources to handle large workbooks.
 
-4. **How do I troubleshoot rendering errors with Aspose.Cells?**
-   - Check exception messages for clues and consult the official documentation or support forums if needed.
+**How do I troubleshoot rendering errors with Aspose.Cells?**  
+Check exception messages for clues and consult the official documentation or support forums if needed.
 
-5. **Can I use this method in a web application?**
-   - Absolutely! Ensure you have proper resource management to avoid memory leaks.
+**Can I use this method in a web application?**  
+Absolutely! Ensure you have proper resource management to avoid memory leaks.
 
 ## Resources
 - [Aspose.Cells Documentation](https://reference.aspose.com/cells/net/)

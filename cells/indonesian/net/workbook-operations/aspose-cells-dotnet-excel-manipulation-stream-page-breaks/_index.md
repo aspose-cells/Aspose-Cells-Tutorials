@@ -122,16 +122,21 @@ Az útmutató követésével megtanultad, hogyan nyithatsz meg és kezelhetsz ha
 A képességeid további bővítéséhez fedezd fel az Aspose.Cells további funkcióit, vagy integráld más rendszerekkel, például adatbázisokkal vagy webes alkalmazásokkal. A lehetőségek hatalmasak!
 
 ## GYIK szekció
-1. **Hogyan kezeljem a nagy Excel fájlokat?** 
-   Fontold meg a fájl darabokban történő feldolgozását, és az Aspose optimalizált metódusainak használatát a nagy adathalmazok kezelésére.
-2. **Használhatom ezt a módszert .xlsx fájlokhoz is?**
-   Igen, az Aspose.Cells mindkettőt támogatja `.xls` és `.xlsx` zökkenőmentesen formázható.
-3. **Mi történik, ha az Excel-fájlomat egy másik folyamat zárolta?**
-   Az adatfolyam-hibák elkerülése érdekében győződjön meg arról, hogy egyetlen más alkalmazás vagy folyamat sem használja egyidejűleg a fájlt.
-4. **Van mód az oldaltörések közvetlen megtekintésére a .NET alkalmazásokban?**
-   Bár az Aspose.Cells nem biztosít közvetlen vizualizációt, engedélyezheti `IsPageBreakPreview` az Excel rendereléséhez kompatibilis megjelenítőkben.
-5. **Hol találok további forrásokat az Aspose.Cells-szel kapcsolatban?**
-   Látogassa meg a [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/) és a támogatási fórumon további útmutatásért.
+
+**Hogyan kezeljem a nagy Excel fájlokat?**  
+Fontold meg a fájl darabokban történő feldolgozását, és az Aspose optimalizált metódusainak használatát a nagy adathalmazok kezelésére.
+
+**Használhatom ezt a módszert .xlsx fájlokhoz is?**  
+Igen, az Aspose.Cells mindkettőt támogatja `.xls` és `.xlsx` zökkenőmentesen formázható.
+
+**Mi történik, ha az Excel-fájlomat egy másik folyamat zárolta?**  
+Az adatfolyam-hibák elkerülése érdekében győződjön meg arról, hogy egyetlen más alkalmazás vagy folyamat sem használja egyidejűleg a fájlt.
+
+**Van mód az oldaltörések közvetlen megtekintésére a .NET alkalmazásokban?**  
+Bár az Aspose.Cells nem biztosít közvetlen vizualizációt, engedélyezheti `IsPageBreakPreview` az Excel rendereléséhez kompatibilis megjelenítőkben.
+
+**Hol találok további forrásokat az Aspose.Cells-szel kapcsolatban?**  
+Látogassa meg a [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/) és a támogatási fórumon további útmutatásért.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/net/)

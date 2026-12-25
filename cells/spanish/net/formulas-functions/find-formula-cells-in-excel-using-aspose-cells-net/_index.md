@@ -92,16 +92,21 @@ Aprendió a usar Aspose.Cells para .NET para buscar celdas de fórmula en libros
 **Próximos pasos**Explora otras funciones de Aspose.Cells, como la creación o modificación de archivos de Excel mediante programación. Consulta la documentación para obtener más información.
 
 ## Sección de preguntas frecuentes
-1. **¿Puedo utilizar Aspose.Cells para conjuntos de datos grandes?**
-   - Sí, está optimizado para el rendimiento. Considere las prácticas de gestión de memoria con archivos muy grandes.
-2. **¿Tiene algún coste utilizar Aspose.Cells?**
-   - Hay una licencia de prueba gratuita disponible. Adquiera una licencia para uso continuo.
-3. **¿Cómo puedo solucionar problemas comunes?**
-   - Consulte la [Foro de Aspose](https://forum.aspose.com/c/cells/9) para obtener soporte de la comunidad y sugerencias para la solución de problemas.
-4. **¿Se puede utilizar Aspose.Cells con otros lenguajes de programación?**
-   - Es compatible con múltiples plataformas, incluidas Java, C++, Python, etc., pero esta guía se centra específicamente en .NET.
-5. **¿Qué pasa si no puedo encontrar una celda de fórmula específica?**
-   - Asegúrese de que la cadena de búsqueda coincida exactamente y verifique que la hoja de cálculo contenga la fórmula que está buscando.
+
+**¿Puedo utilizar Aspose.Cells para conjuntos de datos grandes?**  
+Sí, está optimizado para el rendimiento. Considere las prácticas de gestión de memoria con archivos muy grandes.
+
+**¿Tiene algún coste utilizar Aspose.Cells?**  
+Hay una licencia de prueba gratuita disponible. Adquiera una licencia para uso continuo.
+
+**¿Cómo puedo solucionar problemas comunes?**  
+Consulte la [Foro de Aspose](https://forum.aspose.com/c/cells/9) para obtener soporte de la comunidad y sugerencias para la solución de problemas.
+
+**¿Se puede utilizar Aspose.Cells con otros lenguajes de programación?**  
+Es compatible con múltiples plataformas, incluidas Java, C++, Python, etc., pero esta guía se centra específicamente en .NET.
+
+**¿Qué pasa si no puedo encontrar una celda de fórmula específica?**  
+Asegúrese de que la cadena de búsqueda coincida exactamente y verifique que la hoja de cálculo contenga la fórmula que está buscando.
 
 ## Recursos
 Para mayor exploración:

@@ -171,16 +171,20 @@ Console.WriteLine("UpdateRichTextCells executed successfully.");
 
 ## 常見問題部分
 
-1. **什麼是 Aspose.Cells for .NET？**
-   - 一個使用 C# 以程式設計方式建立、操作和轉換 Excel 檔案的函式庫。
-2. **我可以在沒有許可證的情況下使用 Aspose.Cells 嗎？**
-   - 是的，但有限制。取得臨時或完整許可證以不受限制地存取所有功能。
-3. **如何在我的專案中安裝 Aspose.Cells？**
-   - 使用 .NET CLI： `dotnet add package Aspose.Cells` 或套件管理器： `NuGet\Install-Package Aspose。Cells`.
-4. **更新富文本儲存格時有哪些常見問題？**
-   - 忘記使用 `SetCharacters()` 是一個經常被忽略的問題。
-5. **如何優化大型 Excel 檔案的效能？**
-   - 使用批次並透過在使用後處置物件來確保適當的資源管理。
+**什麼是 Aspose.Cells for .NET？**  
+一個使用 C# 以程式設計方式建立、操作和轉換 Excel 檔案的函式庫。
+
+**我可以在沒有許可證的情況下使用 Aspose.Cells 嗎？**  
+是的，但有限制。取得臨時或完整許可證以不受限制地存取所有功能。
+
+**如何在我的專案中安裝 Aspose.Cells？**  
+使用 .NET CLI： `dotnet add package Aspose.Cells` 或套件管理器： `NuGet\Install-Package Aspose。Cells`.
+
+**更新富文本儲存格時有哪些常見問題？**  
+忘記使用 `SetCharacters()` 是一個經常被忽略的問題。
+
+**如何優化大型 Excel 檔案的效能？**  
+使用批次並透過在使用後處置物件來確保適當的資源管理。
 
 ## 資源
 

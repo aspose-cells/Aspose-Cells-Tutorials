@@ -170,16 +170,20 @@ Các bước tiếp theo bao gồm khám phá các tính năng bổ sung của A
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả?**
-   - Sử dụng API phát trực tuyến và quản lý bộ nhớ hiệu quả.
-2. **Aspose.Cells có thể hoạt động với cả hai không? `.xls` Và `.xlsx` tập tin?**
-   - Có, nó hỗ trợ nhiều định dạng Excel một cách liền mạch.
-3. **Nếu giấy phép của tôi hết hạn trong thời gian dùng thử thì sao?**
-   - Ứng dụng của bạn sẽ tiếp tục chạy nhưng sẽ thêm hình mờ vào tài liệu.
-4. **Làm thế nào để trích xuất văn bản từ các hình dạng không phải SmartArt?**
-   - Truy cập hình dạng trực tiếp thông qua chỉ mục của chúng mà không cần sử dụng `getResultOfSmartArt()`.
-5. **Aspose.Cells có tương thích với tất cả các IDE Java không?**
-   - Có, nó tích hợp tốt với các IDE phổ biến như IntelliJ IDEA và Eclipse.
+**Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả?**  
+Sử dụng API phát trực tuyến và quản lý bộ nhớ hiệu quả.
+
+**Aspose.Cells có thể hoạt động với cả hai không? `.xls` Và `.xlsx` tập tin?**  
+Có, nó hỗ trợ nhiều định dạng Excel một cách liền mạch.
+
+**Nếu giấy phép của tôi hết hạn trong thời gian dùng thử thì sao?**  
+Ứng dụng của bạn sẽ tiếp tục chạy nhưng sẽ thêm hình mờ vào tài liệu.
+
+**Làm thế nào để trích xuất văn bản từ các hình dạng không phải SmartArt?**  
+Truy cập hình dạng trực tiếp thông qua chỉ mục của chúng mà không cần sử dụng `getResultOfSmartArt()`.
+
+**Aspose.Cells có tương thích với tất cả các IDE Java không?**  
+Có, nó tích hợp tốt với các IDE phổ biến như IntelliJ IDEA và Eclipse.
 
 ## Tài nguyên
 

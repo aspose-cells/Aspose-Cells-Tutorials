@@ -110,16 +110,22 @@ Aspose.Cells kullanırken performansın optimize edilmesi kritik öneme sahiptir
 Artık Java'da Aspose.Cells kullanarak Excel çalışma kitapları oluşturma ve kaydetme konusunda temel bir anlayışa sahipsiniz. Becerilerinizi daha da geliştirmek için, kitaplıkta bulunan formül hesaplama, grafik oluşturma ve stil seçenekleri gibi ek özellikleri keşfedin.
 Sonraki adımlar, bu işlevleri daha büyük projelere entegre etmeyi veya kapsamlı veri yönetimi çözümleri için diğer kütüphaneleri keşfetmeyi içerebilir.
 ## SSS Bölümü
-1. **Java için Aspose.Cells nedir?**
-   - Java uygulamalarında Excel dosyası düzenlemeyi sağlayan bir kütüphanedir.
-2. **Gradle kullanarak Aspose.Cells'i nasıl kurarım?**
-   - Ekle `aspose-cells` bağımlılığınız `build.gradle`.
-3. **Aspose.Cells ile grafik oluşturabilir miyim?**
-   - Evet, grafik oluşturma ve özelleştirmeyi destekliyor.
-4. **Aspose.Cells'in ücretsiz bir versiyonu var mı?**
-   - Tüm özelliklerin sınırsız olarak test edilebilmesi için deneme lisansı mevcuttur.
-5. **Çalışma kitaplarını kaydederken oluşan hataları nasıl düzeltebilirim?**
-   - Çıktı dizin yolunuzun doğru olduğundan ve yazma izinlerinizin olduğundan emin olun.
+
+**Java için Aspose.Cells nedir?**  
+Java uygulamalarında Excel dosyası düzenlemeyi sağlayan bir kütüphanedir.
+
+**Gradle kullanarak Aspose.Cells'i nasıl kurarım?**  
+Ekle `aspose-cells` bağımlılığınız `build.gradle`.
+
+**Aspose.Cells ile grafik oluşturabilir miyim?**  
+Evet, grafik oluşturma ve özelleştirmeyi destekliyor.
+
+**Aspose.Cells'in ücretsiz bir versiyonu var mı?**  
+Tüm özelliklerin sınırsız olarak test edilebilmesi için deneme lisansı mevcuttur.
+
+**Çalışma kitaplarını kaydederken oluşan hataları nasıl düzeltebilirim?**  
+Çıktı dizin yolunuzun doğru olduğundan ve yazma izinlerinizin olduğundan emin olun.
+
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/cells/java/)
 - [İndirmek](https://releases.aspose.com/cells/java/)

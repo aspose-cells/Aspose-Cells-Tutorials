@@ -136,20 +136,20 @@ Pronto para colocar esta solução em prática? Experimente implementá-la no se
 
 ## Seção de perguntas frequentes (H2)
 
-1. **O que é Aspose.Cells para .NET?**
-   - É uma biblioteca que fornece amplas funcionalidades para manipular arquivos do Excel programaticamente.
+**O que é Aspose.Cells para .NET?**  
+É uma biblioteca que fornece amplas funcionalidades para manipular arquivos do Excel programaticamente.
 
-2. **Posso atualizar vários objetos OLE de uma só vez?**
-   - Sim, você pode iterar sobre o `OleObjects` coleção para definir o `AutoLoad` propriedade para cada objeto individualmente.
+**Posso atualizar vários objetos OLE de uma só vez?**  
+Sim, você pode iterar sobre o `OleObjects` coleção para definir o `AutoLoad` propriedade para cada objeto individualmente.
 
-3. **O Aspose.Cells é compatível com todas as versões do Excel?**
-   - Ele suporta uma ampla variedade de formatos do Excel, mas sempre verifique a compatibilidade com sua versão específica.
+**O Aspose.Cells é compatível com todas as versões do Excel?**  
+Ele suporta uma ampla variedade de formatos do Excel, mas sempre verifique a compatibilidade com sua versão específica.
 
-4. **Como lidar com erros ao trabalhar com objetos OLE?**
-   - Implemente um tratamento de erros robusto usando blocos try-catch para gerenciar exceções com elegância.
+**Como lidar com erros ao trabalhar com objetos OLE?**  
+Implemente um tratamento de erros robusto usando blocos try-catch para gerenciar exceções com elegância.
 
-5. **Quais são alguns problemas comuns ao atualizar objetos OLE?**
-   - Os desafios comuns incluem caminhos de arquivo e permissões incorretos, que podem ser atenuados por verificações de validação completas.
+**Quais são alguns problemas comuns ao atualizar objetos OLE?**  
+Os desafios comuns incluem caminhos de arquivo e permissões incorretos, que podem ser atenuados por verificações de validação completas.
 
 ## Recursos
 

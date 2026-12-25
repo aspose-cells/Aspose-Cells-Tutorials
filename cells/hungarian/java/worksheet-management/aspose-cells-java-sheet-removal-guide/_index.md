@@ -163,20 +163,20 @@ Most már megtanultad, hogyan távolíthatsz el egy munkalapot a neve alapján a
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells legújabb verziója Java-hoz?**
-   - Jelenleg a 25.3-as verzió van; ellenőrizze [Aspose](https://reference.aspose.com/cells/java/) frissítésekért.
+**Mi az Aspose.Cells legújabb verziója Java-hoz?**  
+Jelenleg a 25.3-as verzió van; ellenőrizze [Aspose](https://reference.aspose.com/cells/java/) frissítésekért.
 
-2. **Hogyan kezeljem a kivételeket munkalapok eltávolításakor?**
-   - Használjon try-catch blokkokat a kezeléshez `IOException` és egyéb lehetséges hibák.
+**Hogyan kezeljem a kivételeket munkalapok eltávolításakor?**  
+Használjon try-catch blokkokat a kezeléshez `IOException` és egyéb lehetséges hibák.
 
-3. **Eltávolíthatok több lapot egyetlen művelettel?**
-   - Igen, menj végig a munkalapgyűjteményen és alkalmazd `removeAt()` szükség szerint.
+**Eltávolíthatok több lapot egyetlen művelettel?**  
+Igen, menj végig a munkalapgyűjteményen és alkalmazd `removeAt()` szükség szerint.
 
-4. **Ingyenes az Aspose.Cells kereskedelmi célú felhasználása?**
-   - Próbaverzió elérhető; kereskedelmi használatra licenc szükséges.
+**Ingyenes az Aspose.Cells kereskedelmi célú felhasználása?**  
+Próbaverzió elérhető; kereskedelmi használatra licenc szükséges.
 
-5. **Hol találok további forrásokat az Aspose.Cells-szel kapcsolatban?**
-   - Látogatás [Aspose dokumentáció](https://reference.aspose.com/cells/java/) és a fenti kapcsolódó források.
+**Hol találok további forrásokat az Aspose.Cells-szel kapcsolatban?**  
+Látogatás [Aspose dokumentáció](https://reference.aspose.com/cells/java/) és a fenti kapcsolódó források.
 
 ## Erőforrás
 

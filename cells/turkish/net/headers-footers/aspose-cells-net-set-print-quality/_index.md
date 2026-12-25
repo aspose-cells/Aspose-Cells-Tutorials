@@ -144,20 +144,20 @@ Bugün harekete geçin ve bu güçlü özelliği projelerinize uygulayın!
 
 ## SSS Bölümü
 
-1. **Ayarlayabileceğim maksimum baskı kalitesi nedir?**
-   - Ayrıntılı dokümanlarınız için 600 dpi'a kadar yüksek çözünürlüklü çıktılar alabilirsiniz.
+**Ayarlayabileceğim maksimum baskı kalitesi nedir?**  
+Ayrıntılı dokümanlarınız için 600 dpi'a kadar yüksek çözünürlüklü çıktılar alabilirsiniz.
 
-2. **Lisans satın almadan Aspose.Cells'i kullanabilir miyim?**
-   - Evet, ücretsiz deneme veya geçici lisansla başlayabilirsiniz, ancak bunun özellikler ve kullanım süresi açısından sınırlamaları vardır.
+**Lisans satın almadan Aspose.Cells'i kullanabilir miyim?**  
+Evet, ücretsiz deneme veya geçici lisansla başlayabilirsiniz, ancak bunun özellikler ve kullanım süresi açısından sınırlamaları vardır.
 
-3. **Aspose.Cells kullanarak .NET'te büyük Excel dosyalarını nasıl verimli bir şekilde işleyebilirim?**
-   - Performansı optimize etmek için nesne imhası ve akış işleme gibi verimli bellek yönetimi tekniklerini kullanın.
+**Aspose.Cells kullanarak .NET'te büyük Excel dosyalarını nasıl verimli bir şekilde işleyebilirim?**  
+Performansı optimize etmek için nesne imhası ve akış işleme gibi verimli bellek yönetimi tekniklerini kullanın.
 
-4. **Excel dışında başka dosya formatları için destek var mı?**
-   - Evet, Aspose.Cells CSV, JSON, PDF ve daha fazlası dahil olmak üzere çeşitli formatları destekler.
+**Excel dışında başka dosya formatları için destek var mı?**  
+Evet, Aspose.Cells CSV, JSON, PDF ve daha fazlası dahil olmak üzere çeşitli formatları destekler.
 
-5. **Mevcut dosyalardaki yazdırma ayarlarını program aracılığıyla değiştirebilir miyim?**
-   - Kesinlikle! Mevcut bir çalışma kitabını yükleyebilir ve yukarıda gösterildiği gibi baskı kalitesini ayarlayabilirsiniz.
+**Mevcut dosyalardaki yazdırma ayarlarını program aracılığıyla değiştirebilir miyim?**  
+Kesinlikle! Mevcut bir çalışma kitabını yükleyebilir ve yukarıda gösterildiği gibi baskı kalitesini ayarlayabilirsiniz.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/)

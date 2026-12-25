@@ -159,20 +159,20 @@ N'attendez plus ! Commencez dès aujourd'hui à mettre en œuvre ces techniques
 
 ## Section FAQ (H2)
 
-1. **Qu'est-ce qu'un contrôle ActiveX dans Excel ?**
-   - Un contrôle ActiveX est un composant qui étend les fonctionnalités d'Excel en fournissant des éléments interactifs tels que des boutons et des formulaires.
-   
-2. **Puis-je supprimer d’autres types de formes en plus des contrôles ActiveX ?**
-   - Oui, Aspose.Cells vous permet d'accéder et de manipuler différents types de formes dans un classeur Excel.
+**Qu'est-ce qu'un contrôle ActiveX dans Excel ?**  
+Un contrôle ActiveX est un composant qui étend les fonctionnalités d'Excel en fournissant des éléments interactifs tels que des boutons et des formulaires.
 
-3. **Est-il possible d'automatiser ce processus pour plusieurs fichiers ?**
-   - Absolument ! Vous pouvez écrire un script pour itérer sur plusieurs classeurs et appliquer la même logique par programmation.
+**Puis-je supprimer d’autres types de formes en plus des contrôles ActiveX ?**  
+Oui, Aspose.Cells vous permet d'accéder et de manipuler différents types de formes dans un classeur Excel.
 
-4. **Quels sont les problèmes courants lors de l’utilisation d’Aspose.Cells ?**
-   - Les problèmes courants incluent des dépendances manquantes ou des chemins de fichiers incorrects, que vous pouvez résoudre en vérifiant la configuration et les configurations de votre projet.
+**Est-il possible d'automatiser ce processus pour plusieurs fichiers ?**  
+Absolument ! Vous pouvez écrire un script pour itérer sur plusieurs classeurs et appliquer la même logique par programmation.
 
-5. **Comment gérer des fichiers Excel volumineux avec Aspose.Cells ?**
-   - Pour gérer efficacement les fichiers volumineux, pensez à optimiser l'utilisation de la mémoire en exploitant les méthodes de streaming fournies par Aspose.Cells.
+**Quels sont les problèmes courants lors de l’utilisation d’Aspose.Cells ?**  
+Les problèmes courants incluent des dépendances manquantes ou des chemins de fichiers incorrects, que vous pouvez résoudre en vérifiant la configuration et les configurations de votre projet.
+
+**Comment gérer des fichiers Excel volumineux avec Aspose.Cells ?**  
+Pour gérer efficacement les fichiers volumineux, pensez à optimiser l'utilisation de la mémoire en exploitant les méthodes de streaming fournies par Aspose.Cells.
 
 ## Ressources
 

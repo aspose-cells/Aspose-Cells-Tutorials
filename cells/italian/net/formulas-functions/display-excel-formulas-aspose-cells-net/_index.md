@@ -145,20 +145,21 @@ In questo tutorial, hai imparato come sfruttare la potenza di Aspose.Cells .NET 
 Pronti a portare le vostre competenze di gestione di Excel a un livello superiore? Provate a implementare queste soluzioni nei vostri progetti oggi stesso!
 
 ## Sezione FAQ (H2)
-1. **A cosa serve Aspose.Cells per .NET?**
-   - È una libreria per la gestione e la manipolazione programmatica dei file Excel.
 
-2. **Posso visualizzare le formule solo per celle specifiche anziché per un intero foglio di lavoro?**
-   - Sì, impostando `ShowFormulas` su singoli intervalli di celle all'interno dell'oggetto del foglio di lavoro.
+**A cosa serve Aspose.Cells per .NET?**  
+È una libreria per la gestione e la manipolazione programmatica dei file Excel.
 
-3. **Come posso gestire file Excel di grandi dimensioni con Aspose.Cells?**
-   - Ottimizza l'utilizzo della memoria elaborando i dati in blocchi e rilasciando prontamente le risorse.
+**Posso visualizzare le formule solo per celle specifiche anziché per un intero foglio di lavoro?**  
+Sì, impostando `ShowFormulas` su singoli intervalli di celle all'interno dell'oggetto del foglio di lavoro.
 
-4. **Esiste un modo per ripristinare la visibilità delle formule come valori?**
-   - Semplicemente imposta `worksheet.ShowFormulas = false;` per nasconderli di nuovo.
+**Come posso gestire file Excel di grandi dimensioni con Aspose.Cells?**  
+Ottimizza l'utilizzo della memoria elaborando i dati in blocchi e rilasciando prontamente le risorse.
 
-5. **Quali sono alcuni problemi comuni durante il caricamento delle cartelle di lavoro?**
-   - Assicurare che i percorsi dei file siano corretti e gestire le eccezioni come `FileNotFoundException`.
+**Esiste un modo per ripristinare la visibilità delle formule come valori?**  
+Semplicemente imposta `worksheet.ShowFormulas = false;` per nasconderli di nuovo.
+
+**Quali sono alcuni problemi comuni durante il caricamento delle cartelle di lavoro?**  
+Assicurare che i percorsi dei file siano corretti e gestire le eccezioni come `FileNotFoundException`.
 
 ## Risorse
 - [Documentazione di Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

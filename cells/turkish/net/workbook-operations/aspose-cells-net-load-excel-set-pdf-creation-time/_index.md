@@ -148,16 +148,21 @@ Grafik seçeneklerine veya gelişmiş veri işleme tekniklerine dalarak Aspose.C
 **Harekete Geçme Çağrısı:** Bu çözümü bugün projenize uygulayın ve Aspose.Cells'in belge işlemedeki dönüştürücü gücünü deneyimleyin.
 
 ## SSS Bölümü
-1. **Aspose.Cells .NET nedir?**
-   - .NET uygulamaları içerisinde Excel dosyalarıyla programlı olarak çalışmak için güçlü bir kütüphane.
-2. **Aspose.Cells kullanarak PDF oluşturma süresini nasıl ayarlarım?**
-   - Kullanmak `PdfSaveOptions.CreatedTime` PDF olarak kaydetmeden önce zaman damgasını belirtmek için.
-3. **Lisans satın almadan Aspose.Cells'i kullanabilir miyim?**
-   - Evet, ücretsiz denemeyle başlayabilirsiniz ancak bu, değerlendirme sınırlamalarıyla birlikte gelir. Üretim için geçici veya tam lisans önerilir.
-4. **Aspose.Cells kullanarak hangi dosya formatlarını PDF'ye dönüştürebilirim?**
-   - Aspose.Cells, Excel dosyalarının yanı sıra CSV ve JSON dosyalarını da PDF formatına dönüştürmeyi destekliyor.
-5. **Aspose.Cells .NET hakkında daha fazla dokümanı nerede bulabilirim?**
-   - Kapsamlı kılavuzlar ve API referansları şu adreste mevcuttur: [Aspose Belgeleri](https://reference.aspose.com/cells/net/).
+
+**Aspose.Cells .NET nedir?**  
+.NET uygulamaları içerisinde Excel dosyalarıyla programlı olarak çalışmak için güçlü bir kütüphane.
+
+**Aspose.Cells kullanarak PDF oluşturma süresini nasıl ayarlarım?**  
+Kullanmak `PdfSaveOptions.CreatedTime` PDF olarak kaydetmeden önce zaman damgasını belirtmek için.
+
+**Lisans satın almadan Aspose.Cells'i kullanabilir miyim?**  
+Evet, ücretsiz denemeyle başlayabilirsiniz ancak bu, değerlendirme sınırlamalarıyla birlikte gelir. Üretim için geçici veya tam lisans önerilir.
+
+**Aspose.Cells kullanarak hangi dosya formatlarını PDF'ye dönüştürebilirim?**  
+Aspose.Cells, Excel dosyalarının yanı sıra CSV ve JSON dosyalarını da PDF formatına dönüştürmeyi destekliyor.
+
+**Aspose.Cells .NET hakkında daha fazla dokümanı nerede bulabilirim?**  
+Kapsamlı kılavuzlar ve API referansları şu adreste mevcuttur: [Aspose Belgeleri](https://reference.aspose.com/cells/net/).
 
 ## Kaynaklar
 - **Belgeler:** Rehberleri keşfedin [Aspose Hücreleri .NET Belgeleri](https://reference.aspose.com/cells/net/)

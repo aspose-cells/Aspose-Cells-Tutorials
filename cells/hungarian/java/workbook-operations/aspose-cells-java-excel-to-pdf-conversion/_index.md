@@ -158,20 +158,20 @@ Kísérletezz az Aspose.Cells további funkcióival, például a diagramkonvert�
 
 ## GYIK szekció
 
-1. **Hogyan frissíthetem az Aspose.Cells fájlt Java-hoz?**
-   - Frissítsd a verziószám módosításával a build eszköz konfigurációjában, és importáld újra a függőségeket.
+**Hogyan frissíthetem az Aspose.Cells fájlt Java-hoz?**  
+Frissítsd a verziószám módosításával a build eszköz konfigurációjában, és importáld újra a függőségeket.
 
-2. **Több Excel táblázatot egyetlen PDF-be konvertálhatok?**
-   - Igen, konfigurálja a PDF mentési beállításait úgy, hogy az összes munkalapot egyetlen dokumentumba egyesítse.
+**Több Excel táblázatot egyetlen PDF-be konvertálhatok?**  
+Igen, konfigurálja a PDF mentési beállításait úgy, hogy az összes munkalapot egyetlen dokumentumba egyesítse.
 
-3. **Mi a legjobb módja a nagy Excel fájlok kezelésének?**
-   - Használd az Aspose.Cells memóriaoptimalizálási funkcióit, és fontold meg a kisebb darabokban történő feldolgozást.
+**Mi a legjobb módja a nagy Excel fájlok kezelésének?**  
+Használd az Aspose.Cells memóriaoptimalizálási funkcióit, és fontold meg a kisebb darabokban történő feldolgozást.
 
-4. **Van-e korlátozás a konvertálandó fájlok méretére?**
-   - Nincsenek inherens korlátok, de a teljesítmény romolhat nagyon nagy fájlok esetén; ennek megfelelően optimalizálja a megközelítést.
+**Van-e korlátozás a konvertálandó fájlok méretére?**  
+Nincsenek inherens korlátok, de a teljesítmény romolhat nagyon nagy fájlok esetén; ennek megfelelően optimalizálja a megközelítést.
 
-5. **Hogyan kaphatok támogatást, ha problémákba ütközöm?**
-   - Látogatás [Aspose fóruma](https://forum.aspose.com/c/cells/9) vagy ellenőrizze a [dokumentáció](https://reference.aspose.com/cells/java/) hibaelhárítási tippekért.
+**Hogyan kaphatok támogatást, ha problémákba ütközöm?**  
+Látogatás [Aspose fóruma](https://forum.aspose.com/c/cells/9) vagy ellenőrizze a [dokumentáció](https://reference.aspose.com/cells/java/) hibaelhárítási tippekért.
 
 ## Erőforrás
 

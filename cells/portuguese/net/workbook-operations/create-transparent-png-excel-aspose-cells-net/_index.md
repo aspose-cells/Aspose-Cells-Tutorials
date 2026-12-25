@@ -119,16 +119,21 @@ Agora você domina a criação de imagens PNG transparentes no Excel usando o As
 Experimente converter diferentes tipos de planilhas e explore os recursos de personalização adicionais oferecidos pelo Aspose.Cells. Se tiver alguma dificuldade, consulte o fórum do Aspose para obter suporte.
 
 ## Seção de perguntas frequentes
-1. **Posso converter várias planilhas em imagens de uma só vez?**
-   - Sim, itere sobre cada planilha usando um loop e aplique `SheetRender` para cada um.
-2. **Como lidar com diferentes formatos de imagem?**
-   - Usar `ImageOrPrintOptions.ImageType` para especificar o formato desejado (por exemplo, JPEG, BMP).
-3. **que devo fazer se meus PNGs não estiverem sendo exibidos corretamente em um site?**
-   - Verifique as configurações de transparência e certifique-se de que sua página da web suporta transparência PNG.
-4. **É possível processar em lote vários arquivos do Excel?**
-   - Com certeza. Use operações do sistema de arquivos para iterar pelos diretórios de arquivos do Excel.
-5. **Como posso reduzir o tamanho da imagem de saída sem perder qualidade?**
-   - Ajuste a resolução ou compacte a imagem após a geração usando uma biblioteca externa.
+
+**Posso converter várias planilhas em imagens de uma só vez?**  
+Sim, itere sobre cada planilha usando um loop e aplique `SheetRender` para cada um.
+
+**Como lidar com diferentes formatos de imagem?**  
+Usar `ImageOrPrintOptions.ImageType` para especificar o formato desejado (por exemplo, JPEG, BMP).
+
+**que devo fazer se meus PNGs não estiverem sendo exibidos corretamente em um site?**  
+Verifique as configurações de transparência e certifique-se de que sua página da web suporta transparência PNG.
+
+**É possível processar em lote vários arquivos do Excel?**  
+Com certeza. Use operações do sistema de arquivos para iterar pelos diretórios de arquivos do Excel.
+
+**Como posso reduzir o tamanho da imagem de saída sem perder qualidade?**  
+Ajuste a resolução ou compacte a imagem após a geração usando uma biblioteca externa.
 
 ## Recursos
 - **Documentação**: [Documentação do Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

@@ -144,16 +144,20 @@ Sie beherrschen nun die Bearbeitung von Excel-Datenverbindungen mit Aspose.Cells
 
 ## FAQ-Bereich
 
-1. **Wie gehe ich mit mehreren Datenverbindungen um?**
-   - Greifen Sie über einen Index darauf zu, wie etwa `workbook.DataConnections[1]`, und iterieren Sie bei Bedarf über alle Verbindungen.
-2. **Kann ich den Datenquellentyp dynamisch ändern?**
-   - Ja, durch die Anpassung von Eigenschaften wie `ConnectionInfo` basierend auf der Logik Ihrer Anwendung.
-3. **Was passiert, wenn die Aktualisierung einer Datenverbindung fehlschlägt?**
-   - Stellen Sie sicher, dass Pfade und Berechtigungen korrekt sind. Protokollieren Sie alle Ausnahmen zur Fehlerbehebung.
-4. **Ist es möglich, diese Änderungen in Batch-Prozessen zu automatisieren?**
-   - Integrieren Sie diesen Code unbedingt in Batch-Skripte oder geplante Aufgaben für automatisierte Updates.
-5. **Wie debugge ich Probleme mit Aspose.Cells?**
-   - Nutzen Sie die Protokollierung umfassend und beachten Sie die [Aspose-Foren](https://forum.aspose.com/c/cells/9) für die Unterstützung der Gemeinschaft.
+**Wie gehe ich mit mehreren Datenverbindungen um?**  
+Greifen Sie über einen Index darauf zu, wie etwa `workbook.DataConnections[1]`, und iterieren Sie bei Bedarf über alle Verbindungen.
+
+**Kann ich den Datenquellentyp dynamisch ändern?**  
+Ja, durch die Anpassung von Eigenschaften wie `ConnectionInfo` basierend auf der Logik Ihrer Anwendung.
+
+**Was passiert, wenn die Aktualisierung einer Datenverbindung fehlschlägt?**  
+Stellen Sie sicher, dass Pfade und Berechtigungen korrekt sind. Protokollieren Sie alle Ausnahmen zur Fehlerbehebung.
+
+**Ist es möglich, diese Änderungen in Batch-Prozessen zu automatisieren?**  
+Integrieren Sie diesen Code unbedingt in Batch-Skripte oder geplante Aufgaben für automatisierte Updates.
+
+**Wie debugge ich Probleme mit Aspose.Cells?**  
+Nutzen Sie die Protokollierung umfassend und beachten Sie die [Aspose-Foren](https://forum.aspose.com/c/cells/9) für die Unterstützung der Gemeinschaft.
 
 ## Ressourcen
 

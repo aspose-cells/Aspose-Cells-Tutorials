@@ -193,19 +193,6 @@ Vi har gått igenom hur man lägger till en TextBox i ett Excel‑diagram med As
 
 **Nästa steg:** Experimentera vidare genom att applicera olika stilar eller utforska andra diagramtyper som finns i Aspose.Cells. Kolla in deras dokumentation på [Aspose Reference](https://reference.aspose.com/cells/java/) för mer avancerade funktioner.
 
-## FAQ‑sektion
-
-1. **Kan jag lägga till flera TextBoxes i ett diagram?**
-   - Ja, du kan upprepa `addTextBoxInChart`‑metoden efter behov med olika koordinater.
-2. **Vad händer om min Excel‑fil inte har några diagram?**
-   - Försök att komma åt ett icke‑existerande diagram resulterar i ett undantag. Säkerställ att din arbetsbok innehåller minst ett diagram innan du fortsätter.
-3. **Är det möjligt att spara filer i andra format än .xls?**
-   - Ja, du kan använda olika `SaveFormat`‑alternativ som `XLSX`, beroende på dina behov.
-4. **Hur hanterar jag undantag under filoperationer?**
-   - Implementera try‑catch‑block runt fil‑laddning och sparande för att hantera fel på ett smidigt sätt.
-5. **Kan Aspose.Cells för Java användas med andra programmeringsspråk?**
-   - Även om denna guide fokuserar på Java, finns Aspose.Cells även för .NET, C++ och mer. Se deras [documentation](https://reference.aspose.com/cells/java/) för språk‑specifika guider.
-
 ## Vanliga frågor
 
 **Q: Påverkar tillägg av en TextBox diagrammets prestanda?**  
@@ -222,6 +209,21 @@ A: En köpt Aspose.Cells‑licens tar bort alla utvärderingsrestriktioner och k
 
 **Q: Var kan jag hitta fler exempel på diagrammanipulering?**  
 A: Den officiella Aspose.Cells‑dokumentationen och exempel‑repo innehåller många scenarier, inklusive dynamiska serier, diagramtyper och styling.
+
+**Q: Kan jag lägga till flera TextBoxes i ett diagram?**  
+A: Ja, du kan upprepa `addTextBoxInChart`‑metoden efter behov med olika koordinater.
+
+**Q: Vad händer om min Excel‑fil inte har några diagram?**  
+A: Försök att komma åt ett icke‑existerande diagram resulterar i ett undantag. Säkerställ att din arbetsbok innehåller minst ett diagram innan du fortsätter.
+
+**Q: Är det möjligt att spara filer i andra format än .xls?**  
+A: Ja, du kan använda olika `SaveFormat`‑alternativ som `XLSX`, beroende på dina behov.
+
+**Q: Hur hanterar jag undantag under filoperationer?**  
+A: Implementera try‑catch‑block runt fil‑laddning och sparande för att hantera fel på ett smidigt sätt.
+
+**Q: Kan Aspose.Cells för Java användas med andra programmeringsspråk?**  
+A: Även om denna guide fokuserar på Java, finns Aspose.Cells även för .NET, C++ och mer. Se deras [documentation](https://reference.aspose.com/cells/java/) för språk‑specifika guider.
 
 ## Resurser
 

@@ -193,20 +193,20 @@ Siguiendo esta guía, ha aprendido a automatizar la extracción de objetos OLE d
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo puedo gestionar los formatos de objetos OLE no admitidos?**
-   - Para formatos desconocidos o no compatibles, utilice el `FileFormatType.Unknown` caso e implementar lógica personalizada según sea necesario.
+**¿Cómo puedo gestionar los formatos de objetos OLE no admitidos?**  
+Para formatos desconocidos o no compatibles, utilice el `FileFormatType.Unknown` caso e implementar lógica personalizada según sea necesario.
 
-2. **¿Puede Aspose.Cells manejar archivos grandes de Excel de manera eficiente?**
-   - Sí, está optimizado para el rendimiento. Considere el procesamiento por lotes para conjuntos de datos muy grandes para mantener la eficiencia.
+**¿Puede Aspose.Cells manejar archivos grandes de Excel de manera eficiente?**  
+Sí, está optimizado para el rendimiento. Considere el procesamiento por lotes para conjuntos de datos muy grandes para mantener la eficiencia.
 
-3. **¿Qué pasa si el formato del archivo extraído es incorrecto?**
-   - Vuelva a comprobar el `FileFormatType` en su declaración switch y asegúrese de que los formatos estén correctamente asignados.
+**¿Qué pasa si el formato del archivo extraído es incorrecto?**  
+Vuelva a comprobar el `FileFormatType` en su declaración switch y asegúrese de que los formatos estén correctamente asignados.
 
-4. **¿Aspose.Cells .NET es de uso gratuito?**
-   - Puede comenzar con una prueba gratuita de 30 días y comprar licencias para un uso prolongado.
+**¿Aspose.Cells .NET es de uso gratuito?**  
+Puede comenzar con una prueba gratuita de 30 días y comprar licencias para un uso prolongado.
 
-5. **¿Cómo integro objetos OLE extraídos en otros sistemas?**
-   - Utilice operaciones de E/S de archivos estándar o herramientas de integración para mover archivos al sistema deseado.
+**¿Cómo integro objetos OLE extraídos en otros sistemas?**  
+Utilice operaciones de E/S de archivos estándar o herramientas de integración para mover archivos al sistema deseado.
 
 ## Recursos
 - **Documentación:** [Documentación de Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

@@ -147,16 +147,20 @@ W tym samouczku nauczyłeś się, jak tworzyć wystąpienia i stylizować skoros
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Cells dla .NET?**
-   - Kompleksowa biblioteka umożliwiająca programowe zarządzanie plikami Excel w środowiskach .NET.
-2. **Jak zainstalować Aspose.Cells dla .NET?**
-   - Użyj interfejsu wiersza poleceń .NET CLI lub Menedżera pakietów NuGet, aby dodać go jako zależność w projekcie.
-3. **Czy mogę używać Aspose.Cells bez licencji?**
-   - Tak, ale z ograniczoną funkcjonalnością. Rozważ uzyskanie tymczasowej lub zakupionej licencji na pełne możliwości.
-4. **Jakie są najczęstsze problemy podczas korzystania z Aspose.Cells?**
-   - Upewnij się, że posiadasz odpowiednią wersję .NET i że biblioteka posiada właściwą licencję zapewniającą pełen dostęp do jej funkcji.
-5. **Gdzie mogę znaleźć pomoc, jeśli napotkam problemy?**
-   - Odwiedź [Forum Aspose](https://forum.aspose.com/c/cells/9) o wsparcie społeczności i władz.
+**Czym jest Aspose.Cells dla .NET?**  
+Kompleksowa biblioteka umożliwiająca programowe zarządzanie plikami Excel w środowiskach .NET.
+
+**Jak zainstalować Aspose.Cells dla .NET?**  
+Użyj interfejsu wiersza poleceń .NET CLI lub Menedżera pakietów NuGet, aby dodać go jako zależność w projekcie.
+
+**Czy mogę używać Aspose.Cells bez licencji?**  
+Tak, ale z ograniczoną funkcjonalnością. Rozważ uzyskanie tymczasowej lub zakupionej licencji na pełne możliwości.
+
+**Jakie są najczęstsze problemy podczas korzystania z Aspose.Cells?**  
+Upewnij się, że posiadasz odpowiednią wersję .NET i że biblioteka posiada właściwą licencję zapewniającą pełen dostęp do jej funkcji.
+
+**Gdzie mogę znaleźć pomoc, jeśli napotkam problemy?**  
+Odwiedź [Forum Aspose](https://forum.aspose.com/c/cells/9) o wsparcie społeczności i władz.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/cells/net/)

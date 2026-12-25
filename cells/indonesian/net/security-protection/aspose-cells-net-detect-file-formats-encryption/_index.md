@@ -133,16 +133,21 @@ Kini Anda memiliki keterampilan untuk mendeteksi format file dan memeriksa statu
 Cobalah menerapkan teknik ini dalam proyek Anda hari ini dan lihatlah perbedaan yang ditimbulkannya!
 
 ## GYIK szekció
-1. **Hogyan kezeljem a nem támogatott fájlformátumokat?**
-   - Periksa dokumentasi Aspose.Cells untuk pembaruan pada format yang didukung atau konversi file ke format yang kompatibel menggunakan alat pihak ketiga.
-2. **Bisakah saya mengotomatiskan pemeriksaan enkripsi dalam proses batch?**
-   - Ya, gunakan loop dan koleksi untuk memproses beberapa file secara bersamaan, pastikan setiap file diperiksa status enkripsinya.
-3. **Bagaimana jika aplikasi saya mogok saat mendeteksi format file?**
-   - Pastikan Anda menggunakan versi terbaru Aspose.Cells. Tinjau log kesalahan untuk masalah tertentu yang terkait dengan jalur file atau format yang tidak didukung.
-4. **Apakah mungkin untuk mengintegrasikan Aspose.Cells dengan layanan data lainnya?**
-   - Tentu saja! Gunakan API dan SDK yang disediakan oleh layanan seperti Azure, AWS, atau Google Cloud untuk meningkatkan fungsionalitas.
-5. **Berapa lama uji coba gratis Aspose.Cells berlaku?**
-   - Uji coba gratis menyediakan akses penuh ke berbagai fitur untuk jangka waktu terbatas, biasanya 30 hari. Setelah itu, pertimbangkan untuk memperoleh lisensi sementara untuk evaluasi yang lebih lama.
+
+**Hogyan kezeljem a nem támogatott fájlformátumokat?**  
+Periksa dokumentasi Aspose.Cells untuk pembaruan pada format yang didukung atau konversi file ke format yang kompatibel menggunakan alat pihak ketiga.
+
+**Bisakah saya mengotomatiskan pemeriksaan enkripsi dalam proses batch?**  
+Ya, gunakan loop dan koleksi untuk memproses beberapa file secara bersamaan, pastikan setiap file diperiksa status enkripsinya.
+
+**Bagaimana jika aplikasi saya mogok saat mendeteksi format file?**  
+Pastikan Anda menggunakan versi terbaru Aspose.Cells. Tinjau log kesalahan untuk masalah tertentu yang terkait dengan jalur file atau format yang tidak didukung.
+
+**Apakah mungkin untuk mengintegrasikan Aspose.Cells dengan layanan data lainnya?**  
+Tentu saja! Gunakan API dan SDK yang disediakan oleh layanan seperti Azure, AWS, atau Google Cloud untuk meningkatkan fungsionalitas.
+
+**Berapa lama uji coba gratis Aspose.Cells berlaku?**  
+Uji coba gratis menyediakan akses penuh ke berbagai fitur untuk jangka waktu terbatas, biasanya 30 hari. Setelah itu, pertimbangkan untuk memperoleh lisensi sementara untuk evaluasi yang lebih lama.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

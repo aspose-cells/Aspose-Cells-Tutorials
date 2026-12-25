@@ -144,20 +144,20 @@ workbook.Save(outputPath, SaveFormat.Excel97To2003);
 
 ## 常见问题解答部分
 
-1. **Aspose.Cells for .NET 用于什么？**
-   - 它是一个用于以编程方式创建、修改和转换 Excel 电子表格的库。
+**Aspose.Cells for .NET 用于什么？**  
+它是一个用于以编程方式创建、修改和转换 Excel 电子表格的库。
 
-2. **我可以更改粗体以外的字体样式吗？**
-   - 是的！您可以使用类似的方法修改颜色、大小和斜体等各个方面。
+**我可以更改粗体以外的字体样式吗？**  
+是的！您可以使用类似的方法修改颜色、大小和斜体等各个方面。
 
-3. **如何同时将多种样式应用于不同的单元格？**
-   - 循环遍历所需的单元格范围并单独或批量应用样式设置。
+**如何同时将多种样式应用于不同的单元格？**  
+循环遍历所需的单元格范围并单独或批量应用样式设置。
 
-4. **Aspose.Cells 是否与所有版本的 Excel 兼容？**
-   - 它支持的范围很广，从 Excel 97/2000 到 XLSX 等较新的格式。
+**Aspose.Cells 是否与所有版本的 Excel 兼容？**  
+它支持的范围很广，从 Excel 97/2000 到 XLSX 等较新的格式。
 
-5. **在哪里可以找到有关 Aspose.Cells for .NET 的更多资源？**
-   - 查看 [官方文档](https://reference.aspose.com/cells/net/) 以及社区论坛以获取详细的指南和支持。
+**在哪里可以找到有关 Aspose.Cells for .NET 的更多资源？**  
+查看 [官方文档](https://reference.aspose.com/cells/net/) 以及社区论坛以获取详细的指南和支持。
 
 ## 资源
 - **文档**：使用 Aspose.Cells 功能的综合指南。 [访问这里](https://reference.aspose.com/cells/net/)

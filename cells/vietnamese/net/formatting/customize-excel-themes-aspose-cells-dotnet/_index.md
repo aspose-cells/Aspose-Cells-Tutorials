@@ -131,16 +131,21 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách tùy chỉnh 
 
 ## Phần Câu hỏi thường gặp
 ### Những câu hỏi thường gặp
-1. **Tôi có thể sử dụng tối đa bao nhiêu màu trong một chủ đề tùy chỉnh?**
-   - Một chủ đề có thể sử dụng tối đa 12 màu cụ thể, theo quy định của cấu trúc chủ đề Excel.
-2. **Tôi có thể áp dụng chủ đề cho nhiều trang tính trong một tệp Excel không?**
-   - Có, bạn có thể xác định và áp dụng chủ đề trên tất cả các trang tính trong sổ làm việc.
-3. **Làm thế nào để cập nhật chủ đề hiện tại bằng màu mới?**
-   - Xác định lại mảng màu của bạn và gọi `CustomTheme` một lần nữa vào sổ làm việc của bạn.
-4. **Có hạn chế nào khi sử dụng Aspose.Cells cho .NET không?**
-   - Mặc dù mạnh mẽ, hiệu suất có thể thay đổi tùy theo tài nguyên hệ thống và độ phức tạp của tệp.
-5. **Tôi có thể nhận được hỗ trợ ở đâu nếu gặp vấn đề?**
-   - Ghé thăm [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9) để được hỗ trợ.
+
+**Tôi có thể sử dụng tối đa bao nhiêu màu trong một chủ đề tùy chỉnh?**  
+Một chủ đề có thể sử dụng tối đa 12 màu cụ thể, theo quy định của cấu trúc chủ đề Excel.
+
+**Tôi có thể áp dụng chủ đề cho nhiều trang tính trong một tệp Excel không?**  
+Có, bạn có thể xác định và áp dụng chủ đề trên tất cả các trang tính trong sổ làm việc.
+
+**Làm thế nào để cập nhật chủ đề hiện tại bằng màu mới?**  
+Xác định lại mảng màu của bạn và gọi `CustomTheme` một lần nữa vào sổ làm việc của bạn.
+
+**Có hạn chế nào khi sử dụng Aspose.Cells cho .NET không?**  
+Mặc dù mạnh mẽ, hiệu suất có thể thay đổi tùy theo tài nguyên hệ thống và độ phức tạp của tệp.
+
+**Tôi có thể nhận được hỗ trợ ở đâu nếu gặp vấn đề?**  
+Ghé thăm [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9) để được hỗ trợ.
 
 ## Tài nguyên
 - **Tài liệu:** Khám phá hướng dẫn chi tiết tại [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/)

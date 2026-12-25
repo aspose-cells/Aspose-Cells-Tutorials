@@ -149,20 +149,20 @@ Pronti a mettere in pratica queste conoscenze? Sperimentate creando una cartella
 
 ## Sezione FAQ
 
-1. **Qual è il modo migliore per regolare dinamicamente le dimensioni delle celle con testo racchiuso in Java utilizzando Aspose.Cells?**
-   - Utilizzo `autoFitRow` E `autoFitColumn` metodi per regolare automaticamente le dimensioni in base al contenuto.
+**Qual è il modo migliore per regolare dinamicamente le dimensioni delle celle con testo racchiuso in Java utilizzando Aspose.Cells?**  
+Utilizzo `autoFitRow` E `autoFitColumn` metodi per regolare automaticamente le dimensioni in base al contenuto.
 
-2. **Posso applicare stili diversi ai testi suddivisi in più celle?**
-   - Sì, puoi creare vari oggetti Stile e applicarli singolarmente in base alle tue esigenze.
+**Posso applicare stili diversi ai testi suddivisi in più celle?**  
+Sì, puoi creare vari oggetti Stile e applicarli singolarmente in base alle tue esigenze.
 
-3. **Come gestisco le eccezioni quando salvo un file Excel utilizzando Aspose.Cells in Java?**
-   - Utilizzare blocchi try-catch attorno al `save` Metodo per catturare eventuali IOException.
+**Come gestisco le eccezioni quando salvo un file Excel utilizzando Aspose.Cells in Java?**  
+Utilizzare blocchi try-catch attorno al `save` Metodo per catturare eventuali IOException.
 
-4. **Esiste un modo per visualizzare in anteprima le modifiche prima di salvare la cartella di lavoro con Aspose.Cells?**
-   - Sebbene l'anteprima diretta non sia disponibile, è possibile rivedere i valori e gli stili delle celle a livello di programmazione prima di salvare.
+**Esiste un modo per visualizzare in anteprima le modifiche prima di salvare la cartella di lavoro con Aspose.Cells?**  
+Sebbene l'anteprima diretta non sia disponibile, è possibile rivedere i valori e gli stili delle celle a livello di programmazione prima di salvare.
 
-5. **È possibile applicare l'interruzione di testo in modo condizionale in base alla lunghezza del contenuto in Java utilizzando Aspose.Cells?**
-   - Sì, implementare una logica che controlli la lunghezza del contenuto e applichi di conseguenza l'interruzione di testo.
+**È possibile applicare l'interruzione di testo in modo condizionale in base alla lunghezza del contenuto in Java utilizzando Aspose.Cells?**  
+Sì, implementare una logica che controlli la lunghezza del contenuto e applichi di conseguenza l'interruzione di testo.
 
 ## Risorse
 

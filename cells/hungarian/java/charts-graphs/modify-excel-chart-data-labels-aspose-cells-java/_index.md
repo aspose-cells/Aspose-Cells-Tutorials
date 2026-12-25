@@ -170,20 +170,20 @@ Fedezze fel az Aspose.Cells által kínált további funkciókat, például a di
 
 ## GYIK szekció
 
-1. **Hogyan kezelhetek nagy munkafüzeteket az Aspose.Cells segítségével?**
-   - Használjon folyamatos feldolgozást és optimalizálja a memóriahasználatot egy munkalap egyidejű feldolgozásával.
-   
-2. **Módosíthatom az Excel fájlokban lévő diagramokat megnyitás nélkül?**
-   - Igen, az Aspose.Cells lehetővé teszi az Excel-tartalom programozott kezelését.
+**Hogyan kezelhetek nagy munkafüzeteket az Aspose.Cells segítségével?**  
+Használjon folyamatos feldolgozást és optimalizálja a memóriahasználatot egy munkalap egyidejű feldolgozásával.
 
-3. **Mi van, ha az adatcímkéim meghaladják a diagram méretét?**
-   - Módosítsa a címkeformázási beállításokat, vagy fontoljon meg alternatív vizualizációs módszereket.
+**Módosíthatom az Excel fájlokban lévő diagramokat megnyitás nélkül?**  
+Igen, az Aspose.Cells lehetővé teszi az Excel-tartalom programozott kezelését.
 
-4. **Az XLS és XLSX mellett más fájlformátumok is támogatottak?**
-   - Igen, az Aspose.Cells számos táblázatkezelő formátumot támogat.
+**Mi van, ha az adatcímkéim meghaladják a diagram méretét?**  
+Módosítsa a címkeformázási beállításokat, vagy fontoljon meg alternatív vizualizációs módszereket.
 
-5. **Hogyan kezelhetem a licenceket éles környezetben?**
-   - Használjon megvásárolt licencet az összes funkció zavartalan eléréséhez.
+**Az XLS és XLSX mellett más fájlformátumok is támogatottak?**  
+Igen, az Aspose.Cells számos táblázatkezelő formátumot támogat.
+
+**Hogyan kezelhetem a licenceket éles környezetben?**  
+Használjon megvásárolt licencet az összes funkció zavartalan eléréséhez.
 
 ## Erőforrás
 

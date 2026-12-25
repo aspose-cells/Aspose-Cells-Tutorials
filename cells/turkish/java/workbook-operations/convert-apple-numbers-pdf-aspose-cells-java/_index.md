@@ -155,16 +155,20 @@ Java uygulamalarınızı daha da geliştirmek için Aspose.Cells'in veri işleme
 
 ## SSS Bölümü
 
-1. **Java için Aspose.Cells nedir?**
-   - Java uygulamalarında elektronik tablo işlemlerini mümkün kılan güçlü bir kütüphanedir.
-2. **Aspose.Cells'i Excel dosyalarını dönüştürmek için de kullanabilir miyim?**
-   - Evet, Excel ve Numbers dahil olmak üzere çeşitli formatları destekler.
-3. **Aspose.Cells'i kullanmanın herhangi bir maliyeti var mı?**
-   - Ücretsiz deneme sürümü mevcut; gelişmiş özellikler için lisans satın alınması gerekiyor.
-4. **Bir elektronik tabloyu yüklerken oluşan hataları nasıl düzeltebilirim?**
-   - Dosya yolunun doğru olduğundan ve desteklenen biçimleri kullandığınızdan emin olun.
-5. **Aspose.Cells'i çalıştırmak için sistem gereksinimleri nelerdir?**
-   - Java 8 veya üzeri önerilir; tipik uygulama ihtiyaçlarının ötesinde özel bir donanım kısıtlaması yoktur.
+**Java için Aspose.Cells nedir?**  
+Java uygulamalarında elektronik tablo işlemlerini mümkün kılan güçlü bir kütüphanedir.
+
+**Aspose.Cells'i Excel dosyalarını dönüştürmek için de kullanabilir miyim?**  
+Evet, Excel ve Numbers dahil olmak üzere çeşitli formatları destekler.
+
+**Aspose.Cells'i kullanmanın herhangi bir maliyeti var mı?**  
+Ücretsiz deneme sürümü mevcut; gelişmiş özellikler için lisans satın alınması gerekiyor.
+
+**Bir elektronik tabloyu yüklerken oluşan hataları nasıl düzeltebilirim?**  
+Dosya yolunun doğru olduğundan ve desteklenen biçimleri kullandığınızdan emin olun.
+
+**Aspose.Cells'i çalıştırmak için sistem gereksinimleri nelerdir?**  
+Java 8 veya üzeri önerilir; tipik uygulama ihtiyaçlarının ötesinde özel bir donanım kısıtlaması yoktur.
 
 ## Kaynaklar
 

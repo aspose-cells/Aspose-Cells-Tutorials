@@ -137,16 +137,21 @@ Genom att följa den här guiden har du lärt dig hur du implementerar anpassade
 **Nästa steg**Experimentera med andra formateringsalternativ som finns i Aspose.Cells, till exempel villkorsstyrd formatering eller diagramförbättringar.
 
 ## FAQ-sektion
-1. **Hur får jag en tillfällig licens för Aspose.Cells?**
-   - Ansök på [Sida för tillfällig licens](https://purchase.aspose.com/temporary-license/).
-2. **Vilka format stöds för anpassade nummerformat i Aspose.Cells?**
-   - Datum, procentandel, valuta och mer med hjälp av standardsträngar i Excel-format.
-3. **Kan jag använda Aspose.Cells med andra .NET-språk som VB.NET?**
-   - Ja, biblioteket är kompatibelt med alla språk som stöds av .NET.
-4. **Vad ska jag göra om mina formaterade siffror inte visas korrekt?**
-   - Dubbelkolla din anpassade talformatsträng för stavfel eller syntaxfel.
-5. **Var kan jag hitta fler exempel på användning av Aspose.Cells?**
-   - Utforska detaljerad dokumentation och exempelkoder på [Aspose-dokumentation](https://reference.aspose.com/cells/net/).
+
+**Hur får jag en tillfällig licens för Aspose.Cells?**  
+Ansök på [Sida för tillfällig licens](https://purchase.aspose.com/temporary-license/).
+
+**Vilka format stöds för anpassade nummerformat i Aspose.Cells?**  
+Datum, procentandel, valuta och mer med hjälp av standardsträngar i Excel-format.
+
+**Kan jag använda Aspose.Cells med andra .NET-språk som VB.NET?**  
+Ja, biblioteket är kompatibelt med alla språk som stöds av .NET.
+
+**Vad ska jag göra om mina formaterade siffror inte visas korrekt?**  
+Dubbelkolla din anpassade talformatsträng för stavfel eller syntaxfel.
+
+**Var kan jag hitta fler exempel på användning av Aspose.Cells?**  
+Utforska detaljerad dokumentation och exempelkoder på [Aspose-dokumentation](https://reference.aspose.com/cells/net/).
 
 ## Resurser
 - [Aspose.Cells för .NET-dokumentation](https://reference.aspose.com/cells/net/)

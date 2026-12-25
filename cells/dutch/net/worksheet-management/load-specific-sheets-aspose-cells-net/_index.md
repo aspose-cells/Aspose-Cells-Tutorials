@@ -142,20 +142,20 @@ In deze gids heb je geleerd hoe je **Aspose.Cells voor .NET** Om efficiënt spec
 
 ## FAQ-sectie
 
-1. **Hoe zorg ik ervoor dat alleen specifieke bladen worden geladen?** 
-   Gebruik een aangepaste `LoadFilter` om aan te geven welke vellen verwerkt moeten worden op basis van hun naam of andere criteria.
+**Hoe zorg ik ervoor dat alleen specifieke bladen worden geladen?**  
+Gebruik een aangepaste `LoadFilter` om aan te geven welke vellen verwerkt moeten worden op basis van hun naam of andere criteria.
 
-2. **Kan ik meerdere specifieke werkbladen laden met Aspose.Cells?**
-   Ja, wijzig de `StartSheet` methode in uw aangepaste filter om extra voorwaarden op te nemen voor het laden van meerdere bladen.
+**Kan ik meerdere specifieke werkbladen laden met Aspose.Cells?**  
+Ja, wijzig de `StartSheet` methode in uw aangepaste filter om extra voorwaarden op te nemen voor het laden van meerdere bladen.
 
-3. **Wat gebeurt er als een werkblad niet bestaat terwijl dit is opgegeven in LoadFilter?**
-   De werkmap wordt nog steeds succesvol geladen, maar het niet-bestaande werkblad wordt niet meegenomen in de verwerking.
+**Wat gebeurt er als een werkblad niet bestaat terwijl dit is opgegeven in LoadFilter?**  
+De werkmap wordt nog steeds succesvol geladen, maar het niet-bestaande werkblad wordt niet meegenomen in de verwerking.
 
-4. **Is het mogelijk om gegevens uit specifieke bereiken in een werkblad te laden?**
-   Ja, u kunt uw `LoadFilter` logica om laadopties voor specifieke celbereiken te specificeren.
+**Is het mogelijk om gegevens uit specifieke bereiken in een werkblad te laden?**  
+Ja, u kunt uw `LoadFilter` logica om laadopties voor specifieke celbereiken te specificeren.
 
-5. **Hoe ga ik om met licenties met Aspose.Cells?**
-   Ontvang een gratis proeflicentie of koop er een via de [Aspose-website](https://purchase.aspose.com/buy) om evaluatiebeperkingen op te heffen.
+**Hoe ga ik om met licenties met Aspose.Cells?**  
+Ontvang een gratis proeflicentie of koop er een via de [Aspose-website](https://purchase.aspose.com/buy) om evaluatiebeperkingen op te heffen.
 
 ## Bronnen
 

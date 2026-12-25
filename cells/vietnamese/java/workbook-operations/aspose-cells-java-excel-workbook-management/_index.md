@@ -185,20 +185,20 @@ Sẵn sàng để tìm hiểu sâu hơn? Hãy thử triển khai các giải ph�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Cells for Java được sử dụng để làm gì?**
-   - Đây là thư viện mạnh mẽ để tạo, sửa đổi và phân tích các tệp Excel theo chương trình mà không cần cài đặt Microsoft Office.
-   
-2. **Làm thế nào để bắt đầu sử dụng Aspose.Cells cho Java?**
-   - Thêm thư viện dưới dạng phần phụ thuộc vào dự án của bạn bằng Maven hoặc Gradle, tải xuống giấy phép và làm theo hướng dẫn này để bắt đầu.
+**Aspose.Cells for Java được sử dụng để làm gì?**  
+Đây là thư viện mạnh mẽ để tạo, sửa đổi và phân tích các tệp Excel theo chương trình mà không cần cài đặt Microsoft Office.
 
-3. **Tôi có thể thao tác với các tệp Excel hiện có bằng Aspose.Cells không?**
-   - Có, bạn có thể mở, chỉnh sửa và lưu các bảng tính Excel hiện có một cách dễ dàng.
+**Làm thế nào để bắt đầu sử dụng Aspose.Cells cho Java?**  
+Thêm thư viện dưới dạng phần phụ thuộc vào dự án của bạn bằng Maven hoặc Gradle, tải xuống giấy phép và làm theo hướng dẫn này để bắt đầu.
 
-4. **Phạm vi được đặt tên là gì và tại sao chúng lại quan trọng?**
-   - Các phạm vi được đặt tên cho phép tham chiếu dễ dàng đến các ô hoặc vùng cụ thể trong sổ làm việc, giúp đơn giản hóa các tác vụ thao tác dữ liệu.
+**Tôi có thể thao tác với các tệp Excel hiện có bằng Aspose.Cells không?**  
+Có, bạn có thể mở, chỉnh sửa và lưu các bảng tính Excel hiện có một cách dễ dàng.
 
-5. **Làm thế nào để khắc phục sự cố thường gặp với Aspose.Cells cho Java?**
-   - Đảm bảo đường dẫn tệp chính xác, kiểm tra phiên bản thư viện và tham khảo tài liệu chính thức và diễn đàn để được hỗ trợ.
+**Phạm vi được đặt tên là gì và tại sao chúng lại quan trọng?**  
+Các phạm vi được đặt tên cho phép tham chiếu dễ dàng đến các ô hoặc vùng cụ thể trong sổ làm việc, giúp đơn giản hóa các tác vụ thao tác dữ liệu.
+
+**Làm thế nào để khắc phục sự cố thường gặp với Aspose.Cells cho Java?**  
+Đảm bảo đường dẫn tệp chính xác, kiểm tra phiên bản thư viện và tham khảo tài liệu chính thức và diễn đàn để được hỗ trợ.
 
 ## Tài nguyên
 

@@ -147,20 +147,20 @@ book.Save(OutputDir + "/outputDuplicateDefinedName.xlsx");
 
 ## 常見問題部分
 
-1. **Aspose.Cells 中 IWarningCallback 的主要用例是什麼？**
-   - 它用於捕獲和處理工作簿操作期間的警告，例如載入具有重複名稱的檔案。
+**Aspose.Cells 中 IWarningCallback 的主要用例是什麼？**  
+它用於捕獲和處理工作簿操作期間的警告，例如載入具有重複名稱的檔案。
 
-2. **我可以處理多種類型的警告嗎？**
-   - 是的，你可以擴展你的 `Warning` 透過檢查不同的方法來管理各種警告類型 `WarningType` 值。
+**我可以處理多種類型的警告嗎？**  
+是的，你可以擴展你的 `Warning` 透過檢查不同的方法來管理各種警告類型 `WarningType` 值。
 
-3. **如何取得 Aspose.Cells 的臨時授權？**
-   - 訪問 [臨時執照頁面](https://purchase.aspose.com/temporary-license/) 並按照提供的說明進行操作。
+**如何取得 Aspose.Cells 的臨時授權？**  
+訪問 [臨時執照頁面](https://purchase.aspose.com/temporary-license/) 並按照提供的說明進行操作。
 
-4. **將此解決方案整合到現有應用程式時應考慮什麼？**
-   - 確保您的應用程式的錯誤處理和日誌記錄機制與 Aspose.Cells 警告管理相容。
+**將此解決方案整合到現有應用程式時應考慮什麼？**  
+確保您的應用程式的錯誤處理和日誌記錄機制與 Aspose.Cells 警告管理相容。
 
-5. **使用 Aspose.Cells 同時處理的 Excel 檔案數量有限制嗎？**
-   - 雖然沒有固有的限制，但效能將取決於系統資源和記憶體管理實踐。
+**使用 Aspose.Cells 同時處理的 Excel 檔案數量有限制嗎？**  
+雖然沒有固有的限制，但效能將取決於系統資源和記憶體管理實踐。
 
 ## 資源
 

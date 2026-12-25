@@ -129,16 +129,21 @@ Dans ce tutoriel, nous avons expliqué comment exporter des graphiques Excel au 
 Essayez d’implémenter cette fonctionnalité dès aujourd’hui et améliorez vos capacités de gestion de données basées sur Java !
 
 ## Section FAQ
-1. **Qu'est-ce que SVG et pourquoi l'utiliser pour les graphiques ?**
-   - SVG (Scalable Vector Graphics) garantit que les images restent claires à n'importe quelle échelle, ce qui les rend idéales pour les graphiques visualisés sur différents appareils ou supports d'impression.
-2. **Puis-je exporter plusieurs graphiques à partir d’un seul fichier Excel à l’aide d’Aspose.Cells ?**
-   - Oui, parcourez la collection de graphiques dans une feuille de calcul pour exporter chacun d'eux individuellement.
-3. **Comment gérer de grands ensembles de données lors de l’exportation de graphiques ?**
-   - Optimisez en traitant uniquement les données essentielles et utilisez les pratiques de gestion de la mémoire de Java pour plus d'efficacité.
-4. **Aspose.Cells est-il gratuit à utiliser ?**
-   - Une licence d'essai est disponible, mais l'utilisation commerciale nécessite l'achat d'une licence complète.
-5. **Cette méthode peut-elle être utilisée dans des applications Web ?**
-   - Absolument ! Les fichiers SVG exportés peuvent être facilement intégrés dans des pages HTML ou d'autres technologies Web.
+
+**Qu'est-ce que SVG et pourquoi l'utiliser pour les graphiques ?**  
+SVG (Scalable Vector Graphics) garantit que les images restent claires à n'importe quelle échelle, ce qui les rend idéales pour les graphiques visualisés sur différents appareils ou supports d'impression.
+
+**Puis-je exporter plusieurs graphiques à partir d’un seul fichier Excel à l’aide d’Aspose.Cells ?**  
+Oui, parcourez la collection de graphiques dans une feuille de calcul pour exporter chacun d'eux individuellement.
+
+**Comment gérer de grands ensembles de données lors de l’exportation de graphiques ?**  
+Optimisez en traitant uniquement les données essentielles et utilisez les pratiques de gestion de la mémoire de Java pour plus d'efficacité.
+
+**Aspose.Cells est-il gratuit à utiliser ?**  
+Une licence d'essai est disponible, mais l'utilisation commerciale nécessite l'achat d'une licence complète.
+
+**Cette méthode peut-elle être utilisée dans des applications Web ?**  
+Absolument ! Les fichiers SVG exportés peuvent être facilement intégrés dans des pages HTML ou d'autres technologies Web.
 
 ## Ressources
 - **Documentation:** [Référence Java Aspose.Cells](https://reference.aspose.com/cells/java/)

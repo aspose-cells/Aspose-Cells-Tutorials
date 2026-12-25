@@ -146,20 +146,20 @@ Bu teknikleri uygulamaya hazır mısınız? Projelerinize güvenle dalın!
 
 ## SSS Bölümü
 
-1. **Aradaki fark nedir? `setColumnWidth` Ve `setViewColumnWidthPixel` Aspose.Cells'de mi?**
-   - `setColumnWidth` karakterlere göre genişliği ayarlarken, `setViewColumnWidthPixel` belirli bir piksel değerine ayarlar.
+**Aradaki fark nedir? `setColumnWidth` Ve `setViewColumnWidthPixel` Aspose.Cells'de mi?**  
+`setColumnWidth` karakterlere göre genişliği ayarlarken, `setViewColumnWidthPixel` belirli bir piksel değerine ayarlar.
 
-2. **Birden fazla sütunun sütun genişliğini aynı anda ayarlayabilir miyim?**
-   - Evet, istenilen sütunlar üzerinde yineleme yapın ve uygulayın `setViewColumnWidthPixel` Tek tek veya yeni sürümlerde mevcutsa toplu işlemleri kullanın.
+**Birden fazla sütunun sütun genişliğini aynı anda ayarlayabilir miyim?**  
+Evet, istenilen sütunlar üzerinde yineleme yapın ve uygulayın `setViewColumnWidthPixel` Tek tek veya yeni sürümlerde mevcutsa toplu işlemleri kullanın.
 
-3. **Aspose.Cells ile dosyaları kaydederken istisnaları nasıl ele alabilirim?**
-   - IOException'ları etkili bir şekilde yönetmek için kaydetme işleminizi bir try-catch bloğunun içine yerleştirin.
+**Aspose.Cells ile dosyaları kaydederken istisnaları nasıl ele alabilirim?**  
+IOException'ları etkili bir şekilde yönetmek için kaydetme işleminizi bir try-catch bloğunun içine yerleştirin.
 
-4. **Pikselleri kullanarak ayarlayabileceğim maksimum sütun genişliği nedir?**
-   - Açık bir sınır yok, ancak okunabilirliği koruyun ve çok büyük genişliklerde performans sorunları yaşamayın.
+**Pikselleri kullanarak ayarlayabileceğim maksimum sütun genişliği nedir?**  
+Açık bir sınır yok, ancak okunabilirliği koruyun ve çok büyük genişliklerde performans sorunları yaşamayın.
 
-5. **Java için Aspose.Cells'i web uygulamalarında kullanabilir miyim?**
-   - Evet, Excel dosyalarını bir web uygulaması bağlamında işlemek için Aspose.Cells'i sunucu tarafı mantığınıza entegre edin.
+**Java için Aspose.Cells'i web uygulamalarında kullanabilir miyim?**  
+Evet, Excel dosyalarını bir web uygulaması bağlamında işlemek için Aspose.Cells'i sunucu tarafı mantığınıza entegre edin.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/java/)

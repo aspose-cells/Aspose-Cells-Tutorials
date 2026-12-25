@@ -180,16 +180,20 @@ Trong hướng dẫn này, bạn đã học cách thiết lập Aspose.Cells cho
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi có thể sử dụng Aspose.Cells mà không cần giấy phép không?**
-   - Có, nhưng phiên bản đánh giá có hạn chế về chức năng và kích thước tệp.
-2. **Làm thế nào để xử lý nhiều chữ ký số trong một bảng tính?**
-   - Sử dụng `DigitalSignatureCollection` lặp lại từng chữ ký để xác thực.
-3. **Nếu chữ ký của tôi không hợp lệ thì sao?**
-   - Hãy tìm hiểu thêm bằng cách kiểm tra thông tin chi tiết về chứng chỉ hoặc tham khảo ý kiến bộ phận CNTT của bạn.
-4. **Aspose.Cells có thể xác thực các tệp Excel trên máy chủ không?**
-   - Hoàn toàn có thể, nó được thiết kế cho cả ứng dụng trên máy tính để bàn và máy chủ.
-5. **Có hỗ trợ các định dạng bảng tính khác ngoài Excel không?**
-   - Có, Aspose.Cells hỗ trợ nhiều định dạng khác nhau bao gồm XLSX, CSV, v.v.
+**Tôi có thể sử dụng Aspose.Cells mà không cần giấy phép không?**  
+Có, nhưng phiên bản đánh giá có hạn chế về chức năng và kích thước tệp.
+
+**Làm thế nào để xử lý nhiều chữ ký số trong một bảng tính?**  
+Sử dụng `DigitalSignatureCollection` lặp lại từng chữ ký để xác thực.
+
+**Nếu chữ ký của tôi không hợp lệ thì sao?**  
+Hãy tìm hiểu thêm bằng cách kiểm tra thông tin chi tiết về chứng chỉ hoặc tham khảo ý kiến bộ phận CNTT của bạn.
+
+**Aspose.Cells có thể xác thực các tệp Excel trên máy chủ không?**  
+Hoàn toàn có thể, nó được thiết kế cho cả ứng dụng trên máy tính để bàn và máy chủ.
+
+**Có hỗ trợ các định dạng bảng tính khác ngoài Excel không?**  
+Có, Aspose.Cells hỗ trợ nhiều định dạng khác nhau bao gồm XLSX, CSV, v.v.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/java/)

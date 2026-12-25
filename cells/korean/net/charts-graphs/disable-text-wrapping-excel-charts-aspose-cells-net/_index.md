@@ -116,16 +116,21 @@ Aspose.Cells를 사용할 때 최적의 성능을 얻으려면:
 더 탐색해보세요 [Aspose.Cells 문서](https://reference.aspose.com/cells/net/) 다른 기능도 실험해 보세요. 오늘 여러분의 프로젝트에 이 솔루션을 구현해 보세요!
 
 ## FAQ 섹션
-1. **.NET에 Aspose.Cells를 사용하면 어떤 이점이 있나요?**
-   - Microsoft Office를 설치하지 않고도 원활하게 Excel 파일을 조작할 수 있습니다.
-2. **Aspose.Cells를 최신 버전으로 업데이트하려면 어떻게 해야 하나요?**
-   - NuGet을 이용하거나 공식 사이트에서 다운로드하세요.
-3. **상업용 프로젝트에서 Aspose.Cells를 사용할 수 있나요?**
-   - 네, 적절한 라이센스가 있으면 가능합니다. [Aspose 구매](https://purchase.aspose.com/buy) 자세한 내용은.
-4. **설정 후에도 텍스트 줄바꿈이 계속 표시되는 경우 어떻게 해야 합니까? `IsTextWrapped` 거짓으로?**
-   - 차트 시리즈가 올바르게 업데이트되고 저장되었는지 확인하세요. 코드 로직도 다시 확인하세요.
-5. **Aspose.Cells 기능에 대한 더 많은 예는 어디에서 볼 수 있나요?**
-   - 탐구하다 [Aspose 공식 문서](https://reference.aspose.com/cells/net/) 다양한 사용 사례와 코드 샘플.
+
+**.NET에 Aspose.Cells를 사용하면 어떤 이점이 있나요?**  
+Microsoft Office를 설치하지 않고도 원활하게 Excel 파일을 조작할 수 있습니다.
+
+**Aspose.Cells를 최신 버전으로 업데이트하려면 어떻게 해야 하나요?**  
+NuGet을 이용하거나 공식 사이트에서 다운로드하세요.
+
+**상업용 프로젝트에서 Aspose.Cells를 사용할 수 있나요?**  
+네, 적절한 라이센스가 있으면 가능합니다. [Aspose 구매](https://purchase.aspose.com/buy) 자세한 내용은.
+
+**설정 후에도 텍스트 줄바꿈이 계속 표시되는 경우 어떻게 해야 합니까? `IsTextWrapped` 거짓으로?**  
+차트 시리즈가 올바르게 업데이트되고 저장되었는지 확인하세요. 코드 로직도 다시 확인하세요.
+
+**Aspose.Cells 기능에 대한 더 많은 예는 어디에서 볼 수 있나요?**  
+탐구하다 [Aspose 공식 문서](https://reference.aspose.com/cells/net/) 다양한 사용 사례와 코드 샘플.
 
 ## 자원
 - **선적 서류 비치:** [Aspose.Cells .NET 설명서](https://reference.aspose.com/cells/net/)

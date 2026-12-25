@@ -171,9 +171,11 @@ Next, try implementing these techniques in your projects or delve deeper into As
 
 ## FAQ Section
 
-1. **How do I ensure my encrypted Excel file remains secure?**
-   - Use strong passwords and encryption settings. Regularly update them as per your security policies.
-2. **What if users cannot access the protected Excel file?**
-   - Ensure they have the correct password and check if any additional permissions need to be set.
-3. **Can I use Aspose.Cells for batch processing of files?**
-   - Yes, it supports batch operations which can significantly enhance productivity when handling multiple files.
+**How do I ensure my encrypted Excel file remains secure?**  
+Use strong passwords and encryption settings. Regularly update them as per your security policies.
+
+**What if users cannot access the protected Excel file?**  
+Ensure they have the correct password and check if any additional permissions need to be set.
+
+**Can I use Aspose.Cells for batch processing of files?**  
+Yes, it supports batch operations which can significantly enhance productivity when handling multiple files.

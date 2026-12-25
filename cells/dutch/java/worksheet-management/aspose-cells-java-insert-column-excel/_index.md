@@ -147,20 +147,21 @@ Experimenteer verder door andere functies van Aspose.Cells te verkennen, zoals h
 **Oproep tot actie**: Probeer deze oplossing in uw projecten te implementeren en ontdek het volledige potentieel van Aspose.Cells!
 
 ## FAQ-sectie (H2)
-1. **Hoe werk ik met grote Excel-bestanden met Aspose.Cells?**
-   - Gebruik streaming-API's en pas JVM-instellingen aan voor beter geheugenbeheer.
-   
-2. **Kan ik Aspose.Cells gebruiken zonder licentie?**
-   - Ja, maar de uitvoer bevat evaluatiewatermerken. Overweeg een tijdelijke of gekochte licentie aan te schaffen.
 
-3. **Wat is het verschil tussen de Maven- en Gradle-instellingen voor Aspose.Cells?**
-   - Beide beheren afhankelijkheden; kies op basis van de voorkeuren van het bouwsysteem van uw project.
+**Hoe werk ik met grote Excel-bestanden met Aspose.Cells?**  
+Gebruik streaming-API's en pas JVM-instellingen aan voor beter geheugenbeheer.
 
-4. **Hoe pas ik de logica voor het invoegen van kolommen aan?**
-   - Gebruik andere methoden in `Cells` klasse om werkmapstructuren indien nodig te manipuleren.
+**Kan ik Aspose.Cells gebruiken zonder licentie?**  
+Ja, maar de uitvoer bevat evaluatiewatermerken. Overweeg een tijdelijke of gekochte licentie aan te schaffen.
 
-5. **Zijn er beperkingen bij het invoegen van kolommen met Aspose.Cells?**
-   - Zorg ervoor dat celwaarden en formules na het invoegen correct worden aangepast om inconsistenties in de gegevens te voorkomen.
+**Wat is het verschil tussen de Maven- en Gradle-instellingen voor Aspose.Cells?**  
+Beide beheren afhankelijkheden; kies op basis van de voorkeuren van het bouwsysteem van uw project.
+
+**Hoe pas ik de logica voor het invoegen van kolommen aan?**  
+Gebruik andere methoden in `Cells` klasse om werkmapstructuren indien nodig te manipuleren.
+
+**Zijn er beperkingen bij het invoegen van kolommen met Aspose.Cells?**  
+Zorg ervoor dat celwaarden en formules na het invoegen correct worden aangepast om inconsistenties in de gegevens te voorkomen.
 
 ## Bronnen
 - [Aspose.Cells-documentatie](https://reference.aspose.com/cells/java/)

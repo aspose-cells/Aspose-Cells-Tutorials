@@ -153,16 +153,22 @@ workbook.Save(outputFilePath);
 通过试验 Aspose.Cells 提供的其他功能（例如图表操作或复杂公式计算）来进一步探索。
 **号召性用语**：尝试在您的项目中实施这些解决方案，看看它们能带来什么不同！
 ## 常见问题解答部分
-1. **什么是 Aspose.Cells for .NET？**
-   - 一个强大的库，可在 .NET 应用程序中提供全面的 Excel 文件管理功能。
-2. **如何获得 Aspose.Cells 的许可证？**
-   - 通过资源部分提供的链接获取免费试用版或购买许可证。
-3. **我可以将 Aspose.Cells 与不同版本的 .NET 一起使用吗？**
-   - 是的，它同时支持 .NET Framework 和 .NET Core 应用程序。
-4. **添加分页符时有哪些常见问题？**
-   - 输出目录中不正确的单元格引用或缺少权限可能会导致错误。
-5. **如何使用 Aspose.Cells 优化性能？**
-   - 利用内存管理实践，仅保存必要的数据以最小化文件大小，并尽可能使用批量操作。
+
+**什么是 Aspose.Cells for .NET？**  
+一个强大的库，可在 .NET 应用程序中提供全面的 Excel 文件管理功能。
+
+**如何获得 Aspose.Cells 的许可证？**  
+通过资源部分提供的链接获取免费试用版或购买许可证。
+
+**我可以将 Aspose.Cells 与不同版本的 .NET 一起使用吗？**  
+是的，它同时支持 .NET Framework 和 .NET Core 应用程序。
+
+**添加分页符时有哪些常见问题？**  
+输出目录中不正确的单元格引用或缺少权限可能会导致错误。
+
+**如何使用 Aspose.Cells 优化性能？**  
+利用内存管理实践，仅保存必要的数据以最小化文件大小，并尽可能使用批量操作。
+
 ## 资源
 - [文档](https://reference.aspose.com/cells/net/)
 - [下载 Aspose.Cells for .NET](https://releases.aspose.com/cells/net/)

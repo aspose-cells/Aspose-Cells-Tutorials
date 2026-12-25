@@ -140,20 +140,20 @@ We encourage you to implement these strategies and see the difference in handlin
 
 ## FAQ Section
 
-1. **What is `OutOfMemoryException`?** 
-   An error that occurs when a program runs out of available system memory during data loading or processing.
+**What is `OutOfMemoryException`?**  
+An error that occurs when a program runs out of available system memory during data loading or processing.
 
-2. **How does Aspose.Cells help with this issue?**
-   By configuring memory settings, it optimizes how memory is used during file operations.
+**How does Aspose.Cells help with this issue?**  
+By configuring memory settings, it optimizes how memory is used during file operations.
 
-3. **Can I use Aspose.Cells for free?**
-   Yes, a free trial is available [here](https://releases.aspose.com/cells/net/).
+**Can I use Aspose.Cells for free?**  
+Yes, a free trial is available [here](https://releases.aspose.com/cells/net/).
 
-4. **What should I do if I still encounter memory issues after setting `MemoryPreference`?**
-   Check your system’s RAM availability and consider processing data in smaller chunks.
+**What should I do if I still encounter memory issues after setting `MemoryPreference`?**  
+Check your system’s RAM availability and consider processing data in smaller chunks.
 
-5. **Where can I get support for Aspose.Cells?**
-   Join the [Aspose Forum](https://forum.aspose.com/c/cells/9) to ask questions and share insights with other users.
+**Where can I get support for Aspose.Cells?**  
+Join the [Aspose Forum](https://forum.aspose.com/c/cells/9) to ask questions and share insights with other users.
 
 ## Resources
 - **Documentation**: Explore guides at [Aspose Documentation](https://reference.aspose.com/cells/net/)

@@ -135,20 +135,20 @@ Console.WriteLine("File has been loaded successfully");
 
 ## FAQ 섹션
 
-1. **무엇인가요 `OutOfMemoryException`?** 
-   데이터를 로드하거나 처리하는 동안 프로그램이 사용 가능한 시스템 메모리를 모두 소모할 때 발생하는 오류입니다.
+**무엇인가요 `OutOfMemoryException`?**  
+데이터를 로드하거나 처리하는 동안 프로그램이 사용 가능한 시스템 메모리를 모두 소모할 때 발생하는 오류입니다.
 
-2. **Aspose.Cells는 이 문제를 어떻게 해결하나요?**
-   메모리 설정을 구성하면 파일 작업 중에 메모리가 사용되는 방식을 최적화합니다.
+**Aspose.Cells는 이 문제를 어떻게 해결하나요?**  
+메모리 설정을 구성하면 파일 작업 중에 메모리가 사용되는 방식을 최적화합니다.
 
-3. **Aspose.Cells를 무료로 사용할 수 있나요?**
-   네, 무료 체험판을 이용하실 수 있습니다. [여기](https://releases.aspose.com/cells/net/).
+**Aspose.Cells를 무료로 사용할 수 있나요?**  
+네, 무료 체험판을 이용하실 수 있습니다. [여기](https://releases.aspose.com/cells/net/).
 
-4. **설정 후에도 메모리 문제가 발생하면 어떻게 해야 합니까? `MemoryPreference`?**
-   시스템의 RAM 가용성을 확인하고 데이터를 더 작은 청크로 처리하는 것을 고려하세요.
+**설정 후에도 메모리 문제가 발생하면 어떻게 해야 합니까? `MemoryPreference`?**  
+시스템의 RAM 가용성을 확인하고 데이터를 더 작은 청크로 처리하는 것을 고려하세요.
 
-5. **Aspose.Cells에 대한 지원은 어디에서 받을 수 있나요?**
-   참여하세요 [Aspose 포럼](https://forum.aspose.com/c/cells/9) 다른 사용자와 질문을 하고 통찰력을 공유하세요.
+**Aspose.Cells에 대한 지원은 어디에서 받을 수 있나요?**  
+참여하세요 [Aspose 포럼](https://forum.aspose.com/c/cells/9) 다른 사용자와 질문을 하고 통찰력을 공유하세요.
 
 ## 자원
 - **선적 서류 비치**: 가이드를 탐색하세요 [Aspose 문서](https://reference.aspose.com/cells/net/)

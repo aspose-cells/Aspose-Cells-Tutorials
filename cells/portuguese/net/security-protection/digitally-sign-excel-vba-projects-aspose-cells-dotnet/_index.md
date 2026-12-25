@@ -159,20 +159,21 @@ Você aprendeu com sucesso a assinar digitalmente projetos VBA em arquivos Excel
 Pronto para implementar esta solução? Acesse os recursos oficiais abaixo para mais detalhes!
 
 ## Seção de perguntas frequentes
-1. **O que é uma assinatura digital em projetos VBA do Excel?**
-   - Uma assinatura digital verifica se o projeto VBA de um arquivo Excel não foi alterado desde que foi assinado, garantindo a integridade e a autenticidade dos dados.
 
-2. **Posso usar o Aspose.Cells para assinar digitalmente vários arquivos de uma só vez?**
-   - Sim, você pode automatizar o processo usando scripts em lote ou integrá-lo aos seus sistemas existentes para processamento em massa.
+**O que é uma assinatura digital em projetos VBA do Excel?**  
+Uma assinatura digital verifica se o projeto VBA de um arquivo Excel não foi alterado desde que foi assinado, garantindo a integridade e a autenticidade dos dados.
 
-3. **O que devo fazer se a senha do meu certificado for perdida?**
-   - Entre em contato com a Autoridade Certificadora (AC) emissora, se possível; caso contrário, gere novamente um novo certificado e assine novamente os arquivos.
+**Posso usar o Aspose.Cells para assinar digitalmente vários arquivos de uma só vez?**  
+Sim, você pode automatizar o processo usando scripts em lote ou integrá-lo aos seus sistemas existentes para processamento em massa.
 
-4. **Como a assinatura digital afeta o desempenho dos arquivos do Excel?**
-   - Assinaturas digitais têm impacto mínimo no desempenho, mas adicionam uma camada de segurança essencial sem afetar a usabilidade.
+**O que devo fazer se a senha do meu certificado for perdida?**  
+Entre em contato com a Autoridade Certificadora (AC) emissora, se possível; caso contrário, gere novamente um novo certificado e assine novamente os arquivos.
 
-5. **Existem limitações para projetos VBA assinados digitalmente?**
-   - Uma vez assinado, o código VBA não pode ser alterado, a menos que seja assinado novamente com uma nova assinatura, o que nem sempre é viável para atualizações frequentes.
+**Como a assinatura digital afeta o desempenho dos arquivos do Excel?**  
+Assinaturas digitais têm impacto mínimo no desempenho, mas adicionam uma camada de segurança essencial sem afetar a usabilidade.
+
+**Existem limitações para projetos VBA assinados digitalmente?**  
+Uma vez assinado, o código VBA não pode ser alterado, a menos que seja assinado novamente com uma nova assinatura, o que nem sempre é viável para atualizações frequentes.
 
 ## Recursos
 - [Documentação do Aspose.Cells](https://docs.aspose.com/cells/net/)

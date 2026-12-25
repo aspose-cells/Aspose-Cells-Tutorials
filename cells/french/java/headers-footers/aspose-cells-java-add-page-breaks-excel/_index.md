@@ -154,16 +154,21 @@ En maîtrisant les fonctionnalités de saut de page d'Aspose.Cells pour Java, vo
 - Expérimentez différentes méthodes pour gérer efficacement de grands ensembles de données.
 
 ## Section FAQ
-1. **Puis-je ajouter plusieurs sauts de page à la fois ?**
-   - Oui, parcourez les emplacements souhaités et utilisez le `add()` méthode pour chacun.
-2. **Que se passe-t-il si une référence de cellule n'est pas valide lors de l'ajout d'un saut de page ?**
-   - Une exception peut être levée ; assurez-vous que les références de cellule sont valides dans le contexte de la feuille de calcul.
-3. **Comment supprimer un saut de page ?**
-   - Utiliser des méthodes comme `removeAt(int index)` pour supprimer des pauses spécifiques des collections.
-4. **Aspose.Cells Java est-il adapté à la manipulation de données en temps réel ?**
-   - Bien que cela soit possible, tenez compte des implications en termes de performances lors du traitement de grands ensembles de données en temps réel.
-5. **Cette configuration peut-elle fonctionner avec d’autres langues ?**
-   - Oui, Aspose fournit des fonctionnalités similaires sur C#, Python et plus encore, alors consultez leur documentation pour des implémentations spécifiques.
+
+**Puis-je ajouter plusieurs sauts de page à la fois ?**  
+Oui, parcourez les emplacements souhaités et utilisez le `add()` méthode pour chacun.
+
+**Que se passe-t-il si une référence de cellule n'est pas valide lors de l'ajout d'un saut de page ?**  
+Une exception peut être levée ; assurez-vous que les références de cellule sont valides dans le contexte de la feuille de calcul.
+
+**Comment supprimer un saut de page ?**  
+Utiliser des méthodes comme `removeAt(int index)` pour supprimer des pauses spécifiques des collections.
+
+**Aspose.Cells Java est-il adapté à la manipulation de données en temps réel ?**  
+Bien que cela soit possible, tenez compte des implications en termes de performances lors du traitement de grands ensembles de données en temps réel.
+
+**Cette configuration peut-elle fonctionner avec d’autres langues ?**  
+Oui, Aspose fournit des fonctionnalités similaires sur C#, Python et plus encore, alors consultez leur documentation pour des implémentations spécifiques.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/cells/java/)

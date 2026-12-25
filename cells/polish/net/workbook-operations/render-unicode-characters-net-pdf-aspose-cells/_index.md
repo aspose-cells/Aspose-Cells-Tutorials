@@ -141,20 +141,20 @@ Gotowy, aby zacząć konwertować? Wdróż to rozwiązanie w swoim projekcie ju�
 
 ## Sekcja FAQ
 
-1. **Jak mogę mieć pewność, że wszystkie znaki Unicode będą renderowane prawidłowo?**
-   - Sprawdź kodowanie w pliku źródłowym Excel i użyj najnowszej wersji Aspose.Cells.
+**Jak mogę mieć pewność, że wszystkie znaki Unicode będą renderowane prawidłowo?**  
+Sprawdź kodowanie w pliku źródłowym Excel i użyj najnowszej wersji Aspose.Cells.
 
-2. **Czy Aspose.Cells może wydajnie obsługiwać duże pliki?**
-   - Tak, ale aby uzyskać najlepszą wydajność, należy rozważyć optymalizację wykorzystania pamięci zgodnie z powyższym opisem.
+**Czy Aspose.Cells może wydajnie obsługiwać duże pliki?**  
+Tak, ale aby uzyskać najlepszą wydajność, należy rozważyć optymalizację wykorzystania pamięci zgodnie z powyższym opisem.
 
-3. **Czy do korzystania z Aspose.Cells dla .NET wymagana jest licencja?**
-   - Aby zapewnić pełną funkcjonalność bez ograniczeń, zaleca się zakup licencji, jednak można uzyskać bezpłatną wersję próbną lub licencję tymczasową.
+**Czy do korzystania z Aspose.Cells dla .NET wymagana jest licencja?**  
+Aby zapewnić pełną funkcjonalność bez ograniczeń, zaleca się zakup licencji, jednak można uzyskać bezpłatną wersję próbną lub licencję tymczasową.
 
-4. **Czy mogę zintegrować Aspose.Cells z innymi systemami, np. CRM lub ERP?**
-   - Oczywiście! Oferuje możliwości bezproblemowej integracji.
+**Czy mogę zintegrować Aspose.Cells z innymi systemami, np. CRM lub ERP?**  
+Oczywiście! Oferuje możliwości bezproblemowej integracji.
 
-5. **Co mam zrobić, jeśli znaki Unicode nie pojawiają się w pliku PDF?**
-   - Sprawdź, czy w pliku Excel nie występują problemy z kodowaniem i upewnij się, że biblioteka Aspose.Cells jest aktualna.
+**Co mam zrobić, jeśli znaki Unicode nie pojawiają się w pliku PDF?**  
+Sprawdź, czy w pliku Excel nie występują problemy z kodowaniem i upewnij się, że biblioteka Aspose.Cells jest aktualna.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/)

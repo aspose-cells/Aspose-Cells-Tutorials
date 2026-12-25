@@ -157,16 +157,20 @@ Implémentez cette solution dans votre prochain projet pour optimiser le traitem
 
 ## Section FAQ
 
-1. **Comment appliquer le formatage en indice ?**
-   - Similaire à l'exposant, définir `font.setSubscript(true)` sur le style de police de la cellule.
-2. **Puis-je modifier la taille et la couleur de la police ainsi que l'exposant ?**
-   - Oui, modifier d'autres propriétés du `Font` objet tel que `setSize()` ou `setColor()` avant de définir le style.
-3. **Que faire si mon classeur ne s’enregistre pas correctement ?**
-   - Assurez-vous que vous disposez des autorisations d’écriture pour le répertoire dans lequel votre application tente d’enregistrer le fichier.
-4. **Comment puis-je appliquer un exposant à une plage de cellules ?**
-   - Parcourez la plage de cellules souhaitée et appliquez le style individuellement.
-5. **Aspose.Cells est-il gratuit ?**
-   - Un essai gratuit avec restrictions est proposé. Pour un accès complet, pensez à acheter une licence.
+**Comment appliquer le formatage en indice ?**  
+Similaire à l'exposant, définir `font.setSubscript(true)` sur le style de police de la cellule.
+
+**Puis-je modifier la taille et la couleur de la police ainsi que l'exposant ?**  
+Oui, modifier d'autres propriétés du `Font` objet tel que `setSize()` ou `setColor()` avant de définir le style.
+
+**Que faire si mon classeur ne s’enregistre pas correctement ?**  
+Assurez-vous que vous disposez des autorisations d’écriture pour le répertoire dans lequel votre application tente d’enregistrer le fichier.
+
+**Comment puis-je appliquer un exposant à une plage de cellules ?**  
+Parcourez la plage de cellules souhaitée et appliquez le style individuellement.
+
+**Aspose.Cells est-il gratuit ?**  
+Un essai gratuit avec restrictions est proposé. Pour un accès complet, pensez à acheter une licence.
 
 ## Ressources
 

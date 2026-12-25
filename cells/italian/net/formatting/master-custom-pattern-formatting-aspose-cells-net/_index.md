@@ -143,20 +143,20 @@ Si consiglia di sperimentare altri formati, di esplorare le opzioni di integrazi
 
 ## Sezione FAQ (H2)
 
-1. **Come posso applicare diversi formati personalizzati?**
-   - Utilizzare codici di formato specifici in `st.Custom` come da documentazione di formattazione di Excel.
+**Come posso applicare diversi formati personalizzati?**  
+Utilizzare codici di formato specifici in `st.Custom` come da documentazione di formattazione di Excel.
 
-2. **Posso manipolare più fogli di lavoro contemporaneamente?**
-   - Sì, iterare su `Worksheets` raccolta e applicare le modifiche a ciascun foglio singolarmente.
+**Posso manipolare più fogli di lavoro contemporaneamente?**  
+Sì, iterare su `Worksheets` raccolta e applicare le modifiche a ciascun foglio singolarmente.
 
-3. **Cosa succede se il mio modello personalizzato non viene visualizzato correttamente?**
-   - Controlla attentamente il codice per individuare eventuali errori di sintassi e assicurati di utilizzare codici di formato validi.
+**Cosa succede se il mio modello personalizzato non viene visualizzato correttamente?**  
+Controlla attentamente il codice per individuare eventuali errori di sintassi e assicurati di utilizzare codici di formato validi.
 
-4. **Aspose.Cells è compatibile con tutte le versioni di Excel?**
-   - Sì, supporta un'ampia gamma di formati di file Excel, tra cui XLS, XLSX e altri.
+**Aspose.Cells è compatibile con tutte le versioni di Excel?**  
+Sì, supporta un'ampia gamma di formati di file Excel, tra cui XLS, XLSX e altri.
 
-5. **Come posso gestire in modo efficiente set di dati di grandi dimensioni?**
-   - Utilizzare tecniche di elaborazione dei flussi e ottimizzare l'utilizzo della memoria rilasciando tempestivamente gli oggetti non utilizzati.
+**Come posso gestire in modo efficiente set di dati di grandi dimensioni?**  
+Utilizzare tecniche di elaborazione dei flussi e ottimizzare l'utilizzo della memoria rilasciando tempestivamente gli oggetti non utilizzati.
 
 ## Risorse
 - [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/net/)

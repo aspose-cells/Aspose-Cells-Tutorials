@@ -115,16 +115,21 @@ By leveraging Aspose.Cells’ custom load options, you can efficiently manage la
 Explore more advanced features of Aspose.Cells or integrate it into your projects for enhanced data processing capabilities.
 
 ## FAQ Section
-1. **How does `LightCellsDataHandler` improve performance?**
-   - It allows custom cell visitation logic, reducing memory usage during large dataset processing.
-2. **Can I use Aspose.Cells in a commercial project?**
-   - Yes, after purchasing the appropriate license.
-3. **What are common issues when using LoadOptions?**
-   - Ensure correct paths and configurations; incorrect settings can lead to data not being processed correctly.
-4. **How do I handle large datasets without running out of memory?**
-   - Use `LightCellsDataHandler` for efficient cell processing, and manage resources properly.
-5. **Is Aspose.Cells Java suitable for real-time applications?**
-   - Yes, when configured with optimal settings, it can efficiently process data in real-time scenarios.
+
+**How does `LightCellsDataHandler` improve performance?**  
+It allows custom cell visitation logic, reducing memory usage during large dataset processing.
+
+**Can I use Aspose.Cells in a commercial project?**  
+Yes, after purchasing the appropriate license.
+
+**What are common issues when using LoadOptions?**  
+Ensure correct paths and configurations; incorrect settings can lead to data not being processed correctly.
+
+**How do I handle large datasets without running out of memory?**  
+Use `LightCellsDataHandler` for efficient cell processing, and manage resources properly.
+
+**Is Aspose.Cells Java suitable for real-time applications?**  
+Yes, when configured with optimal settings, it can efficiently process data in real-time scenarios.
 
 ## Resources
 - [Aspose.Cells Documentation](https://reference.aspose.com/cells/java/)

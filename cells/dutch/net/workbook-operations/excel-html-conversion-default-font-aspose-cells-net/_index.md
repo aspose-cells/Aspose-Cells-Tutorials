@@ -158,16 +158,21 @@ Je hebt geleerd hoe je een standaardlettertype instelt tijdens het converteren v
 **Volgende stappen**: Probeer deze oplossing in uw projecten te implementeren en pas deze aan uw specifieke behoeften aan.
 
 ## FAQ-sectie
-1. **Wat is Aspose.Cells voor .NET?**
-   - Een bibliotheek waarmee Excel-bestanden in .NET-toepassingen kunnen worden bewerkt en geconverteerd.
-2. **Hoe installeer ik Aspose.Cells?**
-   - Gebruik NuGet Package Manager of de .NET CLI zoals hierboven weergegeven.
-3. **Kan ik deze functie gebruiken met oudere versies van .NET?**
-   - Controleer de systeemvereisten van de bibliotheek om compatibiliteit te garanderen.
-4. **Wat als mijn standaardlettertype niet op alle systemen wordt ondersteund?**
-   - Er wordt gebruikgemaakt van het opgegeven standaardlettertype, zodat er consistentie op alle platforms is.
-5. **Waar kan ik meer bronnen en ondersteuning voor Aspose.Cells vinden?**
-   - Verwijzen naar [Aspose-documentatie](https://reference.aspose.com/cells/net/) of de [Ondersteuningsforum](https://forum.aspose.com/c/cells/9).
+
+**Wat is Aspose.Cells voor .NET?**  
+Een bibliotheek waarmee Excel-bestanden in .NET-toepassingen kunnen worden bewerkt en geconverteerd.
+
+**Hoe installeer ik Aspose.Cells?**  
+Gebruik NuGet Package Manager of de .NET CLI zoals hierboven weergegeven.
+
+**Kan ik deze functie gebruiken met oudere versies van .NET?**  
+Controleer de systeemvereisten van de bibliotheek om compatibiliteit te garanderen.
+
+**Wat als mijn standaardlettertype niet op alle systemen wordt ondersteund?**  
+Er wordt gebruikgemaakt van het opgegeven standaardlettertype, zodat er consistentie op alle platforms is.
+
+**Waar kan ik meer bronnen en ondersteuning voor Aspose.Cells vinden?**  
+Verwijzen naar [Aspose-documentatie](https://reference.aspose.com/cells/net/) of de [Ondersteuningsforum](https://forum.aspose.com/c/cells/9).
 
 ## Bronnen
 - **Documentatie**: [Aspose.Cells .NET-referentie](https://reference.aspose.com/cells/net/)

@@ -145,16 +145,21 @@ Artık Aspose.Cells for Java kullanarak ODS dosyalarını nasıl şifreleyeceği
 **Sonraki Adımlar**: Farklı yapılandırmaları deneyin ve bu özellikleri projelerinize entegre edin.
 
 ## SSS Bölümü
-1. **Bunu Excel dosyalarıyla kullanabilir miyim?**
-   - Evet, Aspose.Cells hem ODS hem de Excel formatlarını destekler.
-2. **Şifre çözme sırasında şifre kaybolursa ne olur?**
-   - Doğru şifre olmadan dosyayı şifresini çözemezsiniz. Şifreleri her zaman güvenli bir şekilde saklayın.
-3. **Şifreleme dosya boyutunu nasıl etkiler?**
-   - Şifreleme, eklenen güvenlik katmanları nedeniyle dosya boyutunu biraz artırabilir.
-4. **Aspose.Cells ücretsiz mi?**
-   - Deneme sürümü mevcut, ancak tüm özellikler için lisans satın almayı düşünebilirsiniz.
-5. **Sistem gereksinimleri nelerdir?**
-   - Projenizin ihtiyaçlarına uygun Java ve IDE'ye sahip olduğunuzdan emin olun.
+
+**Bunu Excel dosyalarıyla kullanabilir miyim?**  
+Evet, Aspose.Cells hem ODS hem de Excel formatlarını destekler.
+
+**Şifre çözme sırasında şifre kaybolursa ne olur?**  
+Doğru şifre olmadan dosyayı şifresini çözemezsiniz. Şifreleri her zaman güvenli bir şekilde saklayın.
+
+**Şifreleme dosya boyutunu nasıl etkiler?**  
+Şifreleme, eklenen güvenlik katmanları nedeniyle dosya boyutunu biraz artırabilir.
+
+**Aspose.Cells ücretsiz mi?**  
+Deneme sürümü mevcut, ancak tüm özellikler için lisans satın almayı düşünebilirsiniz.
+
+**Sistem gereksinimleri nelerdir?**  
+Projenizin ihtiyaçlarına uygun Java ve IDE'ye sahip olduğunuzdan emin olun.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/java/)

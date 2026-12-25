@@ -158,16 +158,22 @@ Bu eğitim, Excel çalışma kitaplarını çeşitli biçimlerde kaydetmek için
 - Aspose.Cells for .NET'te mevcut diğer dosya işlemlerini keşfedin.
 **Harekete geçirici mesaj:** Veri işleme süreçlerinizi kolaylaştırmak için bir sonraki projenizde bu çözümleri uygulamaya çalışın!
 ## SSS Bölümü
-1. **Aspose.Cells'i kullanarak Excel çalışma kitaplarını hangi formatlarda kaydedebilirim?**
-   - XLS, XLSX, XLSB, ODS, PDF, HTML ve SpreadsheetML.
-2. **Aspose.Cells for .NET kullanmanın bir maliyeti var mı?**
-   - Evet, ücretsiz deneme imkânı sunmasına rağmen, daha uzun süreli kullanım için lisans satın almanız gerekebilir.
-3. **Karmaşık formüller içeren çalışma kitaplarını bu formatlarda kaydedebilir miyim?**
-   - Çoğu format formülleri korur; ancak PDF gibi bazıları etkileşimli öğeleri desteklemez.
-4. **Büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**
-   - Performansı artırmak için tasarlanan Aspose.Cells özelliklerini kullanarak kodunuzu optimize edin.
-5. **Kaydedilen dosyam farklı bir biçimde düzgün görüntülenmiyorsa ne yapmalıyım?**
-   - Tüm verilerin hedef formatla uyumlu olduğunu doğrulayın ve gerektiği gibi ayarları yapın.
+
+**Aspose.Cells'i kullanarak Excel çalışma kitaplarını hangi formatlarda kaydedebilirim?**  
+XLS, XLSX, XLSB, ODS, PDF, HTML ve SpreadsheetML.
+
+**Aspose.Cells for .NET kullanmanın bir maliyeti var mı?**  
+Evet, ücretsiz deneme imkânı sunmasına rağmen, daha uzun süreli kullanım için lisans satın almanız gerekebilir.
+
+**Karmaşık formüller içeren çalışma kitaplarını bu formatlarda kaydedebilir miyim?**  
+Çoğu format formülleri korur; ancak PDF gibi bazıları etkileşimli öğeleri desteklemez.
+
+**Büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**  
+Performansı artırmak için tasarlanan Aspose.Cells özelliklerini kullanarak kodunuzu optimize edin.
+
+**Kaydedilen dosyam farklı bir biçimde düzgün görüntülenmiyorsa ne yapmalıyım?**  
+Tüm verilerin hedef formatla uyumlu olduğunu doğrulayın ve gerektiği gibi ayarları yapın.
+
 ## Kaynaklar
 - **Belgeler:** [Aspose.Cells .NET Belgeleri](https://reference.aspose.com/cells/net/)
 - **İndirmek:** [Aspose.Cells Sürümleri](https://releases.aspose.com/cells/net/)

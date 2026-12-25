@@ -173,16 +173,21 @@ Ebben az oktatóanyagban megtanultad, hogyan automatizálhatod az Excel-munkafü
 **Következő lépések**Próbálja meg integrálni ezeket a technikákat az alkalmazásaiba, vagy kísérletezzen az Aspose.Cells által kínált további testreszabási lehetőségekkel.
 
 ## GYIK szekció
-1. **Hogyan kezeljem a nagy Excel fájlokat?**
-   - Használjon hatékony memóriakezelést, és fontolja meg a nagyon nagy munkafüzetek több munkamenet közötti felosztását.
-2. **Konvertálhatok bizonyos munkalapokat csak PDF-be?**
-   - Igen, adja meg a ciklusban feldolgozni kívánt munkalapokat indexeik vagy nevük alapján.
-3. **Mi van, ha a kimeneti könyvtáram nem létezik?**
-   - A kivételek elkerülése érdekében a fájlok mentése előtt győződjön meg arról, hogy a könyvtár létrejött.
-4. **Hogyan tudom testreszabni a PDF kimenetet?**
-   - Az Aspose.Cells különféle beállításokat kínál az oldal elrendezésének, tájolásának és minőségének testreszabásához a PDF konvertálási folyamat során.
-5. **Az Excelen és a PDF-en kívül más fájlformátumok is támogatottak?**
-   - Igen, az Aspose.Cells számos táblázatformátumot támogat, beleértve az XLSX, CSV, HTML és egyebeket.
+
+**Hogyan kezeljem a nagy Excel fájlokat?**  
+Használjon hatékony memóriakezelést, és fontolja meg a nagyon nagy munkafüzetek több munkamenet közötti felosztását.
+
+**Konvertálhatok bizonyos munkalapokat csak PDF-be?**  
+Igen, adja meg a ciklusban feldolgozni kívánt munkalapokat indexeik vagy nevük alapján.
+
+**Mi van, ha a kimeneti könyvtáram nem létezik?**  
+A kivételek elkerülése érdekében a fájlok mentése előtt győződjön meg arról, hogy a könyvtár létrejött.
+
+**Hogyan tudom testreszabni a PDF kimenetet?**  
+Az Aspose.Cells különféle beállításokat kínál az oldal elrendezésének, tájolásának és minőségének testreszabásához a PDF konvertálási folyamat során.
+
+**Az Excelen és a PDF-en kívül más fájlformátumok is támogatottak?**  
+Igen, az Aspose.Cells számos táblázatformátumot támogat, beleértve az XLSX, CSV, HTML és egyebeket.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/net/)

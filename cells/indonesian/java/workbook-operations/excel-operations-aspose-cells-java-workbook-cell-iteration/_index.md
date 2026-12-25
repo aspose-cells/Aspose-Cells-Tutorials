@@ -162,20 +162,21 @@ Sekarang, Anda seharusnya sudah memiliki pemahaman yang kuat tentang cara memuat
 Kami mendorong Anda untuk mencoba menerapkan solusi ini dalam proyek Anda sendiri!
 
 ## GYIK szekció (H2)
-1. **Bagaimana cara menginstal Aspose.Cells untuk Java?**
-   - Anda dapat menambahkannya melalui Maven atau Gradle seperti yang ditunjukkan di bagian pengaturan.
 
-2. **Bisakah saya mengulang beberapa lembar kerja?**
-   - Ya, gunakan loop untuk mengakses setiap lembar kerja dan terapkan metode iterasi sel.
+**Bagaimana cara menginstal Aspose.Cells untuk Java?**  
+Anda dapat menambahkannya melalui Maven atau Gradle seperti yang ditunjukkan di bagian pengaturan.
 
-3. **Mi a legjobb módja a nagy Excel fájlok kezelésének?**
-   - Gunakan teknik streaming dan manajemen memori yang efisien.
+**Bisakah saya mengulang beberapa lembar kerja?**  
+Ya, gunakan loop untuk mengakses setiap lembar kerja dan terapkan metode iterasi sel.
 
-4. **Apakah Aspose.Cells Java gratis untuk penggunaan komersial?**
-   - Versi uji coba tersedia; Anda memerlukan lisensi untuk penggunaan komersial.
+**Mi a legjobb módja a nagy Excel fájlok kezelésének?**  
+Gunakan teknik streaming dan manajemen memori yang efisien.
 
-5. **Bagaimana cara men-debug masalah iterasi sel?**
-   - Periksa definisi rentang Anda dan pastikan pemuatan buku kerja yang benar.
+**Apakah Aspose.Cells Java gratis untuk penggunaan komersial?**  
+Versi uji coba tersedia; Anda memerlukan lisensi untuk penggunaan komersial.
+
+**Bagaimana cara men-debug masalah iterasi sel?**  
+Periksa definisi rentang Anda dan pastikan pemuatan buku kerja yang benar.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/java/)

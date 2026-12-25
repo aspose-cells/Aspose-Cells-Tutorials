@@ -128,16 +128,21 @@ By following this tutorial, you've learned how to use Aspose.Cells for .NET to h
 **Next Steps**: Experiment with other features offered by Aspose.Cells, like data manipulation or charting, to further enhance your Excel files.
 
 ## FAQ Section
-1. **What is Aspose.Cells for .NET?**
-   - It's a library that allows developers to manipulate Excel files programmatically in C# and .NET applications.
-2. **Do I need a license to use Aspose.Cells?**
-   - While you can start with a free trial, a license is required for continued or advanced usage.
-3. **How do I set up Aspose.Cells in my project?**
-   - Install it via the .NET CLI or Package Manager Console as shown above.
-4. **Can I hide gridlines from all sheets at once?**
-   - Currently, you need to access each worksheet individually and set `IsGridlinesVisible` to false.
-5. **What are some other customization options in Aspose.Cells?**
-   - You can format cells, create charts, apply formulas, and much more.
+
+**What is Aspose.Cells for .NET?**  
+It's a library that allows developers to manipulate Excel files programmatically in C# and .NET applications.
+
+**Do I need a license to use Aspose.Cells?**  
+While you can start with a free trial, a license is required for continued or advanced usage.
+
+**How do I set up Aspose.Cells in my project?**  
+Install it via the .NET CLI or Package Manager Console as shown above.
+
+**Can I hide gridlines from all sheets at once?**  
+Currently, you need to access each worksheet individually and set `IsGridlinesVisible` to false.
+
+**What are some other customization options in Aspose.Cells?**  
+You can format cells, create charts, apply formulas, and much more.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/cells/net/)

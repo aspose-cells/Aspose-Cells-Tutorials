@@ -158,20 +158,20 @@ Bereit zum Start? Mit diesen Schritten sichern Sie Ihre Excel-Dokumente noch heu
 
 ## FAQ-Bereich
 
-1. **Was ist XAdES in digitalen Signaturen?**
-   - XAdES (XML Advanced Electronic Signatures) ist ein offener Standard für elektronische Signaturen, der erweiterte Sicherheitsfunktionen bietet, darunter Zeitstempel und Unterzeichneridentifizierung.
+**Was ist XAdES in digitalen Signaturen?**  
+XAdES (XML Advanced Electronic Signatures) ist ein offener Standard für elektronische Signaturen, der erweiterte Sicherheitsfunktionen bietet, darunter Zeitstempel und Unterzeichneridentifizierung.
 
-2. **Wie erhalte ich eine PFX-Zertifikatsdatei?**
-   - Sie können eine solche von einer vertrauenswürdigen Zertifizierungsstelle (CA) erstellen oder erwerben.
+**Wie erhalte ich eine PFX-Zertifikatsdatei?**  
+Sie können eine solche von einer vertrauenswürdigen Zertifizierungsstelle (CA) erstellen oder erwerben.
 
-3. **Kann ich Aspose.Cells für .NET unter Linux verwenden?**
-   - Ja, solange Ihre Umgebung .NET Core/5+ unterstützt.
+**Kann ich Aspose.Cells für .NET unter Linux verwenden?**  
+Ja, solange Ihre Umgebung .NET Core/5+ unterstützt.
 
-4. **Welche Vorteile bietet die Verwendung digitaler Signaturen in Excel-Dateien?**
-   - Sie gewährleisten die Datenintegrität, authentifizieren Unterzeichner und sorgen für Nichtabstreitbarkeit.
+**Welche Vorteile bietet die Verwendung digitaler Signaturen in Excel-Dateien?**  
+Sie gewährleisten die Datenintegrität, authentifizieren Unterzeichner und sorgen für Nichtabstreitbarkeit.
 
-5. **Ist es möglich, eine digitale Signatur aus einer Excel-Datei zu entfernen?**
-   - Nach dem Anbringen ist das Entfernen einer Signatur ohne Änderung des Dateiinhalts eine Herausforderung. Erwägen Sie bei Bedarf eine erneute Signatur mit aktualisiertem Inhalt.
+**Ist es möglich, eine digitale Signatur aus einer Excel-Datei zu entfernen?**  
+Nach dem Anbringen ist das Entfernen einer Signatur ohne Änderung des Dateiinhalts eine Herausforderung. Erwägen Sie bei Bedarf eine erneute Signatur mit aktualisiertem Inhalt.
 
 ## Ressourcen
 

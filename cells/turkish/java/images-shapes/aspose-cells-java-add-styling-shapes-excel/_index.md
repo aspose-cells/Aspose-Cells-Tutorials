@@ -149,20 +149,20 @@ Farklı şekil türleri ve stilleri deneyin veya kütüphaneyi dinamik Excel bel
 
 ## SSS Bölümü
 
-1. **Aspose.Cells'in hangi sürümleri Java 11 ile uyumludur?**
-   - Sürüm 25.3 ve üzeri uyumlu olmalıdır, ancak özel gereksinimler için her zaman sürüm notlarını kontrol edin.
-   
-2. **Dikdörtgenler dışındaki şekillere degrade dolgu nasıl uygularım?**
-   - Yöntem `setOneColorGradient` Dolguları destekleyen farklı şekil tiplerine benzer şekilde uygulanabilir.
+**Aspose.Cells'in hangi sürümleri Java 11 ile uyumludur?**  
+Sürüm 25.3 ve üzeri uyumlu olmalıdır, ancak özel gereksinimler için her zaman sürüm notlarını kontrol edin.
 
-3. **Aspose.Cells büyük Excel dosyalarını verimli bir şekilde yönetebilir mi?**
-   - Evet, uygun bellek yönetimi ve kütüphane güncellemeleri ile büyük dosyaları iyi bir şekilde yönetir.
+**Dikdörtgenler dışındaki şekillere degrade dolgu nasıl uygularım?**  
+Yöntem `setOneColorGradient` Dolguları destekleyen farklı şekil tiplerine benzer şekilde uygulanabilir.
 
-4. **Aspose.Cells'te şekilleri şekillendirirken karşılaşılan yaygın sorunlar nelerdir?**
-   - Yaygın hatalar arasında yanlış koordinat ayarları veya çalışma kitabını kaydetmeden önce stilleri uygulamamak yer alır.
+**Aspose.Cells büyük Excel dosyalarını verimli bir şekilde yönetebilir mi?**  
+Evet, uygun bellek yönetimi ve kütüphane güncellemeleri ile büyük dosyaları iyi bir şekilde yönetir.
 
-5. **Aspose.Cells belgelerinin veya özelliklerinin iyileştirilmesine nasıl katkıda bulunabilirim?**
-   - Toplulukla etkileşim kurun [destek forumu](https://forum.aspose.com/c/cells/9) ve geri bildirimlerinizi veya iyileştirme önerilerinizi paylaşın.
+**Aspose.Cells'te şekilleri şekillendirirken karşılaşılan yaygın sorunlar nelerdir?**  
+Yaygın hatalar arasında yanlış koordinat ayarları veya çalışma kitabını kaydetmeden önce stilleri uygulamamak yer alır.
+
+**Aspose.Cells belgelerinin veya özelliklerinin iyileştirilmesine nasıl katkıda bulunabilirim?**  
+Toplulukla etkileşim kurun [destek forumu](https://forum.aspose.com/c/cells/9) ve geri bildirimlerinizi veya iyileştirme önerilerinizi paylaşın.
 
 ## Kaynaklar
 - **Belgeler:** Ayrıntılı kılavuzları keşfedin [Aspose Belgeleri](https://reference.aspose.com/cells/java/).

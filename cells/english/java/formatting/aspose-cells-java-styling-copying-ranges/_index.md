@@ -154,20 +154,20 @@ You've learned how to create and style ranges, copy data, and save workbooks usi
 
 ## FAQ Section
 
-1. **How do I obtain a temporary license for Aspose.Cells?**
-   - Visit the [Temporary License Page](https://purchase.aspose.com/temporary-license/) to apply.
+**How do I obtain a temporary license for Aspose.Cells?**  
+Visit the [Temporary License Page](https://purchase.aspose.com/temporary-license/) to apply.
 
-2. **Can I use Aspose.Cells with other programming languages?**
-   - Yes, it's available for .NET and C++. Check their documentation.
+**Can I use Aspose.Cells with other programming languages?**  
+Yes, it's available for .NET and C++. Check their documentation.
 
-3. **What if my styles aren't applying correctly?**
-   - Ensure `StyleFlag` settings match your styling options.
+**What if my styles aren't applying correctly?**  
+Ensure `StyleFlag` settings match your styling options.
 
-4. **Is it possible to copy ranges with formatting in Java?**
-   - Yes, the `copyData()` method copies both data and formatting by default.
+**Is it possible to copy ranges with formatting in Java?**  
+Yes, the `copyData()` method copies both data and formatting by default.
 
-5. **How do I troubleshoot performance issues?**
-   - Review memory management practices and consider streaming APIs for large files.
+**How do I troubleshoot performance issues?**  
+Review memory management practices and consider streaming APIs for large files.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/cells/java/)

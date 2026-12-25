@@ -165,16 +165,20 @@ Hãy thử triển khai các giải pháp này vào dự án của bạn và xem
 
 ## Phần Câu hỏi thường gặp
 
-1. **Lợi ích của việc sử dụng Aspose.Cells cho Java cho các thao tác Excel là gì?**
-   - Nó cung cấp một API mạnh mẽ để xử lý các tác vụ bảng tính phức tạp một cách hiệu quả.
-2. **Tôi có thể lưu file bằng dấu phân cách khác ngoài dấu ';' không?**
-   - Đúng, `TxtSaveOptions` cho phép tùy chỉnh bất kỳ ký tự nào làm dấu phân cách.
-3. **Tôi phải làm gì nếu bảng tính của tôi tải chậm?**
-   - Kiểm tra kích thước tệp Excel của bạn và cân nhắc tối ưu hóa việc sử dụng bộ nhớ trong ứng dụng.
-4. **Làm thế nào tôi có thể nhận được hỗ trợ cho Aspose.Cells Java?**
-   - Ghé thăm [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9) để được hỗ trợ.
-5. **Có cách nào để xử lý các tệp Excel lớn mà không gặp vấn đề về bộ nhớ không?**
-   - Sử dụng API phát trực tuyến và quản lý tài nguyên hiệu quả để xử lý các tập dữ liệu lớn hơn.
+**Lợi ích của việc sử dụng Aspose.Cells cho Java cho các thao tác Excel là gì?**  
+Nó cung cấp một API mạnh mẽ để xử lý các tác vụ bảng tính phức tạp một cách hiệu quả.
+
+**Tôi có thể lưu file bằng dấu phân cách khác ngoài dấu ';' không?**  
+Đúng, `TxtSaveOptions` cho phép tùy chỉnh bất kỳ ký tự nào làm dấu phân cách.
+
+**Tôi phải làm gì nếu bảng tính của tôi tải chậm?**  
+Kiểm tra kích thước tệp Excel của bạn và cân nhắc tối ưu hóa việc sử dụng bộ nhớ trong ứng dụng.
+
+**Làm thế nào tôi có thể nhận được hỗ trợ cho Aspose.Cells Java?**  
+Ghé thăm [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9) để được hỗ trợ.
+
+**Có cách nào để xử lý các tệp Excel lớn mà không gặp vấn đề về bộ nhớ không?**  
+Sử dụng API phát trực tuyến và quản lý tài nguyên hiệu quả để xử lý các tập dữ liệu lớn hơn.
 
 ## Tài nguyên
 

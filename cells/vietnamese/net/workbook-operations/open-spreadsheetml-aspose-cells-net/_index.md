@@ -117,16 +117,21 @@ Trong hướng dẫn này, chúng tôi đã hướng dẫn thiết lập Aspose.
 Hãy thử triển khai giải pháp này vào dự án của bạn ngay hôm nay và mở ra những khả năng mới trong việc xử lý các tệp SpreadsheetML!
 
 ## Phần Câu hỏi thường gặp
-1. **Tệp SpreadsheetML là gì?**
-   - Một định dạng tệp do Microsoft phát triển cho các bảng tính dựa trên XML, hỗ trợ trao đổi dữ liệu giữa các hệ thống khác nhau.
-2. **Tôi có thể sử dụng Aspose.Cells với các phiên bản .NET khác không?**
-   - Có, nó hỗ trợ nhiều nền tảng .NET; đảm bảo khả năng tương thích với dự án của bạn.
-3. **Làm thế nào để xử lý các tệp SpreadsheetML lớn một cách hiệu quả?**
-   - Sử dụng các kỹ thuật quản lý bộ nhớ và xử lý tệp theo từng phần để tối ưu hóa hiệu suất.
-4. **Có những tùy chọn cấp phép nào cho Aspose.Cells?**
-   - Bạn có thể lựa chọn dùng thử miễn phí, giấy phép tạm thời hoặc mua giấy phép thương mại tùy theo nhu cầu của mình.
-5. **Tôi có thể tìm thêm tài nguyên để tìm hiểu thêm về Aspose.Cells ở đâu?**
-   - Thăm nom [Tài liệu Aspose](https://reference.aspose.com/cells/net/) và của họ [diễn đàn](https://forum.aspose.com/c/cells/9) để được hỗ trợ.
+
+**Tệp SpreadsheetML là gì?**  
+Một định dạng tệp do Microsoft phát triển cho các bảng tính dựa trên XML, hỗ trợ trao đổi dữ liệu giữa các hệ thống khác nhau.
+
+**Tôi có thể sử dụng Aspose.Cells với các phiên bản .NET khác không?**  
+Có, nó hỗ trợ nhiều nền tảng .NET; đảm bảo khả năng tương thích với dự án của bạn.
+
+**Làm thế nào để xử lý các tệp SpreadsheetML lớn một cách hiệu quả?**  
+Sử dụng các kỹ thuật quản lý bộ nhớ và xử lý tệp theo từng phần để tối ưu hóa hiệu suất.
+
+**Có những tùy chọn cấp phép nào cho Aspose.Cells?**  
+Bạn có thể lựa chọn dùng thử miễn phí, giấy phép tạm thời hoặc mua giấy phép thương mại tùy theo nhu cầu của mình.
+
+**Tôi có thể tìm thêm tài nguyên để tìm hiểu thêm về Aspose.Cells ở đâu?**  
+Thăm nom [Tài liệu Aspose](https://reference.aspose.com/cells/net/) và của họ [diễn đàn](https://forum.aspose.com/c/cells/9) để được hỗ trợ.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu tham khảo Aspose Cells .NET](https://reference.aspose.com/cells/net/)

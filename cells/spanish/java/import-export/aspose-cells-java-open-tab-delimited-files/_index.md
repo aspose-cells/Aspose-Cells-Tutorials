@@ -109,16 +109,21 @@ Siguiendo este tutorial, has aprendido a aprovechar el poder de **Aspose.Cells J
 Los próximos pasos incluyen explorar características más avanzadas de Aspose.Cells o integrarlo con otras herramientas para obtener soluciones de datos integrales.
 
 ## Sección de preguntas frecuentes
-1. **¿Puedo utilizar Aspose.Cells sin una licencia?**
-   - Sí, pero con limitaciones. Considere solicitar una licencia temporal para tener acceso completo.
-2. **¿Aspose.Cells admite todos los formatos de Excel?**
-   - Admite los formatos más populares como XLSX y CSV cuando se configura correctamente.
-3. **¿Cómo manejo los errores durante la carga de archivos?**
-   - Utilice bloques try-catch para gestionar excepciones como `FileNotFoundException`.
-4. **¿Se puede utilizar Aspose.Cells en un entorno de nube?**
-   - Sí, se puede integrar en varios entornos, incluidos AWS o Azure.
-5. **¿Cuál es la mejor manera de obtener más información sobre las características de Aspose.Cells?**
-   - Explora sus [documentación oficial](https://reference.aspose.com/cells/java/) para guías completas y ejemplos.
+
+**¿Puedo utilizar Aspose.Cells sin una licencia?**  
+Sí, pero con limitaciones. Considere solicitar una licencia temporal para tener acceso completo.
+
+**¿Aspose.Cells admite todos los formatos de Excel?**  
+Admite los formatos más populares como XLSX y CSV cuando se configura correctamente.
+
+**¿Cómo manejo los errores durante la carga de archivos?**  
+Utilice bloques try-catch para gestionar excepciones como `FileNotFoundException`.
+
+**¿Se puede utilizar Aspose.Cells en un entorno de nube?**  
+Sí, se puede integrar en varios entornos, incluidos AWS o Azure.
+
+**¿Cuál es la mejor manera de obtener más información sobre las características de Aspose.Cells?**  
+Explora sus [documentación oficial](https://reference.aspose.com/cells/java/) para guías completas y ejemplos.
 
 ## Recursos
 - **Documentación:** Hay guías completas disponibles en [Documentación de Java de Aspose Cells](https://reference.aspose.com/cells/java/).

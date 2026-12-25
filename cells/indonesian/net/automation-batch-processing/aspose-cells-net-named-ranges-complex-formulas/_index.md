@@ -140,20 +140,20 @@ Langkah selanjutnya termasuk mengeksplorasi fitur Aspose.Cells lebih lanjut, sep
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells .NET-hez?**  
-   Pustaka yang memungkinkan pengembang untuk membuat, memanipulasi, dan mengonversi file Excel secara terprogram dalam aplikasi .NET.
+**Mi az Aspose.Cells .NET-hez?**  
+Pustaka yang memungkinkan pengembang untuk membuat, memanipulasi, dan mengonversi file Excel secara terprogram dalam aplikasi .NET.
 
-2. **Bisakah saya menggunakan Aspose.Cells dengan proyek ASP.NET?**  
-   Ya, terintegrasi secara mulus dengan aplikasi .NET berbasis web.
+**Bisakah saya menggunakan Aspose.Cells dengan proyek ASP.NET?**  
+Ya, terintegrasi secara mulus dengan aplikasi .NET berbasis web.
 
-3. **Bagaimana rentang bernama meningkatkan manajemen data?**  
-   Mereka menyediakan cara untuk mereferensikan sel atau rentang sel tertentu berdasarkan nama, membuat rumus lebih mudah dibaca dan dikelola.
+**Bagaimana rentang bernama meningkatkan manajemen data?**  
+Mereka menyediakan cara untuk mereferensikan sel atau rentang sel tertentu berdasarkan nama, membuat rumus lebih mudah dibaca dan dikelola.
 
-4. **Apa keuntungan menggunakan rumus rumit dalam buku kerja Excel?**  
-   Rumus yang rumit memungkinkan perhitungan tingkat lanjut dan otomatisasi dalam lembar kerja, mengurangi kesalahan manual dan meningkatkan efisiensi.
+**Apa keuntungan menggunakan rumus rumit dalam buku kerja Excel?**  
+Rumus yang rumit memungkinkan perhitungan tingkat lanjut dan otomatisasi dalam lembar kerja, mengurangi kesalahan manual dan meningkatkan efisiensi.
 
-5. **Di mana saya dapat menemukan informasi lebih lanjut tentang Aspose.Cells untuk .NET?**  
-   Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/net/) részletes útmutatókért és forrásokért.
+**Di mana saya dapat menemukan informasi lebih lanjut tentang Aspose.Cells untuk .NET?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/net/) részletes útmutatókért és forrásokért.
 
 ## Erőforrás
 

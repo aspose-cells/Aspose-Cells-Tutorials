@@ -145,20 +145,21 @@ In deze tutorial heb je geleerd hoe je de kracht van Aspose.Cells .NET kunt benu
 Klaar om je Excel-managementvaardigheden naar een hoger niveau te tillen? Probeer deze oplossingen vandaag nog in je projecten!
 
 ## FAQ-sectie (H2)
-1. **Waarvoor wordt Aspose.Cells voor .NET gebruikt?**
-   - Het is een bibliotheek waarmee u Excel-bestanden programmatisch kunt beheren en manipuleren.
 
-2. **Kan ik formules voor alleen specifieke cellen weergeven in plaats van voor een heel werkblad?**
-   - Ja, door in te stellen `ShowFormulas` op afzonderlijke celbereiken binnen het werkbladobject.
+**Waarvoor wordt Aspose.Cells voor .NET gebruikt?**  
+Het is een bibliotheek waarmee u Excel-bestanden programmatisch kunt beheren en manipuleren.
 
-3. **Hoe werk ik met grote Excel-bestanden met Aspose.Cells?**
-   - Optimaliseer het geheugengebruik door gegevens in delen te verwerken en bronnen snel vrij te geven.
+**Kan ik formules voor alleen specifieke cellen weergeven in plaats van voor een heel werkblad?**  
+Ja, door in te stellen `ShowFormulas` op afzonderlijke celbereiken binnen het werkbladobject.
 
-4. **Is er een manier om de zichtbaarheid van formules terug te zetten naar waarden?**
-   - Eenvoudig instellen `worksheet.ShowFormulas = false;` om ze weer te verbergen.
+**Hoe werk ik met grote Excel-bestanden met Aspose.Cells?**  
+Optimaliseer het geheugengebruik door gegevens in delen te verwerken en bronnen snel vrij te geven.
 
-5. **Wat zijn enkele veelvoorkomende problemen bij het laden van werkmappen?**
-   - Zorg ervoor dat de bestandspaden correct zijn en behandel uitzonderingen zoals `FileNotFoundException`.
+**Is er een manier om de zichtbaarheid van formules terug te zetten naar waarden?**  
+Eenvoudig instellen `worksheet.ShowFormulas = false;` om ze weer te verbergen.
+
+**Wat zijn enkele veelvoorkomende problemen bij het laden van werkmappen?**  
+Zorg ervoor dat de bestandspaden correct zijn en behandel uitzonderingen zoals `FileNotFoundException`.
 
 ## Bronnen
 - [Aspose.Cells .NET-documentatie](https://reference.aspose.com/cells/net/)

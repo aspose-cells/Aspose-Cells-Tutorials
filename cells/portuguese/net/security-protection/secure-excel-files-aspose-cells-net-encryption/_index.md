@@ -137,20 +137,21 @@ Neste tutorial, você aprendeu a proteger seus arquivos do Excel usando criptogr
 Em seguida, explore mais recursos do Aspose.Cells ou integre-o ainda mais aos seus aplicativos para obter recursos aprimorados de gerenciamento de documentos.
 
 ## Seção de perguntas frequentes (H2)
-1. **O que é criptografia forte?**
-   - Criptografia forte se refere ao uso de algoritmos complexos e comprimentos de chave para proteger dados, dificultando que partes não autorizadas decifrem o conteúdo.
 
-2. **Como obtenho uma licença temporária para o Aspose.Cells?**
-   - Visita [Página de licença temporária da Aspose](https://purchase.aspose.com/temporary-license/) para solicitar uma versão de teste com acesso a todos os recursos.
+**O que é criptografia forte?**  
+Criptografia forte se refere ao uso de algoritmos complexos e comprimentos de chave para proteger dados, dificultando que partes não autorizadas decifrem o conteúdo.
 
-3. **Posso usar Aspose.Cells em projetos .NET Core?**
-   - Sim, o Aspose.Cells é compatível com aplicativos .NET Framework e .NET Core.
+**Como obtenho uma licença temporária para o Aspose.Cells?**  
+Visita [Página de licença temporária da Aspose](https://purchase.aspose.com/temporary-license/) para solicitar uma versão de teste com acesso a todos os recursos.
 
-4. **Quais são os erros comuns ao usar criptografia com Aspose.Cells?**
-   - Problemas comuns incluem caminhos de arquivo incorretos ou referências de DLL ausentes — certifique-se de que a configuração do seu projeto esteja correta.
+**Posso usar Aspose.Cells em projetos .NET Core?**  
+Sim, o Aspose.Cells é compatível com aplicativos .NET Framework e .NET Core.
 
-5. **Como definir uma senha melhora a segurança dos arquivos do Excel?**
-   - Uma senha restringe o acesso ao arquivo, exigindo autenticação antes que ele possa ser aberto ou modificado.
+**Quais são os erros comuns ao usar criptografia com Aspose.Cells?**  
+Problemas comuns incluem caminhos de arquivo incorretos ou referências de DLL ausentes — certifique-se de que a configuração do seu projeto esteja correta.
+
+**Como definir uma senha melhora a segurança dos arquivos do Excel?**  
+Uma senha restringe o acesso ao arquivo, exigindo autenticação antes que ele possa ser aberto ou modificado.
 
 ## Recursos
 - [Documentação do Aspose.Cells](https://reference.aspose.com/cells/net/)

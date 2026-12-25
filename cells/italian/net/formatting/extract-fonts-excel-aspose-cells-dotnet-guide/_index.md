@@ -111,16 +111,21 @@ Ora hai imparato come estrarre i font da una cartella di lavoro di Excel utilizz
 **Prossimi passi**: Prova ad applicare queste conoscenze a un tuo progetto per vederne i vantaggi in prima persona!
 
 ## Sezione FAQ
-1. **Che cos'è Aspose.Cells per .NET?**
-   - Una libreria completa per manipolare i file Excel a livello di programmazione all'interno delle applicazioni .NET.
-2. **Posso usare Aspose.Cells con altri linguaggi di programmazione?**
-   - Sì, Aspose offre librerie per Java, Python e altro ancora. Consulta la documentazione per i dettagli.
-3. **Quali sono i requisiti di sistema per utilizzare Aspose.Cells?**
-   - Richiede un ambiente .NET compatibile (Framework o Core) installato sul computer.
-4. **Come posso gestire in modo efficiente file Excel di grandi dimensioni con Aspose.Cells?**
-   - Per ottimizzare le prestazioni, utilizzare metodi che utilizzano molta memoria ed eliminare gli oggetti quando non sono necessari.
-5. **Esiste il supporto per l'estrazione di immagini insieme ai font?**
-   - Sì, Aspose.Cells offre funzionalità estese per la gestione di tutti gli elementi della cartella di lavoro, comprese le immagini.
+
+**Che cos'è Aspose.Cells per .NET?**  
+Una libreria completa per manipolare i file Excel a livello di programmazione all'interno delle applicazioni .NET.
+
+**Posso usare Aspose.Cells con altri linguaggi di programmazione?**  
+Sì, Aspose offre librerie per Java, Python e altro ancora. Consulta la documentazione per i dettagli.
+
+**Quali sono i requisiti di sistema per utilizzare Aspose.Cells?**  
+Richiede un ambiente .NET compatibile (Framework o Core) installato sul computer.
+
+**Come posso gestire in modo efficiente file Excel di grandi dimensioni con Aspose.Cells?**  
+Per ottimizzare le prestazioni, utilizzare metodi che utilizzano molta memoria ed eliminare gli oggetti quando non sono necessari.
+
+**Esiste il supporto per l'estrazione di immagini insieme ai font?**  
+Sì, Aspose.Cells offre funzionalità estese per la gestione di tutti gli elementi della cartella di lavoro, comprese le immagini.
 
 ## Risorse
 - [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/net/)

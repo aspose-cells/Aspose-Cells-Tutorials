@@ -228,5 +228,5 @@ Aspose.Cells for Java는 다양한 실제 시나리오에서 활용될 수 있�
 
 ## FAQ 섹션
 
-1. **Java용 Aspose.Cells를 어떻게 설치하나요?**
-   - Maven이나 Gradle을 사용해 저장소에서 바로 프로젝트에 포함합니다.
+**Java용 Aspose.Cells를 어떻게 설치하나요?**  
+Maven이나 Gradle을 사용해 저장소에서 바로 프로젝트에 포함합니다.

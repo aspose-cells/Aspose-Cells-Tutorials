@@ -168,13 +168,18 @@ Ce tutoriel a exploré la conversion de feuilles Excel au format SVG avec Aspose
 Essayez de mettre en œuvre ces étapes avec un exemple de classeur issu de vos propres projets ! Poursuivez votre exploration en intégrant des sorties SVG à des applications web ou des outils de conception.
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Cells pour Java ?**
-   - Une bibliothèque permettant de lire, d'écrire et de manipuler des fichiers Excel par programmation en Java.
-2. **Comment obtenir une licence Aspose.Cells ?**
-   - Vous pouvez obtenir un essai gratuit ou acheter une licence auprès de [Site Web d'Aspose](https://purchase.aspose.com/buy).
-3. **Les SVG peuvent-ils être mis à l’échelle sans perte de qualité ?**
-   - Oui, le SVG est basé sur des vecteurs et conserve la clarté de l’image à n’importe quelle échelle.
-4. **Quels formats Aspose.Cells prend-il en charge pour la sortie ?**
-   - Outre SVG, il prend en charge divers autres formats d'image tels que PNG, JPEG et PDF.
-5. **Comment gérer les fichiers Excel volumineux lors de l'utilisation de Java ?**
-   - Optimisez la gestion de la mémoire et envisagez le traitement par lots pour gérer efficacement les fichiers volumineux.
+
+**Qu'est-ce qu'Aspose.Cells pour Java ?**  
+Une bibliothèque permettant de lire, d'écrire et de manipuler des fichiers Excel par programmation en Java.
+
+**Comment obtenir une licence Aspose.Cells ?**  
+Vous pouvez obtenir un essai gratuit ou acheter une licence auprès de [Site Web d'Aspose](https://purchase.aspose.com/buy).
+
+**Les SVG peuvent-ils être mis à l’échelle sans perte de qualité ?**  
+Oui, le SVG est basé sur des vecteurs et conserve la clarté de l’image à n’importe quelle échelle.
+
+**Quels formats Aspose.Cells prend-il en charge pour la sortie ?**  
+Outre SVG, il prend en charge divers autres formats d'image tels que PNG, JPEG et PDF.
+
+**Comment gérer les fichiers Excel volumineux lors de l'utilisation de Java ?**  
+Optimisez la gestion de la mémoire et envisagez le traitement par lots pour gérer efficacement les fichiers volumineux.

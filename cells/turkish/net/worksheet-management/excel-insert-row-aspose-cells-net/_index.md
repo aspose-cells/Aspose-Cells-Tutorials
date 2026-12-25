@@ -93,16 +93,22 @@ Büyük veri kümeleriyle çalışırken performansı optimize etmek için aşa�
 Artık Aspose.Cells for .NET kullanarak bir Excel çalışma sayfasına satırları nasıl etkili bir şekilde ekleyeceğinizi öğrendiniz. Bu kılavuz, kitaplığın kurulumunu, satır eklemeyi uygulamayı ve pratik uygulamalar ve performans değerlendirmeleri hakkında içgörüler sağladı.
 **Sonraki Adımlar:** Excel otomasyon yeteneklerinizi daha da geliştirmek için hücre biçimlendirme veya veri doğrulama gibi Aspose.Cells'in diğer özelliklerini keşfedin.
 ## SSS Bölümü (H2)
-1. **Aspose.Cells ile büyük Excel dosyalarını nasıl işlerim?**
-   - Belleği verimli bir şekilde yönetmek için akış tekniklerini ve toplu işlemleri kullanın.
-2. **Aspose.Cells kullanarak aynı anda birden fazla satır ekleyebilir miyim?**
-   - Evet, kullanın `InsertRows` Aynı anda birden fazla satır ekleme yöntemi.
-3. **Excel dosyamın biçimi farklıysa (örneğin .xlsx) ne olur?**
-   - Aspose.Cells çeşitli formatları destekler; dosya yolu uzantınızı ve başlatmanızı buna göre ayarlamanız yeterlidir.
-4. **Ekleyebileceğim satır sayısında bir sınır var mı?**
-   - Sınır genellikle sistem belleğine bağlıdır, ancak Aspose.Cells uygun kaynak yönetimiyle büyük dosyaları etkili bir şekilde işler.
-5. **Excel işlemleri sırasında oluşan istisnaları nasıl yönetebilirim?**
-   - Hataları zarif bir şekilde yönetmek ve kaynakların düzgün bir şekilde serbest bırakılmasını sağlamak için kodunuzun etrafına try-catch blokları uygulayın.
+
+**Aspose.Cells ile büyük Excel dosyalarını nasıl işlerim?**  
+Belleği verimli bir şekilde yönetmek için akış tekniklerini ve toplu işlemleri kullanın.
+
+**Aspose.Cells kullanarak aynı anda birden fazla satır ekleyebilir miyim?**  
+Evet, kullanın `InsertRows` Aynı anda birden fazla satır ekleme yöntemi.
+
+**Excel dosyamın biçimi farklıysa (örneğin .xlsx) ne olur?**  
+Aspose.Cells çeşitli formatları destekler; dosya yolu uzantınızı ve başlatmanızı buna göre ayarlamanız yeterlidir.
+
+**Ekleyebileceğim satır sayısında bir sınır var mı?**  
+Sınır genellikle sistem belleğine bağlıdır, ancak Aspose.Cells uygun kaynak yönetimiyle büyük dosyaları etkili bir şekilde işler.
+
+**Excel işlemleri sırasında oluşan istisnaları nasıl yönetebilirim?**  
+Hataları zarif bir şekilde yönetmek ve kaynakların düzgün bir şekilde serbest bırakılmasını sağlamak için kodunuzun etrafına try-catch blokları uygulayın.
+
 ## Kaynaklar
 - [Aspose.Cells for .NET Belgeleri](https://reference.aspose.com/cells/net/)
 - [.NET için Aspose.Cells'i indirin](https://releases.aspose.com/cells/net/)

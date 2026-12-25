@@ -148,16 +148,21 @@ U hebt geleerd hoe u efficiënt versie-informatie uit Excel-bestanden kunt ophal
 Klaar voor de volgende stap? Implementeer deze oplossing in uw projecten en ontdek [Aspose-documentatie](https://reference.aspose.com/cells/net/).
 
 ## FAQ-sectie
-1. **Welke formaten ondersteunt Aspose.Cells voor versie-ophaling?**
-   - Zowel XLS- als XLSX-formaten.
-2. **Kan ik deze functie in een webapplicatie gebruiken?**
-   - Ja, het kan worden geïntegreerd in ASP.NET-toepassingen om Excel-bestanden online te beheren.
-3. **Heb ik een licentie nodig voor productiegebruik?**
-   - Voor volledige functionaliteit in productieomgevingen is een geldige licentie vereist.
-4. **Wat moet ik doen als de versie-informatie ontbreekt in een Excel-bestand?**
-   - `BuiltInDocumentProperties.Version` kan null- of standaardwaarden retourneren.
-5. **Hoe kan ik verschillende landinstellingen verwerken in versiereeksen?**
-   - Gebruik de globalisatiefuncties van .NET om versienummers op de juiste manier op te maken en te interpreteren.
+
+**Welke formaten ondersteunt Aspose.Cells voor versie-ophaling?**  
+Zowel XLS- als XLSX-formaten.
+
+**Kan ik deze functie in een webapplicatie gebruiken?**  
+Ja, het kan worden geïntegreerd in ASP.NET-toepassingen om Excel-bestanden online te beheren.
+
+**Heb ik een licentie nodig voor productiegebruik?**  
+Voor volledige functionaliteit in productieomgevingen is een geldige licentie vereist.
+
+**Wat moet ik doen als de versie-informatie ontbreekt in een Excel-bestand?**  
+`BuiltInDocumentProperties.Version` kan null- of standaardwaarden retourneren.
+
+**Hoe kan ik verschillende landinstellingen verwerken in versiereeksen?**  
+Gebruik de globalisatiefuncties van .NET om versienummers op de juiste manier op te maken en te interpreteren.
 
 ## Bronnen
 - [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/)

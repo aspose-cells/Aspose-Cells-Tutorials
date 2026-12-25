@@ -132,20 +132,20 @@ Cobalah menerapkan teknik ini dan lihat bagaimana teknik ini dapat meningkatkan 
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells .NET-hez?**
-   - Pustaka yang canggih untuk mengelola dan memanipulasi file Excel secara terprogram dengan dukungan berbagai fitur, termasuk kustomisasi bagan.
+**Mi az Aspose.Cells .NET-hez?**  
+Pustaka yang canggih untuk mengelola dan memanipulasi file Excel secara terprogram dengan dukungan berbagai fitur, termasuk kustomisasi bagan.
 
-2. **Hogyan állíthatok be ideiglenes licencet az Aspose.Cells-hez?**
-   - Ideiglenes engedélyt igényelhet a következő címen: [Aspose weboldal](https://purchase.aspose.com/temporary-license/).
+**Hogyan állíthatok be ideiglenes licencet az Aspose.Cells-hez?**  
+Ideiglenes engedélyt igényelhet a következő címen: [Aspose weboldal](https://purchase.aspose.com/temporary-license/).
 
-3. **Dapatkah saya menggunakan Aspose.Cells untuk membuat bagan dari awal?**
-   - Ya, Anda dapat membuat dan memanipulasi bagan Excel secara terprogram menggunakan Aspose.Cells.
+**Dapatkah saya menggunakan Aspose.Cells untuk membuat bagan dari awal?**  
+Ya, Anda dapat membuat dan memanipulasi bagan Excel secara terprogram menggunakan Aspose.Cells.
 
-4. **Apa saja masalah kinerja umum dengan Aspose.Cells?**
-   - Penanganan berkas besar dan penggunaan memori dapat memengaruhi kinerja; disarankan untuk mengoptimalkan kode demi efisiensi.
+**Apa saja masalah kinerja umum dengan Aspose.Cells?**  
+Penanganan berkas besar dan penggunaan memori dapat memengaruhi kinerja; disarankan untuk mengoptimalkan kode demi efisiensi.
 
-5. **Bagaimana cara memecahkan masalah tampilan label data pada bagan saya?**
-   - Pastikan rentang sel yang ditentukan sudah benar, periksa apakah `ShowCellRange` diatur ke benar, dan verifikasi nama lembar yang digunakan dalam `LinkedSource`.
+**Bagaimana cara memecahkan masalah tampilan label data pada bagan saya?**  
+Pastikan rentang sel yang ditentukan sudah benar, periksa apakah `ShowCellRange` diatur ke benar, dan verifikasi nama lembar yang digunakan dalam `LinkedSource`.
 
 ## Erőforrás
 

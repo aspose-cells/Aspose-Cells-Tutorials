@@ -139,16 +139,21 @@ In questo tutorial, hai imparato come caricare cartelle di lavoro da una directo
 Per esplorare ulteriormente Aspose.Cells, puoi consultare la sua ampia documentazione o sperimentare funzionalità più avanzate come la manipolazione dei dati e la creazione di grafici. Il passo successivo potrebbe essere l'integrazione di queste competenze in un'applicazione più ampia o l'ottimizzazione dei flussi di lavoro esistenti.
 
 ## Sezione FAQ
-1. **Che cos'è Aspose.Cells per Java?**
-   - Una potente libreria per gestire i file Excel a livello di programmazione nelle applicazioni Java.
-2. **Come posso impostare Aspose.Cells nel mio progetto?**
-   - Utilizza Maven o Gradle per includere la dipendenza e configura il tuo progetto di conseguenza.
-3. **Posso utilizzare Aspose.Cells senza acquistare una licenza?**
-   - Sì, puoi iniziare con una licenza di prova gratuita disponibile sul loro sito web.
-4. **Come faccio a verificare se il formato della carta di un foglio di lavoro è automatico?**
-   - Utilizzare il `isAutomaticPaperSize()` metodo dal `PageSetup` classe di a `Worksheet`.
-5. **Quali sono i problemi più comuni quando si utilizza Aspose.Cells per Java?**
-   - Percorsi di file errati, dipendenze mancanti e gestione non corretta delle risorse.
+
+**Che cos'è Aspose.Cells per Java?**  
+Una potente libreria per gestire i file Excel a livello di programmazione nelle applicazioni Java.
+
+**Come posso impostare Aspose.Cells nel mio progetto?**  
+Utilizza Maven o Gradle per includere la dipendenza e configura il tuo progetto di conseguenza.
+
+**Posso utilizzare Aspose.Cells senza acquistare una licenza?**  
+Sì, puoi iniziare con una licenza di prova gratuita disponibile sul loro sito web.
+
+**Come faccio a verificare se il formato della carta di un foglio di lavoro è automatico?**  
+Utilizzare il `isAutomaticPaperSize()` metodo dal `PageSetup` classe di a `Worksheet`.
+
+**Quali sono i problemi più comuni quando si utilizza Aspose.Cells per Java?**  
+Percorsi di file errati, dipendenze mancanti e gestione non corretta delle risorse.
 
 ## Risorse
 Per ulteriori informazioni, esplora queste risorse:

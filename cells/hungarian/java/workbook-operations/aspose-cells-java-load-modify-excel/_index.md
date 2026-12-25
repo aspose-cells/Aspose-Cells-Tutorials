@@ -160,16 +160,20 @@ Készen állsz arra, hogy többet vállalj? Próbáld ki ezt a megoldást a köv
 
 ## GYIK szekció
 
-1. **Hogyan telepíthetem az Aspose.Cells-t Java-hoz Maven használatával?**  
-   Adja hozzá a fent megadott függőségi kódrészletet a `pom.xml`.
-2. **Mi az a „ListObject” az Aspose.Cells-ben?**  
-   A ListObject egy táblázatot vagy listát jelöl egy Excel-munkalapon belül.
-3. **Módosíthatok több táblázatot egy munkafüzetben?**  
-   Igen, ismételje meg `worksheet.getListObjects()` hogy hozzáférhessen és módosíthassa az egyes táblázatokat.
-4. **Hogyan kezeljem hatékonyan a nagy munkafüzeteket?**  
-   Használd a Java szemétgyűjtését, és ahol lehetséges, darabokban dolgozd fel az adatokat.
-5. **Hol találok további dokumentációt az Aspose.Cells for Java-ról?**  
-   Látogassa meg a [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/) átfogó útmutatókért és API-referenciákért.
+**Hogyan telepíthetem az Aspose.Cells-t Java-hoz Maven használatával?**  
+Adja hozzá a fent megadott függőségi kódrészletet a `pom.xml`.
+
+**Mi az a „ListObject” az Aspose.Cells-ben?**  
+A ListObject egy táblázatot vagy listát jelöl egy Excel-munkalapon belül.
+
+**Módosíthatok több táblázatot egy munkafüzetben?**  
+Igen, ismételje meg `worksheet.getListObjects()` hogy hozzáférhessen és módosíthassa az egyes táblázatokat.
+
+**Hogyan kezeljem hatékonyan a nagy munkafüzeteket?**  
+Használd a Java szemétgyűjtését, és ahol lehetséges, darabokban dolgozd fel az adatokat.
+
+**Hol találok további dokumentációt az Aspose.Cells for Java-ról?**  
+Látogassa meg a [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/) átfogó útmutatókért és API-referenciákért.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/java/)

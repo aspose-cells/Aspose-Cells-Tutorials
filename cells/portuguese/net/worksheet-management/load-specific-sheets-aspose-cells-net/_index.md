@@ -142,20 +142,20 @@ Neste guia, você aprendeu como usar **Aspose.Cells para .NET** para carregar pl
 
 ## Seção de perguntas frequentes
 
-1. **Como posso garantir que apenas folhas específicas sejam carregadas?** 
-   Use um costume `LoadFilter` para especificar quais folhas devem ser processadas com base em seus nomes ou outros critérios.
+**Como posso garantir que apenas folhas específicas sejam carregadas?**  
+Use um costume `LoadFilter` para especificar quais folhas devem ser processadas com base em seus nomes ou outros critérios.
 
-2. **Posso carregar várias planilhas específicas usando o Aspose.Cells?**
-   Sim, modifique o `StartSheet` método no seu filtro personalizado para incluir condições adicionais para carregar várias planilhas.
+**Posso carregar várias planilhas específicas usando o Aspose.Cells?**  
+Sim, modifique o `StartSheet` método no seu filtro personalizado para incluir condições adicionais para carregar várias planilhas.
 
-3. **O que acontece se uma planilha não existir quando especificada no LoadFilter?**
-   A pasta de trabalho ainda será carregada com sucesso, mas a planilha inexistente não será incluída no processamento.
+**O que acontece se uma planilha não existir quando especificada no LoadFilter?**  
+A pasta de trabalho ainda será carregada com sucesso, mas a planilha inexistente não será incluída no processamento.
 
-4. **É possível carregar dados de intervalos específicos dentro de uma planilha?**
-   Sim, você pode estender seu `LoadFilter` lógica para especificar opções de carregamento para intervalos de células específicos.
+**É possível carregar dados de intervalos específicos dentro de uma planilha?**  
+Sim, você pode estender seu `LoadFilter` lógica para especificar opções de carregamento para intervalos de células específicos.
 
-5. **Como lidar com o licenciamento com o Aspose.Cells?**
-   Obtenha uma licença de teste gratuita ou compre uma através do [Site Aspose](https://purchase.aspose.com/buy) para remover limitações de avaliação.
+**Como lidar com o licenciamento com o Aspose.Cells?**  
+Obtenha uma licença de teste gratuita ou compre uma através do [Site Aspose](https://purchase.aspose.com/buy) para remover limitações de avaliação.
 
 ## Recursos
 

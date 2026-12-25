@@ -165,16 +165,20 @@ Farklı şeyler deneyin `ImageOrPrintOptions` ayarlar veya bu özelliği daha b�
 
 ## SSS Bölümü
 
-1. **Aspose.Cells for .NET'i ticari projelerde kullanabilir miyim?**
-   Evet, ancak bir lisans satın almanız gerekecek. Değerlendirme için geçici bir lisansla başlayabilirsiniz.
-2. **Aspose.Cells hangi görüntü formatlarını destekliyor?**
-   JPEG, PNG, BMP ve daha fazlası. Kontrol edin `ImageType` Detaylar için mülkü ziyaret edin.
-3. **Büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**
-   Bellek kullanımını etkili bir şekilde yönetmek için verileri parçalar halinde işlemeyi veya eşzamansız işlemleri kullanmayı düşünün.
-4. **Bu yöntem birden fazla sayfayı aynı anda dönüştürebilir mi?**
-   Evet, bir çalışma kitabındaki tüm çalışma sayfaları arasında dolaşabilir ve aynı işleme sürecini uygulayabilirsiniz.
-5. **Aspose.Cells .NET sorunları için bazı genel sorun giderme ipuçları nelerdir?**
-   Kitaplık sürümünüzün güncel olduğundan emin olun ve dosya yollarının doğru şekilde belirtildiğini doğrulayın.
+**Aspose.Cells for .NET'i ticari projelerde kullanabilir miyim?**  
+Evet, ancak bir lisans satın almanız gerekecek. Değerlendirme için geçici bir lisansla başlayabilirsiniz.
+
+**Aspose.Cells hangi görüntü formatlarını destekliyor?**  
+JPEG, PNG, BMP ve daha fazlası. Kontrol edin `ImageType` Detaylar için mülkü ziyaret edin.
+
+**Büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**  
+Bellek kullanımını etkili bir şekilde yönetmek için verileri parçalar halinde işlemeyi veya eşzamansız işlemleri kullanmayı düşünün.
+
+**Bu yöntem birden fazla sayfayı aynı anda dönüştürebilir mi?**  
+Evet, bir çalışma kitabındaki tüm çalışma sayfaları arasında dolaşabilir ve aynı işleme sürecini uygulayabilirsiniz.
+
+**Aspose.Cells .NET sorunları için bazı genel sorun giderme ipuçları nelerdir?**  
+Kitaplık sürümünüzün güncel olduğundan emin olun ve dosya yollarının doğru şekilde belirtildiğini doğrulayın.
 
 ## Kaynaklar
 - [Aspose Belgeleri](https://reference.aspose.com/cells/net/)

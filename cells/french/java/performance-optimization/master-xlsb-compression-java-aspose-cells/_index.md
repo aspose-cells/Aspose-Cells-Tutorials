@@ -164,20 +164,20 @@ Prêt à l'essayer ? Rendez-vous sur [Documentation officielle d'Aspose](https:
 
 ## Section FAQ
 
-1. **Puis-je utiliser Aspose.Cells sans licence ?**
-   - Oui, vous pouvez commencer par un essai gratuit qui comprend toutes les fonctionnalités pendant 30 jours.
+**Puis-je utiliser Aspose.Cells sans licence ?**  
+Oui, vous pouvez commencer par un essai gratuit qui comprend toutes les fonctionnalités pendant 30 jours.
 
-2. **Comment gérer efficacement de grands ensembles de données ?**
-   - Envisagez d’utiliser le traitement par lots et des niveaux de compression appropriés pour optimiser les performances.
+**Comment gérer efficacement de grands ensembles de données ?**  
+Envisagez d’utiliser le traitement par lots et des niveaux de compression appropriés pour optimiser les performances.
 
-3. **Aspose.Cells est-il compatible avec toutes les versions de Java ?**
-   - Il nécessite JDK 8 ou supérieur, garantissant la compatibilité avec les environnements Java modernes.
+**Aspose.Cells est-il compatible avec toutes les versions de Java ?**  
+Il nécessite JDK 8 ou supérieur, garantissant la compatibilité avec les environnements Java modernes.
 
-4. **Quels sont les avantages de l’utilisation de la compression LEVEL_9 ?**
-   - Réduction maximale de la taille du fichier, idéale pour le stockage à long terme et l'archivage.
+**Quels sont les avantages de l’utilisation de la compression LEVEL_9 ?**  
+Réduction maximale de la taille du fichier, idéale pour le stockage à long terme et l'archivage.
 
-5. **Où puis-je trouver plus de ressources sur Aspose.Cells ?**
-   - Visite [Documentation officielle d'Aspose](https://reference.aspose.com/cells/java/) et des forums de soutien pour des guides complets et une assistance communautaire.
+**Où puis-je trouver plus de ressources sur Aspose.Cells ?**  
+Visite [Documentation officielle d'Aspose](https://reference.aspose.com/cells/java/) et des forums de soutien pour des guides complets et une assistance communautaire.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/cells/java/)

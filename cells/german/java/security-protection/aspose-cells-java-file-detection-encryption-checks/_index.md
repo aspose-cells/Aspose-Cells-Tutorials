@@ -156,20 +156,20 @@ Sind Sie bereit, diese Fähigkeiten in die Tat umzusetzen? Versuchen Sie, sie in
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Cells für Java?**
-   - Eine leistungsstarke Bibliothek zum Arbeiten mit Tabellenkalkulationsdateien in Java.
-   
-2. **Wie überprüfe ich, ob eine Datei mit Aspose.Cells verschlüsselt ist?**
-   - Verwenden Sie die `isEncrypted` Methode aus der `FileFormatInfo` Objekt.
+**Was ist Aspose.Cells für Java?**  
+Eine leistungsstarke Bibliothek zum Arbeiten mit Tabellenkalkulationsdateien in Java.
 
-3. **Kann ich mehrere Dateiformate gleichzeitig erkennen?**
-   - Ja, durchlaufen Sie ein Verzeichnis, um die Formaterkennung auf jede Datei anzuwenden.
+**Wie überprüfe ich, ob eine Datei mit Aspose.Cells verschlüsselt ist?**  
+Verwenden Sie die `isEncrypted` Methode aus der `FileFormatInfo` Objekt.
 
-4. **Welche Probleme treten häufig bei der Erkennung von Dateiformaten auf?**
-   - Stellen Sie den richtigen Pfad und die gültigen Dateitypen sicher und prüfen Sie, ob es Ausnahmen bezüglich der Dateizugriffsberechtigungen gibt.
+**Kann ich mehrere Dateiformate gleichzeitig erkennen?**  
+Ja, durchlaufen Sie ein Verzeichnis, um die Formaterkennung auf jede Datei anzuwenden.
 
-5. **Ist Aspose.Cells mit allen Java-Versionen kompatibel?**
-   - Es unterstützt Java 8 und spätere Versionen und gewährleistet so umfassende Kompatibilität.
+**Welche Probleme treten häufig bei der Erkennung von Dateiformaten auf?**  
+Stellen Sie den richtigen Pfad und die gültigen Dateitypen sicher und prüfen Sie, ob es Ausnahmen bezüglich der Dateizugriffsberechtigungen gibt.
+
+**Ist Aspose.Cells mit allen Java-Versionen kompatibel?**  
+Es unterstützt Java 8 und spätere Versionen und gewährleistet so umfassende Kompatibilität.
 
 ## Ressourcen
 

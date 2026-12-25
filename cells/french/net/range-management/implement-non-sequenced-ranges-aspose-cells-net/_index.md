@@ -162,20 +162,20 @@ Explorez d'autres fonctionnalités d'Aspose.Cells pour optimiser vos capacités 
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'une plage non séquencée ?**
-   - Une plage non séquencée fait référence à plusieurs groupes de cellules distincts dans une feuille Excel qui sont regroupés logiquement mais non adjacents.
-   
-2. **Comment gérer les erreurs avec Aspose.Cells ?**
-   - Vérifiez les exceptions lors de l’exécution et assurez-vous que vos références sont correctes.
+**Qu'est-ce qu'une plage non séquencée ?**  
+Une plage non séquencée fait référence à plusieurs groupes de cellules distincts dans une feuille Excel qui sont regroupés logiquement mais non adjacents.
 
-3. **Puis-je utiliser des plages non séquencées dans les formules ?**
-   - Oui, ils peuvent être utilisés dans des formules Excel pour des calculs dynamiques.
+**Comment gérer les erreurs avec Aspose.Cells ?**  
+Vérifiez les exceptions lors de l’exécution et assurez-vous que vos références sont correctes.
 
-4. **Quelles sont les limites de l’essai gratuit ?**
-   - L'essai gratuit peut imposer des restrictions sur les fonctionnalités ou la taille des fichiers de sortie.
+**Puis-je utiliser des plages non séquencées dans les formules ?**  
+Oui, ils peuvent être utilisés dans des formules Excel pour des calculs dynamiques.
 
-5. **Comment puis-je prolonger la période de licence temporaire ?**
-   - Visitez la page de licence d'Aspose pour demander une période d'évaluation prolongée si nécessaire.
+**Quelles sont les limites de l’essai gratuit ?**  
+L'essai gratuit peut imposer des restrictions sur les fonctionnalités ou la taille des fichiers de sortie.
+
+**Comment puis-je prolonger la période de licence temporaire ?**  
+Visitez la page de licence d'Aspose pour demander une période d'évaluation prolongée si nécessaire.
 
 ## Ressources
 

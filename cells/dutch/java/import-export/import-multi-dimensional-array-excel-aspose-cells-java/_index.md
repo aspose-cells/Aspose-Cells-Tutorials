@@ -127,20 +127,20 @@ Vergeet niet om een [gratis proefperiode](https://releases.aspose.com/cells/java
 
 ## FAQ-sectie (H2)
 
-1. **V: Hoe ga ik om met null-waarden in mijn array bij het importeren?**
-   - A: Aspose.Cells laat cellen leeg als de overeenkomstige waarde is `null`.
+**Hoe ga ik om met null-waarden in mijn array bij het importeren?**  
+Aspose.Cells laat cellen leeg als de overeenkomstige waarde is `null`.
 
-2. **V: Kan ik arrays importeren in specifieke andere werkbladen dan "Sheet1"?**
-   - A: Ja, u kunt elk werkblad maken of openen met behulp van `workbook.getWorksheets().add("SheetName")`.
+**Kan ik arrays importeren in specifieke andere werkbladen dan "Sheet1"?**  
+Ja, u kunt elk werkblad maken of openen met behulp van `workbook.getWorksheets().add("SheetName")`.
 
-3. **V: Wat zijn enkele veelvoorkomende problemen bij het importeren van grote datasets?**
-   - A: Geheugenverbruik is een veelvoorkomend probleem. Zorg ervoor dat er voldoende geheugen is toegewezen aan uw JVM.
+**Wat zijn enkele veelvoorkomende problemen bij het importeren van grote datasets?**  
+Geheugenverbruik is een veelvoorkomend probleem. Zorg ervoor dat er voldoende geheugen is toegewezen aan uw JVM.
 
-4. **V: Is er ondersteuning voor niet-tekenreeks-gegevenstypen in arrays?**
-   - A: Ja, Aspose.Cells ondersteunt verschillende gegevenstypen, zoals gehele getallen en datums.
+**Is er ondersteuning voor niet-tekenreeks-gegevenstypen in arrays?**  
+Ja, Aspose.Cells ondersteunt verschillende gegevenstypen, zoals gehele getallen en datums.
 
-5. **V: Hoe formatteer ik cellen nadat ik een array heb geïmporteerd?**
-   - A: Gebruik de `Style` object om opmaak na import toe te passen met behulp van `cells.get(rowIndex, colIndex).setStyle(style)`.
+**Hoe formatteer ik cellen nadat ik een array heb geïmporteerd?**  
+Gebruik de `Style` object om opmaak na import toe te passen met behulp van `cells.get(rowIndex, colIndex).setStyle(style)`.
 
 ## Bronnen
 - [Aspose.Cells Java-documentatie](https://reference.aspose.com/cells/java/)

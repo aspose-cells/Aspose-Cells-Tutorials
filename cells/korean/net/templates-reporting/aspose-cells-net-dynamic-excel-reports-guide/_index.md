@@ -155,20 +155,21 @@ Aspose.Cells를 사용할 때 최적의 성능을 보장하려면:
 오늘부터 이러한 단계를 구현하여 Excel 보고 기능을 향상시켜 보세요!
 
 ## FAQ 섹션
-1. **.NET용 Aspose.Cells를 어떻게 설치하나요?**
-   - NuGet 패키지 관리자를 통해 설치 `dotnet add package Aspose.Cells`.
 
-2. **라이선스 없이 Aspose.Cells를 사용할 수 있나요?**
-   - 네, 무료 체험판으로 시작할 수 있지만 기능에 제한이 있습니다.
+**.NET용 Aspose.Cells를 어떻게 설치하나요?**  
+NuGet 패키지 관리자를 통해 설치 `dotnet add package Aspose.Cells`.
 
-3. **셀에 어떤 유형의 아이콘을 추가할 수 있나요?**
-   - 신호등, 화살표, 별, 기호 및 깃발을 사용하여 `ConditionalFormattingIcon`.
+**라이선스 없이 Aspose.Cells를 사용할 수 있나요?**  
+네, 무료 체험판으로 시작할 수 있지만 기능에 제한이 있습니다.
 
-4. **Aspose.Cells에서 대용량 데이터 세트를 어떻게 관리하나요?**
-   - 효율적인 메모리 관리 방법을 사용하여 통합 문서를 최적화하세요.
+**셀에 어떤 유형의 아이콘을 추가할 수 있나요?**  
+신호등, 화살표, 별, 기호 및 깃발을 사용하여 `ConditionalFormattingIcon`.
 
-5. **Aspose.Cells를 다른 시스템과 통합하는 것이 가능합니까?**
-   - 네, Aspose.Cells는 다양한 플랫폼과 통합되어 향상된 데이터 처리를 제공할 수 있습니다.
+**Aspose.Cells에서 대용량 데이터 세트를 어떻게 관리하나요?**  
+효율적인 메모리 관리 방법을 사용하여 통합 문서를 최적화하세요.
+
+**Aspose.Cells를 다른 시스템과 통합하는 것이 가능합니까?**  
+네, Aspose.Cells는 다양한 플랫폼과 통합되어 향상된 데이터 처리를 제공할 수 있습니다.
 
 ## 자원
 - [선적 서류 비치](https://reference.aspose.com/cells/net/)

@@ -158,16 +158,21 @@ En este tutorial, aprendió a usar Aspose.Cells Java para cargar libros, acceder
 Explore más explorando otras funciones de la biblioteca Aspose.Cells o integrándola con diferentes sistemas para obtener soluciones integrales de gestión de datos. Pruebe esta implementación hoy mismo y descubra cómo Aspose.Cells Java puede transformar sus tareas de gestión de datos.
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo manejo conjuntos de datos grandes utilizando Aspose.Cells?**
-   - Utilice el procesamiento por lotes y optimice el uso de la memoria cargando solo los componentes necesarios.
-2. **¿Puedo utilizar Aspose.Cells con otros lenguajes de programación?**
-   - Sí, Aspose ofrece bibliotecas para .NET, Python, C++ y más.
-3. **¿Cuáles son las principales ventajas de utilizar Aspose.Cells Java sobre la manipulación manual de Excel?**
-   - La automatización ahorra tiempo, reduce errores y mejora la escalabilidad en las tareas de procesamiento de datos.
-4. **¿Existe algún costo al utilizar Aspose.Cells Java?**
-   - Hay una prueba gratuita disponible para evaluar el producto. Para un uso prolongado, puede adquirir una licencia temporal.
-5. **¿Cómo puedo solucionar problemas al agrupar campos dinámicos?**
-   - Asegúrese de que los formatos de fecha sean correctos y que los índices de las hojas de cálculo sean válidos. Consulte la documentación de la API para ver errores comunes.
+
+**¿Cómo manejo conjuntos de datos grandes utilizando Aspose.Cells?**  
+Utilice el procesamiento por lotes y optimice el uso de la memoria cargando solo los componentes necesarios.
+
+**¿Puedo utilizar Aspose.Cells con otros lenguajes de programación?**  
+Sí, Aspose ofrece bibliotecas para .NET, Python, C++ y más.
+
+**¿Cuáles son las principales ventajas de utilizar Aspose.Cells Java sobre la manipulación manual de Excel?**  
+La automatización ahorra tiempo, reduce errores y mejora la escalabilidad en las tareas de procesamiento de datos.
+
+**¿Existe algún costo al utilizar Aspose.Cells Java?**  
+Hay una prueba gratuita disponible para evaluar el producto. Para un uso prolongado, puede adquirir una licencia temporal.
+
+**¿Cómo puedo solucionar problemas al agrupar campos dinámicos?**  
+Asegúrese de que los formatos de fecha sean correctos y que los índices de las hojas de cálculo sean válidos. Consulte la documentación de la API para ver errores comunes.
 
 ## Recursos
 - [Documentación de Aspose.Cells](https://reference.aspose.com/cells/java/)

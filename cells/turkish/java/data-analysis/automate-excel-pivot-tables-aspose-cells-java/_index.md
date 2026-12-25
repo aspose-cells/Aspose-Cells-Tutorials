@@ -153,16 +153,22 @@ Bu eğitimde, Java için Aspose.Cells'in Excel çalışma kitaplarını ve pivot
 - Aspose.Cells'i daha büyük projelere entegre edin
 Denemeye hazır mısınız? Dalın [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/java/) Daha fazla bilgi için!
 ## SSS Bölümü (H2)
-1. **Java projeme Aspose.Cells'i nasıl yüklerim?**
-   - Yukarıda gösterildiği gibi Maven veya Gradle bağımlılığını kullanın.
-2. **Birden fazla hücreyi aynı anda biçimlendirebilir miyim?**
-   - Evet, hücre koleksiyonları üzerinde yineleme yapın ve döngüleri kullanarak stiller uygulayın.
-3. **Pivot tablolara erişirken karşılaşılan yaygın sorunlar nelerdir?**
-   - Erişimi denemeden önce çalışma kitabının pivot tablolar içerdiğinden emin olun. `NullPointerException`.
-4. **Büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**
-   - Verileri parçalar halinde okumayı ve işlemeyi veya nesneleri derhal ortadan kaldırarak bellek kullanımını optimize etmeyi düşünün.
-5. **Sorun yaşarsam nereden destek alabilirim?**
-   - Ziyaret etmek [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9) Topluluktan ve uzmanlardan yardım isteyin.
+
+**Java projeme Aspose.Cells'i nasıl yüklerim?**  
+Yukarıda gösterildiği gibi Maven veya Gradle bağımlılığını kullanın.
+
+**Birden fazla hücreyi aynı anda biçimlendirebilir miyim?**  
+Evet, hücre koleksiyonları üzerinde yineleme yapın ve döngüleri kullanarak stiller uygulayın.
+
+**Pivot tablolara erişirken karşılaşılan yaygın sorunlar nelerdir?**  
+Erişimi denemeden önce çalışma kitabının pivot tablolar içerdiğinden emin olun. `NullPointerException`.
+
+**Büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**  
+Verileri parçalar halinde okumayı ve işlemeyi veya nesneleri derhal ortadan kaldırarak bellek kullanımını optimize etmeyi düşünün.
+
+**Sorun yaşarsam nereden destek alabilirim?**  
+Ziyaret etmek [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9) Topluluktan ve uzmanlardan yardım isteyin.
+
 ## Kaynaklar
 - **Belgeler:** Daha fazlasını keşfedin [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/java/)
 - **İndirmek:** En son sürümü edinin [Burada](https://releases.aspose.com/cells/java/)

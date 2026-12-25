@@ -157,16 +157,20 @@ Triển khai giải pháp này trong dự án tiếp theo của bạn để hợ
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để áp dụng định dạng chỉ số dưới?**
-   - Tương tự như chữ số mũ, tập hợp `font.setSubscript(true)` trên kiểu phông chữ của ô.
-2. **Tôi có thể thay đổi kích thước phông chữ và màu sắc cùng với chữ số trên không?**
-   - Có, sửa đổi các thuộc tính khác của `Font` đối tượng như `setSize()` hoặc `setColor()` trước khi thiết lập kiểu.
-3. **Nếu bảng tính của tôi không lưu đúng cách thì sao?**
-   - Đảm bảo bạn có quyền ghi vào thư mục mà ứng dụng của bạn đang cố gắng lưu tệp.
-4. **Làm thế nào để áp dụng chỉ số mũ cho một phạm vi ô?**
-   - Lặp lại trên phạm vi ô mong muốn và áp dụng kiểu dáng riêng lẻ.
-5. **Aspose.Cells có miễn phí không?**
-   - Nó cung cấp bản dùng thử miễn phí có giới hạn. Để có quyền truy cập đầy đủ, hãy cân nhắc mua giấy phép.
+**Làm thế nào để áp dụng định dạng chỉ số dưới?**  
+Tương tự như chữ số mũ, tập hợp `font.setSubscript(true)` trên kiểu phông chữ của ô.
+
+**Tôi có thể thay đổi kích thước phông chữ và màu sắc cùng với chữ số trên không?**  
+Có, sửa đổi các thuộc tính khác của `Font` đối tượng như `setSize()` hoặc `setColor()` trước khi thiết lập kiểu.
+
+**Nếu bảng tính của tôi không lưu đúng cách thì sao?**  
+Đảm bảo bạn có quyền ghi vào thư mục mà ứng dụng của bạn đang cố gắng lưu tệp.
+
+**Làm thế nào để áp dụng chỉ số mũ cho một phạm vi ô?**  
+Lặp lại trên phạm vi ô mong muốn và áp dụng kiểu dáng riêng lẻ.
+
+**Aspose.Cells có miễn phí không?**  
+Nó cung cấp bản dùng thử miễn phí có giới hạn. Để có quyền truy cập đầy đủ, hãy cân nhắc mua giấy phép.
 
 ## Tài nguyên
 

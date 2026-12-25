@@ -199,20 +199,20 @@ Explore más funciones de Aspose.Cells profundizando en su documentación comple
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo obtengo una licencia temporal para Aspose.Cells?**
-   - Visita el [Página de licencia temporal](https://purchase.aspose.com/temporary-license/) siga las instrucciones para aplicar.
+**¿Cómo obtengo una licencia temporal para Aspose.Cells?**  
+Visita el [Página de licencia temporal](https://purchase.aspose.com/temporary-license/) siga las instrucciones para aplicar.
 
-2. **¿Puedo bloquear sólo filas específicas en lugar de columnas enteras?**
-   - Sí, usar `sheet.Cells.Rows[index].SetStyle(lockStyle);` para bloquear filas individuales.
+**¿Puedo bloquear sólo filas específicas en lugar de columnas enteras?**  
+Sí, usar `sheet.Cells.Rows[index].SetStyle(lockStyle);` para bloquear filas individuales.
 
-3. **¿Qué pasa si intento desbloquear un celular que ya está desbloqueado?**
-   - La operación no tiene ningún efecto adverso; simplemente reafirma el estado de la célula.
+**¿Qué pasa si intento desbloquear un celular que ya está desbloqueado?**  
+La operación no tiene ningún efecto adverso; simplemente reafirma el estado de la célula.
 
-4. **¿Existe un límite en la cantidad de celdas que puedo bloquear en una hoja de cálculo?**
-   - Aspose.Cells no impone límites específicos, pero considera las implicaciones de rendimiento al bloquear numerosas celdas.
+**¿Existe un límite en la cantidad de celdas que puedo bloquear en una hoja de cálculo?**  
+Aspose.Cells no impone límites específicos, pero considera las implicaciones de rendimiento al bloquear numerosas celdas.
 
-5. **¿Puedo integrar Aspose.Cells con otros lenguajes de programación o plataformas?**
-   - Sí, Aspose.Cells está disponible para varias plataformas, incluidas Java, Python y más.
+**¿Puedo integrar Aspose.Cells con otros lenguajes de programación o plataformas?**  
+Sí, Aspose.Cells está disponible para varias plataformas, incluidas Java, Python y más.
 
 ## Recursos
 

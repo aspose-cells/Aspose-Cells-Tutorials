@@ -141,20 +141,20 @@ Hãy khám phá thêm nhiều tính năng khác của Aspose.Cells, chẳng hạ
 
 ## Phần Câu hỏi thường gặp
 
-1. **Phạm vi được đặt tên trong Excel là gì?**  
-   Phạm vi được đặt tên là tên do người dùng đặt cho một ô hoặc một nhóm ô, giúp dễ tham chiếu hơn trong các công thức và tập lệnh.
-   
-2. **Tôi có thể sử dụng Aspose.Cells với các ứng dụng .NET Core không?**  
-   Có, Aspose.Cells hỗ trợ các ứng dụng .NET Core/.NET 5+ một cách liền mạch.
-   
-3. **Làm thế nào để xử lý các tệp Excel lớn bằng Aspose.Cells?**  
-   Sử dụng các biện pháp xử lý dữ liệu hiệu quả như giảm thiểu việc sử dụng bộ nhớ và tối ưu hóa việc đọc/ghi tệp.
-   
-4. **Có thể sửa đổi các thuộc tính của phạm vi được đặt tên bằng Aspose.Cells không?**  
-   Có, bạn có thể tạo và cập nhật các phạm vi được đặt tên theo chương trình.
-   
-5. **Tôi có thể tìm thêm tài nguyên về Aspose.Cells cho .NET ở đâu?**  
-   Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/cells/net/) hoặc diễn đàn hỗ trợ của họ để có hướng dẫn toàn diện và trợ giúp của cộng đồng.
+**Phạm vi được đặt tên trong Excel là gì?**  
+Phạm vi được đặt tên là tên do người dùng đặt cho một ô hoặc một nhóm ô, giúp dễ tham chiếu hơn trong các công thức và tập lệnh.
+
+**Tôi có thể sử dụng Aspose.Cells với các ứng dụng .NET Core không?**  
+Có, Aspose.Cells hỗ trợ các ứng dụng .NET Core/.NET 5+ một cách liền mạch.
+
+**Làm thế nào để xử lý các tệp Excel lớn bằng Aspose.Cells?**  
+Sử dụng các biện pháp xử lý dữ liệu hiệu quả như giảm thiểu việc sử dụng bộ nhớ và tối ưu hóa việc đọc/ghi tệp.
+
+**Có thể sửa đổi các thuộc tính của phạm vi được đặt tên bằng Aspose.Cells không?**  
+Có, bạn có thể tạo và cập nhật các phạm vi được đặt tên theo chương trình.
+
+**Tôi có thể tìm thêm tài nguyên về Aspose.Cells cho .NET ở đâu?**  
+Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/cells/net/) hoặc diễn đàn hỗ trợ của họ để có hướng dẫn toàn diện và trợ giúp của cộng đồng.
 
 ## Tài nguyên
 

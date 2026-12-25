@@ -142,16 +142,20 @@ Möchten Sie Ihre Excel-Anpassungsfähigkeiten erweitern? Versuchen Sie noch heu
 
 ## FAQ-Bereich
 
-1. **Was ist der primäre Anwendungsfall für die Änderung der Textrichtung in Kommentaren?**
-   - Ideal für mehrsprachige Dokumente und RTL-Sprachunterstützung.
-2. **Kann ich die Textausrichtung ändern, ohne die Textrichtung zu ändern?**
-   - Ja, sowohl die vertikale als auch die horizontale Ausrichtung sind unabhängig voneinander konfigurierbar.
-3. **Ist die Nutzung von Aspose.Cells kostenlos?**
-   - Eine Testversion ist verfügbar. Für den vollen Funktionsumfang ist ein Lizenzkauf oder die Beantragung einer temporären Lizenz erforderlich.
-4. **Was soll ich tun, wenn meine Änderungen nicht richtig gespeichert werden?**
-   - Überprüfen Sie, ob für das Verzeichnis, in dem Sie die Datei speichern, Schreibberechtigungen vorliegen.
-5. **Wie kann ich Aspose.Cells effektiv in andere Systeme integrieren?**
-   - Nutzen Sie die API, um eine nahtlose Verbindung mit Datenbanken, CRM-Tools oder Berichtsplattformen herzustellen.
+**Was ist der primäre Anwendungsfall für die Änderung der Textrichtung in Kommentaren?**  
+Ideal für mehrsprachige Dokumente und RTL-Sprachunterstützung.
+
+**Kann ich die Textausrichtung ändern, ohne die Textrichtung zu ändern?**  
+Ja, sowohl die vertikale als auch die horizontale Ausrichtung sind unabhängig voneinander konfigurierbar.
+
+**Ist die Nutzung von Aspose.Cells kostenlos?**  
+Eine Testversion ist verfügbar. Für den vollen Funktionsumfang ist ein Lizenzkauf oder die Beantragung einer temporären Lizenz erforderlich.
+
+**Was soll ich tun, wenn meine Änderungen nicht richtig gespeichert werden?**  
+Überprüfen Sie, ob für das Verzeichnis, in dem Sie die Datei speichern, Schreibberechtigungen vorliegen.
+
+**Wie kann ich Aspose.Cells effektiv in andere Systeme integrieren?**  
+Nutzen Sie die API, um eine nahtlose Verbindung mit Datenbanken, CRM-Tools oder Berichtsplattformen herzustellen.
 
 ## Ressourcen
 

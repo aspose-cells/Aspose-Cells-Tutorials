@@ -153,16 +153,20 @@ Gotowy, aby to wypróbować? Wdróż rozwiązanie w swoich projektach i zobacz, 
 
 ## Sekcja FAQ
 
-1. **Czym jest komentarz wątkowy?**
-   - Funkcja umożliwiająca wielokrotne odpowiadanie na jeden komentarz, ułatwiająca prowadzenie dyskusji bezpośrednio w komórkach programu Excel.
-2. **Jak wydajnie obsługiwać duże skoroszyty za pomocą Aspose.Cells?**
-   - Stosuj techniki zarządzania zasobami, takie jak przetwarzanie w częściach i prawidłowe usuwanie obiektów.
-3. **Czy mogę usunąć wszystkie komentarze naraz?**
-   - Tak, powtórz `CommentCollection` i użyj `RemoveAt` za każde odniesienie do komentarza.
-4. **Co się stanie, jeśli moja licencja wygaśnie w trakcie tworzenia?**
-   - Skorzystaj z tymczasowej licencji, aby móc pracować bez przerw, dopóki nie kupisz pełnej licencji.
-5. **Jak zintegrować Aspose.Cells z innymi systemami?**
-   - Wykorzystaj rozbudowaną obsługę API, aby zapewnić bezproblemową integrację, zarówno za pośrednictwem usług sieciowych, jak i bezpośredniej manipulacji plikami.
+**Czym jest komentarz wątkowy?**  
+Funkcja umożliwiająca wielokrotne odpowiadanie na jeden komentarz, ułatwiająca prowadzenie dyskusji bezpośrednio w komórkach programu Excel.
+
+**Jak wydajnie obsługiwać duże skoroszyty za pomocą Aspose.Cells?**  
+Stosuj techniki zarządzania zasobami, takie jak przetwarzanie w częściach i prawidłowe usuwanie obiektów.
+
+**Czy mogę usunąć wszystkie komentarze naraz?**  
+Tak, powtórz `CommentCollection` i użyj `RemoveAt` za każde odniesienie do komentarza.
+
+**Co się stanie, jeśli moja licencja wygaśnie w trakcie tworzenia?**  
+Skorzystaj z tymczasowej licencji, aby móc pracować bez przerw, dopóki nie kupisz pełnej licencji.
+
+**Jak zintegrować Aspose.Cells z innymi systemami?**  
+Wykorzystaj rozbudowaną obsługę API, aby zapewnić bezproblemową integrację, zarówno za pośrednictwem usług sieciowych, jak i bezpośredniej manipulacji plikami.
 
 ## Zasoby
 

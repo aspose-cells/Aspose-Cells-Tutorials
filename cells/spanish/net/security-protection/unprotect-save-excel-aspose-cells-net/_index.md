@@ -142,20 +142,20 @@ Los próximos pasos incluyen explorar funciones más avanzadas, como formatear c
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué pasa si la hoja de cálculo aún está protegida después de ejecutarse? `Unprotect()`?**
-   - Asegúrese de que no haya protecciones adicionales, como contraseñas a nivel de libro de trabajo.
-   
-2. **¿Puedo guardar archivos de Excel en formatos distintos de Excel 97-2003?**
-   - Sí, Aspose.Cells admite varios formatos, incluidos XLSX, CSV y más.
+**¿Qué pasa si la hoja de cálculo aún está protegida después de ejecutarse? `Unprotect()`?**  
+Asegúrese de que no haya protecciones adicionales, como contraseñas a nivel de libro de trabajo.
 
-3. **¿Cómo puedo manejar archivos grandes de Excel de manera eficiente con Aspose.Cells?**
-   - Utilice prácticas que hagan un uso eficiente de la memoria, como la transmisión de datos en lugar de cargar libros de trabajo completos en la memoria.
+**¿Puedo guardar archivos de Excel en formatos distintos de Excel 97-2003?**  
+Sí, Aspose.Cells admite varios formatos, incluidos XLSX, CSV y más.
 
-4. **¿Es necesario tener una licencia para todas las funcionalidades?**
-   - Algunas funciones avanzadas requieren una licencia válida, pero las operaciones básicas se pueden probar utilizando la versión de prueba gratuita.
+**¿Cómo puedo manejar archivos grandes de Excel de manera eficiente con Aspose.Cells?**  
+Utilice prácticas que hagan un uso eficiente de la memoria, como la transmisión de datos en lugar de cargar libros de trabajo completos en la memoria.
 
-5. **¿Qué pasa si encuentro errores durante la manipulación del libro de trabajo?**
-   - Consulte los mensajes de error para obtener pistas y consulte [Documentación de Aspose](https://reference.aspose.com/cells/net/) o [foro de soporte](https://forum.aspose.com/c/cells/9).
+**¿Es necesario tener una licencia para todas las funcionalidades?**  
+Algunas funciones avanzadas requieren una licencia válida, pero las operaciones básicas se pueden probar utilizando la versión de prueba gratuita.
+
+**¿Qué pasa si encuentro errores durante la manipulación del libro de trabajo?**  
+Consulte los mensajes de error para obtener pistas y consulte [Documentación de Aspose](https://reference.aspose.com/cells/net/) o [foro de soporte](https://forum.aspose.com/c/cells/9).
 
 ## Recursos
 

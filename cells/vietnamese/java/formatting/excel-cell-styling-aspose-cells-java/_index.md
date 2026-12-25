@@ -168,20 +168,20 @@ Sẵn sàng cải thiện quy trình làm việc Excel của bạn? Hãy thử �
 
 ## Phần Câu hỏi thường gặp
 
-1. **Phiên bản mới nhất của Aspose.Cells cho Java là gì?**
-   - Phiên bản ổn định hiện tại là 25.3, nhưng hãy luôn kiểm tra [Trang web của Aspose](https://releases.aspose.com/cells/java/) để cập nhật.
+**Phiên bản mới nhất của Aspose.Cells cho Java là gì?**  
+Phiên bản ổn định hiện tại là 25.3, nhưng hãy luôn kiểm tra [Trang web của Aspose](https://releases.aspose.com/cells/java/) để cập nhật.
 
-2. **Làm thế nào để giải quyết vấn đề cấp phép với Aspose.Cells?**
-   - Đảm bảo tệp giấy phép của bạn được cấu hình đúng trong dự án của bạn. Truy cập [trang giấy phép](https://purchase.aspose.com/temporary-license/) nếu bạn cần giải pháp tạm thời hoặc lâu dài.
+**Làm thế nào để giải quyết vấn đề cấp phép với Aspose.Cells?**  
+Đảm bảo tệp giấy phép của bạn được cấu hình đúng trong dự án của bạn. Truy cập [trang giấy phép](https://purchase.aspose.com/temporary-license/) nếu bạn cần giải pháp tạm thời hoặc lâu dài.
 
-3. **Tôi có thể áp dụng nhiều kiểu cho một phạm vi ô duy nhất không?**
-   - Có, tạo và cấu hình thêm `Style` các đối tượng khi cần thiết trước khi áp dụng chúng bằng cách sử dụng `applyStyle()`.
+**Tôi có thể áp dụng nhiều kiểu cho một phạm vi ô duy nhất không?**  
+Có, tạo và cấu hình thêm `Style` các đối tượng khi cần thiết trước khi áp dụng chúng bằng cách sử dụng `applyStyle()`.
 
-4. **Hiệu suất của việc định kiểu cho các tệp Excel lớn sẽ bị ảnh hưởng như thế nào?**
-   - Hãy chú ý đến việc sử dụng bộ nhớ; cân nhắc xử lý các tập dữ liệu lớn theo từng phần hoặc tối ưu hóa việc quản lý tài nguyên bằng các phương pháp như `Workbook.dispose()`.
+**Hiệu suất của việc định kiểu cho các tệp Excel lớn sẽ bị ảnh hưởng như thế nào?**  
+Hãy chú ý đến việc sử dụng bộ nhớ; cân nhắc xử lý các tập dữ liệu lớn theo từng phần hoặc tối ưu hóa việc quản lý tài nguyên bằng các phương pháp như `Workbook.dispose()`.
 
-5. **Aspose.Cells Java có phù hợp cho các ứng dụng thương mại không?**
-   - Hoàn toàn đúng, nó được sử dụng rộng rãi trong các thiết lập doanh nghiệp vì các tính năng mạnh mẽ và hiệu suất đáng tin cậy. Để biết chi tiết về cấp phép, hãy truy cập [Trang mua hàng của Aspose](https://purchase.aspose.com/buy).
+**Aspose.Cells Java có phù hợp cho các ứng dụng thương mại không?**  
+Hoàn toàn đúng, nó được sử dụng rộng rãi trong các thiết lập doanh nghiệp vì các tính năng mạnh mẽ và hiệu suất đáng tin cậy. Để biết chi tiết về cấp phép, hãy truy cập [Trang mua hàng của Aspose](https://purchase.aspose.com/buy).
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu về Aspose Cells](https://reference.aspose.com/cells/java/)

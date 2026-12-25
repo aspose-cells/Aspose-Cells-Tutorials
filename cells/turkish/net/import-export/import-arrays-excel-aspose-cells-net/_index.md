@@ -153,16 +153,20 @@ Aspose.Cells for .NET kullanarak Excel'e veri girişinin nasıl otomatikleştiri
 
 ## SSS Bölümü
 
-1. **Aspose.Cells for .NET'i nasıl kurarım?**
-   - Daha önce gösterildiği gibi NuGet'i veya .NET CLI'yi kullanarak bunu projenize ekleyin.
-2. **Bu kütüphaneyi diğer programlama dilleriyle birlikte kullanabilir miyim?**
-   - Evet, Aspose Java, C++ ve daha fazlası için benzer kütüphaneler sunuyor.
-3. **Aspose.Cells hangi dosya formatlarını destekler?**
-   - XLSX, CSV ve PDF dahil olmak üzere birden fazla formatı destekler.
-4. **İçe aktarabileceğim veri miktarında bir sınır var mı?**
-   - Kesin bir sınır olmamakla birlikte, büyük veri kümeleri için bellek kullanımına dikkat edin.
-5. **Excel'den verileri geri aktarabilir miyim?**
-   - Evet, Aspose.Cells Excel dosyalarından okumaya da izin veriyor.
+**Aspose.Cells for .NET'i nasıl kurarım?**  
+Daha önce gösterildiği gibi NuGet'i veya .NET CLI'yi kullanarak bunu projenize ekleyin.
+
+**Bu kütüphaneyi diğer programlama dilleriyle birlikte kullanabilir miyim?**  
+Evet, Aspose Java, C++ ve daha fazlası için benzer kütüphaneler sunuyor.
+
+**Aspose.Cells hangi dosya formatlarını destekler?**  
+XLSX, CSV ve PDF dahil olmak üzere birden fazla formatı destekler.
+
+**İçe aktarabileceğim veri miktarında bir sınır var mı?**  
+Kesin bir sınır olmamakla birlikte, büyük veri kümeleri için bellek kullanımına dikkat edin.
+
+**Excel'den verileri geri aktarabilir miyim?**  
+Evet, Aspose.Cells Excel dosyalarından okumaya da izin veriyor.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/cells/net/)

@@ -159,16 +159,21 @@ För att utforska Aspose.Cells funktioner ytterligare, överväg att fördjupa d
 **Nästa steg:** Experimentera med olika sidinställningar och utforska andra funktioner som Aspose.Cells för .NET erbjuder.
 
 ## FAQ-sektion
-1. **Kan jag ändra orienteringen på flera kalkylblad samtidigt?**
-   - Ja, iterera över `Worksheets` samling för att modifiera varje ark individuellt.
-2. **Vad händer om jag stöter på ett fel under installationen?**
-   - Verifiera din miljö och paketinstallationer; se Aspose-dokumentationen för felsökningssteg.
-3. **Hur säkerställer jag kompatibilitet med olika Excel-versioner?**
-   - Aspose.Cells stöder en mängd olika Excel-format. Testa dina filer i flera versioner för att säkerställa att de fungerar.
-4. **Finns det support tillgänglig om jag stöter på problem?**
-   - Ja, besök [Aspose Supportforum](https://forum.aspose.com/c/cells/9) för hjälp från experter i samhället och Aspose-personal.
-5. **Kan Aspose.Cells hantera stora Excel-filer effektivt?**
-   - Den är optimerad för prestanda; överväg dock att dela upp extremt stora filer för optimala bearbetningshastigheter.
+
+**Kan jag ändra orienteringen på flera kalkylblad samtidigt?**  
+Ja, iterera över `Worksheets` samling för att modifiera varje ark individuellt.
+
+**Vad händer om jag stöter på ett fel under installationen?**  
+Verifiera din miljö och paketinstallationer; se Aspose-dokumentationen för felsökningssteg.
+
+**Hur säkerställer jag kompatibilitet med olika Excel-versioner?**  
+Aspose.Cells stöder en mängd olika Excel-format. Testa dina filer i flera versioner för att säkerställa att de fungerar.
+
+**Finns det support tillgänglig om jag stöter på problem?**  
+Ja, besök [Aspose Supportforum](https://forum.aspose.com/c/cells/9) för hjälp från experter i samhället och Aspose-personal.
+
+**Kan Aspose.Cells hantera stora Excel-filer effektivt?**  
+Den är optimerad för prestanda; överväg dock att dela upp extremt stora filer för optimala bearbetningshastigheter.
 
 ## Resurser
 För mer information om hur du använder Aspose.Cells för .NET:

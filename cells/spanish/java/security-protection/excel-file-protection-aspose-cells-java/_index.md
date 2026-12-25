@@ -156,16 +156,20 @@ Explora funciones más avanzadas, como la manipulación de gráficos o la vincul
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cuál es el uso principal de la protección de hojas de cálculo en Excel?**
-   - La protección de la hoja de trabajo evita cambios no autorizados, garantizando así la integridad de los datos.
-2. **¿Cómo puedo manejar archivos grandes de Excel de manera eficiente con Aspose.Cells?**
-   - Procese datos en fragmentos manejables y aproveche el uso de múltiples subprocesos para lograr un mejor rendimiento.
-3. **¿Puedo personalizar la fortaleza de la contraseña al proteger una hoja de cálculo?**
-   - Sí, las contraseñas seguras mejoran aún más la seguridad.
-4. **¿Qué debo hacer si encuentro errores al guardar un archivo de Excel?**
-   - Asegúrese de que el directorio de salida sea correcto y accesible. Confirme que Aspose.Cells admita el formato de guardado deseado para su versión de Excel.
-5. **¿Existe un límite en la cantidad de hojas de trabajo que puedo proteger en un libro?**
-   - No, puede aplicar configuraciones de protección individualmente a cada hoja de trabajo según sea necesario.
+**¿Cuál es el uso principal de la protección de hojas de cálculo en Excel?**  
+La protección de la hoja de trabajo evita cambios no autorizados, garantizando así la integridad de los datos.
+
+**¿Cómo puedo manejar archivos grandes de Excel de manera eficiente con Aspose.Cells?**  
+Procese datos en fragmentos manejables y aproveche el uso de múltiples subprocesos para lograr un mejor rendimiento.
+
+**¿Puedo personalizar la fortaleza de la contraseña al proteger una hoja de cálculo?**  
+Sí, las contraseñas seguras mejoran aún más la seguridad.
+
+**¿Qué debo hacer si encuentro errores al guardar un archivo de Excel?**  
+Asegúrese de que el directorio de salida sea correcto y accesible. Confirme que Aspose.Cells admita el formato de guardado deseado para su versión de Excel.
+
+**¿Existe un límite en la cantidad de hojas de trabajo que puedo proteger en un libro?**  
+No, puede aplicar configuraciones de protección individualmente a cada hoja de trabajo según sea necesario.
 
 ## Recursos
 - [Documentación de Java de Aspose.Cells](https://reference.aspose.com/cells/java/)

@@ -126,16 +126,21 @@ Je hebt geleerd hoe je Aspose.Cells .NET kunt gebruiken om afhankelijke cellen i
 Ontdek hoe u deze technieken kunt integreren in grotere toepassingen of ga dieper in op de functies van Aspose.Cells, zoals diagrammanipulatie of geavanceerde opmaak.
 
 ## FAQ-sectie
-1. **Wat is het belangrijkste nut van het traceren van celafhankelijkheden?**
-   - Inzicht in de onderlinge verbanden van gegevens die van invloed zijn op berekeningen in een Excel-werkmap.
-2. **Kan ik afhankelijkheden voor meerdere cellen tegelijk traceren?**
-   - Ja, u kunt over een bereik itereren en afhankelijkheidscontroles op elke cel toepassen.
-3. **Wat moet ik doen als de Aspose.Cells-bibliotheek niet wordt herkend?**
-   - Zorg voor een correcte installatie via NuGet en de juiste projectreferenties.
-4. **Zijn er kosten verbonden aan het gebruik van Aspose.Cells voor .NET?**
-   - Er is een gratis proefversie beschikbaar, maar voor langdurig gebruik is een licentie vereist.
-5. **Hoe ga ik om met fouten bij het traceren van afhankelijkheden?**
-   - Implementeer try-catch-blokken om uitzonderingen te beheren en een soepele uitvoering te garanderen.
+
+**Wat is het belangrijkste nut van het traceren van celafhankelijkheden?**  
+Inzicht in de onderlinge verbanden van gegevens die van invloed zijn op berekeningen in een Excel-werkmap.
+
+**Kan ik afhankelijkheden voor meerdere cellen tegelijk traceren?**  
+Ja, u kunt over een bereik itereren en afhankelijkheidscontroles op elke cel toepassen.
+
+**Wat moet ik doen als de Aspose.Cells-bibliotheek niet wordt herkend?**  
+Zorg voor een correcte installatie via NuGet en de juiste projectreferenties.
+
+**Zijn er kosten verbonden aan het gebruik van Aspose.Cells voor .NET?**  
+Er is een gratis proefversie beschikbaar, maar voor langdurig gebruik is een licentie vereist.
+
+**Hoe ga ik om met fouten bij het traceren van afhankelijkheden?**  
+Implementeer try-catch-blokken om uitzonderingen te beheren en een soepele uitvoering te garanderen.
 
 ## Bronnen
 - [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/)

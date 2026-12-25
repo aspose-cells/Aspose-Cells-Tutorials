@@ -162,16 +162,20 @@ Siguiendo esta guía, ha aprendido a configurar la alineación horizontal del te
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo instalo Aspose.Cells para Java?**
-   - Utilice las dependencias de Maven o Gradle como se muestra arriba.
-2. **¿Puedo alinear el texto verticalmente usando Aspose.Cells?**
-   - Sí, usa el `setVerticalAlignment` método con tipos de alineación apropiados.
-3. **¿Qué pasa si el archivo Excel no se guarda correctamente?**
-   - Asegúrese de tener permisos de escritura y verifique si hay excepciones en su código.
-4. **¿Existe un límite en la cantidad de hojas de trabajo que puedo crear?**
-   - Aspose.Cells admite hasta 1.048.576 hojas por libro de trabajo.
-5. **¿Cómo manejo conjuntos de datos grandes con Aspose.Cells?**
-   - Utilice el procesamiento por lotes y optimice la configuración de memoria para obtener un mejor rendimiento.
+**¿Cómo instalo Aspose.Cells para Java?**  
+Utilice las dependencias de Maven o Gradle como se muestra arriba.
+
+**¿Puedo alinear el texto verticalmente usando Aspose.Cells?**  
+Sí, usa el `setVerticalAlignment` método con tipos de alineación apropiados.
+
+**¿Qué pasa si el archivo Excel no se guarda correctamente?**  
+Asegúrese de tener permisos de escritura y verifique si hay excepciones en su código.
+
+**¿Existe un límite en la cantidad de hojas de trabajo que puedo crear?**  
+Aspose.Cells admite hasta 1.048.576 hojas por libro de trabajo.
+
+**¿Cómo manejo conjuntos de datos grandes con Aspose.Cells?**  
+Utilice el procesamiento por lotes y optimice la configuración de memoria para obtener un mejor rendimiento.
 
 ## Recursos
 

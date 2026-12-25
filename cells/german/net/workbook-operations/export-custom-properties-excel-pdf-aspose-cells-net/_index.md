@@ -179,20 +179,20 @@ Bereit, Ihre Fähigkeiten auf die nächste Stufe zu heben? Versuchen Sie noch he
 
 ## FAQ-Bereich
 
-1. **Was sind benutzerdefinierte Eigenschaften in Excel?**
-   - Benutzerdefinierte Eigenschaften sind Metadatenelemente, die einer Excel-Datei hinzugefügt werden, um über die Standarddaten hinaus zusätzliche Informationen zu speichern.
-   
-2. **Kann ich nur bestimmte benutzerdefinierte Eigenschaften exportieren?**
-   - Ja, Sie können konfigurieren, welche Eigenschaften einbezogen werden sollen, indem Sie `PdfSaveOptions`.
-   
-3. **Ist die Nutzung von Aspose.Cells unbegrenzt kostenlos?**
-   - Eine Testversion ist verfügbar, für den vollständigen Zugriff ist jedoch der Kauf einer Lizenz oder die Beantragung einer vorübergehenden Lizenz erforderlich.
+**Was sind benutzerdefinierte Eigenschaften in Excel?**  
+Benutzerdefinierte Eigenschaften sind Metadatenelemente, die einer Excel-Datei hinzugefügt werden, um über die Standarddaten hinaus zusätzliche Informationen zu speichern.
 
-4. **Wie verarbeite ich große Excel-Dateien effizient mit Aspose.Cells?**
-   - Verwenden Sie Streaming-Techniken und optimieren Sie Ihre PdfSaveOptions-Einstellungen für eine bessere Leistung.
+**Kann ich nur bestimmte benutzerdefinierte Eigenschaften exportieren?**  
+Ja, Sie können konfigurieren, welche Eigenschaften einbezogen werden sollen, indem Sie `PdfSaveOptions`.
 
-5. **Wo finde ich Unterstützung, wenn ich auf Probleme stoße?**
-   - Besuchen Sie die [Aspose-Forum](https://forum.aspose.com/c/cells/9) für gemeinschaftliche und professionelle Unterstützung.
+**Ist die Nutzung von Aspose.Cells unbegrenzt kostenlos?**  
+Eine Testversion ist verfügbar, für den vollständigen Zugriff ist jedoch der Kauf einer Lizenz oder die Beantragung einer vorübergehenden Lizenz erforderlich.
+
+**Wie verarbeite ich große Excel-Dateien effizient mit Aspose.Cells?**  
+Verwenden Sie Streaming-Techniken und optimieren Sie Ihre PdfSaveOptions-Einstellungen für eine bessere Leistung.
+
+**Wo finde ich Unterstützung, wenn ich auf Probleme stoße?**  
+Besuchen Sie die [Aspose-Forum](https://forum.aspose.com/c/cells/9) für gemeinschaftliche und professionelle Unterstützung.
 
 ## Ressourcen
 

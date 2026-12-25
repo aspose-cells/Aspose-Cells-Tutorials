@@ -115,16 +115,22 @@ workbook.Save(outputDir + "AutoFittedColumns_out.xlsx");
 Az Aspose.Cells for .NET integrálásával projektjeibe könnyedén bővítheti az Excel prezentációs képességeit. Akár gazdag HTML-tartalom beágyazásáról, akár az oszlopszélesség automatikus beállításáról van szó, ezek a funkciók biztosítják, hogy táblázatai funkcionálisak és vizuálisan vonzóak legyenek. 
 **Következő lépések:** Kísérletezzen más Aspose.Cells funkciókkal az Excel-megoldások további testreszabásához.
 ## GYIK szekció
-1. **Mi az Aspose.Cells .NET-hez való használatának fő előnye?**
-   - Lehetővé teszi a gazdag tartalom programozott módon történő zökkenőmentes integrálását Excel-fájlokba.
-2. **Használhatok HTML stílusokat az Excel összes verziójában?**
-   - A `HtmlString` A funkció az Excel 2007-es és újabb verzióival működik, amelyek támogatják a rich text formázást.
-3. **Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells segítségével?**
-   - Használja a kötegelt feldolgozást és figyelje az erőforrás-felhasználást a teljesítmény optimalizálása érdekében.
-4. **Szükséges licenc az Aspose.Cells éles környezetben való használatához?**
-   - Igen, érvényes licencre lesz szükséged a hosszú távú használathoz az ingyenes próbaidőszakon túl.
-5. **Hol találok további forrásokat az Aspose.Cells-szel kapcsolatban?**
-   - Látogatás [Aspose dokumentáció](https://reference.aspose.com/cells/net/) és keress támogatást a közösségi fórumon.
+
+**Mi az Aspose.Cells .NET-hez való használatának fő előnye?**  
+Lehetővé teszi a gazdag tartalom programozott módon történő zökkenőmentes integrálását Excel-fájlokba.
+
+**Használhatok HTML stílusokat az Excel összes verziójában?**  
+A `HtmlString` A funkció az Excel 2007-es és újabb verzióival működik, amelyek támogatják a rich text formázást.
+
+**Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells segítségével?**  
+Használja a kötegelt feldolgozást és figyelje az erőforrás-felhasználást a teljesítmény optimalizálása érdekében.
+
+**Szükséges licenc az Aspose.Cells éles környezetben való használatához?**  
+Igen, érvényes licencre lesz szükséged a hosszú távú használathoz az ingyenes próbaidőszakon túl.
+
+**Hol találok további forrásokat az Aspose.Cells-szel kapcsolatban?**  
+Látogatás [Aspose dokumentáció](https://reference.aspose.com/cells/net/) és keress támogatást a közösségi fórumon.
+
 ## Erőforrás
 - **Dokumentáció:** https://reference.aspose.com/cells/net/
 - **Letöltés:** https://releases.aspose.com/cells/net/

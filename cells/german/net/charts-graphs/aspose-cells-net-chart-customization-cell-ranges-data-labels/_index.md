@@ -132,20 +132,20 @@ Versuchen Sie, diese Techniken zu implementieren, und sehen Sie, wie sie Ihre Ex
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Cells für .NET?**
-   - Eine leistungsstarke Bibliothek zum programmgesteuerten Verwalten und Bearbeiten von Excel-Dateien mit Unterstützung für verschiedene Funktionen, einschließlich der Diagrammanpassung.
+**Was ist Aspose.Cells für .NET?**  
+Eine leistungsstarke Bibliothek zum programmgesteuerten Verwalten und Bearbeiten von Excel-Dateien mit Unterstützung für verschiedene Funktionen, einschließlich der Diagrammanpassung.
 
-2. **Wie richte ich eine temporäre Lizenz für Aspose.Cells ein?**
-   - Sie können eine vorläufige Lizenz beantragen über die [Aspose-Website](https://purchase.aspose.com/temporary-license/).
+**Wie richte ich eine temporäre Lizenz für Aspose.Cells ein?**  
+Sie können eine vorläufige Lizenz beantragen über die [Aspose-Website](https://purchase.aspose.com/temporary-license/).
 
-3. **Kann ich mit Aspose.Cells Diagramme von Grund auf neu erstellen?**
-   - Ja, Sie können mit Aspose.Cells programmgesteuert Excel-Diagramme erstellen und bearbeiten.
+**Kann ich mit Aspose.Cells Diagramme von Grund auf neu erstellen?**  
+Ja, Sie können mit Aspose.Cells programmgesteuert Excel-Diagramme erstellen und bearbeiten.
 
-4. **Welche Leistungsprobleme treten häufig bei Aspose.Cells auf?**
-   - Die Verarbeitung großer Dateien und die Speichernutzung können die Leistung beeinträchtigen. Wir empfehlen, Ihren Code hinsichtlich der Effizienz zu optimieren.
+**Welche Leistungsprobleme treten häufig bei Aspose.Cells auf?**  
+Die Verarbeitung großer Dateien und die Speichernutzung können die Leistung beeinträchtigen. Wir empfehlen, Ihren Code hinsichtlich der Effizienz zu optimieren.
 
-5. **Wie behebe ich Probleme mit der Anzeige von Datenbeschriftungen in meinem Diagramm?**
-   - Stellen Sie sicher, dass der angegebene Zellbereich korrekt ist. Überprüfen Sie, ob `ShowCellRange` ist auf true gesetzt, und überprüfen Sie den Blattnamen, der in der `LinkedSource`.
+**Wie behebe ich Probleme mit der Anzeige von Datenbeschriftungen in meinem Diagramm?**  
+Stellen Sie sicher, dass der angegebene Zellbereich korrekt ist. Überprüfen Sie, ob `ShowCellRange` ist auf true gesetzt, und überprüfen Sie den Blattnamen, der in der `LinkedSource`.
 
 ## Ressourcen
 

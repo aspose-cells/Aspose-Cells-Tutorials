@@ -163,16 +163,21 @@ Sie beherrschen nun die Kunst der Spaltenformatierung in Excel mit Aspose.Cells 
 **Handlungsaufforderung:** Versuchen Sie, diese Techniken in Ihren Projekten zu implementieren, um Ihre Datenpräsentation zu verbessern!
 
 ## FAQ-Bereich
-1. **Wie wende ich mehrere Stile gleichzeitig an?**
-   - Verwenden Sie die `StyleFlag` Klasse, um anzugeben, welche Stilattribute Sie gemeinsam anwenden möchten.
-2. **Kann Aspose.Cells sowohl Zeilen als auch Spalten formatieren?**
-   - Ja, ähnliche Methoden stehen für die Zeilenformatierung zur Verfügung, indem Sie `Cells.Rows` Sammlung.
-3. **Ist es möglich, Dateien in anderen Formaten als .xls zu speichern?**
-   - Absolut! Aspose.Cells unterstützt verschiedene Excel-Formate wie unter anderem .xlsx und .xlsm.
-4. **Was passiert, wenn während der Installation ein Fehler auftritt?**
-   - Stellen Sie sicher, dass Ihr Projekt auf eine kompatible .NET Framework-Version abzielt, und prüfen Sie, ob Paketkonflikte oder Netzwerkprobleme vorliegen.
-5. **Wie kann ich Zellränder weiter anpassen?**
-   - Erkunden `BorderType` Optionen wie TopBorder, LeftBorder usw., um unterschiedliche Stile auf verschiedene Seiten der Zellen anzuwenden.
+
+**Wie wende ich mehrere Stile gleichzeitig an?**  
+Verwenden Sie die `StyleFlag` Klasse, um anzugeben, welche Stilattribute Sie gemeinsam anwenden möchten.
+
+**Kann Aspose.Cells sowohl Zeilen als auch Spalten formatieren?**  
+Ja, ähnliche Methoden stehen für die Zeilenformatierung zur Verfügung, indem Sie `Cells.Rows` Sammlung.
+
+**Ist es möglich, Dateien in anderen Formaten als .xls zu speichern?**  
+Absolut! Aspose.Cells unterstützt verschiedene Excel-Formate wie unter anderem .xlsx und .xlsm.
+
+**Was passiert, wenn während der Installation ein Fehler auftritt?**  
+Stellen Sie sicher, dass Ihr Projekt auf eine kompatible .NET Framework-Version abzielt, und prüfen Sie, ob Paketkonflikte oder Netzwerkprobleme vorliegen.
+
+**Wie kann ich Zellränder weiter anpassen?**  
+Erkunden `BorderType` Optionen wie TopBorder, LeftBorder usw., um unterschiedliche Stile auf verschiedene Seiten der Zellen anzuwenden.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/cells/net/)

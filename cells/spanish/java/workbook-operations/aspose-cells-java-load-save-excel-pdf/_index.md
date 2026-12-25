@@ -126,16 +126,21 @@ En este tutorial, aprendiste a cargar libros de Excel eficientemente, excluyendo
 Los próximos pasos incluyen explorar características más avanzadas de Aspose.Cells o integrar esta solución en aplicaciones más grandes.
 
 ## Sección de preguntas frecuentes
-1. **¿Qué pasa si encuentro un error de "archivo no encontrado"?**
-   - Asegúrese de que las rutas de los archivos estén en `dataDir` y `outDir` están configurados correctamente.
-2. **¿Cómo puedo guardar hojas específicas como archivos PDF?**
-   - Utilizar `Workbook.save(String fileName, int[] sheetIndexes, PdfSaveOptions opts)` para especificar índices de hojas.
-3. **¿Hay alguna forma de aplicar filtros además de excluir gráficos?**
-   - Sí, modificar el `LoadFilter` opciones para excluir o incluir diferentes componentes del libro de trabajo.
-4. **¿Puedo utilizar Aspose.Cells para Java en proyectos comerciales?**
-   - ¡Por supuesto! Puedes adquirir una licencia que se ajuste a las necesidades de tu proyecto en Aspose.
-5. **¿Cómo puedo gestionar libros de trabajo grandes de manera eficiente?**
-   - Considere utilizar API de transmisión y configurar opciones de carga adecuadas para administrar el uso de memoria de manera efectiva.
+
+**¿Qué pasa si encuentro un error de "archivo no encontrado"?**  
+Asegúrese de que las rutas de los archivos estén en `dataDir` y `outDir` están configurados correctamente.
+
+**¿Cómo puedo guardar hojas específicas como archivos PDF?**  
+Utilizar `Workbook.save(String fileName, int[] sheetIndexes, PdfSaveOptions opts)` para especificar índices de hojas.
+
+**¿Hay alguna forma de aplicar filtros además de excluir gráficos?**  
+Sí, modificar el `LoadFilter` opciones para excluir o incluir diferentes componentes del libro de trabajo.
+
+**¿Puedo utilizar Aspose.Cells para Java en proyectos comerciales?**  
+¡Por supuesto! Puedes adquirir una licencia que se ajuste a las necesidades de tu proyecto en Aspose.
+
+**¿Cómo puedo gestionar libros de trabajo grandes de manera eficiente?**  
+Considere utilizar API de transmisión y configurar opciones de carga adecuadas para administrar el uso de memoria de manera efectiva.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/cells/java/)

@@ -153,20 +153,20 @@ Ready to dive deeper? Check out the [Aspose.Cells documentation](https://referen
 
 ## FAQ Section
 
-1. **What is metadata in Excel files?**
-   - Metadata includes information about an Excel file, such as authorship details, creation date, and custom properties added for specific purposes.
+**What is metadata in Excel files?**  
+Metadata includes information about an Excel file, such as authorship details, creation date, and custom properties added for specific purposes.
 
-2. **How do I add a temporary license to Aspose.Cells?**
-   - Visit the [temporary license page](https://purchase.aspose.com/temporary-license/) to request one. Follow the instructions provided there.
+**How do I add a temporary license to Aspose.Cells?**  
+Visit the [temporary license page](https://purchase.aspose.com/temporary-license/) to request one. Follow the instructions provided there.
 
-3. **Can I use Aspose.Cells with .NET Core projects?**
-   - Yes, Aspose.Cells is compatible with both .NET Framework and .NET Core applications.
+**Can I use Aspose.Cells with .NET Core projects?**  
+Yes, Aspose.Cells is compatible with both .NET Framework and .NET Core applications.
 
-4. **What are common issues when setting metadata?**
-   - Ensure your file paths are correct and that you have the necessary permissions to read/write files in those locations.
+**What are common issues when setting metadata?**  
+Ensure your file paths are correct and that you have the necessary permissions to read/write files in those locations.
 
-5. **How can I remove custom document properties?**
-   - Use `meta.CustomDocumentProperties.Remove("PropertyName")` to delete specific properties.
+**How can I remove custom document properties?**  
+Use `meta.CustomDocumentProperties.Remove("PropertyName")` to delete specific properties.
 
 ## Resources
 

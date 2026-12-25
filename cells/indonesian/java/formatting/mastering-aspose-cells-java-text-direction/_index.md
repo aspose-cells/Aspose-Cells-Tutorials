@@ -188,20 +188,20 @@ Kami mendorong Anda untuk mencoba menerapkan teknik ini dalam proyek Anda dan be
 
 ## GYIK szekció
 
-1. **Bisakah saya mengubah arah teks kembali ke kiri ke kanan?**  
-   Ya, sudah diatur `style.setTextDirection(TextDirectionType.LEFT_TO_RIGHT);` pada gaya sel.
-   
-2. **Hogyan kezeljem a kivételeket a munkafüzet-műveletek során?**  
-   Gunakan blok try-catch di sekitar potongan kode Anda untuk menangkap dan menangani `CellsException`.
-   
-3. **Apakah Aspose.Cells kompatibel dengan semua format Excel?**  
-   Ya, ini mendukung XLS, XLSX, dan format lainnya.
-   
-4. **Dapatkah saya menggunakan Aspose.Cells untuk kumpulan data besar?**  
-   Tentu saja. Ia dirancang untuk menangani data ekstensif secara efisien melalui algoritma yang dioptimalkan.
+**Bisakah saya mengubah arah teks kembali ke kiri ke kanan?**  
+Ya, sudah diatur `style.setTextDirection(TextDirectionType.LEFT_TO_RIGHT);` pada gaya sel.
 
-5. **Hol találok további példákat az Aspose.Cells használatára?**  
-   Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/java/) dan menjelajahi berbagai contoh kode.
+**Hogyan kezeljem a kivételeket a munkafüzet-műveletek során?**  
+Gunakan blok try-catch di sekitar potongan kode Anda untuk menangkap dan menangani `CellsException`.
+
+**Apakah Aspose.Cells kompatibel dengan semua format Excel?**  
+Ya, ini mendukung XLS, XLSX, dan format lainnya.
+
+**Dapatkah saya menggunakan Aspose.Cells untuk kumpulan data besar?**  
+Tentu saja. Ia dirancang untuk menangani data ekstensif secara efisien melalui algoritma yang dioptimalkan.
+
+**Hol találok további példákat az Aspose.Cells használatára?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/java/) dan menjelajahi berbagai contoh kode.
 
 ## Erőforrás
 

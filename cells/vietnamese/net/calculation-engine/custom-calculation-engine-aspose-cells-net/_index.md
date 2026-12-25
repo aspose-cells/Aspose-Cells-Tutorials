@@ -152,20 +152,20 @@ Sẵn sàng nâng cao kỹ năng tích hợp Excel của bạn lên một tầm 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi có thể áp dụng nhiều công cụ tính toán tùy chỉnh cùng một lúc không?**
-   - Không, một sổ làm việc chỉ có thể sử dụng một công cụ tùy chỉnh cho mỗi phiên tính toán. Tuy nhiên, bạn có thể chuyển đổi giữa các công cụ khác nhau khi cần.
+**Tôi có thể áp dụng nhiều công cụ tính toán tùy chỉnh cùng một lúc không?**  
+Không, một sổ làm việc chỉ có thể sử dụng một công cụ tùy chỉnh cho mỗi phiên tính toán. Tuy nhiên, bạn có thể chuyển đổi giữa các công cụ khác nhau khi cần.
 
-2. **Tác động của việc sử dụng công cụ tính toán tùy chỉnh đến hiệu suất là gì?**
-   - Logic tùy chỉnh có thể ảnh hưởng đến hiệu suất nếu không được tối ưu hóa đúng cách. Đảm bảo tính toán hiệu quả và thử nghiệm với các tập dữ liệu lớn để xác định các điểm nghẽn tiềm ẩn.
+**Tác động của việc sử dụng công cụ tính toán tùy chỉnh đến hiệu suất là gì?**  
+Logic tùy chỉnh có thể ảnh hưởng đến hiệu suất nếu không được tối ưu hóa đúng cách. Đảm bảo tính toán hiệu quả và thử nghiệm với các tập dữ liệu lớn để xác định các điểm nghẽn tiềm ẩn.
 
-3. **Làm thế nào để gỡ lỗi các vấn đề trong công cụ tính toán tùy chỉnh của tôi?**
-   - Sử dụng ghi nhật ký trong `Calculate` phương pháp theo dõi giá trị dữ liệu và luồng logic, giúp bạn xác định lỗi xảy ra ở đâu.
+**Làm thế nào để gỡ lỗi các vấn đề trong công cụ tính toán tùy chỉnh của tôi?**  
+Sử dụng ghi nhật ký trong `Calculate` phương pháp theo dõi giá trị dữ liệu và luồng logic, giúp bạn xác định lỗi xảy ra ở đâu.
 
-4. **Có thể mở rộng các hàm Excel khác ngoài hàm SUM không?**
-   - Có, bạn có thể ghi đè `Calculate` phương pháp cho bất kỳ tên hàm nào bằng cách kiểm tra `data.FunctionName` trái với công thức mong muốn.
+**Có thể mở rộng các hàm Excel khác ngoài hàm SUM không?**  
+Có, bạn có thể ghi đè `Calculate` phương pháp cho bất kỳ tên hàm nào bằng cách kiểm tra `data.FunctionName` trái với công thức mong muốn.
 
-5. **Tôi có thể tìm thêm ví dụ về công cụ tùy chỉnh ở đâu?**
-   - Tài liệu và diễn đàn Aspose.Cells là nguồn tài nguyên tuyệt vời để khám phá thêm các trường hợp sử dụng và giải pháp cộng đồng.
+**Tôi có thể tìm thêm ví dụ về công cụ tùy chỉnh ở đâu?**  
+Tài liệu và diễn đàn Aspose.Cells là nguồn tài nguyên tuyệt vời để khám phá thêm các trường hợp sử dụng và giải pháp cộng đồng.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/)

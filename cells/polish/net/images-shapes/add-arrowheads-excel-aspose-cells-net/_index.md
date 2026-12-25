@@ -163,20 +163,20 @@ Następne kroki? Eksperymentuj z różnymi konfiguracjami linii i integruj te te
 
 ## Sekcja FAQ
 
-1. **Czy mogę zmienić kolor grotów strzałek?**
-   - Tak, możesz dostosować kolory linii i grotów strzałek, ustawiając `SolidFill.Color`.
+**Czy mogę zmienić kolor grotów strzałek?**  
+Tak, możesz dostosować kolory linii i grotów strzałek, ustawiając `SolidFill.Color`.
 
-2. **Jak dodać wiele linii z różnymi grotami strzałek?**
-   - Dodaj każdą linię za pomocą `worksheet.Shapes.AddLine` metoda polegająca na indywidualnym konfigurowaniu grotów strzałek.
+**Jak dodać wiele linii z różnymi grotami strzałek?**  
+Dodaj każdą linię za pomocą `worksheet.Shapes.AddLine` metoda polegająca na indywidualnym konfigurowaniu grotów strzałek.
 
-3. **Jakie są najlepsze praktyki zarządzania pamięcią w środowisku .NET w przypadku korzystania z Aspose.Cells?**
-   - Pozbywaj się obiektów i wykorzystuj wydajne operacje na plikach, aby zminimalizować wykorzystanie zasobów.
+**Jakie są najlepsze praktyki zarządzania pamięcią w środowisku .NET w przypadku korzystania z Aspose.Cells?**  
+Pozbywaj się obiektów i wykorzystuj wydajne operacje na plikach, aby zminimalizować wykorzystanie zasobów.
 
-4. **Czy można dodawać inne kształty obok linii?**
-   - Oczywiście! Aspose.Cells obsługuje szeroki zakres kształtów, w tym prostokąty, elipsy itp.
+**Czy można dodawać inne kształty obok linii?**  
+Oczywiście! Aspose.Cells obsługuje szeroki zakres kształtów, w tym prostokąty, elipsy itp.
 
-5. **W jaki sposób mogę uzyskać tymczasową licencję do celów ewaluacyjnych?**
-   - Odwiedź [Strona Aspose](https://purchase.aspose.com/temporary-license/) aby poprosić o tymczasową licencję.
+**W jaki sposób mogę uzyskać tymczasową licencję do celów ewaluacyjnych?**  
+Odwiedź [Strona Aspose](https://purchase.aspose.com/temporary-license/) aby poprosić o tymczasową licencję.
 
 ## Zasoby
 

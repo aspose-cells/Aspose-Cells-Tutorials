@@ -155,13 +155,18 @@ Bu eğitimde Excel yorumlarını etkili bir şekilde yönetmek için Java için 
 - Büyük ölçekli Excel işlemleri için performans ayarlamalarını daha derinlemesine inceleyin.
 **Harekete geçirici mesaj:** Bu çözümü bir sonraki Java projenizde uygulamayı deneyin ve üretkenliği nasıl artırdığını görün!
 ## SSS Bölümü
-1. **Bir çalışma kitabını yüklerken oluşan hataları nasıl çözerim?**
-   - Dosya yolunun doğru olduğundan emin olun ve istisnaları zarif bir şekilde yönetmek için try-catch bloklarını kullanın.
-2. **Aspose.Cells bulut tabanlı Excel dosyalarıyla çalışabilir mi?**
-   - Evet, AWS S3 veya Azure Blob Storage gibi bulut depolama çözümleriyle entegre ederek.
-3. **Bir çalışma sayfasından tüm yorumları kaldırmam gerekirse ne olur?**
-   - Üzerinde yineleme yapın `CommentCollection` ve kullan `removeAt(index)` her yorum için.
-4. **Program aracılığıyla yeni konu başlıkları eklemek mümkün müdür?**
-   - Evet, şu gibi yöntemleri kullanarak `addThreadedComment(String cellName, String text)` üzerinde `CommentCollection`.
-5. **Büyük çalışma kitaplarını nasıl verimli bir şekilde yönetebilirim?**
-   - Yalnızca gerekli sayfaları yükleyin ve verileri parçalar halinde işleyerek bellek kullanımını optimize edin.
+
+**Bir çalışma kitabını yüklerken oluşan hataları nasıl çözerim?**  
+Dosya yolunun doğru olduğundan emin olun ve istisnaları zarif bir şekilde yönetmek için try-catch bloklarını kullanın.
+
+**Aspose.Cells bulut tabanlı Excel dosyalarıyla çalışabilir mi?**  
+Evet, AWS S3 veya Azure Blob Storage gibi bulut depolama çözümleriyle entegre ederek.
+
+**Bir çalışma sayfasından tüm yorumları kaldırmam gerekirse ne olur?**  
+Üzerinde yineleme yapın `CommentCollection` ve kullan `removeAt(index)` her yorum için.
+
+**Program aracılığıyla yeni konu başlıkları eklemek mümkün müdür?**  
+Evet, şu gibi yöntemleri kullanarak `addThreadedComment(String cellName, String text)` üzerinde `CommentCollection`.
+
+**Büyük çalışma kitaplarını nasıl verimli bir şekilde yönetebilirim?**  
+Yalnızca gerekli sayfaları yükleyin ve verileri parçalar halinde işleyerek bellek kullanımını optimize edin.

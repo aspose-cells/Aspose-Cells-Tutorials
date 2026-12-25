@@ -170,16 +170,21 @@ Artık bir pivot tabloda belirli satırları nasıl yükleyeceğinizi, yenileyec
 Denemeye hazır mısınız? Bu çözümleri uygulayın ve Excel veri yönetiminizin kontrolünü elinize alın!
 
 ## SSS Bölümü
-1. **Aspose.Cells Java ne için kullanılır?**
-   - Excel dosyalarını programlı olarak yönetmek için bir kütüphanedir ve veri görevlerinin otomatikleştirilmesi için idealdir.
-2. **Aspose.Cells ile büyük veri kümelerini nasıl işlerim?**
-   - Kullanılmayan verileri temizleyerek ve JVM bellek ayarlarını yapılandırarak optimize edin.
-3. **Aspose.Cells'i Java dışındaki ortamlarda kullanabilir miyim?**
-   - .NET ve diğer platformlar için mevcuttur; ancak bu eğitim Java'ya odaklanmaktadır.
-4. **Pivot tablom düzgün şekilde yenilenmiyorsa ne yapmalıyım?**
-   - Kaynak verilerinizin güncel olduğundan emin olun ve pivot tablo bağlantı ayarlarını kontrol edin.
-5. **Pivot tablo sıralamasını nasıl daha fazla özelleştirebilirim?**
-   - Keşfetmek `PivotField` İhtiyaçlarınıza göre belirli alanları ve sıralama düzenlerini ayarlama yöntemleri.
+
+**Aspose.Cells Java ne için kullanılır?**  
+Excel dosyalarını programlı olarak yönetmek için bir kütüphanedir ve veri görevlerinin otomatikleştirilmesi için idealdir.
+
+**Aspose.Cells ile büyük veri kümelerini nasıl işlerim?**  
+Kullanılmayan verileri temizleyerek ve JVM bellek ayarlarını yapılandırarak optimize edin.
+
+**Aspose.Cells'i Java dışındaki ortamlarda kullanabilir miyim?**  
+.NET ve diğer platformlar için mevcuttur; ancak bu eğitim Java'ya odaklanmaktadır.
+
+**Pivot tablom düzgün şekilde yenilenmiyorsa ne yapmalıyım?**  
+Kaynak verilerinizin güncel olduğundan emin olun ve pivot tablo bağlantı ayarlarını kontrol edin.
+
+**Pivot tablo sıralamasını nasıl daha fazla özelleştirebilirim?**  
+Keşfetmek `PivotField` İhtiyaçlarınıza göre belirli alanları ve sıralama düzenlerini ayarlama yöntemleri.
 
 ## Kaynaklar
 - **Belgeler:** Ayrıntılı kılavuzlara şu adresten erişin: [Aspose'un referansı](https://reference.aspose.com/cells/java/).

@@ -160,20 +160,20 @@ public class ExcelLoader {
 
 ## 常见问题解答部分
 
-1. **Aspose.Cells for Java 用于什么？**
-   - 它是一个强大的库，用于以编程方式管理和操作 Excel 文件，提供读取、写入和转换 Excel 数据等功能。
+**Aspose.Cells for Java 用于什么？**  
+它是一个强大的库，用于以编程方式管理和操作 Excel 文件，提供读取、写入和转换 Excel 数据等功能。
 
-2. **如何在我的 Java 项目中安装 Aspose.Cells？**
-   - 使用 Maven 或 Gradle 来包含如上所示的依赖项，确保指定了正确的版本。
+**如何在我的 Java 项目中安装 Aspose.Cells？**  
+使用 Maven 或 Gradle 来包含如上所示的依赖项，确保指定了正确的版本。
 
-3. **我可以仅加载工作表中的特定范围吗？**
-   - 虽然本教程重点介绍如何加载整个工作表，但 Aspose.Cells 还支持根据需要加载特定的单元格范围。
+**我可以仅加载工作表中的特定范围吗？**  
+虽然本教程重点介绍如何加载整个工作表，但 Aspose.Cells 还支持根据需要加载特定的单元格范围。
 
-4. **如果我的应用程序由于内存问题崩溃，我该怎么办？**
-   - 考虑使用自定义过滤器来减少一次加载的数据量并相应地调整 JVM 内存设置。
+**如果我的应用程序由于内存问题崩溃，我该怎么办？**  
+考虑使用自定义过滤器来减少一次加载的数据量并相应地调整 JVM 内存设置。
 
-5. **在哪里可以找到有关 Aspose.Cells for Java 的更多资源？**
-   - 访问 [Aspose 的文档](https://reference.aspose.com/cells/java/) 以获得全面的指南和示例。
+**在哪里可以找到有关 Aspose.Cells for Java 的更多资源？**  
+访问 [Aspose 的文档](https://reference.aspose.com/cells/java/) 以获得全面的指南和示例。
 
 ## 资源
 

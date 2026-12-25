@@ -171,20 +171,20 @@ Prêt à mettre vos nouvelles connaissances en pratique ? Essayez une solution 
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Cells pour .NET ?**
-   - Une bibliothèque qui permet aux développeurs de créer, manipuler et convertir des fichiers Excel en C# sans avoir besoin d'installer Microsoft Office.
+**Qu'est-ce qu'Aspose.Cells pour .NET ?**  
+Une bibliothèque qui permet aux développeurs de créer, manipuler et convertir des fichiers Excel en C# sans avoir besoin d'installer Microsoft Office.
 
-2. **Comment puis-je démarrer avec Aspose.Cells ?**
-   - Installez-le via le gestionnaire de packages NuGet ou l'interface de ligne de commande .NET, comme décrit précédemment. Commencez par créer un classeur simple pour vous familiariser avec ses fonctionnalités.
+**Comment puis-je démarrer avec Aspose.Cells ?**  
+Installez-le via le gestionnaire de packages NuGet ou l'interface de ligne de commande .NET, comme décrit précédemment. Commencez par créer un classeur simple pour vous familiariser avec ses fonctionnalités.
 
-3. **Puis-je utiliser Aspose.Cells pour de grands ensembles de données ?**
-   - Oui, il est optimisé pour les performances et peut gérer efficacement de grands ensembles de données lorsqu'il est utilisé correctement.
+**Puis-je utiliser Aspose.Cells pour de grands ensembles de données ?**  
+Oui, il est optimisé pour les performances et peut gérer efficacement de grands ensembles de données lorsqu'il est utilisé correctement.
 
-4. **Existe-t-il une assistance disponible si je rencontre des problèmes ?**
-   - Absolument ! Visitez le [Forum Aspose](https://forum.aspose.com/c/cells/9) pour le soutien communautaire et officiel.
+**Existe-t-il une assistance disponible si je rencontre des problèmes ?**  
+Absolument ! Visitez le [Forum Aspose](https://forum.aspose.com/c/cells/9) pour le soutien communautaire et officiel.
 
-5. **Comment fonctionnent les formules dans Aspose.Cells ?**
-   - Les formules peuvent être attribuées aux cellules par programmation, permettant des calculs dynamiques dans vos fichiers Excel.
+**Comment fonctionnent les formules dans Aspose.Cells ?**  
+Les formules peuvent être attribuées aux cellules par programmation, permettant des calculs dynamiques dans vos fichiers Excel.
 
 ## Ressources
 

@@ -159,16 +159,21 @@ Anda telah mempelajari cara memanfaatkan Aspose.Cells untuk .NET guna mengotomat
 Langkah selanjutnya dapat mencakup mengintegrasikan tugas-tugas otomatisasi ini ke dalam alur kerja yang lebih besar atau mengeksplorasi operasi Excel tingkat lanjut lainnya yang didukung oleh pustaka tersebut.
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells fő felhasználási módja .NET-ben?**
-   - Digunakan untuk mengotomatiskan dan memanipulasi berkas Excel secara terprogram, meningkatkan produktivitas dalam tugas pengelolaan data.
-2. **Bagaimana cara menyesuaikan nama subtotal dalam berbagai bahasa?**
-   - Terapkan kebiasaan `GlobalizationSettings` kelas dan metode override seperti `GetTotalName`.
-3. **Pertimbangan kinerja apa yang harus saya ingat?**
-   - Manajemen memori yang efisien dan operasi minimal adalah kunci saat menangani file Excel berukuran besar.
-4. **Bisakah Aspose.Cells menangani perhitungan rumit dalam buku kerja?**
-   - Ya, ia mendukung berbagai fungsi, termasuk perhitungan subtotal dan rumus khusus.
-5. **Hol találok további forrásokat az Aspose.Cells-szel kapcsolatos további információkért?**
-   - Látogassa meg a [Aspose.Cells .NET dokumentáció](https://reference.aspose.com/cells/net/) dan jelajahi yang tersedia [Unduhan](https://releases.aspose.com/cells/net/).
+
+**Mi az Aspose.Cells fő felhasználási módja .NET-ben?**  
+Digunakan untuk mengotomatiskan dan memanipulasi berkas Excel secara terprogram, meningkatkan produktivitas dalam tugas pengelolaan data.
+
+**Bagaimana cara menyesuaikan nama subtotal dalam berbagai bahasa?**  
+Terapkan kebiasaan `GlobalizationSettings` kelas dan metode override seperti `GetTotalName`.
+
+**Pertimbangan kinerja apa yang harus saya ingat?**  
+Manajemen memori yang efisien dan operasi minimal adalah kunci saat menangani file Excel berukuran besar.
+
+**Bisakah Aspose.Cells menangani perhitungan rumit dalam buku kerja?**  
+Ya, ia mendukung berbagai fungsi, termasuk perhitungan subtotal dan rumus khusus.
+
+**Hol találok további forrásokat az Aspose.Cells-szel kapcsolatos további információkért?**  
+Látogassa meg a [Aspose.Cells .NET dokumentáció](https://reference.aspose.com/cells/net/) dan jelajahi yang tersedia [Unduhan](https://releases.aspose.com/cells/net/).
 
 ## Erőforrás
 - Dokumentáció: [Aspose.Cells .NET dokumentáció](https://reference.aspose.com/cells/net/)

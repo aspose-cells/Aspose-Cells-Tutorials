@@ -146,16 +146,21 @@ W tym samouczku sprawdziliśmy, jak ustawić marginesy strony za pomocą Aspose.
 Dlaczego by nie spróbować? Zacznij wdrażać te rozwiązania w swoich aplikacjach już dziś!
 
 ## Sekcja FAQ
-1. **Czy mogę używać Aspose.Cells z .NET Core?**
-   - Tak, Aspose.Cells obsługuje zarówno aplikacje .NET Framework, jak i .NET Core.
-2. **Jak radzić sobie z wyjątkami podczas ustawiania marginesów strony?**
-   - Umieść swój kod w blokach try-catch, aby sprawnie zarządzać potencjalnymi błędami.
-3. **Czy można ustawić inne jednostki marginesów niż cale?**
-   - Tak, Aspose.Cells obsługuje różne jednostki miary. Więcej szczegółów można znaleźć w dokumentacji.
-4. **Co zrobić, jeśli układ dokumentu nieoczekiwanie zmieni się po ustawieniu marginesów?**
-   - Sprawdź, czy wszystkie ustawienia marginesów są prawidłowo zastosowane i czy nie występują konflikty stylów lub formatów.
-5. **Jak mogę zautomatyzować generowanie raportów w programie Excel za pomocą Aspose.Cells?**
-   - Użyj interfejsu API Aspose.Cells, aby programowo tworzyć, modyfikować i zapisywać pliki Excela na podstawie wymagań dotyczących danych.
+
+**Czy mogę używać Aspose.Cells z .NET Core?**  
+Tak, Aspose.Cells obsługuje zarówno aplikacje .NET Framework, jak i .NET Core.
+
+**Jak radzić sobie z wyjątkami podczas ustawiania marginesów strony?**  
+Umieść swój kod w blokach try-catch, aby sprawnie zarządzać potencjalnymi błędami.
+
+**Czy można ustawić inne jednostki marginesów niż cale?**  
+Tak, Aspose.Cells obsługuje różne jednostki miary. Więcej szczegółów można znaleźć w dokumentacji.
+
+**Co zrobić, jeśli układ dokumentu nieoczekiwanie zmieni się po ustawieniu marginesów?**  
+Sprawdź, czy wszystkie ustawienia marginesów są prawidłowo zastosowane i czy nie występują konflikty stylów lub formatów.
+
+**Jak mogę zautomatyzować generowanie raportów w programie Excel za pomocą Aspose.Cells?**  
+Użyj interfejsu API Aspose.Cells, aby programowo tworzyć, modyfikować i zapisywać pliki Excela na podstawie wymagań dotyczących danych.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/)

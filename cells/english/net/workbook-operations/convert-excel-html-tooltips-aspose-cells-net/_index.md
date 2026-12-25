@@ -125,20 +125,20 @@ Try implementing this solution in your projects to see how it transforms your Ex
 
 ## FAQ Section
 
-1. **What is the primary use of tooltips in HTML conversion?**
-   - Tooltips provide additional context and information, enhancing user interaction without cluttering the visual space.
+**What is the primary use of tooltips in HTML conversion?**  
+Tooltips provide additional context and information, enhancing user interaction without cluttering the visual space.
 
-2. **How do I troubleshoot issues with Aspose.Cells installation?**
-   - Ensure you have the correct .NET version installed and that your project references are up-to-date.
+**How do I troubleshoot issues with Aspose.Cells installation?**  
+Ensure you have the correct .NET version installed and that your project references are up-to-date.
 
-3. **Can I convert large Excel files to HTML efficiently?**
-   - Yes, by optimizing resource usage and managing memory effectively as discussed in performance considerations.
+**Can I convert large Excel files to HTML efficiently?**  
+Yes, by optimizing resource usage and managing memory effectively as discussed in performance considerations.
 
-4. **Is there a limit on file size for conversion?**
-   - Aspose.Cells supports large files, but performance may vary based on system resources.
+**Is there a limit on file size for conversion?**  
+Aspose.Cells supports large files, but performance may vary based on system resources.
 
-5. **How do I apply for a temporary license?**
-   - Visit the [Aspose website](https://purchase.aspose.com/temporary-license/) to request a temporary license.
+**How do I apply for a temporary license?**  
+Visit the [Aspose website](https://purchase.aspose.com/temporary-license/) to request a temporary license.
 
 ## Resources
 - **Documentation**: Explore detailed guides and API references at [Aspose Documentation](https://reference.aspose.com/cells/net/).

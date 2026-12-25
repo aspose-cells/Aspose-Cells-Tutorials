@@ -177,16 +177,20 @@ Sonraki adımlar olarak, Aspose.Cells tarafından sunulan veri içe/dışa aktar
 
 ## SSS Bölümü
 
-1. **Aspose.Cells ile büyük Excel dosyalarını nasıl işlerim?**
-   - Daha iyi performans için akış API'lerini kullanmayı ve toplu işlemeyi göz önünde bulundurun.
-2. **Sadece belirli çalışma sayfalarını mı değiştirebilirim?**
-   - Evet, çalışma kitabının içindeki dizinlerine veya adlarına göre bireysel çalışma sayfalarına erişin `Worksheets` koleksiyon.
-3. **Geliştirme sırasında lisanslama sorunlarıyla karşılaşırsam ne olur?**
-   - Geçici lisansınızın doğru şekilde ayarlandığından ve projenizin test aşaması boyunca geçerli olduğundan emin olun.
-4. **Aspose.Cells karmaşık Excel formüllerini işleyebilir mi?**
-   - Kesinlikle, özel işlevler de dahil olmak üzere çok çeşitli formül türlerini destekler.
-5. **Sayfa düzeni değişiklikleriyle ilgili hataları nasıl giderebilirim?**
-   - Şunu doğrulayın: `PageSetup` nesnenin özellikleri değiştirilmeye çalışılmadan önce boş olmaması gerekir.
+**Aspose.Cells ile büyük Excel dosyalarını nasıl işlerim?**  
+Daha iyi performans için akış API'lerini kullanmayı ve toplu işlemeyi göz önünde bulundurun.
+
+**Sadece belirli çalışma sayfalarını mı değiştirebilirim?**  
+Evet, çalışma kitabının içindeki dizinlerine veya adlarına göre bireysel çalışma sayfalarına erişin `Worksheets` koleksiyon.
+
+**Geliştirme sırasında lisanslama sorunlarıyla karşılaşırsam ne olur?**  
+Geçici lisansınızın doğru şekilde ayarlandığından ve projenizin test aşaması boyunca geçerli olduğundan emin olun.
+
+**Aspose.Cells karmaşık Excel formüllerini işleyebilir mi?**  
+Kesinlikle, özel işlevler de dahil olmak üzere çok çeşitli formül türlerini destekler.
+
+**Sayfa düzeni değişiklikleriyle ilgili hataları nasıl giderebilirim?**  
+Şunu doğrulayın: `PageSetup` nesnenin özellikleri değiştirilmeye çalışılmadan önce boş olmaması gerekir.
 
 ## Kaynaklar
 

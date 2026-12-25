@@ -145,20 +145,21 @@ Bu eğitimde, Excel çalışma kitaplarını etkili bir şekilde yönetmek için
 Excel yönetim becerilerinizi bir üst seviyeye taşımaya hazır mısınız? Bu çözümleri bugün projelerinizde uygulamaya çalışın!
 
 ## SSS Bölümü (H2)
-1. **Aspose.Cells for .NET ne için kullanılır?**
-   - Excel dosyalarını programlı olarak yönetmek ve düzenlemek için bir kütüphanedir.
 
-2. **Tüm çalışma sayfası yerine yalnızca belirli hücreler için formülleri görüntüleyebilir miyim?**
-   - Evet, ayarlayarak `ShowFormulas` çalışma sayfası nesnesi içindeki bireysel hücre aralıklarında.
+**Aspose.Cells for .NET ne için kullanılır?**  
+Excel dosyalarını programlı olarak yönetmek ve düzenlemek için bir kütüphanedir.
 
-3. **Aspose.Cells ile büyük Excel dosyalarını nasıl işlerim?**
-   - Verileri parçalar halinde işleyerek ve kaynakları hızlı bir şekilde serbest bırakarak bellek kullanımını optimize edin.
+**Tüm çalışma sayfası yerine yalnızca belirli hücreler için formülleri görüntüleyebilir miyim?**  
+Evet, ayarlayarak `ShowFormulas` çalışma sayfası nesnesi içindeki bireysel hücre aralıklarında.
 
-4. **Formüllerin görünürlüğünü değerlere geri döndürmenin bir yolu var mı?**
-   - Basitçe ayarlayın `worksheet.ShowFormulas = false;` onları tekrar saklamak için.
+**Aspose.Cells ile büyük Excel dosyalarını nasıl işlerim?**  
+Verileri parçalar halinde işleyerek ve kaynakları hızlı bir şekilde serbest bırakarak bellek kullanımını optimize edin.
 
-5. **Çalışma kitaplarını yüklerken karşılaşılan yaygın sorunlar nelerdir?**
-   - Dosya yollarının doğru olduğundan emin olun ve şu gibi istisnaları işleyin: `FileNotFoundException`.
+**Formüllerin görünürlüğünü değerlere geri döndürmenin bir yolu var mı?**  
+Basitçe ayarlayın `worksheet.ShowFormulas = false;` onları tekrar saklamak için.
+
+**Çalışma kitaplarını yüklerken karşılaşılan yaygın sorunlar nelerdir?**  
+Dosya yollarının doğru olduğundan emin olun ve şu gibi istisnaları işleyin: `FileNotFoundException`.
 
 ## Kaynaklar
 - [Aspose.Cells .NET Belgeleri](https://reference.aspose.com/cells/net/)

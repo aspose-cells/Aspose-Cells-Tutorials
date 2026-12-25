@@ -170,20 +170,20 @@ Esplora le funzionalità aggiuntive offerte da Aspose.Cells, come la creazione d
 
 ## Sezione FAQ
 
-1. **Come posso gestire cartelle di lavoro di grandi dimensioni con Aspose.Cells?**
-   - Utilizza lo streaming e ottimizza l'uso della memoria elaborando un foglio di lavoro alla volta.
-   
-2. **Posso modificare i grafici nei file Excel senza aprirli?**
-   - Sì, Aspose.Cells consente di manipolare il contenuto di Excel a livello di programmazione.
+**Come posso gestire cartelle di lavoro di grandi dimensioni con Aspose.Cells?**  
+Utilizza lo streaming e ottimizza l'uso della memoria elaborando un foglio di lavoro alla volta.
 
-3. **Cosa succede se le etichette dei miei dati superano le dimensioni del grafico?**
-   - Modifica le opzioni di formattazione delle etichette o prendi in considerazione metodi di visualizzazione alternativi.
+**Posso modificare i grafici nei file Excel senza aprirli?**  
+Sì, Aspose.Cells consente di manipolare il contenuto di Excel a livello di programmazione.
 
-4. **Sono supportati altri formati di file oltre a XLS e XLSX?**
-   - Sì, Aspose.Cells supporta un'ampia gamma di formati di fogli di calcolo.
+**Cosa succede se le etichette dei miei dati superano le dimensioni del grafico?**  
+Modifica le opzioni di formattazione delle etichette o prendi in considerazione metodi di visualizzazione alternativi.
 
-5. **Come gestire le licenze negli ambienti di produzione?**
-   - Utilizza una licenza acquistata per garantire un accesso ininterrotto a tutte le funzionalità.
+**Sono supportati altri formati di file oltre a XLS e XLSX?**  
+Sì, Aspose.Cells supporta un'ampia gamma di formati di fogli di calcolo.
+
+**Come gestire le licenze negli ambienti di produzione?**  
+Utilizza una licenza acquistata per garantire un accesso ininterrotto a tutte le funzionalità.
 
 ## Risorse
 

@@ -215,20 +215,20 @@ Most már elsajátítottad a pivot táblák beállításának és kezelésének 
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells?**
-   - Egy olyan könyvtár, amely lehetővé teszi a fejlesztők számára Excel-fájlok létrehozását, módosítását és konvertálását Java nyelven.
-   
-2. **Hogyan kezdhetem el az Aspose.Cells használatát Java-ban?**
-   - Telepítsd a könyvtárat Maven vagy Gradle segítségével a fent látható módon, és szerezz be egy licencet az Aspose weboldaláról.
+**Mi az Aspose.Cells?**  
+Egy olyan könyvtár, amely lehetővé teszi a fejlesztők számára Excel-fájlok létrehozását, módosítását és konvertálását Java nyelven.
 
-3. **Használhatom az Aspose.Cells-t licenc nélkül?**
-   - Igen, de a dokumentumokban korlátozott lesz a funkcionalitás, és egy értékelési vízjel lesz látható.
-   
-4. **Hogyan frissíthetem a pivot tábla adatait?**
-   - Használat `pvtTable.refreshData()` majd `pvtTable.calculateData()` az adatok frissítéséhez.
+**Hogyan kezdhetem el az Aspose.Cells használatát Java-ban?**  
+Telepítsd a könyvtárat Maven vagy Gradle segítségével a fent látható módon, és szerezz be egy licencet az Aspose weboldaláról.
 
-5. **Milyen gyakori problémák vannak az Aspose.Cells-szel kapcsolatban?**
-   - Nagy fájlok esetén a teljesítmény romolhat; gondoskodjon a hatékony memóriakezelésről, és optimalizálja a munkafüzet szerkezetét.
+**Használhatom az Aspose.Cells-t licenc nélkül?**  
+Igen, de a dokumentumokban korlátozott lesz a funkcionalitás, és egy értékelési vízjel lesz látható.
+
+**Hogyan frissíthetem a pivot tábla adatait?**  
+Használat `pvtTable.refreshData()` majd `pvtTable.calculateData()` az adatok frissítéséhez.
+
+**Milyen gyakori problémák vannak az Aspose.Cells-szel kapcsolatban?**  
+Nagy fájlok esetén a teljesítmény romolhat; gondoskodjon a hatékony memóriakezelésről, és optimalizálja a munkafüzet szerkezetét.
 
 ## Erőforrás
 

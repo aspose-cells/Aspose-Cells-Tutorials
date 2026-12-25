@@ -120,16 +120,20 @@ namespace Aspose.Cells.Examples.CSharp.Introduction
 
 ## 常見問題部分
 
-1. **什麼是 Aspose.Cells for .NET？**
-   - 用於在 .NET 應用程式中處理 Excel 檔案的強大程式庫。
-2. **如何使用 NuGet 安裝 Aspose.Cells？**
-   - 使用 `dotnet add package Aspose.Cells` 或者 `Install-Package Aspose.Cells` 在程式包管理器控制台中。
-3. **為什麼要檢查庫的版本號？**
-   - 確保相容性並識別因不同軟體版本不匹配而產生的潛在問題。
-4. **我可以免費使用 Aspose.Cells 嗎？**
-   - 是的，在購買許可證之前可以免費試用以測試其功能。
-5. **在 .NET 專案中使用 Aspose.Cells 有哪些常見問題？**
-   - 常見問題包括缺少依賴項或不正確的版本引用，可以透過確保正確的套件安裝和管理來解決。
+**什麼是 Aspose.Cells for .NET？**  
+用於在 .NET 應用程式中處理 Excel 檔案的強大程式庫。
+
+**如何使用 NuGet 安裝 Aspose.Cells？**  
+使用 `dotnet add package Aspose.Cells` 或者 `Install-Package Aspose.Cells` 在程式包管理器控制台中。
+
+**為什麼要檢查庫的版本號？**  
+確保相容性並識別因不同軟體版本不匹配而產生的潛在問題。
+
+**我可以免費使用 Aspose.Cells 嗎？**  
+是的，在購買許可證之前可以免費試用以測試其功能。
+
+**在 .NET 專案中使用 Aspose.Cells 有哪些常見問題？**  
+常見問題包括缺少依賴項或不正確的版本引用，可以透過確保正確的套件安裝和管理來解決。
 
 ## 資源
 - [文件](https://reference.aspose.com/cells/net/)

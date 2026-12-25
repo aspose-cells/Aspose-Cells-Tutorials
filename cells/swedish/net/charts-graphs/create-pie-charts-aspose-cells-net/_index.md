@@ -149,20 +149,21 @@ Du har lärt dig hur man skapar cirkeldiagram med riktlinjer med Aspose.Cells f�
 Utforska ytterligare anpassningar av diagramutseenden eller experimentera med andra diagramtyper som finns tillgängliga i Aspose.Cells.
 
 ## FAQ-sektion
-1. **Vad är en ledlinje i ett cirkeldiagram?**
-   Hänvisningslinjer kopplar dataetiketter till sina respektive segment, vilket förbättrar läsbarheten.
 
-2. **Kan jag använda Aspose.Cells gratis?**
-   Ja, du kan börja med en gratis provperiod, men alla funktioner kräver en licens.
+**Vad är en ledlinje i ett cirkeldiagram?**  
+Hänvisningslinjer kopplar dataetiketter till sina respektive segment, vilket förbättrar läsbarheten.
 
-3. **Är det möjligt att exportera diagram som bilder?**
-   Absolut! Använd `ImageOrPrintOptions` för att spara ditt diagram i bildformat som PNG eller JPEG.
+**Kan jag använda Aspose.Cells gratis?**  
+Ja, du kan börja med en gratis provperiod, men alla funktioner kräver en licens.
 
-4. **Hur justerar jag dataetiketternas positioner manuellt?**
-   Ändra X- och Y-koordinaterna för dataetiketter inom seriepunktsslingan.
+**Är det möjligt att exportera diagram som bilder?**  
+Absolut! Använd `ImageOrPrintOptions` för att spara ditt diagram i bildformat som PNG eller JPEG.
 
-5. **Kan Aspose.Cells integreras med andra system?**
-   Ja, det kan användas tillsammans med databaser, webbtjänster och mer för automatiserade rapporteringslösningar.
+**Hur justerar jag dataetiketternas positioner manuellt?**  
+Ändra X- och Y-koordinaterna för dataetiketter inom seriepunktsslingan.
+
+**Kan Aspose.Cells integreras med andra system?**  
+Ja, det kan användas tillsammans med databaser, webbtjänster och mer för automatiserade rapporteringslösningar.
 
 ## Resurser
 - [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/)

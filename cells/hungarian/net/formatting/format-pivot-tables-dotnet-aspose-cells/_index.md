@@ -130,20 +130,21 @@ Most már megtanultad, hogyan formázhatod a pivot táblákat az Aspose.Cells fo
 Készen állsz a gyakorlatba ültetni? Próbáld ki, és nézd meg, hogyan alakíthatja át Excel-alapú alkalmazásaidat!
 
 ## GYIK szekció (H2)
-1. **Mi az Aspose.Cells .NET-hez?**
-   - Egy olyan függvénytár, amely lehetővé teszi az Excel-fájlok kezelését .NET-alkalmazásokban, olyan funkciókat kínálva, mint a kimutatástábla formázása.
 
-2. **Hogyan kezdhetem el az Aspose.Cells ingyenes próbaverzióját?**
-   - Látogassa meg a [ingyenes próbaoldal](https://releases.aspose.com/cells/net/) az Aspose.Cells letöltéséhez és a kísérletezés megkezdéséhez.
+**Mi az Aspose.Cells .NET-hez?**  
+Egy olyan függvénytár, amely lehetővé teszi az Excel-fájlok kezelését .NET-alkalmazásokban, olyan funkciókat kínálva, mint a kimutatástábla formázása.
 
-3. **Formázhatok más elemeket az Excelben az Aspose.Cells használatával?**
-   - Igen, formázhatja a munkalapokat, cellákat, diagramokat és egyebeket, így széleskörű kontrollt biztosít az Excel-fájljai felett.
+**Hogyan kezdhetem el az Aspose.Cells ingyenes próbaverzióját?**  
+Látogassa meg a [ingyenes próbaoldal](https://releases.aspose.com/cells/net/) az Aspose.Cells letöltéséhez és a kísérletezés megkezdéséhez.
 
-4. **Milyen gyakori buktatók vannak a pivot táblák formázásakor?**
-   - Győződjön meg arról, hogy a stílusok nem ütköznek a meglévő formátumokkal; mindig mentse a módosításokat a formázás megőrzése érdekében.
+**Formázhatok más elemeket az Excelben az Aspose.Cells használatával?**  
+Igen, formázhatja a munkalapokat, cellákat, diagramokat és egyebeket, így széleskörű kontrollt biztosít az Excel-fájljai felett.
 
-5. **Az Aspose.Cells kompatibilis a .NET összes verziójával?**
-   - Az Aspose.Cells támogatja mind a .NET Framework, mind a .NET Core rendszereket, így biztosítva a kompatibilitást a különböző környezetekben.
+**Milyen gyakori buktatók vannak a pivot táblák formázásakor?**  
+Győződjön meg arról, hogy a stílusok nem ütköznek a meglévő formátumokkal; mindig mentse a módosításokat a formázás megőrzése érdekében.
+
+**Az Aspose.Cells kompatibilis a .NET összes verziójával?**  
+Az Aspose.Cells támogatja mind a .NET Framework, mind a .NET Core rendszereket, így biztosítva a kompatibilitást a különböző környezetekben.
 
 ## Erőforrás
 - [Aspose.Cells .NET dokumentációhoz](https://reference.aspose.com/cells/net/)

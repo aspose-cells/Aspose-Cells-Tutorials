@@ -146,16 +146,20 @@ Envisagez d’explorer d’autres fonctionnalités d’Aspose.Cells, telles que 
 
 ## Section FAQ
 
-1. **Comment configurer les options regex pour la sensibilité à la casse ?**
-   - Utiliser `replace.setCaseSensitive(true);` pour permettre les remplacements sensibles à la casse.
-2. **Puis-je remplacer du texte sur plusieurs feuilles d’un classeur ?**
-   - Oui, l’extrait de code fourni remplace le texte dans toutes les cellules accessibles de l’ensemble du classeur.
-3. **Que faire si mon modèle regex ne fonctionne pas comme prévu ?**
-   - Vérifiez la syntaxe de votre modèle et assurez-vous qu'elle est correctement échappée pour le moteur regex de Java.
-4. **Où puis-je trouver des ressources supplémentaires sur Aspose.Cells ?**
-   - Visite [Documentation Aspose](https://reference.aspose.com/cells/java/) pour des guides et des exemples complets.
-5. **Existe-t-il un moyen de tester mon implémentation sans acheter de licence ?**
-   - Oui, commencez par l'essai gratuit disponible sur [Obtenez un essai gratuit](https://releases.aspose.com/cells/java/).
+**Comment configurer les options regex pour la sensibilité à la casse ?**  
+Utiliser `replace.setCaseSensitive(true);` pour permettre les remplacements sensibles à la casse.
+
+**Puis-je remplacer du texte sur plusieurs feuilles d’un classeur ?**  
+Oui, l’extrait de code fourni remplace le texte dans toutes les cellules accessibles de l’ensemble du classeur.
+
+**Que faire si mon modèle regex ne fonctionne pas comme prévu ?**  
+Vérifiez la syntaxe de votre modèle et assurez-vous qu'elle est correctement échappée pour le moteur regex de Java.
+
+**Où puis-je trouver des ressources supplémentaires sur Aspose.Cells ?**  
+Visite [Documentation Aspose](https://reference.aspose.com/cells/java/) pour des guides et des exemples complets.
+
+**Existe-t-il un moyen de tester mon implémentation sans acheter de licence ?**  
+Oui, commencez par l'essai gratuit disponible sur [Obtenez un essai gratuit](https://releases.aspose.com/cells/java/).
 
 ## Ressources
 - Documentation: [Documentation Java d'Aspose.Cells](https://reference.aspose.com/cells/java/)

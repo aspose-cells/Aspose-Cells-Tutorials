@@ -159,16 +159,20 @@ Bir sonraki adımı atmaya hazır mısınız? [Aspose.Cells'i uygulamayı deneyi
 
 ## SSS Bölümü
 
-1. **Aspose.Cells for .NET'i Excel'in eski sürümleriyle kullanabilir miyim?**
-   - Evet, eski formatlar da dahil olmak üzere geniş bir Excel formatı yelpazesini destekler.
-2. **Çalışma kitabı oluşturma sırasında oluşan hataları nasıl çözerim?**
-   - İstisnaları zarif bir şekilde yönetmek için try-catch bloklarını uygulayın.
-3. **Koşullu biçimlendirme desteği var mı?**
-   - Aspose.Cells, koşullu biçimlendirme de dahil olmak üzere gelişmiş stil için kapsamlı özellikler sunar.
-4. **Mevcut Excel dosyalarında değişiklik yapabilir miyim?**
-   - Kesinlikle! Kütüphanenin desteklediği herhangi bir Excel dosyasını yükleyip düzenleyebilirsiniz.
-5. **Aspose.Cells hakkında daha fazla dokümanı nerede bulabilirim?**
-   - Ziyaret etmek [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/) Ayrıntılı rehberlik için.
+**Aspose.Cells for .NET'i Excel'in eski sürümleriyle kullanabilir miyim?**  
+Evet, eski formatlar da dahil olmak üzere geniş bir Excel formatı yelpazesini destekler.
+
+**Çalışma kitabı oluşturma sırasında oluşan hataları nasıl çözerim?**  
+İstisnaları zarif bir şekilde yönetmek için try-catch bloklarını uygulayın.
+
+**Koşullu biçimlendirme desteği var mı?**  
+Aspose.Cells, koşullu biçimlendirme de dahil olmak üzere gelişmiş stil için kapsamlı özellikler sunar.
+
+**Mevcut Excel dosyalarında değişiklik yapabilir miyim?**  
+Kesinlikle! Kütüphanenin desteklediği herhangi bir Excel dosyasını yükleyip düzenleyebilirsiniz.
+
+**Aspose.Cells hakkında daha fazla dokümanı nerede bulabilirim?**  
+Ziyaret etmek [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/) Ayrıntılı rehberlik için.
 
 ## Kaynaklar
 - **Belgeleme**: https://reference.aspose.com/cells/net/

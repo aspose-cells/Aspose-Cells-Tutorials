@@ -122,16 +122,21 @@ In diesem Tutorial haben wir untersucht, wie Sie mit Aspose.Cells für .NET ODat
 Bereit, tiefer einzutauchen? Versuchen Sie, diese Lösungen zu implementieren und entdecken Sie das volle Potenzial von Aspose.Cells!
 
 ## FAQ-Bereich
-1. **Was ist Aspose.Cells für .NET?**
-   - Eine Bibliothek, die Entwicklern die programmgesteuerte Verwaltung von Excel-Dateien ermöglicht und Funktionen wie das Lesen, Schreiben und Ändern von Tabellen bietet.
-2. **Kann ich Aspose.Cells kostenlos nutzen?**
-   - Sie können es mit einer temporären Lizenz oder einer eingeschränkten Testversion ausprobieren.
-3. **Welche .NET-Versionen werden unterstützt?**
-   - Aspose.Cells unterstützt sowohl .NET Framework 4.6.1+ als auch .NET Core.
-4. **Wie verarbeite ich große Datensätze in Excel mit Aspose.Cells?**
-   - Verwenden Sie effiziente Speicherverwaltungspraktiken, z. B. das Entsorgen von Objekten nach der Verwendung.
-5. **Ist Aspose.Cells für Unternehmensanwendungen geeignet?**
-   - Ja, es ist für die Bewältigung komplexer Datenverarbeitungsaufgaben konzipiert und daher ideal für Unternehmensumgebungen.
+
+**Was ist Aspose.Cells für .NET?**  
+Eine Bibliothek, die Entwicklern die programmgesteuerte Verwaltung von Excel-Dateien ermöglicht und Funktionen wie das Lesen, Schreiben und Ändern von Tabellen bietet.
+
+**Kann ich Aspose.Cells kostenlos nutzen?**  
+Sie können es mit einer temporären Lizenz oder einer eingeschränkten Testversion ausprobieren.
+
+**Welche .NET-Versionen werden unterstützt?**  
+Aspose.Cells unterstützt sowohl .NET Framework 4.6.1+ als auch .NET Core.
+
+**Wie verarbeite ich große Datensätze in Excel mit Aspose.Cells?**  
+Verwenden Sie effiziente Speicherverwaltungspraktiken, z. B. das Entsorgen von Objekten nach der Verwendung.
+
+**Ist Aspose.Cells für Unternehmensanwendungen geeignet?**  
+Ja, es ist für die Bewältigung komplexer Datenverarbeitungsaufgaben konzipiert und daher ideal für Unternehmensumgebungen.
 
 ## Ressourcen
 - [Aspose-Dokumentation](https://reference.aspose.com/cells/net/)

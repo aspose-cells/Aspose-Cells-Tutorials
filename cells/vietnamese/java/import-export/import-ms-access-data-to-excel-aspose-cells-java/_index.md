@@ -166,16 +166,21 @@ Trong hướng dẫn này, bạn đã học cách kết nối cơ sở dữ li�
 Sẵn sàng nâng cao khả năng xử lý dữ liệu của bạn? Thực hiện các bước nêu trên ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để xử lý các tập dữ liệu lớn khi nhập từ Access vào Excel bằng Java?**
-   - Tối ưu hóa các truy vấn SQL và xem xét xử lý theo từng đợt để có hiệu suất tốt hơn.
-2. **Aspose.Cells có thể hoạt động với các loại cơ sở dữ liệu khác ngoài MS Access không?**
-   - Có, nó hỗ trợ nhiều cơ sở dữ liệu khác nhau thông qua kết nối JDBC.
-3. **Có cần giấy phép thương mại để sử dụng Aspose.Cells cho mục đích sản xuất không?**
-   - Giấy phép thương mại được khuyến nghị cho môi trường sản xuất để loại bỏ những hạn chế.
-4. **Lợi ích của việc sử dụng Aspose.Cells so với các thư viện Excel gốc trong Java là gì?**
-   - Aspose.Cells cung cấp các tính năng tiên tiến, hiệu suất tốt hơn và khả năng tương thích đa nền tảng.
-5. **Làm thế nào để tôi có thể khắc phục sự cố kết nối với UCanAccess?**
-   - Đảm bảo trình điều khiển JDBC được cấu hình đúng và đường dẫn cơ sở dữ liệu chính xác.
+
+**Làm thế nào để xử lý các tập dữ liệu lớn khi nhập từ Access vào Excel bằng Java?**  
+Tối ưu hóa các truy vấn SQL và xem xét xử lý theo từng đợt để có hiệu suất tốt hơn.
+
+**Aspose.Cells có thể hoạt động với các loại cơ sở dữ liệu khác ngoài MS Access không?**  
+Có, nó hỗ trợ nhiều cơ sở dữ liệu khác nhau thông qua kết nối JDBC.
+
+**Có cần giấy phép thương mại để sử dụng Aspose.Cells cho mục đích sản xuất không?**  
+Giấy phép thương mại được khuyến nghị cho môi trường sản xuất để loại bỏ những hạn chế.
+
+**Lợi ích của việc sử dụng Aspose.Cells so với các thư viện Excel gốc trong Java là gì?**  
+Aspose.Cells cung cấp các tính năng tiên tiến, hiệu suất tốt hơn và khả năng tương thích đa nền tảng.
+
+**Làm thế nào để tôi có thể khắc phục sự cố kết nối với UCanAccess?**  
+Đảm bảo trình điều khiển JDBC được cấu hình đúng và đường dẫn cơ sở dữ liệu chính xác.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells cho Java](https://reference.aspose.com/cells/java/)

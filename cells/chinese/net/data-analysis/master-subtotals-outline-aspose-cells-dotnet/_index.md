@@ -140,20 +140,20 @@ workbook.Save(outputDir + "outputApplyingSubtotalChangeSummaryDirection.xlsx");
 
 ## 常见问题解答部分
 
-1. **如何安装 Aspose.Cells for .NET？** 
-   使用 .NET CLI 或包管理器，如设置部分所示。
+**如何安装 Aspose.Cells for .NET？**  
+使用 .NET CLI 或包管理器，如设置部分所示。
 
-2. **我可以一次将小计应用于多个列吗？**
-   是的，在 `Subtotal` 方法的数组参数。
+**我可以一次将小计应用于多个列吗？**  
+是的，在 `Subtotal` 方法的数组参数。
 
-3. **如果我的小计计算不正确怎么办？**
-   仔细检查单元格范围和合并函数设置的准确性。
+**如果我的小计计算不正确怎么办？**  
+仔细检查单元格范围和合并函数设置的准确性。
 
-4. **如何获得临时执照？**
-   访问 [Aspose 的临时许可证页面](https://purchase.aspose.com/temporary-license/) 请求一个。
+**如何获得临时执照？**  
+访问 [Aspose 的临时许可证页面](https://purchase.aspose.com/temporary-license/) 请求一个。
 
-5. **在哪里可以找到更多 Aspose.Cells 功能的示例？**
-   这 [官方文档和论坛](https://forum.aspose.com/c/cells/9) 是进一步探索的极佳资源。
+**在哪里可以找到更多 Aspose.Cells 功能的示例？**  
+这 [官方文档和论坛](https://forum.aspose.com/c/cells/9) 是进一步探索的极佳资源。
 
 ## 资源
 - **文档**： [Aspose.Cells for .NET文档](https://reference.aspose.com/cells/net/)

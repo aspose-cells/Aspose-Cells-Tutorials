@@ -134,20 +134,20 @@ Den här handledningen demonstrerade hur man skapar och sparar Excel-filer med A
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Cells för .NET?**
-   - Ett bibliotek för att skapa, modifiera och spara Excel-filer programmatiskt i en .NET-miljö.
+**Vad är Aspose.Cells för .NET?**  
+Ett bibliotek för att skapa, modifiera och spara Excel-filer programmatiskt i en .NET-miljö.
 
-2. **Kan jag använda Aspose.Cells för stora datamängder?**
-   - Ja, den är utformad för att hantera stora datamängder effektivt med optimerade minneshanteringsfunktioner.
+**Kan jag använda Aspose.Cells för stora datamängder?**  
+Ja, den är utformad för att hantera stora datamängder effektivt med optimerade minneshanteringsfunktioner.
 
-3. **Är Aspose.Cells gratis att använda?**
-   - En testversion finns tillgänglig för utvärdering. En licens krävs för åtkomst till alla funktioner.
+**Är Aspose.Cells gratis att använda?**  
+En testversion finns tillgänglig för utvärdering. En licens krävs för åtkomst till alla funktioner.
 
-4. **Hur installerar jag Aspose.Cells i mitt projekt?**
-   - Använd .NET CLI eller pakethanteraren enligt beskrivningen ovan.
+**Hur installerar jag Aspose.Cells i mitt projekt?**  
+Använd .NET CLI eller pakethanteraren enligt beskrivningen ovan.
 
-5. **Kan jag anpassa cellformat med Aspose.Cells?**
-   - Ja, det finns omfattande alternativ för att formatera celler, inklusive stilar, färger och teckensnitt.
+**Kan jag anpassa cellformat med Aspose.Cells?**  
+Ja, det finns omfattande alternativ för att formatera celler, inklusive stilar, färger och teckensnitt.
 
 ## Resurser
 - [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/)

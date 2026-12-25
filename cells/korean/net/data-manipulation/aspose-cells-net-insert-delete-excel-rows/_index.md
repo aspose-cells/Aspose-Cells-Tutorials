@@ -143,16 +143,21 @@ Aspose.Cells for .NET은 다양한 애플리케이션에 통합될 수 있습니
 더 자세히 알아보려면 Aspose.Cells가 제공하는 다른 기능을 살펴보거나 데이터베이스나 웹 애플리케이션과 같은 추가 시스템과 통합하는 것을 고려하세요.
 
 ## FAQ 섹션
-1. **최소 .NET 버전은 무엇입니까?**
-   - Aspose.Cells는 .NET Core를 포함하여 .NET Framework 4.0 이상 버전을 지원합니다.
-2. **대용량 Excel 파일을 효율적으로 처리하려면 어떻게 해야 하나요?**
-   - Aspose.Cells가 제공하는 스트리밍 방법을 활용하여 메모리 사용량을 효과적으로 관리합니다.
-3. **여러 개의 워크시트를 동시에 조작할 수 있나요?**
-   - 네, 반복합니다. `Worksheets` 필요에 따라 각 시트에 접근하여 수정할 수 있는 컬렉션입니다.
-4. **다양한 Excel 형식이 지원되나요?**
-   - Aspose.Cells는 XLSX, XLSM, CSV 등 다양한 형식을 지원합니다.
-5. **Aspose.Cells를 사용하는 더 고급 예제는 어디에서 찾을 수 있나요?**
-   - 방문하세요 [Aspose.Cells 문서](https://reference.aspose.com/cells/net/) 포괄적인 가이드와 예시를 확인하세요.
+
+**최소 .NET 버전은 무엇입니까?**  
+Aspose.Cells는 .NET Core를 포함하여 .NET Framework 4.0 이상 버전을 지원합니다.
+
+**대용량 Excel 파일을 효율적으로 처리하려면 어떻게 해야 하나요?**  
+Aspose.Cells가 제공하는 스트리밍 방법을 활용하여 메모리 사용량을 효과적으로 관리합니다.
+
+**여러 개의 워크시트를 동시에 조작할 수 있나요?**  
+네, 반복합니다. `Worksheets` 필요에 따라 각 시트에 접근하여 수정할 수 있는 컬렉션입니다.
+
+**다양한 Excel 형식이 지원되나요?**  
+Aspose.Cells는 XLSX, XLSM, CSV 등 다양한 형식을 지원합니다.
+
+**Aspose.Cells를 사용하는 더 고급 예제는 어디에서 찾을 수 있나요?**  
+방문하세요 [Aspose.Cells 문서](https://reference.aspose.com/cells/net/) 포괄적인 가이드와 예시를 확인하세요.
 
 ## 자원
 - **선적 서류 비치:** 자세한 가이드를 살펴보세요 [Aspose.Cells 문서](https://reference.aspose.com/cells/net/).

@@ -137,16 +137,21 @@ Seguindo este guia, você aprendeu a carregar arquivos HTML com eficiência e pr
 **Próximos passos**: Experimente com diferentes configurações de `HtmlLoadOptions` para adaptar o processo de análise de HTML às suas necessidades específicas. Explore a documentação do Aspose para funcionalidades avançadas.
 
 ## Seção de perguntas frequentes
-1. **Como lidar com arquivos HTML grandes com Aspose.Cells?**
-   - Divida documentos HTML grandes ou aumente o tamanho do heap Java para melhor desempenho.
-2. **Posso analisar tags HTML não padrão usando Aspose.Cells?**
-   - Personalize HtmlLoadOptions para acomodar requisitos de análise específicos.
-3. **É possível converter vários arquivos HTML de uma só vez?**
-   - Implemente o processamento em lote iterando sobre uma lista de arquivos e aplicando as mesmas operações de carregar e salvar.
-4. **Como gerencio licenças para Aspose.Cells no meu aplicativo?**
-   - Siga a documentação de licenciamento da Aspose para incorporar ou aplicar sua licença programaticamente em seu projeto Java.
-5. **Quais são alguns problemas comuns ao carregar HTML com Aspose.Cells?**
-   - Tags incompatíveis e atributos não suportados podem causar erros de análise; certifique-se de que seu HTML esteja bem formado antes da conversão.
+
+**Como lidar com arquivos HTML grandes com Aspose.Cells?**  
+Divida documentos HTML grandes ou aumente o tamanho do heap Java para melhor desempenho.
+
+**Posso analisar tags HTML não padrão usando Aspose.Cells?**  
+Personalize HtmlLoadOptions para acomodar requisitos de análise específicos.
+
+**É possível converter vários arquivos HTML de uma só vez?**  
+Implemente o processamento em lote iterando sobre uma lista de arquivos e aplicando as mesmas operações de carregar e salvar.
+
+**Como gerencio licenças para Aspose.Cells no meu aplicativo?**  
+Siga a documentação de licenciamento da Aspose para incorporar ou aplicar sua licença programaticamente em seu projeto Java.
+
+**Quais são alguns problemas comuns ao carregar HTML com Aspose.Cells?**  
+Tags incompatíveis e atributos não suportados podem causar erros de análise; certifique-se de que seu HTML esteja bem formado antes da conversão.
 
 ## Recursos
 - [Documentação do Aspose.Cells](https://reference.aspose.com/cells/java/)

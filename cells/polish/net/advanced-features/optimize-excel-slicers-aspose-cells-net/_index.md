@@ -159,20 +159,20 @@ W tym samouczku dowiedziałeś się, jak optymalizować slicery programu Excel z
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Cells dla .NET?**
-   - Potężna biblioteka do programowego zarządzania plikami Excel w środowiskach .NET.
+**Czym jest Aspose.Cells dla .NET?**  
+Potężna biblioteka do programowego zarządzania plikami Excel w środowiskach .NET.
 
-2. **Jak zainstalować Aspose.Cells w moim projekcie?**
-   - Aby dodać ją jako zależność, należy użyć interfejsu wiersza poleceń .NET CLI lub Menedżera pakietów.
+**Jak zainstalować Aspose.Cells w moim projekcie?**  
+Aby dodać ją jako zależność, należy użyć interfejsu wiersza poleceń .NET CLI lub Menedżera pakietów.
 
-3. **Czy mogę efektywnie manipulować dużymi skoroszytami za pomocą Aspose.Cells?**
-   - Tak, stosując się do najlepszych praktyk zarządzania pamięcią i wykorzystania zasobów.
+**Czy mogę efektywnie manipulować dużymi skoroszytami za pomocą Aspose.Cells?**  
+Tak, stosując się do najlepszych praktyk zarządzania pamięcią i wykorzystania zasobów.
 
-4. **Gdzie mogę znaleźć więcej przykładów użycia Aspose.Cells?**
-   - Sprawdź oficjalną dokumentację i przykłady kodu na ich stronie internetowej.
+**Gdzie mogę znaleźć więcej przykładów użycia Aspose.Cells?**  
+Sprawdź oficjalną dokumentację i przykłady kodu na ich stronie internetowej.
 
-5. **Co zrobić, jeśli napotkam problemy podczas konfigurowania fragmentatorów?**
-   - Zapoznaj się z odpowiedziami na często zadawane pytania lub poszukaj wsparcia na forach społecznościowych.
+**Co zrobić, jeśli napotkam problemy podczas konfigurowania fragmentatorów?**  
+Zapoznaj się z odpowiedziami na często zadawane pytania lub poszukaj wsparcia na forach społecznościowych.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/cells/net/)

@@ -221,11 +221,14 @@ Implementeer deze technieken in uw volgende project en zie hoe ze uw workflow ku
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Cells voor .NET?**
-   - Het is een bibliotheek waarmee ontwikkelaars Excel-documenten programmatisch kunnen bewerken, zonder dat Microsoft Office geïnstalleerd hoeft te worden.
-2. **Kan ik Aspose.Cells gebruiken voor commerciële projecten?**
-   - Ja, maar u moet een licentie aanschaffen of een tijdelijke licentie aanvragen via de Aspose-website.
-3. **Ondersteunt Aspose.Cells alle Excel-grafiektypen?**
-   - Ja, het ondersteunt een breed scala aan diagrammen, waaronder kolom-, lijn-, cirkeldiagrammen en meer.
-4. **Welke programmeertalen kunnen met Aspose.Cells worden gebruikt?**
-   - Het ondersteunt voornamelijk C# en VB.NET, maar biedt ook API's voor Java, Python en andere talen.
+**Wat is Aspose.Cells voor .NET?**  
+Het is een bibliotheek waarmee ontwikkelaars Excel-documenten programmatisch kunnen bewerken, zonder dat Microsoft Office geïnstalleerd hoeft te worden.
+
+**Kan ik Aspose.Cells gebruiken voor commerciële projecten?**  
+Ja, maar u moet een licentie aanschaffen of een tijdelijke licentie aanvragen via de Aspose-website.
+
+**Ondersteunt Aspose.Cells alle Excel-grafiektypen?**  
+Ja, het ondersteunt een breed scala aan diagrammen, waaronder kolom-, lijn-, cirkeldiagrammen en meer.
+
+**Welke programmeertalen kunnen met Aspose.Cells worden gebruikt?**  
+Het ondersteunt voornamelijk C# en VB.NET, maar biedt ook API's voor Java, Python en andere talen.

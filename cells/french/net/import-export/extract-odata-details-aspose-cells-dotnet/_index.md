@@ -122,16 +122,21 @@ Dans ce tutoriel, nous avons découvert comment utiliser Aspose.Cells pour .NET 
 Prêt à aller plus loin ? Essayez ces solutions et explorez tout le potentiel d'Aspose.Cells !
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Cells pour .NET ?**
-   - Une bibliothèque qui permet aux développeurs de gérer les fichiers Excel par programmation, offrant des fonctionnalités telles que la lecture, l'écriture et la modification de feuilles de calcul.
-2. **Puis-je utiliser Aspose.Cells gratuitement ?**
-   - Vous pouvez l'essayer avec une licence temporaire ou une version d'essai limitée.
-3. **Quelles versions de .NET sont prises en charge ?**
-   - Aspose.Cells prend en charge .NET Framework 4.6.1+ et .NET Core.
-4. **Comment gérer de grands ensembles de données dans Excel à l’aide d’Aspose.Cells ?**
-   - Utilisez des pratiques efficaces de gestion de la mémoire, comme l’élimination des objets après utilisation.
-5. **Aspose.Cells est-il adapté aux applications d’entreprise ?**
-   - Oui, il est conçu pour gérer des tâches de traitement de données complexes, ce qui le rend idéal pour les environnements d'entreprise.
+
+**Qu'est-ce qu'Aspose.Cells pour .NET ?**  
+Une bibliothèque qui permet aux développeurs de gérer les fichiers Excel par programmation, offrant des fonctionnalités telles que la lecture, l'écriture et la modification de feuilles de calcul.
+
+**Puis-je utiliser Aspose.Cells gratuitement ?**  
+Vous pouvez l'essayer avec une licence temporaire ou une version d'essai limitée.
+
+**Quelles versions de .NET sont prises en charge ?**  
+Aspose.Cells prend en charge .NET Framework 4.6.1+ et .NET Core.
+
+**Comment gérer de grands ensembles de données dans Excel à l’aide d’Aspose.Cells ?**  
+Utilisez des pratiques efficaces de gestion de la mémoire, comme l’élimination des objets après utilisation.
+
+**Aspose.Cells est-il adapté aux applications d’entreprise ?**  
+Oui, il est conçu pour gérer des tâches de traitement de données complexes, ce qui le rend idéal pour les environnements d'entreprise.
 
 ## Ressources
 - [Documentation Aspose](https://reference.aspose.com/cells/net/)

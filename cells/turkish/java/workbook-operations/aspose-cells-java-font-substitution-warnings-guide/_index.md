@@ -144,20 +144,20 @@ Sonraki adımlar arasında diğer uyarı tiplerini keşfetmek veya Aspose.Cells'
 
 ## SSS Bölümü
 
-1. **Yazı tipi değiştirme uyarısı nedir?**
-   - Dönüştürme sırasında belirtilen yazı tipi mevcut olmadığında ve bunun yerine bir yedek kullanıldığında sizi uyarır.
+**Yazı tipi değiştirme uyarısı nedir?**  
+Dönüştürme sırasında belirtilen yazı tipi mevcut olmadığında ve bunun yerine bir yedek kullanıldığında sizi uyarır.
 
-2. **Aspose.Cells için geçici lisans başvurusunu nasıl yapabilirim?**
-   - Geçici lisansınızı şu adresten alın: [Aspose Geçici Lisans](https://purchase.aspose.com/temporary-license/) ve bunu proje kurulumunuza dahil edin.
+**Aspose.Cells için geçici lisans başvurusunu nasıl yapabilirim?**  
+Geçici lisansınızı şu adresten alın: [Aspose Geçici Lisans](https://purchase.aspose.com/temporary-license/) ve bunu proje kurulumunuza dahil edin.
 
-3. **Bu özelliği PDF dışındaki diğer dosya formatlarıyla da kullanabilir miyim?**
-   - Evet, Aspose.Cells tarafından desteklenen farklı çıktı biçimleri için benzer geri aramalar kullanılabilir.
+**Bu özelliği PDF dışındaki diğer dosya formatlarıyla da kullanabilir miyim?**  
+Evet, Aspose.Cells tarafından desteklenen farklı çıktı biçimleri için benzer geri aramalar kullanılabilir.
 
-4. **Dönüştürme sırasında hiçbir uyarı görüntülenmezse ne yapmalıyım?**
-   - Şunların sağlanmasını temin edin: `WarningCallback` Kaydetme seçeneklerinizde doğru şekilde ayarlandığından emin olun ve yazı tipi değişikliklerinin gerçekten gerçekleştiğini doğrulayın.
+**Dönüştürme sırasında hiçbir uyarı görüntülenmezse ne yapmalıyım?**  
+Şunların sağlanmasını temin edin: `WarningCallback` Kaydetme seçeneklerinizde doğru şekilde ayarlandığından emin olun ve yazı tipi değişikliklerinin gerçekten gerçekleştiğini doğrulayın.
 
-5. **Java için Aspose.Cells kullanımına ilişkin daha fazla örneği nerede bulabilirim?**
-   - Çıkış yapmak [Aspose Belgeleri](https://reference.aspose.com/cells/java/) Kapsamlı kılavuzlar ve kod örnekleri için.
+**Java için Aspose.Cells kullanımına ilişkin daha fazla örneği nerede bulabilirim?**  
+Çıkış yapmak [Aspose Belgeleri](https://reference.aspose.com/cells/java/) Kapsamlı kılavuzlar ve kod örnekleri için.
 
 ## Kaynaklar
 

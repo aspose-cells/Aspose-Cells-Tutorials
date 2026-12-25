@@ -164,20 +164,20 @@ Aspose.Cells for .NET 可用於各種場景：
 
 ## 常見問題部分
 
-1. **如何安裝 Aspose.Cells for .NET？**
-   - 使用 .NET CLI 或套件管理器，如先決條件部分所示。
+**如何安裝 Aspose.Cells for .NET？**  
+使用 .NET CLI 或套件管理器，如先決條件部分所示。
 
-2. **我可以將多種樣式套用到一個儲存格區域嗎？**
-   - 是的，使用 `Range.ApplyStyle` 與 `StyleFlag` 物件來指定要套用的樣式屬性。
+**我可以將多種樣式套用到一個儲存格區域嗎？**  
+是的，使用 `Range.ApplyStyle` 與 `StyleFlag` 物件來指定要套用的樣式屬性。
 
-3. **什麼是條件格式？**
-   - 條件格式根據儲存格值或條件動態套用樣式。
+**什麼是條件格式？**  
+條件格式根據儲存格值或條件動態套用樣式。
 
-4. **如何有效處理大型資料集？**
-   - 將造型操作分組並精心管理資源以優化效能。
+**如何有效處理大型資料集？**  
+將造型操作分組並精心管理資源以優化效能。
 
-5. **在哪裡可以找到更多 Aspose.Cells 使用範例？**
-   - 訪問 [Aspose 文檔](https://reference.aspose.com/cells/net/) 以獲得全面的指南和程式碼範例。
+**在哪裡可以找到更多 Aspose.Cells 使用範例？**  
+訪問 [Aspose 文檔](https://reference.aspose.com/cells/net/) 以獲得全面的指南和程式碼範例。
 
 ## 資源
 

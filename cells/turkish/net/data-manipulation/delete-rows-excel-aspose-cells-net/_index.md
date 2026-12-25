@@ -111,16 +111,21 @@ Bu eğitimde, bir Excel dosyasından birden fazla satırı etkin bir şekilde si
 - Gelişmiş işlevsellik için Aspose.Cells'i diğer .NET uygulamalarıyla entegre etmeyi keşfedin.
 
 ## SSS Bölümü
-1. **Aspose.Cells'i sistemime nasıl kurarım?**
-   - NuGet Paket Yöneticisini şu komutla kullanın `dotnet add package Aspose.Cells`.
-2. **Lisans olmadan Aspose.Cells'i kullanabilir miyim?**
-   - Evet, ancak deneme modunda sınırlı özellikler mevcuttur.
-3. **Büyük Excel dosyalarını yönetmenin en iyi yolu nedir?**
-   - Nesneleri doğru şekilde bertaraf ederek toplu işlemleri kullanın ve bellek kullanımını optimize edin.
-4. **Belirli koşullara bağlı olarak satırları nasıl silebilirim?**
-   - Çağrıdan önce mantığı uygulayın `DeleteRows` Kriterlerinizi karşılayan satırları seçmek için.
-5. **Aspose.Cells .NET'in tüm sürümleriyle uyumlu mudur?**
-   - Evet, Core ve Framework dahil olmak üzere geniş bir .NET framework yelpazesini destekler.
+
+**Aspose.Cells'i sistemime nasıl kurarım?**  
+NuGet Paket Yöneticisini şu komutla kullanın `dotnet add package Aspose.Cells`.
+
+**Lisans olmadan Aspose.Cells'i kullanabilir miyim?**  
+Evet, ancak deneme modunda sınırlı özellikler mevcuttur.
+
+**Büyük Excel dosyalarını yönetmenin en iyi yolu nedir?**  
+Nesneleri doğru şekilde bertaraf ederek toplu işlemleri kullanın ve bellek kullanımını optimize edin.
+
+**Belirli koşullara bağlı olarak satırları nasıl silebilirim?**  
+Çağrıdan önce mantığı uygulayın `DeleteRows` Kriterlerinizi karşılayan satırları seçmek için.
+
+**Aspose.Cells .NET'in tüm sürümleriyle uyumlu mudur?**  
+Evet, Core ve Framework dahil olmak üzere geniş bir .NET framework yelpazesini destekler.
 
 ## Kaynaklar
 Daha fazla okuma ve keşif için:

@@ -145,20 +145,21 @@ Trong hướng dẫn này, bạn đã học cách khai thác sức mạnh của 
 Bạn đã sẵn sàng nâng cao kỹ năng quản lý Excel của mình chưa? Hãy thử triển khai các giải pháp này vào dự án của bạn ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp (H2)
-1. **Aspose.Cells for .NET được sử dụng để làm gì?**
-   - Đây là thư viện dùng để quản lý và thao tác các tệp Excel theo chương trình.
 
-2. **Tôi có thể hiển thị công thức chỉ cho các ô cụ thể thay vì toàn bộ bảng tính không?**
-   - Có, bằng cách thiết lập `ShowFormulas` trên các phạm vi ô riêng lẻ trong đối tượng trang tính.
+**Aspose.Cells for .NET được sử dụng để làm gì?**  
+Đây là thư viện dùng để quản lý và thao tác các tệp Excel theo chương trình.
 
-3. **Làm thế nào để xử lý các tệp Excel lớn bằng Aspose.Cells?**
-   - Tối ưu hóa việc sử dụng bộ nhớ bằng cách xử lý dữ liệu thành từng phần và giải phóng tài nguyên kịp thời.
+**Tôi có thể hiển thị công thức chỉ cho các ô cụ thể thay vì toàn bộ bảng tính không?**  
+Có, bằng cách thiết lập `ShowFormulas` trên các phạm vi ô riêng lẻ trong đối tượng trang tính.
 
-4. **Có cách nào để khôi phục khả năng hiển thị của công thức thành giá trị không?**
-   - Chỉ cần thiết lập `worksheet.ShowFormulas = false;` để ẩn chúng lần nữa.
+**Làm thế nào để xử lý các tệp Excel lớn bằng Aspose.Cells?**  
+Tối ưu hóa việc sử dụng bộ nhớ bằng cách xử lý dữ liệu thành từng phần và giải phóng tài nguyên kịp thời.
 
-5. **Một số vấn đề thường gặp khi tải bảng tính là gì?**
-   - Đảm bảo đường dẫn tệp là chính xác và xử lý các trường hợp ngoại lệ như `FileNotFoundException`.
+**Có cách nào để khôi phục khả năng hiển thị của công thức thành giá trị không?**  
+Chỉ cần thiết lập `worksheet.ShowFormulas = false;` để ẩn chúng lần nữa.
+
+**Một số vấn đề thường gặp khi tải bảng tính là gì?**  
+Đảm bảo đường dẫn tệp là chính xác và xử lý các trường hợp ngoại lệ như `FileNotFoundException`.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

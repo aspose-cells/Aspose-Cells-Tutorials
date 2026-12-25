@@ -135,20 +135,20 @@ Chúng tôi khuyến khích bạn thực hiện các chiến lược này và xe
 
 ## Phần Câu hỏi thường gặp
 
-1. **Là gì `OutOfMemoryException`?** 
-   Lỗi xảy ra khi chương trình hết bộ nhớ hệ thống khả dụng trong quá trình tải hoặc xử lý dữ liệu.
+**Là gì `OutOfMemoryException`?**  
+Lỗi xảy ra khi chương trình hết bộ nhớ hệ thống khả dụng trong quá trình tải hoặc xử lý dữ liệu.
 
-2. **Aspose.Cells giúp giải quyết vấn đề này như thế nào?**
-   Bằng cách cấu hình cài đặt bộ nhớ, nó sẽ tối ưu hóa cách sử dụng bộ nhớ trong quá trình xử lý tệp.
+**Aspose.Cells giúp giải quyết vấn đề này như thế nào?**  
+Bằng cách cấu hình cài đặt bộ nhớ, nó sẽ tối ưu hóa cách sử dụng bộ nhớ trong quá trình xử lý tệp.
 
-3. **Tôi có thể sử dụng Aspose.Cells miễn phí không?**
-   Có, có bản dùng thử miễn phí [đây](https://releases.aspose.com/cells/net/).
+**Tôi có thể sử dụng Aspose.Cells miễn phí không?**  
+Có, có bản dùng thử miễn phí [đây](https://releases.aspose.com/cells/net/).
 
-4. **Tôi phải làm gì nếu tôi vẫn gặp vấn đề về bộ nhớ sau khi cài đặt? `MemoryPreference`?**
-   Kiểm tra dung lượng RAM khả dụng của hệ thống và cân nhắc xử lý dữ liệu thành nhiều phần nhỏ hơn.
+**Tôi phải làm gì nếu tôi vẫn gặp vấn đề về bộ nhớ sau khi cài đặt? `MemoryPreference`?**  
+Kiểm tra dung lượng RAM khả dụng của hệ thống và cân nhắc xử lý dữ liệu thành nhiều phần nhỏ hơn.
 
-5. **Tôi có thể nhận hỗ trợ cho Aspose.Cells ở đâu?**
-   Tham gia [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9) để đặt câu hỏi và chia sẻ hiểu biết với người dùng khác.
+**Tôi có thể nhận hỗ trợ cho Aspose.Cells ở đâu?**  
+Tham gia [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9) để đặt câu hỏi và chia sẻ hiểu biết với người dùng khác.
 
 ## Tài nguyên
 - **Tài liệu**: Khám phá hướng dẫn tại [Tài liệu Aspose](https://reference.aspose.com/cells/net/)

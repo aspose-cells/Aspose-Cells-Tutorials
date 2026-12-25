@@ -130,20 +130,20 @@ Pour explorer davantage ce qu'offre Aspose.Cells, envisagez de plonger plus prof
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Cells pour .NET ?**
-   - C'est une bibliothèque qui fournit des outils pour créer et manipuler des fichiers Excel dans des environnements .NET.
+**Qu'est-ce qu'Aspose.Cells pour .NET ?**  
+C'est une bibliothèque qui fournit des outils pour créer et manipuler des fichiers Excel dans des environnements .NET.
 
-2. **Puis-je enregistrer plusieurs feuilles à la fois ?**
-   - Oui, l'intégralité du classeur, y compris toutes ses feuilles, peut être enregistrée comme indiqué ci-dessus.
+**Puis-je enregistrer plusieurs feuilles à la fois ?**  
+Oui, l'intégralité du classeur, y compris toutes ses feuilles, peut être enregistrée comme indiqué ci-dessus.
 
-3. **Comment gérer efficacement les fichiers Excel volumineux ?**
-   - Utilisez les flux pour optimiser l’efficacité de la mémoire et envisagez d’optimiser la taille des tampons.
+**Comment gérer efficacement les fichiers Excel volumineux ?**  
+Utilisez les flux pour optimiser l’efficacité de la mémoire et envisagez d’optimiser la taille des tampons.
 
-4. **Existe-t-il une limite à la taille du fichier lors de l'utilisation d'Aspose.Cells ?**
-   - Bien qu'il n'y ait pas de limites strictes, les performances peuvent varier en fonction des ressources système.
+**Existe-t-il une limite à la taille du fichier lors de l'utilisation d'Aspose.Cells ?**  
+Bien qu'il n'y ait pas de limites strictes, les performances peuvent varier en fonction des ressources système.
 
-5. **Quels formats peuvent être enregistrés avec SaveFormat.Xlsx ?**
-   - Le format XLSX prend en charge les fonctionnalités Excel modernes et est compatible avec Excel 2007+.
+**Quels formats peuvent être enregistrés avec SaveFormat.Xlsx ?**  
+Le format XLSX prend en charge les fonctionnalités Excel modernes et est compatible avec Excel 2007+.
 
 ## Ressources
 - [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/)

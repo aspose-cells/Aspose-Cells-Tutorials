@@ -211,20 +211,20 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách mở, truy c�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Cells dành cho .NET là gì?**
-   - Đây là một thư viện mạnh mẽ cho phép thao tác tệp Excel theo chương trình, cung cấp các tính năng như đọc, viết, chỉnh sửa và chuyển đổi giữa các định dạng khác nhau.
+**Aspose.Cells dành cho .NET là gì?**  
+Đây là một thư viện mạnh mẽ cho phép thao tác tệp Excel theo chương trình, cung cấp các tính năng như đọc, viết, chỉnh sửa và chuyển đổi giữa các định dạng khác nhau.
 
-2. **Làm thế nào để cài đặt Aspose.Cells vào dự án của tôi?**
-   - Sử dụng NuGet Package Manager hoặc .NET CLI để thêm như đã mô tả trước đó.
+**Làm thế nào để cài đặt Aspose.Cells vào dự án của tôi?**  
+Sử dụng NuGet Package Manager hoặc .NET CLI để thêm như đã mô tả trước đó.
 
-3. **Tôi có thể sử dụng Aspose.Cells cho mục đích thương mại không?**
-   - Có, nhưng bạn cần mua giấy phép để sử dụng thương mại. Bạn có thể mua bản dùng thử miễn phí hoặc giấy phép tạm thời để đánh giá các tính năng của nó.
+**Tôi có thể sử dụng Aspose.Cells cho mục đích thương mại không?**  
+Có, nhưng bạn cần mua giấy phép để sử dụng thương mại. Bạn có thể mua bản dùng thử miễn phí hoặc giấy phép tạm thời để đánh giá các tính năng của nó.
 
-4. **Aspose.Cells có tương thích với tất cả các phiên bản Excel không?**
-   - Aspose.Cells hỗ trợ nhiều định dạng Excel bao gồm XLSX, XLS và CSV cùng nhiều định dạng khác.
+**Aspose.Cells có tương thích với tất cả các phiên bản Excel không?**  
+Aspose.Cells hỗ trợ nhiều định dạng Excel bao gồm XLSX, XLS và CSV cùng nhiều định dạng khác.
 
-5. **Tôi phải làm gì nếu gặp phải vấn đề về hiệu suất?**
-   - Xem lại mã của bạn để sử dụng bộ nhớ hiệu quả, cân nhắc tối ưu hóa logic sắp xếp hoặc tham khảo [Tài liệu Aspose](https://reference.aspose.com/cells/net/) để có những biện pháp thực hành tốt nhất.
+**Tôi phải làm gì nếu gặp phải vấn đề về hiệu suất?**  
+Xem lại mã của bạn để sử dụng bộ nhớ hiệu quả, cân nhắc tối ưu hóa logic sắp xếp hoặc tham khảo [Tài liệu Aspose](https://reference.aspose.com/cells/net/) để có những biện pháp thực hành tốt nhất.
 
 ## Tài nguyên
 

@@ -164,20 +164,20 @@ Um die Möglichkeiten von Aspose.Cells weiter zu erkunden, können Sie mit ander
 
 ## FAQ-Bereich (H2)
 
-1. **Welche Dateiformate kann ich als OLE-Objekte extrahieren?**
-   - Zu den häufig unterstützten Formaten gehören DOC, XLSX, PPT und PDF. Nicht erkannte Formate werden standardmäßig als JPG gespeichert.
-   
-2. **Wie gehe ich mit großen Excel-Dateien mit vielen eingebetteten Objekten um?**
-   - Optimieren Sie die Leistung durch die Verarbeitung in überschaubaren Blöcken oder Stapeln.
+**Welche Dateiformate kann ich als OLE-Objekte extrahieren?**  
+Zu den häufig unterstützten Formaten gehören DOC, XLSX, PPT und PDF. Nicht erkannte Formate werden standardmäßig als JPG gespeichert.
 
-3. **Kann diese Methode Bilder aus Excel-Tabellen extrahieren?**
-   - Ja, Bilder können mithilfe der Funktionen von Aspose.Cells extrahiert und separat gespeichert werden.
+**Wie gehe ich mit großen Excel-Dateien mit vielen eingebetteten Objekten um?**  
+Optimieren Sie die Leistung durch die Verarbeitung in überschaubaren Blöcken oder Stapeln.
 
-4. **Gibt es eine Begrenzung für die Anzahl der OLE-Objekte, die gleichzeitig extrahiert werden können?**
-   - Es gibt keine konkrete Begrenzung, aber aufgrund eingeschränkter Ressourcen kann bei großen Zahlen eine Stapelverarbeitung erforderlich sein.
+**Kann diese Methode Bilder aus Excel-Tabellen extrahieren?**  
+Ja, Bilder können mithilfe der Funktionen von Aspose.Cells extrahiert und separat gespeichert werden.
 
-5. **Wie gehe ich mit Fehlern während der Extraktion um?**
-   - Implementieren Sie Try-Catch-Blöcke um Ihren Code, um Ausnahmen zu verwalten und eine reibungslose Ausführung sicherzustellen.
+**Gibt es eine Begrenzung für die Anzahl der OLE-Objekte, die gleichzeitig extrahiert werden können?**  
+Es gibt keine konkrete Begrenzung, aber aufgrund eingeschränkter Ressourcen kann bei großen Zahlen eine Stapelverarbeitung erforderlich sein.
+
+**Wie gehe ich mit Fehlern während der Extraktion um?**  
+Implementieren Sie Try-Catch-Blöcke um Ihren Code, um Ausnahmen zu verwalten und eine reibungslose Ausführung sicherzustellen.
 
 ## Ressourcen
 

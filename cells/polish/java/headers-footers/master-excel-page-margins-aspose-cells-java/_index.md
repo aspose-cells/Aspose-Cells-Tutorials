@@ -156,13 +156,17 @@ Ten przewodnik wyposażył Cię w wiedzę, aby programowo skonfigurować margine
 
 ## Sekcja FAQ
 
-1. **Jakie jest główne zastosowanie Aspose.Cells w Javie?**
-   - Umożliwia programową manipulację plikami Excela, w tym tworzenie, edycję i formatowanie skoroszytów.
-2. **Jak ustawić marginesy w centymetrach zamiast cali?**
-   - Przed ustawieniem wartości za pomocą przelicznika (1 cal = 2,54 cm) na cale, `PageSetup`.
-3. **Czy Aspose.Cells może wydajnie obsługiwać duże pliki Excela?**
-   - Tak, jest on przeznaczony do efektywnego zarządzania dużymi plikami. Jednak w przypadku bardzo dużych zbiorów danych zaleca się optymalizację wykorzystania pamięci.
-4. **Jakie są korzyści ze stosowania Aspose.Cells zamiast innych bibliotek?**
-   - Oferuje wszechstronną funkcjonalność przy zachowaniu wysokiej wydajności i obsłudze różnych formatów Excela, dzięki czemu jest wszechstronny i może spełnić różne potrzeby.
-5. **Jak rozwiązać błędy związane z brakującymi zależnościami w moim projekcie?**
-   - Upewnij się, że konfiguracja kompilacji (Maven lub Gradle) zawiera prawidłowy wpis zależności dla Aspose.Cells.
+**Jakie jest główne zastosowanie Aspose.Cells w Javie?**  
+Umożliwia programową manipulację plikami Excela, w tym tworzenie, edycję i formatowanie skoroszytów.
+
+**Jak ustawić marginesy w centymetrach zamiast cali?**  
+Przed ustawieniem wartości za pomocą przelicznika (1 cal = 2,54 cm) na cale, `PageSetup`.
+
+**Czy Aspose.Cells może wydajnie obsługiwać duże pliki Excela?**  
+Tak, jest on przeznaczony do efektywnego zarządzania dużymi plikami. Jednak w przypadku bardzo dużych zbiorów danych zaleca się optymalizację wykorzystania pamięci.
+
+**Jakie są korzyści ze stosowania Aspose.Cells zamiast innych bibliotek?**  
+Oferuje wszechstronną funkcjonalność przy zachowaniu wysokiej wydajności i obsłudze różnych formatów Excela, dzięki czemu jest wszechstronny i może spełnić różne potrzeby.
+
+**Jak rozwiązać błędy związane z brakującymi zależnościami w moim projekcie?**  
+Upewnij się, że konfiguracja kompilacji (Maven lub Gradle) zawiera prawidłowy wpis zależności dla Aspose.Cells.

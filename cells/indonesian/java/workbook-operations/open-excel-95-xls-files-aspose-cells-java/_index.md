@@ -147,16 +147,21 @@ Membuka file Excel 95/5.0 XLS menggunakan Aspose.Cells Java merupakan proses yan
 **Cselekvésre ösztönzés:** Cobalah menerapkan solusi ini hari ini untuk membuka potensi penuh dalam menangani file Excel lama di aplikasi Java Anda!
 
 ## GYIK szekció
-1. **Bisakah saya menggunakan Aspose.Cells dengan format file lain?**
-   - Ya, Aspose.Cells mendukung berbagai format file termasuk XLSX, CSV, dan banyak lagi.
-2. **Apa saja masalah umum saat membuka file XLS?**
-   - Kesalahan jalur atau dependensi yang hilang dapat menyebabkan kegagalan dalam memuat berkas.
-3. **Apakah ada peningkatan kinerja saat menggunakan Aspose.Cells untuk kumpulan data besar?**
-   - Sementara Aspose.Cells dioptimalkan untuk kinerja, pertimbangkan pemrosesan batch untuk kumpulan data yang sangat besar untuk mengelola penggunaan sumber daya secara efektif.
-4. **Bagaimana cara menangani pengecualian saat membuka berkas Excel?**
-   - Gunakan blok try-catch di sekitar kode Anda untuk menangani potensi kesalahan selama operasi file dengan baik.
-5. **Di mana saya dapat menemukan dokumentasi lebih lanjut tentang fitur Aspose.Cells?**
-   - Dokumentasi terperinci tersedia di [Aspose dokumentáció](https://reference.aspose.com/cells/java/).
+
+**Bisakah saya menggunakan Aspose.Cells dengan format file lain?**  
+Ya, Aspose.Cells mendukung berbagai format file termasuk XLSX, CSV, dan banyak lagi.
+
+**Apa saja masalah umum saat membuka file XLS?**  
+Kesalahan jalur atau dependensi yang hilang dapat menyebabkan kegagalan dalam memuat berkas.
+
+**Apakah ada peningkatan kinerja saat menggunakan Aspose.Cells untuk kumpulan data besar?**  
+Sementara Aspose.Cells dioptimalkan untuk kinerja, pertimbangkan pemrosesan batch untuk kumpulan data yang sangat besar untuk mengelola penggunaan sumber daya secara efektif.
+
+**Bagaimana cara menangani pengecualian saat membuka berkas Excel?**  
+Gunakan blok try-catch di sekitar kode Anda untuk menangani potensi kesalahan selama operasi file dengan baik.
+
+**Di mana saya dapat menemukan dokumentasi lebih lanjut tentang fitur Aspose.Cells?**  
+Dokumentasi terperinci tersedia di [Aspose dokumentáció](https://reference.aspose.com/cells/java/).
 
 ## Erőforrás
 - **Dokumentáció**:Jelajahi panduan komprehensif dan referensi API [itt](https://reference.aspose.com/cells/java/).

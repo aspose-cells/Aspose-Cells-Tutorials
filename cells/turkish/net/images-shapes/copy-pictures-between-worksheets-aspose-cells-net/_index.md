@@ -136,20 +136,21 @@ Aspose.Cells for .NET kullanarak Excel çalışma sayfaları arasında resimleri
 Denemeye hazır mısınız? Bu çözümü bir sonraki projenizde uygulayın ve iş akışınızı nasıl kolaylaştırdığını görün!
 
 ## SSS Bölümü
-1. **Birden fazla görseli aynı anda nasıl işlerim?**
-   - Üzerinde yineleme yapın `Pictures` Her bir görseli ayrı ayrı yönetmek için bir çalışma sayfası koleksiyonu.
 
-2. **Kaynak resmim bulunamazsa ne olur?**
-   - Belirtilen çalışma sayfasının ve dizinin çalışma kitabınızda mevcut olduğundan emin olun.
+**Birden fazla görseli aynı anda nasıl işlerim?**  
+Üzerinde yineleme yapın `Pictures` Her bir görseli ayrı ayrı yönetmek için bir çalışma sayfası koleksiyonu.
 
-3. **Bu yöntem .NET Core projelerinde işe yarar mı?**
-   - Evet, Aspose.Cells for .NET hem .NET Framework'ü hem de .NET Core/5+'ı destekler.
+**Kaynak resmim bulunamazsa ne olur?**  
+Belirtilen çalışma sayfasının ve dizinin çalışma kitabınızda mevcut olduğundan emin olun.
 
-4. **Resimleri ölçeklendirmeden kopyalamak mümkün müdür?**
-   - Ayarlamak `WidthScale` Ve `HeightScale` Eğer resim boyutunun değişmemesini istiyorsanız parametreleri %100'e ayarlayın.
+**Bu yöntem .NET Core projelerinde işe yarar mı?**  
+Evet, Aspose.Cells for .NET hem .NET Framework'ü hem de .NET Core/5+'ı destekler.
 
-5. **Bu işlevselliği diğer sistemlerle nasıl entegre edebilirim?**
-   - Aspose.Cells, veri odaklı Excel görevlerini otomatikleştirmek için API'ler veya veritabanlarıyla birlikte kullanılabilir.
+**Resimleri ölçeklendirmeden kopyalamak mümkün müdür?**  
+Ayarlamak `WidthScale` Ve `HeightScale` Eğer resim boyutunun değişmemesini istiyorsanız parametreleri %100'e ayarlayın.
+
+**Bu işlevselliği diğer sistemlerle nasıl entegre edebilirim?**  
+Aspose.Cells, veri odaklı Excel görevlerini otomatikleştirmek için API'ler veya veritabanlarıyla birlikte kullanılabilir.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/)

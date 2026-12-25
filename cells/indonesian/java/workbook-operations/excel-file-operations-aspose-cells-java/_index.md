@@ -165,16 +165,20 @@ Cobalah menerapkan solusi ini dalam proyek Anda dan lihat bagaimana mereka mempe
 
 ## GYIK szekció
 
-1. **Apa keuntungan menggunakan Aspose.Cells untuk Java untuk operasi Excel?**
-   - Menyediakan API yang tangguh untuk menangani tugas spreadsheet yang kompleks secara efisien.
-2. **Bisakah saya menyimpan file dengan pemisah selain ';'?**
-   - Ya, `TxtSaveOptions` memungkinkan penyesuaian karakter apa pun sebagai pemisah.
-3. **Apa yang harus saya lakukan jika buku kerja saya dimuat dengan lambat?**
-   - Periksa ukuran berkas Excel Anda dan pertimbangkan untuk mengoptimalkan penggunaan memori dalam aplikasi Anda.
-4. **Bagaimana saya bisa mendapatkan dukungan untuk Aspose.Cells Java?**
-   - Látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9) segítségért.
-5. **Apakah ada cara untuk menangani file Excel yang besar tanpa mengalami masalah memori?**
-   - Memanfaatkan API streaming dan mengelola sumber daya secara efisien untuk menangani kumpulan data yang lebih besar.
+**Apa keuntungan menggunakan Aspose.Cells untuk Java untuk operasi Excel?**  
+Menyediakan API yang tangguh untuk menangani tugas spreadsheet yang kompleks secara efisien.
+
+**Bisakah saya menyimpan file dengan pemisah selain ';'?**  
+Ya, `TxtSaveOptions` memungkinkan penyesuaian karakter apa pun sebagai pemisah.
+
+**Apa yang harus saya lakukan jika buku kerja saya dimuat dengan lambat?**  
+Periksa ukuran berkas Excel Anda dan pertimbangkan untuk mengoptimalkan penggunaan memori dalam aplikasi Anda.
+
+**Bagaimana saya bisa mendapatkan dukungan untuk Aspose.Cells Java?**  
+Látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9) segítségért.
+
+**Apakah ada cara untuk menangani file Excel yang besar tanpa mengalami masalah memori?**  
+Memanfaatkan API streaming dan mengelola sumber daya secara efisien untuk menangani kumpulan data yang lebih besar.
 
 ## Erőforrás
 

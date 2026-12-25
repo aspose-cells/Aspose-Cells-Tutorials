@@ -115,16 +115,21 @@ By following this guide, you've learned how to convert Excel worksheets into TIF
 For further exploration, check out the [Aspose.Cells Documentation](https://reference.aspose.com/cells/net/).
 
 ## FAQ Section
-1. **How do I handle large Excel files?**
-   - Optimize memory by processing in chunks and disposing of objects promptly.
-2. **Can I convert to formats other than TIFF?**
-   - Yes, Aspose.Cells supports multiple image types. Adjust `ImageType` accordingly.
-3. **What are common issues when converting images?**
-   - Ensure all worksheets are loaded correctly; check file paths and permissions.
-4. **How do I improve conversion speed?**
-   - Reduce image resolution if high quality is not critical, which decreases processing time.
-5. **Where can I get support for Aspose.Cells?**
-   - Visit the [Aspose Support Forum](https://forum.aspose.com/c/cells/9) for community and professional assistance.
+
+**How do I handle large Excel files?**  
+Optimize memory by processing in chunks and disposing of objects promptly.
+
+**Can I convert to formats other than TIFF?**  
+Yes, Aspose.Cells supports multiple image types. Adjust `ImageType` accordingly.
+
+**What are common issues when converting images?**  
+Ensure all worksheets are loaded correctly; check file paths and permissions.
+
+**How do I improve conversion speed?**  
+Reduce image resolution if high quality is not critical, which decreases processing time.
+
+**Where can I get support for Aspose.Cells?**  
+Visit the [Aspose Support Forum](https://forum.aspose.com/c/cells/9) for community and professional assistance.
 
 ## Resources
 - **Documentation**: [Aspose.Cells Documentation](https://reference.aspose.com/cells/net/)

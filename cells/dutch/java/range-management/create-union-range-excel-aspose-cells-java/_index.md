@@ -140,20 +140,20 @@ Voor verdere verkenning kunt u dieper ingaan op geavanceerdere functies zoals vo
 
 ## FAQ-sectie
 
-1. **Hoe ga ik om met uitzonderingen bij het aanmaken van een verenigingsbereik?**
-   - Gebruik try-catch-blokken in uw code om potentiële fouten op een elegante manier te beheren.
+**Hoe ga ik om met uitzonderingen bij het aanmaken van een verenigingsbereik?**  
+Gebruik try-catch-blokken in uw code om potentiële fouten op een elegante manier te beheren.
 
-2. **Kan ik bereiken van verschillende bladen samenvoegen met Aspose.Cells?**
-   - Nee, de verbindingsbereiken moeten zich in hetzelfde werkblad bevinden.
+**Kan ik bereiken van verschillende bladen samenvoegen met Aspose.Cells?**  
+Nee, de verbindingsbereiken moeten zich in hetzelfde werkblad bevinden.
 
-3. **Wat gebeurt er als de opgegeven bereiken elkaar overlappen in een unie?**
-   - De overlappende cellen bevatten de waarde die is ingesteld voor het verenigingsbereik.
+**Wat gebeurt er als de opgegeven bereiken elkaar overlappen in een unie?**  
+De overlappende cellen bevatten de waarde die is ingesteld voor het verenigingsbereik.
 
-4. **Is er ondersteuning voor het samenvoegen van niet-rechthoekige vormen?**
-   - Ja, Aspose.Cells kan complexe vormcombinaties naadloos verwerken.
+**Is er ondersteuning voor het samenvoegen van niet-rechthoekige vormen?**  
+Ja, Aspose.Cells kan complexe vormcombinaties naadloos verwerken.
 
-5. **Hoe kan ik bestaande uniebereiken dynamisch bijwerken?**
-   - Maak uw `UnionRange` object indien nodig en sla de wijzigingen op met behulp van de werkmap `save` methode.
+**Hoe kan ik bestaande uniebereiken dynamisch bijwerken?**  
+Maak uw `UnionRange` object indien nodig en sla de wijzigingen op met behulp van de werkmap `save` methode.
 
 ## Bronnen
 

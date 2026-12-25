@@ -149,20 +149,20 @@ In questo tutorial, hai imparato a rilevare le forme SmartArt nei file Excel uti
 
 ## Sezione FAQ
 
-1. **Come faccio a gestire più forme in un foglio di lavoro?**
-   - Eseguire l'iterazione sulla raccolta di forme utilizzando `ws.getShapes().toArray()` per elaborarli singolarmente.
+**Come faccio a gestire più forme in un foglio di lavoro?**  
+Eseguire l'iterazione sulla raccolta di forme utilizzando `ws.getShapes().toArray()` per elaborarli singolarmente.
 
-2. **Posso rilevare anche altri tipi di forme?**
-   - Sì, Aspose.Cells fornisce metodi come `isChart()`, `isTextBox()`ecc., per rilevare vari tipi di forme.
+**Posso rilevare anche altri tipi di forme?**  
+Sì, Aspose.Cells fornisce metodi come `isChart()`, `isTextBox()`ecc., per rilevare vari tipi di forme.
 
-3. **Cosa succede se il mio file Excel non contiene forme SmartArt?**
-   - Il metodo restituirà false, a indicare che nella raccolta di forme ispezionate non è presente alcun elemento SmartArt.
+**Cosa succede se il mio file Excel non contiene forme SmartArt?**  
+Il metodo restituirà false, a indicare che nella raccolta di forme ispezionate non è presente alcun elemento SmartArt.
 
-4. **Come posso integrare Aspose.Cells con altre applicazioni Java?**
-   - Utilizza l'API completa di Aspose per gestire senza problemi le operazioni di Excel all'interno della tua applicazione.
+**Come posso integrare Aspose.Cells con altre applicazioni Java?**  
+Utilizza l'API completa di Aspose per gestire senza problemi le operazioni di Excel all'interno della tua applicazione.
 
-5. **Esiste un limite alla dimensione dei file Excel che posso elaborare?**
-   - Sebbene non vi sia un limite esplicito per le dimensioni dei file, l'elaborazione di file di grandi dimensioni potrebbe richiedere strategie di gestione della memoria aggiuntive.
+**Esiste un limite alla dimensione dei file Excel che posso elaborare?**  
+Sebbene non vi sia un limite esplicito per le dimensioni dei file, l'elaborazione di file di grandi dimensioni potrebbe richiedere strategie di gestione della memoria aggiuntive.
 
 ## Risorse
 

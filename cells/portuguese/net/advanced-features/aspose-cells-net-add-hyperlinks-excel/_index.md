@@ -133,16 +133,21 @@ Para mais exploração:
 Experimente implementar essas soluções em seus projetos para ver o poder do Aspose.Cells para .NET!
 
 ## Seção de perguntas frequentes
-1. **Como instalo o Aspose.Cells para .NET?**
-   - Use o .NET CLI ou o Gerenciador de Pacotes, conforme mostrado acima.
-2. **Posso usar o Aspose.Cells sem uma licença?**
-   - Sim, um teste gratuito está disponível. Para uso prolongado, compre ou obtenha uma licença temporária.
-3. **Quais são os benefícios de adicionar hiperlinks em pastas de trabalho do Excel?**
-   - Eles melhoram a navegação e a organização de dados em seus arquivos.
-4. **Como gerencio arquivos grandes do Excel com o Aspose.Cells?**
-   - Otimize o uso da memória descartando objetos corretamente e manipulando dados com eficiência.
-5. **Onde posso encontrar mais recursos sobre o uso do Aspose.Cells?**
-   - Visite o [Documentação Aspose](https://reference.aspose.com/cells/net/) para guias e exemplos abrangentes.
+
+**Como instalo o Aspose.Cells para .NET?**  
+Use o .NET CLI ou o Gerenciador de Pacotes, conforme mostrado acima.
+
+**Posso usar o Aspose.Cells sem uma licença?**  
+Sim, um teste gratuito está disponível. Para uso prolongado, compre ou obtenha uma licença temporária.
+
+**Quais são os benefícios de adicionar hiperlinks em pastas de trabalho do Excel?**  
+Eles melhoram a navegação e a organização de dados em seus arquivos.
+
+**Como gerencio arquivos grandes do Excel com o Aspose.Cells?**  
+Otimize o uso da memória descartando objetos corretamente e manipulando dados com eficiência.
+
+**Onde posso encontrar mais recursos sobre o uso do Aspose.Cells?**  
+Visite o [Documentação Aspose](https://reference.aspose.com/cells/net/) para guias e exemplos abrangentes.
 
 ## Recursos
 - **Documentação:** [Referência da API Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

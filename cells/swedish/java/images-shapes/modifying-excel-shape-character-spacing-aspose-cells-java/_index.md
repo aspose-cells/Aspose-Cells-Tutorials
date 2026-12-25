@@ -153,16 +153,21 @@ Grattis! Du har lärt dig hur du laddar en Excel-arbetsbok, kommer åt former, �
 Försök att implementera dessa tekniker i dina projekt idag!
 
 ## FAQ-sektion
-1. **Vad är skillnaden mellan teckenavstånd och radavstånd?**
-   - Teckenavstånd justerar avståndet mellan tecken; radavstånd justerar avståndet mellan textrader.
-2. **Kan jag använda Aspose.Cells med andra programmeringsspråk?**
-   - Ja, Aspose erbjuder bibliotek för .NET, C++, Python, etc.
-3. **Krävs en licens för att börja använda Aspose.Cells?**
-   - En gratis provperiod är tillgänglig, men för att få tillgång till alla funktioner behöver du en köpt eller tillfällig licens.
-4. **Hur hanterar jag stora Excel-filer effektivt med Aspose.Cells?**
-   - Använd minneshanteringstekniker och överväg att optimera dina Java-miljöinställningar.
-5. **Kan jag anpassa andra textegenskaper förutom teckenavstånd?**
-   - Absolut! Du kan ändra teckenstorlek, färg, stil och mer med liknande metoder i Aspose.Cells.
+
+**Vad är skillnaden mellan teckenavstånd och radavstånd?**  
+Teckenavstånd justerar avståndet mellan tecken; radavstånd justerar avståndet mellan textrader.
+
+**Kan jag använda Aspose.Cells med andra programmeringsspråk?**  
+Ja, Aspose erbjuder bibliotek för .NET, C++, Python, etc.
+
+**Krävs en licens för att börja använda Aspose.Cells?**  
+En gratis provperiod är tillgänglig, men för att få tillgång till alla funktioner behöver du en köpt eller tillfällig licens.
+
+**Hur hanterar jag stora Excel-filer effektivt med Aspose.Cells?**  
+Använd minneshanteringstekniker och överväg att optimera dina Java-miljöinställningar.
+
+**Kan jag anpassa andra textegenskaper förutom teckenavstånd?**  
+Absolut! Du kan ändra teckenstorlek, färg, stil och mer med liknande metoder i Aspose.Cells.
 
 ## Resurser
 - [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/java/)

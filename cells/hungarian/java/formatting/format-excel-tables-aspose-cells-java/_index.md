@@ -191,16 +191,21 @@ Ezen ajánlott gyakorlatok betartása biztosítja, hogy alkalmazása még kiterj
 Megtanultad, hogyan állíthatod be és használhatod az Aspose.Cells Java-beli eszközét ListObject-ek létrehozására, formázására és fejlesztésére Excelben. Ez a hatékony eszköz nemcsak a rutinfeladatokat automatizálja, hanem az adatok megjelenítését is javítja. Folytasd az Aspose.Cells dokumentációjának böngészését, hogy további fejlett funkciókat fedezz fel, és integráld azokat a projektjeidbe.
 
 ## GYIK szekció
-1. **Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells segítségével?**
-   - Használja a cellatartomány-kezelési technikákat és a kötegelt feldolgozást a teljesítmény optimalizálása érdekében.
-2. **Testreszabhatom a táblázatstílusokat az előre definiált beállításokon túl is?**
-   - Igen, egyéni stílusokat hozhat létre meghatározott formázási attribútumok meghatározásával.
-3. **Lehetséges a ListObjects integrálása más adatforrásokkal?**
-   - Abszolút. Az Aspose.Cells különféle adatimport/export formátumokat támogat a zökkenőmentes integráció érdekében.
-4. **Mit tegyek, ha a listaobjektumom nem a várt módon frissíti az összegeket?**
-   - Győződjön meg arról, hogy a számítási típus helyesen van beállítva, és ellenőrizze, hogy az adattartomány pontos-e.
-5. **Használhatom az Aspose.Cells-t kereskedelmi alkalmazásban?**
-   - Igen, de győződjön meg arról, hogy rendelkezik a kereskedelmi célú felhasználáshoz szükséges megfelelő engedéllyel.
+
+**Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells segítségével?**  
+Használja a cellatartomány-kezelési technikákat és a kötegelt feldolgozást a teljesítmény optimalizálása érdekében.
+
+**Testreszabhatom a táblázatstílusokat az előre definiált beállításokon túl is?**  
+Igen, egyéni stílusokat hozhat létre meghatározott formázási attribútumok meghatározásával.
+
+**Lehetséges a ListObjects integrálása más adatforrásokkal?**  
+Abszolút. Az Aspose.Cells különféle adatimport/export formátumokat támogat a zökkenőmentes integráció érdekében.
+
+**Mit tegyek, ha a listaobjektumom nem a várt módon frissíti az összegeket?**  
+Győződjön meg arról, hogy a számítási típus helyesen van beállítva, és ellenőrizze, hogy az adattartomány pontos-e.
+
+**Használhatom az Aspose.Cells-t kereskedelmi alkalmazásban?**  
+Igen, de győződjön meg arról, hogy rendelkezik a kereskedelmi célú felhasználáshoz szükséges megfelelő engedéllyel.
 
 ## Erőforrás
 - [Aspose.Cells Java dokumentáció](https://reference.aspose.com/cells/java/)

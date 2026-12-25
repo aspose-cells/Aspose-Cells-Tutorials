@@ -135,16 +135,20 @@ wb.save(outDir + "/outputDisableDownlevelRevealedComments_true.html", opts);
 
 ## 常见问题解答部分
 
-1. **如何使用 Aspose.Cells 处理大型 Excel 工作簿？**
-   - 使用高效的内存管理技术，例如使用后处置对象。
-2. **我可以自定义更多 HTML 保存选项吗？**
-   - 是的，探索 `HtmlSaveOptions` 用于 CSS 样式和元标记等附加配置。
-3. **如果我的 Excel 文件包含需要在 HTML 中保存的公式怎么办？**
-   - 通过在转换之前评估工作簿来确保公式结果可见。
-4. **如何获得 Aspose.Cells 的永久许可证？**
-   - 访问 [Aspose的购买页面](https://purchase.aspose.com/buy) 探索许可选项。
-5. **如果我的输出 HTML 文件无法在浏览器中正确显示怎么办？**
-   - 检查浏览器兼容性并确保您的 HTML 保存选项设置适当。
+**如何使用 Aspose.Cells 处理大型 Excel 工作簿？**  
+使用高效的内存管理技术，例如使用后处置对象。
+
+**我可以自定义更多 HTML 保存选项吗？**  
+是的，探索 `HtmlSaveOptions` 用于 CSS 样式和元标记等附加配置。
+
+**如果我的 Excel 文件包含需要在 HTML 中保存的公式怎么办？**  
+通过在转换之前评估工作簿来确保公式结果可见。
+
+**如何获得 Aspose.Cells 的永久许可证？**  
+访问 [Aspose的购买页面](https://purchase.aspose.com/buy) 探索许可选项。
+
+**如果我的输出 HTML 文件无法在浏览器中正确显示怎么办？**  
+检查浏览器兼容性并确保您的 HTML 保存选项设置适当。
 
 ## 资源
 

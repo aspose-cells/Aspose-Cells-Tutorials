@@ -183,20 +183,21 @@ Bước tiếp theo, hãy cân nhắc khám phá các tính năng nâng cao hơn
 **Hãy hành động**: Hãy thử áp dụng những kỹ thuật này vào dự án của bạn ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp (H2)
-1. **Làm thế nào để kiểm tra phiên bản Aspose.Cells đã cài đặt?**
-   - Sử dụng `CellsHelper.getVersion()` để hiển thị phiên bản thư viện hiện tại.
 
-2. **Tôi có thể điều chỉnh lề cho tất cả các hình dạng trong một bảng tính cùng một lúc không?**
-   - Có, lặp lại từng trang tính và truy cập các hình dạng của trang tính đó bằng vòng lặp.
+**Làm thế nào để kiểm tra phiên bản Aspose.Cells đã cài đặt?**  
+Sử dụng `CellsHelper.getVersion()` để hiển thị phiên bản thư viện hiện tại.
 
-3. **Một số vấn đề thường gặp khi thiết lập lề hình dạng là gì?**
-   - Đảm bảo đường dẫn là chính xác và sổ làm việc được tải đúng cách để tránh `FileNotFoundException`.
+**Tôi có thể điều chỉnh lề cho tất cả các hình dạng trong một bảng tính cùng một lúc không?**  
+Có, lặp lại từng trang tính và truy cập các hình dạng của trang tính đó bằng vòng lặp.
 
-4. **Có thể tự động hóa quy trình này cho nhiều tệp không?**
-   - Hoàn toàn có thể sử dụng chức năng I/O tệp của Java để lặp qua các thư mục tệp Excel.
+**Một số vấn đề thường gặp khi thiết lập lề hình dạng là gì?**  
+Đảm bảo đường dẫn là chính xác và sổ làm việc được tải đúng cách để tránh `FileNotFoundException`.
 
-5. **Tôi có thể đóng góp vào quá trình phát triển Aspose.Cells hoặc nhận trợ giúp bằng cách nào?**
-   - Tham gia với cộng đồng trên [diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9) để được hỗ trợ và đóng góp.
+**Có thể tự động hóa quy trình này cho nhiều tệp không?**  
+Hoàn toàn có thể sử dụng chức năng I/O tệp của Java để lặp qua các thư mục tệp Excel.
+
+**Tôi có thể đóng góp vào quá trình phát triển Aspose.Cells hoặc nhận trợ giúp bằng cách nào?**  
+Tham gia với cộng đồng trên [diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9) để được hỗ trợ và đóng góp.
 
 ## Tài nguyên
 - **Tài liệu**: Khám phá hướng dẫn chi tiết tại [Tài liệu Java Aspose.Cells](https://reference.aspose.com/cells/java/)

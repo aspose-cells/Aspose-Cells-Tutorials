@@ -142,16 +142,20 @@ Pronti a potenziare ulteriormente le vostre capacità di personalizzazione di Ex
 
 ## Sezione FAQ
 
-1. **Qual è il caso d'uso principale per cambiare la direzione del testo nei commenti?**
-   - Ideale per documenti multilingue e supporto di lingue RTL.
-2. **Posso modificare l'allineamento del testo senza alterarne la direzione?**
-   - Sì, sia l'allineamento verticale che quello orizzontale sono configurabili in modo indipendente.
-3. **Aspose.Cells è gratuito?**
-   - È disponibile una versione di prova; per usufruire di tutte le funzionalità è necessario acquistare una licenza o richiedere una licenza temporanea.
-4. **Cosa devo fare se le modifiche non vengono salvate correttamente?**
-   - Verificare i permessi di scrittura sulla directory in cui si desidera salvare il file.
-5. **Come posso integrare efficacemente Aspose.Cells con altri sistemi?**
-   - Sfrutta la sua API per connetterti senza problemi a database, strumenti CRM o piattaforme di reporting.
+**Qual è il caso d'uso principale per cambiare la direzione del testo nei commenti?**  
+Ideale per documenti multilingue e supporto di lingue RTL.
+
+**Posso modificare l'allineamento del testo senza alterarne la direzione?**  
+Sì, sia l'allineamento verticale che quello orizzontale sono configurabili in modo indipendente.
+
+**Aspose.Cells è gratuito?**  
+È disponibile una versione di prova; per usufruire di tutte le funzionalità è necessario acquistare una licenza o richiedere una licenza temporanea.
+
+**Cosa devo fare se le modifiche non vengono salvate correttamente?**  
+Verificare i permessi di scrittura sulla directory in cui si desidera salvare il file.
+
+**Come posso integrare efficacemente Aspose.Cells con altri sistemi?**  
+Sfrutta la sua API per connetterti senza problemi a database, strumenti CRM o piattaforme di reporting.
 
 ## Risorse
 

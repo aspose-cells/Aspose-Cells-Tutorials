@@ -232,16 +232,20 @@ Aby uzyskać dalsze informacje, rozważ zanurzenie się w bardziej zaawansowanyc
 
 ## Sekcja FAQ
 
-1. **Jak zainstalować Aspose.Cells dla Java?**
-   - Możesz uwzględnić go w swoim projekcie używając Maven lub Gradle, jak opisano powyżej.
-2. **Czy mogę stylizować wiele komórek jednocześnie?**
-   - Tak, można iterować po zakresie komórek i stosować style programowo.
-3. **Co zrobić, jeśli skoroszyt jest za duży, aby móc sobie z nim efektywnie poradzić?**
-   - Stosuj metody strumieniowe i upewnij się, że odpowiednio zarządzasz pamięcią.
-4. **Czy Aspose.Cells jest kompatybilny ze wszystkimi wersjami Java?**
-   - Rozwiązanie zostało przetestowane na JDK 8 i nowszych wersjach. Należy jednak zawsze sprawdzić kompatybilność z konkretną konfiguracją.
-5. **Czy mogę używać tej biblioteki w aplikacjach komercyjnych?**
-   - Tak, ale pamiętaj o uzyskaniu odpowiedniej licencji od Aspose.
+**Jak zainstalować Aspose.Cells dla Java?**  
+Możesz uwzględnić go w swoim projekcie używając Maven lub Gradle, jak opisano powyżej.
+
+**Czy mogę stylizować wiele komórek jednocześnie?**  
+Tak, można iterować po zakresie komórek i stosować style programowo.
+
+**Co zrobić, jeśli skoroszyt jest za duży, aby móc sobie z nim efektywnie poradzić?**  
+Stosuj metody strumieniowe i upewnij się, że odpowiednio zarządzasz pamięcią.
+
+**Czy Aspose.Cells jest kompatybilny ze wszystkimi wersjami Java?**  
+Rozwiązanie zostało przetestowane na JDK 8 i nowszych wersjach. Należy jednak zawsze sprawdzić kompatybilność z konkretną konfiguracją.
+
+**Czy mogę używać tej biblioteki w aplikacjach komercyjnych?**  
+Tak, ale pamiętaj o uzyskaniu odpowiedniej licencji od Aspose.
 
 ## Rekomendacje słów kluczowych
 - Główne słowo kluczowe: „Aspose.Cells Java”

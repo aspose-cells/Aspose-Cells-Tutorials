@@ -141,16 +141,21 @@ Opanowałeś już dodawanie i zarządzanie właściwościami ContentType za pomo
 Gotowy na udoskonalenie swoich rozwiązań Excel? Wdróż to rozwiązanie w swoim kolejnym projekcie i zobacz, jaką różnicę to robi!
 
 ## Sekcja FAQ
-1. **Czym jest właściwość ContentType w Aspose.Cells dla platformy .NET?**
-   - Jest to niestandardowa właściwość, którą można dodać do skoroszytu programu Excel w celu zarządzania metadanymi lub dodatkowymi informacjami.
-2. **Czy mogę używać właściwości ContentType z innymi językami programowania obsługiwanymi przez Aspose.Cells?**
-   - Tak, podobne funkcjonalności są dostępne w różnych językach programowania, takich jak Java i C++.
-3. **Jak radzić sobie z błędami podczas dodawania właściwości ContentType?**
-   - Umieść swój kod w blokach try-catch, aby sprawnie zarządzać wyjątkami.
-4. **Jaka jest maksymalna liczba właściwości ContentType dozwolonych w jednym skoroszycie?**
-   - Nie ma konkretnego limitu, ale należy upewnić się, że są one używane rozważnie ze względu na wydajność.
-5. **Czy mogę usunąć właściwości ContentType z istniejącego skoroszytu?**
-   - Tak, możesz użyć metod udostępnianych przez Aspose.Cells w celu usunięcia lub modyfikacji tych właściwości.
+
+**Czym jest właściwość ContentType w Aspose.Cells dla platformy .NET?**  
+Jest to niestandardowa właściwość, którą można dodać do skoroszytu programu Excel w celu zarządzania metadanymi lub dodatkowymi informacjami.
+
+**Czy mogę używać właściwości ContentType z innymi językami programowania obsługiwanymi przez Aspose.Cells?**  
+Tak, podobne funkcjonalności są dostępne w różnych językach programowania, takich jak Java i C++.
+
+**Jak radzić sobie z błędami podczas dodawania właściwości ContentType?**  
+Umieść swój kod w blokach try-catch, aby sprawnie zarządzać wyjątkami.
+
+**Jaka jest maksymalna liczba właściwości ContentType dozwolonych w jednym skoroszycie?**  
+Nie ma konkretnego limitu, ale należy upewnić się, że są one używane rozważnie ze względu na wydajność.
+
+**Czy mogę usunąć właściwości ContentType z istniejącego skoroszytu?**  
+Tak, możesz użyć metod udostępnianych przez Aspose.Cells w celu usunięcia lub modyfikacji tych właściwości.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/cells/net/)

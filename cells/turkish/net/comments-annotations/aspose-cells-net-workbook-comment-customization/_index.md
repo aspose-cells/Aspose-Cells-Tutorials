@@ -128,16 +128,21 @@ Bu eğitimde, Excel çalışma kitapları oluşturmak ve özelleştirmek için A
 Sonraki adımlar arasında Aspose.Cells'in diğer işlevlerine daha derinlemesine inmek veya bu çözümü daha büyük projelere entegre etmek yer alıyor.
 
 ## SSS Bölümü
-1. **Aspose.Cells for .NET nedir?**
-   - Excel dosyalarını programlı olarak düzenlemek için geniş bir yelpazede çalışma kitabı oluşturma, veri yönetimi ve biçimlendirme gibi özellikler sunan sağlam bir kütüphane.
-2. **Aspose.Cells'i projeme nasıl yüklerim?**
-   - Yukarıdaki kurulum bölümünde açıklandığı gibi .NET CLI'yi veya Paket Yöneticisi Konsolunu kullanın.
-3. **Birden fazla hücreye aynı anda yorum ekleyebilir miyim?**
-   - Evet, bir dizi hücrede yineleme yapın ve kullanın `Comments.Add` her hedef hücre için.
-4. **Yorumlar için hangi özelleştirme seçenekleri mevcut?**
-   - Aspose.Cells'in zengin API'sini kullanarak metin hizalamasını, yazı rengini, arka plan rengini ve daha fazlasını ayarlayabilirsiniz.
-5. **Büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**
-   - Artık ihtiyaç duyulmayan nesnelerden kurtularak akış özelliklerini kullanın ve belleği etkili bir şekilde yönetin.
+
+**Aspose.Cells for .NET nedir?**  
+Excel dosyalarını programlı olarak düzenlemek için geniş bir yelpazede çalışma kitabı oluşturma, veri yönetimi ve biçimlendirme gibi özellikler sunan sağlam bir kütüphane.
+
+**Aspose.Cells'i projeme nasıl yüklerim?**  
+Yukarıdaki kurulum bölümünde açıklandığı gibi .NET CLI'yi veya Paket Yöneticisi Konsolunu kullanın.
+
+**Birden fazla hücreye aynı anda yorum ekleyebilir miyim?**  
+Evet, bir dizi hücrede yineleme yapın ve kullanın `Comments.Add` her hedef hücre için.
+
+**Yorumlar için hangi özelleştirme seçenekleri mevcut?**  
+Aspose.Cells'in zengin API'sini kullanarak metin hizalamasını, yazı rengini, arka plan rengini ve daha fazlasını ayarlayabilirsiniz.
+
+**Büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**  
+Artık ihtiyaç duyulmayan nesnelerden kurtularak akış özelliklerini kullanın ve belleği etkili bir şekilde yönetin.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/)

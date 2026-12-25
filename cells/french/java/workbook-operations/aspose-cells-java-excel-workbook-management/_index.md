@@ -185,20 +185,20 @@ Prêt à aller plus loin ? Essayez d'implémenter ces solutions dans vos projet
 
 ## Section FAQ
 
-1. **À quoi sert Aspose.Cells pour Java ?**
-   - Il s'agit d'une bibliothèque puissante permettant de créer, de modifier et d'analyser des fichiers Excel par programmation sans avoir besoin d'installer Microsoft Office.
-   
-2. **Comment démarrer avec Aspose.Cells pour Java ?**
-   - Ajoutez la bibliothèque en tant que dépendance dans votre projet à l’aide de Maven ou Gradle, téléchargez une licence et suivez ce tutoriel pour commencer.
+**À quoi sert Aspose.Cells pour Java ?**  
+Il s'agit d'une bibliothèque puissante permettant de créer, de modifier et d'analyser des fichiers Excel par programmation sans avoir besoin d'installer Microsoft Office.
 
-3. **Puis-je manipuler des fichiers Excel existants avec Aspose.Cells ?**
-   - Oui, vous pouvez ouvrir, modifier et enregistrer des classeurs Excel existants sans effort.
+**Comment démarrer avec Aspose.Cells pour Java ?**  
+Ajoutez la bibliothèque en tant que dépendance dans votre projet à l’aide de Maven ou Gradle, téléchargez une licence et suivez ce tutoriel pour commencer.
 
-4. **Que sont les plages nommées et pourquoi sont-elles importantes ?**
-   - Les plages nommées permettent de faire facilement référence à des cellules ou des zones spécifiques d'un classeur, simplifiant ainsi les tâches de manipulation de données.
+**Puis-je manipuler des fichiers Excel existants avec Aspose.Cells ?**  
+Oui, vous pouvez ouvrir, modifier et enregistrer des classeurs Excel existants sans effort.
 
-5. **Comment résoudre les problèmes courants avec Aspose.Cells pour Java ?**
-   - Assurez-vous que les chemins d'accès aux fichiers sont corrects, vérifiez les versions de la bibliothèque et reportez-vous à la documentation officielle et aux forums pour obtenir de l'aide.
+**Que sont les plages nommées et pourquoi sont-elles importantes ?**  
+Les plages nommées permettent de faire facilement référence à des cellules ou des zones spécifiques d'un classeur, simplifiant ainsi les tâches de manipulation de données.
+
+**Comment résoudre les problèmes courants avec Aspose.Cells pour Java ?**  
+Assurez-vous que les chemins d'accès aux fichiers sont corrects, vérifiez les versions de la bibliothèque et reportez-vous à la documentation officielle et aux forums pour obtenir de l'aide.
 
 ## Ressources
 

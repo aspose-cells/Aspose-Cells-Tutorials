@@ -159,16 +159,21 @@ Untuk lebih mengeksplorasi kemampuan Aspose.Cells, pertimbangkan untuk mempelaja
 **Következő lépések:** Bereksperimenlah dengan pengaturan halaman yang berbeda dan jelajahi fungsi lain yang disediakan oleh Aspose.Cells untuk .NET.
 
 ## GYIK szekció
-1. **Bisakah saya mengubah orientasi beberapa lembar kerja sekaligus?**
-   - Ya, ulangi lagi `Worksheets` koleksi untuk memodifikasi setiap lembar secara individual.
-2. **Bagaimana jika saya mengalami kesalahan selama pengaturan?**
-   - Verifikasi lingkungan dan instalasi paket Anda; lihat dokumentasi Aspose untuk langkah-langkah pemecahan masalah.
-3. **Bagaimana cara memastikan kompatibilitas dengan versi Excel yang berbeda?**
-   - Aspose.Cells mendukung berbagai format Excel. Uji berkas Anda di beberapa versi untuk memastikannya.
-4. **Apakah ada dukungan yang tersedia jika saya mengalami masalah?**
-   - Ya, kunjungi [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9) közösségi szakértők és az Aspose munkatársainak segítségét kérem.
-5. **Az Aspose.Cells hatékonyan tudja kezelni a nagy Excel fájlokat?**
-   - Ini dioptimalkan untuk kinerja; namun, pertimbangkan untuk memecah file yang sangat besar untuk kecepatan pemrosesan yang optimal.
+
+**Bisakah saya mengubah orientasi beberapa lembar kerja sekaligus?**  
+Ya, ulangi lagi `Worksheets` koleksi untuk memodifikasi setiap lembar secara individual.
+
+**Bagaimana jika saya mengalami kesalahan selama pengaturan?**  
+Verifikasi lingkungan dan instalasi paket Anda; lihat dokumentasi Aspose untuk langkah-langkah pemecahan masalah.
+
+**Bagaimana cara memastikan kompatibilitas dengan versi Excel yang berbeda?**  
+Aspose.Cells mendukung berbagai format Excel. Uji berkas Anda di beberapa versi untuk memastikannya.
+
+**Apakah ada dukungan yang tersedia jika saya mengalami masalah?**  
+Ya, kunjungi [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9) közösségi szakértők és az Aspose munkatársainak segítségét kérem.
+
+**Az Aspose.Cells hatékonyan tudja kezelni a nagy Excel fájlokat?**  
+Ini dioptimalkan untuk kinerja; namun, pertimbangkan untuk memecah file yang sangat besar untuk kecepatan pemrosesan yang optimal.
 
 ## Erőforrás
 Untuk informasi lebih lanjut tentang penggunaan Aspose.Cells untuk .NET:

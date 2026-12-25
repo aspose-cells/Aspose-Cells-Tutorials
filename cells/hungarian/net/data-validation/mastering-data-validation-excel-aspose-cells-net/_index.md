@@ -172,20 +172,20 @@ Ebben az oktatóanyagban megtanultad, hogyan hozhatsz létre könyvtárakat, hog
 
 ## GYIK szekció
 
-1. **Alkalmazhatok több érvényesítési szabályt egyetlen cellára?**
-   - Igen, hozzáadhat különböző érvényesítéseket különálló `Validation` objektumok ugyanazon a munkalapon belül.
-   
-2. **Lehetséges-e adatokat validálni több munkalapon egy munkafüzetben?**
-   - Természetesen! Minden egyes munkalapot az indexén vagy a nevén keresztül érhet el, és egyenként alkalmazza a szükséges ellenőrzéseket.
+**Alkalmazhatok több érvényesítési szabályt egyetlen cellára?**  
+Igen, hozzáadhat különböző érvényesítéseket különálló `Validation` objektumok ugyanazon a munkalapon belül.
 
-3. **Hogyan kezeljem a kivételeket, ha egy érvényesítési szabály megsérül?**
-   - Használj try-catch blokkokat a kódod körül, hogy elkapj bizonyos Aspose.Cells kivételeket, és ennek megfelelően adj felhasználói visszajelzést.
-   
-4. **Mit tegyek, ha a munkafüzetem nem menti el megfelelően?**
-   - Győződjön meg arról, hogy minden elérési út érvényes, és ellenőrizze az esetleges jogosultsági problémákat. Ha a problémák továbbra is fennállnak, ellenőrizze, hogy kompatibilis fájlformátumot használ-e.
+**Lehetséges-e adatokat validálni több munkalapon egy munkafüzetben?**  
+Természetesen! Minden egyes munkalapot az indexén vagy a nevén keresztül érhet el, és egyenként alkalmazza a szükséges ellenőrzéseket.
 
-5. **Az Aspose.Cells képes kezelni az összetett képleteket tartalmazó Excel fájlokat?**
-   - Igen, teljes mértékben támogatja a képletek kiértékelését és kezelését az Excel-munkafüzetekben.
+**Hogyan kezeljem a kivételeket, ha egy érvényesítési szabály megsérül?**  
+Használj try-catch blokkokat a kódod körül, hogy elkapj bizonyos Aspose.Cells kivételeket, és ennek megfelelően adj felhasználói visszajelzést.
+
+**Mit tegyek, ha a munkafüzetem nem menti el megfelelően?**  
+Győződjön meg arról, hogy minden elérési út érvényes, és ellenőrizze az esetleges jogosultsági problémákat. Ha a problémák továbbra is fennállnak, ellenőrizze, hogy kompatibilis fájlformátumot használ-e.
+
+**Az Aspose.Cells képes kezelni az összetett képleteket tartalmazó Excel fájlokat?**  
+Igen, teljes mértékben támogatja a képletek kiértékelését és kezelését az Excel-munkafüzetekben.
 
 ## Erőforrás
 

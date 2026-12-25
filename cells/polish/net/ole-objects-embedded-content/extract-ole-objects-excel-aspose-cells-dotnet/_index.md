@@ -164,20 +164,20 @@ Aby lepiej poznać możliwości pakietu Aspose.Cells, warto poeksperymentować z
 
 ## Sekcja FAQ (H2)
 
-1. **Jakie formaty plików mogę wyodrębnić jako obiekty OLE?**
-   - Do powszechnie obsługiwanych formatów należą DOC, XLSX, PPT i PDF. Nierozpoznane formaty są domyślnie zapisywane jako JPG.
-   
-2. **Jak radzić sobie z dużymi plikami Excela zawierającymi wiele osadzonych obiektów?**
-   - Zoptymalizuj wydajność, przetwarzając zadania w łatwych do zarządzania fragmentach lub partiach.
+**Jakie formaty plików mogę wyodrębnić jako obiekty OLE?**  
+Do powszechnie obsługiwanych formatów należą DOC, XLSX, PPT i PDF. Nierozpoznane formaty są domyślnie zapisywane jako JPG.
 
-3. **Czy ta metoda pozwala wyodrębnić obrazy z arkuszy Excela?**
-   - Tak, obrazy można wyodrębnić i zapisać osobno, korzystając z możliwości Aspose.Cells.
+**Jak radzić sobie z dużymi plikami Excela zawierającymi wiele osadzonych obiektów?**  
+Zoptymalizuj wydajność, przetwarzając zadania w łatwych do zarządzania fragmentach lub partiach.
 
-4. **Czy istnieje ograniczenie liczby obiektów OLE, które można wyodrębnić jednocześnie?**
-   - Nie ma konkretnego limitu, ale ograniczenia zasobów mogą wymagać przetwarzania wsadowego dla dużej liczby operacji.
+**Czy ta metoda pozwala wyodrębnić obrazy z arkuszy Excela?**  
+Tak, obrazy można wyodrębnić i zapisać osobno, korzystając z możliwości Aspose.Cells.
 
-5. **Jak poradzić sobie z błędami podczas ekstrakcji?**
-   - Zaimplementuj bloki try-catch w kodzie, aby zarządzać wyjątkami i zapewnić płynne wykonywanie zadań.
+**Czy istnieje ograniczenie liczby obiektów OLE, które można wyodrębnić jednocześnie?**  
+Nie ma konkretnego limitu, ale ograniczenia zasobów mogą wymagać przetwarzania wsadowego dla dużej liczby operacji.
+
+**Jak poradzić sobie z błędami podczas ekstrakcji?**  
+Zaimplementuj bloki try-catch w kodzie, aby zarządzać wyjątkami i zapewnić płynne wykonywanie zadań.
 
 ## Zasoby
 

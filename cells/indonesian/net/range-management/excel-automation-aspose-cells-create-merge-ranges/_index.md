@@ -149,20 +149,20 @@ Dengan menguasai pembuatan buku kerja dan penggabungan rentang dengan **Aspose.C
 
 ## GYIK szekció
 
-1. **Hogyan telepíthetem az Aspose.Cells for .NET-et?**  
-   Gunakan NuGet CLI atau Package Manager Console seperti yang ditunjukkan di atas.
+**Hogyan telepíthetem az Aspose.Cells for .NET-et?**  
+Gunakan NuGet CLI atau Package Manager Console seperti yang ditunjukkan di atas.
 
-2. **Bisakah saya menggabungkan beberapa rentang sekaligus?**  
-   Ya, dengan membuat yang terpisah `Range` objek untuk setiap bagian yang ingin Anda gabungkan.
+**Bisakah saya menggabungkan beberapa rentang sekaligus?**  
+Ya, dengan membuat yang terpisah `Range` objek untuk setiap bagian yang ingin Anda gabungkan.
 
-3. **Apa yang terjadi jika direktori yang ditentukan tidak ada?**  
-   Operasi penyimpanan akan gagal; pastikan jalur direktori Anda benar dan dapat diakses.
+**Apa yang terjadi jika direktori yang ditentukan tidak ada?**  
+Operasi penyimpanan akan gagal; pastikan jalur direktori Anda benar dan dapat diakses.
 
-4. **Apakah ada batasan berapa banyak sel yang dapat saya gabungkan?**  
-   Aspose.Cells mendukung rentang yang besar, tetapi kinerjanya dapat bervariasi berdasarkan sumber daya sistem.
+**Apakah ada batasan berapa banyak sel yang dapat saya gabungkan?**  
+Aspose.Cells mendukung rentang yang besar, tetapi kinerjanya dapat bervariasi berdasarkan sumber daya sistem.
 
-5. **Bagaimana cara menerapkan pemformatan pada sel yang digabungkan?**  
-   Használat `Style` objek yang tersedia di Aspose.Cells untuk penyesuaian setelah penggabungan.
+**Bagaimana cara menerapkan pemformatan pada sel yang digabungkan?**  
+Használat `Style` objek yang tersedia di Aspose.Cells untuk penyesuaian setelah penggabungan.
 
 ## Erőforrás
 

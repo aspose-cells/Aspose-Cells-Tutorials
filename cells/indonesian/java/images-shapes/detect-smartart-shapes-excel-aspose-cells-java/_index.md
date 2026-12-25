@@ -149,20 +149,20 @@ Dalam tutorial ini, Anda telah mempelajari cara mendeteksi bentuk SmartArt dalam
 
 ## GYIK szekció
 
-1. **Bagaimana cara menangani beberapa bentuk dalam lembar kerja?**
-   - Ulangi koleksi bentuk menggunakan `ws.getShapes().toArray()` untuk memproses masing-masing secara individual.
+**Bagaimana cara menangani beberapa bentuk dalam lembar kerja?**  
+Ulangi koleksi bentuk menggunakan `ws.getShapes().toArray()` untuk memproses masing-masing secara individual.
 
-2. **Bisakah saya mendeteksi jenis bentuk lainnya juga?**
-   - Ya, Aspose.Cells menyediakan metode seperti `isChart()`, `isTextBox()`dll., untuk mendeteksi berbagai jenis bentuk.
+**Bisakah saya mendeteksi jenis bentuk lainnya juga?**  
+Ya, Aspose.Cells menyediakan metode seperti `isChart()`, `isTextBox()`dll., untuk mendeteksi berbagai jenis bentuk.
 
-3. **Bagaimana jika file Excel saya tidak berisi bentuk SmartArt?**
-   - Metode ini akan mengembalikan false, yang menunjukkan tidak ada SmartArt dalam koleksi bentuk yang diperiksa.
+**Bagaimana jika file Excel saya tidak berisi bentuk SmartArt?**  
+Metode ini akan mengembalikan false, yang menunjukkan tidak ada SmartArt dalam koleksi bentuk yang diperiksa.
 
-4. **Bagaimana saya dapat mengintegrasikan Aspose.Cells dengan aplikasi Java lainnya?**
-   - Gunakan API Aspose yang komprehensif untuk menangani operasi Excel dalam aplikasi Anda dengan mulus.
+**Bagaimana saya dapat mengintegrasikan Aspose.Cells dengan aplikasi Java lainnya?**  
+Gunakan API Aspose yang komprehensif untuk menangani operasi Excel dalam aplikasi Anda dengan mulus.
 
-5. **Apakah ada batasan ukuran file Excel yang dapat saya proses?**
-   - Meskipun tidak ada batasan ukuran file yang jelas, pemrosesan file besar mungkin memerlukan strategi manajemen memori tambahan.
+**Apakah ada batasan ukuran file Excel yang dapat saya proses?**  
+Meskipun tidak ada batasan ukuran file yang jelas, pemrosesan file besar mungkin memerlukan strategi manajemen memori tambahan.
 
 ## Erőforrás
 

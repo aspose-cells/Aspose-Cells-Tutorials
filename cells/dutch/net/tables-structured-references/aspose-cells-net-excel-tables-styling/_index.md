@@ -176,16 +176,21 @@ In deze tutorial heb je geleerd hoe je Excel-tabellen kunt maken en opmaken met 
 Klaar om het uit te proberen? Begin vandaag nog met de implementatie van deze oplossingen in uw projecten!
 
 ## FAQ-sectie
-1. **Wat is Aspose.Cells voor .NET?**
-   - Een bibliotheek voor het programmatisch beheren van Excel-bestanden.
-2. **Hoe installeer ik Aspose.Cells?**
-   - Gebruik NuGet of de pakketbeheerconsole zoals eerder beschreven.
-3. **Kan ik Aspose.Cells gebruiken in een webapplicatie?**
-   - Ja, integratie in diverse .NET-gebaseerde applicaties wordt ondersteund.
-4. **Zijn er kosten verbonden aan het gebruik van Aspose.Cells?**
-   - Er is een gratis proefversie beschikbaar; voor volledige functionaliteit is aankoop vereist.
-5. **Hoe vraag ik een licentie aan?**
-   - Volg de stappen in het gedeelte 'Licentie aanschaffen' hierboven.
+
+**Wat is Aspose.Cells voor .NET?**  
+Een bibliotheek voor het programmatisch beheren van Excel-bestanden.
+
+**Hoe installeer ik Aspose.Cells?**  
+Gebruik NuGet of de pakketbeheerconsole zoals eerder beschreven.
+
+**Kan ik Aspose.Cells gebruiken in een webapplicatie?**  
+Ja, integratie in diverse .NET-gebaseerde applicaties wordt ondersteund.
+
+**Zijn er kosten verbonden aan het gebruik van Aspose.Cells?**  
+Er is een gratis proefversie beschikbaar; voor volledige functionaliteit is aankoop vereist.
+
+**Hoe vraag ik een licentie aan?**  
+Volg de stappen in het gedeelte 'Licentie aanschaffen' hierboven.
 
 ## Bronnen
 - [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/)

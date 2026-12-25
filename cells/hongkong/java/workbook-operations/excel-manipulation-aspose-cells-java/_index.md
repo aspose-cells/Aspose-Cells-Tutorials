@@ -145,16 +145,21 @@ while (rowsIterator.hasNext()) {
 - 探索 Aspose.Cells 中的條件格式或資料驗證功能。
 
 ## 常見問題部分
-1. **如何安裝 Aspose.Cells for Java？**
-   - 使用 Maven 或 Gradle 新增依賴項，如上所述。
-2. **我可以在沒有許可證的情況下使用 Aspose.Cells 嗎？**
-   - 是的，但有評估浮水印和限制功能等限制。
-3. **使用 Aspose.Cells 的主要好處是什麼？**
-   - 它以最少的編碼工作提供了強大的 Excel 操作功能。
-4. **如何有效處理大型資料集？**
-   - 批量處理資料並仔細管理記憶體使用情況。
-5. **是否可以將 Aspose.Cells 與其他 Java 函式庫整合？**
-   - 當然，因為它與大多數 Java 開發環境和工具相容。
+
+**如何安裝 Aspose.Cells for Java？**  
+使用 Maven 或 Gradle 新增依賴項，如上所述。
+
+**我可以在沒有許可證的情況下使用 Aspose.Cells 嗎？**  
+是的，但有評估浮水印和限制功能等限制。
+
+**使用 Aspose.Cells 的主要好處是什麼？**  
+它以最少的編碼工作提供了強大的 Excel 操作功能。
+
+**如何有效處理大型資料集？**  
+批量處理資料並仔細管理記憶體使用情況。
+
+**是否可以將 Aspose.Cells 與其他 Java 函式庫整合？**  
+當然，因為它與大多數 Java 開發環境和工具相容。
 
 ## 資源
 - [Aspose.Cells文檔](https://reference.aspose.com/cells/java/)

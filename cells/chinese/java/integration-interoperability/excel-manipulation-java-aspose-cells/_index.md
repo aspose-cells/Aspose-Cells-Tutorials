@@ -260,20 +260,20 @@ public class CreatingExcelTables {
 
 ## 常见问题 (FAQ)
 
-1.  **什么是 Aspose.Cells for Java？**
-    * Aspose.Cells for Java 是一个强大的 Java API，允许您创建、操作和转换 Excel 文件，而无需安装 Microsoft Excel。
+**什么是 Aspose.Cells for Java？**  
+Aspose.Cells for Java 是一个强大的 Java API，允许您创建、操作和转换 Excel 文件，而无需安装 Microsoft Excel。
 
-2.  **我可以将条件格式应用到我创建的表格吗？**
-    * 是的，Aspose.Cells 通过其 `FormatConditionCollection` API。
+**我可以将条件格式应用到我创建的表格吗？**  
+是的，Aspose.Cells 通过其 `FormatConditionCollection` API。
 
-3.  **Aspose.Cells for Java 支持哪些类型的图表？**
-    * Aspose.Cells 支持多种标准 Excel 图表类型，包括柱状图、条形图、折线图、饼图、面积图、散点图等等。
+**Aspose.Cells for Java 支持哪些类型的图表？**  
+Aspose.Cells 支持多种标准 Excel 图表类型，包括柱状图、条形图、折线图、饼图、面积图、散点图等等。
 
-4.  **是否可以使用 Aspose.Cells 保护我的 Excel 工作簿的特定部分？**
-    * 当然！您可以应用各种级别的保护，包括工作表级别、工作簿级别，甚至特定单元格范围的保护，并设置不同的权限。
+**是否可以使用 Aspose.Cells 保护我的 Excel 工作簿的特定部分？**  
+当然！您可以应用各种级别的保护，包括工作表级别、工作簿级别，甚至特定单元格范围的保护，并设置不同的权限。
 
-5.  **Aspose.Cells for Java 可以处理不同的 Excel 文件格式吗？**
-    * 是的，Aspose.Cells 支持多种 Excel 文件格式，包括 XLS、XLSX、XLSM、XLSB、CSV 等，可进行读取和写入操作。
+**Aspose.Cells for Java 可以处理不同的 Excel 文件格式吗？**  
+是的，Aspose.Cells 支持多种 Excel 文件格式，包括 XLS、XLSX、XLSM、XLSB、CSV 等，可进行读取和写入操作。
 
 ## 有用的资源
 

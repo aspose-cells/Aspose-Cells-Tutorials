@@ -102,16 +102,22 @@ Aby zapewnić optymalną wydajność podczas korzystania z Aspose.Cells Java:
 W tym przewodniku opisano, jak kopiować wiele kolumn w arkuszu kalkulacyjnym za pomocą Aspose.Cells Java, od konfiguracji środowiska po implementację kodu. Zautomatyzuj powtarzalne zadania w programie Excel i usprawnij procesy zarządzania danymi.
 **Następne kroki**: Poznaj inne funkcje pakietu Aspose.Cells for Java, takie jak formatowanie warunkowe i tworzenie wykresów, aby jeszcze bardziej udoskonalić swoje umiejętności automatyzacji pracy w programie Excel.
 ## Sekcja FAQ
-1. **Jak rozwiązać błędy występujące podczas kopiowania kolumn?**
-   - Upewnij się, że indeksy źródłowe i docelowe są poprawne i mieszczą się w granicach dostępnych danych.
-2. **Czy mogę kopiować kolumny pomiędzy różnymi arkuszami kalkulacyjnymi za pomocą Aspose.Cells?**
-   - Tak, poprzez dostęp do innego arkusza kalkulacyjnego `Cells` kolekcję w sposób podobny do tego, w jaki uzyskaliśmy dostęp do arkusza „Kolumny”.
-3. **Co powinienem zrobić, jeśli skopiowane kolumny zawierają formuły, które wymagają aktualizacji?**
-   - Przelicz lub odśwież zależne komórki po skopiowaniu za pomocą metod skoroszytu, takich jak `calculateFormula()`.
-4. **Czy liczba kolumn, które mogę skopiować, jest ograniczona?**
-   - Generalnie nie ma żadnych sztywnych ograniczeń, poza ograniczeniami pamięci i limitami liczby kolumn w programie Excel (np. 16 384 w nowszych wersjach).
-5. **Jak zintegrować tę funkcjonalność z istniejącą aplikacją Java?**
-   - Importuj klasy Aspose.Cells, zainicjuj `Workbook` obiekt ze ścieżką do pliku i zastosuj metody pokazane na obrazku.
+
+**Jak rozwiązać błędy występujące podczas kopiowania kolumn?**  
+Upewnij się, że indeksy źródłowe i docelowe są poprawne i mieszczą się w granicach dostępnych danych.
+
+**Czy mogę kopiować kolumny pomiędzy różnymi arkuszami kalkulacyjnymi za pomocą Aspose.Cells?**  
+Tak, poprzez dostęp do innego arkusza kalkulacyjnego `Cells` kolekcję w sposób podobny do tego, w jaki uzyskaliśmy dostęp do arkusza „Kolumny”.
+
+**Co powinienem zrobić, jeśli skopiowane kolumny zawierają formuły, które wymagają aktualizacji?**  
+Przelicz lub odśwież zależne komórki po skopiowaniu za pomocą metod skoroszytu, takich jak `calculateFormula()`.
+
+**Czy liczba kolumn, które mogę skopiować, jest ograniczona?**  
+Generalnie nie ma żadnych sztywnych ograniczeń, poza ograniczeniami pamięci i limitami liczby kolumn w programie Excel (np. 16 384 w nowszych wersjach).
+
+**Jak zintegrować tę funkcjonalność z istniejącą aplikacją Java?**  
+Importuj klasy Aspose.Cells, zainicjuj `Workbook` obiekt ze ścieżką do pliku i zastosuj metody pokazane na obrazku.
+
 ## Zasoby
 - [Dokumentacja Aspose.Cells dla Java](https://reference.aspose.com/cells/java/)
 - [Pobierz najnowszą wersję](https://releases.aspose.com/cells/java/)

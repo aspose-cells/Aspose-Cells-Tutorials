@@ -186,16 +186,20 @@ Dzięki temu samouczkowi nauczyłeś się, jak skutecznie tworzyć, ładować i 
 
 ## Sekcja FAQ
 
-1. **Czy mogę stylizować wiele tabel przestawnych jednocześnie?**
-   - Tak, przejrzyj wszystkie tabele przestawne w arkuszu kalkulacyjnym i zastosuj style w razie potrzeby.
-2. **Jak obsługiwać duże skoroszyty bez problemów z wydajnością?**
-   - Zoptymalizuj dane, przetwarzając je w mniejszych segmentach lub korzystając z takich funkcji, jak przesyłanie strumieniowe, aby zmniejszyć ilość zajmowanej pamięci.
-3. **Czy można dostosować style czcionek i kolory tła?**
-   - Oczywiście, Aspose.Cells pozwala na kompleksową stylizację, obejmującą czcionki, obramowania i wiele więcej.
-4. **Co zrobić, jeśli nazwa arkusza kalkulacyjnego zawiera znaki specjalne?**
-   - Upewnij się, że Twój kod prawidłowo obsługuje takie przypadki, stosując odpowiednie techniki ucieczki ciągów znaków lub kodowania.
-5. **Czy mogę przywrócić oryginalny styl tabeli przestawnej po zastosowaniu zmian?**
-   - Przywracanie stylów wymaga zapisania stanu oryginalnego przed wprowadzeniem zmian, a następnie przywrócenia go w razie potrzeby.
+**Czy mogę stylizować wiele tabel przestawnych jednocześnie?**  
+Tak, przejrzyj wszystkie tabele przestawne w arkuszu kalkulacyjnym i zastosuj style w razie potrzeby.
+
+**Jak obsługiwać duże skoroszyty bez problemów z wydajnością?**  
+Zoptymalizuj dane, przetwarzając je w mniejszych segmentach lub korzystając z takich funkcji, jak przesyłanie strumieniowe, aby zmniejszyć ilość zajmowanej pamięci.
+
+**Czy można dostosować style czcionek i kolory tła?**  
+Oczywiście, Aspose.Cells pozwala na kompleksową stylizację, obejmującą czcionki, obramowania i wiele więcej.
+
+**Co zrobić, jeśli nazwa arkusza kalkulacyjnego zawiera znaki specjalne?**  
+Upewnij się, że Twój kod prawidłowo obsługuje takie przypadki, stosując odpowiednie techniki ucieczki ciągów znaków lub kodowania.
+
+**Czy mogę przywrócić oryginalny styl tabeli przestawnej po zastosowaniu zmian?**  
+Przywracanie stylów wymaga zapisania stanu oryginalnego przed wprowadzeniem zmian, a następnie przywrócenia go w razie potrzeby.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells Java](https://reference.aspose.com/cells/java/)

@@ -160,20 +160,20 @@ Agora você domina a criação e o uso de intervalos nomeados com o Aspose.Cells
 
 ## Seção de perguntas frequentes
 
-1. **Como atualizo um intervalo nomeado?**
-   - Acesse o `Name` objeto usando `getNames().get(index)` e modificar seu `RefersTo` propriedade.
-   
-2. **Intervalos nomeados podem abranger várias células?**
-   - Sim, você pode definir `RefersTo` para um intervalo de células como `"=Sheet1!$A$3:$B$10"`.
+**Como atualizo um intervalo nomeado?**  
+Acesse o `Name` objeto usando `getNames().get(index)` e modificar seu `RefersTo` propriedade.
 
-3. **E se minha fórmula não for atualizada automaticamente?**
-   - Certifique-se de ligar `book.calculateFormula()` depois de definir valores ou fórmulas.
+**Intervalos nomeados podem abranger várias células?**  
+Sim, você pode definir `RefersTo` para um intervalo de células como `"=Sheet1!$A$3:$B$10"`.
 
-4. **Como faço para remover um intervalo nomeado?**
-   - Usar `worksheets.getNames().remove(index)` onde `index` é a posição do intervalo nomeado na coleção.
+**E se minha fórmula não for atualizada automaticamente?**  
+Certifique-se de ligar `book.calculateFormula()` depois de definir valores ou fórmulas.
 
-5. **Existe algum limite para o número de intervalos nomeados?**
-   - Embora tecnicamente limitadas, as restrições práticas dependem da complexidade e do tamanho da sua pasta de trabalho.
+**Como faço para remover um intervalo nomeado?**  
+Usar `worksheets.getNames().remove(index)` onde `index` é a posição do intervalo nomeado na coleção.
+
+**Existe algum limite para o número de intervalos nomeados?**  
+Embora tecnicamente limitadas, as restrições práticas dependem da complexidade e do tamanho da sua pasta de trabalho.
 
 ## Recursos
 

@@ -180,20 +180,20 @@ class ConvertExcelToPdfWithCustomProvider
 
 ## 常见问题解答部分
 
-1. **什么是 `IStreamProvider` 在 Aspose.Cells 中？**
-   - 它是用于在文档转换过程中管理外部资源的接口。
+**什么是 `IStreamProvider` 在 Aspose.Cells 中？**  
+它是用于在文档转换过程中管理外部资源的接口。
 
-2. **我可以将此方法用于 Excel 以外的文件吗？**
-   - 这里主要关注的是 Excel，但该概念可以适用于其他支持的格式。
+**我可以将此方法用于 Excel 以外的文件吗？**  
+这里主要关注的是 Excel，但该概念可以适用于其他支持的格式。
 
-3. **如何处理流中的大型图像文件？**
-   - 考虑在嵌入图像之前对其进行压缩，以优化内存使用率。
+**如何处理流中的大型图像文件？**  
+考虑在嵌入图像之前对其进行压缩，以优化内存使用率。
 
-4. **实施过程中有哪些常见错误 `IStreamProvider`？**
-   - 常见问题包括路径规范不正确和流操作期间未处理的异常。
+**实施过程中有哪些常见错误 `IStreamProvider`？**  
+常见问题包括路径规范不正确和流操作期间未处理的异常。
 
-5. **在哪里可以找到有关 Aspose.Cells for .NET 的更多资源？**
-   - 访问 [Aspose 文档](https://reference.aspose.com/cells/net/) 以获得全面的指南和 API 参考。
+**在哪里可以找到有关 Aspose.Cells for .NET 的更多资源？**  
+访问 [Aspose 文档](https://reference.aspose.com/cells/net/) 以获得全面的指南和 API 参考。
 
 ## 资源
 

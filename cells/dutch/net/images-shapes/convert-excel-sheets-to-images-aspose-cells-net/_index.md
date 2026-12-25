@@ -165,16 +165,20 @@ Experimenteer met verschillende `ImageOrPrintOptions` instellingen of integreer 
 
 ## FAQ-sectie
 
-1. **Kan ik Aspose.Cells voor .NET gebruiken in commerciële projecten?**
-   Ja, maar je moet wel een licentie aanschaffen. Je kunt beginnen met een tijdelijke licentie ter evaluatie.
-2. **Welke afbeeldingformaten worden door Aspose.Cells ondersteund?**
-   JPEG, PNG, BMP en meer. Bekijk de `ImageType` Voor meer informatie, zie de accommodatie.
-3. **Hoe kan ik grote Excel-bestanden efficiënt verwerken?**
-   Overweeg om gegevens in delen te verwerken of asynchrone bewerkingen te gebruiken om het geheugengebruik effectief te beheren.
-4. **Kan deze methode meerdere vellen tegelijk converteren?**
-   Ja, u kunt door alle werkbladen in een werkmap heen lopen en hetzelfde renderingproces toepassen.
-5. **Wat zijn enkele algemene tips voor het oplossen van problemen met Aspose.Cells .NET?**
-   Zorg ervoor dat uw bibliotheekversie up-to-date is en controleer of de bestandspaden correct zijn opgegeven.
+**Kan ik Aspose.Cells voor .NET gebruiken in commerciële projecten?**  
+Ja, maar je moet wel een licentie aanschaffen. Je kunt beginnen met een tijdelijke licentie ter evaluatie.
+
+**Welke afbeeldingformaten worden door Aspose.Cells ondersteund?**  
+JPEG, PNG, BMP en meer. Bekijk de `ImageType` Voor meer informatie, zie de accommodatie.
+
+**Hoe kan ik grote Excel-bestanden efficiënt verwerken?**  
+Overweeg om gegevens in delen te verwerken of asynchrone bewerkingen te gebruiken om het geheugengebruik effectief te beheren.
+
+**Kan deze methode meerdere vellen tegelijk converteren?**  
+Ja, u kunt door alle werkbladen in een werkmap heen lopen en hetzelfde renderingproces toepassen.
+
+**Wat zijn enkele algemene tips voor het oplossen van problemen met Aspose.Cells .NET?**  
+Zorg ervoor dat uw bibliotheekversie up-to-date is en controleer of de bestandspaden correct zijn opgegeven.
 
 ## Bronnen
 - [Aspose-documentatie](https://reference.aspose.com/cells/net/)

@@ -153,16 +153,21 @@ Bu kılavuzda, Aspose.Cells for Java kullanarak Excel dosyalarını yüklemeyi, 
 Uygulamalarınızı daha da geliştirmek için Aspose.Cells'in veri filtreleme ve grafik oluşturma gibi ek özelliklerini keşfedin.
 
 ## SSS Bölümü
-1. **Aspose.Cells Nedir?**
-   - Java'da Excel dosyalarını düzenlemek için güçlü bir kütüphane.
-2. **Renk dışında başka kriterlere göre sıralama yapabilir miyim?**
-   - Evet, metin, sayı, tarih vb. temelinde sıralama yapabilirsiniz.
-3. **Büyük veri kümelerini nasıl verimli bir şekilde yönetebilirim?**
-   - Sıralama aralıklarını optimize edin ve bellek kullanımını etkin bir şekilde yönetin.
-4. **Verilerim arasında hücre renkleri tutarlı olmazsa ne olur?**
-   - Renk tabanlı sıralamayı uygulamadan önce veri kümenizde tekdüzeliği sağlayın.
-5. **Aspose.Cells ile işleyebileceğim dosya sayısının bir sınırı var mı?**
-   - İşlem kapasitesi sistem kaynaklarına bağlıdır; büyük veri kümeleri için optimize edin.
+
+**Aspose.Cells Nedir?**  
+Java'da Excel dosyalarını düzenlemek için güçlü bir kütüphane.
+
+**Renk dışında başka kriterlere göre sıralama yapabilir miyim?**  
+Evet, metin, sayı, tarih vb. temelinde sıralama yapabilirsiniz.
+
+**Büyük veri kümelerini nasıl verimli bir şekilde yönetebilirim?**  
+Sıralama aralıklarını optimize edin ve bellek kullanımını etkin bir şekilde yönetin.
+
+**Verilerim arasında hücre renkleri tutarlı olmazsa ne olur?**  
+Renk tabanlı sıralamayı uygulamadan önce veri kümenizde tekdüzeliği sağlayın.
+
+**Aspose.Cells ile işleyebileceğim dosya sayısının bir sınırı var mı?**  
+İşlem kapasitesi sistem kaynaklarına bağlıdır; büyük veri kümeleri için optimize edin.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/cells/java/)

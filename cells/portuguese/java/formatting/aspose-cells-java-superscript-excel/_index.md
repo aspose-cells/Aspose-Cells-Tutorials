@@ -157,16 +157,20 @@ Implemente esta solução em seu próximo projeto para agilizar as tarefas de pr
 
 ## Seção de perguntas frequentes
 
-1. **Como aplico a formatação de subscrito?**
-   - Semelhante ao sobrescrito, defina `font.setSubscript(true)` no estilo da fonte da célula.
-2. **Posso alterar o tamanho e a cor da fonte junto com o sobrescrito?**
-   - Sim, modifique outras propriedades do `Font` objeto como `setSize()` ou `setColor()` antes de definir o estilo.
-3. **E se minha pasta de trabalho não estiver sendo salva corretamente?**
-   - Certifique-se de ter permissões de gravação para o diretório onde seu aplicativo está tentando salvar o arquivo.
-4. **Como posso aplicar sobrescrito a um intervalo de células?**
-   - Repita o intervalo de células desejado e aplique o estilo individualmente.
-5. **O Aspose.Cells é gratuito?**
-   - Oferece um teste gratuito com limitações. Para acesso total, considere adquirir uma licença.
+**Como aplico a formatação de subscrito?**  
+Semelhante ao sobrescrito, defina `font.setSubscript(true)` no estilo da fonte da célula.
+
+**Posso alterar o tamanho e a cor da fonte junto com o sobrescrito?**  
+Sim, modifique outras propriedades do `Font` objeto como `setSize()` ou `setColor()` antes de definir o estilo.
+
+**E se minha pasta de trabalho não estiver sendo salva corretamente?**  
+Certifique-se de ter permissões de gravação para o diretório onde seu aplicativo está tentando salvar o arquivo.
+
+**Como posso aplicar sobrescrito a um intervalo de células?**  
+Repita o intervalo de células desejado e aplique o estilo individualmente.
+
+**O Aspose.Cells é gratuito?**  
+Oferece um teste gratuito com limitações. Para acesso total, considere adquirir uma licença.
 
 ## Recursos
 

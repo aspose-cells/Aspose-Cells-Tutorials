@@ -163,16 +163,20 @@ Postępując zgodnie z tym przewodnikiem, nauczyłeś się, jak konwertować wyk
 
 ## Sekcja FAQ
 
-1. **Jaki jest najlepszy sposób obsługi dużych plików Excela?**
-   - Stosuj efektywne praktyki zarządzania pamięcią, takie jak prawidłowe usuwanie obiektów i optymalizacja logiki przetwarzania danych.
-2. **Czy mogę konwertować wiele wykresów jednocześnie?**
-   - Tak, przejrzyj wszystkie wykresy w arkuszu kalkulacyjnym za pomocą pętli i zastosuj `ToPdf` Metodę tę należy stosować indywidualnie.
-3. **Jak obsługiwać wyjątki podczas konwersji?**
-   - Wdróż bloki try-catch, aby zarządzać potencjalnymi błędami, takimi jak problemy z dostępem do plików lub niezgodności formatów.
-4. **Czy Aspose.Cells jest kompatybilny z innymi językami programowania poza C#?**
-   - Tak, obsługuje wiele języków poprzez biblioteki .NET i Java.
-5. **Co zrobić, jeśli napotkam na wąskie gardła wydajności?**
-   - Stwórz profil swojej aplikacji, aby zidentyfikować wolniejsze sekcje i zoptymalizować je poprzez aktualizację biblioteki lub dostosowanie wykorzystania zasobów.
+**Jaki jest najlepszy sposób obsługi dużych plików Excela?**  
+Stosuj efektywne praktyki zarządzania pamięcią, takie jak prawidłowe usuwanie obiektów i optymalizacja logiki przetwarzania danych.
+
+**Czy mogę konwertować wiele wykresów jednocześnie?**  
+Tak, przejrzyj wszystkie wykresy w arkuszu kalkulacyjnym za pomocą pętli i zastosuj `ToPdf` Metodę tę należy stosować indywidualnie.
+
+**Jak obsługiwać wyjątki podczas konwersji?**  
+Wdróż bloki try-catch, aby zarządzać potencjalnymi błędami, takimi jak problemy z dostępem do plików lub niezgodności formatów.
+
+**Czy Aspose.Cells jest kompatybilny z innymi językami programowania poza C#?**  
+Tak, obsługuje wiele języków poprzez biblioteki .NET i Java.
+
+**Co zrobić, jeśli napotkam na wąskie gardła wydajności?**  
+Stwórz profil swojej aplikacji, aby zidentyfikować wolniejsze sekcje i zoptymalizować je poprzez aktualizację biblioteki lub dostosowanie wykorzystania zasobów.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/cells/net/)

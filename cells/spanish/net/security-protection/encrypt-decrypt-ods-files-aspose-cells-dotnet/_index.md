@@ -162,20 +162,20 @@ Para obtener documentación y recursos más detallados, visite el sitio web [Doc
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cuál es la diferencia entre el cifrado ODS y la protección con contraseña en Excel?**
-   Si bien ambos métodos restringen el acceso, Aspose.Cells proporciona una API sólida para el control programático de los archivos ODS.
+**¿Cuál es la diferencia entre el cifrado ODS y la protección con contraseña en Excel?**  
+Si bien ambos métodos restringen el acceso, Aspose.Cells proporciona una API sólida para el control programático de los archivos ODS.
 
-2. **¿Puedo utilizar Aspose.Cells también para cifrar archivos PDF?**
-   Sí, Aspose.Cells puede manejar varios formatos de archivos, incluidos PDF, con su biblioteca hermana, Aspose.PDF para .NET.
+**¿Puedo utilizar Aspose.Cells también para cifrar archivos PDF?**  
+Sí, Aspose.Cells puede manejar varios formatos de archivos, incluidos PDF, con su biblioteca hermana, Aspose.PDF para .NET.
 
-3. **¿Cómo puedo solucionar problemas de intentos de cifrado fallidos?**
-   Verifique la exactitud de su contraseña y asegúrese de que la ruta del archivo sea correcta.
+**¿Cómo puedo solucionar problemas de intentos de cifrado fallidos?**  
+Verifique la exactitud de su contraseña y asegúrese de que la ruta del archivo sea correcta.
 
-4. **¿Es posible integrar Aspose.Cells con servicios en la nube?**
-   ¡Por supuesto! Puedes integrarlo sin problemas con soluciones de almacenamiento en la nube como AWS S3 o Azure Blob Storage para una gestión de datos optimizada.
+**¿Es posible integrar Aspose.Cells con servicios en la nube?**  
+¡Por supuesto! Puedes integrarlo sin problemas con soluciones de almacenamiento en la nube como AWS S3 o Azure Blob Storage para una gestión de datos optimizada.
 
-5. **¿Qué debo hacer si mi archivo descifrado parece estar dañado?**
-   Verifique la contraseña y asegúrese de que no haya errores durante el descifrado. Considere volver a cifrar y descifrar para comprobar la integridad del archivo.
+**¿Qué debo hacer si mi archivo descifrado parece estar dañado?**  
+Verifique la contraseña y asegúrese de que no haya errores durante el descifrado. Considere volver a cifrar y descifrar para comprobar la integridad del archivo.
 
 ## Recursos
 

@@ -125,16 +125,21 @@ A continuación, explore otras opciones de personalización de gráficos proporc
 ¿Listo para probarlo? Sumérgete en el [Documentación de Aspose](https://reference.aspose.com/cells/net/) ¡Para obtener información más detallada!
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.Cells para .NET?**
-   - Una biblioteca que permite la manipulación de archivos Excel en aplicaciones .NET, proporcionando funciones como la creación de gráficos y la inserción de imágenes.
-2. **¿Puedo agregar varias imágenes a un solo gráfico?**
-   - Sí, iterar sobre el `chart.Shapes` Colección para agregar tantas imágenes como necesites.
-3. **¿Cómo puedo manejar imágenes grandes de manera eficiente?**
-   - Optimice sus imágenes antes de agregarlas y administre los recursos de transmisión de manera efectiva para evitar pérdidas de memoria.
-4. **¿Aspose.Cells es compatible con todas las versiones .NET?**
-   - Es compatible con varios marcos .NET; consulte el [documentación](https://reference.aspose.com/cells/net/) para obtener detalles de compatibilidad específicos.
-5. **¿Cuáles son algunos problemas comunes al agregar imágenes?**
-   - Los errores más comunes incluyen referencias de rutas incorrectas y pérdidas de memoria por no cerrar los flujos correctamente.
+
+**¿Qué es Aspose.Cells para .NET?**  
+Una biblioteca que permite la manipulación de archivos Excel en aplicaciones .NET, proporcionando funciones como la creación de gráficos y la inserción de imágenes.
+
+**¿Puedo agregar varias imágenes a un solo gráfico?**  
+Sí, iterar sobre el `chart.Shapes` Colección para agregar tantas imágenes como necesites.
+
+**¿Cómo puedo manejar imágenes grandes de manera eficiente?**  
+Optimice sus imágenes antes de agregarlas y administre los recursos de transmisión de manera efectiva para evitar pérdidas de memoria.
+
+**¿Aspose.Cells es compatible con todas las versiones .NET?**  
+Es compatible con varios marcos .NET; consulte el [documentación](https://reference.aspose.com/cells/net/) para obtener detalles de compatibilidad específicos.
+
+**¿Cuáles son algunos problemas comunes al agregar imágenes?**  
+Los errores más comunes incluyen referencias de rutas incorrectas y pérdidas de memoria por no cerrar los flujos correctamente.
 
 ## Recursos
 - **Documentación:** [Referencia de Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

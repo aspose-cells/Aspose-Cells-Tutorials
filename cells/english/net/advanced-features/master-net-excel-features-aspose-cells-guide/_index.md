@@ -164,20 +164,21 @@ book.Save(outputFilePath);
 By following this guide, you've gained insights into setting up directories, creating workbooks, managing protected ranges, and saving files using Aspose.Cells for .NET. These skills are crucial for any developer working with Excel in a .NET environment. To further explore Aspose.Cells' capabilities, consider diving into its [documentation](https://reference.aspose.com/cells/net/) or experimenting with other features.
 
 ## FAQ Section
-1. **How do I install Aspose.Cells for .NET?**
-   - Use the .NET CLI command `dotnet add package Aspose.Cells` or the Package Manager's `Install-Package Aspose.Cells`.
-   
-2. **Can I protect an entire workbook, not just a worksheet?**
-   - Yes, you can apply protection at both the worksheet and workbook levels using similar methods.
-   
-3. **What are some common issues when setting up directories?**
-   - Ensure paths are correctly defined and accessible by your application's running environment.
-   
-4. **How do I obtain a free trial license for Aspose.Cells?**
-   - Visit the [Temporary License](https://purchase.aspose.com/temporary-license/) page to request a temporary license.
-   
-5. **Can Aspose.Cells be used in web applications?**
-   - Absolutely! Aspose.Cells is compatible with various .NET environments, including ASP.NET for web application development.
+
+**How do I install Aspose.Cells for .NET?**  
+Use the .NET CLI command `dotnet add package Aspose.Cells` or the Package Manager's `Install-Package Aspose.Cells`.
+
+**Can I protect an entire workbook, not just a worksheet?**  
+Yes, you can apply protection at both the worksheet and workbook levels using similar methods.
+
+**What are some common issues when setting up directories?**  
+Ensure paths are correctly defined and accessible by your application's running environment.
+
+**How do I obtain a free trial license for Aspose.Cells?**  
+Visit the [Temporary License](https://purchase.aspose.com/temporary-license/) page to request a temporary license.
+
+**Can Aspose.Cells be used in web applications?**  
+Absolutely! Aspose.Cells is compatible with various .NET environments, including ASP.NET for web application development.
 
 ## Resources
 - **Documentation**: [Aspose.Cells for .NET Documentation](https://reference.aspose.com/cells/net/)

@@ -178,16 +178,20 @@ Para explorar mais os recursos do Aspose.Cells ou se aprofundar em suas capacida
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.Cells?**
-   - Aspose.Cells para .NET é uma biblioteca que permite aos desenvolvedores trabalhar com arquivos do Excel programaticamente.
-2. **Como instalo o Aspose.Cells no meu projeto?**
-   - Você pode adicioná-lo por meio do .NET CLI ou do Gerenciador de Pacotes NuGet, conforme mostrado anteriormente.
-3. **Posso usar o Aspose.Cells gratuitamente?**
-   - Sim, você pode baixar uma versão de teste para testar seus recursos antes de comprar uma licença.
-4. **O que são segmentadores no Excel?**
-   - Os segmentadores fornecem controles de filtragem interativos que facilitam a filtragem de dados em tabelas dinâmicas e gráficos.
-5. **Há suporte disponível caso eu encontre problemas?**
-   - Sim, a Aspose oferece suporte por meio de seu [fórum](https://forum.aspose.com/c/cells/9).
+**O que é Aspose.Cells?**  
+Aspose.Cells para .NET é uma biblioteca que permite aos desenvolvedores trabalhar com arquivos do Excel programaticamente.
+
+**Como instalo o Aspose.Cells no meu projeto?**  
+Você pode adicioná-lo por meio do .NET CLI ou do Gerenciador de Pacotes NuGet, conforme mostrado anteriormente.
+
+**Posso usar o Aspose.Cells gratuitamente?**  
+Sim, você pode baixar uma versão de teste para testar seus recursos antes de comprar uma licença.
+
+**O que são segmentadores no Excel?**  
+Os segmentadores fornecem controles de filtragem interativos que facilitam a filtragem de dados em tabelas dinâmicas e gráficos.
+
+**Há suporte disponível caso eu encontre problemas?**  
+Sim, a Aspose oferece suporte por meio de seu [fórum](https://forum.aspose.com/c/cells/9).
 
 ## Recursos
 

@@ -110,16 +110,21 @@ Các bước tiếp theo? Khám phá thêm các khả năng của Aspose.Cells, 
 **Kêu gọi hành động:** Triển khai giải pháp này vào dự án của bạn ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để trích xuất hình ảnh từ nhiều trang tính cùng một lúc?**
-   - Lặp lại từng bảng tính bằng vòng lặp và áp dụng logic trích xuất cho tất cả hình ảnh tìm thấy.
-2. **Tôi có thể trích xuất hình ảnh khác ngoài JPEG không?**
-   - Vâng, thay đổi `ImageType` TRONG `ImageOrPrintOptions` sang các định dạng như PNG hoặc BMP.
-3. **Nếu tệp Excel của tôi không chứa hình ảnh nào thì sao?**
-   - Đảm bảo bảng tính có nhúng hình ảnh; nếu không, hãy xử lý trường hợp không có hình ảnh.
-4. **Làm thế nào để thiết lập Aspose.Cells trên Linux?**
-   - Thực hiện theo các bước cài đặt tương tự bằng .NET Core và đảm bảo khả năng tương thích với bản phân phối Linux của bạn.
-5. **Sự khác biệt giữa giấy phép tạm thời và giấy phép mua là gì?**
-   - Giấy phép tạm thời chỉ cho phép thử nghiệm trong thời gian có hạn, trong khi giấy phép đã mua sẽ cho phép truy cập đầy đủ.
+
+**Làm thế nào để trích xuất hình ảnh từ nhiều trang tính cùng một lúc?**  
+Lặp lại từng bảng tính bằng vòng lặp và áp dụng logic trích xuất cho tất cả hình ảnh tìm thấy.
+
+**Tôi có thể trích xuất hình ảnh khác ngoài JPEG không?**  
+Vâng, thay đổi `ImageType` TRONG `ImageOrPrintOptions` sang các định dạng như PNG hoặc BMP.
+
+**Nếu tệp Excel của tôi không chứa hình ảnh nào thì sao?**  
+Đảm bảo bảng tính có nhúng hình ảnh; nếu không, hãy xử lý trường hợp không có hình ảnh.
+
+**Làm thế nào để thiết lập Aspose.Cells trên Linux?**  
+Thực hiện theo các bước cài đặt tương tự bằng .NET Core và đảm bảo khả năng tương thích với bản phân phối Linux của bạn.
+
+**Sự khác biệt giữa giấy phép tạm thời và giấy phép mua là gì?**  
+Giấy phép tạm thời chỉ cho phép thử nghiệm trong thời gian có hạn, trong khi giấy phép đã mua sẽ cho phép truy cập đầy đủ.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/)

@@ -142,16 +142,21 @@ Bạn đã học cách thiết lập phiên bản tài liệu trong tệp Excel 
 - Khám phá toàn diện [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/java/) để biết thêm nhiều tính năng hơn.
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Cells dành cho Java là gì?**
-   - Một thư viện mạnh mẽ để quản lý các tệp Excel trong các ứng dụng Java, hỗ trợ nhiều định dạng và tính năng khác nhau.
-2. **Tôi có thể sử dụng Aspose.Cells mà không cần kết nối Internet không?**
-   - Có, sau khi cài đặt, nó sẽ chạy cục bộ trên hệ thống của bạn.
-3. **Làm thế nào để xử lý các tệp Excel lớn bằng Aspose.Cells?**
-   - Tối ưu hóa việc sử dụng bộ nhớ bằng cách xử lý dữ liệu theo từng phần hoặc sử dụng API phát trực tuyến có trong các phiên bản mới hơn.
-4. **Lợi ích của việc thiết lập các thuộc tính tài liệu như quản lý phiên bản là gì?**
-   - Nó giúp duy trì tính nhất quán và khả năng truy xuất trên nhiều tài liệu, đặc biệt hữu ích cho các dự án hợp tác.
-5. **Sử dụng Aspose.Cells cho Java có mất phí không?**
-   - Có bản dùng thử miễn phí, nhưng cần phải có giấy phép để sử dụng cho mục đích sản xuất.
+
+**Aspose.Cells dành cho Java là gì?**  
+Một thư viện mạnh mẽ để quản lý các tệp Excel trong các ứng dụng Java, hỗ trợ nhiều định dạng và tính năng khác nhau.
+
+**Tôi có thể sử dụng Aspose.Cells mà không cần kết nối Internet không?**  
+Có, sau khi cài đặt, nó sẽ chạy cục bộ trên hệ thống của bạn.
+
+**Làm thế nào để xử lý các tệp Excel lớn bằng Aspose.Cells?**  
+Tối ưu hóa việc sử dụng bộ nhớ bằng cách xử lý dữ liệu theo từng phần hoặc sử dụng API phát trực tuyến có trong các phiên bản mới hơn.
+
+**Lợi ích của việc thiết lập các thuộc tính tài liệu như quản lý phiên bản là gì?**  
+Nó giúp duy trì tính nhất quán và khả năng truy xuất trên nhiều tài liệu, đặc biệt hữu ích cho các dự án hợp tác.
+
+**Sử dụng Aspose.Cells cho Java có mất phí không?**  
+Có bản dùng thử miễn phí, nhưng cần phải có giấy phép để sử dụng cho mục đích sản xuất.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/java/)

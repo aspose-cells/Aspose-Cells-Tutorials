@@ -138,20 +138,20 @@ Gotowy, aby rozwinąć swoje umiejętności automatyzacji? Spróbuj wdrożyć to
 
 ## Sekcja FAQ
 
-1. **Jak radzić sobie z dużymi zbiorami danych podczas scalania arkuszy kalkulacyjnych?**
-   - Stosuj wydajne obliczenia zakresów i rozważ przetwarzanie asynchroniczne w celu efektywnego zarządzania dużymi zbiorami danych.
+**Jak radzić sobie z dużymi zbiorami danych podczas scalania arkuszy kalkulacyjnych?**  
+Stosuj wydajne obliczenia zakresów i rozważ przetwarzanie asynchroniczne w celu efektywnego zarządzania dużymi zbiorami danych.
 
-2. **Czy mogę scalić określone zakresy z każdego arkusza kalkulacyjnego zamiast scalać cały arkusz?**
-   - Tak, zmodyfikuj logikę wyboru sourceRange, aby wybrać konkretne zakresy komórek.
+**Czy mogę scalić określone zakresy z każdego arkusza kalkulacyjnego zamiast scalać cały arkusz?**  
+Tak, zmodyfikuj logikę wyboru sourceRange, aby wybrać konkretne zakresy komórek.
 
-3. **Jakie typowe problemy występują przy korzystaniu z Aspose.Cells do scalania arkuszy kalkulacyjnych?**
-   - Do typowych problemów należą błędy ścieżek plików i niezgodności zakresów; należy sprawdzić ścieżki i obliczenia jeszcze raz.
+**Jakie typowe problemy występują przy korzystaniu z Aspose.Cells do scalania arkuszy kalkulacyjnych?**  
+Do typowych problemów należą błędy ścieżek plików i niezgodności zakresów; należy sprawdzić ścieżki i obliczenia jeszcze raz.
 
-4. **Czy liczba arkuszy kalkulacyjnych, które mogę połączyć, jest ograniczona?**
-   - Praktyczny limit zależy od dostępności pamięci i wydajności systemu, ale Aspose.Cells sprawnie obsługuje duże liczby.
+**Czy liczba arkuszy kalkulacyjnych, które mogę połączyć, jest ograniczona?**  
+Praktyczny limit zależy od dostępności pamięci i wydajności systemu, ale Aspose.Cells sprawnie obsługuje duże liczby.
 
-5. **Czy mogę zautomatyzować ten proces dla wielu plików Excela w katalogu?**
-   - Tak, przejrzyj każdy plik w swoim katalogu i zastosuj tę samą logikę scalania, aby zautomatyzować przetwarzanie.
+**Czy mogę zautomatyzować ten proces dla wielu plików Excela w katalogu?**  
+Tak, przejrzyj każdy plik w swoim katalogu i zastosuj tę samą logikę scalania, aby zautomatyzować przetwarzanie.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/)

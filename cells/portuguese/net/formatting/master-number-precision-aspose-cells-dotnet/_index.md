@@ -137,20 +137,20 @@ Experimente implementar essas soluções em seus projetos hoje mesmo para manter
 
 ## Seção de perguntas frequentes
 
-1. **Qual é o benefício de definir dígitos significativos?**
-   - Ele garante precisão numérica controlando quantos dígitos significativos são armazenados, reduzindo erros de arredondamento e inconsistências de dados.
+**Qual é o benefício de definir dígitos significativos?**  
+Ele garante precisão numérica controlando quantos dígitos significativos são armazenados, reduzindo erros de arredondamento e inconsistências de dados.
 
-2. **Posso alterar dígitos significativos depois de criar uma pasta de trabalho?**
-   - Sim, `CellsHelper.SignificantDigits` pode ser definido a qualquer momento antes de salvar sua pasta de trabalho.
+**Posso alterar dígitos significativos depois de criar uma pasta de trabalho?**  
+Sim, `CellsHelper.SignificantDigits` pode ser definido a qualquer momento antes de salvar sua pasta de trabalho.
 
-3. **Como o Aspose.Cells lida com arquivos grandes do Excel de forma eficiente?**
-   - Utilizando técnicas de eficiência de memória e permitindo o processamento em blocos para gerenciar o uso de recursos de forma eficaz.
+**Como o Aspose.Cells lida com arquivos grandes do Excel de forma eficiente?**  
+Utilizando técnicas de eficiência de memória e permitindo o processamento em blocos para gerenciar o uso de recursos de forma eficaz.
 
-4. **O Aspose.Cells é compatível com todas as versões do .NET?**
-   - Sim, ele suporta uma ampla variedade de versões do .NET Framework e Core.
+**O Aspose.Cells é compatível com todas as versões do .NET?**  
+Sim, ele suporta uma ampla variedade de versões do .NET Framework e Core.
 
-5. **Onde posso encontrar mais recursos sobre Aspose.Cells para .NET?**
-   - Visite o [Documentação Aspose](https://reference.aspose.com/cells/net/) e explore fóruns da comunidade para obter orientação adicional.
+**Onde posso encontrar mais recursos sobre Aspose.Cells para .NET?**  
+Visite o [Documentação Aspose](https://reference.aspose.com/cells/net/) e explore fóruns da comunidade para obter orientação adicional.
 
 ## Recursos
 

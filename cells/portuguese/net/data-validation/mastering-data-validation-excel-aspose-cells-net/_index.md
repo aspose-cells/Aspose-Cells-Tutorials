@@ -172,20 +172,20 @@ Ao longo deste tutorial, você aprendeu a criar diretórios, configurar uma nova
 
 ## Seção de perguntas frequentes
 
-1. **Posso aplicar várias regras de validação a uma única célula?**
-   - Sim, você pode adicionar validações diferentes usando `Validation` objetos dentro da mesma planilha.
-   
-2. **É possível validar dados em várias planilhas em uma pasta de trabalho?**
-   - Com certeza! Acesse cada planilha pelo índice ou nome e aplique as validações necessárias individualmente.
+**Posso aplicar várias regras de validação a uma única célula?**  
+Sim, você pode adicionar validações diferentes usando `Validation` objetos dentro da mesma planilha.
 
-3. **Como lidar com exceções quando uma regra de validação é violada?**
-   - Use blocos try-catch em seu código para capturar exceções específicas do Aspose.Cells, fornecendo feedback ao usuário adequadamente.
-   
-4. **O que devo fazer se minha pasta de trabalho não for salva corretamente?**
-   - Certifique-se de que todos os caminhos sejam válidos e verifique se há problemas de permissão. Se os problemas persistirem, verifique se você está usando um formato de arquivo compatível.
+**É possível validar dados em várias planilhas em uma pasta de trabalho?**  
+Com certeza! Acesse cada planilha pelo índice ou nome e aplique as validações necessárias individualmente.
 
-5. **O Aspose.Cells pode manipular arquivos do Excel com fórmulas complexas?**
-   - Sim, ele oferece suporte total à avaliação e manipulação de fórmulas em pastas de trabalho do Excel.
+**Como lidar com exceções quando uma regra de validação é violada?**  
+Use blocos try-catch em seu código para capturar exceções específicas do Aspose.Cells, fornecendo feedback ao usuário adequadamente.
+
+**O que devo fazer se minha pasta de trabalho não for salva corretamente?**  
+Certifique-se de que todos os caminhos sejam válidos e verifique se há problemas de permissão. Se os problemas persistirem, verifique se você está usando um formato de arquivo compatível.
+
+**O Aspose.Cells pode manipular arquivos do Excel com fórmulas complexas?**  
+Sim, ele oferece suporte total à avaliação e manipulação de fórmulas em pastas de trabalho do Excel.
 
 ## Recursos
 

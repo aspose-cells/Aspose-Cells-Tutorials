@@ -122,16 +122,21 @@ Je zou nu een goed begrip moeten hebben van hoe je rij- en kolomkoppen in Excel-
 Om Aspose.Cells verder te verkennen, kunt u zich verdiepen in andere functies, zoals gegevensvalidatie of diagrammanipulatie. Door verder te experimenteren, kunt u het volledige potentieel van deze tool in uw projecten benutten.
 
 ## FAQ-sectie
-1. **Wat is Aspose.Cells .NET?**
-   - Een bibliotheek voor het programmatisch beheren van Excel-bestanden, met een breed scala aan functionaliteiten, waaronder het maken, bewerken en opmaken van bestanden.
-2. **Hoe installeer ik Aspose.Cells voor mijn project?**
-   - Gebruik de NuGet Package Manager met `Install-Package Aspose.Cells` of via de .NET CLI.
-3. **Kan ik Aspose.Cells gebruiken zonder een licentie aan te schaffen?**
-   - Ja, u kunt het gratis uitproberen met beperkingen via de proefversie.
-4. **Welke bestandsformaten ondersteunt Aspose.Cells?**
-   - Het ondersteunt verschillende Excel-formaten, waaronder XLS en XLSX.
-5. **Hoe beheer ik grote bestanden efficiënt in Aspose.Cells?**
-   - Optimaliseer de prestaties door het resourcegebruik te minimaliseren en gebruik te maken van efficiënte gegevensverwerkingsmethoden die de bibliotheek biedt.
+
+**Wat is Aspose.Cells .NET?**  
+Een bibliotheek voor het programmatisch beheren van Excel-bestanden, met een breed scala aan functionaliteiten, waaronder het maken, bewerken en opmaken van bestanden.
+
+**Hoe installeer ik Aspose.Cells voor mijn project?**  
+Gebruik de NuGet Package Manager met `Install-Package Aspose.Cells` of via de .NET CLI.
+
+**Kan ik Aspose.Cells gebruiken zonder een licentie aan te schaffen?**  
+Ja, u kunt het gratis uitproberen met beperkingen via de proefversie.
+
+**Welke bestandsformaten ondersteunt Aspose.Cells?**  
+Het ondersteunt verschillende Excel-formaten, waaronder XLS en XLSX.
+
+**Hoe beheer ik grote bestanden efficiënt in Aspose.Cells?**  
+Optimaliseer de prestaties door het resourcegebruik te minimaliseren en gebruik te maken van efficiënte gegevensverwerkingsmethoden die de bibliotheek biedt.
 
 ## Bronnen
 - [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/)

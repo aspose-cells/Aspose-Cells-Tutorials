@@ -139,16 +139,21 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách xác định,
 Để nâng cao hơn nữa chuyên môn của bạn, hãy khám phá thêm nhiều tính năng của Aspose.Cells hoặc tích hợp nó với các thư viện khác để có giải pháp toàn diện. 
 
 ## Phần Câu hỏi thường gặp
-1. **Công dụng chính của Aspose.Cells cho .NET là gì?**
-   - Nó được sử dụng để quản lý và thao tác các tệp Excel theo chương trình trong các ứng dụng .NET.
-2. **Tôi có thể kết hợp nhiều hơn hai bảng tính cùng một lúc không?**
-   - Có, bạn có thể lặp qua nhiều `Workbook` các đối tượng và kết hợp chúng theo trình tự.
-3. **Nếu đường dẫn tệp đầu ra không tồn tại thì sao?**
-   - Đảm bảo thư mục tồn tại trước khi lưu hoặc tạo nó theo chương trình bằng cách sử dụng `Directory.CreateDirectory(outputDir);`.
-4. **Tôi phải xử lý các ngoại lệ trong quá trình vận hành sổ làm việc như thế nào?**
-   - Triển khai các khối try-catch xung quanh các phần mã quan trọng để quản lý các lỗi tiềm ẩn một cách hợp lý.
-5. **Có cân nhắc nào về quản lý bộ nhớ khi làm việc với sổ làm việc lớn không?**
-   - Có, hãy vứt bỏ các vật dụng ngay lập tức và cân nhắc xử lý thành nhiều đợt nhỏ hơn nếu cần thiết.
+
+**Công dụng chính của Aspose.Cells cho .NET là gì?**  
+Nó được sử dụng để quản lý và thao tác các tệp Excel theo chương trình trong các ứng dụng .NET.
+
+**Tôi có thể kết hợp nhiều hơn hai bảng tính cùng một lúc không?**  
+Có, bạn có thể lặp qua nhiều `Workbook` các đối tượng và kết hợp chúng theo trình tự.
+
+**Nếu đường dẫn tệp đầu ra không tồn tại thì sao?**  
+Đảm bảo thư mục tồn tại trước khi lưu hoặc tạo nó theo chương trình bằng cách sử dụng `Directory.CreateDirectory(outputDir);`.
+
+**Tôi phải xử lý các ngoại lệ trong quá trình vận hành sổ làm việc như thế nào?**  
+Triển khai các khối try-catch xung quanh các phần mã quan trọng để quản lý các lỗi tiềm ẩn một cách hợp lý.
+
+**Có cân nhắc nào về quản lý bộ nhớ khi làm việc với sổ làm việc lớn không?**  
+Có, hãy vứt bỏ các vật dụng ngay lập tức và cân nhắc xử lý thành nhiều đợt nhỏ hơn nếu cần thiết.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells cho .NET](https://reference.aspose.com/cells/net/)

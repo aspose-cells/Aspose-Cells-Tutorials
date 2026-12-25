@@ -161,16 +161,21 @@ I prossimi passi potrebbero includere l'esplorazione di funzionalità più avanz
 Prova a implementare la soluzione oggi stesso e scopri come trasforma le tue pratiche di gestione dei documenti!
 
 ## Sezione FAQ
-1. **Posso usare uno stile di testo diverso per la mia filigrana?**
-   - Sì, personalizza lo stile, la dimensione e l'effetto del carattere utilizzando `MsoPresetTextEffect`.
-2. **Come posso assicurarmi che la filigrana resti visibile su tutti i fogli?**
-   - Aggiungere la filigrana su ogni foglio singolarmente o copiarla su più fogli.
-3. **È possibile cambiare il colore del gradiente nella filigrana?**
-   - Assolutamente! Usa colori diversi con `setOneColorGradient` per ottenere effetti diversi.
-4. **Cosa succede se riscontro problemi di prestazioni durante l'elaborazione di file di grandi dimensioni?**
-   - Si consiglia di ottimizzare le dimensioni della cartella di lavoro e di valutare la gestione asincrona delle attività.
-5. **Aspose.Cells può gestire file Excel crittografati?**
-   - Sì, supporta l'apertura e la manipolazione di cartelle di lavoro protette con le licenze appropriate.
+
+**Posso usare uno stile di testo diverso per la mia filigrana?**  
+Sì, personalizza lo stile, la dimensione e l'effetto del carattere utilizzando `MsoPresetTextEffect`.
+
+**Come posso assicurarmi che la filigrana resti visibile su tutti i fogli?**  
+Aggiungere la filigrana su ogni foglio singolarmente o copiarla su più fogli.
+
+**È possibile cambiare il colore del gradiente nella filigrana?**  
+Assolutamente! Usa colori diversi con `setOneColorGradient` per ottenere effetti diversi.
+
+**Cosa succede se riscontro problemi di prestazioni durante l'elaborazione di file di grandi dimensioni?**  
+Si consiglia di ottimizzare le dimensioni della cartella di lavoro e di valutare la gestione asincrona delle attività.
+
+**Aspose.Cells può gestire file Excel crittografati?**  
+Sì, supporta l'apertura e la manipolazione di cartelle di lavoro protette con le licenze appropriate.
 
 ## Risorse
 - [Documentazione di Aspose.Cells per Java](https://reference.aspose.com/cells/java/)

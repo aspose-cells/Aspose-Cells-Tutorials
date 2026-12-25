@@ -176,16 +176,21 @@ Genom att följa den här guiden har du lärt dig hur du effektivt låser upp al
 Som nästa steg, utforska mer avancerade funktioner i Aspose.Cells eller integrera dessa tekniker i större applikationer för att förbättra din produktivitet.
 
 ## FAQ-sektion
-1. **Hur kommer jag igång med Aspose.Cells?**
-   - Ladda ner biblioteket via NuGet och skapa ett grundläggande projekt enligt beskrivningen i den här guiden.
-2. **Kan jag låsa upp kolumner utan att påverka andra inställningar?**
-   - Ja, genom att bara justera `IsLocked` egenskap inom varje kolumns stil.
-3. **Vad händer om min arbetsbok inte sparas korrekt efter att jag har tillämpat format?**
-   - Se till att du ringer `Save` metod med korrekta parametrar och format.
-4. **Finns det begränsningar för att låsa kolumner i Aspose.Cells?**
-   - Låsning påverkar endast användarinteraktioner; det krypterar eller säkrar inte data i sig.
-5. **Hur kan jag skydda mina arbetsblad ytterligare?**
-   - Kombinera skydd på kolumnnivå med lösenordsskydd på arknivå med hjälp av `Protect` metod.
+
+**Hur kommer jag igång med Aspose.Cells?**  
+Ladda ner biblioteket via NuGet och skapa ett grundläggande projekt enligt beskrivningen i den här guiden.
+
+**Kan jag låsa upp kolumner utan att påverka andra inställningar?**  
+Ja, genom att bara justera `IsLocked` egenskap inom varje kolumns stil.
+
+**Vad händer om min arbetsbok inte sparas korrekt efter att jag har tillämpat format?**  
+Se till att du ringer `Save` metod med korrekta parametrar och format.
+
+**Finns det begränsningar för att låsa kolumner i Aspose.Cells?**  
+Låsning påverkar endast användarinteraktioner; det krypterar eller säkrar inte data i sig.
+
+**Hur kan jag skydda mina arbetsblad ytterligare?**  
+Kombinera skydd på kolumnnivå med lösenordsskydd på arknivå med hjälp av `Protect` metod.
 
 ## Resurser
 - [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/)

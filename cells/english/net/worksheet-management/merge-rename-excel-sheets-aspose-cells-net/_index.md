@@ -155,16 +155,20 @@ Ready to get started? Implement this solution in your next project and experienc
 
 ## FAQ Section
 
-1. **What is Aspose.Cells for .NET used for?**
-   - It’s a powerful library used for creating, modifying, and converting Excel files programmatically.
-2. **How can I merge large numbers of Excel files efficiently?**
-   - Use batch processing techniques to handle multiple files at once without overwhelming system resources.
-3. **What if my merged file exceeds Excel's sheet limits?**
-   - Be mindful of the 1,048,576 row and 16,384 column limits per worksheet when merging.
-4. **Can I use Aspose.Cells for .NET on any platform?**
-   - Yes, it’s compatible with Windows, Linux, and macOS as long as you have a supported version of the .NET framework.
-5. **Is there support available if I encounter issues?**
-   - Visit [Aspose's Support Forum](https://forum.aspose.com/c/cells/9) for help from the community and Aspose’s support team.
+**What is Aspose.Cells for .NET used for?**  
+It’s a powerful library used for creating, modifying, and converting Excel files programmatically.
+
+**How can I merge large numbers of Excel files efficiently?**  
+Use batch processing techniques to handle multiple files at once without overwhelming system resources.
+
+**What if my merged file exceeds Excel's sheet limits?**  
+Be mindful of the 1,048,576 row and 16,384 column limits per worksheet when merging.
+
+**Can I use Aspose.Cells for .NET on any platform?**  
+Yes, it’s compatible with Windows, Linux, and macOS as long as you have a supported version of the .NET framework.
+
+**Is there support available if I encounter issues?**  
+Visit [Aspose's Support Forum](https://forum.aspose.com/c/cells/9) for help from the community and Aspose’s support team.
 
 ## Resources
 

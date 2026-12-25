@@ -179,16 +179,21 @@ Changing pivot table source data with Aspose.Cells can be used in various real-w
 In this guide, you've learned how to change the source data of a pivot table using **Aspose.Cells for Java**. This approach ensures all configurations remain intact while updating the underlying dataset. For further exploration, consider experimenting with other features offered by Aspose.Cells to fully leverage its capabilities in your projects.
 
 ## FAQ Section
-1. **What is Aspose.Cells?**
-   - Aspose.Cells for Java is a library for managing Excel files programmatically without needing Microsoft Office installed.
-2. **Can I update multiple pivot tables at once?**
-   - Yes, iterate over worksheets and apply changes to each pivot table as needed.
-3. **How do I handle exceptions when saving the file?**
-   - Use try-catch blocks to manage any IO or format-related exceptions during the save operation.
-4. **What are named ranges in Excel?**
-   - Named ranges allow you to define a label for a specific cell or range of cells, making your formulas and functions more readable.
-5. **Is Aspose.Cells free to use?**
-   - While there's a free trial available, full features require purchasing a license.
+
+**What is Aspose.Cells?**  
+Aspose.Cells for Java is a library for managing Excel files programmatically without needing Microsoft Office installed.
+
+**Can I update multiple pivot tables at once?**  
+Yes, iterate over worksheets and apply changes to each pivot table as needed.
+
+**How do I handle exceptions when saving the file?**  
+Use try-catch blocks to manage any IO or format-related exceptions during the save operation.
+
+**What are named ranges in Excel?**  
+Named ranges allow you to define a label for a specific cell or range of cells, making your formulas and functions more readable.
+
+**Is Aspose.Cells free to use?**  
+While there's a free trial available, full features require purchasing a license.
 
 ## Resources
 - [Aspose.Cells Documentation](https://reference.aspose.com/cells/java/)

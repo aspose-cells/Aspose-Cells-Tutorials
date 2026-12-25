@@ -170,16 +170,21 @@ public class FeatureLockSpecificCells {
 探索 Aspose.Cells 函式庫的更多功能，以增強您在 Java 中的資料處理能力。
 
 ## 常見問題部分
-1. **什麼是 Aspose.Cells for Java？**
-   - 一個使用 Java 以程式設計方式建立和操作 Excel 檔案的強大函式庫。
-2. **如何解鎖工作表中的所有儲存格？**
-   - 遍歷列或行，應用 `style.setLocked(false)` 對每個人。
-3. **我可以鎖定特定範圍的單元格而不是單一單元格嗎？**
-   - 是的，透過存取範圍並設定類似於鎖定單一儲存格的樣式。
-4. **在哪裡可以找到 Aspose.Cells Java 函式庫的文檔？**
-   - 訪問 [Aspose Cells 文檔](https://reference。aspose.com/cells/java/).
-5. **如何使用 Aspose.Cells 高效處理大型 Excel 檔案？**
-   - 使用記憶體管理技術，例如在不再需要工作簿物件時將其處理掉。
+
+**什麼是 Aspose.Cells for Java？**  
+一個使用 Java 以程式設計方式建立和操作 Excel 檔案的強大函式庫。
+
+**如何解鎖工作表中的所有儲存格？**  
+遍歷列或行，應用 `style.setLocked(false)` 對每個人。
+
+**我可以鎖定特定範圍的單元格而不是單一單元格嗎？**  
+是的，透過存取範圍並設定類似於鎖定單一儲存格的樣式。
+
+**在哪裡可以找到 Aspose.Cells Java 函式庫的文檔？**  
+訪問 [Aspose Cells 文檔](https://reference。aspose.com/cells/java/).
+
+**如何使用 Aspose.Cells 高效處理大型 Excel 檔案？**  
+使用記憶體管理技術，例如在不再需要工作簿物件時將其處理掉。
 
 ## 資源
 - **文件**： [Aspose Cells Java 參考](https://reference.aspose.com/cells/java/)

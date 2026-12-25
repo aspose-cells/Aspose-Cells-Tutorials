@@ -158,16 +158,21 @@ Aspose.Cells for .NET kullanarak Excel dosyalarını HTML'ye dönüştürürken 
 **Sonraki Adımlar**:Bu çözümü projelerinize uygulayıp özel ihtiyaçlarınıza uyacak şekilde özelleştirebilirsiniz.
 
 ## SSS Bölümü
-1. **Aspose.Cells for .NET nedir?**
-   - Excel dosyalarının .NET uygulamaları içerisinde işlenmesine ve dönüştürülmesine olanak sağlayan bir kütüphane.
-2. **Aspose.Cells'i nasıl kurarım?**
-   - Yukarıda gösterildiği gibi NuGet Paket Yöneticisini veya .NET CLI'yi kullanın.
-3. **Bu özelliği .NET'in eski sürümlerinde kullanabilir miyim?**
-   - Kütüphanenin sistem gereksinimlerini kontrol ederek uyumluluğu sağlayın.
-4. **Varsayılan yazı tipim tüm sistemlerde desteklenmiyorsa ne olur?**
-   - Belirtilen varsayılan yazı tipi kullanılacak ve platformlar arasında tutarlılık sağlanacaktır.
-5. **Aspose.Cells için daha fazla kaynak ve desteği nerede bulabilirim?**
-   - Başvurun [Aspose Belgeleri](https://reference.aspose.com/cells/net/) veya [Destek Forumu](https://forum.aspose.com/c/cells/9).
+
+**Aspose.Cells for .NET nedir?**  
+Excel dosyalarının .NET uygulamaları içerisinde işlenmesine ve dönüştürülmesine olanak sağlayan bir kütüphane.
+
+**Aspose.Cells'i nasıl kurarım?**  
+Yukarıda gösterildiği gibi NuGet Paket Yöneticisini veya .NET CLI'yi kullanın.
+
+**Bu özelliği .NET'in eski sürümlerinde kullanabilir miyim?**  
+Kütüphanenin sistem gereksinimlerini kontrol ederek uyumluluğu sağlayın.
+
+**Varsayılan yazı tipim tüm sistemlerde desteklenmiyorsa ne olur?**  
+Belirtilen varsayılan yazı tipi kullanılacak ve platformlar arasında tutarlılık sağlanacaktır.
+
+**Aspose.Cells için daha fazla kaynak ve desteği nerede bulabilirim?**  
+Başvurun [Aspose Belgeleri](https://reference.aspose.com/cells/net/) veya [Destek Forumu](https://forum.aspose.com/c/cells/9).
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Cells .NET Başvurusu](https://reference.aspose.com/cells/net/)

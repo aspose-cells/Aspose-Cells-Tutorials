@@ -159,16 +159,21 @@ Pour explorer davantage les fonctionnalités d'Aspose.Cells, envisagez de vous p
 **Prochaines étapes :** Expérimentez différents paramètres de page et explorez d’autres fonctionnalités fournies par Aspose.Cells pour .NET.
 
 ## Section FAQ
-1. **Puis-je modifier l’orientation de plusieurs feuilles de calcul à la fois ?**
-   - Oui, itérer sur le `Worksheets` collection pour modifier chaque feuille individuellement.
-2. **Que faire si je rencontre une erreur lors de l'installation ?**
-   - Vérifiez votre environnement et vos installations de packages ; reportez-vous à la documentation Aspose pour les étapes de dépannage.
-3. **Comment assurer la compatibilité avec différentes versions d’Excel ?**
-   - Aspose.Cells prend en charge un large éventail de formats Excel. Testez vos fichiers sur plusieurs versions pour plus de sécurité.
-4. **Existe-t-il une assistance disponible si je rencontre des problèmes ?**
-   - Oui, visitez le [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9) pour obtenir l'aide des experts de la communauté et du personnel d'Aspose.
-5. **Aspose.Cells peut-il gérer efficacement les fichiers Excel volumineux ?**
-   - Il est optimisé pour les performances ; cependant, pensez à décomposer les fichiers extrêmement volumineux pour des vitesses de traitement optimales.
+
+**Puis-je modifier l’orientation de plusieurs feuilles de calcul à la fois ?**  
+Oui, itérer sur le `Worksheets` collection pour modifier chaque feuille individuellement.
+
+**Que faire si je rencontre une erreur lors de l'installation ?**  
+Vérifiez votre environnement et vos installations de packages ; reportez-vous à la documentation Aspose pour les étapes de dépannage.
+
+**Comment assurer la compatibilité avec différentes versions d’Excel ?**  
+Aspose.Cells prend en charge un large éventail de formats Excel. Testez vos fichiers sur plusieurs versions pour plus de sécurité.
+
+**Existe-t-il une assistance disponible si je rencontre des problèmes ?**  
+Oui, visitez le [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9) pour obtenir l'aide des experts de la communauté et du personnel d'Aspose.
+
+**Aspose.Cells peut-il gérer efficacement les fichiers Excel volumineux ?**  
+Il est optimisé pour les performances ; cependant, pensez à décomposer les fichiers extrêmement volumineux pour des vitesses de traitement optimales.
 
 ## Ressources
 Pour plus d'informations sur l'utilisation d'Aspose.Cells pour .NET :

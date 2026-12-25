@@ -147,20 +147,20 @@ Uygulamanızı geliştirmeye hazır mısınız? Aspose.Cells belgelerine daha de
 
 ## SSS Bölümü
 
-1. **Aspose.Cells'de IWarningCallback'in birincil kullanım durumu nedir?**
-   - Yinelenen adlara sahip dosyaların yüklenmesi gibi çalışma kitabı işlemleri sırasında uyarıları yakalamak ve işlemek için kullanılır.
+**Aspose.Cells'de IWarningCallback'in birincil kullanım durumu nedir?**  
+Yinelenen adlara sahip dosyaların yüklenmesi gibi çalışma kitabı işlemleri sırasında uyarıları yakalamak ve işlemek için kullanılır.
 
-2. **Birden fazla uyarı türünü işleyebilir miyim?**
-   - Evet, genişletebilirsiniz `Warning` farklı uyarı türlerini kontrol ederek çeşitli uyarı türlerini yönetme yöntemi `WarningType` değerler.
+**Birden fazla uyarı türünü işleyebilir miyim?**  
+Evet, genişletebilirsiniz `Warning` farklı uyarı türlerini kontrol ederek çeşitli uyarı türlerini yönetme yöntemi `WarningType` değerler.
 
-3. **Aspose.Cells için geçici lisansı nasıl alabilirim?**
-   - Ziyaret edin [geçici lisans sayfası](https://purchase.aspose.com/temporary-license/) ve verilen talimatları izleyin.
+**Aspose.Cells için geçici lisansı nasıl alabilirim?**  
+Ziyaret edin [geçici lisans sayfası](https://purchase.aspose.com/temporary-license/) ve verilen talimatları izleyin.
 
-4. **Bu çözümü mevcut bir uygulamaya entegre ederken nelere dikkat etmeliyim?**
-   - Uygulamanızın hata işleme ve günlükleme mekanizmalarının Aspose.Cells uyarı yönetimiyle uyumlu olduğundan emin olun.
+**Bu çözümü mevcut bir uygulamaya entegre ederken nelere dikkat etmeliyim?**  
+Uygulamanızın hata işleme ve günlükleme mekanizmalarının Aspose.Cells uyarı yönetimiyle uyumlu olduğundan emin olun.
 
-5. **Aspose.Cells kullanılarak aynı anda işlenebilecek Excel dosyası sayısında bir sınır var mı?**
-   - Doğal bir sınır olmamakla birlikte performans, sistem kaynaklarına ve bellek yönetimi uygulamalarına bağlı olacaktır.
+**Aspose.Cells kullanılarak aynı anda işlenebilecek Excel dosyası sayısında bir sınır var mı?**  
+Doğal bir sınır olmamakla birlikte performans, sistem kaynaklarına ve bellek yönetimi uygulamalarına bağlı olacaktır.
 
 ## Kaynaklar
 

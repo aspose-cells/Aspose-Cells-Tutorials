@@ -148,16 +148,21 @@ Artık Aspose.Cells for .NET kullanarak kesintileri yönetirken Excel çalışma
 Projelerinizi daha da zenginleştirmek için Aspose.Cells'deki hücre stili veya veri türü yönetimi gibi gelişmiş özellikleri keşfedin.
 
 ## SSS Bölümü
-1. **Aspose.Cells'de istisnaları nasıl ele alırım?**
-   - Hataya neden olabilecek işlemlerin etrafında try-catch bloklarını kullanın `CellsException`, dosya kaydetme gibi.
-2. **Aspose.Cells içerisinde herhangi bir görevi kesintiye uğratabilir miyim?**
-   - Evet, InterruptMonitor özelliğini kullanarak uzun süren görevlerin etkili bir şekilde yönetilmesini sağlayabilirsiniz.
-3. **PDF'ye dönüştürürken karşılaşılan yaygın sorunlar nelerdir?**
-   - Sorunlar arasında yanlış yollar veya dosya yazma için yetersiz izinler yer alabilir.
-4. **Dönüşüm performansını nasıl artırabilirim?**
-   - Çalışma kitabı veri yapılarını optimize edin ve verimli iş parçacığı uygulamalarını kullanın.
-5. **Aspose.Cells tüm .NET ortamlarıyla uyumlu mudur?**
-   - Evet, ancak ortamınızın gerekli kütüphaneleri ve bağımlılıkları desteklediğinden emin olun.
+
+**Aspose.Cells'de istisnaları nasıl ele alırım?**  
+Hataya neden olabilecek işlemlerin etrafında try-catch bloklarını kullanın `CellsException`, dosya kaydetme gibi.
+
+**Aspose.Cells içerisinde herhangi bir görevi kesintiye uğratabilir miyim?**  
+Evet, InterruptMonitor özelliğini kullanarak uzun süren görevlerin etkili bir şekilde yönetilmesini sağlayabilirsiniz.
+
+**PDF'ye dönüştürürken karşılaşılan yaygın sorunlar nelerdir?**  
+Sorunlar arasında yanlış yollar veya dosya yazma için yetersiz izinler yer alabilir.
+
+**Dönüşüm performansını nasıl artırabilirim?**  
+Çalışma kitabı veri yapılarını optimize edin ve verimli iş parçacığı uygulamalarını kullanın.
+
+**Aspose.Cells tüm .NET ortamlarıyla uyumlu mudur?**  
+Evet, ancak ortamınızın gerekli kütüphaneleri ve bağımlılıkları desteklediğinden emin olun.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/)

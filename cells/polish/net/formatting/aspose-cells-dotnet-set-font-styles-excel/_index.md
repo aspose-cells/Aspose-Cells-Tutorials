@@ -144,20 +144,20 @@ Gotowy na podniesienie poziomu swoich plików Excel? Zacznij eksperymentować z 
 
 ## Sekcja FAQ
 
-1. **Do czego służy Aspose.Cells for .NET?**
-   - Jest to biblioteka przeznaczona do programowego tworzenia, modyfikowania i konwertowania arkuszy kalkulacyjnych programu Excel.
+**Do czego służy Aspose.Cells for .NET?**  
+Jest to biblioteka przeznaczona do programowego tworzenia, modyfikowania i konwertowania arkuszy kalkulacyjnych programu Excel.
 
-2. **Czy mogę zmienić styl czcionki inny niż pogrubiony?**
-   - Tak! Możesz modyfikować różne aspekty, takie jak kolor, rozmiar i kursywa, używając podobnych metod.
+**Czy mogę zmienić styl czcionki inny niż pogrubiony?**  
+Tak! Możesz modyfikować różne aspekty, takie jak kolor, rozmiar i kursywa, używając podobnych metod.
 
-3. **Jak zastosować wiele stylów do różnych komórek jednocześnie?**
-   - Przejdź przez żądany zakres komórek i zastosuj ustawienia stylu pojedynczo lub zbiorczo.
+**Jak zastosować wiele stylów do różnych komórek jednocześnie?**  
+Przejdź przez żądany zakres komórek i zastosuj ustawienia stylu pojedynczo lub zbiorczo.
 
-4. **Czy Aspose.Cells jest kompatybilny ze wszystkimi wersjami programu Excel?**
-   - Obsługuje szeroki zakres formatów, od Excela 97/2000 do nowszych formatów, takich jak XLSX.
+**Czy Aspose.Cells jest kompatybilny ze wszystkimi wersjami programu Excel?**  
+Obsługuje szeroki zakres formatów, od Excela 97/2000 do nowszych formatów, takich jak XLSX.
 
-5. **Gdzie mogę znaleźć więcej materiałów na temat Aspose.Cells dla .NET?**
-   - Sprawdź [oficjalna dokumentacja](https://reference.aspose.com/cells/net/) oraz fora społecznościowe, na których można znaleźć szczegółowe przewodniki i wsparcie.
+**Gdzie mogę znaleźć więcej materiałów na temat Aspose.Cells dla .NET?**  
+Sprawdź [oficjalna dokumentacja](https://reference.aspose.com/cells/net/) oraz fora społecznościowe, na których można znaleźć szczegółowe przewodniki i wsparcie.
 
 ## Zasoby
 - **Dokumentacja**:Kompleksowy przewodnik dotyczący korzystania z funkcji Aspose.Cells. [Odwiedź tutaj](https://reference.aspose.com/cells/net/)

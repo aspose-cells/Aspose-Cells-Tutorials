@@ -149,20 +149,21 @@ Hai imparato a creare grafici a torta con linee guida utilizzando Aspose.Cells p
 Esplora ulteriori personalizzazioni nell'aspetto dei grafici o sperimenta altri tipi di grafici disponibili in Aspose.Cells.
 
 ## Sezione FAQ
-1. **Cos'è una linea guida in un grafico a torta?**
-   Le linee guida collegano le etichette dei dati ai rispettivi segmenti, migliorandone la leggibilità.
 
-2. **Posso usare Aspose.Cells gratuitamente?**
-   Sì, puoi iniziare con una prova gratuita, ma per usufruire di tutte le funzionalità è necessaria una licenza.
+**Cos'è una linea guida in un grafico a torta?**  
+Le linee guida collegano le etichette dei dati ai rispettivi segmenti, migliorandone la leggibilità.
 
-3. **È possibile esportare i grafici come immagini?**
-   Assolutamente! Usa `ImageOrPrintOptions` per salvare il grafico in formati immagine come PNG o JPEG.
+**Posso usare Aspose.Cells gratuitamente?**  
+Sì, puoi iniziare con una prova gratuita, ma per usufruire di tutte le funzionalità è necessaria una licenza.
 
-4. **Come posso regolare manualmente le posizioni delle etichette dati?**
-   Modificare le coordinate X e Y delle etichette dati all'interno del ciclo dei punti della serie.
+**È possibile esportare i grafici come immagini?**  
+Assolutamente! Usa `ImageOrPrintOptions` per salvare il grafico in formati immagine come PNG o JPEG.
 
-5. **Aspose.Cells può essere integrato con altri sistemi?**
-   Sì, può essere utilizzato insieme a database, servizi Web e altro ancora per soluzioni di reporting automatizzate.
+**Come posso regolare manualmente le posizioni delle etichette dati?**  
+Modificare le coordinate X e Y delle etichette dati all'interno del ciclo dei punti della serie.
+
+**Aspose.Cells può essere integrato con altri sistemi?**  
+Sì, può essere utilizzato insieme a database, servizi Web e altro ancora per soluzioni di reporting automatizzate.
 
 ## Risorse
 - [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/net/)

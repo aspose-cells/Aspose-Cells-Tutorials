@@ -140,20 +140,21 @@ In this guide, you learned how to set worksheet tab colors using Aspose.Cells fo
 Next steps include experimenting with other features offered by Aspose.Cells or integrating it into larger data processing workflows. Try implementing these concepts in your projects and see the difference they make!
 
 ## FAQ Section
-1. **Can I use this method on all versions of Excel?**
-   - Yes, Aspose.Cells supports various Excel formats.
 
-2. **How do I change tab colors for multiple worksheets at once?**
-   - Loop through each worksheet using `workbook.getWorksheets()` and apply the color settings individually.
+**Can I use this method on all versions of Excel?**  
+Yes, Aspose.Cells supports various Excel formats.
 
-3. **Is there a limit to the number of tabs I can color?**
-   - The limitation primarily depends on your system's resources rather than Aspose.Cells itself.
+**How do I change tab colors for multiple worksheets at once?**  
+Loop through each worksheet using `workbook.getWorksheets()` and apply the color settings individually.
 
-4. **What other customization options are available for worksheets?**
-   - Besides tab colors, you can customize fonts, styles, and more using Aspose.Cells.
+**Is there a limit to the number of tabs I can color?**  
+The limitation primarily depends on your system's resources rather than Aspose.Cells itself.
 
-5. **How do I handle exceptions during file operations?**
-   - Implement try-catch blocks around your code to gracefully manage potential errors.
+**What other customization options are available for worksheets?**  
+Besides tab colors, you can customize fonts, styles, and more using Aspose.Cells.
+
+**How do I handle exceptions during file operations?**  
+Implement try-catch blocks around your code to gracefully manage potential errors.
 
 ## Resources
 - [Aspose.Cells Documentation](https://reference.aspose.com/cells/java/)

@@ -148,20 +148,20 @@ Bereit, das Gelernte umzusetzen? Beginnen Sie noch heute mit der Erstellung dyna
 
 ## FAQ-Bereich
 
-1. **Wie verwalte ich Abhängigkeiten bei der Verwendung von Aspose.Cells für Java?**
-   - Verwenden Sie Maven oder Gradle, um Bibliotheksabhängigkeiten effizient zu handhaben.
+**Wie verwalte ich Abhängigkeiten bei der Verwendung von Aspose.Cells für Java?**  
+Verwenden Sie Maven oder Gradle, um Bibliotheksabhängigkeiten effizient zu handhaben.
 
-2. **Was soll ich tun, wenn meine benannte Bereichsformel nicht funktioniert?**
-   - Überprüfen Sie die Zellreferenzen und Blattnamen in Ihren Formeln noch einmal.
+**Was soll ich tun, wenn meine benannte Bereichsformel nicht funktioniert?**  
+Überprüfen Sie die Zellreferenzen und Blattnamen in Ihren Formeln noch einmal.
 
-3. **Kann Aspose.Cells große Excel-Dateien verarbeiten?**
-   - Ja, mit der richtigen Speicherverwaltung und effizienten Codierungspraktiken.
+**Kann Aspose.Cells große Excel-Dateien verarbeiten?**  
+Ja, mit der richtigen Speicherverwaltung und effizienten Codierungspraktiken.
 
-4. **Ist es möglich, Aspose.Cells kostenlos zu nutzen?**
-   - Sie können eine Testversion herunterladen oder eine temporäre Lizenz zu Evaluierungszwecken erwerben.
+**Ist es möglich, Aspose.Cells kostenlos zu nutzen?**  
+Sie können eine Testversion herunterladen oder eine temporäre Lizenz zu Evaluierungszwecken erwerben.
 
-5. **Wo finde ich weitere Ressourcen zur Verwendung von Aspose.Cells?**
-   - Besuchen Sie das offizielle Dokumentations- und Supportforum unter [Aspose-Dokumentation](https://reference.aspose.com/cells/java/).
+**Wo finde ich weitere Ressourcen zur Verwendung von Aspose.Cells?**  
+Besuchen Sie das offizielle Dokumentations- und Supportforum unter [Aspose-Dokumentation](https://reference.aspose.com/cells/java/).
 
 ## Ressourcen
 - **Dokumentation:** [Besuchen Sie hier](https://reference.aspose.com/cells/java/)

@@ -154,20 +154,20 @@ Bereit, tiefer einzutauchen? Versuchen Sie noch heute, diese Lösungen in Ihren 
 
 ## FAQ-Bereich
 
-1. **Wofür wird Aspose.Cells für Java verwendet?**
-   - Es handelt sich um eine leistungsstarke Bibliothek zum programmgesteuerten Erstellen, Ändern und Konvertieren von Excel-Dateien.
+**Wofür wird Aspose.Cells für Java verwendet?**  
+Es handelt sich um eine leistungsstarke Bibliothek zum programmgesteuerten Erstellen, Ändern und Konvertieren von Excel-Dateien.
 
-2. **Wie wende ich mit Aspose.Cells andere Filtertypen an?**
-   - Verwenden Sie die `custom` Methode mit verschiedenen `FilterOperatorType` Werte wie `CONTAINS`, `ENDS_WITH`, usw.
+**Wie wende ich mit Aspose.Cells andere Filtertypen an?**  
+Verwenden Sie die `custom` Methode mit verschiedenen `FilterOperatorType` Werte wie `CONTAINS`, `ENDS_WITH`, usw.
 
-3. **Kann ich Aspose.Cells für Java in einer Cloud-Umgebung verwenden?**
-   - Ja, es kann mithilfe von virtuellen Maschinen oder Containern, die Java unterstützen, in Cloud-basierte Anwendungen integriert werden.
+**Kann ich Aspose.Cells für Java in einer Cloud-Umgebung verwenden?**  
+Ja, es kann mithilfe von virtuellen Maschinen oder Containern, die Java unterstützen, in Cloud-basierte Anwendungen integriert werden.
 
-4. **Welche Probleme treten häufig beim Einrichten von Filtern auf und wie kann ich sie lösen?**
-   - Stellen Sie sicher, dass der richtige Zellbereich angegeben ist. Überprüfen Sie die Filterkriterien, um die Datentypen genau abzugleichen.
+**Welche Probleme treten häufig beim Einrichten von Filtern auf und wie kann ich sie lösen?**  
+Stellen Sie sicher, dass der richtige Zellbereich angegeben ist. Überprüfen Sie die Filterkriterien, um die Datentypen genau abzugleichen.
 
-5. **Ist Aspose.Cells für Java kostenlos verfügbar?**
-   - Es ist eine Testversion mit Einschränkungen verfügbar, für die volle Funktionalität muss jedoch eine Lizenz erworben werden.
+**Ist Aspose.Cells für Java kostenlos verfügbar?**  
+Es ist eine Testversion mit Einschränkungen verfügbar, für die volle Funktionalität muss jedoch eine Lizenz erworben werden.
 
 ## Ressourcen
 

@@ -136,16 +136,21 @@ Opanowałeś już podstawy modyfikowania walidacji skoroszytu za pomocą Aspose.
 Gotowy, aby przenieść swoje umiejętności automatyzacji Excela na wyższy poziom? Spróbuj wdrożyć te rozwiązania już dziś!
 
 ## Sekcja FAQ
-1. **Jak uzyskać tymczasową licencję na rozszerzone testy?**  
-   Odwiedzać [Licencja tymczasowa Aspose](https://purchase.aspose.com/temporary-license/) aby uzyskać więcej informacji na temat uzyskania bezpłatnej licencji tymczasowej.
-2. **Czy Aspose.Cells może wydajnie obsługiwać duże pliki Excela?**  
-   Tak, dzięki zoptymalizowanym technikom zarządzania pamięcią i efektywnym praktykom przetwarzania danych, Aspose.Cells może efektywnie przetwarzać obszerne skoroszyty programu Excel.
-3. **Jakie są najczęstsze błędy występujące przy modyfikowaniu walidacji?**  
-   Upewnij się, że arkusz kalkulacyjny i indeksy walidacji istnieją, aby uniknąć `IndexOutOfRangeException`Zawsze sprawdzaj ścieżki do katalogów źródłowych i wyjściowych.
-4. **Jak rozwiązywać problemy z zapisywaniem plików?**  
-   Sprawdź uprawnienia ścieżki pliku i upewnij się, że Twoja aplikacja ma dostęp do zapisu w określonym katalogu.
-5. **Czy istnieją ograniczenia wersji programu Excel obsługiwanych przez Aspose.Cells?**  
-   Aspose.Cells obsługuje szeroką gamę formatów programu Excel, w tym starsze wersje, takie jak Excel 97-2003, i nowsze, takie jak XLSX i XLSM.
+
+**Jak uzyskać tymczasową licencję na rozszerzone testy?**  
+Odwiedzać [Licencja tymczasowa Aspose](https://purchase.aspose.com/temporary-license/) aby uzyskać więcej informacji na temat uzyskania bezpłatnej licencji tymczasowej.
+
+**Czy Aspose.Cells może wydajnie obsługiwać duże pliki Excela?**  
+Tak, dzięki zoptymalizowanym technikom zarządzania pamięcią i efektywnym praktykom przetwarzania danych, Aspose.Cells może efektywnie przetwarzać obszerne skoroszyty programu Excel.
+
+**Jakie są najczęstsze błędy występujące przy modyfikowaniu walidacji?**  
+Upewnij się, że arkusz kalkulacyjny i indeksy walidacji istnieją, aby uniknąć `IndexOutOfRangeException`Zawsze sprawdzaj ścieżki do katalogów źródłowych i wyjściowych.
+
+**Jak rozwiązywać problemy z zapisywaniem plików?**  
+Sprawdź uprawnienia ścieżki pliku i upewnij się, że Twoja aplikacja ma dostęp do zapisu w określonym katalogu.
+
+**Czy istnieją ograniczenia wersji programu Excel obsługiwanych przez Aspose.Cells?**  
+Aspose.Cells obsługuje szeroką gamę formatów programu Excel, w tym starsze wersje, takie jak Excel 97-2003, i nowsze, takie jak XLSX i XLSM.
 
 ## Zasoby
 Odkryj więcej dzięki tym cennym zasobom:

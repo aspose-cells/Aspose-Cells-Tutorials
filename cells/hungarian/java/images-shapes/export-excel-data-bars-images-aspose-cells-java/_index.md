@@ -181,20 +181,20 @@ Ebben az oktatóanyagban megtanultad, hogyan használhatod az Aspose.Cells for J
 
 ## GYIK szekció
 
-1. **Hogyan telepíthetem az Aspose.Cells-t egy másik projekttípushoz?**
-   - Nézd meg a Maven/Gradle beállítási útmutatókat, és igazítsd a Build eszközödnek megfelelően.
+**Hogyan telepíthetem az Aspose.Cells-t egy másik projekttípushoz?**  
+Nézd meg a Maven/Gradle beállítási útmutatókat, és igazítsd a Build eszközödnek megfelelően.
 
-2. **Exportálhatok adatsávokat PNG-től eltérő formátumba?**
-   - Igen, módosítás `ImageOrPrintOptions` más támogatott képtípusok, például JPEG vagy BMP használatához.
+**Exportálhatok adatsávokat PNG-től eltérő formátumba?**  
+Igen, módosítás `ImageOrPrintOptions` más támogatott képtípusok, például JPEG vagy BMP használatához.
 
-3. **Milyen alternatívák vannak, ha az Aspose.Cells túl drága?**
-   - Az alapvető Excel-manipulációs igényekhez érdemes megfontolni a nyílt forráskódú könyvtárakat, mint például az Apache POI.
+**Milyen alternatívák vannak, ha az Aspose.Cells túl drága?**  
+Az alapvető Excel-manipulációs igényekhez érdemes megfontolni a nyílt forráskódú könyvtárakat, mint például az Apache POI.
 
-4. **Hogyan oldhatom meg az adatsáv láthatóságával kapcsolatos problémákat?**
-   - Győződjön meg arról, hogy a feltételes formázáshoz megadott cellatartomány megfelelően van igazítva, és numerikus értékeket tartalmaz.
+**Hogyan oldhatom meg az adatsáv láthatóságával kapcsolatos problémákat?**  
+Győződjön meg arról, hogy a feltételes formázáshoz megadott cellatartomány megfelelően van igazítva, és numerikus értékeket tartalmaz.
 
-5. **Többféle feltételes formázást is alkalmazhatok?**
-   - Az Aspose.Cells abszolút támogatja a különböző formátumok egymásra helyezését ugyanazon a cellán vagy tartományon belül.
+**Többféle feltételes formázást is alkalmazhatok?**  
+Az Aspose.Cells abszolút támogatja a különböző formátumok egymásra helyezését ugyanazon a cellán vagy tartományon belül.
 
 ## Erőforrás
 

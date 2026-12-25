@@ -120,16 +120,21 @@ Die Beherrschung der Arbeitsmappenverwaltung und der Zeilen-/Spaltenaufhebung mi
 Tauchen Sie ein in die erweiterten Funktionen von Aspose.Cells, um Ihre Excel-Automatisierungskenntnisse weiter zu verbessern.
 
 ## FAQ-Bereich
-1. **Was ist der primäre Anwendungsfall für Aspose.Cells in .NET?**
-   - Automatisieren Sie Aufgaben zur Verarbeitung von Excel-Dateien wie das programmgesteuerte Öffnen, Bearbeiten und Speichern von Arbeitsmappen.
-2. **Kann ich mit Aspose.Cells passwortgeschützte Excel-Dateien öffnen?**
-   - Ja, durch Angabe der erforderlichen Anmeldeinformationen.
-3. **Welche Vorteile bietet die Verwendung eines Dateistreams für die Arbeitsmappenverwaltung in .NET?**
-   - Es gewährleistet ein effizientes Ressourcenmanagement und die Kontrolle darüber, wann Ressourcen freigegeben werden.
-4. **Was soll ich tun, wenn meine Anwendung beim Speichern großer Excel-Dateien abstürzt?**
-   - Optimieren Sie die Speichernutzung, verarbeiten Sie Daten inkrementell oder erhöhen Sie die Systemressourcen.
-5. **Ist es möglich, Aspose.Cells in andere .NET-Bibliotheken zu integrieren?**
-   - Ja, die nahtlose Integration mit verschiedenen .NET-Frameworks und -Bibliotheken verbessert die Funktionalität.
+
+**Was ist der primäre Anwendungsfall für Aspose.Cells in .NET?**  
+Automatisieren Sie Aufgaben zur Verarbeitung von Excel-Dateien wie das programmgesteuerte Öffnen, Bearbeiten und Speichern von Arbeitsmappen.
+
+**Kann ich mit Aspose.Cells passwortgeschützte Excel-Dateien öffnen?**  
+Ja, durch Angabe der erforderlichen Anmeldeinformationen.
+
+**Welche Vorteile bietet die Verwendung eines Dateistreams für die Arbeitsmappenverwaltung in .NET?**  
+Es gewährleistet ein effizientes Ressourcenmanagement und die Kontrolle darüber, wann Ressourcen freigegeben werden.
+
+**Was soll ich tun, wenn meine Anwendung beim Speichern großer Excel-Dateien abstürzt?**  
+Optimieren Sie die Speichernutzung, verarbeiten Sie Daten inkrementell oder erhöhen Sie die Systemressourcen.
+
+**Ist es möglich, Aspose.Cells in andere .NET-Bibliotheken zu integrieren?**  
+Ja, die nahtlose Integration mit verschiedenen .NET-Frameworks und -Bibliotheken verbessert die Funktionalität.
 
 ## Ressourcen
 - [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/)

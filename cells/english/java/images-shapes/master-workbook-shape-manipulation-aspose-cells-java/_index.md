@@ -182,20 +182,20 @@ Ready to take your Java-based Excel automation skills to the next level? Try imp
 
 ## FAQ Section
 
-1. **What is Aspose.Cells for Java used for?**  
-   It's a library for creating, editing, and converting Excel files programmatically in Java applications.
+**What is Aspose.Cells for Java used for?**  
+It's a library for creating, editing, and converting Excel files programmatically in Java applications.
 
-2. **How do I add different shapes to an Excel worksheet using Aspose.Cells?**  
-   Use methods like `addTextBox()`, `addChart()`, or `addPicture()` on the worksheet’s shape collection.
+**How do I add different shapes to an Excel worksheet using Aspose.Cells?**  
+Use methods like `addTextBox()`, `addChart()`, or `addPicture()` on the worksheet’s shape collection.
 
-3. **Can I handle large Excel files with Aspose.Cells?**  
-   Yes, but for optimal performance, manage memory effectively and consider processing in chunks.
+**Can I handle large Excel files with Aspose.Cells?**  
+Yes, but for optimal performance, manage memory effectively and consider processing in chunks.
 
-4. **Is there support available if I encounter issues with Aspose.Cells?**  
-   Absolutely! Visit the [Aspose forums](https://forum.aspose.com/c/cells/9) for community help or contact their support team.
+**Is there support available if I encounter issues with Aspose.Cells?**  
+Absolutely! Visit the [Aspose forums](https://forum.aspose.com/c/cells/9) for community help or contact their support team.
 
-5. **What are some common uses of Aspose.Cells in enterprise applications?**  
-   It's often used for report generation, data analysis, and system integrations requiring Excel file manipulation.
+**What are some common uses of Aspose.Cells in enterprise applications?**  
+It's often used for report generation, data analysis, and system integrations requiring Excel file manipulation.
 
 ## Resources
 - [Aspose.Cells Documentation](https://reference.aspose.com/cells/java/)

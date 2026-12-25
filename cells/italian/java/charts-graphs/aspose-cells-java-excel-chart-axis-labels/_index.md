@@ -132,18 +132,6 @@ ArrayList<String> lstLabels = ch.getCategoryAxis().getAxisLabels();
 ## Conclusione
 Ora hai un metodo completo, pronto per la produzione, per **gestire file Excel di grandi dimensioni** ed estrarre le etichette degli assi dei grafici usando Aspose.Cells per Java. Dalla caricamento della cartella di lavoro alla lettura delle etichette dopo il calcolo del grafico, ogni passaggio è coperto. Sentiti libero di sperimentare con tipi di grafico aggiuntivi, assi secondari o formattazioni personalizzate mentre integri questa soluzione nelle tue applicazioni.
 
-## Sezione FAQ
-1. **Come gestisco file Excel di grandi dimensioni in modo efficiente?**  
-   - Considera di suddividere l'elaborazione in compiti più piccoli, utilizza le API di streaming e disponi esplicitamente degli oggetti.  
-2. **Posso usare Aspose.Cells con altri linguaggi di programmazione?**  
-   - Sì, Aspose fornisce librerie per .NET, C++, Python e altri.  
-3. **Cosa succede se il mio grafico ha più assi?**  
-   - Accedi a ciascun asse tramite metodi come `getSecondaryCategoryAxis()`.  
-4. **Come posso formattare le etichette recuperate?**  
-   - Usa le API di formattazione di Aspose.Cells dopo aver ottenuto le stringhe delle etichette.  
-5. **È disponibile il supporto per grafici 3D?**  
-   - Sì, Aspose.Cells supporta i tipi di grafico 3D; l'estrazione degli assi funziona in modo simile.
-
 ## Domande frequenti
 **D: Questo approccio funziona con cartelle di lavoro protette da password?**  
 R: Sì. Apri la cartella di lavoro con un oggetto `LoadOptions` che includa la password.
@@ -159,6 +147,21 @@ R: Sì, una licenza permanente rimuove i limiti di valutazione e fornisce suppor
 
 **D: Dove posso trovare più esempi per la manipolazione dei grafici?**  
 R: La documentazione ufficiale e i progetti di esempio contengono molti scenari aggiuntivi.
+
+**D: Come gestisco file Excel di grandi dimensioni in modo efficiente?**  
+R: Considera di suddividere l'elaborazione in compiti più piccoli, utilizza le API di streaming e disponi esplicitamente degli oggetti.  
+
+**D: Posso usare Aspose.Cells con altri linguaggi di programmazione?**  
+R: Sì, Aspose fornisce librerie per .NET, C++, Python e altri.  
+
+**D: Cosa succede se il mio grafico ha più assi?**  
+R: Accedi a ciascun asse tramite metodi come `getSecondaryCategoryAxis()`.  
+
+**D: Come posso formattare le etichette recuperate?**  
+R: Usa le API di formattazione di Aspose.Cells dopo aver ottenuto le stringhe delle etichette.  
+
+**D: È disponibile il supporto per grafici 3D?**  
+R: Sì, Aspose.Cells supporta i tipi di grafico 3D; l'estrazione degli assi funziona in modo simile.
 
 ## Risorse
 - **Documentazione:** [Aspose.Cells Java Reference](https://reference.aspose.com/cells/java/)  

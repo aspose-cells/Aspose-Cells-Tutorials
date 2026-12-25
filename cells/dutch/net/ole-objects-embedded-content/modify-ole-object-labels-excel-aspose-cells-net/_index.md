@@ -112,20 +112,21 @@ Bij het werken met grote bestanden of talrijke OLE-objecten:
 Je hebt nu geleerd hoe je de labels van OLE-objecten kunt openen en wijzigen met Aspose.Cells voor .NET. Deze mogelijkheid kan je mogelijkheden voor het automatiseren en stroomlijnen van Excel-bestandsbeheer binnen je applicaties aanzienlijk verbeteren. Voor meer informatie kun je je verdiepen in andere functies van Aspose.Cells, zoals grafiekmanipulatie of data-import/-export.
 
 ## FAQ-sectie
-1. **Wat is een OLE-object in Excel?**
-   Met een OLE-object (Object Linking and Embedding) kunt u bestanden uit verschillende toepassingen in Excel-spreadsheets insluiten.
 
-2. **Kan ik meerdere OLE-objecten tegelijk wijzigen met Aspose.Cells?**
-   Ja, u kunt door de `OleObjects` verzameling om elk object afzonderlijk te openen en te wijzigen.
+**Wat is een OLE-object in Excel?**  
+Met een OLE-object (Object Linking and Embedding) kunt u bestanden uit verschillende toepassingen in Excel-spreadsheets insluiten.
 
-3. **Zit er een limiet aan het aantal OLE-objecten dat ik in een Excel-bestand kan verwerken met Aspose.Cells?**
-   Hoewel Aspose.Cells grote bestanden efficiënt verwerkt, kunnen de prestaties variëren afhankelijk van de systeembronnen.
+**Kan ik meerdere OLE-objecten tegelijk wijzigen met Aspose.Cells?**  
+Ja, u kunt door de `OleObjects` verzameling om elk object afzonderlijk te openen en te wijzigen.
 
-4. **Hoe ga ik om met fouten bij het benaderen van OLE-objecten?**
-   Implementeer try-catch-blokken om uitzonderingen die kunnen optreden tijdens bestandsmanipulatie, op een elegante manier te beheren.
+**Zit er een limiet aan het aantal OLE-objecten dat ik in een Excel-bestand kan verwerken met Aspose.Cells?**  
+Hoewel Aspose.Cells grote bestanden efficiënt verwerkt, kunnen de prestaties variëren afhankelijk van de systeembronnen.
 
-5. **Kan ik Aspose.Cells voor .NET gebruiken in een niet-.NET-omgeving?**
-   Hoewel Aspose primair is ontworpen voor .NET, biedt het ook versies van zijn bibliotheken aan voor andere omgevingen, zoals Java en C++.
+**Hoe ga ik om met fouten bij het benaderen van OLE-objecten?**  
+Implementeer try-catch-blokken om uitzonderingen die kunnen optreden tijdens bestandsmanipulatie, op een elegante manier te beheren.
+
+**Kan ik Aspose.Cells voor .NET gebruiken in een niet-.NET-omgeving?**  
+Hoewel Aspose primair is ontworpen voor .NET, biedt het ook versies van zijn bibliotheken aan voor andere omgevingen, zoals Java en C++.
 
 ## Bronnen
 - **Documentatie**: [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/)

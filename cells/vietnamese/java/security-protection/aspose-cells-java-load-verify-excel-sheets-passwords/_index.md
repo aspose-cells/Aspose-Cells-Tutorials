@@ -133,16 +133,21 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách tải sổ l�
 **Các bước tiếp theo:** Khám phá các tính năng bổ sung do Aspose.Cells cung cấp để nâng cao hơn nữa chức năng của ứng dụng. Hãy thử triển khai giải pháp này trong một dự án ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Cells dành cho Java là gì?**
-   Một thư viện mạnh mẽ cho phép các nhà phát triển làm việc với các tệp Excel theo chương trình mà không cần cài đặt Microsoft Office.
-2. **Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả?**
-   Sử dụng các phương pháp như `Workbook.setMemorySetting()` để quản lý việc sử dụng bộ nhớ hiệu quả khi làm việc với các tệp lớn.
-3. **Aspose.Cells có thể chạy trên bất kỳ nền tảng Java nào không?**
-   Có, nó tương thích với tất cả các nền tảng Java chính, bao gồm JDK 8 trở lên.
-4. **Lợi ích của việc xác minh mật khẩu bảng tính theo chương trình là gì?**
-   Nó tăng cường bảo mật dữ liệu bằng cách đảm bảo chỉ những quyền truy cập được ủy quyền vào các trang tính được bảo vệ.
-5. **Làm thế nào để tích hợp Aspose.Cells với các hệ thống khác?**
-   Sử dụng API mở rộng để kết nối với cơ sở dữ liệu hoặc dịch vụ web để có giải pháp quản lý dữ liệu toàn diện.
+
+**Aspose.Cells dành cho Java là gì?**  
+Một thư viện mạnh mẽ cho phép các nhà phát triển làm việc với các tệp Excel theo chương trình mà không cần cài đặt Microsoft Office.
+
+**Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả?**  
+Sử dụng các phương pháp như `Workbook.setMemorySetting()` để quản lý việc sử dụng bộ nhớ hiệu quả khi làm việc với các tệp lớn.
+
+**Aspose.Cells có thể chạy trên bất kỳ nền tảng Java nào không?**  
+Có, nó tương thích với tất cả các nền tảng Java chính, bao gồm JDK 8 trở lên.
+
+**Lợi ích của việc xác minh mật khẩu bảng tính theo chương trình là gì?**  
+Nó tăng cường bảo mật dữ liệu bằng cách đảm bảo chỉ những quyền truy cập được ủy quyền vào các trang tính được bảo vệ.
+
+**Làm thế nào để tích hợp Aspose.Cells với các hệ thống khác?**  
+Sử dụng API mở rộng để kết nối với cơ sở dữ liệu hoặc dịch vụ web để có giải pháp quản lý dữ liệu toàn diện.
 
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu tham khảo Java Aspose.Cells](https://reference.aspose.com/cells/java/)

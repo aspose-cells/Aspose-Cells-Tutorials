@@ -131,16 +131,21 @@ Excel uygulamalarınızı daha da geliştirmek için Aspose.Cells'in veri doğru
 Bu çözümleri bir sonraki projenizde uygulamaya çalışın ve raporlama süreçlerinizi nasıl kolaylaştırabileceğini görün!
 
 ## SSS Bölümü
-1. **Toplamların dilini nasıl değiştirebilirim?**
-   - Uzatmak `GlobalizationSettings` ve geçersiz kılma yöntemleri gibi `getTotalName`.
-2. **Aspose.Cells ne için kullanılır?**
-   - Java'da Excel dosyalarını yönetmek için güçlü bir kütüphanedir; elektronik tabloları okuma, yazma ve özelleştirme gibi özellikler sunar.
-3. **Aspose.Cells'i diğer JVM dilleriyle kullanabilir miyim?**
-   - Evet, Kotlin veya Scala kullanan projelere entegre edilebilir.
-4. **Apache POI yerine Aspose.Cells kullanmanın avantajları nelerdir?**
-   - Aspose.Cells, daha iyi performans ve karmaşık Excel işlemleri için daha kapsamlı işlevler seti gibi gelişmiş özellikler sunar.
-5. **Aspose.Cells ile ilgili sorunları nasıl giderebilirim?**
-   - Lisans kurulumunuzu kontrol edin, doğru sürümü kullandığınızdan emin olun ve şuraya danışın: [Aspose forumu](https://forum.aspose.com/c/cells/9) destek için.
+
+**Toplamların dilini nasıl değiştirebilirim?**  
+Uzatmak `GlobalizationSettings` ve geçersiz kılma yöntemleri gibi `getTotalName`.
+
+**Aspose.Cells ne için kullanılır?**  
+Java'da Excel dosyalarını yönetmek için güçlü bir kütüphanedir; elektronik tabloları okuma, yazma ve özelleştirme gibi özellikler sunar.
+
+**Aspose.Cells'i diğer JVM dilleriyle kullanabilir miyim?**  
+Evet, Kotlin veya Scala kullanan projelere entegre edilebilir.
+
+**Apache POI yerine Aspose.Cells kullanmanın avantajları nelerdir?**  
+Aspose.Cells, daha iyi performans ve karmaşık Excel işlemleri için daha kapsamlı işlevler seti gibi gelişmiş özellikler sunar.
+
+**Aspose.Cells ile ilgili sorunları nasıl giderebilirim?**  
+Lisans kurulumunuzu kontrol edin, doğru sürümü kullandığınızdan emin olun ve şuraya danışın: [Aspose forumu](https://forum.aspose.com/c/cells/9) destek için.
 
 ## Kaynaklar
 - **Belgeleme**: https://reference.aspose.com/cells/java/

@@ -205,16 +205,20 @@ Próbálja meg kiterjeszteni ezt a funkciót nagyobb rendszerekbe integrálva, v
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells Java-hoz?**
-   - Egy olyan könyvtár, amely lehetővé teszi az Excel fájlok programozott kezelését Java alkalmazásokon belül.
-2. **Hogyan tudom beállítani az Aspose.Cells-t a projektemben?**
-   - Add hozzá a függőséget a Maven vagy Gradle build konfigurációdhoz, és töltsd le a JAR fájlt az Aspose webhelyéről.
-3. **Rendezhetem az adatokat több kritérium alapján?**
-   - Igen, több kulcs és parancs beállításával a `DataSorter`.
-4. **Mi az az Aspose.Cells ideiglenes licence?**
-   - Az ideiglenes licenc korlátozások nélkül biztosít teljes hozzáférést az összes funkcióhoz értékelési célokra.
-5. **Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**
-   - Gondosan kezeld a memóriát, és ha szükséges, fontold meg a Java heap méretének növelését.
+**Mi az Aspose.Cells Java-hoz?**  
+Egy olyan könyvtár, amely lehetővé teszi az Excel fájlok programozott kezelését Java alkalmazásokon belül.
+
+**Hogyan tudom beállítani az Aspose.Cells-t a projektemben?**  
+Add hozzá a függőséget a Maven vagy Gradle build konfigurációdhoz, és töltsd le a JAR fájlt az Aspose webhelyéről.
+
+**Rendezhetem az adatokat több kritérium alapján?**  
+Igen, több kulcs és parancs beállításával a `DataSorter`.
+
+**Mi az az Aspose.Cells ideiglenes licence?**  
+Az ideiglenes licenc korlátozások nélkül biztosít teljes hozzáférést az összes funkcióhoz értékelési célokra.
+
+**Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**  
+Gondosan kezeld a memóriát, és ha szükséges, fontold meg a Java heap méretének növelését.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

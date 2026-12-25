@@ -157,16 +157,21 @@ Al dominar la gestión de directorios y la manipulación de archivos de Excel co
 Explore las funciones avanzadas de Aspose.Cells, como la creación de gráficos, la importación/exportación de datos y la integración con otros sistemas para mejorar aún más sus aplicaciones.
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo puedo manejar archivos grandes de Excel de manera eficiente?**
-   - Considere utilizar las API de transmisión proporcionadas por Aspose.Cells para manejar grandes conjuntos de datos.
-2. **¿Puedo personalizar el formato de las celdas en Aspose.Cells?**
-   - Sí, puedes aplicar varios estilos y formatos para mejorar la apariencia de la celda.
-3. **¿Cuáles son los requisitos previos para utilizar Aspose.Cells?**
-   - Se requiere un conocimiento básico de C# y .NET junto con una versión con licencia de Aspose.Cells.
-4. **¿Cómo integro Aspose.Cells con otras fuentes de datos?**
-   - Utilice la extensa API de Aspose para conectar y manipular archivos Excel desde bases de datos, servicios web, etc.
-5. **¿Qué opciones de soporte están disponibles si encuentro problemas?**
-   - Visita [Foro de Aspose](https://forum.aspose.com/c/cells/9) para obtener apoyo de la comunidad o comuníquese con sus canales de soporte oficiales.
+
+**¿Cómo puedo manejar archivos grandes de Excel de manera eficiente?**  
+Considere utilizar las API de transmisión proporcionadas por Aspose.Cells para manejar grandes conjuntos de datos.
+
+**¿Puedo personalizar el formato de las celdas en Aspose.Cells?**  
+Sí, puedes aplicar varios estilos y formatos para mejorar la apariencia de la celda.
+
+**¿Cuáles son los requisitos previos para utilizar Aspose.Cells?**  
+Se requiere un conocimiento básico de C# y .NET junto con una versión con licencia de Aspose.Cells.
+
+**¿Cómo integro Aspose.Cells con otras fuentes de datos?**  
+Utilice la extensa API de Aspose para conectar y manipular archivos Excel desde bases de datos, servicios web, etc.
+
+**¿Qué opciones de soporte están disponibles si encuentro problemas?**  
+Visita [Foro de Aspose](https://forum.aspose.com/c/cells/9) para obtener apoyo de la comunidad o comuníquese con sus canales de soporte oficiales.
 
 ## Recursos
 - **Documentación:** [Documentación de Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

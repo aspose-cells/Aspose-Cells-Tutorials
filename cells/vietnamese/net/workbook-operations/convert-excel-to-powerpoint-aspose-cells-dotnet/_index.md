@@ -154,20 +154,20 @@ Hãy thoải mái triển khai giải pháp này vào dự án của bạn và k
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Cells dành cho .NET là gì?**
-   - Đây là một thư viện mạnh mẽ cho phép các nhà phát triển tạo, thao tác và chuyển đổi các tệp Excel trong các ứng dụng .NET.
+**Aspose.Cells dành cho .NET là gì?**  
+Đây là một thư viện mạnh mẽ cho phép các nhà phát triển tạo, thao tác và chuyển đổi các tệp Excel trong các ứng dụng .NET.
 
-2. **Tôi có thể sử dụng Aspose.Cells mà không cần mua giấy phép không?**
-   - Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí hoặc đăng ký giấy phép tạm thời để truy cập đầy đủ tính năng tạm thời.
+**Tôi có thể sử dụng Aspose.Cells mà không cần mua giấy phép không?**  
+Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí hoặc đăng ký giấy phép tạm thời để truy cập đầy đủ tính năng tạm thời.
 
-3. **Có thể chuyển đổi các định dạng khác bằng Aspose.Cells không?**
-   - Chắc chắn rồi! Aspose.Cells hỗ trợ nhiều định dạng tệp khác nhau bao gồm CSV, PDF, v.v.
+**Có thể chuyển đổi các định dạng khác bằng Aspose.Cells không?**  
+Chắc chắn rồi! Aspose.Cells hỗ trợ nhiều định dạng tệp khác nhau bao gồm CSV, PDF, v.v.
 
-4. **Tôi phải xử lý các tệp Excel lớn trong ứng dụng của mình như thế nào?**
-   - Sử dụng các kỹ thuật quản lý bộ nhớ như sắp xếp các đối tượng hợp lý và cân nhắc xử lý dữ liệu theo từng phần.
+**Tôi phải xử lý các tệp Excel lớn trong ứng dụng của mình như thế nào?**  
+Sử dụng các kỹ thuật quản lý bộ nhớ như sắp xếp các đối tượng hợp lý và cân nhắc xử lý dữ liệu theo từng phần.
 
-5. **Quá trình chuyển đổi này có thể được tự động hóa trong quy trình làm việc kinh doanh không?**
-   - Có, bằng cách tích hợp với các hệ thống như CRM hoặc cơ sở dữ liệu, bạn có thể tự động tạo bản trình bày từ dữ liệu trực tiếp.
+**Quá trình chuyển đổi này có thể được tự động hóa trong quy trình làm việc kinh doanh không?**  
+Có, bằng cách tích hợp với các hệ thống như CRM hoặc cơ sở dữ liệu, bạn có thể tự động tạo bản trình bày từ dữ liệu trực tiếp.
 
 ## Tài nguyên
 

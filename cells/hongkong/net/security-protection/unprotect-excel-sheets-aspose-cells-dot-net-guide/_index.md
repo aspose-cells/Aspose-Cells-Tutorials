@@ -148,16 +148,20 @@ tWorkbook = new Workbook(sourceDir + "/book1.xls");
 
 ## 常見問題部分
 
-1. **什麼是 Aspose.Cells？**
-   - 用於 .NET 環境中 Excel 檔案操作的綜合庫。
-2. **取消保護工作表後還能保護它嗎？**
-   - 是的，你可以使用 `Protect` 方法並採用您所需的參數。
-3. **取消保護工作表時是否需要指定密碼？**
-   - 如果沒有設定密碼，則呼叫時無需提供密碼 `Unprotect()`。
-4. **Aspose.Cells 支援哪些檔案格式？**
-   - 它支援多種 Excel 格式，包括 XLS 和 XLSX。
-5. **在哪裡可以找到高級功能的文檔？**
-   - 訪問 [Aspose.Cells文檔](https://reference.aspose.com/cells/net/) 有關附加功能的詳細指南。
+**什麼是 Aspose.Cells？**  
+用於 .NET 環境中 Excel 檔案操作的綜合庫。
+
+**取消保護工作表後還能保護它嗎？**  
+是的，你可以使用 `Protect` 方法並採用您所需的參數。
+
+**取消保護工作表時是否需要指定密碼？**  
+如果沒有設定密碼，則呼叫時無需提供密碼 `Unprotect()`。
+
+**Aspose.Cells 支援哪些檔案格式？**  
+它支援多種 Excel 格式，包括 XLS 和 XLSX。
+
+**在哪裡可以找到高級功能的文檔？**  
+訪問 [Aspose.Cells文檔](https://reference.aspose.com/cells/net/) 有關附加功能的詳細指南。
 
 ## 資源
 - **文件:** [訪問這裡](https://reference.aspose.com/cells/net/)

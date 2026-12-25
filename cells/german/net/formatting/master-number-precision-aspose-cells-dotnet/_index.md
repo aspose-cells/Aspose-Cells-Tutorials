@@ -137,20 +137,20 @@ Versuchen Sie, diese Lösungen noch heute in Ihren Projekten zu implementieren, 
 
 ## FAQ-Bereich
 
-1. **Welchen Vorteil bietet das Festlegen signifikanter Ziffern?**
-   - Es gewährleistet numerische Genauigkeit, indem es steuert, wie viele sinnvolle Ziffern gespeichert werden, und so Rundungsfehler und Dateninkonsistenzen reduziert.
+**Welchen Vorteil bietet das Festlegen signifikanter Ziffern?**  
+Es gewährleistet numerische Genauigkeit, indem es steuert, wie viele sinnvolle Ziffern gespeichert werden, und so Rundungsfehler und Dateninkonsistenzen reduziert.
 
-2. **Kann ich signifikante Ziffern nach dem Erstellen einer Arbeitsmappe ändern?**
-   - Ja, `CellsHelper.SignificantDigits` kann jederzeit vor dem Speichern Ihrer Arbeitsmappe festgelegt werden.
+**Kann ich signifikante Ziffern nach dem Erstellen einer Arbeitsmappe ändern?**  
+Ja, `CellsHelper.SignificantDigits` kann jederzeit vor dem Speichern Ihrer Arbeitsmappe festgelegt werden.
 
-3. **Wie verarbeitet Aspose.Cells große Excel-Dateien effizient?**
-   - Durch die Verwendung speichereffizienter Techniken und die Möglichkeit der Verarbeitung in Blöcken wird die Ressourcennutzung effektiv verwaltet.
+**Wie verarbeitet Aspose.Cells große Excel-Dateien effizient?**  
+Durch die Verwendung speichereffizienter Techniken und die Möglichkeit der Verarbeitung in Blöcken wird die Ressourcennutzung effektiv verwaltet.
 
-4. **Ist Aspose.Cells mit allen .NET-Versionen kompatibel?**
-   - Ja, es unterstützt eine breite Palette von .NET Frameworks und Core-Versionen.
+**Ist Aspose.Cells mit allen .NET-Versionen kompatibel?**  
+Ja, es unterstützt eine breite Palette von .NET Frameworks und Core-Versionen.
 
-5. **Wo finde ich weitere Ressourcen zu Aspose.Cells für .NET?**
-   - Besuchen Sie die [Aspose-Dokumentation](https://reference.aspose.com/cells/net/) und erkunden Sie die Community-Foren für zusätzliche Anleitungen.
+**Wo finde ich weitere Ressourcen zu Aspose.Cells für .NET?**  
+Besuchen Sie die [Aspose-Dokumentation](https://reference.aspose.com/cells/net/) und erkunden Sie die Community-Foren für zusätzliche Anleitungen.
 
 ## Ressourcen
 

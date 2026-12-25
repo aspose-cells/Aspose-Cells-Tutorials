@@ -130,16 +130,21 @@ Bây giờ bạn đã biết cách triển khai Excel Autofilter "EndsWith" bằ
 Bước tiếp theo là thử nghiệm với các tiêu chí lọc khác nhau hoặc tích hợp chức năng này vào các ứng dụng lớn hơn để xem nó có thể hợp lý hóa quy trình làm việc của bạn như thế nào.
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể sử dụng Bộ lọc tự động cho các cột khác ngoài cột đầu tiên không?**
-   - Có! Điều chỉnh chỉ số cột trong `worksheet.AutoFilter.Custom(0,...)` theo đó.
-2. **Làm thế nào để áp dụng nhiều tiêu chí lọc cùng lúc?**
-   - Sử dụng `Add` phương pháp kết hợp các bộ lọc khác nhau bằng các toán tử logic như AND/OR.
-3. **Nếu tập dữ liệu của tôi quá lớn thì sao?**
-   - Hãy cân nhắc xử lý dữ liệu theo từng phần hoặc tối ưu hóa logic bộ lọc để tăng hiệu suất.
-4. **Aspose.Cells có miễn phí sử dụng không?**
-   - Có bản dùng thử miễn phí, nhưng để sử dụng đầy đủ tính năng thì cần phải có giấy phép.
-5. **Tôi có thể áp dụng bộ lọc mà không cần biết độ dài chuỗi chính xác không?**
-   - Bộ lọc tự động được thiết kế để hoạt động với các tiêu chí cụ thể như "Kết thúc bằng", do đó hãy đảm bảo tiêu chí của bạn khớp với các mẫu dữ liệu mong đợi.
+
+**Tôi có thể sử dụng Bộ lọc tự động cho các cột khác ngoài cột đầu tiên không?**  
+Có! Điều chỉnh chỉ số cột trong `worksheet.AutoFilter.Custom(0,...)` theo đó.
+
+**Làm thế nào để áp dụng nhiều tiêu chí lọc cùng lúc?**  
+Sử dụng `Add` phương pháp kết hợp các bộ lọc khác nhau bằng các toán tử logic như AND/OR.
+
+**Nếu tập dữ liệu của tôi quá lớn thì sao?**  
+Hãy cân nhắc xử lý dữ liệu theo từng phần hoặc tối ưu hóa logic bộ lọc để tăng hiệu suất.
+
+**Aspose.Cells có miễn phí sử dụng không?**  
+Có bản dùng thử miễn phí, nhưng để sử dụng đầy đủ tính năng thì cần phải có giấy phép.
+
+**Tôi có thể áp dụng bộ lọc mà không cần biết độ dài chuỗi chính xác không?**  
+Bộ lọc tự động được thiết kế để hoạt động với các tiêu chí cụ thể như "Kết thúc bằng", do đó hãy đảm bảo tiêu chí của bạn khớp với các mẫu dữ liệu mong đợi.
 
 ## Tài nguyên
 Để khám phá và hỗ trợ thêm:

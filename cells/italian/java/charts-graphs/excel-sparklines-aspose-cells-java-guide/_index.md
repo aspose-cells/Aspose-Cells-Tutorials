@@ -139,16 +139,21 @@ Seguendo questa guida, hai imparato a sfruttare la potenza di Aspose.Cells per J
 **Prossimi passi**: sperimenta diverse configurazioni, esplora ulteriori funzionalità di Aspose.Cells e valuta l'integrazione di questa soluzione in flussi di lavoro più ampi.
 
 ## Sezione FAQ
-1. **Cos'è uno sparkline in Excel?**
-   - Gli sparkline sono piccoli grafici all'interno di una cella che mostrano a colpo d'occhio le tendenze dei dati.
-2. **Posso utilizzare Aspose.Cells per Java senza licenza?**
-   - Sì, ma con delle limitazioni. Una prova gratuita o una licenza temporanea fornisce temporaneamente tutte le funzionalità.
-3. **Come posso aggiornare l'intervallo dei grafici sparkline in una cartella di lavoro esistente?**
-   - Accedi al `SparklineGroup` e modificare gli intervalli di dati utilizzando metodi come `add`.
-4. **Quali sono alcuni problemi comuni quando si inizia a usare Aspose.Cells per Java?**
-   - Assicurarsi che tutte le dipendenze siano impostate correttamente e che i percorsi ai file siano accurati.
-5. **Dove posso trovare altre risorse su Aspose.Cells per Java?**
-   - Visita il [documentazione ufficiale](https://reference.aspose.com/cells/java/) e consulta i forum della comunità per ricevere supporto.
+
+**Cos'è uno sparkline in Excel?**  
+Gli sparkline sono piccoli grafici all'interno di una cella che mostrano a colpo d'occhio le tendenze dei dati.
+
+**Posso utilizzare Aspose.Cells per Java senza licenza?**  
+Sì, ma con delle limitazioni. Una prova gratuita o una licenza temporanea fornisce temporaneamente tutte le funzionalità.
+
+**Come posso aggiornare l'intervallo dei grafici sparkline in una cartella di lavoro esistente?**  
+Accedi al `SparklineGroup` e modificare gli intervalli di dati utilizzando metodi come `add`.
+
+**Quali sono alcuni problemi comuni quando si inizia a usare Aspose.Cells per Java?**  
+Assicurarsi che tutte le dipendenze siano impostate correttamente e che i percorsi ai file siano accurati.
+
+**Dove posso trovare altre risorse su Aspose.Cells per Java?**  
+Visita il [documentazione ufficiale](https://reference.aspose.com/cells/java/) e consulta i forum della comunità per ricevere supporto.
 
 ## Risorse
 - Documentazione: [Aspose.Cells per la documentazione Java](https://reference.aspose.com/cells/java/)

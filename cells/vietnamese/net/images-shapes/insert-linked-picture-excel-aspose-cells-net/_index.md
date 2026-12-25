@@ -145,16 +145,21 @@ Khám phá thêm nhiều tính năng của Aspose.Cells như nhập/xuất dữ 
 Triển khai giải pháp này vào dự án tiếp theo của bạn và trải nghiệm sức mạnh của Aspose.Cells dành cho .NET!
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để cập nhật hình ảnh liên kết hiện có?**
-   - Thay đổi URL hình ảnh bằng cách sử dụng `AddLinkedPicture` với địa chỉ mới.
-2. **Tôi có thể liên kết tới các địa chỉ web riêng tư không?**
-   - Có, miễn là ứng dụng của bạn có quyền truy cập.
-3. **Những vấn đề thường gặp khi liên kết hình ảnh là gì?**
-   - URL không chính xác hoặc hạn chế mạng có thể ngăn cản việc tải hình ảnh.
-4. **Hình ảnh được liên kết ảnh hưởng thế nào đến kích thước tệp?**
-   - Hình ảnh được liên kết không làm tăng kích thước tệp Excel vì chúng không được nhúng.
-5. **Aspose.Cells có thể xử lý các định dạng hình ảnh khác nhau không?**
-   - Có, nó hỗ trợ các định dạng thân thiện với web như JPEG và PNG.
+
+**Làm thế nào để cập nhật hình ảnh liên kết hiện có?**  
+Thay đổi URL hình ảnh bằng cách sử dụng `AddLinkedPicture` với địa chỉ mới.
+
+**Tôi có thể liên kết tới các địa chỉ web riêng tư không?**  
+Có, miễn là ứng dụng của bạn có quyền truy cập.
+
+**Những vấn đề thường gặp khi liên kết hình ảnh là gì?**  
+URL không chính xác hoặc hạn chế mạng có thể ngăn cản việc tải hình ảnh.
+
+**Hình ảnh được liên kết ảnh hưởng thế nào đến kích thước tệp?**  
+Hình ảnh được liên kết không làm tăng kích thước tệp Excel vì chúng không được nhúng.
+
+**Aspose.Cells có thể xử lý các định dạng hình ảnh khác nhau không?**  
+Có, nó hỗ trợ các định dạng thân thiện với web như JPEG và PNG.
 
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu Aspose.Cells cho .NET](https://reference.aspose.com/cells/net/)

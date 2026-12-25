@@ -132,16 +132,21 @@ Selamat! Anda telah menguasai cara melakukan dan menata operasi gabungan pada re
 Siap untuk melangkah ke tahap berikutnya? Terapkan teknik-teknik ini dalam proyek Anda hari ini!
 
 ## GYIK szekció
-1. **Bagaimana cara menerapkan gaya ke beberapa rentang yang tidak bersebelahan?**
-   - Használd a `Union` metode untuk menggabungkannya dan kemudian menerapkan gaya seperti yang ditunjukkan di atas.
-2. **Bagaimana jika operasi gabungan saya mengembalikan rentang yang tumpang tindih?**
-   - A `Union` metode menangani tumpang tindih dengan menggabungkan ke dalam blok-blok yang bersebelahan.
-3. **Bisakah saya menerapkan pemformatan bersyarat menggunakan Aspose.Cells?**
-   - Igen, fedezd fel a `ConditionalFormatting` kelas untuk gaya tingkat lanjut berdasarkan nilai sel.
-4. **Hogyan kezelhetek nagyon nagy Excel fájlokat az Aspose.Cells segítségével?**
-   - Pertimbangkan pemrosesan secara batch dan optimalkan kode Anda untuk meningkatkan kinerja.
-5. **Apakah mungkin untuk mengintegrasikan operasi Aspose.Cells ke dalam aplikasi web?**
-   - Tentu saja, selama lingkungan server mendukung aplikasi .NET.
+
+**Bagaimana cara menerapkan gaya ke beberapa rentang yang tidak bersebelahan?**  
+Használd a `Union` metode untuk menggabungkannya dan kemudian menerapkan gaya seperti yang ditunjukkan di atas.
+
+**Bagaimana jika operasi gabungan saya mengembalikan rentang yang tumpang tindih?**  
+A `Union` metode menangani tumpang tindih dengan menggabungkan ke dalam blok-blok yang bersebelahan.
+
+**Bisakah saya menerapkan pemformatan bersyarat menggunakan Aspose.Cells?**  
+Igen, fedezd fel a `ConditionalFormatting` kelas untuk gaya tingkat lanjut berdasarkan nilai sel.
+
+**Hogyan kezelhetek nagyon nagy Excel fájlokat az Aspose.Cells segítségével?**  
+Pertimbangkan pemrosesan secara batch dan optimalkan kode Anda untuk meningkatkan kinerja.
+
+**Apakah mungkin untuk mengintegrasikan operasi Aspose.Cells ke dalam aplikasi web?**  
+Tentu saja, selama lingkungan server mendukung aplikasi .NET.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/net/)

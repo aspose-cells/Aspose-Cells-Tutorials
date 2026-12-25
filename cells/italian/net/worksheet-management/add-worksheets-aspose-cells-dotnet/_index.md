@@ -125,16 +125,20 @@ In questa guida, hai imparato come utilizzare Aspose.Cells per .NET per aggiunge
 
 ## Sezione FAQ
 
-1. **Come faccio a installare Aspose.Cells per .NET?**
-   - Per aggiungerlo al progetto, utilizza .NET CLI o NuGet Package Manager.
-2. **Posso modificare anche i fogli di lavoro esistenti?**
-   - Sì, puoi modificare qualsiasi foglio di lavoro utilizzando Aspose.Cells.
-3. **L'utilizzo di Aspose.Cells per .NET ha un costo?**
-   - È disponibile una prova gratuita; per un utilizzo a lungo termine, si consiglia di acquistare una licenza.
-4. **Cosa succede se riscontro degli errori durante l'aggiunta di fogli di lavoro?**
-   - Assicurati che i percorsi dei file siano corretti e di disporre delle autorizzazioni necessarie per leggere/scrivere i file.
-5. **Come posso gestire in modo efficiente file Excel di grandi dimensioni?**
-   - Utilizzare le funzionalità di streaming fornite da Aspose.Cells e seguire le best practice .NET per la gestione della memoria.
+**Come faccio a installare Aspose.Cells per .NET?**  
+Per aggiungerlo al progetto, utilizza .NET CLI o NuGet Package Manager.
+
+**Posso modificare anche i fogli di lavoro esistenti?**  
+Sì, puoi modificare qualsiasi foglio di lavoro utilizzando Aspose.Cells.
+
+**L'utilizzo di Aspose.Cells per .NET ha un costo?**  
+È disponibile una prova gratuita; per un utilizzo a lungo termine, si consiglia di acquistare una licenza.
+
+**Cosa succede se riscontro degli errori durante l'aggiunta di fogli di lavoro?**  
+Assicurati che i percorsi dei file siano corretti e di disporre delle autorizzazioni necessarie per leggere/scrivere i file.
+
+**Come posso gestire in modo efficiente file Excel di grandi dimensioni?**  
+Utilizzare le funzionalità di streaming fornite da Aspose.Cells e seguire le best practice .NET per la gestione della memoria.
 
 ## Risorse
 - [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/net/)

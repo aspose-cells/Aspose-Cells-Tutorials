@@ -138,20 +138,20 @@ Dengan menguasai rumus bersama di Aspose.Cells untuk .NET, Anda memberdayakan ap
 
 ## GYIK szekció
 
-1. **Apa keuntungan menggunakan Aspose.Cells dibandingkan pustaka Excel lainnya?**
-   - Aspose.Cells menawarkan fitur yang komprehensif dan kinerja tinggi untuk mengelola file Excel secara terprogram.
+**Apa keuntungan menggunakan Aspose.Cells dibandingkan pustaka Excel lainnya?**  
+Aspose.Cells menawarkan fitur yang komprehensif dan kinerja tinggi untuk mengelola file Excel secara terprogram.
 
-2. **Dapatkah saya menerapkan rumus bersama ke sel yang tidak bersebelahan?**
-   - Rumus bersama paling cocok untuk rentang sel yang bersebelahan; namun, metode alternatif seperti rentang bernama dapat digunakan.
+**Dapatkah saya menerapkan rumus bersama ke sel yang tidak bersebelahan?**  
+Rumus bersama paling cocok untuk rentang sel yang bersebelahan; namun, metode alternatif seperti rentang bernama dapat digunakan.
 
-3. **Bagaimana cara memperbarui rumus bersama di Aspose.Cells?**
-   - Használd a `SetSharedFormula` metode dengan parameter yang diperbarui untuk memodifikasi rumus bersama yang ada.
+**Bagaimana cara memperbarui rumus bersama di Aspose.Cells?**  
+Használd a `SetSharedFormula` metode dengan parameter yang diperbarui untuk memodifikasi rumus bersama yang ada.
 
-4. **Apakah mungkin untuk membatasi penggunaan memori saat bekerja dengan file Excel yang besar?**
-   - Ya, melalui manajemen sumber daya yang efisien dan dengan menetapkan properti seperti `MaxRowsOfSharedFormula`.
+**Apakah mungkin untuk membatasi penggunaan memori saat bekerja dengan file Excel yang besar?**  
+Ya, melalui manajemen sumber daya yang efisien dan dengan menetapkan properti seperti `MaxRowsOfSharedFormula`.
 
-5. **Di mana saya dapat menemukan dokumentasi yang lebih rinci untuk metode Aspose.Cells?**
-   - Látogassa meg a [hivatalos dokumentáció](https://reference.aspose.com/cells/net/) untuk panduan dan contoh yang mendalam.
+**Di mana saya dapat menemukan dokumentasi yang lebih rinci untuk metode Aspose.Cells?**  
+Látogassa meg a [hivatalos dokumentáció](https://reference.aspose.com/cells/net/) untuk panduan dan contoh yang mendalam.
 
 ## Erőforrás
 - Dokumentáció: [Aspose.Cells .NET referencia](https://reference.aspose.com/cells/net/)

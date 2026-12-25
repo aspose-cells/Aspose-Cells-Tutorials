@@ -161,16 +161,21 @@ A következő lépések magukban foglalhatják az Aspose.Cells által kínált f
 Próbálja ki a megoldás bevezetését még ma, és nézze meg, hogyan alakítja át dokumentumkezelési gyakorlatát!
 
 ## GYIK szekció
-1. **Használhatok más szövegstílust a vízjelemhez?**
-   - Igen, testreszabhatja a betűtípus stílusát, méretét és effektusát a következővel: `MsoPresetTextEffect`.
-2. **Hogyan biztosíthatom, hogy a vízjel minden munkalapon látható maradjon?**
-   - A vízjelet minden egyes lapra külön-külön adhatja hozzá, vagy másolhatja át a lapokra.
-3. **Lehetséges megváltoztatni a színátmenet színét a vízjelben?**
-   - Természetesen! Használj különböző színeket `setOneColorGradient` változatos hatásokért.
-4. **Mi van, ha teljesítményproblémákba ütközöm nagy fájlok feldolgozása közben?**
-   - Fontolja meg a munkafüzet méretének optimalizálását és az aszinkron feladatkezelés megismerését.
-5. **Az Aspose.Cells képes kezelni a titkosított Excel fájlokat?**
-   - Igen, támogatja a védett munkafüzetek megnyitását és kezelését a megfelelő licencekkel.
+
+**Használhatok más szövegstílust a vízjelemhez?**  
+Igen, testreszabhatja a betűtípus stílusát, méretét és effektusát a következővel: `MsoPresetTextEffect`.
+
+**Hogyan biztosíthatom, hogy a vízjel minden munkalapon látható maradjon?**  
+A vízjelet minden egyes lapra külön-külön adhatja hozzá, vagy másolhatja át a lapokra.
+
+**Lehetséges megváltoztatni a színátmenet színét a vízjelben?**  
+Természetesen! Használj különböző színeket `setOneColorGradient` változatos hatásokért.
+
+**Mi van, ha teljesítményproblémákba ütközöm nagy fájlok feldolgozása közben?**  
+Fontolja meg a munkafüzet méretének optimalizálását és az aszinkron feladatkezelés megismerését.
+
+**Az Aspose.Cells képes kezelni a titkosított Excel fájlokat?**  
+Igen, támogatja a védett munkafüzetek megnyitását és kezelését a megfelelő licencekkel.
 
 ## Erőforrás
 - [Aspose.Cells Java-dokumentációhoz](https://reference.aspose.com/cells/java/)

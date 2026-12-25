@@ -106,16 +106,21 @@ Du har nu bemästrat konverteringen av Excel-filer till HTML med Aspose.Cells f�
 Redo att börja implementera dessa tekniker i dina projekt? Testa och se hur Aspose.Cells kan förändra dina datahanteringsmöjligheter!
 
 ## FAQ-sektion
-1. **Hur hanterar jag stora Excel-filer med Aspose.Cells?**
-   - Använd strömningsmetoder från Aspose.Cells för att hantera minne effektivt.
-2. **Kan jag anpassa HTML-utdataformatet?**
-   - Ja, Aspose.Cells erbjuder olika inställningar för att justera utseendet och strukturen på din HTML-utdata.
-3. **Är Aspose.Cells kompatibelt med alla versioner av .NET?**
-   - Den stöder ett brett utbud av .NET-ramverk, vilket säkerställer kompatibilitet i olika miljöer.
-4. **Vad händer om min Excel-fil innehåller makron?**
-   - Aspose.Cells bevarar makrofunktionaliteten i HTML-koden till viss del, men fullständig interaktivitet kanske inte stöds.
-5. **Hur felsöker jag konverteringsfel?**
-   - Granska felmeddelandena och kontakta [Aspose supportforum](https://forum.aspose.com/c/cells/9) för vägledning.
+
+**Hur hanterar jag stora Excel-filer med Aspose.Cells?**  
+Använd strömningsmetoder från Aspose.Cells för att hantera minne effektivt.
+
+**Kan jag anpassa HTML-utdataformatet?**  
+Ja, Aspose.Cells erbjuder olika inställningar för att justera utseendet och strukturen på din HTML-utdata.
+
+**Är Aspose.Cells kompatibelt med alla versioner av .NET?**  
+Den stöder ett brett utbud av .NET-ramverk, vilket säkerställer kompatibilitet i olika miljöer.
+
+**Vad händer om min Excel-fil innehåller makron?**  
+Aspose.Cells bevarar makrofunktionaliteten i HTML-koden till viss del, men fullständig interaktivitet kanske inte stöds.
+
+**Hur felsöker jag konverteringsfel?**  
+Granska felmeddelandena och kontakta [Aspose supportforum](https://forum.aspose.com/c/cells/9) för vägledning.
 
 ## Resurser
 - **Dokumentation**Utforska detaljerade guider på [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/)

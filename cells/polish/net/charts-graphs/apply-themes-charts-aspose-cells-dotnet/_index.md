@@ -131,16 +131,21 @@ W tym przewodniku dowiedziałeś się, jak wykorzystać Aspose.Cells dla .NET, a
 Zacznij wdrażać te techniki już dziś!
 
 ## Sekcja FAQ
-1. **Jak rozpocząć korzystanie z Aspose.Cells dla .NET?**
-   - Zainstaluj go za pomocą NuGet, zgodnie ze wskazówkami powyżej, i zacznij od zapoznania się z jego szczegółową dokumentacją.
-2. **Czy mogę zastosować motywy do wszystkich serii wykresów jednocześnie?**
-   - Tak, powtórz `chart.NSeries` aby zastosować kolory tematyczne w wielu seriach.
-3. **Jakie formaty plików obsługuje Aspose.Cells w przypadku aplikacji motywowych?**
-   - Głównie pliki Excel (.xlsx), ale obsługuje również inne formaty.
-4. **Jak mogę rozwiązać problemy z renderowaniem wykresów?**
-   - Sprawdź dane wyjściowe konsoli pod kątem błędów, upewnij się, że ścieżki są poprawne i zapoznaj się z dokumentacją Aspose.Cells, aby uzyskać wskazówki.
-5. **Czy istnieje społeczność lub forum wsparcia, gdzie można uzyskać pomoc?**
-   - Odwiedzać [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9) aby nawiązać kontakt z innymi użytkownikami i znaleźć rozwiązania.
+
+**Jak rozpocząć korzystanie z Aspose.Cells dla .NET?**  
+Zainstaluj go za pomocą NuGet, zgodnie ze wskazówkami powyżej, i zacznij od zapoznania się z jego szczegółową dokumentacją.
+
+**Czy mogę zastosować motywy do wszystkich serii wykresów jednocześnie?**  
+Tak, powtórz `chart.NSeries` aby zastosować kolory tematyczne w wielu seriach.
+
+**Jakie formaty plików obsługuje Aspose.Cells w przypadku aplikacji motywowych?**  
+Głównie pliki Excel (.xlsx), ale obsługuje również inne formaty.
+
+**Jak mogę rozwiązać problemy z renderowaniem wykresów?**  
+Sprawdź dane wyjściowe konsoli pod kątem błędów, upewnij się, że ścieżki są poprawne i zapoznaj się z dokumentacją Aspose.Cells, aby uzyskać wskazówki.
+
+**Czy istnieje społeczność lub forum wsparcia, gdzie można uzyskać pomoc?**  
+Odwiedzać [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9) aby nawiązać kontakt z innymi użytkownikami i znaleźć rozwiązania.
 
 ## Zasoby
 - **Dokumentacja**: Poznaj pełne możliwości Aspose.Cells na [Dokumentacja Aspose](https://reference.aspose.com/cells/net/).

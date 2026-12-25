@@ -122,16 +122,21 @@ workbook.Save(outputDir + "/output.xls");
 為了進一步增強您的能力，請探索 Aspose.Cells 的其他功能或將其與資料庫或 Web 應用程式等其他系統整合。可能性是巨大的！
 
 ## 常見問題部分
-1. **如何處理大型 Excel 文件？** 
-   考慮分塊處理檔案並利用 Aspose 的最佳化方法來處理大型資料集。
-2. **我也可以將此方法用於 .xlsx 檔案嗎？**
-   是的，Aspose.Cells 支持 `.xls` 和 `.xlsx` 格式無縫。
-3. **如果我的 Excel 檔案被另一個進程鎖定會發生什麼事？**
-   確保沒有其他應用程式或進程同時使用該檔案以避免流錯誤。
-4. **有沒有辦法直接在 .NET 應用程式中預覽分頁符號？**
-   雖然 Aspose.Cells 不提供直接視覺化，但您可以啟用 `IsPageBreakPreview` 用於在相容檢視器中呈現 Excel。
-5. **在哪裡可以找到更多有關 Aspose.Cells 的資源？**
-   訪問 [Aspose.Cells 文檔](https://reference.aspose.com/cells/net/) 和支援論壇以獲取更多指導。
+
+**如何處理大型 Excel 文件？**  
+考慮分塊處理檔案並利用 Aspose 的最佳化方法來處理大型資料集。
+
+**我也可以將此方法用於 .xlsx 檔案嗎？**  
+是的，Aspose.Cells 支持 `.xls` 和 `.xlsx` 格式無縫。
+
+**如果我的 Excel 檔案被另一個進程鎖定會發生什麼事？**  
+確保沒有其他應用程式或進程同時使用該檔案以避免流錯誤。
+
+**有沒有辦法直接在 .NET 應用程式中預覽分頁符號？**  
+雖然 Aspose.Cells 不提供直接視覺化，但您可以啟用 `IsPageBreakPreview` 用於在相容檢視器中呈現 Excel。
+
+**在哪裡可以找到更多有關 Aspose.Cells 的資源？**  
+訪問 [Aspose.Cells 文檔](https://reference.aspose.com/cells/net/) 和支援論壇以獲取更多指導。
 
 ## 資源
 - [文件](https://reference.aspose.com/cells/net/)

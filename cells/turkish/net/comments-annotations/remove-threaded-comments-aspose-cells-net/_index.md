@@ -153,16 +153,20 @@ Denemeye hazır mısınız? Çözümü projelerinize uygulayın ve yorumları y�
 
 ## SSS Bölümü
 
-1. **Konulu yorum nedir?**
-   - Tek bir yoruma birden fazla yanıt verilmesini sağlayan ve doğrudan Excel hücreleri içinde tartışmaları kolaylaştıran bir özellik.
-2. **Aspose.Cells ile büyük çalışma kitaplarını nasıl verimli bir şekilde yönetebilirim?**
-   - Parçalara ayırma ve nesneleri uygun şekilde elden çıkarma gibi kaynak yönetimi tekniklerini kullanın.
-3. **Tüm yorumları bir kerede kaldırabilir miyim?**
-   - Evet, yinelemeyi deneyin `CommentCollection` ve kullan `RemoveAt` her yorum referansı için.
-4. **Geliştirme sırasında lisansım sona ererse ne olur?**
-   - Tam lisans satın alana kadar kesintisiz çalışmaya devam etmek için geçici lisansı kullanın.
-5. **Aspose.Cells'i diğer sistemlerle nasıl entegre edebilirim?**
-   - İster web servisleri aracılığıyla ister doğrudan dosya düzenleme yoluyla olsun, kusursuz entegrasyon için sağlam API desteğinden yararlanın.
+**Konulu yorum nedir?**  
+Tek bir yoruma birden fazla yanıt verilmesini sağlayan ve doğrudan Excel hücreleri içinde tartışmaları kolaylaştıran bir özellik.
+
+**Aspose.Cells ile büyük çalışma kitaplarını nasıl verimli bir şekilde yönetebilirim?**  
+Parçalara ayırma ve nesneleri uygun şekilde elden çıkarma gibi kaynak yönetimi tekniklerini kullanın.
+
+**Tüm yorumları bir kerede kaldırabilir miyim?**  
+Evet, yinelemeyi deneyin `CommentCollection` ve kullan `RemoveAt` her yorum referansı için.
+
+**Geliştirme sırasında lisansım sona ererse ne olur?**  
+Tam lisans satın alana kadar kesintisiz çalışmaya devam etmek için geçici lisansı kullanın.
+
+**Aspose.Cells'i diğer sistemlerle nasıl entegre edebilirim?**  
+İster web servisleri aracılığıyla ister doğrudan dosya düzenleme yoluyla olsun, kusursuz entegrasyon için sağlam API desteğinden yararlanın.
 
 ## Kaynaklar
 

@@ -123,16 +123,21 @@ for (Object obj : threadedComments) {
 準備好深入了解嗎？嘗試在您自己的專案中實施此解決方案！
 
 ## 常見問題部分
-1. **我如何處理多個工作表的線程評論？**
-   - 使用循環遍歷每個工作表 `workbook.getWorksheets().forEach()` 並且應用相同的邏輯。
-2. **Aspose.Cells 可以管理 .xlsx 以外的 Excel 檔案嗎？**
-   - 是的，它支援各種格式，包括 `.xls`， `.xlsm`等等。
-3. **如果我在閱讀評論時遇到錯誤怎麼辦？**
-   - 確保您的檔案路徑正確並且您具有讀取檔案的必要權限。
-4. **如何使用 Aspose.Cells 更新或刪除線程評論？**
-   - 使用 `worksheet.getComments().add()` 獲取更新，以及 `worksheet.getComments().removeAt(index)` 刪除。
-5. **除了 Java 之外，還支援其他程式語言嗎？**
-   - 是的，Aspose.Cells 適用於 C#、.NET、Python 等語言。
+
+**我如何處理多個工作表的線程評論？**  
+使用循環遍歷每個工作表 `workbook.getWorksheets().forEach()` 並且應用相同的邏輯。
+
+**Aspose.Cells 可以管理 .xlsx 以外的 Excel 檔案嗎？**  
+是的，它支援各種格式，包括 `.xls`， `.xlsm`等等。
+
+**如果我在閱讀評論時遇到錯誤怎麼辦？**  
+確保您的檔案路徑正確並且您具有讀取檔案的必要權限。
+
+**如何使用 Aspose.Cells 更新或刪除線程評論？**  
+使用 `worksheet.getComments().add()` 獲取更新，以及 `worksheet.getComments().removeAt(index)` 刪除。
+
+**除了 Java 之外，還支援其他程式語言嗎？**  
+是的，Aspose.Cells 適用於 C#、.NET、Python 等語言。
 
 ## 資源
 - [Aspose.Cells文檔](https://reference.aspose.com/cells/java/)

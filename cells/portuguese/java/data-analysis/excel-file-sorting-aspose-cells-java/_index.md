@@ -153,16 +153,21 @@ Neste guia, você aprendeu a carregar, classificar por cor e salvar arquivos do 
 Explore recursos adicionais do Aspose.Cells, como filtragem de dados e geração de gráficos, para aprimorar ainda mais seus aplicativos.
 
 ## Seção de perguntas frequentes
-1. **O que é Aspose.Cells?**
-   - Uma biblioteca poderosa para manipular arquivos do Excel em Java.
-2. **Posso classificar por outros critérios além da cor?**
-   - Sim, você pode classificar com base em texto, números, datas, etc.
-3. **Como lidar com grandes conjuntos de dados de forma eficiente?**
-   - Otimize os intervalos de classificação e gerencie o uso da memória de forma eficaz.
-4. **E se as cores das células não forem consistentes em todos os meus dados?**
-   - Garanta a uniformidade no seu conjunto de dados antes de aplicar a classificação baseada em cores.
-5. **Existe um limite para quantos arquivos posso processar com o Aspose.Cells?**
-   - A capacidade de processamento depende dos recursos do sistema; otimize para grandes conjuntos de dados.
+
+**O que é Aspose.Cells?**  
+Uma biblioteca poderosa para manipular arquivos do Excel em Java.
+
+**Posso classificar por outros critérios além da cor?**  
+Sim, você pode classificar com base em texto, números, datas, etc.
+
+**Como lidar com grandes conjuntos de dados de forma eficiente?**  
+Otimize os intervalos de classificação e gerencie o uso da memória de forma eficaz.
+
+**E se as cores das células não forem consistentes em todos os meus dados?**  
+Garanta a uniformidade no seu conjunto de dados antes de aplicar a classificação baseada em cores.
+
+**Existe um limite para quantos arquivos posso processar com o Aspose.Cells?**  
+A capacidade de processamento depende dos recursos do sistema; otimize para grandes conjuntos de dados.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/cells/java/)

@@ -212,9 +212,11 @@ Gotowy, aby zacząć wdrażać to rozwiązanie w swoich projektach? Wypróbuj je
 
 ## Sekcja FAQ
 
-1. **Jak poradzić sobie z błędami podczas pobierania wersji plików Excel?**
-   - Zapewnij właściwą obsługę wyjątków w kodzie, który uzyskuje dostęp do właściwości skoroszytu.
-2. **Czy Aspose.Cells dla Java może pobierać informacje z plików chronionych hasłem?**
-   - Tak, możesz użyć `Workbook` z `LoadOptions` Obiekt umożliwiający określenie haseł.
-3. **Jakie pułapki można często napotkać podczas pracy z różnymi wersjami programu Excel?**
-   - Należy pamiętać o różnicach w specyfikacjach formatów plików pomiędzy wersjami, np. w obsłudze projektów VBA lub makr.
+**Jak poradzić sobie z błędami podczas pobierania wersji plików Excel?**  
+Zapewnij właściwą obsługę wyjątków w kodzie, który uzyskuje dostęp do właściwości skoroszytu.
+
+**Czy Aspose.Cells dla Java może pobierać informacje z plików chronionych hasłem?**  
+Tak, możesz użyć `Workbook` z `LoadOptions` Obiekt umożliwiający określenie haseł.
+
+**Jakie pułapki można często napotkać podczas pracy z różnymi wersjami programu Excel?**  
+Należy pamiętać o różnicach w specyfikacjach formatów plików pomiędzy wersjami, np. w obsłudze projektów VBA lub makr.

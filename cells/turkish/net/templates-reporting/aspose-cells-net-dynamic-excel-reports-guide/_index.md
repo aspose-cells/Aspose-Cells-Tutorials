@@ -155,20 +155,21 @@ Koşullu biçimlendirme kuralları veya raporları farklı biçimlerde dışa ak
 Excel raporlama yeteneklerinizi geliştirmek için bu adımları bugün uygulamaya çalışın!
 
 ## SSS Bölümü
-1. **Aspose.Cells for .NET'i nasıl kurarım?**
-   - NuGet paket yöneticisini kullanarak kurulum yapın `dotnet add package Aspose.Cells`.
 
-2. **Lisans olmadan Aspose.Cells'i kullanabilir miyim?**
-   - Evet, ücretsiz denemeyle başlayabilirsiniz ancak işlevsellikte sınırlamalar vardır.
+**Aspose.Cells for .NET'i nasıl kurarım?**  
+NuGet paket yöneticisini kullanarak kurulum yapın `dotnet add package Aspose.Cells`.
 
-3. **Hücrelere hangi tür simgeler ekleyebilirim?**
-   - Trafik ışıkları, oklar, yıldızlar, semboller ve bayraklar kullanarak `ConditionalFormattingIcon`.
+**Lisans olmadan Aspose.Cells'i kullanabilir miyim?**  
+Evet, ücretsiz denemeyle başlayabilirsiniz ancak işlevsellikte sınırlamalar vardır.
 
-4. **Aspose.Cells'te büyük veri kümelerini nasıl yönetirim?**
-   - Verimli bellek yönetimi uygulamalarını kullanın ve çalışma kitabınızı optimize edin.
+**Hücrelere hangi tür simgeler ekleyebilirim?**  
+Trafik ışıkları, oklar, yıldızlar, semboller ve bayraklar kullanarak `ConditionalFormattingIcon`.
 
-5. **Aspose.Cells'i diğer sistemlerle entegre etmek mümkün müdür?**
-   - Evet, Aspose.Cells gelişmiş veri işleme için çeşitli platformlarla entegre edilebilir.
+**Aspose.Cells'te büyük veri kümelerini nasıl yönetirim?**  
+Verimli bellek yönetimi uygulamalarını kullanın ve çalışma kitabınızı optimize edin.
+
+**Aspose.Cells'i diğer sistemlerle entegre etmek mümkün müdür?**  
+Evet, Aspose.Cells gelişmiş veri işleme için çeşitli platformlarla entegre edilebilir.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/cells/net/)

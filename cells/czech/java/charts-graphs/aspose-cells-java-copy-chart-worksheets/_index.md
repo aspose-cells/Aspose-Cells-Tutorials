@@ -173,16 +173,21 @@ Nyní jste zvládli **jak zkopírovat graf** mezi listy pomocí Aspose.Cells pro
 Připraven/a použít své znalosti v praxi? [Vyzkoušejte implementaci řešení nyní](https://reference.aspose.com/cells/java/).
 
 ## Sekce FAQ
-1. **What is Aspose.Cells for Java used for?**  
-   - Jedná se o knihovnu, která umožňuje programově vytvářet, upravovat a konvertovat Excel soubory.  
-2. **Can I use Aspose.Cells in commercial applications?**  
-   - Ano, ale ujistěte se, že máte odpovídající licenci.  
-3. **How do I handle large Excel files with Aspose.Cells?**  
-   - Používejte techniky správy paměti, jako je uvolňování nepoužívaných objektů.  
-4. **Is it possible to copy charts between workbooks?**  
-   - I když tento tutoriál pokrývá kopírování v rámci jednoho sešitu, podobné metody platí i pro operace mezi sešity.  
-5. **What are the system requirements for using Aspose.Cells?**  
-   - Kompatibilní Java SDK a IDE, které podporuje vývoj v Javě.
+
+**What is Aspose.Cells for Java used for?**  
+Jedná se o knihovnu, která umožňuje programově vytvářet, upravovat a konvertovat Excel soubory.  
+
+**Can I use Aspose.Cells in commercial applications?**  
+Ano, ale ujistěte se, že máte odpovídající licenci.  
+
+**How do I handle large Excel files with Aspose.Cells?**  
+Používejte techniky správy paměti, jako je uvolňování nepoužívaných objektů.  
+
+**Is it possible to copy charts between workbooks?**  
+I když tento tutoriál pokrývá kopírování v rámci jednoho sešitu, podobné metody platí i pro operace mezi sešity.  
+
+**What are the system requirements for using Aspose.Cells?**  
+Kompatibilní Java SDK a IDE, které podporuje vývoj v Javě.
 
 ## Často kladené otázky
 

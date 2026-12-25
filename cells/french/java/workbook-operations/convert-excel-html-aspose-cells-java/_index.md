@@ -130,16 +130,21 @@ En suivant ce guide, vous avez appris à convertir des fichiers Excel en HTML av
 Pour explorer davantage les capacités d'Aspose.Cells, envisagez de vous plonger dans d'autres formats de fichiers et des fonctionnalités avancées telles que la création de graphiques et l'évaluation de formules.
 
 ## Section FAQ
-1. **Puis-je convertir plusieurs fichiers à la fois ?**
-   - Oui, parcourez votre répertoire de fichiers et appliquez le processus de conversion à chacun d'eux.
-2. **Comment puis-je garantir des images de haute qualité en HTML ?**
-   - Utiliser `options.setExportImagesAsBase64(true);` pour intégrer des images directement dans le fichier HTML.
-3. **Que faire si mon fichier Excel contient des macros ?**
-   - Aspose.Cells se concentre sur les données et la structure, les macros ne sont donc pas converties en HTML.
-4. **Existe-t-il un moyen de personnaliser les styles de tableau dans la sortie HTML ?**
-   - Oui, grâce à un style CSS supplémentaire intégré dans votre fichier HTML après la conversion.
-5. **Puis-je convertir des fichiers Excel sans les ouvrir au préalable ?**
-   - Absolument, tant qu'ils sont accessibles par chemin ou URL, Aspose.Cells peut les traiter directement.
+
+**Puis-je convertir plusieurs fichiers à la fois ?**  
+Oui, parcourez votre répertoire de fichiers et appliquez le processus de conversion à chacun d'eux.
+
+**Comment puis-je garantir des images de haute qualité en HTML ?**  
+Utiliser `options.setExportImagesAsBase64(true);` pour intégrer des images directement dans le fichier HTML.
+
+**Que faire si mon fichier Excel contient des macros ?**  
+Aspose.Cells se concentre sur les données et la structure, les macros ne sont donc pas converties en HTML.
+
+**Existe-t-il un moyen de personnaliser les styles de tableau dans la sortie HTML ?**  
+Oui, grâce à un style CSS supplémentaire intégré dans votre fichier HTML après la conversion.
+
+**Puis-je convertir des fichiers Excel sans les ouvrir au préalable ?**  
+Absolument, tant qu'ils sont accessibles par chemin ou URL, Aspose.Cells peut les traiter directement.
 
 ## Ressources
 Pour plus d'informations et de ressources, consultez les liens suivants :

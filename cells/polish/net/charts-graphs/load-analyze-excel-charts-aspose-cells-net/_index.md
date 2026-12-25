@@ -142,16 +142,21 @@ Teraz wiesz, jak ładować, uzyskiwać dostęp i analizować wykresy programu Ex
 Eksploruj dalej, integrując Aspose.Cells z innymi systemami lub zagłębiając się w jego rozbudowany zestaw funkcji. Eksperymentuj z różnymi typami wykresów i zestawów danych, aby zobaczyć, jakie spostrzeżenia możesz odkryć!
 
 ## Sekcja FAQ
-1. **Czy mogę używać Aspose.Cells bez licencji?**
-   - Tak, ale działa w trybie ewaluacyjnym, ale z pewnymi ograniczeniami.
-2. **Jak radzić sobie z dużymi plikami Excela?**
-   - Stosuj efektywne wzorce dostępu do danych i rozważ optymalizację wykorzystania pamięci.
-3. **Czy Aspose.Cells jest kompatybilny ze wszystkimi wersjami .NET?**
-   - Obsługuje wiele platform .NET Framework; sprawdź zgodność na oficjalnej stronie.
-4. **Czy mogę manipulować stylami wykresu za pomocą Aspose.Cells?**
-   - Tak, style wykresów można w szerokim zakresie dostosowywać za pomocą metod API.
-5. **Gdzie mogę znaleźć więcej przykładów i dokumentacji?**
-   - Odwiedzać [Dokumentacja Aspose](https://reference.aspose.com/cells/net/) aby uzyskać szczegółowe instrukcje i przykłady kodu.
+
+**Czy mogę używać Aspose.Cells bez licencji?**  
+Tak, ale działa w trybie ewaluacyjnym, ale z pewnymi ograniczeniami.
+
+**Jak radzić sobie z dużymi plikami Excela?**  
+Stosuj efektywne wzorce dostępu do danych i rozważ optymalizację wykorzystania pamięci.
+
+**Czy Aspose.Cells jest kompatybilny ze wszystkimi wersjami .NET?**  
+Obsługuje wiele platform .NET Framework; sprawdź zgodność na oficjalnej stronie.
+
+**Czy mogę manipulować stylami wykresu za pomocą Aspose.Cells?**  
+Tak, style wykresów można w szerokim zakresie dostosowywać za pomocą metod API.
+
+**Gdzie mogę znaleźć więcej przykładów i dokumentacji?**  
+Odwiedzać [Dokumentacja Aspose](https://reference.aspose.com/cells/net/) aby uzyskać szczegółowe instrukcje i przykłady kodu.
 
 ## Zasoby
 - **Dokumentacja**: [Aspose.Cells .NET Dokumentacja](https://reference.aspose.com/cells/net/)

@@ -121,16 +121,21 @@ Anda kini telah mempelajari cara mendeteksi nilai sel dengan awalan tanda kutip 
 **Ajakan Bertindak:** Cobalah menerapkan solusi ini dalam proyek Anda berikutnya untuk menangani nilai sel awalan dengan lancar!
 
 ## GYIK szekció
-1. **Apa itu awalan tanda kutip tunggal?**
-   - Tanda kutip tunggal di awal teks di Excel mencegahnya dikenali sebagai rumus.
-2. **Bagaimana Aspose.Cells mendeteksi awalan ini?**
-   - Ini menggunakan `QuotePrefix` properti di dalam gaya sel untuk mengidentifikasi nilai awalan.
-3. **Bisakah saya menggunakan metode ini untuk data numerik?**
-   - Meskipun Anda dapat memeriksa, tanda kutip tunggal biasanya digunakan dengan teks untuk mencegah Excel menafsirkannya sebagai rumus.
-4. **Bagaimana jika versi Aspose.Cells saya sudah kedaluwarsa?**
-   - Periksa pembaruan melalui NuGet dan pastikan kompatibilitas dengan pengaturan proyek Anda.
-5. **Hol találok további példákat?**
-   - Látogatás [Aspose dokumentáció](https://reference.aspose.com/cells/net/) untuk panduan dan tutorial yang lengkap.
+
+**Apa itu awalan tanda kutip tunggal?**  
+Tanda kutip tunggal di awal teks di Excel mencegahnya dikenali sebagai rumus.
+
+**Bagaimana Aspose.Cells mendeteksi awalan ini?**  
+Ini menggunakan `QuotePrefix` properti di dalam gaya sel untuk mengidentifikasi nilai awalan.
+
+**Bisakah saya menggunakan metode ini untuk data numerik?**  
+Meskipun Anda dapat memeriksa, tanda kutip tunggal biasanya digunakan dengan teks untuk mencegah Excel menafsirkannya sebagai rumus.
+
+**Bagaimana jika versi Aspose.Cells saya sudah kedaluwarsa?**  
+Periksa pembaruan melalui NuGet dan pastikan kompatibilitas dengan pengaturan proyek Anda.
+
+**Hol találok további példákat?**  
+Látogatás [Aspose dokumentáció](https://reference.aspose.com/cells/net/) untuk panduan dan tutorial yang lengkap.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/net/)

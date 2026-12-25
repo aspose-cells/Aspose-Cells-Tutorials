@@ -119,16 +119,22 @@ Définir un format de papier personnalisé avec Aspose.Cells est simple et perfo
 
 Prêt à essayer ? Commencez dès aujourd'hui à personnaliser vos paramètres de format de papier !
 ## Section FAQ
-1. **Comment définir un format de papier personnalisé en pouces ?**
-   - Utilisez le `PageSetup.CustomPaperSize` méthode, spécifiant les dimensions comme paramètres.
-2. **Aspose.Cells peut-il gérer différents formats de fichiers en plus du PDF ?**
-   - Oui, il prend en charge divers formats tels qu'Excel, CSV, etc.
-3. **Que se passe-t-il si mes documents dépassent les limites de mémoire ?**
-   - Envisagez d’optimiser votre code ou d’utiliser une licence temporaire pour une capacité supérieure.
-4. **Où puis-je trouver de l’aide si je rencontre des problèmes ?**
-   - Visitez le [Forum Aspose](https://forum.aspose.com/c/cells/9) pour l'assistance communautaire et professionnelle.
-5. **Existe-t-il un moyen de tester les fonctionnalités d'Aspose.Cells avant l'achat ?**
-   - Oui, vous pouvez commencer par un essai gratuit ou demander une licence temporaire.
+
+**Comment définir un format de papier personnalisé en pouces ?**  
+Utilisez le `PageSetup.CustomPaperSize` méthode, spécifiant les dimensions comme paramètres.
+
+**Aspose.Cells peut-il gérer différents formats de fichiers en plus du PDF ?**  
+Oui, il prend en charge divers formats tels qu'Excel, CSV, etc.
+
+**Que se passe-t-il si mes documents dépassent les limites de mémoire ?**  
+Envisagez d’optimiser votre code ou d’utiliser une licence temporaire pour une capacité supérieure.
+
+**Où puis-je trouver de l’aide si je rencontre des problèmes ?**  
+Visitez le [Forum Aspose](https://forum.aspose.com/c/cells/9) pour l'assistance communautaire et professionnelle.
+
+**Existe-t-il un moyen de tester les fonctionnalités d'Aspose.Cells avant l'achat ?**  
+Oui, vous pouvez commencer par un essai gratuit ou demander une licence temporaire.
+
 ## Ressources
 - **Documentation**: [Référence Aspose.Cells .NET](https://reference.aspose.com/cells/net/)
 - **Télécharger**: [Versions d'Aspose pour .NET](https://releases.aspose.com/cells/net/)

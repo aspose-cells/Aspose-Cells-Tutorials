@@ -100,16 +100,22 @@ U begrijpt nu hoe u Excel-werkmappen kunt laden, configureren en opslaan als CSV
 **Volgende stappen:**
 Ontdek de extra functies van Aspose.Cells, zoals gegevensmanipulatie en geavanceerde opmaak, om de functionaliteit te verbeteren.
 ## FAQ-sectie
-1. **Hoe werk ik met grote bestanden met Aspose.Cells?**
-   - Gebruik streaming-API's en optimaliseer het geheugengebruik door bronnen snel beschikbaar te stellen.
-2. **Kan ik Aspose.Cells gebruiken zonder licentie voor productie?**
-   - Voor productie is een commerciële licentie vereist. Begin met een proefversie om de mogelijkheden te ontdekken.
-3. **Hoe ga ik om met verschillende CSV-scheidingstekens?**
-   - Configure `TxtSaveOptions` met behulp van methoden zoals `setSeparator(';')`.
-4. **Wat als mijn werkmap formules bevat?**
-   - Aspose.Cells berekent en exporteert formuleresultaten bij het opslaan in tekstformaat.
-5. **Kan ik de celopmaak aanpassen tijdens de conversie?**
-   - Ja, ontdek extra opties binnen Aspose.Cells voor styling en datapresentatie.
+
+**Hoe werk ik met grote bestanden met Aspose.Cells?**  
+Gebruik streaming-API's en optimaliseer het geheugengebruik door bronnen snel beschikbaar te stellen.
+
+**Kan ik Aspose.Cells gebruiken zonder licentie voor productie?**  
+Voor productie is een commerciële licentie vereist. Begin met een proefversie om de mogelijkheden te ontdekken.
+
+**Hoe ga ik om met verschillende CSV-scheidingstekens?**  
+Configure `TxtSaveOptions` met behulp van methoden zoals `setSeparator(';')`.
+
+**Wat als mijn werkmap formules bevat?**  
+Aspose.Cells berekent en exporteert formuleresultaten bij het opslaan in tekstformaat.
+
+**Kan ik de celopmaak aanpassen tijdens de conversie?**  
+Ja, ontdek extra opties binnen Aspose.Cells voor styling en datapresentatie.
+
 ## Bronnen
 - [Aspose.Cells-documentatie](https://reference.aspose.com/cells/java/)
 - [Download Aspose.Cellen](https://releases.aspose.com/cells/java/)

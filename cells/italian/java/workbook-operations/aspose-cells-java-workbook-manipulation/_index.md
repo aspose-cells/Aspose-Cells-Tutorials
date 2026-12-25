@@ -158,16 +158,21 @@ Ora hai acquisito le basi per creare e manipolare cartelle di lavoro Excel con A
 Per assistenza o feedback, unisciti a [Forum Aspose](https://forum.aspose.com/c/cells/9).
 
 ## Sezione FAQ
-1. **Che cos'è Aspose.Cells per Java?**
-   - Si tratta di una potente libreria per la manipolazione programmatica di file Excel nelle applicazioni Java.
-2. **Come posso gestire file Excel di grandi dimensioni con Aspose.Cells?**
-   - Ottimizzare le impostazioni di memoria e utilizzare metodi efficienti di elaborazione dei dati forniti dalla libreria.
-3. **Posso formattare le celle utilizzando Aspose.Cells?**
-   - Sì, puoi applicare diverse opzioni di formattazione per migliorare l'aspetto della tua cartella di lavoro.
-4. **È possibile aggiungere formule alle celle?**
-   - Assolutamente! Aspose.Cells supporta l'aggiunta e il calcolo di formule Excel all'interno delle cartelle di lavoro.
-5. **Cosa devo fare se la versione della mia libreria è obsoleta?**
-   - Controllare il [Pagina di download di Aspose](https://releases.aspose.com/cells/java/) per gli aggiornamenti e potenziare di conseguenza le dipendenze.
+
+**Che cos'è Aspose.Cells per Java?**  
+Si tratta di una potente libreria per la manipolazione programmatica di file Excel nelle applicazioni Java.
+
+**Come posso gestire file Excel di grandi dimensioni con Aspose.Cells?**  
+Ottimizzare le impostazioni di memoria e utilizzare metodi efficienti di elaborazione dei dati forniti dalla libreria.
+
+**Posso formattare le celle utilizzando Aspose.Cells?**  
+Sì, puoi applicare diverse opzioni di formattazione per migliorare l'aspetto della tua cartella di lavoro.
+
+**È possibile aggiungere formule alle celle?**  
+Assolutamente! Aspose.Cells supporta l'aggiunta e il calcolo di formule Excel all'interno delle cartelle di lavoro.
+
+**Cosa devo fare se la versione della mia libreria è obsoleta?**  
+Controllare il [Pagina di download di Aspose](https://releases.aspose.com/cells/java/) per gli aggiornamenti e potenziare di conseguenza le dipendenze.
 
 ## Risorse
 - **Documentazione**: Esplora le guide dettagliate su [Documentazione Java di Aspose.Cells](https://reference.aspose.com/cells/java/).

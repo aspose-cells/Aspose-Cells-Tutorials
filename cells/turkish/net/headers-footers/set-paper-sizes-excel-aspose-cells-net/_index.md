@@ -177,16 +177,21 @@ Bu eğitimde, Aspose.Cells for .NET kütüphanesini kullanarak Excel'de çeşitl
 **Harekete geçirici mesaj**:Bu çözümü bir sonraki projenizde uygulamayı deneyin ve kağıt boyutu özelleştirmesinin kusursuz entegrasyonunu deneyimleyin!
 
 ## SSS Bölümü
-1. **Aspose.Cells Nedir?**
-   - Excel dosyalarını programlı olarak yönetmeye yarayan, gelişmiş düzenleme yetenekleri sunan bir kütüphane.
-2. **Burada listelenmeyen özel kağıt boyutlarını ayarlayabilir miyim?**
-   - Evet, kullanarak `CustomPaperSize` içinde `PageSetup`.
-3. **Büyük çalışma kitaplarını nasıl verimli bir şekilde yönetebilirim?**
-   - Sadece gerekli çalışma sayfalarını yükleyin ve Aspose'un bellek yönetimi özelliklerini kullanın.
-4. **Aspose.Cells for .NET kullanmanın faydaları nelerdir?**
-   - Excel dosya işlemlerini basitleştirir, birden fazla formatı destekler ve yüksek performans sağlar.
-5. **Aspose.Cells hakkında daha fazla dokümanı nerede bulabilirim?**
-   - Ziyaret etmek [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/) Kapsamlı kılavuzlar ve örnekler için.
+
+**Aspose.Cells Nedir?**  
+Excel dosyalarını programlı olarak yönetmeye yarayan, gelişmiş düzenleme yetenekleri sunan bir kütüphane.
+
+**Burada listelenmeyen özel kağıt boyutlarını ayarlayabilir miyim?**  
+Evet, kullanarak `CustomPaperSize` içinde `PageSetup`.
+
+**Büyük çalışma kitaplarını nasıl verimli bir şekilde yönetebilirim?**  
+Sadece gerekli çalışma sayfalarını yükleyin ve Aspose'un bellek yönetimi özelliklerini kullanın.
+
+**Aspose.Cells for .NET kullanmanın faydaları nelerdir?**  
+Excel dosya işlemlerini basitleştirir, birden fazla formatı destekler ve yüksek performans sağlar.
+
+**Aspose.Cells hakkında daha fazla dokümanı nerede bulabilirim?**  
+Ziyaret etmek [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/) Kapsamlı kılavuzlar ve örnekler için.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Cells .NET Başvurusu](https://reference.aspose.com/cells/net/)

@@ -106,16 +106,21 @@ Je beheerst nu het converteren van Excel-bestanden naar HTML met Aspose.Cells vo
 Klaar om deze technieken in uw projecten te implementeren? Probeer het eens uit en ontdek hoe Aspose.Cells uw dataverwerkingsmogelijkheden kan transformeren!
 
 ## FAQ-sectie
-1. **Hoe werk ik met grote Excel-bestanden met Aspose.Cells?**
-   - Gebruik de streamingmethoden van Aspose.Cells om het geheugen efficiënt te beheren.
-2. **Kan ik het HTML-uitvoerformaat aanpassen?**
-   - Ja, Aspose.Cells biedt verschillende instellingen waarmee u het uiterlijk en de structuur van uw HTML-uitvoer kunt aanpassen.
-3. **Is Aspose.Cells compatibel met alle versies van .NET?**
-   - Het ondersteunt een breed scala aan .NET-frameworks en garandeert compatibiliteit in verschillende omgevingen.
-4. **Wat gebeurt er als mijn Excel-bestand macro's bevat?**
-   - Aspose.Cells behoudt in zekere mate de macrofunctionaliteit binnen de HTML, maar volledige interactiviteit wordt mogelijk niet ondersteund.
-5. **Hoe los ik conversiefouten op?**
-   - Bekijk de foutmeldingen en raadpleeg de [Aspose-ondersteuningsforums](https://forum.aspose.com/c/cells/9) voor begeleiding.
+
+**Hoe werk ik met grote Excel-bestanden met Aspose.Cells?**  
+Gebruik de streamingmethoden van Aspose.Cells om het geheugen efficiënt te beheren.
+
+**Kan ik het HTML-uitvoerformaat aanpassen?**  
+Ja, Aspose.Cells biedt verschillende instellingen waarmee u het uiterlijk en de structuur van uw HTML-uitvoer kunt aanpassen.
+
+**Is Aspose.Cells compatibel met alle versies van .NET?**  
+Het ondersteunt een breed scala aan .NET-frameworks en garandeert compatibiliteit in verschillende omgevingen.
+
+**Wat gebeurt er als mijn Excel-bestand macro's bevat?**  
+Aspose.Cells behoudt in zekere mate de macrofunctionaliteit binnen de HTML, maar volledige interactiviteit wordt mogelijk niet ondersteund.
+
+**Hoe los ik conversiefouten op?**  
+Bekijk de foutmeldingen en raadpleeg de [Aspose-ondersteuningsforums](https://forum.aspose.com/c/cells/9) voor begeleiding.
 
 ## Bronnen
 - **Documentatie**: Ontdek gedetailleerde gidsen op [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/)

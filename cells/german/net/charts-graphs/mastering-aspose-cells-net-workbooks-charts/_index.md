@@ -199,17 +199,17 @@ Erwägen Sie als nächsten Schritt die Erkundung erweiterter Diagrammtypen, die 
 
 ## FAQ-Bereich
 
-1. **Wie installiere ich Aspose.Cells für .NET?**
-   - Verwenden Sie den NuGet-Paket-Manager: `Install-Package Aspose.Cells`.
+**Wie installiere ich Aspose.Cells für .NET?**  
+Verwenden Sie den NuGet-Paket-Manager: `Install-Package Aspose.Cells`.
 
-2. **Kann ich Aspose.Cells ohne Lizenz verwenden?**
-   - Ja, aber mit Einschränkungen wie z. B. Auswertungswasserzeichen.
+**Kann ich Aspose.Cells ohne Lizenz verwenden?**  
+Ja, aber mit Einschränkungen wie z. B. Auswertungswasserzeichen.
 
-3. **Welche Diagrammtypen können mit Aspose.Cells erstellt werden?**
-   - Verschiedene Diagrammtypen, darunter Linien-, Balken-, Kreis-, Streudiagramme und mehr.
+**Welche Diagrammtypen können mit Aspose.Cells erstellt werden?**  
+Verschiedene Diagrammtypen, darunter Linien-, Balken-, Kreis-, Streudiagramme und mehr.
 
-4. **Wie verwalte ich große Datensätze effizient in Aspose.Cells?**
-   - Laden Sie nur die erforderlichen Datenbereiche und verwenden Sie effiziente Speicherverwaltungsverfahren.
+**Wie verwalte ich große Datensätze effizient in Aspose.Cells?**  
+Laden Sie nur die erforderlichen Datenbereiche und verwenden Sie effiziente Speicherverwaltungsverfahren.
 
-5. **Wo finde ich zusätzliche Ressourcen zum Erlernen von Aspose.Cells?**
-   - Besuchen Sie die [offizielle Dokumentation](https://reference.aspose.com/cells/net/).
+**Wo finde ich zusätzliche Ressourcen zum Erlernen von Aspose.Cells?**  
+Besuchen Sie die [offizielle Dokumentation](https://reference.aspose.com/cells/net/).

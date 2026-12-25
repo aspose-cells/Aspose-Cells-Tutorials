@@ -150,16 +150,20 @@ Bạn đã sẵn sàng thử chưa? Hãy triển khai giải pháp này vào d�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để xử lý các tệp CSV lớn mà không hết bộ nhớ?**
-   - Theo dõi kích thước heap JVM và điều chỉnh cấu hình khi cần thiết.
-2. **Aspose.Cells có thể tải các tệp CSV có dấu phân cách không chuẩn không?**
-   - Có, cấu hình `LoadOptions` để chỉ định các dấu phân cách tùy chỉnh.
-3. **Nếu tệp CSV của tôi chứa các kiểu dữ liệu phức tạp thì sao?**
-   - Sử dụng các tính năng phân tích nâng cao của Aspose để biểu diễn dữ liệu chính xác.
-4. **Làm thế nào để chuyển đổi tệp CSV đã tải sang định dạng Excel?**
-   - Sau khi tải, sử dụng `Workbook.save()` phương pháp có định dạng lưu phù hợp.
-5. **Aspose.Cells có miễn phí sử dụng không?**
-   - Có thể cấp giấy phép tạm thời để đánh giá; mua giấy phép để sử dụng cho mục đích thương mại.
+**Làm thế nào để xử lý các tệp CSV lớn mà không hết bộ nhớ?**  
+Theo dõi kích thước heap JVM và điều chỉnh cấu hình khi cần thiết.
+
+**Aspose.Cells có thể tải các tệp CSV có dấu phân cách không chuẩn không?**  
+Có, cấu hình `LoadOptions` để chỉ định các dấu phân cách tùy chỉnh.
+
+**Nếu tệp CSV của tôi chứa các kiểu dữ liệu phức tạp thì sao?**  
+Sử dụng các tính năng phân tích nâng cao của Aspose để biểu diễn dữ liệu chính xác.
+
+**Làm thế nào để chuyển đổi tệp CSV đã tải sang định dạng Excel?**  
+Sau khi tải, sử dụng `Workbook.save()` phương pháp có định dạng lưu phù hợp.
+
+**Aspose.Cells có miễn phí sử dụng không?**  
+Có thể cấp giấy phép tạm thời để đánh giá; mua giấy phép để sử dụng cho mục đích thương mại.
 
 ## Tài nguyên
 

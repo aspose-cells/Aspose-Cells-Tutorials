@@ -226,16 +226,20 @@ Siap untuk menyelami lebih dalam? Cobalah menerapkan solusi ini dalam proyek And
 
 ## GYIK szekció
 
-1. **Untuk apa Aspose.Cells .NET digunakan?**
-   - Ini adalah pustaka yang hebat untuk mengelola berkas Excel secara terprogram, ideal untuk tugas manipulasi data.
-2. **Bisakah saya memformat sel dalam buku kerja yang ada menggunakan Aspose.Cells?**
-   - Ya, Anda dapat menerapkan gaya ke sel dalam buku kerja mana pun yang dimuat.
-3. **Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells segítségével?**
-   - Manfaatkan praktik terbaik manajemen memori dan ekspor hanya bagian data yang diperlukan.
-4. **Apakah mungkin untuk mengekspor baris atau kolom tertentu menggunakan Aspose.Cells?**
-   - Tentu saja, Anda dapat menentukan rentang saat mengekspor tabel data.
-5. **Apa saja masalah umum yang dihadapi saat menggunakan Aspose.Cells?**
-   - Masalah umum meliputi pengaturan jalur yang salah dan pengecualian yang tidak tertangani karena dependensi pustaka yang hilang.
+**Untuk apa Aspose.Cells .NET digunakan?**  
+Ini adalah pustaka yang hebat untuk mengelola berkas Excel secara terprogram, ideal untuk tugas manipulasi data.
+
+**Bisakah saya memformat sel dalam buku kerja yang ada menggunakan Aspose.Cells?**  
+Ya, Anda dapat menerapkan gaya ke sel dalam buku kerja mana pun yang dimuat.
+
+**Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells segítségével?**  
+Manfaatkan praktik terbaik manajemen memori dan ekspor hanya bagian data yang diperlukan.
+
+**Apakah mungkin untuk mengekspor baris atau kolom tertentu menggunakan Aspose.Cells?**  
+Tentu saja, Anda dapat menentukan rentang saat mengekspor tabel data.
+
+**Apa saja masalah umum yang dihadapi saat menggunakan Aspose.Cells?**  
+Masalah umum meliputi pengaturan jalur yang salah dan pengecualian yang tidak tertangani karena dependensi pustaka yang hilang.
 
 ## Erőforrás
 

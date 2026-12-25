@@ -138,20 +138,20 @@ Découvrez d'autres fonctionnalités d'Aspose.Cells telles que la création de g
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'un segment dans Excel ?**
-   - Un slicer est un filtre visuel permettant aux utilisateurs de filtrer facilement les données dans les tableaux croisés dynamiques en cliquant sur les éléments qu'ils souhaitent inclure ou exclure.
+**Qu'est-ce qu'un segment dans Excel ?**  
+Un slicer est un filtre visuel permettant aux utilisateurs de filtrer facilement les données dans les tableaux croisés dynamiques en cliquant sur les éléments qu'ils souhaitent inclure ou exclure.
 
-2. **Puis-je supprimer plusieurs slicers à la fois avec Aspose.Cells pour .NET ?**
-   - Oui, itérer sur le `Slicers` collecte et utilisation des `Remove` méthode dans une boucle.
+**Puis-je supprimer plusieurs slicers à la fois avec Aspose.Cells pour .NET ?**  
+Oui, itérer sur le `Slicers` collecte et utilisation des `Remove` méthode dans une boucle.
 
-3. **Y a-t-il des frais de licence pour l'utilisation d'Aspose.Cells pour .NET ?**
-   - Un essai gratuit est disponible ; cependant, envisagez d'acquérir une licence temporaire ou complète pour des fonctionnalités étendues.
+**Y a-t-il des frais de licence pour l'utilisation d'Aspose.Cells pour .NET ?**  
+Un essai gratuit est disponible ; cependant, envisagez d'acquérir une licence temporaire ou complète pour des fonctionnalités étendues.
 
-4. **Comment gérer les erreurs lors de la suppression des slicers ?**
-   - Assurez-vous que les chemins du classeur et de la feuille de calcul sont corrects et vérifiez que les segments existent avant de tenter de les supprimer.
+**Comment gérer les erreurs lors de la suppression des slicers ?**  
+Assurez-vous que les chemins du classeur et de la feuille de calcul sont corrects et vérifiez que les segments existent avant de tenter de les supprimer.
 
-5. **Aspose.Cells peut-il être utilisé dans des environnements non .NET ?**
-   - Aspose.Cells est conçu pour les applications .NET, mais des bibliothèques équivalentes existent pour d'autres plates-formes comme Java ou Python.
+**Aspose.Cells peut-il être utilisé dans des environnements non .NET ?**  
+Aspose.Cells est conçu pour les applications .NET, mais des bibliothèques équivalentes existent pour d'autres plates-formes comme Java ou Python.
 
 ## Ressources
 - **Documentation**: [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/)

@@ -167,20 +167,20 @@ Daha fazla keşif için Aspose.Cells'in daha gelişmiş özelliklerini incelemey
 
 ## SSS Bölümü
 
-1. **Excel'de adlandırılmış aralık nedir?**
-   - Adlandırılmış aralık, bir hücreye, hücre grubuna, satıra, sütuna veya hatta karmaşık bir aralığa bir ad atar.
+**Excel'de adlandırılmış aralık nedir?**  
+Adlandırılmış aralık, bir hücreye, hücre grubuna, satıra, sütuna veya hatta karmaşık bir aralığa bir ad atar.
 
-2. **Aspose.Cells'i diğer programlama dilleriyle birlikte kullanabilir miyim?**
-   - Evet! Aspose.Cells .NET, C++ ve Python dahil olmak üzere birden fazla dili destekler.
+**Aspose.Cells'i diğer programlama dilleriyle birlikte kullanabilir miyim?**  
+Evet! Aspose.Cells .NET, C++ ve Python dahil olmak üzere birden fazla dili destekler.
 
-3. **Büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**
-   - Tüm dosyayı belleğe yüklemeden verileri işlemek için Aspose.Cells'de bulunan akış seçeneklerini kullanın.
+**Büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**  
+Tüm dosyayı belleğe yüklemeden verileri işlemek için Aspose.Cells'de bulunan akış seçeneklerini kullanın.
 
-4. **Aspose.Cells ile ilgili yaygın sorunlar nelerdir?**
-   - Yaygın sorunlar arasında lisans hataları veya bozuk dosyaları işlerken oluşan istisnalar yer alır; ortamınızın doğru şekilde ayarlandığından emin olun.
+**Aspose.Cells ile ilgili yaygın sorunlar nelerdir?**  
+Yaygın sorunlar arasında lisans hataları veya bozuk dosyaları işlerken oluşan istisnalar yer alır; ortamınızın doğru şekilde ayarlandığından emin olun.
 
-5. **Aspose.Cells'i kullanarak hücre biçimlendirmesini özelleştirebilir miyim?**
-   - Kesinlikle! Aspose.Cells, hücre stilleri ve formatlarını programatik olarak özelleştirmek için kapsamlı destek sunar.
+**Aspose.Cells'i kullanarak hücre biçimlendirmesini özelleştirebilir miyim?**  
+Kesinlikle! Aspose.Cells, hücre stilleri ve formatlarını programatik olarak özelleştirmek için kapsamlı destek sunar.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/java/)

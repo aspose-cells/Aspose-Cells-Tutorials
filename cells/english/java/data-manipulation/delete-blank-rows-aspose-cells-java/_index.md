@@ -152,16 +152,21 @@ You now know how to use Aspose.Cells for Java to delete blank rows from Excel wo
 Experiment with other capabilities like formatting cells or merging sheets. Check out the [Aspose documentation](https://reference.aspose.com/cells/java/) for additional methods and functionalities.
 
 ## FAQ Section
-1. **What is Aspose.Cells for Java?**
-   A powerful library that allows you to work with Excel files programmatically in Java.
-2. **How do I handle large datasets efficiently?**
-   Use memory management practices and consider processing data in chunks.
-3. **Can I use this code with other spreadsheet formats like CSV?**
-   Yes, Aspose.Cells supports various formats including XLSX, XLS, and CSV.
-4. **What should I do if the library isn’t working as expected?**
-   Double-check your environment setup and ensure you're using compatible versions of dependencies.
-5. **Are there limitations to deleting blank rows with this method?**
-   The primary limitation is performance; very large files may require optimization strategies.
+
+**What is Aspose.Cells for Java?**  
+A powerful library that allows you to work with Excel files programmatically in Java.
+
+**How do I handle large datasets efficiently?**  
+Use memory management practices and consider processing data in chunks.
+
+**Can I use this code with other spreadsheet formats like CSV?**  
+Yes, Aspose.Cells supports various formats including XLSX, XLS, and CSV.
+
+**What should I do if the library isn’t working as expected?**  
+Double-check your environment setup and ensure you're using compatible versions of dependencies.
+
+**Are there limitations to deleting blank rows with this method?**  
+The primary limitation is performance; very large files may require optimization strategies.
 
 ## Resources
 - [Aspose.Cells for Java Documentation](https://reference.aspose.com/cells/java/)

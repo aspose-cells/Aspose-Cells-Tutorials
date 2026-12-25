@@ -109,16 +109,22 @@ Aspose.Cells를 사용할 때 성능을 최적화하기 위해 다음 팁을 고
 이제 Aspose.Cells for Java를 사용하여 사용자 지정 스타일을 만들고 적용하는 방법을 완벽하게 익히셨습니다. 이제 Excel 파일을 프로그래밍 방식으로 개선하여 더욱 전문적이고 사용자 친화적으로 만들 수 있는 무한한 가능성이 열립니다.
 다음 단계에서는 Aspose.Cells의 다른 기능을 살펴보거나 더 큰 시스템에 통합하여 워크플로를 더욱 자동화하는 것이 포함됩니다. 다양한 스타일과 구성을 실험하여 필요에 가장 적합한 방식을 찾아보세요.
 ## FAQ 섹션
-1. **Aspose.Cells와 호환되는 Java 버전은 무엇입니까?**
-   - 최적의 성능을 위해서는 JDK 8 이상을 권장합니다.
-2. **셀의 배경색을 어떻게 바꿀 수 있나요?**
-   - 사용 `style.setForegroundColor(Color.getYourChoice());` 특정 색상을 설정하려면.
-3. **하나의 통합 문서에 여러 스타일을 적용할 수 있나요?**
-   - 네, 필요에 따라 다양한 스타일 객체를 만들어 적용할 수 있습니다.
-4. **Aspose.Cells는 대규모 데이터 세트에 적합합니까?**
-   - 물론입니다. 적절한 메모리 관리 관행을 적용한다면요.
-5. **문제가 발생하면 어디에서 지원을 받을 수 있나요?**
-   - 방문하세요 [Aspose.Cells 포럼](https://forum.aspose.com/c/cells/9) 지역사회 및 전문가의 지원을 위해.
+
+**Aspose.Cells와 호환되는 Java 버전은 무엇입니까?**  
+최적의 성능을 위해서는 JDK 8 이상을 권장합니다.
+
+**셀의 배경색을 어떻게 바꿀 수 있나요?**  
+사용 `style.setForegroundColor(Color.getYourChoice());` 특정 색상을 설정하려면.
+
+**하나의 통합 문서에 여러 스타일을 적용할 수 있나요?**  
+네, 필요에 따라 다양한 스타일 객체를 만들어 적용할 수 있습니다.
+
+**Aspose.Cells는 대규모 데이터 세트에 적합합니까?**  
+물론입니다. 적절한 메모리 관리 관행을 적용한다면요.
+
+**문제가 발생하면 어디에서 지원을 받을 수 있나요?**  
+방문하세요 [Aspose.Cells 포럼](https://forum.aspose.com/c/cells/9) 지역사회 및 전문가의 지원을 위해.
+
 ## 자원
 - [선적 서류 비치](https://reference.aspose.com/cells/java/)
 - [Aspose.Cells 다운로드](https://releases.aspose.com/cells/java/)

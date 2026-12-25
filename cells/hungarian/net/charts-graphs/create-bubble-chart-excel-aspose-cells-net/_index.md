@@ -155,16 +155,21 @@ Az Aspose.Cells optimális teljesítményének biztosítása érdekében:
 - Integrálja ezt a funkciót nagyobb C# projektekbe vagy automatizált jelentéskészítő rendszerekbe.
 
 ## GYIK szekció
-1. **Mi az a buborékdiagram?**
-   - A buborékdiagram három dimenzióban jeleníti meg az adatokat, az X tengelyt használva az egyik változóhoz, az Y tengelyt egy másikhoz, a buborékok méretét pedig egy harmadik dimenzió ábrázolásához.
-2. **Használhatom az Aspose.Cells-t licenc nélkül?**
-   - Igen, próbaverzióban használhatod, bizonyos korlátozásokkal. A teljes funkcionalitás eléréséhez érdemes lehet ideiglenes vagy megvásárolni egy licencet.
-3. **Hogyan változtathatom meg a buborékok színét?**
-   - A buborékok színei testreszabhatók a `chart.NSeries[0].Area.ForegroundColor` tulajdonság az Aspose.Cells-en belül.
-4. **Az Aspose.Cells minden platformon támogatott?**
-   - Az Aspose.Cells for .NET támogatja a Windows, Linux és macOS környezeteket, ahol a .NET elérhető.
-5. **Exportálhatok diagramokat más formátumokba?**
-   - Igen, az Aspose.Cells lehetővé teszi diagramok exportálását különféle képformátumokba, például PNG vagy JPEG formátumba a következő használatával: `chart.ToImage()` módszer.
+
+**Mi az a buborékdiagram?**  
+A buborékdiagram három dimenzióban jeleníti meg az adatokat, az X tengelyt használva az egyik változóhoz, az Y tengelyt egy másikhoz, a buborékok méretét pedig egy harmadik dimenzió ábrázolásához.
+
+**Használhatom az Aspose.Cells-t licenc nélkül?**  
+Igen, próbaverzióban használhatod, bizonyos korlátozásokkal. A teljes funkcionalitás eléréséhez érdemes lehet ideiglenes vagy megvásárolni egy licencet.
+
+**Hogyan változtathatom meg a buborékok színét?**  
+A buborékok színei testreszabhatók a `chart.NSeries[0].Area.ForegroundColor` tulajdonság az Aspose.Cells-en belül.
+
+**Az Aspose.Cells minden platformon támogatott?**  
+Az Aspose.Cells for .NET támogatja a Windows, Linux és macOS környezeteket, ahol a .NET elérhető.
+
+**Exportálhatok diagramokat más formátumokba?**  
+Igen, az Aspose.Cells lehetővé teszi diagramok exportálását különféle képformátumokba, például PNG vagy JPEG formátumba a következő használatával: `chart.ToImage()` módszer.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

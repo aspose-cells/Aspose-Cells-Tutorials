@@ -156,20 +156,20 @@ Pronti a portare le vostre competenze in Excel a un livello superiore? Implement
 
 ## Sezione FAQ
 
-1. **Che cosa è una forma collegata in Excel?**
-   - Una forma collegata è un oggetto che si aggiorna dinamicamente in base ai dati provenienti da celle specifiche.
+**Che cosa è una forma collegata in Excel?**  
+Una forma collegata è un oggetto che si aggiorna dinamicamente in base ai dati provenienti da celle specifiche.
 
-2. **Posso usare Aspose.Cells per .NET con qualsiasi versione di Excel?**
-   - Sì, ma per garantire la compatibilità, consulta la documentazione di Aspose.Cells per le versioni supportate.
+**Posso usare Aspose.Cells per .NET con qualsiasi versione di Excel?**  
+Sì, ma per garantire la compatibilità, consulta la documentazione di Aspose.Cells per le versioni supportate.
 
-3. **Come gestisco gli errori durante il caricamento della cartella di lavoro?**
-   - Utilizzare blocchi try-catch per catturare eccezioni ed eseguire il debug dei problemi in modo efficace.
+**Come gestisco gli errori durante il caricamento della cartella di lavoro?**  
+Utilizzare blocchi try-catch per catturare eccezioni ed eseguire il debug dei problemi in modo efficace.
 
-4. **Esiste un modo per aggiornare più forme collegate contemporaneamente?**
-   - Esegui un ciclo su ogni forma e applica gli aggiornamenti secondo necessità utilizzando i metodi API Aspose.Cells.
+**Esiste un modo per aggiornare più forme collegate contemporaneamente?**  
+Esegui un ciclo su ogni forma e applica gli aggiornamenti secondo necessità utilizzando i metodi API Aspose.Cells.
 
-5. **Aspose.Cells può aggiornare i collegamenti nei fogli di calcolo con origini dati esterne?**
-   - Sì, ma assicurati che la fonte dati sia accessibile quando esegui gli aggiornamenti.
+**Aspose.Cells può aggiornare i collegamenti nei fogli di calcolo con origini dati esterne?**  
+Sì, ma assicurati che la fonte dati sia accessibile quando esegui gli aggiornamenti.
 
 ## Risorse
 - [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/net/)

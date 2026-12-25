@@ -146,20 +146,20 @@ Redo att testa Aspose.Cells fulla potential? Börja implementera det idag!
 
 ## FAQ-sektion
 
-1. **Hur får jag en Aspose.Cells-licens?**
-   - Besök [Asposes köpsida](https://purchase.aspose.com/buy) för licensalternativ.
-   
-2. **Kan jag använda Aspose.Cells utan licens?**
-   - Ja, men med begränsningar. Överväg att börja med en gratis provperiod.
+**Hur får jag en Aspose.Cells-licens?**  
+Besök [Asposes köpsida](https://purchase.aspose.com/buy) för licensalternativ.
 
-3. **Vad händer om min renderade PNG är tom?**
-   - Säkerställa `opts.setOutputBlankPageWhenNothingToPrint(true);` är satt till sant i din konfiguration.
+**Kan jag använda Aspose.Cells utan licens?**  
+Ja, men med begränsningar. Överväg att börja med en gratis provperiod.
 
-4. **Hur kan jag felsöka problem med biblioteksversioner?**
-   - Kontrollera att rätt Aspose.Cells-version är angiven i projektets beroendehanterare (Maven/Gradle).
+**Vad händer om min renderade PNG är tom?**  
+Säkerställa `opts.setOutputBlankPageWhenNothingToPrint(true);` är satt till sant i din konfiguration.
 
-5. **Finns det några prestandatips för stora Excel-filer?**
-   - Optimera genom att bearbeta arbetsblad individuellt och hantera minne effektivt.
+**Hur kan jag felsöka problem med biblioteksversioner?**  
+Kontrollera att rätt Aspose.Cells-version är angiven i projektets beroendehanterare (Maven/Gradle).
+
+**Finns det några prestandatips för stora Excel-filer?**  
+Optimera genom att bearbeta arbetsblad individuellt och hantera minne effektivt.
 
 ## Resurser
 

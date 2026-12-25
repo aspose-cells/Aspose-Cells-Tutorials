@@ -114,16 +114,22 @@ Cách tiếp cận này có thể được áp dụng trong nhiều tình huốn
 Bạn đã học thành công cách tận dụng Aspose.Cells cho .NET để chuyển đổi tài liệu Excel thành hình ảnh TIFF với chức năng theo dõi tiến trình. Bằng cách sử dụng lệnh gọi lại, bạn có thể kiểm soát những trang nào được hiển thị và có được thông tin chi tiết về quy trình chuyển đổi theo thời gian thực.
 Sẵn sàng áp dụng các kỹ năng mới của bạn vào thực tế? Hãy thử nghiệm các cấu hình khác nhau và khám phá thêm các chức năng do Aspose.Cells cung cấp. Chúc bạn viết mã vui vẻ!
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Cells for .NET được sử dụng để làm gì?**
-   - Đây là thư viện được thiết kế để tạo, chỉnh sửa và hiển thị các tệp Excel ở nhiều định dạng khác nhau.
-2. **Làm thế nào để xử lý các tài liệu Excel lớn bằng Aspose.Cells?**
-   - Tối ưu hóa việc sử dụng bộ nhớ bằng cách hiển thị các trang một cách có chọn lọc và loại bỏ các đối tượng khi không còn cần thiết.
-3. **Tôi có thể chuyển đổi sang định dạng khác ngoài TIFF không?**
-   - Có, Aspose.Cells hỗ trợ nhiều định dạng hình ảnh bao gồm PNG, JPEG, BMP, v.v.
-4. **Lợi ích của việc sử dụng lệnh gọi lại trong chuyển đổi tài liệu là gì?**
-   - Tính năng gọi lại cung cấp khả năng giám sát và kiểm soát thời gian thực đối với những trang được chuyển đổi, nâng cao hiệu suất và tính linh hoạt.
-5. **Tôi có thể nhận trợ giúp ở đâu nếu gặp sự cố với Aspose.Cells?**
-   - Ghé thăm [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9) để được hỗ trợ hoặc tham khảo ý kiến toàn diện của họ [tài liệu](https://reference.aspose.com/cells/net/).
+
+**Aspose.Cells for .NET được sử dụng để làm gì?**  
+Đây là thư viện được thiết kế để tạo, chỉnh sửa và hiển thị các tệp Excel ở nhiều định dạng khác nhau.
+
+**Làm thế nào để xử lý các tài liệu Excel lớn bằng Aspose.Cells?**  
+Tối ưu hóa việc sử dụng bộ nhớ bằng cách hiển thị các trang một cách có chọn lọc và loại bỏ các đối tượng khi không còn cần thiết.
+
+**Tôi có thể chuyển đổi sang định dạng khác ngoài TIFF không?**  
+Có, Aspose.Cells hỗ trợ nhiều định dạng hình ảnh bao gồm PNG, JPEG, BMP, v.v.
+
+**Lợi ích của việc sử dụng lệnh gọi lại trong chuyển đổi tài liệu là gì?**  
+Tính năng gọi lại cung cấp khả năng giám sát và kiểm soát thời gian thực đối với những trang được chuyển đổi, nâng cao hiệu suất và tính linh hoạt.
+
+**Tôi có thể nhận trợ giúp ở đâu nếu gặp sự cố với Aspose.Cells?**  
+Ghé thăm [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9) để được hỗ trợ hoặc tham khảo ý kiến toàn diện của họ [tài liệu](https://reference.aspose.com/cells/net/).
+
 ## Tài nguyên
 - **Tài liệu**: Khám phá hướng dẫn chi tiết và tài liệu tham khảo API tại [Tài liệu Aspose](https://reference.aspose.com/cells/net/)
 - **Tải về**: Nhận phiên bản mới nhất từ [Phát hành](https://releases.aspose.com/cells/net/)

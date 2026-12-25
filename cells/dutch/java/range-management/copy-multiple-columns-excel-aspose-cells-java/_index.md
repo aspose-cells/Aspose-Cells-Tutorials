@@ -102,16 +102,22 @@ Om optimale prestaties te garanderen bij het gebruik van Aspose.Cells Java:
 Deze handleiding behandelt hoe u meerdere kolommen in een werkblad kunt kopiëren met Aspose.Cells Java, van het instellen van uw omgeving tot het implementeren van de code. Automatiseer repetitieve taken in Excel en stroomlijn uw gegevensbeheerprocessen.
 **Volgende stappen**: Ontdek andere functies van Aspose.Cells voor Java, zoals voorwaardelijke opmaak of het maken van grafieken, om uw Excel-automatiseringsvaardigheden verder te verbeteren.
 ## FAQ-sectie
-1. **Hoe los ik fouten op bij het kopiëren van kolommen?**
-   - Zorg ervoor dat de bron- en bestemmingsindexen correct zijn en binnen de grenzen van de beschikbare gegevens vallen.
-2. **Kan ik kolommen kopiëren tussen verschillende werkbladen met Aspose.Cells?**
-   - Ja, door toegang te krijgen tot een ander werkblad `Cells` verzameling op dezelfde manier als waarop we toegang kregen tot het werkblad "Kolommen".
-3. **Wat moet ik doen als mijn gekopieerde kolommen formules bevatten die moeten worden bijgewerkt?**
-   - Afhankelijke cellen opnieuw berekenen of vernieuwen na het kopiëren met behulp van werkmapmethoden zoals `calculateFormula()`.
-4. **Zit er een limiet aan het aantal kolommen dat ik kan kopiëren?**
-   - Normaal gesproken bestaat er geen vaste limiet, afgezien van geheugenbeperkingen en de kolomlimieten van Excel (bijvoorbeeld 16.384 in moderne versies).
-5. **Hoe integreer ik deze functionaliteit in een bestaande Java-applicatie?**
-   - Importeer Aspose.Cells-klassen, initialiseer een `Workbook` object met uw bestandspad en pas de methoden toe zoals gedemonstreerd.
+
+**Hoe los ik fouten op bij het kopiëren van kolommen?**  
+Zorg ervoor dat de bron- en bestemmingsindexen correct zijn en binnen de grenzen van de beschikbare gegevens vallen.
+
+**Kan ik kolommen kopiëren tussen verschillende werkbladen met Aspose.Cells?**  
+Ja, door toegang te krijgen tot een ander werkblad `Cells` verzameling op dezelfde manier als waarop we toegang kregen tot het werkblad "Kolommen".
+
+**Wat moet ik doen als mijn gekopieerde kolommen formules bevatten die moeten worden bijgewerkt?**  
+Afhankelijke cellen opnieuw berekenen of vernieuwen na het kopiëren met behulp van werkmapmethoden zoals `calculateFormula()`.
+
+**Zit er een limiet aan het aantal kolommen dat ik kan kopiëren?**  
+Normaal gesproken bestaat er geen vaste limiet, afgezien van geheugenbeperkingen en de kolomlimieten van Excel (bijvoorbeeld 16.384 in moderne versies).
+
+**Hoe integreer ik deze functionaliteit in een bestaande Java-applicatie?**  
+Importeer Aspose.Cells-klassen, initialiseer een `Workbook` object met uw bestandspad en pas de methoden toe zoals gedemonstreerd.
+
 ## Bronnen
 - [Aspose.Cells voor Java-documentatie](https://reference.aspose.com/cells/java/)
 - [Download nieuwste release](https://releases.aspose.com/cells/java/)

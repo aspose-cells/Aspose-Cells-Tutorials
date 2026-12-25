@@ -181,20 +181,20 @@ Les prochaines étapes incluent l’expérimentation de différents ensembles de
 
 ## Section FAQ
 
-1. **Puis-je utiliser Aspose.Cells pour Java sans licence ?**
-   - Oui, mais avec certaines limitations telles que les filigranes d'évaluation sur les documents générés.
+**Puis-je utiliser Aspose.Cells pour Java sans licence ?**  
+Oui, mais avec certaines limitations telles que les filigranes d'évaluation sur les documents générés.
 
-2. **Comment gérer de grands ensembles de données dans Excel à l’aide d’Aspose.Cells ?**
-   - Utilisez des techniques de chargement de données efficaces et optimisez la gestion de la mémoire de votre application Java.
+**Comment gérer de grands ensembles de données dans Excel à l’aide d’Aspose.Cells ?**  
+Utilisez des techniques de chargement de données efficaces et optimisez la gestion de la mémoire de votre application Java.
 
-3. **Est-il possible de créer plusieurs tableaux croisés dynamiques dans un même classeur ?**
-   - Absolument, vous pouvez ajouter plusieurs tableaux croisés dynamiques sur différentes feuilles de calcul au sein d’un même classeur.
+**Est-il possible de créer plusieurs tableaux croisés dynamiques dans un même classeur ?**  
+Absolument, vous pouvez ajouter plusieurs tableaux croisés dynamiques sur différentes feuilles de calcul au sein d’un même classeur.
 
-4. **Quelles sont les meilleures pratiques pour formater les champs du tableau croisé dynamique ?**
-   - Utilisez les styles et formats intégrés d'Aspose.Cells pour maintenir la cohérence et la lisibilité.
+**Quelles sont les meilleures pratiques pour formater les champs du tableau croisé dynamique ?**  
+Utilisez les styles et formats intégrés d'Aspose.Cells pour maintenir la cohérence et la lisibilité.
 
-5. **Comment mettre à jour un tableau croisé dynamique existant dans Excel à l'aide d'Aspose.Cells ?**
-   - Accédez à l’objet du tableau croisé dynamique, modifiez ses propriétés ou ses sources de données et enregistrez à nouveau le classeur.
+**Comment mettre à jour un tableau croisé dynamique existant dans Excel à l'aide d'Aspose.Cells ?**  
+Accédez à l’objet du tableau croisé dynamique, modifiez ses propriétés ou ses sources de données et enregistrez à nouveau le classeur.
 
 ## Ressources
 

@@ -163,20 +163,21 @@ In dieser Anleitung haben Sie gelernt, wie Sie Verzeichnisse für die Dateiverwa
 Versuchen Sie, diese Lösungen in Ihrem nächsten Projekt zu implementieren und sehen Sie, welchen Unterschied sie machen!
 
 ## FAQ-Bereich
-1. **Was ist Aspose.Cells für .NET?**
-   - Eine Bibliothek, die Ihnen die programmgesteuerte Arbeit mit Excel-Dateien ermöglicht und Funktionen wie das Erstellen, Bearbeiten und Gestalten von Arbeitsmappen bietet.
 
-2. **Wie installiere ich Aspose.Cells in meinem Projekt?**
-   - Verwenden Sie die .NET CLI oder den Paketmanager mit `dotnet add package Aspose.Cells` oder `PM> NuGet\Install-Package Aspose.Cells`.
+**Was ist Aspose.Cells für .NET?**  
+Eine Bibliothek, die Ihnen die programmgesteuerte Arbeit mit Excel-Dateien ermöglicht und Funktionen wie das Erstellen, Bearbeiten und Gestalten von Arbeitsmappen bietet.
 
-3. **Kann ich ganze Zeilen oder Spalten formatieren?**
-   - Ja, Sie können mit den von Aspose.Cells bereitgestellten Methoden Stile auf ganze Zeilen und Spalten anwenden.
+**Wie installiere ich Aspose.Cells in meinem Projekt?**  
+Verwenden Sie die .NET CLI oder den Paketmanager mit `dotnet add package Aspose.Cells` oder `PM> NuGet\Install-Package Aspose.Cells`.
 
-4. **Welche Probleme treten häufig beim Speichern von Arbeitsmappen auf?**
-   - Stellen Sie sicher, dass Verzeichnisse vorhanden sind, bevor Sie versuchen, Dateien zu speichern, und behandeln Sie Ausnahmen im Zusammenhang mit Dateiberechtigungen.
+**Kann ich ganze Zeilen oder Spalten formatieren?**  
+Ja, Sie können mit den von Aspose.Cells bereitgestellten Methoden Stile auf ganze Zeilen und Spalten anwenden.
 
-5. **Wie optimiere ich die Leistung bei großen Excel-Dateien?**
-   - Verwenden Sie speichereffiziente Verfahren wie das Streamen von Daten, anstatt ganze Dateien in den Speicher zu laden.
+**Welche Probleme treten häufig beim Speichern von Arbeitsmappen auf?**  
+Stellen Sie sicher, dass Verzeichnisse vorhanden sind, bevor Sie versuchen, Dateien zu speichern, und behandeln Sie Ausnahmen im Zusammenhang mit Dateiberechtigungen.
+
+**Wie optimiere ich die Leistung bei großen Excel-Dateien?**  
+Verwenden Sie speichereffiziente Verfahren wie das Streamen von Daten, anstatt ganze Dateien in den Speicher zu laden.
 
 ## Ressourcen
 - [Aspose.Cells .NET-Dokumentation](https://reference.aspose.com/cells/net/)

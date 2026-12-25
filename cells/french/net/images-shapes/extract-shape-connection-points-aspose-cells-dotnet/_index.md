@@ -94,16 +94,22 @@ Vous avez appris à extraire des points de connexion de formes avec Aspose.Cells
 - Expérimentez avec d’autres objets de dessin et leurs propriétés.
 - Explorez l’intégration avec les systèmes de bases de données pour automatiser les flux de travail basés sur les données.
 ## Section FAQ
-1. **Que sont les points de connexion ?**
-   Les points de connexion sont des emplacements spécifiques sur une forme utilisés pour connecter des lignes ou des flèches, essentiels dans les organigrammes et les diagrammes.
-2. **Comment puis-je gérer plusieurs formes à la fois ?**
-   Itérer sur le `Shapes` collection de votre feuille de travail pour traiter chaque forme individuellement.
-3. **Aspose.Cells est-il gratuit à utiliser ?**
-   Vous pouvez commencer avec un essai gratuit, mais pour une utilisation prolongée, vous devrez obtenir une licence.
-4. **Puis-je manipuler d’autres éléments Excel à l’aide d’Aspose.Cells ?**
-   Oui, Aspose.Cells offre des fonctionnalités étendues au-delà des formes, notamment des cellules, des feuilles de calcul et la manipulation de données.
-5. **Que dois-je faire si je rencontre une erreur ?**
-   Vérifiez la syntaxe et assurez-vous que la version de votre bibliothèque est à jour. Consultez la documentation ou les forums d'Aspose pour des problèmes spécifiques.
+
+**Que sont les points de connexion ?**  
+Les points de connexion sont des emplacements spécifiques sur une forme utilisés pour connecter des lignes ou des flèches, essentiels dans les organigrammes et les diagrammes.
+
+**Comment puis-je gérer plusieurs formes à la fois ?**  
+Itérer sur le `Shapes` collection de votre feuille de travail pour traiter chaque forme individuellement.
+
+**Aspose.Cells est-il gratuit à utiliser ?**  
+Vous pouvez commencer avec un essai gratuit, mais pour une utilisation prolongée, vous devrez obtenir une licence.
+
+**Puis-je manipuler d’autres éléments Excel à l’aide d’Aspose.Cells ?**  
+Oui, Aspose.Cells offre des fonctionnalités étendues au-delà des formes, notamment des cellules, des feuilles de calcul et la manipulation de données.
+
+**Que dois-je faire si je rencontre une erreur ?**  
+Vérifiez la syntaxe et assurez-vous que la version de votre bibliothèque est à jour. Consultez la documentation ou les forums d'Aspose pour des problèmes spécifiques.
+
 ## Ressources
 - [Documentation Aspose.Cells .NET](https://reference.aspose.com/cells/net/)
 - [Télécharger Aspose.Cells .NET](https://releases.aspose.com/cells/net/)

@@ -106,16 +106,22 @@ Następne kroki:
 - Eksperymentuj z innymi opcjami stylizacji, takimi jak kolor, pogrubienie lub kursywa
 Gotowy na głębsze zanurzenie? Spróbuj wdrożyć te rozwiązania w swoich projektach już dziś!
 ## Sekcja FAQ (H2)
-1. **Jak mogę zmienić styl czcionki, oprócz jej rozmiaru?**
-   - Używać `style.Font.Bold`, `style.Font.Italic` dla stylów pogrubionych i kursywnych.
-2. **Co się stanie, jeśli utworzenie katalogu się nie powiedzie?**
-   - Sprawdź uprawnienia plików i ilość miejsca na dysku.
-3. **Czy Aspose.Cells może wydajnie obsługiwać duże pliki Excela?**
-   - Tak, jest zoptymalizowany pod kątem obsługi złożonych arkuszy kalkulacyjnych z wysoką wydajnością.
-4. **Czy istnieje wsparcie dla innych języków programowania poza C#?**
-   - Aspose.Cells obsługuje różne języki zgodne ze standardem .NET i posiada biblioteki dla języków Java, Python itp.
-5. **Jak zastosować style do wielu komórek jednocześnie?**
-   - Użyj pętli lub zakresu wyboru, aby zastosować style do kilku komórek jednocześnie.
+
+**Jak mogę zmienić styl czcionki, oprócz jej rozmiaru?**  
+Używać `style.Font.Bold`, `style.Font.Italic` dla stylów pogrubionych i kursywnych.
+
+**Co się stanie, jeśli utworzenie katalogu się nie powiedzie?**  
+Sprawdź uprawnienia plików i ilość miejsca na dysku.
+
+**Czy Aspose.Cells może wydajnie obsługiwać duże pliki Excela?**  
+Tak, jest zoptymalizowany pod kątem obsługi złożonych arkuszy kalkulacyjnych z wysoką wydajnością.
+
+**Czy istnieje wsparcie dla innych języków programowania poza C#?**  
+Aspose.Cells obsługuje różne języki zgodne ze standardem .NET i posiada biblioteki dla języków Java, Python itp.
+
+**Jak zastosować style do wielu komórek jednocześnie?**  
+Użyj pętli lub zakresu wyboru, aby zastosować style do kilku komórek jednocześnie.
+
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/)
 - [Pobierz Aspose.Cells](https://releases.aspose.com/cells/net/)

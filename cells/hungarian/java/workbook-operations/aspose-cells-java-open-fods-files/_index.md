@@ -142,16 +142,21 @@ Megtanultad, hogyan állítsd be és használd az Aspose.Cells for Java programo
 Készen állsz az indulásra? Alkalmazd ezeket a lépéseket a projektedben, és nézd meg, hogyan javítja az Aspose.Cells az adatfeldolgozási képességeidet!
 
 ## GYIK szekció
-1. **Mi az a FODS fájl, és miért érdemes az Aspose.Cells for Java programot használni a megnyitásához?**
-   - A FODS fájl egy strukturált adatok tárolására használt formátum. Az Aspose.Cells robusztus támogatást nyújt ezeknek a fájloknak a Java nyelven történő megnyitásához.
-2. **Hatékonyan feldolgozhatok nagy FODS fájlokat az Aspose.Cells segítségével?**
-   - Igen, a memóriakezelés és a hatékony betöltési lehetőségek legjobb gyakorlatainak követésével.
-3. **Meg kell vásárolnom az Aspose.Cells-t ahhoz, hogy próbaidőszakban használhassam?**
-   - Nem, letölthet egy ingyenes próbaverziót az Aspose weboldaláról.
-4. **Hogyan kezeljem a hibákat FODS fájlok megnyitásakor?**
-   - Ellenőrizd a fájlelérési utakat, és győződj meg arról, hogy kompatibilis könyvtárverziókat használsz.
-5. **Milyen egyéb funkciókat kínál az Aspose.Cells a Java fejlesztők számára?**
-   - A fájlok megnyitásán túl támogatja az adatkezelést, a különféle formátumokba konvertálást és még sok minden mást.
+
+**Mi az a FODS fájl, és miért érdemes az Aspose.Cells for Java programot használni a megnyitásához?**  
+A FODS fájl egy strukturált adatok tárolására használt formátum. Az Aspose.Cells robusztus támogatást nyújt ezeknek a fájloknak a Java nyelven történő megnyitásához.
+
+**Hatékonyan feldolgozhatok nagy FODS fájlokat az Aspose.Cells segítségével?**  
+Igen, a memóriakezelés és a hatékony betöltési lehetőségek legjobb gyakorlatainak követésével.
+
+**Meg kell vásárolnom az Aspose.Cells-t ahhoz, hogy próbaidőszakban használhassam?**  
+Nem, letölthet egy ingyenes próbaverziót az Aspose weboldaláról.
+
+**Hogyan kezeljem a hibákat FODS fájlok megnyitásakor?**  
+Ellenőrizd a fájlelérési utakat, és győződj meg arról, hogy kompatibilis könyvtárverziókat használsz.
+
+**Milyen egyéb funkciókat kínál az Aspose.Cells a Java fejlesztők számára?**  
+A fájlok megnyitásán túl támogatja az adatkezelést, a különféle formátumokba konvertálást és még sok minden mást.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/java/)

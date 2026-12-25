@@ -127,20 +127,20 @@ I den här guiden har du lärt dig hur du använder Aspose.Cells för .NET för 
 
 ## FAQ-sektion
 
-1. **Vilka versioner av .NET stöder Aspose.Cells?**
-   - Aspose.Cells stöder olika versioner av .NET Framework och .NET Core. Kontrollera [dokumentation](https://reference.aspose.com/cells/net/) för detaljer.
+**Vilka versioner av .NET stöder Aspose.Cells?**  
+Aspose.Cells stöder olika versioner av .NET Framework och .NET Core. Kontrollera [dokumentation](https://reference.aspose.com/cells/net/) för detaljer.
 
-2. **Hur kan jag få en tillfällig licens för Aspose.Cells?**
-   - Ansök om tillfällig licens via [köpsida](https://purchase.aspose.com/temporary-license/).
+**Hur kan jag få en tillfällig licens för Aspose.Cells?**  
+Ansök om tillfällig licens via [köpsida](https://purchase.aspose.com/temporary-license/).
 
-3. **Kan jag separera celler i stora Excel-filer utan prestandaproblem?**
-   - Ja, genom att optimera minnesanvändningen och endast bearbeta nödvändiga delar av arbetsboken.
+**Kan jag separera celler i stora Excel-filer utan prestandaproblem?**  
+Ja, genom att optimera minnesanvändningen och endast bearbeta nödvändiga delar av arbetsboken.
 
-4. **Är Aspose.Cells kompatibelt med molnbaserade applikationer?**
-   - Absolut, det kan integreras i olika miljöer, inklusive molntjänster.
+**Är Aspose.Cells kompatibelt med molnbaserade applikationer?**  
+Absolut, det kan integreras i olika miljöer, inklusive molntjänster.
 
-5. **Var kan jag hitta mer avancerade funktioner i Aspose.Cells?**
-   - Dyk djupare in i [Asposes dokumentation](https://reference.aspose.com/cells/net/) för en heltäckande förståelse av dess kapacitet.
+**Var kan jag hitta mer avancerade funktioner i Aspose.Cells?**  
+Dyk djupare in i [Asposes dokumentation](https://reference.aspose.com/cells/net/) för en heltäckande förståelse av dess kapacitet.
 
 ## Resurser
 - **Dokumentation**: [Aspose.Cells .NET-referens](https://reference.aspose.com/cells/net/)

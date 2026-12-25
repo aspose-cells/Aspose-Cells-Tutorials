@@ -156,16 +156,21 @@ L'optimisation des performances lorsque vous travaillez avec des fichiers Excel 
 En maîtrisant Aspose.Cells pour Java, vous disposez d'un puissant ensemble d'outils pour la manipulation de fichiers Excel. Qu'il s'agisse d'automatiser des rapports ou de consolider des données, ces compétences peuvent considérablement optimiser votre flux de travail. Pour explorer davantage les fonctionnalités d'Aspose.Cells, n'hésitez pas à explorer les [documentation officielle](https://reference.aspose.com/cells/java/).
 
 ## Section FAQ
-1. **Comment gérer les erreurs lors du chargement des fichiers ?**
-   - Utilisez des blocs try-catch pour gérer les exceptions telles que `FileNotFoundException`.
-2. **Puis-je convertir des fichiers Excel vers d’autres formats à l’aide d’Aspose.Cells ?**
-   - Oui, Aspose.Cells prend en charge l'exportation de classeurs vers différents formats tels que PDF et CSV.
-3. **Que dois-je faire si les noms de mes feuilles de calcul contiennent des espaces ?**
-   - Utilisez des guillemets autour du nom de la feuille lorsque vous appelez des méthodes telles que `addCopy`.
-4. **Est-il possible de manipuler des fichiers Excel sans les enregistrer au préalable sur le disque ?**
-   - Oui, vous pouvez travailler directement avec des flux en utilisant la prise en charge d'Aspose.Cells pour la gestion des fichiers en mémoire.
-5. **Comment puis-je garantir que mon application évolue efficacement avec des fichiers Excel volumineux ?**
-   - Optimisez en réduisant les opérations inutiles et en tirant parti des techniques de traitement par lots.
+
+**Comment gérer les erreurs lors du chargement des fichiers ?**  
+Utilisez des blocs try-catch pour gérer les exceptions telles que `FileNotFoundException`.
+
+**Puis-je convertir des fichiers Excel vers d’autres formats à l’aide d’Aspose.Cells ?**  
+Oui, Aspose.Cells prend en charge l'exportation de classeurs vers différents formats tels que PDF et CSV.
+
+**Que dois-je faire si les noms de mes feuilles de calcul contiennent des espaces ?**  
+Utilisez des guillemets autour du nom de la feuille lorsque vous appelez des méthodes telles que `addCopy`.
+
+**Est-il possible de manipuler des fichiers Excel sans les enregistrer au préalable sur le disque ?**  
+Oui, vous pouvez travailler directement avec des flux en utilisant la prise en charge d'Aspose.Cells pour la gestion des fichiers en mémoire.
+
+**Comment puis-je garantir que mon application évolue efficacement avec des fichiers Excel volumineux ?**  
+Optimisez en réduisant les opérations inutiles et en tirant parti des techniques de traitement par lots.
 
 ## Ressources
 Pour une exploration plus approfondie :

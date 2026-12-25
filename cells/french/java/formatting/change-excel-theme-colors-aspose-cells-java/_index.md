@@ -170,16 +170,21 @@ Dans ce tutoriel, nous avons découvert comment modifier les couleurs des thème
 Les prochaines étapes incluent l'expérimentation d'autres fonctionnalités d'Aspose.Cells ou l'intégration de ces modifications à vos projets existants. Envisagez d'explorer des fonctionnalités supplémentaires comme la manipulation de graphiques ou le calcul de formules.
 
 ## Section FAQ
-1. **Quelles versions de Java sont compatibles avec Aspose.Cells ?**
-   - Aspose.Cells pour Java est compatible avec JDK 8 et supérieur.
-2. **Comment obtenir une licence temporaire pour Aspose.Cells ?**
-   - Demander un permis temporaire [ici](https://purchase.aspose.com/temporary-license/).
-3. **Les couleurs du thème peuvent-elles être modifiées dans plusieurs feuilles à la fois ?**
-   - Oui, en parcourant chaque feuille de calcul et en appliquant les modifications.
-4. **Quels sont les problèmes courants lors de la modification de fichiers Excel par programmation ?**
-   - Les problèmes courants incluent la corruption de fichiers si le classeur n'est pas enregistré correctement ou des erreurs de mémoire avec des fichiers volumineux.
-5. **Existe-t-il un moyen de prévisualiser les modifications de thème avant d’enregistrer le document ?**
-   - Bien qu'Aspose.Cells ne fournisse pas de fonction d'aperçu direct, vous pouvez enregistrer des versions temporaires de votre fichier Excel à des fins de test.
+
+**Quelles versions de Java sont compatibles avec Aspose.Cells ?**  
+Aspose.Cells pour Java est compatible avec JDK 8 et supérieur.
+
+**Comment obtenir une licence temporaire pour Aspose.Cells ?**  
+Demander un permis temporaire [ici](https://purchase.aspose.com/temporary-license/).
+
+**Les couleurs du thème peuvent-elles être modifiées dans plusieurs feuilles à la fois ?**  
+Oui, en parcourant chaque feuille de calcul et en appliquant les modifications.
+
+**Quels sont les problèmes courants lors de la modification de fichiers Excel par programmation ?**  
+Les problèmes courants incluent la corruption de fichiers si le classeur n'est pas enregistré correctement ou des erreurs de mémoire avec des fichiers volumineux.
+
+**Existe-t-il un moyen de prévisualiser les modifications de thème avant d’enregistrer le document ?**  
+Bien qu'Aspose.Cells ne fournisse pas de fonction d'aperçu direct, vous pouvez enregistrer des versions temporaires de votre fichier Excel à des fins de test.
 
 ## Ressources
 - [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/java/)

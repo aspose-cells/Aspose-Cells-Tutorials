@@ -137,20 +137,20 @@ Probeer deze oplossing eens uit in uw volgende project en ervaar het gemak en de
 
 ## FAQ-sectie
 
-1. **Kan ik Aspose.Cells gratis gebruiken?**
-   - Ja, er is een gratis proefversie beschikbaar [hier](https://releases.aspose.com/cells/net/).
+**Kan ik Aspose.Cells gratis gebruiken?**  
+Ja, er is een gratis proefversie beschikbaar [hier](https://releases.aspose.com/cells/net/).
 
-2. **Welke formaten kan Aspose.Cells naast XLSX verwerken?**
-   - Het ondersteunt verschillende formaten, waaronder CSV, PDF en meer.
+**Welke formaten kan Aspose.Cells naast XLSX verwerken?**  
+Het ondersteunt verschillende formaten, waaronder CSV, PDF en meer.
 
-3. **Is Aspose.Cells compatibel met alle .NET-versies?**
-   - Ja, het is compatibel met zowel .NET Framework als .NET Core.
+**Is Aspose.Cells compatibel met alle .NET-versies?**  
+Ja, het is compatibel met zowel .NET Framework als .NET Core.
 
-4. **Hoe los ik problemen op met het laden van bestanden in Aspose.Cells?**
-   - Controleer of het bestandspad correct is, controleer of er geen niet-ondersteunde functies in uw Excel-bestanden aanwezig zijn en controleer of u de juiste machtigingen hebt om het bestand te openen.
+**Hoe los ik problemen op met het laden van bestanden in Aspose.Cells?**  
+Controleer of het bestandspad correct is, controleer of er geen niet-ondersteunde functies in uw Excel-bestanden aanwezig zijn en controleer of u de juiste machtigingen hebt om het bestand te openen.
 
-5. **Wat zijn enkele geavanceerde functies van Aspose.Cells?**
-   - Het bevat functionaliteiten zoals het maken van grafieken, formuleberekeningen en gegevensvalidatie.
+**Wat zijn enkele geavanceerde functies van Aspose.Cells?**  
+Het bevat functionaliteiten zoals het maken van grafieken, formuleberekeningen en gegevensvalidatie.
 
 ## Bronnen
 

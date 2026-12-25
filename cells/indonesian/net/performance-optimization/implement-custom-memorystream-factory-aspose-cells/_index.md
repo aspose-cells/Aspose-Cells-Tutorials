@@ -167,20 +167,20 @@ Kami menganjurkan Anda untuk mencoba menerapkan solusi ini dalam proyek Anda. Se
 
 ## GYIK szekció
 
-1. **Apa tujuan dari kebiasaan? `MemoryStream` pabrik?**
-   - Menyediakan kemampuan manajemen memori yang disesuaikan, memungkinkan pemanfaatan sumber daya yang lebih efisien dalam aplikasi .NET.
+**Apa tujuan dari kebiasaan? `MemoryStream` pabrik?**  
+Menyediakan kemampuan manajemen memori yang disesuaikan, memungkinkan pemanfaatan sumber daya yang lebih efisien dalam aplikasi .NET.
 
-2. **Bagaimana cara mengintegrasikan Aspose.Cells dengan proyek .NET saya yang ada?**
-   - Gunakan NuGet untuk menginstal Aspose.Cells dan atur lisensi Anda seperti yang dijelaskan sebelumnya.
+**Bagaimana cara mengintegrasikan Aspose.Cells dengan proyek .NET saya yang ada?**  
+Gunakan NuGet untuk menginstal Aspose.Cells dan atur lisensi Anda seperti yang dijelaskan sebelumnya.
 
-3. **Bisakah pabrik kustom digunakan dengan pustaka lain selain Aspose.Cells?**
-   - Ya, tetapi pastikan kompatibilitas dan sesuaikan implementasi sesuai kebutuhan untuk kasus penggunaan yang berbeda.
+**Bisakah pabrik kustom digunakan dengan pustaka lain selain Aspose.Cells?**  
+Ya, tetapi pastikan kompatibilitas dan sesuaikan implementasi sesuai kebutuhan untuk kasus penggunaan yang berbeda.
 
-4. **Apa saja masalah umum saat menerapkan `MemoryStream` pabrik?**
-   - Tantangan yang umum meliputi pembuangan yang tidak tepat yang menyebabkan kebocoran memori atau kapasitas aliran yang tidak sesuai sehingga menyebabkan inefisiensi.
+**Apa saja masalah umum saat menerapkan `MemoryStream` pabrik?**  
+Tantangan yang umum meliputi pembuangan yang tidak tepat yang menyebabkan kebocoran memori atau kapasitas aliran yang tidak sesuai sehingga menyebabkan inefisiensi.
 
-5. **Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.Cells dan pengembangan .NET?**
-   - Látogatás [Az Aspose hivatalos dokumentációja](https://reference.aspose.com/cells/net/) untuk panduan lengkap dan forum dukungan.
+**Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.Cells dan pengembangan .NET?**  
+Látogatás [Az Aspose hivatalos dokumentációja](https://reference.aspose.com/cells/net/) untuk panduan lengkap dan forum dukungan.
 
 ## Erőforrás
 

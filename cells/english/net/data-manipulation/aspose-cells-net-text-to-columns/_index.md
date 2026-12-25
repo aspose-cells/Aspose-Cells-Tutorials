@@ -139,16 +139,21 @@ By now, you should have a good grasp of how to split text columns using Aspose.C
 Give it a try and see how this functionality can streamline your data processing tasks!
 
 ## FAQ Section
-1. **Can I use a comma as a separator?**
-   - Yes, simply set `opts.Separator = ',';` to split by commas.
-2. **What happens if my text doesn't have the separator?**
-   - The method won't create additional columns for rows missing the separator.
-3. **Is it possible to save in formats other than XLSX?**
-   - Yes, Aspose.Cells supports multiple file formats; adjust the `Save` method accordingly.
-4. **How do I handle errors during conversion?**
-   - Implement try-catch blocks around your code to manage exceptions gracefully.
-5. **Can this feature be used for real-time data processing?**
-   - While it’s possible, performance considerations must be taken into account for large volumes of data.
+
+**Can I use a comma as a separator?**  
+Yes, simply set `opts.Separator = ',';` to split by commas.
+
+**What happens if my text doesn't have the separator?**  
+The method won't create additional columns for rows missing the separator.
+
+**Is it possible to save in formats other than XLSX?**  
+Yes, Aspose.Cells supports multiple file formats; adjust the `Save` method accordingly.
+
+**How do I handle errors during conversion?**  
+Implement try-catch blocks around your code to manage exceptions gracefully.
+
+**Can this feature be used for real-time data processing?**  
+While it’s possible, performance considerations must be taken into account for large volumes of data.
 
 ## Resources
 - [Aspose.Cells Documentation](https://reference.aspose.com/cells/net/)

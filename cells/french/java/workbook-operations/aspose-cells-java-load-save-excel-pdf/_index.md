@@ -126,16 +126,21 @@ Dans ce tutoriel, vous avez appris à charger efficacement des classeurs Excel e
 Les prochaines étapes incluent l’exploration de fonctionnalités plus avancées d’Aspose.Cells ou l’intégration de cette solution dans des applications plus volumineuses.
 
 ## Section FAQ
-1. **Que faire si je rencontre une erreur « fichier non trouvé » ?**
-   - Assurez-vous que les chemins d'accès aux fichiers dans `dataDir` et `outDir` sont correctement réglés.
-2. **Comment puis-je enregistrer des feuilles spécifiques au format PDF ?**
-   - Utiliser `Workbook.save(String fileName, int[] sheetIndexes, PdfSaveOptions opts)` pour spécifier les index des feuilles.
-3. **Existe-t-il un moyen d’appliquer des filtres autres que l’exclusion des graphiques ?**
-   - Oui, modifiez le `LoadFilter` options pour exclure ou inclure différents composants du classeur.
-4. **Puis-je utiliser Aspose.Cells pour Java dans des projets commerciaux ?**
-   - Absolument ! Vous pouvez acheter une licence adaptée aux besoins de votre projet auprès d'Aspose.
-5. **Comment gérer efficacement les gros classeurs ?**
-   - Envisagez d’utiliser des API de streaming et de définir des options de chargement appropriées pour gérer efficacement l’utilisation de la mémoire.
+
+**Que faire si je rencontre une erreur « fichier non trouvé » ?**  
+Assurez-vous que les chemins d'accès aux fichiers dans `dataDir` et `outDir` sont correctement réglés.
+
+**Comment puis-je enregistrer des feuilles spécifiques au format PDF ?**  
+Utiliser `Workbook.save(String fileName, int[] sheetIndexes, PdfSaveOptions opts)` pour spécifier les index des feuilles.
+
+**Existe-t-il un moyen d’appliquer des filtres autres que l’exclusion des graphiques ?**  
+Oui, modifiez le `LoadFilter` options pour exclure ou inclure différents composants du classeur.
+
+**Puis-je utiliser Aspose.Cells pour Java dans des projets commerciaux ?**  
+Absolument ! Vous pouvez acheter une licence adaptée aux besoins de votre projet auprès d'Aspose.
+
+**Comment gérer efficacement les gros classeurs ?**  
+Envisagez d’utiliser des API de streaming et de définir des options de chargement appropriées pour gérer efficacement l’utilisation de la mémoire.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/cells/java/)

@@ -152,20 +152,20 @@ Pronto para levar suas habilidades de integração com o Excel para o próximo n
 
 ## Seção de perguntas frequentes
 
-1. **Posso aplicar vários mecanismos de cálculo personalizados ao mesmo tempo?**
-   - Não, uma pasta de trabalho só pode utilizar um mecanismo personalizado por sessão de cálculo. No entanto, você pode alternar entre diferentes mecanismos conforme necessário.
+**Posso aplicar vários mecanismos de cálculo personalizados ao mesmo tempo?**  
+Não, uma pasta de trabalho só pode utilizar um mecanismo personalizado por sessão de cálculo. No entanto, você pode alternar entre diferentes mecanismos conforme necessário.
 
-2. **Quais são os impactos no desempenho do uso de um mecanismo de cálculo personalizado?**
-   - A lógica personalizada pode afetar o desempenho se não for otimizada corretamente. Garanta a eficiência dos cálculos e teste com grandes conjuntos de dados para identificar possíveis gargalos.
+**Quais são os impactos no desempenho do uso de um mecanismo de cálculo personalizado?**  
+A lógica personalizada pode afetar o desempenho se não for otimizada corretamente. Garanta a eficiência dos cálculos e teste com grandes conjuntos de dados para identificar possíveis gargalos.
 
-3. **Como depuro problemas no meu mecanismo de cálculo personalizado?**
-   - Use o registro em seu `Calculate` método para rastrear valores de dados e fluxo lógico, ajudando você a identificar onde ocorrem erros.
+**Como depuro problemas no meu mecanismo de cálculo personalizado?**  
+Use o registro em seu `Calculate` método para rastrear valores de dados e fluxo lógico, ajudando você a identificar onde ocorrem erros.
 
-4. **É possível estender outras funções do Excel além de SOMA?**
-   - Sim, você pode substituir o `Calculate` método para qualquer nome de função verificando `data.FunctionName` contra a fórmula desejada.
+**É possível estender outras funções do Excel além de SOMA?**  
+Sim, você pode substituir o `Calculate` método para qualquer nome de função verificando `data.FunctionName` contra a fórmula desejada.
 
-5. **Onde posso encontrar mais exemplos de motores personalizados?**
-   - A documentação e os fóruns do Aspose.Cells são ótimos recursos para explorar casos de uso adicionais e soluções da comunidade.
+**Onde posso encontrar mais exemplos de motores personalizados?**  
+A documentação e os fóruns do Aspose.Cells são ótimos recursos para explorar casos de uso adicionais e soluções da comunidade.
 
 ## Recursos
 - [Documentação do Aspose.Cells](https://reference.aspose.com/cells/net/)

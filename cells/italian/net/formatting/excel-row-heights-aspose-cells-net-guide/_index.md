@@ -146,16 +146,20 @@ Ora hai visto come utilizzare Aspose.Cells .NET per impostare l'altezza delle ri
 
 ## Sezione FAQ
 
-1. **Posso impostare altezze diverse per righe specifiche utilizzando Aspose.Cells?**
-   - Sì, usa il `SetRowHeight()` metodo per la regolazione delle singole righe.
-2. **Ci sono costi associati all'utilizzo di Aspose.Cells per .NET in un'applicazione commerciale?**
-   - Per l'uso commerciale oltre il periodo di prova è necessaria una licenza.
-3. **Quali formati di file supporta Aspose.Cells?**
-   - Supporta vari formati Excel, tra cui XLS e XLSX.
-4. **Come posso risolvere gli errori con Aspose.Cells?**
-   - Per problemi comuni e relative soluzioni, consultare la documentazione ufficiale e i forum.
-5. **Aspose.Cells può funzionare offline?**
-   - Sì, una volta installato, non è necessaria una connessione Internet per utilizzare le sue funzionalità.
+**Posso impostare altezze diverse per righe specifiche utilizzando Aspose.Cells?**  
+Sì, usa il `SetRowHeight()` metodo per la regolazione delle singole righe.
+
+**Ci sono costi associati all'utilizzo di Aspose.Cells per .NET in un'applicazione commerciale?**  
+Per l'uso commerciale oltre il periodo di prova è necessaria una licenza.
+
+**Quali formati di file supporta Aspose.Cells?**  
+Supporta vari formati Excel, tra cui XLS e XLSX.
+
+**Come posso risolvere gli errori con Aspose.Cells?**  
+Per problemi comuni e relative soluzioni, consultare la documentazione ufficiale e i forum.
+
+**Aspose.Cells può funzionare offline?**  
+Sì, una volta installato, non è necessaria una connessione Internet per utilizzare le sue funzionalità.
 
 ## Risorse
 - [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/net/)

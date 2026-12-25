@@ -139,20 +139,20 @@ Khám phá thêm các tính năng do Aspose.Cells cung cấp như thao tác dữ
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để đảm bảo tệp PDF của tôi đáp ứng các tiêu chuẩn tuân thủ cụ thể?**
-   - Sử dụng `PdfSaveOptions` để thiết lập mức độ tuân thủ mong muốn, chẳng hạn như `PdfA1b`.
+**Làm thế nào để đảm bảo tệp PDF của tôi đáp ứng các tiêu chuẩn tuân thủ cụ thể?**  
+Sử dụng `PdfSaveOptions` để thiết lập mức độ tuân thủ mong muốn, chẳng hạn như `PdfA1b`.
 
-2. **Aspose.Cells có thể xử lý các tệp Excel lớn một cách hiệu quả không?**
-   - Có, Aspose.Cells được tối ưu hóa về hiệu suất và có thể quản lý các tệp lớn một cách hiệu quả.
+**Aspose.Cells có thể xử lý các tệp Excel lớn một cách hiệu quả không?**  
+Có, Aspose.Cells được tối ưu hóa về hiệu suất và có thể quản lý các tệp lớn một cách hiệu quả.
 
-3. **Tôi có cần giấy phép để sử dụng Aspose.Cells không?**
-   - Mặc dù bạn có thể bắt đầu bằng bản dùng thử miễn phí, nhưng cần phải có giấy phép để sử dụng đầy đủ chức năng mà không có giới hạn.
+**Tôi có cần giấy phép để sử dụng Aspose.Cells không?**  
+Mặc dù bạn có thể bắt đầu bằng bản dùng thử miễn phí, nhưng cần phải có giấy phép để sử dụng đầy đủ chức năng mà không có giới hạn.
 
-4. **Lợi ích của việc sử dụng chuẩn PDF/A là gì?**
-   - Đảm bảo khả năng tiếp cận và bảo quản lâu dài bằng cách tuân thủ các tiêu chuẩn lưu trữ.
+**Lợi ích của việc sử dụng chuẩn PDF/A là gì?**  
+Đảm bảo khả năng tiếp cận và bảo quản lâu dài bằng cách tuân thủ các tiêu chuẩn lưu trữ.
 
-5. **Làm thế nào để khắc phục lỗi lưu khi chuyển đổi sang PDF?**
-   - Kiểm tra đường dẫn tệp, đảm bảo khởi tạo đúng `Workbook` Và `PdfSaveOptions`và xác minh khả năng tương thích với môi trường .NET.
+**Làm thế nào để khắc phục lỗi lưu khi chuyển đổi sang PDF?**  
+Kiểm tra đường dẫn tệp, đảm bảo khởi tạo đúng `Workbook` Và `PdfSaveOptions`và xác minh khả năng tương thích với môi trường .NET.
 
 ## Tài nguyên
 

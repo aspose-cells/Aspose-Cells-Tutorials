@@ -143,20 +143,20 @@ Redo att börja spara dina arbetsböcker i olika format? Testa Aspose.Cells idag
 
 ## FAQ-sektion
 
-1. **Hur konfigurerar jag Aspose.Cells för Java på mitt system?**
-   - Följ installationsanvisningarna för Maven eller Gradle ovan.
+**Hur konfigurerar jag Aspose.Cells för Java på mitt system?**  
+Följ installationsanvisningarna för Maven eller Gradle ovan.
 
-2. **Kan jag spara Excel-filer i anpassade format med hjälp av Aspose.Cells?**
-   - Ja, Aspose.Cells stöder olika standard- och anpassade format.
+**Kan jag spara Excel-filer i anpassade format med hjälp av Aspose.Cells?**  
+Ja, Aspose.Cells stöder olika standard- och anpassade format.
 
-3. **Vad ska jag göra om jag stöter på ett fel när jag sparar en fil?**
-   - Se till att alla beroenden är korrekt konfigurerade och att din licens är korrekt konfigurerad.
+**Vad ska jag göra om jag stöter på ett fel när jag sparar en fil?**  
+Se till att alla beroenden är korrekt konfigurerade och att din licens är korrekt konfigurerad.
 
-4. **Är Aspose.Cells lämpligt för stora Excel-filer?**
-   - Absolut, med korrekt minneshanteringsteknik hanterar den stora filer effektivt.
+**Är Aspose.Cells lämpligt för stora Excel-filer?**  
+Absolut, med korrekt minneshanteringsteknik hanterar den stora filer effektivt.
 
-5. **Var kan jag hitta mer information om Aspose.Cells funktioner?**
-   - Besök [Aspose.Cells Java-referens](https://reference.aspose.com/cells/java/) för omfattande guider och exempel.
+**Var kan jag hitta mer information om Aspose.Cells funktioner?**  
+Besök [Aspose.Cells Java-referens](https://reference.aspose.com/cells/java/) för omfattande guider och exempel.
 
 ## Resurser
 - **Dokumentation**: [Aspose.Cells Java-referens](https://reference.aspose.com/cells/java/)

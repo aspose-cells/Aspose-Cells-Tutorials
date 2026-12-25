@@ -126,16 +126,21 @@ den här handledningen har vi gått igenom hur man extraherar och sparar en ODS-
 Redo att testa det? Läs mer i dokumentationen och börja implementera!
 
 ## FAQ-sektion
-1. **Vad används Aspose.Cells för .NET till?**
-   - Det är ett bibliotek för att skapa, manipulera och konvertera kalkylbladsfiler i .NET-applikationer.
-2. **Kan jag använda Aspose.Cells med olika filformat?**
-   - Ja, den stöder olika format inklusive XLSX, CSV, ODS och mer.
-3. **Kostar det något att använda Aspose.Cells?**
-   - Du kan börja med en gratis provperiod; för fullständig åtkomst finns köp eller tillfälliga licenser tillgängliga.
-4. **Hur hanterar jag stora filer effektivt i .NET med Aspose.Cells?**
-   - Använd minneseffektiva tekniker som att kassera objekt och strömmar på rätt sätt.
-5. **Kan jag extrahera bilder från andra delar av kalkylbladet förutom bakgrunder?**
-   - Ja, Aspose.Cells tillåter extrahering av bilder inbäddade i celler eller som en del av diagram.
+
+**Vad används Aspose.Cells för .NET till?**  
+Det är ett bibliotek för att skapa, manipulera och konvertera kalkylbladsfiler i .NET-applikationer.
+
+**Kan jag använda Aspose.Cells med olika filformat?**  
+Ja, den stöder olika format inklusive XLSX, CSV, ODS och mer.
+
+**Kostar det något att använda Aspose.Cells?**  
+Du kan börja med en gratis provperiod; för fullständig åtkomst finns köp eller tillfälliga licenser tillgängliga.
+
+**Hur hanterar jag stora filer effektivt i .NET med Aspose.Cells?**  
+Använd minneseffektiva tekniker som att kassera objekt och strömmar på rätt sätt.
+
+**Kan jag extrahera bilder från andra delar av kalkylbladet förutom bakgrunder?**  
+Ja, Aspose.Cells tillåter extrahering av bilder inbäddade i celler eller som en del av diagram.
 
 ## Resurser
 - [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/)

@@ -150,16 +150,21 @@ In this guide, we've covered how to effectively merge and style cells using Aspo
 **Next Steps:** Explore additional functionalities like chart manipulation, conditional formatting, and data validation with Aspose.Cells to elevate your Excel processing capabilities.
 
 ## FAQ Section
-1. **Can I merge cells across multiple worksheets?**
-   - Yes, but you need to handle each worksheet separately within the same workbook.
-2. **Is text wrapping available for all cell types?**
-   - Text wrapping is primarily designed for text-based cells and may not affect formula or image cells.
-3. **How does auto-fitting impact performance with large datasets?**
-   - While auto-fitting enhances readability, it can increase processing time for extensive data; optimize by using it selectively.
-4. **Can I undo a merge operation in the code?**
-   - Yes, you can unmerge cells using `range.unMerge()` if needed.
-5. **What are some common issues with styling merged cells?**
-   - Ensure styles are applied post-merging to avoid misalignment or incorrect formatting.
+
+**Can I merge cells across multiple worksheets?**  
+Yes, but you need to handle each worksheet separately within the same workbook.
+
+**Is text wrapping available for all cell types?**  
+Text wrapping is primarily designed for text-based cells and may not affect formula or image cells.
+
+**How does auto-fitting impact performance with large datasets?**  
+While auto-fitting enhances readability, it can increase processing time for extensive data; optimize by using it selectively.
+
+**Can I undo a merge operation in the code?**  
+Yes, you can unmerge cells using `range.unMerge()` if needed.
+
+**What are some common issues with styling merged cells?**  
+Ensure styles are applied post-merging to avoid misalignment or incorrect formatting.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/cells/java/)

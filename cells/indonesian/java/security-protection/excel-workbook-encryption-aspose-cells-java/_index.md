@@ -166,9 +166,11 @@ Selanjutnya, coba terapkan teknik ini dalam proyek Anda atau pelajari lebih dala
 
 ## GYIK szekció
 
-1. **Bagaimana cara memastikan file Excel saya yang terenkripsi tetap aman?**
-   - Gunakan kata sandi dan pengaturan enkripsi yang kuat. Perbarui secara berkala sesuai dengan kebijakan keamanan Anda.
-2. **Bagaimana jika pengguna tidak dapat mengakses file Excel yang dilindungi?**
-   - Pastikan mereka memiliki kata sandi yang benar dan periksa apakah ada izin tambahan yang perlu ditetapkan.
-3. **Dapatkah saya menggunakan Aspose.Cells untuk pemrosesan file secara batch?**
-   - Ya, ini mendukung operasi batch yang dapat meningkatkan produktivitas secara signifikan saat menangani banyak file.
+**Bagaimana cara memastikan file Excel saya yang terenkripsi tetap aman?**  
+Gunakan kata sandi dan pengaturan enkripsi yang kuat. Perbarui secara berkala sesuai dengan kebijakan keamanan Anda.
+
+**Bagaimana jika pengguna tidak dapat mengakses file Excel yang dilindungi?**  
+Pastikan mereka memiliki kata sandi yang benar dan periksa apakah ada izin tambahan yang perlu ditetapkan.
+
+**Dapatkah saya menggunakan Aspose.Cells untuk pemrosesan file secara batch?**  
+Ya, ini mendukung operasi batch yang dapat meningkatkan produktivitas secara signifikan saat menangani banyak file.

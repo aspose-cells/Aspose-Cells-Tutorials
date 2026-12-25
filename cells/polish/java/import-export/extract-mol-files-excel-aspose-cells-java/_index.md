@@ -137,20 +137,20 @@ Wypróbuj tę funkcję ekstrakcji danych już dziś i przenieś swoje umiejętno
 
 ## Sekcja FAQ (H2)
 
-1. **Czy mogę wyodrębnić pliki inne niż .mol za pomocą Aspose.Cells?**
-   - Tak, można wyodrębnić różne typy plików osadzone jako obiekty OLE w skoroszytach programu Excel.
+**Czy mogę wyodrębnić pliki inne niż .mol za pomocą Aspose.Cells?**  
+Tak, można wyodrębnić różne typy plików osadzone jako obiekty OLE w skoroszytach programu Excel.
 
-2. **Co zrobić, jeśli mój skoroszyt zawiera wiele arkuszy z osadzonymi obiektami?**
-   - Kod przechodzi przez każdy arkusz i przetwarza wszystkie osadzone obiekty OLE.
+**Co zrobić, jeśli mój skoroszyt zawiera wiele arkuszy z osadzonymi obiektami?**  
+Kod przechodzi przez każdy arkusz i przetwarza wszystkie osadzone obiekty OLE.
 
-3. **Jak wydajnie obsługiwać duże pliki?**
-   - Przetwarzaj dane partiami lub optymalizuj środowisko, aby uzyskać lepsze zarządzanie pamięcią.
+**Jak wydajnie obsługiwać duże pliki?**  
+Przetwarzaj dane partiami lub optymalizuj środowisko, aby uzyskać lepsze zarządzanie pamięcią.
 
-4. **Czy korzystanie z Aspose.Cells jest bezpłatne?**
-   - Dostępna jest bezpłatna wersja próbna, jednak w celu dalszego korzystania z usługi po zakończeniu okresu próbnego może być wymagany zakup licencji.
+**Czy korzystanie z Aspose.Cells jest bezpłatne?**  
+Dostępna jest bezpłatna wersja próbna, jednak w celu dalszego korzystania z usługi po zakończeniu okresu próbnego może być wymagany zakup licencji.
 
-5. **Czy tę metodę można zintegrować z innymi językami programowania?**
-   - Tak, podobną funkcjonalność można osiągnąć, używając Aspose.Cells w środowiskach .NET lub C++.
+**Czy tę metodę można zintegrować z innymi językami programowania?**  
+Tak, podobną funkcjonalność można osiągnąć, używając Aspose.Cells w środowiskach .NET lub C++.
 
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja Aspose.Cells Java](https://reference.aspose.com/cells/java/)

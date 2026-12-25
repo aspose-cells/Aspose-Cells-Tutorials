@@ -130,20 +130,21 @@ Ora hai imparato a formattare le tabelle pivot utilizzando Aspose.Cells per .NET
 Pronti a metterlo in pratica? Provatelo e scoprite come può trasformare le vostre applicazioni basate su Excel!
 
 ## Sezione FAQ (H2)
-1. **Che cos'è Aspose.Cells per .NET?**
-   - Una libreria che consente la manipolazione di file Excel nelle applicazioni .NET, offrendo funzionalità come la formattazione delle tabelle pivot.
 
-2. **Come posso iniziare a provare gratuitamente Aspose.Cells?**
-   - Visita il [pagina di prova gratuita](https://releases.aspose.com/cells/net/) per scaricare e iniziare a sperimentare con Aspose.Cells.
+**Che cos'è Aspose.Cells per .NET?**  
+Una libreria che consente la manipolazione di file Excel nelle applicazioni .NET, offrendo funzionalità come la formattazione delle tabelle pivot.
 
-3. **Posso formattare altri elementi in Excel utilizzando Aspose.Cells?**
-   - Sì, puoi formattare fogli di lavoro, celle, grafici e altro ancora, ottenendo così un controllo completo sui tuoi file Excel.
+**Come posso iniziare a provare gratuitamente Aspose.Cells?**  
+Visita il [pagina di prova gratuita](https://releases.aspose.com/cells/net/) per scaricare e iniziare a sperimentare con Aspose.Cells.
 
-4. **Quali sono alcune delle insidie più comuni nella formattazione delle tabelle pivot?**
-   - Assicurarsi che gli stili non entrino in conflitto con i formati esistenti; salvare sempre le modifiche per preservare la formattazione.
+**Posso formattare altri elementi in Excel utilizzando Aspose.Cells?**  
+Sì, puoi formattare fogli di lavoro, celle, grafici e altro ancora, ottenendo così un controllo completo sui tuoi file Excel.
 
-5. **Aspose.Cells è compatibile con tutte le versioni di .NET?**
-   - Aspose.Cells supporta sia .NET Framework che .NET Core, garantendo la compatibilità in vari ambienti.
+**Quali sono alcune delle insidie più comuni nella formattazione delle tabelle pivot?**  
+Assicurarsi che gli stili non entrino in conflitto con i formati esistenti; salvare sempre le modifiche per preservare la formattazione.
+
+**Aspose.Cells è compatibile con tutte le versioni di .NET?**  
+Aspose.Cells supporta sia .NET Framework che .NET Core, garantendo la compatibilità in vari ambienti.
 
 ## Risorse
 - [Documentazione di Aspose.Cells per .NET](https://reference.aspose.com/cells/net/)

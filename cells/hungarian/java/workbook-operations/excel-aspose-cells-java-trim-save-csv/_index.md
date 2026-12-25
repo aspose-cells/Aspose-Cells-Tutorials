@@ -129,16 +129,21 @@ Megvizsgáltuk, hogyan használhatjuk ki az Aspose.Cells for Java hatékony funk
 További felfedezésért érdemes lehet megfontolni az Aspose.Cells által kínált fejlettebb funkciók megismerését.
 
 ## GYIK szekció
-1. **Milyen rendszerkövetelmények szükségesek az Aspose.Cells használatához Java-ban?**
-   - JDK 8 vagy újabb és bármilyen modern IDE, mint például az IntelliJ IDEA vagy az Eclipse.
-2. **Hogyan szerezhetek ingyenes próbaverziót az Aspose.Cells for Java programból?**
-   - Töltsd le közvetlenül innen [Az Aspose kiadási oldala](https://releases.aspose.com/cells/java/).
-3. **Az Aspose.Cells hatékonyan tudja kezelni a nagy Excel fájlokat?**
-   - Igen, de a memóriahasználat monitorozása és a kódútvonalak optimalizálása kulcsfontosságú.
-4. **Milyen formátumokba konvertálhatom az Excelt az Aspose.Cells segítségével?**
-   - A CSV mellett XLSX, PDF, HTML és más formátumokban is menthet.
-5. **Hogyan kezelhetem az üres sorokat és oszlopokat CSV-be mentéskor?**
-   - Használat `TxtSaveOptions` -vel `setTrimLeadingBlankRowAndColumn(true)` a vágási lehetőségekhez.
+
+**Milyen rendszerkövetelmények szükségesek az Aspose.Cells használatához Java-ban?**  
+JDK 8 vagy újabb és bármilyen modern IDE, mint például az IntelliJ IDEA vagy az Eclipse.
+
+**Hogyan szerezhetek ingyenes próbaverziót az Aspose.Cells for Java programból?**  
+Töltsd le közvetlenül innen [Az Aspose kiadási oldala](https://releases.aspose.com/cells/java/).
+
+**Az Aspose.Cells hatékonyan tudja kezelni a nagy Excel fájlokat?**  
+Igen, de a memóriahasználat monitorozása és a kódútvonalak optimalizálása kulcsfontosságú.
+
+**Milyen formátumokba konvertálhatom az Excelt az Aspose.Cells segítségével?**  
+A CSV mellett XLSX, PDF, HTML és más formátumokban is menthet.
+
+**Hogyan kezelhetem az üres sorokat és oszlopokat CSV-be mentéskor?**  
+Használat `TxtSaveOptions` -vel `setTrimLeadingBlankRowAndColumn(true)` a vágási lehetőségekhez.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/java/)

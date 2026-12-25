@@ -199,5 +199,6 @@ Kami telah mempelajari cara membuat buku kerja Excel yang dinamis menggunakan As
 Jangan ragu untuk bereksperimen dan mengeksplorasi berbagai kemampuan yang ditawarkan Aspose.Cells. Selamat membuat kode!
 
 ## GYIK szekció
-1. **Apa itu rumus propagasi di Excel?**
-   Rumus perambatan secara otomatis diperbarui saat baris data baru ditambahkan, memastikan keakuratan berkelanjutan tanpa campur tangan manual.
+
+**Apa itu rumus propagasi di Excel?**  
+Rumus perambatan secara otomatis diperbarui saat baris data baru ditambahkan, memastikan keakuratan berkelanjutan tanpa campur tangan manual.

@@ -147,20 +147,20 @@ Sẵn sàng cải thiện ứng dụng của bạn? Hãy tìm hiểu sâu hơn v
 
 ## Phần Câu hỏi thường gặp
 
-1. **Trường hợp sử dụng chính của IWarningCallback trong Aspose.Cells là gì?**
-   - Tính năng này được sử dụng để phát hiện và xử lý các cảnh báo trong quá trình xử lý sổ làm việc, chẳng hạn như tải các tệp có tên trùng lặp.
+**Trường hợp sử dụng chính của IWarningCallback trong Aspose.Cells là gì?**  
+Tính năng này được sử dụng để phát hiện và xử lý các cảnh báo trong quá trình xử lý sổ làm việc, chẳng hạn như tải các tệp có tên trùng lặp.
 
-2. **Tôi có thể xử lý nhiều loại cảnh báo khác nhau không?**
-   - Vâng, bạn có thể mở rộng `Warning` phương pháp quản lý các loại cảnh báo khác nhau bằng cách kiểm tra các loại khác nhau `WarningType` giá trị.
+**Tôi có thể xử lý nhiều loại cảnh báo khác nhau không?**  
+Vâng, bạn có thể mở rộng `Warning` phương pháp quản lý các loại cảnh báo khác nhau bằng cách kiểm tra các loại khác nhau `WarningType` giá trị.
 
-3. **Làm thế nào để tôi có được giấy phép tạm thời cho Aspose.Cells?**
-   - Ghé thăm [trang giấy phép tạm thời](https://purchase.aspose.com/temporary-license/) và làm theo hướng dẫn được cung cấp.
+**Làm thế nào để tôi có được giấy phép tạm thời cho Aspose.Cells?**  
+Ghé thăm [trang giấy phép tạm thời](https://purchase.aspose.com/temporary-license/) và làm theo hướng dẫn được cung cấp.
 
-4. **Tôi nên cân nhắc điều gì khi tích hợp giải pháp này vào ứng dụng hiện có?**
-   - Đảm bảo rằng cơ chế xử lý lỗi và ghi nhật ký của ứng dụng tương thích với tính năng quản lý cảnh báo của Aspose.Cells.
+**Tôi nên cân nhắc điều gì khi tích hợp giải pháp này vào ứng dụng hiện có?**  
+Đảm bảo rằng cơ chế xử lý lỗi và ghi nhật ký của ứng dụng tương thích với tính năng quản lý cảnh báo của Aspose.Cells.
 
-5. **Có giới hạn số lượng tệp Excel có thể xử lý đồng thời bằng Aspose.Cells không?**
-   - Mặc dù không có giới hạn cố hữu, hiệu suất sẽ phụ thuộc vào tài nguyên hệ thống và cách quản lý bộ nhớ.
+**Có giới hạn số lượng tệp Excel có thể xử lý đồng thời bằng Aspose.Cells không?**  
+Mặc dù không có giới hạn cố hữu, hiệu suất sẽ phụ thuộc vào tài nguyên hệ thống và cách quản lý bộ nhớ.
 
 ## Tài nguyên
 

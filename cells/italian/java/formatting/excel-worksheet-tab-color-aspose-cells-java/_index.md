@@ -135,20 +135,21 @@ In questa guida, hai imparato come impostare i colori delle schede del foglio di
 I prossimi passi includono la sperimentazione di altre funzionalità offerte da Aspose.Cells o la sua integrazione in flussi di lavoro di elaborazione dati più ampi. Prova a implementare questi concetti nei tuoi progetti e scopri la differenza che fanno!
 
 ## Sezione FAQ
-1. **Posso usare questo metodo su tutte le versioni di Excel?**
-   - Sì, Aspose.Cells supporta vari formati Excel.
 
-2. **Come faccio a cambiare i colori delle schede per più fogli di lavoro contemporaneamente?**
-   - Passa attraverso ogni foglio di lavoro utilizzando `workbook.getWorksheets()` e applicare le impostazioni colore individualmente.
+**Posso usare questo metodo su tutte le versioni di Excel?**  
+Sì, Aspose.Cells supporta vari formati Excel.
 
-3. **C'è un limite al numero di schede che posso colorare?**
-   - La limitazione dipende principalmente dalle risorse del sistema e non da Aspose.Cells stesso.
+**Come faccio a cambiare i colori delle schede per più fogli di lavoro contemporaneamente?**  
+Passa attraverso ogni foglio di lavoro utilizzando `workbook.getWorksheets()` e applicare le impostazioni colore individualmente.
 
-4. **Quali altre opzioni di personalizzazione sono disponibili per i fogli di lavoro?**
-   - Oltre ai colori delle schede, puoi personalizzare i font, gli stili e altro ancora utilizzando Aspose.Cells.
+**C'è un limite al numero di schede che posso colorare?**  
+La limitazione dipende principalmente dalle risorse del sistema e non da Aspose.Cells stesso.
 
-5. **Come gestisco le eccezioni durante le operazioni sui file?**
-   - Implementa blocchi try-catch nel tuo codice per gestire in modo efficiente i potenziali errori.
+**Quali altre opzioni di personalizzazione sono disponibili per i fogli di lavoro?**  
+Oltre ai colori delle schede, puoi personalizzare i font, gli stili e altro ancora utilizzando Aspose.Cells.
+
+**Come gestisco le eccezioni durante le operazioni sui file?**  
+Implementa blocchi try-catch nel tuo codice per gestire in modo efficiente i potenziali errori.
 
 ## Risorse
 - [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/java/)

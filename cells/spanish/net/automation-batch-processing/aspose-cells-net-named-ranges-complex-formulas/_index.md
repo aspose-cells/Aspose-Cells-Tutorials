@@ -140,20 +140,20 @@ Los próximos pasos incluyen explorar más características de Aspose.Cells, com
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Cells para .NET?**  
-   Una biblioteca que permite a los desarrolladores crear, manipular y convertir archivos Excel mediante programación en aplicaciones .NET.
+**¿Qué es Aspose.Cells para .NET?**  
+Una biblioteca que permite a los desarrolladores crear, manipular y convertir archivos Excel mediante programación en aplicaciones .NET.
 
-2. **¿Puedo utilizar Aspose.Cells con proyectos ASP.NET?**  
-   Sí, se integra perfectamente con aplicaciones .NET basadas en web.
+**¿Puedo utilizar Aspose.Cells con proyectos ASP.NET?**  
+Sí, se integra perfectamente con aplicaciones .NET basadas en web.
 
-3. **¿Cómo mejoran los rangos con nombre la gestión de datos?**  
-   Proporcionan una forma de hacer referencia a celdas específicas o rangos de celdas por nombre, lo que hace que las fórmulas sean más fáciles de leer y administrar.
+**¿Cómo mejoran los rangos con nombre la gestión de datos?**  
+Proporcionan una forma de hacer referencia a celdas específicas o rangos de celdas por nombre, lo que hace que las fórmulas sean más fáciles de leer y administrar.
 
-4. **¿Cuáles son los beneficios de utilizar fórmulas complejas en los libros de Excel?**  
-   Las fórmulas complejas permiten cálculos avanzados y automatización dentro de hojas de cálculo, lo que reduce los errores manuales y aumenta la eficiencia.
+**¿Cuáles son los beneficios de utilizar fórmulas complejas en los libros de Excel?**  
+Las fórmulas complejas permiten cálculos avanzados y automatización dentro de hojas de cálculo, lo que reduce los errores manuales y aumenta la eficiencia.
 
-5. **¿Dónde puedo encontrar más información sobre Aspose.Cells para .NET?**  
-   Visita el [Documentación de Aspose](https://reference.aspose.com/cells/net/) para guías y recursos detallados.
+**¿Dónde puedo encontrar más información sobre Aspose.Cells para .NET?**  
+Visita el [Documentación de Aspose](https://reference.aspose.com/cells/net/) para guías y recursos detallados.
 
 ## Recursos
 

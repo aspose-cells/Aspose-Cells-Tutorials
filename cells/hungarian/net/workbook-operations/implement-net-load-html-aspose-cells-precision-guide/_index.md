@@ -136,20 +136,20 @@ További funkciók és lehetőségek felfedezéséhez érdemes lehet további fo
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells?**
-   - Hatékony könyvtár Excel-táblázatok programozott kezeléséhez.
+**Mi az Aspose.Cells?**  
+Hatékony könyvtár Excel-táblázatok programozott kezeléséhez.
 
-2. **Hogyan kezelhetek nagy HTML fájlokat az Aspose.Cells-ben?**
-   - Használja a darabfeldolgozást és kezelje a memóriabeállításokat a teljesítmény javítása érdekében.
+**Hogyan kezelhetek nagy HTML fájlokat az Aspose.Cells-ben?**  
+Használja a darabfeldolgozást és kezelje a memóriabeállításokat a teljesítmény javítása érdekében.
 
-3. **Konvertálhatok egyszerre több HTML fájlt?**
-   - Igen, ciklusok segítségével iteráljon fájlokon, miközben ugyanazt a konfigurációt alkalmazza.
+**Konvertálhatok egyszerre több HTML fájlt?**  
+Igen, ciklusok segítségével iteráljon fájlokon, miközben ugyanazt a konfigurációt alkalmazza.
 
-4. **Mit tegyek, ha a konverzióm pontatlan?**
-   - Ellenőrizze a betöltési beállításokat és a fájlok integritását; fontolja meg a módosítást `HtmlLoadOptions` beállítások.
+**Mit tegyek, ha a konverzióm pontatlan?**  
+Ellenőrizze a betöltési beállításokat és a fájlok integritását; fontolja meg a módosítást `HtmlLoadOptions` beállítások.
 
-5. **Van támogatás más programozási nyelvekhez?**
-   - Az Aspose.Cells támogatja a Java, C++ és más nyelveket – a részletekért tekintse meg a dokumentációjukat.
+**Van támogatás más programozási nyelvekhez?**  
+Az Aspose.Cells támogatja a Java, C++ és más nyelveket – a részletekért tekintse meg a dokumentációjukat.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/net/)

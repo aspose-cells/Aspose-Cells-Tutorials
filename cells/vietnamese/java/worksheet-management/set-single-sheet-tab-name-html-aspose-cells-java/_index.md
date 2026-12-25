@@ -147,20 +147,20 @@ Hãy thử giải pháp này để xem nó có thể hợp lý hóa quy trình l
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để cài đặt Aspose.Cells vào một dự án không phải Maven/Gradle?**
-   - Tải JAR từ [Trang tải xuống Aspose.Cells](https://releases.aspose.com/cells/java/) và thêm nó vào classpath của bạn.
+**Làm thế nào để cài đặt Aspose.Cells vào một dự án không phải Maven/Gradle?**  
+Tải JAR từ [Trang tải xuống Aspose.Cells](https://releases.aspose.com/cells/java/) và thêm nó vào classpath của bạn.
 
-2. **Tôi có thể tùy chỉnh nhiều hơn tên tab khi xuất sang HTML không?**
-   - Đúng, `HtmlSaveOptions` cung cấp nhiều tùy chọn tùy chỉnh như mã hóa, định dạng xuất hình ảnh và kiểm soát kiểu CSS.
+**Tôi có thể tùy chỉnh nhiều hơn tên tab khi xuất sang HTML không?**  
+Đúng, `HtmlSaveOptions` cung cấp nhiều tùy chọn tùy chỉnh như mã hóa, định dạng xuất hình ảnh và kiểm soát kiểu CSS.
 
-3. **Nếu tệp Excel của tôi có nhiều trang tính thì sao?**
-   - Thiết lập hiện tại tập trung vào các tệp một trang tính; tuy nhiên, bạn có thể lặp lại từng trang tính trong sổ làm việc nhiều trang tính để thực hiện các thao tác tương tự.
+**Nếu tệp Excel của tôi có nhiều trang tính thì sao?**  
+Thiết lập hiện tại tập trung vào các tệp một trang tính; tuy nhiên, bạn có thể lặp lại từng trang tính trong sổ làm việc nhiều trang tính để thực hiện các thao tác tương tự.
 
-4. **Có giới hạn nào về kích thước tệp Excel mà tôi có thể xuất không?**
-   - Aspose.Cells xử lý hiệu quả các tệp lớn, nhưng hiệu suất có thể thay đổi tùy theo tài nguyên hệ thống và cấu hình cụ thể.
+**Có giới hạn nào về kích thước tệp Excel mà tôi có thể xuất không?**  
+Aspose.Cells xử lý hiệu quả các tệp lớn, nhưng hiệu suất có thể thay đổi tùy theo tài nguyên hệ thống và cấu hình cụ thể.
 
-5. **Tôi có thể tìm thêm ví dụ hoặc hỗ trợ ở đâu nếu cần?**
-   - Khám phá thêm [đây](https://reference.aspose.com/cells/java/) trong tài liệu của họ và tham gia vào các cuộc thảo luận của cộng đồng về [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9).
+**Tôi có thể tìm thêm ví dụ hoặc hỗ trợ ở đâu nếu cần?**  
+Khám phá thêm [đây](https://reference.aspose.com/cells/java/) trong tài liệu của họ và tham gia vào các cuộc thảo luận của cộng đồng về [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9).
 
 ## Tài nguyên
 

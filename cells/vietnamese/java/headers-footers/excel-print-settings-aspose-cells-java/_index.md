@@ -168,11 +168,15 @@ Bằng cách thành thạo các tính năng thiết lập in này bằng Aspose.
 **Các bước tiếp theo**: Thử nghiệm với các thiết lập khác nhau để xem chúng ảnh hưởng đến các trường hợp sử dụng cụ thể của bạn như thế nào. Hãy cân nhắc khám phá các tính năng nâng cao hơn có sẵn trong Aspose.Cells để tùy chỉnh thêm.
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể thiết lập vùng in động dựa trên dữ liệu không?**
-   - Có, bạn có thể xác định và thiết lập vùng in theo chương trình bằng logic dựa trên dữ liệu.
-2. **Làm thế nào để xử lý nhiều trang tính có cài đặt in khác nhau?**
-   - Bạn có thể lặp qua từng trang tính trong sổ làm việc của mình và áp dụng các cài đặt in cụ thể khi cần.
-3. **Nếu tài liệu in của tôi trông không đúng thì sao?**
-   - Kiểm tra cấu hình thiết lập in của bạn, chẳng hạn như kích thước trang, hướng và lề, để đảm bảo chúng phù hợp với mong đợi của bạn.
-4. **Aspose.Cells có phù hợp để xử lý Excel quy mô lớn không?**
-   - Chắc chắn rồi! Nó được thiết kế để xử lý các tập dữ liệu lớn một cách hiệu quả.
+
+**Tôi có thể thiết lập vùng in động dựa trên dữ liệu không?**  
+Có, bạn có thể xác định và thiết lập vùng in theo chương trình bằng logic dựa trên dữ liệu.
+
+**Làm thế nào để xử lý nhiều trang tính có cài đặt in khác nhau?**  
+Bạn có thể lặp qua từng trang tính trong sổ làm việc của mình và áp dụng các cài đặt in cụ thể khi cần.
+
+**Nếu tài liệu in của tôi trông không đúng thì sao?**  
+Kiểm tra cấu hình thiết lập in của bạn, chẳng hạn như kích thước trang, hướng và lề, để đảm bảo chúng phù hợp với mong đợi của bạn.
+
+**Aspose.Cells có phù hợp để xử lý Excel quy mô lớn không?**  
+Chắc chắn rồi! Nó được thiết kế để xử lý các tập dữ liệu lớn một cách hiệu quả.

@@ -123,16 +123,21 @@ I den här guiden har vi utforskat hur Aspose.Cells för .NET förenklar Excel-�
 **Nästa steg:** Utforska ytterligare funktioner som dataexportalternativ eller stilmanipulation för att ytterligare utnyttja kraften i Aspose.Cells.
 
 ## FAQ-sektion
-1. **Vad är skillnaden mellan en tillfällig licens och ett fullständigt köp?**
-   - En tillfällig licens tillåter utökad testning med fullständig åtkomst till funktioner, medan en köpt licens stöder produktionsanvändning utan tidsbegränsningar.
-2. **Kan jag läsa in flera arbetsböcker samtidigt?**
-   - Ja, men var uppmärksam på minnesanvändningen. `Workbook` instansen förbrukar resurser.
-3. **Hur kan jag spåra prejudikat för ett helt intervall istället för en enskild cell?**
-   - Använd `GetPrecedents()` metod på varje cell inom önskat intervall eller iterera över celler programmatiskt.
-4. **Vad händer om min arbetsbok inte laddas korrekt?**
-   - Se till att sökvägarna till filerna är korrekta och att du har tillräcklig behörighet att läsa filer. Kontrollera även om det finns kompatibilitetsproblem med Excel-versioner.
-5. **Är Aspose.Cells .NET lämpligt för storskaliga företagsapplikationer?**
-   - Ja, dess prestandaoptimeringar och rika funktionsuppsättning gör den idealisk för projekt på företagsnivå som kräver robusta datahanteringsfunktioner.
+
+**Vad är skillnaden mellan en tillfällig licens och ett fullständigt köp?**  
+En tillfällig licens tillåter utökad testning med fullständig åtkomst till funktioner, medan en köpt licens stöder produktionsanvändning utan tidsbegränsningar.
+
+**Kan jag läsa in flera arbetsböcker samtidigt?**  
+Ja, men var uppmärksam på minnesanvändningen. `Workbook` instansen förbrukar resurser.
+
+**Hur kan jag spåra prejudikat för ett helt intervall istället för en enskild cell?**  
+Använd `GetPrecedents()` metod på varje cell inom önskat intervall eller iterera över celler programmatiskt.
+
+**Vad händer om min arbetsbok inte laddas korrekt?**  
+Se till att sökvägarna till filerna är korrekta och att du har tillräcklig behörighet att läsa filer. Kontrollera även om det finns kompatibilitetsproblem med Excel-versioner.
+
+**Är Aspose.Cells .NET lämpligt för storskaliga företagsapplikationer?**  
+Ja, dess prestandaoptimeringar och rika funktionsuppsättning gör den idealisk för projekt på företagsnivå som kräver robusta datahanteringsfunktioner.
 
 ## Resurser
 - [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/)

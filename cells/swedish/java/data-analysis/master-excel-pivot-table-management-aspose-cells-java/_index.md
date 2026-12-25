@@ -178,20 +178,20 @@ Genom att följa den här guiden har du nu de verktyg som behövs för att effek
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Cells?**
-   - Ett bibliotek för att hantera Excel-filer programmatiskt i olika programmeringsspråk, inklusive Java.
-   
-2. **Hur hanterar jag flera pivottabeller i ett kalkylblad?**
-   - Använd loopstrukturer för att iterera över samlingen som returneras av `getPivotTables()`.
+**Vad är Aspose.Cells?**  
+Ett bibliotek för att hantera Excel-filer programmatiskt i olika programmeringsspråk, inklusive Java.
 
-3. **Kan jag uppdatera datakällor för pivottabeller dynamiskt?**
-   - Ja, Aspose.Cells tillåter dynamiska uppdateringar av datakällområdet för pivottabeller.
-   
-4. **Finns det någon prestandaskillnad mellan att ta bort pivottabeller via referens och position?**
-   - Generellt sett försumbar för små arbetsböcker; borttagning av objektreferenser kan dock vara mer intuitivt.
+**Hur hanterar jag flera pivottabeller i ett kalkylblad?**  
+Använd loopstrukturer för att iterera över samlingen som returneras av `getPivotTables()`.
 
-5. **Kan jag använda Aspose.Cells effektivt för stora Excel-filer?**
-   - Ja, användning av minnesoptimeringstekniker säkerställer effektiv hantering av större filer.
+**Kan jag uppdatera datakällor för pivottabeller dynamiskt?**  
+Ja, Aspose.Cells tillåter dynamiska uppdateringar av datakällområdet för pivottabeller.
+
+**Finns det någon prestandaskillnad mellan att ta bort pivottabeller via referens och position?**  
+Generellt sett försumbar för små arbetsböcker; borttagning av objektreferenser kan dock vara mer intuitivt.
+
+**Kan jag använda Aspose.Cells effektivt för stora Excel-filer?**  
+Ja, användning av minnesoptimeringstekniker säkerställer effektiv hantering av större filer.
 
 ## Resurser
 

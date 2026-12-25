@@ -159,16 +159,21 @@ Siap untuk melangkah ke tahap berikutnya? Cobalah menerapkan solusi ini dalam pr
 ## GYIK szekció
 
 ### Pertanyaan yang Sering Diajukan:
-1. **Bagaimana cara menangani file Excel berukuran besar secara efisien menggunakan Aspose.Cells?**
-   - Gunakan pemrosesan batch dan teknik manajemen memori untuk mengoptimalkan kinerja.
-2. **Bisakah saya menyegarkan tabel kueri secara terprogram?**
-   - Igen, használhatod `QueryTable.refresh()` metode untuk memperbarui data sesuai kebutuhan.
-3. **Apa perbedaan antara lisensi sementara dan lisensi yang dibeli?**
-   - Lisensi sementara menghilangkan batasan evaluasi untuk tujuan pengujian, sementara lisensi yang dibeli menyediakan akses penuh tanpa batasan.
-4. **Apakah Aspose.Cells Java kompatibel dengan semua versi file Excel?**
-   - Ya, ini mendukung berbagai format file Excel termasuk XLS, XLSX, dan banyak lagi.
-5. **Bagaimana cara mengatasi masalah umum saat memuat buku kerja?**
-   - Pastikan jalur berkas sudah benar, periksa kerusakan berkas, atau perbarui ke versi Aspose.Cells terbaru untuk perbaikan bug.
+
+**Bagaimana cara menangani file Excel berukuran besar secara efisien menggunakan Aspose.Cells?**  
+Gunakan pemrosesan batch dan teknik manajemen memori untuk mengoptimalkan kinerja.
+
+**Bisakah saya menyegarkan tabel kueri secara terprogram?**  
+Igen, használhatod `QueryTable.refresh()` metode untuk memperbarui data sesuai kebutuhan.
+
+**Apa perbedaan antara lisensi sementara dan lisensi yang dibeli?**  
+Lisensi sementara menghilangkan batasan evaluasi untuk tujuan pengujian, sementara lisensi yang dibeli menyediakan akses penuh tanpa batasan.
+
+**Apakah Aspose.Cells Java kompatibel dengan semua versi file Excel?**  
+Ya, ini mendukung berbagai format file Excel termasuk XLS, XLSX, dan banyak lagi.
+
+**Bagaimana cara mengatasi masalah umum saat memuat buku kerja?**  
+Pastikan jalur berkas sudah benar, periksa kerusakan berkas, atau perbarui ke versi Aspose.Cells terbaru untuk perbaikan bug.
 
 ## Erőforrás
 - [Dokumentasi Java Aspose.Cells](https://reference.aspose.com/cells/java/)

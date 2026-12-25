@@ -116,16 +116,21 @@ Kini Anda tahu cara menonaktifkan pembungkusan teks untuk label data dalam bagan
 Jelajahi lebih jauh dengan [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/) dan bereksperimen dengan fitur lainnya. Cobalah menerapkan solusi ini dalam proyek Anda hari ini!
 
 ## GYIK szekció
-1. **Milyen előnyei vannak az Aspose.Cells .NET-hez való használatának?**
-   - Memungkinkan manipulasi file Excel secara lancar tanpa perlu menginstal Microsoft Office.
-2. **Bagaimana cara memperbarui ke versi Aspose.Cells yang lebih baru?**
-   - Gunakan NuGet atau unduh dari situs resmi.
-3. **Dapatkah saya menggunakan Aspose.Cells dalam proyek komersial saya?**
-   - Ya, dengan lisensi yang sesuai; lihat [Aspose vásárlás](https://purchase.aspose.com/buy) a részletekért.
-4. **Bagaimana jika pembungkusan teks masih terlihat setelah pengaturan? `IsTextWrapped` hamisnak lenni?**
-   - Pastikan rangkaian grafik diperbarui dan disimpan dengan benar. Periksa kembali logika kode Anda.
-5. **Di mana saya dapat menemukan lebih banyak contoh fungsi Aspose.Cells?**
-   - Felfedezés [Az Aspose hivatalos dokumentációja](https://reference.aspose.com/cells/net/) untuk berbagai kasus penggunaan dan contoh kode.
+
+**Milyen előnyei vannak az Aspose.Cells .NET-hez való használatának?**  
+Memungkinkan manipulasi file Excel secara lancar tanpa perlu menginstal Microsoft Office.
+
+**Bagaimana cara memperbarui ke versi Aspose.Cells yang lebih baru?**  
+Gunakan NuGet atau unduh dari situs resmi.
+
+**Dapatkah saya menggunakan Aspose.Cells dalam proyek komersial saya?**  
+Ya, dengan lisensi yang sesuai; lihat [Aspose vásárlás](https://purchase.aspose.com/buy) a részletekért.
+
+**Bagaimana jika pembungkusan teks masih terlihat setelah pengaturan? `IsTextWrapped` hamisnak lenni?**  
+Pastikan rangkaian grafik diperbarui dan disimpan dengan benar. Periksa kembali logika kode Anda.
+
+**Di mana saya dapat menemukan lebih banyak contoh fungsi Aspose.Cells?**  
+Felfedezés [Az Aspose hivatalos dokumentációja](https://reference.aspose.com/cells/net/) untuk berbagai kasus penggunaan dan contoh kode.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Cells .NET dokumentáció](https://reference.aspose.com/cells/net/)

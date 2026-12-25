@@ -119,16 +119,22 @@ In questa sezione viene illustrato come definire lo stile di una cella utilizzan
 Seguendo questa guida, ora disponi degli strumenti necessari per formattare in modo efficiente le celle nei file Excel utilizzando Aspose.Cells per Java. Questo non solo migliora la presentazione dei dati, ma consente anche di risparmiare tempo rispetto alle regolazioni manuali. Scopri altre funzionalità di Aspose.Cells visitando il loro sito web. [documentazione](https://reference.aspose.com/cells/java/).
 Pronti a iniziare a personalizzare i vostri fogli Excel? Provatelo ed esplorate le possibilità!
 ## Sezione FAQ
-1. **Come posso impostare caratteri personalizzati nelle celle?**
-   - Utilizzo `Font` metodi di classe come `setFontName()` E `setBold()`.
-2. **Posso applicare stili in modo condizionale in base ai valori delle celle?**
-   - Sì, usa la logica Java per determinare le condizioni prima di applicare gli stili.
-3. **Cosa succede se la mia cartella di lavoro contiene più fogli?**
-   - Accedi ad essi utilizzando il `getWorksheets().get(index)` metodo.
-4. **Come posso gestire in modo efficiente file Excel di grandi dimensioni?**
-   - Elabora i dati in blocchi e ottimizza l'utilizzo della memoria con le funzionalità di streaming di Aspose.
-5. **Dove posso trovare ulteriori opzioni di stile?**
-   - Consultare il [Documentazione di Aspose.Cells per Java](https://reference.aspose.com/cells/java/).
+
+**Come posso impostare caratteri personalizzati nelle celle?**  
+Utilizzo `Font` metodi di classe come `setFontName()` E `setBold()`.
+
+**Posso applicare stili in modo condizionale in base ai valori delle celle?**  
+Sì, usa la logica Java per determinare le condizioni prima di applicare gli stili.
+
+**Cosa succede se la mia cartella di lavoro contiene più fogli?**  
+Accedi ad essi utilizzando il `getWorksheets().get(index)` metodo.
+
+**Come posso gestire in modo efficiente file Excel di grandi dimensioni?**  
+Elabora i dati in blocchi e ottimizza l'utilizzo della memoria con le funzionalità di streaming di Aspose.
+
+**Dove posso trovare ulteriori opzioni di stile?**  
+Consultare il [Documentazione di Aspose.Cells per Java](https://reference.aspose.com/cells/java/).
+
 ## Risorse
 - [Documentazione](https://reference.aspose.com/cells/java/)
 - [Scarica la libreria](https://releases.aspose.com/cells/java/)

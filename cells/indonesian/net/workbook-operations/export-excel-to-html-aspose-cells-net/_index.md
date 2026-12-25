@@ -133,16 +133,21 @@ Készen állsz kipróbálni? Alkalmazd ezeket a lépéseket a projektedben, és 
 ## GYIK szekció
 
 ### Gyakran ismételt kérdések
-1. **Hogyan szerezhetek ideiglenes licencet az Aspose.Cells-hez?**
-   - Látogassa meg a [Ideiglenes licencoldal](https://purchase.aspose.com/temporary-license/) az Aspose weboldalán.
-2. **Exportálhatok egyszerre több Excel fájlt?**
-   - Igen, menj végig a fájlgyűjteményeden, és alkalmazd ugyanazt a logikát minden munkafüzetre.
-3. **Mit tegyek, ha a kimeneti HTML nem a vártnak megfelelő?**
-   - Ellenőrizze, hogy `ExportFrameScriptsAndProperties` hamis értékre van állítva, és ellenőrzi a könyvtárak elérési útját hibák szempontjából.
-4. **Vannak-e korlátozások az Aspose.Cells .NET-hez való használatában?**
-   - Bár hatékony, mindenképpen tekintse át a könyvtár dokumentációját a konkrét funkciókorlátok tekintetében.
-5. **Hogyan integrálhatom ezt a megoldást egy nagyobb alkalmazásba?**
-   - Fontold meg a logikád egy szolgáltatásosztályba való beágyazását és függőség-injektáláson keresztüli integrálását.
+
+**Hogyan szerezhetek ideiglenes licencet az Aspose.Cells-hez?**  
+Látogassa meg a [Ideiglenes licencoldal](https://purchase.aspose.com/temporary-license/) az Aspose weboldalán.
+
+**Exportálhatok egyszerre több Excel fájlt?**  
+Igen, menj végig a fájlgyűjteményeden, és alkalmazd ugyanazt a logikát minden munkafüzetre.
+
+**Mit tegyek, ha a kimeneti HTML nem a vártnak megfelelő?**  
+Ellenőrizze, hogy `ExportFrameScriptsAndProperties` hamis értékre van állítva, és ellenőrzi a könyvtárak elérési útját hibák szempontjából.
+
+**Vannak-e korlátozások az Aspose.Cells .NET-hez való használatában?**  
+Bár hatékony, mindenképpen tekintse át a könyvtár dokumentációját a konkrét funkciókorlátok tekintetében.
+
+**Hogyan integrálhatom ezt a megoldást egy nagyobb alkalmazásba?**  
+Fontold meg a logikád egy szolgáltatásosztályba való beágyazását és függőség-injektáláson keresztüli integrálását.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

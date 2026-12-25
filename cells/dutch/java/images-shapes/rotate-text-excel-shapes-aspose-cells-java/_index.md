@@ -172,16 +172,20 @@ In deze tutorial hebben we onderzocht hoe je tekst in vormen in Excel kunt bewer
 
 ## FAQ-sectie
 
-1. **Hoe installeer ik Aspose.Cells voor Java?**
-   - Installeer via Maven of Gradle zoals beschreven in het installatiegedeelte.
-2. **Kan ik deze aanpak gebruiken met oudere Excel-formaten?**
-   - Ja, Aspose.Cells ondersteunt meerdere bestandsformaten, waaronder XLS en XLSX.
-3. **Wat als mijn vormen elkaar overlappen na aanpassingen aan de tekstrotatie?**
-   - Pas de vormeigenschappen handmatig aan om ervoor te zorgen dat ze elkaar niet overlappen.
-4. **Hoe kan ik tekst met een bepaalde hoek roteren?**
-   - Gebruik `setRotationAngle` op de `TextBody` voor nauwkeurige hoekaanpassingen.
-5. **Is er ondersteuning beschikbaar als ik problemen ondervind?**
-   - Ja, Aspose biedt uitgebreide [steun](https://forum.aspose.com/c/cells/9).
+**Hoe installeer ik Aspose.Cells voor Java?**  
+Installeer via Maven of Gradle zoals beschreven in het installatiegedeelte.
+
+**Kan ik deze aanpak gebruiken met oudere Excel-formaten?**  
+Ja, Aspose.Cells ondersteunt meerdere bestandsformaten, waaronder XLS en XLSX.
+
+**Wat als mijn vormen elkaar overlappen na aanpassingen aan de tekstrotatie?**  
+Pas de vormeigenschappen handmatig aan om ervoor te zorgen dat ze elkaar niet overlappen.
+
+**Hoe kan ik tekst met een bepaalde hoek roteren?**  
+Gebruik `setRotationAngle` op de `TextBody` voor nauwkeurige hoekaanpassingen.
+
+**Is er ondersteuning beschikbaar als ik problemen ondervind?**  
+Ja, Aspose biedt uitgebreide [steun](https://forum.aspose.com/c/cells/9).
 
 ## Bronnen
 

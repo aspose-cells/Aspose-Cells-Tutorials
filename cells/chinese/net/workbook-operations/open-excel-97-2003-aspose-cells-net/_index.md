@@ -152,20 +152,20 @@ Aspose.Cells for .NET 可用于涉及旧版 Excel 数据的各种场景：
 
 ## 常见问题解答部分（H2）
 
-1. **如何将 Excel 97-2003 文件转换为较新的格式？**
-   - 使用 `Workbook.Save` 使用不同的文件格式的方法，例如 `SaveFormat。Xlsx`.
+**如何将 Excel 97-2003 文件转换为较新的格式？**  
+使用 `Workbook.Save` 使用不同的文件格式的方法，例如 `SaveFormat。Xlsx`.
 
-2. **Aspose.Cells 可以处理损坏的 Excel 文件吗？**
-   - 它提供了强大的错误处理，但始终确保处理之前的数据完整性。
+**Aspose.Cells 可以处理损坏的 Excel 文件吗？**  
+它提供了强大的错误处理，但始终确保处理之前的数据完整性。
 
-3. **Aspose.Cells 是否支持多线程？**
-   - 虽然 Aspose.Cells 是线程安全的，但对同一工作簿实例的操作应谨慎管理。
+**Aspose.Cells 是否支持多线程？**  
+虽然 Aspose.Cells 是线程安全的，但对同一工作簿实例的操作应谨慎管理。
 
-4. **使用 Aspose.Cells 打开 Excel 文件时常见问题有哪些？**
-   - 不正确的文件路径和不支持的格式可能会导致错误；确保正确 `LoadOptions` 被使用。
+**使用 Aspose.Cells 打开 Excel 文件时常见问题有哪些？**  
+不正确的文件路径和不支持的格式可能会导致错误；确保正确 `LoadOptions` 被使用。
 
-5. **如何将试用许可证升级为完整版本？**
-   - 访问 [Aspose 的购买页面](https://purchase.aspose.com/buy) 购买许可证或联系销售人员了解更多详细信息。
+**如何将试用许可证升级为完整版本？**  
+访问 [Aspose 的购买页面](https://purchase.aspose.com/buy) 购买许可证或联系销售人员了解更多详细信息。
 
 ## 资源
 

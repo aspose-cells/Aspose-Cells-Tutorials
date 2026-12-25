@@ -151,20 +151,20 @@ Try implementing these solutions to see how they can streamline your Excel-relat
 
 ## FAQ Section
 
-1. **How do I install Aspose.Cells for .NET?**
-   - Install via .NET CLI or Package Manager as described earlier.
+**How do I install Aspose.Cells for .NET?**  
+Install via .NET CLI or Package Manager as described earlier.
 
-2. **Can I use Aspose.Cells without a license?**
-   - Yes, but with limitations. Obtain a trial or temporary license to unlock full features.
+**Can I use Aspose.Cells without a license?**  
+Yes, but with limitations. Obtain a trial or temporary license to unlock full features.
 
-3. **What are common errors when accessing properties?**
-   - Common issues include incorrect file paths and non-existent property names. Ensure your setup is correct before running the code.
+**What are common errors when accessing properties?**  
+Common issues include incorrect file paths and non-existent property names. Ensure your setup is correct before running the code.
 
-4. **How can I integrate Aspose.Cells with other systems?**
-   - It supports integration via APIs, allowing you to connect with databases or web services seamlessly.
+**How can I integrate Aspose.Cells with other systems?**  
+It supports integration via APIs, allowing you to connect with databases or web services seamlessly.
 
-5. **Is there a performance cost when accessing custom properties frequently?**
-   - Accessing custom properties in bulk may have performance implications; optimize by reading once and caching results where possible.
+**Is there a performance cost when accessing custom properties frequently?**  
+Accessing custom properties in bulk may have performance implications; optimize by reading once and caching results where possible.
 
 ## Resources
 - [Aspose.Cells Documentation](https://reference.aspose.com/cells/net/)

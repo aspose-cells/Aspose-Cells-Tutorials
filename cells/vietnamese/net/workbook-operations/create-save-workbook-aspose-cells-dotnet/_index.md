@@ -136,16 +136,21 @@ Bây giờ bạn đã biết cách tạo, tùy chỉnh và lưu sổ làm việc
 Để nâng cao hơn nữa kỹ năng của bạn, hãy khám phá các tính năng bổ sung của Aspose.Cells như tạo biểu đồ, nhập/xuất dữ liệu và các tùy chọn định dạng nâng cao.
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để tôi có thể thêm nhiều nhãn?**
-   - Sử dụng vòng lặp để tạo và cấu hình từng nhãn riêng lẻ.
-2. **Tôi có thể thay đổi định dạng sổ làm việc (ví dụ: XLSX) không?**
-   - Có, hãy chỉ định định dạng mong muốn trong phương pháp lưu như `workbook.Save(OutputDir + "/book1.xlsx");`.
-3. **Nếu sổ làm việc của tôi không được lưu đúng cách thì sao?**
-   - Kiểm tra quyền của tệp và đảm bảo đường dẫn là chính xác.
-4. **Tôi phải xử lý lỗi như thế nào trong quá trình tạo bảng tính?**
-   - Triển khai các khối try-catch để quản lý ngoại lệ một cách khéo léo.
-5. **Aspose.Cells có hỗ trợ các ngôn ngữ khác ngoài C# không?**
-   - Có, nó hỗ trợ nhiều ngôn ngữ tương thích với .NET.
+
+**Làm thế nào để tôi có thể thêm nhiều nhãn?**  
+Sử dụng vòng lặp để tạo và cấu hình từng nhãn riêng lẻ.
+
+**Tôi có thể thay đổi định dạng sổ làm việc (ví dụ: XLSX) không?**  
+Có, hãy chỉ định định dạng mong muốn trong phương pháp lưu như `workbook.Save(OutputDir + "/book1.xlsx");`.
+
+**Nếu sổ làm việc của tôi không được lưu đúng cách thì sao?**  
+Kiểm tra quyền của tệp và đảm bảo đường dẫn là chính xác.
+
+**Tôi phải xử lý lỗi như thế nào trong quá trình tạo bảng tính?**  
+Triển khai các khối try-catch để quản lý ngoại lệ một cách khéo léo.
+
+**Aspose.Cells có hỗ trợ các ngôn ngữ khác ngoài C# không?**  
+Có, nó hỗ trợ nhiều ngôn ngữ tương thích với .NET.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/)

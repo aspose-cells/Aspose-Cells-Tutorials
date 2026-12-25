@@ -169,20 +169,20 @@ Agora você já aprendeu a ler, modificar e escrever tabelas de consulta do Exce
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.Cells para Java?**
-   - Uma biblioteca que permite trabalhar com arquivos do Excel em Java, possibilitando criação, modificação e conversão sem precisar instalar o Microsoft Office.
+**O que é Aspose.Cells para Java?**  
+Uma biblioteca que permite trabalhar com arquivos do Excel em Java, possibilitando criação, modificação e conversão sem precisar instalar o Microsoft Office.
 
-2. **Como instalo o Aspose.Cells para Java usando o Maven?**
-   - Adicione a dependência ao seu `pom.xml` conforme mostrado na seção de configuração acima.
+**Como instalo o Aspose.Cells para Java usando o Maven?**  
+Adicione a dependência ao seu `pom.xml` conforme mostrado na seção de configuração acima.
 
-3. **Posso modificar várias tabelas de consulta de uma só vez?**
-   - Sim, você pode iterar em todas as tabelas de consulta em uma planilha e aplicar alterações programaticamente.
+**Posso modificar várias tabelas de consulta de uma só vez?**  
+Sim, você pode iterar em todas as tabelas de consulta em uma planilha e aplicar alterações programaticamente.
 
-4. **Quais são alguns problemas comuns ao usar o Aspose.Cells?**
-   - Problemas comuns incluem erros de caminho de arquivo ou problemas de licenciamento. Certifique-se de que os caminhos estejam corretos e que a licença esteja definida corretamente.
+**Quais são alguns problemas comuns ao usar o Aspose.Cells?**  
+Problemas comuns incluem erros de caminho de arquivo ou problemas de licenciamento. Certifique-se de que os caminhos estejam corretos e que a licença esteja definida corretamente.
 
-5. **Como obtenho suporte para o Aspose.Cells?**
-   - Visite o [Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9) para fazer perguntas ou pesquisar discussões existentes.
+**Como obtenho suporte para o Aspose.Cells?**  
+Visite o [Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9) para fazer perguntas ou pesquisar discussões existentes.
 
 ## Recursos
 - **Documentação:** Explore guias detalhados em [Documentação do Aspose Cells](https://reference.aspose.com/cells/java/)

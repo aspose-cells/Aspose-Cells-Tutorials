@@ -153,16 +153,20 @@ Siap untuk meningkatkan keamanan dokumen Anda? Mulailah menerapkannya hari ini!
 
 ## GYIK szekció
 
-1. **Untuk apa Aspose.Cells for Java digunakan?**
-   - Aspose.Cells untuk Java adalah pustaka yang dirancang untuk membuat, memodifikasi, dan mengonversi file Excel dalam aplikasi Java.
-2. **Bagaimana cara mengatur dependensi Maven untuk Aspose.Cells?**
-   - Tambahkan yang relevan `<dependency>` masuk ke anda `pom.xml` berkas seperti yang ditunjukkan di atas.
-3. **Bisakah saya menandatangani beberapa dokumen sekaligus dengan XAdES?**
-   - Meskipun tutorial ini mencakup satu dokumen, Anda dapat memperluasnya untuk memproses beberapa file Excel secara batch menggunakan loop dan logika serupa.
-4. **Hol kaphatok támogatást az Aspose.Cells-zel kapcsolatos problémákhoz?**
-   - Látogassa meg a [Aspose fórum](https://forum.aspose.com/c/cells/9) a közösségi és hivatalos támogatásért.
-5. **Apakah ada biaya untuk menggunakan Aspose.Cells?**
-   - Uji coba gratis tersedia, tetapi penggunaan jangka panjang memerlukan pembelian lisensi atau memperoleh lisensi sementara.
+**Untuk apa Aspose.Cells for Java digunakan?**  
+Aspose.Cells untuk Java adalah pustaka yang dirancang untuk membuat, memodifikasi, dan mengonversi file Excel dalam aplikasi Java.
+
+**Bagaimana cara mengatur dependensi Maven untuk Aspose.Cells?**  
+Tambahkan yang relevan `<dependency>` masuk ke anda `pom.xml` berkas seperti yang ditunjukkan di atas.
+
+**Bisakah saya menandatangani beberapa dokumen sekaligus dengan XAdES?**  
+Meskipun tutorial ini mencakup satu dokumen, Anda dapat memperluasnya untuk memproses beberapa file Excel secara batch menggunakan loop dan logika serupa.
+
+**Hol kaphatok támogatást az Aspose.Cells-zel kapcsolatos problémákhoz?**  
+Látogassa meg a [Aspose fórum](https://forum.aspose.com/c/cells/9) a közösségi és hivatalos támogatásért.
+
+**Apakah ada biaya untuk menggunakan Aspose.Cells?**  
+Uji coba gratis tersedia, tetapi penggunaan jangka panjang memerlukan pembelian lisensi atau memperoleh lisensi sementara.
 
 ## Erőforrás
 - Dokumentáció: [Referensi Java Aspose.Cells](https://reference.aspose.com/cells/java/)

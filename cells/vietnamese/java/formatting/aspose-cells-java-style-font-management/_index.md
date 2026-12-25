@@ -136,16 +136,21 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách khởi tạo 
 **Các bước tiếp theo**:Thử nghiệm các tùy chọn kiểu dáng bổ sung hoặc tích hợp Aspose.Cells vào các ứng dụng lớn hơn để xem nó có thể làm được những gì nữa!
 
 ## Phần Câu hỏi thường gặp
-1. **Công dụng chính của Aspose.Cells cho Java là gì?**
-   - Nó cho phép thao tác và quản lý toàn diện các tệp Excel trong các ứng dụng Java.
-2. **Làm thế nào để tôi có thể định dạng nhiều ô cùng một lúc?**
-   - Lặp lại qua các phạm vi ô và áp dụng kiểu theo chương trình.
-3. **Tôi có thể thay đổi kích thước phông chữ bằng Aspose.Cells không?**
-   - Có, truy cập vào `Font` thuộc tính của đối tượng để điều chỉnh kích thước khi cần thiết.
-4. **Nếu tệp Excel của tôi không tải đúng cách thì sao?**
-   - Kiểm tra đường dẫn tệp và đảm bảo bạn đã thiết lập đúng các phụ thuộc.
-5. **Có cách nào để áp dụng kiểu có điều kiện không?**
-   - Sử dụng logic Java để xác định các điều kiện mà theo đó các kiểu sẽ được áp dụng.
+
+**Công dụng chính của Aspose.Cells cho Java là gì?**  
+Nó cho phép thao tác và quản lý toàn diện các tệp Excel trong các ứng dụng Java.
+
+**Làm thế nào để tôi có thể định dạng nhiều ô cùng một lúc?**  
+Lặp lại qua các phạm vi ô và áp dụng kiểu theo chương trình.
+
+**Tôi có thể thay đổi kích thước phông chữ bằng Aspose.Cells không?**  
+Có, truy cập vào `Font` thuộc tính của đối tượng để điều chỉnh kích thước khi cần thiết.
+
+**Nếu tệp Excel của tôi không tải đúng cách thì sao?**  
+Kiểm tra đường dẫn tệp và đảm bảo bạn đã thiết lập đúng các phụ thuộc.
+
+**Có cách nào để áp dụng kiểu có điều kiện không?**  
+Sử dụng logic Java để xác định các điều kiện mà theo đó các kiểu sẽ được áp dụng.
 
 ## Tài nguyên
 Để biết thêm thông tin, hãy tham khảo các nguồn sau:

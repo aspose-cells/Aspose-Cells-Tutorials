@@ -129,20 +129,20 @@ Az útmutató követésével megtanulta, hogyan kezelheti hatékonyan a beágyaz
 
 ## GYIK szekció
 
-1. **Mi az az OLE objektum?**
-   - Az OLE (Object Linking and Embedding) objektum lehetővé teszi tartalom beágyazását olyan alkalmazásokból, mint a PowerPoint, Excel dokumentumokba.
+**Mi az az OLE objektum?**  
+Az OLE (Object Linking and Embedding) objektum lehetővé teszi tartalom beágyazását olyan alkalmazásokból, mint a PowerPoint, Excel dokumentumokba.
 
-2. **Hogyan kezelhetek több OLE objektumot egy munkalapon?**
-   - Ismételje át a `ws.OleObjects` gyűjtemény az egyes beágyazott elemek egyenkénti kezeléséhez.
+**Hogyan kezelhetek több OLE objektumot egy munkalapon?**  
+Ismételje át a `ws.OleObjects` gyűjtemény az egyes beágyazott elemek egyenkénti kezeléséhez.
 
-3. **Mi van, ha a GUID-om helytelen vagy nem ismerte fel?**
-   - Győződjön meg arról, hogy a GUID formátuma megfelel a szabványos konvencióknak, és érvényes alkalmazásazonosítóknak felel meg.
+**Mi van, ha a GUID-om helytelen vagy nem ismerte fel?**  
+Győződjön meg arról, hogy a GUID formátuma megfelel a szabványos konvencióknak, és érvényes alkalmazásazonosítóknak felel meg.
 
-4. **Használhatom az Aspose.Cells-t egy kereskedelmi projektben?**
-   - Igen, miután megvásárolta a szükséges licencet [Aspose vásárlás](https://purchase.aspose.com/buy).
+**Használhatom az Aspose.Cells-t egy kereskedelmi projektben?**  
+Igen, miután megvásárolta a szükséges licencet [Aspose vásárlás](https://purchase.aspose.com/buy).
 
-5. **Hogyan jelenthetek problémákat vagy kérhetek támogatást?**
-   - Látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9) segítségért.
+**Hogyan jelenthetek problémákat vagy kérhetek támogatást?**  
+Látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9) segítségért.
 
 ## Erőforrás
 - **Dokumentáció**Átfogó útmutatók és API-referenciák érhetők el a következő címen: [Aspose dokumentáció](https://reference.aspose.com/cells/net/).

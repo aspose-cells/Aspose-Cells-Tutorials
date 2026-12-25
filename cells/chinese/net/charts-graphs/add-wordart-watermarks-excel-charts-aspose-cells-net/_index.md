@@ -166,16 +166,20 @@ using Aspose.Cells.Drawing;
 
 ## 常见问题解答部分
 
-1. **什么是 Aspose.Cells for .NET？**
-   - 允许开发人员在 .NET 应用程序中创建、操作和转换 Excel 文件的库。
-2. **如何获得 Aspose.Cells 的临时许可证？**
-   - 访问 [Aspose 网站](https://purchase.aspose.com/temporary-license/) 申请临时执照。
-3. **我可以一次向多个图表添加水印吗？**
-   - 是的，循环遍历工作表中的图表并将类似的代码片段应用到每个图表。
-4. **Aspose.Cells 支持保存哪些文件格式？**
-   - 它支持各种 Excel 文件格式，例如 XLSX、XLS、CSV 等。
-5. **如何确保我的水印可见但不具侵入性？**
-   - 调整艺术字的透明度和字体大小，以实现可见性和微妙性的平衡。
+**什么是 Aspose.Cells for .NET？**  
+允许开发人员在 .NET 应用程序中创建、操作和转换 Excel 文件的库。
+
+**如何获得 Aspose.Cells 的临时许可证？**  
+访问 [Aspose 网站](https://purchase.aspose.com/temporary-license/) 申请临时执照。
+
+**我可以一次向多个图表添加水印吗？**  
+是的，循环遍历工作表中的图表并将类似的代码片段应用到每个图表。
+
+**Aspose.Cells 支持保存哪些文件格式？**  
+它支持各种 Excel 文件格式，例如 XLSX、XLS、CSV 等。
+
+**如何确保我的水印可见但不具侵入性？**  
+调整艺术字的透明度和字体大小，以实现可见性和微妙性的平衡。
 
 ## 资源
 - [Aspose.Cells文档](https://reference.aspose.com/cells/net/)

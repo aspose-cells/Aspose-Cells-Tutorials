@@ -127,20 +127,20 @@ Próbáld meg ezeket a lépéseket megvalósítani a saját .NET alkalmazásodba
 
 ## GYIK szekció
 
-1. **Mit jelent, ha egy VBA projektet aláírtak?**
-   - Az aláírt VBA projekt azt jelzi, hogy a kódot digitálisan ellenőrizték, biztosítva az integritást és az eredet megbízhatóságát.
+**Mit jelent, ha egy VBA projektet aláírtak?**  
+Az aláírt VBA projekt azt jelzi, hogy a kódot digitálisan ellenőrizték, biztosítva az integritást és az eredet megbízhatóságát.
 
-2. **Hogyan automatizálhatom az aláírt VBA-projektek ellenőrzését?**
-   - Integrálja ezt az ellenőrzést a build folyamatába vagy a biztonsági auditokba az Aspose.Cells API-jával.
+**Hogyan automatizálhatom az aláírt VBA-projektek ellenőrzését?**  
+Integrálja ezt az ellenőrzést a build folyamatába vagy a biztonsági auditokba az Aspose.Cells API-jával.
 
-3. **Az Aspose.Cells hatékonyan tudja kezelni a nagy Excel fájlokat?**
-   - Igen, megfelelő erőforrás-gazdálkodással úgy tervezték, hogy hatékonyan kezelje a nagy munkafüzeteket.
+**Az Aspose.Cells hatékonyan tudja kezelni a nagy Excel fájlokat?**  
+Igen, megfelelő erőforrás-gazdálkodással úgy tervezték, hogy hatékonyan kezelje a nagy munkafüzeteket.
 
-4. **Szükséges licenc az Aspose.Cells összes funkciójához?**
-   - Néhány speciális funkcióhoz licenc vásárlása szükséges, de számos funkció elérhető az ingyenes próbaverzióban.
+**Szükséges licenc az Aspose.Cells összes funkciójához?**  
+Néhány speciális funkcióhoz licenc vásárlása szükséges, de számos funkció elérhető az ingyenes próbaverzióban.
 
-5. **Hogyan kaphatok támogatást, ha problémákba ütközöm?**
-   - Látogatás [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9) segítségért és hibaelhárítási tippekért.
+**Hogyan kaphatok támogatást, ha problémákba ütközöm?**  
+Látogatás [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9) segítségért és hibaelhárítási tippekért.
 
 ## Erőforrás
 

@@ -178,16 +178,20 @@ In this tutorial, you learned how to load an Excel workbook using Aspose.Cells J
 
 ## FAQ Section
 
-1. **How do I handle large Excel files with Aspose.Cells?**
-   - Use efficient memory management techniques and optimize read/write operations.
-2. **Can I modify an existing Excel file using Aspose.Cells Java?**
-   - Yes, you can load the file, make changes, and save it back to disk seamlessly.
-3. **What are the system requirements for running Aspose.Cells Java?**
-   - A JDK version 8 or higher is recommended alongside your IDE of choice.
-4. **Is there a way to handle errors during workbook loading?**
-   - Implement exception handling around your code to catch and manage any issues effectively.
-5. **How can I check if a named range has external links?**
-   - Use the `getReferredAreas(true)` method and inspect each `ReferredArea` for external links.
+**How do I handle large Excel files with Aspose.Cells?**  
+Use efficient memory management techniques and optimize read/write operations.
+
+**Can I modify an existing Excel file using Aspose.Cells Java?**  
+Yes, you can load the file, make changes, and save it back to disk seamlessly.
+
+**What are the system requirements for running Aspose.Cells Java?**  
+A JDK version 8 or higher is recommended alongside your IDE of choice.
+
+**Is there a way to handle errors during workbook loading?**  
+Implement exception handling around your code to catch and manage any issues effectively.
+
+**How can I check if a named range has external links?**  
+Use the `getReferredAreas(true)` method and inspect each `ReferredArea` for external links.
 
 ## Resources
 - [Aspose.Cells Documentation](https://reference.aspose.com/cells/java)

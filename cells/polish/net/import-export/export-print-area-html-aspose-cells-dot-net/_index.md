@@ -163,20 +163,20 @@ Zrób kolejny krok: wypróbuj wdrożenie tych rozwiązań we własnym środowisk
 
 ## Sekcja FAQ
 
-1. **Jakie są wymagania systemowe dla korzystania z Aspose.Cells z .NET?**
-   - Zgodna wersja .NET Framework (4.7.2+) i Visual Studio lub podobnego środowiska IDE.
-   
-2. **Czy mogę eksportować całe arkusze kalkulacyjne do formatu HTML, a nie tylko obszary wydruku?**
-   - Tak, ustaw `ExportPrintAreaOnly` do fałszu w `HtmlSaveOptions`.
+**Jakie są wymagania systemowe dla korzystania z Aspose.Cells z .NET?**  
+Zgodna wersja .NET Framework (4.7.2+) i Visual Studio lub podobnego środowiska IDE.
 
-3. **Jak mogę obsługiwać duże pliki Excela, nie napotykając problemów z pamięcią?**
-   - Stosuj wydajne techniki przetwarzania danych i zarządzaj zasobami, właściwie rozporządzając obiektami.
+**Czy mogę eksportować całe arkusze kalkulacyjne do formatu HTML, a nie tylko obszary wydruku?**  
+Tak, ustaw `ExportPrintAreaOnly` do fałszu w `HtmlSaveOptions`.
 
-4. **Czy można zastosować niestandardowy styl podczas eksportu HTML?**
-   - Tak, możesz konfigurować style, korzystając z dostępnych właściwości `HtmlSaveOptions`.
+**Jak mogę obsługiwać duże pliki Excela, nie napotykając problemów z pamięcią?**  
+Stosuj wydajne techniki przetwarzania danych i zarządzaj zasobami, właściwie rozporządzając obiektami.
 
-5. **Jakie wsparcie jest dostępne, jeśli napotkam problemy z Aspose.Cells?**
-   - Odwiedź fora Aspose lub zapoznaj się z ich dokumentacją, aby uzyskać pomoc w rozwiązywaniu problemów i wsparcie społeczności.
+**Czy można zastosować niestandardowy styl podczas eksportu HTML?**  
+Tak, możesz konfigurować style, korzystając z dostępnych właściwości `HtmlSaveOptions`.
+
+**Jakie wsparcie jest dostępne, jeśli napotkam problemy z Aspose.Cells?**  
+Odwiedź fora Aspose lub zapoznaj się z ich dokumentacją, aby uzyskać pomoc w rozwiązywaniu problemów i wsparcie społeczności.
 
 ## Zasoby
 

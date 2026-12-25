@@ -163,20 +163,20 @@ Bây giờ bạn đã biết cách xóa một bảng tính theo tên của nó b
 
 ## Phần Câu hỏi thường gặp
 
-1. **Phiên bản mới nhất của Aspose.Cells cho Java là gì?**
-   - Phiên bản 25.3 tính đến thời điểm hiện tại; kiểm tra [Đặt ra](https://reference.aspose.com/cells/java/) để cập nhật.
+**Phiên bản mới nhất của Aspose.Cells cho Java là gì?**  
+Phiên bản 25.3 tính đến thời điểm hiện tại; kiểm tra [Đặt ra](https://reference.aspose.com/cells/java/) để cập nhật.
 
-2. **Tôi phải xử lý ngoại lệ như thế nào khi xóa bảng tính?**
-   - Sử dụng khối try-catch để quản lý `IOException` và các lỗi tiềm ẩn khác.
+**Tôi phải xử lý ngoại lệ như thế nào khi xóa bảng tính?**  
+Sử dụng khối try-catch để quản lý `IOException` và các lỗi tiềm ẩn khác.
 
-3. **Tôi có thể xóa nhiều trang tính trong một thao tác không?**
-   - Có, lặp lại qua bộ sưu tập bảng tính và áp dụng `removeAt()` khi cần thiết.
+**Tôi có thể xóa nhiều trang tính trong một thao tác không?**  
+Có, lặp lại qua bộ sưu tập bảng tính và áp dụng `removeAt()` khi cần thiết.
 
-4. **Aspose.Cells có miễn phí cho mục đích thương mại không?**
-   - Có phiên bản dùng thử; cần có giấy phép để sử dụng cho mục đích thương mại.
+**Aspose.Cells có miễn phí cho mục đích thương mại không?**  
+Có phiên bản dùng thử; cần có giấy phép để sử dụng cho mục đích thương mại.
 
-5. **Tôi có thể tìm thêm tài nguyên về Aspose.Cells ở đâu?**
-   - Thăm nom [Tài liệu Aspose](https://reference.aspose.com/cells/java/) và các nguồn liên kết khác ở trên.
+**Tôi có thể tìm thêm tài nguyên về Aspose.Cells ở đâu?**  
+Thăm nom [Tài liệu Aspose](https://reference.aspose.com/cells/java/) và các nguồn liên kết khác ở trên.
 
 ## Tài nguyên
 

@@ -160,20 +160,21 @@ Al integrar Aspose.Cells para .NET, puede crear y personalizar fácilmente cuadr
 **Llamada a la acción**¡Pruebe implementar estas soluciones en sus proyectos y experimente las capacidades mejoradas de Excel a través de Aspose.Cells!
 
 ## Sección de preguntas frecuentes (H2)
-1. **¿Cómo instalo Aspose.Cells para .NET?**
-   - Utilice la CLI de .NET o el Administrador de paquetes como se muestra arriba para agregarlo a su proyecto.
 
-2. **¿Puedo personalizar las fuentes del cuadro de texto usando Aspose.Cells?**
-   - Sí, puedes configurar propiedades de fuente como color, tamaño y estilo mediante programación.
+**¿Cómo instalo Aspose.Cells para .NET?**  
+Utilice la CLI de .NET o el Administrador de paquetes como se muestra arriba para agregarlo a su proyecto.
 
-3. **¿Qué es PlacementType en Aspose.Cells?**
-   - Define cómo se comporta un cuadro de texto en relación con la hoja de cálculo, como FREE_FLOATING o MOVE_AND_SIZE.
+**¿Puedo personalizar las fuentes del cuadro de texto usando Aspose.Cells?**  
+Sí, puedes configurar propiedades de fuente como color, tamaño y estilo mediante programación.
 
-4. **¿Cómo agrego hipervínculos a los cuadros de texto?**
-   - Usar `addHyperlink` método en el objeto TextBox con la URL deseada.
+**¿Qué es PlacementType en Aspose.Cells?**  
+Define cómo se comporta un cuadro de texto en relación con la hoja de cálculo, como FREE_FLOATING o MOVE_AND_SIZE.
 
-5. **¿Dónde puedo encontrar más ejemplos del uso de Aspose.Cells para .NET?**
-   - Visita el [Documentación de Aspose](https://reference.aspose.com/cells/net/) y explorar varios tutoriales y referencias de API.
+**¿Cómo agrego hipervínculos a los cuadros de texto?**  
+Usar `addHyperlink` método en el objeto TextBox con la URL deseada.
+
+**¿Dónde puedo encontrar más ejemplos del uso de Aspose.Cells para .NET?**  
+Visita el [Documentación de Aspose](https://reference.aspose.com/cells/net/) y explorar varios tutoriales y referencias de API.
 
 ## Recursos
 - **Documentación**: [Documentación de Aspose.Cells](https://reference.aspose.com/cells/net/)

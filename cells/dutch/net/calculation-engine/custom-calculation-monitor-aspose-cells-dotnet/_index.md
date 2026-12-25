@@ -154,20 +154,20 @@ Door deze handleiding te volgen, beschikt u nu over de tools om een aangepaste r
 
 ## FAQ-sectie
 
-1. **Wat is een berekeningsmonitor?**
-   - Een hulpmiddel waarmee u kunt bepalen wanneer Excel-formules opnieuw worden berekend, zodat u deze voor specifieke cellen of werkbladen kunt optimaliseren.
+**Wat is een berekeningsmonitor?**  
+Een hulpmiddel waarmee u kunt bepalen wanneer Excel-formules opnieuw worden berekend, zodat u deze voor specifieke cellen of werkbladen kunt optimaliseren.
 
-2. **Hoe ga ik om met onderbrekingen door meerdere cellen?**
-   - Verleng de `if` toestand in `BeforeCalculate` om extra cellen te matchen met behulp van logische operatoren zoals `||`.
+**Hoe ga ik om met onderbrekingen door meerdere cellen?**  
+Verleng de `if` toestand in `BeforeCalculate` om extra cellen te matchen met behulp van logische operatoren zoals `||`.
 
-3. **Kan Aspose.Cells grote werkmappen efficiënt verwerken?**
-   - Ja, met de juiste geheugenbeheer- en optimalisatietechnieken.
+**Kan Aspose.Cells grote werkmappen efficiënt verwerken?**  
+Ja, met de juiste geheugenbeheer- en optimalisatietechnieken.
 
-4. **Waar kan ik meer voorbeelden vinden van het gebruik van Aspose.Cells?**
-   - De [Aspose-documentatie](https://reference.aspose.com/cells/net/) biedt uitgebreide handleidingen en codevoorbeelden.
+**Waar kan ik meer voorbeelden vinden van het gebruik van Aspose.Cells?**  
+De [Aspose-documentatie](https://reference.aspose.com/cells/net/) biedt uitgebreide handleidingen en codevoorbeelden.
 
-5. **Wat moet ik doen als mijn licentie niet correct is ingesteld?**
-   - Zorg ervoor dat er in uw project correct naar uw licentiebestand wordt verwezen, of vraag een tijdelijke licentie aan voor testen.
+**Wat moet ik doen als mijn licentie niet correct is ingesteld?**  
+Zorg ervoor dat er in uw project correct naar uw licentiebestand wordt verwezen, of vraag een tijdelijke licentie aan voor testen.
 
 ## Bronnen
 - **Documentatie**: [Aspose.Cells .NET-documentatie](https://reference.aspose.com/cells/net/)

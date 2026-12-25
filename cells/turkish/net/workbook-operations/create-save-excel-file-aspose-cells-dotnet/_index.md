@@ -134,20 +134,20 @@ Bu eğitim, Aspose.Cells for .NET kullanarak Excel dosyalarının oluşturulmas�
 
 ## SSS Bölümü
 
-1. **Aspose.Cells for .NET nedir?**
-   - .NET ortamında Excel dosyalarını programlı olarak oluşturmak, değiştirmek ve kaydetmek için bir kütüphane.
+**Aspose.Cells for .NET nedir?**  
+.NET ortamında Excel dosyalarını programlı olarak oluşturmak, değiştirmek ve kaydetmek için bir kütüphane.
 
-2. **Büyük veri kümeleri için Aspose.Cells'i kullanabilir miyim?**
-   - Evet, optimize edilmiş bellek yönetimi özellikleriyle büyük veri kümelerini verimli bir şekilde işleyecek şekilde tasarlanmıştır.
+**Büyük veri kümeleri için Aspose.Cells'i kullanabilir miyim?**  
+Evet, optimize edilmiş bellek yönetimi özellikleriyle büyük veri kümelerini verimli bir şekilde işleyecek şekilde tasarlanmıştır.
 
-3. **Aspose.Cells'i kullanmak ücretsiz mi?**
-   - Değerlendirme için bir deneme sürümü mevcuttur. Tam özellik erişimi için bir lisans gereklidir.
+**Aspose.Cells'i kullanmak ücretsiz mi?**  
+Değerlendirme için bir deneme sürümü mevcuttur. Tam özellik erişimi için bir lisans gereklidir.
 
-4. **Aspose.Cells'i projeme nasıl yüklerim?**
-   - Yukarıda açıklandığı gibi .NET CLI veya Paket Yöneticisini kullanın.
+**Aspose.Cells'i projeme nasıl yüklerim?**  
+Yukarıda açıklandığı gibi .NET CLI veya Paket Yöneticisini kullanın.
 
-5. **Aspose.Cells ile hücre biçimlerini özelleştirebilir miyim?**
-   - Evet, hücreleri biçimlendirmek için stiller, renkler ve yazı tipleri dahil olmak üzere kapsamlı seçenekler mevcuttur.
+**Aspose.Cells ile hücre biçimlerini özelleştirebilir miyim?**  
+Evet, hücreleri biçimlendirmek için stiller, renkler ve yazı tipleri dahil olmak üzere kapsamlı seçenekler mevcuttur.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/)

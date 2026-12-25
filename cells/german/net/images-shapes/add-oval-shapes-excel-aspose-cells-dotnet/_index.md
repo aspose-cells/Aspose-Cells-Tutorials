@@ -215,16 +215,20 @@ In diesem Tutorial haben wir gezeigt, wie Sie mit Aspose.Cells für .NET ovale F
 
 ## FAQ-Bereich
 
-1. **Kann ich Aspose.Cells ohne Lizenz verwenden?**
-   - Ja, allerdings mit Einschränkungen. Zu Testzwecken steht eine Testversion zur Verfügung.
-2. **Wie ändere ich die Farbe einer ovalen Form?**
-   - Verwenden Sie die `FillFormat` Eigenschaft, um die Füllfarbe und den Stil anzupassen.
-3. **Ist es möglich, Text in eine ovale Form einzufügen?**
-   - Ja, Sie können mit der API von Aspose.Cells Textformen in Ovale einfügen.
-4. **Kann ich diesen Vorgang für mehrere Dateien automatisieren?**
-   - Führen Sie unbedingt eine Schleife durch Ihren Dateisatz durch und wenden Sie diese Methoden programmgesteuert an.
-5. **Was sind die Systemanforderungen für die Ausführung von Aspose.Cells?**
-   - Es unterstützt .NET Framework 2.0 und höher, einschließlich .NET Core und .NET 5/6.
+**Kann ich Aspose.Cells ohne Lizenz verwenden?**  
+Ja, allerdings mit Einschränkungen. Zu Testzwecken steht eine Testversion zur Verfügung.
+
+**Wie ändere ich die Farbe einer ovalen Form?**  
+Verwenden Sie die `FillFormat` Eigenschaft, um die Füllfarbe und den Stil anzupassen.
+
+**Ist es möglich, Text in eine ovale Form einzufügen?**  
+Ja, Sie können mit der API von Aspose.Cells Textformen in Ovale einfügen.
+
+**Kann ich diesen Vorgang für mehrere Dateien automatisieren?**  
+Führen Sie unbedingt eine Schleife durch Ihren Dateisatz durch und wenden Sie diese Methoden programmgesteuert an.
+
+**Was sind die Systemanforderungen für die Ausführung von Aspose.Cells?**  
+Es unterstützt .NET Framework 2.0 und höher, einschließlich .NET Core und .NET 5/6.
 
 ## Ressourcen
 - [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/)

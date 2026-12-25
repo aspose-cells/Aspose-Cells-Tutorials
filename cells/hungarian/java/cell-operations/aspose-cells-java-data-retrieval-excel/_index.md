@@ -186,14 +186,6 @@ Már magabiztosan tudod, hogyan kell Excel‑cellák adatát lekérni az Aspose.
 
 **Következő lépések:** Készíts egy kis projektet, amely kombinálja a **retrieve excel data java** funkciót adatbázis‑tárolással, vagy kísérletezz képletek visszaírásával a munkafüzetbe.
 
-## FAQ szekció
-
-1. **Hogyan kezeljem a nagy Excel‑fájlokat?** Használd az Aspose.Cells által biztosított streaming API‑kat a memória‑hatékony feldolgozáshoz.  
-2. **Lekérhetem a képleteket az értékek mellett?** Igen, a `getFormula()` metódussal egy cellán lekérheted a képletet.  
-3. **Mi van, ha az adataim szövegként vannak formázva, de dátumot jelentenek?** Alkalmazz megfelelő parse‑technikákat vagy az Aspose.Cells segédprogramjait a helyes értelmezéshez.  
-4. **Integrálható-e ez a megoldás adatbázisokkal?** Igen, az Excel‑adatok lekérhetők, majd a Java Database Connectivity (JDBC) segítségével tárolhatók vagy módosíthatók.  
-5. **Támogatottak a több szálon futó műveletek?** Az Aspose.Cells szálbiztos, de ügyelj arra, hogy a saját implementációd megfelelően kezelje a párhuzamos hozzáférést.
-
 ## Gyakran Ismételt Kérdések
 
 **Q: Mi a legjobb módja a **read date excel** cellák olvasásának az időzóna‑információ elvesztése nélkül?**  
@@ -210,6 +202,21 @@ A: Maga a könyvtár képes nagy fájlok kezelésére, de használj streaming AP
 
 **Q: Hogyan javíthatom az **aspose cells performance**‑t, ha csak néhány oszlopot olvasok egy hatalmas táblázatból?**  
 A: Használd a `LoadOptions.setLoadFilter(new LoadFilter())` beállítást, hogy megadd a szükséges sorokat/oszlopokat, ezáltal csökkentve az I/O‑t és a memóriaigényt.
+
+**Q: Hogyan kezeljem a nagy Excel‑fájlokat?**  
+Használd az Aspose.Cells által biztosított streaming API‑kat a memória‑hatékony feldolgozáshoz.
+
+**Q: Lekérhetem a képleteket az értékek mellett?**  
+Igen, a `getFormula()` metódussal egy cellán lekérheted a képletet.
+
+**Q: Mi van, ha az adataim szövegként vannak formázva, de dátumot jelentenek?**  
+Alkalmazz megfelelő parse‑technikákat vagy az Aspose.Cells segédprogramjait a helyes értelmezéshez.
+
+**Q: Integrálható-e ez a megoldás adatbázisokkal?**  
+Igen, az Excel‑adatok lekérhetők, majd a Java Database Connectivity (JDBC) segítségével tárolhatók vagy módosíthatók.
+
+**Q: Támogatottak a több szálon futó műveletek?**  
+Az Aspose.Cells szálbiztos, de ügyelj arra, hogy a saját implementációd megfelelően kezelje a párhuzamos hozzáférést.
 
 ## Források
 

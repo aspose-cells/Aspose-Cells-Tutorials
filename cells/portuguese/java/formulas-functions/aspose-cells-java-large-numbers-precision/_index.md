@@ -126,16 +126,21 @@ Neste tutorial, você aprendeu a usar o Aspose.Cells para Java para manter a pre
 Para continuar explorando o que o Aspose.Cells tem a oferecer, considere experimentar diferentes recursos e configurações.
 
 ## Seção de perguntas frequentes
-1. **Qual é o tamanho máximo que o Aspose.Cells pode manipular?**
-   - Aspose.Cells manipula números muito grandes por padrão, desde que caibam no Java `BigDecimal` limites.
-2. **Como posso garantir a compatibilidade entre diferentes sistemas?**
-   - Use sempre a versão mais recente do Aspose.Cells para aproveitar os recursos e atualizações multiplataforma.
-3. **Posso converter HTML com estruturas complexas?**
-   - Sim, Aspose.Cells suporta várias estruturas HTML, mas certifique-se de que seu `HtmlLoadOptions` estão configurados adequadamente.
-4. **E se eu tiver problemas de memória ao processar arquivos grandes?**
-   - Ajuste as configurações de tamanho de heap do Java ou use opções de streaming para processar dados em pedaços menores.
-5. **Há suporte para outros formatos de arquivo além de Excel e HTML?**
-   - Sim, o Aspose.Cells suporta uma ampla variedade de formatos de arquivo, incluindo CSV, PDF e muito mais.
+
+**Qual é o tamanho máximo que o Aspose.Cells pode manipular?**  
+Aspose.Cells manipula números muito grandes por padrão, desde que caibam no Java `BigDecimal` limites.
+
+**Como posso garantir a compatibilidade entre diferentes sistemas?**  
+Use sempre a versão mais recente do Aspose.Cells para aproveitar os recursos e atualizações multiplataforma.
+
+**Posso converter HTML com estruturas complexas?**  
+Sim, Aspose.Cells suporta várias estruturas HTML, mas certifique-se de que seu `HtmlLoadOptions` estão configurados adequadamente.
+
+**E se eu tiver problemas de memória ao processar arquivos grandes?**  
+Ajuste as configurações de tamanho de heap do Java ou use opções de streaming para processar dados em pedaços menores.
+
+**Há suporte para outros formatos de arquivo além de Excel e HTML?**  
+Sim, o Aspose.Cells suporta uma ampla variedade de formatos de arquivo, incluindo CSV, PDF e muito mais.
 
 ## Recursos
 - **Documentação**: [Referência Java Aspose.Cells](https://reference.aspose.com/cells/java/)

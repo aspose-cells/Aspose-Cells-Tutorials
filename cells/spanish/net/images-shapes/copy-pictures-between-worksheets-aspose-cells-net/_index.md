@@ -136,20 +136,21 @@ Exploramos cómo copiar imágenes entre hojas de cálculo de Excel con Aspose.Ce
 ¿Listo para probarlo? ¡Implementa esta solución en tu próximo proyecto y descubre cómo optimiza tu flujo de trabajo!
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo puedo manejar varias imágenes a la vez?**
-   - Iterar sobre el `Pictures` Colección de una hoja de trabajo para gestionar cada imagen individualmente.
 
-2. **¿Qué pasa si no se encuentra mi imagen de origen?**
-   - Asegúrese de que la hoja de trabajo y el índice especificados existan dentro de su libro de trabajo.
+**¿Cómo puedo manejar varias imágenes a la vez?**  
+Iterar sobre el `Pictures` Colección de una hoja de trabajo para gestionar cada imagen individualmente.
 
-3. **¿Puede este método funcionar con proyectos .NET Core?**
-   - Sí, Aspose.Cells para .NET es compatible con .NET Framework y .NET Core/5+.
+**¿Qué pasa si no se encuentra mi imagen de origen?**  
+Asegúrese de que la hoja de trabajo y el índice especificados existan dentro de su libro de trabajo.
 
-4. **¿Es posible copiar imágenes sin escalarlas?**
-   - Colocar `WidthScale` y `HeightScale` parámetros al 100% si desea que el tamaño de la imagen no cambie.
+**¿Puede este método funcionar con proyectos .NET Core?**  
+Sí, Aspose.Cells para .NET es compatible con .NET Framework y .NET Core/5+.
 
-5. **¿Cómo integro esta funcionalidad con otros sistemas?**
-   - Aspose.Cells se puede utilizar junto con API o bases de datos para automatizar tareas de Excel basadas en datos.
+**¿Es posible copiar imágenes sin escalarlas?**  
+Colocar `WidthScale` y `HeightScale` parámetros al 100% si desea que el tamaño de la imagen no cambie.
+
+**¿Cómo integro esta funcionalidad con otros sistemas?**  
+Aspose.Cells se puede utilizar junto con API o bases de datos para automatizar tareas de Excel basadas en datos.
 
 ## Recursos
 - [Documentación de Aspose.Cells](https://reference.aspose.com/cells/net/)

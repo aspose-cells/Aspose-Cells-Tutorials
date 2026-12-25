@@ -145,20 +145,21 @@ den här handledningen har du lärt dig hur du utnyttjar kraften i Aspose.Cells 
 Redo att ta dina Excel-kunskaper till nästa nivå? Försök att implementera dessa lösningar i dina projekt idag!
 
 ## Vanliga frågor (H2)
-1. **Vad används Aspose.Cells för .NET till?**
-   - Det är ett bibliotek för att hantera och manipulera Excel-filer programmatiskt.
 
-2. **Kan jag visa formler för endast specifika celler istället för ett helt kalkylblad?**
-   - Ja, genom att ställa in `ShowFormulas` på enskilda cellområden inom kalkylbladsobjektet.
+**Vad används Aspose.Cells för .NET till?**  
+Det är ett bibliotek för att hantera och manipulera Excel-filer programmatiskt.
 
-3. **Hur hanterar jag stora Excel-filer med Aspose.Cells?**
-   - Optimera minnesanvändningen genom att bearbeta data i bitar och frigöra resurser snabbt.
+**Kan jag visa formler för endast specifika celler istället för ett helt kalkylblad?**  
+Ja, genom att ställa in `ShowFormulas` på enskilda cellområden inom kalkylbladsobjektet.
 
-4. **Finns det något sätt att återställa formlernas synlighet till värden?**
-   - Enkelt inställt `worksheet.ShowFormulas = false;` att gömma dem igen.
+**Hur hanterar jag stora Excel-filer med Aspose.Cells?**  
+Optimera minnesanvändningen genom att bearbeta data i bitar och frigöra resurser snabbt.
 
-5. **Vilka är några vanliga problem när man laddar arbetsböcker?**
-   - Se till att filsökvägarna är korrekta och hantera undantag som `FileNotFoundException`.
+**Finns det något sätt att återställa formlernas synlighet till värden?**  
+Enkelt inställt `worksheet.ShowFormulas = false;` att gömma dem igen.
+
+**Vilka är några vanliga problem när man laddar arbetsböcker?**  
+Se till att filsökvägarna är korrekta och hantera undantag som `FileNotFoundException`.
 
 ## Resurser
 - [Aspose.Cells .NET-dokumentation](https://reference.aspose.com/cells/net/)

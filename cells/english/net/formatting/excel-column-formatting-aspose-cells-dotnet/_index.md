@@ -168,16 +168,21 @@ You’ve now mastered the art of column formatting in Excel using Aspose.Cells f
 **Call-to-action:** Try implementing these techniques in your projects to elevate your data presentation game!
 
 ## FAQ Section
-1. **How do I apply multiple styles at once?**
-   - Use the `StyleFlag` class to specify which style attributes you wish to apply collectively.
-2. **Can Aspose.Cells format rows as well as columns?**
-   - Yes, similar methods are available for row formatting using the `Cells.Rows` collection.
-3. **Is it possible to save files in formats other than .xls?**
-   - Absolutely! Aspose.Cells supports various Excel formats like .xlsx and .xlsm, among others.
-4. **What if I encounter an error during installation?**
-   - Ensure your project targets a compatible .NET framework version, and check for any package conflicts or network issues.
-5. **How can I customize cell borders further?**
-   - Explore `BorderType` options like TopBorder, LeftBorder, etc., to apply different styles on various sides of the cells.
+
+**How do I apply multiple styles at once?**  
+Use the `StyleFlag` class to specify which style attributes you wish to apply collectively.
+
+**Can Aspose.Cells format rows as well as columns?**  
+Yes, similar methods are available for row formatting using the `Cells.Rows` collection.
+
+**Is it possible to save files in formats other than .xls?**  
+Absolutely! Aspose.Cells supports various Excel formats like .xlsx and .xlsm, among others.
+
+**What if I encounter an error during installation?**  
+Ensure your project targets a compatible .NET framework version, and check for any package conflicts or network issues.
+
+**How can I customize cell borders further?**  
+Explore `BorderType` options like TopBorder, LeftBorder, etc., to apply different styles on various sides of the cells.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/cells/net/)

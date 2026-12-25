@@ -176,20 +176,20 @@ Bu kılavuz boyunca, Excel dosyalarını XPS biçimine dönüştürmek için Asp
 
 ## SSS Bölümü
 
-1. **XPS ile PDF arasındaki fark nedir?**
-   - Her ikisi de sabit düzenli belge biçimleridir, ancak XPS, Windows'un yazdırma mimarisine daha yakındır.
+**XPS ile PDF arasındaki fark nedir?**  
+Her ikisi de sabit düzenli belge biçimleridir, ancak XPS, Windows'un yazdırma mimarisine daha yakındır.
 
-2. **Aspose.Cells kullanarak Excel'i diğer resim formatlarına dönüştürebilir miyim?**
-   - Evet, yapılandırabilirsiniz `ImageOrPrintOptions` PNG veya JPEG gibi çeşitli resim formatlarında kaydetmek için.
+**Aspose.Cells kullanarak Excel'i diğer resim formatlarına dönüştürebilir miyim?**  
+Evet, yapılandırabilirsiniz `ImageOrPrintOptions` PNG veya JPEG gibi çeşitli resim formatlarında kaydetmek için.
 
-3. **Büyük ölçekli uygulamalar için lisanslamayı nasıl yaparım?**
-   - Kurumsal kullanım için, ticari bir lisans satın almayı düşünün [Aspose](https://purchase.aspose.com/buy).
+**Büyük ölçekli uygulamalar için lisanslamayı nasıl yaparım?**  
+Kurumsal kullanım için, ticari bir lisans satın almayı düşünün [Aspose](https://purchase.aspose.com/buy).
 
-4. **Büyük çalışma kitaplarını oluştururken herhangi bir sınırlama var mı?**
-   - Çok büyük çalışma kitaplarının işlenmesi, bellek kullanımını etkili bir şekilde yönetmek için optimizasyonlar gerektirebilir.
+**Büyük çalışma kitaplarını oluştururken herhangi bir sınırlama var mı?**  
+Çok büyük çalışma kitaplarının işlenmesi, bellek kullanımını etkili bir şekilde yönetmek için optimizasyonlar gerektirebilir.
 
-5. **Aspose.Cells ile ilgili sorunları nasıl giderebilirim?**
-   - Kapsamlı belgelere bakın veya [Aspose topluluk forumu](https://forum.aspose.com/c/cells/9) destek için.
+**Aspose.Cells ile ilgili sorunları nasıl giderebilirim?**  
+Kapsamlı belgelere bakın veya [Aspose topluluk forumu](https://forum.aspose.com/c/cells/9) destek için.
 
 ## Kaynaklar
 

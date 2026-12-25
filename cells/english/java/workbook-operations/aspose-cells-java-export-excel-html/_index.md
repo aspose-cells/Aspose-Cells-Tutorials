@@ -153,20 +153,20 @@ We encourage you to try out this solution in your projects and share your experi
 
 ## FAQ Section
 
-1. **How do I obtain a temporary license for Aspose.Cells?**
-   - Visit the [Temporary License Page](https://purchase.aspose.com/temporary-license/) to request it.
-   
-2. **Can I export worksheets from an Excel file stored on a network drive?**
-   - Yes, provide the correct path in your code when accessing files.
+**How do I obtain a temporary license for Aspose.Cells?**  
+Visit the [Temporary License Page](https://purchase.aspose.com/temporary-license/) to request it.
 
-3. **What if my exported HTML doesn't retain formatting?**
-   - Check that you've applied all necessary styles and formats before exporting.
+**Can I export worksheets from an Excel file stored on a network drive?**  
+Yes, provide the correct path in your code when accessing files.
 
-4. **Is there support for Java 8 or newer versions?**
-   - Aspose.Cells supports Java 8 and later, ensuring compatibility with modern environments.
+**What if my exported HTML doesn't retain formatting?**  
+Check that you've applied all necessary styles and formats before exporting.
 
-5. **How can I handle large files efficiently?**
-   - Use streaming APIs provided by Aspose to manage memory usage effectively.
+**Is there support for Java 8 or newer versions?**  
+Aspose.Cells supports Java 8 and later, ensuring compatibility with modern environments.
+
+**How can I handle large files efficiently?**  
+Use streaming APIs provided by Aspose to manage memory usage effectively.
 
 ## Resources
 

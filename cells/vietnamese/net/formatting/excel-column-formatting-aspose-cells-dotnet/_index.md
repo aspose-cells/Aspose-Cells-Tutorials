@@ -163,16 +163,21 @@ Bây giờ bạn đã thành thạo nghệ thuật định dạng cột trong Ex
 **Kêu gọi hành động:** Hãy thử áp dụng các kỹ thuật này vào dự án của bạn để nâng cao khả năng trình bày dữ liệu!
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để áp dụng nhiều kiểu cùng một lúc?**
-   - Sử dụng `StyleFlag` lớp để chỉ định các thuộc tính kiểu mà bạn muốn áp dụng chung.
-2. **Aspose.Cells có thể định dạng cả hàng và cột không?**
-   - Có, các phương pháp tương tự có sẵn để định dạng hàng bằng cách sử dụng `Cells.Rows` bộ sưu tập.
-3. **Có thể lưu file ở định dạng khác ngoài .xls không?**
-   - Chắc chắn rồi! Aspose.Cells hỗ trợ nhiều định dạng Excel như .xlsx và .xlsm, cùng nhiều định dạng khác.
-4. **Tôi phải làm sao nếu gặp lỗi trong quá trình cài đặt?**
-   - Đảm bảo dự án của bạn hướng đến phiên bản .NET framework tương thích và kiểm tra xem có bất kỳ xung đột gói hoặc sự cố mạng nào không.
-5. **Tôi có thể tùy chỉnh thêm đường viền ô bằng cách nào?**
-   - Khám phá `BorderType` các tùy chọn như TopBorder, LeftBorder, v.v., để áp dụng các kiểu khác nhau ở nhiều mặt khác nhau của ô.
+
+**Làm thế nào để áp dụng nhiều kiểu cùng một lúc?**  
+Sử dụng `StyleFlag` lớp để chỉ định các thuộc tính kiểu mà bạn muốn áp dụng chung.
+
+**Aspose.Cells có thể định dạng cả hàng và cột không?**  
+Có, các phương pháp tương tự có sẵn để định dạng hàng bằng cách sử dụng `Cells.Rows` bộ sưu tập.
+
+**Có thể lưu file ở định dạng khác ngoài .xls không?**  
+Chắc chắn rồi! Aspose.Cells hỗ trợ nhiều định dạng Excel như .xlsx và .xlsm, cùng nhiều định dạng khác.
+
+**Tôi phải làm sao nếu gặp lỗi trong quá trình cài đặt?**  
+Đảm bảo dự án của bạn hướng đến phiên bản .NET framework tương thích và kiểm tra xem có bất kỳ xung đột gói hoặc sự cố mạng nào không.
+
+**Tôi có thể tùy chỉnh thêm đường viền ô bằng cách nào?**  
+Khám phá `BorderType` các tùy chọn như TopBorder, LeftBorder, v.v., để áp dụng các kiểu khác nhau ở nhiều mặt khác nhau của ô.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/cells/net/)

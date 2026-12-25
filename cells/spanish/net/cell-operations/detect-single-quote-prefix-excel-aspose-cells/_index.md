@@ -121,16 +121,21 @@ Ya aprendió a detectar valores de celda con comillas simples como prefijo usand
 **Llamada a la acción:** ¡Pruebe implementar esta solución en su próximo proyecto para gestionar valores de celdas prefijados sin problemas!
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es un prefijo de comillas simples?**
-   - Una comilla simple al comienzo del texto en Excel evita que este se reconozca como una fórmula.
-2. **¿Cómo detecta Aspose.Cells estos prefijos?**
-   - Se utiliza el `QuotePrefix` propiedad dentro del estilo de la celda para identificar valores prefijados.
-3. **¿Puedo utilizar este método para datos numéricos?**
-   - Si bien puedes comprobarlo, las comillas simples se utilizan normalmente con el texto para evitar que Excel lo interprete como una fórmula.
-4. **¿Qué pasa si mi versión de Aspose.Cells no está actualizada?**
-   - Busque actualizaciones a través de NuGet y asegúrese de la compatibilidad con la configuración de su proyecto.
-5. **¿Dónde puedo encontrar más ejemplos?**
-   - Visita [Documentación de Aspose](https://reference.aspose.com/cells/net/) para guías y tutoriales completos.
+
+**¿Qué es un prefijo de comillas simples?**  
+Una comilla simple al comienzo del texto en Excel evita que este se reconozca como una fórmula.
+
+**¿Cómo detecta Aspose.Cells estos prefijos?**  
+Se utiliza el `QuotePrefix` propiedad dentro del estilo de la celda para identificar valores prefijados.
+
+**¿Puedo utilizar este método para datos numéricos?**  
+Si bien puedes comprobarlo, las comillas simples se utilizan normalmente con el texto para evitar que Excel lo interprete como una fórmula.
+
+**¿Qué pasa si mi versión de Aspose.Cells no está actualizada?**  
+Busque actualizaciones a través de NuGet y asegúrese de la compatibilidad con la configuración de su proyecto.
+
+**¿Dónde puedo encontrar más ejemplos?**  
+Visita [Documentación de Aspose](https://reference.aspose.com/cells/net/) para guías y tutoriales completos.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/cells/net/)

@@ -134,16 +134,20 @@ Panduan ini telah menunjukkan cara mengekspor data dari Excel menggunakan Aspose
 
 ## GYIK szekció (H2)
 
-1. **Mi az Aspose.Cells?**
-   - Pustaka lengkap untuk mengelola berkas Excel dalam lingkungan .NET.
-2. **Bagaimana cara mendapatkan lisensi uji coba gratis?**
-   - Látogassa meg a [Aspose halaman lisensi sementara](https://purchase.aspose.com/temporary-license/) hogy kérjen egyet.
-3. **Bisakah saya mengekspor data dari beberapa lembar kerja secara bersamaan?**
-   - Ya, ulangi lagi `Workbook.Worksheets` dan menggunakan logika yang sama untuk setiap lembar kerja.
-4. **Format file apa yang didukung oleh Aspose.Cells?**
-   - Mendukung berbagai format termasuk XLS, XLSX, CSV, dan banyak lagi.
-5. **Bagaimana cara menangani pengecualian saat bekerja dengan berkas?**
-   - Terapkan blok try-catch di sekitar operasi file untuk menangani kesalahan dengan baik.
+**Mi az Aspose.Cells?**  
+Pustaka lengkap untuk mengelola berkas Excel dalam lingkungan .NET.
+
+**Bagaimana cara mendapatkan lisensi uji coba gratis?**  
+Látogassa meg a [Aspose halaman lisensi sementara](https://purchase.aspose.com/temporary-license/) hogy kérjen egyet.
+
+**Bisakah saya mengekspor data dari beberapa lembar kerja secara bersamaan?**  
+Ya, ulangi lagi `Workbook.Worksheets` dan menggunakan logika yang sama untuk setiap lembar kerja.
+
+**Format file apa yang didukung oleh Aspose.Cells?**  
+Mendukung berbagai format termasuk XLS, XLSX, CSV, dan banyak lagi.
+
+**Bagaimana cara menangani pengecualian saat bekerja dengan berkas?**  
+Terapkan blok try-catch di sekitar operasi file untuk menangani kesalahan dengan baik.
 
 ## Sumber Daya (H2)
 

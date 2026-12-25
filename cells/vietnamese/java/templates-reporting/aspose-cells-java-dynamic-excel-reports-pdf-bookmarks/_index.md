@@ -175,16 +175,21 @@ Hướng dẫn này đề cập đến các khía cạnh chính của việc qu�
 Để khám phá sâu hơn, hãy cân nhắc tìm hiểu sâu hơn về các tính năng nâng cao hơn như thao tác biểu đồ hoặc kiểu tùy chỉnh trong Aspose.Cells. Sẵn sàng thực hiện bước tiếp theo? Triển khai các kỹ thuật này vào dự án của bạn ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để thiết lập Aspose.Cells cho Java với Gradle?**
-   - Bao gồm `implementation 'com.aspose:aspose-cells:25.3'` trong bạn `build.gradle`.
-2. **Tôi có thể sử dụng Aspose.Cells mà không cần giấy phép không?**
-   - Có, nhưng đầu ra sẽ có giới hạn đánh giá. Hãy xin giấy phép tạm thời hoặc đầy đủ để có chức năng không bị hạn chế.
-3. **Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả?**
-   - Xử lý dữ liệu thành các phần nhỏ hơn và tận dụng tính năng thu gom rác của Java để quản lý việc sử dụng bộ nhớ hiệu quả.
-4. **Những biện pháp tốt nhất để quản lý bảng tính là gì?**
-   - Sử dụng tên có ý nghĩa và sắp xếp trang tính một cách hợp lý để tăng khả năng đọc và truy cập.
-5. **Có thể chỉ xuất những trang cụ thể dưới dạng PDF không?**
-   - Có, cấu hình `PdfSaveOptions` để chỉ định phạm vi trang hoặc dấu trang dẫn đến các phần cụ thể trong sổ làm việc của bạn.
+
+**Làm thế nào để thiết lập Aspose.Cells cho Java với Gradle?**  
+Bao gồm `implementation 'com.aspose:aspose-cells:25.3'` trong bạn `build.gradle`.
+
+**Tôi có thể sử dụng Aspose.Cells mà không cần giấy phép không?**  
+Có, nhưng đầu ra sẽ có giới hạn đánh giá. Hãy xin giấy phép tạm thời hoặc đầy đủ để có chức năng không bị hạn chế.
+
+**Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả?**  
+Xử lý dữ liệu thành các phần nhỏ hơn và tận dụng tính năng thu gom rác của Java để quản lý việc sử dụng bộ nhớ hiệu quả.
+
+**Những biện pháp tốt nhất để quản lý bảng tính là gì?**  
+Sử dụng tên có ý nghĩa và sắp xếp trang tính một cách hợp lý để tăng khả năng đọc và truy cập.
+
+**Có thể chỉ xuất những trang cụ thể dưới dạng PDF không?**  
+Có, cấu hình `PdfSaveOptions` để chỉ định phạm vi trang hoặc dấu trang dẫn đến các phần cụ thể trong sổ làm việc của bạn.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/java/)

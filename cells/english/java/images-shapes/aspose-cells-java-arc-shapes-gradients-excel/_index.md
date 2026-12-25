@@ -175,16 +175,21 @@ You've now learned how to add arc shapes with gradient fills in Excel using Aspo
 **Next Steps:** Experiment by adding different shapes or integrating your Excel files into larger projects.
 
 ## FAQ Section
-1. **How do I start using Aspose.Cells for Java?**
-   - Install the library via Maven/Gradle and apply a license if necessary.
-2. **Can I add other shapes besides arcs?**
-   - Yes, explore `MsoDrawingType` for various options.
-3. **What are the best practices for managing large Excel files?**
-   - Use streaming APIs to handle data efficiently.
-4. **How can I customize gradients further?**
-   - Experiment with different gradient styles and color stops.
-5. **Is Aspose.Cells Java free to use?**
-   - A trial version is available, but a license may be required for full functionality.
+
+**How do I start using Aspose.Cells for Java?**  
+Install the library via Maven/Gradle and apply a license if necessary.
+
+**Can I add other shapes besides arcs?**  
+Yes, explore `MsoDrawingType` for various options.
+
+**What are the best practices for managing large Excel files?**  
+Use streaming APIs to handle data efficiently.
+
+**How can I customize gradients further?**  
+Experiment with different gradient styles and color stops.
+
+**Is Aspose.Cells Java free to use?**  
+A trial version is available, but a license may be required for full functionality.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/cells/java/)

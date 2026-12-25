@@ -137,20 +137,20 @@ Essayez d’implémenter cette solution dans votre prochain projet pour découvr
 
 ## Section FAQ
 
-1. **Puis-je utiliser Aspose.Cells gratuitement ?**
-   - Oui, une version d'essai gratuite est disponible [ici](https://releases.aspose.com/cells/net/).
+**Puis-je utiliser Aspose.Cells gratuitement ?**  
+Oui, une version d'essai gratuite est disponible [ici](https://releases.aspose.com/cells/net/).
 
-2. **Quels formats Aspose.Cells peut-il gérer en dehors de XLSX ?**
-   - Il prend en charge divers formats, notamment CSV, PDF, etc.
+**Quels formats Aspose.Cells peut-il gérer en dehors de XLSX ?**  
+Il prend en charge divers formats, notamment CSV, PDF, etc.
 
-3. **Aspose.Cells est-il compatible avec toutes les versions de .NET ?**
-   - Oui, il est compatible avec .NET Framework et .NET Core.
+**Aspose.Cells est-il compatible avec toutes les versions de .NET ?**  
+Oui, il est compatible avec .NET Framework et .NET Core.
 
-4. **Comment résoudre les erreurs de chargement de fichiers dans Aspose.Cells ?**
-   - Assurez-vous que le chemin du fichier est correct, vérifiez les fonctionnalités non prises en charge dans vos fichiers Excel et vérifiez que vous disposez des autorisations appropriées pour accéder au fichier.
+**Comment résoudre les erreurs de chargement de fichiers dans Aspose.Cells ?**  
+Assurez-vous que le chemin du fichier est correct, vérifiez les fonctionnalités non prises en charge dans vos fichiers Excel et vérifiez que vous disposez des autorisations appropriées pour accéder au fichier.
 
-5. **Quelles sont les fonctionnalités avancées d’Aspose.Cells ?**
-   - Il comprend des fonctionnalités telles que la création de graphiques, le calcul de formules et la validation des données.
+**Quelles sont les fonctionnalités avancées d’Aspose.Cells ?**  
+Il comprend des fonctionnalités telles que la création de graphiques, le calcul de formules et la validation des données.
 
 ## Ressources
 

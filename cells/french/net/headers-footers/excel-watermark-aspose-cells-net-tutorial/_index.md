@@ -144,16 +144,21 @@ En maîtrisant l'utilisation d'Aspose.Cells pour .NET pour ajouter des filigrane
 Explorez d'autres options de personnalisation dans le [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/) ou essayez d'intégrer ces fonctionnalités dans des systèmes plus vastes nécessitant une gestion de documents robuste.
 
 ## Section FAQ
-1. **Comment puis-je modifier le texte du filigrane ?**
-   - Modifier le deuxième paramètre de `AddTextEffect()` méthode avec le texte souhaité.
-2. **Puis-je utiliser différentes polices pour mon filigrane ?**
-   - Oui, spécifiez n'importe quelle police en modifiant le troisième paramètre dans `AddTextEffect()`.
-3. **Que faire si mon fichier Excel est volumineux et que le chargement est lent ?**
-   - Envisagez d’optimiser votre code pour charger uniquement les parties nécessaires du classeur ou d’utiliser les options de réglage des performances disponibles dans Aspose.Cells.
-4. **Est-il possible de supprimer un filigrane ultérieurement ?**
-   - Oui, vous pouvez supprimer des formes de la collection de feuilles de calcul dans laquelle elles résident.
-5. **Comment appliquer cette solution dans le traitement par lots ?**
-   - Parcourez plusieurs classeurs en appliquant une logique similaire dans des boucles ou des tâches asynchrones pour plus d'efficacité.
+
+**Comment puis-je modifier le texte du filigrane ?**  
+Modifier le deuxième paramètre de `AddTextEffect()` méthode avec le texte souhaité.
+
+**Puis-je utiliser différentes polices pour mon filigrane ?**  
+Oui, spécifiez n'importe quelle police en modifiant le troisième paramètre dans `AddTextEffect()`.
+
+**Que faire si mon fichier Excel est volumineux et que le chargement est lent ?**  
+Envisagez d’optimiser votre code pour charger uniquement les parties nécessaires du classeur ou d’utiliser les options de réglage des performances disponibles dans Aspose.Cells.
+
+**Est-il possible de supprimer un filigrane ultérieurement ?**  
+Oui, vous pouvez supprimer des formes de la collection de feuilles de calcul dans laquelle elles résident.
+
+**Comment appliquer cette solution dans le traitement par lots ?**  
+Parcourez plusieurs classeurs en appliquant une logique similaire dans des boucles ou des tâches asynchrones pour plus d'efficacité.
 
 ## Ressources
 - [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/)

@@ -157,16 +157,20 @@ Wdróż to rozwiązanie w swoim kolejnym projekcie, aby usprawnić zadania przet
 
 ## Sekcja FAQ
 
-1. **Jak zastosować formatowanie indeksu dolnego?**
-   - Podobnie jak indeks górny, ustaw `font.setSubscript(true)` o stylu czcionki komórki.
-2. **Czy mogę zmienić rozmiar i kolor czcionki, a także indeks górny?**
-   - Tak, zmodyfikuj inne właściwości `Font` obiekt taki jak `setSize()` Lub `setColor()` przed ustawieniem stylu.
-3. **Co zrobić, jeśli mój skoroszyt nie zapisuje się prawidłowo?**
-   - Upewnij się, że masz uprawnienia do zapisu w katalogu, w którym aplikacja próbuje zapisać plik.
-4. **Jak mogę zastosować indeks górny do zakresu komórek?**
-   - Przejdź przez żądany zakres komórek i zastosuj styl indywidualnie.
-5. **Czy Aspose.Cells jest darmowy?**
-   - Oferuje bezpłatny okres próbny z ograniczeniami. Aby uzyskać pełny dostęp, rozważ zakup licencji.
+**Jak zastosować formatowanie indeksu dolnego?**  
+Podobnie jak indeks górny, ustaw `font.setSubscript(true)` o stylu czcionki komórki.
+
+**Czy mogę zmienić rozmiar i kolor czcionki, a także indeks górny?**  
+Tak, zmodyfikuj inne właściwości `Font` obiekt taki jak `setSize()` Lub `setColor()` przed ustawieniem stylu.
+
+**Co zrobić, jeśli mój skoroszyt nie zapisuje się prawidłowo?**  
+Upewnij się, że masz uprawnienia do zapisu w katalogu, w którym aplikacja próbuje zapisać plik.
+
+**Jak mogę zastosować indeks górny do zakresu komórek?**  
+Przejdź przez żądany zakres komórek i zastosuj styl indywidualnie.
+
+**Czy Aspose.Cells jest darmowy?**  
+Oferuje bezpłatny okres próbny z ograniczeniami. Aby uzyskać pełny dostęp, rozważ zakup licencji.
 
 ## Zasoby
 

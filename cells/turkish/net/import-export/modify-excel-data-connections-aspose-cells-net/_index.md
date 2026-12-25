@@ -144,16 +144,20 @@ Artık Aspose.Cells .NET kullanarak Excel veri bağlantılarını nasıl değiş
 
 ## SSS Bölümü
 
-1. **Birden fazla veri bağlantısını nasıl yönetebilirim?**
-   - Bunlara bir dizin kullanarak erişin, örneğin: `workbook.DataConnections[1]`ve gerekirse tüm bağlantılar üzerinde yineleme yapın.
-2. **Veri kaynağı türünü dinamik olarak değiştirebilir miyim?**
-   - Evet, şu gibi özellikleri ayarlayarak: `ConnectionInfo` Uygulamanızın mantığına göre.
-3. **Veri bağlantısı güncellenmezse ne olur?**
-   - Yolların ve izinlerin doğru olduğundan emin olun; sorun giderme için tüm istisnaları günlüğe kaydedin.
-4. **Bu değişikliklerin toplu işlemlerde otomatikleştirilmesi mümkün müdür?**
-   - Kesinlikle, bu kodu otomatik güncellemeler için toplu komut dosyalarına veya zamanlanmış görevlere entegre edin.
-5. **Aspose.Cells ile ilgili sorunları nasıl giderebilirim?**
-   - Günlük kaydını kapsamlı bir şekilde kullanın ve şuna bakın: [Aspose forumları](https://forum.aspose.com/c/cells/9) Toplum desteği için.
+**Birden fazla veri bağlantısını nasıl yönetebilirim?**  
+Bunlara bir dizin kullanarak erişin, örneğin: `workbook.DataConnections[1]`ve gerekirse tüm bağlantılar üzerinde yineleme yapın.
+
+**Veri kaynağı türünü dinamik olarak değiştirebilir miyim?**  
+Evet, şu gibi özellikleri ayarlayarak: `ConnectionInfo` Uygulamanızın mantığına göre.
+
+**Veri bağlantısı güncellenmezse ne olur?**  
+Yolların ve izinlerin doğru olduğundan emin olun; sorun giderme için tüm istisnaları günlüğe kaydedin.
+
+**Bu değişikliklerin toplu işlemlerde otomatikleştirilmesi mümkün müdür?**  
+Kesinlikle, bu kodu otomatik güncellemeler için toplu komut dosyalarına veya zamanlanmış görevlere entegre edin.
+
+**Aspose.Cells ile ilgili sorunları nasıl giderebilirim?**  
+Günlük kaydını kapsamlı bir şekilde kullanın ve şuna bakın: [Aspose forumları](https://forum.aspose.com/c/cells/9) Toplum desteği için.
 
 ## Kaynaklar
 

@@ -149,16 +149,20 @@ Jelajahi fitur Aspose.Cells lainnya seperti pembuatan bagan, perhitungan rumus, 
 
 ## GYIK szekció
 
-1. **Bagaimana cara mengintegrasikan Aspose.Cells dalam aplikasi Spring Boot?**
-   - Tambahkan ketergantungan ke `pom.xml` dan konfigurasikan dalam lapisan layanan Anda.
-2. **Az Aspose.Cells hatékonyan tudja kezelni a nagy fájlokat?**
-   - Ya, dengan manajemen memori dan API streaming yang tepat, ia dapat memproses kumpulan data besar secara efektif.
-3. **Apa saja masalah umum saat memodifikasi tabel pivot?**
-   - Pastikan bidang data tersedia sebelum menerapkan fungsi; periksa indeks yang benar untuk menghindari kesalahan.
-4. **Apakah ada cara untuk mengotomatiskan pembuatan laporan Excel setiap hari?**
-   - Jadwalkan tugas menggunakan pekerjaan cron atau alat serupa, integrasikan Aspose.Cells dalam skrip ini.
-5. **Bagaimana cara mendapatkan dukungan jika saya mengalami masalah dengan Aspose.Cells?**
-   - Látogassa meg a [Aspose fórum](https://forum.aspose.com/c/cells/9) untuk bantuan masyarakat dan dukungan resmi.
+**Bagaimana cara mengintegrasikan Aspose.Cells dalam aplikasi Spring Boot?**  
+Tambahkan ketergantungan ke `pom.xml` dan konfigurasikan dalam lapisan layanan Anda.
+
+**Az Aspose.Cells hatékonyan tudja kezelni a nagy fájlokat?**  
+Ya, dengan manajemen memori dan API streaming yang tepat, ia dapat memproses kumpulan data besar secara efektif.
+
+**Apa saja masalah umum saat memodifikasi tabel pivot?**  
+Pastikan bidang data tersedia sebelum menerapkan fungsi; periksa indeks yang benar untuk menghindari kesalahan.
+
+**Apakah ada cara untuk mengotomatiskan pembuatan laporan Excel setiap hari?**  
+Jadwalkan tugas menggunakan pekerjaan cron atau alat serupa, integrasikan Aspose.Cells dalam skrip ini.
+
+**Bagaimana cara mendapatkan dukungan jika saya mengalami masalah dengan Aspose.Cells?**  
+Látogassa meg a [Aspose fórum](https://forum.aspose.com/c/cells/9) untuk bantuan masyarakat dan dukungan resmi.
 
 ## Erőforrás
 - **Dokumentáció:** [Referensi Java Aspose.Cells](https://reference.aspose.com/cells/java/)

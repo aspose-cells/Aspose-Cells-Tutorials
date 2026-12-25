@@ -137,20 +137,20 @@ Sẵn sàng áp dụng kiến thức này vào thực tế? Hãy triển khai c�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Điều kiện tiên quyết để sử dụng Aspose.Cells là gì?**
-   - Bạn cần cài đặt .NET và có kiến thức cơ bản về C#.
+**Điều kiện tiên quyết để sử dụng Aspose.Cells là gì?**  
+Bạn cần cài đặt .NET và có kiến thức cơ bản về C#.
 
-2. **Làm thế nào để tôi có được giấy phép dùng thử miễn phí cho Aspose.Cells?**
-   - Thăm nom [Trang dùng thử miễn phí của Aspose](https://releases.aspose.com/cells/net/).
+**Làm thế nào để tôi có được giấy phép dùng thử miễn phí cho Aspose.Cells?**  
+Thăm nom [Trang dùng thử miễn phí của Aspose](https://releases.aspose.com/cells/net/).
 
-3. **Tôi có thể thiết lập kích thước giấy tùy chỉnh bằng Aspose.Cells không?**
-   - Có, bằng cách chỉ định các kích thước tùy chỉnh trong `PageSetup` của cải.
+**Tôi có thể thiết lập kích thước giấy tùy chỉnh bằng Aspose.Cells không?**  
+Có, bằng cách chỉ định các kích thước tùy chỉnh trong `PageSetup` của cải.
 
-4. **Một số vấn đề thường gặp khi thiết lập kích thước trang là gì?**
-   - Đảm bảo sổ làm việc của bạn không bị khóa hoặc bị hỏng và bạn có giấy phép hợp lệ.
+**Một số vấn đề thường gặp khi thiết lập kích thước trang là gì?**  
+Đảm bảo sổ làm việc của bạn không bị khóa hoặc bị hỏng và bạn có giấy phép hợp lệ.
 
-5. **Aspose.Cells xử lý các tệp Excel lớn như thế nào?**
-   - Nó quản lý bộ nhớ hiệu quả, cho phép xử lý trơn tru các tài liệu có kích thước lớn.
+**Aspose.Cells xử lý các tệp Excel lớn như thế nào?**  
+Nó quản lý bộ nhớ hiệu quả, cho phép xử lý trơn tru các tài liệu có kích thước lớn.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/)

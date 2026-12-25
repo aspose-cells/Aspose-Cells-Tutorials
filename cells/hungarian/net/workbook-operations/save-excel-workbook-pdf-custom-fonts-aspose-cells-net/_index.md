@@ -98,16 +98,21 @@ Készségeid további fejlesztéséhez fedezd fel az Aspose.Cells által kínál
 **Következő lépések**Próbáld ki ezt a megoldást a projektjeidben, és kísérletezz az Aspose.Cells által kínált egyéb testreszabási lehetőségekkel.
 
 ## GYIK szekció
-1. **Milyen fájlformátumokat használhatok egyéni betűtípusokhoz?**
-   - támogatott betűtípus-formátumok közé tartoznak a .ttf és .otf fájlok.
-2. **Alkalmazhatom ezeket a beállításokat egyszerre több munkafüzetre is?**
-   - Igen, beállíthatja a `IndividualFontConfigs` egyszer, és újra felhasználható különböző munkafüzetekben.
-3. **Ingyenesen használható az Aspose.Cells?**
-   - Próbaverzió érhető el kiértékelésre. A teljes funkcionalitáshoz licenc szükséges.
-4. **Integrálhatom ezt a funkciót más rendszerekkel?**
-   - Igen, az Aspose.Cells könnyen integrálható a meglévő .NET alkalmazásaiba és munkafolyamataiba.
-5. **Hogyan kezelhetem a betűtípus-licencelési problémákat?**
-   - Győződjön meg arról, hogy rendelkezik a dokumentumokban használt egyéni betűtípusokhoz szükséges licencekkel.
+
+**Milyen fájlformátumokat használhatok egyéni betűtípusokhoz?**  
+támogatott betűtípus-formátumok közé tartoznak a .ttf és .otf fájlok.
+
+**Alkalmazhatom ezeket a beállításokat egyszerre több munkafüzetre is?**  
+Igen, beállíthatja a `IndividualFontConfigs` egyszer, és újra felhasználható különböző munkafüzetekben.
+
+**Ingyenesen használható az Aspose.Cells?**  
+Próbaverzió érhető el kiértékelésre. A teljes funkcionalitáshoz licenc szükséges.
+
+**Integrálhatom ezt a funkciót más rendszerekkel?**  
+Igen, az Aspose.Cells könnyen integrálható a meglévő .NET alkalmazásaiba és munkafolyamataiba.
+
+**Hogyan kezelhetem a betűtípus-licencelési problémákat?**  
+Győződjön meg arról, hogy rendelkezik a dokumentumokban használt egyéni betűtípusokhoz szükséges licencekkel.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

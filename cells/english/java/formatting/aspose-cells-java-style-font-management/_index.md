@@ -141,16 +141,21 @@ By following this guide, you've learned how to initialize a workbook, create sty
 **Next Steps**: Experiment with additional styling options or integrate Aspose.Cells into larger applications to see what else it can do!
 
 ## FAQ Section
-1. **What is the primary use of Aspose.Cells for Java?**
-   - It allows comprehensive manipulation and management of Excel files in Java applications.
-2. **How can I style multiple cells at once?**
-   - Iterate through cell ranges and apply styles programmatically.
-3. **Can I change font size using Aspose.Cells?**
-   - Yes, access the `Font` object's properties to adjust size as needed.
-4. **What if my Excel file doesn't load correctly?**
-   - Check your file path and ensure you've set up dependencies correctly.
-5. **Is there a way to apply styles conditionally?**
-   - Utilize Java logic to determine conditions under which styles should be applied.
+
+**What is the primary use of Aspose.Cells for Java?**  
+It allows comprehensive manipulation and management of Excel files in Java applications.
+
+**How can I style multiple cells at once?**  
+Iterate through cell ranges and apply styles programmatically.
+
+**Can I change font size using Aspose.Cells?**  
+Yes, access the `Font` object's properties to adjust size as needed.
+
+**What if my Excel file doesn't load correctly?**  
+Check your file path and ensure you've set up dependencies correctly.
+
+**Is there a way to apply styles conditionally?**  
+Utilize Java logic to determine conditions under which styles should be applied.
 
 ## Resources
 For more information, refer to these resources:

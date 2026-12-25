@@ -138,16 +138,20 @@ Bu kılavuzu takip ederek, koşullu biçimlendirme yoluyla ters diyagonal çizgi
 
 ## SSS Bölümü
 
-1. **Aspose.Cells for .NET nedir?**
-   - Geliştiricilerin Microsoft Office'i yüklemelerine gerek kalmadan Excel dosyaları oluşturmalarına, değiştirmelerine, dönüştürmelerine ve işlemelerine olanak tanıyan güçlü bir elektronik tablo düzenleme API'sidir.
-2. **Aspose.Cells'i ticari projelerde kullanabilir miyim?**
-   - Evet, uygun lisansı aldıktan sonra ticari olarak kullanabilirsiniz.
-3. **Bir aralıkta birden fazla koşulu nasıl uygularım?**
-   - Birden fazla ekle `FormatCondition` aynı şeye karşı `FormatConditionCollection`.
-4. **Ekleyebileceğim koşullu biçim sayısında bir sınırlama var mı?**
-   - Sınır, öncelikle sisteminizin belleği ve performans yetenekleriyle sınırlıdır.
-5. **Aspose.Cells özelliklerinin daha fazla örneğini nerede bulabilirim?**
-   - Çıkış yapmak [Aspose'un Belgeleri](https://reference.aspose.com/cells/net/) Kapsamlı kılavuzlar ve örnekler için.
+**Aspose.Cells for .NET nedir?**  
+Geliştiricilerin Microsoft Office'i yüklemelerine gerek kalmadan Excel dosyaları oluşturmalarına, değiştirmelerine, dönüştürmelerine ve işlemelerine olanak tanıyan güçlü bir elektronik tablo düzenleme API'sidir.
+
+**Aspose.Cells'i ticari projelerde kullanabilir miyim?**  
+Evet, uygun lisansı aldıktan sonra ticari olarak kullanabilirsiniz.
+
+**Bir aralıkta birden fazla koşulu nasıl uygularım?**  
+Birden fazla ekle `FormatCondition` aynı şeye karşı `FormatConditionCollection`.
+
+**Ekleyebileceğim koşullu biçim sayısında bir sınırlama var mı?**  
+Sınır, öncelikle sisteminizin belleği ve performans yetenekleriyle sınırlıdır.
+
+**Aspose.Cells özelliklerinin daha fazla örneğini nerede bulabilirim?**  
+Çıkış yapmak [Aspose'un Belgeleri](https://reference.aspose.com/cells/net/) Kapsamlı kılavuzlar ve örnekler için.
 
 ## Kaynaklar
 

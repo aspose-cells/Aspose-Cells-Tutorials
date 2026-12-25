@@ -163,20 +163,20 @@ Give it a try and see how customized consolidation names can improve your data p
 
 ## FAQ Section
 
-1. **What is Aspose.Cells?**  
-   Aspose.Cells is a powerful library that enables developers to work with Excel files programmatically without needing Microsoft Office installed.
+**What is Aspose.Cells?**  
+Aspose.Cells is a powerful library that enables developers to work with Excel files programmatically without needing Microsoft Office installed.
 
-2. **Can I customize other function names?**  
-   Yes, you can extend the `GlobalizationSettings` class further to customize additional functions as needed.
+**Can I customize other function names?**  
+Yes, you can extend the `GlobalizationSettings` class further to customize additional functions as needed.
 
-3. **How do I handle large datasets efficiently?**  
-   Monitor memory usage and adjust JVM settings for optimal performance when processing large Excel files.
+**How do I handle large datasets efficiently?**  
+Monitor memory usage and adjust JVM settings for optimal performance when processing large Excel files.
 
-4. **Is there a limit to customizing names in Aspose.Cells?**  
-   Customizations are subject to the available methods within `GlobalizationSettings`. Always check the latest documentation for updates.
+**Is there a limit to customizing names in Aspose.Cells?**  
+Customizations are subject to the available methods within `GlobalizationSettings`. Always check the latest documentation for updates.
 
-5. **What if my license doesn't apply immediately?**  
-   Ensure your license file is correctly located and accessible by your application's runtime environment.
+**What if my license doesn't apply immediately?**  
+Ensure your license file is correctly located and accessible by your application's runtime environment.
 
 ## Resources
 

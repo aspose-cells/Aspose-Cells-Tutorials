@@ -129,15 +129,20 @@ Um die Funktionen weiter zu erkunden, können Sie mit anderen Funktionen von Asp
 **Nächste Schritte**Versuchen Sie, diese Schritte in einem Projekt umzusetzen, um zu sehen, wie sie die Effizienz steigern!
 
 ## FAQ-Bereich
-1. **Was ist die neueste Version von Aspose.Cells für Java?**
+
+**Was ist die neueste Version von Aspose.Cells für Java?**  
 Die aktuellste stabile Version ist zum Zeitpunkt des Schreibens dieses Artikels die Version 25.3. Überprüfen Sie immer [Asposes Downloads](https://releases.aspose.com/cells/java/) für Updates.
-2. **Kann ich Druckereinstellungen ohne Lizenz entfernen?**
+
+**Kann ich Druckereinstellungen ohne Lizenz entfernen?**  
 Ja, Sie können die kostenlose Testversion zum Testen und Entwickeln Ihrer Anwendung verwenden, allerdings mit Einschränkungen.
-3. **Wie gehe ich mit Fehlern beim Laden von Arbeitsmappen um?**
+
+**Wie gehe ich mit Fehlern beim Laden von Arbeitsmappen um?**  
 Verwenden Sie Try-Catch-Blöcke um Ihren Arbeitsmappeninitialisierungscode, um Ausnahmen ordnungsgemäß zu verwalten.
-4. **Welche Probleme treten häufig beim Entfernen von Druckereinstellungen auf?**
+
+**Welche Probleme treten häufig beim Entfernen von Druckereinstellungen auf?**  
 Stellen Sie sicher, dass die Arbeitsblätter über definierte Seiteneinstellungen verfügen, bevor Sie Änderungen vornehmen.
-5. **Kann Aspose.Cells für andere Dateiformate verwendet werden?**
+
+**Kann Aspose.Cells für andere Dateiformate verwendet werden?**  
 Absolut! Es unterstützt verschiedene Formate, darunter XLS, XLSX, CSV und mehr.
 
 ## Ressourcen

@@ -150,16 +150,21 @@ Um noch einen Schritt weiter zu gehen, erkunden Sie die zusätzlichen Sortierfun
 Möchten Sie Ihre Excel-Verarbeitungsfunktionen verbessern? Probieren Sie diese Lösung noch heute aus!
 
 ## FAQ-Bereich
-1. **Wie sortiere ich nach mehreren Spalten in unterschiedlicher Reihenfolge?**
-   - Verwenden Sie die `addKey` Methode mehrmals mit unterschiedlichen Parametern, um jedes Sortierkriterium zu definieren.
-2. **Kann ich Aspose.Cells für Java ohne Lizenz verwenden?**
-   - Ja, aber es arbeitet im Auswertungsmodus mit Einschränkungen hinsichtlich der Anzahl der verarbeiteten Zeilen und Zellen.
-3. **Welche häufigen Fehler treten beim Einrichten von Aspose.Cells mit Maven/Gradle auf?**
-   - Stellen Sie sicher, dass Ihre `pom.xml` oder `build.gradle` Die Datei weist die für Abhängigkeiten angegebene richtige Version auf.
-4. **Wie wende ich eine temporäre Lizenz auf mein Projekt an?**
-   - Laden Sie die temporäre Lizenz herunter von der [Aspose-Website](https://purchase.aspose.com/temporary-license/) und verwenden Sie die `setLicense` Methode wie in der Einrichtungsanleitung gezeigt.
-5. **Ist es möglich, Daten basierend auf anderen Zelleigenschaften zu sortieren?**
-   - Ja, Aspose.Cells unterstützt über seine vielseitige API das Sortieren nach Werten, Schriftarten und sogar benutzerdefinierten Kriterien.
+
+**Wie sortiere ich nach mehreren Spalten in unterschiedlicher Reihenfolge?**  
+Verwenden Sie die `addKey` Methode mehrmals mit unterschiedlichen Parametern, um jedes Sortierkriterium zu definieren.
+
+**Kann ich Aspose.Cells für Java ohne Lizenz verwenden?**  
+Ja, aber es arbeitet im Auswertungsmodus mit Einschränkungen hinsichtlich der Anzahl der verarbeiteten Zeilen und Zellen.
+
+**Welche häufigen Fehler treten beim Einrichten von Aspose.Cells mit Maven/Gradle auf?**  
+Stellen Sie sicher, dass Ihre `pom.xml` oder `build.gradle` Die Datei weist die für Abhängigkeiten angegebene richtige Version auf.
+
+**Wie wende ich eine temporäre Lizenz auf mein Projekt an?**  
+Laden Sie die temporäre Lizenz herunter von der [Aspose-Website](https://purchase.aspose.com/temporary-license/) und verwenden Sie die `setLicense` Methode wie in der Einrichtungsanleitung gezeigt.
+
+**Ist es möglich, Daten basierend auf anderen Zelleigenschaften zu sortieren?**  
+Ja, Aspose.Cells unterstützt über seine vielseitige API das Sortieren nach Werten, Schriftarten und sogar benutzerdefinierten Kriterien.
 
 ## Ressourcen
 - [Aspose.Cells Java-Dokumentation](https://reference.aspose.com/cells/java/)

@@ -168,11 +168,15 @@ Al dominar estas funciones de configuración de impresión con Aspose.Cells Java
 **Próximos pasos**Experimente con diferentes configuraciones para ver cómo afectan sus casos de uso específicos. Considere explorar las funciones más avanzadas disponibles en Aspose.Cells para una mayor personalización.
 
 ## Sección de preguntas frecuentes
-1. **¿Puedo configurar áreas de impresión dinámicamente en función de los datos?**
-   - Sí, puede determinar y configurar programáticamente el área de impresión utilizando lógica basada en datos.
-2. **¿Cómo puedo manejar varias hojas de trabajo con diferentes configuraciones de impresión?**
-   - Puede recorrer cada hoja de trabajo de su libro y aplicar configuraciones de impresión específicas según sea necesario.
-3. **¿Qué pasa si mi documento impreso no se ve bien?**
-   - Verifique las configuraciones de configuración de impresión, como el tamaño de página, la orientación y los márgenes, para asegurarse de que coincidan con sus expectativas.
-4. **¿Es Aspose.Cells adecuado para el procesamiento de Excel a gran escala?**
-   - ¡Por supuesto! Está diseñado para gestionar grandes conjuntos de datos de forma eficiente.
+
+**¿Puedo configurar áreas de impresión dinámicamente en función de los datos?**  
+Sí, puede determinar y configurar programáticamente el área de impresión utilizando lógica basada en datos.
+
+**¿Cómo puedo manejar varias hojas de trabajo con diferentes configuraciones de impresión?**  
+Puede recorrer cada hoja de trabajo de su libro y aplicar configuraciones de impresión específicas según sea necesario.
+
+**¿Qué pasa si mi documento impreso no se ve bien?**  
+Verifique las configuraciones de configuración de impresión, como el tamaño de página, la orientación y los márgenes, para asegurarse de que coincidan con sus expectativas.
+
+**¿Es Aspose.Cells adecuado para el procesamiento de Excel a gran escala?**  
+¡Por supuesto! Está diseñado para gestionar grandes conjuntos de datos de forma eficiente.

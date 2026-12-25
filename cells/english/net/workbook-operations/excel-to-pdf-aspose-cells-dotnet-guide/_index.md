@@ -134,20 +134,20 @@ Ready to try it out? Begin by integrating Aspose.Cells into your next project an
 
 ## FAQ Section
 
-1. **What is the primary use case for Aspose.Cells?**
-   - Converting Excel files to various formats, including PDF.
-   
-2. **Can I convert multiple sheets in a workbook to separate PDF files?**
-   - Yes, by iterating through each sheet and saving them individually.
+**What is the primary use case for Aspose.Cells?**  
+Converting Excel files to various formats, including PDF.
 
-3. **Is it possible to customize the PDF output (e.g., adding watermarks)?**
-   - Aspose.Cells offers customization options such as setting page setup properties before conversion.
+**Can I convert multiple sheets in a workbook to separate PDF files?**  
+Yes, by iterating through each sheet and saving them individually.
 
-4. **How does Aspose.Cells handle large Excel files?**
-   - It efficiently manages memory usage, but performance can be optimized by simplifying your Excel documents where possible.
+**Is it possible to customize the PDF output (e.g., adding watermarks)?**  
+Aspose.Cells offers customization options such as setting page setup properties before conversion.
 
-5. **What are the limitations of using a free trial license?**
-   - The trial version may have restrictions on file size or conversion features; consider obtaining a temporary license for full functionality during testing.
+**How does Aspose.Cells handle large Excel files?**  
+It efficiently manages memory usage, but performance can be optimized by simplifying your Excel documents where possible.
+
+**What are the limitations of using a free trial license?**  
+The trial version may have restrictions on file size or conversion features; consider obtaining a temporary license for full functionality during testing.
 
 ## Resources
 

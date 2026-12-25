@@ -165,16 +165,20 @@ Kísérletezzen különböző `ImageOrPrintOptions` beállításokat, vagy integ
 
 ## GYIK szekció
 
-1. **Használhatom az Aspose.Cells for .NET-et kereskedelmi projektekben?**
-   Igen, de licencet kell vásárolnia. Kezdheti egy ideiglenes licenccel a kiértékeléshez.
-2. **Milyen képformátumokat támogat az Aspose.Cells?**
-   JPEG, PNG, BMP és egyebek. Ellenőrizze a `ImageType` ingatlan a részletekért.
-3. **Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**
-   A memóriahasználat hatékony kezelése érdekében érdemes lehet adattömbökben feldolgozni az adatokat, vagy aszinkron műveleteket használni.
-4. **Ez a módszer képes egyszerre több munkalapot konvertálni?**
-   Igen, végigmehetsz egy munkafüzet összes munkalapján, és alkalmazhatod ugyanazt a renderelési folyamatot.
-5. **Milyen gyakori hibaelhárítási tippeket ismerek az Aspose.Cells .NET problémákhoz?**
-   Győződjön meg arról, hogy a könyvtár verziója naprakész, és ellenőrizze, hogy a fájlelérési utak helyesen vannak-e megadva.
+**Használhatom az Aspose.Cells for .NET-et kereskedelmi projektekben?**  
+Igen, de licencet kell vásárolnia. Kezdheti egy ideiglenes licenccel a kiértékeléshez.
+
+**Milyen képformátumokat támogat az Aspose.Cells?**  
+JPEG, PNG, BMP és egyebek. Ellenőrizze a `ImageType` ingatlan a részletekért.
+
+**Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**  
+A memóriahasználat hatékony kezelése érdekében érdemes lehet adattömbökben feldolgozni az adatokat, vagy aszinkron műveleteket használni.
+
+**Ez a módszer képes egyszerre több munkalapot konvertálni?**  
+Igen, végigmehetsz egy munkafüzet összes munkalapján, és alkalmazhatod ugyanazt a renderelési folyamatot.
+
+**Milyen gyakori hibaelhárítási tippeket ismerek az Aspose.Cells .NET problémákhoz?**  
+Győződjön meg arról, hogy a könyvtár verziója naprakész, és ellenőrizze, hogy a fájlelérési utak helyesen vannak-e megadva.
 
 ## Erőforrás
 - [Aspose dokumentáció](https://reference.aspose.com/cells/net/)

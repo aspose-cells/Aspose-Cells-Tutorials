@@ -196,20 +196,20 @@ Az Aspose.Cells Java-beli elsajátításával megtanultad, hogyan oldhatod fel �
 
 ## GYIK szekció
 
-1. **Maximum hány oszlopot tudok feloldani?**
-   - Legfeljebb 256 oszlop zárolását oldhatja fel egy 0 és 255 közötti ciklussal.
+**Maximum hány oszlopot tudok feloldani?**  
+Legfeljebb 256 oszlop zárolását oldhatja fel egy 0 és 255 közötti ciklussal.
 
-2. **Hogyan alkalmazhatok stílusokat egyszerre több munkalapra?**
-   - Végignézheti a munkafüzet minden egyes munkalapját, és egyenként alkalmazhatja rájuk a kívánt stílusokat.
+**Hogyan alkalmazhatok stílusokat egyszerre több munkalapra?**  
+Végignézheti a munkafüzet minden egyes munkalapját, és egyenként alkalmazhatja rájuk a kívánt stílusokat.
 
-3. **Az Aspose.Cells egyszerre tudja védeni a sorokat és az oszlopokat is?**
-   - Igen, mindkét dimenzióban beállíthatja a védelmet a sorok és oszlopok megfelelő metódusainak használatával.
+**Az Aspose.Cells egyszerre tudja védeni a sorokat és az oszlopokat is?**  
+Igen, mindkét dimenzióban beállíthatja a védelmet a sorok és oszlopok megfelelő metódusainak használatával.
 
-4. **Milyen gyakori buktatók vannak a munkalapok védelme során?**
-   - Ha tovább szeretné korlátozni a hozzáférést, győződjön meg arról, hogy a jelszóvédelem nincs letiltva.
+**Milyen gyakori buktatók vannak a munkalapok védelme során?**  
+Ha tovább szeretné korlátozni a hozzáférést, győződjön meg arról, hogy a jelszóvédelem nincs letiltva.
 
-5. **Hogyan kezeli az Aspose.Cells a nagyméretű Excel fájlokat Java alkalmazásokban?**
-   - Hatékonyan kezeli a memóriát, de érdemes lehet optimalizálni a kódot a nagyon nagy adathalmazok feldolgozási idejének csökkentése érdekében.
+**Hogyan kezeli az Aspose.Cells a nagyméretű Excel fájlokat Java alkalmazásokban?**  
+Hatékonyan kezeli a memóriát, de érdemes lehet optimalizálni a kódot a nagyon nagy adathalmazok feldolgozási idejének csökkentése érdekében.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

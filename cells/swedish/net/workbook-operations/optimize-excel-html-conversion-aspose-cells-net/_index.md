@@ -146,20 +146,20 @@ Redo att testa det? Genom att implementera dessa steg kan du avsevärt förbätt
 
 ## FAQ-sektion
 
-1. **Vad används Aspose.Cells för .NET till?**
-   - Det är ett kraftfullt bibliotek för att hantera och konvertera kalkylbladsfiler i olika format, inklusive HTML.
-   
-2. **Hur kommer jag igång med Aspose.Cells?**
-   - Installera paketet via NuGet eller CLI och konfigurera din miljö enligt beskrivningen.
+**Vad används Aspose.Cells för .NET till?**  
+Det är ett kraftfullt bibliotek för att hantera och konvertera kalkylbladsfiler i olika format, inklusive HTML.
 
-3. **Kan jag konvertera stora Excel-filer till HTML utan prestandaproblem?**
-   - Ja, genom att följa bästa praxis för minneshantering och batchbearbetning.
+**Hur kommer jag igång med Aspose.Cells?**  
+Installera paketet via NuGet eller CLI och konfigurera din miljö enligt beskrivningen.
 
-4. **Vad är skalbara kolumner i HTML-utdata?**
-   - Skalbara kolumner säkerställer att data dynamiskt passar in i olika skärmstorlekar.
+**Kan jag konvertera stora Excel-filer till HTML utan prestandaproblem?**  
+Ja, genom att följa bästa praxis för minneshantering och batchbearbetning.
 
-5. **Hur bäddar jag in bilder som Base64 i min HTML-utdata?**
-   - Uppsättning `ExportImagesAsBase64` till true i din HtmlSaveOptions-konfiguration.
+**Vad är skalbara kolumner i HTML-utdata?**  
+Skalbara kolumner säkerställer att data dynamiskt passar in i olika skärmstorlekar.
+
+**Hur bäddar jag in bilder som Base64 i min HTML-utdata?**  
+Uppsättning `ExportImagesAsBase64` till true i din HtmlSaveOptions-konfiguration.
 
 ## Resurser
 

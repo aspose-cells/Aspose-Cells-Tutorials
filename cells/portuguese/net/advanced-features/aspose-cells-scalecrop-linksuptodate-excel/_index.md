@@ -129,20 +129,20 @@ Seguindo este guia, você aprendeu como usar o Aspose.Cells .NET para definir o 
 
 ## Seção de perguntas frequentes
 
-1. **Para que é usado o Aspose.Cells .NET?**
-   - É uma biblioteca para gerenciar e manipular arquivos do Excel programaticamente, ideal para automatizar tarefas de relatórios.
+**Para que é usado o Aspose.Cells .NET?**  
+É uma biblioteca para gerenciar e manipular arquivos do Excel programaticamente, ideal para automatizar tarefas de relatórios.
 
-2. **Posso usar o Aspose.Cells em projetos comerciais?**
-   - Sim, mas você precisará comprar ou adquirir uma licença apropriada.
+**Posso usar o Aspose.Cells em projetos comerciais?**  
+Sim, mas você precisará comprar ou adquirir uma licença apropriada.
 
-3. **Como lidar com grandes conjuntos de dados com o Aspose.Cells?**
-   - Utilize técnicas eficientes de tratamento de dados e gerencie a memória descartando objetos quando não forem mais necessários.
+**Como lidar com grandes conjuntos de dados com o Aspose.Cells?**  
+Utilize técnicas eficientes de tratamento de dados e gerencie a memória descartando objetos quando não forem mais necessários.
 
-4. **Quais são os problemas comuns ao configurar o Aspose.Cells para .NET?**
-   - Desafios comuns incluem caminhos incorretos de instalação de bibliotecas ou erros de arquivo de licença.
+**Quais são os problemas comuns ao configurar o Aspose.Cells para .NET?**  
+Desafios comuns incluem caminhos incorretos de instalação de bibliotecas ou erros de arquivo de licença.
 
-5. **Posso integrar o Aspose.Cells com outras linguagens de programação?**
-   - Embora usado principalmente no .NET, ele pode ser integrado usando serviços de interoperabilidade com outros ambientes que suportam objetos COM.
+**Posso integrar o Aspose.Cells com outras linguagens de programação?**  
+Embora usado principalmente no .NET, ele pode ser integrado usando serviços de interoperabilidade com outros ambientes que suportam objetos COM.
 
 ## Recursos
 

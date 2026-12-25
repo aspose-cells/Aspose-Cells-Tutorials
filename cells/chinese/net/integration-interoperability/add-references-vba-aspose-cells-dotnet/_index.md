@@ -117,16 +117,21 @@ using Aspose.Cells;
 **号召性用语**：今天就在您的项目中实施这些步骤！
 
 ## 常见问题解答部分
-1. **使用 Aspose.Cells for .NET 的主要好处是什么？**
-   - 它简化了诸如添加对 VBA 项目的引用等复杂任务，并增强了自动化功能。
-2. **我可以免费使用 Aspose.Cells 吗？**
-   - 是的，您可以先免费试用。如果需要更多功能，请考虑购买临时或永久许可证。
-3. **添加注册参考文献时常见问题有哪些？**
-   - DLL 或 TLB 路径不正确以及 GUID 不匹配是常见的问题。
-4. **Aspose.Cells for .NET 如何改善 Excel 自动化？**
-   - 它提供了强大的工具来集成外部库、自动执行任务和有效处理复杂数据。
-5. **在哪里可以找到有关 Aspose.Cells 的更多资源？**
-   - 访问 [Aspose 文档](https://reference.aspose.com/cells/net/) 或探索其他下载和支持论坛。
+
+**使用 Aspose.Cells for .NET 的主要好处是什么？**  
+它简化了诸如添加对 VBA 项目的引用等复杂任务，并增强了自动化功能。
+
+**我可以免费使用 Aspose.Cells 吗？**  
+是的，您可以先免费试用。如果需要更多功能，请考虑购买临时或永久许可证。
+
+**添加注册参考文献时常见问题有哪些？**  
+DLL 或 TLB 路径不正确以及 GUID 不匹配是常见的问题。
+
+**Aspose.Cells for .NET 如何改善 Excel 自动化？**  
+它提供了强大的工具来集成外部库、自动执行任务和有效处理复杂数据。
+
+**在哪里可以找到有关 Aspose.Cells 的更多资源？**  
+访问 [Aspose 文档](https://reference.aspose.com/cells/net/) 或探索其他下载和支持论坛。
 
 ## 资源
 - 文档： [Aspose.Cells for .NET 文档](https://reference.aspose.com/cells/net/)

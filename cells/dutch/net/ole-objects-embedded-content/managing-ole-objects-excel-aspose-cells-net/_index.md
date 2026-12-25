@@ -129,20 +129,20 @@ Door deze handleiding te volgen, hebt u geleerd hoe u ingesloten OLE-objecten in
 
 ## FAQ-sectie
 
-1. **Wat is een OLE-object?**
-   - Met een OLE-object (Object Linking and Embedding) kunt u inhoud uit toepassingen zoals PowerPoint insluiten in Excel-documenten.
+**Wat is een OLE-object?**  
+Met een OLE-object (Object Linking and Embedding) kunt u inhoud uit toepassingen zoals PowerPoint insluiten in Excel-documenten.
 
-2. **Hoe kan ik meerdere OLE-objecten in een werkblad verwerken?**
-   - Herhaal over de `ws.OleObjects` verzameling om elk ingebed item afzonderlijk te beheren.
+**Hoe kan ik meerdere OLE-objecten in een werkblad verwerken?**  
+Herhaal over de `ws.OleObjects` verzameling om elk ingebed item afzonderlijk te beheren.
 
-3. **Wat moet ik doen als mijn GUID onjuist is of niet wordt herkend?**
-   - Zorg ervoor dat uw GUID-indeling voldoet aan de standaardconventies en overeenkomt met geldige toepassings-ID's.
+**Wat moet ik doen als mijn GUID onjuist is of niet wordt herkend?**  
+Zorg ervoor dat uw GUID-indeling voldoet aan de standaardconventies en overeenkomt met geldige toepassings-ID's.
 
-4. **Kan ik Aspose.Cells gebruiken in een commercieel project?**
-   - Ja, na aankoop van de benodigde licentie van [Aspose Aankoop](https://purchase.aspose.com/buy).
+**Kan ik Aspose.Cells gebruiken in een commercieel project?**  
+Ja, na aankoop van de benodigde licentie van [Aspose Aankoop](https://purchase.aspose.com/buy).
 
-5. **Hoe kan ik problemen melden of ondersteuning zoeken?**
-   - Bezoek de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9) voor hulp.
+**Hoe kan ik problemen melden of ondersteuning zoeken?**  
+Bezoek de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9) voor hulp.
 
 ## Bronnen
 - **Documentatie**: Uitgebreide handleidingen en API-referenties zijn beschikbaar op [Aspose-documentatie](https://reference.aspose.com/cells/net/).

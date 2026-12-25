@@ -124,16 +124,20 @@ Redo att testa dina färdigheter? Försök att implementera dessa steg i ett exe
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Cells för .NET?**
-   - Ett bibliotek för att hantera Excel-filer programmatiskt, med funktioner som AutoFilter utan att Microsoft Office behöver installeras.
-2. **Hur använder jag filter på flera kolumner samtidigt?**
-   - Ställ in `AutoFilter.Range` egenskap med ett intervall som innehåller alla önskade kolumner.
-3. **Kan jag använda Aspose.Cells i kommersiella projekt?**
-   - Ja, men du behöver en giltig licens för kommersiellt bruk.
-4. **Vilka är några vanliga problem när man använder Aspose.Cells?**
-   - Fel i sökvägar och behörighetsproblem är vanliga; se till att sökvägarna är korrekta och tillgängliga.
-5. **Finns det support tillgänglig om jag stöter på problem?**
-   - Ja, besök [Aspose Supportforum](https://forum.aspose.com/c/cells/9) för hjälp från experter i samhället och Aspose-personal.
+**Vad är Aspose.Cells för .NET?**  
+Ett bibliotek för att hantera Excel-filer programmatiskt, med funktioner som AutoFilter utan att Microsoft Office behöver installeras.
+
+**Hur använder jag filter på flera kolumner samtidigt?**  
+Ställ in `AutoFilter.Range` egenskap med ett intervall som innehåller alla önskade kolumner.
+
+**Kan jag använda Aspose.Cells i kommersiella projekt?**  
+Ja, men du behöver en giltig licens för kommersiellt bruk.
+
+**Vilka är några vanliga problem när man använder Aspose.Cells?**  
+Fel i sökvägar och behörighetsproblem är vanliga; se till att sökvägarna är korrekta och tillgängliga.
+
+**Finns det support tillgänglig om jag stöter på problem?**  
+Ja, besök [Aspose Supportforum](https://forum.aspose.com/c/cells/9) för hjälp från experter i samhället och Aspose-personal.
 
 ## Resurser
 - **Dokumentation:** [Aspose.Cells .NET-dokumentation](https://reference.aspose.com/cells/net/)

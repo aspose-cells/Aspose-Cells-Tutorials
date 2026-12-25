@@ -172,16 +172,20 @@ Hai imparato a utilizzare i marcatori intelligenti con una fonte dati personaliz
 
 ## Sezione FAQ
 
-1. **Come posso risolvere gli errori dei marcatori intelligenti?**
-   - Controllare eventuali errori di battitura nei nomi dei marcatori e assicurarsi che tutti i campi dati siano mappati correttamente.
-2. **Posso utilizzare altre fonti di dati con i marcatori intelligenti?**
-   - Sì, adatta questo approccio per lavorare con array, database o API web.
-3. **C'è un limite al numero di marcatori intelligenti per foglio di lavoro?**
-   - I limiti pratici dipendono dalle risorse del sistema; Aspose.Cells gestisce in modo efficiente grandi set di dati.
-4. **Cosa succede se ho bisogno di generare report in formato PDF anziché Excel?**
-   - Aspose.Cells supporta il salvataggio di documenti in vari formati, incluso il PDF. Consulta la documentazione per le opzioni di conversione.
-5. **Come posso migliorare ulteriormente la personalizzazione dei report con Aspose.Cells?**
-   - Esplora funzionalità come la formattazione condizionale, le formule e l'integrazione dei grafici per arricchire i tuoi report.
+**Come posso risolvere gli errori dei marcatori intelligenti?**  
+Controllare eventuali errori di battitura nei nomi dei marcatori e assicurarsi che tutti i campi dati siano mappati correttamente.
+
+**Posso utilizzare altre fonti di dati con i marcatori intelligenti?**  
+Sì, adatta questo approccio per lavorare con array, database o API web.
+
+**C'è un limite al numero di marcatori intelligenti per foglio di lavoro?**  
+I limiti pratici dipendono dalle risorse del sistema; Aspose.Cells gestisce in modo efficiente grandi set di dati.
+
+**Cosa succede se ho bisogno di generare report in formato PDF anziché Excel?**  
+Aspose.Cells supporta il salvataggio di documenti in vari formati, incluso il PDF. Consulta la documentazione per le opzioni di conversione.
+
+**Come posso migliorare ulteriormente la personalizzazione dei report con Aspose.Cells?**  
+Esplora funzionalità come la formattazione condizionale, le formule e l'integrazione dei grafici per arricchire i tuoi report.
 
 ## Risorse
 - [Documentazione](https://reference.aspose.com/cells/net/)

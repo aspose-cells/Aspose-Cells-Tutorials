@@ -145,16 +145,21 @@ Ora hai imparato come crittografare e decrittografare file ODS utilizzando Aspos
 **Prossimi passi**: Sperimenta diverse configurazioni e integra queste funzionalità nei tuoi progetti.
 
 ## Sezione FAQ
-1. **Posso usarlo con i file Excel?**
-   - Sì, Aspose.Cells supporta sia i formati ODS che Excel.
-2. **Cosa succede se la password viene persa durante la decrittazione?**
-   - Senza la password corretta, non è possibile decriptare il file. Conservare sempre le password in modo sicuro.
-3. **In che modo la crittografia influisce sulle dimensioni dei file?**
-   - La crittografia potrebbe aumentare leggermente le dimensioni del file a causa di livelli di sicurezza aggiunti.
-4. **Aspose.Cells è gratuito?**
-   - È disponibile una versione di prova, ma per sfruttare tutte le funzionalità, si consiglia di acquistare una licenza.
-5. **Quali sono i requisiti di sistema?**
-   - Assicurati di avere Java e un IDE compatibili con le esigenze del tuo progetto.
+
+**Posso usarlo con i file Excel?**  
+Sì, Aspose.Cells supporta sia i formati ODS che Excel.
+
+**Cosa succede se la password viene persa durante la decrittazione?**  
+Senza la password corretta, non è possibile decriptare il file. Conservare sempre le password in modo sicuro.
+
+**In che modo la crittografia influisce sulle dimensioni dei file?**  
+La crittografia potrebbe aumentare leggermente le dimensioni del file a causa di livelli di sicurezza aggiunti.
+
+**Aspose.Cells è gratuito?**  
+È disponibile una versione di prova, ma per sfruttare tutte le funzionalità, si consiglia di acquistare una licenza.
+
+**Quali sono i requisiti di sistema?**  
+Assicurati di avere Java e un IDE compatibili con le esigenze del tuo progetto.
 
 ## Risorse
 - **Documentazione**: [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/java/)

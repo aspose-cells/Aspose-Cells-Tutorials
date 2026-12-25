@@ -139,16 +139,20 @@ Experimente implementar a solução em seu próximo projeto e desbloqueie um nov
 
 ## Seção de perguntas frequentes
 
-1. **Como instalo o Aspose.Cells para .NET?**
-   - Instale via NuGet usando os comandos fornecidos.
-2. **Posso personalizar as configurações de impressão além da ordem das páginas?**
-   - Sim, o Aspose.Cells oferece amplas opções de personalização, incluindo margens, orientação e escala.
-3. **Quais são alguns problemas comuns ao configurar a ordem das páginas?**
-   - Garanta os caminhos de arquivo e a instalação da biblioteca corretos para evitar erros.
-4. **Há algum impacto no desempenho ao usar Aspose.Cells para arquivos grandes?**
-   - O gerenciamento adequado de recursos pode minimizar potenciais impactos no desempenho.
-5. **Onde posso encontrar mais recursos sobre os recursos do Aspose.Cells?**
-   - Visite o [Documentação Aspose](https://reference.aspose.com/cells/net/) para guias detalhados e referências de API.
+**Como instalo o Aspose.Cells para .NET?**  
+Instale via NuGet usando os comandos fornecidos.
+
+**Posso personalizar as configurações de impressão além da ordem das páginas?**  
+Sim, o Aspose.Cells oferece amplas opções de personalização, incluindo margens, orientação e escala.
+
+**Quais são alguns problemas comuns ao configurar a ordem das páginas?**  
+Garanta os caminhos de arquivo e a instalação da biblioteca corretos para evitar erros.
+
+**Há algum impacto no desempenho ao usar Aspose.Cells para arquivos grandes?**  
+O gerenciamento adequado de recursos pode minimizar potenciais impactos no desempenho.
+
+**Onde posso encontrar mais recursos sobre os recursos do Aspose.Cells?**  
+Visite o [Documentação Aspose](https://reference.aspose.com/cells/net/) para guias detalhados e referências de API.
 
 ## Recursos
 - **Documentação**: [Explore a documentação do Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

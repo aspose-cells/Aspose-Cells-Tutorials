@@ -178,20 +178,20 @@ Im nächsten Schritt erkunden Sie erweiterte Funktionen wie bedingte Formatierun
 
 ## FAQ-Bereich
 
-1. **Wie installiere ich Aspose.Cells?**
-   - Verwenden Sie den NuGet-Paket-Manager oder die .NET-CLI, wie im Setup-Abschnitt gezeigt.
-   
-2. **Kann ich Aspose.Cells ohne Lizenz verwenden?**
-   - Ja, allerdings mit Einschränkungen. Erwerben Sie eine temporäre oder kommerzielle Lizenz für den vollen Funktionsumfang.
+**Wie installiere ich Aspose.Cells?**  
+Verwenden Sie den NuGet-Paket-Manager oder die .NET-CLI, wie im Setup-Abschnitt gezeigt.
 
-3. **Welche Diagrammtypen werden von Aspose.Cells unterstützt?**
-   - Verschiedene Typen, darunter Spalten-, Linien-, Kreis- und mehr.
+**Kann ich Aspose.Cells ohne Lizenz verwenden?**  
+Ja, allerdings mit Einschränkungen. Erwerben Sie eine temporäre oder kommerzielle Lizenz für den vollen Funktionsumfang.
 
-4. **Wie ändere ich den Serientyp in einem Diagramm?**
-   - Ändern Sie die `Type` Eigenschaft eines NSeries-Objekts, wie gezeigt.
+**Welche Diagrammtypen werden von Aspose.Cells unterstützt?**  
+Verschiedene Typen, darunter Spalten-, Linien-, Kreis- und mehr.
 
-5. **Wo finde ich Dokumentation für Aspose.Cells?**
-   - Besuchen [Aspose-Dokumentation](https://reference.aspose.com/cells/net/) für detaillierte Anleitungen und Beispiele.
+**Wie ändere ich den Serientyp in einem Diagramm?**  
+Ändern Sie die `Type` Eigenschaft eines NSeries-Objekts, wie gezeigt.
+
+**Wo finde ich Dokumentation für Aspose.Cells?**  
+Besuchen [Aspose-Dokumentation](https://reference.aspose.com/cells/net/) für detaillierte Anleitungen und Beispiele.
 
 ## Ressourcen
 

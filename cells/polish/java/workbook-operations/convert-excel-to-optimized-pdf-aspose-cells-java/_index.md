@@ -127,16 +127,21 @@ Ten krok powoduje zapisanie zoptymalizowanego pliku PDF w określonym katalogu.
 Dzięki temu przewodnikowi nauczyłeś się, jak załadować plik Excela do `Workbook` obiekt i zapisz go jako zoptymalizowany plik PDF przy użyciu Aspose.Cells dla Java. Te umiejętności są bezcenne w wielu profesjonalnych scenariuszach, w których wydajność i jakość są najważniejsze. Gotowy, aby rozwinąć swoje umiejętności? Poznaj bardziej zaawansowane funkcje Aspose.Cells!
 
 ## Sekcja FAQ
-1. **Jaka jest minimalna wersja JDK wymagana dla Aspose.Cells?**
-   - JDK 8 lub nowszy.
-2. **Jak zmniejszyć rozmiar pliku PDF za pomocą Aspose.Cells?**
-   - Używać `PdfSaveOptions` z typami optymalizacji takimi jak `MINIMUM_SIZE`.
-3. **Czy Aspose.Cells obsługuje złożone pliki Excela zawierające makra?**
-   - Tak, ale niektóre funkcje mogą wymagać płatnej licencji, aby uzyskać pełną funkcjonalność.
-4. **Czy liczba arkuszy kalkulacyjnych, które mogę przekonwertować do formatu PDF, jest ograniczona?**
-   - Brak ograniczeń, ale wydajność może się różnić w zależności od zasobów systemowych.
-5. **Jak rozwiązywać problemy ze ścieżką pliku w Aspose.Cells?**
-   - Upewnij się, że wszystkie katalogi są poprawnie określone i dostępne dla Twojej aplikacji Java.
+
+**Jaka jest minimalna wersja JDK wymagana dla Aspose.Cells?**  
+JDK 8 lub nowszy.
+
+**Jak zmniejszyć rozmiar pliku PDF za pomocą Aspose.Cells?**  
+Używać `PdfSaveOptions` z typami optymalizacji takimi jak `MINIMUM_SIZE`.
+
+**Czy Aspose.Cells obsługuje złożone pliki Excela zawierające makra?**  
+Tak, ale niektóre funkcje mogą wymagać płatnej licencji, aby uzyskać pełną funkcjonalność.
+
+**Czy liczba arkuszy kalkulacyjnych, które mogę przekonwertować do formatu PDF, jest ograniczona?**  
+Brak ograniczeń, ale wydajność może się różnić w zależności od zasobów systemowych.
+
+**Jak rozwiązywać problemy ze ścieżką pliku w Aspose.Cells?**  
+Upewnij się, że wszystkie katalogi są poprawnie określone i dostępne dla Twojej aplikacji Java.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/cells/java/)

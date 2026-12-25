@@ -146,16 +146,21 @@ Seguendo questa guida, puoi visualizzare efficacemente i fogli Excel come immagi
 I prossimi passi potrebbero includere l'integrazione di queste funzionalità in applicazioni più grandi o l'automazione dei processi di generazione delle immagini.
 
 ## Sezione FAQ
-1. **Come posso gestire file Excel di grandi dimensioni durante il rendering delle immagini?**
-   - Per gestire in modo efficace l'utilizzo della memoria, si consiglia di elaborare i fogli singolarmente.
-2. **Posso visualizzare celle specifiche invece di un intero foglio?**
-   - Sì, puoi specificare intervalli di celle utilizzando `SheetRender` opzioni per risultati più mirati.
-3. **Quali formati di immagine sono supportati da Aspose.Cells?**
-   - Formati come PNG, JPEG e BMP sono comunemente utilizzati; per un elenco completo, fare riferimento alla documentazione.
-4. **Come posso risolvere gli errori di rendering?**
-   - Controllare i percorsi dei file, assicurarsi che la cartella di lavoro sia caricata correttamente e convalidare le opzioni di rendering.
-5. **È possibile automatizzare questo processo in modalità batch?**
-   - Sì, tramite la scrittura della logica e utilizzando le funzionalità di automazione delle attività di .NET.
+
+**Come posso gestire file Excel di grandi dimensioni durante il rendering delle immagini?**  
+Per gestire in modo efficace l'utilizzo della memoria, si consiglia di elaborare i fogli singolarmente.
+
+**Posso visualizzare celle specifiche invece di un intero foglio?**  
+Sì, puoi specificare intervalli di celle utilizzando `SheetRender` opzioni per risultati più mirati.
+
+**Quali formati di immagine sono supportati da Aspose.Cells?**  
+Formati come PNG, JPEG e BMP sono comunemente utilizzati; per un elenco completo, fare riferimento alla documentazione.
+
+**Come posso risolvere gli errori di rendering?**  
+Controllare i percorsi dei file, assicurarsi che la cartella di lavoro sia caricata correttamente e convalidare le opzioni di rendering.
+
+**È possibile automatizzare questo processo in modalità batch?**  
+Sì, tramite la scrittura della logica e utilizzando le funzionalità di automazione delle attività di .NET.
 
 ## Risorse
 - [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/net/)

@@ -166,20 +166,20 @@ Nie wahaj się wdrożyć tych rozwiązań w swoich projektach i odkryj korzyści
 
 ## Sekcja FAQ
 
-1. **Jak zainstalować Aspose.Cells dla .NET?**
-   - Użyj .NET CLI lub Menedżera pakietów, jak pokazano powyżej.
+**Jak zainstalować Aspose.Cells dla .NET?**  
+Użyj .NET CLI lub Menedżera pakietów, jak pokazano powyżej.
 
-2. **Jakie są opcje licencjonowania Aspose.Cells?**
-   - Dostępne opcje to bezpłatny okres próbny, tymczasowa licencja i zakup w celu długoterminowego użytkowania.
+**Jakie są opcje licencjonowania Aspose.Cells?**  
+Dostępne opcje to bezpłatny okres próbny, tymczasowa licencja i zakup w celu długoterminowego użytkowania.
 
-3. **Czy mogę sprawdzać poprawność danych w plikach Excel utworzonych przy użyciu innego oprogramowania?**
-   - Tak, Aspose.Cells obsługuje różne formaty Excela.
+**Czy mogę sprawdzać poprawność danych w plikach Excel utworzonych przy użyciu innego oprogramowania?**  
+Tak, Aspose.Cells obsługuje różne formaty Excela.
 
-4. **Czy możliwe jest zautomatyzowanie kontroli poprawności wielu komórek jednocześnie?**
-   - Chociaż ten samouczek skupia się na pojedynczych komórkach, możesz rozszerzyć logikę, aby obsługiwać wiele komórek i walidacji.
+**Czy możliwe jest zautomatyzowanie kontroli poprawności wielu komórek jednocześnie?**  
+Chociaż ten samouczek skupia się na pojedynczych komórkach, możesz rozszerzyć logikę, aby obsługiwać wiele komórek i walidacji.
 
-5. **Jak rozwiązywać problemy związane z walidacją danych?**
-   - Upewnij się, że w pliku Excel skonfigurowano odpowiednie reguły walidacji i sprawdź spójność logiczną kodu.
+**Jak rozwiązywać problemy związane z walidacją danych?**  
+Upewnij się, że w pliku Excel skonfigurowano odpowiednie reguły walidacji i sprawdź spójność logiczną kodu.
 
 ## Zasoby
 

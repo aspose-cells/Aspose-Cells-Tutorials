@@ -136,20 +136,20 @@ Poznaj bardziej zaawansowane funkcje w [Dokumentacja Aspose.Cells](https://refer
 
 ## Sekcja FAQ
 
-1. **Czym jest skoroszyt w Aspose.Cells?**
-   - A `Workbook` oznacza plik Excela, który może zawierać wiele arkuszy kalkulacyjnych i wpisów danych.
-   
-2. **Jak dodać więcej hiperłączy do arkusza kalkulacyjnego?**
-   - Użyj `Hyperlinks.Add()` metoda z różnymi odwołaniami do komórek i adresami URL.
+**Czym jest skoroszyt w Aspose.Cells?**  
+A `Workbook` oznacza plik Excela, który może zawierać wiele arkuszy kalkulacyjnych i wpisów danych.
 
-3. **Czy mogę modyfikować istniejące skoroszyty zamiast tworzyć nowe?**
-   - Tak, załaduj istniejący skoroszyt za pomocą `new Workbook("existingFile.xlsx")`.
+**Jak dodać więcej hiperłączy do arkusza kalkulacyjnego?**  
+Użyj `Hyperlinks.Add()` metoda z różnymi odwołaniami do komórek i adresami URL.
 
-4. **Czy istnieją jakieś ograniczenia dotyczące długości tekstu hiperłącza w Aspose.Cells?**
-   - Generalnie nie ma sztywnego limitu, ale dobrze jest zachować zwięzłość tekstów.
+**Czy mogę modyfikować istniejące skoroszyty zamiast tworzyć nowe?**  
+Tak, załaduj istniejący skoroszyt za pomocą `new Workbook("existingFile.xlsx")`.
 
-5. **Jakie są najczęstsze problemy występujące podczas zapisywania skoroszytu?**
-   - Sprawdź, czy wszystkie manipulacje danymi zostały ukończone i czy katalog wyjściowy jest poprawnie określony.
+**Czy istnieją jakieś ograniczenia dotyczące długości tekstu hiperłącza w Aspose.Cells?**  
+Generalnie nie ma sztywnego limitu, ale dobrze jest zachować zwięzłość tekstów.
+
+**Jakie są najczęstsze problemy występujące podczas zapisywania skoroszytu?**  
+Sprawdź, czy wszystkie manipulacje danymi zostały ukończone i czy katalog wyjściowy jest poprawnie określony.
 
 ## Zasoby
 

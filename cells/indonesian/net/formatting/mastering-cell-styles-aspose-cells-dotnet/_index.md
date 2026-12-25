@@ -155,20 +155,20 @@ Langkah selanjutnya dapat mencakup mengeksplorasi opsi pemformatan bersyarat ata
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells fő felhasználási módja .NET-ben?**
-   - Digunakan untuk memanipulasi berkas Excel secara terprogram, menawarkan berbagai fungsi termasuk membaca, menulis, dan menata sel.
-   
-2. **Bisakah saya menerapkan gaya ke seluruh kolom atau baris menggunakan Aspose.Cells?**
-   - Ya, Anda dapat memperluas logika aplikasi gaya dari sel individual ke rentang yang mencakup seluruh baris atau kolom.
+**Mi az Aspose.Cells fő felhasználási módja .NET-ben?**  
+Digunakan untuk memanipulasi berkas Excel secara terprogram, menawarkan berbagai fungsi termasuk membaca, menulis, dan menata sel.
 
-3. **Apakah mungkin untuk menyimpan file dalam format selain Excel 97-2003?**
-   - Tentu saja! Aspose.Cells mendukung berbagai format file termasuk XLSX dan PDF.
+**Bisakah saya menerapkan gaya ke seluruh kolom atau baris menggunakan Aspose.Cells?**  
+Ya, Anda dapat memperluas logika aplikasi gaya dari sel individual ke rentang yang mencakup seluruh baris atau kolom.
 
-4. **Hogyan kezelhetek nagy adathalmazokat hatékonyan az Aspose.Cells segítségével?**
-   - Memanfaatkan API streaming yang disediakan oleh Aspose untuk menangani kumpulan data besar tanpa menghabiskan memori berlebihan.
+**Apakah mungkin untuk menyimpan file dalam format selain Excel 97-2003?**  
+Tentu saja! Aspose.Cells mendukung berbagai format file termasuk XLSX dan PDF.
 
-5. **Bisakah saya menerapkan pemformatan bersyarat menggunakan Aspose.Cells?**
-   - Ya, pustaka mendukung pengaturan gaya berbasis aturan untuk meningkatkan keterbacaan laporan dan ekstraksi wawasan.
+**Hogyan kezelhetek nagy adathalmazokat hatékonyan az Aspose.Cells segítségével?**  
+Memanfaatkan API streaming yang disediakan oleh Aspose untuk menangani kumpulan data besar tanpa menghabiskan memori berlebihan.
+
+**Bisakah saya menerapkan pemformatan bersyarat menggunakan Aspose.Cells?**  
+Ya, pustaka mendukung pengaturan gaya berbasis aturan untuk meningkatkan keterbacaan laporan dan ekstraksi wawasan.
 
 ## Erőforrás
 

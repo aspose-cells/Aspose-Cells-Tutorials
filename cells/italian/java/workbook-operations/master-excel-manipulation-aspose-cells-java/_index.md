@@ -156,16 +156,21 @@ Ottimizzare le prestazioni quando si lavora con file Excel di grandi dimensioni 
 Padroneggiando Aspose.Cells per Java, hai a disposizione un potente set di strumenti per la manipolazione di file Excel. Che si tratti di automatizzare report o consolidare dati, queste competenze possono semplificare significativamente il flusso di lavoro. Per esplorare ulteriormente le funzionalità di Aspose.Cells, ti consigliamo di approfondire [documentazione ufficiale](https://reference.aspose.com/cells/java/).
 
 ## Sezione FAQ
-1. **Come gestisco gli errori durante il caricamento dei file?**
-   - Utilizzare blocchi try-catch per gestire eccezioni come `FileNotFoundException`.
-2. **Posso convertire i file Excel in altri formati utilizzando Aspose.Cells?**
-   - Sì, Aspose.Cells supporta l'esportazione di cartelle di lavoro in vari formati come PDF e CSV.
-3. **Cosa devo fare se i nomi dei miei fogli di lavoro contengono spazi?**
-   - Utilizzare le virgolette attorno al nome del foglio quando si chiamano metodi come `addCopy`.
-4. **È possibile manipolare i file Excel senza prima salvarli su disco?**
-   - Sì, puoi lavorare direttamente con i flussi utilizzando il supporto di Aspose.Cells per la gestione dei file in memoria.
-5. **Come posso garantire che la mia applicazione sia scalabile in modo efficiente con file Excel di grandi dimensioni?**
-   - Ottimizza riducendo le operazioni non necessarie e sfruttando le tecniche di elaborazione batch.
+
+**Come gestisco gli errori durante il caricamento dei file?**  
+Utilizzare blocchi try-catch per gestire eccezioni come `FileNotFoundException`.
+
+**Posso convertire i file Excel in altri formati utilizzando Aspose.Cells?**  
+Sì, Aspose.Cells supporta l'esportazione di cartelle di lavoro in vari formati come PDF e CSV.
+
+**Cosa devo fare se i nomi dei miei fogli di lavoro contengono spazi?**  
+Utilizzare le virgolette attorno al nome del foglio quando si chiamano metodi come `addCopy`.
+
+**È possibile manipolare i file Excel senza prima salvarli su disco?**  
+Sì, puoi lavorare direttamente con i flussi utilizzando il supporto di Aspose.Cells per la gestione dei file in memoria.
+
+**Come posso garantire che la mia applicazione sia scalabile in modo efficiente con file Excel di grandi dimensioni?**  
+Ottimizza riducendo le operazioni non necessarie e sfruttando le tecniche di elaborazione batch.
 
 ## Risorse
 Per ulteriori approfondimenti:

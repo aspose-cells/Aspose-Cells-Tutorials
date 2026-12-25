@@ -135,20 +135,21 @@ Pertimbangkan untuk menjelajahi fungsionalitas tambahan yang ditawarkan oleh Asp
 **Cselekvésre ösztönzés**:Coba terapkan solusinya dan jelajahi bagaimana solusinya sesuai dengan proyek Anda!
 
 ## GYIK szekció
-1. **Hogyan telepíthetem az Aspose.Cells for .NET-et?**
-   - Gunakan .NET CLI atau Manajer Paket di Visual Studio untuk menambahkannya ke proyek Anda.
 
-2. **Bisakah saya menggunakan pustaka ini untuk file Excel berukuran besar?**
-   - Ya, tetapi pertimbangkan untuk mengoptimalkan penggunaan memori dengan memproses data dalam potongan-potongan.
+**Hogyan telepíthetem az Aspose.Cells for .NET-et?**  
+Gunakan .NET CLI atau Manajer Paket di Visual Studio untuk menambahkannya ke proyek Anda.
 
-3. **Apa saja masalah umum saat menyalin kolom?**
-   - Pastikan indeks kolom dan jalur buku kerja diatur dengan benar untuk menghindari pengecualian.
+**Bisakah saya menggunakan pustaka ini untuk file Excel berukuran besar?**  
+Ya, tetapi pertimbangkan untuk mengoptimalkan penggunaan memori dengan memproses data dalam potongan-potongan.
 
-4. **Apakah ada batasan jumlah kolom yang dapat saya salin?**
-   - Secara teori, tidak; namun, kinerja dapat bervariasi berdasarkan kemampuan sistem.
+**Apa saja masalah umum saat menyalin kolom?**  
+Pastikan indeks kolom dan jalur buku kerja diatur dengan benar untuk menghindari pengecualian.
 
-5. **Bagaimana cara menangani kesalahan selama pengoperasian?**
-   - Terapkan blok try-catch untuk mengelola pengecualian dan men-debug secara efektif.
+**Apakah ada batasan jumlah kolom yang dapat saya salin?**  
+Secara teori, tidak; namun, kinerja dapat bervariasi berdasarkan kemampuan sistem.
+
+**Bagaimana cara menangani kesalahan selama pengoperasian?**  
+Terapkan blok try-catch untuk mengelola pengecualian dan men-debug secara efektif.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

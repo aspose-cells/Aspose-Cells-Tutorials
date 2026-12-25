@@ -158,20 +158,20 @@ Ez az oktatóanyag az Excel-munkafüzetek Aspose.Cells segítségével történ�
 
 ## GYIK szekció
 
-1. **Mi a legjobb módja a nagy Excel fájlok kezelésének?**
-   - Nagy adathalmazokkal végzett munka során memóriahatékony módszereket, például adatfolyamot használjon.
-   
-2. **Használhatom az Aspose.Cells-t felhőalapú környezetben?**
-   - Igen, az Aspose felhőalapú API-kat kínál, amelyek integrálhatók az alkalmazásaiba.
+**Mi a legjobb módja a nagy Excel fájlok kezelésének?**  
+Nagy adathalmazokkal végzett munka során memóriahatékony módszereket, például adatfolyamot használjon.
 
-3. **Hogyan javíthatom ki a munkafüzet mentése közbeni hibákat?**
-   - Győződjön meg arról, hogy a fájlelérési utak helyesek, és az engedélyek megfelelően vannak beállítva a fájlok írásához.
+**Használhatom az Aspose.Cells-t felhőalapú környezetben?**  
+Igen, az Aspose felhőalapú API-kat kínál, amelyek integrálhatók az alkalmazásaiba.
 
-4. **Mi van, ha a hivatkozás mentés után nem működik?**
-   - Ellenőrizze a cél elérési utat a `Hyperlinks.Add` és győződjön meg arról, hogy a mentés után érvényes.
-   
-5. **Alkalmas az Aspose.Cells vállalati szintű alkalmazásokhoz?**
-   - Abszolút, robusztus funkciókészletének köszönhetően ideális a komplex Excel-feladatok nagy léptékű kezeléséhez.
+**Hogyan javíthatom ki a munkafüzet mentése közbeni hibákat?**  
+Győződjön meg arról, hogy a fájlelérési utak helyesek, és az engedélyek megfelelően vannak beállítva a fájlok írásához.
+
+**Mi van, ha a hivatkozás mentés után nem működik?**  
+Ellenőrizze a cél elérési utat a `Hyperlinks.Add` és győződjön meg arról, hogy a mentés után érvényes.
+
+**Alkalmas az Aspose.Cells vállalati szintű alkalmazásokhoz?**  
+Abszolút, robusztus funkciókészletének köszönhetően ideális a komplex Excel-feladatok nagy léptékű kezeléséhez.
 
 ## Erőforrás
 

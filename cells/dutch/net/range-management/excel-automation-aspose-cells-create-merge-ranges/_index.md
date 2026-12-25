@@ -149,20 +149,20 @@ Door het beheersen van het maken van werkboeken en het samenvoegen van bereiken 
 
 ## FAQ-sectie
 
-1. **Hoe installeer ik Aspose.Cells voor .NET?**  
-   Gebruik NuGet CLI of Package Manager Console zoals hierboven weergegeven.
+**Hoe installeer ik Aspose.Cells voor .NET?**  
+Gebruik NuGet CLI of Package Manager Console zoals hierboven weergegeven.
 
-2. **Kan ik meerdere bereiken tegelijk samenvoegen?**  
-   Ja, door aparte `Range` objecten voor elke sectie die u wilt samenvoegen.
+**Kan ik meerdere bereiken tegelijk samenvoegen?**  
+Ja, door aparte `Range` objecten voor elke sectie die u wilt samenvoegen.
 
-3. **Wat gebeurt er als de opgegeven directory niet bestaat?**  
-   De opslagbewerking zal mislukken. Zorg ervoor dat het directorypad correct en toegankelijk is.
+**Wat gebeurt er als de opgegeven directory niet bestaat?**  
+De opslagbewerking zal mislukken. Zorg ervoor dat het directorypad correct en toegankelijk is.
 
-4. **Zit er een limiet aan het aantal cellen dat ik kan samenvoegen?**  
-   Aspose.Cells ondersteunt grote bereiken, maar de prestaties kunnen variëren afhankelijk van de systeembronnen.
+**Zit er een limiet aan het aantal cellen dat ik kan samenvoegen?**  
+Aspose.Cells ondersteunt grote bereiken, maar de prestaties kunnen variëren afhankelijk van de systeembronnen.
 
-5. **Hoe pas ik opmaak toe op samengevoegde cellen?**  
-   Gebruik `Style` objecten beschikbaar in Aspose.Cells voor aanpassing na samenvoeging.
+**Hoe pas ik opmaak toe op samengevoegde cellen?**  
+Gebruik `Style` objecten beschikbaar in Aspose.Cells voor aanpassing na samenvoeging.
 
 ## Bronnen
 

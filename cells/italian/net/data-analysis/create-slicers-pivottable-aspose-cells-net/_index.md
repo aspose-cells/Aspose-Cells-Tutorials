@@ -162,20 +162,20 @@ Pronto a mettere in pratica ciò che hai imparato? Inizia provando il codice for
 
 ## Sezione FAQ
 
-1. **Cos'è un'affettatrice in Excel?**
-   - Uno slicer fornisce un modo interattivo per filtrare i dati nelle tabelle pivot, consentendo agli utenti di segmentare rapidamente i set di dati visivamente.
+**Cos'è un'affettatrice in Excel?**  
+Uno slicer fornisce un modo interattivo per filtrare i dati nelle tabelle pivot, consentendo agli utenti di segmentare rapidamente i set di dati visivamente.
 
-2. **Posso usare Aspose.Cells con .NET Core?**
-   - Sì, Aspose.Cells supporta sia gli ambienti .NET Framework che .NET Core.
+**Posso usare Aspose.Cells con .NET Core?**  
+Sì, Aspose.Cells supporta sia gli ambienti .NET Framework che .NET Core.
 
-3. **Come posso ottenere una licenza di prova gratuita per Aspose.Cells?**
-   - Visita il [Sito web di Aspose](https://releases.aspose.com/cells/net/) per scaricare una versione di prova o richiedere una licenza temporanea.
+**Come posso ottenere una licenza di prova gratuita per Aspose.Cells?**  
+Visita il [Sito web di Aspose](https://releases.aspose.com/cells/net/) per scaricare una versione di prova o richiedere una licenza temporanea.
 
-4. **Quali sono alcune limitazioni nell'utilizzo della prova gratuita?**
-   - La versione di prova gratuita potrebbe presentare delle restrizioni sulle funzionalità e sulle dimensioni dei file, che possono essere sbloccate acquistando una licenza.
+**Quali sono alcune limitazioni nell'utilizzo della prova gratuita?**  
+La versione di prova gratuita potrebbe presentare delle restrizioni sulle funzionalità e sulle dimensioni dei file, che possono essere sbloccate acquistando una licenza.
 
-5. **Gli slicer possono gestire in modo efficiente set di dati di grandi dimensioni in Aspose.Cells?**
-   - Sì, ma le prestazioni dipendono dalla complessità del set di dati. Ottimizza gli intervalli di dati per ottenere risultati ottimali.
+**Gli slicer possono gestire in modo efficiente set di dati di grandi dimensioni in Aspose.Cells?**  
+Sì, ma le prestazioni dipendono dalla complessità del set di dati. Ottimizza gli intervalli di dati per ottenere risultati ottimali.
 
 ## Risorse
 

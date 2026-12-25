@@ -137,16 +137,21 @@ Veelvoorkomende problemen zijn onder meer onjuiste bestandspaden of ontbrekende 
 Je beheerst nu de basisprincipes van het gebruik **Aspose.Cells voor Java** om werkmappen te laden en lettertypen te extraheren. Deze vaardigheden kunnen uw gegevensbeheerprocessen aanzienlijk stroomlijnen en zorgen voor consistentie in Excel-documenten. Wat is de volgende stap? Overweeg geavanceerde Aspose.Cells-functionaliteiten te verkennen, zoals diagrammanipulatie, formuleberekeningen of de integratie van deze functies in een grotere applicatie.
 
 ## FAQ-sectie
-1. **Hoe ga ik om met verschillende bestandsformaten met Aspose.Cells?**
-   - Aspose.Cells ondersteunt verschillende formaten, waaronder XLSX, XLS en CSV. Raadpleeg de [documentatie](https://reference.aspose.com/cells/java/) voor specifieke methoden met betrekking tot elk formaat.
-2. **Wat zijn enkele veelvoorkomende fouten bij het laden van werkmappen?**
-   - Veelvoorkomende problemen zijn fouten in het bestandspad of ontbrekende afhankelijkheden. Controleer altijd de paden en zorg ervoor dat uw projectbuild Aspose.Cells bevat.
-3. **Kan ik lettertype-informatie uit beveiligde Excel-bestanden halen?**
-   - Ja, Aspose.Cells kan bestanden met wachtwoordbeveiliging verwerken. Raadpleeg de documentatie voor methoden om deze werkmappen te ontgrendelen vóór extractie.
-4. **Hoe pas ik de details van het lettertype-uitvoer aan?**
-   - Krijg toegang tot specifieke eigenschappen van lettertypeobjecten binnen de lus voor aangepaste uitvoer, zoals naam en stijl.
-5. **Wat moet ik doen als ik prestatieproblemen ervaar bij grote bestanden?**
-   - Optimaliseer door de benodigde bladen of gegevensreeksen selectief te laden en overweeg om de geheugenefficiënte functies van Aspose.Cells te gebruiken.
+
+**Hoe ga ik om met verschillende bestandsformaten met Aspose.Cells?**  
+Aspose.Cells ondersteunt verschillende formaten, waaronder XLSX, XLS en CSV. Raadpleeg de [documentatie](https://reference.aspose.com/cells/java/) voor specifieke methoden met betrekking tot elk formaat.
+
+**Wat zijn enkele veelvoorkomende fouten bij het laden van werkmappen?**  
+Veelvoorkomende problemen zijn fouten in het bestandspad of ontbrekende afhankelijkheden. Controleer altijd de paden en zorg ervoor dat uw projectbuild Aspose.Cells bevat.
+
+**Kan ik lettertype-informatie uit beveiligde Excel-bestanden halen?**  
+Ja, Aspose.Cells kan bestanden met wachtwoordbeveiliging verwerken. Raadpleeg de documentatie voor methoden om deze werkmappen te ontgrendelen vóór extractie.
+
+**Hoe pas ik de details van het lettertype-uitvoer aan?**  
+Krijg toegang tot specifieke eigenschappen van lettertypeobjecten binnen de lus voor aangepaste uitvoer, zoals naam en stijl.
+
+**Wat moet ik doen als ik prestatieproblemen ervaar bij grote bestanden?**  
+Optimaliseer door de benodigde bladen of gegevensreeksen selectief te laden en overweeg om de geheugenefficiënte functies van Aspose.Cells te gebruiken.
 
 ## Bronnen
 - [Aspose.Cells Java-documentatie](https://reference.aspose.com/cells/java/)

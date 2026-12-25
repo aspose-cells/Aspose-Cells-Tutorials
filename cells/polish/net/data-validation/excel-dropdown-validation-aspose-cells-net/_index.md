@@ -150,20 +150,20 @@ Gotowy do wdrożenia tych rozwiązań? Zacznij od pobrania niezbędnych plików 
 
 ## Sekcja FAQ
 
-1. **Jak mogę sprawdzić poprawność komórek bez list rozwijanych za pomocą Aspose.Cells?**
-   - Właściwości komórki można sprawdzać pod kątem innych typów walidacji, na przykład formatów daty lub liczb.
+**Jak mogę sprawdzić poprawność komórek bez list rozwijanych za pomocą Aspose.Cells?**  
+Właściwości komórki można sprawdzać pod kątem innych typów walidacji, na przykład formatów daty lub liczb.
 
-2. **Co mam zrobić, jeśli nazwa arkusza kalkulacyjnego jest nieprawidłowa?**
-   - Sprawdź dokładnie swój skoroszyt, aby mieć pewność, że odwołujesz się do właściwych nazw arkuszy.
+**Co mam zrobić, jeśli nazwa arkusza kalkulacyjnego jest nieprawidłowa?**  
+Sprawdź dokładnie swój skoroszyt, aby mieć pewność, że odwołujesz się do właściwych nazw arkuszy.
 
-3. **Czy Aspose.Cells może wydajnie obsługiwać duże pliki Excela?**
-   - Tak, korzystaj z funkcji takich jak `LoadOptions` aby ładować tylko niezbędne dane, optymalizując wydajność.
+**Czy Aspose.Cells może wydajnie obsługiwać duże pliki Excela?**  
+Tak, korzystaj z funkcji takich jak `LoadOptions` aby ładować tylko niezbędne dane, optymalizując wydajność.
 
-4. **Czy do użytku produkcyjnego wymagana jest licencja komercyjna?**
-   - Do celów programistycznych wystarczy licencja tymczasowa lub próbna; w celu wdrożenia produkcyjnego należy zakupić licencję.
+**Czy do użytku produkcyjnego wymagana jest licencja komercyjna?**  
+Do celów programistycznych wystarczy licencja tymczasowa lub próbna; w celu wdrożenia produkcyjnego należy zakupić licencję.
 
-5. **Jak mogę zintegrować Aspose.Cells z innymi systemami?**
-   - Poznaj interfejsy API i biblioteki umożliwiające eksportowanie danych z programu Excel do innych formatów, takich jak JSON lub XML, co ułatwia integrację.
+**Jak mogę zintegrować Aspose.Cells z innymi systemami?**  
+Poznaj interfejsy API i biblioteki umożliwiające eksportowanie danych z programu Excel do innych formatów, takich jak JSON lub XML, co ułatwia integrację.
 
 ## Zasoby
 

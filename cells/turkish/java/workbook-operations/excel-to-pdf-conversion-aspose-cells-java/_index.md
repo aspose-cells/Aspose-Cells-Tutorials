@@ -129,16 +129,22 @@ En iyi performansı sağlamak için:
 - Daha gelişmiş belge işleme yetenekleri için Aspose.Cells'in ek özelliklerini keşfedin.
 Uygulamaya başlamaya hazır mısınız? Daha fazla rehberlik ve destek için aşağıdaki kaynaklarımıza göz atın!
 ## SSS Bölümü
-1. **Java için Aspose.Cells ne için kullanılır?**
-   - Excel dosyalarının düzenlenmesine ve özel kaynak yönetimiyle PDF'e dönüştürülmesine olanak sağlayan bir kütüphanedir.
-2. **Excel'den PDF'e dönüştürme işleminde büyük resimleri nasıl işlerim?**
-   - Gömmeden önce görüntü boyutlarını optimize edin `IStreamProvider`.
-3. **Lisans satın almadan Aspose.Cells'i hemen kullanabilir miyim?**
-   - Evet, özelliklerini değerlendirmek için ücretsiz denemeye başlayabilirsiniz.
-4. **Excel dosyalarını PDF'ye dönüştürürken karşılaşılan yaygın sorunlar nelerdir?**
-   - Kaynakların kötü yönetimi, yanlış dosya yolları ve yetersiz bellek ayırma yaygın hatalardır.
-5. **Aspose.Cells'i mevcut Java projelerime nasıl entegre edebilirim?**
-   - Kurulum bölümünde açıklandığı gibi bağımlılık yönetimi için Maven veya Gradle kullanın.
+
+**Java için Aspose.Cells ne için kullanılır?**  
+Excel dosyalarının düzenlenmesine ve özel kaynak yönetimiyle PDF'e dönüştürülmesine olanak sağlayan bir kütüphanedir.
+
+**Excel'den PDF'e dönüştürme işleminde büyük resimleri nasıl işlerim?**  
+Gömmeden önce görüntü boyutlarını optimize edin `IStreamProvider`.
+
+**Lisans satın almadan Aspose.Cells'i hemen kullanabilir miyim?**  
+Evet, özelliklerini değerlendirmek için ücretsiz denemeye başlayabilirsiniz.
+
+**Excel dosyalarını PDF'ye dönüştürürken karşılaşılan yaygın sorunlar nelerdir?**  
+Kaynakların kötü yönetimi, yanlış dosya yolları ve yetersiz bellek ayırma yaygın hatalardır.
+
+**Aspose.Cells'i mevcut Java projelerime nasıl entegre edebilirim?**  
+Kurulum bölümünde açıklandığı gibi bağımlılık yönetimi için Maven veya Gradle kullanın.
+
 ## Kaynaklar
 - **Belgeler:** [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/java/)
 - **İndirmek:** [Aspose.Cells Sürümleri](https://releases.aspose.com/cells/java/)

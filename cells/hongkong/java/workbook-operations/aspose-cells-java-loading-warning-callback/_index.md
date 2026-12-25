@@ -120,16 +120,21 @@ book.save(outDir + "/outputDuplicateDefinedName.xlsx");
 - 探索 Aspose.Cells 的其他功能，如格式或圖表操作。
 
 ## 常見問題部分
-1. **Aspose.Cells 中的警訊是什麼？**
-   - 它是一種捕獲和處理在載入 Excel 文件期間發生的警告的機制。
-2. **我可以立即使用 Aspose.Cells for Java 而不購買授權嗎？**
-   - 是的，您可以先免費試用。
-3. **如何在我的專案中設定載入選項？**
-   - 使用 `LoadOptions` 並在載入工作簿之前設定所需的配置。
-4. **警告回調捕捉哪些常見警告？**
-   - 重複定義的名稱、不正確的資料格式等。
-5. **Aspose.Cells 是否與所有 Java IDE 相容？**
-   - 是的，它與大多數流行的 Java 開發環境（如 IntelliJ IDEA 和 Eclipse）無縫整合。
+
+**Aspose.Cells 中的警訊是什麼？**  
+它是一種捕獲和處理在載入 Excel 文件期間發生的警告的機制。
+
+**我可以立即使用 Aspose.Cells for Java 而不購買授權嗎？**  
+是的，您可以先免費試用。
+
+**如何在我的專案中設定載入選項？**  
+使用 `LoadOptions` 並在載入工作簿之前設定所需的配置。
+
+**警告回調捕捉哪些常見警告？**  
+重複定義的名稱、不正確的資料格式等。
+
+**Aspose.Cells 是否與所有 Java IDE 相容？**  
+是的，它與大多數流行的 Java 開發環境（如 IntelliJ IDEA 和 Eclipse）無縫整合。
 
 ## 資源
 - **文件**： [Aspose.Cells for Java參考](https://reference.aspose.com/cells/java/)

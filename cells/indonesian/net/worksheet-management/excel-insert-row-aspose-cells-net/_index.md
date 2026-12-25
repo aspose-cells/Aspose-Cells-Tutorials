@@ -93,16 +93,22 @@ Nagy adathalmazokkal való munka során a teljesítmény optimalizálása érdek
 Most már megtanultad, hogyan szúrhatsz be hatékonyan sorokat egy Excel-munkalapba az Aspose.Cells for .NET használatával. Ez az útmutató a könyvtár beállítását, a sorok beszúrásának megvalósítását ismertette, valamint betekintést nyújtott a gyakorlati alkalmazásokba és a teljesítménnyel kapcsolatos szempontokba.
 **Következő lépések:** Fedezze fel az Aspose.Cells további funkcióit, például a cellaformázást vagy az adatérvényesítést, hogy tovább fokozza Excel-automatizálási képességeit.
 ## GYIK szekció (H2)
-1. **Hogyan kezelhetek nagy Excel fájlokat az Aspose.Cells segítségével?**
-   - Használjon streamelési technikákat és kötegelt műveleteket a memória hatékony kezeléséhez.
-2. **Beszúrhatok egyszerre több sort az Aspose.Cells használatával?**
-   - Igen, használd a `InsertRows` módszer egynél több sor egyidejű beszúrására.
-3. **Mi van, ha az Excel fájlformátumom eltér (pl. .xlsx)?**
-   - Az Aspose.Cells különféle formátumokat támogat; egyszerűen állítsa be a fájl elérési útjának kiterjesztését és inicializálását ennek megfelelően.
-4. **Van-e korlátozás arra vonatkozóan, hogy hány sort tudok beszúrni?**
-   - korlát általában a rendszermemóriától függ, de az Aspose.Cells megfelelő erőforrás-kezeléssel hatékonyan kezeli a nagy fájlokat.
-5. **Hogyan kezeljem a kivételeket az Excel műveletek során?**
-   - Implementálj try-catch blokkokat a kódod köré a hibák szabályos kezelése és az erőforrások megfelelő felszabadítása érdekében.
+
+**Hogyan kezelhetek nagy Excel fájlokat az Aspose.Cells segítségével?**  
+Használjon streamelési technikákat és kötegelt műveleteket a memória hatékony kezeléséhez.
+
+**Beszúrhatok egyszerre több sort az Aspose.Cells használatával?**  
+Igen, használd a `InsertRows` módszer egynél több sor egyidejű beszúrására.
+
+**Mi van, ha az Excel fájlformátumom eltér (pl. .xlsx)?**  
+Az Aspose.Cells különféle formátumokat támogat; egyszerűen állítsa be a fájl elérési útjának kiterjesztését és inicializálását ennek megfelelően.
+
+**Van-e korlátozás arra vonatkozóan, hogy hány sort tudok beszúrni?**  
+korlát általában a rendszermemóriától függ, de az Aspose.Cells megfelelő erőforrás-kezeléssel hatékonyan kezeli a nagy fájlokat.
+
+**Hogyan kezeljem a kivételeket az Excel műveletek során?**  
+Implementálj try-catch blokkokat a kódod köré a hibák szabályos kezelése és az erőforrások megfelelő felszabadítása érdekében.
+
 ## Erőforrás
 - [Aspose.Cells .NET dokumentációhoz](https://reference.aspose.com/cells/net/)
 - [Aspose.Cells letöltése .NET-hez](https://releases.aspose.com/cells/net/)

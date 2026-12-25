@@ -165,9 +165,12 @@ Om de prestaties te optimaliseren:
 Door deze handleiding te volgen, hebt u geleerd hoe u cirkeldiagrammen in Excel kunt maken, configureren en aanpassen met Aspose.Cells voor Java. Deze krachtige bibliotheek stelt ontwikkelaars in staat om geavanceerde spreadsheetfunctionaliteit naadloos te integreren in hun Java-applicaties.
 Voor verdere verkenning kunt u overwegen om u te verdiepen in andere grafiektypen of uw mogelijkheden voor gegevensmanipulatie uit te breiden met extra functies die Aspose.Cells biedt.
 ## FAQ-sectie
-1. **Kan ik Aspose.Cells gratis gebruiken?**
-   - Ja, er is een gratis proefversie beschikbaar. Voor volledige toegang tot de functies zonder beperkingen kunt u een tijdelijke licentie aanvragen.
-2. **Is het mogelijk om andere grafiektypen te maken met Aspose.Cells?**
-   - Absoluut! Je kunt staafdiagrammen, lijngrafieken en meer maken door de `ChartType`.
-3. **Hoe werk ik met grote datasets in Excel met Java?**
-   - Gebruik efficiënte technieken voor het laden van gegevens en overweeg streaming voor zeer grote bestanden.
+
+**Kan ik Aspose.Cells gratis gebruiken?**  
+Ja, er is een gratis proefversie beschikbaar. Voor volledige toegang tot de functies zonder beperkingen kunt u een tijdelijke licentie aanvragen.
+
+**Is het mogelijk om andere grafiektypen te maken met Aspose.Cells?**  
+Absoluut! Je kunt staafdiagrammen, lijngrafieken en meer maken door de `ChartType`.
+
+**Hoe werk ik met grote datasets in Excel met Java?**  
+Gebruik efficiënte technieken voor het laden van gegevens en overweeg streaming voor zeer grote bestanden.

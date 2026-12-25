@@ -123,19 +123,19 @@ Başlamaya hazır mısınız? Bu adımları bir sonraki Java projenizde uygulama
 
 ## SSS Bölümü
 
-1. **Aspose.Cells'i ücretsiz kullanabilir miyim?**
-   - Evet, geçici lisans alabilir veya deneme süresi boyunca kütüphaneyi kısıtlamalarla deneyebilirsiniz.
+**Aspose.Cells'i ücretsiz kullanabilir miyim?**  
+Evet, geçici lisans alabilir veya deneme süresi boyunca kütüphaneyi kısıtlamalarla deneyebilirsiniz.
 
-2. **Aspose.Cells hangi Excel formatlarını destekliyor?**
-   - .xls ve .xlsx gibi dosyaları destekler.
+**Aspose.Cells hangi Excel formatlarını destekliyor?**  
+.xls ve .xlsx gibi dosyaları destekler.
 
-3. **Büyük veri kümelerini nasıl verimli bir şekilde yönetebilirim?**
-   - Bellek kullanımını etkin bir şekilde yönetmek için akışları kullanın.
+**Büyük veri kümelerini nasıl verimli bir şekilde yönetebilirim?**  
+Bellek kullanımını etkin bir şekilde yönetmek için akışları kullanın.
 
-4. **Aspose.Cells tüm Java sürümleriyle uyumlu mudur?**
-   - JDK 8 ve üzeri sürümlerde en iyi şekilde çalışır.
+**Aspose.Cells tüm Java sürümleriyle uyumlu mudur?**  
+JDK 8 ve üzeri sürümlerde en iyi şekilde çalışır.
 
-5. **Excel dosyam şifreyle korunuyorsa ne olur?**
-   - Aspose.Cells, uygun metot çağrılarını kullanarak dosyaların kilidini açabilir.
+**Excel dosyam şifreyle korunuyorsa ne olur?**  
+Aspose.Cells, uygun metot çağrılarını kullanarak dosyaların kilidini açabilir.
 
 Daha detaylı bilgi için bkz. [Aspose Belgeleri](https://reference.aspose.com/cells/java/) ve bu güçlü kütüphane hakkındaki anlayışınızı genişletmek için ek kaynakları keşfedin.

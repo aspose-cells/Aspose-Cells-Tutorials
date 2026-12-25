@@ -126,16 +126,21 @@ Pertimbangkan untuk menjelajahi fitur tambahan seperti memformat sel atau menang
 Siap untuk mengembangkan keterampilan Anda lebih jauh? Pelajari lebih dalam [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/) dan coba terapkan teknik ini dalam proyek Anda hari ini!
 
 ## GYIK szekció
-1. **Untuk apa Aspose.Cells for Java digunakan?**
-   - Ini adalah pustaka yang hebat untuk manipulasi berkas Excel, yang memungkinkan pengembang untuk membuat, memodifikasi, dan mengelola buku kerja secara terprogram.
-2. **Használhatom az Aspose.Cells-t licenc nélkül?**
-   - Ya, tetapi dengan kemampuan terbatas. Lisensi sementara atau permanen diperlukan untuk akses penuh.
-3. **Bagaimana cara menambahkan data ke buku kerja saya setelah dibuat?**
-   - Használd ki a `Worksheet` és `Cells` kelas untuk memasukkan dan memanipulasi data dalam lembar Anda.
-4. **Az Aspose.Cells kompatibilis az összes Excel verzióval?**
-   - Mendukung berbagai format Excel, memastikan kompatibilitas di berbagai versi.
-5. **Apa saja masalah umum saat menggunakan Aspose.Cells?**
-   - Tantangan umum meliputi pengelolaan kumpulan data besar secara efisien dan konfigurasi pengaturan halaman dengan benar—lihat dokumentasi untuk kiat pemecahan masalah.
+
+**Untuk apa Aspose.Cells for Java digunakan?**  
+Ini adalah pustaka yang hebat untuk manipulasi berkas Excel, yang memungkinkan pengembang untuk membuat, memodifikasi, dan mengelola buku kerja secara terprogram.
+
+**Használhatom az Aspose.Cells-t licenc nélkül?**  
+Ya, tetapi dengan kemampuan terbatas. Lisensi sementara atau permanen diperlukan untuk akses penuh.
+
+**Bagaimana cara menambahkan data ke buku kerja saya setelah dibuat?**  
+Használd ki a `Worksheet` és `Cells` kelas untuk memasukkan dan memanipulasi data dalam lembar Anda.
+
+**Az Aspose.Cells kompatibilis az összes Excel verzióval?**  
+Mendukung berbagai format Excel, memastikan kompatibilitas di berbagai versi.
+
+**Apa saja masalah umum saat menggunakan Aspose.Cells?**  
+Tantangan umum meliputi pengelolaan kumpulan data besar secara efisien dan konfigurasi pengaturan halaman dengan benar—lihat dokumentasi untuk kiat pemecahan masalah.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

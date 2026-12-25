@@ -141,20 +141,20 @@ Siap menerapkan solusi ini? Cobalah hari ini!
 
 ## GYIK szekció
 
-1. **Apa keuntungan utama menggunakan Aspose.Cells for .NET untuk penyortiran data?**
-   - Ini menyediakan kerangka kerja yang kuat untuk menangani berkas Excel secara terprogram dengan kinerja dan akurasi tinggi, terutama berguna dalam kumpulan data besar.
+**Apa keuntungan utama menggunakan Aspose.Cells for .NET untuk penyortiran data?**  
+Ini menyediakan kerangka kerja yang kuat untuk menangani berkas Excel secara terprogram dengan kinerja dan akurasi tinggi, terutama berguna dalam kumpulan data besar.
 
-2. **Bisakah saya mengurutkan data di beberapa kolom secara bersamaan?**
-   - Ya, Anda dapat menambahkan beberapa kunci ke objek sorter Anda untuk mencapai penyortiran multikolom.
+**Bisakah saya mengurutkan data di beberapa kolom secara bersamaan?**  
+Ya, Anda dapat menambahkan beberapa kunci ke objek sorter Anda untuk mencapai penyortiran multikolom.
 
-3. **Bagaimana cara memastikan data saya diurutkan berdasarkan angka dan bukan abjad?**
-   - Használd a `SortAsNumber` properti kelas DataSorter untuk menerapkan pengurutan numerik.
+**Bagaimana cara memastikan data saya diurutkan berdasarkan angka dan bukan abjad?**  
+Használd a `SortAsNumber` properti kelas DataSorter untuk menerapkan pengurutan numerik.
 
-4. **Apa yang harus saya lakukan jika kumpulan data saya terlalu besar dan menyebabkan masalah kinerja?**
-   - Optimalkan dengan mempersempit rentang yang sedang diurutkan, dan kelola penggunaan memori secara efektif.
+**Apa yang harus saya lakukan jika kumpulan data saya terlalu besar dan menyebabkan masalah kinerja?**  
+Optimalkan dengan mempersempit rentang yang sedang diurutkan, dan kelola penggunaan memori secara efektif.
 
-5. **Apakah Aspose.Cells kompatibel dengan semua versi file Excel?**
-   - Ya, ini mendukung berbagai format file Excel termasuk versi lama seperti XLS.
+**Apakah Aspose.Cells kompatibel dengan semua versi file Excel?**  
+Ya, ini mendukung berbagai format file Excel termasuk versi lama seperti XLS.
 
 ## Erőforrás
 - [Aspose.Cells .NET dokumentációhoz](https://reference.aspose.com/cells/net/)

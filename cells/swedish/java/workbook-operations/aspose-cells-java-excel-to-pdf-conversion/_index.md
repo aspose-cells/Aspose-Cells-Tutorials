@@ -158,20 +158,20 @@ Experimentera med ytterligare funktioner i Aspose.Cells, som diagramkonvertering
 
 ## FAQ-sektion
 
-1. **Hur uppdaterar jag Aspose.Cells för Java?**
-   - Uppdatera genom att ändra versionsnumret i din byggverktygskonfiguration och importera beroenden igen.
+**Hur uppdaterar jag Aspose.Cells för Java?**  
+Uppdatera genom att ändra versionsnumret i din byggverktygskonfiguration och importera beroenden igen.
 
-2. **Kan jag konvertera flera Excel-ark till en enda PDF?**
-   - Ja, konfigurera PDF-sparalternativ för att kombinera alla kalkylblad till ett dokument.
+**Kan jag konvertera flera Excel-ark till en enda PDF?**  
+Ja, konfigurera PDF-sparalternativ för att kombinera alla kalkylblad till ett dokument.
 
-3. **Vilket är det bästa sättet att hantera stora Excel-filer?**
-   - Använd Aspose.Cells minnesoptimeringsfunktioner och överväg bearbetning i mindre bitar.
+**Vilket är det bästa sättet att hantera stora Excel-filer?**  
+Använd Aspose.Cells minnesoptimeringsfunktioner och överväg bearbetning i mindre bitar.
 
-4. **Finns det någon gräns för filstorleken för konvertering?**
-   - Inga inneboende begränsningar, men prestandan kan försämras med mycket stora filer; optimera din metod därefter.
+**Finns det någon gräns för filstorleken för konvertering?**  
+Inga inneboende begränsningar, men prestandan kan försämras med mycket stora filer; optimera din metod därefter.
 
-5. **Hur får jag support om jag stöter på problem?**
-   - Besök [Asposes forum](https://forum.aspose.com/c/cells/9) eller kontrollera [dokumentation](https://reference.aspose.com/cells/java/) för felsökningstips.
+**Hur får jag support om jag stöter på problem?**  
+Besök [Asposes forum](https://forum.aspose.com/c/cells/9) eller kontrollera [dokumentation](https://reference.aspose.com/cells/java/) för felsökningstips.
 
 ## Resurser
 

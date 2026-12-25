@@ -158,20 +158,20 @@ Pronti a implementare queste soluzioni? Iniziate subito a sperimentare un sempli
 
 ## Sezione FAQ
 
-1. **Posso usare Aspose.Cells senza Java?**
-   - No, questa guida è specifica per le implementazioni Java che utilizzano Aspose.Cells per Java.
+**Posso usare Aspose.Cells senza Java?**  
+No, questa guida è specifica per le implementazioni Java che utilizzano Aspose.Cells per Java.
 
-2. **Come posso aggiornare la versione della mia libreria Aspose.Cells in Maven?**
-   - Aggiornare il `<version>` tagga nel tuo `pom.xml` file con il numero di versione desiderato.
+**Come posso aggiornare la versione della mia libreria Aspose.Cells in Maven?**  
+Aggiornare il `<version>` tagga nel tuo `pom.xml` file con il numero di versione desiderato.
 
-3. **Quali sono alcuni problemi comuni durante l'esportazione di PDF?**
-   - Assicurati che tutti i dati siano stati calcolati prima di salvare e controlla che tutte le impostazioni siano in linea con le tue esigenze di esportazione.
+**Quali sono alcuni problemi comuni durante l'esportazione di PDF?**  
+Assicurati che tutti i dati siano stati calcolati prima di salvare e controlla che tutte le impostazioni siano in linea con le tue esigenze di esportazione.
 
-4. **Esiste un limite al numero di tabelle pivot che posso personalizzare per ogni cartella di lavoro?**
-   - Non ci sono limitazioni significative, ma è importante gestire le risorse in modo efficiente per ottenere prestazioni ottimali.
+**Esiste un limite al numero di tabelle pivot che posso personalizzare per ogni cartella di lavoro?**  
+Non ci sono limitazioni significative, ma è importante gestire le risorse in modo efficiente per ottenere prestazioni ottimali.
 
-5. **Come posso risolvere gli errori di personalizzazione delle etichette?**
-   - Il metodo di doppio controllo sostituisce il tuo `GlobalizationSettings` estensione e assicurarsi che corrispondano al formato previsto di Aspose.Cells.
+**Come posso risolvere gli errori di personalizzazione delle etichette?**  
+Il metodo di doppio controllo sostituisce il tuo `GlobalizationSettings` estensione e assicurarsi che corrispondano al formato previsto di Aspose.Cells.
 
 ## Risorse
 - [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/java/)

@@ -136,16 +136,21 @@ Dzięki temu przewodnikowi nauczyłeś się, jak inicjować skoroszyt, tworzyć 
 **Następne kroki**Eksperymentuj z dodatkowymi opcjami stylizacji lub zintegruj Aspose.Cells z większymi aplikacjami, aby zobaczyć, co jeszcze potrafi!
 
 ## Sekcja FAQ
-1. **Jakie jest główne zastosowanie Aspose.Cells w Javie?**
-   - Umożliwia kompleksową manipulację i zarządzanie plikami Excela w aplikacjach Java.
-2. **Jak mogę stylizować wiele komórek jednocześnie?**
-   - Przechodź przez zakresy komórek i stosuj style programowo.
-3. **Czy mogę zmienić rozmiar czcionki za pomocą Aspose.Cells?**
-   - Tak, uzyskaj dostęp `Font` właściwości obiektu, aby dostosować jego rozmiar według potrzeb.
-4. **Co zrobić, jeśli mój plik Excel nie załaduje się prawidłowo?**
-   - Sprawdź ścieżkę pliku i upewnij się, że prawidłowo skonfigurowałeś zależności.
-5. **Czy istnieje sposób na warunkowe stosowanie stylów?**
-   - Wykorzystaj logikę Java do określenia warunków, w których powinny zostać zastosowane style.
+
+**Jakie jest główne zastosowanie Aspose.Cells w Javie?**  
+Umożliwia kompleksową manipulację i zarządzanie plikami Excela w aplikacjach Java.
+
+**Jak mogę stylizować wiele komórek jednocześnie?**  
+Przechodź przez zakresy komórek i stosuj style programowo.
+
+**Czy mogę zmienić rozmiar czcionki za pomocą Aspose.Cells?**  
+Tak, uzyskaj dostęp `Font` właściwości obiektu, aby dostosować jego rozmiar według potrzeb.
+
+**Co zrobić, jeśli mój plik Excel nie załaduje się prawidłowo?**  
+Sprawdź ścieżkę pliku i upewnij się, że prawidłowo skonfigurowałeś zależności.
+
+**Czy istnieje sposób na warunkowe stosowanie stylów?**  
+Wykorzystaj logikę Java do określenia warunków, w których powinny zostać zastosowane style.
 
 ## Zasoby
 Więcej informacji znajdziesz w następujących zasobach:

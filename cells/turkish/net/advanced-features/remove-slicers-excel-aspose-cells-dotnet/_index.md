@@ -138,20 +138,20 @@ Excel otomasyon yeteneklerinizi daha da geliştirmek için dinamik grafikler olu
 
 ## SSS Bölümü
 
-1. **Excel'de dilimleyici nedir?**
-   - Dilimleyici, kullanıcıların eklemek veya hariç tutmak istedikleri öğeleri tıklayarak pivot tablolarındaki verileri kolayca filtrelemelerine olanak tanıyan görsel bir filtredir.
+**Excel'de dilimleyici nedir?**  
+Dilimleyici, kullanıcıların eklemek veya hariç tutmak istedikleri öğeleri tıklayarak pivot tablolarındaki verileri kolayca filtrelemelerine olanak tanıyan görsel bir filtredir.
 
-2. **Aspose.Cells for .NET ile birden fazla dilimleyiciyi aynı anda kaldırabilir miyim?**
-   - Evet, üzerinde yineleme yapın `Slicers` toplama ve kullanma `Remove` Bir döngüdeki yöntem.
+**Aspose.Cells for .NET ile birden fazla dilimleyiciyi aynı anda kaldırabilir miyim?**  
+Evet, üzerinde yineleme yapın `Slicers` toplama ve kullanma `Remove` Bir döngüdeki yöntem.
 
-3. **Aspose.Cells for .NET'i kullanmanın herhangi bir lisans maliyeti var mı?**
-   - Ücretsiz deneme sürümü mevcuttur; ancak genişletilmiş özellikler için geçici veya tam lisans satın almayı düşünün.
+**Aspose.Cells for .NET'i kullanmanın herhangi bir lisans maliyeti var mı?**  
+Ücretsiz deneme sürümü mevcuttur; ancak genişletilmiş özellikler için geçici veya tam lisans satın almayı düşünün.
 
-4. **Dilimleyicileri kaldırırken oluşan hataları nasıl düzeltebilirim?**
-   - Çalışma kitabı ve çalışma sayfası yollarının doğru olduğundan emin olun ve dilimleyicileri kaldırmaya çalışmadan önce bunların var olduğundan emin olun.
+**Dilimleyicileri kaldırırken oluşan hataları nasıl düzeltebilirim?**  
+Çalışma kitabı ve çalışma sayfası yollarının doğru olduğundan emin olun ve dilimleyicileri kaldırmaya çalışmadan önce bunların var olduğundan emin olun.
 
-5. **Aspose.Cells .NET dışındaki ortamlarda kullanılabilir mi?**
-   - Aspose.Cells, .NET uygulamaları için tasarlanmıştır, ancak Java veya Python gibi diğer platformlar için de eşdeğer kütüphaneler mevcuttur.
+**Aspose.Cells .NET dışındaki ortamlarda kullanılabilir mi?**  
+Aspose.Cells, .NET uygulamaları için tasarlanmıştır, ancak Java veya Python gibi diğer platformlar için de eşdeğer kütüphaneler mevcuttur.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/)

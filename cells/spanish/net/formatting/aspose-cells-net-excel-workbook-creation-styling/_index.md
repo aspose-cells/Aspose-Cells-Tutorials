@@ -147,16 +147,20 @@ En este tutorial, aprendió a crear instancias y aplicar estilos a libros de Exc
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Cells para .NET?**
-   - Una biblioteca completa para administrar archivos Excel mediante programación en entornos .NET.
-2. **¿Cómo instalo Aspose.Cells para .NET?**
-   - Utilice la CLI de .NET o el Administrador de paquetes NuGet para agregarlo como una dependencia en su proyecto.
-3. **¿Puedo utilizar Aspose.Cells sin una licencia?**
-   - Sí, pero con funcionalidad limitada. Considere adquirir una licencia temporal o comprada para disfrutar de todas las funciones.
-4. **¿Cuáles son los problemas comunes al utilizar Aspose.Cells?**
-   - Asegúrese de tener la versión correcta de .NET y de que la biblioteca tenga la licencia adecuada para todas las funciones.
-5. **¿Dónde puedo encontrar ayuda si tengo problemas?**
-   - Visita el [Foro de Aspose](https://forum.aspose.com/c/cells/9) para apoyo comunitario y oficial.
+**¿Qué es Aspose.Cells para .NET?**  
+Una biblioteca completa para administrar archivos Excel mediante programación en entornos .NET.
+
+**¿Cómo instalo Aspose.Cells para .NET?**  
+Utilice la CLI de .NET o el Administrador de paquetes NuGet para agregarlo como una dependencia en su proyecto.
+
+**¿Puedo utilizar Aspose.Cells sin una licencia?**  
+Sí, pero con funcionalidad limitada. Considere adquirir una licencia temporal o comprada para disfrutar de todas las funciones.
+
+**¿Cuáles son los problemas comunes al utilizar Aspose.Cells?**  
+Asegúrese de tener la versión correcta de .NET y de que la biblioteca tenga la licencia adecuada para todas las funciones.
+
+**¿Dónde puedo encontrar ayuda si tengo problemas?**  
+Visita el [Foro de Aspose](https://forum.aspose.com/c/cells/9) para apoyo comunitario y oficial.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/cells/net/)

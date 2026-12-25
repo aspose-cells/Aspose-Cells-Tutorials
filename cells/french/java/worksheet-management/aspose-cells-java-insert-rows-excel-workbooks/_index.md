@@ -167,20 +167,20 @@ Félicitations ! Vous avez appris à insérer efficacement des lignes dans des 
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Cells pour Java ?**
-   - Une bibliothèque permettant la manipulation programmatique de fichiers Excel sans avoir besoin d'installer Microsoft Office.
-   
-2. **Puis-je modifier d’autres aspects d’un fichier Excel à l’aide d’Aspose.Cells ?**
-   - Oui, vous pouvez mettre à jour les valeurs des cellules, formater les cellules et même créer des graphiques complexes par programmation.
+**Qu'est-ce qu'Aspose.Cells pour Java ?**  
+Une bibliothèque permettant la manipulation programmatique de fichiers Excel sans avoir besoin d'installer Microsoft Office.
 
-3. **Comment gérer des fichiers Excel volumineux avec Aspose.Cells ?**
-   - Traitez en sections plus petites ou utilisez des techniques de gestion de la mémoire pour optimiser les performances.
+**Puis-je modifier d’autres aspects d’un fichier Excel à l’aide d’Aspose.Cells ?**  
+Oui, vous pouvez mettre à jour les valeurs des cellules, formater les cellules et même créer des graphiques complexes par programmation.
 
-4. **Existe-t-il un support pour d’autres formats de fichiers en plus de .xls et .xlsx ?**
-   - Oui, Aspose.Cells prend en charge une variété de formats de feuille de calcul tels que CSV, JSON, etc.
+**Comment gérer des fichiers Excel volumineux avec Aspose.Cells ?**  
+Traitez en sections plus petites ou utilisez des techniques de gestion de la mémoire pour optimiser les performances.
 
-5. **Que faire si je rencontre des erreurs lors de la mise en œuvre ?**
-   - Consultez la documentation sur [Documentation Aspose](https://reference.aspose.com/cells/java/) ou contactez le forum communautaire pour obtenir de l'aide.
+**Existe-t-il un support pour d’autres formats de fichiers en plus de .xls et .xlsx ?**  
+Oui, Aspose.Cells prend en charge une variété de formats de feuille de calcul tels que CSV, JSON, etc.
+
+**Que faire si je rencontre des erreurs lors de la mise en œuvre ?**  
+Consultez la documentation sur [Documentation Aspose](https://reference.aspose.com/cells/java/) ou contactez le forum communautaire pour obtenir de l'aide.
 
 ## Ressources
 

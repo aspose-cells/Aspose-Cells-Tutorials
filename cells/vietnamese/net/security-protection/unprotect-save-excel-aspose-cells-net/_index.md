@@ -142,20 +142,20 @@ Các bước tiếp theo bao gồm khám phá các chức năng nâng cao hơn n
 
 ## Phần Câu hỏi thường gặp
 
-1. **Nếu bảng tính vẫn được bảo vệ sau khi chạy thì sao? `Unprotect()`?**
-   - Đảm bảo không có biện pháp bảo vệ bổ sung nào như mật khẩu cấp độ sổ làm việc.
-   
-2. **Tôi có thể lưu tệp Excel ở định dạng khác ngoài Excel 97-2003 không?**
-   - Có, Aspose.Cells hỗ trợ nhiều định dạng khác nhau bao gồm XLSX, CSV, v.v.
+**Nếu bảng tính vẫn được bảo vệ sau khi chạy thì sao? `Unprotect()`?**  
+Đảm bảo không có biện pháp bảo vệ bổ sung nào như mật khẩu cấp độ sổ làm việc.
 
-3. **Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả bằng Aspose.Cells?**
-   - Sử dụng các biện pháp tiết kiệm bộ nhớ như truyền dữ liệu thay vì tải toàn bộ sổ làm việc vào bộ nhớ.
+**Tôi có thể lưu tệp Excel ở định dạng khác ngoài Excel 97-2003 không?**  
+Có, Aspose.Cells hỗ trợ nhiều định dạng khác nhau bao gồm XLSX, CSV, v.v.
 
-4. **Có cần phải có giấy phép cho tất cả các chức năng không?**
-   - Một số tính năng nâng cao yêu cầu phải có giấy phép hợp lệ, nhưng bạn có thể kiểm tra các hoạt động cơ bản bằng phiên bản dùng thử miễn phí.
+**Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả bằng Aspose.Cells?**  
+Sử dụng các biện pháp tiết kiệm bộ nhớ như truyền dữ liệu thay vì tải toàn bộ sổ làm việc vào bộ nhớ.
 
-5. **Tôi phải làm gì nếu gặp lỗi trong quá trình thao tác với bảng tính?**
-   - Kiểm tra thông báo lỗi để tìm manh mối và tham khảo [Tài liệu của Aspose](https://reference.aspose.com/cells/net/) hoặc [diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9).
+**Có cần phải có giấy phép cho tất cả các chức năng không?**  
+Một số tính năng nâng cao yêu cầu phải có giấy phép hợp lệ, nhưng bạn có thể kiểm tra các hoạt động cơ bản bằng phiên bản dùng thử miễn phí.
+
+**Tôi phải làm gì nếu gặp lỗi trong quá trình thao tác với bảng tính?**  
+Kiểm tra thông báo lỗi để tìm manh mối và tham khảo [Tài liệu của Aspose](https://reference.aspose.com/cells/net/) hoặc [diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9).
 
 ## Tài nguyên
 

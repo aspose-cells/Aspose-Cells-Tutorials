@@ -134,18 +134,6 @@ ArrayList<String> lstLabels = ch.getCategoryAxis().getAxisLabels();
 ## Fazit
 Sie verfügen jetzt über eine vollständige, produktionsreife Methode zum **Verarbeiten großer Excel-Dateien** und zum Extrahieren ihrer Diagramm‑Achsenbeschriftungen mit Aspose.Cells für Java. Vom Laden der Arbeitsmappe bis zum Auslesen der Beschriftungen nach einer Diagrammberechnung ist jeder Schritt abgedeckt. Experimentieren Sie gern mit weiteren Diagrammtypen, sekundären Achsen oder benutzerdefiniertem Formatting, wenn Sie dies in Ihre Anwendungen integrieren.
 
-## FAQ-Bereich
-1. **Wie gehe ich effizient mit großen Excel-Dateien um?**  
-   - Teilen Sie die Verarbeitung in kleinere Aufgaben auf, nutzen Sie Streaming‑APIs und geben Sie Objekte explizit frei.  
-2. **Kann ich Aspose.Cells mit anderen Programmiersprachen verwenden?**  
-   - Ja, Aspose bietet Bibliotheken für .NET, C++, Python und weitere.  
-3. **Was ist, wenn mein Diagramm mehrere Achsen hat?**  
-   - Greifen Sie auf jede Achse über Methoden wie `getSecondaryCategoryAxis()` zu.  
-4. **Wie kann ich die abgerufenen Beschriftungen formatieren?**  
-   - Verwenden Sie die Formatting‑APIs von Aspose.Cells, nachdem Sie die Beschriftungs‑Strings erhalten haben.  
-5. **Gibt es Unterstützung für 3D-Diagramme?**  
-   - Ja, Aspose.Cells unterstützt 3D‑Diagrammtypen; das Extrahieren von Achsen funktioniert analog.
-
 ## Häufig gestellte Fragen
 **F: Funktioniert dieser Ansatz mit passwortgeschützten Arbeitsmappen?**  
 A: Ja. Öffnen Sie die Arbeitsmappe mit einem `LoadOptions`‑Objekt, das das Passwort enthält.
@@ -161,6 +149,21 @@ A: Ja, eine permanente Lizenz entfernt Evaluationsbeschränkungen und bietet tec
 
 **F: Wo finde ich weitere Beispiele für die Diagrammbearbeitung?**  
 A: Die offizielle Dokumentation und Beispielprojekte enthalten zahlreiche zusätzliche Szenarien.
+
+**F: Wie gehe ich effizient mit großen Excel-Dateien um?**  
+A: Teilen Sie die Verarbeitung in kleinere Aufgaben auf, nutzen Sie Streaming‑APIs und geben Sie Objekte explizit frei.  
+
+**F: Kann ich Aspose.Cells mit anderen Programmiersprachen verwenden?**  
+A: Ja, Aspose bietet Bibliotheken für .NET, C++, Python und weitere.  
+
+**F: Was ist, wenn mein Diagramm mehrere Achsen hat?**  
+A: Greifen Sie auf jede Achse über Methoden wie `getSecondaryCategoryAxis()` zu.  
+
+**F: Wie kann ich die abgerufenen Beschriftungen formatieren?**  
+A: Verwenden Sie die Formatting‑APIs von Aspose.Cells, nachdem Sie die Beschriftungs‑Strings erhalten haben.  
+
+**F: Gibt es Unterstützung für 3D-Diagramme?**  
+A: Ja, Aspose.Cells unterstützt 3D‑Diagrammtypen; das Extrahieren von Achsen funktioniert analog.
 
 ## Ressourcen
 - **Dokumentation:** [Aspose.Cells Java Reference](https://reference.aspose.com/cells/java/)  

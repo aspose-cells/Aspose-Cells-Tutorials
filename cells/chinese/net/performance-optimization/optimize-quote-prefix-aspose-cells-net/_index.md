@@ -149,16 +149,20 @@ license.SetLicense("path_to_your_license.lic");
 
 ## 常见问题解答部分
 
-1. **电子表格中的引号前缀是什么？**
-   - 引号前缀用于将文本括在引号内，影响 Excel 等应用程序对数据的解释方式。
-2. **我可以使用 Aspose.Cells 一次应用多种样式吗？**
-   - 是的，使用 `StyleFlag` 控制更新期间应用哪些样式属性。
-3. **在 .NET 中处理大型电子表格时如何管理内存？**
-   - 使用后请妥善处理工作簿和工作表对象以释放资源。
-4. **在哪里可以找到更多使用 Aspose.Cells 进行高级格式化的示例？**
-   - 这 [Aspose 文档](https://reference.aspose.com/cells/net/) 提供广泛的指南和代码示例。
-5. **使用 Aspose.Cells 临时许可证有什么好处？**
-   - 临时许可证允许您无限制地评估所有功能，帮助您做出购买决定。
+**电子表格中的引号前缀是什么？**  
+引号前缀用于将文本括在引号内，影响 Excel 等应用程序对数据的解释方式。
+
+**我可以使用 Aspose.Cells 一次应用多种样式吗？**  
+是的，使用 `StyleFlag` 控制更新期间应用哪些样式属性。
+
+**在 .NET 中处理大型电子表格时如何管理内存？**  
+使用后请妥善处理工作簿和工作表对象以释放资源。
+
+**在哪里可以找到更多使用 Aspose.Cells 进行高级格式化的示例？**  
+这 [Aspose 文档](https://reference.aspose.com/cells/net/) 提供广泛的指南和代码示例。
+
+**使用 Aspose.Cells 临时许可证有什么好处？**  
+临时许可证允许您无限制地评估所有功能，帮助您做出购买决定。
 
 ## 资源
 - [Aspose.Cells文档](https://reference.aspose.com/cells/net/)

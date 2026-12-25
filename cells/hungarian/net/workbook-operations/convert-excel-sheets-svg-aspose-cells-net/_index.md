@@ -151,20 +151,20 @@ Most már elsajátítottad az Excel-táblázatok SVG formátumba konvertálásá
 
 ## GYIK szekció
 
-1. **Konvertálhatok egyszerre több Excel fájlt?**
-   - Igen, ismételd végig a fájlokat, és alkalmazd ugyanazt a logikát.
+**Konvertálhatok egyszerre több Excel fájlt?**  
+Igen, ismételd végig a fájlokat, és alkalmazd ugyanazt a logikát.
 
-2. **Mi van, ha az SVG-m nem jelenik meg megfelelően egy weboldalon?**
-   - Ellenőrizd a megjelenítést befolyásoló CSS vagy HTML korlátozásokat.
+**Mi van, ha az SVG-m nem jelenik meg megfelelően egy weboldalon?**  
+Ellenőrizd a megjelenítést befolyásoló CSS vagy HTML korlátozásokat.
 
-3. **Hogyan kezeljem hatékonyan a nagy munkafüzeteket?**
-   - A memóriafelhasználás hatékony kezelése érdekében egyenként dolgozza fel a lapokat.
+**Hogyan kezeljem hatékonyan a nagy munkafüzeteket?**  
+A memóriafelhasználás hatékony kezelése érdekében egyenként dolgozza fel a lapokat.
 
-4. **Ingyenesen használható az Aspose.Cells?**
-   - Létezik próbaverzió, de éles használathoz licencre lehet szükség.
+**Ingyenesen használható az Aspose.Cells?**  
+Létezik próbaverzió, de éles használathoz licencre lehet szükség.
 
-5. **Milyen más formátumokba exportálható az Aspose.Cells?**
-   - Az SVG mellett támogatja a PDF-et, HTML-t és sok más formátumot is.
+**Milyen más formátumokba exportálható az Aspose.Cells?**  
+Az SVG mellett támogatja a PDF-et, HTML-t és sok más formátumot is.
 
 ## Erőforrás
 

@@ -137,16 +137,21 @@ Consider exploring more features of Aspose.Cells like chart manipulation or adva
 **Call-to-Action**: Try implementing this solution in your projects and share your experience with us!
 
 ## FAQ Section
-1. **What is Aspose.Cells for Java?**
-   - A library to create, modify, and manipulate Excel files programmatically in Java applications.
-2. **How do I set up a free trial of Aspose.Cells?**
-   - Download the trial from [Aspose's release page](https://releases.aspose.com/cells/java/).
-3. **Can I use Aspose.Cells for commercial purposes?**
-   - Yes, after purchasing a license through [Aspose’s purchase portal](https://purchase.aspose.com/buy).
-4. **Where can I find documentation for Aspose.Cells?**
-   - Visit the [official documentation page](https://reference.aspose.com/cells/java/).
-5. **What if I encounter issues while using Aspose.Cells?**
-   - Seek support at [Aspose's forum](https://forum.aspose.com/c/cells/9) for assistance.
+
+**What is Aspose.Cells for Java?**  
+A library to create, modify, and manipulate Excel files programmatically in Java applications.
+
+**How do I set up a free trial of Aspose.Cells?**  
+Download the trial from [Aspose's release page](https://releases.aspose.com/cells/java/).
+
+**Can I use Aspose.Cells for commercial purposes?**  
+Yes, after purchasing a license through [Aspose’s purchase portal](https://purchase.aspose.com/buy).
+
+**Where can I find documentation for Aspose.Cells?**  
+Visit the [official documentation page](https://reference.aspose.com/cells/java/).
+
+**What if I encounter issues while using Aspose.Cells?**  
+Seek support at [Aspose's forum](https://forum.aspose.com/c/cells/9) for assistance.
 
 ## Resources
 - **Documentation**: [Aspose.Cells for Java Documentation](https://reference.aspose.com/cells/java/)

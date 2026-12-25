@@ -145,16 +145,21 @@ Bây giờ bạn đã học cách mã hóa và giải mã các tệp ODS bằng 
 **Các bước tiếp theo**:Thử nghiệm các cấu hình khác nhau và tích hợp các tính năng này vào dự án của bạn.
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể sử dụng nó với các tệp Excel không?**
-   - Có, Aspose.Cells hỗ trợ cả định dạng ODS và Excel.
-2. **Nếu mật khẩu bị mất trong quá trình giải mã thì sao?**
-   - Nếu không có mật khẩu chính xác, bạn không thể giải mã tệp. Luôn lưu trữ mật khẩu một cách an toàn.
-3. **Mã hóa ảnh hưởng đến kích thước tệp như thế nào?**
-   - Mã hóa có thể làm tăng nhẹ kích thước tệp do có thêm nhiều lớp bảo mật.
-4. **Aspose.Cells có miễn phí không?**
-   - Có phiên bản dùng thử, nhưng để có đầy đủ tính năng, hãy cân nhắc việc mua giấy phép.
-5. **Yêu cầu hệ thống là gì?**
-   - Đảm bảo bạn có Java và IDE tương thích với nhu cầu của dự án.
+
+**Tôi có thể sử dụng nó với các tệp Excel không?**  
+Có, Aspose.Cells hỗ trợ cả định dạng ODS và Excel.
+
+**Nếu mật khẩu bị mất trong quá trình giải mã thì sao?**  
+Nếu không có mật khẩu chính xác, bạn không thể giải mã tệp. Luôn lưu trữ mật khẩu một cách an toàn.
+
+**Mã hóa ảnh hưởng đến kích thước tệp như thế nào?**  
+Mã hóa có thể làm tăng nhẹ kích thước tệp do có thêm nhiều lớp bảo mật.
+
+**Aspose.Cells có miễn phí không?**  
+Có phiên bản dùng thử, nhưng để có đầy đủ tính năng, hãy cân nhắc việc mua giấy phép.
+
+**Yêu cầu hệ thống là gì?**  
+Đảm bảo bạn có Java và IDE tương thích với nhu cầu của dự án.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/java/)

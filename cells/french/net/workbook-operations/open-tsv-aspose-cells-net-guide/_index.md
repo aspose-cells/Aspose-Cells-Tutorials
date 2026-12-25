@@ -112,20 +112,21 @@ Vous avez appris à ouvrir et à gérer des fichiers TSV avec Aspose.Cells pour 
 Prêt à améliorer vos compétences en gestion de données ? Essayez cette solution dès aujourd'hui !
 
 ## Section FAQ
-1. **Quelle est la meilleure façon de gérer les fichiers TSV volumineux avec Aspose.Cells ?**
-   - Utilisez le chargement et le déchargement basés sur les flux pour gérer efficacement la mémoire.
 
-2. **Puis-je convertir un fichier TSV dans un autre format à l'aide d'Aspose.Cells ?**
-   - Oui, une fois chargé, vous pouvez l'enregistrer dans différents formats comme XLSX ou CSV.
+**Quelle est la meilleure façon de gérer les fichiers TSV volumineux avec Aspose.Cells ?**  
+Utilisez le chargement et le déchargement basés sur les flux pour gérer efficacement la mémoire.
 
-3. **Ai-je besoin d'une licence pour toutes les fonctionnalités d'Aspose.Cells ?**
-   - Une licence temporaire couvre toutes les fonctionnalités pendant la période d'essai ; l'achat est nécessaire pour une utilisation continue.
+**Puis-je convertir un fichier TSV dans un autre format à l'aide d'Aspose.Cells ?**  
+Oui, une fois chargé, vous pouvez l'enregistrer dans différents formats comme XLSX ou CSV.
 
-4. **Existe-t-il une assistance disponible si je rencontre des problèmes ?**
-   - Oui, visitez [Assistance Aspose](https://forum.aspose.com/c/cells/9) pour obtenir de l'aide.
+**Ai-je besoin d'une licence pour toutes les fonctionnalités d'Aspose.Cells ?**  
+Une licence temporaire couvre toutes les fonctionnalités pendant la période d'essai ; l'achat est nécessaire pour une utilisation continue.
 
-5. **Comment gérer les caractères spéciaux dans les fichiers TSV à l'aide d'Aspose.Cells ?**
-   - Assurez-vous que vos options de chargement sont configurées pour interpréter correctement l’encodage des caractères.
+**Existe-t-il une assistance disponible si je rencontre des problèmes ?**  
+Oui, visitez [Assistance Aspose](https://forum.aspose.com/c/cells/9) pour obtenir de l'aide.
+
+**Comment gérer les caractères spéciaux dans les fichiers TSV à l'aide d'Aspose.Cells ?**  
+Assurez-vous que vos options de chargement sont configurées pour interpréter correctement l’encodage des caractères.
 
 ## Ressources
 - **Documentation**: [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/)

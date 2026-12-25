@@ -149,16 +149,21 @@ Bu kılavuzu takip ederek, Aspose.Cells for Java kullanarak Excel çalışma kit
 Excel verilerinizin kontrolünü ele geçirmeye hazır mısınız? Aspose.Cells'i keşfederek daha derinlemesine inceleyin [resmi belgeler](https://reference.aspose.com/cells/java/).
 
 ## SSS Bölümü
-1. **Java için Aspose.Cells nedir?**  
-   Java uygulamalarında Excel dosyalarını programlı olarak yönetmek için güçlü bir kütüphane.
-2. **Aspose.Cells'i nasıl kurarım?**  
-   Yukarıda gösterildiği gibi Maven veya Gradle bağımlılıklarını kullanın ve doğru sürüme sahip olduğunuzdan emin olun.
-3. **Lisans olmadan Aspose.Cells'i kullanabilir miyim?**  
-   Evet, ancak sınırlamalarla. Tam özelliklerin kilidini açmak için geçici bir lisans başvurusunda bulunmayı düşünün.
-4. **Yalnızca boş olmayan hücreler üzerinde nasıl yineleme yapabilirim?**  
-   Kullanmak `getMaxDataRow` Ve `getMaxDataColumn` döngülerinizi sınırlama yöntemleri.
-5. **Performans en iyi uygulamaları nelerdir?**  
-   Verimli bellek yönetimi, toplu işlem ve optimize edilmiş yineleme önemlidir.
+
+**Java için Aspose.Cells nedir?**  
+Java uygulamalarında Excel dosyalarını programlı olarak yönetmek için güçlü bir kütüphane.
+
+**Aspose.Cells'i nasıl kurarım?**  
+Yukarıda gösterildiği gibi Maven veya Gradle bağımlılıklarını kullanın ve doğru sürüme sahip olduğunuzdan emin olun.
+
+**Lisans olmadan Aspose.Cells'i kullanabilir miyim?**  
+Evet, ancak sınırlamalarla. Tam özelliklerin kilidini açmak için geçici bir lisans başvurusunda bulunmayı düşünün.
+
+**Yalnızca boş olmayan hücreler üzerinde nasıl yineleme yapabilirim?**  
+Kullanmak `getMaxDataRow` Ve `getMaxDataColumn` döngülerinizi sınırlama yöntemleri.
+
+**Performans en iyi uygulamaları nelerdir?**  
+Verimli bellek yönetimi, toplu işlem ve optimize edilmiş yineleme önemlidir.
 
 ## Kaynaklar
 - **Belgeler:** [Aspose.Cells Java Belgeleri](https://reference.aspose.com/cells/java/)

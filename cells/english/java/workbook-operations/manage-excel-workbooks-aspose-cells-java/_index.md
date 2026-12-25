@@ -177,9 +177,12 @@ To ensure optimal performance when using Aspose.Cells:
 You've learned how to manage Excel workbooks and slicers with Aspose.Cells for Java. Automating these tasks enhances productivity and ensures accuracy in your data management processes. Continue exploring the library's capabilities by delving into more advanced features and integrations.
 Next Steps: Implement a small project using these functionalities to deepen your understanding.
 ## FAQ Section
-1. **How do I install Aspose.Cells for Java?**
-   - Use Maven or Gradle dependencies as shown in the setup section.
-2. **What is a slicer in Excel?**
-   - A slicer provides an interactive way to filter data and visualize it within pivot tables.
-3. **Can I use Aspose.Cells without a license?**
-   - Yes, but with limitations. Consider applying for a temporary or permanent license for full features.
+
+**How do I install Aspose.Cells for Java?**  
+Use Maven or Gradle dependencies as shown in the setup section.
+
+**What is a slicer in Excel?**  
+A slicer provides an interactive way to filter data and visualize it within pivot tables.
+
+**Can I use Aspose.Cells without a license?**  
+Yes, but with limitations. Consider applying for a temporary or permanent license for full features.

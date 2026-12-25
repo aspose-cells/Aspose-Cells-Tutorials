@@ -132,16 +132,21 @@ Je hebt geleerd hoe je een Excel-werkmap maakt en configureert met Aspose.Cells 
 - Raadpleeg de Aspose.Cells-documentatie voor extra functies.
 
 ## FAQ-sectie
-1. **Hoe installeer ik Aspose.Cells in Visual Studio?**
-   - Gebruik de .NET CLI of Package Manager zoals hierboven weergegeven.
-2. **Kan ik bestaande Excel-bestanden wijzigen?**
-   - Ja, laad een bestaand bestand met `new Workbook("path_to_file.xlsx")`.
-3. **Wat zijn de primaire functies van Aspose.Cells voor .NET?**
-   - Hiermee kunt u Excel-spreadsheets programmatisch maken, wijzigen en opslaan.
-4. **Hoe ga ik efficiënt om met grote datasets?**
-   - Gebruik streams en batchbewerkingen om het geheugengebruik effectief te beheren.
-5. **Is Aspose.Cells gratis te gebruiken?**
-   - Er is een proefversie beschikbaar, maar voor commercieel gebruik is een licentie vereist.
+
+**Hoe installeer ik Aspose.Cells in Visual Studio?**  
+Gebruik de .NET CLI of Package Manager zoals hierboven weergegeven.
+
+**Kan ik bestaande Excel-bestanden wijzigen?**  
+Ja, laad een bestaand bestand met `new Workbook("path_to_file.xlsx")`.
+
+**Wat zijn de primaire functies van Aspose.Cells voor .NET?**  
+Hiermee kunt u Excel-spreadsheets programmatisch maken, wijzigen en opslaan.
+
+**Hoe ga ik efficiënt om met grote datasets?**  
+Gebruik streams en batchbewerkingen om het geheugengebruik effectief te beheren.
+
+**Is Aspose.Cells gratis te gebruiken?**  
+Er is een proefversie beschikbaar, maar voor commercieel gebruik is een licentie vereist.
 
 ## Bronnen
 - [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/)

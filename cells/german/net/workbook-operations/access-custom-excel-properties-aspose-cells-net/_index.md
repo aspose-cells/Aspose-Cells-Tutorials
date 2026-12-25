@@ -146,20 +146,20 @@ Versuchen Sie, diese Lösungen zu implementieren, um zu sehen, wie sie Ihre Exce
 
 ## FAQ-Bereich
 
-1. **Wie installiere ich Aspose.Cells für .NET?**
-   - Installieren Sie es wie zuvor beschrieben über .NET CLI oder Package Manager.
+**Wie installiere ich Aspose.Cells für .NET?**  
+Installieren Sie es wie zuvor beschrieben über .NET CLI oder Package Manager.
 
-2. **Kann ich Aspose.Cells ohne Lizenz verwenden?**
-   - Ja, allerdings mit Einschränkungen. Erwerben Sie eine Test- oder temporäre Lizenz, um alle Funktionen freizuschalten.
+**Kann ich Aspose.Cells ohne Lizenz verwenden?**  
+Ja, allerdings mit Einschränkungen. Erwerben Sie eine Test- oder temporäre Lizenz, um alle Funktionen freizuschalten.
 
-3. **Welche Fehler treten häufig beim Zugriff auf Eigenschaften auf?**
-   - Häufige Probleme sind falsche Dateipfade und nicht vorhandene Eigenschaftsnamen. Stellen Sie sicher, dass Ihr Setup korrekt ist, bevor Sie den Code ausführen.
+**Welche Fehler treten häufig beim Zugriff auf Eigenschaften auf?**  
+Häufige Probleme sind falsche Dateipfade und nicht vorhandene Eigenschaftsnamen. Stellen Sie sicher, dass Ihr Setup korrekt ist, bevor Sie den Code ausführen.
 
-4. **Wie kann ich Aspose.Cells in andere Systeme integrieren?**
-   - Es unterstützt die Integration über APIs, sodass Sie eine nahtlose Verbindung mit Datenbanken oder Webdiensten herstellen können.
+**Wie kann ich Aspose.Cells in andere Systeme integrieren?**  
+Es unterstützt die Integration über APIs, sodass Sie eine nahtlose Verbindung mit Datenbanken oder Webdiensten herstellen können.
 
-5. **Gibt es Leistungseinbußen, wenn häufig auf benutzerdefinierte Eigenschaften zugegriffen wird?**
-   - Der Massenzugriff auf benutzerdefinierte Eigenschaften kann Auswirkungen auf die Leistung haben. Optimieren Sie den Zugriff, indem Sie die Ergebnisse einmal lesen und, wenn möglich, zwischenspeichern.
+**Gibt es Leistungseinbußen, wenn häufig auf benutzerdefinierte Eigenschaften zugegriffen wird?**  
+Der Massenzugriff auf benutzerdefinierte Eigenschaften kann Auswirkungen auf die Leistung haben. Optimieren Sie den Zugriff, indem Sie die Ergebnisse einmal lesen und, wenn möglich, zwischenspeichern.
 
 ## Ressourcen
 - [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/)

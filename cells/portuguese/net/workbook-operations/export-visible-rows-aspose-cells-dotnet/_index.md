@@ -125,16 +125,20 @@ Agora você tem um conhecimento sólido de como usar o Aspose.Cells para .NET pa
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.Cells para .NET?** 
-   Uma biblioteca poderosa para criar, modificar e converter arquivos do Excel programaticamente em aplicativos .NET.
-2. **Posso usar o Aspose.Cells em caráter de teste?**
-   Sim, baixe uma versão de avaliação gratuita para testar os recursos do Aspose.Cells [aqui](https://releases.aspose.com/cells/net/).
-3. **Como posso lidar com arquivos grandes do Excel de forma eficiente com o Aspose.Cells?**
-   Use intervalos específicos para exportação de dados e gerencie a memória descartando objetos corretamente.
-4. **É possível exportar apenas linhas visíveis de uma planilha do Excel?**
-   Com certeza, usando `ExportTableOptions` você pode definir `PlotVisibleRows` para verdade.
-5. **Onde posso obter suporte se tiver problemas com o Aspose.Cells para .NET?**
-   Visite o [Fórum Aspose](https://forum.aspose.com/c/cells/9) para apoio comunitário e oficial.
+**O que é Aspose.Cells para .NET?**  
+Uma biblioteca poderosa para criar, modificar e converter arquivos do Excel programaticamente em aplicativos .NET.
+
+**Posso usar o Aspose.Cells em caráter de teste?**  
+Sim, baixe uma versão de avaliação gratuita para testar os recursos do Aspose.Cells [aqui](https://releases.aspose.com/cells/net/).
+
+**Como posso lidar com arquivos grandes do Excel de forma eficiente com o Aspose.Cells?**  
+Use intervalos específicos para exportação de dados e gerencie a memória descartando objetos corretamente.
+
+**É possível exportar apenas linhas visíveis de uma planilha do Excel?**  
+Com certeza, usando `ExportTableOptions` você pode definir `PlotVisibleRows` para verdade.
+
+**Onde posso obter suporte se tiver problemas com o Aspose.Cells para .NET?**  
+Visite o [Fórum Aspose](https://forum.aspose.com/c/cells/9) para apoio comunitário e oficial.
 
 ## Recursos
 

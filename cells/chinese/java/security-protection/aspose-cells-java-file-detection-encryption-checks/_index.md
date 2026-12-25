@@ -156,20 +156,20 @@ System.out.println("The file is encrypted: " + info.isEncrypted());
 
 ## 常见问题解答部分
 
-1. **什么是 Aspose.Cells for Java？**
-   - 一个用于在 Java 中处理电子表格文件的强大库。
-   
-2. **如何使用 Aspose.Cells 检查文件是否加密？**
-   - 使用 `isEncrypted` 方法来自 `FileFormatInfo` 目的。
+**什么是 Aspose.Cells for Java？**  
+一个用于在 Java 中处理电子表格文件的强大库。
 
-3. **我可以一次检测多种文件格式吗？**
-   - 是的，遍历目录以对每个文件应用格式检测。
+**如何使用 Aspose.Cells 检查文件是否加密？**  
+使用 `isEncrypted` 方法来自 `FileFormatInfo` 目的。
 
-4. **检测文件格式时常见的问题有哪些？**
-   - 确保路径正确、文件类型有效；检查与文件访问权限相关的异常。
+**我可以一次检测多种文件格式吗？**  
+是的，遍历目录以对每个文件应用格式检测。
 
-5. **Aspose.Cells 是否与所有 Java 版本兼容？**
-   - 它支持 Java 8 及更高版本，确保广泛的兼容性。
+**检测文件格式时常见的问题有哪些？**  
+确保路径正确、文件类型有效；检查与文件访问权限相关的异常。
+
+**Aspose.Cells 是否与所有 Java 版本兼容？**  
+它支持 Java 8 及更高版本，确保广泛的兼容性。
 
 ## 资源
 

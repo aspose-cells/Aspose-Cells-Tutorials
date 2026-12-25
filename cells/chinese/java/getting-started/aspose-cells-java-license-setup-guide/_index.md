@@ -168,20 +168,20 @@ Aspose.Cells for Java可以集成到各种实际场景中：
 
 ## 常见问题解答部分
 
-1. **如果我没有为 Aspose.Cells 设置许可证会发生什么？**
-   - 如果没有有效的许可证，Aspose.Cells 将以评估模式运行，并且功能和文件大小会受到一些限制。
+**如果我没有为 Aspose.Cells 设置许可证会发生什么？**  
+如果没有有效的许可证，Aspose.Cells 将以评估模式运行，并且功能和文件大小会受到一些限制。
 
-2. **购买后我可以更新我的许可证吗？**
-   - 是的，您可以通过 Aspose 网站续订或更新您的许可证以延长支持或升级版本。
+**购买后我可以更新我的许可证吗？**  
+是的，您可以通过 Aspose 网站续订或更新您的许可证以延长支持或升级版本。
 
-3. **在哪里可以找到高级功能的详细文档？**
-   - 详细指南和 API 参考可参见 [Aspose 文档](https://reference。aspose.com/cells/java/).
+**在哪里可以找到高级功能的详细文档？**  
+详细指南和 API 参考可参见 [Aspose 文档](https://reference。aspose.com/cells/java/).
 
-4. **如果我的应用程序出现许可错误怎么办？**
-   - 检查许可证文件路径，确保您的 Aspose.Cells 版本与您的许可证兼容，并验证您是否已正确应用它。
+**如果我的应用程序出现许可错误怎么办？**  
+检查许可证文件路径，确保您的 Aspose.Cells 版本与您的许可证兼容，并验证您是否已正确应用它。
 
-5. **如果遇到问题，如何获得支持？**
-   - 访问 [Aspose 支持论坛](https://forum.aspose.com/c/cells/9) 寻求社区成员和官方支持人员的帮助。
+**如果遇到问题，如何获得支持？**  
+访问 [Aspose 支持论坛](https://forum.aspose.com/c/cells/9) 寻求社区成员和官方支持人员的帮助。
 
 ## 资源
 - **文档**：深入了解 Aspose.Cells 功能 [Aspose 文档](https://reference。aspose.com/cells/java/).

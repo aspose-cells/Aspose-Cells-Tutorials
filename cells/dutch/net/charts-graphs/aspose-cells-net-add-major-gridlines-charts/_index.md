@@ -134,16 +134,21 @@ Door deze handleiding te volgen, hebt u geleerd hoe u uw Excel-grafieken kunt ve
 Klaar om een stap verder te gaan? Experimenteer met verschillende grafiektypen en -aanpassingen, of integreer deze grafieken in een grotere applicatieworkflow!
 
 ## FAQ-sectie
-1. **Hoe installeer ik Aspose.Cells voor .NET als ik Visual Studio 2019 gebruik?**
-   - Gebruik de NuGet Package Manager om te zoeken en te installeren `Aspose.Cells`.
-2. **Kan ik Aspose.Cells gebruiken zonder meteen een licentie aan te schaffen?**
-   - Ja, u kunt beginnen met een gratis proefperiode of een tijdelijke licentie aanvragen.
-3. **Welke andere grafiektypen worden door Aspose.Cells voor .NET ondersteund?**
-   - Naast kolomdiagrammen ondersteunt Aspose.Cells ook cirkel-, lijn-, staaf-, vlakdiagrammen en meer.
-4. **Hoe zorg ik ervoor dat mijn grafieken er professioneel uitzien in Excel-bestanden die zijn gegenereerd met Aspose.Cells?**
-   - Pas kleuren aan, gebruik rasterlijnen en maak gebruik van opmaakopties voor series voor een gepolijste look.
-5. **Zijn er beperkingen aan het gebruik van Aspose.Cells voor .NET wat betreft de datagrootte of complexiteit?**
-   - Hoewel Aspose.Cells grote datasets efficiënt verwerkt, is het belangrijk om altijd de prestaties in de gaten te houden als u met zeer complexe grafieken werkt.
+
+**Hoe installeer ik Aspose.Cells voor .NET als ik Visual Studio 2019 gebruik?**  
+Gebruik de NuGet Package Manager om te zoeken en te installeren `Aspose.Cells`.
+
+**Kan ik Aspose.Cells gebruiken zonder meteen een licentie aan te schaffen?**  
+Ja, u kunt beginnen met een gratis proefperiode of een tijdelijke licentie aanvragen.
+
+**Welke andere grafiektypen worden door Aspose.Cells voor .NET ondersteund?**  
+Naast kolomdiagrammen ondersteunt Aspose.Cells ook cirkel-, lijn-, staaf-, vlakdiagrammen en meer.
+
+**Hoe zorg ik ervoor dat mijn grafieken er professioneel uitzien in Excel-bestanden die zijn gegenereerd met Aspose.Cells?**  
+Pas kleuren aan, gebruik rasterlijnen en maak gebruik van opmaakopties voor series voor een gepolijste look.
+
+**Zijn er beperkingen aan het gebruik van Aspose.Cells voor .NET wat betreft de datagrootte of complexiteit?**  
+Hoewel Aspose.Cells grote datasets efficiënt verwerkt, is het belangrijk om altijd de prestaties in de gaten te houden als u met zeer complexe grafieken werkt.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/cells/net/)

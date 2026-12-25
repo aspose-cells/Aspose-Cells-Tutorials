@@ -135,16 +135,21 @@ Ezzel az oktatóanyaggal megtanultad, hogyan tölthetsz be Excel-munkafüzeteket
 Készen állsz, hogy újonnan megszerzett tudásodat a gyakorlatban is alkalmazd? Merülj el mélyebben az Aspose.Cells világában, és nézd meg, hogyan alakíthatja át az Excel-kezelési képességeidet!
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells .NET-hez?**
-   - Egy hatékony könyvtár, amely lehetővé teszi a fejlesztők számára, hogy programozottan dolgozzanak Excel-fájlokkal anélkül, hogy telepíteniük kellene a Microsoft Office-t.
-2. **Hogyan alkalmazhatok ideiglenes licencet a projektemben?**
-   - Kövesse az utasításokat a [Aspose weboldal](https://purchase.aspose.com/temporary-license/) ideiglenes licencfájl beszerzéséhez és alkalmazásához.
-3. **Az Aspose.Cells hatékonyan tud dolgozni nagy Excel fájlokkal?**
-   - Igen, nagy teljesítményre tervezték, de mindig ügyeljen a memória hatékony kezelésére az objektumok eltávolításával, amikor nincs rá szükség.
-4. **Melyek a PageSetup tulajdonságok Aspose.Cells-ben való használatának fő előnyei?**
-   - Lehetővé teszik a dokumentumok nyomtatásban vagy képernyőn történő megtekintésében betöltött szerepének pontos szabályozását, így ideálisak professzionális jelentésekhez és prezentációkhoz.
-5. **Hogyan optimalizálhatom az erőforrás-felhasználást az Aspose.Cells használata közben?**
-   - Használjon memóriakezelési technikákat, csak a legszükségesebb munkafüzeteket töltse be, és a tulajdonságokhoz stratégiailag férjen hozzá a terhelés minimalizálása érdekében.
+
+**Mi az Aspose.Cells .NET-hez?**  
+Egy hatékony könyvtár, amely lehetővé teszi a fejlesztők számára, hogy programozottan dolgozzanak Excel-fájlokkal anélkül, hogy telepíteniük kellene a Microsoft Office-t.
+
+**Hogyan alkalmazhatok ideiglenes licencet a projektemben?**  
+Kövesse az utasításokat a [Aspose weboldal](https://purchase.aspose.com/temporary-license/) ideiglenes licencfájl beszerzéséhez és alkalmazásához.
+
+**Az Aspose.Cells hatékonyan tud dolgozni nagy Excel fájlokkal?**  
+Igen, nagy teljesítményre tervezték, de mindig ügyeljen a memória hatékony kezelésére az objektumok eltávolításával, amikor nincs rá szükség.
+
+**Melyek a PageSetup tulajdonságok Aspose.Cells-ben való használatának fő előnyei?**  
+Lehetővé teszik a dokumentumok nyomtatásban vagy képernyőn történő megtekintésében betöltött szerepének pontos szabályozását, így ideálisak professzionális jelentésekhez és prezentációkhoz.
+
+**Hogyan optimalizálhatom az erőforrás-felhasználást az Aspose.Cells használata közben?**  
+Használjon memóriakezelési technikákat, csak a legszükségesebb munkafüzeteket töltse be, és a tulajdonságokhoz stratégiailag férjen hozzá a terhelés minimalizálása érdekében.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

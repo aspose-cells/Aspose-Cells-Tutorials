@@ -151,20 +151,20 @@ You’ve now mastered the basics of handling ODS files with Aspose.Cells for .NE
 
 ## FAQ Section
 
-1. **How do I install Aspose.Cells on different IDEs?**
-   You can use either the .NET CLI or Package Manager Console in Visual Studio to add the package.
+**How do I install Aspose.Cells on different IDEs?**  
+You can use either the .NET CLI or Package Manager Console in Visual Studio to add the package.
 
-2. **Can I handle multiple charts in a single ODS file?**
-   Yes, iterate over `worksheet.Charts` to access all available charts.
+**Can I handle multiple charts in a single ODS file?**  
+Yes, iterate over `worksheet.Charts` to access all available charts.
 
-3. **What happens if the chart index is out of range?**
-   An exception will be thrown. Ensure that your indices are within the bounds of the collection.
+**What happens if the chart index is out of range?**  
+An exception will be thrown. Ensure that your indices are within the bounds of the collection.
 
-4. **How do I manage large files with Aspose.Cells?**
-   Optimize by loading only necessary parts and disposing objects promptly.
+**How do I manage large files with Aspose.Cells?**  
+Optimize by loading only necessary parts and disposing objects promptly.
 
-5. **Is there a way to handle exceptions in chart processing?**
-   Implement try-catch blocks around your code for robust error handling.
+**Is there a way to handle exceptions in chart processing?**  
+Implement try-catch blocks around your code for robust error handling.
 
 ## Resources
 - [Aspose.Cells Documentation](https://reference.aspose.com/cells/net/)

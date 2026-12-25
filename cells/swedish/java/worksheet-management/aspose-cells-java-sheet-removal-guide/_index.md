@@ -163,20 +163,20 @@ Du har nu lärt dig hur du tar bort ett kalkylblad med dess namn med hjälp av A
 
 ## FAQ-sektion
 
-1. **Vilken är den senaste versionen av Aspose.Cells för Java?**
-   - Version 25.3 från och med nu; kolla [Aspose](https://reference.aspose.com/cells/java/) för uppdateringar.
+**Vilken är den senaste versionen av Aspose.Cells för Java?**  
+Version 25.3 från och med nu; kolla [Aspose](https://reference.aspose.com/cells/java/) för uppdateringar.
 
-2. **Hur hanterar jag undantag när jag tar bort kalkylblad?**
-   - Använd try-catch-block för att hantera `IOException` och andra potentiella fel.
+**Hur hanterar jag undantag när jag tar bort kalkylblad?**  
+Använd try-catch-block för att hantera `IOException` och andra potentiella fel.
 
-3. **Kan jag ta bort flera ark i en och samma operation?**
-   - Ja, iterera genom kalkylbladssamlingen och tillämpa `removeAt()` efter behov.
+**Kan jag ta bort flera ark i en och samma operation?**  
+Ja, iterera genom kalkylbladssamlingen och tillämpa `removeAt()` efter behov.
 
-4. **Är Aspose.Cells gratis för kommersiellt bruk?**
-   - En testversion finns tillgänglig; en licens krävs för kommersiellt bruk.
+**Är Aspose.Cells gratis för kommersiellt bruk?**  
+En testversion finns tillgänglig; en licens krävs för kommersiellt bruk.
 
-5. **Var kan jag hitta ytterligare resurser om Aspose.Cells?**
-   - Besök [Aspose-dokumentation](https://reference.aspose.com/cells/java/) och andra länkade resurser ovan.
+**Var kan jag hitta ytterligare resurser om Aspose.Cells?**  
+Besök [Aspose-dokumentation](https://reference.aspose.com/cells/java/) och andra länkade resurser ovan.
 
 ## Resurser
 

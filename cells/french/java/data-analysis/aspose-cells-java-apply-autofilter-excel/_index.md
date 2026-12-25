@@ -131,16 +131,21 @@ Vous maîtrisez l'automatisation des tâches de filtrage Excel avec Aspose.Cells
 **Prochaines étapes**: Explorez d'autres fonctionnalités comme les graphiques et les tableaux croisés dynamiques pour enrichir vos applications. Essayez ensuite d'implémenter des fonctionnalités supplémentaires !
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Cells pour Java ?**
-   - Une bibliothèque puissante pour travailler avec des fichiers Excel en Java, permettant la création, l'édition et la conversion de fichiers.
-2. **Comment gérer efficacement de grands ensembles de données avec Aspose.Cells ?**
-   - Utilisez des pratiques de gestion de la mémoire telles que la fermeture rapide des classeurs et le traitement des données par blocs si nécessaire.
-3. **Puis-je appliquer des filtres sur plusieurs colonnes simultanément ?**
-   - Oui, définissez des filtres automatiques pour plusieurs colonnes en spécifiant leurs indices.
-4. **Quelle est la différence entre `matchBlanks` et d'autres types de filtres ?**
-   - `matchBlanks` cible les cellules non vides, tandis que d'autres méthodes se concentrent sur des valeurs ou des conditions spécifiques.
-5. **Où puis-je trouver plus d'exemples d'utilisation d'Aspose.Cells ?**
-   - Visite [Documentation Aspose](https://reference.aspose.com/cells/java/) pour des guides détaillés et des exemples de code.
+
+**Qu'est-ce qu'Aspose.Cells pour Java ?**  
+Une bibliothèque puissante pour travailler avec des fichiers Excel en Java, permettant la création, l'édition et la conversion de fichiers.
+
+**Comment gérer efficacement de grands ensembles de données avec Aspose.Cells ?**  
+Utilisez des pratiques de gestion de la mémoire telles que la fermeture rapide des classeurs et le traitement des données par blocs si nécessaire.
+
+**Puis-je appliquer des filtres sur plusieurs colonnes simultanément ?**  
+Oui, définissez des filtres automatiques pour plusieurs colonnes en spécifiant leurs indices.
+
+**Quelle est la différence entre `matchBlanks` et d'autres types de filtres ?**  
+`matchBlanks` cible les cellules non vides, tandis que d'autres méthodes se concentrent sur des valeurs ou des conditions spécifiques.
+
+**Où puis-je trouver plus d'exemples d'utilisation d'Aspose.Cells ?**  
+Visite [Documentation Aspose](https://reference.aspose.com/cells/java/) pour des guides détaillés et des exemples de code.
 
 ## Ressources
 - **Documentation**: Explorez des guides complets sur [Documentation Aspose](https://reference.aspose.com/cells/java/).

@@ -140,20 +140,20 @@ Essayez de mettre en œuvre cette solution dès aujourd’hui et voyez combien d
 
 ## Section FAQ (H2)
 
-1. **Comment gérer des fichiers Excel volumineux avec Aspose.Cells ?** 
-   Envisagez d’utiliser des pratiques efficaces en termes de mémoire, comme le streaming de données ou l’optimisation des modèles d’accès aux cellules.
-   
-2. **Puis-je utiliser Aspose.Cells pour .NET sans acheter de licence ?**
-   Oui, vous pouvez commencer par un essai gratuit et obtenir ultérieurement une licence temporaire ou complète selon vos besoins.
+**Comment gérer des fichiers Excel volumineux avec Aspose.Cells ?**  
+Envisagez d’utiliser des pratiques efficaces en termes de mémoire, comme le streaming de données ou l’optimisation des modèles d’accès aux cellules.
 
-3. **Quelles sont les erreurs courantes lors de l’application des sous-totaux ?**
-   Assurez-vous que votre `CellArea` est correctement défini pour éviter les exceptions hors limites.
+**Puis-je utiliser Aspose.Cells pour .NET sans acheter de licence ?**  
+Oui, vous pouvez commencer par un essai gratuit et obtenir ultérieurement une licence temporaire ou complète selon vos besoins.
 
-4. **Aspose.Cells est-il compatible avec toutes les versions d'Excel ?**
-   Oui, il prend en charge divers formats, notamment XLS, XLSX et CSV.
+**Quelles sont les erreurs courantes lors de l’application des sous-totaux ?**  
+Assurez-vous que votre `CellArea` est correctement défini pour éviter les exceptions hors limites.
 
-5. **Comment puis-je contribuer à la communauté Aspose ou obtenir de l'aide ?**
-   Visite [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9) pour obtenir de l'aide ou pour partager vos idées avec d'autres utilisateurs.
+**Aspose.Cells est-il compatible avec toutes les versions d'Excel ?**  
+Oui, il prend en charge divers formats, notamment XLS, XLSX et CSV.
+
+**Comment puis-je contribuer à la communauté Aspose ou obtenir de l'aide ?**  
+Visite [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9) pour obtenir de l'aide ou pour partager vos idées avec d'autres utilisateurs.
 
 ## Ressources
 

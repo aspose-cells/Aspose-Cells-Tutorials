@@ -131,20 +131,20 @@ Készen állsz a mélyebb elmélyülésre? Próbáld ki ezeket a megoldásokat a
 
 ## GYIK szekció
 
-1. **Hogyan kezelhetem hatékonyan a hiperhivatkozásokat tartalmazó nagy Excel fájlokat?**
-   - Használja az Aspose memóriahatékony módszereit, és dolgozza fel az adatokat kisebb kötegekben.
+**Hogyan kezelhetem hatékonyan a hiperhivatkozásokat tartalmazó nagy Excel fájlokat?**  
+Használja az Aspose memóriahatékony módszereit, és dolgozza fel az adatokat kisebb kötegekben.
 
-2. **Módosíthatok egyszerre több hiperhivatkozást?**
-   - Igen, ismételje meg a `Hyperlink[]` tömb a változtatások tartományon belüli alkalmazásához.
+**Módosíthatok egyszerre több hiperhivatkozást?**  
+Igen, ismételje meg a `Hyperlink[]` tömb a változtatások tartományon belüli alkalmazásához.
 
-3. **Mi van, ha a hiperhivatkozási tartományom dinamikus?**
-   - Használjon munkalap metódusokat a tartományok dinamikus meghatározásához a kritériumok alapján.
+**Mi van, ha a hiperhivatkozási tartományom dinamikus?**  
+Használjon munkalap metódusokat a tartományok dinamikus meghatározásához a kritériumok alapján.
 
-4. **Vannak más táblázatformátumok is támogatva?**
-   - Az Aspose.Cells különféle formátumokat támogat, beleértve a CSV-t, PDF-et és egyebeket.
+**Vannak más táblázatformátumok is támogatva?**  
+Az Aspose.Cells különféle formátumokat támogat, beleértve a CSV-t, PDF-et és egyebeket.
 
-5. **Hogyan oldhatom meg az Aspose.Cells hiperhivatkozásokkal kapcsolatos gyakori problémákat?**
-   - A hibaüzenetekkel vagy váratlan viselkedéssel kapcsolatos útmutatásért tekintse meg a hivatalos dokumentációt és fórumokat.
+**Hogyan oldhatom meg az Aspose.Cells hiperhivatkozásokkal kapcsolatos gyakori problémákat?**  
+A hibaüzenetekkel vagy váratlan viselkedéssel kapcsolatos útmutatásért tekintse meg a hivatalos dokumentációt és fórumokat.
 
 ## Erőforrás
 

@@ -163,16 +163,20 @@ Uygulamanızın işlevselliğini daha da artırmak için daha gelişmiş filtrel
 
 ## SSS Bölümü
 
-1. **Aspose.Cells for .NET'i nasıl kurarım?**
-   - Yukarıda gösterildiği gibi NuGet Paket Yöneticisini veya .NET CLI'yi kullanın.
-2. **Birden fazla sütundaki verileri aynı anda filtreleyebilir miyim?**
-   - Evet, farklı sütunlara, ilgili aralıkları ve koşulları belirterek filtreler uygulayabilirsiniz.
-3. **Ya aralığım mevcut çalışma sayfası satırlarını aşarsa?**
-   - Hataları önlemek için belirttiğiniz aralığın geçerli çalışma sayfasının boyutları içinde olduğundan emin olun.
-4. **Aspose.Cells için ücretsiz deneme lisansını nasıl alabilirim?**
-   - Değerlendirme amaçlı resmi web sitesini ziyaret edin ve geçici lisans talebinde bulunun.
-5. **Bir şeyler ters giderse değişiklikleri geri almak mümkün mü?**
-   - Evet, filtreleri veya diğer değişiklikleri uygulamadan önce çalışma kitaplarınızın yedek kopyalarını bulundurun.
+**Aspose.Cells for .NET'i nasıl kurarım?**  
+Yukarıda gösterildiği gibi NuGet Paket Yöneticisini veya .NET CLI'yi kullanın.
+
+**Birden fazla sütundaki verileri aynı anda filtreleyebilir miyim?**  
+Evet, farklı sütunlara, ilgili aralıkları ve koşulları belirterek filtreler uygulayabilirsiniz.
+
+**Ya aralığım mevcut çalışma sayfası satırlarını aşarsa?**  
+Hataları önlemek için belirttiğiniz aralığın geçerli çalışma sayfasının boyutları içinde olduğundan emin olun.
+
+**Aspose.Cells için ücretsiz deneme lisansını nasıl alabilirim?**  
+Değerlendirme amaçlı resmi web sitesini ziyaret edin ve geçici lisans talebinde bulunun.
+
+**Bir şeyler ters giderse değişiklikleri geri almak mümkün mü?**  
+Evet, filtreleri veya diğer değişiklikleri uygulamadan önce çalışma kitaplarınızın yedek kopyalarını bulundurun.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/cells/net/)

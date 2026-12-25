@@ -118,16 +118,21 @@ Anda kini telah menguasai cara menyalin satu kolom ke beberapa kolom dalam buku 
 Langkah selanjutnya dapat mencakup penjelajahan fitur Aspose.Cells yang lebih canggih atau pengintegrasian fungsi ini ke dalam aplikasi yang lebih besar. Pertimbangkan untuk mencoba berbagai kasus penggunaan untuk memanfaatkan sepenuhnya kekuatan penanganan Excel terprogram dengan Aspose.Cells.
 
 ## GYIK szekció
-1. **Bisakah saya menyalin beberapa kolom secara bersamaan?**
-   - Ya, Anda dapat melakukan pengulangan melalui berbagai indeks sumber dan menerapkannya `copyColumn` dalam setiap iterasi.
-2. **Bagaimana jika nama lembar kerja saya berbeda?**
-   - Csere `"Columns"` dengan nama lembar spesifik Anda saat mengakses `Cells` gyűjtemény.
-3. **Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**
-   - Mengoptimalkan penggunaan memori dengan memproses data dalam potongan-potongan dan memastikan ruang tumpukan JVM yang memadai.
-4. **Apakah Aspose.Cells Java kompatibel dengan versi Excel yang lebih baru?**
-   - Ya, ini mendukung berbagai format file Excel, termasuk versi terbaru.
-5. **Hogyan kaphatok támogatást az Aspose.Cells-hez?**
-   - Látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9) untuk bantuan dari komunitas dan tim dukungan.
+
+**Bisakah saya menyalin beberapa kolom secara bersamaan?**  
+Ya, Anda dapat melakukan pengulangan melalui berbagai indeks sumber dan menerapkannya `copyColumn` dalam setiap iterasi.
+
+**Bagaimana jika nama lembar kerja saya berbeda?**  
+Csere `"Columns"` dengan nama lembar spesifik Anda saat mengakses `Cells` gyűjtemény.
+
+**Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**  
+Mengoptimalkan penggunaan memori dengan memproses data dalam potongan-potongan dan memastikan ruang tumpukan JVM yang memadai.
+
+**Apakah Aspose.Cells Java kompatibel dengan versi Excel yang lebih baru?**  
+Ya, ini mendukung berbagai format file Excel, termasuk versi terbaru.
+
+**Hogyan kaphatok támogatást az Aspose.Cells-hez?**  
+Látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9) untuk bantuan dari komunitas dan tim dukungan.
 
 ## Erőforrás
 - Dokumentáció: [Referensi Java Aspose.Cells](https://reference.aspose.com/cells/java/)

@@ -170,20 +170,20 @@ Découvrez des fonctionnalités supplémentaires fournies par Aspose.Cells, tell
 
 ## Section FAQ
 
-1. **Comment gérer les grands classeurs avec Aspose.Cells ?**
-   - Utilisez le streaming et optimisez l’utilisation de la mémoire en traitant une feuille de calcul à la fois.
-   
-2. **Puis-je modifier des graphiques dans des fichiers Excel sans les ouvrir ?**
-   - Oui, Aspose.Cells vous permet de manipuler le contenu Excel par programmation.
+**Comment gérer les grands classeurs avec Aspose.Cells ?**  
+Utilisez le streaming et optimisez l’utilisation de la mémoire en traitant une feuille de calcul à la fois.
 
-3. **Que se passe-t-il si mes étiquettes de données dépassent la taille du graphique ?**
-   - Ajustez les options de formatage des étiquettes ou envisagez d’autres méthodes de visualisation.
+**Puis-je modifier des graphiques dans des fichiers Excel sans les ouvrir ?**  
+Oui, Aspose.Cells vous permet de manipuler le contenu Excel par programmation.
 
-4. **Existe-t-il un support pour d’autres formats de fichiers en plus de XLS et XLSX ?**
-   - Oui, Aspose.Cells prend en charge une large gamme de formats de feuille de calcul.
+**Que se passe-t-il si mes étiquettes de données dépassent la taille du graphique ?**  
+Ajustez les options de formatage des étiquettes ou envisagez d’autres méthodes de visualisation.
 
-5. **Comment gérer les licences dans les environnements de production ?**
-   - Utilisez une licence achetée pour garantir un accès ininterrompu à toutes les fonctionnalités.
+**Existe-t-il un support pour d’autres formats de fichiers en plus de XLS et XLSX ?**  
+Oui, Aspose.Cells prend en charge une large gamme de formats de feuille de calcul.
+
+**Comment gérer les licences dans les environnements de production ?**  
+Utilisez une licence achetée pour garantir un accès ininterrompu à toutes les fonctionnalités.
 
 ## Ressources
 

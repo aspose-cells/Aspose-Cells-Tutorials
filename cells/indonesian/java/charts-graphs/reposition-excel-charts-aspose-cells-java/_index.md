@@ -152,16 +152,21 @@ Dalam tutorial ini, kami telah membahas cara mengubah posisi grafik dalam buku k
 **Következő lépések:** Bereksperimenlah dengan fitur manipulasi bagan lain yang ditawarkan oleh Aspose.Cells atau jelajahi kemampuannya dalam berbagai skenario seperti menangani banyak lembar atau mengotomatiskan seluruh alur kerja.
 
 ## GYIK szekció
-1. **Bagaimana cara menginstal Aspose.Cells untuk proyek non-Maven/Gradle?**
-   - Unduh JAR dari [Aspose letöltések](https://releases.aspose.com/cells/java/) dan menambahkannya ke jalur pembuatan proyek Anda secara manual.
-2. **Bisakah saya mengubah posisi beberapa bagan dalam satu buku kerja?**
-   - Ya, ulangi lagi `worksheet.getCharts()` untuk mengakses dan memodifikasi setiap bagan secara individual.
-3. **Bagaimana jika berkas Excel saya dilindungi kata sandi?**
-   - Gunakan fitur dekripsi Aspose.Cells untuk membuka kunci file sebelum memuatnya.
-4. **Apakah ada dukungan untuk format file lain seperti CSV atau XLSX?**
-   - Ya, Aspose.Cells mendukung berbagai format file; pastikan Anda menggunakan opsi muat yang benar untuk setiap jenis.
-5. **Di mana saya dapat menemukan teknik manipulasi grafik yang lebih canggih?**
-   - Memeriksa [Dokumentasi Aspose yang komprehensif](https://reference.aspose.com/cells/java/) dan menjelajahi forum komunitas mereka untuk mendapatkan wawasan tambahan.
+
+**Bagaimana cara menginstal Aspose.Cells untuk proyek non-Maven/Gradle?**  
+Unduh JAR dari [Aspose letöltések](https://releases.aspose.com/cells/java/) dan menambahkannya ke jalur pembuatan proyek Anda secara manual.
+
+**Bisakah saya mengubah posisi beberapa bagan dalam satu buku kerja?**  
+Ya, ulangi lagi `worksheet.getCharts()` untuk mengakses dan memodifikasi setiap bagan secara individual.
+
+**Bagaimana jika berkas Excel saya dilindungi kata sandi?**  
+Gunakan fitur dekripsi Aspose.Cells untuk membuka kunci file sebelum memuatnya.
+
+**Apakah ada dukungan untuk format file lain seperti CSV atau XLSX?**  
+Ya, Aspose.Cells mendukung berbagai format file; pastikan Anda menggunakan opsi muat yang benar untuk setiap jenis.
+
+**Di mana saya dapat menemukan teknik manipulasi grafik yang lebih canggih?**  
+Memeriksa [Dokumentasi Aspose yang komprehensif](https://reference.aspose.com/cells/java/) dan menjelajahi forum komunitas mereka untuk mendapatkan wawasan tambahan.
 
 ## Erőforrás
 - **Dokumentáció**Részletes útmutatók itt: [Aspose dokumentáció](https://reference.aspose.com/cells/java/).

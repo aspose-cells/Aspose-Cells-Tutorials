@@ -131,20 +131,21 @@ Sekarang, Anda seharusnya sudah merasa nyaman memuat file Excel ke dalam buku ke
 **Következő lépések:** Jelajahi kemampuan penuh Aspose.Cells dengan menyelami lebih dalam [dokumentáció](https://reference.aspose.com/cells/java/)Pertimbangkan untuk bereksperimen dengan fitur yang lebih canggih untuk memperluas perangkat otomatisasi Anda.
 
 ## GYIK szekció (H2)
-1. **Bagaimana cara menggunakan Aspose.Cells dalam proyek non-Maven?**
-   - Unduh JAR dari [Aspose letöltési oldal](https://releases.aspose.com/cells/java/) dan memasukkannya ke dalam classpath Anda secara manual.
 
-2. **Bagaimana jika kriteria pencarian saya tidak cocok dengan sel mana pun?**
-   - A `find` metode mengembalikan null jika tidak ditemukan kecocokan. Selalu periksa null sebelum menggunakan objek sel yang dikembalikan.
+**Bagaimana cara menggunakan Aspose.Cells dalam proyek non-Maven?**  
+Unduh JAR dari [Aspose letöltési oldal](https://releases.aspose.com/cells/java/) dan memasukkannya ke dalam classpath Anda secara manual.
 
-3. **Dapatkah saya menggunakan Aspose.Cells untuk format spreadsheet lain seperti XLSX?**
-   - Ya, Aspose.Cells mendukung berbagai format file Excel termasuk `.xls`, `.xlsx`, és még sok más.
+**Bagaimana jika kriteria pencarian saya tidak cocok dengan sel mana pun?**  
+A `find` metode mengembalikan null jika tidak ditemukan kecocokan. Selalu periksa null sebelum menggunakan objek sel yang dikembalikan.
 
-4. **Bagaimana cara menangani file besar secara efisien dengan Aspose.Cells?**
-   - Optimalkan penggunaan memori dengan memproses data dalam potongan atau menggunakan API streaming Aspose jika tersedia.
+**Dapatkah saya menggunakan Aspose.Cells untuk format spreadsheet lain seperti XLSX?**  
+Ya, Aspose.Cells mendukung berbagai format file Excel termasuk `.xls`, `.xlsx`, és még sok más.
 
-5. **Langkah pemecahan masalah apa yang harus saya ambil jika saya menemukan kesalahan selama penyiapan?**
-   - Pastikan semua dependensi ditambahkan dengan benar, jalur akurat, dan lisensi dikonfigurasi dengan benar.
+**Bagaimana cara menangani file besar secara efisien dengan Aspose.Cells?**  
+Optimalkan penggunaan memori dengan memproses data dalam potongan atau menggunakan API streaming Aspose jika tersedia.
+
+**Langkah pemecahan masalah apa yang harus saya ambil jika saya menemukan kesalahan selama penyiapan?**  
+Pastikan semua dependensi ditambahkan dengan benar, jalur akurat, dan lisensi dikonfigurasi dengan benar.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/java/)

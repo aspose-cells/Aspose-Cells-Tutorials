@@ -150,20 +150,20 @@ Ready to take your Excel management skills to the next level? Implement these so
 
 ## FAQ Section
 
-1. **How do I install Aspose.Cells in my project?**  
-   Use either .NET CLI or Package Manager as shown in the setup section.
+**How do I install Aspose.Cells in my project?**  
+Use either .NET CLI or Package Manager as shown in the setup section.
 
-2. **Can I apply styles to entire rows or columns?**  
-   Yes, by defining ranges that cover entire rows or columns and applying styles similarly to cells.
+**Can I apply styles to entire rows or columns?**  
+Yes, by defining ranges that cover entire rows or columns and applying styles similarly to cells.
 
-3. **What if my style changes aren’t reflecting?**  
-   Ensure you save your workbook after making modifications using `workbook.Save()` method.
+**What if my style changes aren’t reflecting?**  
+Ensure you save your workbook after making modifications using `workbook.Save()` method.
 
-4. **How do I handle large Excel files with Aspose.Cells?**  
-   Optimize performance by applying styles only where necessary and managing memory effectively.
+**How do I handle large Excel files with Aspose.Cells?**  
+Optimize performance by applying styles only where necessary and managing memory effectively.
 
-5. **Is there a limit to the number of custom styles I can create?**  
-   There is no hard limit, but manage styles wisely to maintain clarity in your spreadsheets.
+**Is there a limit to the number of custom styles I can create?**  
+There is no hard limit, but manage styles wisely to maintain clarity in your spreadsheets.
 
 ## Resources
 

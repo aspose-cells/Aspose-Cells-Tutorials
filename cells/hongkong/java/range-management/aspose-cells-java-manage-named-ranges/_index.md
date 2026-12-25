@@ -193,17 +193,17 @@ Aspose.Cells for Java 開啟了一個充滿可能性的世界：
 
 ## 常見問題部分（H2）
 
-1. **什麼是 Aspose.Cells？**
-   - 一個庫，使開發人員能夠以程式設計方式管理 Excel 文件，而無需安裝 Microsoft Office。
+**什麼是 Aspose.Cells？**  
+一個庫，使開發人員能夠以程式設計方式管理 Excel 文件，而無需安裝 Microsoft Office。
 
-2. **我可以將 Aspose.Cells 與其他程式語言一起使用嗎？**
-   - 是的，它適用於 .NET、Java、C++ 等，使其能夠跨平台使用。
+**我可以將 Aspose.Cells 與其他程式語言一起使用嗎？**  
+是的，它適用於 .NET、Java、C++ 等，使其能夠跨平台使用。
 
-3. **如何有效處理大型資料集？**
-   - 使用批次操作並謹慎管理記憶體使用以保持效能。
+**如何有效處理大型資料集？**  
+使用批次操作並謹慎管理記憶體使用以保持效能。
 
-4. **是否支援不同的 Excel 格式？**
-   - 是的，Aspose.Cells 支援各種 Excel 檔案格式，包括 XLSX、XLS、CSV 等。
+**是否支援不同的 Excel 格式？**  
+是的，Aspose.Cells 支援各種 Excel 檔案格式，包括 XLSX、XLS、CSV 等。
 
-5. **我可以在哪裡找到更多資源或社區協助？**
-   - 訪問 [Aspose.Cells 文檔](https://docs.aspose.com/cells/java/) 並加入他們的 [社群論壇](https://forum。aspose.com/).
+**我可以在哪裡找到更多資源或社區協助？**  
+訪問 [Aspose.Cells 文檔](https://docs.aspose.com/cells/java/) 並加入他們的 [社群論壇](https://forum。aspose.com/).

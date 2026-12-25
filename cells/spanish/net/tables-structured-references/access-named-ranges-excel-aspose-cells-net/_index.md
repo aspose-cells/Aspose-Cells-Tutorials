@@ -106,16 +106,21 @@ Siguiendo esta guía, ha aprendido a acceder a rangos con nombre específicos de
 ¿Listo para explorar más? ¡Intenta implementar esta solución en tus proyectos hoy mismo!
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es un rango con nombre en Excel?**
-   - Un rango con nombre es una etiqueta identificable para una celda o grupo de celdas específico dentro de un libro de Excel.
-2. **¿Cómo obtengo una licencia temporal para Aspose.Cells?**
-   - Visita [Página de licencia temporal de Aspose](https://purchase.aspose.com/temporary-license/) para solicitar uno.
-3. **¿Puedo acceder a múltiples rangos con nombre en una sola operación?**
-   - Sí, puedes recorrer todos los rangos nombrados usando `workbook.Worksheets.Names` recopilación.
-4. **¿Qué pasa si el rango nombrado no existe?**
-   - El `GetRangeByName()` El método retornará `null`, permitiéndole manejar tales casos con elegancia.
-5. **¿Cómo se compara Aspose.Cells con otras bibliotecas para la manipulación de Excel?**
-   - Aspose.Cells ofrece funciones sólidas y soporte en múltiples plataformas, lo que lo convierte en una opción versátil.
+
+**¿Qué es un rango con nombre en Excel?**  
+Un rango con nombre es una etiqueta identificable para una celda o grupo de celdas específico dentro de un libro de Excel.
+
+**¿Cómo obtengo una licencia temporal para Aspose.Cells?**  
+Visita [Página de licencia temporal de Aspose](https://purchase.aspose.com/temporary-license/) para solicitar uno.
+
+**¿Puedo acceder a múltiples rangos con nombre en una sola operación?**  
+Sí, puedes recorrer todos los rangos nombrados usando `workbook.Worksheets.Names` recopilación.
+
+**¿Qué pasa si el rango nombrado no existe?**  
+El `GetRangeByName()` El método retornará `null`, permitiéndole manejar tales casos con elegancia.
+
+**¿Cómo se compara Aspose.Cells con otras bibliotecas para la manipulación de Excel?**  
+Aspose.Cells ofrece funciones sólidas y soporte en múltiples plataformas, lo que lo convierte en una opción versátil.
 
 ## Recursos
 - [Documentación de Aspose.Cells](https://reference.aspose.com/cells/net/)

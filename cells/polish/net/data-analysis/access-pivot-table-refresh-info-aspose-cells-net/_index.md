@@ -123,16 +123,20 @@ Gotowy, aby to wypróbować? Wdróż te rozwiązania w swoich projektach już dz
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Cells dla .NET?**  
-   Potężna biblioteka umożliwiająca programistom programistyczną pracę z plikami Excel, oferująca takie funkcje, jak czytanie, pisanie i modyfikowanie arkuszy kalkulacyjnych.
-2. **Czy mogę używać Aspose.Cells w innych językach niż C#?**  
-   Tak, Aspose.Cells obsługuje wiele środowisk programistycznych, w tym Java, Python i inne.
-3. **Jak wydajnie obsługiwać duże pliki Excela?**  
-   Aby zapewnić optymalną wydajność, stosuj techniki przesyłania strumieniowego i ostrożnie zarządzaj zasobami.
-4. **Czy istnieje sposób na zautomatyzowanie aktualizacji tabeli przestawnej w programie Excel przy użyciu Aspose.Cells?**  
-   Tak, można używać funkcjonalności Aspose.Cells do odświeżania i aktualizowania tabel przestawnych programowo.
-5. **Czy mogę śledzić zmiany w wielu arkuszach kalkulacyjnych jednocześnie?**  
-   Śledzenie zmian w poszczególnych arkuszach kalkulacyjnych jest proste, jednak przetwarzanie wsadowe może wymagać niestandardowych implementacji.
+**Czym jest Aspose.Cells dla .NET?**  
+Potężna biblioteka umożliwiająca programistom programistyczną pracę z plikami Excel, oferująca takie funkcje, jak czytanie, pisanie i modyfikowanie arkuszy kalkulacyjnych.
+
+**Czy mogę używać Aspose.Cells w innych językach niż C#?**  
+Tak, Aspose.Cells obsługuje wiele środowisk programistycznych, w tym Java, Python i inne.
+
+**Jak wydajnie obsługiwać duże pliki Excela?**  
+Aby zapewnić optymalną wydajność, stosuj techniki przesyłania strumieniowego i ostrożnie zarządzaj zasobami.
+
+**Czy istnieje sposób na zautomatyzowanie aktualizacji tabeli przestawnej w programie Excel przy użyciu Aspose.Cells?**  
+Tak, można używać funkcjonalności Aspose.Cells do odświeżania i aktualizowania tabel przestawnych programowo.
+
+**Czy mogę śledzić zmiany w wielu arkuszach kalkulacyjnych jednocześnie?**  
+Śledzenie zmian w poszczególnych arkuszach kalkulacyjnych jest proste, jednak przetwarzanie wsadowe może wymagać niestandardowych implementacji.
 
 ## Zasoby
 

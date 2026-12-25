@@ -159,20 +159,20 @@ Sẵn sàng thử chưa? Tải xuống phiên bản mới nhất của Aspose.Ce
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Cells dành cho .NET là gì?**
-   - Một thư viện cho phép các nhà phát triển quản lý và thao tác các tệp Excel theo chương trình trong các ứng dụng .NET.
+**Aspose.Cells dành cho .NET là gì?**  
+Một thư viện cho phép các nhà phát triển quản lý và thao tác các tệp Excel theo chương trình trong các ứng dụng .NET.
 
-2. **Tôi có thể áp dụng hiệu ứng 3D cho tất cả các hình dạng trong tệp Excel không?**
-   - Có, bạn có thể truy cập và sửa đổi bất kỳ hình dạng nào có trong bảng tính của mình bằng phương pháp được nêu ở trên.
+**Tôi có thể áp dụng hiệu ứng 3D cho tất cả các hình dạng trong tệp Excel không?**  
+Có, bạn có thể truy cập và sửa đổi bất kỳ hình dạng nào có trong bảng tính của mình bằng phương pháp được nêu ở trên.
 
-3. **Có ảnh hưởng gì đến hiệu suất khi áp dụng hiệu ứng 3D không?**
-   - Mặc dù việc thêm hiệu ứng có thể làm tăng thời gian xử lý một chút, Aspose.Cells được tối ưu hóa để xử lý hiệu quả các tệp lớn.
+**Có ảnh hưởng gì đến hiệu suất khi áp dụng hiệu ứng 3D không?**  
+Mặc dù việc thêm hiệu ứng có thể làm tăng thời gian xử lý một chút, Aspose.Cells được tối ưu hóa để xử lý hiệu quả các tệp lớn.
 
-4. **Làm thế nào để tôi có được giấy phép Aspose.Cells?**
-   - Truy cập trang web của họ để mua hoặc xin giấy phép tạm thời phục vụ mục đích thử nghiệm.
+**Làm thế nào để tôi có được giấy phép Aspose.Cells?**  
+Truy cập trang web của họ để mua hoặc xin giấy phép tạm thời phục vụ mục đích thử nghiệm.
 
-5. **Aspose.Cells có thể tích hợp với phần mềm khác không?**
-   - Có, nó có thể được tích hợp vào nhiều môi trường và hệ thống khác nhau hỗ trợ phát triển .NET.
+**Aspose.Cells có thể tích hợp với phần mềm khác không?**  
+Có, nó có thể được tích hợp vào nhiều môi trường và hệ thống khác nhau hỗ trợ phát triển .NET.
 
 ## Tài nguyên
 

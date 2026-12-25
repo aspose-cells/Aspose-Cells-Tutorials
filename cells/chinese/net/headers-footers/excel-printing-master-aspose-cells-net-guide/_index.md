@@ -147,16 +147,21 @@ using Aspose.Cells;
 - 将这些功能集成到更大的项目中，以实现文档工作流程的自动化。
 
 ## 常见问题解答部分
-1. **使用 Aspose.Cells for .NET 的系统要求是什么？**
-   - 与 .NET Framework 4.6 或更高版本以及 .NET Core/Standard 应用程序兼容。
-2. **使用 Aspose.Cells 时如何处理打印机错误？**
-   - 检查打印机连接，确保打印机名称规范正确，并验证代码中的页面范围有效性。
-3. **我可以打印到 PDF 文件而不是使用物理打印机吗？**
-   - 是的，配置 `ImageOrPrintOptions` 将输出保存为 PDF 以供进一步分发或存档。
-4. **如果我遇到 Aspose.Cells 的许可问题，该怎么办？**
-   - 检查您的许可证设置和联系方式 [Aspose 支持](https://forum.aspose.com/c/cells/9) 如果需要的话。
-5. **打印大型工作簿时有什么限制吗？**
-   - 性能可能因系统资源而异；考虑拆分非常大的文档以实现最佳处理。
+
+**使用 Aspose.Cells for .NET 的系统要求是什么？**  
+与 .NET Framework 4.6 或更高版本以及 .NET Core/Standard 应用程序兼容。
+
+**使用 Aspose.Cells 时如何处理打印机错误？**  
+检查打印机连接，确保打印机名称规范正确，并验证代码中的页面范围有效性。
+
+**我可以打印到 PDF 文件而不是使用物理打印机吗？**  
+是的，配置 `ImageOrPrintOptions` 将输出保存为 PDF 以供进一步分发或存档。
+
+**如果我遇到 Aspose.Cells 的许可问题，该怎么办？**  
+检查您的许可证设置和联系方式 [Aspose 支持](https://forum.aspose.com/c/cells/9) 如果需要的话。
+
+**打印大型工作簿时有什么限制吗？**  
+性能可能因系统资源而异；考虑拆分非常大的文档以实现最佳处理。
 
 ## 资源
 - **文档**：探索综合指南 [Aspose.Cells 文档](https://reference。aspose.com/cells/net/).

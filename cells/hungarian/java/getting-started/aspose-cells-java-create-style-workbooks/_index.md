@@ -120,16 +120,21 @@ Most már elsajátítottad az Excel-munkafüzetek létrehozásának és formáz�
 - Fedezze fel az Aspose.Cells által támogatott egyéb fájlformátumokat.
 Készen állsz a következő kihívásra? Próbálj meg még ma megoldást megvalósítani a projektedben!
 ## GYIK szekció
-1. **Hogyan telepíthetem az Aspose.Cells-t Java-hoz?**
-   - Használja a Maven vagy Gradle függőségkezelést a fent leírtak szerint.
-2. **Programozottan is formázhatom a cellákat az Aspose.Cells segítségével?**
-   - Igen, különféle stílusokat, például betűtípusokat, színeket és szegélyeket alkalmazhat a munkafüzet megjelenésének javítása érdekében.
-3. **Lehetséges az Excel fájlokat PDF-en kívül más formátumban is menteni?**
-   - Abszolút! Az Aspose.Cells több fájlformátumot is támogat, például XLSX-et, CSV-t, HTML-t és egyebeket.
-4. **Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells segítségével?**
-   - A hatékony memóriakezelés érdekében érdemes lehet streamelési API-kat használni, vagy kötegelt adatfeldolgozást végezni.
-5. **Milyen gyakori buktatók vannak a sejtek formázásakor?**
-   - A nem kívánt változtatások elkerülése érdekében győződjön meg arról, hogy a stílusobjektumok megfelelően klónozva vannak, mielőtt több cellára alkalmazná őket.
+
+**Hogyan telepíthetem az Aspose.Cells-t Java-hoz?**  
+Használja a Maven vagy Gradle függőségkezelést a fent leírtak szerint.
+
+**Programozottan is formázhatom a cellákat az Aspose.Cells segítségével?**  
+Igen, különféle stílusokat, például betűtípusokat, színeket és szegélyeket alkalmazhat a munkafüzet megjelenésének javítása érdekében.
+
+**Lehetséges az Excel fájlokat PDF-en kívül más formátumban is menteni?**  
+Abszolút! Az Aspose.Cells több fájlformátumot is támogat, például XLSX-et, CSV-t, HTML-t és egyebeket.
+
+**Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells segítségével?**  
+A hatékony memóriakezelés érdekében érdemes lehet streamelési API-kat használni, vagy kötegelt adatfeldolgozást végezni.
+
+**Milyen gyakori buktatók vannak a sejtek formázásakor?**  
+A nem kívánt változtatások elkerülése érdekében győződjön meg arról, hogy a stílusobjektumok megfelelően klónozva vannak, mielőtt több cellára alkalmazná őket.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/java/)

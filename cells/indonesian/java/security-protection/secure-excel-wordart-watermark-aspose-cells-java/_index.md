@@ -161,16 +161,21 @@ Langkah selanjutnya dapat mencakup penjelajahan fungsionalitas lebih canggih yan
 Cobalah menerapkan solusinya hari ini dan lihat bagaimana solusi tersebut mengubah praktik manajemen dokumen Anda!
 
 ## GYIK szekció
-1. **Bisakah saya menggunakan gaya teks yang berbeda untuk tanda air saya?**
-   - Ya, sesuaikan gaya font, ukuran, dan efek menggunakan `MsoPresetTextEffect`.
-2. **Bagaimana cara memastikan tanda air tetap terlihat di semua lembar?**
-   - Tambahkan tanda air pada setiap lembar satu per satu atau salin ke semua lembar.
-3. **Apakah mungkin untuk mengubah warna gradien pada tanda air?**
-   - Tentu saja! Gunakan warna yang berbeda dengan `setOneColorGradient` untuk efek bervariasi.
-4. **Bagaimana jika saya mengalami masalah kinerja saat memproses file besar?**
-   - Pertimbangkan untuk mengoptimalkan ukuran buku kerja Anda dan mengeksplorasi penanganan tugas asinkron.
-5. **Bisakah Aspose.Cells menangani file Excel yang terenkripsi?**
-   - Ya, ini mendukung pembukaan dan manipulasi buku kerja yang dilindungi dengan lisensi yang sesuai.
+
+**Bisakah saya menggunakan gaya teks yang berbeda untuk tanda air saya?**  
+Ya, sesuaikan gaya font, ukuran, dan efek menggunakan `MsoPresetTextEffect`.
+
+**Bagaimana cara memastikan tanda air tetap terlihat di semua lembar?**  
+Tambahkan tanda air pada setiap lembar satu per satu atau salin ke semua lembar.
+
+**Apakah mungkin untuk mengubah warna gradien pada tanda air?**  
+Tentu saja! Gunakan warna yang berbeda dengan `setOneColorGradient` untuk efek bervariasi.
+
+**Bagaimana jika saya mengalami masalah kinerja saat memproses file besar?**  
+Pertimbangkan untuk mengoptimalkan ukuran buku kerja Anda dan mengeksplorasi penanganan tugas asinkron.
+
+**Bisakah Aspose.Cells menangani file Excel yang terenkripsi?**  
+Ya, ini mendukung pembukaan dan manipulasi buku kerja yang dilindungi dengan lisensi yang sesuai.
 
 ## Erőforrás
 - [Dokumentasi Aspose.Cells untuk Java](https://reference.aspose.com/cells/java/)

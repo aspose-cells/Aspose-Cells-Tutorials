@@ -120,16 +120,21 @@ Most már megtanultad, hogyan rejthetsz el munkalapokat Excel fájlokban az Aspo
 - Fedezd fel az Aspose.Cells dokumentációját a további lehetőségek kiaknázásához.
 
 ## GYIK szekció
-1. **Hogyan telepíthetem az Aspose.Cells-t Java-hoz?**
-   - Használj Mavent vagy Gradle-t a függőségek hozzáadásához, vagy töltsd le a JAR fájlt innen: [Aspose letöltések](https://releases.aspose.com/cells/java/).
-2. **Elrejthetek több munkalapot egyszerre?**
-   - Igen, ismételje meg a `WorksheetCollection` és alkalmazza `setVisible(false)` mindegyikhez.
-3. **Milyen formátumban menthetem el a munkafüzetemet?**
-   - Az Aspose.Cells különféle formátumokat támogat, például XLSX, PDF, CSV stb.
-4. **Szükségem van licencre az összes funkcióhoz?**
-   - Az ingyenes próbaverzió vagy az ideiglenes licenc a legtöbb funkcióhoz hozzáférést biztosít; azonban egyes speciális funkciókhoz fizetős licenc szükséges.
-5. **Hogyan oldhatom meg a munkafüzet betöltésével kapcsolatos problémákat?**
-   - Győződjön meg arról, hogy a fájl elérési útja helyes és elérhető. Ellenőrizze az olvasási jogosultságokat a rendszeren.
+
+**Hogyan telepíthetem az Aspose.Cells-t Java-hoz?**  
+Használj Mavent vagy Gradle-t a függőségek hozzáadásához, vagy töltsd le a JAR fájlt innen: [Aspose letöltések](https://releases.aspose.com/cells/java/).
+
+**Elrejthetek több munkalapot egyszerre?**  
+Igen, ismételje meg a `WorksheetCollection` és alkalmazza `setVisible(false)` mindegyikhez.
+
+**Milyen formátumban menthetem el a munkafüzetemet?**  
+Az Aspose.Cells különféle formátumokat támogat, például XLSX, PDF, CSV stb.
+
+**Szükségem van licencre az összes funkcióhoz?**  
+Az ingyenes próbaverzió vagy az ideiglenes licenc a legtöbb funkcióhoz hozzáférést biztosít; azonban egyes speciális funkciókhoz fizetős licenc szükséges.
+
+**Hogyan oldhatom meg a munkafüzet betöltésével kapcsolatos problémákat?**  
+Győződjön meg arról, hogy a fájl elérési útja helyes és elérhető. Ellenőrizze az olvasási jogosultságokat a rendszeren.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

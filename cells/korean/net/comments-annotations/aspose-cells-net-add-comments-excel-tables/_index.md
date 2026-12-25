@@ -110,16 +110,21 @@ Excel 개체에 주석을 추가하는 것은 다음과 같은 경우에 유용�
 이러한 개념을 실험해 보고 프로젝트에 어떻게 적용되는지 살펴보세요.
 
 ## FAQ 섹션
-1. **Aspose.Cells를 어떻게 설치하나요?** 
-   NuGet을 사용하여 설치 `dotnet add package Aspose.Cells` 또는 패키지 관리자 콘솔을 통해서.
-2. **.NET Core 애플리케이션에서 이 라이브러리를 사용할 수 있나요?**
-   네, Aspose.Cells는 .NET Framework와 .NET Core 애플리케이션을 모두 지원합니다.
-3. **Excel 파일에 여러 개의 목록 개체가 있는 경우는 어떻게 되나요?**
-   다음과 같은 인덱스를 사용하여 액세스합니다. `worksheet.ListObjects[index]`.
-4. **Aspose.Cells를 사용하는 데 비용이 발생합니까?**
-   무료 체험판을 사용할 수 있지만, 실제 운영에 사용하려면 라이선스를 구매하거나 임시 라이선스를 신청해야 할 수도 있습니다.
-5. **댓글 텍스트를 더욱 세부적으로 사용자 지정하려면 어떻게 해야 하나요?**
-   추가 속성을 탐색하세요 `ListObject.Comment` 필요에 따라 댓글의 형식과 스타일을 지정하세요.
+
+**Aspose.Cells를 어떻게 설치하나요?**  
+NuGet을 사용하여 설치 `dotnet add package Aspose.Cells` 또는 패키지 관리자 콘솔을 통해서.
+
+**.NET Core 애플리케이션에서 이 라이브러리를 사용할 수 있나요?**  
+네, Aspose.Cells는 .NET Framework와 .NET Core 애플리케이션을 모두 지원합니다.
+
+**Excel 파일에 여러 개의 목록 개체가 있는 경우는 어떻게 되나요?**  
+다음과 같은 인덱스를 사용하여 액세스합니다. `worksheet.ListObjects[index]`.
+
+**Aspose.Cells를 사용하는 데 비용이 발생합니까?**  
+무료 체험판을 사용할 수 있지만, 실제 운영에 사용하려면 라이선스를 구매하거나 임시 라이선스를 신청해야 할 수도 있습니다.
+
+**댓글 텍스트를 더욱 세부적으로 사용자 지정하려면 어떻게 해야 하나요?**  
+추가 속성을 탐색하세요 `ListObject.Comment` 필요에 따라 댓글의 형식과 스타일을 지정하세요.
 
 ## 자원
 - [Aspose.Cells .NET 설명서](https://reference.aspose.com/cells/net/)

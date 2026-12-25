@@ -164,20 +164,20 @@ Redo att implementera? Börja med att konfigurera din miljö och börja anpassa 
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Cells för Java?**
-   - Det är ett kraftfullt bibliotek som används för att skapa, modifiera och konvertera Excel-filer programmatiskt.
+**Vad är Aspose.Cells för Java?**  
+Det är ett kraftfullt bibliotek som används för att skapa, modifiera och konvertera Excel-filer programmatiskt.
 
-2. **Hur får jag en licens för Aspose.Cells?**
-   - Du kan skaffa en gratis provperiod eller köpa en fullständig licens från [Aspose webbplats](https://purchase.aspose.com/buy).
+**Hur får jag en licens för Aspose.Cells?**  
+Du kan skaffa en gratis provperiod eller köpa en fullständig licens från [Aspose webbplats](https://purchase.aspose.com/buy).
 
-3. **Kan jag använda anpassade teckensnitt i alla typer av Excel-dokument?**
-   - Ja, anpassade teckensnitt kan tillämpas på olika dokumenttyper så länge de stöds av Aspose.Cells.
+**Kan jag använda anpassade teckensnitt i alla typer av Excel-dokument?**  
+Ja, anpassade teckensnitt kan tillämpas på olika dokumenttyper så länge de stöds av Aspose.Cells.
 
-4. **Vad ska jag göra om ett teckensnitt inte visas korrekt?**
-   - Se till att sökvägen till teckensnittsfilen är korrekt och att den är tillgänglig för ditt program.
+**Vad ska jag göra om ett teckensnitt inte visas korrekt?**  
+Se till att sökvägen till teckensnittsfilen är korrekt och att den är tillgänglig för ditt program.
 
-5. **Finns det begränsningar för antalet anpassade teckensnitt jag kan använda?**
-   - Även om det inte finns någon uttrycklig gräns, var uppmärksam på systemresurser när du använder många eller stora teckensnittsfiler.
+**Finns det begränsningar för antalet anpassade teckensnitt jag kan använda?**  
+Även om det inte finns någon uttrycklig gräns, var uppmärksam på systemresurser när du använder många eller stora teckensnittsfiler.
 
 ## Resurser
 - [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/java/)

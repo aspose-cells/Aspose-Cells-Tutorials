@@ -123,20 +123,20 @@ Redo att börja konvertera dina diagram? Testa det och utforska flexibiliteten s
 
 ## FAQ-sektion
 
-1. **Vilka filformat kan jag konvertera diagram till med Aspose.Cells för .NET?**
-   - Du kan konvertera diagram till olika bildformat, inklusive JPEG, PNG, BMP med flera.
+**Vilka filformat kan jag konvertera diagram till med Aspose.Cells för .NET?**  
+Du kan konvertera diagram till olika bildformat, inklusive JPEG, PNG, BMP med flera.
 
-2. **Kan jag använda Aspose.Cells för kommersiella projekt?**
-   - Ja, men du behöver en giltig licens. Överväg att köpa om ditt projekt är långsiktigt.
+**Kan jag använda Aspose.Cells för kommersiella projekt?**  
+Ja, men du behöver en giltig licens. Överväg att köpa om ditt projekt är långsiktigt.
 
-3. **Hur hanterar jag fel under konverteringsprocessen?**
-   - Använd try-catch-block i C# för att effektivt fånga och hantera undantag.
+**Hur hanterar jag fel under konverteringsprocessen?**  
+Använd try-catch-block i C# för att effektivt fånga och hantera undantag.
 
-4. **Är det möjligt att konvertera diagram från stora Excel-filer effektivt?**
-   - Ja, genom att endast läsa in nödvändiga arbetsblad och optimera resursanvändningen.
+**Är det möjligt att konvertera diagram från stora Excel-filer effektivt?**  
+Ja, genom att endast läsa in nödvändiga arbetsblad och optimera resursanvändningen.
 
-5. **Kan Aspose.Cells för .NET integreras med andra system?**
-   - Absolut! Den stöder olika integrationer, vilket förbättrar dess användbarhet i komplexa projekt.
+**Kan Aspose.Cells för .NET integreras med andra system?**  
+Absolut! Den stöder olika integrationer, vilket förbättrar dess användbarhet i komplexa projekt.
 
 ## Resurser
 

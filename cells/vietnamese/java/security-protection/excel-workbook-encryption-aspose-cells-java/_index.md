@@ -166,9 +166,11 @@ Tiếp theo, hãy thử triển khai các kỹ thuật này vào dự án của 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để đảm bảo tệp Excel được mã hóa của tôi vẫn an toàn?**
-   - Sử dụng mật khẩu mạnh và cài đặt mã hóa. Thường xuyên cập nhật chúng theo chính sách bảo mật của bạn.
-2. **Nếu người dùng không thể truy cập vào tệp Excel được bảo vệ thì sao?**
-   - Đảm bảo họ có mật khẩu đúng và kiểm tra xem có cần thiết lập thêm quyền nào không.
-3. **Tôi có thể sử dụng Aspose.Cells để xử lý hàng loạt tệp không?**
-   - Có, nó hỗ trợ các hoạt động hàng loạt có thể tăng cường đáng kể năng suất khi xử lý nhiều tệp.
+**Làm thế nào để đảm bảo tệp Excel được mã hóa của tôi vẫn an toàn?**  
+Sử dụng mật khẩu mạnh và cài đặt mã hóa. Thường xuyên cập nhật chúng theo chính sách bảo mật của bạn.
+
+**Nếu người dùng không thể truy cập vào tệp Excel được bảo vệ thì sao?**  
+Đảm bảo họ có mật khẩu đúng và kiểm tra xem có cần thiết lập thêm quyền nào không.
+
+**Tôi có thể sử dụng Aspose.Cells để xử lý hàng loạt tệp không?**  
+Có, nó hỗ trợ các hoạt động hàng loạt có thể tăng cường đáng kể năng suất khi xử lý nhiều tệp.

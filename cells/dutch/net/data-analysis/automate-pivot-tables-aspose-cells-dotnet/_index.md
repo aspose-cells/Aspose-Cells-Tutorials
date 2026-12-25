@@ -117,16 +117,21 @@ Je hebt nu geleerd hoe je Excel-werkmappen kunt laden, wijzigen en opslaan met A
 Ontdek andere functies, zoals het maken van grafieken of het programmatisch toepassen van stijlen met Aspose.Cells!
 
 ## FAQ-sectie
-1. **Hoe ga ik om met uitzonderingen bij het laden van een werkmap?**
-   - Gebruik try-catch-blokken om mogelijke problemen met bestandstoegang of ongeldige paden te beheren.
-2. **Kan ik meerdere draaitabellen in één werkmap wijzigen?**
-   - Ja, herhaal de `PivotTables` verzameling en pas de wijzigingen toe indien nodig.
-3. **Wat zijn enkele aanbevolen procedures voor het gebruik van Aspose.Cells met grote Excel-bestanden?**
-   - Overweeg het gebruik van streamingmethoden om het geheugengebruik te verminderen en de prestaties te verbeteren.
-4. **Is het mogelijk om programmatisch nieuwe draaitabellen toe te voegen?**
-   - Absoluut! Gebruik de `Worksheet.PivotTables.Add` methode om nieuwe te creëren.
-5. **Hoe kan ik voorwaardelijke opmaak toepassen op cellen in een draaitabel?**
-   - Maak gebruik van de uitgebreide API van Aspose.Cells om Excel-inhoud naar wens op te maken en te stylen.
+
+**Hoe ga ik om met uitzonderingen bij het laden van een werkmap?**  
+Gebruik try-catch-blokken om mogelijke problemen met bestandstoegang of ongeldige paden te beheren.
+
+**Kan ik meerdere draaitabellen in één werkmap wijzigen?**  
+Ja, herhaal de `PivotTables` verzameling en pas de wijzigingen toe indien nodig.
+
+**Wat zijn enkele aanbevolen procedures voor het gebruik van Aspose.Cells met grote Excel-bestanden?**  
+Overweeg het gebruik van streamingmethoden om het geheugengebruik te verminderen en de prestaties te verbeteren.
+
+**Is het mogelijk om programmatisch nieuwe draaitabellen toe te voegen?**  
+Absoluut! Gebruik de `Worksheet.PivotTables.Add` methode om nieuwe te creëren.
+
+**Hoe kan ik voorwaardelijke opmaak toepassen op cellen in een draaitabel?**  
+Maak gebruik van de uitgebreide API van Aspose.Cells om Excel-inhoud naar wens op te maken en te stylen.
 
 ## Bronnen
 - [Aspose.Cells .NET-documentatie](https://reference.aspose.com/cells/net/)

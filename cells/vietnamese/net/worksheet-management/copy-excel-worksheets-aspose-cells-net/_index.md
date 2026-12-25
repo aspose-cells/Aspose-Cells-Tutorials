@@ -161,16 +161,20 @@ Sẵn sàng thử chưa? Triển khai giải pháp này vào dự án tiếp the
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi có thể sao chép các ô đã định dạng bằng Aspose.Cells không?**
-   - Có, định dạng ô sẽ được giữ nguyên khi sao chép bảng tính.
-2. **Tôi phải xử lý lỗi trong quá trình tải tệp như thế nào?**
-   - Đảm bảo đường dẫn tệp của bạn chính xác và sử dụng khối try-catch để quản lý ngoại lệ.
-3. **Có thể sao chép các quy tắc định dạng có điều kiện không?**
-   - Chắc chắn rồi! Aspose.Cells hỗ trợ sao chép tất cả các thành phần của bảng tính, bao gồm cả định dạng có điều kiện.
-4. **Tôi có thể tự động hóa quy trình này cho nhiều tệp không?**
-   - Có, bạn có thể lặp qua một thư mục sổ làm việc và áp dụng logic tương tự theo cách lập trình.
-5. **Nếu bảng tính của tôi có nhiều hơn một trang tính để sao chép thì sao?**
-   - Lặp lại qua `Worksheets` thu thập và sử dụng `Copy` phương pháp trên mỗi phiếu bài tập khi cần thiết.
+**Tôi có thể sao chép các ô đã định dạng bằng Aspose.Cells không?**  
+Có, định dạng ô sẽ được giữ nguyên khi sao chép bảng tính.
+
+**Tôi phải xử lý lỗi trong quá trình tải tệp như thế nào?**  
+Đảm bảo đường dẫn tệp của bạn chính xác và sử dụng khối try-catch để quản lý ngoại lệ.
+
+**Có thể sao chép các quy tắc định dạng có điều kiện không?**  
+Chắc chắn rồi! Aspose.Cells hỗ trợ sao chép tất cả các thành phần của bảng tính, bao gồm cả định dạng có điều kiện.
+
+**Tôi có thể tự động hóa quy trình này cho nhiều tệp không?**  
+Có, bạn có thể lặp qua một thư mục sổ làm việc và áp dụng logic tương tự theo cách lập trình.
+
+**Nếu bảng tính của tôi có nhiều hơn một trang tính để sao chép thì sao?**  
+Lặp lại qua `Worksheets` thu thập và sử dụng `Copy` phương pháp trên mỗi phiếu bài tập khi cần thiết.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/)

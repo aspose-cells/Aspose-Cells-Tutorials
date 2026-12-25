@@ -141,20 +141,20 @@ Pertimbangkan untuk menjelajahi lebih banyak fitur Aspose.Cells, seperti membuat
 
 ## GYIK szekció
 
-1. **Mi az a névvel ellátott tartomány az Excelben?**  
-   Rentang bernama adalah nama yang ditentukan pengguna untuk sel atau grup sel, sehingga memudahkan referensi dalam rumus dan skrip.
-   
-2. **Dapatkah saya menggunakan Aspose.Cells dengan aplikasi .NET Core?**  
-   Ya, Aspose.Cells mendukung aplikasi .NET Core/.NET 5+ dengan lancar.
-   
-3. **Hogyan kezelhetek nagy Excel fájlokat az Aspose.Cells segítségével?**  
-   Gunakan praktik penanganan data yang efisien seperti meminimalkan penggunaan memori dan mengoptimalkan pembacaan/penulisan file.
-   
-4. **Apakah mungkin untuk mengubah properti rentang bernama menggunakan Aspose.Cells?**  
-   Ya, Anda dapat membuat dan memperbarui rentang bernama secara terprogram.
-   
-5. **Hol találok további forrásokat az Aspose.Cells for .NET-tel kapcsolatban?**  
-   Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/net/) atau forum dukungan mereka untuk panduan lengkap dan bantuan komunitas.
+**Mi az a névvel ellátott tartomány az Excelben?**  
+Rentang bernama adalah nama yang ditentukan pengguna untuk sel atau grup sel, sehingga memudahkan referensi dalam rumus dan skrip.
+
+**Dapatkah saya menggunakan Aspose.Cells dengan aplikasi .NET Core?**  
+Ya, Aspose.Cells mendukung aplikasi .NET Core/.NET 5+ dengan lancar.
+
+**Hogyan kezelhetek nagy Excel fájlokat az Aspose.Cells segítségével?**  
+Gunakan praktik penanganan data yang efisien seperti meminimalkan penggunaan memori dan mengoptimalkan pembacaan/penulisan file.
+
+**Apakah mungkin untuk mengubah properti rentang bernama menggunakan Aspose.Cells?**  
+Ya, Anda dapat membuat dan memperbarui rentang bernama secara terprogram.
+
+**Hol találok további forrásokat az Aspose.Cells for .NET-tel kapcsolatban?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/net/) atau forum dukungan mereka untuk panduan lengkap dan bantuan komunitas.
 
 ## Erőforrás
 

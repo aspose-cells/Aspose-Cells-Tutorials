@@ -157,16 +157,21 @@ Ebben az oktatóanyagban megtanultad, hogyan használhatod az Aspose.Cells for J
 A következő lépések közé tartozik a különböző típusú feltételekkel való kísérletezés és az Aspose.Cells könyvtár által kínált egyéb funkciók feltárása.
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells Java-hoz?** 
-   Egy hatékony könyvtár Excel fájlok programozott kezeléséhez Java nyelven.
-2. **Alkalmazhatok több feltételes formázási szabályt?**
-   Igen, annyi szabályt adhatsz hozzá, amennyire szükséged van a `ConditionalFormattingCollection`.
-3. **Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells segítségével?**
-   Optimalizálás az alkalmazott feltételek számának korlátozásával és a memóriahasználat hatékony kezelésével.
-4. **Van-e költsége az Aspose.Cells Java-ban való használatának?**
-   Bár ingyenes próbaverziót kínál, a hosszú távú használathoz licenc vásárlása szükséges.
-5. **Hol találok további forrásokat az Aspose.Cells for Java-ról?**
-   Látogassa meg a [hivatalos dokumentáció](https://reference.aspose.com/cells/java/) és támogatói fórum.
+
+**Mi az Aspose.Cells Java-hoz?**  
+Egy hatékony könyvtár Excel fájlok programozott kezeléséhez Java nyelven.
+
+**Alkalmazhatok több feltételes formázási szabályt?**  
+Igen, annyi szabályt adhatsz hozzá, amennyire szükséged van a `ConditionalFormattingCollection`.
+
+**Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells segítségével?**  
+Optimalizálás az alkalmazott feltételek számának korlátozásával és a memóriahasználat hatékony kezelésével.
+
+**Van-e költsége az Aspose.Cells Java-ban való használatának?**  
+Bár ingyenes próbaverziót kínál, a hosszú távú használathoz licenc vásárlása szükséges.
+
+**Hol találok további forrásokat az Aspose.Cells for Java-ról?**  
+Látogassa meg a [hivatalos dokumentáció](https://reference.aspose.com/cells/java/) és támogatói fórum.
 
 ## Erőforrás
 - Dokumentáció: [Aspose.Cells Java referencia](https://reference.aspose.com/cells/java/)

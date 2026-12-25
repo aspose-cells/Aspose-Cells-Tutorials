@@ -162,20 +162,20 @@ La modification des commentaires en fil de discussion dans Excel avec Aspose.Cel
 
 ## Section FAQ
 
-1. **Quel est l’avantage d’utiliser Aspose.Cells pour éditer les commentaires en fil de discussion ?**
-   - Automatise les tâches répétitives, ce qui permet de gagner du temps et de réduire les erreurs par rapport aux modifications manuelles.
-   
-2. **Puis-je modifier plusieurs commentaires en même temps ?**
-   - Bien que ce didacticiel se concentre sur les commentaires à cellule unique, vous pouvez parcourir les cellules ou les feuilles de calcul pour appliquer une logique similaire.
+**Quel est l’avantage d’utiliser Aspose.Cells pour éditer les commentaires en fil de discussion ?**  
+Automatise les tâches répétitives, ce qui permet de gagner du temps et de réduire les erreurs par rapport aux modifications manuelles.
 
-3. **Aspose.Cells .NET est-il compatible avec tous les formats de fichiers Excel ?**
-   - Oui, il prend en charge divers formats tels que XLSX, XLS et CSV.
-   
-4. **Comment gérer les licences pour une application commerciale ?**
-   - Achetez une licence complète via le [Page d'achat Aspose](https://purchase.aspose.com/buy).
+**Puis-je modifier plusieurs commentaires en même temps ?**  
+Bien que ce didacticiel se concentre sur les commentaires à cellule unique, vous pouvez parcourir les cellules ou les feuilles de calcul pour appliquer une logique similaire.
 
-5. **Que se passe-t-il si mes commentaires en fil de discussion doivent être accessibles par des utilisateurs disposant de différentes versions d’Excel ?**
-   - Aspose.Cells assure la compatibilité entre différentes versions d'Excel, offrant des fonctionnalités cohérentes.
+**Aspose.Cells .NET est-il compatible avec tous les formats de fichiers Excel ?**  
+Oui, il prend en charge divers formats tels que XLSX, XLS et CSV.
+
+**Comment gérer les licences pour une application commerciale ?**  
+Achetez une licence complète via le [Page d'achat Aspose](https://purchase.aspose.com/buy).
+
+**Que se passe-t-il si mes commentaires en fil de discussion doivent être accessibles par des utilisateurs disposant de différentes versions d’Excel ?**  
+Aspose.Cells assure la compatibilité entre différentes versions d'Excel, offrant des fonctionnalités cohérentes.
 
 ## Ressources
 

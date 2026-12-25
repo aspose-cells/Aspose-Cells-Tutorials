@@ -147,16 +147,21 @@ I den här handledningen har du lärt dig hur du skapar, sparar och hanterar Exc
 För att ytterligare förbättra dina färdigheter, utforska ytterligare funktioner som tillhandahålls av Aspose.Cells och överväg att integrera dem i mer komplexa system eller arbetsflöden.
 
 ## FAQ-sektion
-1. **Vad är Aspose.Cells för Java?**
-   - Ett bibliotek som låter utvecklare skapa och manipulera Excel-filer med hjälp av Java.
-2. **Hur lägger jag till en registrerad referens i VBA?**
-   - Använd `addRegisteredReference` metod med lämpliga parametrar som GUID och filsökvägar.
-3. **Kan jag använda Aspose.Cells utan licens?**
-   - Du kan börja med en gratis provperiod men det kommer att finnas begränsningar tills du köper en fullständig licens.
-4. **Vilka är några vanliga problem när man sparar arbetsböcker?**
-   - Säkerställ korrekta katalogsökvägar och tillräckliga behörigheter för att skriva filer.
-5. **Hur hanterar jag minnesanvändningen i Aspose.Cells?**
-   - Konfigurera minnesinställningar via `Workbook.setMemorySetting`.
+
+**Vad är Aspose.Cells för Java?**  
+Ett bibliotek som låter utvecklare skapa och manipulera Excel-filer med hjälp av Java.
+
+**Hur lägger jag till en registrerad referens i VBA?**  
+Använd `addRegisteredReference` metod med lämpliga parametrar som GUID och filsökvägar.
+
+**Kan jag använda Aspose.Cells utan licens?**  
+Du kan börja med en gratis provperiod men det kommer att finnas begränsningar tills du köper en fullständig licens.
+
+**Vilka är några vanliga problem när man sparar arbetsböcker?**  
+Säkerställ korrekta katalogsökvägar och tillräckliga behörigheter för att skriva filer.
+
+**Hur hanterar jag minnesanvändningen i Aspose.Cells?**  
+Konfigurera minnesinställningar via `Workbook.setMemorySetting`.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/cells/java/)

@@ -159,16 +159,21 @@ system.out.println("Result Range Address: " + resultRangeAddress);
 ## 常見問題部分
 
 ### 常見問題：
-1. **如何使用 Aspose.Cells 高效處理大型 Excel 檔案？**
-   - 使用批次和記憶體管理技術來優化效能。
-2. **我可以透過程式刷新查詢表嗎？**
-   - 是的，你可以使用 `QueryTable.refresh()` 方法來根據需要更新資料。
-3. **臨時許可證和購買的許可證有什麼區別？**
-   - 臨時許可證消除了測試目的的評估限制，而購買的許可證則提供不受限制的完全訪問權限。
-4. **Aspose.Cells Java 是否與所有版本的 Excel 檔案相容？**
-   - 是的，它支援各種 Excel 檔案格式，包括 XLS、XLSX 等。
-5. **如何解決載入工作簿時常見的問題？**
-   - 確保檔案路徑正確，檢查檔案是否損壞，或更新至最新的 Aspose.Cells 版本以修復錯誤。
+
+**如何使用 Aspose.Cells 高效處理大型 Excel 檔案？**  
+使用批次和記憶體管理技術來優化效能。
+
+**我可以透過程式刷新查詢表嗎？**  
+是的，你可以使用 `QueryTable.refresh()` 方法來根據需要更新資料。
+
+**臨時許可證和購買的許可證有什麼區別？**  
+臨時許可證消除了測試目的的評估限制，而購買的許可證則提供不受限制的完全訪問權限。
+
+**Aspose.Cells Java 是否與所有版本的 Excel 檔案相容？**  
+是的，它支援各種 Excel 檔案格式，包括 XLS、XLSX 等。
+
+**如何解決載入工作簿時常見的問題？**  
+確保檔案路徑正確，檢查檔案是否損壞，或更新至最新的 Aspose.Cells 版本以修復錯誤。
 
 ## 資源
 - [Aspose.Cells Java文檔](https://reference.aspose.com/cells/java/)

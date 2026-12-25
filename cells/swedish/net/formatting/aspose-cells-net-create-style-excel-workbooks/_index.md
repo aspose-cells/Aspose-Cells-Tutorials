@@ -164,16 +164,21 @@ För att vidareutveckla dina färdigheter:
 - Integrera Aspose.Cells i bredare applikationer för att utnyttja dess fulla potential.
 
 ## FAQ-sektion
-1. **Vad är Aspose.Cells för .NET?**
-   - Ett robust bibliotek för att hantera Excel-filer i .NET-applikationer, vilket möjliggör programmatisk skapande och formatering av arbetsböcker.
-2. **Hur installerar jag Aspose.Cells för .NET?**
-   - Använd pakethanteraren NuGet eller .NET CLI som visats tidigare för att lägga till den i ditt projekt.
-3. **Kan jag tillämpa stilar på flera celler samtidigt?**
-   - Ja, genom att skapa ett stilobjekt och tillämpa det på enskilda celler.
-4. **Vilka är några vanliga användningsområden för Aspose.Cells i affärsapplikationer?**
-   - Finansiell rapportering, dataanalys och lagerhantering är populära användningsområden.
-5. **Hur sparar jag en Excel-fil med Aspose.Cells?**
-   - Använd `Save` metod för arbetsboksobjektet för att spara din arbetsbok på en önskad plats.
+
+**Vad är Aspose.Cells för .NET?**  
+Ett robust bibliotek för att hantera Excel-filer i .NET-applikationer, vilket möjliggör programmatisk skapande och formatering av arbetsböcker.
+
+**Hur installerar jag Aspose.Cells för .NET?**  
+Använd pakethanteraren NuGet eller .NET CLI som visats tidigare för att lägga till den i ditt projekt.
+
+**Kan jag tillämpa stilar på flera celler samtidigt?**  
+Ja, genom att skapa ett stilobjekt och tillämpa det på enskilda celler.
+
+**Vilka är några vanliga användningsområden för Aspose.Cells i affärsapplikationer?**  
+Finansiell rapportering, dataanalys och lagerhantering är populära användningsområden.
+
+**Hur sparar jag en Excel-fil med Aspose.Cells?**  
+Använd `Save` metod för arbetsboksobjektet för att spara din arbetsbok på en önskad plats.
 
 ## Resurser
 För mer information:

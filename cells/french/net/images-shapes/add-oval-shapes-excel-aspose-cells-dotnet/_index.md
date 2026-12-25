@@ -215,16 +215,20 @@ Dans ce tutoriel, nous avons découvert comment ajouter et configurer des formes
 
 ## Section FAQ
 
-1. **Puis-je utiliser Aspose.Cells sans licence ?**
-   - Oui, mais avec certaines limitations. Une version d'essai est disponible à des fins de test.
-2. **Comment changer la couleur d'une forme ovale ?**
-   - Utilisez le `FillFormat` propriété permettant de personnaliser la couleur et le style de remplissage.
-3. **Est-il possible d'ajouter du texte à l'intérieur d'une forme ovale ?**
-   - Oui, vous pouvez insérer des formes de texte dans des ovales à l'aide de l'API d'Aspose.Cells.
-4. **Puis-je automatiser ce processus pour plusieurs fichiers ?**
-   - Absolument, parcourez votre ensemble de fichiers et appliquez ces méthodes par programmation.
-5. **Quelle est la configuration système requise pour exécuter Aspose.Cells ?**
-   - Il prend en charge .NET Framework 2.0 et supérieur, y compris .NET Core et .NET 5/6.
+**Puis-je utiliser Aspose.Cells sans licence ?**  
+Oui, mais avec certaines limitations. Une version d'essai est disponible à des fins de test.
+
+**Comment changer la couleur d'une forme ovale ?**  
+Utilisez le `FillFormat` propriété permettant de personnaliser la couleur et le style de remplissage.
+
+**Est-il possible d'ajouter du texte à l'intérieur d'une forme ovale ?**  
+Oui, vous pouvez insérer des formes de texte dans des ovales à l'aide de l'API d'Aspose.Cells.
+
+**Puis-je automatiser ce processus pour plusieurs fichiers ?**  
+Absolument, parcourez votre ensemble de fichiers et appliquez ces méthodes par programmation.
+
+**Quelle est la configuration système requise pour exécuter Aspose.Cells ?**  
+Il prend en charge .NET Framework 2.0 et supérieur, y compris .NET Core et .NET 5/6.
 
 ## Ressources
 - [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/)

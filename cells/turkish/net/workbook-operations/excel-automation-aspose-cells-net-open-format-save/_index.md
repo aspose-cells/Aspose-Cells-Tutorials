@@ -147,16 +147,21 @@ Veri iş akışlarınızı daha da geliştirmek için Aspose.Cells'i veritabanla
 **Sonraki Adımlar:** Gerçek dünyadaki faydalarını görmek için özel bir özelliği uygulamaya çalışın veya Aspose.Cells'i mevcut uygulamalarınızla entegre edin.
 
 ## SSS Bölümü
-1. **S: Aspose.Cells nedir?**
-   A: Aspose.Cells, Excel dosyalarını programlı olarak yönetmek için güçlü bir .NET kütüphanesidir ve otomasyon ve düzenleme için kapsamlı özellikler sunar.
-2. **S: Aspose.Cells'i .NET Core ile kullanabilir miyim?**
-   C: Evet, Aspose.Cells hem .NET Framework hem de .NET Core uygulamalarını destekler.
-3. **S: Büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**
-   A: Bellek yükünü azaltmak için verileri parçalar halinde okumak/yazmak için FileStream'i kullanın.
-4. **S: Koşullu biçimlendirmeyi kopyalarken karşılaşılan yaygın sorunlar nelerdir?**
-   A: Kopyalama işlemi sırasında hatalardan kaçınmak için kaynak ve hedef aralıklarının uyumlu hücre yapılarına sahip olduğundan emin olun.
-5. **S: Aspose.Cells hakkında daha fazla kaynağı nerede bulabilirim?**
-   A: Ziyaret [Aspose'un resmi belgeleri](https://reference.aspose.com/cells/net/) Ayrıntılı kılavuzlar ve eğitimler için.
+
+**Aspose.Cells nedir?**  
+Aspose.Cells, Excel dosyalarını programlı olarak yönetmek için güçlü bir .NET kütüphanesidir ve otomasyon ve düzenleme için kapsamlı özellikler sunar.
+
+**Aspose.Cells'i .NET Core ile kullanabilir miyim?**  
+Evet, Aspose.Cells hem .NET Framework hem de .NET Core uygulamalarını destekler.
+
+**Büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**  
+Bellek yükünü azaltmak için verileri parçalar halinde okumak/yazmak için FileStream'i kullanın.
+
+**Koşullu biçimlendirmeyi kopyalarken karşılaşılan yaygın sorunlar nelerdir?**  
+Kopyalama işlemi sırasında hatalardan kaçınmak için kaynak ve hedef aralıklarının uyumlu hücre yapılarına sahip olduğundan emin olun.
+
+**Aspose.Cells hakkında daha fazla kaynağı nerede bulabilirim?**  
+Ziyaret [Aspose'un resmi belgeleri](https://reference.aspose.com/cells/net/) Ayrıntılı kılavuzlar ve eğitimler için.
 
 ## Kaynaklar
 - **Belgeler:** Ayrıntılı API referanslarını şu adreste keşfedin: [Aspose Belgeleri](https://reference.aspose.com/cells/net/)

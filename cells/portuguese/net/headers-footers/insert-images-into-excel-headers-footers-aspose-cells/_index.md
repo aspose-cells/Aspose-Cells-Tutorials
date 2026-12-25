@@ -151,20 +151,20 @@ Os próximos passos incluem experimentar diferentes configurações de cabeçalh
 
 ## Seção de perguntas frequentes
 
-1. **Posso usar esse método em todas as versões do .NET?**
-   - Sim, mas garanta a compatibilidade com sua versão do Aspose.Cells.
-   
-2. **Quais são as limitações de tamanho das imagens?**
-   - Não há limites rígidos, mas imagens maiores podem afetar o desempenho.
+**Posso usar esse método em todas as versões do .NET?**  
+Sim, mas garanta a compatibilidade com sua versão do Aspose.Cells.
 
-3. **Como adiciono uma imagem a um rodapé em vez de um cabeçalho?**
-   - Usar `SetFooterPicture` e métodos relacionados de forma semelhante.
+**Quais são as limitações de tamanho das imagens?**  
+Não há limites rígidos, mas imagens maiores podem afetar o desempenho.
 
-4. **É possível automatizar esse processo para várias planilhas?**
-   - Sim, itere pela coleção de planilhas da pasta de trabalho.
+**Como adiciono uma imagem a um rodapé em vez de um cabeçalho?**  
+Usar `SetFooterPicture` e métodos relacionados de forma semelhante.
 
-5. **E se minha imagem não for exibida corretamente?**
-   - Verifique novamente o caminho e certifique-se de que sua matriz de bytes não esteja vazia ou corrompida.
+**É possível automatizar esse processo para várias planilhas?**  
+Sim, itere pela coleção de planilhas da pasta de trabalho.
+
+**E se minha imagem não for exibida corretamente?**  
+Verifique novamente o caminho e certifique-se de que sua matriz de bytes não esteja vazia ou corrompida.
 
 ## Recursos
 

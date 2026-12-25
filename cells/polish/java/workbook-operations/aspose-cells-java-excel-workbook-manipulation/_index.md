@@ -134,16 +134,21 @@ W tym samouczku zbadaliśmy, jak wykorzystać Aspose.Cells for Java do wykonywan
 **Następne kroki**:Eksperymentuj z innymi funkcjami Aspose.Cells, takimi jak manipulowanie wykresami lub sprawdzanie poprawności danych, aby pogłębić swoją wiedzę.
 
 ## Sekcja FAQ
-1. **Jak mogę wydajnie obsługiwać duże pliki Excela?**
-   - Wykorzystaj techniki przesyłania strumieniowego i zarządzania pamięcią dostarczane przez Aspose.Cells.
-2. **Czy mogę używać Aspose.Cells for Java w aplikacji internetowej?**
-   - Tak, integruje się bezproblemowo z większością technologii po stronie serwera.
-3. **jakich formatach mogę zapisać skoroszyt Aspose.Cells?**
-   - Dostępne formaty to PDF, XLSX, CSV i inne.
-4. **Jak obsługiwać formuły zależne od zewnętrznych źródeł danych?**
-   - Upewnij się, że odniesienia zewnętrzne są dostępne lub podaj wartości fikcyjne na potrzeby testowania.
-5. **Czy jest dostępna bezpłatna wersja Aspose.Cells Java?**
-   - Dostępna jest wersja próbna z ograniczoną funkcjonalnością. Opcje zakupu oferują pełny dostęp.
+
+**Jak mogę wydajnie obsługiwać duże pliki Excela?**  
+Wykorzystaj techniki przesyłania strumieniowego i zarządzania pamięcią dostarczane przez Aspose.Cells.
+
+**Czy mogę używać Aspose.Cells for Java w aplikacji internetowej?**  
+Tak, integruje się bezproblemowo z większością technologii po stronie serwera.
+
+**jakich formatach mogę zapisać skoroszyt Aspose.Cells?**  
+Dostępne formaty to PDF, XLSX, CSV i inne.
+
+**Jak obsługiwać formuły zależne od zewnętrznych źródeł danych?**  
+Upewnij się, że odniesienia zewnętrzne są dostępne lub podaj wartości fikcyjne na potrzeby testowania.
+
+**Czy jest dostępna bezpłatna wersja Aspose.Cells Java?**  
+Dostępna jest wersja próbna z ograniczoną funkcjonalnością. Opcje zakupu oferują pełny dostęp.
 
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja Aspose Cells](https://reference.aspose.com/cells/java/)

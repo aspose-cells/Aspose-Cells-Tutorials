@@ -149,16 +149,20 @@ Készen állsz arra, hogy ezeket a stratégiákat megvalósítsd a projektjeidbe
 
 ## GYIK szekció
 
-1. **Mire használják az Aspose.Cells for Java-t?**
-   - Ez egy hatékony könyvtár Excel-fájlok programozott kezeléséhez, amely tökéletes a feladatok automatizálásához és más alkalmazásokkal való integrációhoz.
-2. **Hogyan kezelhetem a memóriát az Aspose.Cells használatakor?**
-   - Mindig hívd a `dispose()` metódus a munkafüzet-műveletek befejezése után az erőforrások felszabadítása érdekében.
-3. **Használhatom az Aspose.Cells-t licenc vásárlása nélkül?**
-   - Igen, elkezdheted egy [ingyenes próba](https://releases.aspose.com/cells/java/) értékelési célokra.
-4. **Milyen gyakori problémák merülnek fel az Aspose.Cells használatakor?**
-   - Gyakori kihívások közé tartozik a memóriakezelés és az erőforrás-szivárgások, amelyeket a munkafüzet-példányok megfelelő megsemmisítésével lehet enyhíteni.
-5. **Hogyan integrálhatom az Aspose.Cells-t más Java alkalmazásokkal?**
-   - Használj Maven vagy Gradle nyelvet függőségek hozzáadásához, és kövesd az ebben az útmutatóban ismertetett inicializálási lépéseket.
+**Mire használják az Aspose.Cells for Java-t?**  
+Ez egy hatékony könyvtár Excel-fájlok programozott kezeléséhez, amely tökéletes a feladatok automatizálásához és más alkalmazásokkal való integrációhoz.
+
+**Hogyan kezelhetem a memóriát az Aspose.Cells használatakor?**  
+Mindig hívd a `dispose()` metódus a munkafüzet-műveletek befejezése után az erőforrások felszabadítása érdekében.
+
+**Használhatom az Aspose.Cells-t licenc vásárlása nélkül?**  
+Igen, elkezdheted egy [ingyenes próba](https://releases.aspose.com/cells/java/) értékelési célokra.
+
+**Milyen gyakori problémák merülnek fel az Aspose.Cells használatakor?**  
+Gyakori kihívások közé tartozik a memóriakezelés és az erőforrás-szivárgások, amelyeket a munkafüzet-példányok megfelelő megsemmisítésével lehet enyhíteni.
+
+**Hogyan integrálhatom az Aspose.Cells-t más Java alkalmazásokkal?**  
+Használj Maven vagy Gradle nyelvet függőségek hozzáadásához, és kövesd az ebben az útmutatóban ismertetett inicializálási lépéseket.
 
 ## Erőforrás
 

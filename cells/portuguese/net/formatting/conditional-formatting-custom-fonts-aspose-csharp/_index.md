@@ -152,20 +152,20 @@ Pronto para transformar suas habilidades de gerenciamento de planilhas? Comece a
 
 ## Seção de perguntas frequentes
 
-1. **Como instalo o Aspose.Cells para .NET no meu projeto?**
-   - Use o gerenciador de pacotes NuGet ou CLI, conforme mostrado anteriormente.
+**Como instalo o Aspose.Cells para .NET no meu projeto?**  
+Use o gerenciador de pacotes NuGet ou CLI, conforme mostrado anteriormente.
 
-2. **Posso aplicar vários estilos de fonte de uma só vez?**
-   - Sim, configure cada propriedade de estilo como `IsBold`, `IsItalic` dentro da mesma condição.
+**Posso aplicar vários estilos de fonte de uma só vez?**  
+Sim, configure cada propriedade de estilo como `IsBold`, `IsItalic` dentro da mesma condição.
 
-3. **E se minha formatação condicional não estiver sendo aplicada corretamente?**
-   - Verifique as configurações de alcance e certifique-se de que todas as condições estejam definidas corretamente.
+**E se minha formatação condicional não estiver sendo aplicada corretamente?**  
+Verifique as configurações de alcance e certifique-se de que todas as condições estejam definidas corretamente.
 
-4. **Há alguma limitação no uso do Aspose.Cells para .NET com arquivos do Excel?**
-   - Embora seja poderoso, esteja ciente dos limites de tamanho de arquivo e das considerações sobre uso de memória.
+**Há alguma limitação no uso do Aspose.Cells para .NET com arquivos do Excel?**  
+Embora seja poderoso, esteja ciente dos limites de tamanho de arquivo e das considerações sobre uso de memória.
 
-5. **Como posso aprender mais sobre outras opções de formatação no Aspose.Cells?**
-   - Visite o [documentação oficial](https://reference.aspose.com/cells/net/) para guias e exemplos abrangentes.
+**Como posso aprender mais sobre outras opções de formatação no Aspose.Cells?**  
+Visite o [documentação oficial](https://reference.aspose.com/cells/net/) para guias e exemplos abrangentes.
 
 ## Recursos
 

@@ -153,20 +153,20 @@ Sẵn sàng tìm hiểu sâu hơn về tự động hóa Excel? Hãy thử tri�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Cells dành cho .NET là gì?**  
-   Một thư viện mạnh mẽ để tạo, sửa đổi và chuyển đổi các tệp Excel theo chương trình.
+**Aspose.Cells dành cho .NET là gì?**  
+Một thư viện mạnh mẽ để tạo, sửa đổi và chuyển đổi các tệp Excel theo chương trình.
 
-2. **Tôi có thể thiết lập chiều rộng cột mà không cần giấy phép không?**  
-   Có, nhưng có giới hạn. Hãy cân nhắc việc xin giấy phép tạm thời hoặc vĩnh viễn để có quyền truy cập đầy đủ.
+**Tôi có thể thiết lập chiều rộng cột mà không cần giấy phép không?**  
+Có, nhưng có giới hạn. Hãy cân nhắc việc xin giấy phép tạm thời hoặc vĩnh viễn để có quyền truy cập đầy đủ.
 
-3. **Làm sao để đảm bảo những thay đổi của tôi được lưu đúng cách?**  
-   Luôn luôn gọi `Save` phương pháp trên đối tượng sổ làm việc của bạn để lưu lại những thay đổi.
+**Làm sao để đảm bảo những thay đổi của tôi được lưu đúng cách?**  
+Luôn luôn gọi `Save` phương pháp trên đối tượng sổ làm việc của bạn để lưu lại những thay đổi.
 
-4. **Nếu việc thiết lập chiều rộng cột theo pixel không hiệu quả thì sao?**  
-   Kiểm tra lại chỉ mục cột và giá trị pixel, đảm bảo chúng nằm trong phạm vi hợp lệ cho tài liệu của bạn.
+**Nếu việc thiết lập chiều rộng cột theo pixel không hiệu quả thì sao?**  
+Kiểm tra lại chỉ mục cột và giá trị pixel, đảm bảo chúng nằm trong phạm vi hợp lệ cho tài liệu của bạn.
 
-5. **Tôi có thể sử dụng Aspose.Cells với các ngôn ngữ lập trình khác không?**  
-   Có, Aspose.Cells hỗ trợ nhiều ngôn ngữ bao gồm Java, Python, v.v.
+**Tôi có thể sử dụng Aspose.Cells với các ngôn ngữ lập trình khác không?**  
+Có, Aspose.Cells hỗ trợ nhiều ngôn ngữ bao gồm Java, Python, v.v.
 
 ## Tài nguyên
 

@@ -147,20 +147,21 @@ Ebben az oktatóanyagban megtanultad, hogyan hozhatsz létre és nevezhetsz el h
 Készen áll a következő lépésre? Próbálja ki ezeket a megoldásokat a projektjeiben még ma!
 
 ## GYIK szekció
-1. **Mire használják az Aspose.Cells for .NET-et?**
-   - Az Aspose.Cells for .NET egy hatékony függvénykönyvtár, amely lehetővé teszi Excel-fájlok programozott létrehozását, kezelését és manipulálását .NET-alkalmazásokon belül.
 
-2. **Ingyenesen használhatom az Aspose.Cells-t?**
-   - Igen, van egy ingyenes próbaverzió, amely lehetővé teszi a funkciók korlátozás nélküli tesztelését korlátozott ideig.
+**Mire használják az Aspose.Cells for .NET-et?**  
+Az Aspose.Cells for .NET egy hatékony függvénykönyvtár, amely lehetővé teszi Excel-fájlok programozott létrehozását, kezelését és manipulálását .NET-alkalmazásokon belül.
 
-3. **Hogyan nevezhetek el egy cellatartományt egy Excel fájlban C#-ban?**
-   - Használd a `CreateRange` metódus a cellatartomány meghatározásához és név hozzárendeléséhez a `Name` ingatlan.
+**Ingyenesen használhatom az Aspose.Cells-t?**  
+Igen, van egy ingyenes próbaverzió, amely lehetővé teszi a funkciók korlátozás nélküli tesztelését korlátozott ideig.
 
-4. **Van elérhető támogatás, ha problémákba ütközöm az Aspose.Cells használatával?**
-   - Igen, hozzáférhetsz a közösségi fórumokhoz és a hivatalos ügyfélszolgálathoz bármilyen kérdés vagy hibaelhárítási igény esetén.
+**Hogyan nevezhetek el egy cellatartományt egy Excel fájlban C#-ban?**  
+Használd a `CreateRange` metódus a cellatartomány meghatározásához és név hozzárendeléséhez a `Name` ingatlan.
 
-5. **Hogyan integrálódik az Aspose.Cells más rendszerekkel?**
-   - Az Aspose.Cells integrálható .NET alkalmazásokba, lehetővé téve az Excel fájlok és a szoftvermegoldások közötti zökkenőmentes adatcserét.
+**Van elérhető támogatás, ha problémákba ütközöm az Aspose.Cells használatával?**  
+Igen, hozzáférhetsz a közösségi fórumokhoz és a hivatalos ügyfélszolgálathoz bármilyen kérdés vagy hibaelhárítási igény esetén.
+
+**Hogyan integrálódik az Aspose.Cells más rendszerekkel?**  
+Az Aspose.Cells integrálható .NET alkalmazásokba, lehetővé téve az Excel fájlok és a szoftvermegoldások közötti zökkenőmentes adatcserét.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

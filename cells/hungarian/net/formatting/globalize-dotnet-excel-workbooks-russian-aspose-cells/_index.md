@@ -184,17 +184,18 @@ Ebben az oktatóanyagban megtanultad, hogyan implementálhatod a .NET munkafüze
 Készen áll a megvalósításra? Próbálja ki ezt a megoldást a következő projektjében, és nézze meg, hogyan alakítja át a felhasználói interakciókat!
 
 ## GYIK szekció
-1. **Hogyan alkalmazhatom a globalizációs beállításokat az oroszon kívüli különböző nyelvekre?**
-   Hozz létre új, hasonló osztályokat `RussianGlobalization` más nyelvek esetében a szükséges metódusok felülírása fordításokkal.
 
-2. **Testreszabhatom a hibaüzeneteket az oktatóanyagban láthatókon túl?**
-   Igen, bővítsd ki a switch utasítást a következőn belül: `GetErrorValueString` hogy szükség szerint kezelje a további Excel-hibákat.
+**Hogyan alkalmazhatom a globalizációs beállításokat az oroszon kívüli különböző nyelvekre?**  
+Hozz létre új, hasonló osztályokat `RussianGlobalization` más nyelvek esetében a szükséges metódusok felülírása fordításokkal.
 
-3. **Mi a teendő, ha a munkafüzet a beállítások alkalmazása után nem menti el megfelelően?**
-   Győződjön meg arról, hogy minden elérési út helyesen van megadva, és ellenőrizze, hogy nem történt-e kivétel a mentési művelet során.
+**Testreszabhatom a hibaüzeneteket az oktatóanyagban láthatókon túl?**  
+Igen, bővítsd ki a switch utasítást a következőn belül: `GetErrorValueString` hogy szükség szerint kezelje a további Excel-hibákat.
 
-4. **Hogyan tesztelhetem ezeket a változtatásokat az élő adatok befolyásolása nélkül?**
-   Használjon egy másolatot a munkafüzetéből, vagy dolgozzon egy fejlesztői környezetben a módosítások érvényesítéséhez a telepítés előtt.
+**Mi a teendő, ha a munkafüzet a beállítások alkalmazása után nem menti el megfelelően?**  
+Győződjön meg arról, hogy minden elérési út helyesen van megadva, és ellenőrizze, hogy nem történt-e kivétel a mentési művelet során.
 
-5. **Hol kaphatok támogatást, ha problémákba ütközöm az Aspose.Cells használatával?**
-   Látogassa meg a [Aspose fórum](https://forum.aspose.com/c/cells/9) közösségi és szakmai támogatásért a közös kihívások megoldásában.
+**Hogyan tesztelhetem ezeket a változtatásokat az élő adatok befolyásolása nélkül?**  
+Használjon egy másolatot a munkafüzetéből, vagy dolgozzon egy fejlesztői környezetben a módosítások érvényesítéséhez a telepítés előtt.
+
+**Hol kaphatok támogatást, ha problémákba ütközöm az Aspose.Cells használatával?**  
+Látogassa meg a [Aspose fórum](https://forum.aspose.com/c/cells/9) közösségi és szakmai támogatásért a közös kihívások megoldásában.

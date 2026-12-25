@@ -108,16 +108,21 @@ Anda kini telah mempelajari cara mengonversi diagram pai dari file Excel menjadi
 **Következő lépések**:Coba integrasikan solusi ini ke dalam proyek Anda yang sudah ada atau jelajahi teknik manipulasi bagan yang lebih canggih dengan Aspose.Cells.
 
 ## GYIK szekció
-1. **Apa format gambar terbaik untuk kualitas?**
-   - EMF menyediakan gambar vektor berkualitas tinggi yang cocok untuk dicetak.
-2. **Bisakah saya mengonversi grafik selain diagram lingkaran?**
-   - Ya, Aspose.Cells mendukung berbagai jenis bagan termasuk bagan batang, garis, dan area.
-3. **Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**
-   - Optimalkan kinerja dengan hanya memproses data yang diperlukan dan menggunakan teknik manajemen memori yang efisien.
-4. **Bagaimana jika saya menemukan kesalahan pada jalur berkas?**
-   - Periksa ulang izin direktori dan kebenaran jalur dalam kode Anda.
-5. **Az Aspose.Cells kompatibilis az összes .NET verzióval?**
-   - Mendukung berbagai kerangka kerja .NET; periksa kompatibilitas di [Aspose weboldal](https://reference.aspose.com/cells/net/).
+
+**Apa format gambar terbaik untuk kualitas?**  
+EMF menyediakan gambar vektor berkualitas tinggi yang cocok untuk dicetak.
+
+**Bisakah saya mengonversi grafik selain diagram lingkaran?**  
+Ya, Aspose.Cells mendukung berbagai jenis bagan termasuk bagan batang, garis, dan area.
+
+**Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**  
+Optimalkan kinerja dengan hanya memproses data yang diperlukan dan menggunakan teknik manajemen memori yang efisien.
+
+**Bagaimana jika saya menemukan kesalahan pada jalur berkas?**  
+Periksa ulang izin direktori dan kebenaran jalur dalam kode Anda.
+
+**Az Aspose.Cells kompatibilis az összes .NET verzióval?**  
+Mendukung berbagai kerangka kerja .NET; periksa kompatibilitas di [Aspose weboldal](https://reference.aspose.com/cells/net/).
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

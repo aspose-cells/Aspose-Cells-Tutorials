@@ -129,20 +129,20 @@ Bu kılavuzu izleyerek, Aspose.Cells for .NET kullanarak Excel dosyalarındaki g
 
 ## SSS Bölümü
 
-1. **OLE Nesnesi Nedir?**
-   - OLE (Nesne Bağlama ve Gömme) nesnesi, PowerPoint gibi uygulamalardaki içeriğin Excel belgelerine gömülmesine olanak tanır.
+**OLE Nesnesi Nedir?**  
+OLE (Nesne Bağlama ve Gömme) nesnesi, PowerPoint gibi uygulamalardaki içeriğin Excel belgelerine gömülmesine olanak tanır.
 
-2. **Bir çalışma sayfasında birden fazla OLE nesnesini nasıl işleyebilirim?**
-   - Üzerinde yineleme yapın `ws.OleObjects` Her gömülü öğeyi ayrı ayrı yönetmek için koleksiyon.
+**Bir çalışma sayfasında birden fazla OLE nesnesini nasıl işleyebilirim?**  
+Üzerinde yineleme yapın `ws.OleObjects` Her gömülü öğeyi ayrı ayrı yönetmek için koleksiyon.
 
-3. **GUID'im yanlışsa veya tanınmıyorsa ne olur?**
-   - GUID formatınızın standart kurallara uygun olduğundan ve geçerli uygulama tanımlayıcılarına karşılık geldiğinden emin olun.
+**GUID'im yanlışsa veya tanınmıyorsa ne olur?**  
+GUID formatınızın standart kurallara uygun olduğundan ve geçerli uygulama tanımlayıcılarına karşılık geldiğinden emin olun.
 
-4. **Aspose.Cells'i ticari bir projede kullanabilir miyim?**
-   - Evet, gerekli lisansı satın aldıktan sonra [Aspose Satın Alma](https://purchase.aspose.com/buy).
+**Aspose.Cells'i ticari bir projede kullanabilir miyim?**  
+Evet, gerekli lisansı satın aldıktan sonra [Aspose Satın Alma](https://purchase.aspose.com/buy).
 
-5. **Sorunları nasıl bildirebilirim veya destek alabilirim?**
-   - Ziyaret edin [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9) yardım için.
+**Sorunları nasıl bildirebilirim veya destek alabilirim?**  
+Ziyaret edin [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9) yardım için.
 
 ## Kaynaklar
 - **Belgeleme**: Kapsamlı kılavuzlar ve API referansları şu adreste mevcuttur: [Aspose Belgeleri](https://reference.aspose.com/cells/net/).

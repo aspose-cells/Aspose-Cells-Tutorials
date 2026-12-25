@@ -133,20 +133,20 @@ Sẵn sàng thử chưa? Triển khai giải pháp này và xem nó tối ưu h�
 
 ## Phần Câu hỏi thường gặp
 
-1. **LoadDataFilterOptions là gì?**
-   - Đây là phép liệt kê cho phép bạn chỉ định những phần nào của bảng tính sẽ được tải, như bảng tính hoặc biểu đồ.
-   
-2. **Tôi có thể tải bảng tính từ cơ sở dữ liệu bằng Aspose.Cells không?**
-   - Có, sau khi lấy dữ liệu vào bộ nhớ, bạn có thể sử dụng Aspose.Cells để xử lý dữ liệu theo cách tương tự.
+**LoadDataFilterOptions là gì?**  
+Đây là phép liệt kê cho phép bạn chỉ định những phần nào của bảng tính sẽ được tải, như bảng tính hoặc biểu đồ.
 
-3. **Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả bằng Aspose.Cells?**
-   - Sử dụng `LoadFilter` các tùy chọn để loại trừ các thành phần không cần thiết và cân nhắc chia nhỏ các tệp lớn thành các tệp nhỏ hơn nếu có thể.
+**Tôi có thể tải bảng tính từ cơ sở dữ liệu bằng Aspose.Cells không?**  
+Có, sau khi lấy dữ liệu vào bộ nhớ, bạn có thể sử dụng Aspose.Cells để xử lý dữ liệu theo cách tương tự.
 
-4. **Tôi có thể lưu sổ làm việc ở định dạng nào khi sử dụng Aspose.Cells?**
-   - Ngoài PDF, bạn có thể lưu bảng tính ở nhiều định dạng khác nhau bao gồm Excel, CSV, HTML, v.v.
+**Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả bằng Aspose.Cells?**  
+Sử dụng `LoadFilter` các tùy chọn để loại trừ các thành phần không cần thiết và cân nhắc chia nhỏ các tệp lớn thành các tệp nhỏ hơn nếu có thể.
 
-5. **Có hỗ trợ thao tác biểu đồ bằng Aspose.Cells không?**
-   - Trong khi hướng dẫn này tập trung vào việc loại trừ biểu đồ, Aspose.Cells cung cấp các tính năng mở rộng để thao tác dữ liệu biểu đồ khi cần.
+**Tôi có thể lưu sổ làm việc ở định dạng nào khi sử dụng Aspose.Cells?**  
+Ngoài PDF, bạn có thể lưu bảng tính ở nhiều định dạng khác nhau bao gồm Excel, CSV, HTML, v.v.
+
+**Có hỗ trợ thao tác biểu đồ bằng Aspose.Cells không?**  
+Trong khi hướng dẫn này tập trung vào việc loại trừ biểu đồ, Aspose.Cells cung cấp các tính năng mở rộng để thao tác dữ liệu biểu đồ khi cần.
 
 ## Tài nguyên
 

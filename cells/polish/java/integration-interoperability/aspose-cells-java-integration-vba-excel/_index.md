@@ -158,16 +158,21 @@ Posiadasz teraz wiedzę, aby dodawać moduły VBA do plików Excela za pomocą A
 **Następne kroki**:Eksperymentuj z bardziej złożonymi skryptami VBA lub poznaj dodatkowe funkcje Aspose.Cells, takie jak narzędzia do edycji wykresów lub analizy danych.
 
 ## Sekcja FAQ
-1. **Jaka jest minimalna wersja Java wymagana dla Aspose.Cells?**
-   - Upewnij się, że używasz zgodnej wersji JDK (Java 8 lub nowszej), aby uniknąć problemów ze zgodnością.
-2. **Jak mogę rozwiązać problem, jeśli mój kod VBA nie działa zgodnie z oczekiwaniami?**
-   - Sprawdź, czy w skrypcie VBA nie ma błędów składniowych i upewnij się, że skoroszyt jest zapisany z `.xlsm` rozszerzenie.
-3. **Czy Aspose.Cells może wydajnie obsługiwać duże pliki Excela?**
-   - Tak, jest on przeznaczony do efektywnego zarządzania dużymi zbiorami danych, choć jego wydajność może się różnić w zależności od zasobów systemowych.
-4. **Czy liczba modułów VBA, które mogę dodać, jest ograniczona?**
-   - Aspose.Cells nie narzuca żadnych sztywnych ograniczeń, należy jednak pamiętać o praktycznych ograniczeniach wynikających ze konkretnego przypadku użycia i wersji programu Excel.
-5. **Gdzie mogę znaleźć więcej przykładów i dokumentacji dla Aspose.Cells?**
-   - Odwiedzać [Dokumentacja Aspose](https://reference.aspose.com/cells/java/) aby zapoznać się ze szczegółowymi przewodnikami i przykładami kodu.
+
+**Jaka jest minimalna wersja Java wymagana dla Aspose.Cells?**  
+Upewnij się, że używasz zgodnej wersji JDK (Java 8 lub nowszej), aby uniknąć problemów ze zgodnością.
+
+**Jak mogę rozwiązać problem, jeśli mój kod VBA nie działa zgodnie z oczekiwaniami?**  
+Sprawdź, czy w skrypcie VBA nie ma błędów składniowych i upewnij się, że skoroszyt jest zapisany z `.xlsm` rozszerzenie.
+
+**Czy Aspose.Cells może wydajnie obsługiwać duże pliki Excela?**  
+Tak, jest on przeznaczony do efektywnego zarządzania dużymi zbiorami danych, choć jego wydajność może się różnić w zależności od zasobów systemowych.
+
+**Czy liczba modułów VBA, które mogę dodać, jest ograniczona?**  
+Aspose.Cells nie narzuca żadnych sztywnych ograniczeń, należy jednak pamiętać o praktycznych ograniczeniach wynikających ze konkretnego przypadku użycia i wersji programu Excel.
+
+**Gdzie mogę znaleźć więcej przykładów i dokumentacji dla Aspose.Cells?**  
+Odwiedzać [Dokumentacja Aspose](https://reference.aspose.com/cells/java/) aby zapoznać się ze szczegółowymi przewodnikami i przykładami kodu.
 
 ## Zasoby
 - **Dokumentacja**:Zanurz się w kompleksowych przewodnikach na [Aspose.Cells Dokumentacja Java](https://reference.aspose.com/cells/java/).

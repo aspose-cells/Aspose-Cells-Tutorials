@@ -172,20 +172,20 @@ Aby kontynuować eksplorację oferty Aspose.Cells, rozważ zagłębienie się w 
 
 ## Sekcja FAQ
 
-1. **Czy mogę stosować formatowanie HTML dla całych wierszy lub kolumn?**
-   - Choć poszczególne komórki obsługują HTML, możesz stosować style do wielu komórek, używając zakresów komórek.
+**Czy mogę stosować formatowanie HTML dla całych wierszy lub kolumn?**  
+Choć poszczególne komórki obsługują HTML, możesz stosować style do wielu komórek, używając zakresów komórek.
 
-2. **Jakie typy znaczników HTML są obsługiwane przez Aspose.Cells?**
-   - Obsługiwane są podstawowe style tekstu i właściwości czcionki, takie jak pogrubienie, kursywa, podkreślenie, kolor i rodzina.
+**Jakie typy znaczników HTML są obsługiwane przez Aspose.Cells?**  
+Obsługiwane są podstawowe style tekstu i właściwości czcionki, takie jak pogrubienie, kursywa, podkreślenie, kolor i rodzina.
 
-3. **Czy w programie Excel można scalać komórki z bogatym formatowaniem?**
-   - Tak, możesz scalić komórki za pomocą `Merge` metodę na zakresie komórek przed zastosowaniem stylów HTML.
+**Czy w programie Excel można scalać komórki z bogatym formatowaniem?**  
+Tak, możesz scalić komórki za pomocą `Merge` metodę na zakresie komórek przed zastosowaniem stylów HTML.
 
-4. **Jak efektywnie obsługiwać duże pliki Excela za pomocą Aspose.Cells?**
-   - Stosuj wydajne techniki przetwarzania danych i korzystaj z funkcji optymalizacji pamięci Aspose.Cells w przypadku dużych skoroszytów.
+**Jak efektywnie obsługiwać duże pliki Excela za pomocą Aspose.Cells?**  
+Stosuj wydajne techniki przetwarzania danych i korzystaj z funkcji optymalizacji pamięci Aspose.Cells w przypadku dużych skoroszytów.
 
-5. **Czy mogę stosować formatowanie warunkowe wraz z tekstem HTML w komórkach?**
-   - Formatowanie warunkowe można stosować niezależnie od stylów HTML, co pozwala na efektywne wykorzystanie obu tych elementów.
+**Czy mogę stosować formatowanie warunkowe wraz z tekstem HTML w komórkach?**  
+Formatowanie warunkowe można stosować niezależnie od stylów HTML, co pozwala na efektywne wykorzystanie obu tych elementów.
 
 ## Zasoby
 

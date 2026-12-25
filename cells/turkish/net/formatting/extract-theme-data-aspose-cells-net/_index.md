@@ -143,16 +143,21 @@ Artık, Aspose.Cells for .NET kullanarak Excel çalışma kitaplarından tema ve
 Anlayışınızı sağlamlaştırmak için bu teknikleri küçük bir projede uygulamaya çalışın. Aspose.Cells for .NET aracılığıyla sunulan tüm stil seçeneklerini keşfetmek için farklı Excel dosyalarıyla denemeler yapın.
 
 ## SSS Bölümü
-1. **Birden fazla çalışma kitabından tema verilerini aynı anda çıkarabilir miyim?**
-   - Evet, bir çalışma kitabı nesneleri koleksiyonu üzerinde yineleme yapabilir ve benzer çıkarma mantığını uygulayabilirsiniz.
-2. **Dosyama herhangi bir tema uygulanmamışsa ne olur?**
-   - Kod, "Temanın Ön Plan Rengi tanımlanmamış" gibi varsayılan mesajları çıktı olarak vererek tema bilgisinin bulunmadığını gösterecektir.
-3. **Aspose.Cells for .NET Excel dosyalarının tüm sürümleriyle uyumlu mudur?**
-   - Evet, XLSX ve XLSB dahil olmak üzere çok çeşitli Excel formatlarını destekler.
-4. **Tema çıkarma sırasında oluşan hataları nasıl çözerim?**
-   - İstisnaları zarif bir şekilde yönetmek için kodunuzun etrafına try-catch blokları uygulayın.
-5. **Aspose.Cells for .NET hakkında daha fazla bilgiyi nerede bulabilirim?**
-   - Resmi belgeleri kontrol edin: [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/).
+
+**Birden fazla çalışma kitabından tema verilerini aynı anda çıkarabilir miyim?**  
+Evet, bir çalışma kitabı nesneleri koleksiyonu üzerinde yineleme yapabilir ve benzer çıkarma mantığını uygulayabilirsiniz.
+
+**Dosyama herhangi bir tema uygulanmamışsa ne olur?**  
+Kod, "Temanın Ön Plan Rengi tanımlanmamış" gibi varsayılan mesajları çıktı olarak vererek tema bilgisinin bulunmadığını gösterecektir.
+
+**Aspose.Cells for .NET Excel dosyalarının tüm sürümleriyle uyumlu mudur?**  
+Evet, XLSX ve XLSB dahil olmak üzere çok çeşitli Excel formatlarını destekler.
+
+**Tema çıkarma sırasında oluşan hataları nasıl çözerim?**  
+İstisnaları zarif bir şekilde yönetmek için kodunuzun etrafına try-catch blokları uygulayın.
+
+**Aspose.Cells for .NET hakkında daha fazla bilgiyi nerede bulabilirim?**  
+Resmi belgeleri kontrol edin: [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/).
 
 ## Kaynaklar
 - **Belgeler:** [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/)

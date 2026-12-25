@@ -147,20 +147,20 @@ Considere experimentar esta solução para ver como ela pode otimizar seus fluxo
 
 ## Seção de perguntas frequentes
 
-1. **Como instalo o Aspose.Cells em um projeto que não seja Maven/Gradle?**
-   - Baixe o JAR do [Página de download do Aspose.Cells](https://releases.aspose.com/cells/java/) e adicione-o ao seu classpath.
+**Como instalo o Aspose.Cells em um projeto que não seja Maven/Gradle?**  
+Baixe o JAR do [Página de download do Aspose.Cells](https://releases.aspose.com/cells/java/) e adicione-o ao seu classpath.
 
-2. **Posso personalizar mais do que apenas o nome da guia ao exportar para HTML?**
-   - Sim, `HtmlSaveOptions` oferece inúmeras opções de personalização, como codificação, formatos de exportação de imagem e controles de estilo CSS.
+**Posso personalizar mais do que apenas o nome da guia ao exportar para HTML?**  
+Sim, `HtmlSaveOptions` oferece inúmeras opções de personalização, como codificação, formatos de exportação de imagem e controles de estilo CSS.
 
-3. **E se meu arquivo do Excel tiver várias planilhas?**
-   - configuração atual se concentra em arquivos de planilha única; no entanto, você pode iterar por cada planilha em uma pasta de trabalho com várias planilhas para operações semelhantes.
+**E se meu arquivo do Excel tiver várias planilhas?**  
+configuração atual se concentra em arquivos de planilha única; no entanto, você pode iterar por cada planilha em uma pasta de trabalho com várias planilhas para operações semelhantes.
 
-4. **Existe algum limite para o tamanho do arquivo Excel que posso exportar?**
-   - O Aspose.Cells manipula arquivos grandes com eficiência, mas o desempenho pode variar com base nos recursos do sistema e em configurações específicas.
+**Existe algum limite para o tamanho do arquivo Excel que posso exportar?**  
+O Aspose.Cells manipula arquivos grandes com eficiência, mas o desempenho pode variar com base nos recursos do sistema e em configurações específicas.
 
-5. **Onde posso encontrar exemplos adicionais ou suporte, se necessário?**
-   - Explorar mais [aqui](https://reference.aspose.com/cells/java/) em sua documentação e participar de discussões comunitárias sobre o assunto [Fórum Aspose](https://forum.aspose.com/c/cells/9).
+**Onde posso encontrar exemplos adicionais ou suporte, se necessário?**  
+Explorar mais [aqui](https://reference.aspose.com/cells/java/) em sua documentação e participar de discussões comunitárias sobre o assunto [Fórum Aspose](https://forum.aspose.com/c/cells/9).
 
 ## Recursos
 

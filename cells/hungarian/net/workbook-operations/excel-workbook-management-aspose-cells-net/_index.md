@@ -127,16 +127,21 @@ Ebben az oktatóanyagban megtanultad, hogyan kezelheted a könyvtárakat, valami
 **Következő lépések**Kísérletezzen további funkciókkal, például diagramkészítéssel vagy kimutatástáblákkal, hogy továbbfejlessze Excel automatizálási megoldásait.
 
 ## GYIK szekció
-1. **Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells segítségével?**
-   - Használj folyamatos átviteli API-kat, és optimalizáld a memóriahasználatot az adatok lehetőség szerinti darabokban történő betöltésével.
-2. **Testreszabhatom a cellaformázást széles körben?**
-   - Igen, az Aspose.Cells átfogó stílusbeállítási lehetőségeket kínál az Excel-táblázatok testreszabásához.
-3. **Szükséges a Microsoft Office telepítése az Aspose.Cells használatához?**
-   - Nem, az Aspose.Cells független, és nem igényli a Microsoft Office telepítését a gépre.
-4. **Hogyan tudok visszajelzést küldeni vagy hibákat jelenteni?**
-   - Látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9) segítségért és funkcióigénylésekért.
-5. **Milyen gyakori buktatók vannak az Excel fájlok mentésekor?**
-   - Győződjön meg arról, hogy a fájlelérési utak érvényesek, és kezelje a lemezterülettel vagy engedélyekkel kapcsolatos kivételeket a mentési művelet során.
+
+**Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells segítségével?**  
+Használj folyamatos átviteli API-kat, és optimalizáld a memóriahasználatot az adatok lehetőség szerinti darabokban történő betöltésével.
+
+**Testreszabhatom a cellaformázást széles körben?**  
+Igen, az Aspose.Cells átfogó stílusbeállítási lehetőségeket kínál az Excel-táblázatok testreszabásához.
+
+**Szükséges a Microsoft Office telepítése az Aspose.Cells használatához?**  
+Nem, az Aspose.Cells független, és nem igényli a Microsoft Office telepítését a gépre.
+
+**Hogyan tudok visszajelzést küldeni vagy hibákat jelenteni?**  
+Látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9) segítségért és funkcióigénylésekért.
+
+**Milyen gyakori buktatók vannak az Excel fájlok mentésekor?**  
+Győződjön meg arról, hogy a fájlelérési utak érvényesek, és kezelje a lemezterülettel vagy engedélyekkel kapcsolatos kivételeket a mentési művelet során.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells .NET dokumentáció](https://reference.aspose.com/cells/net/)

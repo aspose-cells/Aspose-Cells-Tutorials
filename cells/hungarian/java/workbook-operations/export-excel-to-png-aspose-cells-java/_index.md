@@ -143,16 +143,21 @@ Fedezze fel az Aspose.Cells további funkcióit, például a PDF-konvertálást 
 **Cselekvésre ösztönzés:** Próbálja ki a megoldás bevezetését még ma, és nézze meg, hogyan alakíthatja át adatkezelési folyamatait!
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells Java-hoz?**
-   - Ez egy olyan könyvtár, amelyet Excel-táblázatok programozott létrehozására, kezelésére és megjelenítésére terveztek.
-2. **Exportálhatok egyszerre több munkalapot?**
-   - Igen, ismételje meg a `getWorksheets()` gyűjtemény, hogy minden egyes lapot külön-külön megjelenítsen.
-3. **Lehetséges a kép méreteit dinamikusan megváltoztatni?**
-   - Teljesen! Állítsd be `setDesiredSize(width, height)` az Ön igényei alapján.
-4. **Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**
-   - Használja az Aspose.Cells memóriahatékony metódusait, és kezelje hatékonyan a Java szemétgyűjtését.
-5. **Hol találok további forrásokat az Aspose.Cells for Java-ról?**
-   - Látogassa meg a [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/) és fedezd fel a fórumaikat közösségi támogatásért.
+
+**Mi az Aspose.Cells Java-hoz?**  
+Ez egy olyan könyvtár, amelyet Excel-táblázatok programozott létrehozására, kezelésére és megjelenítésére terveztek.
+
+**Exportálhatok egyszerre több munkalapot?**  
+Igen, ismételje meg a `getWorksheets()` gyűjtemény, hogy minden egyes lapot külön-külön megjelenítsen.
+
+**Lehetséges a kép méreteit dinamikusan megváltoztatni?**  
+Teljesen! Állítsd be `setDesiredSize(width, height)` az Ön igényei alapján.
+
+**Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**  
+Használja az Aspose.Cells memóriahatékony metódusait, és kezelje hatékonyan a Java szemétgyűjtését.
+
+**Hol találok további forrásokat az Aspose.Cells for Java-ról?**  
+Látogassa meg a [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/) és fedezd fel a fórumaikat közösségi támogatásért.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Cells Java-referenciához](https://reference.aspose.com/cells/java/)

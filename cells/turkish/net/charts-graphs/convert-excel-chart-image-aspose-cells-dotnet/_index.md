@@ -123,20 +123,20 @@ Grafiklerinizi dönüştürmeye başlamaya hazır mısınız? Deneyin ve veriler
 
 ## SSS Bölümü
 
-1. **Aspose.Cells for .NET kullanarak grafikleri hangi dosya biçimlerine dönüştürebilirim?**
-   - Grafikleri JPEG, PNG, BMP ve daha fazlası dahil olmak üzere çeşitli resim biçimlerine dönüştürebilirsiniz.
+**Aspose.Cells for .NET kullanarak grafikleri hangi dosya biçimlerine dönüştürebilirim?**  
+Grafikleri JPEG, PNG, BMP ve daha fazlası dahil olmak üzere çeşitli resim biçimlerine dönüştürebilirsiniz.
 
-2. **Aspose.Cells'i ticari projelerde kullanabilir miyim?**
-   - Evet, ancak geçerli bir lisansa ihtiyacınız olacak. Projeniz uzun vadeliyse satın almayı düşünün.
+**Aspose.Cells'i ticari projelerde kullanabilir miyim?**  
+Evet, ancak geçerli bir lisansa ihtiyacınız olacak. Projeniz uzun vadeliyse satın almayı düşünün.
 
-3. **Dönüştürme işlemi sırasında oluşan hataları nasıl çözerim?**
-   - C# dilinde try-catch bloklarını kullanarak istisnaları etkili bir şekilde yakalayın ve yönetin.
+**Dönüştürme işlemi sırasında oluşan hataları nasıl çözerim?**  
+C# dilinde try-catch bloklarını kullanarak istisnaları etkili bir şekilde yakalayın ve yönetin.
 
-4. **Büyük Excel dosyalarındaki grafikleri verimli bir şekilde dönüştürmek mümkün müdür?**
-   - Evet, sadece gerekli çalışma kağıtlarını yükleyerek ve kaynak kullanımını optimize ederek.
+**Büyük Excel dosyalarındaki grafikleri verimli bir şekilde dönüştürmek mümkün müdür?**  
+Evet, sadece gerekli çalışma kağıtlarını yükleyerek ve kaynak kullanımını optimize ederek.
 
-5. **Aspose.Cells for .NET diğer sistemlerle entegre olabilir mi?**
-   - Kesinlikle! Çeşitli entegrasyonları destekler ve karmaşık projelerde kullanışlılığını artırır.
+**Aspose.Cells for .NET diğer sistemlerle entegre olabilir mi?**  
+Kesinlikle! Çeşitli entegrasyonları destekler ve karmaşık projelerde kullanışlılığını artırır.
 
 ## Kaynaklar
 

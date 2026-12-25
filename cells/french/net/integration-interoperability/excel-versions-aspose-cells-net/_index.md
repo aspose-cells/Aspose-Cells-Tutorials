@@ -148,16 +148,21 @@ Vous avez appris à récupérer efficacement les informations de version de fich
 Prêt à passer à l'étape suivante ? Implémentez cette solution dans vos projets et explorez [Documentation Aspose](https://reference.aspose.com/cells/net/).
 
 ## Section FAQ
-1. **Quels formats Aspose.Cells prend-il en charge pour la récupération de version ?**
-   - Formats XLS et XLSX.
-2. **Puis-je utiliser cette fonctionnalité dans une application Web ?**
-   - Oui, il peut être intégré dans les applications ASP.NET pour gérer les fichiers Excel en ligne.
-3. **Ai-je besoin d’une licence pour une utilisation en production ?**
-   - Une licence valide est requise pour bénéficier de toutes les fonctionnalités dans les environnements de production.
-4. **Que faire si les informations de version manquent dans un fichier Excel ?**
-   - `BuiltInDocumentProperties.Version` peut renvoyer des valeurs nulles ou par défaut.
-5. **Comment puis-je gérer différents paramètres régionaux dans les chaînes de version ?**
-   - Utilisez les fonctionnalités de mondialisation de .NET pour formater et interpréter les numéros de version de manière appropriée.
+
+**Quels formats Aspose.Cells prend-il en charge pour la récupération de version ?**  
+Formats XLS et XLSX.
+
+**Puis-je utiliser cette fonctionnalité dans une application Web ?**  
+Oui, il peut être intégré dans les applications ASP.NET pour gérer les fichiers Excel en ligne.
+
+**Ai-je besoin d’une licence pour une utilisation en production ?**  
+Une licence valide est requise pour bénéficier de toutes les fonctionnalités dans les environnements de production.
+
+**Que faire si les informations de version manquent dans un fichier Excel ?**  
+`BuiltInDocumentProperties.Version` peut renvoyer des valeurs nulles ou par défaut.
+
+**Comment puis-je gérer différents paramètres régionaux dans les chaînes de version ?**  
+Utilisez les fonctionnalités de mondialisation de .NET pour formater et interpréter les numéros de version de manière appropriée.
 
 ## Ressources
 - [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/)

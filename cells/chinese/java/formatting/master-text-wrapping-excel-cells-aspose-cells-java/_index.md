@@ -149,20 +149,20 @@ document.save("WrapTextinCell_out.xls");
 
 ## 常见问题解答部分
 
-1. **使用 Aspose.Cells 在 Java 中使用换行文本动态调整单元格大小的最佳方法是什么？**
-   - 使用 `autoFitRow` 和 `autoFitColumn` 根据内容自动调整大小的方法。
+**使用 Aspose.Cells 在 Java 中使用换行文本动态调整单元格大小的最佳方法是什么？**  
+使用 `autoFitRow` 和 `autoFitColumn` 根据内容自动调整大小的方法。
 
-2. **我可以对跨多个单元格的换行文本应用不同的样式吗？**
-   - 是的，创建各种 Style 对象并根据需要单独应用它们。
+**我可以对跨多个单元格的换行文本应用不同的样式吗？**  
+是的，创建各种 Style 对象并根据需要单独应用它们。
 
-3. **使用 Java 中的 Aspose.Cells 保存 Excel 文件时如何处理异常？**
-   - 使用 try-catch 块 `save` 方法来捕获可能发生的任何 IOException。
+**使用 Java 中的 Aspose.Cells 保存 Excel 文件时如何处理异常？**  
+使用 try-catch 块 `save` 方法来捕获可能发生的任何 IOException。
 
-4. **有没有办法在使用 Aspose.Cells 保存工作簿之前预览更改？**
-   - 虽然无法直接预览，但您可以在保存之前以编程方式查看单元格值和样式。
+**有没有办法在使用 Aspose.Cells 保存工作簿之前预览更改？**  
+虽然无法直接预览，但您可以在保存之前以编程方式查看单元格值和样式。
 
-5. **是否可以使用 Aspose.Cells 根据 Java 中的内容长度有条件地应用文本换行？**
-   - 是的，实现检查内容长度并相应地应用文本换行的逻辑。
+**是否可以使用 Aspose.Cells 根据 Java 中的内容长度有条件地应用文本换行？**  
+是的，实现检查内容长度并相应地应用文本换行的逻辑。
 
 ## 资源
 

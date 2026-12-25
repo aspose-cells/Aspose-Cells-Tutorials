@@ -171,20 +171,21 @@ Ya domina el arte de copiar y mover hojas de cálculo dentro y entre libros de E
 Explore más características de Aspose.Cells, como capacidades de manipulación de datos y formato, para aprovechar al máximo su potencial en sus proyectos.
 
 ## Sección de preguntas frecuentes (H2)
-1. **¿Puedo copiar varias hojas a la vez?**
-   - Sí, itere a través de una colección de hojas de trabajo y utilice el `Copy` método para cada uno.
-   
-2. **¿Qué pasa si la hoja de destino ya existe al copiar entre libros de trabajo?**
-   - El `Add()` El método creará una nueva hoja de cálculo independientemente de los nombres existentes; asegúrese de utilizar un nombre único para evitar sobrescribirlo.
-   
-3. **¿Cómo puedo manejar archivos grandes de manera eficiente?**
-   - Considere dividir las tareas en partes más pequeñas y aprovechar las operaciones asincrónicas siempre que sea posible.
 
-4. **¿Es posible copiar sólo datos seleccionados dentro de una hoja?**
-   - Aspose.Cells permite copiar rangos de celdas, lo que proporciona flexibilidad en cuanto a qué datos duplicar.
+**¿Puedo copiar varias hojas a la vez?**  
+Sí, itere a través de una colección de hojas de trabajo y utilice el `Copy` método para cada uno.
 
-5. **¿Qué opciones de licencia están disponibles para uso comercial?**
-   - Aspose ofrece varios modelos de precios; comuníquese con su equipo de ventas para obtener información detallada adaptada a sus necesidades.
+**¿Qué pasa si la hoja de destino ya existe al copiar entre libros de trabajo?**  
+El `Add()` El método creará una nueva hoja de cálculo independientemente de los nombres existentes; asegúrese de utilizar un nombre único para evitar sobrescribirlo.
+
+**¿Cómo puedo manejar archivos grandes de manera eficiente?**  
+Considere dividir las tareas en partes más pequeñas y aprovechar las operaciones asincrónicas siempre que sea posible.
+
+**¿Es posible copiar sólo datos seleccionados dentro de una hoja?**  
+Aspose.Cells permite copiar rangos de celdas, lo que proporciona flexibilidad en cuanto a qué datos duplicar.
+
+**¿Qué opciones de licencia están disponibles para uso comercial?**  
+Aspose ofrece varios modelos de precios; comuníquese con su equipo de ventas para obtener información detallada adaptada a sus necesidades.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/cells/net/)

@@ -159,20 +159,20 @@ Tunggu apa lagi? Mulailah menerapkan teknik ini dalam proyek Anda hari ini!
 
 ## GYIK szekció (H2)
 
-1. **Apa itu kontrol ActiveX di Excel?**
-   - Kontrol ActiveX adalah komponen yang memperluas fungsionalitas Excel dengan menyediakan elemen interaktif seperti tombol dan formulir.
-   
-2. **Bisakah saya menghapus jenis bentuk lain selain kontrol ActiveX?**
-   - Ya, Aspose.Cells memungkinkan Anda mengakses dan memanipulasi berbagai jenis bentuk dalam buku kerja Excel.
+**Apa itu kontrol ActiveX di Excel?**  
+Kontrol ActiveX adalah komponen yang memperluas fungsionalitas Excel dengan menyediakan elemen interaktif seperti tombol dan formulir.
 
-3. **Lehetséges ez a folyamat automatizálni több fájl esetében?**
-   - Tentu saja! Anda dapat menulis skrip untuk mengulang beberapa buku kerja dan menerapkan logika yang sama secara terprogram.
+**Bisakah saya menghapus jenis bentuk lain selain kontrol ActiveX?**  
+Ya, Aspose.Cells memungkinkan Anda mengakses dan memanipulasi berbagai jenis bentuk dalam buku kerja Excel.
 
-4. **Apa saja masalah umum saat menggunakan Aspose.Cells?**
-   - Masalah umum mencakup dependensi yang hilang atau jalur file yang salah, yang dapat Anda atasi dengan memverifikasi pengaturan dan konfigurasi proyek Anda.
+**Lehetséges ez a folyamat automatizálni több fájl esetében?**  
+Tentu saja! Anda dapat menulis skrip untuk mengulang beberapa buku kerja dan menerapkan logika yang sama secara terprogram.
 
-5. **Hogyan kezelhetek nagy Excel fájlokat az Aspose.Cells segítségével?**
-   - Untuk menangani file besar secara efisien, pertimbangkan untuk mengoptimalkan penggunaan memori dengan memanfaatkan metode streaming yang disediakan oleh Aspose.Cells.
+**Apa saja masalah umum saat menggunakan Aspose.Cells?**  
+Masalah umum mencakup dependensi yang hilang atau jalur file yang salah, yang dapat Anda atasi dengan memverifikasi pengaturan dan konfigurasi proyek Anda.
+
+**Hogyan kezelhetek nagy Excel fájlokat az Aspose.Cells segítségével?**  
+Untuk menangani file besar secara efisien, pertimbangkan untuk mengoptimalkan penggunaan memori dengan memanfaatkan metode streaming yang disediakan oleh Aspose.Cells.
 
 ## Erőforrás
 

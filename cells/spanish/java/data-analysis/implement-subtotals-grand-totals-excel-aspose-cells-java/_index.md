@@ -171,20 +171,20 @@ Para explorar más a fondo las características de Aspose.Cells, consulte [Docum
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Cells para Java?**
-   - Aspose.Cells para Java es una biblioteca que permite a los desarrolladores crear, modificar y convertir archivos de Excel sin necesidad de Microsoft Office.
+**¿Qué es Aspose.Cells para Java?**  
+Aspose.Cells para Java es una biblioteca que permite a los desarrolladores crear, modificar y convertir archivos de Excel sin necesidad de Microsoft Office.
 
-2. **¿Cómo instalo Aspose.Cells usando Maven o Gradle?**
-   - Agregue la dependencia como se muestra en la sección "Configuración" anterior.
+**¿Cómo instalo Aspose.Cells usando Maven o Gradle?**  
+Agregue la dependencia como se muestra en la sección "Configuración" anterior.
 
-3. **¿Puedo personalizar las etiquetas de subtotales?**
-   - Sí, configurando la configuración de globalización antes de aplicar los subtotales.
+**¿Puedo personalizar las etiquetas de subtotales?**  
+Sí, configurando la configuración de globalización antes de aplicar los subtotales.
 
-4. **¿Dónde puedo descargar una prueba gratuita de Aspose.Cells?**
-   - Visita [Lanzamientos de Aspose](https://releases.aspose.com/cells/java/).
+**¿Dónde puedo descargar una prueba gratuita de Aspose.Cells?**  
+Visita [Lanzamientos de Aspose](https://releases.aspose.com/cells/java/).
 
-5. **¿Qué pasa si mi aplicación necesita manejar archivos grandes de Excel?**
-   - Optimice la gestión de memoria de Java y utilice métodos de procesamiento de datos eficientes proporcionados por Aspose.Cells.
+**¿Qué pasa si mi aplicación necesita manejar archivos grandes de Excel?**  
+Optimice la gestión de memoria de Java y utilice métodos de procesamiento de datos eficientes proporcionados por Aspose.Cells.
 
 ## Recursos
 

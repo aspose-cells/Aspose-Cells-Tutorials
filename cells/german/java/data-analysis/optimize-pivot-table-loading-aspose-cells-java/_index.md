@@ -132,16 +132,21 @@ Erwägen Sie, weitere Funktionen von Aspose.Cells zu erkunden, beispielsweise Di
 **Handlungsaufforderung**: Versuchen Sie, diese Lösung in Ihren Projekten zu implementieren und teilen Sie Ihre Erfahrungen mit uns!
 
 ## FAQ-Bereich
-1. **Was ist Aspose.Cells für Java?**
-   - Eine Bibliothek zum programmgesteuerten Erstellen, Ändern und Bearbeiten von Excel-Dateien in Java-Anwendungen.
-2. **Wie richte ich eine kostenlose Testversion von Aspose.Cells ein?**
-   - Laden Sie die Testversion herunter von [Asposes Release-Seite](https://releases.aspose.com/cells/java/).
-3. **Kann ich Aspose.Cells für kommerzielle Zwecke verwenden?**
-   - Ja, nach dem Kauf einer Lizenz über [Asposes Einkaufsportal](https://purchase.aspose.com/buy).
-4. **Wo finde ich Dokumentation für Aspose.Cells?**
-   - Besuchen Sie die [offizielle Dokumentationsseite](https://reference.aspose.com/cells/java/).
-5. **Was ist, wenn bei der Verwendung von Aspose.Cells Probleme auftreten?**
-   - Unterstützung finden Sie unter [Asposes Forum](https://forum.aspose.com/c/cells/9) um Hilfe.
+
+**Was ist Aspose.Cells für Java?**  
+Eine Bibliothek zum programmgesteuerten Erstellen, Ändern und Bearbeiten von Excel-Dateien in Java-Anwendungen.
+
+**Wie richte ich eine kostenlose Testversion von Aspose.Cells ein?**  
+Laden Sie die Testversion herunter von [Asposes Release-Seite](https://releases.aspose.com/cells/java/).
+
+**Kann ich Aspose.Cells für kommerzielle Zwecke verwenden?**  
+Ja, nach dem Kauf einer Lizenz über [Asposes Einkaufsportal](https://purchase.aspose.com/buy).
+
+**Wo finde ich Dokumentation für Aspose.Cells?**  
+Besuchen Sie die [offizielle Dokumentationsseite](https://reference.aspose.com/cells/java/).
+
+**Was ist, wenn bei der Verwendung von Aspose.Cells Probleme auftreten?**  
+Unterstützung finden Sie unter [Asposes Forum](https://forum.aspose.com/c/cells/9) um Hilfe.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose.Cells für Java-Dokumentation](https://reference.aspose.com/cells/java/)

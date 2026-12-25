@@ -155,16 +155,21 @@ Hemos cubierto los aspectos básicos para crear un gráfico de burbujas con Aspo
 - Integre esta funcionalidad en proyectos de C# más grandes o sistemas de informes automatizados.
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es un gráfico de burbujas?**
-   - Un gráfico de burbujas muestra tres dimensiones de datos, utilizando el eje X para una variable, el eje Y para otra y el tamaño de las burbujas para representar una tercera dimensión.
-2. **¿Puedo utilizar Aspose.Cells sin una licencia?**
-   - Sí, puedes usarlo en modo de prueba con algunas limitaciones. Para disfrutar de todas sus funciones, considera adquirir una licencia temporal o comprada.
-3. **¿Cómo cambio los colores de las burbujas?**
-   - Los colores de las burbujas se pueden personalizar usando el `chart.NSeries[0].Area.ForegroundColor` propiedad dentro de Aspose.Cells.
-4. **¿Aspose.Cells es compatible con todas las plataformas?**
-   - Aspose.Cells para .NET es compatible con entornos Windows, Linux y macOS donde .NET está disponible.
-5. **¿Puedo exportar gráficos a otros formatos?**
-   - Sí, Aspose.Cells permite exportar gráficos en varios formatos de imagen como PNG o JPEG utilizando el `chart.ToImage()` método.
+
+**¿Qué es un gráfico de burbujas?**  
+Un gráfico de burbujas muestra tres dimensiones de datos, utilizando el eje X para una variable, el eje Y para otra y el tamaño de las burbujas para representar una tercera dimensión.
+
+**¿Puedo utilizar Aspose.Cells sin una licencia?**  
+Sí, puedes usarlo en modo de prueba con algunas limitaciones. Para disfrutar de todas sus funciones, considera adquirir una licencia temporal o comprada.
+
+**¿Cómo cambio los colores de las burbujas?**  
+Los colores de las burbujas se pueden personalizar usando el `chart.NSeries[0].Area.ForegroundColor` propiedad dentro de Aspose.Cells.
+
+**¿Aspose.Cells es compatible con todas las plataformas?**  
+Aspose.Cells para .NET es compatible con entornos Windows, Linux y macOS donde .NET está disponible.
+
+**¿Puedo exportar gráficos a otros formatos?**  
+Sí, Aspose.Cells permite exportar gráficos en varios formatos de imagen como PNG o JPEG utilizando el `chart.ToImage()` método.
 
 ## Recursos
 - [Documentación de Aspose.Cells](https://reference.aspose.com/cells/net/)

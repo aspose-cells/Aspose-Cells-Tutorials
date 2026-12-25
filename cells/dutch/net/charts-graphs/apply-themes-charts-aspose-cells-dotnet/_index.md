@@ -131,16 +131,21 @@ In deze handleiding hebt u geleerd hoe u Aspose.Cells voor .NET kunt gebruiken o
 Begin vandaag nog met het toepassen van deze technieken!
 
 ## FAQ-sectie
-1. **Hoe ga ik aan de slag met Aspose.Cells voor .NET?**
-   - Installeer het via NuGet, zoals hierboven beschreven, en begin met het bestuderen van de uitgebreide documentatie.
-2. **Kan ik thema's op alle grafiekseries tegelijk toepassen?**
-   - Ja, herhaal `chart.NSeries` om thematische kleuren op meerdere series toe te passen.
-3. **Welke bestandsindelingen ondersteunt Aspose.Cells voor thema-applicaties?**
-   - Voornamelijk Excel-bestanden (.xlsx), maar diverse andere formaten worden ook ondersteund.
-4. **Hoe kan ik problemen met de weergave van grafieken oplossen?**
-   - Controleer de console-uitvoer op fouten, zorg dat de paden correct zijn en raadpleeg de Aspose.Cells-documentatie voor hulp.
-5. **Is er een community of ondersteuningsforum voor hulp?**
-   - Bezoek [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9) om met andere gebruikers in contact te komen en oplossingen te vinden.
+
+**Hoe ga ik aan de slag met Aspose.Cells voor .NET?**  
+Installeer het via NuGet, zoals hierboven beschreven, en begin met het bestuderen van de uitgebreide documentatie.
+
+**Kan ik thema's op alle grafiekseries tegelijk toepassen?**  
+Ja, herhaal `chart.NSeries` om thematische kleuren op meerdere series toe te passen.
+
+**Welke bestandsindelingen ondersteunt Aspose.Cells voor thema-applicaties?**  
+Voornamelijk Excel-bestanden (.xlsx), maar diverse andere formaten worden ook ondersteund.
+
+**Hoe kan ik problemen met de weergave van grafieken oplossen?**  
+Controleer de console-uitvoer op fouten, zorg dat de paden correct zijn en raadpleeg de Aspose.Cells-documentatie voor hulp.
+
+**Is er een community of ondersteuningsforum voor hulp?**  
+Bezoek [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9) om met andere gebruikers in contact te komen en oplossingen te vinden.
 
 ## Bronnen
 - **Documentatie**: Ontdek de volledige mogelijkheden van Aspose.Cells op [Aspose-documentatie](https://reference.aspose.com/cells/net/).

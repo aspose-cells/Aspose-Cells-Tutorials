@@ -123,16 +123,21 @@ Trong hướng dẫn này, bạn đã học cách trích xuất và hiển thị
 Để khám phá thêm các khả năng của Aspose.Cells, hãy cân nhắc tìm hiểu sâu hơn về các tính năng nâng cao hơn như định dạng ô và thao tác dữ liệu.
 
 ## Phần Câu hỏi thường gặp
-1. **Nếu biểu đồ của tôi có nhiều phụ đề thì sao?**
-   - Truy cập từng phụ đề bằng cách sử dụng các chỉ mục tương ứng của chúng thông qua `chart.getSubTitle().get(index).getText()`.
-2. **Tôi phải xử lý các tệp ODS có mã hóa khác nhau như thế nào?**
-   - Aspose.Cells xử lý nhiều loại mã hóa tệp khác nhau một cách liền mạch, nhưng hãy đảm bảo cài đặt môi trường của bạn khớp với mã hóa của tệp để có kết quả tối ưu.
-3. **Có thể tích hợp tính năng này vào ứng dụng web không?**
-   - Có, hãy tích hợp bằng cách thiết lập dịch vụ phụ trợ xử lý tệp ODS bằng Aspose.Cells và trả về dữ liệu cần thiết cho giao diện người dùng của bạn.
-4. **Có một số giải pháp thay thế nào cho Aspose.Cells để xử lý tệp ODS trong Java không?**
-   - Apache POI là một thư viện khác hỗ trợ các định dạng ODS nhưng có thể không cung cấp các tính năng mở rộng có sẵn trong Aspose.Cells.
-5. **Làm thế nào để khắc phục lỗi thường gặp với Aspose.Cells?**
-   - Kiểm tra [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9) để có giải pháp và đảm bảo các phụ thuộc của bạn được cấu hình chính xác.
+
+**Nếu biểu đồ của tôi có nhiều phụ đề thì sao?**  
+Truy cập từng phụ đề bằng cách sử dụng các chỉ mục tương ứng của chúng thông qua `chart.getSubTitle().get(index).getText()`.
+
+**Tôi phải xử lý các tệp ODS có mã hóa khác nhau như thế nào?**  
+Aspose.Cells xử lý nhiều loại mã hóa tệp khác nhau một cách liền mạch, nhưng hãy đảm bảo cài đặt môi trường của bạn khớp với mã hóa của tệp để có kết quả tối ưu.
+
+**Có thể tích hợp tính năng này vào ứng dụng web không?**  
+Có, hãy tích hợp bằng cách thiết lập dịch vụ phụ trợ xử lý tệp ODS bằng Aspose.Cells và trả về dữ liệu cần thiết cho giao diện người dùng của bạn.
+
+**Có một số giải pháp thay thế nào cho Aspose.Cells để xử lý tệp ODS trong Java không?**  
+Apache POI là một thư viện khác hỗ trợ các định dạng ODS nhưng có thể không cung cấp các tính năng mở rộng có sẵn trong Aspose.Cells.
+
+**Làm thế nào để khắc phục lỗi thường gặp với Aspose.Cells?**  
+Kiểm tra [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9) để có giải pháp và đảm bảo các phụ thuộc của bạn được cấu hình chính xác.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/cells/java/)

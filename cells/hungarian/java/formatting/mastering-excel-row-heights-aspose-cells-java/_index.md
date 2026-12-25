@@ -135,16 +135,21 @@ Ebben az oktatóanyagban megtanultad, hogyan állíthatsz be sormagasságokat eg
 Kísérletezz más Aspose.Cells funkciókkal a táblázatkezelési feladatok további automatizálása és optimalizálása érdekében. Merülj el mélyebben a dokumentációjukban a fejlettebb funkciókért!
 
 ## GYIK szekció
-1. **Hogyan tudom beállítani az egyes sorok magasságát?**
-   - Használat `getCells().setRowHeight(row, height)` módszer, ahol `row` az index és `height` pontokban.
-2. **Hasonlóképpen tudom beállítani az oszlopszélességeket?**
-   - Igen, használom `setColumnWidth(columnIndex, widthInPoints)` oszlopokhoz.
-3. **Mi van, ha az Aspose.Cells verzióm elavult?**
-   - Frissítsd a függőségeidet a legújabb stabil kiadásra az új funkciók és hibajavítások eléréséhez.
-4. **Hogyan kezeljem a kivételeket fájlműveletek során?**
-   - Implementáljon try-catch blokkokat a fájlműveletek köré a hibák szabályos kezelése érdekében.
-5. **Hol találok további példákat az Aspose.Cells használatára?**
-   - Fedezze fel a hivatalos [Aspose.Cells Java referencia](https://reference.aspose.com/cells/java/) átfogó útmutatókért és kódmintákért.
+
+**Hogyan tudom beállítani az egyes sorok magasságát?**  
+Használat `getCells().setRowHeight(row, height)` módszer, ahol `row` az index és `height` pontokban.
+
+**Hasonlóképpen tudom beállítani az oszlopszélességeket?**  
+Igen, használom `setColumnWidth(columnIndex, widthInPoints)` oszlopokhoz.
+
+**Mi van, ha az Aspose.Cells verzióm elavult?**  
+Frissítsd a függőségeidet a legújabb stabil kiadásra az új funkciók és hibajavítások eléréséhez.
+
+**Hogyan kezeljem a kivételeket fájlműveletek során?**  
+Implementáljon try-catch blokkokat a fájlműveletek köré a hibák szabályos kezelése érdekében.
+
+**Hol találok további példákat az Aspose.Cells használatára?**  
+Fedezze fel a hivatalos [Aspose.Cells Java referencia](https://reference.aspose.com/cells/java/) átfogó útmutatókért és kódmintákért.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells Java referencia](https://reference.aspose.com/cells/java/)

@@ -131,13 +131,18 @@ Dzięki temu przewodnikowi nauczyłeś się, jak wykorzystać Aspose.Cells do pr
 - Przeglądaj inne biblioteki Aspose, aby uzyskać kompleksowe rozwiązania do zarządzania dokumentami.
 
 ## Sekcja FAQ
-1. **Jak zainstalować Aspose.Cells w środowisku Linux?**
-   - Za pomocą środowiska .NET Core można uruchamiać aplikacje w języku C#, w tym również te korzystające z pakietu Aspose.Cells.
-2. **Czy mogę dodać wiele obrazów do jednego arkusza kalkulacyjnego?**
-   - Tak, możesz zadzwonić `worksheet.Pictures.Add` wielokrotnie dla różnych obrazów i pozycji.
-3. **Jakie formaty obrazów są obsługiwane przez Aspose.Cells?**
-   - Obsługiwane są popularne formaty, takie jak JPEG, PNG, BMP itp.
-4. **Jak mogę mieć pewność, że skoroszyt zostanie zapisany prawidłowo?**
-   - Sprawdź, czy ścieżka do katalogu wyjściowego jest prawidłowa i czy posiada uprawnienia do zapisu.
-5. **Czy mogę programowo zmienić rozmiar obrazu?**
-   - Tak, użyj właściwości takich jak `picture.WidthScale` I `picture.HeightScale`.
+
+**Jak zainstalować Aspose.Cells w środowisku Linux?**  
+Za pomocą środowiska .NET Core można uruchamiać aplikacje w języku C#, w tym również te korzystające z pakietu Aspose.Cells.
+
+**Czy mogę dodać wiele obrazów do jednego arkusza kalkulacyjnego?**  
+Tak, możesz zadzwonić `worksheet.Pictures.Add` wielokrotnie dla różnych obrazów i pozycji.
+
+**Jakie formaty obrazów są obsługiwane przez Aspose.Cells?**  
+Obsługiwane są popularne formaty, takie jak JPEG, PNG, BMP itp.
+
+**Jak mogę mieć pewność, że skoroszyt zostanie zapisany prawidłowo?**  
+Sprawdź, czy ścieżka do katalogu wyjściowego jest prawidłowa i czy posiada uprawnienia do zapisu.
+
+**Czy mogę programowo zmienić rozmiar obrazu?**  
+Tak, użyj właściwości takich jak `picture.WidthScale` I `picture.HeightScale`.

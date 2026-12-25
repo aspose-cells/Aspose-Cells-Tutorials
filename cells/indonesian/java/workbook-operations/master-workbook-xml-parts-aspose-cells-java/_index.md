@@ -178,16 +178,20 @@ Jelajahi lebih jauh dengan mengintegrasikan teknik ini ke dalam aplikasi yang le
 
 ## GYIK szekció
 
-1. **Untuk apa Aspose.Cells for Java digunakan?**
-   - Ini adalah pustaka yang hebat untuk mengelola berkas Excel, termasuk membuat, memodifikasi, dan mengekstrak data secara terprogram.
-2. **Bagaimana cara menangani kumpulan data XML besar dalam buku kerja?**
-   - Pertimbangkan untuk memecah kumpulan data menjadi bagian-bagian yang lebih kecil atau mengoptimalkan skema Anda untuk meningkatkan kinerja.
-3. **Dapatkah saya memodifikasi bagian XML yang ada setelah ditambahkan?**
-   - Ya, Anda dapat mengambil dan memperbaruinya sesuai kebutuhan menggunakan ID uniknya.
-4. **Apa saja masalah umum dengan Aspose.Cells Java?**
-   - Pembatasan lisensi selama masa uji coba, manajemen memori untuk kumpulan data besar, dan kompatibilitas versi.
-5. **Bagaimana cara mendapatkan dukungan jika saya mengalami masalah?**
-   - Látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9) untuk bantuan dari pakar Aspose dan anggota komunitas.
+**Untuk apa Aspose.Cells for Java digunakan?**  
+Ini adalah pustaka yang hebat untuk mengelola berkas Excel, termasuk membuat, memodifikasi, dan mengekstrak data secara terprogram.
+
+**Bagaimana cara menangani kumpulan data XML besar dalam buku kerja?**  
+Pertimbangkan untuk memecah kumpulan data menjadi bagian-bagian yang lebih kecil atau mengoptimalkan skema Anda untuk meningkatkan kinerja.
+
+**Dapatkah saya memodifikasi bagian XML yang ada setelah ditambahkan?**  
+Ya, Anda dapat mengambil dan memperbaruinya sesuai kebutuhan menggunakan ID uniknya.
+
+**Apa saja masalah umum dengan Aspose.Cells Java?**  
+Pembatasan lisensi selama masa uji coba, manajemen memori untuk kumpulan data besar, dan kompatibilitas versi.
+
+**Bagaimana cara mendapatkan dukungan jika saya mengalami masalah?**  
+Látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9) untuk bantuan dari pakar Aspose dan anggota komunitas.
 
 ## Erőforrás
 - **Dokumentáció**: Panduan lengkap dan referensi API di [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

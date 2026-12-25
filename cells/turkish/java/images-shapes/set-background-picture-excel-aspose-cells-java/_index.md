@@ -136,16 +136,21 @@ Bu eğitimde, Aspose.Cells Java kullanarak bir Excel çalışma sayfası için a
 **Sonraki Adımlar**: Aspose.Cells ile daha fazla özelleştirme seçeneğini keşfedin veya bu özelliği mevcut projelerinize entegre etmeyi deneyin.
 
 ## SSS Bölümü
-1. **Büyük Excel dosyaları için Aspose.Cells'i nasıl kullanırım?**
-   - Bellek kullanımını kullanarak optimize edin `Workbook` nesneleri verimli bir şekilde görüntüleme ve görüntü boyutlarını en aza indirme.
-2. **Birden fazla çalışma sayfasına aynı anda arka plan resmi ayarlayabilir miyim?**
-   - Evet, çalışma sayfası koleksiyonunu yineleyin ve gerektiği gibi görseller uygulayın.
-3. **Arka plan görselleri için hangi formatlar destekleniyor?**
-   - PNG, JPEG ve BMP gibi yaygın resim formatları desteklenmektedir.
-4. **Aspose.Cells Java'da hataları nasıl giderebilirim?**
-   - Günlükleri kontrol edin ve ortamınızın tüm kurulum gereksinimlerini karşıladığından emin olun.
-5. **Aspose.Cells kullanırken Excel dosyasının boyutunda bir sınır var mı?**
-   - Çok büyük dosyalarda performans düşebilse de kesin bir sınır yoktur; daha iyi sonuçlar için optimize edin.
+
+**Büyük Excel dosyaları için Aspose.Cells'i nasıl kullanırım?**  
+Bellek kullanımını kullanarak optimize edin `Workbook` nesneleri verimli bir şekilde görüntüleme ve görüntü boyutlarını en aza indirme.
+
+**Birden fazla çalışma sayfasına aynı anda arka plan resmi ayarlayabilir miyim?**  
+Evet, çalışma sayfası koleksiyonunu yineleyin ve gerektiği gibi görseller uygulayın.
+
+**Arka plan görselleri için hangi formatlar destekleniyor?**  
+PNG, JPEG ve BMP gibi yaygın resim formatları desteklenmektedir.
+
+**Aspose.Cells Java'da hataları nasıl giderebilirim?**  
+Günlükleri kontrol edin ve ortamınızın tüm kurulum gereksinimlerini karşıladığından emin olun.
+
+**Aspose.Cells kullanırken Excel dosyasının boyutunda bir sınır var mı?**  
+Çok büyük dosyalarda performans düşebilse de kesin bir sınır yoktur; daha iyi sonuçlar için optimize edin.
 
 ## Kaynaklar
 - [Aspose.Cells Java Belgeleri](https://reference.aspose.com/cells/java/)

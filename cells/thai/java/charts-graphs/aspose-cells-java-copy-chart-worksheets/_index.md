@@ -175,19 +175,6 @@ workbook.save(temporaryFile);
 
 พร้อมที่จะนำความรู้ของคุณไปใช้หรือยัง? [ลองดำเนินการแก้ไขปัญหาตอนนี้](https://reference.aspose.com/cells/java/).
 
-## ส่วนคำถามที่พบบ่อย
-
-1. **What is Aspose.Cells for Java used for?**  
-   - เป็นไลบรารีที่ช่วยให้คุณสร้าง, แก้ไข, และแปลงไฟล์ Excel ด้วยโปรแกรม.  
-2. **Can I use Aspose.Cells in commercial applications?**  
-   - ได้, แต่ต้องแน่ใจว่าคุณมีใบอนุญาตที่เหมาะสม.  
-3. **How do I handle large Excel files with Aspose.Cells?**  
-   - ใช้เทคนิคการจัดการหน่วยความจำ เช่น การปล่อยออบเจ็กต์ที่ไม่ได้ใช้.  
-4. **Is it possible to copy charts between workbooks?**  
-   - แม้ว่าคู่มือนี้ครอบคลุมการคัดลอกภายในสมุดงาน, วิธีการที่คล้ายกันสามารถใช้กับการทำงานระหว่างสมุดงานได้.  
-5. **What are the system requirements for using Aspose.Cells?**  
-   - Java SDK ที่เข้ากันได้และ IDE ที่รองรับการพัฒนา Java.  
-
 ## คำถามที่พบบ่อย
 
 **Q: เมธอด `addCopy` รักษาการจัดรูปแบบของแผนภูมิหรือไม่?**  
@@ -204,6 +191,21 @@ A: ส่งออกแผนภูมิเป็นภาพโดยใช�
 
 **Q: รองรับเวอร์ชัน Java ใดบ้าง?**  
 A: Aspose.Cells for Java รองรับ JDK 8 ขึ้นไป.  
+
+**Q: What is Aspose.Cells for Java used for?**  
+A: เป็นไลบรารีที่ช่วยให้คุณสร้าง, แก้ไข, และแปลงไฟล์ Excel ด้วยโปรแกรม.  
+
+**Q: Can I use Aspose.Cells in commercial applications?**  
+A: ได้, แต่ต้องแน่ใจว่าคุณมีใบอนุญาตที่เหมาะสม.  
+
+**Q: How do I handle large Excel files with Aspose.Cells?**  
+A: ใช้เทคนิคการจัดการหน่วยความจำ เช่น การปล่อยออบเจ็กต์ที่ไม่ได้ใช้.  
+
+**Q: Is it possible to copy charts between workbooks?**  
+A: แม้ว่าคู่มือนี้ครอบคลุมการคัดลอกภายในสมุดงาน, วิธีการที่คล้ายกันสามารถใช้กับการทำงานระหว่างสมุดงานได้.  
+
+**Q: What are the system requirements for using Aspose.Cells?**  
+A: Java SDK ที่เข้ากันได้และ IDE ที่รองรับการพัฒนา Java.  
 
 ## แหล่งข้อมูล
 

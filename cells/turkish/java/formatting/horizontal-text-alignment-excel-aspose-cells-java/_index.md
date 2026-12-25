@@ -162,16 +162,20 @@ Bir adım daha ileri gitmeye hazır mısınız? Bu teknikleri bir sonraki projen
 
 ## SSS Bölümü
 
-1. **Java için Aspose.Cells'i nasıl yüklerim?**
-   - Yukarıda gösterildiği gibi Maven veya Gradle bağımlılıklarını kullanın.
-2. **Aspose.Cells'i kullanarak metni dikey olarak hizalayabilir miyim?**
-   - Evet, kullanın `setVerticalAlignment` Uygun hizalama tipleriyle yöntem.
-3. **Excel dosyası düzgün kaydedilmezse ne olur?**
-   - Yazma izinlerine sahip olduğunuzdan emin olun ve kodunuzda herhangi bir istisna olup olmadığını kontrol edin.
-4. **Oluşturabileceğim çalışma sayfası sayısında bir sınır var mı?**
-   - Aspose.Cells çalışma kitabı başına 1.048.576 sayfaya kadar destekler.
-5. **Aspose.Cells ile büyük veri kümelerini nasıl işlerim?**
-   - Daha iyi performans için toplu işlemeyi kullanın ve bellek ayarlarını optimize edin.
+**Java için Aspose.Cells'i nasıl yüklerim?**  
+Yukarıda gösterildiği gibi Maven veya Gradle bağımlılıklarını kullanın.
+
+**Aspose.Cells'i kullanarak metni dikey olarak hizalayabilir miyim?**  
+Evet, kullanın `setVerticalAlignment` Uygun hizalama tipleriyle yöntem.
+
+**Excel dosyası düzgün kaydedilmezse ne olur?**  
+Yazma izinlerine sahip olduğunuzdan emin olun ve kodunuzda herhangi bir istisna olup olmadığını kontrol edin.
+
+**Oluşturabileceğim çalışma sayfası sayısında bir sınır var mı?**  
+Aspose.Cells çalışma kitabı başına 1.048.576 sayfaya kadar destekler.
+
+**Aspose.Cells ile büyük veri kümelerini nasıl işlerim?**  
+Daha iyi performans için toplu işlemeyi kullanın ve bellek ayarlarını optimize edin.
 
 ## Kaynaklar
 

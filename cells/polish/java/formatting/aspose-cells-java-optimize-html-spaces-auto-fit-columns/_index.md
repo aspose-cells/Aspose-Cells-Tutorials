@@ -182,16 +182,21 @@ Dzięki wdrożeniu Aspose.Cells for Java możesz skutecznie zarządzać przestrz
 Gotowy, aby przenieść swoje projekty Java na wyższy poziom? Spróbuj wdrożyć te rozwiązania już dziś i zobacz, jaką różnicę robią w obsłudze danych!
 
 ## Sekcja FAQ
-1. **Do czego służy Aspose.Cells for Java?**
-   - Jest to biblioteka przeznaczona do tworzenia, modyfikowania i konwertowania plików Excel w aplikacjach Java.
-2. **Jak obsługiwać duże skoroszyty za pomocą Aspose.Cells?**
-   - Zoptymalizuj wykorzystanie pamięci, przetwarzając dane w mniejszych blokach lub zwiększając rozmiar sterty JVM.
-3. **Czy mogę używać Aspose.Cells bez zakupu licencji?**
-   - Tak, możesz zacząć od bezpłatnego okresu próbnego, aby poznać jego funkcje, jednak w przypadku długoterminowego użytkowania komercyjnego wymagany jest zakup.
-4. **Jak usunąć zbędne spacje z kodu HTML za pomocą języka Java?**
-   - Używać `HtmlLoadOptions` i ustaw `deleteRedundantSpaces(true)` podczas ładowania zawartości HTML do skoroszytu Aspose.Cells.
-5. **Czy automatyczne dopasowywanie kolumn wpływa na wydajność?**
-   - Automatyczne dopasowywanie może być zasobożerne w przypadku dużych zbiorów danych, dlatego należy je stosować rozważnie, biorąc pod uwagę rozmiar danych.
+
+**Do czego służy Aspose.Cells for Java?**  
+Jest to biblioteka przeznaczona do tworzenia, modyfikowania i konwertowania plików Excel w aplikacjach Java.
+
+**Jak obsługiwać duże skoroszyty za pomocą Aspose.Cells?**  
+Zoptymalizuj wykorzystanie pamięci, przetwarzając dane w mniejszych blokach lub zwiększając rozmiar sterty JVM.
+
+**Czy mogę używać Aspose.Cells bez zakupu licencji?**  
+Tak, możesz zacząć od bezpłatnego okresu próbnego, aby poznać jego funkcje, jednak w przypadku długoterminowego użytkowania komercyjnego wymagany jest zakup.
+
+**Jak usunąć zbędne spacje z kodu HTML za pomocą języka Java?**  
+Używać `HtmlLoadOptions` i ustaw `deleteRedundantSpaces(true)` podczas ładowania zawartości HTML do skoroszytu Aspose.Cells.
+
+**Czy automatyczne dopasowywanie kolumn wpływa na wydajność?**  
+Automatyczne dopasowywanie może być zasobożerne w przypadku dużych zbiorów danych, dlatego należy je stosować rozważnie, biorąc pod uwagę rozmiar danych.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells Java](https://reference.aspose.com/cells/java/)

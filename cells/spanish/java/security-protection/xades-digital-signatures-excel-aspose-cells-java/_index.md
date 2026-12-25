@@ -153,16 +153,20 @@ Siguiendo este tutorial, aprendió a agregar firmas digitales XAdES de forma seg
 
 ## Sección de preguntas frecuentes
 
-1. **¿Para qué se utiliza Aspose.Cells para Java?**
-   - Aspose.Cells para Java es una biblioteca diseñada para crear, modificar y convertir archivos Excel en aplicaciones Java.
-2. **¿Cómo configuro la dependencia de Maven para Aspose.Cells?**
-   - Añade lo relevante `<dependency>` entrada a tu `pom.xml` archivo como se muestra arriba.
-3. **¿Puedo firmar varios documentos a la vez con XAdES?**
-   - Si bien este tutorial cubre un solo documento, puede extenderlo para procesar por lotes varios archivos de Excel utilizando bucles y lógica similar.
-4. **¿Dónde puedo obtener ayuda para los problemas con Aspose.Cells?**
-   - Visita el [Foro de Aspose](https://forum.aspose.com/c/cells/9) para apoyo comunitario y oficial.
-5. **¿Hay algún costo por utilizar Aspose.Cells?**
-   - Hay una prueba gratuita disponible, pero para el uso a largo plazo es necesario comprar una licencia u obtener una temporal.
+**¿Para qué se utiliza Aspose.Cells para Java?**  
+Aspose.Cells para Java es una biblioteca diseñada para crear, modificar y convertir archivos Excel en aplicaciones Java.
+
+**¿Cómo configuro la dependencia de Maven para Aspose.Cells?**  
+Añade lo relevante `<dependency>` entrada a tu `pom.xml` archivo como se muestra arriba.
+
+**¿Puedo firmar varios documentos a la vez con XAdES?**  
+Si bien este tutorial cubre un solo documento, puede extenderlo para procesar por lotes varios archivos de Excel utilizando bucles y lógica similar.
+
+**¿Dónde puedo obtener ayuda para los problemas con Aspose.Cells?**  
+Visita el [Foro de Aspose](https://forum.aspose.com/c/cells/9) para apoyo comunitario y oficial.
+
+**¿Hay algún costo por utilizar Aspose.Cells?**  
+Hay una prueba gratuita disponible, pero para el uso a largo plazo es necesario comprar una licencia u obtener una temporal.
 
 ## Recursos
 - Documentación: [Referencia de Java de Aspose.Cells](https://reference.aspose.com/cells/java/)

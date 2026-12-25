@@ -158,20 +158,20 @@ Başlamaya hazır mısınız? Excel belgelerinizi güvence altına almak için b
 
 ## SSS Bölümü
 
-1. **Dijital imzalarda XAdES nedir?**
-   - XAdES (XML Gelişmiş Elektronik İmzalar), zaman damgası ve imzalayanın kimliğinin belirlenmesi gibi gelişmiş güvenlik özellikleri sağlayan elektronik imzalar için açık bir standarttır.
+**Dijital imzalarda XAdES nedir?**  
+XAdES (XML Gelişmiş Elektronik İmzalar), zaman damgası ve imzalayanın kimliğinin belirlenmesi gibi gelişmiş güvenlik özellikleri sağlayan elektronik imzalar için açık bir standarttır.
 
-2. **PFX sertifika dosyasını nasıl edinebilirim?**
-   - Güvenilir bir Sertifika Yetkilisinden (CA) bir tane oluşturabilir veya satın alabilirsiniz.
+**PFX sertifika dosyasını nasıl edinebilirim?**  
+Güvenilir bir Sertifika Yetkilisinden (CA) bir tane oluşturabilir veya satın alabilirsiniz.
 
-3. **Aspose.Cells for .NET'i Linux'ta kullanabilir miyim?**
-   - Evet, ortamınız .NET Core/5+'ı desteklediği sürece.
+**Aspose.Cells for .NET'i Linux'ta kullanabilir miyim?**  
+Evet, ortamınız .NET Core/5+'ı desteklediği sürece.
 
-4. **Excel dosyalarında dijital imza kullanmanın faydaları nelerdir?**
-   - Veri bütünlüğünü garanti altına alırlar, imzalayanları doğrularlar ve inkar edilemezlik sağlarlar.
+**Excel dosyalarında dijital imza kullanmanın faydaları nelerdir?**  
+Veri bütünlüğünü garanti altına alırlar, imzalayanları doğrularlar ve inkar edilemezlik sağlarlar.
 
-5. **Excel dosyasından dijital imzayı kaldırmak mümkün müdür?**
-   - Bir kez uygulandığında, dosya içeriğini değiştirmeden bir imzayı kaldırmak zorlu bir işlemdir; gerekirse güncellenmiş içerikle yeniden imzalamayı düşünün.
+**Excel dosyasından dijital imzayı kaldırmak mümkün müdür?**  
+Bir kez uygulandığında, dosya içeriğini değiştirmeden bir imzayı kaldırmak zorlu bir işlemdir; gerekirse güncellenmiş içerikle yeniden imzalamayı düşünün.
 
 ## Kaynaklar
 

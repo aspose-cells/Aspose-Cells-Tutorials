@@ -109,20 +109,21 @@ Bu eğitimde, Excel sayfa kimliklerini etkili bir şekilde değiştirmek için A
 Bir sonraki adımı atmaya hazır mısınız? Bu teknikleri uygulamalarınızda uygulayın!
 
 ## SSS Bölümü
-1. **Excel'de TabId nedir?**
-   - `TabId` her çalışma sayfasına atanan benzersiz bir tanımlayıcıdır ve farklı ortamlarda tutarlı referanslamayı kolaylaştırır.
 
-2. **Birden fazla sayfanın TabId'lerini aynı anda değiştirebilir miyim?**
-   - Evet, çalışma sayfaları koleksiyonunu yineleyin ve her birini değiştirin `TabId` ihtiyaç duyulduğu takdirde.
+**Excel'de TabId nedir?**  
+`TabId` her çalışma sayfasına atanan benzersiz bir tanımlayıcıdır ve farklı ortamlarda tutarlı referanslamayı kolaylaştırır.
 
-3. **Bir sayfanın kimliğini kaç kez değiştirebileceğime dair bir sınır var mı?**
-   - Kesin bir sınır yoktur, ancak çakışmaları önlemek için kimliklerin çalışma kitabında benzersiz kalmasını sağlayın.
+**Birden fazla sayfanın TabId'lerini aynı anda değiştirebilir miyim?**  
+Evet, çalışma sayfaları koleksiyonunu yineleyin ve her birini değiştirin `TabId` ihtiyaç duyulduğu takdirde.
 
-4. **TabId'leri değiştirirken bir hatayla karşılaşırsam ne olur?**
-   - Geçersiz değerleri veya dosya yolu sorunlarını kontrol edin ve ortamınızın gerekli bağımlılıklarla doğru şekilde kurulduğundan emin olun.
+**Bir sayfanın kimliğini kaç kez değiştirebileceğime dair bir sınır var mı?**  
+Kesin bir sınır yoktur, ancak çakışmaları önlemek için kimliklerin çalışma kitabında benzersiz kalmasını sağlayın.
 
-5. **Aspose.Cells ile büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**
-   - Aspose.Cells tarafından sağlanan hafızayı verimli kullanan yöntemleri kullanın ve aynı anda birden fazla çalışma kitabı açmaktan kaçının.
+**TabId'leri değiştirirken bir hatayla karşılaşırsam ne olur?**  
+Geçersiz değerleri veya dosya yolu sorunlarını kontrol edin ve ortamınızın gerekli bağımlılıklarla doğru şekilde kurulduğundan emin olun.
+
+**Aspose.Cells ile büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**  
+Aspose.Cells tarafından sağlanan hafızayı verimli kullanan yöntemleri kullanın ve aynı anda birden fazla çalışma kitabı açmaktan kaçının.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/)

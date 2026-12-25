@@ -153,16 +153,20 @@ You've learned how to set custom font folders and handle font substitution using
 
 ## FAQ Section
 
-1. **What if my custom fonts aren't loading?**
-   - Ensure font directories are correctly specified and accessible.
-2. **Can I substitute multiple fonts at once?**
-   - Yes, use `SetFontSubstitutes` with an array of alternatives.
-3. **Is there a performance impact when using many font folders?**
-   - Minimize the number of directories for optimal performance.
-4. **How do I handle licensing issues during development?**
-   - Request a temporary license to fully utilize Aspose.Cells features.
-5. **Can I manage fonts in memory-only applications?**
-   - Yes, use `MemoryFontSource` to load fonts directly from memory.
+**What if my custom fonts aren't loading?**  
+Ensure font directories are correctly specified and accessible.
+
+**Can I substitute multiple fonts at once?**  
+Yes, use `SetFontSubstitutes` with an array of alternatives.
+
+**Is there a performance impact when using many font folders?**  
+Minimize the number of directories for optimal performance.
+
+**How do I handle licensing issues during development?**  
+Request a temporary license to fully utilize Aspose.Cells features.
+
+**Can I manage fonts in memory-only applications?**  
+Yes, use `MemoryFontSource` to load fonts directly from memory.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/cells/net/)

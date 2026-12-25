@@ -141,20 +141,20 @@ Overweeg om meer functies van Aspose.Cells te verkennen, zoals het programmatisc
 
 ## FAQ-sectie
 
-1. **Wat is een benoemd bereik in Excel?**  
-   Een benoemd bereik is een door de gebruiker gedefinieerde naam voor een cel of een groep cellen, waardoor er in formules en scripts eenvoudiger naar kan worden verwezen.
-   
-2. **Kan ik Aspose.Cells gebruiken met .NET Core-toepassingen?**  
-   Ja, Aspose.Cells ondersteunt .NET Core/.NET 5+-toepassingen naadloos.
-   
-3. **Hoe werk ik met grote Excel-bestanden met Aspose.Cells?**  
-   Maak gebruik van efficiënte gegevensverwerkingsmethoden, zoals het minimaliseren van geheugengebruik en het optimaliseren van het lezen en schrijven van bestanden.
-   
-4. **Is het mogelijk om de eigenschappen van een benoemd bereik te wijzigen met Aspose.Cells?**  
-   Ja, u kunt benoemde bereiken programmatisch maken en bijwerken.
-   
-5. **Waar kan ik meer informatie vinden over Aspose.Cells voor .NET?**  
-   Bezoek de [Aspose-documentatie](https://reference.aspose.com/cells/net/) of hun ondersteuningsforums voor uitgebreide handleidingen en hulp van de community.
+**Wat is een benoemd bereik in Excel?**  
+Een benoemd bereik is een door de gebruiker gedefinieerde naam voor een cel of een groep cellen, waardoor er in formules en scripts eenvoudiger naar kan worden verwezen.
+
+**Kan ik Aspose.Cells gebruiken met .NET Core-toepassingen?**  
+Ja, Aspose.Cells ondersteunt .NET Core/.NET 5+-toepassingen naadloos.
+
+**Hoe werk ik met grote Excel-bestanden met Aspose.Cells?**  
+Maak gebruik van efficiënte gegevensverwerkingsmethoden, zoals het minimaliseren van geheugengebruik en het optimaliseren van het lezen en schrijven van bestanden.
+
+**Is het mogelijk om de eigenschappen van een benoemd bereik te wijzigen met Aspose.Cells?**  
+Ja, u kunt benoemde bereiken programmatisch maken en bijwerken.
+
+**Waar kan ik meer informatie vinden over Aspose.Cells voor .NET?**  
+Bezoek de [Aspose-documentatie](https://reference.aspose.com/cells/net/) of hun ondersteuningsforums voor uitgebreide handleidingen en hulp van de community.
 
 ## Bronnen
 

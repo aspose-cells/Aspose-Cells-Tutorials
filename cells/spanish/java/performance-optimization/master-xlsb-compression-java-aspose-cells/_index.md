@@ -164,20 +164,20 @@ Ya domina el ajuste de los niveles de compresión XLSB con Aspose.Cells para Jav
 
 ## Sección de preguntas frecuentes
 
-1. **¿Puedo utilizar Aspose.Cells sin una licencia?**
-   - Sí, puedes comenzar con una prueba gratuita que incluye funcionalidad completa durante 30 días.
+**¿Puedo utilizar Aspose.Cells sin una licencia?**  
+Sí, puedes comenzar con una prueba gratuita que incluye funcionalidad completa durante 30 días.
 
-2. **¿Cómo puedo manejar grandes conjuntos de datos de manera eficiente?**
-   - Considere utilizar el procesamiento por lotes y niveles de compresión adecuados para optimizar el rendimiento.
+**¿Cómo puedo manejar grandes conjuntos de datos de manera eficiente?**  
+Considere utilizar el procesamiento por lotes y niveles de compresión adecuados para optimizar el rendimiento.
 
-3. **¿Aspose.Cells es compatible con todas las versiones de Java?**
-   - Requiere JDK 8 o superior, lo que garantiza la compatibilidad con los entornos Java modernos.
+**¿Aspose.Cells es compatible con todas las versiones de Java?**  
+Requiere JDK 8 o superior, lo que garantiza la compatibilidad con los entornos Java modernos.
 
-4. **¿Cuáles son los beneficios de utilizar la compresión LEVEL_9?**
-   - Máxima reducción del tamaño de archivo, ideal para fines de archivo y almacenamiento a largo plazo.
+**¿Cuáles son los beneficios de utilizar la compresión LEVEL_9?**  
+Máxima reducción del tamaño de archivo, ideal para fines de archivo y almacenamiento a largo plazo.
 
-5. **¿Dónde puedo encontrar más recursos sobre Aspose.Cells?**
-   - Visita [Documentación oficial de Aspose](https://reference.aspose.com/cells/java/) y foros de soporte para guías completas y asistencia de la comunidad.
+**¿Dónde puedo encontrar más recursos sobre Aspose.Cells?**  
+Visita [Documentación oficial de Aspose](https://reference.aspose.com/cells/java/) y foros de soporte para guías completas y asistencia de la comunidad.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/cells/java/)

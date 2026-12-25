@@ -165,16 +165,20 @@ Expérimentez avec différents `ImageOrPrintOptions` paramètres ou intégrez ce
 
 ## Section FAQ
 
-1. **Puis-je utiliser Aspose.Cells pour .NET dans des projets commerciaux ?**
-   Oui, mais vous devrez acheter une licence. Vous pouvez commencer avec une licence temporaire à des fins d'évaluation.
-2. **Quels formats d'image sont pris en charge par Aspose.Cells ?**
-   JPEG, PNG, BMP et plus encore. Consultez le `ImageType` propriété pour plus de détails.
-3. **Comment gérer efficacement les fichiers Excel volumineux ?**
-   Envisagez de traiter les données par blocs ou d’utiliser des opérations asynchrones pour gérer efficacement l’utilisation de la mémoire.
-4. **Cette méthode peut-elle convertir plusieurs feuilles à la fois ?**
-   Oui, vous pouvez parcourir toutes les feuilles de calcul d’un classeur et appliquer le même processus de rendu.
-5. **Quels sont les conseils de dépannage courants pour les problèmes Aspose.Cells .NET ?**
-   Assurez-vous que la version de votre bibliothèque est à jour et vérifiez que les chemins d’accès aux fichiers sont correctement spécifiés.
+**Puis-je utiliser Aspose.Cells pour .NET dans des projets commerciaux ?**  
+Oui, mais vous devrez acheter une licence. Vous pouvez commencer avec une licence temporaire à des fins d'évaluation.
+
+**Quels formats d'image sont pris en charge par Aspose.Cells ?**  
+JPEG, PNG, BMP et plus encore. Consultez le `ImageType` propriété pour plus de détails.
+
+**Comment gérer efficacement les fichiers Excel volumineux ?**  
+Envisagez de traiter les données par blocs ou d’utiliser des opérations asynchrones pour gérer efficacement l’utilisation de la mémoire.
+
+**Cette méthode peut-elle convertir plusieurs feuilles à la fois ?**  
+Oui, vous pouvez parcourir toutes les feuilles de calcul d’un classeur et appliquer le même processus de rendu.
+
+**Quels sont les conseils de dépannage courants pour les problèmes Aspose.Cells .NET ?**  
+Assurez-vous que la version de votre bibliothèque est à jour et vérifiez que les chemins d’accès aux fichiers sont correctement spécifiés.
 
 ## Ressources
 - [Documentation Aspose](https://reference.aspose.com/cells/net/)

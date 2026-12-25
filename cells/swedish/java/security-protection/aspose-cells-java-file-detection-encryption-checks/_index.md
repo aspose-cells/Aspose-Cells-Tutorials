@@ -156,20 +156,20 @@ Redo att omsätta dessa färdigheter i praktiken? Försök att implementera dem 
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Cells för Java?**
-   - Ett kraftfullt bibliotek för att arbeta med kalkylbladsfiler i Java.
-   
-2. **Hur kontrollerar jag om en fil är krypterad med Aspose.Cells?**
-   - Använd `isEncrypted` metod från `FileFormatInfo` objekt.
+**Vad är Aspose.Cells för Java?**  
+Ett kraftfullt bibliotek för att arbeta med kalkylbladsfiler i Java.
 
-3. **Kan jag identifiera flera filformat samtidigt?**
-   - Ja, iterera över en katalog för att tillämpa formatidentifiering på varje fil.
+**Hur kontrollerar jag om en fil är krypterad med Aspose.Cells?**  
+Använd `isEncrypted` metod från `FileFormatInfo` objekt.
 
-4. **Vilka är vanliga problem vid identifiering av filformat?**
-   - Se till att sökvägen och filtyperna är korrekta; kontrollera om det finns undantag relaterade till filåtkomstbehörigheter.
+**Kan jag identifiera flera filformat samtidigt?**  
+Ja, iterera över en katalog för att tillämpa formatidentifiering på varje fil.
 
-5. **Är Aspose.Cells kompatibelt med alla Java-versioner?**
-   - Den stöder Java 8 och senare versioner, vilket säkerställer bred kompatibilitet.
+**Vilka är vanliga problem vid identifiering av filformat?**  
+Se till att sökvägen och filtyperna är korrekta; kontrollera om det finns undantag relaterade till filåtkomstbehörigheter.
+
+**Är Aspose.Cells kompatibelt med alla Java-versioner?**  
+Den stöder Java 8 och senare versioner, vilket säkerställer bred kompatibilitet.
 
 ## Resurser
 

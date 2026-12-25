@@ -138,20 +138,20 @@ En maîtrisant les formules partagées dans Aspose.Cells pour .NET, vous dotez v
 
 ## Section FAQ
 
-1. **Quel est l’avantage d’utiliser Aspose.Cells par rapport aux autres bibliothèques Excel ?**
-   - Aspose.Cells offre des fonctionnalités complètes et des performances élevées pour la gestion programmatique des fichiers Excel.
+**Quel est l’avantage d’utiliser Aspose.Cells par rapport aux autres bibliothèques Excel ?**  
+Aspose.Cells offre des fonctionnalités complètes et des performances élevées pour la gestion programmatique des fichiers Excel.
 
-2. **Puis-je appliquer des formules partagées à des cellules non contiguës ?**
-   - Les formules partagées sont mieux adaptées aux plages de cellules contiguës ; cependant, des méthodes alternatives telles que les plages nommées peuvent être utilisées.
+**Puis-je appliquer des formules partagées à des cellules non contiguës ?**  
+Les formules partagées sont mieux adaptées aux plages de cellules contiguës ; cependant, des méthodes alternatives telles que les plages nommées peuvent être utilisées.
 
-3. **Comment mettre à jour une formule partagée dans Aspose.Cells ?**
-   - Utilisez le `SetSharedFormula` méthode avec des paramètres mis à jour pour modifier les formules partagées existantes.
+**Comment mettre à jour une formule partagée dans Aspose.Cells ?**  
+Utilisez le `SetSharedFormula` méthode avec des paramètres mis à jour pour modifier les formules partagées existantes.
 
-4. **Est-il possible de limiter l’utilisation de la mémoire lorsque l’on travaille avec des fichiers Excel volumineux ?**
-   - Oui, grâce à une gestion efficace des ressources et en définissant des propriétés telles que `MaxRowsOfSharedFormula`.
+**Est-il possible de limiter l’utilisation de la mémoire lorsque l’on travaille avec des fichiers Excel volumineux ?**  
+Oui, grâce à une gestion efficace des ressources et en définissant des propriétés telles que `MaxRowsOfSharedFormula`.
 
-5. **Où puis-je trouver une documentation plus détaillée sur les méthodes Aspose.Cells ?**
-   - Visitez le [documentation officielle](https://reference.aspose.com/cells/net/) pour des guides et des exemples détaillés.
+**Où puis-je trouver une documentation plus détaillée sur les méthodes Aspose.Cells ?**  
+Visitez le [documentation officielle](https://reference.aspose.com/cells/net/) pour des guides et des exemples détaillés.
 
 ## Ressources
 - Documentation: [Référence Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

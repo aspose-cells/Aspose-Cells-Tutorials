@@ -146,16 +146,21 @@ Genom att följa den här guiden kan du effektivt rendera Excel-ark som bilder m
 Nästa steg kan innefatta att integrera dessa funktioner i större applikationer eller automatisera bildgenereringsprocesser.
 
 ## FAQ-sektion
-1. **Hur hanterar jag stora Excel-filer när jag renderar bilder?**
-   - Överväg att bearbeta ark individuellt för att hantera minnesanvändningen effektivt.
-2. **Kan jag rendera specifika celler istället för ett helt ark?**
-   - Ja, du kan ange cellintervall med hjälp av `SheetRender` alternativ för mer riktade resultat.
-3. **Vilka bildformat stöds av Aspose.Cells?**
-   - Format som PNG, JPEG och BMP används ofta; se dokumentationen för en fullständig lista.
-4. **Hur felsöker jag renderingsfel?**
-   - Kontrollera filsökvägarna, se till att arbetsboken är korrekt inläst och validera dina renderingsalternativ.
-5. **Är det möjligt att automatisera den här processen i batchläge?**
-   - Ja, genom att skripta logiken och använda .NETs funktioner för uppgiftsautomatisering.
+
+**Hur hanterar jag stora Excel-filer när jag renderar bilder?**  
+Överväg att bearbeta ark individuellt för att hantera minnesanvändningen effektivt.
+
+**Kan jag rendera specifika celler istället för ett helt ark?**  
+Ja, du kan ange cellintervall med hjälp av `SheetRender` alternativ för mer riktade resultat.
+
+**Vilka bildformat stöds av Aspose.Cells?**  
+Format som PNG, JPEG och BMP används ofta; se dokumentationen för en fullständig lista.
+
+**Hur felsöker jag renderingsfel?**  
+Kontrollera filsökvägarna, se till att arbetsboken är korrekt inläst och validera dina renderingsalternativ.
+
+**Är det möjligt att automatisera den här processen i batchläge?**  
+Ja, genom att skripta logiken och använda .NETs funktioner för uppgiftsautomatisering.
 
 ## Resurser
 - [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/)

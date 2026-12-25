@@ -141,20 +141,20 @@ In dieser Anleitung haben Sie gelernt, wie Sie Revisionsprotokolle in freigegebe
 
 ## FAQ-Bereich
 
-1. **Was passiert, wenn beim Speichern einer Arbeitsmappe Fehler auftreten?**
-   - Stellen Sie sicher, dass alle Pfade richtig festgelegt sind und die Berechtigungen das Schreiben von Dateien erlauben.
+**Was passiert, wenn beim Speichern einer Arbeitsmappe Fehler auftreten?**  
+Stellen Sie sicher, dass alle Pfade richtig festgelegt sind und die Berechtigungen das Schreiben von Dateien erlauben.
 
-2. **Wie kann ich die Anzahl der Tage dynamisch anpassen?**
-   - Ändern `DaysPreservingHistory` basierend auf Benutzereingaben oder vordefinierten Bedingungen.
+**Wie kann ich die Anzahl der Tage dynamisch anpassen?**  
+Ändern `DaysPreservingHistory` basierend auf Benutzereingaben oder vordefinierten Bedingungen.
 
-3. **Ist es möglich, Revisionsprotokolle vollständig zu deaktivieren?**
-   - Ja, durch die Einstellung `DaysPreservingHistory` auf 0 deaktivieren Sie effektiv die Protokollerhaltung.
+**Ist es möglich, Revisionsprotokolle vollständig zu deaktivieren?**  
+Ja, durch die Einstellung `DaysPreservingHistory` auf 0 deaktivieren Sie effektiv die Protokollerhaltung.
 
-4. **Kann ich diese Funktion in Stapelprozessen anwenden?**
-   - Absolut! Dies kann in Skripte zur Verarbeitung mehrerer Arbeitsmappen integriert werden.
+**Kann ich diese Funktion in Stapelprozessen anwenden?**  
+Absolut! Dies kann in Skripte zur Verarbeitung mehrerer Arbeitsmappen integriert werden.
 
-5. **Wie gehe ich effizient mit großen Excel-Dateien um?**
-   - Nutzen Sie die Funktionen von Aspose.Cells, die für die Leistungsoptimierung mit umfangreichen Datensätzen entwickelt wurden.
+**Wie gehe ich effizient mit großen Excel-Dateien um?**  
+Nutzen Sie die Funktionen von Aspose.Cells, die für die Leistungsoptimierung mit umfangreichen Datensätzen entwickelt wurden.
 
 ## Ressourcen
 

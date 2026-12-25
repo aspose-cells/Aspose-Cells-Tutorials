@@ -158,28 +158,23 @@ För att utforska Aspose.Cells funktioner ytterligare, överväg att fördjupa d
 
 ## FAQ-sektion
 
-1. **Hur tar jag bort flera rader samtidigt?**
-   
-   Använd `DeleteRows` metod, som anger startindex och antal rader som ska raderas:
-   ```csharp
+**Hur tar jag bort flera rader samtidigt?**  
+Använd `DeleteRows` metod, som anger startindex och antal rader som ska raderas:
+```csharp
    worksheet.Cells.DeleteRows(2, 3); // Tar bort 3 rader från radindex 2
    ```
 
-2. **Kan Aspose.Cells hantera stora Excel-filer effektivt?**
-   
-   Ja, den är designad för prestanda med effektiva minneshanteringstekniker.
+**Kan Aspose.Cells hantera stora Excel-filer effektivt?**  
+Ja, den är designad för prestanda med effektiva minneshanteringstekniker.
 
-3. **Vilka licensalternativ finns det för Aspose.Cells?**
-   
-   Du kan börja med en gratis provperiod och köpa licenser baserat på dina behov.
+**Vilka licensalternativ finns det för Aspose.Cells?**  
+Du kan börja med en gratis provperiod och köpa licenser baserat på dina behov.
 
-4. **Finns det support tillgänglig om jag stöter på problem?**
-   
-   De [Aspose-forumet](https://forum.aspose.com/c/cells/9) är en utmärkt resurs för stöd och samhällshjälp.
+**Finns det support tillgänglig om jag stöter på problem?**  
+De [Aspose-forumet](https://forum.aspose.com/c/cells/9) är en utmärkt resurs för stöd och samhällshjälp.
 
-5. **Hur formaterar jag celler efter att ha tagit bort rader?**
-   
-   Använd `Cells` egenskapen för att komma åt och formatera cellerna i ditt kalkylblad efter behov.
+**Hur formaterar jag celler efter att ha tagit bort rader?**  
+Använd `Cells` egenskapen för att komma åt och formatera cellerna i ditt kalkylblad efter behov.
 
 ## Resurser
 

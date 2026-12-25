@@ -157,20 +157,20 @@ Ready to transform your spreadsheet management skills? Start implementing the so
 
 ## FAQ Section
 
-1. **How do I install Aspose.Cells for .NET in my project?**
-   - Use NuGet package manager or CLI as shown earlier.
+**How do I install Aspose.Cells for .NET in my project?**  
+Use NuGet package manager or CLI as shown earlier.
 
-2. **Can I apply multiple font styles at once?**
-   - Yes, configure each style property like `IsBold`, `IsItalic` within the same condition.
+**Can I apply multiple font styles at once?**  
+Yes, configure each style property like `IsBold`, `IsItalic` within the same condition.
 
-3. **What if my conditional formatting isn't applying correctly?**
-   - Check your range settings and ensure that all conditions are properly defined.
+**What if my conditional formatting isn't applying correctly?**  
+Check your range settings and ensure that all conditions are properly defined.
 
-4. **Are there any limitations to using Aspose.Cells for .NET with Excel files?**
-   - While powerful, be aware of file size limits and memory usage considerations.
+**Are there any limitations to using Aspose.Cells for .NET with Excel files?**  
+While powerful, be aware of file size limits and memory usage considerations.
 
-5. **How can I learn more about other formatting options in Aspose.Cells?**
-   - Visit the [official documentation](https://reference.aspose.com/cells/net/) for comprehensive guides and examples.
+**How can I learn more about other formatting options in Aspose.Cells?**  
+Visit the [official documentation](https://reference.aspose.com/cells/net/) for comprehensive guides and examples.
 
 ## Resources
 

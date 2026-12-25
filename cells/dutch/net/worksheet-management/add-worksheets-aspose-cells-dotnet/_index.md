@@ -125,16 +125,20 @@ In deze handleiding hebt u geleerd hoe u Aspose.Cells voor .NET kunt gebruiken o
 
 ## FAQ-sectie
 
-1. **Hoe installeer ik Aspose.Cells voor .NET?**
-   - Gebruik de .NET CLI of NuGet Package Manager om het aan uw project toe te voegen.
-2. **Kan ik bestaande werkbladen ook aanpassen?**
-   - Ja, u kunt elk werkblad bewerken met Aspose.Cells.
-3. **Zijn er kosten verbonden aan het gebruik van Aspose.Cells voor .NET?**
-   - Er is een gratis proefversie beschikbaar; overweeg de aanschaf van een licentie voor langdurig gebruik.
-4. **Wat moet ik doen als er fouten optreden bij het toevoegen van werkbladen?**
-   - Zorg ervoor dat de bestandspaden correct zijn en dat u over de juiste machtigingen beschikt om bestanden te lezen/schrijven.
-5. **Hoe kan ik grote Excel-bestanden efficiënt verwerken?**
-   - Maak gebruik van de streamingfuncties van Aspose.Cells en volg de aanbevolen procedures voor .NET voor geheugenbeheer.
+**Hoe installeer ik Aspose.Cells voor .NET?**  
+Gebruik de .NET CLI of NuGet Package Manager om het aan uw project toe te voegen.
+
+**Kan ik bestaande werkbladen ook aanpassen?**  
+Ja, u kunt elk werkblad bewerken met Aspose.Cells.
+
+**Zijn er kosten verbonden aan het gebruik van Aspose.Cells voor .NET?**  
+Er is een gratis proefversie beschikbaar; overweeg de aanschaf van een licentie voor langdurig gebruik.
+
+**Wat moet ik doen als er fouten optreden bij het toevoegen van werkbladen?**  
+Zorg ervoor dat de bestandspaden correct zijn en dat u over de juiste machtigingen beschikt om bestanden te lezen/schrijven.
+
+**Hoe kan ik grote Excel-bestanden efficiënt verwerken?**  
+Maak gebruik van de streamingfuncties van Aspose.Cells en volg de aanbevolen procedures voor .NET voor geheugenbeheer.
 
 ## Bronnen
 - [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/)

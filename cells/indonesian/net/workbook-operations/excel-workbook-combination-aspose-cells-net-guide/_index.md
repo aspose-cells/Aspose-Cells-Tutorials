@@ -139,16 +139,21 @@ Az útmutató követésével megtanultad, hogyan definiálhatsz, nyithatsz meg, 
 Szakértelmed további fejlesztéséhez fedezd fel az Aspose.Cells további funkcióit, vagy integráld más könyvtárakkal az átfogó megoldások érdekében. 
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells fő felhasználási módja .NET-ben?**
-   - Az Excel-fájlok programozott kezelésére és manipulálására szolgál .NET-alkalmazásokon belül.
-2. **Egyesíthetek egyszerre kettőnél több munkafüzetet?**
-   - Igen, több cikluson keresztül is végigmehetsz `Workbook` tárgyakat, és sorban kombináljuk őket.
-3. **Mi van, ha a kimeneti fájl elérési útja nem létezik?**
-   - Mentés előtt győződjön meg arról, hogy a könyvtár létezik, vagy hozza létre programozottan a következővel: `Directory.CreateDirectory(outputDir);`.
-4. **Hogyan kezeljem a kivételeket a munkafüzet-műveletek során?**
-   - A kritikus kódrészletek köré try-catch blokkokat kell implementálni a potenciális hibák szabályos kezelése érdekében.
-5. **Vannak-e memóriakezelési szempontok nagy munkafüzetek használatakor?**
-   - Igen, a tárgyakat haladéktalanul ártalmatlanítsa, és szükség esetén fontolja meg a kisebb tételekben történő feldolgozást.
+
+**Mi az Aspose.Cells fő felhasználási módja .NET-ben?**  
+Az Excel-fájlok programozott kezelésére és manipulálására szolgál .NET-alkalmazásokon belül.
+
+**Egyesíthetek egyszerre kettőnél több munkafüzetet?**  
+Igen, több cikluson keresztül is végigmehetsz `Workbook` tárgyakat, és sorban kombináljuk őket.
+
+**Mi van, ha a kimeneti fájl elérési útja nem létezik?**  
+Mentés előtt győződjön meg arról, hogy a könyvtár létezik, vagy hozza létre programozottan a következővel: `Directory.CreateDirectory(outputDir);`.
+
+**Hogyan kezeljem a kivételeket a munkafüzet-műveletek során?**  
+A kritikus kódrészletek köré try-catch blokkokat kell implementálni a potenciális hibák szabályos kezelése érdekében.
+
+**Vannak-e memóriakezelési szempontok nagy munkafüzetek használatakor?**  
+Igen, a tárgyakat haladéktalanul ártalmatlanítsa, és szükség esetén fontolja meg a kisebb tételekben történő feldolgozást.
 
 ## Erőforrás
 - [Aspose.Cells .NET dokumentációhoz](https://reference.aspose.com/cells/net/)

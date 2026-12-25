@@ -196,13 +196,18 @@ Ao dominar esses recursos essenciais do Aspose.Cells para Java, você poderá au
 Explore mais a fundo mergulhando na extensa Aspose.Cells [documentação](https://reference.aspose.com/cells/java/) ou tente integrá-lo com outros sistemas Java para melhorar a funcionalidade.
 
 ## Seção de perguntas frequentes
-1. **O que é Aspose.Cells para Java?**
-   - É uma biblioteca poderosa para gerenciar arquivos Excel em aplicativos Java, facilitando tarefas de manipulação e automação de dados.
-2. **Como defino títulos de impressão usando Aspose.Cells?**
-   - Use o `PageSetup.setPrintTitleColumns()` e `setPrintTitleRows()` métodos para definir colunas e linhas como títulos de impressão.
-3. **O Aspose.Cells pode manipular arquivos grandes do Excel com eficiência?**
-   - Sim, com o gerenciamento adequado de recursos e seguindo as melhores práticas de uso de memória.
-4. **Quais são alguns casos de uso comuns para Aspose.Cells em Java?**
-   - Relatórios financeiros, exportação de dados e geração de modelos dinâmicos são aplicativos populares.
-5. **Como posso solucionar problemas com o Aspose.Cells?**
-   - Consulte o [documentação oficial](https://reference.aspose.com/cells/java/) ou busque suporte nos fóruns da comunidade.
+
+**O que é Aspose.Cells para Java?**  
+É uma biblioteca poderosa para gerenciar arquivos Excel em aplicativos Java, facilitando tarefas de manipulação e automação de dados.
+
+**Como defino títulos de impressão usando Aspose.Cells?**  
+Use o `PageSetup.setPrintTitleColumns()` e `setPrintTitleRows()` métodos para definir colunas e linhas como títulos de impressão.
+
+**O Aspose.Cells pode manipular arquivos grandes do Excel com eficiência?**  
+Sim, com o gerenciamento adequado de recursos e seguindo as melhores práticas de uso de memória.
+
+**Quais são alguns casos de uso comuns para Aspose.Cells em Java?**  
+Relatórios financeiros, exportação de dados e geração de modelos dinâmicos são aplicativos populares.
+
+**Como posso solucionar problemas com o Aspose.Cells?**  
+Consulte o [documentação oficial](https://reference.aspose.com/cells/java/) ou busque suporte nos fóruns da comunidade.

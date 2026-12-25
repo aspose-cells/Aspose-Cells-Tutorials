@@ -135,20 +135,20 @@ Experimenteer vervolgens met verschillende culturen of verken extra functies van
 
 ## FAQ-sectie
 
-1. **Wat moet ik doen als er fouten optreden met cultuurstrings?**
-   - Controleer de regiocodes nogmaals en zorg ervoor dat ze overeenkomen met die van .NET. `CultureInfo` normen.
+**Wat moet ik doen als er fouten optreden met cultuurstrings?**  
+Controleer de regiocodes nogmaals en zorg ervoor dat ze overeenkomen met die van .NET. `CultureInfo` normen.
 
-2. **Kan ik deze methode gebruiken voor niet-numerieke gegevens?**
-   - Hoewel deze gids zich richt op getallen, gelden vergelijkbare principes voor andere regionale formaten, zoals datums.
+**Kan ik deze methode gebruiken voor niet-numerieke gegevens?**  
+Hoewel deze gids zich richt op getallen, gelden vergelijkbare principes voor andere regionale formaten, zoals datums.
 
-3. **Is er een limiet aan het aantal werkmappen dat ik tegelijkertijd kan verwerken?**
-   - De prestaties zijn afhankelijk van de systeembronnen; Aspose.Cells is echter geoptimaliseerd voor het efficiënt verwerken van grote datasets.
+**Is er een limiet aan het aantal werkmappen dat ik tegelijkertijd kan verwerken?**  
+De prestaties zijn afhankelijk van de systeembronnen; Aspose.Cells is echter geoptimaliseerd voor het efficiënt verwerken van grote datasets.
 
-4. **Wat zijn enkele veelvoorkomende valkuilen bij het instellen van CultureInfo?**
-   - Verkeerde configuratie van de `NumberFofmat` or `DateTimeFormat` Eigenschappen kunnen leiden tot onjuiste gegevensverwerking.
+**Wat zijn enkele veelvoorkomende valkuilen bij het instellen van CultureInfo?**  
+Verkeerde configuratie van de `NumberFofmat` or `DateTimeFormat` Eigenschappen kunnen leiden tot onjuiste gegevensverwerking.
 
-5. **Hoe ga ik om met niet-ondersteunde bestandsindelingen?**
-   - Zorg ervoor dat uw invoerbestanden een formaat hebben dat door Aspose.Cells wordt ondersteund, zoals Excel of HTML.
+**Hoe ga ik om met niet-ondersteunde bestandsindelingen?**  
+Zorg ervoor dat uw invoerbestanden een formaat hebben dat door Aspose.Cells wordt ondersteund, zoals Excel of HTML.
 
 ## Bronnen
 

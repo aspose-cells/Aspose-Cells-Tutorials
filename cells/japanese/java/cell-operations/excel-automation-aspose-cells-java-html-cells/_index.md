@@ -167,23 +167,6 @@ workbook.save(outDir + "/DisplayBullets_out.xlsx");
 - **HTML Not Rendering** – HTML が正しく構成され、サポートされている CSS プロパティを使用しているか確認してください。Aspose.Cells はすべての CSS ルールをサポートしているわけではありません。  
 - **Bullets Not Showing** – Excel ファイルを開くマシンに Wingdings フォントがインストールされている必要があります。
 
-## FAQ Section
-
-1. **How do I handle large datasets with Aspose.Cells for Java?**  
-   - バッチ処理とメモリ最適化手法を使用して、大規模ワークブックを効果的に管理します。
-
-2. **Can I customize font styles in HTML cells beyond what's shown here?**  
-   - はい、`setHtmlString` は豊富な CSS スタイルオプションをサポートしており、リッチテキストの書式設定が可能です。
-
-3. **What if my workbook fails to save due to permission issues?**  
-   - 指定した出力ディレクトリに対する書き込み権限がアプリケーションにあることを確認してください。
-
-4. **How can I convert Excel files between different formats using Aspose.Cells?**  
-   - `save` メソッドに目的の拡張子（例：`.csv`、`.pdf`）やフォーマット固有の保存オプションを指定して変換します。
-
-5. **Is there support for scripting languages other than Java with Aspose.Cells?**  
-   - はい、Aspose.Cells は .NET、Python など他のプラットフォームでも利用可能です。
-
 ## Frequently Asked Questions
 
 **Q: How do I **embed html in excel** cells without using Wingdings for bullets?**  
@@ -197,6 +180,21 @@ A: はい、Unicode の箇条書き文字を `Cell.setValue` で設定したり�
 
 **Q: Does this approach work with **generate excel file java** on cloud platforms?**  
 A: 完全に対応しています。ライブラリは純粋な Java で実装されているため、JRE が利用可能な環境（AWS Lambda、Azure Functions、Google Cloud Run など）で動作します。
+
+**Q: How do I handle large datasets with Aspose.Cells for Java?**  
+バッチ処理とメモリ最適化手法を使用して、大規模ワークブックを効果的に管理します。
+
+**Q: Can I customize font styles in HTML cells beyond what's shown here?**  
+はい、`setHtmlString` は豊富な CSS スタイルオプションをサポートしており、リッチテキストの書式設定が可能です。
+
+**Q: What if my workbook fails to save due to permission issues?**  
+指定した出力ディレクトリに対する書き込み権限がアプリケーションにあることを確認してください。
+
+**Q: How can I convert Excel files between different formats using Aspose.Cells?**  
+`save` メソッドに目的の拡張子（例：`.csv`、`.pdf`）やフォーマット固有の保存オプションを指定して変換します。
+
+**Q: Is there support for scripting languages other than Java with Aspose.Cells?**  
+はい、Aspose.Cells は .NET、Python など他のプラットフォームでも利用可能です。
 
 ## Resources
 

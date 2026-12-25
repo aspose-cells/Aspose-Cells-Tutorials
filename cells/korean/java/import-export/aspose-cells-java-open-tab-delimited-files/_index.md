@@ -109,16 +109,21 @@ Aspose.Cells를 사용하여 탭으로 구분된 파일을 여는 것이 특히 
 다음 단계로는 Aspose.Cells의 더욱 고급 기능을 탐색하거나 포괄적인 데이터 솔루션을 위해 다른 도구와 통합하는 것이 포함됩니다.
 
 ## FAQ 섹션
-1. **라이선스 없이 Aspose.Cells를 사용할 수 있나요?**
-   - 네, 하지만 제약이 있습니다. 모든 기능을 사용하려면 임시 라이선스를 신청하는 것을 고려해 보세요.
-2. **Aspose.Cells는 모든 Excel 형식을 지원합니까?**
-   - 올바르게 구성하면 XLSX 및 CSV와 같은 대부분의 인기 형식을 지원합니다.
-3. **파일을 로딩하는 동안 오류를 어떻게 처리합니까?**
-   - try-catch 블록을 사용하여 다음과 같은 예외를 관리합니다. `FileNotFoundException`.
-4. **Aspose.Cells를 클라우드 환경에서 사용할 수 있나요?**
-   - 네, AWS나 Azure 등 다양한 환경에 통합할 수 있습니다.
-5. **Aspose.Cells 기능에 대해 자세히 알아볼 수 있는 가장 좋은 방법은 무엇입니까?**
-   - 그들의 탐색 [공식 문서](https://reference.aspose.com/cells/java/) 포괄적인 가이드와 예시를 확인하세요.
+
+**라이선스 없이 Aspose.Cells를 사용할 수 있나요?**  
+네, 하지만 제약이 있습니다. 모든 기능을 사용하려면 임시 라이선스를 신청하는 것을 고려해 보세요.
+
+**Aspose.Cells는 모든 Excel 형식을 지원합니까?**  
+올바르게 구성하면 XLSX 및 CSV와 같은 대부분의 인기 형식을 지원합니다.
+
+**파일을 로딩하는 동안 오류를 어떻게 처리합니까?**  
+try-catch 블록을 사용하여 다음과 같은 예외를 관리합니다. `FileNotFoundException`.
+
+**Aspose.Cells를 클라우드 환경에서 사용할 수 있나요?**  
+네, AWS나 Azure 등 다양한 환경에 통합할 수 있습니다.
+
+**Aspose.Cells 기능에 대해 자세히 알아볼 수 있는 가장 좋은 방법은 무엇입니까?**  
+그들의 탐색 [공식 문서](https://reference.aspose.com/cells/java/) 포괄적인 가이드와 예시를 확인하세요.
 
 ## 자원
 - **선적 서류 비치:** 포괄적인 가이드는 다음에서 제공됩니다. [Aspose Cells Java 문서](https://reference.aspose.com/cells/java/).

@@ -134,16 +134,21 @@ Sie haben nun gelernt, wie Sie Warnungen zur Schriftartersetzung in Aspose.Cells
 Bereit zum Start? Versuchen Sie, diese Lösung in Ihrem nächsten Projekt zu implementieren!
 
 ## FAQ-Bereich
-1. **Was ist eine Warnung zur Schriftartersetzung?**
-   - Eine Benachrichtigung, die erfolgt, wenn eine angegebene Schriftart nicht verfügbar ist und stattdessen eine Alternative verwendet wird.
-2. **Warum Aspose.Cells für .NET verwenden?**
-   - Es bietet robuste Tools zum Bearbeiten von Excel-Dateien und zum Konvertieren in andere Formate mit hoher Genauigkeit.
-3. **Kann ich Warnungen anders als durch Schriftartenersetzung behandeln?**
-   - Ja, Aspose.Cells unterstützt verschiedene Warntypen. Sie können die Rückrufmethode erweitern, um diese nach Bedarf zu berücksichtigen.
-4. **Wie erhalte ich eine temporäre Lizenz für den Vollzugriff?**
-   - Beantragen Sie eine vorläufige Lizenz auf [Asposes Website](https://purchase.aspose.com/temporary-license/).
-5. **Ist Aspose.Cells mit allen .NET-Versionen kompatibel?**
-   - Ja, es unterstützt verschiedene .NET-Umgebungen. Weitere Informationen zur Kompatibilität finden Sie in der Dokumentation.
+
+**Was ist eine Warnung zur Schriftartersetzung?**  
+Eine Benachrichtigung, die erfolgt, wenn eine angegebene Schriftart nicht verfügbar ist und stattdessen eine Alternative verwendet wird.
+
+**Warum Aspose.Cells für .NET verwenden?**  
+Es bietet robuste Tools zum Bearbeiten von Excel-Dateien und zum Konvertieren in andere Formate mit hoher Genauigkeit.
+
+**Kann ich Warnungen anders als durch Schriftartenersetzung behandeln?**  
+Ja, Aspose.Cells unterstützt verschiedene Warntypen. Sie können die Rückrufmethode erweitern, um diese nach Bedarf zu berücksichtigen.
+
+**Wie erhalte ich eine temporäre Lizenz für den Vollzugriff?**  
+Beantragen Sie eine vorläufige Lizenz auf [Asposes Website](https://purchase.aspose.com/temporary-license/).
+
+**Ist Aspose.Cells mit allen .NET-Versionen kompatibel?**  
+Ja, es unterstützt verschiedene .NET-Umgebungen. Weitere Informationen zur Kompatibilität finden Sie in der Dokumentation.
 
 ## Ressourcen
 - **Dokumentation:** [Aspose.Cells für .NET-Referenz](https://reference.aspose.com/cells/net/)

@@ -120,20 +120,20 @@ Versuchen Sie, diese Lösung in Ihren Projekten zu implementieren, um zu sehen, 
 
 ## FAQ-Bereich
 
-1. **Was ist der Hauptzweck von Tooltips bei der HTML-Konvertierung?**
-   - Tooltips bieten zusätzlichen Kontext und Informationen und verbessern die Benutzerinteraktion, ohne den visuellen Raum zu überladen.
+**Was ist der Hauptzweck von Tooltips bei der HTML-Konvertierung?**  
+Tooltips bieten zusätzlichen Kontext und Informationen und verbessern die Benutzerinteraktion, ohne den visuellen Raum zu überladen.
 
-2. **Wie behebe ich Probleme mit der Installation von Aspose.Cells?**
-   - Stellen Sie sicher, dass Sie die richtige .NET-Version installiert haben und dass Ihre Projektreferenzen auf dem neuesten Stand sind.
+**Wie behebe ich Probleme mit der Installation von Aspose.Cells?**  
+Stellen Sie sicher, dass Sie die richtige .NET-Version installiert haben und dass Ihre Projektreferenzen auf dem neuesten Stand sind.
 
-3. **Kann ich große Excel-Dateien effizient in HTML konvertieren?**
-   - Ja, indem Sie die Ressourcennutzung optimieren und den Speicher effektiv verwalten, wie in den Leistungsüberlegungen beschrieben.
+**Kann ich große Excel-Dateien effizient in HTML konvertieren?**  
+Ja, indem Sie die Ressourcennutzung optimieren und den Speicher effektiv verwalten, wie in den Leistungsüberlegungen beschrieben.
 
-4. **Gibt es eine Begrenzung der Dateigröße für die Konvertierung?**
-   - Aspose.Cells unterstützt große Dateien, die Leistung kann jedoch je nach Systemressourcen variieren.
+**Gibt es eine Begrenzung der Dateigröße für die Konvertierung?**  
+Aspose.Cells unterstützt große Dateien, die Leistung kann jedoch je nach Systemressourcen variieren.
 
-5. **Wie beantrage ich eine vorläufige Lizenz?**
-   - Besuchen Sie die [Aspose-Website](https://purchase.aspose.com/temporary-license/) um eine vorläufige Lizenz anzufordern.
+**Wie beantrage ich eine vorläufige Lizenz?**  
+Besuchen Sie die [Aspose-Website](https://purchase.aspose.com/temporary-license/) um eine vorläufige Lizenz anzufordern.
 
 ## Ressourcen
 - **Dokumentation**: Entdecken Sie detaillierte Anleitungen und API-Referenzen unter [Aspose-Dokumentation](https://reference.aspose.com/cells/net/).

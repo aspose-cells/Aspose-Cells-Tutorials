@@ -148,16 +148,20 @@ Vous avez appris à définir des dossiers de polices personnalisés et à gérer
 
 ## Section FAQ
 
-1. **Que faire si mes polices personnalisées ne se chargent pas ?**
-   - Assurez-vous que les répertoires de polices sont correctement spécifiés et accessibles.
-2. **Puis-je remplacer plusieurs polices à la fois ?**
-   - Oui, utilisez `SetFontSubstitutes` avec un éventail d'alternatives.
-3. **Y a-t-il un impact sur les performances lors de l’utilisation de nombreux dossiers de polices ?**
-   - Réduisez le nombre de répertoires pour des performances optimales.
-4. **Comment gérer les problèmes de licence pendant le développement ?**
-   - Demandez une licence temporaire pour utiliser pleinement les fonctionnalités d'Aspose.Cells.
-5. **Puis-je gérer les polices dans les applications en mémoire uniquement ?**
-   - Oui, utilisez `MemoryFontSource` pour charger les polices directement depuis la mémoire.
+**Que faire si mes polices personnalisées ne se chargent pas ?**  
+Assurez-vous que les répertoires de polices sont correctement spécifiés et accessibles.
+
+**Puis-je remplacer plusieurs polices à la fois ?**  
+Oui, utilisez `SetFontSubstitutes` avec un éventail d'alternatives.
+
+**Y a-t-il un impact sur les performances lors de l’utilisation de nombreux dossiers de polices ?**  
+Réduisez le nombre de répertoires pour des performances optimales.
+
+**Comment gérer les problèmes de licence pendant le développement ?**  
+Demandez une licence temporaire pour utiliser pleinement les fonctionnalités d'Aspose.Cells.
+
+**Puis-je gérer les polices dans les applications en mémoire uniquement ?**  
+Oui, utilisez `MemoryFontSource` pour charger les polices directement depuis la mémoire.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/cells/net/)

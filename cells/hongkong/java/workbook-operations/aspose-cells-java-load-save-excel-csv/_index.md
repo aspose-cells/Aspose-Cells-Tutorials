@@ -100,16 +100,22 @@ Aspose.Cells for Java 提供試用版和商業授權。從 [免費試用](https:
 **後續步驟：**
 探索 Aspose.Cells 的更多功能，例如資料操作和進階格式化，以增強功能。
 ## 常見問題部分
-1. **如何使用 Aspose.Cells 處理大型檔案？**
-   - 使用串流 API 並透過及時處置資源來優化記憶體使用。
-2. **我可以在沒有生產許可證的情況下使用 Aspose.Cells 嗎？**
-   - 生產需要商業許可證；從試驗開始探索能力。
-3. **如何處理不同的 CSV 分隔符號？**
-   - 配置 `TxtSaveOptions` 使用類似方法 `setSeparator(';')`。
-4. **如果我的工作簿包含公式怎麼辦？**
-   - Aspose.Cells 將在儲存為文字格式時計算並匯出公式結果。
-5. **我可以在轉換過程中自訂儲存格格式嗎？**
-   - 是的，探索 Aspose.Cells 中用於樣式和資料呈現的其他選項。
+
+**如何使用 Aspose.Cells 處理大型檔案？**  
+使用串流 API 並透過及時處置資源來優化記憶體使用。
+
+**我可以在沒有生產許可證的情況下使用 Aspose.Cells 嗎？**  
+生產需要商業許可證；從試驗開始探索能力。
+
+**如何處理不同的 CSV 分隔符號？**  
+配置 `TxtSaveOptions` 使用類似方法 `setSeparator(';')`。
+
+**如果我的工作簿包含公式怎麼辦？**  
+Aspose.Cells 將在儲存為文字格式時計算並匯出公式結果。
+
+**我可以在轉換過程中自訂儲存格格式嗎？**  
+是的，探索 Aspose.Cells 中用於樣式和資料呈現的其他選項。
+
 ## 資源
 - [Aspose.Cells文檔](https://reference.aspose.com/cells/java/)
 - [下載 Aspose.Cells](https://releases.aspose.com/cells/java/)

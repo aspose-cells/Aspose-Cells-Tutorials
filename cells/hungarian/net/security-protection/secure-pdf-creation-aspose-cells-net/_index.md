@@ -121,16 +121,22 @@ Ebben az oktatóanyagban megtanulta, hogyan teheti biztonságossá a PDF dokumen
 A következő lépések közé tartozik az Aspose.Cells egyéb funkcióinak feltárása, vagy a meglévő dokumentumkezelő rendszerekbe való integrálása.
 **Cselekvésre ösztönzés:** Kezdje el alkalmazni ezeket a technikákat még ma, hogy fokozza PDF-dokumentumai biztonságát!
 ## GYIK szekció
-1. **Hogyan állíthatok be ideiglenes licencet az Aspose.Cells-hez?**
-   - Látogatás [Az Aspose ideiglenes licencoldala](https://purchase.aspose.com/temporary-license/) és kövesse a megadott utasításokat.
-2. **Használhatom az Aspose.Cells-t licenc vásárlása nélkül?**
-   - Igen, kipróbálhatod az ingyenes próbaverzióval, amely elérhető a következő címen: [kiadási oldal](https://releases.aspose.com/cells/net/).
-3. **Mi a teendő, ha kompatibilitási problémákba ütközöm a .NET verziókkal?**
-   - Győződjön meg róla, hogy telepítette az Aspose.Cells legújabb verzióját, és ellenőrizze [Aspose dokumentáció](https://reference.aspose.com/cells/net/) a konkrét kompatibilitási megjegyzésekhez.
-4. **Vannak-e korlátozások a dokumentum méretére vonatkozóan az Aspose.Cells használatakor?**
-   - Bár az Aspose.Cells támogatja a nagy fájlokat, vegye figyelembe a teljesítménybeli szempontokat, ahogyan azt a „Teljesítménybeli szempontok” című részben tárgyaltuk.
-5. **Hogyan integrálhatom az Aspose.Cells-t más rendszerekkel, például egy CRM-mel?**
-   - Használja az Aspose.Cells API-ját a biztonságos dokumentumgenerálás automatizálásához, és integrálja azt a meglévő munkafolyamataiba a zökkenőmentes adatkezelés érdekében.
+
+**Hogyan állíthatok be ideiglenes licencet az Aspose.Cells-hez?**  
+Látogatás [Az Aspose ideiglenes licencoldala](https://purchase.aspose.com/temporary-license/) és kövesse a megadott utasításokat.
+
+**Használhatom az Aspose.Cells-t licenc vásárlása nélkül?**  
+Igen, kipróbálhatod az ingyenes próbaverzióval, amely elérhető a következő címen: [kiadási oldal](https://releases.aspose.com/cells/net/).
+
+**Mi a teendő, ha kompatibilitási problémákba ütközöm a .NET verziókkal?**  
+Győződjön meg róla, hogy telepítette az Aspose.Cells legújabb verzióját, és ellenőrizze [Aspose dokumentáció](https://reference.aspose.com/cells/net/) a konkrét kompatibilitási megjegyzésekhez.
+
+**Vannak-e korlátozások a dokumentum méretére vonatkozóan az Aspose.Cells használatakor?**  
+Bár az Aspose.Cells támogatja a nagy fájlokat, vegye figyelembe a teljesítménybeli szempontokat, ahogyan azt a „Teljesítménybeli szempontok” című részben tárgyaltuk.
+
+**Hogyan integrálhatom az Aspose.Cells-t más rendszerekkel, például egy CRM-mel?**  
+Használja az Aspose.Cells API-ját a biztonságos dokumentumgenerálás automatizálásához, és integrálja azt a meglévő munkafolyamataiba a zökkenőmentes adatkezelés érdekében.
+
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Cells .NET dokumentáció](https://reference.aspose.com/cells/net/)
 - **Letöltés:** [Aspose.Cells kiadások](https://releases.aspose.com/cells/net/)

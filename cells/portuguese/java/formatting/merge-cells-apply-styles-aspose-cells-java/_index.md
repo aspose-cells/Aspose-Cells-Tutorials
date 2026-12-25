@@ -167,16 +167,21 @@ Os próximos passos incluem explorar recursos mais avançados do Aspose.Cells ou
 **Pronto para tentar implementar essas técnicas?** Vá até o [Documentação Aspose](https://reference.aspose.com/cells/java/) para leitura adicional e baixe a biblioteca de seu [site oficial](https://releases.aspose.com/cells/java/).
 
 ## Seção de perguntas frequentes
-1. **Para que é usado o Aspose.Cells para Java?**
-   - É uma biblioteca poderosa para criar, modificar e converter arquivos Excel em aplicativos Java.
-2. **Posso usar o Aspose.Cells sem comprar uma licença?**
-   - Sim, você pode usá-lo com funcionalidade limitada usando uma avaliação gratuita ou uma licença temporária.
-3. **Como aplico estilos a várias células de uma só vez?**
-   - Use loops ou objetos de intervalo para aplicar estilos de forma eficiente em um intervalo de células.
-4. **Há suporte para outros formatos de arquivo além do Excel?**
-   - O Aspose.Cells suporta vários formatos como CSV, ODS e muito mais.
-5. **Quais são os benefícios de mesclar células em arquivos do Excel?**
-   - A mesclagem melhora a legibilidade ao consolidar informações em células únicas, ideal para cabeçalhos ou campos de dados combinados.
+
+**Para que é usado o Aspose.Cells para Java?**  
+É uma biblioteca poderosa para criar, modificar e converter arquivos Excel em aplicativos Java.
+
+**Posso usar o Aspose.Cells sem comprar uma licença?**  
+Sim, você pode usá-lo com funcionalidade limitada usando uma avaliação gratuita ou uma licença temporária.
+
+**Como aplico estilos a várias células de uma só vez?**  
+Use loops ou objetos de intervalo para aplicar estilos de forma eficiente em um intervalo de células.
+
+**Há suporte para outros formatos de arquivo além do Excel?**  
+O Aspose.Cells suporta vários formatos como CSV, ODS e muito mais.
+
+**Quais são os benefícios de mesclar células em arquivos do Excel?**  
+A mesclagem melhora a legibilidade ao consolidar informações em células únicas, ideal para cabeçalhos ou campos de dados combinados.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/cells/java/)

@@ -163,16 +163,20 @@ Considere explorar opções de filtragem mais avançadas ou integrar o Aspose.Ce
 
 ## Seção de perguntas frequentes
 
-1. **Como instalo o Aspose.Cells para .NET?**
-   - Use o Gerenciador de Pacotes NuGet ou o .NET CLI, conforme demonstrado acima.
-2. **Posso filtrar dados em várias colunas ao mesmo tempo?**
-   - Sim, você pode aplicar filtros em diferentes colunas especificando seus respectivos intervalos e condições.
-3. **E se meu intervalo exceder as linhas disponíveis na planilha?**
-   - Certifique-se de que o intervalo especificado esteja dentro das dimensões da planilha atual para evitar erros.
-4. **Como obtenho uma licença de teste gratuita para o Aspose.Cells?**
-   - Acesse o site oficial e solicite uma licença temporária para fins de avaliação.
-5. **É possível desfazer alterações se algo der errado?**
-   - Sim, mantenha cópias de segurança das suas pastas de trabalho antes de aplicar filtros ou outras modificações.
+**Como instalo o Aspose.Cells para .NET?**  
+Use o Gerenciador de Pacotes NuGet ou o .NET CLI, conforme demonstrado acima.
+
+**Posso filtrar dados em várias colunas ao mesmo tempo?**  
+Sim, você pode aplicar filtros em diferentes colunas especificando seus respectivos intervalos e condições.
+
+**E se meu intervalo exceder as linhas disponíveis na planilha?**  
+Certifique-se de que o intervalo especificado esteja dentro das dimensões da planilha atual para evitar erros.
+
+**Como obtenho uma licença de teste gratuita para o Aspose.Cells?**  
+Acesse o site oficial e solicite uma licença temporária para fins de avaliação.
+
+**É possível desfazer alterações se algo der errado?**  
+Sim, mantenha cópias de segurança das suas pastas de trabalho antes de aplicar filtros ou outras modificações.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/cells/net/)

@@ -227,5 +227,5 @@ Khám phá thêm các khả năng của Aspose.Cells bằng cách kiểm tra [t�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi phải xử lý các tệp Excel lớn như thế nào?**
-   - Sử dụng xử lý hàng loạt và phương pháp không đồng bộ để quản lý các tập dữ liệu lớn một cách hiệu quả.
+**Tôi phải xử lý các tệp Excel lớn như thế nào?**  
+Sử dụng xử lý hàng loạt và phương pháp không đồng bộ để quản lý các tập dữ liệu lớn một cách hiệu quả.

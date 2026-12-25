@@ -150,20 +150,21 @@ Parabéns! Você aprendeu a usar o Aspose.Cells para .NET para adicionar formata
 **Próximos passos:** Experimente diferentes tipos de formatos condicionais e explore a extensa documentação em [Documentação Aspose](https://reference.aspose.com/cells/net/).
 
 ## Seção de perguntas frequentes
-1. **Como posso aplicar várias condições a um intervalo de células?**
-   - Use adicional `AddCondition()` exige cada regra dentro de uma única `FormatConditionCollection`.
 
-2. **A formatação condicional pode afetar o desempenho com grandes conjuntos de dados?**
-   - Sim, limite o número de regras e o tamanho dos intervalos de células sempre que possível.
+**Como posso aplicar várias condições a um intervalo de células?**  
+Use adicional `AddCondition()` exige cada regra dentro de uma única `FormatConditionCollection`.
 
-3. **É possível usar o Aspose.Cells sem comprar uma licença?**
-   - Você pode usar uma avaliação gratuita ou solicitar uma licença temporária para fins de avaliação.
+**A formatação condicional pode afetar o desempenho com grandes conjuntos de dados?**  
+Sim, limite o número de regras e o tamanho dos intervalos de células sempre que possível.
 
-4. **Quais são alguns erros comuns ao configurar o Aspose.Cells?**
-   - Certifique-se de que todos os namespaces foram importados corretamente e que a biblioteca está instalada corretamente no seu projeto.
+**É possível usar o Aspose.Cells sem comprar uma licença?**  
+Você pode usar uma avaliação gratuita ou solicitar uma licença temporária para fins de avaliação.
 
-5. **Como posso redefinir a formatação condicional, se necessário?**
-   - Remover regras existentes usando `sheet.ConditionalFormattings.RemoveAt(index)` ou limpar tudo com `sheet.ConditionalFormattings.Clear()`.
+**Quais são alguns erros comuns ao configurar o Aspose.Cells?**  
+Certifique-se de que todos os namespaces foram importados corretamente e que a biblioteca está instalada corretamente no seu projeto.
+
+**Como posso redefinir a formatação condicional, se necessário?**  
+Remover regras existentes usando `sheet.ConditionalFormattings.RemoveAt(index)` ou limpar tudo com `sheet.ConditionalFormattings.Clear()`.
 
 ## Recursos
 - [Documentação do Aspose.Cells](https://reference.aspose.com/cells/net/)

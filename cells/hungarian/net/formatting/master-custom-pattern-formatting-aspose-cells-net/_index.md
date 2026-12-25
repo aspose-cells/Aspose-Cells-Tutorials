@@ -143,20 +143,20 @@ Fontold meg más formátumokkal való kísérletezést, a különböző rendszer
 
 ## GYIK szekció (H2)
 
-1. **Hogyan alkalmazhatok különböző egyéni formátumokat?**
-   - Használjon speciális formátumkódokat a `st.Custom` az Excel formázási dokumentációja szerint.
+**Hogyan alkalmazhatok különböző egyéni formátumokat?**  
+Használjon speciális formátumkódokat a `st.Custom` az Excel formázási dokumentációja szerint.
 
-2. **Tudok egyszerre több munkalapot is kezelni?**
-   - Igen, ismételje meg a `Worksheets` gyűjtemény, és a módosításokat minden egyes lapra külön-külön alkalmazza.
+**Tudok egyszerre több munkalapot is kezelni?**  
+Igen, ismételje meg a `Worksheets` gyűjtemény, és a módosításokat minden egyes lapra külön-külön alkalmazza.
 
-3. **Mi van, ha az egyéni mintám nem jelenik meg helyesen?**
-   - Ellenőrizd a kódodat szintaktikai hibák szempontjából, és győződj meg róla, hogy érvényes formátumkódokat használsz.
+**Mi van, ha az egyéni mintám nem jelenik meg helyesen?**  
+Ellenőrizd a kódodat szintaktikai hibák szempontjából, és győződj meg róla, hogy érvényes formátumkódokat használsz.
 
-4. **Az Aspose.Cells kompatibilis az összes Excel verzióval?**
-   - Igen, számos Excel fájlformátumot támogat, beleértve az XLS, XLSX és egyebeket.
+**Az Aspose.Cells kompatibilis az összes Excel verzióval?**  
+Igen, számos Excel fájlformátumot támogat, beleértve az XLS, XLSX és egyebeket.
 
-5. **Hogyan kezeljem hatékonyan a nagy adathalmazokat?**
-   - Használjon folyamfeldolgozási technikákat és optimalizálja a memóriahasználatot a nem használt objektumok azonnali felszabadításával.
+**Hogyan kezeljem hatékonyan a nagy adathalmazokat?**  
+Használjon folyamfeldolgozási technikákat és optimalizálja a memóriahasználatot a nem használt objektumok azonnali felszabadításával.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

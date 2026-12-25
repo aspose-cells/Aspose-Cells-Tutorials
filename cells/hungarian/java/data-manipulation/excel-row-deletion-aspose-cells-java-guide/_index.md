@@ -153,16 +153,21 @@ Ez az oktatóanyag bemutatta, hogyan törölhetsz hatékonyan több sort egy Exc
 - Integrálja ezeket a műveleteket nagyobb alkalmazásokba az összetett adathalmazok kezelése érdekében.
 
 ## GYIK szekció
-1. **Hogyan tudom beállítani az Aspose.Cells-t egy nem Maven/Gradle projekthez?**
-   - Töltsd le a JAR fájlt innen [Az Aspose letöltési oldala](https://releases.aspose.com/cells/java/) és vedd fel a classpath-be.
-2. **Törölhetek sorokat adott feltételek alapján az Aspose.Cells segítségével?**
-   - Igen, a sorok programozott törlése előtt ismételje meg a cellákon a feltételek ellenőrzését.
-3. **Van-e korlátja annak, hogy egyszerre hány sort törölhetek?**
-   - A gyakorlati korlátok a gép erőforrásaitól függenek; az Aspose.Cells hatékonyan kezeli a nagy adathalmazokat megfelelő memóriakezeléssel.
-4. **Hogyan kezelhetem a több munkalapból álló Excel fájlokat az Aspose.Cells használatával?**
-   - Az egyes munkalapokhoz index vagy név alapján férhet hozzá, és szükség szerint műveleteket hajthat végre, a fent bemutatott módszerekhez hasonlóan.
-5. **Milyen gyakori problémák merülnek fel az Excel-fájlok sorainak programozott törlésekor?**
-   - A problémák közé tartoznak a helytelen sorindexek, a fájlhozzáférési engedélyek és a memóriakorlátok nagyméretű műveletek során.
+
+**Hogyan tudom beállítani az Aspose.Cells-t egy nem Maven/Gradle projekthez?**  
+Töltsd le a JAR fájlt innen [Az Aspose letöltési oldala](https://releases.aspose.com/cells/java/) és vedd fel a classpath-be.
+
+**Törölhetek sorokat adott feltételek alapján az Aspose.Cells segítségével?**  
+Igen, a sorok programozott törlése előtt ismételje meg a cellákon a feltételek ellenőrzését.
+
+**Van-e korlátja annak, hogy egyszerre hány sort törölhetek?**  
+A gyakorlati korlátok a gép erőforrásaitól függenek; az Aspose.Cells hatékonyan kezeli a nagy adathalmazokat megfelelő memóriakezeléssel.
+
+**Hogyan kezelhetem a több munkalapból álló Excel fájlokat az Aspose.Cells használatával?**  
+Az egyes munkalapokhoz index vagy név alapján férhet hozzá, és szükség szerint műveleteket hajthat végre, a fent bemutatott módszerekhez hasonlóan.
+
+**Milyen gyakori problémák merülnek fel az Excel-fájlok sorainak programozott törlésekor?**  
+A problémák közé tartoznak a helytelen sorindexek, a fájlhozzáférési engedélyek és a memóriakorlátok nagyméretű műveletek során.
 
 ## Erőforrás
 - [Aspose.Cells Java-dokumentációhoz](https://reference.aspose.com/cells/java/)

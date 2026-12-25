@@ -130,20 +130,20 @@ using (FileStream stream = new FileStream(dataDir + "output.xlsx", FileMode.Crea
 
 ## 常見問題部分
 
-1. **什麼是 Aspose.Cells for .NET？**
-   - 它是一個提供在 .NET 環境中建立和操作 Excel 檔案的工具的庫。
+**什麼是 Aspose.Cells for .NET？**  
+它是一個提供在 .NET 環境中建立和操作 Excel 檔案的工具的庫。
 
-2. **我可以一次儲存多張表格嗎？**
-   - 是的，整個工作簿（包括其所有工作表）都可以保存，如上所示。
+**我可以一次儲存多張表格嗎？**  
+是的，整個工作簿（包括其所有工作表）都可以保存，如上所示。
 
-3. **如何有效率地處理大型 Excel 文件？**
-   - 利用流來提高記憶體效率並考慮最佳化緩衝區大小。
+**如何有效率地處理大型 Excel 文件？**  
+利用流來提高記憶體效率並考慮最佳化緩衝區大小。
 
-4. **使用 Aspose.Cells 時檔案大小有限制嗎？**
-   - 雖然沒有硬性限制，但效能可能會根據系統資源而有所不同。
+**使用 Aspose.Cells 時檔案大小有限制嗎？**  
+雖然沒有硬性限制，但效能可能會根據系統資源而有所不同。
 
-5. **SaveFormat.Xlsx 可以儲存哪些格式？**
-   - XLSX 格式支援現代 Excel 功能，適合與 Excel 2007+ 相容。
+**SaveFormat.Xlsx 可以儲存哪些格式？**  
+XLSX 格式支援現代 Excel 功能，適合與 Excel 2007+ 相容。
 
 ## 資源
 - [Aspose.Cells文檔](https://reference.aspose.com/cells/net/)

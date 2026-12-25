@@ -99,16 +99,22 @@ Amikor nagy adathalmazokkal dolgozik az Aspose.Cells-ben, vegye figyelembe a kö
 Ebben az oktatóanyagban azt vizsgáltuk meg, hogyan lehet egyéni számelválasztókat megvalósítani az Aspose.Cells for Java használatával. Ez a képesség kulcsfontosságú az adatok egyértelműségének és pontosságának biztosításához a különféle nemzetközi formátumokban. Ezekkel a készségekkel javíthatja Excel-fájljai olvashatóságát a különböző regionális preferenciákhoz igazítva.
 Következő lépésként érdemes lehet megfontolni az Aspose.Cells által biztosított egyéb formázási funkciók felfedezését, vagy integrálni nagyobb projektekbe, amelyek fejlett táblázatkezelési képességeket igényelnek.
 ## GYIK szekció
-1. **Hogyan telepíthetem az Aspose.Cells-t Java-hoz?**
-   - Adja hozzá a függőséget Maven vagy Gradle segítségével a beállítási részben látható módon.
-2. **Módosíthatom az elválasztókat egy munkafüzet létrehozása után?**
-   - Igen, a munkafüzet mentése előtt bármikor beállíthat egyéni elválasztókat.
-3. **Milyen más formátumokba menthetem el a munkafüzetemet?**
-   - Az Aspose.Cells különféle formátumokat támogat, beleértve az XLSX, CSV és PDF fájlokat.
-4. **Vannak korlátozások az Aspose.Cells ingyenes próbaverziójának?**
-   - Az ingyenes próbaverziónak lehetnek felhasználási korlátozásai; érdemes lehet ideiglenes licencet beszerezni a teljes hozzáférés érdekében az értékelés idejére.
-5. **Hogyan oldhatom meg az Excel fájlok formázási problémáit?**
-   - Győződjön meg arról, hogy az egyéni formátumkarakterláncok helyesek, és ellenőrizze, hogy összhangban vannak-e a végfelhasználók által elvárt regionális beállításokkal.
+
+**Hogyan telepíthetem az Aspose.Cells-t Java-hoz?**  
+Adja hozzá a függőséget Maven vagy Gradle segítségével a beállítási részben látható módon.
+
+**Módosíthatom az elválasztókat egy munkafüzet létrehozása után?**  
+Igen, a munkafüzet mentése előtt bármikor beállíthat egyéni elválasztókat.
+
+**Milyen más formátumokba menthetem el a munkafüzetemet?**  
+Az Aspose.Cells különféle formátumokat támogat, beleértve az XLSX, CSV és PDF fájlokat.
+
+**Vannak korlátozások az Aspose.Cells ingyenes próbaverziójának?**  
+Az ingyenes próbaverziónak lehetnek felhasználási korlátozásai; érdemes lehet ideiglenes licencet beszerezni a teljes hozzáférés érdekében az értékelés idejére.
+
+**Hogyan oldhatom meg az Excel fájlok formázási problémáit?**  
+Győződjön meg arról, hogy az egyéni formátumkarakterláncok helyesek, és ellenőrizze, hogy összhangban vannak-e a végfelhasználók által elvárt regionális beállításokkal.
+
 ## Erőforrás
 További információkért az alábbi forrásokat böngészheti:
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

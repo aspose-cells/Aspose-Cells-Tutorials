@@ -145,16 +145,21 @@ In deze tutorial heb je geleerd hoe je Excel/ODS-bestanden kunt maken en vormgev
 Ontdek meer geavanceerde functies van Aspose.Cells, zoals het maken van grafieken, formuleberekeningen en technieken voor werkmapbeveiliging. Word lid van de [Aspose Forum](https://forum.aspose.com/c/cells/9) voor ondersteuning van de community en discussies over best practices.
 
 ## FAQ-sectie
-1. **Wat is Aspose.Cells voor Java?**
-   - Een bibliotheek waarmee u Excel-bestanden in Java-toepassingen kunt maken, bewerken en stylen.
-2. **Hoe ga ik aan de slag met Aspose.Cells?**
-   - Downloaden van de [Aspose Downloadpagina](https://releases.aspose.com/cells/java/), stel uw omgeving in met Maven of Gradle en schaf een tijdelijke licentie aan voor volledige toegang.
-3. **Kan Aspose.Cells grote datasets efficiënt verwerken?**
-   - Ja, met de juiste JVM-afstemming en geheugenbeheertechnieken.
-4. **Met welke bestandsformaten kan ik werken met Aspose.Cells?**
-   - Excel (XLS/XLSX) en OpenDocument Spreadsheet (ODS), onder andere.
-5. **Hoe style ik cellen in een ODS-bestand?**
-   - Gebruik methoden zoals `OdsPageBackground` om kleuren, lettertypen en randen programmatisch in te stellen.
+
+**Wat is Aspose.Cells voor Java?**  
+Een bibliotheek waarmee u Excel-bestanden in Java-toepassingen kunt maken, bewerken en stylen.
+
+**Hoe ga ik aan de slag met Aspose.Cells?**  
+Downloaden van de [Aspose Downloadpagina](https://releases.aspose.com/cells/java/), stel uw omgeving in met Maven of Gradle en schaf een tijdelijke licentie aan voor volledige toegang.
+
+**Kan Aspose.Cells grote datasets efficiënt verwerken?**  
+Ja, met de juiste JVM-afstemming en geheugenbeheertechnieken.
+
+**Met welke bestandsformaten kan ik werken met Aspose.Cells?**  
+Excel (XLS/XLSX) en OpenDocument Spreadsheet (ODS), onder andere.
+
+**Hoe style ik cellen in een ODS-bestand?**  
+Gebruik methoden zoals `OdsPageBackground` om kleuren, lettertypen en randen programmatisch in te stellen.
 
 ## Bronnen
 - **Documentatie**: [Aspose.Cells Java-documentatie](https://reference.aspose.com/cells/java/)

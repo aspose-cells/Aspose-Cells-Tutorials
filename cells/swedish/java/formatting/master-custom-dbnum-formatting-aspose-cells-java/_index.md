@@ -152,16 +152,21 @@ Du har nu bemästrat implementeringen av anpassad decimaltalformatering i Java m
 Redo att ta nästa steg? Försök att implementera dessa funktioner i dina projekt och se hur de förbättrar datahanteringen!
 
 ## FAQ-sektion
-1. **Vad används Aspose.Cells för Java till?**
-   - Det är ett kraftfullt bibliotek för att hantera Excel-filer, vilket möjliggör komplex formatering och manipulation direkt från Java-applikationer.
-2. **Hur anpassar jag talformat med Aspose.Cells?**
-   - Använd `setCustom` metod på cellstilar för att tillämpa specifika Excel-liknande formateringsmönster.
-3. **Kan jag spara formaterad data i PDF-format med Aspose.Cells?**
-   - Ja, genom att spara arbetsboken med `SaveFormat.PDF`.
-4. **Vilka är några vanliga problem när man använder Aspose.Cells?**
-   - Vanliga problem inkluderar felaktig konfiguration av beroenden och felaktig syntax i anpassade format.
-5. **Var kan jag hitta mer information om Aspose.Cells?**
-   - Besök [Aspose-dokumentation](https://reference.aspose.com/cells/java/) för omfattande guider och API-referenser.
+
+**Vad används Aspose.Cells för Java till?**  
+Det är ett kraftfullt bibliotek för att hantera Excel-filer, vilket möjliggör komplex formatering och manipulation direkt från Java-applikationer.
+
+**Hur anpassar jag talformat med Aspose.Cells?**  
+Använd `setCustom` metod på cellstilar för att tillämpa specifika Excel-liknande formateringsmönster.
+
+**Kan jag spara formaterad data i PDF-format med Aspose.Cells?**  
+Ja, genom att spara arbetsboken med `SaveFormat.PDF`.
+
+**Vilka är några vanliga problem när man använder Aspose.Cells?**  
+Vanliga problem inkluderar felaktig konfiguration av beroenden och felaktig syntax i anpassade format.
+
+**Var kan jag hitta mer information om Aspose.Cells?**  
+Besök [Aspose-dokumentation](https://reference.aspose.com/cells/java/) för omfattande guider och API-referenser.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/cells/java/)

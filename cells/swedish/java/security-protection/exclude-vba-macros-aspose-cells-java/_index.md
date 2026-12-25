@@ -183,11 +183,12 @@ I den här guiden har du lärt dig hur du exkluderar VBA-makron från Excel-arbe
 Redo att implementera den här lösningen? Börja med en gratis provperiod idag!
 
 ## FAQ-sektion
-1. **Hur konfigurerar jag Aspose.Cells utan Maven eller Gradle?**
-   - Ladda ner JAR-filen från [Aspose-nedladdningar](https://releases.aspose.com/cells/java/)och lägg till den manuellt i projektets byggsökväg.
 
-2. **Kan jag exkludera andra komponenter förutom VBA-makron?**
-   - Ja, justera `LoadFilter` alternativ i enlighet därmed för att filtrera bort olika arbetsbokskomponenter.
+**Hur konfigurerar jag Aspose.Cells utan Maven eller Gradle?**  
+Ladda ner JAR-filen från [Aspose-nedladdningar](https://releases.aspose.com/cells/java/)och lägg till den manuellt i projektets byggsökväg.
 
-3. **Vad händer om min arbetsbok fortfarande innehåller VBA efter filtrering?**
-   - Kontrollera att filsökvägen är korrekt och att `LoadOptions` är korrekt konfigurerade.
+**Kan jag exkludera andra komponenter förutom VBA-makron?**  
+Ja, justera `LoadFilter` alternativ i enlighet därmed för att filtrera bort olika arbetsbokskomponenter.
+
+**Vad händer om min arbetsbok fortfarande innehåller VBA efter filtrering?**  
+Kontrollera att filsökvägen är korrekt och att `LoadOptions` är korrekt konfigurerade.

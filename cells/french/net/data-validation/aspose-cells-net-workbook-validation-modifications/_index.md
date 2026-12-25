@@ -136,16 +136,21 @@ Vous maîtrisez désormais les bases de la modification des validations de class
 Prêt à améliorer vos compétences en automatisation Excel ? Essayez ces solutions dès aujourd'hui !
 
 ## Section FAQ
-1. **Comment obtenir une licence temporaire pour des tests prolongés ?**  
-   Visite [Licence temporaire Aspose](https://purchase.aspose.com/temporary-license/) pour plus d'informations sur l'acquisition d'une licence temporaire gratuite.
-2. **Aspose.Cells peut-il gérer efficacement les fichiers Excel volumineux ?**  
-   Oui, avec des techniques de gestion de la mémoire optimisées et des pratiques efficaces de traitement des données, Aspose.Cells peut traiter efficacement des classeurs Excel substantiels.
-3. **Quelles sont les erreurs courantes lors de la modification des validations ?**  
-   Assurez-vous que la feuille de calcul et les indices de validation existent pour éviter `IndexOutOfRangeException`Vérifiez toujours les chemins d’accès aux répertoires source et de sortie.
-4. **Comment résoudre les problèmes liés à l’enregistrement des fichiers ?**  
-   Vérifiez les autorisations du chemin d’accès au fichier et assurez-vous que votre application dispose d’un accès en écriture au répertoire spécifié.
-5. **Existe-t-il des limitations sur les versions Excel prises en charge par Aspose.Cells ?**  
-   Aspose.Cells prend en charge une large gamme de formats Excel, y compris les anciennes versions comme Excel 97-2003 et les plus récentes telles que XLSX et XLSM.
+
+**Comment obtenir une licence temporaire pour des tests prolongés ?**  
+Visite [Licence temporaire Aspose](https://purchase.aspose.com/temporary-license/) pour plus d'informations sur l'acquisition d'une licence temporaire gratuite.
+
+**Aspose.Cells peut-il gérer efficacement les fichiers Excel volumineux ?**  
+Oui, avec des techniques de gestion de la mémoire optimisées et des pratiques efficaces de traitement des données, Aspose.Cells peut traiter efficacement des classeurs Excel substantiels.
+
+**Quelles sont les erreurs courantes lors de la modification des validations ?**  
+Assurez-vous que la feuille de calcul et les indices de validation existent pour éviter `IndexOutOfRangeException`Vérifiez toujours les chemins d’accès aux répertoires source et de sortie.
+
+**Comment résoudre les problèmes liés à l’enregistrement des fichiers ?**  
+Vérifiez les autorisations du chemin d’accès au fichier et assurez-vous que votre application dispose d’un accès en écriture au répertoire spécifié.
+
+**Existe-t-il des limitations sur les versions Excel prises en charge par Aspose.Cells ?**  
+Aspose.Cells prend en charge une large gamme de formats Excel, y compris les anciennes versions comme Excel 97-2003 et les plus récentes telles que XLSX et XLSM.
 
 ## Ressources
 Explorez davantage avec ces précieuses ressources :

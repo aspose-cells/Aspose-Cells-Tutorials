@@ -131,20 +131,21 @@ Workbook wb = new Workbook();
 **号召性用语：** 尝试实施这些解决方案，亲身体验效率的提高！
 
 ## 常见问题解答部分
-1. **什么是 Aspose.Cells？**
-   - 用于处理 Excel 文件的 .NET 库，提供强大的内存优化功能。
 
-2. **如何获得 Aspose.Cells 许可证？**
-   - 获取免费试用或临时许可证 [Aspose 购买](https://purchase。aspose.com/temporary-license/).
+**什么是 Aspose.Cells？**  
+用于处理 Excel 文件的 .NET 库，提供强大的内存优化功能。
 
-3. **我可以在商业项目中使用 Aspose.Cells 吗？**
-   - 是的，但您需要购买商业用途的许可证。
+**如何获得 Aspose.Cells 许可证？**  
+获取免费试用或临时许可证 [Aspose 购买](https://purchase。aspose.com/temporary-license/).
 
-4. **设置内存首选项时常见问题有哪些？**
-   - 确保库配置正确并验证目录路径。
+**我可以在商业项目中使用 Aspose.Cells 吗？**  
+是的，但您需要购买商业用途的许可证。
 
-5. **在哪里可以找到有关使用 Aspose.Cells 的更多资源？**
-   - 访问 [Aspose 文档](https://reference.aspose.com/cells/net/) 以获得全面的指南和示例。
+**设置内存首选项时常见问题有哪些？**  
+确保库配置正确并验证目录路径。
+
+**在哪里可以找到有关使用 Aspose.Cells 的更多资源？**  
+访问 [Aspose 文档](https://reference.aspose.com/cells/net/) 以获得全面的指南和示例。
 
 ## 资源
 - **文档：** 综合指南和 API 参考 [Aspose 文档](https://reference。aspose.com/cells/net/).

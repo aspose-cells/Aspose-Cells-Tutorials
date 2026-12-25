@@ -193,20 +193,20 @@ Pronti a provarci? Iniziate a implementare queste tecniche nei vostri progetti o
 
 ## Sezione FAQ
 
-1. **Come posso gestire i formati di oggetti OLE non supportati?**
-   - Per formati sconosciuti o non supportati, utilizzare `FileFormatType.Unknown` caso e implementare la logica personalizzata in base alle necessità.
+**Come posso gestire i formati di oggetti OLE non supportati?**  
+Per formati sconosciuti o non supportati, utilizzare `FileFormatType.Unknown` caso e implementare la logica personalizzata in base alle necessità.
 
-2. **Aspose.Cells è in grado di gestire in modo efficiente file Excel di grandi dimensioni?**
-   - Sì, è ottimizzato per le prestazioni. Considera l'elaborazione in batch per set di dati molto grandi per mantenere l'efficienza.
+**Aspose.Cells è in grado di gestire in modo efficiente file Excel di grandi dimensioni?**  
+Sì, è ottimizzato per le prestazioni. Considera l'elaborazione in batch per set di dati molto grandi per mantenere l'efficienza.
 
-3. **Cosa succede se il formato del file estratto non è corretto?**
-   - Ricontrolla il `FileFormatType` nell'istruzione switch e assicurarti la corretta mappatura dei formati.
+**Cosa succede se il formato del file estratto non è corretto?**  
+Ricontrolla il `FileFormatType` nell'istruzione switch e assicurarti la corretta mappatura dei formati.
 
-4. **Aspose.Cells .NET è gratuito?**
-   - Puoi iniziare con una prova gratuita di 30 giorni e acquistare licenze per un utilizzo prolungato.
+**Aspose.Cells .NET è gratuito?**  
+Puoi iniziare con una prova gratuita di 30 giorni e acquistare licenze per un utilizzo prolungato.
 
-5. **Come posso integrare gli oggetti OLE estratti in altri sistemi?**
-   - Utilizzare operazioni I/O standard sui file o strumenti di integrazione per spostare i file sul sistema desiderato.
+**Come posso integrare gli oggetti OLE estratti in altri sistemi?**  
+Utilizzare operazioni I/O standard sui file o strumenti di integrazione per spostare i file sul sistema desiderato.
 
 ## Risorse
 - **Documentazione:** [Documentazione di Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

@@ -126,20 +126,20 @@ Explore otras funcionalidades proporcionadas por Aspose.Cells, como la manipulac
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es un certificado VBA?**
-   - Una firma digital utilizada para autenticar y proteger la integridad de los proyectos VBA dentro de los archivos Excel.
+**¿Qué es un certificado VBA?**  
+Una firma digital utilizada para autenticar y proteger la integridad de los proyectos VBA dentro de los archivos Excel.
 
-2. **¿Cómo puedo solucionar el problema si? `CertRawData` devuelve nulo?**
-   - Asegúrese de que su libro de trabajo contenga un proyecto VBA activo con un certificado digital válido.
+**¿Cómo puedo solucionar el problema si? `CertRawData` devuelve nulo?**  
+Asegúrese de que su libro de trabajo contenga un proyecto VBA activo con un certificado digital válido.
 
-3. **¿Puede Aspose.Cells administrar archivos grandes de Excel de manera eficiente?**
-   - Sí, está optimizado para un alto rendimiento y puede manejar grandes conjuntos de datos de manera eficaz.
+**¿Puede Aspose.Cells administrar archivos grandes de Excel de manera eficiente?**  
+Sí, está optimizado para un alto rendimiento y puede manejar grandes conjuntos de datos de manera eficaz.
 
-4. **¿Cuáles son las opciones de licencia para Aspose.Cells?**
-   - Las opciones incluyen pruebas gratuitas, licencias temporales o compra de acceso permanente.
+**¿Cuáles son las opciones de licencia para Aspose.Cells?**  
+Las opciones incluyen pruebas gratuitas, licencias temporales o compra de acceso permanente.
 
-5. **¿Dónde puedo encontrar recursos adicionales?**
-   - Visita [Documentación oficial de Aspose](https://reference.aspose.com/cells/net/) y foros de soporte para guías completas y ayuda de la comunidad.
+**¿Dónde puedo encontrar recursos adicionales?**  
+Visita [Documentación oficial de Aspose](https://reference.aspose.com/cells/net/) y foros de soporte para guías completas y ayuda de la comunidad.
 
 ## Recursos
 - **Documentación**: [Referencia de Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

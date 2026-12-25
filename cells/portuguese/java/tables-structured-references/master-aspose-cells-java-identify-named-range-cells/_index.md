@@ -167,20 +167,20 @@ Para uma exploração mais aprofundada, considere explorar recursos mais avança
 
 ## Seção de perguntas frequentes
 
-1. **que é um intervalo nomeado no Excel?**
-   - Um intervalo nomeado atribui um nome a uma célula, grupo de células, linha, coluna ou até mesmo um intervalo complexo.
+**que é um intervalo nomeado no Excel?**  
+Um intervalo nomeado atribui um nome a uma célula, grupo de células, linha, coluna ou até mesmo um intervalo complexo.
 
-2. **Posso usar o Aspose.Cells com outras linguagens de programação?**
-   - Sim! O Aspose.Cells suporta diversas linguagens, incluindo .NET, C++ e Python.
+**Posso usar o Aspose.Cells com outras linguagens de programação?**  
+Sim! O Aspose.Cells suporta diversas linguagens, incluindo .NET, C++ e Python.
 
-3. **Como lidar com arquivos grandes do Excel de forma eficiente?**
-   - Use as opções de streaming disponíveis no Aspose.Cells para processar dados sem carregar o arquivo inteiro na memória.
+**Como lidar com arquivos grandes do Excel de forma eficiente?**  
+Use as opções de streaming disponíveis no Aspose.Cells para processar dados sem carregar o arquivo inteiro na memória.
 
-4. **Quais são alguns problemas comuns com o Aspose.Cells?**
-   - Problemas comuns incluem erros de licença ou exceções ao manipular arquivos corrompidos; certifique-se de que seu ambiente esteja configurado corretamente.
+**Quais são alguns problemas comuns com o Aspose.Cells?**  
+Problemas comuns incluem erros de licença ou exceções ao manipular arquivos corrompidos; certifique-se de que seu ambiente esteja configurado corretamente.
 
-5. **Posso personalizar a formatação de células usando o Aspose.Cells?**
-   - Com certeza! O Aspose.Cells oferece amplo suporte para personalização programática de estilos e formatos de células.
+**Posso personalizar a formatação de células usando o Aspose.Cells?**  
+Com certeza! O Aspose.Cells oferece amplo suporte para personalização programática de estilos e formatos de células.
 
 ## Recursos
 - [Documentação do Aspose.Cells](https://reference.aspose.com/cells/java/)

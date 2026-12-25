@@ -121,16 +121,21 @@ Per ottimizzare le prestazioni:
 Ora puoi estendere le funzionalità di Excel utilizzando Aspose.Cells per registrare e richiamare UDF dai componenti aggiuntivi. Esplora funzionalità più avanzate come la formattazione condizionale o l'importazione/esportazione di dati con Aspose.Cells per ulteriori miglioramenti.
 
 ## Sezione FAQ
-1. **Come gestisco gli errori nella mia UDF?**
-   - Implementare la gestione degli errori all'interno della funzione stessa per gestire le eccezioni in modo efficiente.
-2. **Posso utilizzare queste UDF in diverse versioni di Excel?**
-   - Sì, a patto che siano compatibili con la versione di Excel di destinazione.
-3. **Qual è il modo migliore per eseguire il debug delle UDF in Aspose.Cells?**
-   - Utilizzare celle di registrazione o di output all'interno della cartella di lavoro per ottenere risultati intermedi durante i test.
-4. **Posso registrare più componenti aggiuntivi contemporaneamente?**
-   - Sì, chiama `RegisterAddInFunction` più volte con percorsi e nomi diversi.
-5. **Come posso garantire che le mie UDF siano sicure?**
-   - Per prevenire le vulnerabilità, segui le best practice per la sicurezza della codifica all'interno delle tue funzioni.
+
+**Come gestisco gli errori nella mia UDF?**  
+Implementare la gestione degli errori all'interno della funzione stessa per gestire le eccezioni in modo efficiente.
+
+**Posso utilizzare queste UDF in diverse versioni di Excel?**  
+Sì, a patto che siano compatibili con la versione di Excel di destinazione.
+
+**Qual è il modo migliore per eseguire il debug delle UDF in Aspose.Cells?**  
+Utilizzare celle di registrazione o di output all'interno della cartella di lavoro per ottenere risultati intermedi durante i test.
+
+**Posso registrare più componenti aggiuntivi contemporaneamente?**  
+Sì, chiama `RegisterAddInFunction` più volte con percorsi e nomi diversi.
+
+**Come posso garantire che le mie UDF siano sicure?**  
+Per prevenire le vulnerabilità, segui le best practice per la sicurezza della codifica all'interno delle tue funzioni.
 
 ## Risorse
 - [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/net/)

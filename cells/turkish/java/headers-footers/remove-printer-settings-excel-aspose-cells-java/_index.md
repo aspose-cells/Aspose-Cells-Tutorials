@@ -129,15 +129,20 @@ Daha detaylı araştırma için Aspose.Cells'in diğer özelliklerini denemeyi v
 **Sonraki Adımlar**Bu adımları bir projede uygulayarak verimliliği nasıl artırdığını görün!
 
 ## SSS Bölümü
-1. **Aspose.Cells for Java'nın en son sürümü nedir?**
+
+**Aspose.Cells for Java'nın en son sürümü nedir?**  
 Bu yazının yazıldığı tarih itibariyle en son kararlı sürüm 25.3 sürümüdür. Her zaman kontrol edin [Aspose'un İndirmeleri](https://releases.aspose.com/cells/java/) güncellemeler için.
-2. **Lisans olmadan yazıcı ayarlarını kaldırabilir miyim?**
+
+**Lisans olmadan yazıcı ayarlarını kaldırabilir miyim?**  
 Evet, ücretsiz denemeyi uygulamanızı test etmek ve geliştirmek için kullanabilirsiniz ancak bazı sınırlamalar vardır.
-3. **Çalışma kitaplarını yüklerken oluşan hataları nasıl çözerim?**
+
+**Çalışma kitaplarını yüklerken oluşan hataları nasıl çözerim?**  
 İstisnaları zarif bir şekilde yönetmek için çalışma kitabı başlatma kodunuzun etrafında try-catch bloklarını kullanın.
-4. **Yazıcı ayarlarını kaldırırken karşılaşılan yaygın sorunlar nelerdir?**
+
+**Yazıcı ayarlarını kaldırırken karşılaşılan yaygın sorunlar nelerdir?**  
 Değişiklik yapmaya çalışmadan önce çalışma sayfalarının tanımlanmış sayfa düzenlerine sahip olduğundan emin olun.
-5. **Aspose.Cells diğer dosya formatları için kullanılabilir mi?**
+
+**Aspose.Cells diğer dosya formatları için kullanılabilir mi?**  
 Kesinlikle! XLS, XLSX, CSV ve daha fazlası dahil olmak üzere çeşitli formatları destekler.
 
 ## Kaynaklar

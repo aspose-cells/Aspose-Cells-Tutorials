@@ -104,16 +104,22 @@ Aspose.Cells kullanırken uygulamanızın performansını optimize etmek çok ö
 Bu eğitimde, C# kullanarak bir çalışma kitabındaki sayfaları kopyalamak için Aspose.Cells for .NET'i nasıl kullanacağınızı öğrendiniz. Bu güçlü özellik, Excel otomasyon görevlerinizi önemli ölçüde iyileştirebilir. Aspose.Cells yeteneklerini daha fazla keşfetmek için, daha gelişmiş özelliklere dalmayı veya bunları teknoloji yığınınızdaki diğer sistemlerle entegre etmeyi düşünün.
 **Sonraki Adımlar**:Bu çözümü projelerinizde uygulamayı deneyin ve verimlilik artışlarını bizzat gözlemleyin!
 ## SSS Bölümü
-1. **Birden fazla sayfayı aynı anda kopyalayabilir miyim?**
-   - Evet, bir sayfa adları listesi üzerinde yineleme yapın ve kullanın `AddCopy` her biri için.
-2. **Aspose.Cells yalnızca .NET Core ile mi uyumludur?**
-   - Hayır, hem .NET Framework hem de .NET Core uygulamalarını destekler.
-3. **Büyük çalışma kitaplarını nasıl verimli bir şekilde yönetebilirim?**
-   - Bellek kullanımını daha iyi yönetmek için sayfaları toplu olarak işlemeyi düşünün.
-4. **Peki ya orijinal sayfada başka sayfalara referans veren formüller varsa?**
-   - Sayfaları kopyalarken referansların doğru şekilde güncellendiğinden emin olun.
-5. **Aspose.Cells kullanımına dair daha fazla örneği nerede bulabilirim?**
-   - Resmi kontrol edin [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/).
+
+**Birden fazla sayfayı aynı anda kopyalayabilir miyim?**  
+Evet, bir sayfa adları listesi üzerinde yineleme yapın ve kullanın `AddCopy` her biri için.
+
+**Aspose.Cells yalnızca .NET Core ile mi uyumludur?**  
+Hayır, hem .NET Framework hem de .NET Core uygulamalarını destekler.
+
+**Büyük çalışma kitaplarını nasıl verimli bir şekilde yönetebilirim?**  
+Bellek kullanımını daha iyi yönetmek için sayfaları toplu olarak işlemeyi düşünün.
+
+**Peki ya orijinal sayfada başka sayfalara referans veren formüller varsa?**  
+Sayfaları kopyalarken referansların doğru şekilde güncellendiğinden emin olun.
+
+**Aspose.Cells kullanımına dair daha fazla örneği nerede bulabilirim?**  
+Resmi kontrol edin [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/).
+
 ## Kaynaklar
 - **Belgeleme**: Kılavuzları ve API referanslarını inceleyin [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/).
 - **İndirmek**: En son sürümü şu adresten edinin: [Aspose Sürümleri](https://releases.aspose.com/cells/net/).

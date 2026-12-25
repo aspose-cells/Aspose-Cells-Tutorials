@@ -142,20 +142,20 @@ Klaar om het uit te proberen? Begin vandaag nog met het implementeren van deze t
 
 ## FAQ-sectie
 
-1. **Wat is het belangrijkste voordeel van het gebruik van `MinimumSize` optimalisatie voor PDF's?**
-   De bestandsgrootte wordt hierdoor kleiner, waardoor u grote Excel-documenten gemakkelijker als PDF kunt opslaan en delen.
+**Wat is het belangrijkste voordeel van het gebruik van `MinimumSize` optimalisatie voor PDF's?**  
+De bestandsgrootte wordt hierdoor kleiner, waardoor u grote Excel-documenten gemakkelijker als PDF kunt opslaan en delen.
 
-2. **Hoe verkrijg ik een tijdelijke licentie voor Aspose.Cells?**
-   U kunt een tijdelijke licentie aanvragen op hun officiële website, zodat u de volledige functies kunt testen voordat u tot aankoop overgaat.
+**Hoe verkrijg ik een tijdelijke licentie voor Aspose.Cells?**  
+U kunt een tijdelijke licentie aanvragen op hun officiële website, zodat u de volledige functies kunt testen voordat u tot aankoop overgaat.
 
-3. **Kan ik naast de grootte ook andere aspecten van de PDF-uitvoer aanpassen?**
-   Ja, u kunt de kwaliteitsinstellingen aanpassen en extra opties toevoegen, zoals het insluiten van lettertypen of het instellen van beveiligingsrechten.
+**Kan ik naast de grootte ook andere aspecten van de PDF-uitvoer aanpassen?**  
+Ja, u kunt de kwaliteitsinstellingen aanpassen en extra opties toevoegen, zoals het insluiten van lettertypen of het instellen van beveiligingsrechten.
 
-4. **Wat als mijn conversieproces mislukt?**
-   Controleer bestandspaden, zorg dat afhankelijkheden correct zijn geïnstalleerd en controleer de omgevingsconfiguraties.
+**Wat als mijn conversieproces mislukt?**  
+Controleer bestandspaden, zorg dat afhankelijkheden correct zijn geïnstalleerd en controleer de omgevingsconfiguraties.
 
-5. **Is Aspose.Cells voor .NET geschikt voor toepassingen op ondernemingsniveau?**
-   Absoluut, het is gebouwd om grote hoeveelheden data efficiënt te verwerken in een productieomgeving.
+**Is Aspose.Cells voor .NET geschikt voor toepassingen op ondernemingsniveau?**  
+Absoluut, het is gebouwd om grote hoeveelheden data efficiënt te verwerken in een productieomgeving.
 
 ## Bronnen
 - [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/)

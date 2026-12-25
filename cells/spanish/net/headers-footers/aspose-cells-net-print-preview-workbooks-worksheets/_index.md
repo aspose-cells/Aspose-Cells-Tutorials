@@ -141,16 +141,21 @@ Hemos explicado cómo implementar vistas previas de impresión tanto en libros c
 ¿Listo para ir un paso más allá? ¡Intenta implementar estas soluciones en tus proyectos hoy mismo!
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.Cells para .NET?**
-   - Una biblioteca completa que permite a los desarrolladores administrar archivos de Excel mediante programación dentro de aplicaciones .NET.
-2. **¿Puedo utilizar Aspose.Cells sin comprarlo si mis necesidades son limitadas?**
-   - Sí, puedes comenzar con la versión de prueba gratuita y evaluar sus funciones antes de comprar una licencia completa.
-3. **¿Es posible personalizar las opciones de impresión en Aspose.Cells?**
-   - ¡Por supuesto! Puedes ajustar varias configuraciones usando el `ImageOrPrintOptions` Clase adaptada a sus necesidades específicas.
-4. **¿Cómo manejo archivos grandes de Excel con Aspose.Cells?**
-   - Utilice prácticas de gestión de memoria eficientes y considere dividir archivos grandes en segmentos más pequeños si es necesario.
-5. **¿Existen limitaciones al generar vistas previas de impresión?**
-   - Si bien Aspose.Cells es potente, asegúrese de cumplir con los términos de licencia para uso comercial para desbloquear todas sus capacidades.
+
+**¿Qué es Aspose.Cells para .NET?**  
+Una biblioteca completa que permite a los desarrolladores administrar archivos de Excel mediante programación dentro de aplicaciones .NET.
+
+**¿Puedo utilizar Aspose.Cells sin comprarlo si mis necesidades son limitadas?**  
+Sí, puedes comenzar con la versión de prueba gratuita y evaluar sus funciones antes de comprar una licencia completa.
+
+**¿Es posible personalizar las opciones de impresión en Aspose.Cells?**  
+¡Por supuesto! Puedes ajustar varias configuraciones usando el `ImageOrPrintOptions` Clase adaptada a sus necesidades específicas.
+
+**¿Cómo manejo archivos grandes de Excel con Aspose.Cells?**  
+Utilice prácticas de gestión de memoria eficientes y considere dividir archivos grandes en segmentos más pequeños si es necesario.
+
+**¿Existen limitaciones al generar vistas previas de impresión?**  
+Si bien Aspose.Cells es potente, asegúrese de cumplir con los términos de licencia para uso comercial para desbloquear todas sus capacidades.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/cells/net/)

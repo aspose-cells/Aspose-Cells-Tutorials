@@ -158,16 +158,21 @@ Den här handledningen guidade dig genom att läsa och öppna Excel-filer, samt 
 Utforska avancerade funktioner som datamanipulation, cellformatering eller databasintegration. Se den omfattande dokumentationen för att upptäcka ytterligare funktioner som kan effektivisera dina projekt ytterligare.
 
 ## FAQ-sektion
-1. **Hur hanterar jag stora Excel-filer effektivt?**
-   - Använd strömningstekniker och optimera minnesanvändningen genom korrekt objekthantering.
-2. **Kan jag använda Aspose.Cells för både .NET Framework- och Core-applikationer?**
-   - Ja, den stöder flera versioner av .NET, inklusive Core- och Framework-applikationer.
-3. **Vad är skillnaden mellan en tillfällig licens och ett fullständigt köp?**
-   - En tillfällig licens erbjuder funktionsutvärdering utan begränsningar under en begränsad tid, medan köp ger permanent åtkomst med officiell support.
-4. **Finns det något sätt att formatera celler när man lägger till nya ark?**
-   - Aspose.Cells erbjuder omfattande stilalternativ som beskrivs i dokumentationen.
-5. **Hur säkerställer jag att mitt program hanterar filbehörigheter korrekt?**
-   - Implementera undantagshantering kring filoperationer och verifiera katalogbehörigheter under installationen.
+
+**Hur hanterar jag stora Excel-filer effektivt?**  
+Använd strömningstekniker och optimera minnesanvändningen genom korrekt objekthantering.
+
+**Kan jag använda Aspose.Cells för både .NET Framework- och Core-applikationer?**  
+Ja, den stöder flera versioner av .NET, inklusive Core- och Framework-applikationer.
+
+**Vad är skillnaden mellan en tillfällig licens och ett fullständigt köp?**  
+En tillfällig licens erbjuder funktionsutvärdering utan begränsningar under en begränsad tid, medan köp ger permanent åtkomst med officiell support.
+
+**Finns det något sätt att formatera celler när man lägger till nya ark?**  
+Aspose.Cells erbjuder omfattande stilalternativ som beskrivs i dokumentationen.
+
+**Hur säkerställer jag att mitt program hanterar filbehörigheter korrekt?**  
+Implementera undantagshantering kring filoperationer och verifiera katalogbehörigheter under installationen.
 
 ## Resurser
 För vidare utforskning och stöd:

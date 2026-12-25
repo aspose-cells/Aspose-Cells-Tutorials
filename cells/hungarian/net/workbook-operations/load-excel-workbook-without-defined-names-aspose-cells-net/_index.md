@@ -145,16 +145,20 @@ Az útmutató követésével megtanulta, hogyan tölthet be előre definiált ne
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells .NET-hez?**
-   - Hatékony könyvtár Excel-fájlok programozott kezeléséhez.
-2. **Hogyan zárhatom ki a névvel ellátott tartományokat egy Excel fájl betöltésekor?**
-   - Használat `LoadFilter` -vel `DefinedNames` hamisra állítva.
-3. **Használhatom az Aspose.Cells-t egy kereskedelmi projektben?**
-   - Igen, de érvényes licenc szükséges a termelési célú felhasználáshoz.
-4. **Milyen előnyei vannak a definiált nevek munkafüzetekből való kizárásának?**
-   - Csökkenti a potenciális konfliktusokat és egyszerűsíti az adatfeldolgozási feladatokat.
-5. **Hogyan optimalizálhatom a teljesítményt nagy Excel fájlok betöltésekor?**
-   - Használjon speciális betöltési beállításokat a betöltött adatok korlátozásához és az erőforrások hatékony kezeléséhez.
+**Mi az Aspose.Cells .NET-hez?**  
+Hatékony könyvtár Excel-fájlok programozott kezeléséhez.
+
+**Hogyan zárhatom ki a névvel ellátott tartományokat egy Excel fájl betöltésekor?**  
+Használat `LoadFilter` -vel `DefinedNames` hamisra állítva.
+
+**Használhatom az Aspose.Cells-t egy kereskedelmi projektben?**  
+Igen, de érvényes licenc szükséges a termelési célú felhasználáshoz.
+
+**Milyen előnyei vannak a definiált nevek munkafüzetekből való kizárásának?**  
+Csökkenti a potenciális konfliktusokat és egyszerűsíti az adatfeldolgozási feladatokat.
+
+**Hogyan optimalizálhatom a teljesítményt nagy Excel fájlok betöltésekor?**  
+Használjon speciális betöltési beállításokat a betöltött adatok korlátozásához és az erőforrások hatékony kezeléséhez.
 
 ## Erőforrás
 

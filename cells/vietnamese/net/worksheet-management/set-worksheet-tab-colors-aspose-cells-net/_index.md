@@ -134,20 +134,20 @@ Bạn đã học cách mở, truy cập và sửa đổi sổ làm việc Excel 
 
 ## Phần Câu hỏi thường gặp
 
-1. **H: Làm thế nào để thiết lập màu tab cho nhiều trang tính?**
-   - A: Lặp lại qua `Worksheets` thu thập và áp dụng màu sắc riêng lẻ bằng cách sử dụng chỉ mục hoặc tên của chúng.
+**Làm thế nào để thiết lập màu tab cho nhiều trang tính?**  
+Lặp lại qua `Worksheets` thu thập và áp dụng màu sắc riêng lẻ bằng cách sử dụng chỉ mục hoặc tên của chúng.
 
-2. **H: Tôi có thể sử dụng bất kỳ màu nào không hay có hạn chế nào không?**
-   - A: Bạn có thể sử dụng bất kỳ màu nào có sẵn trong `System.Drawing.Color`nhưng phải đảm bảo độ tương phản tốt để dễ đọc.
+**Tôi có thể sử dụng bất kỳ màu nào không hay có hạn chế nào không?**  
+Bạn có thể sử dụng bất kỳ màu nào có sẵn trong `System.Drawing.Color`nhưng phải đảm bảo độ tương phản tốt để dễ đọc.
 
-3. **H: Nếu tệp Excel của tôi được bảo vệ bằng mật khẩu thì sao?**
-   - A: Sử dụng phương pháp giải mã của Aspose.Cells để mở sổ làm việc trước khi thực hiện các thao tác.
+**Nếu tệp Excel của tôi được bảo vệ bằng mật khẩu thì sao?**  
+Sử dụng phương pháp giải mã của Aspose.Cells để mở sổ làm việc trước khi thực hiện các thao tác.
 
-4. **H: Làm sao để xử lý các tệp Excel lớn một cách hiệu quả?**
-   - A: Chỉ tải các bảng tính cần thiết và loại bỏ các đối tượng ngay lập tức để quản lý việc sử dụng bộ nhớ hiệu quả.
+**Làm sao để xử lý các tệp Excel lớn một cách hiệu quả?**  
+Chỉ tải các bảng tính cần thiết và loại bỏ các đối tượng ngay lập tức để quản lý việc sử dụng bộ nhớ hiệu quả.
 
-5. **H: Có giải pháp nào thay thế cho việc thiết lập màu tab theo cách thủ công không?**
-   - A: Mặc dù Aspose.Cells không tự động thực hiện việc này, nhưng bạn có thể lập trình cài đặt màu dựa trên các tiêu chí cụ thể hoặc siêu dữ liệu trong bảng tính của mình.
+**Có giải pháp nào thay thế cho việc thiết lập màu tab theo cách thủ công không?**  
+Mặc dù Aspose.Cells không tự động thực hiện việc này, nhưng bạn có thể lập trình cài đặt màu dựa trên các tiêu chí cụ thể hoặc siêu dữ liệu trong bảng tính của mình.
 
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu tham khảo Aspose.Cells cho .NET](https://reference.aspose.com/cells/net/)

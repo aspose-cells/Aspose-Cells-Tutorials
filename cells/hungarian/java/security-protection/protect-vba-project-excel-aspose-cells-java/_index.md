@@ -144,20 +144,20 @@ Cselekedjen most, és próbálja meg megvalósítani ezt a megoldást a projektj
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells?**
-   - Ez egy hatékony Java könyvtár Excel fájlok kezeléséhez, beleértve a VBA projektek védelmét is.
+**Mi az Aspose.Cells?**  
+Ez egy hatékony Java könyvtár Excel fájlok kezeléséhez, beleértve a VBA projektek védelmét is.
 
-2. **Hogyan szerezhetek licencet az Aspose.Cells-hez?**
-   - Látogassa meg a [vásárlási oldal](https://purchase.aspose.com/buy) vagy ideiglenes licencet igényeljen az összes funkció használatának megkezdéséhez.
+**Hogyan szerezhetek licencet az Aspose.Cells-hez?**  
+Látogassa meg a [vásárlási oldal](https://purchase.aspose.com/buy) vagy ideiglenes licencet igényeljen az összes funkció használatának megkezdéséhez.
 
-3. **Használhatom az Aspose.Cells-t más Java keretrendszerekkel?**
-   - Igen, zökkenőmentesen integrálható Maven és Gradle projektekkel, így sokoldalúan használható különböző környezetekben.
+**Használhatom az Aspose.Cells-t más Java keretrendszerekkel?**  
+Igen, zökkenőmentesen integrálható Maven és Gradle projektekkel, így sokoldalúan használható különböző környezetekben.
 
-4. **Mi van, ha a VBA-projektem már védett?**
-   - Továbbra is hozzáférhet a tulajdonságaihoz; csak győződjön meg arról, hogy a védelem beállításakor a helyes jelszót használja.
+**Mi van, ha a VBA-projektem már védett?**  
+Továbbra is hozzáférhet a tulajdonságaihoz; csak győződjön meg arról, hogy a védelem beállításakor a helyes jelszót használja.
 
-5. **Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**
-   - Használja az Aspose.Cells memóriakezelési funkcióit és a Java legjobb gyakorlatait a teljesítmény optimalizálásához.
+**Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**  
+Használja az Aspose.Cells memóriakezelési funkcióit és a Java legjobb gyakorlatait a teljesítmény optimalizálásához.
 
 ## Erőforrás
 

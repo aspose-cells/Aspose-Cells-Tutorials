@@ -167,20 +167,21 @@ By now, you should have a solid understanding of how to load workbooks, iterate 
 We encourage you to try implementing these solutions in your own projects!
 
 ## FAQ Section (H2)
-1. **How do I install Aspose.Cells for Java?**
-   - You can add it via Maven or Gradle as shown in the setup section.
 
-2. **Can I iterate over multiple worksheets?**
-   - Yes, use a loop to access each worksheet and apply cell iteration methods.
+**How do I install Aspose.Cells for Java?**  
+You can add it via Maven or Gradle as shown in the setup section.
 
-3. **What is the best way to handle large Excel files?**
-   - Use streaming and efficient memory management techniques.
+**Can I iterate over multiple worksheets?**  
+Yes, use a loop to access each worksheet and apply cell iteration methods.
 
-4. **Is Aspose.Cells Java free for commercial use?**
-   - A trial version is available; you need a license for commercial usage.
+**What is the best way to handle large Excel files?**  
+Use streaming and efficient memory management techniques.
 
-5. **How do I debug cell iteration issues?**
-   - Check your range definitions and ensure proper workbook loading.
+**Is Aspose.Cells Java free for commercial use?**  
+A trial version is available; you need a license for commercial usage.
+
+**How do I debug cell iteration issues?**  
+Check your range definitions and ensure proper workbook loading.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/cells/java/)

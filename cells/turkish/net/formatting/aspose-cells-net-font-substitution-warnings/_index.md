@@ -134,16 +134,21 @@ Artık Aspose.Cells for .NET'te font değiştirme uyarılarının nasıl uygulan
 Başlamaya hazır mısınız? Bu çözümü bir sonraki projenizde uygulamaya çalışın!
 
 ## SSS Bölümü
-1. **Yazı tipi değiştirme uyarısı nedir?**
-   - Belirtilen bir yazı tipi mevcut olmadığında ve bunun yerine alternatif bir yazı tipi kullanıldığında oluşan bildirim.
-2. **.NET için Aspose.Cells neden kullanılmalıdır?**
-   - Excel dosyalarını düzenlemek ve bunları yüksek doğrulukla diğer formatlara dönüştürmek için sağlam araçlar sunar.
-3. **Font değişikliği dışındaki uyarıları da işleyebilir miyim?**
-   - Evet, Aspose.Cells çeşitli uyarı tiplerini destekler; gerektiğinde geri çağırma yöntemini bunları ele alacak şekilde genişletebilirsiniz.
-4. **Tam erişim için geçici lisansı nasıl alabilirim?**
-   - Geçici lisans için başvuruda bulunun [Aspose'un web sitesi](https://purchase.aspose.com/temporary-license/).
-5. **Aspose.Cells tüm .NET sürümleriyle uyumlu mudur?**
-   - Evet, çeşitli .NET ortamlarını destekler; belirli uyumluluk ayrıntıları için belgeleri kontrol edin.
+
+**Yazı tipi değiştirme uyarısı nedir?**  
+Belirtilen bir yazı tipi mevcut olmadığında ve bunun yerine alternatif bir yazı tipi kullanıldığında oluşan bildirim.
+
+**.NET için Aspose.Cells neden kullanılmalıdır?**  
+Excel dosyalarını düzenlemek ve bunları yüksek doğrulukla diğer formatlara dönüştürmek için sağlam araçlar sunar.
+
+**Font değişikliği dışındaki uyarıları da işleyebilir miyim?**  
+Evet, Aspose.Cells çeşitli uyarı tiplerini destekler; gerektiğinde geri çağırma yöntemini bunları ele alacak şekilde genişletebilirsiniz.
+
+**Tam erişim için geçici lisansı nasıl alabilirim?**  
+Geçici lisans için başvuruda bulunun [Aspose'un web sitesi](https://purchase.aspose.com/temporary-license/).
+
+**Aspose.Cells tüm .NET sürümleriyle uyumlu mudur?**  
+Evet, çeşitli .NET ortamlarını destekler; belirli uyumluluk ayrıntıları için belgeleri kontrol edin.
 
 ## Kaynaklar
 - **Belgeler:** [Aspose.Cells for .NET Referansı](https://reference.aspose.com/cells/net/)

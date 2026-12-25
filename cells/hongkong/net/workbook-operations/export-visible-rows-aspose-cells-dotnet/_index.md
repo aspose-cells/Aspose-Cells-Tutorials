@@ -125,16 +125,20 @@ Aspose.Cells for .NET 可用於各領域：
 
 ## 常見問題部分
 
-1. **什麼是 Aspose.Cells for .NET？** 
-   一個強大的函式庫，用於在 .NET 應用程式中以程式設計方式建立、修改和轉換 Excel 檔案。
-2. **可以試試 Aspose.Cells 嗎？**
-   是的，下載免費試用版來測試 Aspose.Cells 的功能 [這裡](https://releases。aspose.com/cells/net/).
-3. **如何使用 Aspose.Cells 高效處理大型 Excel 檔案？**
-   使用特定範圍進行資料導出並透過適當處置物件來管理記憶體。
-4. **是否可以僅從 Excel 表中匯出可見的行？**
-   當然，使用 `ExportTableOptions` 你可以設定 `PlotVisibleRows` 為真。
-5. **如果我遇到 Aspose.Cells for .NET 的問題，我可以在哪裡獲得支援？**
-   訪問 [Aspose 論壇](https://forum.aspose.com/c/cells/9) 獲得社區和官方支持。
+**什麼是 Aspose.Cells for .NET？**  
+一個強大的函式庫，用於在 .NET 應用程式中以程式設計方式建立、修改和轉換 Excel 檔案。
+
+**可以試試 Aspose.Cells 嗎？**  
+是的，下載免費試用版來測試 Aspose.Cells 的功能 [這裡](https://releases。aspose.com/cells/net/).
+
+**如何使用 Aspose.Cells 高效處理大型 Excel 檔案？**  
+使用特定範圍進行資料導出並透過適當處置物件來管理記憶體。
+
+**是否可以僅從 Excel 表中匯出可見的行？**  
+當然，使用 `ExportTableOptions` 你可以設定 `PlotVisibleRows` 為真。
+
+**如果我遇到 Aspose.Cells for .NET 的問題，我可以在哪裡獲得支援？**  
+訪問 [Aspose 論壇](https://forum.aspose.com/c/cells/9) 獲得社區和官方支持。
 
 ## 資源
 

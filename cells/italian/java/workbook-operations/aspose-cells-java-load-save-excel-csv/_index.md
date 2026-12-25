@@ -100,16 +100,22 @@ Ora sai come caricare, configurare e salvare le cartelle di lavoro di Excel come
 **Prossimi passi:**
 Esplora ulteriori funzionalità di Aspose.Cells, come la manipolazione dei dati e la formattazione avanzata, per migliorarne la funzionalità.
 ## Sezione FAQ
-1. **Come posso gestire file di grandi dimensioni con Aspose.Cells?**
-   - Utilizza le API di streaming e ottimizza l'utilizzo della memoria eliminando tempestivamente le risorse.
-2. **Posso utilizzare Aspose.Cells senza licenza per la produzione?**
-   - Per la produzione è richiesta una licenza commerciale; iniziare con una prova per esplorarne le funzionalità.
-3. **Come gestire i diversi delimitatori CSV?**
-   - Configurare `TxtSaveOptions` utilizzando metodi come `setSeparator(';')`.
-4. **Cosa succede se la mia cartella di lavoro contiene delle formule?**
-   - Aspose.Cells calcolerà ed esporterà i risultati delle formule durante il salvataggio in formati di testo.
-5. **Posso personalizzare la formattazione delle celle durante la conversione?**
-   - Sì, esplora le opzioni aggiuntive in Aspose.Cells per lo stile e la presentazione dei dati.
+
+**Come posso gestire file di grandi dimensioni con Aspose.Cells?**  
+Utilizza le API di streaming e ottimizza l'utilizzo della memoria eliminando tempestivamente le risorse.
+
+**Posso utilizzare Aspose.Cells senza licenza per la produzione?**  
+Per la produzione è richiesta una licenza commerciale; iniziare con una prova per esplorarne le funzionalità.
+
+**Come gestire i diversi delimitatori CSV?**  
+Configurare `TxtSaveOptions` utilizzando metodi come `setSeparator(';')`.
+
+**Cosa succede se la mia cartella di lavoro contiene delle formule?**  
+Aspose.Cells calcolerà ed esporterà i risultati delle formule durante il salvataggio in formati di testo.
+
+**Posso personalizzare la formattazione delle celle durante la conversione?**  
+Sì, esplora le opzioni aggiuntive in Aspose.Cells per lo stile e la presentazione dei dati.
+
 ## Risorse
 - [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/java/)
 - [Scarica Aspose.Cells](https://releases.aspose.com/cells/java/)

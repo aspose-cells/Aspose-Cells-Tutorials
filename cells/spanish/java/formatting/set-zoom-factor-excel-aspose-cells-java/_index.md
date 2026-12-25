@@ -115,20 +115,21 @@ Aprendió a configurar el factor de zoom de una hoja de cálculo con Aspose.Cell
 Los próximos pasos podrían incluir la exploración de manipulaciones más complejas de Excel o la automatización de procesos de generación de informes.
 
 ## Sección de preguntas frecuentes
-1. **¿Cuál es el nivel máximo de zoom que puedo configurar con Aspose.Cells?**
-   - Puede establecer cualquier valor entero entre 10 y 400 como factor de zoom.
 
-2. **¿Puedo cambiar el zoom de varias hojas de trabajo a la vez?**
-   - Sí, itera sobre tu `WorksheetCollection` para aplicar los cambios en todas las hojas.
+**¿Cuál es el nivel máximo de zoom que puedo configurar con Aspose.Cells?**  
+Puede establecer cualquier valor entero entre 10 y 400 como factor de zoom.
 
-3. **¿Es posible volver al nivel de zoom predeterminado mediante programación?**
-   - Al establecer el factor de zoom nuevamente en 100 se restaura la vista predeterminada.
+**¿Puedo cambiar el zoom de varias hojas de trabajo a la vez?**  
+Sí, itera sobre tu `WorksheetCollection` para aplicar los cambios en todas las hojas.
 
-4. **¿Cómo maneja Aspose.Cells archivos grandes de Excel en términos de rendimiento?**
-   - Está optimizado para el rendimiento, pero considere dividir libros de trabajo muy grandes en libros más pequeños si es posible.
+**¿Es posible volver al nivel de zoom predeterminado mediante programación?**  
+Al establecer el factor de zoom nuevamente en 100 se restaura la vista predeterminada.
 
-5. **¿Puedo utilizar esta función con otros lenguajes de programación compatibles con Aspose.Cells?**
-   - Sí, existe una funcionalidad similar para .NET y otras plataformas compatibles con Aspose.Cells.
+**¿Cómo maneja Aspose.Cells archivos grandes de Excel en términos de rendimiento?**  
+Está optimizado para el rendimiento, pero considere dividir libros de trabajo muy grandes en libros más pequeños si es posible.
+
+**¿Puedo utilizar esta función con otros lenguajes de programación compatibles con Aspose.Cells?**  
+Sí, existe una funcionalidad similar para .NET y otras plataformas compatibles con Aspose.Cells.
 
 ## Recursos
 - **Documentación:** [Documentación de Java de Aspose.Cells](https://reference.aspose.com/cells/java/)

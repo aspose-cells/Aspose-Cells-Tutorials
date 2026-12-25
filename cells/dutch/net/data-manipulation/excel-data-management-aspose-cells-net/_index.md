@@ -123,16 +123,21 @@ Je hebt nu geleerd hoe je een ODS-bestand in een .NET-applicatie laadt met Aspos
 Om de kenmerken van Aspose.Cells verder te verkennen, kunt u overwegen om in hun [documentatie](https://reference.aspose.com/cells/net/) of experimenteren met de geavanceerdere functionaliteiten die beschikbaar zijn in hun bibliotheek.
 
 ## FAQ-sectie
-1. **Hoe ga ik om met grote datasets met Aspose.Cells?**
-   - Maak gebruik van bulkbewerkingen en beheer uw bronnen zorgvuldig om de prestaties te optimaliseren.
-2. **Kan ik Aspose.Cells gratis gebruiken?**
-   - Ja, er is een gratis proefversie beschikbaar, maar voor uitgebreid gebruik hebt u mogelijk een licentie nodig.
-3. **Welke bestandsformaten worden ondersteund door Aspose.Cells?**
-   - Het ondersteunt verschillende formaten, waaronder XLSX, ODS en CSV.
-4. **Hoe ga ik om met licentieproblemen met Aspose.Cells?**
-   - Volg de stappen om een tijdelijke of volledige licentie via hun website te verkrijgen.
-5. **Waar kan ik ondersteuning vinden als ik problemen ondervind?**
-   - Bezoek de [Aspose-ondersteuningsforum](https://forum.aspose.com/c/cells/9) voor hulp.
+
+**Hoe ga ik om met grote datasets met Aspose.Cells?**  
+Maak gebruik van bulkbewerkingen en beheer uw bronnen zorgvuldig om de prestaties te optimaliseren.
+
+**Kan ik Aspose.Cells gratis gebruiken?**  
+Ja, er is een gratis proefversie beschikbaar, maar voor uitgebreid gebruik hebt u mogelijk een licentie nodig.
+
+**Welke bestandsformaten worden ondersteund door Aspose.Cells?**  
+Het ondersteunt verschillende formaten, waaronder XLSX, ODS en CSV.
+
+**Hoe ga ik om met licentieproblemen met Aspose.Cells?**  
+Volg de stappen om een tijdelijke of volledige licentie via hun website te verkrijgen.
+
+**Waar kan ik ondersteuning vinden als ik problemen ondervind?**  
+Bezoek de [Aspose-ondersteuningsforum](https://forum.aspose.com/c/cells/9) voor hulp.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/cells/net/)

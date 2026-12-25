@@ -139,20 +139,20 @@ Bu kılavuzda, Java için Aspose.Cells kullanarak bir akıştan bir Excel çalı
 
 ## SSS Bölümü
 
-1. **Java için Aspose.Cells kullanmanın birincil avantajı nedir?**
-   - Excel dosya düzenleme için kapsamlı bir API sağlar ve hem eski hem de modern formatları sorunsuz bir şekilde destekler.
+**Java için Aspose.Cells kullanmanın birincil avantajı nedir?**  
+Excel dosya düzenleme için kapsamlı bir API sağlar ve hem eski hem de modern formatları sorunsuz bir şekilde destekler.
 
-2. **Excel dosyasını diske kaydetmeden işlem yapabilir miyim?**
-   - Evet, dosyaları doğrudan akışlardan yükleyebilirsiniz. Bu, ağlar veya bellek içi uygulamalar üzerinden veri işleme için idealdir.
+**Excel dosyasını diske kaydetmeden işlem yapabilir miyim?**  
+Evet, dosyaları doğrudan akışlardan yükleyebilirsiniz. Bu, ağlar veya bellek içi uygulamalar üzerinden veri işleme için idealdir.
 
-3. **Akışlarla çalışırken karşılaşılan yaygın sorunlar nelerdir?**
-   - Akışları kapatmayı unutmak, kaynak sızıntılarına yol açabilen sık yapılan bir hatadır.
+**Akışlarla çalışırken karşılaşılan yaygın sorunlar nelerdir?**  
+Akışları kapatmayı unutmak, kaynak sızıntılarına yol açabilen sık yapılan bir hatadır.
 
-4. **Akış işlemleri sırasında istisnaları nasıl ele alırım?**
-   - try-with-resources veya explicit kullanın `try-catch-finally` Hatalar durumunda kaynakların düzgün bir şekilde kapatılmasını sağlamak için bloklar.
+**Akış işlemleri sırasında istisnaları nasıl ele alırım?**  
+try-with-resources veya explicit kullanın `try-catch-finally` Hatalar durumunda kaynakların düzgün bir şekilde kapatılmasını sağlamak için bloklar.
 
-5. **Aspose.Cells Java büyük ölçekli veri işleme için uygun mudur?**
-   - Evet, verimli kullanımı ve bellek yönetimi sayesinde kurumsal düzeydeki uygulamalar için idealdir.
+**Aspose.Cells Java büyük ölçekli veri işleme için uygun mudur?**  
+Evet, verimli kullanımı ve bellek yönetimi sayesinde kurumsal düzeydeki uygulamalar için idealdir.
 
 ## Kaynaklar
 

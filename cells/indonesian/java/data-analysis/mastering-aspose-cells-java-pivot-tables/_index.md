@@ -170,16 +170,21 @@ Anda kini telah mempelajari cara memuat, menyegarkan, mengurutkan, menyembunyika
 Siap untuk mencobanya? Terapkan solusi ini dan kendalikan pengelolaan data Excel Anda!
 
 ## GYIK szekció
-1. **Untuk apa Aspose.Cells Java digunakan?**
-   - Ini adalah pustaka untuk mengelola file Excel secara terprogram, ideal untuk mengotomatisasi tugas data.
-2. **Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells segítségével?**
-   - Optimalkan dengan menghapus data yang tidak digunakan dan mengonfigurasi pengaturan memori JVM.
-3. **Bisakah saya menggunakan Aspose.Cells di lingkungan non-Java?**
-   - Tersedia untuk .NET dan platform lainnya; namun, tutorial ini berfokus pada Java.
-4. **Apa yang harus saya lakukan jika tabel pivot saya tidak diperbarui dengan benar?**
-   - Pastikan data sumber Anda diperbarui, dan periksa pengaturan koneksi tabel pivot.
-5. **Bagaimana saya dapat menyesuaikan penyortiran tabel pivot lebih lanjut?**
-   - Felfedezés `PivotField` metode untuk menetapkan bidang tertentu dan mengurutkan pesanan berdasarkan kebutuhan Anda.
+
+**Untuk apa Aspose.Cells Java digunakan?**  
+Ini adalah pustaka untuk mengelola file Excel secara terprogram, ideal untuk mengotomatisasi tugas data.
+
+**Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells segítségével?**  
+Optimalkan dengan menghapus data yang tidak digunakan dan mengonfigurasi pengaturan memori JVM.
+
+**Bisakah saya menggunakan Aspose.Cells di lingkungan non-Java?**  
+Tersedia untuk .NET dan platform lainnya; namun, tutorial ini berfokus pada Java.
+
+**Apa yang harus saya lakukan jika tabel pivot saya tidak diperbarui dengan benar?**  
+Pastikan data sumber Anda diperbarui, dan periksa pengaturan koneksi tabel pivot.
+
+**Bagaimana saya dapat menyesuaikan penyortiran tabel pivot lebih lanjut?**  
+Felfedezés `PivotField` metode untuk menetapkan bidang tertentu dan mengurutkan pesanan berdasarkan kebutuhan Anda.
 
 ## Erőforrás
 - **Dokumentáció:** Akses panduan mendalam di [Referensi Aspose](https://reference.aspose.com/cells/java/).

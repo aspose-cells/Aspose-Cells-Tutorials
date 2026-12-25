@@ -155,20 +155,20 @@ Ten samouczek poprowadził Cię przez implementację niestandardowego silnika ob
 
 ## Sekcja FAQ
 
-1. **Jak zainstalować Aspose.Cells dla .NET?**
-   - Użyj interfejsu wiersza poleceń .NET CLI lub Menedżera pakietów zgodnie ze szczegółowymi instrukcjami w sekcji Konfiguracja.
+**Jak zainstalować Aspose.Cells dla .NET?**  
+Użyj interfejsu wiersza poleceń .NET CLI lub Menedżera pakietów zgodnie ze szczegółowymi instrukcjami w sekcji Konfiguracja.
 
-2. **Czy mogę skorzystać z bezpłatnej wersji próbnej Aspose.Cells?**
-   - Tak, pobierz wersję próbną i poznaj ograniczone funkcje, korzystając z bezpłatnej wersji próbnej.
+**Czy mogę skorzystać z bezpłatnej wersji próbnej Aspose.Cells?**  
+Tak, pobierz wersję próbną i poznaj ograniczone funkcje, korzystając z bezpłatnej wersji próbnej.
 
-3. **Co to jest `CalcModeType.Manual` używany do?**
-   - Ustawia skoroszyt w trybie obliczeń ręcznych, umożliwiając kontrolę nad tym, kiedy formuły są przeliczane.
+**Co to jest `CalcModeType.Manual` używany do?**  
+Ustawia skoroszyt w trybie obliczeń ręcznych, umożliwiając kontrolę nad tym, kiedy formuły są przeliczane.
 
-4. **Jak zapisać skoroszyt w różnych formatach?**
-   - Użyj `Save` metodę klasy Workbook i określ pożądany format pliku.
+**Jak zapisać skoroszyt w różnych formatach?**  
+Użyj `Save` metodę klasy Workbook i określ pożądany format pliku.
 
-5. **Czy tę funkcję można zintegrować z innymi aplikacjami .NET?**
-   - Oczywiście! Aspose.Cells można włączyć do dowolnej aplikacji obsługującej biblioteki .NET.
+**Czy tę funkcję można zintegrować z innymi aplikacjami .NET?**  
+Oczywiście! Aspose.Cells można włączyć do dowolnej aplikacji obsługującej biblioteki .NET.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/)

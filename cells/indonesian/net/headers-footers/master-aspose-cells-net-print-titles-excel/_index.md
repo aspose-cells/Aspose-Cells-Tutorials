@@ -137,20 +137,20 @@ Anda kini telah menguasai pengaturan judul cetak di lembar kerja Excel menggunak
 
 ## GYIK szekció
 
-1. **Dapatkah saya mengatur judul cetak untuk beberapa lembar kerja?**
-   - Ya, ulangi setiap lembar kerja dan terapkan `PrintTitleColumns` és `PrintTitleRows` pengaturan secara individual.
+**Dapatkah saya mengatur judul cetak untuk beberapa lembar kerja?**  
+Ya, ulangi setiap lembar kerja dan terapkan `PrintTitleColumns` és `PrintTitleRows` pengaturan secara individual.
 
-2. **Bagaimana jika buku kerja saya memiliki lebih dari satu lembar?**
-   - Akses setiap lembar berdasarkan indeks atau nama dalam kode Anda untuk mengonfigurasi judul cetak sesuai kebutuhan.
+**Bagaimana jika buku kerja saya memiliki lebih dari satu lembar?**  
+Akses setiap lembar berdasarkan indeks atau nama dalam kode Anda untuk mengonfigurasi judul cetak sesuai kebutuhan.
 
-3. **Bagaimana cara menangani pengecualian dalam operasi Aspose.Cells?**
-   - Gunakan blok try-catch di sekitar operasi kritis untuk mengelola dan mencatat kesalahan secara efektif.
+**Bagaimana cara menangani pengecualian dalam operasi Aspose.Cells?**  
+Gunakan blok try-catch di sekitar operasi kritis untuk mengelola dan mencatat kesalahan secara efektif.
 
-4. **Az Aspose.Cells kompatibilis az összes .NET verzióval?**
-   - Mendukung berbagai versi .NET Framework dan Core; periksa [dokumentáció](https://reference.aspose.com/cells/net/) untuk mengetahui secara spesifik.
+**Az Aspose.Cells kompatibilis az összes .NET verzióval?**  
+Mendukung berbagai versi .NET Framework dan Core; periksa [dokumentáció](https://reference.aspose.com/cells/net/) untuk mengetahui secara spesifik.
 
-5. **Bisakah saya mencetak langsung dari aplikasi saya menggunakan Aspose.Cells?**
-   - Sementara Aspose.Cells terutama menangani manipulasi berkas Excel, ia dapat digunakan bersama pustaka lain untuk menangani tugas pencetakan langsung.
+**Bisakah saya mencetak langsung dari aplikasi saya menggunakan Aspose.Cells?**  
+Sementara Aspose.Cells terutama menangani manipulasi berkas Excel, ia dapat digunakan bersama pustaka lain untuk menangani tugas pencetakan langsung.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Cells .NET referencia](https://reference.aspose.com/cells/net/)

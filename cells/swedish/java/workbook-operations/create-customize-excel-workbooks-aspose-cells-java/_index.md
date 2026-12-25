@@ -159,16 +159,21 @@ Vi har gått igenom hur man skapar, sparar och anpassar arbetsböcker med Aspose
 Redo att börja implementera? Skaffa en gratis provperiod eller tillfällig licens idag!
 
 ## FAQ-sektion
-1. **Vilket är det bästa sättet att installera Aspose.Cells för Java i mitt projekt?**
-   - Använd beroendehantering för Maven eller Gradle som visats tidigare.
-2. **Kan jag anpassa ytterligare egenskaper i en arbetsbok med hjälp av Aspose.Cells?**
-   - Ja, utöver inbyggda egenskaper kan du även ange anpassade dokumentegenskaper.
-3. **Finns det en gräns för hur många arbetsböcker jag kan skapa samtidigt?**
-   - Inga inneboende begränsningar finns; hantera resurser enligt systemets kapacitet.
-4. **Hur hanterar jag stora datamängder i Aspose.Cells?**
-   - Optimera minneshanteringen och överväg att använda strömmar för att bearbeta stora filer.
-5. **Var kan jag hitta mer avancerade exempel på hur man använder Aspose.Cells?**
-   - Besök [Aspose-dokumentation](https://reference.aspose.com/cells/java/) för omfattande guider och handledningar.
+
+**Vilket är det bästa sättet att installera Aspose.Cells för Java i mitt projekt?**  
+Använd beroendehantering för Maven eller Gradle som visats tidigare.
+
+**Kan jag anpassa ytterligare egenskaper i en arbetsbok med hjälp av Aspose.Cells?**  
+Ja, utöver inbyggda egenskaper kan du även ange anpassade dokumentegenskaper.
+
+**Finns det en gräns för hur många arbetsböcker jag kan skapa samtidigt?**  
+Inga inneboende begränsningar finns; hantera resurser enligt systemets kapacitet.
+
+**Hur hanterar jag stora datamängder i Aspose.Cells?**  
+Optimera minneshanteringen och överväg att använda strömmar för att bearbeta stora filer.
+
+**Var kan jag hitta mer avancerade exempel på hur man använder Aspose.Cells?**  
+Besök [Aspose-dokumentation](https://reference.aspose.com/cells/java/) för omfattande guider och handledningar.
 
 ## Resurser
 - **Dokumentation**: [Aspose.Cells Java-referens](https://reference.aspose.com/cells/java/)

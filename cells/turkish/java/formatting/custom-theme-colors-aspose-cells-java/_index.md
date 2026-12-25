@@ -110,16 +110,22 @@ Java'da Aspose.Cells ile çalışırken, optimum performans için aşağıdakile
 Bu eğitimde, Java ile Aspose.Cells'te özel tema renklerini nasıl uygulayacağınızı öğrendiniz. Bu adımları izleyerek ihtiyaçlarınıza göre uyarlanmış görsel olarak çekici Excel raporları oluşturabilirsiniz. Daha fazla araştırma için farklı renk kombinasyonlarını denemeyi veya Aspose.Cells'i daha büyük veri işleme iş akışlarına entegre etmeyi düşünün.
 **Sonraki Adımlar:** Keşfedin [Aspose belgeleri](https://reference.aspose.com/cells/java/) Aspose.Cells'in daha gelişmiş özellikleri ve işlevleri için.
 ## SSS Bölümü
-1. **Yeni bir proje için Aspose.Cells'i nasıl kurarım?**
-   - Bağımlılığı eklemek için Maven veya Gradle'ı kullanın, ardından başlatın `Workbook` Bu eğitimde gösterildiği gibi nesne.
-2. **Birden fazla çalışma kitabında özel temalar kullanabilir miyim?**
-   - Evet, bir kez tanımlandıktan sonra özel tema dizisini herhangi bir çalışma kitabı örneğine uygulayabilirsiniz.
-3. **Renklerim düzgün görünmüyorsa ne yapmalıyım?**
-   - Renk atamalarının Aspose.Cells belgelerinde belirtilen tematik öğe konumlarıyla eşleştiğinden emin olun.
-4. **Tanımlayabileceğim özel tema sayısında bir sınırlama var mı?**
-   - Çok sayıda tema oluşturabilmenize rağmen, bunları uygulamanız içerisinde verimli bir şekilde yönetmek performans açısından oldukça önemlidir.
-5. **Gerektiğinde daha fazla kaynak veya desteği nereden bulabilirim?**
-   - Ziyaret etmek [Aspose Desteği](https://forum.aspose.com/c/cells/9) Yardım ve dokümantasyon ve topluluk forumları gibi ek kaynaklar için.
+
+**Yeni bir proje için Aspose.Cells'i nasıl kurarım?**  
+Bağımlılığı eklemek için Maven veya Gradle'ı kullanın, ardından başlatın `Workbook` Bu eğitimde gösterildiği gibi nesne.
+
+**Birden fazla çalışma kitabında özel temalar kullanabilir miyim?**  
+Evet, bir kez tanımlandıktan sonra özel tema dizisini herhangi bir çalışma kitabı örneğine uygulayabilirsiniz.
+
+**Renklerim düzgün görünmüyorsa ne yapmalıyım?**  
+Renk atamalarının Aspose.Cells belgelerinde belirtilen tematik öğe konumlarıyla eşleştiğinden emin olun.
+
+**Tanımlayabileceğim özel tema sayısında bir sınırlama var mı?**  
+Çok sayıda tema oluşturabilmenize rağmen, bunları uygulamanız içerisinde verimli bir şekilde yönetmek performans açısından oldukça önemlidir.
+
+**Gerektiğinde daha fazla kaynak veya desteği nereden bulabilirim?**  
+Ziyaret etmek [Aspose Desteği](https://forum.aspose.com/c/cells/9) Yardım ve dokümantasyon ve topluluk forumları gibi ek kaynaklar için.
+
 ## Kaynaklar
 - Belgeler: [Aspose.Cells Java Referansı](https://reference.aspose.com/cells/java/)
 - Aspose.Cells'i indirin: [Bültenler Sayfası](https://releases.aspose.com/cells/java/)

@@ -178,20 +178,20 @@ Les prochaines étapes incluent l'exploration de fonctionnalités plus avancées
 
 ## Section FAQ
 
-1. **Comment installer Aspose.Cells ?**
-   - Utilisez le gestionnaire de packages NuGet ou l’interface de ligne de commande .NET comme indiqué dans la section de configuration.
-   
-2. **Puis-je utiliser Aspose.Cells sans licence ?**
-   - Oui, mais avec certaines limitations. Obtenez une licence temporaire ou commerciale pour bénéficier de toutes les fonctionnalités.
+**Comment installer Aspose.Cells ?**  
+Utilisez le gestionnaire de packages NuGet ou l’interface de ligne de commande .NET comme indiqué dans la section de configuration.
 
-3. **Quels types de graphiques sont pris en charge par Aspose.Cells ?**
-   - Différents types, notamment Colonne, Ligne, Secteur, etc.
+**Puis-je utiliser Aspose.Cells sans licence ?**  
+Oui, mais avec certaines limitations. Obtenez une licence temporaire ou commerciale pour bénéficier de toutes les fonctionnalités.
 
-4. **Comment modifier le type de série dans un graphique ?**
-   - Modifier le `Type` propriété d'un objet NSeries comme démontré.
+**Quels types de graphiques sont pris en charge par Aspose.Cells ?**  
+Différents types, notamment Colonne, Ligne, Secteur, etc.
 
-5. **Où puis-je trouver la documentation pour Aspose.Cells ?**
-   - Visite [Documentation Aspose](https://reference.aspose.com/cells/net/) pour des guides détaillés et des exemples.
+**Comment modifier le type de série dans un graphique ?**  
+Modifier le `Type` propriété d'un objet NSeries comme démontré.
+
+**Où puis-je trouver la documentation pour Aspose.Cells ?**  
+Visite [Documentation Aspose](https://reference.aspose.com/cells/net/) pour des guides détaillés et des exemples.
 
 ## Ressources
 

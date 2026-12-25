@@ -208,20 +208,20 @@ workbook.Save(outputDir + "outputHowToCreatePieChart.xlsx");
 
 ## 常见问题解答部分
 
-1. **如何安装 Aspose.Cells for .NET？**
-   - 按照设置部分中的说明使用 .NET CLI 或包管理器。
+**如何安装 Aspose.Cells for .NET？**  
+按照设置部分中的说明使用 .NET CLI 或包管理器。
 
-2. **我可以免费使用 Aspose.Cells 吗？**
-   - 可以免费试用，但扩展功能和商业用途需要许可证。
+**我可以免费使用 Aspose.Cells 吗？**  
+可以免费试用，但扩展功能和商业用途需要许可证。
 
-3. **我可以使用 Aspose.Cells 创建哪些图表类型？**
-   - 除了饼图，您还可以使用 Aspose.Cells 创建条形图、折线图、散点图、面积图等。
+**我可以使用 Aspose.Cells 创建哪些图表类型？**  
+除了饼图，您还可以使用 Aspose.Cells 创建条形图、折线图、散点图、面积图等。
 
-4. **如何使用 Aspose.Cells 处理 Excel 中的大型数据集？**
-   - 使用库的高效数据处理功能来有效地管理和处理大型数据集。
+**如何使用 Aspose.Cells 处理 Excel 中的大型数据集？**  
+使用库的高效数据处理功能来有效地管理和处理大型数据集。
 
-5. **Aspose.Cells 是否与所有版本的 .NET 兼容？**
-   - 是的，它与各种 .NET Framework 和 .NET Core 版本兼容。
+**Aspose.Cells 是否与所有版本的 .NET 兼容？**  
+是的，它与各种 .NET Framework 和 .NET Core 版本兼容。
 
 ## 关键词推荐
 - “Aspose.Cells for .NET”

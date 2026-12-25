@@ -122,16 +122,21 @@ foreach (PowerQueryFormula PQF in PQFcoll)
 准备好深入了解了吗？尝试实施这些解决方案，探索 Aspose.Cells 的全部潜力！
 
 ## 常见问题解答部分
-1. **什么是 Aspose.Cells for .NET？**
-   - 一个库，使开发人员能够以编程方式管理 Excel 文件，提供读取、写入和修改电子表格等功能。
-2. **我可以免费使用 Aspose.Cells 吗？**
-   - 您可以使用临时许可证或有限试用版进行尝试。
-3. **支持哪些版本的 .NET？**
-   - Aspose.Cells 支持 .NET Framework 4.6.1+ 和 .NET Core。
-4. **如何使用 Aspose.Cells 处理 Excel 中的大型数据集？**
-   - 使用高效的内存管理方法，例如使用后处理对象。
-5. **Aspose.Cells 适合企业应用吗？**
-   - 是的，它旨在处理复杂的数据处理任务，使其成为企业环境的理想选择。
+
+**什么是 Aspose.Cells for .NET？**  
+一个库，使开发人员能够以编程方式管理 Excel 文件，提供读取、写入和修改电子表格等功能。
+
+**我可以免费使用 Aspose.Cells 吗？**  
+您可以使用临时许可证或有限试用版进行尝试。
+
+**支持哪些版本的 .NET？**  
+Aspose.Cells 支持 .NET Framework 4.6.1+ 和 .NET Core。
+
+**如何使用 Aspose.Cells 处理 Excel 中的大型数据集？**  
+使用高效的内存管理方法，例如使用后处理对象。
+
+**Aspose.Cells 适合企业应用吗？**  
+是的，它旨在处理复杂的数据处理任务，使其成为企业环境的理想选择。
 
 ## 资源
 - [Aspose 文档](https://reference.aspose.com/cells/net/)

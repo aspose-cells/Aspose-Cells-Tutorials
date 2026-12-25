@@ -131,20 +131,20 @@ Aspose.Cells를 사용할 때 성능을 최적화하려면:
 
 ## FAQ 섹션
 
-1. **Aspose.Cells for .NET은 무엇에 사용되나요?** 
-   Aspose.Cells for .NET은 스프레드시트를 프로그래밍 방식으로 읽고, 쓰고, 수정하는 것을 포함하여 Excel 파일을 조작하도록 설계된 라이브러리입니다.
+**Aspose.Cells for .NET은 무엇에 사용되나요?**  
+Aspose.Cells for .NET은 스프레드시트를 프로그래밍 방식으로 읽고, 쓰고, 수정하는 것을 포함하여 Excel 파일을 조작하도록 설계된 라이브러리입니다.
 
-2. **전체 통합 문서가 암호로 보호되어 있는지 어떻게 확인합니까?**
-   사용할 수 있습니다 `Workbook.Settings.Password` 통합 문서 자체에 암호가 설정되어 있는지 확인하세요.
+**전체 통합 문서가 암호로 보호되어 있는지 어떻게 확인합니까?**  
+사용할 수 있습니다 `Workbook.Settings.Password` 통합 문서 자체에 암호가 설정되어 있는지 확인하세요.
 
-3. **Aspose.Cells는 대용량 Excel 파일을 효율적으로 처리할 수 있나요?**
-   네, 최적화된 성능 기술로 대용량 파일을 처리할 수 있습니다.
+**Aspose.Cells는 대용량 Excel 파일을 효율적으로 처리할 수 있나요?**  
+네, 최적화된 성능 기술로 대용량 파일을 처리할 수 있습니다.
 
-4. **다양한 .NET 버전에 대한 지원이 있나요?**
-   Aspose.Cells는 .NET Core 및 .NET Framework를 포함한 다양한 .NET 프레임워크와 호환됩니다.
+**다양한 .NET 버전에 대한 지원이 있나요?**  
+Aspose.Cells는 .NET Core 및 .NET Framework를 포함한 다양한 .NET 프레임워크와 호환됩니다.
 
-5. **Aspose.Cells를 사용한 더 많은 예는 어디에서 볼 수 있나요?**
-   방문하세요 [Aspose 문서](https://reference.aspose.com/cells/net/) 추가적인 사용 사례와 기능을 탐색해보세요.
+**Aspose.Cells를 사용한 더 많은 예는 어디에서 볼 수 있나요?**  
+방문하세요 [Aspose 문서](https://reference.aspose.com/cells/net/) 추가적인 사용 사례와 기능을 탐색해보세요.
 
 ## 자원
 - **선적 서류 비치**: [.NET용 Aspose.Cells 문서](https://reference.aspose.com/cells/net/)

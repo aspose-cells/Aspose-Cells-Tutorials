@@ -141,16 +141,21 @@ Dalam tutorial ini, Anda telah mempelajari cara memuat file Excel, mengakses lem
 **Következő lépések**: Cobalah integrasikan fitur-fitur ini ke dalam aplikasi yang lebih besar atau jelajahi fungsionalitas tambahan yang ditawarkan oleh Aspose.Cells.
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells .NET-hez?**
-   - Pustaka yang canggih untuk mengelola berkas Excel dalam aplikasi .NET.
-2. **Bisakah saya menggunakan Aspose.Cells dengan Java?**
-   - Tutorial ini berfokus pada penggunaan Aspose.Cells untuk .NET, tetapi pustakanya juga mendukung Java.
-3. **Hogyan kezeljem a nagy Excel fájlokat?**
-   - Gunakan aliran dan optimalkan penggunaan memori seperti yang diuraikan dalam bagian pertimbangan kinerja.
-4. **Van az Aspose.Cells ingyenes verziója?**
-   - Versi uji coba tersedia dengan batasan. Pertimbangkan untuk mendapatkan lisensi sementara atau penuh untuk penggunaan lebih lama.
-5. **Hol kaphatok támogatást, ha problémákba ütközöm?**
-   - Látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9) segítségért.
+
+**Mi az Aspose.Cells .NET-hez?**  
+Pustaka yang canggih untuk mengelola berkas Excel dalam aplikasi .NET.
+
+**Bisakah saya menggunakan Aspose.Cells dengan Java?**  
+Tutorial ini berfokus pada penggunaan Aspose.Cells untuk .NET, tetapi pustakanya juga mendukung Java.
+
+**Hogyan kezeljem a nagy Excel fájlokat?**  
+Gunakan aliran dan optimalkan penggunaan memori seperti yang diuraikan dalam bagian pertimbangan kinerja.
+
+**Van az Aspose.Cells ingyenes verziója?**  
+Versi uji coba tersedia dengan batasan. Pertimbangkan untuk mendapatkan lisensi sementara atau penuh untuk penggunaan lebih lama.
+
+**Hol kaphatok támogatást, ha problémákba ütközöm?**  
+Látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9) segítségért.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells .NET dokumentáció](https://reference.aspose.com/cells/net/)

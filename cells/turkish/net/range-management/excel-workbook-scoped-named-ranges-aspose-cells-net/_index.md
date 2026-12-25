@@ -136,16 +136,21 @@ Daha detaylı araştırma için, Excel dosyalarında ek işlevleri otomatikleşt
 - Daha karmaşık projeler için Aspose.Cells'in gelişmiş özelliklerini keşfedin.
 
 ## SSS Bölümü
-1. **Çalışma kitabı kapsamlı adlandırılmış aralık nedir?**
-   Excel çalışma kitabındaki tüm sayfalardan erişilebilen, tutarlı veri referanslarını kolaylaştıran adlandırılmış aralık.
-2. **Formüllerde ve grafiklerde adlandırılmış aralıkları kullanabilir miyim?**
-   Evet, adlandırılmış aralıklar formül sözdizimini basitleştirir ve dinamik güncellemeler için grafiklerde referans alınabilir.
-3. **Mevcut adlandırılmış aralıklarla ilgili çakışmaları nasıl çözerim?**
-   Çakışmaları önlemek için yeni ürün grubunuzun benzersiz bir ada sahip olduğundan emin olun veya mevcut adları güncelleyin.
-4. **Aspose.Cells ücretsiz mi?**
-   Deneme amaçlı geçici lisans mevcuttur ancak uzun süreli kullanım için satın alma gerekmektedir.
-5. **Aspose.Cells hakkında daha fazla kaynağı nerede bulabilirim?**
-   Ziyaret edin [Aspose belgeleri](https://reference.aspose.com/cells/net/) kapsamlı kılavuzlar ve API referansları için.
+
+**Çalışma kitabı kapsamlı adlandırılmış aralık nedir?**  
+Excel çalışma kitabındaki tüm sayfalardan erişilebilen, tutarlı veri referanslarını kolaylaştıran adlandırılmış aralık.
+
+**Formüllerde ve grafiklerde adlandırılmış aralıkları kullanabilir miyim?**  
+Evet, adlandırılmış aralıklar formül sözdizimini basitleştirir ve dinamik güncellemeler için grafiklerde referans alınabilir.
+
+**Mevcut adlandırılmış aralıklarla ilgili çakışmaları nasıl çözerim?**  
+Çakışmaları önlemek için yeni ürün grubunuzun benzersiz bir ada sahip olduğundan emin olun veya mevcut adları güncelleyin.
+
+**Aspose.Cells ücretsiz mi?**  
+Deneme amaçlı geçici lisans mevcuttur ancak uzun süreli kullanım için satın alma gerekmektedir.
+
+**Aspose.Cells hakkında daha fazla kaynağı nerede bulabilirim?**  
+Ziyaret edin [Aspose belgeleri](https://reference.aspose.com/cells/net/) kapsamlı kılavuzlar ve API referansları için.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Cells .NET Belgeleri](https://reference.aspose.com/cells/net/)

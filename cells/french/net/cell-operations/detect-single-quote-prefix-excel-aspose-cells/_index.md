@@ -121,16 +121,21 @@ Vous avez maintenant appris à détecter les valeurs de cellules comportant un p
 **Appel à l'action :** Essayez d’implémenter cette solution dans votre prochain projet pour gérer les valeurs de cellules préfixées de manière transparente !
 
 ## Section FAQ
-1. **Qu'est-ce qu'un préfixe de guillemet simple ?**
-   - Une guillemet simple au début du texte dans Excel l'empêche d'être reconnu comme une formule.
-2. **Comment Aspose.Cells détecte-t-il ces préfixes ?**
-   - Il utilise le `QuotePrefix` propriété dans le style de la cellule pour identifier les valeurs préfixées.
-3. **Puis-je utiliser cette méthode pour des données numériques ?**
-   - Bien que vous puissiez vérifier, les guillemets simples sont généralement utilisés avec du texte pour empêcher Excel de l'interpréter comme une formule.
-4. **Que faire si ma version d'Aspose.Cells est obsolète ?**
-   - Vérifiez les mises à jour via NuGet et assurez-vous de la compatibilité avec la configuration de votre projet.
-5. **Où puis-je trouver plus d’exemples ?**
-   - Visite [Documentation Aspose](https://reference.aspose.com/cells/net/) pour des guides et des tutoriels complets.
+
+**Qu'est-ce qu'un préfixe de guillemet simple ?**  
+Une guillemet simple au début du texte dans Excel l'empêche d'être reconnu comme une formule.
+
+**Comment Aspose.Cells détecte-t-il ces préfixes ?**  
+Il utilise le `QuotePrefix` propriété dans le style de la cellule pour identifier les valeurs préfixées.
+
+**Puis-je utiliser cette méthode pour des données numériques ?**  
+Bien que vous puissiez vérifier, les guillemets simples sont généralement utilisés avec du texte pour empêcher Excel de l'interpréter comme une formule.
+
+**Que faire si ma version d'Aspose.Cells est obsolète ?**  
+Vérifiez les mises à jour via NuGet et assurez-vous de la compatibilité avec la configuration de votre projet.
+
+**Où puis-je trouver plus d’exemples ?**  
+Visite [Documentation Aspose](https://reference.aspose.com/cells/net/) pour des guides et des tutoriels complets.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/cells/net/)

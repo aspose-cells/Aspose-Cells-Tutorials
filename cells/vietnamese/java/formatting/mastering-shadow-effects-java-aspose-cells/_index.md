@@ -137,16 +137,20 @@ Bây giờ bạn đã biết cách áp dụng hiệu ứng đổ bóng bằng As
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để áp dụng hiệu ứng đổ bóng cho nhiều hình dạng?**
-   - Lặp qua bộ sưu tập hình dạng và áp dụng `ShadowEffect` với mỗi hình dạng.
-2. **Tôi có thể điều chỉnh màu bóng đổ trong Aspose.Cells không?**
-   - Vâng, sử dụng `setColor()` phương pháp trên `ShadowEffect`.
-3. **Phải làm sao nếu bảng tính của tôi không lưu đúng cách sau khi áp dụng hiệu ứng?**
-   - Đảm bảo đường dẫn tệp của bạn chính xác và bạn có quyền ghi.
-4. **Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả bằng Aspose.Cells?**
-   - Sử dụng các kỹ thuật tiết kiệm bộ nhớ như xử lý dữ liệu trực tuyến.
-5. **Có thể áp dụng các hiệu ứng hình ảnh khác bằng Aspose.Cells không?**
-   - Chắc chắn rồi! Khám phá các hiệu ứng tô màu chuyển sắc, hiệu ứng 3D và nhiều hơn nữa trong [Tài liệu Aspose](https://reference.aspose.com/cells/java/).
+**Làm thế nào để áp dụng hiệu ứng đổ bóng cho nhiều hình dạng?**  
+Lặp qua bộ sưu tập hình dạng và áp dụng `ShadowEffect` với mỗi hình dạng.
+
+**Tôi có thể điều chỉnh màu bóng đổ trong Aspose.Cells không?**  
+Vâng, sử dụng `setColor()` phương pháp trên `ShadowEffect`.
+
+**Phải làm sao nếu bảng tính của tôi không lưu đúng cách sau khi áp dụng hiệu ứng?**  
+Đảm bảo đường dẫn tệp của bạn chính xác và bạn có quyền ghi.
+
+**Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả bằng Aspose.Cells?**  
+Sử dụng các kỹ thuật tiết kiệm bộ nhớ như xử lý dữ liệu trực tuyến.
+
+**Có thể áp dụng các hiệu ứng hình ảnh khác bằng Aspose.Cells không?**  
+Chắc chắn rồi! Khám phá các hiệu ứng tô màu chuyển sắc, hiệu ứng 3D và nhiều hơn nữa trong [Tài liệu Aspose](https://reference.aspose.com/cells/java/).
 
 ## Tài nguyên
 

@@ -113,16 +113,20 @@ using (FileStream fstream = new FileStream(dataDir + "Book2.xls", FileMode.Open)
 
 ## 常見問題部分
 
-1. **如何有效率地處理大型 Excel 文件？**
-   - 在處理大檔案時使用串流有效地管理記憶體使用情況。
-2. **我可以將 Aspose.Cells 用於商業項目嗎？**
-   - 是的，但是您需要購買許可證才能在商業應用程式中使用全部功能。
-3. **使用 Aspose.Cells 串流有什麼好處？**
-   - 流允許高效的文件處理，而無需一次性將整個內容加載到記憶體中。
-4. **我是否需要特殊配置才能在 .NET Core 中使用 Aspose.Cells？**
-   - 確保相容性，但通常情況下，Aspose.Cells 可在 .NET Framework 和 .NET Core 環境中無縫運作。
-5. **在哪裡可以找到更多使用 Aspose.Cells 的範例？**
-   - 訪問 [Aspose 文檔](https://reference.aspose.com/cells/net/) 以獲得全面的指南和程式碼範例。
+**如何有效率地處理大型 Excel 文件？**  
+在處理大檔案時使用串流有效地管理記憶體使用情況。
+
+**我可以將 Aspose.Cells 用於商業項目嗎？**  
+是的，但是您需要購買許可證才能在商業應用程式中使用全部功能。
+
+**使用 Aspose.Cells 串流有什麼好處？**  
+流允許高效的文件處理，而無需一次性將整個內容加載到記憶體中。
+
+**我是否需要特殊配置才能在 .NET Core 中使用 Aspose.Cells？**  
+確保相容性，但通常情況下，Aspose.Cells 可在 .NET Framework 和 .NET Core 環境中無縫運作。
+
+**在哪裡可以找到更多使用 Aspose.Cells 的範例？**  
+訪問 [Aspose 文檔](https://reference.aspose.com/cells/net/) 以獲得全面的指南和程式碼範例。
 
 ## 資源
 - [文件](https://reference.aspose.com/cells/net/)

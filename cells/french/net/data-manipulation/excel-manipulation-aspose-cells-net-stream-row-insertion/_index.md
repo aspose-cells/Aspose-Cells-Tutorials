@@ -183,16 +183,20 @@ Essayez d’implémenter ces solutions dans vos projets et voyez la différence 
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Cells ?**
-   - Une bibliothèque puissante pour la manipulation de fichiers Excel dans les applications .NET, permettant des opérations complexes en toute simplicité.
-2. **Comment démarrer avec Aspose.Cells ?**
-   - Installez via NuGet et suivez notre guide de configuration détaillé.
-3. **Puis-je utiliser Aspose.Cells gratuitement ?**
-   - Oui, une version d'essai est disponible. Pour un accès complet, pensez à acheter ou à obtenir une licence temporaire.
-4. **Quels sont les principaux avantages de l’utilisation d’Aspose.Cells ?**
-   - Il offre des capacités complètes de manipulation Excel avec des performances et une fiabilité élevées.
-5. **Existe-t-il des limitations en termes de formats de fichiers ?**
-   - Prend en charge plusieurs formats Excel, notamment XLS, XLSX et CSV, entre autres.
+**Qu'est-ce qu'Aspose.Cells ?**  
+Une bibliothèque puissante pour la manipulation de fichiers Excel dans les applications .NET, permettant des opérations complexes en toute simplicité.
+
+**Comment démarrer avec Aspose.Cells ?**  
+Installez via NuGet et suivez notre guide de configuration détaillé.
+
+**Puis-je utiliser Aspose.Cells gratuitement ?**  
+Oui, une version d'essai est disponible. Pour un accès complet, pensez à acheter ou à obtenir une licence temporaire.
+
+**Quels sont les principaux avantages de l’utilisation d’Aspose.Cells ?**  
+Il offre des capacités complètes de manipulation Excel avec des performances et une fiabilité élevées.
+
+**Existe-t-il des limitations en termes de formats de fichiers ?**  
+Prend en charge plusieurs formats Excel, notamment XLS, XLSX et CSV, entre autres.
 
 ## Ressources
 

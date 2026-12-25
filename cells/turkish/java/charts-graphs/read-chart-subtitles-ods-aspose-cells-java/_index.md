@@ -123,16 +123,21 @@ Bu eğitimde, bir ODS dosyasından grafik altyazılarının nasıl çıkarılaca
 Aspose.Cells'in yeteneklerini daha fazla keşfetmek için hücre biçimlendirme ve veri işleme gibi daha gelişmiş özelliklere göz atmayı düşünün.
 
 ## SSS Bölümü
-1. **Ya grafiğimin birden fazla alt başlığı varsa?**
-   - Her altyazıya, ilgili dizinlerini kullanarak erişin `chart.getSubTitle().get(index).getText()`.
-2. **Farklı kodlamalara sahip ODS dosyalarını nasıl işlerim?**
-   - Aspose.Cells çeşitli dosya kodlamalarını sorunsuz bir şekilde işler, ancak en iyi sonuçlar için ortam ayarlarınızın dosyanın kodlamasıyla eşleştiğinden emin olun.
-3. **Bu bir web uygulamasına entegre edilebilir mi?**
-   - Evet, Aspose.Cells kullanarak ODS dosyalarını işleyen ve gerekli verileri ön ucunuza döndüren bir arka uç hizmeti kurarak entegre edin.
-4. **Java'da ODS dosyalarını işlemek için Aspose.Cells'e alternatifler nelerdir?**
-   - Apache POI, ODS formatlarını destekleyen bir diğer kütüphanedir ancak Aspose.Cells ile sunulan kapsamlı özellikleri sunmayabilir.
-5. **Aspose.Cells ile ilgili yaygın hataları nasıl giderebilirim?**
-   - Kontrol et [Aspose forumu](https://forum.aspose.com/c/cells/9) Çözümler için ve bağımlılıklarınızın doğru şekilde yapılandırıldığından emin olun.
+
+**Ya grafiğimin birden fazla alt başlığı varsa?**  
+Her altyazıya, ilgili dizinlerini kullanarak erişin `chart.getSubTitle().get(index).getText()`.
+
+**Farklı kodlamalara sahip ODS dosyalarını nasıl işlerim?**  
+Aspose.Cells çeşitli dosya kodlamalarını sorunsuz bir şekilde işler, ancak en iyi sonuçlar için ortam ayarlarınızın dosyanın kodlamasıyla eşleştiğinden emin olun.
+
+**Bu bir web uygulamasına entegre edilebilir mi?**  
+Evet, Aspose.Cells kullanarak ODS dosyalarını işleyen ve gerekli verileri ön ucunuza döndüren bir arka uç hizmeti kurarak entegre edin.
+
+**Java'da ODS dosyalarını işlemek için Aspose.Cells'e alternatifler nelerdir?**  
+Apache POI, ODS formatlarını destekleyen bir diğer kütüphanedir ancak Aspose.Cells ile sunulan kapsamlı özellikleri sunmayabilir.
+
+**Aspose.Cells ile ilgili yaygın hataları nasıl giderebilirim?**  
+Kontrol et [Aspose forumu](https://forum.aspose.com/c/cells/9) Çözümler için ve bağımlılıklarınızın doğru şekilde yapılandırıldığından emin olun.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/cells/java/)

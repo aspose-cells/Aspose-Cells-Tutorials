@@ -160,20 +160,20 @@ book.save(outDir + "/SetSimpleFormulaNamedRange_out.xlsx");
 
 ## 常见问题解答部分
 
-1. **如何更新命名范围？**
-   - 访问 `Name` 对象使用 `getNames().get(index)` 并修改其 `RefersTo` 财产。
-   
-2. **命名范围可以跨越多个单元格吗？**
-   - 是的，你可以设置 `RefersTo` 到单元格区域，例如 `"=Sheet1!$A$3:$B$10"`。
+**如何更新命名范围？**  
+访问 `Name` 对象使用 `getNames().get(index)` 并修改其 `RefersTo` 财产。
 
-3. **如果我的公式没有自动更新怎么办？**
-   - 确保您拨打 `book.calculateFormula()` 设置值或公式后。
+**命名范围可以跨越多个单元格吗？**  
+是的，你可以设置 `RefersTo` 到单元格区域，例如 `"=Sheet1!$A$3:$B$10"`。
 
-4. **如何删除命名范围？**
-   - 使用 `worksheets.getNames().remove(index)` 在哪里 `index` 是集合中命名范围的位置。
+**如果我的公式没有自动更新怎么办？**  
+确保您拨打 `book.calculateFormula()` 设置值或公式后。
 
-5. **命名范围的数量有限制吗？**
-   - 虽然技术上受到限制，但实际限制取决于工作簿的复杂性和大小。
+**如何删除命名范围？**  
+使用 `worksheets.getNames().remove(index)` 在哪里 `index` 是集合中命名范围的位置。
+
+**命名范围的数量有限制吗？**  
+虽然技术上受到限制，但实际限制取决于工作簿的复杂性和大小。
 
 ## 资源
 

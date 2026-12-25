@@ -163,16 +163,21 @@ Seguendo questa guida, hai imparato come sbloccare colonne, bloccare righe e pro
 Per esplorare ulteriormente le potenzialità di Aspose.Cells, valuta l'opportunità di approfondire funzionalità più avanzate come la creazione di grafici o la conversione di PDF. Implementa queste soluzioni nei tuoi progetti oggi stesso!
 
 ## Sezione FAQ
-1. **Come faccio a sbloccare una colonna specifica invece di tutte?**
-   - Adattare la condizione del ciclo per indirizzare colonne specifiche in base ai loro indici.
-2. **Posso applicare la formattazione condizionale quando sblocco le celle?**
-   - Sì, puoi utilizzare le avanzate opzioni di stile di Aspose.Cells insieme allo sblocco delle celle.
-3. **Quali sono le differenze tra `ProtectionType` impostazioni?**
-   - Ogni tipo limita azioni diverse (ad esempio, modifica del contenuto anziché inserimento di righe).
-4. **Come posso ottimizzare l'utilizzo della memoria con cartelle di lavoro di grandi dimensioni?**
-   - Implementare tecniche di caricamento differito e smaltire gli oggetti quando non vengono utilizzati.
-5. **Esiste un modo per applicare la protezione senza modificare gli stili delle celle?**
-   - Utilizzare il `Protect` metodo direttamente sugli oggetti del foglio di lavoro, ignorando le modifiche di stile.
+
+**Come faccio a sbloccare una colonna specifica invece di tutte?**  
+Adattare la condizione del ciclo per indirizzare colonne specifiche in base ai loro indici.
+
+**Posso applicare la formattazione condizionale quando sblocco le celle?**  
+Sì, puoi utilizzare le avanzate opzioni di stile di Aspose.Cells insieme allo sblocco delle celle.
+
+**Quali sono le differenze tra `ProtectionType` impostazioni?**  
+Ogni tipo limita azioni diverse (ad esempio, modifica del contenuto anziché inserimento di righe).
+
+**Come posso ottimizzare l'utilizzo della memoria con cartelle di lavoro di grandi dimensioni?**  
+Implementare tecniche di caricamento differito e smaltire gli oggetti quando non vengono utilizzati.
+
+**Esiste un modo per applicare la protezione senza modificare gli stili delle celle?**  
+Utilizzare il `Protect` metodo direttamente sugli oggetti del foglio di lavoro, ignorando le modifiche di stile.
 
 ## Risorse
 Per ulteriori letture e risorse:

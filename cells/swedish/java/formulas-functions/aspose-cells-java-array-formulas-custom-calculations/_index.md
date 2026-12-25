@@ -211,16 +211,21 @@ Du har nu bemästrat hur du ställer in matrisformler, tillämpar talstilar, anp
 Redo att ta nästa steg? Fördjupa dig i mer avancerade ämnen eller integrera dessa lösningar i dina nuvarande projekt!
 
 ## FAQ-sektion
-1. **Vad är en arrayformel i Excel?**
-   - Matrisformler utför flera beräkningar på ett eller flera objekt i ett område.
-2. **Hur använder jag numeriska stilar med Aspose.Cells?**
-   - Använd `setNumber` metod på en cells formateringsobjekt för att formatera den.
-3. **Kan jag anpassa beräkningslogik med Aspose.Cells?**
-   - Ja, genom att konfigurera anpassade funktioner och använda `CalculationOptions`.
-4. **Vilka är fördelarna med manuellt beräkningsläge?**
-   - Det förbättrar prestandan genom att förhindra onödiga omberäkningar.
-5. **Hur sparar jag en arbetsbok som PDF med hjälp av Aspose.Cells?**
-   - Använd `save` metod med lämplig filändelse (`.pdf`).
+
+**Vad är en arrayformel i Excel?**  
+Matrisformler utför flera beräkningar på ett eller flera objekt i ett område.
+
+**Hur använder jag numeriska stilar med Aspose.Cells?**  
+Använd `setNumber` metod på en cells formateringsobjekt för att formatera den.
+
+**Kan jag anpassa beräkningslogik med Aspose.Cells?**  
+Ja, genom att konfigurera anpassade funktioner och använda `CalculationOptions`.
+
+**Vilka är fördelarna med manuellt beräkningsläge?**  
+Det förbättrar prestandan genom att förhindra onödiga omberäkningar.
+
+**Hur sparar jag en arbetsbok som PDF med hjälp av Aspose.Cells?**  
+Använd `save` metod med lämplig filändelse (`.pdf`).
 
 ## Resurser
 - [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/java/)

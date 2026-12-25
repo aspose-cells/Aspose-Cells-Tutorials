@@ -160,16 +160,20 @@ Daha fazlasını üstlenmeye hazır mısınız? Bu çözümü bir sonraki projen
 
 ## SSS Bölümü
 
-1. **Maven kullanarak Java için Aspose.Cells'i nasıl yüklerim?**  
-   Yukarıda verilen bağımlılık kod parçacığını şuraya ekleyin: `pom.xml`.
-2. **Aspose.Cells'de 'ListObject' nedir?**  
-   ListObject, Excel çalışma sayfasındaki bir tabloyu veya listeyi temsil eder.
-3. **Bir çalışma kitabındaki birden fazla tabloyu değiştirebilir miyim?**  
-   Evet, yineleyin `worksheet.getListObjects()` her tabloya erişmek ve değişiklik yapmak için.
-4. **Büyük çalışma kitaplarını nasıl verimli bir şekilde yönetebilirim?**  
-   Mümkün olduğunca Java'nın çöp toplama özelliğini kullanın ve verileri parçalar halinde işleyin.
-5. **Java için Aspose.Cells hakkında daha fazla dokümanı nerede bulabilirim?**  
-   Ziyaret edin [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/java/) kapsamlı kılavuzlar ve API referansları için.
+**Maven kullanarak Java için Aspose.Cells'i nasıl yüklerim?**  
+Yukarıda verilen bağımlılık kod parçacığını şuraya ekleyin: `pom.xml`.
+
+**Aspose.Cells'de 'ListObject' nedir?**  
+ListObject, Excel çalışma sayfasındaki bir tabloyu veya listeyi temsil eder.
+
+**Bir çalışma kitabındaki birden fazla tabloyu değiştirebilir miyim?**  
+Evet, yineleyin `worksheet.getListObjects()` her tabloya erişmek ve değişiklik yapmak için.
+
+**Büyük çalışma kitaplarını nasıl verimli bir şekilde yönetebilirim?**  
+Mümkün olduğunca Java'nın çöp toplama özelliğini kullanın ve verileri parçalar halinde işleyin.
+
+**Java için Aspose.Cells hakkında daha fazla dokümanı nerede bulabilirim?**  
+Ziyaret edin [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/java/) kapsamlı kılavuzlar ve API referansları için.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/cells/java/)

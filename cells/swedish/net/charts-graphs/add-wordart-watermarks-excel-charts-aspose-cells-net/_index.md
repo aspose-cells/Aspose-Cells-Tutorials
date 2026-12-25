@@ -166,16 +166,20 @@ den här handledningen utforskade vi hur man lägger till WordArt-vattenstämpla
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Cells för .NET?**
-   - Ett bibliotek som låter utvecklare skapa, manipulera och konvertera Excel-filer i .NET-applikationer.
-2. **Hur kan jag få en tillfällig licens för Aspose.Cells?**
-   - Besök [Aspose webbplats](https://purchase.aspose.com/temporary-license/) att ansöka om ett tillfälligt körkort.
-3. **Kan jag lägga till vattenstämplar i flera diagram samtidigt?**
-   - Ja, loopa igenom diagrammen i ditt kalkylblad och använd liknande kodavsnitt på varje diagram.
-4. **Vilka format stöder Aspose.Cells för att spara filer?**
-   - Den stöder olika Excel-filformat som XLSX, XLS, CSV, bland andra.
-5. **Hur säkerställer jag att mitt vattenmärke är synligt men inte påträngande?**
-   - Justera genomskinligheten och teckenstorleken för WordArt-objektet för att uppnå en balans mellan synlighet och subtilitet.
+**Vad är Aspose.Cells för .NET?**  
+Ett bibliotek som låter utvecklare skapa, manipulera och konvertera Excel-filer i .NET-applikationer.
+
+**Hur kan jag få en tillfällig licens för Aspose.Cells?**  
+Besök [Aspose webbplats](https://purchase.aspose.com/temporary-license/) att ansöka om ett tillfälligt körkort.
+
+**Kan jag lägga till vattenstämplar i flera diagram samtidigt?**  
+Ja, loopa igenom diagrammen i ditt kalkylblad och använd liknande kodavsnitt på varje diagram.
+
+**Vilka format stöder Aspose.Cells för att spara filer?**  
+Den stöder olika Excel-filformat som XLSX, XLS, CSV, bland andra.
+
+**Hur säkerställer jag att mitt vattenmärke är synligt men inte påträngande?**  
+Justera genomskinligheten och teckenstorleken för WordArt-objektet för att uppnå en balans mellan synlighet och subtilitet.
 
 ## Resurser
 - [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/)

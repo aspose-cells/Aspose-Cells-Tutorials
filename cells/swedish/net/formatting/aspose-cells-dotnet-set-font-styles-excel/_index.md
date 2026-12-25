@@ -144,20 +144,20 @@ Redo att förbättra dina Excel-filer? Börja experimentera med Aspose.Cells ida
 
 ## FAQ-sektion
 
-1. **Vad används Aspose.Cells för .NET till?**
-   - Det är ett bibliotek utformat för att skapa, modifiera och konvertera Excel-kalkylblad programmatiskt.
+**Vad används Aspose.Cells för .NET till?**  
+Det är ett bibliotek utformat för att skapa, modifiera och konvertera Excel-kalkylblad programmatiskt.
 
-2. **Kan jag ändra andra teckensnitt än fetstil?**
-   - Ja! Du kan ändra olika aspekter som färg, storlek och kursiv stil med liknande metoder.
+**Kan jag ändra andra teckensnitt än fetstil?**  
+Ja! Du kan ändra olika aspekter som färg, storlek och kursiv stil med liknande metoder.
 
-3. **Hur använder jag flera stilar på olika celler samtidigt?**
-   - Gå igenom önskat cellområde och använd dina stilinställningar individuellt eller i bulk.
+**Hur använder jag flera stilar på olika celler samtidigt?**  
+Gå igenom önskat cellområde och använd dina stilinställningar individuellt eller i bulk.
 
-4. **Är Aspose.Cells kompatibelt med alla versioner av Excel?**
-   - Den stöder ett brett spektrum, från Excel 97/2000 till nyare format som XLSX.
+**Är Aspose.Cells kompatibelt med alla versioner av Excel?**  
+Den stöder ett brett spektrum, från Excel 97/2000 till nyare format som XLSX.
 
-5. **Var kan jag hitta fler resurser om Aspose.Cells för .NET?**
-   - Kolla in [officiell dokumentation](https://reference.aspose.com/cells/net/) och communityforum för detaljerade guider och support.
+**Var kan jag hitta fler resurser om Aspose.Cells för .NET?**  
+Kolla in [officiell dokumentation](https://reference.aspose.com/cells/net/) och communityforum för detaljerade guider och support.
 
 ## Resurser
 - **Dokumentation**Omfattande guide till användning av Aspose.Cells-funktioner. [Besök här](https://reference.aspose.com/cells/net/)

@@ -144,16 +144,21 @@ Ebben az oktatóanyagban megtanultad, hogyan automatizálhatod az Excel-munkafü
 **Cselekvésre való felhívás:** Alkalmazd ezeket a megoldásokat a következő projektedben, hogy első kézből tapasztald meg erőteljes hatásukat!
 
 ## GYIK szekció
-1. **Hogyan integrálhatom az Aspose.Cells-t más rendszerekkel?**
-   - Használjon API-kat adatbázis-kapcsolathoz vagy felhőalapú tárhelyintegrációhoz.
-2. **Milyen rendszerkövetelmények szükségesek az Aspose.Cells használatához?**
-   - .NET Framework 4.0+ szükséges, valamint egy kompatibilis IDE, például a Visual Studio.
-3. **Létrehozhatok pivot táblákat az Aspose.Cells segítségével?**
-   - Igen, a pivot táblák programozottan létrehozhatók és módosíthatók.
-4. **Hogyan kezeli az Aspose.Cells a nagy adathalmazokat?**
-   - Hatékonyan kezeli a memóriahasználatot, de nagyon nagy fájlok esetén figyelembe veszi a folyamatos adatfeldolgozást.
-5. **Van támogatás az egyéni diagramtípusokhoz?**
-   - A standard diagramok alapból támogatottak, és széleskörű testreszabási lehetőségek állnak rendelkezésre.
+
+**Hogyan integrálhatom az Aspose.Cells-t más rendszerekkel?**  
+Használjon API-kat adatbázis-kapcsolathoz vagy felhőalapú tárhelyintegrációhoz.
+
+**Milyen rendszerkövetelmények szükségesek az Aspose.Cells használatához?**  
+.NET Framework 4.0+ szükséges, valamint egy kompatibilis IDE, például a Visual Studio.
+
+**Létrehozhatok pivot táblákat az Aspose.Cells segítségével?**  
+Igen, a pivot táblák programozottan létrehozhatók és módosíthatók.
+
+**Hogyan kezeli az Aspose.Cells a nagy adathalmazokat?**  
+Hatékonyan kezeli a memóriahasználatot, de nagyon nagy fájlok esetén figyelembe veszi a folyamatos adatfeldolgozást.
+
+**Van támogatás az egyéni diagramtípusokhoz?**  
+A standard diagramok alapból támogatottak, és széleskörű testreszabási lehetőségek állnak rendelkezésre.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

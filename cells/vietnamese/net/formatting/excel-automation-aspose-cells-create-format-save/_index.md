@@ -172,20 +172,20 @@ Trong suốt hướng dẫn này, bạn đã học cách tạo sổ làm việc 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để tôi có được giấy phép tạm thời cho Aspose.Cells?**
-   Ghé thăm [trang giấy phép tạm thời](https://purchase.aspose.com/temporary-license/) để áp dụng.
+**Làm thế nào để tôi có được giấy phép tạm thời cho Aspose.Cells?**  
+Ghé thăm [trang giấy phép tạm thời](https://purchase.aspose.com/temporary-license/) để áp dụng.
 
-2. **Tôi có thể sử dụng Aspose.Cells với .NET Core hoặc .NET 5/6 không?**
-   Có, Aspose.Cells hỗ trợ .NET Standard, do đó tương thích với .NET Core và các phiên bản mới hơn.
+**Tôi có thể sử dụng Aspose.Cells với .NET Core hoặc .NET 5/6 không?**  
+Có, Aspose.Cells hỗ trợ .NET Standard, do đó tương thích với .NET Core và các phiên bản mới hơn.
 
-3. **Sự khác biệt giữa thang màu hai màu và ba màu trong định dạng có điều kiện là gì?**
-   Thang màu hai màu sử dụng độ dốc giữa hai màu, trong khi thang màu ba màu bao gồm một màu trung gian để biểu diễn giá trị trung bình.
+**Sự khác biệt giữa thang màu hai màu và ba màu trong định dạng có điều kiện là gì?**  
+Thang màu hai màu sử dụng độ dốc giữa hai màu, trong khi thang màu ba màu bao gồm một màu trung gian để biểu diễn giá trị trung bình.
 
-4. **Làm thế nào để khắc phục lỗi trong quá trình lưu bảng tính?**
-   Đảm bảo đường dẫn tệp chính xác, kiểm tra quyền ghi vào thư mục đầu ra và xác minh rằng giấy phép Aspose.Cells của bạn hợp lệ.
+**Làm thế nào để khắc phục lỗi trong quá trình lưu bảng tính?**  
+Đảm bảo đường dẫn tệp chính xác, kiểm tra quyền ghi vào thư mục đầu ra và xác minh rằng giấy phép Aspose.Cells của bạn hợp lệ.
 
-5. **Tôi có thể tìm thấy sự hỗ trợ của cộng đồng ở đâu nếu gặp sự cố với Aspose.Cells?**
-   Các [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9) là nguồn tài nguyên tuyệt vời để khắc phục sự cố và nhận được mẹo từ cả nhà phát triển và nhóm Aspose.
+**Tôi có thể tìm thấy sự hỗ trợ của cộng đồng ở đâu nếu gặp sự cố với Aspose.Cells?**  
+Các [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9) là nguồn tài nguyên tuyệt vời để khắc phục sự cố và nhận được mẹo từ cả nhà phát triển và nhóm Aspose.
 
 ## Tài nguyên
 - **Tài liệu**: Hướng dẫn toàn diện và tài liệu tham khảo API tại [Tài liệu Aspose](https://reference.aspose.com/cells/net/)

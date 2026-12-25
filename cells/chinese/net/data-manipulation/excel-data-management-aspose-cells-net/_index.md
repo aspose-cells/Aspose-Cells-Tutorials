@@ -123,16 +123,21 @@ Aspose.Cells for .NET可以集成到各种实际场景中：
 为了进一步探索 Aspose.Cells 的功能，请考虑深入研究其 [文档](https://reference.aspose.com/cells/net/) 或尝试其库中提供的更高级的功能。
 
 ## 常见问题解答部分
-1. **如何使用 Aspose.Cells 处理大型数据集？**
-   - 使用批量操作并谨慎管理资源以优化性能。
-2. **我可以免费使用 Aspose.Cells 吗？**
-   - 是的，可以免费试用，但您可能需要许可证才能延长使用时间。
-3. **Aspose.Cells 支持哪些文件格式？**
-   - 它支持各种格式，包括 XLSX、ODS 和 CSV。
-4. **如何处理 Aspose.Cells 的许可问题？**
-   - 按照步骤从他们的网站获取临时或完整许可证。
-5. **如果遇到问题，我可以在哪里找到支持？**
-   - 访问 [Aspose 支持论坛](https://forum.aspose.com/c/cells/9) 寻求帮助。
+
+**如何使用 Aspose.Cells 处理大型数据集？**  
+使用批量操作并谨慎管理资源以优化性能。
+
+**我可以免费使用 Aspose.Cells 吗？**  
+是的，可以免费试用，但您可能需要许可证才能延长使用时间。
+
+**Aspose.Cells 支持哪些文件格式？**  
+它支持各种格式，包括 XLSX、ODS 和 CSV。
+
+**如何处理 Aspose.Cells 的许可问题？**  
+按照步骤从他们的网站获取临时或完整许可证。
+
+**如果遇到问题，我可以在哪里找到支持？**  
+访问 [Aspose 支持论坛](https://forum.aspose.com/c/cells/9) 寻求帮助。
 
 ## 资源
 - [文档](https://reference.aspose.com/cells/net/)

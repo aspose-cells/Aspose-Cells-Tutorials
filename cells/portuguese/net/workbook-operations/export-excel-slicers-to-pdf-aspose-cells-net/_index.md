@@ -76,16 +76,22 @@ Neste tutorial, abordamos as etapas essenciais para exportar segmentações do E
 - Experimente diferentes formatos de arquivo suportados pelo Aspose.Cells.
 Pronto para começar a implementar? Experimente a solução hoje mesmo e veja como ela pode aumentar sua produtividade!
 ## Seção de perguntas frequentes
-1. **Posso usar o Aspose.Cells gratuitamente?**
-   - Sim, você pode começar com um teste gratuito. Para recursos estendidos, considere comprar ou obter uma licença temporária.
-2. **O Aspose.Cells é compatível com todas as versões do Excel?**
-   - O Aspose.Cells suporta vários formatos do Excel, incluindo .xlsx e versões mais antigas como .xls.
-3. **Como lidar com arquivos grandes do Excel de forma eficiente?**
-   - Otimize o manuseio de arquivos usando caminhos de diretório eficientes e gerenciando o uso de memória adequadamente.
-4. **Posso personalizar o PDF exportado?**
-   - Embora este tutorial se concentre na exportação direta, o Aspose.Cells oferece opções de personalização por meio de sua extensa API.
-5. **Onde posso encontrar mais recursos para o Aspose.Cells?**
-   - Explorar [Documentação do Aspose](https://reference.aspose.com/cells/net/) e fóruns de suporte para orientação detalhada.
+
+**Posso usar o Aspose.Cells gratuitamente?**  
+Sim, você pode começar com um teste gratuito. Para recursos estendidos, considere comprar ou obter uma licença temporária.
+
+**O Aspose.Cells é compatível com todas as versões do Excel?**  
+O Aspose.Cells suporta vários formatos do Excel, incluindo .xlsx e versões mais antigas como .xls.
+
+**Como lidar com arquivos grandes do Excel de forma eficiente?**  
+Otimize o manuseio de arquivos usando caminhos de diretório eficientes e gerenciando o uso de memória adequadamente.
+
+**Posso personalizar o PDF exportado?**  
+Embora este tutorial se concentre na exportação direta, o Aspose.Cells oferece opções de personalização por meio de sua extensa API.
+
+**Onde posso encontrar mais recursos para o Aspose.Cells?**  
+Explorar [Documentação do Aspose](https://reference.aspose.com/cells/net/) e fóruns de suporte para orientação detalhada.
+
 ## Recursos
 - **Documentação**: [Documentação do Aspose.Cells .NET](https://reference.aspose.com/cells/net/)
 - **Download**: [Lançamentos do Aspose.Cells](https://releases.aspose.com/cells/net/)

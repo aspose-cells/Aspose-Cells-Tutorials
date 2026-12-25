@@ -162,20 +162,20 @@ Excel'de Aspose.Cells ile iş parçacıklı yorumları düzenlemek iş birliğin
 
 ## SSS Bölümü
 
-1. **Aspose.Cells'i konu anlatımlarını düzenlemek için kullanmanın avantajı nedir?**
-   - Tekrarlanan görevleri otomatikleştirir, manuel düzenlemelere kıyasla zamandan tasarruf sağlar ve hataları azaltır.
-   
-2. **Birden fazla yorum dizisini aynı anda düzenleyebilir miyim?**
-   - Bu eğitim tek hücreli yorumlara odaklansa da, benzer mantığı uygulamak için hücreler veya çalışma sayfaları arasında geçiş yapabilirsiniz.
+**Aspose.Cells'i konu anlatımlarını düzenlemek için kullanmanın avantajı nedir?**  
+Tekrarlanan görevleri otomatikleştirir, manuel düzenlemelere kıyasla zamandan tasarruf sağlar ve hataları azaltır.
 
-3. **Aspose.Cells .NET tüm Excel dosya formatlarıyla uyumlu mudur?**
-   - Evet, XLSX, XLS ve CSV gibi çeşitli formatları destekler.
-   
-4. **Ticari bir uygulama için lisanslamayı nasıl hallederim?**
-   - Tam lisansı şu şekilde satın alın: [Aspose satın alma sayfası](https://purchase.aspose.com/buy).
+**Birden fazla yorum dizisini aynı anda düzenleyebilir miyim?**  
+Bu eğitim tek hücreli yorumlara odaklansa da, benzer mantığı uygulamak için hücreler veya çalışma sayfaları arasında geçiş yapabilirsiniz.
 
-5. **Ya farklı Excel sürümlerine sahip kullanıcılar tarafından, konu başlıkları halinde sıralanmış yorumlarıma erişilmesi gerekirse?**
-   - Aspose.Cells, tutarlı işlevsellik sunarak çeşitli Excel sürümleri arasında uyumluluğu garanti eder.
+**Aspose.Cells .NET tüm Excel dosya formatlarıyla uyumlu mudur?**  
+Evet, XLSX, XLS ve CSV gibi çeşitli formatları destekler.
+
+**Ticari bir uygulama için lisanslamayı nasıl hallederim?**  
+Tam lisansı şu şekilde satın alın: [Aspose satın alma sayfası](https://purchase.aspose.com/buy).
+
+**Ya farklı Excel sürümlerine sahip kullanıcılar tarafından, konu başlıkları halinde sıralanmış yorumlarıma erişilmesi gerekirse?**  
+Aspose.Cells, tutarlı işlevsellik sunarak çeşitli Excel sürümleri arasında uyumluluğu garanti eder.
 
 ## Kaynaklar
 

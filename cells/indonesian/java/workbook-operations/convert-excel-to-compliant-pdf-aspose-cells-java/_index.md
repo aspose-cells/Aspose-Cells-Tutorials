@@ -176,17 +176,17 @@ Siap untuk mempraktikkan apa yang telah Anda pelajari? Cobalah menerapkan solusi
 
 ## GYIK szekció
 
-1. **Apa itu kepatuhan PDF/A?**
-   - Kepatuhan PDF/A memastikan bahwa dokumen memenuhi standar untuk penyimpanan jangka panjang, membuatnya cocok untuk diarsipkan.
+**Apa itu kepatuhan PDF/A?**  
+Kepatuhan PDF/A memastikan bahwa dokumen memenuhi standar untuk penyimpanan jangka panjang, membuatnya cocok untuk diarsipkan.
 
-2. **Bisakah saya mengonversi beberapa file Excel sekaligus menggunakan Aspose.Cells?**
-   - Ya, Anda dapat melakukan pengulangan melalui direktori file Excel dan menerapkan logika konversi yang sama pada setiap file.
+**Bisakah saya mengonversi beberapa file Excel sekaligus menggunakan Aspose.Cells?**  
+Ya, Anda dapat melakukan pengulangan melalui direktori file Excel dan menerapkan logika konversi yang sama pada setiap file.
 
-3. **Apa masalah umum saat menyimpan PDF dengan Aspose.Cells?**
-   - Masalah yang umum terjadi meliputi jalur berkas yang salah atau opsi penyimpanan yang salah dikonfigurasi sehingga menimbulkan kesalahan selama konversi.
+**Apa masalah umum saat menyimpan PDF dengan Aspose.Cells?**  
+Masalah yang umum terjadi meliputi jalur berkas yang salah atau opsi penyimpanan yang salah dikonfigurasi sehingga menimbulkan kesalahan selama konversi.
 
-4. **Bagaimana cara menangani kumpulan data besar di Excel menggunakan Aspose.Cells?**
-   - Memanfaatkan API streaming dan mengoptimalkan pengaturan memori untuk kinerja yang lebih baik.
+**Bagaimana cara menangani kumpulan data besar di Excel menggunakan Aspose.Cells?**  
+Memanfaatkan API streaming dan mengoptimalkan pengaturan memori untuk kinerja yang lebih baik.
 
-5. **Di mana saya dapat menemukan informasi lebih lanjut tentang berbagai standar PDF/A?**
-   - Felfedezheted a [Organisasi Internasional untuk Standardisasi (ISO)](https://www.iso.org/standards.html) situs web untuk dokumentasi terperinci tentang berbagai tingkat kepatuhan PDF/A.
+**Di mana saya dapat menemukan informasi lebih lanjut tentang berbagai standar PDF/A?**  
+Felfedezheted a [Organisasi Internasional untuk Standardisasi (ISO)](https://www.iso.org/standards.html) situs web untuk dokumentasi terperinci tentang berbagai tingkat kepatuhan PDF/A.

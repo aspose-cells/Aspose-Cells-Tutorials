@@ -149,20 +149,21 @@ Nauczyłeś się, jak tworzyć wykresy kołowe z liniami odniesienia za pomocą 
 Poznaj dalsze możliwości dostosowywania wyglądu wykresów lub eksperymentuj z innymi typami wykresów dostępnymi w Aspose.Cells.
 
 ## Sekcja FAQ
-1. **Czym jest linia odniesienia na wykresie kołowym?**
-   Linie pomocnicze łączą etykiety danych z odpowiednimi segmentami, zwiększając czytelność.
 
-2. **Czy mogę używać Aspose.Cells za darmo?**
-   Tak, możesz zacząć od bezpłatnego okresu próbnego, ale pełny dostęp do funkcji wymaga licencji.
+**Czym jest linia odniesienia na wykresie kołowym?**  
+Linie pomocnicze łączą etykiety danych z odpowiednimi segmentami, zwiększając czytelność.
 
-3. **Czy można eksportować wykresy jako obrazy?**
-   Oczywiście! Użyj `ImageOrPrintOptions` aby zapisać wykres w formatach graficznych, takich jak PNG lub JPEG.
+**Czy mogę używać Aspose.Cells za darmo?**  
+Tak, możesz zacząć od bezpłatnego okresu próbnego, ale pełny dostęp do funkcji wymaga licencji.
 
-4. **Jak ręcznie dostosować położenie etykiet danych?**
-   Modyfikuj współrzędne X i Y etykiet danych w pętli punktów serii.
+**Czy można eksportować wykresy jako obrazy?**  
+Oczywiście! Użyj `ImageOrPrintOptions` aby zapisać wykres w formatach graficznych, takich jak PNG lub JPEG.
 
-5. **Czy Aspose.Cells można zintegrować z innymi systemami?**
-   Tak, można go używać w połączeniu z bazami danych, usługami sieciowymi i innymi rozwiązaniami do automatycznego raportowania.
+**Jak ręcznie dostosować położenie etykiet danych?**  
+Modyfikuj współrzędne X i Y etykiet danych w pętli punktów serii.
+
+**Czy Aspose.Cells można zintegrować z innymi systemami?**  
+Tak, można go używać w połączeniu z bazami danych, usługami sieciowymi i innymi rozwiązaniami do automatycznego raportowania.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/)

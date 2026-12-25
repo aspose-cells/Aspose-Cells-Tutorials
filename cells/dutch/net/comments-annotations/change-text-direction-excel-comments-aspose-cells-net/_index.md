@@ -142,16 +142,20 @@ Klaar om je Excel-aanpassingsvaardigheden naar een hoger niveau te tillen? Probe
 
 ## FAQ-sectie
 
-1. **Wat is het belangrijkste gebruiksvoorbeeld voor het wijzigen van de tekstrichting in opmerkingen?**
-   - Ideaal voor meertalige documenten en ondersteuning voor RTL-talen.
-2. **Kan ik de uitlijning van tekst wijzigen zonder de tekstrichting te veranderen?**
-   - Ja, zowel verticale als horizontale uitlijning kunnen onafhankelijk van elkaar worden geconfigureerd.
-3. **Is Aspose.Cells gratis te gebruiken?**
-   - Er is een proefversie beschikbaar. Voor volledige functies moet u een licentie aanschaffen of een tijdelijke licentie aanvragen.
-4. **Wat moet ik doen als mijn wijzigingen niet correct worden opgeslagen?**
-   - Controleer of de map waarin u het bestand opslaat schrijfrechten heeft.
-5. **Hoe kan ik Aspose.Cells effectief integreren met andere systemen?**
-   - Maak gebruik van de API om naadloos verbinding te maken met databases, CRM-tools en rapportageplatforms.
+**Wat is het belangrijkste gebruiksvoorbeeld voor het wijzigen van de tekstrichting in opmerkingen?**  
+Ideaal voor meertalige documenten en ondersteuning voor RTL-talen.
+
+**Kan ik de uitlijning van tekst wijzigen zonder de tekstrichting te veranderen?**  
+Ja, zowel verticale als horizontale uitlijning kunnen onafhankelijk van elkaar worden geconfigureerd.
+
+**Is Aspose.Cells gratis te gebruiken?**  
+Er is een proefversie beschikbaar. Voor volledige functies moet u een licentie aanschaffen of een tijdelijke licentie aanvragen.
+
+**Wat moet ik doen als mijn wijzigingen niet correct worden opgeslagen?**  
+Controleer of de map waarin u het bestand opslaat schrijfrechten heeft.
+
+**Hoe kan ik Aspose.Cells effectief integreren met andere systemen?**  
+Maak gebruik van de API om naadloos verbinding te maken met databases, CRM-tools en rapportageplatforms.
 
 ## Bronnen
 

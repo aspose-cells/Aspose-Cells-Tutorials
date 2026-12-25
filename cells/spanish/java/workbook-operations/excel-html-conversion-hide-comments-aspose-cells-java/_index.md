@@ -135,16 +135,20 @@ Para explorar más a fondo el potencial de la biblioteca, considere experimentar
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo manejo libros grandes de Excel con Aspose.Cells?**
-   - Utilice técnicas de gestión de memoria eficientes, como desechar objetos después de usarlos.
-2. **¿Puedo personalizar más opciones de guardado de HTML?**
-   - Sí, explorar `HtmlSaveOptions` para configuraciones adicionales como estilos CSS y metaetiquetas.
-3. **¿Qué pasa si mi archivo de Excel tiene fórmulas que deben conservarse en HTML?**
-   - Asegúrese de que los resultados de la fórmula sean visibles evaluando el libro de trabajo antes de la conversión.
-4. **¿Cómo puedo obtener una licencia permanente para Aspose.Cells?**
-   - Visita [Página de compra de Aspose](https://purchase.aspose.com/buy) para explorar las opciones de licencia.
-5. **¿Qué pasa si mi archivo HTML de salida no se muestra correctamente en los navegadores?**
-   - Verifique la compatibilidad del navegador y asegúrese de que las opciones de guardado de HTML estén configuradas correctamente.
+**¿Cómo manejo libros grandes de Excel con Aspose.Cells?**  
+Utilice técnicas de gestión de memoria eficientes, como desechar objetos después de usarlos.
+
+**¿Puedo personalizar más opciones de guardado de HTML?**  
+Sí, explorar `HtmlSaveOptions` para configuraciones adicionales como estilos CSS y metaetiquetas.
+
+**¿Qué pasa si mi archivo de Excel tiene fórmulas que deben conservarse en HTML?**  
+Asegúrese de que los resultados de la fórmula sean visibles evaluando el libro de trabajo antes de la conversión.
+
+**¿Cómo puedo obtener una licencia permanente para Aspose.Cells?**  
+Visita [Página de compra de Aspose](https://purchase.aspose.com/buy) para explorar las opciones de licencia.
+
+**¿Qué pasa si mi archivo HTML de salida no se muestra correctamente en los navegadores?**  
+Verifique la compatibilidad del navegador y asegúrese de que las opciones de guardado de HTML estén configuradas correctamente.
 
 ## Recursos
 

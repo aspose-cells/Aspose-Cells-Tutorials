@@ -134,20 +134,21 @@ wb.Save(OutputDir + "outputSmartArt.xlsx", options);
 下一步包括探索 Aspose.Cells 的更多功能并将其集成到您的项目中以提高效率。
 
 ## 常见问题解答部分
-1. **我可以将 Aspose.Cells 与其他编程语言一起使用吗？**
-   是的，Aspose 提供多种语言的库，包括 Java、C++ 和 Python。
 
-2. **我可以处理的工作表或形状的数量有限制吗？**
-   该库旨在有效地处理大文件，但性能可能会根据系统资源而有所不同。
+**我可以将 Aspose.Cells 与其他编程语言一起使用吗？**  
+是的，Aspose 提供多种语言的库，包括 Java、C++ 和 Python。
 
-3. **如何解决 SmartArt 更新未出现的问题？**
-   确保 `UpdateSmartArt` 在保存选项中设置为 true，并验证源文件的路径是否正确。
+**我可以处理的工作表或形状的数量有限制吗？**  
+该库旨在有效地处理大文件，但性能可能会根据系统资源而有所不同。
 
-4. **除了文本之外，我还可以修改形状的其他属性吗？**
-   是的，Aspose.Cells 允许您自定义各种形状属性，例如大小、颜色和位置。
+**如何解决 SmartArt 更新未出现的问题？**  
+确保 `UpdateSmartArt` 在保存选项中设置为 true，并验证源文件的路径是否正确。
 
-5. **在 .NET 应用程序中使用 Aspose.Cells 的一些常见用例有哪些？**
-   除了 SmartArt 更新之外，它还用于数据分析自动化、报告生成以及将 Excel 功能集成到 Web 或桌面应用程序中。
+**除了文本之外，我还可以修改形状的其他属性吗？**  
+是的，Aspose.Cells 允许您自定义各种形状属性，例如大小、颜色和位置。
+
+**在 .NET 应用程序中使用 Aspose.Cells 的一些常见用例有哪些？**  
+除了 SmartArt 更新之外，它还用于数据分析自动化、报告生成以及将 Excel 功能集成到 Web 或桌面应用程序中。
 
 ## 资源
 - [Aspose.Cells文档](https://reference.aspose.com/cells/net/)

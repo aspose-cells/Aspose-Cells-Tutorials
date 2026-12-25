@@ -127,16 +127,21 @@ Langkah ini menulis berkas PDF Anda yang telah dioptimalkan ke direktori yang di
 Dengan mengikuti panduan ini, Anda telah mempelajari cara memuat file Excel ke dalam `Workbook` objek dan simpan sebagai PDF yang dioptimalkan menggunakan Aspose.Cells untuk Java. Keterampilan ini sangat berharga dalam banyak skenario profesional yang mengutamakan efisiensi dan kualitas. Siap untuk mengembangkan keterampilan Anda lebih jauh? Jelajahi fitur Aspose.Cells yang lebih canggih!
 
 ## GYIK szekció
-1. **Berapa versi minimum JDK yang diperlukan untuk Aspose.Cells?**
-   - JDK 8 atau lebih tinggi.
-2. **Bagaimana cara mengurangi ukuran berkas PDF menggunakan Aspose.Cells?**
-   - Használat `PdfSaveOptions` dengan jenis optimasi seperti `MINIMUM_SIZE`.
-3. **Bisakah Aspose.Cells menangani file Excel yang kompleks dengan makro?**
-   - Ya, tetapi fitur tertentu mungkin memerlukan lisensi berbayar agar berfungsi penuh.
-4. **Apakah ada batasan jumlah lembar kerja yang dapat saya ubah ke PDF?**
-   - Tidak ada batasan yang melekat, tetapi kinerja dapat bervariasi berdasarkan sumber daya sistem.
-5. **Bagaimana cara memecahkan masalah jalur berkas di Aspose.Cells?**
-   - Pastikan semua direktori ditentukan dengan benar dan dapat diakses oleh aplikasi Java Anda.
+
+**Berapa versi minimum JDK yang diperlukan untuk Aspose.Cells?**  
+JDK 8 atau lebih tinggi.
+
+**Bagaimana cara mengurangi ukuran berkas PDF menggunakan Aspose.Cells?**  
+Használat `PdfSaveOptions` dengan jenis optimasi seperti `MINIMUM_SIZE`.
+
+**Bisakah Aspose.Cells menangani file Excel yang kompleks dengan makro?**  
+Ya, tetapi fitur tertentu mungkin memerlukan lisensi berbayar agar berfungsi penuh.
+
+**Apakah ada batasan jumlah lembar kerja yang dapat saya ubah ke PDF?**  
+Tidak ada batasan yang melekat, tetapi kinerja dapat bervariasi berdasarkan sumber daya sistem.
+
+**Bagaimana cara memecahkan masalah jalur berkas di Aspose.Cells?**  
+Pastikan semua direktori ditentukan dengan benar dan dapat diakses oleh aplikasi Java Anda.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/java/)

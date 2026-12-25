@@ -118,16 +118,21 @@ workbook.save(outDir + "CSingleColumn_out.xlsx");
 下一步可以探索 Aspose.Cells 的更多高级功能，或将其集成到更大型的应用程序中。您可以尝试不同的用例，充分利用 Aspose.Cells 编程式 Excel 处理的强大功能。
 
 ## 常见问题解答部分
-1. **我可以同时复制多列吗？**
-   - 是的，您可以循环遍历一系列源索引并应用 `copyColumn` 在每次迭代中。
-2. **如果我的工作表名称不同怎么办？**
-   - 代替 `"Columns"` 访问时使用您的具体工作表名称 `Cells` 收藏。
-3. **如何高效地处理大型 Excel 文件？**
-   - 通过分块处理数据并确保足够的 JVM 堆空间来优化内存使用情况。
-4. **Aspose.Cells Java 是否与较新版本的 Excel 兼容？**
-   - 是的，它支持多种 Excel 文件格式，包括最新版本。
-5. **我如何获得 Aspose.Cells 的支持？**
-   - 访问 [Aspose 支持论坛](https://forum.aspose.com/c/cells/9) 寻求社区和支持团队的帮助。
+
+**我可以同时复制多列吗？**  
+是的，您可以循环遍历一系列源索引并应用 `copyColumn` 在每次迭代中。
+
+**如果我的工作表名称不同怎么办？**  
+代替 `"Columns"` 访问时使用您的具体工作表名称 `Cells` 收藏。
+
+**如何高效地处理大型 Excel 文件？**  
+通过分块处理数据并确保足够的 JVM 堆空间来优化内存使用情况。
+
+**Aspose.Cells Java 是否与较新版本的 Excel 兼容？**  
+是的，它支持多种 Excel 文件格式，包括最新版本。
+
+**我如何获得 Aspose.Cells 的支持？**  
+访问 [Aspose 支持论坛](https://forum.aspose.com/c/cells/9) 寻求社区和支持团队的帮助。
 
 ## 资源
 - 文档： [Aspose.Cells Java参考](https://reference.aspose.com/cells/java/)

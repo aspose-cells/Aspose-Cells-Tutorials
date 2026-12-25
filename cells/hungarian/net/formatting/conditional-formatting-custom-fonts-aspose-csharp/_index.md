@@ -152,20 +152,20 @@ Készen állsz arra, hogy átalakítsd táblázatkezelési készségeidet? Kezdd
 
 ## GYIK szekció
 
-1. **Hogyan telepíthetem az Aspose.Cells for .NET-et a projektembe?**
-   - Használja a NuGet csomagkezelőt vagy a CLI-t a korábban bemutatott módon.
+**Hogyan telepíthetem az Aspose.Cells for .NET-et a projektembe?**  
+Használja a NuGet csomagkezelőt vagy a CLI-t a korábban bemutatott módon.
 
-2. **Alkalmazhatok egyszerre több betűtípust?**
-   - Igen, konfigurálja az egyes stílustulajdonságokat, például `IsBold`, `IsItalic` ugyanazon állapoton belül.
+**Alkalmazhatok egyszerre több betűtípust?**  
+Igen, konfigurálja az egyes stílustulajdonságokat, például `IsBold`, `IsItalic` ugyanazon állapoton belül.
 
-3. **Mi van, ha a feltételes formázás nem működik megfelelően?**
-   - Ellenőrizd a tartománybeállításokat, és győződj meg arról, hogy minden feltétel megfelelően van definiálva.
+**Mi van, ha a feltételes formázás nem működik megfelelően?**  
+Ellenőrizd a tartománybeállításokat, és győződj meg arról, hogy minden feltétel megfelelően van definiálva.
 
-4. **Vannak-e korlátozások az Aspose.Cells for .NET Excel fájlokkal való használatára vonatkozóan?**
-   - Bár hatékony, fontos figyelembe venni a fájlméret-korlátokat és a memóriahasználattal kapcsolatos szempontokat.
+**Vannak-e korlátozások az Aspose.Cells for .NET Excel fájlokkal való használatára vonatkozóan?**  
+Bár hatékony, fontos figyelembe venni a fájlméret-korlátokat és a memóriahasználattal kapcsolatos szempontokat.
 
-5. **Hogyan tudhatok meg többet az Aspose.Cells egyéb formázási lehetőségeiről?**
-   - Látogassa meg a [hivatalos dokumentáció](https://reference.aspose.com/cells/net/) átfogó útmutatókért és példákért.
+**Hogyan tudhatok meg többet az Aspose.Cells egyéb formázási lehetőségeiről?**  
+Látogassa meg a [hivatalos dokumentáció](https://reference.aspose.com/cells/net/) átfogó útmutatókért és példákért.
 
 ## Erőforrás
 

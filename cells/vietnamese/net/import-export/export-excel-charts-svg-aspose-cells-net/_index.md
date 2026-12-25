@@ -101,16 +101,21 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách xuất biểu
 Để khám phá thêm những gì Aspose.Cells có thể cung cấp, hãy cân nhắc xem tài liệu của họ hoặc thử nghiệm các tính năng biểu đồ bổ sung.
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể xuất nhiều biểu đồ từ một bảng tính không?**
-   - Vâng, lặp lại `Charts` bộ sưu tập để truy cập vào từng biểu đồ riêng lẻ.
-2. **SVGFitToViewPort được sử dụng để làm gì?**
-   - Nó đảm bảo rằng SVG bạn xuất ra vừa với kích thước khung nhìn, giữ nguyên tỷ lệ khung hình.
-3. **Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả?**
-   - Sử dụng luồng và phương pháp tiết kiệm bộ nhớ khi xử lý các tập dữ liệu lớn hơn.
-4. **Aspose.Cells có tương thích với tất cả các phiên bản .NET không?**
-   - Có, nó hỗ trợ nhiều phiên bản .NET Framework và .NET Core khác nhau.
-5. **Lợi ích của việc sử dụng SVG so với các định dạng khác như PNG là gì?**
-   - Tệp SVG có thể mở rộng mà không làm giảm chất lượng và thường có kích thước tệp nhỏ hơn đối với đồ họa vector.
+
+**Tôi có thể xuất nhiều biểu đồ từ một bảng tính không?**  
+Vâng, lặp lại `Charts` bộ sưu tập để truy cập vào từng biểu đồ riêng lẻ.
+
+**SVGFitToViewPort được sử dụng để làm gì?**  
+Nó đảm bảo rằng SVG bạn xuất ra vừa với kích thước khung nhìn, giữ nguyên tỷ lệ khung hình.
+
+**Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả?**  
+Sử dụng luồng và phương pháp tiết kiệm bộ nhớ khi xử lý các tập dữ liệu lớn hơn.
+
+**Aspose.Cells có tương thích với tất cả các phiên bản .NET không?**  
+Có, nó hỗ trợ nhiều phiên bản .NET Framework và .NET Core khác nhau.
+
+**Lợi ích của việc sử dụng SVG so với các định dạng khác như PNG là gì?**  
+Tệp SVG có thể mở rộng mà không làm giảm chất lượng và thường có kích thước tệp nhỏ hơn đối với đồ họa vector.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/)

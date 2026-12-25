@@ -199,5 +199,6 @@ Abbiamo esplorato come creare una cartella di lavoro Excel dinamica utilizzando 
 Non esitate a sperimentare ed esplorare le vaste funzionalità offerte da Aspose.Cells. Buona programmazione!
 
 ## Sezione FAQ
-1. **Che cos'è una formula di propagazione in Excel?**
-   Una formula di propagazione si aggiorna automaticamente man mano che vengono aggiunte nuove righe di dati, garantendo una precisione continua senza intervento manuale.
+
+**Che cos'è una formula di propagazione in Excel?**  
+Una formula di propagazione si aggiorna automaticamente man mano che vengono aggiunte nuove righe di dati, garantendo una precisione continua senza intervento manuale.

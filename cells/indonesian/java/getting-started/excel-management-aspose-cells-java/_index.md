@@ -176,16 +176,21 @@ Bereksperimenlah dengan fungsionalitas tambahan seperti validasi data atau pembu
 Cobalah menerapkan solusinya hari ini dan jelajahi lebih lanjut tentang apa yang ditawarkan Aspose.Cells untuk Java!
 
 ## GYIK szekció
-1. **Apa itu Aspose.Cells untuk Java?**
-   - Pustaka yang memungkinkan Anda membaca, menulis, dan memanipulasi berkas Excel dalam aplikasi Java.
-2. **Hogyan kezdjem el az Aspose.Cells használatát?**
-   - Unduh perpustakaan dari [Aspose letöltések](https://releases.aspose.com/cells/java/), tambahkan sebagai dependensi, dan ikuti tutorial ini untuk pengaturan awal.
-3. **Használhatom az Aspose.Cells-t licenc nélkül?**
-   - Ya, tetapi ada batasannya. Dapatkan lisensi sementara atau permanen untuk membuka fitur lengkap.
-4. **Milyen fájlformátumokat támogat az Aspose.Cells?**
-   - Mendukung berbagai format Excel termasuk XLS, XLSX, CSV, dan banyak lagi.
-5. **Di mana saya dapat menemukan dokumentasi untuk Aspose.Cells Java?**
-   - Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/java/) átfogó útmutatókért és API-referenciákért.
+
+**Apa itu Aspose.Cells untuk Java?**  
+Pustaka yang memungkinkan Anda membaca, menulis, dan memanipulasi berkas Excel dalam aplikasi Java.
+
+**Hogyan kezdjem el az Aspose.Cells használatát?**  
+Unduh perpustakaan dari [Aspose letöltések](https://releases.aspose.com/cells/java/), tambahkan sebagai dependensi, dan ikuti tutorial ini untuk pengaturan awal.
+
+**Használhatom az Aspose.Cells-t licenc nélkül?**  
+Ya, tetapi ada batasannya. Dapatkan lisensi sementara atau permanen untuk membuka fitur lengkap.
+
+**Milyen fájlformátumokat támogat az Aspose.Cells?**  
+Mendukung berbagai format Excel termasuk XLS, XLSX, CSV, dan banyak lagi.
+
+**Di mana saya dapat menemukan dokumentasi untuk Aspose.Cells Java?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/java/) átfogó útmutatókért és API-referenciákért.
 
 ## Erőforrás
 - **Dokumentáció:** [Referensi Java Aspose Sel](https://reference.aspose.com/cells/java/)

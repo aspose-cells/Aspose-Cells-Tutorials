@@ -171,16 +171,20 @@ Ti invitiamo a provare a implementare questa soluzione nei tuoi progetti. Per qu
 
 ## Sezione FAQ
 
-1. **Che cos'è un provider di streaming personalizzato?**
-   - Un componente che gestisce i flussi di file durante i processi di esportazione dei dati, consentendo la personalizzazione dei percorsi e la gestione del ciclo di vita.
-2. **Come posso configurare Aspose.Cells per .NET?**
-   - Installa tramite NuGet Package Manager o .NET CLI, quindi configura il tuo progetto con la licenza necessaria.
-3. **Posso usare Aspose.Cells per esportare formati diversi dall'HTML?**
-   - Sì, supporta diversi formati, come PDF e CSV.
-4. **Quali sono alcuni problemi comuni quando si utilizzano provider di streaming personalizzati?**
-   - Errori come `DirectoryNotFoundException` oppure possono verificarsi eccezioni nell'accesso ai file se i percorsi non sono impostati correttamente.
-5. **Dove posso trovare ulteriori risorse su Aspose.Cells .NET?**
-   - Controllare il [documentazione ufficiale](https://reference.aspose.com/cells/net/) e forum di supporto per guide complete e assistenza della comunità.
+**Che cos'è un provider di streaming personalizzato?**  
+Un componente che gestisce i flussi di file durante i processi di esportazione dei dati, consentendo la personalizzazione dei percorsi e la gestione del ciclo di vita.
+
+**Come posso configurare Aspose.Cells per .NET?**  
+Installa tramite NuGet Package Manager o .NET CLI, quindi configura il tuo progetto con la licenza necessaria.
+
+**Posso usare Aspose.Cells per esportare formati diversi dall'HTML?**  
+Sì, supporta diversi formati, come PDF e CSV.
+
+**Quali sono alcuni problemi comuni quando si utilizzano provider di streaming personalizzati?**  
+Errori come `DirectoryNotFoundException` oppure possono verificarsi eccezioni nell'accesso ai file se i percorsi non sono impostati correttamente.
+
+**Dove posso trovare ulteriori risorse su Aspose.Cells .NET?**  
+Controllare il [documentazione ufficiale](https://reference.aspose.com/cells/net/) e forum di supporto per guide complete e assistenza della comunità.
 
 ## Risorse
 

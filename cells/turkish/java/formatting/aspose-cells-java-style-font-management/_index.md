@@ -136,16 +136,21 @@ Bu kılavuzu takip ederek, Aspose.Cells for Java kullanarak bir çalışma kitab
 **Sonraki Adımlar**Ek stil seçeneklerini deneyin veya Aspose.Cells'i daha büyük uygulamalara entegre ederek başka neler yapabileceğini görün!
 
 ## SSS Bölümü
-1. **Java için Aspose.Cells'in birincil kullanımı nedir?**
-   - Java uygulamalarında Excel dosyalarının kapsamlı bir şekilde işlenmesine ve yönetilmesine olanak tanır.
-2. **Birden fazla hücreyi aynı anda nasıl biçimlendirebilirim?**
-   - Hücre aralıkları arasında gezinin ve stilleri programlı olarak uygulayın.
-3. **Aspose.Cells kullanarak yazı tipi boyutunu değiştirebilir miyim?**
-   - Evet, erişim `Font` Nesnenin özelliklerini gerektiği gibi ayarlayarak boyutunu ayarlayın.
-4. **Excel dosyam düzgün yüklenmezse ne olur?**
-   - Dosya yolunuzu kontrol edin ve bağımlılıkları doğru şekilde ayarladığınızdan emin olun.
-5. **Stilleri koşullu olarak uygulamanın bir yolu var mı?**
-   - Stillerin hangi koşullar altında uygulanacağını belirlemek için Java mantığını kullanın.
+
+**Java için Aspose.Cells'in birincil kullanımı nedir?**  
+Java uygulamalarında Excel dosyalarının kapsamlı bir şekilde işlenmesine ve yönetilmesine olanak tanır.
+
+**Birden fazla hücreyi aynı anda nasıl biçimlendirebilirim?**  
+Hücre aralıkları arasında gezinin ve stilleri programlı olarak uygulayın.
+
+**Aspose.Cells kullanarak yazı tipi boyutunu değiştirebilir miyim?**  
+Evet, erişim `Font` Nesnenin özelliklerini gerektiği gibi ayarlayarak boyutunu ayarlayın.
+
+**Excel dosyam düzgün yüklenmezse ne olur?**  
+Dosya yolunuzu kontrol edin ve bağımlılıkları doğru şekilde ayarladığınızdan emin olun.
+
+**Stilleri koşullu olarak uygulamanın bir yolu var mı?**  
+Stillerin hangi koşullar altında uygulanacağını belirlemek için Java mantığını kullanın.
 
 ## Kaynaklar
 Daha fazla bilgi için şu kaynaklara bakın:

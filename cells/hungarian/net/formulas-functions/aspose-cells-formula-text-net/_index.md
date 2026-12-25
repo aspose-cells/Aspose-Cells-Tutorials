@@ -152,16 +152,20 @@ Készen állsz kipróbálni? A FORMULA TEXT függvény implementálása a projek
 
 ## GYIK szekció
 
-1. **Milyen gyakori felhasználási módjai vannak a képletszöveg kinyerésének?**
-   - Excel fájlok auditálása, dokumentálása és hibakeresése.
-2. **Hogyan kezelhetek nagyméretű Excel fájlokat hatékonyan az Aspose.Cells segítségével?**
-   - Használj streameket fájlműveletek helyett a memória megtakarítása érdekében.
-3. **Integrálhatom az Aspose.Cells-t más programozási nyelvekkel?**
-   - Igen, az Aspose Java, C++ és más nyelvekhez biztosít könyvtárakat.
-4. **Mit tegyek, ha a képletem nem számolja ki helyesen?**
-   - Győződjön meg a szintaxis helyességéről és a hivatkozások pontosságáról.
-5. **Hol találok támogatást, ha problémáim vannak?**
-   - Útmutatásért látogassa meg az Aspose fórumot, vagy tekintse meg a hivatalos dokumentációjukat.
+**Milyen gyakori felhasználási módjai vannak a képletszöveg kinyerésének?**  
+Excel fájlok auditálása, dokumentálása és hibakeresése.
+
+**Hogyan kezelhetek nagyméretű Excel fájlokat hatékonyan az Aspose.Cells segítségével?**  
+Használj streameket fájlműveletek helyett a memória megtakarítása érdekében.
+
+**Integrálhatom az Aspose.Cells-t más programozási nyelvekkel?**  
+Igen, az Aspose Java, C++ és más nyelvekhez biztosít könyvtárakat.
+
+**Mit tegyek, ha a képletem nem számolja ki helyesen?**  
+Győződjön meg a szintaxis helyességéről és a hivatkozások pontosságáról.
+
+**Hol találok támogatást, ha problémáim vannak?**  
+Útmutatásért látogassa meg az Aspose fórumot, vagy tekintse meg a hivatalos dokumentációjukat.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/net/)

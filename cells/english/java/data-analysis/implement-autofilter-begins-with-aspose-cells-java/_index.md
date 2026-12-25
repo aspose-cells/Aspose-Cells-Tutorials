@@ -159,20 +159,20 @@ Ready to dive deeper? Try implementing these solutions in your projects today!
 
 ## FAQ Section
 
-1. **What is Aspose.Cells for Java used for?**
-   - It's a powerful library used for creating, modifying, and converting Excel files programmatically.
+**What is Aspose.Cells for Java used for?**  
+It's a powerful library used for creating, modifying, and converting Excel files programmatically.
 
-2. **How do I apply other types of filters with Aspose.Cells?**
-   - Use the `custom` method with different `FilterOperatorType` values like `CONTAINS`, `ENDS_WITH`, etc.
+**How do I apply other types of filters with Aspose.Cells?**  
+Use the `custom` method with different `FilterOperatorType` values like `CONTAINS`, `ENDS_WITH`, etc.
 
-3. **Can I use Aspose.Cells for Java in a cloud environment?**
-   - Yes, it can be integrated into cloud-based applications using virtual machines or containers that support Java.
+**Can I use Aspose.Cells for Java in a cloud environment?**  
+Yes, it can be integrated into cloud-based applications using virtual machines or containers that support Java.
 
-4. **What are some common issues when setting up filters and how can I solve them?**
-   - Ensure the correct cell range is specified. Double-check filter criteria to match data types accurately.
+**What are some common issues when setting up filters and how can I solve them?**  
+Ensure the correct cell range is specified. Double-check filter criteria to match data types accurately.
 
-5. **Is Aspose.Cells for Java available for free?**
-   - A trial version with limitations is available, but a license must be purchased for full functionality.
+**Is Aspose.Cells for Java available for free?**  
+A trial version with limitations is available, but a license must be purchased for full functionality.
 
 ## Resources
 

@@ -147,16 +147,21 @@ Nu har du kunskaperna att skriva ut specifika sidor från Excel-arbetsböcker oc
 - Integrera dessa funktioner i större projekt för att automatisera dokumentarbetsflöden.
 
 ## FAQ-sektion
-1. **Vilka är systemkraven för att använda Aspose.Cells för .NET?**
-   - Kompatibel med .NET Framework version 4.6 eller senare och .NET Core/Standard-applikationer.
-2. **Hur kan jag hantera skrivarfel när jag använder Aspose.Cells?**
-   - Kontrollera skrivaranslutningen, se till att skrivarnamnet är korrekt angivet och verifiera att sidintervallet är giltigt i din kod.
-3. **Kan jag skriva ut till en PDF-fil istället för en fysisk skrivare?**
-   - Ja, konfigurera `ImageOrPrintOptions` för att spara utdata som PDF-filer för vidare distribution eller arkivering.
-4. **Vad ska jag göra om jag stöter på licensproblem med Aspose.Cells?**
-   - Granska din licenskonfiguration och kontakta [Aspose-stöd](https://forum.aspose.com/c/cells/9) om det behövs.
-5. **Finns det några begränsningar när man skriver ut stora arbetsböcker?**
-   - Prestandan kan variera beroende på systemresurser; överväg att dela upp mycket stora dokument för optimal bearbetning.
+
+**Vilka är systemkraven för att använda Aspose.Cells för .NET?**  
+Kompatibel med .NET Framework version 4.6 eller senare och .NET Core/Standard-applikationer.
+
+**Hur kan jag hantera skrivarfel när jag använder Aspose.Cells?**  
+Kontrollera skrivaranslutningen, se till att skrivarnamnet är korrekt angivet och verifiera att sidintervallet är giltigt i din kod.
+
+**Kan jag skriva ut till en PDF-fil istället för en fysisk skrivare?**  
+Ja, konfigurera `ImageOrPrintOptions` för att spara utdata som PDF-filer för vidare distribution eller arkivering.
+
+**Vad ska jag göra om jag stöter på licensproblem med Aspose.Cells?**  
+Granska din licenskonfiguration och kontakta [Aspose-stöd](https://forum.aspose.com/c/cells/9) om det behövs.
+
+**Finns det några begränsningar när man skriver ut stora arbetsböcker?**  
+Prestandan kan variera beroende på systemresurser; överväg att dela upp mycket stora dokument för optimal bearbetning.
 
 ## Resurser
 - **Dokumentation**Utforska omfattande guider på [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/).

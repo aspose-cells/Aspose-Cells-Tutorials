@@ -109,16 +109,21 @@ Büyük veri kümeleriyle uğraşırken:
 Artık, formüller içeren CSV dosyalarının Aspose.Cells for .NET kullanılarak Excel'e nasıl aktarılacağı konusunda sağlam bir anlayışa sahip olmalısınız. Bu yetenek, biçimler veya platformlar arasında geçiş yaparken verilerinizin bütünlüğünü ve işlevselliğini korumak için çok önemlidir. Aspose.Cells'in neler yapabileceğini daha fazla keşfetmek için grafik oluşturma ve gelişmiş veri işleme gibi diğer özellikleri denemeyi düşünün.
 
 ## SSS Bölümü
-1. **Formüller içeren CSV dosyalarını kaybetmeden Excel'e aktarabilir miyim?**
-   - Evet, kullanarak `HasFormula` TxtLoadOptions'daki seçenek, formüllerin içe aktarma sırasında korunmasını sağlar.
-2. **Aspose.Cells for .NET ile büyük CSV dosyalarını nasıl işlerim?**
-   - Performansı optimize etmek için gerekirse bellek ayarlarını düzenleyin ve verileri parçalar halinde işlemeyi göz önünde bulundurun.
-3. **Aspose.Cells kullanarak Excel'de belirli bir hücreden başlayarak bir CSV dosyasını içe aktarmak mümkün müdür?**
-   - Kesinlikle, kullanın `ImportCSV` Bunu başarmak için belirtilen satır ve sütun indekslerine sahip bir yöntem.
-4. **Formüllerim içe aktardıktan sonra çalışmıyorsa ne yapmalıyım?**
-   - TxtLoadOptions yapılandırmasını iki kez kontrol edin ve formüllerinizin Excel uyumluluğu için doğru biçimde biçimlendirildiğinden emin olun.
-5. **Aspose.Cells farklı ayırıcılara sahip CSV dosyalarını işleyebilir mi?**
-   - Evet, ayarlayın `Separator` Dosyanızın ayracı (örneğin noktalı virgül veya sekme) ile eşleşmesi için TxtLoadOptions'daki özelliği kullanın.
+
+**Formüller içeren CSV dosyalarını kaybetmeden Excel'e aktarabilir miyim?**  
+Evet, kullanarak `HasFormula` TxtLoadOptions'daki seçenek, formüllerin içe aktarma sırasında korunmasını sağlar.
+
+**Aspose.Cells for .NET ile büyük CSV dosyalarını nasıl işlerim?**  
+Performansı optimize etmek için gerekirse bellek ayarlarını düzenleyin ve verileri parçalar halinde işlemeyi göz önünde bulundurun.
+
+**Aspose.Cells kullanarak Excel'de belirli bir hücreden başlayarak bir CSV dosyasını içe aktarmak mümkün müdür?**  
+Kesinlikle, kullanın `ImportCSV` Bunu başarmak için belirtilen satır ve sütun indekslerine sahip bir yöntem.
+
+**Formüllerim içe aktardıktan sonra çalışmıyorsa ne yapmalıyım?**  
+TxtLoadOptions yapılandırmasını iki kez kontrol edin ve formüllerinizin Excel uyumluluğu için doğru biçimde biçimlendirildiğinden emin olun.
+
+**Aspose.Cells farklı ayırıcılara sahip CSV dosyalarını işleyebilir mi?**  
+Evet, ayarlayın `Separator` Dosyanızın ayracı (örneğin noktalı virgül veya sekme) ile eşleşmesi için TxtLoadOptions'daki özelliği kullanın.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/)

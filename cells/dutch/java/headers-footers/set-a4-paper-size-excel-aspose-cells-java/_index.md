@@ -158,20 +158,20 @@ Om uw vaardigheden verder uit te breiden:
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Cells Java?**
-   - Het is een krachtige bibliotheek waarmee u Excel-bestanden kunt bewerken zonder dat u Microsoft Office hoeft te installeren.
-   
-2. **Kan ik het papierformaat wijzigen nadat ik een Excel-bestand heb gemaakt?**
-   - Ja, u kunt het papierformaat op elk gewenst moment wijzigen via de `PageSetup` voorwerp.
-   
-3. **Welke andere papierformaten worden ondersteund?**
-   - Aspose.Cells ondersteunt verschillende standaard- en aangepaste papierformaten.
-   
-4. **Hoe zorg ik ervoor dat mijn code efficiënt wordt uitgevoerd met grote bestanden?**
-   - Maak gebruik van prestatie-optimalisatietechnieken zoals geheugenbeheer en het updaten naar de nieuwste versie van de bibliotheek.
-   
-5. **Waar kan ik meer hulp krijgen als ik dat nodig heb?**
-   - Bezoek het Aspose-ondersteuningsforum voor hulp van experts en ontwikkelaars uit de community.
+**Wat is Aspose.Cells Java?**  
+Het is een krachtige bibliotheek waarmee u Excel-bestanden kunt bewerken zonder dat u Microsoft Office hoeft te installeren.
+
+**Kan ik het papierformaat wijzigen nadat ik een Excel-bestand heb gemaakt?**  
+Ja, u kunt het papierformaat op elk gewenst moment wijzigen via de `PageSetup` voorwerp.
+
+**Welke andere papierformaten worden ondersteund?**  
+Aspose.Cells ondersteunt verschillende standaard- en aangepaste papierformaten.
+
+**Hoe zorg ik ervoor dat mijn code efficiënt wordt uitgevoerd met grote bestanden?**  
+Maak gebruik van prestatie-optimalisatietechnieken zoals geheugenbeheer en het updaten naar de nieuwste versie van de bibliotheek.
+
+**Waar kan ik meer hulp krijgen als ik dat nodig heb?**  
+Bezoek het Aspose-ondersteuningsforum voor hulp van experts en ontwikkelaars uit de community.
 
 ## Bronnen
 - [Aspose.Cells Java-documentatie](https://reference.aspose.com/cells/java/)

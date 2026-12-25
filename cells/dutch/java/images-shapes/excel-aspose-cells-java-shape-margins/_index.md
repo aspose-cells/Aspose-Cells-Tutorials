@@ -183,20 +183,21 @@ Als volgende stap kunt u overwegen om meer geavanceerde functies van Aspose.Cell
 **Onderneem actie**: Probeer deze technieken vandaag nog in uw projecten te implementeren!
 
 ## FAQ-sectie (H2)
-1. **Hoe controleer ik welke versie van Aspose.Cells is geïnstalleerd?**
-   - Gebruik `CellsHelper.getVersion()` om de huidige bibliotheekversie weer te geven.
 
-2. **Kan ik de marges voor alle vormen in een werkmap tegelijk aanpassen?**
-   - Ja, u kunt door elk werkblad itereren en de vormen benaderen met behulp van lussen.
+**Hoe controleer ik welke versie van Aspose.Cells is geïnstalleerd?**  
+Gebruik `CellsHelper.getVersion()` om de huidige bibliotheekversie weer te geven.
 
-3. **Wat zijn enkele veelvoorkomende problemen bij het instellen van vormmarges?**
-   - Zorg ervoor dat de paden correct zijn en dat de werkmap correct is geladen om problemen te voorkomen `FileNotFoundException`.
+**Kan ik de marges voor alle vormen in een werkmap tegelijk aanpassen?**  
+Ja, u kunt door elk werkblad itereren en de vormen benaderen met behulp van lussen.
 
-4. **Is het mogelijk om dit proces voor meerdere bestanden te automatiseren?**
-   - Jazeker, gebruik de bestands-I/O-mogelijkheden van Java om door de mappen van Excel-bestanden te itereren.
+**Wat zijn enkele veelvoorkomende problemen bij het instellen van vormmarges?**  
+Zorg ervoor dat de paden correct zijn en dat de werkmap correct is geladen om problemen te voorkomen `FileNotFoundException`.
 
-5. **Hoe kan ik bijdragen aan de ontwikkeling van Aspose.Cells of hulp krijgen?**
-   - Betrek de gemeenschap bij hun [ondersteuningsforum](https://forum.aspose.com/c/cells/9) voor hulp en bijdragen.
+**Is het mogelijk om dit proces voor meerdere bestanden te automatiseren?**  
+Jazeker, gebruik de bestands-I/O-mogelijkheden van Java om door de mappen van Excel-bestanden te itereren.
+
+**Hoe kan ik bijdragen aan de ontwikkeling van Aspose.Cells of hulp krijgen?**  
+Betrek de gemeenschap bij hun [ondersteuningsforum](https://forum.aspose.com/c/cells/9) voor hulp en bijdragen.
 
 ## Bronnen
 - **Documentatie**: Ontdek gedetailleerde gidsen op [Aspose.Cells Java-documentatie](https://reference.aspose.com/cells/java/)

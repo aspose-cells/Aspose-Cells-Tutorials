@@ -131,16 +131,21 @@ Console.WriteLine("ApplyingThemesInChart executed successfully.");
 今天就开始实施这些技术！
 
 ## 常见问题解答部分
-1. **如何开始使用 Aspose.Cells for .NET？**
-   - 如上所述，通过 NuGet 安装它，并开始探索其全面的文档。
-2. **我可以一次性将主题应用到所有图表系列吗？**
-   - 是的，迭代 `chart.NSeries` 将主题颜色应用于多个系列。
-3. **Aspose.Cells 支持哪些主题应用程序文件格式？**
-   - 主要为 Excel 文件 (.xlsx)，但也支持其他各种格式。
-4. **如何解决图表渲染问题？**
-   - 检查控制台输出是否有错误，确保路径正确，并查看 Aspose.Cells 文档以获取指导。
-5. **是否有可以提供帮助的社区或支持论坛？**
-   - 访问 [Aspose 支持论坛](https://forum.aspose.com/c/cells/9) 与其他用户互动并寻找解决方案。
+
+**如何开始使用 Aspose.Cells for .NET？**  
+如上所述，通过 NuGet 安装它，并开始探索其全面的文档。
+
+**我可以一次性将主题应用到所有图表系列吗？**  
+是的，迭代 `chart.NSeries` 将主题颜色应用于多个系列。
+
+**Aspose.Cells 支持哪些主题应用程序文件格式？**  
+主要为 Excel 文件 (.xlsx)，但也支持其他各种格式。
+
+**如何解决图表渲染问题？**  
+检查控制台输出是否有错误，确保路径正确，并查看 Aspose.Cells 文档以获取指导。
+
+**是否有可以提供帮助的社区或支持论坛？**  
+访问 [Aspose 支持论坛](https://forum.aspose.com/c/cells/9) 与其他用户互动并寻找解决方案。
 
 ## 资源
 - **文档**：探索 Aspose.Cells 的全部功能 [Aspose 文档](https://reference。aspose.com/cells/net/).

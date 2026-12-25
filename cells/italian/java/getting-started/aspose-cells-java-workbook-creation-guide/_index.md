@@ -162,16 +162,21 @@ In questo tutorial, abbiamo esplorato come creare, accedere e formattare cartell
 Per approfondire la tua comprensione di Aspose.Cells, esplora il [documentazione ufficiale](https://reference.aspose.com/cells/java/) prova a implementare scenari più complessi da solo. Non esitare a unirti al [Forum di Aspose](https://forum.aspose.com/c/cells/9) per il supporto della comunità e ulteriori approfondimenti.
 
 ## Sezione FAQ
-1. **Come faccio a installare Aspose.Cells nel mio progetto Java?**
-   - Utilizzare le dipendenze Maven o Gradle come descritto in precedenza.
-2. **Posso formattare le celle senza utilizzare stili?**
-   - Sebbene sia possibile la formattazione diretta, l'utilizzo degli stili garantisce la coerenza in tutta la cartella di lavoro.
-3. **Quali sono i vantaggi dell'utilizzo di una licenza temporanea?**
-   - Una licenza temporanea rimuove le limitazioni di valutazione, consentendo l'accesso completo alle funzionalità a scopo di test.
-4. **Come posso gestire set di dati di grandi dimensioni con Aspose.Cells?**
-   - Ottimizzare l'utilizzo della memoria e utilizzare tecniche di paging per gestire efficacemente le prestazioni.
-5. **Aspose.Cells supporta il multithreading?**
-   - Sebbene le operazioni di Aspose.Cells siano thread-safe, potrebbero essere necessari modelli di progettazione specifici a seconda dell'implementazione.
+
+**Come faccio a installare Aspose.Cells nel mio progetto Java?**  
+Utilizzare le dipendenze Maven o Gradle come descritto in precedenza.
+
+**Posso formattare le celle senza utilizzare stili?**  
+Sebbene sia possibile la formattazione diretta, l'utilizzo degli stili garantisce la coerenza in tutta la cartella di lavoro.
+
+**Quali sono i vantaggi dell'utilizzo di una licenza temporanea?**  
+Una licenza temporanea rimuove le limitazioni di valutazione, consentendo l'accesso completo alle funzionalità a scopo di test.
+
+**Come posso gestire set di dati di grandi dimensioni con Aspose.Cells?**  
+Ottimizzare l'utilizzo della memoria e utilizzare tecniche di paging per gestire efficacemente le prestazioni.
+
+**Aspose.Cells supporta il multithreading?**  
+Sebbene le operazioni di Aspose.Cells siano thread-safe, potrebbero essere necessari modelli di progettazione specifici a seconda dell'implementazione.
 
 ## Risorse
 - [Documentazione](https://reference.aspose.com/cells/java/)

@@ -141,20 +141,20 @@ Considere explorar mais recursos do Aspose.Cells, como criar ou modificar interv
 
 ## Seção de perguntas frequentes
 
-1. **que é um intervalo nomeado no Excel?**  
-   Um intervalo nomeado é um nome definido pelo usuário para uma célula ou grupo de células, facilitando sua referência em fórmulas e scripts.
-   
-2. **Posso usar o Aspose.Cells com aplicativos .NET Core?**  
-   Sim, o Aspose.Cells oferece suporte a aplicativos .NET Core/.NET 5+ perfeitamente.
-   
-3. **Como lidar com arquivos grandes do Excel com o Aspose.Cells?**  
-   Use práticas eficientes de tratamento de dados, como minimizar o uso de memória e otimizar leituras/gravações de arquivos.
-   
-4. **É possível modificar as propriedades de um intervalo nomeado usando Aspose.Cells?**  
-   Sim, você pode criar e atualizar intervalos nomeados programaticamente.
-   
-5. **Onde posso encontrar mais recursos sobre Aspose.Cells para .NET?**  
-   Visite o [Documentação Aspose](https://reference.aspose.com/cells/net/) ou seus fóruns de suporte para guias abrangentes e assistência da comunidade.
+**que é um intervalo nomeado no Excel?**  
+Um intervalo nomeado é um nome definido pelo usuário para uma célula ou grupo de células, facilitando sua referência em fórmulas e scripts.
+
+**Posso usar o Aspose.Cells com aplicativos .NET Core?**  
+Sim, o Aspose.Cells oferece suporte a aplicativos .NET Core/.NET 5+ perfeitamente.
+
+**Como lidar com arquivos grandes do Excel com o Aspose.Cells?**  
+Use práticas eficientes de tratamento de dados, como minimizar o uso de memória e otimizar leituras/gravações de arquivos.
+
+**É possível modificar as propriedades de um intervalo nomeado usando Aspose.Cells?**  
+Sim, você pode criar e atualizar intervalos nomeados programaticamente.
+
+**Onde posso encontrar mais recursos sobre Aspose.Cells para .NET?**  
+Visite o [Documentação Aspose](https://reference.aspose.com/cells/net/) ou seus fóruns de suporte para guias abrangentes e assistência da comunidade.
 
 ## Recursos
 

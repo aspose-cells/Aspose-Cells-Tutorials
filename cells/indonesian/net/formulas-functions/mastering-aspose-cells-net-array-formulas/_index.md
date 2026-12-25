@@ -122,16 +122,21 @@ Anda kini telah menguasai penghitungan rumus array menggunakan Aspose.Cells untu
 Siap untuk meningkatkan keterampilan Anda ke tingkat berikutnya? Cobalah menerapkan solusi ini dalam proyek Anda!
 
 ## GYIK szekció
-1. **Bagaimana saya dapat menangani kumpulan data besar dengan Aspose.Cells?**
-   - Memanfaatkan teknik manajemen memori dan mengoptimalkan perhitungan rumus.
-2. **Apakah ada batasan jumlah rumus yang dapat dihitung?**
-   - Aspose.Cells menangani banyak rumus secara efisien, tetapi kinerjanya dapat bervariasi berdasarkan sumber daya sistem.
-3. **Bisakah saya mengintegrasikan Aspose.Cells dengan bahasa lain selain C#?**
-   - Ya, Aspose.Cells mendukung berbagai lingkungan dan platform pemrograman.
-4. **Apa yang harus saya lakukan jika perhitungan rumus saya lambat?**
-   - Pastikan Anda menggunakan Aspose.Cells versi terbaru dan optimalkan logika pemrosesan data Anda.
-5. **Di mana saya dapat menemukan dokumentasi lebih lanjut tentang fitur Aspose.Cells?**
-   - Látogatás [Az Aspose hivatalos dokumentációja](https://reference.aspose.com/cells/net/) részletes útmutatókért és példákért.
+
+**Bagaimana saya dapat menangani kumpulan data besar dengan Aspose.Cells?**  
+Memanfaatkan teknik manajemen memori dan mengoptimalkan perhitungan rumus.
+
+**Apakah ada batasan jumlah rumus yang dapat dihitung?**  
+Aspose.Cells menangani banyak rumus secara efisien, tetapi kinerjanya dapat bervariasi berdasarkan sumber daya sistem.
+
+**Bisakah saya mengintegrasikan Aspose.Cells dengan bahasa lain selain C#?**  
+Ya, Aspose.Cells mendukung berbagai lingkungan dan platform pemrograman.
+
+**Apa yang harus saya lakukan jika perhitungan rumus saya lambat?**  
+Pastikan Anda menggunakan Aspose.Cells versi terbaru dan optimalkan logika pemrosesan data Anda.
+
+**Di mana saya dapat menemukan dokumentasi lebih lanjut tentang fitur Aspose.Cells?**  
+Látogatás [Az Aspose hivatalos dokumentációja](https://reference.aspose.com/cells/net/) részletes útmutatókért és példákért.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells .NET dokumentáció](https://reference.aspose.com/cells/net/)

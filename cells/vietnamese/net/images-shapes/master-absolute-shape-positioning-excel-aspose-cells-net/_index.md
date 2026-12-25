@@ -109,16 +109,21 @@ Bây giờ bạn đã thành thạo việc quản lý và hiển thị vị trí
 Sẵn sàng nâng cao kỹ năng của bạn? Triển khai các giải pháp này vào dự án tiếp theo của bạn và xem sự khác biệt mà chúng tạo ra!
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Cells dành cho .NET là gì?**
-   - Một thư viện toàn diện để quản lý các tệp Excel trong các ứng dụng .NET, cung cấp nhiều tính năng bao gồm cả định vị hình dạng.
-2. **Tôi có thể sử dụng Aspose.Cells với .NET Core không?**
-   - Có, Aspose.Cells hỗ trợ cả dự án .NET Framework và .NET Core.
-3. **Làm thế nào tôi có thể điều chỉnh vị trí của nhiều hình dạng cùng một lúc?**
-   - Sử dụng vòng lặp để lặp qua một tập hợp các hình dạng trong một bảng tính để xử lý hàng loạt.
-4. **Một số cách sử dụng phổ biến cho việc định vị hình dạng trong tệp Excel là gì?**
-   - Thiết kế mẫu, tùy chỉnh báo cáo và nâng cao khả năng trực quan hóa dữ liệu.
-5. **Tôi có được hỗ trợ nếu gặp vấn đề không?**
-   - Có, Aspose cung cấp tài liệu chi tiết và diễn đàn người dùng tích cực để khắc phục sự cố và đưa ra mẹo.
+
+**Aspose.Cells dành cho .NET là gì?**  
+Một thư viện toàn diện để quản lý các tệp Excel trong các ứng dụng .NET, cung cấp nhiều tính năng bao gồm cả định vị hình dạng.
+
+**Tôi có thể sử dụng Aspose.Cells với .NET Core không?**  
+Có, Aspose.Cells hỗ trợ cả dự án .NET Framework và .NET Core.
+
+**Làm thế nào tôi có thể điều chỉnh vị trí của nhiều hình dạng cùng một lúc?**  
+Sử dụng vòng lặp để lặp qua một tập hợp các hình dạng trong một bảng tính để xử lý hàng loạt.
+
+**Một số cách sử dụng phổ biến cho việc định vị hình dạng trong tệp Excel là gì?**  
+Thiết kế mẫu, tùy chỉnh báo cáo và nâng cao khả năng trực quan hóa dữ liệu.
+
+**Tôi có được hỗ trợ nếu gặp vấn đề không?**  
+Có, Aspose cung cấp tài liệu chi tiết và diễn đàn người dùng tích cực để khắc phục sự cố và đưa ra mẹo.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/cells/net/)

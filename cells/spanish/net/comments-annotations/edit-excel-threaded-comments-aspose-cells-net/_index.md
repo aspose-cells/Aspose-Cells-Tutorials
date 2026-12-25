@@ -162,20 +162,20 @@ Editar comentarios encadenados en Excel con Aspose.Cells simplifica la colaborac
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cuál es la ventaja de utilizar Aspose.Cells para editar comentarios enhebrados?**
-   - Automatiza tareas repetitivas, ahorrando tiempo y reduciendo errores en comparación con las ediciones manuales.
-   
-2. **¿Puedo editar varios comentarios en un hilo a la vez?**
-   - Si bien este tutorial se centra en los comentarios de una sola celda, puede recorrer celdas u hojas de trabajo para aplicar una lógica similar.
+**¿Cuál es la ventaja de utilizar Aspose.Cells para editar comentarios enhebrados?**  
+Automatiza tareas repetitivas, ahorrando tiempo y reduciendo errores en comparación con las ediciones manuales.
 
-3. **¿Es Aspose.Cells .NET compatible con todos los formatos de archivos de Excel?**
-   - Sí, admite varios formatos como XLSX, XLS y CSV.
-   
-4. **¿Cómo manejo el licenciamiento de una aplicación comercial?**
-   - Compre una licencia completa a través de [Página de compra de Aspose](https://purchase.aspose.com/buy).
+**¿Puedo editar varios comentarios en un hilo a la vez?**  
+Si bien este tutorial se centra en los comentarios de una sola celda, puede recorrer celdas u hojas de trabajo para aplicar una lógica similar.
 
-5. **¿Qué pasa si usuarios con diferentes versiones de Excel necesitan acceder a mis comentarios enhebrados?**
-   - Aspose.Cells garantiza la compatibilidad entre varias versiones de Excel, ofreciendo una funcionalidad consistente.
+**¿Es Aspose.Cells .NET compatible con todos los formatos de archivos de Excel?**  
+Sí, admite varios formatos como XLSX, XLS y CSV.
+
+**¿Cómo manejo el licenciamiento de una aplicación comercial?**  
+Compre una licencia completa a través de [Página de compra de Aspose](https://purchase.aspose.com/buy).
+
+**¿Qué pasa si usuarios con diferentes versiones de Excel necesitan acceder a mis comentarios enhebrados?**  
+Aspose.Cells garantiza la compatibilidad entre varias versiones de Excel, ofreciendo una funcionalidad consistente.
 
 ## Recursos
 

@@ -175,16 +175,21 @@ Expérimentez en ajoutant des structures de signets plus complexes ou en intégr
 **Appel à l'action**:Essayez d’implémenter ces solutions dans vos projets et voyez comment elles transforment l’accessibilité des données !
 
 ## Section FAQ
-1. **Comment installer Aspose.Cells pour Java ?**
-   - Utilisez Maven ou Gradle pour inclure la dépendance comme indiqué ci-dessus.
-2. **Puis-je l'utiliser avec des versions plus anciennes de fichiers Excel ?**
-   - Oui, Aspose.Cells prend en charge une large gamme de formats et de versions de fichiers.
-3. **Que faire si mes signets n'apparaissent pas dans le PDF ?**
-   - Assurez-vous que vos options de sauvegarde sont correctement définies pour inclure les signets.
-4. **Comment puis-je gérer efficacement de grands classeurs Excel ?**
-   - Optimiser la structure des données et utiliser les techniques de gestion de la mémoire.
-5. **Y a-t-il une limite au nombre de sous-signets que je peux créer ?**
-   - Aucune limite stricte, mais tenez compte des impacts sur la lisibilité et les performances.
+
+**Comment installer Aspose.Cells pour Java ?**  
+Utilisez Maven ou Gradle pour inclure la dépendance comme indiqué ci-dessus.
+
+**Puis-je l'utiliser avec des versions plus anciennes de fichiers Excel ?**  
+Oui, Aspose.Cells prend en charge une large gamme de formats et de versions de fichiers.
+
+**Que faire si mes signets n'apparaissent pas dans le PDF ?**  
+Assurez-vous que vos options de sauvegarde sont correctement définies pour inclure les signets.
+
+**Comment puis-je gérer efficacement de grands classeurs Excel ?**  
+Optimiser la structure des données et utiliser les techniques de gestion de la mémoire.
+
+**Y a-t-il une limite au nombre de sous-signets que je peux créer ?**  
+Aucune limite stricte, mais tenez compte des impacts sur la lisibilité et les performances.
 
 ## Ressources
 - [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/java/)

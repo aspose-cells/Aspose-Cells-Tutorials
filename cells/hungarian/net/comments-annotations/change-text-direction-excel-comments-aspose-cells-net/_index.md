@@ -142,16 +142,20 @@ Készen állsz, hogy továbbfejlesszd az Excel testreszabási készségeidet? Pr
 
 ## GYIK szekció
 
-1. **Mi a fő felhasználási esete a szöveg irányának megváltoztatásának a megjegyzésekben?**
-   - Ideális többnyelvű dokumentumokhoz és jobbról balra írható nyelvek támogatásához.
-2. **Meg lehet változtatni a szöveg igazítását a szöveg irányának megváltoztatása nélkül?**
-   - Igen, mind a függőleges, mind a vízszintes igazítások egymástól függetlenül konfigurálhatók.
-3. **Ingyenesen használható az Aspose.Cells?**
-   - Próbaverzió érhető el; a teljes funkciók eléréséhez licencvásárlás vagy ideiglenes licencigénylés szükséges.
-4. **Mit tegyek, ha a módosításaim nem kerülnek mentésre megfelelően?**
-   - Ellenőrizd az írási jogosultságokat abban a könyvtárban, ahová a fájlt mented.
-5. **Hogyan integrálhatom hatékonyan az Aspose.Cells-t más rendszerekkel?**
-   - Használja ki az API-ját az adatbázisokhoz, CRM-eszközökhöz vagy jelentéskészítő platformokhoz való zökkenőmentes csatlakozáshoz.
+**Mi a fő felhasználási esete a szöveg irányának megváltoztatásának a megjegyzésekben?**  
+Ideális többnyelvű dokumentumokhoz és jobbról balra írható nyelvek támogatásához.
+
+**Meg lehet változtatni a szöveg igazítását a szöveg irányának megváltoztatása nélkül?**  
+Igen, mind a függőleges, mind a vízszintes igazítások egymástól függetlenül konfigurálhatók.
+
+**Ingyenesen használható az Aspose.Cells?**  
+Próbaverzió érhető el; a teljes funkciók eléréséhez licencvásárlás vagy ideiglenes licencigénylés szükséges.
+
+**Mit tegyek, ha a módosításaim nem kerülnek mentésre megfelelően?**  
+Ellenőrizd az írási jogosultságokat abban a könyvtárban, ahová a fájlt mented.
+
+**Hogyan integrálhatom hatékonyan az Aspose.Cells-t más rendszerekkel?**  
+Használja ki az API-ját az adatbázisokhoz, CRM-eszközökhöz vagy jelentéskészítő platformokhoz való zökkenőmentes csatlakozáshoz.
 
 ## Erőforrás
 

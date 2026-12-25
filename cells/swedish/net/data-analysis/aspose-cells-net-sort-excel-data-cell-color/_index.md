@@ -135,20 +135,20 @@ Redo att testa det? Implementera den här lösningen i dina projekt idag!
 
 ## FAQ-sektion
 
-1. **Vad är det primära användningsfallet för sortering efter cellfärg?**
-   - Sortering efter cellfärg är idealiskt för att visuellt särskilja data och automatisera uppgifter baserat på specifika villkor.
+**Vad är det primära användningsfallet för sortering efter cellfärg?**  
+Sortering efter cellfärg är idealiskt för att visuellt särskilja data och automatisera uppgifter baserat på specifika villkor.
 
-2. **Kan jag sortera flera kolumner efter olika färger samtidigt?**
-   - Ja, du kan lägga till flera nycklar till `DataSorter` objekt, vart och ett med sina egna kriterier.
+**Kan jag sortera flera kolumner efter olika färger samtidigt?**  
+Ja, du kan lägga till flera nycklar till `DataSorter` objekt, vart och ett med sina egna kriterier.
 
-3. **Vad ska jag göra om min sorteringsoperation misslyckas?**
-   - Kontrollera vanliga problem som felaktiga cellreferenser eller datatyper som inte stöds i din datauppsättning.
+**Vad ska jag göra om min sorteringsoperation misslyckas?**  
+Kontrollera vanliga problem som felaktiga cellreferenser eller datatyper som inte stöds i din datauppsättning.
 
-4. **Är det möjligt att sortera data utan att använda Aspose.Cells?**
-   - Om möjligt erbjuder Aspose.Cells en mer effektiv och funktionsrik lösning skräddarsydd för .NET-applikationer.
+**Är det möjligt att sortera data utan att använda Aspose.Cells?**  
+Om möjligt erbjuder Aspose.Cells en mer effektiv och funktionsrik lösning skräddarsydd för .NET-applikationer.
 
-5. **Hur kan jag få support om jag stöter på ett problem?**
-   - Besök [Aspose Supportforum](https://forum.aspose.com/c/cells/9) för hjälp från experter och utvecklare i samhället.
+**Hur kan jag få support om jag stöter på ett problem?**  
+Besök [Aspose Supportforum](https://forum.aspose.com/c/cells/9) för hjälp från experter och utvecklare i samhället.
 
 ## Resurser
 - **Dokumentation:** Utforska detaljerade guider på [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/).

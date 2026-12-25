@@ -157,16 +157,21 @@ Al integrar estas funciones, ha mejorado la capacidad de sus aplicaciones Java p
 **Próximos pasos:** Profundice en la extensa documentación de la API y experimente con otras funciones como la creación de gráficos o herramientas de análisis de datos.
 
 ## Sección de preguntas frecuentes
-1. **¿Para qué se utiliza Aspose.Cells para Java?**
-   - Se utiliza principalmente para crear, modificar y convertir archivos Excel en aplicaciones Java.
-2. **¿Cómo puedo evitar páginas en blanco al guardar como PDF?**
-   - Utilice el `setOutputBlankPageWhenNothingToPrint(false)` opción en `PdfSaveOptions`.
-3. **¿Puede Aspose.Cells gestionar grandes conjuntos de datos de manera eficiente?**
-   - Sí, está optimizado para el rendimiento, pero siempre tenga en cuenta las prácticas de administración de memoria.
-4. **¿Tiene algún coste utilizar Aspose.Cells para Java?**
-   - Hay una prueba gratuita disponible; se pueden adquirir licencias compradas o temporales desde el sitio web de Aspose.
-5. **¿Cómo integro Aspose.Cells con otros sistemas?**
-   - Puede utilizar sus amplias funciones de API para conectarse con bases de datos, servicios web y más.
+
+**¿Para qué se utiliza Aspose.Cells para Java?**  
+Se utiliza principalmente para crear, modificar y convertir archivos Excel en aplicaciones Java.
+
+**¿Cómo puedo evitar páginas en blanco al guardar como PDF?**  
+Utilice el `setOutputBlankPageWhenNothingToPrint(false)` opción en `PdfSaveOptions`.
+
+**¿Puede Aspose.Cells gestionar grandes conjuntos de datos de manera eficiente?**  
+Sí, está optimizado para el rendimiento, pero siempre tenga en cuenta las prácticas de administración de memoria.
+
+**¿Tiene algún coste utilizar Aspose.Cells para Java?**  
+Hay una prueba gratuita disponible; se pueden adquirir licencias compradas o temporales desde el sitio web de Aspose.
+
+**¿Cómo integro Aspose.Cells con otros sistemas?**  
+Puede utilizar sus amplias funciones de API para conectarse con bases de datos, servicios web y más.
 
 ## Recursos
 - [Documentación de Aspose.Cells](https://reference.aspose.com/cells/java/)

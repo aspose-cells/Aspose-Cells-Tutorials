@@ -150,20 +150,20 @@ Jeśli chcesz dowiedzieć się więcej, rozważ dokładniejsze zapoznanie się z
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Cells dla .NET?**
-   - To potężna biblioteka służąca do pracy z arkuszami kalkulacyjnymi, w tym także z wykresami.
+**Czym jest Aspose.Cells dla .NET?**  
+To potężna biblioteka służąca do pracy z arkuszami kalkulacyjnymi, w tym także z wykresami.
 
-2. **Czy mogę zmieniać etykiety znaczników na wielu wykresach jednocześnie?**
-   - Tak, przejrzyj zbiór wykresów w arkuszu kalkulacyjnym, aby zastosować zmiany na wszystkich wykresach.
+**Czy mogę zmieniać etykiety znaczników na wielu wykresach jednocześnie?**  
+Tak, przejrzyj zbiór wykresów w arkuszu kalkulacyjnym, aby zastosować zmiany na wszystkich wykresach.
 
-3. **Czy potrzebuję licencji na komercyjne wykorzystanie Aspose.Cells?**
-   - W przypadku zastosowań komercyjnych wykraczających poza okres próbny wymagany jest zakup licencji tymczasowej.
+**Czy potrzebuję licencji na komercyjne wykorzystanie Aspose.Cells?**  
+W przypadku zastosowań komercyjnych wykraczających poza okres próbny wymagany jest zakup licencji tymczasowej.
 
-4. **Jak rozwiązywać problemy z manipulacją wykresami?**
-   - Upewnij się, że ustawiłeś prawidłowe indeksy wykresu i ścieżki, i zapoznaj się z dokumentacją dotyczącą parametrów metody.
+**Jak rozwiązywać problemy z manipulacją wykresami?**  
+Upewnij się, że ustawiłeś prawidłowe indeksy wykresu i ścieżki, i zapoznaj się z dokumentacją dotyczącą parametrów metody.
 
-5. **Czy Aspose.Cells może wydajnie obsługiwać duże zbiory danych?**
-   - Tak, jest zoptymalizowany pod kątem wydajności, ale aby uzyskać najlepsze wyniki, należy przetwarzać dane w łatwych do zarządzania blokach.
+**Czy Aspose.Cells może wydajnie obsługiwać duże zbiory danych?**  
+Tak, jest zoptymalizowany pod kątem wydajności, ale aby uzyskać najlepsze wyniki, należy przetwarzać dane w łatwych do zarządzania blokach.
 
 ## Zasoby
 - **Dokumentacja:** [Dokumentacja Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

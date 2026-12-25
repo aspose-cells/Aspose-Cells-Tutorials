@@ -153,16 +153,21 @@ Parabéns! Você aprendeu a carregar uma pasta de trabalho do Excel, acessar for
 Experimente implementar essas técnicas em seus projetos hoje mesmo!
 
 ## Seção de perguntas frequentes
-1. **Qual é a diferença entre espaçamento de caracteres e espaçamento de linha?**
-   - O espaçamento entre caracteres ajusta o espaço entre os caracteres; o espaçamento entre linhas ajusta o espaço entre as linhas de texto.
-2. **Posso usar o Aspose.Cells com outras linguagens de programação?**
-   - Sim, o Aspose oferece bibliotecas para .NET, C++, Python, etc.
-3. **É necessária uma licença para começar a usar o Aspose.Cells?**
-   - Uma avaliação gratuita está disponível, mas para obter todos os recursos, você precisará de uma licença temporária ou adquirida.
-4. **Como posso lidar com arquivos grandes do Excel de forma eficiente com o Aspose.Cells?**
-   - Utilize técnicas de gerenciamento de memória e considere otimizar as configurações do seu ambiente Java.
-5. **Posso personalizar outras propriedades de texto além do espaçamento de caracteres?**
-   - Com certeza! Você pode modificar o tamanho, a cor, o estilo e muito mais da fonte usando métodos semelhantes no Aspose.Cells.
+
+**Qual é a diferença entre espaçamento de caracteres e espaçamento de linha?**  
+O espaçamento entre caracteres ajusta o espaço entre os caracteres; o espaçamento entre linhas ajusta o espaço entre as linhas de texto.
+
+**Posso usar o Aspose.Cells com outras linguagens de programação?**  
+Sim, o Aspose oferece bibliotecas para .NET, C++, Python, etc.
+
+**É necessária uma licença para começar a usar o Aspose.Cells?**  
+Uma avaliação gratuita está disponível, mas para obter todos os recursos, você precisará de uma licença temporária ou adquirida.
+
+**Como posso lidar com arquivos grandes do Excel de forma eficiente com o Aspose.Cells?**  
+Utilize técnicas de gerenciamento de memória e considere otimizar as configurações do seu ambiente Java.
+
+**Posso personalizar outras propriedades de texto além do espaçamento de caracteres?**  
+Com certeza! Você pode modificar o tamanho, a cor, o estilo e muito mais da fonte usando métodos semelhantes no Aspose.Cells.
 
 ## Recursos
 - [Documentação do Aspose.Cells](https://reference.aspose.com/cells/java/)

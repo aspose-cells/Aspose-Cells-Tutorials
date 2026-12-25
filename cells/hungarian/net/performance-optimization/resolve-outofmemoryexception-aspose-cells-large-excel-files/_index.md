@@ -135,20 +135,20 @@ Javasoljuk, hogy alkalmazd ezeket a stratégiákat, és tapasztald meg a külön
 
 ## GYIK szekció
 
-1. **Mi az `OutOfMemoryException`?** 
-   Egy hiba, amely akkor fordul elő, amikor egy program adatbetöltés vagy -feldolgozás közben elfogy a rendelkezésre álló rendszermemória.
+**Mi az `OutOfMemoryException`?**  
+Egy hiba, amely akkor fordul elő, amikor egy program adatbetöltés vagy -feldolgozás közben elfogy a rendelkezésre álló rendszermemória.
 
-2. **Hogyan segít az Aspose.Cells ebben a problémában?**
-   A memóriabeállítások konfigurálásával optimalizálja a memória használatát a fájlműveletek során.
+**Hogyan segít az Aspose.Cells ebben a problémában?**  
+A memóriabeállítások konfigurálásával optimalizálja a memória használatát a fájlműveletek során.
 
-3. **Ingyenesen használhatom az Aspose.Cells-t?**
-   Igen, ingyenes próbaverzió áll rendelkezésre [itt](https://releases.aspose.com/cells/net/).
+**Ingyenesen használhatom az Aspose.Cells-t?**  
+Igen, ingyenes próbaverzió áll rendelkezésre [itt](https://releases.aspose.com/cells/net/).
 
-4. **Mit tegyek, ha a beállítás után is memóriaproblémákat tapasztalok? `MemoryPreference`?**
-   Ellenőrizd a rendszer RAM-jának elérhetőségét, és fontold meg az adatok kisebb részletekben történő feldolgozását.
+**Mit tegyek, ha a beállítás után is memóriaproblémákat tapasztalok? `MemoryPreference`?**  
+Ellenőrizd a rendszer RAM-jának elérhetőségét, és fontold meg az adatok kisebb részletekben történő feldolgozását.
 
-5. **Hol kaphatok támogatást az Aspose.Cells-hez?**
-   Csatlakozz a [Aspose Fórum](https://forum.aspose.com/c/cells/9) kérdéseket feltenni és meglátásokat megosztani más felhasználókkal.
+**Hol kaphatok támogatást az Aspose.Cells-hez?**  
+Csatlakozz a [Aspose Fórum](https://forum.aspose.com/c/cells/9) kérdéseket feltenni és meglátásokat megosztani más felhasználókkal.
 
 ## Erőforrás
 - **Dokumentáció**: Fedezze fel az útmutatókat itt: [Aspose dokumentáció](https://reference.aspose.com/cells/net/)

@@ -121,16 +121,21 @@ Du har nu lärt dig hur man identifierar cellvärden med ett enkelt citatteckenp
 **Uppmaning till handling:** Försök att implementera den här lösningen i ditt nästa projekt för att hantera prefixerade cellvärden sömlöst!
 
 ## FAQ-sektion
-1. **Vad är ett prefix för ett enkelt citattecken?**
-   - Ett enkelt citattecken i början av text i Excel förhindrar att den känns igen som en formel.
-2. **Hur detekterar Aspose.Cells dessa prefix?**
-   - Den använder `QuotePrefix` egenskapen i cellens stil för att identifiera prefixerade värden.
-3. **Kan jag använda den här metoden för numeriska data?**
-   - Även om du kan kontrollera, används enkla citattecken vanligtvis med text för att förhindra att Excel tolkar den som en formel.
-4. **Vad händer om min Aspose.Cells-version är föråldrad?**
-   - Sök efter uppdateringar via NuGet och säkerställ kompatibilitet med din projektkonfiguration.
-5. **Var kan jag hitta fler exempel?**
-   - Besök [Aspose-dokumentation](https://reference.aspose.com/cells/net/) för omfattande guider och handledningar.
+
+**Vad är ett prefix för ett enkelt citattecken?**  
+Ett enkelt citattecken i början av text i Excel förhindrar att den känns igen som en formel.
+
+**Hur detekterar Aspose.Cells dessa prefix?**  
+Den använder `QuotePrefix` egenskapen i cellens stil för att identifiera prefixerade värden.
+
+**Kan jag använda den här metoden för numeriska data?**  
+Även om du kan kontrollera, används enkla citattecken vanligtvis med text för att förhindra att Excel tolkar den som en formel.
+
+**Vad händer om min Aspose.Cells-version är föråldrad?**  
+Sök efter uppdateringar via NuGet och säkerställ kompatibilitet med din projektkonfiguration.
+
+**Var kan jag hitta fler exempel?**  
+Besök [Aspose-dokumentation](https://reference.aspose.com/cells/net/) för omfattande guider och handledningar.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/cells/net/)

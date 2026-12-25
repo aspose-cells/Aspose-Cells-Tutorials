@@ -117,16 +117,21 @@ Az útmutató követésével megtanultad, hogyan teheted biztonságossá Excel V
 Érdemes lehet megfontolni az Aspose.Cells további funkcióit, például az adatkezelést, a formázási lehetőségeket és a robusztusabb biztonsági beállításokat. Ez lehetővé teszi, hogy kifinomult, Excel-alapú megoldásokat hozzon létre fokozott védelemmel és funkcionalitással.
 
 ## GYIK szekció
-1. **Mi a VBA-projektek Excelben történő védelmének elsődleges felhasználási esete?**
-   - Az üzleti logika és a zárt számítások védelme a jogosulatlan hozzáférés vagy módosítások megakadályozása érdekében.
-2. **Később eltávolíthatom a jelszóvédelmet egy VBA-projektből?**
-   - Igen, szükség esetén módosíthatod a kódot a védelem eltávolításához.
-3. **Az Aspose.Cells támogat más fájlformátumokat is az Excelen kívül?**
-   - Igen, támogatja a különféle táblázatformátumokat, például a CSV-t és az OpenOffice-táblázatokat.
-4. **Van-e korlátozás arra vonatkozóan, hogy hány munkafüzetet dolgozhatok fel az Aspose.Cells-szel?**
-   - A könyvtár több fájl hatékony kezelésére van optimalizálva; a teljesítmény azonban a rendszer erőforrásaitól függően változhat.
-5. **Hogyan oldhatom meg az Aspose.Cells telepítési problémáit?**
-   - Győződjön meg arról, hogy telepítve van a legújabb .NET-keretrendszer, és ellenőrizze a NuGet-adattárakhoz való hálózati hozzáférést, ha Package Managert használ.
+
+**Mi a VBA-projektek Excelben történő védelmének elsődleges felhasználási esete?**  
+Az üzleti logika és a zárt számítások védelme a jogosulatlan hozzáférés vagy módosítások megakadályozása érdekében.
+
+**Később eltávolíthatom a jelszóvédelmet egy VBA-projektből?**  
+Igen, szükség esetén módosíthatod a kódot a védelem eltávolításához.
+
+**Az Aspose.Cells támogat más fájlformátumokat is az Excelen kívül?**  
+Igen, támogatja a különféle táblázatformátumokat, például a CSV-t és az OpenOffice-táblázatokat.
+
+**Van-e korlátozás arra vonatkozóan, hogy hány munkafüzetet dolgozhatok fel az Aspose.Cells-szel?**  
+A könyvtár több fájl hatékony kezelésére van optimalizálva; a teljesítmény azonban a rendszer erőforrásaitól függően változhat.
+
+**Hogyan oldhatom meg az Aspose.Cells telepítési problémáit?**  
+Győződjön meg arról, hogy telepítve van a legújabb .NET-keretrendszer, és ellenőrizze a NuGet-adattárakhoz való hálózati hozzáférést, ha Package Managert használ.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

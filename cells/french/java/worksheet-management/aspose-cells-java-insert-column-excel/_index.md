@@ -147,20 +147,21 @@ Expérimentez davantage en explorant d'autres fonctionnalités d'Aspose.Cells co
 **Appel à l'action**:Essayez d'implémenter cette solution dans vos projets et explorez tout le potentiel d'Aspose.Cells !
 
 ## Section FAQ (H2)
-1. **Comment gérer des fichiers Excel volumineux avec Aspose.Cells ?**
-   - Utilisez les API de streaming et ajustez les paramètres JVM pour une meilleure gestion de la mémoire.
-   
-2. **Puis-je utiliser Aspose.Cells sans licence ?**
-   - Oui, mais le résultat comportera des filigranes d'évaluation. Envisagez d'obtenir une licence temporaire ou payante.
 
-3. **Quelle est la différence entre les configurations Maven et Gradle pour Aspose.Cells ?**
-   - Les deux gèrent les dépendances ; choisissez en fonction de la préférence du système de construction de votre projet.
+**Comment gérer des fichiers Excel volumineux avec Aspose.Cells ?**  
+Utilisez les API de streaming et ajustez les paramètres JVM pour une meilleure gestion de la mémoire.
 
-4. **Comment personnaliser la logique d’insertion de colonnes ?**
-   - Utiliser d’autres méthodes dans `Cells` classe pour manipuler les structures du classeur selon les besoins.
+**Puis-je utiliser Aspose.Cells sans licence ?**  
+Oui, mais le résultat comportera des filigranes d'évaluation. Envisagez d'obtenir une licence temporaire ou payante.
 
-5. **Existe-t-il des limitations lors de l’insertion de colonnes à l’aide d’Aspose.Cells ?**
-   - Assurez-vous que les valeurs et les formules des cellules s'ajustent correctement après l'insertion pour éviter les incohérences de données.
+**Quelle est la différence entre les configurations Maven et Gradle pour Aspose.Cells ?**  
+Les deux gèrent les dépendances ; choisissez en fonction de la préférence du système de construction de votre projet.
+
+**Comment personnaliser la logique d’insertion de colonnes ?**  
+Utiliser d’autres méthodes dans `Cells` classe pour manipuler les structures du classeur selon les besoins.
+
+**Existe-t-il des limitations lors de l’insertion de colonnes à l’aide d’Aspose.Cells ?**  
+Assurez-vous que les valeurs et les formules des cellules s'ajustent correctement après l'insertion pour éviter les incohérences de données.
 
 ## Ressources
 - [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/java/)

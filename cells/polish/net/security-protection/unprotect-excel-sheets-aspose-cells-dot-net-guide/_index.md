@@ -148,16 +148,20 @@ Dzięki temu przewodnikowi nauczyłeś się, jak skutecznie usuwać ochronę ark
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Cells?**
-   - Kompleksowa biblioteka do pracy z plikami Excel w środowiskach .NET.
-2. **Czy mogę chronić arkusz kalkulacyjny po usunięciu ochrony?**
-   - Tak, możesz ponownie zastosować ochronę za pomocą `Protect` metodę z żądanymi parametrami.
-3. **Czy muszę podać hasło przy usuwaniu zabezpieczenia arkusza?**
-   - Jeśli nie ustawiono hasła, nie trzeba go podawać podczas wykonywania połączenia. `Unprotect()`.
-4. **Jakie formaty plików obsługuje Aspose.Cells?**
-   - Obsługuje wiele formatów Excela, w tym XLS i XLSX.
-5. **Gdzie mogę znaleźć dokumentację zaawansowanych funkcji?**
-   - Odwiedź [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/) aby uzyskać szczegółowe instrukcje dotyczące dodatkowych funkcjonalności.
+**Czym jest Aspose.Cells?**  
+Kompleksowa biblioteka do pracy z plikami Excel w środowiskach .NET.
+
+**Czy mogę chronić arkusz kalkulacyjny po usunięciu ochrony?**  
+Tak, możesz ponownie zastosować ochronę za pomocą `Protect` metodę z żądanymi parametrami.
+
+**Czy muszę podać hasło przy usuwaniu zabezpieczenia arkusza?**  
+Jeśli nie ustawiono hasła, nie trzeba go podawać podczas wykonywania połączenia. `Unprotect()`.
+
+**Jakie formaty plików obsługuje Aspose.Cells?**  
+Obsługuje wiele formatów Excela, w tym XLS i XLSX.
+
+**Gdzie mogę znaleźć dokumentację zaawansowanych funkcji?**  
+Odwiedź [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/) aby uzyskać szczegółowe instrukcje dotyczące dodatkowych funkcjonalności.
 
 ## Zasoby
 - **Dokumentacja:** [Odwiedź tutaj](https://reference.aspose.com/cells/net/)

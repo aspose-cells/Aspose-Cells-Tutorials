@@ -128,16 +128,21 @@ In questo tutorial, hai imparato a sfruttare la potenza di Aspose.Cells per .NET
 I prossimi passi prevedono l'approfondimento di altre funzionalità di Aspose.Cells o l'integrazione di questa soluzione in progetti più ampi.
 
 ## Sezione FAQ
-1. **Che cos'è Aspose.Cells per .NET?**
-   - Una libreria robusta per la manipolazione programmatica dei file Excel, che offre un'ampia gamma di funzionalità, come la creazione di cartelle di lavoro, la gestione dei dati e la formattazione.
-2. **Come faccio a installare Aspose.Cells nel mio progetto?**
-   - Utilizzare la CLI .NET o la console di Gestione pacchetti come descritto nella sezione di configurazione sopra.
-3. **Posso aggiungere commenti a più celle contemporaneamente?**
-   - Sì, scorrere un intervallo di celle e utilizzare `Comments.Add` per ogni cellula bersaglio.
-4. **Quali opzioni di personalizzazione sono disponibili per i commenti?**
-   - Utilizzando la ricca API di Aspose.Cells puoi regolare l'allineamento del testo, il colore del carattere, il colore dello sfondo e molto altro.
-5. **Come posso gestire in modo efficiente file Excel di grandi dimensioni?**
-   - Sfrutta le funzionalità di streaming e gestisci la memoria in modo efficace eliminando gli oggetti quando non sono più necessari.
+
+**Che cos'è Aspose.Cells per .NET?**  
+Una libreria robusta per la manipolazione programmatica dei file Excel, che offre un'ampia gamma di funzionalità, come la creazione di cartelle di lavoro, la gestione dei dati e la formattazione.
+
+**Come faccio a installare Aspose.Cells nel mio progetto?**  
+Utilizzare la CLI .NET o la console di Gestione pacchetti come descritto nella sezione di configurazione sopra.
+
+**Posso aggiungere commenti a più celle contemporaneamente?**  
+Sì, scorrere un intervallo di celle e utilizzare `Comments.Add` per ogni cellula bersaglio.
+
+**Quali opzioni di personalizzazione sono disponibili per i commenti?**  
+Utilizzando la ricca API di Aspose.Cells puoi regolare l'allineamento del testo, il colore del carattere, il colore dello sfondo e molto altro.
+
+**Come posso gestire in modo efficiente file Excel di grandi dimensioni?**  
+Sfrutta le funzionalità di streaming e gestisci la memoria in modo efficace eliminando gli oggetti quando non sono più necessari.
 
 ## Risorse
 - [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/net/)

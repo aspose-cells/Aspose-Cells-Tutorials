@@ -179,20 +179,20 @@ pdfSaveOpt.CustomPropertiesExport = Rendering.PdfCustomPropertiesExport.Standard
 
 ## 常见问题解答部分
 
-1. **Excel 中的自定义属性是什么？**
-   - 自定义属性是添加到 Excel 文件中的元数据元素，用于存储除标准数据之外的附加信息。
-   
-2. **我可以仅导出特定的自定义属性吗？**
-   - 是的，您可以配置要包含哪些属性 `PdfSaveOptions`。
-   
-3. **Aspose.Cells 可以无限期免费使用吗？**
-   - 有试用版可用，但完全访问需要购买许可证或申请临时许可证。
+**Excel 中的自定义属性是什么？**  
+自定义属性是添加到 Excel 文件中的元数据元素，用于存储除标准数据之外的附加信息。
 
-4. **如何使用 Aspose.Cells 高效处理大型 Excel 文件？**
-   - 使用流技术并优化您的 PdfSaveOptions 设置以获得更好的性能。
+**我可以仅导出特定的自定义属性吗？**  
+是的，您可以配置要包含哪些属性 `PdfSaveOptions`。
 
-5. **如果遇到问题，我可以在哪里找到支持？**
-   - 访问 [Aspose 论坛](https://forum.aspose.com/c/cells/9) 寻求社区和专业援助。
+**Aspose.Cells 可以无限期免费使用吗？**  
+有试用版可用，但完全访问需要购买许可证或申请临时许可证。
+
+**如何使用 Aspose.Cells 高效处理大型 Excel 文件？**  
+使用流技术并优化您的 PdfSaveOptions 设置以获得更好的性能。
+
+**如果遇到问题，我可以在哪里找到支持？**  
+访问 [Aspose 论坛](https://forum.aspose.com/c/cells/9) 寻求社区和专业援助。
 
 ## 资源
 

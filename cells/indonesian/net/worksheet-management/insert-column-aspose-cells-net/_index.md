@@ -133,16 +133,21 @@ Megtanultad, hogyan szúrhatsz be oszlopot egy Excel-fájlba az Aspose.Cells for
 - Integrálja ezt a funkciót egy nagyobb automatizálási projektbe.
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells elsődleges felhasználási esete?**
-   - Az Excel fájlok kezelésének automatizálása anélkül, hogy a Microsoft Office telepítve lenne a szerveren.
-2. **Használhatom az Aspose.Cells-t felhőalapú környezetben?**
-   - Igen, különféle környezeteket támogat, beleértve a .NET Core alkalmazásokat és webszolgáltatásokat.
-3. **Hogyan kezelhetek nagy adathalmazokat hatékonyan az Aspose.Cells segítségével?**
-   - Használjon kötegelt feldolgozási technikákat, és optimalizálja a memóriahasználatot az objektumok azonnali eltávolításával.
-4. **Milyen típusú Excel fájlokat lehet kezelni az Aspose.Cells segítségével?**
-   - XLS, XLSX és más támogatott formátumokkal is dolgozhat.
-5. **Van mód kipróbálni az Aspose.Cells-t vásárlás előtt?**
-   - Igen, elkezdheted egy ingyenes próbaverzióval tőlük [kiadási oldal](https://releases.aspose.com/cells/net/).
+
+**Mi az Aspose.Cells elsődleges felhasználási esete?**  
+Az Excel fájlok kezelésének automatizálása anélkül, hogy a Microsoft Office telepítve lenne a szerveren.
+
+**Használhatom az Aspose.Cells-t felhőalapú környezetben?**  
+Igen, különféle környezeteket támogat, beleértve a .NET Core alkalmazásokat és webszolgáltatásokat.
+
+**Hogyan kezelhetek nagy adathalmazokat hatékonyan az Aspose.Cells segítségével?**  
+Használjon kötegelt feldolgozási technikákat, és optimalizálja a memóriahasználatot az objektumok azonnali eltávolításával.
+
+**Milyen típusú Excel fájlokat lehet kezelni az Aspose.Cells segítségével?**  
+XLS, XLSX és más támogatott formátumokkal is dolgozhat.
+
+**Van mód kipróbálni az Aspose.Cells-t vásárlás előtt?**  
+Igen, elkezdheted egy ingyenes próbaverzióval tőlük [kiadási oldal](https://releases.aspose.com/cells/net/).
 
 ## Erőforrás
 - **Dokumentáció**Részletes API-referenciákért látogasson el a következő oldalra: [Az Aspose dokumentációja](https://reference.aspose.com/cells/net/).

@@ -150,16 +150,21 @@ A további fejlesztéshez fedezze fel az Aspose.Cells által kínált további r
 Készen állsz arra, hogy fejleszd Excel feldolgozási képességeidet? Próbáld ki ezt a megoldást még ma!
 
 ## GYIK szekció
-1. **Hogyan tudok több oszlop szerint különböző sorrendben rendezni?**
-   - Használd a `addKey` metódust többször is különböző paraméterekkel a rendezési kritériumok meghatározásához.
-2. **Használhatom az Aspose.Cells-t Java-ban licenc nélkül?**
-   - Igen, de kiértékelési módban működik, a feldolgozott sorok és cellák számára vonatkozó korlátozásokkal.
-3. **Milyen gyakori hibák fordulnak elő az Aspose.Cells Maven/Gradle használatával történő beállításakor?**
-   - Győződjön meg arról, hogy az Ön `pom.xml` vagy `build.gradle` A fájlnak meg van adva a megfelelő verziója a függőségekhez.
-4. **Hogyan igényelhetek ideiglenes licencet a projektemre?**
-   - Töltse le az ideiglenes licencet a [Aspose weboldal](https://purchase.aspose.com/temporary-license/) és használd a `setLicense` a beállítási útmutatóban látható módon.
-5. **Lehetséges az adatokat más cellatulajdonságok alapján rendezni?**
-   - Igen, az Aspose.Cells támogatja az értékek, betűtípusok és akár egyéni kritériumok szerinti rendezést is a sokoldalú API-ján keresztül.
+
+**Hogyan tudok több oszlop szerint különböző sorrendben rendezni?**  
+Használd a `addKey` metódust többször is különböző paraméterekkel a rendezési kritériumok meghatározásához.
+
+**Használhatom az Aspose.Cells-t Java-ban licenc nélkül?**  
+Igen, de kiértékelési módban működik, a feldolgozott sorok és cellák számára vonatkozó korlátozásokkal.
+
+**Milyen gyakori hibák fordulnak elő az Aspose.Cells Maven/Gradle használatával történő beállításakor?**  
+Győződjön meg arról, hogy az Ön `pom.xml` vagy `build.gradle` A fájlnak meg van adva a megfelelő verziója a függőségekhez.
+
+**Hogyan igényelhetek ideiglenes licencet a projektemre?**  
+Töltse le az ideiglenes licencet a [Aspose weboldal](https://purchase.aspose.com/temporary-license/) és használd a `setLicense` a beállítási útmutatóban látható módon.
+
+**Lehetséges az adatokat más cellatulajdonságok alapján rendezni?**  
+Igen, az Aspose.Cells támogatja az értékek, betűtípusok és akár egyéni kritériumok szerinti rendezést is a sokoldalú API-ján keresztül.
 
 ## Erőforrás
 - [Aspose.Cells Java dokumentáció](https://reference.aspose.com/cells/java/)

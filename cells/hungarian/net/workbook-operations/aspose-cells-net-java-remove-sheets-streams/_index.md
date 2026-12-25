@@ -139,20 +139,20 @@ Az Aspose.Cells .NET ezen funkcióinak elsajátításával Java nyelven fejleszt
 
 ## GYIK szekció
 
-1. **Hogyan kezeljem a kivételeket egy munkalap eltávolításakor?**
-   - Csomagold a kódodat try-catch blokkokba a hibák szabályos kezelése és az informatív üzenetek megjelenítése érdekében.
-   
-2. **Használhatom az Aspose.Cells-t nagy Excel fájlokkal?**
-   - Igen, hatékonyan kezeli a memóriahasználatot, de szükség esetén érdemes lehet nagyon nagy fájlokat felosztani.
+**Hogyan kezeljem a kivételeket egy munkalap eltávolításakor?**  
+Csomagold a kódodat try-catch blokkokba a hibák szabályos kezelése és az informatív üzenetek megjelenítése érdekében.
 
-3. **Milyen előnyei vannak a fájlfolyamok használatának az Aspose.Cells-szel?**
-   - A streamek lehetővé teszik az adatok hatékony kezelését anélkül, hogy teljes fájlokat kellene a memóriába tölteni, ezáltal csökkentve az erőforrás-fogyasztást.
-   
-4. **Az Aspose.Cells minden Excel verzióhoz használható?**
-   - Igen, az Excel formátumok széles skáláját támogatja, biztosítva a kompatibilitást a különböző verziók között.
+**Használhatom az Aspose.Cells-t nagy Excel fájlokkal?**  
+Igen, hatékonyan kezeli a memóriahasználatot, de szükség esetén érdemes lehet nagyon nagy fájlokat felosztani.
 
-5. **Hogyan kaphatok támogatást, ha problémákba ütközöm?**
-   - Látogassa meg a [Aspose fórum](https://forum.aspose.com/c/cells/9) közösségi és szakmai támogatásért.
+**Milyen előnyei vannak a fájlfolyamok használatának az Aspose.Cells-szel?**  
+A streamek lehetővé teszik az adatok hatékony kezelését anélkül, hogy teljes fájlokat kellene a memóriába tölteni, ezáltal csökkentve az erőforrás-fogyasztást.
+
+**Az Aspose.Cells minden Excel verzióhoz használható?**  
+Igen, az Excel formátumok széles skáláját támogatja, biztosítva a kompatibilitást a különböző verziók között.
+
+**Hogyan kaphatok támogatást, ha problémákba ütközöm?**  
+Látogassa meg a [Aspose fórum](https://forum.aspose.com/c/cells/9) közösségi és szakmai támogatásért.
 
 ## Erőforrás
 

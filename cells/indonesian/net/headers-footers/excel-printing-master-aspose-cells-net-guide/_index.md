@@ -147,16 +147,21 @@ Kini Anda memiliki keterampilan untuk mencetak halaman tertentu dari buku kerja 
 - Integrasikan fungsi-fungsi ini ke dalam proyek yang lebih besar untuk mengotomatiskan alur kerja dokumen.
 
 ## GYIK szekció
-1. **Apa persyaratan sistem untuk menggunakan Aspose.Cells for .NET?**
-   - Kompatibel dengan .NET Framework versi 4.6 atau lebih tinggi dan aplikasi .NET Core/Standard.
-2. **Bagaimana saya dapat menangani kesalahan printer saat menggunakan Aspose.Cells?**
-   - Periksa konektivitas printer, pastikan spesifikasi nama printer yang benar, dan verifikasi validitas rentang halaman dalam kode Anda.
-3. **Bisakah saya mencetak ke berkas PDF dan bukan ke printer fisik?**
-   - Ya, konfigurasikan `ImageOrPrintOptions` untuk menyimpan keluaran sebagai PDF untuk keperluan distribusi atau pengarsipan lebih lanjut.
-4. **Apa yang harus saya lakukan jika saya mengalami masalah lisensi dengan Aspose.Cells?**
-   - Tinjau pengaturan lisensi Anda dan hubungi [Aspose támogatás](https://forum.aspose.com/c/cells/9) ha szükséges.
-5. **Apakah ada batasan saat mencetak buku kerja berukuran besar?**
-   - Kinerja dapat bervariasi berdasarkan sumber daya sistem; pertimbangkan untuk membagi dokumen yang sangat besar untuk pemrosesan yang optimal.
+
+**Apa persyaratan sistem untuk menggunakan Aspose.Cells for .NET?**  
+Kompatibel dengan .NET Framework versi 4.6 atau lebih tinggi dan aplikasi .NET Core/Standard.
+
+**Bagaimana saya dapat menangani kesalahan printer saat menggunakan Aspose.Cells?**  
+Periksa konektivitas printer, pastikan spesifikasi nama printer yang benar, dan verifikasi validitas rentang halaman dalam kode Anda.
+
+**Bisakah saya mencetak ke berkas PDF dan bukan ke printer fisik?**  
+Ya, konfigurasikan `ImageOrPrintOptions` untuk menyimpan keluaran sebagai PDF untuk keperluan distribusi atau pengarsipan lebih lanjut.
+
+**Apa yang harus saya lakukan jika saya mengalami masalah lisensi dengan Aspose.Cells?**  
+Tinjau pengaturan lisensi Anda dan hubungi [Aspose támogatás](https://forum.aspose.com/c/cells/9) ha szükséges.
+
+**Apakah ada batasan saat mencetak buku kerja berukuran besar?**  
+Kinerja dapat bervariasi berdasarkan sumber daya sistem; pertimbangkan untuk membagi dokumen yang sangat besar untuk pemrosesan yang optimal.
 
 ## Erőforrás
 - **Dokumentáció**:Jelajahi panduan lengkap di [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/).

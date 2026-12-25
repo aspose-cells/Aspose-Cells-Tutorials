@@ -140,16 +140,20 @@ To further explore the library's potential, consider experimenting with addition
 
 ## FAQ Section
 
-1. **How do I handle large Excel workbooks with Aspose.Cells?**
-   - Use efficient memory management techniques, such as disposing of objects after use.
-2. **Can I customize more HTML save options?**
-   - Yes, explore `HtmlSaveOptions` for additional configurations like CSS styling and meta tags.
-3. **What if my Excel file has formulas that need to be preserved in HTML?**
-   - Ensure that formula results are visible by evaluating the workbook before conversion.
-4. **How can I obtain a permanent license for Aspose.Cells?**
-   - Visit [Aspose's purchase page](https://purchase.aspose.com/buy) to explore licensing options.
-5. **What if my output HTML file doesn't display correctly in browsers?**
-   - Check browser compatibility and ensure your HTML save options are appropriately set.
+**How do I handle large Excel workbooks with Aspose.Cells?**  
+Use efficient memory management techniques, such as disposing of objects after use.
+
+**Can I customize more HTML save options?**  
+Yes, explore `HtmlSaveOptions` for additional configurations like CSS styling and meta tags.
+
+**What if my Excel file has formulas that need to be preserved in HTML?**  
+Ensure that formula results are visible by evaluating the workbook before conversion.
+
+**How can I obtain a permanent license for Aspose.Cells?**  
+Visit [Aspose's purchase page](https://purchase.aspose.com/buy) to explore licensing options.
+
+**What if my output HTML file doesn't display correctly in browsers?**  
+Check browser compatibility and ensure your HTML save options are appropriately set.
 
 ## Resources
 

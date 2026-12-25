@@ -115,16 +115,20 @@ Para ampliar sus conocimientos, explore las funciones adicionales que ofrece Asp
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo puedo empezar a utilizar Aspose.Cells?**
-   - Comience descargando la biblioteca e integrándola en su proyecto Java usando Maven o Gradle.
-2. **¿Puedo limitar las páginas a rangos no secuenciales?**
-   - Sí, puedes establecer índices de página específicos para lograr esto.
-3. **¿Qué pasa si mi PDF todavía incluye todas las páginas?**
-   - Vuelve a comprobar tu `PdfSaveOptions` Configuración para ajustes correctos de índice y conteo.
-4. **¿Hay alguna forma de obtener una vista previa del PDF antes de guardarlo?**
-   - Es posible que necesite bibliotecas o herramientas adicionales para ver las vistas previas, ya que Aspose.Cells se centra en la creación y manipulación de archivos.
-5. **¿Cómo puedo solucionar problemas de licencia con Aspose.Cells?**
-   - Utilice la prueba gratuita para realizar pruebas iniciales y luego solicite una licencia temporal si es necesario antes de comprar.
+**¿Cómo puedo empezar a utilizar Aspose.Cells?**  
+Comience descargando la biblioteca e integrándola en su proyecto Java usando Maven o Gradle.
+
+**¿Puedo limitar las páginas a rangos no secuenciales?**  
+Sí, puedes establecer índices de página específicos para lograr esto.
+
+**¿Qué pasa si mi PDF todavía incluye todas las páginas?**  
+Vuelve a comprobar tu `PdfSaveOptions` Configuración para ajustes correctos de índice y conteo.
+
+**¿Hay alguna forma de obtener una vista previa del PDF antes de guardarlo?**  
+Es posible que necesite bibliotecas o herramientas adicionales para ver las vistas previas, ya que Aspose.Cells se centra en la creación y manipulación de archivos.
+
+**¿Cómo puedo solucionar problemas de licencia con Aspose.Cells?**  
+Utilice la prueba gratuita para realizar pruebas iniciales y luego solicite una licencia temporal si es necesario antes de comprar.
 
 ## Recursos
 - **Documentación**: [Documentación de Java de Aspose.Cells](https://reference.aspose.com/cells/java/)

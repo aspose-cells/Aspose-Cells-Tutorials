@@ -106,16 +106,21 @@ Bu kılavuzu takip ederek, Aspose.Cells for .NET kullanarak Excel dosyalarındak
 Daha fazlasını keşfetmeye hazır mısınız? Bu çözümü bugün projelerinize uygulamaya çalışın!
 
 ## SSS Bölümü
-1. **Excel'de adlandırılmış aralık nedir?**
-   - Adlandırılmış aralık, bir Excel çalışma kitabındaki belirli bir hücre veya hücre grubu için tanımlanabilir bir etikettir.
-2. **Aspose.Cells için geçici lisansı nasıl alabilirim?**
-   - Ziyaret etmek [Aspose'un Geçici Lisans Sayfası](https://purchase.aspose.com/temporary-license/) Birini talep etmek.
-3. **Tek bir işlemde birden fazla adlandırılmış aralığa erişebilir miyim?**
-   - Evet, adlandırılmış tüm aralıklar arasında döngü oluşturabilirsiniz `workbook.Worksheets.Names` koleksiyon.
-4. **Peki ya adlandırılmış aralık mevcut değilse?**
-   - The `GetRangeByName()` yöntem geri dönecek `null`, bu gibi durumlarla zarif bir şekilde başa çıkmanızı sağlar.
-5. **Aspose.Cells, Excel'de işlem yapmaya yönelik diğer kütüphanelerle karşılaştırıldığında nasıldır?**
-   - Aspose.Cells, birden fazla platformda sağlam özellikler ve destek sunarak çok yönlü bir seçenek haline geliyor.
+
+**Excel'de adlandırılmış aralık nedir?**  
+Adlandırılmış aralık, bir Excel çalışma kitabındaki belirli bir hücre veya hücre grubu için tanımlanabilir bir etikettir.
+
+**Aspose.Cells için geçici lisansı nasıl alabilirim?**  
+Ziyaret etmek [Aspose'un Geçici Lisans Sayfası](https://purchase.aspose.com/temporary-license/) Birini talep etmek.
+
+**Tek bir işlemde birden fazla adlandırılmış aralığa erişebilir miyim?**  
+Evet, adlandırılmış tüm aralıklar arasında döngü oluşturabilirsiniz `workbook.Worksheets.Names` koleksiyon.
+
+**Peki ya adlandırılmış aralık mevcut değilse?**  
+The `GetRangeByName()` yöntem geri dönecek `null`, bu gibi durumlarla zarif bir şekilde başa çıkmanızı sağlar.
+
+**Aspose.Cells, Excel'de işlem yapmaya yönelik diğer kütüphanelerle karşılaştırıldığında nasıldır?**  
+Aspose.Cells, birden fazla platformda sağlam özellikler ve destek sunarak çok yönlü bir seçenek haline geliyor.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/)

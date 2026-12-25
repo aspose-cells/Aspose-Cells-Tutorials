@@ -169,16 +169,21 @@ Agora você aprendeu a validar menus suspensos do Excel usando o Aspose.Cells pa
 **Chamada para ação:** Implemente essas soluções em seu próximo projeto e veja a diferença que isso faz no gerenciamento eficiente de arquivos do Excel!
 
 ## Seção de perguntas frequentes
-1. **O que é Aspose.Cells para Java?**
-   - Uma biblioteca poderosa para manipular arquivos do Excel programaticamente, suportando vários recursos como criação, edição e validação de documentos do Excel.
-2. **Como instalo o Aspose.Cells no meu projeto?**
-   - Use Maven ou Gradle como mostrado acima para adicionar Aspose.Cells como uma dependência no arquivo de configuração do seu projeto.
-3. **Posso usar o Aspose.Cells sem comprar uma licença?**
-   - Sim, você pode experimentar com uma avaliação gratuita, mas alguns recursos podem ser limitados até que você obtenha uma licença temporária ou adquirida.
-4. **Quais são os principais benefícios de usar validações suspensas em arquivos do Excel?**
-   - Os menus suspensos ajudam a garantir uma entrada de dados consistente e precisa, restringindo as entradas a opções predefinidas.
-5. **Como posso solucionar problemas ao validar menus suspensos?**
-   - Verifique se os caminhos dos arquivos, os nomes das planilhas e as referências de células estão corretos; consulte a documentação do Aspose.Cells para obter dicas avançadas de solução de problemas.
+
+**O que é Aspose.Cells para Java?**  
+Uma biblioteca poderosa para manipular arquivos do Excel programaticamente, suportando vários recursos como criação, edição e validação de documentos do Excel.
+
+**Como instalo o Aspose.Cells no meu projeto?**  
+Use Maven ou Gradle como mostrado acima para adicionar Aspose.Cells como uma dependência no arquivo de configuração do seu projeto.
+
+**Posso usar o Aspose.Cells sem comprar uma licença?**  
+Sim, você pode experimentar com uma avaliação gratuita, mas alguns recursos podem ser limitados até que você obtenha uma licença temporária ou adquirida.
+
+**Quais são os principais benefícios de usar validações suspensas em arquivos do Excel?**  
+Os menus suspensos ajudam a garantir uma entrada de dados consistente e precisa, restringindo as entradas a opções predefinidas.
+
+**Como posso solucionar problemas ao validar menus suspensos?**  
+Verifique se os caminhos dos arquivos, os nomes das planilhas e as referências de células estão corretos; consulte a documentação do Aspose.Cells para obter dicas avançadas de solução de problemas.
 
 ## Recursos
 - [Documentação Java do Aspose.Cells](https://reference.aspose.com/cells/java/)

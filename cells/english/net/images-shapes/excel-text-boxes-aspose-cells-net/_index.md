@@ -165,20 +165,21 @@ By integrating Aspose.Cells for .NET, you can easily create and customize text b
 **Call-to-Action**: Try implementing these solutions in your projects and experience the enhanced capabilities of Excel through Aspose.Cells!
 
 ## FAQ Section (H2)
-1. **How do I install Aspose.Cells for .NET?**
-   - Use either the .NET CLI or Package Manager as shown above to add it to your project.
 
-2. **Can I customize text box fonts using Aspose.Cells?**
-   - Yes, you can set font properties like color, size, and style programmatically.
+**How do I install Aspose.Cells for .NET?**  
+Use either the .NET CLI or Package Manager as shown above to add it to your project.
 
-3. **What is PlacementType in Aspose.Cells?**
-   - It defines how a text box behaves relative to the worksheet, such as FREE_FLOATING or MOVE_AND_SIZE.
+**Can I customize text box fonts using Aspose.Cells?**  
+Yes, you can set font properties like color, size, and style programmatically.
 
-4. **How do I add hyperlinks to text boxes?**
-   - Use `addHyperlink` method on the TextBox object with the desired URL.
+**What is PlacementType in Aspose.Cells?**  
+It defines how a text box behaves relative to the worksheet, such as FREE_FLOATING or MOVE_AND_SIZE.
 
-5. **Where can I find more examples of using Aspose.Cells for .NET?**
-   - Visit the [Aspose documentation](https://reference.aspose.com/cells/net/) and explore various tutorials and API references.
+**How do I add hyperlinks to text boxes?**  
+Use `addHyperlink` method on the TextBox object with the desired URL.
+
+**Where can I find more examples of using Aspose.Cells for .NET?**  
+Visit the [Aspose documentation](https://reference.aspose.com/cells/net/) and explore various tutorials and API references.
 
 ## Resources
 - **Documentation**: [Aspose.Cells Documentation](https://reference.aspose.com/cells/net/)

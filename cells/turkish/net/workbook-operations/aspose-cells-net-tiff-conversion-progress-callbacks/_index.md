@@ -114,16 +114,22 @@ En iyi performans için:
 Excel belgelerini ilerleme izlemeyle TIFF görüntülerine dönüştürmek için Aspose.Cells for .NET'i nasıl kullanacağınızı başarıyla öğrendiniz. Geri aramaları kullanarak hangi sayfaların işleneceğini kontrol edebilir ve gerçek zamanlı olarak dönüştürme süreci hakkında bilgi edinebilirsiniz.
 Yeni becerilerinizi eyleme geçirmeye hazır mısınız? Farklı yapılandırmaları deneyin ve Aspose.Cells tarafından sunulan diğer işlevleri keşfedin. İyi kodlamalar!
 ## SSS Bölümü
-1. **Aspose.Cells for .NET ne için kullanılır?**
-   - Çeşitli formatlardaki Excel dosyalarını oluşturmak, düzenlemek ve görüntülemek için tasarlanmış bir kütüphanedir.
-2. **Aspose.Cells ile büyük Excel belgelerini nasıl işlerim?**
-   - Sayfaları seçici şekilde işleyerek ve artık ihtiyaç duyulmadığında nesneleri atarak bellek kullanımını optimize edin.
-3. **TIFF dışındaki formatlara dönüştürebilir miyim?**
-   - Evet, Aspose.Cells PNG, JPEG, BMP vb. dahil olmak üzere birden fazla resim türünü destekler.
-4. **Belge dönüştürmede geri aramaların kullanılmasının faydaları nelerdir?**
-   - Geri aramalar, hangi sayfaların dönüştürüldüğü konusunda gerçek zamanlı izleme ve kontrol sağlayarak performansı ve esnekliği artırır.
-5. **Aspose.Cells ile ilgili sorunlarla karşılaşırsam nereden yardım alabilirim?**
-   - Ziyaret edin [Aspose forumu](https://forum.aspose.com/c/cells/9) destek veya kapsamlı danışmanlık için [belgeleme](https://reference.aspose.com/cells/net/).
+
+**Aspose.Cells for .NET ne için kullanılır?**  
+Çeşitli formatlardaki Excel dosyalarını oluşturmak, düzenlemek ve görüntülemek için tasarlanmış bir kütüphanedir.
+
+**Aspose.Cells ile büyük Excel belgelerini nasıl işlerim?**  
+Sayfaları seçici şekilde işleyerek ve artık ihtiyaç duyulmadığında nesneleri atarak bellek kullanımını optimize edin.
+
+**TIFF dışındaki formatlara dönüştürebilir miyim?**  
+Evet, Aspose.Cells PNG, JPEG, BMP vb. dahil olmak üzere birden fazla resim türünü destekler.
+
+**Belge dönüştürmede geri aramaların kullanılmasının faydaları nelerdir?**  
+Geri aramalar, hangi sayfaların dönüştürüldüğü konusunda gerçek zamanlı izleme ve kontrol sağlayarak performansı ve esnekliği artırır.
+
+**Aspose.Cells ile ilgili sorunlarla karşılaşırsam nereden yardım alabilirim?**  
+Ziyaret edin [Aspose forumu](https://forum.aspose.com/c/cells/9) destek veya kapsamlı danışmanlık için [belgeleme](https://reference.aspose.com/cells/net/).
+
 ## Kaynaklar
 - **Belgeleme**: Ayrıntılı kılavuzları ve API referanslarını şu adreste inceleyin: [Aspose Belgeleri](https://reference.aspose.com/cells/net/)
 - **İndirmek**: En son sürümü şu adresten edinin: [Sürümler](https://releases.aspose.com/cells/net/)

@@ -123,16 +123,21 @@ Felfedeztük, hogyan egyszerűsíti az Aspose.Cells Java a többszörösen kódo
 Próbálja ki ezt a megoldást még ma, és egyszerűsítse adatimportálási folyamatait!
 
 ## GYIK szekció
-1. **Mi van, ha a CSV fájlom nem töltődik be megfelelően?**
-   - Biztosítsa `setMultiEncoded(true)` akkor használatos, ha a fájl több kódolást tartalmaz.
-2. **Kezelhetek különböző fájlformátumokat az Aspose.Cells-szel?**
-   - Igen, az Aspose.Cells számos formátumot támogat, beleértve az XLSX-et, a CSV-t és egyebeket.
-3. **Van-e bármilyen teljesítménybeli különbség a TxtLoadOptions használata között egy- és többkódolású fájlok esetén?**
-   - A többszörös kódolású opciók kissé növelhetik a feldolgozási időt a további kódolásészlelés miatt, de szükségesek a helyes adatértelmezéshez.
-4. **Használhatom az Aspose.Cells-t licenc nélkül?**
-   - Ingyenes próbaverzió áll rendelkezésre, és ideiglenes licencet is igényelhet.
-5. **Hol találok további példákat az Aspose.Cells Java-ban való használatára?**
-   - Látogassa meg a [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/) és vizsgáljon meg különféle kódmintákat.
+
+**Mi van, ha a CSV fájlom nem töltődik be megfelelően?**  
+Biztosítsa `setMultiEncoded(true)` akkor használatos, ha a fájl több kódolást tartalmaz.
+
+**Kezelhetek különböző fájlformátumokat az Aspose.Cells-szel?**  
+Igen, az Aspose.Cells számos formátumot támogat, beleértve az XLSX-et, a CSV-t és egyebeket.
+
+**Van-e bármilyen teljesítménybeli különbség a TxtLoadOptions használata között egy- és többkódolású fájlok esetén?**  
+A többszörös kódolású opciók kissé növelhetik a feldolgozási időt a további kódolásészlelés miatt, de szükségesek a helyes adatértelmezéshez.
+
+**Használhatom az Aspose.Cells-t licenc nélkül?**  
+Ingyenes próbaverzió áll rendelkezésre, és ideiglenes licencet is igényelhet.
+
+**Hol találok további példákat az Aspose.Cells Java-ban való használatára?**  
+Látogassa meg a [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/) és vizsgáljon meg különféle kódmintákat.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells Java API referencia](https://reference.aspose.com/cells/java/)

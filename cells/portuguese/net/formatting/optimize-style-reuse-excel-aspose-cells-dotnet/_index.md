@@ -136,20 +136,20 @@ Pronto para levar seu estilo do Excel para o próximo nível? Implemente essas t
 
 ## Seção de perguntas frequentes
 
-1. **Posso usar o Aspose.Cells sem comprar uma licença?**  
-   Sim, você pode começar com um teste gratuito ou solicitar uma licença temporária para fins de avaliação.
-   
-2. **Como a reutilização de estilo afeta o desempenho do arquivo?**  
-   Reutilizar estilos reduz a redundância e melhora os tempos de carregamento, minimizando o uso de recursos.
+**Posso usar o Aspose.Cells sem comprar uma licença?**  
+Sim, você pode começar com um teste gratuito ou solicitar uma licença temporária para fins de avaliação.
 
-3. **Quais são alguns problemas comuns ao aplicar estilos?**  
-   Garanta as referências de células corretas e verifique se `Style` o objeto é configurado corretamente antes da aplicação.
+**Como a reutilização de estilo afeta o desempenho do arquivo?**  
+Reutilizar estilos reduz a redundância e melhora os tempos de carregamento, minimizando o uso de recursos.
 
-4. **Posso aplicar estilos a várias planilhas de uma só vez?**  
-   Sim, itere em cada planilha e aplique estilos conforme necessário para manter a consistência entre os documentos.
+**Quais são alguns problemas comuns ao aplicar estilos?**  
+Garanta as referências de células corretas e verifique se `Style` o objeto é configurado corretamente antes da aplicação.
 
-5. **É possível reverter estilos aplicados?**  
-   Você pode remover ou substituir estilos aplicando novas configurações às células desejadas.
+**Posso aplicar estilos a várias planilhas de uma só vez?**  
+Sim, itere em cada planilha e aplique estilos conforme necessário para manter a consistência entre os documentos.
+
+**É possível reverter estilos aplicados?**  
+Você pode remover ou substituir estilos aplicando novas configurações às células desejadas.
 
 ## Recursos
 

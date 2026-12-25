@@ -134,20 +134,21 @@ Vous avez appris à automatiser la mise à jour du texte SmartArt dans les class
 Les prochaines étapes incluent l’exploration de davantage de fonctionnalités d’Aspose.Cells et leur intégration dans vos projets pour une efficacité encore plus grande.
 
 ## Section FAQ
-1. **Puis-je utiliser Aspose.Cells avec d’autres langages de programmation ?**
-   Oui, Aspose propose des bibliothèques pour plusieurs langages, notamment Java, C++ et Python.
 
-2. **Existe-t-il une limite au nombre de feuilles de calcul ou de formes que je peux traiter ?**
-   La bibliothèque est conçue pour gérer efficacement les fichiers volumineux, mais les performances peuvent varier en fonction des ressources système.
+**Puis-je utiliser Aspose.Cells avec d’autres langages de programmation ?**  
+Oui, Aspose propose des bibliothèques pour plusieurs langages, notamment Java, C++ et Python.
 
-3. **Comment résoudre les problèmes liés aux mises à jour SmartArt qui n’apparaissent pas ?**
-   Assurer `UpdateSmartArt` est défini sur vrai dans vos options de sauvegarde et vérifiez que le chemin d'accès à votre fichier source est correct.
+**Existe-t-il une limite au nombre de feuilles de calcul ou de formes que je peux traiter ?**  
+La bibliothèque est conçue pour gérer efficacement les fichiers volumineux, mais les performances peuvent varier en fonction des ressources système.
 
-4. **Puis-je modifier d’autres propriétés des formes en plus du texte ?**
-   Oui, Aspose.Cells vous permet de personnaliser divers attributs de forme tels que la taille, la couleur et la position.
+**Comment résoudre les problèmes liés aux mises à jour SmartArt qui n’apparaissent pas ?**  
+Assurer `UpdateSmartArt` est défini sur vrai dans vos options de sauvegarde et vérifiez que le chemin d'accès à votre fichier source est correct.
 
-5. **Quels sont les cas d’utilisation courants d’Aspose.Cells dans les applications .NET ?**
-   Au-delà des mises à jour de SmartArt, il est utilisé pour l'automatisation de l'analyse des données, la génération de rapports et l'intégration des fonctionnalités Excel dans des applications Web ou de bureau.
+**Puis-je modifier d’autres propriétés des formes en plus du texte ?**  
+Oui, Aspose.Cells vous permet de personnaliser divers attributs de forme tels que la taille, la couleur et la position.
+
+**Quels sont les cas d’utilisation courants d’Aspose.Cells dans les applications .NET ?**  
+Au-delà des mises à jour de SmartArt, il est utilisé pour l'automatisation de l'analyse des données, la génération de rapports et l'intégration des fonctionnalités Excel dans des applications Web ou de bureau.
 
 ## Ressources
 - [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/)

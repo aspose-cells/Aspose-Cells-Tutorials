@@ -109,16 +109,21 @@ Bu eğitimi takip ederek, gücü nasıl kullanacağınızı öğrendiniz. **Aspo
 Sonraki adımlar arasında Aspose.Cells'in daha gelişmiş özelliklerini keşfetmek veya kapsamlı veri çözümleri için diğer araçlarla entegre etmek yer alıyor.
 
 ## SSS Bölümü
-1. **Lisans olmadan Aspose.Cells'i kullanabilir miyim?**
-   - Evet, ancak sınırlamalarla. Tam erişim için geçici bir lisans başvurusunda bulunmayı düşünün.
-2. **Aspose.Cells tüm Excel formatlarını destekliyor mu?**
-   - Doğru yapılandırıldığında XLSX ve CSV gibi en popüler formatları destekler.
-3. **Dosya yükleme sırasında oluşan hataları nasıl çözebilirim?**
-   - Aşağıdaki gibi istisnaları yönetmek için try-catch bloklarını kullanın: `FileNotFoundException`.
-4. **Aspose.Cells bulut ortamında kullanılabilir mi?**
-   - Evet, AWS veya Azure dahil olmak üzere çeşitli ortamlara entegre edilebilir.
-5. **Aspose.Cells özellikleri hakkında daha fazla bilgi edinmenin en iyi yolu nedir?**
-   - Keşfetmek onların [resmi belgeler](https://reference.aspose.com/cells/java/) Kapsamlı kılavuzlar ve örnekler için.
+
+**Lisans olmadan Aspose.Cells'i kullanabilir miyim?**  
+Evet, ancak sınırlamalarla. Tam erişim için geçici bir lisans başvurusunda bulunmayı düşünün.
+
+**Aspose.Cells tüm Excel formatlarını destekliyor mu?**  
+Doğru yapılandırıldığında XLSX ve CSV gibi en popüler formatları destekler.
+
+**Dosya yükleme sırasında oluşan hataları nasıl çözebilirim?**  
+Aşağıdaki gibi istisnaları yönetmek için try-catch bloklarını kullanın: `FileNotFoundException`.
+
+**Aspose.Cells bulut ortamında kullanılabilir mi?**  
+Evet, AWS veya Azure dahil olmak üzere çeşitli ortamlara entegre edilebilir.
+
+**Aspose.Cells özellikleri hakkında daha fazla bilgi edinmenin en iyi yolu nedir?**  
+Keşfetmek onların [resmi belgeler](https://reference.aspose.com/cells/java/) Kapsamlı kılavuzlar ve örnekler için.
 
 ## Kaynaklar
 - **Belgeler:** Kapsamlı kılavuzlar şu adreste mevcuttur: [Aspose Hücreleri Java Belgeleri](https://reference.aspose.com/cells/java/).

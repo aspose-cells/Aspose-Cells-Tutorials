@@ -122,16 +122,22 @@ Oto kilka scenariuszy z życia wziętych, w których ta funkcja okazuje się nie
 Teraz powinieneś mieć już solidną wiedzę na temat dostosowywania formuł programu Excel za pomocą `GlobalizationSettings` w Aspose.Cells dla Java. Ta funkcja zwiększa adaptowalność oprogramowania w różnych regionach, umożliwiając dopasowanie nazw formuł do języków lokalnych. Aby lepiej poznać możliwości Aspose.Cells, rozważ zanurzenie się w jego obszernej dokumentacji i eksperymentowanie z bardziej zaawansowanymi funkcjami.
 **Następne kroki**: Spróbuj zintegrować to rozwiązanie z istniejącymi projektami lub opracuj niewielką aplikację wykorzystującą zlokalizowane formuły w celu lepszego zaangażowania użytkowników.
 ## Sekcja FAQ
-1. **Co to jest `GlobalizationSettings` w Aspose.Cells?**
-   - Umożliwia dostosowywanie nazw funkcji na podstawie wymagań lokalizacyjnych, zwiększając tym samym możliwość dostosowania oprogramowania do różnych regionów.
-2. **Jak skonfigurować Aspose.Cells za pomocą Maven?**
-   - Dodaj zależność `<artifactId>aspose-cells</artifactId>` do twojego `pom.xml` plik w zależnościach.
-3. **Czy mogę używać Aspose.Cells za darmo?**
-   - Tak, możesz pobrać bezpłatną wersję próbną ze strony internetowej Aspose i uzyskać tymczasową licencję w celach ewaluacyjnych.
-4. **Jakie są wskazówki dotyczące wydajności podczas korzystania z Aspose.Cells?**
-   - Optymalizuj czasy ładowania skoroszytów, efektywnie zarządzaj pamięcią, korzystając z najlepszych praktyk Java, i buforuj wyniki formuł w celu zwiększenia wydajności.
-5. **W jaki sposób dostosowywanie formuł pomaga w rzeczywistych zastosowaniach?**
-   - Gwarantuje ona, że oprogramowanie jest przyjazne dla użytkownika w różnych lokalizacjach, dostosowując nazwy funkcji do lokalnych języków, co zwiększa użyteczność i zrozumiałość.
+
+**Co to jest `GlobalizationSettings` w Aspose.Cells?**  
+Umożliwia dostosowywanie nazw funkcji na podstawie wymagań lokalizacyjnych, zwiększając tym samym możliwość dostosowania oprogramowania do różnych regionów.
+
+**Jak skonfigurować Aspose.Cells za pomocą Maven?**  
+Dodaj zależność `<artifactId>aspose-cells</artifactId>` do twojego `pom.xml` plik w zależnościach.
+
+**Czy mogę używać Aspose.Cells za darmo?**  
+Tak, możesz pobrać bezpłatną wersję próbną ze strony internetowej Aspose i uzyskać tymczasową licencję w celach ewaluacyjnych.
+
+**Jakie są wskazówki dotyczące wydajności podczas korzystania z Aspose.Cells?**  
+Optymalizuj czasy ładowania skoroszytów, efektywnie zarządzaj pamięcią, korzystając z najlepszych praktyk Java, i buforuj wyniki formuł w celu zwiększenia wydajności.
+
+**W jaki sposób dostosowywanie formuł pomaga w rzeczywistych zastosowaniach?**  
+Gwarantuje ona, że oprogramowanie jest przyjazne dla użytkownika w różnych lokalizacjach, dostosowując nazwy funkcji do lokalnych języków, co zwiększa użyteczność i zrozumiałość.
+
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/cells/java/)
 - [Pobierz Aspose.Cells dla Java](https://releases.aspose.com/cells/java/)

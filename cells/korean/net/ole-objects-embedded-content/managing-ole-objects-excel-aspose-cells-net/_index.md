@@ -129,20 +129,20 @@ wb.Save("updatedWorkbook.xls");
 
 ## FAQ 섹션
 
-1. **OLE 개체란 무엇인가요?**
-   - OLE(개체 연결 및 포함) 개체를 사용하면 PowerPoint와 같은 응용 프로그램의 콘텐츠를 Excel 문서에 포함할 수 있습니다.
+**OLE 개체란 무엇인가요?**  
+OLE(개체 연결 및 포함) 개체를 사용하면 PowerPoint와 같은 응용 프로그램의 콘텐츠를 Excel 문서에 포함할 수 있습니다.
 
-2. **워크시트에서 여러 OLE 개체를 어떻게 처리할 수 있나요?**
-   - 반복하다 `ws.OleObjects` 각 내장 항목을 개별적으로 관리하기 위한 컬렉션입니다.
+**워크시트에서 여러 OLE 개체를 어떻게 처리할 수 있나요?**  
+반복하다 `ws.OleObjects` 각 내장 항목을 개별적으로 관리하기 위한 컬렉션입니다.
 
-3. **내 GUID가 올바르지 않거나 인식되지 않으면 어떻게 되나요?**
-   - GUID 형식이 표준 규칙을 준수하고 유효한 애플리케이션 식별자에 해당하는지 확인하세요.
+**내 GUID가 올바르지 않거나 인식되지 않으면 어떻게 되나요?**  
+GUID 형식이 표준 규칙을 준수하고 유효한 애플리케이션 식별자에 해당하는지 확인하세요.
 
-4. **Aspose.Cells를 상업용 프로젝트에서 사용할 수 있나요?**
-   - 네, 필요한 라이센스를 구매한 후 [Aspose 구매](https://purchase.aspose.com/buy).
+**Aspose.Cells를 상업용 프로젝트에서 사용할 수 있나요?**  
+네, 필요한 라이센스를 구매한 후 [Aspose 구매](https://purchase.aspose.com/buy).
 
-5. **문제를 보고하거나 지원을 요청하려면 어떻게 해야 합니까?**
-   - 방문하세요 [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9) 도움이 필요하면.
+**문제를 보고하거나 지원을 요청하려면 어떻게 해야 합니까?**  
+방문하세요 [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9) 도움이 필요하면.
 
 ## 자원
 - **선적 서류 비치**: 포괄적인 가이드와 API 참조는 다음에서 제공됩니다. [Aspose 문서](https://reference.aspose.com/cells/net/).

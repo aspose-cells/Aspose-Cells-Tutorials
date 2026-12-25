@@ -159,16 +159,21 @@ Java'da Aspose.Cells kullanarak çalışma kitaplarının nasıl oluşturulacağ
 Uygulamaya başlamaya hazır mısınız? Bugün ücretsiz deneme veya geçici lisansa sahip olun!
 
 ## SSS Bölümü
-1. **Projemde Aspose.Cells for Java'yı kurmanın en iyi yolu nedir?**
-   - Daha önce gösterildiği gibi Maven veya Gradle bağımlılık yönetimini kullanın.
-2. **Aspose.Cells'i kullanarak bir çalışma kitabındaki ek özellikleri özelleştirebilir miyim?**
-   - Evet, yerleşik özelliklerin ötesinde, özel belge özellikleri de ayarlayabilirsiniz.
-3. **Aynı anda oluşturabileceğim çalışma kitabı sayısında bir sınırlama var mı?**
-   - Hiçbir doğal sınır yoktur; kaynaklarınızı sisteminizin kapasitesine göre yönetin.
-4. **Aspose.Cells'te büyük veri kümelerini nasıl işlerim?**
-   - Bellek yönetimini optimize edin ve büyük dosyaları işlemek için akışları kullanmayı düşünün.
-5. **Aspose.Cells'in daha gelişmiş kullanım örneklerini nerede bulabilirim?**
-   - Ziyaret edin [Aspose belgeleri](https://reference.aspose.com/cells/java/) Kapsamlı rehberler ve eğitimler için.
+
+**Projemde Aspose.Cells for Java'yı kurmanın en iyi yolu nedir?**  
+Daha önce gösterildiği gibi Maven veya Gradle bağımlılık yönetimini kullanın.
+
+**Aspose.Cells'i kullanarak bir çalışma kitabındaki ek özellikleri özelleştirebilir miyim?**  
+Evet, yerleşik özelliklerin ötesinde, özel belge özellikleri de ayarlayabilirsiniz.
+
+**Aynı anda oluşturabileceğim çalışma kitabı sayısında bir sınırlama var mı?**  
+Hiçbir doğal sınır yoktur; kaynaklarınızı sisteminizin kapasitesine göre yönetin.
+
+**Aspose.Cells'te büyük veri kümelerini nasıl işlerim?**  
+Bellek yönetimini optimize edin ve büyük dosyaları işlemek için akışları kullanmayı düşünün.
+
+**Aspose.Cells'in daha gelişmiş kullanım örneklerini nerede bulabilirim?**  
+Ziyaret edin [Aspose belgeleri](https://reference.aspose.com/cells/java/) Kapsamlı rehberler ve eğitimler için.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Cells Java Referansı](https://reference.aspose.com/cells/java/)

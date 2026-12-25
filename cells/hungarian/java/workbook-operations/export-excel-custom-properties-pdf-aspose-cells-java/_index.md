@@ -131,20 +131,21 @@ Megtanultad, hogyan exportálhatsz egyéni tulajdonságokat egy Excel-fájlból 
 **Következő lépések**Kísérletezzen más Aspose.Cells funkciókkal a Java-alkalmazások képességeinek bővítéséhez.
 
 ## GYIK szekció
-1. **Mi a különbség az Excel egyéni tulajdonságai és a szabványos tulajdonságai között?**
-   - Az egyéni tulajdonságok felhasználó által definiált metaadatmezők, amelyek adott információkhoz adhatók hozzá, míg a szabványos tulajdonságok beépített adatokat tartalmaznak, például a szerzőt és a címet.
-   
-2. **Hogyan kezelhetek nagy Excel fájlokat hatékonyan az Aspose.Cells segítségével?**
-   - Használjon memóriakezelési technikákat, például az objektumok azonnali eltávolítását a túlzott memóriahasználat elkerülése érdekében.
 
-3. **Exportálhatok egyéni tulajdonságokat az Aspose.Cells próbaverziójával?**
-   - Igen, de érvényes licencfájl alkalmazása nélkül egyes funkciók korlátozottak lehetnek.
+**Mi a különbség az Excel egyéni tulajdonságai és a szabványos tulajdonságai között?**  
+Az egyéni tulajdonságok felhasználó által definiált metaadatmezők, amelyek adott információkhoz adhatók hozzá, míg a szabványos tulajdonságok beépített adatokat tartalmaznak, például a szerzőt és a címet.
 
-4. **Milyen előnyei vannak az Excel metaadatok PDF-be exportálásának?**
-   - Nem szerkeszthető formátumot biztosít a metaadatok megosztásához és archiválásához, biztosítva a konzisztenciát a különböző platformok között.
+**Hogyan kezelhetek nagy Excel fájlokat hatékonyan az Aspose.Cells segítségével?**  
+Használjon memóriakezelési technikákat, például az objektumok azonnali eltávolítását a túlzott memóriahasználat elkerülése érdekében.
 
-5. **Lehetséges ezt a folyamatot kötegelt módban automatizálni?**
-   - Természetesen! Ezeket a lépéseket Java-ban szkriptelheted, hogy programozottan kezelj több fájlt.
+**Exportálhatok egyéni tulajdonságokat az Aspose.Cells próbaverziójával?**  
+Igen, de érvényes licencfájl alkalmazása nélkül egyes funkciók korlátozottak lehetnek.
+
+**Milyen előnyei vannak az Excel metaadatok PDF-be exportálásának?**  
+Nem szerkeszthető formátumot biztosít a metaadatok megosztásához és archiválásához, biztosítva a konzisztenciát a különböző platformok között.
+
+**Lehetséges ezt a folyamatot kötegelt módban automatizálni?**  
+Természetesen! Ezeket a lépéseket Java-ban szkriptelheted, hogy programozottan kezelj több fájlt.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

@@ -154,20 +154,20 @@ Siguiendo esta guía, ha aprendido a configurar Aspose.Cells para Java e impleme
 
 ## Sección de preguntas frecuentes
 
-1. **¿Para qué se utiliza Aspose.Cells para Java?**
-   - Es una potente biblioteca que se utiliza para crear, modificar y convertir archivos de Excel mediante programación.
+**¿Para qué se utiliza Aspose.Cells para Java?**  
+Es una potente biblioteca que se utiliza para crear, modificar y convertir archivos de Excel mediante programación.
 
-2. **¿Cómo aplico otros tipos de filtros con Aspose.Cells?**
-   - Utilice el `custom` método con diferentes `FilterOperatorType` valores como `CONTAINS`, `ENDS_WITH`, etc.
+**¿Cómo aplico otros tipos de filtros con Aspose.Cells?**  
+Utilice el `custom` método con diferentes `FilterOperatorType` valores como `CONTAINS`, `ENDS_WITH`, etc.
 
-3. **¿Puedo utilizar Aspose.Cells para Java en un entorno de nube?**
-   - Sí, se puede integrar en aplicaciones basadas en la nube utilizando máquinas virtuales o contenedores compatibles con Java.
+**¿Puedo utilizar Aspose.Cells para Java en un entorno de nube?**  
+Sí, se puede integrar en aplicaciones basadas en la nube utilizando máquinas virtuales o contenedores compatibles con Java.
 
-4. **¿Cuáles son algunos problemas comunes al configurar filtros y cómo puedo solucionarlos?**
-   - Asegúrese de especificar el rango de celdas correcto. Verifique los criterios de filtro para que coincidan con precisión los tipos de datos.
+**¿Cuáles son algunos problemas comunes al configurar filtros y cómo puedo solucionarlos?**  
+Asegúrese de especificar el rango de celdas correcto. Verifique los criterios de filtro para que coincidan con precisión los tipos de datos.
 
-5. **¿Está Aspose.Cells para Java disponible de forma gratuita?**
-   - Hay disponible una versión de prueba con limitaciones, pero se debe comprar una licencia para obtener funcionalidad completa.
+**¿Está Aspose.Cells para Java disponible de forma gratuita?**  
+Hay disponible una versión de prueba con limitaciones, pero se debe comprar una licencia para obtener funcionalidad completa.
 
 ## Recursos
 

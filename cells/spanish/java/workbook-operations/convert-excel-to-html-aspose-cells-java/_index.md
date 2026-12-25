@@ -144,20 +144,20 @@ Ya aprendiste a convertir archivos de Excel a HTML con Aspose.Cells para Java. E
 
 ## Sección de preguntas frecuentes
 
-1. **¿Para qué se utiliza Aspose.Cells para Java?**
-   - Es una biblioteca para procesar archivos Excel, que ofrece funcionalidades como leerlos, escribirlos y convertirlos a varios formatos, incluido HTML.
+**¿Para qué se utiliza Aspose.Cells para Java?**  
+Es una biblioteca para procesar archivos Excel, que ofrece funcionalidades como leerlos, escribirlos y convertirlos a varios formatos, incluido HTML.
 
-2. **¿Puedo convertir varias hojas de trabajo a la vez?**
-   - Sí, al configurar HtmlSaveOptions, puedes administrar cómo se exporta cada hoja a HTML.
+**¿Puedo convertir varias hojas de trabajo a la vez?**  
+Sí, al configurar HtmlSaveOptions, puedes administrar cómo se exporta cada hoja a HTML.
 
-3. **¿Cómo puedo manejar archivos grandes de Excel de manera eficiente?**
-   - Utilice estrategias de gestión de memoria y considere la transmisión de datos cuando trabaje con conjuntos de datos extensos.
+**¿Cómo puedo manejar archivos grandes de Excel de manera eficiente?**  
+Utilice estrategias de gestión de memoria y considere la transmisión de datos cuando trabaje con conjuntos de datos extensos.
 
-4. **¿Qué pasa si mi proceso de conversión falla?**
-   - Asegúrese de que todas las rutas de archivo sean correctas y verifique que los permisos sean suficientes. Revise los registros de errores para detectar problemas específicos.
+**¿Qué pasa si mi proceso de conversión falla?**  
+Asegúrese de que todas las rutas de archivo sean correctas y verifique que los permisos sean suficientes. Revise los registros de errores para detectar problemas específicos.
 
-5. **¿Hay alguna forma de darle estilo a la salida HTML?**
-   - Sí, use CSS en sus archivos HTML o manipule HtmlSaveOptions para tener más control sobre la apariencia.
+**¿Hay alguna forma de darle estilo a la salida HTML?**  
+Sí, use CSS en sus archivos HTML o manipule HtmlSaveOptions para tener más control sobre la apariencia.
 
 ## Recursos
 

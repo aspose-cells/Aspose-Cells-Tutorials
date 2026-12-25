@@ -144,20 +144,20 @@ Ya aprendiste a convertir un archivo de Excel a un PDF accesible con Aspose.Cell
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Cells para Java?**
-   - Es una potente biblioteca que permite conversiones de formatos de archivos, incluido Excel a PDF, con opciones avanzadas como cumplimiento de accesibilidad.
+**¿Qué es Aspose.Cells para Java?**  
+Es una potente biblioteca que permite conversiones de formatos de archivos, incluido Excel a PDF, con opciones avanzadas como cumplimiento de accesibilidad.
 
-2. **¿Cómo manejo archivos grandes de manera eficiente con Aspose.Cells?**
-   - Aumente la asignación de memoria de su JVM y utilice estructuras de datos eficientes para administrar los recursos de manera efectiva.
+**¿Cómo manejo archivos grandes de manera eficiente con Aspose.Cells?**  
+Aumente la asignación de memoria de su JVM y utilice estructuras de datos eficientes para administrar los recursos de manera efectiva.
 
-3. **¿Puedo personalizar aún más el PDF de salida?**
-   - Sí, `PdfSaveOptions` ofrece una amplia gama de configuraciones para ajustar la salida, desde los niveles de cumplimiento hasta las opciones de cifrado.
+**¿Puedo personalizar aún más el PDF de salida?**  
+Sí, `PdfSaveOptions` ofrece una amplia gama de configuraciones para ajustar la salida, desde los niveles de cumplimiento hasta las opciones de cifrado.
 
-4. **¿Hay soporte si encuentro problemas durante la implementación?**
-   - Aspose proporciona una amplia documentación y un foro comunitario para resolución de problemas y asesoramiento.
+**¿Hay soporte si encuentro problemas durante la implementación?**  
+Aspose proporciona una amplia documentación y un foro comunitario para resolución de problemas y asesoramiento.
 
-5. **¿Existen costos asociados con el uso de Aspose.Cells?**
-   - Si bien ofrece una prueba gratuita, el uso continuo requiere comprar una licencia u obtener una licencia temporal para fines de evaluación.
+**¿Existen costos asociados con el uso de Aspose.Cells?**  
+Si bien ofrece una prueba gratuita, el uso continuo requiere comprar una licencia u obtener una licencia temporal para fines de evaluación.
 
 ## Recursos
 - [Documentación de Aspose.Cells](https://reference.aspose.com/cells/java/)

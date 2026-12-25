@@ -120,16 +120,20 @@ Tutorial ini membahas tentang pengaturan dan penggunaan pemeriksa versi untuk As
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells .NET-hez?**
-   - Pustaka yang canggih untuk memproses berkas Excel dalam aplikasi .NET.
-2. **Bagaimana cara menginstal Aspose.Cells menggunakan NuGet?**
-   - Használat `dotnet add package Aspose.Cells` vagy `Install-Package Aspose.Cells` di Konsol Manajer Paket.
-3. **Mengapa harus memeriksa nomor versi suatu pustaka?**
-   - Untuk memastikan kompatibilitas dan mengidentifikasi potensi masalah yang timbul akibat ketidakcocokan antara versi perangkat lunak yang berbeda.
-4. **Ingyenesen használhatom az Aspose.Cells-t?**
-   - Ya, ada uji coba gratis yang tersedia untuk menguji fitur-fiturnya sebelum membeli lisensi.
-5. **Apa saja masalah umum saat menggunakan Aspose.Cells dalam proyek .NET?**
-   - Masalah umum mencakup dependensi yang hilang atau referensi versi yang salah, yang dapat diselesaikan dengan memastikan instalasi dan pengelolaan paket yang tepat.
+**Mi az Aspose.Cells .NET-hez?**  
+Pustaka yang canggih untuk memproses berkas Excel dalam aplikasi .NET.
+
+**Bagaimana cara menginstal Aspose.Cells menggunakan NuGet?**  
+Használat `dotnet add package Aspose.Cells` vagy `Install-Package Aspose.Cells` di Konsol Manajer Paket.
+
+**Mengapa harus memeriksa nomor versi suatu pustaka?**  
+Untuk memastikan kompatibilitas dan mengidentifikasi potensi masalah yang timbul akibat ketidakcocokan antara versi perangkat lunak yang berbeda.
+
+**Ingyenesen használhatom az Aspose.Cells-t?**  
+Ya, ada uji coba gratis yang tersedia untuk menguji fitur-fiturnya sebelum membeli lisensi.
+
+**Apa saja masalah umum saat menggunakan Aspose.Cells dalam proyek .NET?**  
+Masalah umum mencakup dependensi yang hilang atau referensi versi yang salah, yang dapat diselesaikan dengan memastikan instalasi dan pengelolaan paket yang tepat.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/net/)

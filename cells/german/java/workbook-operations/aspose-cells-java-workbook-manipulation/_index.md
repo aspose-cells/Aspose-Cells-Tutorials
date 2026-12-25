@@ -158,16 +158,21 @@ Sie beherrschen nun die Grundlagen zum Erstellen und Bearbeiten von Excel-Arbeit
 Für Hilfe oder Feedback treten Sie dem [Aspose Forum](https://forum.aspose.com/c/cells/9).
 
 ## FAQ-Bereich
-1. **Was ist Aspose.Cells für Java?**
-   - Es handelt sich um eine leistungsstarke Bibliothek zur programmgesteuerten Bearbeitung von Excel-Dateien in Java-Anwendungen.
-2. **Wie verarbeite ich große Excel-Dateien mit Aspose.Cells?**
-   - Optimieren Sie die Speichereinstellungen und nutzen Sie effiziente Datenverarbeitungsmethoden der Bibliothek.
-3. **Kann ich Zellen mit Aspose.Cells formatieren?**
-   - Ja, Sie können verschiedene Formatierungsoptionen anwenden, um das Erscheinungsbild Ihrer Arbeitsmappe zu verbessern.
-4. **Ist es möglich, Zellen Formeln hinzuzufügen?**
-   - Absolut! Aspose.Cells unterstützt das Hinzufügen und Berechnen von Excel-Formeln in Arbeitsmappen.
-5. **Was soll ich tun, wenn meine Bibliotheksversion veraltet ist?**
-   - Überprüfen Sie die [Aspose-Downloadseite](https://releases.aspose.com/cells/java/) für Updates und aktualisieren Sie Ihre Abhängigkeiten entsprechend.
+
+**Was ist Aspose.Cells für Java?**  
+Es handelt sich um eine leistungsstarke Bibliothek zur programmgesteuerten Bearbeitung von Excel-Dateien in Java-Anwendungen.
+
+**Wie verarbeite ich große Excel-Dateien mit Aspose.Cells?**  
+Optimieren Sie die Speichereinstellungen und nutzen Sie effiziente Datenverarbeitungsmethoden der Bibliothek.
+
+**Kann ich Zellen mit Aspose.Cells formatieren?**  
+Ja, Sie können verschiedene Formatierungsoptionen anwenden, um das Erscheinungsbild Ihrer Arbeitsmappe zu verbessern.
+
+**Ist es möglich, Zellen Formeln hinzuzufügen?**  
+Absolut! Aspose.Cells unterstützt das Hinzufügen und Berechnen von Excel-Formeln in Arbeitsmappen.
+
+**Was soll ich tun, wenn meine Bibliotheksversion veraltet ist?**  
+Überprüfen Sie die [Aspose-Downloadseite](https://releases.aspose.com/cells/java/) für Updates und aktualisieren Sie Ihre Abhängigkeiten entsprechend.
 
 ## Ressourcen
 - **Dokumentation**: Entdecken Sie detaillierte Anleitungen unter [Aspose.Cells Java-Dokumentation](https://reference.aspose.com/cells/java/).

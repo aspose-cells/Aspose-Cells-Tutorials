@@ -145,20 +145,20 @@ Pronti a provarlo? Implementate la soluzione nei vostri progetti oggi stesso!
 
 ## Sezione FAQ
 
-1. **Posso esportare solo fogli di lavoro specifici in HTML?**  
-   Sì, puoi configurare `HtmlSaveOptions` per esportare i fogli di lavoro selezionati utilizzando gli indici dei fogli di lavoro.
+**Posso esportare solo fogli di lavoro specifici in HTML?**  
+Sì, puoi configurare `HtmlSaveOptions` per esportare i fogli di lavoro selezionati utilizzando gli indici dei fogli di lavoro.
 
-2. **Cosa succede se il mio file Excel contiene grafici e immagini? Come vengono gestiti durante l'esportazione?**  
-   Grafici e immagini vengono convertiti automaticamente nei loro equivalenti HTML per garantire la compatibilità con il web.
+**Cosa succede se il mio file Excel contiene grafici e immagini? Come vengono gestiti durante l'esportazione?**  
+Grafici e immagini vengono convertiti automaticamente nei loro equivalenti HTML per garantire la compatibilità con il web.
 
-3. **È possibile mantenere la formattazione originale in HTML?**  
-   Aspose.Cells si propone di preservare il più possibile la formattazione, ma le funzionalità complesse di Excel potrebbero richiedere regolazioni manuali dopo l'esportazione.
+**È possibile mantenere la formattazione originale in HTML?**  
+Aspose.Cells si propone di preservare il più possibile la formattazione, ma le funzionalità complesse di Excel potrebbero richiedere regolazioni manuali dopo l'esportazione.
 
-4. **Come posso gestire file di grandi dimensioni senza esaurire la memoria?**  
-   Si consiglia di elaborare i file in blocchi o di utilizzare le funzionalità di streaming di Aspose.Cells, se disponibili per la propria versione.
+**Come posso gestire file di grandi dimensioni senza esaurire la memoria?**  
+Si consiglia di elaborare i file in blocchi o di utilizzare le funzionalità di streaming di Aspose.Cells, se disponibili per la propria versione.
 
-5. **Dove posso trovare opzioni di personalizzazione più avanzate per l'esportazione HTML?**  
-   Visita il [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/net/) per un elenco completo delle funzionalità e delle impostazioni.
+**Dove posso trovare opzioni di personalizzazione più avanzate per l'esportazione HTML?**  
+Visita il [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/net/) per un elenco completo delle funzionalità e delle impostazioni.
 
 ## Risorse
 - **Documentazione**: [Riferimento Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

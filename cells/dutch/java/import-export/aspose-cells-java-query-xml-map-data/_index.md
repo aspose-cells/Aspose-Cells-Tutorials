@@ -122,16 +122,21 @@ Door de Aspose.Cells-bibliotheek voor het opvragen van XML-kaartgegevens in Exce
 **Volgende stappen**: Experimenteer met verschillende XML-paden en ontdek de verdere functionaliteiten van Aspose.Cells om het volledige potentieel ervan te benutten.
 
 ## FAQ-sectie
-1. **Hoe werk ik met grote Excel-bestanden met Aspose.Cells?**
-   - Overweeg om uw query's te optimaliseren en het geheugen effectief te beheren om prestatieknelpunten te voorkomen.
-2. **Kan ik Aspose.Cells voor Java gebruiken zonder een licentie aan te schaffen?**
-   - Ja, u kunt beginnen met een gratis proeflicentie om de functies uit te proberen voordat u tot aankoop overgaat.
-3. **Wat zijn enkele veelvoorkomende problemen bij het opvragen van XML-kaarten?**
-   - Zorg ervoor dat uw paden correct zijn opgegeven en dat de XML-kaart op de juiste manier is gekoppeld binnen uw Excel-bestand.
-4. **Hoe integreer ik Aspose.Cells met andere Java-applicaties?**
-   - Gebruik de API om gegevens te extraheren, die vervolgens naadloos verwerkt of overgebracht kunnen worden naar andere systemen.
-5. **Waar kan ik meer informatie vinden over het gebruik van Aspose.Cells voor Java?**
-   - Bezoek de [Aspose-documentatie](https://reference.aspose.com/cells/java/) en bekijk verschillende handleidingen en voorbeelden.
+
+**Hoe werk ik met grote Excel-bestanden met Aspose.Cells?**  
+Overweeg om uw query's te optimaliseren en het geheugen effectief te beheren om prestatieknelpunten te voorkomen.
+
+**Kan ik Aspose.Cells voor Java gebruiken zonder een licentie aan te schaffen?**  
+Ja, u kunt beginnen met een gratis proeflicentie om de functies uit te proberen voordat u tot aankoop overgaat.
+
+**Wat zijn enkele veelvoorkomende problemen bij het opvragen van XML-kaarten?**  
+Zorg ervoor dat uw paden correct zijn opgegeven en dat de XML-kaart op de juiste manier is gekoppeld binnen uw Excel-bestand.
+
+**Hoe integreer ik Aspose.Cells met andere Java-applicaties?**  
+Gebruik de API om gegevens te extraheren, die vervolgens naadloos verwerkt of overgebracht kunnen worden naar andere systemen.
+
+**Waar kan ik meer informatie vinden over het gebruik van Aspose.Cells voor Java?**  
+Bezoek de [Aspose-documentatie](https://reference.aspose.com/cells/java/) en bekijk verschillende handleidingen en voorbeelden.
 
 ## Bronnen
 - **Documentatie**: [Aspose Cells Java-documentatie](https://reference.aspose.com/cells/java/)

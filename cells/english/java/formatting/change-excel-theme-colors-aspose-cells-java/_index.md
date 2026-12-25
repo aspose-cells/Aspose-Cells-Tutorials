@@ -175,16 +175,21 @@ In this tutorial, we explored how to change theme colors in Excel using Aspose.C
 Next steps include experimenting with other features of Aspose.Cells or integrating these changes into your existing projects. Consider exploring additional functionalities like chart manipulation or formula calculations.
 
 ## FAQ Section
-1. **What versions of Java are compatible with Aspose.Cells?**
-   - Aspose.Cells for Java is compatible with JDK 8 and above.
-2. **How do I obtain a temporary license for Aspose.Cells?**
-   - Apply for a temporary license [here](https://purchase.aspose.com/temporary-license/).
-3. **Can theme colors be changed in multiple sheets at once?**
-   - Yes, by iterating through each worksheet and applying changes.
-4. **What are some common issues when modifying Excel files programmatically?**
-   - Common issues include file corruption if the workbook is not saved correctly or memory errors with large files.
-5. **Is there a way to preview theme changes before saving the document?**
-   - While Aspose.Cells does not provide a direct preview feature, you can save temporary versions of your Excel file for testing purposes.
+
+**What versions of Java are compatible with Aspose.Cells?**  
+Aspose.Cells for Java is compatible with JDK 8 and above.
+
+**How do I obtain a temporary license for Aspose.Cells?**  
+Apply for a temporary license [here](https://purchase.aspose.com/temporary-license/).
+
+**Can theme colors be changed in multiple sheets at once?**  
+Yes, by iterating through each worksheet and applying changes.
+
+**What are some common issues when modifying Excel files programmatically?**  
+Common issues include file corruption if the workbook is not saved correctly or memory errors with large files.
+
+**Is there a way to preview theme changes before saving the document?**  
+While Aspose.Cells does not provide a direct preview feature, you can save temporary versions of your Excel file for testing purposes.
 
 ## Resources
 - [Aspose.Cells Documentation](https://reference.aspose.com/cells/java/)

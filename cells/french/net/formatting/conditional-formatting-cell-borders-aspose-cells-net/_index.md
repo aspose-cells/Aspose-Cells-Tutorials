@@ -125,16 +125,21 @@ Vous avez appris à appliquer une mise en forme conditionnelle avec des bordures
 - Expérimentez différents styles et couleurs de bordures pour vos projets.
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Cells ?**
-   - Une bibliothèque permettant aux développeurs de créer, manipuler et formater des fichiers Excel par programmation.
-2. **Comment installer Aspose.Cells pour .NET ?**
-   - Utilisez la CLI .NET ou la console du gestionnaire de packages comme indiqué ci-dessus.
-3. **Puis-je appliquer plusieurs conditions dans une seule plage ?**
-   - Oui, ajoutez plusieurs formats conditionnels à différentes zones de la même feuille.
-4. **Quels sont les problèmes courants liés à la mise en forme conditionnelle ?**
-   - Des plages incorrectes et des conditions de configuration incorrectes sont fréquentes. Vérifiez ces paramètres.
-5. **Comment Aspose.Cells gère-t-il les grands ensembles de données ?**
-   - Conçu pour une gestion efficace de la mémoire, mais surveillez les performances avec des données étendues.
+
+**Qu'est-ce qu'Aspose.Cells ?**  
+Une bibliothèque permettant aux développeurs de créer, manipuler et formater des fichiers Excel par programmation.
+
+**Comment installer Aspose.Cells pour .NET ?**  
+Utilisez la CLI .NET ou la console du gestionnaire de packages comme indiqué ci-dessus.
+
+**Puis-je appliquer plusieurs conditions dans une seule plage ?**  
+Oui, ajoutez plusieurs formats conditionnels à différentes zones de la même feuille.
+
+**Quels sont les problèmes courants liés à la mise en forme conditionnelle ?**  
+Des plages incorrectes et des conditions de configuration incorrectes sont fréquentes. Vérifiez ces paramètres.
+
+**Comment Aspose.Cells gère-t-il les grands ensembles de données ?**  
+Conçu pour une gestion efficace de la mémoire, mais surveillez les performances avec des données étendues.
 
 ## Ressources
 - **Documentation**: [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/)

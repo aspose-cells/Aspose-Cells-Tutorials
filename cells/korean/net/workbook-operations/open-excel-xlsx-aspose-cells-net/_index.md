@@ -137,20 +137,20 @@ Aspose.Cells for .NET은 단순히 파일을 여는 데 그치지 않고 다양�
 
 ## FAQ 섹션
 
-1. **Aspose.Cells를 무료로 사용할 수 있나요?**
-   - 네, 무료 체험판을 이용하실 수 있습니다. [여기](https://releases.aspose.com/cells/net/).
+**Aspose.Cells를 무료로 사용할 수 있나요?**  
+네, 무료 체험판을 이용하실 수 있습니다. [여기](https://releases.aspose.com/cells/net/).
 
-2. **Aspose.Cells는 XLSX 외에 어떤 형식을 처리할 수 있나요?**
-   - CSV, PDF 등 다양한 형식을 지원합니다.
+**Aspose.Cells는 XLSX 외에 어떤 형식을 처리할 수 있나요?**  
+CSV, PDF 등 다양한 형식을 지원합니다.
 
-3. **Aspose.Cells는 모든 .NET 버전과 호환됩니까?**
-   - 네, .NET Framework와 .NET Core 모두와 호환됩니다.
+**Aspose.Cells는 모든 .NET 버전과 호환됩니까?**  
+네, .NET Framework와 .NET Core 모두와 호환됩니다.
 
-4. **Aspose.Cells에서 파일 로딩 오류를 해결하려면 어떻게 해야 하나요?**
-   - 파일 경로가 올바른지 확인하고, Excel 파일에서 지원되지 않는 기능이 있는지 확인하고, 파일에 액세스할 수 있는 적절한 권한이 있는지 확인하세요.
+**Aspose.Cells에서 파일 로딩 오류를 해결하려면 어떻게 해야 하나요?**  
+파일 경로가 올바른지 확인하고, Excel 파일에서 지원되지 않는 기능이 있는지 확인하고, 파일에 액세스할 수 있는 적절한 권한이 있는지 확인하세요.
 
-5. **Aspose.Cells의 고급 기능에는 어떤 것이 있나요?**
-   - 여기에는 차트 생성, 수식 계산, 데이터 검증과 같은 기능이 포함되어 있습니다.
+**Aspose.Cells의 고급 기능에는 어떤 것이 있나요?**  
+여기에는 차트 생성, 수식 계산, 데이터 검증과 같은 기능이 포함되어 있습니다.
 
 ## 자원
 

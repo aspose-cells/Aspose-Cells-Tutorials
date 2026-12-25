@@ -188,20 +188,20 @@ Al integrar Aspose.Cells en sus aplicaciones Java, puede controlar programática
 
 ## Sección de preguntas frecuentes
 
-1. **¿Puedo cambiar la dirección del texto nuevamente de izquierda a derecha?**  
-   Sí, listo `style.setTextDirection(TextDirectionType.LEFT_TO_RIGHT);` sobre el estilo de la celda.
-   
-2. **¿Cómo manejo las excepciones durante las operaciones del libro de trabajo?**  
-   Utilice bloques try-catch alrededor de sus fragmentos de código para capturar y manejar `CellsException`.
-   
-3. **¿Aspose.Cells es compatible con todos los formatos de Excel?**  
-   Sí, admite XLS, XLSX y otros formatos.
-   
-4. **¿Puedo utilizar Aspose.Cells para conjuntos de datos grandes?**  
-   Por supuesto. Está diseñado para gestionar eficientemente grandes cantidades de datos mediante algoritmos optimizados.
+**¿Puedo cambiar la dirección del texto nuevamente de izquierda a derecha?**  
+Sí, listo `style.setTextDirection(TextDirectionType.LEFT_TO_RIGHT);` sobre el estilo de la celda.
 
-5. **¿Dónde puedo encontrar más ejemplos del uso de Aspose.Cells?**  
-   Visita el [Documentación de Aspose](https://reference.aspose.com/cells/java/) y explorar varios ejemplos de código.
+**¿Cómo manejo las excepciones durante las operaciones del libro de trabajo?**  
+Utilice bloques try-catch alrededor de sus fragmentos de código para capturar y manejar `CellsException`.
+
+**¿Aspose.Cells es compatible con todos los formatos de Excel?**  
+Sí, admite XLS, XLSX y otros formatos.
+
+**¿Puedo utilizar Aspose.Cells para conjuntos de datos grandes?**  
+Por supuesto. Está diseñado para gestionar eficientemente grandes cantidades de datos mediante algoritmos optimizados.
+
+**¿Dónde puedo encontrar más ejemplos del uso de Aspose.Cells?**  
+Visita el [Documentación de Aspose](https://reference.aspose.com/cells/java/) y explorar varios ejemplos de código.
 
 ## Recursos
 

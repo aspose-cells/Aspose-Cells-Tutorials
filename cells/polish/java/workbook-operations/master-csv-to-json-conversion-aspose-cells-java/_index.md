@@ -152,16 +152,21 @@ Dzięki temu przewodnikowi opanowałeś konwersję CSV do JSON przy użyciu Aspo
 Nie wahaj się eksperymentować i rozbudowywać tego fundamentu, aby odpowiadał Twoim konkretnym potrzebom!
 
 ## Sekcja FAQ
-1. **Jaka jest główna korzyść z używania Aspose.Cells do konwersji CSV do JSON?**
-   - Ułatwia transformację danych dzięki solidnemu wsparciu dla różnych zadań związanych z programem Excel, zwiększając produktywność i kompatybilność.
-2. **Czy mogę konwertować duże pliki CSV bez problemów z pamięcią?**
-   - Tak, poprzez optymalizację wykorzystania pamięci za pomocą przetwarzania wsadowego i efektywnych technik zarządzania zasobami.
-3. **Czy można dostosować format wyjściowy JSON?**
-   - Zdecydowanie, używając `ExportRangeToJsonOptions` umożliwia dostosowaną konfigurację struktury JSON.
-4. **Jak postępować z plikami CSV zawierającymi różne ograniczniki?**
-   - Dostosuj `LoadOptions` aby określić niestandardowe ograniczniki potrzebne podczas ładowania pliku.
-5. **Co zrobić, jeśli moje środowisko Java nie obsługuje niektórych wersji bibliotek?**
-   - Aby zagwarantować zgodność, zapoznaj się z dokumentacją Aspose i rozważ aktualizację JDK lub użycie zgodnych wersji bibliotek.
+
+**Jaka jest główna korzyść z używania Aspose.Cells do konwersji CSV do JSON?**  
+Ułatwia transformację danych dzięki solidnemu wsparciu dla różnych zadań związanych z programem Excel, zwiększając produktywność i kompatybilność.
+
+**Czy mogę konwertować duże pliki CSV bez problemów z pamięcią?**  
+Tak, poprzez optymalizację wykorzystania pamięci za pomocą przetwarzania wsadowego i efektywnych technik zarządzania zasobami.
+
+**Czy można dostosować format wyjściowy JSON?**  
+Zdecydowanie, używając `ExportRangeToJsonOptions` umożliwia dostosowaną konfigurację struktury JSON.
+
+**Jak postępować z plikami CSV zawierającymi różne ograniczniki?**  
+Dostosuj `LoadOptions` aby określić niestandardowe ograniczniki potrzebne podczas ładowania pliku.
+
+**Co zrobić, jeśli moje środowisko Java nie obsługuje niektórych wersji bibliotek?**  
+Aby zagwarantować zgodność, zapoznaj się z dokumentacją Aspose i rozważ aktualizację JDK lub użycie zgodnych wersji bibliotek.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/java/)

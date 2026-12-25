@@ -161,16 +161,20 @@ Készen állsz kipróbálni? Alkalmazd a megoldást a következő projektedben, 
 
 ## GYIK szekció
 
-1. **Formázott cellákat másolhatok az Aspose.Cells segítségével?**
-   - Igen, a cellaformázás megőrződik a munkalapok másolásakor.
-2. **Hogyan kezeljem a fájlok betöltése közben fellépő hibákat?**
-   - Győződjön meg arról, hogy a fájlelérési utak helyesek, és használja a try-catch blokkokat a kivételek kezelésére.
-3. **Lehetséges a feltételes formázási szabályok másolása?**
-   - Abszolút! Az Aspose.Cells támogatja az összes munkalapelem másolását, beleértve a feltételes formázásokat is.
-4. **Automatizálhatom ezt a folyamatot több fájlra vonatkozóan?**
-   - Igen, végigmehetsz egy munkafüzetek könyvtárán, és programozottan alkalmazhatod ugyanazt a logikát.
-5. **Mi van, ha a munkafüzetemből több munkalapot kell másolni?**
-   - Ismételje át a `Worksheets` gyűjtés és felhasználás `Copy` metódust minden munkalapon szükség szerint.
+**Formázott cellákat másolhatok az Aspose.Cells segítségével?**  
+Igen, a cellaformázás megőrződik a munkalapok másolásakor.
+
+**Hogyan kezeljem a fájlok betöltése közben fellépő hibákat?**  
+Győződjön meg arról, hogy a fájlelérési utak helyesek, és használja a try-catch blokkokat a kivételek kezelésére.
+
+**Lehetséges a feltételes formázási szabályok másolása?**  
+Abszolút! Az Aspose.Cells támogatja az összes munkalapelem másolását, beleértve a feltételes formázásokat is.
+
+**Automatizálhatom ezt a folyamatot több fájlra vonatkozóan?**  
+Igen, végigmehetsz egy munkafüzetek könyvtárán, és programozottan alkalmazhatod ugyanazt a logikát.
+
+**Mi van, ha a munkafüzetemből több munkalapot kell másolni?**  
+Ismételje át a `Worksheets` gyűjtés és felhasználás `Copy` metódust minden munkalapon szükség szerint.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

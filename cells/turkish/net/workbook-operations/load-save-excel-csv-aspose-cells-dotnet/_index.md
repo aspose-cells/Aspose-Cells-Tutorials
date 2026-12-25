@@ -106,16 +106,21 @@ Bu eğitimde Aspose.Cells for .NET'in Excel çalışma kitaplarını CSV dosyala
 Tarafından sunulan farklı tasarruf seçeneklerini deneyin `TxtSaveOptions` çıktılarınızı daha da kişiselleştirmek için. Daha gelişmiş özellikler için Aspose.Cells belgelerini inceleyin.
 
 ## SSS Bölümü
-1. **CSV dönüştürmelerinde Aspose.Cells for .NET kullanmanın başlıca avantajı nedir?**
-   - Dönüştürme sırasında kırpma seçenekleri de dahil olmak üzere karmaşık Excel işlemlerini basitleştirir.
-2. **Aspose.Cells ile büyük veri kümelerini nasıl işlerim?**
-   - Performansı korumak için bellek kullanımını optimize edin ve nesneleri uygun şekilde elden çıkarın.
-3. **Dönüşüm sürecini planlı bir şekilde otomatikleştirebilir miyim?**
-   - Evet, bu işlevselliği zamanlanmış bir şekilde yürütülebilen scriptlere veya uygulamalara entegre edin.
-4. **Aspose.Cells kullanarak hangi diğer dosya formatlarını dönüştürebilirim?**
-   - CSV'nin ötesinde, XLSX, XLSM ve daha fazlası gibi çeşitli Excel ile ilgili formatları destekler.
-5. **Aspose.Cells ile çoklu iş parçacıklı işlemler için destek var mı?**
-   - Uygulamanızı doğası gereği iş parçacığı güvenli olmasa da, çalışma kitabı işlemlerini ayrı iş parçacıklarında dikkatli bir şekilde gerçekleştirecek şekilde tasarlayın.
+
+**CSV dönüştürmelerinde Aspose.Cells for .NET kullanmanın başlıca avantajı nedir?**  
+Dönüştürme sırasında kırpma seçenekleri de dahil olmak üzere karmaşık Excel işlemlerini basitleştirir.
+
+**Aspose.Cells ile büyük veri kümelerini nasıl işlerim?**  
+Performansı korumak için bellek kullanımını optimize edin ve nesneleri uygun şekilde elden çıkarın.
+
+**Dönüşüm sürecini planlı bir şekilde otomatikleştirebilir miyim?**  
+Evet, bu işlevselliği zamanlanmış bir şekilde yürütülebilen scriptlere veya uygulamalara entegre edin.
+
+**Aspose.Cells kullanarak hangi diğer dosya formatlarını dönüştürebilirim?**  
+CSV'nin ötesinde, XLSX, XLSM ve daha fazlası gibi çeşitli Excel ile ilgili formatları destekler.
+
+**Aspose.Cells ile çoklu iş parçacıklı işlemler için destek var mı?**  
+Uygulamanızı doğası gereği iş parçacığı güvenli olmasa da, çalışma kitabı işlemlerini ayrı iş parçacıklarında dikkatli bir şekilde gerçekleştirecek şekilde tasarlayın.
 
 ## Kaynaklar
 - [Aspose.Cells .NET Belgeleri](https://reference.aspose.com/cells/net/)

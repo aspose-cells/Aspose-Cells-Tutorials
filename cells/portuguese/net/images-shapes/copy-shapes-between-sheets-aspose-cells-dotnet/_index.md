@@ -116,20 +116,20 @@ Pronto para aplicar o que aprendeu? Experimente implementar essas técnicas no s
 
 ## Seção de perguntas frequentes
 
-1. **Como instalo o Aspose.Cells para .NET se não uso o .NET CLI?** 
-   Você pode usar o Console do Gerenciador de Pacotes no Visual Studio: `PM> NuGet\Install-Package Aspose.Cells`.
+**Como instalo o Aspose.Cells para .NET se não uso o .NET CLI?**  
+Você pode usar o Console do Gerenciador de Pacotes no Visual Studio: `PM> NuGet\Install-Package Aspose.Cells`.
 
-2. **Posso copiar outros tipos de formas além de caixas de texto e ovais?**
-   Com certeza! Explore diferentes índices na coleção de formas para encontrar e copiar vários tipos de formas.
+**Posso copiar outros tipos de formas além de caixas de texto e ovais?**  
+Com certeza! Explore diferentes índices na coleção de formas para encontrar e copiar vários tipos de formas.
 
-3. **E se os nomes das minhas planilhas forem diferentes de "Planilha1" e "Resultado"?**
-   Substitua essas sequências pelos nomes reais das planilhas dentro do código.
+**E se os nomes das minhas planilhas forem diferentes de "Planilha1" e "Resultado"?**  
+Substitua essas sequências pelos nomes reais das planilhas dentro do código.
 
-4. **Como posso obter ajuda se tiver problemas?**
-   Visite o [Fórum Aspose.Cells](https://forum.aspose.com/c/cells/9) para suporte.
+**Como posso obter ajuda se tiver problemas?**  
+Visite o [Fórum Aspose.Cells](https://forum.aspose.com/c/cells/9) para suporte.
 
-5. **Existe um limite para quantas formas posso copiar de uma vez?**
-   Geralmente, o desempenho pode cair com arquivos muito grandes e inúmeras operações; considere otimizar conforme necessário.
+**Existe um limite para quantas formas posso copiar de uma vez?**  
+Geralmente, o desempenho pode cair com arquivos muito grandes e inúmeras operações; considere otimizar conforme necessário.
 
 ## Recursos
 - **Documentação**: [Documentação do Aspose.Cells](https://reference.aspose.com/cells/net/)

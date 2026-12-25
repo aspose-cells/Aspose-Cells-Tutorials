@@ -121,16 +121,21 @@ Sie haben nun gelernt, wie Sie mit Aspose.Cells für .NET Zellenwerte mit einem 
 **Aufruf zum Handeln:** Versuchen Sie, diese Lösung in Ihrem nächsten Projekt zu implementieren, um Zellenwerte mit Präfix nahtlos zu verarbeiten!
 
 ## FAQ-Bereich
-1. **Was ist ein einfaches Anführungszeichen als Präfix?**
-   - Ein einfaches Anführungszeichen am Anfang eines Textes verhindert in Excel, dass dieser als Formel erkannt wird.
-2. **Wie erkennt Aspose.Cells diese Präfixe?**
-   - Es verwendet die `QuotePrefix` Eigenschaft innerhalb des Zellenstils, um vorangestellte Werte zu identifizieren.
-3. **Kann ich diese Methode für numerische Daten verwenden?**
-   - Sie können dies zwar überprüfen, aber bei Text werden normalerweise einfache Anführungszeichen verwendet, um zu verhindern, dass Excel ihn als Formel interpretiert.
-4. **Was ist, wenn meine Aspose.Cells-Version veraltet ist?**
-   - Suchen Sie über NuGet nach Updates und stellen Sie die Kompatibilität mit Ihrem Projekt-Setup sicher.
-5. **Wo finde ich weitere Beispiele?**
-   - Besuchen [Aspose-Dokumentation](https://reference.aspose.com/cells/net/) für umfassende Anleitungen und Tutorials.
+
+**Was ist ein einfaches Anführungszeichen als Präfix?**  
+Ein einfaches Anführungszeichen am Anfang eines Textes verhindert in Excel, dass dieser als Formel erkannt wird.
+
+**Wie erkennt Aspose.Cells diese Präfixe?**  
+Es verwendet die `QuotePrefix` Eigenschaft innerhalb des Zellenstils, um vorangestellte Werte zu identifizieren.
+
+**Kann ich diese Methode für numerische Daten verwenden?**  
+Sie können dies zwar überprüfen, aber bei Text werden normalerweise einfache Anführungszeichen verwendet, um zu verhindern, dass Excel ihn als Formel interpretiert.
+
+**Was ist, wenn meine Aspose.Cells-Version veraltet ist?**  
+Suchen Sie über NuGet nach Updates und stellen Sie die Kompatibilität mit Ihrem Projekt-Setup sicher.
+
+**Wo finde ich weitere Beispiele?**  
+Besuchen [Aspose-Dokumentation](https://reference.aspose.com/cells/net/) für umfassende Anleitungen und Tutorials.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/cells/net/)

@@ -147,20 +147,21 @@ In diesem Tutorial haben Sie gelernt, wie Sie mit Aspose.Cells für .NET effizie
 Bereit für den nächsten Schritt? Versuchen Sie noch heute, diese Lösungen in Ihren Projekten zu implementieren!
 
 ## FAQ-Bereich
-1. **Wofür wird Aspose.Cells für .NET verwendet?**
-   - Aspose.Cells für .NET ist eine leistungsstarke Bibliothek, mit der Sie Excel-Dateien programmgesteuert in .NET-Anwendungen erstellen, bearbeiten und verwalten können.
 
-2. **Kann ich Aspose.Cells kostenlos nutzen?**
-   - Ja, es steht eine kostenlose Testversion zur Verfügung, mit der Sie die Funktionen für einen begrenzten Zeitraum ohne Einschränkungen testen können.
+**Wofür wird Aspose.Cells für .NET verwendet?**  
+Aspose.Cells für .NET ist eine leistungsstarke Bibliothek, mit der Sie Excel-Dateien programmgesteuert in .NET-Anwendungen erstellen, bearbeiten und verwalten können.
 
-3. **Wie benenne ich mit C# einen Zellbereich in einer Excel-Datei?**
-   - Verwenden Sie die `CreateRange` Methode, um Ihren Zellbereich zu definieren und ihm einen Namen mit dem `Name` Eigentum.
+**Kann ich Aspose.Cells kostenlos nutzen?**  
+Ja, es steht eine kostenlose Testversion zur Verfügung, mit der Sie die Funktionen für einen begrenzten Zeitraum ohne Einschränkungen testen können.
 
-4. **Gibt es Support, wenn ich Probleme mit Aspose.Cells habe?**
-   - Ja, Sie können bei Fragen oder zur Fehlerbehebung auf Community-Foren und den offiziellen Support zugreifen.
+**Wie benenne ich mit C# einen Zellbereich in einer Excel-Datei?**  
+Verwenden Sie die `CreateRange` Methode, um Ihren Zellbereich zu definieren und ihm einen Namen mit dem `Name` Eigentum.
 
-5. **Wie lässt sich Aspose.Cells in andere Systeme integrieren?**
-   - Aspose.Cells kann in .NET-Anwendungen integriert werden und ermöglicht so einen nahtlosen Datenaustausch zwischen Excel-Dateien und Ihren Softwarelösungen.
+**Gibt es Support, wenn ich Probleme mit Aspose.Cells habe?**  
+Ja, Sie können bei Fragen oder zur Fehlerbehebung auf Community-Foren und den offiziellen Support zugreifen.
+
+**Wie lässt sich Aspose.Cells in andere Systeme integrieren?**  
+Aspose.Cells kann in .NET-Anwendungen integriert werden und ermöglicht so einen nahtlosen Datenaustausch zwischen Excel-Dateien und Ihren Softwarelösungen.
 
 ## Ressourcen
 - [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/)

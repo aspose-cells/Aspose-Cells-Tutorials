@@ -125,16 +125,21 @@ Em seguida, considere explorar recursos adicionais oferecidos pelo Aspose.Cells 
 **Chamada para ação**: Implemente essas etapas em seu ambiente hoje mesmo!
 
 ## Seção de perguntas frequentes
-1. **O que significa "bloqueado para visualização"?**
-   - Isso significa que o projeto VBA não pode ser visualizado sem uma senha.
-2. **Como posso desbloquear um projeto VBA, se necessário?**
-   - Você deve ter as permissões apropriadas e possivelmente a senha para desbloqueá-lo.
-3. **O Aspose.Cells pode manipular arquivos grandes do Excel com eficiência?**
-   - Sim, com técnicas adequadas de gerenciamento de memória, ele lida bem com elas.
-4. **Este recurso está disponível em todas as versões do Aspose.Cells para .NET?**
-   - Sim, mas certifique-se de estar usando uma versão que suporte projetos VBA (verifique a documentação).
-5. **O que devo fazer se meu arquivo gerar uma exceção?**
-   - Certifique-se de que seu arquivo esteja formatado corretamente e contenha um projeto VBA.
+
+**O que significa "bloqueado para visualização"?**  
+Isso significa que o projeto VBA não pode ser visualizado sem uma senha.
+
+**Como posso desbloquear um projeto VBA, se necessário?**  
+Você deve ter as permissões apropriadas e possivelmente a senha para desbloqueá-lo.
+
+**O Aspose.Cells pode manipular arquivos grandes do Excel com eficiência?**  
+Sim, com técnicas adequadas de gerenciamento de memória, ele lida bem com elas.
+
+**Este recurso está disponível em todas as versões do Aspose.Cells para .NET?**  
+Sim, mas certifique-se de estar usando uma versão que suporte projetos VBA (verifique a documentação).
+
+**O que devo fazer se meu arquivo gerar uma exceção?**  
+Certifique-se de que seu arquivo esteja formatado corretamente e contenha um projeto VBA.
 
 ## Recursos
 Para informações mais detalhadas:

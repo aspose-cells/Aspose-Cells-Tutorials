@@ -148,16 +148,20 @@ Megtanultad, hogyan állíthatsz be egyéni betűtípus-mappákat és hogyan kez
 
 ## GYIK szekció
 
-1. **Mi van, ha az egyéni betűtípusok nem töltődnek be?**
-   - Győződjön meg arról, hogy a betűtípus-könyvtárak helyesen vannak megadva és elérhetők.
-2. **Több betűtípust is helyettesíthetek egyszerre?**
-   - Igen, használom `SetFontSubstitutes` egy sor alternatívával.
-3. **Van-e teljesítménybeli hatása, ha sok betűtípus-mappát használok?**
-   - Az optimális teljesítmény érdekében minimalizálja a könyvtárak számát.
-4. **Hogyan kezeljem a licencelési problémákat a fejlesztés során?**
-   - Igényeljen ideiglenes licencet az Aspose.Cells funkcióinak teljes használatához.
-5. **Kezelhetem a betűtípusokat csak memóriát használó alkalmazásokban?**
-   - Igen, használom `MemoryFontSource` betűtípusok közvetlen betöltéséhez a memóriából.
+**Mi van, ha az egyéni betűtípusok nem töltődnek be?**  
+Győződjön meg arról, hogy a betűtípus-könyvtárak helyesen vannak megadva és elérhetők.
+
+**Több betűtípust is helyettesíthetek egyszerre?**  
+Igen, használom `SetFontSubstitutes` egy sor alternatívával.
+
+**Van-e teljesítménybeli hatása, ha sok betűtípus-mappát használok?**  
+Az optimális teljesítmény érdekében minimalizálja a könyvtárak számát.
+
+**Hogyan kezeljem a licencelési problémákat a fejlesztés során?**  
+Igényeljen ideiglenes licencet az Aspose.Cells funkcióinak teljes használatához.
+
+**Kezelhetem a betűtípusokat csak memóriát használó alkalmazásokban?**  
+Igen, használom `MemoryFontSource` betűtípusok közvetlen betöltéséhez a memóriából.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/net/)

@@ -165,20 +165,20 @@ Pronto para experimentar? Comece a implementar estas etapas hoje mesmo e transfo
 
 ## Seção de perguntas frequentes
 
-1. **Qual é a versão mínima do Java necessária para o Aspose.Cells?** 
-   Você precisa de pelo menos Java 8 para trabalhar com Aspose.Cells para Java.
+**Qual é a versão mínima do Java necessária para o Aspose.Cells?**  
+Você precisa de pelo menos Java 8 para trabalhar com Aspose.Cells para Java.
 
-2. **Como posso lidar com arquivos grandes sem ter problemas de memória?**
-   Otimize as configurações da JVM e considere dividir tarefas, se necessário.
+**Como posso lidar com arquivos grandes sem ter problemas de memória?**  
+Otimize as configurações da JVM e considere dividir tarefas, se necessário.
 
-3. **Posso usar o Aspose.Cells em um projeto comercial?**
-   Sim, mas certifique-se de ter a licença apropriada para acesso a todos os recursos.
+**Posso usar o Aspose.Cells em um projeto comercial?**  
+Sim, mas certifique-se de ter a licença apropriada para acesso a todos os recursos.
 
-4. **O que acontece se meu arquivo do Excel contiver imagens? Elas serão preservadas no PDF?**
-   As imagens são preservadas durante a conversão; verifique as configurações para ajustes de qualidade de imagem.
+**O que acontece se meu arquivo do Excel contiver imagens? Elas serão preservadas no PDF?**  
+As imagens são preservadas durante a conversão; verifique as configurações para ajustes de qualidade de imagem.
 
-5. **Como posso personalizar a orientação da página ao salvar como PDF?**
-   Use adicional `PdfSaveOptions` propriedades como `setPageOrientation()` para definir a orientação desejada.
+**Como posso personalizar a orientação da página ao salvar como PDF?**  
+Use adicional `PdfSaveOptions` propriedades como `setPageOrientation()` para definir a orientação desejada.
 
 ## Recursos
 - [Documentação do Aspose.Cells](https://reference.aspose.com/cells/java/)

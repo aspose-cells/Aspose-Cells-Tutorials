@@ -123,16 +123,21 @@ In diesem Handbuch haben wir untersucht, wie Aspose.Cells für .NET Excel-Operat
 **Nächste Schritte:** Entdecken Sie zusätzliche Funktionen wie Datenexportoptionen oder Stilmanipulation, um die Leistungsfähigkeit von Aspose.Cells noch weiter zu nutzen.
 
 ## FAQ-Bereich
-1. **Was ist der Unterschied zwischen einer temporären Lizenz und einem Vollkauf?**
-   - Eine temporäre Lizenz ermöglicht erweiterte Tests mit vollem Funktionszugriff, während eine gekaufte Lizenz die Produktionsnutzung ohne zeitliche Begrenzung unterstützt.
-2. **Kann ich mehrere Arbeitsmappen gleichzeitig laden?**
-   - Ja, aber achten Sie auf die Speichernutzung. Jeder `Workbook` Instanz verbraucht Ressourcen.
-3. **Wie kann ich Präzedenzfälle für einen ganzen Bereich statt für eine einzelne Zelle verfolgen?**
-   - Verwenden Sie die `GetPrecedents()` Methode für jede Zelle innerhalb des gewünschten Bereichs oder programmgesteuertes Durchlaufen der Zellen.
-4. **Was ist, wenn meine Arbeitsmappe nicht richtig geladen wird?**
-   - Stellen Sie sicher, dass die Dateipfade korrekt sind und Sie über ausreichende Berechtigungen zum Lesen der Dateien verfügen. Überprüfen Sie außerdem, ob Kompatibilitätsprobleme mit Excel-Versionen vorliegen.
-5. **Ist Aspose.Cells .NET für große Unternehmensanwendungen geeignet?**
-   - Ja, seine Leistungsoptimierungen und der umfangreiche Funktionsumfang machen es ideal für Projekte auf Unternehmensebene, die robuste Datenverarbeitungsfunktionen erfordern.
+
+**Was ist der Unterschied zwischen einer temporären Lizenz und einem Vollkauf?**  
+Eine temporäre Lizenz ermöglicht erweiterte Tests mit vollem Funktionszugriff, während eine gekaufte Lizenz die Produktionsnutzung ohne zeitliche Begrenzung unterstützt.
+
+**Kann ich mehrere Arbeitsmappen gleichzeitig laden?**  
+Ja, aber achten Sie auf die Speichernutzung. Jeder `Workbook` Instanz verbraucht Ressourcen.
+
+**Wie kann ich Präzedenzfälle für einen ganzen Bereich statt für eine einzelne Zelle verfolgen?**  
+Verwenden Sie die `GetPrecedents()` Methode für jede Zelle innerhalb des gewünschten Bereichs oder programmgesteuertes Durchlaufen der Zellen.
+
+**Was ist, wenn meine Arbeitsmappe nicht richtig geladen wird?**  
+Stellen Sie sicher, dass die Dateipfade korrekt sind und Sie über ausreichende Berechtigungen zum Lesen der Dateien verfügen. Überprüfen Sie außerdem, ob Kompatibilitätsprobleme mit Excel-Versionen vorliegen.
+
+**Ist Aspose.Cells .NET für große Unternehmensanwendungen geeignet?**  
+Ja, seine Leistungsoptimierungen und der umfangreiche Funktionsumfang machen es ideal für Projekte auf Unternehmensebene, die robuste Datenverarbeitungsfunktionen erfordern.
 
 ## Ressourcen
 - [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/)

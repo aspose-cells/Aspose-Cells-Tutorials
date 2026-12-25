@@ -177,16 +177,21 @@ In questo tutorial, hai imparato come impostare e visualizzare diversi formati d
 **Invito all'azione**: Prova a implementare questa soluzione nel tuo prossimo progetto e scopri la perfetta integrazione della personalizzazione delle dimensioni della carta!
 
 ## Sezione FAQ
-1. **Che cosa è Aspose.Cells?**
-   - Una libreria per la gestione programmatica dei file Excel, che offre funzionalità di manipolazione avanzate.
-2. **Posso impostare formati di carta personalizzati non elencati qui?**
-   - Sì, utilizzando `CustomPaperSize` In `PageSetup`.
-3. **Come posso gestire in modo efficiente cartelle di lavoro di grandi dimensioni?**
-   - Carica solo i fogli di lavoro necessari e sfrutta le funzionalità di gestione della memoria di Aspose.
-4. **Quali sono i vantaggi dell'utilizzo di Aspose.Cells per .NET?**
-   - Semplifica la manipolazione dei file Excel, supporta più formati e garantisce prestazioni elevate.
-5. **Dove posso trovare ulteriore documentazione su Aspose.Cells?**
-   - Visita [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/net/) per guide ed esempi completi.
+
+**Che cosa è Aspose.Cells?**  
+Una libreria per la gestione programmatica dei file Excel, che offre funzionalità di manipolazione avanzate.
+
+**Posso impostare formati di carta personalizzati non elencati qui?**  
+Sì, utilizzando `CustomPaperSize` In `PageSetup`.
+
+**Come posso gestire in modo efficiente cartelle di lavoro di grandi dimensioni?**  
+Carica solo i fogli di lavoro necessari e sfrutta le funzionalità di gestione della memoria di Aspose.
+
+**Quali sono i vantaggi dell'utilizzo di Aspose.Cells per .NET?**  
+Semplifica la manipolazione dei file Excel, supporta più formati e garantisce prestazioni elevate.
+
+**Dove posso trovare ulteriore documentazione su Aspose.Cells?**  
+Visita [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/net/) per guide ed esempi completi.
 
 ## Risorse
 - **Documentazione**: [Riferimento Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

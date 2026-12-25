@@ -144,16 +144,21 @@ Untuk penjelajahan lebih jauh, pertimbangkan untuk mendalami fitur-fitur yang le
 Készen állsz arra, hogy a következő szintre emeld a képességeidet? Próbáld ki ezeket a technikákat a projektjeidben még ma!
 
 ## GYIK szekció
-1. **Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**
-   - Gunakan metode hemat memori seperti pemrosesan data streaming yang disediakan oleh Aspose.Cells.
-2. **Bisakah saya mengekspor format sel tertentu bersama dengan data?**
-   - Ya, Aspose.Cells memungkinkan Anda mempertahankan format saat mengekspor data.
-3. **Apakah mungkin untuk mengintegrasikan Aspose.Cells dengan kerangka kerja Java lainnya?**
-   - Tentu saja! Dapat diintegrasikan dengan lancar dengan Spring Boot, Hibernate, dan lainnya.
-4. **Bagaimana jika jalur berkas saya dinamis?**
-   - Gunakan variabel atau file konfigurasi untuk mengelola jalur file secara dinamis dalam kode Anda.
-5. **Bagaimana cara memecahkan masalah umum dengan Aspose.Cells?**
-   - Ellenőrizze a [Aspose fórumok](https://forum.aspose.com/c/cells/9) untuk solusi dan praktik terbaik yang dibagikan oleh pengguna lain.
+
+**Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**  
+Gunakan metode hemat memori seperti pemrosesan data streaming yang disediakan oleh Aspose.Cells.
+
+**Bisakah saya mengekspor format sel tertentu bersama dengan data?**  
+Ya, Aspose.Cells memungkinkan Anda mempertahankan format saat mengekspor data.
+
+**Apakah mungkin untuk mengintegrasikan Aspose.Cells dengan kerangka kerja Java lainnya?**  
+Tentu saja! Dapat diintegrasikan dengan lancar dengan Spring Boot, Hibernate, dan lainnya.
+
+**Bagaimana jika jalur berkas saya dinamis?**  
+Gunakan variabel atau file konfigurasi untuk mengelola jalur file secara dinamis dalam kode Anda.
+
+**Bagaimana cara memecahkan masalah umum dengan Aspose.Cells?**  
+Ellenőrizze a [Aspose fórumok](https://forum.aspose.com/c/cells/9) untuk solusi dan praktik terbaik yang dibagikan oleh pengguna lain.
 
 ## Erőforrás
 Untuk informasi lebih lanjut, jelajahi sumber daya berharga ini:

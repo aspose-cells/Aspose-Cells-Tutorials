@@ -155,20 +155,20 @@ Zu den nächsten Schritten könnte die Erkundung von Optionen für die bedingte 
 
 ## FAQ-Bereich
 
-1. **Was ist die Hauptverwendung von Aspose.Cells für .NET?**
-   - Es wird verwendet, um Excel-Dateien programmgesteuert zu bearbeiten und bietet eine breite Palette an Funktionen, darunter das Lesen, Schreiben und Formatieren von Zellen.
-   
-2. **Kann ich mit Aspose.Cells Stile auf ganze Spalten oder Zeilen anwenden?**
-   - Ja, Sie können die Stilanwendungslogik von einzelnen Zellen auf Bereiche erweitern, die ganze Zeilen oder Spalten umfassen.
+**Was ist die Hauptverwendung von Aspose.Cells für .NET?**  
+Es wird verwendet, um Excel-Dateien programmgesteuert zu bearbeiten und bietet eine breite Palette an Funktionen, darunter das Lesen, Schreiben und Formatieren von Zellen.
 
-3. **Ist es möglich, Dateien in anderen Formaten als Excel 97-2003 zu speichern?**
-   - Absolut! Aspose.Cells unterstützt verschiedene Dateiformate, darunter XLSX und PDF.
+**Kann ich mit Aspose.Cells Stile auf ganze Spalten oder Zeilen anwenden?**  
+Ja, Sie können die Stilanwendungslogik von einzelnen Zellen auf Bereiche erweitern, die ganze Zeilen oder Spalten umfassen.
 
-4. **Wie verarbeite ich große Datensätze effizient mit Aspose.Cells?**
-   - Nutzen Sie die von Aspose bereitgestellten Streaming-APIs, um große Datensätze zu verarbeiten, ohne übermäßig viel Speicher zu verbrauchen.
+**Ist es möglich, Dateien in anderen Formaten als Excel 97-2003 zu speichern?**  
+Absolut! Aspose.Cells unterstützt verschiedene Dateiformate, darunter XLSX und PDF.
 
-5. **Kann ich mit Aspose.Cells eine bedingte Formatierung anwenden?**
-   - Ja, die Bibliothek unterstützt das Festlegen regelbasierter Stile, um die Lesbarkeit von Berichten und die Gewinnung von Erkenntnissen zu verbessern.
+**Wie verarbeite ich große Datensätze effizient mit Aspose.Cells?**  
+Nutzen Sie die von Aspose bereitgestellten Streaming-APIs, um große Datensätze zu verarbeiten, ohne übermäßig viel Speicher zu verbrauchen.
+
+**Kann ich mit Aspose.Cells eine bedingte Formatierung anwenden?**  
+Ja, die Bibliothek unterstützt das Festlegen regelbasierter Stile, um die Lesbarkeit von Berichten und die Gewinnung von Erkenntnissen zu verbessern.
 
 ## Ressourcen
 

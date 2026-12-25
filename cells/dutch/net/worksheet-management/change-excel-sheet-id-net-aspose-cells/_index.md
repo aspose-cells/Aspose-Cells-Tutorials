@@ -109,20 +109,21 @@ In deze tutorial heb je geleerd hoe je Aspose.Cells voor .NET kunt gebruiken om 
 Klaar voor de volgende stap? Implementeer deze technieken in uw applicaties!
 
 ## FAQ-sectie
-1. **Wat is TabId in Excel?**
-   - `TabId` is een unieke identificatie die aan elk werkblad wordt toegewezen, waardoor consistente verwijzingen in verschillende omgevingen mogelijk zijn.
 
-2. **Kan ik TabIds voor meerdere werkbladen tegelijk wijzigen?**
-   - Ja, herhaal de werkbladenverzameling en wijzig elk werkblad. `TabId` indien nodig.
+**Wat is TabId in Excel?**  
+`TabId` is een unieke identificatie die aan elk werkblad wordt toegewezen, waardoor consistente verwijzingen in verschillende omgevingen mogelijk zijn.
 
-3. **Zit er een limiet aan hoe vaak ik de ID van een werkblad kan wijzigen?**
-   - Er bestaat geen vaste limiet, maar zorg ervoor dat ID's uniek blijven binnen de werkmap om conflicten te voorkomen.
+**Kan ik TabIds voor meerdere werkbladen tegelijk wijzigen?**  
+Ja, herhaal de werkbladenverzameling en wijzig elk werkblad. `TabId` indien nodig.
 
-4. **Wat moet ik doen als er een fout optreedt bij het wijzigen van TabIds?**
-   - Controleer op ongeldige waarden of problemen met het bestandspad en zorg dat uw omgeving correct is ingesteld met de benodigde afhankelijkheden.
+**Zit er een limiet aan hoe vaak ik de ID van een werkblad kan wijzigen?**  
+Er bestaat geen vaste limiet, maar zorg ervoor dat ID's uniek blijven binnen de werkmap om conflicten te voorkomen.
 
-5. **Hoe kan ik grote Excel-bestanden efficiënt verwerken met Aspose.Cells?**
-   - Maak gebruik van de geheugenefficiënte methoden van Aspose.Cells en vermijd het tegelijkertijd openen van meerdere werkmappen.
+**Wat moet ik doen als er een fout optreedt bij het wijzigen van TabIds?**  
+Controleer op ongeldige waarden of problemen met het bestandspad en zorg dat uw omgeving correct is ingesteld met de benodigde afhankelijkheden.
+
+**Hoe kan ik grote Excel-bestanden efficiënt verwerken met Aspose.Cells?**  
+Maak gebruik van de geheugenefficiënte methoden van Aspose.Cells en vermijd het tegelijkertijd openen van meerdere werkmappen.
 
 ## Bronnen
 - [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/)

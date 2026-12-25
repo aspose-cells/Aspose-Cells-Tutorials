@@ -169,20 +169,20 @@ Gotowy, aby zacząć? Zanurz się w świecie programowo zarządzanych plików Ex
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Cells dla .NET?**
-   - Biblioteka umożliwiająca aplikacjom .NET odczytywanie, zapisywanie i manipulowanie plikami Excela.
-   
-2. **Czy mogę używać Aspose.Cells w projektach komercyjnych?**
-   - Tak, ale do użytku produkcyjnego wymagana jest zakupiona licencja.
+**Czym jest Aspose.Cells dla .NET?**  
+Biblioteka umożliwiająca aplikacjom .NET odczytywanie, zapisywanie i manipulowanie plikami Excela.
 
-3. **Jak stosować niestandardowe style w komórkach?**
-   - Użyj `Style` metody obiektowe umożliwiające dostosowanie czcionek, kolorów i innych atrybutów.
+**Czy mogę używać Aspose.Cells w projektach komercyjnych?**  
+Tak, ale do użytku produkcyjnego wymagana jest zakupiona licencja.
 
-4. **Czy można obsługiwać duże pliki Excela za pomocą Aspose.Cells?**
-   - Oczywiście. Jest zaprojektowany do efektywnego zarządzania dużymi zbiorami danych.
+**Jak stosować niestandardowe style w komórkach?**  
+Użyj `Style` metody obiektowe umożliwiające dostosowanie czcionek, kolorów i innych atrybutów.
 
-5. **Jakie są najczęstsze problemy przy zapisywaniu plików Excela?**
-   - Sprawdź, czy katalogi istnieją, sprawdź ścieżki plików pod kątem błędów i zweryfikuj, czy ustawiono niezbędne uprawnienia.
+**Czy można obsługiwać duże pliki Excela za pomocą Aspose.Cells?**  
+Oczywiście. Jest zaprojektowany do efektywnego zarządzania dużymi zbiorami danych.
+
+**Jakie są najczęstsze problemy przy zapisywaniu plików Excela?**  
+Sprawdź, czy katalogi istnieją, sprawdź ścieżki plików pod kątem błędów i zweryfikuj, czy ustawiono niezbędne uprawnienia.
 
 ## Zasoby
 

@@ -227,8 +227,8 @@ Zachęcamy do wypróbowania tych technik w swoich projektach!
 
 ## Sekcja FAQ (H2)
 
-1. **Jak skonfigurować niestandardowy komunikat weryfikacyjny?**
-   Używać `validation.ErrorMessage` właściwość umożliwiająca ustawienie przyjaznego użytkownikowi komunikatu o błędzie.
+**Jak skonfigurować niestandardowy komunikat weryfikacyjny?**  
+Używać `validation.ErrorMessage` właściwość umożliwiająca ustawienie przyjaznego użytkownikowi komunikatu o błędzie.
 
-2. **Czy walidacje można stosować dynamicznie, zależnie od zmian danych?**
-   Tak, należy używać procedur obsługi zdarzeń do dynamicznej obsługi zmian danych.
+**Czy walidacje można stosować dynamicznie, zależnie od zmian danych?**  
+Tak, należy używać procedur obsługi zdarzeń do dynamicznej obsługi zmian danych.

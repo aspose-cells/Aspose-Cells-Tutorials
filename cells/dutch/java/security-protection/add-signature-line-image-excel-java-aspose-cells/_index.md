@@ -153,16 +153,21 @@ In deze tutorial hebben we uitgelegd hoe je een handtekeningregel toevoegt aan e
 We raden u aan deze oplossingen te implementeren en te zien hoe ze uw workflows kunnen stroomlijnen. Voor verdere hulp kunt u contact opnemen met de Aspose-community of hun uitgebreide documentatie raadplegen.
 
 ## FAQ-sectie
-1. **Hoe stel ik een tijdelijke testlicentie in?**
-   - Bezoek [Aspose Tijdelijke Licentie](https://purchase.aspose.com/temporary-license/) en volg de instructies.
-2. **Kan ik meerdere handtekeningregels aan een afbeelding toevoegen?**
-   - Momenteel ondersteunt Aspose.Cells het toevoegen van één handtekeningregel per afbeeldingsobject.
-3. **Welke bestandsformaten ondersteunt Aspose.Cells?**
-   - Het ondersteunt verschillende Excel-formaten, waaronder XLSX, XLSM en CSV.
-4. **Is het mogelijk om bestaande afbeeldingen in Excel te bewerken?**
-   - Ja, u kunt afbeeldingen wijzigen met behulp van de `getPictures()` methode nadat u ze hebt geopend.
-5. **Waar kan ik gedetailleerde API-documentatie voor Aspose.Cells vinden?**
-   - Bezoek [Aspose-documentatie](https://reference.aspose.com/cells/java/) voor uitgebreide gidsen en referenties.
+
+**Hoe stel ik een tijdelijke testlicentie in?**  
+Bezoek [Aspose Tijdelijke Licentie](https://purchase.aspose.com/temporary-license/) en volg de instructies.
+
+**Kan ik meerdere handtekeningregels aan een afbeelding toevoegen?**  
+Momenteel ondersteunt Aspose.Cells het toevoegen van één handtekeningregel per afbeeldingsobject.
+
+**Welke bestandsformaten ondersteunt Aspose.Cells?**  
+Het ondersteunt verschillende Excel-formaten, waaronder XLSX, XLSM en CSV.
+
+**Is het mogelijk om bestaande afbeeldingen in Excel te bewerken?**  
+Ja, u kunt afbeeldingen wijzigen met behulp van de `getPictures()` methode nadat u ze hebt geopend.
+
+**Waar kan ik gedetailleerde API-documentatie voor Aspose.Cells vinden?**  
+Bezoek [Aspose-documentatie](https://reference.aspose.com/cells/java/) voor uitgebreide gidsen en referenties.
 
 ## Bronnen
 - **Documentatie:** Ontdek gedetailleerde gidsen op [Aspose-referentie](https://reference.aspose.com/cells/java/).

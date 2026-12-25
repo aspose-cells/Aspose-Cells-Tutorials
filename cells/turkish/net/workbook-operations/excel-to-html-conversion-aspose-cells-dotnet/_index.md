@@ -148,20 +148,20 @@ Daha derine dalmaya hazır mısınız? Bu çözümleri uygulamaya çalışın ve
 
 ## SSS Bölümü
 
-1. **Aspose.Cells for .NET nedir?**
-   - Excel dosyalarının okunması, yazılması ve çeşitli formatlara dönüştürülmesi gibi işlemlerin yapılmasını sağlayan bir kütüphanedir.
+**Aspose.Cells for .NET nedir?**  
+Excel dosyalarının okunması, yazılması ve çeşitli formatlara dönüştürülmesi gibi işlemlerin yapılmasını sağlayan bir kütüphanedir.
 
-2. **Aspose.Cells ile büyük Excel dosyalarını nasıl işlerim?**
-   - Verileri parçalar halinde işleyin veya kütüphane tarafından sağlanan bellek açısından verimli yöntemleri kullanın.
+**Aspose.Cells ile büyük Excel dosyalarını nasıl işlerim?**  
+Verileri parçalar halinde işleyin veya kütüphane tarafından sağlanan bellek açısından verimli yöntemleri kullanın.
 
-3. **HTML çıktısını daha fazla özelleştirebilir miyim?**
-   - Evet, keşfet `HtmlSaveOptions` kodlama türlerini ayarlama ve kaynakları yerleştirme gibi daha fazla özelleştirme için.
+**HTML çıktısını daha fazla özelleştirebilir miyim?**  
+Evet, keşfet `HtmlSaveOptions` kodlama türlerini ayarlama ve kaynakları yerleştirme gibi daha fazla özelleştirme için.
 
-4. **Aspose.Cells'i Excel'e dönüştürmeye alternatifler nelerdir?**
-   - EPPlus veya ClosedXML gibi açık kaynaklı kütüphaneler, farklı özelliklerle benzer işlevler sunar.
+**Aspose.Cells'i Excel'e dönüştürmeye alternatifler nelerdir?**  
+EPPlus veya ClosedXML gibi açık kaynaklı kütüphaneler, farklı özelliklerle benzer işlevler sunar.
 
-5. **Aspose.Cells'in ticari kullanımı için lisans gerekli midir?**
-   - Evet, deneme sınırlaması olmayan üretim dağıtımları için ticari lisans gereklidir.
+**Aspose.Cells'in ticari kullanımı için lisans gerekli midir?**  
+Evet, deneme sınırlaması olmayan üretim dağıtımları için ticari lisans gereklidir.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/)

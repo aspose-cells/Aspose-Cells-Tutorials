@@ -145,16 +145,20 @@ In dieser Anleitung haben Sie gelernt, wie Sie mit Aspose.Cells für .NET eine E
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Cells für .NET?**
-   - Eine leistungsstarke Bibliothek zur programmgesteuerten Verwaltung von Excel-Dateien.
-2. **Wie schließe ich benannte Bereiche beim Laden einer Excel-Datei aus?**
-   - Verwenden `LoadFilter` mit `DefinedNames` auf „false“ gesetzt.
-3. **Kann ich Aspose.Cells in einem kommerziellen Projekt verwenden?**
-   - Ja, aber für den Produktionseinsatz benötigen Sie eine gültige Lizenz.
-4. **Welche Vorteile bietet das Ausschließen definierter Namen aus Arbeitsmappen?**
-   - Reduziert potenzielle Konflikte und rationalisiert Datenverarbeitungsaufgaben.
-5. **Wie optimiere ich die Leistung beim Laden großer Excel-Dateien?**
-   - Nutzen Sie bestimmte Ladeoptionen, um geladene Daten zu begrenzen und Ressourcen effizient zu verwalten.
+**Was ist Aspose.Cells für .NET?**  
+Eine leistungsstarke Bibliothek zur programmgesteuerten Verwaltung von Excel-Dateien.
+
+**Wie schließe ich benannte Bereiche beim Laden einer Excel-Datei aus?**  
+Verwenden `LoadFilter` mit `DefinedNames` auf „false“ gesetzt.
+
+**Kann ich Aspose.Cells in einem kommerziellen Projekt verwenden?**  
+Ja, aber für den Produktionseinsatz benötigen Sie eine gültige Lizenz.
+
+**Welche Vorteile bietet das Ausschließen definierter Namen aus Arbeitsmappen?**  
+Reduziert potenzielle Konflikte und rationalisiert Datenverarbeitungsaufgaben.
+
+**Wie optimiere ich die Leistung beim Laden großer Excel-Dateien?**  
+Nutzen Sie bestimmte Ladeoptionen, um geladene Daten zu begrenzen und Ressourcen effizient zu verwalten.
 
 ## Ressourcen
 

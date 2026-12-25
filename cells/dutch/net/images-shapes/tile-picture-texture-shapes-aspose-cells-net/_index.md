@@ -126,16 +126,21 @@ In deze tutorial hebben we uitgelegd hoe je Aspose.Cells voor .NET kunt gebruike
 **Oproep tot actie:** Probeer deze oplossing eens uit in uw volgende project en zie hoe uw Excel-rapporten erdoor worden getransformeerd!
 
 ## FAQ-sectie
-1. **Wat is het voornaamste nut van het tegelen van een afbeelding als textuur?**
-   - Om de visuele aantrekkingskracht en merkherkenning te vergroten door patronen in vormen te herhalen.
-2. **Kan ik elk afbeeldingsformaat gebruiken voor texturen?**
-   - Ja, Aspose.Cells ondersteunt verschillende formaten, zoals PNG, JPEG, BMP, enz., met ondersteuning voor transparantie in PNG's.
-3. **Hoe kan ik grote Excel-bestanden efficiënt verwerken?**
-   - Maak gebruik van functies zoals geheugenoptimalisatie-instellingen en batchverwerking om het resourcegebruik effectief te beheren.
-4. **Wat zijn de licentieopties voor Aspose.Cells?**
-   - Opties zijn onder andere een gratis proefversie, een tijdelijke licentie voor testen of de aanschaf van een volledige licentie voor productiegebruik.
-5. **Waar kan ik meer informatie over Aspose.Cells vinden?**
-   - Bezoek de [Aspose-documentatie](https://reference.aspose.com/cells/net/) en communityforums voor gedetailleerde handleidingen en ondersteuning.
+
+**Wat is het voornaamste nut van het tegelen van een afbeelding als textuur?**  
+Om de visuele aantrekkingskracht en merkherkenning te vergroten door patronen in vormen te herhalen.
+
+**Kan ik elk afbeeldingsformaat gebruiken voor texturen?**  
+Ja, Aspose.Cells ondersteunt verschillende formaten, zoals PNG, JPEG, BMP, enz., met ondersteuning voor transparantie in PNG's.
+
+**Hoe kan ik grote Excel-bestanden efficiënt verwerken?**  
+Maak gebruik van functies zoals geheugenoptimalisatie-instellingen en batchverwerking om het resourcegebruik effectief te beheren.
+
+**Wat zijn de licentieopties voor Aspose.Cells?**  
+Opties zijn onder andere een gratis proefversie, een tijdelijke licentie voor testen of de aanschaf van een volledige licentie voor productiegebruik.
+
+**Waar kan ik meer informatie over Aspose.Cells vinden?**  
+Bezoek de [Aspose-documentatie](https://reference.aspose.com/cells/net/) en communityforums voor gedetailleerde handleidingen en ondersteuning.
 
 ## Bronnen
 - **Documentatie:** [Aspose.Cells .NET-referentie](https://reference.aspose.com/cells/net/)

@@ -132,16 +132,21 @@ Anda telah mempelajari cara membuat dan mengonfigurasi buku kerja Excel mengguna
 - Jelajahi dokumentasi Aspose.Cells untuk fitur tambahan.
 
 ## GYIK szekció
-1. **Bagaimana cara menginstal Aspose.Cells di Visual Studio?**
-   - Gunakan .NET CLI atau Manajer Paket seperti yang ditunjukkan di atas.
-2. **Bisakah saya memodifikasi file Excel yang ada?**
-   - Ya, muat file yang ada dengan `new Workbook("path_to_file.xlsx")`.
-3. **Apa fungsi utama Aspose.Cells untuk .NET?**
-   - Program ini memungkinkan pembuatan, modifikasi, dan penyimpanan lembar kerja Excel secara terprogram.
-4. **Bagaimana cara menangani kumpulan data besar secara efisien?**
-   - Gunakan aliran dan operasi batch untuk mengelola penggunaan memori secara efektif.
-5. **Ingyenesen használható az Aspose.Cells?**
-   - Versi uji coba tersedia, tetapi lisensi diperlukan untuk penggunaan komersial.
+
+**Bagaimana cara menginstal Aspose.Cells di Visual Studio?**  
+Gunakan .NET CLI atau Manajer Paket seperti yang ditunjukkan di atas.
+
+**Bisakah saya memodifikasi file Excel yang ada?**  
+Ya, muat file yang ada dengan `new Workbook("path_to_file.xlsx")`.
+
+**Apa fungsi utama Aspose.Cells untuk .NET?**  
+Program ini memungkinkan pembuatan, modifikasi, dan penyimpanan lembar kerja Excel secara terprogram.
+
+**Bagaimana cara menangani kumpulan data besar secara efisien?**  
+Gunakan aliran dan operasi batch untuk mengelola penggunaan memori secara efektif.
+
+**Ingyenesen használható az Aspose.Cells?**  
+Versi uji coba tersedia, tetapi lisensi diperlukan untuk penggunaan komersial.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

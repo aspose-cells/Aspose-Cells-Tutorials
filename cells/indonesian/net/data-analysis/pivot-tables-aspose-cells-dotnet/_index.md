@@ -191,17 +191,17 @@ Anda telah berhasil mempelajari cara membuat dan memformat PivotTable menggunaka
 
 ## GYIK szekció (H2)
 
-1. **Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells segítségével?**
-   - Untuk kumpulan data besar, pertimbangkan pemrosesan dalam potongan yang lebih kecil untuk mengoptimalkan kinerja.
+**Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells segítségével?**  
+Untuk kumpulan data besar, pertimbangkan pemrosesan dalam potongan yang lebih kecil untuk mengoptimalkan kinerja.
 
-2. **Dapatkah saya menggunakan Aspose.Cells untuk .NET pada platform yang berbeda?**
-   - Ya, ini mendukung aplikasi .NET Framework dan .NET Core di berbagai sistem operasi.
+**Dapatkah saya menggunakan Aspose.Cells untuk .NET pada platform yang berbeda?**  
+Ya, ini mendukung aplikasi .NET Framework dan .NET Core di berbagai sistem operasi.
 
-3. **Milyen licencelési lehetőségek vannak az Aspose.Cells-hez?**
-   - Anda dapat memilih antara versi uji coba gratis, meminta lisensi sementara untuk evaluasi, atau membeli langganan untuk penggunaan jangka panjang.
+**Milyen licencelési lehetőségek vannak az Aspose.Cells-hez?**  
+Anda dapat memilih antara versi uji coba gratis, meminta lisensi sementara untuk evaluasi, atau membeli langganan untuk penggunaan jangka panjang.
 
-4. **Di mana saya dapat menemukan sumber daya dan dukungan tambahan?**
-   - Felfedezés [Az Aspose hivatalos dokumentációja](https://docs.aspose.com/cells/net/) dan bergabung dengan forum komunitas untuk bantuan lebih lanjut.
+**Di mana saya dapat menemukan sumber daya dan dukungan tambahan?**  
+Felfedezés [Az Aspose hivatalos dokumentációja](https://docs.aspose.com/cells/net/) dan bergabung dengan forum komunitas untuk bantuan lebih lanjut.
 
 ## Rekomendasi Kata Kunci
 - "Buat PivotTable dengan Aspose.Cells"

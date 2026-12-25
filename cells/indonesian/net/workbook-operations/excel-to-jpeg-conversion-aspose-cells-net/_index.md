@@ -123,16 +123,21 @@ Az útmutató követésével megtanultad, hogyan konvertálhatsz hatékonyan Exc
 A következő lépések közé tartozik a különböző renderelési lehetőségekkel való kísérletezés és az Aspose.Cells további funkcióinak feltárása. Részletesebb információkért lásd a [Aspose dokumentáció](https://reference.aspose.com/cells/net/).
 
 ## GYIK szekció
-1. **Átalakíthatom az Excel táblázatokat más képformátumokba?**
-   - Igen, beállítással `ImageType` ban `ImageOrPrintOptions`, PNG, BMP, GIF és egyebek formátumú kimenetet hozhat létre.
-2. **Hogyan kezeljem a nagy Excel fájlokat?**
-   - A memóriahasználat hatékony kezelése érdekében érdemes lehet egyenként feldolgozni a lapokat, vagy optimalizálni az adatokat a konvertálás előtt.
-3. **Szükséges licenc az Aspose.Cells használatához?**
-   - Bár van ingyenes próbaverzió, a kereskedelmi célú felhasználáshoz licenc vásárlása szükséges.
-4. **Automatizálható ez a folyamat .NET alkalmazásokban?**
-   - Természetesen! Integrálja ezeket a lépéseket az alkalmazáslogikájába kötegelt feldolgozás vagy eseményvezérelt konverziók esetén.
-5. **Hol találok támogatást, ha problémákba ütközöm?**
-   - A [Aspose fórumok](https://forum.aspose.com/c/cells/9) nagyszerű hely, ahol segítséget kérhet a közösségtől és az Aspose munkatársaitól.
+
+**Átalakíthatom az Excel táblázatokat más képformátumokba?**  
+Igen, beállítással `ImageType` ban `ImageOrPrintOptions`, PNG, BMP, GIF és egyebek formátumú kimenetet hozhat létre.
+
+**Hogyan kezeljem a nagy Excel fájlokat?**  
+A memóriahasználat hatékony kezelése érdekében érdemes lehet egyenként feldolgozni a lapokat, vagy optimalizálni az adatokat a konvertálás előtt.
+
+**Szükséges licenc az Aspose.Cells használatához?**  
+Bár van ingyenes próbaverzió, a kereskedelmi célú felhasználáshoz licenc vásárlása szükséges.
+
+**Automatizálható ez a folyamat .NET alkalmazásokban?**  
+Természetesen! Integrálja ezeket a lépéseket az alkalmazáslogikájába kötegelt feldolgozás vagy eseményvezérelt konverziók esetén.
+
+**Hol találok támogatást, ha problémákba ütközöm?**  
+A [Aspose fórumok](https://forum.aspose.com/c/cells/9) nagyszerű hely, ahol segítséget kérhet a közösségtől és az Aspose munkatársaitól.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/net/)

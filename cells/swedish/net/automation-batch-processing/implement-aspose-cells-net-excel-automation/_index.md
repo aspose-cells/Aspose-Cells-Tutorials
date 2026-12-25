@@ -158,20 +158,20 @@ Den här handledningen behandlade viktiga tekniker för att skapa och hantera Ex
 
 ## FAQ-sektion
 
-1. **Vilket är det bästa sättet att hantera stora Excel-filer?**
-   - Använd minneseffektiva metoder som strömmande data när du arbetar med stora datamängder.
-   
-2. **Kan jag använda Aspose.Cells i en molnmiljö?**
-   - Ja, Aspose erbjuder moln-API:er som kan integreras i dina applikationer.
+**Vilket är det bästa sättet att hantera stora Excel-filer?**  
+Använd minneseffektiva metoder som strömmande data när du arbetar med stora datamängder.
 
-3. **Hur felsöker jag fel när jag sparar en arbetsbok?**
-   - Se till att filsökvägarna är korrekta och att behörigheterna är korrekt inställda för att skriva filer.
+**Kan jag använda Aspose.Cells i en molnmiljö?**  
+Ja, Aspose erbjuder moln-API:er som kan integreras i dina applikationer.
 
-4. **Vad händer om hyperlänken inte fungerar efter att du har sparat?**
-   - Dubbelkolla målsökvägen i `Hyperlinks.Add` och se till att den är giltig efter sparning.
-   
-5. **Är Aspose.Cells lämpligt för applikationer på företagsnivå?**
-   - Absolut, dess robusta funktioner gör den idealisk för att hantera komplexa Excel-uppgifter i stor skala.
+**Hur felsöker jag fel när jag sparar en arbetsbok?**  
+Se till att filsökvägarna är korrekta och att behörigheterna är korrekt inställda för att skriva filer.
+
+**Vad händer om hyperlänken inte fungerar efter att du har sparat?**  
+Dubbelkolla målsökvägen i `Hyperlinks.Add` och se till att den är giltig efter sparning.
+
+**Är Aspose.Cells lämpligt för applikationer på företagsnivå?**  
+Absolut, dess robusta funktioner gör den idealisk för att hantera komplexa Excel-uppgifter i stor skala.
 
 ## Resurser
 

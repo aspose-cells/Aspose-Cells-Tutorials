@@ -122,16 +122,22 @@ Exploramos como detectar o formato de arquivos criptografados do Excel usando o 
 - Explore outros recursos do Aspose.Cells para aprimorar ainda mais os recursos do seu aplicativo.
 **Chamada para ação**: Tente implementar esta solução em seu próximo projeto — seus processos de tratamento de dados agradecerão!
 ## Seção de perguntas frequentes
-1. **Quais formatos de arquivo o Aspose.Cells pode detectar?**
-   - O Aspose.Cells pode detectar vários formatos de arquivo do Excel, incluindo XLSX, XLS e CSV.
-2. **Posso usar o Aspose.Cells para .NET com arquivos criptografados que não sejam do Excel?**
-   - Este tutorial aborda especificamente arquivos criptografados do Excel usando o Aspose.Cells para .NET.
-3. **É necessária uma licença para usar o Aspose.Cells para detectar formatos de arquivo?**
-   - É recomendada uma licença para funcionalidade completa e para remover limitações de avaliação, mas recursos básicos estão disponíveis na versão gratuita.
-4. **Como lidar com erros durante a detecção de formato?**
-   - Certifique-se de que sua senha esteja correta. Use blocos try-catch para gerenciar exceções com elegância.
-5. **Posso integrar o Aspose.Cells com outras bibliotecas de manipulação de arquivos?**
-   - Sim, o Aspose.Cells pode trabalhar com outras bibliotecas para aprimorar os recursos de processamento de documentos.
+
+**Quais formatos de arquivo o Aspose.Cells pode detectar?**  
+O Aspose.Cells pode detectar vários formatos de arquivo do Excel, incluindo XLSX, XLS e CSV.
+
+**Posso usar o Aspose.Cells para .NET com arquivos criptografados que não sejam do Excel?**  
+Este tutorial aborda especificamente arquivos criptografados do Excel usando o Aspose.Cells para .NET.
+
+**É necessária uma licença para usar o Aspose.Cells para detectar formatos de arquivo?**  
+É recomendada uma licença para funcionalidade completa e para remover limitações de avaliação, mas recursos básicos estão disponíveis na versão gratuita.
+
+**Como lidar com erros durante a detecção de formato?**  
+Certifique-se de que sua senha esteja correta. Use blocos try-catch para gerenciar exceções com elegância.
+
+**Posso integrar o Aspose.Cells com outras bibliotecas de manipulação de arquivos?**  
+Sim, o Aspose.Cells pode trabalhar com outras bibliotecas para aprimorar os recursos de processamento de documentos.
+
 ## Recursos
 - [Documentação](https://reference.aspose.com/cells/net/)
 - [Download](https://releases.aspose.com/cells/net/)

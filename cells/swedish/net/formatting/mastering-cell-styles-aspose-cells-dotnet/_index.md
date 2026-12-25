@@ -155,20 +155,20 @@ Nästa steg kan innefatta att utforska alternativ för villkorlig formatering el
 
 ## FAQ-sektion
 
-1. **Vad är den primära användningen av Aspose.Cells för .NET?**
-   - Den används för att manipulera Excel-filer programmatiskt och erbjuder ett brett utbud av funktioner, inklusive att läsa, skriva och formatera celler.
-   
-2. **Kan jag tillämpa stilar på hela kolumner eller rader med Aspose.Cells?**
-   - Ja, du kan utöka stilapplikationslogiken från enskilda celler till områden som omfattar hela rader eller kolumner.
+**Vad är den primära användningen av Aspose.Cells för .NET?**  
+Den används för att manipulera Excel-filer programmatiskt och erbjuder ett brett utbud av funktioner, inklusive att läsa, skriva och formatera celler.
 
-3. **Är det möjligt att spara filer i andra format än Excel 97-2003?**
-   - Absolut! Aspose.Cells stöder olika filformat, inklusive XLSX och PDF.
+**Kan jag tillämpa stilar på hela kolumner eller rader med Aspose.Cells?**  
+Ja, du kan utöka stilapplikationslogiken från enskilda celler till områden som omfattar hela rader eller kolumner.
 
-4. **Hur hanterar jag stora datamängder effektivt med Aspose.Cells?**
-   - Använd streaming-API:er från Aspose för att hantera stora datamängder utan att förbruka för mycket minne.
+**Är det möjligt att spara filer i andra format än Excel 97-2003?**  
+Absolut! Aspose.Cells stöder olika filformat, inklusive XLSX och PDF.
 
-5. **Kan jag tillämpa villkorsstyrd formatering med Aspose.Cells?**
-   - Ja, biblioteket har stöd för att ställa in regelbaserad formatering för att förbättra rapportläsbarheten och insiktsutvinningen.
+**Hur hanterar jag stora datamängder effektivt med Aspose.Cells?**  
+Använd streaming-API:er från Aspose för att hantera stora datamängder utan att förbruka för mycket minne.
+
+**Kan jag tillämpa villkorsstyrd formatering med Aspose.Cells?**  
+Ja, biblioteket har stöd för att ställa in regelbaserad formatering för att förbättra rapportläsbarheten och insiktsutvinningen.
 
 ## Resurser
 

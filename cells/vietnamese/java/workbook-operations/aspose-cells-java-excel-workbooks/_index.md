@@ -199,11 +199,11 @@ Bây giờ bạn đã thành thạo việc tạo và quản lý sổ làm việc
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để cài đặt Aspose.Cells for Java vào dự án của tôi?**
-   - Thêm nó dưới dạng phần phụ thuộc bằng Maven hoặc Gradle, như được trình bày trong hướng dẫn này.
+**Làm thế nào để cài đặt Aspose.Cells for Java vào dự án của tôi?**  
+Thêm nó dưới dạng phần phụ thuộc bằng Maven hoặc Gradle, như được trình bày trong hướng dẫn này.
 
-2. **Tôi có thể sao chép định dạng ô cùng với chiều cao hàng không?**
-   - Có, sử dụng `PasteType.FORMATS` để giữ nguyên các thuộc tính định dạng trong khi sao chép.
+**Tôi có thể sao chép định dạng ô cùng với chiều cao hàng không?**  
+Có, sử dụng `PasteType.FORMATS` để giữ nguyên các thuộc tính định dạng trong khi sao chép.
 
-3. **Có hỗ trợ các định dạng tệp Excel khác ngoài XLSX không?**
-   - Chắc chắn rồi! Aspose.Cells hỗ trợ nhiều định dạng khác nhau bao gồm XLS và CSV.
+**Có hỗ trợ các định dạng tệp Excel khác ngoài XLSX không?**  
+Chắc chắn rồi! Aspose.Cells hỗ trợ nhiều định dạng khác nhau bao gồm XLS và CSV.

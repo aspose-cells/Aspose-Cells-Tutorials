@@ -136,16 +136,21 @@ Dalam tutorial ini, kami telah mempelajari cara mengatur gambar latar belakang u
 **Következő lépések**: Jelajahi opsi penyesuaian lebih lanjut dengan Aspose.Cells atau coba integrasikan fitur ini ke dalam proyek Anda yang sudah ada.
 
 ## GYIK szekció
-1. **Bagaimana cara menggunakan Aspose.Cells untuk file Excel berukuran besar?**
-   - Optimalkan penggunaan memori dengan menggunakan `Workbook` objek secara efisien dan meminimalkan ukuran gambar.
-2. **Bisakah saya mengatur gambar latar belakang pada beberapa lembar kerja sekaligus?**
-   - Ya, ulangi melalui koleksi lembar kerja dan terapkan gambar sesuai kebutuhan.
-3. **Format apa yang didukung untuk gambar latar belakang?**
-   - Format gambar umum seperti PNG, JPEG, dan BMP didukung.
-4. **Bagaimana cara memecahkan masalah kesalahan di Aspose.Cells Java?**
-   - Periksa log dan pastikan lingkungan Anda memenuhi semua persyaratan pengaturan.
-5. **Apakah ada batasan ukuran file Excel saat menggunakan Aspose.Cells?**
-   - Meski kinerja dapat menurun jika file berukuran sangat besar, tidak ada batasan yang pasti; optimalkan untuk hasil yang lebih baik.
+
+**Bagaimana cara menggunakan Aspose.Cells untuk file Excel berukuran besar?**  
+Optimalkan penggunaan memori dengan menggunakan `Workbook` objek secara efisien dan meminimalkan ukuran gambar.
+
+**Bisakah saya mengatur gambar latar belakang pada beberapa lembar kerja sekaligus?**  
+Ya, ulangi melalui koleksi lembar kerja dan terapkan gambar sesuai kebutuhan.
+
+**Format apa yang didukung untuk gambar latar belakang?**  
+Format gambar umum seperti PNG, JPEG, dan BMP didukung.
+
+**Bagaimana cara memecahkan masalah kesalahan di Aspose.Cells Java?**  
+Periksa log dan pastikan lingkungan Anda memenuhi semua persyaratan pengaturan.
+
+**Apakah ada batasan ukuran file Excel saat menggunakan Aspose.Cells?**  
+Meski kinerja dapat menurun jika file berukuran sangat besar, tidak ada batasan yang pasti; optimalkan untuk hasil yang lebih baik.
 
 ## Erőforrás
 - [Dokumentasi Java Aspose.Cells](https://reference.aspose.com/cells/java/)

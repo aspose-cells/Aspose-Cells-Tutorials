@@ -158,16 +158,21 @@ Du har lärt dig hur du ställer in ett standardteckensnitt när du konverterar 
 **Nästa steg**Försök att implementera den här lösningen i dina projekt och anpassa den efter dina specifika behov.
 
 ## FAQ-sektion
-1. **Vad är Aspose.Cells för .NET?**
-   - Ett bibliotek som möjliggör manipulation och konvertering av Excel-filer inom .NET-applikationer.
-2. **Hur installerar jag Aspose.Cells?**
-   - Använd NuGet Package Manager eller .NET CLI som visas ovan.
-3. **Kan jag använda den här funktionen med äldre versioner av .NET?**
-   - Säkerställ kompatibilitet genom att kontrollera bibliotekets systemkrav.
-4. **Vad händer om mitt standardteckensnitt inte stöds på alla system?**
-   - Det angivna standardteckensnittet kommer att användas, vilket säkerställer enhetlighet över plattformar.
-5. **Var kan jag hitta fler resurser och support för Aspose.Cells?**
-   - Referera till [Aspose-dokumentation](https://reference.aspose.com/cells/net/) eller den [Supportforum](https://forum.aspose.com/c/cells/9).
+
+**Vad är Aspose.Cells för .NET?**  
+Ett bibliotek som möjliggör manipulation och konvertering av Excel-filer inom .NET-applikationer.
+
+**Hur installerar jag Aspose.Cells?**  
+Använd NuGet Package Manager eller .NET CLI som visas ovan.
+
+**Kan jag använda den här funktionen med äldre versioner av .NET?**  
+Säkerställ kompatibilitet genom att kontrollera bibliotekets systemkrav.
+
+**Vad händer om mitt standardteckensnitt inte stöds på alla system?**  
+Det angivna standardteckensnittet kommer att användas, vilket säkerställer enhetlighet över plattformar.
+
+**Var kan jag hitta fler resurser och support för Aspose.Cells?**  
+Referera till [Aspose-dokumentation](https://reference.aspose.com/cells/net/) eller den [Supportforum](https://forum.aspose.com/c/cells/9).
 
 ## Resurser
 - **Dokumentation**: [Aspose.Cells .NET-referens](https://reference.aspose.com/cells/net/)

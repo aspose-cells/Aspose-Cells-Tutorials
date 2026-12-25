@@ -137,20 +137,20 @@ Bir sonraki projenizde bu çözümü uygulamayı deneyerek sunduğu kolaylığı
 
 ## SSS Bölümü
 
-1. **Aspose.Cells'i ücretsiz kullanabilir miyim?**
-   - Evet, ücretsiz deneme sürümü mevcuttur [Burada](https://releases.aspose.com/cells/net/).
+**Aspose.Cells'i ücretsiz kullanabilir miyim?**  
+Evet, ücretsiz deneme sürümü mevcuttur [Burada](https://releases.aspose.com/cells/net/).
 
-2. **Aspose.Cells XLSX dışında hangi formatları işleyebilir?**
-   - CSV, PDF ve daha fazlası dahil olmak üzere çeşitli formatları destekler.
+**Aspose.Cells XLSX dışında hangi formatları işleyebilir?**  
+CSV, PDF ve daha fazlası dahil olmak üzere çeşitli formatları destekler.
 
-3. **Aspose.Cells tüm .NET sürümleriyle uyumlu mudur?**
-   - Evet, hem .NET Framework hem de .NET Core ile uyumludur.
+**Aspose.Cells tüm .NET sürümleriyle uyumlu mudur?**  
+Evet, hem .NET Framework hem de .NET Core ile uyumludur.
 
-4. **Aspose.Cells'de dosya yükleme hatalarını nasıl giderebilirim?**
-   - Dosya yolunun doğru olduğundan emin olun, Excel dosyalarınızda desteklenmeyen özellikler olup olmadığını kontrol edin ve dosyaya erişmek için uygun izinlere sahip olduğunuzu doğrulayın.
+**Aspose.Cells'de dosya yükleme hatalarını nasıl giderebilirim?**  
+Dosya yolunun doğru olduğundan emin olun, Excel dosyalarınızda desteklenmeyen özellikler olup olmadığını kontrol edin ve dosyaya erişmek için uygun izinlere sahip olduğunuzu doğrulayın.
 
-5. **Aspose.Cells'in gelişmiş özellikleri nelerdir?**
-   - Grafik oluşturma, formül hesaplama ve veri doğrulama gibi işlevleri içerir.
+**Aspose.Cells'in gelişmiş özellikleri nelerdir?**  
+Grafik oluşturma, formül hesaplama ve veri doğrulama gibi işlevleri içerir.
 
 ## Kaynaklar
 

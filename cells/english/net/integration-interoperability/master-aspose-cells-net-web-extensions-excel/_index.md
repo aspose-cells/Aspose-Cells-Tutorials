@@ -155,20 +155,20 @@ Ready to enhance your Excel applications? Try implementing this solution today!
 
 ## FAQ Section
 
-1. **What is Aspose.Cells for .NET?**
-   Aspose.Cells for .NET is a library that allows developers to create, modify, and manage Excel files programmatically in the .NET environment.
+**What is Aspose.Cells for .NET?**  
+Aspose.Cells for .NET is a library that allows developers to create, modify, and manage Excel files programmatically in the .NET environment.
 
-2. **Can I access web extensions in older versions of Excel with Aspose.Cells?**
-   Accessing web extensions requires version 22.3 or later of Aspose.Cells for .NET.
+**Can I access web extensions in older versions of Excel with Aspose.Cells?**  
+Accessing web extensions requires version 22.3 or later of Aspose.Cells for .NET.
 
-3. **How do I set up a temporary license for Aspose.Cells?**
-   Visit [Aspose Temporary License](https://purchase.aspose.com/temporary-license/) to request one.
+**How do I set up a temporary license for Aspose.Cells?**  
+Visit [Aspose Temporary License](https://purchase.aspose.com/temporary-license/) to request one.
 
-4. **What are some common issues when accessing task panes?**
-   Ensure your Excel file contains valid web extensions and the paths in your code are correctly configured.
+**What are some common issues when accessing task panes?**  
+Ensure your Excel file contains valid web extensions and the paths in your code are correctly configured.
 
-5. **Where can I find more resources on Aspose.Cells for .NET?**
-   Visit [Aspose Documentation](https://reference.aspose.com/cells/net/) for comprehensive guides and API references.
+**Where can I find more resources on Aspose.Cells for .NET?**  
+Visit [Aspose Documentation](https://reference.aspose.com/cells/net/) for comprehensive guides and API references.
 
 ## Resources
 - **Documentation**: Explore detailed guides at [Aspose Documentation](https://reference.aspose.com/cells/net/).

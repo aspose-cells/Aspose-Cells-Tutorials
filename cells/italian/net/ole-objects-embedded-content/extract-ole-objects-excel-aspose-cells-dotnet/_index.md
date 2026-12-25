@@ -164,20 +164,20 @@ Per esplorare ulteriormente le capacità di Aspose.Cells, potresti provare a spe
 
 ## Sezione FAQ (H2)
 
-1. **Quali formati di file posso estrarre come oggetti OLE?**
-   - I formati comunemente supportati includono DOC, XLSX, PPT e PDF. I formati non riconosciuti vengono salvati come JPG per impostazione predefinita.
-   
-2. **Come posso gestire file Excel di grandi dimensioni con molti oggetti incorporati?**
-   - Ottimizza le prestazioni elaborando in blocchi o batch gestibili.
+**Quali formati di file posso estrarre come oggetti OLE?**  
+I formati comunemente supportati includono DOC, XLSX, PPT e PDF. I formati non riconosciuti vengono salvati come JPG per impostazione predefinita.
 
-3. **Questo metodo può estrarre immagini da fogli Excel?**
-   - Sì, le immagini possono essere estratte e salvate separatamente utilizzando le funzionalità di Aspose.Cells.
+**Come posso gestire file Excel di grandi dimensioni con molti oggetti incorporati?**  
+Ottimizza le prestazioni elaborando in blocchi o batch gestibili.
 
-4. **Esiste un limite al numero di oggetti OLE che possono essere estratti contemporaneamente?**
-   - Non esiste un limite specifico, ma le limitazioni delle risorse potrebbero richiedere l'elaborazione in batch per numeri elevati.
+**Questo metodo può estrarre immagini da fogli Excel?**  
+Sì, le immagini possono essere estratte e salvate separatamente utilizzando le funzionalità di Aspose.Cells.
 
-5. **Come gestisco gli errori durante l'estrazione?**
-   - Implementa blocchi try-catch nel tuo codice per gestire le eccezioni e garantire un'esecuzione fluida.
+**Esiste un limite al numero di oggetti OLE che possono essere estratti contemporaneamente?**  
+Non esiste un limite specifico, ma le limitazioni delle risorse potrebbero richiedere l'elaborazione in batch per numeri elevati.
+
+**Come gestisco gli errori durante l'estrazione?**  
+Implementa blocchi try-catch nel tuo codice per gestire le eccezioni e garantire un'esecuzione fluida.
 
 ## Risorse
 

@@ -178,16 +178,20 @@ Siap untuk meningkatkan keterampilan penanganan Java Excel Anda ke tingkat berik
 
 ## GYIK szekció
 
-1. **Apa itu Aspose.Cells untuk Java?**
-   - Pustaka canggih untuk mengelola berkas Excel secara terprogram, menawarkan fitur ekstensif untuk manipulasi berkas dan manajemen data.
-2. **Hogyan kezelhetek nagy Excel fájlokat az Aspose.Cells segítségével?**
-   - Gunakan teknik pemuatan selektif untuk fokus pada lembar atau sel tertentu, mengoptimalkan penggunaan memori.
-3. **Bisakah Aspose.Cells terintegrasi dengan sistem perangkat lunak lain?**
-   - Ya, dapat diintegrasikan dengan basis data, aplikasi web, dan alat visualisasi data untuk meningkatkan fungsionalitas.
-4. **Apa saja masalah umum saat menggunakan Aspose.Cells?**
-   - Masalah umum meliputi jalur atau format file yang salah; pastikan konfigurasi Anda sesuai dengan spesifikasi buku kerja.
-5. **Hol találok további forrásokat az Aspose.Cells-szel kapcsolatban?**
-   - Látogatás [Aspose dokumentáció](https://reference.aspose.com/cells/java/) részletes útmutatókért és példákért.
+**Apa itu Aspose.Cells untuk Java?**  
+Pustaka canggih untuk mengelola berkas Excel secara terprogram, menawarkan fitur ekstensif untuk manipulasi berkas dan manajemen data.
+
+**Hogyan kezelhetek nagy Excel fájlokat az Aspose.Cells segítségével?**  
+Gunakan teknik pemuatan selektif untuk fokus pada lembar atau sel tertentu, mengoptimalkan penggunaan memori.
+
+**Bisakah Aspose.Cells terintegrasi dengan sistem perangkat lunak lain?**  
+Ya, dapat diintegrasikan dengan basis data, aplikasi web, dan alat visualisasi data untuk meningkatkan fungsionalitas.
+
+**Apa saja masalah umum saat menggunakan Aspose.Cells?**  
+Masalah umum meliputi jalur atau format file yang salah; pastikan konfigurasi Anda sesuai dengan spesifikasi buku kerja.
+
+**Hol találok további forrásokat az Aspose.Cells-szel kapcsolatban?**  
+Látogatás [Aspose dokumentáció](https://reference.aspose.com/cells/java/) részletes útmutatókért és példákért.
 
 ## Erőforrás
 - **Dokumentáció**: [Pelajari lebih lanjut](https://reference.aspose.com/cells/java/)

@@ -129,20 +129,20 @@ Bây giờ bạn đã biết cách tìm hiệu quả các ô chứa số và chu
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Cells for .NET được sử dụng để làm gì?**
-   - Đây là thư viện dùng để quản lý các tệp Excel, bao gồm tạo, sửa đổi và trích xuất dữ liệu theo chương trình.
+**Aspose.Cells for .NET được sử dụng để làm gì?**  
+Đây là thư viện dùng để quản lý các tệp Excel, bao gồm tạo, sửa đổi và trích xuất dữ liệu theo chương trình.
 
-2. **Làm thế nào để cài đặt Aspose.Cells vào dự án .NET của tôi?**
-   - Sử dụng lệnh .NET CLI hoặc Package Manager Console được cung cấp ở trên để thêm nó dưới dạng phụ thuộc.
+**Làm thế nào để cài đặt Aspose.Cells vào dự án .NET của tôi?**  
+Sử dụng lệnh .NET CLI hoặc Package Manager Console được cung cấp ở trên để thêm nó dưới dạng phụ thuộc.
 
-3. **Tôi có thể tìm kiếm ô bằng chuỗi một phần không?**
-   - Có, bằng cách thiết lập `opts.LookAtType` ĐẾN `LookAtType.Contains`.
+**Tôi có thể tìm kiếm ô bằng chuỗi một phần không?**  
+Có, bằng cách thiết lập `opts.LookAtType` ĐẾN `LookAtType.Contains`.
 
-4. **Tôi phải làm gì nếu tìm kiếm của tôi không có kết quả?**
-   - Kiểm tra lại loại dữ liệu và giá trị bạn đang tìm kiếm; đảm bảo chúng tồn tại trong tập dữ liệu của bạn.
+**Tôi phải làm gì nếu tìm kiếm của tôi không có kết quả?**  
+Kiểm tra lại loại dữ liệu và giá trị bạn đang tìm kiếm; đảm bảo chúng tồn tại trong tập dữ liệu của bạn.
 
-5. **Aspose.Cells chỉ dành cho ứng dụng .NET phải không?**
-   - Mặc dù hướng dẫn này tập trung vào .NET, Aspose cũng cung cấp các thư viện cho các nền tảng khác như Java và Python.
+**Aspose.Cells chỉ dành cho ứng dụng .NET phải không?**  
+Mặc dù hướng dẫn này tập trung vào .NET, Aspose cũng cung cấp các thư viện cho các nền tảng khác như Java và Python.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/)

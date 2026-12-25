@@ -194,19 +194,6 @@ Kami telah menelusuri penambahan TextBox ke diagram Excel menggunakan Aspose.Cel
 
 **Langkah Selanjutnya:** Bereksperimen lebih lanjut dengan menerapkan gaya yang berbeda atau menjelajahi jenis diagram lain yang tersedia di Aspose.Cells. Lihat dokumentasi mereka di [Aspose Reference](https://reference.aspose.com/cells/java/) untuk fungsionalitas yang lebih maju.
 
-## Bagian FAQ
-
-1. **Bisakah saya menambahkan beberapa TextBox ke diagram?**
-   - Ya, Anda dapat mengulangi metode `addTextBoxInChart` sesuai kebutuhan dengan koordinat yang berbeda.
-2. **Apa yang terjadi jika file Excel saya tidak memiliki diagram?**
-   - Mencoba mengakses diagram yang tidak ada akan menghasilkan pengecualian. Pastikan workbook Anda berisi setidaknya satu diagram sebelum melanjutkan.
-3. **Apakah memungkinkan menyimpan file dalam format selain .xls?**
-   - Ya, Anda dapat menggunakan opsi `SaveFormat` yang berbeda seperti `XLSX`, tergantung pada kebutuhan Anda.
-4. **Bagaimana cara menangani pengecualian selama operasi file?**
-   - Implementasikan blok try‑catch di sekitar operasi pemuatan dan penyimpanan file untuk mengelola kesalahan dengan baik.
-5. **Apakah Aspose.Cells untuk Java dapat digunakan dengan bahasa pemrograman lain?**
-   - Meskipun panduan ini fokus pada Java, Aspose.Cells juga tersedia untuk .NET, C++, dan lainnya. Lihat [documentation](https://reference.aspose.com/cells/java/) mereka untuk panduan bahasa‑spesifik.
-
 ## Pertanyaan yang Sering Diajukan
 
 **Q: Apakah menambahkan TextBox memengaruhi kinerja diagram?**  
@@ -223,6 +210,21 @@ A: Lisensi Aspose.Cells yang dibeli menghapus semua batasan evaluasi dan diperlu
 
 **Q: Di mana saya dapat menemukan contoh lebih banyak tentang manipulasi diagram?**  
 A: Dokumentasi resmi Aspose.Cells dan repositori contoh berisi banyak skenario, termasuk seri dinamis, jenis diagram, dan styling.
+
+**Q: Bisakah saya menambahkan beberapa TextBox ke diagram?**  
+A: Ya, Anda dapat mengulangi metode `addTextBoxInChart` sesuai kebutuhan dengan koordinat yang berbeda.
+
+**Q: Apa yang terjadi jika file Excel saya tidak memiliki diagram?**  
+A: Mencoba mengakses diagram yang tidak ada akan menghasilkan pengecualian. Pastikan workbook Anda berisi setidaknya satu diagram sebelum melanjutkan.
+
+**Q: Apakah memungkinkan menyimpan file dalam format selain .xls?**  
+A: Ya, Anda dapat menggunakan opsi `SaveFormat` yang berbeda seperti `XLSX`, tergantung pada kebutuhan Anda.
+
+**Q: Bagaimana cara menangani pengecualian selama operasi file?**  
+A: Implementasikan blok try‑catch di sekitar operasi pemuatan dan penyimpanan file untuk mengelola kesalahan dengan baik.
+
+**Q: Apakah Aspose.Cells untuk Java dapat digunakan dengan bahasa pemrograman lain?**  
+A: Meskipun panduan ini fokus pada Java, Aspose.Cells juga tersedia untuk .NET, C++, dan lainnya. Lihat [documentation](https://reference.aspose.com/cells/java/) mereka untuk panduan bahasa‑spesifik.
 
 ## Sumber Daya
 

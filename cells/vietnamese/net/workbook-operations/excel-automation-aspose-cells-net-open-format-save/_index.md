@@ -147,16 +147,21 @@ Chúng tôi đã hướng dẫn cách mở, sửa đổi và lưu tệp Excel b�
 **Các bước tiếp theo:** Hãy thử triển khai tính năng tùy chỉnh hoặc tích hợp Aspose.Cells với các ứng dụng hiện tại của bạn để thấy được lợi ích thực tế.
 
 ## Phần Câu hỏi thường gặp
-1. **H: Aspose.Cells là gì?**
-   A: Aspose.Cells là một thư viện .NET mạnh mẽ để quản lý các tệp Excel theo chương trình, cung cấp các tính năng mở rộng để tự động hóa và thao tác.
-2. **H: Tôi có thể sử dụng Aspose.Cells với .NET Core không?**
-   A: Có, Aspose.Cells hỗ trợ cả ứng dụng .NET Framework và .NET Core.
-3. **H: Làm sao để xử lý các tệp Excel lớn một cách hiệu quả?**
-   A: Sử dụng FileStream để đọc/ghi dữ liệu theo từng phần, giảm dung lượng bộ nhớ.
-4. **H: Một số vấn đề thường gặp khi sao chép định dạng có điều kiện là gì?**
-   A: Đảm bảo rằng phạm vi nguồn và đích có cấu trúc ô tương thích để tránh lỗi trong quá trình sao chép.
-5. **H: Tôi có thể tìm thêm tài nguyên về Aspose.Cells ở đâu?**
-   A: Ghé thăm [Tài liệu chính thức của Aspose](https://reference.aspose.com/cells/net/) để có hướng dẫn và bài hướng dẫn chi tiết.
+
+**Aspose.Cells là gì?**  
+Aspose.Cells là một thư viện .NET mạnh mẽ để quản lý các tệp Excel theo chương trình, cung cấp các tính năng mở rộng để tự động hóa và thao tác.
+
+**Tôi có thể sử dụng Aspose.Cells với .NET Core không?**  
+Có, Aspose.Cells hỗ trợ cả ứng dụng .NET Framework và .NET Core.
+
+**Làm sao để xử lý các tệp Excel lớn một cách hiệu quả?**  
+Sử dụng FileStream để đọc/ghi dữ liệu theo từng phần, giảm dung lượng bộ nhớ.
+
+**Một số vấn đề thường gặp khi sao chép định dạng có điều kiện là gì?**  
+Đảm bảo rằng phạm vi nguồn và đích có cấu trúc ô tương thích để tránh lỗi trong quá trình sao chép.
+
+**Tôi có thể tìm thêm tài nguyên về Aspose.Cells ở đâu?**  
+Ghé thăm [Tài liệu chính thức của Aspose](https://reference.aspose.com/cells/net/) để có hướng dẫn và bài hướng dẫn chi tiết.
 
 ## Tài nguyên
 - **Tài liệu:** Khám phá các tham chiếu API chi tiết tại [Tài liệu Aspose](https://reference.aspose.com/cells/net/)

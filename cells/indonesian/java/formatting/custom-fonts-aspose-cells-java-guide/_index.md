@@ -182,14 +182,14 @@ Kami menganjurkan Anda untuk mencoba menerapkan solusi ini dalam proyek Anda. Ji
 
 ## GYIK szekció
 
-1. **Hogyan szerezhetek ideiglenes jogosítványt?**
-   - Látogatás [Az Aspose ideiglenes engedély oldala](https://purchase.aspose.com/temporary-license/) dan ikuti petunjuk untuk meminta uji coba gratis.
+**Hogyan szerezhetek ideiglenes jogosítványt?**  
+Látogatás [Az Aspose ideiglenes engedély oldala](https://purchase.aspose.com/temporary-license/) dan ikuti petunjuk untuk meminta uji coba gratis.
 
-2. **Bisakah saya menggunakan font khusus dalam file Excel tanpa menyimpannya sebagai PDF?**
-   - Ya, font khusus dapat digunakan langsung dalam buku kerja Excel untuk tujuan rendering.
+**Bisakah saya menggunakan font khusus dalam file Excel tanpa menyimpannya sebagai PDF?**  
+Ya, font khusus dapat digunakan langsung dalam buku kerja Excel untuk tujuan rendering.
 
-3. **Bagaimana jika direktori font kustom saya salah?**
-   - Pastikan jalurnya akurat; jika tidak, font default mungkin digunakan, yang menyebabkan ketidakkonsistenan.
+**Bagaimana jika direktori font kustom saya salah?**  
+Pastikan jalurnya akurat; jika tidak, font default mungkin digunakan, yang menyebabkan ketidakkonsistenan.
 
-4. **Bagaimana cara memperbarui Aspose.Cells di Maven?**
-   - Ubah nomor versi di `pom.xml` file ke rilis terbaru dan menyegarkan dependensi.
+**Bagaimana cara memperbarui Aspose.Cells di Maven?**  
+Ubah nomor versi di `pom.xml` file ke rilis terbaru dan menyegarkan dependensi.

@@ -110,16 +110,21 @@ Congratulazioni! Hai aggiunto commenti a tabelle o oggetti elenco utilizzando As
 Sperimenta questi concetti per vedere come si adattano ai tuoi progetti.
 
 ## Sezione FAQ
-1. **Come faccio a installare Aspose.Cells?** 
-   Installa tramite NuGet utilizzando `dotnet add package Aspose.Cells` oppure tramite la Console di Gestione Pacchetti.
-2. **Posso usare questa libreria in un'applicazione .NET Core?**
-   Sì, Aspose.Cells supporta sia le applicazioni .NET Framework che .NET Core.
-3. **Cosa succede se il mio file Excel contiene più oggetti elenco?**
-   Accedi ad essi utilizzando i loro indici come `worksheet.ListObjects[index]`.
-4. **Ci sono dei costi nell'utilizzo di Aspose.Cells?**
-   È disponibile una prova gratuita, ma per l'uso in produzione potrebbe essere necessario acquistare una licenza o richiedere una licenza temporanea.
-5. **Come posso personalizzare ulteriormente il testo del commento?**
-   Esplora ulteriori proprietà di `ListObject.Comment` per formattare e adattare lo stile dei tuoi commenti in base alle tue esigenze.
+
+**Come faccio a installare Aspose.Cells?**  
+Installa tramite NuGet utilizzando `dotnet add package Aspose.Cells` oppure tramite la Console di Gestione Pacchetti.
+
+**Posso usare questa libreria in un'applicazione .NET Core?**  
+Sì, Aspose.Cells supporta sia le applicazioni .NET Framework che .NET Core.
+
+**Cosa succede se il mio file Excel contiene più oggetti elenco?**  
+Accedi ad essi utilizzando i loro indici come `worksheet.ListObjects[index]`.
+
+**Ci sono dei costi nell'utilizzo di Aspose.Cells?**  
+È disponibile una prova gratuita, ma per l'uso in produzione potrebbe essere necessario acquistare una licenza o richiedere una licenza temporanea.
+
+**Come posso personalizzare ulteriormente il testo del commento?**  
+Esplora ulteriori proprietà di `ListObject.Comment` per formattare e adattare lo stile dei tuoi commenti in base alle tue esigenze.
 
 ## Risorse
 - [Documentazione di Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

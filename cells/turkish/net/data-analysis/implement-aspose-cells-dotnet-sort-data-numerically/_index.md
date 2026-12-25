@@ -141,20 +141,20 @@ Bu çözümü uygulamaya hazır mısınız? Bugün deneyin!
 
 ## SSS Bölümü
 
-1. **Veri sıralama için Aspose.Cells for .NET kullanmanın temel avantajı nedir?**
-   - Özellikle büyük veri kümelerinde kullanışlı olan Excel dosyalarını programatik olarak yüksek performans ve doğrulukla işlemek için sağlam bir çerçeve sağlar.
+**Veri sıralama için Aspose.Cells for .NET kullanmanın temel avantajı nedir?**  
+Özellikle büyük veri kümelerinde kullanışlı olan Excel dosyalarını programatik olarak yüksek performans ve doğrulukla işlemek için sağlam bir çerçeve sağlar.
 
-2. **Birden fazla sütundaki verileri aynı anda sıralayabilir miyim?**
-   - Evet, çok sütunlu sıralama elde etmek için sıralayıcı nesnenize birden fazla anahtar ekleyebilirsiniz.
+**Birden fazla sütundaki verileri aynı anda sıralayabilir miyim?**  
+Evet, çok sütunlu sıralama elde etmek için sıralayıcı nesnenize birden fazla anahtar ekleyebilirsiniz.
 
-3. **Verilerimin alfabetik yerine sayısal olarak sıralanmasını nasıl sağlarım?**
-   - Kullanın `SortAsNumber` Sayısal sıralamayı zorlamak için DataSorter sınıfının özelliği.
+**Verilerimin alfabetik yerine sayısal olarak sıralanmasını nasıl sağlarım?**  
+Kullanın `SortAsNumber` Sayısal sıralamayı zorlamak için DataSorter sınıfının özelliği.
 
-4. **Veri setim çok büyükse ve performans sorunlarına yol açıyorsa ne yapmalıyım?**
-   - Sıralanacak aralığı daraltarak optimize edin ve bellek kullanımını etkin bir şekilde yönetin.
+**Veri setim çok büyükse ve performans sorunlarına yol açıyorsa ne yapmalıyım?**  
+Sıralanacak aralığı daraltarak optimize edin ve bellek kullanımını etkin bir şekilde yönetin.
 
-5. **Aspose.Cells Excel dosyalarının tüm sürümleriyle uyumlu mudur?**
-   - Evet, XLS gibi eski sürümler de dahil olmak üzere geniş bir Excel dosya biçimi yelpazesini destekler.
+**Aspose.Cells Excel dosyalarının tüm sürümleriyle uyumlu mudur?**  
+Evet, XLS gibi eski sürümler de dahil olmak üzere geniş bir Excel dosya biçimi yelpazesini destekler.
 
 ## Kaynaklar
 - [Aspose.Cells for .NET Belgeleri](https://reference.aspose.com/cells/net/)

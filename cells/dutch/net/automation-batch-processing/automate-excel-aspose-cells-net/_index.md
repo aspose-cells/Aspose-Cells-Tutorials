@@ -129,16 +129,20 @@ Je hebt geleerd hoe je Excel-bestanden kunt bewerken en aangepaste gegevensbronn
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Cells?**
-   - Een krachtige bibliotheek om met Excel-bestanden in .NET-toepassingen te werken.
-2. **Kan ik het gebruiken zonder een licentie te kopen?**
-   - Ja, u kunt beginnen met de gratis proefversie en later een tijdelijke of volledige licentie aanschaffen.
-3. **Hoe verwerk ik grote datasets efficiënt?**
-   - Gebruik de streamingmogelijkheden van Aspose.Cells om het geheugen beter te beheren.
-4. **Wat zijn enkele veelvoorkomende problemen bij het werken met Aspose.Cells?**
-   - Zorg voor de juiste afvoer van objecten en handel uitzonderingen af om een soepele werking te garanderen.
-5. **Kan ik Aspose.Cells integreren met andere systemen?**
-   - Jazeker, het ondersteunt verschillende data-import-/exportformaten zoals CSV, JSON, etc.
+**Wat is Aspose.Cells?**  
+Een krachtige bibliotheek om met Excel-bestanden in .NET-toepassingen te werken.
+
+**Kan ik het gebruiken zonder een licentie te kopen?**  
+Ja, u kunt beginnen met de gratis proefversie en later een tijdelijke of volledige licentie aanschaffen.
+
+**Hoe verwerk ik grote datasets efficiënt?**  
+Gebruik de streamingmogelijkheden van Aspose.Cells om het geheugen beter te beheren.
+
+**Wat zijn enkele veelvoorkomende problemen bij het werken met Aspose.Cells?**  
+Zorg voor de juiste afvoer van objecten en handel uitzonderingen af om een soepele werking te garanderen.
+
+**Kan ik Aspose.Cells integreren met andere systemen?**  
+Jazeker, het ondersteunt verschillende data-import-/exportformaten zoals CSV, JSON, etc.
 
 ## Bronnen
 - [Aspose.Cells .NET-documentatie](https://reference.aspose.com/cells/net/)

@@ -172,16 +172,21 @@ workbook.save(outDir + "/outputCreatePdfBookmarkEntryForChartSheet.pdf", save_op
 本教程展示了如何使用 Aspose.Cells for Java 加载 Excel 文件、访问工作表、创建 PDF 书签以及将工作簿保存为可导航的 PDF。这些步骤可实现高效的数据管理，并增强用户与复杂电子表格的交互。欢迎进一步尝试，探索 Aspose.Cells 的更多功能。
 
 ## 常见问题解答部分
-1. **如何处理大型 Excel 文件？**
-   - 将操作分解为更小的任务并采用高效的记忆练习。
-2. **我可以自定义 PDF 中的书签外观吗？**
-   - 通过可用的选项调整外观 `PdfSaveOptions`。
-3. **Aspose.Cells Java 是否与所有版本的 Excel 兼容？**
-   - 是的，它支持各种版本，包括旧格式，例如 `.xls` 以及较新的 `。xlsx`.
-4. **如果在 PDF 转换过程中遇到错误怎么办？**
-   - 检查方法引发的异常并确保您的库版本是最新的。
-5. **我如何访问 Aspose.Cells 支持？**
-   - 访问 [Aspose 的支持论坛](https://forum.aspose.com/c/cells/9) 寻求问题或疑问的帮助。
+
+**如何处理大型 Excel 文件？**  
+将操作分解为更小的任务并采用高效的记忆练习。
+
+**我可以自定义 PDF 中的书签外观吗？**  
+通过可用的选项调整外观 `PdfSaveOptions`。
+
+**Aspose.Cells Java 是否与所有版本的 Excel 兼容？**  
+是的，它支持各种版本，包括旧格式，例如 `.xls` 以及较新的 `。xlsx`.
+
+**如果在 PDF 转换过程中遇到错误怎么办？**  
+检查方法引发的异常并确保您的库版本是最新的。
+
+**我如何访问 Aspose.Cells 支持？**  
+访问 [Aspose 的支持论坛](https://forum.aspose.com/c/cells/9) 寻求问题或疑问的帮助。
 
 ## 资源
 - 文档： [Aspose.Cells Java参考](https://reference.aspose.com/cells/java/)

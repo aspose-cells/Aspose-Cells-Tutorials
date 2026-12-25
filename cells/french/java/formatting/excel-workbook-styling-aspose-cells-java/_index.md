@@ -151,20 +151,21 @@ Dans ce tutoriel, nous avons exploré l'utilisation d'Aspose.Cells Java pour une
 **Prochaines étapes**Essayez d’implémenter ces fonctionnalités dans un projet réel ou expérimentez des options de style supplémentaires disponibles dans Aspose.Cells.
 
 ## Section FAQ
-1. **Quelle est l’utilisation principale d’Aspose.Cells pour Java ?**
-   - Il est utilisé pour créer, éditer et formater des fichiers Excel par programmation.
 
-2. **Puis-je appliquer des styles à des feuilles de calcul entières ?**
-   - Oui, vous pouvez appliquer des styles à des plages spécifiques ou à des feuilles entières.
+**Quelle est l’utilisation principale d’Aspose.Cells pour Java ?**  
+Il est utilisé pour créer, éditer et formater des fichiers Excel par programmation.
 
-3. **Comment gérer de grands ensembles de données avec Aspose.Cells ?**
-   - Optimisez en gérant les données par blocs et en utilisant des pratiques efficaces de gestion de la mémoire.
+**Puis-je appliquer des styles à des feuilles de calcul entières ?**  
+Oui, vous pouvez appliquer des styles à des plages spécifiques ou à des feuilles entières.
 
-4. **Est-il possible d'exporter des fichiers Excel stylisés vers d'autres formats ?**
-   - Aspose.Cells prend en charge l'exportation vers divers formats de fichiers tels que PDF, CSV, etc.
+**Comment gérer de grands ensembles de données avec Aspose.Cells ?**  
+Optimisez en gérant les données par blocs et en utilisant des pratiques efficaces de gestion de la mémoire.
 
-5. **Quels sont les problèmes courants lors du coiffage des cellules ?**
-   - Assurez-vous que les styles sont correctement configurés avec des propriétés valides et que les bordures/styles ne se chevauchent pas de manière inattendue.
+**Est-il possible d'exporter des fichiers Excel stylisés vers d'autres formats ?**  
+Aspose.Cells prend en charge l'exportation vers divers formats de fichiers tels que PDF, CSV, etc.
+
+**Quels sont les problèmes courants lors du coiffage des cellules ?**  
+Assurez-vous que les styles sont correctement configurés avec des propriétés valides et que les bordures/styles ne se chevauchent pas de manière inattendue.
 
 ## Ressources
 - **Documentation**: [Référence Java Aspose.Cells](https://reference.aspose.com/cells/java/)

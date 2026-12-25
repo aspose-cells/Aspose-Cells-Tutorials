@@ -172,16 +172,20 @@ Explore mais recursos do Aspose.Cells mergulhando no [documentação](https://re
 
 ## Seção de perguntas frequentes
 
-1. **Como começar a usar o Aspose.Cells para Java?**
-   - Comece configurando a biblioteca em seu projeto usando Maven ou Gradle, como mostrado acima.
-2. **Posso aplicar vários estilos a uma célula?**
-   - Sim, você pode definir várias propriedades de estilo no `Style` objeto antes de aplicá-lo a uma célula.
-3. **O que devo fazer se minha pasta de trabalho for grande demais para a memória?**
-   - Considere processar seus dados em pedaços menores ou otimizar o uso de recursos conforme as considerações de desempenho descritas acima.
-4. **Existe uma maneira de testar os recursos do Aspose.Cells sem comprar uma licença?**
-   - Você pode obter uma licença temporária no [Site Aspose](https://purchase.aspose.com/temporary-license/) para avaliar todas as suas capacidades.
-5. **Posso integrar o Aspose.Cells com outras bibliotecas ou frameworks Java?**
-   - Sim, ele foi projetado para compatibilidade e pode ser integrado perfeitamente a vários aplicativos baseados em Java.
+**Como começar a usar o Aspose.Cells para Java?**  
+Comece configurando a biblioteca em seu projeto usando Maven ou Gradle, como mostrado acima.
+
+**Posso aplicar vários estilos a uma célula?**  
+Sim, você pode definir várias propriedades de estilo no `Style` objeto antes de aplicá-lo a uma célula.
+
+**O que devo fazer se minha pasta de trabalho for grande demais para a memória?**  
+Considere processar seus dados em pedaços menores ou otimizar o uso de recursos conforme as considerações de desempenho descritas acima.
+
+**Existe uma maneira de testar os recursos do Aspose.Cells sem comprar uma licença?**  
+Você pode obter uma licença temporária no [Site Aspose](https://purchase.aspose.com/temporary-license/) para avaliar todas as suas capacidades.
+
+**Posso integrar o Aspose.Cells com outras bibliotecas ou frameworks Java?**  
+Sim, ele foi projetado para compatibilidade e pode ser integrado perfeitamente a vários aplicativos baseados em Java.
 
 ## Recursos
 - **Documentação:** [Documentação Java do Aspose.Cells](https://reference.aspose.com/cells/java/)

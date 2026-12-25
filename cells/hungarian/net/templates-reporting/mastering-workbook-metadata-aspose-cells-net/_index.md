@@ -146,20 +146,20 @@ Készen állsz mélyebbre merülni? Nézd meg a [Aspose.Cells dokumentáció](ht
 
 ## GYIK szekció
 
-1. **Mik a metaadatok az Excel fájlokban?**
-   - A metaadatok olyan információkat tartalmaznak egy Excel-fájlról, mint például a szerzőség részletei, a létrehozás dátuma és az adott célokra hozzáadott egyéni tulajdonságok.
+**Mik a metaadatok az Excel fájlokban?**  
+A metaadatok olyan információkat tartalmaznak egy Excel-fájlról, mint például a szerzőség részletei, a létrehozás dátuma és az adott célokra hozzáadott egyéni tulajdonságok.
 
-2. **Hogyan adhatok hozzá ideiglenes licencet az Aspose.Cells-hez?**
-   - Látogassa meg a [ideiglenes licencoldal](https://purchase.aspose.com/temporary-license/) kérni egyet. Kövesd az ott található utasításokat.
+**Hogyan adhatok hozzá ideiglenes licencet az Aspose.Cells-hez?**  
+Látogassa meg a [ideiglenes licencoldal](https://purchase.aspose.com/temporary-license/) kérni egyet. Kövesd az ott található utasításokat.
 
-3. **Használhatom az Aspose.Cells-t .NET Core projektekkel?**
-   - Igen, az Aspose.Cells kompatibilis mind a .NET Framework, mind a .NET Core alkalmazásokkal.
+**Használhatom az Aspose.Cells-t .NET Core projektekkel?**  
+Igen, az Aspose.Cells kompatibilis mind a .NET Framework, mind a .NET Core alkalmazásokkal.
 
-4. **Milyen gyakori problémák merülnek fel a metaadatok beállításakor?**
-   - Győződjön meg arról, hogy a fájlelérési utak helyesek, és hogy rendelkezik a szükséges engedélyekkel a fájlok olvasásához/írásához ezeken a helyeken.
+**Milyen gyakori problémák merülnek fel a metaadatok beállításakor?**  
+Győződjön meg arról, hogy a fájlelérési utak helyesek, és hogy rendelkezik a szükséges engedélyekkel a fájlok olvasásához/írásához ezeken a helyeken.
 
-5. **Hogyan távolíthatok el egyéni dokumentumtulajdonságokat?**
-   - Használat `meta.CustomDocumentProperties.Remove("PropertyName")` adott tulajdonságok törléséhez.
+**Hogyan távolíthatok el egyéni dokumentumtulajdonságokat?**  
+Használat `meta.CustomDocumentProperties.Remove("PropertyName")` adott tulajdonságok törléséhez.
 
 ## Erőforrás
 

@@ -146,16 +146,20 @@ Agora você aprendeu a implementar fórmulas de intervalo nomeado em um contexto
 
 ## Seção de perguntas frequentes
 
-1. **Como lidar com diferentes localidades no Excel com Aspose.Cells?**
-   - Personalize fórmulas usando funções como `INDIRECT` que se adaptam às configurações locais.
-2. **Posso automatizar várias pastas de trabalho de uma só vez?**
-   - Sim, iterando sobre coleções de pastas de trabalho e aplicando a mesma lógica.
-3. **E se minha fórmula não for avaliada corretamente em alemão?**
-   - Verifique variações de sintaxe específicas de localidade ou use as funções integradas do Aspose.Cells para localização.
-4. **Existe algum custo de desempenho ao usar intervalos nomeados com fórmulas?**
-   - Geralmente mínimo, mas garante uso eficiente da memória e evita recálculos desnecessários.
-5. **Como posso estender essa solução para outros locais além do alemão?**
-   - Ajuste as sequências de fórmulas para corresponder aos requisitos específicos de cada localidade.
+**Como lidar com diferentes localidades no Excel com Aspose.Cells?**  
+Personalize fórmulas usando funções como `INDIRECT` que se adaptam às configurações locais.
+
+**Posso automatizar várias pastas de trabalho de uma só vez?**  
+Sim, iterando sobre coleções de pastas de trabalho e aplicando a mesma lógica.
+
+**E se minha fórmula não for avaliada corretamente em alemão?**  
+Verifique variações de sintaxe específicas de localidade ou use as funções integradas do Aspose.Cells para localização.
+
+**Existe algum custo de desempenho ao usar intervalos nomeados com fórmulas?**  
+Geralmente mínimo, mas garante uso eficiente da memória e evita recálculos desnecessários.
+
+**Como posso estender essa solução para outros locais além do alemão?**  
+Ajuste as sequências de fórmulas para corresponder aos requisitos específicos de cada localidade.
 
 ## Recursos
 

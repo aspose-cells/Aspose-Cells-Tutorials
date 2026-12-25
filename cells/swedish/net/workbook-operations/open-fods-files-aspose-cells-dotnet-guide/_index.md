@@ -81,16 +81,22 @@ Grattis! Du har lärt dig hur man öppnar FODS-filer med Aspose.Cells för .NET.
 - Integrera Aspose.Cells med andra system för att förbättra din applikations funktioner.
 Redo att ta dina färdigheter till nästa nivå? Försök att implementera dessa tekniker i dina projekt idag!
 ## Vanliga frågor (H2)
-1. **Vad är en FODS-fil, och varför ska man använda den?**
-   - En FODS-fil är en platt OPC-dokumentstruktur som används för datautbyte i industriella miljöer. Den är populär för sin enkelhet och kompatibilitet med olika system.
-2. **Hur hanterar jag stora FODS-filer effektivt?**
-   - Optimera minnesanvändningen genom att bearbeta filer i bitar och använda effektiva I/O-operationer.
-3. **Kan Aspose.Cells hantera andra filformat?**
-   - Ja, Aspose.Cells stöder ett brett utbud av filformat, inklusive Excel, CSV och mer.
-4. **Vilka är systemkraven för att använda Aspose.Cells?**
-   - Kompatibel med .NET Framework 4.6.1+ eller .NET Core 2.0+, tillsammans med Visual Studio eller motsvarande IDE:er.
-5. **Finns det support tillgänglig om jag stöter på problem?**
-   - Ja, du kan få hjälp på [Aspose-forum](https://forum.aspose.com/c/cells/9).
+
+**Vad är en FODS-fil, och varför ska man använda den?**  
+En FODS-fil är en platt OPC-dokumentstruktur som används för datautbyte i industriella miljöer. Den är populär för sin enkelhet och kompatibilitet med olika system.
+
+**Hur hanterar jag stora FODS-filer effektivt?**  
+Optimera minnesanvändningen genom att bearbeta filer i bitar och använda effektiva I/O-operationer.
+
+**Kan Aspose.Cells hantera andra filformat?**  
+Ja, Aspose.Cells stöder ett brett utbud av filformat, inklusive Excel, CSV och mer.
+
+**Vilka är systemkraven för att använda Aspose.Cells?**  
+Kompatibel med .NET Framework 4.6.1+ eller .NET Core 2.0+, tillsammans med Visual Studio eller motsvarande IDE:er.
+
+**Finns det support tillgänglig om jag stöter på problem?**  
+Ja, du kan få hjälp på [Aspose-forum](https://forum.aspose.com/c/cells/9).
+
 ## Resurser
 - **Dokumentation**: [Aspose.Cells .NET-dokumentation](https://reference.aspose.com/cells/net/)
 - **Ladda ner**: [Aspose.Cells Nedladdningar](https://releases.aspose.com/cells/net/)

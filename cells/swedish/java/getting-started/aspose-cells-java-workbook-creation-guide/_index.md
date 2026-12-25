@@ -162,16 +162,21 @@ I den här handledningen har vi utforskat hur man skapar, öppnar och formaterar
 För att fördjupa din förståelse av Aspose.Cells, utforska [officiell dokumentation](https://reference.aspose.com/cells/java/) eller försök att implementera mer komplexa scenarier på egen hand. Tveka inte att gå med i [Aspose-forumet](https://forum.aspose.com/c/cells/9) för stöd från samhället och ytterligare insikter.
 
 ## FAQ-sektion
-1. **Hur installerar jag Aspose.Cells i mitt Java-projekt?**
-   - Använd Maven- eller Gradle-beroenden som beskrivits tidigare.
-2. **Kan jag formatera celler utan att använda formatmallar?**
-   - Även om direkt formatering är möjlig, säkerställer användningen av stilar konsekvens i hela arbetsboken.
-3. **Vilka är fördelarna med att använda en tillfällig licens?**
-   - En tillfällig licens tar bort utvärderingsbegränsningar och ger åtkomst till alla funktioner för teständamål.
-4. **Hur hanterar jag stora datamängder med Aspose.Cells?**
-   - Optimera minnesanvändningen och använd växlingstekniker för att hantera prestanda effektivt.
-5. **Finns det stöd för multi-threading med Aspose.Cells?**
-   - Även om Aspose.Cells-operationer är trådsäkra, kan specifika designmönster vara nödvändiga beroende på din implementering.
+
+**Hur installerar jag Aspose.Cells i mitt Java-projekt?**  
+Använd Maven- eller Gradle-beroenden som beskrivits tidigare.
+
+**Kan jag formatera celler utan att använda formatmallar?**  
+Även om direkt formatering är möjlig, säkerställer användningen av stilar konsekvens i hela arbetsboken.
+
+**Vilka är fördelarna med att använda en tillfällig licens?**  
+En tillfällig licens tar bort utvärderingsbegränsningar och ger åtkomst till alla funktioner för teständamål.
+
+**Hur hanterar jag stora datamängder med Aspose.Cells?**  
+Optimera minnesanvändningen och använd växlingstekniker för att hantera prestanda effektivt.
+
+**Finns det stöd för multi-threading med Aspose.Cells?**  
+Även om Aspose.Cells-operationer är trådsäkra, kan specifika designmönster vara nödvändiga beroende på din implementering.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/cells/java/)

@@ -127,16 +127,21 @@ By mastering the Aspose.Cells library for querying XML map data in Excel, you ca
 **Next Steps**: Experiment with different XML paths and explore further functionalities within Aspose.Cells to fully leverage its potential.
 
 ## FAQ Section
-1. **How do I handle large Excel files with Aspose.Cells?**
-   - Consider optimizing your queries and managing memory effectively to prevent performance bottlenecks.
-2. **Can I use Aspose.Cells for Java without purchasing a license?**
-   - Yes, you can start with a free trial license to evaluate the features before committing to a purchase.
-3. **What are some common issues when querying XML maps?**
-   - Ensure your paths are correctly specified and that the XML map is properly linked within your Excel file.
-4. **How do I integrate Aspose.Cells with other Java applications?**
-   - Utilize its API to extract data, which can then be processed or transferred to other systems seamlessly.
-5. **Where can I find more resources on using Aspose.Cells for Java?**
-   - Visit the [Aspose documentation](https://reference.aspose.com/cells/java/) and explore various guides and examples.
+
+**How do I handle large Excel files with Aspose.Cells?**  
+Consider optimizing your queries and managing memory effectively to prevent performance bottlenecks.
+
+**Can I use Aspose.Cells for Java without purchasing a license?**  
+Yes, you can start with a free trial license to evaluate the features before committing to a purchase.
+
+**What are some common issues when querying XML maps?**  
+Ensure your paths are correctly specified and that the XML map is properly linked within your Excel file.
+
+**How do I integrate Aspose.Cells with other Java applications?**  
+Utilize its API to extract data, which can then be processed or transferred to other systems seamlessly.
+
+**Where can I find more resources on using Aspose.Cells for Java?**  
+Visit the [Aspose documentation](https://reference.aspose.com/cells/java/) and explore various guides and examples.
 
 ## Resources
 - **Documentation**: [Aspose Cells Java Documentation](https://reference.aspose.com/cells/java/)

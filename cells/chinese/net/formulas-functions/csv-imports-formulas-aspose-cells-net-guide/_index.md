@@ -109,16 +109,21 @@ workbook.Save("YOUR_OUTPUT_DIRECTORY/outputImportCSVWithFormulas.xlsx");
 到目前为止，您应该已经对如何使用 Aspose.Cells for .NET 将包含公式的 CSV 文件导入 Excel 有了深入的了解。此功能对于在格式或平台之间转换时保持数据的完整性和功能性至关重要。为了进一步探索 Aspose.Cells 的功能，您可以尝试其他功能，例如图表和高级数据操作。
 
 ## 常见问题解答部分
-1. **我可以将包含公式的 CSV 文件导入 Excel 而不丢失它们吗？**
-   - 是的，使用 `HasFormula` TxtLoadOptions 中的选项确保在导入期间保留公式。
-2. **如何使用 Aspose.Cells for .NET 处理大型 CSV 文件？**
-   - 调整内存设置并考虑分块处理数据（如有必要）以优化性能。
-3. **是否可以使用 Aspose.Cells 从 Excel 中的特定单元格开始导入 CSV？**
-   - 当然，利用 `ImportCSV` 方法与指定的行和列索引来实现这一点。
-4. **如果我的公式导入后不起作用，我该怎么办？**
-   - 仔细检查 TxtLoadOptions 配置并确保您的公式格式正确，以便与 Excel 兼容。
-5. **Aspose.Cells 可以处理具有不同分隔符的 CSV 文件吗？**
-   - 是的，设置 `Separator` TxtLoadOptions 中的属性以匹配文件的分隔符（例如分号或制表符）。
+
+**我可以将包含公式的 CSV 文件导入 Excel 而不丢失它们吗？**  
+是的，使用 `HasFormula` TxtLoadOptions 中的选项确保在导入期间保留公式。
+
+**如何使用 Aspose.Cells for .NET 处理大型 CSV 文件？**  
+调整内存设置并考虑分块处理数据（如有必要）以优化性能。
+
+**是否可以使用 Aspose.Cells 从 Excel 中的特定单元格开始导入 CSV？**  
+当然，利用 `ImportCSV` 方法与指定的行和列索引来实现这一点。
+
+**如果我的公式导入后不起作用，我该怎么办？**  
+仔细检查 TxtLoadOptions 配置并确保您的公式格式正确，以便与 Excel 兼容。
+
+**Aspose.Cells 可以处理具有不同分隔符的 CSV 文件吗？**  
+是的，设置 `Separator` TxtLoadOptions 中的属性以匹配文件的分隔符（例如分号或制表符）。
 
 ## 资源
 - [Aspose.Cells文档](https://reference.aspose.com/cells/net/)

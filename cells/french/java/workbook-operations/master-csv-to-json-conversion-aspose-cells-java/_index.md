@@ -152,16 +152,21 @@ En suivant ce guide, vous maîtriserez la conversion de fichiers CSV en JSON ave
 N'hésitez pas à expérimenter et à élargir cette base pour répondre à vos besoins spécifiques !
 
 ## Section FAQ
-1. **Quel est le principal avantage de l’utilisation d’Aspose.Cells pour la conversion CSV en JSON ?**
-   - Il simplifie la transformation des données grâce à une prise en charge robuste de diverses tâches liées à Excel, améliorant ainsi la productivité et la compatibilité.
-2. **Puis-je convertir des fichiers CSV volumineux sans rencontrer de problèmes de mémoire ?**
-   - Oui, en optimisant l’utilisation de la mémoire grâce au traitement par lots et à des techniques efficaces de gestion des ressources.
-3. **Est-il possible de personnaliser le format de sortie JSON ?**
-   - Absolument, en utilisant `ExportRangeToJsonOptions` permet des configurations personnalisées de la structure JSON.
-4. **Comment gérer les fichiers CSV avec différents délimiteurs ?**
-   - Ajuster le `LoadOptions` pour spécifier des délimiteurs personnalisés selon les besoins lors du chargement du fichier.
-5. **Que faire si mon environnement Java ne prend pas en charge certaines versions de bibliothèques ?**
-   - Assurez la compatibilité en consultant la documentation d'Aspose et envisagez de mettre à jour votre JDK ou d'utiliser des versions de bibliothèque compatibles.
+
+**Quel est le principal avantage de l’utilisation d’Aspose.Cells pour la conversion CSV en JSON ?**  
+Il simplifie la transformation des données grâce à une prise en charge robuste de diverses tâches liées à Excel, améliorant ainsi la productivité et la compatibilité.
+
+**Puis-je convertir des fichiers CSV volumineux sans rencontrer de problèmes de mémoire ?**  
+Oui, en optimisant l’utilisation de la mémoire grâce au traitement par lots et à des techniques efficaces de gestion des ressources.
+
+**Est-il possible de personnaliser le format de sortie JSON ?**  
+Absolument, en utilisant `ExportRangeToJsonOptions` permet des configurations personnalisées de la structure JSON.
+
+**Comment gérer les fichiers CSV avec différents délimiteurs ?**  
+Ajuster le `LoadOptions` pour spécifier des délimiteurs personnalisés selon les besoins lors du chargement du fichier.
+
+**Que faire si mon environnement Java ne prend pas en charge certaines versions de bibliothèques ?**  
+Assurez la compatibilité en consultant la documentation d'Aspose et envisagez de mettre à jour votre JDK ou d'utiliser des versions de bibliothèque compatibles.
 
 ## Ressources
 - [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/java/)

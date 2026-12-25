@@ -156,20 +156,20 @@ Explore further by delving into additional features and capabilities of Aspose.C
 
 ## FAQ Section
 
-1. **What is the latest version of Aspose.Cells?**
-   - The latest stable release as of this writing is version 25.3.
+**What is the latest version of Aspose.Cells?**  
+The latest stable release as of this writing is version 25.3.
 
-2. **How can I handle large Excel files efficiently with Aspose.Cells?**
-   - Utilize streaming capabilities and ensure efficient memory management to process large files smoothly.
+**How can I handle large Excel files efficiently with Aspose.Cells?**  
+Utilize streaming capabilities and ensure efficient memory management to process large files smoothly.
 
-3. **Can I access pivot tables from multiple worksheets in one workbook?**
-   - Yes, iterate through the worksheet collection and retrieve each pivot table as needed.
+**Can I access pivot tables from multiple worksheets in one workbook?**  
+Yes, iterate through the worksheet collection and retrieve each pivot table as needed.
 
-4. **Is there a way to modify data within a pivot table using Aspose.Cells?**
-   - While direct modification of pivot table structure is limited, you can update source data which will reflect changes in the pivot table.
+**Is there a way to modify data within a pivot table using Aspose.Cells?**  
+While direct modification of pivot table structure is limited, you can update source data which will reflect changes in the pivot table.
 
-5. **How do I resolve licensing issues with Aspose.Cells for Java?**
-   - Ensure your license file path is correct and that it's properly set up as shown in the initialization section.
+**How do I resolve licensing issues with Aspose.Cells for Java?**  
+Ensure your license file path is correct and that it's properly set up as shown in the initialization section.
 
 ## Resources
 - [Aspose.Cells Documentation](https://reference.aspose.com/cells/java/)

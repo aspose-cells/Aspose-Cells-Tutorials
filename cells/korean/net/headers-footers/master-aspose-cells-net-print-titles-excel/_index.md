@@ -137,20 +137,20 @@ Aspose.Cells는 효율적이지만 최적의 성능을 위해 다음과 같은 �
 
 ## FAQ 섹션
 
-1. **여러 개의 워크시트에 인쇄 제목을 설정할 수 있나요?**
-   - 예, 각 워크시트를 반복하고 적용합니다. `PrintTitleColumns` 그리고 `PrintTitleRows` 개별적으로 설정합니다.
+**여러 개의 워크시트에 인쇄 제목을 설정할 수 있나요?**  
+예, 각 워크시트를 반복하고 적용합니다. `PrintTitleColumns` 그리고 `PrintTitleRows` 개별적으로 설정합니다.
 
-2. **내 통합 문서에 시트가 두 개 이상 있는 경우는 어떻게 되나요?**
-   - 필요에 따라 인쇄 제목을 구성하려면 코드 내에서 인덱스나 이름으로 각 시트에 액세스하세요.
+**내 통합 문서에 시트가 두 개 이상 있는 경우는 어떻게 되나요?**  
+필요에 따라 인쇄 제목을 구성하려면 코드 내에서 인덱스나 이름으로 각 시트에 액세스하세요.
 
-3. **Aspose.Cells 작업에서 예외를 어떻게 처리하나요?**
-   - 중요한 작업 주변에 try-catch 블록을 사용하여 오류를 효과적으로 관리하고 기록합니다.
+**Aspose.Cells 작업에서 예외를 어떻게 처리하나요?**  
+중요한 작업 주변에 try-catch 블록을 사용하여 오류를 효과적으로 관리하고 기록합니다.
 
-4. **Aspose.Cells는 모든 .NET 버전과 호환됩니까?**
-   - 다양한 .NET Framework 및 Core 버전을 지원합니다. [선적 서류 비치](https://reference.aspose.com/cells/net/) 자세한 내용은.
+**Aspose.Cells는 모든 .NET 버전과 호환됩니까?**  
+다양한 .NET Framework 및 Core 버전을 지원합니다. [선적 서류 비치](https://reference.aspose.com/cells/net/) 자세한 내용은.
 
-5. **Aspose.Cells를 사용하여 애플리케이션에서 바로 인쇄할 수 있나요?**
-   - Aspose.Cells는 주로 Excel 파일 조작을 처리하지만, 다른 라이브러리와 함께 사용하여 직접 인쇄 작업을 처리할 수도 있습니다.
+**Aspose.Cells를 사용하여 애플리케이션에서 바로 인쇄할 수 있나요?**  
+Aspose.Cells는 주로 Excel 파일 조작을 처리하지만, 다른 라이브러리와 함께 사용하여 직접 인쇄 작업을 처리할 수도 있습니다.
 
 ## 자원
 - **선적 서류 비치:** [Aspose.Cells .NET 참조](https://reference.aspose.com/cells/net/)

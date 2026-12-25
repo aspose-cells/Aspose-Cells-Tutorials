@@ -127,20 +127,20 @@ Bereit zum Ausprobieren? Integrieren Sie Aspose.Cells in Ihr nächstes Projekt u
 
 ## FAQ-Bereich
 
-1. **Was ist der primäre Anwendungsfall für Aspose.Cells?**
-   - Konvertieren von Excel-Dateien in verschiedene Formate, einschließlich PDF.
-   
-2. **Kann ich mehrere Blätter einer Arbeitsmappe in separate PDF-Dateien konvertieren?**
-   - Ja, indem Sie jedes Blatt durchlaufen und einzeln speichern.
+**Was ist der primäre Anwendungsfall für Aspose.Cells?**  
+Konvertieren von Excel-Dateien in verschiedene Formate, einschließlich PDF.
 
-3. **Ist es möglich, die PDF-Ausgabe anzupassen (z. B. durch Hinzufügen von Wasserzeichen)?**
-   - Aspose.Cells bietet Anpassungsoptionen wie das Festlegen von Seiteneinrichtungseigenschaften vor der Konvertierung.
+**Kann ich mehrere Blätter einer Arbeitsmappe in separate PDF-Dateien konvertieren?**  
+Ja, indem Sie jedes Blatt durchlaufen und einzeln speichern.
 
-4. **Wie verarbeitet Aspose.Cells große Excel-Dateien?**
-   - Es verwaltet die Speichernutzung effizient, aber die Leistung kann optimiert werden, indem Sie Ihre Excel-Dokumente, wo möglich, vereinfachen.
+**Ist es möglich, die PDF-Ausgabe anzupassen (z. B. durch Hinzufügen von Wasserzeichen)?**  
+Aspose.Cells bietet Anpassungsoptionen wie das Festlegen von Seiteneinrichtungseigenschaften vor der Konvertierung.
 
-5. **Welche Einschränkungen gibt es bei der Verwendung einer kostenlosen Testlizenz?**
-   - Die Testversion weist möglicherweise Einschränkungen hinsichtlich der Dateigröße oder der Konvertierungsfunktionen auf. Erwägen Sie den Erwerb einer temporären Lizenz für den vollen Funktionsumfang während der Testphase.
+**Wie verarbeitet Aspose.Cells große Excel-Dateien?**  
+Es verwaltet die Speichernutzung effizient, aber die Leistung kann optimiert werden, indem Sie Ihre Excel-Dokumente, wo möglich, vereinfachen.
+
+**Welche Einschränkungen gibt es bei der Verwendung einer kostenlosen Testlizenz?**  
+Die Testversion weist möglicherweise Einschränkungen hinsichtlich der Dateigröße oder der Konvertierungsfunktionen auf. Erwägen Sie den Erwerb einer temporären Lizenz für den vollen Funktionsumfang während der Testphase.
 
 ## Ressourcen
 

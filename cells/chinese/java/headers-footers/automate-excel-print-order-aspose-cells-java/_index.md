@@ -148,20 +148,20 @@ workbook.save(testFile);
 
 ## 常见问题解答部分
 
-1. **Aspose.Cells for Java 的主要用途是什么？**
-   - 它用于以编程方式创建、修改和管理 Excel 文件，而无需安装 Microsoft Office。
+**Aspose.Cells for Java 的主要用途是什么？**  
+它用于以编程方式创建、修改和管理 Excel 文件，而无需安装 Microsoft Office。
 
-2. **我可以自定义多个工作表的打印设置吗？**
-   - 是的，你可以迭代 `WorksheetCollection` 单独或批量应用配置。
+**我可以自定义多个工作表的打印设置吗？**  
+是的，你可以迭代 `WorksheetCollection` 单独或批量应用配置。
 
-3. **Aspose.Cells 如何有效地处理大型数据集？**
-   - 它支持内存高效的操作和批处理技术来管理大型数据集而不会降低性能。
+**Aspose.Cells 如何有效地处理大型数据集？**  
+它支持内存高效的操作和批处理技术来管理大型数据集而不会降低性能。
 
-4. **如果我的打印顺序设置没有按预期应用怎么办？**
-   - 确保设置正确 `PrintOrderType` 并在更改后保存工作簿。检查 Excel 文件中是否存在任何覆盖配置。
+**如果我的打印顺序设置没有按预期应用怎么办？**  
+确保设置正确 `PrintOrderType` 并在更改后保存工作簿。检查 Excel 文件中是否存在任何覆盖配置。
 
-5. **Aspose.Cells 适合 Web 应用程序吗？**
-   - 当然，它被设计为与服务器端 Java 环境无缝协作。
+**Aspose.Cells 适合 Web 应用程序吗？**  
+当然，它被设计为与服务器端 Java 环境无缝协作。
 
 ## 资源
 - [文档](https://reference.aspose.com/cells/java/)

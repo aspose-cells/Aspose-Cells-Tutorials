@@ -181,20 +181,20 @@ En este tutorial, aprendió a usar Aspose.Cells para Java para exportar barras d
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo instalo Aspose.Cells para un tipo de proyecto diferente?**
-   - Consulta las guías de configuración de Maven/Gradle y ajústalas según tu herramienta de compilación.
+**¿Cómo instalo Aspose.Cells para un tipo de proyecto diferente?**  
+Consulta las guías de configuración de Maven/Gradle y ajústalas según tu herramienta de compilación.
 
-2. **¿Puedo exportar barras de datos a formatos distintos a PNG?**
-   - Sí, modificar `ImageOrPrintOptions` para utilizar otros tipos de imágenes compatibles como JPEG o BMP.
+**¿Puedo exportar barras de datos a formatos distintos a PNG?**  
+Sí, modificar `ImageOrPrintOptions` para utilizar otros tipos de imágenes compatibles como JPEG o BMP.
 
-3. **¿Cuáles son algunas alternativas si Aspose.Cells es demasiado caro?**
-   - Considere bibliotecas de código abierto como Apache POI para las necesidades básicas de manipulación de Excel.
+**¿Cuáles son algunas alternativas si Aspose.Cells es demasiado caro?**  
+Considere bibliotecas de código abierto como Apache POI para las necesidades básicas de manipulación de Excel.
 
-4. **¿Cómo puedo solucionar problemas con la visibilidad de la barra de datos?**
-   - Asegúrese de que el rango de celdas especificado para el formato condicional esté alineado correctamente y contenga valores numéricos.
+**¿Cómo puedo solucionar problemas con la visibilidad de la barra de datos?**  
+Asegúrese de que el rango de celdas especificado para el formato condicional esté alineado correctamente y contenga valores numéricos.
 
-5. **¿Puedo aplicar varios tipos de formato condicional?**
-   - Por supuesto, Aspose.Cells admite la acumulación de diferentes formatos en la misma celda o rango.
+**¿Puedo aplicar varios tipos de formato condicional?**  
+Por supuesto, Aspose.Cells admite la acumulación de diferentes formatos en la misma celda o rango.
 
 ## Recursos
 

@@ -110,16 +110,22 @@ När du arbetar med Aspose.Cells i Java, tänk på följande för optimal presta
 I den här handledningen har du lärt dig hur du implementerar anpassade temafärger i Aspose.Cells med Java. Genom att följa dessa steg kan du skapa visuellt tilltalande Excel-rapporter skräddarsydda efter dina behov. För vidare utforskning kan du experimentera med olika färgkombinationer eller integrera Aspose.Cells i större databehandlingsarbetsflöden.
 **Nästa steg:** Utforska [Aspose-dokumentation](https://reference.aspose.com/cells/java/) för mer avancerade funktioner och funktionaliteter i Aspose.Cells.
 ## FAQ-sektion
-1. **Hur konfigurerar jag Aspose.Cells för ett nytt projekt?**
-   - Använd Maven eller Gradle för att inkludera beroendet och initiera sedan ditt `Workbook` objekt som visas i den här handledningen.
-2. **Kan jag använda anpassade teman i flera arbetsböcker?**
-   - Ja, när den har definierats kan du tillämpa en anpassad temamatris på valfri arbetsboksinstans.
-3. **Vad ska jag göra om mina färger inte visas korrekt?**
-   - Se till att färgtilldelningarna matchar de tematiska elementens positioner enligt Aspose.Cells-dokumentationen.
-4. **Finns det en gräns för antalet anpassade teman jag kan definiera?**
-   - Även om du kan skapa många olika teman är det avgörande för prestandan att hantera dem effektivt i din applikation.
-5. **Var kan jag hitta fler resurser eller stöd om det behövs?**
-   - Besök [Aspose-stöd](https://forum.aspose.com/c/cells/9) för hjälp och ytterligare resurser som dokumentation och communityforum.
+
+**Hur konfigurerar jag Aspose.Cells för ett nytt projekt?**  
+Använd Maven eller Gradle för att inkludera beroendet och initiera sedan ditt `Workbook` objekt som visas i den här handledningen.
+
+**Kan jag använda anpassade teman i flera arbetsböcker?**  
+Ja, när den har definierats kan du tillämpa en anpassad temamatris på valfri arbetsboksinstans.
+
+**Vad ska jag göra om mina färger inte visas korrekt?**  
+Se till att färgtilldelningarna matchar de tematiska elementens positioner enligt Aspose.Cells-dokumentationen.
+
+**Finns det en gräns för antalet anpassade teman jag kan definiera?**  
+Även om du kan skapa många olika teman är det avgörande för prestandan att hantera dem effektivt i din applikation.
+
+**Var kan jag hitta fler resurser eller stöd om det behövs?**  
+Besök [Aspose-stöd](https://forum.aspose.com/c/cells/9) för hjälp och ytterligare resurser som dokumentation och communityforum.
+
 ## Resurser
 - Dokumentation: [Aspose.Cells Java-referens](https://reference.aspose.com/cells/java/)
 - Ladda ner Aspose.Cells: [Sida med utgåvor](https://releases.aspose.com/cells/java/)

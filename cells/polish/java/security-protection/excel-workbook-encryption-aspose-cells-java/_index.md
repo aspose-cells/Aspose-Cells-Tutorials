@@ -166,9 +166,11 @@ Następnie spróbuj zastosować te techniki w swoich projektach lub zapoznaj si�
 
 ## Sekcja FAQ
 
-1. **Jak mogę mieć pewność, że mój zaszyfrowany plik Excel pozostanie bezpieczny?**
-   - Używaj silnych haseł i ustawień szyfrowania. Regularnie je aktualizuj zgodnie ze swoją polityką bezpieczeństwa.
-2. **Co się stanie, jeśli użytkownicy nie będą mogli uzyskać dostępu do chronionego pliku Excel?**
-   - Upewnij się, że mają prawidłowe hasło i sprawdź, czy trzeba ustawić dodatkowe uprawnienia.
-3. **Czy mogę używać Aspose.Cells do przetwarzania wsadowego plików?**
-   - Tak, obsługuje operacje wsadowe, co może znacznie zwiększyć wydajność podczas przetwarzania wielu plików.
+**Jak mogę mieć pewność, że mój zaszyfrowany plik Excel pozostanie bezpieczny?**  
+Używaj silnych haseł i ustawień szyfrowania. Regularnie je aktualizuj zgodnie ze swoją polityką bezpieczeństwa.
+
+**Co się stanie, jeśli użytkownicy nie będą mogli uzyskać dostępu do chronionego pliku Excel?**  
+Upewnij się, że mają prawidłowe hasło i sprawdź, czy trzeba ustawić dodatkowe uprawnienia.
+
+**Czy mogę używać Aspose.Cells do przetwarzania wsadowego plików?**  
+Tak, obsługuje operacje wsadowe, co może znacznie zwiększyć wydajność podczas przetwarzania wielu plików.

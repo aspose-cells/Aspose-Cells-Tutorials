@@ -228,5 +228,5 @@ Dalam panduan ini, kami mengeksplorasi dasar-dasar penggunaan Aspose.Cells untuk
 
 ## GYIK szekció
 
-1. **Bagaimana cara menginstal Aspose.Cells untuk Java?**
-   - Gunakan Maven atau Gradle untuk memasukkannya ke dalam proyek Anda langsung dari repositori.
+**Bagaimana cara menginstal Aspose.Cells untuk Java?**  
+Gunakan Maven atau Gradle untuk memasukkannya ke dalam proyek Anda langsung dari repositori.

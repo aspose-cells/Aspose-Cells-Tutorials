@@ -154,20 +154,20 @@ Gotowy na kolejny krok? Wdrażaj te techniki w swoich projektach już dziś!
 
 ## Sekcja FAQ
 
-1. **Jak wydajnie obsługiwać duże pliki Excela?**
-   - Użyj opcji przesyłania strumieniowego udostępnianych przez Aspose.Cells, aby przetwarzać duże zbiory danych przyrostowo.
+**Jak wydajnie obsługiwać duże pliki Excela?**  
+Użyj opcji przesyłania strumieniowego udostępnianych przez Aspose.Cells, aby przetwarzać duże zbiory danych przyrostowo.
 
-2. **Czy mogę używać Aspose.Cells w aplikacjach wieloplatformowych?**
-   - Tak, o ile platforma obsługuje środowiska uruchomieniowe .NET, takie jak .NET Core lub Mono.
+**Czy mogę używać Aspose.Cells w aplikacjach wieloplatformowych?**  
+Tak, o ile platforma obsługuje środowiska uruchomieniowe .NET, takie jak .NET Core lub Mono.
 
-3. **Jakie są najczęstsze problemy z pobieraniem połączenia SQL?**
-   - Sprawdź, czy wszystkie połączenia w programie Excel są prawidłowo zdefiniowane i zgodne z konfiguracją Twojej bazy danych.
+**Jakie są najczęstsze problemy z pobieraniem połączenia SQL?**  
+Sprawdź, czy wszystkie połączenia w programie Excel są prawidłowo zdefiniowane i zgodne z konfiguracją Twojej bazy danych.
 
-4. **Jak rozwiązywać problemy związane z licencją?**
-   - Sprawdź, czy ścieżka do pliku licencji jest prawidłowa i dostępna w czasie wykonywania.
+**Jak rozwiązywać problemy związane z licencją?**  
+Sprawdź, czy ścieżka do pliku licencji jest prawidłowa i dostępna w czasie wykonywania.
 
-5. **Czy można programowo aktualizować istniejące połączenia danych?**
-   - Tak, możesz modyfikować szczegóły połączenia za pomocą metod API Aspose.Cells.
+**Czy można programowo aktualizować istniejące połączenia danych?**  
+Tak, możesz modyfikować szczegóły połączenia za pomocą metod API Aspose.Cells.
 
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja Aspose.Cells dla .NET](https://reference.aspose.com/cells/net/)

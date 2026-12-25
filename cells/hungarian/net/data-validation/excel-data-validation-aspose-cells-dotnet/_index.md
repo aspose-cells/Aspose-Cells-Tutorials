@@ -227,8 +227,8 @@ Javasoljuk, hogy próbáld ki ezeket a technikákat a projektjeidben!
 
 ## GYIK szekció (H2)
 
-1. **Hogyan konfigurálhatok egyéni érvényesítési üzenetet?**
-   Használat `validation.ErrorMessage` tulajdonság felhasználóbarát hibaüzenet beállításához.
+**Hogyan konfigurálhatok egyéni érvényesítési üzenetet?**  
+Használat `validation.ErrorMessage` tulajdonság felhasználóbarát hibaüzenet beállításához.
 
-2. **Dinamikusan alkalmazhatók-e az érvényesítések az adatváltozások alapján?**
-   Igen, használj eseménykezelőket a dinamikus adatváltozás-kezeléshez.
+**Dinamikusan alkalmazhatók-e az érvényesítések az adatváltozások alapján?**  
+Igen, használj eseménykezelőket a dinamikus adatváltozás-kezeléshez.

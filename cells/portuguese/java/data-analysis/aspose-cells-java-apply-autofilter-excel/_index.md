@@ -131,16 +131,21 @@ Você domina a automatização de tarefas de filtragem do Excel usando o Aspose.
 **Próximos passos**: Explore outros recursos, como gráficos e tabelas dinâmicas, para enriquecer seus aplicativos. Experimente implementar funcionalidades adicionais em seguida!
 
 ## Seção de perguntas frequentes
-1. **O que é Aspose.Cells para Java?**
-   - Uma biblioteca poderosa para trabalhar com arquivos Excel em Java, permitindo criação, edição e conversão de arquivos.
-2. **Como lidar com grandes conjuntos de dados de forma eficiente com o Aspose.Cells?**
-   - Use práticas de gerenciamento de memória, como fechar pastas de trabalho imediatamente e processar dados em blocos, se necessário.
-3. **Posso aplicar filtros em várias colunas simultaneamente?**
-   - Sim, defina filtros automáticos para várias colunas especificando seus índices.
-4. **Qual é a diferença entre `matchBlanks` e outros tipos de filtros?**
-   - `matchBlanks` tem como alvo células não vazias, enquanto outros métodos se concentram em valores ou condições específicas.
-5. **Onde posso encontrar mais exemplos de uso do Aspose.Cells?**
-   - Visita [Documentação Aspose](https://reference.aspose.com/cells/java/) para guias detalhados e exemplos de código.
+
+**O que é Aspose.Cells para Java?**  
+Uma biblioteca poderosa para trabalhar com arquivos Excel em Java, permitindo criação, edição e conversão de arquivos.
+
+**Como lidar com grandes conjuntos de dados de forma eficiente com o Aspose.Cells?**  
+Use práticas de gerenciamento de memória, como fechar pastas de trabalho imediatamente e processar dados em blocos, se necessário.
+
+**Posso aplicar filtros em várias colunas simultaneamente?**  
+Sim, defina filtros automáticos para várias colunas especificando seus índices.
+
+**Qual é a diferença entre `matchBlanks` e outros tipos de filtros?**  
+`matchBlanks` tem como alvo células não vazias, enquanto outros métodos se concentram em valores ou condições específicas.
+
+**Onde posso encontrar mais exemplos de uso do Aspose.Cells?**  
+Visita [Documentação Aspose](https://reference.aspose.com/cells/java/) para guias detalhados e exemplos de código.
 
 ## Recursos
 - **Documentação**: Explore guias abrangentes em [Documentação Aspose](https://reference.aspose.com/cells/java/).

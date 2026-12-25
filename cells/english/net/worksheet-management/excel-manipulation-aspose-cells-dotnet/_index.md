@@ -176,20 +176,21 @@ You've now mastered the art of copying and moving worksheets within and between 
 Explore further features of Aspose.Cells, such as data manipulation and formatting capabilities, to fully leverage its potential in your projects.
 
 ## FAQ Section (H2)
-1. **Can I copy multiple sheets at once?**
-   - Yes, iterate through a collection of worksheets and use the `Copy` method for each.
-   
-2. **What if the target sheet already exists when copying between workbooks?**
-   - The `Add()` method will create a new worksheet regardless of existing names; ensure unique naming to avoid overwriting.
-   
-3. **How do I handle large files efficiently?**
-   - Consider breaking down tasks into smaller chunks and leveraging asynchronous operations where possible.
 
-4. **Is it possible to copy only selected data within a sheet?**
-   - Aspose.Cells allows for cell range copying, providing flexibility in what data you duplicate.
+**Can I copy multiple sheets at once?**  
+Yes, iterate through a collection of worksheets and use the `Copy` method for each.
 
-5. **What licensing options are available for commercial use?**
-   - Aspose offers several pricing models; contact their sales team for detailed information tailored to your needs.
+**What if the target sheet already exists when copying between workbooks?**  
+The `Add()` method will create a new worksheet regardless of existing names; ensure unique naming to avoid overwriting.
+
+**How do I handle large files efficiently?**  
+Consider breaking down tasks into smaller chunks and leveraging asynchronous operations where possible.
+
+**Is it possible to copy only selected data within a sheet?**  
+Aspose.Cells allows for cell range copying, providing flexibility in what data you duplicate.
+
+**What licensing options are available for commercial use?**  
+Aspose offers several pricing models; contact their sales team for detailed information tailored to your needs.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/cells/net/)

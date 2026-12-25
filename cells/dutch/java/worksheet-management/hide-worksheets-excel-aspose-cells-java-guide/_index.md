@@ -120,16 +120,21 @@ Je hebt nu geleerd hoe je werkbladen in Excel-bestanden kunt verbergen met Aspos
 - Ontdek de documentatie van Aspose.Cells om meer mogelijkheden te ontdekken.
 
 ## FAQ-sectie
-1. **Hoe installeer ik Aspose.Cells voor Java?**
-   - Gebruik Maven of Gradle om afhankelijkheden toe te voegen, of download het JAR-bestand van [Aspose-downloads](https://releases.aspose.com/cells/java/).
-2. **Kan ik meerdere werkbladen tegelijk verbergen?**
-   - Ja, loop door de `WorksheetCollection` en toepassen `setVisible(false)` aan ieder.
-3. **In welke formaten kan ik mijn werkmap opslaan?**
-   - Aspose.Cells ondersteunt verschillende formaten, zoals XLSX, PDF, CSV, etc.
-4. **Heb ik een licentie nodig voor alle functies?**
-   - Met een gratis proefversie of tijdelijke licentie krijgt u toegang tot de meeste functionaliteiten. Voor sommige geavanceerde functies is echter een betaalde licentie vereist.
-5. **Hoe kan ik problemen met het laden van werkmappen oplossen?**
-   - Zorg ervoor dat het bestandspad correct en toegankelijk is. Controleer de leesrechten op uw systeem.
+
+**Hoe installeer ik Aspose.Cells voor Java?**  
+Gebruik Maven of Gradle om afhankelijkheden toe te voegen, of download het JAR-bestand van [Aspose-downloads](https://releases.aspose.com/cells/java/).
+
+**Kan ik meerdere werkbladen tegelijk verbergen?**  
+Ja, loop door de `WorksheetCollection` en toepassen `setVisible(false)` aan ieder.
+
+**In welke formaten kan ik mijn werkmap opslaan?**  
+Aspose.Cells ondersteunt verschillende formaten, zoals XLSX, PDF, CSV, etc.
+
+**Heb ik een licentie nodig voor alle functies?**  
+Met een gratis proefversie of tijdelijke licentie krijgt u toegang tot de meeste functionaliteiten. Voor sommige geavanceerde functies is echter een betaalde licentie vereist.
+
+**Hoe kan ik problemen met het laden van werkmappen oplossen?**  
+Zorg ervoor dat het bestandspad correct en toegankelijk is. Controleer de leesrechten op uw systeem.
 
 ## Bronnen
 - [Aspose.Cells-documentatie](https://reference.aspose.com/cells/java/)

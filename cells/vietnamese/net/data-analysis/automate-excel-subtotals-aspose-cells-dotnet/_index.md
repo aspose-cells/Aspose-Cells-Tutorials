@@ -140,20 +140,20 @@ Hãy thử triển khai giải pháp này ngay hôm nay và xem bạn có thể 
 
 ## Phần Câu hỏi thường gặp (H2)
 
-1. **Làm thế nào để xử lý các tệp Excel lớn bằng Aspose.Cells?** 
-   Hãy cân nhắc sử dụng các biện pháp tiết kiệm bộ nhớ như truyền phát dữ liệu hoặc tối ưu hóa các mẫu truy cập ô.
-   
-2. **Tôi có thể sử dụng Aspose.Cells cho .NET mà không cần mua giấy phép không?**
-   Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí và sau đó xin giấy phép tạm thời hoặc đầy đủ nếu cần.
+**Làm thế nào để xử lý các tệp Excel lớn bằng Aspose.Cells?**  
+Hãy cân nhắc sử dụng các biện pháp tiết kiệm bộ nhớ như truyền phát dữ liệu hoặc tối ưu hóa các mẫu truy cập ô.
 
-3. **Những lỗi thường gặp khi áp dụng tổng phụ là gì?**
-   Đảm bảo của bạn `CellArea` được xác định chính xác để tránh các trường hợp ngoại lệ vượt quá giới hạn.
+**Tôi có thể sử dụng Aspose.Cells cho .NET mà không cần mua giấy phép không?**  
+Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí và sau đó xin giấy phép tạm thời hoặc đầy đủ nếu cần.
 
-4. **Aspose.Cells có tương thích với tất cả các phiên bản Excel không?**
-   Có, nó hỗ trợ nhiều định dạng khác nhau bao gồm XLS, XLSX và CSV.
+**Những lỗi thường gặp khi áp dụng tổng phụ là gì?**  
+Đảm bảo của bạn `CellArea` được xác định chính xác để tránh các trường hợp ngoại lệ vượt quá giới hạn.
 
-5. **Tôi có thể đóng góp cho cộng đồng Aspose hoặc nhận hỗ trợ bằng cách nào?**
-   Thăm nom [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9) để được hỗ trợ hoặc chia sẻ hiểu biết của bạn với những người dùng khác.
+**Aspose.Cells có tương thích với tất cả các phiên bản Excel không?**  
+Có, nó hỗ trợ nhiều định dạng khác nhau bao gồm XLS, XLSX và CSV.
+
+**Tôi có thể đóng góp cho cộng đồng Aspose hoặc nhận hỗ trợ bằng cách nào?**  
+Thăm nom [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9) để được hỗ trợ hoặc chia sẻ hiểu biết của bạn với những người dùng khác.
 
 ## Tài nguyên
 

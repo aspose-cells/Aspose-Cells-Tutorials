@@ -147,16 +147,20 @@ Genom att följa den här guiden har du lärt dig hur du effektivt hanterar Exce
 
 ## FAQ-sektion
 
-1. **Hur hanterar jag mycket stora Excel-filer med Aspose.Cells?**
-   - Använd strömmande API:er för minneseffektiv bearbetning av stora datamängder.
-2. **Kan Aspose.Cells fungera med både .xls- och .xlsx-format?**
-   - Ja, den stöder flera Excel-filformat, inklusive .xls och .xlsx.
-3. **Kostar det något att använda Aspose.Cells i produktion?**
-   - En kommersiell licens krävs för produktionsanvändning, men en gratis provperiod är tillgänglig.
-4. **Kan jag manipulera diagram med Aspose.Cells?**
-   - Absolut! Biblioteket erbjuder omfattande funktioner för diagrambehandling.
-5. **Vad händer om jag stöter på fel när jag infogar rader?**
-   - Se till att filen inte är skadad och att du har tillräcklig behörighet att ändra den.
+**Hur hanterar jag mycket stora Excel-filer med Aspose.Cells?**  
+Använd strömmande API:er för minneseffektiv bearbetning av stora datamängder.
+
+**Kan Aspose.Cells fungera med både .xls- och .xlsx-format?**  
+Ja, den stöder flera Excel-filformat, inklusive .xls och .xlsx.
+
+**Kostar det något att använda Aspose.Cells i produktion?**  
+En kommersiell licens krävs för produktionsanvändning, men en gratis provperiod är tillgänglig.
+
+**Kan jag manipulera diagram med Aspose.Cells?**  
+Absolut! Biblioteket erbjuder omfattande funktioner för diagrambehandling.
+
+**Vad händer om jag stöter på fel när jag infogar rader?**  
+Se till att filen inte är skadad och att du har tillräcklig behörighet att ändra den.
 
 ## Resurser
 

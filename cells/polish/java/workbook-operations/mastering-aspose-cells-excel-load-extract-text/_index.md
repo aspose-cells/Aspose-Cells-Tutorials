@@ -170,16 +170,20 @@ Następne kroki obejmują eksplorację dodatkowych funkcji Aspose.Cells, takich 
 
 ## Sekcja FAQ
 
-1. **Jak wydajnie obsługiwać duże pliki Excela?**
-   - Korzystaj z interfejsów API przesyłania strumieniowego i efektywnie zarządzaj pamięcią.
-2. **Czy Aspose.Cells może działać z obydwoma `.xls` I `.xlsx` akta?**
-   - Tak, obsługuje wiele formatów Excela bezproblemowo.
-3. **Co się stanie, jeśli moja licencja straci ważność w trakcie okresu próbnego?**
-   - Twoja aplikacja będzie nadal działać, ale doda znak wodny do dokumentów.
-4. **Jak mogę wyodrębnić tekst z kształtów niebędących kształtami SmartArt?**
-   - Uzyskaj dostęp do kształtów bezpośrednio za pomocą ich indeksów bez użycia `getResultOfSmartArt()`.
-5. **Czy Aspose.Cells jest kompatybilny ze wszystkimi środowiskami IDE Java?**
-   - Tak, integruje się dobrze z popularnymi środowiskami IDE, takimi jak IntelliJ IDEA i Eclipse.
+**Jak wydajnie obsługiwać duże pliki Excela?**  
+Korzystaj z interfejsów API przesyłania strumieniowego i efektywnie zarządzaj pamięcią.
+
+**Czy Aspose.Cells może działać z obydwoma `.xls` I `.xlsx` akta?**  
+Tak, obsługuje wiele formatów Excela bezproblemowo.
+
+**Co się stanie, jeśli moja licencja straci ważność w trakcie okresu próbnego?**  
+Twoja aplikacja będzie nadal działać, ale doda znak wodny do dokumentów.
+
+**Jak mogę wyodrębnić tekst z kształtów niebędących kształtami SmartArt?**  
+Uzyskaj dostęp do kształtów bezpośrednio za pomocą ich indeksów bez użycia `getResultOfSmartArt()`.
+
+**Czy Aspose.Cells jest kompatybilny ze wszystkimi środowiskami IDE Java?**  
+Tak, integruje się dobrze z popularnymi środowiskami IDE, takimi jak IntelliJ IDEA i Eclipse.
 
 ## Zasoby
 

@@ -108,16 +108,21 @@ Ya aprendió a convertir gráficos circulares de archivos de Excel a imágenes c
 **Próximos pasos**:Intente integrar esta solución en sus proyectos existentes o explore técnicas de manipulación de gráficos más avanzadas con Aspose.Cells.
 
 ## Sección de preguntas frecuentes
-1. **¿Cuál es el mejor formato de imagen para mayor calidad?**
-   - EMF proporciona imágenes vectoriales de alta calidad adecuadas para imprimir.
-2. **¿Puedo convertir gráficos que no sean circulares?**
-   - Sí, Aspose.Cells admite varios tipos de gráficos, incluidos gráficos de barras, de líneas y de áreas.
-3. **¿Cómo puedo manejar archivos grandes de Excel de manera eficiente?**
-   - Optimice el rendimiento procesando únicamente los datos necesarios y utilizando técnicas de gestión de memoria eficientes.
-4. **¿Qué pasa si encuentro errores con las rutas de archivos?**
-   - Verifique nuevamente los permisos del directorio y la corrección de la ruta en su código.
-5. **¿Aspose.Cells es compatible con todas las versiones .NET?**
-   - Admite varios marcos .NET; verifique la compatibilidad en el [Sitio web de Aspose](https://reference.aspose.com/cells/net/).
+
+**¿Cuál es el mejor formato de imagen para mayor calidad?**  
+EMF proporciona imágenes vectoriales de alta calidad adecuadas para imprimir.
+
+**¿Puedo convertir gráficos que no sean circulares?**  
+Sí, Aspose.Cells admite varios tipos de gráficos, incluidos gráficos de barras, de líneas y de áreas.
+
+**¿Cómo puedo manejar archivos grandes de Excel de manera eficiente?**  
+Optimice el rendimiento procesando únicamente los datos necesarios y utilizando técnicas de gestión de memoria eficientes.
+
+**¿Qué pasa si encuentro errores con las rutas de archivos?**  
+Verifique nuevamente los permisos del directorio y la corrección de la ruta en su código.
+
+**¿Aspose.Cells es compatible con todas las versiones .NET?**  
+Admite varios marcos .NET; verifique la compatibilidad en el [Sitio web de Aspose](https://reference.aspose.com/cells/net/).
 
 ## Recursos
 - **Documentación**: [Documentación de Aspose.Cells](https://reference.aspose.com/cells/net/)

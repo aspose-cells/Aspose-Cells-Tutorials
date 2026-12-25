@@ -147,20 +147,20 @@ Excel'den HTML'e iş akışlarınızı nasıl kolaylaştırabileceğini görmek 
 
 ## SSS Bölümü
 
-1. **Maven/Gradle olmayan bir projeye Aspose.Cells'i nasıl kurarım?**
-   - JAR'ı şuradan indirin: [Aspose.Cells indirme sayfası](https://releases.aspose.com/cells/java/) ve bunu sınıf yolunuza ekleyin.
+**Maven/Gradle olmayan bir projeye Aspose.Cells'i nasıl kurarım?**  
+JAR'ı şuradan indirin: [Aspose.Cells indirme sayfası](https://releases.aspose.com/cells/java/) ve bunu sınıf yolunuza ekleyin.
 
-2. **HTML'e aktarırken yalnızca sekme adını değil, daha fazlasını özelleştirebilir miyim?**
-   - Evet, `HtmlSaveOptions` kodlama, resim dışa aktarma biçimleri ve CSS stil kontrolleri gibi çok sayıda özelleştirme seçeneği sunar.
+**HTML'e aktarırken yalnızca sekme adını değil, daha fazlasını özelleştirebilir miyim?**  
+Evet, `HtmlSaveOptions` kodlama, resim dışa aktarma biçimleri ve CSS stil kontrolleri gibi çok sayıda özelleştirme seçeneği sunar.
 
-3. **Excel dosyamda birden fazla sayfa varsa ne yapmalıyım?**
-   - Mevcut kurulum tek sayfalık dosyalara odaklanmıştır; ancak benzer işlemler için çok sayfalı bir çalışma kitabındaki her sayfada yineleme yapabilirsiniz.
+**Excel dosyamda birden fazla sayfa varsa ne yapmalıyım?**  
+Mevcut kurulum tek sayfalık dosyalara odaklanmıştır; ancak benzer işlemler için çok sayfalı bir çalışma kitabındaki her sayfada yineleme yapabilirsiniz.
 
-4. **Dışa aktarabileceğim Excel dosyasının boyutunda herhangi bir sınırlama var mı?**
-   - Aspose.Cells büyük dosyaları etkili bir şekilde işler, ancak performans sistem kaynaklarına ve belirli yapılandırmalara bağlı olarak değişebilir.
+**Dışa aktarabileceğim Excel dosyasının boyutunda herhangi bir sınırlama var mı?**  
+Aspose.Cells büyük dosyaları etkili bir şekilde işler, ancak performans sistem kaynaklarına ve belirli yapılandırmalara bağlı olarak değişebilir.
 
-5. **Gerektiğinde ek örnekleri veya desteği nerede bulabilirim?**
-   - Daha fazlasını keşfedin [Burada](https://reference.aspose.com/cells/java/) belgelerinde yer almalı ve topluluk tartışmalarına katılmalıdırlar. [Aspose Forum](https://forum.aspose.com/c/cells/9).
+**Gerektiğinde ek örnekleri veya desteği nerede bulabilirim?**  
+Daha fazlasını keşfedin [Burada](https://reference.aspose.com/cells/java/) belgelerinde yer almalı ve topluluk tartışmalarına katılmalıdırlar. [Aspose Forum](https://forum.aspose.com/c/cells/9).
 
 ## Kaynaklar
 

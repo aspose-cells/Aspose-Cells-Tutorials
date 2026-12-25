@@ -122,16 +122,21 @@ Mostanra már alaposan ismernie kell a sor- és oszlopfejlécek elrejtését az 
 Az Aspose.Cells további felfedezéséhez érdemes lehet más funkciókat is megvizsgálni, például az adatérvényesítést vagy a diagramkezelést. A további kísérletezés segít abban, hogy teljes mértékben kihasználd az eszközben rejlő lehetőségeket a projektjeidben.
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells .NET?**
-   - Egy Excel-fájlok programozott kezeléséhez használható könyvtár, amely számos funkciót kínál, beleértve a fájlok létrehozását, szerkesztését és formázását.
-2. **Hogyan telepíthetem az Aspose.Cells-t a projektemhez?**
-   - A NuGet csomagkezelő használata a következővel: `Install-Package Aspose.Cells` vagy a .NET parancssori felületen keresztül.
-3. **Használhatom az Aspose.Cells-t licenc vásárlása nélkül?**
-   - Igen, ingyenesen kipróbálhatod, de vannak korlátozások a próbaverziójuk használatával.
-4. **Milyen fájlformátumokat támogat az Aspose.Cells?**
-   - Számos Excel formátumot támogat, beleértve az XLS-t és az XLSX-et is.
-5. **Hogyan kezelhetek hatékonyan nagy fájlokat az Aspose.Cells-ben?**
-   - Optimalizálja a teljesítményt az erőforrás-felhasználás minimalizálásával és a könyvtár által biztosított hatékony adatfeldolgozási módszerek kihasználásával.
+
+**Mi az Aspose.Cells .NET?**  
+Egy Excel-fájlok programozott kezeléséhez használható könyvtár, amely számos funkciót kínál, beleértve a fájlok létrehozását, szerkesztését és formázását.
+
+**Hogyan telepíthetem az Aspose.Cells-t a projektemhez?**  
+A NuGet csomagkezelő használata a következővel: `Install-Package Aspose.Cells` vagy a .NET parancssori felületen keresztül.
+
+**Használhatom az Aspose.Cells-t licenc vásárlása nélkül?**  
+Igen, ingyenesen kipróbálhatod, de vannak korlátozások a próbaverziójuk használatával.
+
+**Milyen fájlformátumokat támogat az Aspose.Cells?**  
+Számos Excel formátumot támogat, beleértve az XLS-t és az XLSX-et is.
+
+**Hogyan kezelhetek hatékonyan nagy fájlokat az Aspose.Cells-ben?**  
+Optimalizálja a teljesítményt az erőforrás-felhasználás minimalizálásával és a könyvtár által biztosított hatékony adatfeldolgozási módszerek kihasználásával.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

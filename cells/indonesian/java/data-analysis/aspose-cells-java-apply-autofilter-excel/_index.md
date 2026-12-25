@@ -131,16 +131,21 @@ Anda telah menguasai otomatisasi tugas penyaringan Excel menggunakan Aspose.Cell
 **Következő lépések**: Jelajahi fitur-fitur lebih lanjut seperti pembuatan bagan dan tabel pivot untuk memperkaya aplikasi Anda. Coba terapkan fungsi-fungsi tambahan berikutnya!
 
 ## GYIK szekció
-1. **Apa itu Aspose.Cells untuk Java?**
-   - Pustaka yang canggih untuk bekerja dengan berkas Excel di Java, memungkinkan pembuatan, pengeditan, dan konversi berkas.
-2. **Hogyan kezelhetek nagy adathalmazokat hatékonyan az Aspose.Cells segítségével?**
-   - Gunakan praktik manajemen memori seperti menutup buku kerja segera dan memproses data dalam potongan-potongan jika perlu.
-3. **Bisakah saya menerapkan filter pada beberapa kolom secara bersamaan?**
-   - Ya, atur filter otomatis untuk beberapa kolom dengan menentukan indeksnya.
-4. **Apa perbedaan antara `matchBlanks` dan jenis filter lainnya?**
-   - `matchBlanks` menargetkan sel yang tidak kosong, sementara metode lain berfokus pada nilai atau kondisi tertentu.
-5. **Hol találok további példákat az Aspose.Cells használatára?**
-   - Látogatás [Aspose dokumentáció](https://reference.aspose.com/cells/java/) részletes útmutatókért és kódmintákért.
+
+**Apa itu Aspose.Cells untuk Java?**  
+Pustaka yang canggih untuk bekerja dengan berkas Excel di Java, memungkinkan pembuatan, pengeditan, dan konversi berkas.
+
+**Hogyan kezelhetek nagy adathalmazokat hatékonyan az Aspose.Cells segítségével?**  
+Gunakan praktik manajemen memori seperti menutup buku kerja segera dan memproses data dalam potongan-potongan jika perlu.
+
+**Bisakah saya menerapkan filter pada beberapa kolom secara bersamaan?**  
+Ya, atur filter otomatis untuk beberapa kolom dengan menentukan indeksnya.
+
+**Apa perbedaan antara `matchBlanks` dan jenis filter lainnya?**  
+`matchBlanks` menargetkan sel yang tidak kosong, sementara metode lain berfokus pada nilai atau kondisi tertentu.
+
+**Hol találok további példákat az Aspose.Cells használatára?**  
+Látogatás [Aspose dokumentáció](https://reference.aspose.com/cells/java/) részletes útmutatókért és kódmintákért.
 
 ## Erőforrás
 - **Dokumentáció**:Jelajahi panduan lengkap di [Aspose dokumentáció](https://reference.aspose.com/cells/java/).

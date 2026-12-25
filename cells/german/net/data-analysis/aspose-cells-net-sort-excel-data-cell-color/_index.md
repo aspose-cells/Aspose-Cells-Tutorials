@@ -135,20 +135,20 @@ Bereit zum Ausprobieren? Implementieren Sie diese Lösung noch heute in Ihren Pr
 
 ## FAQ-Bereich
 
-1. **Was ist der primäre Anwendungsfall für die Sortierung nach Zellenfarbe?**
-   - Das Sortieren nach Zellenfarbe ist ideal, um Daten optisch zu unterscheiden und Aufgaben basierend auf bestimmten Bedingungen zu automatisieren.
+**Was ist der primäre Anwendungsfall für die Sortierung nach Zellenfarbe?**  
+Das Sortieren nach Zellenfarbe ist ideal, um Daten optisch zu unterscheiden und Aufgaben basierend auf bestimmten Bedingungen zu automatisieren.
 
-2. **Kann ich mehrere Spalten gleichzeitig nach unterschiedlichen Farben sortieren?**
-   - Ja, Sie können mehrere Schlüssel hinzufügen zum `DataSorter` Objekt, jedes mit seinen eigenen Kriterien.
+**Kann ich mehrere Spalten gleichzeitig nach unterschiedlichen Farben sortieren?**  
+Ja, Sie können mehrere Schlüssel hinzufügen zum `DataSorter` Objekt, jedes mit seinen eigenen Kriterien.
 
-3. **Was soll ich tun, wenn mein Sortiervorgang fehlschlägt?**
-   - Suchen Sie in Ihrem Datensatz nach häufigen Problemen wie falschen Zellbezügen oder nicht unterstützten Datentypen.
+**Was soll ich tun, wenn mein Sortiervorgang fehlschlägt?**  
+Suchen Sie in Ihrem Datensatz nach häufigen Problemen wie falschen Zellbezügen oder nicht unterstützten Datentypen.
 
-4. **Ist es möglich, Daten zu sortieren, ohne Aspose.Cells zu verwenden?**
-   - Obwohl möglich, bietet Aspose.Cells eine effizientere und funktionsreichere Lösung, die auf .NET-Anwendungen zugeschnitten ist.
+**Ist es möglich, Daten zu sortieren, ohne Aspose.Cells zu verwenden?**  
+Obwohl möglich, bietet Aspose.Cells eine effizientere und funktionsreichere Lösung, die auf .NET-Anwendungen zugeschnitten ist.
 
-5. **Wie erhalte ich Unterstützung, wenn ich auf ein Problem stoße?**
-   - Besuchen Sie die [Aspose Support Forum](https://forum.aspose.com/c/cells/9) für die Unterstützung von Community-Experten und Entwicklern.
+**Wie erhalte ich Unterstützung, wenn ich auf ein Problem stoße?**  
+Besuchen Sie die [Aspose Support Forum](https://forum.aspose.com/c/cells/9) für die Unterstützung von Community-Experten und Entwicklern.
 
 ## Ressourcen
 - **Dokumentation:** Entdecken Sie detaillierte Anleitungen unter [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/).

@@ -159,16 +159,21 @@ Você aprendeu a utilizar o Aspose.Cells para .NET para automatizar operações 
 As próximas etapas podem incluir a integração dessas tarefas de automação em fluxos de trabalho maiores ou a exploração de outras operações avançadas do Excel suportadas pela biblioteca.
 
 ## Seção de perguntas frequentes
-1. **Qual é o uso principal do Aspose.Cells para .NET?**
-   - Ele é usado para automatizar e manipular arquivos do Excel programaticamente, aumentando a produtividade em tarefas de gerenciamento de dados.
-2. **Como posso personalizar nomes de subtotais em diferentes idiomas?**
-   - Implementar um costume `GlobalizationSettings` métodos de classe e substituição como `GetTotalName`.
-3. **Que considerações de desempenho devo ter em mente?**
-   - Gerenciamento eficiente de memória e operações mínimas são essenciais ao lidar com arquivos grandes do Excel.
-4. **O Aspose.Cells pode lidar com cálculos complexos dentro de pastas de trabalho?**
-   - Sim, ele suporta uma ampla gama de funções, incluindo cálculos de subtotais e fórmulas personalizadas.
-5. **Onde posso encontrar recursos adicionais para aprender mais sobre o Aspose.Cells?**
-   - Visite o [Documentação do Aspose.Cells .NET](https://reference.aspose.com/cells/net/) e explorar disponíveis [downloads](https://releases.aspose.com/cells/net/).
+
+**Qual é o uso principal do Aspose.Cells para .NET?**  
+Ele é usado para automatizar e manipular arquivos do Excel programaticamente, aumentando a produtividade em tarefas de gerenciamento de dados.
+
+**Como posso personalizar nomes de subtotais em diferentes idiomas?**  
+Implementar um costume `GlobalizationSettings` métodos de classe e substituição como `GetTotalName`.
+
+**Que considerações de desempenho devo ter em mente?**  
+Gerenciamento eficiente de memória e operações mínimas são essenciais ao lidar com arquivos grandes do Excel.
+
+**O Aspose.Cells pode lidar com cálculos complexos dentro de pastas de trabalho?**  
+Sim, ele suporta uma ampla gama de funções, incluindo cálculos de subtotais e fórmulas personalizadas.
+
+**Onde posso encontrar recursos adicionais para aprender mais sobre o Aspose.Cells?**  
+Visite o [Documentação do Aspose.Cells .NET](https://reference.aspose.com/cells/net/) e explorar disponíveis [downloads](https://releases.aspose.com/cells/net/).
 
 ## Recursos
 - Documentação: [Documentação do Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

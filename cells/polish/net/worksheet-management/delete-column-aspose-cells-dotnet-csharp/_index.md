@@ -141,20 +141,20 @@ Usuwanie kolumny z arkusza kalkulacyjnego Excel przy użyciu Aspose.Cells w C# j
 
 ## Sekcja FAQ
 
-1. **Jak zastosować licencję w Aspose.Cells?**
-   - Uzyskaj tymczasową lub pełną licencję od [Postawić](https://purchase.aspose.com/buy) i ustaw go za pomocą `License` klasa przed utworzeniem `Workbook` obiekt.
+**Jak zastosować licencję w Aspose.Cells?**  
+Uzyskaj tymczasową lub pełną licencję od [Postawić](https://purchase.aspose.com/buy) i ustaw go za pomocą `License` klasa przed utworzeniem `Workbook` obiekt.
 
-2. **Czy mogę usunąć wiele kolumn jednocześnie?**
-   - Tak, użyj przeciążonej metody `DeleteColumns(startIndex, totalColumns, updateReference)` aby usunąć wiele sąsiadujących ze sobą kolumn.
+**Czy mogę usunąć wiele kolumn jednocześnie?**  
+Tak, użyj przeciążonej metody `DeleteColumns(startIndex, totalColumns, updateReference)` aby usunąć wiele sąsiadujących ze sobą kolumn.
 
-3. **Co się stanie, jeśli indeks kolumny będzie poza zakresem?**
-   - Aspose.Cells zgłosi wyjątek. Przed usunięciem należy sprawdzić poprawność indeksów.
+**Co się stanie, jeśli indeks kolumny będzie poza zakresem?**  
+Aspose.Cells zgłosi wyjątek. Przed usunięciem należy sprawdzić poprawność indeksów.
 
-4. **Czy istnieje możliwość podglądu zmian przed ich zapisaniem?**
-   - Choć bezpośredni podgląd nie jest dostępny, możesz korzystać z tymczasowych ścieżek plików w celu zapisywania zmian i przeglądania ich ręcznie.
+**Czy istnieje możliwość podglądu zmian przed ich zapisaniem?**  
+Choć bezpośredni podgląd nie jest dostępny, możesz korzystać z tymczasowych ścieżek plików w celu zapisywania zmian i przeglądania ich ręcznie.
 
-5. **Jak wydajnie obsługiwać duże pliki Excela?**
-   - Użyj funkcji optymalizacji pamięci programu Aspose i zamknij wszystkie strumienie natychmiast po przetworzeniu.
+**Jak wydajnie obsługiwać duże pliki Excela?**  
+Użyj funkcji optymalizacji pamięci programu Aspose i zamknij wszystkie strumienie natychmiast po przetworzeniu.
 
 ## Zasoby
 

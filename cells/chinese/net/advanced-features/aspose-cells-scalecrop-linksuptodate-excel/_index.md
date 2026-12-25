@@ -129,20 +129,20 @@ Console.WriteLine("SettingScaleCropAndLinksUpToDateProperties executed successfu
 
 ## 常见问题解答部分
 
-1. **Aspose.Cells .NET 用于什么？**
-   - 它是一个以编程方式管理和操作 Excel 文件的库，非常适合自动执行报告任务。
+**Aspose.Cells .NET 用于什么？**  
+它是一个以编程方式管理和操作 Excel 文件的库，非常适合自动执行报告任务。
 
-2. **我可以在商业项目中使用 Aspose.Cells 吗？**
-   - 是的，但您需要购买或获得适当的许可证。
+**我可以在商业项目中使用 Aspose.Cells 吗？**  
+是的，但您需要购买或获得适当的许可证。
 
-3. **如何使用 Aspose.Cells 处理大型数据集？**
-   - 利用高效的数据处理技术并通过在不再需要时处置对象来管理内存。
+**如何使用 Aspose.Cells 处理大型数据集？**  
+利用高效的数据处理技术并通过在不再需要时处置对象来管理内存。
 
-4. **设置 Aspose.Cells for .NET 时常见问题有哪些？**
-   - 常见的挑战包括库安装路径不正确或许可证文件错误。
+**设置 Aspose.Cells for .NET 时常见问题有哪些？**  
+常见的挑战包括库安装路径不正确或许可证文件错误。
 
-5. **我可以将 Aspose.Cells 与其他编程语言集成吗？**
-   - 虽然主要用于 .NET，但它可以使用互操作服务与支持 COM 对象的其他环境集成。
+**我可以将 Aspose.Cells 与其他编程语言集成吗？**  
+虽然主要用于 .NET，但它可以使用互操作服务与支持 COM 对象的其他环境集成。
 
 ## 资源
 

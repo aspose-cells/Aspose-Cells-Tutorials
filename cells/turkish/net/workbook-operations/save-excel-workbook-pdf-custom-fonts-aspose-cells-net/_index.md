@@ -98,16 +98,21 @@ Becerilerinizi daha da geliştirmek için Aspose.Cells tarafından sunulan veri 
 **Sonraki Adımlar**: Bu çözümü projelerinize uygulamayı deneyin ve Aspose.Cells tarafından sağlanan diğer özelleştirme seçeneklerini deneyin.
 
 ## SSS Bölümü
-1. **Özel yazı tipleri için hangi dosya biçimlerini kullanabilirim?**
-   - Desteklenen yazı tipi biçimleri arasında .ttf ve .otf dosyaları bulunur.
-2. **Bu ayarları aynı anda birden fazla çalışma kitabına uygulayabilir miyim?**
-   - Evet, yapılandırabilirsiniz `IndividualFontConfigs` bir kez kaydedip farklı çalışma kitaplarında tekrar kullanabilirsiniz.
-3. **Aspose.Cells'i kullanmak ücretsiz mi?**
-   - Değerlendirme için bir deneme sürümü mevcuttur. Tam işlevsellik için bir lisans gereklidir.
-4. **Bu özelliği diğer sistemlerle entegre edebilir miyim?**
-   - Evet, Aspose.Cells'i mevcut .NET uygulamalarınıza ve iş akışlarınıza kolayca entegre edebilirsiniz.
-5. **Font lisanslama sorunlarını nasıl çözerim?**
-   - Belgelerinizde kullandığınız özel yazı tipleri için gerekli lisanslara sahip olduğunuzdan emin olun.
+
+**Özel yazı tipleri için hangi dosya biçimlerini kullanabilirim?**  
+Desteklenen yazı tipi biçimleri arasında .ttf ve .otf dosyaları bulunur.
+
+**Bu ayarları aynı anda birden fazla çalışma kitabına uygulayabilir miyim?**  
+Evet, yapılandırabilirsiniz `IndividualFontConfigs` bir kez kaydedip farklı çalışma kitaplarında tekrar kullanabilirsiniz.
+
+**Aspose.Cells'i kullanmak ücretsiz mi?**  
+Değerlendirme için bir deneme sürümü mevcuttur. Tam işlevsellik için bir lisans gereklidir.
+
+**Bu özelliği diğer sistemlerle entegre edebilir miyim?**  
+Evet, Aspose.Cells'i mevcut .NET uygulamalarınıza ve iş akışlarınıza kolayca entegre edebilirsiniz.
+
+**Font lisanslama sorunlarını nasıl çözerim?**  
+Belgelerinizde kullandığınız özel yazı tipleri için gerekli lisanslara sahip olduğunuzdan emin olun.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/)

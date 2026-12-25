@@ -121,16 +121,21 @@ Tích hợp UDF từ các tiện ích bổ sung có thể cải thiện năng su
 Bây giờ bạn đã được trang bị để mở rộng khả năng của Excel bằng cách sử dụng Aspose.Cells để đăng ký và gọi UDF từ các tiện ích bổ sung. Khám phá các tính năng nâng cao hơn như định dạng có điều kiện hoặc nhập/xuất dữ liệu bằng Aspose.Cells để có thêm nhiều cải tiến.
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi phải xử lý lỗi trong UDF của mình như thế nào?**
-   - Triển khai xử lý lỗi trong chính hàm đó để quản lý các ngoại lệ một cách hợp lý.
-2. **Tôi có thể sử dụng các UDF này trên các phiên bản Excel khác nhau không?**
-   - Có, miễn là chúng tương thích với phiên bản Excel bạn đang sử dụng.
-3. **Cách tốt nhất để gỡ lỗi UDF trong Aspose.Cells là gì?**
-   - Sử dụng chức năng ghi nhật ký hoặc xuất ô trong sổ làm việc của bạn để có kết quả trung gian trong quá trình thử nghiệm.
-4. **Tôi có thể đăng ký nhiều tiện ích bổ sung cùng lúc không?**
-   - Vâng, gọi `RegisterAddInFunction` nhiều lần với nhiều đường dẫn và tên gọi khác nhau.
-5. **Làm sao để đảm bảo UDF của tôi được an toàn?**
-   - Thực hiện các biện pháp tốt nhất để bảo mật mã hóa trong chức năng của bạn để ngăn ngừa lỗ hổng.
+
+**Tôi phải xử lý lỗi trong UDF của mình như thế nào?**  
+Triển khai xử lý lỗi trong chính hàm đó để quản lý các ngoại lệ một cách hợp lý.
+
+**Tôi có thể sử dụng các UDF này trên các phiên bản Excel khác nhau không?**  
+Có, miễn là chúng tương thích với phiên bản Excel bạn đang sử dụng.
+
+**Cách tốt nhất để gỡ lỗi UDF trong Aspose.Cells là gì?**  
+Sử dụng chức năng ghi nhật ký hoặc xuất ô trong sổ làm việc của bạn để có kết quả trung gian trong quá trình thử nghiệm.
+
+**Tôi có thể đăng ký nhiều tiện ích bổ sung cùng lúc không?**  
+Vâng, gọi `RegisterAddInFunction` nhiều lần với nhiều đường dẫn và tên gọi khác nhau.
+
+**Làm sao để đảm bảo UDF của tôi được an toàn?**  
+Thực hiện các biện pháp tốt nhất để bảo mật mã hóa trong chức năng của bạn để ngăn ngừa lỗ hổng.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/)

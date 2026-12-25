@@ -114,16 +114,22 @@ When working with Aspose.Cells, consider these tips to optimize performance:
 You've now mastered creating and applying custom styles using Aspose.Cells for Java. This opens up endless possibilities for enhancing your Excel files programmatically, making them more professional and user-friendly.
 Next steps include exploring other features of Aspose.Cells or integrating it into larger systems to automate your workflows further. Experiment with different styles and configurations to see what works best for your needs.
 ## FAQ Section
-1. **What versions of Java are compatible with Aspose.Cells?**
-   - JDK 8 or higher is recommended for optimal performance.
-2. **How can I change the background color of a cell?**
-   - Use `style.setForegroundColor(Color.getYourChoice());` to set specific colors.
-3. **Can I apply multiple styles in one workbook?**
-   - Yes, you can create and apply different style objects as needed.
-4. **Is Aspose.Cells suitable for large datasets?**
-   - Absolutely, with proper memory management practices.
-5. **Where can I get support if I encounter issues?**
-   - Visit the [Aspose.Cells Forum](https://forum.aspose.com/c/cells/9) for community and professional assistance.
+
+**What versions of Java are compatible with Aspose.Cells?**  
+JDK 8 or higher is recommended for optimal performance.
+
+**How can I change the background color of a cell?**  
+Use `style.setForegroundColor(Color.getYourChoice());` to set specific colors.
+
+**Can I apply multiple styles in one workbook?**  
+Yes, you can create and apply different style objects as needed.
+
+**Is Aspose.Cells suitable for large datasets?**  
+Absolutely, with proper memory management practices.
+
+**Where can I get support if I encounter issues?**  
+Visit the [Aspose.Cells Forum](https://forum.aspose.com/c/cells/9) for community and professional assistance.
+
 ## Resources
 - [Documentation](https://reference.aspose.com/cells/java/)
 - [Download Aspose.Cells](https://releases.aspose.com/cells/java/)

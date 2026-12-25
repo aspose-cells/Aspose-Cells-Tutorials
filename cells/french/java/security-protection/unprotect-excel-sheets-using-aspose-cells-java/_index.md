@@ -148,16 +148,20 @@ Prêt à relever de nouveaux défis ? Mettez en œuvre cette solution et consta
 
 ## Section FAQ
 
-1. **Puis-je déprotéger plusieurs feuilles à la fois ?**
-   - Oui, boucle à travers `WorksheetCollection` pour accéder et déprotéger chaque feuille individuellement.
-2. **Que se passe-t-il si le mot de passe est incorrect ?**
-   - Une exception sera levée ; gérez ce scénario avec une logique de gestion des erreurs appropriée.
-3. **Est-il possible de protéger à nouveau une feuille de calcul après avoir supprimé la protection ?**
-   - Absolument ! Utilisez `worksheet.protect("password")` pour réappliquer la protection.
-4. **Puis-je utiliser Aspose.Cells sans acheter de licence à des fins commerciales ?**
-   - Une licence temporaire ou achetée est requise pour une utilisation commerciale au-delà de la période d'évaluation.
-5. **Quels sont les défis d’intégration courants avec Aspose.Cells ?**
-   - Gérer efficacement des fichiers volumineux et garantir la compatibilité entre différentes versions d'Excel peut être difficile, mais gérable avec les meilleures pratiques en place.
+**Puis-je déprotéger plusieurs feuilles à la fois ?**  
+Oui, boucle à travers `WorksheetCollection` pour accéder et déprotéger chaque feuille individuellement.
+
+**Que se passe-t-il si le mot de passe est incorrect ?**  
+Une exception sera levée ; gérez ce scénario avec une logique de gestion des erreurs appropriée.
+
+**Est-il possible de protéger à nouveau une feuille de calcul après avoir supprimé la protection ?**  
+Absolument ! Utilisez `worksheet.protect("password")` pour réappliquer la protection.
+
+**Puis-je utiliser Aspose.Cells sans acheter de licence à des fins commerciales ?**  
+Une licence temporaire ou achetée est requise pour une utilisation commerciale au-delà de la période d'évaluation.
+
+**Quels sont les défis d’intégration courants avec Aspose.Cells ?**  
+Gérer efficacement des fichiers volumineux et garantir la compatibilité entre différentes versions d'Excel peut être difficile, mais gérable avec les meilleures pratiques en place.
 
 ## Ressources
 - [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/java/)

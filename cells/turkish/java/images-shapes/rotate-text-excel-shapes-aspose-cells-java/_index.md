@@ -172,16 +172,20 @@ Bu eğitimde, Aspose.Cells for Java kullanarak Excel'de şekillerin içindeki me
 
 ## SSS Bölümü
 
-1. **Java için Aspose.Cells'i nasıl yüklerim?**
-   - Kurulum bölümünde gösterildiği gibi Maven veya Gradle üzerinden kurulumu gerçekleştirin.
-2. **Bu yaklaşımı eski Excel formatlarında kullanabilir miyim?**
-   - Evet, Aspose.Cells XLS ve XLSX dahil olmak üzere birden fazla dosya formatını destekler.
-3. **Metin döndürme ayarlamalarından sonra şekillerim üst üste gelirse ne olur?**
-   - Şekil özelliklerini, üst üste binmemeleri için elle ayarlayın.
-4. **Metni belirli bir oranda nasıl döndürebilirim?**
-   - Kullanmak `setRotationAngle` üzerinde `TextBody` hassas açı ayarlamaları için.
-5. **Sorunla karşılaşırsam destek alabileceğim bir yer var mı?**
-   - Evet, Aspose kapsamlı bir hizmet sunuyor [Destek](https://forum.aspose.com/c/cells/9).
+**Java için Aspose.Cells'i nasıl yüklerim?**  
+Kurulum bölümünde gösterildiği gibi Maven veya Gradle üzerinden kurulumu gerçekleştirin.
+
+**Bu yaklaşımı eski Excel formatlarında kullanabilir miyim?**  
+Evet, Aspose.Cells XLS ve XLSX dahil olmak üzere birden fazla dosya formatını destekler.
+
+**Metin döndürme ayarlamalarından sonra şekillerim üst üste gelirse ne olur?**  
+Şekil özelliklerini, üst üste binmemeleri için elle ayarlayın.
+
+**Metni belirli bir oranda nasıl döndürebilirim?**  
+Kullanmak `setRotationAngle` üzerinde `TextBody` hassas açı ayarlamaları için.
+
+**Sorunla karşılaşırsam destek alabileceğim bir yer var mı?**  
+Evet, Aspose kapsamlı bir hizmet sunuyor [Destek](https://forum.aspose.com/c/cells/9).
 
 ## Kaynaklar
 

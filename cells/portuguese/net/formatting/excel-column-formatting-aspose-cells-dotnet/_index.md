@@ -163,16 +163,21 @@ Agora você domina a arte da formatação de colunas no Excel usando o Aspose.Ce
 **Chamada para ação:** Tente implementar essas técnicas em seus projetos para melhorar sua apresentação de dados!
 
 ## Seção de perguntas frequentes
-1. **Como aplico vários estilos de uma só vez?**
-   - Use o `StyleFlag` classe para especificar quais atributos de estilo você deseja aplicar coletivamente.
-2. **O Aspose.Cells pode formatar linhas e colunas?**
-   - Sim, métodos semelhantes estão disponíveis para formatação de linhas usando o `Cells.Rows` coleção.
-3. **É possível salvar arquivos em formatos diferentes de .xls?**
-   - Com certeza! O Aspose.Cells suporta vários formatos do Excel, como .xlsx e .xlsm, entre outros.
-4. **E se eu encontrar um erro durante a instalação?**
-   - Certifique-se de que seu projeto tenha como alvo uma versão compatível do .NET Framework e verifique se há conflitos de pacotes ou problemas de rede.
-5. **Como posso personalizar ainda mais as bordas das células?**
-   - Explorar `BorderType` opções como TopBorder, LeftBorder, etc., para aplicar estilos diferentes em vários lados das células.
+
+**Como aplico vários estilos de uma só vez?**  
+Use o `StyleFlag` classe para especificar quais atributos de estilo você deseja aplicar coletivamente.
+
+**O Aspose.Cells pode formatar linhas e colunas?**  
+Sim, métodos semelhantes estão disponíveis para formatação de linhas usando o `Cells.Rows` coleção.
+
+**É possível salvar arquivos em formatos diferentes de .xls?**  
+Com certeza! O Aspose.Cells suporta vários formatos do Excel, como .xlsx e .xlsm, entre outros.
+
+**E se eu encontrar um erro durante a instalação?**  
+Certifique-se de que seu projeto tenha como alvo uma versão compatível do .NET Framework e verifique se há conflitos de pacotes ou problemas de rede.
+
+**Como posso personalizar ainda mais as bordas das células?**  
+Explorar `BorderType` opções como TopBorder, LeftBorder, etc., para aplicar estilos diferentes em vários lados das células.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/cells/net/)

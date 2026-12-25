@@ -150,16 +150,20 @@ Klaar om aan de slag te gaan? Implementeer deze oplossing in uw volgende project
 
 ## FAQ-sectie
 
-1. **Waarvoor wordt Aspose.Cells voor .NET gebruikt?**
-   - Het is een krachtige bibliotheek waarmee u programmatisch Excel-bestanden kunt maken, wijzigen en converteren.
-2. **Hoe kan ik grote aantallen Excel-bestanden efficiënt samenvoegen?**
-   - Gebruik batchverwerkingstechnieken om meerdere bestanden tegelijk te verwerken zonder de systeembronnen te overbelasten.
-3. **Wat als mijn samengevoegde bestand de werkbladlimieten van Excel overschrijdt?**
-   - Houd bij het samenvoegen rekening met de limieten van 1.048.576 rijen en 16.384 kolommen per werkblad.
-4. **Kan ik Aspose.Cells voor .NET op elk platform gebruiken?**
-   - Ja, het is compatibel met Windows, Linux en macOS, zolang u een ondersteunde versie van het .NET Framework hebt.
-5. **Is er ondersteuning beschikbaar als ik problemen ondervind?**
-   - Bezoek [Aspose's Support Forum](https://forum.aspose.com/c/cells/9) voor hulp van de community en het ondersteuningsteam van Aspose.
+**Waarvoor wordt Aspose.Cells voor .NET gebruikt?**  
+Het is een krachtige bibliotheek waarmee u programmatisch Excel-bestanden kunt maken, wijzigen en converteren.
+
+**Hoe kan ik grote aantallen Excel-bestanden efficiënt samenvoegen?**  
+Gebruik batchverwerkingstechnieken om meerdere bestanden tegelijk te verwerken zonder de systeembronnen te overbelasten.
+
+**Wat als mijn samengevoegde bestand de werkbladlimieten van Excel overschrijdt?**  
+Houd bij het samenvoegen rekening met de limieten van 1.048.576 rijen en 16.384 kolommen per werkblad.
+
+**Kan ik Aspose.Cells voor .NET op elk platform gebruiken?**  
+Ja, het is compatibel met Windows, Linux en macOS, zolang u een ondersteunde versie van het .NET Framework hebt.
+
+**Is er ondersteuning beschikbaar als ik problemen ondervind?**  
+Bezoek [Aspose's Support Forum](https://forum.aspose.com/c/cells/9) voor hulp van de community en het ondersteuningsteam van Aspose.
 
 ## Bronnen
 

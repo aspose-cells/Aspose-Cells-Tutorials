@@ -193,20 +193,20 @@ Bạn đã sẵn sàng thử chưa? Hãy bắt đầu áp dụng những kỹ th
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi phải xử lý các định dạng đối tượng OLE không được hỗ trợ như thế nào?**
-   - Đối với các định dạng không xác định hoặc không được hỗ trợ, hãy sử dụng `FileFormatType.Unknown` trường hợp và triển khai logic tùy chỉnh khi cần thiết.
+**Tôi phải xử lý các định dạng đối tượng OLE không được hỗ trợ như thế nào?**  
+Đối với các định dạng không xác định hoặc không được hỗ trợ, hãy sử dụng `FileFormatType.Unknown` trường hợp và triển khai logic tùy chỉnh khi cần thiết.
 
-2. **Aspose.Cells có thể xử lý các tệp Excel lớn một cách hiệu quả không?**
-   - Có, nó được tối ưu hóa cho hiệu suất. Hãy cân nhắc xử lý hàng loạt cho các tập dữ liệu rất lớn để duy trì hiệu quả.
+**Aspose.Cells có thể xử lý các tệp Excel lớn một cách hiệu quả không?**  
+Có, nó được tối ưu hóa cho hiệu suất. Hãy cân nhắc xử lý hàng loạt cho các tập dữ liệu rất lớn để duy trì hiệu quả.
 
-3. **Nếu định dạng tệp giải nén của tôi không đúng thì sao?**
-   - Kiểm tra lại `FileFormatType` trong câu lệnh chuyển đổi của bạn và đảm bảo ánh xạ đúng các định dạng.
+**Nếu định dạng tệp giải nén của tôi không đúng thì sao?**  
+Kiểm tra lại `FileFormatType` trong câu lệnh chuyển đổi của bạn và đảm bảo ánh xạ đúng các định dạng.
 
-4. **Aspose.Cells .NET có miễn phí sử dụng không?**
-   - Bạn có thể bắt đầu dùng thử miễn phí 30 ngày và mua giấy phép để sử dụng lâu dài.
+**Aspose.Cells .NET có miễn phí sử dụng không?**  
+Bạn có thể bắt đầu dùng thử miễn phí 30 ngày và mua giấy phép để sử dụng lâu dài.
 
-5. **Làm thế nào để tích hợp các đối tượng OLE đã trích xuất vào các hệ thống khác?**
-   - Sử dụng các thao tác I/O tệp chuẩn hoặc các công cụ tích hợp để di chuyển tệp đến hệ thống mong muốn.
+**Làm thế nào để tích hợp các đối tượng OLE đã trích xuất vào các hệ thống khác?**  
+Sử dụng các thao tác I/O tệp chuẩn hoặc các công cụ tích hợp để di chuyển tệp đến hệ thống mong muốn.
 
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

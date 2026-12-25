@@ -135,16 +135,21 @@ Adhering to .NET best practices will ensure smooth performance and efficient res
 By following this guide, you've learned how to effectively remove ActiveX controls from Excel workbooks using Aspose.Cells for .NET. This capability can significantly simplify your workflow when dealing with complex spreadsheets. To enhance your skills further, explore more features of the Aspose.Cells library and integrate them into your projects.
 
 ## FAQ Section
-1. **What is an ActiveX control?**
-   - An ActiveX control is a software component used to add interactive elements like buttons or combo boxes to Excel files.
-2. **Can I use Aspose.Cells with .NET Core?**
-   - Yes, Aspose.Cells for .NET supports .NET Core and later versions.
-3. **Is there any cost involved in using Aspose.Cells?**
-   - A free trial is available, but long-term usage requires a license purchase or obtaining a temporary one.
-4. **How do I handle errors when removing ActiveX controls?**
-   - Use try-catch blocks to gracefully manage exceptions and log errors for troubleshooting.
-5. **Can I remove multiple ActiveX controls at once?**
-   - Yes, iterate through the `Shapes` collection and apply removal logic as needed.
+
+**What is an ActiveX control?**  
+An ActiveX control is a software component used to add interactive elements like buttons or combo boxes to Excel files.
+
+**Can I use Aspose.Cells with .NET Core?**  
+Yes, Aspose.Cells for .NET supports .NET Core and later versions.
+
+**Is there any cost involved in using Aspose.Cells?**  
+A free trial is available, but long-term usage requires a license purchase or obtaining a temporary one.
+
+**How do I handle errors when removing ActiveX controls?**  
+Use try-catch blocks to gracefully manage exceptions and log errors for troubleshooting.
+
+**Can I remove multiple ActiveX controls at once?**  
+Yes, iterate through the `Shapes` collection and apply removal logic as needed.
 
 ## Resources
 - [Aspose.Cells Documentation](https://reference.aspose.com/cells/net/)

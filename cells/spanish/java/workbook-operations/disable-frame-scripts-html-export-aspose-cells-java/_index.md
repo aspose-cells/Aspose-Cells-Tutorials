@@ -129,16 +129,21 @@ Siguiendo esta guía, ha aprendido a deshabilitar eficazmente los scripts de mar
 Explora más funciones de Aspose.Cells consultando el [documentación oficial](https://reference.aspose.com/cells/java/) o experimentar con diferentes manipulaciones del libro de trabajo.
 
 ## Sección de preguntas frecuentes
-1. **¿Qué son los scripts de marco?**
-   - Los scripts de marco son segmentos de código JavaScript incrustados en archivos HTML que pueden ejecutar varias funciones cuando se cargan en un navegador.
-2. **¿Puedo seguir manipulando libros de trabajo después de deshabilitar las exportaciones de scripts?**
-   - Sí, la manipulación del libro de trabajo es independiente de la configuración de exportación del script.
-3. **¿Necesito comprar Aspose.Cells para todas las funciones?**
-   - Si bien muchas funciones están disponibles en el modo de prueba, algunas capacidades avanzadas requieren una licencia.
-4. **¿Es Aspose.Cells adecuado para conjuntos de datos grandes?**
-   - Por supuesto. Gestiona libros de trabajo grandes de forma eficiente y con prácticas adecuadas de gestión de recursos.
-5. **¿Dónde puedo obtener ayuda si tengo problemas?**
-   - Visita el [Foro de Aspose](https://forum.aspose.com/c/cells/9) para apoyo comunitario y profesional.
+
+**¿Qué son los scripts de marco?**  
+Los scripts de marco son segmentos de código JavaScript incrustados en archivos HTML que pueden ejecutar varias funciones cuando se cargan en un navegador.
+
+**¿Puedo seguir manipulando libros de trabajo después de deshabilitar las exportaciones de scripts?**  
+Sí, la manipulación del libro de trabajo es independiente de la configuración de exportación del script.
+
+**¿Necesito comprar Aspose.Cells para todas las funciones?**  
+Si bien muchas funciones están disponibles en el modo de prueba, algunas capacidades avanzadas requieren una licencia.
+
+**¿Es Aspose.Cells adecuado para conjuntos de datos grandes?**  
+Por supuesto. Gestiona libros de trabajo grandes de forma eficiente y con prácticas adecuadas de gestión de recursos.
+
+**¿Dónde puedo obtener ayuda si tengo problemas?**  
+Visita el [Foro de Aspose](https://forum.aspose.com/c/cells/9) para apoyo comunitario y profesional.
 
 ## Recursos
 - **Documentación**: [Referencia de Java de Aspose.Cells](https://reference.aspose.com/cells/java/)

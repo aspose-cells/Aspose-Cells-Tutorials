@@ -137,16 +137,21 @@ Az útmutató követésével megtanultad, hogyan kezelheted hatékonyan a soroka
 Következő lépésként érdemes lehet az Aspose.Cells további funkcióit is felfedezni, például a cellaformázást vagy a diagramgenerálást, hogy tovább bővíthesd az Excel kezelőeszköztáradat.
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells?** 
-   Az Aspose.Cells egy hatékony függvénykönyvtár Excel fájlok programozott kezeléséhez különböző programozási nyelveken, beleértve a Java-t is.
-2. **Használhatom az Aspose.Cells-t más táblázatkezelő formátumokkal?**
-   Igen, az Aspose.Cells több formátumot is támogat, például XLSX-et, CSV-t és PDF-et.
-3. **Hogyan kezeljem a kivételeket sorok beszúrásakor vagy törlésekor?**
-   A lehetséges hibák szabályos kezelése érdekében mindig csomagold be a műveleteidet try-catch blokkokba.
-4. **Van-e korlátozás a beszúrható vagy törölhető sorok számára?**
-   Bár az Aspose.Cells támogatja a nagy adathalmazokat, a teljesítmény a rendszer erőforrásaitól és az Excel-fájlok összetettségétől függően változhat.
-5. **Automatizálhatom ezeket a folyamatokat egyszerre több fájlra vonatkozóan?**
-   Igen, az alkalmazásban több fájlon keresztül is végighaladhatsz, hogy programozottan alkalmazhasd a sorműveleteket.
+
+**Mi az Aspose.Cells?**  
+Az Aspose.Cells egy hatékony függvénykönyvtár Excel fájlok programozott kezeléséhez különböző programozási nyelveken, beleértve a Java-t is.
+
+**Használhatom az Aspose.Cells-t más táblázatkezelő formátumokkal?**  
+Igen, az Aspose.Cells több formátumot is támogat, például XLSX-et, CSV-t és PDF-et.
+
+**Hogyan kezeljem a kivételeket sorok beszúrásakor vagy törlésekor?**  
+A lehetséges hibák szabályos kezelése érdekében mindig csomagold be a műveleteidet try-catch blokkokba.
+
+**Van-e korlátozás a beszúrható vagy törölhető sorok számára?**  
+Bár az Aspose.Cells támogatja a nagy adathalmazokat, a teljesítmény a rendszer erőforrásaitól és az Excel-fájlok összetettségétől függően változhat.
+
+**Automatizálhatom ezeket a folyamatokat egyszerre több fájlra vonatkozóan?**  
+Igen, az alkalmazásban több fájlon keresztül is végighaladhatsz, hogy programozottan alkalmazhasd a sorműveleteket.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

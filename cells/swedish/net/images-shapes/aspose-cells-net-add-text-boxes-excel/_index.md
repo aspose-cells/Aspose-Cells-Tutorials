@@ -161,20 +161,20 @@ Experimentera genom att integrera dessa tekniker i dina projekt eller utforska f
 
 ## FAQ-sektion
 
-1. **Kan jag lägga till flera textrutor?**
-   - Ja, använd `sheet.TextBoxes.Add()` upprepade gånger med olika positioner och namn.
-   
-2. **Hur ändrar jag egenskaperna för textrutan?**
-   - Kom åt textrutan via index eller namn och ändra egenskaper som `.Text`, `.Width`, `.Height`.
-   
-3. **Finns det en gräns för hur många textrutor jag kan lägga till?**
-   - praktiken är det begränsat av systemresurser och prestandaöverväganden.
+**Kan jag lägga till flera textrutor?**  
+Ja, använd `sheet.TextBoxes.Add()` upprepade gånger med olika positioner och namn.
 
-4. **Vad händer om min namngivna textruta inte hittas?**
-   - Se till att namnet är korrekt stavat och har angetts innan du försöker komma åt det.
+**Hur ändrar jag egenskaperna för textrutan?**  
+Kom åt textrutan via index eller namn och ändra egenskaper som `.Text`, `.Width`, `.Height`.
 
-5. **Kan jag använda detta i en webbapplikation?**
-   - Ja, Aspose.Cells för .NET kan integreras i serverapplikationer för dynamisk generering av Excel-filer.
+**Finns det en gräns för hur många textrutor jag kan lägga till?**  
+praktiken är det begränsat av systemresurser och prestandaöverväganden.
+
+**Vad händer om min namngivna textruta inte hittas?**  
+Se till att namnet är korrekt stavat och har angetts innan du försöker komma åt det.
+
+**Kan jag använda detta i en webbapplikation?**  
+Ja, Aspose.Cells för .NET kan integreras i serverapplikationer för dynamisk generering av Excel-filer.
 
 ## Resurser
 

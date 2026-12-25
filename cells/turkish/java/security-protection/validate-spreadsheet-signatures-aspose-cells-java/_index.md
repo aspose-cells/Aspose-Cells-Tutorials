@@ -180,16 +180,20 @@ Daha fazla araştırma için Aspose.Cells tarafından sunulan formül hesaplama 
 
 ## SSS Bölümü
 
-1. **Lisans olmadan Aspose.Cells'i kullanabilir miyim?**
-   - Evet, ancak değerlendirme sürümünün işlevsellik ve dosya boyutu açısından kısıtlamaları var.
-2. **Bir elektronik tabloda birden fazla dijital imzayı nasıl yönetebilirim?**
-   - Kullanın `DigitalSignatureCollection` doğrulama için her imzayı yinelemek.
-3. **İmzam geçersiz olursa ne olur?**
-   - Sertifika ayrıntılarını kontrol ederek veya BT departmanınıza danışarak daha fazla araştırma yapın.
-4. **Aspose.Cells sunucudaki Excel dosyalarını doğrulayabilir mi?**
-   - Kesinlikle, hem masaüstü hem de sunucu tarafı uygulamaları için tasarlanmıştır.
-5. **Excel dışında başka elektronik tablo formatları için destek var mı?**
-   - Evet, Aspose.Cells XLSX, CSV ve daha fazlası dahil olmak üzere çeşitli formatları destekler.
+**Lisans olmadan Aspose.Cells'i kullanabilir miyim?**  
+Evet, ancak değerlendirme sürümünün işlevsellik ve dosya boyutu açısından kısıtlamaları var.
+
+**Bir elektronik tabloda birden fazla dijital imzayı nasıl yönetebilirim?**  
+Kullanın `DigitalSignatureCollection` doğrulama için her imzayı yinelemek.
+
+**İmzam geçersiz olursa ne olur?**  
+Sertifika ayrıntılarını kontrol ederek veya BT departmanınıza danışarak daha fazla araştırma yapın.
+
+**Aspose.Cells sunucudaki Excel dosyalarını doğrulayabilir mi?**  
+Kesinlikle, hem masaüstü hem de sunucu tarafı uygulamaları için tasarlanmıştır.
+
+**Excel dışında başka elektronik tablo formatları için destek var mı?**  
+Evet, Aspose.Cells XLSX, CSV ve daha fazlası dahil olmak üzere çeşitli formatları destekler.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/java/)

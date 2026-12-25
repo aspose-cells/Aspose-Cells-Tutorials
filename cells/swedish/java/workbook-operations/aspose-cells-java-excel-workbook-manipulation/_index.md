@@ -134,16 +134,21 @@ I den här handledningen har vi utforskat hur man använder Aspose.Cells för Ja
 **Nästa steg**Experimentera med andra funktioner i Aspose.Cells, såsom diagrammanipulation eller datavalidering, för att fördjupa din förståelse.
 
 ## FAQ-sektion
-1. **Hur kan jag hantera stora Excel-filer effektivt?**
-   - Använd strömnings- och minneshanteringstekniker som tillhandahålls av Aspose.Cells.
-2. **Kan jag använda Aspose.Cells för Java i en webbapplikation?**
-   - Ja, den integreras sömlöst med de flesta serversidestekniker.
-3. **Vilka format kan jag spara en Aspose.Cells-arbetsbok i?**
-   - Formaten inkluderar PDF, XLSX, CSV och mer.
-4. **Hur hanterar jag formler som är beroende av externa datakällor?**
-   - Se till att externa referenser är tillgängliga eller ange dummyvärden för testning.
-5. **Finns det en gratisversion av Aspose.Cells Java tillgänglig?**
-   - En testversion finns tillgänglig med begränsad funktionalitet. Köpalternativ ger fullständig åtkomst.
+
+**Hur kan jag hantera stora Excel-filer effektivt?**  
+Använd strömnings- och minneshanteringstekniker som tillhandahålls av Aspose.Cells.
+
+**Kan jag använda Aspose.Cells för Java i en webbapplikation?**  
+Ja, den integreras sömlöst med de flesta serversidestekniker.
+
+**Vilka format kan jag spara en Aspose.Cells-arbetsbok i?**  
+Formaten inkluderar PDF, XLSX, CSV och mer.
+
+**Hur hanterar jag formler som är beroende av externa datakällor?**  
+Se till att externa referenser är tillgängliga eller ange dummyvärden för testning.
+
+**Finns det en gratisversion av Aspose.Cells Java tillgänglig?**  
+En testversion finns tillgänglig med begränsad funktionalitet. Köpalternativ ger fullständig åtkomst.
 
 ## Resurser
 - **Dokumentation**: [Aspose Cells-dokumentation](https://reference.aspose.com/cells/java/)

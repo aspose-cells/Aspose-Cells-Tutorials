@@ -176,16 +176,21 @@ Bu eğitimde, .NET'te Aspose.Cells kullanarak Excel tabloları oluşturmayı ve 
 Denemeye hazır mısınız? Bu çözümleri bugün projelerinizde uygulamaya başlayın!
 
 ## SSS Bölümü
-1. **Aspose.Cells for .NET nedir?**
-   - Excel dosyalarını programlı olarak yönetmek için bir kütüphane.
-2. **Aspose.Cells'i nasıl kurarım?**
-   - Daha önce anlatıldığı gibi NuGet'i veya paket yöneticisi konsolunu kullanın.
-3. **Aspose.Cells'i bir web uygulamasında kullanabilir miyim?**
-   - Evet, çeşitli .NET tabanlı uygulamalara entegrasyonu destekler.
-4. **Aspose.Cells'i kullanmanın herhangi bir maliyeti var mı?**
-   - Ücretsiz deneme sürümü mevcut; tüm işlevler için satın alma gerekiyor.
-5. **Lisans başvurusu nasıl yapılır?**
-   - Yukarıdaki "Lisans Alma" bölümündeki adımları izleyin.
+
+**Aspose.Cells for .NET nedir?**  
+Excel dosyalarını programlı olarak yönetmek için bir kütüphane.
+
+**Aspose.Cells'i nasıl kurarım?**  
+Daha önce anlatıldığı gibi NuGet'i veya paket yöneticisi konsolunu kullanın.
+
+**Aspose.Cells'i bir web uygulamasında kullanabilir miyim?**  
+Evet, çeşitli .NET tabanlı uygulamalara entegrasyonu destekler.
+
+**Aspose.Cells'i kullanmanın herhangi bir maliyeti var mı?**  
+Ücretsiz deneme sürümü mevcut; tüm işlevler için satın alma gerekiyor.
+
+**Lisans başvurusu nasıl yapılır?**  
+Yukarıdaki "Lisans Alma" bölümündeki adımları izleyin.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/)

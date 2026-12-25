@@ -185,20 +185,20 @@ Explore more features offered by Aspose.Cells or integrate it with other systems
 
 ## FAQ Section
 
-1. **What are the prerequisites for using Aspose.Cells?**
-   - A working Java environment and basic knowledge of Excel operations are required.
+**What are the prerequisites for using Aspose.Cells?**  
+A working Java environment and basic knowledge of Excel operations are required.
 
-2. **How do I handle errors when registering an add-in function?**
-   - Ensure the file path is correct, and function names match exactly with those in your add-in.
+**How do I handle errors when registering an add-in function?**  
+Ensure the file path is correct, and function names match exactly with those in your add-in.
 
-3. **Can I use this feature for .NET projects as well?**
-   - This tutorial focuses on Aspose.Cells for Java; however, similar functionality exists in Aspose.Cells for .NET.
+**Can I use this feature for .NET projects as well?**  
+This tutorial focuses on Aspose.Cells for Java; however, similar functionality exists in Aspose.Cells for .NET.
 
-4. **Where can I find more examples of using Excel functions in Java?**
-   - The [Aspose documentation](https://reference.aspose.com/cells/java/) offers extensive guides and code samples.
+**Where can I find more examples of using Excel functions in Java?**  
+The [Aspose documentation](https://reference.aspose.com/cells/java/) offers extensive guides and code samples.
 
-5. **What should I do if the function doesn't execute as expected?**
-   - Double-check your formula syntax, ensure the add-in is loaded correctly, and verify any dependencies it might have.
+**What should I do if the function doesn't execute as expected?**  
+Double-check your formula syntax, ensure the add-in is loaded correctly, and verify any dependencies it might have.
 
 ## Resources
 

@@ -173,16 +173,20 @@ In questo tutorial, hai imparato come caricare una cartella di lavoro di Excel u
 
 ## Sezione FAQ
 
-1. **Come posso gestire file Excel di grandi dimensioni con Aspose.Cells?**
-   - Utilizzare tecniche efficienti di gestione della memoria e ottimizzare le operazioni di lettura/scrittura.
-2. **Posso modificare un file Excel esistente utilizzando Aspose.Cells Java?**
-   - Sì, puoi caricare il file, apportare modifiche e salvarlo nuovamente sul disco senza problemi.
-3. **Quali sono i requisiti di sistema per eseguire Aspose.Cells Java?**
-   - Si consiglia di utilizzare la versione 8 o superiore del JDK insieme all'IDE scelto.
-4. **Esiste un modo per gestire gli errori durante il caricamento della cartella di lavoro?**
-   - Implementa la gestione delle eccezioni nel tuo codice per individuare e gestire efficacemente eventuali problemi.
-5. **Come posso verificare se un intervallo denominato contiene link esterni?**
-   - Utilizzare il `getReferredAreas(true)` metodo e ispezionare ciascuno `ReferredArea` per link esterni.
+**Come posso gestire file Excel di grandi dimensioni con Aspose.Cells?**  
+Utilizzare tecniche efficienti di gestione della memoria e ottimizzare le operazioni di lettura/scrittura.
+
+**Posso modificare un file Excel esistente utilizzando Aspose.Cells Java?**  
+Sì, puoi caricare il file, apportare modifiche e salvarlo nuovamente sul disco senza problemi.
+
+**Quali sono i requisiti di sistema per eseguire Aspose.Cells Java?**  
+Si consiglia di utilizzare la versione 8 o superiore del JDK insieme all'IDE scelto.
+
+**Esiste un modo per gestire gli errori durante il caricamento della cartella di lavoro?**  
+Implementa la gestione delle eccezioni nel tuo codice per individuare e gestire efficacemente eventuali problemi.
+
+**Come posso verificare se un intervallo denominato contiene link esterni?**  
+Utilizzare il `getReferredAreas(true)` metodo e ispezionare ciascuno `ReferredArea` per link esterni.
 
 ## Risorse
 - [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/java)

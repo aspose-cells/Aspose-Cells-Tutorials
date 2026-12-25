@@ -148,20 +148,20 @@ Ha aprendido a usar Aspose.Cells para Java para crear fórmulas complejas median
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo administro las dependencias al utilizar Aspose.Cells para Java?**
-   - Utilice Maven o Gradle para gestionar las dependencias de la biblioteca de manera eficiente.
+**¿Cómo administro las dependencias al utilizar Aspose.Cells para Java?**  
+Utilice Maven o Gradle para gestionar las dependencias de la biblioteca de manera eficiente.
 
-2. **¿Qué debo hacer si mi fórmula de rango con nombre no funciona?**
-   - Verifique nuevamente las referencias de celdas y los nombres de las hojas en sus fórmulas.
+**¿Qué debo hacer si mi fórmula de rango con nombre no funciona?**  
+Verifique nuevamente las referencias de celdas y los nombres de las hojas en sus fórmulas.
 
-3. **¿Puede Aspose.Cells manejar archivos grandes de Excel?**
-   - Sí, con una gestión de memoria adecuada y prácticas de codificación eficientes.
+**¿Puede Aspose.Cells manejar archivos grandes de Excel?**  
+Sí, con una gestión de memoria adecuada y prácticas de codificación eficientes.
 
-4. **¿Es posible utilizar Aspose.Cells de forma gratuita?**
-   - Puede descargar una versión de prueba u obtener una licencia temporal para fines de evaluación.
+**¿Es posible utilizar Aspose.Cells de forma gratuita?**  
+Puede descargar una versión de prueba u obtener una licencia temporal para fines de evaluación.
 
-5. **¿Dónde puedo encontrar más recursos sobre el uso de Aspose.Cells?**
-   - Visita la documentación oficial y el foro de soporte en [Documentación de Aspose](https://reference.aspose.com/cells/java/).
+**¿Dónde puedo encontrar más recursos sobre el uso de Aspose.Cells?**  
+Visita la documentación oficial y el foro de soporte en [Documentación de Aspose](https://reference.aspose.com/cells/java/).
 
 ## Recursos
 - **Documentación:** [Visita aquí](https://reference.aspose.com/cells/java/)

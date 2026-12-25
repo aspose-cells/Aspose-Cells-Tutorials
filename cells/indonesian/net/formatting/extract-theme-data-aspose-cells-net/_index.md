@@ -143,16 +143,21 @@ Sekarang, Anda seharusnya sudah memahami cara mengekstrak data tema dari buku ke
 Cobalah menerapkan teknik-teknik ini dalam proyek kecil untuk memperkuat pemahaman Anda. Bereksperimenlah dengan berbagai file Excel untuk menjelajahi berbagai pilihan gaya yang tersedia melalui Aspose.Cells untuk .NET.
 
 ## GYIK szekció
-1. **Bisakah saya mengekstrak data tema dari beberapa buku kerja sekaligus?**
-   - Ya, Anda dapat mengulangi kumpulan objek buku kerja dan menerapkan logika ekstraksi yang serupa.
-2. **Bagaimana jika berkas saya tidak memiliki tema yang diterapkan?**
-   - Kode akan menunjukkan tidak adanya informasi tema dengan menampilkan pesan default seperti "Tema tidak memiliki Warna Latar Depan yang ditentukan."
-3. **Apakah Aspose.Cells untuk .NET kompatibel dengan semua versi file Excel?**
-   - Ya, ini mendukung berbagai format Excel termasuk XLSX dan XLSB.
-4. **Bagaimana cara menangani kesalahan selama ekstraksi tema?**
-   - Terapkan blok try-catch di sekitar kode Anda untuk mengelola pengecualian dengan baik.
-5. **Di mana saya dapat menemukan informasi lebih lanjut tentang Aspose.Cells untuk .NET?**
-   - Periksa dokumentasi resmi: [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/).
+
+**Bisakah saya mengekstrak data tema dari beberapa buku kerja sekaligus?**  
+Ya, Anda dapat mengulangi kumpulan objek buku kerja dan menerapkan logika ekstraksi yang serupa.
+
+**Bagaimana jika berkas saya tidak memiliki tema yang diterapkan?**  
+Kode akan menunjukkan tidak adanya informasi tema dengan menampilkan pesan default seperti "Tema tidak memiliki Warna Latar Depan yang ditentukan."
+
+**Apakah Aspose.Cells untuk .NET kompatibel dengan semua versi file Excel?**  
+Ya, ini mendukung berbagai format Excel termasuk XLSX dan XLSB.
+
+**Bagaimana cara menangani kesalahan selama ekstraksi tema?**  
+Terapkan blok try-catch di sekitar kode Anda untuk mengelola pengecualian dengan baik.
+
+**Di mana saya dapat menemukan informasi lebih lanjut tentang Aspose.Cells untuk .NET?**  
+Periksa dokumentasi resmi: [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/).
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

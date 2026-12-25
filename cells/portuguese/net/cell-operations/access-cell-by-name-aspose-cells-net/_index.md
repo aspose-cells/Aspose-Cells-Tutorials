@@ -135,20 +135,20 @@ Explore recursos mais avançados do Aspose.Cells ou integre a biblioteca em proj
 
 ## Seção de perguntas frequentes (H2)
 
-1. **Posso acessar várias células pelo nome ao mesmo tempo?**
-   - Sim, use métodos como `Cells.GetByName("CellName")` para recuperar uma coleção de células nomeadas.
+**Posso acessar várias células pelo nome ao mesmo tempo?**  
+Sim, use métodos como `Cells.GetByName("CellName")` para recuperar uma coleção de células nomeadas.
 
-2. **E se o nome da célula não existir?**
-   - Manipule exceções ou verifique valores nulos para evitar erros de tempo de execução.
+**E se o nome da célula não existir?**  
+Manipule exceções ou verifique valores nulos para evitar erros de tempo de execução.
 
-3. **Como lidar com arquivos grandes do Excel de forma eficiente?**
-   - Use técnicas de streaming e processamento em lote, conforme descrito na seção de considerações de desempenho.
+**Como lidar com arquivos grandes do Excel de forma eficiente?**  
+Use técnicas de streaming e processamento em lote, conforme descrito na seção de considerações de desempenho.
 
-4. **O Aspose.Cells é gratuito para uso indefinido?**
-   - Uma versão de teste está disponível; no entanto, é necessária uma licença para uso a longo prazo sem limitações.
+**O Aspose.Cells é gratuito para uso indefinido?**  
+Uma versão de teste está disponível; no entanto, é necessária uma licença para uso a longo prazo sem limitações.
 
-5. **O Aspose.Cells pode ser usado com outras linguagens de programação?**
-   - Sim, ele suporta diversas plataformas e linguagens, incluindo Java, C++ e Python.
+**O Aspose.Cells pode ser usado com outras linguagens de programação?**  
+Sim, ele suporta diversas plataformas e linguagens, incluindo Java, C++ e Python.
 
 ## Recursos
 

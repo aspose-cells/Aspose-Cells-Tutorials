@@ -182,16 +182,21 @@ Bằng cách triển khai Aspose.Cells for Java, bạn có thể quản lý hi�
 Sẵn sàng đưa các dự án Java của bạn lên một tầm cao mới? Hãy thử triển khai các giải pháp này ngay hôm nay và xem sự khác biệt mà chúng tạo ra trong việc xử lý dữ liệu của bạn!
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Cells for Java được sử dụng để làm gì?**
-   - Đây là thư viện được thiết kế để tạo, sửa đổi và chuyển đổi các tệp Excel trong các ứng dụng Java.
-2. **Làm thế nào để xử lý các bảng tính lớn bằng Aspose.Cells?**
-   - Tối ưu hóa việc sử dụng bộ nhớ bằng cách xử lý dữ liệu thành các phần nhỏ hơn hoặc tăng kích thước heap JVM.
-3. **Tôi có thể sử dụng Aspose.Cells mà không cần mua giấy phép không?**
-   - Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí để khám phá các chức năng của nó, nhưng cần phải mua để sử dụng cho mục đích thương mại lâu dài.
-4. **Làm thế nào để xóa các khoảng trắng thừa khỏi HTML bằng Java?**
-   - Sử dụng `HtmlLoadOptions` và thiết lập `deleteRedundantSpaces(true)` khi tải nội dung HTML của bạn vào Sổ làm việc Aspose.Cells.
-5. **Việc tự động điều chỉnh cột có ảnh hưởng đến hiệu suất không?**
-   - Tính năng tự động điều chỉnh có thể tốn nhiều tài nguyên đối với các tập dữ liệu lớn, vì vậy hãy sử dụng nó một cách thận trọng dựa trên kích thước dữ liệu của bạn.
+
+**Aspose.Cells for Java được sử dụng để làm gì?**  
+Đây là thư viện được thiết kế để tạo, sửa đổi và chuyển đổi các tệp Excel trong các ứng dụng Java.
+
+**Làm thế nào để xử lý các bảng tính lớn bằng Aspose.Cells?**  
+Tối ưu hóa việc sử dụng bộ nhớ bằng cách xử lý dữ liệu thành các phần nhỏ hơn hoặc tăng kích thước heap JVM.
+
+**Tôi có thể sử dụng Aspose.Cells mà không cần mua giấy phép không?**  
+Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí để khám phá các chức năng của nó, nhưng cần phải mua để sử dụng cho mục đích thương mại lâu dài.
+
+**Làm thế nào để xóa các khoảng trắng thừa khỏi HTML bằng Java?**  
+Sử dụng `HtmlLoadOptions` và thiết lập `deleteRedundantSpaces(true)` khi tải nội dung HTML của bạn vào Sổ làm việc Aspose.Cells.
+
+**Việc tự động điều chỉnh cột có ảnh hưởng đến hiệu suất không?**  
+Tính năng tự động điều chỉnh có thể tốn nhiều tài nguyên đối với các tập dữ liệu lớn, vì vậy hãy sử dụng nó một cách thận trọng dựa trên kích thước dữ liệu của bạn.
 
 ## Tài nguyên
 - [Tài liệu Java Aspose.Cells](https://reference.aspose.com/cells/java/)

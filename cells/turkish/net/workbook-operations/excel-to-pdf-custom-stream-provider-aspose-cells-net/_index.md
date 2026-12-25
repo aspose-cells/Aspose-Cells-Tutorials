@@ -180,20 +180,20 @@ Artık sağlam bir temeliniz olduğuna göre, neden bu çözümü projelerinizde
 
 ## SSS Bölümü
 
-1. **Nedir? `IStreamProvider` Aspose.Cells'de mi?**
-   - Belge dönüştürme sırasında dış kaynakları yönetmek için kullanılan bir arayüzdür.
+**Nedir? `IStreamProvider` Aspose.Cells'de mi?**  
+Belge dönüştürme sırasında dış kaynakları yönetmek için kullanılan bir arayüzdür.
 
-2. **Bu yöntemi Excel dışındaki dosyalarda da kullanabilir miyim?**
-   - Burada öncelikli odak noktası Excel'dir, ancak kavram desteklenen diğer formatlara da uyarlanabilir.
+**Bu yöntemi Excel dışındaki dosyalarda da kullanabilir miyim?**  
+Burada öncelikli odak noktası Excel'dir, ancak kavram desteklenen diğer formatlara da uyarlanabilir.
 
-3. **Akışlardaki büyük resim dosyalarını nasıl işlerim?**
-   - Bellek kullanımını optimize etmek için görüntüleri yerleştirmeden önce sıkıştırmayı düşünün.
+**Akışlardaki büyük resim dosyalarını nasıl işlerim?**  
+Bellek kullanımını optimize etmek için görüntüleri yerleştirmeden önce sıkıştırmayı düşünün.
 
-4. **Uygulama sırasında bazı yaygın hatalar nelerdir? `IStreamProvider`?**
-   - Yaygın sorunlar arasında yanlış yol tanımlamaları ve akış işlemleri sırasında işlenmeyen istisnalar yer alır.
+**Uygulama sırasında bazı yaygın hatalar nelerdir? `IStreamProvider`?**  
+Yaygın sorunlar arasında yanlış yol tanımlamaları ve akış işlemleri sırasında işlenmeyen istisnalar yer alır.
 
-5. **Aspose.Cells for .NET hakkında daha fazla kaynağı nerede bulabilirim?**
-   - Ziyaret edin [Aspose belgeleri](https://reference.aspose.com/cells/net/) kapsamlı kılavuzlar ve API referansları için.
+**Aspose.Cells for .NET hakkında daha fazla kaynağı nerede bulabilirim?**  
+Ziyaret edin [Aspose belgeleri](https://reference.aspose.com/cells/net/) kapsamlı kılavuzlar ve API referansları için.
 
 ## Kaynaklar
 

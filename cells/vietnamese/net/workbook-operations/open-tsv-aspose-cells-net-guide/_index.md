@@ -112,20 +112,21 @@ Bạn đã học cách mở và quản lý các tệp TSV bằng Aspose.Cells ch
 Sẵn sàng nâng cao kỹ năng quản lý dữ liệu của bạn? Hãy thử triển khai giải pháp này ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp
-1. **Cách tốt nhất để xử lý các tệp TSV lớn bằng Aspose.Cells là gì?**
-   - Sử dụng tính năng tải và dỡ tải theo luồng để quản lý bộ nhớ hiệu quả.
 
-2. **Tôi có thể chuyển đổi tệp TSV sang định dạng khác bằng Aspose.Cells không?**
-   - Có, sau khi tải xong, bạn có thể lưu ở nhiều định dạng khác nhau như XLSX hoặc CSV.
+**Cách tốt nhất để xử lý các tệp TSV lớn bằng Aspose.Cells là gì?**  
+Sử dụng tính năng tải và dỡ tải theo luồng để quản lý bộ nhớ hiệu quả.
 
-3. **Tôi có cần giấy phép sử dụng tất cả tính năng của Aspose.Cells không?**
-   - Giấy phép tạm thời bao gồm đầy đủ chức năng trong thời gian dùng thử; cần mua để sử dụng lâu dài.
+**Tôi có thể chuyển đổi tệp TSV sang định dạng khác bằng Aspose.Cells không?**  
+Có, sau khi tải xong, bạn có thể lưu ở nhiều định dạng khác nhau như XLSX hoặc CSV.
 
-4. **Tôi có được hỗ trợ nếu gặp vấn đề không?**
-   - Vâng, hãy ghé thăm [Hỗ trợ Aspose](https://forum.aspose.com/c/cells/9) để được hỗ trợ.
+**Tôi có cần giấy phép sử dụng tất cả tính năng của Aspose.Cells không?**  
+Giấy phép tạm thời bao gồm đầy đủ chức năng trong thời gian dùng thử; cần mua để sử dụng lâu dài.
 
-5. **Làm thế nào để xử lý các ký tự đặc biệt trong tệp TSV bằng Aspose.Cells?**
-   - Đảm bảo tùy chọn tải của bạn được cấu hình để diễn giải mã hóa ký tự một cách chính xác.
+**Tôi có được hỗ trợ nếu gặp vấn đề không?**  
+Vâng, hãy ghé thăm [Hỗ trợ Aspose](https://forum.aspose.com/c/cells/9) để được hỗ trợ.
+
+**Làm thế nào để xử lý các ký tự đặc biệt trong tệp TSV bằng Aspose.Cells?**  
+Đảm bảo tùy chọn tải của bạn được cấu hình để diễn giải mã hóa ký tự một cách chính xác.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/)

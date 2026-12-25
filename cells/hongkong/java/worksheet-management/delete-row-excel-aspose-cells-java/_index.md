@@ -136,16 +136,20 @@ workbook.save(dataDir + "DeleteARow_out.xls");
 
 ## 常見問題部分
 
-1. **如何安裝 Aspose.Cells for Java？**
-   - 使用 Maven/Gradle 依賴管理，如設定部分所示。
-2. **我可以一次刪除多行嗎？**
-   - 是的，透過指定更高的 `totalRows` 參數 `deleteRows()` 方法。
-3. **設定有什麼影響 `updateReference` 為假？**
-   - 儲存格引用將不會更新；如果處理不當，可能會導致公式損壞。
-4. **文件操作過程中出現異常如何處理？**
-   - 使用 try-catch 區塊來管理檔案載入/儲存過程中的潛在錯誤。
-5. **Aspose.Cells for Java 適合大型 Excel 檔案嗎？**
-   - 是的，透過適當的記憶體管理和效能考慮。
+**如何安裝 Aspose.Cells for Java？**  
+使用 Maven/Gradle 依賴管理，如設定部分所示。
+
+**我可以一次刪除多行嗎？**  
+是的，透過指定更高的 `totalRows` 參數 `deleteRows()` 方法。
+
+**設定有什麼影響 `updateReference` 為假？**  
+儲存格引用將不會更新；如果處理不當，可能會導致公式損壞。
+
+**文件操作過程中出現異常如何處理？**  
+使用 try-catch 區塊來管理檔案載入/儲存過程中的潛在錯誤。
+
+**Aspose.Cells for Java 適合大型 Excel 檔案嗎？**  
+是的，透過適當的記憶體管理和效能考慮。
 
 ## 資源
 - [Aspose.Cells for Java文檔](https://reference.aspose.com/cells/java/)

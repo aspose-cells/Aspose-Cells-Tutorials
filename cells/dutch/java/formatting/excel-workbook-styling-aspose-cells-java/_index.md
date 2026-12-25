@@ -151,20 +151,21 @@ In deze tutorial hebben we onderzocht hoe je Aspose.Cells Java kunt gebruiken vo
 **Volgende stappen**Probeer deze functies te implementeren in een echt project of experimenteer met de extra stijlopties die beschikbaar zijn in Aspose.Cells.
 
 ## FAQ-sectie
-1. **Wat is het primaire gebruik van Aspose.Cells voor Java?**
-   - Het wordt gebruikt voor het programmatisch maken, bewerken en opmaken van Excel-bestanden.
 
-2. **Kan ik stijlen op hele werkbladen toepassen?**
-   - Ja, u kunt stijlen toepassen op specifieke bereiken of hele vellen.
+**Wat is het primaire gebruik van Aspose.Cells voor Java?**  
+Het wordt gebruikt voor het programmatisch maken, bewerken en opmaken van Excel-bestanden.
 
-3. **Hoe ga ik om met grote datasets met Aspose.Cells?**
-   - Optimaliseer uw gegevens door ze in delen te beheren en het geheugen efficiënt te beheren.
+**Kan ik stijlen op hele werkbladen toepassen?**  
+Ja, u kunt stijlen toepassen op specifieke bereiken of hele vellen.
 
-4. **Is het mogelijk om opgemaakte Excel-bestanden naar andere formaten te exporteren?**
-   - Aspose.Cells ondersteunt export naar verschillende bestandsformaten, zoals PDF, CSV, etc.
+**Hoe ga ik om met grote datasets met Aspose.Cells?**  
+Optimaliseer uw gegevens door ze in delen te beheren en het geheugen efficiënt te beheren.
 
-5. **Wat zijn enkele veelvoorkomende problemen bij het stylen van cellen?**
-   - Zorg ervoor dat de stijlen correct zijn geconfigureerd met geldige eigenschappen en dat de randen/stijlen elkaar niet onverwacht overlappen.
+**Is het mogelijk om opgemaakte Excel-bestanden naar andere formaten te exporteren?**  
+Aspose.Cells ondersteunt export naar verschillende bestandsformaten, zoals PDF, CSV, etc.
+
+**Wat zijn enkele veelvoorkomende problemen bij het stylen van cellen?**  
+Zorg ervoor dat de stijlen correct zijn geconfigureerd met geldige eigenschappen en dat de randen/stijlen elkaar niet onverwacht overlappen.
 
 ## Bronnen
 - **Documentatie**: [Aspose.Cells Java-referentie](https://reference.aspose.com/cells/java/)

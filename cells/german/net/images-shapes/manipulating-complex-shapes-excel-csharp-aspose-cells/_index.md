@@ -142,16 +142,21 @@ Sie beherrschen nun den Zugriff auf nicht-primitive Formen mit Aspose.Cells für
 Bereit, tiefer einzutauchen? Versuchen Sie noch heute, diese Lösungen in Ihren Projekten zu implementieren!
 
 ## FAQ-Bereich
-1. **Was ist eine nicht-primitive Form in Excel?**
-   - Nicht-primitive Formen sind komplexe Grafiken, die über grundlegende geometrische Formen hinausgehen und komplizierte Designs ermöglichen.
-2. **Wie verarbeite ich große Excel-Dateien mit vielen Formen mit Aspose.Cells?**
-   - Optimieren Sie, indem Sie Formen in Stapeln verarbeiten und die Caching-Funktionen von Aspose nutzen.
-3. **Können nicht-primitive Formen bearbeitet werden, nachdem sie über Aspose.Cells aufgerufen wurden?**
-   - Ja, Sie können Eigenschaften wie Größe und Position ändern, sobald darauf zugegriffen wird.
-4. **Was soll ich tun, wenn meine Form nicht als nicht-primitiv erkannt wird?**
-   - Überprüfen Sie den Formtyp mit `AutoShapeType` und stellen Sie sicher, dass es in Excel richtig definiert ist.
-5. **Gibt es Einschränkungen beim Zugriff auf Formen mit Aspose.Cells?**
-   - Obwohl Aspose.Cells umfassend ist, bietet es möglicherweise nur eingeschränkte Unterstützung für sehr komplexe oder benutzerdefinierte Grafiken, die außerhalb von Standardtools erstellt wurden.
+
+**Was ist eine nicht-primitive Form in Excel?**  
+Nicht-primitive Formen sind komplexe Grafiken, die über grundlegende geometrische Formen hinausgehen und komplizierte Designs ermöglichen.
+
+**Wie verarbeite ich große Excel-Dateien mit vielen Formen mit Aspose.Cells?**  
+Optimieren Sie, indem Sie Formen in Stapeln verarbeiten und die Caching-Funktionen von Aspose nutzen.
+
+**Können nicht-primitive Formen bearbeitet werden, nachdem sie über Aspose.Cells aufgerufen wurden?**  
+Ja, Sie können Eigenschaften wie Größe und Position ändern, sobald darauf zugegriffen wird.
+
+**Was soll ich tun, wenn meine Form nicht als nicht-primitiv erkannt wird?**  
+Überprüfen Sie den Formtyp mit `AutoShapeType` und stellen Sie sicher, dass es in Excel richtig definiert ist.
+
+**Gibt es Einschränkungen beim Zugriff auf Formen mit Aspose.Cells?**  
+Obwohl Aspose.Cells umfassend ist, bietet es möglicherweise nur eingeschränkte Unterstützung für sehr komplexe oder benutzerdefinierte Grafiken, die außerhalb von Standardtools erstellt wurden.
 
 ## Ressourcen
 - [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/)

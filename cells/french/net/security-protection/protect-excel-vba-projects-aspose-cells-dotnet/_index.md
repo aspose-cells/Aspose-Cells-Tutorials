@@ -117,16 +117,21 @@ En suivant ce guide, vous avez appris à sécuriser vos projets Excel VBA avec A
 Envisagez d'explorer les fonctionnalités supplémentaires d'Aspose.Cells, telles que la manipulation des données, les capacités de formatage et des options de sécurité renforcées. Cela vous permettra de créer des solutions Excel sophistiquées avec une protection et des fonctionnalités améliorées.
 
 ## Section FAQ
-1. **Quel est le principal cas d’utilisation de la protection des projets VBA dans Excel ?**
-   - Sécurisation de la logique métier et des calculs propriétaires pour empêcher tout accès ou modification non autorisé.
-2. **Puis-je supprimer ultérieurement la protection par mot de passe d’un projet VBA ?**
-   - Oui, vous pouvez modifier le code pour supprimer la protection si nécessaire.
-3. **Aspose.Cells prend-il en charge d’autres formats de fichiers en plus d’Excel ?**
-   - Oui, il prend en charge divers formats de feuilles de calcul tels que CSV et les feuilles de calcul OpenOffice.
-4. **Existe-t-il une limite au nombre de classeurs que je peux traiter avec Aspose.Cells ?**
-   - La bibliothèque est optimisée pour gérer efficacement plusieurs fichiers ; cependant, les performances peuvent varier en fonction des ressources système.
-5. **Comment résoudre les problèmes d’installation avec Aspose.Cells ?**
-   - Assurez-vous que la dernière version du framework .NET est installée et vérifiez l’accès réseau aux référentiels NuGet si vous utilisez le Gestionnaire de packages.
+
+**Quel est le principal cas d’utilisation de la protection des projets VBA dans Excel ?**  
+Sécurisation de la logique métier et des calculs propriétaires pour empêcher tout accès ou modification non autorisé.
+
+**Puis-je supprimer ultérieurement la protection par mot de passe d’un projet VBA ?**  
+Oui, vous pouvez modifier le code pour supprimer la protection si nécessaire.
+
+**Aspose.Cells prend-il en charge d’autres formats de fichiers en plus d’Excel ?**  
+Oui, il prend en charge divers formats de feuilles de calcul tels que CSV et les feuilles de calcul OpenOffice.
+
+**Existe-t-il une limite au nombre de classeurs que je peux traiter avec Aspose.Cells ?**  
+La bibliothèque est optimisée pour gérer efficacement plusieurs fichiers ; cependant, les performances peuvent varier en fonction des ressources système.
+
+**Comment résoudre les problèmes d’installation avec Aspose.Cells ?**  
+Assurez-vous que la dernière version du framework .NET est installée et vérifiez l’accès réseau aux référentiels NuGet si vous utilisez le Gestionnaire de packages.
 
 ## Ressources
 - [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/)

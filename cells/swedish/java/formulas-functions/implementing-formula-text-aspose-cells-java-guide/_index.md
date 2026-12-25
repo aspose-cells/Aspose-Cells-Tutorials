@@ -155,20 +155,20 @@ Redo att ta dina kunskaper om automatisering av kalkylblad till nästa nivå? B�
 
 ## FAQ-sektion
 
-1. **Hur hanterar jag stora Excel-filer effektivt med Aspose.Cells?**
-   Optimera genom att endast läsa in nödvändiga kalkylblad och använda minneseffektiva datastrukturer.
+**Hur hanterar jag stora Excel-filer effektivt med Aspose.Cells?**  
+Optimera genom att endast läsa in nödvändiga kalkylblad och använda minneseffektiva datastrukturer.
 
-2. **Kan jag använda `FormulaText` för celler som innehåller matrisformler?**
-   Ja, `FormulaText` kan extrahera text från både encellsformler och matrisformler.
+**Kan jag använda `FormulaText` för celler som innehåller matrisformler?**  
+Ja, `FormulaText` kan extrahera text från både encellsformler och matrisformler.
 
-3. **Vilka är begränsningarna med att använda Aspose.Cells i Java?**
-   Även om det är kraftfullt, var medveten om licensrestriktioner om du distribuerar i stor skala utan att köpa en fullständig licens.
+**Vilka är begränsningarna med att använda Aspose.Cells i Java?**  
+Även om det är kraftfullt, var medveten om licensrestriktioner om du distribuerar i stor skala utan att köpa en fullständig licens.
 
-4. **Är det möjligt att modifiera formeltext programmatiskt?**
-   Ja, du kan ange formler som strängar, vilket möjliggör dynamisk generering och modifiering.
+**Är det möjligt att modifiera formeltext programmatiskt?**  
+Ja, du kan ange formler som strängar, vilket möjliggör dynamisk generering och modifiering.
 
-5. **Hur säkerställer jag kompatibilitet med olika Excel-versioner?**
-   Aspose.Cells stöder flera Excel-format; verifiera specifikt versionsstöd genom dokumentationen.
+**Hur säkerställer jag kompatibilitet med olika Excel-versioner?**  
+Aspose.Cells stöder flera Excel-format; verifiera specifikt versionsstöd genom dokumentationen.
 
 ## Resurser
 - [Aspose.Cells Java-dokumentation](https://reference.aspose.com/cells/java/)

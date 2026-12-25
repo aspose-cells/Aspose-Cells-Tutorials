@@ -136,20 +136,21 @@ Siguiendo esta guía, ha aprendido a integrar controles de botones interactivos 
 ¿Listo para probarlo? ¡Implementa estas técnicas en tus proyectos y experimenta el poder de las funciones automatizadas de Excel!
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.Cells para .NET?** 
-   Una biblioteca que permite a los desarrolladores crear, modificar y convertir archivos de Excel mediante programación.
 
-2. **¿Cómo instalo Aspose.Cells para .NET?**
-   Utilice el Administrador de paquetes NuGet o la CLI de .NET como se muestra en este tutorial.
+**¿Qué es Aspose.Cells para .NET?**  
+Una biblioteca que permite a los desarrolladores crear, modificar y convertir archivos de Excel mediante programación.
 
-3. **¿Puedo usar botones en Excel sin conocimientos de programación?**
-   Si bien Aspose.Cells requiere algo de codificación, permite una automatización poderosa que puede ser utilizada por cualquier persona dispuesta a aprender conceptos básicos de C#.
+**¿Cómo instalo Aspose.Cells para .NET?**  
+Utilice el Administrador de paquetes NuGet o la CLI de .NET como se muestra en este tutorial.
 
-4. **¿Cuáles son algunos problemas comunes al agregar controles de botones?**
-   Asegúrese de que la ruta para guardar archivos sea correcta y que las fuentes o los recursos estén disponibles en su sistema.
+**¿Puedo usar botones en Excel sin conocimientos de programación?**  
+Si bien Aspose.Cells requiere algo de codificación, permite una automatización poderosa que puede ser utilizada por cualquier persona dispuesta a aprender conceptos básicos de C#.
 
-5. **¿Dónde puedo encontrar más recursos sobre Aspose.Cells?**
-   Visita el [Documentación de Aspose](https://reference.aspose.com/cells/net/) para guías detalladas y referencias API.
+**¿Cuáles son algunos problemas comunes al agregar controles de botones?**  
+Asegúrese de que la ruta para guardar archivos sea correcta y que las fuentes o los recursos estén disponibles en su sistema.
+
+**¿Dónde puedo encontrar más recursos sobre Aspose.Cells?**  
+Visita el [Documentación de Aspose](https://reference.aspose.com/cells/net/) para guías detalladas y referencias API.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/cells/net/)

@@ -130,16 +130,21 @@ workbook.Save("output-file-path.pdf", pdfSaveOptions);
 嘗試其他功能（例如圖表導出或轉換期間的公式計算），以進一步增強您的應用程式。
 
 ## 常見問題部分
-1. **什麼是 Aspose.Cells？**
-   - .NET 中用於電子表格操作的強大庫，無需 Microsoft Office 即可處理 Excel 文件。
-2. **我可以在沒有安裝完整 Excel 套件的情況下將 Excel 檔案轉換為 PDF 嗎？**
-   - 是的，Aspose.Cells 允許以程式設計方式處理 Excel 文件，而無需在您的機器上安裝 Excel。
-3. **轉換期間如何處理大型資料集？**
-   - 使用高效的記憶體管理技術和批次以獲得最佳效能。
-4. **我可以轉換的頁面數量有限制嗎？**
-   - 沒有固有的限制，但要考慮非常大文件的資源限制。
-5. **Aspose.Cells 可以在雲端應用程式中使用嗎？**
-   - 是的，Aspose 提供可無縫整合到基於雲端的工作流程的雲端 API。
+
+**什麼是 Aspose.Cells？**  
+.NET 中用於電子表格操作的強大庫，無需 Microsoft Office 即可處理 Excel 文件。
+
+**我可以在沒有安裝完整 Excel 套件的情況下將 Excel 檔案轉換為 PDF 嗎？**  
+是的，Aspose.Cells 允許以程式設計方式處理 Excel 文件，而無需在您的機器上安裝 Excel。
+
+**轉換期間如何處理大型資料集？**  
+使用高效的記憶體管理技術和批次以獲得最佳效能。
+
+**我可以轉換的頁面數量有限制嗎？**  
+沒有固有的限制，但要考慮非常大文件的資源限制。
+
+**Aspose.Cells 可以在雲端應用程式中使用嗎？**  
+是的，Aspose 提供可無縫整合到基於雲端的工作流程的雲端 API。
 
 ## 資源
 - [Aspose.Cells .NET文檔](https://reference.aspose.com/cells/net/)

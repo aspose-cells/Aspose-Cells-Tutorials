@@ -198,20 +198,20 @@ wb.save(outDir + "/outputInlineCharts.html", options);
 
 ## 常見問題部分
 
-1. **如何使用 Aspose.Cells 處理大型 Excel 檔案？**  
-   使用串流 API 或分塊處理資料來有效管理記憶體。
+**如何使用 Aspose.Cells 處理大型 Excel 檔案？**  
+使用串流 API 或分塊處理資料來有效管理記憶體。
 
-2. **我可以一次匯出多個工作表嗎？**  
-   是的，迭代 `WorksheetCollection` 並單獨套用設定。
+**我可以一次匯出多個工作表嗎？**  
+是的，迭代 `WorksheetCollection` 並單獨套用設定。
 
-3. **如果我的列印區域匯出不正確，我該怎麼辦？**  
-   在儲存之前，請仔細檢查範圍語法並確保其設定正確。
+**如果我的列印區域匯出不正確，我該怎麼辦？**  
+在儲存之前，請仔細檢查範圍語法並確保其設定正確。
 
-4. **Aspose.Cells 是否與所有 Excel 格式相容？**  
-   是的，它支援各種格式，如 XLS、XLSX、CSV 等。
+**Aspose.Cells 是否與所有 Excel 格式相容？**  
+是的，它支援各種格式，如 XLS、XLSX、CSV 等。
 
-5. **在哪裡可以找到 Aspose.Cells Java 的更多範例？**  
-   訪問 [官方文檔](https://reference.aspose.com/cells/java/) 或探索他們的程式碼範例 [GitHub 儲存庫](https://github。com/aspose-cells/Aspose.Cells-for-Java).
+**在哪裡可以找到 Aspose.Cells Java 的更多範例？**  
+訪問 [官方文檔](https://reference.aspose.com/cells/java/) 或探索他們的程式碼範例 [GitHub 儲存庫](https://github。com/aspose-cells/Aspose.Cells-for-Java).
 
 ## 資源
 

@@ -134,17 +134,22 @@ System.out.println("PDF Creation Time successfully.");
 为了进一步探索，请考虑深入研究 Aspose.Cells 提供的其他转换选项或探索其使用 PDF 和电子表格的功能。
 
 ## 常见问题解答部分
-1. **将 Excel 转换为 HTML 时常见的问题有哪些？**
-   - 确保所有文件路径正确。
-   - 验证是否已为图像启用 Base64 编码。
-2. **我可以将此方法用于大型数据集吗？**
-   - 是的，但请考虑优化内存使用和处理时间。
-3. **如何将图表作为图像嵌入到 HTML 输出中？**
-   - 使用 `setExportImagesAsBase64(true)` 以确保图表正确嵌入。
-4. **如果我转换的 HTML 无法在浏览器中正确显示怎么办？**
-   - 检查您的 HtmlSaveOptions 设置是否符合浏览器的要求。
-5. **有没有办法自定义输出 HTML 中图像的外观？**
-   - 在生成的 HTML 文件中使用 CSS 进行自定义以调整样式和布局。
+
+**将 Excel 转换为 HTML 时常见的问题有哪些？**  
+确保所有文件路径正确。
+- 验证是否已为图像启用 Base64 编码。
+
+**我可以将此方法用于大型数据集吗？**  
+是的，但请考虑优化内存使用和处理时间。
+
+**如何将图表作为图像嵌入到 HTML 输出中？**  
+使用 `setExportImagesAsBase64(true)` 以确保图表正确嵌入。
+
+**如果我转换的 HTML 无法在浏览器中正确显示怎么办？**  
+检查您的 HtmlSaveOptions 设置是否符合浏览器的要求。
+
+**有没有办法自定义输出 HTML 中图像的外观？**  
+在生成的 HTML 文件中使用 CSS 进行自定义以调整样式和布局。
 
 ## 资源
 - **文档**： [Aspose.Cells Java参考](https://reference.aspose.com/cells/java/)

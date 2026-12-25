@@ -144,16 +144,21 @@ Ezzel az oktatóanyaggal megtanultad, hogyan tölthetsz be egy Excel-munkafüzet
 Készen állsz arra, hogy ezeket a készségeket a gyakorlatban is alkalmazd? Alkalmazd ezt a megoldást a projektjeidben, és tapasztald meg az Excel automatizálásának erejét!
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells Java-hoz?**
-   - Egy hatékony függvénykönyvtár, amely lehetővé teszi az Excel fájlok programozott kezelését Java alkalmazásokban.
-2. **Hogyan telepíthetem az Aspose.Cells-t Maven vagy Gradle használatával?**
-   - A függőségi konfigurációkkal kapcsolatban lásd a fenti beállítási részt.
-3. **Alkalmazhatók a megosztott képletek bármilyen tartományméretre?**
-   - Igen, de győződjön meg arról, hogy a rendszer erőforrásai elegendőek a nagy tartományokhoz.
-4. **Milyen fájlformátumokat támogat az Aspose.Cells?**
-   - Számos Excel formátumot támogat, beleértve az XLSX-et, a CSV-t és egyebeket.
-5. **Hol találok további dokumentációt az Aspose.Cells-ről?**
-   - Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/java/) átfogó útmutatókért és API-referenciákért.
+
+**Mi az Aspose.Cells Java-hoz?**  
+Egy hatékony függvénykönyvtár, amely lehetővé teszi az Excel fájlok programozott kezelését Java alkalmazásokban.
+
+**Hogyan telepíthetem az Aspose.Cells-t Maven vagy Gradle használatával?**  
+A függőségi konfigurációkkal kapcsolatban lásd a fenti beállítási részt.
+
+**Alkalmazhatók a megosztott képletek bármilyen tartományméretre?**  
+Igen, de győződjön meg arról, hogy a rendszer erőforrásai elegendőek a nagy tartományokhoz.
+
+**Milyen fájlformátumokat támogat az Aspose.Cells?**  
+Számos Excel formátumot támogat, beleértve az XLSX-et, a CSV-t és egyebeket.
+
+**Hol találok további dokumentációt az Aspose.Cells-ről?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/java/) átfogó útmutatókért és API-referenciákért.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Cells Java referencia](https://reference.aspose.com/cells/java/)

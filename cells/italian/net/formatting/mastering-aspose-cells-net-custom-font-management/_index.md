@@ -148,16 +148,20 @@ Hai imparato come impostare cartelle di font personalizzate e gestire la sostitu
 
 ## Sezione FAQ
 
-1. **Cosa succede se i miei font personalizzati non vengono caricati?**
-   - Assicurarsi che le directory dei font siano specificate correttamente e siano accessibili.
-2. **Posso sostituire più font contemporaneamente?**
-   - Sì, usa `SetFontSubstitutes` con una serie di alternative.
-3. **L'utilizzo di molte cartelle di font influisce sulle prestazioni?**
-   - Per prestazioni ottimali, ridurre al minimo il numero di directory.
-4. **Come posso gestire i problemi di licenza durante lo sviluppo?**
-   - Richiedi una licenza temporanea per sfruttare appieno le funzionalità di Aspose.Cells.
-5. **Posso gestire i font nelle applicazioni che utilizzano solo la memoria?**
-   - Sì, usa `MemoryFontSource` per caricare i font direttamente dalla memoria.
+**Cosa succede se i miei font personalizzati non vengono caricati?**  
+Assicurarsi che le directory dei font siano specificate correttamente e siano accessibili.
+
+**Posso sostituire più font contemporaneamente?**  
+Sì, usa `SetFontSubstitutes` con una serie di alternative.
+
+**L'utilizzo di molte cartelle di font influisce sulle prestazioni?**  
+Per prestazioni ottimali, ridurre al minimo il numero di directory.
+
+**Come posso gestire i problemi di licenza durante lo sviluppo?**  
+Richiedi una licenza temporanea per sfruttare appieno le funzionalità di Aspose.Cells.
+
+**Posso gestire i font nelle applicazioni che utilizzano solo la memoria?**  
+Sì, usa `MemoryFontSource` per caricare i font direttamente dalla memoria.
 
 ## Risorse
 - [Documentazione](https://reference.aspose.com/cells/net/)

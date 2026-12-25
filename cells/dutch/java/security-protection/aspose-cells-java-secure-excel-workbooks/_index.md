@@ -140,13 +140,18 @@ Bij gebruik van Aspose.Cells voor Java:
 In deze tutorial heb je geleerd hoe je je Excel-werkmappen kunt beveiligen met Aspose.Cells voor Java. Door wachtwoordbeveiliging en encryptie toe te passen, kun je gevoelige informatie effectief beschermen. Overweeg om te experimenteren met andere functies van Aspose.Cells of integreer het in grotere applicaties om de mogelijkheden verder te verkennen. Veel plezier met coderen!
 
 ## FAQ-sectie
-1. **Wat is het doel van het instellen van een wachtwoord in een Excel-werkmap?**
-   - Als u een wachtwoord instelt, beperkt u de toegang tot de werkmap. Alleen geautoriseerde gebruikers kunnen de inhoud ervan openen en bekijken.
-2. **Hoe verbetert encryptie de beveiliging van werkboeken?**
-   - Met encryptie worden gegevens omgezet naar een formaat dat onleesbaar is zonder decryptiesleutel. Zo zijn de gegevens beschermd tegen ongeautoriseerde toegang, zelfs als de bestanden worden onderschept of gestolen.
-3. **Kan ik Aspose.Cells voor Java gebruiken in commerciële projecten?**
-   - Ja, Aspose.Cells kan commercieel worden gebruikt met de juiste licentie die is aangeschaft bij [Aspose](https://purchase.aspose.com/buy).
-4. **Wat moet ik doen als mijn werkmap na versleuteling niet wordt opgeslagen?**
-   - Zorg ervoor dat alle paden correct zijn opgegeven en dat u schrijfrechten hebt voor de uitvoermap.
-5. **Is Aspose.Cells compatibel met verschillende versies van Excel-bestanden?**
-   - Ja, Aspose.Cells ondersteunt een breed scala aan Excel-bestandsindelingen, inclusief oudere versies zoals `.xls` en nieuwere zoals `.xlsx`.
+
+**Wat is het doel van het instellen van een wachtwoord in een Excel-werkmap?**  
+Als u een wachtwoord instelt, beperkt u de toegang tot de werkmap. Alleen geautoriseerde gebruikers kunnen de inhoud ervan openen en bekijken.
+
+**Hoe verbetert encryptie de beveiliging van werkboeken?**  
+Met encryptie worden gegevens omgezet naar een formaat dat onleesbaar is zonder decryptiesleutel. Zo zijn de gegevens beschermd tegen ongeautoriseerde toegang, zelfs als de bestanden worden onderschept of gestolen.
+
+**Kan ik Aspose.Cells voor Java gebruiken in commerciële projecten?**  
+Ja, Aspose.Cells kan commercieel worden gebruikt met de juiste licentie die is aangeschaft bij [Aspose](https://purchase.aspose.com/buy).
+
+**Wat moet ik doen als mijn werkmap na versleuteling niet wordt opgeslagen?**  
+Zorg ervoor dat alle paden correct zijn opgegeven en dat u schrijfrechten hebt voor de uitvoermap.
+
+**Is Aspose.Cells compatibel met verschillende versies van Excel-bestanden?**  
+Ja, Aspose.Cells ondersteunt een breed scala aan Excel-bestandsindelingen, inclusief oudere versies zoals `.xls` en nieuwere zoals `.xlsx`.

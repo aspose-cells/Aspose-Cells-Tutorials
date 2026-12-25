@@ -122,16 +122,21 @@ Genom att följa den här guiden har du lärt dig hur du effektivt öppnar och m
 För att ytterligare förbättra dina möjligheter, utforska ytterligare funktioner i Aspose.Cells eller integrera det med andra system som databaser eller webbapplikationer. Möjligheterna är enorma!
 
 ## FAQ-sektion
-1. **Hur hanterar jag stora Excel-filer?** 
-   Överväg att bearbeta filen i bitar och använda Asposes optimerade metoder för att hantera stora datamängder.
-2. **Kan jag använda den här metoden för .xlsx-filer även?**
-   Ja, Aspose.Cells stöder båda `.xls` och `.xlsx` formaterar sömlöst.
-3. **Vad händer om min Excel-fil är låst av en annan process?**
-   Se till att inga andra program eller processer använder filen samtidigt för att undvika strömningsfel.
-4. **Finns det ett sätt att förhandsgranska sidbrytningar direkt i .NET-applikationer?**
-   Även om Aspose.Cells inte erbjuder direkt visualisering kan du aktivera `IsPageBreakPreview` för Excel-rendering i kompatibla visningsprogram.
-5. **Var kan jag hitta fler resurser om Aspose.Cells?**
-   Besök [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/) och supportforum för ytterligare vägledning.
+
+**Hur hanterar jag stora Excel-filer?**  
+Överväg att bearbeta filen i bitar och använda Asposes optimerade metoder för att hantera stora datamängder.
+
+**Kan jag använda den här metoden för .xlsx-filer även?**  
+Ja, Aspose.Cells stöder båda `.xls` och `.xlsx` formaterar sömlöst.
+
+**Vad händer om min Excel-fil är låst av en annan process?**  
+Se till att inga andra program eller processer använder filen samtidigt för att undvika strömningsfel.
+
+**Finns det ett sätt att förhandsgranska sidbrytningar direkt i .NET-applikationer?**  
+Även om Aspose.Cells inte erbjuder direkt visualisering kan du aktivera `IsPageBreakPreview` för Excel-rendering i kompatibla visningsprogram.
+
+**Var kan jag hitta fler resurser om Aspose.Cells?**  
+Besök [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/) och supportforum för ytterligare vägledning.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/cells/net/)

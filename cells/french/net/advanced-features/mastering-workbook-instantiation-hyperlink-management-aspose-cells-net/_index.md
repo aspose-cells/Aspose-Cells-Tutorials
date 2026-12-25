@@ -136,20 +136,20 @@ Explorez des fonctionnalités plus avancées dans le [Documentation d'Aspose.Cel
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'un classeur dans Aspose.Cells ?**
-   - UN `Workbook` représente un fichier Excel pouvant contenir plusieurs feuilles de calcul et entrées de données.
-   
-2. **Comment ajouter plus d’hyperliens à une feuille de calcul ?**
-   - Utilisez le `Hyperlinks.Add()` méthode avec différentes références de cellules et URL.
+**Qu'est-ce qu'un classeur dans Aspose.Cells ?**  
+UN `Workbook` représente un fichier Excel pouvant contenir plusieurs feuilles de calcul et entrées de données.
 
-3. **Puis-je modifier des classeurs existants au lieu d’en créer de nouveaux ?**
-   - Oui, chargez un classeur existant en utilisant `new Workbook("existingFile.xlsx")`.
+**Comment ajouter plus d’hyperliens à une feuille de calcul ?**  
+Utilisez le `Hyperlinks.Add()` méthode avec différentes références de cellules et URL.
 
-4. **Existe-t-il des limitations sur la longueur du texte des hyperliens dans Aspose.Cells ?**
-   - Il n'y a généralement pas de limite stricte, mais il est recommandé de garder les textes concis.
+**Puis-je modifier des classeurs existants au lieu d’en créer de nouveaux ?**  
+Oui, chargez un classeur existant en utilisant `new Workbook("existingFile.xlsx")`.
 
-5. **Quels sont les problèmes courants lors de l’enregistrement d’un classeur ?**
-   - Assurez-vous que toutes les manipulations de données sont terminées et que le répertoire de sortie est correctement spécifié.
+**Existe-t-il des limitations sur la longueur du texte des hyperliens dans Aspose.Cells ?**  
+Il n'y a généralement pas de limite stricte, mais il est recommandé de garder les textes concis.
+
+**Quels sont les problèmes courants lors de l’enregistrement d’un classeur ?**  
+Assurez-vous que toutes les manipulations de données sont terminées et que le répertoire de sortie est correctement spécifié.
 
 ## Ressources
 

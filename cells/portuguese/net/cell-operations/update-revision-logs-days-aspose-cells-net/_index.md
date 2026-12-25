@@ -141,20 +141,20 @@ Seguindo este guia, você aprendeu a gerenciar com eficiência os registros de r
 
 ## Seção de perguntas frequentes
 
-1. **E se eu encontrar erros ao salvar uma pasta de trabalho?**
-   - Certifique-se de que todos os caminhos estejam definidos corretamente e que as permissões permitam a gravação de arquivos.
+**E se eu encontrar erros ao salvar uma pasta de trabalho?**  
+Certifique-se de que todos os caminhos estejam definidos corretamente e que as permissões permitam a gravação de arquivos.
 
-2. **Como posso ajustar o número de dias dinamicamente?**
-   - Modificar `DaysPreservingHistory` com base na entrada do usuário ou em condições predefinidas.
+**Como posso ajustar o número de dias dinamicamente?**  
+Modificar `DaysPreservingHistory` com base na entrada do usuário ou em condições predefinidas.
 
-3. **É possível desabilitar completamente os logs de revisão?**
-   - Sim, configurando `DaysPreservingHistory` para 0, você efetivamente desabilita a preservação de log.
+**É possível desabilitar completamente os logs de revisão?**  
+Sim, configurando `DaysPreservingHistory` para 0, você efetivamente desabilita a preservação de log.
 
-4. **Posso aplicar esse recurso em processos em lote?**
-   - Com certeza! Isso pode ser integrado a scripts para processar várias pastas de trabalho.
+**Posso aplicar esse recurso em processos em lote?**  
+Com certeza! Isso pode ser integrado a scripts para processar várias pastas de trabalho.
 
-5. **Como lidar com arquivos grandes do Excel de forma eficiente?**
-   - Utilize os recursos do Aspose.Cells projetados para otimização de desempenho com conjuntos de dados abrangentes.
+**Como lidar com arquivos grandes do Excel de forma eficiente?**  
+Utilize os recursos do Aspose.Cells projetados para otimização de desempenho com conjuntos de dados abrangentes.
 
 ## Recursos
 

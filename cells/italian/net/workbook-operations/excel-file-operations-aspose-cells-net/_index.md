@@ -211,20 +211,20 @@ Seguendo questa guida, hai imparato come aprire, accedere, ordinare e salvare fi
 
 ## Sezione FAQ
 
-1. **Che cos'è Aspose.Cells per .NET?**
-   - Si tratta di una potente libreria che consente la manipolazione programmatica dei file Excel, offrendo funzionalità quali lettura, scrittura, modifica e conversione tra diversi formati.
+**Che cos'è Aspose.Cells per .NET?**  
+Si tratta di una potente libreria che consente la manipolazione programmatica dei file Excel, offrendo funzionalità quali lettura, scrittura, modifica e conversione tra diversi formati.
 
-2. **Come faccio a installare Aspose.Cells nel mio progetto?**
-   - Utilizzare NuGet Package Manager o .NET CLI per aggiungerlo come descritto in precedenza.
+**Come faccio a installare Aspose.Cells nel mio progetto?**  
+Utilizzare NuGet Package Manager o .NET CLI per aggiungerlo come descritto in precedenza.
 
-3. **Posso utilizzare Aspose.Cells per scopi commerciali?**
-   - Sì, ma è necessario acquistare una licenza per uso commerciale. È possibile acquistare una licenza di prova gratuita o temporanea per valutarne le funzionalità.
+**Posso utilizzare Aspose.Cells per scopi commerciali?**  
+Sì, ma è necessario acquistare una licenza per uso commerciale. È possibile acquistare una licenza di prova gratuita o temporanea per valutarne le funzionalità.
 
-4. **Aspose.Cells è compatibile con tutte le versioni di Excel?**
-   - Aspose.Cells supporta un'ampia gamma di formati Excel, tra cui XLSX, XLS e CSV.
+**Aspose.Cells è compatibile con tutte le versioni di Excel?**  
+Aspose.Cells supporta un'ampia gamma di formati Excel, tra cui XLSX, XLS e CSV.
 
-5. **Cosa devo fare se riscontro problemi di prestazioni?**
-   - Rivedi il tuo codice per un uso efficiente della memoria, considera l'ottimizzazione della logica di ordinamento o consulta il [Documentazione di Aspose](https://reference.aspose.com/cells/net/) per le migliori pratiche.
+**Cosa devo fare se riscontro problemi di prestazioni?**  
+Rivedi il tuo codice per un uso efficiente della memoria, considera l'ottimizzazione della logica di ordinamento o consulta il [Documentazione di Aspose](https://reference.aspose.com/cells/net/) per le migliori pratiche.
 
 ## Risorse
 

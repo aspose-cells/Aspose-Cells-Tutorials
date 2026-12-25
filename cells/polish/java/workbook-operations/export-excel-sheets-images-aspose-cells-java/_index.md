@@ -126,16 +126,22 @@ Pracując z dużymi zbiorami danych, należy wziąć pod uwagę następujące ws
 Opanowałeś już eksportowanie arkuszy Excela jako obrazów przy użyciu Aspose.Cells for Java. Ta umiejętność pozwala przekształcać złożone arkusze kalkulacyjne w wizualnie atrakcyjne obrazy, odpowiednie do prezentacji lub raportów. Kontynuuj eksplorację innych funkcji Aspose.Cells i rozważ integrację z innymi systemami w celu zwiększenia możliwości zarządzania danymi.
 Gotowy do wdrożenia tych rozwiązań w swoich projektach? Wypróbuj dostarczone fragmenty kodu i zapoznaj się z dalszą dokumentacją na [Strona dokumentacji Aspose](https://reference.aspose.com/cells/java/).
 ## Sekcja FAQ
-1. **Jak zmienić format obrazu z JPEG na PNG?**
-   - Modyfikować `setImageType(ImageType.PNG);` w konfiguracji opcji obrazu.
-2. **Czy mogę eksportować wiele arkuszy kalkulacyjnych do osobnych obrazów?**
-   - Tak, przejdź przez każdy arkusz roboczy za pomocą `getWorksheets().toArray()` renderować je pojedynczo.
-3. **Co zrobić, jeśli jakość eksportowanych przeze mnie obrazów jest niska?**
-   - Aby uzyskać lepszą przejrzystość, zwiększ ustawienia rozdzielczości.
-4. **Jak efektywnie obsługiwać duże pliki Excela za pomocą Aspose.Cells?**
-   - Rozważ ładowanie arkuszy pojedynczo lub skorzystaj z funkcji przesyłania strumieniowego, aby zarządzać wykorzystaniem pamięci.
-5. **Czy ten proces można zautomatyzować za pomocą skryptów wsadowych?**
-   - Tak, umieść kod Java w powłoce lub skryptach wsadowych w celu automatyzacji.
+
+**Jak zmienić format obrazu z JPEG na PNG?**  
+Modyfikować `setImageType(ImageType.PNG);` w konfiguracji opcji obrazu.
+
+**Czy mogę eksportować wiele arkuszy kalkulacyjnych do osobnych obrazów?**  
+Tak, przejdź przez każdy arkusz roboczy za pomocą `getWorksheets().toArray()` renderować je pojedynczo.
+
+**Co zrobić, jeśli jakość eksportowanych przeze mnie obrazów jest niska?**  
+Aby uzyskać lepszą przejrzystość, zwiększ ustawienia rozdzielczości.
+
+**Jak efektywnie obsługiwać duże pliki Excela za pomocą Aspose.Cells?**  
+Rozważ ładowanie arkuszy pojedynczo lub skorzystaj z funkcji przesyłania strumieniowego, aby zarządzać wykorzystaniem pamięci.
+
+**Czy ten proces można zautomatyzować za pomocą skryptów wsadowych?**  
+Tak, umieść kod Java w powłoce lub skryptach wsadowych w celu automatyzacji.
+
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/cells/java/)
 - [Pobierz Aspose.Cells](https://releases.aspose.com/cells/java/)

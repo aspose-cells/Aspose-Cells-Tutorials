@@ -152,16 +152,21 @@ Anda kini telah menguasai penerapan format Angka Desimal kustom di Java mengguna
 Siap untuk melangkah ke tahap berikutnya? Cobalah menerapkan fitur-fitur ini dalam proyek Anda dan lihat bagaimana fitur-fitur ini meningkatkan penanganan data!
 
 ## GYIK szekció
-1. **Untuk apa Aspose.Cells for Java digunakan?**
-   - Ini adalah pustaka yang hebat untuk mengelola berkas Excel, yang memungkinkan pemformatan dan manipulasi kompleks langsung dari aplikasi Java.
-2. **Bagaimana cara menyesuaikan format angka menggunakan Aspose.Cells?**
-   - Használd a `setCustom` metode pada gaya sel untuk menerapkan pola pemformatan seperti Excel tertentu.
-3. **Bisakah saya menyimpan data yang diformat dalam format PDF dengan Aspose.Cells?**
-   - Ya, dengan menyimpan buku kerja dengan `SaveFormat.PDF`.
-4. **Apa saja masalah umum saat menggunakan Aspose.Cells?**
-   - Masalah umum meliputi kesalahan konfigurasi ketergantungan dan sintaksis yang salah dalam format khusus.
-5. **Di mana saya dapat menemukan informasi lebih lanjut tentang Aspose.Cells?**
-   - Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/java/) átfogó útmutatókért és API-referenciákért.
+
+**Untuk apa Aspose.Cells for Java digunakan?**  
+Ini adalah pustaka yang hebat untuk mengelola berkas Excel, yang memungkinkan pemformatan dan manipulasi kompleks langsung dari aplikasi Java.
+
+**Bagaimana cara menyesuaikan format angka menggunakan Aspose.Cells?**  
+Használd a `setCustom` metode pada gaya sel untuk menerapkan pola pemformatan seperti Excel tertentu.
+
+**Bisakah saya menyimpan data yang diformat dalam format PDF dengan Aspose.Cells?**  
+Ya, dengan menyimpan buku kerja dengan `SaveFormat.PDF`.
+
+**Apa saja masalah umum saat menggunakan Aspose.Cells?**  
+Masalah umum meliputi kesalahan konfigurasi ketergantungan dan sintaksis yang salah dalam format khusus.
+
+**Di mana saya dapat menemukan informasi lebih lanjut tentang Aspose.Cells?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/java/) átfogó útmutatókért és API-referenciákért.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/java/)

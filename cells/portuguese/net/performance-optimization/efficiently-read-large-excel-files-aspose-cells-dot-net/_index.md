@@ -124,16 +124,21 @@ Seguindo este guia, você aprendeu a ler arquivos grandes do Excel com eficiênc
 Sinta-se à vontade para implementar esta solução em seus projetos e explorar todo o potencial do Aspose.Cells!
 
 ## Seção de perguntas frequentes
-1. **Como o Aspose.Cells lida com arquivos Excel muito grandes?**
-   - Ele usa configurações de memória otimizadas para carregar dados de forma eficiente sem sobrecarregar os recursos do sistema.
-2. **Quais são alguns problemas comuns ao ler arquivos grandes do Excel?**
-   - Os problemas podem incluir tempos de processamento lentos ou travamentos de aplicativos devido ao gerenciamento de memória insuficiente.
-3. **Posso usar o Aspose.Cells em um projeto comercial?**
-   - Sim, após adquirir a licença apropriada no site da Aspose.
-4. **É necessário descartar objetos manualmente ao usar o Aspose.Cells?**
-   - É uma boa prática ligar `Dispose()` em objetos para gerenciar a memória de forma eficaz.
-5. **Como posso melhorar ainda mais o desempenho ao trabalhar com arquivos grandes do Excel?**
-   - Considere carregar apenas dados essenciais e use a versão mais recente do Aspose.Cells para melhorias de eficiência.
+
+**Como o Aspose.Cells lida com arquivos Excel muito grandes?**  
+Ele usa configurações de memória otimizadas para carregar dados de forma eficiente sem sobrecarregar os recursos do sistema.
+
+**Quais são alguns problemas comuns ao ler arquivos grandes do Excel?**  
+Os problemas podem incluir tempos de processamento lentos ou travamentos de aplicativos devido ao gerenciamento de memória insuficiente.
+
+**Posso usar o Aspose.Cells em um projeto comercial?**  
+Sim, após adquirir a licença apropriada no site da Aspose.
+
+**É necessário descartar objetos manualmente ao usar o Aspose.Cells?**  
+É uma boa prática ligar `Dispose()` em objetos para gerenciar a memória de forma eficaz.
+
+**Como posso melhorar ainda mais o desempenho ao trabalhar com arquivos grandes do Excel?**  
+Considere carregar apenas dados essenciais e use a versão mais recente do Aspose.Cells para melhorias de eficiência.
 
 ## Recursos
 - **Documentação**: [Documentação do Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

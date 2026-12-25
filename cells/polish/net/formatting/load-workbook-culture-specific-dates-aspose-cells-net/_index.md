@@ -163,17 +163,18 @@ Kolejne kroki obejmują eksplorację większej liczby funkcji pakietu Aspose.Cel
 **Spróbuj wdrożyć to rozwiązanie** w swoim projekcie już dziś i przekonaj się, jak łatwo jest obsługiwać globalne zbiory danych!
 
 ## Sekcja FAQ
-1. **Co to jest `CultureInfo`?**
-   - Jest to klasa .NET zapewniająca specyficzne dla danej kultury informacje o formatowaniu, które są kluczowe dla analizy składniowej daty i godziny.
 
-2. **Czy mogę używać Aspose.Cells z innymi językami programowania?**
-   - Tak, Aspose.Cells obsługuje wiele platform i języków, w tym Java, Python itp.
+**Co to jest `CultureInfo`?**  
+Jest to klasa .NET zapewniająca specyficzne dla danej kultury informacje o formatowaniu, które są kluczowe dla analizy składniowej daty i godziny.
 
-3. **Jak obsługiwać różne ustawienia regionalne w Aspose.Cells?**
-   - Konfiguruj `CultureInfo` jak pokazano, aby zarządzać formatami daty specyficznymi dla ustawień regionalnych.
+**Czy mogę używać Aspose.Cells z innymi językami programowania?**  
+Tak, Aspose.Cells obsługuje wiele platform i języków, w tym Java, Python itp.
 
-4. **Czy istnieje limit liczby skoroszytów, które mogę przetwarzać jednocześnie?**
-   - Przetwarzanie dużych liczb powinno odbywać się za pomocą przetwarzania wsadowego i technik optymalizacji pamięci.
+**Jak obsługiwać różne ustawienia regionalne w Aspose.Cells?**  
+Konfiguruj `CultureInfo` jak pokazano, aby zarządzać formatami daty specyficznymi dla ustawień regionalnych.
 
-5. **Gdzie znajdę więcej materiałów na temat Aspose.Cells?**
-   - Odwiedź [oficjalna dokumentacja](https://reference.aspose.com/cells/net/) aby uzyskać kompleksowe przewodniki i odniesienia do API.
+**Czy istnieje limit liczby skoroszytów, które mogę przetwarzać jednocześnie?**  
+Przetwarzanie dużych liczb powinno odbywać się za pomocą przetwarzania wsadowego i technik optymalizacji pamięci.
+
+**Gdzie znajdę więcej materiałów na temat Aspose.Cells?**  
+Odwiedź [oficjalna dokumentacja](https://reference.aspose.com/cells/net/) aby uzyskać kompleksowe przewodniki i odniesienia do API.

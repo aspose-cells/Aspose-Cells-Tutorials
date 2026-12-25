@@ -127,20 +127,20 @@ Tente implementar essas etapas em seu próprio aplicativo .NET para aumentar sua
 
 ## Seção de perguntas frequentes
 
-1. **O que significa se um projeto VBA for assinado?**
-   - Um projeto VBA assinado indica que o código foi verificado digitalmente, garantindo integridade e confiabilidade de origem.
+**O que significa se um projeto VBA for assinado?**  
+Um projeto VBA assinado indica que o código foi verificado digitalmente, garantindo integridade e confiabilidade de origem.
 
-2. **Como posso automatizar a verificação de projetos VBA assinados?**
-   - Integre esta verificação ao seu processo de construção ou auditorias de segurança usando a API do Aspose.Cells.
+**Como posso automatizar a verificação de projetos VBA assinados?**  
+Integre esta verificação ao seu processo de construção ou auditorias de segurança usando a API do Aspose.Cells.
 
-3. **O Aspose.Cells pode manipular arquivos grandes do Excel com eficiência?**
-   - Sim, com o gerenciamento adequado de recursos, ele foi projetado para lidar com pastas de trabalho grandes de forma eficaz.
+**O Aspose.Cells pode manipular arquivos grandes do Excel com eficiência?**  
+Sim, com o gerenciamento adequado de recursos, ele foi projetado para lidar com pastas de trabalho grandes de forma eficaz.
 
-4. **É necessária uma licença para todos os recursos do Aspose.Cells?**
-   - Alguns recursos avançados exigem uma licença adquirida, mas muitas funcionalidades estão disponíveis no teste gratuito.
+**É necessária uma licença para todos os recursos do Aspose.Cells?**  
+Alguns recursos avançados exigem uma licença adquirida, mas muitas funcionalidades estão disponíveis no teste gratuito.
 
-5. **Como obtenho suporte se tiver problemas?**
-   - Visita [Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9) para obter assistência e dicas de solução de problemas.
+**Como obtenho suporte se tiver problemas?**  
+Visita [Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9) para obter assistência e dicas de solução de problemas.
 
 ## Recursos
 

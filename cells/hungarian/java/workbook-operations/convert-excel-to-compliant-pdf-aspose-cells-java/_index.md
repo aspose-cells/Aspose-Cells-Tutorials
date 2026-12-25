@@ -176,17 +176,17 @@ Készen állsz arra, hogy a tanultakat a gyakorlatba is átültesd? Próbáld ki
 
 ## GYIK szekció
 
-1. **Mit jelent a PDF/A megfelelőség?**
-   - PDF/A szabványnak való megfelelés biztosítja, hogy a dokumentumok megfeleljenek a hosszú távú megőrzés szabványainak, így alkalmasak archiválásra.
+**Mit jelent a PDF/A megfelelőség?**  
+PDF/A szabványnak való megfelelés biztosítja, hogy a dokumentumok megfeleljenek a hosszú távú megőrzés szabványainak, így alkalmasak archiválásra.
 
-2. **Konvertálhatok egyszerre több Excel fájlt az Aspose.Cells segítségével?**
-   - Igen, végigmehetsz egy Excel-fájlokból álló könyvtáron, és mindegyikre alkalmazhatsz hasonló konverziós logikát.
+**Konvertálhatok egyszerre több Excel fájlt az Aspose.Cells segítségével?**  
+Igen, végigmehetsz egy Excel-fájlokból álló könyvtáron, és mindegyikre alkalmazhatsz hasonló konverziós logikát.
 
-3. **Milyen gyakori problémák merülnek fel PDF-ek Aspose.Cells segítségével történő mentésekor?**
-   - Gyakori problémák közé tartoznak a helytelen fájlelérési utak vagy a helytelenül konfigurált mentési beállítások, amelyek hibákat okoznak a konvertálás során.
+**Milyen gyakori problémák merülnek fel PDF-ek Aspose.Cells segítségével történő mentésekor?**  
+Gyakori problémák közé tartoznak a helytelen fájlelérési utak vagy a helytelenül konfigurált mentési beállítások, amelyek hibákat okoznak a konvertálás során.
 
-4. **Hogyan kezelhetek nagy adathalmazokat Excelben az Aspose.Cells használatával?**
-   - Használjon streamelési API-kat és optimalizálja a memóriabeállításokat a jobb teljesítmény érdekében.
+**Hogyan kezelhetek nagy adathalmazokat Excelben az Aspose.Cells használatával?**  
+Használjon streamelési API-kat és optimalizálja a memóriabeállításokat a jobb teljesítmény érdekében.
 
-5. **Hol találok további információt a különböző PDF/A szabványokról?**
-   - Felfedezheted a [Nemzetközi Szabványügyi Szervezet (ISO)](https://www.iso.org/standards.html) weboldalán részletes dokumentációt talál a különböző PDF/A megfelelőségi szintekről.
+**Hol találok további információt a különböző PDF/A szabványokról?**  
+Felfedezheted a [Nemzetközi Szabványügyi Szervezet (ISO)](https://www.iso.org/standards.html) weboldalán részletes dokumentációt talál a különböző PDF/A megfelelőségi szintekről.

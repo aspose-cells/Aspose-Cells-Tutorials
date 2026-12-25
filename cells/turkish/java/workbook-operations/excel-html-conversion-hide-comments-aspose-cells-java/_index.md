@@ -135,16 +135,20 @@ Kütüphanenin potansiyelini daha fazla keşfetmek için Excel dosyalarında gra
 
 ## SSS Bölümü
 
-1. **Aspose.Cells ile büyük Excel çalışma kitaplarını nasıl işlerim?**
-   - Kullandıktan sonra nesneleri atmak gibi etkili bellek yönetimi tekniklerini kullanın.
-2. **Daha fazla HTML kaydetme seçeneğini özelleştirebilir miyim?**
-   - Evet, keşfet `HtmlSaveOptions` CSS stili ve meta etiketleri gibi ek yapılandırmalar için.
-3. **Excel dosyamda HTML'de korunması gereken formüller varsa ne yapmalıyım?**
-   - Dönüştürmeden önce çalışma kitabını değerlendirerek formül sonuçlarının görünür olduğundan emin olun.
-4. **Aspose.Cells için kalıcı lisansı nasıl alabilirim?**
-   - Ziyaret etmek [Aspose'un satın alma sayfası](https://purchase.aspose.com/buy) lisanslama seçeneklerini keşfetmek için.
-5. **Çıktı HTML dosyam tarayıcılarda düzgün görüntülenmezse ne olur?**
-   - Tarayıcı uyumluluğunu kontrol edin ve HTML kaydetme seçeneklerinizin uygun şekilde ayarlandığından emin olun.
+**Aspose.Cells ile büyük Excel çalışma kitaplarını nasıl işlerim?**  
+Kullandıktan sonra nesneleri atmak gibi etkili bellek yönetimi tekniklerini kullanın.
+
+**Daha fazla HTML kaydetme seçeneğini özelleştirebilir miyim?**  
+Evet, keşfet `HtmlSaveOptions` CSS stili ve meta etiketleri gibi ek yapılandırmalar için.
+
+**Excel dosyamda HTML'de korunması gereken formüller varsa ne yapmalıyım?**  
+Dönüştürmeden önce çalışma kitabını değerlendirerek formül sonuçlarının görünür olduğundan emin olun.
+
+**Aspose.Cells için kalıcı lisansı nasıl alabilirim?**  
+Ziyaret etmek [Aspose'un satın alma sayfası](https://purchase.aspose.com/buy) lisanslama seçeneklerini keşfetmek için.
+
+**Çıktı HTML dosyam tarayıcılarda düzgün görüntülenmezse ne olur?**  
+Tarayıcı uyumluluğunu kontrol edin ve HTML kaydetme seçeneklerinizin uygun şekilde ayarlandığından emin olun.
 
 ## Kaynaklar
 

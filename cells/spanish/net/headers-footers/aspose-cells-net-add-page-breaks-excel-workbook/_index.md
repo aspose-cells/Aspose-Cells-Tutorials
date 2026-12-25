@@ -153,16 +153,22 @@ Ya domina la adición de saltos de página en libros de Excel con Aspose.Cells p
 Explore más a fondo experimentando con otras funciones que ofrece Aspose.Cells, como la manipulación de gráficos o los cálculos de fórmulas complejas.
 **Llamada a la acción**¡Intenta implementar estas soluciones en tus proyectos para ver la diferencia que pueden generar!
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.Cells para .NET?**
-   - Una potente biblioteca que proporciona capacidades integrales de gestión de archivos de Excel dentro de aplicaciones .NET.
-2. **¿Cómo adquiero una licencia para Aspose.Cells?**
-   - Obtenga una prueba gratuita o compre una licencia a través de los enlaces proporcionados en la sección de recursos.
-3. **¿Puedo utilizar Aspose.Cells con diferentes versiones de .NET?**
-   - Sí, es compatible con aplicaciones .NET Framework y .NET Core.
-4. **¿Cuáles son algunos problemas comunes al agregar saltos de página?**
-   - Las referencias de celda incorrectas o la falta de permisos en el directorio de salida pueden provocar errores.
-5. **¿Cómo optimizo el rendimiento utilizando Aspose.Cells?**
-   - Utilice prácticas de gestión de memoria, minimice el tamaño de los archivos guardando sólo los datos necesarios y utilice operaciones masivas siempre que sea posible.
+
+**¿Qué es Aspose.Cells para .NET?**  
+Una potente biblioteca que proporciona capacidades integrales de gestión de archivos de Excel dentro de aplicaciones .NET.
+
+**¿Cómo adquiero una licencia para Aspose.Cells?**  
+Obtenga una prueba gratuita o compre una licencia a través de los enlaces proporcionados en la sección de recursos.
+
+**¿Puedo utilizar Aspose.Cells con diferentes versiones de .NET?**  
+Sí, es compatible con aplicaciones .NET Framework y .NET Core.
+
+**¿Cuáles son algunos problemas comunes al agregar saltos de página?**  
+Las referencias de celda incorrectas o la falta de permisos en el directorio de salida pueden provocar errores.
+
+**¿Cómo optimizo el rendimiento utilizando Aspose.Cells?**  
+Utilice prácticas de gestión de memoria, minimice el tamaño de los archivos guardando sólo los datos necesarios y utilice operaciones masivas siempre que sea posible.
+
 ## Recursos
 - [Documentación](https://reference.aspose.com/cells/net/)
 - [Descargar Aspose.Cells para .NET](https://releases.aspose.com/cells/net/)

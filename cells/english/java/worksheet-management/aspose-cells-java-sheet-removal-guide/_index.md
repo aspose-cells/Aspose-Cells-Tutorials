@@ -171,20 +171,20 @@ You've now learned how to remove a worksheet by its name using Aspose.Cells for 
 
 ## FAQ Section
 
-1. **What is the latest version of Aspose.Cells for Java?**
-   - Version 25.3 as of now; check [Aspose](https://reference.aspose.com/cells/java/) for updates.
+**What is the latest version of Aspose.Cells for Java?**  
+Version 25.3 as of now; check [Aspose](https://reference.aspose.com/cells/java/) for updates.
 
-2. **How do I handle exceptions when removing worksheets?**
-   - Use try-catch blocks to manage `IOException` and other potential errors.
+**How do I handle exceptions when removing worksheets?**  
+Use try-catch blocks to manage `IOException` and other potential errors.
 
-3. **Can I remove multiple sheets in one operation?**
-   - Yes, iterate through the worksheet collection and apply `removeAt()` as needed.
+**Can I remove multiple sheets in one operation?**  
+Yes, iterate through the worksheet collection and apply `removeAt()` as needed.
 
-4. **Is Aspose.Cells free for commercial use?**
-   - A trial version is available; a license is required for commercial use.
+**Is Aspose.Cells free for commercial use?**  
+A trial version is available; a license is required for commercial use.
 
-5. **Where can I find additional resources on Aspose.Cells?**
-   - Visit [Aspose Documentation](https://reference.aspose.com/cells/java/) and other linked resources above.
+**Where can I find additional resources on Aspose.Cells?**  
+Visit [Aspose Documentation](https://reference.aspose.com/cells/java/) and other linked resources above.
 
 ## Resources
 

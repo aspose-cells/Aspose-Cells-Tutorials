@@ -149,16 +149,20 @@ workbook.save(outDir + "ConsolidationFunctions_out.xlsx");
 
 ## 常見問題部分
 
-1. **如何在 Spring Boot 應用程式中整合 Aspose.Cells？**
-   - 將依賴項新增至您的 `pom.xml` 並在您的服務層內進行配置。
-2. **Aspose.Cells 能有效處理大型檔案嗎？**
-   - 是的，透過適當的記憶體管理和串流 API，它可以有效地處理大型資料集。
-3. **修改資料透視表時有哪些常見問題？**
-   - 在應用函數之前確保資料欄位存在；檢查正確的索引以避免錯誤。
-4. **有沒有辦法每天自動產生 Excel 報表？**
-   - 使用 cron 作業或類似工具安排任務，並將 Aspose.Cells 整合到這些腳本中。
-5. **如果我遇到 Aspose.Cells 問題，如何獲得支援？**
-   - 訪問 [Aspose 論壇](https://forum.aspose.com/c/cells/9) 尋求社區援助和官方支持。
+**如何在 Spring Boot 應用程式中整合 Aspose.Cells？**  
+將依賴項新增至您的 `pom.xml` 並在您的服務層內進行配置。
+
+**Aspose.Cells 能有效處理大型檔案嗎？**  
+是的，透過適當的記憶體管理和串流 API，它可以有效地處理大型資料集。
+
+**修改資料透視表時有哪些常見問題？**  
+在應用函數之前確保資料欄位存在；檢查正確的索引以避免錯誤。
+
+**有沒有辦法每天自動產生 Excel 報表？**  
+使用 cron 作業或類似工具安排任務，並將 Aspose.Cells 整合到這些腳本中。
+
+**如果我遇到 Aspose.Cells 問題，如何獲得支援？**  
+訪問 [Aspose 論壇](https://forum.aspose.com/c/cells/9) 尋求社區援助和官方支持。
 
 ## 資源
 - **文件:** [Aspose.Cells Java參考](https://reference.aspose.com/cells/java/)

@@ -187,20 +187,20 @@ In diesem Tutorial haben wir gezeigt, wie Sie eine Excel-Arbeitsmappe laden, auf
 
 ## FAQ-Bereich
 
-1. **Was ist ein VBA-Projekt?**
-   - Ein VBA-Projekt ist eine Sammlung von Makros, Modulen und Prozeduren, die zum Automatisieren von Aufgaben in Excel-Dateien verwendet werden.
+**Was ist ein VBA-Projekt?**  
+Ein VBA-Projekt ist eine Sammlung von Makros, Modulen und Prozeduren, die zum Automatisieren von Aufgaben in Excel-Dateien verwendet werden.
 
-2. **Wie kann ich meine Arbeitsmappe ohne Aspose.Cells schützen?**
-   - Obwohl native Schutzfunktionen vorhanden sind, bietet Aspose.Cells erweiterte Kontrolle über die Sicherheitseinstellungen.
+**Wie kann ich meine Arbeitsmappe ohne Aspose.Cells schützen?**  
+Obwohl native Schutzfunktionen vorhanden sind, bietet Aspose.Cells erweiterte Kontrolle über die Sicherheitseinstellungen.
 
-3. **Kann ich Aspose.Cells für Java mit anderen Tabellenkalkulationsformaten verwenden?**
-   - Ja, Aspose.Cells unterstützt mehrere Formate, darunter XLS, XLSX und mehr.
+**Kann ich Aspose.Cells für Java mit anderen Tabellenkalkulationsformaten verwenden?**  
+Ja, Aspose.Cells unterstützt mehrere Formate, darunter XLS, XLSX und mehr.
 
-4. **Welche Vorteile bietet die Verwendung einer temporären Lizenz für Aspose.Cells?**
-   - Mit einer temporären Lizenz können Sie während der Evaluierung sämtliche Funktionen ohne Einschränkungen nutzen.
+**Welche Vorteile bietet die Verwendung einer temporären Lizenz für Aspose.Cells?**  
+Mit einer temporären Lizenz können Sie während der Evaluierung sämtliche Funktionen ohne Einschränkungen nutzen.
 
-5. **Wo finde ich bei Bedarf zusätzliche Unterstützung?**
-   - Besuchen Sie die [Aspose.Cells Forum](https://forum.aspose.com/c/cells/9) für die Unterstützung durch die Community und von offizieller Seite.
+**Wo finde ich bei Bedarf zusätzliche Unterstützung?**  
+Besuchen Sie die [Aspose.Cells Forum](https://forum.aspose.com/c/cells/9) für die Unterstützung durch die Community und von offizieller Seite.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose.Cells Java-Dokumentation](https://docs.aspose.com/cells/java/)

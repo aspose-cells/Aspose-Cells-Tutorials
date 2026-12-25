@@ -188,20 +188,20 @@ In this tutorial, you've learned how to use Aspose.Cells for Java to enhance Exc
 
 ## FAQ Section (H2)
 
-1. **How do I install Aspose.Cells for Java?** 
-   Follow the Maven or Gradle instructions provided in the setup section to add it as a dependency.
+**How do I install Aspose.Cells for Java?**  
+Follow the Maven or Gradle instructions provided in the setup section to add it as a dependency.
 
-2. **Can I use Aspose.Cells without purchasing a license immediately?**
-   Yes, you can download a free trial and obtain a temporary license from Aspose's website.
+**Can I use Aspose.Cells without purchasing a license immediately?**  
+Yes, you can download a free trial and obtain a temporary license from Aspose's website.
 
-3. **What are some common issues when setting chart titles?**
-   Ensure that your data range is correctly specified and that the chart object is properly instantiated.
+**What are some common issues when setting chart titles?**  
+Ensure that your data range is correctly specified and that the chart object is properly instantiated.
 
-4. **How do I customize axis titles in my charts?**
-   Use `getCategoryAxis()` and `getValueAxis()` methods to access and set titles for both axes.
+**How do I customize axis titles in my charts?**  
+Use `getCategoryAxis()` and `getValueAxis()` methods to access and set titles for both axes.
 
-5. **Is it possible to change series colors dynamically based on conditions?**
-   Yes, you can use conditional logic within your Java code to set series colors programmatically.
+**Is it possible to change series colors dynamically based on conditions?**  
+Yes, you can use conditional logic within your Java code to set series colors programmatically.
 
 ## Resources
 - **Documentation**: [Aspose.Cells Java API](https://reference.aspose.com/cells/java/)

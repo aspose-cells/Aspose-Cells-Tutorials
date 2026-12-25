@@ -129,16 +129,20 @@ Megtanultad, hogyan kezelheted az Excel-fájlokat és használhatsz egyéni adat
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells?**
-   - Egy hatékony könyvtár Excel-fájlok .NET-alkalmazásokban való kezeléséhez.
-2. **Használhatom licenc vásárlása nélkül?**
-   - Igen, elkezdheti az ingyenes próbaverzióval, majd később ideiglenes vagy teljes licencet szerezhet.
-3. **Hogyan dolgozhatok fel hatékonyan nagy adathalmazokat?**
-   - Használd az Aspose.Cells streamelési képességeit a memória jobb kezeléséhez.
-4. **Milyen gyakori problémák merülnek fel az Aspose.Cells használatakor?**
-   - A zökkenőmentes működés érdekében gondoskodjon az objektumok megfelelő selejtezéséről és kezelje a kivételeket.
-5. **Integrálhatom az Aspose.Cells-t más rendszerekkel?**
-   - Természetesen támogatja a különféle adatimport/export formátumokat, például a CSV-t, a JSON-t stb.
+**Mi az Aspose.Cells?**  
+Egy hatékony könyvtár Excel-fájlok .NET-alkalmazásokban való kezeléséhez.
+
+**Használhatom licenc vásárlása nélkül?**  
+Igen, elkezdheti az ingyenes próbaverzióval, majd később ideiglenes vagy teljes licencet szerezhet.
+
+**Hogyan dolgozhatok fel hatékonyan nagy adathalmazokat?**  
+Használd az Aspose.Cells streamelési képességeit a memória jobb kezeléséhez.
+
+**Milyen gyakori problémák merülnek fel az Aspose.Cells használatakor?**  
+A zökkenőmentes működés érdekében gondoskodjon az objektumok megfelelő selejtezéséről és kezelje a kivételeket.
+
+**Integrálhatom az Aspose.Cells-t más rendszerekkel?**  
+Természetesen támogatja a különféle adatimport/export formátumokat, például a CSV-t, a JSON-t stb.
 
 ## Erőforrás
 - [Aspose.Cells .NET dokumentáció](https://reference.aspose.com/cells/net/)

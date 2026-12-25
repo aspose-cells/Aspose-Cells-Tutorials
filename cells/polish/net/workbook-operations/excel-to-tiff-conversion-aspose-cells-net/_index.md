@@ -110,16 +110,21 @@ Postępując zgodnie z tym przewodnikiem, nauczyłeś się, jak konwertować ark
 Aby uzyskać dalsze informacje, sprawdź [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/).
 
 ## Sekcja FAQ
-1. **Jak radzić sobie z dużymi plikami Excela?**
-   - Zoptymalizuj pamięć poprzez przetwarzanie w blokach i szybkie usuwanie obiektów.
-2. **Czy mogę konwertować do formatów innych niż TIFF?**
-   - Tak, Aspose.Cells obsługuje wiele typów obrazów. Dostosuj `ImageType` odpowiednio.
-3. **Jakie są najczęstsze problemy przy konwersji obrazów?**
-   - Upewnij się, że wszystkie arkusze kalkulacyjne zostały poprawnie załadowane; sprawdź ścieżki plików i uprawnienia.
-4. **Jak mogę zwiększyć szybkość konwersji?**
-   - Jeśli wysoka jakość nie jest wymagana, zmniejsz rozdzielczość obrazu, co skróci czas przetwarzania.
-5. **Gdzie mogę uzyskać pomoc dotyczącą Aspose.Cells?**
-   - Odwiedź [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9) w celu uzyskania pomocy społecznej i zawodowej.
+
+**Jak radzić sobie z dużymi plikami Excela?**  
+Zoptymalizuj pamięć poprzez przetwarzanie w blokach i szybkie usuwanie obiektów.
+
+**Czy mogę konwertować do formatów innych niż TIFF?**  
+Tak, Aspose.Cells obsługuje wiele typów obrazów. Dostosuj `ImageType` odpowiednio.
+
+**Jakie są najczęstsze problemy przy konwersji obrazów?**  
+Upewnij się, że wszystkie arkusze kalkulacyjne zostały poprawnie załadowane; sprawdź ścieżki plików i uprawnienia.
+
+**Jak mogę zwiększyć szybkość konwersji?**  
+Jeśli wysoka jakość nie jest wymagana, zmniejsz rozdzielczość obrazu, co skróci czas przetwarzania.
+
+**Gdzie mogę uzyskać pomoc dotyczącą Aspose.Cells?**  
+Odwiedź [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9) w celu uzyskania pomocy społecznej i zawodowej.
 
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/)

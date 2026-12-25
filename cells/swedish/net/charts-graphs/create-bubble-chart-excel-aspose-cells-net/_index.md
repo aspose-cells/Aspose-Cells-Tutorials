@@ -155,16 +155,21 @@ Vi har gått igenom det viktigaste för att skapa ett bubbeldiagram med Aspose.C
 - Integrera den här funktionen i större C#-projekt eller automatiserade rapporteringssystem.
 
 ## FAQ-sektion
-1. **Vad är ett bubbeldiagram?**
-   - Ett bubbeldiagram visar tre dimensioner av data, med X-axeln för en variabel, Y-axeln för en annan och bubblornas storlek för att representera en tredje dimension.
-2. **Kan jag använda Aspose.Cells utan licens?**
-   - Ja, du kan använda det i testläge med vissa begränsningar. För full funktionalitet, överväg att skaffa en tillfällig eller köpt licens.
-3. **Hur ändrar jag bubbelfärger?**
-   - Bubbelfärgerna kan anpassas med hjälp av `chart.NSeries[0].Area.ForegroundColor` egenskapen inom Aspose.Cells.
-4. **Stöds Aspose.Cells på alla plattformar?**
-   - Aspose.Cells för .NET stöder Windows-, Linux- och macOS-miljöer där .NET är tillgängligt.
-5. **Kan jag exportera diagram till andra format?**
-   - Ja, Aspose.Cells tillåter export av diagram till olika bildformat som PNG eller JPEG med hjälp av `chart.ToImage()` metod.
+
+**Vad är ett bubbeldiagram?**  
+Ett bubbeldiagram visar tre dimensioner av data, med X-axeln för en variabel, Y-axeln för en annan och bubblornas storlek för att representera en tredje dimension.
+
+**Kan jag använda Aspose.Cells utan licens?**  
+Ja, du kan använda det i testläge med vissa begränsningar. För full funktionalitet, överväg att skaffa en tillfällig eller köpt licens.
+
+**Hur ändrar jag bubbelfärger?**  
+Bubbelfärgerna kan anpassas med hjälp av `chart.NSeries[0].Area.ForegroundColor` egenskapen inom Aspose.Cells.
+
+**Stöds Aspose.Cells på alla plattformar?**  
+Aspose.Cells för .NET stöder Windows-, Linux- och macOS-miljöer där .NET är tillgängligt.
+
+**Kan jag exportera diagram till andra format?**  
+Ja, Aspose.Cells tillåter export av diagram till olika bildformat som PNG eller JPEG med hjälp av `chart.ToImage()` metod.
 
 ## Resurser
 - [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/)

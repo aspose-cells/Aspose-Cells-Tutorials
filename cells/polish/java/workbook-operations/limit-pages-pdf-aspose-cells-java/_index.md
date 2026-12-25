@@ -115,16 +115,20 @@ Aby poszerzyć swoją wiedzę, zapoznaj się z dodatkowymi funkcjami oferowanymi
 
 ## Sekcja FAQ
 
-1. **Jak rozpocząć korzystanie z Aspose.Cells?**
-   - Zacznij od pobrania biblioteki i zintegrowania jej ze swoim projektem Java za pomocą Maven lub Gradle.
-2. **Czy mogę ograniczyć strony do zakresów niesekwencyjnych?**
-   - Tak, aby to osiągnąć, można ustawić konkretne indeksy stron.
-3. **A co jeśli mój plik PDF nadal zawiera wszystkie strony?**
-   - Sprawdź dokładnie swoje `PdfSaveOptions` konfiguracja dla prawidłowych ustawień indeksu i liczby.
-4. **Czy istnieje możliwość podglądu pliku PDF przed zapisaniem?**
-   - Do wyświetlania podglądów mogą być potrzebne dodatkowe biblioteki lub narzędzia, ponieważ Aspose.Cells koncentruje się na tworzeniu i manipulowaniu plikami.
-5. **Jak mogę rozwiązać problemy z licencjonowaniem Aspose.Cells?**
-   - Skorzystaj z bezpłatnej wersji próbnej w celu wstępnego przetestowania, a następnie, jeśli to konieczne, złóż wniosek o tymczasową licencję przed dokonaniem zakupu.
+**Jak rozpocząć korzystanie z Aspose.Cells?**  
+Zacznij od pobrania biblioteki i zintegrowania jej ze swoim projektem Java za pomocą Maven lub Gradle.
+
+**Czy mogę ograniczyć strony do zakresów niesekwencyjnych?**  
+Tak, aby to osiągnąć, można ustawić konkretne indeksy stron.
+
+**A co jeśli mój plik PDF nadal zawiera wszystkie strony?**  
+Sprawdź dokładnie swoje `PdfSaveOptions` konfiguracja dla prawidłowych ustawień indeksu i liczby.
+
+**Czy istnieje możliwość podglądu pliku PDF przed zapisaniem?**  
+Do wyświetlania podglądów mogą być potrzebne dodatkowe biblioteki lub narzędzia, ponieważ Aspose.Cells koncentruje się na tworzeniu i manipulowaniu plikami.
+
+**Jak mogę rozwiązać problemy z licencjonowaniem Aspose.Cells?**  
+Skorzystaj z bezpłatnej wersji próbnej w celu wstępnego przetestowania, a następnie, jeśli to konieczne, złóż wniosek o tymczasową licencję przed dokonaniem zakupu.
 
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja Aspose.Cells Java](https://reference.aspose.com/cells/java/)

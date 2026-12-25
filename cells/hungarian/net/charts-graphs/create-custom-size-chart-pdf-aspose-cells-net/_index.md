@@ -113,16 +113,21 @@ Ezzel az oktatóanyaggal megtanultad, hogyan állíthatod be az Aspose.Cells-t .
 Készen állsz mélyebbre merülni? Próbáld ki ezeket a technikákat a projektjeidben még ma!
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells fő felhasználási módja .NET-ben?**
-   - Excel-táblázatok kezelésére szolgál, beleértve az olvasását, módosítását és különféle formátumokba, például PDF-be konvertálását.
-2. **Exportálhatok diagramokat más fájlformátumokba az Aspose.Cells használatával?**
-   - Igen, az Aspose.Cells több exportálási lehetőséget is támogat, beleértve a képeket és a különböző dokumentumtípusokat.
-3. **Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells segítségével?**
-   - Optimalizálás a memória hatékony kezelésével, a feladatok kisebb műveletekre bontásával és a könyvtár által biztosított hatékony adatkezelési módszerek kihasználásával.
-4. **Van-e korlátozás arra vonatkozóan, hogy hány diagramot exportálhatok egyszerre?**
-   - Bár az Aspose.Cells robusztus, mindig figyelje az erőforrás-felhasználást, amikor kiterjedt adathalmazokkal vagy több exporttal dolgozik egyszerre.
-5. **Hol találok további forrásokat a haladó diagramkezeléshez?**
-   - Felfedezés [Az Aspose dokumentációja](https://reference.aspose.com/cells/net/) és közösségi fórumok részletes útmutatókért és támogatásért.
+
+**Mi az Aspose.Cells fő felhasználási módja .NET-ben?**  
+Excel-táblázatok kezelésére szolgál, beleértve az olvasását, módosítását és különféle formátumokba, például PDF-be konvertálását.
+
+**Exportálhatok diagramokat más fájlformátumokba az Aspose.Cells használatával?**  
+Igen, az Aspose.Cells több exportálási lehetőséget is támogat, beleértve a képeket és a különböző dokumentumtípusokat.
+
+**Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells segítségével?**  
+Optimalizálás a memória hatékony kezelésével, a feladatok kisebb műveletekre bontásával és a könyvtár által biztosított hatékony adatkezelési módszerek kihasználásával.
+
+**Van-e korlátozás arra vonatkozóan, hogy hány diagramot exportálhatok egyszerre?**  
+Bár az Aspose.Cells robusztus, mindig figyelje az erőforrás-felhasználást, amikor kiterjedt adathalmazokkal vagy több exporttal dolgozik egyszerre.
+
+**Hol találok további forrásokat a haladó diagramkezeléshez?**  
+Felfedezés [Az Aspose dokumentációja](https://reference.aspose.com/cells/net/) és közösségi fórumok részletes útmutatókért és támogatásért.
 
 ## Erőforrás
 - **Dokumentáció:** Átfogó útmutatók a következő címen: [Aspose Cells dokumentáció](https://reference.aspose.com/cells/net/)

@@ -216,16 +216,21 @@ You've now mastered setting array formulas, applying number styles, customizing 
 Ready to take the next step? Dive into more advanced topics or integrate these solutions into your current projects!
 
 ## FAQ Section
-1. **What is an array formula in Excel?**
-   - Array formulas perform multiple calculations on one or more items in a range.
-2. **How do I apply number styles using Aspose.Cells?**
-   - Use the `setNumber` method on a cell's style object to format it.
-3. **Can I customize calculation logic with Aspose.Cells?**
-   - Yes, by setting up custom functions and using `CalculationOptions`.
-4. **What are the benefits of manual calculation mode?**
-   - It enhances performance by preventing unnecessary recalculations.
-5. **How do I save a workbook as PDF using Aspose.Cells?**
-   - Use the `save` method with the appropriate file extension (`.pdf`).
+
+**What is an array formula in Excel?**  
+Array formulas perform multiple calculations on one or more items in a range.
+
+**How do I apply number styles using Aspose.Cells?**  
+Use the `setNumber` method on a cell's style object to format it.
+
+**Can I customize calculation logic with Aspose.Cells?**  
+Yes, by setting up custom functions and using `CalculationOptions`.
+
+**What are the benefits of manual calculation mode?**  
+It enhances performance by preventing unnecessary recalculations.
+
+**How do I save a workbook as PDF using Aspose.Cells?**  
+Use the `save` method with the appropriate file extension (`.pdf`).
 
 ## Resources
 - [Aspose.Cells Documentation](https://reference.aspose.com/cells/java/)

@@ -192,20 +192,20 @@ Eksperymentuj z dodatkowymi stylami wykresów i poznaj inne funkcje pakietu Aspo
 
 ## Sekcja FAQ
 
-1. **Jak zainstalować Aspose.Cells dla .NET?**
-   - Użyj Menedżera pakietów NuGet lub interfejsu wiersza poleceń .NET, zgodnie z opisem w sekcji dotyczącej konfiguracji.
+**Jak zainstalować Aspose.Cells dla .NET?**  
+Użyj Menedżera pakietów NuGet lub interfejsu wiersza poleceń .NET, zgodnie z opisem w sekcji dotyczącej konfiguracji.
 
-2. **Czy mogę eksportować wykresy do innych formatów niż obrazy i PDF?**
-   - Tak, możesz zapoznać się z dodatkowymi opcjami eksportu dostępnymi w dokumentacji Aspose.Cells.
+**Czy mogę eksportować wykresy do innych formatów niż obrazy i PDF?**  
+Tak, możesz zapoznać się z dodatkowymi opcjami eksportu dostępnymi w dokumentacji Aspose.Cells.
 
-3. **Jakie typy wykresów obsługuje Aspose.Cells?**
-   - Aspose.Cells obsługuje szeroką gamę typów wykresów, od podstawowych wykresów kolumnowych po złożone wizualizacje 3D.
+**Jakie typy wykresów obsługuje Aspose.Cells?**  
+Aspose.Cells obsługuje szeroką gamę typów wykresów, od podstawowych wykresów kolumnowych po złożone wizualizacje 3D.
 
-4. **Czy można dostosować wygląd wykresów?**
-   - Oczywiście! Aspose.Cells zapewnia rozbudowane opcje dostosowywania stylów i formatów wykresów.
+**Czy można dostosować wygląd wykresów?**  
+Oczywiście! Aspose.Cells zapewnia rozbudowane opcje dostosowywania stylów i formatów wykresów.
 
-5. **Jak rozwiązywać problemy z renderowaniem wykresów?**
-   - Upewnij się, że Twoje dane są poprawnie sformatowane i sprawdź ustawienia renderowania obrazu pod kątem dostosowania jakości.
+**Jak rozwiązywać problemy z renderowaniem wykresów?**  
+Upewnij się, że Twoje dane są poprawnie sformatowane i sprawdź ustawienia renderowania obrazu pod kątem dostosowania jakości.
 
 ## Zasoby
 

@@ -153,16 +153,21 @@ W tym przewodniku pokazano, jak utworzyć i wypełnić DataTable przy użyciu j�
 Jeśli chcesz dowiedzieć się więcej, rozważ eksperymentowanie z bardziej złożonymi szablonami lub integrowanie dodatkowych funkcji oferowanych przez Aspose.Cells, co pozwoli Ci dostosować rozwiązania do konkretnych potrzeb biznesowych.
 
 ## Sekcja FAQ
-1. **Czym jest inteligentny znacznik?**
-   - Symbol zastępczy w szablonie programu Excel automatycznie wypełniany danymi za pomocą Aspose.Cells.
-2. **Jak obsługiwać duże zbiory danych za pomocą DataTables i Aspose.Cells?**
-   - Stosuj praktyki zarządzania pamięcią, takie jak usuwanie obiektów, i rozważ przetwarzanie wsadowe w celu zwiększenia wydajności.
-3. **Czy mogę używać Aspose.Cells bez licencji?**
-   - Tak, ale działa w trybie ewaluacyjnym z ograniczeniami. Rozważ nabycie tymczasowej lub pełnej licencji, aby uzyskać pełną funkcjonalność.
-4. **Jakie są korzyści ze stosowania inteligentnych znaczników zamiast ręcznego wprowadzania danych?**
-   - Oszczędza czas i zmniejsza liczbę błędów poprzez automatyczne wypełnianie danych na podstawie szablonów.
-5. **Jak zintegrować Aspose.Cells z istniejącymi aplikacjami .NET?**
-   - Zainstaluj za pomocą NuGet, uwzględnij niezbędne przestrzenie nazw i zainicjuj w kodzie, jak pokazano.
+
+**Czym jest inteligentny znacznik?**  
+Symbol zastępczy w szablonie programu Excel automatycznie wypełniany danymi za pomocą Aspose.Cells.
+
+**Jak obsługiwać duże zbiory danych za pomocą DataTables i Aspose.Cells?**  
+Stosuj praktyki zarządzania pamięcią, takie jak usuwanie obiektów, i rozważ przetwarzanie wsadowe w celu zwiększenia wydajności.
+
+**Czy mogę używać Aspose.Cells bez licencji?**  
+Tak, ale działa w trybie ewaluacyjnym z ograniczeniami. Rozważ nabycie tymczasowej lub pełnej licencji, aby uzyskać pełną funkcjonalność.
+
+**Jakie są korzyści ze stosowania inteligentnych znaczników zamiast ręcznego wprowadzania danych?**  
+Oszczędza czas i zmniejsza liczbę błędów poprzez automatyczne wypełnianie danych na podstawie szablonów.
+
+**Jak zintegrować Aspose.Cells z istniejącymi aplikacjami .NET?**  
+Zainstaluj za pomocą NuGet, uwzględnij niezbędne przestrzenie nazw i zainicjuj w kodzie, jak pokazano.
 
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/)

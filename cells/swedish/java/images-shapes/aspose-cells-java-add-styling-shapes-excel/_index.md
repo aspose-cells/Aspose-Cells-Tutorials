@@ -149,20 +149,20 @@ Experimentera med olika formtyper och stilar eller integrera biblioteket i stör
 
 ## FAQ-sektion
 
-1. **Vilka versioner av Aspose.Cells är kompatibla med Java 11?**
-   - Version 25.3 och senare bör vara kompatibla, men kontrollera alltid versionsinformationen för eventuella specifika krav.
-   
-2. **Hur använder jag en gradientfyllning på andra former förutom rektanglar?**
-   - Metoden `setOneColorGradient` kan tillämpas på liknande sätt på olika formtyper som stöder fyllningar.
+**Vilka versioner av Aspose.Cells är kompatibla med Java 11?**  
+Version 25.3 och senare bör vara kompatibla, men kontrollera alltid versionsinformationen för eventuella specifika krav.
 
-3. **Kan Aspose.Cells hantera stora Excel-filer effektivt?**
-   - Ja, med lämplig minneshantering och biblioteksuppdateringar hanterar den stora filer bra.
+**Hur använder jag en gradientfyllning på andra former förutom rektanglar?**  
+Metoden `setOneColorGradient` kan tillämpas på liknande sätt på olika formtyper som stöder fyllningar.
 
-4. **Vilka är några vanliga problem när man utformar former i Aspose.Cells?**
-   - Vanliga fallgropar inkluderar felaktiga koordinatinställningar eller att inte tillämpa stilar innan arbetsboken sparas.
+**Kan Aspose.Cells hantera stora Excel-filer effektivt?**  
+Ja, med lämplig minneshantering och biblioteksuppdateringar hanterar den stora filer bra.
 
-5. **Hur kan jag bidra till att förbättra Aspose.Cells dokumentation eller funktioner?**
-   - Engagera dig i samhället på deras [supportforum](https://forum.aspose.com/c/cells/9) och dela feedback eller förslag på förbättringar.
+**Vilka är några vanliga problem när man utformar former i Aspose.Cells?**  
+Vanliga fallgropar inkluderar felaktiga koordinatinställningar eller att inte tillämpa stilar innan arbetsboken sparas.
+
+**Hur kan jag bidra till att förbättra Aspose.Cells dokumentation eller funktioner?**  
+Engagera dig i samhället på deras [supportforum](https://forum.aspose.com/c/cells/9) och dela feedback eller förslag på förbättringar.
 
 ## Resurser
 - **Dokumentation:** Utforska detaljerade guider på [Aspose-dokumentation](https://reference.aspose.com/cells/java/).

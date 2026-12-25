@@ -150,20 +150,21 @@ Grattis! Du har lärt dig hur du använder Aspose.Cells för .NET för att lägg
 **Nästa steg:** Experimentera med olika typer av villkorsstyrda format och utforska den omfattande dokumentationen på [Aspose-dokumentation](https://reference.aspose.com/cells/net/).
 
 ## FAQ-sektion
-1. **Hur kan jag tillämpa flera villkor på ett cellområde?**
-   - Använd ytterligare `AddCondition()` anrop för varje regel inom en enda `FormatConditionCollection`.
 
-2. **Kan villkorsstyrd formatering påverka prestandan med stora datamängder?**
-   - Ja, begränsa antalet regler och storleken på cellintervall där det är möjligt.
+**Hur kan jag tillämpa flera villkor på ett cellområde?**  
+Använd ytterligare `AddCondition()` anrop för varje regel inom en enda `FormatConditionCollection`.
 
-3. **Är det möjligt att använda Aspose.Cells utan att köpa en licens?**
-   - Du kan använda en gratis provperiod eller begära en tillfällig licens för utvärderingsändamål.
+**Kan villkorsstyrd formatering påverka prestandan med stora datamängder?**  
+Ja, begränsa antalet regler och storleken på cellintervall där det är möjligt.
 
-4. **Vilka är några vanliga fel när man konfigurerar Aspose.Cells?**
-   - Se till att alla namnrymder är korrekt importerade och att biblioteket är korrekt installerat i ditt projekt.
+**Är det möjligt att använda Aspose.Cells utan att köpa en licens?**  
+Du kan använda en gratis provperiod eller begära en tillfällig licens för utvärderingsändamål.
 
-5. **Hur återställer jag villkorsstyrd formatering om det behövs?**
-   - Ta bort befintliga regler med hjälp av `sheet.ConditionalFormattings.RemoveAt(index)` eller rensa allt med `sheet.ConditionalFormattings.Clear()`.
+**Vilka är några vanliga fel när man konfigurerar Aspose.Cells?**  
+Se till att alla namnrymder är korrekt importerade och att biblioteket är korrekt installerat i ditt projekt.
+
+**Hur återställer jag villkorsstyrd formatering om det behövs?**  
+Ta bort befintliga regler med hjälp av `sheet.ConditionalFormattings.RemoveAt(index)` eller rensa allt med `sheet.ConditionalFormattings.Clear()`.
 
 ## Resurser
 - [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/)

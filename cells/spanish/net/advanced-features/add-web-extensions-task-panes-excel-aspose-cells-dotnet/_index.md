@@ -174,20 +174,20 @@ Ahora sabe cómo enriquecer libros de Excel con extensiones web y paneles de tar
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es una extensión web en Excel?**
-   - Una extensión web integra un sitio web o una aplicación externa en un libro de Excel, lo que permite a los usuarios acceder a funcionalidades adicionales sin salir de Excel.
+**¿Qué es una extensión web en Excel?**  
+Una extensión web integra un sitio web o una aplicación externa en un libro de Excel, lo que permite a los usuarios acceder a funcionalidades adicionales sin salir de Excel.
 
-2. **¿Cómo obtengo una licencia para Aspose.Cells?**
-   - Solicitar una licencia temporal a través de [Licencia temporal](https://purchase.aspose.com/temporary-license/) página. Para comprar una licencia completa, visite [Comprar Aspose](https://purchase.aspose.com/buy).
+**¿Cómo obtengo una licencia para Aspose.Cells?**  
+Solicitar una licencia temporal a través de [Licencia temporal](https://purchase.aspose.com/temporary-license/) página. Para comprar una licencia completa, visite [Comprar Aspose](https://purchase.aspose.com/buy).
 
-3. **¿Puedo agregar varios paneles de tareas a un libro de trabajo?**
-   - Sí, puede agregar varios paneles de tareas y configurarlos de forma independiente para diferentes extensiones web.
+**¿Puedo agregar varios paneles de tareas a un libro de trabajo?**  
+Sí, puede agregar varios paneles de tareas y configurarlos de forma independiente para diferentes extensiones web.
 
-4. **¿Existen alguna limitación al utilizar Aspose.Cells para .NET?**
-   - Si bien Aspose.Cells ofrece amplias funciones, requiere una licencia adecuada para obtener una funcionalidad completa más allá del período de prueba.
+**¿Existen alguna limitación al utilizar Aspose.Cells para .NET?**  
+Si bien Aspose.Cells ofrece amplias funciones, requiere una licencia adecuada para obtener una funcionalidad completa más allá del período de prueba.
 
-5. **¿Cómo puedo solucionar problemas con la visibilidad del panel de tareas?**
-   - Asegurar `IsVisible` se establece como verdadero y verifica que su versión de Excel admita paneles de tareas.
+**¿Cómo puedo solucionar problemas con la visibilidad del panel de tareas?**  
+Asegurar `IsVisible` se establece como verdadero y verifica que su versión de Excel admita paneles de tareas.
 
 ## Recursos
 

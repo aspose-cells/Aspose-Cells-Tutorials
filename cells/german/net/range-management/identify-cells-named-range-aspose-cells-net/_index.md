@@ -141,20 +141,20 @@ Erwägen Sie, weitere Funktionen von Aspose.Cells zu erkunden, z. B. das program
 
 ## FAQ-Bereich
 
-1. **Was ist ein benannter Bereich in Excel?**  
-   Ein benannter Bereich ist ein benutzerdefinierter Name für eine Zelle oder eine Gruppe von Zellen, der die Referenzierung in Formeln und Skripten erleichtert.
-   
-2. **Kann ich Aspose.Cells mit .NET Core-Anwendungen verwenden?**  
-   Ja, Aspose.Cells unterstützt nahtlos .NET Core/.NET 5+-Anwendungen.
-   
-3. **Wie verarbeite ich große Excel-Dateien mit Aspose.Cells?**  
-   Verwenden Sie effiziente Datenverarbeitungspraktiken, z. B. die Minimierung der Speichernutzung und die Optimierung von Dateilese-/-schreibvorgängen.
-   
-4. **Ist es möglich, die Eigenschaften eines benannten Bereichs mit Aspose.Cells zu ändern?**  
-   Ja, Sie können benannte Bereiche programmgesteuert erstellen und aktualisieren.
-   
-5. **Wo finde ich weitere Ressourcen zu Aspose.Cells für .NET?**  
-   Besuchen Sie die [Aspose-Dokumentation](https://reference.aspose.com/cells/net/) oder ihre Support-Foren für umfassende Anleitungen und Community-Unterstützung.
+**Was ist ein benannter Bereich in Excel?**  
+Ein benannter Bereich ist ein benutzerdefinierter Name für eine Zelle oder eine Gruppe von Zellen, der die Referenzierung in Formeln und Skripten erleichtert.
+
+**Kann ich Aspose.Cells mit .NET Core-Anwendungen verwenden?**  
+Ja, Aspose.Cells unterstützt nahtlos .NET Core/.NET 5+-Anwendungen.
+
+**Wie verarbeite ich große Excel-Dateien mit Aspose.Cells?**  
+Verwenden Sie effiziente Datenverarbeitungspraktiken, z. B. die Minimierung der Speichernutzung und die Optimierung von Dateilese-/-schreibvorgängen.
+
+**Ist es möglich, die Eigenschaften eines benannten Bereichs mit Aspose.Cells zu ändern?**  
+Ja, Sie können benannte Bereiche programmgesteuert erstellen und aktualisieren.
+
+**Wo finde ich weitere Ressourcen zu Aspose.Cells für .NET?**  
+Besuchen Sie die [Aspose-Dokumentation](https://reference.aspose.com/cells/net/) oder ihre Support-Foren für umfassende Anleitungen und Community-Unterstützung.
 
 ## Ressourcen
 

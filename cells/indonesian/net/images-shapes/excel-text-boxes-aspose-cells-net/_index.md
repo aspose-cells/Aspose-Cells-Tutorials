@@ -160,20 +160,21 @@ Dengan mengintegrasikan Aspose.Cells untuk .NET, Anda dapat dengan mudah membuat
 **Cselekvésre ösztönzés**:Coba terapkan solusi ini dalam proyek Anda dan rasakan peningkatan kemampuan Excel melalui Aspose.Cells!
 
 ## GYIK szekció (H2)
-1. **Hogyan telepíthetem az Aspose.Cells for .NET-et?**
-   - Gunakan .NET CLI atau Manajer Paket seperti yang ditunjukkan di atas untuk menambahkannya ke proyek Anda.
 
-2. **Bisakah saya menyesuaikan font kotak teks menggunakan Aspose.Cells?**
-   - Ya, Anda dapat mengatur properti font seperti warna, ukuran, dan gaya secara terprogram.
+**Hogyan telepíthetem az Aspose.Cells for .NET-et?**  
+Gunakan .NET CLI atau Manajer Paket seperti yang ditunjukkan di atas untuk menambahkannya ke proyek Anda.
 
-3. **Apa itu PlacementType di Aspose.Cells?**
-   - Menentukan bagaimana kotak teks berperilaku relatif terhadap lembar kerja, seperti FREE_FLOATING atau MOVE_AND_SIZE.
+**Bisakah saya menyesuaikan font kotak teks menggunakan Aspose.Cells?**  
+Ya, Anda dapat mengatur properti font seperti warna, ukuran, dan gaya secara terprogram.
 
-4. **Bagaimana cara menambahkan hyperlink ke kotak teks?**
-   - Használat `addHyperlink` metode pada objek TextBox dengan URL yang diinginkan.
+**Apa itu PlacementType di Aspose.Cells?**  
+Menentukan bagaimana kotak teks berperilaku relatif terhadap lembar kerja, seperti FREE_FLOATING atau MOVE_AND_SIZE.
 
-5. **Di mana saya dapat menemukan lebih banyak contoh penggunaan Aspose.Cells untuk .NET?**
-   - Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/net/) dan menjelajahi berbagai tutorial dan referensi API.
+**Bagaimana cara menambahkan hyperlink ke kotak teks?**  
+Használat `addHyperlink` metode pada objek TextBox dengan URL yang diinginkan.
+
+**Di mana saya dapat menemukan lebih banyak contoh penggunaan Aspose.Cells untuk .NET?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/net/) dan menjelajahi berbagai tutorial dan referensi API.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

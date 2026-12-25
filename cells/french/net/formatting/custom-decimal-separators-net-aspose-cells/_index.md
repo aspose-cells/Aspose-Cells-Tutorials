@@ -123,16 +123,20 @@ Personnaliser les séparateurs décimaux et de groupes avec Aspose.Cells pour .N
 
 ## Section FAQ
 
-1. **Puis-je modifier les séparateurs après avoir créé un classeur ?**
-   - Oui, les paramètres peuvent être modifiés à tout moment avant d'enregistrer le fichier.
-2. **Quels formats sont pris en charge pour les séparateurs décimaux et de groupe ?**
-   - La plupart des caractères courants tels que les points, les virgules et les espaces sont pris en charge, en fonction des exigences régionales.
-3. **Comment gérer efficacement les fichiers Excel volumineux ?**
-   - Utilisez les fonctionnalités d'optimisation de la mémoire d'Aspose.Cells et traitez les données par blocs si nécessaire.
-4. **Existe-t-il des limites à l’utilisation d’une licence temporaire pour le développement ?**
-   - Les licences temporaires permettent un accès complet aux fonctionnalités, mais expirent après 30 jours ; un renouvellement ou un achat est requis pour une utilisation continue.
-5. **Puis-je intégrer cette solution avec d’autres applications .NET ?**
-   - Absolument, Aspose.Cells s'intègre parfaitement dans n'importe quelle application basée sur .NET.
+**Puis-je modifier les séparateurs après avoir créé un classeur ?**  
+Oui, les paramètres peuvent être modifiés à tout moment avant d'enregistrer le fichier.
+
+**Quels formats sont pris en charge pour les séparateurs décimaux et de groupe ?**  
+La plupart des caractères courants tels que les points, les virgules et les espaces sont pris en charge, en fonction des exigences régionales.
+
+**Comment gérer efficacement les fichiers Excel volumineux ?**  
+Utilisez les fonctionnalités d'optimisation de la mémoire d'Aspose.Cells et traitez les données par blocs si nécessaire.
+
+**Existe-t-il des limites à l’utilisation d’une licence temporaire pour le développement ?**  
+Les licences temporaires permettent un accès complet aux fonctionnalités, mais expirent après 30 jours ; un renouvellement ou un achat est requis pour une utilisation continue.
+
+**Puis-je intégrer cette solution avec d’autres applications .NET ?**  
+Absolument, Aspose.Cells s'intègre parfaitement dans n'importe quelle application basée sur .NET.
 
 ## Ressources
 - [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/)

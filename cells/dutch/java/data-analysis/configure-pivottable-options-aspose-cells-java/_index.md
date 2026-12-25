@@ -141,16 +141,20 @@ Volgende stappen kunnen zijn het verkennen van andere functies, zoals grafiekint
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Cells?**
-   - Een krachtige bibliotheek voor het beheren van Excel-documenten in Java-toepassingen.
-2. **Hoe kan ik lege cellen weergeven als "N/B"?**
-   - Gebruik `setDisplayNullString(true)` En `setNullString("N/A")`.
-3. **Kan ik Aspose.Cells gebruiken zonder licentie?**
-   - Ja, maar met beperkingen. Overweeg een tijdelijke of volledige licentie voor uitgebreide functies.
-4. **Waar kan ik ondersteuning krijgen als ik problemen ondervind?**
-   - Bezoek de [Aspose Forum](https://forum.aspose.com/c/cells/9) voor steun van de gemeenschap en de overheid.
-5. **Is Aspose.Cells compatibel met alle Excel-versies?**
-   - Ja, het ondersteunt een breed scala aan Excel-formaten, waaronder .xls en .xlsx.
+**Wat is Aspose.Cells?**  
+Een krachtige bibliotheek voor het beheren van Excel-documenten in Java-toepassingen.
+
+**Hoe kan ik lege cellen weergeven als "N/B"?**  
+Gebruik `setDisplayNullString(true)` En `setNullString("N/A")`.
+
+**Kan ik Aspose.Cells gebruiken zonder licentie?**  
+Ja, maar met beperkingen. Overweeg een tijdelijke of volledige licentie voor uitgebreide functies.
+
+**Waar kan ik ondersteuning krijgen als ik problemen ondervind?**  
+Bezoek de [Aspose Forum](https://forum.aspose.com/c/cells/9) voor steun van de gemeenschap en de overheid.
+
+**Is Aspose.Cells compatibel met alle Excel-versies?**  
+Ja, het ondersteunt een breed scala aan Excel-formaten, waaronder .xls en .xlsx.
 
 ## Bronnen
 

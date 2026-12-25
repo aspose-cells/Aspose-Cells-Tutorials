@@ -143,20 +143,20 @@ Diğer formatları denemeyi, farklı sistemlerle entegrasyon seçeneklerini keş
 
 ## SSS Bölümü (H2)
 
-1. **Farklı özel formatları nasıl uygularım?**
-   - Belirli biçim kodlarını kullanın `st.Custom` Excel biçimlendirme belgelerine göre.
+**Farklı özel formatları nasıl uygularım?**  
+Belirli biçim kodlarını kullanın `st.Custom` Excel biçimlendirme belgelerine göre.
 
-2. **Birden fazla çalışma sayfasını aynı anda düzenleyebilir miyim?**
-   - Evet, üzerinde yineleme yapın `Worksheets` değişiklikleri her sayfaya ayrı ayrı toplayın ve uygulayın.
+**Birden fazla çalışma sayfasını aynı anda düzenleyebilir miyim?**  
+Evet, üzerinde yineleme yapın `Worksheets` değişiklikleri her sayfaya ayrı ayrı toplayın ve uygulayın.
 
-3. **Özel desenim düzgün görünmezse ne olur?**
-   - Kodunuzu sözdizimi hataları açısından iki kez kontrol edin ve geçerli biçim kodları kullandığınızdan emin olun.
+**Özel desenim düzgün görünmezse ne olur?**  
+Kodunuzu sözdizimi hataları açısından iki kez kontrol edin ve geçerli biçim kodları kullandığınızdan emin olun.
 
-4. **Aspose.Cells tüm Excel sürümleriyle uyumlu mudur?**
-   - Evet, XLS, XLSX ve daha fazlası dahil olmak üzere çok çeşitli Excel dosya formatlarını destekler.
+**Aspose.Cells tüm Excel sürümleriyle uyumlu mudur?**  
+Evet, XLS, XLSX ve daha fazlası dahil olmak üzere çok çeşitli Excel dosya formatlarını destekler.
 
-5. **Büyük veri kümelerini nasıl verimli bir şekilde yönetebilirim?**
-   - Akış işleme tekniklerini kullanın ve kullanılmayan nesneleri derhal serbest bırakarak bellek kullanımını optimize edin.
+**Büyük veri kümelerini nasıl verimli bir şekilde yönetebilirim?**  
+Akış işleme tekniklerini kullanın ve kullanılmayan nesneleri derhal serbest bırakarak bellek kullanımını optimize edin.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/)

@@ -158,20 +158,20 @@ Klaar om aan de slag te gaan? Volg deze stappen om uw Excel-documenten vandaag n
 
 ## FAQ-sectie
 
-1. **Wat is XAdES in digitale handtekeningen?**
-   - XAdES (XML Advanced Electronic Signatures) is een open standaard voor elektronische handtekeningen die verbeterde beveiligingsfuncties biedt, zoals tijdstempeling en ondertekenaaridentificatie.
+**Wat is XAdES in digitale handtekeningen?**  
+XAdES (XML Advanced Electronic Signatures) is een open standaard voor elektronische handtekeningen die verbeterde beveiligingsfuncties biedt, zoals tijdstempeling en ondertekenaaridentificatie.
 
-2. **Hoe verkrijg ik een PFX-certificaatbestand?**
-   - U kunt er een genereren of kopen bij een vertrouwde certificeringsinstantie (CA).
+**Hoe verkrijg ik een PFX-certificaatbestand?**  
+U kunt er een genereren of kopen bij een vertrouwde certificeringsinstantie (CA).
 
-3. **Kan ik Aspose.Cells voor .NET op Linux gebruiken?**
-   - Ja, zolang uw omgeving .NET Core/5+ ondersteunt.
+**Kan ik Aspose.Cells voor .NET op Linux gebruiken?**  
+Ja, zolang uw omgeving .NET Core/5+ ondersteunt.
 
-4. **Wat zijn de voordelen van het gebruik van digitale handtekeningen in Excel-bestanden?**
-   - Ze garanderen de integriteit van gegevens, verifiëren ondertekenaars en bieden onweerlegbaarheid.
+**Wat zijn de voordelen van het gebruik van digitale handtekeningen in Excel-bestanden?**  
+Ze garanderen de integriteit van gegevens, verifiëren ondertekenaars en bieden onweerlegbaarheid.
 
-5. **Is het mogelijk om een digitale handtekening uit een Excel-bestand te verwijderen?**
-   - Nadat u de handtekening hebt toegepast, is het lastig om deze te verwijderen zonder de inhoud van het bestand te wijzigen. Overweeg indien nodig om de handtekening opnieuw te ondertekenen met de bijgewerkte inhoud.
+**Is het mogelijk om een digitale handtekening uit een Excel-bestand te verwijderen?**  
+Nadat u de handtekening hebt toegepast, is het lastig om deze te verwijderen zonder de inhoud van het bestand te wijzigen. Overweeg indien nodig om de handtekening opnieuw te ondertekenen met de bijgewerkte inhoud.
 
 ## Bronnen
 

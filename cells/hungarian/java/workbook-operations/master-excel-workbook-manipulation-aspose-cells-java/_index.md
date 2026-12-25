@@ -228,5 +228,5 @@ Ebben az útmutatóban az Aspose.Cells Java-ban való használatának alapjait v
 
 ## GYIK szekció
 
-1. **Hogyan telepíthetem az Aspose.Cells-t Java-hoz?**
-   - Használj Mavent vagy Gradle-t, hogy közvetlenül a repositoryból beilleszd a projektedbe.
+**Hogyan telepíthetem az Aspose.Cells-t Java-hoz?**  
+Használj Mavent vagy Gradle-t, hogy közvetlenül a repositoryból beilleszd a projektedbe.

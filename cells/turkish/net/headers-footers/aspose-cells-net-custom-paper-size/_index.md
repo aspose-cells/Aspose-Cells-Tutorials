@@ -119,16 +119,22 @@ Aspose.Cells ile özel bir kağıt boyutu ayarlamak basit ama güçlüdür. Belg
 
 Kendiniz denemeye hazır mısınız? Bugün özel kağıt boyutu ayarlarınızı uygulamaya başlayın!
 ## SSS Bölümü
-1. **İnç cinsinden özel bir kağıt boyutu nasıl ayarlarım?**
-   - Kullanın `PageSetup.CustomPaperSize` Parametre olarak boyutları belirten yöntem.
-2. **Aspose.Cells PDF'nin yanı sıra farklı dosya formatlarını da işleyebilir mi?**
-   - Evet, Excel, CSV ve daha fazlası gibi çeşitli formatları destekler.
-3. **Belgelerim bellek sınırlarını aşarsa ne olur?**
-   - Kodunuzu optimize etmeyi veya daha yüksek kapasite için geçici bir lisans kullanmayı düşünün.
-4. **Sorun yaşarsam nereden destek alabilirim?**
-   - Ziyaret edin [Aspose forumu](https://forum.aspose.com/c/cells/9) Topluluk ve profesyonel yardım için.
-5. **Satın almadan önce Aspose.Cells özelliklerini test etmenin bir yolu var mı?**
-   - Evet, ücretsiz denemeyle başlayabilir veya geçici lisans talebinde bulunabilirsiniz.
+
+**İnç cinsinden özel bir kağıt boyutu nasıl ayarlarım?**  
+Kullanın `PageSetup.CustomPaperSize` Parametre olarak boyutları belirten yöntem.
+
+**Aspose.Cells PDF'nin yanı sıra farklı dosya formatlarını da işleyebilir mi?**  
+Evet, Excel, CSV ve daha fazlası gibi çeşitli formatları destekler.
+
+**Belgelerim bellek sınırlarını aşarsa ne olur?**  
+Kodunuzu optimize etmeyi veya daha yüksek kapasite için geçici bir lisans kullanmayı düşünün.
+
+**Sorun yaşarsam nereden destek alabilirim?**  
+Ziyaret edin [Aspose forumu](https://forum.aspose.com/c/cells/9) Topluluk ve profesyonel yardım için.
+
+**Satın almadan önce Aspose.Cells özelliklerini test etmenin bir yolu var mı?**  
+Evet, ücretsiz denemeyle başlayabilir veya geçici lisans talebinde bulunabilirsiniz.
+
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Cells .NET Başvurusu](https://reference.aspose.com/cells/net/)
 - **İndirmek**: [.NET için Aspose Sürümleri](https://releases.aspose.com/cells/net/)

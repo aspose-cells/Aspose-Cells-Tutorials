@@ -143,16 +143,21 @@ Az Aspose.Cells for Java használatával könnyedén testreszabhatja a görgető
 - Csatlakozz a [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9) közösségi segítségért és frissítésekért
 
 ## GYIK szekció
-1. **Hogyan tudom beállítani az Aspose.Cells-t a Java projektemben?**
-   - Használj Maven vagy Gradle függőségeket az Aspose.Cells hozzáadásához, biztosítva a következőket: `pom.xml` vagy `build.gradle` ennek megfelelően frissül.
-2. **Használhatom ezt a funkciót az Excel fájlok más verzióival (pl. .xlsx)?**
-   - Igen, az Aspose.Cells több fájlformátumot is támogat, beleértve a következőket: `.xls` és `.xlsx`.
-3. **Mi van, ha a görgetősávok nem a várt módon rejtődnek el?**
-   - Ellenőrizd a munkafüzet elérési útját, győződj meg arról, hogy a függőségek megfelelően vannak konfigurálva, és a hibaelhárításhoz tekintsd meg az Aspose dokumentációját.
-4. **Van-e költsége az Aspose.Cells használatának?**
-   - Ingyenes próbaverzió érhető el; ideiglenes licencet is szerezhet, vagy teljes hozzáférést vásárolhat az igényeinek megfelelően.
-5. **Hogyan integrálhatom ezeket a beállításokat a meglévő Java alkalmazásomba?**
-   - Építse be a megadott mintakódot, és a zökkenőmentes integráció érdekében szükség szerint módosítsa a fájlelérési utakat és a beállításokat.
+
+**Hogyan tudom beállítani az Aspose.Cells-t a Java projektemben?**  
+Használj Maven vagy Gradle függőségeket az Aspose.Cells hozzáadásához, biztosítva a következőket: `pom.xml` vagy `build.gradle` ennek megfelelően frissül.
+
+**Használhatom ezt a funkciót az Excel fájlok más verzióival (pl. .xlsx)?**  
+Igen, az Aspose.Cells több fájlformátumot is támogat, beleértve a következőket: `.xls` és `.xlsx`.
+
+**Mi van, ha a görgetősávok nem a várt módon rejtődnek el?**  
+Ellenőrizd a munkafüzet elérési útját, győződj meg arról, hogy a függőségek megfelelően vannak konfigurálva, és a hibaelhárításhoz tekintsd meg az Aspose dokumentációját.
+
+**Van-e költsége az Aspose.Cells használatának?**  
+Ingyenes próbaverzió érhető el; ideiglenes licencet is szerezhet, vagy teljes hozzáférést vásárolhat az igényeinek megfelelően.
+
+**Hogyan integrálhatom ezeket a beállításokat a meglévő Java alkalmazásomba?**  
+Építse be a megadott mintakódot, és a zökkenőmentes integráció érdekében szükség szerint módosítsa a fájlelérési utakat és a beállításokat.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

@@ -160,20 +160,20 @@ Prêt à améliorer vos compétences en traitement Java et Excel ? Essayez cett
 
 ## Section FAQ
 
-1. **À quoi sert Aspose.Cells pour Java ?**
-   - Il s'agit d'une bibliothèque puissante permettant de gérer et de manipuler des fichiers Excel par programmation, offrant des fonctionnalités telles que la lecture, l'écriture et la conversion de données Excel.
+**À quoi sert Aspose.Cells pour Java ?**  
+Il s'agit d'une bibliothèque puissante permettant de gérer et de manipuler des fichiers Excel par programmation, offrant des fonctionnalités telles que la lecture, l'écriture et la conversion de données Excel.
 
-2. **Comment installer Aspose.Cells dans mon projet Java ?**
-   - Utilisez Maven ou Gradle pour inclure la dépendance comme indiqué ci-dessus, en vous assurant que vous avez la bonne version spécifiée.
+**Comment installer Aspose.Cells dans mon projet Java ?**  
+Utilisez Maven ou Gradle pour inclure la dépendance comme indiqué ci-dessus, en vous assurant que vous avez la bonne version spécifiée.
 
-3. **Puis-je charger uniquement des plages spécifiques dans une feuille de calcul ?**
-   - Bien que ce didacticiel se concentre sur le chargement de feuilles entières, Aspose.Cells prend également en charge le chargement de plages de cellules spécifiques si nécessaire.
+**Puis-je charger uniquement des plages spécifiques dans une feuille de calcul ?**  
+Bien que ce didacticiel se concentre sur le chargement de feuilles entières, Aspose.Cells prend également en charge le chargement de plages de cellules spécifiques si nécessaire.
 
-4. **Que dois-je faire si mon application plante en raison de problèmes de mémoire ?**
-   - Envisagez d’utiliser des filtres personnalisés pour réduire la quantité de données chargées simultanément et ajustez les paramètres de mémoire JVM en conséquence.
+**Que dois-je faire si mon application plante en raison de problèmes de mémoire ?**  
+Envisagez d’utiliser des filtres personnalisés pour réduire la quantité de données chargées simultanément et ajustez les paramètres de mémoire JVM en conséquence.
 
-5. **Où puis-je trouver plus de ressources sur Aspose.Cells pour Java ?**
-   - Visite [Documentation d'Aspose](https://reference.aspose.com/cells/java/) pour des guides et des exemples complets.
+**Où puis-je trouver plus de ressources sur Aspose.Cells pour Java ?**  
+Visite [Documentation d'Aspose](https://reference.aspose.com/cells/java/) pour des guides et des exemples complets.
 
 ## Ressources
 

@@ -168,20 +168,20 @@ Bằng cách làm theo hướng dẫn này, bạn đã học được cách khai
 
 ## Phần Câu hỏi thường gặp
 
-1. **Trường hợp sử dụng chính của bộ lọc tự động trong Aspose.Cells là gì?**  
-   Bộ lọc tự động giúp quản lý các tập dữ liệu Excel lớn bằng cách ẩn động các hàng không liên quan dựa trên các tiêu chí đã chỉ định.
+**Trường hợp sử dụng chính của bộ lọc tự động trong Aspose.Cells là gì?**  
+Bộ lọc tự động giúp quản lý các tập dữ liệu Excel lớn bằng cách ẩn động các hàng không liên quan dựa trên các tiêu chí đã chỉ định.
 
-2. **Tôi phải xử lý lỗi như thế nào khi áp dụng bộ lọc?**  
-   Đảm bảo sử dụng đúng chỉ mục cột và kiểu dữ liệu khớp với tiêu chí lọc để tránh ngoại lệ thời gian chạy.
+**Tôi phải xử lý lỗi như thế nào khi áp dụng bộ lọc?**  
+Đảm bảo sử dụng đúng chỉ mục cột và kiểu dữ liệu khớp với tiêu chí lọc để tránh ngoại lệ thời gian chạy.
 
-3. **Có thể áp dụng bộ lọc tự động cho nhiều cột cùng lúc không?**  
-   Có, bạn có thể thiết lập các bộ lọc phức tạp trải dài trên nhiều cột bằng cách sử dụng `addFilter` phương pháp với các tham số thích hợp.
+**Có thể áp dụng bộ lọc tự động cho nhiều cột cùng lúc không?**  
+Có, bạn có thể thiết lập các bộ lọc phức tạp trải dài trên nhiều cột bằng cách sử dụng `addFilter` phương pháp với các tham số thích hợp.
 
-4. **Tôi phải làm sao nếu cần áp dụng logic lọc tùy chỉnh?**  
-   Aspose.Cells cho phép lọc tùy chỉnh thông qua các API nâng cao và giao diện tập lệnh.
+**Tôi phải làm sao nếu cần áp dụng logic lọc tùy chỉnh?**  
+Aspose.Cells cho phép lọc tùy chỉnh thông qua các API nâng cao và giao diện tập lệnh.
 
-5. **Làm thế nào để đảm bảo hiệu suất tối ưu khi làm việc với các tệp Excel lớn?**  
-   Sử dụng xử lý hàng loạt, giảm thiểu việc sử dụng bộ nhớ bằng cách đóng các đối tượng kịp thời và chỉ làm mới bộ lọc một cách có chọn lọc khi cần thiết.
+**Làm thế nào để đảm bảo hiệu suất tối ưu khi làm việc với các tệp Excel lớn?**  
+Sử dụng xử lý hàng loạt, giảm thiểu việc sử dụng bộ nhớ bằng cách đóng các đối tượng kịp thời và chỉ làm mới bộ lọc một cách có chọn lọc khi cần thiết.
 
 ## Tài nguyên
 

@@ -149,20 +149,21 @@ Anda telah mempelajari cara membuat diagram lingkaran dengan garis pemimpin meng
 Jelajahi penyesuaian lebih lanjut dalam tampilan bagan atau bereksperimen dengan jenis bagan lain yang tersedia di Aspose.Cells.
 
 ## GYIK szekció
-1. **Apa itu garis pemimpin pada diagram lingkaran?**
-   Garis pemimpin menghubungkan label data ke segmennya masing-masing, meningkatkan keterbacaan.
 
-2. **Ingyenesen használhatom az Aspose.Cells-t?**
-   Ya, Anda dapat memulai dengan uji coba gratis, tetapi fitur lengkap memerlukan lisensi.
+**Apa itu garis pemimpin pada diagram lingkaran?**  
+Garis pemimpin menghubungkan label data ke segmennya masing-masing, meningkatkan keterbacaan.
 
-3. **Apakah mungkin untuk mengekspor grafik sebagai gambar?**
-   Tentu saja! Gunakan `ImageOrPrintOptions` untuk menyimpan bagan Anda dalam format gambar seperti PNG atau JPEG.
+**Ingyenesen használhatom az Aspose.Cells-t?**  
+Ya, Anda dapat memulai dengan uji coba gratis, tetapi fitur lengkap memerlukan lisensi.
 
-4. **Bagaimana cara menyesuaikan posisi label data secara manual?**
-   Ubah koordinat X dan Y label data dalam loop titik seri.
+**Apakah mungkin untuk mengekspor grafik sebagai gambar?**  
+Tentu saja! Gunakan `ImageOrPrintOptions` untuk menyimpan bagan Anda dalam format gambar seperti PNG atau JPEG.
 
-5. **Bisakah Aspose.Cells terintegrasi dengan sistem lain?**
-   Ya, dapat digunakan bersama dengan basis data, layanan web, dan lainnya untuk solusi pelaporan otomatis.
+**Bagaimana cara menyesuaikan posisi label data secara manual?**  
+Ubah koordinat X dan Y label data dalam loop titik seri.
+
+**Bisakah Aspose.Cells terintegrasi dengan sistem lain?**  
+Ya, dapat digunakan bersama dengan basis data, layanan web, dan lainnya untuk solusi pelaporan otomatis.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

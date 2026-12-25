@@ -94,16 +94,22 @@ System.out.println("Maximum Display Range: " + range.getRefersTo());
 - 探索儲存格格式和圖表建立等附加功能。
 準備好付諸實踐了嗎？嘗試在您的下一個專案中實施該解決方案！
 ## 常見問題部分
-1. **Aspose.Cells for Java 的最大顯示範圍是多少？**
-   - 它指的是 Excel 工作表中單一畫面或頁面上可見的最大連續儲存格區塊。
-2. **我可以在沒有許可證的情況下使用 Aspose.Cells 嗎？**
-   - 是的，但在評估期間功能有限。
-3. **如何有效率地處理大型 Excel 文件？**
-   - 使用 Aspose.Cells 提供的串流選項來有效管理記憶體使用情況。
-4. **存取顯示範圍時有哪些常見問題？**
-   - 不正確的文件路徑或未配置的許可證可能會導致錯誤。
-5. **在哪裡可以找到有關 Aspose.Cells for Java 的更多資訊？**
-   - 訪問 [Aspose 文檔](https://reference.aspose.com/cells/java/) 並探索其網站上提供的各種資源。
+
+**Aspose.Cells for Java 的最大顯示範圍是多少？**  
+它指的是 Excel 工作表中單一畫面或頁面上可見的最大連續儲存格區塊。
+
+**我可以在沒有許可證的情況下使用 Aspose.Cells 嗎？**  
+是的，但在評估期間功能有限。
+
+**如何有效率地處理大型 Excel 文件？**  
+使用 Aspose.Cells 提供的串流選項來有效管理記憶體使用情況。
+
+**存取顯示範圍時有哪些常見問題？**  
+不正確的文件路徑或未配置的許可證可能會導致錯誤。
+
+**在哪裡可以找到有關 Aspose.Cells for Java 的更多資訊？**  
+訪問 [Aspose 文檔](https://reference.aspose.com/cells/java/) 並探索其網站上提供的各種資源。
+
 ## 資源
 - **文件:** [Aspose.Cells Java參考](https://reference.aspose.com/cells/java/)
 - **下載：** [Aspose 版本](https://releases.aspose.com/cells/java/)

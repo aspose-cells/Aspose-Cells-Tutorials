@@ -131,20 +131,21 @@ Cell cell = cells.find("SH", null, findOptions); // 尋找以“es”結尾的�
 **後續步驟：** 深入了解 Aspose.Cells 的全部功能 [文件](https://reference.aspose.com/cells/java/)。考慮嘗試更高級的功能來擴展您的自動化工具包。
 
 ## 常見問題部分（H2）
-1. **如何在非 Maven 專案中使用 Aspose.Cells？**
-   - 從下載 JAR [Aspose下載頁面](https://releases.aspose.com/cells/java/) 並手動將其包含在您的類路徑中。
 
-2. **如果我的搜尋條件與任何儲存格都不匹配怎麼辦？**
-   - 這 `find` 如果沒有找到匹配項，則方法傳回 null。在使用傳回的儲存格物件之前，請務必檢查其是否為空。
+**如何在非 Maven 專案中使用 Aspose.Cells？**  
+從下載 JAR [Aspose下載頁面](https://releases.aspose.com/cells/java/) 並手動將其包含在您的類路徑中。
 
-3. **我可以將 Aspose.Cells 用於其他電子表格格式（例如 XLSX）嗎？**
-   - 是的，Aspose.Cells 支援各種 Excel 檔案格式，包括 `.xls`， `.xlsx`等等。
+**如果我的搜尋條件與任何儲存格都不匹配怎麼辦？**  
+這 `find` 如果沒有找到匹配項，則方法傳回 null。在使用傳回的儲存格物件之前，請務必檢查其是否為空。
 
-4. **如何使用 Aspose.Cells 高效率處理大型檔案？**
-   - 透過分塊處理資料或使用 Aspose 的串流 API（如果可用）來優化記憶體使用情況。
+**我可以將 Aspose.Cells 用於其他電子表格格式（例如 XLSX）嗎？**  
+是的，Aspose.Cells 支援各種 Excel 檔案格式，包括 `.xls`， `.xlsx`等等。
 
-5. **如果我在設定過程中遇到錯誤，我應該採取什麼故障排除步驟？**
-   - 確保所有相依性都已正確新增、路徑準確且授權已正確配置。
+**如何使用 Aspose.Cells 高效率處理大型檔案？**  
+透過分塊處理資料或使用 Aspose 的串流 API（如果可用）來優化記憶體使用情況。
+
+**如果我在設定過程中遇到錯誤，我應該採取什麼故障排除步驟？**  
+確保所有相依性都已正確新增、路徑準確且授權已正確配置。
 
 ## 資源
 - [文件](https://reference.aspose.com/cells/java/)

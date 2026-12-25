@@ -111,16 +111,21 @@ In diesem Tutorial haben Sie gelernt, wie Sie VBA-Module in Excel-Dateien mit As
 Versuchen Sie, diese Lösung in einem realen Szenario zu implementieren, oder experimentieren Sie, indem Sie zusätzliche Logik hinzufügen, um VBA-Module basierend auf spezifischen Geschäftsanforderungen zu manipulieren.
 
 ## FAQ-Bereich
-1. **Kann ich Aspose.Cells für .NET verwenden, ohne eine Lizenz zu erwerben?**
-   - Ja, Sie können mit einer kostenlosen Testversion beginnen, um den vollen Funktionsumfang der Bibliothek zu testen.
-2. **Wie gehe ich mit Fehlern beim Laden von Excel-Dateien um?**
-   - Verpacken Sie Ihren Code in Try-Catch-Blöcke und behandeln Sie Ausnahmen entsprechend, wie zum Beispiel `FileLoadException`.
-3. **Ist es möglich, nur bestimmte Typen von VBA-Modulen zu ändern?**
-   - Ja, Sie können Zielmodulen basierend auf ihren Namen oder anderen Eigenschaften bedingte Prüfungen hinzufügen.
-4. **Was passiert, wenn die angegebene Zeichenfolge nicht im Code des Moduls gefunden wird?**
-   - Der Code bleibt unverändert, da ohne Übereinstimmung kein Ersetzen ausgeführt wird.
-5. **Kann ich VBA-Projektverweise mit Aspose.Cells ändern?**
-   - Während die direkte Manipulation von Referenzen nicht unterstützt wird, können Sie Modulcodes programmgesteuert anpassen, um das Verhalten indirekt zu ändern.
+
+**Kann ich Aspose.Cells für .NET verwenden, ohne eine Lizenz zu erwerben?**  
+Ja, Sie können mit einer kostenlosen Testversion beginnen, um den vollen Funktionsumfang der Bibliothek zu testen.
+
+**Wie gehe ich mit Fehlern beim Laden von Excel-Dateien um?**  
+Verpacken Sie Ihren Code in Try-Catch-Blöcke und behandeln Sie Ausnahmen entsprechend, wie zum Beispiel `FileLoadException`.
+
+**Ist es möglich, nur bestimmte Typen von VBA-Modulen zu ändern?**  
+Ja, Sie können Zielmodulen basierend auf ihren Namen oder anderen Eigenschaften bedingte Prüfungen hinzufügen.
+
+**Was passiert, wenn die angegebene Zeichenfolge nicht im Code des Moduls gefunden wird?**  
+Der Code bleibt unverändert, da ohne Übereinstimmung kein Ersetzen ausgeführt wird.
+
+**Kann ich VBA-Projektverweise mit Aspose.Cells ändern?**  
+Während die direkte Manipulation von Referenzen nicht unterstützt wird, können Sie Modulcodes programmgesteuert anpassen, um das Verhalten indirekt zu ändern.
 
 ## Ressourcen
 - [Aspose.Cells für .NET-Dokumentation](https://reference.aspose.com/cells/net/)

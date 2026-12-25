@@ -139,16 +139,21 @@ Aspose.Cells for Java 可用於各種場景：
 準備好深入了解嗎？嘗試在您的下一個專案中實施這些解決方案！
 
 ## 常見問題部分
-1. **我可以直接從 URL 載入 CSV 檔案嗎？**
-   - 是的，您可以使用以下方式將檔案串流傳輸到 Workbook 物件中 `Workbook` 接受 InputStream 的建構子。
-2. **Aspose.Cells 支援哪些字元編碼？**
-   - 它支援各種編碼，包括 UTF-8、ISO-8859-1 等。
-3. **如何有效地處理大型 CSV 檔案？**
-   - 分塊處理或使用平行處理技術來優化記憶體使用。
-4. **是否有 Java 的 Aspose.Cells 免費版本？**
-   - 是的，您可以先免費試用，探索其功能。
-5. **Aspose.Cells 除了可以轉換 CSV 之外的其他檔案格式嗎？**
-   - 絕對地！它支援多種格式，如 XLSX、PDF 等。
+
+**我可以直接從 URL 載入 CSV 檔案嗎？**  
+是的，您可以使用以下方式將檔案串流傳輸到 Workbook 物件中 `Workbook` 接受 InputStream 的建構子。
+
+**Aspose.Cells 支援哪些字元編碼？**  
+它支援各種編碼，包括 UTF-8、ISO-8859-1 等。
+
+**如何有效地處理大型 CSV 檔案？**  
+分塊處理或使用平行處理技術來優化記憶體使用。
+
+**是否有 Java 的 Aspose.Cells 免費版本？**  
+是的，您可以先免費試用，探索其功能。
+
+**Aspose.Cells 除了可以轉換 CSV 之外的其他檔案格式嗎？**  
+絕對地！它支援多種格式，如 XLSX、PDF 等。
 
 ## 資源
 - [Aspose.Cells文檔](https://reference.aspose.com/cells/java/)

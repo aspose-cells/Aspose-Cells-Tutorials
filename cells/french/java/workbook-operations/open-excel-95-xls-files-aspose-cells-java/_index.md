@@ -147,16 +147,21 @@ L'ouverture de fichiers XLS Excel 95/5.0 avec Aspose.Cells Java est simple une f
 **Appel à l'action :** Essayez d’implémenter cette solution dès aujourd’hui pour exploiter pleinement le potentiel de gestion des fichiers Excel hérités dans vos applications Java !
 
 ## Section FAQ
-1. **Puis-je utiliser Aspose.Cells avec d’autres formats de fichiers ?**
-   - Oui, Aspose.Cells prend en charge une large gamme de formats de fichiers, notamment XLSX, CSV, etc.
-2. **Quels sont les problèmes courants lors de l’ouverture de fichiers XLS ?**
-   - Des erreurs de chemin ou des dépendances manquantes peuvent entraîner des échecs lors du chargement des fichiers.
-3. **L’utilisation d’Aspose.Cells pour les grands ensembles de données entraîne-t-elle une surcharge de performances ?**
-   - Bien qu'Aspose.Cells soit optimisé pour les performances, envisagez le traitement par lots pour les très grands ensembles de données afin de gérer efficacement l'utilisation des ressources.
-4. **Comment gérer les exceptions lors de l'ouverture d'un fichier Excel ?**
-   - Utilisez des blocs try-catch autour de votre code pour gérer avec élégance toutes les erreurs potentielles lors des opérations sur les fichiers.
-5. **Où puis-je trouver plus de documentation sur les fonctionnalités d'Aspose.Cells ?**
-   - Une documentation détaillée est disponible à l'adresse [Documentation Aspose](https://reference.aspose.com/cells/java/).
+
+**Puis-je utiliser Aspose.Cells avec d’autres formats de fichiers ?**  
+Oui, Aspose.Cells prend en charge une large gamme de formats de fichiers, notamment XLSX, CSV, etc.
+
+**Quels sont les problèmes courants lors de l’ouverture de fichiers XLS ?**  
+Des erreurs de chemin ou des dépendances manquantes peuvent entraîner des échecs lors du chargement des fichiers.
+
+**L’utilisation d’Aspose.Cells pour les grands ensembles de données entraîne-t-elle une surcharge de performances ?**  
+Bien qu'Aspose.Cells soit optimisé pour les performances, envisagez le traitement par lots pour les très grands ensembles de données afin de gérer efficacement l'utilisation des ressources.
+
+**Comment gérer les exceptions lors de l'ouverture d'un fichier Excel ?**  
+Utilisez des blocs try-catch autour de votre code pour gérer avec élégance toutes les erreurs potentielles lors des opérations sur les fichiers.
+
+**Où puis-je trouver plus de documentation sur les fonctionnalités d'Aspose.Cells ?**  
+Une documentation détaillée est disponible à l'adresse [Documentation Aspose](https://reference.aspose.com/cells/java/).
 
 ## Ressources
 - **Documentation**: Explorez des guides complets et des références API [ici](https://reference.aspose.com/cells/java/).

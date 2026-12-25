@@ -169,20 +169,20 @@ Bereit zum Einstieg? Tauchen Sie selbstbewusst in die Welt der programmgesteuert
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Cells für .NET?**
-   - Eine Bibliothek, die es .NET-Anwendungen ermöglicht, Excel-Dateien zu lesen, zu schreiben und zu bearbeiten.
-   
-2. **Kann ich Aspose.Cells in kommerziellen Projekten verwenden?**
-   - Ja, für den Produktionseinsatz ist jedoch eine erworbene Lizenz erforderlich.
+**Was ist Aspose.Cells für .NET?**  
+Eine Bibliothek, die es .NET-Anwendungen ermöglicht, Excel-Dateien zu lesen, zu schreiben und zu bearbeiten.
 
-3. **Wie wende ich benutzerdefinierte Stile auf Zellen an?**
-   - Verwenden Sie die `Style` Objektmethoden zum Anpassen von Schriftarten, Farben und anderen Attributen.
+**Kann ich Aspose.Cells in kommerziellen Projekten verwenden?**  
+Ja, für den Produktionseinsatz ist jedoch eine erworbene Lizenz erforderlich.
 
-4. **Ist es möglich, große Excel-Dateien mit Aspose.Cells zu verarbeiten?**
-   - Absolut. Es ist für die effiziente Verwaltung großer Datensätze konzipiert.
+**Wie wende ich benutzerdefinierte Stile auf Zellen an?**  
+Verwenden Sie die `Style` Objektmethoden zum Anpassen von Schriftarten, Farben und anderen Attributen.
 
-5. **Welche häufigen Probleme treten beim Speichern von Excel-Dateien auf?**
-   - Stellen Sie sicher, dass Verzeichnisse vorhanden sind, überprüfen Sie die Dateipfade auf Fehler und stellen Sie sicher, dass die erforderlichen Berechtigungen festgelegt sind.
+**Ist es möglich, große Excel-Dateien mit Aspose.Cells zu verarbeiten?**  
+Absolut. Es ist für die effiziente Verwaltung großer Datensätze konzipiert.
+
+**Welche häufigen Probleme treten beim Speichern von Excel-Dateien auf?**  
+Stellen Sie sicher, dass Verzeichnisse vorhanden sind, überprüfen Sie die Dateipfade auf Fehler und stellen Sie sicher, dass die erforderlichen Berechtigungen festgelegt sind.
 
 ## Ressourcen
 

@@ -118,16 +118,21 @@ Je hebt nu geleerd hoe je efficiënt één kolom naar meerdere kolommen in een E
 Volgende stappen kunnen zijn het verkennen van meer geavanceerde functies van Aspose.Cells of het integreren van deze functionaliteit in grotere applicaties. Overweeg verschillende use cases uit te proberen om de kracht van programmatische Excel-verwerking met Aspose.Cells volledig te benutten.
 
 ## FAQ-sectie
-1. **Kan ik meerdere kolommen tegelijk kopiëren?**
-   - Ja, u kunt door een reeks bronindices heen lussen en deze toepassen `copyColumn` in elke iteratie.
-2. **Wat als mijn werkblad een andere naam heeft?**
-   - Vervangen `"Columns"` met uw specifieke bladnaam bij het openen van de `Cells` verzameling.
-3. **Hoe kan ik grote Excel-bestanden efficiënt verwerken?**
-   - Optimaliseer het geheugengebruik door gegevens in delen te verwerken en zorg voor voldoende JVM-heapruimte.
-4. **Is Aspose.Cells Java compatibel met nieuwere versies van Excel?**
-   - Ja, het ondersteunt een breed scala aan Excel-bestandsindelingen, inclusief de nieuwste versies.
-5. **Hoe kan ik ondersteuning krijgen voor Aspose.Cells?**
-   - Bezoek de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9) voor hulp van de community en het ondersteuningsteam.
+
+**Kan ik meerdere kolommen tegelijk kopiëren?**  
+Ja, u kunt door een reeks bronindices heen lussen en deze toepassen `copyColumn` in elke iteratie.
+
+**Wat als mijn werkblad een andere naam heeft?**  
+Vervangen `"Columns"` met uw specifieke bladnaam bij het openen van de `Cells` verzameling.
+
+**Hoe kan ik grote Excel-bestanden efficiënt verwerken?**  
+Optimaliseer het geheugengebruik door gegevens in delen te verwerken en zorg voor voldoende JVM-heapruimte.
+
+**Is Aspose.Cells Java compatibel met nieuwere versies van Excel?**  
+Ja, het ondersteunt een breed scala aan Excel-bestandsindelingen, inclusief de nieuwste versies.
+
+**Hoe kan ik ondersteuning krijgen voor Aspose.Cells?**  
+Bezoek de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9) voor hulp van de community en het ondersteuningsteam.
 
 ## Bronnen
 - Documentatie: [Aspose.Cells Java-referentie](https://reference.aspose.com/cells/java/)

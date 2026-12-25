@@ -117,16 +117,21 @@ En suivant ce tutoriel, vous disposez désormais des outils nécessaires pour cr
 Prêt à mettre cette solution en pratique ? Expérimentez la création de différents types de classeurs et de formats !
 
 ## Section FAQ
-1. **Quel est le principal avantage de l’enregistrement d’un classeur au format ODS ?**
-   - Il offre une compatibilité multiplateforme et des options de format léger.
-2. **Puis-je convertir des fichiers Excel existants en ODS à l'aide d'Aspose.Cells ?**
-   - Oui, vous pouvez charger un fichier XLSX existant et l'enregistrer au format ODS.
-3. **Y a-t-il un coût associé à l’utilisation d’Aspose.Cells pour .NET ?**
-   - Bien qu'un essai gratuit soit disponible, les fonctionnalités complètes nécessitent l'achat d'une licence ou la demande d'une licence temporaire.
-4. **Comment gérer de grands ensembles de données dans Aspose.Cells pour éviter les problèmes de performances ?**
-   - Utiliser des méthodes efficaces de traitement des données et assurer une élimination appropriée des ressources.
-5. **Puis-je personnaliser le contenu d'un fichier ODS à l'aide d'Aspose.Cells ?**
-   - Absolument ! Vous pouvez manipuler les feuilles, les cellules, les styles et bien plus encore avant d'enregistrer.
+
+**Quel est le principal avantage de l’enregistrement d’un classeur au format ODS ?**  
+Il offre une compatibilité multiplateforme et des options de format léger.
+
+**Puis-je convertir des fichiers Excel existants en ODS à l'aide d'Aspose.Cells ?**  
+Oui, vous pouvez charger un fichier XLSX existant et l'enregistrer au format ODS.
+
+**Y a-t-il un coût associé à l’utilisation d’Aspose.Cells pour .NET ?**  
+Bien qu'un essai gratuit soit disponible, les fonctionnalités complètes nécessitent l'achat d'une licence ou la demande d'une licence temporaire.
+
+**Comment gérer de grands ensembles de données dans Aspose.Cells pour éviter les problèmes de performances ?**  
+Utiliser des méthodes efficaces de traitement des données et assurer une élimination appropriée des ressources.
+
+**Puis-je personnaliser le contenu d'un fichier ODS à l'aide d'Aspose.Cells ?**  
+Absolument ! Vous pouvez manipuler les feuilles, les cellules, les styles et bien plus encore avant d'enregistrer.
 
 ## Ressources
 - [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/)

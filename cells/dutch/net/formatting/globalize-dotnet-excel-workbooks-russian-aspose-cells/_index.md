@@ -184,17 +184,18 @@ In deze tutorial heb je geleerd hoe je globalisatie-instellingen voor .NET-werkm
 Klaar om te implementeren? Probeer deze oplossing in uw volgende project en zie hoe het gebruikersinteracties transformeert!
 
 ## FAQ-sectie
-1. **Hoe pas ik globaliseringsinstellingen toe op andere talen dan Russisch?**
-   Maak nieuwe klassen die lijken op `RussianGlobalization` voor andere talen, de noodzakelijke methoden overschrijven met vertalingen.
 
-2. **Kan ik foutmeldingen aanpassen op andere manieren dan in deze tutorial wordt getoond?**
-   Ja, breid de switch-instructie uit binnen `GetErrorValueString` om indien nodig extra Excel-fouten te verwerken.
+**Hoe pas ik globaliseringsinstellingen toe op andere talen dan Russisch?**  
+Maak nieuwe klassen die lijken op `RussianGlobalization` voor andere talen, de noodzakelijke methoden overschrijven met vertalingen.
 
-3. **Wat moet ik doen als de werkmap niet correct wordt opgeslagen nadat ik de instellingen heb toegepast?**
-   Zorg ervoor dat alle paden correct zijn opgegeven en controleer of er uitzonderingen zijn opgetreden tijdens het opslaan.
+**Kan ik foutmeldingen aanpassen op andere manieren dan in deze tutorial wordt getoond?**  
+Ja, breid de switch-instructie uit binnen `GetErrorValueString` om indien nodig extra Excel-fouten te verwerken.
 
-4. **Hoe kan ik deze wijzigingen testen zonder dat dit gevolgen heeft voor de live-gegevens?**
-   Gebruik een kopie van uw werkmap of werk binnen een ontwikkelomgeving om wijzigingen te valideren voordat u ze implementeert.
+**Wat moet ik doen als de werkmap niet correct wordt opgeslagen nadat ik de instellingen heb toegepast?**  
+Zorg ervoor dat alle paden correct zijn opgegeven en controleer of er uitzonderingen zijn opgetreden tijdens het opslaan.
 
-5. **Waar kan ik ondersteuning krijgen als ik problemen ondervind met Aspose.Cells?**
-   Bezoek de [Aspose-forum](https://forum.aspose.com/c/cells/9) voor gemeenschaps- en professionele ondersteuning bij gemeenschappelijke uitdagingen.
+**Hoe kan ik deze wijzigingen testen zonder dat dit gevolgen heeft voor de live-gegevens?**  
+Gebruik een kopie van uw werkmap of werk binnen een ontwikkelomgeving om wijzigingen te valideren voordat u ze implementeert.
+
+**Waar kan ik ondersteuning krijgen als ik problemen ondervind met Aspose.Cells?**  
+Bezoek de [Aspose-forum](https://forum.aspose.com/c/cells/9) voor gemeenschaps- en professionele ondersteuning bij gemeenschappelijke uitdagingen.

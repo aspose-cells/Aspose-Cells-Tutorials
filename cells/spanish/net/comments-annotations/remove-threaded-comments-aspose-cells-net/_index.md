@@ -153,16 +153,20 @@ En este tutorial, aprendió a eliminar comentarios enlazados de libros de Excel 
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es un comentario en hilo?**
-   - Una función que permite responder múltiples veces a un solo comentario, lo que facilita las discusiones directamente dentro de las celdas de Excel.
-2. **¿Cómo puedo manejar libros grandes de manera eficiente con Aspose.Cells?**
-   - Utilice técnicas de gestión de recursos, como el procesamiento en fragmentos y la eliminación adecuada de objetos.
-3. **¿Puedo eliminar todos los comentarios a la vez?**
-   - Sí, iterar a través de la `CommentCollection` y uso `RemoveAt` para cada referencia de comentario.
-4. **¿Qué pasa si mi licencia expira durante el desarrollo?**
-   - Utilice una licencia temporal para continuar trabajando sin interrupciones hasta que adquiera una completa.
-5. **¿Cómo integro Aspose.Cells con otros sistemas?**
-   - Aproveche su sólido soporte de API para una integración perfecta, ya sea a través de servicios web o manipulación directa de archivos.
+**¿Qué es un comentario en hilo?**  
+Una función que permite responder múltiples veces a un solo comentario, lo que facilita las discusiones directamente dentro de las celdas de Excel.
+
+**¿Cómo puedo manejar libros grandes de manera eficiente con Aspose.Cells?**  
+Utilice técnicas de gestión de recursos, como el procesamiento en fragmentos y la eliminación adecuada de objetos.
+
+**¿Puedo eliminar todos los comentarios a la vez?**  
+Sí, iterar a través de la `CommentCollection` y uso `RemoveAt` para cada referencia de comentario.
+
+**¿Qué pasa si mi licencia expira durante el desarrollo?**  
+Utilice una licencia temporal para continuar trabajando sin interrupciones hasta que adquiera una completa.
+
+**¿Cómo integro Aspose.Cells con otros sistemas?**  
+Aproveche su sólido soporte de API para una integración perfecta, ya sea a través de servicios web o manipulación directa de archivos.
 
 ## Recursos
 

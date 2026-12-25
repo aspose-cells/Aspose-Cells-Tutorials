@@ -172,20 +172,20 @@ In diesem Tutorial haben Sie gelernt, wie Sie Verzeichnisse erstellen, eine neue
 
 ## FAQ-Bereich
 
-1. **Kann ich mehrere Validierungsregeln auf eine einzelne Zelle anwenden?**
-   - Ja, Sie können verschiedene Validierungen mit separaten `Validation` Objekte innerhalb desselben Arbeitsblatts.
-   
-2. **Ist es möglich, Daten über mehrere Arbeitsblätter in einer Arbeitsmappe hinweg zu validieren?**
-   - Auf jeden Fall! Greifen Sie über den Index oder Namen auf jedes Blatt zu und wenden Sie die erforderlichen Validierungen einzeln an.
+**Kann ich mehrere Validierungsregeln auf eine einzelne Zelle anwenden?**  
+Ja, Sie können verschiedene Validierungen mit separaten `Validation` Objekte innerhalb desselben Arbeitsblatts.
 
-3. **Wie gehe ich mit Ausnahmen um, wenn eine Validierungsregel verletzt wird?**
-   - Verwenden Sie Try-Catch-Blöcke um Ihren Code, um bestimmte Aspose.Cells-Ausnahmen abzufangen und entsprechendes Benutzerfeedback bereitzustellen.
-   
-4. **Was soll ich tun, wenn meine Arbeitsmappe nicht richtig gespeichert wird?**
-   - Stellen Sie sicher, dass alle Pfade gültig sind, und prüfen Sie, ob Berechtigungsprobleme vorliegen. Wenn die Probleme weiterhin bestehen, überprüfen Sie, ob Sie ein kompatibles Dateiformat verwenden.
+**Ist es möglich, Daten über mehrere Arbeitsblätter in einer Arbeitsmappe hinweg zu validieren?**  
+Auf jeden Fall! Greifen Sie über den Index oder Namen auf jedes Blatt zu und wenden Sie die erforderlichen Validierungen einzeln an.
 
-5. **Kann Aspose.Cells Excel-Dateien mit komplexen Formeln verarbeiten?**
-   - Ja, es unterstützt die Auswertung und Bearbeitung von Formeln in Excel-Arbeitsmappen vollständig.
+**Wie gehe ich mit Ausnahmen um, wenn eine Validierungsregel verletzt wird?**  
+Verwenden Sie Try-Catch-Blöcke um Ihren Code, um bestimmte Aspose.Cells-Ausnahmen abzufangen und entsprechendes Benutzerfeedback bereitzustellen.
+
+**Was soll ich tun, wenn meine Arbeitsmappe nicht richtig gespeichert wird?**  
+Stellen Sie sicher, dass alle Pfade gültig sind, und prüfen Sie, ob Berechtigungsprobleme vorliegen. Wenn die Probleme weiterhin bestehen, überprüfen Sie, ob Sie ein kompatibles Dateiformat verwenden.
+
+**Kann Aspose.Cells Excel-Dateien mit komplexen Formeln verarbeiten?**  
+Ja, es unterstützt die Auswertung und Bearbeitung von Formeln in Excel-Arbeitsmappen vollständig.
 
 ## Ressourcen
 

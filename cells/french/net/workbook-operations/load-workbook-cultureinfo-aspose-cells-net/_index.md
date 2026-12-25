@@ -135,20 +135,20 @@ Pour les prochaines étapes, testez différentes cultures ou explorez les foncti
 
 ## Section FAQ
 
-1. **Que faire si je rencontre des erreurs avec les chaînes de culture ?**
-   - Vérifiez les codes de région et assurez-vous qu'ils correspondent à ceux de .NET `CultureInfo` normes.
+**Que faire si je rencontre des erreurs avec les chaînes de culture ?**  
+Vérifiez les codes de région et assurez-vous qu'ils correspondent à ceux de .NET `CultureInfo` normes.
 
-2. **Puis-je utiliser cette méthode pour des données non numériques ?**
-   - Bien que ce guide se concentre sur les chiffres, des principes similaires s’appliquent à d’autres formats régionaux comme les dates.
+**Puis-je utiliser cette méthode pour des données non numériques ?**  
+Bien que ce guide se concentre sur les chiffres, des principes similaires s’appliquent à d’autres formats régionaux comme les dates.
 
-3. **Existe-t-il une limite au nombre de classeurs que je peux traiter à la fois ?**
-   - Les performances dépendent des ressources système ; cependant, Aspose.Cells est optimisé pour gérer efficacement de grands ensembles de données.
+**Existe-t-il une limite au nombre de classeurs que je peux traiter à la fois ?**  
+Les performances dépendent des ressources système ; cependant, Aspose.Cells est optimisé pour gérer efficacement de grands ensembles de données.
 
-4. **Quels sont les pièges courants lors de la configuration de CultureInfo ?**
-   - Mauvaise configuration du `NumberFoumat` or `DateTimeFormat` les propriétés peuvent conduire à une analyse incorrecte des données.
+**Quels sont les pièges courants lors de la configuration de CultureInfo ?**  
+Mauvaise configuration du `NumberFoumat` or `DateTimeFormat` les propriétés peuvent conduire à une analyse incorrecte des données.
 
-5. **Comment gérer les formats de fichiers non pris en charge ?**
-   - Assurez-vous que vos fichiers d’entrée sont dans un format pris en charge par Aspose.Cells, tel qu’Excel ou HTML.
+**Comment gérer les formats de fichiers non pris en charge ?**  
+Assurez-vous que vos fichiers d’entrée sont dans un format pris en charge par Aspose.Cells, tel qu’Excel ou HTML.
 
 ## Ressources
 

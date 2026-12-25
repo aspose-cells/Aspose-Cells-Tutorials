@@ -165,16 +165,20 @@ Probeer deze oplossingen in uw projecten te implementeren en zie hoe ze uw workf
 
 ## FAQ-sectie
 
-1. **Wat is het voordeel van het gebruik van Aspose.Cells voor Java voor Excel-bewerkingen?**
-   - Het biedt een robuuste API waarmee u complexe spreadsheettaken efficiënt kunt verwerken.
-2. **Kan ik bestanden opslaan met andere scheidingstekens dan ';'?**
-   - Ja, `TxtSaveOptions` maakt het mogelijk om elk teken als scheidingsteken aan te passen.
-3. **Wat moet ik doen als mijn werkmap langzaam laadt?**
-   - Controleer de grootte van uw Excel-bestand en overweeg om het geheugengebruik in uw toepassing te optimaliseren.
-4. **Hoe kan ik ondersteuning krijgen voor Aspose.Cells Java?**
-   - Bezoek de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9) voor hulp.
-5. **Is er een manier om grote Excel-bestanden te verwerken zonder dat er geheugenproblemen optreden?**
-   - Maak gebruik van streaming-API's en beheer bronnen efficiënt om grotere datasets te verwerken.
+**Wat is het voordeel van het gebruik van Aspose.Cells voor Java voor Excel-bewerkingen?**  
+Het biedt een robuuste API waarmee u complexe spreadsheettaken efficiënt kunt verwerken.
+
+**Kan ik bestanden opslaan met andere scheidingstekens dan ';'?**  
+Ja, `TxtSaveOptions` maakt het mogelijk om elk teken als scheidingsteken aan te passen.
+
+**Wat moet ik doen als mijn werkmap langzaam laadt?**  
+Controleer de grootte van uw Excel-bestand en overweeg om het geheugengebruik in uw toepassing te optimaliseren.
+
+**Hoe kan ik ondersteuning krijgen voor Aspose.Cells Java?**  
+Bezoek de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9) voor hulp.
+
+**Is er een manier om grote Excel-bestanden te verwerken zonder dat er geheugenproblemen optreden?**  
+Maak gebruik van streaming-API's en beheer bronnen efficiënt om grotere datasets te verwerken.
 
 ## Bronnen
 

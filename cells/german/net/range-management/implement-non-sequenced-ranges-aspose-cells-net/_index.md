@@ -162,20 +162,20 @@ Entdecken Sie weitere Funktionen von Aspose.Cells, um Ihre Excel-Automatisierung
 
 ## FAQ-Bereich
 
-1. **Was ist ein nicht sequenzierter Bereich?**
-   - Ein nicht sequenzierter Bereich bezieht sich auf mehrere separate Zellgruppen innerhalb eines Excel-Blatts, die logisch zusammen gruppiert, aber nicht benachbart sind.
-   
-2. **Wie behandle ich Fehler mit Aspose.Cells?**
-   - Überprüfen Sie die Ausführung auf Ausnahmen und stellen Sie sicher, dass Ihre Referenzen korrekt sind.
+**Was ist ein nicht sequenzierter Bereich?**  
+Ein nicht sequenzierter Bereich bezieht sich auf mehrere separate Zellgruppen innerhalb eines Excel-Blatts, die logisch zusammen gruppiert, aber nicht benachbart sind.
 
-3. **Kann ich nicht sequenzierte Bereiche in Formeln verwenden?**
-   - Ja, sie können innerhalb von Excel-Formeln für dynamische Berechnungen verwendet werden.
+**Wie behandle ich Fehler mit Aspose.Cells?**  
+Überprüfen Sie die Ausführung auf Ausnahmen und stellen Sie sicher, dass Ihre Referenzen korrekt sind.
 
-4. **Welche Einschränkungen gibt es bei der kostenlosen Testversion?**
-   - Die kostenlose Testversion kann Einschränkungen hinsichtlich der Funktionen oder der Größe der Ausgabedateien mit sich bringen.
+**Kann ich nicht sequenzierte Bereiche in Formeln verwenden?**  
+Ja, sie können innerhalb von Excel-Formeln für dynamische Berechnungen verwendet werden.
 
-5. **Wie verlängere ich die Laufzeit der temporären Lizenz?**
-   - Besuchen Sie die Lizenzierungsseite von Aspose, um bei Bedarf eine verlängerte Evaluierungsphase zu beantragen.
+**Welche Einschränkungen gibt es bei der kostenlosen Testversion?**  
+Die kostenlose Testversion kann Einschränkungen hinsichtlich der Funktionen oder der Größe der Ausgabedateien mit sich bringen.
+
+**Wie verlängere ich die Laufzeit der temporären Lizenz?**  
+Besuchen Sie die Lizenzierungsseite von Aspose, um bei Bedarf eine verlängerte Evaluierungsphase zu beantragen.
 
 ## Ressourcen
 

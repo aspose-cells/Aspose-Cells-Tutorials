@@ -145,16 +145,21 @@ Udało Ci się pomyślnie nauczyć, jak renderować ograniczone sekwencyjne stro
 - Poznaj inne możliwości pakietu Aspose.Cells, takie jak manipulowanie danymi i generowanie wykresów.
 
 ## Sekcja FAQ
-1. **Jak renderować strony niesekwencyjne?**
-   - Użyj wielu `ImageOrPrintOptions` konfiguracje i przechodzić przez nie w pętli, aby uzyskać renderowanie niesekwencyjne.
-2. **Czy mogę stosować tę metodę w przypadku dużych plików Excela?**
-   - Tak, ale upewnij się, że zasoby Twojego systemu są wystarczające do wydajnej obsługi większych skoroszytów.
-3. **Czy możliwe jest renderowanie do formatów innych niż PNG?**
-   - Oczywiście! Aspose.Cells obsługuje wiele formatów obrazów, takich jak JPEG i BMP.
-4. **Co zrobić, jeśli wystąpi błąd renderowania?**
-   - Sprawdź ustawienia układu strony skoroszytu i upewnij się, że odpowiadają wybranym opcjom renderowania.
-5. **Jak mogę jeszcze bardziej zoptymalizować wydajność?**
-   - Eksperymentuj z parametrami pamięci JVM i rozważ podzielenie dużych skoroszytów na mniejsze części w celu przetworzenia.
+
+**Jak renderować strony niesekwencyjne?**  
+Użyj wielu `ImageOrPrintOptions` konfiguracje i przechodzić przez nie w pętli, aby uzyskać renderowanie niesekwencyjne.
+
+**Czy mogę stosować tę metodę w przypadku dużych plików Excela?**  
+Tak, ale upewnij się, że zasoby Twojego systemu są wystarczające do wydajnej obsługi większych skoroszytów.
+
+**Czy możliwe jest renderowanie do formatów innych niż PNG?**  
+Oczywiście! Aspose.Cells obsługuje wiele formatów obrazów, takich jak JPEG i BMP.
+
+**Co zrobić, jeśli wystąpi błąd renderowania?**  
+Sprawdź ustawienia układu strony skoroszytu i upewnij się, że odpowiadają wybranym opcjom renderowania.
+
+**Jak mogę jeszcze bardziej zoptymalizować wydajność?**  
+Eksperymentuj z parametrami pamięci JVM i rozważ podzielenie dużych skoroszytów na mniejsze części w celu przetworzenia.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/cells/java/)

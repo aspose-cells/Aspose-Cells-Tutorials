@@ -146,20 +146,20 @@ Sẵn sàng để lặn sâu hơn? Kiểm tra [Tài liệu Aspose.Cells](https:/
 
 ## Phần Câu hỏi thường gặp
 
-1. **Siêu dữ liệu trong tệp Excel là gì?**
-   - Siêu dữ liệu bao gồm thông tin về tệp Excel, chẳng hạn như thông tin chi tiết về tác giả, ngày tạo và các thuộc tính tùy chỉnh được thêm vào cho các mục đích cụ thể.
+**Siêu dữ liệu trong tệp Excel là gì?**  
+Siêu dữ liệu bao gồm thông tin về tệp Excel, chẳng hạn như thông tin chi tiết về tác giả, ngày tạo và các thuộc tính tùy chỉnh được thêm vào cho các mục đích cụ thể.
 
-2. **Làm thế nào để thêm giấy phép tạm thời vào Aspose.Cells?**
-   - Ghé thăm [trang giấy phép tạm thời](https://purchase.aspose.com/temporary-license/) để yêu cầu một. Thực hiện theo hướng dẫn được cung cấp ở đó.
+**Làm thế nào để thêm giấy phép tạm thời vào Aspose.Cells?**  
+Ghé thăm [trang giấy phép tạm thời](https://purchase.aspose.com/temporary-license/) để yêu cầu một. Thực hiện theo hướng dẫn được cung cấp ở đó.
 
-3. **Tôi có thể sử dụng Aspose.Cells với các dự án .NET Core không?**
-   - Có, Aspose.Cells tương thích với cả ứng dụng .NET Framework và .NET Core.
+**Tôi có thể sử dụng Aspose.Cells với các dự án .NET Core không?**  
+Có, Aspose.Cells tương thích với cả ứng dụng .NET Framework và .NET Core.
 
-4. **Những vấn đề thường gặp khi thiết lập siêu dữ liệu là gì?**
-   - Đảm bảo đường dẫn tệp của bạn chính xác và bạn có đủ quyền cần thiết để đọc/ghi tệp ở những vị trí đó.
+**Những vấn đề thường gặp khi thiết lập siêu dữ liệu là gì?**  
+Đảm bảo đường dẫn tệp của bạn chính xác và bạn có đủ quyền cần thiết để đọc/ghi tệp ở những vị trí đó.
 
-5. **Làm thế nào để xóa các thuộc tính tùy chỉnh của tài liệu?**
-   - Sử dụng `meta.CustomDocumentProperties.Remove("PropertyName")` để xóa các thuộc tính cụ thể.
+**Làm thế nào để xóa các thuộc tính tùy chỉnh của tài liệu?**  
+Sử dụng `meta.CustomDocumentProperties.Remove("PropertyName")` để xóa các thuộc tính cụ thể.
 
 ## Tài nguyên
 

@@ -159,16 +159,21 @@ Bereit für den nächsten Schritt? Versuchen Sie noch heute, diese Lösungen in 
 ## FAQ-Bereich
 
 ### Häufig gestellte Fragen:
-1. **Wie verarbeite ich große Excel-Dateien effizient mit Aspose.Cells?**
-   - Verwenden Sie Stapelverarbeitungs- und Speicherverwaltungstechniken, um die Leistung zu optimieren.
-2. **Kann ich Abfragetabellen programmgesteuert aktualisieren?**
-   - Ja, Sie können `QueryTable.refresh()` Methode zum Aktualisieren der Daten nach Bedarf.
-3. **Was ist der Unterschied zwischen einer temporären Lizenz und einer gekauften Lizenz?**
-   - Eine temporäre Lizenz hebt die Evaluierungsbeschränkungen für Testzwecke auf, während eine gekaufte Lizenz vollen Zugriff ohne Einschränkungen bietet.
-4. **Ist Aspose.Cells Java mit allen Versionen von Excel-Dateien kompatibel?**
-   - Ja, es unterstützt verschiedene Excel-Dateiformate, darunter XLS, XLSX und mehr.
-5. **Wie löse ich häufige Probleme beim Laden von Arbeitsmappen?**
-   - Stellen Sie sicher, dass der Dateipfad korrekt ist, prüfen Sie, ob die Datei beschädigt ist, oder aktualisieren Sie auf die neueste Aspose.Cells-Version, um Fehlerbehebungen durchzuführen.
+
+**Wie verarbeite ich große Excel-Dateien effizient mit Aspose.Cells?**  
+Verwenden Sie Stapelverarbeitungs- und Speicherverwaltungstechniken, um die Leistung zu optimieren.
+
+**Kann ich Abfragetabellen programmgesteuert aktualisieren?**  
+Ja, Sie können `QueryTable.refresh()` Methode zum Aktualisieren der Daten nach Bedarf.
+
+**Was ist der Unterschied zwischen einer temporären Lizenz und einer gekauften Lizenz?**  
+Eine temporäre Lizenz hebt die Evaluierungsbeschränkungen für Testzwecke auf, während eine gekaufte Lizenz vollen Zugriff ohne Einschränkungen bietet.
+
+**Ist Aspose.Cells Java mit allen Versionen von Excel-Dateien kompatibel?**  
+Ja, es unterstützt verschiedene Excel-Dateiformate, darunter XLS, XLSX und mehr.
+
+**Wie löse ich häufige Probleme beim Laden von Arbeitsmappen?**  
+Stellen Sie sicher, dass der Dateipfad korrekt ist, prüfen Sie, ob die Datei beschädigt ist, oder aktualisieren Sie auf die neueste Aspose.Cells-Version, um Fehlerbehebungen durchzuführen.
 
 ## Ressourcen
 - [Aspose.Cells Java-Dokumentation](https://reference.aspose.com/cells/java/)

@@ -156,20 +156,20 @@ Hãy thử và xem tên hợp nhất tùy chỉnh có thể cải thiện quy tr
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Cells là gì?**  
-   Aspose.Cells là một thư viện mạnh mẽ cho phép các nhà phát triển làm việc với các tệp Excel theo chương trình mà không cần cài đặt Microsoft Office.
+**Aspose.Cells là gì?**  
+Aspose.Cells là một thư viện mạnh mẽ cho phép các nhà phát triển làm việc với các tệp Excel theo chương trình mà không cần cài đặt Microsoft Office.
 
-2. **Tôi có thể tùy chỉnh tên hàm khác không?**  
-   Vâng, bạn có thể mở rộng `GlobalizationSettings` lớp tiếp theo để tùy chỉnh thêm các chức năng khi cần thiết.
+**Tôi có thể tùy chỉnh tên hàm khác không?**  
+Vâng, bạn có thể mở rộng `GlobalizationSettings` lớp tiếp theo để tùy chỉnh thêm các chức năng khi cần thiết.
 
-3. **Làm thế nào để xử lý các tập dữ liệu lớn một cách hiệu quả?**  
-   Theo dõi mức sử dụng bộ nhớ và điều chỉnh cài đặt JVM để có hiệu suất tối ưu khi xử lý các tệp Excel lớn.
+**Làm thế nào để xử lý các tập dữ liệu lớn một cách hiệu quả?**  
+Theo dõi mức sử dụng bộ nhớ và điều chỉnh cài đặt JVM để có hiệu suất tối ưu khi xử lý các tệp Excel lớn.
 
-4. **Có giới hạn nào cho việc tùy chỉnh tên trong Aspose.Cells không?**  
-   Các tùy chỉnh phải tuân theo các phương pháp có sẵn trong `GlobalizationSettings`. Luôn kiểm tra tài liệu mới nhất để biết thông tin cập nhật.
+**Có giới hạn nào cho việc tùy chỉnh tên trong Aspose.Cells không?**  
+Các tùy chỉnh phải tuân theo các phương pháp có sẵn trong `GlobalizationSettings`. Luôn kiểm tra tài liệu mới nhất để biết thông tin cập nhật.
 
-5. **Nếu giấy phép của tôi không có hiệu lực ngay thì sao?**  
-   Đảm bảo tệp giấy phép của bạn được định vị chính xác và có thể truy cập được bằng môi trường thời gian chạy của ứng dụng.
+**Nếu giấy phép của tôi không có hiệu lực ngay thì sao?**  
+Đảm bảo tệp giấy phép của bạn được định vị chính xác và có thể truy cập được bằng môi trường thời gian chạy của ứng dụng.
 
 ## Tài nguyên
 

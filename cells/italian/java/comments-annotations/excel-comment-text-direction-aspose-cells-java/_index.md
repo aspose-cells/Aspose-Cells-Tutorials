@@ -126,16 +126,21 @@ Quando lavori con Aspose.Cells e Java, tieni a mente questi suggerimenti:
 Seguendo questa guida, hai imparato a manipolare la direzione del testo nei commenti di Excel utilizzando Aspose.Cells per Java. Questa funzionalità migliora significativamente la chiarezza dei documenti, soprattutto in ambienti multilingue. Esplora altre funzionalità di Aspose.Cells o integra la tua soluzione in sistemi più grandi!
 
 ## Sezione FAQ
-1. **Che cos'è Aspose.Cells per Java?**
-   - Una libreria che fornisce funzionalità per lavorare con file Excel nelle applicazioni Java.
-2. **Posso cambiare la direzione del testo nei commenti esistenti?**
-   - Sì, puoi modificare le proprietà dei commenti esistenti come dimostrato sopra.
-3. **Come posso gestire in modo efficiente file Excel di grandi dimensioni?**
-   - Utilizza le funzionalità di streaming di Aspose.Cells e carica solo le parti necessarie del file per risparmiare memoria.
-4. **Cosa succede se l'allineamento del testo non funziona come previsto?**
-   - Controlla attentamente le impostazioni di allineamento, assicurati di utilizzare gli enum corretti e verifica che l'oggetto commento sia correttamente referenziato.
-5. **Esiste un modo per automatizzare questo processo per più file?**
-   - Sì, iterando su una raccolta di file in Java, è possibile applicare queste modifiche a livello di programmazione a tutti i documenti.
+
+**Che cos'è Aspose.Cells per Java?**  
+Una libreria che fornisce funzionalità per lavorare con file Excel nelle applicazioni Java.
+
+**Posso cambiare la direzione del testo nei commenti esistenti?**  
+Sì, puoi modificare le proprietà dei commenti esistenti come dimostrato sopra.
+
+**Come posso gestire in modo efficiente file Excel di grandi dimensioni?**  
+Utilizza le funzionalità di streaming di Aspose.Cells e carica solo le parti necessarie del file per risparmiare memoria.
+
+**Cosa succede se l'allineamento del testo non funziona come previsto?**  
+Controlla attentamente le impostazioni di allineamento, assicurati di utilizzare gli enum corretti e verifica che l'oggetto commento sia correttamente referenziato.
+
+**Esiste un modo per automatizzare questo processo per più file?**  
+Sì, iterando su una raccolta di file in Java, è possibile applicare queste modifiche a livello di programmazione a tutti i documenti.
 
 ## Risorse
 Per informazioni più dettagliate, visita la documentazione ufficiale di Aspose ed esplora le funzionalità aggiuntive:

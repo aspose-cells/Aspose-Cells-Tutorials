@@ -139,16 +139,21 @@ W tym samouczku pokazano, jak zaimplementować niestandardowe sumy częściowe z
 **Następne kroki:** Eksperymentuj dalej, dodając inne funkcje konsolidacji lub integrując te funkcjonalności w większych aplikacjach.
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.Cells dla .NET?**
-   - Jest to biblioteka umożliwiająca programistom pracę z plikami Excela programowo, bez konieczności instalowania pakietu Microsoft Office.
-2. **Jak radzić sobie z błędami podczas obliczania formuł?**
-   - Upewnij się, że wszystkie zakresy komórek są poprawnie określone i sprawdź, czy w skoroszycie nie występują odwołania cykliczne.
-3. **Czy mogę stosować niestandardowe etykiety sum częściowych dla różnych funkcji?**
-   - Tak, przedłuż `GetTotalName` metoda obsługi różnych typów funkcji konsolidacyjnych wykraczających poza same średnie.
-4. **Czy korzystanie z Aspose.Cells jest bezpłatne?**
-   - Wersja próbna jest dostępna z pełnym dostępem do funkcji przez 30 dni. Aby kontynuować korzystanie, wymagany jest zakup licencji.
-5. **Czy korzystając z tej biblioteki mogę przetwarzać wiele skoroszytów jednocześnie?**
-   - Tak, poprzez iterowanie po każdym skoroszycie w pętli i stosowanie podobnych operacji, jak pokazano powyżej.
+
+**Czym jest Aspose.Cells dla .NET?**  
+Jest to biblioteka umożliwiająca programistom pracę z plikami Excela programowo, bez konieczności instalowania pakietu Microsoft Office.
+
+**Jak radzić sobie z błędami podczas obliczania formuł?**  
+Upewnij się, że wszystkie zakresy komórek są poprawnie określone i sprawdź, czy w skoroszycie nie występują odwołania cykliczne.
+
+**Czy mogę stosować niestandardowe etykiety sum częściowych dla różnych funkcji?**  
+Tak, przedłuż `GetTotalName` metoda obsługi różnych typów funkcji konsolidacyjnych wykraczających poza same średnie.
+
+**Czy korzystanie z Aspose.Cells jest bezpłatne?**  
+Wersja próbna jest dostępna z pełnym dostępem do funkcji przez 30 dni. Aby kontynuować korzystanie, wymagany jest zakup licencji.
+
+**Czy korzystając z tej biblioteki mogę przetwarzać wiele skoroszytów jednocześnie?**  
+Tak, poprzez iterowanie po każdym skoroszycie w pętli i stosowanie podobnych operacji, jak pokazano powyżej.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/)

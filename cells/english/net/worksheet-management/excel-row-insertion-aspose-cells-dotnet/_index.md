@@ -152,16 +152,20 @@ By following this guide, you’ve learned how to efficiently manipulate Excel fi
 
 ## FAQ Section
 
-1. **How do I handle very large Excel files with Aspose.Cells?**
-   - Use streaming APIs for memory-efficient processing of large datasets.
-2. **Can Aspose.Cells work with both .xls and .xlsx formats?**
-   - Yes, it supports multiple Excel file formats including .xls and .xlsx.
-3. **Is there a cost to using Aspose.Cells in production?**
-   - A commercial license is required for production use, but a free trial is available.
-4. **Can I manipulate charts with Aspose.Cells?**
-   - Absolutely! The library provides comprehensive chart manipulation capabilities.
-5. **What if I encounter errors while inserting rows?**
-   - Ensure the file isn't corrupted and that you have sufficient permissions to modify it.
+**How do I handle very large Excel files with Aspose.Cells?**  
+Use streaming APIs for memory-efficient processing of large datasets.
+
+**Can Aspose.Cells work with both .xls and .xlsx formats?**  
+Yes, it supports multiple Excel file formats including .xls and .xlsx.
+
+**Is there a cost to using Aspose.Cells in production?**  
+A commercial license is required for production use, but a free trial is available.
+
+**Can I manipulate charts with Aspose.Cells?**  
+Absolutely! The library provides comprehensive chart manipulation capabilities.
+
+**What if I encounter errors while inserting rows?**  
+Ensure the file isn't corrupted and that you have sufficient permissions to modify it.
 
 ## Resources
 

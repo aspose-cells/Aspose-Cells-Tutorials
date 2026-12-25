@@ -150,20 +150,20 @@ Sẵn sàng triển khai các giải pháp này? Bắt đầu bằng cách tải
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để xác thực các ô không có danh sách thả xuống bằng Aspose.Cells?**
-   - Bạn có thể kiểm tra các loại xác thực khác như định dạng ngày tháng hoặc số trong thuộc tính ô.
+**Làm thế nào để xác thực các ô không có danh sách thả xuống bằng Aspose.Cells?**  
+Bạn có thể kiểm tra các loại xác thực khác như định dạng ngày tháng hoặc số trong thuộc tính ô.
 
-2. **Tôi phải làm gì nếu tên bài tập không đúng?**
-   - Kiểm tra lại sổ làm việc của bạn để đảm bảo bạn đang tham chiếu đúng tên bảng tính.
+**Tôi phải làm gì nếu tên bài tập không đúng?**  
+Kiểm tra lại sổ làm việc của bạn để đảm bảo bạn đang tham chiếu đúng tên bảng tính.
 
-3. **Aspose.Cells có thể xử lý các tệp Excel lớn một cách hiệu quả không?**
-   - Có, sử dụng các tính năng như `LoadOptions` để chỉ tải dữ liệu cần thiết, tối ưu hóa hiệu suất.
+**Aspose.Cells có thể xử lý các tệp Excel lớn một cách hiệu quả không?**  
+Có, sử dụng các tính năng như `LoadOptions` để chỉ tải dữ liệu cần thiết, tối ưu hóa hiệu suất.
 
-4. **Có cần giấy phép thương mại để sử dụng cho mục đích sản xuất không?**
-   - Giấy phép tạm thời hoặc dùng thử là đủ cho quá trình phát triển; hãy mua giấy phép để triển khai sản xuất.
+**Có cần giấy phép thương mại để sử dụng cho mục đích sản xuất không?**  
+Giấy phép tạm thời hoặc dùng thử là đủ cho quá trình phát triển; hãy mua giấy phép để triển khai sản xuất.
 
-5. **Làm thế nào tôi có thể tích hợp Aspose.Cells với các hệ thống khác?**
-   - Khám phá các API và thư viện cho phép xuất dữ liệu từ Excel sang các định dạng khác, chẳng hạn như JSON hoặc XML, giúp tích hợp dễ dàng hơn.
+**Làm thế nào tôi có thể tích hợp Aspose.Cells với các hệ thống khác?**  
+Khám phá các API và thư viện cho phép xuất dữ liệu từ Excel sang các định dạng khác, chẳng hạn như JSON hoặc XML, giúp tích hợp dễ dàng hơn.
 
 ## Tài nguyên
 

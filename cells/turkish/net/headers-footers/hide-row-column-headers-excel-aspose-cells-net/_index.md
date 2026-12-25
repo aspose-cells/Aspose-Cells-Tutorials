@@ -122,16 +122,21 @@ Artık, Aspose.Cells .NET kullanarak Excel dosyalarındaki satır ve sütun baş
 Aspose.Cells'i keşfetmeye devam etmek için veri doğrulama veya grafik manipülasyonu gibi diğer özellikleri incelemeyi düşünün. Daha fazla deneme yapmak, projelerinizde bu aracın tüm potansiyelinden yararlanmanıza yardımcı olacaktır.
 
 ## SSS Bölümü
-1. **Aspose.Cells .NET nedir?**
-   - Excel dosyalarını programlı olarak yönetmek için bir kütüphane olup, dosya oluşturma, düzenleme ve biçimlendirme gibi geniş bir yelpazede işlevsellik sunar.
-2. **Projem için Aspose.Cells'i nasıl kurarım?**
-   - NuGet Paket Yöneticisini şu şekilde kullanın: `Install-Package Aspose.Cells` veya .NET CLI aracılığıyla.
-3. **Lisans satın almadan Aspose.Cells'i kullanabilir miyim?**
-   - Evet, deneme sürümünü kullanarak kısıtlamalarla birlikte ücretsiz deneyebilirsiniz.
-4. **Aspose.Cells hangi dosya formatlarını destekler?**
-   - XLS ve XLSX dahil olmak üzere çeşitli Excel formatlarını destekler.
-5. **Aspose.Cells'te büyük dosyaları nasıl etkili bir şekilde yönetebilirim?**
-   - Kaynak kullanımını en aza indirerek ve kütüphanenin sağladığı verimli veri işleme yöntemlerinden yararlanarak performansı optimize edin.
+
+**Aspose.Cells .NET nedir?**  
+Excel dosyalarını programlı olarak yönetmek için bir kütüphane olup, dosya oluşturma, düzenleme ve biçimlendirme gibi geniş bir yelpazede işlevsellik sunar.
+
+**Projem için Aspose.Cells'i nasıl kurarım?**  
+NuGet Paket Yöneticisini şu şekilde kullanın: `Install-Package Aspose.Cells` veya .NET CLI aracılığıyla.
+
+**Lisans satın almadan Aspose.Cells'i kullanabilir miyim?**  
+Evet, deneme sürümünü kullanarak kısıtlamalarla birlikte ücretsiz deneyebilirsiniz.
+
+**Aspose.Cells hangi dosya formatlarını destekler?**  
+XLS ve XLSX dahil olmak üzere çeşitli Excel formatlarını destekler.
+
+**Aspose.Cells'te büyük dosyaları nasıl etkili bir şekilde yönetebilirim?**  
+Kaynak kullanımını en aza indirerek ve kütüphanenin sağladığı verimli veri işleme yöntemlerinden yararlanarak performansı optimize edin.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/)

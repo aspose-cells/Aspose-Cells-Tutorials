@@ -155,20 +155,21 @@ Fedezzen fel további funkciókat, például a feltételes formázási szabályo
 Próbáld ki ezeket a lépéseket, hogy még ma fejleszd az Excel-jelentéskészítési képességeidet!
 
 ## GYIK szekció
-1. **Hogyan telepíthetem az Aspose.Cells for .NET-et?**
-   - Telepítés a NuGet csomagkezelőn keresztül a következővel: `dotnet add package Aspose.Cells`.
 
-2. **Használhatom az Aspose.Cells-t licenc nélkül?**
-   - Igen, elkezdheted egy ingyenes próbaverzióval, de vannak korlátok a funkcionalitásban.
+**Hogyan telepíthetem az Aspose.Cells for .NET-et?**  
+Telepítés a NuGet csomagkezelőn keresztül a következővel: `dotnet add package Aspose.Cells`.
 
-3. **Milyen típusú ikonokat adhatok hozzá a cellákhoz?**
-   - Közlekedési lámpák, nyilak, csillagok, szimbólumok és zászlók használatával `ConditionalFormattingIcon`.
+**Használhatom az Aspose.Cells-t licenc nélkül?**  
+Igen, elkezdheted egy ingyenes próbaverzióval, de vannak korlátok a funkcionalitásban.
 
-4. **Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells-ben?**
-   - Használjon hatékony memóriakezelési gyakorlatokat, és optimalizálja a munkafüzetét.
+**Milyen típusú ikonokat adhatok hozzá a cellákhoz?**  
+Közlekedési lámpák, nyilak, csillagok, szimbólumok és zászlók használatával `ConditionalFormattingIcon`.
 
-5. **Lehetséges az Aspose.Cells integrálása más rendszerekkel?**
-   - Igen, az Aspose.Cells integrálható különféle platformokkal a fokozott adatfeldolgozás érdekében.
+**Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells-ben?**  
+Használjon hatékony memóriakezelési gyakorlatokat, és optimalizálja a munkafüzetét.
+
+**Lehetséges az Aspose.Cells integrálása más rendszerekkel?**  
+Igen, az Aspose.Cells integrálható különféle platformokkal a fokozott adatfeldolgozás érdekében.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/net/)

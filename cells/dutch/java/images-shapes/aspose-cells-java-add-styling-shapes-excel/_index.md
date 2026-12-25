@@ -149,20 +149,20 @@ Experimenteer met verschillende vormtypen en -stijlen of integreer de bibliothee
 
 ## FAQ-sectie
 
-1. **Welke versies van Aspose.Cells zijn compatibel met Java 11?**
-   - Versie 25.3 en later zouden compatibel moeten zijn, maar controleer altijd de release-opmerkingen voor specifieke vereisten.
-   
-2. **Hoe pas ik een verloopvulling toe op andere vormen dan rechthoeken?**
-   - De methode `setOneColorGradient` kunnen op vergelijkbare wijze worden toegepast op verschillende vormtypen die vullingen ondersteunen.
+**Welke versies van Aspose.Cells zijn compatibel met Java 11?**  
+Versie 25.3 en later zouden compatibel moeten zijn, maar controleer altijd de release-opmerkingen voor specifieke vereisten.
 
-3. **Kan Aspose.Cells grote Excel-bestanden efficiënt verwerken?**
-   - Ja, met het juiste geheugenbeheer en bibliotheekupdates kan het grote bestanden goed verwerken.
+**Hoe pas ik een verloopvulling toe op andere vormen dan rechthoeken?**  
+De methode `setOneColorGradient` kunnen op vergelijkbare wijze worden toegepast op verschillende vormtypen die vullingen ondersteunen.
 
-4. **Wat zijn enkele veelvoorkomende problemen bij het stylen van vormen in Aspose.Cells?**
-   - Veelvoorkomende valkuilen zijn onder meer onjuiste coördinateninstellingen of het niet toepassen van stijlen voordat de werkmap wordt opgeslagen.
+**Kan Aspose.Cells grote Excel-bestanden efficiënt verwerken?**  
+Ja, met het juiste geheugenbeheer en bibliotheekupdates kan het grote bestanden goed verwerken.
 
-5. **Hoe kan ik bijdragen aan het verbeteren van de documentatie of functies van Aspose.Cells?**
-   - Betrek de gemeenschap bij hun [ondersteuningsforum](https://forum.aspose.com/c/cells/9) en deel feedback of suggesties voor verbeteringen.
+**Wat zijn enkele veelvoorkomende problemen bij het stylen van vormen in Aspose.Cells?**  
+Veelvoorkomende valkuilen zijn onder meer onjuiste coördinateninstellingen of het niet toepassen van stijlen voordat de werkmap wordt opgeslagen.
+
+**Hoe kan ik bijdragen aan het verbeteren van de documentatie of functies van Aspose.Cells?**  
+Betrek de gemeenschap bij hun [ondersteuningsforum](https://forum.aspose.com/c/cells/9) en deel feedback of suggesties voor verbeteringen.
 
 ## Bronnen
 - **Documentatie:** Ontdek gedetailleerde gidsen op [Aspose-documentatie](https://reference.aspose.com/cells/java/).

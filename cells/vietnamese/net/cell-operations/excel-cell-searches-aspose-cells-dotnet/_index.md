@@ -189,20 +189,20 @@ Sẵn sàng bắt đầu chưa? Khám phá các nguồn lực của chúng tôi 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Cells dành cho .NET là gì?**
-   - Một thư viện cho phép bạn làm việc với các tệp Excel trong ứng dụng .NET của mình, cung cấp nhiều chức năng bao gồm cả tìm kiếm ô.
+**Aspose.Cells dành cho .NET là gì?**  
+Một thư viện cho phép bạn làm việc với các tệp Excel trong ứng dụng .NET của mình, cung cấp nhiều chức năng bao gồm cả tìm kiếm ô.
 
-2. **Làm thế nào để cài đặt Aspose.Cells vào dự án của tôi?**
-   - Sử dụng .NET CLI hoặc Package Manager như được hiển thị ở trên để thêm nó vào các phụ thuộc của dự án bạn.
+**Làm thế nào để cài đặt Aspose.Cells vào dự án của tôi?**  
+Sử dụng .NET CLI hoặc Package Manager như được hiển thị ở trên để thêm nó vào các phụ thuộc của dự án bạn.
 
-3. **Tôi có thể sử dụng Aspose.Cells miễn phí không?**
-   - Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí, nhưng bạn sẽ cần giấy phép để có đầy đủ chức năng và hỗ trợ.
+**Tôi có thể sử dụng Aspose.Cells miễn phí không?**  
+Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí, nhưng bạn sẽ cần giấy phép để có đầy đủ chức năng và hỗ trợ.
 
-4. **Một số vấn đề thường gặp khi sử dụng FindOptions là gì?**
-   - Đảm bảo rằng `LookInType` Và `LookAtType` cài đặt phù hợp với tiêu chí tìm kiếm của bạn để tránh những kết quả không mong muốn.
+**Một số vấn đề thường gặp khi sử dụng FindOptions là gì?**  
+Đảm bảo rằng `LookInType` Và `LookAtType` cài đặt phù hợp với tiêu chí tìm kiếm của bạn để tránh những kết quả không mong muốn.
 
-5. **Làm thế nào để tối ưu hóa hiệu suất khi tìm kiếm trong các tệp Excel lớn?**
-   - Tập trung vào các tìm kiếm có mục tiêu, quản lý bộ nhớ một cách khôn ngoan và sử dụng các phương pháp mã hóa hiệu quả.
+**Làm thế nào để tối ưu hóa hiệu suất khi tìm kiếm trong các tệp Excel lớn?**  
+Tập trung vào các tìm kiếm có mục tiêu, quản lý bộ nhớ một cách khôn ngoan và sử dụng các phương pháp mã hóa hiệu quả.
 
 ## Tài nguyên
 

@@ -169,16 +169,21 @@ System.out.println("CheckIfValidationInCellDropDown completed successfully");
 **號召性用語：** 在您的下一個專案中實施這些解決方案，看看它在高效管理 Excel 文件方面帶來的不同！
 
 ## 常見問題部分
-1. **什麼是 Aspose.Cells for Java？**
-   - 一個強大的庫，用於以程式設計方式操作 Excel 文件，支援建立、編輯和驗證 Excel 文件等各種功能。
-2. **如何為我的專案安裝 Aspose.Cells？**
-   - 使用 Maven 或 Gradle（如上所示）將 Aspose.Cells 新增為專案設定檔中的依賴項。
-3. **我可以在不購買許可證的情況下使用 Aspose.Cells 嗎？**
-   - 是的，您可以免費試用，但在您獲得臨時或購買許可證之前，某些功能可能會受到限制。
-4. **在 Excel 文件中使用下拉驗證的主要好處是什麼？**
-   - 下拉式選單透過將輸入限制為預先定義的選項來幫助確保一致且準確的資料輸入。
-5. **如何解決驗證下拉式選單時出現的問題？**
-   - 檢查檔案路徑、工作表名稱和儲存格參考的正確性；請參閱 Aspose.Cells 文件以取得進階故障排除提示。
+
+**什麼是 Aspose.Cells for Java？**  
+一個強大的庫，用於以程式設計方式操作 Excel 文件，支援建立、編輯和驗證 Excel 文件等各種功能。
+
+**如何為我的專案安裝 Aspose.Cells？**  
+使用 Maven 或 Gradle（如上所示）將 Aspose.Cells 新增為專案設定檔中的依賴項。
+
+**我可以在不購買許可證的情況下使用 Aspose.Cells 嗎？**  
+是的，您可以免費試用，但在您獲得臨時或購買許可證之前，某些功能可能會受到限制。
+
+**在 Excel 文件中使用下拉驗證的主要好處是什麼？**  
+下拉式選單透過將輸入限制為預先定義的選項來幫助確保一致且準確的資料輸入。
+
+**如何解決驗證下拉式選單時出現的問題？**  
+檢查檔案路徑、工作表名稱和儲存格參考的正確性；請參閱 Aspose.Cells 文件以取得進階故障排除提示。
 
 ## 資源
 - [Aspose.Cells Java文檔](https://reference.aspose.com/cells/java/)

@@ -153,16 +153,21 @@ Xin chúc mừng! Bạn đã học cách tải sổ làm việc Excel, truy cậ
 Hãy thử áp dụng những kỹ thuật này vào dự án của bạn ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp
-1. **Sự khác biệt giữa khoảng cách ký tự và khoảng cách dòng là gì?**
-   - Khoảng cách ký tự điều chỉnh khoảng cách giữa các ký tự; khoảng cách dòng điều chỉnh khoảng cách giữa các dòng văn bản.
-2. **Tôi có thể sử dụng Aspose.Cells với các ngôn ngữ lập trình khác không?**
-   - Có, Aspose cung cấp các thư viện cho .NET, C++, Python, v.v.
-3. **Tôi có cần giấy phép để bắt đầu sử dụng Aspose.Cells không?**
-   - Có bản dùng thử miễn phí, nhưng để có đầy đủ tính năng, bạn sẽ cần giấy phép tạm thời hoặc mua.
-4. **Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả bằng Aspose.Cells?**
-   - Sử dụng các kỹ thuật quản lý bộ nhớ và cân nhắc tối ưu hóa cài đặt môi trường Java của bạn.
-5. **Tôi có thể tùy chỉnh các thuộc tính văn bản khác ngoài khoảng cách ký tự không?**
-   - Chắc chắn rồi! Bạn có thể thay đổi kích thước phông chữ, màu sắc, kiểu chữ và nhiều thứ khác bằng các phương pháp tương tự trong Aspose.Cells.
+
+**Sự khác biệt giữa khoảng cách ký tự và khoảng cách dòng là gì?**  
+Khoảng cách ký tự điều chỉnh khoảng cách giữa các ký tự; khoảng cách dòng điều chỉnh khoảng cách giữa các dòng văn bản.
+
+**Tôi có thể sử dụng Aspose.Cells với các ngôn ngữ lập trình khác không?**  
+Có, Aspose cung cấp các thư viện cho .NET, C++, Python, v.v.
+
+**Tôi có cần giấy phép để bắt đầu sử dụng Aspose.Cells không?**  
+Có bản dùng thử miễn phí, nhưng để có đầy đủ tính năng, bạn sẽ cần giấy phép tạm thời hoặc mua.
+
+**Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả bằng Aspose.Cells?**  
+Sử dụng các kỹ thuật quản lý bộ nhớ và cân nhắc tối ưu hóa cài đặt môi trường Java của bạn.
+
+**Tôi có thể tùy chỉnh các thuộc tính văn bản khác ngoài khoảng cách ký tự không?**  
+Chắc chắn rồi! Bạn có thể thay đổi kích thước phông chữ, màu sắc, kiểu chữ và nhiều thứ khác bằng các phương pháp tương tự trong Aspose.Cells.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/java/)

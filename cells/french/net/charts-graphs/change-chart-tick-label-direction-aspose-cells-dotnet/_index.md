@@ -150,20 +150,20 @@ Pour une exploration plus approfondie, envisagez d'approfondir d'autres fonction
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Cells pour .NET ?**
-   - C'est une bibliothèque puissante utilisée pour la manipulation de feuilles de calcul, y compris les graphiques.
+**Qu'est-ce qu'Aspose.Cells pour .NET ?**  
+C'est une bibliothèque puissante utilisée pour la manipulation de feuilles de calcul, y compris les graphiques.
 
-2. **Puis-je modifier les étiquettes de graduation sur plusieurs graphiques à la fois ?**
-   - Oui, parcourez la collection de graphiques dans votre feuille de calcul pour appliquer les modifications à tous les graphiques.
+**Puis-je modifier les étiquettes de graduation sur plusieurs graphiques à la fois ?**  
+Oui, parcourez la collection de graphiques dans votre feuille de calcul pour appliquer les modifications à tous les graphiques.
 
-3. **Ai-je besoin d'une licence pour une utilisation commerciale d'Aspose.Cells ?**
-   - Un achat ou une licence temporaire est requis pour les applications commerciales au-delà des limitations d'essai.
+**Ai-je besoin d'une licence pour une utilisation commerciale d'Aspose.Cells ?**  
+Un achat ou une licence temporaire est requis pour les applications commerciales au-delà des limitations d'essai.
 
-4. **Comment puis-je résoudre les problèmes de manipulation de graphiques ?**
-   - Assurez-vous que les indices et les chemins de graphique corrects sont définis et reportez-vous à la documentation pour les paramètres de méthode.
+**Comment puis-je résoudre les problèmes de manipulation de graphiques ?**  
+Assurez-vous que les indices et les chemins de graphique corrects sont définis et reportez-vous à la documentation pour les paramètres de méthode.
 
-5. **Aspose.Cells peut-il gérer efficacement de grands ensembles de données ?**
-   - Oui, il est optimisé pour les performances, mais envisagez de traiter les données en blocs gérables pour de meilleurs résultats.
+**Aspose.Cells peut-il gérer efficacement de grands ensembles de données ?**  
+Oui, il est optimisé pour les performances, mais envisagez de traiter les données en blocs gérables pour de meilleurs résultats.
 
 ## Ressources
 - **Documentation:** [Documentation Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

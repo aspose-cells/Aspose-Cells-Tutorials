@@ -146,16 +146,20 @@ Bu kılavuzu takip ederek, Aspose.Cells for .NET kullanarak Excel sayfalarından
 
 ## SSS Bölümü
 
-1. **Aspose.Cells for .NET'i nasıl kurarım?**
-   - .NET CLI komutunu kullanın `dotnet add package Aspose.Cells` veya Paket Yöneticisi Konsolu ile `Install-Package Aspose.Cells`.
-2. **Birden fazla çalışma sayfasından aynı anda bölmeleri kaldırabilir miyim?**
-   - Evet, her çalışma sayfasını kullanarak dolaşın `Workbook.Worksheets` ve uygula `RemoveSplit()` her birine.
-3. **Excel dosyam şifreyle korunuyorsa ne olur?**
-   - Çalışma kitabını yüklerken parolayı girmeniz gerekiyor: `new Workbook("path", new LoadOptions { Password = "yourpassword" });`.
-4. **Aspose.Cells ile büyük veri kümelerini nasıl verimli bir şekilde yönetebilirim?**
-   - Bellek kullanımını yöneterek, verileri toplu olarak işleyerek ve dosya işlemlerini en aza indirerek kodunuzu optimize edin.
-5. **Birden fazla dosyada bölme kaldırma işlemini otomatikleştirmenin bir yolu var mı?**
-   - Evet, C# uygulamanızda Excel dosyalarının bir dizini üzerinde yineleme yapan ve aşağıdakini uygulayan bir döngü uygulayın: `RemoveSplit()` Her birine bir yöntem.
+**Aspose.Cells for .NET'i nasıl kurarım?**  
+.NET CLI komutunu kullanın `dotnet add package Aspose.Cells` veya Paket Yöneticisi Konsolu ile `Install-Package Aspose.Cells`.
+
+**Birden fazla çalışma sayfasından aynı anda bölmeleri kaldırabilir miyim?**  
+Evet, her çalışma sayfasını kullanarak dolaşın `Workbook.Worksheets` ve uygula `RemoveSplit()` her birine.
+
+**Excel dosyam şifreyle korunuyorsa ne olur?**  
+Çalışma kitabını yüklerken parolayı girmeniz gerekiyor: `new Workbook("path", new LoadOptions { Password = "yourpassword" });`.
+
+**Aspose.Cells ile büyük veri kümelerini nasıl verimli bir şekilde yönetebilirim?**  
+Bellek kullanımını yöneterek, verileri toplu olarak işleyerek ve dosya işlemlerini en aza indirerek kodunuzu optimize edin.
+
+**Birden fazla dosyada bölme kaldırma işlemini otomatikleştirmenin bir yolu var mı?**  
+Evet, C# uygulamanızda Excel dosyalarının bir dizini üzerinde yineleme yapan ve aşağıdakini uygulayan bir döngü uygulayın: `RemoveSplit()` Her birine bir yöntem.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/)

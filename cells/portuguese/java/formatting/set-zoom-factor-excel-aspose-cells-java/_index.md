@@ -115,20 +115,21 @@ Você aprendeu a definir o fator de zoom de uma planilha usando o Aspose.Cells p
 Os próximos passos podem incluir explorar manipulações mais complexas do Excel ou automatizar processos de geração de relatórios.
 
 ## Seção de perguntas frequentes
-1. **Qual é o nível máximo de zoom que posso definir com o Aspose.Cells?**
-   - Você pode definir qualquer valor inteiro entre 10 e 400 como fator de zoom.
 
-2. **Posso alterar o zoom de várias planilhas de uma só vez?**
-   - Sim, itere sobre seu `WorksheetCollection` para aplicar alterações em todas as planilhas.
+**Qual é o nível máximo de zoom que posso definir com o Aspose.Cells?**  
+Você pode definir qualquer valor inteiro entre 10 e 400 como fator de zoom.
 
-3. **É possível reverter para o nível de zoom padrão programaticamente?**
-   - Definir o fator de zoom de volta para 100 restaura a visualização padrão.
+**Posso alterar o zoom de várias planilhas de uma só vez?**  
+Sim, itere sobre seu `WorksheetCollection` para aplicar alterações em todas as planilhas.
 
-4. **Como o Aspose.Cells lida com arquivos grandes do Excel em termos de desempenho?**
-   - Ele é otimizado para desempenho, mas considere dividir pastas de trabalho muito grandes em menores, se possível.
+**É possível reverter para o nível de zoom padrão programaticamente?**  
+Definir o fator de zoom de volta para 100 restaura a visualização padrão.
 
-5. **Posso usar esse recurso com outras linguagens de programação suportadas pelo Aspose.Cells?**
-   - Sim, existe uma funcionalidade semelhante para .NET e outras plataformas suportadas pelo Aspose.Cells.
+**Como o Aspose.Cells lida com arquivos grandes do Excel em termos de desempenho?**  
+Ele é otimizado para desempenho, mas considere dividir pastas de trabalho muito grandes em menores, se possível.
+
+**Posso usar esse recurso com outras linguagens de programação suportadas pelo Aspose.Cells?**  
+Sim, existe uma funcionalidade semelhante para .NET e outras plataformas suportadas pelo Aspose.Cells.
 
 ## Recursos
 - **Documentação:** [Documentação Java do Aspose.Cells](https://reference.aspose.com/cells/java/)

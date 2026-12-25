@@ -163,20 +163,21 @@ Az útmutató követésével megtanultad, hogyan állíthatsz be könyvtárakat 
 Próbáld ki ezeket a megoldásokat a következő projektedben, és nézd meg, milyen különbséget jelentenek!
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells .NET-hez?**
-   - Egy olyan könyvtár, amely lehetővé teszi az Excel-fájlok programozott kezelését, olyan funkciókat kínálva, mint a munkafüzetek létrehozása, kezelése és formázása.
 
-2. **Hogyan telepíthetem az Aspose.Cells-t a projektembe?**
-   - Használja a .NET CLI-t vagy a csomagkezelőt a következőkkel: `dotnet add package Aspose.Cells` vagy `PM> NuGet\Install-Package Aspose.Cells`.
+**Mi az Aspose.Cells .NET-hez?**  
+Egy olyan könyvtár, amely lehetővé teszi az Excel-fájlok programozott kezelését, olyan funkciókat kínálva, mint a munkafüzetek létrehozása, kezelése és formázása.
 
-3. **Teljes sorokat vagy oszlopokat is formázhatok?**
-   - Igen, az Aspose.Cells által biztosított metódusok segítségével stílusokat alkalmazhatsz teljes sorokra és oszlopokra.
+**Hogyan telepíthetem az Aspose.Cells-t a projektembe?**  
+Használja a .NET CLI-t vagy a csomagkezelőt a következőkkel: `dotnet add package Aspose.Cells` vagy `PM> NuGet\Install-Package Aspose.Cells`.
 
-4. **Milyen gyakori problémák merülhetnek fel munkafüzetek mentésekor?**
-   - A fájlok mentésének megkísérlése előtt győződjön meg arról, hogy a könyvtárak léteznek, és kezelje a fájlengedélyekkel kapcsolatos kivételeket.
+**Teljes sorokat vagy oszlopokat is formázhatok?**  
+Igen, az Aspose.Cells által biztosított metódusok segítségével stílusokat alkalmazhatsz teljes sorokra és oszlopokra.
 
-5. **Hogyan optimalizálhatom a teljesítményt nagy Excel fájlokkal?**
-   - Használjon memóriahatékony gyakorlatokat, például adatfolyamot, a teljes fájlok memóriába töltése helyett.
+**Milyen gyakori problémák merülhetnek fel munkafüzetek mentésekor?**  
+A fájlok mentésének megkísérlése előtt győződjön meg arról, hogy a könyvtárak léteznek, és kezelje a fájlengedélyekkel kapcsolatos kivételeket.
+
+**Hogyan optimalizálhatom a teljesítményt nagy Excel fájlokkal?**  
+Használjon memóriahatékony gyakorlatokat, például adatfolyamot, a teljes fájlok memóriába töltése helyett.
 
 ## Erőforrás
 - [Aspose.Cells .NET dokumentáció](https://reference.aspose.com/cells/net/)

@@ -145,20 +145,20 @@ Sie beherrschen nun das Erstellen und Gestalten benannter Bereiche in Excel mit 
 
 ## FAQ-Bereich
 
-1. **Was ist ein benannter Bereich?**
-   Mit einem benannten Bereich können Sie einem bestimmten Satz von Zellen in einem Excel-Blatt einen beschreibenden Namen zuweisen und so die Datenreferenzierung vereinfachen.
+**Was ist ein benannter Bereich?**  
+Mit einem benannten Bereich können Sie einem bestimmten Satz von Zellen in einem Excel-Blatt einen beschreibenden Namen zuweisen und so die Datenreferenzierung vereinfachen.
 
-2. **Wie wende ich mit Aspose.Cells .NET mehrere Stile auf einen Bereich an?**
-   Erstellen Sie separate `Style` Objekte für jedes Stilattribut und wenden Sie sie sequenziell mit dem `SetStyle` Verfahren.
+**Wie wende ich mit Aspose.Cells .NET mehrere Stile auf einen Bereich an?**  
+Erstellen Sie separate `Style` Objekte für jedes Stilattribut und wenden Sie sie sequenziell mit dem `SetStyle` Verfahren.
 
-3. **Kann ich benannte Bereiche in verschiedenen Arbeitsblättern derselben Arbeitsmappe verwenden?**
-   Ja, benannte Bereiche können auf jedem Arbeitsblatt innerhalb derselben Arbeitsmappe definiert werden, wodurch die Verweise zwischen Blättern verbessert werden.
+**Kann ich benannte Bereiche in verschiedenen Arbeitsblättern derselben Arbeitsmappe verwenden?**  
+Ja, benannte Bereiche können auf jedem Arbeitsblatt innerhalb derselben Arbeitsmappe definiert werden, wodurch die Verweise zwischen Blättern verbessert werden.
 
-4. **Welche häufigen Probleme treten beim Formatieren von Bereichen mit Aspose.Cells .NET auf?**
-   Zu den häufigen Problemen gehört das Vergessen, vor Vorgängen eine Lizenz anzuwenden, oder das falsche Festlegen von Stilattributen aufgrund falscher Eigenschaftsnamen.
+**Welche häufigen Probleme treten beim Formatieren von Bereichen mit Aspose.Cells .NET auf?**  
+Zu den häufigen Problemen gehört das Vergessen, vor Vorgängen eine Lizenz anzuwenden, oder das falsche Festlegen von Stilattributen aufgrund falscher Eigenschaftsnamen.
 
-5. **Wie stelle ich sicher, dass meine Excel-Dateien nach der Verwendung von Aspose.Cells für .NET optimiert bleiben?**
-   Bereinigen Sie nicht verwendete benannte Bereiche und Stile regelmäßig und ziehen Sie aus Effizienzgründen die Verwendung von Batch-Updates in Betracht.
+**Wie stelle ich sicher, dass meine Excel-Dateien nach der Verwendung von Aspose.Cells für .NET optimiert bleiben?**  
+Bereinigen Sie nicht verwendete benannte Bereiche und Stile regelmäßig und ziehen Sie aus Effizienzgründen die Verwendung von Batch-Updates in Betracht.
 
 ## Ressourcen
 

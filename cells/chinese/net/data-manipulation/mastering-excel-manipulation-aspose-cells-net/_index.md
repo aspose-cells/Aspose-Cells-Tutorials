@@ -172,20 +172,20 @@ Workbook workbook = new Workbook(SourceDir + "sampleGetIconSetsDataBars.xlsx");
 
 ## 常见问题解答部分
 
-1. **如何安装 Aspose.Cells？**
-   - 使用上面提供的 .NET CLI 或包管理器命令。
+**如何安装 Aspose.Cells？**  
+使用上面提供的 .NET CLI 或包管理器命令。
 
-2. **我可以将未经许可的 Aspose.Cells 用于商业用途吗？**
-   - 免费试用期结束后，若要进行商业使用则需要临时许可证。
+**我可以将未经许可的 Aspose.Cells 用于商业用途吗？**  
+免费试用期结束后，若要进行商业使用则需要临时许可证。
 
-3. **加载工作簿时有哪些常见问题？**
-   - 确保文件路径正确且可从应用程序环境访问。
+**加载工作簿时有哪些常见问题？**  
+确保文件路径正确且可从应用程序环境访问。
 
-4. **如何将条件格式结果保存为图像？**
-   - 使用 `ConditionalFormattingIcon` 类来提取和保存图标集。
+**如何将条件格式结果保存为图像？**  
+使用 `ConditionalFormattingIcon` 类来提取和保存图标集。
 
-5. **在哪里可以找到 Aspose.Cells 的更多高级功能？**
-   - 探索 [Aspose.Cells 文档](https://reference.aspose.com/cells/net/) 以获得详细的指南和示例。
+**在哪里可以找到 Aspose.Cells 的更多高级功能？**  
+探索 [Aspose.Cells 文档](https://reference.aspose.com/cells/net/) 以获得详细的指南和示例。
 
 ## 资源
 

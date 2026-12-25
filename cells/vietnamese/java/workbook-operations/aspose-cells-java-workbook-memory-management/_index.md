@@ -166,16 +166,20 @@ Chúng tôi khuyến khích bạn khám phá thêm và triển khai các giải 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Cells có thể hoạt động với các định dạng tệp khác không?**
-   Có, nó hỗ trợ nhiều định dạng khác nhau bao gồm CSV, JSON, XML, v.v.
-2. **Có giới hạn nào về kích thước sổ làm việc mà tôi có thể xử lý trong bộ nhớ không?**
-   Giới hạn duy nhất là bộ nhớ khả dụng của hệ thống và cấu hình không gian heap của Java.
-3. **Làm thế nào để khắc phục sự cố về hiệu suất với Aspose.Cells?**
-   Đảm bảo phân bổ bộ nhớ hợp lý và xem xét việc lập hồ sơ ứng dụng để tìm ra điểm nghẽn.
-4. **Aspose.Cells có thể tích hợp với các dịch vụ đám mây không?**
-   Có, bạn có thể sử dụng kết hợp với nhiều giải pháp lưu trữ đám mây khác nhau để xử lý tệp tin một cách liền mạch.
-5. **Có những tùy chọn cấp phép nào cho Aspose.Cells?**
-   Các tùy chọn bao gồm giấy phép dùng thử miễn phí, giấy phép tạm thời để đánh giá và gói mua thương mại.
+**Aspose.Cells có thể hoạt động với các định dạng tệp khác không?**  
+Có, nó hỗ trợ nhiều định dạng khác nhau bao gồm CSV, JSON, XML, v.v.
+
+**Có giới hạn nào về kích thước sổ làm việc mà tôi có thể xử lý trong bộ nhớ không?**  
+Giới hạn duy nhất là bộ nhớ khả dụng của hệ thống và cấu hình không gian heap của Java.
+
+**Làm thế nào để khắc phục sự cố về hiệu suất với Aspose.Cells?**  
+Đảm bảo phân bổ bộ nhớ hợp lý và xem xét việc lập hồ sơ ứng dụng để tìm ra điểm nghẽn.
+
+**Aspose.Cells có thể tích hợp với các dịch vụ đám mây không?**  
+Có, bạn có thể sử dụng kết hợp với nhiều giải pháp lưu trữ đám mây khác nhau để xử lý tệp tin một cách liền mạch.
+
+**Có những tùy chọn cấp phép nào cho Aspose.Cells?**  
+Các tùy chọn bao gồm giấy phép dùng thử miễn phí, giấy phép tạm thời để đánh giá và gói mua thương mại.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/java/)

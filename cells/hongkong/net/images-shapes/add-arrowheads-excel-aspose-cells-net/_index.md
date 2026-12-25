@@ -163,20 +163,20 @@ workbook.Save(dataDir + "EnhancedReport.xlsx");
 
 ## 常見問題部分
 
-1. **我可以改變箭頭的顏色嗎？**
-   - 是的，您可以透過設定自訂線條和箭頭的顏色 `SolidFill。Color`.
+**我可以改變箭頭的顏色嗎？**  
+是的，您可以透過設定自訂線條和箭頭的顏色 `SolidFill。Color`.
 
-2. **如何添加具有不同箭頭的多條線？**
-   - 使用 `worksheet.Shapes.AddLine` 方法，單獨配置箭頭。
+**如何添加具有不同箭頭的多條線？**  
+使用 `worksheet.Shapes.AddLine` 方法，單獨配置箭頭。
 
-3. **使用 Aspose.Cells 時，.NET 中記憶體管理的最佳實務是什麼？**
-   - 處理物件並使用高效的文件操作來最大限度地減少資源使用。
+**使用 Aspose.Cells 時，.NET 中記憶體管理的最佳實務是什麼？**  
+處理物件並使用高效的文件操作來最大限度地減少資源使用。
 
-4. **是否可以除了線條之外添加其他形狀？**
-   - 絕對地！ Aspose.Cells 支援多種形狀，包括矩形、橢圓形等。
+**是否可以除了線條之外添加其他形狀？**  
+絕對地！ Aspose.Cells 支援多種形狀，包括矩形、橢圓形等。
 
-5. **如何獲得用於評估目的的臨時許可證？**
-   - 訪問 [Aspose 網站](https://purchase.aspose.com/temporary-license/) 申請臨時執照。
+**如何獲得用於評估目的的臨時許可證？**  
+訪問 [Aspose 網站](https://purchase.aspose.com/temporary-license/) 申請臨時執照。
 
 ## 資源
 

@@ -156,13 +156,17 @@ Diese Anleitung vermittelt Ihnen das Wissen, wie Sie Excel-Seitenränder program
 
 ## FAQ-Bereich
 
-1. **Was ist die Hauptverwendung von Aspose.Cells für Java?**
-   - Es ermöglicht die programmgesteuerte Bearbeitung von Excel-Dateien, einschließlich der Erstellung, Bearbeitung und Formatierung von Arbeitsmappen.
-2. **Wie stelle ich Ränder in Zentimetern statt in Zoll ein?**
-   - Konvertieren Sie Ihre Werte von Zentimetern in Zoll mit dem Umrechnungsfaktor (1 Zoll = 2,54 cm), bevor Sie sie mit `PageSetup`.
-3. **Kann Aspose.Cells große Excel-Dateien effizient verarbeiten?**
-   - Ja, es ist für die effektive Verwaltung großer Dateien konzipiert. Bei sehr großen Datensätzen empfiehlt sich jedoch die Optimierung der Speichernutzung.
-4. **Welche Vorteile bietet die Verwendung von Aspose.Cells gegenüber anderen Bibliotheken?**
-   - Es bietet umfassende Funktionalität mit hoher Leistung und Unterstützung für verschiedene Excel-Formate und ist somit vielseitig für unterschiedliche Anforderungen geeignet.
-5. **Wie behebe ich Fehler im Zusammenhang mit fehlenden Abhängigkeiten in meinem Projekt?**
-   - Stellen Sie sicher, dass Ihre Build-Konfiguration (Maven oder Gradle) den richtigen Abhängigkeitseintrag für Aspose.Cells enthält.
+**Was ist die Hauptverwendung von Aspose.Cells für Java?**  
+Es ermöglicht die programmgesteuerte Bearbeitung von Excel-Dateien, einschließlich der Erstellung, Bearbeitung und Formatierung von Arbeitsmappen.
+
+**Wie stelle ich Ränder in Zentimetern statt in Zoll ein?**  
+Konvertieren Sie Ihre Werte von Zentimetern in Zoll mit dem Umrechnungsfaktor (1 Zoll = 2,54 cm), bevor Sie sie mit `PageSetup`.
+
+**Kann Aspose.Cells große Excel-Dateien effizient verarbeiten?**  
+Ja, es ist für die effektive Verwaltung großer Dateien konzipiert. Bei sehr großen Datensätzen empfiehlt sich jedoch die Optimierung der Speichernutzung.
+
+**Welche Vorteile bietet die Verwendung von Aspose.Cells gegenüber anderen Bibliotheken?**  
+Es bietet umfassende Funktionalität mit hoher Leistung und Unterstützung für verschiedene Excel-Formate und ist somit vielseitig für unterschiedliche Anforderungen geeignet.
+
+**Wie behebe ich Fehler im Zusammenhang mit fehlenden Abhängigkeiten in meinem Projekt?**  
+Stellen Sie sicher, dass Ihre Build-Konfiguration (Maven oder Gradle) den richtigen Abhängigkeitseintrag für Aspose.Cells enthält.

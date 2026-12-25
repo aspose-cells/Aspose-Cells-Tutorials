@@ -184,16 +184,20 @@ Với Aspose.Cells, bạn có thể chuyển đổi cách xử lý dữ liệu E
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để áp dụng kiểu cho nhiều ô một cách hiệu quả?**
-   - Tạo và sử dụng lại các đối tượng kiểu thay vì xác định đối tượng mới cho mỗi ô.
-2. **Aspose.Cells có thể xử lý các tệp Excel lớn một cách trơn tru không?**
-   - Có, nhưng hãy cân nhắc việc tối ưu hóa mã của bạn và sử dụng các biện pháp quản lý bộ nhớ hiệu quả.
-3. **Có thể tự động xác thực dữ liệu trên nhiều trang tính khác nhau không?**
-   - Chắc chắn rồi! Sử dụng phương pháp xác thực dữ liệu trên toàn bộ bảng tính do Aspose.Cells cung cấp.
-4. **Làm thế nào để đảm bảo ứng dụng của tôi có thể mở rộng với Aspose.Cells?**
-   - Sử dụng xử lý hàng loạt và tránh việc tạo đối tượng trùng lặp trong các vòng lặp.
-5. **Một số lỗi thường gặp khi định dạng tệp Excel bằng Java là gì?**
-   - Bỏ qua việc tái sử dụng phong cách, xử lý lỗi không đúng cách và bỏ qua việc tối ưu hóa hiệu suất.
+**Làm thế nào để áp dụng kiểu cho nhiều ô một cách hiệu quả?**  
+Tạo và sử dụng lại các đối tượng kiểu thay vì xác định đối tượng mới cho mỗi ô.
+
+**Aspose.Cells có thể xử lý các tệp Excel lớn một cách trơn tru không?**  
+Có, nhưng hãy cân nhắc việc tối ưu hóa mã của bạn và sử dụng các biện pháp quản lý bộ nhớ hiệu quả.
+
+**Có thể tự động xác thực dữ liệu trên nhiều trang tính khác nhau không?**  
+Chắc chắn rồi! Sử dụng phương pháp xác thực dữ liệu trên toàn bộ bảng tính do Aspose.Cells cung cấp.
+
+**Làm thế nào để đảm bảo ứng dụng của tôi có thể mở rộng với Aspose.Cells?**  
+Sử dụng xử lý hàng loạt và tránh việc tạo đối tượng trùng lặp trong các vòng lặp.
+
+**Một số lỗi thường gặp khi định dạng tệp Excel bằng Java là gì?**  
+Bỏ qua việc tái sử dụng phong cách, xử lý lỗi không đúng cách và bỏ qua việc tối ưu hóa hiệu suất.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/cells/java/)

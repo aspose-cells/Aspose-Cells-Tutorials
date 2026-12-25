@@ -113,16 +113,21 @@ You've learned how to open an Excel 2007 XLSX file and retrieve its filename usi
 Ready to take it further? Experiment with different Aspose.Cells capabilities and see how they can enhance your Java applications.
 
 ## FAQ Section
-1. **What is the difference between XLS and XLSX files?**
-   - XLS is an older Excel format, while XLSX is a newer XML-based format introduced in Excel 2007.
-2. **Can I use Aspose.Cells with other spreadsheet formats like CSV or ODS?**
-   - Yes, Aspose.Cells supports various file formats beyond Excel.
-3. **How do I handle exceptions when opening files?**
-   - Use try-catch blocks to manage exceptions such as `FileNotFoundException`.
-4. **Is there a limit on the size of Excel files I can process with Aspose.Cells?**
-   - The library is designed for handling large datasets, but performance may vary based on your system resources.
-5. **Can I modify an Excel file after opening it with Aspose.Cells?**
-   - Absolutely! You can edit and save changes to the workbook using Aspose.Cells' rich feature set.
+
+**What is the difference between XLS and XLSX files?**  
+XLS is an older Excel format, while XLSX is a newer XML-based format introduced in Excel 2007.
+
+**Can I use Aspose.Cells with other spreadsheet formats like CSV or ODS?**  
+Yes, Aspose.Cells supports various file formats beyond Excel.
+
+**How do I handle exceptions when opening files?**  
+Use try-catch blocks to manage exceptions such as `FileNotFoundException`.
+
+**Is there a limit on the size of Excel files I can process with Aspose.Cells?**  
+The library is designed for handling large datasets, but performance may vary based on your system resources.
+
+**Can I modify an Excel file after opening it with Aspose.Cells?**  
+Absolutely! You can edit and save changes to the workbook using Aspose.Cells' rich feature set.
 
 ## Resources
 - [Aspose.Cells Java Documentation](https://reference.aspose.com/cells/java/)

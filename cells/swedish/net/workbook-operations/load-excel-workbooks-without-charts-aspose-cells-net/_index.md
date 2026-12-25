@@ -133,20 +133,20 @@ Redo att prova? Implementera den här lösningen och se hur den optimerar dina d
 
 ## FAQ-sektion
 
-1. **Vad är LoadDataFilterOptions?**
-   - Det är en uppräkning som låter dig ange vilka delar av arbetsboken som ska läsas in, som kalkylblad eller diagram.
-   
-2. **Kan jag läsa in arbetsböcker från en databas med hjälp av Aspose.Cells?**
-   - Ja, efter att du har hämtat data till minnet kan du använda Aspose.Cells för att bearbeta den på liknande sätt.
+**Vad är LoadDataFilterOptions?**  
+Det är en uppräkning som låter dig ange vilka delar av arbetsboken som ska läsas in, som kalkylblad eller diagram.
 
-3. **Hur hanterar jag stora Excel-filer effektivt med Aspose.Cells?**
-   - Utnyttja `LoadFilter` alternativ för att utesluta onödiga element och överväga att dela upp stora filer i mindre om möjligt.
+**Kan jag läsa in arbetsböcker från en databas med hjälp av Aspose.Cells?**  
+Ja, efter att du har hämtat data till minnet kan du använda Aspose.Cells för att bearbeta den på liknande sätt.
 
-4. **I vilka format kan jag spara en arbetsbok med Aspose.Cells?**
-   - Förutom PDF kan du spara arbetsböcker i olika format, inklusive Excel, CSV, HTML och mer.
+**Hur hanterar jag stora Excel-filer effektivt med Aspose.Cells?**  
+Utnyttja `LoadFilter` alternativ för att utesluta onödiga element och överväga att dela upp stora filer i mindre om möjligt.
 
-5. **Finns det stöd för diagrammanipulation med Aspose.Cells?**
-   - Även om den här handledningen fokuserar på att exkludera diagram, erbjuder Aspose.Cells omfattande funktioner för att manipulera diagramdata vid behov.
+**I vilka format kan jag spara en arbetsbok med Aspose.Cells?**  
+Förutom PDF kan du spara arbetsböcker i olika format, inklusive Excel, CSV, HTML och mer.
+
+**Finns det stöd för diagrammanipulation med Aspose.Cells?**  
+Även om den här handledningen fokuserar på att exkludera diagram, erbjuder Aspose.Cells omfattande funktioner för att manipulera diagramdata vid behov.
 
 ## Resurser
 

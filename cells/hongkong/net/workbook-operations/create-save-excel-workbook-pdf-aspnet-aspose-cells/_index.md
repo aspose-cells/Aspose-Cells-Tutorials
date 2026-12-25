@@ -140,16 +140,21 @@ if (response != null)
 我們鼓勵您嘗試在您的專案中實施這些解決方案，探索更多功能，並加入 [Aspose 論壇](https://forum.aspose.com/c/cells/9) 以獲得社區支持和討論。
 
 ## 常見問題部分
-1. **如何使用 Aspose.Cells 處理大型資料集？**
-   - 使用高效的資料處理技術，並考慮將任務分解為更小的操作以有效地管理記憶體。
-2. **Aspose.Cells 可以在 Web 應用程式中使用嗎？**
-   - 當然，它與 ASP.NET 環境無縫集成，實現強大的伺服器端 Excel 檔案操作。
-3. **Aspose.Cells 有哪些授權選項？**
-   - 選項範圍從免費試用許可證到臨時和完整的商業許可證。訪問 [Aspose 許可](https://purchase.aspose.com/buy) 了解更多。
-4. **如果我遇到 Aspose.Cells 問題，可以獲得支援嗎？**
-   - 是的，您可以造訪以下網址取得詳細文檔 [Aspose 文檔](https://reference.aspose.com/cells/net/) 並在社區論壇上提問。
-5. **使用 Aspose.Cells 產生 PDF 時有哪些最佳實務？**
-   - 使用 `PdfSaveOptions` 透過有效管理資源來微調您的輸出設定並確保最佳效能。
+
+**如何使用 Aspose.Cells 處理大型資料集？**  
+使用高效的資料處理技術，並考慮將任務分解為更小的操作以有效地管理記憶體。
+
+**Aspose.Cells 可以在 Web 應用程式中使用嗎？**  
+當然，它與 ASP.NET 環境無縫集成，實現強大的伺服器端 Excel 檔案操作。
+
+**Aspose.Cells 有哪些授權選項？**  
+選項範圍從免費試用許可證到臨時和完整的商業許可證。訪問 [Aspose 許可](https://purchase.aspose.com/buy) 了解更多。
+
+**如果我遇到 Aspose.Cells 問題，可以獲得支援嗎？**  
+是的，您可以造訪以下網址取得詳細文檔 [Aspose 文檔](https://reference.aspose.com/cells/net/) 並在社區論壇上提問。
+
+**使用 Aspose.Cells 產生 PDF 時有哪些最佳實務？**  
+使用 `PdfSaveOptions` 透過有效管理資源來微調您的輸出設定並確保最佳效能。
 
 ## 資源
 - [文件](https://reference.aspose.com/cells/net/)

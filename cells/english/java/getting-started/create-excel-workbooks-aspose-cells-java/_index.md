@@ -177,16 +177,20 @@ Explore more features of Aspose.Cells by diving into the [documentation](https:/
 
 ## FAQ Section
 
-1. **How do I get started with Aspose.Cells for Java?**
-   - Begin by setting up the library in your project using Maven or Gradle, as shown above.
-2. **Can I apply multiple styles to a cell?**
-   - Yes, you can set various style properties on the `Style` object before applying it to a cell.
-3. **What should I do if my workbook is too large for memory?**
-   - Consider processing your data in smaller chunks or optimizing resource usage as per the performance considerations outlined above.
-4. **Is there a way to test Aspose.Cells features without purchasing a license?**
-   - You can obtain a temporary license from the [Aspose website](https://purchase.aspose.com/temporary-license/) to evaluate its full capabilities.
-5. **Can I integrate Aspose.Cells with other Java libraries or frameworks?**
-   - Yes, it's designed for compatibility and can be integrated into various Java-based applications seamlessly.
+**How do I get started with Aspose.Cells for Java?**  
+Begin by setting up the library in your project using Maven or Gradle, as shown above.
+
+**Can I apply multiple styles to a cell?**  
+Yes, you can set various style properties on the `Style` object before applying it to a cell.
+
+**What should I do if my workbook is too large for memory?**  
+Consider processing your data in smaller chunks or optimizing resource usage as per the performance considerations outlined above.
+
+**Is there a way to test Aspose.Cells features without purchasing a license?**  
+You can obtain a temporary license from the [Aspose website](https://purchase.aspose.com/temporary-license/) to evaluate its full capabilities.
+
+**Can I integrate Aspose.Cells with other Java libraries or frameworks?**  
+Yes, it's designed for compatibility and can be integrated into various Java-based applications seamlessly.
 
 ## Resources
 - **Documentation:** [Aspose.Cells Java Documentation](https://reference.aspose.com/cells/java/)

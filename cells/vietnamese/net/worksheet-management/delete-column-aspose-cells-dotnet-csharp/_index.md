@@ -141,20 +141,20 @@ Xóa một cột khỏi bảng tính Excel bằng Aspose.Cells trong C# rất hi
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để áp dụng giấy phép trong Aspose.Cells?**
-   - Xin giấy phép tạm thời hoặc đầy đủ từ [Đặt ra](https://purchase.aspose.com/buy) và thiết lập nó bằng cách sử dụng `License` lớp trước khi tạo `Workbook` sự vật.
+**Làm thế nào để áp dụng giấy phép trong Aspose.Cells?**  
+Xin giấy phép tạm thời hoặc đầy đủ từ [Đặt ra](https://purchase.aspose.com/buy) và thiết lập nó bằng cách sử dụng `License` lớp trước khi tạo `Workbook` sự vật.
 
-2. **Tôi có thể xóa nhiều cột cùng lúc không?**
-   - Có, sử dụng phương pháp quá tải `DeleteColumns(startIndex, totalColumns, updateReference)` để xóa nhiều cột liền kề.
+**Tôi có thể xóa nhiều cột cùng lúc không?**  
+Có, sử dụng phương pháp quá tải `DeleteColumns(startIndex, totalColumns, updateReference)` để xóa nhiều cột liền kề.
 
-3. **Điều gì xảy ra nếu chỉ số cột nằm ngoài phạm vi?**
-   - Aspose.Cells sẽ đưa ra ngoại lệ; hãy đảm bảo chỉ mục hợp lệ trước khi xóa.
+**Điều gì xảy ra nếu chỉ số cột nằm ngoài phạm vi?**  
+Aspose.Cells sẽ đưa ra ngoại lệ; hãy đảm bảo chỉ mục hợp lệ trước khi xóa.
 
-4. **Có cách nào để xem trước những thay đổi trước khi lưu không?**
-   - Mặc dù không có bản xem trước trực tiếp, bạn có thể sử dụng đường dẫn tệp tạm thời để lưu trung gian và xem lại chúng theo cách thủ công.
+**Có cách nào để xem trước những thay đổi trước khi lưu không?**  
+Mặc dù không có bản xem trước trực tiếp, bạn có thể sử dụng đường dẫn tệp tạm thời để lưu trung gian và xem lại chúng theo cách thủ công.
 
-5. **Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả?**
-   - Sử dụng tính năng tối ưu hóa bộ nhớ của Aspose và đóng tất cả các luồng ngay sau khi xử lý.
+**Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả?**  
+Sử dụng tính năng tối ưu hóa bộ nhớ của Aspose và đóng tất cả các luồng ngay sau khi xử lý.
 
 ## Tài nguyên
 

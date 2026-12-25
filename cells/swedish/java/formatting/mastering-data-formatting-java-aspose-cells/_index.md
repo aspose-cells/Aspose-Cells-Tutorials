@@ -184,16 +184,20 @@ Med Aspose.Cells kan du förändra hur du hanterar Excel-data i Java. Genom att 
 
 ## FAQ-sektion
 
-1. **Hur tillämpar jag formatering effektivt på flera celler?**
-   - Skapa och återanvänd stilobjekt istället för att definiera nya för varje cell.
-2. **Kan Aspose.Cells hantera stora Excel-filer smidigt?**
-   - Ja, men överväg att optimera din kod och använda effektiva metoder för minneshantering.
-3. **Är det möjligt att automatisera datavalidering över olika ark?**
-   - Absolut! Använd de arbetsboksövergripande datavalideringsmetoderna som tillhandahålls av Aspose.Cells.
-4. **Hur säkerställer jag att min applikation är skalbar med Aspose.Cells?**
-   - Använd batchbearbetning och undvik redundant objektskapande i loopar.
-5. **Vilka är några vanliga fallgropar när man formaterar Excel-filer med Java?**
-   - Förbiser återanvändning av stil, felaktig felhantering och försummar prestandaoptimeringar.
+**Hur tillämpar jag formatering effektivt på flera celler?**  
+Skapa och återanvänd stilobjekt istället för att definiera nya för varje cell.
+
+**Kan Aspose.Cells hantera stora Excel-filer smidigt?**  
+Ja, men överväg att optimera din kod och använda effektiva metoder för minneshantering.
+
+**Är det möjligt att automatisera datavalidering över olika ark?**  
+Absolut! Använd de arbetsboksövergripande datavalideringsmetoderna som tillhandahålls av Aspose.Cells.
+
+**Hur säkerställer jag att min applikation är skalbar med Aspose.Cells?**  
+Använd batchbearbetning och undvik redundant objektskapande i loopar.
+
+**Vilka är några vanliga fallgropar när man formaterar Excel-filer med Java?**  
+Förbiser återanvändning av stil, felaktig felhantering och försummar prestandaoptimeringar.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/cells/java/)

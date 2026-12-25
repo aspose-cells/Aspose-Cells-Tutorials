@@ -136,16 +136,21 @@ Ebből az útmutatóból értékes betekintést nyerhettél az Excel-diagramok o
 A következő lépések közé tartozik az Aspose.Cells fejlettebb funkcióinak feltárása, vagy a megoldás integrálása más üzleti rendszerekkel a továbbfejlesztett adatvizualizációs képességek érdekében.
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells .NET?**
-   - Egy hatékony függvénytár Excel-fájlok .NET-alkalmazásokban történő kezeléséhez és manipulálásához, amely az alapvető Excel-műveleteken túlmutató funkciókat kínál.
-2. **Dinamikusan átméretezhetem a diagramokat a tartalom mérete alapján?**
-   - Igen, a diagram elemeit, például az adatfeliratokat, dinamikusan beállíthatja a tartalomhoz igazodóvá a `IsResizeShapeToFitText` ingatlan.
-3. **Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells segítségével?**
-   - Fontolja meg az adatok darabokban történő feldolgozását és hatékony adatszerkezetek használatát a memóriahasználat hatékony kezelése érdekében.
-4. **Vannak-e korlátozások az optimalizált diagramokkal rendelkező munkafüzetek mentésekor?**
-   - Győződjön meg arról, hogy a kimeneti könyvtár rendelkezik a szükséges írási jogosultságokkal; ellenkező esetben fájlhozzáférési problémákba ütközhet.
-5. **Milyen támogatási lehetőségek állnak rendelkezésre, ha kihívásokba ütközöm?**
-   - Az Aspose átfogó dokumentációt és támogató közösségi fórumot biztosít a hibaelhárításhoz ([Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)).
+
+**Mi az Aspose.Cells .NET?**  
+Egy hatékony függvénytár Excel-fájlok .NET-alkalmazásokban történő kezeléséhez és manipulálásához, amely az alapvető Excel-műveleteken túlmutató funkciókat kínál.
+
+**Dinamikusan átméretezhetem a diagramokat a tartalom mérete alapján?**  
+Igen, a diagram elemeit, például az adatfeliratokat, dinamikusan beállíthatja a tartalomhoz igazodóvá a `IsResizeShapeToFitText` ingatlan.
+
+**Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells segítségével?**  
+Fontolja meg az adatok darabokban történő feldolgozását és hatékony adatszerkezetek használatát a memóriahasználat hatékony kezelése érdekében.
+
+**Vannak-e korlátozások az optimalizált diagramokkal rendelkező munkafüzetek mentésekor?**  
+Győződjön meg arról, hogy a kimeneti könyvtár rendelkezik a szükséges írási jogosultságokkal; ellenkező esetben fájlhozzáférési problémákba ütközhet.
+
+**Milyen támogatási lehetőségek állnak rendelkezésre, ha kihívásokba ütközöm?**  
+Az Aspose átfogó dokumentációt és támogató közösségi fórumot biztosít a hibaelhárításhoz ([Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)).
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/net/)

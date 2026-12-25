@@ -188,20 +188,20 @@ workbook.save(dataDir + "/ChangeTextDirection_out.xls");
 
 ## 常见问题解答部分
 
-1. **我可以将文本方向改回从左到右吗？**  
-   是的，设置 `style.setTextDirection(TextDirectionType.LEFT_TO_RIGHT);` 关于细胞的风格。
-   
-2. **如何处理工作簿操作期间的异常？**  
-   在代码片段周围使用 try-catch 块来捕获和处理 `CellsException`。
-   
-3. **Aspose.Cells 是否与所有 Excel 格式兼容？**  
-   是的，它支持XLS、XLSX和其他格式。
-   
-4. **我可以使用 Aspose.Cells 来处理大型数据集吗？**  
-   当然。它旨在通过优化算法高效处理大量数据。
+**我可以将文本方向改回从左到右吗？**  
+是的，设置 `style.setTextDirection(TextDirectionType.LEFT_TO_RIGHT);` 关于细胞的风格。
 
-5. **在哪里可以找到更多使用 Aspose.Cells 的示例？**  
-   访问 [Aspose 文档](https://reference.aspose.com/cells/java/) 并探索各种代码示例。
+**如何处理工作簿操作期间的异常？**  
+在代码片段周围使用 try-catch 块来捕获和处理 `CellsException`。
+
+**Aspose.Cells 是否与所有 Excel 格式兼容？**  
+是的，它支持XLS、XLSX和其他格式。
+
+**我可以使用 Aspose.Cells 来处理大型数据集吗？**  
+当然。它旨在通过优化算法高效处理大量数据。
+
+**在哪里可以找到更多使用 Aspose.Cells 的示例？**  
+访问 [Aspose 文档](https://reference.aspose.com/cells/java/) 并探索各种代码示例。
 
 ## 资源
 

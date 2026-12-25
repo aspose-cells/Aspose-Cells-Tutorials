@@ -139,16 +139,21 @@ In diesem Tutorial haben Sie gelernt, wie Sie Arbeitsmappen aus einem Verzeichni
 Um Aspose.Cells weiter zu erkunden, können Sie die umfangreiche Dokumentation lesen oder mit erweiterten Funktionen wie Datenmanipulation und Diagrammerstellung experimentieren. Ihr nächster Schritt könnte die Integration dieser Funktionen in eine größere Anwendung oder die Optimierung bestehender Workflows sein.
 
 ## FAQ-Bereich
-1. **Was ist Aspose.Cells für Java?**
-   - Eine leistungsstarke Bibliothek zur programmgesteuerten Verwaltung von Excel-Dateien in Java-Anwendungen.
-2. **Wie richte ich Aspose.Cells in meinem Projekt ein?**
-   - Verwenden Sie Maven oder Gradle, um die Abhängigkeit einzubinden, und konfigurieren Sie Ihr Projekt entsprechend.
-3. **Kann ich Aspose.Cells verwenden, ohne eine Lizenz zu erwerben?**
-   - Ja, Sie können mit einer kostenlosen Testlizenz beginnen, die auf ihrer Website verfügbar ist.
-4. **Wie überprüfe ich, ob die Papiergröße eines Arbeitsblatts automatisch ist?**
-   - Verwenden Sie die `isAutomaticPaperSize()` Methode aus der `PageSetup` Klasse von einem `Worksheet`.
-5. **Welche Probleme treten häufig bei der Verwendung von Aspose.Cells für Java auf?**
-   - Falsche Dateipfade, fehlende Abhängigkeiten und nicht ordnungsgemäße Verwaltung der Ressourcen.
+
+**Was ist Aspose.Cells für Java?**  
+Eine leistungsstarke Bibliothek zur programmgesteuerten Verwaltung von Excel-Dateien in Java-Anwendungen.
+
+**Wie richte ich Aspose.Cells in meinem Projekt ein?**  
+Verwenden Sie Maven oder Gradle, um die Abhängigkeit einzubinden, und konfigurieren Sie Ihr Projekt entsprechend.
+
+**Kann ich Aspose.Cells verwenden, ohne eine Lizenz zu erwerben?**  
+Ja, Sie können mit einer kostenlosen Testlizenz beginnen, die auf ihrer Website verfügbar ist.
+
+**Wie überprüfe ich, ob die Papiergröße eines Arbeitsblatts automatisch ist?**  
+Verwenden Sie die `isAutomaticPaperSize()` Methode aus der `PageSetup` Klasse von einem `Worksheet`.
+
+**Welche Probleme treten häufig bei der Verwendung von Aspose.Cells für Java auf?**  
+Falsche Dateipfade, fehlende Abhängigkeiten und nicht ordnungsgemäße Verwaltung der Ressourcen.
 
 ## Ressourcen
 Weitere Informationen finden Sie in diesen Ressourcen:

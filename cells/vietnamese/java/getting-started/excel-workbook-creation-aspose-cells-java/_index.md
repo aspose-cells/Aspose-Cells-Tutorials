@@ -143,16 +143,21 @@ Bây giờ bạn đã thành thạo việc tạo, lưu và định dạng sổ l
 Để khám phá sâu hơn, hãy cân nhắc tích hợp các kỹ thuật này vào các ứng dụng lớn hơn hoặc khám phá các tính năng bổ sung do Aspose.Cells cung cấp.
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Cells dành cho Java là gì?**
-   - Một thư viện mạnh mẽ để quản lý các tệp Excel theo chương trình bằng Java.
-2. **Làm thế nào để áp dụng kiểu WordArt vào văn bản trong ô Excel?**
-   - Lấy lại `FontSetting` của văn bản của bạn, sau đó sử dụng `setWordArtStyle()` phương pháp.
-3. **Tôi có thể tùy chỉnh kích thước và vị trí của hộp văn bản không?**
-   - Có, bạn có thể thiết lập kích thước bằng tọa độ (x, y) và các tham số kích thước (chiều rộng, chiều cao).
-4. **Một số trường hợp sử dụng Aspose.Cells trong môi trường doanh nghiệp là gì?**
-   - Tự động hóa báo cáo tài chính, tạo hóa đơn và bảng thông tin động.
-5. **Làm thế nào để xử lý các tập dữ liệu lớn bằng Aspose.Cells?**
-   - Tối ưu hóa việc sử dụng bộ nhớ bằng cách xử lý dữ liệu theo từng đợt và sử dụng các kỹ thuật quản lý tài nguyên hiệu quả.
+
+**Aspose.Cells dành cho Java là gì?**  
+Một thư viện mạnh mẽ để quản lý các tệp Excel theo chương trình bằng Java.
+
+**Làm thế nào để áp dụng kiểu WordArt vào văn bản trong ô Excel?**  
+Lấy lại `FontSetting` của văn bản của bạn, sau đó sử dụng `setWordArtStyle()` phương pháp.
+
+**Tôi có thể tùy chỉnh kích thước và vị trí của hộp văn bản không?**  
+Có, bạn có thể thiết lập kích thước bằng tọa độ (x, y) và các tham số kích thước (chiều rộng, chiều cao).
+
+**Một số trường hợp sử dụng Aspose.Cells trong môi trường doanh nghiệp là gì?**  
+Tự động hóa báo cáo tài chính, tạo hóa đơn và bảng thông tin động.
+
+**Làm thế nào để xử lý các tập dữ liệu lớn bằng Aspose.Cells?**  
+Tối ưu hóa việc sử dụng bộ nhớ bằng cách xử lý dữ liệu theo từng đợt và sử dụng các kỹ thuật quản lý tài nguyên hiệu quả.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu tham khảo Java Aspose.Cells](https://reference.aspose.com/cells/java/)

@@ -119,16 +119,22 @@ Das Festlegen einer benutzerdefinierten Papiergröße mit Aspose.Cells ist einfa
 
 Bereit, es selbst auszuprobieren? Beginnen Sie noch heute mit der Implementierung Ihrer benutzerdefinierten Papierformateinstellungen!
 ## FAQ-Bereich
-1. **Wie stelle ich eine benutzerdefinierte Papiergröße in Zoll ein?**
-   - Verwenden Sie die `PageSetup.CustomPaperSize` -Methode, wobei die Dimensionen als Parameter angegeben werden.
-2. **Kann Aspose.Cells neben PDF auch andere Dateiformate verarbeiten?**
-   - Ja, es unterstützt verschiedene Formate wie Excel, CSV und mehr.
-3. **Was passiert, wenn meine Dokumente die Speichergrenzen überschreiten?**
-   - Erwägen Sie die Optimierung Ihres Codes oder die Verwendung einer temporären Lizenz für eine höhere Kapazität.
-4. **Wo finde ich Unterstützung, wenn ich auf Probleme stoße?**
-   - Besuchen Sie die [Aspose-Forum](https://forum.aspose.com/c/cells/9) für gemeinschaftliche und professionelle Unterstützung.
-5. **Gibt es eine Möglichkeit, die Funktionen von Aspose.Cells vor dem Kauf zu testen?**
-   - Ja, Sie können mit einer kostenlosen Testversion beginnen oder eine temporäre Lizenz anfordern.
+
+**Wie stelle ich eine benutzerdefinierte Papiergröße in Zoll ein?**  
+Verwenden Sie die `PageSetup.CustomPaperSize` -Methode, wobei die Dimensionen als Parameter angegeben werden.
+
+**Kann Aspose.Cells neben PDF auch andere Dateiformate verarbeiten?**  
+Ja, es unterstützt verschiedene Formate wie Excel, CSV und mehr.
+
+**Was passiert, wenn meine Dokumente die Speichergrenzen überschreiten?**  
+Erwägen Sie die Optimierung Ihres Codes oder die Verwendung einer temporären Lizenz für eine höhere Kapazität.
+
+**Wo finde ich Unterstützung, wenn ich auf Probleme stoße?**  
+Besuchen Sie die [Aspose-Forum](https://forum.aspose.com/c/cells/9) für gemeinschaftliche und professionelle Unterstützung.
+
+**Gibt es eine Möglichkeit, die Funktionen von Aspose.Cells vor dem Kauf zu testen?**  
+Ja, Sie können mit einer kostenlosen Testversion beginnen oder eine temporäre Lizenz anfordern.
+
 ## Ressourcen
 - **Dokumentation**: [Aspose.Cells .NET-Referenz](https://reference.aspose.com/cells/net/)
 - **Herunterladen**: [Aspose-Releases für .NET](https://releases.aspose.com/cells/net/)

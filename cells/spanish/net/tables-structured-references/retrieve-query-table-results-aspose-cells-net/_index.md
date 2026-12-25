@@ -136,16 +136,20 @@ Ya ha aprendido a recuperar resultados de tablas de consulta con Aspose.Cells pa
 
 ## Sección de preguntas frecuentes
 
-1. **¿Puedo usar Aspose.Cells para .NET en Linux?**
-   - Sí, es compatible con .NET Core, por lo que se puede utilizar en Linux.
-2. **¿Cuáles son los requisitos del sistema para ejecutar Aspose.Cells?**
-   - Una versión compatible de .NET Framework o .NET Core y Visual Studio (o cualquier IDE de C#).
-3. **¿Cómo puedo manejar archivos grandes de Excel de manera eficiente?**
-   - Optimice las operaciones de lectura/escritura y considere técnicas de gestión de memoria.
-4. **¿Existe una comunidad o foro de soporte para los usuarios de Aspose.Cells?**
-   - Sí, visita [Foros de Aspose](https://forum.aspose.com/c/cells/9) Para apoyo y discusiones.
-5. **¿Puedo personalizar aún más el proceso de recuperación de datos?**
-   - ¡Por supuesto! Explora las funciones avanzadas de Aspose.Cells para adaptar la solución a tus necesidades.
+**¿Puedo usar Aspose.Cells para .NET en Linux?**  
+Sí, es compatible con .NET Core, por lo que se puede utilizar en Linux.
+
+**¿Cuáles son los requisitos del sistema para ejecutar Aspose.Cells?**  
+Una versión compatible de .NET Framework o .NET Core y Visual Studio (o cualquier IDE de C#).
+
+**¿Cómo puedo manejar archivos grandes de Excel de manera eficiente?**  
+Optimice las operaciones de lectura/escritura y considere técnicas de gestión de memoria.
+
+**¿Existe una comunidad o foro de soporte para los usuarios de Aspose.Cells?**  
+Sí, visita [Foros de Aspose](https://forum.aspose.com/c/cells/9) Para apoyo y discusiones.
+
+**¿Puedo personalizar aún más el proceso de recuperación de datos?**  
+¡Por supuesto! Explora las funciones avanzadas de Aspose.Cells para adaptar la solución a tus necesidades.
 
 ## Recursos
 - **Documentación**: Guías completas en [Documentación de Aspose](https://reference.aspose.com/cells/net/)

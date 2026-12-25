@@ -125,12 +125,14 @@ Dzięki temu przewodnikowi nauczyłeś się wdrażać `Teacher` klasa, która ro
 
 ## Sekcja FAQ
 
-1. **Jak zapewnić zgodność między wersjami JDK i Aspose.Cells?**
-   - Zawsze sprawdzaj dokumentację biblioteki pod kątem zgodnych wersji JDK.
-2. **Czy mogę zarządzać wieloma klasami uczniów (np. różnymi klasami), używając tej struktury?**
-   - Tak, poprzez przedłużenie `Teacher` klasę, aby uwzględnić dodatkowe atrybuty lub metody.
-3. **Jakie są najczęstsze pułapki przy integracji Aspose.Cells?**
-   - Sprawdź, czy wszystkie zależności zostały poprawnie dodane, a licencje poprawnie skonfigurowane.
+**Jak zapewnić zgodność między wersjami JDK i Aspose.Cells?**  
+Zawsze sprawdzaj dokumentację biblioteki pod kątem zgodnych wersji JDK.
+
+**Czy mogę zarządzać wieloma klasami uczniów (np. różnymi klasami), używając tej struktury?**  
+Tak, poprzez przedłużenie `Teacher` klasę, aby uwzględnić dodatkowe atrybuty lub metody.
+
+**Jakie są najczęstsze pułapki przy integracji Aspose.Cells?**  
+Sprawdź, czy wszystkie zależności zostały poprawnie dodane, a licencje poprawnie skonfigurowane.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells dla Java](https://reference.aspose.com/cells/java/)

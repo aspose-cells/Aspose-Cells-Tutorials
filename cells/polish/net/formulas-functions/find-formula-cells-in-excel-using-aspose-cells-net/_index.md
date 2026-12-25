@@ -92,16 +92,21 @@ Nauczyłeś się, jak używać Aspose.Cells dla .NET do znajdowania komórek for
 **Następne kroki**: Poznaj inne funkcje Aspose.Cells, takie jak programowe tworzenie lub modyfikowanie plików Excel. Zapoznaj się z dokumentacją, aby uzyskać więcej informacji.
 
 ## Sekcja FAQ
-1. **Czy mogę używać Aspose.Cells w przypadku dużych zbiorów danych?**
-   - Tak, jest zoptymalizowany pod kątem wydajności. Rozważ praktyki zarządzania pamięcią w przypadku bardzo dużych plików.
-2. **Czy korzystanie z Aspose.Cells wiąże się z kosztami?**
-   - Dostępna jest bezpłatna licencja próbna. Kup licencję do ciągłego użytkowania.
-3. **Jak rozwiązywać typowe problemy?**
-   - Odnieś się do [Forum Aspose](https://forum.aspose.com/c/cells/9) aby uzyskać wsparcie społeczności i wskazówki dotyczące rozwiązywania problemów.
-4. **Czy Aspose.Cells można używać z innymi językami programowania?**
-   - Obsługuje wiele platform, w tym Java, C++, Python itp., ale ten przewodnik skupia się konkretnie na platformie .NET.
-5. **Co zrobić, jeśli nie mogę znaleźć konkretnej komórki zawierającej formułę?**
-   - Upewnij się, że ciąg wyszukiwania jest dokładnie taki sam i sprawdź, czy arkusz kalkulacyjny zawiera szukaną formułę.
+
+**Czy mogę używać Aspose.Cells w przypadku dużych zbiorów danych?**  
+Tak, jest zoptymalizowany pod kątem wydajności. Rozważ praktyki zarządzania pamięcią w przypadku bardzo dużych plików.
+
+**Czy korzystanie z Aspose.Cells wiąże się z kosztami?**  
+Dostępna jest bezpłatna licencja próbna. Kup licencję do ciągłego użytkowania.
+
+**Jak rozwiązywać typowe problemy?**  
+Odnieś się do [Forum Aspose](https://forum.aspose.com/c/cells/9) aby uzyskać wsparcie społeczności i wskazówki dotyczące rozwiązywania problemów.
+
+**Czy Aspose.Cells można używać z innymi językami programowania?**  
+Obsługuje wiele platform, w tym Java, C++, Python itp., ale ten przewodnik skupia się konkretnie na platformie .NET.
+
+**Co zrobić, jeśli nie mogę znaleźć konkretnej komórki zawierającej formułę?**  
+Upewnij się, że ciąg wyszukiwania jest dokładnie taki sam i sprawdź, czy arkusz kalkulacyjny zawiera szukaną formułę.
 
 ## Zasoby
 W celu dalszych eksploracji:

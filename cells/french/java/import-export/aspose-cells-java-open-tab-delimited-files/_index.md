@@ -109,16 +109,21 @@ En suivant ce tutoriel, vous avez appris à exploiter la puissance de **Aspose.C
 Les prochaines étapes incluent l’exploration de fonctionnalités plus avancées d’Aspose.Cells ou son intégration avec d’autres outils pour des solutions de données complètes.
 
 ## Section FAQ
-1. **Puis-je utiliser Aspose.Cells sans licence ?**
-   - Oui, mais avec des restrictions. Envisagez de demander une licence temporaire pour un accès complet.
-2. **Aspose.Cells prend-il en charge tous les formats Excel ?**
-   - Il prend en charge les formats les plus courants tels que XLSX et CSV lorsqu'il est correctement configuré.
-3. **Comment gérer les erreurs lors du chargement d'un fichier ?**
-   - Utilisez des blocs try-catch pour gérer les exceptions telles que `FileNotFoundException`.
-4. **Aspose.Cells peut-il être utilisé dans un environnement cloud ?**
-   - Oui, il peut être intégré dans divers environnements, notamment AWS ou Azure.
-5. **Quelle est la meilleure façon d’en savoir plus sur les fonctionnalités d’Aspose.Cells ?**
-   - Explorez leur [documentation officielle](https://reference.aspose.com/cells/java/) pour des guides et des exemples complets.
+
+**Puis-je utiliser Aspose.Cells sans licence ?**  
+Oui, mais avec des restrictions. Envisagez de demander une licence temporaire pour un accès complet.
+
+**Aspose.Cells prend-il en charge tous les formats Excel ?**  
+Il prend en charge les formats les plus courants tels que XLSX et CSV lorsqu'il est correctement configuré.
+
+**Comment gérer les erreurs lors du chargement d'un fichier ?**  
+Utilisez des blocs try-catch pour gérer les exceptions telles que `FileNotFoundException`.
+
+**Aspose.Cells peut-il être utilisé dans un environnement cloud ?**  
+Oui, il peut être intégré dans divers environnements, notamment AWS ou Azure.
+
+**Quelle est la meilleure façon d’en savoir plus sur les fonctionnalités d’Aspose.Cells ?**  
+Explorez leur [documentation officielle](https://reference.aspose.com/cells/java/) pour des guides et des exemples complets.
 
 ## Ressources
 - **Documentation:** Des guides complets sont disponibles à l'adresse [Documentation Java des cellules Aspose](https://reference.aspose.com/cells/java/).

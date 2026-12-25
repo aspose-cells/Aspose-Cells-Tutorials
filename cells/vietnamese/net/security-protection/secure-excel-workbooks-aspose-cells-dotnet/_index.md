@@ -126,16 +126,22 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách bảo vệ v�
 - Thử nghiệm với các ngôn ngữ lập trình khác được Aspose.Cells hỗ trợ.
 - Tham gia cộng đồng trên [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9) để chia sẻ hiểu biết và nhận được sự hỗ trợ.
 ## Phần Câu hỏi thường gặp
-1. **Tôi phải xử lý lỗi bảo vệ bảng tính như thế nào?**
-   - Đảm bảo mật khẩu là đúng và trùng khớp với mật khẩu được sử dụng trong quá trình bảo vệ.
-2. **Aspose.Cells có thể bảo vệ các bảng tính không được chia sẻ không?**
-   - Có, sử dụng `Protect` phương pháp cho từng trang tính hoặc toàn bộ bảng tính.
-3. **Một số vấn đề hiệu suất phổ biến với các tệp Excel lớn là gì?**
-   - Các tệp lớn có thể làm chậm quá trình xử lý; hãy cân nhắc việc chia dữ liệu thành nhiều trang tính hoặc tệp.
-4. **Làm thế nào để thiết lập thuộc tính tùy chỉnh trong bảng tính?**
-   - Sử dụng `Workbook.Properties` bộ sưu tập để thêm hoặc sửa đổi siêu dữ liệu.
-5. **Aspose.Cells có tương thích với tất cả các phiên bản .NET không?**
-   - Có, nó hỗ trợ nhiều khuôn khổ .NET khác nhau; hãy kiểm tra khả năng tương thích trên [Trang web Aspose](https://reference.aspose.com/cells/net/).
+
+**Tôi phải xử lý lỗi bảo vệ bảng tính như thế nào?**  
+Đảm bảo mật khẩu là đúng và trùng khớp với mật khẩu được sử dụng trong quá trình bảo vệ.
+
+**Aspose.Cells có thể bảo vệ các bảng tính không được chia sẻ không?**  
+Có, sử dụng `Protect` phương pháp cho từng trang tính hoặc toàn bộ bảng tính.
+
+**Một số vấn đề hiệu suất phổ biến với các tệp Excel lớn là gì?**  
+Các tệp lớn có thể làm chậm quá trình xử lý; hãy cân nhắc việc chia dữ liệu thành nhiều trang tính hoặc tệp.
+
+**Làm thế nào để thiết lập thuộc tính tùy chỉnh trong bảng tính?**  
+Sử dụng `Workbook.Properties` bộ sưu tập để thêm hoặc sửa đổi siêu dữ liệu.
+
+**Aspose.Cells có tương thích với tất cả các phiên bản .NET không?**  
+Có, nó hỗ trợ nhiều khuôn khổ .NET khác nhau; hãy kiểm tra khả năng tương thích trên [Trang web Aspose](https://reference.aspose.com/cells/net/).
+
 ## Tài nguyên
 - **Tài liệu:** Khám phá hướng dẫn chi tiết và tài liệu tham khảo API tại [Tài liệu Aspose](https://reference.aspose.com/cells/net/).
 - **Tải xuống:** Truy cập các phiên bản mới nhất của Aspose.Cells cho .NET [đây](https://releases.aspose.com/cells/net/).

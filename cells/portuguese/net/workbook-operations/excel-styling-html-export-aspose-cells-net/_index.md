@@ -153,20 +153,20 @@ Pronto para levar suas habilidades de manipulação e exportação do Excel para
 
 ## Seção de perguntas frequentes
 
-1. **Para que é usado o Aspose.Cells for .NET?**
-   - Uma biblioteca abrangente para gerenciamento de planilhas, permitindo que desenvolvedores criem, editem e manipulem arquivos do Excel programaticamente.
+**Para que é usado o Aspose.Cells for .NET?**  
+Uma biblioteca abrangente para gerenciamento de planilhas, permitindo que desenvolvedores criem, editem e manipulem arquivos do Excel programaticamente.
 
-2. **Como configuro o Aspose.Cells no meu projeto?**
-   - Instalar via Gerenciador de Pacotes NuGet com `Install-Package Aspose.Cells`.
+**Como configuro o Aspose.Cells no meu projeto?**  
+Instalar via Gerenciador de Pacotes NuGet com `Install-Package Aspose.Cells`.
 
-3. **Posso usar o Aspose.Cells sem uma licença?**
-   - Sim, um teste gratuito está disponível para explorar os recursos básicos.
+**Posso usar o Aspose.Cells sem uma licença?**  
+Sim, um teste gratuito está disponível para explorar os recursos básicos.
 
-4. **Quais são os benefícios de exportar arquivos do Excel como HTML?**
-   - Exportar como HTML permite fácil integração com a web e melhora a acessibilidade por meio de apresentações estilizadas.
+**Quais são os benefícios de exportar arquivos do Excel como HTML?**  
+Exportar como HTML permite fácil integração com a web e melhora a acessibilidade por meio de apresentações estilizadas.
 
-5. **Como lidar com grandes conjuntos de dados com o Aspose.Cells?**
-   - Utilize práticas de codificação eficientes, como descartar objetos prontamente e otimizar as operações da pasta de trabalho.
+**Como lidar com grandes conjuntos de dados com o Aspose.Cells?**  
+Utilize práticas de codificação eficientes, como descartar objetos prontamente e otimizar as operações da pasta de trabalho.
 
 ## Recursos
 - [Documentação do Aspose.Cells](https://reference.aspose.com/cells/net/)

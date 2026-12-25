@@ -171,16 +171,20 @@ Ora hai imparato ad aggiornare le celle di testo formattato utilizzando Aspose.C
 
 ## Sezione FAQ
 
-1. **Che cos'è Aspose.Cells per .NET?**
-   - Una libreria progettata per creare, manipolare e convertire file Excel a livello di programmazione utilizzando C#.
-2. **Posso usare Aspose.Cells senza licenza?**
-   - Sì, ma con delle limitazioni. Ottieni una licenza temporanea o completa per un accesso illimitato a tutte le funzionalità.
-3. **Come faccio a installare Aspose.Cells nel mio progetto?**
-   - Utilizzare .NET CLI: `dotnet add package Aspose.Cells` o Gestore pacchetti: `NuGet\Install-Package Aspose.Cells`.
-4. **Quali sono alcuni problemi comuni durante l'aggiornamento delle celle di testo avanzato?**
-   - Dimenticare di applicare le modifiche utilizzando `SetCharacters()` è una svista frequente.
-5. **Come posso ottimizzare le prestazioni con file Excel di grandi dimensioni?**
-   - Utilizzare l'elaborazione in batch e garantire una corretta gestione delle risorse eliminando gli oggetti dopo l'uso.
+**Che cos'è Aspose.Cells per .NET?**  
+Una libreria progettata per creare, manipolare e convertire file Excel a livello di programmazione utilizzando C#.
+
+**Posso usare Aspose.Cells senza licenza?**  
+Sì, ma con delle limitazioni. Ottieni una licenza temporanea o completa per un accesso illimitato a tutte le funzionalità.
+
+**Come faccio a installare Aspose.Cells nel mio progetto?**  
+Utilizzare .NET CLI: `dotnet add package Aspose.Cells` o Gestore pacchetti: `NuGet\Install-Package Aspose.Cells`.
+
+**Quali sono alcuni problemi comuni durante l'aggiornamento delle celle di testo avanzato?**  
+Dimenticare di applicare le modifiche utilizzando `SetCharacters()` è una svista frequente.
+
+**Come posso ottimizzare le prestazioni con file Excel di grandi dimensioni?**  
+Utilizzare l'elaborazione in batch e garantire una corretta gestione delle risorse eliminando gli oggetti dopo l'uso.
 
 ## Risorse
 

@@ -139,16 +139,21 @@ Hướng dẫn này khám phá cách triển khai tổng phụ tùy chỉnh vớ
 **Các bước tiếp theo:** Thử nghiệm thêm bằng cách thêm các chức năng hợp nhất khác hoặc tích hợp các chức năng này vào các ứng dụng lớn hơn.
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Cells dành cho .NET là gì?**
-   - Đây là thư viện cho phép các nhà phát triển làm việc với các tệp Excel theo chương trình mà không cần cài đặt Microsoft Office.
-2. **Tôi phải xử lý lỗi khi tính toán công thức như thế nào?**
-   - Đảm bảo tất cả các phạm vi ô được chỉ định chính xác và kiểm tra các tham chiếu vòng tròn trong sổ làm việc của bạn.
-3. **Tôi có thể áp dụng nhãn tổng phụ tùy chỉnh cho các chức năng khác nhau không?**
-   - Vâng, mở rộng `GetTotalName` phương pháp xử lý nhiều loại hàm hợp nhất khác nhau ngoài giá trị trung bình.
-4. **Aspose.Cells có miễn phí sử dụng không?**
-   - Phiên bản dùng thử có sẵn với quyền truy cập đầy đủ tính năng trong 30 ngày. Để tiếp tục sử dụng, cần phải mua giấy phép.
-5. **Tôi có thể xử lý nhiều bảng tính cùng lúc bằng thư viện này không?**
-   - Có, bằng cách lặp lại từng sổ làm việc theo vòng lặp và áp dụng các thao tác tương tự như đã trình bày ở trên.
+
+**Aspose.Cells dành cho .NET là gì?**  
+Đây là thư viện cho phép các nhà phát triển làm việc với các tệp Excel theo chương trình mà không cần cài đặt Microsoft Office.
+
+**Tôi phải xử lý lỗi khi tính toán công thức như thế nào?**  
+Đảm bảo tất cả các phạm vi ô được chỉ định chính xác và kiểm tra các tham chiếu vòng tròn trong sổ làm việc của bạn.
+
+**Tôi có thể áp dụng nhãn tổng phụ tùy chỉnh cho các chức năng khác nhau không?**  
+Vâng, mở rộng `GetTotalName` phương pháp xử lý nhiều loại hàm hợp nhất khác nhau ngoài giá trị trung bình.
+
+**Aspose.Cells có miễn phí sử dụng không?**  
+Phiên bản dùng thử có sẵn với quyền truy cập đầy đủ tính năng trong 30 ngày. Để tiếp tục sử dụng, cần phải mua giấy phép.
+
+**Tôi có thể xử lý nhiều bảng tính cùng lúc bằng thư viện này không?**  
+Có, bằng cách lặp lại từng sổ làm việc theo vòng lặp và áp dụng các thao tác tương tự như đã trình bày ở trên.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/)

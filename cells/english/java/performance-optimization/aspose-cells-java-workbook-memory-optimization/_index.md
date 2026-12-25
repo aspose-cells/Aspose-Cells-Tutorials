@@ -117,16 +117,21 @@ By following this tutorial, you've learned how to create and configure workbooks
 **Try implementing these techniques** in your projects today, and unlock the full potential of handling large datasets with ease!
 
 ## FAQ Section
-1. **How do I manage memory settings for multiple worksheets?**
-   - Apply `MEMORY_PREFERENCE` individually to each worksheet's cells collection as shown above.
-2. **What is the best practice for handling very large spreadsheets?**
-   - Use streaming APIs and set the workbook’s memory preference to optimize resource usage.
-3. **Can I switch between different memory settings dynamically?**
-   - Yes, adjust the `MemorySetting` based on your application's current data processing needs.
-4. **What if my application still experiences performance issues?**
-   - Review resource allocation, streamline data operations, and consider upgrading your hardware for better performance.
-5. **Where can I find more detailed documentation on Aspose.Cells features?**
-   - Visit [Aspose.Cells Documentation](https://reference.aspose.com/cells/java/) for comprehensive guides and API references.
+
+**How do I manage memory settings for multiple worksheets?**  
+Apply `MEMORY_PREFERENCE` individually to each worksheet's cells collection as shown above.
+
+**What is the best practice for handling very large spreadsheets?**  
+Use streaming APIs and set the workbook’s memory preference to optimize resource usage.
+
+**Can I switch between different memory settings dynamically?**  
+Yes, adjust the `MemorySetting` based on your application's current data processing needs.
+
+**What if my application still experiences performance issues?**  
+Review resource allocation, streamline data operations, and consider upgrading your hardware for better performance.
+
+**Where can I find more detailed documentation on Aspose.Cells features?**  
+Visit [Aspose.Cells Documentation](https://reference.aspose.com/cells/java/) for comprehensive guides and API references.
 
 ## Resources
 - **Documentation:** [Comprehensive Guide](https://reference.aspose.com/cells/java/)

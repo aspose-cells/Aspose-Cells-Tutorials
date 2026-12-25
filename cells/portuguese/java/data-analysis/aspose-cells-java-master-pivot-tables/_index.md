@@ -149,16 +149,20 @@ Explore outros recursos do Aspose.Cells, como criação de gráficos, cálculos 
 
 ## Seção de perguntas frequentes
 
-1. **Como integro o Aspose.Cells em um aplicativo Spring Boot?**
-   - Adicione a dependência ao seu `pom.xml` e configurá-lo dentro da sua camada de serviço.
-2. **O Aspose.Cells pode manipular arquivos grandes com eficiência?**
-   - Sim, com gerenciamento de memória adequado e APIs de streaming, ele pode processar grandes conjuntos de dados de forma eficaz.
-3. **Quais são alguns problemas comuns ao modificar tabelas dinâmicas?**
-   - Certifique-se de que os campos de dados existam antes de aplicar funções; verifique se os índices estão corretos para evitar erros.
-4. **Existe uma maneira de automatizar a geração diária de relatórios do Excel?**
-   - Agende tarefas usando tarefas cron ou ferramentas semelhantes, integrando Aspose.Cells nesses scripts.
-5. **Como obtenho suporte se tiver problemas com o Aspose.Cells?**
-   - Visite o [Fórum Aspose](https://forum.aspose.com/c/cells/9) para assistência comunitária e apoio oficial.
+**Como integro o Aspose.Cells em um aplicativo Spring Boot?**  
+Adicione a dependência ao seu `pom.xml` e configurá-lo dentro da sua camada de serviço.
+
+**O Aspose.Cells pode manipular arquivos grandes com eficiência?**  
+Sim, com gerenciamento de memória adequado e APIs de streaming, ele pode processar grandes conjuntos de dados de forma eficaz.
+
+**Quais são alguns problemas comuns ao modificar tabelas dinâmicas?**  
+Certifique-se de que os campos de dados existam antes de aplicar funções; verifique se os índices estão corretos para evitar erros.
+
+**Existe uma maneira de automatizar a geração diária de relatórios do Excel?**  
+Agende tarefas usando tarefas cron ou ferramentas semelhantes, integrando Aspose.Cells nesses scripts.
+
+**Como obtenho suporte se tiver problemas com o Aspose.Cells?**  
+Visite o [Fórum Aspose](https://forum.aspose.com/c/cells/9) para assistência comunitária e apoio oficial.
 
 ## Recursos
 - **Documentação:** [Referência Java Aspose.Cells](https://reference.aspose.com/cells/java/)

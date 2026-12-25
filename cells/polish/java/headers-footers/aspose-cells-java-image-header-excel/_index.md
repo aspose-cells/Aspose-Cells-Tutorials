@@ -138,16 +138,21 @@ Nauczyłeś się, jak dodawać nagłówki obrazów w programie Excel za pomocą 
 Aby uzyskać dalsze informacje i wsparcie, odwiedź stronę [Dokumentacja Aspose'a](https://reference.aspose.com/cells/java/).
 
 ## Sekcja FAQ
-1. **Czy mogę używać innych formatów obrazów?**
-   - Tak, formaty JPEG, PNG, BMP są obsługiwane.
-2. **Jak zastosować nagłówki na wszystkich stronach?**
-   - Usunąć `setHFDiffFirst(true)` i skonfiguruj globalnie.
-3. **A co ze zdjęciami online?**
-   - Pobierz obraz, zanim użyjesz go w sposób pokazany powyżej.
-4. **Jak wydajnie obsługiwać duże pliki?**
-   - Tak, przy zastosowaniu odpowiednich praktyk zarządzania pamięcią.
-5. **Więcej przykładów funkcji Aspose.Cells?**
-   - Sprawdzać [Oficjalne przykłady Aspose'a](https://reference.aspose.com/cells/java/).
+
+**Czy mogę używać innych formatów obrazów?**  
+Tak, formaty JPEG, PNG, BMP są obsługiwane.
+
+**Jak zastosować nagłówki na wszystkich stronach?**  
+Usunąć `setHFDiffFirst(true)` i skonfiguruj globalnie.
+
+**A co ze zdjęciami online?**  
+Pobierz obraz, zanim użyjesz go w sposób pokazany powyżej.
+
+**Jak wydajnie obsługiwać duże pliki?**  
+Tak, przy zastosowaniu odpowiednich praktyk zarządzania pamięcią.
+
+**Więcej przykładów funkcji Aspose.Cells?**  
+Sprawdzać [Oficjalne przykłady Aspose'a](https://reference.aspose.com/cells/java/).
 
 ## Zasoby
 - Dokumentacja: [Aspose.Cells dla dokumentacji Java](https://reference.aspose.com/cells/java/)

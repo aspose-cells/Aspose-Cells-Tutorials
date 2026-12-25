@@ -169,20 +169,20 @@ Neste guia, você aprendeu a gerenciar tabelas dinâmicas aninhadas com eficiên
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.Cells para Java?**
-   - Uma biblioteca que permite que desenvolvedores Java criem, manipulem e convertam arquivos do Excel programaticamente.
-   
-2. **Como posso garantir que minhas tabelas dinâmicas sejam atualizadas automaticamente em Java?**
-   - Use o `refreshData()` método dentro de um loop sobre todas as tabelas dinâmicas filhas.
-   
-3. **O Aspose.Cells pode manipular arquivos Excel muito grandes com eficiência?**
-   - Sim, com gerenciamento de memória adequado e processando dados em pedaços menores.
+**O que é Aspose.Cells para Java?**  
+Uma biblioteca que permite que desenvolvedores Java criem, manipulem e convertam arquivos do Excel programaticamente.
 
-4. **É possível integrar o Aspose.Cells com outros frameworks Java?**
-   - Com certeza! Ele pode ser integrado perfeitamente com Spring Boot, JPA e muito mais.
+**Como posso garantir que minhas tabelas dinâmicas sejam atualizadas automaticamente em Java?**  
+Use o `refreshData()` método dentro de um loop sobre todas as tabelas dinâmicas filhas.
 
-5. **Como posso solucionar problemas com tabelas dinâmicas que não atualizam?**
-   - Certifique-se de ligar para ambos `refreshData()` e `calculateData()` métodos em cada tabela dinâmica filha.
+**O Aspose.Cells pode manipular arquivos Excel muito grandes com eficiência?**  
+Sim, com gerenciamento de memória adequado e processando dados em pedaços menores.
+
+**É possível integrar o Aspose.Cells com outros frameworks Java?**  
+Com certeza! Ele pode ser integrado perfeitamente com Spring Boot, JPA e muito mais.
+
+**Como posso solucionar problemas com tabelas dinâmicas que não atualizam?**  
+Certifique-se de ligar para ambos `refreshData()` e `calculateData()` métodos em cada tabela dinâmica filha.
 
 ## Recursos
 

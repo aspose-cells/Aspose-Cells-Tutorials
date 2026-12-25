@@ -121,16 +121,22 @@ CRM 소프트웨어와 같은 시스템과 Aspose.Cells를 통합하면 보안 �
 다음 단계로는 Aspose.Cells의 다른 기능을 살펴보거나 기존 문서 관리 시스템에 통합하는 것이 포함됩니다.
 **행동 촉구:** 오늘부터 이러한 기술을 구현하여 PDF 문서의 보안을 강화해 보세요!
 ## FAQ 섹션
-1. **Aspose.Cells에 대한 임시 라이선스를 어떻게 설정합니까?**
-   - 방문하다 [Aspose의 임시 라이센스 페이지](https://purchase.aspose.com/temporary-license/) 그리고 제공된 지침을 따르세요.
-2. **라이선스를 구매하지 않고도 Aspose.Cells를 사용할 수 있나요?**
-   - 네, 무료 체험판을 이용해 볼 수 있습니다. [출시 페이지](https://releases.aspose.com/cells/net/).
-3. **.NET 버전과 호환성 문제가 발생하면 어떻게 해야 하나요?**
-   - Aspose.Cells의 최신 버전을 설치했는지 확인하고 다음을 확인하세요. [Aspose 문서](https://reference.aspose.com/cells/net/) 특정 호환성에 대한 참고 사항은 다음과 같습니다.
-4. **Aspose.Cells를 사용할 때 문서 크기에 제한이 있나요?**
-   - Aspose.Cells는 대용량 파일을 지원하지만 "성능 고려 사항" 섹션에서 설명한 대로 성능 고려 사항을 염두에 두십시오.
-5. **Aspose.Cells를 CRM과 같은 다른 시스템과 통합하려면 어떻게 해야 하나요?**
-   - Aspose.Cells의 API를 활용하여 보안 문서 생성을 자동화하고 기존 워크플로에 통합하여 원활한 데이터 처리를 실현하세요.
+
+**Aspose.Cells에 대한 임시 라이선스를 어떻게 설정합니까?**  
+방문하다 [Aspose의 임시 라이센스 페이지](https://purchase.aspose.com/temporary-license/) 그리고 제공된 지침을 따르세요.
+
+**라이선스를 구매하지 않고도 Aspose.Cells를 사용할 수 있나요?**  
+네, 무료 체험판을 이용해 볼 수 있습니다. [출시 페이지](https://releases.aspose.com/cells/net/).
+
+**.NET 버전과 호환성 문제가 발생하면 어떻게 해야 하나요?**  
+Aspose.Cells의 최신 버전을 설치했는지 확인하고 다음을 확인하세요. [Aspose 문서](https://reference.aspose.com/cells/net/) 특정 호환성에 대한 참고 사항은 다음과 같습니다.
+
+**Aspose.Cells를 사용할 때 문서 크기에 제한이 있나요?**  
+Aspose.Cells는 대용량 파일을 지원하지만 "성능 고려 사항" 섹션에서 설명한 대로 성능 고려 사항을 염두에 두십시오.
+
+**Aspose.Cells를 CRM과 같은 다른 시스템과 통합하려면 어떻게 해야 하나요?**  
+Aspose.Cells의 API를 활용하여 보안 문서 생성을 자동화하고 기존 워크플로에 통합하여 원활한 데이터 처리를 실현하세요.
+
 ## 자원
 - **선적 서류 비치:** [Aspose.Cells .NET 설명서](https://reference.aspose.com/cells/net/)
 - **다운로드:** [Aspose.Cells 출시](https://releases.aspose.com/cells/net/)

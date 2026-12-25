@@ -215,9 +215,11 @@ tym przewodniku nauczyłeś się, jak tworzyć i konfigurować skoroszyty progra
 
 ## Sekcja FAQ
 
-1. **Jak skonfigurować Aspose.Cells w moim projekcie?**
-   - Użyj zależności Maven lub Gradle zgodnie ze wskazówkami w tym przewodniku.
-2. **Czy mogę stylizować całe wiersze lub kolumny za pomocą Aspose.Cells?**
-   - Tak, możesz stosować style do zakresów za pomocą `StyleFlag` klasa.
-3. **Jakie formaty plików dla języka Java obsługuje Aspose.Cells?**
-   - Obsługuje różne formaty Excela, w tym XLSX i CSV.
+**Jak skonfigurować Aspose.Cells w moim projekcie?**  
+Użyj zależności Maven lub Gradle zgodnie ze wskazówkami w tym przewodniku.
+
+**Czy mogę stylizować całe wiersze lub kolumny za pomocą Aspose.Cells?**  
+Tak, możesz stosować style do zakresów za pomocą `StyleFlag` klasa.
+
+**Jakie formaty plików dla języka Java obsługuje Aspose.Cells?**  
+Obsługuje różne formaty Excela, w tym XLSX i CSV.

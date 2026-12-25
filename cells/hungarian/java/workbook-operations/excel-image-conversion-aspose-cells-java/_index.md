@@ -114,16 +114,21 @@ Az Aspose.Cells for Java segítségével az Excel-munkafüzetek képekké konver
 **Következő lépések:** Próbáljon ki további funkciókat, például több munkalap kötegelt feldolgozását vagy a kimeneti formátumok testreszabását a projekt funkcionalitásának bővítéséhez.
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells Java-hoz?**
-   - Ez egy könyvtár, amely lehetővé teszi Excel fájlok kezelését és konvertálását Java alkalmazásokban.
-2. **Hogyan kezelhetek nagy Excel fájlokat az Aspose.Cells segítségével?**
-   - Optimalizálja a memóriahasználatot az objektumok életciklusainak kezelésével és streamelési API-k használatával, ha elérhetők.
-3. **Testreszabhatom a kép méreteit, amikor munkalapokat képekké konvertálok?**
-   - Igen, a renderelési beállításokat vagy az utófeldolgozási képeket szükség szerint módosítsa az adott méretkövetelményeknek megfelelően.
-4. **Milyen gyakori hibák fordulhatnak elő konvertálás közben?**
-   - Győződjön meg arról, hogy az elérési utak helyesek, és ellenőrizze, hogy elegendő jogosultság áll-e rendelkezésre a fájlok olvasásában/írásában részt vevő könyvtárakban.
-5. **Hogyan javíthatom a képminőséget?**
-   - Növelje a DPI-beállításokat `ImageOrPrintOptions` de légy tekintettel a teljesítménybeli kompromisszumokra.
+
+**Mi az Aspose.Cells Java-hoz?**  
+Ez egy könyvtár, amely lehetővé teszi Excel fájlok kezelését és konvertálását Java alkalmazásokban.
+
+**Hogyan kezelhetek nagy Excel fájlokat az Aspose.Cells segítségével?**  
+Optimalizálja a memóriahasználatot az objektumok életciklusainak kezelésével és streamelési API-k használatával, ha elérhetők.
+
+**Testreszabhatom a kép méreteit, amikor munkalapokat képekké konvertálok?**  
+Igen, a renderelési beállításokat vagy az utófeldolgozási képeket szükség szerint módosítsa az adott méretkövetelményeknek megfelelően.
+
+**Milyen gyakori hibák fordulhatnak elő konvertálás közben?**  
+Győződjön meg arról, hogy az elérési utak helyesek, és ellenőrizze, hogy elegendő jogosultság áll-e rendelkezésre a fájlok olvasásában/írásában részt vevő könyvtárakban.
+
+**Hogyan javíthatom a képminőséget?**  
+Növelje a DPI-beállításokat `ImageOrPrintOptions` de légy tekintettel a teljesítménybeli kompromisszumokra.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

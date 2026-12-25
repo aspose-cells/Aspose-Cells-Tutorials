@@ -125,16 +125,21 @@ Erkunden Sie als Nächstes andere von Aspose.Cells bereitgestellte Optionen zur 
 Bereit es auszuprobieren? Tauchen Sie ein in die [Aspose-Dokumentation](https://reference.aspose.com/cells/net/) für detailliertere Einblicke!
 
 ## FAQ-Bereich
-1. **Was ist Aspose.Cells für .NET?**
-   - Eine Bibliothek, die die Bearbeitung von Excel-Dateien in .NET-Anwendungen ermöglicht und Funktionen wie Diagrammerstellung und Bildeinfügung bietet.
-2. **Kann ich einem einzelnen Diagramm mehrere Bilder hinzufügen?**
-   - Ja, iterieren Sie über die `chart.Shapes` Sammlung, um so viele Bilder wie nötig hinzuzufügen.
-3. **Wie gehe ich effizient mit großen Bildern um?**
-   - Optimieren Sie Ihre Bilder, bevor Sie sie hinzufügen, und verwalten Sie Stream-Ressourcen effektiv, um Speicherlecks zu vermeiden.
-4. **Ist Aspose.Cells mit allen .NET-Versionen kompatibel?**
-   - Es unterstützt verschiedene .NET-Frameworks; überprüfen Sie die [Dokumentation](https://reference.aspose.com/cells/net/) für spezifische Kompatibilitätsdetails.
-5. **Welche Probleme treten häufig beim Hinzufügen von Bildern auf?**
-   - Zu den üblichen Fehlern zählen falsche Pfadangaben und Speicherlecks, die durch nicht ordnungsgemäßes Schließen von Streams entstehen.
+
+**Was ist Aspose.Cells für .NET?**  
+Eine Bibliothek, die die Bearbeitung von Excel-Dateien in .NET-Anwendungen ermöglicht und Funktionen wie Diagrammerstellung und Bildeinfügung bietet.
+
+**Kann ich einem einzelnen Diagramm mehrere Bilder hinzufügen?**  
+Ja, iterieren Sie über die `chart.Shapes` Sammlung, um so viele Bilder wie nötig hinzuzufügen.
+
+**Wie gehe ich effizient mit großen Bildern um?**  
+Optimieren Sie Ihre Bilder, bevor Sie sie hinzufügen, und verwalten Sie Stream-Ressourcen effektiv, um Speicherlecks zu vermeiden.
+
+**Ist Aspose.Cells mit allen .NET-Versionen kompatibel?**  
+Es unterstützt verschiedene .NET-Frameworks; überprüfen Sie die [Dokumentation](https://reference.aspose.com/cells/net/) für spezifische Kompatibilitätsdetails.
+
+**Welche Probleme treten häufig beim Hinzufügen von Bildern auf?**  
+Zu den üblichen Fehlern zählen falsche Pfadangaben und Speicherlecks, die durch nicht ordnungsgemäßes Schließen von Streams entstehen.
 
 ## Ressourcen
 - **Dokumentation:** [Aspose.Cells .NET-Referenz](https://reference.aspose.com/cells/net/)

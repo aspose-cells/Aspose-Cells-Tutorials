@@ -141,20 +141,20 @@ En este tutorial, aprendiste a usar Aspose.Cells para .NET para ordenar datos nu
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cuál es la principal ventaja de utilizar Aspose.Cells para .NET para la ordenación de datos?**
-   - Proporciona un marco sólido para manejar archivos de Excel programáticamente con alto rendimiento y precisión, especialmente útil en grandes conjuntos de datos.
+**¿Cuál es la principal ventaja de utilizar Aspose.Cells para .NET para la ordenación de datos?**  
+Proporciona un marco sólido para manejar archivos de Excel programáticamente con alto rendimiento y precisión, especialmente útil en grandes conjuntos de datos.
 
-2. **¿Puedo ordenar datos en varias columnas simultáneamente?**
-   - Sí, puede agregar varias claves a su objeto clasificador para lograr una clasificación de varias columnas.
+**¿Puedo ordenar datos en varias columnas simultáneamente?**  
+Sí, puede agregar varias claves a su objeto clasificador para lograr una clasificación de varias columnas.
 
-3. **¿Cómo puedo asegurarme de que mis datos estén ordenados numéricamente en lugar de alfabéticamente?**
-   - Utilice el `SortAsNumber` propiedad de la clase DataSorter para imponer la clasificación numérica.
+**¿Cómo puedo asegurarme de que mis datos estén ordenados numéricamente en lugar de alfabéticamente?**  
+Utilice el `SortAsNumber` propiedad de la clase DataSorter para imponer la clasificación numérica.
 
-4. **¿Qué debo hacer si mi conjunto de datos es demasiado grande y genera problemas de rendimiento?**
-   - Optimice limitando el rango que se va a ordenar y administre el uso de memoria de manera efectiva.
+**¿Qué debo hacer si mi conjunto de datos es demasiado grande y genera problemas de rendimiento?**  
+Optimice limitando el rango que se va a ordenar y administre el uso de memoria de manera efectiva.
 
-5. **¿Aspose.Cells es compatible con todas las versiones de archivos Excel?**
-   - Sí, admite una amplia gama de formatos de archivos Excel, incluidas versiones anteriores como XLS.
+**¿Aspose.Cells es compatible con todas las versiones de archivos Excel?**  
+Sí, admite una amplia gama de formatos de archivos Excel, incluidas versiones anteriores como XLS.
 
 ## Recursos
 - [Documentación de Aspose.Cells para .NET](https://reference.aspose.com/cells/net/)

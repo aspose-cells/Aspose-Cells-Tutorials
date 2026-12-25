@@ -130,20 +130,21 @@ Artık Aspose.Cells for .NET kullanarak pivot tablolarını nasıl biçimlendire
 Bunu uygulamaya koymaya hazır mısınız? Deneyin ve Excel tabanlı uygulamalarınızı nasıl dönüştürebileceğini görün!
 
 ## SSS Bölümü (H2)
-1. **Aspose.Cells for .NET nedir?**
-   - .NET uygulamalarında Excel dosyalarının düzenlenmesine olanak sağlayan, pivot tablo biçimlendirme gibi özellikler sunan bir kütüphane.
 
-2. **Aspose.Cells'in ücretsiz deneme sürümüne nasıl başlayabilirim?**
-   - Ziyaret edin [ücretsiz deneme sayfası](https://releases.aspose.com/cells/net/) Aspose.Cells'i indirip denemeye başlamak için.
+**Aspose.Cells for .NET nedir?**  
+.NET uygulamalarında Excel dosyalarının düzenlenmesine olanak sağlayan, pivot tablo biçimlendirme gibi özellikler sunan bir kütüphane.
 
-3. **Aspose.Cells kullanarak Excel'deki diğer öğeleri biçimlendirebilir miyim?**
-   - Evet, çalışma sayfalarını, hücreleri, grafikleri ve daha fazlasını biçimlendirebilir, Excel dosyalarınız üzerinde kapsamlı kontrol sağlayabilirsiniz.
+**Aspose.Cells'in ücretsiz deneme sürümüne nasıl başlayabilirim?**  
+Ziyaret edin [ücretsiz deneme sayfası](https://releases.aspose.com/cells/net/) Aspose.Cells'i indirip denemeye başlamak için.
 
-4. **Pivot tabloları biçimlendirirken sık karşılaşılan hatalar nelerdir?**
-   - Stillerin mevcut biçimlerle çakışmadığından emin olun; biçimlendirmeyi korumak için değişiklikleri her zaman kaydedin.
+**Aspose.Cells kullanarak Excel'deki diğer öğeleri biçimlendirebilir miyim?**  
+Evet, çalışma sayfalarını, hücreleri, grafikleri ve daha fazlasını biçimlendirebilir, Excel dosyalarınız üzerinde kapsamlı kontrol sağlayabilirsiniz.
 
-5. **Aspose.Cells .NET'in tüm sürümleriyle uyumlu mudur?**
-   - Aspose.Cells hem .NET Framework'ü hem de .NET Core'u destekleyerek çeşitli ortamlarda uyumluluğu garanti eder.
+**Pivot tabloları biçimlendirirken sık karşılaşılan hatalar nelerdir?**  
+Stillerin mevcut biçimlerle çakışmadığından emin olun; biçimlendirmeyi korumak için değişiklikleri her zaman kaydedin.
+
+**Aspose.Cells .NET'in tüm sürümleriyle uyumlu mudur?**  
+Aspose.Cells hem .NET Framework'ü hem de .NET Core'u destekleyerek çeşitli ortamlarda uyumluluğu garanti eder.
 
 ## Kaynaklar
 - [Aspose.Cells for .NET Belgeleri](https://reference.aspose.com/cells/net/)

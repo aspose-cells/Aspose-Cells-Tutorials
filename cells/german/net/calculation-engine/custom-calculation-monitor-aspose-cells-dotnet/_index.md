@@ -154,20 +154,20 @@ Mit dieser Anleitung verfügen Sie nun über die Tools zum Erstellen einer benut
 
 ## FAQ-Bereich
 
-1. **Was ist ein Berechnungsmonitor?**
-   - Ein Tool zur Steuerung, wann Excel-Formeln neu berechnet werden, und das Optimierungen für bestimmte Zellen oder Blätter ermöglicht.
+**Was ist ein Berechnungsmonitor?**  
+Ein Tool zur Steuerung, wann Excel-Formeln neu berechnet werden, und das Optimierungen für bestimmte Zellen oder Blätter ermöglicht.
 
-2. **Wie gehe ich mit mehreren Zellunterbrechungen um?**
-   - Erweitern Sie die `if` Zustand in `BeforeCalculate` um zusätzliche Zellen mit logischen Operatoren abzugleichen, wie `||`.
+**Wie gehe ich mit mehreren Zellunterbrechungen um?**  
+Erweitern Sie die `if` Zustand in `BeforeCalculate` um zusätzliche Zellen mit logischen Operatoren abzugleichen, wie `||`.
 
-3. **Kann Aspose.Cells große Arbeitsmappen effizient verarbeiten?**
-   - Ja, mit den richtigen Speicherverwaltungs- und Optimierungstechniken.
+**Kann Aspose.Cells große Arbeitsmappen effizient verarbeiten?**  
+Ja, mit den richtigen Speicherverwaltungs- und Optimierungstechniken.
 
-4. **Wo finde ich weitere Beispiele zur Verwendung von Aspose.Cells?**
-   - Der [Aspose-Dokumentation](https://reference.aspose.com/cells/net/) bietet umfassende Anleitungen und Codebeispiele.
+**Wo finde ich weitere Beispiele zur Verwendung von Aspose.Cells?**  
+Der [Aspose-Dokumentation](https://reference.aspose.com/cells/net/) bietet umfassende Anleitungen und Codebeispiele.
 
-5. **Was ist, wenn meine Lizenz nicht richtig eingerichtet ist?**
-   - Stellen Sie sicher, dass in Ihrem Projekt ordnungsgemäß auf Ihre Lizenzdatei verwiesen wird, oder fordern Sie zum Testen eine temporäre Lizenz an.
+**Was ist, wenn meine Lizenz nicht richtig eingerichtet ist?**  
+Stellen Sie sicher, dass in Ihrem Projekt ordnungsgemäß auf Ihre Lizenzdatei verwiesen wird, oder fordern Sie zum Testen eine temporäre Lizenz an.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose.Cells .NET-Dokumentation](https://reference.aspose.com/cells/net/)

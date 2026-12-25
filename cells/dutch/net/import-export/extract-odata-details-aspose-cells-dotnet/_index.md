@@ -122,16 +122,21 @@ In deze tutorial hebben we uitgelegd hoe je Aspose.Cells voor .NET kunt gebruike
 Klaar om dieper te duiken? Probeer deze oplossingen eens en ontdek het volledige potentieel van Aspose.Cells!
 
 ## FAQ-sectie
-1. **Wat is Aspose.Cells voor .NET?**
-   - Een bibliotheek waarmee ontwikkelaars Excel-bestanden programmatisch kunnen beheren en functies kunnen bieden zoals het lezen, schrijven en wijzigen van spreadsheets.
-2. **Kan ik Aspose.Cells gratis gebruiken?**
-   - U kunt het uitproberen met een tijdelijke licentie of een beperkte proefversie.
-3. **Welke versies van .NET worden ondersteund?**
-   - Aspose.Cells ondersteunt zowel .NET Framework 4.6.1+ als .NET Core.
-4. **Hoe verwerk ik grote datasets in Excel met Aspose.Cells?**
-   - Maak gebruik van efficiënte geheugenbeheermethoden, zoals het weggooien van voorwerpen na gebruik.
-5. **Is Aspose.Cells geschikt voor zakelijke toepassingen?**
-   - Ja, het is ontworpen om complexe gegevensverwerkingstaken uit te voeren, waardoor het ideaal is voor zakelijke omgevingen.
+
+**Wat is Aspose.Cells voor .NET?**  
+Een bibliotheek waarmee ontwikkelaars Excel-bestanden programmatisch kunnen beheren en functies kunnen bieden zoals het lezen, schrijven en wijzigen van spreadsheets.
+
+**Kan ik Aspose.Cells gratis gebruiken?**  
+U kunt het uitproberen met een tijdelijke licentie of een beperkte proefversie.
+
+**Welke versies van .NET worden ondersteund?**  
+Aspose.Cells ondersteunt zowel .NET Framework 4.6.1+ als .NET Core.
+
+**Hoe verwerk ik grote datasets in Excel met Aspose.Cells?**  
+Maak gebruik van efficiënte geheugenbeheermethoden, zoals het weggooien van voorwerpen na gebruik.
+
+**Is Aspose.Cells geschikt voor zakelijke toepassingen?**  
+Ja, het is ontworpen om complexe gegevensverwerkingstaken uit te voeren, waardoor het ideaal is voor zakelijke omgevingen.
 
 ## Bronnen
 - [Aspose-documentatie](https://reference.aspose.com/cells/net/)

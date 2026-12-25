@@ -109,16 +109,21 @@ När man hanterar stora datamängder:
 Vid det här laget bör du ha en god förståelse för hur man importerar CSV-filer som innehåller formler till Excel med hjälp av Aspose.Cells för .NET. Denna funktion är avgörande för att bibehålla integriteten och funktionaliteten hos dina data när du övergår mellan format eller plattformar. För att ytterligare utforska vad Aspose.Cells kan göra, överväg att experimentera med andra funktioner som diagram och avancerad datamanipulation.
 
 ## FAQ-sektion
-1. **Kan jag importera CSV-filer som innehåller formler till Excel utan att förlora dem?**
-   - Ja, med hjälp av `HasFormula` Alternativet i TxtLoadOptions säkerställer att formler bevaras under importer.
-2. **Hur hanterar jag stora CSV-filer med Aspose.Cells för .NET?**
-   - Justera minnesinställningarna och överväg att bearbeta data i bitar om det behövs för att optimera prestandan.
-3. **Är det möjligt att importera en CSV-fil från en specifik cell i Excel med hjälp av Aspose.Cells?**
-   - Absolut, använd `ImportCSV` metod med specificerade rad- och kolumnindex för att uppnå detta.
-4. **Vad ska jag göra om mina formler inte fungerar efter import?**
-   - Dubbelkolla TxtLoadOptions-konfigurationen och se till att dina formler är korrekt formaterade för Excel-kompatibilitet.
-5. **Kan Aspose.Cells hantera CSV-filer med olika avgränsare?**
-   - Ja, ställ in `Separator` egenskapen i TxtLoadOptions så att den matchar din fils avgränsare (t.ex. semikolon eller tabb).
+
+**Kan jag importera CSV-filer som innehåller formler till Excel utan att förlora dem?**  
+Ja, med hjälp av `HasFormula` Alternativet i TxtLoadOptions säkerställer att formler bevaras under importer.
+
+**Hur hanterar jag stora CSV-filer med Aspose.Cells för .NET?**  
+Justera minnesinställningarna och överväg att bearbeta data i bitar om det behövs för att optimera prestandan.
+
+**Är det möjligt att importera en CSV-fil från en specifik cell i Excel med hjälp av Aspose.Cells?**  
+Absolut, använd `ImportCSV` metod med specificerade rad- och kolumnindex för att uppnå detta.
+
+**Vad ska jag göra om mina formler inte fungerar efter import?**  
+Dubbelkolla TxtLoadOptions-konfigurationen och se till att dina formler är korrekt formaterade för Excel-kompatibilitet.
+
+**Kan Aspose.Cells hantera CSV-filer med olika avgränsare?**  
+Ja, ställ in `Separator` egenskapen i TxtLoadOptions så att den matchar din fils avgränsare (t.ex. semikolon eller tabb).
 
 ## Resurser
 - [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/)

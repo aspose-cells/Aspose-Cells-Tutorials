@@ -148,20 +148,20 @@ Kami menganjurkan Anda untuk menerapkan solusi ini dalam proyek Anda. Cobalah, d
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells .NET-hez?**
-   - Ini adalah pustaka yang dirancang untuk memanipulasi file Excel secara terprogram dalam aplikasi .NET.
+**Mi az Aspose.Cells .NET-hez?**  
+Ini adalah pustaka yang dirancang untuk memanipulasi file Excel secara terprogram dalam aplikasi .NET.
 
-2. **Használhatom az Aspose.Cells-t licenc nélkül?**
-   - Ya, Anda dapat memulai dengan uji coba gratis dan kemudian membeli lisensi penuh untuk penggunaan produksi.
+**Használhatom az Aspose.Cells-t licenc nélkül?**  
+Ya, Anda dapat memulai dengan uji coba gratis dan kemudian membeli lisensi penuh untuk penggunaan produksi.
 
-3. **Bagaimana cara menangani kumpulan data besar secara efisien?**
-   - Gunakan operasi batch dan pastikan manajemen memori yang tepat dengan membuang objek saat tidak diperlukan.
+**Bagaimana cara menangani kumpulan data besar secara efisien?**  
+Gunakan operasi batch dan pastikan manajemen memori yang tepat dengan membuang objek saat tidak diperlukan.
 
-4. **Apakah mungkin untuk memformat sel menggunakan Aspose.Cells?**
-   - Ya, Aspose.Cells menyediakan opsi luas untuk pemformatan dan gaya sel.
+**Apakah mungkin untuk memformat sel menggunakan Aspose.Cells?**  
+Ya, Aspose.Cells menyediakan opsi luas untuk pemformatan dan gaya sel.
 
-5. **Dapatkah saya mengintegrasikan Aspose.Cells dengan pustaka atau layanan .NET lainnya?**
-   - Tentu saja! Ia dapat diintegrasikan dengan mudah ke berbagai aplikasi dan layanan .NET.
+**Dapatkah saya mengintegrasikan Aspose.Cells dengan pustaka atau layanan .NET lainnya?**  
+Tentu saja! Ia dapat diintegrasikan dengan mudah ke berbagai aplikasi dan layanan .NET.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells .NET dokumentációhoz](https://reference.aspose.com/cells/net/)

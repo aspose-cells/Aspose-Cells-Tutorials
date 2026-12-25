@@ -148,16 +148,20 @@ workbook.Save(dataDir + "RotatedTextExample.xls", SaveFormat.Excel97To2003);
 
 ## 常見問題部分
 
-1. **什麼是 Aspose.Cells for .NET？**
-   - 用於以程式設計方式操作 Excel 檔案的強大程式庫。
-2. **我可以使用 Aspose.Cells 將文字旋轉任意角度嗎？**
-   - 是的， `RotationAngle` 屬性允許您設定自訂角度。
-3. **使用 Aspose.Cells 是否需要許可證？**
-   - 雖然您可以透過試用進行評估，但生產使用需要完整許可證。
-4. **修改後的Excel檔案如何保存？**
-   - 使用 `Save()` 方法 `Workbook` 具有您想要的格式和路徑的類別。
-5. **文字旋轉可以同時套用於多個單元格嗎？**
-   - 是的，遍歷一系列單元格並單獨或批量應用樣式。
+**什麼是 Aspose.Cells for .NET？**  
+用於以程式設計方式操作 Excel 檔案的強大程式庫。
+
+**我可以使用 Aspose.Cells 將文字旋轉任意角度嗎？**  
+是的， `RotationAngle` 屬性允許您設定自訂角度。
+
+**使用 Aspose.Cells 是否需要許可證？**  
+雖然您可以透過試用進行評估，但生產使用需要完整許可證。
+
+**修改後的Excel檔案如何保存？**  
+使用 `Save()` 方法 `Workbook` 具有您想要的格式和路徑的類別。
+
+**文字旋轉可以同時套用於多個單元格嗎？**  
+是的，遍歷一系列單元格並單獨或批量應用樣式。
 
 ## 資源
 - [Aspose.Cells文檔](https://reference.aspose.com/cells/net/)

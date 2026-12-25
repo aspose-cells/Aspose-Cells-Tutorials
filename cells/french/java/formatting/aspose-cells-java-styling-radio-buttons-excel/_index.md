@@ -180,16 +180,21 @@ Lorsque vous travaillez avec Aspose.Cells pour Java, tenez compte de ces conseil
 Dans ce tutoriel, nous avons découvert comment créer et styliser une feuille de calcul, ajouter des boutons radio interactifs et enregistrer un fichier Excel avec Aspose.Cells pour Java. Ces compétences vous permettront de produire des documents Excel dynamiques et attrayants par programmation. Pour approfondir votre expertise, explorez les autres fonctionnalités d'Aspose.Cells et envisagez de les intégrer à des projets plus importants.
 
 ## Section FAQ
-1. **Quelle est la version Java minimale requise pour Aspose.Cells ?**
-   - Java 8 ou supérieur est recommandé.
-2. **Puis-je utiliser Aspose.Cells avec d’autres langages de programmation ?**
-   - Oui, Aspose propose des bibliothèques pour .NET, C++ et plus encore.
-3. **Comment gérer efficacement des fichiers Excel volumineux en Java ?**
-   - Utilisez les API de streaming et optimisez les paramètres de mémoire.
-4. **Est-il possible d'appliquer une mise en forme conditionnelle à l'aide d'Aspose.Cells ?**
-   - Oui, vous pouvez utiliser le `Style` classe pour implémenter des règles de formatage complexes.
-5. **Quelles options d’assistance sont disponibles pour résoudre les problèmes avec Aspose.Cells ?**
-   - Accéder au [Forum Aspose](https://forum.aspose.com/c/cells/9) ou contactez directement leur support.
+
+**Quelle est la version Java minimale requise pour Aspose.Cells ?**  
+Java 8 ou supérieur est recommandé.
+
+**Puis-je utiliser Aspose.Cells avec d’autres langages de programmation ?**  
+Oui, Aspose propose des bibliothèques pour .NET, C++ et plus encore.
+
+**Comment gérer efficacement des fichiers Excel volumineux en Java ?**  
+Utilisez les API de streaming et optimisez les paramètres de mémoire.
+
+**Est-il possible d'appliquer une mise en forme conditionnelle à l'aide d'Aspose.Cells ?**  
+Oui, vous pouvez utiliser le `Style` classe pour implémenter des règles de formatage complexes.
+
+**Quelles options d’assistance sont disponibles pour résoudre les problèmes avec Aspose.Cells ?**  
+Accéder au [Forum Aspose](https://forum.aspose.com/c/cells/9) ou contactez directement leur support.
 
 ## Ressources
 - **Documentation**: Des guides complets et des références API sont disponibles à l'adresse [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/java/)

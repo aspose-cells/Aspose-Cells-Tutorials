@@ -149,16 +149,21 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara memuat dan mengulang b
 Siap untuk mengendalikan data Excel Anda? Pelajari lebih dalam Aspose.Cells dengan menjelajahi [hivatalos dokumentáció](https://reference.aspose.com/cells/java/).
 
 ## GYIK szekció
-1. **Apa itu Aspose.Cells untuk Java?**  
-   Pustaka yang canggih untuk mengelola berkas Excel secara terprogram dalam aplikasi Java.
-2. **Hogyan telepítsem az Aspose.Cells-t?**  
-   Gunakan dependensi Maven atau Gradle seperti yang ditunjukkan di atas, dan pastikan Anda memiliki versi yang benar.
-3. **Használhatom az Aspose.Cells-t licenc nélkül?**  
-   Ya, tetapi ada batasannya. Pertimbangkan untuk mengajukan lisensi sementara untuk membuka fitur lengkap.
-4. **Bagaimana cara mengulang hanya pada sel yang tidak kosong?**  
-   Használat `getMaxDataRow` és `getMaxDataColumn` metode untuk membatasi loop Anda.
-5. **Apa praktik kinerja terbaik?**  
-   Manajemen memori yang efisien, pemrosesan batch, dan iterasi yang dioptimalkan adalah kuncinya.
+
+**Apa itu Aspose.Cells untuk Java?**  
+Pustaka yang canggih untuk mengelola berkas Excel secara terprogram dalam aplikasi Java.
+
+**Hogyan telepítsem az Aspose.Cells-t?**  
+Gunakan dependensi Maven atau Gradle seperti yang ditunjukkan di atas, dan pastikan Anda memiliki versi yang benar.
+
+**Használhatom az Aspose.Cells-t licenc nélkül?**  
+Ya, tetapi ada batasannya. Pertimbangkan untuk mengajukan lisensi sementara untuk membuka fitur lengkap.
+
+**Bagaimana cara mengulang hanya pada sel yang tidak kosong?**  
+Használat `getMaxDataRow` és `getMaxDataColumn` metode untuk membatasi loop Anda.
+
+**Apa praktik kinerja terbaik?**  
+Manajemen memori yang efisien, pemrosesan batch, dan iterasi yang dioptimalkan adalah kuncinya.
 
 ## Erőforrás
 - **Dokumentáció:** [Dokumentasi Java Aspose.Cells](https://reference.aspose.com/cells/java/)

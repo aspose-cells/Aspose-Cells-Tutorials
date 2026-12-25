@@ -108,16 +108,21 @@ Este tutorial mostrou como usar o Aspose.Cells para .NET para estilizar tabelas 
 - Explore outras funcionalidades, como gráficos ou tabelas dinâmicas.
 
 ## Seção de perguntas frequentes
-1. **Como posso alterar os estilos de tabela para várias células?**
-   - Use um loop para iterar no intervalo desejado de células e aplicar estilos programaticamente.
-2. **Posso usar o Aspose.Cells sem comprar uma licença?**
-   - Sim, você pode testar seus recursos com uma licença de teste temporária.
-3. **Quais formatos de arquivo são suportados pelo Aspose.Cells para conversão?**
-   - Ele suporta formatos do Excel como XLSX, XLS e CSV, entre outros.
-4. **Como lidar com grandes conjuntos de dados de forma eficiente no Aspose.Cells?**
-   - Utilize técnicas de gerenciamento de memória e otimize a lógica de processamento de dados.
-5. **Onde posso encontrar mais recursos no Aspose.Cells?**
-   - Visite o [Documentação Aspose](https://reference.aspose.com/cells/net/) para guias e exemplos abrangentes.
+
+**Como posso alterar os estilos de tabela para várias células?**  
+Use um loop para iterar no intervalo desejado de células e aplicar estilos programaticamente.
+
+**Posso usar o Aspose.Cells sem comprar uma licença?**  
+Sim, você pode testar seus recursos com uma licença de teste temporária.
+
+**Quais formatos de arquivo são suportados pelo Aspose.Cells para conversão?**  
+Ele suporta formatos do Excel como XLSX, XLS e CSV, entre outros.
+
+**Como lidar com grandes conjuntos de dados de forma eficiente no Aspose.Cells?**  
+Utilize técnicas de gerenciamento de memória e otimize a lógica de processamento de dados.
+
+**Onde posso encontrar mais recursos no Aspose.Cells?**  
+Visite o [Documentação Aspose](https://reference.aspose.com/cells/net/) para guias e exemplos abrangentes.
 
 ## Recursos
 - Documentação: [Referência Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

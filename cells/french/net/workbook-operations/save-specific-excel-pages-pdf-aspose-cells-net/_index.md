@@ -156,16 +156,21 @@ Vous avez appris à ouvrir un fichier Excel, à configurer les options d'enregis
 Prêt à mettre ces compétences en pratique ? Essayez la solution et constatez comment elle simplifie votre processus de gestion documentaire !
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Cells pour .NET ?**
-   - Il s'agit d'une bibliothèque puissante pour la gestion des feuilles de calcul dans .NET, y compris l'ouverture, la modification et l'enregistrement de fichiers Excel.
-2. **Comment choisir les pages à enregistrer au format PDF ?**
-   - Utilisez le `PageIndex` et `PageCount` propriétés de `PdfSaveOptions`.
-3. **Aspose.Cells peut-il gérer efficacement les fichiers Excel volumineux ?**
-   - Oui, mais l’optimisation de l’utilisation des ressources est essentielle pour gérer efficacement des documents plus volumineux.
-4. **Existe-t-il une limite au nombre de pages que je peux convertir en PDF ?**
-   - La bibliothèque prend en charge la conversion de n'importe quelle plage dans les limites de page du document.
-5. **Comment démarrer avec Aspose.Cells si je suis nouveau dans la programmation .NET ?**
-   - Commencez par installer la bibliothèque et explorer sa documentation pour des tutoriels et des exemples.
+
+**Qu'est-ce qu'Aspose.Cells pour .NET ?**  
+Il s'agit d'une bibliothèque puissante pour la gestion des feuilles de calcul dans .NET, y compris l'ouverture, la modification et l'enregistrement de fichiers Excel.
+
+**Comment choisir les pages à enregistrer au format PDF ?**  
+Utilisez le `PageIndex` et `PageCount` propriétés de `PdfSaveOptions`.
+
+**Aspose.Cells peut-il gérer efficacement les fichiers Excel volumineux ?**  
+Oui, mais l’optimisation de l’utilisation des ressources est essentielle pour gérer efficacement des documents plus volumineux.
+
+**Existe-t-il une limite au nombre de pages que je peux convertir en PDF ?**  
+La bibliothèque prend en charge la conversion de n'importe quelle plage dans les limites de page du document.
+
+**Comment démarrer avec Aspose.Cells si je suis nouveau dans la programmation .NET ?**  
+Commencez par installer la bibliothèque et explorer sa documentation pour des tutoriels et des exemples.
 
 ## Ressources
 - [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/)

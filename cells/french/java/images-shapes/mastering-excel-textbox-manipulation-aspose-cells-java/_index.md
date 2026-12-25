@@ -166,20 +166,20 @@ Envisagez d'explorer des fonctionnalités supplémentaires, comme la manipulatio
 
 ## Section FAQ
 
-1. **Comment installer Aspose.Cells pour Java ?** 
-   Ajoutez-le en tant que dépendance à l’aide de Maven ou Gradle en incluant la version spécifiée dans votre fichier de configuration de build.
+**Comment installer Aspose.Cells pour Java ?**  
+Ajoutez-le en tant que dépendance à l’aide de Maven ou Gradle en incluant la version spécifiée dans votre fichier de configuration de build.
 
-2. **Puis-je utiliser Aspose.Cells sans acheter de licence ?**
-   Oui, commencez par un essai gratuit, mais soyez conscient des limites de l'évaluation. Pour bénéficier de toutes les fonctionnalités, achetez une licence ou demandez une licence temporaire.
+**Puis-je utiliser Aspose.Cells sans acheter de licence ?**  
+Oui, commencez par un essai gratuit, mais soyez conscient des limites de l'évaluation. Pour bénéficier de toutes les fonctionnalités, achetez une licence ou demandez une licence temporaire.
 
-3. **Quels sont les problèmes courants lors de la manipulation de zones de texte dans Excel avec Java ?**
-   Les problèmes courants incluent des références de chemin incorrectes aux classeurs et l’oubli d’enregistrer les modifications après avoir modifié le classeur.
+**Quels sont les problèmes courants lors de la manipulation de zones de texte dans Excel avec Java ?**  
+Les problèmes courants incluent des références de chemin incorrectes aux classeurs et l’oubli d’enregistrer les modifications après avoir modifié le classeur.
 
-4. **Comment gérer plusieurs feuilles dans un fichier Excel à l'aide d'Aspose.Cells ?**
-   Utiliser `Workbook.getWorksheets()` pour accéder à toutes les feuilles, puis les parcourir selon les besoins.
+**Comment gérer plusieurs feuilles dans un fichier Excel à l'aide d'Aspose.Cells ?**  
+Utiliser `Workbook.getWorksheets()` pour accéder à toutes les feuilles, puis les parcourir selon les besoins.
 
-5. **Est-il possible de créer de nouvelles zones de texte dans Excel à l'aide de Java ?**
-   Oui, utilisez le `addTextBox` méthode sur une feuille de calcul pour ajouter de nouveaux contrôles de zone de texte par programmation.
+**Est-il possible de créer de nouvelles zones de texte dans Excel à l'aide de Java ?**  
+Oui, utilisez le `addTextBox` méthode sur une feuille de calcul pour ajouter de nouveaux contrôles de zone de texte par programmation.
 
 ## Ressources
 - **Documentation**: Explorez des guides détaillés et 

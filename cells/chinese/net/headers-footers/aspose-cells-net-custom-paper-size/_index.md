@@ -119,16 +119,22 @@ wb.Save(outputDir + "outputCustomPaperSize.pdf");
 
 准备好亲自尝试了吗？立即开始实施您的自定义纸张尺寸设置！
 ## 常见问题解答部分
-1. **如何以英寸为单位设置自定义纸张尺寸？**
-   - 使用 `PageSetup.CustomPaperSize` 方法，指定尺寸作为参数。
-2. **Aspose.Cells 可以处理除 PDF 之外的其他文件格式吗？**
-   - 是的，它支持各种格式，如 Excel、CSV 等。
-3. **如果我的文档超出内存限制怎么办？**
-   - 考虑优化您的代码或使用临时许可证以获得更高的容量。
-4. **如果我遇到问题，我可以在哪里找到支持？**
-   - 访问 [Aspose 论坛](https://forum.aspose.com/c/cells/9) 寻求社区和专业援助。
-5. **有没有办法在购买之前测试 Aspose.Cells 的功能？**
-   - 是的，您可以先免费试用，或者申请临时许可证。
+
+**如何以英寸为单位设置自定义纸张尺寸？**  
+使用 `PageSetup.CustomPaperSize` 方法，指定尺寸作为参数。
+
+**Aspose.Cells 可以处理除 PDF 之外的其他文件格式吗？**  
+是的，它支持各种格式，如 Excel、CSV 等。
+
+**如果我的文档超出内存限制怎么办？**  
+考虑优化您的代码或使用临时许可证以获得更高的容量。
+
+**如果我遇到问题，我可以在哪里找到支持？**  
+访问 [Aspose 论坛](https://forum.aspose.com/c/cells/9) 寻求社区和专业援助。
+
+**有没有办法在购买之前测试 Aspose.Cells 的功能？**  
+是的，您可以先免费试用，或者申请临时许可证。
+
 ## 资源
 - **文档**： [Aspose.Cells .NET参考](https://reference.aspose.com/cells/net/)
 - **下载**： [Aspose 发布 .NET 版本](https://releases.aspose.com/cells/net/)

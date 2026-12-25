@@ -168,19 +168,6 @@ workbook.save(temporaryFile);
 
 准备好将您的知识付诸实践了吗？[立即尝试实现该解决方案](https://reference.aspose.com/cells/java/)。
 
-## 常见问题
-
-1. **Aspose.Cells for Java 的用途是什么？**
-   - 它是一个库，允许您以编程方式创建、修改和转换 Excel 文件。
-2. **我可以在商业应用中使用 Aspose.Cells 吗？**
-   - 可以，但请确保您拥有相应的许可证。
-3. **如何使用 Aspose.Cells 处理大型 Excel 文件？**
-   - 使用内存管理技术，例如释放未使用的对象。
-4. **是否可以在工作簿之间复制图表？**
-   - 虽然本教程涵盖了在同一工作簿内的复制，但类似的方法也适用于跨工作簿操作。
-5. **使用 Aspose.Cells 的系统要求是什么？**
-   - 兼容的 Java SDK 和支持 Java 开发的 IDE。
-
 ## 常见问答
 
 **Q: `addCopy` 方法是否保留图表格式？**  
@@ -197,6 +184,21 @@ A: 使用 `chart.toImage()` 将图表导出为图像，然后插入到目标工�
 
 **Q: 支持哪些 Java 版本？**  
 A: Aspose.Cells for Java 支持 JDK 8 及更高版本。
+
+**Q: Aspose.Cells for Java 的用途是什么？**  
+A: 它是一个库，允许您以编程方式创建、修改和转换 Excel 文件。
+
+**Q: 我可以在商业应用中使用 Aspose.Cells 吗？**  
+A: 可以，但请确保您拥有相应的许可证。
+
+**Q: 如何使用 Aspose.Cells 处理大型 Excel 文件？**  
+A: 使用内存管理技术，例如释放未使用的对象。
+
+**Q: 是否可以在工作簿之间复制图表？**  
+A: 虽然本教程涵盖了在同一工作簿内的复制，但类似的方法也适用于跨工作簿操作。
+
+**Q: 使用 Aspose.Cells 的系统要求是什么？**  
+A: 兼容的 Java SDK 和支持 Java 开发的 IDE。
 
 ## 资源
 

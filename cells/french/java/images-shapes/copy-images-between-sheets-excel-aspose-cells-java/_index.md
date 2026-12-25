@@ -176,16 +176,20 @@ Pour approfondir votre compréhension, explorez davantage de fonctionnalités d'
 
 ## Section FAQ
 
-1. **Comment mettre à jour l'échelle d'une image copiée ?**
-   - Vous pouvez ajuster le `WidthScale` et `HeightScale` paramètres dans le `add` méthode pour modifier la taille proportionnellement.
-2. **Puis-je copier plusieurs images à la fois ?**
-   - Oui, parcourez la collection en utilisant `getPictures().size()` et appliquez la logique de copie pour chaque image.
-3. **Que faire si la feuille de calcul n'existe pas ?**
-   - Aspose.Cells lèvera une exception ; gérez-la en vérifiant si la feuille existe avant de tenter d'y accéder.
-4. **Existe-t-il un moyen d’automatiser ce processus pour plusieurs classeurs ?**
-   - Implémentez une boucle qui parcourt tous les fichiers d’un répertoire, en appliquant ces étapes à chaque fichier.
-5. **Comment puis-je résoudre les erreurs liées à la licence ?**
-   - Assurez-vous que le chemin de votre fichier de licence est correct et que vous l'avez initialisé avant de créer des objets Workbook.
+**Comment mettre à jour l'échelle d'une image copiée ?**  
+Vous pouvez ajuster le `WidthScale` et `HeightScale` paramètres dans le `add` méthode pour modifier la taille proportionnellement.
+
+**Puis-je copier plusieurs images à la fois ?**  
+Oui, parcourez la collection en utilisant `getPictures().size()` et appliquez la logique de copie pour chaque image.
+
+**Que faire si la feuille de calcul n'existe pas ?**  
+Aspose.Cells lèvera une exception ; gérez-la en vérifiant si la feuille existe avant de tenter d'y accéder.
+
+**Existe-t-il un moyen d’automatiser ce processus pour plusieurs classeurs ?**  
+Implémentez une boucle qui parcourt tous les fichiers d’un répertoire, en appliquant ces étapes à chaque fichier.
+
+**Comment puis-je résoudre les erreurs liées à la licence ?**  
+Assurez-vous que le chemin de votre fichier de licence est correct et que vous l'avez initialisé avant de créer des objets Workbook.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/cells/java/)

@@ -131,16 +131,21 @@ Teraz wiesz, jak eksportować komentarze z pliku Excel do HTML za pomocą Aspose
 **Wezwanie do działania**:Wdróż to rozwiązanie w swoich projektach, aby usprawnić udostępnianie danych programu Excel online!
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.Cells dla .NET?**
-   - Biblioteka umożliwiająca programistom .NET programową pracę z plikami Excel.
-2. **Jak postępować w przypadku licencjonowania do użytku produkcyjnego?**
-   - Zakup licencję na oficjalnej stronie Aspose.
-3. **Czy mogę eksportować inne elementy wraz z komentarzami?**
-   - Tak, eksploruj `HtmlSaveOptions` aby dostosować nasze usługi do Twoich potrzeb eksportowych.
-4. **Co zrobić, jeśli mój plik Excel jest bardzo duży?**
-   - W razie potrzeby należy rozważyć optymalizację wykorzystania pamięci i przetwarzanie w blokach.
-5. **Gdzie mogę znaleźć pomoc dotyczącą problemów z Aspose.Cells?**
-   - Odwiedź forum Aspose lub zapoznaj się z oficjalną dokumentacją pod adresem [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/).
+
+**Czym jest Aspose.Cells dla .NET?**  
+Biblioteka umożliwiająca programistom .NET programową pracę z plikami Excel.
+
+**Jak postępować w przypadku licencjonowania do użytku produkcyjnego?**  
+Zakup licencję na oficjalnej stronie Aspose.
+
+**Czy mogę eksportować inne elementy wraz z komentarzami?**  
+Tak, eksploruj `HtmlSaveOptions` aby dostosować nasze usługi do Twoich potrzeb eksportowych.
+
+**Co zrobić, jeśli mój plik Excel jest bardzo duży?**  
+W razie potrzeby należy rozważyć optymalizację wykorzystania pamięci i przetwarzanie w blokach.
+
+**Gdzie mogę znaleźć pomoc dotyczącą problemów z Aspose.Cells?**  
+Odwiedź forum Aspose lub zapoznaj się z oficjalną dokumentacją pod adresem [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/).
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/cells/net/)

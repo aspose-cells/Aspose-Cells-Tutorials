@@ -171,20 +171,20 @@ Készen állsz arra, hogy új tudásodat a gyakorlatba is átültesd? Próbáld 
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells .NET-hez?**
-   - Egy olyan könyvtár, amely lehetővé teszi a fejlesztők számára, hogy Excel-fájlokat hozzanak létre, szerkeszszenek és konvertáljanak C#-ban anélkül, hogy telepíteni kellene a Microsoft Office-t.
+**Mi az Aspose.Cells .NET-hez?**  
+Egy olyan könyvtár, amely lehetővé teszi a fejlesztők számára, hogy Excel-fájlokat hozzanak létre, szerkeszszenek és konvertáljanak C#-ban anélkül, hogy telepíteni kellene a Microsoft Office-t.
 
-2. **Hogyan kezdhetem el az Aspose.Cells használatát?**
-   - Telepítsd a NuGet csomagkezelőn vagy a .NET CLI-n keresztül a korábban leírtak szerint. Kezdd egy egyszerű munkafüzet létrehozásával, hogy megismerkedj a funkcióival.
+**Hogyan kezdhetem el az Aspose.Cells használatát?**  
+Telepítsd a NuGet csomagkezelőn vagy a .NET CLI-n keresztül a korábban leírtak szerint. Kezdd egy egyszerű munkafüzet létrehozásával, hogy megismerkedj a funkcióival.
 
-3. **Használhatom az Aspose.Cells-t nagy adathalmazokhoz?**
-   - Igen, teljesítményre van optimalizálva, és helyes használat esetén hatékonyan képes kezelni a nagy adathalmazokat.
+**Használhatom az Aspose.Cells-t nagy adathalmazokhoz?**  
+Igen, teljesítményre van optimalizálva, és helyes használat esetén hatékonyan képes kezelni a nagy adathalmazokat.
 
-4. **Van elérhető támogatás, ha problémákba ütközöm?**
-   - Feltétlenül! Látogassa meg a [Aspose fórum](https://forum.aspose.com/c/cells/9) a közösségi és hivatalos támogatásért.
+**Van elérhető támogatás, ha problémákba ütközöm?**  
+Feltétlenül! Látogassa meg a [Aspose fórum](https://forum.aspose.com/c/cells/9) a közösségi és hivatalos támogatásért.
 
-5. **Hogyan működnek a képletek az Aspose.Cells-ben?**
-   - A képletek programozottan rendelhetők cellákhoz, ami lehetővé teszi a dinamikus számításokat az Excel-fájlokban.
+**Hogyan működnek a képletek az Aspose.Cells-ben?**  
+A képletek programozottan rendelhetők cellákhoz, ami lehetővé teszi a dinamikus számításokat az Excel-fájlokban.
 
 ## Erőforrás
 

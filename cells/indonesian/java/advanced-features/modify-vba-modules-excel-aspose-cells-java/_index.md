@@ -184,20 +184,21 @@ Kami telah menunjukkan bagaimana **aspose cells vba** memungkinkan Anda memuat w
 **Call to Action:** Unduh percobaan gratis Aspose.Cells untuk Java hari ini dan mulailah mengotomatisasi alur kerja VBA Anda!
 
 ## FAQ Section (H2)
-1. **Bagaimana cara menangani file Excel tanpa modul VBA?**  
-   Jika workbook Anda tidak berisi proyek VBA apa pun, pemanggilan `getVbaProject()` akan mengembalikan `null`.
 
-2. **Apakah saya dapat memodifikasi beberapa workbook secara bersamaan menggunakan pendekatan ini?**  
-   Ya, iterasikan koleksi jalur file dan terapkan logika yang sama pada setiap workbook.
+**Bagaimana cara menangani file Excel tanpa modul VBA?**  
+Jika workbook Anda tidak berisi proyek VBA apa pun, pemanggilan `getVbaProject()` akan mengembalikan `null`.
 
-3. **Versi Java apa yang kompatibel dengan Aspose.Cells for Java?**  
-   JDK 8 atau lebih baru direkomendasikan untuk kinerja dan kompatibilitas optimal.
+**Apakah saya dapat memodifikasi beberapa workbook secara bersamaan menggunakan pendekatan ini?**  
+Ya, iterasikan koleksi jalur file dan terapkan logika yang sama pada setiap workbook.
 
-4. **Apakah memungkinkan membuat modul VBA jika tidak ada dalam workbook saya?**  
-   Tentu saja. Gunakan `workbook.getVbaProject().addModule("ModuleName")` untuk membuat modul baru.
+**Versi Java apa yang kompatibel dengan Aspose.Cells for Java?**  
+JDK 8 atau lebih baru direkomendasikan untuk kinerja dan kompatibilitas optimal.
 
-5. **Bagaimana cara menangani izin file saat mengakses file Excel secara programatik?**  
-   Pastikan aplikasi Anda memiliki izin baca/tulis untuk direktori target dan bahwa file tidak terkunci oleh proses lain.
+**Apakah memungkinkan membuat modul VBA jika tidak ada dalam workbook saya?**  
+Tentu saja. Gunakan `workbook.getVbaProject().addModule("ModuleName")` untuk membuat modul baru.
+
+**Bagaimana cara menangani izin file saat mengakses file Excel secara programatik?**  
+Pastikan aplikasi Anda memiliki izin baca/tulis untuk direktori target dan bahwa file tidak terkunci oleh proses lain.
 
 ## Resources
 - [Aspose.Cells Java Documentation](https://reference.aspose.com/cells/java/)

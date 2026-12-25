@@ -128,20 +128,20 @@ Sonraki adımlar arasında Aspose.Cells'in ek özelliklerini keşfetmek veya bu 
 
 ## SSS Bölümü
 
-1. **Aspose.Cells'i nasıl kurarım?**
-   - Aspose.Cells'i projenize eklemek için .NET CLI veya Paket Yöneticisini kullanın.
+**Aspose.Cells'i nasıl kurarım?**  
+Aspose.Cells'i projenize eklemek için .NET CLI veya Paket Yöneticisini kullanın.
 
-2. **Nedir? `SmoothingMode` için?**
-   - Grafik ve metinlerdeki keskin kenarları azaltarak görüntü kalitesini artırır.
+**Nedir? `SmoothingMode` için?**  
+Grafik ve metinlerdeki keskin kenarları azaltarak görüntü kalitesini artırır.
 
-3. **Birden fazla elektronik tabloyu aynı anda dönüştürebilir miyim?**
-   - Evet, toplu işleme için döngüleri kullanarak bir dizindeki dosyalar üzerinde yineleme yapın.
+**Birden fazla elektronik tabloyu aynı anda dönüştürebilir miyim?**  
+Evet, toplu işleme için döngüleri kullanarak bir dizindeki dosyalar üzerinde yineleme yapın.
 
-4. **Ya görüntülerim hala pikselli görünüyorsa?**
-   - Emin olmak `TextRenderingHint` ayarlandı `AntiAlias`.
+**Ya görüntülerim hala pikselli görünüyorsa?**  
+Emin olmak `TextRenderingHint` ayarlandı `AntiAlias`.
 
-5. **Aspose.Cells'i kullanmak ücretsiz mi?**
-   - Deneme sürümü mevcuttur; daha uzun süreli kullanım için satın alma veya geçici lisanslar mevcuttur.
+**Aspose.Cells'i kullanmak ücretsiz mi?**  
+Deneme sürümü mevcuttur; daha uzun süreli kullanım için satın alma veya geçici lisanslar mevcuttur.
 
 ## Kaynaklar
 

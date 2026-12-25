@@ -118,16 +118,21 @@ Du har lärt dig hur du manipulerar synligheten av Excel-flikarna med hjälp av 
 **Nästa steg**Integrera flikvisningsfunktioner i en större applikation eller automatisera din rapportgenereringsprocess med den här nya funktionen!
 
 ## FAQ-sektion
-1. **Hur döljer jag flikar istället för att visa dem?**
-   - Uppsättning `showTabs` till `false`: `workbook.getSettings().setShowTabs(false);`
-2. **Vilka filformat stöder Aspose.Cells?**
-   - Den stöder olika format som XLS, XLSX, CSV och mer.
-3. **Kan jag använda Aspose.Cells med andra Java-bibliotek?**
-   - Ja, det integreras bra med bibliotek för uppgifter som databasanslutning eller skapande av webbtjänster.
-4. **Vad händer om min applikation genererar en `FileNotFoundException` när man laddar en Excel-fil?**
-   - Se till att filsökvägen är korrekt och att filen finns på den angivna platsen.
-5. **Hur kan jag optimera prestandan vid bearbetning av stora filer?**
-   - Överväg att använda Aspose.Cells streaming-API för att hantera data i bitar snarare än att läsa in hela arbetsböcker i minnet.
+
+**Hur döljer jag flikar istället för att visa dem?**  
+Uppsättning `showTabs` till `false`: `workbook.getSettings().setShowTabs(false);`
+
+**Vilka filformat stöder Aspose.Cells?**  
+Den stöder olika format som XLS, XLSX, CSV och mer.
+
+**Kan jag använda Aspose.Cells med andra Java-bibliotek?**  
+Ja, det integreras bra med bibliotek för uppgifter som databasanslutning eller skapande av webbtjänster.
+
+**Vad händer om min applikation genererar en `FileNotFoundException` när man laddar en Excel-fil?**  
+Se till att filsökvägen är korrekt och att filen finns på den angivna platsen.
+
+**Hur kan jag optimera prestandan vid bearbetning av stora filer?**  
+Överväg att använda Aspose.Cells streaming-API för att hantera data i bitar snarare än att läsa in hela arbetsböcker i minnet.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/cells/java/)

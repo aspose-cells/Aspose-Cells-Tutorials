@@ -186,16 +186,20 @@ In deze tutorial heb je geleerd hoe je effectief Excel-bestanden kunt maken, lad
 
 ## FAQ-sectie
 
-1. **Kan ik meerdere draaitabellen tegelijk opmaken?**
-   - Ja, u kunt door alle draaitabellen in een werkblad itereren en indien nodig stijlen toepassen.
-2. **Hoe kan ik grote werkmappen verwerken zonder prestatieproblemen?**
-   - Optimaliseer door gegevens in kleinere segmenten te verwerken of door functies zoals streaming te gebruiken om het geheugengebruik te verminderen.
-3. **Is het mogelijk om lettertypen en achtergrondkleuren aan te passen?**
-   - Absoluut, Aspose.Cells biedt uitgebreide stylingmogelijkheden, inclusief lettertypen, randen en meer.
-4. **Wat als de naam van het werkblad speciale tekens bevat?**
-   - Zorg ervoor dat uw code dergelijke gevallen op de juiste manier afhandelt door de juiste tekenreeksontsnappings- of coderingstechnieken te gebruiken.
-5. **Kan ik een draaitabel terugzetten naar de oorspronkelijke stijl nadat ik wijzigingen heb toegepast?**
-   - Om stijlen terug te zetten, moet u de oorspronkelijke staat opslaan voordat u wijzigingen aanbrengt. Vervolgens kunt u deze indien nodig herstellen.
+**Kan ik meerdere draaitabellen tegelijk opmaken?**  
+Ja, u kunt door alle draaitabellen in een werkblad itereren en indien nodig stijlen toepassen.
+
+**Hoe kan ik grote werkmappen verwerken zonder prestatieproblemen?**  
+Optimaliseer door gegevens in kleinere segmenten te verwerken of door functies zoals streaming te gebruiken om het geheugengebruik te verminderen.
+
+**Is het mogelijk om lettertypen en achtergrondkleuren aan te passen?**  
+Absoluut, Aspose.Cells biedt uitgebreide stylingmogelijkheden, inclusief lettertypen, randen en meer.
+
+**Wat als de naam van het werkblad speciale tekens bevat?**  
+Zorg ervoor dat uw code dergelijke gevallen op de juiste manier afhandelt door de juiste tekenreeksontsnappings- of coderingstechnieken te gebruiken.
+
+**Kan ik een draaitabel terugzetten naar de oorspronkelijke stijl nadat ik wijzigingen heb toegepast?**  
+Om stijlen terug te zetten, moet u de oorspronkelijke staat opslaan voordat u wijzigingen aanbrengt. Vervolgens kunt u deze indien nodig herstellen.
 
 ## Bronnen
 - [Aspose.Cells Java-documentatie](https://reference.aspose.com/cells/java/)

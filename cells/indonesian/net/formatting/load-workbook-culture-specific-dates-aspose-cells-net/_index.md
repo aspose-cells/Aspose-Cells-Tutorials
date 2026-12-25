@@ -163,17 +163,18 @@ Langkah selanjutnya termasuk mengeksplorasi lebih banyak fitur Aspose.Cells atau
 **Coba terapkan solusi ini** dalam proyek Anda hari ini dan rasakan kemudahan dalam menangani kumpulan data global!
 
 ## GYIK szekció
-1. **Mi az `CultureInfo`?**
-   - Ini adalah kelas .NET yang menyediakan informasi pemformatan khusus budaya, krusial untuk penguraian tanggal-waktu.
 
-2. **Használhatom az Aspose.Cells-t más programozási nyelvekkel?**
-   - Ya, Aspose.Cells mendukung banyak platform dan bahasa termasuk Java, Python, dll.
+**Mi az `CultureInfo`?**  
+Ini adalah kelas .NET yang menyediakan informasi pemformatan khusus budaya, krusial untuk penguraian tanggal-waktu.
 
-3. **Bagaimana cara menangani lokal yang berbeda di Aspose.Cells?**
-   - Konfigurálás `CultureInfo` seperti yang ditunjukkan untuk mengelola format tanggal spesifik lokal.
+**Használhatom az Aspose.Cells-t más programozási nyelvekkel?**  
+Ya, Aspose.Cells mendukung banyak platform dan bahasa termasuk Java, Python, dll.
 
-4. **Apakah ada batasan jumlah buku kerja yang dapat saya proses sekaligus?**
-   - Pemrosesan angka besar harus dikelola melalui pemrosesan batch dan teknik pengoptimalan memori.
+**Bagaimana cara menangani lokal yang berbeda di Aspose.Cells?**  
+Konfigurálás `CultureInfo` seperti yang ditunjukkan untuk mengelola format tanggal spesifik lokal.
 
-5. **Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.Cells?**
-   - Látogassa meg a [hivatalos dokumentáció](https://reference.aspose.com/cells/net/) átfogó útmutatókért és API-referenciákért.
+**Apakah ada batasan jumlah buku kerja yang dapat saya proses sekaligus?**  
+Pemrosesan angka besar harus dikelola melalui pemrosesan batch dan teknik pengoptimalan memori.
+
+**Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.Cells?**  
+Látogassa meg a [hivatalos dokumentáció](https://reference.aspose.com/cells/net/) átfogó útmutatókért és API-referenciákért.

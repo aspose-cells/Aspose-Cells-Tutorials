@@ -150,20 +150,21 @@ Aspose.Cells를 기존 .NET 애플리케이션과 통합하여 데이터 관리 
 **다음 단계:** 다양한 유형의 조건부 서식을 실험하고 광범위한 문서를 살펴보세요. [Aspose 문서](https://reference.aspose.com/cells/net/).
 
 ## FAQ 섹션
-1. **하나의 셀 범위에 여러 조건을 적용하려면 어떻게 해야 하나요?**
-   - 추가 사용 `AddCondition()` 단일 규칙 내에서 각 규칙을 호출합니다. `FormatConditionCollection`.
 
-2. **조건부 서식이 대용량 데이터 세트의 성능에 영향을 미칠 수 있나요?**
-   - 네, 가능하면 규칙의 수와 셀 범위의 크기를 제한하세요.
+**하나의 셀 범위에 여러 조건을 적용하려면 어떻게 해야 하나요?**  
+추가 사용 `AddCondition()` 단일 규칙 내에서 각 규칙을 호출합니다. `FormatConditionCollection`.
 
-3. **라이선스를 구매하지 않고도 Aspose.Cells를 사용할 수 있나요?**
-   - 무료 체험판을 사용하거나 평가 목적으로 임시 라이선스를 요청할 수 있습니다.
+**조건부 서식이 대용량 데이터 세트의 성능에 영향을 미칠 수 있나요?**  
+네, 가능하면 규칙의 수와 셀 범위의 크기를 제한하세요.
 
-4. **Aspose.Cells를 설정할 때 흔히 발생하는 오류는 무엇인가요?**
-   - 모든 네임스페이스가 올바르게 가져왔고 라이브러리가 프로젝트에 제대로 설치되었는지 확인하세요.
+**라이선스를 구매하지 않고도 Aspose.Cells를 사용할 수 있나요?**  
+무료 체험판을 사용하거나 평가 목적으로 임시 라이선스를 요청할 수 있습니다.
 
-5. **필요한 경우 조건부 서식을 어떻게 재설정합니까?**
-   - 기존 규칙을 제거하려면 다음을 사용하세요. `sheet.ConditionalFormattings.RemoveAt(index)` 또는 모두 지우기 `sheet.ConditionalFormattings.Clear()`.
+**Aspose.Cells를 설정할 때 흔히 발생하는 오류는 무엇인가요?**  
+모든 네임스페이스가 올바르게 가져왔고 라이브러리가 프로젝트에 제대로 설치되었는지 확인하세요.
+
+**필요한 경우 조건부 서식을 어떻게 재설정합니까?**  
+기존 규칙을 제거하려면 다음을 사용하세요. `sheet.ConditionalFormattings.RemoveAt(index)` 또는 모두 지우기 `sheet.ConditionalFormattings.Clear()`.
 
 ## 자원
 - [Aspose.Cells 문서](https://reference.aspose.com/cells/net/)

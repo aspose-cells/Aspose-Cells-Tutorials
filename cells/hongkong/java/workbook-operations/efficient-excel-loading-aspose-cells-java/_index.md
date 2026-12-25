@@ -129,16 +129,21 @@ workbook.save(outDir + "LoadSourceExcelFile_out.pdf");
 準備好開始了嗎？嘗試在您的下一個 Java 專案中實現此解決方案！
 
 ## 常見問題部分
-1. **什麼是 Aspose.Cells for Java？**
-   - Aspose.Cells 是一個功能強大的函式庫，使開發人員能夠以程式設計方式處理 Excel 文件，提供廣泛的資料處理功能。
-2. **我可以免費使用 Aspose.Cells 嗎？**
-   - 是的，您可以先免費試用，然後申請臨時許可證，以無限制地探索其功能。
-3. **如何在載入 Excel 檔案時排除圖表等特定元素？**
-   - 使用 `LoadDataFilterOptions` 與 `setLoadDataFilterOptions` 方法來指定應該載入或忽略 Excel 檔案的哪些部分。
-4. **使用 Aspose.Cells for Java 時有哪些常見問題？**
-   - 常見問題包括庫版本不正確、路徑配置錯誤以及許可設定不足。確保您的環境設定正確，並在需要時查閱文件。
-5. **處理大型 Excel 檔案時如何優化效能？**
-   - 排除圖表等不必要的元素以減少記憶體使用量，有效管理資源，並考慮將任務分解為較小的流程以便更好地處理。
+
+**什麼是 Aspose.Cells for Java？**  
+Aspose.Cells 是一個功能強大的函式庫，使開發人員能夠以程式設計方式處理 Excel 文件，提供廣泛的資料處理功能。
+
+**我可以免費使用 Aspose.Cells 嗎？**  
+是的，您可以先免費試用，然後申請臨時許可證，以無限制地探索其功能。
+
+**如何在載入 Excel 檔案時排除圖表等特定元素？**  
+使用 `LoadDataFilterOptions` 與 `setLoadDataFilterOptions` 方法來指定應該載入或忽略 Excel 檔案的哪些部分。
+
+**使用 Aspose.Cells for Java 時有哪些常見問題？**  
+常見問題包括庫版本不正確、路徑配置錯誤以及許可設定不足。確保您的環境設定正確，並在需要時查閱文件。
+
+**處理大型 Excel 檔案時如何優化效能？**  
+排除圖表等不必要的元素以減少記憶體使用量，有效管理資源，並考慮將任務分解為較小的流程以便更好地處理。
 
 ## 資源
 - [Aspose.Cells文檔](https://reference.aspose.com/cells/java/)

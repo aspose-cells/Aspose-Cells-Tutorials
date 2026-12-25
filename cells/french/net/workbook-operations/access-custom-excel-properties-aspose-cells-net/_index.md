@@ -146,20 +146,20 @@ Essayez de mettre en œuvre ces solutions pour voir comment elles peuvent ration
 
 ## Section FAQ
 
-1. **Comment installer Aspose.Cells pour .NET ?**
-   - Installez via .NET CLI ou Package Manager comme décrit précédemment.
+**Comment installer Aspose.Cells pour .NET ?**  
+Installez via .NET CLI ou Package Manager comme décrit précédemment.
 
-2. **Puis-je utiliser Aspose.Cells sans licence ?**
-   - Oui, mais avec certaines limitations. Obtenez une licence d'essai ou temporaire pour accéder à toutes les fonctionnalités.
+**Puis-je utiliser Aspose.Cells sans licence ?**  
+Oui, mais avec certaines limitations. Obtenez une licence d'essai ou temporaire pour accéder à toutes les fonctionnalités.
 
-3. **Quelles sont les erreurs courantes lors de l’accès aux propriétés ?**
-   - Les problèmes courants incluent des chemins de fichiers incorrects et des noms de propriétés inexistants. Assurez-vous que votre configuration est correcte avant d'exécuter le code.
+**Quelles sont les erreurs courantes lors de l’accès aux propriétés ?**  
+Les problèmes courants incluent des chemins de fichiers incorrects et des noms de propriétés inexistants. Assurez-vous que votre configuration est correcte avant d'exécuter le code.
 
-4. **Comment puis-je intégrer Aspose.Cells avec d’autres systèmes ?**
-   - Il prend en charge l'intégration via des API, vous permettant de vous connecter de manière transparente aux bases de données ou aux services Web.
+**Comment puis-je intégrer Aspose.Cells avec d’autres systèmes ?**  
+Il prend en charge l'intégration via des API, vous permettant de vous connecter de manière transparente aux bases de données ou aux services Web.
 
-5. **Y a-t-il un coût en termes de performances lors de l’accès fréquent aux propriétés personnalisées ?**
-   - L'accès aux propriétés personnalisées en masse peut avoir des implications en termes de performances ; optimisez en lisant une fois et en mettant en cache les résultats lorsque cela est possible.
+**Y a-t-il un coût en termes de performances lors de l’accès fréquent aux propriétés personnalisées ?**  
+L'accès aux propriétés personnalisées en masse peut avoir des implications en termes de performances ; optimisez en lisant une fois et en mettant en cache les résultats lorsque cela est possible.
 
 ## Ressources
 - [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/)

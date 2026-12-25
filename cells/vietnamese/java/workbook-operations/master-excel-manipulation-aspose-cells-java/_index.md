@@ -156,16 +156,21 @@ Việc tối ưu hóa hiệu suất khi làm việc với các tệp Excel lớn
 Bằng cách thành thạo Aspose.Cells for Java, bạn đã mở khóa một bộ công cụ mạnh mẽ để thao tác tệp Excel. Cho dù đó là tự động hóa báo cáo hay hợp nhất dữ liệu, những kỹ năng này có thể hợp lý hóa đáng kể quy trình làm việc của bạn. Để khám phá thêm các khả năng của Aspose.Cells, hãy cân nhắc tìm hiểu sâu hơn [tài liệu chính thức](https://reference.aspose.com/cells/java/).
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi phải xử lý lỗi khi tải tệp như thế nào?**
-   - Sử dụng các khối try-catch để quản lý các ngoại lệ như `FileNotFoundException`.
-2. **Tôi có thể chuyển đổi tệp Excel sang các định dạng khác bằng Aspose.Cells không?**
-   - Có, Aspose.Cells hỗ trợ xuất bảng tính sang nhiều định dạng khác nhau như PDF và CSV.
-3. **Tôi phải làm gì nếu tên bảng tính của tôi chứa khoảng trắng?**
-   - Sử dụng dấu ngoặc kép quanh tên trang tính khi gọi các phương thức như `addCopy`.
-4. **Có thể thao tác trên các tệp Excel mà không cần lưu chúng vào đĩa trước không?**
-   - Có, bạn có thể làm việc trực tiếp với các luồng bằng cách sử dụng hỗ trợ của Aspose.Cells để xử lý tệp trong bộ nhớ.
-5. **Làm thế nào để đảm bảo ứng dụng của tôi có thể mở rộng hiệu quả với các tệp Excel lớn?**
-   - Tối ưu hóa bằng cách giảm các hoạt động không cần thiết và tận dụng các kỹ thuật xử lý hàng loạt.
+
+**Tôi phải xử lý lỗi khi tải tệp như thế nào?**  
+Sử dụng các khối try-catch để quản lý các ngoại lệ như `FileNotFoundException`.
+
+**Tôi có thể chuyển đổi tệp Excel sang các định dạng khác bằng Aspose.Cells không?**  
+Có, Aspose.Cells hỗ trợ xuất bảng tính sang nhiều định dạng khác nhau như PDF và CSV.
+
+**Tôi phải làm gì nếu tên bảng tính của tôi chứa khoảng trắng?**  
+Sử dụng dấu ngoặc kép quanh tên trang tính khi gọi các phương thức như `addCopy`.
+
+**Có thể thao tác trên các tệp Excel mà không cần lưu chúng vào đĩa trước không?**  
+Có, bạn có thể làm việc trực tiếp với các luồng bằng cách sử dụng hỗ trợ của Aspose.Cells để xử lý tệp trong bộ nhớ.
+
+**Làm thế nào để đảm bảo ứng dụng của tôi có thể mở rộng hiệu quả với các tệp Excel lớn?**  
+Tối ưu hóa bằng cách giảm các hoạt động không cần thiết và tận dụng các kỹ thuật xử lý hàng loạt.
 
 ## Tài nguyên
 Để khám phá thêm:

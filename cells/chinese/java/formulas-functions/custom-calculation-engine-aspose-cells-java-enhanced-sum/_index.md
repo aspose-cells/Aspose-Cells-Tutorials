@@ -187,20 +187,20 @@ public class CustomCalculationEngineDemo {
 
 ## 常见问题解答部分
 
-1. **什么是 Aspose.Cells Java？**
-   - Aspose.Cells for Java 是一个库，允许您在 Java 应用程序中以编程方式处理 Excel 文件。
+**什么是 Aspose.Cells Java？**  
+Aspose.Cells for Java 是一个库，允许您在 Java 应用程序中以编程方式处理 Excel 文件。
 
-2. **如何设置 Aspose.Cells 库？**
-   - 通过将适当的依赖项添加到项目配置文件来使用 Maven 或 Gradle 进行设置。
+**如何设置 Aspose.Cells 库？**  
+通过将适当的依赖项添加到项目配置文件来使用 Maven 或 Gradle 进行设置。
 
-3. **除了 SUM 之外，我还可以修改其他函数吗？**
-   - 是的，你可以延长 `AbstractCalculationEngine` 自定义 Excel 支持的任何函数。
+**除了 SUM 之外，我还可以修改其他函数吗？**  
+是的，你可以延长 `AbstractCalculationEngine` 自定义 Excel 支持的任何函数。
 
-4. **定制引擎有哪些常见问题？**
-   - 常见问题包括不正确的方法覆盖和由于库版本过时导致的兼容性问题。
+**定制引擎有哪些常见问题？**  
+常见问题包括不正确的方法覆盖和由于库版本过时导致的兼容性问题。
 
-5. **在哪里可以找到有关 Aspose.Cells for Java 的更多信息？**
-   - 访问 [Aspose 文档](https://reference.aspose.com/cells/java/) 以获取详细指南和 API 参考。
+**在哪里可以找到有关 Aspose.Cells for Java 的更多信息？**  
+访问 [Aspose 文档](https://reference.aspose.com/cells/java/) 以获取详细指南和 API 参考。
 
 ## 资源
 

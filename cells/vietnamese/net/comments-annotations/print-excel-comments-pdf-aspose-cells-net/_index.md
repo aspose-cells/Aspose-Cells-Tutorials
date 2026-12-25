@@ -114,20 +114,21 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách in chú thíc
 **Các bước tiếp theo**:Khám phá các tính năng bổ sung của Aspose.Cells như thao tác dữ liệu hoặc tạo biểu đồ để làm phong phú thêm ứng dụng của bạn.
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để cài đặt Aspose.Cells cho .NET trên hệ thống của tôi?**
-   - Sử dụng .NET CLI hoặc Package Manager như được hiển thị ở trên.
 
-2. **Tôi có thể in chú thích trong trang tính thay vì ở cuối không?**
-   - Có, sử dụng `PrintCommentsType.PrintInPlace` để đạt được hiệu ứng này.
+**Làm thế nào để cài đặt Aspose.Cells cho .NET trên hệ thống của tôi?**  
+Sử dụng .NET CLI hoặc Package Manager như được hiển thị ở trên.
 
-3. **Aspose.Cells có miễn phí sử dụng không?**
-   - Có thể dùng thử nhưng cần có giấy phép để sử dụng lâu dài.
+**Tôi có thể in chú thích trong trang tính thay vì ở cuối không?**  
+Có, sử dụng `PrintCommentsType.PrintInPlace` để đạt được hiệu ứng này.
 
-4. **Tôi có thể xuất những định dạng tệp nào từ Excel bằng Aspose.Cells?**
-   - Nó hỗ trợ nhiều định dạng bao gồm PDF, XLSX, CSV và nhiều định dạng khác.
+**Aspose.Cells có miễn phí sử dụng không?**  
+Có thể dùng thử nhưng cần có giấy phép để sử dụng lâu dài.
 
-5. **Tôi có thể tìm sự hỗ trợ ở đâu nếu gặp vấn đề?**
-   - Truy cập diễn đàn Aspose chính thức để được cộng đồng và chuyên gia hỗ trợ.
+**Tôi có thể xuất những định dạng tệp nào từ Excel bằng Aspose.Cells?**  
+Nó hỗ trợ nhiều định dạng bao gồm PDF, XLSX, CSV và nhiều định dạng khác.
+
+**Tôi có thể tìm sự hỗ trợ ở đâu nếu gặp vấn đề?**  
+Truy cập diễn đàn Aspose chính thức để được cộng đồng và chuyên gia hỗ trợ.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/)

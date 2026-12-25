@@ -168,20 +168,20 @@ Sẵn sàng triển khai các giải pháp này trong dự án của bạn? Hãy
 
 ## Phần Câu hỏi thường gặp
 
-1. **Điều gì xảy ra nếu tôi không thiết lập giấy phép cho Aspose.Cells?**
-   - Nếu không có giấy phép hợp lệ, Aspose.Cells sẽ hoạt động ở chế độ đánh giá với một số hạn chế về tính năng và kích thước tệp.
+**Điều gì xảy ra nếu tôi không thiết lập giấy phép cho Aspose.Cells?**  
+Nếu không có giấy phép hợp lệ, Aspose.Cells sẽ hoạt động ở chế độ đánh giá với một số hạn chế về tính năng và kích thước tệp.
 
-2. **Tôi có thể cập nhật giấy phép sau khi mua không?**
-   - Có, bạn có thể gia hạn hoặc cập nhật giấy phép của mình thông qua trang web Aspose để mở rộng hỗ trợ hoặc nâng cấp phiên bản.
+**Tôi có thể cập nhật giấy phép sau khi mua không?**  
+Có, bạn có thể gia hạn hoặc cập nhật giấy phép của mình thông qua trang web Aspose để mở rộng hỗ trợ hoặc nâng cấp phiên bản.
 
-3. **Tôi có thể tìm tài liệu chi tiết về các tính năng nâng cao ở đâu?**
-   - Hướng dẫn chi tiết và tài liệu tham khảo API có sẵn tại [Tài liệu Aspose](https://reference.aspose.com/cells/java/).
+**Tôi có thể tìm tài liệu chi tiết về các tính năng nâng cao ở đâu?**  
+Hướng dẫn chi tiết và tài liệu tham khảo API có sẵn tại [Tài liệu Aspose](https://reference.aspose.com/cells/java/).
 
-4. **Nếu ứng dụng của tôi báo lỗi cấp phép thì sao?**
-   - Kiểm tra đường dẫn tệp giấy phép, đảm bảo phiên bản Aspose.Cells của bạn tương thích với giấy phép và xác minh rằng bạn đã áp dụng đúng.
+**Nếu ứng dụng của tôi báo lỗi cấp phép thì sao?**  
+Kiểm tra đường dẫn tệp giấy phép, đảm bảo phiên bản Aspose.Cells của bạn tương thích với giấy phép và xác minh rằng bạn đã áp dụng đúng.
 
-5. **Tôi có thể nhận được hỗ trợ như thế nào nếu gặp vấn đề?**
-   - Ghé thăm [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9) để được hỗ trợ từ các thành viên cộng đồng và nhân viên hỗ trợ chính thức.
+**Tôi có thể nhận được hỗ trợ như thế nào nếu gặp vấn đề?**  
+Ghé thăm [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9) để được hỗ trợ từ các thành viên cộng đồng và nhân viên hỗ trợ chính thức.
 
 ## Tài nguyên
 - **Tài liệu**: Khám phá sâu hơn các tính năng của Aspose.Cells tại [Tài liệu Aspose](https://reference.aspose.com/cells/java/).

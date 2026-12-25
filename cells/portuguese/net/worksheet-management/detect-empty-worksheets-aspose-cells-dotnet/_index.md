@@ -148,16 +148,20 @@ Pronto para assumir mais? Experimente implementar essas técnicas no seu próxim
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.Cells para .NET?**
-   - Uma biblioteca poderosa para gerenciar arquivos do Excel programaticamente usando C# e .NET.
-2. **Posso detectar planilhas vazias sem formas ou células inicializadas?**
-   - Sim, verificando `MaxDataRow` e `MaxDataColumn`.
-3. **Existe um limite para o número de planilhas que posso processar de uma vez?**
-   - O Aspose.Cells manipula com eficiência pastas de trabalho grandes; no entanto, o desempenho depende dos recursos do seu sistema.
-4. **Como lidar com arquivos muito grandes do Excel com o Aspose.Cells?**
-   - Use técnicas eficientes de gerenciamento de memória e itere pelas planilhas sequencialmente.
-5. **Posso integrar esta solução em um aplicativo .NET maior?**
-   - Com certeza! Essa funcionalidade pode ser perfeitamente integrada a qualquer projeto .NET.
+**O que é Aspose.Cells para .NET?**  
+Uma biblioteca poderosa para gerenciar arquivos do Excel programaticamente usando C# e .NET.
+
+**Posso detectar planilhas vazias sem formas ou células inicializadas?**  
+Sim, verificando `MaxDataRow` e `MaxDataColumn`.
+
+**Existe um limite para o número de planilhas que posso processar de uma vez?**  
+O Aspose.Cells manipula com eficiência pastas de trabalho grandes; no entanto, o desempenho depende dos recursos do seu sistema.
+
+**Como lidar com arquivos muito grandes do Excel com o Aspose.Cells?**  
+Use técnicas eficientes de gerenciamento de memória e itere pelas planilhas sequencialmente.
+
+**Posso integrar esta solução em um aplicativo .NET maior?**  
+Com certeza! Essa funcionalidade pode ser perfeitamente integrada a qualquer projeto .NET.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/cells/net/)

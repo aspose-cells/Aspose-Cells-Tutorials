@@ -127,16 +127,21 @@ Console.WriteLine("CustomTextForLabels executed successfully.");
 下一步？深入了解 Aspose.Cells 的全面文档，或尝试其他功能（如图表类型和高级格式）。
 
 ## 常见问题解答部分
-1. **Aspose.Cells for .NET 用于什么？**
-   - 它是一个用于在 .NET 应用程序中自动执行 Excel 任务的库，包括创建、修改和导出电子表格。
-2. **我可以自定义饼图以外的图表吗？**
-   - 是的，该方法可以适用于条形图、折线图和更复杂的图表类型。
-3. **本地化如何与 Aspose.Cells 协同工作？**
-   - 通过使用 `GlobalizationSettings`，您可以根据区域标识符 (LCID) 定义的文化设置来定制内容。
-4. **是否可以有效地处理大型 Excel 文件？**
-   - 当然，Aspose.Cells 支持处理大型数据集的各种优化技术。
-5. **如果图表标签没有按预期发生变化，我该怎么办？**
-   - 仔细检查你的 `GetOtherName` 方法逻辑并确保工作簿的系统区域设置符合您的期望。
+
+**Aspose.Cells for .NET 用于什么？**  
+它是一个用于在 .NET 应用程序中自动执行 Excel 任务的库，包括创建、修改和导出电子表格。
+
+**我可以自定义饼图以外的图表吗？**  
+是的，该方法可以适用于条形图、折线图和更复杂的图表类型。
+
+**本地化如何与 Aspose.Cells 协同工作？**  
+通过使用 `GlobalizationSettings`，您可以根据区域标识符 (LCID) 定义的文化设置来定制内容。
+
+**是否可以有效地处理大型 Excel 文件？**  
+当然，Aspose.Cells 支持处理大型数据集的各种优化技术。
+
+**如果图表标签没有按预期发生变化，我该怎么办？**  
+仔细检查你的 `GetOtherName` 方法逻辑并确保工作簿的系统区域设置符合您的期望。
 
 ## 资源
 - [Aspose.Cells .NET文档](https://reference.aspose.com/cells/net/)

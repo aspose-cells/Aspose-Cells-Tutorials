@@ -106,16 +106,21 @@ Artık Excel dosyalarını Aspose.Cells for .NET ile HTML'ye dönüştürme konu
 Bu teknikleri projelerinizde uygulamaya başlamaya hazır mısınız? Deneyin ve Aspose.Cells'in veri işleme yeteneklerinizi nasıl dönüştürebileceğini görün!
 
 ## SSS Bölümü
-1. **Aspose.Cells ile büyük Excel dosyalarını nasıl işlerim?**
-   - Belleği etkin bir şekilde yönetmek için Aspose.Cells tarafından sağlanan akış yöntemlerini kullanın.
-2. **HTML çıktı formatını özelleştirebilir miyim?**
-   - Evet, Aspose.Cells HTML çıktınızın görünümünü ve yapısını düzenlemek için çeşitli ayarlar sunar.
-3. **Aspose.Cells .NET'in tüm sürümleriyle uyumlu mudur?**
-   - Farklı ortamlarda uyumluluğu garanti altına alarak geniş yelpazede .NET framework'lerini destekler.
-4. **Excel dosyamda makrolar varsa ne olur?**
-   - Aspose.Cells, HTML içindeki makro işlevselliğini bir dereceye kadar koruyacaktır, ancak tam etkileşim desteklenmeyebilir.
-5. **Dönüştürme hatalarını nasıl giderebilirim?**
-   - Hata mesajlarını inceleyin ve şuna danışın: [Aspose destek forumları](https://forum.aspose.com/c/cells/9) rehberlik için.
+
+**Aspose.Cells ile büyük Excel dosyalarını nasıl işlerim?**  
+Belleği etkin bir şekilde yönetmek için Aspose.Cells tarafından sağlanan akış yöntemlerini kullanın.
+
+**HTML çıktı formatını özelleştirebilir miyim?**  
+Evet, Aspose.Cells HTML çıktınızın görünümünü ve yapısını düzenlemek için çeşitli ayarlar sunar.
+
+**Aspose.Cells .NET'in tüm sürümleriyle uyumlu mudur?**  
+Farklı ortamlarda uyumluluğu garanti altına alarak geniş yelpazede .NET framework'lerini destekler.
+
+**Excel dosyamda makrolar varsa ne olur?**  
+Aspose.Cells, HTML içindeki makro işlevselliğini bir dereceye kadar koruyacaktır, ancak tam etkileşim desteklenmeyebilir.
+
+**Dönüştürme hatalarını nasıl giderebilirim?**  
+Hata mesajlarını inceleyin ve şuna danışın: [Aspose destek forumları](https://forum.aspose.com/c/cells/9) rehberlik için.
 
 ## Kaynaklar
 - **Belgeleme**: Ayrıntılı kılavuzları keşfedin [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/)

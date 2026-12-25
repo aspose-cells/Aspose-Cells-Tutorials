@@ -170,5 +170,6 @@ En este tutorial, hemos explorado cómo ampliar el `AbstractCalculationEngine` E
 **Llamada a la acción:** ¡Pruebe implementar esta solución en su próximo proyecto y vea cómo puede optimizar sus tareas de procesamiento de Excel!
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.Cells para Java?**
-   - Una biblioteca que permite a los desarrolladores crear, modificar y convertir archivos de Excel mediante programación.
+
+**¿Qué es Aspose.Cells para Java?**  
+Una biblioteca que permite a los desarrolladores crear, modificar y convertir archivos de Excel mediante programación.

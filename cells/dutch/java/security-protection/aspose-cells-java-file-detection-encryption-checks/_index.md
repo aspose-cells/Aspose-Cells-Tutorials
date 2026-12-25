@@ -156,20 +156,20 @@ Klaar om deze vaardigheden in de praktijk te brengen? Probeer ze eens in je volg
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Cells voor Java?**
-   - Een krachtige bibliotheek voor het werken met spreadsheetbestanden in Java.
-   
-2. **Hoe controleer ik of een bestand is versleuteld met Aspose.Cells?**
-   - Gebruik de `isEncrypted` methode van de `FileFormatInfo` voorwerp.
+**Wat is Aspose.Cells voor Java?**  
+Een krachtige bibliotheek voor het werken met spreadsheetbestanden in Java.
 
-3. **Kan ik meerdere bestandsindelingen tegelijk detecteren?**
-   - Ja, u kunt over een map itereren om opmaakdetectie op elk bestand toe te passen.
+**Hoe controleer ik of een bestand is versleuteld met Aspose.Cells?**  
+Gebruik de `isEncrypted` methode van de `FileFormatInfo` voorwerp.
 
-4. **Wat zijn veelvoorkomende problemen bij het detecteren van bestandsindelingen?**
-   - Zorg ervoor dat het pad en de geldige bestandstypen correct zijn en controleer op uitzonderingen met betrekking tot bestandstoegangsrechten.
+**Kan ik meerdere bestandsindelingen tegelijk detecteren?**  
+Ja, u kunt over een map itereren om opmaakdetectie op elk bestand toe te passen.
 
-5. **Is Aspose.Cells compatibel met alle Java-versies?**
-   - Het ondersteunt Java 8 en latere versies, wat zorgt voor brede compatibiliteit.
+**Wat zijn veelvoorkomende problemen bij het detecteren van bestandsindelingen?**  
+Zorg ervoor dat het pad en de geldige bestandstypen correct zijn en controleer op uitzonderingen met betrekking tot bestandstoegangsrechten.
+
+**Is Aspose.Cells compatibel met alle Java-versies?**  
+Het ondersteunt Java 8 en latere versies, wat zorgt voor brede compatibiliteit.
 
 ## Bronnen
 

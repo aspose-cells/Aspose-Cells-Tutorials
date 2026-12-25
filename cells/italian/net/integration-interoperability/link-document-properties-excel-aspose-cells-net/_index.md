@@ -166,20 +166,20 @@ Per esplorare ulteriormente le capacità di Aspose.Cells, valuta la possibilità
 
 ## Sezione FAQ
 
-1. **Posso collegare più proprietà allo stesso intervallo?**
-   - Sì, puoi associare più proprietà a una singola area di contenuto all'interno del tuo file Excel.
+**Posso collegare più proprietà allo stesso intervallo?**  
+Sì, puoi associare più proprietà a una singola area di contenuto all'interno del tuo file Excel.
 
-2. **Cosa succede se il mio intervallo collegato viene eliminato?**
-   - La proprietà rimarrà in vigore ma perderà il suo collegamento dinamico finché non verrà ricollegata a un intervallo esistente.
+**Cosa succede se il mio intervallo collegato viene eliminato?**  
+La proprietà rimarrà in vigore ma perderà il suo collegamento dinamico finché non verrà ricollegata a un intervallo esistente.
 
-3. **Come faccio a rimuovere un collegamento da una proprietà del documento?**
-   - Imposta semplicemente la proprietà `IsLinkedToContent` attribuire a `false`.
+**Come faccio a rimuovere un collegamento da una proprietà del documento?**  
+Imposta semplicemente la proprietà `IsLinkedToContent` attribuire a `false`.
 
-4. **È possibile automatizzare questa operazione per più file contemporaneamente?**
-   - Sì, eseguendo l'iterazione su una directory di file Excel e applicando la stessa logica di collegamento.
+**È possibile automatizzare questa operazione per più file contemporaneamente?**  
+Sì, eseguendo l'iterazione su una directory di file Excel e applicando la stessa logica di collegamento.
 
-5. **Quali sono alcune parole chiave long-tail correlate alle proprietà di collegamento di Aspose.Cells .NET?**
-   - "Collegamento dinamico delle proprietà dei documenti Aspose.Cells", "Automazione delle proprietà degli intervalli di contenuto di Excel con Aspose."
+**Quali sono alcune parole chiave long-tail correlate alle proprietà di collegamento di Aspose.Cells .NET?**  
+"Collegamento dinamico delle proprietà dei documenti Aspose.Cells", "Automazione delle proprietà degli intervalli di contenuto di Excel con Aspose."
 
 ## Risorse
 

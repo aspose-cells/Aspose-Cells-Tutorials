@@ -131,16 +131,21 @@ Sepanjang panduan ini, Anda telah mempelajari cara memanfaatkan Aspose.Cells for
 Mulailah menerapkan teknik ini hari ini!
 
 ## GYIK szekció
-1. **Bagaimana cara memulai dengan Aspose.Cells untuk .NET?**
-   - Instal melalui NuGet, seperti diuraikan di atas, dan mulailah dengan menjelajahi dokumentasinya yang komprehensif.
-2. **Bisakah saya menerapkan tema ke semua rangkaian bagan sekaligus?**
-   - Ya, ulangi lagi `chart.NSeries` untuk menerapkan warna tema di beberapa seri.
-3. **Format file apa yang didukung Aspose.Cells untuk aplikasi tema?**
-   - Terutama file Excel (.xlsx), tetapi juga mendukung berbagai format lain.
-4. **Bagaimana saya dapat memecahkan masalah saat merender grafik?**
-   - Periksa keluaran konsol untuk mengetahui kesalahan, pastikan jalur Anda benar, dan tinjau dokumentasi Aspose.Cells untuk panduan.
-5. **Apakah ada komunitas atau forum dukungan untuk bantuan?**
-   - Látogatás [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9) untuk berinteraksi dengan pengguna lain dan menemukan solusi.
+
+**Bagaimana cara memulai dengan Aspose.Cells untuk .NET?**  
+Instal melalui NuGet, seperti diuraikan di atas, dan mulailah dengan menjelajahi dokumentasinya yang komprehensif.
+
+**Bisakah saya menerapkan tema ke semua rangkaian bagan sekaligus?**  
+Ya, ulangi lagi `chart.NSeries` untuk menerapkan warna tema di beberapa seri.
+
+**Format file apa yang didukung Aspose.Cells untuk aplikasi tema?**  
+Terutama file Excel (.xlsx), tetapi juga mendukung berbagai format lain.
+
+**Bagaimana saya dapat memecahkan masalah saat merender grafik?**  
+Periksa keluaran konsol untuk mengetahui kesalahan, pastikan jalur Anda benar, dan tinjau dokumentasi Aspose.Cells untuk panduan.
+
+**Apakah ada komunitas atau forum dukungan untuk bantuan?**  
+Látogatás [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9) untuk berinteraksi dengan pengguna lain dan menemukan solusi.
 
 ## Erőforrás
 - **Dokumentáció**:Jelajahi kemampuan penuh Aspose.Cells di [Aspose dokumentáció](https://reference.aspose.com/cells/net/).

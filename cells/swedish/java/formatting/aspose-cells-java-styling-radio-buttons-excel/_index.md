@@ -180,16 +180,21 @@ När du arbetar med Aspose.Cells för Java, tänk på dessa tips:
 I den här handledningen utforskade vi hur man skapar och formaterar ett kalkylblad, lägger till interaktiva radioknappar och sparar en Excel-fil med Aspose.Cells för Java. Dessa färdigheter gör att du kan skapa dynamiska och visuellt tilltalande Excel-dokument programmatiskt. För att ytterligare förbättra din expertis kan du utforska fler funktioner som tillhandahålls av Aspose.Cells och överväga att integrera dem i större projekt.
 
 ## FAQ-sektion
-1. **Vilken är den lägsta Java-versionen som krävs för Aspose.Cells?**
-   - Java 8 eller högre rekommenderas.
-2. **Kan jag använda Aspose.Cells med andra programmeringsspråk?**
-   - Ja, Aspose erbjuder bibliotek för .NET, C++ och mer.
-3. **Hur hanterar jag stora Excel-filer effektivt i Java?**
-   - Använd strömmande API:er och optimera minnesinställningar.
-4. **Är det möjligt att tillämpa villkorsstyrd formatering med Aspose.Cells?**
-   - Ja, du kan använda `Style` klass för att implementera komplexa formateringsregler.
-5. **Vilka supportalternativ finns tillgängliga för felsökning av problem med Aspose.Cells?**
-   - Åtkomst till [Aspose-forumet](https://forum.aspose.com/c/cells/9) eller kontakta deras support direkt.
+
+**Vilken är den lägsta Java-versionen som krävs för Aspose.Cells?**  
+Java 8 eller högre rekommenderas.
+
+**Kan jag använda Aspose.Cells med andra programmeringsspråk?**  
+Ja, Aspose erbjuder bibliotek för .NET, C++ och mer.
+
+**Hur hanterar jag stora Excel-filer effektivt i Java?**  
+Använd strömmande API:er och optimera minnesinställningar.
+
+**Är det möjligt att tillämpa villkorsstyrd formatering med Aspose.Cells?**  
+Ja, du kan använda `Style` klass för att implementera komplexa formateringsregler.
+
+**Vilka supportalternativ finns tillgängliga för felsökning av problem med Aspose.Cells?**  
+Åtkomst till [Aspose-forumet](https://forum.aspose.com/c/cells/9) eller kontakta deras support direkt.
 
 ## Resurser
 - **Dokumentation**Omfattande guider och API-referenser finns på [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/java/)

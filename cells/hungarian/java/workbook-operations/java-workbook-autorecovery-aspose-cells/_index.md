@@ -155,16 +155,21 @@ Ebben az oktatóanyagban megtanultad, hogyan kezelheted hatékonyan a munkafüze
 Készen állsz arra, hogy átvedd az irányítást az Excel-fájljaid felett? Próbáld ki ezt a megoldást a következő projektedben!
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells Java-hoz?**
-   - Egy hatékony könyvtár, amely lehetővé teszi az Excel-fájlok programozott kezelését Java nyelven, és az alapvető fájlkezelésen túlmutató funkciókat kínál.
-2. **Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**
-   - Használja az Aspose.Cells által biztosított streaming API-kat, és optimalizálja a memóriahasználatot az adatok darabokban történő feldolgozásával.
-3. **Testreszabhatom a mentett Excel fájlok kimeneti formátumát?**
-   - Igen, különféle mentési beállításokat állíthat be olyan szempontok szabályozására, mint a tömörítés, a formázás és egyebek.
-4. **Mi az az Aspose.Cells ideiglenes licence?**
-   - Ingyenes licenc, amely korlátozások nélkül hozzáférést biztosít az összes funkcióhoz értékelési célokra az érvényességi időszak alatt.
-5. **Hogyan integrálhatom az Aspose.Cells-t más rendszerekkel?**
-   - Használja a könyvtár robusztus API-ját az Excel-munkafüzetek és az alkalmazásai vagy adatbázisai közötti feladatok összekapcsolásához és automatizálásához.
+
+**Mi az Aspose.Cells Java-hoz?**  
+Egy hatékony könyvtár, amely lehetővé teszi az Excel-fájlok programozott kezelését Java nyelven, és az alapvető fájlkezelésen túlmutató funkciókat kínál.
+
+**Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**  
+Használja az Aspose.Cells által biztosított streaming API-kat, és optimalizálja a memóriahasználatot az adatok darabokban történő feldolgozásával.
+
+**Testreszabhatom a mentett Excel fájlok kimeneti formátumát?**  
+Igen, különféle mentési beállításokat állíthat be olyan szempontok szabályozására, mint a tömörítés, a formázás és egyebek.
+
+**Mi az az Aspose.Cells ideiglenes licence?**  
+Ingyenes licenc, amely korlátozások nélkül hozzáférést biztosít az összes funkcióhoz értékelési célokra az érvényességi időszak alatt.
+
+**Hogyan integrálhatom az Aspose.Cells-t más rendszerekkel?**  
+Használja a könyvtár robusztus API-ját az Excel-munkafüzetek és az alkalmazásai vagy adatbázisai közötti feladatok összekapcsolásához és automatizálásához.
 
 ## Erőforrás
 - **Dokumentáció**Fedezze fel az átfogó útmutatókat a következő címen: [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/).

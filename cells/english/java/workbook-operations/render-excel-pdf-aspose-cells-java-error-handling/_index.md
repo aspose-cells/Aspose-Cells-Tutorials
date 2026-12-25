@@ -124,16 +124,21 @@ For optimal performance when using Aspose.Cells:
 This tutorial provided a detailed approach to handling errors during Excel to PDF conversion using Aspose.Cells for Java. This ensures your application processes files smoothly, even when minor issues occur in the source data. Explore more advanced features offered by Aspose.Cells, such as formatting and chart handling in PDFs, as next steps.
 
 ## FAQ Section
-1. **What if I encounter licensing issues with Aspose.Cells?**
-   - Ensure you've applied your license correctly. Visit [Aspose's purchase page](https://purchase.aspose.com/buy) for more details on acquiring a license.
-2. **How can I optimize memory usage when converting large Excel files?**
-   - Break down the workbook into smaller parts or optimize data before conversion.
-3. **Can I convert only specific sheets to PDF?**
-   - Yes, set specific sheets for conversion using `PdfSaveOptions`.
-4. **What versions of Java are compatible with Aspose.Cells for Java?**
-   - Aspose.Cells supports most modern Java versions. Check the [Aspose documentation](https://reference.aspose.com/cells/java/) for specifics.
-5. **Where can I find more examples and support?**
-   - Visit the [Aspose forum](https://forum.aspose.com/c/cells/9) or check the official [documentation](https://reference.aspose.com/cells/java/).
+
+**What if I encounter licensing issues with Aspose.Cells?**  
+Ensure you've applied your license correctly. Visit [Aspose's purchase page](https://purchase.aspose.com/buy) for more details on acquiring a license.
+
+**How can I optimize memory usage when converting large Excel files?**  
+Break down the workbook into smaller parts or optimize data before conversion.
+
+**Can I convert only specific sheets to PDF?**  
+Yes, set specific sheets for conversion using `PdfSaveOptions`.
+
+**What versions of Java are compatible with Aspose.Cells for Java?**  
+Aspose.Cells supports most modern Java versions. Check the [Aspose documentation](https://reference.aspose.com/cells/java/) for specifics.
+
+**Where can I find more examples and support?**  
+Visit the [Aspose forum](https://forum.aspose.com/c/cells/9) or check the official [documentation](https://reference.aspose.com/cells/java/).
 
 ## Resources
 - **Documentation**: [Aspose.Cells Java Reference](https://reference.aspose.com/cells/java/)

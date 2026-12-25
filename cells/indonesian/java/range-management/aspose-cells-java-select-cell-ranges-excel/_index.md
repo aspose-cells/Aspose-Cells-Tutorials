@@ -122,16 +122,22 @@ Mematuhi praktik terbaik manajemen memori Java memastikan kelancaran pengoperasi
 Dalam tutorial ini, Anda telah mempelajari cara menggunakan Aspose.Cells untuk Java untuk memilih rentang sel tertentu dalam lembar kerja Excel. Dengan mengikuti langkah-langkah ini, Anda dapat mengotomatiskan tugas spreadsheet dan mengintegrasikannya ke dalam sistem yang lebih besar secara efektif.
 Untuk eksplorasi lebih lanjut, cobalah memanipulasi berbagai jenis data atau mengintegrasikan solusi Anda dengan aplikasi lain. Jika Anda memiliki pertanyaan, jelajahi sumber daya yang disediakan di bawah ini.
 ## GYIK szekció
-1. **Bagaimana cara menginstal Aspose.Cells untuk Java di Eclipse?**
-   - Tambahkan dependensi Maven ke `pom.xml`, dan Eclipse akan menangani sisanya.
-2. **Apa yang dimaksud dengan `selectRange` metode apa yang dilakukan?**
-   - Memilih rentang sel tertentu, memungkinkan operasi atau pemformatan.
-3. **Használhatom az Aspose.Cells-t licenc vásárlása nélkül?**
-   - Ya, tetapi ada batasannya. Pertimbangkan untuk mendapatkan lisensi sementara untuk fitur yang diperluas.
-4. **Bagaimana saya dapat mengoptimalkan kinerja saat bekerja dengan berkas Excel berukuran besar?**
-   - Muat hanya lembar kerja yang diperlukan dan minimalkan operasi berbasis rentang.
-5. **Di mana saya dapat menemukan dokumentasi yang lebih rinci tentang Aspose.Cells?**
-   - Látogassa meg a [Dokumentasi Java Aspose.Cells](https://reference.aspose.com/cells/java/) untuk panduan lengkap.
+
+**Bagaimana cara menginstal Aspose.Cells untuk Java di Eclipse?**  
+Tambahkan dependensi Maven ke `pom.xml`, dan Eclipse akan menangani sisanya.
+
+**Apa yang dimaksud dengan `selectRange` metode apa yang dilakukan?**  
+Memilih rentang sel tertentu, memungkinkan operasi atau pemformatan.
+
+**Használhatom az Aspose.Cells-t licenc vásárlása nélkül?**  
+Ya, tetapi ada batasannya. Pertimbangkan untuk mendapatkan lisensi sementara untuk fitur yang diperluas.
+
+**Bagaimana saya dapat mengoptimalkan kinerja saat bekerja dengan berkas Excel berukuran besar?**  
+Muat hanya lembar kerja yang diperlukan dan minimalkan operasi berbasis rentang.
+
+**Di mana saya dapat menemukan dokumentasi yang lebih rinci tentang Aspose.Cells?**  
+Látogassa meg a [Dokumentasi Java Aspose.Cells](https://reference.aspose.com/cells/java/) untuk panduan lengkap.
+
 ## Erőforrás
 - **Dokumentáció:** [Referensi Java Aspose.Cells](https://reference.aspose.com/cells/java/)
 - **Letöltés:** [Legújabb kiadások](https://releases.aspose.com/cells/java/)

@@ -132,16 +132,21 @@ Ebben az oktatóanyagban megtanultad, hogyan használhatod az Aspose.Cells for J
 **Cselekvésre ösztönzés**Próbáld ki ezt a megoldást a projektjeidben, és oszd meg velünk a tapasztalataidat!
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells Java-hoz?**
-   - Egy könyvtár Excel-fájlok programozott létrehozásához, módosításához és kezeléséhez Java-alkalmazásokban.
-2. **Hogyan állíthatok be egy ingyenes Aspose.Cells próbaverziót?**
-   - Töltsd le a próbaverziót innen [Az Aspose kiadási oldala](https://releases.aspose.com/cells/java/).
-3. **Használhatom az Aspose.Cells-t kereskedelmi célokra?**
-   - Igen, miután megvásároltam a licencet a következő címen: [Az Aspose vásárlási portálja](https://purchase.aspose.com/buy).
-4. **Hol találok dokumentációt az Aspose.Cells-hez?**
-   - Látogassa meg a [hivatalos dokumentációs oldal](https://reference.aspose.com/cells/java/).
-5. **Mi van, ha problémákba ütközöm az Aspose.Cells használata közben?**
-   - Kérjen támogatást a következő címen: [Aspose fóruma](https://forum.aspose.com/c/cells/9) segítségért.
+
+**Mi az Aspose.Cells Java-hoz?**  
+Egy könyvtár Excel-fájlok programozott létrehozásához, módosításához és kezeléséhez Java-alkalmazásokban.
+
+**Hogyan állíthatok be egy ingyenes Aspose.Cells próbaverziót?**  
+Töltsd le a próbaverziót innen [Az Aspose kiadási oldala](https://releases.aspose.com/cells/java/).
+
+**Használhatom az Aspose.Cells-t kereskedelmi célokra?**  
+Igen, miután megvásároltam a licencet a következő címen: [Az Aspose vásárlási portálja](https://purchase.aspose.com/buy).
+
+**Hol találok dokumentációt az Aspose.Cells-hez?**  
+Látogassa meg a [hivatalos dokumentációs oldal](https://reference.aspose.com/cells/java/).
+
+**Mi van, ha problémákba ütközöm az Aspose.Cells használata közben?**  
+Kérjen támogatást a következő címen: [Aspose fóruma](https://forum.aspose.com/c/cells/9) segítségért.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells Java-dokumentációhoz](https://reference.aspose.com/cells/java/)

@@ -112,20 +112,21 @@ Du har lärt dig hur du öppnar och hanterar TSV-filer med Aspose.Cells för .NE
 Redo att förbättra dina kunskaper i datahantering? Testa att implementera den här lösningen idag!
 
 ## FAQ-sektion
-1. **Vilket är det bästa sättet att hantera stora TSV-filer med Aspose.Cells?**
-   - Använd strömbaserad inläsning och urladdning för att hantera minne effektivt.
 
-2. **Kan jag konvertera en TSV-fil till ett annat format med hjälp av Aspose.Cells?**
-   - Ja, när den väl är laddad kan du spara den i olika format som XLSX eller CSV.
+**Vilket är det bästa sättet att hantera stora TSV-filer med Aspose.Cells?**  
+Använd strömbaserad inläsning och urladdning för att hantera minne effektivt.
 
-3. **Behöver jag en licens för alla funktioner i Aspose.Cells?**
-   - En tillfällig licens täcker all funktionalitet under provperioden; köp krävs för fortsatt användning.
+**Kan jag konvertera en TSV-fil till ett annat format med hjälp av Aspose.Cells?**  
+Ja, när den väl är laddad kan du spara den i olika format som XLSX eller CSV.
 
-4. **Finns det support tillgänglig om jag stöter på problem?**
-   - Ja, besök [Aspose-stöd](https://forum.aspose.com/c/cells/9) för hjälp.
+**Behöver jag en licens för alla funktioner i Aspose.Cells?**  
+En tillfällig licens täcker all funktionalitet under provperioden; köp krävs för fortsatt användning.
 
-5. **Hur hanterar jag specialtecken i TSV-filer med hjälp av Aspose.Cells?**
-   - Se till att dina laddningsalternativ är konfigurerade för att tolka teckenkodning korrekt.
+**Finns det support tillgänglig om jag stöter på problem?**  
+Ja, besök [Aspose-stöd](https://forum.aspose.com/c/cells/9) för hjälp.
+
+**Hur hanterar jag specialtecken i TSV-filer med hjälp av Aspose.Cells?**  
+Se till att dina laddningsalternativ är konfigurerade för att tolka teckenkodning korrekt.
 
 ## Resurser
 - **Dokumentation**: [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/)

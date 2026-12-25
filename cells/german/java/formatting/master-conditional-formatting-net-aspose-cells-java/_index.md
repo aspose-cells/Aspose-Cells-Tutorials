@@ -185,17 +185,17 @@ In diesem Tutorial haben wir untersucht, wie Sie Aspose.Cells für Java nutzen k
 
 ## FAQ-Bereich
 
-1. **Was ist der Hauptvorteil der Verwendung von Aspose.Cells für Java?**
-   - Automatisieren Sie Excel-Aufgaben in Java-Umgebungen, steigern Sie die Produktivität und reduzieren Sie manuelle Fehler.
+**Was ist der Hauptvorteil der Verwendung von Aspose.Cells für Java?**  
+Automatisieren Sie Excel-Aufgaben in Java-Umgebungen, steigern Sie die Produktivität und reduzieren Sie manuelle Fehler.
 
-2. **Wie installiere ich Aspose.Cells, wenn ich weder Maven noch Gradle verwende?**
-   - Laden Sie die JAR-Dateien direkt herunter von [Aspose Downloads](https://releases.aspose.com/cells/java/) und fügen Sie sie in Ihren Projektklassenpfad ein.
+**Wie installiere ich Aspose.Cells, wenn ich weder Maven noch Gradle verwende?**  
+Laden Sie die JAR-Dateien direkt herunter von [Aspose Downloads](https://releases.aspose.com/cells/java/) und fügen Sie sie in Ihren Projektklassenpfad ein.
 
-3. **Kann ich mehrere Regeln zur bedingten Formatierung auf einen einzelnen Zellbereich anwenden?**
-   - Ja, Aspose.Cells ermöglicht komplexe Regelkonfigurationen für angegebene Bereiche.
+**Kann ich mehrere Regeln zur bedingten Formatierung auf einen einzelnen Zellbereich anwenden?**  
+Ja, Aspose.Cells ermöglicht komplexe Regelkonfigurationen für angegebene Bereiche.
 
-4. **Wie ändere ich den Bedingungstyp von BETWEEN in GREATER_THAN?**
-   - Ändern Sie die `addCondition` Methodenparameter:
-     ```java
-     fcs.addCondition(FormatConditionType.CELL_VALUE, OperatorType.GREATER, "100", null);
-     ```
+**Wie ändere ich den Bedingungstyp von BETWEEN in GREATER_THAN?**  
+Ändern Sie die `addCondition` Methodenparameter:
+ ```java
+ fcs.addCondition(FormatConditionType.CELL_VALUE, OperatorType.GREATER, "100", null);
+ ```

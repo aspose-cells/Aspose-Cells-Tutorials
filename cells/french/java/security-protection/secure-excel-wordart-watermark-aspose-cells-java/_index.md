@@ -161,16 +161,21 @@ Les prochaines étapes pourraient inclure l’exploration de fonctionnalités pl
 Essayez de mettre en œuvre la solution dès aujourd’hui et voyez comment elle transforme vos pratiques de gestion de documents !
 
 ## Section FAQ
-1. **Puis-je utiliser un style de texte différent pour mon filigrane ?**
-   - Oui, personnalisez le style de police, la taille et l'effet en utilisant `MsoPresetTextEffect`.
-2. **Comment puis-je m'assurer que le filigrane reste visible sur toutes les feuilles ?**
-   - Ajoutez le filigrane à chaque feuille individuellement ou copiez-le sur plusieurs feuilles.
-3. **Est-il possible de changer la couleur du dégradé dans le filigrane ?**
-   - Absolument ! Utilisez des couleurs différentes avec `setOneColorGradient` pour des effets variés.
-4. **Que faire si je rencontre des problèmes de performances lors du traitement de fichiers volumineux ?**
-   - Envisagez d’optimiser la taille de votre classeur et d’explorer la gestion des tâches asynchrones.
-5. **Aspose.Cells peut-il gérer les fichiers Excel cryptés ?**
-   - Oui, il prend en charge l’ouverture et la manipulation de classeurs protégés avec les licences appropriées.
+
+**Puis-je utiliser un style de texte différent pour mon filigrane ?**  
+Oui, personnalisez le style de police, la taille et l'effet en utilisant `MsoPresetTextEffect`.
+
+**Comment puis-je m'assurer que le filigrane reste visible sur toutes les feuilles ?**  
+Ajoutez le filigrane à chaque feuille individuellement ou copiez-le sur plusieurs feuilles.
+
+**Est-il possible de changer la couleur du dégradé dans le filigrane ?**  
+Absolument ! Utilisez des couleurs différentes avec `setOneColorGradient` pour des effets variés.
+
+**Que faire si je rencontre des problèmes de performances lors du traitement de fichiers volumineux ?**  
+Envisagez d’optimiser la taille de votre classeur et d’explorer la gestion des tâches asynchrones.
+
+**Aspose.Cells peut-il gérer les fichiers Excel cryptés ?**  
+Oui, il prend en charge l’ouverture et la manipulation de classeurs protégés avec les licences appropriées.
 
 ## Ressources
 - [Documentation d'Aspose.Cells pour Java](https://reference.aspose.com/cells/java/)

@@ -158,16 +158,21 @@ Dalam tutorial ini, Anda telah mempelajari cara menggunakan Aspose.Cells Java un
 Jelajahi lebih lanjut dengan mempelajari fitur-fitur lain dari pustaka Aspose.Cells atau mengintegrasikannya dengan berbagai sistem untuk solusi pengelolaan data yang komprehensif. Cobalah implementasi ini hari ini untuk melihat bagaimana Java Aspose.Cells dapat mengubah tugas penanganan data Anda!
 
 ## GYIK szekció
-1. **Bagaimana cara menangani kumpulan data besar menggunakan Aspose.Cells?**
-   - Memanfaatkan pemrosesan batch dan mengoptimalkan penggunaan memori dengan memuat hanya komponen yang diperlukan.
-2. **Használhatom az Aspose.Cells-t más programozási nyelvekkel?**
-   - Ya, Aspose menawarkan pustaka untuk .NET, Python, C++, dan banyak lagi.
-3. **Apa keuntungan utama menggunakan Aspose.Cells Java dibandingkan manipulasi Excel manual?**
-   - Otomatisasi menghemat waktu, mengurangi kesalahan, dan meningkatkan skalabilitas dalam tugas pemrosesan data.
-4. **Apakah ada biaya yang dikenakan saat menggunakan Aspose.Cells Java?**
-   - Uji coba gratis tersedia untuk tujuan evaluasi. Untuk penggunaan lebih lama, Anda dapat membeli atau memperoleh lisensi sementara.
-5. **Bagaimana cara memecahkan masalah saat mengelompokkan bidang pivot?**
-   - Pastikan format tanggal dan indeks lembar kerja yang benar. Periksa dokumentasi API untuk mengetahui kesalahan umum.
+
+**Bagaimana cara menangani kumpulan data besar menggunakan Aspose.Cells?**  
+Memanfaatkan pemrosesan batch dan mengoptimalkan penggunaan memori dengan memuat hanya komponen yang diperlukan.
+
+**Használhatom az Aspose.Cells-t más programozási nyelvekkel?**  
+Ya, Aspose menawarkan pustaka untuk .NET, Python, C++, dan banyak lagi.
+
+**Apa keuntungan utama menggunakan Aspose.Cells Java dibandingkan manipulasi Excel manual?**  
+Otomatisasi menghemat waktu, mengurangi kesalahan, dan meningkatkan skalabilitas dalam tugas pemrosesan data.
+
+**Apakah ada biaya yang dikenakan saat menggunakan Aspose.Cells Java?**  
+Uji coba gratis tersedia untuk tujuan evaluasi. Untuk penggunaan lebih lama, Anda dapat membeli atau memperoleh lisensi sementara.
+
+**Bagaimana cara memecahkan masalah saat mengelompokkan bidang pivot?**  
+Pastikan format tanggal dan indeks lembar kerja yang benar. Periksa dokumentasi API untuk mengetahui kesalahan umum.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

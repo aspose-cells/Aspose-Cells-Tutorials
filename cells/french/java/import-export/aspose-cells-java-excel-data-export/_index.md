@@ -144,16 +144,21 @@ Pour une exploration plus approfondie, envisagez de vous plonger dans des foncti
 Prêt à améliorer vos compétences ? Essayez d'appliquer ces techniques à vos projets dès aujourd'hui !
 
 ## Section FAQ
-1. **Comment gérer efficacement les fichiers Excel volumineux ?**
-   - Utilisez des méthodes économes en mémoire comme le traitement de données en continu fourni par Aspose.Cells.
-2. **Puis-je exporter des formats de cellules spécifiques avec des données ?**
-   - Oui, Aspose.Cells vous permet de conserver la mise en forme lors de l'exportation des données.
-3. **Est-il possible d'intégrer Aspose.Cells avec d'autres frameworks Java ?**
-   - Absolument ! Il s'intègre parfaitement à Spring Boot, Hibernate et bien d'autres.
-4. **Que faire si mon chemin de fichier est dynamique ?**
-   - Utilisez des variables ou des fichiers de configuration pour gérer les chemins de fichiers de manière dynamique dans votre code.
-5. **Comment résoudre les problèmes courants avec Aspose.Cells ?**
-   - Vérifiez le [Forums Aspose](https://forum.aspose.com/c/cells/9) pour des solutions et des bonnes pratiques partagées par d'autres utilisateurs.
+
+**Comment gérer efficacement les fichiers Excel volumineux ?**  
+Utilisez des méthodes économes en mémoire comme le traitement de données en continu fourni par Aspose.Cells.
+
+**Puis-je exporter des formats de cellules spécifiques avec des données ?**  
+Oui, Aspose.Cells vous permet de conserver la mise en forme lors de l'exportation des données.
+
+**Est-il possible d'intégrer Aspose.Cells avec d'autres frameworks Java ?**  
+Absolument ! Il s'intègre parfaitement à Spring Boot, Hibernate et bien d'autres.
+
+**Que faire si mon chemin de fichier est dynamique ?**  
+Utilisez des variables ou des fichiers de configuration pour gérer les chemins de fichiers de manière dynamique dans votre code.
+
+**Comment résoudre les problèmes courants avec Aspose.Cells ?**  
+Vérifiez le [Forums Aspose](https://forum.aspose.com/c/cells/9) pour des solutions et des bonnes pratiques partagées par d'autres utilisateurs.
 
 ## Ressources
 Pour plus d’informations, explorez ces précieuses ressources :

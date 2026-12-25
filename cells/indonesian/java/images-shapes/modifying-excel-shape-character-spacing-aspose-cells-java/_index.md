@@ -153,16 +153,21 @@ Selamat! Anda telah mempelajari cara memuat buku kerja Excel, mengakses bentuk, 
 Cobalah menerapkan teknik ini dalam proyek Anda hari ini!
 
 ## GYIK szekció
-1. **Apa perbedaan antara spasi karakter dan spasi baris?**
-   - Spasi karakter menyesuaikan spasi antarkarakter; spasi baris menyesuaikan spasi antarbaris teks.
-2. **Használhatom az Aspose.Cells-t más programozási nyelvekkel?**
-   - Ya, Aspose menawarkan pustaka untuk .NET, C++, Python, dll.
-3. **Apakah diperlukan lisensi untuk mulai menggunakan Aspose.Cells?**
-   - Uji coba gratis tersedia, tetapi untuk fitur lengkap, Anda memerlukan lisensi yang dibeli atau sementara.
-4. **Hogyan kezelhetek nagyméretű Excel fájlokat hatékonyan az Aspose.Cells segítségével?**
-   - Manfaatkan teknik manajemen memori dan pertimbangkan untuk mengoptimalkan pengaturan lingkungan Java Anda.
-5. **Bisakah saya menyesuaikan properti teks lainnya selain spasi karakter?**
-   - Tentu saja! Anda dapat mengubah ukuran, warna, gaya font, dan lainnya menggunakan metode serupa di Aspose.Cells.
+
+**Apa perbedaan antara spasi karakter dan spasi baris?**  
+Spasi karakter menyesuaikan spasi antarkarakter; spasi baris menyesuaikan spasi antarbaris teks.
+
+**Használhatom az Aspose.Cells-t más programozási nyelvekkel?**  
+Ya, Aspose menawarkan pustaka untuk .NET, C++, Python, dll.
+
+**Apakah diperlukan lisensi untuk mulai menggunakan Aspose.Cells?**  
+Uji coba gratis tersedia, tetapi untuk fitur lengkap, Anda memerlukan lisensi yang dibeli atau sementara.
+
+**Hogyan kezelhetek nagyméretű Excel fájlokat hatékonyan az Aspose.Cells segítségével?**  
+Manfaatkan teknik manajemen memori dan pertimbangkan untuk mengoptimalkan pengaturan lingkungan Java Anda.
+
+**Bisakah saya menyesuaikan properti teks lainnya selain spasi karakter?**  
+Tentu saja! Anda dapat mengubah ukuran, warna, gaya font, dan lainnya menggunakan metode serupa di Aspose.Cells.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

@@ -160,16 +160,20 @@ Le animamos a probar esta solución y ver cómo se integra en sus aplicaciones. 
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Cells para .NET?**
-   - Una biblioteca para administrar archivos Excel en aplicaciones .NET.
-2. **¿Puedo utilizar este método con archivos grandes de Excel?**
-   - Sí, pero considere las estrategias de optimización del rendimiento discutidas.
-3. **¿Cómo manejo las excepciones durante la copia de filas?**
-   - Implemente bloques try-catch para gestionar con elegancia los posibles errores.
-4. **¿Se requiere una licencia para Aspose.Cells?**
-   - Hay una prueba gratuita disponible; se necesitan compras o licencias temporales para el uso en producción.
-5. **¿Puedo copiar filas en diferentes hojas de cálculo?**
-   - Sí, especificando la hoja de trabajo de destino en su código.
+**¿Qué es Aspose.Cells para .NET?**  
+Una biblioteca para administrar archivos Excel en aplicaciones .NET.
+
+**¿Puedo utilizar este método con archivos grandes de Excel?**  
+Sí, pero considere las estrategias de optimización del rendimiento discutidas.
+
+**¿Cómo manejo las excepciones durante la copia de filas?**  
+Implemente bloques try-catch para gestionar con elegancia los posibles errores.
+
+**¿Se requiere una licencia para Aspose.Cells?**  
+Hay una prueba gratuita disponible; se necesitan compras o licencias temporales para el uso en producción.
+
+**¿Puedo copiar filas en diferentes hojas de cálculo?**  
+Sí, especificando la hoja de trabajo de destino en su código.
 
 ## Recursos
 - [Documentación de Aspose.Cells](https://reference.aspose.com/cells/net/)

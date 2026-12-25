@@ -151,20 +151,21 @@ Neste tutorial, exploramos como utilizar o Aspose.Cells Java para inicializaçã
 **Próximos passos**Tente implementar esses recursos em um projeto do mundo real ou experimente opções de estilo adicionais disponíveis no Aspose.Cells.
 
 ## Seção de perguntas frequentes
-1. **Qual é o uso principal do Aspose.Cells para Java?**
-   - Ele é usado para criar, editar e formatar arquivos do Excel programaticamente.
 
-2. **Posso aplicar estilos a planilhas inteiras?**
-   - Sim, você pode aplicar estilos a intervalos específicos ou planilhas inteiras.
+**Qual é o uso principal do Aspose.Cells para Java?**  
+Ele é usado para criar, editar e formatar arquivos do Excel programaticamente.
 
-3. **Como lidar com grandes conjuntos de dados com o Aspose.Cells?**
-   - Otimize gerenciando dados em blocos e usando práticas eficientes de gerenciamento de memória.
+**Posso aplicar estilos a planilhas inteiras?**  
+Sim, você pode aplicar estilos a intervalos específicos ou planilhas inteiras.
 
-4. **É possível exportar arquivos Excel estilizados para outros formatos?**
-   - O Aspose.Cells suporta exportação para vários formatos de arquivo, como PDF, CSV, etc.
+**Como lidar com grandes conjuntos de dados com o Aspose.Cells?**  
+Otimize gerenciando dados em blocos e usando práticas eficientes de gerenciamento de memória.
 
-5. **Quais são alguns problemas comuns ao estilizar células?**
-   - Certifique-se de que os estilos estejam configurados corretamente com propriedades válidas e que as bordas/estilos não se sobreponham inesperadamente.
+**É possível exportar arquivos Excel estilizados para outros formatos?**  
+O Aspose.Cells suporta exportação para vários formatos de arquivo, como PDF, CSV, etc.
+
+**Quais são alguns problemas comuns ao estilizar células?**  
+Certifique-se de que os estilos estejam configurados corretamente com propriedades válidas e que as bordas/estilos não se sobreponham inesperadamente.
 
 ## Recursos
 - **Documentação**: [Referência Java Aspose.Cells](https://reference.aspose.com/cells/java/)

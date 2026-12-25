@@ -160,20 +160,21 @@ workbook.save(outputDir + "book2.out.xls");
 **號召性用語**：嘗試在您的專案中實施這些解決方案，並透過 Aspose.Cells 體驗 Excel 的增強功能！
 
 ## 常見問題部分（H2）
-1. **如何安裝 Aspose.Cells for .NET？**
-   - 使用如上所示的 .NET CLI 或套件管理器將其新增至您的專案中。
 
-2. **我可以使用 Aspose.Cells 自訂文字方塊字體嗎？**
-   - 是的，您可以透過程式設定字體屬性，例如顏色、大小和樣式。
+**如何安裝 Aspose.Cells for .NET？**  
+使用如上所示的 .NET CLI 或套件管理器將其新增至您的專案中。
 
-3. **Aspose.Cells 中的 PlacementType 是什麼？**
-   - 它定義文字方塊相對於工作表的行為方式，例如 FREE_FLOATING 或 MOVE_AND_SIZE。
+**我可以使用 Aspose.Cells 自訂文字方塊字體嗎？**  
+是的，您可以透過程式設定字體屬性，例如顏色、大小和樣式。
 
-4. **如何為文字方塊新增超連結？**
-   - 使用 `addHyperlink` 使用所需 URL 對 TextBox 物件執行方法。
+**Aspose.Cells 中的 PlacementType 是什麼？**  
+它定義文字方塊相對於工作表的行為方式，例如 FREE_FLOATING 或 MOVE_AND_SIZE。
 
-5. **在哪裡可以找到更多使用 Aspose.Cells for .NET 的範例？**
-   - 訪問 [Aspose 文檔](https://reference.aspose.com/cells/net/) 並探索各種教程和 API 參考。
+**如何為文字方塊新增超連結？**  
+使用 `addHyperlink` 使用所需 URL 對 TextBox 物件執行方法。
+
+**在哪裡可以找到更多使用 Aspose.Cells for .NET 的範例？**  
+訪問 [Aspose 文檔](https://reference.aspose.com/cells/net/) 並探索各種教程和 API 參考。
 
 ## 資源
 - **文件**： [Aspose.Cells文檔](https://reference.aspose.com/cells/net/)

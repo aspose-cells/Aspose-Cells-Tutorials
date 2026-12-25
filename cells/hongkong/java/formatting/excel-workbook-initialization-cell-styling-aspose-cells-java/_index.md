@@ -167,16 +167,21 @@ Aspose.Cells Java 提供了超越基本單元格樣式的廣泛功能：
 您已成功完成使用 Aspose.Cells for Java 初始化 Excel 工作簿、新增工作表和自訂儲存格樣式的過程。該程式庫支援直接從 Java 應用程式進行高級電子表格操作，而無需 Microsoft Office。深入探索 [Aspose 文檔](https://reference.aspose.com/cells/java/) 了解更多功能。
 
 ## 常見問題部分
-1. **我可以將 Aspose.Cells 與其他程式語言一起使用嗎？**
-   是的，它適用於.NET、C++、Python 等。
-2. **在生產中使用 Aspose.Cells for Java 是否需要授權？**
-   對於沒有評估限制的商業應用，需要購買許可證。
-3. **我可以使用 Aspose.Cells 修改現有的 Excel 檔案嗎？**
-   絕對地！您可以像建立新文件一樣開啟和編輯現有文件。
-4. **Aspose.Cells 支援所有 Excel 格式嗎？**
-   是的，它支援 XLS、XLSX、CSV 等，可實現無縫檔案轉換。
-5. **如何使用 Aspose.Cells 處理大型資料集？**
-   使用串流方法並優化記憶體管理以高效處理大型檔案。
+
+**我可以將 Aspose.Cells 與其他程式語言一起使用嗎？**  
+是的，它適用於.NET、C++、Python 等。
+
+**在生產中使用 Aspose.Cells for Java 是否需要授權？**  
+對於沒有評估限制的商業應用，需要購買許可證。
+
+**我可以使用 Aspose.Cells 修改現有的 Excel 檔案嗎？**  
+絕對地！您可以像建立新文件一樣開啟和編輯現有文件。
+
+**Aspose.Cells 支援所有 Excel 格式嗎？**  
+是的，它支援 XLS、XLSX、CSV 等，可實現無縫檔案轉換。
+
+**如何使用 Aspose.Cells 處理大型資料集？**  
+使用串流方法並優化記憶體管理以高效處理大型檔案。
 
 ## 資源
 - [Aspose.Cells文檔](https://reference.aspose.com/cells/java/)

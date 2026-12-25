@@ -144,20 +144,20 @@ You've now learned how to convert Excel files into XPS format using Aspose.Cells
 
 ## FAQ Section
 
-1. **What is the benefit of converting to XPS?**
-   - XPS is a fixed-layout format ideal for preserving document fidelity across platforms.
-   
-2. **Can I convert multiple sheets at once?**
-   - Yes, saving an entire workbook as XPS handles all sheets collectively.
+**What is the benefit of converting to XPS?**  
+XPS is a fixed-layout format ideal for preserving document fidelity across platforms.
 
-3. **How do I handle large files efficiently?**
-   - Use memory management techniques and optimize image settings to balance quality and performance.
+**Can I convert multiple sheets at once?**  
+Yes, saving an entire workbook as XPS handles all sheets collectively.
 
-4. **Is Aspose.Cells compatible with .NET?**
-   - While this tutorial focuses on Java, Aspose.Cells also supports .NET applications seamlessly.
+**How do I handle large files efficiently?**  
+Use memory management techniques and optimize image settings to balance quality and performance.
 
-5. **What if my output XPS file is too large?**
-   - Adjust the resolution and compression in `ImageOrPrintOptions` to reduce file size without compromising quality.
+**Is Aspose.Cells compatible with .NET?**  
+While this tutorial focuses on Java, Aspose.Cells also supports .NET applications seamlessly.
+
+**What if my output XPS file is too large?**  
+Adjust the resolution and compression in `ImageOrPrintOptions` to reduce file size without compromising quality.
 
 ## Resources
 

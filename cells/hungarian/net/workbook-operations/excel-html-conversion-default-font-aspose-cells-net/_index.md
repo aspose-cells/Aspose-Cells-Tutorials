@@ -158,16 +158,21 @@ Megtanultad, hogyan állíthatsz be alapértelmezett betűtípust Excel-fájlok 
 **Következő lépések**Próbálja meg megvalósítani ezt a megoldást a projektjeiben, és szabja testre az Ön igényeinek megfelelően.
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells .NET-hez?**
-   - Egy olyan függvénykönyvtár, amely lehetővé teszi az Excel fájlok kezelését és konvertálását .NET alkalmazásokon belül.
-2. **Hogyan telepítsem az Aspose.Cells-t?**
-   - Használja a NuGet csomagkezelőt vagy a .NET parancssori felületet a fent látható módon.
-3. **Használhatom ezt a funkciót a .NET régebbi verzióival?**
-   - A kompatibilitást a könyvtár rendszerkövetelményeinek ellenőrzésével biztosíthatja.
-4. **Mi van, ha az alapértelmezett betűtípusomat nem minden rendszer támogatja?**
-   - A megadott alapértelmezett betűtípus lesz használva, biztosítva a platformok közötti konzisztenciát.
-5. **Hol találok további forrásokat és támogatást az Aspose.Cells-hez?**
-   - Lásd a következőt: [Aspose dokumentáció](https://reference.aspose.com/cells/net/) vagy a [Támogatási fórum](https://forum.aspose.com/c/cells/9).
+
+**Mi az Aspose.Cells .NET-hez?**  
+Egy olyan függvénykönyvtár, amely lehetővé teszi az Excel fájlok kezelését és konvertálását .NET alkalmazásokon belül.
+
+**Hogyan telepítsem az Aspose.Cells-t?**  
+Használja a NuGet csomagkezelőt vagy a .NET parancssori felületet a fent látható módon.
+
+**Használhatom ezt a funkciót a .NET régebbi verzióival?**  
+A kompatibilitást a könyvtár rendszerkövetelményeinek ellenőrzésével biztosíthatja.
+
+**Mi van, ha az alapértelmezett betűtípusomat nem minden rendszer támogatja?**  
+A megadott alapértelmezett betűtípus lesz használva, biztosítva a platformok közötti konzisztenciát.
+
+**Hol találok további forrásokat és támogatást az Aspose.Cells-hez?**  
+Lásd a következőt: [Aspose dokumentáció](https://reference.aspose.com/cells/net/) vagy a [Támogatási fórum](https://forum.aspose.com/c/cells/9).
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells .NET referencia](https://reference.aspose.com/cells/net/)

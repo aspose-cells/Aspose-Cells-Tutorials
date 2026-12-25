@@ -193,20 +193,20 @@ Klaar om het uit te proberen? Begin vandaag nog met het implementeren van deze t
 
 ## FAQ-sectie
 
-1. **Hoe ga ik om met niet-ondersteunde OLE-objectindelingen?**
-   - Voor onbekende of niet-ondersteunde formaten gebruikt u de `FileFormatType.Unknown` case en implementeer indien nodig aangepaste logica.
+**Hoe ga ik om met niet-ondersteunde OLE-objectindelingen?**  
+Voor onbekende of niet-ondersteunde formaten gebruikt u de `FileFormatType.Unknown` case en implementeer indien nodig aangepaste logica.
 
-2. **Kan Aspose.Cells grote Excel-bestanden efficiënt verwerken?**
-   - Ja, het is geoptimaliseerd voor prestaties. Overweeg batchverwerking voor zeer grote datasets om de efficiëntie te behouden.
+**Kan Aspose.Cells grote Excel-bestanden efficiënt verwerken?**  
+Ja, het is geoptimaliseerd voor prestaties. Overweeg batchverwerking voor zeer grote datasets om de efficiëntie te behouden.
 
-3. **Wat als het formaat van mijn uitgepakte bestand onjuist is?**
-   - Controleer nogmaals de `FileFormatType` in uw switch-statement en zorg voor een correcte toewijzing van formaten.
+**Wat als het formaat van mijn uitgepakte bestand onjuist is?**  
+Controleer nogmaals de `FileFormatType` in uw switch-statement en zorg voor een correcte toewijzing van formaten.
 
-4. **Is Aspose.Cells .NET gratis te gebruiken?**
-   - U kunt beginnen met een gratis proefperiode van 30 dagen en vervolgens licenties aanschaffen voor uitgebreid gebruik.
+**Is Aspose.Cells .NET gratis te gebruiken?**  
+U kunt beginnen met een gratis proefperiode van 30 dagen en vervolgens licenties aanschaffen voor uitgebreid gebruik.
 
-5. **Hoe integreer ik geëxtraheerde OLE-objecten in andere systemen?**
-   - Gebruik standaard I/O-bestandsbewerkingen of integratiehulpmiddelen om bestanden naar het gewenste systeem te verplaatsen.
+**Hoe integreer ik geëxtraheerde OLE-objecten in andere systemen?**  
+Gebruik standaard I/O-bestandsbewerkingen of integratiehulpmiddelen om bestanden naar het gewenste systeem te verplaatsen.
 
 ## Bronnen
 - **Documentatie:** [Aspose.Cells .NET-documentatie](https://reference.aspose.com/cells/net/)

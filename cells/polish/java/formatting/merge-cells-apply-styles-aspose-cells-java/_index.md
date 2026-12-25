@@ -167,16 +167,21 @@ Kolejne kroki obejmują eksplorację bardziej zaawansowanych funkcji pakietu Asp
 **Chcesz wypróbować te techniki?** Udaj się do [Dokumentacja Aspose](https://reference.aspose.com/cells/java/) aby uzyskać dalsze informacje i pobrać bibliotekę z ich strony [oficjalna strona](https://releases.aspose.com/cells/java/).
 
 ## Sekcja FAQ
-1. **Do czego służy Aspose.Cells for Java?**
-   - To potężna biblioteka do tworzenia, modyfikowania i konwertowania plików Excel w aplikacjach Java.
-2. **Czy mogę używać Aspose.Cells bez zakupu licencji?**
-   - Tak, możesz używać go z ograniczoną funkcjonalnością, korzystając z bezpłatnej wersji próbnej lub licencji tymczasowej.
-3. **Jak zastosować style do wielu komórek jednocześnie?**
-   - Za pomocą pętli lub obiektów zakresowych można skutecznie stosować style w zakresie komórek.
-4. **Czy są obsługiwane inne formaty plików oprócz Excela?**
-   - Aspose.Cells obsługuje różne formaty, takie jak CSV, ODS i inne.
-5. **Jakie są korzyści ze scalania komórek w plikach Excela?**
-   - Scalanie poprawia czytelność poprzez konsolidację informacji w pojedynczych komórkach, co jest idealnym rozwiązaniem w przypadku nagłówków lub połączonych pól danych.
+
+**Do czego służy Aspose.Cells for Java?**  
+To potężna biblioteka do tworzenia, modyfikowania i konwertowania plików Excel w aplikacjach Java.
+
+**Czy mogę używać Aspose.Cells bez zakupu licencji?**  
+Tak, możesz używać go z ograniczoną funkcjonalnością, korzystając z bezpłatnej wersji próbnej lub licencji tymczasowej.
+
+**Jak zastosować style do wielu komórek jednocześnie?**  
+Za pomocą pętli lub obiektów zakresowych można skutecznie stosować style w zakresie komórek.
+
+**Czy są obsługiwane inne formaty plików oprócz Excela?**  
+Aspose.Cells obsługuje różne formaty, takie jak CSV, ODS i inne.
+
+**Jakie są korzyści ze scalania komórek w plikach Excela?**  
+Scalanie poprawia czytelność poprzez konsolidację informacji w pojedynczych komórkach, co jest idealnym rozwiązaniem w przypadku nagłówków lub połączonych pól danych.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/cells/java/)

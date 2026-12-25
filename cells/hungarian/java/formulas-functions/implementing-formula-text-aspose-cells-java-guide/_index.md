@@ -155,20 +155,20 @@ Készen állsz arra, hogy a táblázatkezelő automatizálási készségeidet a 
 
 ## GYIK szekció
 
-1. **Hogyan kezelhetek nagyméretű Excel fájlokat hatékonyan az Aspose.Cells segítségével?**
-   Optimalizálás csak a szükséges munkalapok betöltésével és memóriahatékony adatszerkezetek használatával.
+**Hogyan kezelhetek nagyméretű Excel fájlokat hatékonyan az Aspose.Cells segítségével?**  
+Optimalizálás csak a szükséges munkalapok betöltésével és memóriahatékony adatszerkezetek használatával.
 
-2. **Használhatom `FormulaText` tömbképleteket tartalmazó cellákhoz?**
-   Igen, `FormulaText` képes szöveg kinyerésére mind egycellás, mind tömbképletekből.
+**Használhatom `FormulaText` tömbképleteket tartalmazó cellákhoz?**  
+Igen, `FormulaText` képes szöveg kinyerésére mind egycellás, mind tömbképletekből.
 
-3. **Milyen korlátai vannak az Aspose.Cells használatának Java-ban?**
-   Bár hatékony, vegye figyelembe a licencelési korlátozásokat, ha nagy léptékben telepít teljes licenc megvásárlása nélkül.
+**Milyen korlátai vannak az Aspose.Cells használatának Java-ban?**  
+Bár hatékony, vegye figyelembe a licencelési korlátozásokat, ha nagy léptékben telepít teljes licenc megvásárlása nélkül.
 
-4. **Lehetséges programozottan módosítani a képlet szövegét?**
-   Igen, beállíthat képleteket karakterláncként, lehetővé téve a dinamikus generálást és módosítást.
+**Lehetséges programozottan módosítani a képlet szövegét?**  
+Igen, beállíthat képleteket karakterláncként, lehetővé téve a dinamikus generálást és módosítást.
 
-5. **Hogyan biztosíthatom a kompatibilitást a különböző Excel verziókkal?**
-   Az Aspose.Cells több Excel formátumot támogat; a dokumentációban ellenőrizheti a konkrét verziótámogatást.
+**Hogyan biztosíthatom a kompatibilitást a különböző Excel verziókkal?**  
+Az Aspose.Cells több Excel formátumot támogat; a dokumentációban ellenőrizheti a konkrét verziótámogatást.
 
 ## Erőforrás
 - [Aspose.Cells Java dokumentáció](https://reference.aspose.com/cells/java/)

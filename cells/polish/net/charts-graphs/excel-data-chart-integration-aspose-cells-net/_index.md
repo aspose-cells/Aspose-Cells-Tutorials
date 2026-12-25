@@ -178,20 +178,20 @@ Rozważ pogłębienie wiedzy, zapoznając się z bardziej zaawansowanymi funkcja
 
 ## Sekcja FAQ
 
-1. **Jak zainstalować Aspose.Cells dla .NET?**
-   - Użyj interfejsu wiersza poleceń .NET CLI lub Menedżera pakietów, tak jak pokazano w sekcji konfiguracji.
-   
-2. **Czy mogę skorzystać z bezpłatnej wersji próbnej Aspose.Cells?**
-   - Tak, pobierz i poznaj jego funkcje bez ograniczeń.
+**Jak zainstalować Aspose.Cells dla .NET?**  
+Użyj interfejsu wiersza poleceń .NET CLI lub Menedżera pakietów, tak jak pokazano w sekcji konfiguracji.
 
-3. **Jakie typy wykresów mogę tworzyć za pomocą Aspose.Cells?**
-   - Oprócz wykresów kolumnowych można tworzyć wykresy liniowe, kołowe, punktowe i inne, korzystając z wyliczenia ChartType.
-   
-4. **Jak efektywnie obsługiwać duże zbiory danych w programie Excel, używając Aspose.Cells?**
-   - Zoptymalizuj, aktualizując tylko zmodyfikowane komórki i wykorzystując operacje wsadowe.
+**Czy mogę skorzystać z bezpłatnej wersji próbnej Aspose.Cells?**  
+Tak, pobierz i poznaj jego funkcje bez ograniczeń.
 
-5. **Co zrobić, jeśli podczas zapisywania skoroszytu wystąpią błędy?**
-   - Sprawdź, czy ścieżka do pliku jest prawidłowa i czy masz uprawnienia do zapisu w określonym katalogu.
+**Jakie typy wykresów mogę tworzyć za pomocą Aspose.Cells?**  
+Oprócz wykresów kolumnowych można tworzyć wykresy liniowe, kołowe, punktowe i inne, korzystając z wyliczenia ChartType.
+
+**Jak efektywnie obsługiwać duże zbiory danych w programie Excel, używając Aspose.Cells?**  
+Zoptymalizuj, aktualizując tylko zmodyfikowane komórki i wykorzystując operacje wsadowe.
+
+**Co zrobić, jeśli podczas zapisywania skoroszytu wystąpią błędy?**  
+Sprawdź, czy ścieżka do pliku jest prawidłowa i czy masz uprawnienia do zapisu w określonym katalogu.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/cells/net/)

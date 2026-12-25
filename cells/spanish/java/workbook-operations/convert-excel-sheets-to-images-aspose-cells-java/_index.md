@@ -188,20 +188,20 @@ Ya aprendiste a convertir hojas de Excel en imágenes con Aspose.Cells para Java
 
 ## Sección de preguntas frecuentes
 
-1. **¿Puedo utilizar Aspose.Cells sin una licencia?**
-   - Sí, pero con limitaciones. Una prueba gratuita o una licencia temporal permite acceso completo para fines de evaluación.
+**¿Puedo utilizar Aspose.Cells sin una licencia?**  
+Sí, pero con limitaciones. Una prueba gratuita o una licencia temporal permite acceso completo para fines de evaluación.
 
-2. **¿Cómo puedo manejar archivos grandes de Excel de manera eficiente?**
-   - Procese hojas de cálculo individualmente y optimice las técnicas de gestión de memoria en Java para garantizar un funcionamiento sin problemas.
+**¿Cómo puedo manejar archivos grandes de Excel de manera eficiente?**  
+Procese hojas de cálculo individualmente y optimice las técnicas de gestión de memoria en Java para garantizar un funcionamiento sin problemas.
 
-3. **¿Qué formatos de imagen admite Aspose.Cells?**
-   - Además de PNG, puedes utilizar JPEG, BMP, GIF, TIFF y más.
+**¿Qué formatos de imagen admite Aspose.Cells?**  
+Además de PNG, puedes utilizar JPEG, BMP, GIF, TIFF y más.
 
-4. **¿Es posible renderizar sólo partes específicas de una hoja?**
-   - Sí, configure el `ImageOrPrintOptions` para apuntar a rangos de celdas específicos si es necesario.
+**¿Es posible renderizar sólo partes específicas de una hoja?**  
+Sí, configure el `ImageOrPrintOptions` para apuntar a rangos de celdas específicos si es necesario.
 
-5. **¿Qué debo hacer si mis imágenes renderizadas carecen de claridad?**
-   - Aumente la configuración de resolución o verifique si hay problemas de compatibilidad con su entorno Java.
+**¿Qué debo hacer si mis imágenes renderizadas carecen de claridad?**  
+Aumente la configuración de resolución o verifique si hay problemas de compatibilidad con su entorno Java.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/cells/java/)

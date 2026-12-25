@@ -150,16 +150,21 @@ Pour aller plus loin, explorez les fonctionnalités de tri supplémentaires offe
 Prêt à améliorer vos capacités de traitement Excel ? Essayez cette solution dès aujourd'hui !
 
 ## Section FAQ
-1. **Comment trier plusieurs colonnes dans des ordres différents ?**
-   - Utilisez le `addKey` méthode plusieurs fois avec des paramètres différents pour définir chaque critère de tri.
-2. **Puis-je utiliser Aspose.Cells pour Java sans licence ?**
-   - Oui, mais il fonctionne en mode évaluation avec des limitations sur le nombre de lignes et de cellules traitées.
-3. **Quelles sont les erreurs courantes lors de la configuration d'Aspose.Cells avec Maven/Gradle ?**
-   - Assurez-vous que votre `pom.xml` ou `build.gradle` le fichier a la version correcte spécifiée pour les dépendances.
-4. **Comment appliquer une licence temporaire à mon projet ?**
-   - Téléchargez la licence temporaire à partir du [Site Web d'Aspose](https://purchase.aspose.com/temporary-license/) et utilisez le `setLicense` méthode comme indiqué dans le guide d'installation.
-5. **Est-il possible de trier les données en fonction d’autres propriétés de cellule ?**
-   - Oui, Aspose.Cells prend en charge le tri par valeurs, polices et même critères personnalisés via son API polyvalente.
+
+**Comment trier plusieurs colonnes dans des ordres différents ?**  
+Utilisez le `addKey` méthode plusieurs fois avec des paramètres différents pour définir chaque critère de tri.
+
+**Puis-je utiliser Aspose.Cells pour Java sans licence ?**  
+Oui, mais il fonctionne en mode évaluation avec des limitations sur le nombre de lignes et de cellules traitées.
+
+**Quelles sont les erreurs courantes lors de la configuration d'Aspose.Cells avec Maven/Gradle ?**  
+Assurez-vous que votre `pom.xml` ou `build.gradle` le fichier a la version correcte spécifiée pour les dépendances.
+
+**Comment appliquer une licence temporaire à mon projet ?**  
+Téléchargez la licence temporaire à partir du [Site Web d'Aspose](https://purchase.aspose.com/temporary-license/) et utilisez le `setLicense` méthode comme indiqué dans le guide d'installation.
+
+**Est-il possible de trier les données en fonction d’autres propriétés de cellule ?**  
+Oui, Aspose.Cells prend en charge le tri par valeurs, polices et même critères personnalisés via son API polyvalente.
 
 ## Ressources
 - [Documentation Java d'Aspose.Cells](https://reference.aspose.com/cells/java/)

@@ -109,16 +109,21 @@ Khi xử lý các tập dữ liệu lớn:
 Đến bây giờ, bạn hẳn đã hiểu rõ cách nhập tệp CSV có chứa công thức vào Excel bằng Aspose.Cells cho .NET. Khả năng này rất quan trọng để duy trì tính toàn vẹn và chức năng của dữ liệu khi chuyển đổi giữa các định dạng hoặc nền tảng. Để khám phá thêm những gì Aspose.Cells có thể làm, hãy cân nhắc thử nghiệm các tính năng khác như lập biểu đồ và thao tác dữ liệu nâng cao.
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể nhập tệp CSV có chứa công thức vào Excel mà không làm mất chúng không?**
-   - Có, sử dụng `HasFormula` Tùy chọn trong TxtLoadOptions đảm bảo các công thức được bảo toàn trong quá trình nhập.
-2. **Làm thế nào để xử lý các tệp CSV lớn bằng Aspose.Cells cho .NET?**
-   - Điều chỉnh cài đặt bộ nhớ và cân nhắc xử lý dữ liệu thành từng phần nếu cần để tối ưu hóa hiệu suất.
-3. **Có thể nhập tệp CSV bắt đầu từ một ô cụ thể trong Excel bằng Aspose.Cells không?**
-   - Chắc chắn, hãy sử dụng `ImportCSV` phương pháp với chỉ số hàng và cột được chỉ định để đạt được điều này.
-4. **Tôi phải làm gì nếu công thức của tôi không hoạt động sau khi nhập?**
-   - Kiểm tra lại cấu hình TxtLoadOptions và đảm bảo công thức của bạn được định dạng đúng để tương thích với Excel.
-5. **Aspose.Cells có thể xử lý các tệp CSV có ký tự phân cách khác nhau không?**
-   - Vâng, thiết lập `Separator` thuộc tính trong TxtLoadOptions để phù hợp với dấu phân cách của tệp (ví dụ: dấu chấm phẩy hoặc tab).
+
+**Tôi có thể nhập tệp CSV có chứa công thức vào Excel mà không làm mất chúng không?**  
+Có, sử dụng `HasFormula` Tùy chọn trong TxtLoadOptions đảm bảo các công thức được bảo toàn trong quá trình nhập.
+
+**Làm thế nào để xử lý các tệp CSV lớn bằng Aspose.Cells cho .NET?**  
+Điều chỉnh cài đặt bộ nhớ và cân nhắc xử lý dữ liệu thành từng phần nếu cần để tối ưu hóa hiệu suất.
+
+**Có thể nhập tệp CSV bắt đầu từ một ô cụ thể trong Excel bằng Aspose.Cells không?**  
+Chắc chắn, hãy sử dụng `ImportCSV` phương pháp với chỉ số hàng và cột được chỉ định để đạt được điều này.
+
+**Tôi phải làm gì nếu công thức của tôi không hoạt động sau khi nhập?**  
+Kiểm tra lại cấu hình TxtLoadOptions và đảm bảo công thức của bạn được định dạng đúng để tương thích với Excel.
+
+**Aspose.Cells có thể xử lý các tệp CSV có ký tự phân cách khác nhau không?**  
+Vâng, thiết lập `Separator` thuộc tính trong TxtLoadOptions để phù hợp với dấu phân cách của tệp (ví dụ: dấu chấm phẩy hoặc tab).
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/)

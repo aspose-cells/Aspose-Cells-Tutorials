@@ -155,20 +155,21 @@ Congratulations! You've learned how to use Aspose.Cells for .NET to add powerful
 **Next Steps:** Experiment with different types of conditional formats and explore the extensive documentation at [Aspose Documentation](https://reference.aspose.com/cells/net/).
 
 ## FAQ Section
-1. **How can I apply multiple conditions to one cell range?**
-   - Use additional `AddCondition()` calls for each rule within a single `FormatConditionCollection`.
 
-2. **Can conditional formatting affect performance with large datasets?**
-   - Yes, limit the number of rules and the size of cell ranges where possible.
+**How can I apply multiple conditions to one cell range?**  
+Use additional `AddCondition()` calls for each rule within a single `FormatConditionCollection`.
 
-3. **Is it possible to use Aspose.Cells without purchasing a license?**
-   - You can use a free trial or request a temporary license for evaluation purposes.
+**Can conditional formatting affect performance with large datasets?**  
+Yes, limit the number of rules and the size of cell ranges where possible.
 
-4. **What are some common errors when setting up Aspose.Cells?**
-   - Ensure all namespaces are correctly imported and the library is properly installed in your project.
+**Is it possible to use Aspose.Cells without purchasing a license?**  
+You can use a free trial or request a temporary license for evaluation purposes.
 
-5. **How do I reset conditional formatting if needed?**
-   - Remove existing rules using `sheet.ConditionalFormattings.RemoveAt(index)` or clear all with `sheet.ConditionalFormattings.Clear()`.
+**What are some common errors when setting up Aspose.Cells?**  
+Ensure all namespaces are correctly imported and the library is properly installed in your project.
+
+**How do I reset conditional formatting if needed?**  
+Remove existing rules using `sheet.ConditionalFormattings.RemoveAt(index)` or clear all with `sheet.ConditionalFormattings.Clear()`.
 
 ## Resources
 - [Aspose.Cells Documentation](https://reference.aspose.com/cells/net/)

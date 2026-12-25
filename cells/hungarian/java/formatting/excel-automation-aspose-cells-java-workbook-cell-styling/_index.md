@@ -215,9 +215,11 @@ Ebben az útmutatóban megtanultad, hogyan hozhatsz létre és konfigurálhatsz 
 
 ## GYIK szekció
 
-1. **Hogyan tudom beállítani az Aspose.Cells-t a projektemben?**
-   - Használja a Maven vagy Gradle függőségeket az ebben az útmutatóban leírtak szerint.
-2. **Teljes sorokat vagy oszlopokat is formázhatok az Aspose.Cells segítségével?**
-   - Igen, a stílusokat tartományokra is alkalmazhatja a `StyleFlag` osztály.
-3. **Milyen fájlformátumokat támogat az Aspose.Cells Java-ban?**
-   - Különböző Excel formátumokat támogat, beleértve az XLSX-et és a CSV-t.
+**Hogyan tudom beállítani az Aspose.Cells-t a projektemben?**  
+Használja a Maven vagy Gradle függőségeket az ebben az útmutatóban leírtak szerint.
+
+**Teljes sorokat vagy oszlopokat is formázhatok az Aspose.Cells segítségével?**  
+Igen, a stílusokat tartományokra is alkalmazhatja a `StyleFlag` osztály.
+
+**Milyen fájlformátumokat támogat az Aspose.Cells Java-ban?**  
+Különböző Excel formátumokat támogat, beleértve az XLSX-et és a CSV-t.

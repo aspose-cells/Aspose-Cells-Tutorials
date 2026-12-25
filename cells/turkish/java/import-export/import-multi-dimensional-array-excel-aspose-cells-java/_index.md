@@ -127,20 +127,20 @@ Bir tane indirmeyi unutmayın [ücretsiz deneme](https://releases.aspose.com/cel
 
 ## SSS Bölümü (H2)
 
-1. **S: Diziyi içe aktarırken dizideki boş değerleri nasıl işleyebilirim?**
-   - A: Aspose.Cells, karşılık gelen değer şuysa hücreleri boş bırakacaktır: `null`.
+**Diziyi içe aktarırken dizideki boş değerleri nasıl işleyebilirim?**  
+Aspose.Cells, karşılık gelen değer şuysa hücreleri boş bırakacaktır: `null`.
 
-2. **S: "Sheet1" dışındaki belirli sayfalara dizileri aktarabilir miyim?**
-   - A: Evet, herhangi bir sayfayı kullanarak oluşturun veya erişin `workbook.getWorksheets().add("SheetName")`.
+**"Sheet1" dışındaki belirli sayfalara dizileri aktarabilir miyim?**  
+Evet, herhangi bir sayfayı kullanarak oluşturun veya erişin `workbook.getWorksheets().add("SheetName")`.
 
-3. **S: Büyük veri kümelerini içe aktarırken karşılaşılan yaygın sorunlar nelerdir?**
-   - A: Bellek tüketimi sık karşılaşılan bir sorundur; JVM'niz için yeterli bellek ayırmayı sağlayın.
+**Büyük veri kümelerini içe aktarırken karşılaşılan yaygın sorunlar nelerdir?**  
+Bellek tüketimi sık karşılaşılan bir sorundur; JVM'niz için yeterli bellek ayırmayı sağlayın.
 
-4. **S: Dizilerde dize olmayan veri türleri için destek var mı?**
-   - C: Evet, Aspose.Cells tam sayılar ve tarihler gibi çeşitli veri tiplerini destekler.
+**Dizilerde dize olmayan veri türleri için destek var mı?**  
+Evet, Aspose.Cells tam sayılar ve tarihler gibi çeşitli veri tiplerini destekler.
 
-5. **S: Bir diziyi içe aktardıktan sonra hücreleri nasıl biçimlendirebilirim?**
-   - A: Şunu kullanın: `Style` içe aktarma sonrası biçimlendirmeyi uygulamak için nesne `cells.get(rowIndex, colIndex).setStyle(style)`.
+**Bir diziyi içe aktardıktan sonra hücreleri nasıl biçimlendirebilirim?**  
+Şunu kullanın: `Style` içe aktarma sonrası biçimlendirmeyi uygulamak için nesne `cells.get(rowIndex, colIndex).setStyle(style)`.
 
 ## Kaynaklar
 - [Aspose.Cells Java Belgeleri](https://reference.aspose.com/cells/java/)

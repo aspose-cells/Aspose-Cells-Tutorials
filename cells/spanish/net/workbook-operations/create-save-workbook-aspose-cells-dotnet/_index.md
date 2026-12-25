@@ -136,16 +136,21 @@ Ya aprendió a crear, personalizar y guardar un libro de Excel con Aspose.Cells 
 Para mejorar aún más sus habilidades, explore las características adicionales de Aspose.Cells, como la creación de gráficos, la importación/exportación de datos y las opciones de formato avanzadas.
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo puedo agregar varias etiquetas?**
-   - Utilice un bucle para crear y configurar cada etiqueta individualmente.
-2. **¿Puedo cambiar el formato del libro de trabajo (por ejemplo, XLSX)?**
-   - Sí, especifique el formato deseado en el método de guardado como `workbook.Save(OutputDir + "/book1.xlsx");`.
-3. **¿Qué pasa si mi libro de trabajo no se guarda correctamente?**
-   - Verifique los permisos de archivo y asegúrese de que las rutas sean correctas.
-4. **¿Cómo puedo manejar los errores durante la creación de un libro de trabajo?**
-   - Implemente bloques try-catch para gestionar excepciones con elegancia.
-5. **¿Aspose.Cells está disponible para otros lenguajes además de C#?**
-   - Sí, admite varios lenguajes compatibles con .NET.
+
+**¿Cómo puedo agregar varias etiquetas?**  
+Utilice un bucle para crear y configurar cada etiqueta individualmente.
+
+**¿Puedo cambiar el formato del libro de trabajo (por ejemplo, XLSX)?**  
+Sí, especifique el formato deseado en el método de guardado como `workbook.Save(OutputDir + "/book1.xlsx");`.
+
+**¿Qué pasa si mi libro de trabajo no se guarda correctamente?**  
+Verifique los permisos de archivo y asegúrese de que las rutas sean correctas.
+
+**¿Cómo puedo manejar los errores durante la creación de un libro de trabajo?**  
+Implemente bloques try-catch para gestionar excepciones con elegancia.
+
+**¿Aspose.Cells está disponible para otros lenguajes además de C#?**  
+Sí, admite varios lenguajes compatibles con .NET.
 
 ## Recursos
 - [Documentación de Aspose.Cells](https://reference.aspose.com/cells/net/)

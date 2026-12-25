@@ -153,16 +153,20 @@ Vi invitiamo a provare a implementare queste soluzioni nei vostri progetti! Per 
 
 ## Sezione FAQ
 
-1. **Come posso configurare Aspose.Cells per Java utilizzando altri strumenti di compilazione?**
-   - Puoi utilizzare Ivy oppure scaricare manualmente il JAR e aggiungerlo al classpath del tuo progetto.
-2. **Posso cercare formule in più fogli di lavoro contemporaneamente?**
-   - Sì, esegui un'iterazione su tutti i fogli di lavoro e applica l'operazione di ricerca a ciascuno di essi.
-3. **Cosa succede se la sintassi della formula nel mio file Excel non è corretta?**
-   - Prima di eseguire il codice, assicurati che i file Excel siano privi di errori per evitare risultati imprevisti.
-4. **Come posso gestire in modo efficiente set di dati di grandi dimensioni con Aspose.Cells?**
-   - Utilizzare le API di streaming e ottimizzare le tecniche di caricamento delle cartelle di lavoro.
-5. **È possibile trovare formule in più cartelle di lavoro?**
-   - Sì, esegui l'iterazione nella tua raccolta di cartelle di lavoro in modo simile a come elabori i fogli di lavoro.
+**Come posso configurare Aspose.Cells per Java utilizzando altri strumenti di compilazione?**  
+Puoi utilizzare Ivy oppure scaricare manualmente il JAR e aggiungerlo al classpath del tuo progetto.
+
+**Posso cercare formule in più fogli di lavoro contemporaneamente?**  
+Sì, esegui un'iterazione su tutti i fogli di lavoro e applica l'operazione di ricerca a ciascuno di essi.
+
+**Cosa succede se la sintassi della formula nel mio file Excel non è corretta?**  
+Prima di eseguire il codice, assicurati che i file Excel siano privi di errori per evitare risultati imprevisti.
+
+**Come posso gestire in modo efficiente set di dati di grandi dimensioni con Aspose.Cells?**  
+Utilizzare le API di streaming e ottimizzare le tecniche di caricamento delle cartelle di lavoro.
+
+**È possibile trovare formule in più cartelle di lavoro?**  
+Sì, esegui l'iterazione nella tua raccolta di cartelle di lavoro in modo simile a come elabori i fogli di lavoro.
 
 ## Risorse
 - [Documentazione Java di Aspose.Cells](https://reference.aspose.com/cells/java/)

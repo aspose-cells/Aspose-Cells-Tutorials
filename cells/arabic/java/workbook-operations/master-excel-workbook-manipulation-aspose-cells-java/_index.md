@@ -228,5 +228,5 @@ public class SaveWorkbook {
 
 ## قسم الأسئلة الشائعة
 
-1. **كيف أقوم بتثبيت Aspose.Cells لـ Java؟**
-   - استخدم Maven أو Gradle لتضمينه في مشروعك مباشرةً من المستودع.
+**كيف أقوم بتثبيت Aspose.Cells لـ Java؟**  
+استخدم Maven أو Gradle لتضمينه في مشروعك مباشرةً من المستودع.

@@ -109,16 +109,22 @@ Houd bij het werken met Aspose.Cells rekening met de volgende tips om de prestat
 Je beheerst nu het maken en toepassen van aangepaste stijlen met Aspose.Cells voor Java. Dit opent eindeloze mogelijkheden om je Excel-bestanden programmatisch te verbeteren, waardoor ze professioneler en gebruiksvriendelijker worden.
 De volgende stappen omvatten het verkennen van andere functies van Aspose.Cells of het integreren ervan in grotere systemen om uw workflows verder te automatiseren. Experimenteer met verschillende stijlen en configuraties om te zien wat het beste bij u past.
 ## FAQ-sectie
-1. **Welke Java-versies zijn compatibel met Aspose.Cells?**
-   - Voor optimale prestaties wordt JDK 8 of hoger aanbevolen.
-2. **Hoe kan ik de achtergrondkleur van een cel veranderen?**
-   - Gebruik `style.setForegroundColor(Color.getYourChoice());` om specifieke kleuren in te stellen.
-3. **Kan ik meerdere stijlen in één werkmap toepassen?**
-   - Ja, u kunt indien nodig verschillende stijlobjecten maken en toepassen.
-4. **Is Aspose.Cells geschikt voor grote datasets?**
-   - Absoluut, als u uw geheugen op de juiste manier beheert.
-5. **Waar kan ik ondersteuning krijgen als ik problemen ondervind?**
-   - Bezoek de [Aspose.Cells Forum](https://forum.aspose.com/c/cells/9) voor gemeenschaps- en professionele hulp.
+
+**Welke Java-versies zijn compatibel met Aspose.Cells?**  
+Voor optimale prestaties wordt JDK 8 of hoger aanbevolen.
+
+**Hoe kan ik de achtergrondkleur van een cel veranderen?**  
+Gebruik `style.setForegroundColor(Color.getYourChoice());` om specifieke kleuren in te stellen.
+
+**Kan ik meerdere stijlen in één werkmap toepassen?**  
+Ja, u kunt indien nodig verschillende stijlobjecten maken en toepassen.
+
+**Is Aspose.Cells geschikt voor grote datasets?**  
+Absoluut, als u uw geheugen op de juiste manier beheert.
+
+**Waar kan ik ondersteuning krijgen als ik problemen ondervind?**  
+Bezoek de [Aspose.Cells Forum](https://forum.aspose.com/c/cells/9) voor gemeenschaps- en professionele hulp.
+
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/cells/java/)
 - [Download Aspose.Cellen](https://releases.aspose.com/cells/java/)

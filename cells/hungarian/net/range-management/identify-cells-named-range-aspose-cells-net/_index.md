@@ -141,20 +141,20 @@ Megtanultad, hogyan azonosíthatod a cellákat egy elnevezett tartományban az A
 
 ## GYIK szekció
 
-1. **Mi az a névvel ellátott tartomány az Excelben?**  
-   Az elnevezett tartomány egy felhasználó által definiált név egy cella vagy cellacsoport számára, amely megkönnyíti a hivatkozást a képletekben és szkriptekben.
-   
-2. **Használhatom az Aspose.Cells-t .NET Core alkalmazásokkal?**  
-   Igen, az Aspose.Cells zökkenőmentesen támogatja a .NET Core/.NET 5+ alkalmazásokat.
-   
-3. **Hogyan kezelhetek nagy Excel fájlokat az Aspose.Cells segítségével?**  
-   Használjon hatékony adatkezelési gyakorlatokat, például minimalizálja a memóriahasználatot és optimalizálja a fájlok olvasását/írását.
-   
-4. **Lehetséges módosítani egy elnevezett tartomány tulajdonságait az Aspose.Cells használatával?**  
-   Igen, programozottan is létrehozhat és frissíthet elnevezett tartományokat.
-   
-5. **Hol találok további forrásokat az Aspose.Cells for .NET-tel kapcsolatban?**  
-   Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/net/) vagy a támogató fórumaikon átfogó útmutatókért és közösségi segítségért.
+**Mi az a névvel ellátott tartomány az Excelben?**  
+Az elnevezett tartomány egy felhasználó által definiált név egy cella vagy cellacsoport számára, amely megkönnyíti a hivatkozást a képletekben és szkriptekben.
+
+**Használhatom az Aspose.Cells-t .NET Core alkalmazásokkal?**  
+Igen, az Aspose.Cells zökkenőmentesen támogatja a .NET Core/.NET 5+ alkalmazásokat.
+
+**Hogyan kezelhetek nagy Excel fájlokat az Aspose.Cells segítségével?**  
+Használjon hatékony adatkezelési gyakorlatokat, például minimalizálja a memóriahasználatot és optimalizálja a fájlok olvasását/írását.
+
+**Lehetséges módosítani egy elnevezett tartomány tulajdonságait az Aspose.Cells használatával?**  
+Igen, programozottan is létrehozhat és frissíthet elnevezett tartományokat.
+
+**Hol találok további forrásokat az Aspose.Cells for .NET-tel kapcsolatban?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/net/) vagy a támogató fórumaikon átfogó útmutatókért és közösségi segítségért.
 
 ## Erőforrás
 

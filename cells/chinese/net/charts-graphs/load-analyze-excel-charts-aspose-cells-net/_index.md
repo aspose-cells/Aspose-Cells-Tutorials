@@ -142,16 +142,21 @@ for (int i = 0; i < series.Points.Count; i++)
 通过将 Aspose.Cells 与其他系统集成或深入了解其丰富的功能集，进一步探索。尝试不同类型的图表和数据集，看看您能发现哪些新见解！
 
 ## 常见问题解答部分
-1. **我可以在没有许可证的情况下使用 Aspose.Cells 吗？**
-   - 是的，但它在评估模式下运行有一定的限制。
-2. **如何处理大型 Excel 文件？**
-   - 使用高效的数据访问模式并考虑内存使用优化。
-3. **Aspose.Cells 是否与所有版本的 .NET 兼容？**
-   - 它支持多个 .NET Framework；请在官方网站上检查兼容性。
-4. **我可以使用 Aspose.Cells 操纵图表样式吗？**
-   - 是的，您可以通过 API 方法广泛地自定义图表样式。
-5. **在哪里可以找到更多示例和文档？**
-   - 访问 [Aspose 的文档](https://reference.aspose.com/cells/net/) 以获得详细的指南和代码示例。
+
+**我可以在没有许可证的情况下使用 Aspose.Cells 吗？**  
+是的，但它在评估模式下运行有一定的限制。
+
+**如何处理大型 Excel 文件？**  
+使用高效的数据访问模式并考虑内存使用优化。
+
+**Aspose.Cells 是否与所有版本的 .NET 兼容？**  
+它支持多个 .NET Framework；请在官方网站上检查兼容性。
+
+**我可以使用 Aspose.Cells 操纵图表样式吗？**  
+是的，您可以通过 API 方法广泛地自定义图表样式。
+
+**在哪里可以找到更多示例和文档？**  
+访问 [Aspose 的文档](https://reference.aspose.com/cells/net/) 以获得详细的指南和代码示例。
 
 ## 资源
 - **文档**： [Aspose.Cells .NET参考](https://reference.aspose.com/cells/net/)

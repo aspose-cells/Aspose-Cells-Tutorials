@@ -128,16 +128,21 @@ Dengan menyetel mode perhitungan rumus buku kerja Excel Anda ke manual menggunak
 **Következő lépések**: Bereksperimenlah dengan buku kerja yang berbeda dan jelajahi fitur-fitur tambahan Aspose.Cells untuk lebih mengoptimalkan proyek otomatisasi Excel Anda.
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells .NET-hez?**
-   - Ini adalah pustaka tangguh yang memungkinkan pengembang untuk membuat, memanipulasi, dan mengonversi file Excel secara terprogram tanpa perlu menginstal Microsoft Office.
-2. **Bagaimana pengaturan kalkulasi manual dapat meningkatkan kinerja?**
-   - Dengan mencegah perhitungan ulang otomatis pada setiap perubahan, ini mengurangi waktu pemrosesan dan meningkatkan efisiensi.
-3. **Bisakah saya beralih kembali ke perhitungan otomatis jika diperlukan?**
-   - Igen, beállíthatod a `CalculationMode` properti kembali ke `Automatic`.
-4. **Ingyenesen használható az Aspose.Cells?**
-   - Versi uji coba tersedia untuk keperluan pengujian. Untuk mendapatkan fitur lengkap, lisensi harus diperoleh.
-5. **Di mana saya dapat menemukan lebih banyak sumber daya tentang penggunaan Aspose.Cells untuk .NET?**
-   - Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/net/) dan jelajahi tautan lain yang disediakan dalam panduan ini untuk dukungan dan unduhan tambahan.
+
+**Mi az Aspose.Cells .NET-hez?**  
+Ini adalah pustaka tangguh yang memungkinkan pengembang untuk membuat, memanipulasi, dan mengonversi file Excel secara terprogram tanpa perlu menginstal Microsoft Office.
+
+**Bagaimana pengaturan kalkulasi manual dapat meningkatkan kinerja?**  
+Dengan mencegah perhitungan ulang otomatis pada setiap perubahan, ini mengurangi waktu pemrosesan dan meningkatkan efisiensi.
+
+**Bisakah saya beralih kembali ke perhitungan otomatis jika diperlukan?**  
+Igen, beállíthatod a `CalculationMode` properti kembali ke `Automatic`.
+
+**Ingyenesen használható az Aspose.Cells?**  
+Versi uji coba tersedia untuk keperluan pengujian. Untuk mendapatkan fitur lengkap, lisensi harus diperoleh.
+
+**Di mana saya dapat menemukan lebih banyak sumber daya tentang penggunaan Aspose.Cells untuk .NET?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/net/) dan jelajahi tautan lain yang disediakan dalam panduan ini untuk dukungan dan unduhan tambahan.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

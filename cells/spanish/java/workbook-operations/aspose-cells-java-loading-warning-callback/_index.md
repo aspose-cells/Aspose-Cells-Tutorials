@@ -120,16 +120,21 @@ Siguiendo este tutorial, aprendió a configurar y usar Aspose.Cells Java para ca
 - Explore otras funciones de Aspose.Cells como el formato o la manipulación de gráficos.
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es una devolución de llamada de advertencia en Aspose.Cells?**
-   - Es un mecanismo para capturar y gestionar advertencias que ocurren durante la carga de un archivo de Excel.
-2. **¿Puedo utilizar Aspose.Cells para Java sin comprar una licencia inmediatamente?**
-   - Sí, puedes comenzar con una prueba gratuita.
-3. **¿Cómo configuro las opciones de carga en mi proyecto?**
-   - Usar `LoadOptions` y establezca las configuraciones deseadas antes de cargar un libro de trabajo.
-4. **¿Cuáles son algunas advertencias comunes detectadas por la devolución de llamada de advertencia?**
-   - Nombres definidos duplicados, formatos de datos incorrectos, etc.
-5. **¿Es Aspose.Cells compatible con todos los IDE de Java?**
-   - Sí, se integra perfectamente con los entornos de desarrollo Java más populares como IntelliJ IDEA y Eclipse.
+
+**¿Qué es una devolución de llamada de advertencia en Aspose.Cells?**  
+Es un mecanismo para capturar y gestionar advertencias que ocurren durante la carga de un archivo de Excel.
+
+**¿Puedo utilizar Aspose.Cells para Java sin comprar una licencia inmediatamente?**  
+Sí, puedes comenzar con una prueba gratuita.
+
+**¿Cómo configuro las opciones de carga en mi proyecto?**  
+Usar `LoadOptions` y establezca las configuraciones deseadas antes de cargar un libro de trabajo.
+
+**¿Cuáles son algunas advertencias comunes detectadas por la devolución de llamada de advertencia?**  
+Nombres definidos duplicados, formatos de datos incorrectos, etc.
+
+**¿Es Aspose.Cells compatible con todos los IDE de Java?**  
+Sí, se integra perfectamente con los entornos de desarrollo Java más populares como IntelliJ IDEA y Eclipse.
 
 ## Recursos
 - **Documentación**: [Referencia de Aspose.Cells para Java](https://reference.aspose.com/cells/java/)

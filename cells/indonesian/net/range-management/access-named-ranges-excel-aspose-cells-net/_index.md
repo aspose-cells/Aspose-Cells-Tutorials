@@ -122,16 +122,21 @@ Anda kini telah menguasai cara mengakses semua rentang bernama di Excel mengguna
 - Bergabunglah dengan forum komunitas Aspose untuk berbagi wawasan dan mendapatkan dukungan.
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells .NET-hez?**
-   - Pustaka yang memungkinkan manipulasi file Excel secara terprogram menggunakan .NET.
-2. **Használhatom az Aspose.Cells-t licenc nélkül?**
-   - Ya, tetapi ada batasannya. Pertimbangkan untuk memperoleh lisensi sementara atau penuh untuk akses penuh.
-3. **Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**
-   - Optimalkan penggunaan memori dan buang objek saat tidak lagi diperlukan.
-4. **Apa saja masalah umum saat mengakses rentang bernama?**
-   - Jalur berkas yang salah atau lisensi yang hilang dapat menyebabkan kesalahan.
-5. **Az Aspose.Cells kompatibilis a .NET összes verziójával?**
-   - Ya, ini mendukung berbagai macam kerangka kerja .NET.
+
+**Mi az Aspose.Cells .NET-hez?**  
+Pustaka yang memungkinkan manipulasi file Excel secara terprogram menggunakan .NET.
+
+**Használhatom az Aspose.Cells-t licenc nélkül?**  
+Ya, tetapi ada batasannya. Pertimbangkan untuk memperoleh lisensi sementara atau penuh untuk akses penuh.
+
+**Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**  
+Optimalkan penggunaan memori dan buang objek saat tidak lagi diperlukan.
+
+**Apa saja masalah umum saat mengakses rentang bernama?**  
+Jalur berkas yang salah atau lisensi yang hilang dapat menyebabkan kesalahan.
+
+**Az Aspose.Cells kompatibilis a .NET összes verziójával?**  
+Ya, ini mendukung berbagai macam kerangka kerja .NET.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

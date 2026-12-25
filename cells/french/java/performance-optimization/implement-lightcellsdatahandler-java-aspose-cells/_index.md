@@ -179,11 +179,21 @@ Dans ce guide, vous avez appris à mettre en œuvre `LightCellsDataHandler` en J
 - Engagez-vous avec la communauté sur [Forum d'Aspose](https://forum.aspose.com/c/cells/9) pour partager des idées ou demander des conseils.
 
 ## Section FAQ
-1. **Comment gérer les erreurs lors du traitement ?** Implémentez la gestion des exceptions autour de vos blocs de code et consultez la documentation Aspose pour les codes d'erreur spécifiques.
-2. **Puis-je traiter des fichiers Excel à partir d'une base de données ?** Oui, téléchargez le fichier dans la mémoire ou le stockage sur disque avant de le charger avec Aspose.Cells.
-3. **Quels sont les avantages de l'utilisation `LightCellsDataHandler`?** Il permet un traitement efficace avec une utilisation minimale de la mémoire, idéal pour les grands ensembles de données.
-4. **Aspose.Cells est-il compatible avec tous les formats Excel ?** Oui, il prend en charge une large gamme de formats Excel, notamment XLS, XLSX, etc.
-5. **Comment puis-je étendre les fonctionnalités au-delà du comptage cellulaire de base ?** Explorez l'API Aspose.Cells pour exploiter des fonctionnalités avancées telles que le calcul de formules ou le style.
+
+**Comment gérer les erreurs lors du traitement ?**  
+Implémentez la gestion des exceptions autour de vos blocs de code et consultez la documentation Aspose pour les codes d'erreur spécifiques.
+
+**Puis-je traiter des fichiers Excel à partir d'une base de données ?**  
+Oui, téléchargez le fichier dans la mémoire ou le stockage sur disque avant de le charger avec Aspose.Cells.
+
+**Quels sont les avantages de l'utilisation `LightCellsDataHandler`?**  
+Il permet un traitement efficace avec une utilisation minimale de la mémoire, idéal pour les grands ensembles de données.
+
+**Aspose.Cells est-il compatible avec tous les formats Excel ?**  
+Oui, il prend en charge une large gamme de formats Excel, notamment XLS, XLSX, etc.
+
+**Comment puis-je étendre les fonctionnalités au-delà du comptage cellulaire de base ?**  
+Explorez l'API Aspose.Cells pour exploiter des fonctionnalités avancées telles que le calcul de formules ou le style.
 
 ## Ressources
 - [Documentation Java d'Aspose.Cells](https://reference.aspose.com/cells/java/)

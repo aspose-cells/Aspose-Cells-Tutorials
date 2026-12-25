@@ -140,20 +140,20 @@ Aspose.Cells를 사용할 때 최적의 성능을 보장하려면:
 
 ## FAQ 섹션
 
-1. **Excel 파일을 로드할 때 오류를 어떻게 처리합니까?**
-   - 파일 경로가 올바른지, 그리고 해당 파일 형식이 Aspose.Cells에서 지원되는지 확인하세요.
+**Excel 파일을 로드할 때 오류를 어떻게 처리합니까?**  
+파일 경로가 올바른지, 그리고 해당 파일 형식이 Aspose.Cells에서 지원되는지 확인하세요.
 
-2. **웹 쿼리 외에 다른 데이터 소스를 사용하여 쿼리 테이블을 수정할 수 있나요?**
-   - 네, 그들이 인정받는 한 `TableDataSourceType.QueryTable`.
+**웹 쿼리 외에 다른 데이터 소스를 사용하여 쿼리 테이블을 수정할 수 있나요?**  
+네, 그들이 인정받는 한 `TableDataSourceType.QueryTable`.
 
-3. **내 테이블에 QueryTable DataSource가 없으면 어떻게 되나요?**
-   - Excel 파일의 소스를 확인하고 쿼리 기반 소스를 사용하도록 변환합니다.
+**내 테이블에 QueryTable DataSource가 없으면 어떻게 되나요?**  
+Excel 파일의 소스를 확인하고 쿼리 기반 소스를 사용하도록 변환합니다.
 
-4. **Aspose.Cells의 여러 버전 간의 호환성을 어떻게 보장할 수 있나요?**
-   - 항상 다음을 참조하세요. [공식 문서](https://reference.aspose.com/cells/net/) 버전별 기능에 대해서.
+**Aspose.Cells의 여러 버전 간의 호환성을 어떻게 보장할 수 있나요?**  
+항상 다음을 참조하세요. [공식 문서](https://reference.aspose.com/cells/net/) 버전별 기능에 대해서.
 
-5. **Aspose.Cells for .NET을 다른 프로그래밍 언어와 함께 사용할 수 있나요?**
-   - 이 가이드에서는 C#에 중점을 두지만 Aspose.Cells에서는 Java, Python 등 다른 언어에 대한 라이브러리도 제공합니다.
+**Aspose.Cells for .NET을 다른 프로그래밍 언어와 함께 사용할 수 있나요?**  
+이 가이드에서는 C#에 중점을 두지만 Aspose.Cells에서는 Java, Python 등 다른 언어에 대한 라이브러리도 제공합니다.
 
 ## 자원
 

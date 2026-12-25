@@ -146,16 +146,21 @@ Bằng cách làm theo hướng dẫn này, bạn có thể hiển thị hiệu 
 Các bước tiếp theo có thể bao gồm tích hợp các khả năng này vào các ứng dụng lớn hơn hoặc tự động hóa quy trình tạo hình ảnh.
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để xử lý các tệp Excel lớn khi hiển thị hình ảnh?**
-   - Hãy cân nhắc xử lý từng trang tính riêng biệt để quản lý việc sử dụng bộ nhớ hiệu quả.
-2. **Tôi có thể hiển thị các ô cụ thể thay vì toàn bộ trang tính không?**
-   - Có, bạn có thể chỉ định phạm vi ô bằng cách sử dụng `SheetRender` các tùy chọn cho kết quả đầu ra có mục tiêu hơn.
-3. **Aspose.Cells hỗ trợ những định dạng hình ảnh nào?**
-   - Các định dạng như PNG, JPEG và BMP thường được sử dụng; tham khảo tài liệu để biết danh sách đầy đủ.
-4. **Làm thế nào để khắc phục lỗi kết xuất?**
-   - Kiểm tra đường dẫn tệp, đảm bảo sổ làm việc được tải đúng cách và xác thực tùy chọn kết xuất của bạn.
-5. **Có thể tự động hóa quy trình này ở chế độ hàng loạt không?**
-   - Có, bằng cách viết mã logic và sử dụng khả năng tự động hóa tác vụ của .NET.
+
+**Làm thế nào để xử lý các tệp Excel lớn khi hiển thị hình ảnh?**  
+Hãy cân nhắc xử lý từng trang tính riêng biệt để quản lý việc sử dụng bộ nhớ hiệu quả.
+
+**Tôi có thể hiển thị các ô cụ thể thay vì toàn bộ trang tính không?**  
+Có, bạn có thể chỉ định phạm vi ô bằng cách sử dụng `SheetRender` các tùy chọn cho kết quả đầu ra có mục tiêu hơn.
+
+**Aspose.Cells hỗ trợ những định dạng hình ảnh nào?**  
+Các định dạng như PNG, JPEG và BMP thường được sử dụng; tham khảo tài liệu để biết danh sách đầy đủ.
+
+**Làm thế nào để khắc phục lỗi kết xuất?**  
+Kiểm tra đường dẫn tệp, đảm bảo sổ làm việc được tải đúng cách và xác thực tùy chọn kết xuất của bạn.
+
+**Có thể tự động hóa quy trình này ở chế độ hàng loạt không?**  
+Có, bằng cách viết mã logic và sử dụng khả năng tự động hóa tác vụ của .NET.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/)

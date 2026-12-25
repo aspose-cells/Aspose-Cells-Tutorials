@@ -123,16 +123,20 @@ Esplora ulteriori funzionalità di Aspose.Cells consultando la sua documentazion
 
 ## Sezione FAQ
 
-1. **Qual è la differenza tra le istruzioni Dispose e 'using'?**
-   - `Dispose` rilascia manualmente le risorse, mentre 'using' gestisce lo smaltimento automatico al termine dell'ambito.
-2. **Posso usare Aspose.Cells senza licenza?**
-   - Sì, ma con limitazioni. Valuta la possibilità di ottenere una prova gratuita o una licenza temporanea per l'accesso completo.
-3. **In che modo la gestione delle risorse influisce sulle prestazioni?**
-   - Una gestione corretta previene perdite di memoria, garantendo il funzionamento efficiente e fluido delle applicazioni.
-4. **Quali sono i problemi più comuni nella gestione delle risorse in Aspose.Cells?**
-   - Dimenticare di eliminare manualmente gli oggetti può causare perdite di memoria; l'utilizzo delle istruzioni 'using' attenua questo rischio.
-5. **Dove posso trovare altri esempi di utilizzo di Aspose.Cells?**
-   - La documentazione ufficiale e i repository GitHub forniscono numerosi esempi di codice e casi d'uso.
+**Qual è la differenza tra le istruzioni Dispose e 'using'?**  
+`Dispose` rilascia manualmente le risorse, mentre 'using' gestisce lo smaltimento automatico al termine dell'ambito.
+
+**Posso usare Aspose.Cells senza licenza?**  
+Sì, ma con limitazioni. Valuta la possibilità di ottenere una prova gratuita o una licenza temporanea per l'accesso completo.
+
+**In che modo la gestione delle risorse influisce sulle prestazioni?**  
+Una gestione corretta previene perdite di memoria, garantendo il funzionamento efficiente e fluido delle applicazioni.
+
+**Quali sono i problemi più comuni nella gestione delle risorse in Aspose.Cells?**  
+Dimenticare di eliminare manualmente gli oggetti può causare perdite di memoria; l'utilizzo delle istruzioni 'using' attenua questo rischio.
+
+**Dove posso trovare altri esempi di utilizzo di Aspose.Cells?**  
+La documentazione ufficiale e i repository GitHub forniscono numerosi esempi di codice e casi d'uso.
 
 ## Risorse
 - [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/net/)

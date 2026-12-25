@@ -135,20 +135,20 @@ Sie haben gelernt, wie Sie ein Excel-Diagramm mit Aspose.Cells für .NET in SVG 
 
 ## FAQ-Bereich
 
-1. **Was ist SVG?**
-   - SVG steht für Scalable Vector Graphics, ein Format, das eine Skalierung von Bildern ohne Qualitätsverlust gewährleistet.
+**Was ist SVG?**  
+SVG steht für Scalable Vector Graphics, ein Format, das eine Skalierung von Bildern ohne Qualitätsverlust gewährleistet.
 
-2. **Kann ich mehrere Diagramme gleichzeitig konvertieren?**
-   - Ja, iterieren Sie durch die `Charts` Sammlung und wenden Sie die Konvertierungslogik auf jedes Diagramm an.
+**Kann ich mehrere Diagramme gleichzeitig konvertieren?**  
+Ja, iterieren Sie durch die `Charts` Sammlung und wenden Sie die Konvertierungslogik auf jedes Diagramm an.
 
-3. **Wie gehe ich mit Ausnahmen während der Konvertierung um?**
-   - Verwenden Sie Try-Catch-Blöcke um Ihren Code, um potenzielle Fehler elegant zu bewältigen.
+**Wie gehe ich mit Ausnahmen während der Konvertierung um?**  
+Verwenden Sie Try-Catch-Blöcke um Ihren Code, um potenzielle Fehler elegant zu bewältigen.
 
-4. **Ist Aspose.Cells für die kommerzielle Nutzung kostenlos?**
-   - Eine Testversion ist verfügbar, für kommerzielle Anwendungen muss jedoch eine Lizenz erworben werden.
+**Ist Aspose.Cells für die kommerzielle Nutzung kostenlos?**  
+Eine Testversion ist verfügbar, für kommerzielle Anwendungen muss jedoch eine Lizenz erworben werden.
 
-5. **In welchen anderen Formaten kann ich meine Diagramme speichern?**
-   - Aspose.Cells unterstützt verschiedene Bild- und Dokumentformate, darunter PNG, JPEG, PDF usw.
+**In welchen anderen Formaten kann ich meine Diagramme speichern?**  
+Aspose.Cells unterstützt verschiedene Bild- und Dokumentformate, darunter PNG, JPEG, PDF usw.
 
 ## Ressourcen
 

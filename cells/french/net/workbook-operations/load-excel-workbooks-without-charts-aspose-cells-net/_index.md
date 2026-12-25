@@ -133,20 +133,20 @@ Prêt à l'essayer ? Mettez en œuvre cette solution et constatez comment elle 
 
 ## Section FAQ
 
-1. **Qu'est-ce que LoadDataFilterOptions ?**
-   - Il s'agit d'une énumération qui vous permet de spécifier quelles parties du classeur doivent être chargées, comme des feuilles de calcul ou des graphiques.
-   
-2. **Puis-je charger des classeurs à partir d'une base de données à l'aide d'Aspose.Cells ?**
-   - Oui, après avoir récupéré les données en mémoire, vous pouvez utiliser Aspose.Cells pour les traiter de la même manière.
+**Qu'est-ce que LoadDataFilterOptions ?**  
+Il s'agit d'une énumération qui vous permet de spécifier quelles parties du classeur doivent être chargées, comme des feuilles de calcul ou des graphiques.
 
-3. **Comment gérer efficacement les fichiers Excel volumineux avec Aspose.Cells ?**
-   - Utiliser `LoadFilter` options pour exclure les éléments inutiles et envisager de décomposer les fichiers volumineux en fichiers plus petits si possible.
+**Puis-je charger des classeurs à partir d'une base de données à l'aide d'Aspose.Cells ?**  
+Oui, après avoir récupéré les données en mémoire, vous pouvez utiliser Aspose.Cells pour les traiter de la même manière.
 
-4. **Dans quels formats puis-je enregistrer un classeur à l'aide d'Aspose.Cells ?**
-   - Outre le format PDF, vous pouvez enregistrer des classeurs dans différents formats, notamment Excel, CSV, HTML, etc.
+**Comment gérer efficacement les fichiers Excel volumineux avec Aspose.Cells ?**  
+Utiliser `LoadFilter` options pour exclure les éléments inutiles et envisager de décomposer les fichiers volumineux en fichiers plus petits si possible.
 
-5. **Existe-t-il un support pour la manipulation de graphiques avec Aspose.Cells ?**
-   - Bien que ce didacticiel se concentre sur l’exclusion des graphiques, Aspose.Cells fournit des fonctionnalités étendues pour manipuler les données des graphiques lorsque cela est nécessaire.
+**Dans quels formats puis-je enregistrer un classeur à l'aide d'Aspose.Cells ?**  
+Outre le format PDF, vous pouvez enregistrer des classeurs dans différents formats, notamment Excel, CSV, HTML, etc.
+
+**Existe-t-il un support pour la manipulation de graphiques avec Aspose.Cells ?**  
+Bien que ce didacticiel se concentre sur l’exclusion des graphiques, Aspose.Cells fournit des fonctionnalités étendues pour manipuler les données des graphiques lorsque cela est nécessaire.
 
 ## Ressources
 

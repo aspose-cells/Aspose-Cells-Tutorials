@@ -139,20 +139,20 @@ Door deze functies van Aspose.Cells .NET met Java onder de knie te krijgen, kunt
 
 ## FAQ-sectie
 
-1. **Hoe ga ik om met uitzonderingen bij het verwijderen van een werkblad?**
-   - Omhul uw code met try-catch-blokken om fouten op een elegante manier te verwerken en informatieve berichten te bieden.
-   
-2. **Kan ik Aspose.Cells gebruiken met grote Excel-bestanden?**
-   - Ja, het geheugengebruik wordt efficiënt beheerd, maar overweeg indien nodig om zeer grote bestanden te splitsen.
+**Hoe ga ik om met uitzonderingen bij het verwijderen van een werkblad?**  
+Omhul uw code met try-catch-blokken om fouten op een elegante manier te verwerken en informatieve berichten te bieden.
 
-3. **Wat zijn de voordelen van het gebruik van bestandstromen met Aspose.Cells?**
-   - Streams maken een efficiënte verwerking van gegevens mogelijk zonder dat hele bestanden in het geheugen worden geladen. Hierdoor wordt het resourceverbruik verminderd.
-   
-4. **Is Aspose.Cells geschikt voor alle Excel-versies?**
-   - Ja, er is ondersteuning voor een breed scala aan Excel-indelingen, zodat compatibiliteit tussen verschillende versies gegarandeerd is.
+**Kan ik Aspose.Cells gebruiken met grote Excel-bestanden?**  
+Ja, het geheugengebruik wordt efficiënt beheerd, maar overweeg indien nodig om zeer grote bestanden te splitsen.
 
-5. **Hoe kan ik ondersteuning krijgen als ik problemen ondervind?**
-   - Bezoek de [Aspose-forum](https://forum.aspose.com/c/cells/9) voor gemeenschaps- en professionele ondersteuning.
+**Wat zijn de voordelen van het gebruik van bestandstromen met Aspose.Cells?**  
+Streams maken een efficiënte verwerking van gegevens mogelijk zonder dat hele bestanden in het geheugen worden geladen. Hierdoor wordt het resourceverbruik verminderd.
+
+**Is Aspose.Cells geschikt voor alle Excel-versies?**  
+Ja, er is ondersteuning voor een breed scala aan Excel-indelingen, zodat compatibiliteit tussen verschillende versies gegarandeerd is.
+
+**Hoe kan ik ondersteuning krijgen als ik problemen ondervind?**  
+Bezoek de [Aspose-forum](https://forum.aspose.com/c/cells/9) voor gemeenschaps- en professionele ondersteuning.
 
 ## Bronnen
 

@@ -99,16 +99,22 @@ Pracując z dużymi zbiorami danych w Aspose.Cells, należy wziąć pod uwagę n
 tym samouczku przyjrzeliśmy się sposobowi implementacji niestandardowych separatorów liczbowych przy użyciu Aspose.Cells for Java. Ta możliwość jest kluczowa dla zapewnienia przejrzystości i precyzji danych w różnych formatach międzynarodowych. Dzięki tym umiejętnościom możesz zwiększyć czytelność plików Excel dostosowanych do różnych preferencji regionalnych.
 Następnym krokiem może być zapoznanie się z innymi funkcjami formatowania udostępnianymi przez Aspose.Cells lub zintegrowanie ich z większymi projektami, które wymagają zaawansowanych możliwości manipulowania arkuszami kalkulacyjnymi.
 ## Sekcja FAQ
-1. **Jak zainstalować Aspose.Cells dla Java?**
-   - Dodaj zależność za pomocą Maven lub Gradle, jak pokazano w sekcji konfiguracji.
-2. **Czy mogę zmienić separatory po utworzeniu skoroszytu?**
-   - Tak, możesz ustawić niestandardowe separatory w dowolnym momencie przed zapisaniem skoroszytu.
-3. **W jakich innych formatach mogę zapisać swój skoroszyt?**
-   - Aspose.Cells obsługuje różne formaty, w tym XLSX, CSV i PDF.
-4. **Czy bezpłatna wersja próbna Aspose.Cells ma jakieś ograniczenia?**
-   - Bezpłatna wersja próbna może mieć pewne ograniczenia użytkowania. Rozważ nabycie tymczasowej licencji zapewniającej pełny dostęp na czas okresu testowego.
-5. **Jak rozwiązywać problemy z formatowaniem plików Excela?**
-   - Upewnij się, że Twoje niestandardowe ciągi formatujące są poprawne i sprawdź, czy są zgodne z ustawieniami regionalnymi oczekiwanymi przez użytkowników końcowych.
+
+**Jak zainstalować Aspose.Cells dla Java?**  
+Dodaj zależność za pomocą Maven lub Gradle, jak pokazano w sekcji konfiguracji.
+
+**Czy mogę zmienić separatory po utworzeniu skoroszytu?**  
+Tak, możesz ustawić niestandardowe separatory w dowolnym momencie przed zapisaniem skoroszytu.
+
+**W jakich innych formatach mogę zapisać swój skoroszyt?**  
+Aspose.Cells obsługuje różne formaty, w tym XLSX, CSV i PDF.
+
+**Czy bezpłatna wersja próbna Aspose.Cells ma jakieś ograniczenia?**  
+Bezpłatna wersja próbna może mieć pewne ograniczenia użytkowania. Rozważ nabycie tymczasowej licencji zapewniającej pełny dostęp na czas okresu testowego.
+
+**Jak rozwiązywać problemy z formatowaniem plików Excela?**  
+Upewnij się, że Twoje niestandardowe ciągi formatujące są poprawne i sprawdź, czy są zgodne z ustawieniami regionalnymi oczekiwanymi przez użytkowników końcowych.
+
 ## Zasoby
 Więcej informacji znajdziesz w następujących zasobach:
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/java/)

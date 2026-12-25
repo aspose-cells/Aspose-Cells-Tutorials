@@ -137,20 +137,20 @@ Próbálja ki ezeket a megoldásokat a projektjeiben még ma, hogy megőrizze az
 
 ## GYIK szekció
 
-1. **Mi az előnye a jelentős számjegyek beállításának?**
-   - A számjegyek számának tárolásával szabályozza a numerikus pontosságot, csökkentve a kerekítési hibákat és az adatinkonzisztenciákat.
+**Mi az előnye a jelentős számjegyek beállításának?**  
+A számjegyek számának tárolásával szabályozza a numerikus pontosságot, csökkentve a kerekítési hibákat és az adatinkonzisztenciákat.
 
-2. **Módosíthatom a jelentős számjegyeket egy munkafüzet létrehozása után?**
-   - Igen, `CellsHelper.SignificantDigits` a munkafüzet mentése előtt bármikor beállítható.
+**Módosíthatom a jelentős számjegyeket egy munkafüzet létrehozása után?**  
+Igen, `CellsHelper.SignificantDigits` a munkafüzet mentése előtt bármikor beállítható.
 
-3. **Hogyan kezeli hatékonyan az Aspose.Cells a nagy Excel fájlokat?**
-   - Memóriahatékony technikák alkalmazásával és a darabokban történő feldolgozás lehetővé tételével hatékonyan kezelheti az erőforrás-felhasználást.
+**Hogyan kezeli hatékonyan az Aspose.Cells a nagy Excel fájlokat?**  
+Memóriahatékony technikák alkalmazásával és a darabokban történő feldolgozás lehetővé tételével hatékonyan kezelheti az erőforrás-felhasználást.
 
-4. **Az Aspose.Cells kompatibilis az összes .NET verzióval?**
-   - Igen, a .NET keretrendszerek és a Core verziók széles skáláját támogatja.
+**Az Aspose.Cells kompatibilis az összes .NET verzióval?**  
+Igen, a .NET keretrendszerek és a Core verziók széles skáláját támogatja.
 
-5. **Hol találok további forrásokat az Aspose.Cells for .NET-tel kapcsolatban?**
-   - Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/net/) és további útmutatásért böngésszen a közösségi fórumokon.
+**Hol találok további forrásokat az Aspose.Cells for .NET-tel kapcsolatban?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/net/) és további útmutatásért böngésszen a közösségi fórumokon.
 
 ## Erőforrás
 

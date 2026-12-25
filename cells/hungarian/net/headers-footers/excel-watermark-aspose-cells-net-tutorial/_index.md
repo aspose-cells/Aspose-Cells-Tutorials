@@ -144,16 +144,21 @@ Az Aspose.Cells for .NET használatának elsajátításával vízjelek hozzáad�
 Fedezze fel a további testreszabási lehetőségeket a [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/) vagy próbálja meg ezeket a funkciókat integrálni nagyobb, robusztus dokumentumkezelést igénylő rendszerekbe.
 
 ## GYIK szekció
-1. **Hogyan tudom megváltoztatni a vízjel szövegét?**
-   - Módosítsa a második paramétert `AddTextEffect()` módszert a kívánt szöveggel.
-2. **Használhatok különböző betűtípusokat a vízjelemhez?**
-   - Igen, adjon meg bármilyen betűtípust a harmadik paraméter módosításával a `AddTextEffect()`.
-3. **Mi van, ha az Excel fájlom nagy, és lassan töltődik be?**
-   - Fontold meg a kód optimalizálását, hogy csak a munkafüzet szükséges részeit töltse be, vagy használd az Aspose.Cells-ben elérhető teljesítményhangolási lehetőségeket.
-4. **Lehetséges utólag eltávolítani a vízjelet?**
-   - Igen, törölheti az alakzatokat a munkalapgyűjteményből, ahol találhatók.
-5. **Hogyan alkalmazhatom ezt a megoldást kötegelt feldolgozásban?**
-   - Több munkafüzeten is végighaladhat, hasonló logikát alkalmazva ciklusokon vagy aszinkron feladatokon belül a hatékonyság érdekében.
+
+**Hogyan tudom megváltoztatni a vízjel szövegét?**  
+Módosítsa a második paramétert `AddTextEffect()` módszert a kívánt szöveggel.
+
+**Használhatok különböző betűtípusokat a vízjelemhez?**  
+Igen, adjon meg bármilyen betűtípust a harmadik paraméter módosításával a `AddTextEffect()`.
+
+**Mi van, ha az Excel fájlom nagy, és lassan töltődik be?**  
+Fontold meg a kód optimalizálását, hogy csak a munkafüzet szükséges részeit töltse be, vagy használd az Aspose.Cells-ben elérhető teljesítményhangolási lehetőségeket.
+
+**Lehetséges utólag eltávolítani a vízjelet?**  
+Igen, törölheti az alakzatokat a munkalapgyűjteményből, ahol találhatók.
+
+**Hogyan alkalmazhatom ezt a megoldást kötegelt feldolgozásban?**  
+Több munkafüzeten is végighaladhat, hasonló logikát alkalmazva ciklusokon vagy aszinkron feladatokon belül a hatékonyság érdekében.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

@@ -158,16 +158,22 @@ Questo tutorial ha mostrato come sfruttare Aspose.Cells per .NET per salvare car
 - Esplora altre operazioni sui file disponibili in Aspose.Cells per .NET.
 **Invito all'azione:** Prova a implementare queste soluzioni nel tuo prossimo progetto per semplificare i processi di gestione dei dati!
 ## Sezione FAQ
-1. **In quali formati posso salvare le cartelle di lavoro di Excel utilizzando Aspose.Cells?**
-   - XLS, XLSX, XLSB, ODS, PDF, HTML e SpreadsheetML.
-2. **L'utilizzo di Aspose.Cells per .NET ha un costo?**
-   - Sì, nonostante offra una prova gratuita, potrebbe essere necessario acquistare una licenza per un utilizzo prolungato.
-3. **Posso salvare cartelle di lavoro con formule complesse in questi formati?**
-   - La maggior parte dei formati conserva le formule; tuttavia, alcuni, come il PDF, non supportano gli elementi interattivi.
-4. **Come posso gestire in modo efficiente file Excel di grandi dimensioni?**
-   - Ottimizza il tuo codice utilizzando le funzionalità di Aspose.Cells progettate per migliorare le prestazioni.
-5. **Cosa devo fare se il file salvato non viene visualizzato correttamente in un formato diverso?**
-   - Verificare che tutti i dati siano compatibili con il formato di destinazione e, se necessario, modificare le impostazioni.
+
+**In quali formati posso salvare le cartelle di lavoro di Excel utilizzando Aspose.Cells?**  
+XLS, XLSX, XLSB, ODS, PDF, HTML e SpreadsheetML.
+
+**L'utilizzo di Aspose.Cells per .NET ha un costo?**  
+Sì, nonostante offra una prova gratuita, potrebbe essere necessario acquistare una licenza per un utilizzo prolungato.
+
+**Posso salvare cartelle di lavoro con formule complesse in questi formati?**  
+La maggior parte dei formati conserva le formule; tuttavia, alcuni, come il PDF, non supportano gli elementi interattivi.
+
+**Come posso gestire in modo efficiente file Excel di grandi dimensioni?**  
+Ottimizza il tuo codice utilizzando le funzionalità di Aspose.Cells progettate per migliorare le prestazioni.
+
+**Cosa devo fare se il file salvato non viene visualizzato correttamente in un formato diverso?**  
+Verificare che tutti i dati siano compatibili con il formato di destinazione e, se necessario, modificare le impostazioni.
+
 ## Risorse
 - **Documentazione:** [Documentazione di Aspose.Cells .NET](https://reference.aspose.com/cells/net/)
 - **Scaricamento:** [Rilasci di Aspose.Cells](https://releases.aspose.com/cells/net/)

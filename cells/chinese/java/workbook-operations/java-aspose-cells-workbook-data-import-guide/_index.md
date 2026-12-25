@@ -167,16 +167,21 @@ public class WorkbookDataImport {
 通过尝试不同的数据结构或将 Aspose.Cells 集成到更大的项目中以增强功能，进一步探索。
 
 ## 常见问题解答部分
-1. **什么是 Aspose.Cells？**  
-   一个用于以编程方式管理 Excel 文件的强大库，非常适合 Java 开发人员。
-2. **如何有效地处理大型数据集？**  
-   使用内存管理最佳实践并利用 Aspose.Cells 高效的数据处理功能。
-3. **我可以在不向下移动第一行的情况下导入数据吗？**  
-   是的，配置 `ImportTableOptions` 和 `setShiftFirstRowDown(false)` 以防止导入期间行移位。
-4. **使用 Aspose.Cells 是否需要付费？**  
-   虽然它具有商业性，但您可以先免费试用来评估其功能。
-5. **在哪里可以找到有关 Aspose.Cells for Java 的更多资源？**  
-   访问官方 [Aspose 文档](https://reference.aspose.com/cells/java/) 以及社区论坛来提供支持和示例。
+
+**什么是 Aspose.Cells？**  
+一个用于以编程方式管理 Excel 文件的强大库，非常适合 Java 开发人员。
+
+**如何有效地处理大型数据集？**  
+使用内存管理最佳实践并利用 Aspose.Cells 高效的数据处理功能。
+
+**我可以在不向下移动第一行的情况下导入数据吗？**  
+是的，配置 `ImportTableOptions` 和 `setShiftFirstRowDown(false)` 以防止导入期间行移位。
+
+**使用 Aspose.Cells 是否需要付费？**  
+虽然它具有商业性，但您可以先免费试用来评估其功能。
+
+**在哪里可以找到有关 Aspose.Cells for Java 的更多资源？**  
+访问官方 [Aspose 文档](https://reference.aspose.com/cells/java/) 以及社区论坛来提供支持和示例。
 
 ## 资源
 - **文档：** [Aspose.Cells 参考](https://reference.aspose.com/cells/java/)

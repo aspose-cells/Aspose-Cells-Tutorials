@@ -161,16 +161,21 @@ Hai imparato a utilizzare Aspose.Cells per .NET per gestire le tabelle pivot in 
 **Invito all'azione:** Implementa questa soluzione nel tuo prossimo progetto e trasforma i tuoi flussi di lavoro Excel!
 
 ## Sezione FAQ
-1. **Come faccio a installare Aspose.Cells per .NET?**
-   - Utilizzare il gestore pacchetti NuGet o il comando .NET CLI come descritto sopra.
-2. **Posso usare Aspose.Cells senza licenza?**
-   - Sì, inizia con una prova gratuita per valutarne le funzionalità.
-3. **Qual è la differenza tra totali generali e subtotali nelle tabelle pivot?**
-   - I totali generali forniscono un riepilogo generale per tutte le righe di dati, mentre i subtotali offrono riepiloghi a diversi livelli all'interno della gerarchia dei dati.
-4. **È possibile automatizzare le attività di Excel utilizzando Aspose.Cells?**
-   - Assolutamente sì! Aspose.Cells consente ampie funzionalità di automazione all'interno delle cartelle di lavoro di Excel.
-5. **Dove posso trovare altre risorse su Aspose.Cells?**
-   - Esplora il [documentazione ufficiale](https://reference.aspose.com/cells/net/) e forum di supporto della comunità per ulteriori indicazioni.
+
+**Come faccio a installare Aspose.Cells per .NET?**  
+Utilizzare il gestore pacchetti NuGet o il comando .NET CLI come descritto sopra.
+
+**Posso usare Aspose.Cells senza licenza?**  
+Sì, inizia con una prova gratuita per valutarne le funzionalità.
+
+**Qual è la differenza tra totali generali e subtotali nelle tabelle pivot?**  
+I totali generali forniscono un riepilogo generale per tutte le righe di dati, mentre i subtotali offrono riepiloghi a diversi livelli all'interno della gerarchia dei dati.
+
+**È possibile automatizzare le attività di Excel utilizzando Aspose.Cells?**  
+Assolutamente sì! Aspose.Cells consente ampie funzionalità di automazione all'interno delle cartelle di lavoro di Excel.
+
+**Dove posso trovare altre risorse su Aspose.Cells?**  
+Esplora il [documentazione ufficiale](https://reference.aspose.com/cells/net/) e forum di supporto della comunità per ulteriori indicazioni.
 
 ## Risorse
 - Documentazione: [Riferimento API .NET di Aspose.Cells](https://reference.aspose.com/cells/net/)

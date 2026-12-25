@@ -147,20 +147,21 @@ Bu eğitimde, Aspose.Cells for .NET kullanarak Excel'de hücre aralıklarını n
 Bir sonraki adımı atmaya hazır mısınız? Bu çözümleri bugün projelerinizde uygulamaya çalışın!
 
 ## SSS Bölümü
-1. **Aspose.Cells for .NET ne için kullanılır?**
-   - Aspose.Cells for .NET, .NET uygulamaları içerisinde Excel dosyalarını program aracılığıyla oluşturmanıza, düzenlemenize ve yönetmenize olanak tanıyan güçlü bir kütüphanedir.
 
-2. **Aspose.Cells'i ücretsiz kullanabilir miyim?**
-   - Evet, sınırlı bir süre boyunca özellikleri kısıtlama olmaksızın test etmenize olanak tanıyan ücretsiz bir deneme sürümü mevcut.
+**Aspose.Cells for .NET ne için kullanılır?**  
+Aspose.Cells for .NET, .NET uygulamaları içerisinde Excel dosyalarını program aracılığıyla oluşturmanıza, düzenlemenize ve yönetmenize olanak tanıyan güçlü bir kütüphanedir.
 
-3. **Excel dosyasındaki hücre aralığına C# kullanarak nasıl isim verebilirim?**
-   - Kullanın `CreateRange` hücre aralığınızı tanımlama ve ona bir ad atama yöntemi `Name` mülk.
+**Aspose.Cells'i ücretsiz kullanabilir miyim?**  
+Evet, sınırlı bir süre boyunca özellikleri kısıtlama olmaksızın test etmenize olanak tanıyan ücretsiz bir deneme sürümü mevcut.
 
-4. **Aspose.Cells ile ilgili sorunlarla karşılaşırsam destek alabileceğim bir yer var mı?**
-   - Evet, herhangi bir sorunuz veya sorun giderme ihtiyacınız için topluluk forumlarına ve resmi desteğe erişebilirsiniz.
+**Excel dosyasındaki hücre aralığına C# kullanarak nasıl isim verebilirim?**  
+Kullanın `CreateRange` hücre aralığınızı tanımlama ve ona bir ad atama yöntemi `Name` mülk.
 
-5. **Aspose.Cells diğer sistemlerle nasıl entegre olur?**
-   - Aspose.Cells, .NET uygulamalarına entegre edilebilir ve Excel dosyaları ile yazılım çözümleriniz arasında sorunsuz bir şekilde veri alışverişine olanak tanır.
+**Aspose.Cells ile ilgili sorunlarla karşılaşırsam destek alabileceğim bir yer var mı?**  
+Evet, herhangi bir sorunuz veya sorun giderme ihtiyacınız için topluluk forumlarına ve resmi desteğe erişebilirsiniz.
+
+**Aspose.Cells diğer sistemlerle nasıl entegre olur?**  
+Aspose.Cells, .NET uygulamalarına entegre edilebilir ve Excel dosyaları ile yazılım çözümleriniz arasında sorunsuz bir şekilde veri alışverişine olanak tanır.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/)

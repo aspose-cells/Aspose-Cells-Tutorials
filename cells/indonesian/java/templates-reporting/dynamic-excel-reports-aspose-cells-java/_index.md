@@ -148,20 +148,20 @@ Siap menerapkan apa yang telah Anda pelajari? Mulailah membuat laporan dinamis h
 
 ## GYIK szekció
 
-1. **Bagaimana cara mengelola dependensi saat menggunakan Aspose.Cells untuk Java?**
-   - Gunakan Maven atau Gradle untuk menangani dependensi pustaka secara efisien.
+**Bagaimana cara mengelola dependensi saat menggunakan Aspose.Cells untuk Java?**  
+Gunakan Maven atau Gradle untuk menangani dependensi pustaka secara efisien.
 
-2. **Apa yang harus saya lakukan jika rumus rentang nama saya tidak berfungsi?**
-   - Periksa ulang referensi sel dan nama lembar dalam rumus Anda.
+**Apa yang harus saya lakukan jika rumus rentang nama saya tidak berfungsi?**  
+Periksa ulang referensi sel dan nama lembar dalam rumus Anda.
 
-3. **Képes az Aspose.Cells nagy Excel fájlokat kezelni?**
-   - Ya, dengan manajemen memori yang tepat dan praktik pengkodean yang efisien.
+**Képes az Aspose.Cells nagy Excel fájlokat kezelni?**  
+Ya, dengan manajemen memori yang tepat dan praktik pengkodean yang efisien.
 
-4. **Apakah mungkin menggunakan Aspose.Cells secara gratis?**
-   - Anda dapat mengunduh versi uji coba atau mendapatkan lisensi sementara untuk tujuan evaluasi.
+**Apakah mungkin menggunakan Aspose.Cells secara gratis?**  
+Anda dapat mengunduh versi uji coba atau mendapatkan lisensi sementara untuk tujuan evaluasi.
 
-5. **Di mana saya dapat menemukan lebih banyak sumber daya tentang penggunaan Aspose.Cells?**
-   - Kunjungi dokumentasi resmi dan forum dukungan di [Aspose dokumentáció](https://reference.aspose.com/cells/java/).
+**Di mana saya dapat menemukan lebih banyak sumber daya tentang penggunaan Aspose.Cells?**  
+Kunjungi dokumentasi resmi dan forum dukungan di [Aspose dokumentáció](https://reference.aspose.com/cells/java/).
 
 ## Erőforrás
 - **Dokumentáció:** [Kunjungi di sini](https://reference.aspose.com/cells/java/)

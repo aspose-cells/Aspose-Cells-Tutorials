@@ -145,16 +145,21 @@ Jelajahi lebih banyak fitur Aspose.Cells seperti impor/ekspor data atau pemforma
 Terapkan solusi ini dalam proyek Anda berikutnya dan rasakan kekuatan Aspose.Cells untuk .NET!
 
 ## GYIK szekció
-1. **Bagaimana cara memperbarui gambar tertaut yang ada?**
-   - Ubah URL gambar menggunakan `AddLinkedPicture` dengan alamat baru.
-2. **Bisakah saya menautkan ke alamat web pribadi?**
-   - Ya, selama aplikasi Anda memiliki hak akses.
-3. **Apa saja masalah umum saat menautkan gambar?**
-   - URL yang salah atau pembatasan jaringan dapat mencegah pemuatan gambar.
-4. **Bagaimana gambar yang ditautkan memengaruhi ukuran file?**
-   - Gambar yang ditautkan tidak menambah ukuran file Excel karena tidak tertanam.
-5. **Bisakah Aspose.Cells menangani format gambar yang berbeda?**
-   - Ya, ini mendukung format ramah web seperti JPEG dan PNG.
+
+**Bagaimana cara memperbarui gambar tertaut yang ada?**  
+Ubah URL gambar menggunakan `AddLinkedPicture` dengan alamat baru.
+
+**Bisakah saya menautkan ke alamat web pribadi?**  
+Ya, selama aplikasi Anda memiliki hak akses.
+
+**Apa saja masalah umum saat menautkan gambar?**  
+URL yang salah atau pembatasan jaringan dapat mencegah pemuatan gambar.
+
+**Bagaimana gambar yang ditautkan memengaruhi ukuran file?**  
+Gambar yang ditautkan tidak menambah ukuran file Excel karena tidak tertanam.
+
+**Bisakah Aspose.Cells menangani format gambar yang berbeda?**  
+Ya, ini mendukung format ramah web seperti JPEG dan PNG.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Cells .NET dokumentációhoz](https://reference.aspose.com/cells/net/)

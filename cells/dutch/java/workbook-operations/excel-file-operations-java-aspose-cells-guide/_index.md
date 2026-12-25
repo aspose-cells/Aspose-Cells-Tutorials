@@ -173,16 +173,20 @@ In deze tutorial heb je geleerd hoe je een Excel-werkmap laadt met Aspose.Cells 
 
 ## FAQ-sectie
 
-1. **Hoe werk ik met grote Excel-bestanden met Aspose.Cells?**
-   - Gebruik efficiënte geheugenbeheertechnieken en optimaliseer lees-/schrijfbewerkingen.
-2. **Kan ik een bestaand Excel-bestand wijzigen met Aspose.Cells Java?**
-   - Ja, u kunt het bestand laden, wijzigingen aanbrengen en het vervolgens probleemloos weer op schijf opslaan.
-3. **Wat zijn de systeemvereisten voor het uitvoeren van Aspose.Cells Java?**
-   - Een JDK-versie 8 of hoger wordt aanbevolen in combinatie met de IDE van uw keuze.
-4. **Is er een manier om fouten tijdens het laden van een werkmap te verwerken?**
-   - Implementeer uitzonderingsverwerking in uw code om problemen effectief op te sporen en te beheren.
-5. **Hoe kan ik controleren of een benoemd bereik externe links heeft?**
-   - Gebruik de `getReferredAreas(true)` methode en inspecteer elk `ReferredArea` voor externe links.
+**Hoe werk ik met grote Excel-bestanden met Aspose.Cells?**  
+Gebruik efficiënte geheugenbeheertechnieken en optimaliseer lees-/schrijfbewerkingen.
+
+**Kan ik een bestaand Excel-bestand wijzigen met Aspose.Cells Java?**  
+Ja, u kunt het bestand laden, wijzigingen aanbrengen en het vervolgens probleemloos weer op schijf opslaan.
+
+**Wat zijn de systeemvereisten voor het uitvoeren van Aspose.Cells Java?**  
+Een JDK-versie 8 of hoger wordt aanbevolen in combinatie met de IDE van uw keuze.
+
+**Is er een manier om fouten tijdens het laden van een werkmap te verwerken?**  
+Implementeer uitzonderingsverwerking in uw code om problemen effectief op te sporen en te beheren.
+
+**Hoe kan ik controleren of een benoemd bereik externe links heeft?**  
+Gebruik de `getReferredAreas(true)` methode en inspecteer elk `ReferredArea` voor externe links.
 
 ## Bronnen
 - [Aspose.Cells-documentatie](https://reference.aspose.com/cells/java)

@@ -109,16 +109,22 @@ Khi làm việc với Aspose.Cells, hãy cân nhắc những mẹo sau để t�
 Bây giờ bạn đã thành thạo việc tạo và áp dụng các kiểu tùy chỉnh bằng Aspose.Cells for Java. Điều này mở ra vô số khả năng để cải thiện các tệp Excel của bạn theo chương trình, giúp chúng trở nên chuyên nghiệp và thân thiện hơn với người dùng.
 Các bước tiếp theo bao gồm khám phá các tính năng khác của Aspose.Cells hoặc tích hợp nó vào các hệ thống lớn hơn để tự động hóa quy trình làm việc của bạn hơn nữa. Thử nghiệm với các kiểu và cấu hình khác nhau để xem kiểu nào phù hợp nhất với nhu cầu của bạn.
 ## Phần Câu hỏi thường gặp
-1. **Phiên bản Java nào tương thích với Aspose.Cells?**
-   - Nên sử dụng JDK 8 trở lên để có hiệu suất tối ưu.
-2. **Làm thế nào để thay đổi màu nền của ô?**
-   - Sử dụng `style.setForegroundColor(Color.getYourChoice());` để thiết lập màu sắc cụ thể.
-3. **Tôi có thể áp dụng nhiều kiểu trong một bảng tính không?**
-   - Có, bạn có thể tạo và áp dụng nhiều kiểu đối tượng khác nhau tùy theo nhu cầu.
-4. **Aspose.Cells có phù hợp với các tập dữ liệu lớn không?**
-   - Chắc chắn rồi, nếu có biện pháp quản lý trí nhớ phù hợp.
-5. **Tôi có thể nhận được hỗ trợ ở đâu nếu gặp vấn đề?**
-   - Ghé thăm [Diễn đàn Aspose.Cells](https://forum.aspose.com/c/cells/9) để được cộng đồng và chuyên gia hỗ trợ.
+
+**Phiên bản Java nào tương thích với Aspose.Cells?**  
+Nên sử dụng JDK 8 trở lên để có hiệu suất tối ưu.
+
+**Làm thế nào để thay đổi màu nền của ô?**  
+Sử dụng `style.setForegroundColor(Color.getYourChoice());` để thiết lập màu sắc cụ thể.
+
+**Tôi có thể áp dụng nhiều kiểu trong một bảng tính không?**  
+Có, bạn có thể tạo và áp dụng nhiều kiểu đối tượng khác nhau tùy theo nhu cầu.
+
+**Aspose.Cells có phù hợp với các tập dữ liệu lớn không?**  
+Chắc chắn rồi, nếu có biện pháp quản lý trí nhớ phù hợp.
+
+**Tôi có thể nhận được hỗ trợ ở đâu nếu gặp vấn đề?**  
+Ghé thăm [Diễn đàn Aspose.Cells](https://forum.aspose.com/c/cells/9) để được cộng đồng và chuyên gia hỗ trợ.
+
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/cells/java/)
 - [Tải xuống Aspose.Cells](https://releases.aspose.com/cells/java/)

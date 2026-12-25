@@ -110,16 +110,22 @@ workbook.save(outDir + "/CustomizingThemes_out.xlsx");
 在本教程中，您学习了如何使用 Java 在 Aspose.Cells 中实现自定义主题颜色。按照这些步骤，您可以创建符合您需求的、外观精美的 Excel 报表。如需进一步探索，您可以尝试不同的颜色组合，或将 Aspose.Cells 集成到更大规模的数据处理工作流程中。
 **后续步骤：** 探索 [Aspose 文档](https://reference.aspose.com/cells/java/) 了解 Aspose.Cells 的更多高级特性和功能。
 ## 常见问题解答部分
-1. **如何为新项目设置 Aspose.Cells？**
-   - 使用 Maven 或 Gradle 来包含依赖项，然后初始化你的 `Workbook` 如本教程中所示的对象。
-2. **我可以在多个工作簿中使用自定义主题吗？**
-   - 是的，一旦定义，您就可以将自定义主题数组应用于任何工作簿实例。
-3. **如果我的颜色显示不正确，我该怎么办？**
-   - 确保颜色分配与 Aspose.Cells 文档指定的主题元素位置相匹配。
-4. **我可以定义的自定义主题数量有限制吗？**
-   - 虽然您可以创建许多主题，但在应用程序中有效地管理它们对于性能至关重要。
-5. **如果需要的话，我可以在哪里找到更多资源或支持？**
-   - 访问 [Aspose 支持](https://forum.aspose.com/c/cells/9) 寻求帮助和额外资源，如文档和社区论坛。
+
+**如何为新项目设置 Aspose.Cells？**  
+使用 Maven 或 Gradle 来包含依赖项，然后初始化你的 `Workbook` 如本教程中所示的对象。
+
+**我可以在多个工作簿中使用自定义主题吗？**  
+是的，一旦定义，您就可以将自定义主题数组应用于任何工作簿实例。
+
+**如果我的颜色显示不正确，我该怎么办？**  
+确保颜色分配与 Aspose.Cells 文档指定的主题元素位置相匹配。
+
+**我可以定义的自定义主题数量有限制吗？**  
+虽然您可以创建许多主题，但在应用程序中有效地管理它们对于性能至关重要。
+
+**如果需要的话，我可以在哪里找到更多资源或支持？**  
+访问 [Aspose 支持](https://forum.aspose.com/c/cells/9) 寻求帮助和额外资源，如文档和社区论坛。
+
 ## 资源
 - 文档： [Aspose.Cells Java参考](https://reference.aspose.com/cells/java/)
 - 下载 Aspose.Cells： [发布页面](https://releases.aspose.com/cells/java/)

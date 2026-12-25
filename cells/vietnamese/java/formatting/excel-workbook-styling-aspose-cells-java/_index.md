@@ -151,20 +151,21 @@ Trong hướng dẫn này, chúng tôi đã khám phá cách sử dụng Aspose.
 **Các bước tiếp theo**:Hãy thử triển khai các tính năng này vào một dự án thực tế hoặc thử nghiệm các tùy chọn kiểu dáng bổ sung có sẵn trong Aspose.Cells.
 
 ## Phần Câu hỏi thường gặp
-1. **Công dụng chính của Aspose.Cells cho Java là gì?**
-   - Nó được sử dụng để tạo, chỉnh sửa và định dạng các tệp Excel theo chương trình.
 
-2. **Tôi có thể áp dụng kiểu cho toàn bộ trang tính không?**
-   - Có, bạn có thể áp dụng kiểu cho các phạm vi cụ thể hoặc toàn bộ trang tính.
+**Công dụng chính của Aspose.Cells cho Java là gì?**  
+Nó được sử dụng để tạo, chỉnh sửa và định dạng các tệp Excel theo chương trình.
 
-3. **Làm thế nào để xử lý các tập dữ liệu lớn bằng Aspose.Cells?**
-   - Tối ưu hóa bằng cách quản lý dữ liệu thành từng phần và sử dụng các biện pháp quản lý bộ nhớ hiệu quả.
+**Tôi có thể áp dụng kiểu cho toàn bộ trang tính không?**  
+Có, bạn có thể áp dụng kiểu cho các phạm vi cụ thể hoặc toàn bộ trang tính.
 
-4. **Có thể xuất các tệp Excel có kiểu dáng sang các định dạng khác không?**
-   - Aspose.Cells hỗ trợ xuất sang nhiều định dạng tệp khác nhau như PDF, CSV, v.v.
+**Làm thế nào để xử lý các tập dữ liệu lớn bằng Aspose.Cells?**  
+Tối ưu hóa bằng cách quản lý dữ liệu thành từng phần và sử dụng các biện pháp quản lý bộ nhớ hiệu quả.
 
-5. **Một số vấn đề thường gặp khi tạo kiểu cho ô là gì?**
-   - Đảm bảo các kiểu được cấu hình đúng với các thuộc tính hợp lệ và đường viền/kiểu không chồng chéo lên nhau một cách bất ngờ.
+**Có thể xuất các tệp Excel có kiểu dáng sang các định dạng khác không?**  
+Aspose.Cells hỗ trợ xuất sang nhiều định dạng tệp khác nhau như PDF, CSV, v.v.
+
+**Một số vấn đề thường gặp khi tạo kiểu cho ô là gì?**  
+Đảm bảo các kiểu được cấu hình đúng với các thuộc tính hợp lệ và đường viền/kiểu không chồng chéo lên nhau một cách bất ngờ.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu tham khảo Java Aspose.Cells](https://reference.aspose.com/cells/java/)

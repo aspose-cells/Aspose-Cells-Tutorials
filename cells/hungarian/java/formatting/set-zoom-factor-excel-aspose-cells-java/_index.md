@@ -115,20 +115,21 @@ Megtanultad, hogyan állíthatod be egy munkalap nagyítási tényezőjét az As
 A következő lépések magukban foglalhatják a bonyolultabb Excel-manipulációk feltárását vagy a jelentéskészítési folyamatok automatizálását.
 
 ## GYIK szekció
-1. **Mi a maximális nagyítási szint, amit az Aspose.Cells-ben beállíthatok?**
-   - Nagyítási tényezőként bármilyen 10 és 400 közötti egész értéket beállíthat.
 
-2. **Módosíthatom egyszerre több munkalap nagyítását?**
-   - Igen, ismételje át a `WorksheetCollection` a módosítások alkalmazásához az összes munkalapon.
+**Mi a maximális nagyítási szint, amit az Aspose.Cells-ben beállíthatok?**  
+Nagyítási tényezőként bármilyen 10 és 400 közötti egész értéket beállíthat.
 
-3. **Lehetséges programozottan visszaállítani az alapértelmezett nagyítási szintet?**
-   - nagyítási tényező 100-ra való visszaállítása visszaállítja az alapértelmezett nézetet.
+**Módosíthatom egyszerre több munkalap nagyítását?**  
+Igen, ismételje át a `WorksheetCollection` a módosítások alkalmazásához az összes munkalapon.
 
-4. **Hogyan kezeli az Aspose.Cells a nagy Excel fájlokat teljesítmény szempontjából?**
-   - Teljesítményre van optimalizálva, de ha lehetséges, érdemes a nagyon nagy munkafüzeteket kisebbekre bontani.
+**Lehetséges programozottan visszaállítani az alapértelmezett nagyítási szintet?**  
+nagyítási tényező 100-ra való visszaállítása visszaállítja az alapértelmezett nézetet.
 
-5. **Használhatom ezt a funkciót más, az Aspose.Cells által támogatott programozási nyelvekkel?**
-   - Igen, hasonló funkciók léteznek a .NET és az Aspose.Cells által támogatott más platformok esetében is.
+**Hogyan kezeli az Aspose.Cells a nagy Excel fájlokat teljesítmény szempontjából?**  
+Teljesítményre van optimalizálva, de ha lehetséges, érdemes a nagyon nagy munkafüzeteket kisebbekre bontani.
+
+**Használhatom ezt a funkciót más, az Aspose.Cells által támogatott programozási nyelvekkel?**  
+Igen, hasonló funkciók léteznek a .NET és az Aspose.Cells által támogatott más platformok esetében is.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Cells Java dokumentáció](https://reference.aspose.com/cells/java/)

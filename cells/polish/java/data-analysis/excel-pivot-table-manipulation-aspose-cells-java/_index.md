@@ -189,15 +189,19 @@ Gotowy na głębsze nurkowanie? Odwiedź [Dokumentacja Aspose](https://reference
 
 ## Sekcja FAQ
 
-1. **Jak wczytać plik Excela nie określając jego ścieżki?**
-   - Zamiast bezpośrednich ścieżek do plików używaj strumieni lub adresów URL.
-2. **Czy Aspose.Cells może wydajnie obsługiwać bardzo duże pliki Excela?**
-   - Tak, jest on zoptymalizowany pod kątem wydajności w przypadku dużych zbiorów danych, ale należy wziąć pod uwagę najlepsze praktyki zarządzania pamięcią.
-3. **Jakie są najczęstsze pułapki przy konfigurowaniu tabel przestawnych?**
-   - Upewnij się, że indeksy pól odpowiadają strukturze danych i unikaj ustawiania opcji kolidujących (np. sortowania i filtrowania w tym samym polu).
-4. **Jak rozwiązać błędy licencji w Aspose.Cells?**
-   - Sprawdź dokładnie ścieżkę do pliku licencji lub skontaktuj się z pomocą techniczną Aspose, aby uzyskać pomoc.
-5. **Czy mogę używać Aspose.Cells z innymi frameworkami Java, takimi jak Spring Boot?**
-   - Oczywiście! Dobrze integruje się z różnymi środowiskami i frameworkami Java.
+**Jak wczytać plik Excela nie określając jego ścieżki?**  
+Zamiast bezpośrednich ścieżek do plików używaj strumieni lub adresów URL.
+
+**Czy Aspose.Cells może wydajnie obsługiwać bardzo duże pliki Excela?**  
+Tak, jest on zoptymalizowany pod kątem wydajności w przypadku dużych zbiorów danych, ale należy wziąć pod uwagę najlepsze praktyki zarządzania pamięcią.
+
+**Jakie są najczęstsze pułapki przy konfigurowaniu tabel przestawnych?**  
+Upewnij się, że indeksy pól odpowiadają strukturze danych i unikaj ustawiania opcji kolidujących (np. sortowania i filtrowania w tym samym polu).
+
+**Jak rozwiązać błędy licencji w Aspose.Cells?**  
+Sprawdź dokładnie ścieżkę do pliku licencji lub skontaktuj się z pomocą techniczną Aspose, aby uzyskać pomoc.
+
+**Czy mogę używać Aspose.Cells z innymi frameworkami Java, takimi jak Spring Boot?**  
+Oczywiście! Dobrze integruje się z różnymi środowiskami i frameworkami Java.
 
 Dowiedz się więcej na [Oficjalne zasoby Aspose](https://releases.aspose.com/cells/java/) a jeśli potrzebujesz pomocy, nie wahaj się zapytać społeczności na ich stronie [forum wsparcia](https://forum.aspose.com/c/cells/9). Miłego kodowania!

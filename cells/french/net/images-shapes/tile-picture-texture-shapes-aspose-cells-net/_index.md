@@ -126,16 +126,21 @@ Dans ce tutoriel, nous avons découvert comment utiliser Aspose.Cells pour .NET 
 **Appel à l'action :** Essayez d’implémenter cette solution dans votre prochain projet pour voir comment elle transforme vos rapports Excel !
 
 ## Section FAQ
-1. **Quelle est l’utilité principale du carrelage d’une image comme texture ?**
-   - Pour améliorer l’attrait visuel et la reconnaissance de la marque en répétant des motifs à l’intérieur des formes.
-2. **Puis-je utiliser n’importe quel format d’image pour les textures ?**
-   - Oui, Aspose.Cells prend en charge divers formats tels que PNG, JPEG, BMP, etc., avec prise en charge de la transparence dans les PNG.
-3. **Comment gérer efficacement les fichiers Excel volumineux ?**
-   - Utilisez des fonctionnalités telles que les paramètres d’optimisation de la mémoire et le traitement par lots pour gérer efficacement l’utilisation des ressources.
-4. **Quelles sont les options de licence pour Aspose.Cells ?**
-   - Les options incluent un essai gratuit, une licence temporaire pour les tests ou l'achat d'une licence complète pour une utilisation en production.
-5. **Où puis-je trouver plus de ressources sur Aspose.Cells ?**
-   - Visitez le [Documentation Aspose](https://reference.aspose.com/cells/net/) et des forums communautaires pour des guides détaillés et une assistance.
+
+**Quelle est l’utilité principale du carrelage d’une image comme texture ?**  
+Pour améliorer l’attrait visuel et la reconnaissance de la marque en répétant des motifs à l’intérieur des formes.
+
+**Puis-je utiliser n’importe quel format d’image pour les textures ?**  
+Oui, Aspose.Cells prend en charge divers formats tels que PNG, JPEG, BMP, etc., avec prise en charge de la transparence dans les PNG.
+
+**Comment gérer efficacement les fichiers Excel volumineux ?**  
+Utilisez des fonctionnalités telles que les paramètres d’optimisation de la mémoire et le traitement par lots pour gérer efficacement l’utilisation des ressources.
+
+**Quelles sont les options de licence pour Aspose.Cells ?**  
+Les options incluent un essai gratuit, une licence temporaire pour les tests ou l'achat d'une licence complète pour une utilisation en production.
+
+**Où puis-je trouver plus de ressources sur Aspose.Cells ?**  
+Visitez le [Documentation Aspose](https://reference.aspose.com/cells/net/) et des forums communautaires pour des guides détaillés et une assistance.
 
 ## Ressources
 - **Documentation:** [Référence Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

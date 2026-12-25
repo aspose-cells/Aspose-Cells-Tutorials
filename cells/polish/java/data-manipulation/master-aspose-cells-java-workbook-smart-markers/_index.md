@@ -135,16 +135,21 @@ Gratulacje! Opanowałeś konfigurowanie skoroszytu Aspose.Cells, przetwarzanie i
 Gotowy, aby przenieść swoje możliwości obsługi programu Excel na wyższy poziom? Spróbuj wdrożyć te techniki w swoich projektach już dziś!
 
 ## Sekcja FAQ
-1. **Czym jest inteligentny znacznik?**
-   - Inteligentne znaczniki to symbole zastępcze w pliku Excel, które można dynamicznie zastępować rzeczywistymi danymi w trakcie przetwarzania.
-2. **Jak obsługiwać duże zbiory danych za pomocą Aspose.Cells?**
-   - Przetwarzaj dane w mniejszych porcjach i wykorzystuj efektywne metody zarządzania pamięcią.
-3. **Czy mogę używać Aspose.Cells w projektach komercyjnych?**
-   - Tak, ale będziesz musiał zakupić licencję dla środowisk produkcyjnych.
-4. **Co się stanie, jeśli skoroszyt nie zostanie zapisany?**
-   - Upewnij się, że ścieżka wyjściowa jest prawidłowa i sprawdź uprawnienia pliku.
-5. **Czy są obsługiwane inne formaty plików oprócz Excela?**
-   - Aspose.Cells obsługuje różne formaty arkuszy kalkulacyjnych, w tym XLSX, XLSB, CSV itp.
+
+**Czym jest inteligentny znacznik?**  
+Inteligentne znaczniki to symbole zastępcze w pliku Excel, które można dynamicznie zastępować rzeczywistymi danymi w trakcie przetwarzania.
+
+**Jak obsługiwać duże zbiory danych za pomocą Aspose.Cells?**  
+Przetwarzaj dane w mniejszych porcjach i wykorzystuj efektywne metody zarządzania pamięcią.
+
+**Czy mogę używać Aspose.Cells w projektach komercyjnych?**  
+Tak, ale będziesz musiał zakupić licencję dla środowisk produkcyjnych.
+
+**Co się stanie, jeśli skoroszyt nie zostanie zapisany?**  
+Upewnij się, że ścieżka wyjściowa jest prawidłowa i sprawdź uprawnienia pliku.
+
+**Czy są obsługiwane inne formaty plików oprócz Excela?**  
+Aspose.Cells obsługuje różne formaty arkuszy kalkulacyjnych, w tym XLSX, XLSB, CSV itp.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/cells/java/)

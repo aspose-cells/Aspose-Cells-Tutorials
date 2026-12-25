@@ -147,16 +147,21 @@ Nu vet du hur du använder Aspose.Cells för Java för att ta bort tomma rader f
 Experimentera med andra funktioner som att formatera celler eller sammanfoga ark. Kolla in [Aspose-dokumentation](https://reference.aspose.com/cells/java/) för ytterligare metoder och funktioner.
 
 ## FAQ-sektion
-1. **Vad är Aspose.Cells för Java?**
-   Ett kraftfullt bibliotek som låter dig arbeta med Excel-filer programmatiskt i Java.
-2. **Hur hanterar jag stora datamängder effektivt?**
-   Använd minneshanteringsmetoder och överväg att bearbeta data i bitar.
-3. **Kan jag använda den här koden med andra kalkylbladsformat som CSV?**
-   Ja, Aspose.Cells stöder olika format, inklusive XLSX, XLS och CSV.
-4. **Vad ska jag göra om biblioteket inte fungerar som förväntat?**
-   Dubbelkolla din miljökonfiguration och se till att du använder kompatibla versioner av beroenden.
-5. **Finns det begränsningar för att ta bort tomma rader med den här metoden?**
-   Den primära begränsningen är prestanda; mycket stora filer kan kräva optimeringsstrategier.
+
+**Vad är Aspose.Cells för Java?**  
+Ett kraftfullt bibliotek som låter dig arbeta med Excel-filer programmatiskt i Java.
+
+**Hur hanterar jag stora datamängder effektivt?**  
+Använd minneshanteringsmetoder och överväg att bearbeta data i bitar.
+
+**Kan jag använda den här koden med andra kalkylbladsformat som CSV?**  
+Ja, Aspose.Cells stöder olika format, inklusive XLSX, XLS och CSV.
+
+**Vad ska jag göra om biblioteket inte fungerar som förväntat?**  
+Dubbelkolla din miljökonfiguration och se till att du använder kompatibla versioner av beroenden.
+
+**Finns det begränsningar för att ta bort tomma rader med den här metoden?**  
+Den primära begränsningen är prestanda; mycket stora filer kan kräva optimeringsstrategier.
 
 ## Resurser
 - [Aspose.Cells för Java-dokumentation](https://reference.aspose.com/cells/java/)

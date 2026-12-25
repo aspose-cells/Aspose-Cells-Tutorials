@@ -113,16 +113,20 @@ Pronto para se aprofundar? Implemente esta solução no seu próximo projeto e e
 
 ## Seção de perguntas frequentes
 
-1. **Como lidar com arquivos grandes do Excel de forma eficiente?**
-   - Use fluxos para gerenciar o uso de memória de forma eficaz ao processar arquivos grandes.
-2. **Posso usar o Aspose.Cells para projetos comerciais?**
-   - Sim, mas você precisará de uma licença adquirida para obter todos os recursos em aplicativos comerciais.
-3. **Quais são os benefícios de usar fluxos com Aspose.Cells?**
-   - Os fluxos permitem o manuseio eficiente de arquivos sem carregar todo o conteúdo na memória de uma só vez.
-4. **Preciso de configurações especiais para usar Aspose.Cells no .NET Core?**
-   - Garanta a compatibilidade, mas, em geral, o Aspose.Cells funciona perfeitamente em ambientes .NET Framework e .NET Core.
-5. **Onde posso encontrar mais exemplos de uso do Aspose.Cells?**
-   - Visite o [Documentação Aspose](https://reference.aspose.com/cells/net/) para guias abrangentes e exemplos de código.
+**Como lidar com arquivos grandes do Excel de forma eficiente?**  
+Use fluxos para gerenciar o uso de memória de forma eficaz ao processar arquivos grandes.
+
+**Posso usar o Aspose.Cells para projetos comerciais?**  
+Sim, mas você precisará de uma licença adquirida para obter todos os recursos em aplicativos comerciais.
+
+**Quais são os benefícios de usar fluxos com Aspose.Cells?**  
+Os fluxos permitem o manuseio eficiente de arquivos sem carregar todo o conteúdo na memória de uma só vez.
+
+**Preciso de configurações especiais para usar Aspose.Cells no .NET Core?**  
+Garanta a compatibilidade, mas, em geral, o Aspose.Cells funciona perfeitamente em ambientes .NET Framework e .NET Core.
+
+**Onde posso encontrar mais exemplos de uso do Aspose.Cells?**  
+Visite o [Documentação Aspose](https://reference.aspose.com/cells/net/) para guias abrangentes e exemplos de código.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/cells/net/)

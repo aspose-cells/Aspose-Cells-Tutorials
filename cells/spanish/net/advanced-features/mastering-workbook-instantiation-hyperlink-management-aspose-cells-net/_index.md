@@ -136,20 +136,20 @@ Explora funcionalidades más avanzadas en el [Documentación de Aspose.Cells](ht
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es un libro de trabajo en Aspose.Cells?**
-   - A `Workbook` Representa un archivo Excel que puede contener varias hojas de trabajo y entradas de datos.
-   
-2. **¿Cómo puedo agregar más hipervínculos a una hoja de cálculo?**
-   - Utilice el `Hyperlinks.Add()` método con diferentes referencias de celda y URL.
+**¿Qué es un libro de trabajo en Aspose.Cells?**  
+A `Workbook` Representa un archivo Excel que puede contener varias hojas de trabajo y entradas de datos.
 
-3. **¿Puedo modificar libros de trabajo existentes en lugar de crear unos nuevos?**
-   - Sí, cargar un libro de trabajo existente usando `new Workbook("existingFile.xlsx")`.
+**¿Cómo puedo agregar más hipervínculos a una hoja de cálculo?**  
+Utilice el `Hyperlinks.Add()` método con diferentes referencias de celda y URL.
 
-4. **¿Existe alguna limitación en la longitud del texto de los hipervínculos en Aspose.Cells?**
-   - Generalmente no existe un límite estricto, pero es una buena práctica mantener los textos concisos.
+**¿Puedo modificar libros de trabajo existentes en lugar de crear unos nuevos?**  
+Sí, cargar un libro de trabajo existente usando `new Workbook("existingFile.xlsx")`.
 
-5. **¿Cuáles son algunos problemas comunes al guardar un libro de trabajo?**
-   - Asegúrese de que todas las manipulaciones de datos estén completas y que el directorio de salida esté especificado correctamente.
+**¿Existe alguna limitación en la longitud del texto de los hipervínculos en Aspose.Cells?**  
+Generalmente no existe un límite estricto, pero es una buena práctica mantener los textos concisos.
+
+**¿Cuáles son algunos problemas comunes al guardar un libro de trabajo?**  
+Asegúrese de que todas las manipulaciones de datos estén completas y que el directorio de salida esté especificado correctamente.
 
 ## Recursos
 

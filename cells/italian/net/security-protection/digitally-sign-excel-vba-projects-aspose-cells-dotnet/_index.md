@@ -159,20 +159,21 @@ Hai imparato con successo come firmare digitalmente i progetti VBA nei file Exce
 Pronti a implementare questa soluzione? Consultate le risorse ufficiali qui sotto per maggiori dettagli!
 
 ## Sezione FAQ
-1. **Che cos'è una firma digitale nei progetti VBA di Excel?**
-   - Una firma digitale verifica che il progetto VBA di un file Excel non abbia subito modifiche dopo la firma, garantendo l'integrità e l'autenticità dei dati.
 
-2. **Posso usare Aspose.Cells per firmare digitalmente più file contemporaneamente?**
-   - Sì, è possibile automatizzare il processo utilizzando script batch o integrarlo con i sistemi esistenti per l'elaborazione in blocco.
+**Che cos'è una firma digitale nei progetti VBA di Excel?**  
+Una firma digitale verifica che il progetto VBA di un file Excel non abbia subito modifiche dopo la firma, garantendo l'integrità e l'autenticità dei dati.
 
-3. **Cosa devo fare se perdo la password del mio certificato?**
-   - Se possibile, contattare l'autorità di certificazione (CA) emittente; in caso contrario, rigenerare un nuovo certificato e firmare nuovamente i file.
+**Posso usare Aspose.Cells per firmare digitalmente più file contemporaneamente?**  
+Sì, è possibile automatizzare il processo utilizzando script batch o integrarlo con i sistemi esistenti per l'elaborazione in blocco.
 
-4. **In che modo la firma digitale influisce sulle prestazioni dei file Excel?**
-   - Le firme digitali hanno un impatto minimo sulle prestazioni, ma aggiungono un livello di sicurezza essenziale senza compromettere l'usabilità.
+**Cosa devo fare se perdo la password del mio certificato?**  
+Se possibile, contattare l'autorità di certificazione (CA) emittente; in caso contrario, rigenerare un nuovo certificato e firmare nuovamente i file.
 
-5. **Esistono limitazioni per i progetti VBA firmati digitalmente?**
-   - Una volta firmato, il codice VBA non può essere modificato a meno che non venga firmato nuovamente con una nuova firma, il che potrebbe non essere sempre fattibile nel caso di aggiornamenti frequenti.
+**In che modo la firma digitale influisce sulle prestazioni dei file Excel?**  
+Le firme digitali hanno un impatto minimo sulle prestazioni, ma aggiungono un livello di sicurezza essenziale senza compromettere l'usabilità.
+
+**Esistono limitazioni per i progetti VBA firmati digitalmente?**  
+Una volta firmato, il codice VBA non può essere modificato a meno che non venga firmato nuovamente con una nuova firma, il che potrebbe non essere sempre fattibile nel caso di aggiornamenti frequenti.
 
 ## Risorse
 - [Documentazione di Aspose.Cells](https://docs.aspose.com/cells/net/)

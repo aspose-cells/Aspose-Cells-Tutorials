@@ -135,20 +135,21 @@ workbook.save(outDir + "worksheettabcolor.xls");
 下一步包括試驗 Aspose.Cells 提供的其他功能或將其整合到更大的資料處理工作流程中。嘗試在您的專案中實施這些概念並看看它們帶來的不同！
 
 ## 常見問題部分
-1. **我可以在所有版本的 Excel 上使用此方法嗎？**
-   - 是的，Aspose.Cells 支援各種 Excel 格式。
 
-2. **如何一次變更多個工作表的標籤顏色？**
-   - 使用循環遍歷每個工作表 `workbook.getWorksheets()` 並單獨套用顏色設定。
+**我可以在所有版本的 Excel 上使用此方法嗎？**  
+是的，Aspose.Cells 支援各種 Excel 格式。
 
-3. **我可以著色的標籤數量有限制嗎？**
-   - 此限制主要取決於您的系統資源而不是 Aspose.Cells 本身。
+**如何一次變更多個工作表的標籤顏色？**  
+使用循環遍歷每個工作表 `workbook.getWorksheets()` 並單獨套用顏色設定。
 
-4. **工作表還有哪些自訂選項？**
-   - 除了標籤顏色，您還可以使用 Aspose.Cells 自訂字體、樣式等。
+**我可以著色的標籤數量有限制嗎？**  
+此限制主要取決於您的系統資源而不是 Aspose.Cells 本身。
 
-5. **文件操作過程中出現異常如何處理？**
-   - 在程式碼周圍實作 try-catch 區塊以優雅地管理潛在錯誤。
+**工作表還有哪些自訂選項？**  
+除了標籤顏色，您還可以使用 Aspose.Cells 自訂字體、樣式等。
+
+**文件操作過程中出現異常如何處理？**  
+在程式碼周圍實作 try-catch 區塊以優雅地管理潛在錯誤。
 
 ## 資源
 - [Aspose.Cells文檔](https://reference.aspose.com/cells/java/)

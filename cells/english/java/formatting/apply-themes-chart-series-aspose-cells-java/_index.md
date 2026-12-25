@@ -161,20 +161,20 @@ You’ve learned how to apply themes to a chart series using Aspose.Cells for Ja
 
 ## FAQ Section
 
-1. **What is the difference between Accent_6 and other ThemeColors?**
-   - Accent_6 is one of several predefined theme colors in Aspose.Cells, each providing a distinct color palette that can be customized for transparency and intensity.
+**What is the difference between Accent_6 and other ThemeColors?**  
+Accent_6 is one of several predefined theme colors in Aspose.Cells, each providing a distinct color palette that can be customized for transparency and intensity.
 
-2. **Can I apply themes to multiple chart series at once?**
-   - Yes, you can iterate through the series collection and apply themes similarly as demonstrated with the first series.
+**Can I apply themes to multiple chart series at once?**  
+Yes, you can iterate through the series collection and apply themes similarly as demonstrated with the first series.
 
-3. **How do I change the fill type of a chart area?**
-   - Use `setFillType(FillType)` method to specify different fill styles like Gradient or Pattern fills.
+**How do I change the fill type of a chart area?**  
+Use `setFillType(FillType)` method to specify different fill styles like Gradient or Pattern fills.
 
-4. **Is Aspose.Cells for Java compatible with all versions of Excel files?**
-   - Yes, Aspose.Cells supports various versions of Excel formats, including XLS and XLSX.
+**Is Aspose.Cells for Java compatible with all versions of Excel files?**  
+Yes, Aspose.Cells supports various versions of Excel formats, including XLS and XLSX.
 
-5. **What are some common issues encountered when setting themes?**
-   - Issues may arise from incorrect file paths or unsupported fill types; ensure paths are accurate and use supported fill configurations.
+**What are some common issues encountered when setting themes?**  
+Issues may arise from incorrect file paths or unsupported fill types; ensure paths are accurate and use supported fill configurations.
 
 ## Resources
 - **Documentation:** [Aspose Cells Java Reference](https://reference.aspose.com/cells/java/)

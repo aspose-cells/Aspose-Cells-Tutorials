@@ -144,16 +144,21 @@ Félicitations ! Vous avez appris à ajouter des commentaires aux objets de lis
 **Prochaines étapes :** Essayez d’implémenter ces fonctionnalités dans vos projets pour rationaliser les processus de gestion des données.
 
 ## Section FAQ
-1. **Comment appliquer une licence pour Aspose.Cells ?**
-   - Téléchargez le fichier de licence et utilisez le `License` classe comme indiqué précédemment.
-2. **Puis-je définir des commentaires sur plusieurs objets de liste à la fois ?**
-   - Oui, parcourez tous les objets de liste de votre feuille de calcul à l'aide d'une boucle.
-3. **Quels sont les problèmes courants lors de la définition de commentaires ?**
-   - Assurez-vous que le classeur n’est pas en lecture seule et vérifiez les répertoires de données valides.
-4. **Aspose.Cells est-il compatible avec d’autres frameworks Java ?**
-   - Absolument ! Il s'intègre parfaitement à Maven, Gradle et divers IDE.
-5. **Comment gérer efficacement de grands ensembles de données ?**
-   - Utilisez le traitement par lots et gérez les paramètres de mémoire de manière appropriée.
+
+**Comment appliquer une licence pour Aspose.Cells ?**  
+Téléchargez le fichier de licence et utilisez le `License` classe comme indiqué précédemment.
+
+**Puis-je définir des commentaires sur plusieurs objets de liste à la fois ?**  
+Oui, parcourez tous les objets de liste de votre feuille de calcul à l'aide d'une boucle.
+
+**Quels sont les problèmes courants lors de la définition de commentaires ?**  
+Assurez-vous que le classeur n’est pas en lecture seule et vérifiez les répertoires de données valides.
+
+**Aspose.Cells est-il compatible avec d’autres frameworks Java ?**  
+Absolument ! Il s'intègre parfaitement à Maven, Gradle et divers IDE.
+
+**Comment gérer efficacement de grands ensembles de données ?**  
+Utilisez le traitement par lots et gérez les paramètres de mémoire de manière appropriée.
 
 ## Ressources
 - [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/java/)

@@ -120,16 +120,21 @@ Bây giờ bạn đã biết cách ẩn bảng tính trong tệp Excel bằng As
 - Khám phá tài liệu Aspose.Cells để khai thác nhiều tiềm năng hơn.
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để cài đặt Aspose.Cells cho Java?**
-   - Sử dụng Maven hoặc Gradle để thêm các phụ thuộc hoặc tải xuống tệp JAR từ [Tải xuống Aspose](https://releases.aspose.com/cells/java/).
-2. **Tôi có thể ẩn nhiều trang tính cùng lúc không?**
-   - Vâng, lặp lại qua `WorksheetCollection` và áp dụng `setVisible(false)` cho mỗi người.
-3. **Tôi có thể lưu bảng tính của mình ở định dạng nào?**
-   - Aspose.Cells hỗ trợ nhiều định dạng khác nhau như XLSX, PDF, CSV, v.v.
-4. **Tôi có cần giấy phép cho tất cả các tính năng không?**
-   - Bản dùng thử miễn phí hoặc giấy phép tạm thời cho phép truy cập vào hầu hết các chức năng; tuy nhiên, một số tính năng nâng cao yêu cầu phải trả phí.
-5. **Tôi có thể khắc phục sự cố khi tải bảng tính như thế nào?**
-   - Đảm bảo đường dẫn tệp chính xác và có thể truy cập được. Kiểm tra quyền đọc trên hệ thống của bạn.
+
+**Làm thế nào để cài đặt Aspose.Cells cho Java?**  
+Sử dụng Maven hoặc Gradle để thêm các phụ thuộc hoặc tải xuống tệp JAR từ [Tải xuống Aspose](https://releases.aspose.com/cells/java/).
+
+**Tôi có thể ẩn nhiều trang tính cùng lúc không?**  
+Vâng, lặp lại qua `WorksheetCollection` và áp dụng `setVisible(false)` cho mỗi người.
+
+**Tôi có thể lưu bảng tính của mình ở định dạng nào?**  
+Aspose.Cells hỗ trợ nhiều định dạng khác nhau như XLSX, PDF, CSV, v.v.
+
+**Tôi có cần giấy phép cho tất cả các tính năng không?**  
+Bản dùng thử miễn phí hoặc giấy phép tạm thời cho phép truy cập vào hầu hết các chức năng; tuy nhiên, một số tính năng nâng cao yêu cầu phải trả phí.
+
+**Tôi có thể khắc phục sự cố khi tải bảng tính như thế nào?**  
+Đảm bảo đường dẫn tệp chính xác và có thể truy cập được. Kiểm tra quyền đọc trên hệ thống của bạn.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/java/)

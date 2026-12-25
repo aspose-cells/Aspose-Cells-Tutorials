@@ -159,20 +159,20 @@ Denemeye hazır mısınız? Aspose.Cells'in en son sürümünü indirin ve Excel
 
 ## SSS Bölümü
 
-1. **Aspose.Cells for .NET nedir?**
-   - Geliştiricilerin .NET uygulamalarında Excel dosyalarını programlı bir şekilde yönetmelerine ve düzenlemelerine olanak tanıyan bir kütüphane.
+**Aspose.Cells for .NET nedir?**  
+Geliştiricilerin .NET uygulamalarında Excel dosyalarını programlı bir şekilde yönetmelerine ve düzenlemelerine olanak tanıyan bir kütüphane.
 
-2. **Excel dosyasındaki tüm şekillere 3D efektleri uygulayabilir miyim?**
-   - Evet, yukarıda açıklanan yöntemi kullanarak çalışma kitabınızda bulunan herhangi bir şekle erişebilir ve onu değiştirebilirsiniz.
+**Excel dosyasındaki tüm şekillere 3D efektleri uygulayabilir miyim?**  
+Evet, yukarıda açıklanan yöntemi kullanarak çalışma kitabınızda bulunan herhangi bir şekle erişebilir ve onu değiştirebilirsiniz.
 
-3. **3D efektler uygulandığında performansa etkisi olur mu?**
-   - Efekt eklemek işlem süresini bir miktar artırabilirken, Aspose.Cells büyük dosyaların verimli bir şekilde işlenmesi için optimize edilmiştir.
+**3D efektler uygulandığında performansa etkisi olur mu?**  
+Efekt eklemek işlem süresini bir miktar artırabilirken, Aspose.Cells büyük dosyaların verimli bir şekilde işlenmesi için optimize edilmiştir.
 
-4. **Aspose.Cells lisansını nasıl alabilirim?**
-   - Test amaçlı geçici lisans satın almak veya edinmek için web sitelerini ziyaret edin.
+**Aspose.Cells lisansını nasıl alabilirim?**  
+Test amaçlı geçici lisans satın almak veya edinmek için web sitelerini ziyaret edin.
 
-5. **Aspose.Cells diğer yazılımlarla entegre olabilir mi?**
-   - Evet, .NET geliştirmeyi destekleyen çeşitli ortamlara ve sistemlere entegre edilebilir.
+**Aspose.Cells diğer yazılımlarla entegre olabilir mi?**  
+Evet, .NET geliştirmeyi destekleyen çeşitli ortamlara ve sistemlere entegre edilebilir.
 
 ## Kaynaklar
 

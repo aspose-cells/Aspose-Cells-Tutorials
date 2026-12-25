@@ -145,20 +145,21 @@ Dalam tutorial ini, Anda telah mempelajari cara memanfaatkan kekuatan Aspose.Cel
 Siap untuk membawa keterampilan manajemen Excel Anda ke tingkat berikutnya? Cobalah menerapkan solusi ini dalam proyek Anda hari ini!
 
 ## GYIK szekció (H2)
-1. **Mire használják az Aspose.Cells for .NET-et?**
-   - Ini adalah pustaka untuk mengelola dan memanipulasi file Excel secara terprogram.
 
-2. **Bisakah saya menampilkan rumus hanya untuk sel tertentu dan bukan untuk seluruh lembar kerja?**
-   - Ya, dengan pengaturan `ShowFormulas` pada rentang sel individual dalam objek lembar kerja.
+**Mire használják az Aspose.Cells for .NET-et?**  
+Ini adalah pustaka untuk mengelola dan memanipulasi file Excel secara terprogram.
 
-3. **Hogyan kezelhetek nagy Excel fájlokat az Aspose.Cells segítségével?**
-   - Optimalkan penggunaan memori dengan memproses data dalam potongan-potongan dan melepaskan sumber daya dengan segera.
+**Bisakah saya menampilkan rumus hanya untuk sel tertentu dan bukan untuk seluruh lembar kerja?**  
+Ya, dengan pengaturan `ShowFormulas` pada rentang sel individual dalam objek lembar kerja.
 
-4. **Apakah ada cara untuk mengembalikan visibilitas rumus ke nilai?**
-   - Cukup atur `worksheet.ShowFormulas = false;` untuk menyembunyikannya lagi.
+**Hogyan kezelhetek nagy Excel fájlokat az Aspose.Cells segítségével?**  
+Optimalkan penggunaan memori dengan memproses data dalam potongan-potongan dan melepaskan sumber daya dengan segera.
 
-5. **Apa saja masalah umum saat memuat buku kerja?**
-   - Pastikan jalur file sudah benar, dan tangani pengecualian seperti `FileNotFoundException`.
+**Apakah ada cara untuk mengembalikan visibilitas rumus ke nilai?**  
+Cukup atur `worksheet.ShowFormulas = false;` untuk menyembunyikannya lagi.
+
+**Apa saja masalah umum saat memuat buku kerja?**  
+Pastikan jalur file sudah benar, dan tangani pengecualian seperti `FileNotFoundException`.
 
 ## Erőforrás
 - [Aspose.Cells .NET dokumentáció](https://reference.aspose.com/cells/net/)

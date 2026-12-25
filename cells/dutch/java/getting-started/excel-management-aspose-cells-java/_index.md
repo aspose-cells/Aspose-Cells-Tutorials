@@ -176,16 +176,21 @@ Experimenteer met extra functionaliteiten zoals gegevensvalidatie of diagramgene
 Probeer de oplossing vandaag nog uit en ontdek wat Aspose.Cells voor Java te bieden heeft!
 
 ## FAQ-sectie
-1. **Wat is Aspose.Cells voor Java?**
-   - Een bibliotheek waarmee u Excel-bestanden in Java-toepassingen kunt lezen, schrijven en bewerken.
-2. **Hoe ga ik aan de slag met Aspose.Cells?**
-   - Download de bibliotheek van [Aspose-downloads](https://releases.aspose.com/cells/java/), voeg het toe als afhankelijkheid en volg deze tutorial voor de eerste installatie.
-3. **Kan ik Aspose.Cells gebruiken zonder licentie?**
-   - Ja, maar met beperkingen. Neem een tijdelijke of permanente licentie om alle functies te ontgrendelen.
-4. **Welke bestandsformaten ondersteunt Aspose.Cells?**
-   - Het ondersteunt verschillende Excel-formaten, waaronder XLS, XLSX, CSV en meer.
-5. **Waar kan ik documentatie vinden voor Aspose.Cells Java?**
-   - Bezoek de [Aspose-documentatie](https://reference.aspose.com/cells/java/) voor uitgebreide handleidingen en API-referenties.
+
+**Wat is Aspose.Cells voor Java?**  
+Een bibliotheek waarmee u Excel-bestanden in Java-toepassingen kunt lezen, schrijven en bewerken.
+
+**Hoe ga ik aan de slag met Aspose.Cells?**  
+Download de bibliotheek van [Aspose-downloads](https://releases.aspose.com/cells/java/), voeg het toe als afhankelijkheid en volg deze tutorial voor de eerste installatie.
+
+**Kan ik Aspose.Cells gebruiken zonder licentie?**  
+Ja, maar met beperkingen. Neem een tijdelijke of permanente licentie om alle functies te ontgrendelen.
+
+**Welke bestandsformaten ondersteunt Aspose.Cells?**  
+Het ondersteunt verschillende Excel-formaten, waaronder XLS, XLSX, CSV en meer.
+
+**Waar kan ik documentatie vinden voor Aspose.Cells Java?**  
+Bezoek de [Aspose-documentatie](https://reference.aspose.com/cells/java/) voor uitgebreide handleidingen en API-referenties.
 
 ## Bronnen
 - **Documentatie:** [Aspose Cells Java-referentie](https://reference.aspose.com/cells/java/)

@@ -150,20 +150,20 @@ Pronto para implementar essas soluções? Comece baixando os arquivos necessári
 
 ## Seção de perguntas frequentes
 
-1. **Como valido células sem menus suspensos usando Aspose.Cells?**
-   - Você pode verificar outros tipos de validação, como formatos de data ou número, nas propriedades da célula.
+**Como valido células sem menus suspensos usando Aspose.Cells?**  
+Você pode verificar outros tipos de validação, como formatos de data ou número, nas propriedades da célula.
 
-2. **O que devo fazer se o nome da planilha estiver incorreto?**
-   - Verifique novamente sua pasta de trabalho para garantir que você esteja referenciando os nomes corretos das planilhas.
+**O que devo fazer se o nome da planilha estiver incorreto?**  
+Verifique novamente sua pasta de trabalho para garantir que você esteja referenciando os nomes corretos das planilhas.
 
-3. **O Aspose.Cells pode manipular arquivos grandes do Excel com eficiência?**
-   - Sim, use recursos como `LoadOptions` para carregar apenas os dados necessários, otimizando o desempenho.
+**O Aspose.Cells pode manipular arquivos grandes do Excel com eficiência?**  
+Sim, use recursos como `LoadOptions` para carregar apenas os dados necessários, otimizando o desempenho.
 
-4. **É necessária uma licença comercial para uso em produção?**
-   - Uma licença temporária ou de teste é adequada para desenvolvimento; compre uma licença para implantação em produção.
+**É necessária uma licença comercial para uso em produção?**  
+Uma licença temporária ou de teste é adequada para desenvolvimento; compre uma licença para implantação em produção.
 
-5. **Como posso integrar o Aspose.Cells com outros sistemas?**
-   - Explore APIs e bibliotecas que permitem exportar dados do Excel para outros formatos, como JSON ou XML, facilitando a integração.
+**Como posso integrar o Aspose.Cells com outros sistemas?**  
+Explore APIs e bibliotecas que permitem exportar dados do Excel para outros formatos, como JSON ou XML, facilitando a integração.
 
 ## Recursos
 

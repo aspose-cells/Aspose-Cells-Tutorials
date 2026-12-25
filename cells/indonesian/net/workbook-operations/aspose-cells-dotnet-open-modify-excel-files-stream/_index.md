@@ -144,11 +144,21 @@ Gratulálunk! Most már elsajátítottad az Excel-fájlok megnyitását és mód
 Következő lépésként fontold meg az Aspose.Cells fejlettebb funkcióinak felfedezését, vagy integráld más technológiákkal a rendszeredben. Ne habozz kísérletezni és újítani!
 
 ## GYIK szekció
-1. **Mi a FileStream elsődleges felhasználása az Aspose.Cells-szel?** Lehetővé teszi az Excel fájlok programozott megnyitását és kezelését a Microsoft Office használata nélkül.
-2. **Módosíthatok más tulajdonságokat is a láthatóságon kívül?** Igen, a munkalap tulajdonságainak széles skáláját elérheti, például a neveket, színeket és képleteket.
-3. **Van-e korlátozás az Aspose.Cells által kezelhető Excel-fájlok méretére vonatkozóan?** Az Aspose.Cells hatékonyan támogatja a nagy fájlokat, de a teljesítmény a rendszer erőforrásaitól függően változhat.
-4. **Hogyan kezdhetem el az Aspose.Cells használatát, ha nincs telepítve a Visual Studio?** Használhatod a .NET CLI-t vagy bármilyen más IDE-t, amely támogatja a C# és NuGet csomagokat.
-5. **Mit tegyek, ha az Excel fájlom jelszóval védett?** Használd a `Workbook` konstruktor, amely jelszó paramétert fogad el a titkosított fájlok kezeléséhez.
+
+**Mi a FileStream elsődleges felhasználása az Aspose.Cells-szel?**  
+Lehetővé teszi az Excel fájlok programozott megnyitását és kezelését a Microsoft Office használata nélkül.
+
+**Módosíthatok más tulajdonságokat is a láthatóságon kívül?**  
+Igen, a munkalap tulajdonságainak széles skáláját elérheti, például a neveket, színeket és képleteket.
+
+**Van-e korlátozás az Aspose.Cells által kezelhető Excel-fájlok méretére vonatkozóan?**  
+Az Aspose.Cells hatékonyan támogatja a nagy fájlokat, de a teljesítmény a rendszer erőforrásaitól függően változhat.
+
+**Hogyan kezdhetem el az Aspose.Cells használatát, ha nincs telepítve a Visual Studio?**  
+Használhatod a .NET CLI-t vagy bármilyen más IDE-t, amely támogatja a C# és NuGet csomagokat.
+
+**Mit tegyek, ha az Excel fájlom jelszóval védett?**  
+Használd a `Workbook` konstruktor, amely jelszó paramétert fogad el a titkosított fájlok kezeléséhez.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

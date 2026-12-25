@@ -145,16 +145,21 @@ Artık nasıl kullanılacağını anlıyorsunuz `CopyOptions` Ve `PasteOptions` 
 Bir sonraki adımı atmaya hazır mısınız? Resmi bilgilere daha derinlemesine dalın [belgeleme](https://reference.aspose.com/cells/net/) ve farklı özellikleri deneyin!
 
 ## SSS Bölümü
-1. **Aspose.Cells for .NET nedir?**
-   - .NET uygulamalarında Excel dosyalarıyla çalışmak için kapsamlı işlevler sağlayan bir kütüphanedir.
-2. **Formülleri kopyalamak için PasteOptions'ı kullanabilir miyim?**
-   - Evet, ayarlayın `PasteType` içinde `PasteOptions` gerekirse formülleri eklemek için.
-3. **Büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**
-   - Daha iyi bellek yönetimi için akış ve nesne atma tekniklerini kullanın.
-4. **Aspose.Cells kullanımına dair daha fazla örneği nerede bulabilirim?**
-   - Onlara göz atın [GitHub deposu](https://github.com/aspose-cells/Aspose.Cells-for-.NET) Kapsamlı örnekler için.
-5. **Sorunlarla karşılaşırsam hangi destek seçenekleri mevcut?**
-   - Ziyaret edin [Aspose forumu](https://forum.aspose.com/c/cells/9) Topluluktan ve destek ekibinden yardım almak için.
+
+**Aspose.Cells for .NET nedir?**  
+.NET uygulamalarında Excel dosyalarıyla çalışmak için kapsamlı işlevler sağlayan bir kütüphanedir.
+
+**Formülleri kopyalamak için PasteOptions'ı kullanabilir miyim?**  
+Evet, ayarlayın `PasteType` içinde `PasteOptions` gerekirse formülleri eklemek için.
+
+**Büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**  
+Daha iyi bellek yönetimi için akış ve nesne atma tekniklerini kullanın.
+
+**Aspose.Cells kullanımına dair daha fazla örneği nerede bulabilirim?**  
+Onlara göz atın [GitHub deposu](https://github.com/aspose-cells/Aspose.Cells-for-.NET) Kapsamlı örnekler için.
+
+**Sorunlarla karşılaşırsam hangi destek seçenekleri mevcut?**  
+Ziyaret edin [Aspose forumu](https://forum.aspose.com/c/cells/9) Topluluktan ve destek ekibinden yardım almak için.
 
 ## Kaynaklar
 - **Belgeleme**: Ayrıntılı kılavuzları keşfedin [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/)

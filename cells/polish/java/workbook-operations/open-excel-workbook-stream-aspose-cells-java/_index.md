@@ -139,20 +139,20 @@ W tym przewodniku omówiliśmy, jak otworzyć skoroszyt programu Excel ze strumi
 
 ## Sekcja FAQ
 
-1. **Jaka jest główna zaleta stosowania Aspose.Cells dla języka Java?**
-   - Zapewnia kompleksowe API do edycji plików Excel, bezproblemowo obsługując zarówno starsze, jak i nowoczesne formaty.
+**Jaka jest główna zaleta stosowania Aspose.Cells dla języka Java?**  
+Zapewnia kompleksowe API do edycji plików Excel, bezproblemowo obsługując zarówno starsze, jak i nowoczesne formaty.
 
-2. **Czy mogę przetworzyć plik Excela bez wcześniejszego zapisania go na dysku?**
-   - Tak, możesz ładować pliki bezpośrednio ze strumieni – jest to idealne rozwiązanie do obsługi danych w sieciach lub w aplikacjach pamięci masowej.
+**Czy mogę przetworzyć plik Excela bez wcześniejszego zapisania go na dysku?**  
+Tak, możesz ładować pliki bezpośrednio ze strumieni – jest to idealne rozwiązanie do obsługi danych w sieciach lub w aplikacjach pamięci masowej.
 
-3. **Jakie są najczęstsze problemy występujące podczas pracy ze strumieniami?**
-   - Częstym błędem, który może prowadzić do wycieków zasobów, jest zapominanie o zamykaniu strumieni.
+**Jakie są najczęstsze problemy występujące podczas pracy ze strumieniami?**  
+Częstym błędem, który może prowadzić do wycieków zasobów, jest zapominanie o zamykaniu strumieni.
 
-4. **Jak obsługiwać wyjątki podczas operacji strumieniowych?**
-   - Użyj try-with-resources lub explicit `try-catch-finally` bloki zapewniające prawidłowe zamknięcie zasobów w razie błędów.
+**Jak obsługiwać wyjątki podczas operacji strumieniowych?**  
+Użyj try-with-resources lub explicit `try-catch-finally` bloki zapewniające prawidłowe zamknięcie zasobów w razie błędów.
 
-5. **Czy Aspose.Cells Java nadaje się do przetwarzania danych na dużą skalę?**
-   - Tak, jego wydajna obsługa i zarządzanie pamięcią sprawiają, że idealnie nadaje się do zastosowań korporacyjnych.
+**Czy Aspose.Cells Java nadaje się do przetwarzania danych na dużą skalę?**  
+Tak, jego wydajna obsługa i zarządzanie pamięcią sprawiają, że idealnie nadaje się do zastosowań korporacyjnych.
 
 ## Zasoby
 

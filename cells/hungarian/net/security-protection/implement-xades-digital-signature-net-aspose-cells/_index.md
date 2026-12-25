@@ -158,20 +158,20 @@ Készen állsz, hogy elkezdhesd? Alkalmazd ezeket a lépéseket Excel-dokumentum
 
 ## GYIK szekció
 
-1. **Mi az XAdES a digitális aláírásokban?**
-   - Az XAdES (XML Advanced Electronic Signatures) egy nyílt szabvány az elektronikus aláírásokhoz, amely fokozott biztonsági funkciókat kínál, beleértve az időbélyegzést és az aláíró azonosítását.
+**Mi az XAdES a digitális aláírásokban?**  
+Az XAdES (XML Advanced Electronic Signatures) egy nyílt szabvány az elektronikus aláírásokhoz, amely fokozott biztonsági funkciókat kínál, beleértve az időbélyegzést és az aláíró azonosítását.
 
-2. **Hogyan szerezhetek be egy PFX tanúsítványfájlt?**
-   - Létrehozhat vagy megvásárolhat egyet egy megbízható hitelesítésszolgáltatótól (CA).
+**Hogyan szerezhetek be egy PFX tanúsítványfájlt?**  
+Létrehozhat vagy megvásárolhat egyet egy megbízható hitelesítésszolgáltatótól (CA).
 
-3. **Használhatom az Aspose.Cells for .NET-et Linuxon?**
-   - Igen, amennyiben a környezeted támogatja a .NET Core/5+-t.
+**Használhatom az Aspose.Cells for .NET-et Linuxon?**  
+Igen, amennyiben a környezeted támogatja a .NET Core/5+-t.
 
-4. **Milyen előnyei vannak a digitális aláírások használatának az Excel fájlokban?**
-   - Biztosítják az adatok integritását, hitelesítik az aláírókat, és letagadhatatlanságot biztosítanak.
+**Milyen előnyei vannak a digitális aláírások használatának az Excel fájlokban?**  
+Biztosítják az adatok integritását, hitelesítik az aláírókat, és letagadhatatlanságot biztosítanak.
 
-5. **Lehetséges eltávolítani egy digitális aláírást egy Excel fájlból?**
-   - Alkalmazás után az aláírás eltávolítása a fájl tartalmának módosítása nélkül kihívást jelent; szükség esetén érdemes lehet újra aláírni a frissített tartalommal.
+**Lehetséges eltávolítani egy digitális aláírást egy Excel fájlból?**  
+Alkalmazás után az aláírás eltávolítása a fájl tartalmának módosítása nélkül kihívást jelent; szükség esetén érdemes lehet újra aláírni a frissített tartalommal.
 
 ## Erőforrás
 

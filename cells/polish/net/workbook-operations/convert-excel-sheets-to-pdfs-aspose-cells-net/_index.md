@@ -173,16 +173,21 @@ tym samouczku dowiedziałeś się, jak zautomatyzować konwersję arkuszy kalkul
 **Następne kroki**: Spróbuj zintegrować te techniki ze swoimi aplikacjami lub poeksperymentuj z dodatkowymi opcjami dostosowywania oferowanymi przez Aspose.Cells.
 
 ## Sekcja FAQ
-1. **Jak radzić sobie z dużymi plikami Excela?**
-   - Wykorzystaj efektywne zarządzanie pamięcią i rozważ podzielenie bardzo dużych skoroszytów na wiele sesji.
-2. **Czy mogę przekonwertować tylko wybrane arkusze do formatu PDF?**
-   - Tak, określ arkusze, które chcesz przetworzyć w pętli, podając ich indeksy lub nazwy.
-3. **Co zrobić, jeśli mój katalog wyjściowy nie istnieje?**
-   - Aby uniknąć wyjątków, przed zapisaniem plików upewnij się, że katalog został utworzony.
-4. **Jak mogę dostosować wynikowy plik PDF?**
-   - Aspose.Cells oferuje różne ustawienia umożliwiające dostosowanie układu strony, orientacji i jakości w procesie konwersji PDF.
-5. **Czy są obsługiwane inne formaty plików oprócz Excela i PDF?**
-   - Tak, Aspose.Cells obsługuje szereg formatów arkuszy kalkulacyjnych, w tym XLSX, CSV, HTML i inne.
+
+**Jak radzić sobie z dużymi plikami Excela?**  
+Wykorzystaj efektywne zarządzanie pamięcią i rozważ podzielenie bardzo dużych skoroszytów na wiele sesji.
+
+**Czy mogę przekonwertować tylko wybrane arkusze do formatu PDF?**  
+Tak, określ arkusze, które chcesz przetworzyć w pętli, podając ich indeksy lub nazwy.
+
+**Co zrobić, jeśli mój katalog wyjściowy nie istnieje?**  
+Aby uniknąć wyjątków, przed zapisaniem plików upewnij się, że katalog został utworzony.
+
+**Jak mogę dostosować wynikowy plik PDF?**  
+Aspose.Cells oferuje różne ustawienia umożliwiające dostosowanie układu strony, orientacji i jakości w procesie konwersji PDF.
+
+**Czy są obsługiwane inne formaty plików oprócz Excela i PDF?**  
+Tak, Aspose.Cells obsługuje szereg formatów arkuszy kalkulacyjnych, w tym XLSX, CSV, HTML i inne.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/cells/net/)

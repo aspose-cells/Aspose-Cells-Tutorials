@@ -135,20 +135,20 @@ Wij moedigen u aan om deze strategieën te implementeren en het verschil te merk
 
 ## FAQ-sectie
 
-1. **Wat is `OutOfMemoryException`?** 
-   Een fout die optreedt wanneer een programma tijdens het laden of verwerken van gegevens geen beschikbaar systeemgeheugen meer heeft.
+**Wat is `OutOfMemoryException`?**  
+Een fout die optreedt wanneer een programma tijdens het laden of verwerken van gegevens geen beschikbaar systeemgeheugen meer heeft.
 
-2. **Hoe helpt Aspose.Cells bij dit probleem?**
-   Door geheugeninstellingen te configureren, optimaliseert u hoe geheugen wordt gebruikt tijdens bestandsbewerkingen.
+**Hoe helpt Aspose.Cells bij dit probleem?**  
+Door geheugeninstellingen te configureren, optimaliseert u hoe geheugen wordt gebruikt tijdens bestandsbewerkingen.
 
-3. **Kan ik Aspose.Cells gratis gebruiken?**
-   Ja, er is een gratis proefperiode beschikbaar [hier](https://releases.aspose.com/cells/net/).
+**Kan ik Aspose.Cells gratis gebruiken?**  
+Ja, er is een gratis proefperiode beschikbaar [hier](https://releases.aspose.com/cells/net/).
 
-4. **Wat moet ik doen als ik na het instellen nog steeds geheugenproblemen heb? `MemoryPreference`?**
-   Controleer de beschikbaarheid van het RAM-geheugen van uw systeem en overweeg om gegevens in kleinere delen te verwerken.
+**Wat moet ik doen als ik na het instellen nog steeds geheugenproblemen heb? `MemoryPreference`?**  
+Controleer de beschikbaarheid van het RAM-geheugen van uw systeem en overweeg om gegevens in kleinere delen te verwerken.
 
-5. **Waar kan ik ondersteuning krijgen voor Aspose.Cells?**
-   Doe mee met de [Aspose Forum](https://forum.aspose.com/c/cells/9) om vragen te stellen en inzichten te delen met andere gebruikers.
+**Waar kan ik ondersteuning krijgen voor Aspose.Cells?**  
+Doe mee met de [Aspose Forum](https://forum.aspose.com/c/cells/9) om vragen te stellen en inzichten te delen met andere gebruikers.
 
 ## Bronnen
 - **Documentatie**: Ontdek gidsen op [Aspose-documentatie](https://reference.aspose.com/cells/net/)

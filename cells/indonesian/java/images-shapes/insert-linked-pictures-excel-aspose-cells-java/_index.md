@@ -147,16 +147,21 @@ Anda telah mempelajari cara menyisipkan gambar yang ditautkan dari alamat web ke
 Siap untuk melangkah lebih jauh? Terapkan solusi ini dalam proyek Anda hari ini!
 
 ## GYIK szekció
-1. **Apa itu gambar tertaut di Excel?**
-   - Gambar yang ditautkan menampilkan gambar yang disimpan di luar berkas Excel, dan diperbarui secara otomatis jika gambar eksternal berubah.
-2. **Bisakah saya menggunakan format gambar lain selain JPEG dan GIF?**
-   - Ya, Aspose.Cells mendukung berbagai format gambar termasuk PNG dan BMP.
-3. **Bagaimana cara memastikan buku kerja saya aman saat menggunakan tautan eksternal?**
-   - Validasi URL dan gunakan sumber tepercaya untuk mencegah risiko keamanan.
-4. **Apa yang harus saya lakukan jika gambar yang ditautkan gagal dimuat?**
-   - Periksa koneksi jaringan Anda, validitas URL, dan kompatibilitas versi Aspose.Cells.
-5. **Bisakah metode ini diotomatisasi untuk kumpulan data besar?**
-   - Ya, Anda dapat mengotomatiskan penyisipan gambar menggunakan loop atau pemrosesan batch di Java.
+
+**Apa itu gambar tertaut di Excel?**  
+Gambar yang ditautkan menampilkan gambar yang disimpan di luar berkas Excel, dan diperbarui secara otomatis jika gambar eksternal berubah.
+
+**Bisakah saya menggunakan format gambar lain selain JPEG dan GIF?**  
+Ya, Aspose.Cells mendukung berbagai format gambar termasuk PNG dan BMP.
+
+**Bagaimana cara memastikan buku kerja saya aman saat menggunakan tautan eksternal?**  
+Validasi URL dan gunakan sumber tepercaya untuk mencegah risiko keamanan.
+
+**Apa yang harus saya lakukan jika gambar yang ditautkan gagal dimuat?**  
+Periksa koneksi jaringan Anda, validitas URL, dan kompatibilitas versi Aspose.Cells.
+
+**Bisakah metode ini diotomatisasi untuk kumpulan data besar?**  
+Ya, Anda dapat mengotomatiskan penyisipan gambar menggunakan loop atau pemrosesan batch di Java.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

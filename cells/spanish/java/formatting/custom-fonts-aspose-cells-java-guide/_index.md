@@ -182,14 +182,14 @@ Le animamos a que intente implementar estas soluciones en sus proyectos. Si tien
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo obtengo una licencia temporal?**
-   - Visita [Página de licencia temporal de Aspose](https://purchase.aspose.com/temporary-license/) y siga las instrucciones para solicitar una prueba gratuita.
+**¿Cómo obtengo una licencia temporal?**  
+Visita [Página de licencia temporal de Aspose](https://purchase.aspose.com/temporary-license/) y siga las instrucciones para solicitar una prueba gratuita.
 
-2. **¿Puedo usar fuentes personalizadas en archivos de Excel sin guardarlos como PDF?**
-   - Sí, las fuentes personalizadas se pueden usar directamente dentro de los libros de Excel con fines de representación.
+**¿Puedo usar fuentes personalizadas en archivos de Excel sin guardarlos como PDF?**  
+Sí, las fuentes personalizadas se pueden usar directamente dentro de los libros de Excel con fines de representación.
 
-3. **¿Qué pasa si mi directorio de fuentes personalizadas es incorrecto?**
-   - Asegúrese de que la ruta sea precisa; de lo contrario, se podrían utilizar fuentes predeterminadas, lo que generaría inconsistencias.
+**¿Qué pasa si mi directorio de fuentes personalizadas es incorrecto?**  
+Asegúrese de que la ruta sea precisa; de lo contrario, se podrían utilizar fuentes predeterminadas, lo que generaría inconsistencias.
 
-4. **¿Cómo actualizo Aspose.Cells en Maven?**
-   - Cambie el número de versión en su `pom.xml` archivo a la última versión y actualizar las dependencias.
+**¿Cómo actualizo Aspose.Cells en Maven?**  
+Cambie el número de versión en su `pom.xml` archivo a la última versión y actualizar las dependencias.

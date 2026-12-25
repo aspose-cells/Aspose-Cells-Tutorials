@@ -160,20 +160,21 @@ Door Aspose.Cells voor .NET te integreren, kunt u eenvoudig tekstvakken in Excel
 **Oproep tot actie**: Probeer deze oplossingen in uw projecten te implementeren en ervaar de verbeterde mogelijkheden van Excel via Aspose.Cells!
 
 ## FAQ-sectie (H2)
-1. **Hoe installeer ik Aspose.Cells voor .NET?**
-   - Gebruik de .NET CLI of Package Manager zoals hierboven weergegeven om het aan uw project toe te voegen.
 
-2. **Kan ik tekstvaklettertypen aanpassen met Aspose.Cells?**
-   - Ja, u kunt lettertype-eigenschappen zoals kleur, grootte en stijl programmatisch instellen.
+**Hoe installeer ik Aspose.Cells voor .NET?**  
+Gebruik de .NET CLI of Package Manager zoals hierboven weergegeven om het aan uw project toe te voegen.
 
-3. **Wat is PlacementType in Aspose.Cells?**
-   - Hiermee wordt gedefinieerd hoe een tekstvak zich gedraagt ten opzichte van het werkblad, bijvoorbeeld FREE_FLOATING of MOVE_AND_SIZE.
+**Kan ik tekstvaklettertypen aanpassen met Aspose.Cells?**  
+Ja, u kunt lettertype-eigenschappen zoals kleur, grootte en stijl programmatisch instellen.
 
-4. **Hoe voeg ik hyperlinks toe aan tekstvakken?**
-   - Gebruik `addHyperlink` methode op het TextBox-object met de gewenste URL.
+**Wat is PlacementType in Aspose.Cells?**  
+Hiermee wordt gedefinieerd hoe een tekstvak zich gedraagt ten opzichte van het werkblad, bijvoorbeeld FREE_FLOATING of MOVE_AND_SIZE.
 
-5. **Waar kan ik meer voorbeelden vinden van het gebruik van Aspose.Cells voor .NET?**
-   - Bezoek de [Aspose-documentatie](https://reference.aspose.com/cells/net/) en verken verschillende tutorials en API-referenties.
+**Hoe voeg ik hyperlinks toe aan tekstvakken?**  
+Gebruik `addHyperlink` methode op het TextBox-object met de gewenste URL.
+
+**Waar kan ik meer voorbeelden vinden van het gebruik van Aspose.Cells voor .NET?**  
+Bezoek de [Aspose-documentatie](https://reference.aspose.com/cells/net/) en verken verschillende tutorials en API-referenties.
 
 ## Bronnen
 - **Documentatie**: [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/)

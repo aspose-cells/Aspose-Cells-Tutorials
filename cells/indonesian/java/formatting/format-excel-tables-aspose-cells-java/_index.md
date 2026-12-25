@@ -191,16 +191,21 @@ Mengikuti praktik terbaik ini memastikan aplikasi Anda tetap responsif bahkan de
 Anda telah mempelajari cara menyiapkan dan menggunakan Aspose.Cells untuk Java guna membuat, memformat, dan menyempurnakan ListObjects di Excel. Alat canggih ini tidak hanya mengotomatiskan tugas rutin, tetapi juga meningkatkan penyajian data Anda. Terus jelajahi dokumentasi Aspose.Cells untuk menemukan fitur yang lebih canggih dan mengintegrasikannya ke dalam proyek Anda.
 
 ## GYIK szekció
-1. **Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells segítségével?**
-   - Memanfaatkan teknik manajemen rentang sel dan pemrosesan batch untuk mengoptimalkan kinerja.
-2. **Bisakah saya menyesuaikan gaya tabel di luar opsi yang telah ditentukan sebelumnya?**
-   - Ya, Anda dapat membuat gaya khusus dengan menentukan atribut pemformatan tertentu.
-3. **Apakah mungkin untuk mengintegrasikan ListObjects dengan sumber data lain?**
-   - Tentu saja. Aspose.Cells mendukung berbagai format impor/ekspor data untuk integrasi yang lancar.
-4. **Apa yang harus saya lakukan jika objek daftar saya tidak memperbarui total seperti yang diharapkan?**
-   - Pastikan jenis perhitungan ditetapkan dengan benar dan verifikasi bahwa rentang data Anda akurat.
-5. **Dapatkah saya menggunakan Aspose.Cells dalam aplikasi komersial?**
-   - Ya, tetapi pastikan Anda memiliki lisensi yang sesuai untuk penggunaan komersial.
+
+**Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells segítségével?**  
+Memanfaatkan teknik manajemen rentang sel dan pemrosesan batch untuk mengoptimalkan kinerja.
+
+**Bisakah saya menyesuaikan gaya tabel di luar opsi yang telah ditentukan sebelumnya?**  
+Ya, Anda dapat membuat gaya khusus dengan menentukan atribut pemformatan tertentu.
+
+**Apakah mungkin untuk mengintegrasikan ListObjects dengan sumber data lain?**  
+Tentu saja. Aspose.Cells mendukung berbagai format impor/ekspor data untuk integrasi yang lancar.
+
+**Apa yang harus saya lakukan jika objek daftar saya tidak memperbarui total seperti yang diharapkan?**  
+Pastikan jenis perhitungan ditetapkan dengan benar dan verifikasi bahwa rentang data Anda akurat.
+
+**Dapatkah saya menggunakan Aspose.Cells dalam aplikasi komersial?**  
+Ya, tetapi pastikan Anda memiliki lisensi yang sesuai untuk penggunaan komersial.
 
 ## Erőforrás
 - [Dokumentasi Java Aspose.Cells](https://reference.aspose.com/cells/java/)

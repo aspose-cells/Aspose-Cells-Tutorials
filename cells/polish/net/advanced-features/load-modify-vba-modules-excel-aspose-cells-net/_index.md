@@ -111,16 +111,21 @@ W tym samouczku nauczyłeś się, jak ładować i modyfikować moduły VBA w pli
 Spróbuj wdrożyć to rozwiązanie w rzeczywistym scenariuszu lub przeprowadź eksperyment, dodając dodatkową logikę umożliwiającą manipulowanie modułami VBA na podstawie określonych wymagań biznesowych.
 
 ## Sekcja FAQ
-1. **Czy mogę używać Aspose.Cells dla .NET bez zakupu licencji?**
-   - Tak, możesz zacząć od bezpłatnego okresu próbnego, aby przetestować pełne możliwości biblioteki.
-2. **Jak radzić sobie z błędami podczas ładowania plików Excel?**
-   - Owiń swój kod blokami try-catch i obsługuj wyjątki w odpowiedni sposób, np. `FileLoadException`.
-3. **Czy można modyfikować tylko określone typy modułów VBA?**
-   - Tak, można dodać kontrole warunkowe do modułów docelowych na podstawie ich nazw lub innych właściwości.
-4. **Co się stanie, jeśli podany ciąg znaków nie zostanie znaleziony w kodzie modułu?**
-   - Kod pozostaje niezmieniony, ponieważ żadna zamiana nie jest wykonywana bez dopasowania.
-5. **Czy mogę modyfikować odwołania do projektu VBA za pomocą Aspose.Cells?**
-   - Mimo że bezpośrednia manipulacja odniesieniami nie jest obsługiwana, można programowo zmieniać kody modułów, aby pośrednio zmieniać ich zachowanie.
+
+**Czy mogę używać Aspose.Cells dla .NET bez zakupu licencji?**  
+Tak, możesz zacząć od bezpłatnego okresu próbnego, aby przetestować pełne możliwości biblioteki.
+
+**Jak radzić sobie z błędami podczas ładowania plików Excel?**  
+Owiń swój kod blokami try-catch i obsługuj wyjątki w odpowiedni sposób, np. `FileLoadException`.
+
+**Czy można modyfikować tylko określone typy modułów VBA?**  
+Tak, można dodać kontrole warunkowe do modułów docelowych na podstawie ich nazw lub innych właściwości.
+
+**Co się stanie, jeśli podany ciąg znaków nie zostanie znaleziony w kodzie modułu?**  
+Kod pozostaje niezmieniony, ponieważ żadna zamiana nie jest wykonywana bez dopasowania.
+
+**Czy mogę modyfikować odwołania do projektu VBA za pomocą Aspose.Cells?**  
+Mimo że bezpośrednia manipulacja odniesieniami nie jest obsługiwana, można programowo zmieniać kody modułów, aby pośrednio zmieniać ich zachowanie.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells dla .NET](https://reference.aspose.com/cells/net/)

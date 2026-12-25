@@ -120,16 +120,21 @@ Opanowanie obsługi skoroszytów i rozgrupowywania wierszy/kolumn za pomocą Asp
 Poznaj zaawansowane funkcje Aspose.Cells, aby jeszcze bardziej udoskonalić swoje umiejętności automatyzacji w programie Excel.
 
 ## Sekcja FAQ
-1. **Jaki jest główny przypadek użycia Aspose.Cells w .NET?**
-   - Automatyzacja zadań przetwarzania plików Excel, takich jak programowe otwieranie, edytowanie i zapisywanie skoroszytów.
-2. **Czy mogę otwierać pliki Excela chronione hasłem za pomocą Aspose.Cells?**
-   - Tak, podając wymagane dane uwierzytelniające.
-3. **Jak wykorzystanie strumienia plików wpływa na obsługę skoroszytów w środowisku .NET?**
-   - Zapewnia efektywne zarządzanie zasobami i kontrolę nad momentem ich udostępnienia.
-4. **Co powinienem zrobić, jeśli moja aplikacja ulega awarii podczas zapisywania dużych plików Excela?**
-   - Zoptymalizuj wykorzystanie pamięci, przetwarzaj dane stopniowo lub zwiększ zasoby systemowe.
-5. **Czy można zintegrować Aspose.Cells z innymi bibliotekami .NET?**
-   - Tak, płynna integracja z różnymi frameworkami i bibliotekami .NET zwiększa funkcjonalność.
+
+**Jaki jest główny przypadek użycia Aspose.Cells w .NET?**  
+Automatyzacja zadań przetwarzania plików Excel, takich jak programowe otwieranie, edytowanie i zapisywanie skoroszytów.
+
+**Czy mogę otwierać pliki Excela chronione hasłem za pomocą Aspose.Cells?**  
+Tak, podając wymagane dane uwierzytelniające.
+
+**Jak wykorzystanie strumienia plików wpływa na obsługę skoroszytów w środowisku .NET?**  
+Zapewnia efektywne zarządzanie zasobami i kontrolę nad momentem ich udostępnienia.
+
+**Co powinienem zrobić, jeśli moja aplikacja ulega awarii podczas zapisywania dużych plików Excela?**  
+Zoptymalizuj wykorzystanie pamięci, przetwarzaj dane stopniowo lub zwiększ zasoby systemowe.
+
+**Czy można zintegrować Aspose.Cells z innymi bibliotekami .NET?**  
+Tak, płynna integracja z różnymi frameworkami i bibliotekami .NET zwiększa funkcjonalność.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/)

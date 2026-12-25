@@ -129,20 +129,20 @@ Nachdem Sie gelernt haben, wie Sie mit Aspose.Cells für .NET effektiv Zellen mi
 
 ## FAQ-Bereich
 
-1. **Wofür wird Aspose.Cells für .NET verwendet?**
-   - Es handelt sich um eine Bibliothek zum Verwalten von Excel-Dateien, einschließlich der programmgesteuerten Erstellung, Änderung und Extraktion von Daten.
+**Wofür wird Aspose.Cells für .NET verwendet?**  
+Es handelt sich um eine Bibliothek zum Verwalten von Excel-Dateien, einschließlich der programmgesteuerten Erstellung, Änderung und Extraktion von Daten.
 
-2. **Wie installiere ich Aspose.Cells in meinem .NET-Projekt?**
-   - Verwenden Sie die oben angegebenen Befehle der .NET-CLI oder der Paket-Manager-Konsole, um es als Abhängigkeit hinzuzufügen.
+**Wie installiere ich Aspose.Cells in meinem .NET-Projekt?**  
+Verwenden Sie die oben angegebenen Befehle der .NET-CLI oder der Paket-Manager-Konsole, um es als Abhängigkeit hinzuzufügen.
 
-3. **Kann ich mithilfe von Teilzeichenfolgen nach Zellen suchen?**
-   - Ja, durch die Einstellung `opts.LookAtType` Zu `LookAtType.Contains`.
+**Kann ich mithilfe von Teilzeichenfolgen nach Zellen suchen?**  
+Ja, durch die Einstellung `opts.LookAtType` Zu `LookAtType.Contains`.
 
-4. **Was soll ich tun, wenn meine Suche keine Ergebnisse liefert?**
-   - Überprüfen Sie den Datentyp und die Werte, nach denen Sie suchen, noch einmal und stellen Sie sicher, dass sie in Ihrem Datensatz vorhanden sind.
+**Was soll ich tun, wenn meine Suche keine Ergebnisse liefert?**  
+Überprüfen Sie den Datentyp und die Werte, nach denen Sie suchen, noch einmal und stellen Sie sicher, dass sie in Ihrem Datensatz vorhanden sind.
 
-5. **Ist Aspose.Cells nur für .NET-Anwendungen?**
-   - Während sich dieses Tutorial auf .NET konzentriert, bietet Aspose auch Bibliotheken für andere Plattformen wie Java und Python.
+**Ist Aspose.Cells nur für .NET-Anwendungen?**  
+Während sich dieses Tutorial auf .NET konzentriert, bietet Aspose auch Bibliotheken für andere Plattformen wie Java und Python.
 
 ## Ressourcen
 - [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/)

@@ -169,20 +169,20 @@ Pronto para começar? Mergulhe no mundo dos arquivos Excel gerenciados programat
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.Cells para .NET?**
-   - Uma biblioteca que permite que aplicativos .NET leiam, gravem e manipulem arquivos do Excel.
-   
-2. **Posso usar o Aspose.Cells em projetos comerciais?**
-   - Sim, mas é necessária uma licença adquirida para uso em produção.
+**O que é Aspose.Cells para .NET?**  
+Uma biblioteca que permite que aplicativos .NET leiam, gravem e manipulem arquivos do Excel.
 
-3. **Como aplico estilos personalizados às células?**
-   - Use o `Style` métodos de objeto para personalizar fontes, cores e outros atributos.
+**Posso usar o Aspose.Cells em projetos comerciais?**  
+Sim, mas é necessária uma licença adquirida para uso em produção.
 
-4. **É possível manipular arquivos grandes do Excel com o Aspose.Cells?**
-   - Com certeza. Ele foi projetado para gerenciar grandes conjuntos de dados com eficiência.
+**Como aplico estilos personalizados às células?**  
+Use o `Style` métodos de objeto para personalizar fontes, cores e outros atributos.
 
-5. **Quais são alguns problemas comuns ao salvar arquivos do Excel?**
-   - Certifique-se de que os diretórios existam, verifique se há erros nos caminhos dos arquivos e verifique se as permissões necessárias estão definidas.
+**É possível manipular arquivos grandes do Excel com o Aspose.Cells?**  
+Com certeza. Ele foi projetado para gerenciar grandes conjuntos de dados com eficiência.
+
+**Quais são alguns problemas comuns ao salvar arquivos do Excel?**  
+Certifique-se de que os diretórios existam, verifique se há erros nos caminhos dos arquivos e verifique se as permissões necessárias estão definidas.
 
 ## Recursos
 

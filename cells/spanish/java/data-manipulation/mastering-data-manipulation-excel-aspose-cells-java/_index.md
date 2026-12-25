@@ -182,20 +182,20 @@ Para profundizar sus conocimientos, considere explorar funciones más avanzadas,
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo manejo los errores al guardar un archivo Excel?**
-   - Asegúrese de tener permisos de escritura en el directorio de destino y de que el archivo no esté abierto en otra aplicación.
+**¿Cómo manejo los errores al guardar un archivo Excel?**  
+Asegúrese de tener permisos de escritura en el directorio de destino y de que el archivo no esté abierto en otra aplicación.
 
-2. **¿Puede Aspose.Cells funcionar con versiones anteriores de archivos Excel (.xls)?**
-   - Sí, admite una amplia gama de formatos, incluido .xls, pero considere usar .xlsx para obtener funciones mejoradas.
+**¿Puede Aspose.Cells funcionar con versiones anteriores de archivos Excel (.xls)?**  
+Sí, admite una amplia gama de formatos, incluido .xls, pero considere usar .xlsx para obtener funciones mejoradas.
 
-3. **¿Existe un límite en la cantidad de hojas de trabajo que puedo agregar?**
-   - El límite práctico está determinado por la memoria de su sistema y las capacidades de manejo de Aspose.Cells.
+**¿Existe un límite en la cantidad de hojas de trabajo que puedo agregar?**  
+El límite práctico está determinado por la memoria de su sistema y las capacidades de manejo de Aspose.Cells.
 
-4. **¿Qué pasa si mi formato de fecha no se muestra correctamente?**
-   - Verifique nuevamente la configuración de estilo; los códigos de formato incorrectos podrían generar resultados inesperados.
+**¿Qué pasa si mi formato de fecha no se muestra correctamente?**  
+Verifique nuevamente la configuración de estilo; los códigos de formato incorrectos podrían generar resultados inesperados.
 
-5. **¿Dónde puedo encontrar más ejemplos del uso de Aspose.Cells para Java?**
-   - El [Repositorio de GitHub de Aspose.Cells](https://github.com/aspose-cells) Es un gran recurso para obtener ejemplos de código e ideas de proyectos.
+**¿Dónde puedo encontrar más ejemplos del uso de Aspose.Cells para Java?**  
+El [Repositorio de GitHub de Aspose.Cells](https://github.com/aspose-cells) Es un gran recurso para obtener ejemplos de código e ideas de proyectos.
 
 ## Recursos
 

@@ -144,16 +144,21 @@ Gratulálunk! Megtanultad, hogyan illessz be megjegyzéseket az Excel listaobjek
 **Következő lépések:** Próbálja meg ezeket a funkciókat megvalósítani a projektjeiben az adatkezelési folyamatok egyszerűsítése érdekében.
 
 ## GYIK szekció
-1. **Hogyan igényelhetek licencet az Aspose.Cells-hez?**
-   - Töltsd le a licencfájlt, és használd a `License` osztály, ahogy azt korábban bemutattuk.
-2. **Hozzáadhatok megjegyzéseket egyszerre több listaobjektumhoz?**
-   - Igen, ciklus segítségével végigmehetsz a munkalap összes listaobjektumon.
-3. **Milyen gyakori problémák merülnek fel a hozzászólások írásakor?**
-   - Győződjön meg arról, hogy a munkafüzet nem írásvédett, és ellenőrizze az érvényes adatkönyvtárakat.
-4. **Az Aspose.Cells kompatibilis más Java keretrendszerekkel?**
-   - Abszolút! Jól integrálható Mavennel, Gradle-lel és különféle IDE-kkel.
-5. **Hogyan kezeljem hatékonyan a nagy adathalmazokat?**
-   - Használja a kötegelt feldolgozást, és kezelje megfelelően a memóriabeállításokat.
+
+**Hogyan igényelhetek licencet az Aspose.Cells-hez?**  
+Töltsd le a licencfájlt, és használd a `License` osztály, ahogy azt korábban bemutattuk.
+
+**Hozzáadhatok megjegyzéseket egyszerre több listaobjektumhoz?**  
+Igen, ciklus segítségével végigmehetsz a munkalap összes listaobjektumon.
+
+**Milyen gyakori problémák merülnek fel a hozzászólások írásakor?**  
+Győződjön meg arról, hogy a munkafüzet nem írásvédett, és ellenőrizze az érvényes adatkönyvtárakat.
+
+**Az Aspose.Cells kompatibilis más Java keretrendszerekkel?**  
+Abszolút! Jól integrálható Mavennel, Gradle-lel és különféle IDE-kkel.
+
+**Hogyan kezeljem hatékonyan a nagy adathalmazokat?**  
+Használja a kötegelt feldolgozást, és kezelje megfelelően a memóriabeállításokat.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

@@ -168,20 +168,20 @@ Next steps? Experiment with different line configurations and integrate these te
 
 ## FAQ Section
 
-1. **Can I change the color of the arrowheads?**
-   - Yes, you can customize both line and arrowhead colors by setting `SolidFill.Color`.
+**Can I change the color of the arrowheads?**  
+Yes, you can customize both line and arrowhead colors by setting `SolidFill.Color`.
 
-2. **How do I add multiple lines with different arrowheads?**
-   - Add each line using the `worksheet.Shapes.AddLine` method, configuring arrowheads individually.
+**How do I add multiple lines with different arrowheads?**  
+Add each line using the `worksheet.Shapes.AddLine` method, configuring arrowheads individually.
 
-3. **What are the best practices for memory management in .NET when using Aspose.Cells?**
-   - Dispose of objects and use efficient file operations to minimize resource usage.
+**What are the best practices for memory management in .NET when using Aspose.Cells?**  
+Dispose of objects and use efficient file operations to minimize resource usage.
 
-4. **Is it possible to add other shapes along with lines?**
-   - Absolutely! Aspose.Cells supports a wide range of shapes including rectangles, ellipses, etc.
+**Is it possible to add other shapes along with lines?**  
+Absolutely! Aspose.Cells supports a wide range of shapes including rectangles, ellipses, etc.
 
-5. **How can I obtain a temporary license for evaluation purposes?**
-   - Visit the [Aspose site](https://purchase.aspose.com/temporary-license/) to request a temporary license.
+**How can I obtain a temporary license for evaluation purposes?**  
+Visit the [Aspose site](https://purchase.aspose.com/temporary-license/) to request a temporary license.
 
 ## Resources
 

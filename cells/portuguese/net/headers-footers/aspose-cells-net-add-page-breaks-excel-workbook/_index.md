@@ -153,16 +153,22 @@ Agora você domina a adição de quebras de página em pastas de trabalho do Exc
 Explore mais experimentando outros recursos oferecidos pelo Aspose.Cells, como manipulação de gráficos ou cálculos de fórmulas complexas.
 **Chamada para ação**: Experimente implementar essas soluções em seus projetos para ver a diferença que elas podem fazer!
 ## Seção de perguntas frequentes
-1. **O que é Aspose.Cells para .NET?**
-   - Uma biblioteca poderosa que fornece recursos abrangentes de gerenciamento de arquivos do Excel em aplicativos .NET.
-2. **Como obtenho uma licença para o Aspose.Cells?**
-   - Obtenha uma avaliação gratuita ou compre uma licença por meio dos links fornecidos na seção de recursos.
-3. **Posso usar o Aspose.Cells com diferentes versões do .NET?**
-   - Sim, ele suporta aplicativos .NET Framework e .NET Core.
-4. **Quais são alguns problemas comuns ao adicionar quebras de página?**
-   - Referências de células incorretas ou falta de permissões no diretório de saída podem causar erros.
-5. **Como otimizar o desempenho usando Aspose.Cells?**
-   - Utilize práticas de gerenciamento de memória, minimize o tamanho dos arquivos salvando apenas os dados necessários e use operações em massa sempre que possível.
+
+**O que é Aspose.Cells para .NET?**  
+Uma biblioteca poderosa que fornece recursos abrangentes de gerenciamento de arquivos do Excel em aplicativos .NET.
+
+**Como obtenho uma licença para o Aspose.Cells?**  
+Obtenha uma avaliação gratuita ou compre uma licença por meio dos links fornecidos na seção de recursos.
+
+**Posso usar o Aspose.Cells com diferentes versões do .NET?**  
+Sim, ele suporta aplicativos .NET Framework e .NET Core.
+
+**Quais são alguns problemas comuns ao adicionar quebras de página?**  
+Referências de células incorretas ou falta de permissões no diretório de saída podem causar erros.
+
+**Como otimizar o desempenho usando Aspose.Cells?**  
+Utilize práticas de gerenciamento de memória, minimize o tamanho dos arquivos salvando apenas os dados necessários e use operações em massa sempre que possível.
+
 ## Recursos
 - [Documentação](https://reference.aspose.com/cells/net/)
 - [Baixe Aspose.Cells para .NET](https://releases.aspose.com/cells/net/)

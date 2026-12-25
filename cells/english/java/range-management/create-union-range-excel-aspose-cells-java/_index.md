@@ -145,20 +145,20 @@ For further exploration, consider diving into more advanced features like condit
 
 ## FAQ Section
 
-1. **How do I handle exceptions when creating a union range?**
-   - Use try-catch blocks around your code to manage potential errors gracefully.
+**How do I handle exceptions when creating a union range?**  
+Use try-catch blocks around your code to manage potential errors gracefully.
 
-2. **Can I merge ranges from different sheets using Aspose.Cells?**
-   - No, union ranges must be within the same worksheet.
+**Can I merge ranges from different sheets using Aspose.Cells?**  
+No, union ranges must be within the same worksheet.
 
-3. **What happens if the specified ranges overlap in a union?**
-   - The overlapping cells will contain the value set for the union range.
+**What happens if the specified ranges overlap in a union?**  
+The overlapping cells will contain the value set for the union range.
 
-4. **Is there support for merging non-rectangular shapes?**
-   - Yes, Aspose.Cells handles complex shape unions seamlessly.
+**Is there support for merging non-rectangular shapes?**  
+Yes, Aspose.Cells handles complex shape unions seamlessly.
 
-5. **How do I update existing union ranges dynamically?**
-   - Recreate or modify your `UnionRange` object as needed and save changes using the workbook's `save` method.
+**How do I update existing union ranges dynamically?**  
+Recreate or modify your `UnionRange` object as needed and save changes using the workbook's `save` method.
 
 ## Resources
 

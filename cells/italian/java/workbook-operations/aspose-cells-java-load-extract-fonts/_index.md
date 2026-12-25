@@ -137,16 +137,21 @@ Problemi comuni possono includere percorsi di file errati o dipendenze mancanti.
 Ora hai imparato le basi dell'utilizzo **Aspose.Cells per Java** Per caricare cartelle di lavoro ed estrarre font. Queste competenze possono semplificare notevolmente i processi di gestione dei dati e garantire la coerenza tra i documenti Excel. Qual è il prossimo passo? Valutate l'opportunità di esplorare funzionalità avanzate di Aspose.Cells come la manipolazione di grafici, il calcolo di formule o l'integrazione di queste funzionalità in un'applicazione più ampia.
 
 ## Sezione FAQ
-1. **Come posso gestire diversi formati di file con Aspose.Cells?**
-   - Aspose.Cells supporta vari formati, tra cui XLSX, XLS e CSV. Fare riferimento a [documentazione](https://reference.aspose.com/cells/java/) per metodi specifici relativi a ciascun formato.
-2. **Quali sono alcuni errori comuni durante il caricamento delle cartelle di lavoro?**
-   - Problemi comuni includono errori nel percorso dei file o dipendenze mancanti. Verifica sempre i percorsi e assicurati che la build del progetto includa Aspose.Cells.
-3. **Posso estrarre le informazioni sui font dai file Excel protetti?**
-   - Sì, Aspose.Cells può gestire file protetti da password. Consultare la documentazione per i metodi per sbloccare queste cartelle di lavoro prima dell'estrazione.
-4. **Come posso personalizzare i dettagli di output del font?**
-   - Accedi a proprietà specifiche degli oggetti Font all'interno del ciclo per ottenere output personalizzati come nome e stile.
-5. **Cosa succede se riscontro problemi di prestazioni con file di grandi dimensioni?**
-   - Ottimizza caricando selettivamente i fogli o gli intervalli di dati necessari e prendi in considerazione l'utilizzo delle funzionalità di Aspose.Cells che consentono un uso efficiente della memoria.
+
+**Come posso gestire diversi formati di file con Aspose.Cells?**  
+Aspose.Cells supporta vari formati, tra cui XLSX, XLS e CSV. Fare riferimento a [documentazione](https://reference.aspose.com/cells/java/) per metodi specifici relativi a ciascun formato.
+
+**Quali sono alcuni errori comuni durante il caricamento delle cartelle di lavoro?**  
+Problemi comuni includono errori nel percorso dei file o dipendenze mancanti. Verifica sempre i percorsi e assicurati che la build del progetto includa Aspose.Cells.
+
+**Posso estrarre le informazioni sui font dai file Excel protetti?**  
+Sì, Aspose.Cells può gestire file protetti da password. Consultare la documentazione per i metodi per sbloccare queste cartelle di lavoro prima dell'estrazione.
+
+**Come posso personalizzare i dettagli di output del font?**  
+Accedi a proprietà specifiche degli oggetti Font all'interno del ciclo per ottenere output personalizzati come nome e stile.
+
+**Cosa succede se riscontro problemi di prestazioni con file di grandi dimensioni?**  
+Ottimizza caricando selettivamente i fogli o gli intervalli di dati necessari e prendi in considerazione l'utilizzo delle funzionalità di Aspose.Cells che consentono un uso efficiente della memoria.
 
 ## Risorse
 - [Documentazione Java di Aspose.Cells](https://reference.aspose.com/cells/java/)

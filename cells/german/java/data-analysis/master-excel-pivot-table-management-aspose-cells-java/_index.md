@@ -178,20 +178,20 @@ Mit dieser Anleitung verfügen Sie nun über die notwendigen Tools zur effektive
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Cells?**
-   - Eine Bibliothek zur programmgesteuerten Verwaltung von Excel-Dateien in verschiedenen Programmiersprachen, einschließlich Java.
-   
-2. **Wie gehe ich mit mehreren Pivot-Tabellen in einem Arbeitsblatt um?**
-   - Verwenden Sie Schleifenstrukturen, um über die von zurückgegebene Sammlung zu iterieren `getPivotTables()`.
+**Was ist Aspose.Cells?**  
+Eine Bibliothek zur programmgesteuerten Verwaltung von Excel-Dateien in verschiedenen Programmiersprachen, einschließlich Java.
 
-3. **Kann ich Datenquellen von Pivot-Tabellen dynamisch aktualisieren?**
-   - Ja, Aspose.Cells ermöglicht dynamische Aktualisierungen des Datenquellenbereichs von Pivot-Tabellen.
-   
-4. **Gibt es einen Leistungsunterschied zwischen dem Entfernen von Pivot-Tabellen nach Referenz und Position?**
-   - Bei kleinen Arbeitsmappen ist dies im Allgemeinen vernachlässigbar. Das Entfernen von Objektverweisen kann jedoch intuitiver sein.
+**Wie gehe ich mit mehreren Pivot-Tabellen in einem Arbeitsblatt um?**  
+Verwenden Sie Schleifenstrukturen, um über die von zurückgegebene Sammlung zu iterieren `getPivotTables()`.
 
-5. **Kann ich Aspose.Cells effizient für große Excel-Dateien verwenden?**
-   - Ja, der Einsatz von Speicheroptimierungstechniken gewährleistet eine effiziente Handhabung größerer Dateien.
+**Kann ich Datenquellen von Pivot-Tabellen dynamisch aktualisieren?**  
+Ja, Aspose.Cells ermöglicht dynamische Aktualisierungen des Datenquellenbereichs von Pivot-Tabellen.
+
+**Gibt es einen Leistungsunterschied zwischen dem Entfernen von Pivot-Tabellen nach Referenz und Position?**  
+Bei kleinen Arbeitsmappen ist dies im Allgemeinen vernachlässigbar. Das Entfernen von Objektverweisen kann jedoch intuitiver sein.
+
+**Kann ich Aspose.Cells effizient für große Excel-Dateien verwenden?**  
+Ja, der Einsatz von Speicheroptimierungstechniken gewährleistet eine effiziente Handhabung größerer Dateien.
 
 ## Ressourcen
 

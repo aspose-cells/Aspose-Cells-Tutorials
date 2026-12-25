@@ -149,20 +149,20 @@ Uygulamanızın verimli bir şekilde çalışmasını sağlamak için şu ipuçl
 
 ## SSS Bölümü
 
-1. **Aspose.Cells for .NET'i nasıl kurarım?**  
-   Yukarıda gösterildiği gibi NuGet CLI veya Paket Yöneticisi Konsolunu kullanın.
+**Aspose.Cells for .NET'i nasıl kurarım?**  
+Yukarıda gösterildiği gibi NuGet CLI veya Paket Yöneticisi Konsolunu kullanın.
 
-2. **Birden fazla aralığı aynı anda birleştirebilir miyim?**  
-   Evet, ayrı bir `Range` Birleştirmek istediğiniz her bölüm için nesneler.
+**Birden fazla aralığı aynı anda birleştirebilir miyim?**  
+Evet, ayrı bir `Range` Birleştirmek istediğiniz her bölüm için nesneler.
 
-3. **Belirtilen dizin mevcut değilse ne olur?**  
-   Kaydetme işlemi başarısız olacaktır; dizin yolunuzun doğru ve erişilebilir olduğundan emin olun.
+**Belirtilen dizin mevcut değilse ne olur?**  
+Kaydetme işlemi başarısız olacaktır; dizin yolunuzun doğru ve erişilebilir olduğundan emin olun.
 
-4. **Birleştirebileceğim hücre sayısında bir sınır var mı?**  
-   Aspose.Cells geniş aralıkları destekler, ancak performans sistem kaynaklarına bağlı olarak değişebilir.
+**Birleştirebileceğim hücre sayısında bir sınır var mı?**  
+Aspose.Cells geniş aralıkları destekler, ancak performans sistem kaynaklarına bağlı olarak değişebilir.
 
-5. **Birleştirilmiş hücrelere biçimlendirme nasıl uygulanır?**  
-   Kullanmak `Style` Birleştirmeden sonra Aspose.Cells'de özelleştirme için kullanılabilen nesneler.
+**Birleştirilmiş hücrelere biçimlendirme nasıl uygulanır?**  
+Kullanmak `Style` Birleştirmeden sonra Aspose.Cells'de özelleştirme için kullanılabilen nesneler.
 
 ## Kaynaklar
 

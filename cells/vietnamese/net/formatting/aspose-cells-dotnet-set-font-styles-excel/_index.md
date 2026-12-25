@@ -144,20 +144,20 @@ Sẵn sàng nâng cao tệp Excel của bạn? Hãy bắt đầu thử nghiệm 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Cells for .NET được sử dụng để làm gì?**
-   - Đây là thư viện được thiết kế để tạo, sửa đổi và chuyển đổi bảng tính Excel theo chương trình.
+**Aspose.Cells for .NET được sử dụng để làm gì?**  
+Đây là thư viện được thiết kế để tạo, sửa đổi và chuyển đổi bảng tính Excel theo chương trình.
 
-2. **Tôi có thể thay đổi kiểu phông chữ khác ngoài phông chữ in đậm không?**
-   - Có! Bạn có thể sửa đổi nhiều khía cạnh khác nhau như màu sắc, kích thước và chữ nghiêng bằng các phương pháp tương tự.
+**Tôi có thể thay đổi kiểu phông chữ khác ngoài phông chữ in đậm không?**  
+Có! Bạn có thể sửa đổi nhiều khía cạnh khác nhau như màu sắc, kích thước và chữ nghiêng bằng các phương pháp tương tự.
 
-3. **Làm thế nào để áp dụng nhiều kiểu cho nhiều ô khác nhau cùng một lúc?**
-   - Lặp qua phạm vi ô mong muốn và áp dụng cài đặt kiểu riêng lẻ hoặc hàng loạt.
+**Làm thế nào để áp dụng nhiều kiểu cho nhiều ô khác nhau cùng một lúc?**  
+Lặp qua phạm vi ô mong muốn và áp dụng cài đặt kiểu riêng lẻ hoặc hàng loạt.
 
-4. **Aspose.Cells có tương thích với mọi phiên bản Excel không?**
-   - Nó hỗ trợ nhiều định dạng, từ Excel 97/2000 đến các định dạng mới hơn như XLSX.
+**Aspose.Cells có tương thích với mọi phiên bản Excel không?**  
+Nó hỗ trợ nhiều định dạng, từ Excel 97/2000 đến các định dạng mới hơn như XLSX.
 
-5. **Tôi có thể tìm thêm tài nguyên về Aspose.Cells cho .NET ở đâu?**
-   - Kiểm tra các [tài liệu chính thức](https://reference.aspose.com/cells/net/) và diễn đàn cộng đồng để có hướng dẫn chi tiết và hỗ trợ.
+**Tôi có thể tìm thêm tài nguyên về Aspose.Cells cho .NET ở đâu?**  
+Kiểm tra các [tài liệu chính thức](https://reference.aspose.com/cells/net/) và diễn đàn cộng đồng để có hướng dẫn chi tiết và hỗ trợ.
 
 ## Tài nguyên
 - **Tài liệu**: Hướng dẫn toàn diện về cách sử dụng các tính năng của Aspose.Cells. [Ghé thăm tại đây](https://reference.aspose.com/cells/net/)

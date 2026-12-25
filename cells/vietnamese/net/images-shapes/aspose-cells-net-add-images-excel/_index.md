@@ -131,13 +131,18 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách tận dụng 
 - Khám phá các thư viện Aspose khác để có giải pháp quản lý tài liệu toàn diện.
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để cài đặt Aspose.Cells trên môi trường Linux?**
-   - Bạn có thể sử dụng .NET Core để chạy các ứng dụng C#, bao gồm cả những ứng dụng có gói Aspose.Cells.
-2. **Tôi có thể thêm nhiều hình ảnh vào một bảng tính không?**
-   - Vâng, bạn có thể gọi `worksheet.Pictures.Add` nhiều lần cho nhiều hình ảnh và vị trí khác nhau.
-3. **Aspose.Cells hỗ trợ những định dạng hình ảnh nào?**
-   - Các định dạng phổ biến như JPEG, PNG, BMP, v.v. đều được hỗ trợ.
-4. **Làm thế nào để đảm bảo sổ làm việc của tôi được lưu đúng cách?**
-   - Xác minh đường dẫn thư mục đầu ra là chính xác và có quyền ghi.
-5. **Tôi có thể thay đổi kích thước hình ảnh theo chương trình không?**
-   - Có, sử dụng các thuộc tính như `picture.WidthScale` Và `picture.HeightScale`.
+
+**Làm thế nào để cài đặt Aspose.Cells trên môi trường Linux?**  
+Bạn có thể sử dụng .NET Core để chạy các ứng dụng C#, bao gồm cả những ứng dụng có gói Aspose.Cells.
+
+**Tôi có thể thêm nhiều hình ảnh vào một bảng tính không?**  
+Vâng, bạn có thể gọi `worksheet.Pictures.Add` nhiều lần cho nhiều hình ảnh và vị trí khác nhau.
+
+**Aspose.Cells hỗ trợ những định dạng hình ảnh nào?**  
+Các định dạng phổ biến như JPEG, PNG, BMP, v.v. đều được hỗ trợ.
+
+**Làm thế nào để đảm bảo sổ làm việc của tôi được lưu đúng cách?**  
+Xác minh đường dẫn thư mục đầu ra là chính xác và có quyền ghi.
+
+**Tôi có thể thay đổi kích thước hình ảnh theo chương trình không?**  
+Có, sử dụng các thuộc tính như `picture.WidthScale` Và `picture.HeightScale`.

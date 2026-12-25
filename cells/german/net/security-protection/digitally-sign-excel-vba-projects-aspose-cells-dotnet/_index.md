@@ -159,20 +159,21 @@ Sie haben erfolgreich gelernt, wie Sie VBA-Projekte in Excel-Dateien mit Aspose.
 Bereit für die Implementierung dieser Lösung? Weitere Informationen finden Sie in den offiziellen Ressourcen unten!
 
 ## FAQ-Bereich
-1. **Was ist eine digitale Signatur in Excel-VBA-Projekten?**
-   - Eine digitale Signatur bestätigt, dass das VBA-Projekt einer Excel-Datei seit der Signierung nicht geändert wurde, und stellt so die Datenintegrität und -authentizität sicher.
 
-2. **Kann ich Aspose.Cells verwenden, um mehrere Dateien gleichzeitig digital zu signieren?**
-   - Ja, Sie können den Prozess mithilfe von Batch-Skripten automatisieren oder zur Massenverarbeitung in Ihre vorhandenen Systeme integrieren.
+**Was ist eine digitale Signatur in Excel-VBA-Projekten?**  
+Eine digitale Signatur bestätigt, dass das VBA-Projekt einer Excel-Datei seit der Signierung nicht geändert wurde, und stellt so die Datenintegrität und -authentizität sicher.
 
-3. **Was soll ich tun, wenn mein Zertifikatspasswort verloren geht?**
-   - Wenden Sie sich nach Möglichkeit an die ausstellende Zertifizierungsstelle (CA). Andernfalls generieren Sie ein neues Zertifikat und signieren Sie die Dateien erneut.
+**Kann ich Aspose.Cells verwenden, um mehrere Dateien gleichzeitig digital zu signieren?**  
+Ja, Sie können den Prozess mithilfe von Batch-Skripten automatisieren oder zur Massenverarbeitung in Ihre vorhandenen Systeme integrieren.
 
-4. **Welchen Einfluss hat die digitale Signatur auf die Leistung von Excel-Dateien?**
-   - Digitale Signaturen haben nur minimale Auswirkungen auf die Leistung, fügen jedoch eine wesentliche Sicherheitsebene hinzu, ohne die Benutzerfreundlichkeit zu beeinträchtigen.
+**Was soll ich tun, wenn mein Zertifikatspasswort verloren geht?**  
+Wenden Sie sich nach Möglichkeit an die ausstellende Zertifizierungsstelle (CA). Andernfalls generieren Sie ein neues Zertifikat und signieren Sie die Dateien erneut.
 
-5. **Gibt es Einschränkungen für digital signierte VBA-Projekte?**
-   - Nach der Signierung kann VBA-Code nicht mehr geändert werden, es sei denn, er wird mit einer neuen Signatur erneut signiert, was bei häufigen Aktualisierungen möglicherweise nicht immer praktikabel ist.
+**Welchen Einfluss hat die digitale Signatur auf die Leistung von Excel-Dateien?**  
+Digitale Signaturen haben nur minimale Auswirkungen auf die Leistung, fügen jedoch eine wesentliche Sicherheitsebene hinzu, ohne die Benutzerfreundlichkeit zu beeinträchtigen.
+
+**Gibt es Einschränkungen für digital signierte VBA-Projekte?**  
+Nach der Signierung kann VBA-Code nicht mehr geändert werden, es sei denn, er wird mit einer neuen Signatur erneut signiert, was bei häufigen Aktualisierungen möglicherweise nicht immer praktikabel ist.
 
 ## Ressourcen
 - [Aspose.Cells-Dokumentation](https://docs.aspose.com/cells/net/)

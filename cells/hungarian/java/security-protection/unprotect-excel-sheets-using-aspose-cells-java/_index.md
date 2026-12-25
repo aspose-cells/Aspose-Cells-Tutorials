@@ -148,16 +148,20 @@ Készen állsz a további kihívásokra? Vezesd be ezt a megoldást, és nézd m
 
 ## GYIK szekció
 
-1. **Feloldhatom egyszerre több munkalap védelmét?**
-   - Igen, hurok `WorksheetCollection` az egyes lapok egyenkénti eléréséhez és védelmének feloldásához.
-2. **Mi történik, ha a jelszó helytelen?**
-   - Kivétel keletkezik; kezelje ezt a forgatókönyvet megfelelő hibakezelési logikával.
-3. **Lehetséges-e újra védelemmel ellátni egy munkalapot a védelem eltávolítása után?**
-   - Feltétlenül! Használd `worksheet.protect("password")` hogy újra alkalmazza a védelmet.
-4. **Használhatom az Aspose.Cells-t kereskedelmi célú licencvásárlás nélkül?**
-   - A próbaidőszakon túli kereskedelmi célú felhasználáshoz ideiglenes vagy megvásárolt licenc szükséges.
-5. **Milyen gyakori integrációs kihívások merülnek fel az Aspose.Cells használatával?**
-   - A nagy fájlok hatékony kezelése és a különböző Excel-verziók közötti kompatibilitás biztosítása kihívást jelenthet, de a bevált gyakorlatok betartásával kezelhető.
+**Feloldhatom egyszerre több munkalap védelmét?**  
+Igen, hurok `WorksheetCollection` az egyes lapok egyenkénti eléréséhez és védelmének feloldásához.
+
+**Mi történik, ha a jelszó helytelen?**  
+Kivétel keletkezik; kezelje ezt a forgatókönyvet megfelelő hibakezelési logikával.
+
+**Lehetséges-e újra védelemmel ellátni egy munkalapot a védelem eltávolítása után?**  
+Feltétlenül! Használd `worksheet.protect("password")` hogy újra alkalmazza a védelmet.
+
+**Használhatom az Aspose.Cells-t kereskedelmi célú licencvásárlás nélkül?**  
+A próbaidőszakon túli kereskedelmi célú felhasználáshoz ideiglenes vagy megvásárolt licenc szükséges.
+
+**Milyen gyakori integrációs kihívások merülnek fel az Aspose.Cells használatával?**  
+A nagy fájlok hatékony kezelése és a különböző Excel-verziók közötti kompatibilitás biztosítása kihívást jelenthet, de a bevált gyakorlatok betartásával kezelhető.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

@@ -209,21 +209,21 @@ Explore mais recursos do Aspose.Cells verificando seu [documentação](https://r
 
 ### Perguntas frequentes
 
-1. **Posso salvar pastas de trabalho em formatos diferentes de `.xls`?**
-   - Sim, o Aspose.Cells suporta vários formatos, incluindo `.xlsx`, `.csv`, `.pdf`, e muito mais.
+**Posso salvar pastas de trabalho em formatos diferentes de `.xls`?**  
+Sim, o Aspose.Cells suporta vários formatos, incluindo `.xlsx`, `.csv`, `.pdf`, e muito mais.
 
-2. **Quais são os requisitos de sistema para usar o Aspose.Cells?**
-   - Ele roda em qualquer ambiente .NET (Windows, Linux, macOS) com suporte para .NET Core, .NET Framework ou .NET Standard.
+**Quais são os requisitos de sistema para usar o Aspose.Cells?**  
+Ele roda em qualquer ambiente .NET (Windows, Linux, macOS) com suporte para .NET Core, .NET Framework ou .NET Standard.
 
-3. **Como lidar com grandes conjuntos de dados em arquivos do Excel?**
-   - Use técnicas eficientes de gerenciamento de memória e considere o processamento assíncrono para arquivos grandes.
+**Como lidar com grandes conjuntos de dados em arquivos do Excel?**  
+Use técnicas eficientes de gerenciamento de memória e considere o processamento assíncrono para arquivos grandes.
 
-4. **Existe um limite para o número de folhas que posso criar?**
-   - Não há limite estrito, mas o desempenho pode diminuir com um número excessivo de folhas ou volume de dados.
+**Existe um limite para o número de folhas que posso criar?**  
+Não há limite estrito, mas o desempenho pode diminuir com um número excessivo de folhas ou volume de dados.
 
-5. **O que devo fazer se meu arquivo salvo não abrir no Excel 97-2003?**
-   - Certifique-se de que você está usando `SaveFormat.Excel97To2003` e verifique as configurações de compatibilidade no seu sistema.
-   - Verifique se você está usando recursos não suportados no formato 97-2003.
+**O que devo fazer se meu arquivo salvo não abrir no Excel 97-2003?**  
+Certifique-se de que você está usando `SaveFormat.Excel97To2003` e verifique as configurações de compatibilidade no seu sistema.
+- Verifique se você está usando recursos não suportados no formato 97-2003.
 
 Explore estes recursos para aprofundar seu conhecimento sobre o Aspose.Cells:
 

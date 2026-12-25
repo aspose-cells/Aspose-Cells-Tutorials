@@ -170,16 +170,21 @@ Bây giờ bạn đã học cách thêm hình vòng cung với tô màu gradient
 **Các bước tiếp theo:** Thử nghiệm bằng cách thêm các hình dạng khác nhau hoặc tích hợp các tệp Excel của bạn vào các dự án lớn hơn.
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để bắt đầu sử dụng Aspose.Cells cho Java?**
-   - Cài đặt thư viện thông qua Maven/Gradle và áp dụng giấy phép nếu cần.
-2. **Tôi có thể thêm các hình dạng khác ngoài hình cung không?**
-   - Vâng, khám phá `MsoDrawingType` để có nhiều lựa chọn khác nhau.
-3. **Những biện pháp tốt nhất để quản lý các tệp Excel lớn là gì?**
-   - Sử dụng API phát trực tuyến để xử lý dữ liệu hiệu quả.
-4. **Tôi có thể tùy chỉnh thêm độ dốc như thế nào?**
-   - Thử nghiệm với nhiều kiểu chuyển màu và điểm dừng màu khác nhau.
-5. **Aspose.Cells Java có miễn phí sử dụng không?**
-   - Có phiên bản dùng thử nhưng có thể cần phải có giấy phép để sử dụng đầy đủ chức năng.
+
+**Làm thế nào để bắt đầu sử dụng Aspose.Cells cho Java?**  
+Cài đặt thư viện thông qua Maven/Gradle và áp dụng giấy phép nếu cần.
+
+**Tôi có thể thêm các hình dạng khác ngoài hình cung không?**  
+Vâng, khám phá `MsoDrawingType` để có nhiều lựa chọn khác nhau.
+
+**Những biện pháp tốt nhất để quản lý các tệp Excel lớn là gì?**  
+Sử dụng API phát trực tuyến để xử lý dữ liệu hiệu quả.
+
+**Tôi có thể tùy chỉnh thêm độ dốc như thế nào?**  
+Thử nghiệm với nhiều kiểu chuyển màu và điểm dừng màu khác nhau.
+
+**Aspose.Cells Java có miễn phí sử dụng không?**  
+Có phiên bản dùng thử nhưng có thể cần phải có giấy phép để sử dụng đầy đủ chức năng.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/cells/java/)

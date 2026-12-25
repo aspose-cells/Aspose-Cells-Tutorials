@@ -134,18 +134,6 @@ ArrayList<String> lstLabels = ch.getCategoryAxis().getAxisLabels();
 ## Conclusão
 Você agora tem um método completo e pronto para produção para **manipular arquivos Excel grandes** e extrair seus rótulos de eixo de gráfico usando Aspose.Cells for Java. Desde o carregamento da pasta de trabalho até a leitura dos rótulos após o cálculo do gráfico, cada passo está coberto. Sinta-se à vontade para experimentar tipos de gráfico adicionais, eixos secundários ou formatação personalizada ao integrar isso em suas aplicações.
 
-## Seção de Perguntas Frequentes
-1. **Como eu manipulo arquivos Excel grandes de forma eficiente?**  
-   - Considere dividir o processamento em tarefas menores, usar APIs de streaming e descartar explicitamente os objetos.  
-2. **Posso usar Aspose.Cells com outras linguagens de programação?**  
-   - Sim, a Aspose fornece bibliotecas para .NET, C++, Python e mais.  
-3. **E se meu gráfico tiver múltiplos eixos?**  
-   - Acesse cada eixo via métodos como `getSecondaryCategoryAxis()`.  
-4. **Como posso formatar os rótulos recuperados?**  
-   - Use as APIs de formatação do Aspose.Cells após obter as strings dos rótulos.  
-5. **Existe suporte para gráficos 3D?**  
-   - Sim, Aspose.Cells suporta tipos de gráficos 3D; a extração de eixo funciona de forma semelhante.
-
 ## Perguntas Frequentes
 **Q: Essa abordagem funciona com pastas de trabalho protegidas por senha?**  
 A: Sim. Abra a pasta de trabalho com um objeto `LoadOptions` que inclui a senha.
@@ -161,6 +149,21 @@ A: Sim, uma licença permanente remove limites de avaliação e fornece suporte 
 
 **Q: Onde posso encontrar mais exemplos de manipulação de gráficos?**  
 A: A documentação oficial e os projetos de exemplo contêm muitos cenários adicionais.
+
+**Q: Como eu manipulo arquivos Excel grandes de forma eficiente?**  
+A: Considere dividir o processamento em tarefas menores, usar APIs de streaming e descartar explicitamente os objetos.  
+
+**Q: Posso usar Aspose.Cells com outras linguagens de programação?**  
+A: Sim, a Aspose fornece bibliotecas para .NET, C++, Python e mais.  
+
+**Q: E se meu gráfico tiver múltiplos eixos?**  
+A: Acesse cada eixo via métodos como `getSecondaryCategoryAxis()`.  
+
+**Q: Como posso formatar os rótulos recuperados?**  
+A: Use as APIs de formatação do Aspose.Cells após obter as strings dos rótulos.  
+
+**Q: Existe suporte para gráficos 3D?**  
+A: Sim, Aspose.Cells suporta tipos de gráficos 3D; a extração de eixo funciona de forma semelhante.
 
 ## Recursos
 - **Documentação:** [Aspose.Cells Java Reference](https://reference.aspose.com/cells/java/)  

@@ -130,16 +130,21 @@ Vous avez appris à utiliser Aspose.Cells pour .NET pour ouvrir des fichiers Exc
 **Essayez d’implémenter cette solution dans votre prochain projet !**
 
 ## Section FAQ
-1. **Quelle est la différence entre la lecture de fichiers Excel et de fichiers texte à l’aide de C# ?**
-   - La lecture de fichiers Excel implique l'analyse des données de cellules et des formules, tandis que les fichiers texte sont traités comme des chaînes simples.
-2. **Aspose.Cells peut-il gérer efficacement les fichiers Excel volumineux ?**
-   - Oui, il est optimisé pour les performances avec des options permettant de travailler avec des feuilles ou des cellules spécifiques.
-3. **De quoi ai-je besoin pour commencer à utiliser Aspose.Cells dans mon projet ?**
-   - Installez le package via NuGet et assurez-vous d’avoir configuré un environnement .NET.
-4. **Y a-t-il des frais associés à l’utilisation d’Aspose.Cells ?**
-   - Un essai gratuit est disponible, mais les fonctionnalités complètes nécessitent l'achat d'une licence ou l'obtention d'une licence temporaire.
-5. **Comment puis-je gérer les erreurs lors de l'ouverture de fichiers avec Aspose.Cells ?**
-   - Utilisez des blocs try-catch pour gérer les exceptions et garantir que votre application peut gérer correctement les problèmes d'accès aux fichiers.
+
+**Quelle est la différence entre la lecture de fichiers Excel et de fichiers texte à l’aide de C# ?**  
+La lecture de fichiers Excel implique l'analyse des données de cellules et des formules, tandis que les fichiers texte sont traités comme des chaînes simples.
+
+**Aspose.Cells peut-il gérer efficacement les fichiers Excel volumineux ?**  
+Oui, il est optimisé pour les performances avec des options permettant de travailler avec des feuilles ou des cellules spécifiques.
+
+**De quoi ai-je besoin pour commencer à utiliser Aspose.Cells dans mon projet ?**  
+Installez le package via NuGet et assurez-vous d’avoir configuré un environnement .NET.
+
+**Y a-t-il des frais associés à l’utilisation d’Aspose.Cells ?**  
+Un essai gratuit est disponible, mais les fonctionnalités complètes nécessitent l'achat d'une licence ou l'obtention d'une licence temporaire.
+
+**Comment puis-je gérer les erreurs lors de l'ouverture de fichiers avec Aspose.Cells ?**  
+Utilisez des blocs try-catch pour gérer les exceptions et garantir que votre application peut gérer correctement les problèmes d'accès aux fichiers.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/cells/net/)

@@ -102,16 +102,22 @@ Untuk memastikan kinerja optimal saat menggunakan Aspose.Cells Java:
 Panduan ini membahas cara menyalin beberapa kolom dalam lembar kerja menggunakan Aspose.Cells Java, mulai dari menyiapkan lingkungan hingga menerapkan kode. Otomatiskan tugas berulang di Excel dan sederhanakan proses manajemen data Anda.
 **Következő lépések**: Jelajahi fitur lain Aspose.Cells untuk Java, seperti pemformatan bersyarat atau pembuatan bagan, untuk lebih meningkatkan keterampilan otomatisasi Excel Anda.
 ## GYIK szekció
-1. **Bagaimana cara mengatasi kesalahan saat menyalin kolom?**
-   - Pastikan indeks sumber dan tujuan benar dan dalam batasan data yang tersedia.
-2. **Bisakah saya menyalin kolom di beberapa lembar kerja berbeda dengan Aspose.Cells?**
-   - Ya, dengan mengakses lembar kerja lain `Cells` koleksi serupa dengan cara kita mengakses lembar "Kolom".
-3. **Apa yang harus saya lakukan jika kolom yang saya salin berisi rumus yang perlu diperbarui?**
-   - Hitung ulang atau segarkan sel dependen setelah menyalin menggunakan metode buku kerja seperti `calculateFormula()`.
-4. **Apakah ada batasan jumlah kolom yang dapat saya salin?**
-   - Secara umum, tidak ada batasan yang tegas kecuali kendala memori dan batasan kolom Excel (misalnya, 16.384 dalam versi modern).
-5. **Bagaimana cara mengintegrasikan fungsi ini ke dalam aplikasi Java yang ada?**
-   - Impor kelas Aspose.Cells, inisialisasi `Workbook` objek dengan jalur berkas Anda, dan terapkan metode seperti yang ditunjukkan.
+
+**Bagaimana cara mengatasi kesalahan saat menyalin kolom?**  
+Pastikan indeks sumber dan tujuan benar dan dalam batasan data yang tersedia.
+
+**Bisakah saya menyalin kolom di beberapa lembar kerja berbeda dengan Aspose.Cells?**  
+Ya, dengan mengakses lembar kerja lain `Cells` koleksi serupa dengan cara kita mengakses lembar "Kolom".
+
+**Apa yang harus saya lakukan jika kolom yang saya salin berisi rumus yang perlu diperbarui?**  
+Hitung ulang atau segarkan sel dependen setelah menyalin menggunakan metode buku kerja seperti `calculateFormula()`.
+
+**Apakah ada batasan jumlah kolom yang dapat saya salin?**  
+Secara umum, tidak ada batasan yang tegas kecuali kendala memori dan batasan kolom Excel (misalnya, 16.384 dalam versi modern).
+
+**Bagaimana cara mengintegrasikan fungsi ini ke dalam aplikasi Java yang ada?**  
+Impor kelas Aspose.Cells, inisialisasi `Workbook` objek dengan jalur berkas Anda, dan terapkan metode seperti yang ditunjukkan.
+
 ## Erőforrás
 - [Dokumentasi Aspose.Cells untuk Java](https://reference.aspose.com/cells/java/)
 - [Unduh Rilis Terbaru](https://releases.aspose.com/cells/java/)

@@ -155,20 +155,20 @@ Khám phá các tính năng nâng cao hơn của Aspose.Cells bằng cách tìm 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để cài đặt Aspose.Cells cho Java?**
-   - Sử dụng Maven hoặc Gradle để thêm phần phụ thuộc và đảm bảo môi trường của bạn được thiết lập chính xác.
+**Làm thế nào để cài đặt Aspose.Cells cho Java?**  
+Sử dụng Maven hoặc Gradle để thêm phần phụ thuộc và đảm bảo môi trường của bạn được thiết lập chính xác.
 
-2. **Tôi có thể sử dụng Aspose.Cells mà không cần giấy phép không?**
-   - Có, nhưng có giới hạn. Hãy cân nhắc việc xin giấy phép tạm thời để có quyền truy cập đầy đủ.
+**Tôi có thể sử dụng Aspose.Cells mà không cần giấy phép không?**  
+Có, nhưng có giới hạn. Hãy cân nhắc việc xin giấy phép tạm thời để có quyền truy cập đầy đủ.
 
-3. **Bảng trục có thể được hiển thị ở những dạng nào khi sử dụng Aspose.Cells Java?**
-   - Hỗ trợ các dạng biểu mẫu Compact, Outline và Tableular.
+**Bảng trục có thể được hiển thị ở những dạng nào khi sử dụng Aspose.Cells Java?**  
+Hỗ trợ các dạng biểu mẫu Compact, Outline và Tableular.
 
-4. **Làm thế nào để khắc phục sự cố thường gặp với Aspose.Cells?**
-   - Kiểm tra [diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9) để tìm giải pháp cho những vấn đề thường gặp.
+**Làm thế nào để khắc phục sự cố thường gặp với Aspose.Cells?**  
+Kiểm tra [diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9) để tìm giải pháp cho những vấn đề thường gặp.
 
-5. **Aspose.Cells Java có phù hợp với các tập dữ liệu lớn không?**
-   - Có, nhưng hãy đảm bảo hệ thống của bạn có đủ tài nguyên và tuân thủ các biện pháp tốt nhất để có hiệu suất tối ưu.
+**Aspose.Cells Java có phù hợp với các tập dữ liệu lớn không?**  
+Có, nhưng hãy đảm bảo hệ thống của bạn có đủ tài nguyên và tuân thủ các biện pháp tốt nhất để có hiệu suất tối ưu.
 
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu Aspose.Cells cho Java](https://reference.aspose.com/cells/java/)

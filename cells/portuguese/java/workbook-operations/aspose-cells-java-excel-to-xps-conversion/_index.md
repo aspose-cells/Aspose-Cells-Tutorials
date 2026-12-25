@@ -119,16 +119,20 @@ Para explorar mais, considere experimentar outros formatos de conversão suporta
 
 ## Seção de perguntas frequentes
 
-1. **Qual é a diferença entre XPS e PDF?**
-   - Ambos são formatos de layout fixo, mas o XPS foi desenvolvido pela Microsoft, enquanto o PDF pela Adobe.
-2. **Posso converter várias planilhas de um arquivo Excel em um único documento XPS?**
-   - Sim, o Aspose.Cells manipula todas as planilhas da pasta de trabalho durante a conversão.
-3. **Como posso garantir que o XPS convertido mantenha a formatação do Excel?**
-   - O Aspose.Cells foi projetado para preservar a maioria dos recursos de formatação durante a conversão.
-4. **Existe uma maneira de converter vários arquivos de uma só vez?**
-   - Implemente um loop em seu aplicativo Java para processar vários arquivos sequencialmente.
-5. **Posso usar esse método para grandes conjuntos de dados sem problemas de desempenho?**
-   - Sim, otimizar o uso da memória e usar práticas eficientes de tratamento de dados pode atenuar problemas de desempenho.
+**Qual é a diferença entre XPS e PDF?**  
+Ambos são formatos de layout fixo, mas o XPS foi desenvolvido pela Microsoft, enquanto o PDF pela Adobe.
+
+**Posso converter várias planilhas de um arquivo Excel em um único documento XPS?**  
+Sim, o Aspose.Cells manipula todas as planilhas da pasta de trabalho durante a conversão.
+
+**Como posso garantir que o XPS convertido mantenha a formatação do Excel?**  
+O Aspose.Cells foi projetado para preservar a maioria dos recursos de formatação durante a conversão.
+
+**Existe uma maneira de converter vários arquivos de uma só vez?**  
+Implemente um loop em seu aplicativo Java para processar vários arquivos sequencialmente.
+
+**Posso usar esse método para grandes conjuntos de dados sem problemas de desempenho?**  
+Sim, otimizar o uso da memória e usar práticas eficientes de tratamento de dados pode atenuar problemas de desempenho.
 
 ## Recursos
 - [Documentação do Aspose.Cells](https://reference.aspose.com/cells/java/)

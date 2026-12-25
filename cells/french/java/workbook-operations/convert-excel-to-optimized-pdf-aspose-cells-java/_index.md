@@ -127,16 +127,21 @@ Cette étape écrit votre fichier PDF optimisé dans le répertoire spécifié.
 En suivant ce guide, vous avez appris à charger un fichier Excel dans un `Workbook` Créez un objet et enregistrez-le au format PDF optimisé avec Aspose.Cells pour Java. Ces compétences sont précieuses dans de nombreux contextes professionnels où efficacité et qualité sont primordiales. Envie d'approfondir vos compétences ? Explorez les fonctionnalités avancées d'Aspose.Cells !
 
 ## Section FAQ
-1. **Quelle est la version minimale du JDK requise pour Aspose.Cells ?**
-   - JDK 8 ou supérieur.
-2. **Comment réduire la taille d'un fichier PDF à l'aide d'Aspose.Cells ?**
-   - Utiliser `PdfSaveOptions` avec des types d'optimisation comme `MINIMUM_SIZE`.
-3. **Aspose.Cells peut-il gérer des fichiers Excel complexes avec des macros ?**
-   - Oui, mais certaines fonctionnalités peuvent nécessiter une licence payante pour bénéficier de toutes les fonctionnalités.
-4. **Existe-t-il une limite au nombre de feuilles de calcul que je peux convertir en PDF ?**
-   - Aucune limite inhérente, mais les performances peuvent varier en fonction des ressources système.
-5. **Comment résoudre les problèmes de chemin de fichier dans Aspose.Cells ?**
-   - Assurez-vous que tous les répertoires sont correctement spécifiés et accessibles par votre application Java.
+
+**Quelle est la version minimale du JDK requise pour Aspose.Cells ?**  
+JDK 8 ou supérieur.
+
+**Comment réduire la taille d'un fichier PDF à l'aide d'Aspose.Cells ?**  
+Utiliser `PdfSaveOptions` avec des types d'optimisation comme `MINIMUM_SIZE`.
+
+**Aspose.Cells peut-il gérer des fichiers Excel complexes avec des macros ?**  
+Oui, mais certaines fonctionnalités peuvent nécessiter une licence payante pour bénéficier de toutes les fonctionnalités.
+
+**Existe-t-il une limite au nombre de feuilles de calcul que je peux convertir en PDF ?**  
+Aucune limite inhérente, mais les performances peuvent varier en fonction des ressources système.
+
+**Comment résoudre les problèmes de chemin de fichier dans Aspose.Cells ?**  
+Assurez-vous que tous les répertoires sont correctement spécifiés et accessibles par votre application Java.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/cells/java/)

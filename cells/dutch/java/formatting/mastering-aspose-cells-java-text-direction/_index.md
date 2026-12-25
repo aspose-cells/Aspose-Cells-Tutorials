@@ -188,20 +188,20 @@ Wij moedigen u aan om deze technieken in uw projecten toe te passen en eventuele
 
 ## FAQ-sectie
 
-1. **Kan ik de tekstrichting weer terugzetten naar van links naar rechts?**  
-   Ja, ingesteld `style.setTextDirection(TextDirectionType.LEFT_TO_RIGHT);` op de stijl van de cel.
-   
-2. **Hoe ga ik om met uitzonderingen tijdens werkmapbewerkingen?**  
-   Gebruik try-catch-blokken rond uw codefragmenten om fouten op te vangen en te verwerken `CellsException`.
-   
-3. **Is Aspose.Cells compatibel met alle Excel-formaten?**  
-   Ja, XLS, XLSX en andere formaten worden ondersteund.
-   
-4. **Kan ik Aspose.Cells gebruiken voor grote datasets?**  
-   Absoluut. Het is ontworpen om grote hoeveelheden data efficiënt te verwerken met behulp van geoptimaliseerde algoritmen.
+**Kan ik de tekstrichting weer terugzetten naar van links naar rechts?**  
+Ja, ingesteld `style.setTextDirection(TextDirectionType.LEFT_TO_RIGHT);` op de stijl van de cel.
 
-5. **Waar kan ik meer voorbeelden vinden van het gebruik van Aspose.Cells?**  
-   Bezoek de [Aspose-documentatie](https://reference.aspose.com/cells/java/) en verschillende codevoorbeelden verkennen.
+**Hoe ga ik om met uitzonderingen tijdens werkmapbewerkingen?**  
+Gebruik try-catch-blokken rond uw codefragmenten om fouten op te vangen en te verwerken `CellsException`.
+
+**Is Aspose.Cells compatibel met alle Excel-formaten?**  
+Ja, XLS, XLSX en andere formaten worden ondersteund.
+
+**Kan ik Aspose.Cells gebruiken voor grote datasets?**  
+Absoluut. Het is ontworpen om grote hoeveelheden data efficiënt te verwerken met behulp van geoptimaliseerde algoritmen.
+
+**Waar kan ik meer voorbeelden vinden van het gebruik van Aspose.Cells?**  
+Bezoek de [Aspose-documentatie](https://reference.aspose.com/cells/java/) en verschillende codevoorbeelden verkennen.
 
 ## Bronnen
 

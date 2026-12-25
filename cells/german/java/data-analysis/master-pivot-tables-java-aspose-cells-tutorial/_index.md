@@ -158,16 +158,21 @@ Mit Aspose.Cells für Java können Sie komplexe Aufgaben mit Pivot-Tabellen auto
 **Handlungsaufforderung:** Versuchen Sie noch heute, diese Techniken in Ihren Projekten zu implementieren und erleben Sie eine deutliche Verbesserung bei der Handhabung von Tabellenkalkulationsdaten!
 
 ## FAQ-Bereich
-1. **Was ist Aspose.Cells für Java?**
-   - Es handelt sich um eine leistungsstarke Bibliothek, mit der Sie Excel-Dateien programmgesteuert in Java bearbeiten können und die umfangreiche Funktionen für die Arbeit mit Tabellenkalkulationen bietet.
-2. **Wie installiere ich Aspose.Cells in meinem Projekt?**
-   - Verwenden Sie Maven oder Gradle wie oben gezeigt, um die Abhängigkeit hinzuzufügen und sicherzustellen, dass Ihre Umgebung richtig eingerichtet ist.
-3. **Kann ich Aspose.Cells verwenden, ohne eine Lizenz zu erwerben?**
-   - Ja, Sie können mit einer kostenlosen Testlizenz beginnen, um die Funktionen zu erkunden, bevor Sie einen Kauf tätigen.
-4. **Welche Leistungsprobleme treten häufig bei der Verwendung großer Excel-Dateien auf?**
-   - Zu den potenziellen Problemen zählen Speicherlecks und langsame Verarbeitungszeiten. Diese können durch die Optimierung des Codes und eine effiziente Verwaltung der Ressourcen gemildert werden.
-5. **Wie speichere ich an einer Excel-Datei vorgenommene Änderungen?**
-   - Verwenden Sie die `save` Methode auf einem `Workbook` Objekt und geben Sie den gewünschten Ausgabepfad und Dateinamen an.
+
+**Was ist Aspose.Cells für Java?**  
+Es handelt sich um eine leistungsstarke Bibliothek, mit der Sie Excel-Dateien programmgesteuert in Java bearbeiten können und die umfangreiche Funktionen für die Arbeit mit Tabellenkalkulationen bietet.
+
+**Wie installiere ich Aspose.Cells in meinem Projekt?**  
+Verwenden Sie Maven oder Gradle wie oben gezeigt, um die Abhängigkeit hinzuzufügen und sicherzustellen, dass Ihre Umgebung richtig eingerichtet ist.
+
+**Kann ich Aspose.Cells verwenden, ohne eine Lizenz zu erwerben?**  
+Ja, Sie können mit einer kostenlosen Testlizenz beginnen, um die Funktionen zu erkunden, bevor Sie einen Kauf tätigen.
+
+**Welche Leistungsprobleme treten häufig bei der Verwendung großer Excel-Dateien auf?**  
+Zu den potenziellen Problemen zählen Speicherlecks und langsame Verarbeitungszeiten. Diese können durch die Optimierung des Codes und eine effiziente Verwaltung der Ressourcen gemildert werden.
+
+**Wie speichere ich an einer Excel-Datei vorgenommene Änderungen?**  
+Verwenden Sie die `save` Methode auf einem `Workbook` Objekt und geben Sie den gewünschten Ausgabepfad und Dateinamen an.
 
 ## Ressourcen
 - **Dokumentation:** [Aspose.Cells für Java-Referenz](https://reference.aspose.com/cells/java/)

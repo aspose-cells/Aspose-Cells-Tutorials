@@ -120,20 +120,20 @@ Als Nächstes können Sie mit komplexeren Suchanfragen experimentieren oder dies
 
 ## FAQ-Bereich
 
-1. **Wie installiere ich Aspose.Cells für .NET?**
-   - Verwenden Sie die bereitgestellten CLI- oder Package Manager-Befehle, um Aspose.Cells zu Ihrem Projekt hinzuzufügen.
-   
-2. **Was ist `LookInType` verwendet für in `FindOptions`?**
-   - Es gibt an, worauf sich die Suche konzentrieren soll, beispielsweise innerhalb von Formeln.
+**Wie installiere ich Aspose.Cells für .NET?**  
+Verwenden Sie die bereitgestellten CLI- oder Package Manager-Befehle, um Aspose.Cells zu Ihrem Projekt hinzuzufügen.
 
-3. **Kann ich mehrere Vorkommen einer Formel finden?**
-   - Ja, durch Iteration über die Ergebnisse aus dem `Find` Methode und Anpassung der Parameter.
-   
-4. **Ist es möglich, große Excel-Dateien mit Aspose.Cells effizient zu verarbeiten?**
-   - Ja, indem Sie Leistungstipps wie Stapelverarbeitung anwenden und die Speichernutzung optimieren.
+**Was ist `LookInType` verwendet für in `FindOptions`?**  
+Es gibt an, worauf sich die Suche konzentrieren soll, beispielsweise innerhalb von Formeln.
 
-5. **Welche Probleme treten häufig bei der Suche nach Formeln auf?**
-   - Sorgen Sie für die richtige Konfiguration von `FindOptions` und überprüfen Sie die genaue Syntax der Formel.
+**Kann ich mehrere Vorkommen einer Formel finden?**  
+Ja, durch Iteration über die Ergebnisse aus dem `Find` Methode und Anpassung der Parameter.
+
+**Ist es möglich, große Excel-Dateien mit Aspose.Cells effizient zu verarbeiten?**  
+Ja, indem Sie Leistungstipps wie Stapelverarbeitung anwenden und die Speichernutzung optimieren.
+
+**Welche Probleme treten häufig bei der Suche nach Formeln auf?**  
+Sorgen Sie für die richtige Konfiguration von `FindOptions` und überprüfen Sie die genaue Syntax der Formel.
 
 ## Ressourcen
 

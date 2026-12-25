@@ -150,20 +150,20 @@ Daha detaylı araştırma için Aspose.Cells tarafından sunulan diğer grafik �
 
 ## SSS Bölümü
 
-1. **Aspose.Cells for .NET nedir?**
-   - Grafikler de dahil olmak üzere elektronik tablo düzenlemeleri için kullanılan güçlü bir kütüphanedir.
+**Aspose.Cells for .NET nedir?**  
+Grafikler de dahil olmak üzere elektronik tablo düzenlemeleri için kullanılan güçlü bir kütüphanedir.
 
-2. **Birden fazla grafikteki tick etiketlerini aynı anda değiştirebilir miyim?**
-   - Evet, çalışma sayfanızdaki grafik koleksiyonunda dolaşarak değişiklikleri tüm grafiklere uygulayın.
+**Birden fazla grafikteki tick etiketlerini aynı anda değiştirebilir miyim?**  
+Evet, çalışma sayfanızdaki grafik koleksiyonunda dolaşarak değişiklikleri tüm grafiklere uygulayın.
 
-3. **Aspose.Cells'i ticari olarak kullanmak için lisansa ihtiyacım var mı?**
-   - Deneme sınırlamalarının ötesinde ticari uygulamalar için satın alma veya geçici lisans gereklidir.
+**Aspose.Cells'i ticari olarak kullanmak için lisansa ihtiyacım var mı?**  
+Deneme sınırlamalarının ötesinde ticari uygulamalar için satın alma veya geçici lisans gereklidir.
 
-4. **Grafik manipülasyonuyla ilgili sorunları nasıl giderebilirim?**
-   - Doğru grafik dizinlerini ve yollarını ayarladığınızdan emin olun ve yöntem parametreleri için belgelere bakın.
+**Grafik manipülasyonuyla ilgili sorunları nasıl giderebilirim?**  
+Doğru grafik dizinlerini ve yollarını ayarladığınızdan emin olun ve yöntem parametreleri için belgelere bakın.
 
-5. **Aspose.Cells büyük veri kümelerini verimli bir şekilde işleyebilir mi?**
-   - Evet, performans için optimize edilmiştir ancak en iyi sonuçlar için verileri yönetilebilir parçalar halinde işlemeyi göz önünde bulundurun.
+**Aspose.Cells büyük veri kümelerini verimli bir şekilde işleyebilir mi?**  
+Evet, performans için optimize edilmiştir ancak en iyi sonuçlar için verileri yönetilebilir parçalar halinde işlemeyi göz önünde bulundurun.
 
 ## Kaynaklar
 - **Belgeler:** [Aspose.Cells .NET Belgeleri](https://reference.aspose.com/cells/net/)

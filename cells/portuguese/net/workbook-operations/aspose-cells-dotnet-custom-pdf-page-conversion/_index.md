@@ -130,16 +130,21 @@ Você aprendeu a utilizar o Aspose.Cells para .NET para conversão personalizada
 Experimente outros recursos, como exportação de gráficos ou cálculo de fórmulas durante conversões, para aprimorar ainda mais seus aplicativos.
 
 ## Seção de perguntas frequentes
-1. **O que é Aspose.Cells?**
-   - Uma biblioteca robusta para manipulação de planilhas no .NET, permitindo o manuseio de arquivos do Excel sem o Microsoft Office.
-2. **Posso converter arquivos do Excel em PDFs sem o pacote completo do Excel instalado?**
-   - Sim, o Aspose.Cells permite trabalho programático com arquivos do Excel sem precisar ter o Excel instalado na sua máquina.
-3. **Como lidar com grandes conjuntos de dados durante a conversão?**
-   - Use técnicas eficientes de gerenciamento de memória e processamento em lote para obter desempenho ideal.
-4. **Existe um limite para o número de páginas que posso converter?**
-   - Não há limite inerente, mas considere restrições de recursos com arquivos muito grandes.
-5. **O Aspose.Cells pode ser usado em aplicativos de nuvem?**
-   - Sim, a Aspose oferece APIs de nuvem que se integram perfeitamente aos fluxos de trabalho baseados em nuvem.
+
+**O que é Aspose.Cells?**  
+Uma biblioteca robusta para manipulação de planilhas no .NET, permitindo o manuseio de arquivos do Excel sem o Microsoft Office.
+
+**Posso converter arquivos do Excel em PDFs sem o pacote completo do Excel instalado?**  
+Sim, o Aspose.Cells permite trabalho programático com arquivos do Excel sem precisar ter o Excel instalado na sua máquina.
+
+**Como lidar com grandes conjuntos de dados durante a conversão?**  
+Use técnicas eficientes de gerenciamento de memória e processamento em lote para obter desempenho ideal.
+
+**Existe um limite para o número de páginas que posso converter?**  
+Não há limite inerente, mas considere restrições de recursos com arquivos muito grandes.
+
+**O Aspose.Cells pode ser usado em aplicativos de nuvem?**  
+Sim, a Aspose oferece APIs de nuvem que se integram perfeitamente aos fluxos de trabalho baseados em nuvem.
 
 ## Recursos
 - [Documentação do Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

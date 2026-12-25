@@ -118,16 +118,21 @@ Anda telah mempelajari cara memanipulasi visibilitas tab Excel menggunakan Aspos
 **Következő lépések**: Integrasikan fungsionalitas tampilan tab ke dalam aplikasi yang lebih besar atau otomatisasi proses pembuatan laporan Anda dengan kemampuan baru ini!
 
 ## GYIK szekció
-1. **Bagaimana cara menyembunyikan tab alih-alih menampilkannya?**
-   - Készlet `showTabs` hogy `false`: `workbook.getSettings().setShowTabs(false);`
-2. **Milyen fájlformátumokat támogat az Aspose.Cells?**
-   - Mendukung berbagai format seperti XLS, XLSX, CSV, dan banyak lagi.
-3. **Bisakah saya menggunakan Aspose.Cells dengan pustaka Java lainnya?**
-   - Ya, ini terintegrasi dengan baik dengan pustaka untuk tugas-tugas seperti konektivitas basis data atau pembuatan layanan web.
-4. **Bagaimana jika aplikasi saya memunculkan `FileNotFoundException` saat memuat berkas Excel?**
-   - Pastikan jalur berkas benar dan berkas ada di lokasi yang ditentukan.
-5. **Bagaimana saya dapat mengoptimalkan kinerja saat memproses berkas besar?**
-   - Pertimbangkan untuk menggunakan API streaming Aspose.Cells untuk menangani data dalam potongan daripada memuat seluruh buku kerja ke dalam memori.
+
+**Bagaimana cara menyembunyikan tab alih-alih menampilkannya?**  
+Készlet `showTabs` hogy `false`: `workbook.getSettings().setShowTabs(false);`
+
+**Milyen fájlformátumokat támogat az Aspose.Cells?**  
+Mendukung berbagai format seperti XLS, XLSX, CSV, dan banyak lagi.
+
+**Bisakah saya menggunakan Aspose.Cells dengan pustaka Java lainnya?**  
+Ya, ini terintegrasi dengan baik dengan pustaka untuk tugas-tugas seperti konektivitas basis data atau pembuatan layanan web.
+
+**Bagaimana jika aplikasi saya memunculkan `FileNotFoundException` saat memuat berkas Excel?**  
+Pastikan jalur berkas benar dan berkas ada di lokasi yang ditentukan.
+
+**Bagaimana saya dapat mengoptimalkan kinerja saat memproses berkas besar?**  
+Pertimbangkan untuk menggunakan API streaming Aspose.Cells untuk menangani data dalam potongan daripada memuat seluruh buku kerja ke dalam memori.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/java/)

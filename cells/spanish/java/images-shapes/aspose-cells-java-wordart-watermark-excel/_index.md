@@ -209,16 +209,20 @@ Explore más funciones de Aspose.Cells integrándolo con otros sistemas o automa
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cuál es la mejor manera de aplicar marcas de agua en varias hojas de trabajo?**
-   - Recorra cada hoja de trabajo mediante un bucle y aplique la marca de agua de forma similar a como se muestra.
-2. **¿Puedo cambiar el estilo o tamaño de fuente en WordArt?**
-   - Sí, ajuste los parámetros en `addTextEffect` para fuentes y tamaños personalizados.
-3. **¿Cómo manejo las excepciones al guardar archivos?**
-   - Utilice bloques try-catch para gestionar posibles errores de entrada/salida de archivos durante las operaciones de guardado.
-4. **¿Es posible utilizar marcas de agua sin limitaciones de evaluación?**
-   - Sí, aplique una licencia válida como se explica en la sección de configuración.
-5. **¿Dónde puedo encontrar más ejemplos de las características de Aspose.Cells?**
-   - Visita [Documentación de Aspose](https://reference.aspose.com/cells/java/) para guías completas y referencias API.
+**¿Cuál es la mejor manera de aplicar marcas de agua en varias hojas de trabajo?**  
+Recorra cada hoja de trabajo mediante un bucle y aplique la marca de agua de forma similar a como se muestra.
+
+**¿Puedo cambiar el estilo o tamaño de fuente en WordArt?**  
+Sí, ajuste los parámetros en `addTextEffect` para fuentes y tamaños personalizados.
+
+**¿Cómo manejo las excepciones al guardar archivos?**  
+Utilice bloques try-catch para gestionar posibles errores de entrada/salida de archivos durante las operaciones de guardado.
+
+**¿Es posible utilizar marcas de agua sin limitaciones de evaluación?**  
+Sí, aplique una licencia válida como se explica en la sección de configuración.
+
+**¿Dónde puedo encontrar más ejemplos de las características de Aspose.Cells?**  
+Visita [Documentación de Aspose](https://reference.aspose.com/cells/java/) para guías completas y referencias API.
 
 ## Recursos
 

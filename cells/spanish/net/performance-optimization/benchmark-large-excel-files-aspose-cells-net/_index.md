@@ -164,16 +164,20 @@ Explore características adicionales de Aspose.Cells para mejorar aún más las 
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo manejo archivos muy grandes con Aspose.Cells?**
-   - Utilice el procesamiento de fragmentos y optimice el uso de la memoria para un mejor manejo.
-2. **¿Puede Aspose.Cells integrarse en aplicaciones web?**
-   - Sí, se puede integrar perfectamente para tareas de procesamiento de backend.
-3. **¿Cuáles son las opciones de licencia para Aspose.Cells?**
-   - Las opciones incluyen una prueba gratuita, licencias temporales o la compra de una suscripción.
-4. **¿Hay soporte disponible si encuentro problemas?**
-   - Puede encontrar ayuda en el [Foro de Aspose](https://forum.aspose.com/c/cells/9).
-5. **¿Puede Aspose.Cells manejar diferentes formatos de Excel?**
-   - Sí, admite varios formatos, incluidos XLSX, XLSB y CSV.
+**¿Cómo manejo archivos muy grandes con Aspose.Cells?**  
+Utilice el procesamiento de fragmentos y optimice el uso de la memoria para un mejor manejo.
+
+**¿Puede Aspose.Cells integrarse en aplicaciones web?**  
+Sí, se puede integrar perfectamente para tareas de procesamiento de backend.
+
+**¿Cuáles son las opciones de licencia para Aspose.Cells?**  
+Las opciones incluyen una prueba gratuita, licencias temporales o la compra de una suscripción.
+
+**¿Hay soporte disponible si encuentro problemas?**  
+Puede encontrar ayuda en el [Foro de Aspose](https://forum.aspose.com/c/cells/9).
+
+**¿Puede Aspose.Cells manejar diferentes formatos de Excel?**  
+Sí, admite varios formatos, incluidos XLSX, XLSB y CSV.
 
 ## Recursos
 

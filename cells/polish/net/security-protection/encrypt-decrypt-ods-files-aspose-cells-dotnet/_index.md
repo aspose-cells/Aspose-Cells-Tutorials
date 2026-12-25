@@ -162,20 +162,20 @@ Aby uzyskać bardziej szczegółową dokumentację i zasoby, odwiedź stronę [D
 
 ## Sekcja FAQ
 
-1. **Jaka jest różnica między szyfrowaniem ODS a ochroną hasłem w programie Excel?**
-   Chociaż obie metody ograniczają dostęp, Aspose.Cells udostępnia solidny interfejs API do programowej kontroli plików ODS.
+**Jaka jest różnica między szyfrowaniem ODS a ochroną hasłem w programie Excel?**  
+Chociaż obie metody ograniczają dostęp, Aspose.Cells udostępnia solidny interfejs API do programowej kontroli plików ODS.
 
-2. **Czy mogę używać Aspose.Cells również do szyfrowania plików PDF?**
-   Tak, Aspose.Cells może obsługiwać różne formaty plików, w tym pliki PDF za pomocą siostrzanej biblioteki Aspose.PDF dla platformy .NET.
+**Czy mogę używać Aspose.Cells również do szyfrowania plików PDF?**  
+Tak, Aspose.Cells może obsługiwać różne formaty plików, w tym pliki PDF za pomocą siostrzanej biblioteki Aspose.PDF dla platformy .NET.
 
-3. **Jak rozwiązywać problemy w przypadku nieudanych prób szyfrowania?**
-   Sprawdź poprawność swojego hasła i upewnij się, że ścieżka do pliku jest prawidłowa.
+**Jak rozwiązywać problemy w przypadku nieudanych prób szyfrowania?**  
+Sprawdź poprawność swojego hasła i upewnij się, że ścieżka do pliku jest prawidłowa.
 
-4. **Czy można zintegrować Aspose.Cells z usługami w chmurze?**
-   Oczywiście! Możesz bezproblemowo integrować się z rozwiązaniami do przechowywania danych w chmurze, takimi jak AWS S3 lub Azure Blob Storage, aby ulepszyć zarządzanie danymi.
+**Czy można zintegrować Aspose.Cells z usługami w chmurze?**  
+Oczywiście! Możesz bezproblemowo integrować się z rozwiązaniami do przechowywania danych w chmurze, takimi jak AWS S3 lub Azure Blob Storage, aby ulepszyć zarządzanie danymi.
 
-5. **Co zrobić, jeśli odszyfrowany plik okaże się uszkodzony?**
-   Sprawdź hasło i upewnij się, że nie wystąpiły żadne błędy podczas procesu odszyfrowywania. Rozważ ponowne zaszyfrowanie i odszyfrowanie, aby przetestować integralność pliku.
+**Co zrobić, jeśli odszyfrowany plik okaże się uszkodzony?**  
+Sprawdź hasło i upewnij się, że nie wystąpiły żadne błędy podczas procesu odszyfrowywania. Rozważ ponowne zaszyfrowanie i odszyfrowanie, aby przetestować integralność pliku.
 
 ## Zasoby
 

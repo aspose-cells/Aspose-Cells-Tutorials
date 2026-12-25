@@ -156,20 +156,20 @@ Készen állsz arra, hogy ezeket a készségeket a gyakorlatban is alkalmazd? Pr
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells Java-hoz?**
-   - Egy hatékony könyvtár táblázatkezelő fájlok Java nyelven történő kezeléséhez.
-   
-2. **Hogyan ellenőrizhetem az Aspose.Cells segítségével, hogy egy fájl titkosítva van-e?**
-   - Használd a `isEncrypted` módszer a `FileFormatInfo` objektum.
+**Mi az Aspose.Cells Java-hoz?**  
+Egy hatékony könyvtár táblázatkezelő fájlok Java nyelven történő kezeléséhez.
 
-3. **Több fájlformátumot is felismerhetek egyszerre?**
-   - Igen, végig kell haladni egy könyvtáron a formátumérzékelés alkalmazásához minden fájlon.
+**Hogyan ellenőrizhetem az Aspose.Cells segítségével, hogy egy fájl titkosítva van-e?**  
+Használd a `isEncrypted` módszer a `FileFormatInfo` objektum.
 
-4. **Milyen gyakori problémák merülnek fel a fájlformátumok felismerésekor?**
-   - Győződjön meg a helyes elérési útról és az érvényes fájltípusokról; ellenőrizze a fájlhozzáférési engedélyekkel kapcsolatos kivételeket.
+**Több fájlformátumot is felismerhetek egyszerre?**  
+Igen, végig kell haladni egy könyvtáron a formátumérzékelés alkalmazásához minden fájlon.
 
-5. **Az Aspose.Cells kompatibilis az összes Java verzióval?**
-   - Támogatja a Java 8-as és újabb verzióit, így széleskörű kompatibilitást biztosít.
+**Milyen gyakori problémák merülnek fel a fájlformátumok felismerésekor?**  
+Győződjön meg a helyes elérési útról és az érvényes fájltípusokról; ellenőrizze a fájlhozzáférési engedélyekkel kapcsolatos kivételeket.
+
+**Az Aspose.Cells kompatibilis az összes Java verzióval?**  
+Támogatja a Java 8-as és újabb verzióit, így széleskörű kompatibilitást biztosít.
 
 ## Erőforrás
 

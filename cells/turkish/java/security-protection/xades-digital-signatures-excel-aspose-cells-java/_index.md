@@ -153,16 +153,20 @@ Belge güvenliğinizi artırmaya hazır mısınız? Bugün uygulamaya başlayın
 
 ## SSS Bölümü
 
-1. **Java için Aspose.Cells ne için kullanılır?**
-   - Aspose.Cells for Java, Java uygulamalarında Excel dosyaları oluşturmak, değiştirmek ve dönüştürmek için tasarlanmış bir kütüphanedir.
-2. **Aspose.Cells için Maven bağımlılığını nasıl kurarım?**
-   - İlgiliyi ekleyin `<dependency>` girişiniz `pom.xml` dosya yukarıda gösterildiği gibidir.
-3. **XAdES ile aynı anda birden fazla belgeyi imzalayabilir miyim?**
-   - Bu eğitim tek bir belgeyi kapsıyor olsa da, döngüler ve benzer mantık kullanarak birden fazla Excel dosyasını toplu olarak işleyecek şekilde genişletebilirsiniz.
-4. **Aspose.Cells sorunlarıyla ilgili desteği nereden alabilirim?**
-   - Ziyaret edin [Aspose forumu](https://forum.aspose.com/c/cells/9) Topluluk ve resmi destek için.
-5. **Aspose.Cells'i kullanmanın bir maliyeti var mı?**
-   - Ücretsiz deneme sürümü mevcut, ancak uzun süreli kullanım için lisans satın almak veya geçici lisans edinmek gerekiyor.
+**Java için Aspose.Cells ne için kullanılır?**  
+Aspose.Cells for Java, Java uygulamalarında Excel dosyaları oluşturmak, değiştirmek ve dönüştürmek için tasarlanmış bir kütüphanedir.
+
+**Aspose.Cells için Maven bağımlılığını nasıl kurarım?**  
+İlgiliyi ekleyin `<dependency>` girişiniz `pom.xml` dosya yukarıda gösterildiği gibidir.
+
+**XAdES ile aynı anda birden fazla belgeyi imzalayabilir miyim?**  
+Bu eğitim tek bir belgeyi kapsıyor olsa da, döngüler ve benzer mantık kullanarak birden fazla Excel dosyasını toplu olarak işleyecek şekilde genişletebilirsiniz.
+
+**Aspose.Cells sorunlarıyla ilgili desteği nereden alabilirim?**  
+Ziyaret edin [Aspose forumu](https://forum.aspose.com/c/cells/9) Topluluk ve resmi destek için.
+
+**Aspose.Cells'i kullanmanın bir maliyeti var mı?**  
+Ücretsiz deneme sürümü mevcut, ancak uzun süreli kullanım için lisans satın almak veya geçici lisans edinmek gerekiyor.
 
 ## Kaynaklar
 - Belgeler: [Aspose.Cells Java Referansı](https://reference.aspose.com/cells/java/)

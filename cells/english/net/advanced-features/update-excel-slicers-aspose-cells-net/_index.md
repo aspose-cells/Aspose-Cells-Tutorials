@@ -184,16 +184,20 @@ To further explore Aspose.Cells features or dive deeper into its capabilities, c
 
 ## FAQ Section
 
-1. **What is Aspose.Cells?**
-   - Aspose.Cells for .NET is a library that allows developers to work with Excel files programmatically.
-2. **How do I install Aspose.Cells in my project?**
-   - You can add it via the .NET CLI or NuGet Package Manager as shown earlier.
-3. **Can I use Aspose.Cells for free?**
-   - Yes, you can download a trial version to test its features before purchasing a license.
-4. **What are slicers in Excel?**
-   - Slicers provide interactive filtering controls that make it easy to filter data in pivot tables and charts.
-5. **Is there support available if I encounter issues?**
-   - Yes, Aspose offers support through their [forum](https://forum.aspose.com/c/cells/9).
+**What is Aspose.Cells?**  
+Aspose.Cells for .NET is a library that allows developers to work with Excel files programmatically.
+
+**How do I install Aspose.Cells in my project?**  
+You can add it via the .NET CLI or NuGet Package Manager as shown earlier.
+
+**Can I use Aspose.Cells for free?**  
+Yes, you can download a trial version to test its features before purchasing a license.
+
+**What are slicers in Excel?**  
+Slicers provide interactive filtering controls that make it easy to filter data in pivot tables and charts.
+
+**Is there support available if I encounter issues?**  
+Yes, Aspose offers support through their [forum](https://forum.aspose.com/c/cells/9).
 
 ## Resources
 

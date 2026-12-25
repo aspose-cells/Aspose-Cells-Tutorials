@@ -153,16 +153,22 @@ Opanowałeś już dodawanie podziałów stron w skoroszytach programu Excel przy
 Możesz poznać więcej funkcji Aspose.Cells, eksperymentując z innymi funkcjami, takimi jak manipulowanie wykresami lub złożone obliczenia formuł.
 **Wezwanie do działania**:Spróbuj wdrożyć te rozwiązania w swoich projektach i zobacz, jaką różnicę mogą zrobić!
 ## Sekcja FAQ
-1. **Czym jest Aspose.Cells dla .NET?**
-   - Potężna biblioteka zapewniająca kompleksowe możliwości zarządzania plikami Excela w aplikacjach .NET.
-2. **Jak mogę nabyć licencję na Aspose.Cells?**
-   - Uzyskaj bezpłatną wersję próbną lub kup licencję, korzystając z linków podanych w sekcji zasobów.
-3. **Czy mogę używać Aspose.Cells z różnymi wersjami .NET?**
-   - Tak, obsługuje zarówno aplikacje .NET Framework, jak i .NET Core.
-4. **Jakie są najczęstsze problemy przy dodawaniu podziałów stron?**
-   - Nieprawidłowe odwołania do komórek lub brak uprawnień w katalogu wyjściowym mogą być przyczyną błędów.
-5. **Jak zoptymalizować wydajność za pomocą Aspose.Cells?**
-   - Stosuj praktyki zarządzania pamięcią, minimalizuj rozmiar pliku, zapisując tylko niezbędne dane, i w miarę możliwości wykonuj operacje masowe.
+
+**Czym jest Aspose.Cells dla .NET?**  
+Potężna biblioteka zapewniająca kompleksowe możliwości zarządzania plikami Excela w aplikacjach .NET.
+
+**Jak mogę nabyć licencję na Aspose.Cells?**  
+Uzyskaj bezpłatną wersję próbną lub kup licencję, korzystając z linków podanych w sekcji zasobów.
+
+**Czy mogę używać Aspose.Cells z różnymi wersjami .NET?**  
+Tak, obsługuje zarówno aplikacje .NET Framework, jak i .NET Core.
+
+**Jakie są najczęstsze problemy przy dodawaniu podziałów stron?**  
+Nieprawidłowe odwołania do komórek lub brak uprawnień w katalogu wyjściowym mogą być przyczyną błędów.
+
+**Jak zoptymalizować wydajność za pomocą Aspose.Cells?**  
+Stosuj praktyki zarządzania pamięcią, minimalizuj rozmiar pliku, zapisując tylko niezbędne dane, i w miarę możliwości wykonuj operacje masowe.
+
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/cells/net/)
 - [Pobierz Aspose.Cells dla .NET](https://releases.aspose.com/cells/net/)

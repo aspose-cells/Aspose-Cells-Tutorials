@@ -155,16 +155,20 @@ Ready to try it out? Implement this solution in your next project and experience
 
 ## FAQ Section
 
-1. **How do I handle large CSV files without running out of memory?**
-   - Monitor JVM heap size and adjust configurations as needed.
-2. **Can Aspose.Cells load CSV files with non-standard delimiters?**
-   - Yes, configure `LoadOptions` to specify custom delimiters.
-3. **What if my CSV file contains complex data types?**
-   - Utilize Aspose's advanced parsing features for accurate data representation.
-4. **How do I convert a loaded CSV into an Excel format?**
-   - After loading, use the `Workbook.save()` method with an appropriate save format.
-5. **Is Aspose.Cells free to use?**
-   - A temporary license is available for evaluation; purchase licenses for commercial use.
+**How do I handle large CSV files without running out of memory?**  
+Monitor JVM heap size and adjust configurations as needed.
+
+**Can Aspose.Cells load CSV files with non-standard delimiters?**  
+Yes, configure `LoadOptions` to specify custom delimiters.
+
+**What if my CSV file contains complex data types?**  
+Utilize Aspose's advanced parsing features for accurate data representation.
+
+**How do I convert a loaded CSV into an Excel format?**  
+After loading, use the `Workbook.save()` method with an appropriate save format.
+
+**Is Aspose.Cells free to use?**  
+A temporary license is available for evaluation; purchase licenses for commercial use.
 
 ## Resources
 

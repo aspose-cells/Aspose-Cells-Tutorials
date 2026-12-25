@@ -129,16 +129,21 @@ In questo tutorial, hai imparato come caricare una cartella di lavoro di Excel e
 Si consiglia di valutare funzionalità aggiuntive, come la lettura, la modifica o il salvataggio di file Excel in vari formati utilizzando Aspose.Cells.
 
 ## Sezione FAQ
-1. **Posso utilizzare Aspose.Cells per Java senza licenza?**
-   - Sì, puoi iniziare con una prova gratuita, ma potrebbe avere delle limitazioni. Valuta la possibilità di ottenere una licenza temporanea o commerciale per usufruire di tutte le funzionalità.
-2. **Quali altri formati di file supporta Aspose.Cells?**
-   - Oltre ai file Excel, Aspose.Cells supporta CSV, ODS e altri formati. Fare riferimento a [documentazione](https://reference.aspose.com/cells/java/) per maggiori dettagli.
-3. **Come posso gestire in modo efficiente grandi set di dati in Java utilizzando Aspose.Cells?**
-   - Assegnare memoria sufficiente e valutare l'elaborazione dei dati in blocchi o batch più piccoli.
-4. **Esiste il supporto per strutture XML personalizzate durante l'esportazione dei dati?**
-   - Sì, è possibile personalizzare l'output XML in base alle proprie esigenze, modificando la cartella di lavoro e il suo contenuto prima dell'esportazione.
-5. **Dove posso trovare aiuto se riscontro dei problemi?**
-   - Per assistenza, visita il [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9) dove puoi porre domande o trovare soluzioni da altri utenti.
+
+**Posso utilizzare Aspose.Cells per Java senza licenza?**  
+Sì, puoi iniziare con una prova gratuita, ma potrebbe avere delle limitazioni. Valuta la possibilità di ottenere una licenza temporanea o commerciale per usufruire di tutte le funzionalità.
+
+**Quali altri formati di file supporta Aspose.Cells?**  
+Oltre ai file Excel, Aspose.Cells supporta CSV, ODS e altri formati. Fare riferimento a [documentazione](https://reference.aspose.com/cells/java/) per maggiori dettagli.
+
+**Come posso gestire in modo efficiente grandi set di dati in Java utilizzando Aspose.Cells?**  
+Assegnare memoria sufficiente e valutare l'elaborazione dei dati in blocchi o batch più piccoli.
+
+**Esiste il supporto per strutture XML personalizzate durante l'esportazione dei dati?**  
+Sì, è possibile personalizzare l'output XML in base alle proprie esigenze, modificando la cartella di lavoro e il suo contenuto prima dell'esportazione.
+
+**Dove posso trovare aiuto se riscontro dei problemi?**  
+Per assistenza, visita il [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9) dove puoi porre domande o trovare soluzioni da altri utenti.
 
 ## Risorse
 - **Documentazione**: Esplora guide dettagliate e riferimenti API su [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/java/).

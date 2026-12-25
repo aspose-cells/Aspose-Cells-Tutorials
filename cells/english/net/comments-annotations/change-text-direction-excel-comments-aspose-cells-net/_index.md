@@ -147,16 +147,20 @@ Ready to take your Excel customization skills further? Try implementing this sol
 
 ## FAQ Section
 
-1. **What is the primary use case for changing text direction in comments?**
-   - Ideal for multilingual documents and RTL languages support.
-2. **Can I change text alignment without altering the text direction?**
-   - Yes, both vertical and horizontal alignments are configurable independently.
-3. **Is Aspose.Cells free to use?**
-   - A trial version is available; full features require a license purchase or temporary license application.
-4. **What should I do if my changes aren't saving correctly?**
-   - Check for write permissions on the directory where you're saving the file.
-5. **How can I integrate Aspose.Cells with other systems effectively?**
-   - Leverage its API to connect with databases, CRM tools, or reporting platforms seamlessly.
+**What is the primary use case for changing text direction in comments?**  
+Ideal for multilingual documents and RTL languages support.
+
+**Can I change text alignment without altering the text direction?**  
+Yes, both vertical and horizontal alignments are configurable independently.
+
+**Is Aspose.Cells free to use?**  
+A trial version is available; full features require a license purchase or temporary license application.
+
+**What should I do if my changes aren't saving correctly?**  
+Check for write permissions on the directory where you're saving the file.
+
+**How can I integrate Aspose.Cells with other systems effectively?**  
+Leverage its API to connect with databases, CRM tools, or reporting platforms seamlessly.
 
 ## Resources
 

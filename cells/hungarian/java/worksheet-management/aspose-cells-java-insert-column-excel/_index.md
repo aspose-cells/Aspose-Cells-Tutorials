@@ -147,20 +147,21 @@ Kísérletezz tovább az Aspose.Cells egyéb funkcióinak, például a sorok bes
 **Cselekvésre ösztönzés**Próbáld meg megvalósítani ezt a megoldást a projektjeidben, és fedezd fel az Aspose.Cells teljes potenciálját!
 
 ## GYIK szekció (H2)
-1. **Hogyan kezelhetek nagy Excel fájlokat az Aspose.Cells segítségével?**
-   - Használjon streamelési API-kat és módosítsa a JVM beállításait a jobb memóriakezelés érdekében.
-   
-2. **Használhatom az Aspose.Cells-t licenc nélkül?**
-   - Igen, de a kimenet értékelési vízjelekkel fog rendelkezni. Fontolja meg egy ideiglenes vagy megvásárolt licenc beszerzését.
 
-3. **Mi a különbség a Maven és a Gradle beállításai között az Aspose.Cells esetében?**
-   - Mindkettő kezeli a függőségeket; a projekt építési rendszerének beállításai alapján válasszon.
+**Hogyan kezelhetek nagy Excel fájlokat az Aspose.Cells segítségével?**  
+Használjon streamelési API-kat és módosítsa a JVM beállításait a jobb memóriakezelés érdekében.
 
-4. **Hogyan szabhatom testre az oszlopbeszúrási logikát?**
-   - Használjon más módszereket a `Cells` osztály a munkafüzet-struktúrák szükség szerinti módosításához.
+**Használhatom az Aspose.Cells-t licenc nélkül?**  
+Igen, de a kimenet értékelési vízjelekkel fog rendelkezni. Fontolja meg egy ideiglenes vagy megvásárolt licenc beszerzését.
 
-5. **Vannak-e korlátozások az oszlopok Aspose.Cells használatával történő beszúrásakor?**
-   - Az adatinkonzisztenciák elkerülése érdekében ügyeljen arra, hogy a cellaértékek és a képletek a beszúrás után megfelelően módosuljanak.
+**Mi a különbség a Maven és a Gradle beállításai között az Aspose.Cells esetében?**  
+Mindkettő kezeli a függőségeket; a projekt építési rendszerének beállításai alapján válasszon.
+
+**Hogyan szabhatom testre az oszlopbeszúrási logikát?**  
+Használjon más módszereket a `Cells` osztály a munkafüzet-struktúrák szükség szerinti módosításához.
+
+**Vannak-e korlátozások az oszlopok Aspose.Cells használatával történő beszúrásakor?**  
+Az adatinkonzisztenciák elkerülése érdekében ügyeljen arra, hogy a cellaértékek és a képletek a beszúrás után megfelelően módosuljanak.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

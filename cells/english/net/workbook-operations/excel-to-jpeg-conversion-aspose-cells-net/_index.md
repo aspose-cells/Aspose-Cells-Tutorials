@@ -128,16 +128,21 @@ By following this guide, you've learned how to effectively convert Excel workshe
 Next steps include experimenting with different rendering options and exploring additional features of Aspose.Cells. For more detailed information, refer to the [Aspose documentation](https://reference.aspose.com/cells/net/).
 
 ## FAQ Section
-1. **Can I convert Excel sheets to other image formats?**
-   - Yes, by adjusting `ImageType` in `ImageOrPrintOptions`, you can output PNG, BMP, GIF, and more.
-2. **How do I handle large Excel files?**
-   - Consider processing sheets individually or optimizing data before conversion to manage memory usage effectively.
-3. **Is a license required for Aspose.Cells?**
-   - While there is a free trial available, commercial use requires purchasing a license.
-4. **Can this process be automated in .NET applications?**
-   - Absolutely! Integrate these steps into your application logic for batch processing or event-driven conversions.
-5. **Where can I find support if I encounter issues?**
-   - The [Aspose forums](https://forum.aspose.com/c/cells/9) are a great place to seek help from the community and Aspose staff.
+
+**Can I convert Excel sheets to other image formats?**  
+Yes, by adjusting `ImageType` in `ImageOrPrintOptions`, you can output PNG, BMP, GIF, and more.
+
+**How do I handle large Excel files?**  
+Consider processing sheets individually or optimizing data before conversion to manage memory usage effectively.
+
+**Is a license required for Aspose.Cells?**  
+While there is a free trial available, commercial use requires purchasing a license.
+
+**Can this process be automated in .NET applications?**  
+Absolutely! Integrate these steps into your application logic for batch processing or event-driven conversions.
+
+**Where can I find support if I encounter issues?**  
+The [Aspose forums](https://forum.aspose.com/c/cells/9) are a great place to seek help from the community and Aspose staff.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/cells/net/)

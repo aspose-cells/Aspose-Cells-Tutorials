@@ -160,20 +160,21 @@ En intégrant Aspose.Cells pour .NET, vous pouvez facilement créer et personnal
 **Appel à l'action**:Essayez d'implémenter ces solutions dans vos projets et découvrez les capacités améliorées d'Excel grâce à Aspose.Cells !
 
 ## Section FAQ (H2)
-1. **Comment installer Aspose.Cells pour .NET ?**
-   - Utilisez l’interface de ligne de commande .NET ou le gestionnaire de packages comme indiqué ci-dessus pour l’ajouter à votre projet.
 
-2. **Puis-je personnaliser les polices des zones de texte à l’aide d’Aspose.Cells ?**
-   - Oui, vous pouvez définir les propriétés de police telles que la couleur, la taille et le style par programmation.
+**Comment installer Aspose.Cells pour .NET ?**  
+Utilisez l’interface de ligne de commande .NET ou le gestionnaire de packages comme indiqué ci-dessus pour l’ajouter à votre projet.
 
-3. **Qu'est-ce que PlacementType dans Aspose.Cells ?**
-   - Il définit le comportement d'une zone de texte par rapport à la feuille de calcul, par exemple FREE_FLOATING ou MOVE_AND_SIZE.
+**Puis-je personnaliser les polices des zones de texte à l’aide d’Aspose.Cells ?**  
+Oui, vous pouvez définir les propriétés de police telles que la couleur, la taille et le style par programmation.
 
-4. **Comment ajouter des hyperliens aux zones de texte ?**
-   - Utiliser `addHyperlink` méthode sur l'objet TextBox avec l'URL souhaitée.
+**Qu'est-ce que PlacementType dans Aspose.Cells ?**  
+Il définit le comportement d'une zone de texte par rapport à la feuille de calcul, par exemple FREE_FLOATING ou MOVE_AND_SIZE.
 
-5. **Où puis-je trouver plus d’exemples d’utilisation d’Aspose.Cells pour .NET ?**
-   - Visitez le [Documentation Aspose](https://reference.aspose.com/cells/net/) et explorez divers tutoriels et références API.
+**Comment ajouter des hyperliens aux zones de texte ?**  
+Utiliser `addHyperlink` méthode sur l'objet TextBox avec l'URL souhaitée.
+
+**Où puis-je trouver plus d’exemples d’utilisation d’Aspose.Cells pour .NET ?**  
+Visitez le [Documentation Aspose](https://reference.aspose.com/cells/net/) et explorez divers tutoriels et références API.
 
 ## Ressources
 - **Documentation**: [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/)

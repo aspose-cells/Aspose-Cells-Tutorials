@@ -120,16 +120,20 @@ Ebben az oktatóanyagban azt vizsgáltuk meg, hogyan zárolhatunk egyes celláka
 
 ## GYIK szekció
 
-1. **Hogyan oldhatok fel egy zárolt cellát az Aspose.Cells-ben?**
-   - Készlet `IsLocked` hogy `false` az adott cella stílusához.
-2. **Jelszó nélkül is lehet védelmet alkalmazni?**
-   - Igen, bár kevésbé biztonságos, mint egy ilyen használata.
-3. **Mit jelent `ProtectionType.All` csinálni?**
-   - Minden módosítást megakadályoz, kivéve, ha jelszóval felülírják.
-4. **Hogyan tudom feloldani egy teljes munkalap zárolását?**
-   - Használd a `Unprotect()` metódus a munkalap objektumon.
-5. **Vannak korlátozások az ingyenes próbalicencre vonatkozóan?**
-   - Az ingyenes próbaverzió 30 napig biztosítja a teljes funkcionalitás elérését.
+**Hogyan oldhatok fel egy zárolt cellát az Aspose.Cells-ben?**  
+Készlet `IsLocked` hogy `false` az adott cella stílusához.
+
+**Jelszó nélkül is lehet védelmet alkalmazni?**  
+Igen, bár kevésbé biztonságos, mint egy ilyen használata.
+
+**Mit jelent `ProtectionType.All` csinálni?**  
+Minden módosítást megakadályoz, kivéve, ha jelszóval felülírják.
+
+**Hogyan tudom feloldani egy teljes munkalap zárolását?**  
+Használd a `Unprotect()` metódus a munkalap objektumon.
+
+**Vannak korlátozások az ingyenes próbalicencre vonatkozóan?**  
+Az ingyenes próbaverzió 30 napig biztosítja a teljes funkcionalitás elérését.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/net/)

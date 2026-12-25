@@ -184,20 +184,20 @@ In deze tutorial hebben we het maken van een werkmap met Aspose.Cells voor Java 
 
 ## FAQ-sectie
 
-1. **Welke Java-versies zijn compatibel met Aspose.Cells?**
-   - Aspose.Cells is compatibel met Java 8 en hoger.
-   
-2. **Kan ik Aspose.Cells gebruiken in commerciële projecten?**
-   - Ja, maar voor commercieel gebruik moet u een licentie aanschaffen.
+**Welke Java-versies zijn compatibel met Aspose.Cells?**  
+Aspose.Cells is compatibel met Java 8 en hoger.
 
-3. **Hoe kan ik grote Excel-bestanden efficiënt verwerken?**
-   - Gebruik de streamingfuncties van Aspose om grote datasets te beheren zonder dat u ze volledig in het geheugen hoeft te laden.
+**Kan ik Aspose.Cells gebruiken in commerciële projecten?**  
+Ja, maar voor commercieel gebruik moet u een licentie aanschaffen.
 
-4. **Is het mogelijk om voorwaardelijke opmaak toe te passen met Aspose.Cells?**
-   - Ja, Aspose.Cells ondersteunt verschillende stylingopties, waaronder voorwaardelijke opmaak.
-   
-5. **Kan Aspose.Cells grafieken genereren in Excel-bestanden?**
-   - Absoluut! Het biedt uitgebreide ondersteuning voor het maken en aanpassen van grafieken.
+**Hoe kan ik grote Excel-bestanden efficiënt verwerken?**  
+Gebruik de streamingfuncties van Aspose om grote datasets te beheren zonder dat u ze volledig in het geheugen hoeft te laden.
+
+**Is het mogelijk om voorwaardelijke opmaak toe te passen met Aspose.Cells?**  
+Ja, Aspose.Cells ondersteunt verschillende stylingopties, waaronder voorwaardelijke opmaak.
+
+**Kan Aspose.Cells grafieken genereren in Excel-bestanden?**  
+Absoluut! Het biedt uitgebreide ondersteuning voor het maken en aanpassen van grafieken.
 
 ## Bronnen
 

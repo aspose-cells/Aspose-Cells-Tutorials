@@ -149,20 +149,20 @@ Aprendiste a crear y aplicar estilos a rangos, copiar datos y guardar libros con
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo obtengo una licencia temporal para Aspose.Cells?**
-   - Visita el [Página de licencia temporal](https://purchase.aspose.com/temporary-license/) Para aplicar.
+**¿Cómo obtengo una licencia temporal para Aspose.Cells?**  
+Visita el [Página de licencia temporal](https://purchase.aspose.com/temporary-license/) Para aplicar.
 
-2. **¿Puedo utilizar Aspose.Cells con otros lenguajes de programación?**
-   - Sí, está disponible para .NET y C++. Consulta su documentación.
+**¿Puedo utilizar Aspose.Cells con otros lenguajes de programación?**  
+Sí, está disponible para .NET y C++. Consulta su documentación.
 
-3. **¿Qué pasa si mis estilos no se aplican correctamente?**
-   - Asegurar `StyleFlag` La configuración coincide con tus opciones de estilo.
+**¿Qué pasa si mis estilos no se aplican correctamente?**  
+Asegurar `StyleFlag` La configuración coincide con tus opciones de estilo.
 
-4. **¿Es posible copiar rangos con formato en Java?**
-   - Sí, el `copyData()` El método copia los datos y el formato de forma predeterminada.
+**¿Es posible copiar rangos con formato en Java?**  
+Sí, el `copyData()` El método copia los datos y el formato de forma predeterminada.
 
-5. **¿Cómo puedo solucionar problemas de rendimiento?**
-   - Revise las prácticas de administración de memoria y considere las API de transmisión para archivos grandes.
+**¿Cómo puedo solucionar problemas de rendimiento?**  
+Revise las prácticas de administración de memoria y considere las API de transmisión para archivos grandes.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/cells/java/)

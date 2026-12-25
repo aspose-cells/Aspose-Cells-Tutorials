@@ -142,16 +142,20 @@ Siap untuk meningkatkan keterampilan kustomisasi Excel Anda lebih jauh? Cobalah 
 
 ## GYIK szekció
 
-1. **Apa kegunaan utama untuk mengubah arah teks dalam komentar?**
-   - Ideal untuk dokumen multibahasa dan dukungan bahasa RTL.
-2. **Bisakah saya mengubah perataan teks tanpa mengubah arah teks?**
-   - Ya, penyelarasan vertikal dan horizontal dapat dikonfigurasikan secara independen.
-3. **Ingyenesen használható az Aspose.Cells?**
-   - Versi uji coba tersedia; fitur lengkap memerlukan pembelian lisensi atau aplikasi lisensi sementara.
-4. **Apa yang harus saya lakukan jika perubahan saya tidak tersimpan dengan benar?**
-   - Periksa izin menulis pada direktori tempat Anda menyimpan berkas.
-5. **Bagaimana saya dapat mengintegrasikan Aspose.Cells dengan sistem lain secara efektif?**
-   - Memanfaatkan API-nya untuk terhubung dengan basis data, alat CRM, atau platform pelaporan dengan mulus.
+**Apa kegunaan utama untuk mengubah arah teks dalam komentar?**  
+Ideal untuk dokumen multibahasa dan dukungan bahasa RTL.
+
+**Bisakah saya mengubah perataan teks tanpa mengubah arah teks?**  
+Ya, penyelarasan vertikal dan horizontal dapat dikonfigurasikan secara independen.
+
+**Ingyenesen használható az Aspose.Cells?**  
+Versi uji coba tersedia; fitur lengkap memerlukan pembelian lisensi atau aplikasi lisensi sementara.
+
+**Apa yang harus saya lakukan jika perubahan saya tidak tersimpan dengan benar?**  
+Periksa izin menulis pada direktori tempat Anda menyimpan berkas.
+
+**Bagaimana saya dapat mengintegrasikan Aspose.Cells dengan sistem lain secara efektif?**  
+Memanfaatkan API-nya untuk terhubung dengan basis data, alat CRM, atau platform pelaporan dengan mulus.
 
 ## Erőforrás
 

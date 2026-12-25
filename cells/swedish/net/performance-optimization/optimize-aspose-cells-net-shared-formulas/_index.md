@@ -138,20 +138,20 @@ Genom att bemästra delade formler i Aspose.Cells för .NET ger du dina applikat
 
 ## FAQ-sektion
 
-1. **Vad är fördelen med att använda Aspose.Cells jämfört med andra Excel-bibliotek?**
-   - Aspose.Cells erbjuder omfattande funktioner och hög prestanda för att hantera Excel-filer programmatiskt.
+**Vad är fördelen med att använda Aspose.Cells jämfört med andra Excel-bibliotek?**  
+Aspose.Cells erbjuder omfattande funktioner och hög prestanda för att hantera Excel-filer programmatiskt.
 
-2. **Kan jag tillämpa delade formler på celler som inte är sammanhängande?**
-   - Delade formler passar bäst för sammanhängande cellområden; alternativa metoder som namngivna områden kan dock användas.
+**Kan jag tillämpa delade formler på celler som inte är sammanhängande?**  
+Delade formler passar bäst för sammanhängande cellområden; alternativa metoder som namngivna områden kan dock användas.
 
-3. **Hur uppdaterar jag en delad formel i Aspose.Cells?**
-   - Använd `SetSharedFormula` metod med uppdaterade parametrar för att modifiera befintliga delade formler.
+**Hur uppdaterar jag en delad formel i Aspose.Cells?**  
+Använd `SetSharedFormula` metod med uppdaterade parametrar för att modifiera befintliga delade formler.
 
-4. **Är det möjligt att begränsa minnesanvändningen när man arbetar med stora Excel-filer?**
-   - Ja, genom effektiv resurshantering och genom att ställa in egenskaper som `MaxRowsOfSharedFormula`.
+**Är det möjligt att begränsa minnesanvändningen när man arbetar med stora Excel-filer?**  
+Ja, genom effektiv resurshantering och genom att ställa in egenskaper som `MaxRowsOfSharedFormula`.
 
-5. **Var kan jag hitta mer detaljerad dokumentation för Aspose.Cells-metoder?**
-   - Besök [officiell dokumentation](https://reference.aspose.com/cells/net/) för djupgående guider och exempel.
+**Var kan jag hitta mer detaljerad dokumentation för Aspose.Cells-metoder?**  
+Besök [officiell dokumentation](https://reference.aspose.com/cells/net/) för djupgående guider och exempel.
 
 ## Resurser
 - Dokumentation: [Aspose.Cells .NET-referens](https://reference.aspose.com/cells/net/)

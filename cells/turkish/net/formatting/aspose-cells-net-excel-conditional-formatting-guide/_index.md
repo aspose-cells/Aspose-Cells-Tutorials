@@ -150,20 +150,21 @@ Tebrikler! Excel dosyalarına güçlü koşullu biçimlendirme eklemek için Asp
 **Sonraki Adımlar:** Farklı koşullu biçim türlerini deneyin ve kapsamlı belgeleri inceleyin [Aspose Belgeleri](https://reference.aspose.com/cells/net/).
 
 ## SSS Bölümü
-1. **Bir hücre aralığına birden fazla koşul nasıl uygulayabilirim?**
-   - Ek kullan `AddCondition()` tek bir kural içindeki her kural için çağrılar `FormatConditionCollection`.
 
-2. **Koşullu biçimlendirme büyük veri kümelerinde performansı etkileyebilir mi?**
-   - Evet, mümkün olduğunda kural sayısını ve hücre aralıklarının boyutunu sınırlayın.
+**Bir hücre aralığına birden fazla koşul nasıl uygulayabilirim?**  
+Ek kullan `AddCondition()` tek bir kural içindeki her kural için çağrılar `FormatConditionCollection`.
 
-3. **Lisans satın almadan Aspose.Cells'i kullanmak mümkün müdür?**
-   - Ücretsiz deneme sürümünü kullanabilir veya değerlendirme amaçlı geçici lisans talebinde bulunabilirsiniz.
+**Koşullu biçimlendirme büyük veri kümelerinde performansı etkileyebilir mi?**  
+Evet, mümkün olduğunda kural sayısını ve hücre aralıklarının boyutunu sınırlayın.
 
-4. **Aspose.Cells kurulumu sırasında karşılaşılan yaygın hatalar nelerdir?**
-   - Tüm ad alanlarının doğru şekilde içe aktarıldığından ve kütüphanenin projenize düzgün şekilde yüklendiğinden emin olun.
+**Lisans satın almadan Aspose.Cells'i kullanmak mümkün müdür?**  
+Ücretsiz deneme sürümünü kullanabilir veya değerlendirme amaçlı geçici lisans talebinde bulunabilirsiniz.
 
-5. **Gerektiğinde koşullu biçimlendirmeyi nasıl sıfırlarım?**
-   - Mevcut kuralları kullanarak kaldırın `sheet.ConditionalFormattings.RemoveAt(index)` veya hepsini temizle `sheet.ConditionalFormattings.Clear()`.
+**Aspose.Cells kurulumu sırasında karşılaşılan yaygın hatalar nelerdir?**  
+Tüm ad alanlarının doğru şekilde içe aktarıldığından ve kütüphanenin projenize düzgün şekilde yüklendiğinden emin olun.
+
+**Gerektiğinde koşullu biçimlendirmeyi nasıl sıfırlarım?**  
+Mevcut kuralları kullanarak kaldırın `sheet.ConditionalFormattings.RemoveAt(index)` veya hepsini temizle `sheet.ConditionalFormattings.Clear()`.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/)

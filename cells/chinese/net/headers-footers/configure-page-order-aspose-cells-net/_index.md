@@ -139,16 +139,20 @@ namespace PageOrderExample
 
 ## 常见问题解答部分
 
-1. **如何安装 Aspose.Cells for .NET？**
-   - 使用提供的命令通过 NuGet 安装。
-2. **我可以自定义页面顺序以外的打印设置吗？**
-   - 是的，Aspose.Cells 提供广泛的自定义选项，包括边距、方向和缩放比例。
-3. **设置页面顺序时有哪些常见问题？**
-   - 确保文件路径和库安装正确以防止错误。
-4. **对于大文件使用 Aspose.Cells 是否会对性能产生影响？**
-   - 适当的资源管理可以最大限度地减少潜在的性能影响。
-5. **在哪里可以找到有关 Aspose.Cells 功能的更多资源？**
-   - 访问 [Aspose 文档](https://reference.aspose.com/cells/net/) 以获取详细指南和 API 参考。
+**如何安装 Aspose.Cells for .NET？**  
+使用提供的命令通过 NuGet 安装。
+
+**我可以自定义页面顺序以外的打印设置吗？**  
+是的，Aspose.Cells 提供广泛的自定义选项，包括边距、方向和缩放比例。
+
+**设置页面顺序时有哪些常见问题？**  
+确保文件路径和库安装正确以防止错误。
+
+**对于大文件使用 Aspose.Cells 是否会对性能产生影响？**  
+适当的资源管理可以最大限度地减少潜在的性能影响。
+
+**在哪里可以找到有关 Aspose.Cells 功能的更多资源？**  
+访问 [Aspose 文档](https://reference.aspose.com/cells/net/) 以获取详细指南和 API 参考。
 
 ## 资源
 - **文档**： [探索 Aspose.Cells .NET 文档](https://reference.aspose.com/cells/net/)

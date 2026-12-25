@@ -136,16 +136,21 @@ Para una mayor exploración, considere integrar Aspose.Cells con otras bibliotec
 - Explore las funciones avanzadas de Aspose.Cells para proyectos más complejos.
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es un rango con nombre dentro del ámbito del libro de trabajo?**
-   Un rango con nombre al que se puede acceder desde todas las hojas de un libro de Excel, lo que facilita referencias de datos consistentes.
-2. **¿Puedo utilizar rangos con nombre en fórmulas y gráficos?**
-   Sí, los rangos con nombre simplifican la sintaxis de las fórmulas y se puede hacer referencia a ellos en gráficos para actualizaciones dinámicas.
-3. **¿Cómo resuelvo conflictos con rangos con nombre existentes?**
-   Asegúrese de que su nueva gama tenga un nombre único o actualice los nombres existentes para evitar conflictos.
-4. **¿Aspose.Cells es gratuito?**
-   Hay una licencia temporal disponible para prueba, pero se requiere compra para uso prolongado.
-5. **¿Dónde puedo encontrar más recursos sobre Aspose.Cells?**
-   Visita el [Documentación de Aspose](https://reference.aspose.com/cells/net/) para guías completas y referencias API.
+
+**¿Qué es un rango con nombre dentro del ámbito del libro de trabajo?**  
+Un rango con nombre al que se puede acceder desde todas las hojas de un libro de Excel, lo que facilita referencias de datos consistentes.
+
+**¿Puedo utilizar rangos con nombre en fórmulas y gráficos?**  
+Sí, los rangos con nombre simplifican la sintaxis de las fórmulas y se puede hacer referencia a ellos en gráficos para actualizaciones dinámicas.
+
+**¿Cómo resuelvo conflictos con rangos con nombre existentes?**  
+Asegúrese de que su nueva gama tenga un nombre único o actualice los nombres existentes para evitar conflictos.
+
+**¿Aspose.Cells es gratuito?**  
+Hay una licencia temporal disponible para prueba, pero se requiere compra para uso prolongado.
+
+**¿Dónde puedo encontrar más recursos sobre Aspose.Cells?**  
+Visita el [Documentación de Aspose](https://reference.aspose.com/cells/net/) para guías completas y referencias API.
 
 ## Recursos
 - **Documentación**: [Documentación de Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

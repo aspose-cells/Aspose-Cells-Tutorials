@@ -168,20 +168,20 @@ Siap untuk meningkatkan alur kerja Excel Anda? Cobalah menerapkan teknik-teknik 
 
 ## GYIK szekció
 
-1. **Apa versi terbaru Aspose.Cells untuk Java?**
-   - Rilis stabil saat ini adalah 25.3, tetapi selalu periksa [Aspose weboldala](https://releases.aspose.com/cells/java/) untuk pembaruan.
+**Apa versi terbaru Aspose.Cells untuk Java?**  
+Rilis stabil saat ini adalah 25.3, tetapi selalu periksa [Aspose weboldala](https://releases.aspose.com/cells/java/) untuk pembaruan.
 
-2. **Bagaimana cara mengatasi masalah lisensi dengan Aspose.Cells?**
-   - Pastikan berkas lisensi Anda dikonfigurasi dengan benar dalam proyek Anda. Kunjungi [halaman lisensi](https://purchase.aspose.com/temporary-license/) jika Anda membutuhkan solusi sementara atau permanen.
+**Bagaimana cara mengatasi masalah lisensi dengan Aspose.Cells?**  
+Pastikan berkas lisensi Anda dikonfigurasi dengan benar dalam proyek Anda. Kunjungi [halaman lisensi](https://purchase.aspose.com/temporary-license/) jika Anda membutuhkan solusi sementara atau permanen.
 
-3. **Bisakah saya menerapkan beberapa gaya ke rentang sel tunggal?**
-   - Ya, buat dan konfigurasikan tambahan `Style` objek sesuai kebutuhan sebelum menerapkannya menggunakan `applyStyle()`.
+**Bisakah saya menerapkan beberapa gaya ke rentang sel tunggal?**  
+Ya, buat dan konfigurasikan tambahan `Style` objek sesuai kebutuhan sebelum menerapkannya menggunakan `applyStyle()`.
 
-4. **Apa implikasi kinerja dari penataan file Excel yang besar?**
-   - Perhatikan penggunaan memori; pertimbangkan untuk memproses kumpulan data besar dalam potongan atau mengoptimalkan manajemen sumber daya dengan metode seperti `Workbook.dispose()`.
+**Apa implikasi kinerja dari penataan file Excel yang besar?**  
+Perhatikan penggunaan memori; pertimbangkan untuk memproses kumpulan data besar dalam potongan atau mengoptimalkan manajemen sumber daya dengan metode seperti `Workbook.dispose()`.
 
-5. **Apakah Aspose.Cells Java cocok untuk aplikasi komersial?**
-   - Tentu saja, ini banyak digunakan dalam lingkungan perusahaan karena fitur-fiturnya yang tangguh dan kinerja yang andal. Untuk detail lisensi, kunjungi [Az Aspose vásárlási oldala](https://purchase.aspose.com/buy).
+**Apakah Aspose.Cells Java cocok untuk aplikasi komersial?**  
+Tentu saja, ini banyak digunakan dalam lingkungan perusahaan karena fitur-fiturnya yang tangguh dan kinerja yang andal. Untuk detail lisensi, kunjungi [Az Aspose vásárlási oldala](https://purchase.aspose.com/buy).
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose Cells dokumentáció](https://reference.aspose.com/cells/java/)

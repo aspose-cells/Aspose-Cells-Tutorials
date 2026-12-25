@@ -106,16 +106,21 @@ Dzięki temu przewodnikowi nauczyłeś się, jak uzyskać dostęp do określonyc
 Gotowy na więcej? Spróbuj wdrożyć to rozwiązanie w swoich projektach już dziś!
 
 ## Sekcja FAQ
-1. **Co to jest zakres nazwany w programie Excel?**
-   - Zakres nazwany to identyfikowalna etykieta konkretnej komórki lub grupy komórek w skoroszycie programu Excel.
-2. **Jak uzyskać tymczasową licencję na Aspose.Cells?**
-   - Odwiedzać [Strona tymczasowej licencji Aspose](https://purchase.aspose.com/temporary-license/) poprosić o jeden.
-3. **Czy mogę uzyskać dostęp do wielu zakresów nazwanych w ramach jednej operacji?**
-   - Tak, możesz przejść przez wszystkie nazwane zakresy za pomocą `workbook.Worksheets.Names` kolekcja.
-4. **A co jeśli podany zakres nie istnieje?**
-   - Ten `GetRangeByName()` metoda zwróci `null`, co pozwala na eleganckie rozwiązywanie takich przypadków.
-5. **Jak Aspose.Cells wypada na tle innych bibliotek do pracy z danymi w programie Excel?**
-   - Aspose.Cells oferuje rozbudowane funkcje i obsługę wielu platform, co czyni go wszechstronnym wyborem.
+
+**Co to jest zakres nazwany w programie Excel?**  
+Zakres nazwany to identyfikowalna etykieta konkretnej komórki lub grupy komórek w skoroszycie programu Excel.
+
+**Jak uzyskać tymczasową licencję na Aspose.Cells?**  
+Odwiedzać [Strona tymczasowej licencji Aspose](https://purchase.aspose.com/temporary-license/) poprosić o jeden.
+
+**Czy mogę uzyskać dostęp do wielu zakresów nazwanych w ramach jednej operacji?**  
+Tak, możesz przejść przez wszystkie nazwane zakresy za pomocą `workbook.Worksheets.Names` kolekcja.
+
+**A co jeśli podany zakres nie istnieje?**  
+Ten `GetRangeByName()` metoda zwróci `null`, co pozwala na eleganckie rozwiązywanie takich przypadków.
+
+**Jak Aspose.Cells wypada na tle innych bibliotek do pracy z danymi w programie Excel?**  
+Aspose.Cells oferuje rozbudowane funkcje i obsługę wielu platform, co czyni go wszechstronnym wyborem.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/)

@@ -199,5 +199,6 @@ Exploramos como criar uma pasta de trabalho dinâmica do Excel usando o Aspose.C
 Não hesite em experimentar e explorar os amplos recursos que o Aspose.Cells oferece. Boa programação!
 
 ## Seção de perguntas frequentes
-1. **O que é uma fórmula de propagação no Excel?**
-   Uma fórmula de propagação é atualizada automaticamente à medida que novas linhas de dados são adicionadas, garantindo precisão contínua sem intervenção manual.
+
+**O que é uma fórmula de propagação no Excel?**  
+Uma fórmula de propagação é atualizada automaticamente à medida que novas linhas de dados são adicionadas, garantindo precisão contínua sem intervenção manual.

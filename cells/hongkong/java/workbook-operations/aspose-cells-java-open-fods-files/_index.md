@@ -142,16 +142,21 @@ public class OpeningFODSFiles {
 準備好開始了嗎？在您的專案中實作這些步驟，看看 Aspose.Cells 如何增強您的資料處理能力！
 
 ## 常見問題部分
-1. **什麼是 FODS 文件，為什麼要使用 Aspose.Cells for Java 打開它？**
-   - FODS 檔案是用來儲存結構化資料的格式。 Aspose.Cells 為在 Java 中開啟這些檔案提供了強大的支援。
-2. **我可以使用 Aspose.Cells 高效處理大型 FODS 檔案嗎？**
-   - 是的，透過遵循記憶體管理和高效載入選項的最佳實踐。
-3. **我需要購買 Aspose.Cells 才能試用嗎？**
-   - 不，您可以從 Aspose 網站下載免費試用版。
-4. **如何處理開啟 FODS 檔案時出現的錯誤？**
-   - 檢查您的檔案路徑並確保您使用的是相容的庫版本。
-5. **Aspose.Cells 也為 Java 開發人員提供哪些其他功能？**
-   - 除了開啟檔案之外，它還支援資料操作、各種格式的轉換等等。
+
+**什麼是 FODS 文件，為什麼要使用 Aspose.Cells for Java 打開它？**  
+FODS 檔案是用來儲存結構化資料的格式。 Aspose.Cells 為在 Java 中開啟這些檔案提供了強大的支援。
+
+**我可以使用 Aspose.Cells 高效處理大型 FODS 檔案嗎？**  
+是的，透過遵循記憶體管理和高效載入選項的最佳實踐。
+
+**我需要購買 Aspose.Cells 才能試用嗎？**  
+不，您可以從 Aspose 網站下載免費試用版。
+
+**如何處理開啟 FODS 檔案時出現的錯誤？**  
+檢查您的檔案路徑並確保您使用的是相容的庫版本。
+
+**Aspose.Cells 也為 Java 開發人員提供哪些其他功能？**  
+除了開啟檔案之外，它還支援資料操作、各種格式的轉換等等。
 
 ## 資源
 - [文件](https://reference.aspose.com/cells/java/)

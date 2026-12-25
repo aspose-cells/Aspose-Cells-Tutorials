@@ -143,22 +143,20 @@ Du kan lägga till fler serier genom att anropa `chart.getNSeries().add("C2:C6",
 ### Var kan jag hitta fler resurser och exempel för Aspose.Cells för Java?
 Utforska den fullständiga dokumentationen i Aspose.Cells Java API‑referensen: [Aspose.Cells Java API reference](https://reference.aspose.com/cells/java/).
 
-## Vanliga frågor
+### Hur anger jag diagrammets dataområde för ett finansiellt vattenfallsdiagram?
+Använd `add`‑metoden på diagrammets serie och ange cellområdet som innehåller dina värden, t.ex. `"B2:B6"`.
 
-**Q: Hur anger jag diagrammets dataområde för ett finansiellt vattenfallsdiagram?**  
-A: Använd `add`‑metoden på diagrammets serie och ange cellområdet som innehåller dina värden, t.ex. `"B2:B6"`.
+### Kan jag exportera arbetsboken till PDF istället för XLSX?
+Ja, anropa `workbook.save("WaterfallChart.pdf", SaveFormat.PDF);` för att generera en PDF‑version.
 
-**Q: Kan jag exportera arbetsboken till PDF istället för XLSX?**  
-A: Ja, anropa `workbook.save("WaterfallChart.pdf", SaveFormat.PDF);` för att generera en PDF‑version.
+### Vad händer om jag behöver skapa ett vattenfallsdiagram med fler kategorier?
+Utöka dataområdet både i värde‑kolumnen och i kategori‑kolumnen, och uppdatera sedan anropen till `add` och `setCategoryData` därefter.
 
-**Q: Vad händer om jag behöver skapa ett vattenfallsdiagram med fler kategorier?**  
-A: Utöka dataområdet både i värde‑kolumnen och i kategori‑kolumnen, och uppdatera sedan anropen till `add` och `setCategoryData` därefter.
+### Finns det ett sätt att automatiskt formatera positiva och negativa staplar?
+Iterera genom `Series`‑samlingen och sätt `FillFormat`‑färgen baserat på varje värdes tecken; Aspose.Cells låter dig tillämpa villkorlig formatering programatiskt.
 
-**Q: Finns det ett sätt att automatiskt formatera positiva och negativa staplar?**  
-A: Iterera genom `Series`‑samlingen och sätt `FillFormat`‑färgen baserat på varje värdes tecken; Aspose.Cells låter dig tillämpa villkorlig formatering programatiskt.
-
-**Q: Stöder Aspose.Cells dynamiska datauppdateringar för diagram?**  
-A: Ja. Efter att du har ändrat cellvärden, spara bara arbetsboken igen – diagrammet kommer automatiskt att återspegla de nya data.
+### Stöder Aspose.Cells dynamiska datauppdateringar för diagram?
+Ja. Efter att du har ändrat cellvärden, spara bara arbetsboken igen – diagrammet kommer automatiskt att återspegla de nya data.
 
 ---
 

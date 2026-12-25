@@ -170,16 +170,20 @@ következő lépések közé tartozik az Aspose.Cells további funkcióinak felf
 
 ## GYIK szekció
 
-1. **Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**
-   - Használjon streamelési API-kat és kezelje hatékonyan a memóriát.
-2. **Az Aspose.Cells mindkettővel működik? `.xls` és `.xlsx` fájlok?**
-   - Igen, zökkenőmentesen támogatja a több Excel formátumot.
-3. **Mi van, ha a próbaidőszak alatt lejár a licencem?**
-   - Az alkalmazás továbbra is futni fog, de vízjelet ad hozzá a dokumentumokhoz.
-4. **Hogyan tudok szöveget kinyerni nem SmartArt alakzatokból?**
-   - Alakzatokhoz közvetlenül, indexeken keresztül férhet hozzá anélkül, hogy `getResultOfSmartArt()`.
-5. **Az Aspose.Cells kompatibilis az összes Java IDE-vel?**
-   - Igen, jól integrálható olyan népszerű IDE-kkel, mint az IntelliJ IDEA és az Eclipse.
+**Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**  
+Használjon streamelési API-kat és kezelje hatékonyan a memóriát.
+
+**Az Aspose.Cells mindkettővel működik? `.xls` és `.xlsx` fájlok?**  
+Igen, zökkenőmentesen támogatja a több Excel formátumot.
+
+**Mi van, ha a próbaidőszak alatt lejár a licencem?**  
+Az alkalmazás továbbra is futni fog, de vízjelet ad hozzá a dokumentumokhoz.
+
+**Hogyan tudok szöveget kinyerni nem SmartArt alakzatokból?**  
+Alakzatokhoz közvetlenül, indexeken keresztül férhet hozzá anélkül, hogy `getResultOfSmartArt()`.
+
+**Az Aspose.Cells kompatibilis az összes Java IDE-vel?**  
+Igen, jól integrálható olyan népszerű IDE-kkel, mint az IntelliJ IDEA és az Eclipse.
 
 ## Erőforrás
 

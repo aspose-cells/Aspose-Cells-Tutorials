@@ -175,16 +175,21 @@ Experimentieren Sie, indem Sie komplexere Lesezeichenstrukturen hinzufügen oder
 **Handlungsaufforderung**: Versuchen Sie, diese Lösungen in Ihren Projekten zu implementieren und sehen Sie, wie sie die Datenzugänglichkeit verändern!
 
 ## FAQ-Bereich
-1. **Wie installiere ich Aspose.Cells für Java?**
-   - Verwenden Sie Maven oder Gradle, um die Abhängigkeit wie oben gezeigt einzubinden.
-2. **Kann ich dies mit älteren Versionen von Excel-Dateien verwenden?**
-   - Ja, Aspose.Cells unterstützt eine Vielzahl von Dateiformaten und Versionen.
-3. **Was ist, wenn meine Lesezeichen nicht im PDF angezeigt werden?**
-   - Stellen Sie sicher, dass Ihre Speicheroptionen richtig eingestellt sind, um Lesezeichen einzuschließen.
-4. **Wie kann ich große Excel-Arbeitsmappen effizient verwalten?**
-   - Optimieren Sie die Datenstruktur und nutzen Sie Speicherverwaltungstechniken.
-5. **Gibt es eine Begrenzung für die Anzahl der Unterlesezeichen, die ich erstellen kann?**
-   - Keine strikte Begrenzung, aber berücksichtigen Sie die Auswirkungen auf Lesbarkeit und Leistung.
+
+**Wie installiere ich Aspose.Cells für Java?**  
+Verwenden Sie Maven oder Gradle, um die Abhängigkeit wie oben gezeigt einzubinden.
+
+**Kann ich dies mit älteren Versionen von Excel-Dateien verwenden?**  
+Ja, Aspose.Cells unterstützt eine Vielzahl von Dateiformaten und Versionen.
+
+**Was ist, wenn meine Lesezeichen nicht im PDF angezeigt werden?**  
+Stellen Sie sicher, dass Ihre Speicheroptionen richtig eingestellt sind, um Lesezeichen einzuschließen.
+
+**Wie kann ich große Excel-Arbeitsmappen effizient verwalten?**  
+Optimieren Sie die Datenstruktur und nutzen Sie Speicherverwaltungstechniken.
+
+**Gibt es eine Begrenzung für die Anzahl der Unterlesezeichen, die ich erstellen kann?**  
+Keine strikte Begrenzung, aber berücksichtigen Sie die Auswirkungen auf Lesbarkeit und Leistung.
 
 ## Ressourcen
 - [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/java/)

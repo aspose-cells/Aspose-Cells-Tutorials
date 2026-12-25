@@ -161,16 +161,20 @@ Gotowy, aby to wypróbować? Wdróż rozwiązanie w swoim kolejnym projekcie i z
 
 ## Sekcja FAQ
 
-1. **Czy mogę skopiować sformatowane komórki za pomocą Aspose.Cells?**
-   - Tak, formatowanie komórek jest zachowywane podczas kopiowania arkuszy kalkulacyjnych.
-2. **Jak poradzić sobie z błędami podczas ładowania pliku?**
-   - Upewnij się, że ścieżki do plików są poprawne i użyj bloków try-catch do zarządzania wyjątkami.
-3. **Czy można kopiować reguły formatowania warunkowego?**
-   - Oczywiście! Aspose.Cells obsługuje kopiowanie wszystkich elementów arkusza kalkulacyjnego, w tym formatów warunkowych.
-4. **Czy mogę zautomatyzować ten proces dla wielu plików?**
-   - Tak, można przejść przez katalog skoroszytów i zastosować tę samą logikę programowo.
-5. **Co zrobić, jeśli mój skoroszyt zawiera więcej niż jedną stronę do skopiowania?**
-   - Iteruj po `Worksheets` zbieranie i wykorzystywanie `Copy` W razie potrzeby stosuj tę metodę na każdym arkuszu kalkulacyjnym.
+**Czy mogę skopiować sformatowane komórki za pomocą Aspose.Cells?**  
+Tak, formatowanie komórek jest zachowywane podczas kopiowania arkuszy kalkulacyjnych.
+
+**Jak poradzić sobie z błędami podczas ładowania pliku?**  
+Upewnij się, że ścieżki do plików są poprawne i użyj bloków try-catch do zarządzania wyjątkami.
+
+**Czy można kopiować reguły formatowania warunkowego?**  
+Oczywiście! Aspose.Cells obsługuje kopiowanie wszystkich elementów arkusza kalkulacyjnego, w tym formatów warunkowych.
+
+**Czy mogę zautomatyzować ten proces dla wielu plików?**  
+Tak, można przejść przez katalog skoroszytów i zastosować tę samą logikę programowo.
+
+**Co zrobić, jeśli mój skoroszyt zawiera więcej niż jedną stronę do skopiowania?**  
+Iteruj po `Worksheets` zbieranie i wykorzystywanie `Copy` W razie potrzeby stosuj tę metodę na każdym arkuszu kalkulacyjnym.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/)

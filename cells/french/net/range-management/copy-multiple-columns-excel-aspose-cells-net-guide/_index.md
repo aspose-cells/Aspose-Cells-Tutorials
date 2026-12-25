@@ -135,20 +135,21 @@ Envisagez d’explorer les fonctionnalités supplémentaires offertes par Aspose
 **Appel à l'action**:Essayez de mettre en œuvre la solution et explorez comment elle s'intègre dans vos projets !
 
 ## Section FAQ
-1. **Comment installer Aspose.Cells pour .NET ?**
-   - Utilisez l’interface de ligne de commande .NET ou le gestionnaire de packages dans Visual Studio pour l’ajouter à votre projet.
 
-2. **Puis-je utiliser cette bibliothèque pour des fichiers Excel volumineux ?**
-   - Oui, mais pensez à optimiser l’utilisation de la mémoire en traitant les données par blocs.
+**Comment installer Aspose.Cells pour .NET ?**  
+Utilisez l’interface de ligne de commande .NET ou le gestionnaire de packages dans Visual Studio pour l’ajouter à votre projet.
 
-3. **Quels sont les problèmes courants liés à la copie de colonnes ?**
-   - Assurez-vous que les index de colonne et les chemins d'accès au classeur sont correctement définis pour éviter les exceptions.
+**Puis-je utiliser cette bibliothèque pour des fichiers Excel volumineux ?**  
+Oui, mais pensez à optimiser l’utilisation de la mémoire en traitant les données par blocs.
 
-4. **Y a-t-il une limite au nombre de colonnes que je peux copier ?**
-   - Théoriquement non, cependant, les performances peuvent varier en fonction des capacités du système.
+**Quels sont les problèmes courants liés à la copie de colonnes ?**  
+Assurez-vous que les index de colonne et les chemins d'accès au classeur sont correctement définis pour éviter les exceptions.
 
-5. **Comment gérer les erreurs pendant le fonctionnement ?**
-   - Implémentez des blocs try-catch pour gérer les exceptions et déboguer efficacement.
+**Y a-t-il une limite au nombre de colonnes que je peux copier ?**  
+Théoriquement non, cependant, les performances peuvent varier en fonction des capacités du système.
+
+**Comment gérer les erreurs pendant le fonctionnement ?**  
+Implémentez des blocs try-catch pour gérer les exceptions et déboguer efficacement.
 
 ## Ressources
 - [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/)

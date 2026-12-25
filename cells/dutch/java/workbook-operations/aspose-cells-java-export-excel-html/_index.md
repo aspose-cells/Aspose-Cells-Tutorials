@@ -146,20 +146,20 @@ Wij moedigen u aan om deze oplossing in uw projecten uit te proberen en uw ervar
 
 ## FAQ-sectie
 
-1. **Hoe verkrijg ik een tijdelijke licentie voor Aspose.Cells?**
-   - Bezoek de [Tijdelijke licentiepagina](https://purchase.aspose.com/temporary-license/) om het aan te vragen.
-   
-2. **Kan ik werkbladen exporteren vanuit een Excel-bestand dat is opgeslagen op een netwerkstation?**
-   - Ja, geef het juiste pad op in uw code wanneer u bestanden benadert.
+**Hoe verkrijg ik een tijdelijke licentie voor Aspose.Cells?**  
+Bezoek de [Tijdelijke licentiepagina](https://purchase.aspose.com/temporary-license/) om het aan te vragen.
 
-3. **Wat moet ik doen als mijn geëxporteerde HTML-code de opmaak niet behoudt?**
-   - Controleer of u alle benodigde stijlen en opmaakopties hebt toegepast voordat u gaat exporteren.
+**Kan ik werkbladen exporteren vanuit een Excel-bestand dat is opgeslagen op een netwerkstation?**  
+Ja, geef het juiste pad op in uw code wanneer u bestanden benadert.
 
-4. **Is er ondersteuning voor Java 8 of nieuwere versies?**
-   - Aspose.Cells ondersteunt Java 8 en hoger, waardoor compatibiliteit met moderne omgevingen gegarandeerd is.
+**Wat moet ik doen als mijn geëxporteerde HTML-code de opmaak niet behoudt?**  
+Controleer of u alle benodigde stijlen en opmaakopties hebt toegepast voordat u gaat exporteren.
 
-5. **Hoe kan ik grote bestanden efficiënt verwerken?**
-   - Gebruik de streaming-API's van Aspose om het geheugengebruik effectief te beheren.
+**Is er ondersteuning voor Java 8 of nieuwere versies?**  
+Aspose.Cells ondersteunt Java 8 en hoger, waardoor compatibiliteit met moderne omgevingen gegarandeerd is.
+
+**Hoe kan ik grote bestanden efficiënt verwerken?**  
+Gebruik de streaming-API's van Aspose om het geheugengebruik effectief te beheren.
 
 ## Bronnen
 

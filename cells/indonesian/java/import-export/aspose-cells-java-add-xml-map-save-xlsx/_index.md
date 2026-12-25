@@ -115,16 +115,21 @@ Anda kini telah menguasai fungsi-fungsi utama Java Aspose.Cells, mulai dari meng
 - Bergabunglah dengan [Aspose Közösségi Fórum](https://forum.aspose.com/c/cells/9) untuk berbagi wawasan dan belajar dari rekan.
 
 ## GYIK szekció
-1. **Apa itu peta XML di Excel?**
-   - Peta XML menghubungkan sumber data eksternal dengan sel spreadsheet, memungkinkan pemuatan dan manipulasi data dinamis.
-2. **Hogyan kezelhetek nagy adathalmazokat hatékonyan az Aspose.Cells segítségével?**
-   - Gunakan teknik yang menghemat memori seperti streaming atau memproses data dalam beberapa bagian.
-3. **Használhatom az Aspose.Cells-t kereskedelmi projektekhez?**
-   - Ya, beli lisensi penuh untuk menggunakannya di lingkungan komersial tanpa batasan.
-4. **Apa keuntungan menyimpan buku kerja sebagai XLSX?**
-   - File XLSX mendukung fitur-fitur canggih seperti makro dan pemformatan kaya, sehingga cocok untuk analisis data yang komprehensif.
-5. **Apakah Aspose.Cells Java kompatibel dengan bahasa pemrograman lain?**
-   - Meskipun tutorial ini berfokus pada Java, Aspose juga menawarkan pustaka untuk .NET, C++, dan banyak lagi, yang memastikan kompatibilitas lintas-platform.
+
+**Apa itu peta XML di Excel?**  
+Peta XML menghubungkan sumber data eksternal dengan sel spreadsheet, memungkinkan pemuatan dan manipulasi data dinamis.
+
+**Hogyan kezelhetek nagy adathalmazokat hatékonyan az Aspose.Cells segítségével?**  
+Gunakan teknik yang menghemat memori seperti streaming atau memproses data dalam beberapa bagian.
+
+**Használhatom az Aspose.Cells-t kereskedelmi projektekhez?**  
+Ya, beli lisensi penuh untuk menggunakannya di lingkungan komersial tanpa batasan.
+
+**Apa keuntungan menyimpan buku kerja sebagai XLSX?**  
+File XLSX mendukung fitur-fitur canggih seperti makro dan pemformatan kaya, sehingga cocok untuk analisis data yang komprehensif.
+
+**Apakah Aspose.Cells Java kompatibel dengan bahasa pemrograman lain?**  
+Meskipun tutorial ini berfokus pada Java, Aspose juga menawarkan pustaka untuk .NET, C++, dan banyak lagi, yang memastikan kompatibilitas lintas-platform.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

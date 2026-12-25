@@ -217,20 +217,20 @@ Aspose.Cells for Java 可用于各种场景：
 
 ## 常见问题解答部分
 
-1. **如何安装 Aspose.Cells for Java？**
-   - 使用 Maven 或 Gradle 依赖项，如上所示。
+**如何安装 Aspose.Cells for Java？**  
+使用 Maven 或 Gradle 依赖项，如上所示。
 
-2. **我可以在没有许可证的情况下使用 Aspose.Cells 吗？**
-   - 是的，但有限制。请考虑申请临时许可证以获得完全访问权限。
+**我可以在没有许可证的情况下使用 Aspose.Cells 吗？**  
+是的，但有限制。请考虑申请临时许可证以获得完全访问权限。
 
-3. **哪些版本的 Java 与 Aspose.Cells 兼容？**
-   - 建议使用 8 及更高版本。
+**哪些版本的 Java 与 Aspose.Cells 兼容？**  
+建议使用 8 及更高版本。
 
-4. **如何使用 Aspose.Cells 格式化 Excel 中的图表数据？**
-   - 使用 `setValuesFormatCode` 方法应用特定格式。
+**如何使用 Aspose.Cells 格式化 Excel 中的图表数据？**  
+使用 `setValuesFormatCode` 方法应用特定格式。
 
-5. **在哪里可以找到有关 Aspose.Cells for Java 的更多资源？**
-   - 访问 [官方文档](https://reference.aspose.com/cells/java/) 和 [支持论坛](https://forum。aspose.com/c/cells/9).
+**在哪里可以找到有关 Aspose.Cells for Java 的更多资源？**  
+访问 [官方文档](https://reference.aspose.com/cells/java/) 和 [支持论坛](https://forum。aspose.com/c/cells/9).
 
 ## 资源
 

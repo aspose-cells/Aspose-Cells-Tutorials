@@ -175,16 +175,21 @@ Den här handledningen behandlade viktiga aspekter av att hantera Excel-arbetsb�
 För ytterligare utforskning kan du överväga att fördjupa dig i mer avancerade funktioner som diagrammanipulation eller anpassade stilar i Aspose.Cells. Redo att ta nästa steg? Implementera dessa tekniker i dina projekt idag!
 
 ## FAQ-sektion
-1. **Hur konfigurerar jag Aspose.Cells för Java med Gradle?**
-   - Omfatta `implementation 'com.aspose:aspose-cells:25.3'` i din `build.gradle`.
-2. **Kan jag använda Aspose.Cells utan licens?**
-   - Ja, men utdata kommer att ha utvärderingsbegränsningar. Skaffa en tillfällig eller fullständig licens för obegränsad funktionalitet.
-3. **Hur hanterar jag stora Excel-filer effektivt?**
-   - Bearbeta data i mindre bitar och utnyttja Javas sophämtning för att hantera minnesanvändningen effektivt.
-4. **Vilka är de bästa metoderna för att hantera kalkylblad?**
-   - Använd meningsfulla namn och organisera dina ark logiskt för att förbättra läsbarheten och tillgängligheten.
-5. **Är det möjligt att exportera endast specifika sidor som PDF-filer?**
-   - Ja, konfigurera `PdfSaveOptions` för att ange sidintervall eller bokmärken som leder till specifika avsnitt i din arbetsbok.
+
+**Hur konfigurerar jag Aspose.Cells för Java med Gradle?**  
+Omfatta `implementation 'com.aspose:aspose-cells:25.3'` i din `build.gradle`.
+
+**Kan jag använda Aspose.Cells utan licens?**  
+Ja, men utdata kommer att ha utvärderingsbegränsningar. Skaffa en tillfällig eller fullständig licens för obegränsad funktionalitet.
+
+**Hur hanterar jag stora Excel-filer effektivt?**  
+Bearbeta data i mindre bitar och utnyttja Javas sophämtning för att hantera minnesanvändningen effektivt.
+
+**Vilka är de bästa metoderna för att hantera kalkylblad?**  
+Använd meningsfulla namn och organisera dina ark logiskt för att förbättra läsbarheten och tillgängligheten.
+
+**Är det möjligt att exportera endast specifika sidor som PDF-filer?**  
+Ja, konfigurera `PdfSaveOptions` för att ange sidintervall eller bokmärken som leder till specifika avsnitt i din arbetsbok.
 
 ## Resurser
 - [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/java/)

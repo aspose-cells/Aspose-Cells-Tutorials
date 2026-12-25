@@ -115,16 +115,21 @@ En esta guía, hemos explorado cómo usar Aspose.Cells para .NET para cargar, mo
 ¿Listo para automatizar tus tareas de Excel? ¡Sumérgete hoy mismo en el mundo de Aspose.Cells para .NET y revoluciona tu gestión de hojas de cálculo!
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.Cells para .NET?**
-   - Una potente biblioteca que permite a los desarrolladores crear, manipular y convertir archivos de Excel mediante programación.
-2. **¿Puedo utilizar Aspose.Cells sin una licencia?**
-   - Sí, pero con limitaciones. Considere adquirir una licencia temporal o completa para uso sin restricciones.
-3. **¿Es posible insertar varias columnas a la vez?**
-   - Sí, puede especificar el número de columnas y sus posiciones utilizando `Cells.InsertColumn`.
-4. **¿Cómo puedo manejar archivos grandes de Excel de manera eficiente?**
-   - Optimice la gestión de recursos eliminando objetos cuando haya terminado y procesando datos en fragmentos manejables.
-5. **¿Cuáles son algunas características avanzadas de Aspose.Cells para .NET?**
-   - Más allá de las modificaciones básicas, admite la creación de gráficos, tablas dinámicas y formato condicional, entre otras funciones.
+
+**¿Qué es Aspose.Cells para .NET?**  
+Una potente biblioteca que permite a los desarrolladores crear, manipular y convertir archivos de Excel mediante programación.
+
+**¿Puedo utilizar Aspose.Cells sin una licencia?**  
+Sí, pero con limitaciones. Considere adquirir una licencia temporal o completa para uso sin restricciones.
+
+**¿Es posible insertar varias columnas a la vez?**  
+Sí, puede especificar el número de columnas y sus posiciones utilizando `Cells.InsertColumn`.
+
+**¿Cómo puedo manejar archivos grandes de Excel de manera eficiente?**  
+Optimice la gestión de recursos eliminando objetos cuando haya terminado y procesando datos en fragmentos manejables.
+
+**¿Cuáles son algunas características avanzadas de Aspose.Cells para .NET?**  
+Más allá de las modificaciones básicas, admite la creación de gráficos, tablas dinámicas y formato condicional, entre otras funciones.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/cells/net/)

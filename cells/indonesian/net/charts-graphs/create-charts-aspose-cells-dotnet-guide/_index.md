@@ -178,16 +178,21 @@ Tutorial ini menyediakan panduan langkah demi langkah tentang cara membuat dan m
 **Következő lépések:** Bereksperimenlah dengan berbagai gaya bagan dan integrasikan Aspose.Cells ke dalam proyek yang lebih besar untuk memanfaatkan potensinya sepenuhnya.
 
 ## GYIK szekció
-1. **Jenis bagan apa lagi yang didukung Aspose.Cells?**
-   - Aspose.Cells mendukung berbagai jenis bagan termasuk batang, garis, pai, sebar, dan banyak lagi.
-2. **Bisakah saya memodifikasi bagan yang ada dalam berkas Excel menggunakan Aspose.Cells?**
-   - Ya, Anda dapat mengakses dan mengubah grafik yang ada dengan memuat buku kerja dan mengakses `Charts` gyűjtemény.
-3. **Apakah mungkin untuk mengotomatiskan pembaruan grafik dengan data dinamis?**
-   - Tentu saja! Anda dapat memperbarui sumber data untuk grafik secara terprogram guna mencerminkan perubahan secara real-time.
-4. **Bagaimana cara menangani kumpulan data besar tanpa penurunan kinerja?**
-   - Optimalkan dengan membatasi baris/kolom yang terlihat dan menggunakan praktik manajemen memori yang efisien.
-5. **Bisakah Aspose.Cells digunakan untuk aplikasi .NET Framework dan .NET Core?**
-   - Ya, kompatibel dengan kedua platform, memberikan fleksibilitas di berbagai lingkungan.
+
+**Jenis bagan apa lagi yang didukung Aspose.Cells?**  
+Aspose.Cells mendukung berbagai jenis bagan termasuk batang, garis, pai, sebar, dan banyak lagi.
+
+**Bisakah saya memodifikasi bagan yang ada dalam berkas Excel menggunakan Aspose.Cells?**  
+Ya, Anda dapat mengakses dan mengubah grafik yang ada dengan memuat buku kerja dan mengakses `Charts` gyűjtemény.
+
+**Apakah mungkin untuk mengotomatiskan pembaruan grafik dengan data dinamis?**  
+Tentu saja! Anda dapat memperbarui sumber data untuk grafik secara terprogram guna mencerminkan perubahan secara real-time.
+
+**Bagaimana cara menangani kumpulan data besar tanpa penurunan kinerja?**  
+Optimalkan dengan membatasi baris/kolom yang terlihat dan menggunakan praktik manajemen memori yang efisien.
+
+**Bisakah Aspose.Cells digunakan untuk aplikasi .NET Framework dan .NET Core?**  
+Ya, kompatibel dengan kedua platform, memberikan fleksibilitas di berbagai lingkungan.
 
 ## Erőforrás
 - **Dokumentáció:** Jelajahi lebih lanjut di [Az Aspose hivatalos dokumentációja](https://docs.aspose.com/cells/net/).

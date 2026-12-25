@@ -159,16 +159,21 @@ Bạn đã học cách tận dụng Aspose.Cells cho .NET để tự động hó
 Các bước tiếp theo có thể bao gồm tích hợp các tác vụ tự động hóa này vào quy trình làm việc lớn hơn hoặc khám phá các hoạt động Excel nâng cao khác được thư viện hỗ trợ.
 
 ## Phần Câu hỏi thường gặp
-1. **Công dụng chính của Aspose.Cells cho .NET là gì?**
-   - Nó được sử dụng để tự động hóa và thao tác các tệp Excel theo chương trình, nâng cao năng suất trong các tác vụ quản lý dữ liệu.
-2. **Làm thế nào tôi có thể tùy chỉnh tên tổng phụ ở nhiều ngôn ngữ khác nhau?**
-   - Thực hiện một tùy chỉnh `GlobalizationSettings` lớp và ghi đè các phương thức như `GetTotalName`.
-3. **Tôi cần lưu ý những cân nhắc nào về hiệu suất?**
-   - Quản lý bộ nhớ hiệu quả và thao tác tối thiểu là chìa khóa khi xử lý các tệp Excel lớn.
-4. **Aspose.Cells có thể xử lý các phép tính phức tạp trong sổ làm việc không?**
-   - Có, nó hỗ trợ nhiều chức năng khác nhau, bao gồm tính toán tổng phụ và công thức tùy chỉnh.
-5. **Tôi có thể tìm thêm tài nguyên để tìm hiểu thêm về Aspose.Cells ở đâu?**
-   - Ghé thăm [Tài liệu Aspose.Cells .NET](https://reference.aspose.com/cells/net/) và khám phá có sẵn [tải xuống](https://releases.aspose.com/cells/net/).
+
+**Công dụng chính của Aspose.Cells cho .NET là gì?**  
+Nó được sử dụng để tự động hóa và thao tác các tệp Excel theo chương trình, nâng cao năng suất trong các tác vụ quản lý dữ liệu.
+
+**Làm thế nào tôi có thể tùy chỉnh tên tổng phụ ở nhiều ngôn ngữ khác nhau?**  
+Thực hiện một tùy chỉnh `GlobalizationSettings` lớp và ghi đè các phương thức như `GetTotalName`.
+
+**Tôi cần lưu ý những cân nhắc nào về hiệu suất?**  
+Quản lý bộ nhớ hiệu quả và thao tác tối thiểu là chìa khóa khi xử lý các tệp Excel lớn.
+
+**Aspose.Cells có thể xử lý các phép tính phức tạp trong sổ làm việc không?**  
+Có, nó hỗ trợ nhiều chức năng khác nhau, bao gồm tính toán tổng phụ và công thức tùy chỉnh.
+
+**Tôi có thể tìm thêm tài nguyên để tìm hiểu thêm về Aspose.Cells ở đâu?**  
+Ghé thăm [Tài liệu Aspose.Cells .NET](https://reference.aspose.com/cells/net/) và khám phá có sẵn [tải xuống](https://releases.aspose.com/cells/net/).
 
 ## Tài nguyên
 - Tài liệu: [Tài liệu Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

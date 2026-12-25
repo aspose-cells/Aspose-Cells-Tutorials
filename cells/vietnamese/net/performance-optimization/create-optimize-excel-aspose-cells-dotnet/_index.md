@@ -124,16 +124,21 @@ Tạo và tối ưu hóa các tệp Excel bằng Aspose.Cells cho .NET có thể
 Sẵn sàng thử chưa? Hãy áp dụng những kỹ thuật này vào dự án của bạn ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để cài đặt Aspose.Cells cho .NET?**
-   - Sử dụng .NET CLI hoặc Package Manager như mô tả.
-2. **Tôi có thể tạo file Excel mà không gặp vấn đề về cấp phép không?**
-   - Bắt đầu với bản dùng thử miễn phí và đăng ký giấy phép tạm thời nếu cần.
-3. **Có thể tạo file Excel nhanh hơn không?**
-   - Có, bằng cách tối ưu hóa việc sử dụng bộ nhớ và có thể sử dụng xử lý song song.
-4. **Một số lỗi thường gặp khi tạo tệp Excel là gì?**
-   - Đảm bảo đường dẫn chính xác và tài nguyên được quản lý đúng cách.
-5. **Tôi có thể tìm thêm tài nguyên về Aspose.Cells ở đâu?**
-   - Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/cells/net/) để biết hướng dẫn chi tiết và ví dụ.
+
+**Làm thế nào để cài đặt Aspose.Cells cho .NET?**  
+Sử dụng .NET CLI hoặc Package Manager như mô tả.
+
+**Tôi có thể tạo file Excel mà không gặp vấn đề về cấp phép không?**  
+Bắt đầu với bản dùng thử miễn phí và đăng ký giấy phép tạm thời nếu cần.
+
+**Có thể tạo file Excel nhanh hơn không?**  
+Có, bằng cách tối ưu hóa việc sử dụng bộ nhớ và có thể sử dụng xử lý song song.
+
+**Một số lỗi thường gặp khi tạo tệp Excel là gì?**  
+Đảm bảo đường dẫn chính xác và tài nguyên được quản lý đúng cách.
+
+**Tôi có thể tìm thêm tài nguyên về Aspose.Cells ở đâu?**  
+Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/cells/net/) để biết hướng dẫn chi tiết và ví dụ.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

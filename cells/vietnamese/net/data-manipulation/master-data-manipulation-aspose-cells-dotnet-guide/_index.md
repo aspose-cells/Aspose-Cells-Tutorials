@@ -208,14 +208,14 @@ Trong hướng dẫn này, bạn đã học cách tạo và điền thông tin `
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi có thể sử dụng Aspose.Cells cho .NET mà không cần giấy phép không?**
-   - Có, bạn có thể sử dụng ở chế độ dùng thử có giới hạn hoặc mua giấy phép tạm thời để có đầy đủ chức năng.
+**Tôi có thể sử dụng Aspose.Cells cho .NET mà không cần giấy phép không?**  
+Có, bạn có thể sử dụng ở chế độ dùng thử có giới hạn hoặc mua giấy phép tạm thời để có đầy đủ chức năng.
 
-2. **Làm thế nào để xử lý các tập dữ liệu lớn một cách hiệu quả?**
-   - Sử dụng xử lý hàng loạt và tối ưu hóa cấu trúc DataTable để quản lý việc sử dụng bộ nhớ hiệu quả.
+**Làm thế nào để xử lý các tập dữ liệu lớn một cách hiệu quả?**  
+Sử dụng xử lý hàng loạt và tối ưu hóa cấu trúc DataTable để quản lý việc sử dụng bộ nhớ hiệu quả.
 
-3. **Aspose.Cells có tương thích với tất cả các phiên bản .NET không?**
-   - Có, nó hỗ trợ cả phiên bản .NET Framework và .NET Core/5+.
+**Aspose.Cells có tương thích với tất cả các phiên bản .NET không?**  
+Có, nó hỗ trợ cả phiên bản .NET Framework và .NET Core/5+.
 
-4. **Tôi có thể tùy chỉnh định dạng đầu ra của báo cáo không?**
-   - Chắc chắn rồi! Aspose.Cells cung cấp nhiều tùy chọn định dạng để tùy chỉnh báo cáo của bạn khi cần.
+**Tôi có thể tùy chỉnh định dạng đầu ra của báo cáo không?**  
+Chắc chắn rồi! Aspose.Cells cung cấp nhiều tùy chọn định dạng để tùy chỉnh báo cáo của bạn khi cần.

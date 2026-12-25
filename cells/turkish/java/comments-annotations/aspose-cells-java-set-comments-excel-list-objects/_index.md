@@ -144,16 +144,21 @@ Tebrikler! Aspose.Cells for Java kullanarak Excel liste nesnelerine yorum ekleme
 **Sonraki Adımlar:** Veri yönetimi süreçlerinizi kolaylaştırmak için bu özellikleri projelerinize uygulamayı deneyin.
 
 ## SSS Bölümü
-1. **Aspose.Cells için lisans başvurusunu nasıl yapabilirim?**
-   - Lisans dosyasını indirin ve kullanın `License` Sınıf daha önce gösterildiği gibidir.
-2. **Birden fazla liste nesnesine aynı anda yorum ekleyebilir miyim?**
-   - Evet, bir döngü kullanarak çalışma sayfanızdaki tüm liste nesneleri üzerinde yineleme yapın.
-3. **Yorum ayarlarken karşılaşılan yaygın sorunlar nelerdir?**
-   - Çalışma kitabının salt okunur olmadığından emin olun ve geçerli veri dizinlerini kontrol edin.
-4. **Aspose.Cells diğer Java framework'leriyle uyumlu mudur?**
-   - Kesinlikle! Maven, Gradle ve çeşitli IDE'lerle iyi entegre olur.
-5. **Büyük veri kümelerini nasıl verimli bir şekilde yönetebilirim?**
-   - Toplu işlemeyi kullanın ve bellek ayarlarını uygun şekilde yönetin.
+
+**Aspose.Cells için lisans başvurusunu nasıl yapabilirim?**  
+Lisans dosyasını indirin ve kullanın `License` Sınıf daha önce gösterildiği gibidir.
+
+**Birden fazla liste nesnesine aynı anda yorum ekleyebilir miyim?**  
+Evet, bir döngü kullanarak çalışma sayfanızdaki tüm liste nesneleri üzerinde yineleme yapın.
+
+**Yorum ayarlarken karşılaşılan yaygın sorunlar nelerdir?**  
+Çalışma kitabının salt okunur olmadığından emin olun ve geçerli veri dizinlerini kontrol edin.
+
+**Aspose.Cells diğer Java framework'leriyle uyumlu mudur?**  
+Kesinlikle! Maven, Gradle ve çeşitli IDE'lerle iyi entegre olur.
+
+**Büyük veri kümelerini nasıl verimli bir şekilde yönetebilirim?**  
+Toplu işlemeyi kullanın ve bellek ayarlarını uygun şekilde yönetin.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/java/)

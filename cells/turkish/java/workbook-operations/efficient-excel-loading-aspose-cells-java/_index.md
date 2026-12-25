@@ -129,16 +129,21 @@ Artık grafikleri hariç tutarak Excel dosyalarını yüklemek ve veri işleme i
 Başlamaya hazır mısınız? Bu çözümü bir sonraki Java projenizde uygulamaya çalışın!
 
 ## SSS Bölümü
-1. **Java için Aspose.Cells nedir?**
-   - Aspose.Cells, geliştiricilerin Excel dosyalarıyla programlı bir şekilde çalışmasını sağlayan, kapsamlı veri işleme yetenekleri sunan güçlü bir kütüphanedir.
-2. **Aspose.Cells'i ücretsiz kullanabilir miyim?**
-   - Evet, ücretsiz denemeyle başlayabilir ve özelliklerini sınırlama olmaksızın keşfetmek için geçici bir lisans talep edebilirsiniz.
-3. **Excel dosyası yüklenirken grafikler gibi belirli öğeleri nasıl hariç tutabilirim?**
-   - Kullanmak `LoadDataFilterOptions` ile birlikte `setLoadDataFilterOptions` Excel dosyasının hangi bölümlerinin yükleneceğini veya yoksayılacağını belirten yöntem.
-4. **Java için Aspose.Cells kullanırken karşılaşılan yaygın sorunlar nelerdir?**
-   - Yaygın sorunlar arasında yanlış kitaplık sürümleri, yanlış yapılandırılmış yollar ve yetersiz lisanslama ayarları bulunur. Ortamınızın doğru şekilde ayarlandığından emin olun ve gerekirse belgelere başvurun.
-5. **Büyük Excel dosyalarını işlerken performansı nasıl optimize edebilirim?**
-   - Bellek kullanımını azaltmak için grafikler gibi gereksiz öğeleri hariç tutun, kaynakları verimli bir şekilde yönetin ve daha iyi yönetebilmek için görevleri daha küçük süreçlere bölmeyi düşünün.
+
+**Java için Aspose.Cells nedir?**  
+Aspose.Cells, geliştiricilerin Excel dosyalarıyla programlı bir şekilde çalışmasını sağlayan, kapsamlı veri işleme yetenekleri sunan güçlü bir kütüphanedir.
+
+**Aspose.Cells'i ücretsiz kullanabilir miyim?**  
+Evet, ücretsiz denemeyle başlayabilir ve özelliklerini sınırlama olmaksızın keşfetmek için geçici bir lisans talep edebilirsiniz.
+
+**Excel dosyası yüklenirken grafikler gibi belirli öğeleri nasıl hariç tutabilirim?**  
+Kullanmak `LoadDataFilterOptions` ile birlikte `setLoadDataFilterOptions` Excel dosyasının hangi bölümlerinin yükleneceğini veya yoksayılacağını belirten yöntem.
+
+**Java için Aspose.Cells kullanırken karşılaşılan yaygın sorunlar nelerdir?**  
+Yaygın sorunlar arasında yanlış kitaplık sürümleri, yanlış yapılandırılmış yollar ve yetersiz lisanslama ayarları bulunur. Ortamınızın doğru şekilde ayarlandığından emin olun ve gerekirse belgelere başvurun.
+
+**Büyük Excel dosyalarını işlerken performansı nasıl optimize edebilirim?**  
+Bellek kullanımını azaltmak için grafikler gibi gereksiz öğeleri hariç tutun, kaynakları verimli bir şekilde yönetin ve daha iyi yönetebilmek için görevleri daha küçük süreçlere bölmeyi düşünün.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/java/)

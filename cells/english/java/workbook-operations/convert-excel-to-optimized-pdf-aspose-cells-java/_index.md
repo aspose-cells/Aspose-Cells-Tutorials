@@ -132,16 +132,21 @@ This step writes your optimized PDF file to the specified directory.
 By following this guide, you've learned how to load an Excel file into a `Workbook` object and save it as an optimized PDF using Aspose.Cells for Java. These skills are invaluable in many professional scenarios where efficiency and quality are paramount. Ready to take your skills further? Explore more advanced features of Aspose.Cells!
 
 ## FAQ Section
-1. **What is the minimum version of JDK required for Aspose.Cells?**
-   - JDK 8 or higher.
-2. **How do I reduce PDF file size using Aspose.Cells?**
-   - Use `PdfSaveOptions` with optimization types like `MINIMUM_SIZE`.
-3. **Can Aspose.Cells handle complex Excel files with macros?**
-   - Yes, but certain features might require a paid license for full functionality.
-4. **Is there a limit on the number of worksheets I can convert to PDF?**
-   - No inherent limit, but performance may vary based on system resources.
-5. **How do I troubleshoot file path issues in Aspose.Cells?**
-   - Ensure all directories are correctly specified and accessible by your Java application.
+
+**What is the minimum version of JDK required for Aspose.Cells?**  
+JDK 8 or higher.
+
+**How do I reduce PDF file size using Aspose.Cells?**  
+Use `PdfSaveOptions` with optimization types like `MINIMUM_SIZE`.
+
+**Can Aspose.Cells handle complex Excel files with macros?**  
+Yes, but certain features might require a paid license for full functionality.
+
+**Is there a limit on the number of worksheets I can convert to PDF?**  
+No inherent limit, but performance may vary based on system resources.
+
+**How do I troubleshoot file path issues in Aspose.Cells?**  
+Ensure all directories are correctly specified and accessible by your Java application.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/cells/java/)

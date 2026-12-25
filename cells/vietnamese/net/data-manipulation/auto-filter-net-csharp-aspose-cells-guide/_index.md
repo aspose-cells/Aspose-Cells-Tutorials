@@ -124,16 +124,20 @@ Sẵn sàng thử nghiệm kỹ năng của bạn chưa? Hãy thử áp dụng c
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Cells dành cho .NET là gì?**
-   - Một thư viện để quản lý các tệp Excel theo chương trình, cung cấp các tính năng như Tự động lọc mà không cần cài đặt Microsoft Office.
-2. **Làm thế nào để áp dụng bộ lọc cho nhiều cột cùng một lúc?**
-   - Đặt `AutoFilter.Range` thuộc tính có phạm vi bao gồm tất cả các cột mong muốn.
-3. **Tôi có thể sử dụng Aspose.Cells trong các dự án thương mại không?**
-   - Có, nhưng bạn cần có giấy phép hợp lệ để sử dụng cho mục đích thương mại.
-4. **Một số vấn đề thường gặp khi sử dụng Aspose.Cells là gì?**
-   - Lỗi đường dẫn tệp và vấn đề về quyền thường xuyên xảy ra; hãy đảm bảo đường dẫn chính xác và có thể truy cập được.
-5. **Tôi có được hỗ trợ nếu gặp vấn đề không?**
-   - Vâng, hãy ghé thăm [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9) để được hỗ trợ từ các chuyên gia cộng đồng và nhân viên Aspose.
+**Aspose.Cells dành cho .NET là gì?**  
+Một thư viện để quản lý các tệp Excel theo chương trình, cung cấp các tính năng như Tự động lọc mà không cần cài đặt Microsoft Office.
+
+**Làm thế nào để áp dụng bộ lọc cho nhiều cột cùng một lúc?**  
+Đặt `AutoFilter.Range` thuộc tính có phạm vi bao gồm tất cả các cột mong muốn.
+
+**Tôi có thể sử dụng Aspose.Cells trong các dự án thương mại không?**  
+Có, nhưng bạn cần có giấy phép hợp lệ để sử dụng cho mục đích thương mại.
+
+**Một số vấn đề thường gặp khi sử dụng Aspose.Cells là gì?**  
+Lỗi đường dẫn tệp và vấn đề về quyền thường xuyên xảy ra; hãy đảm bảo đường dẫn chính xác và có thể truy cập được.
+
+**Tôi có được hỗ trợ nếu gặp vấn đề không?**  
+Vâng, hãy ghé thăm [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9) để được hỗ trợ từ các chuyên gia cộng đồng và nhân viên Aspose.
 
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

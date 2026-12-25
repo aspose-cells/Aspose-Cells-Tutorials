@@ -144,16 +144,20 @@ Opanowałeś już, jak modyfikować połączenia danych programu Excel za pomoc�
 
 ## Sekcja FAQ
 
-1. **Jak obsługiwać wiele połączeń danych?**
-   - Dostęp do nich można uzyskać za pomocą indeksu, takiego jak `workbook.DataConnections[1]`i w razie potrzeby powtórz wszystkie połączenia.
-2. **Czy mogę dynamicznie zmieniać typ źródła danych?**
-   - Tak, poprzez dostosowanie właściwości takich jak `ConnectionInfo` na podstawie logiki Twojej aplikacji.
-3. **Co się stanie, jeśli połączenie danych nie zostanie zaktualizowane?**
-   - Upewnij się, że ścieżki i uprawnienia są poprawne; zapisz wszystkie wyjątki w celu rozwiązania problemu.
-4. **Czy możliwe jest zautomatyzowanie tych modyfikacji w procesach wsadowych?**
-   - Zdecydowanie należy zintegrować ten kod ze skryptami wsadowymi lub zaplanowanymi zadaniami w celu przeprowadzenia automatycznych aktualizacji.
-5. **Jak debugować problemy z Aspose.Cells?**
-   - Używaj rejestrowania w szerokim zakresie i odnoś się do [Fora Aspose](https://forum.aspose.com/c/cells/9) o wsparcie społeczności.
+**Jak obsługiwać wiele połączeń danych?**  
+Dostęp do nich można uzyskać za pomocą indeksu, takiego jak `workbook.DataConnections[1]`i w razie potrzeby powtórz wszystkie połączenia.
+
+**Czy mogę dynamicznie zmieniać typ źródła danych?**  
+Tak, poprzez dostosowanie właściwości takich jak `ConnectionInfo` na podstawie logiki Twojej aplikacji.
+
+**Co się stanie, jeśli połączenie danych nie zostanie zaktualizowane?**  
+Upewnij się, że ścieżki i uprawnienia są poprawne; zapisz wszystkie wyjątki w celu rozwiązania problemu.
+
+**Czy możliwe jest zautomatyzowanie tych modyfikacji w procesach wsadowych?**  
+Zdecydowanie należy zintegrować ten kod ze skryptami wsadowymi lub zaplanowanymi zadaniami w celu przeprowadzenia automatycznych aktualizacji.
+
+**Jak debugować problemy z Aspose.Cells?**  
+Używaj rejestrowania w szerokim zakresie i odnoś się do [Fora Aspose](https://forum.aspose.com/c/cells/9) o wsparcie społeczności.
 
 ## Zasoby
 

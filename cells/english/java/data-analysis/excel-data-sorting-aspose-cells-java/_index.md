@@ -210,16 +210,20 @@ Try extending this functionality by integrating it into larger systems or experi
 
 ## FAQ Section
 
-1. **What is Aspose.Cells for Java?**
-   - A library that allows programmatic manipulation of Excel files within Java applications.
-2. **How do I set up Aspose.Cells in my project?**
-   - Add the dependency to your Maven or Gradle build configuration and download the JAR from Aspose's site.
-3. **Can I sort data based on multiple criteria?**
-   - Yes, by setting multiple keys and orders using `DataSorter`.
-4. **What is a temporary license for Aspose.Cells?**
-   - A temporary license provides full access to all features without limitations for evaluation purposes.
-5. **How do I handle large Excel files efficiently?**
-   - Manage memory carefully and consider increasing Java's heap size if necessary.
+**What is Aspose.Cells for Java?**  
+A library that allows programmatic manipulation of Excel files within Java applications.
+
+**How do I set up Aspose.Cells in my project?**  
+Add the dependency to your Maven or Gradle build configuration and download the JAR from Aspose's site.
+
+**Can I sort data based on multiple criteria?**  
+Yes, by setting multiple keys and orders using `DataSorter`.
+
+**What is a temporary license for Aspose.Cells?**  
+A temporary license provides full access to all features without limitations for evaluation purposes.
+
+**How do I handle large Excel files efficiently?**  
+Manage memory carefully and consider increasing Java's heap size if necessary.
 
 ## Resources
 - [Aspose.Cells Documentation](https://reference.aspose.com/cells/java/)

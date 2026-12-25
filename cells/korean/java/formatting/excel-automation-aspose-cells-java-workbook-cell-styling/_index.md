@@ -215,9 +215,11 @@ Java에서 Aspose.Cells를 사용하는 경우:
 
 ## FAQ 섹션
 
-1. **내 프로젝트에 Aspose.Cells를 어떻게 설정하나요?**
-   - 이 가이드에 설명된 대로 Maven 또는 Gradle 종속성을 사용하세요.
-2. **Aspose.Cells를 사용하여 전체 행이나 열에 스타일을 지정할 수 있나요?**
-   - 예, 다음을 사용하여 범위에 스타일을 적용할 수 있습니다. `StyleFlag` 수업.
-3. **Aspose.Cells는 Java에서 어떤 파일 형식을 지원합니까?**
-   - XLSX, CSV 등 다양한 Excel 형식을 지원합니다.
+**내 프로젝트에 Aspose.Cells를 어떻게 설정하나요?**  
+이 가이드에 설명된 대로 Maven 또는 Gradle 종속성을 사용하세요.
+
+**Aspose.Cells를 사용하여 전체 행이나 열에 스타일을 지정할 수 있나요?**  
+예, 다음을 사용하여 범위에 스타일을 적용할 수 있습니다. `StyleFlag` 수업.
+
+**Aspose.Cells는 Java에서 어떤 파일 형식을 지원합니까?**  
+XLSX, CSV 등 다양한 Excel 형식을 지원합니다.

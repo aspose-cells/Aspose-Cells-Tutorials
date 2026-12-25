@@ -115,16 +115,21 @@ tym przewodniku zbadaliśmy, jak Aspose.Cells dla .NET może być używany do ef
 Gotowy, aby rozpocząć automatyzację zadań w programie Excel? Zanurz się w świecie Aspose.Cells dla .NET już dziś i zrewolucjonizuj sposób obsługi arkuszy kalkulacyjnych!
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.Cells dla .NET?**
-   - Potężna biblioteka umożliwiająca programistom programowe tworzenie, edytowanie i konwertowanie plików Excel.
-2. **Czy mogę używać Aspose.Cells bez licencji?**
-   - Tak, ale z ograniczeniami. Rozważ nabycie tymczasowej lub pełnej licencji na nieograniczone użytkowanie.
-3. **Czy można wstawić wiele kolumn jednocześnie?**
-   - Tak, możesz określić liczbę kolumn i ich pozycje za pomocą `Cells.InsertColumn`.
-4. **Jak wydajnie obsługiwać duże pliki Excela?**
-   - Zoptymalizuj zarządzanie zasobami, usuwając obiekty po zakończeniu pracy i przetwarzając dane w łatwych do opanowania blokach.
-5. **Jakie są zaawansowane funkcje Aspose.Cells dla .NET?**
-   - Oprócz podstawowych modyfikacji obsługuje on m.in. tworzenie wykresów, tabel przestawnych i formatowanie warunkowe.
+
+**Czym jest Aspose.Cells dla .NET?**  
+Potężna biblioteka umożliwiająca programistom programowe tworzenie, edytowanie i konwertowanie plików Excel.
+
+**Czy mogę używać Aspose.Cells bez licencji?**  
+Tak, ale z ograniczeniami. Rozważ nabycie tymczasowej lub pełnej licencji na nieograniczone użytkowanie.
+
+**Czy można wstawić wiele kolumn jednocześnie?**  
+Tak, możesz określić liczbę kolumn i ich pozycje za pomocą `Cells.InsertColumn`.
+
+**Jak wydajnie obsługiwać duże pliki Excela?**  
+Zoptymalizuj zarządzanie zasobami, usuwając obiekty po zakończeniu pracy i przetwarzając dane w łatwych do opanowania blokach.
+
+**Jakie są zaawansowane funkcje Aspose.Cells dla .NET?**  
+Oprócz podstawowych modyfikacji obsługuje on m.in. tworzenie wykresów, tabel przestawnych i formatowanie warunkowe.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/cells/net/)

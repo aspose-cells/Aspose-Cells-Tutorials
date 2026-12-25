@@ -165,25 +165,20 @@ Redo att testa det? Implementera den här lösningen idag!
 
 ## FAQ-sektion
 
-1. **Vad är den primära användningen av att exportera kommentarer från Excel till HTML?**
+**Vad är den primära användningen av att exportera kommentarer från Excel till HTML?**  
+Att exportera kommentarer kan förbättra dataförståelsen genom att ge kontext direkt i webbaserade applikationer.
 
-   Att exportera kommentarer kan förbättra dataförståelsen genom att ge kontext direkt i webbaserade applikationer.
+**Kan jag anpassa vilka kommentarer som exporteras?**  
+Ja, genom att ändra arbetsboken innan den sparas eller genom att använda ytterligare Aspose.Cells-funktioner för att filtrera data.
 
-2. **Kan jag anpassa vilka kommentarer som exporteras?**
+**Är Aspose.Cells gratis att använda för kommersiella projekt?**  
+Du behöver en köpt licens för full funktionalitet i kommersiella miljöer, men en testversion finns tillgänglig.
 
-   Ja, genom att ändra arbetsboken innan den sparas eller genom att använda ytterligare Aspose.Cells-funktioner för att filtrera data.
+**Hur hanterar jag stora Excel-filer med många kommentarer?**  
+Använd strömningsmetoder och optimera minneshanteringsmetoder enligt beskrivningen i prestandaavsnittet.
 
-3. **Är Aspose.Cells gratis att använda för kommersiella projekt?**
-
-   Du behöver en köpt licens för full funktionalitet i kommersiella miljöer, men en testversion finns tillgänglig.
-
-4. **Hur hanterar jag stora Excel-filer med många kommentarer?**
-
-   Använd strömningsmetoder och optimera minneshanteringsmetoder enligt beskrivningen i prestandaavsnittet.
-
-5. **Var kan jag hitta fler resurser om Aspose.Cells för Java?**
-
-   Besök [officiell dokumentation](https://reference.aspose.com/cells/java/) eller utforska communityforum för support.
+**Var kan jag hitta fler resurser om Aspose.Cells för Java?**  
+Besök [officiell dokumentation](https://reference.aspose.com/cells/java/) eller utforska communityforum för support.
 
 ## Resurser
 

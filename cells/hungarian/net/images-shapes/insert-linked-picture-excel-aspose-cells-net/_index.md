@@ -145,16 +145,21 @@ Fedezd fel az Aspose.Cells további funkcióit, mint például az adatimportál�
 Implementáld ezt a megoldást a következő projektedben, és tapasztald meg az Aspose.Cells for .NET erejét!
 
 ## GYIK szekció
-1. **Hogyan frissíthetek egy meglévő linkelt képet?**
-   - Módosítsa a kép URL-címét a következővel: `AddLinkedPicture` az új címmel.
-2. **Hivatkozhatok privát webcímekre?**
-   - Igen, amennyiben az alkalmazás rendelkezik hozzáférési jogosultságokkal.
-3. **Milyen gyakori problémák merülhetnek fel a képek linkelésekor?**
-   - A helytelen URL-címek vagy hálózati korlátozások megakadályozhatják a képek betöltését.
-4. **Hogyan befolyásolják a csatolt képek a fájlméretet?**
-   - A csatolt képek nem növelik az Excel-fájl méretét, mivel nincsenek beágyazva.
-5. **Az Aspose.Cells képes kezelni a különböző képformátumokat?**
-   - Igen, támogatja a webbarát formátumokat, mint például a JPEG és a PNG.
+
+**Hogyan frissíthetek egy meglévő linkelt képet?**  
+Módosítsa a kép URL-címét a következővel: `AddLinkedPicture` az új címmel.
+
+**Hivatkozhatok privát webcímekre?**  
+Igen, amennyiben az alkalmazás rendelkezik hozzáférési jogosultságokkal.
+
+**Milyen gyakori problémák merülhetnek fel a képek linkelésekor?**  
+A helytelen URL-címek vagy hálózati korlátozások megakadályozhatják a képek betöltését.
+
+**Hogyan befolyásolják a csatolt képek a fájlméretet?**  
+A csatolt képek nem növelik az Excel-fájl méretét, mivel nincsenek beágyazva.
+
+**Az Aspose.Cells képes kezelni a különböző képformátumokat?**  
+Igen, támogatja a webbarát formátumokat, mint például a JPEG és a PNG.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Cells .NET dokumentációhoz](https://reference.aspose.com/cells/net/)

@@ -120,16 +120,20 @@ In questo tutorial abbiamo spiegato come bloccare singole celle e proteggere int
 
 ## Sezione FAQ
 
-1. **Come faccio a sbloccare una cella bloccata in Aspose.Cells?**
-   - Impostato `IsLocked` A `false` per lo stile specifico della cella.
-2. **Posso applicare la protezione senza password?**
-   - Sì, anche se è meno sicuro.
-3. **Cosa fa? `ProtectionType.All` Fare?**
-   - Impedisce qualsiasi modifica, a meno che non venga ignorata tramite password.
-4. **Come posso sbloccare un intero foglio di lavoro?**
-   - Utilizzare il `Unprotect()` metodo sull'oggetto del foglio di lavoro.
-5. **Ci sono limitazioni alla licenza di prova gratuita?**
-   - La prova gratuita consente l'accesso a tutte le funzionalità per 30 giorni.
+**Come faccio a sbloccare una cella bloccata in Aspose.Cells?**  
+Impostato `IsLocked` A `false` per lo stile specifico della cella.
+
+**Posso applicare la protezione senza password?**  
+Sì, anche se è meno sicuro.
+
+**Cosa fa? `ProtectionType.All` Fare?**  
+Impedisce qualsiasi modifica, a meno che non venga ignorata tramite password.
+
+**Come posso sbloccare un intero foglio di lavoro?**  
+Utilizzare il `Unprotect()` metodo sull'oggetto del foglio di lavoro.
+
+**Ci sono limitazioni alla licenza di prova gratuita?**  
+La prova gratuita consente l'accesso a tutte le funzionalità per 30 giorni.
 
 ## Risorse
 - [Documentazione](https://reference.aspose.com/cells/net/)

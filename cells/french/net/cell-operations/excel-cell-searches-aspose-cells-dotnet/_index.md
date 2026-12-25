@@ -189,20 +189,20 @@ Prêt à vous lancer ? Explorez nos ressources et commencez à mettre en œuvre
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Cells pour .NET ?**
-   - Une bibliothèque qui vous permet de travailler avec des fichiers Excel dans vos applications .NET, offrant une large gamme de fonctionnalités, notamment la recherche de cellules.
+**Qu'est-ce qu'Aspose.Cells pour .NET ?**  
+Une bibliothèque qui vous permet de travailler avec des fichiers Excel dans vos applications .NET, offrant une large gamme de fonctionnalités, notamment la recherche de cellules.
 
-2. **Comment installer Aspose.Cells dans mon projet ?**
-   - Utilisez l’interface de ligne de commande .NET ou le gestionnaire de packages comme indiqué ci-dessus pour l’ajouter aux dépendances de votre projet.
+**Comment installer Aspose.Cells dans mon projet ?**  
+Utilisez l’interface de ligne de commande .NET ou le gestionnaire de packages comme indiqué ci-dessus pour l’ajouter aux dépendances de votre projet.
 
-3. **Puis-je utiliser Aspose.Cells gratuitement ?**
-   - Oui, vous pouvez commencer avec un essai gratuit, mais vous aurez besoin d'une licence pour bénéficier de toutes les fonctionnalités et de l'assistance.
+**Puis-je utiliser Aspose.Cells gratuitement ?**  
+Oui, vous pouvez commencer avec un essai gratuit, mais vous aurez besoin d'une licence pour bénéficier de toutes les fonctionnalités et de l'assistance.
 
-4. **Quels sont les problèmes courants lors de l’utilisation de FindOptions ?**
-   - Assurez-vous que le `LookInType` et `LookAtType` les paramètres s'alignent sur vos critères de recherche pour éviter des résultats inattendus.
+**Quels sont les problèmes courants lors de l’utilisation de FindOptions ?**  
+Assurez-vous que le `LookInType` et `LookAtType` les paramètres s'alignent sur vos critères de recherche pour éviter des résultats inattendus.
 
-5. **Comment optimiser les performances lors de la recherche de fichiers Excel volumineux ?**
-   - Concentrez-vous sur des recherches ciblées, gérez judicieusement la mémoire et utilisez des pratiques de codage efficaces.
+**Comment optimiser les performances lors de la recherche de fichiers Excel volumineux ?**  
+Concentrez-vous sur des recherches ciblées, gérez judicieusement la mémoire et utilisez des pratiques de codage efficaces.
 
 ## Ressources
 

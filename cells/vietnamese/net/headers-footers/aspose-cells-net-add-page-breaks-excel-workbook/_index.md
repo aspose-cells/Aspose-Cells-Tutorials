@@ -153,16 +153,22 @@ Bây giờ bạn đã thành thạo cách thêm ngắt trang trong sổ làm vi�
 Khám phá thêm bằng cách thử nghiệm các tính năng khác do Aspose.Cells cung cấp, chẳng hạn như thao tác biểu đồ hoặc tính toán công thức phức tạp.
 **Kêu gọi hành động**:Hãy thử áp dụng các giải pháp này vào dự án của bạn để thấy được sự khác biệt mà chúng mang lại!
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Cells dành cho .NET là gì?**
-   - Một thư viện mạnh mẽ cung cấp khả năng quản lý tệp Excel toàn diện trong các ứng dụng .NET.
-2. **Làm thế nào để tôi có thể mua được giấy phép sử dụng Aspose.Cells?**
-   - Nhận bản dùng thử miễn phí hoặc mua giấy phép thông qua các liên kết được cung cấp trong phần tài nguyên.
-3. **Tôi có thể sử dụng Aspose.Cells với các phiên bản .NET khác nhau không?**
-   - Có, nó hỗ trợ cả ứng dụng .NET Framework và .NET Core.
-4. **Một số vấn đề thường gặp khi thêm ngắt trang là gì?**
-   - Tham chiếu ô không chính xác hoặc thiếu quyền trong thư mục đầu ra có thể gây ra lỗi.
-5. **Làm thế nào để tối ưu hóa hiệu suất khi sử dụng Aspose.Cells?**
-   - Sử dụng các biện pháp quản lý bộ nhớ, giảm thiểu kích thước tệp bằng cách chỉ lưu dữ liệu cần thiết và sử dụng các thao tác hàng loạt khi có thể.
+
+**Aspose.Cells dành cho .NET là gì?**  
+Một thư viện mạnh mẽ cung cấp khả năng quản lý tệp Excel toàn diện trong các ứng dụng .NET.
+
+**Làm thế nào để tôi có thể mua được giấy phép sử dụng Aspose.Cells?**  
+Nhận bản dùng thử miễn phí hoặc mua giấy phép thông qua các liên kết được cung cấp trong phần tài nguyên.
+
+**Tôi có thể sử dụng Aspose.Cells với các phiên bản .NET khác nhau không?**  
+Có, nó hỗ trợ cả ứng dụng .NET Framework và .NET Core.
+
+**Một số vấn đề thường gặp khi thêm ngắt trang là gì?**  
+Tham chiếu ô không chính xác hoặc thiếu quyền trong thư mục đầu ra có thể gây ra lỗi.
+
+**Làm thế nào để tối ưu hóa hiệu suất khi sử dụng Aspose.Cells?**  
+Sử dụng các biện pháp quản lý bộ nhớ, giảm thiểu kích thước tệp bằng cách chỉ lưu dữ liệu cần thiết và sử dụng các thao tác hàng loạt khi có thể.
+
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/cells/net/)
 - [Tải xuống Aspose.Cells cho .NET](https://releases.aspose.com/cells/net/)

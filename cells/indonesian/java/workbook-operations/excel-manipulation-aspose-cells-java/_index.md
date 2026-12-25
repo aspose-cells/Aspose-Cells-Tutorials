@@ -145,16 +145,21 @@ Anda telah berhasil mempelajari cara memuat dan mengulang baris dalam file Excel
 - Jelajahi fungsi pemformatan bersyarat atau validasi data dalam Aspose.Cells.
 
 ## GYIK szekció
-1. **Bagaimana cara menginstal Aspose.Cells untuk Java?**
-   - Gunakan Maven atau Gradle untuk menambahkan dependensi, seperti yang dijelaskan di atas.
-2. **Használhatom az Aspose.Cells-t licenc nélkül?**
-   - Ya, tetapi dengan batasan seperti tanda air evaluasi dan fitur terbatas.
-3. **Apa manfaat utama menggunakan Aspose.Cells?**
-   - Menawarkan kemampuan manipulasi Excel yang tangguh dengan upaya pengkodean yang minimal.
-4. **Bagaimana cara menangani kumpulan data besar secara efisien?**
-   - Memproses data secara batch dan mengelola penggunaan memori dengan hati-hati.
-5. **Apakah mungkin untuk mengintegrasikan Aspose.Cells dengan pustaka Java lainnya?**
-   - Tentu saja, karena kompatibel dengan sebagian besar lingkungan pengembangan dan alat Java.
+
+**Bagaimana cara menginstal Aspose.Cells untuk Java?**  
+Gunakan Maven atau Gradle untuk menambahkan dependensi, seperti yang dijelaskan di atas.
+
+**Használhatom az Aspose.Cells-t licenc nélkül?**  
+Ya, tetapi dengan batasan seperti tanda air evaluasi dan fitur terbatas.
+
+**Apa manfaat utama menggunakan Aspose.Cells?**  
+Menawarkan kemampuan manipulasi Excel yang tangguh dengan upaya pengkodean yang minimal.
+
+**Bagaimana cara menangani kumpulan data besar secara efisien?**  
+Memproses data secara batch dan mengelola penggunaan memori dengan hati-hati.
+
+**Apakah mungkin untuk mengintegrasikan Aspose.Cells dengan pustaka Java lainnya?**  
+Tentu saja, karena kompatibel dengan sebagian besar lingkungan pengembangan dan alat Java.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

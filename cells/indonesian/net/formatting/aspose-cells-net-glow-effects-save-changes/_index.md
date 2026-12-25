@@ -148,16 +148,21 @@ Untuk penjelajahan lebih jauh, pertimbangkan untuk mendalami dokumentasi API Asp
 - Berinteraksi dengan komunitas untuk mendapatkan dukungan dan ide-ide baru melalui forum.
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells?**
-   - Pustaka .NET yang canggih untuk bekerja dengan berkas Excel secara terprogram, menyediakan fitur-fitur melampaui fitur yang tersedia di Excel itu sendiri.
-2. **Bagaimana saya dapat menerapkan efek visual yang berbeda pada bentuk?**
-   - Selain cahaya, jelajahi properti seperti bayangan dan pantulan di bawah `Shape` osztály.
-3. **Az Aspose.Cells hatékonyan tudja kezelni a nagy Excel fájlokat?**
-   - Ya, dengan praktik manajemen memori yang tepat, ia menangani file besar secara efektif.
-4. **Bagaimana jika saya menemukan kesalahan saat menyimpan buku kerja?**
-   - Pastikan jalur berkas sudah benar dan Anda memiliki izin menulis ke direktori yang ditentukan.
-5. **Apakah ada cara untuk menerapkan efek secara kondisional?**
-   - Anda dapat menggunakan logika C# untuk menerapkan kondisi sebelum memodifikasi properti bentuk, sehingga meningkatkan penyesuaian.
+
+**Mi az Aspose.Cells?**  
+Pustaka .NET yang canggih untuk bekerja dengan berkas Excel secara terprogram, menyediakan fitur-fitur melampaui fitur yang tersedia di Excel itu sendiri.
+
+**Bagaimana saya dapat menerapkan efek visual yang berbeda pada bentuk?**  
+Selain cahaya, jelajahi properti seperti bayangan dan pantulan di bawah `Shape` osztály.
+
+**Az Aspose.Cells hatékonyan tudja kezelni a nagy Excel fájlokat?**  
+Ya, dengan praktik manajemen memori yang tepat, ia menangani file besar secara efektif.
+
+**Bagaimana jika saya menemukan kesalahan saat menyimpan buku kerja?**  
+Pastikan jalur berkas sudah benar dan Anda memiliki izin menulis ke direktori yang ditentukan.
+
+**Apakah ada cara untuk menerapkan efek secara kondisional?**  
+Anda dapat menggunakan logika C# untuk menerapkan kondisi sebelum memodifikasi properti bentuk, sehingga meningkatkan penyesuaian.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/net/)

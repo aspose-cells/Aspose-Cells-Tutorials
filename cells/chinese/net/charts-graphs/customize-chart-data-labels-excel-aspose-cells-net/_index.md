@@ -126,16 +126,20 @@ wb.Save(outputDir + "/outputSetShapeTypeOfDataLabelsOfChart.xlsx");
 
 ## 常见问题解答部分（H2）
 
-1. **什么是 Aspose.Cells for .NET？**
-   - 无需 Microsoft Office 即可操作 Excel 文件的一个库。
-2. **我可以将 Aspose.Cells 与其他编程语言一起使用吗？**
-   - 是的，它支持 Java、C++ 和 Python 等。
-3. **如何高效地处理大型 Excel 文件？**
-   - 利用优化的方法实现有效的内存管理。
-4. **除了数据标签之外，是否还支持图表自定义？**
-   - 当然！探索 Aspose.Cells 中提供的各种图表格式选项。
-5. **在哪里可以找到更多使用 Aspose.Cells 的示例？**
-   - 访问 [Aspose 文档](https://reference.aspose.com/cells/net/) 并在他们的 GitHub 存储库上探索示例项目。
+**什么是 Aspose.Cells for .NET？**  
+无需 Microsoft Office 即可操作 Excel 文件的一个库。
+
+**我可以将 Aspose.Cells 与其他编程语言一起使用吗？**  
+是的，它支持 Java、C++ 和 Python 等。
+
+**如何高效地处理大型 Excel 文件？**  
+利用优化的方法实现有效的内存管理。
+
+**除了数据标签之外，是否还支持图表自定义？**  
+当然！探索 Aspose.Cells 中提供的各种图表格式选项。
+
+**在哪里可以找到更多使用 Aspose.Cells 的示例？**  
+访问 [Aspose 文档](https://reference.aspose.com/cells/net/) 并在他们的 GitHub 存储库上探索示例项目。
 
 ## 资源
 - **文档**：了解更多信息 [Aspose.Cells .NET参考](https://reference。aspose.com/cells/net/).

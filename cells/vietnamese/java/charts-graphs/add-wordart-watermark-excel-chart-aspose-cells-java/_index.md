@@ -139,26 +139,6 @@ Khi sử dụng Aspose.Cells, hãy cân nhắc:
 ## Kết Luận
 Bây giờ bạn đã nắm vững cách **cách thêm một dấu nước bảo mật vào biểu đồ Excel** bằng Aspose.Cells cho Java. Tính năng này nâng cao tính thẩm mỹ và thêm một lớp bảo mật cho tài liệu của bạn. Để khám phá thêm, hãy thử nghiệm các hiệu ứng văn bản khác nhau hoặc tích hợp chức năng này vào các ứng dụng lớn hơn.
 
-## Phần Câu Hỏi Thường Gặp
-1. **Aspose.Cells là gì?**  
-   - Thư viện mạnh mẽ để quản lý tệp Excel trong Java.  
-2. **Làm thế nào để bắt đầu với Aspose.Cells?**  
-   - Cài đặt nó qua Maven/Gradle và thiết lập giấy phép nếu cần.  
-3. **Tôi có thể thêm các hiệu ứng văn bản khác nhau vào dấu nước không?**  
-   - Có, khám phá các tùy chọn `MsoPresetTextEffect` cho các kiểu khác nhau.  
-4. **Những vấn đề thường gặp khi thiết lập độ trong suốt là gì?**  
-   - Đảm bảo mức độ trong suốt nằm trong khoảng từ 0 (đục) đến 1 (hoàn toàn trong suốt).  
-5. **Tôi có thể tìm thêm tài nguyên về Aspose.Cells ở đâu?**  
-   - Truy cập [Tài liệu](https://reference.aspose.com/cells/java/) của họ để có hướng dẫn chi tiết.
-
-## Tài Nguyên
-- [Tài liệu](https://reference.aspose.com/cells/java/)
-- [Tải Phiên Bản Mới Nhất](https://releases.aspose.com/cells/java/)
-- [Mua Giấy Phép](https://purchase.aspose.com/buy)
-- [Dùng Thử Miễn Phí](https://releases.aspose.com/cells/java/)
-- [Giấy Phép Tạm Thời](https://purchase.aspose.com/temporary-license/)
-- [Diễn Đàn Hỗ Trợ](https://forum.aspose.com/c/cells/9)
-
 ## Câu Hỏi Thường Gặp
 
 **Q: Dấu nước có xuất hiện trong các trang Excel đã in không?**  
@@ -175,6 +155,29 @@ A: Sự tăng lên là tối thiểu, vì chỉ thêm một đối tượng hìn
 
 **Q: Làm thế nào để loại bỏ dấu nước sau này?**  
 A: Tìm hình dạng theo tên hoặc chỉ mục trong `chart.getShapes()` và gọi `shape.delete()`.
+
+**Q: Aspose.Cells là gì?**  
+A: Thư viện mạnh mẽ để quản lý tệp Excel trong Java.  
+
+**Q: Làm thế nào để bắt đầu với Aspose.Cells?**  
+A: Cài đặt nó qua Maven/Gradle và thiết lập giấy phép nếu cần.  
+
+**Q: Tôi có thể thêm các hiệu ứng văn bản khác nhau vào dấu nước không?**  
+A: Có, khám phá các tùy chọn `MsoPresetTextEffect` cho các kiểu khác nhau.  
+
+**Q: Những vấn đề thường gặp khi thiết lập độ trong suốt là gì?**  
+A: Đảm bảo mức độ trong suốt nằm trong khoảng từ 0 (đục) đến 1 (hoàn toàn trong suốt).  
+
+**Q: Tôi có thể tìm thêm tài nguyên về Aspose.Cells ở đâu?**  
+A: Truy cập [Tài liệu](https://reference.aspose.com/cells/java/) của họ để có hướng dẫn chi tiết.
+
+## Tài Nguyên
+- [Tài liệu](https://reference.aspose.com/cells/java/)
+- [Tải Phiên Bản Mới Nhất](https://releases.aspose.com/cells/java/)
+- [Mua Giấy Phép](https://purchase.aspose.com/buy)
+- [Dùng Thử Miễn Phí](https://releases.aspose.com/cells/java/)
+- [Giấy Phép Tạm Thời](https://purchase.aspose.com/temporary-license/)
+- [Diễn Đàn Hỗ Trợ](https://forum.aspose.com/c/cells/9)
 
 ---
 

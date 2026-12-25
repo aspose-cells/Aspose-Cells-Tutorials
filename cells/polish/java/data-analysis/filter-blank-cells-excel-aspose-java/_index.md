@@ -161,20 +161,20 @@ Zachęcamy do [spróbuj wdrożyć to rozwiązanie](https://releases.aspose.com/c
 
 ## Sekcja FAQ (H2)
 
-1. **Jak mogę odfiltrować komórki, które nie są puste?**
-   - Używać `matchNonBlanks` metoda ukierunkowana na komórki niepuste.
+**Jak mogę odfiltrować komórki, które nie są puste?**  
+Używać `matchNonBlanks` metoda ukierunkowana na komórki niepuste.
 
-2. **Co zrobić, jeśli chcę zastosować filtry w wielu kolumnach?**
-   - Dzwonić `matchBlanks` Lub `matchNonBlanks` dla każdego indeksu kolumny, który chcesz filtrować.
+**Co zrobić, jeśli chcę zastosować filtry w wielu kolumnach?**  
+Dzwonić `matchBlanks` Lub `matchNonBlanks` dla każdego indeksu kolumny, który chcesz filtrować.
 
-3. **Czy Aspose.Cells może wydajnie obsługiwać duże pliki Excela?**
-   - Tak, jest on zaprojektowany do wydajnej pracy z rozległymi zbiorami danych.
+**Czy Aspose.Cells może wydajnie obsługiwać duże pliki Excela?**  
+Tak, jest on zaprojektowany do wydajnej pracy z rozległymi zbiorami danych.
 
-4. **Co zrobić, jeśli podczas konfiguracji wystąpi błąd licencjonowania?**
-   - Sprawdź, czy ścieżka do pliku licencji jest prawidłowa i czy wersja biblioteki jest zgodna z licencją.
+**Co zrobić, jeśli podczas konfiguracji wystąpi błąd licencjonowania?**  
+Sprawdź, czy ścieżka do pliku licencji jest prawidłowa i czy wersja biblioteki jest zgodna z licencją.
 
-5. **Czy są obsługiwane inne formaty arkuszy kalkulacyjnych?**
-   - Aspose.Cells obsługuje różne formaty, takie jak XLSX, CSV, ODS itp.
+**Czy są obsługiwane inne formaty arkuszy kalkulacyjnych?**  
+Aspose.Cells obsługuje różne formaty, takie jak XLSX, CSV, ODS itp.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/java/)

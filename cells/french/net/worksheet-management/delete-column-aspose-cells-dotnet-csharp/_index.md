@@ -141,20 +141,20 @@ Supprimer une colonne d'une feuille de calcul Excel avec Aspose.Cells en C# est 
 
 ## Section FAQ
 
-1. **Comment appliquer une licence dans Aspose.Cells ?**
-   - Obtenez une licence temporaire ou complète auprès de [Aspose](https://purchase.aspose.com/buy) et réglez-le à l'aide du `License` classe avant de créer le `Workbook` objet.
+**Comment appliquer une licence dans Aspose.Cells ?**  
+Obtenez une licence temporaire ou complète auprès de [Aspose](https://purchase.aspose.com/buy) et réglez-le à l'aide du `License` classe avant de créer le `Workbook` objet.
 
-2. **Puis-je supprimer plusieurs colonnes à la fois ?**
-   - Oui, utilisez la méthode surchargée `DeleteColumns(startIndex, totalColumns, updateReference)` pour supprimer plusieurs colonnes contiguës.
+**Puis-je supprimer plusieurs colonnes à la fois ?**  
+Oui, utilisez la méthode surchargée `DeleteColumns(startIndex, totalColumns, updateReference)` pour supprimer plusieurs colonnes contiguës.
 
-3. **Que se passe-t-il si l'index de la colonne est hors plage ?**
-   - Aspose.Cells lèvera une exception ; assurez-vous que les indices sont valides avant la suppression.
+**Que se passe-t-il si l'index de la colonne est hors plage ?**  
+Aspose.Cells lèvera une exception ; assurez-vous que les indices sont valides avant la suppression.
 
-4. **Existe-t-il un moyen de prévisualiser les modifications avant de les enregistrer ?**
-   - Bien que les aperçus directs ne soient pas disponibles, vous pouvez utiliser des chemins de fichiers temporaires pour les sauvegardes intermédiaires et les examiner manuellement.
+**Existe-t-il un moyen de prévisualiser les modifications avant de les enregistrer ?**  
+Bien que les aperçus directs ne soient pas disponibles, vous pouvez utiliser des chemins de fichiers temporaires pour les sauvegardes intermédiaires et les examiner manuellement.
 
-5. **Comment gérer efficacement les fichiers Excel volumineux ?**
-   - Utilisez les fonctionnalités d’optimisation de la mémoire d’Aspose et fermez rapidement tous les flux après le traitement.
+**Comment gérer efficacement les fichiers Excel volumineux ?**  
+Utilisez les fonctionnalités d’optimisation de la mémoire d’Aspose et fermez rapidement tous les flux après le traitement.
 
 ## Ressources
 

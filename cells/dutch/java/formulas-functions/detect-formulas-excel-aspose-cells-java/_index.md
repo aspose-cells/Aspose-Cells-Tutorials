@@ -153,16 +153,20 @@ We moedigen u aan om deze oplossingen in uw projecten te implementeren! Raadplee
 
 ## FAQ-sectie
 
-1. **Hoe stel ik Aspose.Cells in voor Java met behulp van andere buildtools?**
-   - U kunt Ivy gebruiken of de JAR handmatig downloaden en toevoegen aan het classpath van uw project.
-2. **Kan ik in meerdere werkbladen tegelijk naar formules zoeken?**
-   - Ja, u kunt over alle werkbladen itereren en de zoekbewerking op elk werkblad toepassen.
-3. **Wat moet ik doen als de syntaxis van de formule in mijn Excel-bestand onjuist is?**
-   - Zorg ervoor dat uw Excel-bestanden geen fouten bevatten voordat u de code uitvoert, om onverwachte resultaten te voorkomen.
-4. **Hoe kan ik grote datasets efficiënt verwerken met Aspose.Cells?**
-   - Maak gebruik van streaming API's en optimaliseer technieken voor het laden van werkboeken.
-5. **Is het mogelijk om formules in meerdere werkmappen te vinden?**
-   - Ja, u kunt uw verzameling werkmappen op dezelfde manier doorlopen als waarop u werkbladen verwerkt.
+**Hoe stel ik Aspose.Cells in voor Java met behulp van andere buildtools?**  
+U kunt Ivy gebruiken of de JAR handmatig downloaden en toevoegen aan het classpath van uw project.
+
+**Kan ik in meerdere werkbladen tegelijk naar formules zoeken?**  
+Ja, u kunt over alle werkbladen itereren en de zoekbewerking op elk werkblad toepassen.
+
+**Wat moet ik doen als de syntaxis van de formule in mijn Excel-bestand onjuist is?**  
+Zorg ervoor dat uw Excel-bestanden geen fouten bevatten voordat u de code uitvoert, om onverwachte resultaten te voorkomen.
+
+**Hoe kan ik grote datasets efficiënt verwerken met Aspose.Cells?**  
+Maak gebruik van streaming API's en optimaliseer technieken voor het laden van werkboeken.
+
+**Is het mogelijk om formules in meerdere werkmappen te vinden?**  
+Ja, u kunt uw verzameling werkmappen op dezelfde manier doorlopen als waarop u werkbladen verwerkt.
 
 ## Bronnen
 - [Aspose.Cells Java-documentatie](https://reference.aspose.com/cells/java/)

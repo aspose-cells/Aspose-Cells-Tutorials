@@ -119,20 +119,22 @@ Je hebt nu geleerd hoe je een Excel-werkblad kunt converteren naar een TIFF-afbe
 
 Probeer deze oplossing eens uit in uw volgende project en zie hoe het het delen en presenteren van gegevens verbetert!
 ## FAQ-sectie
-1. **Hoe kan ik Excel-bestanden converteren naar andere formaten dan TIFF?**
-   - U kunt de `ImageType` eigendom van `ImageOrPrintOptions` naar verschillende ondersteunde typen, zoals JPEG of PNG.
 
-2. **Wat als mijn uitvoerafbeelding niet van hoge kwaliteit is?**
-   - Zorg ervoor dat de resolutie-instellingen correct zijn geconfigureerd. Voor afbeeldingen van hoge kwaliteit is dit doorgaans 300 DPI.
+**Hoe kan ik Excel-bestanden converteren naar andere formaten dan TIFF?**  
+U kunt de `ImageType` eigendom van `ImageOrPrintOptions` naar verschillende ondersteunde typen, zoals JPEG of PNG.
 
-3. **Kan ik Aspose.Cells gebruiken zonder licentie?**
-   - Ja, maar er gelden beperkingen, zoals een watermerk op de uitvoer en gebruiksbeperkingen.
+**Wat als mijn uitvoerafbeelding niet van hoge kwaliteit is?**  
+Zorg ervoor dat de resolutie-instellingen correct zijn geconfigureerd. Voor afbeeldingen van hoge kwaliteit is dit doorgaans 300 DPI.
 
-4. **Is het mogelijk om alleen specifieke cellen of bereiken in een Excel-sheet te converteren?**
-   - Hoewel directe conversie van specifieke celbereiken niet wordt ondersteund, kunt u uw werkblad dienovereenkomstig aanpassen voordat u het rendert.
+**Kan ik Aspose.Cells gebruiken zonder licentie?**  
+Ja, maar er gelden beperkingen, zoals een watermerk op de uitvoer en gebruiksbeperkingen.
 
-5. **Hoe kan ik grote Excel-bestanden efficiënt verwerken met Aspose.Cells?**
-   - Overweeg het geheugengebruik te optimaliseren door gegevens in delen te verwerken en de prestatie-instellingen van Aspose.Cells te benutten.
+**Is het mogelijk om alleen specifieke cellen of bereiken in een Excel-sheet te converteren?**  
+Hoewel directe conversie van specifieke celbereiken niet wordt ondersteund, kunt u uw werkblad dienovereenkomstig aanpassen voordat u het rendert.
+
+**Hoe kan ik grote Excel-bestanden efficiënt verwerken met Aspose.Cells?**  
+Overweeg het geheugengebruik te optimaliseren door gegevens in delen te verwerken en de prestatie-instellingen van Aspose.Cells te benutten.
+
 ## Bronnen
 - [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/)
 - [Download Aspose.Cells voor .NET](https://releases.aspose.com/cells/net/)

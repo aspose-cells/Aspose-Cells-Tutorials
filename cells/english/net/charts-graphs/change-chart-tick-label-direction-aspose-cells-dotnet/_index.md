@@ -155,20 +155,20 @@ For further exploration, consider diving deeper into other chart customization f
 
 ## FAQ Section
 
-1. **What is Aspose.Cells for .NET?**
-   - It's a powerful library used for spreadsheet manipulation, including charts.
+**What is Aspose.Cells for .NET?**  
+It's a powerful library used for spreadsheet manipulation, including charts.
 
-2. **Can I change tick labels on multiple charts at once?**
-   - Yes, loop through the chart collection in your worksheet to apply changes across all charts.
+**Can I change tick labels on multiple charts at once?**  
+Yes, loop through the chart collection in your worksheet to apply changes across all charts.
 
-3. **Do I need a license for commercial use of Aspose.Cells?**
-   - A purchase or temporary license is required for commercial applications beyond trial limitations.
+**Do I need a license for commercial use of Aspose.Cells?**  
+A purchase or temporary license is required for commercial applications beyond trial limitations.
 
-4. **How can I troubleshoot issues with chart manipulation?**
-   - Ensure that you have the correct chart indices and paths set, and refer to documentation for method parameters.
+**How can I troubleshoot issues with chart manipulation?**  
+Ensure that you have the correct chart indices and paths set, and refer to documentation for method parameters.
 
-5. **Can Aspose.Cells handle large datasets efficiently?**
-   - Yes, it's optimized for performance but consider processing data in manageable chunks for best results.
+**Can Aspose.Cells handle large datasets efficiently?**  
+Yes, it's optimized for performance but consider processing data in manageable chunks for best results.
 
 ## Resources
 - **Documentation:** [Aspose.Cells .NET Documentation](https://reference.aspose.com/cells/net/)

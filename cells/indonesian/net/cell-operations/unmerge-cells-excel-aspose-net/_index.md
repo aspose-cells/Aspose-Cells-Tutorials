@@ -127,20 +127,20 @@ Dalam panduan ini, Anda telah mempelajari cara menggunakan Aspose.Cells for .NET
 
 ## GYIK szekció
 
-1. **A .NET mely verzióit támogatja az Aspose.Cells?**
-   - Aspose.Cells mendukung berbagai versi .NET Framework dan .NET Core. Periksa [dokumentáció](https://reference.aspose.com/cells/net/) untuk mengetahui secara spesifik.
+**A .NET mely verzióit támogatja az Aspose.Cells?**  
+Aspose.Cells mendukung berbagai versi .NET Framework dan .NET Core. Periksa [dokumentáció](https://reference.aspose.com/cells/net/) untuk mengetahui secara spesifik.
 
-2. **Hogyan szerezhetek ideiglenes licencet az Aspose.Cells-hez?**
-   - Ajukan permohonan lisensi sementara melalui [vásárlási oldal](https://purchase.aspose.com/temporary-license/).
+**Hogyan szerezhetek ideiglenes licencet az Aspose.Cells-hez?**  
+Ajukan permohonan lisensi sementara melalui [vásárlási oldal](https://purchase.aspose.com/temporary-license/).
 
-3. **Bisakah saya memisahkan sel dalam file Excel yang besar tanpa masalah kinerja?**
-   - Ya, dengan mengoptimalkan penggunaan memori dan hanya memproses bagian-bagian buku kerja yang diperlukan.
+**Bisakah saya memisahkan sel dalam file Excel yang besar tanpa masalah kinerja?**  
+Ya, dengan mengoptimalkan penggunaan memori dan hanya memproses bagian-bagian buku kerja yang diperlukan.
 
-4. **Apakah Aspose.Cells kompatibel dengan aplikasi berbasis cloud?**
-   - Tentu saja dapat diintegrasikan ke berbagai lingkungan, termasuk layanan cloud.
+**Apakah Aspose.Cells kompatibel dengan aplikasi berbasis cloud?**  
+Tentu saja dapat diintegrasikan ke berbagai lingkungan, termasuk layanan cloud.
 
-5. **Di mana saya dapat menemukan fitur Aspose.Cells yang lebih canggih?**
-   - Menyelami lebih dalam [Az Aspose dokumentációja](https://reference.aspose.com/cells/net/) untuk pemahaman menyeluruh tentang kemampuannya.
+**Di mana saya dapat menemukan fitur Aspose.Cells yang lebih canggih?**  
+Menyelami lebih dalam [Az Aspose dokumentációja](https://reference.aspose.com/cells/net/) untuk pemahaman menyeluruh tentang kemampuannya.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells .NET referencia](https://reference.aspose.com/cells/net/)

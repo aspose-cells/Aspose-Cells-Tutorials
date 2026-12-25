@@ -171,20 +171,21 @@ Vous maîtrisez désormais l'art de copier et de déplacer des feuilles de calcu
 Explorez d'autres fonctionnalités d'Aspose.Cells, telles que les capacités de manipulation et de formatage des données, pour exploiter pleinement son potentiel dans vos projets.
 
 ## Section FAQ (H2)
-1. **Puis-je copier plusieurs feuilles à la fois ?**
-   - Oui, parcourez une collection de feuilles de calcul et utilisez le `Copy` méthode pour chacun.
-   
-2. **Que se passe-t-il si la feuille cible existe déjà lors de la copie entre les classeurs ?**
-   - Le `Add()` la méthode créera une nouvelle feuille de calcul quels que soient les noms existants ; assurez-vous d'une dénomination unique pour éviter l'écrasement.
-   
-3. **Comment gérer efficacement les fichiers volumineux ?**
-   - Envisagez de diviser les tâches en morceaux plus petits et de tirer parti des opérations asynchrones lorsque cela est possible.
 
-4. **Est-il possible de copier uniquement les données sélectionnées dans une feuille ?**
-   - Aspose.Cells permet la copie de plages de cellules, offrant ainsi une flexibilité dans les données que vous dupliquez.
+**Puis-je copier plusieurs feuilles à la fois ?**  
+Oui, parcourez une collection de feuilles de calcul et utilisez le `Copy` méthode pour chacun.
 
-5. **Quelles options de licence sont disponibles pour une utilisation commerciale ?**
-   - Aspose propose plusieurs modèles de tarification ; contactez leur équipe commerciale pour obtenir des informations détaillées adaptées à vos besoins.
+**Que se passe-t-il si la feuille cible existe déjà lors de la copie entre les classeurs ?**  
+Le `Add()` la méthode créera une nouvelle feuille de calcul quels que soient les noms existants ; assurez-vous d'une dénomination unique pour éviter l'écrasement.
+
+**Comment gérer efficacement les fichiers volumineux ?**  
+Envisagez de diviser les tâches en morceaux plus petits et de tirer parti des opérations asynchrones lorsque cela est possible.
+
+**Est-il possible de copier uniquement les données sélectionnées dans une feuille ?**  
+Aspose.Cells permet la copie de plages de cellules, offrant ainsi une flexibilité dans les données que vous dupliquez.
+
+**Quelles options de licence sont disponibles pour une utilisation commerciale ?**  
+Aspose propose plusieurs modèles de tarification ; contactez leur équipe commerciale pour obtenir des informations détaillées adaptées à vos besoins.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/cells/net/)

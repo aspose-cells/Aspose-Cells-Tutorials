@@ -164,20 +164,20 @@ Als volgende stap kunt u overwegen om dieper in te gaan op geavanceerdere functi
 
 ## FAQ-sectie
 
-1. **Waarvoor wordt Aspose.Cells voor Java gebruikt?**  
-   Het is een krachtige bibliotheek waarmee u Excel-spreadsheets programmatisch kunt bewerken in Java-toepassingen.
+**Waarvoor wordt Aspose.Cells voor Java gebruikt?**  
+Het is een krachtige bibliotheek waarmee u Excel-spreadsheets programmatisch kunt bewerken in Java-toepassingen.
 
-2. **Hoe verkrijg ik een tijdelijke licentie voor Aspose.Cells?**  
-   Bezoek de [Aspose-website](https://purchase.aspose.com/temporary-license/) en volg de instructies om een tijdelijke licentie aan te vragen.
+**Hoe verkrijg ik een tijdelijke licentie voor Aspose.Cells?**  
+Bezoek de [Aspose-website](https://purchase.aspose.com/temporary-license/) en volg de instructies om een tijdelijke licentie aan te vragen.
 
-3. **Kan Aspose.Cells grote Excel-bestanden efficiënt verwerken?**  
-   Ja, het is ontworpen om grote datasets te beheren met geoptimaliseerde prestaties.
+**Kan Aspose.Cells grote Excel-bestanden efficiënt verwerken?**  
+Ja, het is ontworpen om grote datasets te beheren met geoptimaliseerde prestaties.
 
-4. **Welke versies van Java zijn compatibel met Aspose.Cells voor Java 25.3?**  
-   Voor compatibiliteit en optimale prestaties wordt Java 8 of hoger aanbevolen.
+**Welke versies van Java zijn compatibel met Aspose.Cells voor Java 25.3?**  
+Voor compatibiliteit en optimale prestaties wordt Java 8 of hoger aanbevolen.
 
-5. **Waar kan ik meer voorbeelden vinden van het gebruik van Aspose.Cells voor Java?**  
-   De [Aspose-documentatie](https://reference.aspose.com/cells/java/) biedt uitgebreide handleidingen en codevoorbeelden.
+**Waar kan ik meer voorbeelden vinden van het gebruik van Aspose.Cells voor Java?**  
+De [Aspose-documentatie](https://reference.aspose.com/cells/java/) biedt uitgebreide handleidingen en codevoorbeelden.
 
 ## Bronnen
 

@@ -137,20 +137,20 @@ Opanowałeś już ustawianie tytułów wydruku w arkuszach kalkulacyjnych progra
 
 ## Sekcja FAQ
 
-1. **Czy mogę ustawić tytuły wydruku dla wielu arkuszy kalkulacyjnych?**
-   - Tak, przejrzyj każdy arkusz i zastosuj `PrintTitleColumns` I `PrintTitleRows` ustawienia indywidualnie.
+**Czy mogę ustawić tytuły wydruku dla wielu arkuszy kalkulacyjnych?**  
+Tak, przejrzyj każdy arkusz i zastosuj `PrintTitleColumns` I `PrintTitleRows` ustawienia indywidualnie.
 
-2. **Co zrobić, jeśli mój skoroszyt ma więcej niż jedną stronę?**
-   - Uzyskaj dostęp do każdego arkusza za pomocą indeksu lub nazwy w kodzie, aby skonfigurować tytuły wydruku według potrzeb.
+**Co zrobić, jeśli mój skoroszyt ma więcej niż jedną stronę?**  
+Uzyskaj dostęp do każdego arkusza za pomocą indeksu lub nazwy w kodzie, aby skonfigurować tytuły wydruku według potrzeb.
 
-3. **Jak obsługiwać wyjątki w operacjach Aspose.Cells?**
-   - Stosuj bloki try-catch wokół najważniejszych operacji, aby skutecznie zarządzać błędami i rejestrować je.
+**Jak obsługiwać wyjątki w operacjach Aspose.Cells?**  
+Stosuj bloki try-catch wokół najważniejszych operacji, aby skutecznie zarządzać błędami i rejestrować je.
 
-4. **Czy Aspose.Cells jest kompatybilny ze wszystkimi wersjami .NET?**
-   - Obsługuje szereg wersji .NET Framework i Core; sprawdź [dokumentacja](https://reference.aspose.com/cells/net/) po szczegóły.
+**Czy Aspose.Cells jest kompatybilny ze wszystkimi wersjami .NET?**  
+Obsługuje szereg wersji .NET Framework i Core; sprawdź [dokumentacja](https://reference.aspose.com/cells/net/) po szczegóły.
 
-5. **Czy mogę drukować bezpośrednio z mojej aplikacji za pomocą Aspose.Cells?**
-   - Chociaż Aspose.Cells służy głównie do edycji plików Excela, można go używać razem z innymi bibliotekami do obsługi zadań drukowania bezpośredniego.
+**Czy mogę drukować bezpośrednio z mojej aplikacji za pomocą Aspose.Cells?**  
+Chociaż Aspose.Cells służy głównie do edycji plików Excela, można go używać razem z innymi bibliotekami do obsługi zadań drukowania bezpośredniego.
 
 ## Zasoby
 - **Dokumentacja:** [Aspose.Cells .NET Dokumentacja](https://reference.aspose.com/cells/net/)

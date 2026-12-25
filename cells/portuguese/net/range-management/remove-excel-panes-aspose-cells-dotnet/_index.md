@@ -146,16 +146,20 @@ Seguindo este guia, você aprendeu a remover painéis de planilhas do Excel usan
 
 ## Seção de perguntas frequentes
 
-1. **Como instalo o Aspose.Cells para .NET?**
-   - Use o comando .NET CLI `dotnet add package Aspose.Cells` ou o Console do Gerenciador de Pacotes com `Install-Package Aspose.Cells`.
-2. **Posso remover painéis de várias planilhas de uma só vez?**
-   - Sim, faça um loop em cada planilha usando `Workbook.Worksheets` e aplicar `RemoveSplit()` para cada um.
-3. **E se meu arquivo do Excel estiver protegido por senha?**
-   - Você precisa fornecer a senha ao carregar a pasta de trabalho: `new Workbook("path", new LoadOptions { Password = "yourpassword" });`.
-4. **Como lidar com grandes conjuntos de dados de forma eficiente com o Aspose.Cells?**
-   - Otimize seu código gerenciando o uso de memória, processando dados em lote e minimizando as operações de arquivo.
-5. **Existe uma maneira de automatizar a remoção de painéis em vários arquivos?**
-   - Sim, implemente um loop em seu aplicativo C# que itere sobre um diretório de arquivos Excel, aplicando o `RemoveSplit()` método para cada um.
+**Como instalo o Aspose.Cells para .NET?**  
+Use o comando .NET CLI `dotnet add package Aspose.Cells` ou o Console do Gerenciador de Pacotes com `Install-Package Aspose.Cells`.
+
+**Posso remover painéis de várias planilhas de uma só vez?**  
+Sim, faça um loop em cada planilha usando `Workbook.Worksheets` e aplicar `RemoveSplit()` para cada um.
+
+**E se meu arquivo do Excel estiver protegido por senha?**  
+Você precisa fornecer a senha ao carregar a pasta de trabalho: `new Workbook("path", new LoadOptions { Password = "yourpassword" });`.
+
+**Como lidar com grandes conjuntos de dados de forma eficiente com o Aspose.Cells?**  
+Otimize seu código gerenciando o uso de memória, processando dados em lote e minimizando as operações de arquivo.
+
+**Existe uma maneira de automatizar a remoção de painéis em vários arquivos?**  
+Sim, implemente um loop em seu aplicativo C# que itere sobre um diretório de arquivos Excel, aplicando o `RemoveSplit()` método para cada um.
 
 ## Recursos
 - [Documentação do Aspose.Cells](https://reference.aspose.com/cells/net/)

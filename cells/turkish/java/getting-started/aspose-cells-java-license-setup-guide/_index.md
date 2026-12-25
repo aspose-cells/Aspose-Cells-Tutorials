@@ -168,20 +168,20 @@ Bu çözümleri projelerinizde uygulamaya hazır mısınız? Şuraya gidin: [Asp
 
 ## SSS Bölümü
 
-1. **Aspose.Cells için lisans ayarlamazsam ne olur?**
-   - Geçerli bir lisans olmadan Aspose.Cells, bazı özellik ve dosya boyutu kısıtlamalarıyla değerlendirme modunda çalışır.
+**Aspose.Cells için lisans ayarlamazsam ne olur?**  
+Geçerli bir lisans olmadan Aspose.Cells, bazı özellik ve dosya boyutu kısıtlamalarıyla değerlendirme modunda çalışır.
 
-2. **Lisansımı satın aldıktan sonra güncelleyebilir miyim?**
-   - Evet, desteği genişletmek veya sürümleri yükseltmek için lisansınızı Aspose web sitesi üzerinden yenileyebilir veya güncelleyebilirsiniz.
+**Lisansımı satın aldıktan sonra güncelleyebilir miyim?**  
+Evet, desteği genişletmek veya sürümleri yükseltmek için lisansınızı Aspose web sitesi üzerinden yenileyebilir veya güncelleyebilirsiniz.
 
-3. **Gelişmiş özelliklere ilişkin ayrıntılı belgeleri nerede bulabilirim?**
-   - Ayrıntılı kılavuzlar ve API referansları şu adreste mevcuttur: [Aspose Belgeleri](https://reference.aspose.com/cells/java/).
+**Gelişmiş özelliklere ilişkin ayrıntılı belgeleri nerede bulabilirim?**  
+Ayrıntılı kılavuzlar ve API referansları şu adreste mevcuttur: [Aspose Belgeleri](https://reference.aspose.com/cells/java/).
 
-4. **Uygulamam lisanslama hatası verirse ne olur?**
-   - Lisans dosya yolunu kontrol edin, Aspose.Cells sürümünüzün lisansınızla uyumlu olduğundan emin olun ve doğru şekilde uyguladığınızı doğrulayın.
+**Uygulamam lisanslama hatası verirse ne olur?**  
+Lisans dosya yolunu kontrol edin, Aspose.Cells sürümünüzün lisansınızla uyumlu olduğundan emin olun ve doğru şekilde uyguladığınızı doğrulayın.
 
-5. **Sorun yaşarsam nasıl destek alabilirim?**
-   - Ziyaret edin [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9) Topluluk üyelerinden ve resmi destek personelinden yardım isteyin.
+**Sorun yaşarsam nasıl destek alabilirim?**  
+Ziyaret edin [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9) Topluluk üyelerinden ve resmi destek personelinden yardım isteyin.
 
 ## Kaynaklar
 - **Belgeleme**: Aspose.Cells özelliklerini daha derinlemesine inceleyin [Aspose Belgeleri](https://reference.aspose.com/cells/java/).

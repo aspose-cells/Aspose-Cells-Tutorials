@@ -144,16 +144,21 @@ Selamat! Anda telah mempelajari cara mengatur komentar pada objek daftar Excel m
 **Következő lépések:** Cobalah menerapkan fitur-fitur ini dalam proyek Anda untuk menyederhanakan proses manajemen data.
 
 ## GYIK szekció
-1. **Bagaimana cara mengajukan lisensi untuk Aspose.Cells?**
-   - Unduh file lisensi dan gunakan `License` kelas seperti yang ditunjukkan sebelumnya.
-2. **Bisakah saya memberikan komentar pada beberapa objek daftar sekaligus?**
-   - Ya, ulangi semua objek daftar di lembar kerja Anda menggunakan loop.
-3. **Apa saja masalah umum saat memberikan komentar?**
-   - Pastikan buku kerja tidak hanya-baca dan periksa direktori data yang valid.
-4. **Apakah Aspose.Cells kompatibel dengan kerangka kerja Java lainnya?**
-   - Tentu saja! Ia terintegrasi dengan baik dengan Maven, Gradle, dan berbagai IDE.
-5. **Bagaimana cara menangani kumpulan data besar secara efisien?**
-   - Memanfaatkan pemrosesan batch dan mengelola pengaturan memori dengan tepat.
+
+**Bagaimana cara mengajukan lisensi untuk Aspose.Cells?**  
+Unduh file lisensi dan gunakan `License` kelas seperti yang ditunjukkan sebelumnya.
+
+**Bisakah saya memberikan komentar pada beberapa objek daftar sekaligus?**  
+Ya, ulangi semua objek daftar di lembar kerja Anda menggunakan loop.
+
+**Apa saja masalah umum saat memberikan komentar?**  
+Pastikan buku kerja tidak hanya-baca dan periksa direktori data yang valid.
+
+**Apakah Aspose.Cells kompatibel dengan kerangka kerja Java lainnya?**  
+Tentu saja! Ia terintegrasi dengan baik dengan Maven, Gradle, dan berbagai IDE.
+
+**Bagaimana cara menangani kumpulan data besar secara efisien?**  
+Memanfaatkan pemrosesan batch dan mengelola pengaturan memori dengan tepat.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

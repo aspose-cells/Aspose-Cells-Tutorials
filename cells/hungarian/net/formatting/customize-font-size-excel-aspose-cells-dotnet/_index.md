@@ -106,16 +106,22 @@ Következő lépések:
 - Kísérletezzen más stílusbeállításokkal, például színnel, félkövérrel vagy dőlt betűtípussal
 Készen állsz a mélyebb elmélyülésre? Próbáld ki ezeket a megoldásokat a projektjeidben még ma!
 ## GYIK szekció (H2)
-1. **Hogyan tudom a betűméreten kívül a betűstílust is megváltoztatni?**
-   - Használat `style.Font.Bold`, `style.Font.Italic` félkövér és dőlt stílusokhoz.
-2. **Mi van, ha a könyvtár létrehozása sikertelen?**
-   - Ellenőrizze a fájlengedélyeket vagy a lemezterülettel kapcsolatos problémákat.
-3. **Az Aspose.Cells hatékonyan tudja kezelni a nagy Excel fájlokat?**
-   - Igen, nagy teljesítményű, összetett táblázatok kezelésére van optimalizálva.
-4. **Van támogatás más programozási nyelvekhez is a C#-on kívül?**
-   - Az Aspose.Cells számos .NET-kompatibilis nyelvet támogat, és Java, Python stb. könyvtárakat is tartalmaz.
-5. **Hogyan alkalmazhatok stílusokat egyszerre több cellára?**
-   - Használjon ciklust vagy tartománykijelölést stílusok egyidejű alkalmazásához több cellára.
+
+**Hogyan tudom a betűméreten kívül a betűstílust is megváltoztatni?**  
+Használat `style.Font.Bold`, `style.Font.Italic` félkövér és dőlt stílusokhoz.
+
+**Mi van, ha a könyvtár létrehozása sikertelen?**  
+Ellenőrizze a fájlengedélyeket vagy a lemezterülettel kapcsolatos problémákat.
+
+**Az Aspose.Cells hatékonyan tudja kezelni a nagy Excel fájlokat?**  
+Igen, nagy teljesítményű, összetett táblázatok kezelésére van optimalizálva.
+
+**Van támogatás más programozási nyelvekhez is a C#-on kívül?**  
+Az Aspose.Cells számos .NET-kompatibilis nyelvet támogat, és Java, Python stb. könyvtárakat is tartalmaz.
+
+**Hogyan alkalmazhatok stílusokat egyszerre több cellára?**  
+Használjon ciklust vagy tartománykijelölést stílusok egyidejű alkalmazásához több cellára.
+
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)
 - [Aspose.Cells letöltése](https://releases.aspose.com/cells/net/)

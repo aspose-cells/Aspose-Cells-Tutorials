@@ -130,16 +130,21 @@ Next, explore other chart customization options provided by Aspose.Cells to furt
 Ready to try it out? Dive into the [Aspose documentation](https://reference.aspose.com/cells/net/) for more detailed insights!
 
 ## FAQ Section
-1. **What is Aspose.Cells for .NET?**
-   - A library that allows manipulation of Excel files in .NET applications, providing features like chart creation and image insertion.
-2. **Can I add multiple images to a single chart?**
-   - Yes, iterate over the `chart.Shapes` collection to add as many images as needed.
-3. **How do I handle large images efficiently?**
-   - Optimize your images before adding them and manage stream resources effectively to prevent memory leaks.
-4. **Is Aspose.Cells compatible with all .NET versions?**
-   - It supports various .NET frameworks; check the [documentation](https://reference.aspose.com/cells/net/) for specific compatibility details.
-5. **What are some common issues when adding images?**
-   - Common pitfalls include incorrect path references and memory leaks from not closing streams properly.
+
+**What is Aspose.Cells for .NET?**  
+A library that allows manipulation of Excel files in .NET applications, providing features like chart creation and image insertion.
+
+**Can I add multiple images to a single chart?**  
+Yes, iterate over the `chart.Shapes` collection to add as many images as needed.
+
+**How do I handle large images efficiently?**  
+Optimize your images before adding them and manage stream resources effectively to prevent memory leaks.
+
+**Is Aspose.Cells compatible with all .NET versions?**  
+It supports various .NET frameworks; check the [documentation](https://reference.aspose.com/cells/net/) for specific compatibility details.
+
+**What are some common issues when adding images?**  
+Common pitfalls include incorrect path references and memory leaks from not closing streams properly.
 
 ## Resources
 - **Documentation:** [Aspose.Cells .NET Reference](https://reference.aspose.com/cells/net/)

@@ -148,16 +148,21 @@ Explore outras funcionalidades do Aspose.Cells explorando opções de gráficos 
 **Chamada para ação:** Implemente esta solução em seu projeto hoje mesmo e experimente o poder transformador do Aspose.Cells no manuseio de documentos.
 
 ## Seção de perguntas frequentes
-1. **O que é Aspose.Cells .NET?**
-   - Uma biblioteca poderosa para trabalhar com arquivos do Excel programaticamente em aplicativos .NET.
-2. **Como defino o horário de criação do PDF usando o Aspose.Cells?**
-   - Usar `PdfSaveOptions.CreatedTime` para especificar o registro de data e hora antes de salvar como PDF.
-3. **Posso usar o Aspose.Cells sem comprar uma licença?**
-   - Sim, você pode começar com um teste gratuito, mas ele tem limitações. Uma licença temporária ou completa é recomendada para produção.
-4. **Quais formatos de arquivo posso converter para PDF usando o Aspose.Cells?**
-   - Além de arquivos do Excel, o Aspose.Cells suporta a conversão de CSV e JSON para o formato PDF.
-5. **Onde posso encontrar mais documentação sobre o Aspose.Cells .NET?**
-   - Guias abrangentes e referências de API estão disponíveis em [Documentação Aspose](https://reference.aspose.com/cells/net/).
+
+**O que é Aspose.Cells .NET?**  
+Uma biblioteca poderosa para trabalhar com arquivos do Excel programaticamente em aplicativos .NET.
+
+**Como defino o horário de criação do PDF usando o Aspose.Cells?**  
+Usar `PdfSaveOptions.CreatedTime` para especificar o registro de data e hora antes de salvar como PDF.
+
+**Posso usar o Aspose.Cells sem comprar uma licença?**  
+Sim, você pode começar com um teste gratuito, mas ele tem limitações. Uma licença temporária ou completa é recomendada para produção.
+
+**Quais formatos de arquivo posso converter para PDF usando o Aspose.Cells?**  
+Além de arquivos do Excel, o Aspose.Cells suporta a conversão de CSV e JSON para o formato PDF.
+
+**Onde posso encontrar mais documentação sobre o Aspose.Cells .NET?**  
+Guias abrangentes e referências de API estão disponíveis em [Documentação Aspose](https://reference.aspose.com/cells/net/).
 
 ## Recursos
 - **Documentação:** Explore guias em [Documentação do Aspose Cells .NET](https://reference.aspose.com/cells/net/)

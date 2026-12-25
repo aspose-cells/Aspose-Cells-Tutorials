@@ -144,16 +144,21 @@ In questa guida, abbiamo illustrato come unire e formattare efficacemente le cel
 **Prossimi passi:** Esplora funzionalità aggiuntive come la manipolazione di grafici, la formattazione condizionale e la convalida dei dati con Aspose.Cells per potenziare le tue capacità di elaborazione Excel.
 
 ## Sezione FAQ
-1. **Posso unire le celle di più fogli di lavoro?**
-   - Sì, ma è necessario gestire ogni foglio di lavoro separatamente all'interno della stessa cartella di lavoro.
-2. **L'interruzione di pagina del testo è disponibile per tutti i tipi di cella?**
-   - L'interruzione di riga del testo è progettata principalmente per le celle basate su testo e potrebbe non avere effetto sulle celle contenenti formule o immagini.
-3. **In che modo l'adattamento automatico influisce sulle prestazioni con set di dati di grandi dimensioni?**
-   - Sebbene l'adattamento automatico migliori la leggibilità, può aumentare i tempi di elaborazione di dati estesi; ottimizzatelo utilizzandolo in modo selettivo.
-4. **Posso annullare un'operazione di unione nel codice?**
-   - Sì, puoi separare le celle usando `range.unMerge()` se necessario.
-5. **Quali sono alcuni problemi comuni con l'applicazione di stili alle celle unite?**
-   - Assicurarsi che gli stili vengano applicati dopo l'unione per evitare disallineamenti o formattazioni errate.
+
+**Posso unire le celle di più fogli di lavoro?**  
+Sì, ma è necessario gestire ogni foglio di lavoro separatamente all'interno della stessa cartella di lavoro.
+
+**L'interruzione di pagina del testo è disponibile per tutti i tipi di cella?**  
+L'interruzione di riga del testo è progettata principalmente per le celle basate su testo e potrebbe non avere effetto sulle celle contenenti formule o immagini.
+
+**In che modo l'adattamento automatico influisce sulle prestazioni con set di dati di grandi dimensioni?**  
+Sebbene l'adattamento automatico migliori la leggibilità, può aumentare i tempi di elaborazione di dati estesi; ottimizzatelo utilizzandolo in modo selettivo.
+
+**Posso annullare un'operazione di unione nel codice?**  
+Sì, puoi separare le celle usando `range.unMerge()` se necessario.
+
+**Quali sono alcuni problemi comuni con l'applicazione di stili alle celle unite?**  
+Assicurarsi che gli stili vengano applicati dopo l'unione per evitare disallineamenti o formattazioni errate.
 
 ## Risorse
 - [Documentazione](https://reference.aspose.com/cells/java/)

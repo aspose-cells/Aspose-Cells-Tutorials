@@ -128,20 +128,21 @@ Para una mayor exploración, considere integrar esta funcionalidad en sistemas m
 **Próximos pasos**Experimente con diferentes efectos visuales en sus archivos de Excel y vea cómo Aspose.Cells puede optimizar su flujo de trabajo.
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo configuro Aspose.Cells para Java?**
-   - Utilice las dependencias de Maven o Gradle, como se muestra arriba, y asegúrese de tener la configuración del entorno correcta.
-   
-2. **¿Puedo leer otros efectos visuales además del brillo en archivos de Excel usando Aspose.Cells?**
-   - Sí, Aspose.Cells admite varios efectos de forma como sombra, reflejo, etc.
 
-3. **¿Qué pasa si mi archivo de Excel no contiene formas con efecto de brillo?**
-   - El código no generará un error; simplemente no encontrará ninguna propiedad para leer.
+**¿Cómo configuro Aspose.Cells para Java?**  
+Utilice las dependencias de Maven o Gradle, como se muestra arriba, y asegúrese de tener la configuración del entorno correcta.
 
-4. **¿Cómo puedo manejar archivos grandes de Excel de manera eficiente?**
-   - Utilice las funciones de optimización de memoria de Aspose.Cells y considere procesar el libro de trabajo en segmentos más pequeños si es posible.
+**¿Puedo leer otros efectos visuales además del brillo en archivos de Excel usando Aspose.Cells?**  
+Sí, Aspose.Cells admite varios efectos de forma como sombra, reflejo, etc.
 
-5. **¿Dónde puedo obtener ayuda si encuentro problemas con Aspose.Cells?**
-   - Visita el [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9) para recibir orientación de expertos de la comunidad y del personal de Aspose.
+**¿Qué pasa si mi archivo de Excel no contiene formas con efecto de brillo?**  
+El código no generará un error; simplemente no encontrará ninguna propiedad para leer.
+
+**¿Cómo puedo manejar archivos grandes de Excel de manera eficiente?**  
+Utilice las funciones de optimización de memoria de Aspose.Cells y considere procesar el libro de trabajo en segmentos más pequeños si es posible.
+
+**¿Dónde puedo obtener ayuda si encuentro problemas con Aspose.Cells?**  
+Visita el [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9) para recibir orientación de expertos de la comunidad y del personal de Aspose.
 
 ## Recursos
 - **Documentación**: [Documentación de Java de Aspose.Cells](https://reference.aspose.com/cells/java/)

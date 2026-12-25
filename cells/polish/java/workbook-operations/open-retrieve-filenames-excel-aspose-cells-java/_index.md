@@ -108,16 +108,21 @@ Nauczyłeś się, jak otworzyć plik XLSX programu Excel 2007 i pobrać jego naz
 Gotowy, aby pójść dalej? Eksperymentuj z różnymi możliwościami Aspose.Cells i zobacz, jak mogą one ulepszyć Twoje aplikacje Java.
 
 ## Sekcja FAQ
-1. **Jaka jest różnica pomiędzy plikami XLS i XLSX?**
-   - XLS jest starszym formatem programu Excel, natomiast XLSX jest nowszym formatem opartym na XML, wprowadzonym w programie Excel 2007.
-2. **Czy mogę używać Aspose.Cells z innymi formatami arkuszy kalkulacyjnych, takimi jak CSV lub ODS?**
-   - Tak, Aspose.Cells obsługuje inne formaty plików niż Excel.
-3. **Jak radzić sobie z wyjątkami podczas otwierania plików?**
-   - Użyj bloków try-catch do zarządzania wyjątkami, takimi jak `FileNotFoundException`.
-4. **Czy istnieje ograniczenie rozmiaru plików Excel, które mogę przetwarzać za pomocą Aspose.Cells?**
-   - Biblioteka jest przeznaczona do obsługi dużych zbiorów danych, ale jej wydajność może się różnić w zależności od zasobów systemu.
-5. **Czy mogę zmodyfikować plik Excel po jego otwarciu za pomocą Aspose.Cells?**
-   - Oczywiście! Możesz edytować i zapisywać zmiany w skoroszycie, używając bogatego zestawu funkcji Aspose.Cells.
+
+**Jaka jest różnica pomiędzy plikami XLS i XLSX?**  
+XLS jest starszym formatem programu Excel, natomiast XLSX jest nowszym formatem opartym na XML, wprowadzonym w programie Excel 2007.
+
+**Czy mogę używać Aspose.Cells z innymi formatami arkuszy kalkulacyjnych, takimi jak CSV lub ODS?**  
+Tak, Aspose.Cells obsługuje inne formaty plików niż Excel.
+
+**Jak radzić sobie z wyjątkami podczas otwierania plików?**  
+Użyj bloków try-catch do zarządzania wyjątkami, takimi jak `FileNotFoundException`.
+
+**Czy istnieje ograniczenie rozmiaru plików Excel, które mogę przetwarzać za pomocą Aspose.Cells?**  
+Biblioteka jest przeznaczona do obsługi dużych zbiorów danych, ale jej wydajność może się różnić w zależności od zasobów systemu.
+
+**Czy mogę zmodyfikować plik Excel po jego otwarciu za pomocą Aspose.Cells?**  
+Oczywiście! Możesz edytować i zapisywać zmiany w skoroszycie, używając bogatego zestawu funkcji Aspose.Cells.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells Java](https://reference.aspose.com/cells/java/)

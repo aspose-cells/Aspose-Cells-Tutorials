@@ -137,16 +137,21 @@ Pertimbangkan untuk menjelajahi fitur lain seperti manipulasi bagan atau perhitu
 **Cselekvésre ösztönzés:** Cobalah menerapkan solusi ini pada proyek Anda berikutnya dan lihat bagaimana solusi ini meningkatkan alur kerja Anda!
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells?**
-   - Pustaka Java yang canggih untuk mengelola berkas Excel, menawarkan fitur seperti membaca, menulis, dan memodifikasi lembar kerja.
-2. **Dapatkah saya menggunakan Aspose.Cells dengan format file lain selain XLSB?**
-   - Ya, ini mendukung berbagai format Excel termasuk XLSX, CSV, dll.
-3. **Apa perbedaan antara SaveFormat.AUTO dan format penyimpanan lainnya?**
-   - SaveFormat.AUTO secara otomatis menentukan format terbaik untuk digunakan saat menyimpan buku kerja berdasarkan jenis file aslinya.
-4. **Bagaimana cara menangani kumpulan data besar di Aspose.Cells?**
-   - Pisahkan kumpulan data menjadi potongan-potongan yang lebih kecil atau optimalkan pengaturan memori Java Anda untuk kinerja yang lebih baik.
-5. **Vannak-e költségek az Aspose.Cells használatának?**
-   - Meskipun ada uji coba gratis, penggunaan lanjutan memerlukan pembelian lisensi atau memperoleh lisensi sementara untuk tujuan evaluasi.
+
+**Mi az Aspose.Cells?**  
+Pustaka Java yang canggih untuk mengelola berkas Excel, menawarkan fitur seperti membaca, menulis, dan memodifikasi lembar kerja.
+
+**Dapatkah saya menggunakan Aspose.Cells dengan format file lain selain XLSB?**  
+Ya, ini mendukung berbagai format Excel termasuk XLSX, CSV, dll.
+
+**Apa perbedaan antara SaveFormat.AUTO dan format penyimpanan lainnya?**  
+SaveFormat.AUTO secara otomatis menentukan format terbaik untuk digunakan saat menyimpan buku kerja berdasarkan jenis file aslinya.
+
+**Bagaimana cara menangani kumpulan data besar di Aspose.Cells?**  
+Pisahkan kumpulan data menjadi potongan-potongan yang lebih kecil atau optimalkan pengaturan memori Java Anda untuk kinerja yang lebih baik.
+
+**Vannak-e költségek az Aspose.Cells használatának?**  
+Meskipun ada uji coba gratis, penggunaan lanjutan memerlukan pembelian lisensi atau memperoleh lisensi sementara untuk tujuan evaluasi.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

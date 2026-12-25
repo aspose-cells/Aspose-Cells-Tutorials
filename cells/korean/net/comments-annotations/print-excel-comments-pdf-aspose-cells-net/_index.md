@@ -114,20 +114,21 @@ Console.WriteLine("PrintCommentWhileSavingToPdf executed successfully.");
 **다음 단계**: 데이터 조작이나 차트 생성과 같은 Aspose.Cells의 추가 기능을 살펴보고 애플리케이션을 더욱 풍부하게 만들어 보세요.
 
 ## FAQ 섹션
-1. **내 시스템에 Aspose.Cells for .NET을 설치하려면 어떻게 해야 하나요?**
-   - 위에 표시된 대로 .NET CLI나 패키지 관리자를 사용하세요.
 
-2. **시트 끝 대신 시트 내부에 주석을 인쇄할 수 있나요?**
-   - 네, 사용하세요 `PrintCommentsType.PrintInPlace` 이러한 효과를 얻으려면.
+**내 시스템에 Aspose.Cells for .NET을 설치하려면 어떻게 해야 하나요?**  
+위에 표시된 대로 .NET CLI나 패키지 관리자를 사용하세요.
 
-3. **Aspose.Cells는 무료로 사용할 수 있나요?**
-   - 체험판은 제공되지만, 장기간 사용하려면 라이선스가 필요합니다.
+**시트 끝 대신 시트 내부에 주석을 인쇄할 수 있나요?**  
+네, 사용하세요 `PrintCommentsType.PrintInPlace` 이러한 효과를 얻으려면.
 
-4. **Aspose.Cells를 사용하여 Excel에서 어떤 파일 형식을 내보낼 수 있나요?**
-   - PDF, XLSX, CSV 등 다양한 형식을 지원합니다.
+**Aspose.Cells는 무료로 사용할 수 있나요?**  
+체험판은 제공되지만, 장기간 사용하려면 라이선스가 필요합니다.
 
-5. **문제가 발생하면 어디에서 지원을 받을 수 있나요?**
-   - 커뮤니티와 전문가의 지원을 받으려면 공식 Aspose 포럼을 방문하세요.
+**Aspose.Cells를 사용하여 Excel에서 어떤 파일 형식을 내보낼 수 있나요?**  
+PDF, XLSX, CSV 등 다양한 형식을 지원합니다.
+
+**문제가 발생하면 어디에서 지원을 받을 수 있나요?**  
+커뮤니티와 전문가의 지원을 받으려면 공식 Aspose 포럼을 방문하세요.
 
 ## 자원
 - [Aspose.Cells 문서](https://reference.aspose.com/cells/net/)

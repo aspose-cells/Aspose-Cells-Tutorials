@@ -188,20 +188,20 @@ Siap untuk mencobanya sendiri? Mulailah menerapkan solusi ini dalam proyek Anda 
 
 ## GYIK szekció
 
-1. **Használhatom az Aspose.Cells-t licenc nélkül?**
-   - Ya, tetapi ada batasannya. Uji coba gratis atau lisensi sementara memungkinkan akses penuh untuk tujuan evaluasi.
+**Használhatom az Aspose.Cells-t licenc nélkül?**  
+Ya, tetapi ada batasannya. Uji coba gratis atau lisensi sementara memungkinkan akses penuh untuk tujuan evaluasi.
 
-2. **Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**
-   - Lembar proses secara individual dan optimalkan teknik manajemen memori di Java untuk memastikan operasi yang lancar.
+**Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**  
+Lembar proses secara individual dan optimalkan teknik manajemen memori di Java untuk memastikan operasi yang lancar.
 
-3. **Format gambar apa yang didukung oleh Aspose.Cells?**
-   - Selain PNG, Anda dapat menggunakan JPEG, BMP, GIF, TIFF, dan banyak lagi.
+**Format gambar apa yang didukung oleh Aspose.Cells?**  
+Selain PNG, Anda dapat menggunakan JPEG, BMP, GIF, TIFF, dan banyak lagi.
 
-4. **Bisakah saya merender hanya bagian tertentu dari suatu lembar?**
-   - Ya, konfigurasikan `ImageOrPrintOptions` untuk menargetkan rentang sel tertentu jika diperlukan.
+**Bisakah saya merender hanya bagian tertentu dari suatu lembar?**  
+Ya, konfigurasikan `ImageOrPrintOptions` untuk menargetkan rentang sel tertentu jika diperlukan.
 
-5. **Apa yang harus saya lakukan jika gambar yang saya render kurang jelas?**
-   - Tingkatkan pengaturan resolusi atau periksa masalah kompatibilitas dengan lingkungan Java Anda.
+**Apa yang harus saya lakukan jika gambar yang saya render kurang jelas?**  
+Tingkatkan pengaturan resolusi atau periksa masalah kompatibilitas dengan lingkungan Java Anda.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/java/)

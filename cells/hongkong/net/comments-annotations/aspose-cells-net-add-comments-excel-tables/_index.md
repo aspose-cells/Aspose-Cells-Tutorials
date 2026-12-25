@@ -110,16 +110,21 @@ workbook.Save(dataDir + "SetCommentOfTableOrListObject_out.xlsx", SaveFormat.Xls
 試驗這些概念，看看它們如何適合您的專案。
 
 ## 常見問題部分
-1. **如何安裝 Aspose.Cells？** 
-   透過 NuGet 安裝 `dotnet add package Aspose.Cells` 或透過程式包管理器控制台。
-2. **我可以在 .NET Core 應用程式中使用這個函式庫嗎？**
-   是的，Aspose.Cells 同時支援 .NET Framework 和 .NET Core 應用程式。
-3. **如果我的 Excel 檔案有多個清單物件怎麼辦？**
-   使用它們的索引來存取它們，例如 `worksheet。ListObjects[index]`.
-4. **使用 Aspose.Cells 是否需要付費？**
-   可以免費試用，但對於生產用途，可能需要購買許可證或申請臨時許可證。
-5. **我如何進一步自訂評論文字？**
-   探索其他屬性 `ListObject.Comment` 根據需要格式化和設計您的評論。
+
+**如何安裝 Aspose.Cells？**  
+透過 NuGet 安裝 `dotnet add package Aspose.Cells` 或透過程式包管理器控制台。
+
+**我可以在 .NET Core 應用程式中使用這個函式庫嗎？**  
+是的，Aspose.Cells 同時支援 .NET Framework 和 .NET Core 應用程式。
+
+**如果我的 Excel 檔案有多個清單物件怎麼辦？**  
+使用它們的索引來存取它們，例如 `worksheet。ListObjects[index]`.
+
+**使用 Aspose.Cells 是否需要付費？**  
+可以免費試用，但對於生產用途，可能需要購買許可證或申請臨時許可證。
+
+**我如何進一步自訂評論文字？**  
+探索其他屬性 `ListObject.Comment` 根據需要格式化和設計您的評論。
 
 ## 資源
 - [Aspose.Cells .NET文檔](https://reference.aspose.com/cells/net/)

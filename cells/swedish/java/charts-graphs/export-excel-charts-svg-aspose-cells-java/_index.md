@@ -129,16 +129,21 @@ I den här handledningen har vi gått igenom hur man exporterar Excel-diagram ti
 Testa att implementera den här funktionen idag och förbättra dina Java-baserade datahanteringsmöjligheter!
 
 ## FAQ-sektion
-1. **Vad är SVG, och varför ska man använda det för diagram?**
-   - SVG (Scalable Vector Graphics) säkerställer att bilder förblir tydliga i alla skalor, vilket gör dem idealiska för diagram som visas på olika enheter eller utskriftsmedier.
-2. **Kan jag exportera flera diagram från en enda Excel-fil med hjälp av Aspose.Cells?**
-   - Ja, iterera igenom diagramsamlingen i ett kalkylblad för att exportera varje diagram individuellt.
-3. **Hur hanterar jag stora datamängder när jag exporterar diagram?**
-   - Optimera genom att endast bearbeta viktig data och använd Javas minneshanteringsmetoder för effektivitet.
-4. **Är Aspose.Cells gratis att använda?**
-   - En testlicens finns tillgänglig, men kommersiell användning kräver köp av en fullständig licens.
-5. **Kan den här metoden användas i webbapplikationer?**
-   - Absolut! Exporterade SVG-filer kan enkelt integreras i HTML-sidor eller andra webbtekniker.
+
+**Vad är SVG, och varför ska man använda det för diagram?**  
+SVG (Scalable Vector Graphics) säkerställer att bilder förblir tydliga i alla skalor, vilket gör dem idealiska för diagram som visas på olika enheter eller utskriftsmedier.
+
+**Kan jag exportera flera diagram från en enda Excel-fil med hjälp av Aspose.Cells?**  
+Ja, iterera igenom diagramsamlingen i ett kalkylblad för att exportera varje diagram individuellt.
+
+**Hur hanterar jag stora datamängder när jag exporterar diagram?**  
+Optimera genom att endast bearbeta viktig data och använd Javas minneshanteringsmetoder för effektivitet.
+
+**Är Aspose.Cells gratis att använda?**  
+En testlicens finns tillgänglig, men kommersiell användning kräver köp av en fullständig licens.
+
+**Kan den här metoden användas i webbapplikationer?**  
+Absolut! Exporterade SVG-filer kan enkelt integreras i HTML-sidor eller andra webbtekniker.
 
 ## Resurser
 - **Dokumentation:** [Aspose.Cells Java-referens](https://reference.aspose.com/cells/java/)

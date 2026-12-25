@@ -172,20 +172,20 @@ Untuk menjelajahi lebih jauh fitur-fitur Aspose.Cells, pertimbangkan untuk menye
 
 ## GYIK szekció
 
-1. **Hogyan szerezhetek ideiglenes licencet az Aspose.Cells-hez?**
-   Látogassa meg a [ideiglenes licencoldal](https://purchase.aspose.com/temporary-license/) jelentkezni.
+**Hogyan szerezhetek ideiglenes licencet az Aspose.Cells-hez?**  
+Látogassa meg a [ideiglenes licencoldal](https://purchase.aspose.com/temporary-license/) jelentkezni.
 
-2. **Dapatkah saya menggunakan Aspose.Cells dengan .NET Core atau .NET 5/6?**
-   Ya, Aspose.Cells mendukung .NET Standard, membuatnya kompatibel dengan .NET Core dan versi yang lebih baru.
+**Dapatkah saya menggunakan Aspose.Cells dengan .NET Core atau .NET 5/6?**  
+Ya, Aspose.Cells mendukung .NET Standard, membuatnya kompatibel dengan .NET Core dan versi yang lebih baru.
 
-3. **Apa perbedaan antara skala dua warna dan tiga warna dalam pemformatan bersyarat?**
-   Skala dua warna menggunakan gradien antara dua warna, sedangkan skala tiga warna menyertakan warna perantara untuk mewakili nilai median.
+**Apa perbedaan antara skala dua warna dan tiga warna dalam pemformatan bersyarat?**  
+Skala dua warna menggunakan gradien antara dua warna, sedangkan skala tiga warna menyertakan warna perantara untuk mewakili nilai median.
 
-4. **Bagaimana saya dapat memecahkan masalah kesalahan saat menyimpan buku kerja?**
-   Pastikan jalur berkas sudah benar, periksa izin menulis pada direktori keluaran, dan verifikasi bahwa lisensi Aspose.Cells Anda valid.
+**Bagaimana saya dapat memecahkan masalah kesalahan saat menyimpan buku kerja?**  
+Pastikan jalur berkas sudah benar, periksa izin menulis pada direktori keluaran, dan verifikasi bahwa lisensi Aspose.Cells Anda valid.
 
-5. **Di mana saya dapat menemukan dukungan komunitas jika saya mengalami masalah dengan Aspose.Cells?**
-   A [Aspose fórumok](https://forum.aspose.com/c/cells/9) merupakan sumber yang bagus untuk pemecahan masalah dan kiat dari pengembang dan tim Aspose.
+**Di mana saya dapat menemukan dukungan komunitas jika saya mengalami masalah dengan Aspose.Cells?**  
+A [Aspose fórumok](https://forum.aspose.com/c/cells/9) merupakan sumber yang bagus untuk pemecahan masalah dan kiat dari pengembang dan tim Aspose.
 
 ## Erőforrás
 - **Dokumentáció**: Panduan lengkap dan referensi API di [Aspose dokumentáció](https://reference.aspose.com/cells/net/)

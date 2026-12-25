@@ -156,16 +156,20 @@ Esplora funzionalità più avanzate, come la manipolazione dei grafici o il data
 
 ## Sezione FAQ
 
-1. **Qual è lo scopo principale della protezione del foglio di lavoro in Excel?**
-   - La protezione del foglio di lavoro impedisce modifiche non autorizzate, garantendo l'integrità dei dati.
-2. **Come posso gestire in modo efficiente file Excel di grandi dimensioni con Aspose.Cells?**
-   - Elabora i dati in blocchi gestibili e sfrutta il multithreading per ottenere prestazioni migliori.
-3. **Posso personalizzare la sicurezza della password quando proteggo un foglio di lavoro?**
-   - Sì, le password complesse aumentano ulteriormente la sicurezza.
-4. **Cosa devo fare se riscontro degli errori durante il salvataggio di un file Excel?**
-   - Assicurati che la directory di output sia corretta e accessibile. Verifica che Aspose.Cells supporti il formato di salvataggio desiderato per la tua versione di Excel.
-5. **Esiste un limite al numero di fogli di lavoro che posso proteggere in una cartella di lavoro?**
-   - No, puoi applicare le impostazioni di protezione singolarmente a ogni foglio di lavoro, in base alle tue esigenze.
+**Qual è lo scopo principale della protezione del foglio di lavoro in Excel?**  
+La protezione del foglio di lavoro impedisce modifiche non autorizzate, garantendo l'integrità dei dati.
+
+**Come posso gestire in modo efficiente file Excel di grandi dimensioni con Aspose.Cells?**  
+Elabora i dati in blocchi gestibili e sfrutta il multithreading per ottenere prestazioni migliori.
+
+**Posso personalizzare la sicurezza della password quando proteggo un foglio di lavoro?**  
+Sì, le password complesse aumentano ulteriormente la sicurezza.
+
+**Cosa devo fare se riscontro degli errori durante il salvataggio di un file Excel?**  
+Assicurati che la directory di output sia corretta e accessibile. Verifica che Aspose.Cells supporti il formato di salvataggio desiderato per la tua versione di Excel.
+
+**Esiste un limite al numero di fogli di lavoro che posso proteggere in una cartella di lavoro?**  
+No, puoi applicare le impostazioni di protezione singolarmente a ogni foglio di lavoro, in base alle tue esigenze.
 
 ## Risorse
 - [Documentazione Java di Aspose.Cells](https://reference.aspose.com/cells/java/)

@@ -199,20 +199,20 @@ Bereit für die Implementierung dieser Lösungen? Probieren Sie es aus und sehen
 
 ## FAQ-Bereich
 
-1. **Wie erhalte ich eine temporäre Lizenz für Aspose.Cells?**
-   - Besuchen Sie die [Seite „Temporäre Lizenz“](https://purchase.aspose.com/temporary-license/) und folgen Sie den Anweisungen zur Bewerbung.
+**Wie erhalte ich eine temporäre Lizenz für Aspose.Cells?**  
+Besuchen Sie die [Seite „Temporäre Lizenz“](https://purchase.aspose.com/temporary-license/) und folgen Sie den Anweisungen zur Bewerbung.
 
-2. **Kann ich nur bestimmte Zeilen statt ganzer Spalten sperren?**
-   - Ja, verwenden `sheet.Cells.Rows[index].SetStyle(lockStyle);` um einzelne Zeilen zu sperren.
+**Kann ich nur bestimmte Zeilen statt ganzer Spalten sperren?**  
+Ja, verwenden `sheet.Cells.Rows[index].SetStyle(lockStyle);` um einzelne Zeilen zu sperren.
 
-3. **Was passiert, wenn ich versuche, ein bereits entsperrtes Handy zu entsperren?**
-   - Der Eingriff hat keine negativen Auswirkungen, er bestätigt lediglich den Zustand der Zelle.
+**Was passiert, wenn ich versuche, ein bereits entsperrtes Handy zu entsperren?**  
+Der Eingriff hat keine negativen Auswirkungen, er bestätigt lediglich den Zustand der Zelle.
 
-4. **Gibt es eine Begrenzung für die Anzahl der Zellen, die ich in einem Arbeitsblatt sperren kann?**
-   - Aspose.Cells legt keine bestimmten Beschränkungen fest, berücksichtigt jedoch die Auswirkungen auf die Leistung beim Sperren mehrerer Zellen.
+**Gibt es eine Begrenzung für die Anzahl der Zellen, die ich in einem Arbeitsblatt sperren kann?**  
+Aspose.Cells legt keine bestimmten Beschränkungen fest, berücksichtigt jedoch die Auswirkungen auf die Leistung beim Sperren mehrerer Zellen.
 
-5. **Kann ich Aspose.Cells in andere Programmiersprachen oder Plattformen integrieren?**
-   - Ja, Aspose.Cells ist für verschiedene Plattformen verfügbar, darunter Java, Python und mehr.
+**Kann ich Aspose.Cells in andere Programmiersprachen oder Plattformen integrieren?**  
+Ja, Aspose.Cells ist für verschiedene Plattformen verfügbar, darunter Java, Python und mehr.
 
 ## Ressourcen
 

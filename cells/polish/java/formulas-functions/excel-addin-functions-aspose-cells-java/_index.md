@@ -178,20 +178,20 @@ Poznaj więcej funkcji oferowanych przez Aspose.Cells lub zintegruj je z innymi 
 
 ## Sekcja FAQ
 
-1. **Jakie są wymagania wstępne, aby móc korzystać z Aspose.Cells?**
-   - Wymagane jest środowisko Java i podstawowa znajomość obsługi programu Excel.
+**Jakie są wymagania wstępne, aby móc korzystać z Aspose.Cells?**  
+Wymagane jest środowisko Java i podstawowa znajomość obsługi programu Excel.
 
-2. **Jak poradzić sobie z błędami podczas rejestrowania funkcji dodatku?**
-   - Sprawdź, czy ścieżka do pliku jest prawidłowa, a nazwy funkcji dokładnie odpowiadają tym w dodatku.
+**Jak poradzić sobie z błędami podczas rejestrowania funkcji dodatku?**  
+Sprawdź, czy ścieżka do pliku jest prawidłowa, a nazwy funkcji dokładnie odpowiadają tym w dodatku.
 
-3. **Czy mogę używać tej funkcji również w projektach .NET?**
-   - W tym samouczku skupimy się na pakiecie Aspose.Cells dla języka Java, jednak podobna funkcjonalność jest dostępna w pakiecie Aspose.Cells dla platformy .NET.
+**Czy mogę używać tej funkcji również w projektach .NET?**  
+W tym samouczku skupimy się na pakiecie Aspose.Cells dla języka Java, jednak podobna funkcjonalność jest dostępna w pakiecie Aspose.Cells dla platformy .NET.
 
-4. **Gdzie mogę znaleźć więcej przykładów wykorzystania funkcji programu Excel w języku Java?**
-   - Ten [Dokumentacja Aspose](https://reference.aspose.com/cells/java/) oferuje obszerne przewodniki i przykłady kodu.
+**Gdzie mogę znaleźć więcej przykładów wykorzystania funkcji programu Excel w języku Java?**  
+Ten [Dokumentacja Aspose](https://reference.aspose.com/cells/java/) oferuje obszerne przewodniki i przykłady kodu.
 
-5. **Co powinienem zrobić, jeśli funkcja nie wykonuje się zgodnie z oczekiwaniami?**
-   - Sprawdź dokładnie składnię formuły, upewnij się, że dodatek został poprawnie załadowany i zweryfikuj wszelkie możliwe zależności.
+**Co powinienem zrobić, jeśli funkcja nie wykonuje się zgodnie z oczekiwaniami?**  
+Sprawdź dokładnie składnię formuły, upewnij się, że dodatek został poprawnie załadowany i zweryfikuj wszelkie możliwe zależności.
 
 ## Zasoby
 

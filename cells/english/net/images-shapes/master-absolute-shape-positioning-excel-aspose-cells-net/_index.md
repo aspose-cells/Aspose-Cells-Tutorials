@@ -114,16 +114,21 @@ You've now mastered managing and displaying the absolute positioning of shapes w
 Ready to take your skills further? Implement these solutions in your next project and see the difference they make!
 
 ## FAQ Section
-1. **What is Aspose.Cells for .NET?**
-   - A comprehensive library for managing Excel files in .NET applications, offering a vast range of features including shape positioning.
-2. **Can I use Aspose.Cells with .NET Core?**
-   - Yes, Aspose.Cells supports both .NET Framework and .NET Core projects.
-3. **How can I adjust the position of multiple shapes at once?**
-   - Utilize loops to iterate through a collection of shapes within a worksheet for batch processing.
-4. **What are some common uses for shape positioning in Excel files?**
-   - Designing templates, customizing reports, and enhancing data visualizations.
-5. **Is there support available if I encounter issues?**
-   - Yes, Aspose offers detailed documentation and an active user forum for troubleshooting and tips.
+
+**What is Aspose.Cells for .NET?**  
+A comprehensive library for managing Excel files in .NET applications, offering a vast range of features including shape positioning.
+
+**Can I use Aspose.Cells with .NET Core?**  
+Yes, Aspose.Cells supports both .NET Framework and .NET Core projects.
+
+**How can I adjust the position of multiple shapes at once?**  
+Utilize loops to iterate through a collection of shapes within a worksheet for batch processing.
+
+**What are some common uses for shape positioning in Excel files?**  
+Designing templates, customizing reports, and enhancing data visualizations.
+
+**Is there support available if I encounter issues?**  
+Yes, Aspose offers detailed documentation and an active user forum for troubleshooting and tips.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/cells/net/)

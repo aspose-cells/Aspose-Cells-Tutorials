@@ -171,16 +171,20 @@ Klaar om je vaardigheden verder te ontwikkelen? Duik in de [Aspose.Cells-documen
 
 ## FAQ-sectie
 
-1. **Hoe stel ik een proefversie van Aspose.Cells Java in?**
-   - Downloaden van [Aspose gratis proefpagina](https://releases.aspose.com/cells/java/).
-2. **Kan ik specifieke pagina's opslaan als PDF met Aspose.Cells voor Java?**
-   - Ja, door de implementatie van de `IPageSavingCallback` interface.
-3. **Wat zijn veelvoorkomende problemen bij het opslaan van werkmappen als PDF?**
-   - Vaak zijn fouten in het bestandspad en licentiebeperkingen de boosdoeners.
-4. **Hoe werk ik met grote Excel-bestanden met Aspose.Cells?**
-   - Optimaliseer het geheugengebruik en configureer de JVM-instellingen dienovereenkomstig.
-5. **Waar kan ik ondersteuning krijgen voor Aspose.Cells Java?**
-   - Bezoek de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9) voor hulp.
+**Hoe stel ik een proefversie van Aspose.Cells Java in?**  
+Downloaden van [Aspose gratis proefpagina](https://releases.aspose.com/cells/java/).
+
+**Kan ik specifieke pagina's opslaan als PDF met Aspose.Cells voor Java?**  
+Ja, door de implementatie van de `IPageSavingCallback` interface.
+
+**Wat zijn veelvoorkomende problemen bij het opslaan van werkmappen als PDF?**  
+Vaak zijn fouten in het bestandspad en licentiebeperkingen de boosdoeners.
+
+**Hoe werk ik met grote Excel-bestanden met Aspose.Cells?**  
+Optimaliseer het geheugengebruik en configureer de JVM-instellingen dienovereenkomstig.
+
+**Waar kan ik ondersteuning krijgen voor Aspose.Cells Java?**  
+Bezoek de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9) voor hulp.
 
 ## Bronnen
 - **Documentatie:** Uitgebreide gids op [Aspose.Cells-documentatie](https://reference.aspose.com/cells/java)

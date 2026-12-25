@@ -163,16 +163,20 @@ Door deze handleiding te volgen, hebt u geleerd hoe u Excel-grafieken naar pdf's
 
 ## FAQ-sectie
 
-1. **Wat is de beste manier om grote Excel-bestanden te verwerken?**
-   - Maak gebruik van efficiënte geheugenbeheerpraktijken, zoals het op de juiste manier verwijderen van objecten en het optimaliseren van de logica voor gegevensverwerking.
-2. **Kan ik meerdere grafieken tegelijk converteren?**
-   - Ja, herhaal over alle grafieken in een werkblad met behulp van lussen en pas de `ToPdf` methode individueel.
-3. **Hoe ga ik om met uitzonderingen tijdens de conversie?**
-   - Implementeer try-catch-blokken om mogelijke fouten, zoals problemen met bestandstoegang of opmaakverschillen, te beheren.
-4. **Is Aspose.Cells compatibel met andere programmeertalen dan C#?**
-   - Ja, er zijn meerdere talen beschikbaar via de .NET- en Java-bibliotheken.
-5. **Wat als ik prestatieknelpunten tegenkom?**
-   - Maak een profiel van uw toepassing om langzame gedeelten te identificeren en optimaliseer deze door de bibliotheek bij te werken of het resourcegebruik aan te passen.
+**Wat is de beste manier om grote Excel-bestanden te verwerken?**  
+Maak gebruik van efficiënte geheugenbeheerpraktijken, zoals het op de juiste manier verwijderen van objecten en het optimaliseren van de logica voor gegevensverwerking.
+
+**Kan ik meerdere grafieken tegelijk converteren?**  
+Ja, herhaal over alle grafieken in een werkblad met behulp van lussen en pas de `ToPdf` methode individueel.
+
+**Hoe ga ik om met uitzonderingen tijdens de conversie?**  
+Implementeer try-catch-blokken om mogelijke fouten, zoals problemen met bestandstoegang of opmaakverschillen, te beheren.
+
+**Is Aspose.Cells compatibel met andere programmeertalen dan C#?**  
+Ja, er zijn meerdere talen beschikbaar via de .NET- en Java-bibliotheken.
+
+**Wat als ik prestatieknelpunten tegenkom?**  
+Maak een profiel van uw toepassing om langzame gedeelten te identificeren en optimaliseer deze door de bibliotheek bij te werken of het resourcegebruik aan te passen.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/cells/net/)

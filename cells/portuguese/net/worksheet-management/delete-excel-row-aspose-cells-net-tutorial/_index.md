@@ -158,28 +158,23 @@ Para explorar mais os recursos do Aspose.Cells, considere consultar sua extensa 
 
 ## Seção de perguntas frequentes
 
-1. **Como faço para excluir várias linhas de uma só vez?**
-   
-   Use o `DeleteRows` método, especificando o índice inicial e o número de linhas a serem excluídas:
-   ```csharp
+**Como faço para excluir várias linhas de uma só vez?**  
+Use o `DeleteRows` método, especificando o índice inicial e o número de linhas a serem excluídas:
+```csharp
    worksheet.Cells.DeleteRows(2, 3); // Exclui 3 linhas a partir do índice de linha 2
    ```
 
-2. **O Aspose.Cells pode manipular arquivos grandes do Excel com eficiência?**
-   
-   Sim, ele foi projetado para desempenho com técnicas eficientes de gerenciamento de memória.
+**O Aspose.Cells pode manipular arquivos grandes do Excel com eficiência?**  
+Sim, ele foi projetado para desempenho com técnicas eficientes de gerenciamento de memória.
 
-3. **Quais são as opções de licenciamento para o Aspose.Cells?**
-   
-   Você pode começar com um teste gratuito e comprar licenças de acordo com suas necessidades.
+**Quais são as opções de licenciamento para o Aspose.Cells?**  
+Você pode começar com um teste gratuito e comprar licenças de acordo com suas necessidades.
 
-4. **Há suporte disponível caso eu encontre problemas?**
-   
-   O [Fórum Aspose](https://forum.aspose.com/c/cells/9) é um excelente recurso de suporte e assistência comunitária.
+**Há suporte disponível caso eu encontre problemas?**  
+O [Fórum Aspose](https://forum.aspose.com/c/cells/9) é um excelente recurso de suporte e assistência comunitária.
 
-5. **Como formato células após excluir linhas?**
-   
-   Use o `Cells` propriedade para acessar e estilizar as células da sua planilha conforme necessário.
+**Como formato células após excluir linhas?**  
+Use o `Cells` propriedade para acessar e estilizar as células da sua planilha conforme necessário.
 
 ## Recursos
 

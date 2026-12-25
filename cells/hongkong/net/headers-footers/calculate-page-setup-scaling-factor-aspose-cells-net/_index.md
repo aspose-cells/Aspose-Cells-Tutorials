@@ -134,20 +134,20 @@ Console.WriteLine($"Scaling Factor: {strPageScale}");
 
 ## 常見問題部分
 
-1. **什麼是 Aspose.Cells for .NET？**
-   - 一個強大的函式庫，以程式設計方式管理 Excel 文件，使開發人員能夠在 .NET 應用程式中建立、操作和呈現工作表。
+**什麼是 Aspose.Cells for .NET？**  
+一個強大的函式庫，以程式設計方式管理 Excel 文件，使開發人員能夠在 .NET 應用程式中建立、操作和呈現工作表。
 
-2. **如何確保我的工作表完美地適合頁面？**
-   - 利用 `FitToPagesWide` 屬性以及縮放計算來適當調整內容。
+**如何確保我的工作表完美地適合頁面？**  
+利用 `FitToPagesWide` 屬性以及縮放計算來適當調整內容。
 
-3. **Aspose.Cells 能有效處理大型 Excel 檔案嗎？**
-   - 是的，它針對效能進行了最佳化，具有旨在有效管理資源密集型任務的功能。
+**Aspose.Cells 能有效處理大型 Excel 檔案嗎？**  
+是的，它針對效能進行了最佳化，具有旨在有效管理資源密集型任務的功能。
 
-4. **Aspose.Cells 有哪些授權選項？**
-   - 您可以從免費試用開始，然後根據需要升級到臨時或完整許可證。
+**Aspose.Cells 有哪些授權選項？**  
+您可以從免費試用開始，然後根據需要升級到臨時或完整許可證。
 
-5. **在哪裡可以找到更多有關 Aspose.Cells 的資源？**
-   - 訪問 [官方文檔](https://reference.aspose.com/cells/net/) 以獲得全面的指南和範例。
+**在哪裡可以找到更多有關 Aspose.Cells 的資源？**  
+訪問 [官方文檔](https://reference.aspose.com/cells/net/) 以獲得全面的指南和範例。
 
 ## 資源
 - **文件**：查看詳細指南 [Aspose 文檔](https://reference。aspose.com/cells/net/).

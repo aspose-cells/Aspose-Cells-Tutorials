@@ -208,20 +208,20 @@ Creare cartelle di lavoro Excel con grafici a torta utilizzando Aspose.Cells per
 
 ## Sezione FAQ
 
-1. **Come faccio a installare Aspose.Cells per .NET?**
-   - Utilizzare .NET CLI o Package Manager come descritto nella sezione di configurazione.
+**Come faccio a installare Aspose.Cells per .NET?**  
+Utilizzare .NET CLI o Package Manager come descritto nella sezione di configurazione.
 
-2. **Posso usare Aspose.Cells gratuitamente?**
-   - È disponibile una prova gratuita, ma per funzionalità estese e per uso commerciale è necessaria una licenza.
+**Posso usare Aspose.Cells gratuitamente?**  
+È disponibile una prova gratuita, ma per funzionalità estese e per uso commerciale è necessaria una licenza.
 
-3. **Quali tipi di grafici posso creare con Aspose.Cells?**
-   - Oltre ai grafici a torta, con Aspose.Cells puoi creare grafici a barre, a linee, a dispersione, ad area e altro ancora.
+**Quali tipi di grafici posso creare con Aspose.Cells?**  
+Oltre ai grafici a torta, con Aspose.Cells puoi creare grafici a barre, a linee, a dispersione, ad area e altro ancora.
 
-4. **Come posso gestire grandi set di dati in Excel con Aspose.Cells?**
-   - Utilizza le efficienti funzionalità di gestione dei dati della libreria per gestire ed elaborare in modo efficace grandi set di dati.
+**Come posso gestire grandi set di dati in Excel con Aspose.Cells?**  
+Utilizza le efficienti funzionalità di gestione dei dati della libreria per gestire ed elaborare in modo efficace grandi set di dati.
 
-5. **Aspose.Cells è compatibile con tutte le versioni di .NET?**
-   - Sì, è compatibile con un'ampia gamma di .NET Framework e versioni .NET Core.
+**Aspose.Cells è compatibile con tutte le versioni di .NET?**  
+Sì, è compatibile con un'ampia gamma di .NET Framework e versioni .NET Core.
 
 ## Consigli per le parole chiave
 - "Aspose.Cells per .NET"

@@ -182,20 +182,20 @@ Daha derine dalmaya hazır mısınız? Bu çözümleri bugün projelerinizde uyg
 
 ## SSS Bölümü
 
-1. **Java için Aspose.Cells ne için kullanılır?**
-   - Excel elektronik tablolarını programlı bir şekilde yönetmeye yarayan, dosyaları okuma, yazma ve dönüştürme gibi işlevler sunan bir kütüphanedir.
+**Java için Aspose.Cells ne için kullanılır?**  
+Excel elektronik tablolarını programlı bir şekilde yönetmeye yarayan, dosyaları okuma, yazma ve dönüştürme gibi işlevler sunan bir kütüphanedir.
 
-2. **HTML'e aktarırken tutarlı bir stilin nasıl sağlandığından emin olabilirim?**
-   - Kullanın `HtmlSaveOptions` Benzer kenarlık stilleri gibi belirli dışa aktarma ayarlarını yapılandırmak için sınıf.
+**HTML'e aktarırken tutarlı bir stilin nasıl sağlandığından emin olabilirim?**  
+Kullanın `HtmlSaveOptions` Benzer kenarlık stilleri gibi belirli dışa aktarma ayarlarını yapılandırmak için sınıf.
 
-3. **Aspose.Cells büyük Excel dosyalarını verimli bir şekilde yönetebilir mi?**
-   - Evet, performans için tasarlanmıştır, ancak çok büyük veri kümeleri için JVM bellek ayarlarını ayarlamanız gerekebilir.
+**Aspose.Cells büyük Excel dosyalarını verimli bir şekilde yönetebilir mi?**  
+Evet, performans için tasarlanmıştır, ancak çok büyük veri kümeleri için JVM bellek ayarlarını ayarlamanız gerekebilir.
 
-4. **Aspose.Cells for Java için lisans gerekli mi?**
-   - Ücretsiz deneme sürümü mevcut olup, Aspose'dan uzun süreli kullanım için geçici veya tam lisans alınabilir.
+**Aspose.Cells for Java için lisans gerekli mi?**  
+Ücretsiz deneme sürümü mevcut olup, Aspose'dan uzun süreli kullanım için geçici veya tam lisans alınabilir.
 
-5. **Java için Aspose.Cells hakkında daha fazla bilgiyi nerede bulabilirim?**
-   - Ziyaret edin [Aspose Belgeleri](https://reference.aspose.com/cells/java/) kapsamlı kılavuzlar ve API referansları için.
+**Java için Aspose.Cells hakkında daha fazla bilgiyi nerede bulabilirim?**  
+Ziyaret edin [Aspose Belgeleri](https://reference.aspose.com/cells/java/) kapsamlı kılavuzlar ve API referansları için.
 
 ## Kaynaklar
 - **Belgeleme**: Ayrıntılı kılavuzları keşfedin [Aspose'un Referans Sitesi](https://reference.aspose.com/cells/java/).

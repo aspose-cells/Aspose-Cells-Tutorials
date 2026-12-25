@@ -169,20 +169,20 @@ Bây giờ bạn đã khám phá cách đọc, sửa đổi và viết Bảng tr
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Cells dành cho Java là gì?**
-   - Một thư viện cho phép bạn làm việc với các tệp Excel trong Java, cho phép tạo, sửa đổi và chuyển đổi mà không cần cài đặt Microsoft Office.
+**Aspose.Cells dành cho Java là gì?**  
+Một thư viện cho phép bạn làm việc với các tệp Excel trong Java, cho phép tạo, sửa đổi và chuyển đổi mà không cần cài đặt Microsoft Office.
 
-2. **Làm thế nào để cài đặt Aspose.Cells cho Java bằng Maven?**
-   - Thêm sự phụ thuộc vào `pom.xml` như được hiển thị trong phần thiết lập ở trên.
+**Làm thế nào để cài đặt Aspose.Cells cho Java bằng Maven?**  
+Thêm sự phụ thuộc vào `pom.xml` như được hiển thị trong phần thiết lập ở trên.
 
-3. **Tôi có thể sửa đổi nhiều bảng truy vấn cùng một lúc không?**
-   - Có, bạn có thể lặp lại tất cả các Bảng truy vấn trong một bảng tính và áp dụng các thay đổi theo cách lập trình.
+**Tôi có thể sửa đổi nhiều bảng truy vấn cùng một lúc không?**  
+Có, bạn có thể lặp lại tất cả các Bảng truy vấn trong một bảng tính và áp dụng các thay đổi theo cách lập trình.
 
-4. **Một số vấn đề thường gặp khi sử dụng Aspose.Cells là gì?**
-   - Các vấn đề thường gặp bao gồm lỗi đường dẫn tệp hoặc vấn đề cấp phép. Đảm bảo đường dẫn chính xác và giấy phép được thiết lập đúng.
+**Một số vấn đề thường gặp khi sử dụng Aspose.Cells là gì?**  
+Các vấn đề thường gặp bao gồm lỗi đường dẫn tệp hoặc vấn đề cấp phép. Đảm bảo đường dẫn chính xác và giấy phép được thiết lập đúng.
 
-5. **Làm thế nào để tôi nhận được hỗ trợ cho Aspose.Cells?**
-   - Ghé thăm [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9) để đặt câu hỏi hoặc tìm kiếm các cuộc thảo luận hiện có.
+**Làm thế nào để tôi nhận được hỗ trợ cho Aspose.Cells?**  
+Ghé thăm [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9) để đặt câu hỏi hoặc tìm kiếm các cuộc thảo luận hiện có.
 
 ## Tài nguyên
 - **Tài liệu:** Khám phá hướng dẫn chi tiết tại [Tài liệu về Aspose Cells](https://reference.aspose.com/cells/java/)

@@ -147,16 +147,21 @@ Bạn đã học cách chèn hình ảnh được liên kết từ địa chỉ 
 Sẵn sàng tiến xa hơn? Triển khai các giải pháp này vào dự án của bạn ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp
-1. **Hình ảnh liên kết trong Excel là gì?**
-   - Hình ảnh được liên kết sẽ hiển thị hình ảnh được lưu trữ bên ngoài tệp Excel, tự động cập nhật nếu hình ảnh bên ngoài thay đổi.
-2. **Tôi có thể sử dụng định dạng hình ảnh khác ngoài JPEG và GIF không?**
-   - Có, Aspose.Cells hỗ trợ nhiều định dạng hình ảnh bao gồm PNG và BMP.
-3. **Làm thế nào để đảm bảo sổ làm việc của tôi an toàn khi sử dụng liên kết ngoài?**
-   - Xác thực URL và sử dụng các nguồn đáng tin cậy để ngăn ngừa rủi ro bảo mật.
-4. **Tôi phải làm gì nếu hình ảnh được liên kết không tải được?**
-   - Kiểm tra kết nối mạng, tính hợp lệ của URL và khả năng tương thích của phiên bản Aspose.Cells.
-5. **Phương pháp này có thể tự động hóa cho các tập dữ liệu lớn không?**
-   - Có, bạn có thể tự động chèn hình ảnh bằng cách sử dụng vòng lặp hoặc xử lý hàng loạt trong Java.
+
+**Hình ảnh liên kết trong Excel là gì?**  
+Hình ảnh được liên kết sẽ hiển thị hình ảnh được lưu trữ bên ngoài tệp Excel, tự động cập nhật nếu hình ảnh bên ngoài thay đổi.
+
+**Tôi có thể sử dụng định dạng hình ảnh khác ngoài JPEG và GIF không?**  
+Có, Aspose.Cells hỗ trợ nhiều định dạng hình ảnh bao gồm PNG và BMP.
+
+**Làm thế nào để đảm bảo sổ làm việc của tôi an toàn khi sử dụng liên kết ngoài?**  
+Xác thực URL và sử dụng các nguồn đáng tin cậy để ngăn ngừa rủi ro bảo mật.
+
+**Tôi phải làm gì nếu hình ảnh được liên kết không tải được?**  
+Kiểm tra kết nối mạng, tính hợp lệ của URL và khả năng tương thích của phiên bản Aspose.Cells.
+
+**Phương pháp này có thể tự động hóa cho các tập dữ liệu lớn không?**  
+Có, bạn có thể tự động chèn hình ảnh bằng cách sử dụng vòng lặp hoặc xử lý hàng loạt trong Java.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/java/)

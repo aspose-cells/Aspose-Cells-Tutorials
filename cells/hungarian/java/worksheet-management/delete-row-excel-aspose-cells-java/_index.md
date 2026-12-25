@@ -136,16 +136,20 @@ Az Aspose.Cells for Java képességeinek további felfedezéséhez érdemes lehe
 
 ## GYIK szekció
 
-1. **Hogyan telepíthetem az Aspose.Cells-t Java-hoz?**
-   - Használja a Maven/Gradle függőségkezelést a beállítási részben leírtak szerint.
-2. **Törölhetek egyszerre több sort?**
-   - Igen, magasabb érték megadásával `totalRows` paraméter a `deleteRows()` módszer.
-3. **Mi a beállítás hatása? `updateReference` hamisnak lenni?**
-   - A cellahivatkozások nem frissülnek; ez hibás képletekhez vezethet, ha nem kezelik őket körültekintően.
-4. **Hogyan kezeljem a kivételeket fájlműveletek során?**
-   - A try-catch blokkok segítségével kezelheti a fájlbetöltési/mentési folyamatok során esetlegesen előforduló hibákat.
-5. **Alkalmas az Aspose.Cells for Java nagyméretű Excel fájlokhoz?**
-   - Igen, megfelelő memóriakezeléssel és teljesítménybeli megfontolásokkal.
+**Hogyan telepíthetem az Aspose.Cells-t Java-hoz?**  
+Használja a Maven/Gradle függőségkezelést a beállítási részben leírtak szerint.
+
+**Törölhetek egyszerre több sort?**  
+Igen, magasabb érték megadásával `totalRows` paraméter a `deleteRows()` módszer.
+
+**Mi a beállítás hatása? `updateReference` hamisnak lenni?**  
+A cellahivatkozások nem frissülnek; ez hibás képletekhez vezethet, ha nem kezelik őket körültekintően.
+
+**Hogyan kezeljem a kivételeket fájlműveletek során?**  
+A try-catch blokkok segítségével kezelheti a fájlbetöltési/mentési folyamatok során esetlegesen előforduló hibákat.
+
+**Alkalmas az Aspose.Cells for Java nagyméretű Excel fájlokhoz?**  
+Igen, megfelelő memóriakezeléssel és teljesítménybeli megfontolásokkal.
 
 ## Erőforrás
 - [Aspose.Cells Java-dokumentációhoz](https://reference.aspose.com/cells/java/)

@@ -130,20 +130,21 @@ workbook.Save(dataDir + "output.xls");
 準備好付諸實踐了嗎？試試一下，看看它如何改變基於 Excel 的應用程式！
 
 ## 常見問題部分（H2）
-1. **什麼是 Aspose.Cells for .NET？**
-   - 允許在 .NET 應用程式中操作 Excel 檔案的程式庫，提供資料透視表格式化等功能。
 
-2. **如何開始免費試用 Aspose.Cells？**
-   - 訪問 [免費試用頁面](https://releases.aspose.com/cells/net/) 下載並開始嘗試使用 Aspose.Cells。
+**什麼是 Aspose.Cells for .NET？**  
+允許在 .NET 應用程式中操作 Excel 檔案的程式庫，提供資料透視表格式化等功能。
 
-3. **我可以使用 Aspose.Cells 格式化 Excel 中的其他元素嗎？**
-   - 是的，您可以格式化工作表、儲存格、圖表等，從而對 Excel 文件進行廣泛的控制。
+**如何開始免費試用 Aspose.Cells？**  
+訪問 [免費試用頁面](https://releases.aspose.com/cells/net/) 下載並開始嘗試使用 Aspose.Cells。
 
-4. **格式化資料透視表時有哪些常見的陷阱？**
-   - 確保樣式不與現有格式衝突；始終儲存變更以保留格式。
+**我可以使用 Aspose.Cells 格式化 Excel 中的其他元素嗎？**  
+是的，您可以格式化工作表、儲存格、圖表等，從而對 Excel 文件進行廣泛的控制。
 
-5. **Aspose.Cells 是否與所有版本的 .NET 相容？**
-   - Aspose.Cells 同時支援 .NET Framework 和 .NET Core，確保各種環境的兼容性。
+**格式化資料透視表時有哪些常見的陷阱？**  
+確保樣式不與現有格式衝突；始終儲存變更以保留格式。
+
+**Aspose.Cells 是否與所有版本的 .NET 相容？**  
+Aspose.Cells 同時支援 .NET Framework 和 .NET Core，確保各種環境的兼容性。
 
 ## 資源
 - [Aspose.Cells for .NET文檔](https://reference.aspose.com/cells/net/)

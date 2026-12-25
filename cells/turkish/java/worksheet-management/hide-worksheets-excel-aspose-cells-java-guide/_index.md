@@ -120,16 +120,21 @@ Artık Aspose.Cells Java kullanarak Excel dosyalarındaki çalışma sayfaların
 - Daha fazla potansiyeli açığa çıkarmak için Aspose.Cells belgelerini inceleyin.
 
 ## SSS Bölümü
-1. **Java için Aspose.Cells'i nasıl yüklerim?**
-   - Bağımlılıkları eklemek için Maven veya Gradle kullanın veya JAR dosyasını şu adresten indirin: [Aspose İndirmeleri](https://releases.aspose.com/cells/java/).
-2. **Birden fazla çalışma sayfasını aynı anda gizleyebilir miyim?**
-   - Evet, döngüden geç `WorksheetCollection` ve uygula `setVisible(false)` her birine.
-3. **Çalışma kitabımı hangi formatlarda kaydedebilirim?**
-   - Aspose.Cells, XLSX, PDF, CSV gibi çeşitli formatları destekler.
-4. **Tüm özellikler için lisansa ihtiyacım var mı?**
-   - Ücretsiz deneme veya geçici lisans çoğu işlevselliğe erişim sağlar; ancak bazı gelişmiş özellikler için ücretli lisans gerekir.
-5. **Çalışma kitabı yüklemeyle ilgili sorunları nasıl giderebilirim?**
-   - Dosya yolunun doğru ve erişilebilir olduğundan emin olun. Sisteminizde okuma izinlerini kontrol edin.
+
+**Java için Aspose.Cells'i nasıl yüklerim?**  
+Bağımlılıkları eklemek için Maven veya Gradle kullanın veya JAR dosyasını şu adresten indirin: [Aspose İndirmeleri](https://releases.aspose.com/cells/java/).
+
+**Birden fazla çalışma sayfasını aynı anda gizleyebilir miyim?**  
+Evet, döngüden geç `WorksheetCollection` ve uygula `setVisible(false)` her birine.
+
+**Çalışma kitabımı hangi formatlarda kaydedebilirim?**  
+Aspose.Cells, XLSX, PDF, CSV gibi çeşitli formatları destekler.
+
+**Tüm özellikler için lisansa ihtiyacım var mı?**  
+Ücretsiz deneme veya geçici lisans çoğu işlevselliğe erişim sağlar; ancak bazı gelişmiş özellikler için ücretli lisans gerekir.
+
+**Çalışma kitabı yüklemeyle ilgili sorunları nasıl giderebilirim?**  
+Dosya yolunun doğru ve erişilebilir olduğundan emin olun. Sisteminizde okuma izinlerini kontrol edin.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/java/)

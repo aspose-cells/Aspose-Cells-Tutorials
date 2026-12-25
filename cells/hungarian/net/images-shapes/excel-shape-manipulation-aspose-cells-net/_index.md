@@ -145,20 +145,20 @@ Készen állsz arra, hogy átvedd az irányítást az Excel-dokumentumaid vizuá
 
 ## GYIK szekció (H2)
 
-1. **Mi az Aspose.Cells .NET-hez?**
-   - Ez egy hatékony könyvtár Excel-fájlok programozott kezeléséhez és manipulálásához C# használatával.
-   
-2. **Hogyan tudom egyszerre több alakzat Z sorrendjét megváltoztatni?**
-   - Iterálja át az alakzatgyűjteményét, és alkalmazza `ToFrontOrBack()` egyénileg mindegyikhez.
+**Mi az Aspose.Cells .NET-hez?**  
+Ez egy hatékony könyvtár Excel-fájlok programozott kezeléséhez és manipulálásához C# használatával.
 
-3. **Használhatom az Aspose.Cells for .NET-et más programozási nyelvekkel?**
-   - Igen, számos platformot támogat, beleértve a Java-t, a Python-t és egyebeket.
+**Hogyan tudom egyszerre több alakzat Z sorrendjét megváltoztatni?**  
+Iterálja át az alakzatgyűjteményét, és alkalmazza `ToFrontOrBack()` egyénileg mindegyikhez.
 
-4. **Mi van, ha a módosításaim nem jelennek meg a fájl mentése után?**
-   - Ellenőrizd kétszer, hogy a megfelelő alakzatokat éred-e el és módosítod-e.
+**Használhatom az Aspose.Cells for .NET-et más programozási nyelvekkel?**  
+Igen, számos platformot támogat, beleértve a Java-t, a Python-t és egyebeket.
 
-5. **Hogyan szerezhetek ideiglenes engedélyt hosszabbított tesztelésre?**
-   - Látogatás [Az Aspose ideiglenes engedély oldala](https://purchase.aspose.com/temporary-license/) hogy kérjen egyet.
+**Mi van, ha a módosításaim nem jelennek meg a fájl mentése után?**  
+Ellenőrizd kétszer, hogy a megfelelő alakzatokat éred-e el és módosítod-e.
+
+**Hogyan szerezhetek ideiglenes engedélyt hosszabbított tesztelésre?**  
+Látogatás [Az Aspose ideiglenes engedély oldala](https://purchase.aspose.com/temporary-license/) hogy kérjen egyet.
 
 ## Erőforrás
 

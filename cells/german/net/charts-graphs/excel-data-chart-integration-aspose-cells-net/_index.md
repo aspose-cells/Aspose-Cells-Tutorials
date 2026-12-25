@@ -178,20 +178,20 @@ Erwägen Sie eine weitere Erkundung, indem Sie sich mit erweiterten Funktionen b
 
 ## FAQ-Bereich
 
-1. **Wie installiere ich Aspose.Cells für .NET?**
-   - Verwenden Sie die .NET-CLI oder den Paket-Manager, wie im Setup-Abschnitt gezeigt.
-   
-2. **Kann ich eine kostenlose Testversion von Aspose.Cells nutzen?**
-   - Ja, laden Sie es herunter und erkunden Sie seine Funktionen ohne Einschränkungen.
+**Wie installiere ich Aspose.Cells für .NET?**  
+Verwenden Sie die .NET-CLI oder den Paket-Manager, wie im Setup-Abschnitt gezeigt.
 
-3. **Welche Diagrammtypen kann ich mit Aspose.Cells erstellen?**
-   - Neben Säulendiagrammen können Sie mit der ChartType-Aufzählung auch Linien-, Kreis-, Streudiagramme und mehr erstellen.
-   
-4. **Wie verarbeite ich große Datensätze in Excel effizient mit Aspose.Cells?**
-   - Optimieren Sie, indem Sie nur geänderte Zellen aktualisieren und Stapelverarbeitungsvorgänge nutzen.
+**Kann ich eine kostenlose Testversion von Aspose.Cells nutzen?**  
+Ja, laden Sie es herunter und erkunden Sie seine Funktionen ohne Einschränkungen.
 
-5. **Was passiert, wenn beim Speichern meiner Arbeitsmappe Fehler auftreten?**
-   - Stellen Sie sicher, dass Ihr Dateipfad korrekt ist und dass Sie über Schreibberechtigungen für das angegebene Verzeichnis verfügen.
+**Welche Diagrammtypen kann ich mit Aspose.Cells erstellen?**  
+Neben Säulendiagrammen können Sie mit der ChartType-Aufzählung auch Linien-, Kreis-, Streudiagramme und mehr erstellen.
+
+**Wie verarbeite ich große Datensätze in Excel effizient mit Aspose.Cells?**  
+Optimieren Sie, indem Sie nur geänderte Zellen aktualisieren und Stapelverarbeitungsvorgänge nutzen.
+
+**Was passiert, wenn beim Speichern meiner Arbeitsmappe Fehler auftreten?**  
+Stellen Sie sicher, dass Ihr Dateipfad korrekt ist und dass Sie über Schreibberechtigungen für das angegebene Verzeichnis verfügen.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/cells/net/)

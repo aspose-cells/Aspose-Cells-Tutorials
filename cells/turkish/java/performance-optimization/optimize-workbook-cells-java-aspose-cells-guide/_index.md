@@ -172,20 +172,20 @@ Keşfetmeye devam etmek için Aspose.Cells'i diğer sistemlerle entegre etmeyi v
 
 ## SSS Bölümü
 
-1. **Aspose.Cells ile büyük çalışma kitaplarını nasıl yönetebilirim?**
-   - Verileri parçalar halinde işlemek için akış API'lerini kullanın ve bellek kullanımını azaltın.
+**Aspose.Cells ile büyük çalışma kitaplarını nasıl yönetebilirim?**  
+Verileri parçalar halinde işlemek için akış API'lerini kullanın ve bellek kullanımını azaltın.
 
-2. **Performansı etkilemeden hücreleri biçimlendirebilir miyim?**
-   - Evet, toplu güncellemeler, birden fazla hücreyi biçimlendirirken performans üzerindeki etkiyi en aza indirebilir.
+**Performansı etkilemeden hücreleri biçimlendirebilir miyim?**  
+Evet, toplu güncellemeler, birden fazla hücreyi biçimlendirirken performans üzerindeki etkiyi en aza indirebilir.
 
-3. **Çalışma kitabım düzgün şekilde kaydedilmezse ne yapmalıyım?**
-   - Hedef dizininiz için yazma izinlerine sahip olduğunuzdan emin olun ve kaydetme sırasında herhangi bir istisna oluşup oluşmadığını kontrol edin.
+**Çalışma kitabım düzgün şekilde kaydedilmezse ne yapmalıyım?**  
+Hedef dizininiz için yazma izinlerine sahip olduğunuzdan emin olun ve kaydetme sırasında herhangi bir istisna oluşup oluşmadığını kontrol edin.
 
-4. **Aspose.Cells'i tam lisans olmadan kullanmak mümkün müdür?**
-   - Evet, kütüphaneyi geçici veya deneme lisansı ile test amaçlı kullanabilirsiniz.
+**Aspose.Cells'i tam lisans olmadan kullanmak mümkün müdür?**  
+Evet, kütüphaneyi geçici veya deneme lisansı ile test amaçlı kullanabilirsiniz.
 
-5. **Aspose.Cells'i Spring Boot gibi Java çerçeveleriyle nasıl entegre edebilirim?**
-   - Aspose.Cells'i projenize dahil etmek ve bağımlılıkları etkili bir şekilde yönetmek için Maven veya Gradle gibi bağımlılık yönetimi araçlarını kullanın.
+**Aspose.Cells'i Spring Boot gibi Java çerçeveleriyle nasıl entegre edebilirim?**  
+Aspose.Cells'i projenize dahil etmek ve bağımlılıkları etkili bir şekilde yönetmek için Maven veya Gradle gibi bağımlılık yönetimi araçlarını kullanın.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/java/)

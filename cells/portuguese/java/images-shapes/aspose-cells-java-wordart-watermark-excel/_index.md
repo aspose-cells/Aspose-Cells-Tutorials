@@ -209,16 +209,20 @@ Explore outros recursos do Aspose.Cells integrando-o a outros sistemas ou automa
 
 ## Seção de perguntas frequentes
 
-1. **Qual é a melhor maneira de aplicar marcas d'água em várias planilhas?**
-   - Percorra cada planilha usando um loop, aplicando a marca d'água de forma semelhante à demonstrada.
-2. **Posso alterar o estilo ou o tamanho da fonte no WordArt?**
-   - Sim, ajuste os parâmetros em `addTextEffect` para fontes e tamanhos personalizados.
-3. **Como lidar com exceções ao salvar arquivos?**
-   - Use blocos try-catch para gerenciar potenciais erros de E/S de arquivo durante operações de salvamento.
-4. **É possível usar marcas d'água sem limitações de avaliação?**
-   - Sim, aplique uma licença válida, conforme discutido na seção de configuração.
-5. **Onde posso encontrar mais exemplos de recursos do Aspose.Cells?**
-   - Visita [Documentação da Aspose](https://reference.aspose.com/cells/java/) para guias abrangentes e referências de API.
+**Qual é a melhor maneira de aplicar marcas d'água em várias planilhas?**  
+Percorra cada planilha usando um loop, aplicando a marca d'água de forma semelhante à demonstrada.
+
+**Posso alterar o estilo ou o tamanho da fonte no WordArt?**  
+Sim, ajuste os parâmetros em `addTextEffect` para fontes e tamanhos personalizados.
+
+**Como lidar com exceções ao salvar arquivos?**  
+Use blocos try-catch para gerenciar potenciais erros de E/S de arquivo durante operações de salvamento.
+
+**É possível usar marcas d'água sem limitações de avaliação?**  
+Sim, aplique uma licença válida, conforme discutido na seção de configuração.
+
+**Onde posso encontrar mais exemplos de recursos do Aspose.Cells?**  
+Visita [Documentação da Aspose](https://reference.aspose.com/cells/java/) para guias abrangentes e referências de API.
 
 ## Recursos
 

@@ -146,20 +146,20 @@ Opanowałeś już podstawy obsługi plików ODS za pomocą Aspose.Cells dla .NET
 
 ## Sekcja FAQ
 
-1. **Jak zainstalować Aspose.Cells w różnych środowiskach IDE?**
-   Aby dodać pakiet, możesz użyć interfejsu wiersza poleceń .NET CLI lub konsoli Menedżera pakietów w programie Visual Studio.
+**Jak zainstalować Aspose.Cells w różnych środowiskach IDE?**  
+Aby dodać pakiet, możesz użyć interfejsu wiersza poleceń .NET CLI lub konsoli Menedżera pakietów w programie Visual Studio.
 
-2. **Czy mogę umieścić wiele wykresów w jednym pliku ODS?**
-   Tak, powtórz `worksheet.Charts` aby uzyskać dostęp do wszystkich dostępnych wykresów.
+**Czy mogę umieścić wiele wykresów w jednym pliku ODS?**  
+Tak, powtórz `worksheet.Charts` aby uzyskać dostęp do wszystkich dostępnych wykresów.
 
-3. **Co się stanie, jeśli indeks wykresu będzie poza zakresem?**
-   Zostanie rzucony wyjątek. Upewnij się, że indeksy mieszczą się w granicach kolekcji.
+**Co się stanie, jeśli indeks wykresu będzie poza zakresem?**  
+Zostanie rzucony wyjątek. Upewnij się, że indeksy mieszczą się w granicach kolekcji.
 
-4. **Jak zarządzać dużymi plikami za pomocą Aspose.Cells?**
-   Zoptymalizuj, ładując tylko niezbędne części i szybko pozbywając się obiektów.
+**Jak zarządzać dużymi plikami za pomocą Aspose.Cells?**  
+Zoptymalizuj, ładując tylko niezbędne części i szybko pozbywając się obiektów.
 
-5. **Czy istnieje sposób na obsługę wyjątków podczas przetwarzania wykresów?**
-   Zaimplementuj w kodzie bloki try-catch, aby zapewnić niezawodną obsługę błędów.
+**Czy istnieje sposób na obsługę wyjątków podczas przetwarzania wykresów?**  
+Zaimplementuj w kodzie bloki try-catch, aby zapewnić niezawodną obsługę błędów.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/)

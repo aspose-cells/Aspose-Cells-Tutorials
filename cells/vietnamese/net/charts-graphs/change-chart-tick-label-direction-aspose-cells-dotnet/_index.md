@@ -150,20 +150,20 @@ Trong suốt hướng dẫn này, bạn đã học cách thay đổi hướng nh
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Cells dành cho .NET là gì?**
-   - Đây là một thư viện mạnh mẽ được sử dụng để thao tác bảng tính, bao gồm cả biểu đồ.
+**Aspose.Cells dành cho .NET là gì?**  
+Đây là một thư viện mạnh mẽ được sử dụng để thao tác bảng tính, bao gồm cả biểu đồ.
 
-2. **Tôi có thể thay đổi nhãn tích trên nhiều biểu đồ cùng một lúc không?**
-   - Có, hãy lặp qua bộ sưu tập biểu đồ trong bảng tính của bạn để áp dụng các thay đổi trên tất cả các biểu đồ.
+**Tôi có thể thay đổi nhãn tích trên nhiều biểu đồ cùng một lúc không?**  
+Có, hãy lặp qua bộ sưu tập biểu đồ trong bảng tính của bạn để áp dụng các thay đổi trên tất cả các biểu đồ.
 
-3. **Tôi có cần giấy phép để sử dụng Aspose.Cells cho mục đích thương mại không?**
-   - Cần phải mua hoặc cấp phép tạm thời cho các ứng dụng thương mại vượt quá giới hạn dùng thử.
+**Tôi có cần giấy phép để sử dụng Aspose.Cells cho mục đích thương mại không?**  
+Cần phải mua hoặc cấp phép tạm thời cho các ứng dụng thương mại vượt quá giới hạn dùng thử.
 
-4. **Tôi có thể khắc phục sự cố liên quan đến thao tác biểu đồ như thế nào?**
-   - Đảm bảo rằng bạn đã thiết lập đúng chỉ mục biểu đồ và đường dẫn, đồng thời tham khảo tài liệu để biết các tham số phương pháp.
+**Tôi có thể khắc phục sự cố liên quan đến thao tác biểu đồ như thế nào?**  
+Đảm bảo rằng bạn đã thiết lập đúng chỉ mục biểu đồ và đường dẫn, đồng thời tham khảo tài liệu để biết các tham số phương pháp.
 
-5. **Aspose.Cells có thể xử lý tập dữ liệu lớn một cách hiệu quả không?**
-   - Có, nó được tối ưu hóa để tăng hiệu suất nhưng hãy cân nhắc xử lý dữ liệu thành từng phần có thể quản lý được để có kết quả tốt nhất.
+**Aspose.Cells có thể xử lý tập dữ liệu lớn một cách hiệu quả không?**  
+Có, nó được tối ưu hóa để tăng hiệu suất nhưng hãy cân nhắc xử lý dữ liệu thành từng phần có thể quản lý được để có kết quả tốt nhất.
 
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

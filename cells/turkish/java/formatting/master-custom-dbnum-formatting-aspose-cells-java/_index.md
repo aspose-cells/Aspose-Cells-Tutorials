@@ -152,16 +152,21 @@ Artık Aspose.Cells kullanarak Java'da özel Decimal Sayı biçimlendirmesini uy
 Bir sonraki adımı atmaya hazır mısınız? Bu özellikleri projelerinize uygulamaya çalışın ve veri işlemeyi nasıl iyileştirdiklerini görün!
 
 ## SSS Bölümü
-1. **Java için Aspose.Cells ne için kullanılır?**
-   - Excel dosyalarını yönetmek için güçlü bir kütüphanedir ve karmaşık biçimlendirme ve düzenlemeleri doğrudan Java uygulamalarından yapmanıza olanak tanır.
-2. **Aspose.Cells kullanarak sayı biçimlerini nasıl özelleştirebilirim?**
-   - Kullanın `setCustom` Hücre stilleri üzerinde belirli Excel benzeri biçimlendirme desenlerini uygulama yöntemi.
-3. **Aspose.Cells ile biçimlendirilmiş verileri PDF formatında kaydedebilir miyim?**
-   - Evet, çalışma kitabını kaydederek `SaveFormat.PDF`.
-4. **Aspose.Cells kullanırken karşılaşılan yaygın sorunlar nelerdir?**
-   - Yaygın sorunlar arasında bağımlılık yanlış yapılandırması ve özel formatlarda yanlış sözdizimi yer alır.
-5. **Aspose.Cells hakkında daha fazla bilgiyi nerede bulabilirim?**
-   - Ziyaret edin [Aspose Belgeleri](https://reference.aspose.com/cells/java/) kapsamlı kılavuzlar ve API referansları için.
+
+**Java için Aspose.Cells ne için kullanılır?**  
+Excel dosyalarını yönetmek için güçlü bir kütüphanedir ve karmaşık biçimlendirme ve düzenlemeleri doğrudan Java uygulamalarından yapmanıza olanak tanır.
+
+**Aspose.Cells kullanarak sayı biçimlerini nasıl özelleştirebilirim?**  
+Kullanın `setCustom` Hücre stilleri üzerinde belirli Excel benzeri biçimlendirme desenlerini uygulama yöntemi.
+
+**Aspose.Cells ile biçimlendirilmiş verileri PDF formatında kaydedebilir miyim?**  
+Evet, çalışma kitabını kaydederek `SaveFormat.PDF`.
+
+**Aspose.Cells kullanırken karşılaşılan yaygın sorunlar nelerdir?**  
+Yaygın sorunlar arasında bağımlılık yanlış yapılandırması ve özel formatlarda yanlış sözdizimi yer alır.
+
+**Aspose.Cells hakkında daha fazla bilgiyi nerede bulabilirim?**  
+Ziyaret edin [Aspose Belgeleri](https://reference.aspose.com/cells/java/) kapsamlı kılavuzlar ve API referansları için.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/cells/java/)

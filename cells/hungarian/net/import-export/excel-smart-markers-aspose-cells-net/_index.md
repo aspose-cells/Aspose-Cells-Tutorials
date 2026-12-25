@@ -152,20 +152,20 @@ Készen állsz az Excel-feladataid automatizálására? Implementáld az Aspose.
 
 ## GYIK szekció
 
-1. **Mi az előnye az Aspose.Cells .NET-hez való használatának?**
-   - Automatizálja az Excel-műveleteket, csökkenti a manuális munkaterhelést, és robusztus adatkezelési képességeket biztosít.
+**Mi az előnye az Aspose.Cells .NET-hez való használatának?**  
+Automatizálja az Excel-műveleteket, csökkenti a manuális munkaterhelést, és robusztus adatkezelési képességeket biztosít.
 
-2. **Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells segítségével?**
-   - Használja ki a memóriakezelési funkciókat és optimalizálja az adatforrásokat a nagy mennyiségű adat hatékony feldolgozásához.
+**Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells segítségével?**  
+Használja ki a memóriakezelési funkciókat és optimalizálja az adatforrásokat a nagy mennyiségű adat hatékony feldolgozásához.
 
-3. **Integrálható-e az Aspose.Cells más alkalmazásokkal?**
-   - Igen, integrálható .NET alkalmazásokba, vagy adatbázisokkal és CRM-rendszerekkel együtt használható a zökkenőmentes adatáramlás érdekében.
+**Integrálható-e az Aspose.Cells más alkalmazásokkal?**  
+Igen, integrálható .NET alkalmazásokba, vagy adatbázisokkal és CRM-rendszerekkel együtt használható a zökkenőmentes adatáramlás érdekében.
 
-4. **Milyen támogatás érhető el, ha problémákba ütközöm?**
-   - Hozzáférés közösségi fórumokhoz, részletes dokumentációhoz és közvetlen támogatási lehetőségekhez az Aspose weboldalán keresztül.
+**Milyen támogatás érhető el, ha problémákba ütközöm?**  
+Hozzáférés közösségi fórumokhoz, részletes dokumentációhoz és közvetlen támogatási lehetőségekhez az Aspose weboldalán keresztül.
 
-5. **Van-e költsége az Aspose.Cells használatának?**
-   - Ingyenes próbaverzió érhető el, igény szerint ideiglenes vagy teljes licencek választásával.
+**Van-e költsége az Aspose.Cells használatának?**  
+Ingyenes próbaverzió érhető el, igény szerint ideiglenes vagy teljes licencek választásával.
 
 ## Erőforrás
 

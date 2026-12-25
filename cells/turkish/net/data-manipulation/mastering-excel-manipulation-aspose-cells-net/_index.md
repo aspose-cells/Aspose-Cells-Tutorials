@@ -172,20 +172,20 @@ Artık Aspose.Cells for .NET kullanarak Excel manipülasyonunu otomatikleştirme
 
 ## SSS Bölümü
 
-1. **Aspose.Cells'i nasıl kurarım?**
-   - Yukarıda verilen .NET CLI veya Paket Yöneticisi komutlarını kullanın.
+**Aspose.Cells'i nasıl kurarım?**  
+Yukarıda verilen .NET CLI veya Paket Yöneticisi komutlarını kullanın.
 
-2. **Aspose.Cells'i lisans olmadan ticari amaçlarla kullanabilir miyim?**
-   - Ücretsiz deneme süresinden sonra ticari kullanım için geçici lisans gerekmektedir.
+**Aspose.Cells'i lisans olmadan ticari amaçlarla kullanabilir miyim?**  
+Ücretsiz deneme süresinden sonra ticari kullanım için geçici lisans gerekmektedir.
 
-3. **Çalışma kitaplarını yüklemede karşılaşılan yaygın sorunlar nelerdir?**
-   - Dosya yollarının doğru olduğundan ve uygulama ortamınızdan erişilebilir olduğundan emin olun.
+**Çalışma kitaplarını yüklemede karşılaşılan yaygın sorunlar nelerdir?**  
+Dosya yollarının doğru olduğundan ve uygulama ortamınızdan erişilebilir olduğundan emin olun.
 
-4. **Koşullu biçimlendirme sonuçlarını resim olarak nasıl kaydedebilirim?**
-   - Kullanın `ConditionalFormattingIcon` simge setlerini çıkarmak ve kaydetmek için sınıf.
+**Koşullu biçimlendirme sonuçlarını resim olarak nasıl kaydedebilirim?**  
+Kullanın `ConditionalFormattingIcon` simge setlerini çıkarmak ve kaydetmek için sınıf.
 
-5. **Aspose.Cells'in daha gelişmiş özelliklerini nerede bulabilirim?**
-   - Keşfedin [Aspose.Cells belgeleri](https://reference.aspose.com/cells/net/) Ayrıntılı kılavuzlar ve örnekler için.
+**Aspose.Cells'in daha gelişmiş özelliklerini nerede bulabilirim?**  
+Keşfedin [Aspose.Cells belgeleri](https://reference.aspose.com/cells/net/) Ayrıntılı kılavuzlar ve örnekler için.
 
 ## Kaynaklar
 

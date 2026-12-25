@@ -172,16 +172,20 @@ wb.save(outDir + "/outputRotateTextWithShapeInsideWorksheet.xlsx");
 
 ## FAQ 섹션
 
-1. **Java용 Aspose.Cells를 어떻게 설치하나요?**
-   - 설정 섹션에 표시된 대로 Maven이나 Gradle을 통해 설치합니다.
-2. **이 방법을 이전 Excel 형식에도 사용할 수 있나요?**
-   - 네, Aspose.Cells는 XLS, XLSX 등 다양한 파일 형식을 지원합니다.
-3. **텍스트 회전을 조정한 후 모양이 겹치는 경우는 어떻게 되나요?**
-   - 모양 속성을 수동으로 조정하여 모양이 겹치지 않도록 합니다.
-4. **텍스트를 특정 각도로 회전하려면 어떻게 해야 하나요?**
-   - 사용 `setRotationAngle` 에 `TextBody` 정확한 각도 조정을 위해.
-5. **문제가 발생하면 지원을 받을 수 있나요?**
-   - 예, Aspose는 포괄적인 서비스를 제공합니다. [지원하다](https://forum.aspose.com/c/cells/9).
+**Java용 Aspose.Cells를 어떻게 설치하나요?**  
+설정 섹션에 표시된 대로 Maven이나 Gradle을 통해 설치합니다.
+
+**이 방법을 이전 Excel 형식에도 사용할 수 있나요?**  
+네, Aspose.Cells는 XLS, XLSX 등 다양한 파일 형식을 지원합니다.
+
+**텍스트 회전을 조정한 후 모양이 겹치는 경우는 어떻게 되나요?**  
+모양 속성을 수동으로 조정하여 모양이 겹치지 않도록 합니다.
+
+**텍스트를 특정 각도로 회전하려면 어떻게 해야 하나요?**  
+사용 `setRotationAngle` 에 `TextBody` 정확한 각도 조정을 위해.
+
+**문제가 발생하면 지원을 받을 수 있나요?**  
+예, Aspose는 포괄적인 서비스를 제공합니다. [지원하다](https://forum.aspose.com/c/cells/9).
 
 ## 자원
 

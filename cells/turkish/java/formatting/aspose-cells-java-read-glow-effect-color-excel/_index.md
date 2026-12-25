@@ -128,20 +128,21 @@ Daha detaylı araştırma için bu işlevselliği daha büyük sistemlere entegr
 **Sonraki Adımlar**Excel dosyalarınızda farklı görsel efektleri deneyin ve Aspose.Cells'in iş akışınızı nasıl kolaylaştırabileceğini görün.
 
 ## SSS Bölümü
-1. **Java için Aspose.Cells'i nasıl kurarım?**
-   - Yukarıda gösterildiği gibi Maven veya Gradle bağımlılıklarını kullanın ve doğru ortam kurulumuna sahip olduğunuzdan emin olun.
-   
-2. **Aspose.Cells kullanarak Excel dosyalarında parıltının yanı sıra diğer görsel efektleri okuyabilir miyim?**
-   - Evet, Aspose.Cells gölge, yansıma vb. gibi çeşitli şekil efektlerini destekler.
 
-3. **Excel dosyamda parıltı efekti olan şekiller yoksa ne yapmalıyım?**
-   - Kod bir hata vermeyecek; sadece okunacak herhangi bir özellik bulamayacak.
+**Java için Aspose.Cells'i nasıl kurarım?**  
+Yukarıda gösterildiği gibi Maven veya Gradle bağımlılıklarını kullanın ve doğru ortam kurulumuna sahip olduğunuzdan emin olun.
 
-4. **Büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**
-   - Aspose.Cells'in bellek optimizasyon özelliklerini kullanın ve mümkünse çalışma kitabını daha küçük parçalar halinde işlemeyi düşünün.
+**Aspose.Cells kullanarak Excel dosyalarında parıltının yanı sıra diğer görsel efektleri okuyabilir miyim?**  
+Evet, Aspose.Cells gölge, yansıma vb. gibi çeşitli şekil efektlerini destekler.
 
-5. **Aspose.Cells ile ilgili sorunlarla karşılaşırsam nereden yardım alabilirim?**
-   - Ziyaret edin [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9) Topluluk uzmanlarından ve Aspose personelinden rehberlik almak için.
+**Excel dosyamda parıltı efekti olan şekiller yoksa ne yapmalıyım?**  
+Kod bir hata vermeyecek; sadece okunacak herhangi bir özellik bulamayacak.
+
+**Büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**  
+Aspose.Cells'in bellek optimizasyon özelliklerini kullanın ve mümkünse çalışma kitabını daha küçük parçalar halinde işlemeyi düşünün.
+
+**Aspose.Cells ile ilgili sorunlarla karşılaşırsam nereden yardım alabilirim?**  
+Ziyaret edin [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9) Topluluk uzmanlarından ve Aspose personelinden rehberlik almak için.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Cells Java Belgeleri](https://reference.aspose.com/cells/java/)

@@ -173,16 +173,20 @@ Trong hướng dẫn này, bạn đã học cách tải sổ làm việc Excel b
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để xử lý các tệp Excel lớn bằng Aspose.Cells?**
-   - Sử dụng các kỹ thuật quản lý bộ nhớ hiệu quả và tối ưu hóa hoạt động đọc/ghi.
-2. **Tôi có thể sửa đổi tệp Excel hiện có bằng Aspose.Cells Java không?**
-   - Có, bạn có thể tải tệp, thực hiện thay đổi và lưu lại vào đĩa một cách liền mạch.
-3. **Yêu cầu hệ thống để chạy Aspose.Cells Java là gì?**
-   - Nên sử dụng JDK phiên bản 8 trở lên cùng với IDE bạn chọn.
-4. **Có cách nào để xử lý lỗi trong quá trình tải bảng tính không?**
-   - Triển khai xử lý ngoại lệ cho mã của bạn để phát hiện và quản lý mọi sự cố một cách hiệu quả.
-5. **Làm thế nào để kiểm tra xem một phạm vi được đặt tên có liên kết ngoài hay không?**
-   - Sử dụng `getReferredAreas(true)` phương pháp và kiểm tra từng `ReferredArea` để có liên kết bên ngoài.
+**Làm thế nào để xử lý các tệp Excel lớn bằng Aspose.Cells?**  
+Sử dụng các kỹ thuật quản lý bộ nhớ hiệu quả và tối ưu hóa hoạt động đọc/ghi.
+
+**Tôi có thể sửa đổi tệp Excel hiện có bằng Aspose.Cells Java không?**  
+Có, bạn có thể tải tệp, thực hiện thay đổi và lưu lại vào đĩa một cách liền mạch.
+
+**Yêu cầu hệ thống để chạy Aspose.Cells Java là gì?**  
+Nên sử dụng JDK phiên bản 8 trở lên cùng với IDE bạn chọn.
+
+**Có cách nào để xử lý lỗi trong quá trình tải bảng tính không?**  
+Triển khai xử lý ngoại lệ cho mã của bạn để phát hiện và quản lý mọi sự cố một cách hiệu quả.
+
+**Làm thế nào để kiểm tra xem một phạm vi được đặt tên có liên kết ngoài hay không?**  
+Sử dụng `getReferredAreas(true)` phương pháp và kiểm tra từng `ReferredArea` để có liên kết bên ngoài.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/java)

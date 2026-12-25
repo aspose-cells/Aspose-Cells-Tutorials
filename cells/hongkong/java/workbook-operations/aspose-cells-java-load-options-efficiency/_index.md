@@ -110,16 +110,21 @@ int sheetCount = wb.getWorksheets().getCount();
 探索 Aspose.Cells 的更多高級功能或將其整合到您的專案中以增強資料處理能力。
 
 ## 常見問題部分
-1. **如何 `LightCellsDataHandler` 提高性能？**
-   - 它允許自訂單元存取邏輯，減少大型資料集處理期間的記憶體使用量。
-2. **我可以在商業專案中使用 Aspose.Cells 嗎？**
-   - 是的，購買適當的許可證後。
-3. **使用 LoadOptions 時常見問題有哪些？**
-   - 確保路徑和配置正確；不正確的設定會導致資料無法正確處理。
-4. **如何處理大型資料集而不耗盡記憶體？**
-   - 使用 `LightCellsDataHandler` 實現高效的細胞處理，並合理管理資源。
-5. **Aspose.Cells Java 適合即時應用嗎？**
-   - 是的，當配置最佳設定時，它可以在即時場景中有效地處理資料。
+
+**如何 `LightCellsDataHandler` 提高性能？**  
+它允許自訂單元存取邏輯，減少大型資料集處理期間的記憶體使用量。
+
+**我可以在商業專案中使用 Aspose.Cells 嗎？**  
+是的，購買適當的許可證後。
+
+**使用 LoadOptions 時常見問題有哪些？**  
+確保路徑和配置正確；不正確的設定會導致資料無法正確處理。
+
+**如何處理大型資料集而不耗盡記憶體？**  
+使用 `LightCellsDataHandler` 實現高效的細胞處理，並合理管理資源。
+
+**Aspose.Cells Java 適合即時應用嗎？**  
+是的，當配置最佳設定時，它可以在即時場景中有效地處理資料。
 
 ## 資源
 - [Aspose.Cells文檔](https://reference.aspose.com/cells/java/)

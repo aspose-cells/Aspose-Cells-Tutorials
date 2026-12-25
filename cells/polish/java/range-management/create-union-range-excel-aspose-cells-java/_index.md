@@ -140,20 +140,20 @@ Jeśli chcesz dowiedzieć się więcej, rozważ skorzystanie z bardziej zaawanso
 
 ## Sekcja FAQ
 
-1. **Jak obsługiwać wyjątki podczas tworzenia zakresu unii?**
-   - Stosuj bloki try-catch w kodzie, aby sprawnie zarządzać potencjalnymi błędami.
+**Jak obsługiwać wyjątki podczas tworzenia zakresu unii?**  
+Stosuj bloki try-catch w kodzie, aby sprawnie zarządzać potencjalnymi błędami.
 
-2. **Czy mogę scalić zakresy z różnych arkuszy za pomocą Aspose.Cells?**
-   - Nie, zakresy unii muszą znajdować się w tym samym arkuszu kalkulacyjnym.
+**Czy mogę scalić zakresy z różnych arkuszy za pomocą Aspose.Cells?**  
+Nie, zakresy unii muszą znajdować się w tym samym arkuszu kalkulacyjnym.
 
-3. **Co się stanie, jeśli określone zakresy będą się na siebie nakładać w unii?**
-   - Nakładające się komórki będą zawierać wartość ustawioną dla zakresu sumy.
+**Co się stanie, jeśli określone zakresy będą się na siebie nakładać w unii?**  
+Nakładające się komórki będą zawierać wartość ustawioną dla zakresu sumy.
 
-4. **Czy istnieje możliwość scalania kształtów nieprostokątnych?**
-   - Tak, Aspose.Cells bezproblemowo obsługuje złożone unie kształtów.
+**Czy istnieje możliwość scalania kształtów nieprostokątnych?**  
+Tak, Aspose.Cells bezproblemowo obsługuje złożone unie kształtów.
 
-5. **Jak dynamicznie aktualizować istniejące zakresy unii?**
-   - Utwórz ponownie lub zmodyfikuj swoje `UnionRange` obiekt w razie potrzeby i zapisz zmiany, korzystając ze skoroszytu `save` metoda.
+**Jak dynamicznie aktualizować istniejące zakresy unii?**  
+Utwórz ponownie lub zmodyfikuj swoje `UnionRange` obiekt w razie potrzeby i zapisz zmiany, korzystając ze skoroszytu `save` metoda.
 
 ## Zasoby
 

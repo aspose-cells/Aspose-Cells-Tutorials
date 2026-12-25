@@ -138,20 +138,20 @@ Siguiendo esta guía, ha aprendido a combinar varias hojas de cálculo en una so
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo manejo conjuntos de datos grandes al fusionar hojas de trabajo?**
-   - Utilice cálculos de rango eficientes y considere el procesamiento asincrónico para una gestión eficaz de grandes conjuntos de datos.
+**¿Cómo manejo conjuntos de datos grandes al fusionar hojas de trabajo?**  
+Utilice cálculos de rango eficientes y considere el procesamiento asincrónico para una gestión eficaz de grandes conjuntos de datos.
 
-2. **¿Puedo fusionar rangos específicos de cada hoja de cálculo en lugar de toda la hoja?**
-   - Sí, modifique la lógica de selección de sourceRange para apuntar a rangos de celdas específicos.
+**¿Puedo fusionar rangos específicos de cada hoja de cálculo en lugar de toda la hoja?**  
+Sí, modifique la lógica de selección de sourceRange para apuntar a rangos de celdas específicos.
 
-3. **¿Cuáles son los problemas comunes al utilizar Aspose.Cells para fusionar hojas de cálculo?**
-   - Los problemas comunes incluyen errores de ruta de archivo y desajustes de rango; verifique dos veces las rutas y los cálculos.
+**¿Cuáles son los problemas comunes al utilizar Aspose.Cells para fusionar hojas de cálculo?**  
+Los problemas comunes incluyen errores de ruta de archivo y desajustes de rango; verifique dos veces las rutas y los cálculos.
 
-4. **¿Existe un límite en la cantidad de hojas de trabajo que puedo fusionar?**
-   - El límite práctico depende de la disponibilidad de memoria y del rendimiento del sistema, pero Aspose.Cells maneja grandes cantidades de manera eficiente.
+**¿Existe un límite en la cantidad de hojas de trabajo que puedo fusionar?**  
+El límite práctico depende de la disponibilidad de memoria y del rendimiento del sistema, pero Aspose.Cells maneja grandes cantidades de manera eficiente.
 
-5. **¿Puedo automatizar este proceso para varios archivos de Excel en un directorio?**
-   - Sí, recorra cada archivo de su directorio y aplique la misma lógica de fusión para automatizar el procesamiento.
+**¿Puedo automatizar este proceso para varios archivos de Excel en un directorio?**  
+Sí, recorra cada archivo de su directorio y aplique la misma lógica de fusión para automatizar el procesamiento.
 
 ## Recursos
 - [Documentación de Aspose.Cells](https://reference.aspose.com/cells/net/)

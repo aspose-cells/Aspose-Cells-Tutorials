@@ -174,16 +174,21 @@ La modification des données sources d'un tableau croisé dynamique avec Aspose.
 Dans ce guide, vous avez appris à modifier les données sources d'un tableau croisé dynamique à l'aide de **Aspose.Cells pour Java**Cette approche garantit que toutes les configurations restent intactes lors de la mise à jour du jeu de données sous-jacent. Pour approfondir vos recherches, n'hésitez pas à tester d'autres fonctionnalités d'Aspose.Cells afin d'exploiter pleinement ses capacités dans vos projets.
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Cells ?**
-   - Aspose.Cells pour Java est une bibliothèque permettant de gérer les fichiers Excel par programmation sans avoir besoin d'installer Microsoft Office.
-2. **Puis-je mettre à jour plusieurs tableaux croisés dynamiques à la fois ?**
-   - Oui, parcourez les feuilles de calcul et appliquez les modifications à chaque tableau croisé dynamique selon les besoins.
-3. **Comment gérer les exceptions lors de l'enregistrement du fichier ?**
-   - Utilisez des blocs try-catch pour gérer toutes les exceptions liées aux E/S ou au format pendant l'opération de sauvegarde.
-4. **Que sont les plages nommées dans Excel ?**
-   - Les plages nommées vous permettent de définir une étiquette pour une cellule ou une plage de cellules spécifique, rendant vos formules et fonctions plus lisibles.
-5. **Aspose.Cells est-il gratuit à utiliser ?**
-   - Bien qu'un essai gratuit soit disponible, les fonctionnalités complètes nécessitent l'achat d'une licence.
+
+**Qu'est-ce qu'Aspose.Cells ?**  
+Aspose.Cells pour Java est une bibliothèque permettant de gérer les fichiers Excel par programmation sans avoir besoin d'installer Microsoft Office.
+
+**Puis-je mettre à jour plusieurs tableaux croisés dynamiques à la fois ?**  
+Oui, parcourez les feuilles de calcul et appliquez les modifications à chaque tableau croisé dynamique selon les besoins.
+
+**Comment gérer les exceptions lors de l'enregistrement du fichier ?**  
+Utilisez des blocs try-catch pour gérer toutes les exceptions liées aux E/S ou au format pendant l'opération de sauvegarde.
+
+**Que sont les plages nommées dans Excel ?**  
+Les plages nommées vous permettent de définir une étiquette pour une cellule ou une plage de cellules spécifique, rendant vos formules et fonctions plus lisibles.
+
+**Aspose.Cells est-il gratuit à utiliser ?**  
+Bien qu'un essai gratuit soit disponible, les fonctionnalités complètes nécessitent l'achat d'une licence.
 
 ## Ressources
 - [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/java/)

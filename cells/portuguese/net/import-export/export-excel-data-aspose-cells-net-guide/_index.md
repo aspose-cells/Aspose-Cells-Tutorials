@@ -143,20 +143,20 @@ Agora, você já deve ter um conhecimento sólido sobre como exportar dados do E
 
 ## Seção de perguntas frequentes
 
-1. **Quais são os requisitos de sistema para usar o Aspose.Cells .NET?**
-   - Um ambiente Windows com um .NET Framework ou .NET Core instalado.
-   
-2. **Posso usar o Aspose.Cells para manipular arquivos grandes do Excel com eficiência?**
-   - Sim, ele foi projetado para gerenciar conjuntos de dados extensos com uso de memória otimizado.
+**Quais são os requisitos de sistema para usar o Aspose.Cells .NET?**  
+Um ambiente Windows com um .NET Framework ou .NET Core instalado.
 
-3. **Há suporte para leitura e escrita de fórmulas do Excel usando o Aspose.Cells?**
-   - Com certeza! O Aspose.Cells suporta uma ampla gama de funcionalidades do Excel, incluindo cálculos de fórmulas.
+**Posso usar o Aspose.Cells para manipular arquivos grandes do Excel com eficiência?**  
+Sim, ele foi projetado para gerenciar conjuntos de dados extensos com uso de memória otimizado.
 
-4. **Como lidar com linhas/colunas ocultas ao exportar tabelas de dados?**
-   - Use o `PlotVisibleColumns` opção para excluí-los da sua exportação.
+**Há suporte para leitura e escrita de fórmulas do Excel usando o Aspose.Cells?**  
+Com certeza! O Aspose.Cells suporta uma ampla gama de funcionalidades do Excel, incluindo cálculos de fórmulas.
 
-5. **Que tipos de licenças estão disponíveis para o Aspose.Cells .NET?**
-   - Você pode escolher entre uma licença temporária, uma avaliação gratuita ou comprar uma licença completa para uso comercial.
+**Como lidar com linhas/colunas ocultas ao exportar tabelas de dados?**  
+Use o `PlotVisibleColumns` opção para excluí-los da sua exportação.
+
+**Que tipos de licenças estão disponíveis para o Aspose.Cells .NET?**  
+Você pode escolher entre uma licença temporária, uma avaliação gratuita ou comprar uma licença completa para uso comercial.
 
 ## Recursos
 

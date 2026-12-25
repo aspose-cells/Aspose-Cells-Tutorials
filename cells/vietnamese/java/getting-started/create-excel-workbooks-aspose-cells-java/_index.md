@@ -172,16 +172,20 @@ Khám phá thêm nhiều tính năng của Aspose.Cells bằng cách tìm hiểu
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để bắt đầu sử dụng Aspose.Cells cho Java?**
-   - Bắt đầu bằng cách thiết lập thư viện trong dự án của bạn bằng Maven hoặc Gradle, như được hiển thị ở trên.
-2. **Tôi có thể áp dụng nhiều kiểu cho một ô không?**
-   - Có, bạn có thể thiết lập nhiều thuộc tính kiểu khác nhau trên `Style` vật thể trước khi áp dụng vào tế bào.
-3. **Tôi phải làm gì nếu bảng tính của tôi quá lớn so với bộ nhớ?**
-   - Hãy cân nhắc việc xử lý dữ liệu thành các phần nhỏ hơn hoặc tối ưu hóa việc sử dụng tài nguyên theo các cân nhắc về hiệu suất được nêu ở trên.
-4. **Có cách nào để kiểm tra các tính năng của Aspose.Cells mà không cần mua giấy phép không?**
-   - Bạn có thể xin giấy phép tạm thời từ [Trang web Aspose](https://purchase.aspose.com/temporary-license/) để đánh giá toàn bộ khả năng của nó.
-5. **Tôi có thể tích hợp Aspose.Cells với các thư viện hoặc khung Java khác không?**
-   - Có, nó được thiết kế để tương thích và có thể tích hợp liền mạch vào nhiều ứng dụng dựa trên Java.
+**Làm thế nào để bắt đầu sử dụng Aspose.Cells cho Java?**  
+Bắt đầu bằng cách thiết lập thư viện trong dự án của bạn bằng Maven hoặc Gradle, như được hiển thị ở trên.
+
+**Tôi có thể áp dụng nhiều kiểu cho một ô không?**  
+Có, bạn có thể thiết lập nhiều thuộc tính kiểu khác nhau trên `Style` vật thể trước khi áp dụng vào tế bào.
+
+**Tôi phải làm gì nếu bảng tính của tôi quá lớn so với bộ nhớ?**  
+Hãy cân nhắc việc xử lý dữ liệu thành các phần nhỏ hơn hoặc tối ưu hóa việc sử dụng tài nguyên theo các cân nhắc về hiệu suất được nêu ở trên.
+
+**Có cách nào để kiểm tra các tính năng của Aspose.Cells mà không cần mua giấy phép không?**  
+Bạn có thể xin giấy phép tạm thời từ [Trang web Aspose](https://purchase.aspose.com/temporary-license/) để đánh giá toàn bộ khả năng của nó.
+
+**Tôi có thể tích hợp Aspose.Cells với các thư viện hoặc khung Java khác không?**  
+Có, nó được thiết kế để tương thích và có thể tích hợp liền mạch vào nhiều ứng dụng dựa trên Java.
 
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu Java Aspose.Cells](https://reference.aspose.com/cells/java/)

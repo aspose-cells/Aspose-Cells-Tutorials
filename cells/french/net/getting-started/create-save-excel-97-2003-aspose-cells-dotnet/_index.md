@@ -209,21 +209,21 @@ Découvrez davantage de fonctionnalités d'Aspose.Cells en consultant son [docum
 
 ### Questions courantes
 
-1. **Puis-je enregistrer des classeurs dans des formats autres que `.xls`?**
-   - Oui, Aspose.Cells prend en charge divers formats, notamment `.xlsx`, `.csv`, `.pdf`, et plus encore.
+**Puis-je enregistrer des classeurs dans des formats autres que `.xls`?**  
+Oui, Aspose.Cells prend en charge divers formats, notamment `.xlsx`, `.csv`, `.pdf`, et plus encore.
 
-2. **Quelle est la configuration système requise pour utiliser Aspose.Cells ?**
-   - Il fonctionne sur n'importe quel environnement .NET (Windows, Linux, macOS) avec prise en charge de .NET Core, .NET Framework ou .NET Standard.
+**Quelle est la configuration système requise pour utiliser Aspose.Cells ?**  
+Il fonctionne sur n'importe quel environnement .NET (Windows, Linux, macOS) avec prise en charge de .NET Core, .NET Framework ou .NET Standard.
 
-3. **Comment gérer de grands ensembles de données dans des fichiers Excel ?**
-   - Utilisez des techniques efficaces de gestion de la mémoire et envisagez un traitement asynchrone pour les fichiers volumineux.
+**Comment gérer de grands ensembles de données dans des fichiers Excel ?**  
+Utilisez des techniques efficaces de gestion de la mémoire et envisagez un traitement asynchrone pour les fichiers volumineux.
 
-4. **Y a-t-il une limite au nombre de feuilles que je peux créer ?**
-   - Aucune limite stricte, mais les performances peuvent se dégrader avec un nombre excessif de feuilles ou un volume de données.
+**Y a-t-il une limite au nombre de feuilles que je peux créer ?**  
+Aucune limite stricte, mais les performances peuvent se dégrader avec un nombre excessif de feuilles ou un volume de données.
 
-5. **Que dois-je faire si mon fichier enregistré ne s'ouvre pas dans Excel 97-2003 ?**
-   - Assurez-vous que vous utilisez `SaveFormat.Excel97To2003` et vérifiez les paramètres de compatibilité sur votre système.
-   - Vérifiez si vous utilisez des fonctionnalités non prises en charge dans le format 97-2003.
+**Que dois-je faire si mon fichier enregistré ne s'ouvre pas dans Excel 97-2003 ?**  
+Assurez-vous que vous utilisez `SaveFormat.Excel97To2003` et vérifiez les paramètres de compatibilité sur votre système.
+- Vérifiez si vous utilisez des fonctionnalités non prises en charge dans le format 97-2003.
 
 Explorez ces ressources pour approfondir votre compréhension d'Aspose.Cells :
 

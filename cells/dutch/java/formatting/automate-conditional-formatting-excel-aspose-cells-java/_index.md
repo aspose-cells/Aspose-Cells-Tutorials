@@ -157,16 +157,21 @@ In deze tutorial heb je geleerd hoe je Aspose.Cells voor Java gebruikt om dynami
 De volgende stappen zijn het experimenteren met verschillende soorten omstandigheden en het verkennen van andere functies die de Aspose.Cells-bibliotheek te bieden heeft.
 
 ## FAQ-sectie
-1. **Wat is Aspose.Cells voor Java?** 
-   Een krachtige bibliotheek om Excel-bestanden programmatisch te beheren in Java.
-2. **Kan ik meerdere voorwaardelijke opmaakregels toepassen?**
-   Ja, u kunt zoveel regels toevoegen als nodig is met behulp van `ConditionalFormattingCollection`.
-3. **Hoe ga ik om met grote datasets met Aspose.Cells?**
-   Optimaliseer door het aantal toegepaste voorwaarden te beperken en het geheugengebruik effectief te beheren.
-4. **Zijn er kosten verbonden aan het gebruik van Aspose.Cells voor Java?**
-   De proefperiode is gratis, maar voor langdurig gebruik dient u een licentie aan te schaffen.
-5. **Waar kan ik meer informatie vinden over Aspose.Cells voor Java?**
-   Bezoek de [officiële documentatie](https://reference.aspose.com/cells/java/) en ondersteuningsforum.
+
+**Wat is Aspose.Cells voor Java?**  
+Een krachtige bibliotheek om Excel-bestanden programmatisch te beheren in Java.
+
+**Kan ik meerdere voorwaardelijke opmaakregels toepassen?**  
+Ja, u kunt zoveel regels toevoegen als nodig is met behulp van `ConditionalFormattingCollection`.
+
+**Hoe ga ik om met grote datasets met Aspose.Cells?**  
+Optimaliseer door het aantal toegepaste voorwaarden te beperken en het geheugengebruik effectief te beheren.
+
+**Zijn er kosten verbonden aan het gebruik van Aspose.Cells voor Java?**  
+De proefperiode is gratis, maar voor langdurig gebruik dient u een licentie aan te schaffen.
+
+**Waar kan ik meer informatie vinden over Aspose.Cells voor Java?**  
+Bezoek de [officiële documentatie](https://reference.aspose.com/cells/java/) en ondersteuningsforum.
 
 ## Bronnen
 - Documentatie: [Aspose.Cells Java-referentie](https://reference.aspose.com/cells/java/)

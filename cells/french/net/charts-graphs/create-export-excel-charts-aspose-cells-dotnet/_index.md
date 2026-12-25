@@ -192,20 +192,20 @@ Expérimentez avec des styles de graphiques supplémentaires et explorez d’aut
 
 ## Section FAQ
 
-1. **Comment installer Aspose.Cells pour .NET ?**
-   - Utilisez le gestionnaire de packages NuGet ou l’interface de ligne de commande .NET comme décrit dans la section de configuration.
+**Comment installer Aspose.Cells pour .NET ?**  
+Utilisez le gestionnaire de packages NuGet ou l’interface de ligne de commande .NET comme décrit dans la section de configuration.
 
-2. **Puis-je exporter des graphiques vers d’autres formats que des images et des PDF ?**
-   - Oui, vous pouvez explorer des options d’exportation supplémentaires disponibles dans la documentation Aspose.Cells.
+**Puis-je exporter des graphiques vers d’autres formats que des images et des PDF ?**  
+Oui, vous pouvez explorer des options d’exportation supplémentaires disponibles dans la documentation Aspose.Cells.
 
-3. **Quels types de graphiques sont pris en charge par Aspose.Cells ?**
-   - Aspose.Cells prend en charge une large gamme de types de graphiques, des graphiques à colonnes de base aux visualisations 3D complexes.
+**Quels types de graphiques sont pris en charge par Aspose.Cells ?**  
+Aspose.Cells prend en charge une large gamme de types de graphiques, des graphiques à colonnes de base aux visualisations 3D complexes.
 
-4. **Est-il possible de personnaliser l'apparence des graphiques ?**
-   - Absolument ! Aspose.Cells offre de nombreuses options de personnalisation pour les styles et formats de graphiques.
+**Est-il possible de personnaliser l'apparence des graphiques ?**  
+Absolument ! Aspose.Cells offre de nombreuses options de personnalisation pour les styles et formats de graphiques.
 
-5. **Comment résoudre les problèmes de rendu avec les graphiques ?**
-   - Assurez-vous que vos données sont correctement formatées et vérifiez les paramètres de rendu de l'image pour les ajustements de qualité.
+**Comment résoudre les problèmes de rendu avec les graphiques ?**  
+Assurez-vous que vos données sont correctement formatées et vérifiez les paramètres de rendu de l'image pour les ajustements de qualité.
 
 ## Ressources
 

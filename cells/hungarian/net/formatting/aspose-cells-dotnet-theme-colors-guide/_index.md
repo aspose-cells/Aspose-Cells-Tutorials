@@ -127,20 +127,21 @@ Az útmutató követésével megtanultad, hogyan használhatod hatékonyan az As
 Fedezd fel az Aspose.Cells további funkcióit a kiterjedt dokumentációjának áttekintésével és a bonyolultabb formázási lehetőségekkel való kísérletezéssel.
 
 ## GYIK szekció (H2)
-1. **Mik azok a témaszínek?**
-   - téma színei előre definiált színpaletták, amelyek biztosítják a vizuális egységességet az Excel-dokumentumok különböző verziói között.
 
-2. **Hogyan alkalmazhatok több stílust egy cellára?**
-   - Láncolja össze a stílustulajdonságokat, mielőtt alkalmazná őket a `SetStyle()`.
+**Mik azok a témaszínek?**  
+téma színei előre definiált színpaletták, amelyek biztosítják a vizuális egységességet az Excel-dokumentumok különböző verziói között.
 
-3. **Használhatom az Aspose.Cells-t .NET Core-ral?**
-   - Igen, az Aspose.Cells kompatibilis mind a .NET Framework, mind a .NET Core alkalmazásokkal.
+**Hogyan alkalmazhatok több stílust egy cellára?**  
+Láncolja össze a stílustulajdonságokat, mielőtt alkalmazná őket a `SetStyle()`.
 
-4. **Mi van, ha a fájlom nem mentődik el megfelelően?**
-   - Győződjön meg arról, hogy rendelkezik a fájlok lemezre írásához szükséges jogosultságokkal, és hogy nincsenek szintaktikai hibák a kódjában.
+**Használhatom az Aspose.Cells-t .NET Core-ral?**  
+Igen, az Aspose.Cells kompatibilis mind a .NET Framework, mind a .NET Core alkalmazásokkal.
 
-5. **Lehetséges automatizálni az Excel-jelentések generálását az Aspose.Cells használatával?**
-   - Abszolút! Az Aspose.Cells egy robusztus keretrendszert biztosít a különféle Excel-feladatok automatizálásához, beleértve a jelentéskészítést is.
+**Mi van, ha a fájlom nem mentődik el megfelelően?**  
+Győződjön meg arról, hogy rendelkezik a fájlok lemezre írásához szükséges jogosultságokkal, és hogy nincsenek szintaktikai hibák a kódjában.
+
+**Lehetséges automatizálni az Excel-jelentések generálását az Aspose.Cells használatával?**  
+Abszolút! Az Aspose.Cells egy robusztus keretrendszert biztosít a különféle Excel-feladatok automatizálásához, beleértve a jelentéskészítést is.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/net/)

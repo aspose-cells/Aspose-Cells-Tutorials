@@ -164,20 +164,20 @@ Siap untuk meningkatkan keterampilan otomatisasi Excel Anda ke tingkat berikutny
 
 ## GYIK szekció
 
-1. **Bagaimana cara memulai dengan Aspose.Cells untuk Java?**
-   - Mulailah dengan menambahkannya sebagai dependensi dalam proyek Maven atau Gradle Anda dan ikuti petunjuk pengaturan yang disediakan di sini.
+**Bagaimana cara memulai dengan Aspose.Cells untuk Java?**  
+Mulailah dengan menambahkannya sebagai dependensi dalam proyek Maven atau Gradle Anda dan ikuti petunjuk pengaturan yang disediakan di sini.
 
-2. **Bisakah saya mengelola beberapa ekstensi web secara bersamaan?**
-   - Ya, Anda dapat mengulangi semua panel tugas yang terkait dengan lembar kerja buku kerja.
+**Bisakah saya mengelola beberapa ekstensi web secara bersamaan?**  
+Ya, Anda dapat mengulangi semua panel tugas yang terkait dengan lembar kerja buku kerja.
 
-3. **Apa saja masalah umum saat bekerja dengan Aspose.Cells untuk Java?**
-   - Masalah umum meliputi jalur file yang salah dan ketidakcocokan versi pustaka; pastikan pengaturan Anda sesuai dengan persyaratan yang diuraikan dalam tutorial ini.
+**Apa saja masalah umum saat bekerja dengan Aspose.Cells untuk Java?**  
+Masalah umum meliputi jalur file yang salah dan ketidakcocokan versi pustaka; pastikan pengaturan Anda sesuai dengan persyaratan yang diuraikan dalam tutorial ini.
 
-4. **Bagaimana cara mengoptimalkan kinerja saat menggunakan Aspose.Cells untuk Java?**
-   - Gunakan praktik manajemen memori yang efisien dan jaga agar pengaturan JVM Anda tetap optimal untuk kasus penggunaan spesifik Anda.
+**Bagaimana cara mengoptimalkan kinerja saat menggunakan Aspose.Cells untuk Java?**  
+Gunakan praktik manajemen memori yang efisien dan jaga agar pengaturan JVM Anda tetap optimal untuk kasus penggunaan spesifik Anda.
 
-5. **Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.Cells untuk Java?**
-   - Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/java/) dan jelajahi tutorial, panduan, dan forum tambahan.
+**Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.Cells untuk Java?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/java/) dan jelajahi tutorial, panduan, dan forum tambahan.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose Cells dokumentáció](https://reference.aspose.com/cells/java/)

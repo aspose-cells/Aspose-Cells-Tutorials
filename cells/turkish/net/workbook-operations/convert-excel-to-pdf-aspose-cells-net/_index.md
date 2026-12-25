@@ -156,20 +156,21 @@ Bu eğitim, Aspose.Cells for .NET ile Excel çalışma kitapları oluşturma ve 
 **Harekete Geçirici Mesaj**:Bu teknikleri bir sonraki projenizde uygulayın ve yarattığı farkı görün!
 
 ## SSS Bölümü
-1. **PDF'e dönüştürürken eksik fontları nasıl halledebilirim?**
-   - Sisteminizde gerekli fontların yüklü olduğundan emin olun ve gerekirse font değiştirme ayarlarını kullanın.
-  
-2. **Birden fazla çalışma kitabını aynı anda dönüştürebilir miyim?**
-   - Evet, çalışma kitabı yollarının bir koleksiyonunda yineleme yapın ve toplu işleme için aynı dönüştürme mantığını uygulayın.
 
-3. **Excel hücrelerinde kesintisiz tire kullanımı nedir?**
-   - Kesilmeyen tire, metnin o noktasında satır sonlarının oluşmasını önler ve dönüştürmeler sırasında veri bütünlüğünün korunmasına yardımcı olur.
+**PDF'e dönüştürürken eksik fontları nasıl halledebilirim?**  
+Sisteminizde gerekli fontların yüklü olduğundan emin olun ve gerekirse font değiştirme ayarlarını kullanın.
 
-4. **Geçici Aspose.Cells lisansını nasıl alabilirim?**
-   - Geçici lisans için başvuruda bulunun [satın alma portalı](https://purchase.aspose.com/temporary-license/).
+**Birden fazla çalışma kitabını aynı anda dönüştürebilir miyim?**  
+Evet, çalışma kitabı yollarının bir koleksiyonunda yineleme yapın ve toplu işleme için aynı dönüştürme mantığını uygulayın.
 
-5. **PdfSaveOptions'ı Aspose.Cells ile kullanmanın faydaları nelerdir?**
-   - Yazı tipi değiştirme ve oluşturma seçenekleri de dahil olmak üzere belge kaydetmenin özelleştirilmesine olanak tanır.
+**Excel hücrelerinde kesintisiz tire kullanımı nedir?**  
+Kesilmeyen tire, metnin o noktasında satır sonlarının oluşmasını önler ve dönüştürmeler sırasında veri bütünlüğünün korunmasına yardımcı olur.
+
+**Geçici Aspose.Cells lisansını nasıl alabilirim?**  
+Geçici lisans için başvuruda bulunun [satın alma portalı](https://purchase.aspose.com/temporary-license/).
+
+**PdfSaveOptions'ı Aspose.Cells ile kullanmanın faydaları nelerdir?**  
+Yazı tipi değiştirme ve oluşturma seçenekleri de dahil olmak üzere belge kaydetmenin özelleştirilmesine olanak tanır.
 
 ## Kaynaklar
 - **Belgeleme**: Ayrıntılı kullanım kılavuzlarını şu adreste inceleyin: [Aspose Belgeleri](https://docs.aspose.com/cells/net/)

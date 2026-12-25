@@ -147,16 +147,21 @@ compile(group: 'com.aspose', name: 'aspose-cells', version: '25.3')
 为了进一步提高您的技能，请探索 Aspose.Cells 提供的其他功能，并考虑将它们集成到更复杂的系统或工作流程中。
 
 ## 常见问题解答部分
-1. **什么是 Aspose.Cells for Java？**
-   - 一个允许开发人员使用 Java 创建和操作 Excel 文件的库。
-2. **如何在 VBA 中添加注册引用？**
-   - 使用 `addRegisteredReference` 方法具有适当的参数，如 GUID 和文件路径。
-3. **我可以在没有许可证的情况下使用 Aspose.Cells 吗？**
-   - 您可以从免费试用开始，但在购买完整许可证之前会面临限制。
-4. **保存工作簿时有哪些常见问题？**
-   - 确保目录路径正确且具有足够的写入文件的权限。
-5. **如何管理 Aspose.Cells 中的内存使用情况？**
-   - 通过配置内存设置 `Workbook。setMemorySetting`.
+
+**什么是 Aspose.Cells for Java？**  
+一个允许开发人员使用 Java 创建和操作 Excel 文件的库。
+
+**如何在 VBA 中添加注册引用？**  
+使用 `addRegisteredReference` 方法具有适当的参数，如 GUID 和文件路径。
+
+**我可以在没有许可证的情况下使用 Aspose.Cells 吗？**  
+您可以从免费试用开始，但在购买完整许可证之前会面临限制。
+
+**保存工作簿时有哪些常见问题？**  
+确保目录路径正确且具有足够的写入文件的权限。
+
+**如何管理 Aspose.Cells 中的内存使用情况？**  
+通过配置内存设置 `Workbook。setMemorySetting`.
 
 ## 资源
 - [文档](https://reference.aspose.com/cells/java/)

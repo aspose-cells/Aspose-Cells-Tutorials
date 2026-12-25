@@ -134,20 +134,20 @@ Questo tutorial ha illustrato come creare e salvare file Excel utilizzando Aspos
 
 ## Sezione FAQ
 
-1. **Che cos'è Aspose.Cells per .NET?**
-   - Una libreria per creare, modificare e salvare file Excel a livello di programmazione in un ambiente .NET.
+**Che cos'è Aspose.Cells per .NET?**  
+Una libreria per creare, modificare e salvare file Excel a livello di programmazione in un ambiente .NET.
 
-2. **Posso usare Aspose.Cells per set di dati di grandi dimensioni?**
-   - Sì, è progettato per gestire in modo efficiente grandi set di dati con funzionalità di gestione della memoria ottimizzate.
+**Posso usare Aspose.Cells per set di dati di grandi dimensioni?**  
+Sì, è progettato per gestire in modo efficiente grandi set di dati con funzionalità di gestione della memoria ottimizzate.
 
-3. **Aspose.Cells è gratuito?**
-   - È disponibile una versione di prova per la valutazione. Per accedere a tutte le funzionalità è necessaria una licenza.
+**Aspose.Cells è gratuito?**  
+È disponibile una versione di prova per la valutazione. Per accedere a tutte le funzionalità è necessaria una licenza.
 
-4. **Come faccio a installare Aspose.Cells nel mio progetto?**
-   - Utilizzare .NET CLI o Package Manager come descritto sopra.
+**Come faccio a installare Aspose.Cells nel mio progetto?**  
+Utilizzare .NET CLI o Package Manager come descritto sopra.
 
-5. **Posso personalizzare i formati delle celle con Aspose.Cells?**
-   - Sì, sono disponibili numerose opzioni per formattare le celle, tra cui stili, colori e caratteri.
+**Posso personalizzare i formati delle celle con Aspose.Cells?**  
+Sì, sono disponibili numerose opzioni per formattare le celle, tra cui stili, colori e caratteri.
 
 ## Risorse
 - [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/net/)

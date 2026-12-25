@@ -159,16 +159,21 @@ Kami telah membahas cara membuat, menyimpan, dan menyesuaikan buku kerja menggun
 Siap untuk mulai menerapkan? Dapatkan uji coba gratis atau lisensi sementara hari ini!
 
 ## GYIK szekció
-1. **Apa cara terbaik untuk menginstal Aspose.Cells untuk Java di proyek saya?**
-   - Gunakan manajemen dependensi Maven atau Gradle seperti yang ditunjukkan sebelumnya.
-2. **Bisakah saya menyesuaikan properti tambahan dalam buku kerja menggunakan Aspose.Cells?**
-   - Ya, selain properti bawaan, Anda juga dapat mengatur properti dokumen kustom.
-3. **Apakah ada batasan jumlah buku kerja yang dapat saya buat sekaligus?**
-   - Tidak ada batasan yang melekat; kelola sumber daya sesuai dengan kapasitas sistem Anda.
-4. **Bagaimana cara menangani kumpulan data besar di Aspose.Cells?**
-   - Optimalkan manajemen memori dan pertimbangkan untuk menggunakan aliran untuk memproses file besar.
-5. **Di mana saya dapat menemukan contoh penggunaan Aspose.Cells yang lebih canggih?**
-   - Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/java/) untuk panduan dan tutorial yang lengkap.
+
+**Apa cara terbaik untuk menginstal Aspose.Cells untuk Java di proyek saya?**  
+Gunakan manajemen dependensi Maven atau Gradle seperti yang ditunjukkan sebelumnya.
+
+**Bisakah saya menyesuaikan properti tambahan dalam buku kerja menggunakan Aspose.Cells?**  
+Ya, selain properti bawaan, Anda juga dapat mengatur properti dokumen kustom.
+
+**Apakah ada batasan jumlah buku kerja yang dapat saya buat sekaligus?**  
+Tidak ada batasan yang melekat; kelola sumber daya sesuai dengan kapasitas sistem Anda.
+
+**Bagaimana cara menangani kumpulan data besar di Aspose.Cells?**  
+Optimalkan manajemen memori dan pertimbangkan untuk menggunakan aliran untuk memproses file besar.
+
+**Di mana saya dapat menemukan contoh penggunaan Aspose.Cells yang lebih canggih?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/java/) untuk panduan dan tutorial yang lengkap.
 
 ## Erőforrás
 - **Dokumentáció**: [Referensi Java Aspose.Cells](https://reference.aspose.com/cells/java/)

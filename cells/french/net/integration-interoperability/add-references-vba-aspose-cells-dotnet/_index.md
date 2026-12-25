@@ -117,16 +117,21 @@ Dans ce tutoriel, vous avez appris à ajouter des références enregistrées à 
 **Appel à l'action**:Mettez en œuvre ces étapes dans votre projet dès aujourd’hui !
 
 ## Section FAQ
-1. **Quel est le principal avantage de l’utilisation d’Aspose.Cells pour .NET ?**
-   - Il simplifie les tâches complexes comme l'ajout de références aux projets VBA et améliore les capacités d'automatisation.
-2. **Puis-je utiliser Aspose.Cells gratuitement ?**
-   - Oui, vous pouvez commencer par un essai gratuit. Pour bénéficier de fonctionnalités étendues, envisagez d'acquérir une licence temporaire ou permanente.
-3. **Quels sont les problèmes courants lors de l’ajout de références enregistrées ?**
-   - Les chemins incorrects vers les DLL ou les TLB et les GUID incompatibles sont des défis fréquents.
-4. **Comment Aspose.Cells pour .NET améliore-t-il l'automatisation d'Excel ?**
-   - Il fournit des outils robustes pour intégrer des bibliothèques externes, automatiser des tâches et gérer efficacement des données complexes.
-5. **Où puis-je trouver plus de ressources sur Aspose.Cells ?**
-   - Visitez le [Documentation Aspose](https://reference.aspose.com/cells/net/) ou explorez des téléchargements supplémentaires et des forums d'assistance.
+
+**Quel est le principal avantage de l’utilisation d’Aspose.Cells pour .NET ?**  
+Il simplifie les tâches complexes comme l'ajout de références aux projets VBA et améliore les capacités d'automatisation.
+
+**Puis-je utiliser Aspose.Cells gratuitement ?**  
+Oui, vous pouvez commencer par un essai gratuit. Pour bénéficier de fonctionnalités étendues, envisagez d'acquérir une licence temporaire ou permanente.
+
+**Quels sont les problèmes courants lors de l’ajout de références enregistrées ?**  
+Les chemins incorrects vers les DLL ou les TLB et les GUID incompatibles sont des défis fréquents.
+
+**Comment Aspose.Cells pour .NET améliore-t-il l'automatisation d'Excel ?**  
+Il fournit des outils robustes pour intégrer des bibliothèques externes, automatiser des tâches et gérer efficacement des données complexes.
+
+**Où puis-je trouver plus de ressources sur Aspose.Cells ?**  
+Visitez le [Documentation Aspose](https://reference.aspose.com/cells/net/) ou explorez des téléchargements supplémentaires et des forums d'assistance.
 
 ## Ressources
 - Documentation: [Documentation Aspose.Cells pour .NET](https://reference.aspose.com/cells/net/)

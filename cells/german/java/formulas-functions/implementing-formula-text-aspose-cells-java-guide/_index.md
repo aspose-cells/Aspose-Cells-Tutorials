@@ -155,20 +155,20 @@ Sind Sie bereit, Ihre Fähigkeiten zur Tabellenkalkulationsautomatisierung auf d
 
 ## FAQ-Bereich
 
-1. **Wie verarbeite ich große Excel-Dateien effizient mit Aspose.Cells?**
-   Optimieren Sie, indem Sie nur die erforderlichen Arbeitsblätter laden und speichereffiziente Datenstrukturen verwenden.
+**Wie verarbeite ich große Excel-Dateien effizient mit Aspose.Cells?**  
+Optimieren Sie, indem Sie nur die erforderlichen Arbeitsblätter laden und speichereffiziente Datenstrukturen verwenden.
 
-2. **Kann ich `FormulaText` für Zellen, die Arrayformeln enthalten?**
-   Ja, `FormulaText` kann Text sowohl aus Einzelzellen- als auch aus Array-Formeln extrahieren.
+**Kann ich `FormulaText` für Zellen, die Arrayformeln enthalten?**  
+Ja, `FormulaText` kann Text sowohl aus Einzelzellen- als auch aus Array-Formeln extrahieren.
 
-3. **Welche Einschränkungen gibt es bei der Verwendung von Aspose.Cells in Java?**
-   Obwohl es leistungsstark ist, sollten Sie sich der Lizenzbeschränkungen bewusst sein, wenn Sie es in großem Maßstab einsetzen, ohne eine Volllizenz zu erwerben.
+**Welche Einschränkungen gibt es bei der Verwendung von Aspose.Cells in Java?**  
+Obwohl es leistungsstark ist, sollten Sie sich der Lizenzbeschränkungen bewusst sein, wenn Sie es in großem Maßstab einsetzen, ohne eine Volllizenz zu erwerben.
 
-4. **Ist es möglich, Formeltext programmgesteuert zu ändern?**
-   Ja, Sie können Formeln als Zeichenfolgen festlegen, was eine dynamische Generierung und Änderung ermöglicht.
+**Ist es möglich, Formeltext programmgesteuert zu ändern?**  
+Ja, Sie können Formeln als Zeichenfolgen festlegen, was eine dynamische Generierung und Änderung ermöglicht.
 
-5. **Wie stelle ich die Kompatibilität mit verschiedenen Excel-Versionen sicher?**
-   Aspose.Cells unterstützt mehrere Excel-Formate. Überprüfen Sie die spezifische Versionsunterstützung anhand der Dokumentation.
+**Wie stelle ich die Kompatibilität mit verschiedenen Excel-Versionen sicher?**  
+Aspose.Cells unterstützt mehrere Excel-Formate. Überprüfen Sie die spezifische Versionsunterstützung anhand der Dokumentation.
 
 ## Ressourcen
 - [Aspose.Cells Java-Dokumentation](https://reference.aspose.com/cells/java/)

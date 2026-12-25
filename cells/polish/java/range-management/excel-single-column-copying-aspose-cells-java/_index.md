@@ -118,16 +118,21 @@ Opanowałeś już, jak skutecznie kopiować pojedynczą kolumnę do wielu kolumn
 Następne kroki mogą obejmować eksplorację bardziej zaawansowanych funkcji Aspose.Cells lub integrację tej funkcjonalności z większymi aplikacjami. Rozważ wypróbowanie różnych przypadków użycia, aby w pełni wykorzystać moc programowej obsługi programu Excel z Aspose.Cells.
 
 ## Sekcja FAQ
-1. **Czy mogę kopiować wiele kolumn jednocześnie?**
-   - Tak, możesz przejść przez zakres indeksów źródłowych i zastosować `copyColumn` w każdej iteracji.
-2. **Co zrobić, jeśli nazwa mojego arkusza kalkulacyjnego jest inna?**
-   - Zastępować `"Columns"` z nazwą konkretnego arkusza podczas uzyskiwania dostępu do niego `Cells` kolekcja.
-3. **Jak wydajnie obsługiwać duże pliki Excela?**
-   - Zoptymalizuj wykorzystanie pamięci, przetwarzając dane w blokach i zapewniając odpowiednią ilość miejsca na stercie JVM.
-4. **Czy Aspose.Cells Java jest kompatybilny z nowszymi wersjami programu Excel?**
-   - Tak, obsługuje szeroką gamę formatów plików Excel, łącznie z ich najnowszymi wersjami.
-5. **Gdzie mogę uzyskać pomoc techniczną dotyczącą Aspose.Cells?**
-   - Odwiedź [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9) Aby uzyskać pomoc od społeczności i zespołu wsparcia.
+
+**Czy mogę kopiować wiele kolumn jednocześnie?**  
+Tak, możesz przejść przez zakres indeksów źródłowych i zastosować `copyColumn` w każdej iteracji.
+
+**Co zrobić, jeśli nazwa mojego arkusza kalkulacyjnego jest inna?**  
+Zastępować `"Columns"` z nazwą konkretnego arkusza podczas uzyskiwania dostępu do niego `Cells` kolekcja.
+
+**Jak wydajnie obsługiwać duże pliki Excela?**  
+Zoptymalizuj wykorzystanie pamięci, przetwarzając dane w blokach i zapewniając odpowiednią ilość miejsca na stercie JVM.
+
+**Czy Aspose.Cells Java jest kompatybilny z nowszymi wersjami programu Excel?**  
+Tak, obsługuje szeroką gamę formatów plików Excel, łącznie z ich najnowszymi wersjami.
+
+**Gdzie mogę uzyskać pomoc techniczną dotyczącą Aspose.Cells?**  
+Odwiedź [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9) Aby uzyskać pomoc od społeczności i zespołu wsparcia.
 
 ## Zasoby
 - Dokumentacja: [Aspose.Cells Dokumentacja Java](https://reference.aspose.com/cells/java/)

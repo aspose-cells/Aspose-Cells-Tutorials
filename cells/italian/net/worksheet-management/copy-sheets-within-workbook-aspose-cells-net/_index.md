@@ -104,16 +104,22 @@ Ottimizzare le prestazioni della tua applicazione quando usi Aspose.Cells è fon
 In questo tutorial, hai imparato a utilizzare Aspose.Cells per .NET per copiare fogli all'interno di una cartella di lavoro utilizzando C#. Questa potente funzionalità può migliorare significativamente le tue attività di automazione in Excel. Per esplorare ulteriormente le funzionalità di Aspose.Cells, valuta la possibilità di approfondire funzionalità più avanzate o di integrarle con altri sistemi nel tuo stack tecnologico.
 **Prossimi passi**Prova a implementare questa soluzione nei tuoi progetti e osserva in prima persona i miglioramenti in termini di efficienza!
 ## Sezione FAQ
-1. **Posso copiare più fogli contemporaneamente?**
-   - Sì, scorrere un elenco di nomi di fogli e utilizzare `AddCopy` per ciascuno.
-2. **Aspose.Cells è compatibile solo con .NET Core?**
-   - No, supporta sia le applicazioni .NET Framework che .NET Core.
-3. **Come posso gestire in modo efficiente cartelle di lavoro di grandi dimensioni?**
-   - Si consiglia di elaborare i fogli in batch per gestire meglio l'utilizzo della memoria.
-4. **Cosa succede se il foglio originale contiene formule che fanno riferimento ad altri fogli?**
-   - Assicurarsi che i riferimenti vengano aggiornati correttamente quando si copiano i fogli.
-5. **Dove posso trovare altri esempi di utilizzo di Aspose.Cells?**
-   - Scopri l'ufficiale [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/net/).
+
+**Posso copiare più fogli contemporaneamente?**  
+Sì, scorrere un elenco di nomi di fogli e utilizzare `AddCopy` per ciascuno.
+
+**Aspose.Cells è compatibile solo con .NET Core?**  
+No, supporta sia le applicazioni .NET Framework che .NET Core.
+
+**Come posso gestire in modo efficiente cartelle di lavoro di grandi dimensioni?**  
+Si consiglia di elaborare i fogli in batch per gestire meglio l'utilizzo della memoria.
+
+**Cosa succede se il foglio originale contiene formule che fanno riferimento ad altri fogli?**  
+Assicurarsi che i riferimenti vengano aggiornati correttamente quando si copiano i fogli.
+
+**Dove posso trovare altri esempi di utilizzo di Aspose.Cells?**  
+Scopri l'ufficiale [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/net/).
+
 ## Risorse
 - **Documentazione**: Esplora le guide e i riferimenti API su [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/net/).
 - **Scaricamento**: Ottieni l'ultima versione da [Rilasci di Aspose](https://releases.aspose.com/cells/net/).

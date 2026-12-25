@@ -127,16 +127,21 @@ Bước này sẽ ghi tệp PDF đã tối ưu hóa của bạn vào thư mục 
 Bằng cách làm theo hướng dẫn này, bạn đã học cách tải tệp Excel vào `Workbook` đối tượng và lưu dưới dạng PDF được tối ưu hóa bằng Aspose.Cells for Java. Những kỹ năng này vô cùng hữu ích trong nhiều tình huống chuyên nghiệp, nơi hiệu quả và chất lượng là tối quan trọng. Sẵn sàng nâng cao kỹ năng của bạn? Khám phá các tính năng nâng cao hơn của Aspose.Cells!
 
 ## Phần Câu hỏi thường gặp
-1. **Phiên bản JDK tối thiểu cần có cho Aspose.Cells là bao nhiêu?**
-   - JDK 8 trở lên.
-2. **Làm thế nào để giảm kích thước tệp PDF bằng Aspose.Cells?**
-   - Sử dụng `PdfSaveOptions` với các loại tối ưu hóa như `MINIMUM_SIZE`.
-3. **Aspose.Cells có thể xử lý các tệp Excel phức tạp có macro không?**
-   - Có, nhưng một số tính năng nhất định có thể yêu cầu phải trả phí để có đầy đủ chức năng.
-4. **Có giới hạn số lượng trang tính tôi có thể chuyển đổi sang PDF không?**
-   - Không có giới hạn cố hữu, nhưng hiệu suất có thể thay đổi tùy theo tài nguyên hệ thống.
-5. **Làm thế nào để khắc phục sự cố đường dẫn tệp trong Aspose.Cells?**
-   - Đảm bảo tất cả các thư mục được chỉ định chính xác và có thể truy cập được bằng ứng dụng Java của bạn.
+
+**Phiên bản JDK tối thiểu cần có cho Aspose.Cells là bao nhiêu?**  
+JDK 8 trở lên.
+
+**Làm thế nào để giảm kích thước tệp PDF bằng Aspose.Cells?**  
+Sử dụng `PdfSaveOptions` với các loại tối ưu hóa như `MINIMUM_SIZE`.
+
+**Aspose.Cells có thể xử lý các tệp Excel phức tạp có macro không?**  
+Có, nhưng một số tính năng nhất định có thể yêu cầu phải trả phí để có đầy đủ chức năng.
+
+**Có giới hạn số lượng trang tính tôi có thể chuyển đổi sang PDF không?**  
+Không có giới hạn cố hữu, nhưng hiệu suất có thể thay đổi tùy theo tài nguyên hệ thống.
+
+**Làm thế nào để khắc phục sự cố đường dẫn tệp trong Aspose.Cells?**  
+Đảm bảo tất cả các thư mục được chỉ định chính xác và có thể truy cập được bằng ứng dụng Java của bạn.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/cells/java/)

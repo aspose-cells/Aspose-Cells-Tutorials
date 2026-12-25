@@ -124,16 +124,20 @@ Siap menguji kemampuan Anda? Cobalah menerapkan langkah-langkah ini dalam contoh
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells .NET-hez?**
-   - Pustaka untuk mengelola file Excel secara terprogram, menawarkan fitur seperti AutoFilter tanpa perlu menginstal Microsoft Office.
-2. **Bagaimana cara menerapkan filter ke beberapa kolom sekaligus?**
-   - Mengatur `AutoFilter.Range` properti dengan rentang yang mencakup semua kolom yang diinginkan.
-3. **Dapatkah saya menggunakan Aspose.Cells dalam proyek komersial?**
-   - Ya, tetapi Anda memerlukan lisensi yang valid untuk penggunaan komersial.
-4. **Apa saja masalah umum saat menggunakan Aspose.Cells?**
-   - Kesalahan jalur berkas dan masalah izin sering terjadi; pastikan jalurnya benar dan dapat diakses.
-5. **Apakah ada dukungan yang tersedia jika saya mengalami masalah?**
-   - Ya, kunjungi [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9) közösségi szakértők és az Aspose munkatársainak segítségét kérem.
+**Mi az Aspose.Cells .NET-hez?**  
+Pustaka untuk mengelola file Excel secara terprogram, menawarkan fitur seperti AutoFilter tanpa perlu menginstal Microsoft Office.
+
+**Bagaimana cara menerapkan filter ke beberapa kolom sekaligus?**  
+Mengatur `AutoFilter.Range` properti dengan rentang yang mencakup semua kolom yang diinginkan.
+
+**Dapatkah saya menggunakan Aspose.Cells dalam proyek komersial?**  
+Ya, tetapi Anda memerlukan lisensi yang valid untuk penggunaan komersial.
+
+**Apa saja masalah umum saat menggunakan Aspose.Cells?**  
+Kesalahan jalur berkas dan masalah izin sering terjadi; pastikan jalurnya benar dan dapat diakses.
+
+**Apakah ada dukungan yang tersedia jika saya mengalami masalah?**  
+Ya, kunjungi [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9) közösségi szakértők és az Aspose munkatársainak segítségét kérem.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Cells .NET dokumentáció](https://reference.aspose.com/cells/net/)

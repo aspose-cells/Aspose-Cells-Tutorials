@@ -139,20 +139,20 @@ wb.Save(outputDir + "/RefreshAndCalculatePivotTable_out.pdf", SaveFormat.Pdf);
 
 ## 常見問題部分
 
-1. **如何使用 Aspose.Cells 處理大型 Excel 檔案？**
-   - 利用節省記憶體的方法，例如使用串流和及時處理物件。
+**如何使用 Aspose.Cells 處理大型 Excel 檔案？**  
+利用節省記憶體的方法，例如使用串流和及時處理物件。
 
-2. **我可以將 Excel 檔案轉換為 PDF 以外的其他格式嗎？**
-   - 是的，Aspose.Cells 支援各種格式，如 XLSX、CSV、HTML 等。
+**我可以將 Excel 檔案轉換為 PDF 以外的其他格式嗎？**  
+是的，Aspose.Cells 支援各種格式，如 XLSX、CSV、HTML 等。
 
-3. **如果我的資料透視表包含需要重新計算的公式怎麼辦？**
-   - 確保您撥打 `pt.CalculateData()` 刷新資料後即可獲得準確的結果。
+**如果我的資料透視表包含需要重新計算的公式怎麼辦？**  
+確保您撥打 `pt.CalculateData()` 刷新資料後即可獲得準確的結果。
 
-4. **有沒有辦法依照計畫自動更新 Excel 檔案？**
-   - 是的，將您的程式碼整合到批次腳本中或使用任務規劃程式。
+**有沒有辦法依照計畫自動更新 Excel 檔案？**  
+是的，將您的程式碼整合到批次腳本中或使用任務規劃程式。
 
-5. **我可以使用 Aspose.Cells 一次修改多個儲存格嗎？**
-   - 絕對地！使用單元格範圍並批次應用變更以提高效率。
+**我可以使用 Aspose.Cells 一次修改多個儲存格嗎？**  
+絕對地！使用單元格範圍並批次應用變更以提高效率。
 
 ## 資源
 - **文件:** [Aspose Cells 文檔](https://reference.aspose.com/cells/net/)

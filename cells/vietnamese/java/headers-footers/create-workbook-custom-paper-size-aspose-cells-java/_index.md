@@ -146,16 +146,21 @@ Trong hướng dẫn này, chúng tôi đã khám phá cách tạo sổ làm vi�
 Để khám phá thêm các tính năng của Aspose.Cells, hãy đi sâu vào [tài liệu](https://reference.aspose.com/cells/java/) hoặc thử nghiệm các cấu hình khác nhau để phù hợp với nhu cầu của bạn.
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để thay đổi kích thước giấy mặc định?**
-   - Sử dụng `customPaperSize()` phương pháp trong lớp PageSetup.
-2. **Aspose.Cells có thể xử lý các tệp Excel lớn một cách hiệu quả không?**
-   - Có, nó được thiết kế để xử lý các tập dữ liệu lớn với hiệu suất được tối ưu hóa.
-3. **Tôi có cần giấy phép để sử dụng Aspose.Cells không?**
-   - Có bản dùng thử miễn phí; tuy nhiên, cần có giấy phép để sử dụng cho mục đích thương mại.
-4. **Làm thế nào để chuyển đổi tệp Excel sang PDF bằng Java?**
-   - Sử dụng `save()` phương pháp với `SaveFormat.PDF`.
-5. **Một số vấn đề thường gặp khi thiết lập kích thước giấy tùy chỉnh là gì?**
-   - Đảm bảo kích thước phù hợp với khả năng của máy in và kiểm tra thiết lập môi trường của bạn.
+
+**Làm thế nào để thay đổi kích thước giấy mặc định?**  
+Sử dụng `customPaperSize()` phương pháp trong lớp PageSetup.
+
+**Aspose.Cells có thể xử lý các tệp Excel lớn một cách hiệu quả không?**  
+Có, nó được thiết kế để xử lý các tập dữ liệu lớn với hiệu suất được tối ưu hóa.
+
+**Tôi có cần giấy phép để sử dụng Aspose.Cells không?**  
+Có bản dùng thử miễn phí; tuy nhiên, cần có giấy phép để sử dụng cho mục đích thương mại.
+
+**Làm thế nào để chuyển đổi tệp Excel sang PDF bằng Java?**  
+Sử dụng `save()` phương pháp với `SaveFormat.PDF`.
+
+**Một số vấn đề thường gặp khi thiết lập kích thước giấy tùy chỉnh là gì?**  
+Đảm bảo kích thước phù hợp với khả năng của máy in và kiểm tra thiết lập môi trường của bạn.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/cells/java/)

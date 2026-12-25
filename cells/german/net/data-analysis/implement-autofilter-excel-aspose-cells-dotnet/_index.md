@@ -163,16 +163,20 @@ Erwägen Sie die Erkundung erweiterter Filteroptionen oder die Integration von A
 
 ## FAQ-Bereich
 
-1. **Wie installiere ich Aspose.Cells für .NET?**
-   - Verwenden Sie den NuGet-Paket-Manager oder die .NET-CLI wie oben gezeigt.
-2. **Kann ich Daten in mehreren Spalten gleichzeitig filtern?**
-   - Ja, Sie können Filter auf verschiedene Spalten anwenden, indem Sie die jeweiligen Bereiche und Bedingungen angeben.
-3. **Was passiert, wenn mein Bereich die verfügbaren Arbeitsblattzeilen überschreitet?**
-   - Stellen Sie sicher, dass der von Ihnen angegebene Bereich innerhalb der Abmessungen des aktuellen Arbeitsblatts liegt, um Fehler zu vermeiden.
-4. **Wie erhalte ich eine kostenlose Testlizenz für Aspose.Cells?**
-   - Besuchen Sie die offizielle Website und fordern Sie eine temporäre Lizenz zu Evaluierungszwecken an.
-5. **Ist es möglich, Änderungen rückgängig zu machen, wenn etwas schief geht?**
-   - Ja, erstellen Sie Sicherungskopien Ihrer Arbeitsmappen, bevor Sie Filter oder andere Änderungen anwenden.
+**Wie installiere ich Aspose.Cells für .NET?**  
+Verwenden Sie den NuGet-Paket-Manager oder die .NET-CLI wie oben gezeigt.
+
+**Kann ich Daten in mehreren Spalten gleichzeitig filtern?**  
+Ja, Sie können Filter auf verschiedene Spalten anwenden, indem Sie die jeweiligen Bereiche und Bedingungen angeben.
+
+**Was passiert, wenn mein Bereich die verfügbaren Arbeitsblattzeilen überschreitet?**  
+Stellen Sie sicher, dass der von Ihnen angegebene Bereich innerhalb der Abmessungen des aktuellen Arbeitsblatts liegt, um Fehler zu vermeiden.
+
+**Wie erhalte ich eine kostenlose Testlizenz für Aspose.Cells?**  
+Besuchen Sie die offizielle Website und fordern Sie eine temporäre Lizenz zu Evaluierungszwecken an.
+
+**Ist es möglich, Änderungen rückgängig zu machen, wenn etwas schief geht?**  
+Ja, erstellen Sie Sicherungskopien Ihrer Arbeitsmappen, bevor Sie Filter oder andere Änderungen anwenden.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/cells/net/)

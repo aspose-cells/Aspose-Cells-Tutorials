@@ -182,16 +182,21 @@ Al implementar Aspose.Cells para Java, puede administrar eficazmente los espacio
 ¿Listo para llevar tus proyectos Java al siguiente nivel? ¡Prueba estas soluciones hoy mismo y descubre la diferencia que marcan en el manejo de tus datos!
 
 ## Sección de preguntas frecuentes
-1. **¿Para qué se utiliza Aspose.Cells para Java?**
-   - Es una biblioteca diseñada para crear, modificar y convertir archivos Excel dentro de aplicaciones Java.
-2. **¿Cómo manejo libros de trabajo grandes con Aspose.Cells?**
-   - Optimice el uso de la memoria procesando datos en fragmentos más pequeños o aumentando el tamaño del montón de JVM.
-3. **¿Puedo utilizar Aspose.Cells sin comprar una licencia?**
-   - Sí, puedes comenzar con la prueba gratuita para explorar sus funcionalidades, pero es necesaria una compra para el uso comercial a largo plazo.
-4. **¿Cómo puedo eliminar espacios redundantes de HTML usando Java?**
-   - Usar `HtmlLoadOptions` y establecer `deleteRedundantSpaces(true)` al cargar su contenido HTML en un libro de trabajo Aspose.Cells.
-5. **¿El ajuste automático de columnas afecta el rendimiento?**
-   - El ajuste automático puede consumir muchos recursos para conjuntos de datos grandes, por lo que debe usarse con cuidado según el tamaño de los datos.
+
+**¿Para qué se utiliza Aspose.Cells para Java?**  
+Es una biblioteca diseñada para crear, modificar y convertir archivos Excel dentro de aplicaciones Java.
+
+**¿Cómo manejo libros de trabajo grandes con Aspose.Cells?**  
+Optimice el uso de la memoria procesando datos en fragmentos más pequeños o aumentando el tamaño del montón de JVM.
+
+**¿Puedo utilizar Aspose.Cells sin comprar una licencia?**  
+Sí, puedes comenzar con la prueba gratuita para explorar sus funcionalidades, pero es necesaria una compra para el uso comercial a largo plazo.
+
+**¿Cómo puedo eliminar espacios redundantes de HTML usando Java?**  
+Usar `HtmlLoadOptions` y establecer `deleteRedundantSpaces(true)` al cargar su contenido HTML en un libro de trabajo Aspose.Cells.
+
+**¿El ajuste automático de columnas afecta el rendimiento?**  
+El ajuste automático puede consumir muchos recursos para conjuntos de datos grandes, por lo que debe usarse con cuidado según el tamaño de los datos.
 
 ## Recursos
 - [Documentación de Java de Aspose.Cells](https://reference.aspose.com/cells/java/)

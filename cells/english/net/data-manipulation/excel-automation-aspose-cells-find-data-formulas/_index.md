@@ -148,16 +148,21 @@ By following this guide, you've learned how to leverage Aspose.Cells for .NET to
 Try implementing these techniques today and experience the power of automated Excel processing firsthand!
 
 ## FAQ Section
-1. **What is Aspose.Cells for .NET?**
-   - A powerful library that allows you to work with Excel files programmatically in a .NET environment.
-2. **How do I install Aspose.Cells for .NET?**
-   - Use either the .NET CLI or NuGet Package Manager as detailed above.
-3. **Can I find formulas using Aspose.Cells?**
-   - Yes, you can configure search options to locate specific formulas within your Excel files.
-4. **What are some common performance issues with large datasets?**
-   - Searching through vast ranges and inefficient memory management can slow down processing times.
-5. **How do I purchase a license for Aspose.Cells?**
-   - Visit the [Aspose Purchase](https://purchase.aspose.com/buy) page to learn more about licensing options.
+
+**What is Aspose.Cells for .NET?**  
+A powerful library that allows you to work with Excel files programmatically in a .NET environment.
+
+**How do I install Aspose.Cells for .NET?**  
+Use either the .NET CLI or NuGet Package Manager as detailed above.
+
+**Can I find formulas using Aspose.Cells?**  
+Yes, you can configure search options to locate specific formulas within your Excel files.
+
+**What are some common performance issues with large datasets?**  
+Searching through vast ranges and inefficient memory management can slow down processing times.
+
+**How do I purchase a license for Aspose.Cells?**  
+Visit the [Aspose Purchase](https://purchase.aspose.com/buy) page to learn more about licensing options.
 
 ## Resources
 - **Documentation:** Explore detailed guides at [Aspose Documentation](https://reference.aspose.com/cells/net/).

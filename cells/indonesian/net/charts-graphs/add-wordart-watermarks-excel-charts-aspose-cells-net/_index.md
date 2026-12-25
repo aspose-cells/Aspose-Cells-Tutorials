@@ -166,16 +166,20 @@ Dalam tutorial ini, kami menjajaki cara menambahkan tanda air WordArt ke bagan E
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells .NET-hez?**
-   - Pustaka yang memungkinkan pengembang untuk membuat, memanipulasi, dan mengonversi file Excel dalam aplikasi .NET.
-2. **Hogyan szerezhetek ideiglenes licencet az Aspose.Cells-hez?**
-   - Látogassa meg a [Aspose weboldal](https://purchase.aspose.com/temporary-license/) ideiglenes engedélyt kérni.
-3. **Bisakah saya menambahkan tanda air ke beberapa bagan sekaligus?**
-   - Ya, ulangi bagan di lembar kerja Anda dan terapkan potongan kode serupa ke setiap bagan.
-4. **Format apa yang didukung Aspose.Cells untuk menyimpan file?**
-   - Mendukung berbagai format file Excel seperti XLSX, XLS, CSV, dan lainnya.
-5. **Bagaimana cara memastikan tanda air saya terlihat namun tidak mengganggu?**
-   - Sesuaikan transparansi dan ukuran font WordArt untuk mencapai keseimbangan antara visibilitas dan kehalusan.
+**Mi az Aspose.Cells .NET-hez?**  
+Pustaka yang memungkinkan pengembang untuk membuat, memanipulasi, dan mengonversi file Excel dalam aplikasi .NET.
+
+**Hogyan szerezhetek ideiglenes licencet az Aspose.Cells-hez?**  
+Látogassa meg a [Aspose weboldal](https://purchase.aspose.com/temporary-license/) ideiglenes engedélyt kérni.
+
+**Bisakah saya menambahkan tanda air ke beberapa bagan sekaligus?**  
+Ya, ulangi bagan di lembar kerja Anda dan terapkan potongan kode serupa ke setiap bagan.
+
+**Format apa yang didukung Aspose.Cells untuk menyimpan file?**  
+Mendukung berbagai format file Excel seperti XLSX, XLS, CSV, dan lainnya.
+
+**Bagaimana cara memastikan tanda air saya terlihat namun tidak mengganggu?**  
+Sesuaikan transparansi dan ukuran font WordArt untuk mencapai keseimbangan antara visibilitas dan kehalusan.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

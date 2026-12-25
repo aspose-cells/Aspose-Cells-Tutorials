@@ -164,20 +164,20 @@ Workbook workbook = new Workbook(dataDir + "WebExtensionsSample.xlsx");
 
 ## 常见问题解答部分
 
-1. **如何开始使用 Aspose.Cells for Java？**
-   - 首先将其作为依赖项添加到您的 Maven 或 Gradle 项目中，然后按照此处提供的设置说明进行操作。
+**如何开始使用 Aspose.Cells for Java？**  
+首先将其作为依赖项添加到您的 Maven 或 Gradle 项目中，然后按照此处提供的设置说明进行操作。
 
-2. **我可以同时管理多个 Web 扩展吗？**
-   - 是的，您可以遍历与工作簿的工作表相关的所有任务窗格。
+**我可以同时管理多个 Web 扩展吗？**  
+是的，您可以遍历与工作簿的工作表相关的所有任务窗格。
 
-3. **使用 Aspose.Cells for Java 时有哪些常见问题？**
-   - 常见问题包括文件路径不正确和库版本不匹配；确保您的设置符合本教程中概述的要求。
+**使用 Aspose.Cells for Java 时有哪些常见问题？**  
+常见问题包括文件路径不正确和库版本不匹配；确保您的设置符合本教程中概述的要求。
 
-4. **使用 Aspose.Cells for Java 时如何优化性能？**
-   - 使用高效的内存管理实践并针对您的特定用例优化 JVM 设置。
+**使用 Aspose.Cells for Java 时如何优化性能？**  
+使用高效的内存管理实践并针对您的特定用例优化 JVM 设置。
 
-5. **在哪里可以找到有关 Aspose.Cells for Java 的更多资源？**
-   - 访问 [Aspose 文档](https://reference.aspose.com/cells/java/) 并探索其他教程、指南和论坛。
+**在哪里可以找到有关 Aspose.Cells for Java 的更多资源？**  
+访问 [Aspose 文档](https://reference.aspose.com/cells/java/) 并探索其他教程、指南和论坛。
 
 ## 资源
 - **文档**： [Aspose Cells 文档](https://reference.aspose.com/cells/java/)

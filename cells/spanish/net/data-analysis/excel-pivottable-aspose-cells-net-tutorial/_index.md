@@ -161,16 +161,21 @@ Ha aprendido a usar Aspose.Cells para .NET para administrar tablas dinámicas de
 **Llamada a la acción:** ¡Implemente esta solución en su próximo proyecto y transforme sus flujos de trabajo de Excel!
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo instalo Aspose.Cells para .NET?**
-   - Utilice el administrador de paquetes NuGet o el comando CLI de .NET como se describe anteriormente.
-2. **¿Puedo utilizar Aspose.Cells sin una licencia?**
-   - Sí, comience con una prueba gratuita para evaluar las funciones.
-3. **¿Cuál es la diferencia entre totales generales y subtotales en las tablas dinámicas?**
-   - Los totales generales proporcionan un resumen general de todas las filas de datos, mientras que los subtotales ofrecen resúmenes en diferentes niveles dentro de la jerarquía de datos.
-4. **¿Es posible automatizar tareas de Excel utilizando Aspose.Cells?**
-   - ¡Por supuesto! Aspose.Cells permite amplias capacidades de automatización en libros de Excel.
-5. **¿Dónde puedo encontrar más recursos sobre Aspose.Cells?**
-   - Explora el [documentación oficial](https://reference.aspose.com/cells/net/) y foros de apoyo comunitario para obtener más orientación.
+
+**¿Cómo instalo Aspose.Cells para .NET?**  
+Utilice el administrador de paquetes NuGet o el comando CLI de .NET como se describe anteriormente.
+
+**¿Puedo utilizar Aspose.Cells sin una licencia?**  
+Sí, comience con una prueba gratuita para evaluar las funciones.
+
+**¿Cuál es la diferencia entre totales generales y subtotales en las tablas dinámicas?**  
+Los totales generales proporcionan un resumen general de todas las filas de datos, mientras que los subtotales ofrecen resúmenes en diferentes niveles dentro de la jerarquía de datos.
+
+**¿Es posible automatizar tareas de Excel utilizando Aspose.Cells?**  
+¡Por supuesto! Aspose.Cells permite amplias capacidades de automatización en libros de Excel.
+
+**¿Dónde puedo encontrar más recursos sobre Aspose.Cells?**  
+Explora el [documentación oficial](https://reference.aspose.com/cells/net/) y foros de apoyo comunitario para obtener más orientación.
 
 ## Recursos
 - Documentación: [Referencia de la API de Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

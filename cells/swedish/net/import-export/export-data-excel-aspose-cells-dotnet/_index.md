@@ -134,16 +134,20 @@ Den här guiden har visat hur man exporterar data från Excel med Aspose.Cells f
 
 ## Vanliga frågor (H2)
 
-1. **Vad är Aspose.Cells?**
-   - Ett omfattande bibliotek för hantering av Excel-filer i .NET-miljöer.
-2. **Hur får jag en gratis provlicens?**
-   - Besök [Aspose tillfällig licenssida](https://purchase.aspose.com/temporary-license/) att begära en.
-3. **Kan jag exportera data från flera kalkylblad samtidigt?**
-   - Ja, upprepa `Workbook.Worksheets` och använd liknande logik för varje kalkylblad.
-4. **Vilka filformat stöds av Aspose.Cells?**
-   - Den stöder ett brett utbud av format, inklusive XLS, XLSX, CSV och mer.
-5. **Hur hanterar jag undantag när jag arbetar med filer?**
-   - Implementera try-catch-block runt filoperationer för att hantera fel på ett smidigt sätt.
+**Vad är Aspose.Cells?**  
+Ett omfattande bibliotek för hantering av Excel-filer i .NET-miljöer.
+
+**Hur får jag en gratis provlicens?**  
+Besök [Aspose tillfällig licenssida](https://purchase.aspose.com/temporary-license/) att begära en.
+
+**Kan jag exportera data från flera kalkylblad samtidigt?**  
+Ja, upprepa `Workbook.Worksheets` och använd liknande logik för varje kalkylblad.
+
+**Vilka filformat stöds av Aspose.Cells?**  
+Den stöder ett brett utbud av format, inklusive XLS, XLSX, CSV och mer.
+
+**Hur hanterar jag undantag när jag arbetar med filer?**  
+Implementera try-catch-block runt filoperationer för att hantera fel på ett smidigt sätt.
 
 ## Resurser (H2)
 

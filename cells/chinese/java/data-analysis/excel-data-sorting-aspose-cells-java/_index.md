@@ -205,16 +205,20 @@ Aspose.Cells Java 提供多种 Excel 数据处理功能。以下是一些实际�
 
 ## 常见问题解答部分
 
-1. **什么是 Aspose.Cells for Java？**
-   - 允许在 Java 应用程序内以编程方式操作 Excel 文件的库。
-2. **如何在我的项目中设置 Aspose.Cells？**
-   - 将依赖项添加到您的 Maven 或 Gradle 构建配置并从 Aspose 的站点下载 JAR。
-3. **我可以根据多个标准对数据进行排序吗？**
-   - 是的，通过设置多个键和订单 `DataSorter`。
-4. **Aspose.Cells 的临时许可证是什么？**
-   - 临时许可证提供对所有功能的完全访问权限，不受评估目的的限制。
-5. **如何高效地处理大型 Excel 文件？**
-   - 谨慎管理内存，并在必要时考虑增加 Java 的堆大小。
+**什么是 Aspose.Cells for Java？**  
+允许在 Java 应用程序内以编程方式操作 Excel 文件的库。
+
+**如何在我的项目中设置 Aspose.Cells？**  
+将依赖项添加到您的 Maven 或 Gradle 构建配置并从 Aspose 的站点下载 JAR。
+
+**我可以根据多个标准对数据进行排序吗？**  
+是的，通过设置多个键和订单 `DataSorter`。
+
+**Aspose.Cells 的临时许可证是什么？**  
+临时许可证提供对所有功能的完全访问权限，不受评估目的的限制。
+
+**如何高效地处理大型 Excel 文件？**  
+谨慎管理内存，并在必要时考虑增加 Java 的堆大小。
 
 ## 资源
 - [Aspose.Cells文档](https://reference.aspose.com/cells/java/)

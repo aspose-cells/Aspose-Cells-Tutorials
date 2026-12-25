@@ -93,16 +93,22 @@ Ao trabalhar com grandes conjuntos de dados, considere as seguintes dicas para o
 Agora você aprendeu a inserir linhas com eficiência em uma planilha do Excel usando o Aspose.Cells para .NET. Este guia abordou a configuração da biblioteca, a implementação da inserção de linhas e forneceu insights sobre aplicações práticas e considerações de desempenho.
 **Próximos passos:** Explore outros recursos do Aspose.Cells, como formatação de células ou validação de dados, para aprimorar ainda mais seus recursos de automação do Excel.
 ## Seção de perguntas frequentes (H2)
-1. **Como lidar com arquivos grandes do Excel com o Aspose.Cells?**
-   - Use técnicas de streaming e operações em lote para gerenciar a memória com eficiência.
-2. **Posso inserir várias linhas de uma vez usando Aspose.Cells?**
-   - Sim, use o `InsertRows` método para inserir mais de uma linha simultaneamente.
-3. **E se o formato do meu arquivo Excel for diferente (por exemplo, .xlsx)?**
-   - O Aspose.Cells suporta vários formatos; basta ajustar a extensão do caminho do arquivo e a inicialização de acordo.
-4. **Existe um limite para quantas linhas posso inserir?**
-   - limite geralmente depende da memória do sistema, mas o Aspose.Cells lida com arquivos grandes de forma eficaz com o gerenciamento adequado de recursos.
-5. **Como lidar com exceções durante operações do Excel?**
-   - Implemente blocos try-catch em seu código para gerenciar erros com elegância e garantir que os recursos sejam liberados corretamente.
+
+**Como lidar com arquivos grandes do Excel com o Aspose.Cells?**  
+Use técnicas de streaming e operações em lote para gerenciar a memória com eficiência.
+
+**Posso inserir várias linhas de uma vez usando Aspose.Cells?**  
+Sim, use o `InsertRows` método para inserir mais de uma linha simultaneamente.
+
+**E se o formato do meu arquivo Excel for diferente (por exemplo, .xlsx)?**  
+O Aspose.Cells suporta vários formatos; basta ajustar a extensão do caminho do arquivo e a inicialização de acordo.
+
+**Existe um limite para quantas linhas posso inserir?**  
+limite geralmente depende da memória do sistema, mas o Aspose.Cells lida com arquivos grandes de forma eficaz com o gerenciamento adequado de recursos.
+
+**Como lidar com exceções durante operações do Excel?**  
+Implemente blocos try-catch em seu código para gerenciar erros com elegância e garantir que os recursos sejam liberados corretamente.
+
 ## Recursos
 - [Documentação do Aspose.Cells para .NET](https://reference.aspose.com/cells/net/)
 - [Baixe Aspose.Cells para .NET](https://releases.aspose.com/cells/net/)

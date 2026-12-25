@@ -184,16 +184,20 @@ Mit Aspose.Cells können Sie die Art und Weise, wie Sie Excel-Daten in Java vera
 
 ## FAQ-Bereich
 
-1. **Wie wende ich Stile effizient auf mehrere Zellen an?**
-   - Erstellen und verwenden Sie Stilobjekte erneut, anstatt für jede Zelle neue zu definieren.
-2. **Kann Aspose.Cells große Excel-Dateien problemlos verarbeiten?**
-   - Ja, aber denken Sie darüber nach, Ihren Code zu optimieren und effiziente Speicherverwaltungsverfahren anzuwenden.
-3. **Ist es möglich, die Datenvalidierung über mehrere Blätter hinweg zu automatisieren?**
-   - Absolut! Verwenden Sie die arbeitsmappenweiten Datenvalidierungsmethoden von Aspose.Cells.
-4. **Wie stelle ich sicher, dass meine Anwendung mit Aspose.Cells skalierbar ist?**
-   - Nutzen Sie die Stapelverarbeitung und vermeiden Sie die redundante Objekterstellung in Schleifen.
-5. **Welche häufigen Fehler gibt es beim Formatieren von Excel-Dateien mit Java?**
-   - Die Wiederverwendung von Stilen wird übersehen, die Fehlerbehandlung ist unsachgemäß und Leistungsoptimierungen werden vernachlässigt.
+**Wie wende ich Stile effizient auf mehrere Zellen an?**  
+Erstellen und verwenden Sie Stilobjekte erneut, anstatt für jede Zelle neue zu definieren.
+
+**Kann Aspose.Cells große Excel-Dateien problemlos verarbeiten?**  
+Ja, aber denken Sie darüber nach, Ihren Code zu optimieren und effiziente Speicherverwaltungsverfahren anzuwenden.
+
+**Ist es möglich, die Datenvalidierung über mehrere Blätter hinweg zu automatisieren?**  
+Absolut! Verwenden Sie die arbeitsmappenweiten Datenvalidierungsmethoden von Aspose.Cells.
+
+**Wie stelle ich sicher, dass meine Anwendung mit Aspose.Cells skalierbar ist?**  
+Nutzen Sie die Stapelverarbeitung und vermeiden Sie die redundante Objekterstellung in Schleifen.
+
+**Welche häufigen Fehler gibt es beim Formatieren von Excel-Dateien mit Java?**  
+Die Wiederverwendung von Stilen wird übersehen, die Fehlerbehandlung ist unsachgemäß und Leistungsoptimierungen werden vernachlässigt.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/cells/java/)

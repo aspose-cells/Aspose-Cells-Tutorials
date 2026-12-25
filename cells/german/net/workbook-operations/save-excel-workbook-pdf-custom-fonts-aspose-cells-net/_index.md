@@ -98,16 +98,21 @@ Um Ihre Fähigkeiten weiter zu verbessern, erkunden Sie die zusätzlichen Funkti
 **Nächste Schritte**: Versuchen Sie, diese Lösung in Ihren Projekten zu implementieren, und experimentieren Sie mit anderen Anpassungsoptionen von Aspose.Cells.
 
 ## FAQ-Bereich
-1. **Welche Dateiformate kann ich für benutzerdefinierte Schriftarten verwenden?**
-   - Zu den unterstützten Schriftformaten gehören .ttf- und .otf-Dateien.
-2. **Kann ich diese Einstellungen gleichzeitig auf mehrere Arbeitsmappen anwenden?**
-   - Ja, Sie können die `IndividualFontConfigs` einmal und verwenden Sie es in verschiedenen Arbeitsmappen wieder.
-3. **Ist die Nutzung von Aspose.Cells kostenlos?**
-   - Eine Testversion ist zur Evaluierung verfügbar. Für den vollen Funktionsumfang ist eine Lizenz erforderlich.
-4. **Kann ich diese Funktion in andere Systeme integrieren?**
-   - Ja, Sie können Aspose.Cells problemlos in Ihre vorhandenen .NET-Anwendungen und -Workflows integrieren.
-5. **Wie gehe ich mit Problemen bei der Schriftartlizenzierung um?**
-   - Stellen Sie sicher, dass Sie über die erforderlichen Lizenzen für alle in Ihren Dokumenten verwendeten benutzerdefinierten Schriftarten verfügen.
+
+**Welche Dateiformate kann ich für benutzerdefinierte Schriftarten verwenden?**  
+Zu den unterstützten Schriftformaten gehören .ttf- und .otf-Dateien.
+
+**Kann ich diese Einstellungen gleichzeitig auf mehrere Arbeitsmappen anwenden?**  
+Ja, Sie können die `IndividualFontConfigs` einmal und verwenden Sie es in verschiedenen Arbeitsmappen wieder.
+
+**Ist die Nutzung von Aspose.Cells kostenlos?**  
+Eine Testversion ist zur Evaluierung verfügbar. Für den vollen Funktionsumfang ist eine Lizenz erforderlich.
+
+**Kann ich diese Funktion in andere Systeme integrieren?**  
+Ja, Sie können Aspose.Cells problemlos in Ihre vorhandenen .NET-Anwendungen und -Workflows integrieren.
+
+**Wie gehe ich mit Problemen bei der Schriftartlizenzierung um?**  
+Stellen Sie sicher, dass Sie über die erforderlichen Lizenzen für alle in Ihren Dokumenten verwendeten benutzerdefinierten Schriftarten verfügen.
 
 ## Ressourcen
 - [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/)

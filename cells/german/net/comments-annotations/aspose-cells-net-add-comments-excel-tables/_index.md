@@ -110,16 +110,21 @@ Herzlichen Glückwunsch! Sie haben mit Aspose.Cells .NET erfolgreich Kommentare 
 Experimentieren Sie mit diesen Konzepten, um zu sehen, wie sie in Ihre Projekte passen.
 
 ## FAQ-Bereich
-1. **Wie installiere ich Aspose.Cells?** 
-   Installieren Sie über NuGet mit `dotnet add package Aspose.Cells` oder über die Package Manager-Konsole.
-2. **Kann ich diese Bibliothek in einer .NET Core-Anwendung verwenden?**
-   Ja, Aspose.Cells unterstützt sowohl .NET Framework- als auch .NET Core-Anwendungen.
-3. **Was ist, wenn meine Excel-Datei mehrere Listenobjekte enthält?**
-   Greifen Sie auf sie über ihre Indizes zu, wie `worksheet.ListObjects[index]`.
-4. **Fallen bei der Nutzung von Aspose.Cells Kosten an?**
-   Eine kostenlose Testversion ist verfügbar, für den produktiven Einsatz kann jedoch ein Lizenzkauf oder die Beantragung einer vorübergehenden Lizenz erforderlich sein.
-5. **Wie kann ich den Kommentartext weiter anpassen?**
-   Entdecken Sie weitere Eigenschaften von `ListObject.Comment` um Ihre Kommentare nach Bedarf zu formatieren und zu gestalten.
+
+**Wie installiere ich Aspose.Cells?**  
+Installieren Sie über NuGet mit `dotnet add package Aspose.Cells` oder über die Package Manager-Konsole.
+
+**Kann ich diese Bibliothek in einer .NET Core-Anwendung verwenden?**  
+Ja, Aspose.Cells unterstützt sowohl .NET Framework- als auch .NET Core-Anwendungen.
+
+**Was ist, wenn meine Excel-Datei mehrere Listenobjekte enthält?**  
+Greifen Sie auf sie über ihre Indizes zu, wie `worksheet.ListObjects[index]`.
+
+**Fallen bei der Nutzung von Aspose.Cells Kosten an?**  
+Eine kostenlose Testversion ist verfügbar, für den produktiven Einsatz kann jedoch ein Lizenzkauf oder die Beantragung einer vorübergehenden Lizenz erforderlich sein.
+
+**Wie kann ich den Kommentartext weiter anpassen?**  
+Entdecken Sie weitere Eigenschaften von `ListObject.Comment` um Ihre Kommentare nach Bedarf zu formatieren und zu gestalten.
 
 ## Ressourcen
 - [Aspose.Cells .NET-Dokumentation](https://reference.aspose.com/cells/net/)

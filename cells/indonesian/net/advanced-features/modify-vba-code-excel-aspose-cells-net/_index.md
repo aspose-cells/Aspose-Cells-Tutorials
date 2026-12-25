@@ -148,20 +148,20 @@ Dengan mengikuti panduan ini, Anda dapat memeriksa tanda tangan VBA dalam file E
 
 ## GYIK szekció (H2)
 
-1. **Apa manfaat menggunakan Aspose.Cells untuk memodifikasi kode VBA?**
-   - Menyediakan pendekatan terprogram yang lancar untuk menangani berkas Excel, ideal untuk tugas otomatisasi skala besar.
+**Apa manfaat menggunakan Aspose.Cells untuk memodifikasi kode VBA?**  
+Menyediakan pendekatan terprogram yang lancar untuk menangani berkas Excel, ideal untuk tugas otomatisasi skala besar.
 
-2. **Bisakah saya memodifikasi beberapa modul sekaligus dengan Aspose.Cells?**
-   - Ya, Anda dapat mengulangi dan memodifikasi setiap modul sesuai kebutuhan dalam proyek Anda.
+**Bisakah saya memodifikasi beberapa modul sekaligus dengan Aspose.Cells?**  
+Ya, Anda dapat mengulangi dan memodifikasi setiap modul sesuai kebutuhan dalam proyek Anda.
 
-3. **Apa saja masalah umum saat memeriksa tanda tangan VBA?**
-   - Pastikan buku kerja tidak rusak dan berisi proyek VBA yang valid untuk memulai.
+**Apa saja masalah umum saat memeriksa tanda tangan VBA?**  
+Pastikan buku kerja tidak rusak dan berisi proyek VBA yang valid untuk memulai.
 
-4. **Hogyan kezeli az Aspose.Cells a nagy Excel fájlokat?**
-   - Menawarkan teknik manajemen memori yang efisien untuk menangani kumpulan data yang lebih besar tanpa penurunan kinerja yang signifikan.
+**Hogyan kezeli az Aspose.Cells a nagy Excel fájlokat?**  
+Menawarkan teknik manajemen memori yang efisien untuk menangani kumpulan data yang lebih besar tanpa penurunan kinerja yang signifikan.
 
-5. **Apakah ada dukungan untuk bahasa non-Inggris di Aspose.Cells?**
-   - Ya, Aspose.Cells mendukung banyak bahasa dan dapat mengelola format data internasional.
+**Apakah ada dukungan untuk bahasa non-Inggris di Aspose.Cells?**  
+Ya, Aspose.Cells mendukung banyak bahasa dan dapat mengelola format data internasional.
 
 ## Erőforrás
 

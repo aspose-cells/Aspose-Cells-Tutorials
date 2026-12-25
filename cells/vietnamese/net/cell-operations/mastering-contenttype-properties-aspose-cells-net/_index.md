@@ -141,16 +141,21 @@ Bây giờ bạn đã thành thạo việc thêm và quản lý Thuộc tính Co
 Sẵn sàng cải thiện các giải pháp Excel của bạn? Triển khai giải pháp này vào dự án tiếp theo của bạn và xem sự khác biệt mà nó tạo ra!
 
 ## Phần Câu hỏi thường gặp
-1. **Thuộc tính ContentType trong Aspose.Cells dành cho .NET là gì?**
-   - Đây là thuộc tính tùy chỉnh mà bạn có thể thêm vào bảng tính Excel để quản lý siêu dữ liệu hoặc thông tin bổ sung.
-2. **Tôi có thể sử dụng Thuộc tính ContentType với các ngôn ngữ lập trình khác được Aspose.Cells hỗ trợ không?**
-   - Có, các chức năng tương tự có sẵn trong nhiều ngôn ngữ lập trình khác nhau như Java và C++.
-3. **Tôi phải xử lý lỗi như thế nào khi thêm Thuộc tính ContentType?**
-   - Bọc mã của bạn trong các khối try-catch để quản lý ngoại lệ một cách khéo léo.
-4. **Số lượng tối đa Thuộc tính ContentType được phép cho mỗi sổ làm việc là bao nhiêu?**
-   - Không có giới hạn cụ thể, nhưng hãy đảm bảo sử dụng chúng một cách thận trọng vì lý do hiệu suất.
-5. **Tôi có thể xóa Thuộc tính ContentType khỏi một bảng tính hiện có không?**
-   - Có, bạn có thể sử dụng các phương thức do Aspose.Cells cung cấp để xóa hoặc sửa đổi các thuộc tính này.
+
+**Thuộc tính ContentType trong Aspose.Cells dành cho .NET là gì?**  
+Đây là thuộc tính tùy chỉnh mà bạn có thể thêm vào bảng tính Excel để quản lý siêu dữ liệu hoặc thông tin bổ sung.
+
+**Tôi có thể sử dụng Thuộc tính ContentType với các ngôn ngữ lập trình khác được Aspose.Cells hỗ trợ không?**  
+Có, các chức năng tương tự có sẵn trong nhiều ngôn ngữ lập trình khác nhau như Java và C++.
+
+**Tôi phải xử lý lỗi như thế nào khi thêm Thuộc tính ContentType?**  
+Bọc mã của bạn trong các khối try-catch để quản lý ngoại lệ một cách khéo léo.
+
+**Số lượng tối đa Thuộc tính ContentType được phép cho mỗi sổ làm việc là bao nhiêu?**  
+Không có giới hạn cụ thể, nhưng hãy đảm bảo sử dụng chúng một cách thận trọng vì lý do hiệu suất.
+
+**Tôi có thể xóa Thuộc tính ContentType khỏi một bảng tính hiện có không?**  
+Có, bạn có thể sử dụng các phương thức do Aspose.Cells cung cấp để xóa hoặc sửa đổi các thuộc tính này.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/cells/net/)

@@ -131,20 +131,20 @@ Pronto para se aprofundar? Experimente implementar essas soluções em seus proj
 
 ## Seção de perguntas frequentes
 
-1. **Como lidar com arquivos grandes do Excel com hiperlinks de forma eficiente?**
-   - Use os métodos de eficiência de memória do Aspose e processe dados em lotes menores.
+**Como lidar com arquivos grandes do Excel com hiperlinks de forma eficiente?**  
+Use os métodos de eficiência de memória do Aspose e processe dados em lotes menores.
 
-2. **Posso modificar vários hiperlinks de uma só vez?**
-   - Sim, itere através do `Hyperlink[]` matriz para aplicar alterações em um intervalo.
+**Posso modificar vários hiperlinks de uma só vez?**  
+Sim, itere através do `Hyperlink[]` matriz para aplicar alterações em um intervalo.
 
-3. **E se meu intervalo de hiperlinks for dinâmico?**
-   - Use métodos de planilha para determinar intervalos dinamicamente com base em seus critérios.
+**E se meu intervalo de hiperlinks for dinâmico?**  
+Use métodos de planilha para determinar intervalos dinamicamente com base em seus critérios.
 
-4. **Há suporte para outros formatos de planilha?**
-   - Aspose.Cells suporta vários formatos, incluindo CSV, PDF e muito mais.
+**Há suporte para outros formatos de planilha?**  
+Aspose.Cells suporta vários formatos, incluindo CSV, PDF e muito mais.
 
-5. **Como soluciono problemas comuns com hiperlinks no Aspose.Cells?**
-   - Consulte a documentação oficial e os fóruns para obter orientações sobre mensagens de erro ou comportamento inesperado.
+**Como soluciono problemas comuns com hiperlinks no Aspose.Cells?**  
+Consulte a documentação oficial e os fóruns para obter orientações sobre mensagens de erro ou comportamento inesperado.
 
 ## Recursos
 

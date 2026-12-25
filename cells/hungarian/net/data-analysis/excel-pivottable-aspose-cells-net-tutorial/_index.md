@@ -161,16 +161,21 @@ Megtanultad, hogyan használd az Aspose.Cells for .NET-et a pivottáblák haték
 **Cselekvésre ösztönzés:** Alkalmazd ezt a megoldást a következő projektedben, és alakítsd át az Excel munkafolyamataidat!
 
 ## GYIK szekció
-1. **Hogyan telepíthetem az Aspose.Cells for .NET-et?**
-   - Használja a NuGet csomagkezelőt vagy a .NET CLI parancsot a fent leírtak szerint.
-2. **Használhatom az Aspose.Cells-t licenc nélkül?**
-   - Igen, kezdje egy ingyenes próbaverzióval a funkciók kiértékeléséhez.
-3. **Mi a különbség a végösszegek és a részösszegek között a PivotTables-ben?**
-   - A végösszegek az összes adatsor átfogó összefoglalását nyújtják, míg a részösszegek az adathierarchia különböző szintjein kínálnak összefoglalókat.
-4. **Lehetséges az Excel-feladatok automatizálása az Aspose.Cells használatával?**
-   - Abszolút! Az Aspose.Cells kiterjedt automatizálási lehetőségeket kínál az Excel munkafüzeteken belül.
-5. **Hol találok további forrásokat az Aspose.Cells-szel kapcsolatban?**
-   - Fedezze fel a [hivatalos dokumentáció](https://reference.aspose.com/cells/net/) és a közösségi támogató fórumokon további útmutatásért.
+
+**Hogyan telepíthetem az Aspose.Cells for .NET-et?**  
+Használja a NuGet csomagkezelőt vagy a .NET CLI parancsot a fent leírtak szerint.
+
+**Használhatom az Aspose.Cells-t licenc nélkül?**  
+Igen, kezdje egy ingyenes próbaverzióval a funkciók kiértékeléséhez.
+
+**Mi a különbség a végösszegek és a részösszegek között a PivotTables-ben?**  
+A végösszegek az összes adatsor átfogó összefoglalását nyújtják, míg a részösszegek az adathierarchia különböző szintjein kínálnak összefoglalókat.
+
+**Lehetséges az Excel-feladatok automatizálása az Aspose.Cells használatával?**  
+Abszolút! Az Aspose.Cells kiterjedt automatizálási lehetőségeket kínál az Excel munkafüzeteken belül.
+
+**Hol találok további forrásokat az Aspose.Cells-szel kapcsolatban?**  
+Fedezze fel a [hivatalos dokumentáció](https://reference.aspose.com/cells/net/) és a közösségi támogató fórumokon további útmutatásért.
 
 ## Erőforrás
 - Dokumentáció: [Aspose.Cells .NET API referencia](https://reference.aspose.com/cells/net/)

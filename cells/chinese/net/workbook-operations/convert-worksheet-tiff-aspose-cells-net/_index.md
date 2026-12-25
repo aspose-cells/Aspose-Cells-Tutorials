@@ -119,20 +119,22 @@ sr.ToImage(pageIndex, RunExamples.Get_OutputDirectory() + @"outputWorksheetToAnI
 
 尝试在您的下一个项目中实施此解决方案，看看它如何增强数据共享和演示！
 ## 常见问题解答部分
-1. **如何将 Excel 文件转换为 TIFF 以外的格式？**
-   - 您可以设置 `ImageType` 的财产 `ImageOrPrintOptions` 到各种支持的类型，如 JPEG 或 PNG。
 
-2. **如果我的输出图像质量不高怎么办？**
-   - 确保您的分辨率设置正确，高质量图像通常为 300 DPI。
+**如何将 Excel 文件转换为 TIFF 以外的格式？**  
+您可以设置 `ImageType` 的财产 `ImageOrPrintOptions` 到各种支持的类型，如 JPEG 或 PNG。
 
-3. **我可以在没有许可证的情况下使用 Aspose.Cells 吗？**
-   - 是的，但有一些限制，例如输出水印和使用限制。
+**如果我的输出图像质量不高怎么办？**  
+确保您的分辨率设置正确，高质量图像通常为 300 DPI。
 
-4. **是否可以仅转换 Excel 表中的特定单元格或范围？**
-   - 虽然不支持直接转换特定的单元格范围，但您可以在渲染之前相应地修改工作表。
+**我可以在没有许可证的情况下使用 Aspose.Cells 吗？**  
+是的，但有一些限制，例如输出水印和使用限制。
 
-5. **如何使用 Aspose.Cells 高效处理大型 Excel 文件？**
-   - 考虑通过分块处理数据并利用 Aspose.Cells 的性能设置来优化内存使用情况。
+**是否可以仅转换 Excel 表中的特定单元格或范围？**  
+虽然不支持直接转换特定的单元格范围，但您可以在渲染之前相应地修改工作表。
+
+**如何使用 Aspose.Cells 高效处理大型 Excel 文件？**  
+考虑通过分块处理数据并利用 Aspose.Cells 的性能设置来优化内存使用情况。
+
 ## 资源
 - [Aspose.Cells文档](https://reference.aspose.com/cells/net/)
 - [下载 Aspose.Cells for .NET](https://releases.aspose.com/cells/net/)

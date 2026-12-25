@@ -182,14 +182,14 @@ We raden u aan deze oplossingen in uw projecten te implementeren. Raadpleeg voor
 
 ## FAQ-sectie
 
-1. **Hoe verkrijg ik een tijdelijk rijbewijs?**
-   - Bezoek [Aspose's tijdelijke licentiepagina](https://purchase.aspose.com/temporary-license/) en volg de instructies om een gratis proefperiode aan te vragen.
+**Hoe verkrijg ik een tijdelijk rijbewijs?**  
+Bezoek [Aspose's tijdelijke licentiepagina](https://purchase.aspose.com/temporary-license/) en volg de instructies om een gratis proefperiode aan te vragen.
 
-2. **Kan ik aangepaste lettertypen gebruiken in Excel-bestanden zonder deze als PDF op te slaan?**
-   - Ja, aangepaste lettertypen kunnen rechtstreeks in Excel-werkmappen worden gebruikt voor weergavedoeleinden.
+**Kan ik aangepaste lettertypen gebruiken in Excel-bestanden zonder deze als PDF op te slaan?**  
+Ja, aangepaste lettertypen kunnen rechtstreeks in Excel-werkmappen worden gebruikt voor weergavedoeleinden.
 
-3. **Wat moet ik doen als mijn map met aangepaste lettertypen onjuist is?**
-   - Zorg ervoor dat het pad correct is. Anders worden er mogelijk standaardlettertypen gebruikt, wat tot inconsistenties leidt.
+**Wat moet ik doen als mijn map met aangepaste lettertypen onjuist is?**  
+Zorg ervoor dat het pad correct is. Anders worden er mogelijk standaardlettertypen gebruikt, wat tot inconsistenties leidt.
 
-4. **Hoe werk ik Aspose.Cells bij in Maven?**
-   - Wijzig het versienummer in uw `pom.xml` bestand naar de nieuwste release en vernieuw de afhankelijkheden.
+**Hoe werk ik Aspose.Cells bij in Maven?**  
+Wijzig het versienummer in uw `pom.xml` bestand naar de nieuwste release en vernieuw de afhankelijkheden.

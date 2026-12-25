@@ -146,20 +146,20 @@ Al trabajar con grandes conjuntos de datos y numerosas entradas de metadatos:
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué son los metadatos en los archivos de Excel?**
-   - Los metadatos incluyen información sobre un archivo de Excel, como detalles de autoría, fecha de creación y propiedades personalizadas agregadas para fines específicos.
+**¿Qué son los metadatos en los archivos de Excel?**  
+Los metadatos incluyen información sobre un archivo de Excel, como detalles de autoría, fecha de creación y propiedades personalizadas agregadas para fines específicos.
 
-2. **¿Cómo agrego una licencia temporal a Aspose.Cells?**
-   - Visita el [página de licencia temporal](https://purchase.aspose.com/temporary-license/) Para solicitar uno, siga las instrucciones que se proporcionan allí.
+**¿Cómo agrego una licencia temporal a Aspose.Cells?**  
+Visita el [página de licencia temporal](https://purchase.aspose.com/temporary-license/) Para solicitar uno, siga las instrucciones que se proporcionan allí.
 
-3. **¿Puedo usar Aspose.Cells con proyectos .NET Core?**
-   - Sí, Aspose.Cells es compatible con aplicaciones .NET Framework y .NET Core.
+**¿Puedo usar Aspose.Cells con proyectos .NET Core?**  
+Sí, Aspose.Cells es compatible con aplicaciones .NET Framework y .NET Core.
 
-4. **¿Cuáles son los problemas comunes al configurar metadatos?**
-   - Asegúrese de que las rutas de sus archivos sean correctas y de que tenga los permisos necesarios para leer/escribir archivos en esas ubicaciones.
+**¿Cuáles son los problemas comunes al configurar metadatos?**  
+Asegúrese de que las rutas de sus archivos sean correctas y de que tenga los permisos necesarios para leer/escribir archivos en esas ubicaciones.
 
-5. **¿Cómo puedo eliminar propiedades personalizadas del documento?**
-   - Usar `meta.CustomDocumentProperties.Remove("PropertyName")` para eliminar propiedades específicas.
+**¿Cómo puedo eliminar propiedades personalizadas del documento?**  
+Usar `meta.CustomDocumentProperties.Remove("PropertyName")` para eliminar propiedades específicas.
 
 ## Recursos
 

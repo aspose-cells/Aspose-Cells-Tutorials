@@ -160,20 +160,20 @@ Pronto para experimentar? Aplique o que aprendeu hoje no seu próximo projeto!
 
 ## Seção de perguntas frequentes
 
-1. **Qual é a melhor maneira de instalar o Aspose.Cells para Java?**
-   - Use dependências do Maven ou Gradle para uma integração perfeita ao seu processo de construção.
+**Qual é a melhor maneira de instalar o Aspose.Cells para Java?**  
+Use dependências do Maven ou Gradle para uma integração perfeita ao seu processo de construção.
 
-2. **Posso definir alturas de linhas dinamicamente com base no conteúdo?**
-   - Sim, você pode calcular e ajustar as alturas das linhas programaticamente analisando o tamanho do conteúdo.
+**Posso definir alturas de linhas dinamicamente com base no conteúdo?**  
+Sim, você pode calcular e ajustar as alturas das linhas programaticamente analisando o tamanho do conteúdo.
 
-3. **E se meu arquivo do Excel for grande demais para ser processado com eficiência?**
-   - Considere otimizar a estrutura da pasta de trabalho ou processar dados em blocos.
+**E se meu arquivo do Excel for grande demais para ser processado com eficiência?**  
+Considere otimizar a estrutura da pasta de trabalho ou processar dados em blocos.
 
-4. **Como obtenho uma licença temporária para o Aspose.Cells?**
-   - Visite o [Página de Licença Temporária](https://purchase.aspose.com/temporary-license/) no site deles.
+**Como obtenho uma licença temporária para o Aspose.Cells?**  
+Visite o [Página de Licença Temporária](https://purchase.aspose.com/temporary-license/) no site deles.
 
-5. **Onde posso encontrar mais exemplos de uso do Aspose.Cells para Java?**
-   - O [Documentação Aspose](https://reference.aspose.com/cells/java/) é um ótimo recurso para guias detalhados e exemplos de código.
+**Onde posso encontrar mais exemplos de uso do Aspose.Cells para Java?**  
+O [Documentação Aspose](https://reference.aspose.com/cells/java/) é um ótimo recurso para guias detalhados e exemplos de código.
 
 ## Recursos
 

@@ -172,20 +172,20 @@ Trong suốt hướng dẫn này, bạn đã học cách tạo sổ làm việc,
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để xử lý các bảng tính lớn bằng Aspose.Cells?**
-   - Sử dụng API phát trực tuyến để xử lý dữ liệu theo từng phần, giảm thiểu việc sử dụng bộ nhớ.
+**Làm thế nào để xử lý các bảng tính lớn bằng Aspose.Cells?**  
+Sử dụng API phát trực tuyến để xử lý dữ liệu theo từng phần, giảm thiểu việc sử dụng bộ nhớ.
 
-2. **Tôi có thể định dạng ô mà không ảnh hưởng đến hiệu suất không?**
-   - Có, cập nhật hàng loạt có thể giảm thiểu tác động đến hiệu suất khi tạo kiểu cho nhiều ô.
+**Tôi có thể định dạng ô mà không ảnh hưởng đến hiệu suất không?**  
+Có, cập nhật hàng loạt có thể giảm thiểu tác động đến hiệu suất khi tạo kiểu cho nhiều ô.
 
-3. **Tôi phải làm gì nếu bảng tính của tôi không lưu đúng cách?**
-   - Đảm bảo bạn có quyền ghi vào thư mục đích và kiểm tra xem có bất kỳ ngoại lệ nào được đưa ra trong quá trình lưu không.
+**Tôi phải làm gì nếu bảng tính của tôi không lưu đúng cách?**  
+Đảm bảo bạn có quyền ghi vào thư mục đích và kiểm tra xem có bất kỳ ngoại lệ nào được đưa ra trong quá trình lưu không.
 
-4. **Có thể sử dụng Aspose.Cells mà không cần giấy phép đầy đủ không?**
-   - Có, thư viện có thể được sử dụng với giấy phép tạm thời hoặc dùng thử cho mục đích thử nghiệm.
+**Có thể sử dụng Aspose.Cells mà không cần giấy phép đầy đủ không?**  
+Có, thư viện có thể được sử dụng với giấy phép tạm thời hoặc dùng thử cho mục đích thử nghiệm.
 
-5. **Làm thế nào để tích hợp Aspose.Cells với các framework Java như Spring Boot?**
-   - Sử dụng các công cụ quản lý phụ thuộc như Maven hoặc Gradle để đưa Aspose.Cells vào dự án của bạn và quản lý các phụ thuộc một cách hiệu quả.
+**Làm thế nào để tích hợp Aspose.Cells với các framework Java như Spring Boot?**  
+Sử dụng các công cụ quản lý phụ thuộc như Maven hoặc Gradle để đưa Aspose.Cells vào dự án của bạn và quản lý các phụ thuộc một cách hiệu quả.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/java/)

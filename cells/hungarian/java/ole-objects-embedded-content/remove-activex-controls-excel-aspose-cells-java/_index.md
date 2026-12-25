@@ -159,20 +159,20 @@ Mire várnál? Kezdd el alkalmazni ezeket a technikákat a projektjeidben még m
 
 ## GYIK szekció (H2)
 
-1. **Mi az ActiveX vezérlő az Excelben?**
-   - Az ActiveX-vezérlő egy olyan összetevő, amely interaktív elemek, például gombok és űrlapok biztosításával bővíti az Excel funkcionalitását.
-   
-2. **Eltávolíthatok más típusú alakzatokat is az ActiveX-vezérlőkön kívül?**
-   - Igen, az Aspose.Cells lehetővé teszi a különféle alakzattípusok elérését és kezelését egy Excel-munkafüzetben.
+**Mi az ActiveX vezérlő az Excelben?**  
+Az ActiveX-vezérlő egy olyan összetevő, amely interaktív elemek, például gombok és űrlapok biztosításával bővíti az Excel funkcionalitását.
 
-3. **Lehetséges ez a folyamat automatizálni több fájl esetében?**
-   - Természetesen! Írhatsz egy szkriptet, amely több munkafüzeten is végighalad, és programozottan alkalmazhatod ugyanazt a logikát.
+**Eltávolíthatok más típusú alakzatokat is az ActiveX-vezérlőkön kívül?**  
+Igen, az Aspose.Cells lehetővé teszi a különféle alakzattípusok elérését és kezelését egy Excel-munkafüzetben.
 
-4. **Milyen gyakori problémák merülnek fel az Aspose.Cells használatakor?**
-   - Gyakori problémák lehetnek a hiányzó függőségek vagy a helytelen fájlelérési utak, amelyeket a projekt beállításainak és konfigurációinak ellenőrzésével oldhat meg.
+**Lehetséges ez a folyamat automatizálni több fájl esetében?**  
+Természetesen! Írhatsz egy szkriptet, amely több munkafüzeten is végighalad, és programozottan alkalmazhatod ugyanazt a logikát.
 
-5. **Hogyan kezelhetek nagy Excel fájlokat az Aspose.Cells segítségével?**
-   - A nagy fájlok hatékony kezeléséhez érdemes lehet optimalizálni a memóriahasználatot az Aspose.Cells által biztosított streamelési módszerek kihasználásával.
+**Milyen gyakori problémák merülnek fel az Aspose.Cells használatakor?**  
+Gyakori problémák lehetnek a hiányzó függőségek vagy a helytelen fájlelérési utak, amelyeket a projekt beállításainak és konfigurációinak ellenőrzésével oldhat meg.
+
+**Hogyan kezelhetek nagy Excel fájlokat az Aspose.Cells segítségével?**  
+A nagy fájlok hatékony kezeléséhez érdemes lehet optimalizálni a memóriahasználatot az Aspose.Cells által biztosított streamelési módszerek kihasználásával.
 
 ## Erőforrás
 

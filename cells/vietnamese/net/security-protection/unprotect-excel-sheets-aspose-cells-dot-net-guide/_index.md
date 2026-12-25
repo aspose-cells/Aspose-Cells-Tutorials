@@ -148,16 +148,20 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách bỏ bảo v�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Cells là gì?**
-   - Một thư viện toàn diện để thao tác với tệp Excel trong môi trường .NET.
-2. **Tôi có thể bảo vệ một bảng tính sau khi bỏ bảo vệ nó không?**
-   - Có, bạn có thể áp dụng lại biện pháp bảo vệ bằng cách sử dụng `Protect` phương pháp với các thông số mong muốn của bạn.
-3. **Tôi có cần phải chỉ định mật khẩu khi bỏ bảo vệ một trang tính không?**
-   - Nếu không đặt mật khẩu, bạn không cần phải cung cấp mật khẩu khi gọi `Unprotect()`.
-4. **Aspose.Cells hỗ trợ những định dạng tệp nào?**
-   - Nó hỗ trợ nhiều định dạng Excel, bao gồm XLS và XLSX.
-5. **Tôi có thể tìm tài liệu về các tính năng nâng cao ở đâu?**
-   - Ghé thăm [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/) để biết hướng dẫn chi tiết về các chức năng bổ sung.
+**Aspose.Cells là gì?**  
+Một thư viện toàn diện để thao tác với tệp Excel trong môi trường .NET.
+
+**Tôi có thể bảo vệ một bảng tính sau khi bỏ bảo vệ nó không?**  
+Có, bạn có thể áp dụng lại biện pháp bảo vệ bằng cách sử dụng `Protect` phương pháp với các thông số mong muốn của bạn.
+
+**Tôi có cần phải chỉ định mật khẩu khi bỏ bảo vệ một trang tính không?**  
+Nếu không đặt mật khẩu, bạn không cần phải cung cấp mật khẩu khi gọi `Unprotect()`.
+
+**Aspose.Cells hỗ trợ những định dạng tệp nào?**  
+Nó hỗ trợ nhiều định dạng Excel, bao gồm XLS và XLSX.
+
+**Tôi có thể tìm tài liệu về các tính năng nâng cao ở đâu?**  
+Ghé thăm [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/) để biết hướng dẫn chi tiết về các chức năng bổ sung.
 
 ## Tài nguyên
 - **Tài liệu:** [Ghé thăm tại đây](https://reference.aspose.com/cells/net/)

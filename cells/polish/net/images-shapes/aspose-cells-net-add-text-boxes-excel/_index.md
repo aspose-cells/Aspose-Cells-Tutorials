@@ -161,20 +161,20 @@ Eksperymentuj, integrując te techniki ze swoimi projektami lub poznaj więcej f
 
 ## Sekcja FAQ
 
-1. **Czy mogę dodać wiele pól tekstowych?**
-   - Tak, użyj `sheet.TextBoxes.Add()` wielokrotnie pod różnymi nazwami i pozycjami.
-   
-2. **Jak zmienić właściwości pola tekstowego?**
-   - Uzyskaj dostęp do pola tekstowego za pomocą indeksu lub nazwy i zmodyfikuj właściwości, takie jak `.Text`, `.Width`, `.Height`.
-   
-3. **Czy istnieje limit liczby pól tekstowych, które mogę dodać?**
-   - praktyce ograniczają ją zasoby systemowe i względy wydajnościowe.
+**Czy mogę dodać wiele pól tekstowych?**  
+Tak, użyj `sheet.TextBoxes.Add()` wielokrotnie pod różnymi nazwami i pozycjami.
 
-4. **Co zrobić, jeśli moje pole tekstowe o podanej nazwie nie zostanie znalezione?**
-   - Przed próbą uzyskania dostępu sprawdź, czy nazwa jest poprawnie wpisana i czy została ustawiona.
+**Jak zmienić właściwości pola tekstowego?**  
+Uzyskaj dostęp do pola tekstowego za pomocą indeksu lub nazwy i zmodyfikuj właściwości, takie jak `.Text`, `.Width`, `.Height`.
 
-5. **Czy mogę użyć tego w aplikacji internetowej?**
-   - Tak, Aspose.Cells for .NET można zintegrować z aplikacjami serwerowymi w celu dynamicznego generowania plików Excel.
+**Czy istnieje limit liczby pól tekstowych, które mogę dodać?**  
+praktyce ograniczają ją zasoby systemowe i względy wydajnościowe.
+
+**Co zrobić, jeśli moje pole tekstowe o podanej nazwie nie zostanie znalezione?**  
+Przed próbą uzyskania dostępu sprawdź, czy nazwa jest poprawnie wpisana i czy została ustawiona.
+
+**Czy mogę użyć tego w aplikacji internetowej?**  
+Tak, Aspose.Cells for .NET można zintegrować z aplikacjami serwerowymi w celu dynamicznego generowania plików Excel.
 
 ## Zasoby
 

@@ -162,20 +162,21 @@ A estas alturas, ya deberías tener una sólida comprensión de cómo cargar lib
 ¡Os animamos a que intentéis implementar estas soluciones en vuestros propios proyectos!
 
 ## Sección de preguntas frecuentes (H2)
-1. **¿Cómo instalo Aspose.Cells para Java?**
-   - Puede agregarlo a través de Maven o Gradle como se muestra en la sección de configuración.
 
-2. **¿Puedo iterar sobre varias hojas de trabajo?**
-   - Sí, use un bucle para acceder a cada hoja de trabajo y aplicar métodos de iteración de celda.
+**¿Cómo instalo Aspose.Cells para Java?**  
+Puede agregarlo a través de Maven o Gradle como se muestra en la sección de configuración.
 
-3. **¿Cuál es la mejor manera de manejar archivos grandes de Excel?**
-   - Utilice técnicas de streaming y gestión eficiente de la memoria.
+**¿Puedo iterar sobre varias hojas de trabajo?**  
+Sí, use un bucle para acceder a cada hoja de trabajo y aplicar métodos de iteración de celda.
 
-4. **¿Aspose.Cells Java es gratuito para uso comercial?**
-   - Hay una versión de prueba disponible; necesita una licencia para uso comercial.
+**¿Cuál es la mejor manera de manejar archivos grandes de Excel?**  
+Utilice técnicas de streaming y gestión eficiente de la memoria.
 
-5. **¿Cómo puedo depurar problemas de iteración de celda?**
-   - Verifique las definiciones de rango y asegúrese de que el libro de trabajo se cargue correctamente.
+**¿Aspose.Cells Java es gratuito para uso comercial?**  
+Hay una versión de prueba disponible; necesita una licencia para uso comercial.
+
+**¿Cómo puedo depurar problemas de iteración de celda?**  
+Verifique las definiciones de rango y asegúrese de que el libro de trabajo se cargue correctamente.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/cells/java/)

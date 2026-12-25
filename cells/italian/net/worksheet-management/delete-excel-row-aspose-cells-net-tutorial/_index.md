@@ -158,28 +158,23 @@ Per esplorare ulteriormente le funzionalità di Aspose.Cells, ti consigliamo di 
 
 ## Sezione FAQ
 
-1. **Come faccio a eliminare più righe contemporaneamente?**
-   
-   Utilizzare il `DeleteRows` metodo, specificando l'indice di inizio e il numero di righe da eliminare:
-   ```csharp
+**Come faccio a eliminare più righe contemporaneamente?**  
+Utilizzare il `DeleteRows` metodo, specificando l'indice di inizio e il numero di righe da eliminare:
+```csharp
    worksheet.Cells.DeleteRows(2, 3); // Elimina 3 righe a partire dall'indice di riga 2
    ```
 
-2. **Aspose.Cells è in grado di gestire in modo efficiente file Excel di grandi dimensioni?**
-   
-   Sì, è progettato per le prestazioni con tecniche efficienti di gestione della memoria.
+**Aspose.Cells è in grado di gestire in modo efficiente file Excel di grandi dimensioni?**  
+Sì, è progettato per le prestazioni con tecniche efficienti di gestione della memoria.
 
-3. **Quali sono le opzioni di licenza per Aspose.Cells?**
-   
-   Puoi iniziare con una prova gratuita e acquistare le licenze in base alle tue esigenze.
+**Quali sono le opzioni di licenza per Aspose.Cells?**  
+Puoi iniziare con una prova gratuita e acquistare le licenze in base alle tue esigenze.
 
-4. **C'è supporto disponibile se riscontro problemi?**
-   
-   IL [Forum di Aspose](https://forum.aspose.com/c/cells/9) è un'eccellente risorsa di supporto e assistenza alla comunità.
+**C'è supporto disponibile se riscontro problemi?**  
+IL [Forum di Aspose](https://forum.aspose.com/c/cells/9) è un'eccellente risorsa di supporto e assistenza alla comunità.
 
-5. **Come formatto le celle dopo aver eliminato delle righe?**
-   
-   Utilizzare il `Cells` proprietà per accedere alle celle del foglio di lavoro e applicare lo stile desiderato.
+**Come formatto le celle dopo aver eliminato delle righe?**  
+Utilizzare il `Cells` proprietà per accedere alle celle del foglio di lavoro e applicare lo stile desiderato.
 
 ## Risorse
 

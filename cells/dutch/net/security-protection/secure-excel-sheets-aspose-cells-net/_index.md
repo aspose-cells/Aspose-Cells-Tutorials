@@ -162,20 +162,20 @@ In deze tutorial heb je geleerd hoe je je Excel-werkbladen kunt beveiligen met A
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Cells?**
-   - Een krachtige bibliotheek voor het beheren van Excel-bestanden in .NET-omgevingen, met een breed scala aan functionaliteiten, waaronder werkbladbeveiliging.
+**Wat is Aspose.Cells?**  
+Een krachtige bibliotheek voor het beheren van Excel-bestanden in .NET-omgevingen, met een breed scala aan functionaliteiten, waaronder werkbladbeveiliging.
 
-2. **Hoe ga ik om met fouten bij het toepassen van wachtwoordbeveiliging?**
-   - Zorg ervoor dat u de juiste bestandspaden gebruikt en dat uw licentie (indien vereist) correct is ingesteld.
+**Hoe ga ik om met fouten bij het toepassen van wachtwoordbeveiliging?**  
+Zorg ervoor dat u de juiste bestandspaden gebruikt en dat uw licentie (indien vereist) correct is ingesteld.
 
-3. **Kan ik alleen specifieke delen van een werkblad beveiligen?**
-   - Ja, met Aspose.Cells kunt u nauwkeurig bepalen welke elementen in een werkblad zijn beschermd.
+**Kan ik alleen specifieke delen van een werkblad beveiligen?**  
+Ja, met Aspose.Cells kunt u nauwkeurig bepalen welke elementen in een werkblad zijn beschermd.
 
-4. **Is het mogelijk om de beveiliging van een werkblad te verwijderen?**
-   - Absoluut. Gebruik de `Unprotect` methode met het juiste wachtwoord.
+**Is het mogelijk om de beveiliging van een werkblad te verwijderen?**  
+Absoluut. Gebruik de `Unprotect` methode met het juiste wachtwoord.
 
-5. **Welke bestandsindelingen ondersteunt Aspose.Cells voor het beveiligen van werkbladen?**
-   - Het ondersteunt verschillende Excel-formaten, waaronder XLS, XLSX en meer.
+**Welke bestandsindelingen ondersteunt Aspose.Cells voor het beveiligen van werkbladen?**  
+Het ondersteunt verschillende Excel-formaten, waaronder XLS, XLSX en meer.
 
 ## Bronnen
 

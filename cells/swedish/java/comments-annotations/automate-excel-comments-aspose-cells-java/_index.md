@@ -166,16 +166,20 @@ Nästa steg inkluderar att utforska mer avancerade funktioner i Aspose.Cells, so
 
 ## FAQ-sektion
 
-1. **Hur installerar jag Aspose.Cells för Java?**
-   - Använd Maven eller Gradle för att lägga till det som ett beroende i ditt projekt.
-2. **Kan jag använda Aspose.Cells utan licens?**
-   - Ja, men med begränsningar. Överväg att skaffa en tillfällig eller fullständig licens för obegränsad åtkomst.
-3. **Vilka filformat stöder Aspose.Cells?**
-   - Den stöder olika Excel-format, inklusive XLSX och CSV, bland andra.
-4. **Är det möjligt att automatisera uppgifter utöver att kommentera?**
-   - Absolut! Du kan skapa diagram, utföra dataanalyser och mycket mer.
-5. **Hur hanterar jag fel när jag arbetar med stora filer?**
-   - Implementera undantagshantering och optimera din kod för bättre minneshantering.
+**Hur installerar jag Aspose.Cells för Java?**  
+Använd Maven eller Gradle för att lägga till det som ett beroende i ditt projekt.
+
+**Kan jag använda Aspose.Cells utan licens?**  
+Ja, men med begränsningar. Överväg att skaffa en tillfällig eller fullständig licens för obegränsad åtkomst.
+
+**Vilka filformat stöder Aspose.Cells?**  
+Den stöder olika Excel-format, inklusive XLSX och CSV, bland andra.
+
+**Är det möjligt att automatisera uppgifter utöver att kommentera?**  
+Absolut! Du kan skapa diagram, utföra dataanalyser och mycket mer.
+
+**Hur hanterar jag fel när jag arbetar med stora filer?**  
+Implementera undantagshantering och optimera din kod för bättre minneshantering.
 
 ## Resurser
 

@@ -218,20 +218,20 @@ Padroneggiando Aspose.Cells per Java, hai sbloccato potenti funzionalità di aut
 
 ## Sezione FAQ
 
-1. **Come posso gestire in modo efficiente file Excel di grandi dimensioni?**
-   - Utilizzare le tecniche di gestione della memoria Java e, se necessario, valutare la possibilità di suddividere le attività in parti più piccole.
+**Come posso gestire in modo efficiente file Excel di grandi dimensioni?**  
+Utilizzare le tecniche di gestione della memoria Java e, se necessario, valutare la possibilità di suddividere le attività in parti più piccole.
 
-2. **Aspose.Cells può gestire formule complesse durante la conversione in PDF?**
-   - Sì, conserva i calcoli delle formule nel PDF risultante.
+**Aspose.Cells può gestire formule complesse durante la conversione in PDF?**  
+Sì, conserva i calcoli delle formule nel PDF risultante.
 
-3. **Quali sono alcuni problemi comuni quando si sostituisce il testo nelle intestazioni/piè di pagina?**
-   - Assicurarsi che i delimitatori nei tag e nelle sostituzioni non entrino in conflitto con il contenuto effettivo.
+**Quali sono alcuni problemi comuni quando si sostituisce il testo nelle intestazioni/piè di pagina?**  
+Assicurarsi che i delimitatori nei tag e nelle sostituzioni non entrino in conflitto con il contenuto effettivo.
 
-4. **Esiste un modo per automatizzare la creazione di file Excel da zero utilizzando Aspose.Cells?**
-   - Certamente, puoi creare programmaticamente nuove cartelle di lavoro e popolarle con i dati.
+**Esiste un modo per automatizzare la creazione di file Excel da zero utilizzando Aspose.Cells?**  
+Certamente, puoi creare programmaticamente nuove cartelle di lavoro e popolarle con i dati.
 
-5. **Come posso risolvere gli errori durante la conversione in PDF?**
-   - Controllare eventuali discrepanze nei percorsi dei file o nei permessi e assicurarsi che tutte le dipendenze siano configurate correttamente.
+**Come posso risolvere gli errori durante la conversione in PDF?**  
+Controllare eventuali discrepanze nei percorsi dei file o nei permessi e assicurarsi che tutte le dipendenze siano configurate correttamente.
 
 ## Risorse
 

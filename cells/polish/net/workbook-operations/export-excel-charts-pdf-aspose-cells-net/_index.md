@@ -126,16 +126,20 @@ Poznaj dodatkowe funkcje pakietu Aspose.Cells, takie jak tworzenie nowych wykres
 
 ## Sekcja FAQ
 
-1. **Jak uzyskać tymczasową licencję na Aspose.Cells?**
-   - Odwiedź [tymczasowa strona licencji](https://purchase.aspose.com/temporary-license/) zastosować.
-2. **Czy mogę eksportować wiele wykresów jednocześnie?**
-   - Tak, powtórz `Charts` kolekcję w arkuszu kalkulacyjnym i wyeksportuj każdą z nich.
-3. **Do jakich formatów plików oprócz PDF można eksportować za pomocą Aspose.Cells?**
-   - Obsługuje różne formaty, w tym XPS, HTML, CSV i inne.
-4. **Jak obsługiwać duże pliki Excela bez problemów z wydajnością?**
-   - Optymalizacja wykorzystania zasobów poprzez przetwarzanie danych w blokach i stosowanie efektywnych technik zarządzania pamięcią.
-5. **Czy istnieje sposób na dostosowanie wyjściowego pliku PDF?**
-   - Aspose.Cells umożliwia dostosowanie ustawień PDF za pomocą dodatkowych opcji konfiguracji dostępnych w dokumentacji.
+**Jak uzyskać tymczasową licencję na Aspose.Cells?**  
+Odwiedź [tymczasowa strona licencji](https://purchase.aspose.com/temporary-license/) zastosować.
+
+**Czy mogę eksportować wiele wykresów jednocześnie?**  
+Tak, powtórz `Charts` kolekcję w arkuszu kalkulacyjnym i wyeksportuj każdą z nich.
+
+**Do jakich formatów plików oprócz PDF można eksportować za pomocą Aspose.Cells?**  
+Obsługuje różne formaty, w tym XPS, HTML, CSV i inne.
+
+**Jak obsługiwać duże pliki Excela bez problemów z wydajnością?**  
+Optymalizacja wykorzystania zasobów poprzez przetwarzanie danych w blokach i stosowanie efektywnych technik zarządzania pamięcią.
+
+**Czy istnieje sposób na dostosowanie wyjściowego pliku PDF?**  
+Aspose.Cells umożliwia dostosowanie ustawień PDF za pomocą dodatkowych opcji konfiguracji dostępnych w dokumentacji.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/)

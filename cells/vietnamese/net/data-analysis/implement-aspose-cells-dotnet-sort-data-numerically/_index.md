@@ -141,20 +141,20 @@ Bạn đã sẵn sàng triển khai giải pháp này chưa? Hãy thử ngay hô
 
 ## Phần Câu hỏi thường gặp
 
-1. **Ưu điểm chính của việc sử dụng Aspose.Cells cho .NET để sắp xếp dữ liệu là gì?**
-   - Nó cung cấp một khuôn khổ mạnh mẽ để xử lý các tệp Excel theo chương trình với hiệu suất và độ chính xác cao, đặc biệt hữu ích trong các tập dữ liệu lớn.
+**Ưu điểm chính của việc sử dụng Aspose.Cells cho .NET để sắp xếp dữ liệu là gì?**  
+Nó cung cấp một khuôn khổ mạnh mẽ để xử lý các tệp Excel theo chương trình với hiệu suất và độ chính xác cao, đặc biệt hữu ích trong các tập dữ liệu lớn.
 
-2. **Tôi có thể sắp xếp dữ liệu trên nhiều cột cùng lúc không?**
-   - Có, bạn có thể thêm nhiều khóa vào đối tượng sắp xếp để thực hiện sắp xếp nhiều cột.
+**Tôi có thể sắp xếp dữ liệu trên nhiều cột cùng lúc không?**  
+Có, bạn có thể thêm nhiều khóa vào đối tượng sắp xếp để thực hiện sắp xếp nhiều cột.
 
-3. **Làm thế nào để đảm bảo dữ liệu của tôi được sắp xếp theo thứ tự số thay vì theo thứ tự bảng chữ cái?**
-   - Sử dụng `SortAsNumber` thuộc tính của lớp DataSorter để thực thi sắp xếp số.
+**Làm thế nào để đảm bảo dữ liệu của tôi được sắp xếp theo thứ tự số thay vì theo thứ tự bảng chữ cái?**  
+Sử dụng `SortAsNumber` thuộc tính của lớp DataSorter để thực thi sắp xếp số.
 
-4. **Tôi phải làm gì nếu tập dữ liệu của tôi quá lớn và gây ra sự cố về hiệu suất?**
-   - Tối ưu hóa bằng cách thu hẹp phạm vi được sắp xếp và quản lý việc sử dụng bộ nhớ một cách hiệu quả.
+**Tôi phải làm gì nếu tập dữ liệu của tôi quá lớn và gây ra sự cố về hiệu suất?**  
+Tối ưu hóa bằng cách thu hẹp phạm vi được sắp xếp và quản lý việc sử dụng bộ nhớ một cách hiệu quả.
 
-5. **Aspose.Cells có tương thích với mọi phiên bản tệp Excel không?**
-   - Có, nó hỗ trợ nhiều định dạng tệp Excel bao gồm cả các phiên bản cũ hơn như XLS.
+**Aspose.Cells có tương thích với mọi phiên bản tệp Excel không?**  
+Có, nó hỗ trợ nhiều định dạng tệp Excel bao gồm cả các phiên bản cũ hơn như XLS.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells cho .NET](https://reference.aspose.com/cells/net/)

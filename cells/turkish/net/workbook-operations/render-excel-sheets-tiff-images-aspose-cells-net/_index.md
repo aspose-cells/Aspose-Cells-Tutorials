@@ -167,16 +167,21 @@ Bu kılavuzu takip ederek, Excel çalışma sayfalarını yüksek kaliteli TIFF 
 Daha derine dalmaya hazır mısınız? Çözümü bugün projelerinizde uygulamaya çalışın!
 
 ## SSS Bölümü
-1. **Birden fazla sayfayı nasıl idare edebilirim?**
-   - Tekrarla `book.Worksheets` Her sayfaya ayrı ayrı erişim sağlayan koleksiyon.
-2. **Sadece belirli hücreleri görüntüye dönüştürebilir miyim?**
-   - Evet, çalışma sayfasında bir aralık belirleyerek `SheetRender` seçenekler.
-3. **Aspose.Cells ticari kullanım için ücretsiz mi?**
-   - Deneme lisansı mevcuttur; ancak üretim ortamları için lisans satın almanız gerekir.
-4. **TIFF sıkıştırmaya alternatifler nelerdir?**
-   - İhtiyaçlarınıza göre Aspose'un desteklediği PNG veya JPEG gibi diğer formatları da göz önünde bulundurun.
-5. **İşleme hatalarını nasıl giderebilirim?**
-   - Hata mesajlarını dikkatlice kontrol edin ve tüm yolların ve dizinlerin doğru olduğundan emin olun; [Aspose belgeleri](https://reference.aspose.com/cells/net/) Sorun giderme ipuçları için.
+
+**Birden fazla sayfayı nasıl idare edebilirim?**  
+Tekrarla `book.Worksheets` Her sayfaya ayrı ayrı erişim sağlayan koleksiyon.
+
+**Sadece belirli hücreleri görüntüye dönüştürebilir miyim?**  
+Evet, çalışma sayfasında bir aralık belirleyerek `SheetRender` seçenekler.
+
+**Aspose.Cells ticari kullanım için ücretsiz mi?**  
+Deneme lisansı mevcuttur; ancak üretim ortamları için lisans satın almanız gerekir.
+
+**TIFF sıkıştırmaya alternatifler nelerdir?**  
+İhtiyaçlarınıza göre Aspose'un desteklediği PNG veya JPEG gibi diğer formatları da göz önünde bulundurun.
+
+**İşleme hatalarını nasıl giderebilirim?**  
+Hata mesajlarını dikkatlice kontrol edin ve tüm yolların ve dizinlerin doğru olduğundan emin olun; [Aspose belgeleri](https://reference.aspose.com/cells/net/) Sorun giderme ipuçları için.
 
 ## Kaynaklar
 - **Belgeleme**: Kapsamlı kılavuzları keşfedin [Aspose.Cells Belgeleri](https://docs.aspose.com/cells/net/).

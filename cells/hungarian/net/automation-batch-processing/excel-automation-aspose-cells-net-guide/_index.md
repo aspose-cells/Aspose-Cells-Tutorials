@@ -193,20 +193,20 @@ Készen állsz, hogy fejleszd Excel automatizálási készségeidet? Kezdd el al
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells .NET-hez?**
-   - Egy hatékony függvénykönyvtár Excel fájlok kezeléséhez .NET alkalmazásokban, széleskörű funkciókkal.
+**Mi az Aspose.Cells .NET-hez?**  
+Egy hatékony függvénykönyvtár Excel fájlok kezeléséhez .NET alkalmazásokban, széleskörű funkciókkal.
 
-2. **Hogyan telepíthetem az Aspose.Cells for .NET-et?**
-   - Használja a .NET CLI-t vagy a csomagkezelőt a fenti beállítási szakaszban látható módon.
+**Hogyan telepíthetem az Aspose.Cells for .NET-et?**  
+Használja a .NET CLI-t vagy a csomagkezelőt a fenti beállítási szakaszban látható módon.
 
-3. **Ingyenesen használhatom az Aspose.Cells-t?**
-   - Igen, ingyenes próbaverzióval felfedezheted a funkcióit.
+**Ingyenesen használhatom az Aspose.Cells-t?**  
+Igen, ingyenes próbaverzióval felfedezheted a funkcióit.
 
-4. **Mik azok a ListObject-ek az Aspose.Cells-ben?**
-   - Ezek Excel-táblázatokon belüli táblázatokat jelölnek, amelyeket programozottan lehet kezelni.
+**Mik azok a ListObject-ek az Aspose.Cells-ben?**  
+Ezek Excel-táblázatokon belüli táblázatokat jelölnek, amelyeket programozottan lehet kezelni.
 
-5. **Hogyan optimalizálhatom a teljesítményt nagyméretű munkafüzetek használatakor?**
-   - A hatékony memóriakezelés érdekében kövesse a Teljesítményszempontok című részben ismertetett ajánlott eljárásokat.
+**Hogyan optimalizálhatom a teljesítményt nagyméretű munkafüzetek használatakor?**  
+A hatékony memóriakezelés érdekében kövesse a Teljesítményszempontok című részben ismertetett ajánlott eljárásokat.
 
 ## Erőforrás
 

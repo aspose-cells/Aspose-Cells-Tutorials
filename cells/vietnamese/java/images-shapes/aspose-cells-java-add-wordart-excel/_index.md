@@ -133,16 +133,21 @@ Aspose.Cells có khả năng WordArt có thể được áp dụng trong nhiều
 Bằng cách làm theo hướng dẫn này, bạn đã học cách thêm văn bản WordArt vào tệp Excel bằng Aspose.Cells for Java. Tính năng này có thể cải thiện đáng kể tính hấp dẫn trực quan của bảng tính, khiến chúng hấp dẫn và nhiều thông tin hơn. Để khám phá thêm những gì Aspose.Cells cung cấp, hãy cân nhắc tìm hiểu sâu hơn về tài liệu toàn diện của nó.
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để thay đổi kích thước phông chữ trong WordArt?**
-   - Hiện tại, các kiểu cài sẵn quyết định kiểu dáng; phông chữ tùy chỉnh yêu cầu điều chỉnh thủ công bằng cách sử dụng các thuộc tính hình dạng.
-2. **Tôi có thể tích hợp Aspose.Cells với các hệ thống khác không?**
-   - Có! Aspose.Cells có thể được tích hợp vào nhiều ứng dụng Java và quy trình xử lý dữ liệu khác nhau.
-3. **Nếu tệp Excel của tôi chứa macro thì sao? Chúng có hoạt động sau khi thêm WordArt không?**
-   - Macro không bị ảnh hưởng bởi việc thêm các thành phần WordArt, đảm bảo đầy đủ chức năng.
-4. **Có giới hạn số lượng hình dạng tôi có thể thêm vào bảng tính Excel không?**
-   - Không có giới hạn rõ ràng, nhưng hiệu suất có thể giảm sút khi có hình dạng quá phức tạp.
-5. **Tôi có thể sử dụng Aspose.Cells miễn phí cho mục đích thương mại không?**
-   - Có bản dùng thử miễn phí, nhưng nếu muốn sử dụng cho mục đích thương mại, bạn sẽ cần phải mua giấy phép.
+
+**Làm thế nào để thay đổi kích thước phông chữ trong WordArt?**  
+Hiện tại, các kiểu cài sẵn quyết định kiểu dáng; phông chữ tùy chỉnh yêu cầu điều chỉnh thủ công bằng cách sử dụng các thuộc tính hình dạng.
+
+**Tôi có thể tích hợp Aspose.Cells với các hệ thống khác không?**  
+Có! Aspose.Cells có thể được tích hợp vào nhiều ứng dụng Java và quy trình xử lý dữ liệu khác nhau.
+
+**Nếu tệp Excel của tôi chứa macro thì sao? Chúng có hoạt động sau khi thêm WordArt không?**  
+Macro không bị ảnh hưởng bởi việc thêm các thành phần WordArt, đảm bảo đầy đủ chức năng.
+
+**Có giới hạn số lượng hình dạng tôi có thể thêm vào bảng tính Excel không?**  
+Không có giới hạn rõ ràng, nhưng hiệu suất có thể giảm sút khi có hình dạng quá phức tạp.
+
+**Tôi có thể sử dụng Aspose.Cells miễn phí cho mục đích thương mại không?**  
+Có bản dùng thử miễn phí, nhưng nếu muốn sử dụng cho mục đích thương mại, bạn sẽ cần phải mua giấy phép.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/java/)

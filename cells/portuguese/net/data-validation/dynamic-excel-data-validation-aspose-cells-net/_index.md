@@ -172,20 +172,21 @@ Agora você domina a criação de validação dinâmica de dados de lista usando
 Pronto para implementar sua solução? Explore a documentação [aqui](https://reference.aspose.com/cells/net/) para mais detalhes e comece a explorar os recursos do Aspose.Cells hoje mesmo!
 
 ## Seção de perguntas frequentes
-1. **Como atualizo um intervalo nomeado dinamicamente?**
-   - Usar `worksheet.Cells.RemoveRange()` para limpar nomes existentes antes de redefini-los.
 
-2. **Posso aplicar a validação de lista em várias planilhas?**
-   - Sim, repita o processo para cada planilha onde você precisar de validação.
+**Como atualizo um intervalo nomeado dinamicamente?**  
+Usar `worksheet.Cells.RemoveRange()` para limpar nomes existentes antes de redefini-los.
 
-3. **E se minha lista suspensa for grande?**
-   - Considere dividi-lo em categorias ou usar listas hierárquicas para melhor desempenho.
+**Posso aplicar a validação de lista em várias planilhas?**  
+Sim, repita o processo para cada planilha onde você precisar de validação.
 
-4. **Como lidar com erros ao aplicar validações?**
-   - Implemente blocos try-catch para gerenciar exceções e fornecer feedback ao usuário.
+**E se minha lista suspensa for grande?**  
+Considere dividi-lo em categorias ou usar listas hierárquicas para melhor desempenho.
 
-5. **O Aspose.Cells pode funcionar com outros formatos de arquivo?**
-   - Com certeza! Suporta vários formatos, incluindo XLSX, CSV, PDF e muito mais.
+**Como lidar com erros ao aplicar validações?**  
+Implemente blocos try-catch para gerenciar exceções e fornecer feedback ao usuário.
+
+**O Aspose.Cells pode funcionar com outros formatos de arquivo?**  
+Com certeza! Suporta vários formatos, incluindo XLSX, CSV, PDF e muito mais.
 
 Para obter mais assistência, junte-se ao [Fórum da Comunidade Aspose](https://forum.aspose.com/c/cells/9). Boa codificação!
 

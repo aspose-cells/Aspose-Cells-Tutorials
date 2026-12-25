@@ -227,8 +227,8 @@ Wir ermutigen Sie, diese Techniken in Ihren Projekten auszuprobieren!
 
 ## FAQ-Bereich (H2)
 
-1. **Wie konfiguriere ich eine benutzerdefinierte Validierungsnachricht?**
-   Verwenden `validation.ErrorMessage` Eigenschaft, um eine benutzerfreundliche Fehlermeldung festzulegen.
+**Wie konfiguriere ich eine benutzerdefinierte Validierungsnachricht?**  
+Verwenden `validation.ErrorMessage` Eigenschaft, um eine benutzerfreundliche Fehlermeldung festzulegen.
 
-2. **Können Validierungen dynamisch basierend auf Datenänderungen angewendet werden?**
-   Ja, verwenden Sie Ereignishandler für die dynamische Datenänderungsverarbeitung.
+**Können Validierungen dynamisch basierend auf Datenänderungen angewendet werden?**  
+Ja, verwenden Sie Ereignishandler für die dynamische Datenänderungsverarbeitung.

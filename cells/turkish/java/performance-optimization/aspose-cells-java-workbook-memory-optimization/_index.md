@@ -112,16 +112,21 @@ Bu öğreticiyi takip ederek, Aspose.Cells for Java'da optimize edilmiş bellek 
 **Bu teknikleri uygulamaya çalışın** Projelerinize bugün başlayın ve büyük veri kümelerini kolaylıkla yönetmenin tüm potansiyelini ortaya çıkarın!
 
 ## SSS Bölümü
-1. **Birden fazla çalışma sayfası için bellek ayarlarını nasıl yönetebilirim?**
-   - Uygula `MEMORY_PREFERENCE` Yukarıda gösterildiği gibi her çalışma sayfasının hücre koleksiyonuna ayrı ayrı ekleyin.
-2. **Çok büyük elektronik tabloları yönetmek için en iyi uygulama nedir?**
-   - Kaynak kullanımını optimize etmek için akış API'lerini kullanın ve çalışma kitabının bellek tercihlerini ayarlayın.
-3. **Farklı bellek ayarları arasında dinamik olarak geçiş yapabilir miyim?**
-   - Evet, ayarlayın `MemorySetting` Uygulamanızın güncel veri işleme ihtiyaçlarına göre.
-4. **Uygulamamda hala performans sorunları yaşanıyorsa ne yapmalıyım?**
-   - Kaynak dağıtımını gözden geçirin, veri işlemlerini kolaylaştırın ve daha iyi performans için donanımınızı yükseltmeyi düşünün.
-5. **Aspose.Cells özellikleri hakkında daha detaylı dokümantasyonu nerede bulabilirim?**
-   - Ziyaret etmek [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/java/) kapsamlı kılavuzlar ve API referansları için.
+
+**Birden fazla çalışma sayfası için bellek ayarlarını nasıl yönetebilirim?**  
+Uygula `MEMORY_PREFERENCE` Yukarıda gösterildiği gibi her çalışma sayfasının hücre koleksiyonuna ayrı ayrı ekleyin.
+
+**Çok büyük elektronik tabloları yönetmek için en iyi uygulama nedir?**  
+Kaynak kullanımını optimize etmek için akış API'lerini kullanın ve çalışma kitabının bellek tercihlerini ayarlayın.
+
+**Farklı bellek ayarları arasında dinamik olarak geçiş yapabilir miyim?**  
+Evet, ayarlayın `MemorySetting` Uygulamanızın güncel veri işleme ihtiyaçlarına göre.
+
+**Uygulamamda hala performans sorunları yaşanıyorsa ne yapmalıyım?**  
+Kaynak dağıtımını gözden geçirin, veri işlemlerini kolaylaştırın ve daha iyi performans için donanımınızı yükseltmeyi düşünün.
+
+**Aspose.Cells özellikleri hakkında daha detaylı dokümantasyonu nerede bulabilirim?**  
+Ziyaret etmek [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/java/) kapsamlı kılavuzlar ve API referansları için.
 
 ## Kaynaklar
 - **Belgeler:** [Kapsamlı Rehber](https://reference.aspose.com/cells/java/)

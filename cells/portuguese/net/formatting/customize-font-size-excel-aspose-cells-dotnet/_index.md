@@ -106,16 +106,22 @@ Próximos passos:
 - Experimente outras opções de estilo, como fontes coloridas, em negrito ou itálico
 Pronto para se aprofundar? Experimente implementar essas soluções em seus projetos hoje mesmo!
 ## Seção de perguntas frequentes (H2)
-1. **Como posso alterar os estilos de fonte além do tamanho?**
-   - Usar `style.Font.Bold`, `style.Font.Italic` para estilos em negrito e itálico.
-2. **E se a criação do diretório falhar?**
-   - Verifique as permissões do arquivo ou problemas de espaço em disco.
-3. **O Aspose.Cells pode manipular arquivos grandes do Excel com eficiência?**
-   - Sim, ele é otimizado para lidar com planilhas complexas com alto desempenho.
-4. **Há suporte para outras linguagens de programação além de C#?**
-   - Aspose.Cells suporta várias linguagens compatíveis com .NET e também possui bibliotecas para Java, Python, etc.
-5. **Como aplico estilos a várias células de uma só vez?**
-   - Use uma seleção de loop ou intervalo para aplicar estilos em várias células simultaneamente.
+
+**Como posso alterar os estilos de fonte além do tamanho?**  
+Usar `style.Font.Bold`, `style.Font.Italic` para estilos em negrito e itálico.
+
+**E se a criação do diretório falhar?**  
+Verifique as permissões do arquivo ou problemas de espaço em disco.
+
+**O Aspose.Cells pode manipular arquivos grandes do Excel com eficiência?**  
+Sim, ele é otimizado para lidar com planilhas complexas com alto desempenho.
+
+**Há suporte para outras linguagens de programação além de C#?**  
+Aspose.Cells suporta várias linguagens compatíveis com .NET e também possui bibliotecas para Java, Python, etc.
+
+**Como aplico estilos a várias células de uma só vez?**  
+Use uma seleção de loop ou intervalo para aplicar estilos em várias células simultaneamente.
+
 ## Recursos
 - [Documentação do Aspose.Cells](https://reference.aspose.com/cells/net/)
 - [Baixar Aspose.Cells](https://releases.aspose.com/cells/net/)

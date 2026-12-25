@@ -196,20 +196,20 @@ Ao dominar o Aspose.Cells para Java, você aprendeu a desbloquear e bloquear col
 
 ## Seção de perguntas frequentes
 
-1. **Qual é o número máximo de colunas que posso desbloquear?**
-   - Você pode desbloquear até 256 colunas usando um loop de 0 a 255.
+**Qual é o número máximo de colunas que posso desbloquear?**  
+Você pode desbloquear até 256 colunas usando um loop de 0 a 255.
 
-2. **Como aplico estilos a várias planilhas de uma só vez?**
-   - Percorra cada planilha na sua pasta de trabalho e aplique os estilos desejados individualmente.
+**Como aplico estilos a várias planilhas de uma só vez?**  
+Percorra cada planilha na sua pasta de trabalho e aplique os estilos desejados individualmente.
 
-3. **O Aspose.Cells pode proteger linhas e colunas simultaneamente?**
-   - Sim, você pode definir proteção em ambas as dimensões usando métodos apropriados para linhas e colunas.
+**O Aspose.Cells pode proteger linhas e colunas simultaneamente?**  
+Sim, você pode definir proteção em ambas as dimensões usando métodos apropriados para linhas e colunas.
 
-4. **Quais são algumas armadilhas comuns ao proteger planilhas?**
-   - Certifique-se de que a proteção por senha não esteja desabilitada caso você queira restringir ainda mais o acesso.
+**Quais são algumas armadilhas comuns ao proteger planilhas?**  
+Certifique-se de que a proteção por senha não esteja desabilitada caso você queira restringir ainda mais o acesso.
 
-5. **Como o Aspose.Cells lida com arquivos grandes do Excel em aplicativos Java?**
-   - Ele gerencia a memória com eficiência, mas considere otimizar seu código para reduzir o tempo de processamento em conjuntos de dados muito grandes.
+**Como o Aspose.Cells lida com arquivos grandes do Excel em aplicativos Java?**  
+Ele gerencia a memória com eficiência, mas considere otimizar seu código para reduzir o tempo de processamento em conjuntos de dados muito grandes.
 
 ## Recursos
 - [Documentação do Aspose.Cells](https://reference.aspose.com/cells/java/)

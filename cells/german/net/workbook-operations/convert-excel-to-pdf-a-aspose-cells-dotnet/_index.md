@@ -139,20 +139,20 @@ Entdecken Sie weitere Funktionen von Aspose.Cells, wie Datenmanipulation und Dia
 
 ## FAQ-Bereich
 
-1. **Wie stelle ich sicher, dass meine PDF-Datei bestimmte Konformitätsstandards erfüllt?**
-   - Verwenden `PdfSaveOptions` um die gewünschte Compliance-Stufe festzulegen, wie zum Beispiel `PdfA1b`.
+**Wie stelle ich sicher, dass meine PDF-Datei bestimmte Konformitätsstandards erfüllt?**  
+Verwenden `PdfSaveOptions` um die gewünschte Compliance-Stufe festzulegen, wie zum Beispiel `PdfA1b`.
 
-2. **Kann Aspose.Cells große Excel-Dateien effizient verarbeiten?**
-   - Ja, Aspose.Cells ist auf Leistung optimiert und kann große Dateien effektiv verwalten.
+**Kann Aspose.Cells große Excel-Dateien effizient verarbeiten?**  
+Ja, Aspose.Cells ist auf Leistung optimiert und kann große Dateien effektiv verwalten.
 
-3. **Ist für die Nutzung von Aspose.Cells eine Lizenz erforderlich?**
-   - Sie können zwar mit einer kostenlosen Testversion beginnen, für die volle Funktionalität ohne Einschränkungen ist jedoch eine Lizenz erforderlich.
+**Ist für die Nutzung von Aspose.Cells eine Lizenz erforderlich?**  
+Sie können zwar mit einer kostenlosen Testversion beginnen, für die volle Funktionalität ohne Einschränkungen ist jedoch eine Lizenz erforderlich.
 
-4. **Welche Vorteile bietet die Verwendung der PDF/A-Konformität?**
-   - Gewährleistet durch Einhaltung von Archivierungsstandards langfristige Zugänglichkeit und Aufbewahrung.
+**Welche Vorteile bietet die Verwendung der PDF/A-Konformität?**  
+Gewährleistet durch Einhaltung von Archivierungsstandards langfristige Zugänglichkeit und Aufbewahrung.
 
-5. **Wie behebe ich Speicherfehler beim Konvertieren in PDF?**
-   - Überprüfen Sie die Dateipfade, stellen Sie die korrekte Initialisierung sicher `Workbook` Und `PdfSaveOptions`, und überprüfen Sie die Kompatibilität der .NET-Umgebung.
+**Wie behebe ich Speicherfehler beim Konvertieren in PDF?**  
+Überprüfen Sie die Dateipfade, stellen Sie die korrekte Initialisierung sicher `Workbook` Und `PdfSaveOptions`, und überprüfen Sie die Kompatibilität der .NET-Umgebung.
 
 ## Ressourcen
 

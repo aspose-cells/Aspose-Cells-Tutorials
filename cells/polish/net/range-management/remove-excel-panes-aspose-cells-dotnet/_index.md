@@ -146,16 +146,20 @@ Postępując zgodnie z tym przewodnikiem, nauczyłeś się, jak usuwać panele z
 
 ## Sekcja FAQ
 
-1. **Jak zainstalować Aspose.Cells dla .NET?**
-   - Użyj polecenia .NET CLI `dotnet add package Aspose.Cells` lub Konsola Menedżera Pakietów z `Install-Package Aspose.Cells`.
-2. **Czy mogę usuwać panele z wielu arkuszy kalkulacyjnych jednocześnie?**
-   - Tak, przejdź przez każdy arkusz roboczy za pomocą `Workbook.Worksheets` i zastosuj `RemoveSplit()` do każdego.
-3. **Co zrobić, jeśli mój plik Excel jest chroniony hasłem?**
-   - Podczas ładowania skoroszytu należy podać hasło: `new Workbook("path", new LoadOptions { Password = "yourpassword" });`.
-4. **Jak efektywnie obsługiwać duże zbiory danych za pomocą Aspose.Cells?**
-   - Zoptymalizuj swój kod, zarządzając wykorzystaniem pamięci, przetwarzając dane wsadowo i minimalizując operacje na plikach.
-5. **Czy istnieje sposób na zautomatyzowanie usuwania paneli w wielu plikach?**
-   - Tak, zaimplementuj pętlę w swojej aplikacji C#, która iteruje po katalogu plików Excel, stosując `RemoveSplit()` metodę dla każdego.
+**Jak zainstalować Aspose.Cells dla .NET?**  
+Użyj polecenia .NET CLI `dotnet add package Aspose.Cells` lub Konsola Menedżera Pakietów z `Install-Package Aspose.Cells`.
+
+**Czy mogę usuwać panele z wielu arkuszy kalkulacyjnych jednocześnie?**  
+Tak, przejdź przez każdy arkusz roboczy za pomocą `Workbook.Worksheets` i zastosuj `RemoveSplit()` do każdego.
+
+**Co zrobić, jeśli mój plik Excel jest chroniony hasłem?**  
+Podczas ładowania skoroszytu należy podać hasło: `new Workbook("path", new LoadOptions { Password = "yourpassword" });`.
+
+**Jak efektywnie obsługiwać duże zbiory danych za pomocą Aspose.Cells?**  
+Zoptymalizuj swój kod, zarządzając wykorzystaniem pamięci, przetwarzając dane wsadowo i minimalizując operacje na plikach.
+
+**Czy istnieje sposób na zautomatyzowanie usuwania paneli w wielu plikach?**  
+Tak, zaimplementuj pętlę w swojej aplikacji C#, która iteruje po katalogu plików Excel, stosując `RemoveSplit()` metodę dla każdego.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/)

@@ -149,20 +149,20 @@ Trong hướng dẫn này, bạn đã học cách phát hiện hình dạng Smar
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để xử lý nhiều hình dạng trong một bảng tính?**
-   - Lặp lại bộ sưu tập các hình dạng bằng cách sử dụng `ws.getShapes().toArray()` để xử lý từng cái một cách riêng lẻ.
+**Làm thế nào để xử lý nhiều hình dạng trong một bảng tính?**  
+Lặp lại bộ sưu tập các hình dạng bằng cách sử dụng `ws.getShapes().toArray()` để xử lý từng cái một cách riêng lẻ.
 
-2. **Tôi có thể phát hiện các loại hình dạng khác nữa không?**
-   - Có, Aspose.Cells cung cấp các phương pháp như `isChart()`, `isTextBox()`v.v., để phát hiện nhiều loại hình dạng khác nhau.
+**Tôi có thể phát hiện các loại hình dạng khác nữa không?**  
+Có, Aspose.Cells cung cấp các phương pháp như `isChart()`, `isTextBox()`v.v., để phát hiện nhiều loại hình dạng khác nhau.
 
-3. **Nếu tệp Excel của tôi không chứa bất kỳ hình SmartArt nào thì sao?**
-   - Phương pháp này sẽ trả về giá trị false, cho biết không có SmartArt nào trong bộ sưu tập hình dạng được kiểm tra.
+**Nếu tệp Excel của tôi không chứa bất kỳ hình SmartArt nào thì sao?**  
+Phương pháp này sẽ trả về giá trị false, cho biết không có SmartArt nào trong bộ sưu tập hình dạng được kiểm tra.
 
-4. **Làm thế nào tôi có thể tích hợp Aspose.Cells với các ứng dụng Java khác?**
-   - Sử dụng API toàn diện của Aspose để xử lý các hoạt động Excel trong ứng dụng của bạn một cách liền mạch.
+**Làm thế nào tôi có thể tích hợp Aspose.Cells với các ứng dụng Java khác?**  
+Sử dụng API toàn diện của Aspose để xử lý các hoạt động Excel trong ứng dụng của bạn một cách liền mạch.
 
-5. **Có giới hạn về kích thước tệp Excel mà tôi có thể xử lý không?**
-   - Mặc dù không có giới hạn kích thước tệp rõ ràng, việc xử lý các tệp lớn có thể yêu cầu các chiến lược quản lý bộ nhớ bổ sung.
+**Có giới hạn về kích thước tệp Excel mà tôi có thể xử lý không?**  
+Mặc dù không có giới hạn kích thước tệp rõ ràng, việc xử lý các tệp lớn có thể yêu cầu các chiến lược quản lý bộ nhớ bổ sung.
 
 ## Tài nguyên
 

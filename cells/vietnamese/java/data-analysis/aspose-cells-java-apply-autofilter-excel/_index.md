@@ -131,16 +131,21 @@ Bạn đã thành thạo việc tự động hóa các tác vụ lọc Excel b�
 **Các bước tiếp theo**: Khám phá thêm các tính năng như biểu đồ và bảng trục để làm phong phú thêm ứng dụng của bạn. Hãy thử triển khai các chức năng bổ sung tiếp theo!
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Cells dành cho Java là gì?**
-   - Một thư viện mạnh mẽ để làm việc với các tệp Excel trong Java, cho phép tạo, chỉnh sửa và chuyển đổi tệp.
-2. **Làm thế nào để xử lý hiệu quả các tập dữ liệu lớn bằng Aspose.Cells?**
-   - Sử dụng các biện pháp quản lý bộ nhớ như đóng sổ làm việc ngay lập tức và xử lý dữ liệu theo từng phần nếu cần.
-3. **Tôi có thể áp dụng bộ lọc trên nhiều cột cùng lúc không?**
-   - Có, hãy thiết lập bộ lọc tự động cho nhiều cột bằng cách chỉ định chỉ mục của chúng.
-4. **Sự khác biệt giữa là gì? `matchBlanks` và các loại bộ lọc khác?**
-   - `matchBlanks` nhắm vào các ô không trống, trong khi các phương pháp khác tập trung vào các giá trị hoặc điều kiện cụ thể.
-5. **Tôi có thể tìm thêm ví dụ về cách sử dụng Aspose.Cells ở đâu?**
-   - Thăm nom [Tài liệu Aspose](https://reference.aspose.com/cells/java/) để biết hướng dẫn chi tiết và mẫu mã.
+
+**Aspose.Cells dành cho Java là gì?**  
+Một thư viện mạnh mẽ để làm việc với các tệp Excel trong Java, cho phép tạo, chỉnh sửa và chuyển đổi tệp.
+
+**Làm thế nào để xử lý hiệu quả các tập dữ liệu lớn bằng Aspose.Cells?**  
+Sử dụng các biện pháp quản lý bộ nhớ như đóng sổ làm việc ngay lập tức và xử lý dữ liệu theo từng phần nếu cần.
+
+**Tôi có thể áp dụng bộ lọc trên nhiều cột cùng lúc không?**  
+Có, hãy thiết lập bộ lọc tự động cho nhiều cột bằng cách chỉ định chỉ mục của chúng.
+
+**Sự khác biệt giữa là gì? `matchBlanks` và các loại bộ lọc khác?**  
+`matchBlanks` nhắm vào các ô không trống, trong khi các phương pháp khác tập trung vào các giá trị hoặc điều kiện cụ thể.
+
+**Tôi có thể tìm thêm ví dụ về cách sử dụng Aspose.Cells ở đâu?**  
+Thăm nom [Tài liệu Aspose](https://reference.aspose.com/cells/java/) để biết hướng dẫn chi tiết và mẫu mã.
 
 ## Tài nguyên
 - **Tài liệu**: Khám phá hướng dẫn mở rộng tại [Tài liệu Aspose](https://reference.aspose.com/cells/java/).

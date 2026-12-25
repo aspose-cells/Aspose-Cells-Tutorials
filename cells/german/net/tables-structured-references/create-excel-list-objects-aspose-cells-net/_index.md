@@ -142,16 +142,21 @@ In diesem Tutorial haben Sie gelernt, wie Sie Excel-Listenobjekte mit Aspose.Cel
 **Handlungsaufforderung:** Versuchen Sie, diese Lösung in Ihrem nächsten Projekt zu implementieren, um Ihre Excel-Workflows zu optimieren!
 
 ## FAQ-Bereich
-1. **Wie installiere ich Aspose.Cells für .NET?**
-   - Verwenden Sie den NuGet-Paket-Manager oder den .NET-CLI-Befehl `dotnet add package Aspose.Cells`.
-2. **Kann ich andere Gesamtsummen als Summen berechnen?**
-   - Ja, Sie können verschiedene Typen wie Durchschnitt, Anzahl, Min, Max usw. verwenden, indem Sie `TotalsCalculation` zu Ihrer gewünschten Methode.
-3. **Welche Vorteile bietet die Verwendung von Listenobjekten in Excel mit Aspose.Cells?**
-   - Sie bieten integrierte Funktionen wie Filtern und Sortieren, wodurch die Datenverwaltung effizienter wird.
-4. **Benötige ich eine Lizenz für alle Funktionen von Aspose.Cells?**
-   - Um den vollen Funktionsumfang über die Einschränkungen der Testversion hinaus freizuschalten, ist eine temporäre oder kostenpflichtige Lizenz erforderlich.
-5. **Kann ich Aspose.Cells in andere Systeme integrieren?**
-   - Ja, es unterstützt die Integration mit Datenbanken und verschiedenen Datenquellen für eine verbesserte Automatisierung in .NET-Anwendungen.
+
+**Wie installiere ich Aspose.Cells für .NET?**  
+Verwenden Sie den NuGet-Paket-Manager oder den .NET-CLI-Befehl `dotnet add package Aspose.Cells`.
+
+**Kann ich andere Gesamtsummen als Summen berechnen?**  
+Ja, Sie können verschiedene Typen wie Durchschnitt, Anzahl, Min, Max usw. verwenden, indem Sie `TotalsCalculation` zu Ihrer gewünschten Methode.
+
+**Welche Vorteile bietet die Verwendung von Listenobjekten in Excel mit Aspose.Cells?**  
+Sie bieten integrierte Funktionen wie Filtern und Sortieren, wodurch die Datenverwaltung effizienter wird.
+
+**Benötige ich eine Lizenz für alle Funktionen von Aspose.Cells?**  
+Um den vollen Funktionsumfang über die Einschränkungen der Testversion hinaus freizuschalten, ist eine temporäre oder kostenpflichtige Lizenz erforderlich.
+
+**Kann ich Aspose.Cells in andere Systeme integrieren?**  
+Ja, es unterstützt die Integration mit Datenbanken und verschiedenen Datenquellen für eine verbesserte Automatisierung in .NET-Anwendungen.
 
 ## Ressourcen
 - [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/)

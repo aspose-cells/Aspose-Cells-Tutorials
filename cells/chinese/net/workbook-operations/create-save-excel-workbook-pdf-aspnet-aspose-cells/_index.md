@@ -140,16 +140,21 @@ if (response != null)
 我们鼓励您尝试在您的项目中实施这些解决方案，探索更多功能，并加入 [Aspose 论坛](https://forum.aspose.com/c/cells/9) 以获得社区支持和讨论。
 
 ## 常见问题解答部分
-1. **如何使用 Aspose.Cells 处理大型数据集？**
-   - 使用高效的数据处理技术，并考虑将任务分解为更小的操作以有效地管理内存。
-2. **Aspose.Cells 可以在 Web 应用程序中使用吗？**
-   - 当然，它与 ASP.NET 环境无缝集成，实现强大的服务器端 Excel 文件操作。
-3. **Aspose.Cells 有哪些许可选项？**
-   - 选项范围包括免费试用许可证、临时许可证和完整商业许可证。访问 [Aspose 许可](https://purchase.aspose.com/buy) 了解更多信息。
-4. **如果我遇到 Aspose.Cells 问题，可以获得支持吗？**
-   - 是的，您可以访问以下网址获取详细文档 [Aspose 文档](https://reference.aspose.com/cells/net/) 并在社区论坛上提问。
-5. **使用 Aspose.Cells 生成 PDF 时有哪些最佳实践？**
-   - 使用 `PdfSaveOptions` 通过有效管理资源来微调您的输出设置并确保最佳性能。
+
+**如何使用 Aspose.Cells 处理大型数据集？**  
+使用高效的数据处理技术，并考虑将任务分解为更小的操作以有效地管理内存。
+
+**Aspose.Cells 可以在 Web 应用程序中使用吗？**  
+当然，它与 ASP.NET 环境无缝集成，实现强大的服务器端 Excel 文件操作。
+
+**Aspose.Cells 有哪些许可选项？**  
+选项范围包括免费试用许可证、临时许可证和完整商业许可证。访问 [Aspose 许可](https://purchase.aspose.com/buy) 了解更多信息。
+
+**如果我遇到 Aspose.Cells 问题，可以获得支持吗？**  
+是的，您可以访问以下网址获取详细文档 [Aspose 文档](https://reference.aspose.com/cells/net/) 并在社区论坛上提问。
+
+**使用 Aspose.Cells 生成 PDF 时有哪些最佳实践？**  
+使用 `PdfSaveOptions` 通过有效管理资源来微调您的输出设置并确保最佳性能。
 
 ## 资源
 - [文档](https://reference.aspose.com/cells/net/)

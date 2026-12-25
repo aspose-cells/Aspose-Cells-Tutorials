@@ -76,16 +76,22 @@ W tym samouczku omówiliśmy podstawowe kroki eksportowania fragmentatorów prog
 - Eksperymentuj z różnymi formatami plików obsługiwanymi przez Aspose.Cells.
 Gotowy do wdrożenia? Wypróbuj rozwiązanie już dziś i zobacz, jak może zwiększyć Twoją produktywność!
 ## Sekcja FAQ
-1. **Czy mogę używać Aspose.Cells za darmo?**
-   - Tak, możesz zacząć od bezpłatnego okresu próbnego. Aby uzyskać rozszerzone funkcje, rozważ zakup lub uzyskanie tymczasowej licencji.
-2. **Czy Aspose.Cells jest kompatybilny ze wszystkimi wersjami programu Excel?**
-   - Aspose.Cells obsługuje różne formaty plików Excel, w tym .xlsx i starsze wersje, takie jak .xls.
-3. **Jak wydajnie obsługiwać duże pliki Excela?**
-   - Zoptymalizuj obsługę plików, używając efektywnych ścieżek katalogów i odpowiednio zarządzając wykorzystaniem pamięci.
-4. **Czy mogę dostosować eksportowany plik PDF?**
-   - Choć ten samouczek skupia się na eksporcie bezpośrednim, Aspose.Cells oferuje opcje dostosowywania poprzez swój rozbudowany interfejs API.
-5. **Gdzie mogę znaleźć więcej materiałów na temat Aspose.Cells?**
-   - Badać [Dokumentacja Aspose'a](https://reference.aspose.com/cells/net/) i na forach wsparcia, gdzie znajdziesz szczegółowe wskazówki.
+
+**Czy mogę używać Aspose.Cells za darmo?**  
+Tak, możesz zacząć od bezpłatnego okresu próbnego. Aby uzyskać rozszerzone funkcje, rozważ zakup lub uzyskanie tymczasowej licencji.
+
+**Czy Aspose.Cells jest kompatybilny ze wszystkimi wersjami programu Excel?**  
+Aspose.Cells obsługuje różne formaty plików Excel, w tym .xlsx i starsze wersje, takie jak .xls.
+
+**Jak wydajnie obsługiwać duże pliki Excela?**  
+Zoptymalizuj obsługę plików, używając efektywnych ścieżek katalogów i odpowiednio zarządzając wykorzystaniem pamięci.
+
+**Czy mogę dostosować eksportowany plik PDF?**  
+Choć ten samouczek skupia się na eksporcie bezpośrednim, Aspose.Cells oferuje opcje dostosowywania poprzez swój rozbudowany interfejs API.
+
+**Gdzie mogę znaleźć więcej materiałów na temat Aspose.Cells?**  
+Badać [Dokumentacja Aspose'a](https://reference.aspose.com/cells/net/) i na forach wsparcia, gdzie znajdziesz szczegółowe wskazówki.
+
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja Aspose.Cells .NET](https://reference.aspose.com/cells/net/)
 - **Pobierać**: [Wydania Aspose.Cells](https://releases.aspose.com/cells/net/)

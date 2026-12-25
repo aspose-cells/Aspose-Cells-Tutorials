@@ -142,16 +142,21 @@ Você aprendeu a configurar e usar o Aspose.Cells para Java para abrir arquivos 
 Pronto para começar? Implemente estas etapas no seu projeto e veja como o Aspose.Cells aprimora suas capacidades de processamento de dados!
 
 ## Seção de perguntas frequentes
-1. **O que é um arquivo FODS e por que usar o Aspose.Cells for Java para abri-lo?**
-   - Um arquivo FODS é um formato usado para armazenar dados estruturados. O Aspose.Cells oferece suporte robusto para abrir esses arquivos em Java.
-2. **Posso processar arquivos FODS grandes de forma eficiente com o Aspose.Cells?**
-   - Sim, seguindo as melhores práticas para gerenciamento de memória e opções de carregamento eficientes.
-3. **Preciso comprar o Aspose.Cells para usá-lo por um período de teste?**
-   - Não, você pode baixar uma versão de avaliação gratuita no site da Aspose.
-4. **Como lidar com erros ao abrir arquivos FODS?**
-   - Verifique os caminhos dos arquivos e certifique-se de que está usando versões de biblioteca compatíveis.
-5. **Quais outros recursos o Aspose.Cells oferece para desenvolvedores Java?**
-   - Além de abrir arquivos, ele suporta manipulação de dados, conversão para vários formatos e muito mais.
+
+**O que é um arquivo FODS e por que usar o Aspose.Cells for Java para abri-lo?**  
+Um arquivo FODS é um formato usado para armazenar dados estruturados. O Aspose.Cells oferece suporte robusto para abrir esses arquivos em Java.
+
+**Posso processar arquivos FODS grandes de forma eficiente com o Aspose.Cells?**  
+Sim, seguindo as melhores práticas para gerenciamento de memória e opções de carregamento eficientes.
+
+**Preciso comprar o Aspose.Cells para usá-lo por um período de teste?**  
+Não, você pode baixar uma versão de avaliação gratuita no site da Aspose.
+
+**Como lidar com erros ao abrir arquivos FODS?**  
+Verifique os caminhos dos arquivos e certifique-se de que está usando versões de biblioteca compatíveis.
+
+**Quais outros recursos o Aspose.Cells oferece para desenvolvedores Java?**  
+Além de abrir arquivos, ele suporta manipulação de dados, conversão para vários formatos e muito mais.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/cells/java/)

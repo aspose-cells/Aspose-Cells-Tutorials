@@ -141,16 +141,20 @@ Redo att förbättra dina färdigheter i att hantera arbetsböcker? Experimenter
 
 ## FAQ-sektion
 
-1. **Hur installerar jag Aspose.Cells för Java i mitt projekt?**
-   - Använd Maven- eller Gradle-beroenden som visats tidigare.
-2. **Kan jag automatiskt anpassa flera rader/kolumner samtidigt?**
-   - Ja, loopa igenom rad- och kolumnindex för att tillämpa `autoFitRow` och `autoFitColumn`.
-3. **Vad händer om jag stöter på ett fel när jag sparar en arbetsbok?**
-   - Se till att du har skrivbehörighet för utdatakatalogen.
-4. **Är Aspose.Cells Java gratis att använda?**
-   - En testversion finns tillgänglig; köp eller skaffa en tillfällig licens för fullständig åtkomst.
-5. **Hur hanterar Aspose.Cells stora Excel-filer effektivt?**
-   - Den tillhandahåller optimerade metoder och tekniker för minneshantering.
+**Hur installerar jag Aspose.Cells för Java i mitt projekt?**  
+Använd Maven- eller Gradle-beroenden som visats tidigare.
+
+**Kan jag automatiskt anpassa flera rader/kolumner samtidigt?**  
+Ja, loopa igenom rad- och kolumnindex för att tillämpa `autoFitRow` och `autoFitColumn`.
+
+**Vad händer om jag stöter på ett fel när jag sparar en arbetsbok?**  
+Se till att du har skrivbehörighet för utdatakatalogen.
+
+**Är Aspose.Cells Java gratis att använda?**  
+En testversion finns tillgänglig; köp eller skaffa en tillfällig licens för fullständig åtkomst.
+
+**Hur hanterar Aspose.Cells stora Excel-filer effektivt?**  
+Den tillhandahåller optimerade metoder och tekniker för minneshantering.
 
 ## Resurser
 

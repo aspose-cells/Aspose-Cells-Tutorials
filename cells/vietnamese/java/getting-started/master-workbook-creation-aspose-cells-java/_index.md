@@ -184,20 +184,20 @@ Trong hướng dẫn này, chúng tôi đã khám phá cách tạo sổ làm vi�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Phiên bản Java nào tương thích với Aspose.Cells?**
-   - Aspose.Cells tương thích với Java 8 trở lên.
-   
-2. **Tôi có thể sử dụng Aspose.Cells trong các dự án thương mại không?**
-   - Có, nhưng bạn sẽ cần phải mua giấy phép để sử dụng cho mục đích thương mại.
+**Phiên bản Java nào tương thích với Aspose.Cells?**  
+Aspose.Cells tương thích với Java 8 trở lên.
 
-3. **Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả?**
-   - Sử dụng tính năng phát trực tuyến của Aspose để quản lý các tập dữ liệu lớn mà không cần tải toàn bộ vào bộ nhớ.
+**Tôi có thể sử dụng Aspose.Cells trong các dự án thương mại không?**  
+Có, nhưng bạn sẽ cần phải mua giấy phép để sử dụng cho mục đích thương mại.
 
-4. **Có thể áp dụng định dạng có điều kiện bằng Aspose.Cells không?**
-   - Có, Aspose.Cells hỗ trợ nhiều tùy chọn kiểu dáng khác nhau, bao gồm cả định dạng có điều kiện.
-   
-5. **Aspose.Cells có thể tạo biểu đồ trong tệp Excel không?**
-   - Chắc chắn rồi! Nó cung cấp hỗ trợ toàn diện cho việc tạo và tùy chỉnh biểu đồ.
+**Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả?**  
+Sử dụng tính năng phát trực tuyến của Aspose để quản lý các tập dữ liệu lớn mà không cần tải toàn bộ vào bộ nhớ.
+
+**Có thể áp dụng định dạng có điều kiện bằng Aspose.Cells không?**  
+Có, Aspose.Cells hỗ trợ nhiều tùy chọn kiểu dáng khác nhau, bao gồm cả định dạng có điều kiện.
+
+**Aspose.Cells có thể tạo biểu đồ trong tệp Excel không?**  
+Chắc chắn rồi! Nó cung cấp hỗ trợ toàn diện cho việc tạo và tùy chỉnh biểu đồ.
 
 ## Tài nguyên
 

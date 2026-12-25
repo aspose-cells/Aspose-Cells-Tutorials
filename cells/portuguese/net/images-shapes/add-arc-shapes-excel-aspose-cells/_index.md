@@ -161,20 +161,20 @@ Para uma exploração mais aprofundada, considere integrar essa funcionalidade e
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.Cells?**
-   - Uma biblioteca poderosa para gerenciar arquivos do Excel programaticamente em ambientes .NET.
+**O que é Aspose.Cells?**  
+Uma biblioteca poderosa para gerenciar arquivos do Excel programaticamente em ambientes .NET.
 
-2. **Posso adicionar outras formas além de arcos?**
-   - Sim, `Aspose.Cells` suporta uma ampla variedade de formas, incluindo retângulos, círculos e muito mais.
+**Posso adicionar outras formas além de arcos?**  
+Sim, `Aspose.Cells` suporta uma ampla variedade de formas, incluindo retângulos, círculos e muito mais.
 
-3. **Como lidar com grandes conjuntos de dados com o Aspose.Cells?**
-   - Use técnicas de gerenciamento de memória, como descarte de objetos e streaming, para melhorar o desempenho.
+**Como lidar com grandes conjuntos de dados com o Aspose.Cells?**  
+Use técnicas de gerenciamento de memória, como descarte de objetos e streaming, para melhorar o desempenho.
 
-4. **Este método pode ser usado para arquivos do Excel armazenados em nuvem?**
-   - Sim, mas você precisará de configuração adicional para acessar as APIs de armazenamento em nuvem.
+**Este método pode ser usado para arquivos do Excel armazenados em nuvem?**  
+Sim, mas você precisará de configuração adicional para acessar as APIs de armazenamento em nuvem.
 
-5. **Quais são os benefícios de usar o Aspose.Cells em vez da interoperabilidade nativa do Excel?**
-   - Maior confiabilidade em diferentes ambientes e redução da dependência de instalações do Microsoft Office.
+**Quais são os benefícios de usar o Aspose.Cells em vez da interoperabilidade nativa do Excel?**  
+Maior confiabilidade em diferentes ambientes e redução da dependência de instalações do Microsoft Office.
 
 ## Recursos
 

@@ -118,16 +118,21 @@ Bạn đã học cách thao tác khả năng hiển thị tab Excel bằng Aspos
 **Các bước tiếp theo**:Tích hợp chức năng hiển thị tab vào ứng dụng lớn hơn hoặc tự động hóa quy trình tạo báo cáo của bạn bằng khả năng mới này!
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để ẩn các tab thay vì hiển thị chúng?**
-   - Bộ `showTabs` ĐẾN `false`: `workbook.getSettings().setShowTabs(false);`
-2. **Aspose.Cells hỗ trợ những định dạng tệp nào?**
-   - Nó hỗ trợ nhiều định dạng khác nhau như XLS, XLSX, CSV, v.v.
-3. **Tôi có thể sử dụng Aspose.Cells với các thư viện Java khác không?**
-   - Có, nó tích hợp tốt với các thư viện cho các tác vụ như kết nối cơ sở dữ liệu hoặc tạo dịch vụ web.
-4. **Nếu ứng dụng của tôi ném một `FileNotFoundException` khi tải một tệp Excel?**
-   - Đảm bảo đường dẫn tệp là chính xác và tệp tồn tại ở vị trí đã chỉ định.
-5. **Làm thế nào để tối ưu hóa hiệu suất khi xử lý các tệp lớn?**
-   - Hãy cân nhắc sử dụng API phát trực tuyến của Aspose.Cells để xử lý dữ liệu theo từng phần thay vì tải toàn bộ sổ làm việc vào bộ nhớ.
+
+**Làm thế nào để ẩn các tab thay vì hiển thị chúng?**  
+Bộ `showTabs` ĐẾN `false`: `workbook.getSettings().setShowTabs(false);`
+
+**Aspose.Cells hỗ trợ những định dạng tệp nào?**  
+Nó hỗ trợ nhiều định dạng khác nhau như XLS, XLSX, CSV, v.v.
+
+**Tôi có thể sử dụng Aspose.Cells với các thư viện Java khác không?**  
+Có, nó tích hợp tốt với các thư viện cho các tác vụ như kết nối cơ sở dữ liệu hoặc tạo dịch vụ web.
+
+**Nếu ứng dụng của tôi ném một `FileNotFoundException` khi tải một tệp Excel?**  
+Đảm bảo đường dẫn tệp là chính xác và tệp tồn tại ở vị trí đã chỉ định.
+
+**Làm thế nào để tối ưu hóa hiệu suất khi xử lý các tệp lớn?**  
+Hãy cân nhắc sử dụng API phát trực tuyến của Aspose.Cells để xử lý dữ liệu theo từng phần thay vì tải toàn bộ sổ làm việc vào bộ nhớ.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/cells/java/)

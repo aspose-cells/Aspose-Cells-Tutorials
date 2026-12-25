@@ -184,16 +184,20 @@ Avec Aspose.Cells, transformez votre façon de gérer les données Excel en Java
 
 ## Section FAQ
 
-1. **Comment appliquer efficacement des styles à plusieurs cellules ?**
-   - Créez et réutilisez des objets de style au lieu d'en définir de nouveaux pour chaque cellule.
-2. **Aspose.Cells peut-il gérer facilement les fichiers Excel volumineux ?**
-   - Oui, mais pensez à optimiser votre code et à utiliser des pratiques efficaces de gestion de la mémoire.
-3. **Est-il possible d’automatiser la validation des données sur différentes feuilles ?**
-   - Absolument ! Utilisez les méthodes de validation des données à l'échelle du classeur fournies par Aspose.Cells.
-4. **Comment puis-je garantir que mon application est évolutive avec Aspose.Cells ?**
-   - Utilisez le traitement par lots et évitez la création d’objets redondants dans les boucles.
-5. **Quels sont les pièges courants lors du formatage de fichiers Excel à l’aide de Java ?**
-   - Négliger la réutilisation du style, gérer les erreurs de manière incorrecte et négliger les optimisations des performances.
+**Comment appliquer efficacement des styles à plusieurs cellules ?**  
+Créez et réutilisez des objets de style au lieu d'en définir de nouveaux pour chaque cellule.
+
+**Aspose.Cells peut-il gérer facilement les fichiers Excel volumineux ?**  
+Oui, mais pensez à optimiser votre code et à utiliser des pratiques efficaces de gestion de la mémoire.
+
+**Est-il possible d’automatiser la validation des données sur différentes feuilles ?**  
+Absolument ! Utilisez les méthodes de validation des données à l'échelle du classeur fournies par Aspose.Cells.
+
+**Comment puis-je garantir que mon application est évolutive avec Aspose.Cells ?**  
+Utilisez le traitement par lots et évitez la création d’objets redondants dans les boucles.
+
+**Quels sont les pièges courants lors du formatage de fichiers Excel à l’aide de Java ?**  
+Négliger la réutilisation du style, gérer les erreurs de manière incorrecte et négliger les optimisations des performances.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/cells/java/)

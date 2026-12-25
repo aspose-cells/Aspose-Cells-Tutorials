@@ -215,9 +215,11 @@ Dans ce guide, vous avez appris à créer et configurer des classeurs Excel, à 
 
 ## Section FAQ
 
-1. **Comment configurer Aspose.Cells dans mon projet ?**
-   - Utilisez les dépendances Maven ou Gradle comme indiqué dans ce guide.
-2. **Puis-je styliser des lignes ou des colonnes entières avec Aspose.Cells ?**
-   - Oui, vous pouvez appliquer des styles aux plages en utilisant le `StyleFlag` classe.
-3. **Quels formats de fichiers Aspose.Cells prend-il en charge pour Java ?**
-   - Il prend en charge divers formats Excel, notamment XLSX et CSV.
+**Comment configurer Aspose.Cells dans mon projet ?**  
+Utilisez les dépendances Maven ou Gradle comme indiqué dans ce guide.
+
+**Puis-je styliser des lignes ou des colonnes entières avec Aspose.Cells ?**  
+Oui, vous pouvez appliquer des styles aux plages en utilisant le `StyleFlag` classe.
+
+**Quels formats de fichiers Aspose.Cells prend-il en charge pour Java ?**  
+Il prend en charge divers formats Excel, notamment XLSX et CSV.

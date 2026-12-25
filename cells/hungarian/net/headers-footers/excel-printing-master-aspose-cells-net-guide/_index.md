@@ -147,16 +147,21 @@ Most már rendelkezik a szükséges készségekkel ahhoz, hogy Excel-munkafüzet
 - Integrálja ezeket a funkciókat nagyobb projektekbe a dokumentum-munkafolyamatok automatizálása érdekében.
 
 ## GYIK szekció
-1. **Milyen rendszerkövetelmények szükségesek az Aspose.Cells for .NET használatához?**
-   - Kompatibilis a .NET Framework 4.6-os vagy újabb verzióival és a .NET Core/Standard alkalmazásokkal.
-2. **Hogyan kezelhetem a nyomtatási hibákat az Aspose.Cells használata közben?**
-   - Ellenőrizd a nyomtató csatlakoztathatóságát, győződj meg a nyomtató nevének helyességéről, és ellenőrizd az oldaltartomány érvényességét a kódodban.
-3. **PDF fájlba nyomtathatok fizikai nyomtató helyett?**
-   - Igen, konfigurálás `ImageOrPrintOptions` a kimenet PDF formátumban történő mentése további terjesztés vagy archiválás céljából.
-4. **Mit tegyek, ha licencelési problémákba ütközöm az Aspose.Cells használatával?**
-   - Tekintse át a licencbeállításait, és vegye fel a kapcsolatot [Aspose támogatás](https://forum.aspose.com/c/cells/9) ha szükséges.
-5. **Vannak-e korlátozások nagy munkafüzetek nyomtatásakor?**
-   - teljesítmény a rendszer erőforrásaitól függően változhat; az optimális feldolgozás érdekében érdemes lehet nagyon nagy dokumentumokat felosztani.
+
+**Milyen rendszerkövetelmények szükségesek az Aspose.Cells for .NET használatához?**  
+Kompatibilis a .NET Framework 4.6-os vagy újabb verzióival és a .NET Core/Standard alkalmazásokkal.
+
+**Hogyan kezelhetem a nyomtatási hibákat az Aspose.Cells használata közben?**  
+Ellenőrizd a nyomtató csatlakoztathatóságát, győződj meg a nyomtató nevének helyességéről, és ellenőrizd az oldaltartomány érvényességét a kódodban.
+
+**PDF fájlba nyomtathatok fizikai nyomtató helyett?**  
+Igen, konfigurálás `ImageOrPrintOptions` a kimenet PDF formátumban történő mentése további terjesztés vagy archiválás céljából.
+
+**Mit tegyek, ha licencelési problémákba ütközöm az Aspose.Cells használatával?**  
+Tekintse át a licencbeállításait, és vegye fel a kapcsolatot [Aspose támogatás](https://forum.aspose.com/c/cells/9) ha szükséges.
+
+**Vannak-e korlátozások nagy munkafüzetek nyomtatásakor?**  
+teljesítmény a rendszer erőforrásaitól függően változhat; az optimális feldolgozás érdekében érdemes lehet nagyon nagy dokumentumokat felosztani.
 
 ## Erőforrás
 - **Dokumentáció**Fedezze fel az átfogó útmutatókat a következő címen: [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/).

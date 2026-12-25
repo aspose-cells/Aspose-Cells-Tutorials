@@ -162,16 +162,20 @@ Sẵn sàng tiến xa hơn nữa? Áp dụng các kỹ thuật này vào dự á
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để cài đặt Aspose.Cells cho Java?**
-   - Sử dụng các phụ thuộc Maven hoặc Gradle như được hiển thị ở trên.
-2. **Tôi có thể căn chỉnh văn bản theo chiều dọc bằng Aspose.Cells không?**
-   - Vâng, sử dụng `setVerticalAlignment` phương pháp với các kiểu căn chỉnh thích hợp.
-3. **Nếu tệp Excel không lưu đúng cách thì sao?**
-   - Đảm bảo bạn có quyền ghi và kiểm tra xem có bất kỳ ngoại lệ nào trong mã của bạn không.
-4. **Có giới hạn số lượng bài tập tôi có thể tạo không?**
-   - Aspose.Cells hỗ trợ tối đa 1.048.576 trang tính cho mỗi bảng tính.
-5. **Làm thế nào để xử lý các tập dữ liệu lớn bằng Aspose.Cells?**
-   - Sử dụng xử lý hàng loạt và tối ưu hóa cài đặt bộ nhớ để có hiệu suất tốt hơn.
+**Làm thế nào để cài đặt Aspose.Cells cho Java?**  
+Sử dụng các phụ thuộc Maven hoặc Gradle như được hiển thị ở trên.
+
+**Tôi có thể căn chỉnh văn bản theo chiều dọc bằng Aspose.Cells không?**  
+Vâng, sử dụng `setVerticalAlignment` phương pháp với các kiểu căn chỉnh thích hợp.
+
+**Nếu tệp Excel không lưu đúng cách thì sao?**  
+Đảm bảo bạn có quyền ghi và kiểm tra xem có bất kỳ ngoại lệ nào trong mã của bạn không.
+
+**Có giới hạn số lượng bài tập tôi có thể tạo không?**  
+Aspose.Cells hỗ trợ tối đa 1.048.576 trang tính cho mỗi bảng tính.
+
+**Làm thế nào để xử lý các tập dữ liệu lớn bằng Aspose.Cells?**  
+Sử dụng xử lý hàng loạt và tối ưu hóa cài đặt bộ nhớ để có hiệu suất tốt hơn.
 
 ## Tài nguyên
 

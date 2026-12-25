@@ -119,16 +119,20 @@ Daha fazla bilgi edinmek için Aspose.Cells tarafından desteklenen diğer dön�
 
 ## SSS Bölümü
 
-1. **XPS ile PDF arasındaki fark nedir?**
-   - Her ikisi de sabit düzenli formatlardır, ancak XPS Microsoft tarafından, PDF ise Adobe tarafından geliştirilmiştir.
-2. **Excel dosyasındaki birden fazla sayfayı tek bir XPS belgesine dönüştürebilir miyim?**
-   - Evet, Aspose.Cells dönüştürme sırasında tüm çalışma kitabı sayfalarını yönetir.
-3. **Dönüştürülen XPS'in Excel'deki biçimlendirmeyi koruduğundan nasıl emin olabilirim?**
-   - Aspose.Cells, dönüştürme sırasında çoğu biçimlendirme özelliğini koruyacak şekilde tasarlanmıştır.
-4. **Birden fazla dosyayı aynı anda toplu olarak dönüştürmenin bir yolu var mı?**
-   - Java uygulamanızda birden fazla dosyayı sırayla işlemek için bir döngü uygulayın.
-5. **Bu yöntemi büyük veri kümelerinde performans sorunu yaşamadan kullanabilir miyim?**
-   - Evet, bellek kullanımını optimize etmek ve verimli veri işleme uygulamalarını kullanmak performans endişelerini azaltabilir.
+**XPS ile PDF arasındaki fark nedir?**  
+Her ikisi de sabit düzenli formatlardır, ancak XPS Microsoft tarafından, PDF ise Adobe tarafından geliştirilmiştir.
+
+**Excel dosyasındaki birden fazla sayfayı tek bir XPS belgesine dönüştürebilir miyim?**  
+Evet, Aspose.Cells dönüştürme sırasında tüm çalışma kitabı sayfalarını yönetir.
+
+**Dönüştürülen XPS'in Excel'deki biçimlendirmeyi koruduğundan nasıl emin olabilirim?**  
+Aspose.Cells, dönüştürme sırasında çoğu biçimlendirme özelliğini koruyacak şekilde tasarlanmıştır.
+
+**Birden fazla dosyayı aynı anda toplu olarak dönüştürmenin bir yolu var mı?**  
+Java uygulamanızda birden fazla dosyayı sırayla işlemek için bir döngü uygulayın.
+
+**Bu yöntemi büyük veri kümelerinde performans sorunu yaşamadan kullanabilir miyim?**  
+Evet, bellek kullanımını optimize etmek ve verimli veri işleme uygulamalarını kullanmak performans endişelerini azaltabilir.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/java/)

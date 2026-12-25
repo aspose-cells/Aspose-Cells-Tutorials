@@ -132,16 +132,21 @@ ws.Cells.SetRowHeight(3, 60);   // 设置第四行的高度。
 **后续步骤：** 在您的组织内的真实场景中实施这些方法，以亲身体验其好处。
 
 ## 常见问题解答部分
-1. **什么是 Aspose.Cells .NET？**
-   - 一个强大的电子表格管理库，允许开发人员以编程方式读取、写入和操作 Excel 文件。
-2. **如何处理电子表格渲染中缺少的字体？**
-   - 使用设置默认字体 `DefaultFont` 财产 `ImageOrPrintOptions`，确保文本显示的一致性。
-3. **Aspose.Cells 也可以渲染 PDF 吗？**
-   - 是的，它支持各种输出格式，包括 PDF、Excel 文件和图像。
-4. **使用 Aspose.Cells 优化性能的最佳实践有哪些？**
-   - 利用高效的内存管理实践并调整渲染选项以平衡质量和性能。
-5. **在哪里可以找到有关使用 Aspose.Cells .NET 的更多资源？**
-   - 访问 [Aspose 文档](https://reference.aspose.com/cells/net/) 以获得全面的指南和示例。
+
+**什么是 Aspose.Cells .NET？**  
+一个强大的电子表格管理库，允许开发人员以编程方式读取、写入和操作 Excel 文件。
+
+**如何处理电子表格渲染中缺少的字体？**  
+使用设置默认字体 `DefaultFont` 财产 `ImageOrPrintOptions`，确保文本显示的一致性。
+
+**Aspose.Cells 也可以渲染 PDF 吗？**  
+是的，它支持各种输出格式，包括 PDF、Excel 文件和图像。
+
+**使用 Aspose.Cells 优化性能的最佳实践有哪些？**  
+利用高效的内存管理实践并调整渲染选项以平衡质量和性能。
+
+**在哪里可以找到有关使用 Aspose.Cells .NET 的更多资源？**  
+访问 [Aspose 文档](https://reference.aspose.com/cells/net/) 以获得全面的指南和示例。
 
 ## 资源
 - **文档**： [Aspose.Cells for .NET文档](https://reference.aspose.com/cells/net/)

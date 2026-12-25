@@ -136,20 +136,20 @@ Bạn đã học cách truy cập, bảo vệ và xác minh trạng thái bảo 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để tôi có được giấy phép tạm thời cho Aspose.Cells?**
-   - Thăm nom [liên kết này](https://purchase.aspose.com/temporary-license/) để yêu cầu cấp giấy phép tạm thời.
+**Làm thế nào để tôi có được giấy phép tạm thời cho Aspose.Cells?**  
+Thăm nom [liên kết này](https://purchase.aspose.com/temporary-license/) để yêu cầu cấp giấy phép tạm thời.
 
-2. **Tôi có thể sử dụng Aspose.Cells trong bất kỳ ứng dụng .NET nào không?**
-   - Có, nó hỗ trợ nhiều ứng dụng .NET bao gồm các dự án web và máy tính để bàn.
+**Tôi có thể sử dụng Aspose.Cells trong bất kỳ ứng dụng .NET nào không?**  
+Có, nó hỗ trợ nhiều ứng dụng .NET bao gồm các dự án web và máy tính để bàn.
 
-3. **Có hỗ trợ cho cả nền tảng 32 bit và 64 bit không?**
-   - Hoàn toàn đúng! Aspose.Cells hoạt động liền mạch trên nhiều kiến trúc nền tảng khác nhau.
+**Có hỗ trợ cho cả nền tảng 32 bit và 64 bit không?**  
+Hoàn toàn đúng! Aspose.Cells hoạt động liền mạch trên nhiều kiến trúc nền tảng khác nhau.
 
-4. **Lợi ích của việc bảo vệ dự án VBA là gì?**
-   - Nó ngăn chặn các sửa đổi trái phép, đảm bảo tính toàn vẹn và bảo mật của dữ liệu.
+**Lợi ích của việc bảo vệ dự án VBA là gì?**  
+Nó ngăn chặn các sửa đổi trái phép, đảm bảo tính toàn vẹn và bảo mật của dữ liệu.
 
-5. **Làm thế nào để tối ưu hóa hiệu suất khi sử dụng các tệp Excel lớn?**
-   - Triển khai các biện pháp quản lý bộ nhớ tốt nhất như loại bỏ ngay các đối tượng không sử dụng.
+**Làm thế nào để tối ưu hóa hiệu suất khi sử dụng các tệp Excel lớn?**  
+Triển khai các biện pháp quản lý bộ nhớ tốt nhất như loại bỏ ngay các đối tượng không sử dụng.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/)

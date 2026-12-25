@@ -145,20 +145,20 @@ You've now learned how to efficiently copy rows in Excel using Aspose.Cells for 
 
 ## FAQ Section
 
-1. **What is Aspose.Cells for .NET?**
-   - It's a powerful library for Excel file manipulation, allowing programmatic creation, modification, and conversion of spreadsheets.
+**What is Aspose.Cells for .NET?**  
+It's a powerful library for Excel file manipulation, allowing programmatic creation, modification, and conversion of spreadsheets.
 
-2. **Can I copy more than one row at a time?**
-   - Yes, adjust the loop conditions to specify multiple rows.
+**Can I copy more than one row at a time?**  
+Yes, adjust the loop conditions to specify multiple rows.
 
-3. **How do I handle errors during execution?**
-   - Implement try-catch blocks around your code to manage exceptions gracefully.
+**How do I handle errors during execution?**  
+Implement try-catch blocks around your code to manage exceptions gracefully.
 
-4. **Is this method suitable for large Excel files?**
-   - Aspose.Cells handles large files efficiently, but always consider memory management practices.
+**Is this method suitable for large Excel files?**  
+Aspose.Cells handles large files efficiently, but always consider memory management practices.
 
-5. **Where can I find more resources about Aspose.Cells?**
-   - Visit [Aspose.Cells Documentation](https://reference.aspose.com/cells/net/) and explore further through their support forums.
+**Where can I find more resources about Aspose.Cells?**  
+Visit [Aspose.Cells Documentation](https://reference.aspose.com/cells/net/) and explore further through their support forums.
 
 ## Resources
 

@@ -163,20 +163,20 @@ Console.WriteLine(finfo.FileFormatType);
 
 ## 常见问题解答部分
 
-1. **我可以使用 Aspose.Cells 检测非 Microsoft Office 文档的文件格式吗？**
-   - 虽然 Aspose.Cells 主要为 Microsoft Office 文档设计，但它可以通过 Aspose.Cells 或 Aspose.Slides 等相关库支持其他格式的有限功能。
+**我可以使用 Aspose.Cells 检测非 Microsoft Office 文档的文件格式吗？**  
+虽然 Aspose.Cells 主要为 Microsoft Office 文档设计，但它可以通过 Aspose.Cells 或 Aspose.Slides 等相关库支持其他格式的有限功能。
 
-2. **检测加密文件时性能是否存在差异？**
-   - 由于解密过程，检测加密文档的文件格式可能需要更长的时间，但通常仍然是有效的。
+**检测加密文件时性能是否存在差异？**  
+由于解密过程，检测加密文档的文件格式可能需要更长的时间，但通常仍然是有效的。
 
-3. **如何处理不受支持的文件格式？**
-   - 这 `DetectFileFormat` 如果遇到不支持的格式，方法将返回适当的错误或状态。
+**如何处理不受支持的文件格式？**  
+这 `DetectFileFormat` 如果遇到不支持的格式，方法将返回适当的错误或状态。
 
-4. **检测文件格式时常见的问题有哪些？如何解决？**
-   - 确保您的 Aspose.Cells 库是最新版本，以避免兼容性问题。访问加密文件时，请务必检查是否有足够的权限。
+**检测文件格式时常见的问题有哪些？如何解决？**  
+确保您的 Aspose.Cells 库是最新版本，以避免兼容性问题。访问加密文件时，请务必检查是否有足够的权限。
 
-5. **我可以在 Web 服务器环境中使用 Aspose.Cells 吗？**
-   - 是的，只要满足.NET框架要求，Aspose.Cells 就可以部署在各种环境中，包括 Web 服务器。
+**我可以在 Web 服务器环境中使用 Aspose.Cells 吗？**  
+是的，只要满足.NET框架要求，Aspose.Cells 就可以部署在各种环境中，包括 Web 服务器。
 
 ## 资源
 - [Aspose.Cells文档](https://reference.aspose.com/cells/net/)

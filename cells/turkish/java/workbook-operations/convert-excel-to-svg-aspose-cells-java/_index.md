@@ -168,13 +168,18 @@ Bu eğitim, Aspose.Cells for Java kullanarak Excel sayfalarını SVG formatına 
 Bu adımları kendi projelerinizden bir örnek çalışma kitabıyla uygulamaya çalışın! SVG çıktılarını web uygulamalarına veya tasarım araçlarına entegre ederek daha fazlasını keşfedin.
 
 ## SSS Bölümü
-1. **Java için Aspose.Cells nedir?**
-   - Excel dosyalarını Java'da programlı olarak okumak, yazmak ve düzenlemek için bir kütüphane.
-2. **Aspose.Cells lisansını nasıl alabilirim?**
-   - Ücretsiz deneme sürümünü edinebilir veya lisans satın alabilirsiniz [Aspose'un web sitesi](https://purchase.aspose.com/buy).
-3. **SVG'ler kalite kaybı olmadan ölçeklenebilir mi?**
-   - Evet, SVG vektör tabanlıdır ve her ölçekte görüntü netliğini korur.
-4. **Aspose.Cells çıktı için hangi formatları destekler?**
-   - SVG'nin yanı sıra PNG, JPEG ve PDF gibi çeşitli diğer resim formatlarını da destekler.
-5. **Java kullanımında büyük Excel dosyalarını nasıl işlerim?**
-   - Büyük dosyaları verimli bir şekilde işlemek için bellek yönetimini optimize edin ve toplu işlemeyi göz önünde bulundurun.
+
+**Java için Aspose.Cells nedir?**  
+Excel dosyalarını Java'da programlı olarak okumak, yazmak ve düzenlemek için bir kütüphane.
+
+**Aspose.Cells lisansını nasıl alabilirim?**  
+Ücretsiz deneme sürümünü edinebilir veya lisans satın alabilirsiniz [Aspose'un web sitesi](https://purchase.aspose.com/buy).
+
+**SVG'ler kalite kaybı olmadan ölçeklenebilir mi?**  
+Evet, SVG vektör tabanlıdır ve her ölçekte görüntü netliğini korur.
+
+**Aspose.Cells çıktı için hangi formatları destekler?**  
+SVG'nin yanı sıra PNG, JPEG ve PDF gibi çeşitli diğer resim formatlarını da destekler.
+
+**Java kullanımında büyük Excel dosyalarını nasıl işlerim?**  
+Büyük dosyaları verimli bir şekilde işlemek için bellek yönetimini optimize edin ve toplu işlemeyi göz önünde bulundurun.

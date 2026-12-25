@@ -131,16 +131,21 @@ In this tutorial, we explored how to use Aspose.Cells for .NET to tile a picture
 **Call-to-action:** Try implementing this solution in your next project to see how it transforms your Excel reports!
 
 ## FAQ Section
-1. **What is the primary use of tiling a picture as texture?**
-   - To enhance visual appeal and brand recognition by repeating patterns inside shapes.
-2. **Can I use any image format for textures?**
-   - Yes, Aspose.Cells supports various formats like PNG, JPEG, BMP, etc., with transparency support in PNGs.
-3. **How do I handle large Excel files efficiently?**
-   - Utilize features like memory optimization settings and batch processing to manage resource usage effectively.
-4. **What are the licensing options for Aspose.Cells?**
-   - Options include a free trial, temporary license for testing, or purchasing a full license for production use.
-5. **Where can I find more resources on Aspose.Cells?**
-   - Visit the [Aspose Documentation](https://reference.aspose.com/cells/net/) and community forums for detailed guides and support.
+
+**What is the primary use of tiling a picture as texture?**  
+To enhance visual appeal and brand recognition by repeating patterns inside shapes.
+
+**Can I use any image format for textures?**  
+Yes, Aspose.Cells supports various formats like PNG, JPEG, BMP, etc., with transparency support in PNGs.
+
+**How do I handle large Excel files efficiently?**  
+Utilize features like memory optimization settings and batch processing to manage resource usage effectively.
+
+**What are the licensing options for Aspose.Cells?**  
+Options include a free trial, temporary license for testing, or purchasing a full license for production use.
+
+**Where can I find more resources on Aspose.Cells?**  
+Visit the [Aspose Documentation](https://reference.aspose.com/cells/net/) and community forums for detailed guides and support.
 
 ## Resources
 - **Documentation:** [Aspose.Cells .NET Reference](https://reference.aspose.com/cells/net/)

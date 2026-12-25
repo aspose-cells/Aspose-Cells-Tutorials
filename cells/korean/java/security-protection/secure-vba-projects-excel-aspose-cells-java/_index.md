@@ -187,20 +187,20 @@ wb.save(outDir + "/outputPasswordProtectVBAProject.xlsm");
 
 ## FAQ 섹션
 
-1. **VBA 프로젝트란 무엇인가요?**
-   - VBA 프로젝트는 Excel 파일에서 작업을 자동화하는 데 사용되는 매크로, 모듈 및 프로시저의 모음입니다.
+**VBA 프로젝트란 무엇인가요?**  
+VBA 프로젝트는 Excel 파일에서 작업을 자동화하는 데 사용되는 매크로, 모듈 및 프로시저의 모음입니다.
 
-2. **Aspose.Cells 없이 통합 문서를 보호하려면 어떻게 해야 하나요?**
-   - 기본적인 보호 기능이 있지만 Aspose.Cells는 보안 설정에 대한 고급 제어 기능을 제공합니다.
+**Aspose.Cells 없이 통합 문서를 보호하려면 어떻게 해야 하나요?**  
+기본적인 보호 기능이 있지만 Aspose.Cells는 보안 설정에 대한 고급 제어 기능을 제공합니다.
 
-3. **Aspose.Cells for Java를 다른 스프레드시트 형식과 함께 사용할 수 있나요?**
-   - 네, Aspose.Cells는 XLS, XLSX 등 다양한 형식을 지원합니다.
+**Aspose.Cells for Java를 다른 스프레드시트 형식과 함께 사용할 수 있나요?**  
+네, Aspose.Cells는 XLS, XLSX 등 다양한 형식을 지원합니다.
 
-4. **Aspose.Cells의 임시 라이선스를 사용하면 어떤 이점이 있나요?**
-   - 임시 라이선스를 사용하면 평가 기간 동안 제한 없이 모든 기능을 사용해 볼 수 있습니다.
+**Aspose.Cells의 임시 라이선스를 사용하면 어떤 이점이 있나요?**  
+임시 라이선스를 사용하면 평가 기간 동안 제한 없이 모든 기능을 사용해 볼 수 있습니다.
 
-5. **추가 지원이 필요할 경우 어디에서 받을 수 있나요?**
-   - 방문하세요 [Aspose.Cells 포럼](https://forum.aspose.com/c/cells/9) 커뮤니티와 공식적인 지원을 위해.
+**추가 지원이 필요할 경우 어디에서 받을 수 있나요?**  
+방문하세요 [Aspose.Cells 포럼](https://forum.aspose.com/c/cells/9) 커뮤니티와 공식적인 지원을 위해.
 
 ## 자원
 - **선적 서류 비치**: [Aspose.Cells Java 문서](https://docs.aspose.com/cells/java/)

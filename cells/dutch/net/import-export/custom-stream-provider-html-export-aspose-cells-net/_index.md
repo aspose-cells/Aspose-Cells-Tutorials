@@ -171,16 +171,20 @@ We raden u aan deze oplossing in uw projecten te implementeren. Raadpleeg bij pr
 
 ## FAQ-sectie
 
-1. **Wat is een aangepaste streamprovider?**
-   - Een component die bestandsstromen beheert tijdens gegevensexportprocessen, waardoor aanpassing van paden en levenscyclusbeheer mogelijk is.
-2. **Hoe stel ik Aspose.Cells in voor .NET?**
-   - Installeer via NuGet Package Manager of .NET CLI en configureer vervolgens uw project met de benodigde licentie.
-3. **Kan ik Aspose.Cells gebruiken om andere formaten dan HTML te exporteren?**
-   - Ja, meerdere formaten worden ondersteund, zoals PDF en CSV.
-4. **Wat zijn enkele veelvoorkomende problemen bij het gebruik van aangepaste streamproviders?**
-   - Fouten zoals `DirectoryNotFoundException` of er kunnen uitzonderingen op de toegang tot bestanden optreden als paden niet correct zijn ingesteld.
-5. **Waar kan ik meer informatie vinden over Aspose.Cells .NET?**
-   - Controleer de [officiële documentatie](https://reference.aspose.com/cells/net/) en ondersteuningsforums voor uitgebreide handleidingen en hulp van de community.
+**Wat is een aangepaste streamprovider?**  
+Een component die bestandsstromen beheert tijdens gegevensexportprocessen, waardoor aanpassing van paden en levenscyclusbeheer mogelijk is.
+
+**Hoe stel ik Aspose.Cells in voor .NET?**  
+Installeer via NuGet Package Manager of .NET CLI en configureer vervolgens uw project met de benodigde licentie.
+
+**Kan ik Aspose.Cells gebruiken om andere formaten dan HTML te exporteren?**  
+Ja, meerdere formaten worden ondersteund, zoals PDF en CSV.
+
+**Wat zijn enkele veelvoorkomende problemen bij het gebruik van aangepaste streamproviders?**  
+Fouten zoals `DirectoryNotFoundException` of er kunnen uitzonderingen op de toegang tot bestanden optreden als paden niet correct zijn ingesteld.
+
+**Waar kan ik meer informatie vinden over Aspose.Cells .NET?**  
+Controleer de [officiële documentatie](https://reference.aspose.com/cells/net/) en ondersteuningsforums voor uitgebreide handleidingen en hulp van de community.
 
 ## Bronnen
 

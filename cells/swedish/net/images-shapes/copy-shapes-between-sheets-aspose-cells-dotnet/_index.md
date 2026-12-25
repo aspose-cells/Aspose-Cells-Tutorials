@@ -116,20 +116,20 @@ Redo att tillämpa det du har lärt dig? Försök att implementera dessa teknike
 
 ## FAQ-sektion
 
-1. **Hur installerar jag Aspose.Cells för .NET om jag inte använder .NET CLI?** 
-   Du kan använda pakethanterarkonsolen i Visual Studio: `PM> NuGet\Install-Package Aspose.Cells`.
+**Hur installerar jag Aspose.Cells för .NET om jag inte använder .NET CLI?**  
+Du kan använda pakethanterarkonsolen i Visual Studio: `PM> NuGet\Install-Package Aspose.Cells`.
 
-2. **Kan jag kopiera andra typer av former förutom textrutor och ovaler?**
-   Absolut! Utforska olika index i formsamlingen för att hitta och kopiera olika formtyper.
+**Kan jag kopiera andra typer av former förutom textrutor och ovaler?**  
+Absolut! Utforska olika index i formsamlingen för att hitta och kopiera olika formtyper.
 
-3. **Vad händer om namnen på mina kalkylblad skiljer sig från "Blad1" och "Resultat"?**
-   Ersätt dessa strängar med dina faktiska arknamn i koden.
+**Vad händer om namnen på mina kalkylblad skiljer sig från "Blad1" och "Resultat"?**  
+Ersätt dessa strängar med dina faktiska arknamn i koden.
 
-4. **Hur kan jag få hjälp om jag stöter på problem?**
-   Besök [Aspose.Cells Forum](https://forum.aspose.com/c/cells/9) för stöd.
+**Hur kan jag få hjälp om jag stöter på problem?**  
+Besök [Aspose.Cells Forum](https://forum.aspose.com/c/cells/9) för stöd.
 
-5. **Finns det en gräns för hur många former jag kan kopiera samtidigt?**
-   Generellt sett kan prestandan försämras med mycket stora filer och många operationer; överväg att optimera vid behov.
+**Finns det en gräns för hur många former jag kan kopiera samtidigt?**  
+Generellt sett kan prestandan försämras med mycket stora filer och många operationer; överväg att optimera vid behov.
 
 ## Resurser
 - **Dokumentation**: [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/)

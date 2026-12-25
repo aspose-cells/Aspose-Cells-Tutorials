@@ -127,20 +127,20 @@ Spróbuj wdrożyć te kroki w swojej aplikacji .NET, aby zwiększyć jej bezpiec
 
 ## Sekcja FAQ
 
-1. **Co oznacza, że projekt VBA jest podpisany?**
-   - Podpisany projekt VBA oznacza, że kod został zweryfikowany cyfrowo, co gwarantuje jego integralność i wiarygodność źródła.
+**Co oznacza, że projekt VBA jest podpisany?**  
+Podpisany projekt VBA oznacza, że kod został zweryfikowany cyfrowo, co gwarantuje jego integralność i wiarygodność źródła.
 
-2. **Jak mogę zautomatyzować sprawdzanie podpisanych projektów VBA?**
-   - Zintegruj to sprawdzenie z procesem kompilacji lub audytami bezpieczeństwa za pomocą interfejsu API Aspose.Cells.
+**Jak mogę zautomatyzować sprawdzanie podpisanych projektów VBA?**  
+Zintegruj to sprawdzenie z procesem kompilacji lub audytami bezpieczeństwa za pomocą interfejsu API Aspose.Cells.
 
-3. **Czy Aspose.Cells może wydajnie obsługiwać duże pliki Excela?**
-   - Tak, przy odpowiednim zarządzaniu zasobami jest on zaprojektowany do efektywnej obsługi dużych skoroszytów.
+**Czy Aspose.Cells może wydajnie obsługiwać duże pliki Excela?**  
+Tak, przy odpowiednim zarządzaniu zasobami jest on zaprojektowany do efektywnej obsługi dużych skoroszytów.
 
-4. **Czy do korzystania ze wszystkich funkcji Aspose.Cells wymagana jest licencja?**
-   - Niektóre zaawansowane funkcje wymagają zakupu licencji, ale wiele funkcjonalności jest dostępnych w bezpłatnej wersji próbnej.
+**Czy do korzystania ze wszystkich funkcji Aspose.Cells wymagana jest licencja?**  
+Niektóre zaawansowane funkcje wymagają zakupu licencji, ale wiele funkcjonalności jest dostępnych w bezpłatnej wersji próbnej.
 
-5. **Jak uzyskać pomoc w razie problemów?**
-   - Odwiedzać [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9) Aby uzyskać pomoc i wskazówki dotyczące rozwiązywania problemów.
+**Jak uzyskać pomoc w razie problemów?**  
+Odwiedzać [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9) Aby uzyskać pomoc i wskazówki dotyczące rozwiązywania problemów.
 
 ## Zasoby
 

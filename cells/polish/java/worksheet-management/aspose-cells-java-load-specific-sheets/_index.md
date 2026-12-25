@@ -178,16 +178,20 @@ Gotowy, aby przenieść swoje umiejętności obsługi Java Excel na wyższy pozi
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Cells dla Java?**
-   - Potężna biblioteka do programowego zarządzania plikami Excela, oferująca rozbudowane funkcje do manipulowania plikami i zarządzania danymi.
-2. **Jak obsługiwać duże pliki Excela za pomocą Aspose.Cells?**
-   - Stosuj techniki selektywnego ładowania, aby skupić się na konkretnych arkuszach lub komórkach i zoptymalizować wykorzystanie pamięci.
-3. **Czy Aspose.Cells można zintegrować z innymi systemami oprogramowania?**
-   - Tak, można go zintegrować z bazami danych, aplikacjami internetowymi i narzędziami do wizualizacji danych w celu uzyskania rozszerzonej funkcjonalności.
-4. **Jakie są najczęstsze problemy podczas korzystania z Aspose.Cells?**
-   - Do typowych problemów zaliczają się nieprawidłowe ścieżki plików lub formaty; upewnij się, że konfiguracja jest zgodna ze specyfikacją skoroszytu.
-5. **Gdzie mogę znaleźć więcej materiałów na temat Aspose.Cells?**
-   - Odwiedzać [Dokumentacja Aspose](https://reference.aspose.com/cells/java/) aby uzyskać szczegółowe wskazówki i przykłady.
+**Czym jest Aspose.Cells dla Java?**  
+Potężna biblioteka do programowego zarządzania plikami Excela, oferująca rozbudowane funkcje do manipulowania plikami i zarządzania danymi.
+
+**Jak obsługiwać duże pliki Excela za pomocą Aspose.Cells?**  
+Stosuj techniki selektywnego ładowania, aby skupić się na konkretnych arkuszach lub komórkach i zoptymalizować wykorzystanie pamięci.
+
+**Czy Aspose.Cells można zintegrować z innymi systemami oprogramowania?**  
+Tak, można go zintegrować z bazami danych, aplikacjami internetowymi i narzędziami do wizualizacji danych w celu uzyskania rozszerzonej funkcjonalności.
+
+**Jakie są najczęstsze problemy podczas korzystania z Aspose.Cells?**  
+Do typowych problemów zaliczają się nieprawidłowe ścieżki plików lub formaty; upewnij się, że konfiguracja jest zgodna ze specyfikacją skoroszytu.
+
+**Gdzie mogę znaleźć więcej materiałów na temat Aspose.Cells?**  
+Odwiedzać [Dokumentacja Aspose](https://reference.aspose.com/cells/java/) aby uzyskać szczegółowe wskazówki i przykłady.
 
 ## Zasoby
 - **Dokumentacja**: [Dowiedz się więcej](https://reference.aspose.com/cells/java/)

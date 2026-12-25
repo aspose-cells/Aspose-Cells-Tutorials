@@ -152,16 +152,21 @@ Aspose.Cells 支援各種實際應用：
 準備好進行下一步了嗎？嘗試在您的專案中實現這些功能並看看它們如何改善資料處理！
 
 ## 常見問題部分
-1. **Aspose.Cells for Java 用於什麼？**
-   - 它是一個用於管理 Excel 檔案的強大庫，允許直接從 Java 應用程式進行複雜的格式化和操作。
-2. **如何使用 Aspose.Cells 自訂數字格式？**
-   - 使用 `setCustom` 方法對儲存格樣式套用特定的類似 Excel 的格式模式。
-3. **我可以使用 Aspose.Cells 將格式化資料儲存為 PDF 格式嗎？**
-   - 是的，透過儲存工作簿 `SaveFormat。PDF`.
-4. **使用 Aspose.Cells 時有哪些常見問題？**
-   - 常見問題包括依賴項配置錯誤和自訂格式的語法不正確。
-5. **在哪裡可以找到有關 Aspose.Cells 的更多資訊？**
-   - 訪問 [Aspose 文檔](https://reference.aspose.com/cells/java/) 以獲得全面的指南和 API 參考。
+
+**Aspose.Cells for Java 用於什麼？**  
+它是一個用於管理 Excel 檔案的強大庫，允許直接從 Java 應用程式進行複雜的格式化和操作。
+
+**如何使用 Aspose.Cells 自訂數字格式？**  
+使用 `setCustom` 方法對儲存格樣式套用特定的類似 Excel 的格式模式。
+
+**我可以使用 Aspose.Cells 將格式化資料儲存為 PDF 格式嗎？**  
+是的，透過儲存工作簿 `SaveFormat。PDF`.
+
+**使用 Aspose.Cells 時有哪些常見問題？**  
+常見問題包括依賴項配置錯誤和自訂格式的語法不正確。
+
+**在哪裡可以找到有關 Aspose.Cells 的更多資訊？**  
+訪問 [Aspose 文檔](https://reference.aspose.com/cells/java/) 以獲得全面的指南和 API 參考。
 
 ## 資源
 - [文件](https://reference.aspose.com/cells/java/)

@@ -163,20 +163,21 @@ Trong hướng dẫn này, chúng tôi đã khám phá cách triển khai chức
 Để khám phá thêm về khả năng của Aspose.Cells, hãy cân nhắc tìm hiểu tài liệu mở rộng hoặc thử nghiệm các tính năng bổ sung.
 
 ## Phần Câu hỏi thường gặp
-1. **Cách tốt nhất để xử lý các tệp Excel rất lớn bằng Aspose.Cells cho Java là gì?**
-   - Hãy cân nhắc sử dụng API phát trực tuyến để giảm thiểu việc sử dụng bộ nhớ.
 
-2. **Tôi có thể sắp xếp dữ liệu ở các trang tính khác nhau trong cùng một sổ làm việc không?**
-   - Có, hãy chỉ định bảng tính mục tiêu khi gọi `sort` phương pháp.
+**Cách tốt nhất để xử lý các tệp Excel rất lớn bằng Aspose.Cells cho Java là gì?**  
+Hãy cân nhắc sử dụng API phát trực tuyến để giảm thiểu việc sử dụng bộ nhớ.
 
-3. **Làm thế nào để khắc phục lỗi sắp xếp?**
-   - Đảm bảo rằng chỉ mục ô và định nghĩa phạm vi của bạn là chính xác.
+**Tôi có thể sắp xếp dữ liệu ở các trang tính khác nhau trong cùng một sổ làm việc không?**  
+Có, hãy chỉ định bảng tính mục tiêu khi gọi `sort` phương pháp.
 
-4. **Aspose.Cells có tương thích với các thư viện hoặc framework Java khác không?**
-   - Nó tích hợp tốt với nhiều công cụ xây dựng Java như Maven và Gradle.
+**Làm thế nào để khắc phục lỗi sắp xếp?**  
+Đảm bảo rằng chỉ mục ô và định nghĩa phạm vi của bạn là chính xác.
 
-5. **Có những tùy chọn cấp phép nào cho Aspose.Cells?**
-   - Xin giấy phép tạm thời để khám phá các tính năng không giới hạn hoặc mua giấy phép vĩnh viễn để sử dụng lâu dài.
+**Aspose.Cells có tương thích với các thư viện hoặc framework Java khác không?**  
+Nó tích hợp tốt với nhiều công cụ xây dựng Java như Maven và Gradle.
+
+**Có những tùy chọn cấp phép nào cho Aspose.Cells?**  
+Xin giấy phép tạm thời để khám phá các tính năng không giới hạn hoặc mua giấy phép vĩnh viễn để sử dụng lâu dài.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/java/)

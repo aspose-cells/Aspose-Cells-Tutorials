@@ -125,16 +125,21 @@ Untuk melanjutkan perjalanan Anda dengan Aspose.Cells, jelajahi [hivatalos dokum
 Siap menerapkan keterampilan ini dalam proyek Anda berikutnya? Cobalah menerapkannya dan rasakan perbedaannya!
 
 ## GYIK szekció
-1. **Untuk apa Aspose.Cells for Java digunakan?**
-   - Ini adalah pustaka yang tangguh untuk mengelola berkas Excel, ideal untuk menangani kumpulan data besar secara efisien.
-2. **Bagaimana cara mengoptimalkan penggunaan memori saat membaca file Excel berukuran besar?**
-   - Használat `MemorySetting.MEMORY_PREFERENCE` dalam opsi beban Anda untuk mengelola memori secara efektif.
-3. **Bisakah Aspose.Cells menangani berbagai format Excel?**
-   - Ya, ini mendukung berbagai format file Excel termasuk XLSX dan CSV.
-4. **Apakah ada biaya yang terlibat saat menggunakan Aspose.Cells untuk Java?**
-   - Uji coba gratis tersedia; pembelian lisensi diperlukan untuk mendapatkan fitur lengkap di luar masa uji coba.
-5. **Hol találok további forrásokat az Aspose.Cells-szel kapcsolatban?**
-   - Nézd meg a [hivatalos dokumentáció](https://reference.aspose.com/cells/java/) dan sumber daya lainnya yang tercantum di bawah ini.
+
+**Untuk apa Aspose.Cells for Java digunakan?**  
+Ini adalah pustaka yang tangguh untuk mengelola berkas Excel, ideal untuk menangani kumpulan data besar secara efisien.
+
+**Bagaimana cara mengoptimalkan penggunaan memori saat membaca file Excel berukuran besar?**  
+Használat `MemorySetting.MEMORY_PREFERENCE` dalam opsi beban Anda untuk mengelola memori secara efektif.
+
+**Bisakah Aspose.Cells menangani berbagai format Excel?**  
+Ya, ini mendukung berbagai format file Excel termasuk XLSX dan CSV.
+
+**Apakah ada biaya yang terlibat saat menggunakan Aspose.Cells untuk Java?**  
+Uji coba gratis tersedia; pembelian lisensi diperlukan untuk mendapatkan fitur lengkap di luar masa uji coba.
+
+**Hol találok további forrásokat az Aspose.Cells-szel kapcsolatban?**  
+Nézd meg a [hivatalos dokumentáció](https://reference.aspose.com/cells/java/) dan sumber daya lainnya yang tercantum di bawah ini.
 
 ## Erőforrás
 - Dokumentáció: [Aspose.Cells untuk Java](https://reference.aspose.com/cells/java/)

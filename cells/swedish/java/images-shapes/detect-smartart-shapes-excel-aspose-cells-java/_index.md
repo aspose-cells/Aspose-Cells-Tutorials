@@ -149,20 +149,20 @@ I den här handledningen har du lärt dig hur du identifierar SmartArt-former i 
 
 ## FAQ-sektion
 
-1. **Hur hanterar jag flera former i ett kalkylblad?**
-   - Iterera över samlingen av former med hjälp av `ws.getShapes().toArray()` att bearbeta var och en individuellt.
+**Hur hanterar jag flera former i ett kalkylblad?**  
+Iterera över samlingen av former med hjälp av `ws.getShapes().toArray()` att bearbeta var och en individuellt.
 
-2. **Kan jag även upptäcka andra typer av former?**
-   - Ja, Aspose.Cells tillhandahåller metoder som `isChart()`, `isTextBox()`etc., för att detektera olika formtyper.
+**Kan jag även upptäcka andra typer av former?**  
+Ja, Aspose.Cells tillhandahåller metoder som `isChart()`, `isTextBox()`etc., för att detektera olika formtyper.
 
-3. **Vad händer om min Excel-fil inte innehåller några SmartArt-former?**
-   - Metoden returnerar falskt, vilket indikerar att ingen SmartArt finns i den inspekterade formsamlingen.
+**Vad händer om min Excel-fil inte innehåller några SmartArt-former?**  
+Metoden returnerar falskt, vilket indikerar att ingen SmartArt finns i den inspekterade formsamlingen.
 
-4. **Hur kan jag integrera Aspose.Cells med andra Java-applikationer?**
-   - Använd Asposes omfattande API för att hantera Excel-operationer i din applikation sömlöst.
+**Hur kan jag integrera Aspose.Cells med andra Java-applikationer?**  
+Använd Asposes omfattande API för att hantera Excel-operationer i din applikation sömlöst.
 
-5. **Finns det en gräns för storleken på Excel-filer jag kan bearbeta?**
-   - Även om det inte finns någon explicit filstorleksgräns kan bearbetning av stora filer kräva ytterligare strategier för minneshantering.
+**Finns det en gräns för storleken på Excel-filer jag kan bearbeta?**  
+Även om det inte finns någon explicit filstorleksgräns kan bearbetning av stora filer kräva ytterligare strategier för minneshantering.
 
 ## Resurser
 

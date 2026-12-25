@@ -180,16 +180,21 @@ Ao trabalhar com Aspose.Cells para Java, considere estas dicas:
 Neste tutorial, exploramos como criar e estilizar uma planilha, adicionar botões de opção interativos e salvar um arquivo Excel usando o Aspose.Cells para Java. Essas habilidades permitem que você produza documentos Excel dinâmicos e visualmente atraentes programaticamente. Para aprimorar ainda mais seus conhecimentos, explore mais recursos oferecidos pelo Aspose.Cells e considere integrá-los a projetos maiores.
 
 ## Seção de perguntas frequentes
-1. **Qual é a versão mínima do Java necessária para o Aspose.Cells?**
-   - Java 8 ou superior é recomendado.
-2. **Posso usar o Aspose.Cells com outras linguagens de programação?**
-   - Sim, o Aspose oferece bibliotecas para .NET, C++ e muito mais.
-3. **Como lidar com arquivos grandes do Excel de forma eficiente em Java?**
-   - Use APIs de streaming e otimize as configurações de memória.
-4. **É possível aplicar formatação condicional usando Aspose.Cells?**
-   - Sim, você pode usar o `Style` classe para implementar regras de formatação complexas.
-5. **Quais opções de suporte estão disponíveis para solução de problemas com o Aspose.Cells?**
-   - Acesse o [Fórum Aspose](https://forum.aspose.com/c/cells/9) ou entre em contato com o suporte diretamente.
+
+**Qual é a versão mínima do Java necessária para o Aspose.Cells?**  
+Java 8 ou superior é recomendado.
+
+**Posso usar o Aspose.Cells com outras linguagens de programação?**  
+Sim, o Aspose oferece bibliotecas para .NET, C++ e muito mais.
+
+**Como lidar com arquivos grandes do Excel de forma eficiente em Java?**  
+Use APIs de streaming e otimize as configurações de memória.
+
+**É possível aplicar formatação condicional usando Aspose.Cells?**  
+Sim, você pode usar o `Style` classe para implementar regras de formatação complexas.
+
+**Quais opções de suporte estão disponíveis para solução de problemas com o Aspose.Cells?**  
+Acesse o [Fórum Aspose](https://forum.aspose.com/c/cells/9) ou entre em contato com o suporte diretamente.
 
 ## Recursos
 - **Documentação**: Guias abrangentes e referências de API podem ser encontrados em [Documentação do Aspose.Cells](https://reference.aspose.com/cells/java/)

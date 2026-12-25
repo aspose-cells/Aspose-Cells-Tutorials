@@ -173,16 +173,21 @@ Trong hướng dẫn này, bạn đã học cách tự động chuyển đổi c
 **Các bước tiếp theo**:Hãy thử tích hợp các kỹ thuật này vào ứng dụng của bạn hoặc thử nghiệm các tùy chọn tùy chỉnh bổ sung do Aspose.Cells cung cấp.
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi phải xử lý các tệp Excel lớn như thế nào?**
-   - Sử dụng cách xử lý bộ nhớ hiệu quả và cân nhắc việc chia các sổ làm việc rất lớn thành nhiều phiên.
-2. **Tôi có thể chuyển đổi một số trang tính cụ thể sang PDF không?**
-   - Có, hãy chỉ định các trang tính bạn muốn xử lý trong vòng lặp theo chỉ mục hoặc tên của chúng.
-3. **Nếu thư mục đầu ra của tôi không tồn tại thì sao?**
-   - Đảm bảo thư mục được tạo trước khi lưu tệp để tránh trường hợp ngoại lệ.
-4. **Làm thế nào để tùy chỉnh đầu ra PDF?**
-   - Aspose.Cells cung cấp nhiều cài đặt khác nhau để tùy chỉnh bố cục trang, hướng và chất lượng trong quá trình chuyển đổi PDF.
-5. **Có hỗ trợ các định dạng tệp khác ngoài Excel và PDF không?**
-   - Có, Aspose.Cells hỗ trợ nhiều định dạng bảng tính bao gồm XLSX, CSV, HTML, v.v.
+
+**Tôi phải xử lý các tệp Excel lớn như thế nào?**  
+Sử dụng cách xử lý bộ nhớ hiệu quả và cân nhắc việc chia các sổ làm việc rất lớn thành nhiều phiên.
+
+**Tôi có thể chuyển đổi một số trang tính cụ thể sang PDF không?**  
+Có, hãy chỉ định các trang tính bạn muốn xử lý trong vòng lặp theo chỉ mục hoặc tên của chúng.
+
+**Nếu thư mục đầu ra của tôi không tồn tại thì sao?**  
+Đảm bảo thư mục được tạo trước khi lưu tệp để tránh trường hợp ngoại lệ.
+
+**Làm thế nào để tùy chỉnh đầu ra PDF?**  
+Aspose.Cells cung cấp nhiều cài đặt khác nhau để tùy chỉnh bố cục trang, hướng và chất lượng trong quá trình chuyển đổi PDF.
+
+**Có hỗ trợ các định dạng tệp khác ngoài Excel và PDF không?**  
+Có, Aspose.Cells hỗ trợ nhiều định dạng bảng tính bao gồm XLSX, CSV, HTML, v.v.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/cells/net/)

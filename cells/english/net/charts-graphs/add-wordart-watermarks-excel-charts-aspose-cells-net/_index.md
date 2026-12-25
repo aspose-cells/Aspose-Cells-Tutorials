@@ -171,16 +171,20 @@ In this tutorial, we explored how to add WordArt watermarks to Excel charts usin
 
 ## FAQ Section
 
-1. **What is Aspose.Cells for .NET?**
-   - A library that allows developers to create, manipulate, and convert Excel files in .NET applications.
-2. **How can I obtain a temporary license for Aspose.Cells?**
-   - Visit the [Aspose website](https://purchase.aspose.com/temporary-license/) to request a temporary license.
-3. **Can I add watermarks to multiple charts at once?**
-   - Yes, loop through the charts in your worksheet and apply similar code snippets to each chart.
-4. **What formats does Aspose.Cells support for saving files?**
-   - It supports various Excel file formats like XLSX, XLS, CSV, among others.
-5. **How do I ensure my watermark is visible but not intrusive?**
-   - Adjust the transparency and font size of the WordArt to achieve a balance between visibility and subtlety.
+**What is Aspose.Cells for .NET?**  
+A library that allows developers to create, manipulate, and convert Excel files in .NET applications.
+
+**How can I obtain a temporary license for Aspose.Cells?**  
+Visit the [Aspose website](https://purchase.aspose.com/temporary-license/) to request a temporary license.
+
+**Can I add watermarks to multiple charts at once?**  
+Yes, loop through the charts in your worksheet and apply similar code snippets to each chart.
+
+**What formats does Aspose.Cells support for saving files?**  
+It supports various Excel file formats like XLSX, XLS, CSV, among others.
+
+**How do I ensure my watermark is visible but not intrusive?**  
+Adjust the transparency and font size of the WordArt to achieve a balance between visibility and subtlety.
 
 ## Resources
 - [Aspose.Cells Documentation](https://reference.aspose.com/cells/net/)

@@ -185,20 +185,20 @@ workbook.save(outDir + "OpeningExistingFile_out.ods", SaveFormat.ODS);
 
 ## 常见问题解答部分
 
-1. **如何获得 Aspose.Cells 的许可证？**
-   - 您可以从免费试用开始，或在 Aspose 网站上申请临时许可证。
+**如何获得 Aspose.Cells 的许可证？**  
+您可以从免费试用开始，或在 Aspose 网站上申请临时许可证。
 
-2. **在 Java 中使用 Aspose.Cells 的系统要求是什么？**
-   - 需要兼容的 JDK 版本和支持 Maven 或 Gradle 的 IDE。
+**在 Java 中使用 Aspose.Cells 的系统要求是什么？**  
+需要兼容的 JDK 版本和支持 Maven 或 Gradle 的 IDE。
 
-3. **我可以使用 Aspose.Cells 将 Excel 文件转换为 PDF 吗？**
-   - 是的，Aspose.Cells 支持将 Excel 文件保存为 PDF 等格式。
+**我可以使用 Aspose.Cells 将 Excel 文件转换为 PDF 吗？**  
+是的，Aspose.Cells 支持将 Excel 文件保存为 PDF 等格式。
 
-4. **是否可以使用 Aspose.Cells 修改 Excel 文件中的图表？**
-   - 当然，您可以在工作表中访问和操作图表数据。
+**是否可以使用 Aspose.Cells 修改 Excel 文件中的图表？**  
+当然，您可以在工作表中访问和操作图表数据。
 
-5. **如何使用 Aspose.Cells 高效处理大型 Excel 文件？**
-   - 使用基于流的操作并认真管理资源以获得更好的性能。
+**如何使用 Aspose.Cells 高效处理大型 Excel 文件？**  
+使用基于流的操作并认真管理资源以获得更好的性能。
 
 ## 资源
 

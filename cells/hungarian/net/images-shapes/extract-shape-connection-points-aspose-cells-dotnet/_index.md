@@ -94,16 +94,22 @@ Megtanultad, hogyan lehet alakzatcsatlakozási pontokat kinyerni az Aspose.Cells
 - Kísérletezz más rajzobjektumokkal és azok tulajdonságaival.
 - Fedezze fel az adatbázis-rendszerekkel való integráció lehetőségeit az adatvezérelt munkafolyamatok automatizálása érdekében.
 ## GYIK szekció
-1. **Mik azok a csatlakozási pontok?**
-   A csatlakozási pontok egy alakzaton lévő meghatározott helyek, amelyeket vonalak vagy nyilak összekötésére használnak, és amelyek kulcsfontosságúak a folyamatábrákban és diagramokban.
-2. **Hogyan tudok egyszerre több alakzatot kezelni?**
-   Ismételje át a `Shapes` a munkalapod gyűjteményéből, hogy minden alakzatot egyenként feldolgozhass.
-3. **Ingyenesen használható az Aspose.Cells?**
-   Ingyenes próbaverzióval kezdheted, de hosszabb távú használathoz licencet kell vásárolnod.
-4. **Manipulálhatok más Excel elemeket az Aspose.Cells segítségével?**
-   Igen, az Aspose.Cells az alakzatokon túlmutató funkciókat kínál, beleértve a cellákat, munkalapokat és az adatkezelést.
-5. **Mit tegyek, ha hibát tapasztalok?**
-   Ellenőrizd a szintaxist, és győződj meg róla, hogy a függvénykönyvtárad verziója naprakész. Konkrét problémák esetén tekintsd meg az Aspose dokumentációját vagy fórumait.
+
+**Mik azok a csatlakozási pontok?**  
+A csatlakozási pontok egy alakzaton lévő meghatározott helyek, amelyeket vonalak vagy nyilak összekötésére használnak, és amelyek kulcsfontosságúak a folyamatábrákban és diagramokban.
+
+**Hogyan tudok egyszerre több alakzatot kezelni?**  
+Ismételje át a `Shapes` a munkalapod gyűjteményéből, hogy minden alakzatot egyenként feldolgozhass.
+
+**Ingyenesen használható az Aspose.Cells?**  
+Ingyenes próbaverzióval kezdheted, de hosszabb távú használathoz licencet kell vásárolnod.
+
+**Manipulálhatok más Excel elemeket az Aspose.Cells segítségével?**  
+Igen, az Aspose.Cells az alakzatokon túlmutató funkciókat kínál, beleértve a cellákat, munkalapokat és az adatkezelést.
+
+**Mit tegyek, ha hibát tapasztalok?**  
+Ellenőrizd a szintaxist, és győződj meg róla, hogy a függvénykönyvtárad verziója naprakész. Konkrét problémák esetén tekintsd meg az Aspose dokumentációját vagy fórumait.
+
 ## Erőforrás
 - [Aspose.Cells .NET dokumentáció](https://reference.aspose.com/cells/net/)
 - [Aspose.Cells .NET letöltése](https://releases.aspose.com/cells/net/)

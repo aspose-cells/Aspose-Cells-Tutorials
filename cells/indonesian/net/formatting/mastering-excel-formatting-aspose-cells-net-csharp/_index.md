@@ -164,20 +164,20 @@ Untuk penjelajahan lebih lanjut, pertimbangkan untuk mengintegrasikan Aspose.Cel
 
 ## GYIK szekció
 
-1. **Hogyan telepíthetem az Aspose.Cells for .NET-et?**
-   - Gunakan .NET CLI atau Manajer Paket seperti yang ditunjukkan di bagian prasyarat.
+**Hogyan telepíthetem az Aspose.Cells for .NET-et?**  
+Gunakan .NET CLI atau Manajer Paket seperti yang ditunjukkan di bagian prasyarat.
 
-2. **Bisakah saya menerapkan beberapa gaya ke serangkaian sel?**
-   - Igen, használom `Range.ApplyStyle` dengan `StyleFlag` objek untuk menentukan properti gaya mana yang akan diterapkan.
+**Bisakah saya menerapkan beberapa gaya ke serangkaian sel?**  
+Igen, használom `Range.ApplyStyle` dengan `StyleFlag` objek untuk menentukan properti gaya mana yang akan diterapkan.
 
-3. **Apa itu pemformatan bersyarat?**
-   - Pemformatan bersyarat menerapkan gaya secara dinamis berdasarkan nilai atau kondisi sel.
+**Apa itu pemformatan bersyarat?**  
+Pemformatan bersyarat menerapkan gaya secara dinamis berdasarkan nilai atau kondisi sel.
 
-4. **Bagaimana cara menangani kumpulan data besar secara efisien?**
-   - Kelompokkan operasi penataan gaya dan kelola sumber daya dengan cermat untuk mengoptimalkan kinerja.
+**Bagaimana cara menangani kumpulan data besar secara efisien?**  
+Kelompokkan operasi penataan gaya dan kelola sumber daya dengan cermat untuk mengoptimalkan kinerja.
 
-5. **Hol találok további példákat az Aspose.Cells használatára?**
-   - Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/net/) átfogó útmutatókért és kódmintákért.
+**Hol találok további példákat az Aspose.Cells használatára?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/net/) átfogó útmutatókért és kódmintákért.
 
 ## Erőforrás
 

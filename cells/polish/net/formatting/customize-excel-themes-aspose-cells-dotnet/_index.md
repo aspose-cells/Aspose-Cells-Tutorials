@@ -131,16 +131,21 @@ Dzięki temu samouczkowi nauczyłeś się dostosowywać motywy programu Excel za
 
 ## Sekcja FAQ
 ### Często zadawane pytania
-1. **Jaka jest maksymalna liczba kolorów, jaką mogę użyć w niestandardowym motywie?**
-   - Motyw może wykorzystywać maksymalnie 12 określonych kolorów, zgodnie ze strukturą motywu programu Excel.
-2. **Czy mogę zastosować motywy do wielu arkuszy kalkulacyjnych w pliku Excel?**
-   - Tak, możesz definiować i stosować motywy we wszystkich arkuszach skoroszytu.
-3. **Jak zaktualizować istniejący motyw, dodając nowe kolory?**
-   - Zdefiniuj ponownie swoją tablicę kolorów i wywołaj `CustomTheme` ponownie w swoim skoroszycie.
-4. **Czy istnieją jakieś ograniczenia przy korzystaniu z Aspose.Cells dla .NET?**
-   - Mimo że jest to narzędzie o dużej wydajności, jego wydajność może się różnić w zależności od zasobów systemowych i złożoności plików.
-5. **Gdzie mogę uzyskać pomoc, jeśli napotkam problemy?**
-   - Odwiedź [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9) po pomoc.
+
+**Jaka jest maksymalna liczba kolorów, jaką mogę użyć w niestandardowym motywie?**  
+Motyw może wykorzystywać maksymalnie 12 określonych kolorów, zgodnie ze strukturą motywu programu Excel.
+
+**Czy mogę zastosować motywy do wielu arkuszy kalkulacyjnych w pliku Excel?**  
+Tak, możesz definiować i stosować motywy we wszystkich arkuszach skoroszytu.
+
+**Jak zaktualizować istniejący motyw, dodając nowe kolory?**  
+Zdefiniuj ponownie swoją tablicę kolorów i wywołaj `CustomTheme` ponownie w swoim skoroszycie.
+
+**Czy istnieją jakieś ograniczenia przy korzystaniu z Aspose.Cells dla .NET?**  
+Mimo że jest to narzędzie o dużej wydajności, jego wydajność może się różnić w zależności od zasobów systemowych i złożoności plików.
+
+**Gdzie mogę uzyskać pomoc, jeśli napotkam problemy?**  
+Odwiedź [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9) po pomoc.
 
 ## Zasoby
 - **Dokumentacja:** Przeglądaj szczegółowe przewodniki na stronie [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/)

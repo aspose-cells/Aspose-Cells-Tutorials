@@ -117,16 +117,21 @@ Ora hai imparato come caricare, modificare e salvare cartelle di lavoro di Excel
 Esplora altre funzionalità, come la creazione di grafici o l'applicazione di stili a livello di programmazione con Aspose.Cells!
 
 ## Sezione FAQ
-1. **Come gestisco le eccezioni durante il caricamento di una cartella di lavoro?**
-   - Utilizzare blocchi try-catch per gestire potenziali problemi di accesso ai file o percorsi non validi.
-2. **Posso modificare più tabelle pivot in una cartella di lavoro?**
-   - Sì, scorrere attraverso il `PivotTables` raccolta e applicare le modifiche secondo necessità.
-3. **Quali sono le best practice per utilizzare Aspose.Cells con file Excel di grandi dimensioni?**
-   - Si consiglia di utilizzare metodi di streaming per ridurre l'utilizzo della memoria e migliorare le prestazioni.
-4. **È possibile aggiungere nuove tabelle pivot a livello di programmazione?**
-   - Assolutamente! Usa il `Worksheet.PivotTables.Add` metodo per crearne di nuovi.
-5. **Come posso applicare la formattazione condizionale alle celle di una tabella pivot?**
-   - Utilizza l'ampia API di Aspose.Cells per personalizzare e formattare il contenuto di Excel in base alle tue esigenze.
+
+**Come gestisco le eccezioni durante il caricamento di una cartella di lavoro?**  
+Utilizzare blocchi try-catch per gestire potenziali problemi di accesso ai file o percorsi non validi.
+
+**Posso modificare più tabelle pivot in una cartella di lavoro?**  
+Sì, scorrere attraverso il `PivotTables` raccolta e applicare le modifiche secondo necessità.
+
+**Quali sono le best practice per utilizzare Aspose.Cells con file Excel di grandi dimensioni?**  
+Si consiglia di utilizzare metodi di streaming per ridurre l'utilizzo della memoria e migliorare le prestazioni.
+
+**È possibile aggiungere nuove tabelle pivot a livello di programmazione?**  
+Assolutamente! Usa il `Worksheet.PivotTables.Add` metodo per crearne di nuovi.
+
+**Come posso applicare la formattazione condizionale alle celle di una tabella pivot?**  
+Utilizza l'ampia API di Aspose.Cells per personalizzare e formattare il contenuto di Excel in base alle tue esigenze.
 
 ## Risorse
 - [Documentazione di Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

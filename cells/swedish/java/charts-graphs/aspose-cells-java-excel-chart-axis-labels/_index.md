@@ -134,18 +134,6 @@ ArrayList<String> lstLabels = ch.getCategoryAxis().getAxisLabels();
 ## Slutsats
 Du har nu en komplett, produktionsklar metod för **hantera stora Excel-filer** och extrahera deras diagramaxelrubriker med Aspose.Cells for Java. Från att ladda arbetsboken till att läsa rubrikerna efter en diagramberäkning, är varje steg täckt. Känn dig fri att experimentera med ytterligare diagramtyper, sekundära axlar eller anpassad formatering när du integrerar detta i dina applikationer.
 
-## FAQ‑avsnitt
-1. **Hur hanterar jag stora Excel-filer effektivt?**  
-   - Överväg att dela upp bearbetningen i mindre uppgifter, använd streaming‑API:er och disponera objekt explicit.  
-2. **Kan jag använda Aspose.Cells med andra programmeringsspråk?**  
-   - Ja, Aspose tillhandahåller bibliotek för .NET, C++, Python och mer.  
-3. **Vad händer om mitt diagram har flera axlar?**  
-   - Åtkomst till varje axel via metoder som `getSecondaryCategoryAxis()`.  
-4. **Hur kan jag formatera de hämtade rubrikerna?**  
-   - Använd Aspose.Cells formaterings‑API:er efter att du har rubriksträngarna.  
-5. **Finns det stöd för 3D‑diagram?**  
-   - Ja, Aspose.Cells stödjer 3D‑diagramtyper; axelutdrag fungerar på liknande sätt.
-
 ## Vanliga frågor
 **Q: Fungerar detta tillvägagångssätt med lösenordsskyddade arbetsböcker?**  
 A: Ja. Öppna arbetsboken med ett `LoadOptions`‑objekt som inkluderar lösenordet.
@@ -161,6 +149,21 @@ A: Ja, en permanent licens tar bort utvärderingsgränser och ger teknisk suppor
 
 **Q: Var kan jag hitta fler exempel för diagrammanipulation?**  
 A: Den officiella dokumentationen och exempelprojekten innehåller många ytterligare scenarier.
+
+**Q: Hur hanterar jag stora Excel-filer effektivt?**  
+A: Överväg att dela upp bearbetningen i mindre uppgifter, använd streaming‑API:er och disponera objekt explicit.  
+
+**Q: Kan jag använda Aspose.Cells med andra programmeringsspråk?**  
+A: Ja, Aspose tillhandahåller bibliotek för .NET, C++, Python och mer.  
+
+**Q: Vad händer om mitt diagram har flera axlar?**  
+A: Åtkomst till varje axel via metoder som `getSecondaryCategoryAxis()`.  
+
+**Q: Hur kan jag formatera de hämtade rubrikerna?**  
+A: Använd Aspose.Cells formaterings‑API:er efter att du har rubriksträngarna.  
+
+**Q: Finns det stöd för 3D‑diagram?**  
+A: Ja, Aspose.Cells stödjer 3D‑diagramtyper; axelutdrag fungerar på liknande sätt.
 
 ## Resurser
 - **Dokumentation:** [Aspose.Cells Java Reference](https://reference.aspose.com/cells/java/)  

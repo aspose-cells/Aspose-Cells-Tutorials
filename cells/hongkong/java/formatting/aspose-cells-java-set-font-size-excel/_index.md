@@ -162,20 +162,20 @@ public class SetFontSize {
 
 ## 常見問題部分
 
-1. **什麼是 Aspose.Cells for Java？**
-   - 強大的 API，允許開發人員以程式設計方式建立、修改和轉換 Excel 文件，而無需安裝 Microsoft Office。
+**什麼是 Aspose.Cells for Java？**  
+強大的 API，允許開發人員以程式設計方式建立、修改和轉換 Excel 文件，而無需安裝 Microsoft Office。
 
-2. **如何獲得 Aspose.Cells 的免費試用授權？**
-   - 您可以申請臨時駕照 [這裡](https://purchase.aspose.com/temporary-license/) 探索 Aspose.Cells 的全部功能。
+**如何獲得 Aspose.Cells 的免費試用授權？**  
+您可以申請臨時駕照 [這裡](https://purchase.aspose.com/temporary-license/) 探索 Aspose.Cells 的全部功能。
 
-3. **我可以將 Aspose.Cells 與其他程式語言一起使用嗎？**
-   - 是的，Aspose 提供 .NET、C++ 等函式庫，允許跨不同技術堆疊整合。
+**我可以將 Aspose.Cells 與其他程式語言一起使用嗎？**  
+是的，Aspose 提供 .NET、C++ 等函式庫，允許跨不同技術堆疊整合。
 
-4. **使用 Java 在 Excel 中設定字體大小時常見問題有哪些？**
-   - 常見的挑戰包括不正確的庫版本或路徑。確保所有依賴項都是最新的並且配置正確。
+**使用 Java 在 Excel 中設定字體大小時常見問題有哪些？**  
+常見的挑戰包括不正確的庫版本或路徑。確保所有依賴項都是最新的並且配置正確。
 
-5. **在哪裡可以找到更多關於 Aspose.Cells for Java 的進階教學？**
-   - 官方文件網站提供了全面的指南和範例： [Aspose 文檔](https://reference。aspose.com/cells/java/).
+**在哪裡可以找到更多關於 Aspose.Cells for Java 的進階教學？**  
+官方文件網站提供了全面的指南和範例： [Aspose 文檔](https://reference。aspose.com/cells/java/).
 
 ## 資源
 - **文件:** 探索詳細的 API 參考 [Aspose.Cells Java文檔](https://reference。aspose.com/cells/java/).

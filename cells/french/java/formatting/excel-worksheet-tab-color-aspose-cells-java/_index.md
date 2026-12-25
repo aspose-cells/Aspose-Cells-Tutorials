@@ -135,20 +135,21 @@ Dans ce guide, vous avez appris à définir les couleurs des onglets des feuille
 Les prochaines étapes incluent l'expérimentation d'autres fonctionnalités d'Aspose.Cells ou son intégration à des workflows de traitement de données plus vastes. Essayez d'implémenter ces concepts dans vos projets et constatez leur impact !
 
 ## Section FAQ
-1. **Puis-je utiliser cette méthode sur toutes les versions d’Excel ?**
-   - Oui, Aspose.Cells prend en charge divers formats Excel.
 
-2. **Comment modifier les couleurs des onglets pour plusieurs feuilles de calcul à la fois ?**
-   - Parcourez chaque feuille de calcul en utilisant `workbook.getWorksheets()` et appliquez les paramètres de couleur individuellement.
+**Puis-je utiliser cette méthode sur toutes les versions d’Excel ?**  
+Oui, Aspose.Cells prend en charge divers formats Excel.
 
-3. **Y a-t-il une limite au nombre d'onglets que je peux colorier ?**
-   - La limitation dépend principalement des ressources de votre système plutôt que d'Aspose.Cells lui-même.
+**Comment modifier les couleurs des onglets pour plusieurs feuilles de calcul à la fois ?**  
+Parcourez chaque feuille de calcul en utilisant `workbook.getWorksheets()` et appliquez les paramètres de couleur individuellement.
 
-4. **Quelles autres options de personnalisation sont disponibles pour les feuilles de calcul ?**
-   - Outre les couleurs des onglets, vous pouvez personnaliser les polices, les styles et bien plus encore à l'aide d'Aspose.Cells.
+**Y a-t-il une limite au nombre d'onglets que je peux colorier ?**  
+La limitation dépend principalement des ressources de votre système plutôt que d'Aspose.Cells lui-même.
 
-5. **Comment gérer les exceptions lors des opérations sur les fichiers ?**
-   - Implémentez des blocs try-catch autour de votre code pour gérer avec élégance les erreurs potentielles.
+**Quelles autres options de personnalisation sont disponibles pour les feuilles de calcul ?**  
+Outre les couleurs des onglets, vous pouvez personnaliser les polices, les styles et bien plus encore à l'aide d'Aspose.Cells.
+
+**Comment gérer les exceptions lors des opérations sur les fichiers ?**  
+Implémentez des blocs try-catch autour de votre code pour gérer avec élégance les erreurs potentielles.
 
 ## Ressources
 - [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/java/)

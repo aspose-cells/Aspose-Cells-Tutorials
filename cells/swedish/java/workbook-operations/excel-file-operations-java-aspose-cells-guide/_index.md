@@ -173,16 +173,20 @@ I den här handledningen lärde du dig hur du laddar en Excel-arbetsbok med Aspo
 
 ## FAQ-sektion
 
-1. **Hur hanterar jag stora Excel-filer med Aspose.Cells?**
-   - Använd effektiva minneshanteringstekniker och optimera läs-/skrivoperationer.
-2. **Kan jag ändra en befintlig Excel-fil med hjälp av Aspose.Cells Java?**
-   - Ja, du kan ladda filen, göra ändringar och spara den tillbaka till disken sömlöst.
-3. **Vilka är systemkraven för att köra Aspose.Cells Java?**
-   - En JDK version 8 eller högre rekommenderas tillsammans med din valda IDE.
-4. **Finns det något sätt att hantera fel vid inläsning av arbetsböcker?**
-   - Implementera undantagshantering runt din kod för att effektivt upptäcka och hantera eventuella problem.
-5. **Hur kan jag kontrollera om ett namngivet område har externa länkar?**
-   - Använd `getReferredAreas(true)` metod och inspektera varje `ReferredArea` för externa länkar.
+**Hur hanterar jag stora Excel-filer med Aspose.Cells?**  
+Använd effektiva minneshanteringstekniker och optimera läs-/skrivoperationer.
+
+**Kan jag ändra en befintlig Excel-fil med hjälp av Aspose.Cells Java?**  
+Ja, du kan ladda filen, göra ändringar och spara den tillbaka till disken sömlöst.
+
+**Vilka är systemkraven för att köra Aspose.Cells Java?**  
+En JDK version 8 eller högre rekommenderas tillsammans med din valda IDE.
+
+**Finns det något sätt att hantera fel vid inläsning av arbetsböcker?**  
+Implementera undantagshantering runt din kod för att effektivt upptäcka och hantera eventuella problem.
+
+**Hur kan jag kontrollera om ett namngivet område har externa länkar?**  
+Använd `getReferredAreas(true)` metod och inspektera varje `ReferredArea` för externa länkar.
 
 ## Resurser
 - [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/java)

@@ -111,16 +111,21 @@ Agora você aprendeu a extrair fontes de uma pasta de trabalho do Excel usando o
 **Próximos passos**: Experimente aplicar esse conhecimento em um projeto seu para ver os benefícios em primeira mão!
 
 ## Seção de perguntas frequentes
-1. **O que é Aspose.Cells para .NET?**
-   - Uma biblioteca abrangente para manipular arquivos do Excel programaticamente em aplicativos .NET.
-2. **Posso usar o Aspose.Cells com outras linguagens de programação?**
-   - Sim, a Aspose oferece bibliotecas para Java, Python e muito mais. Consulte a documentação para mais detalhes.
-3. **Quais são os requisitos de sistema para usar o Aspose.Cells?**
-   - Requer um ambiente .NET compatível (Framework ou Core) instalado em sua máquina.
-4. **Como posso manipular arquivos grandes do Excel de forma eficiente com o Aspose.Cells?**
-   - Utilize métodos que economizam memória e descarte objetos quando não forem necessários para otimizar o desempenho.
-5. **Há suporte para extrair imagens junto com fontes?**
-   - Sim, o Aspose.Cells fornece recursos abrangentes para gerenciar todos os elementos da pasta de trabalho, incluindo imagens.
+
+**O que é Aspose.Cells para .NET?**  
+Uma biblioteca abrangente para manipular arquivos do Excel programaticamente em aplicativos .NET.
+
+**Posso usar o Aspose.Cells com outras linguagens de programação?**  
+Sim, a Aspose oferece bibliotecas para Java, Python e muito mais. Consulte a documentação para mais detalhes.
+
+**Quais são os requisitos de sistema para usar o Aspose.Cells?**  
+Requer um ambiente .NET compatível (Framework ou Core) instalado em sua máquina.
+
+**Como posso manipular arquivos grandes do Excel de forma eficiente com o Aspose.Cells?**  
+Utilize métodos que economizam memória e descarte objetos quando não forem necessários para otimizar o desempenho.
+
+**Há suporte para extrair imagens junto com fontes?**  
+Sim, o Aspose.Cells fornece recursos abrangentes para gerenciar todos os elementos da pasta de trabalho, incluindo imagens.
 
 ## Recursos
 - [Documentação do Aspose.Cells](https://reference.aspose.com/cells/net/)

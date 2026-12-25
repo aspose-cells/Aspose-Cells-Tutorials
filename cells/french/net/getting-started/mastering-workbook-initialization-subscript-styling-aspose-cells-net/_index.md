@@ -141,20 +141,20 @@ Vous avez appris à initialiser un classeur et à appliquer un style d'indice à
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Cells pour .NET ?**
-   - Une bibliothèque qui permet aux développeurs de lire, d'écrire et de manipuler des fichiers Excel par programmation dans des applications .NET.
+**Qu'est-ce qu'Aspose.Cells pour .NET ?**  
+Une bibliothèque qui permet aux développeurs de lire, d'écrire et de manipuler des fichiers Excel par programmation dans des applications .NET.
 
-2. **Comment appliquer un style en exposant au lieu d'un style en indice ?**
-   - Réglez le `style.Font.IsSuperscript` propriété à `true`.
+**Comment appliquer un style en exposant au lieu d'un style en indice ?**  
+Réglez le `style.Font.IsSuperscript` propriété à `true`.
 
-3. **Aspose.Cells peut-il gérer efficacement les fichiers Excel volumineux ?**
-   - Oui, avec une gestion appropriée de la mémoire et des techniques de traitement par lots.
+**Aspose.Cells peut-il gérer efficacement les fichiers Excel volumineux ?**  
+Oui, avec une gestion appropriée de la mémoire et des techniques de traitement par lots.
 
-4. **Existe-t-il une version gratuite d'Aspose.Cells pour .NET ?**
-   - Une licence d'essai limitée est disponible, mais une licence payante est requise pour bénéficier de toutes les fonctionnalités dans les environnements de production.
+**Existe-t-il une version gratuite d'Aspose.Cells pour .NET ?**  
+Une licence d'essai limitée est disponible, mais une licence payante est requise pour bénéficier de toutes les fonctionnalités dans les environnements de production.
 
-5. **Comment convertir un fichier Excel dans un autre format à l'aide d'Aspose.Cells ?**
-   - Utilisez le `Workbook.Save()` méthode avec le format de sortie souhaité spécifié.
+**Comment convertir un fichier Excel dans un autre format à l'aide d'Aspose.Cells ?**  
+Utilisez le `Workbook.Save()` méthode avec le format de sortie souhaité spécifié.
 
 ## Ressources
 

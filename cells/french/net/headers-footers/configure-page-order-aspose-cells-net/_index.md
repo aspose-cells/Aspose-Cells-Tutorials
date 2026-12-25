@@ -139,16 +139,20 @@ Essayez d’implémenter la solution dans votre prochain projet et débloquez de
 
 ## Section FAQ
 
-1. **Comment installer Aspose.Cells pour .NET ?**
-   - Installez via NuGet à l’aide des commandes fournies.
-2. **Puis-je personnaliser les paramètres d’impression au-delà de l’ordre des pages ?**
-   - Oui, Aspose.Cells offre de nombreuses options de personnalisation, notamment les marges, l'orientation et la mise à l'échelle.
-3. **Quels sont les problèmes courants lors de la configuration des commandes de pages ?**
-   - Assurez-vous que les chemins de fichiers et l'installation de la bibliothèque sont corrects pour éviter les erreurs.
-4. **L’utilisation d’Aspose.Cells pour les fichiers volumineux a-t-elle un impact sur les performances ?**
-   - Une gestion appropriée des ressources peut minimiser les impacts potentiels sur les performances.
-5. **Où puis-je trouver plus de ressources sur les fonctionnalités d'Aspose.Cells ?**
-   - Visitez le [Documentation Aspose](https://reference.aspose.com/cells/net/) pour des guides détaillés et des références API.
+**Comment installer Aspose.Cells pour .NET ?**  
+Installez via NuGet à l’aide des commandes fournies.
+
+**Puis-je personnaliser les paramètres d’impression au-delà de l’ordre des pages ?**  
+Oui, Aspose.Cells offre de nombreuses options de personnalisation, notamment les marges, l'orientation et la mise à l'échelle.
+
+**Quels sont les problèmes courants lors de la configuration des commandes de pages ?**  
+Assurez-vous que les chemins de fichiers et l'installation de la bibliothèque sont corrects pour éviter les erreurs.
+
+**L’utilisation d’Aspose.Cells pour les fichiers volumineux a-t-elle un impact sur les performances ?**  
+Une gestion appropriée des ressources peut minimiser les impacts potentiels sur les performances.
+
+**Où puis-je trouver plus de ressources sur les fonctionnalités d'Aspose.Cells ?**  
+Visitez le [Documentation Aspose](https://reference.aspose.com/cells/net/) pour des guides détaillés et des références API.
 
 ## Ressources
 - **Documentation**: [Explorer la documentation Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

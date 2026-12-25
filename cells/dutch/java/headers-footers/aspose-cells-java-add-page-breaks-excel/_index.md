@@ -154,16 +154,21 @@ Door de pagina-eindefuncties van Aspose.Cells voor Java onder de knie te krijgen
 - Experimenteer met verschillende methoden om grote datasets efficiënt te verwerken.
 
 ## FAQ-sectie
-1. **Kan ik meerdere pagina-einden tegelijk toevoegen?**
-   - Ja, loop door uw gewenste locaties en gebruik de `add()` methode voor elk.
-2. **Wat gebeurt er als een celverwijzing ongeldig is bij het toevoegen van een pagina-einde?**
-   - Er kan een uitzondering worden gegenereerd. Zorg ervoor dat de celverwijzingen geldig zijn binnen de werkbladcontext.
-3. **Hoe verwijder ik een pagina-einde?**
-   - Gebruik methoden zoals `removeAt(int index)` om specifieke onderbrekingen uit verzamelingen te verwijderen.
-4. **Is Aspose.Cells Java geschikt voor realtime datamanipulatie?**
-   - Houd er wel rekening mee dat dit gevolgen kan hebben voor de prestaties bij het verwerken van grote datasets in realtime.
-5. **Kan deze configuratie met andere talen werken?**
-   - Ja, Aspose biedt vergelijkbare functionaliteit voor C#, Python en meer. Raadpleeg daarom hun documentatie voor specifieke implementaties.
+
+**Kan ik meerdere pagina-einden tegelijk toevoegen?**  
+Ja, loop door uw gewenste locaties en gebruik de `add()` methode voor elk.
+
+**Wat gebeurt er als een celverwijzing ongeldig is bij het toevoegen van een pagina-einde?**  
+Er kan een uitzondering worden gegenereerd. Zorg ervoor dat de celverwijzingen geldig zijn binnen de werkbladcontext.
+
+**Hoe verwijder ik een pagina-einde?**  
+Gebruik methoden zoals `removeAt(int index)` om specifieke onderbrekingen uit verzamelingen te verwijderen.
+
+**Is Aspose.Cells Java geschikt voor realtime datamanipulatie?**  
+Houd er wel rekening mee dat dit gevolgen kan hebben voor de prestaties bij het verwerken van grote datasets in realtime.
+
+**Kan deze configuratie met andere talen werken?**  
+Ja, Aspose biedt vergelijkbare functionaliteit voor C#, Python en meer. Raadpleeg daarom hun documentatie voor specifieke implementaties.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/cells/java/)

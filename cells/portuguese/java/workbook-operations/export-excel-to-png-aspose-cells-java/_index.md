@@ -143,16 +143,21 @@ Explore recursos adicionais do Aspose.Cells, como conversão de PDF ou manipula�
 **Chamada para ação:** Experimente implementar a solução hoje mesmo e veja como ela pode transformar seus processos de tratamento de dados!
 
 ## Seção de perguntas frequentes
-1. **O que é Aspose.Cells para Java?**
-   - É uma biblioteca projetada para criar, manipular e renderizar planilhas do Excel programaticamente.
-2. **Posso exportar várias planilhas de uma vez?**
-   - Sim, faça um loop através do `getWorksheets()` coleção para renderizar cada folha individualmente.
-3. **É possível alterar as dimensões da imagem dinamicamente?**
-   - Com certeza! Ajuste `setDesiredSize(width, height)` com base em suas necessidades.
-4. **Como lidar com arquivos grandes do Excel de forma eficiente?**
-   - Utilize os métodos de eficiência de memória do Aspose.Cells e gerencie a coleta de lixo do Java de forma eficaz.
-5. **Onde posso encontrar mais recursos sobre o Aspose.Cells para Java?**
-   - Visite o [Documentação do Aspose.Cells](https://reference.aspose.com/cells/java/) e explorar seus fóruns para obter suporte da comunidade.
+
+**O que é Aspose.Cells para Java?**  
+É uma biblioteca projetada para criar, manipular e renderizar planilhas do Excel programaticamente.
+
+**Posso exportar várias planilhas de uma vez?**  
+Sim, faça um loop através do `getWorksheets()` coleção para renderizar cada folha individualmente.
+
+**É possível alterar as dimensões da imagem dinamicamente?**  
+Com certeza! Ajuste `setDesiredSize(width, height)` com base em suas necessidades.
+
+**Como lidar com arquivos grandes do Excel de forma eficiente?**  
+Utilize os métodos de eficiência de memória do Aspose.Cells e gerencie a coleta de lixo do Java de forma eficaz.
+
+**Onde posso encontrar mais recursos sobre o Aspose.Cells para Java?**  
+Visite o [Documentação do Aspose.Cells](https://reference.aspose.com/cells/java/) e explorar seus fóruns para obter suporte da comunidade.
 
 ## Recursos
 - **Documentação:** [Referência do Aspose.Cells para Java](https://reference.aspose.com/cells/java/)

@@ -170,16 +170,21 @@ Artık Aspose.Cells for Java kullanarak Excel çalışma kitaplarında hücre ol
 Java'da veri işleme yeteneklerinizi geliştirmek için Aspose.Cells kütüphanesinin diğer işlevlerini keşfedin.
 
 ## SSS Bölümü
-1. **Java için Aspose.Cells nedir?**
-   - Java kullanarak Excel dosyalarını programlı olarak oluşturmak ve düzenlemek için güçlü bir kütüphane.
-2. **Bir sayfadaki tüm hücrelerin kilidini nasıl açarım?**
-   - Sütunlar veya satırlar arasında yineleme yaparak uygulayın `style.setLocked(false)` her birine.
-3. **Tek tek hücreler yerine belirli hücre aralıklarını kilitleyebilir miyim?**
-   - Evet, tek hücreleri kilitlemeye benzer şekilde aralığa erişerek ve stilleri ayarlayarak.
-4. **Aspose.Cells Java kütüphanesinin dokümanlarını nerede bulabilirim?**
-   - Ziyaret etmek [Aspose Hücreleri Belgeleri](https://reference.aspose.com/cells/java/).
-5. **Aspose.Cells ile büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**
-   - Artık ihtiyaç duyulmadığında çalışma kitabı nesnelerinden kurtulmak gibi bellek yönetimi tekniklerini kullanın.
+
+**Java için Aspose.Cells nedir?**  
+Java kullanarak Excel dosyalarını programlı olarak oluşturmak ve düzenlemek için güçlü bir kütüphane.
+
+**Bir sayfadaki tüm hücrelerin kilidini nasıl açarım?**  
+Sütunlar veya satırlar arasında yineleme yaparak uygulayın `style.setLocked(false)` her birine.
+
+**Tek tek hücreler yerine belirli hücre aralıklarını kilitleyebilir miyim?**  
+Evet, tek hücreleri kilitlemeye benzer şekilde aralığa erişerek ve stilleri ayarlayarak.
+
+**Aspose.Cells Java kütüphanesinin dokümanlarını nerede bulabilirim?**  
+Ziyaret etmek [Aspose Hücreleri Belgeleri](https://reference.aspose.com/cells/java/).
+
+**Aspose.Cells ile büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**  
+Artık ihtiyaç duyulmadığında çalışma kitabı nesnelerinden kurtulmak gibi bellek yönetimi tekniklerini kullanın.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose Hücreleri Java Referansı](https://reference.aspose.com/cells/java/)

@@ -119,16 +119,22 @@ Het instellen van een aangepast papierformaat met Aspose.Cells is eenvoudig maar
 
 Klaar om het zelf te proberen? Begin vandaag nog met het implementeren van uw aangepaste papierformaatinstellingen!
 ## FAQ-sectie
-1. **Hoe stel ik een aangepast papierformaat in inches in?**
-   - Gebruik de `PageSetup.CustomPaperSize` methode, waarbij dimensies als parameters worden opgegeven.
-2. **Kan Aspose.Cells andere bestandsformaten dan PDF verwerken?**
-   - Ja, het ondersteunt verschillende formaten zoals Excel, CSV en meer.
-3. **Wat als mijn documenten de geheugenlimiet overschrijden?**
-   - Overweeg om uw code te optimaliseren of een tijdelijke licentie te gebruiken voor een hogere capaciteit.
-4. **Waar kan ik ondersteuning vinden als ik problemen ondervind?**
-   - Bezoek de [Aspose-forum](https://forum.aspose.com/c/cells/9) voor gemeenschaps- en professionele hulp.
-5. **Is er een manier om de functies van Aspose.Cells te testen voordat ik tot aankoop overga?**
-   - Ja, u kunt beginnen met een gratis proefperiode of een tijdelijke licentie aanvragen.
+
+**Hoe stel ik een aangepast papierformaat in inches in?**  
+Gebruik de `PageSetup.CustomPaperSize` methode, waarbij dimensies als parameters worden opgegeven.
+
+**Kan Aspose.Cells andere bestandsformaten dan PDF verwerken?**  
+Ja, het ondersteunt verschillende formaten zoals Excel, CSV en meer.
+
+**Wat als mijn documenten de geheugenlimiet overschrijden?**  
+Overweeg om uw code te optimaliseren of een tijdelijke licentie te gebruiken voor een hogere capaciteit.
+
+**Waar kan ik ondersteuning vinden als ik problemen ondervind?**  
+Bezoek de [Aspose-forum](https://forum.aspose.com/c/cells/9) voor gemeenschaps- en professionele hulp.
+
+**Is er een manier om de functies van Aspose.Cells te testen voordat ik tot aankoop overga?**  
+Ja, u kunt beginnen met een gratis proefperiode of een tijdelijke licentie aanvragen.
+
 ## Bronnen
 - **Documentatie**: [Aspose.Cells .NET-referentie](https://reference.aspose.com/cells/net/)
 - **Download**: [Aspose-releases voor .NET](https://releases.aspose.com/cells/net/)

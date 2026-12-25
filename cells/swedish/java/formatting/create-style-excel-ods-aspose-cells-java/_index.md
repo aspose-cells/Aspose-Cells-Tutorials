@@ -145,16 +145,21 @@ I den här handledningen har du lärt dig hur du skapar och formaterar Excel/ODS
 Utforska mer avancerade funktioner i Aspose.Cells, som att skapa diagram, formelberäkningar och skyddstekniker för arbetsböcker. Gå med i [Aspose-forumet](https://forum.aspose.com/c/cells/9) för stöd från samhället och diskussioner om bästa praxis.
 
 ## FAQ-sektion
-1. **Vad är Aspose.Cells för Java?**
-   - Ett bibliotek som möjliggör skapande, manipulering och formatering av Excel-filer i Java-applikationer.
-2. **Hur kommer jag igång med Aspose.Cells?**
-   - Ladda ner från [Aspose nedladdningssida](https://releases.aspose.com/cells/java/), konfigurera din miljö med Maven eller Gradle och skaffa en tillfällig licens för fullständig åtkomst.
-3. **Kan Aspose.Cells hantera stora datamängder effektivt?**
-   - Ja, med korrekt JVM-justering och minneshanteringstekniker.
-4. **Vilka filformat kan jag arbeta med i Aspose.Cells?**
-   - Excel (XLS/XLSX) och OpenDocument-kalkylblad (ODS), bland andra.
-5. **Hur formaterar jag celler i en ODS-fil?**
-   - Använd metoder som `OdsPageBackground` för att ställa in färger, teckensnitt och ramar programmatiskt.
+
+**Vad är Aspose.Cells för Java?**  
+Ett bibliotek som möjliggör skapande, manipulering och formatering av Excel-filer i Java-applikationer.
+
+**Hur kommer jag igång med Aspose.Cells?**  
+Ladda ner från [Aspose nedladdningssida](https://releases.aspose.com/cells/java/), konfigurera din miljö med Maven eller Gradle och skaffa en tillfällig licens för fullständig åtkomst.
+
+**Kan Aspose.Cells hantera stora datamängder effektivt?**  
+Ja, med korrekt JVM-justering och minneshanteringstekniker.
+
+**Vilka filformat kan jag arbeta med i Aspose.Cells?**  
+Excel (XLS/XLSX) och OpenDocument-kalkylblad (ODS), bland andra.
+
+**Hur formaterar jag celler i en ODS-fil?**  
+Använd metoder som `OdsPageBackground` för att ställa in färger, teckensnitt och ramar programmatiskt.
 
 ## Resurser
 - **Dokumentation**: [Aspose.Cells Java-dokumentation](https://reference.aspose.com/cells/java/)

@@ -158,20 +158,20 @@ Pronto para implementar essas soluções? Comece testando um projeto simples hoj
 
 ## Seção de perguntas frequentes
 
-1. **Posso usar o Aspose.Cells sem Java?**
-   - Não, este guia é específico para implementações Java usando Aspose.Cells para Java.
+**Posso usar o Aspose.Cells sem Java?**  
+Não, este guia é específico para implementações Java usando Aspose.Cells para Java.
 
-2. **Como atualizo minha versão da biblioteca Aspose.Cells no Maven?**
-   - Atualizar o `<version>` etiqueta em seu `pom.xml` arquivo com o número da versão desejada.
+**Como atualizo minha versão da biblioteca Aspose.Cells no Maven?**  
+Atualizar o `<version>` etiqueta em seu `pom.xml` arquivo com o número da versão desejada.
 
-3. **Quais são alguns problemas comuns ao exportar PDFs?**
-   - Certifique-se de que todos os dados sejam calculados antes de salvar e verifique se todas as configurações estão alinhadas com suas necessidades de exportação.
+**Quais são alguns problemas comuns ao exportar PDFs?**  
+Certifique-se de que todos os dados sejam calculados antes de salvar e verifique se todas as configurações estão alinhadas com suas necessidades de exportação.
 
-4. **Existe um limite para quantas tabelas dinâmicas posso personalizar por pasta de trabalho?**
-   - Não há limitações significativas, mas gerencie os recursos de forma eficiente para obter um desempenho ideal.
+**Existe um limite para quantas tabelas dinâmicas posso personalizar por pasta de trabalho?**  
+Não há limitações significativas, mas gerencie os recursos de forma eficiente para obter um desempenho ideal.
 
-5. **Como soluciono erros de personalização de etiquetas?**
-   - Verifique novamente as substituições do método em seu `GlobalizationSettings` extensão e garantir que correspondam ao formato esperado do Aspose.Cells.
+**Como soluciono erros de personalização de etiquetas?**  
+Verifique novamente as substituições do método em seu `GlobalizationSettings` extensão e garantir que correspondam ao formato esperado do Aspose.Cells.
 
 ## Recursos
 - [Documentação do Aspose.Cells](https://reference.aspose.com/cells/java/)

@@ -115,20 +115,21 @@ Sie haben gelernt, wie Sie den Zoomfaktor eines Arbeitsblatts mit Aspose.Cells f
 Zu den nächsten Schritten könnte die Untersuchung komplexerer Excel-Manipulationen oder die Automatisierung von Berichterstellungsprozessen gehören.
 
 ## FAQ-Bereich
-1. **Welche maximale Zoomstufe kann ich mit Aspose.Cells einstellen?**
-   - Als Zoomfaktor können Sie einen beliebigen ganzzahligen Wert zwischen 10 und 400 einstellen.
 
-2. **Kann ich den Zoom mehrerer Arbeitsblätter gleichzeitig ändern?**
-   - Ja, iterieren Sie über Ihre `WorksheetCollection` um Änderungen auf alle Blätter anzuwenden.
+**Welche maximale Zoomstufe kann ich mit Aspose.Cells einstellen?**  
+Als Zoomfaktor können Sie einen beliebigen ganzzahligen Wert zwischen 10 und 400 einstellen.
 
-3. **Ist es möglich, programmgesteuert zur Standardzoomstufe zurückzukehren?**
-   - Durch Zurücksetzen des Zoomfaktors auf 100 wird die Standardansicht wiederhergestellt.
+**Kann ich den Zoom mehrerer Arbeitsblätter gleichzeitig ändern?**  
+Ja, iterieren Sie über Ihre `WorksheetCollection` um Änderungen auf alle Blätter anzuwenden.
 
-4. **Wie geht Aspose.Cells hinsichtlich der Leistung mit großen Excel-Dateien um?**
-   - Es ist auf Leistung optimiert, Sie sollten jedoch, wenn möglich, sehr große Arbeitsmappen in kleinere aufteilen.
+**Ist es möglich, programmgesteuert zur Standardzoomstufe zurückzukehren?**  
+Durch Zurücksetzen des Zoomfaktors auf 100 wird die Standardansicht wiederhergestellt.
 
-5. **Kann ich diese Funktion mit anderen von Aspose.Cells unterstützten Programmiersprachen verwenden?**
-   - Ja, ähnliche Funktionen gibt es für .NET und andere von Aspose.Cells unterstützte Plattformen.
+**Wie geht Aspose.Cells hinsichtlich der Leistung mit großen Excel-Dateien um?**  
+Es ist auf Leistung optimiert, Sie sollten jedoch, wenn möglich, sehr große Arbeitsmappen in kleinere aufteilen.
+
+**Kann ich diese Funktion mit anderen von Aspose.Cells unterstützten Programmiersprachen verwenden?**  
+Ja, ähnliche Funktionen gibt es für .NET und andere von Aspose.Cells unterstützte Plattformen.
 
 ## Ressourcen
 - **Dokumentation:** [Aspose.Cells Java-Dokumentation](https://reference.aspose.com/cells/java/)

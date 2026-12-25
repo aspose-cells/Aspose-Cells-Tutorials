@@ -150,16 +150,21 @@ Aby rozwinąć tę funkcjonalność, zapoznaj się z dodatkowymi funkcjami sorto
 Gotowy na ulepszenie swoich możliwości przetwarzania w programie Excel? Wypróbuj to rozwiązanie już dziś!
 
 ## Sekcja FAQ
-1. **Jak sortować według wielu kolumn w różnej kolejności?**
-   - Użyj `addKey` Metodę stosuje się wielokrotnie z różnymi parametrami w celu zdefiniowania każdego kryterium sortowania.
-2. **Czy mogę używać Aspose.Cells dla Java bez licencji?**
-   - Tak, ale działa w trybie oceny z ograniczeniami dotyczącymi liczby przetwarzanych wierszy i komórek.
-3. **Jakie są najczęstsze błędy występujące podczas konfigurowania Aspose.Cells za pomocą Maven/Gradle?**
-   - Upewnij się, że Twoje `pom.xml` Lub `build.gradle` plik ma określoną poprawną wersję dla zależności.
-4. **Jak mogę zastosować tymczasową licencję do mojego projektu?**
-   - Pobierz tymczasową licencję ze strony [Strona internetowa Aspose](https://purchase.aspose.com/temporary-license/) i użyj `setLicense` metodą pokazaną w przewodniku instalacji.
-5. **Czy można sortować dane na podstawie innych właściwości komórki?**
-   - Tak, Aspose.Cells obsługuje sortowanie według wartości, czcionek, a nawet niestandardowych kryteriów poprzez swój wszechstronny interfejs API.
+
+**Jak sortować według wielu kolumn w różnej kolejności?**  
+Użyj `addKey` Metodę stosuje się wielokrotnie z różnymi parametrami w celu zdefiniowania każdego kryterium sortowania.
+
+**Czy mogę używać Aspose.Cells dla Java bez licencji?**  
+Tak, ale działa w trybie oceny z ograniczeniami dotyczącymi liczby przetwarzanych wierszy i komórek.
+
+**Jakie są najczęstsze błędy występujące podczas konfigurowania Aspose.Cells za pomocą Maven/Gradle?**  
+Upewnij się, że Twoje `pom.xml` Lub `build.gradle` plik ma określoną poprawną wersję dla zależności.
+
+**Jak mogę zastosować tymczasową licencję do mojego projektu?**  
+Pobierz tymczasową licencję ze strony [Strona internetowa Aspose](https://purchase.aspose.com/temporary-license/) i użyj `setLicense` metodą pokazaną w przewodniku instalacji.
+
+**Czy można sortować dane na podstawie innych właściwości komórki?**  
+Tak, Aspose.Cells obsługuje sortowanie według wartości, czcionek, a nawet niestandardowych kryteriów poprzez swój wszechstronny interfejs API.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells Java](https://reference.aspose.com/cells/java/)

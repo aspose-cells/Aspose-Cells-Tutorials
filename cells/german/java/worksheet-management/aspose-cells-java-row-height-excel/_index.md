@@ -160,20 +160,20 @@ Bereit zum Ausprobieren? Setzen Sie das Gelernte in Ihrem nächsten Projekt um!
 
 ## FAQ-Bereich
 
-1. **Wie installiere ich Aspose.Cells für Java am besten?**
-   - Verwenden Sie Maven- oder Gradle-Abhängigkeiten für eine nahtlose Integration in Ihren Build-Prozess.
+**Wie installiere ich Aspose.Cells für Java am besten?**  
+Verwenden Sie Maven- oder Gradle-Abhängigkeiten für eine nahtlose Integration in Ihren Build-Prozess.
 
-2. **Kann ich die Zeilenhöhe dynamisch basierend auf dem Inhalt festlegen?**
-   - Ja, Sie können die Zeilenhöhen programmgesteuert berechnen und anpassen, indem Sie die Inhaltsgröße analysieren.
+**Kann ich die Zeilenhöhe dynamisch basierend auf dem Inhalt festlegen?**  
+Ja, Sie können die Zeilenhöhen programmgesteuert berechnen und anpassen, indem Sie die Inhaltsgröße analysieren.
 
-3. **Was passiert, wenn meine Excel-Datei zu groß ist, um sie effizient zu verarbeiten?**
-   - Erwägen Sie, die Arbeitsmappenstruktur zu optimieren oder die Daten in Blöcken zu verarbeiten.
+**Was passiert, wenn meine Excel-Datei zu groß ist, um sie effizient zu verarbeiten?**  
+Erwägen Sie, die Arbeitsmappenstruktur zu optimieren oder die Daten in Blöcken zu verarbeiten.
 
-4. **Wie erwerbe ich eine temporäre Lizenz für Aspose.Cells?**
-   - Besuchen Sie die [Seite „Temporäre Lizenz“](https://purchase.aspose.com/temporary-license/) auf ihrer Website.
+**Wie erwerbe ich eine temporäre Lizenz für Aspose.Cells?**  
+Besuchen Sie die [Seite „Temporäre Lizenz“](https://purchase.aspose.com/temporary-license/) auf ihrer Website.
 
-5. **Wo finde ich weitere Beispiele zur Verwendung von Aspose.Cells für Java?**
-   - Der [Aspose-Dokumentation](https://reference.aspose.com/cells/java/) ist eine großartige Ressource für detaillierte Anleitungen und Codebeispiele.
+**Wo finde ich weitere Beispiele zur Verwendung von Aspose.Cells für Java?**  
+Der [Aspose-Dokumentation](https://reference.aspose.com/cells/java/) ist eine großartige Ressource für detaillierte Anleitungen und Codebeispiele.
 
 ## Ressourcen
 

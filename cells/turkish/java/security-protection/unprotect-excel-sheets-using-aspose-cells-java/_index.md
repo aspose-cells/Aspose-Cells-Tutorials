@@ -148,16 +148,20 @@ Daha fazla zorluğun üstesinden gelmeye hazır mısınız? Bu çözümü uygula
 
 ## SSS Bölümü
 
-1. **Birden fazla sayfanın korumasını aynı anda kaldırabilir miyim?**
-   - Evet, döngü `WorksheetCollection` her sayfaya ayrı ayrı erişip korumasını kaldırmak için.
-2. **Şifre yanlışsa ne olur?**
-   - Bir istisna atılacak; bu senaryoyu uygun hata işleme mantığıyla ele alın.
-3. **Korumayı kaldırdıktan sonra çalışma sayfasını tekrar korumak mümkün müdür?**
-   - Kesinlikle! Kullan `worksheet.protect("password")` Korumayı yeniden uygulamak.
-4. **Lisans satın almadan Aspose.Cells'i ticari amaçlarla kullanabilir miyim?**
-   - Değerlendirme süresinden sonra ticari kullanım için geçici veya satın alınmış lisans gerekmektedir.
-5. **Aspose.Cells ile ilgili yaygın entegrasyon zorlukları nelerdir?**
-   - Büyük dosyaları etkin bir şekilde yönetmek ve farklı Excel sürümleri arasında uyumluluğu sağlamak zorlu olabilir, ancak en iyi uygulamalar yerinde olduğunda yönetilebilir.
+**Birden fazla sayfanın korumasını aynı anda kaldırabilir miyim?**  
+Evet, döngü `WorksheetCollection` her sayfaya ayrı ayrı erişip korumasını kaldırmak için.
+
+**Şifre yanlışsa ne olur?**  
+Bir istisna atılacak; bu senaryoyu uygun hata işleme mantığıyla ele alın.
+
+**Korumayı kaldırdıktan sonra çalışma sayfasını tekrar korumak mümkün müdür?**  
+Kesinlikle! Kullan `worksheet.protect("password")` Korumayı yeniden uygulamak.
+
+**Lisans satın almadan Aspose.Cells'i ticari amaçlarla kullanabilir miyim?**  
+Değerlendirme süresinden sonra ticari kullanım için geçici veya satın alınmış lisans gerekmektedir.
+
+**Aspose.Cells ile ilgili yaygın entegrasyon zorlukları nelerdir?**  
+Büyük dosyaları etkin bir şekilde yönetmek ve farklı Excel sürümleri arasında uyumluluğu sağlamak zorlu olabilir, ancak en iyi uygulamalar yerinde olduğunda yönetilebilir.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/java/)

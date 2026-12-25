@@ -139,16 +139,21 @@ Tout au long de ce tutoriel, vous avez appris à charger des classeurs depuis un
 Pour explorer davantage Aspose.Cells, pensez à consulter sa documentation complète ou à expérimenter des fonctionnalités plus avancées comme la manipulation de données et la création de graphiques. Votre prochaine étape pourrait consister à intégrer ces compétences dans une application plus vaste ou à optimiser vos flux de travail existants.
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Cells pour Java ?**
-   - Une bibliothèque puissante pour gérer les fichiers Excel par programmation dans les applications Java.
-2. **Comment configurer Aspose.Cells dans mon projet ?**
-   - Utilisez Maven ou Gradle pour inclure la dépendance et configurez votre projet en conséquence.
-3. **Puis-je utiliser Aspose.Cells sans acheter de licence ?**
-   - Oui, vous pouvez commencer avec une licence d'essai gratuite disponible sur leur site Web.
-4. **Comment vérifier si le format de papier d'une feuille de calcul est automatique ?**
-   - Utilisez le `isAutomaticPaperSize()` méthode de la `PageSetup` classe d'un `Worksheet`.
-5. **Quels sont les problèmes courants lors de l’utilisation d’Aspose.Cells pour Java ?**
-   - Chemins de fichiers incorrects, dépendances manquantes et gestion incorrecte des ressources.
+
+**Qu'est-ce qu'Aspose.Cells pour Java ?**  
+Une bibliothèque puissante pour gérer les fichiers Excel par programmation dans les applications Java.
+
+**Comment configurer Aspose.Cells dans mon projet ?**  
+Utilisez Maven ou Gradle pour inclure la dépendance et configurez votre projet en conséquence.
+
+**Puis-je utiliser Aspose.Cells sans acheter de licence ?**  
+Oui, vous pouvez commencer avec une licence d'essai gratuite disponible sur leur site Web.
+
+**Comment vérifier si le format de papier d'une feuille de calcul est automatique ?**  
+Utilisez le `isAutomaticPaperSize()` méthode de la `PageSetup` classe d'un `Worksheet`.
+
+**Quels sont les problèmes courants lors de l’utilisation d’Aspose.Cells pour Java ?**  
+Chemins de fichiers incorrects, dépendances manquantes et gestion incorrecte des ressources.
 
 ## Ressources
 Pour plus d’informations, explorez ces ressources :

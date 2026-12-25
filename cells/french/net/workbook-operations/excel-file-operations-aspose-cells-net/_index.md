@@ -211,20 +211,20 @@ En suivant ce guide, vous avez appris à ouvrir, consulter, trier et enregistrer
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Cells pour .NET ?**
-   - Il s'agit d'une bibliothèque puissante qui permet la manipulation programmatique de fichiers Excel, offrant des fonctionnalités telles que la lecture, l'écriture, l'édition et la conversion entre différents formats.
+**Qu'est-ce qu'Aspose.Cells pour .NET ?**  
+Il s'agit d'une bibliothèque puissante qui permet la manipulation programmatique de fichiers Excel, offrant des fonctionnalités telles que la lecture, l'écriture, l'édition et la conversion entre différents formats.
 
-2. **Comment installer Aspose.Cells dans mon projet ?**
-   - Utilisez le gestionnaire de packages NuGet ou l’interface de ligne de commande .NET pour l’ajouter comme décrit précédemment.
+**Comment installer Aspose.Cells dans mon projet ?**  
+Utilisez le gestionnaire de packages NuGet ou l’interface de ligne de commande .NET pour l’ajouter comme décrit précédemment.
 
-3. **Puis-je utiliser Aspose.Cells à des fins commerciales ?**
-   - Oui, mais vous devez acheter une licence pour une utilisation commerciale. Vous pouvez obtenir une version d'essai gratuite ou une licence temporaire pour évaluer ses fonctionnalités.
+**Puis-je utiliser Aspose.Cells à des fins commerciales ?**  
+Oui, mais vous devez acheter une licence pour une utilisation commerciale. Vous pouvez obtenir une version d'essai gratuite ou une licence temporaire pour évaluer ses fonctionnalités.
 
-4. **Aspose.Cells est-il compatible avec toutes les versions d'Excel ?**
-   - Aspose.Cells prend en charge une large gamme de formats Excel, notamment XLSX, XLS et CSV, entre autres.
+**Aspose.Cells est-il compatible avec toutes les versions d'Excel ?**  
+Aspose.Cells prend en charge une large gamme de formats Excel, notamment XLSX, XLS et CSV, entre autres.
 
-5. **Que dois-je faire si je rencontre des problèmes de performances ?**
-   - Révisez votre code pour une utilisation efficace de la mémoire, envisagez d'optimiser la logique de tri ou consultez le [Documentation Aspose](https://reference.aspose.com/cells/net/) pour les meilleures pratiques.
+**Que dois-je faire si je rencontre des problèmes de performances ?**  
+Révisez votre code pour une utilisation efficace de la mémoire, envisagez d'optimiser la logique de tri ou consultez le [Documentation Aspose](https://reference.aspose.com/cells/net/) pour les meilleures pratiques.
 
 ## Ressources
 

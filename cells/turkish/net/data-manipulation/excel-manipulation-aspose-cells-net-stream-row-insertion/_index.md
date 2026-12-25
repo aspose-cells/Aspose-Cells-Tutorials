@@ -183,16 +183,20 @@ Bu çözümleri projelerinizde uygulamayı deneyin ve yarattığı farkı görü
 
 ## SSS Bölümü
 
-1. **Aspose.Cells Nedir?**
-   - .NET uygulamalarında Excel dosya düzenleme için güçlü bir kütüphane, karmaşık işlemleri kolaylıkla gerçekleştirmenizi sağlar.
-2. **Aspose.Cells'i kullanmaya nasıl başlarım?**
-   - NuGet üzerinden kurulum yapın ve detaylı kurulum kılavuzumuzu takip edin.
-3. **Aspose.Cells'i ücretsiz kullanabilir miyim?**
-   - Evet, deneme sürümü mevcuttur. Tam erişim için satın almayı veya geçici bir lisans edinmeyi düşünün.
-4. **Aspose.Cells kullanmanın başlıca faydaları nelerdir?**
-   - Yüksek performans ve güvenilirlikle kapsamlı Excel manipülasyon yetenekleri sunar.
-5. **Dosya formatları açısından herhangi bir sınırlama var mı?**
-   - XLS, XLSX ve CSV dahil olmak üzere birden fazla Excel formatını destekler.
+**Aspose.Cells Nedir?**  
+.NET uygulamalarında Excel dosya düzenleme için güçlü bir kütüphane, karmaşık işlemleri kolaylıkla gerçekleştirmenizi sağlar.
+
+**Aspose.Cells'i kullanmaya nasıl başlarım?**  
+NuGet üzerinden kurulum yapın ve detaylı kurulum kılavuzumuzu takip edin.
+
+**Aspose.Cells'i ücretsiz kullanabilir miyim?**  
+Evet, deneme sürümü mevcuttur. Tam erişim için satın almayı veya geçici bir lisans edinmeyi düşünün.
+
+**Aspose.Cells kullanmanın başlıca faydaları nelerdir?**  
+Yüksek performans ve güvenilirlikle kapsamlı Excel manipülasyon yetenekleri sunar.
+
+**Dosya formatları açısından herhangi bir sınırlama var mı?**  
+XLS, XLSX ve CSV dahil olmak üzere birden fazla Excel formatını destekler.
 
 ## Kaynaklar
 

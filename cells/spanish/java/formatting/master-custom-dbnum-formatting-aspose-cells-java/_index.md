@@ -152,16 +152,21 @@ Ya domina la implementación de formato decimal personalizado en Java con Aspose
 ¿Listo para dar el siguiente paso? ¡Intenta implementar estas funciones en tus proyectos y descubre cómo mejoran la gestión de datos!
 
 ## Sección de preguntas frecuentes
-1. **¿Para qué se utiliza Aspose.Cells para Java?**
-   - Es una potente biblioteca para administrar archivos de Excel, que permite realizar formatos complejos y manipulaciones directamente desde aplicaciones Java.
-2. **¿Cómo personalizo formatos de números usando Aspose.Cells?**
-   - Utilice el `setCustom` Método sobre estilos de celda para aplicar patrones de formato específicos similares a Excel.
-3. **¿Puedo guardar datos formateados en formato PDF con Aspose.Cells?**
-   - Sí, guardando el libro de trabajo con `SaveFormat.PDF`.
-4. **¿Cuáles son algunos problemas comunes al utilizar Aspose.Cells?**
-   - Los problemas comunes incluyen configuración incorrecta de dependencias y sintaxis incorrecta en formatos personalizados.
-5. **¿Dónde puedo encontrar más información sobre Aspose.Cells?**
-   - Visita el [Documentación de Aspose](https://reference.aspose.com/cells/java/) para guías completas y referencias API.
+
+**¿Para qué se utiliza Aspose.Cells para Java?**  
+Es una potente biblioteca para administrar archivos de Excel, que permite realizar formatos complejos y manipulaciones directamente desde aplicaciones Java.
+
+**¿Cómo personalizo formatos de números usando Aspose.Cells?**  
+Utilice el `setCustom` Método sobre estilos de celda para aplicar patrones de formato específicos similares a Excel.
+
+**¿Puedo guardar datos formateados en formato PDF con Aspose.Cells?**  
+Sí, guardando el libro de trabajo con `SaveFormat.PDF`.
+
+**¿Cuáles son algunos problemas comunes al utilizar Aspose.Cells?**  
+Los problemas comunes incluyen configuración incorrecta de dependencias y sintaxis incorrecta en formatos personalizados.
+
+**¿Dónde puedo encontrar más información sobre Aspose.Cells?**  
+Visita el [Documentación de Aspose](https://reference.aspose.com/cells/java/) para guías completas y referencias API.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/cells/java/)

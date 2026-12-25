@@ -154,16 +154,21 @@ En este tutorial, hemos repasado los pasos para agrupar y ocultar filas y column
 **Próximos pasos:** Experimente con diferentes agrupaciones o integre estas características en sus aplicaciones Java existentes.
 
 ## Sección de preguntas frecuentes
-1. **¿Cuál es el propósito de agrupar filas/columnas?**
-   - La agrupación organiza los datos para una mejor legibilidad y análisis.
-2. **¿Puedo desagrupar filas después de agruparlas?**
-   - Sí, puedes utilizarlo `cells.ungroupRows()` o `cells.ungroupColumns()` para invertir la agrupación.
-3. **¿Qué sucede si intento agrupar filas/columnas no adyacentes?**
-   - La agrupación solo se aplica a rangos contiguos; intentar agrupar rangos no adyacentes generará un error.
-4. **¿Cómo puedo asegurarme de que mi licencia esté configurada correctamente para Aspose.Cells?**
-   - Siga las instrucciones del sitio web de Aspose para descargar y aplicar su archivo de licencia correctamente.
-5. **¿Es posible agrupar filas/columnas en varias hojas de cálculo?**
-   - Si bien es posible iterar sobre varias hojas, la agrupación se realiza por instancia de hoja de trabajo.
+
+**¿Cuál es el propósito de agrupar filas/columnas?**  
+La agrupación organiza los datos para una mejor legibilidad y análisis.
+
+**¿Puedo desagrupar filas después de agruparlas?**  
+Sí, puedes utilizarlo `cells.ungroupRows()` o `cells.ungroupColumns()` para invertir la agrupación.
+
+**¿Qué sucede si intento agrupar filas/columnas no adyacentes?**  
+La agrupación solo se aplica a rangos contiguos; intentar agrupar rangos no adyacentes generará un error.
+
+**¿Cómo puedo asegurarme de que mi licencia esté configurada correctamente para Aspose.Cells?**  
+Siga las instrucciones del sitio web de Aspose para descargar y aplicar su archivo de licencia correctamente.
+
+**¿Es posible agrupar filas/columnas en varias hojas de cálculo?**  
+Si bien es posible iterar sobre varias hojas, la agrupación se realiza por instancia de hoja de trabajo.
 
 ## Recursos
 - [Documentación de Java de Aspose.Cells](https://reference.aspose.com/cells/java/)

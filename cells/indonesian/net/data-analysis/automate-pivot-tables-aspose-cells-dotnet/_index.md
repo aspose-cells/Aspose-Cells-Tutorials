@@ -117,16 +117,21 @@ Anda kini telah mempelajari cara memuat, mengubah, dan menyimpan buku kerja Exce
 Jelajahi fitur lain seperti membuat bagan atau menerapkan gaya secara terprogram dengan Aspose.Cells!
 
 ## GYIK szekció
-1. **Bagaimana cara menangani pengecualian saat memuat buku kerja?**
-   - Gunakan blok try-catch untuk mengelola potensi masalah akses berkas atau jalur yang tidak valid.
-2. **Bisakah saya memodifikasi beberapa Tabel Pivot dalam satu buku kerja?**
-   - Igen, ismételje meg a `PivotTables` koleksi dan terapkan perubahan sesuai kebutuhan.
-3. **Apa saja praktik terbaik untuk menggunakan Aspose.Cells dengan file Excel berukuran besar?**
-   - Pertimbangkan untuk menggunakan metode streaming untuk mengurangi penggunaan memori dan meningkatkan kinerja.
-4. **Apakah mungkin untuk menambahkan Tabel Pivot baru secara terprogram?**
-   - Tentu saja! Gunakan `Worksheet.PivotTables.Add` metode untuk membuat yang baru.
-5. **Bagaimana cara menerapkan pemformatan bersyarat ke sel di Tabel Pivot?**
-   - Manfaatkan API Aspose.Cells yang ekstensif untuk menata dan memformat konten Excel sesuai kebutuhan.
+
+**Bagaimana cara menangani pengecualian saat memuat buku kerja?**  
+Gunakan blok try-catch untuk mengelola potensi masalah akses berkas atau jalur yang tidak valid.
+
+**Bisakah saya memodifikasi beberapa Tabel Pivot dalam satu buku kerja?**  
+Igen, ismételje meg a `PivotTables` koleksi dan terapkan perubahan sesuai kebutuhan.
+
+**Apa saja praktik terbaik untuk menggunakan Aspose.Cells dengan file Excel berukuran besar?**  
+Pertimbangkan untuk menggunakan metode streaming untuk mengurangi penggunaan memori dan meningkatkan kinerja.
+
+**Apakah mungkin untuk menambahkan Tabel Pivot baru secara terprogram?**  
+Tentu saja! Gunakan `Worksheet.PivotTables.Add` metode untuk membuat yang baru.
+
+**Bagaimana cara menerapkan pemformatan bersyarat ke sel di Tabel Pivot?**  
+Manfaatkan API Aspose.Cells yang ekstensif untuk menata dan memformat konten Excel sesuai kebutuhan.
 
 ## Erőforrás
 - [Aspose.Cells .NET dokumentáció](https://reference.aspose.com/cells/net/)

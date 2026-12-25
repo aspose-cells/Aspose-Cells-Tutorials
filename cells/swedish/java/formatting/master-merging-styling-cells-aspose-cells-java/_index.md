@@ -144,16 +144,21 @@ I den här guiden har vi gått igenom hur man effektivt sammanfogar och formater
 **Nästa steg:** Utforska ytterligare funktioner som diagrammanipulation, villkorlig formatering och datavalidering med Aspose.Cells för att förbättra dina Excel-bearbetningsmöjligheter.
 
 ## FAQ-sektion
-1. **Kan jag sammanfoga celler i flera kalkylblad?**
-   - Ja, men du måste hantera varje kalkylblad separat inom samma arbetsbok.
-2. **Är textbrytning tillgängligt för alla celltyper?**
-   - Textbrytning är främst utformat för textbaserade celler och påverkar eventuellt inte formel- eller bildceller.
-3. **Hur påverkar automatisk anpassning prestandan med stora datamängder?**
-   - Även om automatisk anpassning förbättrar läsbarheten kan den öka bearbetningstiden för omfattande data; optimera genom att använda den selektivt.
-4. **Kan jag ångra en sammanslagningsoperation i koden?**
-   - Ja, du kan separera celler med hjälp av `range.unMerge()` om det behövs.
-5. **Vilka är några vanliga problem med att utforma sammanslagna celler?**
-   - Se till att stilar tillämpas efter sammanfogningen för att undvika feljustering eller felaktig formatering.
+
+**Kan jag sammanfoga celler i flera kalkylblad?**  
+Ja, men du måste hantera varje kalkylblad separat inom samma arbetsbok.
+
+**Är textbrytning tillgängligt för alla celltyper?**  
+Textbrytning är främst utformat för textbaserade celler och påverkar eventuellt inte formel- eller bildceller.
+
+**Hur påverkar automatisk anpassning prestandan med stora datamängder?**  
+Även om automatisk anpassning förbättrar läsbarheten kan den öka bearbetningstiden för omfattande data; optimera genom att använda den selektivt.
+
+**Kan jag ångra en sammanslagningsoperation i koden?**  
+Ja, du kan separera celler med hjälp av `range.unMerge()` om det behövs.
+
+**Vilka är några vanliga problem med att utforma sammanslagna celler?**  
+Se till att stilar tillämpas efter sammanfogningen för att undvika feljustering eller felaktig formatering.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/cells/java/)

@@ -159,16 +159,21 @@ Redo att ta nästa steg? Försök att implementera dessa lösningar i dina proje
 ## FAQ-sektion
 
 ### Vanliga frågor:
-1. **Hur hanterar jag stora Excel-filer effektivt med Aspose.Cells?**
-   - Använd batchbehandling och minneshanteringstekniker för att optimera prestanda.
-2. **Kan jag uppdatera frågetabeller programmatiskt?**
-   - Ja, du kan använda `QueryTable.refresh()` metod för att uppdatera data efter behov.
-3. **Vad är skillnaden mellan en tillfällig licens och en köpt licens?**
-   - En tillfällig licens tar bort utvärderingsbegränsningar för teständamål, medan en köpt licens ger fullständig åtkomst utan begränsningar.
-4. **Är Aspose.Cells Java kompatibelt med alla versioner av Excel-filer?**
-   - Ja, den stöder olika Excel-filformat, inklusive XLS, XLSX och fler.
-5. **Hur löser jag vanliga problem när jag laddar arbetsböcker?**
-   - Se till att filsökvägen är korrekt, kontrollera om filen är skadad eller uppdatera till den senaste versionen av Aspose.Cells för buggfixar.
+
+**Hur hanterar jag stora Excel-filer effektivt med Aspose.Cells?**  
+Använd batchbehandling och minneshanteringstekniker för att optimera prestanda.
+
+**Kan jag uppdatera frågetabeller programmatiskt?**  
+Ja, du kan använda `QueryTable.refresh()` metod för att uppdatera data efter behov.
+
+**Vad är skillnaden mellan en tillfällig licens och en köpt licens?**  
+En tillfällig licens tar bort utvärderingsbegränsningar för teständamål, medan en köpt licens ger fullständig åtkomst utan begränsningar.
+
+**Är Aspose.Cells Java kompatibelt med alla versioner av Excel-filer?**  
+Ja, den stöder olika Excel-filformat, inklusive XLS, XLSX och fler.
+
+**Hur löser jag vanliga problem när jag laddar arbetsböcker?**  
+Se till att filsökvägen är korrekt, kontrollera om filen är skadad eller uppdatera till den senaste versionen av Aspose.Cells för buggfixar.
 
 ## Resurser
 - [Aspose.Cells Java-dokumentation](https://reference.aspose.com/cells/java/)

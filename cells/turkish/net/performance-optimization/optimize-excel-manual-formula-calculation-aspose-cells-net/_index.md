@@ -128,16 +128,21 @@ Excel çalışma kitabınızın formül hesaplama modunu Aspose.Cells for .NET k
 **Sonraki Adımlar**: Excel otomasyon projelerinizi daha da optimize etmek için farklı çalışma kitaplarını deneyin ve Aspose.Cells'in ek özelliklerini keşfedin.
 
 ## SSS Bölümü
-1. **Aspose.Cells for .NET nedir?**
-   - Geliştiricilerin Microsoft Office'in kurulu olmasına gerek kalmadan Excel dosyalarını programlı bir şekilde oluşturmalarına, düzenlemelerine ve dönüştürmelerine olanak tanıyan sağlam bir kütüphanedir.
-2. **Manuel hesaplamanın ayarlanması performansı nasıl artırır?**
-   - Her değişiklikte otomatik yeniden hesaplamaların önüne geçilerek işlem süresi kısaltılır ve verimlilik artırılır.
-3. **Gerektiğinde otomatik hesaplamalara geri dönebilir miyim?**
-   - Evet, ayarlayabilirsiniz `CalculationMode` mülk geri `Automatic`.
-4. **Aspose.Cells'i kullanmak ücretsiz mi?**
-   - Test amaçlı bir deneme sürümü mevcuttur. Tam özellikler için bir lisans edinilmesi gerekir.
-5. **Aspose.Cells for .NET kullanımı hakkında daha fazla kaynağı nerede bulabilirim?**
-   - Ziyaret edin [Aspose belgeleri](https://reference.aspose.com/cells/net/) ve ek destek ve indirmeler için bu kılavuzda sunulan diğer bağlantıları inceleyin.
+
+**Aspose.Cells for .NET nedir?**  
+Geliştiricilerin Microsoft Office'in kurulu olmasına gerek kalmadan Excel dosyalarını programlı bir şekilde oluşturmalarına, düzenlemelerine ve dönüştürmelerine olanak tanıyan sağlam bir kütüphanedir.
+
+**Manuel hesaplamanın ayarlanması performansı nasıl artırır?**  
+Her değişiklikte otomatik yeniden hesaplamaların önüne geçilerek işlem süresi kısaltılır ve verimlilik artırılır.
+
+**Gerektiğinde otomatik hesaplamalara geri dönebilir miyim?**  
+Evet, ayarlayabilirsiniz `CalculationMode` mülk geri `Automatic`.
+
+**Aspose.Cells'i kullanmak ücretsiz mi?**  
+Test amaçlı bir deneme sürümü mevcuttur. Tam özellikler için bir lisans edinilmesi gerekir.
+
+**Aspose.Cells for .NET kullanımı hakkında daha fazla kaynağı nerede bulabilirim?**  
+Ziyaret edin [Aspose belgeleri](https://reference.aspose.com/cells/net/) ve ek destek ve indirmeler için bu kılavuzda sunulan diğer bağlantıları inceleyin.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/)

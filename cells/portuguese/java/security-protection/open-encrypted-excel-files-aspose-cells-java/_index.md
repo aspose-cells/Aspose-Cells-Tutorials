@@ -140,20 +140,20 @@ Incentivamos você a implementar o que aprendeu hoje e ver como isso pode aprimo
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.Cells para Java?**
-   - É uma biblioteca que permite aos desenvolvedores gerenciar arquivos do Excel programaticamente em aplicativos Java.
+**O que é Aspose.Cells para Java?**  
+É uma biblioteca que permite aos desenvolvedores gerenciar arquivos do Excel programaticamente em aplicativos Java.
 
-2. **Como posso configurar um teste gratuito do Aspose.Cells?**
-   - Faça o download em [Página de teste gratuito do Aspose](https://releases.aspose.com/cells/java/).
+**Como posso configurar um teste gratuito do Aspose.Cells?**  
+Faça o download em [Página de teste gratuito do Aspose](https://releases.aspose.com/cells/java/).
 
-3. **Posso usar o Aspose.Cells com outras linguagens de programação?**
-   - Sim, o Aspose oferece bibliotecas semelhantes para .NET, C++ e muito mais.
+**Posso usar o Aspose.Cells com outras linguagens de programação?**  
+Sim, o Aspose oferece bibliotecas semelhantes para .NET, C++ e muito mais.
 
-4. **Existe algum custo de desempenho ao usar criptografia em arquivos do Excel?**
-   - A criptografia aumenta ligeiramente o tamanho do arquivo e o tempo de carregamento, mas fornece proteção de dados essencial.
+**Existe algum custo de desempenho ao usar criptografia em arquivos do Excel?**  
+A criptografia aumenta ligeiramente o tamanho do arquivo e o tempo de carregamento, mas fornece proteção de dados essencial.
 
-5. **Onde posso encontrar mais exemplos de uso do Aspose.Cells?**
-   - Verifique o [Documentação Aspose](https://reference.aspose.com/cells/java/) para guias abrangentes e exemplos de código.
+**Onde posso encontrar mais exemplos de uso do Aspose.Cells?**  
+Verifique o [Documentação Aspose](https://reference.aspose.com/cells/java/) para guias abrangentes e exemplos de código.
 
 ## Recursos
 

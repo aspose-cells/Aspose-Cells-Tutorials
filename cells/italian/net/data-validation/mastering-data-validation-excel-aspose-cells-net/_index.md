@@ -172,20 +172,20 @@ In questo tutorial, hai imparato come creare directory, impostare una nuova cart
 
 ## Sezione FAQ
 
-1. **Posso applicare più regole di convalida a una singola cella?**
-   - Sì, puoi aggiungere diverse convalide utilizzando separatamente `Validation` oggetti all'interno dello stesso foglio di lavoro.
-   
-2. **È possibile convalidare i dati di più fogli di lavoro in un'unica cartella di lavoro?**
-   - Assolutamente! Accedi a ogni foglio tramite il suo indice o nome e applica le convalide necessarie singolarmente.
+**Posso applicare più regole di convalida a una singola cella?**  
+Sì, puoi aggiungere diverse convalide utilizzando separatamente `Validation` oggetti all'interno dello stesso foglio di lavoro.
 
-3. **Come gestisco le eccezioni quando viene violata una regola di convalida?**
-   - Utilizza blocchi try-catch nel tuo codice per catturare eccezioni specifiche di Aspose.Cells, fornendo di conseguenza il feedback dell'utente.
-   
-4. **Cosa devo fare se la mia cartella di lavoro non viene salvata correttamente?**
-   - Assicurati che tutti i percorsi siano validi e verifica eventuali problemi di autorizzazione. Se i problemi persistono, verifica di utilizzare un formato di file compatibile.
+**È possibile convalidare i dati di più fogli di lavoro in un'unica cartella di lavoro?**  
+Assolutamente! Accedi a ogni foglio tramite il suo indice o nome e applica le convalide necessarie singolarmente.
 
-5. **Aspose.Cells può gestire file Excel con formule complesse?**
-   - Sì, supporta pienamente la valutazione e la manipolazione delle formule all'interno delle cartelle di lavoro di Excel.
+**Come gestisco le eccezioni quando viene violata una regola di convalida?**  
+Utilizza blocchi try-catch nel tuo codice per catturare eccezioni specifiche di Aspose.Cells, fornendo di conseguenza il feedback dell'utente.
+
+**Cosa devo fare se la mia cartella di lavoro non viene salvata correttamente?**  
+Assicurati che tutti i percorsi siano validi e verifica eventuali problemi di autorizzazione. Se i problemi persistono, verifica di utilizzare un formato di file compatibile.
+
+**Aspose.Cells può gestire file Excel con formule complesse?**  
+Sì, supporta pienamente la valutazione e la manipolazione delle formule all'interno delle cartelle di lavoro di Excel.
 
 ## Risorse
 

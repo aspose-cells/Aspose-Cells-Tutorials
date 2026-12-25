@@ -162,20 +162,20 @@ Készen állsz arra, hogy a következő szintre emeld a képességeidet? Próbá
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells Java-hoz?**
-   - Egy robusztus API, amely lehetővé teszi a fejlesztők számára, hogy programozottan hozzanak létre, módosítsanak és konvertáljanak Excel-fájlokat anélkül, hogy telepíteni kellene a Microsoft Office-t.
+**Mi az Aspose.Cells Java-hoz?**  
+Egy robusztus API, amely lehetővé teszi a fejlesztők számára, hogy programozottan hozzanak létre, módosítsanak és konvertáljanak Excel-fájlokat anélkül, hogy telepíteni kellene a Microsoft Office-t.
 
-2. **Hogyan szerezhetek ingyenes próbaverziós licencet az Aspose.Cells-hez?**
-   - Ideiglenes jogosítványt kérhetsz [itt](https://purchase.aspose.com/temporary-license/) hogy felfedezhesd az Aspose.Cells teljes képességeit.
+**Hogyan szerezhetek ingyenes próbaverziós licencet az Aspose.Cells-hez?**  
+Ideiglenes jogosítványt kérhetsz [itt](https://purchase.aspose.com/temporary-license/) hogy felfedezhesd az Aspose.Cells teljes képességeit.
 
-3. **Használhatom az Aspose.Cells-t más programozási nyelvekkel?**
-   - Igen, az Aspose .NET, C++ és más nyelvekhez kínál könyvtárakat, lehetővé téve a különböző technológiai platformok közötti integrációt.
+**Használhatom az Aspose.Cells-t más programozási nyelvekkel?**  
+Igen, az Aspose .NET, C++ és más nyelvekhez kínál könyvtárakat, lehetővé téve a különböző technológiai platformok közötti integrációt.
 
-4. **Milyen gyakori problémák merülnek fel a betűméretek beállításakor Excelben Java használatával?**
-   - Gyakori kihívások közé tartoznak a helytelen könyvtárverziók vagy elérési utak. Győződjön meg arról, hogy minden függőség naprakész és megfelelően van konfigurálva.
+**Milyen gyakori problémák merülnek fel a betűméretek beállításakor Excelben Java használatával?**  
+Gyakori kihívások közé tartoznak a helytelen könyvtárverziók vagy elérési utak. Győződjön meg arról, hogy minden függőség naprakész és megfelelően van konfigurálva.
 
-5. **Hol találok haladóbb Aspose.Cells for Java oktatóanyagokat?**
-   - A hivatalos dokumentációs oldal átfogó útmutatókat és példákat kínál: [Aspose dokumentáció](https://reference.aspose.com/cells/java/).
+**Hol találok haladóbb Aspose.Cells for Java oktatóanyagokat?**  
+A hivatalos dokumentációs oldal átfogó útmutatókat és példákat kínál: [Aspose dokumentáció](https://reference.aspose.com/cells/java/).
 
 ## Erőforrás
 - **Dokumentáció:** Tekintse meg a részletes API-referenciákat a következő címen: [Aspose.Cells Java dokumentáció](https://reference.aspose.com/cells/java/).

@@ -135,20 +135,20 @@ Prêt à aller plus loin ? Implémentez cette solution dans votre projet dès a
 
 ## Section FAQ
 
-1. **Comment gérer les exceptions lors du chargement des classeurs ?** 
-   Utilisez des blocs try-catch autour du code de chargement du classeur pour gérer correctement les erreurs de fichier introuvable ou de fichier corrompu.
+**Comment gérer les exceptions lors du chargement des classeurs ?**  
+Utilisez des blocs try-catch autour du code de chargement du classeur pour gérer correctement les erreurs de fichier introuvable ou de fichier corrompu.
 
-2. **Puis-je exporter des données vers des formats autres que DataTables ?**
-   Oui, Aspose.Cells prend en charge l'exportation vers divers formats tels que CSV, JSON et XML à l'aide de différentes méthodes disponibles dans la bibliothèque.
+**Puis-je exporter des données vers des formats autres que DataTables ?**  
+Oui, Aspose.Cells prend en charge l'exportation vers divers formats tels que CSV, JSON et XML à l'aide de différentes méthodes disponibles dans la bibliothèque.
 
-3. **Que faire si ma plage nommée n’existe pas dans le classeur ?**
-   Vérifiez toujours les valeurs nulles après avoir tenté de récupérer une plage nommée pour éviter les erreurs d'exécution.
+**Que faire si ma plage nommée n’existe pas dans le classeur ?**  
+Vérifiez toujours les valeurs nulles après avoir tenté de récupérer une plage nommée pour éviter les erreurs d'exécution.
 
-4. **Comment puis-je demander une licence temporaire ?**
-   Suivez les étapes décrites sous « Acquisition de licence » et assurez-vous que le chemin de votre application pointe vers l’emplacement correct du fichier de licence.
+**Comment puis-je demander une licence temporaire ?**  
+Suivez les étapes décrites sous « Acquisition de licence » et assurez-vous que le chemin de votre application pointe vers l’emplacement correct du fichier de licence.
 
-5. **Quels sont les pièges courants lors de l’utilisation d’Aspose.Cells pour .NET ?**
-   Les problèmes courants incluent le fait de ne pas définir correctement la licence, de négliger de gérer les exceptions ou d'oublier de supprimer des objets, ce qui peut entraîner des fuites de mémoire.
+**Quels sont les pièges courants lors de l’utilisation d’Aspose.Cells pour .NET ?**  
+Les problèmes courants incluent le fait de ne pas définir correctement la licence, de négliger de gérer les exceptions ou d'oublier de supprimer des objets, ce qui peut entraîner des fuites de mémoire.
 
 ## Ressources
 

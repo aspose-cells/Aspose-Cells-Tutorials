@@ -159,16 +159,20 @@ Aspose.Cells 不仅限于基本任务；以下是它擅长的一些场景：
 
 ## 常见问题解答部分
 
-1. **我可以将 Aspose.Cells for .NET 与旧版本的 Excel 一起使用吗？**
-   - 是的，它支持多种 Excel 格式，包括传统格式。
-2. **如何处理工作簿创建期间的错误？**
-   - 实现 try-catch 块来优雅地管理异常。
-3. **是否支持条件格式？**
-   - Aspose.Cells 提供了丰富的高级样式功能，包括条件格式。
-4. **我可以修改现有的 Excel 文件吗？**
-   - 当然！您可以加载和编辑该库支持的任何 Excel 文件。
-5. **在哪里可以找到有关 Aspose.Cells 的更多文档？**
-   - 访问 [Aspose.Cells文档](https://reference.aspose.com/cells/net/) 以获得详细指导。
+**我可以将 Aspose.Cells for .NET 与旧版本的 Excel 一起使用吗？**  
+是的，它支持多种 Excel 格式，包括传统格式。
+
+**如何处理工作簿创建期间的错误？**  
+实现 try-catch 块来优雅地管理异常。
+
+**是否支持条件格式？**  
+Aspose.Cells 提供了丰富的高级样式功能，包括条件格式。
+
+**我可以修改现有的 Excel 文件吗？**  
+当然！您可以加载和编辑该库支持的任何 Excel 文件。
+
+**在哪里可以找到有关 Aspose.Cells 的更多文档？**  
+访问 [Aspose.Cells文档](https://reference.aspose.com/cells/net/) 以获得详细指导。
 
 ## 资源
 - **文档**：https://reference.aspose.com/cells/net/

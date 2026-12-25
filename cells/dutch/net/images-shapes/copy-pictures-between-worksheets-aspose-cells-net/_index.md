@@ -136,20 +136,21 @@ We hebben onderzocht hoe je afbeeldingen tussen Excel-werkbladen kunt kopiëren 
 Klaar om het uit te proberen? Implementeer deze oplossing in uw volgende project en zie hoe het uw workflow stroomlijnt!
 
 ## FAQ-sectie
-1. **Hoe kan ik meerdere afbeeldingen tegelijk verwerken?**
-   - Herhaal over de `Pictures` verzameling van een werkblad om elke afbeelding individueel te beheren.
 
-2. **Wat als mijn bronfoto niet gevonden wordt?**
-   - Zorg ervoor dat het opgegeven werkblad en de index in uw werkmap aanwezig zijn.
+**Hoe kan ik meerdere afbeeldingen tegelijk verwerken?**  
+Herhaal over de `Pictures` verzameling van een werkblad om elke afbeelding individueel te beheren.
 
-3. **Kan deze methode werken met .NET Core-projecten?**
-   - Ja, Aspose.Cells voor .NET ondersteunt zowel .NET Framework als .NET Core/5+.
+**Wat als mijn bronfoto niet gevonden wordt?**  
+Zorg ervoor dat het opgegeven werkblad en de index in uw werkmap aanwezig zijn.
 
-4. **Is het mogelijk om afbeeldingen te kopiëren zonder ze te schalen?**
-   - Set `WidthScale` En `HeightScale` parameters op 100% als u wilt dat de afbeeldingsgrootte ongewijzigd blijft.
+**Kan deze methode werken met .NET Core-projecten?**  
+Ja, Aspose.Cells voor .NET ondersteunt zowel .NET Framework als .NET Core/5+.
 
-5. **Hoe integreer ik deze functionaliteit met andere systemen?**
-   - Aspose.Cells kan samen met API's of databases worden gebruikt om datagestuurde Excel-taken te automatiseren.
+**Is het mogelijk om afbeeldingen te kopiëren zonder ze te schalen?**  
+Set `WidthScale` En `HeightScale` parameters op 100% als u wilt dat de afbeeldingsgrootte ongewijzigd blijft.
+
+**Hoe integreer ik deze functionaliteit met andere systemen?**  
+Aspose.Cells kan samen met API's of databases worden gebruikt om datagestuurde Excel-taken te automatiseren.
 
 ## Bronnen
 - [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/)

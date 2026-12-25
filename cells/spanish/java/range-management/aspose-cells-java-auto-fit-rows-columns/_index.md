@@ -141,16 +141,20 @@ A estas alturas, ya deberías tener un conocimiento sólido del uso de Aspose.Ce
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo instalo Aspose.Cells para Java en mi proyecto?**
-   - Utilice las dependencias de Maven o Gradle como se mostró anteriormente.
-2. **¿Puedo ajustar automáticamente varias filas/columnas a la vez?**
-   - Sí, recorra los índices de fila y columna para aplicar `autoFitRow` y `autoFitColumn`.
-3. **¿Qué pasa si encuentro un error al guardar un libro de trabajo?**
-   - Asegúrese de tener permisos de escritura para el directorio de salida.
-4. **¿Aspose.Cells Java es de uso gratuito?**
-   - Hay una versión de prueba disponible; compre u obtenga una licencia temporal para tener acceso completo.
-5. **¿Cómo maneja Aspose.Cells archivos grandes de Excel de manera eficiente?**
-   - Proporciona métodos optimizados y técnicas de gestión de memoria.
+**¿Cómo instalo Aspose.Cells para Java en mi proyecto?**  
+Utilice las dependencias de Maven o Gradle como se mostró anteriormente.
+
+**¿Puedo ajustar automáticamente varias filas/columnas a la vez?**  
+Sí, recorra los índices de fila y columna para aplicar `autoFitRow` y `autoFitColumn`.
+
+**¿Qué pasa si encuentro un error al guardar un libro de trabajo?**  
+Asegúrese de tener permisos de escritura para el directorio de salida.
+
+**¿Aspose.Cells Java es de uso gratuito?**  
+Hay una versión de prueba disponible; compre u obtenga una licencia temporal para tener acceso completo.
+
+**¿Cómo maneja Aspose.Cells archivos grandes de Excel de manera eficiente?**  
+Proporciona métodos optimizados y técnicas de gestión de memoria.
 
 ## Recursos
 

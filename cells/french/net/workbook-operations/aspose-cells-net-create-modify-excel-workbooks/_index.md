@@ -150,16 +150,21 @@ En maîtrisant les fonctionnalités et techniques décrites dans ce guide, vous 
 - Explorez les possibilités d'intégration en connectant vos applications à d'autres systèmes à l'aide de l'API robuste d'Aspose.Cells.
 
 ## Section FAQ
-1. **Comment puis-je appliquer différents effets de texte dans les cellules Excel ?**
-   - Utilisez le `Style` objet permettant de modifier les propriétés de la police, notamment l'exposant, l'indice, le gras, l'italique, etc.
-2. **Est-il possible de travailler avec des fichiers Excel existants à l'aide d'Aspose.Cells ?**
-   - Oui, vous pouvez charger et manipuler n’importe quel fichier Excel existant en transmettant son chemin d’accès au `Workbook` constructeur.
-3. **Quels sont les problèmes courants lors de l’enregistrement d’un classeur ?**
-   - Assurez-vous que tous les chemins sont valides et que vous disposez des autorisations d’écriture pour le répertoire spécifié.
-4. **Puis-je utiliser Aspose.Cells avec des langages non .NET ?**
-   - Oui, Aspose propose des versions de ses bibliothèques pour Java, C++ et autres. Consultez leur documentation pour plus de détails.
-5. **Comment gérer efficacement les fichiers Excel volumineux ?**
-   - Utilisez les API de streaming et optimisez la gestion des données pour gérer efficacement l'utilisation de la mémoire.
+
+**Comment puis-je appliquer différents effets de texte dans les cellules Excel ?**  
+Utilisez le `Style` objet permettant de modifier les propriétés de la police, notamment l'exposant, l'indice, le gras, l'italique, etc.
+
+**Est-il possible de travailler avec des fichiers Excel existants à l'aide d'Aspose.Cells ?**  
+Oui, vous pouvez charger et manipuler n’importe quel fichier Excel existant en transmettant son chemin d’accès au `Workbook` constructeur.
+
+**Quels sont les problèmes courants lors de l’enregistrement d’un classeur ?**  
+Assurez-vous que tous les chemins sont valides et que vous disposez des autorisations d’écriture pour le répertoire spécifié.
+
+**Puis-je utiliser Aspose.Cells avec des langages non .NET ?**  
+Oui, Aspose propose des versions de ses bibliothèques pour Java, C++ et autres. Consultez leur documentation pour plus de détails.
+
+**Comment gérer efficacement les fichiers Excel volumineux ?**  
+Utilisez les API de streaming et optimisez la gestion des données pour gérer efficacement l'utilisation de la mémoire.
 
 ## Ressources
 - [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/)

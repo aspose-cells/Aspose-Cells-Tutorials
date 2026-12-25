@@ -92,16 +92,21 @@ Megtanultad, hogyan használhatod az Aspose.Cells for .NET függvénykönyvtára
 **Következő lépések**Fedezze fel az Aspose.Cells további funkcióit, például az Excel-fájlok programozott létrehozását vagy módosítását. További információkért tekintse meg a dokumentációt.
 
 ## GYIK szekció
-1. **Használhatom az Aspose.Cells-t nagy adathalmazokhoz?**
-   - Igen, teljesítményre van optimalizálva. Nagyon nagy fájlok esetén érdemes figyelembe venni a memóriakezelési gyakorlatokat.
-2. **Van-e költsége az Aspose.Cells használatának?**
-   - Ingyenes próbalicenc érhető el. Folyamatos használathoz vásároljon licencet.
-3. **Hogyan oldhatom meg a gyakori problémákat?**
-   - Lásd a [Aspose fórum](https://forum.aspose.com/c/cells/9) közösségi támogatásért és hibaelhárítási tippekért.
-4. **Használható az Aspose.Cells más programozási nyelvekkel?**
-   - Több platformot is támogat, beleértve a Java, C++, Python stb. nyelveket, de ez az útmutató kifejezetten a .NET-re összpontosít.
-5. **Mi van, ha nem találok egy adott képletcellát?**
-   - Győződjön meg arról, hogy a keresési karakterlánc pontosan egyezik, és ellenőrizze, hogy a munkalap tartalmazza-e a keresett képletet.
+
+**Használhatom az Aspose.Cells-t nagy adathalmazokhoz?**  
+Igen, teljesítményre van optimalizálva. Nagyon nagy fájlok esetén érdemes figyelembe venni a memóriakezelési gyakorlatokat.
+
+**Van-e költsége az Aspose.Cells használatának?**  
+Ingyenes próbalicenc érhető el. Folyamatos használathoz vásároljon licencet.
+
+**Hogyan oldhatom meg a gyakori problémákat?**  
+Lásd a [Aspose fórum](https://forum.aspose.com/c/cells/9) közösségi támogatásért és hibaelhárítási tippekért.
+
+**Használható az Aspose.Cells más programozási nyelvekkel?**  
+Több platformot is támogat, beleértve a Java, C++, Python stb. nyelveket, de ez az útmutató kifejezetten a .NET-re összpontosít.
+
+**Mi van, ha nem találok egy adott képletcellát?**  
+Győződjön meg arról, hogy a keresési karakterlánc pontosan egyezik, és ellenőrizze, hogy a munkalap tartalmazza-e a keresett képletet.
 
 ## Erőforrás
 További kutatáshoz:

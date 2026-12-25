@@ -76,16 +76,22 @@ Dans ce tutoriel, nous avons abordé les étapes essentielles pour exporter des 
 - Expérimentez avec différents formats de fichiers pris en charge par Aspose.Cells.
 Prêt à commencer la mise en œuvre ? Essayez la solution dès aujourd'hui et découvrez comment elle peut améliorer votre productivité !
 ## Section FAQ
-1. **Puis-je utiliser Aspose.Cells gratuitement ?**
-   - Oui, vous pouvez commencer par un essai gratuit. Pour bénéficier de fonctionnalités étendues, envisagez d'acheter ou d'obtenir une licence temporaire.
-2. **Aspose.Cells est-il compatible avec toutes les versions d'Excel ?**
-   - Aspose.Cells prend en charge divers formats Excel, notamment .xlsx et des versions plus anciennes comme .xls.
-3. **Comment gérer efficacement les fichiers Excel volumineux ?**
-   - Optimisez la gestion des fichiers en utilisant des chemins de répertoire efficaces et en gérant l'utilisation de la mémoire de manière appropriée.
-4. **Puis-je personnaliser le PDF exporté ?**
-   - Bien que ce didacticiel se concentre sur l’exportation directe, Aspose.Cells offre des options de personnalisation via sa vaste API.
-5. **Où puis-je trouver plus de ressources pour Aspose.Cells ?**
-   - Explorer [Documentation d'Aspose](https://reference.aspose.com/cells/net/) et des forums d'assistance pour des conseils détaillés.
+
+**Puis-je utiliser Aspose.Cells gratuitement ?**  
+Oui, vous pouvez commencer par un essai gratuit. Pour bénéficier de fonctionnalités étendues, envisagez d'acheter ou d'obtenir une licence temporaire.
+
+**Aspose.Cells est-il compatible avec toutes les versions d'Excel ?**  
+Aspose.Cells prend en charge divers formats Excel, notamment .xlsx et des versions plus anciennes comme .xls.
+
+**Comment gérer efficacement les fichiers Excel volumineux ?**  
+Optimisez la gestion des fichiers en utilisant des chemins de répertoire efficaces et en gérant l'utilisation de la mémoire de manière appropriée.
+
+**Puis-je personnaliser le PDF exporté ?**  
+Bien que ce didacticiel se concentre sur l’exportation directe, Aspose.Cells offre des options de personnalisation via sa vaste API.
+
+**Où puis-je trouver plus de ressources pour Aspose.Cells ?**  
+Explorer [Documentation d'Aspose](https://reference.aspose.com/cells/net/) et des forums d'assistance pour des conseils détaillés.
+
 ## Ressources
 - **Documentation**: [Documentation Aspose.Cells .NET](https://reference.aspose.com/cells/net/)
 - **Télécharger**: [Aspose.Cells publie](https://releases.aspose.com/cells/net/)

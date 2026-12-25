@@ -164,20 +164,20 @@ Aspose.Cells'in yeteneklerini daha fazla keşfetmek için çalışma kitabı dü
 
 ## SSS Bölümü (H2)
 
-1. **Hangi dosya biçimlerini OLE nesnesi olarak çıkarabilirim?**
-   - Genellikle desteklenen biçimler arasında DOC, XLSX, PPT ve PDF bulunur. Tanınmayan biçimler varsayılan olarak JPG olarak kaydedilir.
-   
-2. **Çok sayıda gömülü nesnenin bulunduğu büyük Excel dosyalarını nasıl işlerim?**
-   - Yönetilebilir parçalar veya gruplar halinde işleme yaparak performansı optimize edin.
+**Hangi dosya biçimlerini OLE nesnesi olarak çıkarabilirim?**  
+Genellikle desteklenen biçimler arasında DOC, XLSX, PPT ve PDF bulunur. Tanınmayan biçimler varsayılan olarak JPG olarak kaydedilir.
 
-3. **Bu yöntemle Excel sayfalarından resim çıkarılabilir mi?**
-   - Evet, Aspose.Cells'in yeteneklerini kullanarak görüntüler ayrı ayrı çıkarılabilir ve kaydedilebilir.
+**Çok sayıda gömülü nesnenin bulunduğu büyük Excel dosyalarını nasıl işlerim?**  
+Yönetilebilir parçalar veya gruplar halinde işleme yaparak performansı optimize edin.
 
-4. **Aynı anda çıkarılabilecek OLE nesnelerinin sayısında bir sınır var mı?**
-   - Belirli bir sınır yoktur, ancak kaynak kısıtlamaları çok sayıda işlem için toplu işlem yapılmasını gerektirebilir.
+**Bu yöntemle Excel sayfalarından resim çıkarılabilir mi?**  
+Evet, Aspose.Cells'in yeteneklerini kullanarak görüntüler ayrı ayrı çıkarılabilir ve kaydedilebilir.
 
-5. **Çıkarım sırasında oluşan hataları nasıl düzeltebilirim?**
-   - İstisnaları yönetmek ve sorunsuz yürütmeyi sağlamak için kodunuzun etrafına try-catch blokları uygulayın.
+**Aynı anda çıkarılabilecek OLE nesnelerinin sayısında bir sınır var mı?**  
+Belirli bir sınır yoktur, ancak kaynak kısıtlamaları çok sayıda işlem için toplu işlem yapılmasını gerektirebilir.
+
+**Çıkarım sırasında oluşan hataları nasıl düzeltebilirim?**  
+İstisnaları yönetmek ve sorunsuz yürütmeyi sağlamak için kodunuzun etrafına try-catch blokları uygulayın.
 
 ## Kaynaklar
 

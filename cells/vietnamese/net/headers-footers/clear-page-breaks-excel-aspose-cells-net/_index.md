@@ -122,16 +122,21 @@ Bằng cách làm theo hướng dẫn này, bạn đã biết cách xóa tất c
 Chúng tôi khuyến khích bạn thử giải pháp này và khám phá các khả năng mở rộng của Aspose.Cells. Chúc bạn viết mã vui vẻ!
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Cells dành cho .NET là gì?**
-   - Một thư viện mạnh mẽ để lập trình thao tác các tệp Excel bằng C#.
-2. **Làm thế nào để cài đặt Aspose.Cells vào dự án của tôi?**
-   - Sử dụng .NET CLI hoặc Package Manager để thêm nó dưới dạng phần phụ thuộc.
-3. **Tôi có thể sử dụng Aspose.Cells mà không cần mua giấy phép không?**
-   - Có, hãy bắt đầu bằng bản dùng thử miễn phí hoặc mua giấy phép tạm thời để có quyền truy cập mở rộng.
-4. **Phương pháp này có tương thích với mọi phiên bản tệp Excel không?**
-   - Có, Aspose.Cells hỗ trợ nhiều định dạng khác nhau bao gồm .xls và .xlsx.
-5. **Tôi phải làm sao nếu gặp lỗi khi lưu tệp?**
-   - Đảm bảo đường dẫn thư mục chính xác và kiểm tra xem có đủ quyền ghi hay không.
+
+**Aspose.Cells dành cho .NET là gì?**  
+Một thư viện mạnh mẽ để lập trình thao tác các tệp Excel bằng C#.
+
+**Làm thế nào để cài đặt Aspose.Cells vào dự án của tôi?**  
+Sử dụng .NET CLI hoặc Package Manager để thêm nó dưới dạng phần phụ thuộc.
+
+**Tôi có thể sử dụng Aspose.Cells mà không cần mua giấy phép không?**  
+Có, hãy bắt đầu bằng bản dùng thử miễn phí hoặc mua giấy phép tạm thời để có quyền truy cập mở rộng.
+
+**Phương pháp này có tương thích với mọi phiên bản tệp Excel không?**  
+Có, Aspose.Cells hỗ trợ nhiều định dạng khác nhau bao gồm .xls và .xlsx.
+
+**Tôi phải làm sao nếu gặp lỗi khi lưu tệp?**  
+Đảm bảo đường dẫn thư mục chính xác và kiểm tra xem có đủ quyền ghi hay không.
 
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/)

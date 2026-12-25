@@ -117,16 +117,21 @@ Agora você aprendeu a gerenciar links externos com eficiência no Excel usando 
 **Próximos passos**Experimente diferentes cenários de gerenciamento de links ou mergulhe mais fundo na documentação abrangente do Aspose.Cells para desbloquear recursos mais avançados.
 
 ## Seção de perguntas frequentes
-1. **Como lidar com vários links externos em uma pasta de trabalho?**
-   - Use um loop para iterar `Worksheets.ExternalLinks`.
-2. **Posso alterar a fonte de dados de todos os links externos de uma só vez?**
-   - Sim, use um loop para modificações em lote.
-3. **E se minha pasta de trabalho não tiver links externos?**
-   - Verifique a contagem antes de acessar; trate as exceções adequadamente.
-4. **Como posso garantir que meu código manipulará arquivos grandes com eficiência?**
-   - Otimize o uso de memória e considere o processamento assíncrono.
-5. **O Aspose.Cells .NET é adequado para aplicativos de nível empresarial?**
-   - Sim, ele foi projetado para oferecer suporte a soluções robustas e escaláveis.
+
+**Como lidar com vários links externos em uma pasta de trabalho?**  
+Use um loop para iterar `Worksheets.ExternalLinks`.
+
+**Posso alterar a fonte de dados de todos os links externos de uma só vez?**  
+Sim, use um loop para modificações em lote.
+
+**E se minha pasta de trabalho não tiver links externos?**  
+Verifique a contagem antes de acessar; trate as exceções adequadamente.
+
+**Como posso garantir que meu código manipulará arquivos grandes com eficiência?**  
+Otimize o uso de memória e considere o processamento assíncrono.
+
+**O Aspose.Cells .NET é adequado para aplicativos de nível empresarial?**  
+Sim, ele foi projetado para oferecer suporte a soluções robustas e escaláveis.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/cells/net/)

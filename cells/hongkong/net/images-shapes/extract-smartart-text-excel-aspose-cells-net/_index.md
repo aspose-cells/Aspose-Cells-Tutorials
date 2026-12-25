@@ -141,16 +141,21 @@ Aspose.Cells for .NET 可用於各種實際場景，包括：
 **後續步驟**：嘗試將這些功能整合到更大的應用程式中，或探索 Aspose.Cells 提供的其他功能。
 
 ## 常見問題部分
-1. **什麼是 Aspose.Cells for .NET？**
-   - 用於在 .NET 應用程式中管理 Excel 檔案的強大程式庫。
-2. **我可以將 Aspose.Cells 與 Java 一起使用嗎？**
-   - 本教學重點在於如何使用 Aspose.Cells for .NET，但程式庫也支援 Java。
-3. **如何處理大型 Excel 文件？**
-   - 按照效能注意事項部分中概述的方式使用流並優化記憶體使用。
-4. **Aspose.Cells 有免費版本嗎？**
-   - 試用版有限制。考慮取得臨時或完整許可證以供延長使用。
-5. **如果遇到問題，我可以在哪裡獲得支援？**
-   - 訪問 [Aspose 支援論壇](https://forum.aspose.com/c/cells/9) 尋求幫助。
+
+**什麼是 Aspose.Cells for .NET？**  
+用於在 .NET 應用程式中管理 Excel 檔案的強大程式庫。
+
+**我可以將 Aspose.Cells 與 Java 一起使用嗎？**  
+本教學重點在於如何使用 Aspose.Cells for .NET，但程式庫也支援 Java。
+
+**如何處理大型 Excel 文件？**  
+按照效能注意事項部分中概述的方式使用流並優化記憶體使用。
+
+**Aspose.Cells 有免費版本嗎？**  
+試用版有限制。考慮取得臨時或完整許可證以供延長使用。
+
+**如果遇到問題，我可以在哪裡獲得支援？**  
+訪問 [Aspose 支援論壇](https://forum.aspose.com/c/cells/9) 尋求幫助。
 
 ## 資源
 - **文件**： [Aspose.Cells .NET文檔](https://reference.aspose.com/cells/net/)

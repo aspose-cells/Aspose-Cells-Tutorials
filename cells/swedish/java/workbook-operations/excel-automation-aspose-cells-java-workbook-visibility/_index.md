@@ -195,20 +195,20 @@ Vid det här laget bör du ha en gedigen förståelse för hur man skapar och ma
 
 ## FAQ-sektion
 
-1. **Hur kommer jag igång med Aspose.Cells för Java?**
-   - Börja med att lägga till biblioteket i ditt projekt via Maven eller Gradle och utforska [Aspose-dokumentation](https://reference.aspose.com/cells/java/).
+**Hur kommer jag igång med Aspose.Cells för Java?**  
+Börja med att lägga till biblioteket i ditt projekt via Maven eller Gradle och utforska [Aspose-dokumentation](https://reference.aspose.com/cells/java/).
 
-2. **Kan jag använda Aspose.Cells i en kommersiell applikation?**
-   - Ja, men du måste köpa en licens för långvarig användning.
+**Kan jag använda Aspose.Cells i en kommersiell applikation?**  
+Ja, men du måste köpa en licens för långvarig användning.
 
-3. **Vilka är några vanliga problem när man använder Aspose.Cells?**
-   - Vanliga problem inkluderar felaktiga biblioteksversioner eller felaktig initialisering. Se till att din installation överensstämmer med dokumentationsriktlinjerna.
+**Vilka är några vanliga problem när man använder Aspose.Cells?**  
+Vanliga problem inkluderar felaktiga biblioteksversioner eller felaktig initialisering. Se till att din installation överensstämmer med dokumentationsriktlinjerna.
 
-4. **Hur kan jag optimera prestandan med stora Excel-filer?**
-   - Använd strömmande API:er och hantera minne genom att kassera objekt på rätt sätt.
+**Hur kan jag optimera prestandan med stora Excel-filer?**  
+Använd strömmande API:er och hantera minne genom att kassera objekt på rätt sätt.
 
-5. **Finns det support tillgänglig för felsökning?**
-   - Aspose erbjuder en [supportforum](https://forum.aspose.com/c/cells/9) där du kan ställa frågor och få hjälp från communityn och utvecklare.
+**Finns det support tillgänglig för felsökning?**  
+Aspose erbjuder en [supportforum](https://forum.aspose.com/c/cells/9) där du kan ställa frågor och få hjälp från communityn och utvecklare.
 
 ## Resurser
 - [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/java/)

@@ -195,23 +195,6 @@ Wir haben das Hinzufügen eines Textfelds zu einem Excel‑Diagramm mit Aspose.C
 
 **Nächste Schritte:** Experimentieren Sie weiter, indem Sie verschiedene Stile anwenden oder andere Diagrammtypen, die in Aspose.Cells verfügbar sind, erkunden. Sehen Sie sich die Dokumentation unter [Aspose Reference](https://reference.aspose.com/cells/java/) für weiterführende Funktionen an.
 
-## FAQ‑Abschnitt
-
-1. **Kann ich mehrere Textfelder zu einem Diagramm hinzufügen?**
-   - Ja, Sie können die Methode `addTextBoxInChart` bei Bedarf mit unterschiedlichen Koordinaten wiederholen.
-
-2. **Was passiert, wenn meine Excel‑Datei keine Diagramme enthält?**
-   - Der Versuch, auf ein nicht vorhandenes Diagramm zuzugreifen, führt zu einer Ausnahme. Stellen Sie sicher, dass Ihre Arbeitsmappe mindestens ein Diagramm enthält, bevor Sie fortfahren.
-
-3. **Ist es möglich, Dateien in anderen Formaten als .xls zu speichern?**
-   - Ja, Sie können verschiedene `SaveFormat`‑Optionen wie `XLSX` verwenden, je nach Bedarf.
-
-4. **Wie gehe ich mit Ausnahmen bei Dateioperationen um?**
-   - Implementieren Sie try‑catch‑Blöcke um das Laden und Speichern von Dateien, um Fehler elegant zu behandeln.
-
-5. **Kann Aspose.Cells für Java mit anderen Programmiersprachen verwendet werden?**
-   - Obwohl dieser Leitfaden sich auf Java konzentriert, ist Aspose.Cells auch für .NET, C++ und weitere verfügbar. Prüfen Sie deren [documentation](https://reference.aspose.com/cells/java/) für sprachspezifische Anleitungen.
-
 ## Häufig gestellte Fragen
 
 **F: Beeinflusst das Hinzufügen eines Textfelds die Diagramm‑Leistung?**  
@@ -228,6 +211,21 @@ A: Eine gekaufte Aspose.Cells‑Lizenz entfernt alle Evaluationsbeschränkungen 
 
 **F: Wo finde ich weitere Beispiele für Diagrammbearbeitung?**  
 A: Die offizielle Aspose.Cells‑Dokumentation und das Beispiel‑Repository enthalten zahlreiche Szenarien, darunter dynamische Serien, Diagrammtypen und Styling.
+
+**F: Kann ich mehrere Textfelder zu einem Diagramm hinzufügen?**  
+A: Ja, Sie können die Methode `addTextBoxInChart` bei Bedarf mit unterschiedlichen Koordinaten wiederholen.
+
+**F: Was passiert, wenn meine Excel‑Datei keine Diagramme enthält?**  
+A: Der Versuch, auf ein nicht vorhandenes Diagramm zuzugreifen, führt zu einer Ausnahme. Stellen Sie sicher, dass Ihre Arbeitsmappe mindestens ein Diagramm enthält, bevor Sie fortfahren.
+
+**F: Ist es möglich, Dateien in anderen Formaten als .xls zu speichern?**  
+A: Ja, Sie können verschiedene `SaveFormat`‑Optionen wie `XLSX` verwenden, je nach Bedarf.
+
+**F: Wie gehe ich mit Ausnahmen bei Dateioperationen um?**  
+A: Implementieren Sie try‑catch‑Blöcke um das Laden und Speichern von Dateien, um Fehler elegant zu behandeln.
+
+**F: Kann Aspose.Cells für Java mit anderen Programmiersprachen verwendet werden?**  
+A: Obwohl dieser Leitfaden sich auf Java konzentriert, ist Aspose.Cells auch für .NET, C++ und weitere verfügbar. Prüfen Sie deren [documentation](https://reference.aspose.com/cells/java/) für sprachspezifische Anleitungen.
 
 ## Ressourcen
 

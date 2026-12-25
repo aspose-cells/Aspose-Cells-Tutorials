@@ -160,16 +160,20 @@ Wir empfehlen Ihnen, diese Lösung auszuprobieren und zu prüfen, ob sie in Ihre
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Cells für .NET?**
-   - Eine Bibliothek zum Verwalten von Excel-Dateien in .NET-Anwendungen.
-2. **Kann ich diese Methode mit großen Excel-Dateien verwenden?**
-   - Ja, aber berücksichtigen Sie die besprochenen Strategien zur Leistungsoptimierung.
-3. **Wie gehe ich mit Ausnahmen beim Kopieren von Zeilen um?**
-   - Implementieren Sie Try-Catch-Blöcke, um potenzielle Fehler elegant zu bewältigen.
-4. **Ist für Aspose.Cells eine Lizenz erforderlich?**
-   - Eine kostenlose Testversion ist verfügbar. Für den produktiven Einsatz sind Kauf- oder temporäre Lizenzen erforderlich.
-5. **Kann ich Zeilen zwischen verschiedenen Arbeitsblättern kopieren?**
-   - Ja, indem Sie das Zielarbeitsblatt in Ihrem Code angeben.
+**Was ist Aspose.Cells für .NET?**  
+Eine Bibliothek zum Verwalten von Excel-Dateien in .NET-Anwendungen.
+
+**Kann ich diese Methode mit großen Excel-Dateien verwenden?**  
+Ja, aber berücksichtigen Sie die besprochenen Strategien zur Leistungsoptimierung.
+
+**Wie gehe ich mit Ausnahmen beim Kopieren von Zeilen um?**  
+Implementieren Sie Try-Catch-Blöcke, um potenzielle Fehler elegant zu bewältigen.
+
+**Ist für Aspose.Cells eine Lizenz erforderlich?**  
+Eine kostenlose Testversion ist verfügbar. Für den produktiven Einsatz sind Kauf- oder temporäre Lizenzen erforderlich.
+
+**Kann ich Zeilen zwischen verschiedenen Arbeitsblättern kopieren?**  
+Ja, indem Sie das Zielarbeitsblatt in Ihrem Code angeben.
 
 ## Ressourcen
 - [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/)

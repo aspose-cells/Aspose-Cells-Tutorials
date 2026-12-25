@@ -146,16 +146,21 @@ Optimiser les performances lors de l'utilisation d'Aspose.Cells dans .NET :
 Vous avez appris à créer des plages nommées, à ajouter des ComboBox liées à ces plages, à remplir des cellules avec des données, à créer des formules dynamiques et à configurer des graphiques avec Aspose.Cells pour .NET. Ces fonctionnalités améliorent l'interactivité et l'efficacité de vos rapports Excel. Explorez des fonctionnalités supplémentaires comme la mise en forme conditionnelle ou les tableaux croisés dynamiques pour enrichir vos applications.
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Cells pour .NET ?** 
-   Une bibliothèque qui permet aux développeurs de créer, modifier et gérer des fichiers Excel par programmation.
-2. **Comment installer Aspose.Cells pour .NET ?**
-   Utilisez l’interface de ligne de commande .NET ou le gestionnaire de packages comme indiqué ci-dessus.
-3. **Puis-je utiliser Aspose.Cells sans licence ?**
-   Oui, mais avec certaines limitations. Obtenez une licence temporaire pour bénéficier de toutes les fonctionnalités.
-4. **Que sont les formules dynamiques ?**
-   Formules qui s'ajustent automatiquement en fonction des entrées de l'utilisateur ou des modifications de données.
-5. **Comment lier une ComboBox à une plage nommée dans Excel à l'aide d'Aspose.Cells ?**
-   Réglez le `InputRange` propriété de la ComboBox au nom de votre plage, comme démontré ci-dessus.
+
+**Qu'est-ce qu'Aspose.Cells pour .NET ?**  
+Une bibliothèque qui permet aux développeurs de créer, modifier et gérer des fichiers Excel par programmation.
+
+**Comment installer Aspose.Cells pour .NET ?**  
+Utilisez l’interface de ligne de commande .NET ou le gestionnaire de packages comme indiqué ci-dessus.
+
+**Puis-je utiliser Aspose.Cells sans licence ?**  
+Oui, mais avec certaines limitations. Obtenez une licence temporaire pour bénéficier de toutes les fonctionnalités.
+
+**Que sont les formules dynamiques ?**  
+Formules qui s'ajustent automatiquement en fonction des entrées de l'utilisateur ou des modifications de données.
+
+**Comment lier une ComboBox à une plage nommée dans Excel à l'aide d'Aspose.Cells ?**  
+Réglez le `InputRange` propriété de la ComboBox au nom de votre plage, comme démontré ci-dessus.
 
 ## Ressources
 - [Documentation d'Aspose.Cells pour .NET](https://reference.aspose.com/cells/net/)

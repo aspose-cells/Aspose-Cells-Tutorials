@@ -159,20 +159,20 @@ Dalam tutorial ini, Anda telah mempelajari cara mengoptimalkan pemotong Excel me
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells .NET-hez?**
-   - Pustaka yang canggih untuk mengelola file Excel secara terprogram di lingkungan .NET.
+**Mi az Aspose.Cells .NET-hez?**  
+Pustaka yang canggih untuk mengelola file Excel secara terprogram di lingkungan .NET.
 
-2. **Bagaimana cara menginstal Aspose.Cells untuk proyek saya?**
-   - Gunakan .NET CLI atau Package Manager untuk menambahkannya sebagai dependensi.
+**Bagaimana cara menginstal Aspose.Cells untuk proyek saya?**  
+Gunakan .NET CLI atau Package Manager untuk menambahkannya sebagai dependensi.
 
-3. **Bisakah saya memanipulasi buku kerja besar secara efisien dengan Aspose.Cells?**
-   - Ya, dengan mengikuti praktik terbaik untuk manajemen memori dan penggunaan sumber daya.
+**Bisakah saya memanipulasi buku kerja besar secara efisien dengan Aspose.Cells?**  
+Ya, dengan mengikuti praktik terbaik untuk manajemen memori dan penggunaan sumber daya.
 
-4. **Hol találok további példákat az Aspose.Cells használatára?**
-   - Periksa dokumentasi resmi dan contoh kode di situs web mereka.
+**Hol találok további példákat az Aspose.Cells használatára?**  
+Periksa dokumentasi resmi dan contoh kode di situs web mereka.
 
-5. **Bagaimana jika saya mengalami masalah saat mengonfigurasikan pemotong?**
-   - Lihat FAQ atau cari dukungan dari forum komunitas.
+**Bagaimana jika saya mengalami masalah saat mengonfigurasikan pemotong?**  
+Lihat FAQ atau cari dukungan dari forum komunitas.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/net/)

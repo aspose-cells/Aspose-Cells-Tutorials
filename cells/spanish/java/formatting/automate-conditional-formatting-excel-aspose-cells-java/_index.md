@@ -157,16 +157,21 @@ En este tutorial, aprendiste a usar Aspose.Cells para Java para crear y aplicar 
 Los próximos pasos incluyen experimentar con diferentes tipos de condiciones y explorar otras características que ofrece la biblioteca Aspose.Cells.
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.Cells para Java?** 
-   Una potente biblioteca para gestionar archivos de Excel mediante programación en Java.
-2. **¿Puedo aplicar múltiples reglas de formato condicional?**
-   Sí, puedes agregar tantas reglas como necesites usando `ConditionalFormattingCollection`.
-3. **¿Cómo manejo conjuntos de datos grandes con Aspose.Cells?**
-   Optimice limitando la cantidad de condiciones aplicadas y administrando el uso de memoria de manera efectiva.
-4. **¿Hay algún costo por utilizar Aspose.Cells para Java?**
-   Si bien ofrece una prueba gratuita, el uso a largo plazo requiere la compra de una licencia.
-5. **¿Dónde puedo encontrar más recursos sobre Aspose.Cells para Java?**
-   Visita el [documentación oficial](https://reference.aspose.com/cells/java/) y foro de soporte.
+
+**¿Qué es Aspose.Cells para Java?**  
+Una potente biblioteca para gestionar archivos de Excel mediante programación en Java.
+
+**¿Puedo aplicar múltiples reglas de formato condicional?**  
+Sí, puedes agregar tantas reglas como necesites usando `ConditionalFormattingCollection`.
+
+**¿Cómo manejo conjuntos de datos grandes con Aspose.Cells?**  
+Optimice limitando la cantidad de condiciones aplicadas y administrando el uso de memoria de manera efectiva.
+
+**¿Hay algún costo por utilizar Aspose.Cells para Java?**  
+Si bien ofrece una prueba gratuita, el uso a largo plazo requiere la compra de una licencia.
+
+**¿Dónde puedo encontrar más recursos sobre Aspose.Cells para Java?**  
+Visita el [documentación oficial](https://reference.aspose.com/cells/java/) y foro de soporte.
 
 ## Recursos
 - Documentación: [Referencia de Java de Aspose.Cells](https://reference.aspose.com/cells/java/)

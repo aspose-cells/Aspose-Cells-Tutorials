@@ -122,16 +122,21 @@ Vid det här laget bör du ha en god förståelse för hur man döljer rad- och 
 För att fortsätta utforska Aspose.Cells, överväg att utforska andra funktioner som datavalidering eller diagrammanipulation. Att experimentera vidare hjälper dig att utnyttja verktygets fulla potential i dina projekt.
 
 ## FAQ-sektion
-1. **Vad är Aspose.Cells .NET?**
-   - Ett bibliotek för att hantera Excel-filer programmatiskt, med ett brett utbud av funktioner, inklusive filskapande, redigering och formatering.
-2. **Hur installerar jag Aspose.Cells för mitt projekt?**
-   - Använd NuGet-pakethanteraren med `Install-Package Aspose.Cells` eller via .NET CLI.
-3. **Kan jag använda Aspose.Cells utan att köpa en licens?**
-   - Ja, du kan prova det gratis med begränsningar med hjälp av deras testversion.
-4. **Vilka filformat stöder Aspose.Cells?**
-   - Den stöder olika Excel-format, inklusive XLS och XLSX.
-5. **Hur hanterar jag stora filer effektivt i Aspose.Cells?**
-   - Optimera prestandan genom att minimera resursanvändningen och utnyttja effektiva databehandlingsmetoder som tillhandahålls av biblioteket.
+
+**Vad är Aspose.Cells .NET?**  
+Ett bibliotek för att hantera Excel-filer programmatiskt, med ett brett utbud av funktioner, inklusive filskapande, redigering och formatering.
+
+**Hur installerar jag Aspose.Cells för mitt projekt?**  
+Använd NuGet-pakethanteraren med `Install-Package Aspose.Cells` eller via .NET CLI.
+
+**Kan jag använda Aspose.Cells utan att köpa en licens?**  
+Ja, du kan prova det gratis med begränsningar med hjälp av deras testversion.
+
+**Vilka filformat stöder Aspose.Cells?**  
+Den stöder olika Excel-format, inklusive XLS och XLSX.
+
+**Hur hanterar jag stora filer effektivt i Aspose.Cells?**  
+Optimera prestandan genom att minimera resursanvändningen och utnyttja effektiva databehandlingsmetoder som tillhandahålls av biblioteket.
 
 ## Resurser
 - [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/)

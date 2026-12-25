@@ -148,16 +148,20 @@ Door deze handleiding te volgen, hebt u geleerd hoe u de beveiliging van Excel-w
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Cells?**
-   - Een uitgebreide bibliotheek voor het bewerken van Excel-bestanden in .NET-omgevingen.
-2. **Kan ik een werkblad beveiligen nadat ik de beveiliging heb opgeheven?**
-   - Ja, u kunt de bescherming opnieuw aanbrengen met behulp van de `Protect` methode met de door u gewenste parameters.
-3. **Moet ik een wachtwoord opgeven als ik de beveiliging van een werkblad ophef?**
-   - Als er geen wachtwoord is ingesteld, hoeft u er geen in te voeren wanneer u belt `Unprotect()`.
-4. **Welke bestandsformaten ondersteunt Aspose.Cells?**
-   - Het ondersteunt meerdere Excel-formaten, waaronder XLS en XLSX.
-5. **Waar kan ik documentatie voor geavanceerde functies vinden?**
-   - Bezoek de [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/) voor gedetailleerde handleidingen over extra functionaliteiten.
+**Wat is Aspose.Cells?**  
+Een uitgebreide bibliotheek voor het bewerken van Excel-bestanden in .NET-omgevingen.
+
+**Kan ik een werkblad beveiligen nadat ik de beveiliging heb opgeheven?**  
+Ja, u kunt de bescherming opnieuw aanbrengen met behulp van de `Protect` methode met de door u gewenste parameters.
+
+**Moet ik een wachtwoord opgeven als ik de beveiliging van een werkblad ophef?**  
+Als er geen wachtwoord is ingesteld, hoeft u er geen in te voeren wanneer u belt `Unprotect()`.
+
+**Welke bestandsformaten ondersteunt Aspose.Cells?**  
+Het ondersteunt meerdere Excel-formaten, waaronder XLS en XLSX.
+
+**Waar kan ik documentatie voor geavanceerde functies vinden?**  
+Bezoek de [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/) voor gedetailleerde handleidingen over extra functionaliteiten.
 
 ## Bronnen
 - **Documentatie:** [Bezoek hier](https://reference.aspose.com/cells/net/)

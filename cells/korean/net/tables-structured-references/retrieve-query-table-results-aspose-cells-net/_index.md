@@ -136,16 +136,20 @@ Aspose.Cells를 사용할 때 최적의 성능을 보장하려면:
 
 ## FAQ 섹션
 
-1. **Linux에서 Aspose.Cells for .NET을 사용할 수 있나요?**
-   - 네, .NET Core와 호환되므로 Linux에서 사용할 수 있습니다.
-2. **Aspose.Cells를 실행하기 위한 시스템 요구 사항은 무엇입니까?**
-   - .NET Framework 또는 .NET Core와 Visual Studio(또는 C# IDE)의 호환 버전입니다.
-3. **대용량 Excel 파일을 효율적으로 처리하려면 어떻게 해야 하나요?**
-   - 읽기/쓰기 작업을 최적화하고 메모리 관리 기술을 고려합니다.
-4. **Aspose.Cells 사용자를 위한 커뮤니티나 지원 포럼이 있나요?**
-   - 네, 방문하세요 [Aspose 포럼](https://forum.aspose.com/c/cells/9) 지원과 토론을 위해.
-5. **데이터 검색 프로세스를 더욱 세부적으로 사용자 지정할 수 있나요?**
-   - 물론입니다! Aspose.Cells의 고급 기능을 살펴보고 필요에 맞게 솔루션을 맞춤 설정하세요.
+**Linux에서 Aspose.Cells for .NET을 사용할 수 있나요?**  
+네, .NET Core와 호환되므로 Linux에서 사용할 수 있습니다.
+
+**Aspose.Cells를 실행하기 위한 시스템 요구 사항은 무엇입니까?**  
+.NET Framework 또는 .NET Core와 Visual Studio(또는 C# IDE)의 호환 버전입니다.
+
+**대용량 Excel 파일을 효율적으로 처리하려면 어떻게 해야 하나요?**  
+읽기/쓰기 작업을 최적화하고 메모리 관리 기술을 고려합니다.
+
+**Aspose.Cells 사용자를 위한 커뮤니티나 지원 포럼이 있나요?**  
+네, 방문하세요 [Aspose 포럼](https://forum.aspose.com/c/cells/9) 지원과 토론을 위해.
+
+**데이터 검색 프로세스를 더욱 세부적으로 사용자 지정할 수 있나요?**  
+물론입니다! Aspose.Cells의 고급 기능을 살펴보고 필요에 맞게 솔루션을 맞춤 설정하세요.
 
 ## 자원
 - **선적 서류 비치**: 종합 가이드 [Aspose 문서](https://reference.aspose.com/cells/net/)

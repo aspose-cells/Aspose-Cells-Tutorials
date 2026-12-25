@@ -150,16 +150,21 @@ workbook.save("path/to/your/output/file.xlsx");
 Excel 처리 능력을 향상시킬 준비가 되셨나요? 지금 바로 이 솔루션을 사용해 보세요!
 
 ## FAQ 섹션
-1. **여러 열을 다른 순서로 정렬하려면 어떻게 해야 하나요?**
-   - 사용하세요 `addKey` 각 정렬 기준을 정의하기 위해 서로 다른 매개변수를 사용하여 여러 번 메서드를 실행합니다.
-2. **라이선스 없이 Aspose.Cells for Java를 사용할 수 있나요?**
-   - 네, 하지만 평가 모드에서는 처리할 행과 셀 수에 제한이 있습니다.
-3. **Maven/Gradle로 Aspose.Cells를 설정할 때 흔히 발생하는 오류는 무엇인가요?**
-   - 귀하의 것을 확인하십시오 `pom.xml` 또는 `build.gradle` 종속성에 대해 올바른 버전이 파일에 지정되어 있습니다.
-4. **내 프로젝트에 임시 라이선스를 적용하려면 어떻게 해야 하나요?**
-   - 임시 라이센스를 다운로드하세요 [Aspose 웹사이트](https://purchase.aspose.com/temporary-license/) 그리고 사용하다 `setLicense` 설정 가이드에 표시된 방법대로 진행하세요.
-5. **다른 셀 속성을 기준으로 데이터를 정렬하는 것이 가능합니까?**
-   - 네, Aspose.Cells는 다양한 API를 통해 값, 글꼴, 심지어 사용자 정의 기준에 따른 정렬 기능을 지원합니다.
+
+**여러 열을 다른 순서로 정렬하려면 어떻게 해야 하나요?**  
+사용하세요 `addKey` 각 정렬 기준을 정의하기 위해 서로 다른 매개변수를 사용하여 여러 번 메서드를 실행합니다.
+
+**라이선스 없이 Aspose.Cells for Java를 사용할 수 있나요?**  
+네, 하지만 평가 모드에서는 처리할 행과 셀 수에 제한이 있습니다.
+
+**Maven/Gradle로 Aspose.Cells를 설정할 때 흔히 발생하는 오류는 무엇인가요?**  
+귀하의 것을 확인하십시오 `pom.xml` 또는 `build.gradle` 종속성에 대해 올바른 버전이 파일에 지정되어 있습니다.
+
+**내 프로젝트에 임시 라이선스를 적용하려면 어떻게 해야 하나요?**  
+임시 라이센스를 다운로드하세요 [Aspose 웹사이트](https://purchase.aspose.com/temporary-license/) 그리고 사용하다 `setLicense` 설정 가이드에 표시된 방법대로 진행하세요.
+
+**다른 셀 속성을 기준으로 데이터를 정렬하는 것이 가능합니까?**  
+네, Aspose.Cells는 다양한 API를 통해 값, 글꼴, 심지어 사용자 정의 기준에 따른 정렬 기능을 지원합니다.
 
 ## 자원
 - [Aspose.Cells Java 문서](https://reference.aspose.com/cells/java/)

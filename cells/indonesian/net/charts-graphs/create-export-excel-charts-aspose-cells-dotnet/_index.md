@@ -192,20 +192,20 @@ Bereksperimenlah dengan gaya bagan tambahan dan jelajahi fitur Aspose.Cells lain
 
 ## GYIK szekció
 
-1. **Hogyan telepíthetem az Aspose.Cells for .NET-et?**
-   - Gunakan NuGet Package Manager atau .NET CLI seperti yang dijelaskan di bagian pengaturan.
+**Hogyan telepíthetem az Aspose.Cells for .NET-et?**  
+Gunakan NuGet Package Manager atau .NET CLI seperti yang dijelaskan di bagian pengaturan.
 
-2. **Bisakah saya mengekspor grafik ke format selain gambar dan PDF?**
-   - Ya, Anda dapat menjelajahi opsi ekspor tambahan yang tersedia dalam dokumentasi Aspose.Cells.
+**Bisakah saya mengekspor grafik ke format selain gambar dan PDF?**  
+Ya, Anda dapat menjelajahi opsi ekspor tambahan yang tersedia dalam dokumentasi Aspose.Cells.
 
-3. **Jenis bagan apa yang didukung oleh Aspose.Cells?**
-   - Aspose.Cells mendukung berbagai jenis bagan, dari bagan kolom dasar hingga visualisasi 3D yang kompleks.
+**Jenis bagan apa yang didukung oleh Aspose.Cells?**  
+Aspose.Cells mendukung berbagai jenis bagan, dari bagan kolom dasar hingga visualisasi 3D yang kompleks.
 
-4. **Apakah mungkin untuk menyesuaikan tampilan grafik?**
-   - Tentu saja! Aspose.Cells menyediakan opsi penyesuaian yang luas untuk gaya dan format bagan.
+**Apakah mungkin untuk menyesuaikan tampilan grafik?**  
+Tentu saja! Aspose.Cells menyediakan opsi penyesuaian yang luas untuk gaya dan format bagan.
 
-5. **Bagaimana cara memecahkan masalah rendering pada grafik?**
-   - Pastikan data Anda diformat dengan benar dan periksa pengaturan rendering gambar untuk penyesuaian kualitas.
+**Bagaimana cara memecahkan masalah rendering pada grafik?**  
+Pastikan data Anda diformat dengan benar dan periksa pengaturan rendering gambar untuk penyesuaian kualitas.
 
 ## Erőforrás
 

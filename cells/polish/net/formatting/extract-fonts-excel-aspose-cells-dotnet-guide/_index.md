@@ -111,16 +111,21 @@ Teraz wiesz, jak wyodrębnić czcionki z skoroszytu programu Excel za pomocą As
 **Następne kroki**:Spróbuj zastosować tę wiedzę w swoim projekcie, aby zobaczyć korzyści na własne oczy!
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.Cells dla .NET?**
-   - Kompleksowa biblioteka umożliwiająca programowe manipulowanie plikami Excela w aplikacjach .NET.
-2. **Czy mogę używać Aspose.Cells z innymi językami programowania?**
-   - Tak, Aspose oferuje biblioteki dla Javy, Pythona i innych. Sprawdź ich dokumentację, aby uzyskać szczegółowe informacje.
-3. **Jakie są wymagania systemowe dla korzystania z Aspose.Cells?**
-   - Wymaga zainstalowanego na komputerze zgodnego środowiska .NET (Framework lub Core).
-4. **Jak mogę wydajnie obsługiwać duże pliki Excela za pomocą Aspose.Cells?**
-   - W celu zoptymalizowania wydajności stosuj metody oszczędzające pamięć i usuwaj obiekty, gdy nie są już potrzebne.
-5. **Czy istnieje możliwość wyodrębniania obrazów wraz z czcionkami?**
-   - Tak, Aspose.Cells oferuje rozbudowane funkcje umożliwiające zarządzanie wszystkimi elementami skoroszytu, łącznie z obrazami.
+
+**Czym jest Aspose.Cells dla .NET?**  
+Kompleksowa biblioteka umożliwiająca programowe manipulowanie plikami Excela w aplikacjach .NET.
+
+**Czy mogę używać Aspose.Cells z innymi językami programowania?**  
+Tak, Aspose oferuje biblioteki dla Javy, Pythona i innych. Sprawdź ich dokumentację, aby uzyskać szczegółowe informacje.
+
+**Jakie są wymagania systemowe dla korzystania z Aspose.Cells?**  
+Wymaga zainstalowanego na komputerze zgodnego środowiska .NET (Framework lub Core).
+
+**Jak mogę wydajnie obsługiwać duże pliki Excela za pomocą Aspose.Cells?**  
+W celu zoptymalizowania wydajności stosuj metody oszczędzające pamięć i usuwaj obiekty, gdy nie są już potrzebne.
+
+**Czy istnieje możliwość wyodrębniania obrazów wraz z czcionkami?**  
+Tak, Aspose.Cells oferuje rozbudowane funkcje umożliwiające zarządzanie wszystkimi elementami skoroszytu, łącznie z obrazami.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/)

@@ -146,20 +146,20 @@ Consider exploring more features of Aspose.Cells, such as creating or modifying 
 
 ## FAQ Section
 
-1. **What is a named range in Excel?**  
-   A named range is a user-defined name for a cell or group of cells, making it easier to reference in formulas and scripts.
-   
-2. **Can I use Aspose.Cells with .NET Core applications?**  
-   Yes, Aspose.Cells supports .NET Core/.NET 5+ applications seamlessly.
-   
-3. **How do I handle large Excel files with Aspose.Cells?**  
-   Use efficient data handling practices like minimizing memory usage and optimizing file reads/writes.
-   
-4. **Is it possible to modify a named range's properties using Aspose.Cells?**  
-   Yes, you can create and update named ranges programmatically.
-   
-5. **Where can I find more resources on Aspose.Cells for .NET?**  
-   Visit the [Aspose documentation](https://reference.aspose.com/cells/net/) or their support forums for comprehensive guides and community assistance.
+**What is a named range in Excel?**  
+A named range is a user-defined name for a cell or group of cells, making it easier to reference in formulas and scripts.
+
+**Can I use Aspose.Cells with .NET Core applications?**  
+Yes, Aspose.Cells supports .NET Core/.NET 5+ applications seamlessly.
+
+**How do I handle large Excel files with Aspose.Cells?**  
+Use efficient data handling practices like minimizing memory usage and optimizing file reads/writes.
+
+**Is it possible to modify a named range's properties using Aspose.Cells?**  
+Yes, you can create and update named ranges programmatically.
+
+**Where can I find more resources on Aspose.Cells for .NET?**  
+Visit the [Aspose documentation](https://reference.aspose.com/cells/net/) or their support forums for comprehensive guides and community assistance.
 
 ## Resources
 

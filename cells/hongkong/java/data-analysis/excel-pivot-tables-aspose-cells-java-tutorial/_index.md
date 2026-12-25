@@ -155,16 +155,21 @@ Aspose.Cells for Java 可以在各種場景中成為強大的盟友：
 下一步，考慮探索 Aspose.Cells 的其他功能，如圖表建立或公式評估，以進一步擴展其在資料處理應用程式中的實用性。
 
 ## 常見問題部分
-1. **什麼是 Aspose.Cells for Java？**
-   - 它是一個庫，可讓您在 Java 應用程式中以程式設計方式建立、操作和保存 Excel 檔案。
-2. **如何開始使用 Aspose.Cells for Java？**
-   - 透過 Maven 或 Gradle 將 Aspose.Cells 依賴項新增至您的專案中，並從其下載必要的程式庫 [下載頁面](https://releases。aspose.com/cells/java/).
-3. **我可以在沒有許可證的情況下使用 Aspose.Cells 嗎？**
-   - 是的，您可以從免費試用開始，但會遇到諸如輸出檔案上的浮水印等限制。
-4. **如何使用 Aspose.Cells 修改資料透視表的其他屬性？**
-   - 探索 `PivotTable` 類別中的 [Aspose 文檔](https://reference.aspose.com/cells/java/) 用於自訂不同方面（如行字段、列字段等）的方法。
-5. **以程式處理 Excel 檔案時有哪些常見問題？**
-   - 常見的挑戰包括處理檔案 I/O 異常、管理大型資料集而不耗盡記憶體以及確保不同版本的 Excel 格式之間的兼容性。
+
+**什麼是 Aspose.Cells for Java？**  
+它是一個庫，可讓您在 Java 應用程式中以程式設計方式建立、操作和保存 Excel 檔案。
+
+**如何開始使用 Aspose.Cells for Java？**  
+透過 Maven 或 Gradle 將 Aspose.Cells 依賴項新增至您的專案中，並從其下載必要的程式庫 [下載頁面](https://releases。aspose.com/cells/java/).
+
+**我可以在沒有許可證的情況下使用 Aspose.Cells 嗎？**  
+是的，您可以從免費試用開始，但會遇到諸如輸出檔案上的浮水印等限制。
+
+**如何使用 Aspose.Cells 修改資料透視表的其他屬性？**  
+探索 `PivotTable` 類別中的 [Aspose 文檔](https://reference.aspose.com/cells/java/) 用於自訂不同方面（如行字段、列字段等）的方法。
+
+**以程式處理 Excel 檔案時有哪些常見問題？**  
+常見的挑戰包括處理檔案 I/O 異常、管理大型資料集而不耗盡記憶體以及確保不同版本的 Excel 格式之間的兼容性。
 
 ## 資源
 - [Aspose.Cells for Java文檔](https://reference.aspose.com/cells/java/)

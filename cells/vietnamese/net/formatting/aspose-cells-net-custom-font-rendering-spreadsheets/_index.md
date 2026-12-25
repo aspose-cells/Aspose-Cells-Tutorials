@@ -132,16 +132,21 @@ Hướng dẫn này cho phép bạn kết xuất bảng tính với phông chữ
 **Các bước tiếp theo:** Áp dụng những phương pháp này vào thực tế trong tổ chức của bạn để trực tiếp trải nghiệm những lợi ích.
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Cells .NET là gì?**
-   - Một thư viện mạnh mẽ để quản lý bảng tính, cho phép các nhà phát triển đọc, viết và thao tác các tệp Excel theo chương trình.
-2. **Tôi phải xử lý phông chữ bị thiếu trong bản kết xuất bảng tính của mình như thế nào?**
-   - Đặt phông chữ mặc định bằng cách sử dụng `DefaultFont` tài sản trong `ImageOrPrintOptions`, đảm bảo hiển thị văn bản nhất quán.
-3. **Aspose.Cells có thể hiển thị tệp PDF được không?**
-   - Có, nó hỗ trợ nhiều định dạng đầu ra bao gồm PDF, tệp Excel và hình ảnh.
-4. **Một số biện pháp tốt nhất để tối ưu hóa hiệu suất với Aspose.Cells là gì?**
-   - Sử dụng các biện pháp quản lý bộ nhớ hiệu quả và điều chỉnh tùy chọn kết xuất để cân bằng chất lượng và hiệu suất.
-5. **Tôi có thể tìm thêm tài nguyên về cách sử dụng Aspose.Cells .NET ở đâu?**
-   - Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/cells/net/) để có hướng dẫn và ví dụ toàn diện.
+
+**Aspose.Cells .NET là gì?**  
+Một thư viện mạnh mẽ để quản lý bảng tính, cho phép các nhà phát triển đọc, viết và thao tác các tệp Excel theo chương trình.
+
+**Tôi phải xử lý phông chữ bị thiếu trong bản kết xuất bảng tính của mình như thế nào?**  
+Đặt phông chữ mặc định bằng cách sử dụng `DefaultFont` tài sản trong `ImageOrPrintOptions`, đảm bảo hiển thị văn bản nhất quán.
+
+**Aspose.Cells có thể hiển thị tệp PDF được không?**  
+Có, nó hỗ trợ nhiều định dạng đầu ra bao gồm PDF, tệp Excel và hình ảnh.
+
+**Một số biện pháp tốt nhất để tối ưu hóa hiệu suất với Aspose.Cells là gì?**  
+Sử dụng các biện pháp quản lý bộ nhớ hiệu quả và điều chỉnh tùy chọn kết xuất để cân bằng chất lượng và hiệu suất.
+
+**Tôi có thể tìm thêm tài nguyên về cách sử dụng Aspose.Cells .NET ở đâu?**  
+Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/cells/net/) để có hướng dẫn và ví dụ toàn diện.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Aspose.Cells cho .NET](https://reference.aspose.com/cells/net/)

@@ -168,20 +168,20 @@ Prêt à améliorer vos flux de travail Excel ? Essayez ces techniques et déco
 
 ## Section FAQ
 
-1. **Quelle est la dernière version d'Aspose.Cells pour Java ?**
-   - La version stable actuelle est la 25.3, mais vérifiez toujours [Site Web d'Aspose](https://releases.aspose.com/cells/java/) pour les mises à jour.
+**Quelle est la dernière version d'Aspose.Cells pour Java ?**  
+La version stable actuelle est la 25.3, mais vérifiez toujours [Site Web d'Aspose](https://releases.aspose.com/cells/java/) pour les mises à jour.
 
-2. **Comment résoudre les problèmes de licence avec Aspose.Cells ?**
-   - Assurez-vous que votre fichier de licence est correctement configuré dans votre projet. Visitez le [page de licence](https://purchase.aspose.com/temporary-license/) si vous avez besoin d'une solution temporaire ou permanente.
+**Comment résoudre les problèmes de licence avec Aspose.Cells ?**  
+Assurez-vous que votre fichier de licence est correctement configuré dans votre projet. Visitez le [page de licence](https://purchase.aspose.com/temporary-license/) si vous avez besoin d'une solution temporaire ou permanente.
 
-3. **Puis-je appliquer plusieurs styles à une seule plage de cellules ?**
-   - Oui, créez et configurez des éléments supplémentaires `Style` objets selon les besoins avant de les appliquer à l'aide `applyStyle()`.
+**Puis-je appliquer plusieurs styles à une seule plage de cellules ?**  
+Oui, créez et configurez des éléments supplémentaires `Style` objets selon les besoins avant de les appliquer à l'aide `applyStyle()`.
 
-4. **Quelles sont les implications en termes de performances du style des fichiers Excel volumineux ?**
-   - Soyez attentif à l'utilisation de la mémoire ; envisagez de traiter de grands ensembles de données par morceaux ou d'optimiser la gestion des ressources avec des méthodes telles que `Workbook.dispose()`.
+**Quelles sont les implications en termes de performances du style des fichiers Excel volumineux ?**  
+Soyez attentif à l'utilisation de la mémoire ; envisagez de traiter de grands ensembles de données par morceaux ou d'optimiser la gestion des ressources avec des méthodes telles que `Workbook.dispose()`.
 
-5. **Aspose.Cells Java est-il adapté aux applications commerciales ?**
-   - Absolument ! Il est largement utilisé en entreprise pour ses fonctionnalités robustes et ses performances fiables. Pour plus d'informations sur les licences, consultez le site [Page d'achat d'Aspose](https://purchase.aspose.com/buy).
+**Aspose.Cells Java est-il adapté aux applications commerciales ?**  
+Absolument ! Il est largement utilisé en entreprise pour ses fonctionnalités robustes et ses performances fiables. Pour plus d'informations sur les licences, consultez le site [Page d'achat d'Aspose](https://purchase.aspose.com/buy).
 
 ## Ressources
 - **Documentation**: [Documentation des cellules Aspose](https://reference.aspose.com/cells/java/)

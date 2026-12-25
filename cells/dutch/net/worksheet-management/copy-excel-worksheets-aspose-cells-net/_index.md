@@ -161,16 +161,20 @@ Klaar om het uit te proberen? Implementeer de oplossing in uw volgende project e
 
 ## FAQ-sectie
 
-1. **Kan ik opgemaakte cellen kopiëren met Aspose.Cells?**
-   - Ja, de celopmaak blijft behouden bij het kopiëren van werkbladen.
-2. **Hoe ga ik om met fouten tijdens het laden van bestanden?**
-   - Zorg ervoor dat uw bestandspaden correct zijn en gebruik try-catch-blokken om uitzonderingen te beheren.
-3. **Is het mogelijk om voorwaardelijke opmaakregels te kopiëren?**
-   - Absoluut! Aspose.Cells ondersteunt het kopiëren van alle werkbladelementen, inclusief voorwaardelijke opmaak.
-4. **Kan ik dit proces voor meerdere bestanden automatiseren?**
-   - Ja, u kunt door een map met werkmappen heen loopen en dezelfde logica programmatisch toepassen.
-5. **Wat als mijn werkmap meer dan één blad moet kopiëren?**
-   - Herhaal over de `Worksheets` verzameling en gebruik van de `Copy` de methode indien nodig op elk werkblad toepassen.
+**Kan ik opgemaakte cellen kopiëren met Aspose.Cells?**  
+Ja, de celopmaak blijft behouden bij het kopiëren van werkbladen.
+
+**Hoe ga ik om met fouten tijdens het laden van bestanden?**  
+Zorg ervoor dat uw bestandspaden correct zijn en gebruik try-catch-blokken om uitzonderingen te beheren.
+
+**Is het mogelijk om voorwaardelijke opmaakregels te kopiëren?**  
+Absoluut! Aspose.Cells ondersteunt het kopiëren van alle werkbladelementen, inclusief voorwaardelijke opmaak.
+
+**Kan ik dit proces voor meerdere bestanden automatiseren?**  
+Ja, u kunt door een map met werkmappen heen loopen en dezelfde logica programmatisch toepassen.
+
+**Wat als mijn werkmap meer dan één blad moet kopiëren?**  
+Herhaal over de `Worksheets` verzameling en gebruik van de `Copy` de methode indien nodig op elk werkblad toepassen.
 
 ## Bronnen
 - [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/)

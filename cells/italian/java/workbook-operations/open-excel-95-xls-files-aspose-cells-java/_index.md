@@ -147,16 +147,21 @@ Aprire file XLS di Excel 95/5.0 utilizzando Aspose.Cells Java è un processo sem
 **Invito all'azione:** Prova a implementare questa soluzione oggi stesso per sfruttare appieno il potenziale di gestione dei file Excel legacy nelle tue applicazioni Java!
 
 ## Sezione FAQ
-1. **Posso usare Aspose.Cells con altri formati di file?**
-   - Sì, Aspose.Cells supporta un'ampia gamma di formati di file, tra cui XLSX, CSV e altri.
-2. **Quali sono alcuni problemi comuni durante l'apertura di file XLS?**
-   - Errori di percorso o dipendenze mancanti possono causare errori nel caricamento dei file.
-3. **L'utilizzo di Aspose.Cells per set di dati di grandi dimensioni comporta un aumento delle prestazioni?**
-   - Sebbene Aspose.Cells sia ottimizzato per le prestazioni, per gestire efficacemente l'utilizzo delle risorse è consigliabile valutare l'elaborazione in batch per set di dati molto grandi.
-4. **Come gestisco le eccezioni quando apro un file Excel?**
-   - Utilizza blocchi try-catch nel tuo codice per gestire in modo appropriato eventuali errori durante le operazioni sui file.
-5. **Dove posso trovare ulteriore documentazione sulle funzionalità di Aspose.Cells?**
-   - La documentazione dettagliata è disponibile all'indirizzo [Documentazione di Aspose](https://reference.aspose.com/cells/java/).
+
+**Posso usare Aspose.Cells con altri formati di file?**  
+Sì, Aspose.Cells supporta un'ampia gamma di formati di file, tra cui XLSX, CSV e altri.
+
+**Quali sono alcuni problemi comuni durante l'apertura di file XLS?**  
+Errori di percorso o dipendenze mancanti possono causare errori nel caricamento dei file.
+
+**L'utilizzo di Aspose.Cells per set di dati di grandi dimensioni comporta un aumento delle prestazioni?**  
+Sebbene Aspose.Cells sia ottimizzato per le prestazioni, per gestire efficacemente l'utilizzo delle risorse è consigliabile valutare l'elaborazione in batch per set di dati molto grandi.
+
+**Come gestisco le eccezioni quando apro un file Excel?**  
+Utilizza blocchi try-catch nel tuo codice per gestire in modo appropriato eventuali errori durante le operazioni sui file.
+
+**Dove posso trovare ulteriore documentazione sulle funzionalità di Aspose.Cells?**  
+La documentazione dettagliata è disponibile all'indirizzo [Documentazione di Aspose](https://reference.aspose.com/cells/java/).
 
 ## Risorse
 - **Documentazione**: Esplora guide complete e riferimenti API [Qui](https://reference.aspose.com/cells/java/).

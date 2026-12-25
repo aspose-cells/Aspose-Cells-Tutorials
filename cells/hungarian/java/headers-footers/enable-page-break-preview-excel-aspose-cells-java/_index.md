@@ -162,20 +162,20 @@ Ezzel az oktatóanyaggal megtanultad, hogyan engedélyezheted az oldaltörés el
 
 ## GYIK szekció (H2)
 
-1. **Mi az Aspose.Cells Java-hoz?**
-   - Ez egy hatékony könyvtár, amely lehetővé teszi Excel-fájlok programozott létrehozását, módosítását és konvertálását Java használatával.
-   
-2. **Hogyan kezelhetek nagyméretű Excel fájlokat hatékonyan az Aspose.Cells segítségével?**
-   - Használjon folyamatos feldolgozási funkciókat az adatok darabokban történő feldolgozásához a teljes munkafüzetek memóriába való betöltése helyett.
+**Mi az Aspose.Cells Java-hoz?**  
+Ez egy hatékony könyvtár, amely lehetővé teszi Excel-fájlok programozott létrehozását, módosítását és konvertálását Java használatával.
 
-3. **Használhatom az Aspose.Cells-t kereskedelmi célokra?**
-   - Igen, de érvényes licencre lesz szükséged, ha a próbaidőszakon túl is használni szeretnéd.
+**Hogyan kezelhetek nagyméretű Excel fájlokat hatékonyan az Aspose.Cells segítségével?**  
+Használjon folyamatos feldolgozási funkciókat az adatok darabokban történő feldolgozásához a teljes munkafüzetek memóriába való betöltése helyett.
 
-4. **Van elérhető támogatás, ha problémákba ütközöm az Aspose.Cells használatával?**
-   - A támogatást a következőn keresztül veheti igénybe: [Aspose Fórum](https://forum.aspose.com/c/cells/9).
+**Használhatom az Aspose.Cells-t kereskedelmi célokra?**  
+Igen, de érvényes licencre lesz szükséged, ha a próbaidőszakon túl is használni szeretnéd.
 
-5. **Milyen fájlformátumokat támogat az Aspose.Cells?**
-   - Számos Excelhez kapcsolódó formátumot támogat, beleértve az .xls, .xlsx és egyebeket.
+**Van elérhető támogatás, ha problémákba ütközöm az Aspose.Cells használatával?**  
+A támogatást a következőn keresztül veheti igénybe: [Aspose Fórum](https://forum.aspose.com/c/cells/9).
+
+**Milyen fájlformátumokat támogat az Aspose.Cells?**  
+Számos Excelhez kapcsolódó formátumot támogat, beleértve az .xls, .xlsx és egyebeket.
 
 ## Erőforrás
 

@@ -110,16 +110,22 @@ När man använder Aspose.Cells är det avgörande att optimera prestandan:
 Du har nu en grundläggande förståelse för hur man skapar och sparar Excel-arbetsböcker med Aspose.Cells i Java. För att ytterligare förbättra dina färdigheter kan du utforska ytterligare funktioner som formelberäkning, diagramskapande och stilalternativ som finns i biblioteket.
 Nästa steg kan innebära att integrera dessa funktioner i större projekt eller utforska andra bibliotek för heltäckande datahanteringslösningar.
 ## FAQ-sektion
-1. **Vad är Aspose.Cells för Java?**
-   - Det är ett bibliotek som möjliggör manipulering av Excel-filer i Java-applikationer.
-2. **Hur installerar jag Aspose.Cells med Gradle?**
-   - Lägg till `aspose-cells` beroende av din `build.gradle`.
-3. **Kan jag skapa diagram med Aspose.Cells?**
-   - Ja, det stöder skapande och anpassning av diagram.
-4. **Finns det en gratisversion av Aspose.Cells?**
-   - En testlicens finns tillgänglig för att testa alla funktioner utan begränsningar.
-5. **Hur hanterar jag fel när jag sparar arbetsböcker?**
-   - Se till att din sökväg till utdatakatalogen är korrekt och att du har skrivbehörighet.
+
+**Vad är Aspose.Cells för Java?**  
+Det är ett bibliotek som möjliggör manipulering av Excel-filer i Java-applikationer.
+
+**Hur installerar jag Aspose.Cells med Gradle?**  
+Lägg till `aspose-cells` beroende av din `build.gradle`.
+
+**Kan jag skapa diagram med Aspose.Cells?**  
+Ja, det stöder skapande och anpassning av diagram.
+
+**Finns det en gratisversion av Aspose.Cells?**  
+En testlicens finns tillgänglig för att testa alla funktioner utan begränsningar.
+
+**Hur hanterar jag fel när jag sparar arbetsböcker?**  
+Se till att din sökväg till utdatakatalogen är korrekt och att du har skrivbehörighet.
+
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/cells/java/)
 - [Ladda ner](https://releases.aspose.com/cells/java/)

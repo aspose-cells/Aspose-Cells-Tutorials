@@ -110,16 +110,22 @@ Podczas pracy z Aspose.Cells w Javie, aby uzyskać optymalną wydajność, nale�
 W tym samouczku nauczyłeś się, jak zaimplementować niestandardowe kolory motywu w Aspose.Cells za pomocą Java. Wykonując te kroki, możesz tworzyć wizualnie atrakcyjne raporty Excela dostosowane do Twoich potrzeb. Aby uzyskać dalsze informacje, rozważ eksperymentowanie z różnymi kombinacjami kolorów lub integrację Aspose.Cells z większymi przepływami pracy przetwarzania danych.
 **Następne kroki:** Odkryj [Dokumentacja Aspose](https://reference.aspose.com/cells/java/) aby poznać bardziej zaawansowane funkcje i funkcjonalności Aspose.Cells.
 ## Sekcja FAQ
-1. **Jak skonfigurować Aspose.Cells dla nowego projektu?**
-   - Użyj Maven lub Gradle, aby uwzględnić zależność, a następnie zainicjuj `Workbook` obiekt, jak pokazano w tym samouczku.
-2. **Czy mogę stosować niestandardowe motywy w wielu skoroszytach?**
-   - Tak, po zdefiniowaniu możesz zastosować niestandardową tablicę motywów do dowolnej instancji skoroszytu.
-3. **Co zrobić, jeśli kolory nie są wyświetlane prawidłowo?**
-   - Upewnij się, że przypisanie kolorów odpowiada pozycjom elementów tematycznych określonym w dokumentacji Aspose.Cells.
-4. **Czy liczba niestandardowych motywów, które mogę zdefiniować, jest ograniczona?**
-   - Chociaż można tworzyć wiele motywów, skuteczne zarządzanie nimi w ramach aplikacji ma kluczowe znaczenie dla jej wydajności.
-5. **Gdzie mogę znaleźć więcej materiałów i pomocy, jeśli jej potrzebuję?**
-   - Odwiedzać [Wsparcie Aspose](https://forum.aspose.com/c/cells/9) Aby uzyskać pomoc i dodatkowe zasoby, takie jak dokumentacja i fora społeczności.
+
+**Jak skonfigurować Aspose.Cells dla nowego projektu?**  
+Użyj Maven lub Gradle, aby uwzględnić zależność, a następnie zainicjuj `Workbook` obiekt, jak pokazano w tym samouczku.
+
+**Czy mogę stosować niestandardowe motywy w wielu skoroszytach?**  
+Tak, po zdefiniowaniu możesz zastosować niestandardową tablicę motywów do dowolnej instancji skoroszytu.
+
+**Co zrobić, jeśli kolory nie są wyświetlane prawidłowo?**  
+Upewnij się, że przypisanie kolorów odpowiada pozycjom elementów tematycznych określonym w dokumentacji Aspose.Cells.
+
+**Czy liczba niestandardowych motywów, które mogę zdefiniować, jest ograniczona?**  
+Chociaż można tworzyć wiele motywów, skuteczne zarządzanie nimi w ramach aplikacji ma kluczowe znaczenie dla jej wydajności.
+
+**Gdzie mogę znaleźć więcej materiałów i pomocy, jeśli jej potrzebuję?**  
+Odwiedzać [Wsparcie Aspose](https://forum.aspose.com/c/cells/9) Aby uzyskać pomoc i dodatkowe zasoby, takie jak dokumentacja i fora społeczności.
+
 ## Zasoby
 - Dokumentacja: [Aspose.Cells Dokumentacja Java](https://reference.aspose.com/cells/java/)
 - Pobierz Aspose.Cells: [Strona wydań](https://releases.aspose.com/cells/java/)

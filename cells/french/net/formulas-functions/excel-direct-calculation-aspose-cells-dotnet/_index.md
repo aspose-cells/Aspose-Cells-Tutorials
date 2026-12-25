@@ -110,16 +110,21 @@ Vous savez maintenant comment implémenter des formules de calcul direct dans Ex
 **Prochaines étapes**: Explorez d'autres fonctionnalités d'Aspose.Cells telles que l'importation/exportation de données ou la génération de graphiques pour améliorer davantage vos applications.
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Cells pour .NET ?**
-   - Il s'agit d'une bibliothèque polyvalente qui permet aux développeurs de travailler avec des fichiers Excel par programmation dans des environnements .NET.
-2. **Puis-je utiliser Aspose.Cells sans acheter de licence ?**
-   - Oui, vous pouvez commencer par un essai gratuit pour explorer ses capacités.
-3. **Comment gérer efficacement de grands ensembles de données avec Aspose.Cells ?**
-   - Utilisez des pratiques de gestion de la mémoire et optimisez vos formules pour les performances.
-4. **Est-il possible d'intégrer Aspose.Cells avec d'autres systèmes ?**
-   - Absolument, Aspose.Cells prend en charge diverses intégrations, améliorant ses fonctionnalités dans diverses applications.
-5. **Que dois-je faire si ma formule ne calcule pas correctement ?**
-   - Vérifiez les références de cellule et assurez-vous qu'elles se situent dans la portée de la plage de données de votre feuille de calcul.
+
+**Qu'est-ce qu'Aspose.Cells pour .NET ?**  
+Il s'agit d'une bibliothèque polyvalente qui permet aux développeurs de travailler avec des fichiers Excel par programmation dans des environnements .NET.
+
+**Puis-je utiliser Aspose.Cells sans acheter de licence ?**  
+Oui, vous pouvez commencer par un essai gratuit pour explorer ses capacités.
+
+**Comment gérer efficacement de grands ensembles de données avec Aspose.Cells ?**  
+Utilisez des pratiques de gestion de la mémoire et optimisez vos formules pour les performances.
+
+**Est-il possible d'intégrer Aspose.Cells avec d'autres systèmes ?**  
+Absolument, Aspose.Cells prend en charge diverses intégrations, améliorant ses fonctionnalités dans diverses applications.
+
+**Que dois-je faire si ma formule ne calcule pas correctement ?**  
+Vérifiez les références de cellule et assurez-vous qu'elles se situent dans la portée de la plage de données de votre feuille de calcul.
 
 ## Ressources
 Pour plus de lectures et de ressources, consultez :

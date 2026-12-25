@@ -171,16 +171,20 @@ public class HtmlExportWithCustomStreamProvider
 
 ## 常见问题解答部分
 
-1. **什么是自定义流提供程序？**
-   - 在数据导出过程中管理文件流的组件，允许自定义路径和生命周期管理。
-2. **如何设置 Aspose.Cells for .NET？**
-   - 通过 NuGet 包管理器或 .NET CLI 安装，然后使用必要的许可证配置您的项目。
-3. **我可以使用 Aspose.Cells 导出 HTML 以外的格式吗？**
-   - 是的，它支持多种格式，如 PDF 和 CSV。
-4. **使用自定义流提供程序时有哪些常见问题？**
-   - 错误例如 `DirectoryNotFoundException` 或者如果路径设置不正确，则可能会发生文件访问异常。
-5. **在哪里可以找到有关 Aspose.Cells .NET 的更多资源？**
-   - 检查 [官方文档](https://reference.aspose.com/cells/net/) 以及提供全面指南和社区援助的支持论坛。
+**什么是自定义流提供程序？**  
+在数据导出过程中管理文件流的组件，允许自定义路径和生命周期管理。
+
+**如何设置 Aspose.Cells for .NET？**  
+通过 NuGet 包管理器或 .NET CLI 安装，然后使用必要的许可证配置您的项目。
+
+**我可以使用 Aspose.Cells 导出 HTML 以外的格式吗？**  
+是的，它支持多种格式，如 PDF 和 CSV。
+
+**使用自定义流提供程序时有哪些常见问题？**  
+错误例如 `DirectoryNotFoundException` 或者如果路径设置不正确，则可能会发生文件访问异常。
+
+**在哪里可以找到有关 Aspose.Cells .NET 的更多资源？**  
+检查 [官方文档](https://reference.aspose.com/cells/net/) 以及提供全面指南和社区援助的支持论坛。
 
 ## 资源
 

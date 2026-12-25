@@ -176,16 +176,20 @@ Anlayışınızı daha da geliştirmek için Aspose.Cells'in diğer özellikleri
 
 ## SSS Bölümü
 
-1. **Kopyalanmış bir resmin ölçeğini nasıl güncellerim?**
-   - Ayarlayabilirsiniz `WidthScale` Ve `HeightScale` parametreler `add` boyutu orantılı olarak değiştirme yöntemi.
-2. **Birden fazla resmi aynı anda kopyalayabilir miyim?**
-   - Evet, koleksiyonu kullanarak döngüye gir `getPictures().size()` ve her resim için kopyalama mantığını uygulayın.
-3. **Peki ya çalışma kağıdı yoksa?**
-   - Aspose.Cells bir istisna fırlatacaktır; erişmeye çalışmadan önce sayfanın var olup olmadığını kontrol ederek bunu işleyin.
-4. **Bu işlemi birden fazla çalışma kitabı için otomatikleştirmenin bir yolu var mı?**
-   - Bir dizindeki tüm dosyaları yineleyen ve bu adımları her dosyaya uygulayan bir döngü uygulayın.
-5. **Lisansla ilgili hataları nasıl çözebilirim?**
-   - Lisans dosya yolunuzun doğru olduğundan ve herhangi bir Çalışma Kitabı nesnesi oluşturmadan önce onu başlattığınızdan emin olun.
+**Kopyalanmış bir resmin ölçeğini nasıl güncellerim?**  
+Ayarlayabilirsiniz `WidthScale` Ve `HeightScale` parametreler `add` boyutu orantılı olarak değiştirme yöntemi.
+
+**Birden fazla resmi aynı anda kopyalayabilir miyim?**  
+Evet, koleksiyonu kullanarak döngüye gir `getPictures().size()` ve her resim için kopyalama mantığını uygulayın.
+
+**Peki ya çalışma kağıdı yoksa?**  
+Aspose.Cells bir istisna fırlatacaktır; erişmeye çalışmadan önce sayfanın var olup olmadığını kontrol ederek bunu işleyin.
+
+**Bu işlemi birden fazla çalışma kitabı için otomatikleştirmenin bir yolu var mı?**  
+Bir dizindeki tüm dosyaları yineleyen ve bu adımları her dosyaya uygulayan bir döngü uygulayın.
+
+**Lisansla ilgili hataları nasıl çözebilirim?**  
+Lisans dosya yolunuzun doğru olduğundan ve herhangi bir Çalışma Kitabı nesnesi oluşturmadan önce onu başlattığınızdan emin olun.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/cells/java/)

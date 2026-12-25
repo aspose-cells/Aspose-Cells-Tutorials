@@ -158,16 +158,21 @@ Ez az oktatóanyag végigvezetett az Excel-fájlok olvasásán és megnyitásán
 Fedezze fel a haladó funkciókat, mint például az adatkezelés, a cellaformázás vagy az adatbázis-integráció. Tekintse meg az átfogó dokumentációt, hogy további funkciókat fedezzen fel, amelyekkel még hatékonyabbá teheti projektjeit.
 
 ## GYIK szekció
-1. **Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**
-   - Használjon streamelési technikákat és optimalizálja a memóriahasználatot megfelelő objektumeltávolítással.
-2. **Használhatom az Aspose.Cells-t mind a .NET Framework, mind a Core alkalmazásokhoz?**
-   - Igen, a .NET több verzióját is támogatja, beleértve a Core és a Framework alkalmazásokat is.
-3. **Mi a különbség az ideiglenes licenc és a teljes licenc megvásárlása között?**
-   - Az ideiglenes licenc korlátozott ideig korlátozás nélküli funkcióértékelést biztosít, míg a vásárlás állandó hozzáférést biztosít hivatalos támogatással.
-4. **Van mód cellák formázására új munkalapok hozzáadásakor?**
-   - Az Aspose.Cells átfogó formázási lehetőségeket kínál, amelyeket a dokumentáció részletez.
-5. **Hogyan biztosíthatom, hogy az alkalmazásom helyesen kezelje a fájlengedélyeket?**
-   - Kivételkezelés megvalósítása a fájlműveletek körül, és a könyvtárengedélyek ellenőrzése a telepítés során.
+
+**Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**  
+Használjon streamelési technikákat és optimalizálja a memóriahasználatot megfelelő objektumeltávolítással.
+
+**Használhatom az Aspose.Cells-t mind a .NET Framework, mind a Core alkalmazásokhoz?**  
+Igen, a .NET több verzióját is támogatja, beleértve a Core és a Framework alkalmazásokat is.
+
+**Mi a különbség az ideiglenes licenc és a teljes licenc megvásárlása között?**  
+Az ideiglenes licenc korlátozott ideig korlátozás nélküli funkcióértékelést biztosít, míg a vásárlás állandó hozzáférést biztosít hivatalos támogatással.
+
+**Van mód cellák formázására új munkalapok hozzáadásakor?**  
+Az Aspose.Cells átfogó formázási lehetőségeket kínál, amelyeket a dokumentáció részletez.
+
+**Hogyan biztosíthatom, hogy az alkalmazásom helyesen kezelje a fájlengedélyeket?**  
+Kivételkezelés megvalósítása a fájlműveletek körül, és a könyvtárengedélyek ellenőrzése a telepítés során.
 
 ## Erőforrás
 További információkért és támogatásért:

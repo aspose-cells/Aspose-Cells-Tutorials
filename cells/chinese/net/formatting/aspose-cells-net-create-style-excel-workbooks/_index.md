@@ -164,16 +164,21 @@ workbook.Save(outputDir + "styled_workbook.xlsx");
 - 将 Aspose.Cells 集成到更广泛的应用程序中以充分发挥其潜力。
 
 ## 常见问题解答部分
-1. **什么是 Aspose.Cells for .NET？**
-   - 用于在 .NET 应用程序中管理 Excel 文件的强大库，允许以编程方式创建和设置工作簿的样式。
-2. **如何安装 Aspose.Cells for .NET？**
-   - 使用前面所示的 NuGet 包管理器或 .NET CLI 将其添加到您的项目中。
-3. **我可以一次将样式应用于多个单元格吗？**
-   - 是的，通过创建样式对象并将其应用于单个单元格。
-4. **Aspose.Cells 在商业应用中有哪些常见用途？**
-   - 财务报告、数据分析和库存管理是常见的用例。
-5. **如何使用 Aspose.Cells 保存 Excel 文件？**
-   - 使用 `Save` Workbook 对象的方法将您的工作簿保存到所需的位置。
+
+**什么是 Aspose.Cells for .NET？**  
+用于在 .NET 应用程序中管理 Excel 文件的强大库，允许以编程方式创建和设置工作簿的样式。
+
+**如何安装 Aspose.Cells for .NET？**  
+使用前面所示的 NuGet 包管理器或 .NET CLI 将其添加到您的项目中。
+
+**我可以一次将样式应用于多个单元格吗？**  
+是的，通过创建样式对象并将其应用于单个单元格。
+
+**Aspose.Cells 在商业应用中有哪些常见用途？**  
+财务报告、数据分析和库存管理是常见的用例。
+
+**如何使用 Aspose.Cells 保存 Excel 文件？**  
+使用 `Save` Workbook 对象的方法将您的工作簿保存到所需的位置。
 
 ## 资源
 更多信息：

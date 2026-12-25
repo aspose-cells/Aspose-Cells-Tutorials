@@ -120,16 +120,20 @@ Dieses Tutorial behandelte die Einrichtung und Verwendung eines Versionsprüfers
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Cells für .NET?**
-   - Eine leistungsstarke Bibliothek zur Verarbeitung von Excel-Dateien in .NET-Anwendungen.
-2. **Wie installiere ich Aspose.Cells mit NuGet?**
-   - Verwenden `dotnet add package Aspose.Cells` oder `Install-Package Aspose.Cells` in der Paket-Manager-Konsole.
-3. **Warum die Versionsnummer einer Bibliothek überprüfen?**
-   - Um die Kompatibilität sicherzustellen und potenzielle Probleme zu identifizieren, die durch Nichtübereinstimmungen zwischen verschiedenen Softwareversionen entstehen.
-4. **Kann ich Aspose.Cells kostenlos nutzen?**
-   - Ja, es steht eine kostenlose Testversion zur Verfügung, um die Funktionen vor dem Kauf einer Lizenz zu testen.
-5. **Welche häufigen Probleme treten bei der Verwendung von Aspose.Cells in .NET-Projekten auf?**
-   - Zu den häufigsten Problemen zählen fehlende Abhängigkeiten oder falsche Versionsverweise. Diese können durch die Sicherstellung einer ordnungsgemäßen Paketinstallation und -verwaltung behoben werden.
+**Was ist Aspose.Cells für .NET?**  
+Eine leistungsstarke Bibliothek zur Verarbeitung von Excel-Dateien in .NET-Anwendungen.
+
+**Wie installiere ich Aspose.Cells mit NuGet?**  
+Verwenden `dotnet add package Aspose.Cells` oder `Install-Package Aspose.Cells` in der Paket-Manager-Konsole.
+
+**Warum die Versionsnummer einer Bibliothek überprüfen?**  
+Um die Kompatibilität sicherzustellen und potenzielle Probleme zu identifizieren, die durch Nichtübereinstimmungen zwischen verschiedenen Softwareversionen entstehen.
+
+**Kann ich Aspose.Cells kostenlos nutzen?**  
+Ja, es steht eine kostenlose Testversion zur Verfügung, um die Funktionen vor dem Kauf einer Lizenz zu testen.
+
+**Welche häufigen Probleme treten bei der Verwendung von Aspose.Cells in .NET-Projekten auf?**  
+Zu den häufigsten Problemen zählen fehlende Abhängigkeiten oder falsche Versionsverweise. Diese können durch die Sicherstellung einer ordnungsgemäßen Paketinstallation und -verwaltung behoben werden.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/cells/net/)

@@ -169,20 +169,20 @@ Készen állsz az indulásra? Merülj el magabiztosan a programozottan kezelt Ex
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells .NET-hez?**
-   - Egy olyan függvénytár, amely lehetővé teszi a .NET alkalmazások számára az Excel-fájlok olvasását, írását és kezelését.
-   
-2. **Használhatom az Aspose.Cells-t kereskedelmi projektekben?**
-   - Igen, de éles használathoz licenc vásárlása szükséges.
+**Mi az Aspose.Cells .NET-hez?**  
+Egy olyan függvénytár, amely lehetővé teszi a .NET alkalmazások számára az Excel-fájlok olvasását, írását és kezelését.
 
-3. **Hogyan alkalmazhatok egyéni stílusokat cellákra?**
-   - Használd a `Style` objektummetódusok a betűtípusok, színek és egyéb attribútumok testreszabásához.
+**Használhatom az Aspose.Cells-t kereskedelmi projektekben?**  
+Igen, de éles használathoz licenc vásárlása szükséges.
 
-4. **Lehetséges nagy Excel fájlokat kezelni az Aspose.Cells segítségével?**
-   - Abszolút. Úgy tervezték, hogy hatékonyan kezelje a nagy adathalmazokat.
+**Hogyan alkalmazhatok egyéni stílusokat cellákra?**  
+Használd a `Style` objektummetódusok a betűtípusok, színek és egyéb attribútumok testreszabásához.
 
-5. **Milyen gyakori problémák merülhetnek fel Excel fájlok mentésekor?**
-   - Győződjön meg arról, hogy a könyvtárak léteznek, ellenőrizze a fájlútvonalakat hibák szempontjából, és ellenőrizze, hogy megvannak-e a szükséges engedélyek.
+**Lehetséges nagy Excel fájlokat kezelni az Aspose.Cells segítségével?**  
+Abszolút. Úgy tervezték, hogy hatékonyan kezelje a nagy adathalmazokat.
+
+**Milyen gyakori problémák merülhetnek fel Excel fájlok mentésekor?**  
+Győződjön meg arról, hogy a könyvtárak léteznek, ellenőrizze a fájlútvonalakat hibák szempontjából, és ellenőrizze, hogy megvannak-e a szükséges engedélyek.
 
 ## Erőforrás
 

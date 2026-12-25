@@ -137,16 +137,21 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách quản lý hi
 Bước tiếp theo, hãy cân nhắc khám phá các tính năng khác của Aspose.Cells như định dạng ô hoặc tạo biểu đồ để mở rộng hơn nữa bộ công cụ quản lý Excel của bạn.
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Cells là gì?** 
-   Aspose.Cells là một thư viện mạnh mẽ để quản lý các tệp Excel theo chương trình bằng nhiều ngôn ngữ lập trình khác nhau, bao gồm cả Java.
-2. **Tôi có thể sử dụng Aspose.Cells với các định dạng bảng tính khác không?**
-   Có, Aspose.Cells hỗ trợ nhiều định dạng như XLSX, CSV và PDF cùng nhiều định dạng khác.
-3. **Tôi phải xử lý ngoại lệ như thế nào khi chèn hoặc xóa hàng?**
-   Luôn gói các hoạt động của bạn trong các khối try-catch để quản lý các lỗi tiềm ẩn một cách hợp lý.
-4. **Có giới hạn số lượng hàng có thể chèn hoặc xóa không?**
-   Mặc dù Aspose.Cells hỗ trợ các tập dữ liệu lớn, hiệu suất có thể thay đổi tùy thuộc vào tài nguyên hệ thống và độ phức tạp của tệp Excel.
-5. **Tôi có thể tự động hóa các quy trình này cho nhiều tệp cùng một lúc không?**
-   Có, bạn có thể lặp qua nhiều tệp trong ứng dụng của mình để áp dụng các thao tác hàng theo chương trình.
+
+**Aspose.Cells là gì?**  
+Aspose.Cells là một thư viện mạnh mẽ để quản lý các tệp Excel theo chương trình bằng nhiều ngôn ngữ lập trình khác nhau, bao gồm cả Java.
+
+**Tôi có thể sử dụng Aspose.Cells với các định dạng bảng tính khác không?**  
+Có, Aspose.Cells hỗ trợ nhiều định dạng như XLSX, CSV và PDF cùng nhiều định dạng khác.
+
+**Tôi phải xử lý ngoại lệ như thế nào khi chèn hoặc xóa hàng?**  
+Luôn gói các hoạt động của bạn trong các khối try-catch để quản lý các lỗi tiềm ẩn một cách hợp lý.
+
+**Có giới hạn số lượng hàng có thể chèn hoặc xóa không?**  
+Mặc dù Aspose.Cells hỗ trợ các tập dữ liệu lớn, hiệu suất có thể thay đổi tùy thuộc vào tài nguyên hệ thống và độ phức tạp của tệp Excel.
+
+**Tôi có thể tự động hóa các quy trình này cho nhiều tệp cùng một lúc không?**  
+Có, bạn có thể lặp qua nhiều tệp trong ứng dụng của mình để áp dụng các thao tác hàng theo chương trình.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/java/)

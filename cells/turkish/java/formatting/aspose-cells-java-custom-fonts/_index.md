@@ -164,20 +164,20 @@ Uygulamaya hazır mısınız? Ortamınızı ayarlayarak başlayın ve bugün yaz
 
 ## SSS Bölümü
 
-1. **Java için Aspose.Cells nedir?**
-   - Excel dosyalarını programlı olarak oluşturmak, değiştirmek ve dönüştürmek için kullanılan güçlü bir kütüphanedir.
+**Java için Aspose.Cells nedir?**  
+Excel dosyalarını programlı olarak oluşturmak, değiştirmek ve dönüştürmek için kullanılan güçlü bir kütüphanedir.
 
-2. **Aspose.Cells için lisans nasıl alabilirim?**
-   - Ücretsiz deneme sürümünü edinebilir veya tam lisansı satın alabilirsiniz. [Aspose web sitesi](https://purchase.aspose.com/buy).
+**Aspose.Cells için lisans nasıl alabilirim?**  
+Ücretsiz deneme sürümünü edinebilir veya tam lisansı satın alabilirsiniz. [Aspose web sitesi](https://purchase.aspose.com/buy).
 
-3. **Her türlü Excel belgesinde özel yazı tiplerini kullanabilir miyim?**
-   - Evet, Aspose.Cells tarafından desteklendiği sürece özel yazı tipleri çeşitli belge türlerine uygulanabilir.
+**Her türlü Excel belgesinde özel yazı tiplerini kullanabilir miyim?**  
+Evet, Aspose.Cells tarafından desteklendiği sürece özel yazı tipleri çeşitli belge türlerine uygulanabilir.
 
-4. **Bir yazı tipi düzgün görüntülenmiyorsa ne yapmalıyım?**
-   - Yazı tipi dosya yolunun doğru olduğundan ve uygulamanız tarafından erişilebilir olduğundan emin olun.
+**Bir yazı tipi düzgün görüntülenmiyorsa ne yapmalıyım?**  
+Yazı tipi dosya yolunun doğru olduğundan ve uygulamanız tarafından erişilebilir olduğundan emin olun.
 
-5. **Kullanabileceğim özel yazı tiplerinin sayısında bir sınırlama var mı?**
-   - Açık bir sınır olmasa da, çok sayıda veya büyük yazı tipi dosyası kullanırken sistem kaynaklarına dikkat edin.
+**Kullanabileceğim özel yazı tiplerinin sayısında bir sınırlama var mı?**  
+Açık bir sınır olmasa da, çok sayıda veya büyük yazı tipi dosyası kullanırken sistem kaynaklarına dikkat edin.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/java/)

@@ -163,20 +163,20 @@ Redo att förbättra dina .NET-applikationer? Testa att implementera dessa tekni
 
 ## FAQ-sektion
 
-1. **Kan jag identifiera filformat för dokument som inte är från Microsoft Office med hjälp av Aspose.Cells?**
-   - Även om Aspose.Cells främst är utformat för Microsoft Office-dokument, kan det hända att det stöder begränsad funktionalitet med andra format genom relaterade bibliotek som Aspose.Cells eller Aspose.Slides.
+**Kan jag identifiera filformat för dokument som inte är från Microsoft Office med hjälp av Aspose.Cells?**  
+Även om Aspose.Cells främst är utformat för Microsoft Office-dokument, kan det hända att det stöder begränsad funktionalitet med andra format genom relaterade bibliotek som Aspose.Cells eller Aspose.Slides.
 
-2. **Finns det någon prestandaskillnad vid detektering av krypterade filer?**
-   - Det kan ta något längre tid att identifiera filformat för krypterade dokument på grund av dekrypteringsprocessen, men det är generellt sett effektivt.
+**Finns det någon prestandaskillnad vid detektering av krypterade filer?**  
+Det kan ta något längre tid att identifiera filformat för krypterade dokument på grund av dekrypteringsprocessen, men det är generellt sett effektivt.
 
-3. **Hur hanterar jag filformat som inte stöds?**
-   - De `DetectFileFormat` Metoden returnerar ett lämpligt fel eller en lämplig status om den stöter på ett format som inte stöds.
+**Hur hanterar jag filformat som inte stöds?**  
+De `DetectFileFormat` Metoden returnerar ett lämpligt fel eller en lämplig status om den stöter på ett format som inte stöds.
 
-4. **Vilka är några vanliga problem vid identifiering av filformat, och hur kan de lösas?**
-   - Se till att ditt Aspose.Cells-bibliotek är uppdaterat för att undvika kompatibilitetsproblem. Kontrollera alltid tillräckliga behörigheter när du öppnar krypterade filer.
+**Vilka är några vanliga problem vid identifiering av filformat, och hur kan de lösas?**  
+Se till att ditt Aspose.Cells-bibliotek är uppdaterat för att undvika kompatibilitetsproblem. Kontrollera alltid tillräckliga behörigheter när du öppnar krypterade filer.
 
-5. **Kan jag använda Aspose.Cells i en webbservermiljö?**
-   - Ja, Aspose.Cells kan distribueras i olika miljöer, inklusive webbservrar, så länge som kraven för .NET Framework är uppfyllda.
+**Kan jag använda Aspose.Cells i en webbservermiljö?**  
+Ja, Aspose.Cells kan distribueras i olika miljöer, inklusive webbservrar, så länge som kraven för .NET Framework är uppfyllda.
 
 ## Resurser
 - [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/)

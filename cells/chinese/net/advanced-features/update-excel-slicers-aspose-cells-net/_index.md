@@ -178,16 +178,20 @@ wb.Save(outputDir + "outputUpdatingSlicer.xlsx", SaveFormat.Xlsx);
 
 ## 常见问题解答部分
 
-1. **什么是 Aspose.Cells？**
-   - Aspose.Cells for .NET 是一个允许开发人员以编程方式处理 Excel 文件的库。
-2. **如何在我的项目中安装 Aspose.Cells？**
-   - 您可以通过 .NET CLI 或 NuGet 包管理器添加它，如前所示。
-3. **我可以免费使用 Aspose.Cells 吗？**
-   - 是的，您可以在购买许可证之前下载试用版来测试其功能。
-4. **Excel 中的切片器是什么？**
-   - 切片器提供交互式过滤控件，可以轻松过滤数据透视表和图表中的数据。
-5. **如果我遇到问题，可以获得支持吗？**
-   - 是的，Aspose 通过其 [论坛](https://forum。aspose.com/c/cells/9).
+**什么是 Aspose.Cells？**  
+Aspose.Cells for .NET 是一个允许开发人员以编程方式处理 Excel 文件的库。
+
+**如何在我的项目中安装 Aspose.Cells？**  
+您可以通过 .NET CLI 或 NuGet 包管理器添加它，如前所示。
+
+**我可以免费使用 Aspose.Cells 吗？**  
+是的，您可以在购买许可证之前下载试用版来测试其功能。
+
+**Excel 中的切片器是什么？**  
+切片器提供交互式过滤控件，可以轻松过滤数据透视表和图表中的数据。
+
+**如果我遇到问题，可以获得支持吗？**  
+是的，Aspose 通过其 [论坛](https://forum。aspose.com/c/cells/9).
 
 ## 资源
 

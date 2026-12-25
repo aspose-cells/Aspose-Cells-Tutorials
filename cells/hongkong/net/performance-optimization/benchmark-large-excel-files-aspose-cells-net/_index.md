@@ -164,16 +164,20 @@ Aspose.Cells 可以與資料庫或 Web 服務集成，增強自動化功能。
 
 ## 常見問題部分
 
-1. **如何使用 Aspose.Cells 處理非常大的檔案？**
-   - 使用區塊處理並優化記憶體使用以實現更好的處理。
-2. **Aspose.Cells 可以整合到 Web 應用程式中嗎？**
-   - 是的，它可以無縫整合以用於後端處理任務。
-3. **Aspose.Cells 有哪些授權選項？**
-   - 選項包括免費試用、臨時許可或購買訂閱。
-4. **如果我遇到問題，可以獲得支援嗎？**
-   - 您可以在 [Aspose 論壇](https://forum。aspose.com/c/cells/9).
-5. **Aspose.Cells 可以處理不同的 Excel 格式嗎？**
-   - 是的，它支援各種格式，包括 XLSX、XLSB 和 CSV。
+**如何使用 Aspose.Cells 處理非常大的檔案？**  
+使用區塊處理並優化記憶體使用以實現更好的處理。
+
+**Aspose.Cells 可以整合到 Web 應用程式中嗎？**  
+是的，它可以無縫整合以用於後端處理任務。
+
+**Aspose.Cells 有哪些授權選項？**  
+選項包括免費試用、臨時許可或購買訂閱。
+
+**如果我遇到問題，可以獲得支援嗎？**  
+您可以在 [Aspose 論壇](https://forum。aspose.com/c/cells/9).
+
+**Aspose.Cells 可以處理不同的 Excel 格式嗎？**  
+是的，它支援各種格式，包括 XLSX、XLSB 和 CSV。
 
 ## 資源
 

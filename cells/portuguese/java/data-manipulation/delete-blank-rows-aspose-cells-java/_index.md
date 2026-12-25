@@ -147,16 +147,21 @@ Agora você sabe como usar o Aspose.Cells para Java para excluir linhas em branc
 Experimente outros recursos, como formatar células ou mesclar planilhas. Confira o [Documentação Aspose](https://reference.aspose.com/cells/java/) para métodos e funcionalidades adicionais.
 
 ## Seção de perguntas frequentes
-1. **O que é Aspose.Cells para Java?**
-   Uma biblioteca poderosa que permite que você trabalhe com arquivos do Excel programaticamente em Java.
-2. **Como lidar com grandes conjuntos de dados de forma eficiente?**
-   Use práticas de gerenciamento de memória e considere processar dados em blocos.
-3. **Posso usar este código com outros formatos de planilha, como CSV?**
-   Sim, o Aspose.Cells suporta vários formatos, incluindo XLSX, XLS e CSV.
-4. **O que devo fazer se a biblioteca não estiver funcionando como esperado?**
-   Verifique novamente a configuração do seu ambiente e certifique-se de que está usando versões compatíveis das dependências.
-5. **Existem limitações para excluir linhas em branco com esse método?**
-   A principal limitação é o desempenho; arquivos muito grandes podem exigir estratégias de otimização.
+
+**O que é Aspose.Cells para Java?**  
+Uma biblioteca poderosa que permite que você trabalhe com arquivos do Excel programaticamente em Java.
+
+**Como lidar com grandes conjuntos de dados de forma eficiente?**  
+Use práticas de gerenciamento de memória e considere processar dados em blocos.
+
+**Posso usar este código com outros formatos de planilha, como CSV?**  
+Sim, o Aspose.Cells suporta vários formatos, incluindo XLSX, XLS e CSV.
+
+**O que devo fazer se a biblioteca não estiver funcionando como esperado?**  
+Verifique novamente a configuração do seu ambiente e certifique-se de que está usando versões compatíveis das dependências.
+
+**Existem limitações para excluir linhas em branco com esse método?**  
+A principal limitação é o desempenho; arquivos muito grandes podem exigir estratégias de otimização.
 
 ## Recursos
 - [Documentação do Aspose.Cells para Java](https://reference.aspose.com/cells/java/)

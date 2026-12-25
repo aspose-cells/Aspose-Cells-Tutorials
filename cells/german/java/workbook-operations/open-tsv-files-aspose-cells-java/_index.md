@@ -133,16 +133,20 @@ Entdecken Sie weitere Funktionen von Aspose.Cells, um Ihre Projekte weiter zu ve
 
 ## FAQ-Bereich
 
-1. **Wie gehe ich effizient mit großen TSV-Dateien um?**
-   - Verwenden Sie die von Aspose.Cells bereitgestellten Streaming-Techniken, um Daten inkrementell zu verarbeiten.
-2. **Kann ich TSV-Dateien mit Aspose.Cells in ein anderes Format konvertieren?**
-   - Ja, Sie können Ihre Arbeitsmappe problemlos in verschiedene Formate wie XLSX oder CSV exportieren.
-3. **Welche Einschränkungen gibt es bei einer kostenlosen Testlizenz?**
-   - In Dokumenten, die mit einer kostenlosen Testlizenz erstellt wurden, können Evaluierungswarnungen erscheinen.
-4. **Ist Aspose.Cells Java für die Echtzeit-Datenverarbeitung geeignet?**
-   - Obwohl es sich durch hervorragende Stapelverarbeitung auszeichnet, sollten Sie für Echtzeitanwendungen zusätzliche Optimierungen in Betracht ziehen.
-5. **Wie behebe ich Dateiformatfehler beim Öffnen von TSV-Dateien?**
-   - Stellen Sie sicher, dass die LoadOptions richtig eingestellt sind, damit sie dem Format Ihrer Datei entsprechen.
+**Wie gehe ich effizient mit großen TSV-Dateien um?**  
+Verwenden Sie die von Aspose.Cells bereitgestellten Streaming-Techniken, um Daten inkrementell zu verarbeiten.
+
+**Kann ich TSV-Dateien mit Aspose.Cells in ein anderes Format konvertieren?**  
+Ja, Sie können Ihre Arbeitsmappe problemlos in verschiedene Formate wie XLSX oder CSV exportieren.
+
+**Welche Einschränkungen gibt es bei einer kostenlosen Testlizenz?**  
+In Dokumenten, die mit einer kostenlosen Testlizenz erstellt wurden, können Evaluierungswarnungen erscheinen.
+
+**Ist Aspose.Cells Java für die Echtzeit-Datenverarbeitung geeignet?**  
+Obwohl es sich durch hervorragende Stapelverarbeitung auszeichnet, sollten Sie für Echtzeitanwendungen zusätzliche Optimierungen in Betracht ziehen.
+
+**Wie behebe ich Dateiformatfehler beim Öffnen von TSV-Dateien?**  
+Stellen Sie sicher, dass die LoadOptions richtig eingestellt sind, damit sie dem Format Ihrer Datei entsprechen.
 
 ## Ressourcen
 - [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/java/)

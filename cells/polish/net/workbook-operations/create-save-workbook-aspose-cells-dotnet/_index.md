@@ -136,16 +136,21 @@ Teraz wiesz, jak tworzyć, dostosowywać i zapisywać skoroszyt programu Excel p
 Aby jeszcze bardziej rozwinąć swoje umiejętności, zapoznaj się z dodatkowymi funkcjami Aspose.Cells, takimi jak tworzenie wykresów, importowanie/eksportowanie danych i zaawansowane opcje formatowania.
 
 ## Sekcja FAQ
-1. **Jak mogę dodać wiele etykiet?**
-   - Użyj pętli, aby utworzyć i skonfigurować każdą etykietę osobno.
-2. **Czy mogę zmienić format skoroszytu (np. XLSX)?**
-   - Tak, określ żądany format w metodzie zapisu, np. `workbook.Save(OutputDir + "/book1.xlsx");`.
-3. **Co zrobić, jeśli mój skoroszyt nie zostanie zapisany prawidłowo?**
-   - Sprawdź uprawnienia plików i upewnij się, że ścieżki są prawidłowe.
-4. **Jak radzić sobie z błędami podczas tworzenia skoroszytu?**
-   - Zaimplementuj bloki try-catch, aby sprawnie zarządzać wyjątkami.
-5. **Czy Aspose.Cells jest dostępny dla języków innych niż C#?**
-   - Tak, obsługuje wiele języków zgodnych ze standardem .NET.
+
+**Jak mogę dodać wiele etykiet?**  
+Użyj pętli, aby utworzyć i skonfigurować każdą etykietę osobno.
+
+**Czy mogę zmienić format skoroszytu (np. XLSX)?**  
+Tak, określ żądany format w metodzie zapisu, np. `workbook.Save(OutputDir + "/book1.xlsx");`.
+
+**Co zrobić, jeśli mój skoroszyt nie zostanie zapisany prawidłowo?**  
+Sprawdź uprawnienia plików i upewnij się, że ścieżki są prawidłowe.
+
+**Jak radzić sobie z błędami podczas tworzenia skoroszytu?**  
+Zaimplementuj bloki try-catch, aby sprawnie zarządzać wyjątkami.
+
+**Czy Aspose.Cells jest dostępny dla języków innych niż C#?**  
+Tak, obsługuje wiele języków zgodnych ze standardem .NET.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/)

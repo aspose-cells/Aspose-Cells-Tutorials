@@ -146,20 +146,20 @@ Pronto para implementar essas técnicas? Mergulhe nos seus projetos com confian�
 
 ## Seção de perguntas frequentes
 
-1. **Qual é a diferença entre `setColumnWidth` e `setViewColumnWidthPixel` em Aspose.Cells?**
-   - `setColumnWidth` ajusta a largura com base nos caracteres, enquanto `setViewColumnWidthPixel` define um valor de pixel específico.
+**Qual é a diferença entre `setColumnWidth` e `setViewColumnWidthPixel` em Aspose.Cells?**  
+`setColumnWidth` ajusta a largura com base nos caracteres, enquanto `setViewColumnWidthPixel` define um valor de pixel específico.
 
-2. **Posso definir a largura de várias colunas de uma só vez?**
-   - Sim, itere sobre as colunas desejadas e aplique `setViewColumnWidthPixel` individualmente ou usar operações em massa, se disponíveis em versões mais recentes.
+**Posso definir a largura de várias colunas de uma só vez?**  
+Sim, itere sobre as colunas desejadas e aplique `setViewColumnWidthPixel` individualmente ou usar operações em massa, se disponíveis em versões mais recentes.
 
-3. **Como lidar com exceções ao salvar arquivos com Aspose.Cells?**
-   - Envolva sua operação de salvamento em um bloco try-catch para gerenciar IOExceptions de forma eficaz.
+**Como lidar com exceções ao salvar arquivos com Aspose.Cells?**  
+Envolva sua operação de salvamento em um bloco try-catch para gerenciar IOExceptions de forma eficaz.
 
-4. **Qual é a largura máxima de coluna que posso definir usando pixels?**
-   - Não há limite explícito, mas mantenha a legibilidade e evite problemas de desempenho com larguras muito grandes.
+**Qual é a largura máxima de coluna que posso definir usando pixels?**  
+Não há limite explícito, mas mantenha a legibilidade e evite problemas de desempenho com larguras muito grandes.
 
-5. **Posso usar o Aspose.Cells para Java em aplicativos web?**
-   - Sim, integre o Aspose.Cells à sua lógica do lado do servidor para processar arquivos do Excel dentro de um contexto de aplicativo web.
+**Posso usar o Aspose.Cells para Java em aplicativos web?**  
+Sim, integre o Aspose.Cells à sua lógica do lado do servidor para processar arquivos do Excel dentro de um contexto de aplicativo web.
 
 ## Recursos
 - [Documentação do Aspose.Cells](https://reference.aspose.com/cells/java/)

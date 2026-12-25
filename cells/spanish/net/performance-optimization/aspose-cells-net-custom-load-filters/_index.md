@@ -179,20 +179,20 @@ Próximos pasos:
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Cells?**  
-   Aspose.Cells es una biblioteca que permite a los desarrolladores crear, manipular y convertir archivos Excel mediante programación en aplicaciones .NET.
+**¿Qué es Aspose.Cells?**  
+Aspose.Cells es una biblioteca que permite a los desarrolladores crear, manipular y convertir archivos Excel mediante programación en aplicaciones .NET.
 
-2. **¿Cómo puedo aplicar filtros personalizados a un libro de trabajo completo?**  
-   Utilice el `LoadOptions` clase con tu definida `CustomLoadFilter`.
+**¿Cómo puedo aplicar filtros personalizados a un libro de trabajo completo?**  
+Utilice el `LoadOptions` clase con tu definida `CustomLoadFilter`.
 
-3. **¿Puedo excluir otros componentes como la validación de datos de la carga?**  
-   Sí, mediante ajustes `LoadDataFilterOptions` en su lógica de filtro personalizada.
+**¿Puedo excluir otros componentes como la validación de datos de la carga?**  
+Sí, mediante ajustes `LoadDataFilterOptions` en su lógica de filtro personalizada.
 
-4. **¿Cuáles son algunos problemas comunes al representar hojas de Excel como imágenes?**  
-   Asegúrese de que existan directorios y gestione cualquier excepción durante el proceso de renderizado para solucionar problemas de manera eficiente.
+**¿Cuáles son algunos problemas comunes al representar hojas de Excel como imágenes?**  
+Asegúrese de que existan directorios y gestione cualquier excepción durante el proceso de renderizado para solucionar problemas de manera eficiente.
 
-5. **¿Cómo puedo optimizar aún más el tiempo de carga del libro de trabajo?**  
-   Utilice filtros de carga personalizados de forma estratégica y administre los recursos de memoria con diligencia.
+**¿Cómo puedo optimizar aún más el tiempo de carga del libro de trabajo?**  
+Utilice filtros de carga personalizados de forma estratégica y administre los recursos de memoria con diligencia.
 
 ## Recursos
 

@@ -170,16 +170,21 @@ public class FeatureLockSpecificCells {
 Java에서 데이터 처리 역량을 강화하기 위해 Aspose.Cells 라이브러리의 추가 기능을 살펴보세요.
 
 ## FAQ 섹션
-1. **Java용 Aspose.Cells란 무엇인가요?**
-   - Java를 사용하여 Excel 파일을 프로그래밍 방식으로 만들고 조작할 수 있는 강력한 라이브러리입니다.
-2. **시트의 모든 셀 잠금을 해제하려면 어떻게 해야 하나요?**
-   - 열 또는 행을 반복하여 적용합니다. `style.setLocked(false)` 각자에게.
-3. **개별 셀 대신 특정 셀 범위만 잠글 수 있나요?**
-   - 네, 단일 셀을 잠그는 것과 비슷하게 범위에 접근하고 스타일을 설정하면 됩니다.
-4. **Aspose.Cells Java 라이브러리에 대한 문서는 어디에서 찾을 수 있나요?**
-   - 방문하다 [Aspose Cells 문서](https://reference.aspose.com/cells/java/).
-5. **Aspose.Cells를 사용하여 대용량 Excel 파일을 효율적으로 처리하려면 어떻게 해야 하나요?**
-   - 더 이상 필요하지 않은 통합 문서 개체를 삭제하는 등의 메모리 관리 기술을 사용합니다.
+
+**Java용 Aspose.Cells란 무엇인가요?**  
+Java를 사용하여 Excel 파일을 프로그래밍 방식으로 만들고 조작할 수 있는 강력한 라이브러리입니다.
+
+**시트의 모든 셀 잠금을 해제하려면 어떻게 해야 하나요?**  
+열 또는 행을 반복하여 적용합니다. `style.setLocked(false)` 각자에게.
+
+**개별 셀 대신 특정 셀 범위만 잠글 수 있나요?**  
+네, 단일 셀을 잠그는 것과 비슷하게 범위에 접근하고 스타일을 설정하면 됩니다.
+
+**Aspose.Cells Java 라이브러리에 대한 문서는 어디에서 찾을 수 있나요?**  
+방문하다 [Aspose Cells 문서](https://reference.aspose.com/cells/java/).
+
+**Aspose.Cells를 사용하여 대용량 Excel 파일을 효율적으로 처리하려면 어떻게 해야 하나요?**  
+더 이상 필요하지 않은 통합 문서 개체를 삭제하는 등의 메모리 관리 기술을 사용합니다.
 
 ## 자원
 - **선적 서류 비치**: [Aspose Cells Java 참조](https://reference.aspose.com/cells/java/)

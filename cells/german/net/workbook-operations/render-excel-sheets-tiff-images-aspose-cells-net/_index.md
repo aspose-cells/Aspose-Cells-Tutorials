@@ -167,16 +167,21 @@ In dieser Anleitung haben Sie gelernt, wie Sie mit Aspose.Cells für .NET Excel-
 Bereit, tiefer einzutauchen? Versuchen Sie noch heute, die Lösung in Ihren Projekten zu implementieren!
 
 ## FAQ-Bereich
-1. **Wie gehe ich mit mehreren Blättern um?**
-   - Iterieren über `book.Worksheets` Sammlung, um auf jedes Blatt einzeln zuzugreifen.
-2. **Kann ich nur bestimmte Zellen in ein Bild rendern?**
-   - Ja, indem Sie einen Bereich innerhalb des Arbeitsblatts angeben mit `SheetRender` Optionen.
-3. **Ist Aspose.Cells für die kommerzielle Nutzung kostenlos?**
-   - Eine Testlizenz ist verfügbar. Für Produktionsumgebungen benötigen Sie jedoch eine kostenpflichtige Lizenz.
-4. **Welche Alternativen gibt es zur TIFF-Komprimierung?**
-   - Ziehen Sie je nach Bedarf andere von Aspose unterstützte Formate wie PNG oder JPEG in Betracht.
-5. **Wie behebe ich Rendering-Fehler?**
-   - Überprüfen Sie die Fehlermeldungen sorgfältig und stellen Sie sicher, dass alle Pfade und Indizes korrekt sind. [Aspose-Dokumentation](https://reference.aspose.com/cells/net/) für Tipps zur Fehlerbehebung.
+
+**Wie gehe ich mit mehreren Blättern um?**  
+Iterieren über `book.Worksheets` Sammlung, um auf jedes Blatt einzeln zuzugreifen.
+
+**Kann ich nur bestimmte Zellen in ein Bild rendern?**  
+Ja, indem Sie einen Bereich innerhalb des Arbeitsblatts angeben mit `SheetRender` Optionen.
+
+**Ist Aspose.Cells für die kommerzielle Nutzung kostenlos?**  
+Eine Testlizenz ist verfügbar. Für Produktionsumgebungen benötigen Sie jedoch eine kostenpflichtige Lizenz.
+
+**Welche Alternativen gibt es zur TIFF-Komprimierung?**  
+Ziehen Sie je nach Bedarf andere von Aspose unterstützte Formate wie PNG oder JPEG in Betracht.
+
+**Wie behebe ich Rendering-Fehler?**  
+Überprüfen Sie die Fehlermeldungen sorgfältig und stellen Sie sicher, dass alle Pfade und Indizes korrekt sind. [Aspose-Dokumentation](https://reference.aspose.com/cells/net/) für Tipps zur Fehlerbehebung.
 
 ## Ressourcen
 - **Dokumentation**: Entdecken Sie umfassende Anleitungen unter [Aspose.Cells-Dokumentation](https://docs.aspose.com/cells/net/).

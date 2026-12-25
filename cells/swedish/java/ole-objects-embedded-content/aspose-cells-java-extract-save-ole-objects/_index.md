@@ -171,16 +171,20 @@ Genom att följa den här guiden kan du effektivt extrahera och spara OLE-objekt
 
 ## FAQ-sektion
 
-1. **Hur hanterar jag OLE-objektformat som inte stöds?**
-   - Använd ett standardformat (som JPG) för okända objekt.
-2. **Kan jag extrahera OLE-objekt från flera ark?**
-   - Ja, iterera över varje kalkylblad i arbetsboken och upprepa extraheringsprocessen.
-3. **Vad händer om ett OLE-objekt inte sparas korrekt?**
-   - Kontrollera filbehörigheterna och se till att sökvägarna till utdatakatalogen är korrekta.
-4. **Stöder Aspose.Cells alla Excel-versioner?**
-   - Aspose.Cells stöder ett brett utbud av Excel-format, inklusive äldre format som XLS.
-5. **Hur optimerar jag prestandan när jag hanterar stora filer?**
-   - Överväg att bearbeta i bitar eller använda filströmningstekniker för att hantera minnesanvändningen effektivt.
+**Hur hanterar jag OLE-objektformat som inte stöds?**  
+Använd ett standardformat (som JPG) för okända objekt.
+
+**Kan jag extrahera OLE-objekt från flera ark?**  
+Ja, iterera över varje kalkylblad i arbetsboken och upprepa extraheringsprocessen.
+
+**Vad händer om ett OLE-objekt inte sparas korrekt?**  
+Kontrollera filbehörigheterna och se till att sökvägarna till utdatakatalogen är korrekta.
+
+**Stöder Aspose.Cells alla Excel-versioner?**  
+Aspose.Cells stöder ett brett utbud av Excel-format, inklusive äldre format som XLS.
+
+**Hur optimerar jag prestandan när jag hanterar stora filer?**  
+Överväg att bearbeta i bitar eller använda filströmningstekniker för att hantera minnesanvändningen effektivt.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/cells/java/)

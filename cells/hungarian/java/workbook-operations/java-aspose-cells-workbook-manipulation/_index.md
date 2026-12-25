@@ -163,16 +163,21 @@ Most már elsajátítottad az Aspose.Cells for Java alapvető funkcióit, a munk
 Készen állsz a mélyebb elmélyülésre? Próbáld meg ezeket a funkciókat beépíteni a következő projektedbe!
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells Java-hoz?**
-   - Egy olyan könyvtár, amely átfogó lehetőségeket biztosít az Excel-fájlok Java-alkalmazásokban való használatához.
-2. **Hogyan telepíthetem az Aspose.Cells-t Maven használatával?**
-   - Adja hozzá a fent megadott függőségi kódrészletet a `pom.xml`.
-3. **Ingyenesen használhatom az Aspose.Cells-t?**
-   - Ingyenes próbaverzióval kezdheted, majd ideiglenes licencet szerezhetsz a hosszabbított kiértékeléshez.
-4. **Milyen fájlformátumokat támogat az Aspose.Cells?**
-   - Számos Excel formátumot támogat, beleértve a `.xls`, `.xlsx`, és még sok más.
-5. **Hogyan tudom szétválasztani a sorokat az Aspose.Cells-ben?**
-   - Használd a `ungroupRows(int firstRow, int totalRows)` módszer a `Cells` objektum.
+
+**Mi az Aspose.Cells Java-hoz?**  
+Egy olyan könyvtár, amely átfogó lehetőségeket biztosít az Excel-fájlok Java-alkalmazásokban való használatához.
+
+**Hogyan telepíthetem az Aspose.Cells-t Maven használatával?**  
+Adja hozzá a fent megadott függőségi kódrészletet a `pom.xml`.
+
+**Ingyenesen használhatom az Aspose.Cells-t?**  
+Ingyenes próbaverzióval kezdheted, majd ideiglenes licencet szerezhetsz a hosszabbított kiértékeléshez.
+
+**Milyen fájlformátumokat támogat az Aspose.Cells?**  
+Számos Excel formátumot támogat, beleértve a `.xls`, `.xlsx`, és még sok más.
+
+**Hogyan tudom szétválasztani a sorokat az Aspose.Cells-ben?**  
+Használd a `ungroupRows(int firstRow, int totalRows)` módszer a `Cells` objektum.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

@@ -211,20 +211,20 @@ Seguindo este guia, você aprendeu a abrir, acessar, classificar e salvar arquiv
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.Cells para .NET?**
-   - É uma biblioteca poderosa que permite manipulação programática de arquivos do Excel, oferecendo recursos como leitura, escrita, edição e conversão entre diferentes formatos.
+**O que é Aspose.Cells para .NET?**  
+É uma biblioteca poderosa que permite manipulação programática de arquivos do Excel, oferecendo recursos como leitura, escrita, edição e conversão entre diferentes formatos.
 
-2. **Como instalo o Aspose.Cells no meu projeto?**
-   - Use o Gerenciador de Pacotes NuGet ou o .NET CLI para adicioná-lo, conforme descrito anteriormente.
+**Como instalo o Aspose.Cells no meu projeto?**  
+Use o Gerenciador de Pacotes NuGet ou o .NET CLI para adicioná-lo, conforme descrito anteriormente.
 
-3. **Posso usar o Aspose.Cells para fins comerciais?**
-   - Sim, mas você precisa comprar uma licença para uso comercial. Você pode adquirir uma avaliação gratuita ou uma licença temporária para avaliar seus recursos.
+**Posso usar o Aspose.Cells para fins comerciais?**  
+Sim, mas você precisa comprar uma licença para uso comercial. Você pode adquirir uma avaliação gratuita ou uma licença temporária para avaliar seus recursos.
 
-4. **O Aspose.Cells é compatível com todas as versões do Excel?**
-   - O Aspose.Cells suporta uma ampla variedade de formatos do Excel, incluindo XLSX, XLS e CSV, entre outros.
+**O Aspose.Cells é compatível com todas as versões do Excel?**  
+O Aspose.Cells suporta uma ampla variedade de formatos do Excel, incluindo XLSX, XLS e CSV, entre outros.
 
-5. **O que devo fazer se tiver problemas de desempenho?**
-   - Revise seu código para uso eficiente de memória, considere otimizar a lógica de classificação ou consulte o [Documentação Aspose](https://reference.aspose.com/cells/net/) para melhores práticas.
+**O que devo fazer se tiver problemas de desempenho?**  
+Revise seu código para uso eficiente de memória, considere otimizar a lógica de classificação ou consulte o [Documentação Aspose](https://reference.aspose.com/cells/net/) para melhores práticas.
 
 ## Recursos
 

@@ -172,16 +172,20 @@ Jelajahi lebih banyak fitur Aspose.Cells dengan menyelami [dokumentáció](https
 
 ## GYIK szekció
 
-1. **Bagaimana cara memulai dengan Aspose.Cells untuk Java?**
-   - Mulailah dengan menyiapkan perpustakaan di proyek Anda menggunakan Maven atau Gradle, seperti yang ditunjukkan di atas.
-2. **Bisakah saya menerapkan beberapa gaya ke sel?**
-   - Ya, Anda dapat mengatur berbagai properti gaya di `Style` objek sebelum menerapkannya ke sel.
-3. **Apa yang harus saya lakukan jika buku kerja saya terlalu besar untuk memori?**
-   - Pertimbangkan untuk memproses data Anda dalam potongan yang lebih kecil atau mengoptimalkan penggunaan sumber daya sesuai pertimbangan kinerja yang diuraikan di atas.
-4. **Apakah ada cara untuk menguji fitur Aspose.Cells tanpa membeli lisensi?**
-   - Ideiglenes jogosítványt igényelhet a [Aspose weboldal](https://purchase.aspose.com/temporary-license/) untuk mengevaluasi kemampuan penuhnya.
-5. **Dapatkah saya mengintegrasikan Aspose.Cells dengan pustaka atau kerangka kerja Java lainnya?**
-   - Ya, ini dirancang untuk kompatibilitas dan dapat diintegrasikan ke berbagai aplikasi berbasis Java dengan mulus.
+**Bagaimana cara memulai dengan Aspose.Cells untuk Java?**  
+Mulailah dengan menyiapkan perpustakaan di proyek Anda menggunakan Maven atau Gradle, seperti yang ditunjukkan di atas.
+
+**Bisakah saya menerapkan beberapa gaya ke sel?**  
+Ya, Anda dapat mengatur berbagai properti gaya di `Style` objek sebelum menerapkannya ke sel.
+
+**Apa yang harus saya lakukan jika buku kerja saya terlalu besar untuk memori?**  
+Pertimbangkan untuk memproses data Anda dalam potongan yang lebih kecil atau mengoptimalkan penggunaan sumber daya sesuai pertimbangan kinerja yang diuraikan di atas.
+
+**Apakah ada cara untuk menguji fitur Aspose.Cells tanpa membeli lisensi?**  
+Ideiglenes jogosítványt igényelhet a [Aspose weboldal](https://purchase.aspose.com/temporary-license/) untuk mengevaluasi kemampuan penuhnya.
+
+**Dapatkah saya mengintegrasikan Aspose.Cells dengan pustaka atau kerangka kerja Java lainnya?**  
+Ya, ini dirancang untuk kompatibilitas dan dapat diintegrasikan ke berbagai aplikasi berbasis Java dengan mulus.
 
 ## Erőforrás
 - **Dokumentáció:** [Dokumentasi Java Aspose.Cells](https://reference.aspose.com/cells/java/)

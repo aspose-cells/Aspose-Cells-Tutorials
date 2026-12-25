@@ -187,20 +187,20 @@ Neste tutorial, abordamos como carregar uma pasta de trabalho do Excel, acessar 
 
 ## Seção de perguntas frequentes
 
-1. **O que é um projeto VBA?**
-   - Um projeto VBA é uma coleção de macros, módulos e procedimentos usados para automatizar tarefas em arquivos do Excel.
+**O que é um projeto VBA?**  
+Um projeto VBA é uma coleção de macros, módulos e procedimentos usados para automatizar tarefas em arquivos do Excel.
 
-2. **Como posso proteger minha pasta de trabalho sem o Aspose.Cells?**
-   - Embora existam recursos de proteção nativos, o Aspose.Cells oferece controle avançado sobre as configurações de segurança.
+**Como posso proteger minha pasta de trabalho sem o Aspose.Cells?**  
+Embora existam recursos de proteção nativos, o Aspose.Cells oferece controle avançado sobre as configurações de segurança.
 
-3. **Posso usar o Aspose.Cells para Java com outros formatos de planilha?**
-   - Sim, o Aspose.Cells suporta vários formatos, incluindo XLS, XLSX e mais.
+**Posso usar o Aspose.Cells para Java com outros formatos de planilha?**  
+Sim, o Aspose.Cells suporta vários formatos, incluindo XLS, XLSX e mais.
 
-4. **Quais são os benefícios de usar uma licença temporária para o Aspose.Cells?**
-   - Uma licença temporária permite que você explore todos os recursos sem limitações durante a avaliação.
+**Quais são os benefícios de usar uma licença temporária para o Aspose.Cells?**  
+Uma licença temporária permite que você explore todos os recursos sem limitações durante a avaliação.
 
-5. **Onde posso encontrar suporte adicional, se necessário?**
-   - Visite o [Fórum Aspose.Cells](https://forum.aspose.com/c/cells/9) para apoio comunitário e oficial.
+**Onde posso encontrar suporte adicional, se necessário?**  
+Visite o [Fórum Aspose.Cells](https://forum.aspose.com/c/cells/9) para apoio comunitário e oficial.
 
 ## Recursos
 - **Documentação**: [Documentação Java do Aspose.Cells](https://docs.aspose.com/cells/java/)

@@ -120,16 +120,21 @@ Az Aspose.Cells for .NET segítségével elsajátíthatja a munkafüzetek kezel�
 Merülj el az Aspose.Cells haladó funkcióiban, hogy tovább fejleszd Excel automatizálási készségeidet.
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells elsődleges felhasználási esete .NET-ben?**
-   - Az Excel-fájlok feldolgozási feladatainak, például a munkafüzetek megnyitásának, szerkesztésének és mentésének programozott automatizálása.
-2. **Megnyithatok jelszóval védett Excel fájlokat az Aspose.Cells segítségével?**
-   - Igen, a szükséges hitelesítő adatok megadásával.
-3. **Hogyan javítja a fájlfolyam használata a munkafüzetek kezelését .NET-ben?**
-   - Hatékony erőforrás-gazdálkodást és az erőforrások felszabadításának ellenőrzését biztosítja.
-4. **Mit tegyek, ha az alkalmazásom összeomlik nagyméretű Excel fájlok mentésekor?**
-   - Optimalizálja a memóriahasználatot, dolgozza fel az adatokat fokozatosan, vagy növelje a rendszer erőforrásait.
-5. **Lehetséges az Aspose.Cells integrálása más .NET könyvtárakkal?**
-   - Igen, a különféle .NET keretrendszerekkel és könyvtárakkal való zökkenőmentes integráció javítja a funkcionalitást.
+
+**Mi az Aspose.Cells elsődleges felhasználási esete .NET-ben?**  
+Az Excel-fájlok feldolgozási feladatainak, például a munkafüzetek megnyitásának, szerkesztésének és mentésének programozott automatizálása.
+
+**Megnyithatok jelszóval védett Excel fájlokat az Aspose.Cells segítségével?**  
+Igen, a szükséges hitelesítő adatok megadásával.
+
+**Hogyan javítja a fájlfolyam használata a munkafüzetek kezelését .NET-ben?**  
+Hatékony erőforrás-gazdálkodást és az erőforrások felszabadításának ellenőrzését biztosítja.
+
+**Mit tegyek, ha az alkalmazásom összeomlik nagyméretű Excel fájlok mentésekor?**  
+Optimalizálja a memóriahasználatot, dolgozza fel az adatokat fokozatosan, vagy növelje a rendszer erőforrásait.
+
+**Lehetséges az Aspose.Cells integrálása más .NET könyvtárakkal?**  
+Igen, a különféle .NET keretrendszerekkel és könyvtárakkal való zökkenőmentes integráció javítja a funkcionalitást.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

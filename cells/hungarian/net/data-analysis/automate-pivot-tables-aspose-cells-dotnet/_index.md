@@ -117,16 +117,21 @@ Most már megtanultad, hogyan tölthetsz be, módosíthatsz és menthetsz Excel-
 Fedezzen fel további funkciókat, például diagramok létrehozását vagy stílusok programozott alkalmazását az Aspose.Cells segítségével!
 
 ## GYIK szekció
-1. **Hogyan kezeljem a kivételeket egy munkafüzet betöltésekor?**
-   - A try-catch blokkok segítségével kezelheti a lehetséges fájlhozzáférési problémákat vagy az érvénytelen elérési utakat.
-2. **Módosíthatok több kimutatástáblát egy munkafüzetben?**
-   - Igen, ismételje meg a `PivotTables` gyűjteményt, és szükség szerint alkalmazza a módosításokat.
-3. **Milyen bevált gyakorlatok vannak az Aspose.Cells használatára nagyméretű Excel-fájlokkal?**
-   - Fontolja meg a folyamatos átviteli módszerek használatát a memóriahasználat csökkentése és a teljesítmény javítása érdekében.
-4. **Lehetséges programozottan új pivot táblákat hozzáadni?**
-   - Feltétlenül! Használd a `Worksheet.PivotTables.Add` módszer újak létrehozására.
-5. **Hogyan alkalmazhatok feltételes formázást a pivot táblázat celláira?**
-   - Használja az Aspose.Cells kiterjedt API-ját az Excel-tartalom igény szerinti formázásához és stílusának beállításához.
+
+**Hogyan kezeljem a kivételeket egy munkafüzet betöltésekor?**  
+A try-catch blokkok segítségével kezelheti a lehetséges fájlhozzáférési problémákat vagy az érvénytelen elérési utakat.
+
+**Módosíthatok több kimutatástáblát egy munkafüzetben?**  
+Igen, ismételje meg a `PivotTables` gyűjteményt, és szükség szerint alkalmazza a módosításokat.
+
+**Milyen bevált gyakorlatok vannak az Aspose.Cells használatára nagyméretű Excel-fájlokkal?**  
+Fontolja meg a folyamatos átviteli módszerek használatát a memóriahasználat csökkentése és a teljesítmény javítása érdekében.
+
+**Lehetséges programozottan új pivot táblákat hozzáadni?**  
+Feltétlenül! Használd a `Worksheet.PivotTables.Add` módszer újak létrehozására.
+
+**Hogyan alkalmazhatok feltételes formázást a pivot táblázat celláira?**  
+Használja az Aspose.Cells kiterjedt API-ját az Excel-tartalom igény szerinti formázásához és stílusának beállításához.
 
 ## Erőforrás
 - [Aspose.Cells .NET dokumentáció](https://reference.aspose.com/cells/net/)

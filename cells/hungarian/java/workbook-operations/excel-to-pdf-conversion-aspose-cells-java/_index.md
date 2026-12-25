@@ -129,16 +129,22 @@ Egyéni megvalósítás `IStreamProvider` Az Aspose.Cells for Java hatékony mó
 - Fedezze fel az Aspose.Cells további funkcióit a fejlettebb dokumentumkezelési lehetőségekért.
 Készen áll a megvalósításra? További útmutatásért és támogatásért merítse el figyelmét az alábbi forrásainkból!
 ## GYIK szekció
-1. **Mire használják az Aspose.Cells for Java-t?**
-   - Ez egy olyan könyvtár, amely lehetővé teszi az Excel fájlok kezelését, beleértve a PDF-be konvertálást egyéni erőforrás-kezeléssel.
-2. **Hogyan kezeljem a nagy képeket az Excel-ből PDF-be konvertálás során?**
-   - Optimalizálja a képek méretét beágyazás előtt a következővel: `IStreamProvider`.
-3. **Használhatom az Aspose.Cells-t anélkül, hogy azonnal licencet vásárolnék?**
-   - Igen, ingyenes próbaverzióval is elkezdheted a funkcióinak kiértékelését.
-4. **Milyen gyakori problémák merülnek fel Excel fájlok PDF-be konvertálásakor?**
-   - Az erőforrás-gazdálkodás hiánya, a helytelen fájlelérési utak és a nem elegendő memória-allokáció gyakori buktatók.
-5. **Hogyan integrálhatom az Aspose.Cells-t a meglévő Java projektjeimbe?**
-   - Használj Mavent vagy Gradle-t a függőségek kezelésére a beállítási részben leírtak szerint.
+
+**Mire használják az Aspose.Cells for Java-t?**  
+Ez egy olyan könyvtár, amely lehetővé teszi az Excel fájlok kezelését, beleértve a PDF-be konvertálást egyéni erőforrás-kezeléssel.
+
+**Hogyan kezeljem a nagy képeket az Excel-ből PDF-be konvertálás során?**  
+Optimalizálja a képek méretét beágyazás előtt a következővel: `IStreamProvider`.
+
+**Használhatom az Aspose.Cells-t anélkül, hogy azonnal licencet vásárolnék?**  
+Igen, ingyenes próbaverzióval is elkezdheted a funkcióinak kiértékelését.
+
+**Milyen gyakori problémák merülnek fel Excel fájlok PDF-be konvertálásakor?**  
+Az erőforrás-gazdálkodás hiánya, a helytelen fájlelérési utak és a nem elegendő memória-allokáció gyakori buktatók.
+
+**Hogyan integrálhatom az Aspose.Cells-t a meglévő Java projektjeimbe?**  
+Használj Mavent vagy Gradle-t a függőségek kezelésére a beállítási részben leírtak szerint.
+
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)
 - **Letöltés:** [Aspose.Cells kiadások](https://releases.aspose.com/cells/java/)

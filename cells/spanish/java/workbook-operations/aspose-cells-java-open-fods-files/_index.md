@@ -142,16 +142,21 @@ Ha aprendido a configurar y usar Aspose.Cells para Java para abrir archivos FODS
 ¿Listo para empezar? Implementa estos pasos en tu proyecto y descubre cómo Aspose.Cells mejora tus capacidades de procesamiento de datos.
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es un archivo FODS y por qué utilizar Aspose.Cells para Java para abrirlo?**
-   - Un archivo FODS es un formato utilizado para almacenar datos estructurados. Aspose.Cells ofrece un sólido soporte para abrir estos archivos en Java.
-2. **¿Puedo procesar archivos FODS grandes de manera eficiente con Aspose.Cells?**
-   - Sí, siguiendo las mejores prácticas para la gestión de memoria y opciones de carga eficientes.
-3. **¿Necesito comprar Aspose.Cells para usarlo durante un período de prueba?**
-   - No, puedes descargar una prueba gratuita desde el sitio web de Aspose.
-4. **¿Cómo manejo los errores al abrir archivos FODS?**
-   - Verifique las rutas de sus archivos y asegúrese de que está utilizando versiones de biblioteca compatibles.
-5. **¿Qué otras características ofrece Aspose.Cells para los desarrolladores de Java?**
-   - Además de abrir archivos, admite la manipulación de datos, la conversión a varios formatos y mucho más.
+
+**¿Qué es un archivo FODS y por qué utilizar Aspose.Cells para Java para abrirlo?**  
+Un archivo FODS es un formato utilizado para almacenar datos estructurados. Aspose.Cells ofrece un sólido soporte para abrir estos archivos en Java.
+
+**¿Puedo procesar archivos FODS grandes de manera eficiente con Aspose.Cells?**  
+Sí, siguiendo las mejores prácticas para la gestión de memoria y opciones de carga eficientes.
+
+**¿Necesito comprar Aspose.Cells para usarlo durante un período de prueba?**  
+No, puedes descargar una prueba gratuita desde el sitio web de Aspose.
+
+**¿Cómo manejo los errores al abrir archivos FODS?**  
+Verifique las rutas de sus archivos y asegúrese de que está utilizando versiones de biblioteca compatibles.
+
+**¿Qué otras características ofrece Aspose.Cells para los desarrolladores de Java?**  
+Además de abrir archivos, admite la manipulación de datos, la conversión a varios formatos y mucho más.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/cells/java/)

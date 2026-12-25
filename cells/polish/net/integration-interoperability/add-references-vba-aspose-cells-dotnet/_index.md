@@ -117,16 +117,21 @@ tym samouczku dowiedziałeś się, jak dodawać zarejestrowane odwołania do pro
 **Wezwanie do działania**:Wdróż te kroki w swoim projekcie już dziś!
 
 ## Sekcja FAQ
-1. **Jaka jest główna korzyść ze stosowania Aspose.Cells dla .NET?**
-   - Upraszcza złożone zadania, takie jak dodawanie odwołań do projektów VBA, i zwiększa możliwości automatyzacji.
-2. **Czy mogę używać Aspose.Cells za darmo?**
-   - Tak, możesz zacząć od bezpłatnego okresu próbnego. Aby uzyskać rozszerzone funkcje, rozważ nabycie licencji tymczasowej lub stałej.
-3. **Jakie są najczęstsze problemy przy dodawaniu zarejestrowanych odniesień?**
-   - Częstym problemem są nieprawidłowe ścieżki do bibliotek DLL lub TLB i niezgodne identyfikatory GUID.
-4. **jaki sposób Aspose.Cells dla .NET usprawnia automatyzację programu Excel?**
-   - Dostarcza solidnych narzędzi do integrowania zewnętrznych bibliotek, automatyzowania zadań i wydajnej obsługi złożonych danych.
-5. **Gdzie mogę znaleźć więcej materiałów na temat Aspose.Cells?**
-   - Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/cells/net/) lub przejrzyj dodatkowe pliki do pobrania i fora pomocy.
+
+**Jaka jest główna korzyść ze stosowania Aspose.Cells dla .NET?**  
+Upraszcza złożone zadania, takie jak dodawanie odwołań do projektów VBA, i zwiększa możliwości automatyzacji.
+
+**Czy mogę używać Aspose.Cells za darmo?**  
+Tak, możesz zacząć od bezpłatnego okresu próbnego. Aby uzyskać rozszerzone funkcje, rozważ nabycie licencji tymczasowej lub stałej.
+
+**Jakie są najczęstsze problemy przy dodawaniu zarejestrowanych odniesień?**  
+Częstym problemem są nieprawidłowe ścieżki do bibliotek DLL lub TLB i niezgodne identyfikatory GUID.
+
+**jaki sposób Aspose.Cells dla .NET usprawnia automatyzację programu Excel?**  
+Dostarcza solidnych narzędzi do integrowania zewnętrznych bibliotek, automatyzowania zadań i wydajnej obsługi złożonych danych.
+
+**Gdzie mogę znaleźć więcej materiałów na temat Aspose.Cells?**  
+Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/cells/net/) lub przejrzyj dodatkowe pliki do pobrania i fora pomocy.
 
 ## Zasoby
 - Dokumentacja: [Aspose.Cells dla .NET Dokumentacja](https://reference.aspose.com/cells/net/)

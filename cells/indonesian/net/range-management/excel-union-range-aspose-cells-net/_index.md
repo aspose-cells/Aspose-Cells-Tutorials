@@ -181,20 +181,20 @@ Dalam tutorial ini, kami telah membahas pembuatan dan penggunaan rentang gabunga
 
 ## GYIK szekció
 
-1. **Apa itu rentang gabungan di Excel?**
-   - Rentang gabungan memungkinkan Anda memperlakukan beberapa rentang sel yang tidak bersebelahan sebagai satu, menyederhanakan tugas manipulasi data di berbagai kolom.
+**Apa itu rentang gabungan di Excel?**  
+Rentang gabungan memungkinkan Anda memperlakukan beberapa rentang sel yang tidak bersebelahan sebagai satu, menyederhanakan tugas manipulasi data di berbagai kolom.
 
-2. **Hogyan telepíthetem az Aspose.Cells for .NET-et?**
-   - Gunakan perintah instalasi yang disediakan melalui .NET CLI atau Konsol Manajer Paket NuGet.
+**Hogyan telepíthetem az Aspose.Cells for .NET-et?**  
+Gunakan perintah instalasi yang disediakan melalui .NET CLI atau Konsol Manajer Paket NuGet.
 
-3. **Bisakah saya menggunakan Aspose.Cells dengan kumpulan data besar?**
-   - Ya, tetapi pertimbangkan pemrosesan dalam potongan-potongan untuk mengelola penggunaan memori secara efektif.
+**Bisakah saya menggunakan Aspose.Cells dengan kumpulan data besar?**  
+Ya, tetapi pertimbangkan pemrosesan dalam potongan-potongan untuk mengelola penggunaan memori secara efektif.
 
-4. **Bagaimana jika rentang serikat saya mencakup beberapa lembar?**
-   - Saat ini, rentang gabungan terbatas pada sel-sel dalam lembar kerja yang sama. Untuk operasi multi-lembar, pertimbangkan strategi alternatif atau metode manual.
+**Bagaimana jika rentang serikat saya mencakup beberapa lembar?**  
+Saat ini, rentang gabungan terbatas pada sel-sel dalam lembar kerja yang sama. Untuk operasi multi-lembar, pertimbangkan strategi alternatif atau metode manual.
 
-5. **Apakah ada batasan jumlah rentang yang dapat saya sertakan dalam suatu gabungan?**
-   - Walaupun Aspose.Cells tidak secara eksplisit membatasi jumlah rentang, kinerja dapat menurun jika terdapat terlalu banyak gabungan yang besar dan rumit.
+**Apakah ada batasan jumlah rentang yang dapat saya sertakan dalam suatu gabungan?**  
+Walaupun Aspose.Cells tidak secara eksplisit membatasi jumlah rentang, kinerja dapat menurun jika terdapat terlalu banyak gabungan yang besar dan rumit.
 
 ## Erőforrás
 

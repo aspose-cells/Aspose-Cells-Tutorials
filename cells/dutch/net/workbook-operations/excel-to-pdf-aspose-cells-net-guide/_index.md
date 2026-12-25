@@ -148,16 +148,21 @@ U hebt nu geleerd hoe u het maken en converteren van Excel-werkmappen naar PDF's
 Ontdek geavanceerde functies zoals celstyling of gegevenstypebeheer in Aspose.Cells om uw projecten verder te verrijken.
 
 ## FAQ-sectie
-1. **Hoe ga ik om met uitzonderingen in Aspose.Cells?**
-   - Gebruik try-catch-blokken rond bewerkingen die een probleem kunnen opleveren `CellsException`, zoals het opslaan van bestanden.
-2. **Kan ik een taak in Aspose.Cells onderbreken?**
-   - Ja, met de functie InterruptMonitor kunt u langlopende taken effectief beheren.
-3. **Wat zijn veelvoorkomende problemen bij het converteren naar PDF?**
-   - Problemen kunnen onder andere zijn: onjuiste paden of onvoldoende rechten voor het schrijven naar bestanden.
-4. **Hoe kan ik de conversieprestaties verbeteren?**
-   - Optimaliseer werkmapgegevensstructuren en gebruik efficiënte threading-praktijken.
-5. **Is Aspose.Cells compatibel met alle .NET-omgevingen?**
-   - Ja, maar zorg ervoor dat uw omgeving de benodigde bibliotheken en afhankelijkheden ondersteunt.
+
+**Hoe ga ik om met uitzonderingen in Aspose.Cells?**  
+Gebruik try-catch-blokken rond bewerkingen die een probleem kunnen opleveren `CellsException`, zoals het opslaan van bestanden.
+
+**Kan ik een taak in Aspose.Cells onderbreken?**  
+Ja, met de functie InterruptMonitor kunt u langlopende taken effectief beheren.
+
+**Wat zijn veelvoorkomende problemen bij het converteren naar PDF?**  
+Problemen kunnen onder andere zijn: onjuiste paden of onvoldoende rechten voor het schrijven naar bestanden.
+
+**Hoe kan ik de conversieprestaties verbeteren?**  
+Optimaliseer werkmapgegevensstructuren en gebruik efficiënte threading-praktijken.
+
+**Is Aspose.Cells compatibel met alle .NET-omgevingen?**  
+Ja, maar zorg ervoor dat uw omgeving de benodigde bibliotheken en afhankelijkheden ondersteunt.
 
 ## Bronnen
 - [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/)

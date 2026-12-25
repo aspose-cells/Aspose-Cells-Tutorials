@@ -159,16 +159,21 @@ Chúng tôi đã đề cập đến cách tạo, lưu và tùy chỉnh sổ làm
 Sẵn sàng triển khai chưa? Hãy nhận bản dùng thử miễn phí hoặc giấy phép tạm thời ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp
-1. **Cách tốt nhất để cài đặt Aspose.Cells for Java vào dự án của tôi là gì?**
-   - Sử dụng quản lý phụ thuộc Maven hoặc Gradle như đã trình bày trước đó.
-2. **Tôi có thể tùy chỉnh các thuộc tính bổ sung trong sổ làm việc bằng Aspose.Cells không?**
-   - Có, ngoài các thuộc tính tích hợp, bạn cũng có thể thiết lập các thuộc tính tài liệu tùy chỉnh.
-3. **Có giới hạn số lượng bảng tính tôi có thể tạo cùng một lúc không?**
-   - Không có giới hạn cố hữu nào; quản lý tài nguyên theo khả năng của hệ thống.
-4. **Làm thế nào để xử lý các tập dữ liệu lớn trong Aspose.Cells?**
-   - Tối ưu hóa việc quản lý bộ nhớ và cân nhắc sử dụng luồng để xử lý các tệp lớn.
-5. **Tôi có thể tìm thêm ví dụ nâng cao về cách sử dụng Aspose.Cells ở đâu?**
-   - Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/cells/java/) để có hướng dẫn và bài hướng dẫn toàn diện.
+
+**Cách tốt nhất để cài đặt Aspose.Cells for Java vào dự án của tôi là gì?**  
+Sử dụng quản lý phụ thuộc Maven hoặc Gradle như đã trình bày trước đó.
+
+**Tôi có thể tùy chỉnh các thuộc tính bổ sung trong sổ làm việc bằng Aspose.Cells không?**  
+Có, ngoài các thuộc tính tích hợp, bạn cũng có thể thiết lập các thuộc tính tài liệu tùy chỉnh.
+
+**Có giới hạn số lượng bảng tính tôi có thể tạo cùng một lúc không?**  
+Không có giới hạn cố hữu nào; quản lý tài nguyên theo khả năng của hệ thống.
+
+**Làm thế nào để xử lý các tập dữ liệu lớn trong Aspose.Cells?**  
+Tối ưu hóa việc quản lý bộ nhớ và cân nhắc sử dụng luồng để xử lý các tệp lớn.
+
+**Tôi có thể tìm thêm ví dụ nâng cao về cách sử dụng Aspose.Cells ở đâu?**  
+Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/cells/java/) để có hướng dẫn và bài hướng dẫn toàn diện.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu tham khảo Java Aspose.Cells](https://reference.aspose.com/cells/java/)

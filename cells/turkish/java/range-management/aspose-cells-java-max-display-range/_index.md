@@ -94,16 +94,22 @@ Java'da Aspose.Cells kullanarak bir çalışma sayfasının maksimum görüntül
 - Hücre biçimlendirme ve grafik oluşturma gibi ek özellikleri keşfedin.
 Bunu uygulamaya koymaya hazır mısınız? Çözümü bir sonraki projenizde uygulamaya çalışın!
 ## SSS Bölümü
-1. **Java için Aspose.Cells'de maksimum görüntüleme aralığı nedir?**
-   - Excel çalışma sayfasında tek bir ekranda veya sayfada görünen en büyük bitişik hücre bloğunu ifade eder.
-2. **Lisans olmadan Aspose.Cells'i kullanabilir miyim?**
-   - Evet, ancak değerlendirme süresince sınırlı işlevselliğe sahip olacak.
-3. **Büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**
-   - Bellek kullanımını etkili bir şekilde yönetmek için Aspose.Cells tarafından sağlanan akış seçeneklerini kullanın.
-4. **Görüntüleme aralıklarına erişirken karşılaşılan yaygın sorunlar nelerdir?**
-   - Hatalı dosya yolları veya yapılandırılmamış lisanslar hatalara yol açabilir.
-5. **Java için Aspose.Cells hakkında daha fazla bilgiyi nerede bulabilirim?**
-   - Ziyaret edin [Aspose Belgeleri](https://reference.aspose.com/cells/java/) ve web sitelerinde bulunan çeşitli kaynakları keşfedin.
+
+**Java için Aspose.Cells'de maksimum görüntüleme aralığı nedir?**  
+Excel çalışma sayfasında tek bir ekranda veya sayfada görünen en büyük bitişik hücre bloğunu ifade eder.
+
+**Lisans olmadan Aspose.Cells'i kullanabilir miyim?**  
+Evet, ancak değerlendirme süresince sınırlı işlevselliğe sahip olacak.
+
+**Büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**  
+Bellek kullanımını etkili bir şekilde yönetmek için Aspose.Cells tarafından sağlanan akış seçeneklerini kullanın.
+
+**Görüntüleme aralıklarına erişirken karşılaşılan yaygın sorunlar nelerdir?**  
+Hatalı dosya yolları veya yapılandırılmamış lisanslar hatalara yol açabilir.
+
+**Java için Aspose.Cells hakkında daha fazla bilgiyi nerede bulabilirim?**  
+Ziyaret edin [Aspose Belgeleri](https://reference.aspose.com/cells/java/) ve web sitelerinde bulunan çeşitli kaynakları keşfedin.
+
 ## Kaynaklar
 - **Belgeler:** [Aspose.Cells Java Referansı](https://reference.aspose.com/cells/java/)
 - **İndirmek:** [Aspose Sürümleri](https://releases.aspose.com/cells/java/)

@@ -127,20 +127,20 @@ Jangan lupa untuk mengunduh [ingyenes próba](https://releases.aspose.com/cells/
 
 ## GYIK szekció (H2)
 
-1. **T: Bagaimana cara menangani nilai null dalam array saya saat mengimpor?**
-   - A: Aspose.Cells akan membiarkan sel kosong jika nilai yang sesuai adalah `null`.
+**Bagaimana cara menangani nilai null dalam array saya saat mengimpor?**  
+Aspose.Cells akan membiarkan sel kosong jika nilai yang sesuai adalah `null`.
 
-2. **T: Dapatkah saya mengimpor array ke dalam lembar tertentu selain "Sheet1"?**
-   - A: Ya, buat atau akses lembar apa pun menggunakan `workbook.getWorksheets().add("SheetName")`.
+**Dapatkah saya mengimpor array ke dalam lembar tertentu selain "Sheet1"?**  
+Ya, buat atau akses lembar apa pun menggunakan `workbook.getWorksheets().add("SheetName")`.
 
-3. **T: Apa saja masalah umum saat mengimpor kumpulan data besar?**
-   - A: Konsumsi memori merupakan masalah yang sering terjadi; pastikan alokasi memori yang memadai untuk JVM Anda.
+**Apa saja masalah umum saat mengimpor kumpulan data besar?**  
+Konsumsi memori merupakan masalah yang sering terjadi; pastikan alokasi memori yang memadai untuk JVM Anda.
 
-4. **T: Apakah ada dukungan untuk tipe data non-string dalam array?**
-   - A: Ya, Aspose.Cells mendukung berbagai tipe data seperti bilangan bulat dan tanggal.
+**Apakah ada dukungan untuk tipe data non-string dalam array?**  
+Ya, Aspose.Cells mendukung berbagai tipe data seperti bilangan bulat dan tanggal.
 
-5. **T: Bagaimana cara memformat sel setelah mengimpor array?**
-   - V: Használja a `Style` objek untuk menerapkan pemformatan pasca-impor menggunakan `cells.get(rowIndex, colIndex).setStyle(style)`.
+**Bagaimana cara memformat sel setelah mengimpor array?**  
+Használja a `Style` objek untuk menerapkan pemformatan pasca-impor menggunakan `cells.get(rowIndex, colIndex).setStyle(style)`.
 
 ## Erőforrás
 - [Dokumentasi Java Aspose.Cells](https://reference.aspose.com/cells/java/)

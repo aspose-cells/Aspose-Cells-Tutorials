@@ -162,20 +162,21 @@ Most már megtanultad, hogyan adhatsz egyéni címkéket egy diagramsorozat adat
 Próbáld meg megvalósítani ezt a megoldást a projektjeidben, és kísérletezz különböző diagramtípusokkal és konfigurációkkal!
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells .NET-hez?**  
-   Ez egy olyan könyvtár, amely lehetővé teszi a fejlesztők számára, hogy programozottan dolgozzanak Excel-fájlokkal, olyan funkciókat kínálva, mint a táblázatok olvasása, írása és módosítása.
 
-2. **Hozzáadhatok címkéket az összes diagramtípushoz az Aspose.Cells-ben?**  
-   Igen, testreszabhatja az adatpontok címkéit különféle diagramtípusokban, beleértve a sáv-, vonal-, kör- és szóródási diagramokat.
+**Mi az Aspose.Cells .NET-hez?**  
+Ez egy olyan könyvtár, amely lehetővé teszi a fejlesztők számára, hogy programozottan dolgozzanak Excel-fájlokkal, olyan funkciókat kínálva, mint a táblázatok olvasása, írása és módosítása.
 
-3. **Hogyan kezelhetem a nagy adathalmazokat egyéni címkék hozzáadásakor?**  
-   Optimalizálja a teljesítményt az adatok hatékony feldolgozásával és az Aspose.Cells nagy fájlok kezelésére tervezett funkcióinak használatával.
+**Hozzáadhatok címkéket az összes diagramtípushoz az Aspose.Cells-ben?**  
+Igen, testreszabhatja az adatpontok címkéit különféle diagramtípusokban, beleértve a sáv-, vonal-, kör- és szóródási diagramokat.
 
-4. **Van-e korlátozás a hozzáadható egyéni címkék számára?**  
-   Nincsenek explicit korlátok, de figyelembe kell venni az Excel sor- és cellakorlátait, amikor kiterjedt adathalmazokkal dolgozik.
+**Hogyan kezelhetem a nagy adathalmazokat egyéni címkék hozzáadásakor?**  
+Optimalizálja a teljesítményt az adatok hatékony feldolgozásával és az Aspose.Cells nagy fájlok kezelésére tervezett funkcióinak használatával.
 
-5. **Módosíthatom a címke formázását az Aspose.Cells-ben?**  
-   Igen, az Aspose.Cells lehetőségeket kínál a címke betűtípusainak, színeinek és pozícióinak módosítására a stílusbeli igényeidnek megfelelően.
+**Van-e korlátozás a hozzáadható egyéni címkék számára?**  
+Nincsenek explicit korlátok, de figyelembe kell venni az Excel sor- és cellakorlátait, amikor kiterjedt adathalmazokkal dolgozik.
+
+**Módosíthatom a címke formázását az Aspose.Cells-ben?**  
+Igen, az Aspose.Cells lehetőségeket kínál a címke betűtípusainak, színeinek és pozícióinak módosítására a stílusbeli igényeidnek megfelelően.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/net/)

@@ -110,16 +110,21 @@ Sonraki adımlar? Aspose.Cells'in verileri düzenleme veya dosyaları farklı bi
 **Harekete Geçme Çağrısı:** Bu çözümü bugün projelerinize uygulayın!
 
 ## SSS Bölümü
-1. **Birden fazla çalışma sayfasından aynı anda nasıl resim çıkarabilirim?**
-   - Her çalışma sayfasını bir döngü kullanarak yineleyin ve çıkarım mantığını bulunan tüm resimlere uygulayın.
-2. **JPEG dışındaki görüntüleri de çıkarabilir miyim?**
-   - Evet, değiştir `ImageType` içinde `ImageOrPrintOptions` PNG veya BMP gibi formatlara.
-3. **Excel dosyamda hiçbir resim yoksa ne yapmalıyım?**
-   - Çalışma sayfasında gömülü resimler olduğundan emin olun; aksi takdirde, resim bulunmayan durumları ele alın.
-4. **Linux'ta Aspose.Cells'i nasıl kurarım?**
-   - .NET Core'u kullanarak benzer kurulum adımlarını izleyin ve Linux dağıtımınızla uyumluluğundan emin olun.
-5. **Geçici lisans ile satın alınan lisans arasındaki fark nedir?**
-   - Geçici lisans sınırlı bir süre test yapma olanağı sağlarken, satın alınan lisans tam erişim imkanı sunuyor.
+
+**Birden fazla çalışma sayfasından aynı anda nasıl resim çıkarabilirim?**  
+Her çalışma sayfasını bir döngü kullanarak yineleyin ve çıkarım mantığını bulunan tüm resimlere uygulayın.
+
+**JPEG dışındaki görüntüleri de çıkarabilir miyim?**  
+Evet, değiştir `ImageType` içinde `ImageOrPrintOptions` PNG veya BMP gibi formatlara.
+
+**Excel dosyamda hiçbir resim yoksa ne yapmalıyım?**  
+Çalışma sayfasında gömülü resimler olduğundan emin olun; aksi takdirde, resim bulunmayan durumları ele alın.
+
+**Linux'ta Aspose.Cells'i nasıl kurarım?**  
+.NET Core'u kullanarak benzer kurulum adımlarını izleyin ve Linux dağıtımınızla uyumluluğundan emin olun.
+
+**Geçici lisans ile satın alınan lisans arasındaki fark nedir?**  
+Geçici lisans sınırlı bir süre test yapma olanağı sağlarken, satın alınan lisans tam erişim imkanı sunuyor.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/)

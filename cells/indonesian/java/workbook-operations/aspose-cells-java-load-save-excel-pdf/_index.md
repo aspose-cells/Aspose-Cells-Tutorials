@@ -126,16 +126,21 @@ Dalam tutorial ini, Anda telah mempelajari cara memuat buku kerja Excel secara e
 Langkah selanjutnya termasuk mengeksplorasi fitur Aspose.Cells yang lebih canggih atau mengintegrasikan solusi ini ke dalam aplikasi yang lebih besar.
 
 ## GYIK szekció
-1. **Bagaimana jika saya menemui kesalahan 'file tidak ditemukan'?**
-   - Pastikan jalur file di `dataDir` és `outDir` telah diatur dengan benar.
-2. **Bagaimana cara menyimpan lembar tertentu sebagai PDF?**
-   - Használd `Workbook.save(String fileName, int[] sheetIndexes, PdfSaveOptions opts)` untuk menentukan indeks lembar.
-3. **Apakah ada cara untuk menerapkan filter selain mengecualikan grafik?**
-   - Igen, módosítsa a `LoadFilter` pilihan untuk mengecualikan atau menyertakan komponen buku kerja yang berbeda.
-4. **Dapatkah saya menggunakan Aspose.Cells untuk Java dalam proyek komersial?**
-   - Tentu saja! Anda dapat membeli lisensi yang sesuai dengan kebutuhan proyek Anda dari Aspose.
-5. **Hogyan kezeljem hatékonyan a nagy munkafüzeteket?**
-   - Pertimbangkan untuk menggunakan API streaming dan mengatur opsi muat yang sesuai untuk mengelola penggunaan memori secara efektif.
+
+**Bagaimana jika saya menemui kesalahan 'file tidak ditemukan'?**  
+Pastikan jalur file di `dataDir` és `outDir` telah diatur dengan benar.
+
+**Bagaimana cara menyimpan lembar tertentu sebagai PDF?**  
+Használd `Workbook.save(String fileName, int[] sheetIndexes, PdfSaveOptions opts)` untuk menentukan indeks lembar.
+
+**Apakah ada cara untuk menerapkan filter selain mengecualikan grafik?**  
+Igen, módosítsa a `LoadFilter` pilihan untuk mengecualikan atau menyertakan komponen buku kerja yang berbeda.
+
+**Dapatkah saya menggunakan Aspose.Cells untuk Java dalam proyek komersial?**  
+Tentu saja! Anda dapat membeli lisensi yang sesuai dengan kebutuhan proyek Anda dari Aspose.
+
+**Hogyan kezeljem hatékonyan a nagy munkafüzeteket?**  
+Pertimbangkan untuk menggunakan API streaming dan mengatur opsi muat yang sesuai untuk mengelola penggunaan memori secara efektif.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/java/)

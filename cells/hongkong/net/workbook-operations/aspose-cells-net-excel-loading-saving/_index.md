@@ -110,16 +110,21 @@ using Aspose.Cells;
 **後續步驟**：透過深入了解其廣泛的文件並嘗試不同的文件格式來探索 Aspose.Cells 的更多功能。
 
 ## 常見問題部分
-1. **什麼是 Aspose.Cells？**
-   - .NET 應用程式中用於 Excel 處理的綜合庫。
-2. **如何處理大型 Excel 文件？**
-   - 使用串流處理分塊數據，減少記憶體佔用。
-3. **我可以載入受密碼保護的 Excel 檔案嗎？**
-   - 是的，使用 `Workbook` 建構函數 `LoadOptions` 指定密碼的物件。
-4. **除了 HTML 之外，還支援其他文件格式嗎？**
-   - Aspose.Cells 支援各種格式，如 PDF、CSV 和圖像檔案。
-5. **如果我在測試期間遇到許可證錯誤怎麼辦？**
-   - 確保您已在專案中正確設定試用或臨時許可證。
+
+**什麼是 Aspose.Cells？**  
+.NET 應用程式中用於 Excel 處理的綜合庫。
+
+**如何處理大型 Excel 文件？**  
+使用串流處理分塊數據，減少記憶體佔用。
+
+**我可以載入受密碼保護的 Excel 檔案嗎？**  
+是的，使用 `Workbook` 建構函數 `LoadOptions` 指定密碼的物件。
+
+**除了 HTML 之外，還支援其他文件格式嗎？**  
+Aspose.Cells 支援各種格式，如 PDF、CSV 和圖像檔案。
+
+**如果我在測試期間遇到許可證錯誤怎麼辦？**  
+確保您已在專案中正確設定試用或臨時許可證。
 
 ## 資源
 - **文件**： [Aspose.Cells for .NET文檔](https://reference.aspose.com/cells/net/)

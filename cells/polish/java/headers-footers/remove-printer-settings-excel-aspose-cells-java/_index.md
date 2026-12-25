@@ -129,15 +129,20 @@ W celu dalszego zgłębiania tematu, rozważ eksperymentowanie z innymi funkcjam
 **Następne kroki**:Spróbuj wdrożyć te kroki w projekcie, aby zobaczyć, jak zwiększają wydajność!
 
 ## Sekcja FAQ
-1. **Jaka jest najnowsza wersja Aspose.Cells dla Java?**
+
+**Jaka jest najnowsza wersja Aspose.Cells dla Java?**  
 Najnowsza stabilna wersja w chwili pisania tego tekstu to 25.3. Zawsze sprawdzaj [Pobieranie Aspose](https://releases.aspose.com/cells/java/) aby uzyskać aktualizacje.
-2. **Czy mogę usunąć ustawienia drukarki bez licencji?**
+
+**Czy mogę usunąć ustawienia drukarki bez licencji?**  
 Tak, możesz skorzystać z bezpłatnej wersji próbnej, aby przetestować i rozwijać swoją aplikację, jednak istnieją pewne ograniczenia.
-3. **Jak radzić sobie z błędami podczas ładowania skoroszytów?**
+
+**Jak radzić sobie z błędami podczas ładowania skoroszytów?**  
 Użyj bloków try-catch w kodzie inicjalizacji skoroszytu, aby sprawnie zarządzać wyjątkami.
-4. **Jakie są najczęstsze problemy podczas usuwania ustawień drukarki?**
+
+**Jakie są najczęstsze problemy podczas usuwania ustawień drukarki?**  
 Przed próbą wprowadzenia zmian upewnij się, że arkusze mają zdefiniowane ustawienia strony.
-5. **Czy Aspose.Cells można używać do innych formatów plików?**
+
+**Czy Aspose.Cells można używać do innych formatów plików?**  
 Oczywiście! Obsługuje różne formaty, w tym XLS, XLSX, CSV i inne.
 
 ## Zasoby

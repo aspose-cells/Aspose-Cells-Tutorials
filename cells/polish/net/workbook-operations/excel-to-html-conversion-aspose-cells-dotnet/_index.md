@@ -148,20 +148,20 @@ Gotowy na głębsze zanurzenie? Spróbuj wdrożyć te rozwiązania i odkryj doda
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Cells dla .NET?**
-   - Biblioteka umożliwiająca przetwarzanie plików Excel, w tym odczytywanie, zapisywanie i konwertowanie do różnych formatów.
+**Czym jest Aspose.Cells dla .NET?**  
+Biblioteka umożliwiająca przetwarzanie plików Excel, w tym odczytywanie, zapisywanie i konwertowanie do różnych formatów.
 
-2. **Jak obsługiwać duże pliki Excela za pomocą Aspose.Cells?**
-   - Przetwarzaj dane partiami lub korzystaj z metod oszczędzających pamięć udostępnianych przez bibliotekę.
+**Jak obsługiwać duże pliki Excela za pomocą Aspose.Cells?**  
+Przetwarzaj dane partiami lub korzystaj z metod oszczędzających pamięć udostępnianych przez bibliotekę.
 
-3. **Czy mogę dodatkowo dostosować wyjście HTML?**
-   - Tak, eksploruj `HtmlSaveOptions` celu uzyskania większej personalizacji, np. ustawiania typów kodowania i osadzania zasobów.
+**Czy mogę dodatkowo dostosować wyjście HTML?**  
+Tak, eksploruj `HtmlSaveOptions` celu uzyskania większej personalizacji, np. ustawiania typów kodowania i osadzania zasobów.
 
-4. **Jakie są alternatywy dla Aspose.Cells w przypadku konwersji do programu Excel?**
-   - Biblioteki typu open source, takie jak EPPlus czy ClosedXML, oferują podobne funkcjonalności, ale różnią się parametrami.
+**Jakie są alternatywy dla Aspose.Cells w przypadku konwersji do programu Excel?**  
+Biblioteki typu open source, takie jak EPPlus czy ClosedXML, oferują podobne funkcjonalności, ale różnią się parametrami.
 
-5. **Czy do komercyjnego wykorzystania Aspose.Cells wymagana jest licencja?**
-   - Tak, licencja komercyjna jest niezbędna do wdrożeń produkcyjnych bez ograniczeń wersji próbnej.
+**Czy do komercyjnego wykorzystania Aspose.Cells wymagana jest licencja?**  
+Tak, licencja komercyjna jest niezbędna do wdrożeń produkcyjnych bez ograniczeń wersji próbnej.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/)

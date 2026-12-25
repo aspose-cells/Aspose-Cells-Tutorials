@@ -177,20 +177,20 @@ Untuk penjelajahan lebih jauh, pertimbangkan untuk mendalami lebih jauh rangkaia
 
 ## GYIK szekció
 
-1. **Bagaimana cara menginstal Aspose.Cells untuk Java?**
-   - Tambahkan dependensi melalui Maven atau Gradle seperti yang ditunjukkan dalam panduan ini.
+**Bagaimana cara menginstal Aspose.Cells untuk Java?**  
+Tambahkan dependensi melalui Maven atau Gradle seperti yang ditunjukkan dalam panduan ini.
 
-2. **Bisakah saya mengekspor ke format selain JPEG?**
-   - Igen, módosítás `setImageType()` dengan format seperti PNG atau BMP yang didukung oleh Aspose.Cells.
+**Bisakah saya mengekspor ke format selain JPEG?**  
+Igen, módosítás `setImageType()` dengan format seperti PNG atau BMP yang didukung oleh Aspose.Cells.
 
-3. **Bagaimana jika area cetak saya tidak sesuai dengan ukuran gambar?**
-   - Pastikan rentang dan margin yang Anda tentukan sudah benar; sesuaikan seperlunya untuk hasil yang diinginkan.
+**Bagaimana jika area cetak saya tidak sesuai dengan ukuran gambar?**  
+Pastikan rentang dan margin yang Anda tentukan sudah benar; sesuaikan seperlunya untuk hasil yang diinginkan.
 
-4. **Bagaimana cara mendapatkan lisensi uji coba gratis?**
-   - Látogatás [Aspose ingyenes próbaverzió](https://releases.aspose.com/cells/java/) untuk memulai dengan akses tanpa batas.
+**Bagaimana cara mendapatkan lisensi uji coba gratis?**  
+Látogatás [Aspose ingyenes próbaverzió](https://releases.aspose.com/cells/java/) untuk memulai dengan akses tanpa batas.
 
-5. **Di mana saya dapat menemukan dokumentasi lebih lanjut tentang fitur Aspose.Cells?**
-   - Jelajahi yang komprehensif [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/).
+**Di mana saya dapat menemukan dokumentasi lebih lanjut tentang fitur Aspose.Cells?**  
+Jelajahi yang komprehensif [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/).
 
 ## Erőforrás
 

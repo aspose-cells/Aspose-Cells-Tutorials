@@ -155,16 +155,21 @@ Abbiamo trattato gli elementi essenziali per creare un grafico a bolle utilizzan
 - Integrare questa funzionalità in progetti C# più ampi o sistemi di reporting automatizzati.
 
 ## Sezione FAQ
-1. **Cos'è un grafico a bolle?**
-   - Un grafico a bolle mostra tre dimensioni di dati, utilizzando l'asse X per una variabile, l'asse Y per un'altra e la dimensione delle bolle per rappresentare una terza dimensione.
-2. **Posso usare Aspose.Cells senza licenza?**
-   - Sì, puoi utilizzarlo in modalità di prova con alcune limitazioni. Per sfruttare appieno le funzionalità, valuta la possibilità di acquistare una licenza temporanea o a pagamento.
-3. **Come faccio a cambiare i colori delle bolle?**
-   - I colori delle bolle possono essere personalizzati utilizzando `chart.NSeries[0].Area.ForegroundColor` proprietà all'interno di Aspose.Cells.
-4. **Aspose.Cells è supportato su tutte le piattaforme?**
-   - Aspose.Cells per .NET supporta gli ambienti Windows, Linux e macOS in cui .NET è disponibile.
-5. **Posso esportare i grafici in altri formati?**
-   - Sì, Aspose.Cells consente di esportare grafici in vari formati di immagine come PNG o JPEG utilizzando `chart.ToImage()` metodo.
+
+**Cos'è un grafico a bolle?**  
+Un grafico a bolle mostra tre dimensioni di dati, utilizzando l'asse X per una variabile, l'asse Y per un'altra e la dimensione delle bolle per rappresentare una terza dimensione.
+
+**Posso usare Aspose.Cells senza licenza?**  
+Sì, puoi utilizzarlo in modalità di prova con alcune limitazioni. Per sfruttare appieno le funzionalità, valuta la possibilità di acquistare una licenza temporanea o a pagamento.
+
+**Come faccio a cambiare i colori delle bolle?**  
+I colori delle bolle possono essere personalizzati utilizzando `chart.NSeries[0].Area.ForegroundColor` proprietà all'interno di Aspose.Cells.
+
+**Aspose.Cells è supportato su tutte le piattaforme?**  
+Aspose.Cells per .NET supporta gli ambienti Windows, Linux e macOS in cui .NET è disponibile.
+
+**Posso esportare i grafici in altri formati?**  
+Sì, Aspose.Cells consente di esportare grafici in vari formati di immagine come PNG o JPEG utilizzando `chart.ToImage()` metodo.
 
 ## Risorse
 - [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/net/)

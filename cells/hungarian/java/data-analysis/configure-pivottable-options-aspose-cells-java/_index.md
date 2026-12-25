@@ -141,16 +141,20 @@ A következő lépések magukban foglalhatják más funkciók, például a diagr
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells?**
-   - Egy hatékony könyvtár Excel dokumentumok Java alkalmazásokban történő kezeléséhez.
-2. **Hogyan jeleníthetem meg az üres cellákat „N/A”-ként?**
-   - Használat `setDisplayNullString(true)` és `setNullString("N/A")`.
-3. **Használhatom az Aspose.Cells-t licenc nélkül?**
-   - Igen, de korlátozásokkal. Fontolja meg egy ideiglenes vagy teljes licenc meglétét a kibővített funkciókhoz.
-4. **Hol kaphatok támogatást, ha problémákba ütközöm?**
-   - Látogassa meg a [Aspose Fórum](https://forum.aspose.com/c/cells/9) a közösségi és hivatalos támogatásért.
-5. **Az Aspose.Cells kompatibilis az összes Excel verzióval?**
-   - Igen, számos Excel formátumot támogat, beleértve az .xls és .xlsx fájlokat is.
+**Mi az Aspose.Cells?**  
+Egy hatékony könyvtár Excel dokumentumok Java alkalmazásokban történő kezeléséhez.
+
+**Hogyan jeleníthetem meg az üres cellákat „N/A”-ként?**  
+Használat `setDisplayNullString(true)` és `setNullString("N/A")`.
+
+**Használhatom az Aspose.Cells-t licenc nélkül?**  
+Igen, de korlátozásokkal. Fontolja meg egy ideiglenes vagy teljes licenc meglétét a kibővített funkciókhoz.
+
+**Hol kaphatok támogatást, ha problémákba ütközöm?**  
+Látogassa meg a [Aspose Fórum](https://forum.aspose.com/c/cells/9) a közösségi és hivatalos támogatásért.
+
+**Az Aspose.Cells kompatibilis az összes Excel verzióval?**  
+Igen, számos Excel formátumot támogat, beleértve az .xls és .xlsx fájlokat is.
 
 ## Erőforrás
 

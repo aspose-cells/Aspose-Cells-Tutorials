@@ -162,20 +162,20 @@ Siap untuk meningkatkan keterampilan Anda ke tingkat berikutnya? Cobalah menerap
 
 ## GYIK szekció
 
-1. **Apa itu Aspose.Cells untuk Java?**
-   - API tangguh yang memungkinkan pengembang membuat, memodifikasi, dan mengonversi file Excel secara terprogram tanpa perlu menginstal Microsoft Office.
+**Apa itu Aspose.Cells untuk Java?**  
+API tangguh yang memungkinkan pengembang membuat, memodifikasi, dan mengonversi file Excel secara terprogram tanpa perlu menginstal Microsoft Office.
 
-2. **Bagaimana cara mendapatkan lisensi uji coba gratis untuk Aspose.Cells?**
-   - Anda dapat meminta lisensi sementara [itt](https://purchase.aspose.com/temporary-license/) untuk menjelajahi kemampuan Aspose.Cells sepenuhnya.
+**Bagaimana cara mendapatkan lisensi uji coba gratis untuk Aspose.Cells?**  
+Anda dapat meminta lisensi sementara [itt](https://purchase.aspose.com/temporary-license/) untuk menjelajahi kemampuan Aspose.Cells sepenuhnya.
 
-3. **Használhatom az Aspose.Cells-t más programozási nyelvekkel?**
-   - Ya, Aspose menawarkan pustaka untuk .NET, C++, dan banyak lagi, yang memungkinkan integrasi di berbagai tumpukan teknologi.
+**Használhatom az Aspose.Cells-t más programozási nyelvekkel?**  
+Ya, Aspose menawarkan pustaka untuk .NET, C++, dan banyak lagi, yang memungkinkan integrasi di berbagai tumpukan teknologi.
 
-4. **Apa saja masalah umum saat mengatur ukuran font di Excel menggunakan Java?**
-   - Tantangan umum meliputi versi atau jalur pustaka yang salah. Pastikan semua dependensi sudah diperbarui dan dikonfigurasi dengan benar.
+**Apa saja masalah umum saat mengatur ukuran font di Excel menggunakan Java?**  
+Tantangan umum meliputi versi atau jalur pustaka yang salah. Pastikan semua dependensi sudah diperbarui dan dikonfigurasi dengan benar.
 
-5. **Di mana saya dapat menemukan tutorial lebih lanjut tentang Aspose.Cells untuk Java?**
-   - Situs dokumentasi resmi menyediakan panduan dan contoh yang lengkap: [Aspose dokumentáció](https://reference.aspose.com/cells/java/).
+**Di mana saya dapat menemukan tutorial lebih lanjut tentang Aspose.Cells untuk Java?**  
+Situs dokumentasi resmi menyediakan panduan dan contoh yang lengkap: [Aspose dokumentáció](https://reference.aspose.com/cells/java/).
 
 ## Erőforrás
 - **Dokumentáció:** Jelajahi referensi API terperinci di [Dokumentasi Java Aspose.Cells](https://reference.aspose.com/cells/java/).

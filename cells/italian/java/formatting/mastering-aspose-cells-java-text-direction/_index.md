@@ -188,20 +188,20 @@ Vi invitiamo a provare a implementare queste tecniche nei vostri progetti e a co
 
 ## Sezione FAQ
 
-1. **Posso ripristinare la direzione del testo da sinistra a destra?**  
-   Sì, imposta `style.setTextDirection(TextDirectionType.LEFT_TO_RIGHT);` sullo stile della cellula.
-   
-2. **Come gestisco le eccezioni durante le operazioni sulla cartella di lavoro?**  
-   Utilizza blocchi try-catch attorno ai frammenti di codice per catturare e gestire `CellsException`.
-   
-3. **Aspose.Cells è compatibile con tutti i formati Excel?**  
-   Sì, supporta XLS, XLSX e altri formati.
-   
-4. **Posso usare Aspose.Cells per set di dati di grandi dimensioni?**  
-   Assolutamente sì. È progettato per gestire in modo efficiente grandi quantità di dati attraverso algoritmi ottimizzati.
+**Posso ripristinare la direzione del testo da sinistra a destra?**  
+Sì, imposta `style.setTextDirection(TextDirectionType.LEFT_TO_RIGHT);` sullo stile della cellula.
 
-5. **Dove posso trovare altri esempi di utilizzo di Aspose.Cells?**  
-   Visita il [Documentazione di Aspose](https://reference.aspose.com/cells/java/) ed esplorare vari esempi di codice.
+**Come gestisco le eccezioni durante le operazioni sulla cartella di lavoro?**  
+Utilizza blocchi try-catch attorno ai frammenti di codice per catturare e gestire `CellsException`.
+
+**Aspose.Cells è compatibile con tutti i formati Excel?**  
+Sì, supporta XLS, XLSX e altri formati.
+
+**Posso usare Aspose.Cells per set di dati di grandi dimensioni?**  
+Assolutamente sì. È progettato per gestire in modo efficiente grandi quantità di dati attraverso algoritmi ottimizzati.
+
+**Dove posso trovare altri esempi di utilizzo di Aspose.Cells?**  
+Visita il [Documentazione di Aspose](https://reference.aspose.com/cells/java/) ed esplorare vari esempi di codice.
 
 ## Risorse
 

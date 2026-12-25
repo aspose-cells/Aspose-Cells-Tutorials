@@ -182,14 +182,14 @@ Ti invitiamo a provare a implementare queste soluzioni nei tuoi progetti. Per qu
 
 ## Sezione FAQ
 
-1. **Come posso ottenere una licenza temporanea?**
-   - Visita [Pagina della licenza temporanea di Aspose](https://purchase.aspose.com/temporary-license/) e segui le istruzioni per richiedere una prova gratuita.
+**Come posso ottenere una licenza temporanea?**  
+Visita [Pagina della licenza temporanea di Aspose](https://purchase.aspose.com/temporary-license/) e segui le istruzioni per richiedere una prova gratuita.
 
-2. **Posso utilizzare font personalizzati nei file Excel senza salvarli come PDF?**
-   - Sì, i font personalizzati possono essere utilizzati direttamente nelle cartelle di lavoro di Excel per scopi di rendering.
+**Posso utilizzare font personalizzati nei file Excel senza salvarli come PDF?**  
+Sì, i font personalizzati possono essere utilizzati direttamente nelle cartelle di lavoro di Excel per scopi di rendering.
 
-3. **Cosa succede se la directory dei miei font personalizzati non è corretta?**
-   - Assicurarsi che il percorso sia corretto; in caso contrario, potrebbero essere utilizzati i font predefiniti, causando incongruenze.
+**Cosa succede se la directory dei miei font personalizzati non è corretta?**  
+Assicurarsi che il percorso sia corretto; in caso contrario, potrebbero essere utilizzati i font predefiniti, causando incongruenze.
 
-4. **Come posso aggiornare Aspose.Cells in Maven?**
-   - Cambia il numero di versione nel tuo `pom.xml` file alla versione più recente e aggiorna le dipendenze.
+**Come posso aggiornare Aspose.Cells in Maven?**  
+Cambia il numero di versione nel tuo `pom.xml` file alla versione più recente e aggiorna le dipendenze.

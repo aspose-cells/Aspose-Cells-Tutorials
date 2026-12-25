@@ -120,16 +120,21 @@ Dominar o manuseio de pastas de trabalho e o desagrupamento de linhas/colunas co
 Explore os recursos avançados do Aspose.Cells para melhorar ainda mais suas habilidades de automação do Excel.
 
 ## Seção de perguntas frequentes
-1. **Qual é o principal caso de uso do Aspose.Cells no .NET?**
-   - Automatizar tarefas de processamento de arquivos do Excel, como abrir, editar e salvar pastas de trabalho programaticamente.
-2. **Posso abrir arquivos do Excel protegidos por senha com o Aspose.Cells?**
-   - Sim, fornecendo as credenciais necessárias.
-3. **Como o uso de um fluxo de arquivos beneficia o manuseio de pastas de trabalho no .NET?**
-   - Ele garante gerenciamento eficiente de recursos e controle sobre quando os recursos são liberados.
-4. **O que devo fazer se meu aplicativo travar ao salvar arquivos grandes do Excel?**
-   - Otimize o uso da memória, processe dados incrementalmente ou aumente os recursos do sistema.
-5. **É possível integrar o Aspose.Cells com outras bibliotecas .NET?**
-   - Sim, a integração perfeita com vários frameworks e bibliotecas .NET melhora a funcionalidade.
+
+**Qual é o principal caso de uso do Aspose.Cells no .NET?**  
+Automatizar tarefas de processamento de arquivos do Excel, como abrir, editar e salvar pastas de trabalho programaticamente.
+
+**Posso abrir arquivos do Excel protegidos por senha com o Aspose.Cells?**  
+Sim, fornecendo as credenciais necessárias.
+
+**Como o uso de um fluxo de arquivos beneficia o manuseio de pastas de trabalho no .NET?**  
+Ele garante gerenciamento eficiente de recursos e controle sobre quando os recursos são liberados.
+
+**O que devo fazer se meu aplicativo travar ao salvar arquivos grandes do Excel?**  
+Otimize o uso da memória, processe dados incrementalmente ou aumente os recursos do sistema.
+
+**É possível integrar o Aspose.Cells com outras bibliotecas .NET?**  
+Sim, a integração perfeita com vários frameworks e bibliotecas .NET melhora a funcionalidade.
 
 ## Recursos
 - [Documentação do Aspose.Cells](https://reference.aspose.com/cells/net/)

@@ -139,16 +139,21 @@ Bu kılavuzu takip ederek, Aspose.Cells for .NET kullanarak birden fazla Excel �
 Uzmanlığınızı daha da geliştirmek için Aspose.Cells'in diğer özelliklerini keşfedin veya kapsamlı çözümler için diğer kütüphanelerle entegre edin. 
 
 ## SSS Bölümü
-1. **Aspose.Cells for .NET'in birincil kullanımı nedir?**
-   - .NET uygulamaları içerisinde Excel dosyalarını programlı bir şekilde yönetmek ve düzenlemek için kullanılır.
-2. **İkiden fazla çalışma kitabını aynı anda birleştirebilir miyim?**
-   - Evet, birden fazla döngüye girebilirsiniz `Workbook` nesneleri sıralı bir şekilde birleştirir.
-3. **Çıktı dosya yolu mevcut değilse ne olur?**
-   - Kaydetmeden önce dizinin var olduğundan emin olun veya programlı olarak oluşturun `Directory.CreateDirectory(outputDir);`.
-4. **Çalışma kitabı işlemleri sırasında istisnaları nasıl ele alırım?**
-   - Potansiyel hataları zarif bir şekilde yönetmek için kritik kod bölümlerinin etrafına try-catch blokları uygulayın.
-5. **Büyük çalışma kitaplarıyla çalışırken bellek yönetimi konusunda dikkat edilmesi gereken hususlar var mı?**
-   - Evet, nesneleri derhal elden çıkarın ve gerekirse daha küçük gruplar halinde işlemeyi düşünün.
+
+**Aspose.Cells for .NET'in birincil kullanımı nedir?**  
+.NET uygulamaları içerisinde Excel dosyalarını programlı bir şekilde yönetmek ve düzenlemek için kullanılır.
+
+**İkiden fazla çalışma kitabını aynı anda birleştirebilir miyim?**  
+Evet, birden fazla döngüye girebilirsiniz `Workbook` nesneleri sıralı bir şekilde birleştirir.
+
+**Çıktı dosya yolu mevcut değilse ne olur?**  
+Kaydetmeden önce dizinin var olduğundan emin olun veya programlı olarak oluşturun `Directory.CreateDirectory(outputDir);`.
+
+**Çalışma kitabı işlemleri sırasında istisnaları nasıl ele alırım?**  
+Potansiyel hataları zarif bir şekilde yönetmek için kritik kod bölümlerinin etrafına try-catch blokları uygulayın.
+
+**Büyük çalışma kitaplarıyla çalışırken bellek yönetimi konusunda dikkat edilmesi gereken hususlar var mı?**  
+Evet, nesneleri derhal elden çıkarın ve gerekirse daha küçük gruplar halinde işlemeyi düşünün.
 
 ## Kaynaklar
 - [Aspose.Cells for .NET Belgeleri](https://reference.aspose.com/cells/net/)

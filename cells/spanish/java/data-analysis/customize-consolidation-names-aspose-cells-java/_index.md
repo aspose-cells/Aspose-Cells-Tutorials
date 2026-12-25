@@ -156,20 +156,20 @@ Pruébelo y vea cómo los nombres de consolidación personalizados pueden mejora
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Cells?**  
-   Aspose.Cells es una potente biblioteca que permite a los desarrolladores trabajar con archivos de Excel mediante programación sin necesidad de tener instalado Microsoft Office.
+**¿Qué es Aspose.Cells?**  
+Aspose.Cells es una potente biblioteca que permite a los desarrolladores trabajar con archivos de Excel mediante programación sin necesidad de tener instalado Microsoft Office.
 
-2. **¿Puedo personalizar otros nombres de funciones?**  
-   Sí, puedes extender el `GlobalizationSettings` clase para personalizar aún más funciones según sea necesario.
+**¿Puedo personalizar otros nombres de funciones?**  
+Sí, puedes extender el `GlobalizationSettings` clase para personalizar aún más funciones según sea necesario.
 
-3. **¿Cómo puedo manejar grandes conjuntos de datos de manera eficiente?**  
-   Supervise el uso de la memoria y ajuste la configuración de JVM para obtener un rendimiento óptimo al procesar archivos grandes de Excel.
+**¿Cómo puedo manejar grandes conjuntos de datos de manera eficiente?**  
+Supervise el uso de la memoria y ajuste la configuración de JVM para obtener un rendimiento óptimo al procesar archivos grandes de Excel.
 
-4. **¿Existe un límite para personalizar nombres en Aspose.Cells?**  
-   Las personalizaciones están sujetas a los métodos disponibles dentro `GlobalizationSettings`Consulte siempre la documentación más reciente para obtener actualizaciones.
+**¿Existe un límite para personalizar nombres en Aspose.Cells?**  
+Las personalizaciones están sujetas a los métodos disponibles dentro `GlobalizationSettings`Consulte siempre la documentación más reciente para obtener actualizaciones.
 
-5. **¿Qué pasa si mi licencia no se aplica inmediatamente?**  
-   Asegúrese de que su archivo de licencia esté ubicado correctamente y sea accesible para el entorno de ejecución de su aplicación.
+**¿Qué pasa si mi licencia no se aplica inmediatamente?**  
+Asegúrese de que su archivo de licencia esté ubicado correctamente y sea accesible para el entorno de ejecución de su aplicación.
 
 ## Recursos
 

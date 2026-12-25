@@ -119,16 +119,22 @@ Att ställa in en anpassad pappersstorlek med Aspose.Cells är enkelt men kraftf
 
 Redo att prova själv? Börja implementera dina anpassade pappersstorleksinställningar idag!
 ## FAQ-sektion
-1. **Hur ställer jag in en anpassad pappersstorlek i tum?**
-   - Använd `PageSetup.CustomPaperSize` metod, som anger dimensioner som parametrar.
-2. **Kan Aspose.Cells hantera andra filformat förutom PDF?**
-   - Ja, den stöder olika format som Excel, CSV och mer.
-3. **Vad händer om mina dokument överskrider minnesgränserna?**
-   - Överväg att optimera din kod eller använda en tillfällig licens för högre kapacitet.
-4. **Var kan jag hitta stöd om jag stöter på problem?**
-   - Besök [Aspose-forumet](https://forum.aspose.com/c/cells/9) för samhälls- och professionell hjälp.
-5. **Finns det ett sätt att testa Aspose.Cells funktioner innan man köper?**
-   - Ja, du kan börja med en gratis provperiod eller begära en tillfällig licens.
+
+**Hur ställer jag in en anpassad pappersstorlek i tum?**  
+Använd `PageSetup.CustomPaperSize` metod, som anger dimensioner som parametrar.
+
+**Kan Aspose.Cells hantera andra filformat förutom PDF?**  
+Ja, den stöder olika format som Excel, CSV och mer.
+
+**Vad händer om mina dokument överskrider minnesgränserna?**  
+Överväg att optimera din kod eller använda en tillfällig licens för högre kapacitet.
+
+**Var kan jag hitta stöd om jag stöter på problem?**  
+Besök [Aspose-forumet](https://forum.aspose.com/c/cells/9) för samhälls- och professionell hjälp.
+
+**Finns det ett sätt att testa Aspose.Cells funktioner innan man köper?**  
+Ja, du kan börja med en gratis provperiod eller begära en tillfällig licens.
+
 ## Resurser
 - **Dokumentation**: [Aspose.Cells .NET-referens](https://reference.aspose.com/cells/net/)
 - **Ladda ner**: [Aspose-utgåvor för .NET](https://releases.aspose.com/cells/net/)

@@ -136,17 +136,18 @@ Dzięki temu przewodnikowi nauczyłeś się, jak skutecznie manipulować plikami
 Kolejne kroki mogą obejmować integrację tych technik z większymi procesami przetwarzania danych lub eksplorację innych bibliotek Aspose w celu znalezienia kompleksowych rozwiązań do zarządzania dokumentami.
 
 ## Sekcja FAQ
-1. **Jak zainstalować Aspose.Cells?**
-   - Użyj Menedżera pakietów NuGet lub .NET CLI, jak pokazano w sekcji konfiguracji.
-   
-2. **Czy mogę korzystać z bezpłatnej wersji próbnej Aspose.Cells?**
-   - Tak, możesz zacząć od bezpłatnego okresu próbnego, aby ocenić jego możliwości.
 
-3. **Jakie typy dokumentów mogę modyfikować za pomocą Aspose.Cells?**
-   - Głównie pliki Excel (.xlsx), ale obsługuje wiele formatów w celu konwersji i obróbki.
+**Jak zainstalować Aspose.Cells?**  
+Użyj Menedżera pakietów NuGet lub .NET CLI, jak pokazano w sekcji konfiguracji.
 
-4. **Czy istnieje wsparcie dla .NET Core lub .NET Framework?**
-   - Aspose.Cells jest kompatybilny zarówno z projektami .NET Core, jak i .NET Framework.
+**Czy mogę korzystać z bezpłatnej wersji próbnej Aspose.Cells?**  
+Tak, możesz zacząć od bezpłatnego okresu próbnego, aby ocenić jego możliwości.
 
-5. **Jak sformatować tekst w kształcie?**
-   - Uzyskaj dostęp do `TextBody` właściwość kształtu umożliwiająca modyfikację właściwości tekstu, takich jak odstępy między wierszami, jak pokazano w tym samouczku.
+**Jakie typy dokumentów mogę modyfikować za pomocą Aspose.Cells?**  
+Głównie pliki Excel (.xlsx), ale obsługuje wiele formatów w celu konwersji i obróbki.
+
+**Czy istnieje wsparcie dla .NET Core lub .NET Framework?**  
+Aspose.Cells jest kompatybilny zarówno z projektami .NET Core, jak i .NET Framework.
+
+**Jak sformatować tekst w kształcie?**  
+Uzyskaj dostęp do `TextBody` właściwość kształtu umożliwiająca modyfikację właściwości tekstu, takich jak odstępy między wierszami, jak pokazano w tym samouczku.

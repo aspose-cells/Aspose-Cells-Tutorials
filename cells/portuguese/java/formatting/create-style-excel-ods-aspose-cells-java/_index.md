@@ -145,16 +145,21 @@ Neste tutorial, você aprendeu a criar e estilizar arquivos Excel/ODS usando o A
 Explore recursos mais avançados do Aspose.Cells, como criação de gráficos, cálculos de fórmulas e técnicas de proteção de pastas de trabalho. Participe do [Fórum Aspose](https://forum.aspose.com/c/cells/9) para apoio da comunidade e discussões sobre melhores práticas.
 
 ## Seção de perguntas frequentes
-1. **O que é Aspose.Cells para Java?**
-   - Uma biblioteca que permite a criação, manipulação e estilização de arquivos Excel em aplicativos Java.
-2. **Como começo a usar o Aspose.Cells?**
-   - Baixe do [Página de download do Aspose](https://releases.aspose.com/cells/java/), configure seu ambiente usando Maven ou Gradle e obtenha uma licença temporária para acesso total.
-3. **O Aspose.Cells pode manipular grandes conjuntos de dados com eficiência?**
-   - Sim, com técnicas adequadas de ajuste de JVM e gerenciamento de memória.
-4. **Com quais formatos de arquivo posso trabalhar usando o Aspose.Cells?**
-   - Excel (XLS/XLSX) e Planilha OpenDocument (ODS), entre outros.
-5. **Como estilizar células em um arquivo ODS?**
-   - Use métodos como `OdsPageBackground` para definir cores, fontes e bordas programaticamente.
+
+**O que é Aspose.Cells para Java?**  
+Uma biblioteca que permite a criação, manipulação e estilização de arquivos Excel em aplicativos Java.
+
+**Como começo a usar o Aspose.Cells?**  
+Baixe do [Página de download do Aspose](https://releases.aspose.com/cells/java/), configure seu ambiente usando Maven ou Gradle e obtenha uma licença temporária para acesso total.
+
+**O Aspose.Cells pode manipular grandes conjuntos de dados com eficiência?**  
+Sim, com técnicas adequadas de ajuste de JVM e gerenciamento de memória.
+
+**Com quais formatos de arquivo posso trabalhar usando o Aspose.Cells?**  
+Excel (XLS/XLSX) e Planilha OpenDocument (ODS), entre outros.
+
+**Como estilizar células em um arquivo ODS?**  
+Use métodos como `OdsPageBackground` para definir cores, fontes e bordas programaticamente.
 
 ## Recursos
 - **Documentação**: [Documentação Java do Aspose.Cells](https://reference.aspose.com/cells/java/)

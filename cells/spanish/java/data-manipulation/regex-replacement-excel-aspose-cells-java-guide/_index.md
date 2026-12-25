@@ -146,16 +146,20 @@ Considere explorar otras características de Aspose.Cells, como la validación d
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo configuro las opciones de expresiones regulares para distinguir entre mayúsculas y minúsculas?**
-   - Usar `replace.setCaseSensitive(true);` para permitir reemplazos que distingan entre mayúsculas y minúsculas.
-2. **¿Puedo reemplazar texto en varias hojas de un libro?**
-   - Sí, el fragmento de código proporcionado reemplaza el texto en todas las celdas accesibles en todo el libro.
-3. **¿Qué pasa si mi patrón de expresión regular no funciona como se esperaba?**
-   - Verifique nuevamente la sintaxis de su patrón y asegúrese de que esté correctamente escapado para el motor de expresiones regulares de Java.
-4. **¿Dónde puedo encontrar recursos adicionales sobre Aspose.Cells?**
-   - Visita [Documentación de Aspose](https://reference.aspose.com/cells/java/) para guías completas y ejemplos.
-5. **¿Hay alguna manera de probar mi implementación sin comprar una licencia?**
-   - Sí, comience con la prueba gratuita disponible en [Obtenga una prueba gratuita](https://releases.aspose.com/cells/java/).
+**¿Cómo configuro las opciones de expresiones regulares para distinguir entre mayúsculas y minúsculas?**  
+Usar `replace.setCaseSensitive(true);` para permitir reemplazos que distingan entre mayúsculas y minúsculas.
+
+**¿Puedo reemplazar texto en varias hojas de un libro?**  
+Sí, el fragmento de código proporcionado reemplaza el texto en todas las celdas accesibles en todo el libro.
+
+**¿Qué pasa si mi patrón de expresión regular no funciona como se esperaba?**  
+Verifique nuevamente la sintaxis de su patrón y asegúrese de que esté correctamente escapado para el motor de expresiones regulares de Java.
+
+**¿Dónde puedo encontrar recursos adicionales sobre Aspose.Cells?**  
+Visita [Documentación de Aspose](https://reference.aspose.com/cells/java/) para guías completas y ejemplos.
+
+**¿Hay alguna manera de probar mi implementación sin comprar una licencia?**  
+Sí, comience con la prueba gratuita disponible en [Obtenga una prueba gratuita](https://releases.aspose.com/cells/java/).
 
 ## Recursos
 - Documentación: [Documentación de Java de Aspose.Cells](https://reference.aspose.com/cells/java/)

@@ -146,16 +146,20 @@ Artık Aspose.Cells for .NET kullanarak yerelleştirilmiş bir bağlamda adland�
 
 ## SSS Bölümü
 
-1. **Aspose.Cells ile Excel'deki farklı yerel ayarları nasıl yönetebilirim?**
-   - Formülleri şu gibi işlevleri kullanarak özelleştirin: `INDIRECT` yerel ayarlara uyum sağlayan.
-2. **Birden fazla çalışma kitabını aynı anda otomatikleştirebilir miyim?**
-   - Evet, çalışma kitabı koleksiyonları üzerinde yineleme yaparak ve aynı mantığı uygulayarak.
-3. **Formülüm Almanca'da doğru değerlendirilmezse ne olur?**
-   - Yerel ayarlara özgü sözdizimi farklılıklarını kontrol edin veya yerelleştirme için Aspose.Cells'in yerleşik işlevlerini kullanın.
-4. **Formüllerle adlandırılmış aralıkları kullanmanın bir performans maliyeti var mıdır?**
-   - Genellikle minimum düzeydedir, ancak verimli bellek kullanımı sağlayın ve gereksiz yeniden hesaplamalardan kaçının.
-5. **Bu çözümü Almanca dışındaki diğer yerellere nasıl genişletebilirim?**
-   - Formül dizelerini her bir yerel ayarın özel gereksinimlerine uyacak şekilde ayarlayın.
+**Aspose.Cells ile Excel'deki farklı yerel ayarları nasıl yönetebilirim?**  
+Formülleri şu gibi işlevleri kullanarak özelleştirin: `INDIRECT` yerel ayarlara uyum sağlayan.
+
+**Birden fazla çalışma kitabını aynı anda otomatikleştirebilir miyim?**  
+Evet, çalışma kitabı koleksiyonları üzerinde yineleme yaparak ve aynı mantığı uygulayarak.
+
+**Formülüm Almanca'da doğru değerlendirilmezse ne olur?**  
+Yerel ayarlara özgü sözdizimi farklılıklarını kontrol edin veya yerelleştirme için Aspose.Cells'in yerleşik işlevlerini kullanın.
+
+**Formüllerle adlandırılmış aralıkları kullanmanın bir performans maliyeti var mıdır?**  
+Genellikle minimum düzeydedir, ancak verimli bellek kullanımı sağlayın ve gereksiz yeniden hesaplamalardan kaçının.
+
+**Bu çözümü Almanca dışındaki diğer yerellere nasıl genişletebilirim?**  
+Formül dizelerini her bir yerel ayarın özel gereksinimlerine uyacak şekilde ayarlayın.
 
 ## Kaynaklar
 

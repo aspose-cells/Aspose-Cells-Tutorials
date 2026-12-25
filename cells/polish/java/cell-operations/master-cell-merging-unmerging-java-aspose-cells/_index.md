@@ -186,20 +186,20 @@ W tym samouczku nauczyłeś się, jak **java merge excel cells** do **create mer
 
 ## Sekcja FAQ
 
-1. **Czy mogę scalać nieprzyległe komórki przy użyciu Aspose.Cells?**  
-   - Nie, można scalać tylko przyległe zakresy komórek.
+**Czy mogę scalać nieprzyległe komórki przy użyciu Aspose.Cells?**  
+Nie, można scalać tylko przyległe zakresy komórek.
 
-2. **Jak obsłużyć wyjątki podczas scalania lub rozdzielania?**  
-   - Użyj bloków try‑catch, aby zarządzać potencjalnymi błędami i zapewnić integralność pliku.
+**Jak obsłużyć wyjątki podczas scalania lub rozdzielania?**  
+Użyj bloków try‑catch, aby zarządzać potencjalnymi błędami i zapewnić integralność pliku.
 
-3. **Czy można cofnąć operację scalania bez zapisywania pliku?**  
-   - Zmiany są natychmiastowe w pamięci, ale muszą zostać zapisane, aby utrwalić je w pliku Excel.
+**Czy można cofnąć operację scalania bez zapisywania pliku?**  
+Zmiany są natychmiastowe w pamięci, ale muszą zostać zapisane, aby utrwalić je w pliku Excel.
 
-4. **Co zrobić, jeśli napotkam problemy z wydajnością przy dużych plikach?**  
-   - Rozważ użycie strumieni lub aktualizację wersji Aspose.Cells w celu zwiększenia efektywności.
+**Co zrobić, jeśli napotkam problemy z wydajnością przy dużych plikach?**  
+Rozważ użycie strumieni lub aktualizację wersji Aspose.Cells w celu zwiększenia efektywności.
 
-5. **Gdzie mogę znaleźć więcej zasobów dotyczących funkcjonalności Aspose.Cells?**  
-   - Odwiedź [Aspose documentation](https://reference.aspose.com/cells/java/) i przeglądaj fora społecznościowe w poszukiwaniu wsparcia.
+**Gdzie mogę znaleźć więcej zasobów dotyczących funkcjonalności Aspose.Cells?**  
+Odwiedź [Aspose documentation](https://reference.aspose.com/cells/java/) i przeglądaj fora społecznościowe w poszukiwaniu wsparcia.
 
 ## Często zadawane pytania
 

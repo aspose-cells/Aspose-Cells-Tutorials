@@ -156,20 +156,20 @@ Deneyin ve özelleştirilmiş konsolidasyon adlarının veri işleme iş akışl
 
 ## SSS Bölümü
 
-1. **Aspose.Cells Nedir?**  
-   Aspose.Cells, geliştiricilerin Microsoft Office'i yüklemeye ihtiyaç duymadan Excel dosyalarıyla programlı bir şekilde çalışmasını sağlayan güçlü bir kütüphanedir.
+**Aspose.Cells Nedir?**  
+Aspose.Cells, geliştiricilerin Microsoft Office'i yüklemeye ihtiyaç duymadan Excel dosyalarıyla programlı bir şekilde çalışmasını sağlayan güçlü bir kütüphanedir.
 
-2. **Diğer fonksiyon adlarını özelleştirebilir miyim?**  
-   Evet, uzatabilirsiniz `GlobalizationSettings` İhtiyaç halinde ek fonksiyonları özelleştirmek için sınıfı daha da ileri götürün.
+**Diğer fonksiyon adlarını özelleştirebilir miyim?**  
+Evet, uzatabilirsiniz `GlobalizationSettings` İhtiyaç halinde ek fonksiyonları özelleştirmek için sınıfı daha da ileri götürün.
 
-3. **Büyük veri kümelerini nasıl verimli bir şekilde yönetebilirim?**  
-   Büyük Excel dosyalarını işlerken bellek kullanımını izleyin ve optimum performans için JVM ayarlarını yapın.
+**Büyük veri kümelerini nasıl verimli bir şekilde yönetebilirim?**  
+Büyük Excel dosyalarını işlerken bellek kullanımını izleyin ve optimum performans için JVM ayarlarını yapın.
 
-4. **Aspose.Cells'de isimleri özelleştirmenin bir sınırı var mı?**  
-   Özelleştirmeler, mevcut yöntemlere tabidir. `GlobalizationSettings`. Güncellemeler için daima en son dokümanları kontrol edin.
+**Aspose.Cells'de isimleri özelleştirmenin bir sınırı var mı?**  
+Özelleştirmeler, mevcut yöntemlere tabidir. `GlobalizationSettings`. Güncellemeler için daima en son dokümanları kontrol edin.
 
-5. **Ehliyetim hemen başvurulmazsa ne olur?**  
-   Lisans dosyanızın doğru bir şekilde konumlandırıldığından ve uygulamanızın çalışma ortamı tarafından erişilebilir olduğundan emin olun.
+**Ehliyetim hemen başvurulmazsa ne olur?**  
+Lisans dosyanızın doğru bir şekilde konumlandırıldığından ve uygulamanızın çalışma ortamı tarafından erişilebilir olduğundan emin olun.
 
 ## Kaynaklar
 

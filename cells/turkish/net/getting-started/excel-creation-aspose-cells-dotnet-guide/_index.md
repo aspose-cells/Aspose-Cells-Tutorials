@@ -169,20 +169,20 @@ Başlamaya hazır mısınız? Programatik olarak yönetilen Excel dosyalarının
 
 ## SSS Bölümü
 
-1. **Aspose.Cells for .NET nedir?**
-   - .NET uygulamalarının Excel dosyalarını okumasını, yazmasını ve düzenlemesini sağlayan bir kütüphane.
-   
-2. **Aspose.Cells'i ticari projelerde kullanabilir miyim?**
-   - Evet, ancak üretim amaçlı kullanım için satın alınmış bir lisans gereklidir.
+**Aspose.Cells for .NET nedir?**  
+.NET uygulamalarının Excel dosyalarını okumasını, yazmasını ve düzenlemesini sağlayan bir kütüphane.
 
-3. **Hücrelere özel stiller nasıl uygularım?**
-   - Kullanın `Style` yazı tiplerini, renkleri ve diğer nitelikleri özelleştirmek için nesne yöntemleri.
+**Aspose.Cells'i ticari projelerde kullanabilir miyim?**  
+Evet, ancak üretim amaçlı kullanım için satın alınmış bir lisans gereklidir.
 
-4. **Aspose.Cells ile büyük Excel dosyalarını yönetmek mümkün müdür?**
-   - Kesinlikle. Büyük veri kümelerini verimli bir şekilde yönetmek için tasarlanmıştır.
+**Hücrelere özel stiller nasıl uygularım?**  
+Kullanın `Style` yazı tiplerini, renkleri ve diğer nitelikleri özelleştirmek için nesne yöntemleri.
 
-5. **Excel dosyalarını kaydederken karşılaşılan yaygın sorunlar nelerdir?**
-   - Dizinlerin mevcut olduğundan emin olun, dosya yollarında hata olup olmadığını kontrol edin ve gerekli izinlerin ayarlandığını doğrulayın.
+**Aspose.Cells ile büyük Excel dosyalarını yönetmek mümkün müdür?**  
+Kesinlikle. Büyük veri kümelerini verimli bir şekilde yönetmek için tasarlanmıştır.
+
+**Excel dosyalarını kaydederken karşılaşılan yaygın sorunlar nelerdir?**  
+Dizinlerin mevcut olduğundan emin olun, dosya yollarında hata olup olmadığını kontrol edin ve gerekli izinlerin ayarlandığını doğrulayın.
 
 ## Kaynaklar
 

@@ -138,20 +138,21 @@ Selamat karena telah menguasai pembuatan dan penggabungan buku kerja Excel mengg
 Siap untuk melangkah ke tahap berikutnya? Terapkan teknik-teknik ini dalam proyek Anda dan lihat perbedaannya!
 
 ## GYIK szekció
-1. **Apa itu Aspose.Cells untuk Java?**
-   - Pustaka yang menawarkan kemampuan luas untuk memanipulasi file Excel secara terprogram dalam Java, yang memungkinkan pengembang untuk membuat, memodifikasi, dan mengonversi file Excel.
 
-2. **Bagaimana saya dapat mengoptimalkan kinerja saat bekerja dengan buku kerja yang besar?**
-   - Manfaatkan opsi streaming yang disediakan oleh Aspose.Cells, kelola memori secara efisien, dan buat profil aplikasi Anda secara berkala untuk perbaikan.
+**Apa itu Aspose.Cells untuk Java?**  
+Pustaka yang menawarkan kemampuan luas untuk memanipulasi file Excel secara terprogram dalam Java, yang memungkinkan pengembang untuk membuat, memodifikasi, dan mengonversi file Excel.
 
-3. **Dapatkah saya mengintegrasikan fungsionalitas Aspose.Cells ke dalam aplikasi Java saya yang sudah ada?**
-   - Tentu saja! Ia terintegrasi dengan lancar dengan proyek Java, memungkinkan Anda untuk memperluas kemampuan Excel dalam solusi perangkat lunak Anda.
+**Bagaimana saya dapat mengoptimalkan kinerja saat bekerja dengan buku kerja yang besar?**  
+Manfaatkan opsi streaming yang disediakan oleh Aspose.Cells, kelola memori secara efisien, dan buat profil aplikasi Anda secara berkala untuk perbaikan.
 
-4. **Apa saja masalah umum saat bekerja dengan Aspose.Cells?**
-   - Pastikan kompatibilitas versi pustaka yang benar dan verifikasi bahwa semua dependensi disertakan dengan benar dalam pengaturan proyek Anda.
+**Dapatkah saya mengintegrasikan fungsionalitas Aspose.Cells ke dalam aplikasi Java saya yang sudah ada?**  
+Tentu saja! Ia terintegrasi dengan lancar dengan proyek Java, memungkinkan Anda untuk memperluas kemampuan Excel dalam solusi perangkat lunak Anda.
 
-5. **Di mana saya dapat menemukan lebih banyak sumber daya tentang penggunaan Aspose.Cells untuk Java?**
-   - Látogatás [Az Aspose dokumentációja](https://reference.aspose.com/cells/java/) untuk panduan lengkap, atau jelajahi [forum diskusi](https://forum.aspose.com/c/cells/9) közösségi támogatásért.
+**Apa saja masalah umum saat bekerja dengan Aspose.Cells?**  
+Pastikan kompatibilitas versi pustaka yang benar dan verifikasi bahwa semua dependensi disertakan dengan benar dalam pengaturan proyek Anda.
+
+**Di mana saya dapat menemukan lebih banyak sumber daya tentang penggunaan Aspose.Cells untuk Java?**  
+Látogatás [Az Aspose dokumentációja](https://reference.aspose.com/cells/java/) untuk panduan lengkap, atau jelajahi [forum diskusi](https://forum.aspose.com/c/cells/9) közösségi támogatásért.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

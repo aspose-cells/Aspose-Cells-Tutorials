@@ -139,16 +139,21 @@ You've now learned how to implement font substitution warnings in Aspose.Cells f
 Ready to start? Try implementing this solution in your next project!
 
 ## FAQ Section
-1. **What is a font substitution warning?**
-   - A notification that occurs when a specified font isn't available, and an alternative is used instead.
-2. **Why use Aspose.Cells for .NET?**
-   - It provides robust tools for manipulating Excel files and converting them to other formats with high accuracy.
-3. **Can I handle warnings other than font substitution?**
-   - Yes, Aspose.Cells supports various warning types; you can extend the callback method to address these as needed.
-4. **How do I get a temporary license for full access?**
-   - Apply for a temporary license on [Aspose's website](https://purchase.aspose.com/temporary-license/).
-5. **Is Aspose.Cells compatible with all .NET versions?**
-   - Yes, it supports various .NET environments; check the documentation for specific compatibility details.
+
+**What is a font substitution warning?**  
+A notification that occurs when a specified font isn't available, and an alternative is used instead.
+
+**Why use Aspose.Cells for .NET?**  
+It provides robust tools for manipulating Excel files and converting them to other formats with high accuracy.
+
+**Can I handle warnings other than font substitution?**  
+Yes, Aspose.Cells supports various warning types; you can extend the callback method to address these as needed.
+
+**How do I get a temporary license for full access?**  
+Apply for a temporary license on [Aspose's website](https://purchase.aspose.com/temporary-license/).
+
+**Is Aspose.Cells compatible with all .NET versions?**  
+Yes, it supports various .NET environments; check the documentation for specific compatibility details.
 
 ## Resources
 - **Documentation:** [Aspose.Cells for .NET Reference](https://reference.aspose.com/cells/net/)

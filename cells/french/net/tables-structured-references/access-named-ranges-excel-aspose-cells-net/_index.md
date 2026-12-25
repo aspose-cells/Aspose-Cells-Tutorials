@@ -106,16 +106,21 @@ En suivant ce guide, vous avez appris à accéder à des plages nommées spécif
 Prêt à explorer davantage ? Essayez dès aujourd'hui d'implémenter cette solution dans vos projets !
 
 ## Section FAQ
-1. **Qu'est-ce qu'une plage nommée dans Excel ?**
-   - Une plage nommée est une étiquette identifiable pour une cellule ou un groupe de cellules spécifique dans un classeur Excel.
-2. **Comment obtenir une licence temporaire pour Aspose.Cells ?**
-   - Visite [Page de licence temporaire d'Aspose](https://purchase.aspose.com/temporary-license/) pour en demander un.
-3. **Puis-je accéder à plusieurs plages nommées en une seule opération ?**
-   - Oui, vous pouvez parcourir toutes les plages nommées en utilisant `workbook.Worksheets.Names` collection.
-4. **Que faire si la plage nommée n'existe pas ?**
-   - Le `GetRangeByName()` la méthode renverra `null`, vous permettant de gérer ces cas avec élégance.
-5. **Comment Aspose.Cells se compare-t-il aux autres bibliothèques de manipulation Excel ?**
-   - Aspose.Cells fournit des fonctionnalités robustes et un support sur plusieurs plates-formes, ce qui en fait un choix polyvalent.
+
+**Qu'est-ce qu'une plage nommée dans Excel ?**  
+Une plage nommée est une étiquette identifiable pour une cellule ou un groupe de cellules spécifique dans un classeur Excel.
+
+**Comment obtenir une licence temporaire pour Aspose.Cells ?**  
+Visite [Page de licence temporaire d'Aspose](https://purchase.aspose.com/temporary-license/) pour en demander un.
+
+**Puis-je accéder à plusieurs plages nommées en une seule opération ?**  
+Oui, vous pouvez parcourir toutes les plages nommées en utilisant `workbook.Worksheets.Names` collection.
+
+**Que faire si la plage nommée n'existe pas ?**  
+Le `GetRangeByName()` la méthode renverra `null`, vous permettant de gérer ces cas avec élégance.
+
+**Comment Aspose.Cells se compare-t-il aux autres bibliothèques de manipulation Excel ?**  
+Aspose.Cells fournit des fonctionnalités robustes et un support sur plusieurs plates-formes, ce qui en fait un choix polyvalent.
 
 ## Ressources
 - [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/)

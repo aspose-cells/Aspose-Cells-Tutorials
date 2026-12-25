@@ -99,16 +99,22 @@ Quando si lavora con set di dati di grandi dimensioni in Aspose.Cells, tenere pr
 In questo tutorial, abbiamo esplorato come implementare separatori numerici personalizzati utilizzando Aspose.Cells per Java. Questa funzionalità è fondamentale per garantire la chiarezza e la precisione dei dati in diversi formati internazionali. Grazie a queste competenze, è possibile migliorare la leggibilità dei file Excel, adattandoli alle diverse preferenze regionali.
 Come passo successivo, valuta la possibilità di esplorare altre funzionalità di formattazione fornite da Aspose.Cells o di integrarle in progetti più ampi che richiedono capacità avanzate di manipolazione dei fogli di calcolo.
 ## Sezione FAQ
-1. **Come faccio a installare Aspose.Cells per Java?**
-   - Aggiungere la dipendenza tramite Maven o Gradle come mostrato nella sezione di configurazione.
-2. **Posso modificare i separatori dopo aver creato una cartella di lavoro?**
-   - Sì, puoi impostare separatori personalizzati in qualsiasi momento prima di salvare la cartella di lavoro.
-3. **In quali altri formati posso salvare la mia cartella di lavoro?**
-   - Aspose.Cells supporta vari formati, tra cui XLSX, CSV e PDF.
-4. **Ci sono delle limitazioni con la prova gratuita di Aspose.Cells?**
-   - La versione di prova gratuita potrebbe prevedere alcune restrizioni d'uso; durante la valutazione, si consiglia di procurarsi una licenza temporanea per ottenere l'accesso completo.
-5. **Come posso risolvere i problemi di formattazione nei file Excel?**
-   - Assicurati che le stringhe di formato personalizzate siano corrette e controlla che siano in linea con le impostazioni regionali previste dagli utenti finali.
+
+**Come faccio a installare Aspose.Cells per Java?**  
+Aggiungere la dipendenza tramite Maven o Gradle come mostrato nella sezione di configurazione.
+
+**Posso modificare i separatori dopo aver creato una cartella di lavoro?**  
+Sì, puoi impostare separatori personalizzati in qualsiasi momento prima di salvare la cartella di lavoro.
+
+**In quali altri formati posso salvare la mia cartella di lavoro?**  
+Aspose.Cells supporta vari formati, tra cui XLSX, CSV e PDF.
+
+**Ci sono delle limitazioni con la prova gratuita di Aspose.Cells?**  
+La versione di prova gratuita potrebbe prevedere alcune restrizioni d'uso; durante la valutazione, si consiglia di procurarsi una licenza temporanea per ottenere l'accesso completo.
+
+**Come posso risolvere i problemi di formattazione nei file Excel?**  
+Assicurati che le stringhe di formato personalizzate siano corrette e controlla che siano in linea con le impostazioni regionali previste dagli utenti finali.
+
 ## Risorse
 Per ulteriori informazioni, puoi esplorare queste risorse:
 - [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/java/)

@@ -148,20 +148,20 @@ Sie haben gelernt, wie Sie die Konfiguration von Druckaufträgen in Excel-Arbeit
 
 ## FAQ-Bereich
 
-1. **Was ist die Hauptverwendung von Aspose.Cells für Java?**
-   - Es wird zum programmgesteuerten Erstellen, Ändern und Verwalten von Excel-Dateien verwendet, ohne dass Microsoft Office installiert sein muss.
+**Was ist die Hauptverwendung von Aspose.Cells für Java?**  
+Es wird zum programmgesteuerten Erstellen, Ändern und Verwalten von Excel-Dateien verwendet, ohne dass Microsoft Office installiert sein muss.
 
-2. **Kann ich die Druckeinstellungen für mehrere Arbeitsblätter anpassen?**
-   - Ja, Sie können iterieren über `WorksheetCollection` um Konfigurationen einzeln oder in großen Mengen anzuwenden.
+**Kann ich die Druckeinstellungen für mehrere Arbeitsblätter anpassen?**  
+Ja, Sie können iterieren über `WorksheetCollection` um Konfigurationen einzeln oder in großen Mengen anzuwenden.
 
-3. **Wie verarbeitet Aspose.Cells große Datensätze effizient?**
-   - Es unterstützt speichereffiziente Vorgänge und Stapelverarbeitungstechniken zur Verwaltung großer Datensätze ohne Leistungseinbußen.
+**Wie verarbeitet Aspose.Cells große Datensätze effizient?**  
+Es unterstützt speichereffiziente Vorgänge und Stapelverarbeitungstechniken zur Verwaltung großer Datensätze ohne Leistungseinbußen.
 
-4. **Was passiert, wenn meine Druckauftragseinstellungen nicht wie erwartet angewendet werden?**
-   - Stellen Sie sicher, dass Sie die richtige Einstellung vornehmen `PrintOrderType` und Speichern der Arbeitsmappe nach Änderungen. Überprüfen Sie Ihre Excel-Dateien auf überschreibende Konfigurationen.
+**Was passiert, wenn meine Druckauftragseinstellungen nicht wie erwartet angewendet werden?**  
+Stellen Sie sicher, dass Sie die richtige Einstellung vornehmen `PrintOrderType` und Speichern der Arbeitsmappe nach Änderungen. Überprüfen Sie Ihre Excel-Dateien auf überschreibende Konfigurationen.
 
-5. **Ist Aspose.Cells für Webanwendungen geeignet?**
-   - Absolut, es ist für die nahtlose Zusammenarbeit mit serverseitigen Java-Umgebungen konzipiert.
+**Ist Aspose.Cells für Webanwendungen geeignet?**  
+Absolut, es ist für die nahtlose Zusammenarbeit mit serverseitigen Java-Umgebungen konzipiert.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/cells/java/)

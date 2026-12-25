@@ -120,16 +120,20 @@ namespace Aspose.Cells.Examples.CSharp.Introduction
 
 ## FAQ 섹션
 
-1. **Aspose.Cells for .NET이란 무엇인가요?**
-   - .NET 애플리케이션 내에서 Excel 파일을 처리하기 위한 강력한 라이브러리입니다.
-2. **NuGet을 사용하여 Aspose.Cells를 어떻게 설치합니까?**
-   - 사용 `dotnet add package Aspose.Cells` 또는 `Install-Package Aspose.Cells` 패키지 관리자 콘솔에서.
-3. **라이브러리의 버전 번호를 확인하는 이유는 무엇입니까?**
-   - 호환성을 보장하고 서로 다른 소프트웨어 버전 간의 불일치로 인해 발생할 수 있는 잠재적 문제를 파악합니다.
-4. **Aspose.Cells를 무료로 사용할 수 있나요?**
-   - 네, 라이선스를 구매하기 전에 기능을 테스트해 볼 수 있는 무료 체험판이 있습니다.
-5. **.NET 프로젝트에서 Aspose.Cells를 사용할 때 일반적으로 발생하는 문제는 무엇입니까?**
-   - 일반적인 문제로는 종속성 누락이나 잘못된 버전 참조가 있으며, 이는 적절한 패키지 설치 및 관리를 통해 해결할 수 있습니다.
+**Aspose.Cells for .NET이란 무엇인가요?**  
+.NET 애플리케이션 내에서 Excel 파일을 처리하기 위한 강력한 라이브러리입니다.
+
+**NuGet을 사용하여 Aspose.Cells를 어떻게 설치합니까?**  
+사용 `dotnet add package Aspose.Cells` 또는 `Install-Package Aspose.Cells` 패키지 관리자 콘솔에서.
+
+**라이브러리의 버전 번호를 확인하는 이유는 무엇입니까?**  
+호환성을 보장하고 서로 다른 소프트웨어 버전 간의 불일치로 인해 발생할 수 있는 잠재적 문제를 파악합니다.
+
+**Aspose.Cells를 무료로 사용할 수 있나요?**  
+네, 라이선스를 구매하기 전에 기능을 테스트해 볼 수 있는 무료 체험판이 있습니다.
+
+**.NET 프로젝트에서 Aspose.Cells를 사용할 때 일반적으로 발생하는 문제는 무엇입니까?**  
+일반적인 문제로는 종속성 누락이나 잘못된 버전 참조가 있으며, 이는 적절한 패키지 설치 및 관리를 통해 해결할 수 있습니다.
 
 ## 자원
 - [선적 서류 비치](https://reference.aspose.com/cells/net/)

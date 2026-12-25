@@ -171,16 +171,21 @@ Ebben az oktatóanyagban megtanultad, hogyan hozhatsz létre és konfigurálhats
 Fedezze fel az Aspose.Cells további funkcióit, például a fejlett adatelemzési vagy diagramkészítési lehetőségeket, hogy továbbfejlessze alkalmazásait.
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells Java-hoz?**
-   Az Aspose.Cells for Java egy hatékony függvénykönyvtár, amelyet Excel-fájlok programozott kezelésére terveztek Java alkalmazásokban.
-2. **Használhatom az Aspose.Cells-t licenc nélkül?**
-   Igen, korlátozásokkal használhatod, ha ingyenes próbalicencet szerzel be a [Aspose weboldal](https://releases.aspose.com/cells/java/).
-3. **Hogyan kezeljem az érvénytelen egyéni számformátumokat?**
-   Kivételkezelés implementálása a következő környezetben: `setCustom` metódushívások a hibák kecses kezelésére.
-4. **Milyen gyakori problémák merülnek fel az Aspose.Cells használatakor?**
-   Gyakori kihívások közé tartozik a nagy adathalmazok kezelése és az érvényes egyéni formátumok biztosítása; ezek enyhíthetők a teljesítményoptimalizálási ajánlott gyakorlatok követésével.
-5. **Az Aspose.Cells kompatibilis az összes Excel verzióval?**
-   Igen, az Excel fájlformátumok és verziók széles skáláját támogatja.
+
+**Mi az Aspose.Cells Java-hoz?**  
+Az Aspose.Cells for Java egy hatékony függvénykönyvtár, amelyet Excel-fájlok programozott kezelésére terveztek Java alkalmazásokban.
+
+**Használhatom az Aspose.Cells-t licenc nélkül?**  
+Igen, korlátozásokkal használhatod, ha ingyenes próbalicencet szerzel be a [Aspose weboldal](https://releases.aspose.com/cells/java/).
+
+**Hogyan kezeljem az érvénytelen egyéni számformátumokat?**  
+Kivételkezelés implementálása a következő környezetben: `setCustom` metódushívások a hibák kecses kezelésére.
+
+**Milyen gyakori problémák merülnek fel az Aspose.Cells használatakor?**  
+Gyakori kihívások közé tartozik a nagy adathalmazok kezelése és az érvényes egyéni formátumok biztosítása; ezek enyhíthetők a teljesítményoptimalizálási ajánlott gyakorlatok követésével.
+
+**Az Aspose.Cells kompatibilis az összes Excel verzióval?**  
+Igen, az Excel fájlformátumok és verziók széles skáláját támogatja.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

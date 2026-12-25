@@ -171,16 +171,20 @@ Bây giờ bạn đã thành thạo việc cập nhật các ô văn bản phong
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Cells dành cho .NET là gì?**
-   - Một thư viện được thiết kế để tạo, xử lý và chuyển đổi các tệp Excel theo chương trình sử dụng C#.
-2. **Tôi có thể sử dụng Aspose.Cells mà không cần giấy phép không?**
-   - Có, nhưng có giới hạn. Nhận giấy phép tạm thời hoặc đầy đủ để truy cập không giới hạn vào tất cả các tính năng.
-3. **Làm thế nào để cài đặt Aspose.Cells vào dự án của tôi?**
-   - Sử dụng .NET CLI: `dotnet add package Aspose.Cells` hoặc Trình quản lý gói: `NuGet\Install-Package Aspose.Cells`.
-4. **Một số vấn đề thường gặp khi cập nhật ô văn bản có định dạng là gì?**
-   - Quên áp dụng các thay đổi bằng cách sử dụng `SetCharacters()` là một sự giám sát thường xuyên.
-5. **Làm thế nào để tối ưu hóa hiệu suất với các tệp Excel lớn?**
-   - Sử dụng xử lý hàng loạt và đảm bảo quản lý tài nguyên hợp lý bằng cách loại bỏ các đối tượng sau khi sử dụng.
+**Aspose.Cells dành cho .NET là gì?**  
+Một thư viện được thiết kế để tạo, xử lý và chuyển đổi các tệp Excel theo chương trình sử dụng C#.
+
+**Tôi có thể sử dụng Aspose.Cells mà không cần giấy phép không?**  
+Có, nhưng có giới hạn. Nhận giấy phép tạm thời hoặc đầy đủ để truy cập không giới hạn vào tất cả các tính năng.
+
+**Làm thế nào để cài đặt Aspose.Cells vào dự án của tôi?**  
+Sử dụng .NET CLI: `dotnet add package Aspose.Cells` hoặc Trình quản lý gói: `NuGet\Install-Package Aspose.Cells`.
+
+**Một số vấn đề thường gặp khi cập nhật ô văn bản có định dạng là gì?**  
+Quên áp dụng các thay đổi bằng cách sử dụng `SetCharacters()` là một sự giám sát thường xuyên.
+
+**Làm thế nào để tối ưu hóa hiệu suất với các tệp Excel lớn?**  
+Sử dụng xử lý hàng loạt và đảm bảo quản lý tài nguyên hợp lý bằng cách loại bỏ các đối tượng sau khi sử dụng.
 
 ## Tài nguyên
 

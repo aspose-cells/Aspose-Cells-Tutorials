@@ -169,20 +169,20 @@ Artık Aspose.Cells for Java kullanarak Excel Sorgu Tablolarını nasıl okuyaca
 
 ## SSS Bölümü
 
-1. **Java için Aspose.Cells nedir?**
-   - Microsoft Office'in kurulmasına gerek kalmadan, Java dilinde Excel dosyalarıyla çalışmanıza, oluşturmanıza, değiştirmenize ve dönüştürmenize olanak tanıyan bir kütüphanedir.
+**Java için Aspose.Cells nedir?**  
+Microsoft Office'in kurulmasına gerek kalmadan, Java dilinde Excel dosyalarıyla çalışmanıza, oluşturmanıza, değiştirmenize ve dönüştürmenize olanak tanıyan bir kütüphanedir.
 
-2. **Maven kullanarak Java için Aspose.Cells'i nasıl yüklerim?**
-   - Bağımlılığınızı ekleyin `pom.xml` Yukarıdaki kurulum bölümünde gösterildiği gibi.
+**Maven kullanarak Java için Aspose.Cells'i nasıl yüklerim?**  
+Bağımlılığınızı ekleyin `pom.xml` Yukarıdaki kurulum bölümünde gösterildiği gibi.
 
-3. **Birden fazla sorgu tablosunu aynı anda değiştirebilir miyim?**
-   - Evet, bir çalışma sayfasındaki tüm Sorgu Tabloları üzerinde yineleme yapabilir ve değişiklikleri programlı olarak uygulayabilirsiniz.
+**Birden fazla sorgu tablosunu aynı anda değiştirebilir miyim?**  
+Evet, bir çalışma sayfasındaki tüm Sorgu Tabloları üzerinde yineleme yapabilir ve değişiklikleri programlı olarak uygulayabilirsiniz.
 
-4. **Aspose.Cells kullanırken karşılaşılan yaygın sorunlar nelerdir?**
-   - Yaygın sorunlar arasında dosya yolu hataları veya lisanslama sorunları bulunur. Yolların doğru olduğundan ve lisansın düzgün ayarlandığından emin olun.
+**Aspose.Cells kullanırken karşılaşılan yaygın sorunlar nelerdir?**  
+Yaygın sorunlar arasında dosya yolu hataları veya lisanslama sorunları bulunur. Yolların doğru olduğundan ve lisansın düzgün ayarlandığından emin olun.
 
-5. **Aspose.Cells için desteği nasıl alabilirim?**
-   - Ziyaret edin [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9) Soru sormak veya mevcut tartışmalarda arama yapmak için.
+**Aspose.Cells için desteği nasıl alabilirim?**  
+Ziyaret edin [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9) Soru sormak veya mevcut tartışmalarda arama yapmak için.
 
 ## Kaynaklar
 - **Belgeler:** Ayrıntılı kılavuzları keşfedin [Aspose Hücreleri Belgeleri](https://reference.aspose.com/cells/java/)

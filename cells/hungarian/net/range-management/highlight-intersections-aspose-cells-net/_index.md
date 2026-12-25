@@ -139,16 +139,20 @@ Most már elsajátítottad, hogyan észlelheted és emelheted ki a metsző tarto
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells?**
-   - Egy könyvtár Excel-fájlok programozott kezeléséhez .NET környezetekben.
-2. **Hogyan telepítsem az Aspose.Cells-t?**
-   - Használja a NuGet csomagkezelőt vagy a .NET parancssori felületet a bemutatott módon.
-3. **Ez a módszer képes kezelni a nagyméretű Excel-táblázatokat?**
-   - Igen, megfelelő memóriakezeléssel és hatékony tartománykezeléssel.
-4. **Milyen stíluslehetőségek állnak rendelkezésre?**
-   - Testreszabás különféle tulajdonságok használatával, például `ForegroundColor`, `PatternType`, stb.
-5. **Ingyenesen használható az Aspose.Cells?**
-   - Próbaverzió érhető el; hosszabb használathoz licenc vásárlása szükséges.
+**Mi az Aspose.Cells?**  
+Egy könyvtár Excel-fájlok programozott kezeléséhez .NET környezetekben.
+
+**Hogyan telepítsem az Aspose.Cells-t?**  
+Használja a NuGet csomagkezelőt vagy a .NET parancssori felületet a bemutatott módon.
+
+**Ez a módszer képes kezelni a nagyméretű Excel-táblázatokat?**  
+Igen, megfelelő memóriakezeléssel és hatékony tartománykezeléssel.
+
+**Milyen stíluslehetőségek állnak rendelkezésre?**  
+Testreszabás különféle tulajdonságok használatával, például `ForegroundColor`, `PatternType`, stb.
+
+**Ingyenesen használható az Aspose.Cells?**  
+Próbaverzió érhető el; hosszabb használathoz licenc vásárlása szükséges.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

@@ -124,16 +124,21 @@ W tym przewodniku dowiesz się, jak załadować skoroszyt programu Excel, uzyska
 Poznaj dalsze funkcjonalności oferowane przez Aspose.Cells, takie jak manipulowanie wykresami i zaawansowane możliwości analizy danych.
 
 ## Sekcja FAQ
-1. **Jak poradzić sobie z błędami podczas ładowania pliku Excel?**
-   - Użyj bloków try-catch do zarządzania wyjątkami, takimi jak `FileLoadException`.
-2. **Czy mogę modyfikować inne obiekty oprócz pól tekstowych?**
-   - Tak, Aspose.Cells obsługuje szeroki zakres manipulacji kształtami, wykresami i nie tylko.
-3. **Czy można pracować z chronionymi plikami Excela?**
-   - Tak, możesz odblokować chronione arkusze lub skoroszyty za pomocą metod Aspose.Cells.
-4. **Co powinienem zrobić, jeśli mojej aplikacji zabraknie pamięci?**
-   - Zoptymalizuj swój kod poprzez prawidłowe rozmieszczanie obiektów i efektywne zarządzanie zasobami.
-5. **Jak zintegrować Aspose.Cells z innymi systemami?**
-   - Użyj rozbudowanego interfejsu API Aspose, aby połączyć dane programu Excel z bazami danych, usługami sieciowymi lub innymi aplikacjami.
+
+**Jak poradzić sobie z błędami podczas ładowania pliku Excel?**  
+Użyj bloków try-catch do zarządzania wyjątkami, takimi jak `FileLoadException`.
+
+**Czy mogę modyfikować inne obiekty oprócz pól tekstowych?**  
+Tak, Aspose.Cells obsługuje szeroki zakres manipulacji kształtami, wykresami i nie tylko.
+
+**Czy można pracować z chronionymi plikami Excela?**  
+Tak, możesz odblokować chronione arkusze lub skoroszyty za pomocą metod Aspose.Cells.
+
+**Co powinienem zrobić, jeśli mojej aplikacji zabraknie pamięci?**  
+Zoptymalizuj swój kod poprzez prawidłowe rozmieszczanie obiektów i efektywne zarządzanie zasobami.
+
+**Jak zintegrować Aspose.Cells z innymi systemami?**  
+Użyj rozbudowanego interfejsu API Aspose, aby połączyć dane programu Excel z bazami danych, usługami sieciowymi lub innymi aplikacjami.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells dla .NET](https://reference.aspose.com/cells/net/)

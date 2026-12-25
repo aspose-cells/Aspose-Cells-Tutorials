@@ -161,20 +161,20 @@ Chúng tôi khuyến khích bạn [hãy thử thực hiện giải pháp này](h
 
 ## Phần Câu hỏi thường gặp (H2)
 
-1. **Làm thế nào tôi có thể lọc ra những ô không trống?**
-   - Sử dụng `matchNonBlanks` phương pháp nhắm vào các ô không trống.
+**Làm thế nào tôi có thể lọc ra những ô không trống?**  
+Sử dụng `matchNonBlanks` phương pháp nhắm vào các ô không trống.
 
-2. **Tôi phải làm sao nếu muốn áp dụng bộ lọc trên nhiều cột?**
-   - Gọi `matchBlanks` hoặc `matchNonBlanks` cho mỗi chỉ mục cột mà bạn muốn lọc.
+**Tôi phải làm sao nếu muốn áp dụng bộ lọc trên nhiều cột?**  
+Gọi `matchBlanks` hoặc `matchNonBlanks` cho mỗi chỉ mục cột mà bạn muốn lọc.
 
-3. **Aspose.Cells có thể xử lý các tệp Excel lớn một cách hiệu quả không?**
-   - Có, nó được thiết kế để hoạt động hiệu quả với các tập dữ liệu lớn.
+**Aspose.Cells có thể xử lý các tệp Excel lớn một cách hiệu quả không?**  
+Có, nó được thiết kế để hoạt động hiệu quả với các tập dữ liệu lớn.
 
-4. **Tôi phải làm sao nếu gặp lỗi cấp phép trong quá trình thiết lập?**
-   - Đảm bảo đường dẫn tệp giấy phép của bạn là chính xác và phiên bản thư viện khớp với giấy phép của bạn.
+**Tôi phải làm sao nếu gặp lỗi cấp phép trong quá trình thiết lập?**  
+Đảm bảo đường dẫn tệp giấy phép của bạn là chính xác và phiên bản thư viện khớp với giấy phép của bạn.
 
-5. **Có hỗ trợ cho các định dạng bảng tính khác không?**
-   - Aspose.Cells hỗ trợ nhiều định dạng khác nhau như XLSX, CSV, ODS, v.v.
+**Có hỗ trợ cho các định dạng bảng tính khác không?**  
+Aspose.Cells hỗ trợ nhiều định dạng khác nhau như XLSX, CSV, ODS, v.v.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/java/)

@@ -147,16 +147,20 @@ Bu eğitimde, Aspose.Cells for .NET kullanarak Excel çalışma kitaplarını na
 
 ## SSS Bölümü
 
-1. **Aspose.Cells for .NET nedir?**
-   - .NET ortamlarında Excel dosyalarını programlı olarak yönetmek için kapsamlı bir kütüphane.
-2. **Aspose.Cells for .NET'i nasıl kurarım?**
-   - Bunu projenize bağımlılık olarak eklemek için .NET CLI veya NuGet Paket Yöneticisini kullanın.
-3. **Lisans olmadan Aspose.Cells'i kullanabilir miyim?**
-   - Evet, ancak sınırlı işlevselliğe sahip. Tam yetenekler için geçici veya satın alınmış bir lisans edinmeyi düşünün.
-4. **Aspose.Cells kullanırken karşılaşılan yaygın sorunlar nelerdir?**
-   - Doğru .NET sürümüne sahip olduğunuzdan ve kütüphanenin tüm özellikler için uygun şekilde lisanslandığından emin olun.
-5. **Sorun yaşarsam nereden destek alabilirim?**
-   - Ziyaret edin [Aspose forumu](https://forum.aspose.com/c/cells/9) Topluluk ve resmi destek için.
+**Aspose.Cells for .NET nedir?**  
+.NET ortamlarında Excel dosyalarını programlı olarak yönetmek için kapsamlı bir kütüphane.
+
+**Aspose.Cells for .NET'i nasıl kurarım?**  
+Bunu projenize bağımlılık olarak eklemek için .NET CLI veya NuGet Paket Yöneticisini kullanın.
+
+**Lisans olmadan Aspose.Cells'i kullanabilir miyim?**  
+Evet, ancak sınırlı işlevselliğe sahip. Tam yetenekler için geçici veya satın alınmış bir lisans edinmeyi düşünün.
+
+**Aspose.Cells kullanırken karşılaşılan yaygın sorunlar nelerdir?**  
+Doğru .NET sürümüne sahip olduğunuzdan ve kütüphanenin tüm özellikler için uygun şekilde lisanslandığından emin olun.
+
+**Sorun yaşarsam nereden destek alabilirim?**  
+Ziyaret edin [Aspose forumu](https://forum.aspose.com/c/cells/9) Topluluk ve resmi destek için.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/cells/net/)

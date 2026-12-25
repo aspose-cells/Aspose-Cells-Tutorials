@@ -158,20 +158,20 @@ Excel dosyalarınızda grafik dönüştürme veya veri işleme gibi Aspose.Cells
 
 ## SSS Bölümü
 
-1. **Aspose.Cells'i Java için nasıl güncellerim?**
-   - Derleme aracınızın yapılandırmasındaki sürüm numarasını değiştirerek ve bağımlılıkları yeniden içe aktararak güncelleyin.
+**Aspose.Cells'i Java için nasıl güncellerim?**  
+Derleme aracınızın yapılandırmasındaki sürüm numarasını değiştirerek ve bağımlılıkları yeniden içe aktararak güncelleyin.
 
-2. **Birden fazla Excel sayfasını tek bir PDF'ye dönüştürebilir miyim?**
-   - Evet, tüm çalışma sayfalarını tek bir belgede birleştirmek için PDF kaydetme seçeneklerini yapılandırın.
+**Birden fazla Excel sayfasını tek bir PDF'ye dönüştürebilir miyim?**  
+Evet, tüm çalışma sayfalarını tek bir belgede birleştirmek için PDF kaydetme seçeneklerini yapılandırın.
 
-3. **Büyük Excel dosyalarını yönetmenin en iyi yolu nedir?**
-   - Aspose.Cells'in bellek optimizasyon özelliklerini kullanın ve daha küçük parçalar halinde işlemeyi göz önünde bulundurun.
+**Büyük Excel dosyalarını yönetmenin en iyi yolu nedir?**  
+Aspose.Cells'in bellek optimizasyon özelliklerini kullanın ve daha küçük parçalar halinde işlemeyi göz önünde bulundurun.
 
-4. **Dönüştürme için dosya boyutunda bir sınır var mı?**
-   - Doğal bir sınır yoktur, ancak çok büyük dosyalarda performans düşebilir; yaklaşımınızı buna göre optimize edin.
+**Dönüştürme için dosya boyutunda bir sınır var mı?**  
+Doğal bir sınır yoktur, ancak çok büyük dosyalarda performans düşebilir; yaklaşımınızı buna göre optimize edin.
 
-5. **Sorun yaşarsam nasıl destek alabilirim?**
-   - Ziyaret etmek [Aspose'nin forumu](https://forum.aspose.com/c/cells/9) veya kontrol edin [belgeleme](https://reference.aspose.com/cells/java/) Sorun giderme ipuçları için.
+**Sorun yaşarsam nasıl destek alabilirim?**  
+Ziyaret etmek [Aspose'nin forumu](https://forum.aspose.com/c/cells/9) veya kontrol edin [belgeleme](https://reference.aspose.com/cells/java/) Sorun giderme ipuçları için.
 
 ## Kaynaklar
 

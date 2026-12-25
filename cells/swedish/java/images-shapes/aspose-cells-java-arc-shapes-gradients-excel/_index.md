@@ -170,16 +170,21 @@ Nu har du lärt dig hur du lägger till bågformer med gradientfyllningar i Exce
 **Nästa steg:** Experimentera genom att lägga till olika former eller integrera dina Excel-filer i större projekt.
 
 ## FAQ-sektion
-1. **Hur börjar jag använda Aspose.Cells för Java?**
-   - Installera biblioteket via Maven/Gradle och använd en licens om det behövs.
-2. **Kan jag lägga till andra former förutom bågar?**
-   - Ja, utforska `MsoDrawingType` för olika alternativ.
-3. **Vilka är de bästa metoderna för att hantera stora Excel-filer?**
-   - Använd strömmande API:er för att hantera data effektivt.
-4. **Hur kan jag anpassa gradienter ytterligare?**
-   - Experimentera med olika gradientstilar och färgstopp.
-5. **Är Aspose.Cells Java gratis att använda?**
-   - En testversion finns tillgänglig, men en licens kan krävas för full funktionalitet.
+
+**Hur börjar jag använda Aspose.Cells för Java?**  
+Installera biblioteket via Maven/Gradle och använd en licens om det behövs.
+
+**Kan jag lägga till andra former förutom bågar?**  
+Ja, utforska `MsoDrawingType` för olika alternativ.
+
+**Vilka är de bästa metoderna för att hantera stora Excel-filer?**  
+Använd strömmande API:er för att hantera data effektivt.
+
+**Hur kan jag anpassa gradienter ytterligare?**  
+Experimentera med olika gradientstilar och färgstopp.
+
+**Är Aspose.Cells Java gratis att använda?**  
+En testversion finns tillgänglig, men en licens kan krävas för full funktionalitet.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/cells/java/)

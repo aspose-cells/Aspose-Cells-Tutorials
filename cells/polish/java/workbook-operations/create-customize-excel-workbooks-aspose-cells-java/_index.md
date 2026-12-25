@@ -159,16 +159,21 @@ Omówiliśmy, jak tworzyć, zapisywać i dostosowywać skoroszyty za pomocą Asp
 Gotowy do rozpoczęcia wdrażania? Zdobądź bezpłatną wersję próbną lub tymczasową licencję już dziś!
 
 ## Sekcja FAQ
-1. **Jaki jest najlepszy sposób instalacji Aspose.Cells for Java w moim projekcie?**
-   - Użyj zarządzania zależnościami Maven lub Gradle, jak pokazano wcześniej.
-2. **Czy mogę dostosować dodatkowe właściwości w skoroszycie za pomocą Aspose.Cells?**
-   - Tak, poza wbudowanymi właściwościami można również ustawić niestandardowe właściwości dokumentu.
-3. **Czy istnieje limit liczby skoroszytów, które mogę utworzyć jednocześnie?**
-   - Nie istnieją żadne ograniczenia; zarządzaj zasobami zgodnie z wydajnością swojego systemu.
-4. **Jak obsługiwać duże zbiory danych w Aspose.Cells?**
-   - Zoptymalizuj zarządzanie pamięcią i rozważ wykorzystanie strumieni do przetwarzania dużych plików.
-5. **Gdzie mogę znaleźć bardziej zaawansowane przykłady wykorzystania Aspose.Cells?**
-   - Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/cells/java/) aby uzyskać kompleksowe przewodniki i samouczki.
+
+**Jaki jest najlepszy sposób instalacji Aspose.Cells for Java w moim projekcie?**  
+Użyj zarządzania zależnościami Maven lub Gradle, jak pokazano wcześniej.
+
+**Czy mogę dostosować dodatkowe właściwości w skoroszycie za pomocą Aspose.Cells?**  
+Tak, poza wbudowanymi właściwościami można również ustawić niestandardowe właściwości dokumentu.
+
+**Czy istnieje limit liczby skoroszytów, które mogę utworzyć jednocześnie?**  
+Nie istnieją żadne ograniczenia; zarządzaj zasobami zgodnie z wydajnością swojego systemu.
+
+**Jak obsługiwać duże zbiory danych w Aspose.Cells?**  
+Zoptymalizuj zarządzanie pamięcią i rozważ wykorzystanie strumieni do przetwarzania dużych plików.
+
+**Gdzie mogę znaleźć bardziej zaawansowane przykłady wykorzystania Aspose.Cells?**  
+Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/cells/java/) aby uzyskać kompleksowe przewodniki i samouczki.
 
 ## Zasoby
 - **Dokumentacja**: [Aspose.Cells Dokumentacja Java](https://reference.aspose.com/cells/java/)

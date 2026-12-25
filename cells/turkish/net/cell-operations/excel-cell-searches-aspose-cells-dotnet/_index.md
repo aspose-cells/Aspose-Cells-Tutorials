@@ -189,20 +189,20 @@ Başlamaya hazır mısınız? Kaynaklarımızı keşfedin ve bu çözümleri bug
 
 ## SSS Bölümü
 
-1. **Aspose.Cells for .NET nedir?**
-   - .NET uygulamalarınızda Excel dosyalarıyla çalışmanıza olanak tanıyan, hücre araması da dahil olmak üzere geniş yelpazede işlevler sunan bir kütüphane.
+**Aspose.Cells for .NET nedir?**  
+.NET uygulamalarınızda Excel dosyalarıyla çalışmanıza olanak tanıyan, hücre araması da dahil olmak üzere geniş yelpazede işlevler sunan bir kütüphane.
 
-2. **Aspose.Cells'i projeme nasıl yüklerim?**
-   - Yukarıda gösterildiği gibi .NET CLI veya Paket Yöneticisini kullanarak bunu proje bağımlılıklarınıza ekleyin.
+**Aspose.Cells'i projeme nasıl yüklerim?**  
+Yukarıda gösterildiği gibi .NET CLI veya Paket Yöneticisini kullanarak bunu proje bağımlılıklarınıza ekleyin.
 
-3. **Aspose.Cells'i ücretsiz kullanabilir miyim?**
-   - Evet, ücretsiz denemeyle başlayabilirsiniz, ancak tüm işlevlerden ve destekten yararlanmak için bir lisansa ihtiyacınız olacak.
+**Aspose.Cells'i ücretsiz kullanabilir miyim?**  
+Evet, ücretsiz denemeyle başlayabilirsiniz, ancak tüm işlevlerden ve destekten yararlanmak için bir lisansa ihtiyacınız olacak.
 
-4. **FindOptions kullanırken karşılaşılan yaygın sorunlar nelerdir?**
-   - Şunların sağlanmasını temin edin: `LookInType` Ve `LookAtType` Beklenmeyen sonuçlardan kaçınmak için ayarların arama kriterlerinize uygun olduğundan emin olun.
+**FindOptions kullanırken karşılaşılan yaygın sorunlar nelerdir?**  
+Şunların sağlanmasını temin edin: `LookInType` Ve `LookAtType` Beklenmeyen sonuçlardan kaçınmak için ayarların arama kriterlerinize uygun olduğundan emin olun.
 
-5. **Büyük Excel dosyalarında arama yaparken performansı nasıl optimize edebilirim?**
-   - Hedefli aramalara odaklanın, hafızayı akıllıca yönetin ve verimli kodlama uygulamalarını kullanın.
+**Büyük Excel dosyalarında arama yaparken performansı nasıl optimize edebilirim?**  
+Hedefli aramalara odaklanın, hafızayı akıllıca yönetin ve verimli kodlama uygulamalarını kullanın.
 
 ## Kaynaklar
 

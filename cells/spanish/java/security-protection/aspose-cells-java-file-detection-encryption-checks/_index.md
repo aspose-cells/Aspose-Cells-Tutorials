@@ -156,20 +156,20 @@ En este tutorial, exploramos cómo detectar formatos de archivo y comprobar el e
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Cells para Java?**
-   - Una potente biblioteca para trabajar con archivos de hojas de cálculo en Java.
-   
-2. **¿Cómo puedo verificar si un archivo está encriptado usando Aspose.Cells?**
-   - Utilice el `isEncrypted` método de la `FileFormatInfo` objeto.
+**¿Qué es Aspose.Cells para Java?**  
+Una potente biblioteca para trabajar con archivos de hojas de cálculo en Java.
 
-3. **¿Puedo detectar múltiples formatos de archivos a la vez?**
-   - Sí, itere sobre un directorio para aplicar la detección de formato en cada archivo.
+**¿Cómo puedo verificar si un archivo está encriptado usando Aspose.Cells?**  
+Utilice el `isEncrypted` método de la `FileFormatInfo` objeto.
 
-4. **¿Cuáles son los problemas comunes al detectar formatos de archivos?**
-   - Asegúrese de que la ruta sea correcta y los tipos de archivos válidos; verifique si hay excepciones relacionadas con los permisos de acceso a archivos.
+**¿Puedo detectar múltiples formatos de archivos a la vez?**  
+Sí, itere sobre un directorio para aplicar la detección de formato en cada archivo.
 
-5. **¿Aspose.Cells es compatible con todas las versiones de Java?**
-   - Es compatible con Java 8 y versiones posteriores, lo que garantiza una amplia compatibilidad.
+**¿Cuáles son los problemas comunes al detectar formatos de archivos?**  
+Asegúrese de que la ruta sea correcta y los tipos de archivos válidos; verifique si hay excepciones relacionadas con los permisos de acceso a archivos.
+
+**¿Aspose.Cells es compatible con todas las versiones de Java?**  
+Es compatible con Java 8 y versiones posteriores, lo que garantiza una amplia compatibilidad.
 
 ## Recursos
 

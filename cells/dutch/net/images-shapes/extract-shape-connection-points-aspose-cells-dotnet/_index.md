@@ -94,16 +94,22 @@ Je hebt geleerd hoe je shape connection points kunt extraheren met Aspose.Cells 
 - Experimenteer met andere tekenobjecten en hun eigenschappen.
 - Ontdek de integratie met databasesystemen om datagestuurde workflows te automatiseren.
 ## FAQ-sectie
-1. **Wat zijn verbindingspunten?**
-   Verbindingspunten zijn specifieke locaties op een vorm die worden gebruikt voor het verbinden van lijnen of pijlen. Deze zijn belangrijk in stroomdiagrammen en diagrammen.
-2. **Hoe kan ik meerdere vormen tegelijk verwerken?**
-   Herhaal over de `Shapes` verzameling van uw werkblad om elke vorm afzonderlijk te verwerken.
-3. **Is Aspose.Cells gratis te gebruiken?**
-   U kunt beginnen met een gratis proefperiode, maar voor uitgebreid gebruik heeft u een licentie nodig.
-4. **Kan ik andere Excel-elementen bewerken met Aspose.Cells?**
-   Ja, Aspose.Cells biedt naast vormen ook uitgebreide functionaliteiten zoals cellen, werkbladen en gegevensmanipulatie.
-5. **Wat moet ik doen als ik een fout tegenkom?**
-   Controleer de syntaxis en zorg ervoor dat uw bibliotheekversie up-to-date is. Raadpleeg de documentatie of forums van Aspose voor specifieke problemen.
+
+**Wat zijn verbindingspunten?**  
+Verbindingspunten zijn specifieke locaties op een vorm die worden gebruikt voor het verbinden van lijnen of pijlen. Deze zijn belangrijk in stroomdiagrammen en diagrammen.
+
+**Hoe kan ik meerdere vormen tegelijk verwerken?**  
+Herhaal over de `Shapes` verzameling van uw werkblad om elke vorm afzonderlijk te verwerken.
+
+**Is Aspose.Cells gratis te gebruiken?**  
+U kunt beginnen met een gratis proefperiode, maar voor uitgebreid gebruik heeft u een licentie nodig.
+
+**Kan ik andere Excel-elementen bewerken met Aspose.Cells?**  
+Ja, Aspose.Cells biedt naast vormen ook uitgebreide functionaliteiten zoals cellen, werkbladen en gegevensmanipulatie.
+
+**Wat moet ik doen als ik een fout tegenkom?**  
+Controleer de syntaxis en zorg ervoor dat uw bibliotheekversie up-to-date is. Raadpleeg de documentatie of forums van Aspose voor specifieke problemen.
+
 ## Bronnen
 - [Aspose.Cells .NET-documentatie](https://reference.aspose.com/cells/net/)
 - [Aspose.Cells .NET downloaden](https://releases.aspose.com/cells/net/)

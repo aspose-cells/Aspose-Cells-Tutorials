@@ -137,16 +137,21 @@ Artık Aspose.Cells for .NET kullanarak önceden imzalanmış bir Excel dosyası
 Becerilerinizi daha da ileri götürmeye hazır mısınız? Bu çözümü bir sonraki projenizde uygulamaya çalışın!
 
 ## SSS Bölümü
-1. **Excel dosyalarında dijital imza nedir?**
-   - Dijital imza, belgeleri dijital olarak imzalamaya benzer şekilde Excel dosyasının gerçekliğini ve bütünlüğünü doğrular.
-2. **Aspose.Cells ile mevcut imzaları kaldırabilir veya düzenleyebilir miyim?**
-   - Aspose.Cells imzaları yönetmenize izin verir ancak doğrudan kaldırmanıza izin vermez; bunun yerine gerekirse belgeyi yeniden imzalayabilirsiniz.
-3. **Aspose.Cells'de dijital imza süreci ne kadar güvenli?**
-   - Yüksek güvenliği sağlamak için endüstri standardı şifreleme yöntemlerini kullanır.
-4. **Dijital imza eklerken karşılaşılan yaygın sorunlar nelerdir?**
-   - Hatalı sertifika yolları veya parolalar kimlik doğrulama hatalarına yol açabilir.
-5. **Aspose.Cells'i ücretsiz kullanabilir miyim?**
-   - Evet, ücretsiz deneme sürümü mevcut; ancak ticari kullanım için lisans gerekiyor.
+
+**Excel dosyalarında dijital imza nedir?**  
+Dijital imza, belgeleri dijital olarak imzalamaya benzer şekilde Excel dosyasının gerçekliğini ve bütünlüğünü doğrular.
+
+**Aspose.Cells ile mevcut imzaları kaldırabilir veya düzenleyebilir miyim?**  
+Aspose.Cells imzaları yönetmenize izin verir ancak doğrudan kaldırmanıza izin vermez; bunun yerine gerekirse belgeyi yeniden imzalayabilirsiniz.
+
+**Aspose.Cells'de dijital imza süreci ne kadar güvenli?**  
+Yüksek güvenliği sağlamak için endüstri standardı şifreleme yöntemlerini kullanır.
+
+**Dijital imza eklerken karşılaşılan yaygın sorunlar nelerdir?**  
+Hatalı sertifika yolları veya parolalar kimlik doğrulama hatalarına yol açabilir.
+
+**Aspose.Cells'i ücretsiz kullanabilir miyim?**  
+Evet, ücretsiz deneme sürümü mevcut; ancak ticari kullanım için lisans gerekiyor.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/)

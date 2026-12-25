@@ -174,16 +174,21 @@ A pivot tábla forrásadatainak Aspose.Cells segítségével történő módosí
 Ebben az útmutatóban megtanultad, hogyan módosíthatod egy pivottábla forrásadatait a következő használatával: **Aspose.Cells Java-hoz**Ez a megközelítés biztosítja, hogy az összes konfiguráció változatlan maradjon az alapul szolgáló adathalmaz frissítése során. További felfedezés céljából érdemes lehet kipróbálni az Aspose.Cells által kínált egyéb funkciókat, hogy teljes mértékben kihasználhassa a projektjeiben rejlő lehetőségeket.
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells?**
-   - Az Aspose.Cells for Java egy olyan könyvtár, amely lehetővé teszi az Excel fájlok programozott kezelését anélkül, hogy telepíteni kellene a Microsoft Office-t.
-2. **Frissíthetek egyszerre több pivot táblát?**
-   - Igen, végigmehet a munkalapokon, és szükség szerint alkalmazhat módosításokat minden egyes kimutatástáblára.
-3. **Hogyan kezeljem a kivételeket a fájl mentése során?**
-   - A mentési művelet során a try-catch blokkokkal kezelheti az IO-val vagy formátummal kapcsolatos kivételeket.
-4. **Mik azok az elnevezett tartományok az Excelben?**
-   - Az elnevezett tartományok lehetővé teszik, hogy címkét adjon meg egy adott cellához vagy cellatartományhoz, így a képletek és függvények olvashatóbbak lesznek.
-5. **Ingyenesen használható az Aspose.Cells?**
-   - Bár van egy ingyenes próbaverzió, a teljes funkciók használatához licenc vásárlása szükséges.
+
+**Mi az Aspose.Cells?**  
+Az Aspose.Cells for Java egy olyan könyvtár, amely lehetővé teszi az Excel fájlok programozott kezelését anélkül, hogy telepíteni kellene a Microsoft Office-t.
+
+**Frissíthetek egyszerre több pivot táblát?**  
+Igen, végigmehet a munkalapokon, és szükség szerint alkalmazhat módosításokat minden egyes kimutatástáblára.
+
+**Hogyan kezeljem a kivételeket a fájl mentése során?**  
+A mentési művelet során a try-catch blokkokkal kezelheti az IO-val vagy formátummal kapcsolatos kivételeket.
+
+**Mik azok az elnevezett tartományok az Excelben?**  
+Az elnevezett tartományok lehetővé teszik, hogy címkét adjon meg egy adott cellához vagy cellatartományhoz, így a képletek és függvények olvashatóbbak lesznek.
+
+**Ingyenesen használható az Aspose.Cells?**  
+Bár van egy ingyenes próbaverzió, a teljes funkciók használatához licenc vásárlása szükséges.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

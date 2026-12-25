@@ -189,15 +189,19 @@ Készen állsz mélyebbre merülni? Látogass el a [Aspose dokumentáció](https
 
 ## GYIK szekció
 
-1. **Hogyan tudok Excel fájlt betölteni elérési út megadása nélkül?**
-   - Használjon streameket vagy URL-eket közvetlen fájlútvonalak helyett.
-2. **Az Aspose.Cells hatékonyan tudja kezelni a nagyon nagy Excel fájlokat?**
-   - Igen, nagy adathalmazokkal végzett teljesítményre van optimalizálva, de érdemes figyelembe venni a memóriakezelés legjobb gyakorlatait.
-3. **Milyen gyakori buktatók vannak a pivot táblák konfigurálásakor?**
-   - Győződjön meg arról, hogy a mezőindexek megegyeznek az adatstruktúrával, és kerülje az ütköző beállítások megadását (pl. rendezés és szűrés ugyanazon a mezőn).
-4. **Hogyan oldhatom meg a licenchibákat az Aspose.Cells fájlban?**
-   - Ellenőrizd a licencfájlod elérési útját, vagy kérj segítséget az Aspose ügyfélszolgálatától.
-5. **Használhatom az Aspose.Cells-t más Java keretrendszerekkel, például a Spring Boot-tal?**
-   - Abszolút! Jól integrálható különféle Java környezetekbe és keretrendszerekbe.
+**Hogyan tudok Excel fájlt betölteni elérési út megadása nélkül?**  
+Használjon streameket vagy URL-eket közvetlen fájlútvonalak helyett.
+
+**Az Aspose.Cells hatékonyan tudja kezelni a nagyon nagy Excel fájlokat?**  
+Igen, nagy adathalmazokkal végzett teljesítményre van optimalizálva, de érdemes figyelembe venni a memóriakezelés legjobb gyakorlatait.
+
+**Milyen gyakori buktatók vannak a pivot táblák konfigurálásakor?**  
+Győződjön meg arról, hogy a mezőindexek megegyeznek az adatstruktúrával, és kerülje az ütköző beállítások megadását (pl. rendezés és szűrés ugyanazon a mezőn).
+
+**Hogyan oldhatom meg a licenchibákat az Aspose.Cells fájlban?**  
+Ellenőrizd a licencfájlod elérési útját, vagy kérj segítséget az Aspose ügyfélszolgálatától.
+
+**Használhatom az Aspose.Cells-t más Java keretrendszerekkel, például a Spring Boot-tal?**  
+Abszolút! Jól integrálható különféle Java környezetekbe és keretrendszerekbe.
 
 Fedezzen fel többet itt: [Az Aspose hivatalos forrásai](https://releases.aspose.com/cells/java/) és ha segítségre van szükséged, ne habozz megkérdezni a közösséget az [támogató fórum](https://forum.aspose.com/c/cells/9)Jó kódolást!

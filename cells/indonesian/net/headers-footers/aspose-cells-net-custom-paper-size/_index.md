@@ -119,16 +119,22 @@ Menetapkan ukuran kertas khusus dengan Aspose.Cells mudah namun ampuh. Dengan me
 
 Siap untuk mencobanya sendiri? Mulailah menerapkan pengaturan ukuran kertas khusus Anda hari ini!
 ## GYIK szekció
-1. **Bagaimana cara mengatur ukuran kertas khusus dalam inci?**
-   - Használd a `PageSetup.CustomPaperSize` metode, menentukan dimensi sebagai parameter.
-2. **Bisakah Aspose.Cells menangani format file lain selain PDF?**
-   - Ya, ini mendukung berbagai format seperti Excel, CSV, dan banyak lagi.
-3. **Bagaimana jika dokumen saya melebihi batas memori?**
-   - Pertimbangkan untuk mengoptimalkan kode Anda atau menggunakan lisensi sementara untuk kapasitas yang lebih tinggi.
-4. **Di mana saya dapat menemukan dukungan jika saya mengalami masalah?**
-   - Látogassa meg a [Aspose fórum](https://forum.aspose.com/c/cells/9) közösségi és szakmai segítségért.
-5. **Apakah ada cara untuk menguji fitur Aspose.Cells sebelum membeli?**
-   - Ya, Anda dapat memulai dengan uji coba gratis atau meminta lisensi sementara.
+
+**Bagaimana cara mengatur ukuran kertas khusus dalam inci?**  
+Használd a `PageSetup.CustomPaperSize` metode, menentukan dimensi sebagai parameter.
+
+**Bisakah Aspose.Cells menangani format file lain selain PDF?**  
+Ya, ini mendukung berbagai format seperti Excel, CSV, dan banyak lagi.
+
+**Bagaimana jika dokumen saya melebihi batas memori?**  
+Pertimbangkan untuk mengoptimalkan kode Anda atau menggunakan lisensi sementara untuk kapasitas yang lebih tinggi.
+
+**Di mana saya dapat menemukan dukungan jika saya mengalami masalah?**  
+Látogassa meg a [Aspose fórum](https://forum.aspose.com/c/cells/9) közösségi és szakmai segítségért.
+
+**Apakah ada cara untuk menguji fitur Aspose.Cells sebelum membeli?**  
+Ya, Anda dapat memulai dengan uji coba gratis atau meminta lisensi sementara.
+
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells .NET referencia](https://reference.aspose.com/cells/net/)
 - **Letöltés**: [Rilis Aspose untuk .NET](https://releases.aspose.com/cells/net/)

@@ -164,20 +164,20 @@ Készen áll a megvalósításra? Kezdje a környezet beállításával, és kez
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells Java-hoz?**
-   - Ez egy hatékony könyvtár, amely Excel-fájlok programozott létrehozására, módosítására és konvertálására szolgál.
+**Mi az Aspose.Cells Java-hoz?**  
+Ez egy hatékony könyvtár, amely Excel-fájlok programozott létrehozására, módosítására és konvertálására szolgál.
 
-2. **Hogyan szerezhetek licencet az Aspose.Cells-hez?**
-   - Ingyenes próbaverziót igényelhet, vagy teljes licencet vásárolhat a következő címen: [Aspose weboldal](https://purchase.aspose.com/buy).
+**Hogyan szerezhetek licencet az Aspose.Cells-hez?**  
+Ingyenes próbaverziót igényelhet, vagy teljes licencet vásárolhat a következő címen: [Aspose weboldal](https://purchase.aspose.com/buy).
 
-3. **Használhatok egyéni betűtípusokat minden típusú Excel dokumentumban?**
-   - Igen, az egyéni betűtípusok alkalmazhatók különféle dokumentumtípusokra, amennyiben azokat az Aspose.Cells támogatja.
+**Használhatok egyéni betűtípusokat minden típusú Excel dokumentumban?**  
+Igen, az egyéni betűtípusok alkalmazhatók különféle dokumentumtípusokra, amennyiben azokat az Aspose.Cells támogatja.
 
-4. **Mit tegyek, ha egy betűtípus nem jelenik meg megfelelően?**
-   - Győződjön meg arról, hogy a betűtípusfájl elérési útja helyes, és hogy az alkalmazás elérhető.
+**Mit tegyek, ha egy betűtípus nem jelenik meg megfelelően?**  
+Győződjön meg arról, hogy a betűtípusfájl elérési útja helyes, és hogy az alkalmazás elérhető.
 
-5. **Vannak-e korlátozások az általam használható egyéni betűtípusok számára vonatkozóan?**
-   - Bár nincs explicit korlát, ügyeljen a rendszer erőforrásaira, amikor számos vagy nagyméretű betűtípusfájlt használ.
+**Vannak-e korlátozások az általam használható egyéni betűtípusok számára vonatkozóan?**  
+Bár nincs explicit korlát, ügyeljen a rendszer erőforrásaira, amikor számos vagy nagyméretű betűtípusfájlt használ.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

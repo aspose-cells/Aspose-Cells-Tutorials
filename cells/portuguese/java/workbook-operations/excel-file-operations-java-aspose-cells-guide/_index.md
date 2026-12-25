@@ -173,16 +173,20 @@ Neste tutorial, você aprendeu a carregar uma pasta de trabalho do Excel usando 
 
 ## Seção de perguntas frequentes
 
-1. **Como lidar com arquivos grandes do Excel com o Aspose.Cells?**
-   - Use técnicas eficientes de gerenciamento de memória e otimize as operações de leitura/gravação.
-2. **Posso modificar um arquivo Excel existente usando o Aspose.Cells Java?**
-   - Sim, você pode carregar o arquivo, fazer alterações e salvá-lo novamente no disco sem problemas.
-3. **Quais são os requisitos de sistema para executar o Aspose.Cells Java?**
-   - É recomendado usar o JDK versão 8 ou superior junto com o IDE de sua escolha.
-4. **Existe uma maneira de lidar com erros durante o carregamento da pasta de trabalho?**
-   - Implemente o tratamento de exceções em seu código para detectar e gerenciar quaisquer problemas de forma eficaz.
-5. **Como posso verificar se um intervalo nomeado tem links externos?**
-   - Use o `getReferredAreas(true)` método e inspecionar cada `ReferredArea` para links externos.
+**Como lidar com arquivos grandes do Excel com o Aspose.Cells?**  
+Use técnicas eficientes de gerenciamento de memória e otimize as operações de leitura/gravação.
+
+**Posso modificar um arquivo Excel existente usando o Aspose.Cells Java?**  
+Sim, você pode carregar o arquivo, fazer alterações e salvá-lo novamente no disco sem problemas.
+
+**Quais são os requisitos de sistema para executar o Aspose.Cells Java?**  
+É recomendado usar o JDK versão 8 ou superior junto com o IDE de sua escolha.
+
+**Existe uma maneira de lidar com erros durante o carregamento da pasta de trabalho?**  
+Implemente o tratamento de exceções em seu código para detectar e gerenciar quaisquer problemas de forma eficaz.
+
+**Como posso verificar se um intervalo nomeado tem links externos?**  
+Use o `getReferredAreas(true)` método e inspecionar cada `ReferredArea` para links externos.
 
 ## Recursos
 - [Documentação do Aspose.Cells](https://reference.aspose.com/cells/java)

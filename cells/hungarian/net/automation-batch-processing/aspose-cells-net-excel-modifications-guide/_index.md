@@ -115,16 +115,21 @@ Ebben az útmutatóban azt vizsgáltuk meg, hogyan használható az Aspose.Cells
 Készen állsz az Excel-feladatok automatizálására? Merülj el az Aspose.Cells for .NET világában még ma, és forradalmasítsd a táblázatkezelést!
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells .NET-hez?**
-   - Egy hatékony könyvtár, amely lehetővé teszi a fejlesztők számára, hogy programozottan hozzanak létre, szerkesszenek és konvertáljanak Excel-fájlokat.
-2. **Használhatom az Aspose.Cells-t licenc nélkül?**
-   - Igen, de korlátozásokkal. Fontolja meg egy ideiglenes vagy teljes licenc beszerzését a korlátlan használat érdekében.
-3. **Lehetséges egyszerre több oszlopot beszúrni?**
-   - Igen, megadhatja az oszlopok számát és pozícióját a következővel: `Cells.InsertColumn`.
-4. **Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**
-   - Optimalizálja az erőforrás-gazdálkodást az objektumok elkészülte utáni megsemmisítésével és az adatok kezelhető adatcsomagokban történő feldolgozásával.
-5. **Milyen speciális funkciói vannak az Aspose.Cells for .NET-nek?**
-   - Az alapvető módosításokon túl támogatja a diagramok létrehozását, a pivot táblázatokat és a feltételes formázást, többek között.
+
+**Mi az Aspose.Cells .NET-hez?**  
+Egy hatékony könyvtár, amely lehetővé teszi a fejlesztők számára, hogy programozottan hozzanak létre, szerkesszenek és konvertáljanak Excel-fájlokat.
+
+**Használhatom az Aspose.Cells-t licenc nélkül?**  
+Igen, de korlátozásokkal. Fontolja meg egy ideiglenes vagy teljes licenc beszerzését a korlátlan használat érdekében.
+
+**Lehetséges egyszerre több oszlopot beszúrni?**  
+Igen, megadhatja az oszlopok számát és pozícióját a következővel: `Cells.InsertColumn`.
+
+**Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**  
+Optimalizálja az erőforrás-gazdálkodást az objektumok elkészülte utáni megsemmisítésével és az adatok kezelhető adatcsomagokban történő feldolgozásával.
+
+**Milyen speciális funkciói vannak az Aspose.Cells for .NET-nek?**  
+Az alapvető módosításokon túl támogatja a diagramok létrehozását, a pivot táblázatokat és a feltételes formázást, többek között.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/net/)

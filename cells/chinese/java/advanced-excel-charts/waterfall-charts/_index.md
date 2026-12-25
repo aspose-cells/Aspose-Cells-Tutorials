@@ -140,27 +140,30 @@ Aspose.Cells 让您在任何服务器、CI 管道或桌面上生成 Excel 图表
 ### 在哪里可以找到更多 Aspose.Cells for Java 的资源和示例？
 请访问完整文档：Aspose.Cells Java API 参考 [Aspose.Cells Java API reference](https://reference.aspose.com/cells/java/)。
 
-## 常见问题
+### How do I set the chart data range for a financial waterfall chart?
 
-**Q: How do I set the chart data range for a financial waterfall chart?**  
-**问：如何为财务瀑布图设置图表数据范围？**  
-A: 使用图表系列的 `add` 方法，传入包含数值的单元格范围，例如 `"B2:B6"`。
+### 如何为财务瀑布图设置图表数据范围？
+使用图表系列的 `add` 方法，传入包含数值的单元格范围，例如 `"B2:B6"`。
 
-**Q: Can I export the workbook to PDF instead of XLSX?**  
-**问：我可以将工作簿导出为 PDF 而不是 XLSX 吗？**  
-A: 可以，调用 `workbook.save("WaterfallChart.pdf", SaveFormat.PDF);` 生成 PDF 版本。
+### Can I export the workbook to PDF instead of XLSX?
 
-**Q: What if I need to create a waterfall chart with more categories?**  
-**问：如果需要创建包含更多类别的瀑布图怎么办？**  
-A: 扩展数值列和类别列的范围，然后相应更新 `add` 和 `setCategoryData` 调用。
+### 我可以将工作簿导出为 PDF 而不是 XLSX 吗？
+可以，调用 `workbook.save("WaterfallChart.pdf", SaveFormat.PDF);` 生成 PDF 版本。
 
-**Q: Is there a way to automatically format positive and negative bars?**  
-**问：有没有办法自动为正负柱形设置格式？**  
-A: 遍历 `Series` 集合，根据每个值的正负设置 `FillFormat` 颜色；Aspose.Cells 允许以编程方式应用条件格式。
+### What if I need to create a waterfall chart with more categories?
 
-**Q: Does Aspose.Cells support dynamic data updates for charts?**  
-**问：Aspose.Cells 是否支持图表的数据动态更新？**  
-A: 支持。修改单元格值后，只需重新保存工作簿——图表会自动反映新数据。
+### 如果需要创建包含更多类别的瀑布图怎么办？
+扩展数值列和类别列的范围，然后相应更新 `add` 和 `setCategoryData` 调用。
+
+### Is there a way to automatically format positive and negative bars?
+
+### 有没有办法自动为正负柱形设置格式？
+遍历 `Series` 集合，根据每个值的正负设置 `FillFormat` 颜色；Aspose.Cells 允许以编程方式应用条件格式。
+
+### Does Aspose.Cells support dynamic data updates for charts?
+
+### Aspose.Cells 是否支持图表的数据动态更新？
+支持。修改单元格值后，只需重新保存工作簿——图表会自动反映新数据。
 
 ---
 

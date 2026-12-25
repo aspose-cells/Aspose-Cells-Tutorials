@@ -124,16 +124,21 @@ Het maken en optimaliseren van Excel-bestanden met Aspose.Cells voor .NET kan uw
 Klaar om het uit te proberen? Implementeer deze technieken vandaag nog in uw projecten!
 
 ## FAQ-sectie
-1. **Hoe installeer ik Aspose.Cells voor .NET?**
-   - Gebruik .NET CLI of Package Manager zoals beschreven.
-2. **Kan ik Excel-bestanden maken zonder licentieproblemen?**
-   - Begin met de gratis proefperiode en vraag indien nodig een tijdelijke licentie aan.
-3. **Is het mogelijk om sneller Excel-bestanden te maken?**
-   - Ja, door het geheugengebruik te optimaliseren en eventueel parallelle verwerking te gebruiken.
-4. **Wat zijn enkele veelvoorkomende fouten bij het maken van Excel-bestanden?**
-   - Zorg ervoor dat paden correct zijn en dat bronnen goed worden beheerd.
-5. **Waar kan ik meer informatie over Aspose.Cells vinden?**
-   - Bezoek de [Aspose-documentatie](https://reference.aspose.com/cells/net/) voor gedetailleerde handleidingen en voorbeelden.
+
+**Hoe installeer ik Aspose.Cells voor .NET?**  
+Gebruik .NET CLI of Package Manager zoals beschreven.
+
+**Kan ik Excel-bestanden maken zonder licentieproblemen?**  
+Begin met de gratis proefperiode en vraag indien nodig een tijdelijke licentie aan.
+
+**Is het mogelijk om sneller Excel-bestanden te maken?**  
+Ja, door het geheugengebruik te optimaliseren en eventueel parallelle verwerking te gebruiken.
+
+**Wat zijn enkele veelvoorkomende fouten bij het maken van Excel-bestanden?**  
+Zorg ervoor dat paden correct zijn en dat bronnen goed worden beheerd.
+
+**Waar kan ik meer informatie over Aspose.Cells vinden?**  
+Bezoek de [Aspose-documentatie](https://reference.aspose.com/cells/net/) voor gedetailleerde handleidingen en voorbeelden.
 
 ## Bronnen
 - **Documentatie**: [Aspose.Cells .NET-documentatie](https://reference.aspose.com/cells/net/)

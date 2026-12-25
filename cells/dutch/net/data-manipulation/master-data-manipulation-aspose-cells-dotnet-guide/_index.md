@@ -208,14 +208,14 @@ Wilt u de mogelijkheden van Aspose.Cells verder verkennen? Overweeg dan het volg
 
 ## FAQ-sectie
 
-1. **Kan ik Aspose.Cells voor .NET gebruiken zonder licentie?**
-   - Ja, u kunt het in de proefmodus gebruiken met beperkingen of een tijdelijke licentie aanschaffen voor volledige functionaliteit.
+**Kan ik Aspose.Cells voor .NET gebruiken zonder licentie?**  
+Ja, u kunt het in de proefmodus gebruiken met beperkingen of een tijdelijke licentie aanschaffen voor volledige functionaliteit.
 
-2. **Hoe ga ik efficiënt om met grote datasets?**
-   - Gebruik batchverwerking en optimaliseer uw DataTable-structuur om het geheugengebruik effectief te beheren.
+**Hoe ga ik efficiënt om met grote datasets?**  
+Gebruik batchverwerking en optimaliseer uw DataTable-structuur om het geheugengebruik effectief te beheren.
 
-3. **Is Aspose.Cells compatibel met alle .NET-versies?**
-   - Ja, zowel .NET Framework als .NET Core/5+ versies worden ondersteund.
+**Is Aspose.Cells compatibel met alle .NET-versies?**  
+Ja, zowel .NET Framework als .NET Core/5+ versies worden ondersteund.
 
-4. **Kan ik de uitvoeropmaak van mijn rapporten aanpassen?**
-   - Absoluut! Aspose.Cells biedt uitgebreide opmaakopties om uw rapporten naar wens aan te passen.
+**Kan ik de uitvoeropmaak van mijn rapporten aanpassen?**  
+Absoluut! Aspose.Cells biedt uitgebreide opmaakopties om uw rapporten naar wens aan te passen.

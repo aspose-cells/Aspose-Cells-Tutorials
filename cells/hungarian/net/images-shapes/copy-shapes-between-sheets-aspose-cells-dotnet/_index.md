@@ -116,20 +116,20 @@ Készen állsz alkalmazni a tanultakat? Próbáld ki ezeket a technikákat a kö
 
 ## GYIK szekció
 
-1. **Hogyan telepíthetem az Aspose.Cells for .NET-et, ha nem használok .NET CLI-t?** 
-   A Visual Studio csomagkezelő konzolját a következőképpen használhatod: `PM> NuGet\Install-Package Aspose.Cells`.
+**Hogyan telepíthetem az Aspose.Cells for .NET-et, ha nem használok .NET CLI-t?**  
+A Visual Studio csomagkezelő konzolját a következőképpen használhatod: `PM> NuGet\Install-Package Aspose.Cells`.
 
-2. **Másolhatok más típusú alakzatokat is a szövegdobozokon és az oválisokon kívül?**
-   Természetesen! Fedezze fel az alakzatgyűjtemény különböző indexeit, hogy különféle alakzattípusokat találjon és másoljon.
+**Másolhatok más típusú alakzatokat is a szövegdobozokon és az oválisokon kívül?**  
+Természetesen! Fedezze fel az alakzatgyűjtemény különböző indexeit, hogy különféle alakzattípusokat találjon és másoljon.
 
-3. **Mi van, ha a munkalapjaim neve eltér a „Munka1” és az „Eredmény” nevektől?**
-   Cserélje le ezeket a karakterláncokat a kódon belüli tényleges munkalapnevekkel.
+**Mi van, ha a munkalapjaim neve eltér a „Munka1” és az „Eredmény” nevektől?**  
+Cserélje le ezeket a karakterláncokat a kódon belüli tényleges munkalapnevekkel.
 
-4. **Hogyan kaphatok segítséget, ha problémákba ütközöm?**
-   Látogassa meg a [Aspose.Cells Fórum](https://forum.aspose.com/c/cells/9) támogatásért.
+**Hogyan kaphatok segítséget, ha problémákba ütközöm?**  
+Látogassa meg a [Aspose.Cells Fórum](https://forum.aspose.com/c/cells/9) támogatásért.
 
-5. **Van-e korlátozás arra vonatkozóan, hogy hány alakzatot másolhatok egyszerre?**
-   Általánosságban elmondható, hogy a teljesítmény romolhat nagyon nagy fájlok és számos művelet esetén; érdemes lehet optimalizálni a szükséges adatokat.
+**Van-e korlátozás arra vonatkozóan, hogy hány alakzatot másolhatok egyszerre?**  
+Általánosságban elmondható, hogy a teljesítmény romolhat nagyon nagy fájlok és számos művelet esetén; érdemes lehet optimalizálni a szükséges adatokat.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

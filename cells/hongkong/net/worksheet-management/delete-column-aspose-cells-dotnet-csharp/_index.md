@@ -141,20 +141,20 @@ namespace Aspose.Cells.Examples.CSharp.RowsColumns.InsertingAndDeleting
 
 ## 常見問題部分
 
-1. **如何在 Aspose.Cells 中申請許可證？**
-   - 取得臨時或正式執照 [Aspose](https://purchase.aspose.com/buy) 並使用 `License` 在創建之前 `Workbook` 目的。
+**如何在 Aspose.Cells 中申請許可證？**  
+取得臨時或正式執照 [Aspose](https://purchase.aspose.com/buy) 並使用 `License` 在創建之前 `Workbook` 目的。
 
-2. **我可以一次刪除多列嗎？**
-   - 是的，使用重載方法 `DeleteColumns(startIndex, totalColumns, updateReference)` 刪除多個連續的列。
+**我可以一次刪除多列嗎？**  
+是的，使用重載方法 `DeleteColumns(startIndex, totalColumns, updateReference)` 刪除多個連續的列。
 
-3. **如果列索引超出範圍會發生什麼？**
-   - Aspose.Cells 將拋出異常；刪除前確保索引有效。
+**如果列索引超出範圍會發生什麼？**  
+Aspose.Cells 將拋出異常；刪除前確保索引有效。
 
-4. **有沒有辦法在儲存之前預覽變更？**
-   - 雖然無法直接預覽，但您可以使用臨時檔案路徑進行中間儲存並手動查看。
+**有沒有辦法在儲存之前預覽變更？**  
+雖然無法直接預覽，但您可以使用臨時檔案路徑進行中間儲存並手動查看。
 
-5. **如何有效率地處理大型 Excel 文件？**
-   - 使用 Aspose 的記憶體優化功能並在處理後及時關閉所有串流。
+**如何有效率地處理大型 Excel 文件？**  
+使用 Aspose 的記憶體優化功能並在處理後及時關閉所有串流。
 
 ## 資源
 

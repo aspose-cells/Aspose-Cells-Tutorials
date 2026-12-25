@@ -138,16 +138,21 @@ To ensure optimal performance when working with Aspose.Cells:
 By following this tutorial, you've learned how to add WordArt text to Excel files using Aspose.Cells for Java. This feature can significantly enhance the visual appeal of your spreadsheets, making them more engaging and informative. To further explore what Aspose.Cells has to offer, consider diving into its comprehensive documentation.
 
 ## FAQ Section
-1. **How do I change the font size in WordArt?**
-   - Currently, preset styles determine styling; custom fonts require manual adjustments using shape properties.
-2. **Can I integrate Aspose.Cells with other systems?**
-   - Yes! Aspose.Cells can be integrated into various Java applications and data processing pipelines.
-3. **What if my Excel file contains macros? Will they work after adding WordArt?**
-   - Macros remain unaffected by the addition of WordArt elements, ensuring full functionality.
-4. **Is there a limit to the number of shapes I can add to an Excel sheet?**
-   - No explicit limit exists, but performance may degrade with excessive complex shapes.
-5. **Can I use Aspose.Cells for free for commercial purposes?**
-   - A free trial is available, but for commercial use, you'll need to acquire a license.
+
+**How do I change the font size in WordArt?**  
+Currently, preset styles determine styling; custom fonts require manual adjustments using shape properties.
+
+**Can I integrate Aspose.Cells with other systems?**  
+Yes! Aspose.Cells can be integrated into various Java applications and data processing pipelines.
+
+**What if my Excel file contains macros? Will they work after adding WordArt?**  
+Macros remain unaffected by the addition of WordArt elements, ensuring full functionality.
+
+**Is there a limit to the number of shapes I can add to an Excel sheet?**  
+No explicit limit exists, but performance may degrade with excessive complex shapes.
+
+**Can I use Aspose.Cells for free for commercial purposes?**  
+A free trial is available, but for commercial use, you'll need to acquire a license.
 
 ## Resources
 - [Aspose.Cells Documentation](https://reference.aspose.com/cells/java/)

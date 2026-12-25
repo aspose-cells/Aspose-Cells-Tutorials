@@ -178,16 +178,20 @@ Du har nu lärt dig hur du importerar data med formler till Excel-kalkylblad med
 
 ## FAQ-sektion
 
-1. **Hur hanterar jag stora datamängder?**
-   - Använd batchbehandling för att hantera minnesanvändningen effektivt.
-2. **Kan formler vara dynamiska över flera ark?**
-   - Ja, se till att referenserna används korrekt när du definierar formler.
-3. **Vad händer om min formelsyntax är felaktig efter import?**
-   - Verifiera din `ImportTableOptions` inställningar och formelsträngar för fel.
-4. **Finns det en gräns för hur många formler jag kan importera?**
-   - Prestandan kan försämras med överdrivna formler; optimera där det är möjligt.
-5. **Hur felsöker jag importproblem?**
-   - Kontrollera loggarna och se till att datatyperna matchar förväntade format i Aspose.Cells.
+**Hur hanterar jag stora datamängder?**  
+Använd batchbehandling för att hantera minnesanvändningen effektivt.
+
+**Kan formler vara dynamiska över flera ark?**  
+Ja, se till att referenserna används korrekt när du definierar formler.
+
+**Vad händer om min formelsyntax är felaktig efter import?**  
+Verifiera din `ImportTableOptions` inställningar och formelsträngar för fel.
+
+**Finns det en gräns för hur många formler jag kan importera?**  
+Prestandan kan försämras med överdrivna formler; optimera där det är möjligt.
+
+**Hur felsöker jag importproblem?**  
+Kontrollera loggarna och se till att datatyperna matchar förväntade format i Aspose.Cells.
 
 ## Resurser
 

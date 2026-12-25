@@ -169,16 +169,21 @@ Bilginizi daha da genişletmek istiyorsanız, Aspose.Cells kütüphanesinin ek �
 HTML dosyalarınızı Excel çalışma kitaplarına dönüştürmeye başlamaya hazır mısınız? Şuraya gidin: [Aspose'un web sitesi](https://purchase.aspose.com/buy) ve bugün Aspose.Cells'i denemek için geçici bir lisans edinin!
 
 ## SSS Bölümü
-1. **Aspose.Cells for .NET nedir?**  
-   .NET uygulamalarında Excel dosyaları oluşturmanıza, değiştirmenize ve dönüştürmenize olanak tanıyan sağlam bir kütüphane.
-2. **Bunu HTML dışındaki diğer veri formatlarıyla da kullanabilir miyim?**  
-   Evet, Aspose.Cells CSV, PDF, JSON ve daha fazlası dahil olmak üzere çeşitli dosya biçimlerini destekler.
-3. **Aspose.Cells for .NET'i kullanmanın herhangi bir maliyeti var mı?**  
-   Ücretsiz deneme sürümü mevcut olsa da uzun süreli kullanım için lisans satın alınması gerekiyor.
-4. **Büyük HTML dosyalarını nasıl işlerim?**  
-   Belleği verimli bir şekilde yönetmek için kodunuzu optimize edin ve gerekirse dosyayı parçalar halinde işlemeyi düşünün.
-5. **Verilerin bir HTML dosyasından nasıl yükleneceğini özelleştirebilir miyim?**  
-   Evet, kullanarak `HtmlLoadOptions`, yükleme sürecini ihtiyaçlarınıza göre özelleştirebilirsiniz.
+
+**Aspose.Cells for .NET nedir?**  
+.NET uygulamalarında Excel dosyaları oluşturmanıza, değiştirmenize ve dönüştürmenize olanak tanıyan sağlam bir kütüphane.
+
+**Bunu HTML dışındaki diğer veri formatlarıyla da kullanabilir miyim?**  
+Evet, Aspose.Cells CSV, PDF, JSON ve daha fazlası dahil olmak üzere çeşitli dosya biçimlerini destekler.
+
+**Aspose.Cells for .NET'i kullanmanın herhangi bir maliyeti var mı?**  
+Ücretsiz deneme sürümü mevcut olsa da uzun süreli kullanım için lisans satın alınması gerekiyor.
+
+**Büyük HTML dosyalarını nasıl işlerim?**  
+Belleği verimli bir şekilde yönetmek için kodunuzu optimize edin ve gerekirse dosyayı parçalar halinde işlemeyi düşünün.
+
+**Verilerin bir HTML dosyasından nasıl yükleneceğini özelleştirebilir miyim?**  
+Evet, kullanarak `HtmlLoadOptions`, yükleme sürecini ihtiyaçlarınıza göre özelleştirebilirsiniz.
 
 ## Kaynaklar
 - [Aspose.Cells .NET Belgeleri](https://reference.aspose.com/cells/net/)

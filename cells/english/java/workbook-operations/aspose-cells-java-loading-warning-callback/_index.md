@@ -125,16 +125,21 @@ By following this tutorial, you've learned how to set up and use Aspose.Cells Ja
 - Explore other features of Aspose.Cells like formatting or chart manipulation.
 
 ## FAQ Section
-1. **What is a warning callback in Aspose.Cells?**
-   - It's a mechanism to catch and handle warnings that occur during the loading of an Excel file.
-2. **Can I use Aspose.Cells for Java without purchasing a license immediately?**
-   - Yes, you can start with a free trial.
-3. **How do I set up load options in my project?**
-   - Use `LoadOptions` and set your desired configurations before loading a workbook.
-4. **What are some common warnings caught by the warning callback?**
-   - Duplicate defined names, incorrect data formats, etc.
-5. **Is Aspose.Cells compatible with all Java IDEs?**
-   - Yes, it integrates seamlessly with most popular Java development environments like IntelliJ IDEA and Eclipse.
+
+**What is a warning callback in Aspose.Cells?**  
+It's a mechanism to catch and handle warnings that occur during the loading of an Excel file.
+
+**Can I use Aspose.Cells for Java without purchasing a license immediately?**  
+Yes, you can start with a free trial.
+
+**How do I set up load options in my project?**  
+Use `LoadOptions` and set your desired configurations before loading a workbook.
+
+**What are some common warnings caught by the warning callback?**  
+Duplicate defined names, incorrect data formats, etc.
+
+**Is Aspose.Cells compatible with all Java IDEs?**  
+Yes, it integrates seamlessly with most popular Java development environments like IntelliJ IDEA and Eclipse.
 
 ## Resources
 - **Documentation**: [Aspose.Cells for Java Reference](https://reference.aspose.com/cells/java/)

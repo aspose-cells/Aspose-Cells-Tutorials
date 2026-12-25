@@ -175,16 +175,21 @@ Deze tutorial behandelde de belangrijkste aspecten van het beheren van Excel-wer
 Voor verdere verkenning kunt u zich verdiepen in geavanceerdere functies zoals grafiekmanipulatie of aangepaste stijlen in Aspose.Cells. Klaar voor de volgende stap? Implementeer deze technieken vandaag nog in uw projecten!
 
 ## FAQ-sectie
-1. **Hoe stel ik Aspose.Cells in voor Java met Gradle?**
-   - Erbij betrekken `implementation 'com.aspose:aspose-cells:25.3'` in jouw `build.gradle`.
-2. **Kan ik Aspose.Cells gebruiken zonder licentie?**
-   - Ja, maar de uitvoer heeft evaluatiebeperkingen. Koop een tijdelijke of volledige licentie voor onbeperkte functionaliteit.
-3. **Hoe kan ik grote Excel-bestanden efficiënt verwerken?**
-   - Verwerk gegevens in kleinere stukken en maak gebruik van Java's garbage collection om het geheugengebruik effectief te beheren.
-4. **Wat zijn de beste werkwijzen voor het beheren van werkbladen?**
-   - Gebruik betekenisvolle namen en organiseer uw werkbladen logisch om de leesbaarheid en toegankelijkheid te verbeteren.
-5. **Is het mogelijk om alleen specifieke pagina's als PDF te exporteren?**
-   - Ja, configureren `PdfSaveOptions` om paginabereiken of bladwijzers op te geven die naar specifieke secties van uw werkmap verwijzen.
+
+**Hoe stel ik Aspose.Cells in voor Java met Gradle?**  
+Erbij betrekken `implementation 'com.aspose:aspose-cells:25.3'` in jouw `build.gradle`.
+
+**Kan ik Aspose.Cells gebruiken zonder licentie?**  
+Ja, maar de uitvoer heeft evaluatiebeperkingen. Koop een tijdelijke of volledige licentie voor onbeperkte functionaliteit.
+
+**Hoe kan ik grote Excel-bestanden efficiënt verwerken?**  
+Verwerk gegevens in kleinere stukken en maak gebruik van Java's garbage collection om het geheugengebruik effectief te beheren.
+
+**Wat zijn de beste werkwijzen voor het beheren van werkbladen?**  
+Gebruik betekenisvolle namen en organiseer uw werkbladen logisch om de leesbaarheid en toegankelijkheid te verbeteren.
+
+**Is het mogelijk om alleen specifieke pagina's als PDF te exporteren?**  
+Ja, configureren `PdfSaveOptions` om paginabereiken of bladwijzers op te geven die naar specifieke secties van uw werkmap verwijzen.
 
 ## Bronnen
 - [Aspose.Cells-documentatie](https://reference.aspose.com/cells/java/)

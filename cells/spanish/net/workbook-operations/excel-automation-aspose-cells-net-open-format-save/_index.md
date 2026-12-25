@@ -147,16 +147,21 @@ Hemos explicado cómo abrir, modificar y guardar archivos de Excel con Aspose.Ce
 **Próximos pasos:** Intente implementar una función personalizada o integrar Aspose.Cells con sus aplicaciones actuales para ver beneficios en el mundo real.
 
 ## Sección de preguntas frecuentes
-1. **P: ¿Qué es Aspose.Cells?**
-   A: Aspose.Cells es una potente biblioteca .NET para administrar archivos de Excel mediante programación, que ofrece amplias funciones para la automatización y la manipulación.
-2. **P: ¿Puedo usar Aspose.Cells con .NET Core?**
-   R: Sí, Aspose.Cells admite aplicaciones .NET Framework y .NET Core.
-3. **P: ¿Cómo puedo manejar archivos grandes de Excel de manera eficiente?**
-   A: Utilice FileStream para leer/escribir datos en fragmentos, lo que reduce la sobrecarga de memoria.
-4. **P: ¿Cuáles son algunos problemas comunes al copiar formato condicional?**
-   A: Asegúrese de que los rangos de origen y destino tengan estructuras de celda compatibles para evitar errores durante el proceso de copia.
-5. **P: ¿Dónde puedo encontrar más recursos sobre Aspose.Cells?**
-   A: Visita [Documentación oficial de Aspose](https://reference.aspose.com/cells/net/) para guías y tutoriales detallados.
+
+**¿Qué es Aspose.Cells?**  
+Aspose.Cells es una potente biblioteca .NET para administrar archivos de Excel mediante programación, que ofrece amplias funciones para la automatización y la manipulación.
+
+**¿Puedo usar Aspose.Cells con .NET Core?**  
+Sí, Aspose.Cells admite aplicaciones .NET Framework y .NET Core.
+
+**¿Cómo puedo manejar archivos grandes de Excel de manera eficiente?**  
+Utilice FileStream para leer/escribir datos en fragmentos, lo que reduce la sobrecarga de memoria.
+
+**¿Cuáles son algunos problemas comunes al copiar formato condicional?**  
+Asegúrese de que los rangos de origen y destino tengan estructuras de celda compatibles para evitar errores durante el proceso de copia.
+
+**¿Dónde puedo encontrar más recursos sobre Aspose.Cells?**  
+Visita [Documentación oficial de Aspose](https://reference.aspose.com/cells/net/) para guías y tutoriales detallados.
 
 ## Recursos
 - **Documentación:** Explora referencias API detalladas en [Documentación de Aspose](https://reference.aspose.com/cells/net/)

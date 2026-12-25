@@ -170,5 +170,6 @@ In deze tutorial hebben we onderzocht hoe je de `AbstractCalculationEngine` in A
 **Oproep tot actie:** Probeer deze oplossing in uw volgende project en zie hoe het uw Excel-verwerkingstaken kan stroomlijnen!
 
 ## FAQ-sectie
-1. **Wat is Aspose.Cells voor Java?**
-   - Een bibliotheek waarmee ontwikkelaars programmatisch Excel-bestanden kunnen maken, wijzigen en converteren.
+
+**Wat is Aspose.Cells voor Java?**  
+Een bibliotheek waarmee ontwikkelaars programmatisch Excel-bestanden kunnen maken, wijzigen en converteren.

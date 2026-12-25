@@ -131,16 +131,21 @@ In this tutorial, you've learned how to efficiently load Excel workbooks while e
 Next steps include exploring more advanced features of Aspose.Cells or integrating this solution into larger applications.
 
 ## FAQ Section
-1. **What if I encounter a 'file not found' error?**
-   - Ensure the file paths in `dataDir` and `outDir` are correctly set.
-2. **How can I save specific sheets as PDFs?**
-   - Utilize `Workbook.save(String fileName, int[] sheetIndexes, PdfSaveOptions opts)` to specify sheet indexes.
-3. **Is there a way to apply filters other than excluding charts?**
-   - Yes, modify the `LoadFilter` options to exclude or include different workbook components.
-4. **Can I use Aspose.Cells for Java in commercial projects?**
-   - Absolutely! You can purchase a license suitable for your project's needs from Aspose.
-5. **How do I handle large workbooks efficiently?**
-   - Consider using streaming APIs and setting appropriate load options to manage memory usage effectively.
+
+**What if I encounter a 'file not found' error?**  
+Ensure the file paths in `dataDir` and `outDir` are correctly set.
+
+**How can I save specific sheets as PDFs?**  
+Utilize `Workbook.save(String fileName, int[] sheetIndexes, PdfSaveOptions opts)` to specify sheet indexes.
+
+**Is there a way to apply filters other than excluding charts?**  
+Yes, modify the `LoadFilter` options to exclude or include different workbook components.
+
+**Can I use Aspose.Cells for Java in commercial projects?**  
+Absolutely! You can purchase a license suitable for your project's needs from Aspose.
+
+**How do I handle large workbooks efficiently?**  
+Consider using streaming APIs and setting appropriate load options to manage memory usage effectively.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/cells/java/)

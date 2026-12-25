@@ -162,20 +162,20 @@ In questo tutorial, hai imparato come proteggere i tuoi fogli di lavoro Excel ut
 
 ## Sezione FAQ
 
-1. **Che cosa è Aspose.Cells?**
-   - Una potente libreria per la gestione dei file Excel in ambienti .NET, che offre un'ampia gamma di funzionalità, tra cui la protezione dei fogli.
+**Che cosa è Aspose.Cells?**  
+Una potente libreria per la gestione dei file Excel in ambienti .NET, che offre un'ampia gamma di funzionalità, tra cui la protezione dei fogli.
 
-2. **Come gestisco gli errori durante l'applicazione della protezione tramite password?**
-   - Assicurati di avere i percorsi dei file corretti e che la licenza (se richiesta) sia impostata correttamente.
+**Come gestisco gli errori durante l'applicazione della protezione tramite password?**  
+Assicurati di avere i percorsi dei file corretti e che la licenza (se richiesta) sia impostata correttamente.
 
-3. **Posso proteggere solo parti specifiche di un foglio di lavoro?**
-   - Sì, Aspose.Cells consente un controllo granulare sugli elementi protetti all'interno di un foglio di lavoro.
+**Posso proteggere solo parti specifiche di un foglio di lavoro?**  
+Sì, Aspose.Cells consente un controllo granulare sugli elementi protetti all'interno di un foglio di lavoro.
 
-4. **È possibile rimuovere la protezione da un foglio di lavoro?**
-   - Assolutamente. Usa il `Unprotect` metodo con la password corretta.
+**È possibile rimuovere la protezione da un foglio di lavoro?**  
+Assolutamente. Usa il `Unprotect` metodo con la password corretta.
 
-5. **Quali formati di file supporta Aspose.Cells per la protezione dei fogli?**
-   - Supporta vari formati Excel, tra cui XLS, XLSX e altri.
+**Quali formati di file supporta Aspose.Cells per la protezione dei fogli?**  
+Supporta vari formati Excel, tra cui XLS, XLSX e altri.
 
 ## Risorse
 

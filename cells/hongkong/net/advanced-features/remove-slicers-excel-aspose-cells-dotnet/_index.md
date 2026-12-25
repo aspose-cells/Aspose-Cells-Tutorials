@@ -138,20 +138,20 @@ Console.WriteLine("RemovingSlicer executed successfully.");
 
 ## 常見問題部分
 
-1. **Excel 中的切片器是什麼？**
-   - 切片器是一種視覺化篩選器，可讓使用者透過點擊想要包含或排除的項目輕鬆過濾資料透視表中的資料。
+**Excel 中的切片器是什麼？**  
+切片器是一種視覺化篩選器，可讓使用者透過點擊想要包含或排除的項目輕鬆過濾資料透視表中的資料。
 
-2. **我可以使用 Aspose.Cells for .NET 一次刪除多個切片器嗎？**
-   - 是的，迭代 `Slicers` 收集並使用 `Remove` 方法循環。
+**我可以使用 Aspose.Cells for .NET 一次刪除多個切片器嗎？**  
+是的，迭代 `Slicers` 收集並使用 `Remove` 方法循環。
 
-3. **使用 Aspose.Cells for .NET 是否需要授權費用？**
-   - 可免費試用；但是，請考慮取得臨時或完整許可證以擴展功能。
+**使用 Aspose.Cells for .NET 是否需要授權費用？**  
+可免費試用；但是，請考慮取得臨時或完整許可證以擴展功能。
 
-4. **如何處理移除切片器時出現的錯誤？**
-   - 確保工作簿和工作表路徑正確，並在嘗試刪除切片器之前驗證切片器是否存在。
+**如何處理移除切片器時出現的錯誤？**  
+確保工作簿和工作表路徑正確，並在嘗試刪除切片器之前驗證切片器是否存在。
 
-5. **Aspose.Cells 可以在非 .NET 環境中使用嗎？**
-   - Aspose.Cells 專為 .NET 應用程式設計，但 Java 或 Python 等其他平台也存在等效函式庫。
+**Aspose.Cells 可以在非 .NET 環境中使用嗎？**  
+Aspose.Cells 專為 .NET 應用程式設計，但 Java 或 Python 等其他平台也存在等效函式庫。
 
 ## 資源
 - **文件**： [Aspose.Cells文檔](https://reference.aspose.com/cells/net/)

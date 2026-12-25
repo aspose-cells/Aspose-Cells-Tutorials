@@ -136,20 +136,20 @@ Prêt à améliorer votre style Excel ? Mettez en pratique ces techniques dès 
 
 ## Section FAQ
 
-1. **Puis-je utiliser Aspose.Cells sans acheter de licence ?**  
-   Oui, vous pouvez commencer par un essai gratuit ou demander une licence temporaire à des fins d'évaluation.
-   
-2. **Comment la réutilisation du style affecte-t-elle les performances des fichiers ?**  
-   La réutilisation des styles réduit la redondance et améliore les temps de chargement en minimisant l’utilisation des ressources.
+**Puis-je utiliser Aspose.Cells sans acheter de licence ?**  
+Oui, vous pouvez commencer par un essai gratuit ou demander une licence temporaire à des fins d'évaluation.
 
-3. **Quels sont les problèmes courants lors de l’application de styles ?**  
-   Assurez-vous que les références de cellule sont correctes et vérifiez que le `Style` l'objet est correctement configuré avant l'application.
+**Comment la réutilisation du style affecte-t-elle les performances des fichiers ?**  
+La réutilisation des styles réduit la redondance et améliore les temps de chargement en minimisant l’utilisation des ressources.
 
-4. **Puis-je appliquer des styles à plusieurs feuilles de calcul à la fois ?**  
-   Oui, parcourez chaque feuille de calcul et appliquez les styles selon les besoins pour assurer la cohérence entre les documents.
+**Quels sont les problèmes courants lors de l’application de styles ?**  
+Assurez-vous que les références de cellule sont correctes et vérifiez que le `Style` l'objet est correctement configuré avant l'application.
 
-5. **Est-il possible de revenir aux styles appliqués ?**  
-   Vous pouvez supprimer ou remplacer des styles en appliquant de nouvelles configurations aux cellules souhaitées.
+**Puis-je appliquer des styles à plusieurs feuilles de calcul à la fois ?**  
+Oui, parcourez chaque feuille de calcul et appliquez les styles selon les besoins pour assurer la cohérence entre les documents.
+
+**Est-il possible de revenir aux styles appliqués ?**  
+Vous pouvez supprimer ou remplacer des styles en appliquant de nouvelles configurations aux cellules souhaitées.
 
 ## Ressources
 

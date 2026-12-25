@@ -109,16 +109,21 @@ Du har nu bemästrat hanteringen och visningen av formers absoluta positionering
 Redo att ta dina kunskaper vidare? Implementera dessa lösningar i ditt nästa projekt och se vilken skillnad de gör!
 
 ## FAQ-sektion
-1. **Vad är Aspose.Cells för .NET?**
-   - Ett omfattande bibliotek för att hantera Excel-filer i .NET-applikationer, med ett brett utbud av funktioner inklusive formpositionering.
-2. **Kan jag använda Aspose.Cells med .NET Core?**
-   - Ja, Aspose.Cells stöder både .NET Framework- och .NET Core-projekt.
-3. **Hur kan jag justera positionen för flera former samtidigt?**
-   - Använd loopar för att iterera igenom en samling former i ett kalkylblad för batchbearbetning.
-4. **Vilka är några vanliga användningsområden för formpositionering i Excel-filer?**
-   - Utforma mallar, anpassa rapporter och förbättra datavisualiseringar.
-5. **Finns det support tillgänglig om jag stöter på problem?**
-   - Ja, Aspose erbjuder detaljerad dokumentation och ett aktivt användarforum för felsökning och tips.
+
+**Vad är Aspose.Cells för .NET?**  
+Ett omfattande bibliotek för att hantera Excel-filer i .NET-applikationer, med ett brett utbud av funktioner inklusive formpositionering.
+
+**Kan jag använda Aspose.Cells med .NET Core?**  
+Ja, Aspose.Cells stöder både .NET Framework- och .NET Core-projekt.
+
+**Hur kan jag justera positionen för flera former samtidigt?**  
+Använd loopar för att iterera igenom en samling former i ett kalkylblad för batchbearbetning.
+
+**Vilka är några vanliga användningsområden för formpositionering i Excel-filer?**  
+Utforma mallar, anpassa rapporter och förbättra datavisualiseringar.
+
+**Finns det support tillgänglig om jag stöter på problem?**  
+Ja, Aspose erbjuder detaljerad dokumentation och ett aktivt användarforum för felsökning och tips.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/cells/net/)

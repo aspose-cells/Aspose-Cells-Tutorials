@@ -139,20 +139,21 @@ Aspose.Cells for .NET을 활용하여 Excel 시트를 이미지로 변환하는 
 시작할 준비가 되셨나요? 다음 단계를 실행하여 데이터 프레젠테이션 작업을 얼마나 간소화할 수 있는지 확인해 보세요!
 
 ## FAQ 섹션
-1. **Aspose.Cells for .NET은 무엇에 사용되나요?**
-   - Excel 파일을 프로그래밍 방식으로 관리하고 시트를 이미지로 렌더링하는 것과 같은 복잡한 작업을 수행할 수 있는 강력한 라이브러리입니다.
 
-2. **Aspose.Cells에 대한 임시 라이선스를 얻으려면 어떻게 해야 하나요?**
-   - 요청할 수 있습니다 [임시 면허](https://purchase.aspose.com/temporary-license/) 체험 목적으로 모든 기능을 사용해보세요.
+**Aspose.Cells for .NET은 무엇에 사용되나요?**  
+Excel 파일을 프로그래밍 방식으로 관리하고 시트를 이미지로 렌더링하는 것과 같은 복잡한 작업을 수행할 수 있는 강력한 라이브러리입니다.
 
-3. **Excel 파일의 특정 페이지를 이미지로 렌더링할 수 있나요?**
-   - 네, 설정해서 `PageIndex` 그리고 `PageCount` 에서 `ImageOrPrintOptions`.
+**Aspose.Cells에 대한 임시 라이선스를 얻으려면 어떻게 해야 하나요?**  
+요청할 수 있습니다 [임시 면허](https://purchase.aspose.com/temporary-license/) 체험 목적으로 모든 기능을 사용해보세요.
 
-4. **렌더링에 어떤 이미지 형식이 지원되나요?**
-   - Aspose.Cells는 PNG, JPEG, BMP 등 다양한 형식을 지원합니다.
+**Excel 파일의 특정 페이지를 이미지로 렌더링할 수 있나요?**  
+네, 설정해서 `PageIndex` 그리고 `PageCount` 에서 `ImageOrPrintOptions`.
 
-5. **Aspose.Cells를 사용할 때 최적의 성능을 보장하려면 어떻게 해야 하나요?**
-   - 객체를 삭제하고 대용량 파일을 관리하기 쉬운 단위로 처리하여 메모리를 관리합니다.
+**렌더링에 어떤 이미지 형식이 지원되나요?**  
+Aspose.Cells는 PNG, JPEG, BMP 등 다양한 형식을 지원합니다.
+
+**Aspose.Cells를 사용할 때 최적의 성능을 보장하려면 어떻게 해야 하나요?**  
+객체를 삭제하고 대용량 파일을 관리하기 쉬운 단위로 처리하여 메모리를 관리합니다.
 
 ### 자원
 - [Aspose.Cells .NET 설명서](https://reference.aspose.com/cells/net/)

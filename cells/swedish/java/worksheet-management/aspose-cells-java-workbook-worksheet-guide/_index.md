@@ -196,13 +196,18 @@ Genom att bemästra dessa viktiga funktioner i Aspose.Cells för Java kan du enk
 Utforska vidare genom att dyka in i Aspose.Cells omfattande [dokumentation](https://reference.aspose.com/cells/java/) eller försök att integrera det med andra Java-system för förbättrad funktionalitet.
 
 ## FAQ-sektion
-1. **Vad är Aspose.Cells för Java?**
-   - Det är ett kraftfullt bibliotek för att hantera Excel-filer i Java-applikationer, vilket underlättar datamanipulation och automatiseringsuppgifter.
-2. **Hur ställer jag in tryckta titlar med Aspose.Cells?**
-   - Använd `PageSetup.setPrintTitleColumns()` och `setPrintTitleRows()` metoder för att definiera kolumner och rader som tryckta titlar.
-3. **Kan Aspose.Cells hantera stora Excel-filer effektivt?**
-   - Ja, med korrekt resurshantering och genom att följa bästa praxis för minnesanvändning.
-4. **Vilka är några vanliga användningsområden för Aspose.Cells i Java?**
-   - Finansiell rapportering, dataexport och dynamisk mallgenerering är populära tillämpningar.
-5. **Hur kan jag felsöka problem med Aspose.Cells?**
-   - Konsultera [officiell dokumentation](https://reference.aspose.com/cells/java/) eller sök stöd från communityforumen.
+
+**Vad är Aspose.Cells för Java?**  
+Det är ett kraftfullt bibliotek för att hantera Excel-filer i Java-applikationer, vilket underlättar datamanipulation och automatiseringsuppgifter.
+
+**Hur ställer jag in tryckta titlar med Aspose.Cells?**  
+Använd `PageSetup.setPrintTitleColumns()` och `setPrintTitleRows()` metoder för att definiera kolumner och rader som tryckta titlar.
+
+**Kan Aspose.Cells hantera stora Excel-filer effektivt?**  
+Ja, med korrekt resurshantering och genom att följa bästa praxis för minnesanvändning.
+
+**Vilka är några vanliga användningsområden för Aspose.Cells i Java?**  
+Finansiell rapportering, dataexport och dynamisk mallgenerering är populära tillämpningar.
+
+**Hur kan jag felsöka problem med Aspose.Cells?**  
+Konsultera [officiell dokumentation](https://reference.aspose.com/cells/java/) eller sök stöd från communityforumen.

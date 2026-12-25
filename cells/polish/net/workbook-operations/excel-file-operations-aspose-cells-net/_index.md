@@ -211,20 +211,20 @@ Dzięki temu przewodnikowi nauczyłeś się otwierać, uzyskiwać dostęp, sorto
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Cells dla .NET?**
-   - To potężna biblioteka umożliwiająca programową manipulację plikami Excela, oferująca funkcje takie jak czytanie, pisanie, edytowanie i konwersję pomiędzy różnymi formatami.
+**Czym jest Aspose.Cells dla .NET?**  
+To potężna biblioteka umożliwiająca programową manipulację plikami Excela, oferująca funkcje takie jak czytanie, pisanie, edytowanie i konwersję pomiędzy różnymi formatami.
 
-2. **Jak zainstalować Aspose.Cells w moim projekcie?**
-   - Użyj Menedżera pakietów NuGet lub interfejsu wiersza poleceń .NET, aby dodać go zgodnie z wcześniejszym opisem.
+**Jak zainstalować Aspose.Cells w moim projekcie?**  
+Użyj Menedżera pakietów NuGet lub interfejsu wiersza poleceń .NET, aby dodać go zgodnie z wcześniejszym opisem.
 
-3. **Czy mogę używać Aspose.Cells w celach komercyjnych?**
-   - Tak, ale musisz kupić licencję do użytku komercyjnego. Możesz nabyć bezpłatną wersję próbną lub tymczasową licencję, aby ocenić jej funkcje.
+**Czy mogę używać Aspose.Cells w celach komercyjnych?**  
+Tak, ale musisz kupić licencję do użytku komercyjnego. Możesz nabyć bezpłatną wersję próbną lub tymczasową licencję, aby ocenić jej funkcje.
 
-4. **Czy Aspose.Cells jest kompatybilny ze wszystkimi wersjami programu Excel?**
-   - Aspose.Cells obsługuje szeroką gamę formatów Excela, m.in. XLSX, XLS i CSV.
+**Czy Aspose.Cells jest kompatybilny ze wszystkimi wersjami programu Excel?**  
+Aspose.Cells obsługuje szeroką gamę formatów Excela, m.in. XLSX, XLS i CSV.
 
-5. **Co powinienem zrobić, jeśli wystąpią problemy z wydajnością?**
-   - Przejrzyj swój kod pod kątem efektywnego wykorzystania pamięci, rozważ optymalizację logiki sortowania lub zapoznaj się z [Dokumentacja Aspose](https://reference.aspose.com/cells/net/) w celu zapoznania się z najlepszymi praktykami.
+**Co powinienem zrobić, jeśli wystąpią problemy z wydajnością?**  
+Przejrzyj swój kod pod kątem efektywnego wykorzystania pamięci, rozważ optymalizację logiki sortowania lub zapoznaj się z [Dokumentacja Aspose](https://reference.aspose.com/cells/net/) w celu zapoznania się z najlepszymi praktykami.
 
 ## Zasoby
 

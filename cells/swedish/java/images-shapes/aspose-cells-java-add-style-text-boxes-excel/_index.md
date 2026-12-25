@@ -168,16 +168,21 @@ Utforska ytterligare funktioner i Aspose.Cells genom att dyka ner i den officiel
 Testa att implementera dessa tekniker i dina projekt idag och upplev den förbättrade funktionaliteten de erbjuder!
 
 ## FAQ-sektion
-1. **Hur installerar jag Aspose.Cells för Java?**
-   - Använd Maven eller Gradle för att inkludera det som ett beroende i ditt projekt, och se till att du har version 25.3 eller senare.
-2. **Kan textrutor läggas till programmatiskt utan att Excel är installerat?**
-   - Ja, Aspose.Cells hanterar alla operationer internt och kräver ingen Excel-installation på servern.
-3. **Finns det en gräns för hur många textrutor som kan läggas till?**
-   - Det finns ingen inneboende gräns, men prestandan kan variera med ett stort antal komplexa former.
-4. **Hur hanterar jag stilar för flera textrutor effektivt?**
-   - Använd stilobjekt och tillämpa dem på flera textrutor för att bibehålla konsekvens och minska redundans.
-5. **Vilka är de bästa metoderna för minneshantering när man använder Aspose.Cells?**
-   - Kassera arbetsböcker och resurser omedelbart efter användning och övervaka minnesanvändningen under bearbetningen.
+
+**Hur installerar jag Aspose.Cells för Java?**  
+Använd Maven eller Gradle för att inkludera det som ett beroende i ditt projekt, och se till att du har version 25.3 eller senare.
+
+**Kan textrutor läggas till programmatiskt utan att Excel är installerat?**  
+Ja, Aspose.Cells hanterar alla operationer internt och kräver ingen Excel-installation på servern.
+
+**Finns det en gräns för hur många textrutor som kan läggas till?**  
+Det finns ingen inneboende gräns, men prestandan kan variera med ett stort antal komplexa former.
+
+**Hur hanterar jag stilar för flera textrutor effektivt?**  
+Använd stilobjekt och tillämpa dem på flera textrutor för att bibehålla konsekvens och minska redundans.
+
+**Vilka är de bästa metoderna för minneshantering när man använder Aspose.Cells?**  
+Kassera arbetsböcker och resurser omedelbart efter användning och övervaka minnesanvändningen under bearbetningen.
 
 ## Resurser
 - [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/java/)

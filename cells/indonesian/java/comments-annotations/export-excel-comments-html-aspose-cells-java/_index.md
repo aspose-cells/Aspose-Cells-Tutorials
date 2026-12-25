@@ -165,25 +165,20 @@ Siap untuk mencobanya? Terapkan solusi ini hari ini!
 
 ## GYIK szekció
 
-1. **Apa kegunaan utama mengekspor komentar dari Excel ke HTML?**
+**Apa kegunaan utama mengekspor komentar dari Excel ke HTML?**  
+Mengekspor komentar dapat meningkatkan pemahaman data dengan menyediakan konteks langsung dalam aplikasi berbasis web.
 
-   Mengekspor komentar dapat meningkatkan pemahaman data dengan menyediakan konteks langsung dalam aplikasi berbasis web.
+**Dapatkah saya menyesuaikan komentar mana yang diekspor?**  
+Ya, dengan memodifikasi buku kerja sebelum menyimpan atau menggunakan fitur Aspose.Cells tambahan untuk memfilter data.
 
-2. **Dapatkah saya menyesuaikan komentar mana yang diekspor?**
+**Apakah Aspose.Cells gratis digunakan untuk proyek komersial?**  
+Anda memerlukan lisensi yang dibeli untuk fungsionalitas penuh dalam pengaturan komersial, meskipun versi uji coba tersedia.
 
-   Ya, dengan memodifikasi buku kerja sebelum menyimpan atau menggunakan fitur Aspose.Cells tambahan untuk memfilter data.
+**Bagaimana cara menangani file Excel besar dengan banyak komentar?**  
+Memanfaatkan metode streaming dan mengoptimalkan praktik manajemen memori seperti yang dijelaskan di bagian kinerja.
 
-3. **Apakah Aspose.Cells gratis digunakan untuk proyek komersial?**
-
-   Anda memerlukan lisensi yang dibeli untuk fungsionalitas penuh dalam pengaturan komersial, meskipun versi uji coba tersedia.
-
-4. **Bagaimana cara menangani file Excel besar dengan banyak komentar?**
-
-   Memanfaatkan metode streaming dan mengoptimalkan praktik manajemen memori seperti yang dijelaskan di bagian kinerja.
-
-5. **Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.Cells untuk Java?**
-
-   Látogassa meg a [hivatalos dokumentáció](https://reference.aspose.com/cells/java/) atau jelajahi forum komunitas untuk mendapatkan dukungan.
+**Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.Cells untuk Java?**  
+Látogassa meg a [hivatalos dokumentáció](https://reference.aspose.com/cells/java/) atau jelajahi forum komunitas untuk mendapatkan dukungan.
 
 ## Erőforrás
 

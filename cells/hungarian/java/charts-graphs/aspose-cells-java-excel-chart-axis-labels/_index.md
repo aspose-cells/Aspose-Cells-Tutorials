@@ -138,19 +138,6 @@ ArrayList<String> lstLabels = ch.getCategoryAxis().getAxisLabels();
 
 Most már egy teljes, termelésre kész módszered van a **nagy Excel-fájlok** kezelésére és a diagramtengely-címkék kinyerésére az Aspose.Cells for Java segítségével. A munkafüzet betöltésétől a diagram számítás utáni címkék olvasásáig minden lépés lefedett. Nyugodtan kísérletezz további diagramtípusokkal, másodlagos tengelyekkel vagy egyedi formázással, miközben ezt az alkalmazásaidba integrálod.
 
-## GYIK szekció
-
-1. **Hogyan kezeljem hatékonyan a nagy Excel-fájlokat?**  
-   - Fontold meg a feldolgozást kisebb feladatokra bontani, streaming API-kat használni, és kifejezetten felszabadítani az objektumokat.  
-2. **Használhatom az Aspose.Cells-t más programozási nyelvekkel?**  
-   - Igen, az Aspose .NET, C++, Python és további nyelvekhez kínál könyvtárakat.  
-3. **Mi van, ha a diagramnak több tengelye van?**  
-   - Minden tengelyhez hozzáférhetsz olyan metódusokkal, mint a `getSecondaryCategoryAxis()`.  
-4. **Hogyan formázhatom a kinyert címkéket?**  
-   - Használd az Aspose.Cells formázó API-jait, miután megvannak a címke karakterláncok.  
-5. **Támogatottak a 3D diagramok?**  
-   - Igen, az Aspose.Cells támogatja a 3D diagramtípusokat; a tengelyek kinyerése hasonlóan működik.
-
 ## Gyakran Ismételt Kérdések
 
 **Q: Működik ez a megközelítés jelszóval védett munkafüzetekkel?**  
@@ -167,6 +154,21 @@ A: Igen, egy állandó licenc eltávolítja a kiértékelési korlátokat és te
 
 **Q: Hol találok további példákat a diagramkezeléshez?**  
 A: A hivatalos dokumentáció és a mintaprojektek számos további forgatókönyvet tartalmaznak.
+
+**Q: Hogyan kezeljem hatékonyan a nagy Excel-fájlokat?**  
+A: Fontold meg a feldolgozást kisebb feladatokra bontani, streaming API-kat használni, és kifejezetten felszabadítani az objektumokat.  
+
+**Q: Használhatom az Aspose.Cells-t más programozási nyelvekkel?**  
+A: Igen, az Aspose .NET, C++, Python és további nyelvekhez kínál könyvtárakat.  
+
+**Q: Mi van, ha a diagramnak több tengelye van?**  
+A: Minden tengelyhez hozzáférhetsz olyan metódusokkal, mint a `getSecondaryCategoryAxis()`.  
+
+**Q: Hogyan formázhatom a kinyert címkéket?**  
+A: Használd az Aspose.Cells formázó API-jait, miután megvannak a címke karakterláncok.  
+
+**Q: Támogatottak a 3D diagramok?**  
+A: Igen, az Aspose.Cells támogatja a 3D diagramtípusokat; a tengelyek kinyerése hasonlóan működik.
 
 ## Erőforrások
 

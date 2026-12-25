@@ -119,16 +119,22 @@ Worksheet worksheet = workbook.getWorksheets().get(0);
 通过遵循本指南，您现在可以使用 Aspose.Cells for Java 高效地设置 Excel 文件中单元格的样式。这不仅可以增强数据呈现效果，而且与手动调整相比，还能节省时间。访问 Aspose.Cells 的更多功能，探索其 [文档](https://reference。aspose.com/cells/java/).
 准备好开始设计你的 Excel 工作表了吗？快来尝试一下，探索更多可能性！
 ## 常见问题解答部分
-1. **如何在单元格中设置自定义字体？**
-   - 使用 `Font` 类方法类似 `setFontName()` 和 `setBold()`。
-2. **我可以根据单元格值有条件地应用样式吗？**
-   - 是的，在应用样式之前使用 Java 逻辑来确定条件。
-3. **如果我的工作簿包含多张工作表怎么办？**
-   - 使用 `getWorksheets().get(index)` 方法。
-4. **如何高效地处理大型 Excel 文件？**
-   - 使用 Aspose 的流功能分块处理数据并优化内存使用。
-5. **在哪里可以找到其他样式选项？**
-   - 咨询 [Aspose.Cells for Java文档](https://reference。aspose.com/cells/java/).
+
+**如何在单元格中设置自定义字体？**  
+使用 `Font` 类方法类似 `setFontName()` 和 `setBold()`。
+
+**我可以根据单元格值有条件地应用样式吗？**  
+是的，在应用样式之前使用 Java 逻辑来确定条件。
+
+**如果我的工作簿包含多张工作表怎么办？**  
+使用 `getWorksheets().get(index)` 方法。
+
+**如何高效地处理大型 Excel 文件？**  
+使用 Aspose 的流功能分块处理数据并优化内存使用。
+
+**在哪里可以找到其他样式选项？**  
+咨询 [Aspose.Cells for Java文档](https://reference。aspose.com/cells/java/).
+
 ## 资源
 - [文档](https://reference.aspose.com/cells/java/)
 - [下载库](https://releases.aspose.com/cells/java/)

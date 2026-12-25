@@ -122,16 +122,22 @@ Chúng tôi đã khám phá cách phát hiện định dạng của các tệp E
 - Khám phá các tính năng khác của Aspose.Cells để nâng cao hơn nữa khả năng của ứng dụng.
 **Kêu gọi hành động**:Hãy thử triển khai giải pháp này vào dự án tiếp theo của bạn—quy trình xử lý dữ liệu của bạn sẽ cảm ơn bạn!
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Cells có thể phát hiện những định dạng tệp nào?**
-   - Aspose.Cells có thể phát hiện nhiều định dạng tệp Excel khác nhau, bao gồm XLSX, XLS và CSV.
-2. **Tôi có thể sử dụng Aspose.Cells cho .NET với các tệp được mã hóa khác ngoài Excel không?**
-   - Hướng dẫn này đặc biệt đề cập đến các tệp Excel được mã hóa bằng Aspose.Cells cho .NET.
-3. **Có cần giấy phép để sử dụng Aspose.Cells để phát hiện định dạng tệp không?**
-   - Nên mua bản quyền để có đầy đủ chức năng và xóa bỏ những hạn chế khi dùng thử, nhưng phiên bản miễn phí vẫn có những tính năng cơ bản.
-4. **Tôi phải xử lý lỗi trong quá trình phát hiện định dạng như thế nào?**
-   - Đảm bảo mật khẩu của bạn là đúng. Sử dụng khối try-catch để quản lý ngoại lệ một cách khéo léo.
-5. **Tôi có thể tích hợp Aspose.Cells với các thư viện xử lý tệp khác không?**
-   - Có, Aspose.Cells có thể hoạt động cùng với các thư viện khác để nâng cao khả năng xử lý tài liệu.
+
+**Aspose.Cells có thể phát hiện những định dạng tệp nào?**  
+Aspose.Cells có thể phát hiện nhiều định dạng tệp Excel khác nhau, bao gồm XLSX, XLS và CSV.
+
+**Tôi có thể sử dụng Aspose.Cells cho .NET với các tệp được mã hóa khác ngoài Excel không?**  
+Hướng dẫn này đặc biệt đề cập đến các tệp Excel được mã hóa bằng Aspose.Cells cho .NET.
+
+**Có cần giấy phép để sử dụng Aspose.Cells để phát hiện định dạng tệp không?**  
+Nên mua bản quyền để có đầy đủ chức năng và xóa bỏ những hạn chế khi dùng thử, nhưng phiên bản miễn phí vẫn có những tính năng cơ bản.
+
+**Tôi phải xử lý lỗi trong quá trình phát hiện định dạng như thế nào?**  
+Đảm bảo mật khẩu của bạn là đúng. Sử dụng khối try-catch để quản lý ngoại lệ một cách khéo léo.
+
+**Tôi có thể tích hợp Aspose.Cells với các thư viện xử lý tệp khác không?**  
+Có, Aspose.Cells có thể hoạt động cùng với các thư viện khác để nâng cao khả năng xử lý tài liệu.
+
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/cells/net/)
 - [Tải về](https://releases.aspose.com/cells/net/)

@@ -136,16 +136,20 @@ För att ytterligare utforska funktionerna i Aspose.Cells för Java, överväg a
 
 ## FAQ-sektion
 
-1. **Hur installerar jag Aspose.Cells för Java?**
-   - Använd Maven/Gradle-beroendehantering enligt installationsavsnittet.
-2. **Kan jag ta bort flera rader samtidigt?**
-   - Ja, genom att ange en högre `totalRows` parametern i `deleteRows()` metod.
-3. **Vilken är effekten av inställningen `updateReference` till falskt?**
-   - Cellreferenser kommer inte att uppdateras; detta kan leda till trasiga formler om de inte hanteras varsamt.
-4. **Hur hanterar jag undantag under filoperationer?**
-   - Använd try-catch-block för att hantera potentiella fel i filinläsnings-/sparningsprocesser.
-5. **Är Aspose.Cells för Java lämpligt för stora Excel-filer?**
-   - Ja, med korrekt minneshantering och prestandaöverväganden.
+**Hur installerar jag Aspose.Cells för Java?**  
+Använd Maven/Gradle-beroendehantering enligt installationsavsnittet.
+
+**Kan jag ta bort flera rader samtidigt?**  
+Ja, genom att ange en högre `totalRows` parametern i `deleteRows()` metod.
+
+**Vilken är effekten av inställningen `updateReference` till falskt?**  
+Cellreferenser kommer inte att uppdateras; detta kan leda till trasiga formler om de inte hanteras varsamt.
+
+**Hur hanterar jag undantag under filoperationer?**  
+Använd try-catch-block för att hantera potentiella fel i filinläsnings-/sparningsprocesser.
+
+**Är Aspose.Cells för Java lämpligt för stora Excel-filer?**  
+Ja, med korrekt minneshantering och prestandaöverväganden.
 
 ## Resurser
 - [Aspose.Cells för Java-dokumentation](https://reference.aspose.com/cells/java/)

@@ -171,7 +171,9 @@ Questo tutorial ha fornito una guida completa alla creazione di cartelle di lavo
 **Invito all'azione:** Prova a implementare queste soluzioni nel tuo prossimo progetto e scopri la facilità di gestione dei file Excel a livello di programmazione!
 
 ## Sezione FAQ
-1. **Che cos'è Aspose.Cells per .NET?**
-   - Una potente libreria che consente agli sviluppatori di lavorare con fogli di calcolo Excel in un ambiente .NET, offrendo funzionalità come la creazione di cartelle di lavoro, la manipolazione dei dati e il calcolo delle formule.
-2. **Come faccio a installare Aspose.Cells per .NET?**
-   - Utilizzare i comandi .NET CLI o Package Manager Console forniti sopra.
+
+**Che cos'è Aspose.Cells per .NET?**  
+Una potente libreria che consente agli sviluppatori di lavorare con fogli di calcolo Excel in un ambiente .NET, offrendo funzionalità come la creazione di cartelle di lavoro, la manipolazione dei dati e il calcolo delle formule.
+
+**Come faccio a installare Aspose.Cells per .NET?**  
+Utilizzare i comandi .NET CLI o Package Manager Console forniti sopra.

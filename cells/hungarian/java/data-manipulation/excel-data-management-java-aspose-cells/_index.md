@@ -149,16 +149,21 @@ Az útmutató követésével megtanultad, hogyan tölthetsz be és iterálhatsz 
 Készen állsz arra, hogy átvedd az irányítást az Excel-adataid felett? Merülj el mélyebben az Aspose.Cells-ben a következő felfedezésével: [hivatalos dokumentáció](https://reference.aspose.com/cells/java/).
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells Java-hoz?**  
-   Egy hatékony függvénykönyvtár Excel fájlok programozott kezeléséhez Java alkalmazásokban.
-2. **Hogyan telepítsem az Aspose.Cells-t?**  
-   Használj Maven vagy Gradle függőségeket a fent látható módon, és győződj meg róla, hogy a megfelelő verzióval rendelkezel.
-3. **Használhatom az Aspose.Cells-t licenc nélkül?**  
-   Igen, de korlátozásokkal. Fontolja meg ideiglenes licenc igénylését a teljes funkciók feloldásához.
-4. **Hogyan tudok csak a nem üres cellákon végighaladni?**  
-   Használat `getMaxDataRow` és `getMaxDataColumn` módszerek a ciklusok korlátozására.
-5. **Mik a teljesítménynövelési legjobb gyakorlatok?**  
-   A hatékony memóriakezelés, a kötegelt feldolgozás és az optimalizált iteráció kulcsfontosságú.
+
+**Mi az Aspose.Cells Java-hoz?**  
+Egy hatékony függvénykönyvtár Excel fájlok programozott kezeléséhez Java alkalmazásokban.
+
+**Hogyan telepítsem az Aspose.Cells-t?**  
+Használj Maven vagy Gradle függőségeket a fent látható módon, és győződj meg róla, hogy a megfelelő verzióval rendelkezel.
+
+**Használhatom az Aspose.Cells-t licenc nélkül?**  
+Igen, de korlátozásokkal. Fontolja meg ideiglenes licenc igénylését a teljes funkciók feloldásához.
+
+**Hogyan tudok csak a nem üres cellákon végighaladni?**  
+Használat `getMaxDataRow` és `getMaxDataColumn` módszerek a ciklusok korlátozására.
+
+**Mik a teljesítménynövelési legjobb gyakorlatok?**  
+A hatékony memóriakezelés, a kötegelt feldolgozás és az optimalizált iteráció kulcsfontosságú.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Cells Java dokumentáció](https://reference.aspose.com/cells/java/)

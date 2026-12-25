@@ -152,16 +152,21 @@ Para desempenho ideal ao usar Aspose.Cells:
 Este tutorial demonstrou como usar intervalos nomeados com funções SOMA no Aspose.Cells para Java. Você aprendeu a configurar seu projeto, criar pastas de trabalho, gerenciar planilhas, adicionar intervalos nomeados e salvar arquivos com eficiência. Para explorar mais a fundo, considere se aprofundar em outros recursos do Aspose.Cells, como gráficos ou validação de dados. Experimente diferentes fórmulas e configurações para ver o que funciona melhor para suas necessidades.
 
 ## Seção de perguntas frequentes
-1. **Como instalo o Aspose.Cells para Java?**
-   - Use Maven ou Gradle conforme mostrado na seção de configuração.
-2. **O que são intervalos nomeados e por que usá-los?**
-   - Intervalos nomeados fornecem nomes significativos para referências de células, aumentando a clareza e reduzindo erros.
-3. **Posso somar valores de mais de duas planilhas?**
-   - Sim, modifique o `RefersTo` propriedade do objeto Nome para incluir referências de planilha adicionais.
-4. **O que acontece se um intervalo nomeado não for encontrado durante o cálculo?**
-   - Aspose.Cells gerará um erro; certifique-se de que todos os nomes estejam definidos corretamente antes de calcular.
-5. **Como lidar com grandes conjuntos de dados de forma eficiente com o Aspose.Cells?**
-   - Utilize estruturas de dados ideais e gerencie a memória de forma eficaz descartando objetos quando não forem mais necessários.
+
+**Como instalo o Aspose.Cells para Java?**  
+Use Maven ou Gradle conforme mostrado na seção de configuração.
+
+**O que são intervalos nomeados e por que usá-los?**  
+Intervalos nomeados fornecem nomes significativos para referências de células, aumentando a clareza e reduzindo erros.
+
+**Posso somar valores de mais de duas planilhas?**  
+Sim, modifique o `RefersTo` propriedade do objeto Nome para incluir referências de planilha adicionais.
+
+**O que acontece se um intervalo nomeado não for encontrado durante o cálculo?**  
+Aspose.Cells gerará um erro; certifique-se de que todos os nomes estejam definidos corretamente antes de calcular.
+
+**Como lidar com grandes conjuntos de dados de forma eficiente com o Aspose.Cells?**  
+Utilize estruturas de dados ideais e gerencie a memória de forma eficaz descartando objetos quando não forem mais necessários.
 
 ## Recursos
 - [Documentação do Aspose.Cells para Java](https://reference.aspose.com/cells/java/)

@@ -206,20 +206,20 @@ Dans ce tutoriel, vous avez appris à implémenter des analyseurs personnalisés
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Cells ?**
-   - Une bibliothèque .NET robuste pour la manipulation de feuilles de calcul, permettant aux développeurs de lire/écrire des fichiers Excel par programmation.
+**Qu'est-ce qu'Aspose.Cells ?**  
+Une bibliothèque .NET robuste pour la manipulation de feuilles de calcul, permettant aux développeurs de lire/écrire des fichiers Excel par programmation.
 
-2. **Puis-je utiliser des analyseurs personnalisés avec d’autres formats de données en plus du CSV ?**
-   - Oui, Aspose.Cells prend en charge plusieurs formats de fichiers et vous pouvez implémenter une logique d'analyse similaire pour eux.
+**Puis-je utiliser des analyseurs personnalisés avec d’autres formats de données en plus du CSV ?**  
+Oui, Aspose.Cells prend en charge plusieurs formats de fichiers et vous pouvez implémenter une logique d'analyse similaire pour eux.
 
-3. **Quels sont les avantages de l’utilisation d’Aspose.Cells par rapport aux bibliothèques .NET natives ?**
-   - Il offre une large gamme de fonctionnalités, notamment des capacités avancées de formatage, de création de graphiques et de manipulation de données qui vont au-delà de ce qui est disponible dans les bibliothèques .NET standard.
+**Quels sont les avantages de l’utilisation d’Aspose.Cells par rapport aux bibliothèques .NET natives ?**  
+Il offre une large gamme de fonctionnalités, notamment des capacités avancées de formatage, de création de graphiques et de manipulation de données qui vont au-delà de ce qui est disponible dans les bibliothèques .NET standard.
 
-4. **Comment gérer les erreurs lors de l'analyse CSV avec des analyseurs personnalisés ?**
-   - Implémentez la gestion des exceptions pour détecter les erreurs d’analyse et les enregistrer pour examen ou notification à l’utilisateur.
+**Comment gérer les erreurs lors de l'analyse CSV avec des analyseurs personnalisés ?**  
+Implémentez la gestion des exceptions pour détecter les erreurs d’analyse et les enregistrer pour examen ou notification à l’utilisateur.
 
-5. **Aspose.Cells est-il adapté aux applications d’entreprise à grande échelle ?**
-   - Oui, il est conçu pour gérer efficacement les tâches de traitement de données complexes, ce qui le rend idéal pour les projets de niveau entreprise.
+**Aspose.Cells est-il adapté aux applications d’entreprise à grande échelle ?**  
+Oui, il est conçu pour gérer efficacement les tâches de traitement de données complexes, ce qui le rend idéal pour les projets de niveau entreprise.
 
 ## Ressources
 

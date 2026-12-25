@@ -126,16 +126,21 @@ I den här handledningen har du lärt dig hur du effektivt laddar Excel-arbetsb�
 Nästa steg inkluderar att utforska mer avancerade funktioner i Aspose.Cells eller integrera denna lösning i större applikationer.
 
 ## FAQ-sektion
-1. **Vad händer om jag får felmeddelandet "filen hittades inte"?**
-   - Se till att filsökvägarna i `dataDir` och `outDir` är korrekt inställda.
-2. **Hur kan jag spara specifika ark som PDF-filer?**
-   - Utnyttja `Workbook.save(String fileName, int[] sheetIndexes, PdfSaveOptions opts)` för att ange arkindex.
-3. **Finns det något annat sätt att använda filter än att exkludera diagram?**
-   - Ja, ändra `LoadFilter` alternativ för att exkludera eller inkludera olika arbetsbokskomponenter.
-4. **Kan jag använda Aspose.Cells för Java i kommersiella projekt?**
-   - Absolut! Du kan köpa en licens som passar ditt projekts behov från Aspose.
-5. **Hur hanterar jag stora arbetsböcker effektivt?**
-   - Överväg att använda strömmande API:er och ställa in lämpliga laddningsalternativ för att hantera minnesanvändningen effektivt.
+
+**Vad händer om jag får felmeddelandet "filen hittades inte"?**  
+Se till att filsökvägarna i `dataDir` och `outDir` är korrekt inställda.
+
+**Hur kan jag spara specifika ark som PDF-filer?**  
+Utnyttja `Workbook.save(String fileName, int[] sheetIndexes, PdfSaveOptions opts)` för att ange arkindex.
+
+**Finns det något annat sätt att använda filter än att exkludera diagram?**  
+Ja, ändra `LoadFilter` alternativ för att exkludera eller inkludera olika arbetsbokskomponenter.
+
+**Kan jag använda Aspose.Cells för Java i kommersiella projekt?**  
+Absolut! Du kan köpa en licens som passar ditt projekts behov från Aspose.
+
+**Hur hanterar jag stora arbetsböcker effektivt?**  
+Överväg att använda strömmande API:er och ställa in lämpliga laddningsalternativ för att hantera minnesanvändningen effektivt.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/cells/java/)

@@ -176,16 +176,21 @@ Neste tutorial, você aprendeu a criar e estilizar tabelas do Excel usando Aspos
 Pronto para experimentar? Comece a implementar essas soluções em seus projetos hoje mesmo!
 
 ## Seção de perguntas frequentes
-1. **O que é Aspose.Cells para .NET?**
-   - Uma biblioteca para gerenciar arquivos do Excel programaticamente.
-2. **Como instalo o Aspose.Cells?**
-   - Use o NuGet ou o console do gerenciador de pacotes, conforme descrito anteriormente.
-3. **Posso usar o Aspose.Cells em um aplicativo web?**
-   - Sim, ele suporta integração em vários aplicativos baseados em .NET.
-4. **Existe algum custo associado ao uso do Aspose.Cells?**
-   - Um teste gratuito está disponível; é necessário efetuar uma compra para obter a funcionalidade completa.
-5. **Como posso solicitar uma licença?**
-   - Siga os passos na seção "Aquisição de Licença" acima.
+
+**O que é Aspose.Cells para .NET?**  
+Uma biblioteca para gerenciar arquivos do Excel programaticamente.
+
+**Como instalo o Aspose.Cells?**  
+Use o NuGet ou o console do gerenciador de pacotes, conforme descrito anteriormente.
+
+**Posso usar o Aspose.Cells em um aplicativo web?**  
+Sim, ele suporta integração em vários aplicativos baseados em .NET.
+
+**Existe algum custo associado ao uso do Aspose.Cells?**  
+Um teste gratuito está disponível; é necessário efetuar uma compra para obter a funcionalidade completa.
+
+**Como posso solicitar uma licença?**  
+Siga os passos na seção "Aquisição de Licença" acima.
 
 ## Recursos
 - [Documentação do Aspose.Cells](https://reference.aspose.com/cells/net/)

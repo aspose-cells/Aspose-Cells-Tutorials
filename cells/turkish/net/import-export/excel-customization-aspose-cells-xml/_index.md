@@ -146,20 +146,20 @@ Bu kılavuzu izleyerek, XML dosyalarını nasıl okuyacağınızı ve Aspose.Cel
 
 ## SSS Bölümü
 
-1. **Aspose.Cells Nedir?**
-   - Excel dosyalarıyla çalışmak için bir .NET kütüphanesi olup, Excel belgelerini program aracılığıyla okuma, yazma ve özelleştirme gibi özellikler sunar.
+**Aspose.Cells Nedir?**  
+Excel dosyalarıyla çalışmak için bir .NET kütüphanesi olup, Excel belgelerini program aracılığıyla okuma, yazma ve özelleştirme gibi özellikler sunar.
 
-2. **Aspose.Cells'in ücretsiz deneme sürümüne nasıl başlayabilirim?**
-   - İndir [ücretsiz deneme](https://releases.aspose.com/cells/net/) Satın almadan önce işlevselliğini keşfetmek için resmi web sitesinden inceleyin.
+**Aspose.Cells'in ücretsiz deneme sürümüne nasıl başlayabilirim?**  
+İndir [ücretsiz deneme](https://releases.aspose.com/cells/net/) Satın almadan önce işlevselliğini keşfetmek için resmi web sitesinden inceleyin.
 
-3. **Excel'in şerit dışındaki diğer bölümlerini özelleştirebilir miyim?**
-   - Evet, Aspose.Cells, hücre biçimlendirme ve veri işleme de dahil olmak üzere Excel dosyalarının çeşitli yönlerini değiştirmenize olanak tanır.
+**Excel'in şerit dışındaki diğer bölümlerini özelleştirebilir miyim?**  
+Evet, Aspose.Cells, hücre biçimlendirme ve veri işleme de dahil olmak üzere Excel dosyalarının çeşitli yönlerini değiştirmenize olanak tanır.
 
-4. **Bu işlemi birden fazla çalışma kitabı için otomatikleştirmek mümkün müdür?**
-   - Kesinlikle! Kodunuzda döngüleri veya toplu işleme tekniklerini kullanarak çok sayıda Excel dosyasında XML özelleştirmelerini verimli bir şekilde uygulayın.
+**Bu işlemi birden fazla çalışma kitabı için otomatikleştirmek mümkün müdür?**  
+Kesinlikle! Kodunuzda döngüleri veya toplu işleme tekniklerini kullanarak çok sayıda Excel dosyasında XML özelleştirmelerini verimli bir şekilde uygulayın.
 
-5. **XML dosyam düzgün uygulanmıyorsa ne yapmalıyım?**
-   - XML yapısını iki kez kontrol edin ve yolların doğru olduğundan emin olun. Aspose.Cells'e bakın [destek forumları](https://forum.aspose.com/c/cells/9) Belirli konularda yardım için.
+**XML dosyam düzgün uygulanmıyorsa ne yapmalıyım?**  
+XML yapısını iki kez kontrol edin ve yolların doğru olduğundan emin olun. Aspose.Cells'e bakın [destek forumları](https://forum.aspose.com/c/cells/9) Belirli konularda yardım için.
 
 ## Kaynaklar
 

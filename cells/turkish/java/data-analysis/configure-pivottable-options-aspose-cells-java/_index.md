@@ -141,16 +141,20 @@ Sonraki adımlar, Aspose.Cells ile grafik entegrasyonu veya gelişmiş veri işl
 
 ## SSS Bölümü
 
-1. **Aspose.Cells Nedir?**
-   - Java uygulamalarında Excel belgelerini yönetmek için güçlü bir kütüphane.
-2. **Boş hücreleri "N/A" olarak nasıl gösterebilirim?**
-   - Kullanmak `setDisplayNullString(true)` Ve `setNullString("N/A")`.
-3. **Lisans olmadan Aspose.Cells'i kullanabilir miyim?**
-   - Evet, ancak sınırlamalarla. Genişletilmiş özellikler için geçici veya tam lisansı düşünün.
-4. **Sorun yaşarsam nereden destek alabilirim?**
-   - Ziyaret edin [Aspose Forum](https://forum.aspose.com/c/cells/9) Topluluk ve resmi destek için.
-5. **Aspose.Cells tüm Excel sürümleriyle uyumlu mudur?**
-   - Evet, .xls ve .xlsx dahil olmak üzere çok çeşitli Excel formatlarını destekler.
+**Aspose.Cells Nedir?**  
+Java uygulamalarında Excel belgelerini yönetmek için güçlü bir kütüphane.
+
+**Boş hücreleri "N/A" olarak nasıl gösterebilirim?**  
+Kullanmak `setDisplayNullString(true)` Ve `setNullString("N/A")`.
+
+**Lisans olmadan Aspose.Cells'i kullanabilir miyim?**  
+Evet, ancak sınırlamalarla. Genişletilmiş özellikler için geçici veya tam lisansı düşünün.
+
+**Sorun yaşarsam nereden destek alabilirim?**  
+Ziyaret edin [Aspose Forum](https://forum.aspose.com/c/cells/9) Topluluk ve resmi destek için.
+
+**Aspose.Cells tüm Excel sürümleriyle uyumlu mudur?**  
+Evet, .xls ve .xlsx dahil olmak üzere çok çeşitli Excel formatlarını destekler.
 
 ## Kaynaklar
 

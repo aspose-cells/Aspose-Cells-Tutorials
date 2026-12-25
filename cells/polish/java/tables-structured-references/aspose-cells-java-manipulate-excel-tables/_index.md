@@ -145,16 +145,20 @@ Jeśli chcesz dowiedzieć się więcej, zapoznaj się z dokumentacją Aspose.Cel
 
 ## Sekcja FAQ
 
-1. **Jak skonfigurować Aspose.Cells w projekcie na dużą skalę?**
-   - Użyj narzędzi do zarządzania zależnościami, takich jak Maven lub Gradle, i weź pod uwagę najlepsze praktyki dotyczące wydajności.
-2. **Czy mogę manipulować wieloma tabelami jednocześnie?**
-   - Tak, przejrzyj komórki i uzyskaj dostęp do każdej tabeli, jeśli zajdzie taka potrzeba, stosując podobne metody.
-3. **Co zrobić, jeśli podczas uzyskiwania dostępu do komórek wystąpią błędy?**
-   - Sprawdź indeksy komórek i upewnij się, że skoroszyt zawiera oczekiwaną strukturę.
-4. **Czy można zintegrować Aspose.Cells z aplikacjami internetowymi?**
-   - Oczywiście! Aspose.Cells można zintegrować z frameworkami internetowymi opartymi na Javie do przetwarzania plików Excel po stronie serwera.
-5. **Jak zoptymalizować wykorzystanie pamięci podczas pracy z dużymi plikami Excela?**
-   - Pozbądź się niepotrzebnych obiektów i wykorzystaj zoptymalizowane struktury danych dostarczone przez Aspose.Cells.
+**Jak skonfigurować Aspose.Cells w projekcie na dużą skalę?**  
+Użyj narzędzi do zarządzania zależnościami, takich jak Maven lub Gradle, i weź pod uwagę najlepsze praktyki dotyczące wydajności.
+
+**Czy mogę manipulować wieloma tabelami jednocześnie?**  
+Tak, przejrzyj komórki i uzyskaj dostęp do każdej tabeli, jeśli zajdzie taka potrzeba, stosując podobne metody.
+
+**Co zrobić, jeśli podczas uzyskiwania dostępu do komórek wystąpią błędy?**  
+Sprawdź indeksy komórek i upewnij się, że skoroszyt zawiera oczekiwaną strukturę.
+
+**Czy można zintegrować Aspose.Cells z aplikacjami internetowymi?**  
+Oczywiście! Aspose.Cells można zintegrować z frameworkami internetowymi opartymi na Javie do przetwarzania plików Excel po stronie serwera.
+
+**Jak zoptymalizować wykorzystanie pamięci podczas pracy z dużymi plikami Excela?**  
+Pozbądź się niepotrzebnych obiektów i wykorzystaj zoptymalizowane struktury danych dostarczone przez Aspose.Cells.
 
 ## Zasoby
 

@@ -139,16 +139,21 @@ Questo tutorial ha illustrato come creare e manipolare cartelle di lavoro con As
 - Esplora la documentazione di Aspose.Cells per funzionalità avanzate come calcoli di formule e tabelle pivot.
 
 ## Sezione FAQ
-1. **Posso usare Aspose.Cells senza licenza?**
-   - Sì, puoi utilizzarlo in modalità di prova, che presenta delle limitazioni sulle capacità di elaborazione.
-2. **Come posso gestire set di dati di grandi dimensioni con Aspose.Cells?**
-   - Si consiglia di ottimizzare la struttura dei dati e di adottare pratiche efficienti di gestione della memoria.
-3. **È possibile creare grafici nella cartella di lavoro?**
-   - Assolutamente sì! Aspose.Cells supporta la creazione di grafici, consentendo di visualizzare i dati in modo efficace.
-4. **È possibile salvare più fogli contemporaneamente come SVG?**
-   - Ogni foglio deve essere impostato singolarmente come attivo prima di salvarlo nel formato SVG.
-5. **Quali sono alcune delle insidie più comuni quando si utilizza Aspose.Cells per Java?**
-   - Dimenticare di gestire la memoria può causare perdite di risorse; assicurarsi di eliminare correttamente gli oggetti della cartella di lavoro.
+
+**Posso usare Aspose.Cells senza licenza?**  
+Sì, puoi utilizzarlo in modalità di prova, che presenta delle limitazioni sulle capacità di elaborazione.
+
+**Come posso gestire set di dati di grandi dimensioni con Aspose.Cells?**  
+Si consiglia di ottimizzare la struttura dei dati e di adottare pratiche efficienti di gestione della memoria.
+
+**È possibile creare grafici nella cartella di lavoro?**  
+Assolutamente sì! Aspose.Cells supporta la creazione di grafici, consentendo di visualizzare i dati in modo efficace.
+
+**È possibile salvare più fogli contemporaneamente come SVG?**  
+Ogni foglio deve essere impostato singolarmente come attivo prima di salvarlo nel formato SVG.
+
+**Quali sono alcune delle insidie più comuni quando si utilizza Aspose.Cells per Java?**  
+Dimenticare di gestire la memoria può causare perdite di risorse; assicurarsi di eliminare correttamente gli oggetti della cartella di lavoro.
 
 ## Risorse
 - [Documentazione](https://reference.aspose.com/cells/java/)

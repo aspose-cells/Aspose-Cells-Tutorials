@@ -149,20 +149,20 @@ Klaar om deze oplossing in uw projecten te implementeren? Begin vandaag nog!
 
 ## FAQ-sectie
 
-1. **Hoe installeer ik Aspose.Cells voor .NET?**
-   - Gebruik NuGet Package Manager of de .NET CLI zoals hierboven beschreven.
+**Hoe installeer ik Aspose.Cells voor .NET?**  
+Gebruik NuGet Package Manager of de .NET CLI zoals hierboven beschreven.
 
-2. **Kan ik Aspose.Cells gebruiken met zowel .NET Framework als .NET Core?**
-   - Ja, het ondersteunt meerdere frameworks, waaronder .NET Core en .NET 5/6+.
+**Kan ik Aspose.Cells gebruiken met zowel .NET Framework als .NET Core?**  
+Ja, het ondersteunt meerdere frameworks, waaronder .NET Core en .NET 5/6+.
 
-3. **Welke scheidingstekens kan ik gebruiken bij het opslaan van tekstbestanden?**
-   - Veelvoorkomende scheidingstekens zijn komma's (`,`), puntkomma's (`;`), tabbladen (`\t`), enz.
+**Welke scheidingstekens kan ik gebruiken bij het opslaan van tekstbestanden?**  
+Veelvoorkomende scheidingstekens zijn komma's (`,`), puntkomma's (`;`), tabbladen (`\t`), enz.
 
-4. **Bestaat er een gratis versie van Aspose.Cells om te testen?**
-   - Er is een proefversie beschikbaar en u kunt ook een tijdelijke licentie aanvragen.
+**Bestaat er een gratis versie van Aspose.Cells om te testen?**  
+Er is een proefversie beschikbaar en u kunt ook een tijdelijke licentie aanvragen.
 
-5. **Wat moet ik doen als er fouten optreden tijdens de bestandsconversie?**
-   - Controleer de directorypaden, zorg ervoor dat het Excel-bestand toegankelijk is en controleer of het scheidingsteken geldig is.
+**Wat moet ik doen als er fouten optreden tijdens de bestandsconversie?**  
+Controleer de directorypaden, zorg ervoor dat het Excel-bestand toegankelijk is en controleer of het scheidingsteken geldig is.
 
 ## Bronnen
 

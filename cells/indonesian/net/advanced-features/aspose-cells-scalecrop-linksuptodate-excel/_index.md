@@ -129,20 +129,20 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara menggunakan Aspose.Cel
 
 ## GYIK szekció
 
-1. **Untuk apa Aspose.Cells .NET digunakan?**
-   - Ini adalah pustaka untuk mengelola dan memanipulasi file Excel secara terprogram, ideal untuk mengotomatisasi tugas pelaporan.
+**Untuk apa Aspose.Cells .NET digunakan?**  
+Ini adalah pustaka untuk mengelola dan memanipulasi file Excel secara terprogram, ideal untuk mengotomatisasi tugas pelaporan.
 
-2. **Dapatkah saya menggunakan Aspose.Cells dalam proyek komersial?**
-   - Ya, tetapi Anda harus membeli atau memperoleh lisensi yang sesuai.
+**Dapatkah saya menggunakan Aspose.Cells dalam proyek komersial?**  
+Ya, tetapi Anda harus membeli atau memperoleh lisensi yang sesuai.
 
-3. **Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells segítségével?**
-   - Memanfaatkan teknik penanganan data yang efisien dan mengelola memori dengan membuang objek saat tidak lagi diperlukan.
+**Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells segítségével?**  
+Memanfaatkan teknik penanganan data yang efisien dan mengelola memori dengan membuang objek saat tidak lagi diperlukan.
 
-4. **Apa saja masalah umum saat menyiapkan Aspose.Cells untuk .NET?**
-   - Tantangan umum meliputi jalur instalasi pustaka yang salah atau kesalahan berkas lisensi.
+**Apa saja masalah umum saat menyiapkan Aspose.Cells untuk .NET?**  
+Tantangan umum meliputi jalur instalasi pustaka yang salah atau kesalahan berkas lisensi.
 
-5. **Dapatkah saya mengintegrasikan Aspose.Cells dengan bahasa pemrograman lain?**
-   - Meskipun utamanya digunakan dalam .NET, ia dapat diintegrasikan menggunakan layanan interop dengan lingkungan lain yang mendukung objek COM.
+**Dapatkah saya mengintegrasikan Aspose.Cells dengan bahasa pemrograman lain?**  
+Meskipun utamanya digunakan dalam .NET, ia dapat diintegrasikan menggunakan layanan interop dengan lingkungan lain yang mendukung objek COM.
 
 ## Erőforrás
 

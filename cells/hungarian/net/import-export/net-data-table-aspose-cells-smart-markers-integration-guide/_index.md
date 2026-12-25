@@ -153,16 +153,21 @@ Ez az útmutató bemutatta, hogyan hozhat létre és tölthet fel DataTable táb
 További kutatás céljából érdemes lehet kísérletezni összetettebb sablonokkal, vagy integrálni az Aspose.Cells által kínált további funkciókat, amelyek lehetővé teszik a megoldások testreszabását az adott üzleti igényekhez.
 
 ## GYIK szekció
-1. **Mi az az intelligens jelölő?**
-   - Egy Excel-sablonban lévő helyőrző, amely automatikusan kitöltődik adatokkal az Aspose.Cells segítségével.
-2. **Hogyan kezelhetek nagy adathalmazokat a DataTables és az Aspose.Cells segítségével?**
-   - Használjon memóriakezelési gyakorlatokat, például objektumok eltávolítását, és a hatékonyság érdekében fontolja meg a kötegelt feldolgozást.
-3. **Használhatom az Aspose.Cells-t licenc nélkül?**
-   - Igen, de próbaüzemmódban fut korlátozásokkal. A teljes funkcionalitás érdekében érdemes lehet ideiglenes vagy teljes licencet vásárolni.
-4. **Milyen előnyei vannak az intelligens jelölők használatának a manuális adatbevitellel szemben?**
-   - Időt takarít meg és csökkenti a hibákat az adatfeltöltés sablonok alapján történő automatizálásával.
-5. **Hogyan integrálhatom az Aspose.Cells-t meglévő .NET alkalmazásokba?**
-   - Telepítsd NuGet-en keresztül, add meg a szükséges névtereket, és inicializáld a kódodban a bemutatott módon.
+
+**Mi az az intelligens jelölő?**  
+Egy Excel-sablonban lévő helyőrző, amely automatikusan kitöltődik adatokkal az Aspose.Cells segítségével.
+
+**Hogyan kezelhetek nagy adathalmazokat a DataTables és az Aspose.Cells segítségével?**  
+Használjon memóriakezelési gyakorlatokat, például objektumok eltávolítását, és a hatékonyság érdekében fontolja meg a kötegelt feldolgozást.
+
+**Használhatom az Aspose.Cells-t licenc nélkül?**  
+Igen, de próbaüzemmódban fut korlátozásokkal. A teljes funkcionalitás érdekében érdemes lehet ideiglenes vagy teljes licencet vásárolni.
+
+**Milyen előnyei vannak az intelligens jelölők használatának a manuális adatbevitellel szemben?**  
+Időt takarít meg és csökkenti a hibákat az adatfeltöltés sablonok alapján történő automatizálásával.
+
+**Hogyan integrálhatom az Aspose.Cells-t meglévő .NET alkalmazásokba?**  
+Telepítsd NuGet-en keresztül, add meg a szükséges névtereket, és inicializáld a kódodban a bemutatott módon.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

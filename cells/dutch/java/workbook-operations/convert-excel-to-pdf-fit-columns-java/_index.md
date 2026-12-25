@@ -165,20 +165,20 @@ Klaar om het uit te proberen? Begin vandaag nog met het implementeren van deze s
 
 ## FAQ-sectie
 
-1. **Wat is de minimale Java-versie die vereist is voor Aspose.Cells?** 
-   Om met Aspose.Cells voor Java te kunnen werken, hebt u minimaal Java 8 nodig.
+**Wat is de minimale Java-versie die vereist is voor Aspose.Cells?**  
+Om met Aspose.Cells voor Java te kunnen werken, hebt u minimaal Java 8 nodig.
 
-2. **Hoe kan ik grote bestanden verwerken zonder dat er geheugenproblemen ontstaan?**
-   Optimaliseer JVM-instellingen en overweeg om taken op te splitsen, indien nodig.
+**Hoe kan ik grote bestanden verwerken zonder dat er geheugenproblemen ontstaan?**  
+Optimaliseer JVM-instellingen en overweeg om taken op te splitsen, indien nodig.
 
-3. **Kan ik Aspose.Cells gebruiken in een commercieel project?**
-   Ja, maar zorg ervoor dat u de juiste licentie hebt om alle functies te kunnen gebruiken.
+**Kan ik Aspose.Cells gebruiken in een commercieel project?**  
+Ja, maar zorg ervoor dat u de juiste licentie hebt om alle functies te kunnen gebruiken.
 
-4. **Wat gebeurt er als mijn Excel-bestand afbeeldingen bevat? Blijven deze in de PDF bewaard?**
-   Afbeeldingen blijven behouden tijdens de conversie. Controleer de instellingen voor het aanpassen van de beeldkwaliteit.
+**Wat gebeurt er als mijn Excel-bestand afbeeldingen bevat? Blijven deze in de PDF bewaard?**  
+Afbeeldingen blijven behouden tijdens de conversie. Controleer de instellingen voor het aanpassen van de beeldkwaliteit.
 
-5. **Hoe pas ik de pagina-oriëntatie aan bij het opslaan als PDF?**
-   Gebruik extra `PdfSaveOptions` eigenschappen zoals `setPageOrientation()` om de gewenste oriëntatie in te stellen.
+**Hoe pas ik de pagina-oriëntatie aan bij het opslaan als PDF?**  
+Gebruik extra `PdfSaveOptions` eigenschappen zoals `setPageOrientation()` om de gewenste oriëntatie in te stellen.
 
 ## Bronnen
 - [Aspose.Cells-documentatie](https://reference.aspose.com/cells/java/)

@@ -149,20 +149,21 @@ Bạn đã học cách tạo biểu đồ hình tròn có đường dẫn bằng
 Khám phá thêm các tùy chỉnh về giao diện biểu đồ hoặc thử nghiệm các loại biểu đồ khác có sẵn trong Aspose.Cells.
 
 ## Phần Câu hỏi thường gặp
-1. **Đường dẫn trong biểu đồ hình tròn là gì?**
-   Các đường dẫn kết nối các nhãn dữ liệu với các đoạn tương ứng, giúp cải thiện khả năng đọc.
 
-2. **Tôi có thể sử dụng Aspose.Cells miễn phí không?**
-   Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí, nhưng để sử dụng đầy đủ tính năng thì cần phải có giấy phép.
+**Đường dẫn trong biểu đồ hình tròn là gì?**  
+Các đường dẫn kết nối các nhãn dữ liệu với các đoạn tương ứng, giúp cải thiện khả năng đọc.
 
-3. **Có thể xuất biểu đồ dưới dạng hình ảnh không?**
-   Chắc chắn rồi! Sử dụng `ImageOrPrintOptions` để lưu biểu đồ của bạn ở định dạng hình ảnh như PNG hoặc JPEG.
+**Tôi có thể sử dụng Aspose.Cells miễn phí không?**  
+Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí, nhưng để sử dụng đầy đủ tính năng thì cần phải có giấy phép.
 
-4. **Làm thế nào để điều chỉnh vị trí nhãn dữ liệu theo cách thủ công?**
-   Sửa đổi tọa độ X và Y của nhãn dữ liệu trong vòng lặp điểm chuỗi.
+**Có thể xuất biểu đồ dưới dạng hình ảnh không?**  
+Chắc chắn rồi! Sử dụng `ImageOrPrintOptions` để lưu biểu đồ của bạn ở định dạng hình ảnh như PNG hoặc JPEG.
 
-5. **Aspose.Cells có thể tích hợp với các hệ thống khác không?**
-   Có, có thể sử dụng kết hợp với cơ sở dữ liệu, dịch vụ web và nhiều thứ khác để tạo ra giải pháp báo cáo tự động.
+**Làm thế nào để điều chỉnh vị trí nhãn dữ liệu theo cách thủ công?**  
+Sửa đổi tọa độ X và Y của nhãn dữ liệu trong vòng lặp điểm chuỗi.
+
+**Aspose.Cells có thể tích hợp với các hệ thống khác không?**  
+Có, có thể sử dụng kết hợp với cơ sở dữ liệu, dịch vụ web và nhiều thứ khác để tạo ra giải pháp báo cáo tự động.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/)

@@ -152,16 +152,20 @@ Pronto para experimentar? Implementar a função TEXTO DA FÓRMULA em seus proje
 
 ## Seção de perguntas frequentes
 
-1. **Quais são alguns usos comuns para extrair texto de fórmula?**
-   - Auditoria, documentação e depuração de arquivos do Excel.
-2. **Como posso lidar com arquivos grandes do Excel de forma eficiente com o Aspose.Cells?**
-   - Use fluxos em vez de operações de arquivo para economizar memória.
-3. **Posso integrar o Aspose.Cells com outras linguagens de programação?**
-   - Sim, o Aspose fornece bibliotecas para Java, C++ e muito mais.
-4. **O que devo fazer se minha fórmula não estiver calculando corretamente?**
-   - Certifique-se de que a sintaxe esteja correta e as referências sejam precisas.
-5. **Onde posso encontrar suporte se tiver problemas?**
-   - Visite o fórum Aspose ou consulte a documentação oficial para obter orientação.
+**Quais são alguns usos comuns para extrair texto de fórmula?**  
+Auditoria, documentação e depuração de arquivos do Excel.
+
+**Como posso lidar com arquivos grandes do Excel de forma eficiente com o Aspose.Cells?**  
+Use fluxos em vez de operações de arquivo para economizar memória.
+
+**Posso integrar o Aspose.Cells com outras linguagens de programação?**  
+Sim, o Aspose fornece bibliotecas para Java, C++ e muito mais.
+
+**O que devo fazer se minha fórmula não estiver calculando corretamente?**  
+Certifique-se de que a sintaxe esteja correta e as referências sejam precisas.
+
+**Onde posso encontrar suporte se tiver problemas?**  
+Visite o fórum Aspose ou consulte a documentação oficial para obter orientação.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/cells/net/)

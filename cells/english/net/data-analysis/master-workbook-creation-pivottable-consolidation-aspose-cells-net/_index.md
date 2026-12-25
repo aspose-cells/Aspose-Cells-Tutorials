@@ -174,20 +174,20 @@ Ready to take your Excel automation to the next level? Try implementing these so
 
 ## FAQ Section
 
-1. **What is Aspose.Cells for .NET?**
-   - A powerful library for managing and automating Excel files in .NET applications.
+**What is Aspose.Cells for .NET?**  
+A powerful library for managing and automating Excel files in .NET applications.
 
-2. **How do I apply different consolidation functions in a PivotTable?**
-   - Access the `DataFields` collection of your PivotTable and set the desired function, such as `ConsolidationFunction.Average`.
+**How do I apply different consolidation functions in a PivotTable?**  
+Access the `DataFields` collection of your PivotTable and set the desired function, such as `ConsolidationFunction.Average`.
 
-3. **Can I use Aspose.Cells for .NET with other programming languages?**
-   - Yes, while this tutorial focuses on C#, Aspose.Cells is also available for Java, Python, and more.
+**Can I use Aspose.Cells for .NET with other programming languages?**  
+Yes, while this tutorial focuses on C#, Aspose.Cells is also available for Java, Python, and more.
 
-4. **What are some common issues when creating workbooks?**
-   - Ensure file paths are correct and handle exceptions related to file access permissions.
+**What are some common issues when creating workbooks?**  
+Ensure file paths are correct and handle exceptions related to file access permissions.
 
-5. **How do I optimize the performance of Aspose.Cells in my applications?**
-   - Manage memory efficiently by disposing objects properly and process data in manageable batches.
+**How do I optimize the performance of Aspose.Cells in my applications?**  
+Manage memory efficiently by disposing objects properly and process data in manageable batches.
 
 ## Resources
 - **Documentation:** [Aspose.Cells .NET Documentation](https://reference.aspose.com/cells/net/)

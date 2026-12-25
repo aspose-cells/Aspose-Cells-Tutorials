@@ -191,17 +191,17 @@ Você aprendeu com sucesso a criar e formatar Tabelas Dinâmicas usando o Aspose
 
 ## Seção de perguntas frequentes (H2)
 
-1. **Como lidar com grandes conjuntos de dados com o Aspose.Cells?**
-   - Para grandes conjuntos de dados, considere processar em pedaços menores para otimizar o desempenho.
+**Como lidar com grandes conjuntos de dados com o Aspose.Cells?**  
+Para grandes conjuntos de dados, considere processar em pedaços menores para otimizar o desempenho.
 
-2. **Posso usar o Aspose.Cells para .NET em diferentes plataformas?**
-   - Sim, ele suporta aplicativos .NET Framework e .NET Core em vários sistemas operacionais.
+**Posso usar o Aspose.Cells para .NET em diferentes plataformas?**  
+Sim, ele suporta aplicativos .NET Framework e .NET Core em vários sistemas operacionais.
 
-3. **Quais são as opções de licenciamento para o Aspose.Cells?**
-   - Você pode escolher entre uma versão de teste gratuita, solicitar uma licença temporária para avaliação ou adquirir uma assinatura para uso de longo prazo.
+**Quais são as opções de licenciamento para o Aspose.Cells?**  
+Você pode escolher entre uma versão de teste gratuita, solicitar uma licença temporária para avaliação ou adquirir uma assinatura para uso de longo prazo.
 
-4. **Onde posso encontrar recursos e suporte adicionais?**
-   - Explorar [Documentação oficial da Aspose](https://docs.aspose.com/cells/net/) e junte-se ao fórum da comunidade para obter mais assistência.
+**Onde posso encontrar recursos e suporte adicionais?**  
+Explorar [Documentação oficial da Aspose](https://docs.aspose.com/cells/net/) e junte-se ao fórum da comunidade para obter mais assistência.
 
 ## Recomendações de palavras-chave
 - "Criar tabelas dinâmicas com Aspose.Cells"

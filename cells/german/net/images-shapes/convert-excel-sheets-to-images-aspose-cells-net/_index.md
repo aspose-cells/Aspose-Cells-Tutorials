@@ -165,16 +165,20 @@ Experimentieren Sie mit verschiedenen `ImageOrPrintOptions` Einstellungen oder i
 
 ## FAQ-Bereich
 
-1. **Kann ich Aspose.Cells für .NET in kommerziellen Projekten verwenden?**
-   Ja, aber Sie müssen eine Lizenz erwerben. Sie können mit einer temporären Lizenz zur Evaluierung beginnen.
-2. **Welche Bildformate werden von Aspose.Cells unterstützt?**
-   JPEG, PNG, BMP und mehr. Überprüfen Sie die `ImageType` Einzelheiten finden Sie in der Eigenschaft.
-3. **Wie gehe ich effizient mit großen Excel-Dateien um?**
-   Erwägen Sie die Verarbeitung von Daten in Blöcken oder die Verwendung asynchroner Vorgänge, um die Speichernutzung effektiv zu verwalten.
-4. **Kann diese Methode mehrere Blätter gleichzeitig konvertieren?**
-   Ja, Sie können alle Arbeitsblätter in einer Arbeitsmappe durchlaufen und denselben Rendering-Prozess anwenden.
-5. **Was sind einige allgemeine Tipps zur Fehlerbehebung bei Aspose.Cells .NET-Problemen?**
-   Stellen Sie sicher, dass Ihre Bibliotheksversion auf dem neuesten Stand ist, und überprüfen Sie, ob die Dateipfade richtig angegeben sind.
+**Kann ich Aspose.Cells für .NET in kommerziellen Projekten verwenden?**  
+Ja, aber Sie müssen eine Lizenz erwerben. Sie können mit einer temporären Lizenz zur Evaluierung beginnen.
+
+**Welche Bildformate werden von Aspose.Cells unterstützt?**  
+JPEG, PNG, BMP und mehr. Überprüfen Sie die `ImageType` Einzelheiten finden Sie in der Eigenschaft.
+
+**Wie gehe ich effizient mit großen Excel-Dateien um?**  
+Erwägen Sie die Verarbeitung von Daten in Blöcken oder die Verwendung asynchroner Vorgänge, um die Speichernutzung effektiv zu verwalten.
+
+**Kann diese Methode mehrere Blätter gleichzeitig konvertieren?**  
+Ja, Sie können alle Arbeitsblätter in einer Arbeitsmappe durchlaufen und denselben Rendering-Prozess anwenden.
+
+**Was sind einige allgemeine Tipps zur Fehlerbehebung bei Aspose.Cells .NET-Problemen?**  
+Stellen Sie sicher, dass Ihre Bibliotheksversion auf dem neuesten Stand ist, und überprüfen Sie, ob die Dateipfade richtig angegeben sind.
 
 ## Ressourcen
 - [Aspose-Dokumentation](https://reference.aspose.com/cells/net/)

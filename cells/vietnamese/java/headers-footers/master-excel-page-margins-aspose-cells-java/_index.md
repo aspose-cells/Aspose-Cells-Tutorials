@@ -156,13 +156,17 @@ Hướng dẫn này cung cấp cho bạn kiến thức để thiết lập lề 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Công dụng chính của Aspose.Cells cho Java là gì?**
-   - Nó cho phép thao tác theo chương trình các tệp Excel, bao gồm tạo, chỉnh sửa và định dạng bảng tính.
-2. **Làm thế nào để đặt lề theo cm thay vì inch?**
-   - Chuyển đổi giá trị của bạn từ cm sang inch bằng cách sử dụng hệ số chuyển đổi (1 inch = 2,54 cm) trước khi đặt chúng bằng `PageSetup`.
-3. **Aspose.Cells có thể xử lý các tệp Excel lớn một cách hiệu quả không?**
-   - Có, nó được thiết kế để quản lý các tệp lớn một cách hiệu quả; tuy nhiên, việc tối ưu hóa việc sử dụng bộ nhớ được khuyến nghị cho các tập dữ liệu rất lớn.
-4. **Lợi ích của việc sử dụng Aspose.Cells so với các thư viện khác là gì?**
-   - Nó cung cấp chức năng toàn diện với hiệu suất cao và hỗ trợ nhiều định dạng Excel khác nhau, đáp ứng nhiều nhu cầu khác nhau.
-5. **Làm thế nào để giải quyết lỗi liên quan đến việc thiếu phụ thuộc trong dự án của tôi?**
-   - Đảm bảo cấu hình bản dựng của bạn (Maven hoặc Gradle) bao gồm mục phụ thuộc chính xác cho Aspose.Cells.
+**Công dụng chính của Aspose.Cells cho Java là gì?**  
+Nó cho phép thao tác theo chương trình các tệp Excel, bao gồm tạo, chỉnh sửa và định dạng bảng tính.
+
+**Làm thế nào để đặt lề theo cm thay vì inch?**  
+Chuyển đổi giá trị của bạn từ cm sang inch bằng cách sử dụng hệ số chuyển đổi (1 inch = 2,54 cm) trước khi đặt chúng bằng `PageSetup`.
+
+**Aspose.Cells có thể xử lý các tệp Excel lớn một cách hiệu quả không?**  
+Có, nó được thiết kế để quản lý các tệp lớn một cách hiệu quả; tuy nhiên, việc tối ưu hóa việc sử dụng bộ nhớ được khuyến nghị cho các tập dữ liệu rất lớn.
+
+**Lợi ích của việc sử dụng Aspose.Cells so với các thư viện khác là gì?**  
+Nó cung cấp chức năng toàn diện với hiệu suất cao và hỗ trợ nhiều định dạng Excel khác nhau, đáp ứng nhiều nhu cầu khác nhau.
+
+**Làm thế nào để giải quyết lỗi liên quan đến việc thiếu phụ thuộc trong dự án của tôi?**  
+Đảm bảo cấu hình bản dựng của bạn (Maven hoặc Gradle) bao gồm mục phụ thuộc chính xác cho Aspose.Cells.

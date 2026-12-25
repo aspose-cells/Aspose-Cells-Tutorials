@@ -147,16 +147,21 @@ Dalam tutorial ini, Anda telah mempelajari cara membuat, menyimpan, dan mengelol
 Untuk lebih meningkatkan keterampilan Anda, jelajahi fitur tambahan yang disediakan oleh Aspose.Cells dan pertimbangkan untuk mengintegrasikannya ke dalam sistem atau alur kerja yang lebih kompleks.
 
 ## GYIK szekció
-1. **Apa itu Aspose.Cells untuk Java?**
-   - Pustaka yang memungkinkan pengembang untuk membuat dan memanipulasi berkas Excel menggunakan Java.
-2. **Bagaimana cara menambahkan referensi terdaftar di VBA?**
-   - Használd a `addRegisteredReference` metode dengan parameter yang sesuai seperti GUID dan jalur file.
-3. **Használhatom az Aspose.Cells-t licenc nélkül?**
-   - Anda dapat memulai dengan uji coba gratis tetapi akan menghadapi batasan hingga Anda membeli lisensi penuh.
-4. **Apa saja masalah umum saat menyimpan buku kerja?**
-   - Pastikan jalur direktori yang benar dan izin yang memadai untuk menulis berkas.
-5. **Bagaimana cara mengelola penggunaan memori di Aspose.Cells?**
-   - Konfigurasikan pengaturan memori melalui `Workbook.setMemorySetting`.
+
+**Apa itu Aspose.Cells untuk Java?**  
+Pustaka yang memungkinkan pengembang untuk membuat dan memanipulasi berkas Excel menggunakan Java.
+
+**Bagaimana cara menambahkan referensi terdaftar di VBA?**  
+Használd a `addRegisteredReference` metode dengan parameter yang sesuai seperti GUID dan jalur file.
+
+**Használhatom az Aspose.Cells-t licenc nélkül?**  
+Anda dapat memulai dengan uji coba gratis tetapi akan menghadapi batasan hingga Anda membeli lisensi penuh.
+
+**Apa saja masalah umum saat menyimpan buku kerja?**  
+Pastikan jalur direktori yang benar dan izin yang memadai untuk menulis berkas.
+
+**Bagaimana cara mengelola penggunaan memori di Aspose.Cells?**  
+Konfigurasikan pengaturan memori melalui `Workbook.setMemorySetting`.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/java/)

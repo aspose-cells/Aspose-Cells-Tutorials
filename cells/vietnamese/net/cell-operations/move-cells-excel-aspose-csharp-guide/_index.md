@@ -164,20 +164,20 @@ Khám phá các tính năng khác của Aspose.Cells như tính toán công th�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Cells dành cho .NET là gì?**
-   - Một thư viện mạnh mẽ để quản lý bảng tính Excel theo chương trình.
-   
-2. **Tôi có thể sử dụng Aspose.Cells với các ngôn ngữ lập trình khác không?**
-   - Có, nó hỗ trợ nhiều ngôn ngữ bao gồm Java và Python.
+**Aspose.Cells dành cho .NET là gì?**  
+Một thư viện mạnh mẽ để quản lý bảng tính Excel theo chương trình.
 
-3. **Sử dụng Aspose.Cells có mất phí không?**
-   - Có bản dùng thử miễn phí. Để tiếp tục sử dụng, bạn phải mua giấy phép.
+**Tôi có thể sử dụng Aspose.Cells với các ngôn ngữ lập trình khác không?**  
+Có, nó hỗ trợ nhiều ngôn ngữ bao gồm Java và Python.
 
-4. **Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả?**
-   - Sử dụng phương pháp xử lý hàng loạt do Aspose.Cells cung cấp để có hiệu suất tối ưu.
+**Sử dụng Aspose.Cells có mất phí không?**  
+Có bản dùng thử miễn phí. Để tiếp tục sử dụng, bạn phải mua giấy phép.
 
-5. **Aspose.Cells có thể tích hợp với các dịch vụ đám mây không?**
-   - Có, có thể sử dụng kết hợp với nhiều nền tảng đám mây khác nhau để tăng khả năng mở rộng và khả năng truy cập.
+**Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả?**  
+Sử dụng phương pháp xử lý hàng loạt do Aspose.Cells cung cấp để có hiệu suất tối ưu.
+
+**Aspose.Cells có thể tích hợp với các dịch vụ đám mây không?**  
+Có, có thể sử dụng kết hợp với nhiều nền tảng đám mây khác nhau để tăng khả năng mở rộng và khả năng truy cập.
 
 ## Tài nguyên
 

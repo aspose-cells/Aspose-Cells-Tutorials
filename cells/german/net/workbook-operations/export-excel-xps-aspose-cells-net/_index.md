@@ -176,20 +176,20 @@ In diesem Handbuch haben Sie gelernt, wie Sie Aspose.Cells für .NET effektiv nu
 
 ## FAQ-Bereich
 
-1. **Was ist der Unterschied zwischen XPS und PDF?**
-   - Beides sind Dokumentformate mit festem Layout, XPS ist jedoch stärker an die Druckarchitektur von Windows angelehnt.
+**Was ist der Unterschied zwischen XPS und PDF?**  
+Beides sind Dokumentformate mit festem Layout, XPS ist jedoch stärker an die Druckarchitektur von Windows angelehnt.
 
-2. **Kann ich Excel mit Aspose.Cells in andere Bildformate konvertieren?**
-   - Ja, Sie können konfigurieren `ImageOrPrintOptions` zum Speichern in verschiedenen Bildformaten wie PNG oder JPEG.
+**Kann ich Excel mit Aspose.Cells in andere Bildformate konvertieren?**  
+Ja, Sie können konfigurieren `ImageOrPrintOptions` zum Speichern in verschiedenen Bildformaten wie PNG oder JPEG.
 
-3. **Wie gehe ich mit der Lizenzierung umfangreicher Anwendungen um?**
-   - Für den Einsatz in Unternehmen sollten Sie den Kauf einer kommerziellen Lizenz in Erwägung ziehen von [Aspose](https://purchase.aspose.com/buy).
+**Wie gehe ich mit der Lizenzierung umfangreicher Anwendungen um?**  
+Für den Einsatz in Unternehmen sollten Sie den Kauf einer kommerziellen Lizenz in Erwägung ziehen von [Aspose](https://purchase.aspose.com/buy).
 
-4. **Gibt es Einschränkungen beim Rendern großer Arbeitsmappen?**
-   - Das Rendern sehr großer Arbeitsmappen kann Optimierungen erfordern, um die Speichernutzung effektiv zu verwalten.
+**Gibt es Einschränkungen beim Rendern großer Arbeitsmappen?**  
+Das Rendern sehr großer Arbeitsmappen kann Optimierungen erfordern, um die Speichernutzung effektiv zu verwalten.
 
-5. **Wie kann ich Probleme mit Aspose.Cells beheben?**
-   - Konsultieren Sie die umfassende Dokumentation oder kontaktieren Sie den [Aspose-Community-Forum](https://forum.aspose.com/c/cells/9) für Unterstützung.
+**Wie kann ich Probleme mit Aspose.Cells beheben?**  
+Konsultieren Sie die umfassende Dokumentation oder kontaktieren Sie den [Aspose-Community-Forum](https://forum.aspose.com/c/cells/9) für Unterstützung.
 
 ## Ressourcen
 

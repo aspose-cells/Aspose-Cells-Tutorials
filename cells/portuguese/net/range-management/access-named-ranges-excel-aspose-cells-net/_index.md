@@ -122,16 +122,21 @@ Agora você domina o acesso a todos os intervalos nomeados no Excel usando o Asp
 - Participe dos fóruns da comunidade Aspose para compartilhar ideias e obter suporte.
 
 ## Seção de perguntas frequentes
-1. **O que é Aspose.Cells para .NET?**
-   - Uma biblioteca que permite a manipulação de arquivos do Excel programaticamente usando .NET.
-2. **Posso usar o Aspose.Cells sem uma licença?**
-   - Sim, mas com limitações. Considere adquirir uma licença temporária ou completa para acesso completo.
-3. **Como lidar com arquivos grandes do Excel de forma eficiente?**
-   - Otimize o uso da memória e descarte objetos quando não forem mais necessários.
-4. **Quais são alguns problemas comuns ao acessar intervalos nomeados?**
-   - Caminhos de arquivo incorretos ou licenças ausentes podem causar erros.
-5. **O Aspose.Cells é compatível com todas as versões do .NET?**
-   - Sim, ele suporta uma ampla variedade de frameworks .NET.
+
+**O que é Aspose.Cells para .NET?**  
+Uma biblioteca que permite a manipulação de arquivos do Excel programaticamente usando .NET.
+
+**Posso usar o Aspose.Cells sem uma licença?**  
+Sim, mas com limitações. Considere adquirir uma licença temporária ou completa para acesso completo.
+
+**Como lidar com arquivos grandes do Excel de forma eficiente?**  
+Otimize o uso da memória e descarte objetos quando não forem mais necessários.
+
+**Quais são alguns problemas comuns ao acessar intervalos nomeados?**  
+Caminhos de arquivo incorretos ou licenças ausentes podem causar erros.
+
+**O Aspose.Cells é compatível com todas as versões do .NET?**  
+Sim, ele suporta uma ampla variedade de frameworks .NET.
 
 ## Recursos
 - [Documentação do Aspose.Cells](https://reference.aspose.com/cells/net/)

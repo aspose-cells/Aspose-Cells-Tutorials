@@ -148,16 +148,20 @@ Klaar om meer uitdagingen aan te gaan? Implementeer deze oplossing en zie hoe he
 
 ## FAQ-sectie
 
-1. **Kan ik de beveiliging van meerdere vellen tegelijk opheffen?**
-   - Ja, doorlussen `WorksheetCollection` om elk blad afzonderlijk te openen en de beveiliging ervan op te heffen.
-2. **Wat gebeurt er als het wachtwoord onjuist is?**
-   - Er wordt een uitzondering gegenereerd. Behandel dit scenario met een geschikte logica voor foutverwerking.
-3. **Is het mogelijk om een werkblad opnieuw te beveiligen nadat de beveiliging is verwijderd?**
-   - Absoluut! Gebruik `worksheet.protect("password")` om de bescherming opnieuw aan te brengen.
-4. **Kan ik Aspose.Cells gebruiken zonder een licentie aan te schaffen voor commerciële doeleinden?**
-   - Voor commercieel gebruik na de evaluatieperiode is een tijdelijke of gekochte licentie vereist.
-5. **Wat zijn enkele veelvoorkomende integratie-uitdagingen met Aspose.Cells?**
-   - Het efficiënt verwerken van grote bestanden en het garanderen van compatibiliteit tussen verschillende Excel-versies kan een uitdaging zijn, maar is wel te doen als u de juiste best practices toepast.
+**Kan ik de beveiliging van meerdere vellen tegelijk opheffen?**  
+Ja, doorlussen `WorksheetCollection` om elk blad afzonderlijk te openen en de beveiliging ervan op te heffen.
+
+**Wat gebeurt er als het wachtwoord onjuist is?**  
+Er wordt een uitzondering gegenereerd. Behandel dit scenario met een geschikte logica voor foutverwerking.
+
+**Is het mogelijk om een werkblad opnieuw te beveiligen nadat de beveiliging is verwijderd?**  
+Absoluut! Gebruik `worksheet.protect("password")` om de bescherming opnieuw aan te brengen.
+
+**Kan ik Aspose.Cells gebruiken zonder een licentie aan te schaffen voor commerciële doeleinden?**  
+Voor commercieel gebruik na de evaluatieperiode is een tijdelijke of gekochte licentie vereist.
+
+**Wat zijn enkele veelvoorkomende integratie-uitdagingen met Aspose.Cells?**  
+Het efficiënt verwerken van grote bestanden en het garanderen van compatibiliteit tussen verschillende Excel-versies kan een uitdaging zijn, maar is wel te doen als u de juiste best practices toepast.
 
 ## Bronnen
 - [Aspose.Cells-documentatie](https://reference.aspose.com/cells/java/)

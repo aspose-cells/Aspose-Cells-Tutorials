@@ -162,20 +162,20 @@ Excel otomasyon yeteneklerinizi daha da geliştirmek için Aspose.Cells'in diğe
 
 ## SSS Bölümü
 
-1. **Sıralanmamış aralık nedir?**
-   - Sıralanmamış aralık, bir Excel sayfasında mantıksal olarak gruplandırılmış ancak bitişik olmayan birden fazla, ayrı hücre grubunu ifade eder.
-   
-2. **Aspose.Cells ile ilgili hataları nasıl hallederim?**
-   - Yürütme sırasında istisnaları kontrol edin ve referanslarınızın doğru olduğundan emin olun.
+**Sıralanmamış aralık nedir?**  
+Sıralanmamış aralık, bir Excel sayfasında mantıksal olarak gruplandırılmış ancak bitişik olmayan birden fazla, ayrı hücre grubunu ifade eder.
 
-3. **Formüllerde sıralanmamış aralıklar kullanabilir miyim?**
-   - Evet, Excel formülleri içerisinde dinamik hesaplamalar için kullanılabilirler.
+**Aspose.Cells ile ilgili hataları nasıl hallederim?**  
+Yürütme sırasında istisnaları kontrol edin ve referanslarınızın doğru olduğundan emin olun.
 
-4. **Ücretsiz denemenin sınırlamaları nelerdir?**
-   - Ücretsiz deneme sürümü, özelliklerde veya çıktı dosyası boyutlarında kısıtlamalar getirebilir.
+**Formüllerde sıralanmamış aralıklar kullanabilir miyim?**  
+Evet, Excel formülleri içerisinde dinamik hesaplamalar için kullanılabilirler.
 
-5. **Geçici lisans süresini nasıl uzatabilirim?**
-   - Gerektiğinde uzatılmış değerlendirme süresi için başvuruda bulunmak üzere Aspose'un lisanslama sayfasını ziyaret edin.
+**Ücretsiz denemenin sınırlamaları nelerdir?**  
+Ücretsiz deneme sürümü, özelliklerde veya çıktı dosyası boyutlarında kısıtlamalar getirebilir.
+
+**Geçici lisans süresini nasıl uzatabilirim?**  
+Gerektiğinde uzatılmış değerlendirme süresi için başvuruda bulunmak üzere Aspose'un lisanslama sayfasını ziyaret edin.
 
 ## Kaynaklar
 

@@ -178,16 +178,20 @@ Aspose.Cells özelliklerini daha fazla keşfetmek veya yeteneklerini daha derinl
 
 ## SSS Bölümü
 
-1. **Aspose.Cells Nedir?**
-   - Aspose.Cells for .NET, geliştiricilerin Excel dosyalarıyla programlı bir şekilde çalışmasına olanak tanıyan bir kütüphanedir.
-2. **Aspose.Cells'i projeme nasıl yüklerim?**
-   - Daha önce gösterildiği gibi bunu .NET CLI veya NuGet Paket Yöneticisi aracılığıyla ekleyebilirsiniz.
-3. **Aspose.Cells'i ücretsiz kullanabilir miyim?**
-   - Evet, lisans satın almadan önce özelliklerini test etmek için deneme sürümünü indirebilirsiniz.
-4. **Excel'deki dilimleyiciler nelerdir?**
-   - Dilimleyiciler, pivot tablolarda ve grafiklerde verileri filtrelemeyi kolaylaştıran etkileşimli filtreleme denetimleri sağlar.
-5. **Sorunla karşılaşırsam destek alabileceğim bir yer var mı?**
-   - Evet, Aspose, kendi aracılığıyla destek sunuyor [forum](https://forum.aspose.com/c/cells/9).
+**Aspose.Cells Nedir?**  
+Aspose.Cells for .NET, geliştiricilerin Excel dosyalarıyla programlı bir şekilde çalışmasına olanak tanıyan bir kütüphanedir.
+
+**Aspose.Cells'i projeme nasıl yüklerim?**  
+Daha önce gösterildiği gibi bunu .NET CLI veya NuGet Paket Yöneticisi aracılığıyla ekleyebilirsiniz.
+
+**Aspose.Cells'i ücretsiz kullanabilir miyim?**  
+Evet, lisans satın almadan önce özelliklerini test etmek için deneme sürümünü indirebilirsiniz.
+
+**Excel'deki dilimleyiciler nelerdir?**  
+Dilimleyiciler, pivot tablolarda ve grafiklerde verileri filtrelemeyi kolaylaştıran etkileşimli filtreleme denetimleri sağlar.
+
+**Sorunla karşılaşırsam destek alabileceğim bir yer var mı?**  
+Evet, Aspose, kendi aracılığıyla destek sunuyor [forum](https://forum.aspose.com/c/cells/9).
 
 ## Kaynaklar
 

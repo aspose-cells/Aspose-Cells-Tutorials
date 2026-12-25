@@ -163,20 +163,20 @@ Artık Aspose.Cells for .NET kullanarak çeşitli belge biçimlerini algılama k
 
 ## SSS Bölümü
 
-1. **Aspose.Cells'i kullanarak Microsoft Office dışındaki belgeler için dosya biçimlerini algılayabilir miyim?**
-   - Aspose.Cells, öncelikli olarak Microsoft Office belgeleri için tasarlanmış olsa da, Aspose.Cells veya Aspose.Slides gibi ilgili kütüphaneler aracılığıyla diğer formatlarla sınırlı işlevselliği destekleyebilir.
+**Aspose.Cells'i kullanarak Microsoft Office dışındaki belgeler için dosya biçimlerini algılayabilir miyim?**  
+Aspose.Cells, öncelikli olarak Microsoft Office belgeleri için tasarlanmış olsa da, Aspose.Cells veya Aspose.Slides gibi ilgili kütüphaneler aracılığıyla diğer formatlarla sınırlı işlevselliği destekleyebilir.
 
-2. **Şifrelenmiş dosyaları tespit etmede performans farkı var mı?**
-   - Şifrelenmiş belgelerin dosya formatlarının tespiti, şifre çözme işlemi nedeniyle biraz daha uzun sürebilir ancak genel olarak verimlidir.
+**Şifrelenmiş dosyaları tespit etmede performans farkı var mı?**  
+Şifrelenmiş belgelerin dosya formatlarının tespiti, şifre çözme işlemi nedeniyle biraz daha uzun sürebilir ancak genel olarak verimlidir.
 
-3. **Desteklenmeyen dosya biçimlerini nasıl idare edebilirim?**
-   - The `DetectFileFormat` Yöntem, desteklenmeyen bir biçimle karşılaşırsa uygun bir hata veya durum döndürür.
+**Desteklenmeyen dosya biçimlerini nasıl idare edebilirim?**  
+The `DetectFileFormat` Yöntem, desteklenmeyen bir biçimle karşılaşırsa uygun bir hata veya durum döndürür.
 
-4. **Dosya formatlarını algılarken karşılaşılan yaygın sorunlar nelerdir ve bunlar nasıl çözülebilir?**
-   - Uyumluluk sorunlarından kaçınmak için Aspose.Cells kütüphanenizin güncel olduğundan emin olun. Şifrelenmiş dosyalara erişirken her zaman yeterli izinleri kontrol edin.
+**Dosya formatlarını algılarken karşılaşılan yaygın sorunlar nelerdir ve bunlar nasıl çözülebilir?**  
+Uyumluluk sorunlarından kaçınmak için Aspose.Cells kütüphanenizin güncel olduğundan emin olun. Şifrelenmiş dosyalara erişirken her zaman yeterli izinleri kontrol edin.
 
-5. **Aspose.Cells'i web sunucusu ortamında kullanabilir miyim?**
-   - Evet, Aspose.Cells, .NET framework gereksinimleri karşılandığı sürece web sunucuları da dahil olmak üzere çeşitli ortamlarda dağıtılabilir.
+**Aspose.Cells'i web sunucusu ortamında kullanabilir miyim?**  
+Evet, Aspose.Cells, .NET framework gereksinimleri karşılandığı sürece web sunucuları da dahil olmak üzere çeşitli ortamlarda dağıtılabilir.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/)

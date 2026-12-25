@@ -182,16 +182,20 @@ As next steps, consider exploring other advanced features offered by Aspose.Cell
 
 ## FAQ Section
 
-1. **How do I handle large Excel files with Aspose.Cells?**
-   - Consider using streaming APIs and processing in batches for better performance.
-2. **Can I modify only specific worksheets?**
-   - Yes, access individual worksheets by their index or name within the workbook's `Worksheets` collection.
-3. **What if I encounter licensing issues during development?**
-   - Ensure your temporary license is correctly set up and valid for the duration of your project testing phase.
-4. **Can Aspose.Cells handle complex Excel formulas?**
-   - Absolutely, it supports a wide range of formula types, including custom functions.
-5. **How do I troubleshoot errors with page setup modifications?**
-   - Verify that the `PageSetup` object is not null before attempting to modify its properties.
+**How do I handle large Excel files with Aspose.Cells?**  
+Consider using streaming APIs and processing in batches for better performance.
+
+**Can I modify only specific worksheets?**  
+Yes, access individual worksheets by their index or name within the workbook's `Worksheets` collection.
+
+**What if I encounter licensing issues during development?**  
+Ensure your temporary license is correctly set up and valid for the duration of your project testing phase.
+
+**Can Aspose.Cells handle complex Excel formulas?**  
+Absolutely, it supports a wide range of formula types, including custom functions.
+
+**How do I troubleshoot errors with page setup modifications?**  
+Verify that the `PageSetup` object is not null before attempting to modify its properties.
 
 ## Resources
 

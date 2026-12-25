@@ -110,16 +110,22 @@ Ao usar o Aspose.Cells, otimizar o desempenho é crucial:
 Agora você tem uma compreensão básica da criação e do salvamento de pastas de trabalho do Excel usando o Aspose.Cells em Java. Para aprimorar ainda mais suas habilidades, explore recursos adicionais, como cálculo de fórmulas, criação de gráficos e opções de estilo, disponíveis na biblioteca.
 Os próximos passos podem envolver a integração dessas funcionalidades em projetos maiores ou a exploração de outras bibliotecas para soluções abrangentes de gerenciamento de dados.
 ## Seção de perguntas frequentes
-1. **O que é Aspose.Cells para Java?**
-   - É uma biblioteca que permite a manipulação de arquivos Excel em aplicativos Java.
-2. **Como instalo o Aspose.Cells usando o Gradle?**
-   - Adicione o `aspose-cells` dependência de você `build.gradle`.
-3. **Posso criar gráficos com o Aspose.Cells?**
-   - Sim, ele suporta criação e personalização de gráficos.
-4. **Existe uma versão gratuita do Aspose.Cells?**
-   - Uma licença de teste está disponível para testar todos os recursos sem limitações.
-5. **Como lidar com erros ao salvar pastas de trabalho?**
-   - Verifique se o caminho do diretório de saída está correto e se você tem permissões de gravação.
+
+**O que é Aspose.Cells para Java?**  
+É uma biblioteca que permite a manipulação de arquivos Excel em aplicativos Java.
+
+**Como instalo o Aspose.Cells usando o Gradle?**  
+Adicione o `aspose-cells` dependência de você `build.gradle`.
+
+**Posso criar gráficos com o Aspose.Cells?**  
+Sim, ele suporta criação e personalização de gráficos.
+
+**Existe uma versão gratuita do Aspose.Cells?**  
+Uma licença de teste está disponível para testar todos os recursos sem limitações.
+
+**Como lidar com erros ao salvar pastas de trabalho?**  
+Verifique se o caminho do diretório de saída está correto e se você tem permissões de gravação.
+
 ## Recursos
 - [Documentação](https://reference.aspose.com/cells/java/)
 - [Download](https://releases.aspose.com/cells/java/)

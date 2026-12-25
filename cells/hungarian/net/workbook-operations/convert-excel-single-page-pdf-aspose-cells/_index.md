@@ -134,16 +134,20 @@ A következő lépések közé tartozik az Aspose.Cells egyéb funkcióinak felt
 
 ## GYIK szekció
 
-1. **Használhatom az Aspose.Cells-t licenc nélkül?** 
-   Igen, de az ingyenes próbaverziónak vannak korlátai. Fontolja meg egy ideiglenes licenc beszerzését a teljes funkcionalitás érdekében.
-2. **Hogyan kezeljem a nagy Excel fájlokat?**
-   Optimalizálja a teljesítményt a lapok egyenkénti feldolgozásával és a memóriahasználat gondos kezelésével.
-3. **Mi van, ha a PDF kimenetem továbbra is több oldalas laponként?**
-   Ellenőrizd kétszer, hogy `OnePagePerSheet` a te `PdfSaveOptions` igazra van állítva.
-4. **Integrálhatom az Aspose.Cells-t más rendszerekkel?**
-   Igen, az API-ja lehetővé teszi a zökkenőmentes integrációt a különféle alkalmazásokba és munkafolyamatokba.
-5. **Milyen rendszerkövetelményekkel rendelkezik az Aspose.Cells?**
-   Győződjön meg arról, hogy kompatibilis .NET környezettel rendelkezik. A részletekért lásd: [Aspose dokumentáció](https://reference.aspose.com/cells/net/).
+**Használhatom az Aspose.Cells-t licenc nélkül?**  
+Igen, de az ingyenes próbaverziónak vannak korlátai. Fontolja meg egy ideiglenes licenc beszerzését a teljes funkcionalitás érdekében.
+
+**Hogyan kezeljem a nagy Excel fájlokat?**  
+Optimalizálja a teljesítményt a lapok egyenkénti feldolgozásával és a memóriahasználat gondos kezelésével.
+
+**Mi van, ha a PDF kimenetem továbbra is több oldalas laponként?**  
+Ellenőrizd kétszer, hogy `OnePagePerSheet` a te `PdfSaveOptions` igazra van állítva.
+
+**Integrálhatom az Aspose.Cells-t más rendszerekkel?**  
+Igen, az API-ja lehetővé teszi a zökkenőmentes integrációt a különféle alkalmazásokba és munkafolyamatokba.
+
+**Milyen rendszerkövetelményekkel rendelkezik az Aspose.Cells?**  
+Győződjön meg arról, hogy kompatibilis .NET környezettel rendelkezik. A részletekért lásd: [Aspose dokumentáció](https://reference.aspose.com/cells/net/).
 
 ## Erőforrás
 

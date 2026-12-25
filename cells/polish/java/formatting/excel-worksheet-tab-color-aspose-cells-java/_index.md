@@ -135,20 +135,21 @@ tym przewodniku dowiedziałeś się, jak ustawić kolory kart arkusza kalkulacyj
 Następne kroki obejmują eksperymentowanie z innymi funkcjami oferowanymi przez Aspose.Cells lub integrowanie ich z większymi przepływami pracy przetwarzania danych. Spróbuj wdrożyć te koncepcje w swoich projektach i zobacz, jaką różnicę robią!
 
 ## Sekcja FAQ
-1. **Czy mogę stosować tę metodę we wszystkich wersjach programu Excel?**
-   - Tak, Aspose.Cells obsługuje różne formaty Excela.
 
-2. **Jak mogę zmienić kolory zakładek dla wielu arkuszy kalkulacyjnych jednocześnie?**
-   - Przejdź przez każdy arkusz roboczy za pomocą `workbook.getWorksheets()` i zastosuj ustawienia kolorów indywidualnie.
+**Czy mogę stosować tę metodę we wszystkich wersjach programu Excel?**  
+Tak, Aspose.Cells obsługuje różne formaty Excela.
 
-3. **Czy liczba zakładek, które mogę pokolorować, jest ograniczona?**
-   - Ograniczenie to zależy przede wszystkim od zasobów systemu, a nie od samego Aspose.Cells.
+**Jak mogę zmienić kolory zakładek dla wielu arkuszy kalkulacyjnych jednocześnie?**  
+Przejdź przez każdy arkusz roboczy za pomocą `workbook.getWorksheets()` i zastosuj ustawienia kolorów indywidualnie.
 
-4. **Jakie inne opcje dostosowywania arkuszy kalkulacyjnych są dostępne?**
-   - Oprócz kolorów zakładek możesz dostosować czcionki, style i inne elementy, korzystając z Aspose.Cells.
+**Czy liczba zakładek, które mogę pokolorować, jest ograniczona?**  
+Ograniczenie to zależy przede wszystkim od zasobów systemu, a nie od samego Aspose.Cells.
 
-5. **Jak obsługiwać wyjątki podczas operacji na plikach?**
-   - Zaimplementuj w kodzie bloki try-catch, aby sprawnie zarządzać potencjalnymi błędami.
+**Jakie inne opcje dostosowywania arkuszy kalkulacyjnych są dostępne?**  
+Oprócz kolorów zakładek możesz dostosować czcionki, style i inne elementy, korzystając z Aspose.Cells.
+
+**Jak obsługiwać wyjątki podczas operacji na plikach?**  
+Zaimplementuj w kodzie bloki try-catch, aby sprawnie zarządzać potencjalnymi błędami.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/java/)

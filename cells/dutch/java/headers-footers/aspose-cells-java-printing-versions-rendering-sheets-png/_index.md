@@ -146,20 +146,20 @@ Klaar om het volledige potentieel van Aspose.Cells te ontdekken? Begin vandaag n
 
 ## FAQ-sectie
 
-1. **Hoe verkrijg ik een Aspose.Cells-licentie?**
-   - Bezoek [De aankooppagina van Aspose](https://purchase.aspose.com/buy) voor licentieopties.
-   
-2. **Kan ik Aspose.Cells gebruiken zonder licentie?**
-   - Ja, maar met beperkingen. Overweeg om te beginnen met een gratis proefperiode.
+**Hoe verkrijg ik een Aspose.Cells-licentie?**  
+Bezoek [De aankooppagina van Aspose](https://purchase.aspose.com/buy) voor licentieopties.
 
-3. **Wat als mijn gerenderde PNG leeg is?**
-   - Ervoor zorgen `opts.setOutputBlankPageWhenNothingToPrint(true);` is ingesteld op true in uw configuratie.
+**Kan ik Aspose.Cells gebruiken zonder licentie?**  
+Ja, maar met beperkingen. Overweeg om te beginnen met een gratis proefperiode.
 
-4. **Hoe kan ik problemen met de bibliotheekversie oplossen?**
-   - Controleer of de juiste versie van Aspose.Cells is opgegeven in de afhankelijkheidsbeheerder van uw project (Maven/Gradle).
+**Wat als mijn gerenderde PNG leeg is?**  
+Ervoor zorgen `opts.setOutputBlankPageWhenNothingToPrint(true);` is ingesteld op true in uw configuratie.
 
-5. **Zijn er prestatietips voor grote Excel-bestanden?**
-   - Optimaliseer door werkbladen individueel te verwerken en het geheugen efficiënt te beheren.
+**Hoe kan ik problemen met de bibliotheekversie oplossen?**  
+Controleer of de juiste versie van Aspose.Cells is opgegeven in de afhankelijkheidsbeheerder van uw project (Maven/Gradle).
+
+**Zijn er prestatietips voor grote Excel-bestanden?**  
+Optimaliseer door werkbladen individueel te verwerken en het geheugen efficiënt te beheren.
 
 ## Bronnen
 

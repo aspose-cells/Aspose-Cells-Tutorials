@@ -150,16 +150,20 @@ Redo att testa det? Implementera den här lösningen i ditt nästa projekt och u
 
 ## FAQ-sektion
 
-1. **Hur hanterar jag stora CSV-filer utan att minnet tar slut?**
-   - Övervaka JVM-heapstorleken och justera konfigurationerna efter behov.
-2. **Kan Aspose.Cells ladda CSV-filer med icke-standardiserade avgränsare?**
-   - Ja, konfigurera `LoadOptions` för att ange anpassade avgränsare.
-3. **Vad händer om min CSV-fil innehåller komplexa datatyper?**
-   - Använd Asposes avancerade parsningsfunktioner för korrekt datarepresentation.
-4. **Hur konverterar jag en laddad CSV-fil till Excel-format?**
-   - Efter lastning, använd `Workbook.save()` metod med ett lämpligt sparformat.
-5. **Är Aspose.Cells gratis att använda?**
-   - En tillfällig licens finns tillgänglig för utvärdering; köp licenser för kommersiellt bruk.
+**Hur hanterar jag stora CSV-filer utan att minnet tar slut?**  
+Övervaka JVM-heapstorleken och justera konfigurationerna efter behov.
+
+**Kan Aspose.Cells ladda CSV-filer med icke-standardiserade avgränsare?**  
+Ja, konfigurera `LoadOptions` för att ange anpassade avgränsare.
+
+**Vad händer om min CSV-fil innehåller komplexa datatyper?**  
+Använd Asposes avancerade parsningsfunktioner för korrekt datarepresentation.
+
+**Hur konverterar jag en laddad CSV-fil till Excel-format?**  
+Efter lastning, använd `Workbook.save()` metod med ett lämpligt sparformat.
+
+**Är Aspose.Cells gratis att använda?**  
+En tillfällig licens finns tillgänglig för utvärdering; köp licenser för kommersiellt bruk.
 
 ## Resurser
 

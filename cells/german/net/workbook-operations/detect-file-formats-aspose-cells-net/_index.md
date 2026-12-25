@@ -163,20 +163,20 @@ Sind Sie bereit, Ihre .NET-Anwendungen zu verbessern? Versuchen Sie noch heute, 
 
 ## FAQ-Bereich
 
-1. **Kann ich mit Aspose.Cells Dateiformate für Nicht-Microsoft-Office-Dokumente erkennen?**
-   - Obwohl Aspose.Cells in erster Linie für Microsoft Office-Dokumente entwickelt wurde, unterstützt es möglicherweise eingeschränkte Funktionen mit anderen Formaten über verwandte Bibliotheken wie Aspose.Cells oder Aspose.Slides.
+**Kann ich mit Aspose.Cells Dateiformate für Nicht-Microsoft-Office-Dokumente erkennen?**  
+Obwohl Aspose.Cells in erster Linie für Microsoft Office-Dokumente entwickelt wurde, unterstützt es möglicherweise eingeschränkte Funktionen mit anderen Formaten über verwandte Bibliotheken wie Aspose.Cells oder Aspose.Slides.
 
-2. **Gibt es einen Leistungsunterschied beim Erkennen verschlüsselter Dateien?**
-   - Das Erkennen der Dateiformate verschlüsselter Dokumente kann aufgrund des Entschlüsselungsprozesses etwas länger dauern, bleibt aber im Allgemeinen effizient.
+**Gibt es einen Leistungsunterschied beim Erkennen verschlüsselter Dateien?**  
+Das Erkennen der Dateiformate verschlüsselter Dokumente kann aufgrund des Entschlüsselungsprozesses etwas länger dauern, bleibt aber im Allgemeinen effizient.
 
-3. **Wie gehe ich mit nicht unterstützten Dateiformaten um?**
-   - Der `DetectFileFormat` Die Methode gibt einen entsprechenden Fehler oder Status zurück, wenn sie auf ein nicht unterstütztes Format stößt.
+**Wie gehe ich mit nicht unterstützten Dateiformaten um?**  
+Der `DetectFileFormat` Die Methode gibt einen entsprechenden Fehler oder Status zurück, wenn sie auf ein nicht unterstütztes Format stößt.
 
-4. **Welche häufigen Probleme treten bei der Erkennung von Dateiformaten auf und wie können sie behoben werden?**
-   - Stellen Sie sicher, dass Ihre Aspose.Cells-Bibliothek auf dem neuesten Stand ist, um Kompatibilitätsprobleme zu vermeiden. Überprüfen Sie beim Zugriff auf verschlüsselte Dateien stets, ob ausreichende Berechtigungen vorhanden sind.
+**Welche häufigen Probleme treten bei der Erkennung von Dateiformaten auf und wie können sie behoben werden?**  
+Stellen Sie sicher, dass Ihre Aspose.Cells-Bibliothek auf dem neuesten Stand ist, um Kompatibilitätsprobleme zu vermeiden. Überprüfen Sie beim Zugriff auf verschlüsselte Dateien stets, ob ausreichende Berechtigungen vorhanden sind.
 
-5. **Kann ich Aspose.Cells in einer Webserverumgebung verwenden?**
-   - Ja, Aspose.Cells können in verschiedenen Umgebungen, einschließlich Webservern, bereitgestellt werden, solange die Anforderungen des .NET-Frameworks erfüllt sind.
+**Kann ich Aspose.Cells in einer Webserverumgebung verwenden?**  
+Ja, Aspose.Cells können in verschiedenen Umgebungen, einschließlich Webservern, bereitgestellt werden, solange die Anforderungen des .NET-Frameworks erfüllt sind.
 
 ## Ressourcen
 - [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/)

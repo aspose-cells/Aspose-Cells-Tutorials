@@ -126,16 +126,21 @@ Untuk memastikan kinerja optimal saat bekerja dengan Aspose.Cells dan kumpulan d
 Anda kini telah mempelajari cara menyiapkan dan memanfaatkan Aspose.Cells for .NET untuk menjalankan kueri peta XML di Excel menggunakan C#. Dengan pengetahuan ini, Anda siap untuk menyempurnakan aplikasi Anda dengan mengintegrasikan struktur data kompleks secara efisien. Untuk eksplorasi lebih lanjut, pertimbangkan untuk bereksperimen dengan jalur kueri yang berbeda atau mengintegrasikan kemampuan ini ke dalam sistem yang lebih besar.
 
 ## GYIK szekció
-1. **Mi az XML-térkép az Excelben?**
-   - Peta XML memungkinkan pemetaan elemen data XML ke sel tertentu dalam lembar kerja Excel.
-2. **Dapatkah saya menggunakan Aspose.Cells untuk .NET tanpa harus langsung membeli lisensi?**
-   - Ya, Anda dapat memulai dengan uji coba gratis atau lisensi sementara untuk tujuan evaluasi.
-3. **Bagaimana cara menangani file XML besar secara efisien?**
-   - Optimalkan dengan menanyakan jalur yang tepat dan mengelola memori secara efektif selama pemrosesan.
-4. **Apakah mungkin untuk memperbarui data Excel dari sumber XML secara otomatis?**
-   - Tentu saja, memanfaatkan fitur Peta XML memungkinkan pembaruan dinamis berdasarkan perubahan data XML.
-5. **Hol találok további forrásokat vagy támogatást az Aspose.Cells-hez?**
-   - Látogatás [Aspose dokumentáció](https://reference.aspose.com/cells/net/) és az ő [Támogatási fórum](https://forum.aspose.com/c/cells/9) untuk panduan lengkap dan bantuan komunitas.
+
+**Mi az XML-térkép az Excelben?**  
+Peta XML memungkinkan pemetaan elemen data XML ke sel tertentu dalam lembar kerja Excel.
+
+**Dapatkah saya menggunakan Aspose.Cells untuk .NET tanpa harus langsung membeli lisensi?**  
+Ya, Anda dapat memulai dengan uji coba gratis atau lisensi sementara untuk tujuan evaluasi.
+
+**Bagaimana cara menangani file XML besar secara efisien?**  
+Optimalkan dengan menanyakan jalur yang tepat dan mengelola memori secara efektif selama pemrosesan.
+
+**Apakah mungkin untuk memperbarui data Excel dari sumber XML secara otomatis?**  
+Tentu saja, memanfaatkan fitur Peta XML memungkinkan pembaruan dinamis berdasarkan perubahan data XML.
+
+**Hol találok további forrásokat vagy támogatást az Aspose.Cells-hez?**  
+Látogatás [Aspose dokumentáció](https://reference.aspose.com/cells/net/) és az ő [Támogatási fórum](https://forum.aspose.com/c/cells/9) untuk panduan lengkap dan bantuan komunitas.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells .NET referencia](https://reference.aspose.com/cells/net/)

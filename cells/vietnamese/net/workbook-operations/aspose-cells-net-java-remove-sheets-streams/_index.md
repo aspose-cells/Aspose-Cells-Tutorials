@@ -139,20 +139,20 @@ Bằng cách thành thạo các tính năng này của Aspose.Cells .NET với J
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi phải xử lý ngoại lệ như thế nào khi xóa một bảng tính?**
-   - Bọc mã của bạn trong các khối try-catch để xử lý lỗi một cách khéo léo và cung cấp các thông báo có thông tin.
-   
-2. **Tôi có thể sử dụng Aspose.Cells với các tệp Excel lớn không?**
-   - Có, nó quản lý hiệu quả việc sử dụng bộ nhớ nhưng hãy cân nhắc việc chia nhỏ các tệp rất lớn nếu cần thiết.
+**Tôi phải xử lý ngoại lệ như thế nào khi xóa một bảng tính?**  
+Bọc mã của bạn trong các khối try-catch để xử lý lỗi một cách khéo léo và cung cấp các thông báo có thông tin.
 
-3. **Lợi ích của việc sử dụng luồng tệp với Aspose.Cells là gì?**
-   - Luồng cho phép xử lý dữ liệu hiệu quả mà không cần tải toàn bộ tệp vào bộ nhớ, giúp giảm mức tiêu thụ tài nguyên.
-   
-4. **Aspose.Cells có phù hợp với mọi phiên bản Excel không?**
-   - Có, nó hỗ trợ nhiều định dạng Excel, đảm bảo khả năng tương thích giữa các phiên bản khác nhau.
+**Tôi có thể sử dụng Aspose.Cells với các tệp Excel lớn không?**  
+Có, nó quản lý hiệu quả việc sử dụng bộ nhớ nhưng hãy cân nhắc việc chia nhỏ các tệp rất lớn nếu cần thiết.
 
-5. **Tôi có thể nhận được hỗ trợ như thế nào nếu gặp vấn đề?**
-   - Ghé thăm [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9) để hỗ trợ cộng đồng và chuyên môn.
+**Lợi ích của việc sử dụng luồng tệp với Aspose.Cells là gì?**  
+Luồng cho phép xử lý dữ liệu hiệu quả mà không cần tải toàn bộ tệp vào bộ nhớ, giúp giảm mức tiêu thụ tài nguyên.
+
+**Aspose.Cells có phù hợp với mọi phiên bản Excel không?**  
+Có, nó hỗ trợ nhiều định dạng Excel, đảm bảo khả năng tương thích giữa các phiên bản khác nhau.
+
+**Tôi có thể nhận được hỗ trợ như thế nào nếu gặp vấn đề?**  
+Ghé thăm [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9) để hỗ trợ cộng đồng và chuyên môn.
 
 ## Tài nguyên
 

@@ -130,16 +130,20 @@ Incentivamos você a implementar esta solução e ver como ela pode otimizar seu
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.Cells .NET?**
-   - Aspose.Cells para .NET permite que você gerencie arquivos do Excel programaticamente sem precisar instalar o Microsoft Office.
-2. **Posso usar o Aspose.Cells em projetos comerciais?**
-   - Sim, mas é necessária a compra de uma licença após o período de teste.
-3. **Como lidar com arquivos grandes do Excel de forma eficiente?**
-   - Otimize carregando apenas os dados necessários e usando práticas eficientes de gerenciamento de memória.
-4. **Quais são alguns problemas comuns ao identificar formas SmartArt?**
-   - Problemas comuns incluem caminhos de arquivo incorretos ou acesso a índices de forma inexistentes.
-5. **Onde posso encontrar mais recursos sobre Aspose.Cells para .NET?**
-   - Visite o [Documentação Aspose](https://reference.aspose.com/cells/net/) e seus [fórum de suporte](https://forum.aspose.com/c/cells/9).
+**O que é Aspose.Cells .NET?**  
+Aspose.Cells para .NET permite que você gerencie arquivos do Excel programaticamente sem precisar instalar o Microsoft Office.
+
+**Posso usar o Aspose.Cells em projetos comerciais?**  
+Sim, mas é necessária a compra de uma licença após o período de teste.
+
+**Como lidar com arquivos grandes do Excel de forma eficiente?**  
+Otimize carregando apenas os dados necessários e usando práticas eficientes de gerenciamento de memória.
+
+**Quais são alguns problemas comuns ao identificar formas SmartArt?**  
+Problemas comuns incluem caminhos de arquivo incorretos ou acesso a índices de forma inexistentes.
+
+**Onde posso encontrar mais recursos sobre Aspose.Cells para .NET?**  
+Visite o [Documentação Aspose](https://reference.aspose.com/cells/net/) e seus [fórum de suporte](https://forum.aspose.com/c/cells/9).
 
 ## Recursos
 - **Documentação:** [Documentação do Aspose.Cells](https://reference.aspose.com/cells/net/)

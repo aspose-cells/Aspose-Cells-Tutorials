@@ -169,16 +169,21 @@ Anda kini telah mempelajari cara memvalidasi dropdown Excel menggunakan Aspose.C
 **Cselekvésre ösztönzés:** Terapkan solusi ini dalam proyek Anda berikutnya dan lihat perbedaannya dalam mengelola file Excel secara efisien!
 
 ## GYIK szekció
-1. **Apa itu Aspose.Cells untuk Java?**
-   - Pustaka yang canggih untuk memanipulasi file Excel secara terprogram, mendukung berbagai fitur seperti membuat, mengedit, dan memvalidasi dokumen Excel.
-2. **Bagaimana cara menginstal Aspose.Cells untuk proyek saya?**
-   - Gunakan Maven atau Gradle seperti yang ditunjukkan di atas untuk menambahkan Aspose.Cells sebagai dependensi dalam berkas konfigurasi proyek Anda.
-3. **Használhatom az Aspose.Cells-t licenc vásárlása nélkül?**
-   - Ya, Anda dapat mencobanya dengan uji coba gratis, tetapi beberapa fitur mungkin terbatas hingga Anda memperoleh lisensi sementara atau yang dibeli.
-4. **Apa manfaat utama menggunakan validasi dropdown dalam file Excel?**
-   - Menu dropdown membantu memastikan entri data yang konsisten dan akurat dengan membatasi masukan ke opsi yang telah ditentukan sebelumnya.
-5. **Bagaimana cara memecahkan masalah saat memvalidasi dropdown?**
-   - Periksa jalur file, nama lembar kerja, dan referensi sel untuk kebenarannya; lihat dokumentasi Aspose.Cells untuk kiat pemecahan masalah tingkat lanjut.
+
+**Apa itu Aspose.Cells untuk Java?**  
+Pustaka yang canggih untuk memanipulasi file Excel secara terprogram, mendukung berbagai fitur seperti membuat, mengedit, dan memvalidasi dokumen Excel.
+
+**Bagaimana cara menginstal Aspose.Cells untuk proyek saya?**  
+Gunakan Maven atau Gradle seperti yang ditunjukkan di atas untuk menambahkan Aspose.Cells sebagai dependensi dalam berkas konfigurasi proyek Anda.
+
+**Használhatom az Aspose.Cells-t licenc vásárlása nélkül?**  
+Ya, Anda dapat mencobanya dengan uji coba gratis, tetapi beberapa fitur mungkin terbatas hingga Anda memperoleh lisensi sementara atau yang dibeli.
+
+**Apa manfaat utama menggunakan validasi dropdown dalam file Excel?**  
+Menu dropdown membantu memastikan entri data yang konsisten dan akurat dengan membatasi masukan ke opsi yang telah ditentukan sebelumnya.
+
+**Bagaimana cara memecahkan masalah saat memvalidasi dropdown?**  
+Periksa jalur file, nama lembar kerja, dan referensi sel untuk kebenarannya; lihat dokumentasi Aspose.Cells untuk kiat pemecahan masalah tingkat lanjut.
 
 ## Erőforrás
 - [Dokumentasi Java Aspose.Cells](https://reference.aspose.com/cells/java/)

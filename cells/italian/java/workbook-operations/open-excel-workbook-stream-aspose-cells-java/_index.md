@@ -139,20 +139,20 @@ In questa guida abbiamo spiegato come aprire una cartella di lavoro di Excel da 
 
 ## Sezione FAQ
 
-1. **Qual è il vantaggio principale dell'utilizzo di Aspose.Cells per Java?**
-   - Fornisce un'API completa per la manipolazione dei file Excel, supportando senza problemi sia i formati legacy che quelli moderni.
+**Qual è il vantaggio principale dell'utilizzo di Aspose.Cells per Java?**  
+Fornisce un'API completa per la manipolazione dei file Excel, supportando senza problemi sia i formati legacy che quelli moderni.
 
-2. **Posso elaborare un file Excel senza prima salvarlo sul disco?**
-   - Sì, è possibile caricare i file direttamente dai flussi, soluzione ideale per la gestione dei dati su reti o applicazioni in memoria.
+**Posso elaborare un file Excel senza prima salvarlo sul disco?**  
+Sì, è possibile caricare i file direttamente dai flussi, soluzione ideale per la gestione dei dati su reti o applicazioni in memoria.
 
-3. **Quali sono alcuni problemi comuni quando si lavora con i flussi?**
-   - Dimenticare di chiudere i flussi è un errore frequente che può portare a perdite di risorse.
+**Quali sono alcuni problemi comuni quando si lavora con i flussi?**  
+Dimenticare di chiudere i flussi è un errore frequente che può portare a perdite di risorse.
 
-4. **Come gestisco le eccezioni durante le operazioni di streaming?**
-   - Utilizzare try-with-resources o esplicito `try-catch-finally` blocchi per garantire che le risorse vengano chiuse correttamente in caso di errori.
+**Come gestisco le eccezioni durante le operazioni di streaming?**  
+Utilizzare try-with-resources o esplicito `try-catch-finally` blocchi per garantire che le risorse vengano chiuse correttamente in caso di errori.
 
-5. **Aspose.Cells Java è adatto all'elaborazione di dati su larga scala?**
-   - Sì, la sua gestione efficiente della memoria e della gestione lo rendono ideale per le applicazioni di livello aziendale.
+**Aspose.Cells Java è adatto all'elaborazione di dati su larga scala?**  
+Sì, la sua gestione efficiente della memoria e della gestione lo rendono ideale per le applicazioni di livello aziendale.
 
 ## Risorse
 

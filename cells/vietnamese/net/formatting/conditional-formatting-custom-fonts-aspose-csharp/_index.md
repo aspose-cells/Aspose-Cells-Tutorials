@@ -152,20 +152,20 @@ Bạn đã sẵn sàng để chuyển đổi kỹ năng quản lý bảng tính 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để cài đặt Aspose.Cells cho .NET vào dự án của tôi?**
-   - Sử dụng trình quản lý gói NuGet hoặc CLI như đã trình bày ở trên.
+**Làm thế nào để cài đặt Aspose.Cells cho .NET vào dự án của tôi?**  
+Sử dụng trình quản lý gói NuGet hoặc CLI như đã trình bày ở trên.
 
-2. **Tôi có thể áp dụng nhiều kiểu phông chữ cùng một lúc không?**
-   - Có, cấu hình từng thuộc tính kiểu như `IsBold`, `IsItalic` trong cùng một điều kiện.
+**Tôi có thể áp dụng nhiều kiểu phông chữ cùng một lúc không?**  
+Có, cấu hình từng thuộc tính kiểu như `IsBold`, `IsItalic` trong cùng một điều kiện.
 
-3. **Nếu định dạng có điều kiện của tôi không áp dụng đúng thì sao?**
-   - Kiểm tra cài đặt phạm vi và đảm bảo rằng mọi điều kiện đều được xác định chính xác.
+**Nếu định dạng có điều kiện của tôi không áp dụng đúng thì sao?**  
+Kiểm tra cài đặt phạm vi và đảm bảo rằng mọi điều kiện đều được xác định chính xác.
 
-4. **Có bất kỳ hạn chế nào khi sử dụng Aspose.Cells cho .NET với các tệp Excel không?**
-   - Mặc dù mạnh mẽ, nhưng hãy lưu ý đến giới hạn kích thước tệp và cân nhắc về việc sử dụng bộ nhớ.
+**Có bất kỳ hạn chế nào khi sử dụng Aspose.Cells cho .NET với các tệp Excel không?**  
+Mặc dù mạnh mẽ, nhưng hãy lưu ý đến giới hạn kích thước tệp và cân nhắc về việc sử dụng bộ nhớ.
 
-5. **Làm thế nào tôi có thể tìm hiểu thêm về các tùy chọn định dạng khác trong Aspose.Cells?**
-   - Ghé thăm [tài liệu chính thức](https://reference.aspose.com/cells/net/) để có hướng dẫn và ví dụ toàn diện.
+**Làm thế nào tôi có thể tìm hiểu thêm về các tùy chọn định dạng khác trong Aspose.Cells?**  
+Ghé thăm [tài liệu chính thức](https://reference.aspose.com/cells/net/) để có hướng dẫn và ví dụ toàn diện.
 
 ## Tài nguyên
 

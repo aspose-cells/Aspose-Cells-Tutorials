@@ -123,16 +123,21 @@ Artık Aspose.Cells for .NET kullanarak bir ODS dosyasını bir .NET uygulaması
 Aspose.Cells'in özelliklerini daha fazla keşfetmek için, bunlara göz atmayı düşünün [belgeleme](https://reference.aspose.com/cells/net/) veya kütüphanelerinde bulunan daha gelişmiş işlevleri denemek.
 
 ## SSS Bölümü
-1. **Aspose.Cells ile büyük veri kümelerini nasıl işlerim?**
-   - Performansı optimize etmek için toplu işlemleri kullanın ve kaynakları dikkatli yönetin.
-2. **Aspose.Cells'i ücretsiz kullanabilir miyim?**
-   - Evet, ücretsiz deneme sürümü mevcut ancak daha uzun süreli kullanım için lisansa ihtiyacınız olabilir.
-3. **Aspose.Cells hangi dosya formatlarını destekliyor?**
-   - XLSX, ODS ve CSV gibi çeşitli formatları destekler.
-4. **Aspose.Cells ile ilgili lisans sorunlarını nasıl çözebilirim?**
-   - Geçici veya tam lisans almak için web sitelerinden adımları izleyin.
-5. **Sorun yaşarsam nereden destek alabilirim?**
-   - Ziyaret edin [Aspose destek forumu](https://forum.aspose.com/c/cells/9) yardım için.
+
+**Aspose.Cells ile büyük veri kümelerini nasıl işlerim?**  
+Performansı optimize etmek için toplu işlemleri kullanın ve kaynakları dikkatli yönetin.
+
+**Aspose.Cells'i ücretsiz kullanabilir miyim?**  
+Evet, ücretsiz deneme sürümü mevcut ancak daha uzun süreli kullanım için lisansa ihtiyacınız olabilir.
+
+**Aspose.Cells hangi dosya formatlarını destekliyor?**  
+XLSX, ODS ve CSV gibi çeşitli formatları destekler.
+
+**Aspose.Cells ile ilgili lisans sorunlarını nasıl çözebilirim?**  
+Geçici veya tam lisans almak için web sitelerinden adımları izleyin.
+
+**Sorun yaşarsam nereden destek alabilirim?**  
+Ziyaret edin [Aspose destek forumu](https://forum.aspose.com/c/cells/9) yardım için.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/cells/net/)

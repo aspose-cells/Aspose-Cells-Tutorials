@@ -137,20 +137,20 @@ U beheerst nu het instellen van afdruktitels in Excel-werkbladen met Aspose.Cell
 
 ## FAQ-sectie
 
-1. **Kan ik afdruktitels voor meerdere werkbladen instellen?**
-   - Ja, doorloop elk werkblad en pas de `PrintTitleColumns` En `PrintTitleRows` instellingen individueel.
+**Kan ik afdruktitels voor meerdere werkbladen instellen?**  
+Ja, doorloop elk werkblad en pas de `PrintTitleColumns` En `PrintTitleRows` instellingen individueel.
 
-2. **Wat als mijn werkmap meer dan één blad heeft?**
-   - U kunt elk blad openen via index of naam in uw code om indien nodig afdruktitels te configureren.
+**Wat als mijn werkmap meer dan één blad heeft?**  
+U kunt elk blad openen via index of naam in uw code om indien nodig afdruktitels te configureren.
 
-3. **Hoe ga ik om met uitzonderingen in Aspose.Cells-bewerkingen?**
-   - Gebruik try-catch-blokken rondom kritieke bewerkingen om fouten effectief te beheren en te registreren.
+**Hoe ga ik om met uitzonderingen in Aspose.Cells-bewerkingen?**  
+Gebruik try-catch-blokken rondom kritieke bewerkingen om fouten effectief te beheren en te registreren.
 
-4. **Is Aspose.Cells compatibel met alle .NET-versies?**
-   - Het ondersteunt een reeks .NET Framework- en Core-versies; bekijk de [documentatie](https://reference.aspose.com/cells/net/) voor details.
+**Is Aspose.Cells compatibel met alle .NET-versies?**  
+Het ondersteunt een reeks .NET Framework- en Core-versies; bekijk de [documentatie](https://reference.aspose.com/cells/net/) voor details.
 
-5. **Kan ik rechtstreeks vanuit mijn applicatie printen met Aspose.Cells?**
-   - Hoewel Aspose.Cells voornamelijk bedoeld is voor het bewerken van Excel-bestanden, kan het samen met andere bibliotheken worden gebruikt voor het verwerken van directe afdruktaken.
+**Kan ik rechtstreeks vanuit mijn applicatie printen met Aspose.Cells?**  
+Hoewel Aspose.Cells voornamelijk bedoeld is voor het bewerken van Excel-bestanden, kan het samen met andere bibliotheken worden gebruikt voor het verwerken van directe afdruktaken.
 
 ## Bronnen
 - **Documentatie:** [Aspose.Cells .NET-referentie](https://reference.aspose.com/cells/net/)

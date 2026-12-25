@@ -139,20 +139,20 @@ Ebben az útmutatóban bemutattuk, hogyan nyithat meg egy Excel-munkafüzetet eg
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells Java-ban való használatának fő előnye?**
-   - Átfogó API-t biztosít az Excel fájlok kezeléséhez, zökkenőmentesen támogatva mind a régi, mind a modern formátumokat.
+**Mi az Aspose.Cells Java-ban való használatának fő előnye?**  
+Átfogó API-t biztosít az Excel fájlok kezeléséhez, zökkenőmentesen támogatva mind a régi, mind a modern formátumokat.
 
-2. **Feldolgozhatok egy Excel fájlt anélkül, hogy előbb lemezre menteném?**
-   - Igen, közvetlenül a streamekből is betölthet fájlokat, ami ideális hálózatokon vagy memórián belüli alkalmazásokon keresztüli adatkezeléshez.
+**Feldolgozhatok egy Excel fájlt anélkül, hogy előbb lemezre menteném?**  
+Igen, közvetlenül a streamekből is betölthet fájlokat, ami ideális hálózatokon vagy memórián belüli alkalmazásokon keresztüli adatkezeléshez.
 
-3. **Milyen gyakori problémák merülnek fel a streamekkel való munka során?**
-   - A streamek lezárásának elfelejtése gyakori hiba, ami erőforrás-szivárgásokhoz vezethet.
+**Milyen gyakori problémák merülnek fel a streamekkel való munka során?**  
+A streamek lezárásának elfelejtése gyakori hiba, ami erőforrás-szivárgásokhoz vezethet.
 
-4. **Hogyan kezeljem a kivételeket a stream műveletek során?**
-   - Használjon try-with-resources vagy explicit `try-catch-finally` blokkok annak biztosítására, hogy az erőforrások hibák esetén megfelelően lezáródjanak.
+**Hogyan kezeljem a kivételeket a stream műveletek során?**  
+Használjon try-with-resources vagy explicit `try-catch-finally` blokkok annak biztosítására, hogy az erőforrások hibák esetén megfelelően lezáródjanak.
 
-5. **Alkalmas az Aspose.Cells Java nagyméretű adatfeldolgozásra?**
-   - Igen, hatékony kezelése és memóriakezelése ideálissá teszi vállalati szintű alkalmazásokhoz.
+**Alkalmas az Aspose.Cells Java nagyméretű adatfeldolgozásra?**  
+Igen, hatékony kezelése és memóriakezelése ideálissá teszi vállalati szintű alkalmazásokhoz.
 
 ## Erőforrás
 

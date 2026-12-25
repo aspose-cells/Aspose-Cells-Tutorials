@@ -112,16 +112,21 @@ Postępując zgodnie z tym samouczkiem, nauczyłeś się, jak tworzyć i konfigu
 **Spróbuj zastosować te techniki** swoich projektach już dziś i wykorzystaj pełen potencjał łatwej obsługi dużych zbiorów danych!
 
 ## Sekcja FAQ
-1. **Jak zarządzać ustawieniami pamięci dla wielu arkuszy kalkulacyjnych?**
-   - Stosować `MEMORY_PREFERENCE` indywidualnie do zbioru komórek każdego arkusza kalkulacyjnego, jak pokazano powyżej.
-2. **Jakie są najlepsze praktyki w przypadku obsługi bardzo dużych arkuszy kalkulacyjnych?**
-   - Użyj interfejsów API przesyłania strumieniowego i ustaw preferencje dotyczące pamięci skoroszytu, aby zoptymalizować wykorzystanie zasobów.
-3. **Czy mogę dynamicznie przełączać się między różnymi ustawieniami pamięci?**
-   - Tak, dostosuj `MemorySetting` w oparciu o bieżące potrzeby Twojej aplikacji w zakresie przetwarzania danych.
-4. **Co zrobić, jeśli w mojej aplikacji nadal występują problemy z wydajnością?**
-   - Przeanalizuj alokację zasobów, usprawnij operacje na danych i rozważ modernizację sprzętu w celu uzyskania lepszej wydajności.
-5. **Gdzie mogę znaleźć bardziej szczegółową dokumentację dotyczącą funkcji Aspose.Cells?**
-   - Odwiedzać [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/java/) aby uzyskać kompleksowe przewodniki i odniesienia do API.
+
+**Jak zarządzać ustawieniami pamięci dla wielu arkuszy kalkulacyjnych?**  
+Stosować `MEMORY_PREFERENCE` indywidualnie do zbioru komórek każdego arkusza kalkulacyjnego, jak pokazano powyżej.
+
+**Jakie są najlepsze praktyki w przypadku obsługi bardzo dużych arkuszy kalkulacyjnych?**  
+Użyj interfejsów API przesyłania strumieniowego i ustaw preferencje dotyczące pamięci skoroszytu, aby zoptymalizować wykorzystanie zasobów.
+
+**Czy mogę dynamicznie przełączać się między różnymi ustawieniami pamięci?**  
+Tak, dostosuj `MemorySetting` w oparciu o bieżące potrzeby Twojej aplikacji w zakresie przetwarzania danych.
+
+**Co zrobić, jeśli w mojej aplikacji nadal występują problemy z wydajnością?**  
+Przeanalizuj alokację zasobów, usprawnij operacje na danych i rozważ modernizację sprzętu w celu uzyskania lepszej wydajności.
+
+**Gdzie mogę znaleźć bardziej szczegółową dokumentację dotyczącą funkcji Aspose.Cells?**  
+Odwiedzać [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/java/) aby uzyskać kompleksowe przewodniki i odniesienia do API.
 
 ## Zasoby
 - **Dokumentacja:** [Kompleksowy przewodnik](https://reference.aspose.com/cells/java/)

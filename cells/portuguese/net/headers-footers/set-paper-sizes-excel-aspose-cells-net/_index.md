@@ -177,16 +177,21 @@ Neste tutorial, você aprendeu a definir e exibir vários tamanhos de papel no E
 **Chamada para ação**: Experimente implementar esta solução em seu próximo projeto e experimente a integração perfeita da personalização do tamanho do papel!
 
 ## Seção de perguntas frequentes
-1. **O que é Aspose.Cells?**
-   - Uma biblioteca para gerenciar arquivos do Excel programaticamente, oferecendo recursos avançados de manipulação.
-2. **Posso definir tamanhos de papel personalizados não listados aqui?**
-   - Sim, usando `CustomPaperSize` em `PageSetup`.
-3. **Como lidar com pastas de trabalho grandes de forma eficiente?**
-   - Carregue apenas planilhas necessárias e utilize os recursos de gerenciamento de memória do Aspose.
-4. **Quais são os benefícios de usar o Aspose.Cells para .NET?**
-   - Ele simplifica as manipulações de arquivos do Excel, suporta vários formatos e garante alto desempenho.
-5. **Onde posso encontrar mais documentação sobre o Aspose.Cells?**
-   - Visita [Documentação do Aspose.Cells](https://reference.aspose.com/cells/net/) para guias e exemplos abrangentes.
+
+**O que é Aspose.Cells?**  
+Uma biblioteca para gerenciar arquivos do Excel programaticamente, oferecendo recursos avançados de manipulação.
+
+**Posso definir tamanhos de papel personalizados não listados aqui?**  
+Sim, usando `CustomPaperSize` em `PageSetup`.
+
+**Como lidar com pastas de trabalho grandes de forma eficiente?**  
+Carregue apenas planilhas necessárias e utilize os recursos de gerenciamento de memória do Aspose.
+
+**Quais são os benefícios de usar o Aspose.Cells para .NET?**  
+Ele simplifica as manipulações de arquivos do Excel, suporta vários formatos e garante alto desempenho.
+
+**Onde posso encontrar mais documentação sobre o Aspose.Cells?**  
+Visita [Documentação do Aspose.Cells](https://reference.aspose.com/cells/net/) para guias e exemplos abrangentes.
 
 ## Recursos
 - **Documentação**: [Referência Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

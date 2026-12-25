@@ -146,20 +146,20 @@ Sẵn sàng thử chưa? Việc thực hiện các bước này có thể cải 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Cells for .NET được sử dụng để làm gì?**
-   - Đây là một thư viện mạnh mẽ để quản lý và chuyển đổi các tệp bảng tính ở nhiều định dạng khác nhau, bao gồm cả HTML.
-   
-2. **Làm thế nào để bắt đầu sử dụng Aspose.Cells?**
-   - Cài đặt gói thông qua NuGet hoặc CLI và thiết lập môi trường như mô tả.
+**Aspose.Cells for .NET được sử dụng để làm gì?**  
+Đây là một thư viện mạnh mẽ để quản lý và chuyển đổi các tệp bảng tính ở nhiều định dạng khác nhau, bao gồm cả HTML.
 
-3. **Tôi có thể chuyển đổi các tệp Excel lớn sang HTML mà không gặp vấn đề về hiệu suất không?**
-   - Có, bằng cách tuân theo các biện pháp tốt nhất để quản lý bộ nhớ và xử lý hàng loạt.
+**Làm thế nào để bắt đầu sử dụng Aspose.Cells?**  
+Cài đặt gói thông qua NuGet hoặc CLI và thiết lập môi trường như mô tả.
 
-4. **Các cột có thể mở rộng trong đầu ra HTML là gì?**
-   - Các cột có thể mở rộng đảm bảo dữ liệu phù hợp với nhiều kích thước màn hình khác nhau một cách linh hoạt.
+**Tôi có thể chuyển đổi các tệp Excel lớn sang HTML mà không gặp vấn đề về hiệu suất không?**  
+Có, bằng cách tuân theo các biện pháp tốt nhất để quản lý bộ nhớ và xử lý hàng loạt.
 
-5. **Làm thế nào để nhúng hình ảnh dưới dạng Base64 vào đầu ra HTML của tôi?**
-   - Bộ `ExportImagesAsBase64` thành đúng trong cấu hình HtmlSaveOptions của bạn.
+**Các cột có thể mở rộng trong đầu ra HTML là gì?**  
+Các cột có thể mở rộng đảm bảo dữ liệu phù hợp với nhiều kích thước màn hình khác nhau một cách linh hoạt.
+
+**Làm thế nào để nhúng hình ảnh dưới dạng Base64 vào đầu ra HTML của tôi?**  
+Bộ `ExportImagesAsBase64` thành đúng trong cấu hình HtmlSaveOptions của bạn.
 
 ## Tài nguyên
 

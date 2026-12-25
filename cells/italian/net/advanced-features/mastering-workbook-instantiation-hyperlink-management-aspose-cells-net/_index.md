@@ -136,20 +136,20 @@ Esplora funzionalità più avanzate in [Documentazione di Aspose.Cells](https://
 
 ## Sezione FAQ
 
-1. **Che cos'è una cartella di lavoro in Aspose.Cells?**
-   - UN `Workbook` rappresenta un file Excel che può contenere più fogli di lavoro e voci di dati.
-   
-2. **Come posso aggiungere altri collegamenti ipertestuali a un foglio di lavoro?**
-   - Utilizzare il `Hyperlinks.Add()` metodo con diversi riferimenti di cella e URL.
+**Che cos'è una cartella di lavoro in Aspose.Cells?**  
+UN `Workbook` rappresenta un file Excel che può contenere più fogli di lavoro e voci di dati.
 
-3. **Posso modificare le cartelle di lavoro esistenti invece di crearne di nuove?**
-   - Sì, carica una cartella di lavoro esistente utilizzando `new Workbook("existingFile.xlsx")`.
+**Come posso aggiungere altri collegamenti ipertestuali a un foglio di lavoro?**  
+Utilizzare il `Hyperlinks.Add()` metodo con diversi riferimenti di cella e URL.
 
-4. **Ci sono limitazioni alla lunghezza del testo dei collegamenti ipertestuali in Aspose.Cells?**
-   - In genere non esiste un limite massimo, ma è buona norma mantenere i testi concisi.
+**Posso modificare le cartelle di lavoro esistenti invece di crearne di nuove?**  
+Sì, carica una cartella di lavoro esistente utilizzando `new Workbook("existingFile.xlsx")`.
 
-5. **Quali sono alcuni problemi comuni durante il salvataggio di una cartella di lavoro?**
-   - Assicurarsi che tutte le manipolazioni dei dati siano state completate e che la directory di output sia stata specificata correttamente.
+**Ci sono limitazioni alla lunghezza del testo dei collegamenti ipertestuali in Aspose.Cells?**  
+In genere non esiste un limite massimo, ma è buona norma mantenere i testi concisi.
+
+**Quali sono alcuni problemi comuni durante il salvataggio di una cartella di lavoro?**  
+Assicurarsi che tutte le manipolazioni dei dati siano state completate e che la directory di output sia stata specificata correttamente.
 
 ## Risorse
 

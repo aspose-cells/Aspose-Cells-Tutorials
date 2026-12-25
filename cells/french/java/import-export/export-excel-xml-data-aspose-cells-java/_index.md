@@ -129,16 +129,21 @@ Dans ce tutoriel, vous avez appris à charger un classeur Excel et à exporter s
 Envisagez d’explorer des fonctionnalités supplémentaires telles que la lecture, la modification ou l’enregistrement de fichiers Excel dans différents formats à l’aide d’Aspose.Cells.
 
 ## Section FAQ
-1. **Puis-je utiliser Aspose.Cells pour Java sans licence ?**
-   - Oui, vous pouvez commencer par un essai gratuit, mais celui-ci peut comporter des limitations. Envisagez d'obtenir une licence temporaire ou commerciale pour bénéficier de toutes les fonctionnalités.
-2. **Quels autres formats de fichiers Aspose.Cells prend-il en charge ?**
-   - Outre les fichiers Excel, Aspose.Cells prend en charge les formats CSV, ODS, etc. Consultez le [documentation](https://reference.aspose.com/cells/java/) pour plus de détails.
-3. **Comment gérer efficacement de grands ensembles de données en Java à l'aide d'Aspose.Cells ?**
-   - Allouez suffisamment de mémoire et envisagez de traiter les données en blocs ou en lots plus petits.
-4. **Existe-t-il un support pour les structures XML personnalisées lors de l'exportation de données ?**
-   - Oui, vous pouvez personnaliser la sortie XML selon vos besoins en manipulant le classeur et son contenu avant l'exportation.
-5. **Où puis-je obtenir de l’aide si je rencontre des problèmes ?**
-   - Pour obtenir de l'aide, visitez le [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9) où vous pouvez poser des questions ou trouver des solutions auprès d'autres utilisateurs.
+
+**Puis-je utiliser Aspose.Cells pour Java sans licence ?**  
+Oui, vous pouvez commencer par un essai gratuit, mais celui-ci peut comporter des limitations. Envisagez d'obtenir une licence temporaire ou commerciale pour bénéficier de toutes les fonctionnalités.
+
+**Quels autres formats de fichiers Aspose.Cells prend-il en charge ?**  
+Outre les fichiers Excel, Aspose.Cells prend en charge les formats CSV, ODS, etc. Consultez le [documentation](https://reference.aspose.com/cells/java/) pour plus de détails.
+
+**Comment gérer efficacement de grands ensembles de données en Java à l'aide d'Aspose.Cells ?**  
+Allouez suffisamment de mémoire et envisagez de traiter les données en blocs ou en lots plus petits.
+
+**Existe-t-il un support pour les structures XML personnalisées lors de l'exportation de données ?**  
+Oui, vous pouvez personnaliser la sortie XML selon vos besoins en manipulant le classeur et son contenu avant l'exportation.
+
+**Où puis-je obtenir de l’aide si je rencontre des problèmes ?**  
+Pour obtenir de l'aide, visitez le [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9) où vous pouvez poser des questions ou trouver des solutions auprès d'autres utilisateurs.
 
 ## Ressources
 - **Documentation**: Explorez des guides détaillés et des références API sur [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/java/).

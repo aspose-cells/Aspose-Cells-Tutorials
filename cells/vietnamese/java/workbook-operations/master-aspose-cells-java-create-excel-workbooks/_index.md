@@ -147,16 +147,21 @@ Trong hướng dẫn này, bạn đã học cách tạo, lưu và quản lý s�
 Để nâng cao hơn nữa kỹ năng của bạn, hãy khám phá các tính năng bổ sung do Aspose.Cells cung cấp và cân nhắc tích hợp chúng vào các hệ thống hoặc quy trình làm việc phức tạp hơn.
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Cells dành cho Java là gì?**
-   - Một thư viện cho phép các nhà phát triển tạo và thao tác các tệp Excel bằng Java.
-2. **Làm thế nào để thêm tham chiếu đã đăng ký trong VBA?**
-   - Sử dụng `addRegisteredReference` phương pháp với các tham số thích hợp như GUID và đường dẫn tệp.
-3. **Tôi có thể sử dụng Aspose.Cells mà không cần giấy phép không?**
-   - Bạn có thể bắt đầu bằng bản dùng thử miễn phí nhưng sẽ gặp một số hạn chế cho đến khi bạn mua giấy phép đầy đủ.
-4. **Một số vấn đề thường gặp khi lưu bảng tính là gì?**
-   - Đảm bảo đường dẫn thư mục chính xác và đủ quyền để ghi tệp.
-5. **Làm thế nào để quản lý việc sử dụng bộ nhớ trong Aspose.Cells?**
-   - Cấu hình cài đặt bộ nhớ thông qua `Workbook.setMemorySetting`.
+
+**Aspose.Cells dành cho Java là gì?**  
+Một thư viện cho phép các nhà phát triển tạo và thao tác các tệp Excel bằng Java.
+
+**Làm thế nào để thêm tham chiếu đã đăng ký trong VBA?**  
+Sử dụng `addRegisteredReference` phương pháp với các tham số thích hợp như GUID và đường dẫn tệp.
+
+**Tôi có thể sử dụng Aspose.Cells mà không cần giấy phép không?**  
+Bạn có thể bắt đầu bằng bản dùng thử miễn phí nhưng sẽ gặp một số hạn chế cho đến khi bạn mua giấy phép đầy đủ.
+
+**Một số vấn đề thường gặp khi lưu bảng tính là gì?**  
+Đảm bảo đường dẫn thư mục chính xác và đủ quyền để ghi tệp.
+
+**Làm thế nào để quản lý việc sử dụng bộ nhớ trong Aspose.Cells?**  
+Cấu hình cài đặt bộ nhớ thông qua `Workbook.setMemorySetting`.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/cells/java/)

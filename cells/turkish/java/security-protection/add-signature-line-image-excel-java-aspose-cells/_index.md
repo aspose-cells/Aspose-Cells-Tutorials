@@ -153,16 +153,21 @@ Bu eğitimde, Aspose.Cells for Java kullanarak bir Excel dosyasındaki bir gör�
 Bu çözümleri uygulamaya çalışmanızı ve iş akışlarınızı nasıl kolaylaştırabileceklerini görmenizi öneririz. Daha fazla yardım için Aspose topluluğuna ulaşmaktan veya kapsamlı belgelerini incelemekten çekinmeyin.
 
 ## SSS Bölümü
-1. **Test için geçici lisans nasıl ayarlarım?**
-   - Ziyaret etmek [Aspose Geçici Lisans](https://purchase.aspose.com/temporary-license/) ve verilen talimatları izleyin.
-2. **Bir görsele birden fazla imza satırı ekleyebilir miyim?**
-   - Şu anda Aspose.Cells, resim nesnesi başına tek bir imza satırı eklemeyi destekliyor.
-3. **Aspose.Cells hangi dosya formatlarını destekler?**
-   - XLSX, XLSM ve CSV dahil olmak üzere çeşitli Excel formatlarını destekler.
-4. **Excel'de var olan görselleri düzenlemek mümkün müdür?**
-   - Evet, görüntüleri şu şekilde değiştirebilirsiniz: `getPictures()` onlara eriştikten sonra kullanabileceğiniz bir yöntem.
-5. **Aspose.Cells için detaylı API dokümantasyonunu nerede bulabilirim?**
-   - Ziyaret etmek [Aspose Belgeleri](https://reference.aspose.com/cells/java/) kapsamlı rehberler ve referanslar için.
+
+**Test için geçici lisans nasıl ayarlarım?**  
+Ziyaret etmek [Aspose Geçici Lisans](https://purchase.aspose.com/temporary-license/) ve verilen talimatları izleyin.
+
+**Bir görsele birden fazla imza satırı ekleyebilir miyim?**  
+Şu anda Aspose.Cells, resim nesnesi başına tek bir imza satırı eklemeyi destekliyor.
+
+**Aspose.Cells hangi dosya formatlarını destekler?**  
+XLSX, XLSM ve CSV dahil olmak üzere çeşitli Excel formatlarını destekler.
+
+**Excel'de var olan görselleri düzenlemek mümkün müdür?**  
+Evet, görüntüleri şu şekilde değiştirebilirsiniz: `getPictures()` onlara eriştikten sonra kullanabileceğiniz bir yöntem.
+
+**Aspose.Cells için detaylı API dokümantasyonunu nerede bulabilirim?**  
+Ziyaret etmek [Aspose Belgeleri](https://reference.aspose.com/cells/java/) kapsamlı rehberler ve referanslar için.
 
 ## Kaynaklar
 - **Belgeler:** Ayrıntılı kılavuzları keşfedin [Aspose Referansı](https://reference.aspose.com/cells/java/).

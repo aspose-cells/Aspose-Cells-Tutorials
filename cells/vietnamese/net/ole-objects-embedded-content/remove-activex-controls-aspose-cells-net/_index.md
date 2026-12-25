@@ -130,16 +130,21 @@ Việc tuân thủ các biện pháp thực hành tốt nhất của .NET sẽ �
 Bằng cách làm theo hướng dẫn này, bạn đã học được cách xóa hiệu quả các điều khiển ActiveX khỏi sổ làm việc Excel bằng Aspose.Cells for .NET. Khả năng này có thể đơn giản hóa đáng kể quy trình làm việc của bạn khi xử lý các bảng tính phức tạp. Để nâng cao kỹ năng của bạn hơn nữa, hãy khám phá thêm các tính năng của thư viện Aspose.Cells và tích hợp chúng vào các dự án của bạn.
 
 ## Phần Câu hỏi thường gặp
-1. **Điều khiển ActiveX là gì?**
-   - Điều khiển ActiveX là một thành phần phần mềm được sử dụng để thêm các thành phần tương tác như nút hoặc hộp kết hợp vào tệp Excel.
-2. **Tôi có thể sử dụng Aspose.Cells với .NET Core không?**
-   - Có, Aspose.Cells cho .NET hỗ trợ .NET Core và các phiên bản mới hơn.
-3. **Có mất phí gì khi sử dụng Aspose.Cells không?**
-   - Có bản dùng thử miễn phí, nhưng để sử dụng lâu dài, bạn cần phải mua giấy phép hoặc xin giấy phép tạm thời.
-4. **Tôi phải xử lý lỗi như thế nào khi xóa các điều khiển ActiveX?**
-   - Sử dụng khối try-catch để quản lý ngoại lệ và ghi nhật ký lỗi một cách khéo léo để khắc phục sự cố.
-5. **Tôi có thể xóa nhiều điều khiển ActiveX cùng lúc không?**
-   - Vâng, lặp lại thông qua `Shapes` thu thập và áp dụng logic loại bỏ khi cần thiết.
+
+**Điều khiển ActiveX là gì?**  
+Điều khiển ActiveX là một thành phần phần mềm được sử dụng để thêm các thành phần tương tác như nút hoặc hộp kết hợp vào tệp Excel.
+
+**Tôi có thể sử dụng Aspose.Cells với .NET Core không?**  
+Có, Aspose.Cells cho .NET hỗ trợ .NET Core và các phiên bản mới hơn.
+
+**Có mất phí gì khi sử dụng Aspose.Cells không?**  
+Có bản dùng thử miễn phí, nhưng để sử dụng lâu dài, bạn cần phải mua giấy phép hoặc xin giấy phép tạm thời.
+
+**Tôi phải xử lý lỗi như thế nào khi xóa các điều khiển ActiveX?**  
+Sử dụng khối try-catch để quản lý ngoại lệ và ghi nhật ký lỗi một cách khéo léo để khắc phục sự cố.
+
+**Tôi có thể xóa nhiều điều khiển ActiveX cùng lúc không?**  
+Vâng, lặp lại thông qua `Shapes` thu thập và áp dụng logic loại bỏ khi cần thiết.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/)

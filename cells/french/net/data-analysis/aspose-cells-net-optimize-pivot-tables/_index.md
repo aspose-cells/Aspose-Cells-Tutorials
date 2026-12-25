@@ -129,20 +129,20 @@ Prêt à améliorer vos capacités d'analyse de données ? Implémentez la solu
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Cells pour .NET ?**
-   - C'est une bibliothèque qui permet aux développeurs de travailler avec des fichiers Excel par programmation.
+**Qu'est-ce qu'Aspose.Cells pour .NET ?**  
+C'est une bibliothèque qui permet aux développeurs de travailler avec des fichiers Excel par programmation.
 
-2. **Comment gérer efficacement de grands ensembles de données avec Aspose.Cells ?**
-   - Optimisez le traitement des données et suivez les meilleures pratiques de gestion de la mémoire.
+**Comment gérer efficacement de grands ensembles de données avec Aspose.Cells ?**  
+Optimisez le traitement des données et suivez les meilleures pratiques de gestion de la mémoire.
 
-3. **Puis-je personnaliser plus que des chaînes nulles dans les tableaux croisés dynamiques ?**
-   - Oui, explorez diverses propriétés comme `DisplayNullString` pour une personnalisation plus poussée.
+**Puis-je personnaliser plus que des chaînes nulles dans les tableaux croisés dynamiques ?**  
+Oui, explorez diverses propriétés comme `DisplayNullString` pour une personnalisation plus poussée.
 
-4. **Une licence est-elle requise pour utiliser Aspose.Cells ?**
-   - Un essai gratuit est disponible ; cependant, une licence est nécessaire pour une utilisation continue au-delà de la période d'essai.
+**Une licence est-elle requise pour utiliser Aspose.Cells ?**  
+Un essai gratuit est disponible ; cependant, une licence est nécessaire pour une utilisation continue au-delà de la période d'essai.
 
-5. **Où puis-je trouver plus de ressources sur l’utilisation d’Aspose.Cells pour .NET ?**
-   - Visitez leur [documentation](https://reference.aspose.com/cells/net/) et explorez d’autres liens fournis dans ce guide.
+**Où puis-je trouver plus de ressources sur l’utilisation d’Aspose.Cells pour .NET ?**  
+Visitez leur [documentation](https://reference.aspose.com/cells/net/) et explorez d’autres liens fournis dans ce guide.
 
 ## Ressources
 

@@ -136,20 +136,21 @@ Nous avons découvert comment copier des images entre des feuilles de calcul Exc
 Prêt à l'essayer ? Implémentez cette solution dans votre prochain projet et constatez comment elle optimise votre flux de travail !
 
 ## Section FAQ
-1. **Comment gérer plusieurs images à la fois ?**
-   - Itérer sur le `Pictures` collection d'une feuille de calcul pour gérer chaque image individuellement.
 
-2. **Que faire si mon image source n'est pas trouvée ?**
-   - Assurez-vous que la feuille de calcul et l’index spécifiés existent dans votre classeur.
+**Comment gérer plusieurs images à la fois ?**  
+Itérer sur le `Pictures` collection d'une feuille de calcul pour gérer chaque image individuellement.
 
-3. **Cette méthode peut-elle fonctionner avec les projets .NET Core ?**
-   - Oui, Aspose.Cells pour .NET prend en charge .NET Framework et .NET Core/5+.
+**Que faire si mon image source n'est pas trouvée ?**  
+Assurez-vous que la feuille de calcul et l’index spécifiés existent dans votre classeur.
 
-4. **Est-il possible de copier des images sans les mettre à l'échelle ?**
-   - Ensemble `WidthScale` et `HeightScale` paramètres à 100% si vous souhaitez que la taille de l'image reste inchangée.
+**Cette méthode peut-elle fonctionner avec les projets .NET Core ?**  
+Oui, Aspose.Cells pour .NET prend en charge .NET Framework et .NET Core/5+.
 
-5. **Comment intégrer cette fonctionnalité à d’autres systèmes ?**
-   - Aspose.Cells peut être utilisé avec des API ou des bases de données pour automatiser les tâches Excel basées sur les données.
+**Est-il possible de copier des images sans les mettre à l'échelle ?**  
+Ensemble `WidthScale` et `HeightScale` paramètres à 100% si vous souhaitez que la taille de l'image reste inchangée.
+
+**Comment intégrer cette fonctionnalité à d’autres systèmes ?**  
+Aspose.Cells peut être utilisé avec des API ou des bases de données pour automatiser les tâches Excel basées sur les données.
 
 ## Ressources
 - [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/)

@@ -162,16 +162,21 @@ Ao longo deste tutorial, exploramos como criar, acessar e formatar pastas de tra
 Para aprofundar sua compreensão do Aspose.Cells, explore o [documentação oficial](https://reference.aspose.com/cells/java/) ou tente implementar cenários mais complexos por conta própria. Não hesite em se juntar ao [Fórum Aspose](https://forum.aspose.com/c/cells/9) para obter suporte da comunidade e insights adicionais.
 
 ## Seção de perguntas frequentes
-1. **Como instalo o Aspose.Cells no meu projeto Java?**
-   - Use dependências do Maven ou Gradle conforme descrito anteriormente.
-2. **Posso formatar células sem usar estilos?**
-   - Embora a formatação direta seja possível, o uso de estilos garante consistência em toda a pasta de trabalho.
-3. **Quais são os benefícios de usar uma licença temporária?**
-   - Uma licença temporária remove as limitações de avaliação, permitindo acesso a todos os recursos para fins de teste.
-4. **Como lidar com grandes conjuntos de dados com o Aspose.Cells?**
-   - Otimize o uso de memória e use técnicas de paginação para gerenciar o desempenho de forma eficaz.
-5. **Há suporte para multithreading com Aspose.Cells?**
-   - Embora as operações Aspose.Cells sejam seguras para threads, padrões de design específicos podem ser necessários dependendo da sua implementação.
+
+**Como instalo o Aspose.Cells no meu projeto Java?**  
+Use dependências do Maven ou Gradle conforme descrito anteriormente.
+
+**Posso formatar células sem usar estilos?**  
+Embora a formatação direta seja possível, o uso de estilos garante consistência em toda a pasta de trabalho.
+
+**Quais são os benefícios de usar uma licença temporária?**  
+Uma licença temporária remove as limitações de avaliação, permitindo acesso a todos os recursos para fins de teste.
+
+**Como lidar com grandes conjuntos de dados com o Aspose.Cells?**  
+Otimize o uso de memória e use técnicas de paginação para gerenciar o desempenho de forma eficaz.
+
+**Há suporte para multithreading com Aspose.Cells?**  
+Embora as operações Aspose.Cells sejam seguras para threads, padrões de design específicos podem ser necessários dependendo da sua implementação.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/cells/java/)

@@ -150,20 +150,21 @@ Udało Ci się nauczyć, jak uzyskiwać dostęp i aktualizować ustawienia czcio
 - Eksperymentuj z integracją Aspose.Cells z bazami danych w celu automatycznego generowania raportów.
 
 ## Sekcja FAQ
-1. **Jakie są wymagania systemowe dla korzystania z Aspose.Cells?**
-   - Maszyna z uruchomionym Java JDK i środowiskiem IDE obsługującym projekty Maven lub Gradle.
 
-2. **Czy mogę modyfikować wiele ustawień czcionek jednocześnie?**
-   - Tak, możesz powtórzyć wszystko `FontSetting` obiektów w komórce, aby zbiorczo wprowadzić zmiany.
+**Jakie są wymagania systemowe dla korzystania z Aspose.Cells?**  
+Maszyna z uruchomionym Java JDK i środowiskiem IDE obsługującym projekty Maven lub Gradle.
 
-3. **Czy można cofnąć zmiany czcionek dokonane za pomocą Aspose.Cells?**
-   - Oczywiście, możesz przywrócić oryginalne czcionki, zapisując początkowy stan przed wprowadzeniem modyfikacji.
+**Czy mogę modyfikować wiele ustawień czcionek jednocześnie?**  
+Tak, możesz powtórzyć wszystko `FontSetting` obiektów w komórce, aby zbiorczo wprowadzić zmiany.
 
-4. **Jak radzić sobie z błędami podczas aktualizacji czcionek w plikach Excela?**
-   - Wdróż obsługę wyjątków w logice kodu, aby wychwytywać i zarządzać wszelkimi problemami w czasie wykonywania.
+**Czy można cofnąć zmiany czcionek dokonane za pomocą Aspose.Cells?**  
+Oczywiście, możesz przywrócić oryginalne czcionki, zapisując początkowy stan przed wprowadzeniem modyfikacji.
 
-5. **Czy Aspose.Cells można wykorzystać do przetwarzania danych na dużą skalę?**
-   - Tak, ale aby uzyskać najlepszą wydajność, należy rozważyć optymalizację wykorzystania zasobów, tak jak omówiono wcześniej.
+**Jak radzić sobie z błędami podczas aktualizacji czcionek w plikach Excela?**  
+Wdróż obsługę wyjątków w logice kodu, aby wychwytywać i zarządzać wszelkimi problemami w czasie wykonywania.
+
+**Czy Aspose.Cells można wykorzystać do przetwarzania danych na dużą skalę?**  
+Tak, ale aby uzyskać najlepszą wydajność, należy rozważyć optymalizację wykorzystania zasobów, tak jak omówiono wcześniej.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/java/)

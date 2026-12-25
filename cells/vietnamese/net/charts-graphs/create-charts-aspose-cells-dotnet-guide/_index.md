@@ -178,16 +178,21 @@ Hướng dẫn này cung cấp hướng dẫn từng bước về cách tạo v�
 **Các bước tiếp theo:** Thử nghiệm với nhiều kiểu biểu đồ khác nhau và tích hợp Aspose.Cells vào các dự án lớn hơn để tận dụng tối đa tiềm năng của nó.
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Cells còn hỗ trợ những loại biểu đồ nào khác?**
-   - Aspose.Cells hỗ trợ nhiều loại biểu đồ bao gồm biểu đồ thanh, biểu đồ đường, biểu đồ tròn, biểu đồ phân tán, v.v.
-2. **Tôi có thể sửa đổi biểu đồ hiện có trong tệp Excel bằng Aspose.Cells không?**
-   - Có, bạn có thể truy cập và sửa đổi bất kỳ biểu đồ hiện có nào bằng cách tải sổ làm việc và truy cập `Charts` bộ sưu tập.
-3. **Có thể tự động cập nhật biểu đồ bằng dữ liệu động không?**
-   - Chắc chắn rồi! Bạn có thể cập nhật nguồn dữ liệu cho biểu đồ theo chương trình để phản ánh những thay đổi theo thời gian thực.
-4. **Làm thế nào để xử lý các tập dữ liệu lớn mà không làm giảm hiệu suất?**
-   - Tối ưu hóa bằng cách giới hạn các hàng/cột hiển thị và sử dụng các biện pháp quản lý bộ nhớ hiệu quả.
-5. **Aspose.Cells có thể sử dụng cho cả ứng dụng .NET Framework và .NET Core không?**
-   - Có, nó tương thích với cả hai nền tảng, mang lại sự linh hoạt trong nhiều môi trường khác nhau.
+
+**Aspose.Cells còn hỗ trợ những loại biểu đồ nào khác?**  
+Aspose.Cells hỗ trợ nhiều loại biểu đồ bao gồm biểu đồ thanh, biểu đồ đường, biểu đồ tròn, biểu đồ phân tán, v.v.
+
+**Tôi có thể sửa đổi biểu đồ hiện có trong tệp Excel bằng Aspose.Cells không?**  
+Có, bạn có thể truy cập và sửa đổi bất kỳ biểu đồ hiện có nào bằng cách tải sổ làm việc và truy cập `Charts` bộ sưu tập.
+
+**Có thể tự động cập nhật biểu đồ bằng dữ liệu động không?**  
+Chắc chắn rồi! Bạn có thể cập nhật nguồn dữ liệu cho biểu đồ theo chương trình để phản ánh những thay đổi theo thời gian thực.
+
+**Làm thế nào để xử lý các tập dữ liệu lớn mà không làm giảm hiệu suất?**  
+Tối ưu hóa bằng cách giới hạn các hàng/cột hiển thị và sử dụng các biện pháp quản lý bộ nhớ hiệu quả.
+
+**Aspose.Cells có thể sử dụng cho cả ứng dụng .NET Framework và .NET Core không?**  
+Có, nó tương thích với cả hai nền tảng, mang lại sự linh hoạt trong nhiều môi trường khác nhau.
 
 ## Tài nguyên
 - **Tài liệu:** Khám phá thêm về [Tài liệu chính thức của Aspose](https://docs.aspose.com/cells/net/).

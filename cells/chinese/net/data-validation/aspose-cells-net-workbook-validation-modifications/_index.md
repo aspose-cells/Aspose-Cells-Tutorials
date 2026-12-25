@@ -136,16 +136,21 @@ workbook.Save(outputDir + "ValidationsSample_out.xlsx");
 准备好将您的 Excel 自动化技能提升到新的水平了吗？立即尝试实施这些解决方案！
 
 ## 常见问题解答部分
-1. **如何获得延长测试的临时许可证？**  
-   访问 [Aspose临时许可证](https://purchase.aspose.com/temporary-license/) 有关获取免费临时许可证的更多信息。
-2. **Aspose.Cells 能有效处理大型 Excel 文件吗？**  
-   是的，通过优化的内存管理技术和高效的数据处理实践，Aspose.Cells 可以有效地处理大量 Excel 工作簿。
-3. **修改验证时有哪些常见错误？**  
-   确保工作表和验证索引存在，以避免 `IndexOutOfRangeException`始终验证源目录和输出目录的路径。
-4. **如何解决保存文件时出现的问题？**  
-   检查文件路径权限并确保您的应用程序对指定目录具有写权限。
-5. **Aspose.Cells 支持的 Excel 版本有限制吗？**  
-   Aspose.Cells 支持多种 Excel 格式，包括 Excel 97-2003 等旧版本和 XLSX 和 XLSM 等新版本。
+
+**如何获得延长测试的临时许可证？**  
+访问 [Aspose临时许可证](https://purchase.aspose.com/temporary-license/) 有关获取免费临时许可证的更多信息。
+
+**Aspose.Cells 能有效处理大型 Excel 文件吗？**  
+是的，通过优化的内存管理技术和高效的数据处理实践，Aspose.Cells 可以有效地处理大量 Excel 工作簿。
+
+**修改验证时有哪些常见错误？**  
+确保工作表和验证索引存在，以避免 `IndexOutOfRangeException`始终验证源目录和输出目录的路径。
+
+**如何解决保存文件时出现的问题？**  
+检查文件路径权限并确保您的应用程序对指定目录具有写权限。
+
+**Aspose.Cells 支持的 Excel 版本有限制吗？**  
+Aspose.Cells 支持多种 Excel 格式，包括 Excel 97-2003 等旧版本和 XLSX 和 XLSM 等新版本。
 
 ## 资源
 利用这些宝贵的资源进一步探索：

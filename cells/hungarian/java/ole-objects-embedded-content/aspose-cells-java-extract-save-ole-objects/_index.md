@@ -171,16 +171,20 @@ Fontold meg az Aspose.Cells további funkcióinak felfedezését, mint például
 
 ## GYIK szekció
 
-1. **Hogyan kezelhetem a nem támogatott OLE objektumformátumokat?**
-   - Ismeretlen objektumokhoz használjon alapértelmezett formátumot (például JPG).
-2. **Kinyerhetek OLE objektumokat több munkalapról?**
-   - Igen, menjen végig minden egyes munkalapon a munkafüzetben, és ismételje meg a kinyerési folyamatot.
-3. **Mi van, ha egy OLE objektum mentése nem sikerül?**
-   - Ellenőrizze a fájlengedélyeket, és győződjön meg arról, hogy a kimeneti könyvtár elérési útjai helyesek.
-4. **Az Aspose.Cells támogatja az összes Excel verziót?**
-   - Az Aspose.Cells számos Excel formátumot támogat, beleértve a régebbi formátumokat, mint például az XLS.
-5. **Hogyan optimalizálhatom a teljesítményt nagy fájlok kezelésekor?**
-   - A memóriahasználat hatékony kezelése érdekében érdemes lehet darabokban feldolgozni, vagy fájlfolyam-technikákat használni.
+**Hogyan kezelhetem a nem támogatott OLE objektumformátumokat?**  
+Ismeretlen objektumokhoz használjon alapértelmezett formátumot (például JPG).
+
+**Kinyerhetek OLE objektumokat több munkalapról?**  
+Igen, menjen végig minden egyes munkalapon a munkafüzetben, és ismételje meg a kinyerési folyamatot.
+
+**Mi van, ha egy OLE objektum mentése nem sikerül?**  
+Ellenőrizze a fájlengedélyeket, és győződjön meg arról, hogy a kimeneti könyvtár elérési útjai helyesek.
+
+**Az Aspose.Cells támogatja az összes Excel verziót?**  
+Az Aspose.Cells számos Excel formátumot támogat, beleértve a régebbi formátumokat, mint például az XLS.
+
+**Hogyan optimalizálhatom a teljesítményt nagy fájlok kezelésekor?**  
+A memóriahasználat hatékony kezelése érdekében érdemes lehet darabokban feldolgozni, vagy fájlfolyam-technikákat használni.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/java/)

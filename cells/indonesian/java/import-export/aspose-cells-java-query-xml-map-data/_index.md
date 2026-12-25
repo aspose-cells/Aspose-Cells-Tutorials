@@ -122,16 +122,21 @@ Dengan menguasai pustaka Aspose.Cells untuk meminta data peta XML di Excel, Anda
 **Következő lépések**: Bereksperimenlah dengan berbagai jalur XML dan jelajahi lebih jauh fungsionalitas dalam Aspose.Cells untuk memanfaatkan potensinya sepenuhnya.
 
 ## GYIK szekció
-1. **Hogyan kezelhetek nagy Excel fájlokat az Aspose.Cells segítségével?**
-   - Pertimbangkan untuk mengoptimalkan kueri Anda dan mengelola memori secara efektif untuk mencegah kemacetan kinerja.
-2. **Dapatkah saya menggunakan Aspose.Cells untuk Java tanpa membeli lisensi?**
-   - Ya, Anda dapat memulai dengan lisensi uji coba gratis untuk mengevaluasi fitur sebelum melakukan pembelian.
-3. **Apa saja masalah umum saat mengkueri peta XML?**
-   - Pastikan jalur Anda ditentukan dengan benar dan peta XML tertaut dengan benar dalam berkas Excel Anda.
-4. **Bagaimana cara mengintegrasikan Aspose.Cells dengan aplikasi Java lainnya?**
-   - Memanfaatkan API untuk mengekstrak data, yang kemudian dapat diproses atau ditransfer ke sistem lain dengan lancar.
-5. **Di mana saya dapat menemukan lebih banyak sumber daya tentang penggunaan Aspose.Cells untuk Java?**
-   - Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/java/) dan menjelajahi berbagai panduan dan contoh.
+
+**Hogyan kezelhetek nagy Excel fájlokat az Aspose.Cells segítségével?**  
+Pertimbangkan untuk mengoptimalkan kueri Anda dan mengelola memori secara efektif untuk mencegah kemacetan kinerja.
+
+**Dapatkah saya menggunakan Aspose.Cells untuk Java tanpa membeli lisensi?**  
+Ya, Anda dapat memulai dengan lisensi uji coba gratis untuk mengevaluasi fitur sebelum melakukan pembelian.
+
+**Apa saja masalah umum saat mengkueri peta XML?**  
+Pastikan jalur Anda ditentukan dengan benar dan peta XML tertaut dengan benar dalam berkas Excel Anda.
+
+**Bagaimana cara mengintegrasikan Aspose.Cells dengan aplikasi Java lainnya?**  
+Memanfaatkan API untuk mengekstrak data, yang kemudian dapat diproses atau ditransfer ke sistem lain dengan lancar.
+
+**Di mana saya dapat menemukan lebih banyak sumber daya tentang penggunaan Aspose.Cells untuk Java?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/java/) dan menjelajahi berbagai panduan dan contoh.
 
 ## Erőforrás
 - **Dokumentáció**: [Dokumentasi Java Aspose Cells](https://reference.aspose.com/cells/java/)

@@ -144,11 +144,21 @@ Tebrikler! Artık Aspose.Cells ve FileStream kullanarak Excel dosyalarını açm
 Sonraki adımlar olarak, Aspose.Cells'in daha gelişmiş özelliklerini keşfetmeyi veya yığınınızdaki diğer teknolojilerle entegre etmeyi düşünün. Deney yapmaktan ve yenilik yapmaktan çekinmeyin!
 
 ## SSS Bölümü
-1. **FileStream'in Aspose.Cells ile birincil kullanımı nedir?** Microsoft Office'e ihtiyaç duymadan Excel dosyalarını program aracılığıyla açmanıza ve düzenlemenize olanak tanır.
-2. **Görünürlük dışında başka özellikleri de değiştirebilir miyim?** Evet, adlar, renkler ve formüller gibi çok çeşitli çalışma sayfası özelliklerine erişebilirsiniz.
-3. **Aspose.Cells'in işleyebileceği Excel dosyalarının boyutunun bir sınırı var mı?** Aspose.Cells büyük dosyaları verimli bir şekilde destekler, ancak performans sisteminizin kaynaklarına bağlı olarak değişebilir.
-4. **Visual Studio yüklü değilse Aspose.Cells'i nasıl kullanmaya başlayabilirim?** .NET CLI veya C# ve NuGet paketlerini destekleyen herhangi bir IDE'yi kullanabilirsiniz.
-5. **Excel dosyam şifreyle korunuyorsa ne yapmalıyım?** Kullanın `Workbook` Şifrelenmiş dosyaları işlemek için bir parola parametresi kabul eden oluşturucu.
+
+**FileStream'in Aspose.Cells ile birincil kullanımı nedir?**  
+Microsoft Office'e ihtiyaç duymadan Excel dosyalarını program aracılığıyla açmanıza ve düzenlemenize olanak tanır.
+
+**Görünürlük dışında başka özellikleri de değiştirebilir miyim?**  
+Evet, adlar, renkler ve formüller gibi çok çeşitli çalışma sayfası özelliklerine erişebilirsiniz.
+
+**Aspose.Cells'in işleyebileceği Excel dosyalarının boyutunun bir sınırı var mı?**  
+Aspose.Cells büyük dosyaları verimli bir şekilde destekler, ancak performans sisteminizin kaynaklarına bağlı olarak değişebilir.
+
+**Visual Studio yüklü değilse Aspose.Cells'i nasıl kullanmaya başlayabilirim?**  
+.NET CLI veya C# ve NuGet paketlerini destekleyen herhangi bir IDE'yi kullanabilirsiniz.
+
+**Excel dosyam şifreyle korunuyorsa ne yapmalıyım?**  
+Kullanın `Workbook` Şifrelenmiş dosyaları işlemek için bir parola parametresi kabul eden oluşturucu.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/)

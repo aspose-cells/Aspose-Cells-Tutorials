@@ -143,16 +143,21 @@ Aspose.Cells for .NET可以集成到各种应用程序中：
 为了进一步探索，请考虑深入了解 Aspose.Cells 提供的其他功能或将其与数据库或 Web 应用程序等其他系统集成。
 
 ## 常见问题解答部分
-1. **所需的最低 .NET 版本是多少？**
-   - Aspose.Cells 支持 .NET Framework 4.0 及更高版本，包括 .NET Core。
-2. **如何高效地处理大型 Excel 文件？**
-   - 利用 Aspose.Cells 提供的流方法有效地管理内存使用。
-3. **我可以同时操作多个工作表吗？**
-   - 是的，迭代 `Worksheets` 集合以根据需要访问和修改每张表。
-4. **是否支持不同的 Excel 格式？**
-   - Aspose.Cells 支持各种格式，包括 XLSX、XLSM 和 CSV。
-5. **在哪里可以找到使用 Aspose.Cells 的更多高级示例？**
-   - 访问 [Aspose.Cells 文档](https://reference.aspose.com/cells/net/) 以获得全面的指南和示例。
+
+**所需的最低 .NET 版本是多少？**  
+Aspose.Cells 支持 .NET Framework 4.0 及更高版本，包括 .NET Core。
+
+**如何高效地处理大型 Excel 文件？**  
+利用 Aspose.Cells 提供的流方法有效地管理内存使用。
+
+**我可以同时操作多个工作表吗？**  
+是的，迭代 `Worksheets` 集合以根据需要访问和修改每张表。
+
+**是否支持不同的 Excel 格式？**  
+Aspose.Cells 支持各种格式，包括 XLSX、XLSM 和 CSV。
+
+**在哪里可以找到使用 Aspose.Cells 的更多高级示例？**  
+访问 [Aspose.Cells 文档](https://reference.aspose.com/cells/net/) 以获得全面的指南和示例。
 
 ## 资源
 - **文档：** 详细指南请见 [Aspose.Cells文档](https://reference。aspose.com/cells/net/).

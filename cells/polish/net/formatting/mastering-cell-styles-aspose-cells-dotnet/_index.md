@@ -155,20 +155,20 @@ Kolejne kroki mogą obejmować zbadanie opcji formatowania warunkowego lub zinte
 
 ## Sekcja FAQ
 
-1. **Jakie jest główne zastosowanie Aspose.Cells w środowisku .NET?**
-   - Służy do programistycznego manipulowania plikami Excela, oferując szeroki zakres funkcjonalności, w tym odczytywanie, zapisywanie i stylizowanie komórek.
-   
-2. **Czy mogę stosować style do całych kolumn lub wierszy używając Aspose.Cells?**
-   - Tak, można rozszerzyć logikę stosowania stylu z pojedynczych komórek na zakresy obejmujące całe wiersze lub kolumny.
+**Jakie jest główne zastosowanie Aspose.Cells w środowisku .NET?**  
+Służy do programistycznego manipulowania plikami Excela, oferując szeroki zakres funkcjonalności, w tym odczytywanie, zapisywanie i stylizowanie komórek.
 
-3. **Czy można zapisywać pliki w formatach innych niż Excel 97-2003?**
-   - Oczywiście! Aspose.Cells obsługuje różne formaty plików, w tym XLSX i PDF.
+**Czy mogę stosować style do całych kolumn lub wierszy używając Aspose.Cells?**  
+Tak, można rozszerzyć logikę stosowania stylu z pojedynczych komórek na zakresy obejmujące całe wiersze lub kolumny.
 
-4. **Jak efektywnie obsługiwać duże zbiory danych za pomocą Aspose.Cells?**
-   - Wykorzystaj interfejsy API przesyłania strumieniowego udostępniane przez Aspose do obsługi dużych zestawów danych bez nadmiernego wykorzystywania pamięci.
+**Czy można zapisywać pliki w formatach innych niż Excel 97-2003?**  
+Oczywiście! Aspose.Cells obsługuje różne formaty plików, w tym XLSX i PDF.
 
-5. **Czy mogę zastosować formatowanie warunkowe za pomocą Aspose.Cells?**
-   - Tak, biblioteka obsługuje ustawianie stylów opartych na regułach, co zwiększa czytelność raportów i ułatwia wyciąganie wniosków.
+**Jak efektywnie obsługiwać duże zbiory danych za pomocą Aspose.Cells?**  
+Wykorzystaj interfejsy API przesyłania strumieniowego udostępniane przez Aspose do obsługi dużych zestawów danych bez nadmiernego wykorzystywania pamięci.
+
+**Czy mogę zastosować formatowanie warunkowe za pomocą Aspose.Cells?**  
+Tak, biblioteka obsługuje ustawianie stylów opartych na regułach, co zwiększa czytelność raportów i ułatwia wyciąganie wniosków.
 
 ## Zasoby
 

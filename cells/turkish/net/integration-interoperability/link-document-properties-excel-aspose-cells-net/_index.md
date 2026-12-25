@@ -166,20 +166,20 @@ Aspose.Cells'in yeteneklerini daha fazla keşfetmek için grafik düzenleme veya
 
 ## SSS Bölümü
 
-1. **Aynı aralığa birden fazla mülk bağlayabilir miyim?**
-   - Evet, Excel dosyanızdaki tek bir içerik alanıyla birden fazla özelliği ilişkilendirebilirsiniz.
+**Aynı aralığa birden fazla mülk bağlayabilir miyim?**  
+Evet, Excel dosyanızdaki tek bir içerik alanıyla birden fazla özelliği ilişkilendirebilirsiniz.
 
-2. **Bağlantılı aralığım silinirse ne olur?**
-   - Mülkiyet yerinde kalacak ancak mevcut bir menzile yeniden bağlanana kadar dinamik bağlantısını kaybedecek.
+**Bağlantılı aralığım silinirse ne olur?**  
+Mülkiyet yerinde kalacak ancak mevcut bir menzile yeniden bağlanana kadar dinamik bağlantısını kaybedecek.
 
-3. **Bir belge özelliğinden bir bağlantıyı nasıl kaldırırım?**
-   - Sadece mülkün `IsLinkedToContent` atfetmek `false`.
+**Bir belge özelliğinden bir bağlantıyı nasıl kaldırırım?**  
+Sadece mülkün `IsLinkedToContent` atfetmek `false`.
 
-4. **Bu işlem birden fazla dosya için aynı anda otomatikleştirilebilir mi?**
-   - Evet, Excel dosyalarının bulunduğu bir dizin üzerinde yineleme yaparak ve aynı bağlantı mantığını uygulayarak.
+**Bu işlem birden fazla dosya için aynı anda otomatikleştirilebilir mi?**  
+Evet, Excel dosyalarının bulunduğu bir dizin üzerinde yineleme yaparak ve aynı bağlantı mantığını uygulayarak.
 
-5. **Aspose.Cells .NET bağlantı özellikleriyle ilgili bazı uzun kuyruklu anahtar kelimeler nelerdir?**
-   - "Aspose.Cells dinamik belge özelliği bağlantısı," "Aspose ile Excel içerik aralığı özelliği otomasyonu."
+**Aspose.Cells .NET bağlantı özellikleriyle ilgili bazı uzun kuyruklu anahtar kelimeler nelerdir?**  
+"Aspose.Cells dinamik belge özelliği bağlantısı," "Aspose ile Excel içerik aralığı özelliği otomasyonu."
 
 ## Kaynaklar
 

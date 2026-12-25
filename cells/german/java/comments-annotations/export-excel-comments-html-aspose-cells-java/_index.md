@@ -165,25 +165,20 @@ Bereit zum Ausprobieren? Implementieren Sie diese Lösung noch heute!
 
 ## FAQ-Bereich
 
-1. **Was ist der Hauptzweck des Exportierens von Kommentaren von Excel nach HTML?**
+**Was ist der Hauptzweck des Exportierens von Kommentaren von Excel nach HTML?**  
+Durch das Exportieren von Kommentaren kann das Datenverständnis verbessert werden, indem Kontext direkt in webbasierten Anwendungen bereitgestellt wird.
 
-   Durch das Exportieren von Kommentaren kann das Datenverständnis verbessert werden, indem Kontext direkt in webbasierten Anwendungen bereitgestellt wird.
+**Kann ich anpassen, welche Kommentare exportiert werden?**  
+Ja, indem Sie die Arbeitsmappe vor dem Speichern ändern oder zusätzliche Aspose.Cells-Funktionen zum Filtern von Daten verwenden.
 
-2. **Kann ich anpassen, welche Kommentare exportiert werden?**
+**Ist die Nutzung von Aspose.Cells für kommerzielle Projekte kostenlos?**  
+Für die volle Funktionalität in kommerziellen Umgebungen benötigen Sie eine kostenpflichtige Lizenz, es ist jedoch eine Testversion verfügbar.
 
-   Ja, indem Sie die Arbeitsmappe vor dem Speichern ändern oder zusätzliche Aspose.Cells-Funktionen zum Filtern von Daten verwenden.
+**Wie gehe ich mit großen Excel-Dateien mit vielen Kommentaren um?**  
+Nutzen Sie Streaming-Methoden und optimieren Sie die Speicherverwaltungspraktiken wie im Abschnitt „Leistung“ beschrieben.
 
-3. **Ist die Nutzung von Aspose.Cells für kommerzielle Projekte kostenlos?**
-
-   Für die volle Funktionalität in kommerziellen Umgebungen benötigen Sie eine kostenpflichtige Lizenz, es ist jedoch eine Testversion verfügbar.
-
-4. **Wie gehe ich mit großen Excel-Dateien mit vielen Kommentaren um?**
-
-   Nutzen Sie Streaming-Methoden und optimieren Sie die Speicherverwaltungspraktiken wie im Abschnitt „Leistung“ beschrieben.
-
-5. **Wo finde ich weitere Ressourcen zu Aspose.Cells für Java?**
-
-   Besuchen Sie die [offizielle Dokumentation](https://reference.aspose.com/cells/java/) oder suchen Sie in den Community-Foren nach Unterstützung.
+**Wo finde ich weitere Ressourcen zu Aspose.Cells für Java?**  
+Besuchen Sie die [offizielle Dokumentation](https://reference.aspose.com/cells/java/) oder suchen Sie in den Community-Foren nach Unterstützung.
 
 ## Ressourcen
 

@@ -160,20 +160,20 @@ Bây giờ bạn đã học cách tạo và định dạng một phạm vi ô b�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Cells dành cho .NET là gì?**
-   - Một thư viện cho phép bạn lập trình, chỉnh sửa và định dạng các tệp Excel bằng C#.
+**Aspose.Cells dành cho .NET là gì?**  
+Một thư viện cho phép bạn lập trình, chỉnh sửa và định dạng các tệp Excel bằng C#.
 
-2. **Làm thế nào để cài đặt Aspose.Cells?**
-   - Sử dụng .NET CLI hoặc Package Manager như được hướng dẫn chi tiết trong phần thiết lập.
+**Làm thế nào để cài đặt Aspose.Cells?**  
+Sử dụng .NET CLI hoặc Package Manager như được hướng dẫn chi tiết trong phần thiết lập.
 
-3. **Tôi có thể áp dụng nhiều kiểu khác nhau cho các ô khác nhau không?**
-   - Có, bằng cách tạo ra nhiều `Style` đối tượng và áp dụng chúng riêng lẻ.
+**Tôi có thể áp dụng nhiều kiểu khác nhau cho các ô khác nhau không?**  
+Có, bằng cách tạo ra nhiều `Style` đối tượng và áp dụng chúng riêng lẻ.
 
-4. **Một số vấn đề thường gặp khi định dạng ô Excel bằng Aspose.Cells là gì?**
-   - Các vấn đề thường gặp bao gồm định nghĩa phạm vi không chính xác hoặc thiếu cờ kiểu cho các thuộc tính cụ thể.
+**Một số vấn đề thường gặp khi định dạng ô Excel bằng Aspose.Cells là gì?**  
+Các vấn đề thường gặp bao gồm định nghĩa phạm vi không chính xác hoặc thiếu cờ kiểu cho các thuộc tính cụ thể.
 
-5. **Tôi có thể nhận thêm trợ giúp ở đâu nếu cần?**
-   - Ghé thăm [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9) để được hỗ trợ và giải đáp thêm thắc mắc.
+**Tôi có thể nhận thêm trợ giúp ở đâu nếu cần?**  
+Ghé thăm [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9) để được hỗ trợ và giải đáp thêm thắc mắc.
 
 ## Tài nguyên
 

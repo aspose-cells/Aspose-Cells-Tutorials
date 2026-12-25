@@ -158,28 +158,23 @@ Para explorar más a fondo las capacidades de Aspose.Cells, considere profundiza
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo puedo eliminar varias filas a la vez?**
-   
-   Utilice el `DeleteRows` método, especificando el índice de inicio y el número de filas a eliminar:
-   ```csharp
+**¿Cómo puedo eliminar varias filas a la vez?**  
+Utilice el `DeleteRows` método, especificando el índice de inicio y el número de filas a eliminar:
+```csharp
    worksheet.Cells.DeleteRows(2, 3); // Elimina 3 filas a partir del índice de fila 2
    ```
 
-2. **¿Puede Aspose.Cells manejar archivos grandes de Excel de manera eficiente?**
-   
-   Sí, está diseñado para el rendimiento con técnicas de gestión de memoria eficientes.
+**¿Puede Aspose.Cells manejar archivos grandes de Excel de manera eficiente?**  
+Sí, está diseñado para el rendimiento con técnicas de gestión de memoria eficientes.
 
-3. **¿Cuáles son las opciones de licencia para Aspose.Cells?**
-   
-   Puede comenzar con una prueba gratuita y comprar licencias según sus necesidades.
+**¿Cuáles son las opciones de licencia para Aspose.Cells?**  
+Puede comenzar con una prueba gratuita y comprar licencias según sus necesidades.
 
-4. **¿Hay soporte disponible si encuentro problemas?**
-   
-   El [Foro de Aspose](https://forum.aspose.com/c/cells/9) Es un excelente recurso de apoyo y asistencia comunitaria.
+**¿Hay soporte disponible si encuentro problemas?**  
+El [Foro de Aspose](https://forum.aspose.com/c/cells/9) Es un excelente recurso de apoyo y asistencia comunitaria.
 
-5. **¿Cómo formateo celdas después de eliminar filas?**
-   
-   Utilice el `Cells` propiedad para acceder y diseñar las celdas de su hoja de cálculo según sea necesario.
+**¿Cómo formateo celdas después de eliminar filas?**  
+Utilice el `Cells` propiedad para acceder y diseñar las celdas de su hoja de cálculo según sea necesario.
 
 ## Recursos
 

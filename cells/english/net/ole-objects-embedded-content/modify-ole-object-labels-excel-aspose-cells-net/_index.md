@@ -117,20 +117,21 @@ When working with large files or numerous OLE objects:
 You've now learned how to access and modify the labels of OLE objects using Aspose.Cells for .NET. This capability can significantly enhance your ability to automate and streamline Excel file management within your applications. For further exploration, consider diving into other features offered by Aspose.Cells like chart manipulation or data import/export functionalities.
 
 ## FAQ Section
-1. **What is an OLE object in Excel?**
-   An OLE (Object Linking and Embedding) object allows embedding files from different applications into Excel sheets.
 
-2. **Can I modify multiple OLE objects at once with Aspose.Cells?**
-   Yes, you can iterate through the `OleObjects` collection to access and modify each object individually.
+**What is an OLE object in Excel?**  
+An OLE (Object Linking and Embedding) object allows embedding files from different applications into Excel sheets.
 
-3. **Is there a limit on the number of OLE objects I can handle in an Excel file using Aspose.Cells?**
-   While Aspose.Cells handles large files efficiently, performance may vary based on system resources.
+**Can I modify multiple OLE objects at once with Aspose.Cells?**  
+Yes, you can iterate through the `OleObjects` collection to access and modify each object individually.
 
-4. **How do I handle errors when accessing OLE objects?**
-   Implement try-catch blocks to gracefully manage exceptions that might occur during file manipulation.
+**Is there a limit on the number of OLE objects I can handle in an Excel file using Aspose.Cells?**  
+While Aspose.Cells handles large files efficiently, performance may vary based on system resources.
 
-5. **Can I use Aspose.Cells for .NET in a non-.NET environment?**
-   While primarily designed for .NET, Aspose offers versions of its libraries for other environments like Java and C++.
+**How do I handle errors when accessing OLE objects?**  
+Implement try-catch blocks to gracefully manage exceptions that might occur during file manipulation.
+
+**Can I use Aspose.Cells for .NET in a non-.NET environment?**  
+While primarily designed for .NET, Aspose offers versions of its libraries for other environments like Java and C++.
 
 ## Resources
 - **Documentation**: [Aspose.Cells Documentation](https://reference.aspose.com/cells/net/)

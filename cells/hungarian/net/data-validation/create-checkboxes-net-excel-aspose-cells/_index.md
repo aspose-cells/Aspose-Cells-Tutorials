@@ -113,16 +113,21 @@ Ebben az útmutatóban azt vizsgáltuk meg, hogyan javíthatja Excel-fájljait i
 **Következő lépések**Kísérletezz más típusú vezérlők hozzáadásával, vagy fedezd fel az Aspose.Cells speciális funkcióit a projektek további fejlesztése érdekében.
 
 ## GYIK szekció
-1. **Hogyan telepíthetem az Aspose.Cells-t egy .NET Core projekthez?**
-   - Használd a `.NET CLI` parancs: `dotnet add package Aspose.Cells`.
-2. **Több cellát is csatolhatok egy jelölőnégyzethez?**
-   - Bár nem lehet közvetlenül több cellát összekapcsolni, VBA vagy szkriptek használatával hasonló funkciókat érhet el.
-3. **Mi van, ha a jelölőnégyzetem nem jelenik meg az Excelben?**
-   - Ellenőrizd, hogy a munkalap indexe helyes-e, és győződj meg arról, hogy a méretek lehetővé teszik a láthatóságot a táblázat látható tartományán belül.
-4. **Van-e korlátozás arra vonatkozóan, hogy hány jelölőnégyzetet adhatok hozzá?**
-   - Nincsenek explicit korlátok, de a teljesítmény túlzott kontroll esetén romolhat; bölcsen gazdálkodjon az erőforrásokkal.
-5. **Az Aspose.Cells for .NET offline is működik?**
-   - Igen, a telepítés és a licenc megszerzése után internetkapcsolat nélkül is használható.
+
+**Hogyan telepíthetem az Aspose.Cells-t egy .NET Core projekthez?**  
+Használd a `.NET CLI` parancs: `dotnet add package Aspose.Cells`.
+
+**Több cellát is csatolhatok egy jelölőnégyzethez?**  
+Bár nem lehet közvetlenül több cellát összekapcsolni, VBA vagy szkriptek használatával hasonló funkciókat érhet el.
+
+**Mi van, ha a jelölőnégyzetem nem jelenik meg az Excelben?**  
+Ellenőrizd, hogy a munkalap indexe helyes-e, és győződj meg arról, hogy a méretek lehetővé teszik a láthatóságot a táblázat látható tartományán belül.
+
+**Van-e korlátozás arra vonatkozóan, hogy hány jelölőnégyzetet adhatok hozzá?**  
+Nincsenek explicit korlátok, de a teljesítmény túlzott kontroll esetén romolhat; bölcsen gazdálkodjon az erőforrásokkal.
+
+**Az Aspose.Cells for .NET offline is működik?**  
+Igen, a telepítés és a licenc megszerzése után internetkapcsolat nélkül is használható.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

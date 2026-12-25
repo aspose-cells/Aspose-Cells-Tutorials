@@ -179,20 +179,20 @@ Pronto para levar suas habilidades para o próximo nível? Experimente implement
 
 ## Seção de perguntas frequentes
 
-1. **O que são propriedades personalizadas no Excel?**
-   - Propriedades personalizadas são elementos de metadados adicionados a um arquivo do Excel para armazenamento de informações adicionais além dos dados padrão.
-   
-2. **Posso exportar apenas propriedades personalizadas específicas?**
-   - Sim, você pode configurar quais propriedades incluir usando `PdfSaveOptions`.
-   
-3. **O Aspose.Cells é gratuito para uso indefinido?**
-   - Uma versão de teste está disponível, mas o acesso completo requer a compra de uma licença ou um pedido de licença temporária.
+**O que são propriedades personalizadas no Excel?**  
+Propriedades personalizadas são elementos de metadados adicionados a um arquivo do Excel para armazenamento de informações adicionais além dos dados padrão.
 
-4. **Como posso lidar com arquivos grandes do Excel de forma eficiente com o Aspose.Cells?**
-   - Use técnicas de streaming e otimize suas configurações de PdfSaveOptions para melhor desempenho.
+**Posso exportar apenas propriedades personalizadas específicas?**  
+Sim, você pode configurar quais propriedades incluir usando `PdfSaveOptions`.
 
-5. **Onde posso encontrar suporte se tiver problemas?**
-   - Visite o [Fórum Aspose](https://forum.aspose.com/c/cells/9) para assistência comunitária e profissional.
+**O Aspose.Cells é gratuito para uso indefinido?**  
+Uma versão de teste está disponível, mas o acesso completo requer a compra de uma licença ou um pedido de licença temporária.
+
+**Como posso lidar com arquivos grandes do Excel de forma eficiente com o Aspose.Cells?**  
+Use técnicas de streaming e otimize suas configurações de PdfSaveOptions para melhor desempenho.
+
+**Onde posso encontrar suporte se tiver problemas?**  
+Visite o [Fórum Aspose](https://forum.aspose.com/c/cells/9) para assistência comunitária e profissional.
 
 ## Recursos
 

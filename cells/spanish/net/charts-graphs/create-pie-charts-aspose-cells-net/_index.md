@@ -149,20 +149,21 @@ Aprendió a crear gráficos circulares con líneas guía usando Aspose.Cells par
 Explore más personalizaciones en la apariencia de los gráficos o experimente con otros tipos de gráficos disponibles en Aspose.Cells.
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es una línea guía en un gráfico circular?**
-   Las líneas guía conectan las etiquetas de datos con sus respectivos segmentos, mejorando la legibilidad.
 
-2. **¿Puedo utilizar Aspose.Cells gratis?**
-   Sí, puedes comenzar con una prueba gratuita, pero las funciones completas requieren una licencia.
+**¿Qué es una línea guía en un gráfico circular?**  
+Las líneas guía conectan las etiquetas de datos con sus respectivos segmentos, mejorando la legibilidad.
 
-3. **¿Es posible exportar gráficos como imágenes?**
-   ¡Por supuesto! Usar `ImageOrPrintOptions` para guardar su gráfico en formatos de imagen como PNG o JPEG.
+**¿Puedo utilizar Aspose.Cells gratis?**  
+Sí, puedes comenzar con una prueba gratuita, pero las funciones completas requieren una licencia.
 
-4. **¿Cómo ajusto manualmente las posiciones de las etiquetas de datos?**
-   Modificar las coordenadas X e Y de las etiquetas de datos dentro del bucle de puntos de la serie.
+**¿Es posible exportar gráficos como imágenes?**  
+¡Por supuesto! Usar `ImageOrPrintOptions` para guardar su gráfico en formatos de imagen como PNG o JPEG.
 
-5. **¿Puede Aspose.Cells integrarse con otros sistemas?**
-   Sí, se puede utilizar junto con bases de datos, servicios web y más para soluciones de informes automatizados.
+**¿Cómo ajusto manualmente las posiciones de las etiquetas de datos?**  
+Modificar las coordenadas X e Y de las etiquetas de datos dentro del bucle de puntos de la serie.
+
+**¿Puede Aspose.Cells integrarse con otros sistemas?**  
+Sí, se puede utilizar junto con bases de datos, servicios web y más para soluciones de informes automatizados.
 
 ## Recursos
 - [Documentación de Aspose.Cells](https://reference.aspose.com/cells/net/)

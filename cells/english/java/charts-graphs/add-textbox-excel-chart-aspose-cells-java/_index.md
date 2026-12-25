@@ -193,23 +193,6 @@ We've walked through adding a TextBox to an Excel chart using Aspose.Cells for J
 
 **Next Steps:** Experiment further by applying different styles or exploring other chart types available in Aspose.Cells. Check out their documentation at [Aspose Reference](https://reference.aspose.com/cells/java/) for more advanced functionalities.
 
-## FAQ Section
-
-1. **Can I add multiple TextBoxes to a chart?**
-   - Yes, you can repeat the `addTextBoxInChart` method as needed with different coordinates.
-   
-2. **What happens if my Excel file has no charts?**
-   - Attempting to access a non‑existent chart will result in an exception. Ensure your workbook contains at least one chart before proceeding.
-
-3. **Is it possible to save files in formats other than .xls?**
-   - Yes, you can use different `SaveFormat` options like `XLSX`, depending on your needs.
-
-4. **How do I handle exceptions during file operations?**
-   - Implement try‑catch blocks around file loading and saving operations to manage errors gracefully.
-
-5. **Can Aspose.Cells for Java be used with other programming languages?**
-   - While this guide focuses on Java, Aspose.Cells is also available for .NET, C++, and more. Check their [documentation](https://reference.aspose.com/cells/java/) for language‑specific guides.
-
 ## Frequently Asked Questions
 
 **Q: Does adding a TextBox affect chart performance?**  
@@ -226,6 +209,21 @@ A: A purchased Aspose.Cells license removes all evaluation restrictions and is r
 
 **Q: Where can I find more examples of chart manipulation?**  
 A: The official Aspose.Cells documentation and sample repository contain many scenarios, including dynamic series, chart types, and styling.
+
+**Q: Can I add multiple TextBoxes to a chart?**  
+A: Yes, you can repeat the `addTextBoxInChart` method as needed with different coordinates.
+
+**Q: What happens if my Excel file has no charts?**  
+A: Attempting to access a non‑existent chart will result in an exception. Ensure your workbook contains at least one chart before proceeding.
+
+**Q: Is it possible to save files in formats other than .xls?**  
+A: Yes, you can use different `SaveFormat` options like `XLSX`, depending on your needs.
+
+**Q: How do I handle exceptions during file operations?**  
+A: Implement try‑catch blocks around file loading and saving operations to manage errors gracefully.
+
+**Q: Can Aspose.Cells for Java be used with other programming languages?**  
+A: While this guide focuses on Java, Aspose.Cells is also available for .NET, C++, and more. Check their [documentation](https://reference.aspose.com/cells/java/) for language‑specific guides.
 
 ## Resources
 

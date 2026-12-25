@@ -122,16 +122,22 @@ Anda telah mempelajari cara memuat buku kerja Excel, mengakses lembar kerja, men
 - Bereksperimenlah dengan berbagai aturan validasi untuk memahami dampaknya terhadap integritas data.
 **Cselekvésre ösztönzés:** Cobalah menerapkan solusi ini dalam proyek Anda untuk menyederhanakan tugas Excel Anda!
 ## GYIK szekció
-1. **Apa itu Aspose.Cells untuk Java?**
-   - Ini adalah pustaka yang memungkinkan aplikasi Java untuk membaca, menulis, dan memanipulasi file Excel secara terprogram.
-2. **Bisakah saya menggunakan Aspose.Cells dengan buku kerja besar?**
-   - Ya, tetapi pertimbangkan pengoptimalan kinerja seperti memuat hanya lembar yang diperlukan dan manajemen memori yang efisien.
-3. **Bagaimana cara menerapkan beberapa validasi pada area sel tunggal?**
-   - Akses objek validasi yang berbeda dalam lembar kerja `Validations` koleksi dan konfigurasikan sesuai kebutuhan.
-4. **Jenis file Excel apa yang didukung oleh Aspose.Cells untuk Java?**
-   - Mendukung berbagai format, termasuk XLSX, XLSM, CSV, dan banyak lagi.
-5. **Apakah ada cara untuk mengotomatiskan pembaruan validasi di beberapa buku kerja?**
-   - Ya, skrip operasi ini dalam logika aplikasi Anda untuk menerapkannya secara massal.
+
+**Apa itu Aspose.Cells untuk Java?**  
+Ini adalah pustaka yang memungkinkan aplikasi Java untuk membaca, menulis, dan memanipulasi file Excel secara terprogram.
+
+**Bisakah saya menggunakan Aspose.Cells dengan buku kerja besar?**  
+Ya, tetapi pertimbangkan pengoptimalan kinerja seperti memuat hanya lembar yang diperlukan dan manajemen memori yang efisien.
+
+**Bagaimana cara menerapkan beberapa validasi pada area sel tunggal?**  
+Akses objek validasi yang berbeda dalam lembar kerja `Validations` koleksi dan konfigurasikan sesuai kebutuhan.
+
+**Jenis file Excel apa yang didukung oleh Aspose.Cells untuk Java?**  
+Mendukung berbagai format, termasuk XLSX, XLSM, CSV, dan banyak lagi.
+
+**Apakah ada cara untuk mengotomatiskan pembaruan validasi di beberapa buku kerja?**  
+Ya, skrip operasi ini dalam logika aplikasi Anda untuk menerapkannya secara massal.
+
 ## Erőforrás
 - **Dokumentáció:** [Dokumentasi Aspose.Cells untuk Java](https://reference.aspose.com/cells/java/)
 - **Könyvtár letöltése:** [Aspose.Cells letöltések](https://releases.aspose.com/cells/java/)

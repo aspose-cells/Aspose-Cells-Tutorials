@@ -167,16 +167,21 @@ Bu kılavuzu takip ederek artık Java'da Aspose.Cells kullanarak çalışma kita
 Farklı veri yapılarını deneyerek veya gelişmiş işlevsellik için Aspose.Cells'i daha büyük projelere entegre ederek daha fazlasını keşfedin.
 
 ## SSS Bölümü
-1. **Aspose.Cells Nedir?**  
-   Java geliştiricileri için ideal, Excel dosyalarını programlı olarak yönetmek için güçlü bir kütüphane.
-2. **Büyük veri kümelerini nasıl verimli bir şekilde yönetebilirim?**  
-   Bellek yönetiminin en iyi uygulamalarını kullanın ve Aspose.Cells'in verimli veri işleme özelliklerinden yararlanın.
-3. **İlk satırı aşağı kaydırmadan veri aktarabilir miyim?**  
-   Evet, yapılandır `ImportTableOptions` ile `setShiftFirstRowDown(false)` içe aktarma sırasında satır kaymalarını önlemek için.
-4. **Aspose.Cells'i kullanmanın bir maliyeti var mı?**  
-   Ticari bir yönü de olsa, yeteneklerini değerlendirmek için ücretsiz deneme sürümüyle başlayabilirsiniz.
-5. **Aspose.Cells for Java hakkında daha fazla kaynağı nerede bulabilirim?**  
-   Resmi ziyaret edin [Aspose belgeleri](https://reference.aspose.com/cells/java/) ve destek ve örnekler için topluluk forumları.
+
+**Aspose.Cells Nedir?**  
+Java geliştiricileri için ideal, Excel dosyalarını programlı olarak yönetmek için güçlü bir kütüphane.
+
+**Büyük veri kümelerini nasıl verimli bir şekilde yönetebilirim?**  
+Bellek yönetiminin en iyi uygulamalarını kullanın ve Aspose.Cells'in verimli veri işleme özelliklerinden yararlanın.
+
+**İlk satırı aşağı kaydırmadan veri aktarabilir miyim?**  
+Evet, yapılandır `ImportTableOptions` ile `setShiftFirstRowDown(false)` içe aktarma sırasında satır kaymalarını önlemek için.
+
+**Aspose.Cells'i kullanmanın bir maliyeti var mı?**  
+Ticari bir yönü de olsa, yeteneklerini değerlendirmek için ücretsiz deneme sürümüyle başlayabilirsiniz.
+
+**Aspose.Cells for Java hakkında daha fazla kaynağı nerede bulabilirim?**  
+Resmi ziyaret edin [Aspose belgeleri](https://reference.aspose.com/cells/java/) ve destek ve örnekler için topluluk forumları.
 
 ## Kaynaklar
 - **Belgeler:** [Aspose.Cells Referansı](https://reference.aspose.com/cells/java/)

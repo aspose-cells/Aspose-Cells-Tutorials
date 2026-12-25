@@ -135,16 +135,20 @@ Aby jeszcze lepiej wykorzystać potencjał biblioteki, rozważ eksperymentowanie
 
 ## Sekcja FAQ
 
-1. **Jak obsługiwać duże skoroszyty programu Excel za pomocą Aspose.Cells?**
-   - Stosuj efektywne techniki zarządzania pamięcią, np. pozbywaj się przedmiotów po użyciu.
-2. **Czy mogę dostosować więcej opcji zapisu HTML?**
-   - Tak, eksploruj `HtmlSaveOptions` dla dodatkowych konfiguracji, takich jak style CSS i meta tagi.
-3. **Co zrobić, jeśli mój plik Excel zawiera formuły, które należy zachować w formacie HTML?**
-   - Przed konwersją sprawdź, czy wyniki formuły są widoczne, oceniając skoroszyt.
-4. **Jak mogę uzyskać stałą licencję na Aspose.Cells?**
-   - Odwiedzać [Strona zakupu Aspose](https://purchase.aspose.com/buy) aby zbadać opcje licencjonowania.
-5. **Co zrobić, jeśli mój plik wyjściowy HTML nie wyświetla się prawidłowo w przeglądarkach?**
-   - Sprawdź zgodność przeglądarki i upewnij się, że opcje zapisu HTML są odpowiednio ustawione.
+**Jak obsługiwać duże skoroszyty programu Excel za pomocą Aspose.Cells?**  
+Stosuj efektywne techniki zarządzania pamięcią, np. pozbywaj się przedmiotów po użyciu.
+
+**Czy mogę dostosować więcej opcji zapisu HTML?**  
+Tak, eksploruj `HtmlSaveOptions` dla dodatkowych konfiguracji, takich jak style CSS i meta tagi.
+
+**Co zrobić, jeśli mój plik Excel zawiera formuły, które należy zachować w formacie HTML?**  
+Przed konwersją sprawdź, czy wyniki formuły są widoczne, oceniając skoroszyt.
+
+**Jak mogę uzyskać stałą licencję na Aspose.Cells?**  
+Odwiedzać [Strona zakupu Aspose](https://purchase.aspose.com/buy) aby zbadać opcje licencjonowania.
+
+**Co zrobić, jeśli mój plik wyjściowy HTML nie wyświetla się prawidłowo w przeglądarkach?**  
+Sprawdź zgodność przeglądarki i upewnij się, że opcje zapisu HTML są odpowiednio ustawione.
 
 ## Zasoby
 

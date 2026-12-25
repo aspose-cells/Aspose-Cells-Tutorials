@@ -181,20 +181,20 @@ In questo tutorial abbiamo trattato la creazione e l'utilizzo di intervalli di u
 
 ## Sezione FAQ
 
-1. **Che cos'è un intervallo di unione in Excel?**
-   - Un intervallo di unione consente di trattare più intervalli di celle non contigui come uno solo, semplificando le attività di manipolazione dei dati su colonne diverse.
+**Che cos'è un intervallo di unione in Excel?**  
+Un intervallo di unione consente di trattare più intervalli di celle non contigui come uno solo, semplificando le attività di manipolazione dei dati su colonne diverse.
 
-2. **Come faccio a installare Aspose.Cells per .NET?**
-   - Utilizzare i comandi di installazione forniti tramite .NET CLI o NuGet Package Manager Console.
+**Come faccio a installare Aspose.Cells per .NET?**  
+Utilizzare i comandi di installazione forniti tramite .NET CLI o NuGet Package Manager Console.
 
-3. **Posso usare Aspose.Cells con set di dati di grandi dimensioni?**
-   - Sì, ma prendi in considerazione l'elaborazione in blocchi per gestire in modo efficace l'utilizzo della memoria.
+**Posso usare Aspose.Cells con set di dati di grandi dimensioni?**  
+Sì, ma prendi in considerazione l'elaborazione in blocchi per gestire in modo efficace l'utilizzo della memoria.
 
-4. **Cosa succede se il mio intervallo di unione si estende su più fogli?**
-   - Attualmente, gli intervalli di unione sono limitati alle celle all'interno dello stesso foglio di lavoro. Per operazioni su più fogli, si consiglia di valutare strategie alternative o metodi manuali.
+**Cosa succede se il mio intervallo di unione si estende su più fogli?**  
+Attualmente, gli intervalli di unione sono limitati alle celle all'interno dello stesso foglio di lavoro. Per operazioni su più fogli, si consiglia di valutare strategie alternative o metodi manuali.
 
-5. **Esiste un limite al numero di intervalli che posso includere in un'unione?**
-   - Sebbene Aspose.Cells non limiti esplicitamente il numero di intervalli, le prestazioni potrebbero peggiorare con un numero eccessivo di unioni grandi e complesse.
+**Esiste un limite al numero di intervalli che posso includere in un'unione?**  
+Sebbene Aspose.Cells non limiti esplicitamente il numero di intervalli, le prestazioni potrebbero peggiorare con un numero eccessivo di unioni grandi e complesse.
 
 ## Risorse
 

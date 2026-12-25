@@ -136,16 +136,20 @@ Console.WriteLine(wb.Worksheets[0].QueryTables[0].ResultRange.Address);
 
 ## 常見問題部分
 
-1. **我可以在 Linux 上使用 Aspose.Cells for .NET 嗎？**
-   - 是的，它與 .NET Core 相容，因此可以在 Linux 上使用。
-2. **運行 Aspose.Cells 的系統需求是什麼？**
-   - .NET Framework 或 .NET Core 與 Visual Studio（或任何 C# IDE）的相容版本。
-3. **如何有效率地處理大型 Excel 文件？**
-   - 優化讀取/寫入操作並考慮記憶體管理技術。
-4. **是否有針對 Aspose.Cells 使用者的社群或支援論壇？**
-   - 是的，訪問 [Aspose 的論壇](https://forum.aspose.com/c/cells/9) 尋求支持和討論。
-5. **我可以進一步客製化資料檢索過程嗎？**
-   - 絕對地！探索 Aspose.Cells 的高級功能，以根據您的需求客製化解決方案。
+**我可以在 Linux 上使用 Aspose.Cells for .NET 嗎？**  
+是的，它與 .NET Core 相容，因此可以在 Linux 上使用。
+
+**運行 Aspose.Cells 的系統需求是什麼？**  
+.NET Framework 或 .NET Core 與 Visual Studio（或任何 C# IDE）的相容版本。
+
+**如何有效率地處理大型 Excel 文件？**  
+優化讀取/寫入操作並考慮記憶體管理技術。
+
+**是否有針對 Aspose.Cells 使用者的社群或支援論壇？**  
+是的，訪問 [Aspose 的論壇](https://forum.aspose.com/c/cells/9) 尋求支持和討論。
+
+**我可以進一步客製化資料檢索過程嗎？**  
+絕對地！探索 Aspose.Cells 的高級功能，以根據您的需求客製化解決方案。
 
 ## 資源
 - **文件**：綜合指南 [Aspose 文檔](https://reference.aspose.com/cells/net/)

@@ -166,20 +166,20 @@ Untuk lebih mengeksplorasi kemampuan Aspose.Cells, pertimbangkan untuk bereksper
 
 ## GYIK szekció
 
-1. **Bisakah saya menautkan beberapa properti ke rentang yang sama?**
-   - Ya, Anda dapat mengaitkan beberapa properti dengan satu area konten dalam file Excel Anda.
+**Bisakah saya menautkan beberapa properti ke rentang yang sama?**  
+Ya, Anda dapat mengaitkan beberapa properti dengan satu area konten dalam file Excel Anda.
 
-2. **Bagaimana jika rentang tautan saya terhapus?**
-   - Properti akan tetap di tempatnya tetapi kehilangan keterkaitan dinamisnya hingga ditautkan kembali ke rentang yang ada.
+**Bagaimana jika rentang tautan saya terhapus?**  
+Properti akan tetap di tempatnya tetapi kehilangan keterkaitan dinamisnya hingga ditautkan kembali ke rentang yang ada.
 
-3. **Bagaimana cara menghapus tautan dari properti dokumen?**
-   - Cukup atur properti `IsLinkedToContent` atribut ke `false`.
+**Bagaimana cara menghapus tautan dari properti dokumen?**  
+Cukup atur properti `IsLinkedToContent` atribut ke `false`.
 
-4. **Bisakah ini diotomatisasi untuk beberapa file sekaligus?**
-   - Ya, dengan mengulangi direktori file Excel dan menerapkan logika penautan yang sama.
+**Bisakah ini diotomatisasi untuk beberapa file sekaligus?**  
+Ya, dengan mengulangi direktori file Excel dan menerapkan logika penautan yang sama.
 
-5. **Apa sajakah kata kunci ekor panjang yang terkait dengan properti penautan Aspose.Cells .NET?**
-   - "Keterkaitan properti dokumen dinamis Aspose.Cells," "Otomatisasi properti rentang konten Excel dengan Aspose."
+**Apa sajakah kata kunci ekor panjang yang terkait dengan properti penautan Aspose.Cells .NET?**  
+"Keterkaitan properti dokumen dinamis Aspose.Cells," "Otomatisasi properti rentang konten Excel dengan Aspose."
 
 ## Erőforrás
 

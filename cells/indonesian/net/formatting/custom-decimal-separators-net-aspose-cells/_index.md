@@ -123,16 +123,20 @@ Menyesuaikan pemisah desimal dan grup menggunakan Aspose.Cells for .NET merupaka
 
 ## GYIK szekció
 
-1. **Bisakah saya mengubah pemisah setelah membuat buku kerja?**
-   - Ya, pengaturan dapat diubah kapan saja sebelum menyimpan berkas.
-2. **Format apa yang didukung untuk pemisah desimal dan grup?**
-   - Karakter yang paling umum seperti titik, koma, dan spasi didukung, tergantung pada persyaratan regional.
-3. **Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**
-   - Manfaatkan fitur pengoptimalan memori Aspose.Cells dan proses data dalam potongan jika perlu.
-4. **Apakah ada batasan dalam penggunaan lisensi sementara untuk pengembangan?**
-   - Lisensi sementara memungkinkan akses fitur lengkap tetapi kedaluwarsa setelah 30 hari; pembaruan atau pembelian diperlukan untuk penggunaan berkelanjutan.
-5. **Dapatkah saya mengintegrasikan solusi ini dengan aplikasi .NET lainnya?**
-   - Tentu saja, Aspose.Cells terintegrasi dengan mulus dalam aplikasi berbasis .NET apa pun.
+**Bisakah saya mengubah pemisah setelah membuat buku kerja?**  
+Ya, pengaturan dapat diubah kapan saja sebelum menyimpan berkas.
+
+**Format apa yang didukung untuk pemisah desimal dan grup?**  
+Karakter yang paling umum seperti titik, koma, dan spasi didukung, tergantung pada persyaratan regional.
+
+**Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**  
+Manfaatkan fitur pengoptimalan memori Aspose.Cells dan proses data dalam potongan jika perlu.
+
+**Apakah ada batasan dalam penggunaan lisensi sementara untuk pengembangan?**  
+Lisensi sementara memungkinkan akses fitur lengkap tetapi kedaluwarsa setelah 30 hari; pembaruan atau pembelian diperlukan untuk penggunaan berkelanjutan.
+
+**Dapatkah saya mengintegrasikan solusi ini dengan aplikasi .NET lainnya?**  
+Tentu saja, Aspose.Cells terintegrasi dengan mulus dalam aplikasi berbasis .NET apa pun.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

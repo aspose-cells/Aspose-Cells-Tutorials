@@ -134,16 +134,21 @@ Bây giờ bạn đã biết cách triển khai cảnh báo thay thế phông ch
 Bạn đã sẵn sàng bắt đầu chưa? Hãy thử triển khai giải pháp này vào dự án tiếp theo của bạn!
 
 ## Phần Câu hỏi thường gặp
-1. **Cảnh báo thay thế phông chữ là gì?**
-   - Thông báo xuất hiện khi phông chữ được chỉ định không khả dụng và thay vào đó sẽ sử dụng phông chữ thay thế.
-2. **Tại sao nên sử dụng Aspose.Cells cho .NET?**
-   - Nó cung cấp các công cụ mạnh mẽ để thao tác các tệp Excel và chuyển đổi chúng sang các định dạng khác với độ chính xác cao.
-3. **Tôi có thể xử lý các cảnh báo khác ngoài việc thay thế phông chữ không?**
-   - Có, Aspose.Cells hỗ trợ nhiều loại cảnh báo khác nhau; bạn có thể mở rộng phương thức gọi lại để xử lý những cảnh báo này khi cần.
-4. **Làm thế nào để tôi có được giấy phép tạm thời để truy cập đầy đủ?**
-   - Nộp đơn xin giấy phép tạm thời trên [Trang web của Aspose](https://purchase.aspose.com/temporary-license/).
-5. **Aspose.Cells có tương thích với tất cả các phiên bản .NET không?**
-   - Có, nó hỗ trợ nhiều môi trường .NET; hãy kiểm tra tài liệu để biết thông tin chi tiết về khả năng tương thích.
+
+**Cảnh báo thay thế phông chữ là gì?**  
+Thông báo xuất hiện khi phông chữ được chỉ định không khả dụng và thay vào đó sẽ sử dụng phông chữ thay thế.
+
+**Tại sao nên sử dụng Aspose.Cells cho .NET?**  
+Nó cung cấp các công cụ mạnh mẽ để thao tác các tệp Excel và chuyển đổi chúng sang các định dạng khác với độ chính xác cao.
+
+**Tôi có thể xử lý các cảnh báo khác ngoài việc thay thế phông chữ không?**  
+Có, Aspose.Cells hỗ trợ nhiều loại cảnh báo khác nhau; bạn có thể mở rộng phương thức gọi lại để xử lý những cảnh báo này khi cần.
+
+**Làm thế nào để tôi có được giấy phép tạm thời để truy cập đầy đủ?**  
+Nộp đơn xin giấy phép tạm thời trên [Trang web của Aspose](https://purchase.aspose.com/temporary-license/).
+
+**Aspose.Cells có tương thích với tất cả các phiên bản .NET không?**  
+Có, nó hỗ trợ nhiều môi trường .NET; hãy kiểm tra tài liệu để biết thông tin chi tiết về khả năng tương thích.
 
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu tham khảo Aspose.Cells cho .NET](https://reference.aspose.com/cells/net/)

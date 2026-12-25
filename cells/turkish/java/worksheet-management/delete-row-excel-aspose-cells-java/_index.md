@@ -136,16 +136,20 @@ Aspose.Cells for Java'nın yeteneklerini daha fazla keşfetmek için formül hes
 
 ## SSS Bölümü
 
-1. **Java için Aspose.Cells'i nasıl yüklerim?**
-   - Kurulum bölümünde gösterildiği gibi Maven/Gradle bağımlılık yönetimini kullanın.
-2. **Birden fazla satırı aynı anda silebilir miyim?**
-   - Evet, daha yüksek bir değer belirleyerek `totalRows` parametre içinde `deleteRows()` yöntem.
-3. **Ayarlamanın etkisi nedir? `updateReference` yanlış mı?**
-   - Hücre referansları güncellenmeyecektir; dikkatli davranılmazsa bu durum formüllerin bozulmasına yol açabilir.
-4. **Dosya işlemleri sırasında istisnaları nasıl ele alırım?**
-   - Dosya yükleme/kaydetme işlemlerinde oluşabilecek hataları yönetmek için try-catch bloklarını kullanın.
-5. **Aspose.Cells for Java büyük Excel dosyaları için uygun mudur?**
-   - Evet, uygun bellek yönetimi ve performans değerlendirmeleri ile.
+**Java için Aspose.Cells'i nasıl yüklerim?**  
+Kurulum bölümünde gösterildiği gibi Maven/Gradle bağımlılık yönetimini kullanın.
+
+**Birden fazla satırı aynı anda silebilir miyim?**  
+Evet, daha yüksek bir değer belirleyerek `totalRows` parametre içinde `deleteRows()` yöntem.
+
+**Ayarlamanın etkisi nedir? `updateReference` yanlış mı?**  
+Hücre referansları güncellenmeyecektir; dikkatli davranılmazsa bu durum formüllerin bozulmasına yol açabilir.
+
+**Dosya işlemleri sırasında istisnaları nasıl ele alırım?**  
+Dosya yükleme/kaydetme işlemlerinde oluşabilecek hataları yönetmek için try-catch bloklarını kullanın.
+
+**Aspose.Cells for Java büyük Excel dosyaları için uygun mudur?**  
+Evet, uygun bellek yönetimi ve performans değerlendirmeleri ile.
 
 ## Kaynaklar
 - [Java için Aspose.Cells Belgeleri](https://reference.aspose.com/cells/java/)

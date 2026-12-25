@@ -182,14 +182,14 @@ Vi uppmuntrar dig att prova att implementera dessa lösningar i dina projekt. Om
 
 ## FAQ-sektion
 
-1. **Hur får jag en tillfällig licens?**
-   - Besök [Asposes sida om tillfällig licens](https://purchase.aspose.com/temporary-license/) och följ instruktionerna för att begära en gratis provperiod.
+**Hur får jag en tillfällig licens?**  
+Besök [Asposes sida om tillfällig licens](https://purchase.aspose.com/temporary-license/) och följ instruktionerna för att begära en gratis provperiod.
 
-2. **Kan jag använda anpassade teckensnitt i Excel-filer utan att spara dem som PDF-filer?**
-   - Ja, anpassade teckensnitt kan användas direkt i Excel-arbetsböcker för renderingsändamål.
+**Kan jag använda anpassade teckensnitt i Excel-filer utan att spara dem som PDF-filer?**  
+Ja, anpassade teckensnitt kan användas direkt i Excel-arbetsböcker för renderingsändamål.
 
-3. **Vad händer om min katalog för anpassade teckensnitt är felaktig?**
-   - Se till att sökvägen är korrekt; annars kan standardteckensnitt användas, vilket leder till inkonsekvenser.
+**Vad händer om min katalog för anpassade teckensnitt är felaktig?**  
+Se till att sökvägen är korrekt; annars kan standardteckensnitt användas, vilket leder till inkonsekvenser.
 
-4. **Hur uppdaterar jag Aspose.Cells i Maven?**
-   - Ändra versionsnumret i din `pom.xml` filen till den senaste versionen och uppdatera beroenden.
+**Hur uppdaterar jag Aspose.Cells i Maven?**  
+Ändra versionsnumret i din `pom.xml` filen till den senaste versionen och uppdatera beroenden.

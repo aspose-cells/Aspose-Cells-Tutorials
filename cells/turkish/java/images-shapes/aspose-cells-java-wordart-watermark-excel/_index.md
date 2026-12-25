@@ -209,16 +209,20 @@ Aspose.Cells'in diğer özelliklerini, diğer sistemlerle entegre ederek veya uy
 
 ## SSS Bölümü
 
-1. **Birden fazla çalışma sayfasına filigran uygulamanın en iyi yolu nedir?**
-   - Her çalışma sayfasını bir döngü kullanarak yineleyin ve filigranı gösterildiği şekilde uygulayın.
-2. **WordArt'ta yazı tipini veya boyutunu değiştirebilir miyim?**
-   - Evet, parametreleri ayarlayın `addTextEffect` özel yazı tipleri ve boyutları için.
-3. **Dosyaları kaydederken istisnaları nasıl ele alabilirim?**
-   - Kaydetme işlemleri sırasında olası dosya G/Ç hatalarını yönetmek için try-catch bloklarını kullanın.
-4. **Değerlendirme sınırlaması olmadan filigran kullanmak mümkün müdür?**
-   - Evet, kurulum bölümünde anlatıldığı gibi geçerli bir lisans uygulayın.
-5. **Aspose.Cells özelliklerinin daha fazla örneğini nerede bulabilirim?**
-   - Ziyaret etmek [Aspose'un Belgeleri](https://reference.aspose.com/cells/java/) kapsamlı kılavuzlar ve API referansları için.
+**Birden fazla çalışma sayfasına filigran uygulamanın en iyi yolu nedir?**  
+Her çalışma sayfasını bir döngü kullanarak yineleyin ve filigranı gösterildiği şekilde uygulayın.
+
+**WordArt'ta yazı tipini veya boyutunu değiştirebilir miyim?**  
+Evet, parametreleri ayarlayın `addTextEffect` özel yazı tipleri ve boyutları için.
+
+**Dosyaları kaydederken istisnaları nasıl ele alabilirim?**  
+Kaydetme işlemleri sırasında olası dosya G/Ç hatalarını yönetmek için try-catch bloklarını kullanın.
+
+**Değerlendirme sınırlaması olmadan filigran kullanmak mümkün müdür?**  
+Evet, kurulum bölümünde anlatıldığı gibi geçerli bir lisans uygulayın.
+
+**Aspose.Cells özelliklerinin daha fazla örneğini nerede bulabilirim?**  
+Ziyaret etmek [Aspose'un Belgeleri](https://reference.aspose.com/cells/java/) kapsamlı kılavuzlar ve API referansları için.
 
 ## Kaynaklar
 

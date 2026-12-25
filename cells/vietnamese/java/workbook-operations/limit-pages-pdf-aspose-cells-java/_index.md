@@ -115,16 +115,20 @@ Trong hướng dẫn này, bạn đã học cách thiết lập Aspose.Cells cho
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để bắt đầu sử dụng Aspose.Cells?**
-   - Bắt đầu bằng cách tải xuống thư viện và tích hợp nó vào dự án Java của bạn bằng Maven hoặc Gradle.
-2. **Tôi có thể giới hạn các trang trong phạm vi không tuần tự không?**
-   - Có, bạn có thể thiết lập chỉ mục trang cụ thể để thực hiện điều này.
-3. **Nếu tệp PDF của tôi vẫn bao gồm tất cả các trang thì sao?**
-   - Kiểm tra lại của bạn `PdfSaveOptions` cấu hình để thiết lập chỉ mục và số lượng chính xác.
-4. **Có cách nào để xem trước tệp PDF trước khi lưu không?**
-   - Bạn có thể cần thêm thư viện hoặc công cụ để xem bản xem trước vì Aspose.Cells tập trung vào việc tạo và chỉnh sửa tệp.
-5. **Tôi có thể xử lý các vấn đề cấp phép với Aspose.Cells như thế nào?**
-   - Sử dụng bản dùng thử miễn phí để kiểm tra ban đầu, sau đó đăng ký giấy phép tạm thời nếu cần trước khi mua.
+**Làm thế nào để bắt đầu sử dụng Aspose.Cells?**  
+Bắt đầu bằng cách tải xuống thư viện và tích hợp nó vào dự án Java của bạn bằng Maven hoặc Gradle.
+
+**Tôi có thể giới hạn các trang trong phạm vi không tuần tự không?**  
+Có, bạn có thể thiết lập chỉ mục trang cụ thể để thực hiện điều này.
+
+**Nếu tệp PDF của tôi vẫn bao gồm tất cả các trang thì sao?**  
+Kiểm tra lại của bạn `PdfSaveOptions` cấu hình để thiết lập chỉ mục và số lượng chính xác.
+
+**Có cách nào để xem trước tệp PDF trước khi lưu không?**  
+Bạn có thể cần thêm thư viện hoặc công cụ để xem bản xem trước vì Aspose.Cells tập trung vào việc tạo và chỉnh sửa tệp.
+
+**Tôi có thể xử lý các vấn đề cấp phép với Aspose.Cells như thế nào?**  
+Sử dụng bản dùng thử miễn phí để kiểm tra ban đầu, sau đó đăng ký giấy phép tạm thời nếu cần trước khi mua.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Java Aspose.Cells](https://reference.aspose.com/cells/java/)

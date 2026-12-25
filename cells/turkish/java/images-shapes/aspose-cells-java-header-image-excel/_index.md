@@ -138,16 +138,21 @@ Bu kılavuzu takip ederek, Aspose.Cells Java kullanarak Excel çalışma kitapla
 **Sonraki Adımlar:** Farklı sayfa düzenlerini deneyin veya kapsamlı bir anlayış için bu işlevselliği daha büyük projelere entegre edin.
 
 ## SSS Bölümü
-1. **Başlıklarda "&G" kullanmanın amacı nedir?**
-   - Excel başlıklarına resim eklemek ve belge estetiğini artırmak için kullanılır.
-2. **Çalışma kitabımın doğru şekilde kaydedildiğinden nasıl emin olabilirim?**
-   - Çıkış dizini yolunu ve izinlerini doğrulayın; dosyaları Aspose.Cells tarafından desteklenen uzantılarla kaydedin (örn. `.xls`, `.xlsx`).
-3. **Bu kodu Excel'deki büyük veri kümeleri için kullanabilir miyim?**
-   - Evet, ancak performansı korumak için görüntüleri optimize etmeyi ve bellek kullanımını yönetmeyi göz önünde bulundurun.
-4. **Kaydettikten sonra resmim görünmüyorsa ne yapmalıyım?**
-   - Resim yolunun doğru olduğundan ve formatının Excel tarafından desteklendiğinden emin olun.
-5. **Aspose.Cells Java tüm işletim sistemleriyle uyumlu mudur?**
-   - Java için Aspose.Cells, Windows, macOS ve Linux dahil olmak üzere Java'nın desteklendiği tüm platformlarda çalışır.
+
+**Başlıklarda "&G" kullanmanın amacı nedir?**  
+Excel başlıklarına resim eklemek ve belge estetiğini artırmak için kullanılır.
+
+**Çalışma kitabımın doğru şekilde kaydedildiğinden nasıl emin olabilirim?**  
+Çıkış dizini yolunu ve izinlerini doğrulayın; dosyaları Aspose.Cells tarafından desteklenen uzantılarla kaydedin (örn. `.xls`, `.xlsx`).
+
+**Bu kodu Excel'deki büyük veri kümeleri için kullanabilir miyim?**  
+Evet, ancak performansı korumak için görüntüleri optimize etmeyi ve bellek kullanımını yönetmeyi göz önünde bulundurun.
+
+**Kaydettikten sonra resmim görünmüyorsa ne yapmalıyım?**  
+Resim yolunun doğru olduğundan ve formatının Excel tarafından desteklendiğinden emin olun.
+
+**Aspose.Cells Java tüm işletim sistemleriyle uyumlu mudur?**  
+Java için Aspose.Cells, Windows, macOS ve Linux dahil olmak üzere Java'nın desteklendiği tüm platformlarda çalışır.
 
 ## Kaynaklar
 - [Aspose Belgeleri](https://reference.aspose.com/cells/java/)

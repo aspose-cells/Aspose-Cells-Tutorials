@@ -166,20 +166,20 @@ Hãy thử triển khai giải pháp này vào một dự án thử nghiệm đ�
 
 ## Phần Câu hỏi thường gặp
 
-1. **ODS là gì?**
-   - ODS (OpenDocument Spreadsheet) là định dạng tệp XML mở được sử dụng bởi các ứng dụng bảng tính, đặc biệt là các ứng dụng dựa trên LibreOffice và OpenOffice.
+**ODS là gì?**  
+ODS (OpenDocument Spreadsheet) là định dạng tệp XML mở được sử dụng bởi các ứng dụng bảng tính, đặc biệt là các ứng dụng dựa trên LibreOffice và OpenOffice.
 
-2. **Làm thế nào để cài đặt Aspose.Cells cho .NET?**
-   - Sử dụng NuGet Package Manager hoặc .NET CLI như được trình bày trong hướng dẫn này.
+**Làm thế nào để cài đặt Aspose.Cells cho .NET?**  
+Sử dụng NuGet Package Manager hoặc .NET CLI như được trình bày trong hướng dẫn này.
 
-3. **Thông số kỹ thuật ODF là gì?**
-   - ODF (Định dạng tài liệu mở) là tiêu chuẩn cho các tệp tài liệu, bao gồm bảng tính, tài liệu văn bản và bản trình bày.
+**Thông số kỹ thuật ODF là gì?**  
+ODF (Định dạng tài liệu mở) là tiêu chuẩn cho các tệp tài liệu, bao gồm bảng tính, tài liệu văn bản và bản trình bày.
 
-4. **Tôi có thể sử dụng Aspose.Cells với các định dạng bảng tính khác không?**
-   - Có, Aspose.Cells hỗ trợ nhiều định dạng như XLSX, CSV, PDF, v.v.
+**Tôi có thể sử dụng Aspose.Cells với các định dạng bảng tính khác không?**  
+Có, Aspose.Cells hỗ trợ nhiều định dạng như XLSX, CSV, PDF, v.v.
 
-5. **Nếu tệp ODS của tôi không lưu đúng cách thì sao?**
-   - Đảm bảo đường dẫn thư mục của bạn là chính xác và bạn có quyền ghi cần thiết. Kiểm tra bất kỳ ngoại lệ nào trong mã của bạn.
+**Nếu tệp ODS của tôi không lưu đúng cách thì sao?**  
+Đảm bảo đường dẫn thư mục của bạn là chính xác và bạn có quyền ghi cần thiết. Kiểm tra bất kỳ ngoại lệ nào trong mã của bạn.
 
 ## Tài nguyên
 

@@ -163,20 +163,21 @@ Dalam panduan ini, kami mengeksplorasi cara mengimplementasikan fungsi penguruta
 Untuk eksplorasi lebih lanjut mengenai kemampuan Aspose.Cells, pertimbangkan untuk mempelajari dokumentasinya yang luas atau bereksperimen dengan fitur tambahan.
 
 ## GYIK szekció
-1. **Apa cara terbaik untuk menangani file Excel yang sangat besar dengan Aspose.Cells untuk Java?**
-   - Pertimbangkan untuk menggunakan API streaming untuk meminimalkan penggunaan memori.
 
-2. **Bisakah saya mengurutkan data dalam lembar kerja yang berbeda dalam buku kerja yang sama?**
-   - Ya, tentukan lembar kerja target saat memanggil `sort` módszer.
+**Apa cara terbaik untuk menangani file Excel yang sangat besar dengan Aspose.Cells untuk Java?**  
+Pertimbangkan untuk menggunakan API streaming untuk meminimalkan penggunaan memori.
 
-3. **Bagaimana cara memecahkan masalah kesalahan penyortiran?**
-   - Pastikan indeks sel dan definisi rentang Anda benar.
+**Bisakah saya mengurutkan data dalam lembar kerja yang berbeda dalam buku kerja yang sama?**  
+Ya, tentukan lembar kerja target saat memanggil `sort` módszer.
 
-4. **Apakah Aspose.Cells kompatibel dengan kerangka kerja atau pustaka Java lainnya?**
-   - Ia terintegrasi dengan baik dengan berbagai alat pembangun Java seperti Maven dan Gradle.
+**Bagaimana cara memecahkan masalah kesalahan penyortiran?**  
+Pastikan indeks sel dan definisi rentang Anda benar.
 
-5. **Milyen licencelési lehetőségek vannak az Aspose.Cells-hez?**
-   - Dapatkan lisensi sementara untuk menjelajahi fitur tanpa batasan, atau beli lisensi permanen untuk penggunaan jangka panjang.
+**Apakah Aspose.Cells kompatibel dengan kerangka kerja atau pustaka Java lainnya?**  
+Ia terintegrasi dengan baik dengan berbagai alat pembangun Java seperti Maven dan Gradle.
+
+**Milyen licencelési lehetőségek vannak az Aspose.Cells-hez?**  
+Dapatkan lisensi sementara untuk menjelajahi fitur tanpa batasan, atau beli lisensi permanen untuk penggunaan jangka panjang.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

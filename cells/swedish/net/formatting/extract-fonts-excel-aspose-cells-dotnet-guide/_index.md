@@ -111,16 +111,21 @@ Du har nu lärt dig hur du extraherar teckensnitt från en Excel-arbetsbok med A
 **Nästa steg**Försök att tillämpa denna kunskap i ett eget projekt för att se fördelarna på nära håll!
 
 ## FAQ-sektion
-1. **Vad är Aspose.Cells för .NET?**
-   - Ett omfattande bibliotek för att manipulera Excel-filer programmatiskt i .NET-applikationer.
-2. **Kan jag använda Aspose.Cells med andra programmeringsspråk?**
-   - Ja, Aspose erbjuder bibliotek för Java, Python och mer. Se deras dokumentation för mer information.
-3. **Vilka är systemkraven för att använda Aspose.Cells?**
-   - Kräver en kompatibel .NET-miljö (Framework eller Core) installerad på din dator.
-4. **Hur kan jag hantera stora Excel-filer effektivt med Aspose.Cells?**
-   - Använd minneseffektiva metoder och kassera objekt när de inte behövs för att optimera prestandan.
-5. **Finns det stöd för att extrahera bilder tillsammans med teckensnitt?**
-   - Ja, Aspose.Cells erbjuder omfattande funktioner för att hantera alla element i arbetsböcker, inklusive bilder.
+
+**Vad är Aspose.Cells för .NET?**  
+Ett omfattande bibliotek för att manipulera Excel-filer programmatiskt i .NET-applikationer.
+
+**Kan jag använda Aspose.Cells med andra programmeringsspråk?**  
+Ja, Aspose erbjuder bibliotek för Java, Python och mer. Se deras dokumentation för mer information.
+
+**Vilka är systemkraven för att använda Aspose.Cells?**  
+Kräver en kompatibel .NET-miljö (Framework eller Core) installerad på din dator.
+
+**Hur kan jag hantera stora Excel-filer effektivt med Aspose.Cells?**  
+Använd minneseffektiva metoder och kassera objekt när de inte behövs för att optimera prestandan.
+
+**Finns det stöd för att extrahera bilder tillsammans med teckensnitt?**  
+Ja, Aspose.Cells erbjuder omfattande funktioner för att hantera alla element i arbetsböcker, inklusive bilder.
 
 ## Resurser
 - [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/)

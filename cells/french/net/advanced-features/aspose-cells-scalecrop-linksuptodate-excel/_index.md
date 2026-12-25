@@ -129,20 +129,20 @@ En suivant ce guide, vous avez appris à utiliser Aspose.Cells .NET pour défini
 
 ## Section FAQ
 
-1. **À quoi sert Aspose.Cells .NET ?**
-   - Il s'agit d'une bibliothèque permettant de gérer et de manipuler des fichiers Excel par programmation, idéale pour automatiser les tâches de reporting.
+**À quoi sert Aspose.Cells .NET ?**  
+Il s'agit d'une bibliothèque permettant de gérer et de manipuler des fichiers Excel par programmation, idéale pour automatiser les tâches de reporting.
 
-2. **Puis-je utiliser Aspose.Cells dans des projets commerciaux ?**
-   - Oui, mais vous devrez acheter ou acquérir une licence appropriée.
+**Puis-je utiliser Aspose.Cells dans des projets commerciaux ?**  
+Oui, mais vous devrez acheter ou acquérir une licence appropriée.
 
-3. **Comment gérer de grands ensembles de données avec Aspose.Cells ?**
-   - Utilisez des techniques efficaces de traitement des données et gérez la mémoire en supprimant les objets lorsqu'ils ne sont plus nécessaires.
+**Comment gérer de grands ensembles de données avec Aspose.Cells ?**  
+Utilisez des techniques efficaces de traitement des données et gérez la mémoire en supprimant les objets lorsqu'ils ne sont plus nécessaires.
 
-4. **Quels sont les problèmes courants lors de la configuration d'Aspose.Cells pour .NET ?**
-   - Les défis courants incluent des chemins d’installation de bibliothèque incorrects ou des erreurs de fichier de licence.
+**Quels sont les problèmes courants lors de la configuration d'Aspose.Cells pour .NET ?**  
+Les défis courants incluent des chemins d’installation de bibliothèque incorrects ou des erreurs de fichier de licence.
 
-5. **Puis-je intégrer Aspose.Cells avec d’autres langages de programmation ?**
-   - Bien qu'il soit principalement utilisé dans .NET, il peut être intégré à l'aide de services d'interopérabilité avec d'autres environnements prenant en charge les objets COM.
+**Puis-je intégrer Aspose.Cells avec d’autres langages de programmation ?**  
+Bien qu'il soit principalement utilisé dans .NET, il peut être intégré à l'aide de services d'interopérabilité avec d'autres environnements prenant en charge les objets COM.
 
 ## Ressources
 

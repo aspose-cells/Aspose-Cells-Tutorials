@@ -193,20 +193,20 @@ Bereit, es auszuprobieren? Beginnen Sie noch heute mit der Implementierung diese
 
 ## FAQ-Bereich
 
-1. **Wie gehe ich mit nicht unterstützten OLE-Objektformaten um?**
-   - Für unbekannte oder nicht unterstützte Formate verwenden Sie die `FileFormatType.Unknown` Fall und implementieren Sie bei Bedarf benutzerdefinierte Logik.
+**Wie gehe ich mit nicht unterstützten OLE-Objektformaten um?**  
+Für unbekannte oder nicht unterstützte Formate verwenden Sie die `FileFormatType.Unknown` Fall und implementieren Sie bei Bedarf benutzerdefinierte Logik.
 
-2. **Kann Aspose.Cells große Excel-Dateien effizient verarbeiten?**
-   - Ja, es ist auf Leistung optimiert. Erwägen Sie die Stapelverarbeitung für sehr große Datensätze, um die Effizienz aufrechtzuerhalten.
+**Kann Aspose.Cells große Excel-Dateien effizient verarbeiten?**  
+Ja, es ist auf Leistung optimiert. Erwägen Sie die Stapelverarbeitung für sehr große Datensätze, um die Effizienz aufrechtzuerhalten.
 
-3. **Was ist, wenn mein extrahiertes Dateiformat falsch ist?**
-   - Überprüfen Sie noch einmal die `FileFormatType` in Ihrer Switch-Anweisung und stellen Sie die korrekte Zuordnung der Formate sicher.
+**Was ist, wenn mein extrahiertes Dateiformat falsch ist?**  
+Überprüfen Sie noch einmal die `FileFormatType` in Ihrer Switch-Anweisung und stellen Sie die korrekte Zuordnung der Formate sicher.
 
-4. **Ist die Nutzung von Aspose.Cells .NET kostenlos?**
-   - Sie können mit einer 30-tägigen kostenlosen Testversion beginnen und Lizenzen für eine erweiterte Nutzung erwerben.
+**Ist die Nutzung von Aspose.Cells .NET kostenlos?**  
+Sie können mit einer 30-tägigen kostenlosen Testversion beginnen und Lizenzen für eine erweiterte Nutzung erwerben.
 
-5. **Wie integriere ich extrahierte OLE-Objekte in andere Systeme?**
-   - Verwenden Sie standardmäßige Datei-E/A-Vorgänge oder Integrationstools, um Dateien auf das gewünschte System zu verschieben.
+**Wie integriere ich extrahierte OLE-Objekte in andere Systeme?**  
+Verwenden Sie standardmäßige Datei-E/A-Vorgänge oder Integrationstools, um Dateien auf das gewünschte System zu verschieben.
 
 ## Ressourcen
 - **Dokumentation:** [Aspose.Cells .NET-Dokumentation](https://reference.aspose.com/cells/net/)

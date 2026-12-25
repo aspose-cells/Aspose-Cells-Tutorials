@@ -144,20 +144,21 @@ Most már megtanultad, hogyan hozhatsz létre és menthetsz el egy kimutatástá
 Következő lépések? Próbáld meg integrálni az Aspose.Cells-t más rendszerekkel, vagy fedezd fel a könyvtár további funkcióit. Jó kódolást!
 
 ## GYIK szekció (H2)
-1. **Hogyan integrálhatom az Aspose.Cells-t egy webalkalmazással?**
-   - Használd az Aspose.Cells függvényt a szerveroldali kódban pivot táblák létrehozásához, majd ODS fájlként szolgáltasd azokat.
 
-2. **Módosíthatom a meglévő pivot táblákat az Aspose.Cells segítségével?**
-   - Igen, a meglévő kimutatástáblázatok a PivotTableCollection-ön keresztül hivatkozva érhetők el és szerkeszthetők.
+**Hogyan integrálhatom az Aspose.Cells-t egy webalkalmazással?**  
+Használd az Aspose.Cells függvényt a szerveroldali kódban pivot táblák létrehozásához, majd ODS fájlként szolgáltasd azokat.
 
-3. **Milyen gyakori problémák merülhetnek fel ODS fájlok mentésekor?**
-   - Győződjön meg arról, hogy a kimeneti útvonal helyes és elérhető; ellenőrizze, hogy van-e elegendő lemezterület.
+**Módosíthatom a meglévő pivot táblákat az Aspose.Cells segítségével?**  
+Igen, a meglévő kimutatástáblázatok a PivotTableCollection-ön keresztül hivatkozva érhetők el és szerkeszthetők.
 
-4. **Lehetséges stílusokat vagy formázást alkalmazni az Aspose.Cells-ben?**
-   - Természetesen testreszabhatod a cellastílusokat, betűtípusokat, szegélyeket és egyebeket.
+**Milyen gyakori problémák merülhetnek fel ODS fájlok mentésekor?**  
+Győződjön meg arról, hogy a kimeneti útvonal helyes és elérhető; ellenőrizze, hogy van-e elegendő lemezterület.
 
-5. **Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells segítségével?**
-   - Optimalizálja a teljesítményt az adatok darabokban történő feldolgozásával és hatékony memóriakezelési gyakorlatok kihasználásával.
+**Lehetséges stílusokat vagy formázást alkalmazni az Aspose.Cells-ben?**  
+Természetesen testreszabhatod a cellastílusokat, betűtípusokat, szegélyeket és egyebeket.
+
+**Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells segítségével?**  
+Optimalizálja a teljesítményt az adatok darabokban történő feldolgozásával és hatékony memóriakezelési gyakorlatok kihasználásával.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

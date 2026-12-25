@@ -144,22 +144,20 @@ You can add more series by calling `chart.getNSeries().add("C2:C6", true)` and c
 ### Where can I find more resources and examples for Aspose.Cells for Java?
 Explore the full documentation at the Aspose.Cells Java API reference: [Aspose.Cells Java API reference](https://reference.aspose.com/cells/java/).
 
-## FAQ
+### How do I set the chart data range for a financial waterfall chart?
+Use the `add` method on the chart’s series, passing the cell range that contains your values, e.g., `"B2:B6"`.
 
-**Q: How do I set the chart data range for a financial waterfall chart?**  
-A: Use the `add` method on the chart’s series, passing the cell range that contains your values, e.g., `"B2:B6"`.
+### Can I export the workbook to PDF instead of XLSX?
+Yes, call `workbook.save("WaterfallChart.pdf", SaveFormat.PDF);` to generate a PDF version.
 
-**Q: Can I export the workbook to PDF instead of XLSX?**  
-A: Yes, call `workbook.save("WaterfallChart.pdf", SaveFormat.PDF);` to generate a PDF version.
+### What if I need to create a waterfall chart with more categories?
+Extend the data range in both the values column and the category column, then update the `add` and `setCategoryData` calls accordingly.
 
-**Q: What if I need to create a waterfall chart with more categories?**  
-A: Extend the data range in both the values column and the category column, then update the `add` and `setCategoryData` calls accordingly.
+### Is there a way to automatically format positive and negative bars?
+Iterate through the `Series` collection and set the `FillFormat` color based on each value’s sign; Aspose.Cells lets you apply conditional formatting programmatically.
 
-**Q: Is there a way to automatically format positive and negative bars?**  
-A: Iterate through the `Series` collection and set the `FillFormat` color based on each value’s sign; Aspose.Cells lets you apply conditional formatting programmatically.
-
-**Q: Does Aspose.Cells support dynamic data updates for charts?**  
-A: Yes. After modifying cell values, simply re‑save the workbook—the chart will reflect the new data automatically.
+### Does Aspose.Cells support dynamic data updates for charts?
+Yes. After modifying cell values, simply re‑save the workbook—the chart will reflect the new data automatically.
 
 ---
 

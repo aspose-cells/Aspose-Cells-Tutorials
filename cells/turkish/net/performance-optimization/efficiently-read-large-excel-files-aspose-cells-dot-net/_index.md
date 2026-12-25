@@ -124,16 +124,21 @@ Bu kılavuzu takip ederek, Aspose.Cells kullanarak .NET uygulamalarınızda büy
 Bu çözümü projelerinize uygulamaktan çekinmeyin ve Aspose.Cells'in tüm potansiyelini keşfedin!
 
 ## SSS Bölümü
-1. **Aspose.Cells çok büyük Excel dosyalarını nasıl işler?**
-   - Sistem kaynaklarını aşırı yüklemeden verileri verimli bir şekilde yüklemek için optimize edilmiş bellek ayarlarını kullanır.
-2. **Büyük Excel dosyalarını okurken karşılaşılan yaygın sorunlar nelerdir?**
-   - Sorunlar arasında yavaş işlem süreleri veya yetersiz bellek yönetimi nedeniyle uygulama çökmeleri yer alabilir.
-3. **Aspose.Cells'i ticari bir projede kullanabilir miyim?**
-   - Evet, Aspose'un web sitesinden uygun lisansı satın aldıktan sonra.
-4. **Aspose.Cells kullanırken nesneleri manuel olarak atmak gerekli midir?**
-   - Aramak iyi bir uygulamadır `Dispose()` Hafızayı etkili bir şekilde yönetmek için nesneler üzerinde.
-5. **Büyük Excel dosyalarıyla çalışırken performansı nasıl daha fazla artırabilirim?**
-   - Yalnızca gerekli verileri yüklemeyi düşünün ve verimliliği artırmak için Aspose.Cells'in en son sürümünü kullanın.
+
+**Aspose.Cells çok büyük Excel dosyalarını nasıl işler?**  
+Sistem kaynaklarını aşırı yüklemeden verileri verimli bir şekilde yüklemek için optimize edilmiş bellek ayarlarını kullanır.
+
+**Büyük Excel dosyalarını okurken karşılaşılan yaygın sorunlar nelerdir?**  
+Sorunlar arasında yavaş işlem süreleri veya yetersiz bellek yönetimi nedeniyle uygulama çökmeleri yer alabilir.
+
+**Aspose.Cells'i ticari bir projede kullanabilir miyim?**  
+Evet, Aspose'un web sitesinden uygun lisansı satın aldıktan sonra.
+
+**Aspose.Cells kullanırken nesneleri manuel olarak atmak gerekli midir?**  
+Aramak iyi bir uygulamadır `Dispose()` Hafızayı etkili bir şekilde yönetmek için nesneler üzerinde.
+
+**Büyük Excel dosyalarıyla çalışırken performansı nasıl daha fazla artırabilirim?**  
+Yalnızca gerekli verileri yüklemeyi düşünün ve verimliliği artırmak için Aspose.Cells'in en son sürümünü kullanın.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Cells .NET Belgeleri](https://reference.aspose.com/cells/net/)

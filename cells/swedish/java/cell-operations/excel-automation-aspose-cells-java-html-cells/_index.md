@@ -167,23 +167,6 @@ workbook.save(outDir + "/DisplayBullets_out.xlsx");
 - **HTML renderas inte** – Säkerställ att HTML är välformad och använder stödda CSS‑egenskaper; Aspose.Cells stödjer inte alla CSS‑regler.  
 - **Punkter visas inte** – Wingdings‑teckensnittet måste finnas på den maskin där Excel‑filen öppnas.
 
-## FAQ‑sektion
-
-1. **Hur hanterar jag stora dataset med Aspose.Cells för Java?**  
-   - Använd batch‑bearbetning och minnesoptimeringstekniker för att effektivt hantera stora arbetsböcker.
-
-2. **Kan jag anpassa teckensnittsstilar i HTML‑celler utöver det som visas här?**  
-   - Ja, `setHtmlString` stödjer ett brett spektrum av CSS‑stilalternativ för rik textformatering.
-
-3. **Vad händer om min arbetsbok misslyckas att sparas på grund av behörighetsproblem?**  
-   - Säkerställ att ditt program har skrivbehörighet för den angivna mål‑katalogen.
-
-4. **Hur kan jag konvertera Excel‑filer mellan olika format med Aspose.Cells?**  
-   - Använd `save`‑metoden med önskad filändelse (t.ex. `.csv`, `.pdf`) eller format‑specifika sparalternativ.
-
-5. **Finns stöd för skriptspråk annat än Java med Aspose.Cells?**  
-   - Ja, Aspose.Cells finns för .NET, Python och andra plattformar.
-
 ## Vanliga frågor
 
 **Q: Hur bäddar jag **embed html in excel** celler utan att använda Wingdings för punkter?**  
@@ -197,6 +180,21 @@ A: Ja—använd `Cell.setValue`‑metoden med Unicode‑punkter eller applicera 
 
 **Q: Fungerar detta tillvägagångssätt med **generate excel file java** på molnplattformar?**  
 A: Absolut. Biblioteket är ren Java och fungerar i alla miljöer där JRE finns tillgängligt, inklusive AWS Lambda, Azure Functions och Google Cloud Run.
+
+**Q: Hur hanterar jag stora dataset med Aspose.Cells för Java?**  
+Använd batch‑bearbetning och minnesoptimeringstekniker för att effektivt hantera stora arbetsböcker.
+
+**Q: Kan jag anpassa teckensnittsstilar i HTML‑celler utöver det som visas här?**  
+Ja, `setHtmlString` stödjer ett brett spektrum av CSS‑stilalternativ för rik textformatering.
+
+**Q: Vad händer om min arbetsbok misslyckas att sparas på grund av behörighetsproblem?**  
+Säkerställ att ditt program har skrivbehörighet för den angivna mål‑katalogen.
+
+**Q: Hur kan jag konvertera Excel‑filer mellan olika format med Aspose.Cells?**  
+Använd `save`‑metoden med önskad filändelse (t.ex. `.csv`, `.pdf`) eller format‑specifika sparalternativ.
+
+**Q: Finns stöd för skriptspråk annat än Java med Aspose.Cells?**  
+Ja, Aspose.Cells finns för .NET, Python och andra plattformar.
 
 ## Resurser
 

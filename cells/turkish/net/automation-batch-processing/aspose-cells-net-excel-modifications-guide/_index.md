@@ -115,16 +115,21 @@ Bu kılavuzda, Aspose.Cells for .NET'in Excel dosyalarını etkili bir şekilde 
 Excel görevlerinizi otomatikleştirmeye başlamaya hazır mısınız? Bugün Aspose.Cells for .NET dünyasına dalın ve elektronik tabloları işleme şeklinizde devrim yaratın!
 
 ## SSS Bölümü
-1. **Aspose.Cells for .NET nedir?**
-   - Geliştiricilerin Excel dosyalarını programlı bir şekilde oluşturmalarına, düzenlemelerine ve dönüştürmelerine olanak tanıyan güçlü bir kütüphane.
-2. **Lisans olmadan Aspose.Cells'i kullanabilir miyim?**
-   - Evet, ancak sınırlamalarla. Sınırsız kullanım için geçici veya tam lisans edinmeyi düşünün.
-3. **Birden fazla sütunu aynı anda eklemek mümkün mü?**
-   - Evet, sütun sayısını ve konumlarını kullanarak belirtebilirsiniz. `Cells.InsertColumn`.
-4. **Büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**
-   - İşiniz bittiğinde nesneleri elden çıkararak ve verileri yönetilebilir parçalar halinde işleyerek kaynak yönetimini optimize edin.
-5. **Aspose.Cells for .NET'in gelişmiş özellikleri nelerdir?**
-   - Temel değişikliklerin yanı sıra grafik oluşturma, pivot tablolar ve koşullu biçimlendirme gibi özellikleri de destekliyor.
+
+**Aspose.Cells for .NET nedir?**  
+Geliştiricilerin Excel dosyalarını programlı bir şekilde oluşturmalarına, düzenlemelerine ve dönüştürmelerine olanak tanıyan güçlü bir kütüphane.
+
+**Lisans olmadan Aspose.Cells'i kullanabilir miyim?**  
+Evet, ancak sınırlamalarla. Sınırsız kullanım için geçici veya tam lisans edinmeyi düşünün.
+
+**Birden fazla sütunu aynı anda eklemek mümkün mü?**  
+Evet, sütun sayısını ve konumlarını kullanarak belirtebilirsiniz. `Cells.InsertColumn`.
+
+**Büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**  
+İşiniz bittiğinde nesneleri elden çıkararak ve verileri yönetilebilir parçalar halinde işleyerek kaynak yönetimini optimize edin.
+
+**Aspose.Cells for .NET'in gelişmiş özellikleri nelerdir?**  
+Temel değişikliklerin yanı sıra grafik oluşturma, pivot tablolar ve koşullu biçimlendirme gibi özellikleri de destekliyor.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/cells/net/)

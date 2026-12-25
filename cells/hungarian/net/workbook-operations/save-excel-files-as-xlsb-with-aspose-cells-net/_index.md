@@ -116,16 +116,21 @@ Ez az útmutató végigvezetett az Aspose.Cells for .NET használatán, amellyel
 Próbáld ki ezeket a technikákat még ma, és fejleszd az Excel-fájlok .NET-ben történő kezelését!
 
 ## GYIK szekció
-1. **Mi az XLSB formátum?**
-   - Az XLSB, vagyis az Excel bináris munkafüzet egy bináris formátum, amelyet az Excel 2007-tel vezettek be a fájlméret csökkentése és a teljesítmény javítása érdekében.
-2. **Menthetek munkalapokat egyenként XLSB formátumban?**
-   - Igen, az egyes munkalapokat úgy mentheti, hogy minden egyes munkalaphoz külön munkafüzet-példányt hoz létre az XLSB formátumban történő mentés előtt.
-3. **Ingyenesen használható az Aspose.Cells?**
-   - Létezik próbaverzió, de a teljes funkcionalitás eléréséhez és a kereskedelmi célú felhasználáshoz licenc szükséges.
-4. **Miben különbözik az XLSB a hagyományos XLSX formátumtól?**
-   - Az XLSB fájlok jellemzően kisebbek és gyorsabban töltődnek be, mint az XLSX fájlok bináris jellegük miatt.
-5. **Milyen gyakori problémák merülhetnek fel XLSB formátumban mentéskor?**
-   - Győződjön meg róla, hogy az adatai kompatibilisek az Excel specifikációival, különösen a képletek és makrók tekintetében, amelyek XLSB formátumban nem feltétlenül működnek azonosan.
+
+**Mi az XLSB formátum?**  
+Az XLSB, vagyis az Excel bináris munkafüzet egy bináris formátum, amelyet az Excel 2007-tel vezettek be a fájlméret csökkentése és a teljesítmény javítása érdekében.
+
+**Menthetek munkalapokat egyenként XLSB formátumban?**  
+Igen, az egyes munkalapokat úgy mentheti, hogy minden egyes munkalaphoz külön munkafüzet-példányt hoz létre az XLSB formátumban történő mentés előtt.
+
+**Ingyenesen használható az Aspose.Cells?**  
+Létezik próbaverzió, de a teljes funkcionalitás eléréséhez és a kereskedelmi célú felhasználáshoz licenc szükséges.
+
+**Miben különbözik az XLSB a hagyományos XLSX formátumtól?**  
+Az XLSB fájlok jellemzően kisebbek és gyorsabban töltődnek be, mint az XLSX fájlok bináris jellegük miatt.
+
+**Milyen gyakori problémák merülhetnek fel XLSB formátumban mentéskor?**  
+Győződjön meg róla, hogy az adatai kompatibilisek az Excel specifikációival, különösen a képletek és makrók tekintetében, amelyek XLSB formátumban nem feltétlenül működnek azonosan.
 
 ## Erőforrás
 További információ az Aspose.Cells for .NET-ről:

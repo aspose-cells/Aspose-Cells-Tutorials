@@ -172,16 +172,20 @@ Você domina o uso de marcadores inteligentes com uma fonte de dados personaliza
 
 ## Seção de perguntas frequentes
 
-1. **Como soluciono erros de marcadores inteligentes?**
-   - Verifique se há erros de digitação nos nomes dos marcadores e certifique-se de que todos os campos de dados estejam mapeados corretamente.
-2. **Posso usar outras fontes de dados com marcadores inteligentes?**
-   - Sim, adapte essa abordagem para trabalhar com matrizes, bancos de dados ou APIs da web.
-3. **Existe um limite para o número de marcadores inteligentes por planilha?**
-   - Os limites práticos dependem dos recursos do sistema; o Aspose.Cells manipula grandes conjuntos de dados com eficiência.
-4. **se eu precisar gerar relatórios em formato PDF em vez de Excel?**
-   - O Aspose.Cells suporta salvar documentos em vários formatos, incluindo PDF. Consulte a documentação para opções de conversão.
-5. **Como posso melhorar ainda mais a personalização de relatórios com o Aspose.Cells?**
-   - Explore recursos como formatação condicional, fórmulas e integração de gráficos para enriquecer seus relatórios.
+**Como soluciono erros de marcadores inteligentes?**  
+Verifique se há erros de digitação nos nomes dos marcadores e certifique-se de que todos os campos de dados estejam mapeados corretamente.
+
+**Posso usar outras fontes de dados com marcadores inteligentes?**  
+Sim, adapte essa abordagem para trabalhar com matrizes, bancos de dados ou APIs da web.
+
+**Existe um limite para o número de marcadores inteligentes por planilha?**  
+Os limites práticos dependem dos recursos do sistema; o Aspose.Cells manipula grandes conjuntos de dados com eficiência.
+
+**se eu precisar gerar relatórios em formato PDF em vez de Excel?**  
+O Aspose.Cells suporta salvar documentos em vários formatos, incluindo PDF. Consulte a documentação para opções de conversão.
+
+**Como posso melhorar ainda mais a personalização de relatórios com o Aspose.Cells?**  
+Explore recursos como formatação condicional, fórmulas e integração de gráficos para enriquecer seus relatórios.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/cells/net/)

@@ -179,20 +179,20 @@ Prochaines étapes :
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Cells ?**  
-   Aspose.Cells est une bibliothèque qui permet aux développeurs de créer, manipuler et convertir des fichiers Excel par programmation dans des applications .NET.
+**Qu'est-ce qu'Aspose.Cells ?**  
+Aspose.Cells est une bibliothèque qui permet aux développeurs de créer, manipuler et convertir des fichiers Excel par programmation dans des applications .NET.
 
-2. **Comment appliquer des filtres personnalisés à un classeur entier ?**  
-   Utilisez le `LoadOptions` classe avec votre définition `CustomLoadFilter`.
+**Comment appliquer des filtres personnalisés à un classeur entier ?**  
+Utilisez le `LoadOptions` classe avec votre définition `CustomLoadFilter`.
 
-3. **Puis-je exclure d’autres composants comme la validation des données du chargement ?**  
-   Oui, en ajustant `LoadDataFilterOptions` dans votre logique de filtre personnalisée.
+**Puis-je exclure d’autres composants comme la validation des données du chargement ?**  
+Oui, en ajustant `LoadDataFilterOptions` dans votre logique de filtre personnalisée.
 
-4. **Quels sont les problèmes courants lors du rendu de feuilles Excel sous forme d’images ?**  
-   Assurez-vous que les répertoires existent et gérez toutes les exceptions pendant le processus de rendu pour résoudre les problèmes efficacement.
+**Quels sont les problèmes courants lors du rendu de feuilles Excel sous forme d’images ?**  
+Assurez-vous que les répertoires existent et gérez toutes les exceptions pendant le processus de rendu pour résoudre les problèmes efficacement.
 
-5. **Comment puis-je optimiser davantage le temps de chargement du classeur ?**  
-   Utilisez des filtres de charge personnalisés de manière stratégique et gérez les ressources mémoire avec diligence.
+**Comment puis-je optimiser davantage le temps de chargement du classeur ?**  
+Utilisez des filtres de charge personnalisés de manière stratégique et gérez les ressources mémoire avec diligence.
 
 ## Ressources
 

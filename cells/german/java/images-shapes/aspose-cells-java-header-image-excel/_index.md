@@ -138,16 +138,21 @@ In dieser Anleitung haben Sie gelernt, wie Sie Ihre Excel-Arbeitsmappen mit Aspo
 **Nächste Schritte:** Experimentieren Sie mit verschiedenen Seitenaufbauten oder integrieren Sie diese Funktionalität in größere Projekte, um ein umfassendes Verständnis zu erlangen.
 
 ## FAQ-Bereich
-1. **Was ist der Zweck der Verwendung von „&G“ in Kopfzeilen?**
-   - Es wird verwendet, um Bilder in Excel-Kopfzeilen einzufügen und so die Dokumentästhetik zu verbessern.
-2. **Wie stelle ich sicher, dass meine Arbeitsmappe korrekt gespeichert wird?**
-   - Überprüfen Sie den Ausgabeverzeichnispfad und die Berechtigungen. Speichern Sie Dateien mit von Aspose.Cells unterstützten Erweiterungen (z. B. `.xls`, `.xlsx`).
-3. **Kann ich diesen Code für große Datensätze in Excel verwenden?**
-   - Ja, aber denken Sie daran, Bilder zu optimieren und die Speichernutzung zu verwalten, um die Leistung aufrechtzuerhalten.
-4. **Was ist, wenn mein Bild nach dem Speichern nicht angezeigt wird?**
-   - Stellen Sie sicher, dass der Bildpfad korrekt ist und dass das Format von Excel unterstützt wird.
-5. **Ist Aspose.Cells Java mit allen Betriebssystemen kompatibel?**
-   - Aspose.Cells für Java läuft auf jeder Plattform, die Java unterstützt, einschließlich Windows, macOS und Linux.
+
+**Was ist der Zweck der Verwendung von „&G“ in Kopfzeilen?**  
+Es wird verwendet, um Bilder in Excel-Kopfzeilen einzufügen und so die Dokumentästhetik zu verbessern.
+
+**Wie stelle ich sicher, dass meine Arbeitsmappe korrekt gespeichert wird?**  
+Überprüfen Sie den Ausgabeverzeichnispfad und die Berechtigungen. Speichern Sie Dateien mit von Aspose.Cells unterstützten Erweiterungen (z. B. `.xls`, `.xlsx`).
+
+**Kann ich diesen Code für große Datensätze in Excel verwenden?**  
+Ja, aber denken Sie daran, Bilder zu optimieren und die Speichernutzung zu verwalten, um die Leistung aufrechtzuerhalten.
+
+**Was ist, wenn mein Bild nach dem Speichern nicht angezeigt wird?**  
+Stellen Sie sicher, dass der Bildpfad korrekt ist und dass das Format von Excel unterstützt wird.
+
+**Ist Aspose.Cells Java mit allen Betriebssystemen kompatibel?**  
+Aspose.Cells für Java läuft auf jeder Plattform, die Java unterstützt, einschließlich Windows, macOS und Linux.
 
 ## Ressourcen
 - [Aspose-Dokumentation](https://reference.aspose.com/cells/java/)

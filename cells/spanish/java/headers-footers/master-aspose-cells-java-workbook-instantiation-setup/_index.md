@@ -180,16 +180,21 @@ En este tutorial, aprendiste a crear una instancia de un nuevo libro de Excel y 
 Para mejorar aún más sus habilidades, considere explorar características adicionales de la biblioteca Aspose.Cells, como el cálculo de fórmulas o la creación de gráficos.
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.Cells?**
-   - Una robusta biblioteca Java para la manipulación avanzada de hojas de cálculo, diseñada para trabajar con archivos Excel mediante programación.
-2. **¿Cómo manejo conjuntos de datos grandes en Aspose.Cells?**
-   - Utilice las técnicas de optimización de memoria y almacenamiento en caché de hojas de trabajo proporcionadas por la biblioteca para lograr un rendimiento óptimo.
-3. **¿Puedo modificar archivos Excel existentes usando Aspose.Cells para Java?**
-   - Sí, abre y edita libros de trabajo existentes, lo que lo hace versátil para tareas de creación y modificación.
-4. **¿Qué pasa si encuentro limitaciones de evaluación en Aspose.Cells?**
-   - Solicite una licencia temporal para explorar todas las funciones sin restricciones durante la fase de prueba.
-5. **¿Dónde puedo encontrar más documentación sobre Aspose.Cells para Java?**
-   - Visita [Documentación de Aspose.Cells](https://reference.aspose.com/cells/java/) para guías completas y ejemplos.
+
+**¿Qué es Aspose.Cells?**  
+Una robusta biblioteca Java para la manipulación avanzada de hojas de cálculo, diseñada para trabajar con archivos Excel mediante programación.
+
+**¿Cómo manejo conjuntos de datos grandes en Aspose.Cells?**  
+Utilice las técnicas de optimización de memoria y almacenamiento en caché de hojas de trabajo proporcionadas por la biblioteca para lograr un rendimiento óptimo.
+
+**¿Puedo modificar archivos Excel existentes usando Aspose.Cells para Java?**  
+Sí, abre y edita libros de trabajo existentes, lo que lo hace versátil para tareas de creación y modificación.
+
+**¿Qué pasa si encuentro limitaciones de evaluación en Aspose.Cells?**  
+Solicite una licencia temporal para explorar todas las funciones sin restricciones durante la fase de prueba.
+
+**¿Dónde puedo encontrar más documentación sobre Aspose.Cells para Java?**  
+Visita [Documentación de Aspose.Cells](https://reference.aspose.com/cells/java/) para guías completas y ejemplos.
 
 ## Recursos
 - **Documentación:** Explora guías detalladas en [Documentación de Aspose.Cells](https://reference.aspose.com/cells/java/).

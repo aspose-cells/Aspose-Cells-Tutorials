@@ -139,20 +139,21 @@ Bạn đã học cách tận dụng Aspose.Cells cho .NET để chuyển đổi 
 Sẵn sàng bắt đầu chưa? Thực hiện các bước này và xem chúng có thể hợp lý hóa tác vụ trình bày dữ liệu của bạn như thế nào!
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Cells for .NET được sử dụng để làm gì?**
-   - Đây là thư viện mạnh mẽ để quản lý các tệp Excel theo chương trình, cho phép bạn thực hiện các thao tác phức tạp như hiển thị trang tính dưới dạng hình ảnh.
 
-2. **Làm thế nào để tôi có được giấy phép tạm thời cho Aspose.Cells?**
-   - Bạn có thể yêu cầu một [giấy phép tạm thời](https://purchase.aspose.com/temporary-license/) để mở khóa đầy đủ tính năng cho mục đích dùng thử.
+**Aspose.Cells for .NET được sử dụng để làm gì?**  
+Đây là thư viện mạnh mẽ để quản lý các tệp Excel theo chương trình, cho phép bạn thực hiện các thao tác phức tạp như hiển thị trang tính dưới dạng hình ảnh.
 
-3. **Tôi có thể hiển thị các trang cụ thể của tệp Excel thành hình ảnh không?**
-   - Có, bằng cách thiết lập `PageIndex` Và `PageCount` trong `ImageOrPrintOptions`.
+**Làm thế nào để tôi có được giấy phép tạm thời cho Aspose.Cells?**  
+Bạn có thể yêu cầu một [giấy phép tạm thời](https://purchase.aspose.com/temporary-license/) để mở khóa đầy đủ tính năng cho mục đích dùng thử.
 
-4. **Định dạng hình ảnh nào được hỗ trợ để kết xuất?**
-   - Aspose.Cells hỗ trợ nhiều định dạng như PNG, JPEG, BMP, v.v.
+**Tôi có thể hiển thị các trang cụ thể của tệp Excel thành hình ảnh không?**  
+Có, bằng cách thiết lập `PageIndex` Và `PageCount` trong `ImageOrPrintOptions`.
 
-5. **Làm thế nào để đảm bảo hiệu suất tối ưu khi sử dụng Aspose.Cells?**
-   - Quản lý bộ nhớ bằng cách sắp xếp các đối tượng và xử lý các tệp lớn thành các phần có thể quản lý được.
+**Định dạng hình ảnh nào được hỗ trợ để kết xuất?**  
+Aspose.Cells hỗ trợ nhiều định dạng như PNG, JPEG, BMP, v.v.
+
+**Làm thế nào để đảm bảo hiệu suất tối ưu khi sử dụng Aspose.Cells?**  
+Quản lý bộ nhớ bằng cách sắp xếp các đối tượng và xử lý các tệp lớn thành các phần có thể quản lý được.
 
 ### Tài nguyên
 - [Tài liệu Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

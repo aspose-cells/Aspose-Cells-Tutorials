@@ -123,16 +123,20 @@ Explore outras funcionalidades do Aspose.Cells analisando sua documentação abr
 
 ## Seção de perguntas frequentes
 
-1. **Qual é a diferença entre as instruções Dispose e 'using'?**
-   - `Dispose` libera recursos manualmente, enquanto 'using' lida com o descarte automaticamente quando o escopo termina.
-2. **Posso usar o Aspose.Cells sem uma licença?**
-   - Sim, mas com limitações. Considere obter uma avaliação gratuita ou uma licença temporária para acesso total.
-3. **Como o gerenciamento de recursos afeta o desempenho?**
-   - O gerenciamento adequado evita vazamentos de memória, garantindo que os aplicativos sejam executados de forma eficiente e tranquila.
-4. **Quais são os problemas comuns ao gerenciar recursos no Aspose.Cells?**
-   - Esquecer de descartar objetos manualmente pode levar a vazamentos de memória; usar instruções 'using' atenua esse risco.
-5. **Onde posso encontrar mais exemplos de uso do Aspose.Cells?**
-   - A documentação oficial e os repositórios do GitHub fornecem vários exemplos de código e casos de uso.
+**Qual é a diferença entre as instruções Dispose e 'using'?**  
+`Dispose` libera recursos manualmente, enquanto 'using' lida com o descarte automaticamente quando o escopo termina.
+
+**Posso usar o Aspose.Cells sem uma licença?**  
+Sim, mas com limitações. Considere obter uma avaliação gratuita ou uma licença temporária para acesso total.
+
+**Como o gerenciamento de recursos afeta o desempenho?**  
+O gerenciamento adequado evita vazamentos de memória, garantindo que os aplicativos sejam executados de forma eficiente e tranquila.
+
+**Quais são os problemas comuns ao gerenciar recursos no Aspose.Cells?**  
+Esquecer de descartar objetos manualmente pode levar a vazamentos de memória; usar instruções 'using' atenua esse risco.
+
+**Onde posso encontrar mais exemplos de uso do Aspose.Cells?**  
+A documentação oficial e os repositórios do GitHub fornecem vários exemplos de código e casos de uso.
 
 ## Recursos
 - [Documentação do Aspose.Cells](https://reference.aspose.com/cells/net/)

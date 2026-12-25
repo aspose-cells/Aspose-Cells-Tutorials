@@ -169,16 +169,21 @@ b.Save(outputFilePath);
 准备好将 HTML 文件转换为 Excel 工作簿了吗？前往 [Aspose的网站](https://purchase.aspose.com/buy) 并获得临时许可证，立即试用 Aspose.Cells！
 
 ## 常见问题解答部分
-1. **什么是 Aspose.Cells for .NET？**  
-   一个强大的库，允许您在 .NET 应用程序中创建、修改和转换 Excel 文件。
-2. **除了 HTML 之外，我还可以将其与其他数据格式一起使用吗？**  
-   是的，Aspose.Cells 支持多种文件格式，包括 CSV、PDF、JSON 等。
-3. **使用 Aspose.Cells for .NET 是否需要付费？**  
-   虽然可以免费试用，但长期使用需要购买许可证。
-4. **如何处理大型 HTML 文件？**  
-   优化您的代码以有效地管理内存，并在必要时考虑分块处理文件。
-5. **我可以自定义如何从 HTML 文件加载数据吗？**  
-   是的，通过使用 `HtmlLoadOptions`，您可以根据自己的需要定制加载过程。
+
+**什么是 Aspose.Cells for .NET？**  
+一个强大的库，允许您在 .NET 应用程序中创建、修改和转换 Excel 文件。
+
+**除了 HTML 之外，我还可以将其与其他数据格式一起使用吗？**  
+是的，Aspose.Cells 支持多种文件格式，包括 CSV、PDF、JSON 等。
+
+**使用 Aspose.Cells for .NET 是否需要付费？**  
+虽然可以免费试用，但长期使用需要购买许可证。
+
+**如何处理大型 HTML 文件？**  
+优化您的代码以有效地管理内存，并在必要时考虑分块处理文件。
+
+**我可以自定义如何从 HTML 文件加载数据吗？**  
+是的，通过使用 `HtmlLoadOptions`，您可以根据自己的需要定制加载过程。
 
 ## 资源
 - [Aspose.Cells .NET文档](https://reference.aspose.com/cells/net/)

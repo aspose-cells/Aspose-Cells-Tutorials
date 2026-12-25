@@ -122,16 +122,22 @@ L'adhésion aux meilleures pratiques de gestion de la mémoire Java garantit le 
 Dans ce tutoriel, vous avez appris à utiliser Aspose.Cells pour Java pour sélectionner des plages de cellules spécifiques dans une feuille de calcul Excel. En suivant ces étapes, vous pouvez automatiser les tâches de feuille de calcul et les intégrer efficacement à des systèmes plus vastes.
 Pour approfondir votre exploration, essayez de manipuler différents types de données ou d'intégrer votre solution à d'autres applications. Si vous avez des questions, consultez les ressources ci-dessous.
 ## Section FAQ
-1. **Comment installer Aspose.Cells pour Java dans Eclipse ?**
-   - Ajoutez la dépendance Maven à votre `pom.xml`, et Eclipse s'occupera du reste.
-2. **Que signifie le `selectRange` méthode faire ?**
-   - Il sélectionne une plage de cellules spécifiée, permettant des opérations ou un formatage.
-3. **Puis-je utiliser Aspose.Cells sans acheter de licence ?**
-   - Oui, mais avec des limitations. Envisagez d'obtenir une licence temporaire pour bénéficier de fonctionnalités étendues.
-4. **Comment puis-je optimiser les performances lorsque je travaille avec des fichiers Excel volumineux ?**
-   - Chargez uniquement les feuilles de calcul nécessaires et minimisez les opérations basées sur la plage.
-5. **Où puis-je trouver une documentation plus détaillée sur Aspose.Cells ?**
-   - Visitez le [Documentation Java d'Aspose.Cells](https://reference.aspose.com/cells/java/) pour des guides complets.
+
+**Comment installer Aspose.Cells pour Java dans Eclipse ?**  
+Ajoutez la dépendance Maven à votre `pom.xml`, et Eclipse s'occupera du reste.
+
+**Que signifie le `selectRange` méthode faire ?**  
+Il sélectionne une plage de cellules spécifiée, permettant des opérations ou un formatage.
+
+**Puis-je utiliser Aspose.Cells sans acheter de licence ?**  
+Oui, mais avec des limitations. Envisagez d'obtenir une licence temporaire pour bénéficier de fonctionnalités étendues.
+
+**Comment puis-je optimiser les performances lorsque je travaille avec des fichiers Excel volumineux ?**  
+Chargez uniquement les feuilles de calcul nécessaires et minimisez les opérations basées sur la plage.
+
+**Où puis-je trouver une documentation plus détaillée sur Aspose.Cells ?**  
+Visitez le [Documentation Java d'Aspose.Cells](https://reference.aspose.com/cells/java/) pour des guides complets.
+
 ## Ressources
 - **Documentation:** [Référence Java Aspose.Cells](https://reference.aspose.com/cells/java/)
 - **Télécharger:** [Dernières sorties](https://releases.aspose.com/cells/java/)

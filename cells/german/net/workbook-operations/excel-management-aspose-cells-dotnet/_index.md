@@ -128,16 +128,21 @@ In diesem Tutorial haben Sie gelernt, wie Sie Excel-Dateien mit Aspose.Cells fü
 Versuchen Sie noch heute, die Lösung zu implementieren, und sehen Sie, wie sie Ihre Excel-Dateiverwaltungsaufgaben vereinfacht!
 
 ## FAQ-Bereich
-1. **Was ist Aspose.Cells für .NET?**
-   - Es handelt sich um eine leistungsstarke Bibliothek, die es Entwicklern ermöglicht, nahtlos mit Excel-Dateien in .NET-Anwendungen zu arbeiten.
-2. **Kann ich Aspose.Cells verwenden, ohne eine Lizenz zu erwerben?**
-   - Ja, Sie können mit einer kostenlosen Testversion beginnen und die Funktionen testen, bevor Sie eine Kaufentscheidung treffen.
-3. **Wie verstecke ich mehrere Zeilen oder Spalten?**
-   - Verwenden Sie Schleifen, um über die Indizes der Zeilen/Spalten zu iterieren, die Sie ausblenden möchten.
-4. **Welche Dateiformate unterstützt Aspose.Cells?**
-   - Es unterstützt verschiedene Excel-Formate, darunter XLS, XLSX und mehr.
-5. **Gibt es Dokumentationen zu erweiterten Funktionen?**
-   - Ja, umfassende Dokumentation ist auf der offiziellen Website verfügbar: [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/).
+
+**Was ist Aspose.Cells für .NET?**  
+Es handelt sich um eine leistungsstarke Bibliothek, die es Entwicklern ermöglicht, nahtlos mit Excel-Dateien in .NET-Anwendungen zu arbeiten.
+
+**Kann ich Aspose.Cells verwenden, ohne eine Lizenz zu erwerben?**  
+Ja, Sie können mit einer kostenlosen Testversion beginnen und die Funktionen testen, bevor Sie eine Kaufentscheidung treffen.
+
+**Wie verstecke ich mehrere Zeilen oder Spalten?**  
+Verwenden Sie Schleifen, um über die Indizes der Zeilen/Spalten zu iterieren, die Sie ausblenden möchten.
+
+**Welche Dateiformate unterstützt Aspose.Cells?**  
+Es unterstützt verschiedene Excel-Formate, darunter XLS, XLSX und mehr.
+
+**Gibt es Dokumentationen zu erweiterten Funktionen?**  
+Ja, umfassende Dokumentation ist auf der offiziellen Website verfügbar: [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/).
 
 ## Ressourcen
 - **Dokumentation**: Mehr erfahren unter [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/)

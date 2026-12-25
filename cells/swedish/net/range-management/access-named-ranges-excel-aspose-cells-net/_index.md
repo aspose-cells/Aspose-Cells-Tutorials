@@ -122,16 +122,21 @@ Du har nu bemästrat åtkomst till alla namngivna områden i Excel med hjälp av
 - Gå med i Asposes communityforum för att dela insikter och få stöd.
 
 ## FAQ-sektion
-1. **Vad är Aspose.Cells för .NET?**
-   - Ett bibliotek som möjliggör programmatisk manipulation av Excel-filer med hjälp av .NET.
-2. **Kan jag använda Aspose.Cells utan licens?**
-   - Ja, men med begränsningar. Överväg att skaffa en tillfällig eller fullständig licens för fullständig åtkomst.
-3. **Hur hanterar jag stora Excel-filer effektivt?**
-   - Optimera minnesanvändningen och kassera objekt när de inte längre behövs.
-4. **Vilka är några vanliga problem vid åtkomst till namngivna områden?**
-   - Felaktiga filsökvägar eller saknade licenser kan orsaka fel.
-5. **Är Aspose.Cells kompatibelt med alla versioner av .NET?**
-   - Ja, det stöder ett brett utbud av .NET-ramverk.
+
+**Vad är Aspose.Cells för .NET?**  
+Ett bibliotek som möjliggör programmatisk manipulation av Excel-filer med hjälp av .NET.
+
+**Kan jag använda Aspose.Cells utan licens?**  
+Ja, men med begränsningar. Överväg att skaffa en tillfällig eller fullständig licens för fullständig åtkomst.
+
+**Hur hanterar jag stora Excel-filer effektivt?**  
+Optimera minnesanvändningen och kassera objekt när de inte längre behövs.
+
+**Vilka är några vanliga problem vid åtkomst till namngivna områden?**  
+Felaktiga filsökvägar eller saknade licenser kan orsaka fel.
+
+**Är Aspose.Cells kompatibelt med alla versioner av .NET?**  
+Ja, det stöder ett brett utbud av .NET-ramverk.
 
 ## Resurser
 - [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/)

@@ -127,16 +127,21 @@ try {
 通过遵循本指南，您已经学会了如何将 Excel 文件加载到 `Workbook` 使用 Aspose.Cells for Java 将其保存为优化的 PDF 格式。这些技能在许多注重效率和质量的专业场景中都至关重要。准备好进一步提升您的技能了吗？探索 Aspose.Cells 的更多高级功能！
 
 ## 常见问题解答部分
-1. **Aspose.Cells 所需的 JDK 最低版本是多少？**
-   - JDK 8 或更高版本。
-2. **如何使用 Aspose.Cells 减小 PDF 文件大小？**
-   - 使用 `PdfSaveOptions` 具有如下优化类型 `MINIMUM_SIZE`。
-3. **Aspose.Cells 可以使用宏处理复杂的 Excel 文件吗？**
-   - 是的，但某些功能可能需要付费许可才能实现全部功能。
-4. **我可以转换为 PDF 的工作表数量有限制吗？**
-   - 没有固有限制，但性能可能因系统资源而异。
-5. **如何解决 Aspose.Cells 中的文件路径问题？**
-   - 确保所有目录均已正确指定并且可供 Java 应用程序访问。
+
+**Aspose.Cells 所需的 JDK 最低版本是多少？**  
+JDK 8 或更高版本。
+
+**如何使用 Aspose.Cells 减小 PDF 文件大小？**  
+使用 `PdfSaveOptions` 具有如下优化类型 `MINIMUM_SIZE`。
+
+**Aspose.Cells 可以使用宏处理复杂的 Excel 文件吗？**  
+是的，但某些功能可能需要付费许可才能实现全部功能。
+
+**我可以转换为 PDF 的工作表数量有限制吗？**  
+没有固有限制，但性能可能因系统资源而异。
+
+**如何解决 Aspose.Cells 中的文件路径问题？**  
+确保所有目录均已正确指定并且可供 Java 应用程序访问。
 
 ## 资源
 - [文档](https://reference.aspose.com/cells/java/)

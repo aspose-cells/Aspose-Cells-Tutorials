@@ -172,20 +172,20 @@ Aspose.Cells 기능을 더 자세히 알아보려면 포괄적인 내용을 살�
 
 ## FAQ 섹션
 
-1. **Aspose.Cells에 대한 임시 라이선스를 얻으려면 어떻게 해야 하나요?**
-   방문하세요 [임시 면허 페이지](https://purchase.aspose.com/temporary-license/) 신청합니다.
+**Aspose.Cells에 대한 임시 라이선스를 얻으려면 어떻게 해야 하나요?**  
+방문하세요 [임시 면허 페이지](https://purchase.aspose.com/temporary-license/) 신청합니다.
 
-2. **Aspose.Cells를 .NET Core 또는 .NET 5/6에서 사용할 수 있나요?**
-   네, Aspose.Cells는 .NET Standard를 지원하므로 .NET Core 및 최신 버전과 호환됩니다.
+**Aspose.Cells를 .NET Core 또는 .NET 5/6에서 사용할 수 있나요?**  
+네, Aspose.Cells는 .NET Standard를 지원하므로 .NET Core 및 최신 버전과 호환됩니다.
 
-3. **조건부 서식에서 2색과 3색 눈금의 차이점은 무엇입니까?**
-   2색 척도는 두 색상 사이에 그라데이션을 사용하는 반면, 3색 척도는 중간 색상을 포함하여 중앙값을 나타냅니다.
+**조건부 서식에서 2색과 3색 눈금의 차이점은 무엇입니까?**  
+2색 척도는 두 색상 사이에 그라데이션을 사용하는 반면, 3색 척도는 중간 색상을 포함하여 중앙값을 나타냅니다.
 
-4. **통합 문서를 저장하는 동안 발생하는 오류를 어떻게 해결할 수 있나요?**
-   파일 경로가 올바른지 확인하고, 출력 디렉토리에 대한 쓰기 권한을 확인하고, Aspose.Cells 라이선스가 유효한지 확인하세요.
+**통합 문서를 저장하는 동안 발생하는 오류를 어떻게 해결할 수 있나요?**  
+파일 경로가 올바른지 확인하고, 출력 디렉토리에 대한 쓰기 권한을 확인하고, Aspose.Cells 라이선스가 유효한지 확인하세요.
 
-5. **Aspose.Cells에서 문제가 발생하면 커뮤니티 지원을 어디에서 받을 수 있나요?**
-   그만큼 [Aspose 포럼](https://forum.aspose.com/c/cells/9) 개발자와 Aspose 팀 모두가 제공하는 문제 해결 및 팁에 대한 유용한 리소스입니다.
+**Aspose.Cells에서 문제가 발생하면 커뮤니티 지원을 어디에서 받을 수 있나요?**  
+그만큼 [Aspose 포럼](https://forum.aspose.com/c/cells/9) 개발자와 Aspose 팀 모두가 제공하는 문제 해결 및 팁에 대한 유용한 리소스입니다.
 
 ## 자원
 - **선적 서류 비치**: 포괄적인 가이드 및 API 참조 [Aspose 문서](https://reference.aspose.com/cells/net/)

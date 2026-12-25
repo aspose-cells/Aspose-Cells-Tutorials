@@ -169,20 +169,20 @@ Excel otomasyonunuzu bir üst seviyeye taşımaya hazır mısınız? Bu çözüm
 
 ## SSS Bölümü
 
-1. **Aspose.Cells for .NET nedir?**
-   - .NET uygulamalarında Excel dosyalarını yönetmek ve otomatikleştirmek için güçlü bir kütüphane.
+**Aspose.Cells for .NET nedir?**  
+.NET uygulamalarında Excel dosyalarını yönetmek ve otomatikleştirmek için güçlü bir kütüphane.
 
-2. **PivotTable'da farklı konsolidasyon işlevlerini nasıl uygularım?**
-   - Erişim `DataFields` PivotTable'ınızın koleksiyonunu oluşturun ve istediğiniz işlevi ayarlayın, örneğin `ConsolidationFunction.Average`.
+**PivotTable'da farklı konsolidasyon işlevlerini nasıl uygularım?**  
+Erişim `DataFields` PivotTable'ınızın koleksiyonunu oluşturun ve istediğiniz işlevi ayarlayın, örneğin `ConsolidationFunction.Average`.
 
-3. **Aspose.Cells for .NET'i diğer programlama dilleriyle birlikte kullanabilir miyim?**
-   - Evet, bu eğitim C#'a odaklansa da Aspose.Cells Java, Python ve daha fazlası için de mevcuttur.
+**Aspose.Cells for .NET'i diğer programlama dilleriyle birlikte kullanabilir miyim?**  
+Evet, bu eğitim C#'a odaklansa da Aspose.Cells Java, Python ve daha fazlası için de mevcuttur.
 
-4. **Çalışma kitapları oluştururken karşılaşılan yaygın sorunlar nelerdir?**
-   - Dosya yollarının doğru olduğundan emin olun ve dosya erişim izinleriyle ilgili istisnaları işleyin.
+**Çalışma kitapları oluştururken karşılaşılan yaygın sorunlar nelerdir?**  
+Dosya yollarının doğru olduğundan emin olun ve dosya erişim izinleriyle ilgili istisnaları işleyin.
 
-5. **Uygulamalarımda Aspose.Cells'in performansını nasıl optimize edebilirim?**
-   - Nesneleri doğru şekilde düzenleyerek belleği verimli bir şekilde yönetin ve verileri yönetilebilir gruplar halinde işleyin.
+**Uygulamalarımda Aspose.Cells'in performansını nasıl optimize edebilirim?**  
+Nesneleri doğru şekilde düzenleyerek belleği verimli bir şekilde yönetin ve verileri yönetilebilir gruplar halinde işleyin.
 
 ## Kaynaklar
 - **Belgeler:** [Aspose.Cells .NET Belgeleri](https://reference.aspose.com/cells/net/)

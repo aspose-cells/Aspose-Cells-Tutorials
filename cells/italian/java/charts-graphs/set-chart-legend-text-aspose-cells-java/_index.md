@@ -126,16 +126,21 @@ A questo punto, dovresti essere in grado di personalizzare le legende dei grafic
 **Prossimi passi**: Prova a implementare questa soluzione nel tuo prossimo progetto o esplora le opzioni di personalizzazione più avanzate disponibili in Aspose.Cells.
 
 ## Sezione FAQ
-1. **Come posso richiedere una licenza temporanea?**
-   - Visita il [Licenza temporanea Aspose](https://purchase.aspose.com/temporary-license/) pagina e segui le istruzioni per applicarla al tuo codice.
-2. **Posso utilizzare questa funzionalità con file Excel di versioni diverse?**
-   - Sì, Aspose.Cells supporta vari formati Excel, tra cui XLSX, XLS, ecc.
-3. **Cosa devo fare se l'indice del mio grafico non è corretto?**
-   - Ricontrolla la cartella di lavoro per assicurarti di accedere al grafico corretto tramite l'indice.
-4. **Come posso ottimizzare le prestazioni per set di dati di grandi dimensioni?**
-   - Si consiglia di utilizzare le opzioni di streaming di Aspose.Cells e di caricare solo le parti necessarie dei dati.
-5. **Dove posso trovare ulteriore documentazione su Aspose.Cells?**
-   - Visita [Documentazione di Aspose](https://reference.aspose.com/cells/java/) per guide complete e riferimenti API.
+
+**Come posso richiedere una licenza temporanea?**  
+Visita il [Licenza temporanea Aspose](https://purchase.aspose.com/temporary-license/) pagina e segui le istruzioni per applicarla al tuo codice.
+
+**Posso utilizzare questa funzionalità con file Excel di versioni diverse?**  
+Sì, Aspose.Cells supporta vari formati Excel, tra cui XLSX, XLS, ecc.
+
+**Cosa devo fare se l'indice del mio grafico non è corretto?**  
+Ricontrolla la cartella di lavoro per assicurarti di accedere al grafico corretto tramite l'indice.
+
+**Come posso ottimizzare le prestazioni per set di dati di grandi dimensioni?**  
+Si consiglia di utilizzare le opzioni di streaming di Aspose.Cells e di caricare solo le parti necessarie dei dati.
+
+**Dove posso trovare ulteriore documentazione su Aspose.Cells?**  
+Visita [Documentazione di Aspose](https://reference.aspose.com/cells/java/) per guide complete e riferimenti API.
 
 ## Risorse
 - **Documentazione**: Esplora tutte le funzionalità su [Riferimento Java per Aspose Cells](https://reference.aspose.com/cells/java/).

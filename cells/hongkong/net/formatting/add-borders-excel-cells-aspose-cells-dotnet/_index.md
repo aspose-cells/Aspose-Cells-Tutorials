@@ -124,16 +124,22 @@ workbook.Save(dataDir + "StyledWorkbook.xls");
 - 探索其他 Aspose.Cells 功能，例如圖表或公式。
 **準備好增強您的電子表格了嗎？立即嘗試使用 Aspose.Cells 添加邊框！**
 ## 常見問題部分
-1. **什麼是 Aspose.Cells for .NET？**
-   - 一個允許在 .NET 應用程式中操作 Excel 檔案而無需安裝 Microsoft Office 的程式庫。
-2. **如何新增自訂邊框樣式？**
-   - 使用 `LineStyle` 和 `Color` 內的屬性 `Style.Borders` 數組來自訂邊框。
-3. **Aspose.Cells 能有效處理大型 Excel 檔案嗎？**
-   - 是的，它提供了多種選項來優化大型資料集的效能。
-4. **在哪裡可以找到有關 Aspose.Cells 的其他資源？**
-   - 訪問 [Aspose 文檔](https://reference.aspose.com/cells/net/) 以獲得全面的指南和 API 參考。
-5. **如果我遇到問題，可以獲得支援嗎？**
-   - 是的，您可以尋求協助 [Aspose 論壇](https://forum。aspose.com/c/cells/9).
+
+**什麼是 Aspose.Cells for .NET？**  
+一個允許在 .NET 應用程式中操作 Excel 檔案而無需安裝 Microsoft Office 的程式庫。
+
+**如何新增自訂邊框樣式？**  
+使用 `LineStyle` 和 `Color` 內的屬性 `Style.Borders` 數組來自訂邊框。
+
+**Aspose.Cells 能有效處理大型 Excel 檔案嗎？**  
+是的，它提供了多種選項來優化大型資料集的效能。
+
+**在哪裡可以找到有關 Aspose.Cells 的其他資源？**  
+訪問 [Aspose 文檔](https://reference.aspose.com/cells/net/) 以獲得全面的指南和 API 參考。
+
+**如果我遇到問題，可以獲得支援嗎？**  
+是的，您可以尋求協助 [Aspose 論壇](https://forum。aspose.com/c/cells/9).
+
 ## 資源
 - **文件**：查看詳細指南 [Aspose 文檔](https://reference.aspose.com/cells/net/)
 - **下載**：從 Aspose.Cells 開始 [這裡](https://releases.aspose.com/cells/net/)

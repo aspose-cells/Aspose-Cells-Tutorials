@@ -130,16 +130,20 @@ Zachęcamy do wdrożenia tego rozwiązania i przekonania się, jak może ono zop
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Cells .NET?**
-   - Aspose.Cells for .NET umożliwia programowe zarządzanie plikami Excela bez konieczności instalowania pakietu Microsoft Office.
-2. **Czy mogę używać Aspose.Cells w projektach komercyjnych?**
-   - Tak, ale po okresie próbnym wymagany jest zakup licencji.
-3. **Jak wydajnie obsługiwać duże pliki Excela?**
-   - Zoptymalizuj, ładując tylko niezbędne dane i stosując efektywne praktyki zarządzania pamięcią.
-4. **Jakie są najczęstsze problemy przy identyfikacji kształtów SmartArt?**
-   - Do typowych problemów zaliczają się nieprawidłowe ścieżki plików lub dostęp do nieistniejących indeksów kształtów.
-5. **Gdzie mogę znaleźć więcej materiałów na temat Aspose.Cells dla .NET?**
-   - Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/cells/net/) i ich [forum wsparcia](https://forum.aspose.com/c/cells/9).
+**Czym jest Aspose.Cells .NET?**  
+Aspose.Cells for .NET umożliwia programowe zarządzanie plikami Excela bez konieczności instalowania pakietu Microsoft Office.
+
+**Czy mogę używać Aspose.Cells w projektach komercyjnych?**  
+Tak, ale po okresie próbnym wymagany jest zakup licencji.
+
+**Jak wydajnie obsługiwać duże pliki Excela?**  
+Zoptymalizuj, ładując tylko niezbędne dane i stosując efektywne praktyki zarządzania pamięcią.
+
+**Jakie są najczęstsze problemy przy identyfikacji kształtów SmartArt?**  
+Do typowych problemów zaliczają się nieprawidłowe ścieżki plików lub dostęp do nieistniejących indeksów kształtów.
+
+**Gdzie mogę znaleźć więcej materiałów na temat Aspose.Cells dla .NET?**  
+Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/cells/net/) i ich [forum wsparcia](https://forum.aspose.com/c/cells/9).
 
 ## Zasoby
 - **Dokumentacja:** [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/)

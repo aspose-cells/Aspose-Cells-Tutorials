@@ -160,20 +160,20 @@ Ora hai imparato come creare e definire lo stile di un intervallo di celle utili
 
 ## Sezione FAQ
 
-1. **Che cos'è Aspose.Cells per .NET?**
-   - Una libreria che consente di creare, modificare e formattare file Excel a livello di programmazione utilizzando C#.
+**Che cos'è Aspose.Cells per .NET?**  
+Una libreria che consente di creare, modificare e formattare file Excel a livello di programmazione utilizzando C#.
 
-2. **Come faccio a installare Aspose.Cells?**
-   - Utilizzare .NET CLI o Package Manager come descritto nella sezione di configurazione.
+**Come faccio a installare Aspose.Cells?**  
+Utilizzare .NET CLI o Package Manager come descritto nella sezione di configurazione.
 
-3. **Posso applicare stili diversi a celle diverse?**
-   - Sì, creando più `Style` oggetti e applicandoli singolarmente.
+**Posso applicare stili diversi a celle diverse?**  
+Sì, creando più `Style` oggetti e applicandoli singolarmente.
 
-4. **Quali sono alcuni problemi comuni quando si assegna lo stile alle celle di Excel con Aspose.Cells?**
-   - Tra i problemi più comuni rientrano definizioni di intervallo errate o flag di stile mancanti per attributi specifici.
+**Quali sono alcuni problemi comuni quando si assegna lo stile alle celle di Excel con Aspose.Cells?**  
+Tra i problemi più comuni rientrano definizioni di intervallo errate o flag di stile mancanti per attributi specifici.
 
-5. **Dove posso trovare ulteriore assistenza se necessario?**
-   - Visita il [Forum di Aspose](https://forum.aspose.com/c/cells/9) per supporto e ulteriori domande.
+**Dove posso trovare ulteriore assistenza se necessario?**  
+Visita il [Forum di Aspose](https://forum.aspose.com/c/cells/9) per supporto e ulteriori domande.
 
 ## Risorse
 

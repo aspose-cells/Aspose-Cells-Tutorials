@@ -148,16 +148,21 @@ Daha detaylı araştırma için Aspose'un kapsamlı API dokümanlarını daha de
 - Forumlar aracılığıyla destek ve yeni fikirler için toplulukla etkileşim kurun.
 
 ## SSS Bölümü
-1. **Aspose.Cells Nedir?**
-   - Excel dosyalarıyla programlı olarak çalışmak için güçlü bir .NET kütüphanesi; Excel'in kendisinde bulunanların ötesinde özellikler sunar.
-2. **Şekillere farklı görsel efektler nasıl uygulayabilirim?**
-   - Parıltının ötesinde, gölge ve yansıma gibi özellikleri keşfedin `Shape` sınıf.
-3. **Aspose.Cells büyük Excel dosyalarını verimli bir şekilde yönetebilir mi?**
-   - Evet, doğru bellek yönetimi uygulamalarıyla büyük dosyaları etkili bir şekilde yönetir.
-4. **Bir çalışma kitabını kaydederken hatalarla karşılaşırsam ne olur?**
-   - Dosya yollarının doğru olduğundan ve belirtilen dizine yazma izinlerinizin olduğundan emin olun.
-5. **Efektleri koşullu olarak uygulamanın bir yolu var mı?**
-   - Şekil özelliklerini değiştirmeden önce koşulları uygulamak için C# mantığını kullanabilir, böylece özelleştirmeyi artırabilirsiniz.
+
+**Aspose.Cells Nedir?**  
+Excel dosyalarıyla programlı olarak çalışmak için güçlü bir .NET kütüphanesi; Excel'in kendisinde bulunanların ötesinde özellikler sunar.
+
+**Şekillere farklı görsel efektler nasıl uygulayabilirim?**  
+Parıltının ötesinde, gölge ve yansıma gibi özellikleri keşfedin `Shape` sınıf.
+
+**Aspose.Cells büyük Excel dosyalarını verimli bir şekilde yönetebilir mi?**  
+Evet, doğru bellek yönetimi uygulamalarıyla büyük dosyaları etkili bir şekilde yönetir.
+
+**Bir çalışma kitabını kaydederken hatalarla karşılaşırsam ne olur?**  
+Dosya yollarının doğru olduğundan ve belirtilen dizine yazma izinlerinizin olduğundan emin olun.
+
+**Efektleri koşullu olarak uygulamanın bir yolu var mı?**  
+Şekil özelliklerini değiştirmeden önce koşulları uygulamak için C# mantığını kullanabilir, böylece özelleştirmeyi artırabilirsiniz.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/cells/net/)

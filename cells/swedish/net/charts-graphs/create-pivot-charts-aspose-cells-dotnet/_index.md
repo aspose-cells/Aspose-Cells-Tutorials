@@ -156,20 +156,20 @@ Redo att omsätta denna kunskap i praktiken? Försök att implementera en anpass
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Cells för .NET?**
-   - Ett kraftfullt bibliotek som möjliggör programmatisk manipulation av Excel-filer.
-   
-2. **Kan jag använda Aspose.Cells med andra programmeringsspråk?**
-   - Ja, det stöder flera språk inklusive Java och Python.
+**Vad är Aspose.Cells för .NET?**  
+Ett kraftfullt bibliotek som möjliggör programmatisk manipulation av Excel-filer.
 
-3. **Finns det en gräns för hur många diagram jag kan lägga till?**
-   - Teoretiskt nej; tänk dock på prestandakonsekvenser för stora arbetsböcker.
+**Kan jag använda Aspose.Cells med andra programmeringsspråk?**  
+Ja, det stöder flera språk inklusive Java och Python.
 
-4. **Hur uppdaterar jag datakällan för ett befintligt pivotdiagram?**
-   - Använd `PivotSource` egenskap för att ändra det länkade dataintervallet.
+**Finns det en gräns för hur många diagram jag kan lägga till?**  
+Teoretiskt nej; tänk dock på prestandakonsekvenser för stora arbetsböcker.
 
-5. **Vilka är några bästa metoder för att använda Aspose.Cells i .NET-applikationer?**
-   - Hantera undantag regelbundet, hantera minne effektivt och håll beroenden uppdaterade.
+**Hur uppdaterar jag datakällan för ett befintligt pivotdiagram?**  
+Använd `PivotSource` egenskap för att ändra det länkade dataintervallet.
+
+**Vilka är några bästa metoder för att använda Aspose.Cells i .NET-applikationer?**  
+Hantera undantag regelbundet, hantera minne effektivt och håll beroenden uppdaterade.
 
 ## Resurser
 

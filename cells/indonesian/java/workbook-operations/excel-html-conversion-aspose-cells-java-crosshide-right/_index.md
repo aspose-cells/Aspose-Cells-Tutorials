@@ -124,16 +124,20 @@ Jelajahi fitur tambahan Aspose.Cells seperti konversi bagan atau pemformatan ber
 
 ## GYIK szekció
 
-1. **Használhatom az Aspose.Cells-t nagy adathalmazokhoz?**
-   - Ya, dengan konfigurasi yang tepat dan teknik manajemen memori Java.
-2. **Bagaimana cara menangani data yang tumpang tindih selama konversi Excel ke HTML?**
-   - Használat `HtmlSaveOptions` dengan metode CrossHideRight seperti yang ditunjukkan.
-3. **Apa batasan lisensi uji coba gratis?**
-   - Uji coba gratis memungkinkan akses penuh untuk evaluasi, tetapi tanda air mungkin muncul pada berkas keluaran hingga Anda membeli lisensi.
-4. **Apakah Aspose.Cells kompatibel dengan semua versi file Excel?**
-   - Ya, ini mendukung berbagai format termasuk XLS dan XLSX.
-5. **Bagaimana saya dapat menyesuaikan keluaran HTML lebih lanjut?**
-   - Jelajahi properti tambahan di dalam `HtmlSaveOptions` untuk menyesuaikan keluaran Anda sesuai kebutuhan.
+**Használhatom az Aspose.Cells-t nagy adathalmazokhoz?**  
+Ya, dengan konfigurasi yang tepat dan teknik manajemen memori Java.
+
+**Bagaimana cara menangani data yang tumpang tindih selama konversi Excel ke HTML?**  
+Használat `HtmlSaveOptions` dengan metode CrossHideRight seperti yang ditunjukkan.
+
+**Apa batasan lisensi uji coba gratis?**  
+Uji coba gratis memungkinkan akses penuh untuk evaluasi, tetapi tanda air mungkin muncul pada berkas keluaran hingga Anda membeli lisensi.
+
+**Apakah Aspose.Cells kompatibel dengan semua versi file Excel?**  
+Ya, ini mendukung berbagai format termasuk XLS dan XLSX.
+
+**Bagaimana saya dapat menyesuaikan keluaran HTML lebih lanjut?**  
+Jelajahi properti tambahan di dalam `HtmlSaveOptions` untuk menyesuaikan keluaran Anda sesuai kebutuhan.
 
 ## Erőforrás
 - [Dokumentasi Java Aspose.Cells](https://reference.aspose.com/cells/java/)

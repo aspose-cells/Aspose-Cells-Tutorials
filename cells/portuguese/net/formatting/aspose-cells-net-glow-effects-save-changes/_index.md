@@ -148,16 +148,21 @@ Para uma exploração mais aprofundada, considere se aprofundar na extensa docum
 - Interaja com a comunidade para obter suporte e novas ideias por meio de fóruns.
 
 ## Seção de perguntas frequentes
-1. **O que é Aspose.Cells?**
-   - Uma poderosa biblioteca .NET para trabalhar com arquivos do Excel programaticamente, fornecendo recursos além daqueles disponíveis no próprio Excel.
-2. **Como posso aplicar diferentes efeitos visuais às formas?**
-   - Além do brilho, explore propriedades como sombra e reflexo sob o `Shape` aula.
-3. **O Aspose.Cells pode manipular arquivos grandes do Excel com eficiência?**
-   - Sim, com práticas adequadas de gerenciamento de memória, ele lida com arquivos grandes de forma eficaz.
-4. **E se eu encontrar erros ao salvar uma pasta de trabalho?**
-   - Verifique se os caminhos dos arquivos estão corretos e se você tem permissões de gravação no diretório especificado.
-5. **Existe uma maneira de aplicar efeitos condicionalmente?**
-   - Você pode usar a lógica C# para aplicar condições antes de modificar as propriedades da forma, melhorando a personalização.
+
+**O que é Aspose.Cells?**  
+Uma poderosa biblioteca .NET para trabalhar com arquivos do Excel programaticamente, fornecendo recursos além daqueles disponíveis no próprio Excel.
+
+**Como posso aplicar diferentes efeitos visuais às formas?**  
+Além do brilho, explore propriedades como sombra e reflexo sob o `Shape` aula.
+
+**O Aspose.Cells pode manipular arquivos grandes do Excel com eficiência?**  
+Sim, com práticas adequadas de gerenciamento de memória, ele lida com arquivos grandes de forma eficaz.
+
+**E se eu encontrar erros ao salvar uma pasta de trabalho?**  
+Verifique se os caminhos dos arquivos estão corretos e se você tem permissões de gravação no diretório especificado.
+
+**Existe uma maneira de aplicar efeitos condicionalmente?**  
+Você pode usar a lógica C# para aplicar condições antes de modificar as propriedades da forma, melhorando a personalização.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/cells/net/)

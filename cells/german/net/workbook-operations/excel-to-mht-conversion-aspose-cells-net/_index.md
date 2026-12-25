@@ -108,16 +108,21 @@ Sie haben die Konvertierung von Excel-Dateien ins MHT-Format mit Aspose.Cells f�
 Möchten Sie die Funktionen Ihrer Anwendung erweitern? Versuchen Sie, diese Lösung in Ihrem nächsten Projekt zu implementieren!
 
 ## FAQ-Bereich
-1. **Was ist das MHT-Format und warum wird es verwendet?**
-   - MHT (MIME HTML) kombiniert alle Ressourcen einer Webseite in einer einzigen Datei, um die gemeinsame Nutzung und Offline-Anzeige zu erleichtern.
-2. **Kann ich Excel-Dateien mit Aspose.Cells in andere Formate konvertieren?**
-   - Ja! Aspose.Cells unterstützt verschiedene Formate wie PDF, CSV und mehr.
-3. **Gibt es eine Größenbeschränkung für Excel-Dateien, die ich konvertieren kann?**
-   - Obwohl Aspose.Cells große Dateien effizient verarbeitet, kann die Leistung je nach Systemressourcen variieren.
-4. **Wie gehe ich mit Bildern bei MHT-Konvertierungen um?**
-   - Bilder werden automatisch in die MHT-Datei eingebettet, wobei ihre ursprüngliche Qualität erhalten bleibt.
-5. **Was soll ich tun, wenn meine Konvertierung fehlschlägt?**
-   - Überprüfen Sie die Fehlermeldungen auf Einzelheiten, stellen Sie sicher, dass Pfade und Lizenzen korrekt sind, und wenden Sie sich für Hilfe an das Support-Forum von Aspose.
+
+**Was ist das MHT-Format und warum wird es verwendet?**  
+MHT (MIME HTML) kombiniert alle Ressourcen einer Webseite in einer einzigen Datei, um die gemeinsame Nutzung und Offline-Anzeige zu erleichtern.
+
+**Kann ich Excel-Dateien mit Aspose.Cells in andere Formate konvertieren?**  
+Ja! Aspose.Cells unterstützt verschiedene Formate wie PDF, CSV und mehr.
+
+**Gibt es eine Größenbeschränkung für Excel-Dateien, die ich konvertieren kann?**  
+Obwohl Aspose.Cells große Dateien effizient verarbeitet, kann die Leistung je nach Systemressourcen variieren.
+
+**Wie gehe ich mit Bildern bei MHT-Konvertierungen um?**  
+Bilder werden automatisch in die MHT-Datei eingebettet, wobei ihre ursprüngliche Qualität erhalten bleibt.
+
+**Was soll ich tun, wenn meine Konvertierung fehlschlägt?**  
+Überprüfen Sie die Fehlermeldungen auf Einzelheiten, stellen Sie sicher, dass Pfade und Lizenzen korrekt sind, und wenden Sie sich für Hilfe an das Support-Forum von Aspose.
 
 ## Ressourcen
 - [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/)

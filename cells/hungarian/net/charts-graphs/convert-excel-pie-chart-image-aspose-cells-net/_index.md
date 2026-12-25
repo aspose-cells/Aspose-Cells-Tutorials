@@ -108,16 +108,21 @@ Most már megtanultad, hogyan konvertálhatsz kördiagramokat Excel fájlokból 
 **Következő lépések**Próbáld meg integrálni ezt a megoldást a meglévő projektjeidbe, vagy fedezz fel fejlettebb diagrammanipulációs technikákat az Aspose.Cells segítségével.
 
 ## GYIK szekció
-1. **Melyik a legjobb képformátum a minőség szempontjából?**
-   - Az EMF kiváló minőségű, nyomtatásra alkalmas vektorképeket biztosít.
-2. **Konvertálhatok más diagramokat is, mint a kördiagramokat?**
-   - Igen, az Aspose.Cells különféle diagramtípusokat támogat, beleértve a sáv-, vonal- és területdiagramokat.
-3. **Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**
-   - Optimalizálja a teljesítményt csak a szükséges adatok feldolgozásával és hatékony memóriakezelési technikák alkalmazásával.
-4. **Mi van, ha hibákat találok a fájlútvonalakkal?**
-   - Ellenőrizd a könyvtárengedélyeket és az elérési út helyességét a kódodban.
-5. **Az Aspose.Cells kompatibilis az összes .NET verzióval?**
-   - Különböző .NET keretrendszereket támogat; ellenőrizze a kompatibilitást a [Aspose weboldal](https://reference.aspose.com/cells/net/).
+
+**Melyik a legjobb képformátum a minőség szempontjából?**  
+Az EMF kiváló minőségű, nyomtatásra alkalmas vektorképeket biztosít.
+
+**Konvertálhatok más diagramokat is, mint a kördiagramokat?**  
+Igen, az Aspose.Cells különféle diagramtípusokat támogat, beleértve a sáv-, vonal- és területdiagramokat.
+
+**Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**  
+Optimalizálja a teljesítményt csak a szükséges adatok feldolgozásával és hatékony memóriakezelési technikák alkalmazásával.
+
+**Mi van, ha hibákat találok a fájlútvonalakkal?**  
+Ellenőrizd a könyvtárengedélyeket és az elérési út helyességét a kódodban.
+
+**Az Aspose.Cells kompatibilis az összes .NET verzióval?**  
+Különböző .NET keretrendszereket támogat; ellenőrizze a kompatibilitást a [Aspose weboldal](https://reference.aspose.com/cells/net/).
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

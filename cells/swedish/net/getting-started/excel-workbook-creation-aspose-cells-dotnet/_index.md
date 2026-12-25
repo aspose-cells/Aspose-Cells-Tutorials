@@ -159,16 +159,20 @@ Redo att ta nästa steg? [Försök att implementera Aspose.Cells](https://releas
 
 ## FAQ-sektion
 
-1. **Kan jag använda Aspose.Cells för .NET med äldre versioner av Excel?**
-   - Ja, den stöder en mängd olika Excel-format, inklusive äldre format.
-2. **Hur hanterar jag fel när jag skapar en arbetsbok?**
-   - Implementera try-catch-block för att hantera undantag på ett smidigt sätt.
-3. **Finns det stöd för villkorlig formatering?**
-   - Aspose.Cells erbjuder omfattande funktioner för avancerad stilisering, inklusive villkorsstyrd formatering.
-4. **Kan jag ändra befintliga Excel-filer?**
-   - Absolut! Du kan ladda och redigera vilken Excel-fil som helst som stöds av biblioteket.
-5. **Var hittar jag mer dokumentation om Aspose.Cells?**
-   - Besök [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/) för detaljerad vägledning.
+**Kan jag använda Aspose.Cells för .NET med äldre versioner av Excel?**  
+Ja, den stöder en mängd olika Excel-format, inklusive äldre format.
+
+**Hur hanterar jag fel när jag skapar en arbetsbok?**  
+Implementera try-catch-block för att hantera undantag på ett smidigt sätt.
+
+**Finns det stöd för villkorlig formatering?**  
+Aspose.Cells erbjuder omfattande funktioner för avancerad stilisering, inklusive villkorsstyrd formatering.
+
+**Kan jag ändra befintliga Excel-filer?**  
+Absolut! Du kan ladda och redigera vilken Excel-fil som helst som stöds av biblioteket.
+
+**Var hittar jag mer dokumentation om Aspose.Cells?**  
+Besök [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/) för detaljerad vägledning.
 
 ## Resurser
 - **Dokumentation**: https://reference.aspose.com/cells/net/

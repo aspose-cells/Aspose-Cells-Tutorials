@@ -160,16 +160,21 @@ Ebben az oktatóanyagban megtanultad, hogyan használhatod az Aspose.Cells for J
 A következő lépések közé tartozik az Aspose.Cells más funkcióival való kísérletezés, vagy a meglévő projektekbe való integrálása a zökkenőmentes adatkezelés érdekében.
 
 ## GYIK szekció
-1. **Mi az az egyéni betöltési szűrő?**
-   - Egyéni betöltési szűrővel szabályozhatja, hogy az Excel-munkafüzet mely részei töltődjenek be, ezáltal javítva a hatékonyságot.
-2. **Exportálhatok munkalapokat PNG-től eltérő formátumban?**
-   - Igen, az Aspose.Cells különféle képtípusokat támogat; állítsa be a `setImageType` paraméter ennek megfelelően.
-3. **Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**
-   - Használjon egyéni betöltési szűrőket, hogy csak a szükséges adatokat töltse be, és hatékonyan kezelje a memóriabeállításokat.
-4. **Lehetséges egyszerre több szűrőt alkalmazni?**
-   - Természetesen, több feltételt is konfigurálj a `startSheet` átfogó ellenőrzési módszer.
-5. **Mit tegyek, ha a munkafüzetem nem töltődik be megfelelően?**
-   - Ellenőrizze a szűrőbeállításokat, és győződjön meg arról, hogy a fájlelérési utak helyesek.
+
+**Mi az az egyéni betöltési szűrő?**  
+Egyéni betöltési szűrővel szabályozhatja, hogy az Excel-munkafüzet mely részei töltődjenek be, ezáltal javítva a hatékonyságot.
+
+**Exportálhatok munkalapokat PNG-től eltérő formátumban?**  
+Igen, az Aspose.Cells különféle képtípusokat támogat; állítsa be a `setImageType` paraméter ennek megfelelően.
+
+**Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**  
+Használjon egyéni betöltési szűrőket, hogy csak a szükséges adatokat töltse be, és hatékonyan kezelje a memóriabeállításokat.
+
+**Lehetséges egyszerre több szűrőt alkalmazni?**  
+Természetesen, több feltételt is konfigurálj a `startSheet` átfogó ellenőrzési módszer.
+
+**Mit tegyek, ha a munkafüzetem nem töltődik be megfelelően?**  
+Ellenőrizze a szűrőbeállításokat, és győződjön meg arról, hogy a fájlelérési utak helyesek.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

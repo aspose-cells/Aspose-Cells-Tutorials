@@ -129,16 +129,22 @@ Thực hiện một tùy chỉnh `IStreamProvider` với Aspose.Cells for Java l
 - Khám phá các tính năng bổ sung của Aspose.Cells để có khả năng xử lý tài liệu nâng cao hơn.
 Sẵn sàng bắt đầu triển khai? Hãy tìm hiểu thêm các nguồn tài nguyên bên dưới để được hướng dẫn và hỗ trợ thêm!
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Cells for Java được sử dụng để làm gì?**
-   - Đây là thư viện cho phép thao tác trên các tệp Excel, bao gồm chuyển đổi sang PDF với chức năng quản lý tài nguyên tùy chỉnh.
-2. **Tôi phải xử lý hình ảnh lớn như thế nào khi chuyển đổi Excel sang PDF?**
-   - Tối ưu hóa kích thước hình ảnh trước khi nhúng chúng bằng cách sử dụng `IStreamProvider`.
-3. **Tôi có thể sử dụng Aspose.Cells mà không cần mua giấy phép ngay lập tức không?**
-   - Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí để đánh giá các tính năng của nó.
-4. **Một số vấn đề thường gặp khi chuyển đổi tệp Excel sang PDF là gì?**
-   - Quản lý tài nguyên không tốt, đường dẫn tệp không chính xác và phân bổ bộ nhớ không đủ là những lỗi thường gặp.
-5. **Làm thế nào để tích hợp Aspose.Cells vào các dự án Java hiện tại của tôi?**
-   - Sử dụng Maven hoặc Gradle để quản lý sự phụ thuộc như đã nêu trong phần thiết lập.
+
+**Aspose.Cells for Java được sử dụng để làm gì?**  
+Đây là thư viện cho phép thao tác trên các tệp Excel, bao gồm chuyển đổi sang PDF với chức năng quản lý tài nguyên tùy chỉnh.
+
+**Tôi phải xử lý hình ảnh lớn như thế nào khi chuyển đổi Excel sang PDF?**  
+Tối ưu hóa kích thước hình ảnh trước khi nhúng chúng bằng cách sử dụng `IStreamProvider`.
+
+**Tôi có thể sử dụng Aspose.Cells mà không cần mua giấy phép ngay lập tức không?**  
+Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí để đánh giá các tính năng của nó.
+
+**Một số vấn đề thường gặp khi chuyển đổi tệp Excel sang PDF là gì?**  
+Quản lý tài nguyên không tốt, đường dẫn tệp không chính xác và phân bổ bộ nhớ không đủ là những lỗi thường gặp.
+
+**Làm thế nào để tích hợp Aspose.Cells vào các dự án Java hiện tại của tôi?**  
+Sử dụng Maven hoặc Gradle để quản lý sự phụ thuộc như đã nêu trong phần thiết lập.
+
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/java/)
 - **Tải xuống:** [Aspose.Cells phát hành](https://releases.aspose.com/cells/java/)

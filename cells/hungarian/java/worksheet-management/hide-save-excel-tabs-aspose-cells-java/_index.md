@@ -138,16 +138,21 @@ Az útmutató követésével megtanultad, hogyan használd hatékonyan az Aspose
 Készen állsz a következő lépésre? Fedezd fel az Aspose.Cells további funkcióit, és integráld őket a projektjeidbe!
 
 ## GYIK szekció
-1. **Hogyan telepíthetem az Aspose.Cells for Java-t nem Maven környezetben?**
-   - A JAR fájlokat közvetlenül az Aspose weboldaláról töltheted le, és hozzáadhatod a projekted osztályútvonalához.
-2. **Használhatom az Aspose.Cells-t más programozási nyelvekkel?**
-   - Igen, az Aspose kínál könyvtárakat .NET, C++, Android és más platformokhoz. A részletekért tekintse meg a dokumentációjukat.
-3. **Milyen korlátai vannak az ingyenes próbalicencnek?**
-   - Az ingyenes próbaverziók gyakran tartalmaznak értékelő vízjeleket a dokumentumokon, vagy korlátozott számú dokumentumoldalt dolgoznak fel.
-4. **Hogyan kezelhetek nagy Excel fájlokat anélkül, hogy elfogyna a memória?**
-   - Használjon hatékony adatszerkezeteket, és rendszeresen szabadítsa fel a fel nem használt erőforrásokat a Java heap tárhelyének hatékony kezelése érdekében.
-5. **Van támogatás az Excel fájlok régebbi verzióihoz (pl. .xls)?**
-   - Igen, az Aspose.Cells különféle formátumokat támogat, beleértve a régebbieket is, mint például az .xls.
+
+**Hogyan telepíthetem az Aspose.Cells for Java-t nem Maven környezetben?**  
+A JAR fájlokat közvetlenül az Aspose weboldaláról töltheted le, és hozzáadhatod a projekted osztályútvonalához.
+
+**Használhatom az Aspose.Cells-t más programozási nyelvekkel?**  
+Igen, az Aspose kínál könyvtárakat .NET, C++, Android és más platformokhoz. A részletekért tekintse meg a dokumentációjukat.
+
+**Milyen korlátai vannak az ingyenes próbalicencnek?**  
+Az ingyenes próbaverziók gyakran tartalmaznak értékelő vízjeleket a dokumentumokon, vagy korlátozott számú dokumentumoldalt dolgoznak fel.
+
+**Hogyan kezelhetek nagy Excel fájlokat anélkül, hogy elfogyna a memória?**  
+Használjon hatékony adatszerkezeteket, és rendszeresen szabadítsa fel a fel nem használt erőforrásokat a Java heap tárhelyének hatékony kezelése érdekében.
+
+**Van támogatás az Excel fájlok régebbi verzióihoz (pl. .xls)?**  
+Igen, az Aspose.Cells különféle formátumokat támogat, beleértve a régebbieket is, mint például az .xls.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/java/)

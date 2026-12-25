@@ -143,20 +143,20 @@ Explore more advanced functionalities in the [Aspose.Cells Documentation](https:
 
 ## FAQ Section
 
-1. **What is a Workbook in Aspose.Cells?**
-   - A `Workbook` represents an Excel file that can contain multiple worksheets and data entries.
-   
-2. **How do I add more hyperlinks to a worksheet?**
-   - Use the `Hyperlinks.Add()` method with different cell references and URLs.
+**What is a Workbook in Aspose.Cells?**  
+A `Workbook` represents an Excel file that can contain multiple worksheets and data entries.
 
-3. **Can I modify existing workbooks instead of creating new ones?**
-   - Yes, load an existing workbook using `new Workbook("existingFile.xlsx")`.
+**How do I add more hyperlinks to a worksheet?**  
+Use the `Hyperlinks.Add()` method with different cell references and URLs.
 
-4. **Are there any limitations on hyperlink text length in Aspose.Cells?**
-   - There is generally no hard limit, but it's good practice to keep texts concise.
+**Can I modify existing workbooks instead of creating new ones?**  
+Yes, load an existing workbook using `new Workbook("existingFile.xlsx")`.
 
-5. **What are some common issues when saving a workbook?**
-   - Ensure all data manipulations are complete and that the output directory is correctly specified.
+**Are there any limitations on hyperlink text length in Aspose.Cells?**  
+There is generally no hard limit, but it's good practice to keep texts concise.
+
+**What are some common issues when saving a workbook?**  
+Ensure all data manipulations are complete and that the output directory is correctly specified.
 
 ## Resources
 

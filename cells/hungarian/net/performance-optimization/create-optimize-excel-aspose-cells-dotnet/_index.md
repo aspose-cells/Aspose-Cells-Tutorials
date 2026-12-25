@@ -124,16 +124,21 @@ Az Excel fájlok létrehozása és optimalizálása az Aspose.Cells for .NET seg
 Készen állsz kipróbálni? Alkalmazd ezeket a technikákat a projektjeidben még ma!
 
 ## GYIK szekció
-1. **Hogyan telepíthetem az Aspose.Cells for .NET-et?**
-   - Használja a .NET CLI-t vagy a Package Managert a leírtak szerint.
-2. **Létrehozhatok Excel fájlokat licencelési problémák nélkül?**
-   - Kezdje az ingyenes próbaverzióval, és szükség esetén igényeljen ideiglenes licencet.
-3. **Lehetséges gyorsabban Excel fájlokat létrehozni?**
-   - Igen, a memóriahasználat optimalizálásával és esetleg párhuzamos feldolgozás használatával.
-4. **Milyen gyakori hibákat követhetek el Excel fájlok létrehozásakor?**
-   - Győződjön meg arról, hogy az útvonalak helyesek, és az erőforrások megfelelően vannak kezelve.
-5. **Hol találok további forrásokat az Aspose.Cells-szel kapcsolatban?**
-   - Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/net/) részletes útmutatókért és példákért.
+
+**Hogyan telepíthetem az Aspose.Cells for .NET-et?**  
+Használja a .NET CLI-t vagy a Package Managert a leírtak szerint.
+
+**Létrehozhatok Excel fájlokat licencelési problémák nélkül?**  
+Kezdje az ingyenes próbaverzióval, és szükség esetén igényeljen ideiglenes licencet.
+
+**Lehetséges gyorsabban Excel fájlokat létrehozni?**  
+Igen, a memóriahasználat optimalizálásával és esetleg párhuzamos feldolgozás használatával.
+
+**Milyen gyakori hibákat követhetek el Excel fájlok létrehozásakor?**  
+Győződjön meg arról, hogy az útvonalak helyesek, és az erőforrások megfelelően vannak kezelve.
+
+**Hol találok további forrásokat az Aspose.Cells-szel kapcsolatban?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/net/) részletes útmutatókért és példákért.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells .NET dokumentáció](https://reference.aspose.com/cells/net/)

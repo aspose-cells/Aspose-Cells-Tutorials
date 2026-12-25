@@ -155,20 +155,20 @@ Pronti a portare le vostre competenze di automazione dei fogli di calcolo a un l
 
 ## Sezione FAQ
 
-1. **Come posso gestire in modo efficiente file Excel di grandi dimensioni con Aspose.Cells?**
-   Ottimizza caricando solo i fogli di lavoro necessari e utilizzando strutture dati che utilizzano una quantità di memoria efficiente.
+**Come posso gestire in modo efficiente file Excel di grandi dimensioni con Aspose.Cells?**  
+Ottimizza caricando solo i fogli di lavoro necessari e utilizzando strutture dati che utilizzano una quantità di memoria efficiente.
 
-2. **Posso usare `FormulaText` per le celle contenenti formule di matrice?**
-   SÌ, `FormulaText` può estrarre testo sia da formule a cella singola che da formule array.
+**Posso usare `FormulaText` per le celle contenenti formule di matrice?**  
+SÌ, `FormulaText` può estrarre testo sia da formule a cella singola che da formule array.
 
-3. **Quali sono i limiti dell'utilizzo di Aspose.Cells in Java?**
-   Sebbene sia potente, bisogna fare attenzione alle restrizioni di licenza se si intende distribuirlo su larga scala senza acquistare una licenza completa.
+**Quali sono i limiti dell'utilizzo di Aspose.Cells in Java?**  
+Sebbene sia potente, bisogna fare attenzione alle restrizioni di licenza se si intende distribuirlo su larga scala senza acquistare una licenza completa.
 
-4. **È possibile modificare il testo della formula a livello di programmazione?**
-   Sì, è possibile impostare le formule come stringhe, consentendone la generazione e la modifica dinamica.
+**È possibile modificare il testo della formula a livello di programmazione?**  
+Sì, è possibile impostare le formule come stringhe, consentendone la generazione e la modifica dinamica.
 
-5. **Come posso garantire la compatibilità con le diverse versioni di Excel?**
-   Aspose.Cells supporta più formati Excel; verificare il supporto della versione specifica tramite la documentazione.
+**Come posso garantire la compatibilità con le diverse versioni di Excel?**  
+Aspose.Cells supporta più formati Excel; verificare il supporto della versione specifica tramite la documentazione.
 
 ## Risorse
 - [Documentazione Java di Aspose.Cells](https://reference.aspose.com/cells/java/)

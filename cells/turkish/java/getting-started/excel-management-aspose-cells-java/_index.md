@@ -176,16 +176,21 @@ Aspose.Cells ile ilgili uzmanlığınızı daha da genişletmek için veri doğr
 Çözümü bugün uygulamaya çalışın ve Aspose.Cells for Java'nın neler sunduğunu keşfedin!
 
 ## SSS Bölümü
-1. **Java için Aspose.Cells nedir?**
-   - Java uygulamalarında Excel dosyalarını okumanıza, yazmanıza ve düzenlemenize olanak tanıyan bir kütüphane.
-2. **Aspose.Cells'i kullanmaya nasıl başlarım?**
-   - Kütüphaneyi şu adresten indirin: [Aspose İndirmeleri](https://releases.aspose.com/cells/java/), bunu bir bağımlılık olarak ekleyin ve ilk kurulum için bu öğreticiyi izleyin.
-3. **Lisans olmadan Aspose.Cells'i kullanabilir miyim?**
-   - Evet, ancak sınırlamalarla. Tam özelliklerin kilidini açmak için geçici veya kalıcı bir lisans edinin.
-4. **Aspose.Cells hangi dosya formatlarını destekler?**
-   - XLS, XLSX, CSV ve daha fazlası dahil olmak üzere çeşitli Excel formatlarını destekler.
-5. **Aspose.Cells Java için dokümanları nerede bulabilirim?**
-   - Ziyaret edin [Aspose Belgeleri](https://reference.aspose.com/cells/java/) kapsamlı kılavuzlar ve API referansları için.
+
+**Java için Aspose.Cells nedir?**  
+Java uygulamalarında Excel dosyalarını okumanıza, yazmanıza ve düzenlemenize olanak tanıyan bir kütüphane.
+
+**Aspose.Cells'i kullanmaya nasıl başlarım?**  
+Kütüphaneyi şu adresten indirin: [Aspose İndirmeleri](https://releases.aspose.com/cells/java/), bunu bir bağımlılık olarak ekleyin ve ilk kurulum için bu öğreticiyi izleyin.
+
+**Lisans olmadan Aspose.Cells'i kullanabilir miyim?**  
+Evet, ancak sınırlamalarla. Tam özelliklerin kilidini açmak için geçici veya kalıcı bir lisans edinin.
+
+**Aspose.Cells hangi dosya formatlarını destekler?**  
+XLS, XLSX, CSV ve daha fazlası dahil olmak üzere çeşitli Excel formatlarını destekler.
+
+**Aspose.Cells Java için dokümanları nerede bulabilirim?**  
+Ziyaret edin [Aspose Belgeleri](https://reference.aspose.com/cells/java/) kapsamlı kılavuzlar ve API referansları için.
 
 ## Kaynaklar
 - **Belgeler:** [Aspose Hücreleri Java Referansı](https://reference.aspose.com/cells/java/)

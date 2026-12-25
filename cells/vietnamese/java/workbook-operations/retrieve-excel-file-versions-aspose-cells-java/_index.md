@@ -212,9 +212,11 @@ Bạn đã sẵn sàng triển khai giải pháp này vào dự án của mình 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi phải xử lý lỗi như thế nào khi lấy phiên bản tệp Excel?**
-   - Đảm bảo xử lý ngoại lệ phù hợp xung quanh mã truy cập vào thuộc tính sổ làm việc.
-2. **Aspose.Cells for Java có thể lấy thông tin từ các tệp được bảo vệ bằng mật khẩu không?**
-   - Có, bạn có thể sử dụng `Workbook` với một `LoadOptions` đối tượng để chỉ định mật khẩu.
-3. **Một số lỗi thường gặp khi làm việc với các phiên bản Excel khác nhau là gì?**
-   - Lưu ý sự khác biệt về thông số định dạng tệp giữa các phiên bản, chẳng hạn như xử lý các dự án VBA hoặc macro.
+**Tôi phải xử lý lỗi như thế nào khi lấy phiên bản tệp Excel?**  
+Đảm bảo xử lý ngoại lệ phù hợp xung quanh mã truy cập vào thuộc tính sổ làm việc.
+
+**Aspose.Cells for Java có thể lấy thông tin từ các tệp được bảo vệ bằng mật khẩu không?**  
+Có, bạn có thể sử dụng `Workbook` với một `LoadOptions` đối tượng để chỉ định mật khẩu.
+
+**Một số lỗi thường gặp khi làm việc với các phiên bản Excel khác nhau là gì?**  
+Lưu ý sự khác biệt về thông số định dạng tệp giữa các phiên bản, chẳng hạn như xử lý các dự án VBA hoặc macro.

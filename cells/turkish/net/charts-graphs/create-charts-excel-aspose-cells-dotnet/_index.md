@@ -221,11 +221,14 @@ Bu teknikleri bir sonraki projenizde uygulayın ve iş akışınızı nasıl kol
 
 ## SSS Bölümü
 
-1. **Aspose.Cells for .NET nedir?**
-   - Geliştiricilere Microsoft Office'in kurulu olmasına gerek kalmadan Excel belgelerini program aracılığıyla düzenleme olanağı sağlayan bir kütüphanedir.
-2. **Aspose.Cells'i ticari projelerde kullanabilir miyim?**
-   - Evet, ancak Aspose web sitesinden bir lisans satın almanız veya geçici lisans başvurusunda bulunmanız gerekir.
-3. **Aspose.Cells tüm Excel grafik tiplerini destekliyor mu?**
-   - Evet, sütun, çizgi, pasta ve daha fazlası dahil olmak üzere çok çeşitli grafik türlerini destekler.
-4. **Aspose.Cells ile hangi programlama dilleri kullanılabilir?**
-   - Öncelikle C# ve VB.NET'i destekliyor ancak Java, Python ve diğer diller için de API'ler sunuyor.
+**Aspose.Cells for .NET nedir?**  
+Geliştiricilere Microsoft Office'in kurulu olmasına gerek kalmadan Excel belgelerini program aracılığıyla düzenleme olanağı sağlayan bir kütüphanedir.
+
+**Aspose.Cells'i ticari projelerde kullanabilir miyim?**  
+Evet, ancak Aspose web sitesinden bir lisans satın almanız veya geçici lisans başvurusunda bulunmanız gerekir.
+
+**Aspose.Cells tüm Excel grafik tiplerini destekliyor mu?**  
+Evet, sütun, çizgi, pasta ve daha fazlası dahil olmak üzere çok çeşitli grafik türlerini destekler.
+
+**Aspose.Cells ile hangi programlama dilleri kullanılabilir?**  
+Öncelikle C# ve VB.NET'i destekliyor ancak Java, Python ve diğer diller için de API'ler sunuyor.

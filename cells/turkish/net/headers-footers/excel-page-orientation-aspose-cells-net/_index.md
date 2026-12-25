@@ -159,16 +159,21 @@ Aspose.Cells'in yeteneklerini daha fazla keşfetmek için Excel çalışma sayfa
 **Sonraki Adımlar:** Farklı sayfa ayarlarını deneyin ve Aspose.Cells for .NET tarafından sağlanan diğer işlevleri keşfedin.
 
 ## SSS Bölümü
-1. **Birden fazla çalışma sayfasının yönünü aynı anda değiştirebilir miyim?**
-   - Evet, üzerinde yineleme yapın `Worksheets` her sayfayı ayrı ayrı değiştirmek için koleksiyon.
-2. **Kurulum sırasında bir hatayla karşılaşırsam ne olur?**
-   - Ortamınızı ve paket kurulumlarınızı doğrulayın; sorun giderme adımları için Aspose belgelerine bakın.
-3. **Farklı Excel sürümleriyle uyumluluğu nasıl sağlayabilirim?**
-   - Aspose.Cells, çok çeşitli Excel formatlarını destekler. Güvence için dosyalarınızı birden fazla sürümde test edin.
-4. **Sorun yaşarsam destek alabileceğim bir yer var mı?**
-   - Evet, ziyaret edin [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9) Topluluk uzmanlarından ve Aspose çalışanlarından yardım isteyin.
-5. **Aspose.Cells büyük Excel dosyalarını verimli bir şekilde yönetebilir mi?**
-   - Performans için optimize edilmiştir; ancak, optimum işlem hızları için aşırı büyük dosyaları parçalamayı düşünün.
+
+**Birden fazla çalışma sayfasının yönünü aynı anda değiştirebilir miyim?**  
+Evet, üzerinde yineleme yapın `Worksheets` her sayfayı ayrı ayrı değiştirmek için koleksiyon.
+
+**Kurulum sırasında bir hatayla karşılaşırsam ne olur?**  
+Ortamınızı ve paket kurulumlarınızı doğrulayın; sorun giderme adımları için Aspose belgelerine bakın.
+
+**Farklı Excel sürümleriyle uyumluluğu nasıl sağlayabilirim?**  
+Aspose.Cells, çok çeşitli Excel formatlarını destekler. Güvence için dosyalarınızı birden fazla sürümde test edin.
+
+**Sorun yaşarsam destek alabileceğim bir yer var mı?**  
+Evet, ziyaret edin [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9) Topluluk uzmanlarından ve Aspose çalışanlarından yardım isteyin.
+
+**Aspose.Cells büyük Excel dosyalarını verimli bir şekilde yönetebilir mi?**  
+Performans için optimize edilmiştir; ancak, optimum işlem hızları için aşırı büyük dosyaları parçalamayı düşünün.
 
 ## Kaynaklar
 Aspose.Cells for .NET kullanımı hakkında daha fazla bilgi için:

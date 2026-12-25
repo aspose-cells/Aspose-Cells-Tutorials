@@ -153,16 +153,21 @@ Félicitations ! Vous avez appris à charger un classeur Excel, à accéder aux
 Essayez de mettre en œuvre ces techniques dans vos projets dès aujourd’hui !
 
 ## Section FAQ
-1. **Quelle est la différence entre l’espacement des caractères et l’interligne ?**
-   - L'espacement des caractères ajuste l'espace entre les caractères ; l'espacement des lignes ajuste l'espace entre les lignes de texte.
-2. **Puis-je utiliser Aspose.Cells avec d’autres langages de programmation ?**
-   - Oui, Aspose propose des bibliothèques pour .NET, C++, Python, etc.
-3. **Une licence est-elle nécessaire pour commencer à utiliser Aspose.Cells ?**
-   - Un essai gratuit est disponible, mais pour bénéficier de toutes les fonctionnalités, vous aurez besoin d'une licence achetée ou temporaire.
-4. **Comment gérer efficacement les fichiers Excel volumineux avec Aspose.Cells ?**
-   - Utilisez des techniques de gestion de la mémoire et envisagez d’optimiser les paramètres de votre environnement Java.
-5. **Puis-je personnaliser d’autres propriétés de texte en plus de l’espacement des caractères ?**
-   - Absolument ! Vous pouvez modifier la taille, la couleur, le style et bien plus encore de la police grâce à des méthodes similaires dans Aspose.Cells.
+
+**Quelle est la différence entre l’espacement des caractères et l’interligne ?**  
+L'espacement des caractères ajuste l'espace entre les caractères ; l'espacement des lignes ajuste l'espace entre les lignes de texte.
+
+**Puis-je utiliser Aspose.Cells avec d’autres langages de programmation ?**  
+Oui, Aspose propose des bibliothèques pour .NET, C++, Python, etc.
+
+**Une licence est-elle nécessaire pour commencer à utiliser Aspose.Cells ?**  
+Un essai gratuit est disponible, mais pour bénéficier de toutes les fonctionnalités, vous aurez besoin d'une licence achetée ou temporaire.
+
+**Comment gérer efficacement les fichiers Excel volumineux avec Aspose.Cells ?**  
+Utilisez des techniques de gestion de la mémoire et envisagez d’optimiser les paramètres de votre environnement Java.
+
+**Puis-je personnaliser d’autres propriétés de texte en plus de l’espacement des caractères ?**  
+Absolument ! Vous pouvez modifier la taille, la couleur, le style et bien plus encore de la police grâce à des méthodes similaires dans Aspose.Cells.
 
 ## Ressources
 - [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/java/)

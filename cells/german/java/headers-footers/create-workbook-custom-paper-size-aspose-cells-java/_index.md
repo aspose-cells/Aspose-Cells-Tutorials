@@ -146,16 +146,21 @@ In diesem Tutorial haben wir gezeigt, wie Sie mit Aspose.Cells für Java Arbeits
 Um die Funktionen von Aspose.Cells weiter zu erkunden, tauchen Sie ein in die [Dokumentation](https://reference.aspose.com/cells/java/) oder experimentieren Sie mit verschiedenen Konfigurationen, um Ihren Anforderungen gerecht zu werden.
 
 ## FAQ-Bereich
-1. **Wie ändere ich die Standardpapiergröße?**
-   - Verwenden `customPaperSize()` Methode in der PageSetup-Klasse.
-2. **Kann Aspose.Cells große Excel-Dateien effizient verarbeiten?**
-   - Ja, es ist für die Verarbeitung großer Datensätze mit optimierter Leistung konzipiert.
-3. **Ist für die Nutzung von Aspose.Cells eine Lizenz erforderlich?**
-   - Eine kostenlose Testversion ist verfügbar. Für die kommerzielle Nutzung ist jedoch eine Lizenz erforderlich.
-4. **Wie konvertiere ich eine Excel-Datei mit Java in PDF?**
-   - Nutzen Sie die `save()` Methode mit `SaveFormat.PDF`.
-5. **Welche Probleme treten häufig beim Festlegen benutzerdefinierter Papierformate auf?**
-   - Stellen Sie sicher, dass die Abmessungen mit den Druckerfunktionen übereinstimmen, und überprüfen Sie die Einrichtung Ihrer Umgebung.
+
+**Wie ändere ich die Standardpapiergröße?**  
+Verwenden `customPaperSize()` Methode in der PageSetup-Klasse.
+
+**Kann Aspose.Cells große Excel-Dateien effizient verarbeiten?**  
+Ja, es ist für die Verarbeitung großer Datensätze mit optimierter Leistung konzipiert.
+
+**Ist für die Nutzung von Aspose.Cells eine Lizenz erforderlich?**  
+Eine kostenlose Testversion ist verfügbar. Für die kommerzielle Nutzung ist jedoch eine Lizenz erforderlich.
+
+**Wie konvertiere ich eine Excel-Datei mit Java in PDF?**  
+Nutzen Sie die `save()` Methode mit `SaveFormat.PDF`.
+
+**Welche Probleme treten häufig beim Festlegen benutzerdefinierter Papierformate auf?**  
+Stellen Sie sicher, dass die Abmessungen mit den Druckerfunktionen übereinstimmen, und überprüfen Sie die Einrichtung Ihrer Umgebung.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/cells/java/)

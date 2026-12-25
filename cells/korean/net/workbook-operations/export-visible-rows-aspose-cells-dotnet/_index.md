@@ -125,16 +125,20 @@ Aspose.Cells를 사용할 때 최적의 성능을 얻으려면:
 
 ## FAQ 섹션
 
-1. **Aspose.Cells for .NET이란 무엇인가요?** 
-   .NET 애플리케이션에서 Excel 파일을 프로그래밍 방식으로 만들고, 수정하고, 변환하기 위한 강력한 라이브러리입니다.
-2. **Aspose.Cells를 체험판으로 사용할 수 있나요?**
-   네, Aspose.Cells의 기능을 테스트하려면 무료 평가판을 다운로드하세요. [여기](https://releases.aspose.com/cells/net/).
-3. **Aspose.Cells를 사용하여 대용량 Excel 파일을 효율적으로 처리하려면 어떻게 해야 하나요?**
-   데이터 내보내기에 특정 범위를 사용하고 객체를 적절하게 삭제하여 메모리를 관리합니다.
-4. **Excel 시트에서 보이는 행만 내보낼 수 있나요?**
-   물론입니다. `ExportTableOptions` 설정할 수 있습니다 `PlotVisibleRows` 사실입니다.
-5. **Aspose.Cells for .NET을 사용하는 데 문제가 발생하면 어디에서 지원을 받을 수 있나요?**
-   방문하세요 [Aspose 포럼](https://forum.aspose.com/c/cells/9) 커뮤니티와 공식적인 지원을 위해.
+**Aspose.Cells for .NET이란 무엇인가요?**  
+.NET 애플리케이션에서 Excel 파일을 프로그래밍 방식으로 만들고, 수정하고, 변환하기 위한 강력한 라이브러리입니다.
+
+**Aspose.Cells를 체험판으로 사용할 수 있나요?**  
+네, Aspose.Cells의 기능을 테스트하려면 무료 평가판을 다운로드하세요. [여기](https://releases.aspose.com/cells/net/).
+
+**Aspose.Cells를 사용하여 대용량 Excel 파일을 효율적으로 처리하려면 어떻게 해야 하나요?**  
+데이터 내보내기에 특정 범위를 사용하고 객체를 적절하게 삭제하여 메모리를 관리합니다.
+
+**Excel 시트에서 보이는 행만 내보낼 수 있나요?**  
+물론입니다. `ExportTableOptions` 설정할 수 있습니다 `PlotVisibleRows` 사실입니다.
+
+**Aspose.Cells for .NET을 사용하는 데 문제가 발생하면 어디에서 지원을 받을 수 있나요?**  
+방문하세요 [Aspose 포럼](https://forum.aspose.com/c/cells/9) 커뮤니티와 공식적인 지원을 위해.
 
 ## 자원
 

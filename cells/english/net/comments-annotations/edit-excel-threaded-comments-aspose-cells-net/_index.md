@@ -169,20 +169,20 @@ Editing threaded comments in Excel with Aspose.Cells simplifies collaboration an
 
 ## FAQ Section
 
-1. **What is the advantage of using Aspose.Cells for editing threaded comments?**
-   - Automates repetitive tasks, saving time and reducing errors compared to manual edits.
-   
-2. **Can I edit multiple threaded comments at once?**
-   - While this tutorial focuses on single-cell comments, you can loop through cells or worksheets to apply similar logic.
+**What is the advantage of using Aspose.Cells for editing threaded comments?**  
+Automates repetitive tasks, saving time and reducing errors compared to manual edits.
 
-3. **Is Aspose.Cells .NET compatible with all Excel file formats?**
-   - Yes, it supports various formats like XLSX, XLS, and CSV.
-   
-4. **How do I handle licensing for a commercial application?**
-   - Purchase a full license through the [Aspose purchase page](https://purchase.aspose.com/buy).
+**Can I edit multiple threaded comments at once?**  
+While this tutorial focuses on single-cell comments, you can loop through cells or worksheets to apply similar logic.
 
-5. **What if my threaded comments need to be accessed by users with different versions of Excel?**
-   - Aspose.Cells ensures compatibility across various Excel versions, offering consistent functionality.
+**Is Aspose.Cells .NET compatible with all Excel file formats?**  
+Yes, it supports various formats like XLSX, XLS, and CSV.
+
+**How do I handle licensing for a commercial application?**  
+Purchase a full license through the [Aspose purchase page](https://purchase.aspose.com/buy).
+
+**What if my threaded comments need to be accessed by users with different versions of Excel?**  
+Aspose.Cells ensures compatibility across various Excel versions, offering consistent functionality.
 
 ## Resources
 

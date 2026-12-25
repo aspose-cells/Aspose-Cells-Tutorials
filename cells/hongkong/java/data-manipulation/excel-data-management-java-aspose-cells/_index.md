@@ -149,16 +149,21 @@ for (int row = 0; row <= cells.getMaxDataRow(); row++) { // 循環遍歷每一�
 準備好控制您的 Excel 資料了嗎？深入了解 Aspose.Cells [官方文檔](https://reference。aspose.com/cells/java/).
 
 ## 常見問題部分
-1. **什麼是 Aspose.Cells for Java？**  
-   一個用於在 Java 應用程式中以程式設計方式管理 Excel 檔案的強大程式庫。
-2. **如何安裝 Aspose.Cells？**  
-   使用如上所示的 Maven 或 Gradle 依賴項，並確保您擁有正確的版本。
-3. **我可以在沒有許可證的情況下使用 Aspose.Cells 嗎？**  
-   是的，但有限制。考慮申請臨時許可證來解鎖全部功能。
-4. **如何僅迭代非空單元格？**  
-   使用 `getMaxDataRow` 和 `getMaxDataColumn` 限制循環的方法。
-5. **性能最佳實務有哪些？**  
-   高效的記憶體管理、批次和最佳化迭代是關鍵。
+
+**什麼是 Aspose.Cells for Java？**  
+一個用於在 Java 應用程式中以程式設計方式管理 Excel 檔案的強大程式庫。
+
+**如何安裝 Aspose.Cells？**  
+使用如上所示的 Maven 或 Gradle 依賴項，並確保您擁有正確的版本。
+
+**我可以在沒有許可證的情況下使用 Aspose.Cells 嗎？**  
+是的，但有限制。考慮申請臨時許可證來解鎖全部功能。
+
+**如何僅迭代非空單元格？**  
+使用 `getMaxDataRow` 和 `getMaxDataColumn` 限制循環的方法。
+
+**性能最佳實務有哪些？**  
+高效的記憶體管理、批次和最佳化迭代是關鍵。
 
 ## 資源
 - **文件:** [Aspose.Cells Java文檔](https://reference.aspose.com/cells/java/)

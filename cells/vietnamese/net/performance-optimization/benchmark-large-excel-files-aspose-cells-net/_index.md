@@ -164,16 +164,20 @@ Khám phá các tính năng bổ sung của Aspose.Cells để nâng cao hơn n�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để xử lý các tệp rất lớn bằng Aspose.Cells?**
-   - Sử dụng xử lý khối và tối ưu hóa việc sử dụng bộ nhớ để xử lý tốt hơn.
-2. **Aspose.Cells có thể được tích hợp vào các ứng dụng web không?**
-   - Có, nó có thể được tích hợp liền mạch cho các tác vụ xử lý ở phía sau.
-3. **Có những tùy chọn cấp phép nào cho Aspose.Cells?**
-   - Các tùy chọn bao gồm dùng thử miễn phí, giấy phép tạm thời hoặc mua đăng ký.
-4. **Tôi có được hỗ trợ nếu gặp vấn đề không?**
-   - Bạn có thể tìm thấy sự trợ giúp trên [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9).
-5. **Aspose.Cells có thể xử lý các định dạng Excel khác nhau không?**
-   - Có, nó hỗ trợ nhiều định dạng khác nhau bao gồm XLSX, XLSB và CSV.
+**Làm thế nào để xử lý các tệp rất lớn bằng Aspose.Cells?**  
+Sử dụng xử lý khối và tối ưu hóa việc sử dụng bộ nhớ để xử lý tốt hơn.
+
+**Aspose.Cells có thể được tích hợp vào các ứng dụng web không?**  
+Có, nó có thể được tích hợp liền mạch cho các tác vụ xử lý ở phía sau.
+
+**Có những tùy chọn cấp phép nào cho Aspose.Cells?**  
+Các tùy chọn bao gồm dùng thử miễn phí, giấy phép tạm thời hoặc mua đăng ký.
+
+**Tôi có được hỗ trợ nếu gặp vấn đề không?**  
+Bạn có thể tìm thấy sự trợ giúp trên [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9).
+
+**Aspose.Cells có thể xử lý các định dạng Excel khác nhau không?**  
+Có, nó hỗ trợ nhiều định dạng khác nhau bao gồm XLSX, XLSB và CSV.
 
 ## Tài nguyên
 

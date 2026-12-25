@@ -123,20 +123,20 @@ Készen állsz a diagramok konvertálására? Próbáld ki, és fedezd fel az ad
 
 ## GYIK szekció
 
-1. **Milyen fájlformátumokba konvertálhatok diagramokat az Aspose.Cells for .NET használatával?**
-   - A diagramokat különféle képformátumokba konvertálhatja, beleértve a JPEG, PNG, BMP és egyebeket.
+**Milyen fájlformátumokba konvertálhatok diagramokat az Aspose.Cells for .NET használatával?**  
+A diagramokat különféle képformátumokba konvertálhatja, beleértve a JPEG, PNG, BMP és egyebeket.
 
-2. **Használhatom az Aspose.Cells-t kereskedelmi projektekhez?**
-   - Igen, de érvényes licencre lesz szükséged. Fontold meg a megvásárlását, ha a projekted hosszú távú.
+**Használhatom az Aspose.Cells-t kereskedelmi projektekhez?**  
+Igen, de érvényes licencre lesz szükséged. Fontold meg a megvásárlását, ha a projekted hosszú távú.
 
-3. **Hogyan kezeljem a konvertálási folyamat során felmerülő hibákat?**
-   - Használj try-catch blokkokat C#-ban a kivételek hatékony rögzítéséhez és kezeléséhez.
+**Hogyan kezeljem a konvertálási folyamat során felmerülő hibákat?**  
+Használj try-catch blokkokat C#-ban a kivételek hatékony rögzítéséhez és kezeléséhez.
 
-4. **Lehetséges hatékonyan konvertálni diagramokat nagy Excel fájlokból?**
-   - Igen, csak a szükséges munkalapok betöltésével és az erőforrás-felhasználás optimalizálásával.
+**Lehetséges hatékonyan konvertálni diagramokat nagy Excel fájlokból?**  
+Igen, csak a szükséges munkalapok betöltésével és az erőforrás-felhasználás optimalizálásával.
 
-5. **Integrálható-e az Aspose.Cells for .NET más rendszerekkel?**
-   - Abszolút! Különféle integrációkat támogat, ami növeli a hasznosságát összetett projektekben.
+**Integrálható-e az Aspose.Cells for .NET más rendszerekkel?**  
+Abszolút! Különféle integrációkat támogat, ami növeli a hasznosságát összetett projektekben.
 
 ## Erőforrás
 

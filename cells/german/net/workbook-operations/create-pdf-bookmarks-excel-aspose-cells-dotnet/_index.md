@@ -183,20 +183,20 @@ Gehen Sie noch einen Schritt weiter, indem Sie andere Systeme integrieren oder d
 
 ## FAQ-Bereich
 
-1. **Was ist der primäre Anwendungsfall für PDF-Lesezeichen in Excel-Dateien?**
-   - Um die Navigation innerhalb komplexer Dokumente zu verbessern und Benutzern das direkte Springen zu bestimmten Abschnitten oder Datenpunkten zu ermöglichen.
+**Was ist der primäre Anwendungsfall für PDF-Lesezeichen in Excel-Dateien?**  
+Um die Navigation innerhalb komplexer Dokumente zu verbessern und Benutzern das direkte Springen zu bestimmten Abschnitten oder Datenpunkten zu ermöglichen.
 
-2. **Kann ich Lesezeichen erstellen, ohne Code zu schreiben?**
-   - Aspose.Cells erfordert programmgesteuerten Zugriff, vereinfacht den Prozess jedoch durch seine API im Vergleich zu manuellen Methoden.
+**Kann ich Lesezeichen erstellen, ohne Code zu schreiben?**  
+Aspose.Cells erfordert programmgesteuerten Zugriff, vereinfacht den Prozess jedoch durch seine API im Vergleich zu manuellen Methoden.
 
-3. **Wie gehe ich mit großen Excel-Dateien um, wenn ich PDFs mit Lesezeichen erstelle?**
-   - Laden Sie nur die erforderlichen Arbeitsblätter und optimieren Sie Ihre Datenverarbeitung, um den Speicher effizient zu verwalten.
+**Wie gehe ich mit großen Excel-Dateien um, wenn ich PDFs mit Lesezeichen erstelle?**  
+Laden Sie nur die erforderlichen Arbeitsblätter und optimieren Sie Ihre Datenverarbeitung, um den Speicher effizient zu verwalten.
 
-4. **Gibt es Einschränkungen hinsichtlich der Verschachtelungsebenen von Lesezeichen in Aspose.Cells für .NET?**
-   - Obwohl es keine expliziten Beschränkungen gibt, sollten Sie beim Entwurf tief verschachtelter Strukturen die Benutzererfahrung und die Lesbarkeit des Dokuments berücksichtigen.
+**Gibt es Einschränkungen hinsichtlich der Verschachtelungsebenen von Lesezeichen in Aspose.Cells für .NET?**  
+Obwohl es keine expliziten Beschränkungen gibt, sollten Sie beim Entwurf tief verschachtelter Strukturen die Benutzererfahrung und die Lesbarkeit des Dokuments berücksichtigen.
 
-5. **Welche weiteren Funktionen bietet Aspose.Cells für die PDF-Konvertierung?**
-   - Es unterstützt verschiedene Optionen wie das Anpassen von Seiteneinstellungen, das Einbetten von Schriftarten und das Hinzufügen von Wasserzeichen zu Ihren PDFs.
+**Welche weiteren Funktionen bietet Aspose.Cells für die PDF-Konvertierung?**  
+Es unterstützt verschiedene Optionen wie das Anpassen von Seiteneinstellungen, das Einbetten von Schriftarten und das Hinzufügen von Wasserzeichen zu Ihren PDFs.
 
 ## Ressourcen
 

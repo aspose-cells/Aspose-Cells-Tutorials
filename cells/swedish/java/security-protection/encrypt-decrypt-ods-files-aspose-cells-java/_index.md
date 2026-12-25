@@ -145,16 +145,21 @@ Du har nu lärt dig hur man krypterar och dekrypterar ODS-filer med Aspose.Cells
 **Nästa steg**Experimentera med olika konfigurationer och integrera dessa funktioner i dina projekt.
 
 ## FAQ-sektion
-1. **Kan jag använda detta med Excel-filer?**
-   - Ja, Aspose.Cells stöder både ODS- och Excel-format.
-2. **Vad händer om lösenordet förloras under dekryptering?**
-   - Utan rätt lösenord kan du inte dekryptera filen. Förvara alltid lösenord på ett säkert sätt.
-3. **Hur påverkar kryptering filstorleken?**
-   - Kryptering kan öka filstorleken något på grund av tillagda säkerhetslager.
-4. **Är Aspose.Cells gratis?**
-   - En testversion finns tillgänglig, men för alla funktioner kan du överväga att köpa en licens.
-5. **Vilka är systemkraven?**
-   - Se till att du har Java och en IDE som är kompatibel med dina projektbehov.
+
+**Kan jag använda detta med Excel-filer?**  
+Ja, Aspose.Cells stöder både ODS- och Excel-format.
+
+**Vad händer om lösenordet förloras under dekryptering?**  
+Utan rätt lösenord kan du inte dekryptera filen. Förvara alltid lösenord på ett säkert sätt.
+
+**Hur påverkar kryptering filstorleken?**  
+Kryptering kan öka filstorleken något på grund av tillagda säkerhetslager.
+
+**Är Aspose.Cells gratis?**  
+En testversion finns tillgänglig, men för alla funktioner kan du överväga att köpa en licens.
+
+**Vilka är systemkraven?**  
+Se till att du har Java och en IDE som är kompatibel med dina projektbehov.
 
 ## Resurser
 - **Dokumentation**: [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/java/)

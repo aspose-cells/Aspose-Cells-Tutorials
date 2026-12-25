@@ -178,16 +178,20 @@ Możesz kontynuować naukę, integrując te techniki w większych aplikacjach lu
 
 ## Sekcja FAQ
 
-1. **Do czego służy Aspose.Cells for Java?**
-   - To potężna biblioteka umożliwiająca zarządzanie plikami Excela, w tym programowe tworzenie, modyfikowanie i wyodrębnianie danych.
-2. **Jak obsługiwać duże zbiory danych XML w skoroszytach?**
-   - Rozważ podzielenie zbioru danych na mniejsze części lub zoptymalizowanie schematu w celu zwiększenia wydajności.
-3. **Czy mogę modyfikować istniejące części XML po ich dodaniu?**
-   - Tak, możesz je pobrać i aktualizować według potrzeb, używając ich unikalnych identyfikatorów.
-4. **Jakie są najczęstsze problemy z Aspose.Cells Java?**
-   - Ograniczenia licencyjne w okresach próbnych, zarządzanie pamięcią w przypadku dużych zestawów danych i zgodność wersji.
-5. **Gdzie mogę uzyskać pomoc, jeśli napotkam problemy?**
-   - Odwiedź [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9) aby uzyskać pomoc zarówno od ekspertów Aspose, jak i członków społeczności.
+**Do czego służy Aspose.Cells for Java?**  
+To potężna biblioteka umożliwiająca zarządzanie plikami Excela, w tym programowe tworzenie, modyfikowanie i wyodrębnianie danych.
+
+**Jak obsługiwać duże zbiory danych XML w skoroszytach?**  
+Rozważ podzielenie zbioru danych na mniejsze części lub zoptymalizowanie schematu w celu zwiększenia wydajności.
+
+**Czy mogę modyfikować istniejące części XML po ich dodaniu?**  
+Tak, możesz je pobrać i aktualizować według potrzeb, używając ich unikalnych identyfikatorów.
+
+**Jakie są najczęstsze problemy z Aspose.Cells Java?**  
+Ograniczenia licencyjne w okresach próbnych, zarządzanie pamięcią w przypadku dużych zestawów danych i zgodność wersji.
+
+**Gdzie mogę uzyskać pomoc, jeśli napotkam problemy?**  
+Odwiedź [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9) aby uzyskać pomoc zarówno od ekspertów Aspose, jak i członków społeczności.
 
 ## Zasoby
 - **Dokumentacja**:Kompleksowe przewodniki i odniesienia do API na stronie [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/java/)

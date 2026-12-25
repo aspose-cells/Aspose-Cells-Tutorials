@@ -145,16 +145,21 @@ Bạn đã học thành công cách hiển thị các trang tuần tự giới h
 - Khám phá các khả năng khác của Aspose.Cells như thao tác dữ liệu và tạo biểu đồ.
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để hiển thị các trang không theo trình tự?**
-   - Sử dụng nhiều `ImageOrPrintOptions` cấu hình và lặp qua chúng để đạt được kết xuất không tuần tự.
-2. **Tôi có thể sử dụng phương pháp này với các tệp Excel lớn không?**
-   - Có, nhưng hãy đảm bảo rằng tài nguyên hệ thống của bạn đủ để xử lý hiệu quả các bảng tính lớn hơn.
-3. **Có thể hiển thị sang các định dạng khác ngoài PNG không?**
-   - Chắc chắn rồi! Aspose.Cells hỗ trợ nhiều định dạng hình ảnh như JPEG và BMP.
-4. **Tôi phải làm sao nếu gặp lỗi hiển thị?**
-   - Kiểm tra cài đặt bố cục trang của sổ làm việc và đảm bảo chúng phù hợp với tùy chọn hiển thị của bạn.
-5. **Tôi có thể tối ưu hóa hiệu suất hơn nữa bằng cách nào?**
-   - Thử nghiệm với các tham số bộ nhớ JVM và cân nhắc việc chia nhỏ các sổ làm việc lớn thành các phần nhỏ hơn để xử lý.
+
+**Làm thế nào để hiển thị các trang không theo trình tự?**  
+Sử dụng nhiều `ImageOrPrintOptions` cấu hình và lặp qua chúng để đạt được kết xuất không tuần tự.
+
+**Tôi có thể sử dụng phương pháp này với các tệp Excel lớn không?**  
+Có, nhưng hãy đảm bảo rằng tài nguyên hệ thống của bạn đủ để xử lý hiệu quả các bảng tính lớn hơn.
+
+**Có thể hiển thị sang các định dạng khác ngoài PNG không?**  
+Chắc chắn rồi! Aspose.Cells hỗ trợ nhiều định dạng hình ảnh như JPEG và BMP.
+
+**Tôi phải làm sao nếu gặp lỗi hiển thị?**  
+Kiểm tra cài đặt bố cục trang của sổ làm việc và đảm bảo chúng phù hợp với tùy chọn hiển thị của bạn.
+
+**Tôi có thể tối ưu hóa hiệu suất hơn nữa bằng cách nào?**  
+Thử nghiệm với các tham số bộ nhớ JVM và cân nhắc việc chia nhỏ các sổ làm việc lớn thành các phần nhỏ hơn để xử lý.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/cells/java/)

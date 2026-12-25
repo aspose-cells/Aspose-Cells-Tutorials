@@ -152,16 +152,20 @@ Siap untuk mencobanya? Menerapkan fungsi FORMULA TEXT dalam proyek Anda mudah di
 
 ## GYIK szekció
 
-1. **Apa sajakah penggunaan umum untuk mengekstrak teks rumus?**
-   - Audit, dokumentasi, dan debugging file Excel.
-2. **Hogyan kezelhetek nagyméretű Excel fájlokat hatékonyan az Aspose.Cells segítségével?**
-   - Gunakan aliran alih-alih operasi file untuk menghemat memori.
-3. **Dapatkah saya mengintegrasikan Aspose.Cells dengan bahasa pemrograman lain?**
-   - Ya, Aspose menyediakan pustaka untuk Java, C++, dan banyak lagi.
-4. **Apa yang harus saya lakukan jika rumus saya tidak menghitung dengan benar?**
-   - Pastikan sintaksisnya benar dan referensinya akurat.
-5. **Di mana saya dapat menemukan dukungan jika saya mengalami masalah?**
-   - Kunjungi forum Aspose atau periksa dokumentasi resmi mereka untuk panduan.
+**Apa sajakah penggunaan umum untuk mengekstrak teks rumus?**  
+Audit, dokumentasi, dan debugging file Excel.
+
+**Hogyan kezelhetek nagyméretű Excel fájlokat hatékonyan az Aspose.Cells segítségével?**  
+Gunakan aliran alih-alih operasi file untuk menghemat memori.
+
+**Dapatkah saya mengintegrasikan Aspose.Cells dengan bahasa pemrograman lain?**  
+Ya, Aspose menyediakan pustaka untuk Java, C++, dan banyak lagi.
+
+**Apa yang harus saya lakukan jika rumus saya tidak menghitung dengan benar?**  
+Pastikan sintaksisnya benar dan referensinya akurat.
+
+**Di mana saya dapat menemukan dukungan jika saya mengalami masalah?**  
+Kunjungi forum Aspose atau periksa dokumentasi resmi mereka untuk panduan.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/net/)

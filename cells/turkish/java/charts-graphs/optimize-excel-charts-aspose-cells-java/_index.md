@@ -183,20 +183,20 @@ Bu eğitimde, başlıkları ayarlayarak, eksen etiketlerini özelleştirerek ve 
 
 ## SSS Bölümü (H2)
 
-1. **Java için Aspose.Cells'i nasıl yüklerim?** 
-   Bağımlılık olarak eklemek için kurulum bölümünde verilen Maven veya Gradle talimatlarını izleyin.
+**Java için Aspose.Cells'i nasıl yüklerim?**  
+Bağımlılık olarak eklemek için kurulum bölümünde verilen Maven veya Gradle talimatlarını izleyin.
 
-2. **Lisans satın almadan Aspose.Cells'i hemen kullanabilir miyim?**
-   Evet, Aspose'un web sitesinden ücretsiz deneme sürümünü indirebilir ve geçici lisans alabilirsiniz.
+**Lisans satın almadan Aspose.Cells'i hemen kullanabilir miyim?**  
+Evet, Aspose'un web sitesinden ücretsiz deneme sürümünü indirebilir ve geçici lisans alabilirsiniz.
 
-3. **Grafik başlıklarını ayarlarken karşılaşılan yaygın sorunlar nelerdir?**
-   Veri aralığınızın doğru bir şekilde belirtildiğinden ve grafik nesnesinin düzgün bir şekilde örnekleştirildiğinden emin olun.
+**Grafik başlıklarını ayarlarken karşılaşılan yaygın sorunlar nelerdir?**  
+Veri aralığınızın doğru bir şekilde belirtildiğinden ve grafik nesnesinin düzgün bir şekilde örnekleştirildiğinden emin olun.
 
-4. **Grafiklerimde eksen başlıklarını nasıl özelleştirebilirim?**
-   Kullanmak `getCategoryAxis()` Ve `getValueAxis()` Her iki eksen için de başlıklara erişim ve ayar yöntemleri.
+**Grafiklerimde eksen başlıklarını nasıl özelleştirebilirim?**  
+Kullanmak `getCategoryAxis()` Ve `getValueAxis()` Her iki eksen için de başlıklara erişim ve ayar yöntemleri.
 
-5. **Koşullara bağlı olarak seri renklerini dinamik olarak değiştirmek mümkün müdür?**
-   Evet, Java kodunuzda seri renklerini programlı olarak ayarlamak için koşullu mantığı kullanabilirsiniz.
+**Koşullara bağlı olarak seri renklerini dinamik olarak değiştirmek mümkün müdür?**  
+Evet, Java kodunuzda seri renklerini programlı olarak ayarlamak için koşullu mantığı kullanabilirsiniz.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Cells Java API](https://reference.aspose.com/cells/java/)

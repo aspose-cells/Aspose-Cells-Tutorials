@@ -142,20 +142,20 @@ Sonraki adımlar, hücreleri biçimlendirme veya Aspose.Cells kullanarak grafikl
 
 ## SSS Bölümü
 
-1. **Çalışma sayfası çalıştırıldıktan sonra hala korunuyorsa ne olur? `Unprotect()`?**
-   - Çalışma kitabı düzeyinde parolalar gibi ek korumaların olmadığından emin olun.
-   
-2. **Excel dosyalarını Excel 97-2003 dışındaki formatlarda kaydedebilir miyim?**
-   - Evet, Aspose.Cells XLSX, CSV ve daha fazlası dahil olmak üzere çeşitli formatları destekler.
+**Çalışma sayfası çalıştırıldıktan sonra hala korunuyorsa ne olur? `Unprotect()`?**  
+Çalışma kitabı düzeyinde parolalar gibi ek korumaların olmadığından emin olun.
 
-3. **Aspose.Cells ile büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**
-   - Tüm çalışma kitaplarını belleğe yüklemek yerine, veri akışı gibi belleği verimli kullanan uygulamaları kullanın.
+**Excel dosyalarını Excel 97-2003 dışındaki formatlarda kaydedebilir miyim?**  
+Evet, Aspose.Cells XLSX, CSV ve daha fazlası dahil olmak üzere çeşitli formatları destekler.
 
-4. **Tüm işlevler için lisansa sahip olmak gerekli mi?**
-   - Bazı gelişmiş özellikler geçerli bir lisans gerektirir, ancak temel işlemler ücretsiz deneme sürümünü kullanarak test edilebilir.
+**Aspose.Cells ile büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**  
+Tüm çalışma kitaplarını belleğe yüklemek yerine, veri akışı gibi belleği verimli kullanan uygulamaları kullanın.
 
-5. **Çalışma kitabı düzenleme sırasında hatalarla karşılaşırsam ne olur?**
-   - İpuçları için hata mesajlarını kontrol edin ve şuraya bakın: [Aspose'un belgeleri](https://reference.aspose.com/cells/net/) veya [destek forumu](https://forum.aspose.com/c/cells/9).
+**Tüm işlevler için lisansa sahip olmak gerekli mi?**  
+Bazı gelişmiş özellikler geçerli bir lisans gerektirir, ancak temel işlemler ücretsiz deneme sürümünü kullanarak test edilebilir.
+
+**Çalışma kitabı düzenleme sırasında hatalarla karşılaşırsam ne olur?**  
+İpuçları için hata mesajlarını kontrol edin ve şuraya bakın: [Aspose'un belgeleri](https://reference.aspose.com/cells/net/) veya [destek forumu](https://forum.aspose.com/c/cells/9).
 
 ## Kaynaklar
 

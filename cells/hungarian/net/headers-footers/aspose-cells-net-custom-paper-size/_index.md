@@ -119,16 +119,22 @@ Az Aspose.Cells segítségével egyéni papírméretet beállíthat egyszerű, m
 
 Készen állsz kipróbálni? Kezdd el az egyéni papírméret-beállítások beállítását még ma!
 ## GYIK szekció
-1. **Hogyan állíthatok be egyéni papírméretet hüvelykben?**
-   - Használd a `PageSetup.CustomPaperSize` metódus, amely paraméterként adja meg a dimenziókat.
-2. **Az Aspose.Cells a PDF-en kívül más fájlformátumokat is tud kezelni?**
-   - Igen, támogatja a különféle formátumokat, például az Excelt, a CSV-t és egyebeket.
-3. **Mi van, ha a dokumentumaim meghaladják a memóriakorlátot?**
-   - Fontolja meg a kód optimalizálását vagy egy ideiglenes licenc használatát a nagyobb kapacitás érdekében.
-4. **Hol találok támogatást, ha problémáim vannak?**
-   - Látogassa meg a [Aspose fórum](https://forum.aspose.com/c/cells/9) közösségi és szakmai segítségért.
-5. **Van mód az Aspose.Cells funkcióinak tesztelésére vásárlás előtt?**
-   - Igen, elkezdheti egy ingyenes próbaverzióval, vagy kérhet ideiglenes licencet.
+
+**Hogyan állíthatok be egyéni papírméretet hüvelykben?**  
+Használd a `PageSetup.CustomPaperSize` metódus, amely paraméterként adja meg a dimenziókat.
+
+**Az Aspose.Cells a PDF-en kívül más fájlformátumokat is tud kezelni?**  
+Igen, támogatja a különféle formátumokat, például az Excelt, a CSV-t és egyebeket.
+
+**Mi van, ha a dokumentumaim meghaladják a memóriakorlátot?**  
+Fontolja meg a kód optimalizálását vagy egy ideiglenes licenc használatát a nagyobb kapacitás érdekében.
+
+**Hol találok támogatást, ha problémáim vannak?**  
+Látogassa meg a [Aspose fórum](https://forum.aspose.com/c/cells/9) közösségi és szakmai segítségért.
+
+**Van mód az Aspose.Cells funkcióinak tesztelésére vásárlás előtt?**  
+Igen, elkezdheti egy ingyenes próbaverzióval, vagy kérhet ideiglenes licencet.
+
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells .NET referencia](https://reference.aspose.com/cells/net/)
 - **Letöltés**: [Aspose kiadások .NET-hez](https://releases.aspose.com/cells/net/)

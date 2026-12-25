@@ -133,20 +133,21 @@ Hãy cân nhắc khám phá các tính năng bổ sung của Aspose.Cells như n
 **Kêu gọi hành động:** Hãy thử triển khai giải pháp này vào dự án tiếp theo của bạn để tận mắt trải nghiệm những lợi ích!
 
 ## Phần Câu hỏi thường gặp (H2)
-1. **Làm thế nào để xử lý các tệp Excel lớn bằng Aspose.Cells?**
-   - Sử dụng tính năng phát trực tuyến và tối ưu hóa cài đặt bộ nhớ để có hiệu suất tốt hơn.
 
-2. **Tôi có thể xuất dữ liệu từ cơ sở dữ liệu trực tiếp sang tệp Excel bằng Aspose.Cells không?**
-   - Có, hãy tích hợp các truy vấn cơ sở dữ liệu vào quy trình tạo sổ làm việc.
+**Làm thế nào để xử lý các tệp Excel lớn bằng Aspose.Cells?**  
+Sử dụng tính năng phát trực tuyến và tối ưu hóa cài đặt bộ nhớ để có hiệu suất tốt hơn.
 
-3. **Aspose.Cells có thể lưu tệp ở những định dạng nào?**
-   - Hỗ trợ nhiều định dạng khác nhau như XLSX, CSV, PDF, v.v.
+**Tôi có thể xuất dữ liệu từ cơ sở dữ liệu trực tiếp sang tệp Excel bằng Aspose.Cells không?**  
+Có, hãy tích hợp các truy vấn cơ sở dữ liệu vào quy trình tạo sổ làm việc.
 
-4. **Có hỗ trợ định dạng tùy chỉnh trong các tệp Excel đã xuất không?**
-   - Hoàn toàn có thể, hãy sử dụng các tùy chọn kiểu dáng do Aspose.Cells cung cấp để tùy chỉnh bảng tính của bạn.
+**Aspose.Cells có thể lưu tệp ở những định dạng nào?**  
+Hỗ trợ nhiều định dạng khác nhau như XLSX, CSV, PDF, v.v.
 
-5. **Làm thế nào để khắc phục lỗi xuất tệp?**
-   - Kiểm tra quyền của máy chủ, đảm bảo khởi tạo đúng cách `HttpResponse` đối tượng và xem lại nhật ký lỗi để biết thông báo chi tiết.
+**Có hỗ trợ định dạng tùy chỉnh trong các tệp Excel đã xuất không?**  
+Hoàn toàn có thể, hãy sử dụng các tùy chọn kiểu dáng do Aspose.Cells cung cấp để tùy chỉnh bảng tính của bạn.
+
+**Làm thế nào để khắc phục lỗi xuất tệp?**  
+Kiểm tra quyền của máy chủ, đảm bảo khởi tạo đúng cách `HttpResponse` đối tượng và xem lại nhật ký lỗi để biết thông báo chi tiết.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/)

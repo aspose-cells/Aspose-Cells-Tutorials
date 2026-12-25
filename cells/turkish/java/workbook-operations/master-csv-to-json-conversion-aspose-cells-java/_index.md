@@ -152,16 +152,21 @@ Bu kılavuzu takip ederek, Java için Aspose.Cells kullanarak CSV'yi JSON'a dön
 Özel ihtiyaçlarınızı karşılamak için bu temeli denemekten ve genişletmekten çekinmeyin!
 
 ## SSS Bölümü
-1. **CSV'yi JSON'a dönüştürmek için Aspose.Cells kullanmanın temel faydası nedir?**
-   - Çeşitli Excel ile ilgili görevler için sağlam destekle veri dönüşümünü basitleştirir, üretkenliği ve uyumluluğu artırır.
-2. **Büyük CSV dosyalarını bellek sorunları yaşamadan dönüştürebilir miyim?**
-   - Evet, toplu işlem ve verimli kaynak yönetimi teknikleriyle bellek kullanımını optimize ederek.
-3. **JSON çıktı formatını özelleştirmek mümkün mü?**
-   - Kesinlikle, kullanarak `ExportRangeToJsonOptions` JSON yapısının özel olarak yapılandırılmasına olanak tanır.
-4. **Farklı ayırıcılara sahip CSV dosyalarını nasıl işlerim?**
-   - Ayarla `LoadOptions` dosya yükleme sırasında ihtiyaç duyulduğunda özel sınırlayıcıları belirtmek için.
-5. **Java ortamım belirli kütüphane sürümlerini desteklemiyorsa ne olur?**
-   - Uyumluluğu sağlamak için Aspose'un belgelerine başvurun ve JDK'nızı güncellemeyi veya uyumlu kütüphane sürümlerini kullanmayı düşünün.
+
+**CSV'yi JSON'a dönüştürmek için Aspose.Cells kullanmanın temel faydası nedir?**  
+Çeşitli Excel ile ilgili görevler için sağlam destekle veri dönüşümünü basitleştirir, üretkenliği ve uyumluluğu artırır.
+
+**Büyük CSV dosyalarını bellek sorunları yaşamadan dönüştürebilir miyim?**  
+Evet, toplu işlem ve verimli kaynak yönetimi teknikleriyle bellek kullanımını optimize ederek.
+
+**JSON çıktı formatını özelleştirmek mümkün mü?**  
+Kesinlikle, kullanarak `ExportRangeToJsonOptions` JSON yapısının özel olarak yapılandırılmasına olanak tanır.
+
+**Farklı ayırıcılara sahip CSV dosyalarını nasıl işlerim?**  
+Ayarla `LoadOptions` dosya yükleme sırasında ihtiyaç duyulduğunda özel sınırlayıcıları belirtmek için.
+
+**Java ortamım belirli kütüphane sürümlerini desteklemiyorsa ne olur?**  
+Uyumluluğu sağlamak için Aspose'un belgelerine başvurun ve JDK'nızı güncellemeyi veya uyumlu kütüphane sürümlerini kullanmayı düşünün.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/java/)

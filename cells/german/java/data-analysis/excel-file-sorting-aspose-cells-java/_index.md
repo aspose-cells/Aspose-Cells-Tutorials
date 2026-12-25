@@ -153,16 +153,21 @@ In dieser Anleitung haben Sie gelernt, wie Sie Excel-Dateien mit Aspose.Cells f�
 Entdecken Sie zusätzliche Funktionen von Aspose.Cells, wie z. B. Datenfilterung und Diagrammerstellung, um Ihre Anwendungen weiter zu verbessern.
 
 ## FAQ-Bereich
-1. **Was ist Aspose.Cells?**
-   - Eine leistungsstarke Bibliothek zur Bearbeitung von Excel-Dateien in Java.
-2. **Kann ich nach anderen Kriterien als der Farbe sortieren?**
-   - Ja, Sie können nach Text, Zahlen, Daten usw. sortieren.
-3. **Wie gehe ich effizient mit großen Datensätzen um?**
-   - Optimieren Sie Sortierbereiche und verwalten Sie die Speichernutzung effektiv.
-4. **Was passiert, wenn die Zellenfarben in meinen Daten nicht einheitlich sind?**
-   - Stellen Sie die Einheitlichkeit Ihres Datensatzes sicher, bevor Sie eine farbbasierte Sortierung anwenden.
-5. **Gibt es eine Begrenzung für die Anzahl der Dateien, die ich mit Aspose.Cells verarbeiten kann?**
-   - Die Verarbeitungskapazität hängt von den Systemressourcen ab. Für große Datensätze optimieren.
+
+**Was ist Aspose.Cells?**  
+Eine leistungsstarke Bibliothek zur Bearbeitung von Excel-Dateien in Java.
+
+**Kann ich nach anderen Kriterien als der Farbe sortieren?**  
+Ja, Sie können nach Text, Zahlen, Daten usw. sortieren.
+
+**Wie gehe ich effizient mit großen Datensätzen um?**  
+Optimieren Sie Sortierbereiche und verwalten Sie die Speichernutzung effektiv.
+
+**Was passiert, wenn die Zellenfarben in meinen Daten nicht einheitlich sind?**  
+Stellen Sie die Einheitlichkeit Ihres Datensatzes sicher, bevor Sie eine farbbasierte Sortierung anwenden.
+
+**Gibt es eine Begrenzung für die Anzahl der Dateien, die ich mit Aspose.Cells verarbeiten kann?**  
+Die Verarbeitungskapazität hängt von den Systemressourcen ab. Für große Datensätze optimieren.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/cells/java/)

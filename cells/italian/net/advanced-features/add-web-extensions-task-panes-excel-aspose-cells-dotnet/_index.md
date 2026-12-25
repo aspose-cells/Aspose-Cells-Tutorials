@@ -174,20 +174,20 @@ Ora sai come arricchire le cartelle di lavoro di Excel con estensioni web e riqu
 
 ## Sezione FAQ
 
-1. **Che cos'è un'estensione web in Excel?**
-   - Un'estensione web integra un sito web o un'applicazione esterna in una cartella di lavoro di Excel, consentendo agli utenti di accedere a funzionalità aggiuntive senza uscire da Excel.
+**Che cos'è un'estensione web in Excel?**  
+Un'estensione web integra un sito web o un'applicazione esterna in una cartella di lavoro di Excel, consentendo agli utenti di accedere a funzionalità aggiuntive senza uscire da Excel.
 
-2. **Come posso ottenere una licenza per Aspose.Cells?**
-   - Richiedi una licenza temporanea tramite il [Licenza temporanea](https://purchase.aspose.com/temporary-license/) pagina. Per acquistare una licenza completa, visita [Acquista Aspose](https://purchase.aspose.com/buy).
+**Come posso ottenere una licenza per Aspose.Cells?**  
+Richiedi una licenza temporanea tramite il [Licenza temporanea](https://purchase.aspose.com/temporary-license/) pagina. Per acquistare una licenza completa, visita [Acquista Aspose](https://purchase.aspose.com/buy).
 
-3. **Posso aggiungere più riquadri attività a una cartella di lavoro?**
-   - Sì, puoi aggiungere più riquadri attività e configurarli in modo indipendente per diverse estensioni web.
+**Posso aggiungere più riquadri attività a una cartella di lavoro?**  
+Sì, puoi aggiungere più riquadri attività e configurarli in modo indipendente per diverse estensioni web.
 
-4. **Ci sono limitazioni nell'utilizzo di Aspose.Cells per .NET?**
-   - Sebbene Aspose.Cells offra funzionalità estese, per usufruire di tutte le funzionalità oltre il periodo di prova è necessaria una licenza adeguata.
+**Ci sono limitazioni nell'utilizzo di Aspose.Cells per .NET?**  
+Sebbene Aspose.Cells offra funzionalità estese, per usufruire di tutte le funzionalità oltre il periodo di prova è necessaria una licenza adeguata.
 
-5. **Come posso risolvere i problemi di visibilità del riquadro attività?**
-   - Garantire `IsVisible` sia impostato su true e verifica che la tua versione di Excel supporti i riquadri attività.
+**Come posso risolvere i problemi di visibilità del riquadro attività?**  
+Garantire `IsVisible` sia impostato su true e verifica che la tua versione di Excel supporti i riquadri attività.
 
 ## Risorse
 

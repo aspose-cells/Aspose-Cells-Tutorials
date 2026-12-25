@@ -155,20 +155,20 @@ Prêt à améliorer vos compétences en automatisation de feuilles de calcul ? 
 
 ## Section FAQ
 
-1. **Comment gérer efficacement les fichiers Excel volumineux avec Aspose.Cells ?**
-   Optimisez en chargeant uniquement les feuilles de calcul nécessaires et en utilisant des structures de données économes en mémoire.
+**Comment gérer efficacement les fichiers Excel volumineux avec Aspose.Cells ?**  
+Optimisez en chargeant uniquement les feuilles de calcul nécessaires et en utilisant des structures de données économes en mémoire.
 
-2. **Puis-je utiliser `FormulaText` pour les cellules contenant des formules matricielles ?**
-   Oui, `FormulaText` peut extraire du texte à partir de formules à cellule unique et de formules matricielles.
+**Puis-je utiliser `FormulaText` pour les cellules contenant des formules matricielles ?**  
+Oui, `FormulaText` peut extraire du texte à partir de formules à cellule unique et de formules matricielles.
 
-3. **Quelles sont les limites de l’utilisation d’Aspose.Cells en Java ?**
-   Bien que puissant, soyez conscient des restrictions de licence si vous déployez à grande échelle sans acheter une licence complète.
+**Quelles sont les limites de l’utilisation d’Aspose.Cells en Java ?**  
+Bien que puissant, soyez conscient des restrictions de licence si vous déployez à grande échelle sans acheter une licence complète.
 
-4. **Est-il possible de modifier le texte de la formule par programmation ?**
-   Oui, vous pouvez définir des formules sous forme de chaînes, permettant une génération et une modification dynamiques.
+**Est-il possible de modifier le texte de la formule par programmation ?**  
+Oui, vous pouvez définir des formules sous forme de chaînes, permettant une génération et une modification dynamiques.
 
-5. **Comment assurer la compatibilité avec différentes versions d’Excel ?**
-   Aspose.Cells prend en charge plusieurs formats Excel ; vérifiez la prise en charge de la version spécifique via la documentation.
+**Comment assurer la compatibilité avec différentes versions d’Excel ?**  
+Aspose.Cells prend en charge plusieurs formats Excel ; vérifiez la prise en charge de la version spécifique via la documentation.
 
 ## Ressources
 - [Documentation Java d'Aspose.Cells](https://reference.aspose.com/cells/java/)

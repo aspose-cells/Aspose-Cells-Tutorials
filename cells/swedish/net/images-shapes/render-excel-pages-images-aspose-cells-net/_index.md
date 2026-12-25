@@ -139,20 +139,21 @@ Du har lärt dig hur du använder Aspose.Cells för .NET för att konvertera Exc
 Redo att komma igång? Implementera dessa steg och se hur de kan effektivisera dina datapresentationsuppgifter!
 
 ## FAQ-sektion
-1. **Vad används Aspose.Cells för .NET till?**
-   - Det är ett kraftfullt bibliotek för att hantera Excel-filer programmatiskt, vilket gör att du kan utföra komplexa operationer som att rendera ark som bilder.
 
-2. **Hur får jag en tillfällig licens för Aspose.Cells?**
-   - Du kan begära en [tillfällig licens](https://purchase.aspose.com/temporary-license/) för att låsa upp alla funktioner för testperioden.
+**Vad används Aspose.Cells för .NET till?**  
+Det är ett kraftfullt bibliotek för att hantera Excel-filer programmatiskt, vilket gör att du kan utföra komplexa operationer som att rendera ark som bilder.
 
-3. **Kan jag rendera specifika sidor i en Excel-fil till bilder?**
-   - Ja, genom att ställa in `PageIndex` och `PageCount` i `ImageOrPrintOptions`.
+**Hur får jag en tillfällig licens för Aspose.Cells?**  
+Du kan begära en [tillfällig licens](https://purchase.aspose.com/temporary-license/) för att låsa upp alla funktioner för testperioden.
 
-4. **Vilka bildformat stöds för rendering?**
-   - Aspose.Cells stöder olika format som PNG, JPEG, BMP, etc.
+**Kan jag rendera specifika sidor i en Excel-fil till bilder?**  
+Ja, genom att ställa in `PageIndex` och `PageCount` i `ImageOrPrintOptions`.
 
-5. **Hur säkerställer jag optimal prestanda när jag använder Aspose.Cells?**
-   - Hantera minne genom att kassera objekt och bearbeta stora filer i hanterbara bitar.
+**Vilka bildformat stöds för rendering?**  
+Aspose.Cells stöder olika format som PNG, JPEG, BMP, etc.
+
+**Hur säkerställer jag optimal prestanda när jag använder Aspose.Cells?**  
+Hantera minne genom att kassera objekt och bearbeta stora filer i hanterbara bitar.
 
 ### Resurser
 - [Aspose.Cells .NET-dokumentation](https://reference.aspose.com/cells/net/)

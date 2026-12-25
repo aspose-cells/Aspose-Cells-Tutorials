@@ -140,20 +140,20 @@ System.out.println("Encrypted workbook has been opened successfully.");
 
 ## 常见问题解答部分
 
-1. **什么是 Aspose.Cells for Java？**
-   - 它是一个允许开发人员在 Java 应用程序中以编程方式管理 Excel 文件的库。
+**什么是 Aspose.Cells for Java？**  
+它是一个允许开发人员在 Java 应用程序中以编程方式管理 Excel 文件的库。
 
-2. **如何设置 Aspose.Cells 的免费试用版？**
-   - 从下载 [Aspose 的免费试用页面](https://releases。aspose.com/cells/java/).
+**如何设置 Aspose.Cells 的免费试用版？**  
+从下载 [Aspose 的免费试用页面](https://releases。aspose.com/cells/java/).
 
-3. **我可以将 Aspose.Cells 与其他编程语言一起使用吗？**
-   - 是的，Aspose 为 .NET、C++ 等提供了类似的库。
+**我可以将 Aspose.Cells 与其他编程语言一起使用吗？**  
+是的，Aspose 为 .NET、C++ 等提供了类似的库。
 
-4. **在 Excel 文件中使用加密是否会降低性能？**
-   - 加密会稍微增加文件大小和加载时间，但提供必要的数据保护。
+**在 Excel 文件中使用加密是否会降低性能？**  
+加密会稍微增加文件大小和加载时间，但提供必要的数据保护。
 
-5. **在哪里可以找到更多 Aspose.Cells 使用示例？**
-   - 检查 [Aspose 文档](https://reference.aspose.com/cells/java/) 以获得全面的指南和代码示例。
+**在哪里可以找到更多 Aspose.Cells 使用示例？**  
+检查 [Aspose 文档](https://reference.aspose.com/cells/java/) 以获得全面的指南和代码示例。
 
 ## 资源
 

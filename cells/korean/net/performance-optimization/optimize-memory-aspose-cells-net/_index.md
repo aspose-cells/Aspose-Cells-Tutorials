@@ -131,20 +131,21 @@ Aspose.Cells를 사용하여 메모리를 최적화하면 다양한 시나리오
 **행동 촉구:** 이러한 솔루션을 구현하여 효율성이 향상되는 것을 직접 경험해보세요!
 
 ## FAQ 섹션
-1. **Aspose.Cells란 무엇인가요?**
-   - Excel 파일을 다루기 위한 .NET 라이브러리로, 강력한 메모리 최적화 기능을 제공합니다.
 
-2. **Aspose.Cells 라이선스는 어떻게 취득하나요?**
-   - 무료 평가판 또는 임시 라이센스를 받으세요 [Aspose 구매](https://purchase.aspose.com/temporary-license/).
+**Aspose.Cells란 무엇인가요?**  
+Excel 파일을 다루기 위한 .NET 라이브러리로, 강력한 메모리 최적화 기능을 제공합니다.
 
-3. **Aspose.Cells를 상업용 프로젝트에서 사용할 수 있나요?**
-   - 네, 하지만 상업적으로 사용하려면 라이선스를 구매해야 합니다.
+**Aspose.Cells 라이선스는 어떻게 취득하나요?**  
+무료 평가판 또는 임시 라이센스를 받으세요 [Aspose 구매](https://purchase.aspose.com/temporary-license/).
 
-4. **메모리 환경 설정을 할 때 일반적으로 발생하는 문제는 무엇입니까?**
-   - 올바른 라이브러리 구성을 보장하고 디렉토리 경로를 확인하세요.
+**Aspose.Cells를 상업용 프로젝트에서 사용할 수 있나요?**  
+네, 하지만 상업적으로 사용하려면 라이선스를 구매해야 합니다.
 
-5. **Aspose.Cells 사용에 대한 추가 리소스는 어디에서 찾을 수 있나요?**
-   - 방문하다 [Aspose 문서](https://reference.aspose.com/cells/net/) 포괄적인 가이드와 예시를 확인하세요.
+**메모리 환경 설정을 할 때 일반적으로 발생하는 문제는 무엇입니까?**  
+올바른 라이브러리 구성을 보장하고 디렉토리 경로를 확인하세요.
+
+**Aspose.Cells 사용에 대한 추가 리소스는 어디에서 찾을 수 있나요?**  
+방문하다 [Aspose 문서](https://reference.aspose.com/cells/net/) 포괄적인 가이드와 예시를 확인하세요.
 
 ## 자원
 - **선적 서류 비치:** 포괄적인 가이드 및 API 참조 [Aspose 문서](https://reference.aspose.com/cells/net/).

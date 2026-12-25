@@ -151,20 +151,20 @@ Kolejne kroki obejmują eksperymentowanie z różnymi konfiguracjami nagłówka/
 
 ## Sekcja FAQ
 
-1. **Czy mogę używać tej metody we wszystkich wersjach .NET?**
-   - Tak, ale należy zadbać o kompatybilność ze swoją wersją Aspose.Cells.
-   
-2. **Jakie są ograniczenia rozmiaru obrazów?**
-   - Nie ma ścisłych ograniczeń, jednak większe obrazy mogą mieć wpływ na wydajność.
+**Czy mogę używać tej metody we wszystkich wersjach .NET?**  
+Tak, ale należy zadbać o kompatybilność ze swoją wersją Aspose.Cells.
 
-3. **Jak dodać obraz do stopki zamiast do nagłówka?**
-   - Używać `SetFooterPicture` i podobne metody.
+**Jakie są ograniczenia rozmiaru obrazów?**  
+Nie ma ścisłych ograniczeń, jednak większe obrazy mogą mieć wpływ na wydajność.
 
-4. **Czy można zautomatyzować ten proces dla wielu arkuszy?**
-   - Tak, przejrzyj zbiór arkuszy w skoroszycie.
+**Jak dodać obraz do stopki zamiast do nagłówka?**  
+Używać `SetFooterPicture` i podobne metody.
 
-5. **Co zrobić, jeśli mój obraz nie wyświetla się prawidłowo?**
-   - Sprawdź jeszcze raz ścieżkę i upewnij się, że tablica bajtów nie jest pusta lub uszkodzona.
+**Czy można zautomatyzować ten proces dla wielu arkuszy?**  
+Tak, przejrzyj zbiór arkuszy w skoroszycie.
+
+**Co zrobić, jeśli mój obraz nie wyświetla się prawidłowo?**  
+Sprawdź jeszcze raz ścieżkę i upewnij się, że tablica bajtów nie jest pusta lub uszkodzona.
 
 ## Zasoby
 

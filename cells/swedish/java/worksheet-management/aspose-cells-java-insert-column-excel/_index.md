@@ -147,20 +147,21 @@ Experimentera vidare genom att utforska andra funktioner i Aspose.Cells, som rad
 **Uppmaning till handling**Försök att implementera den här lösningen i dina projekt och utforska Aspose.Cells fulla potential!
 
 ## Vanliga frågor (H2)
-1. **Hur hanterar jag stora Excel-filer med Aspose.Cells?**
-   - Använd strömmande API:er och justera JVM-inställningar för bättre minneshantering.
-   
-2. **Kan jag använda Aspose.Cells utan licens?**
-   - Ja, men resultatet kommer att ha utvärderingsvattenmärken. Överväg att skaffa en tillfällig eller köpt licens.
 
-3. **Vad är skillnaden mellan Maven- och Gradle-inställningar för Aspose.Cells?**
-   - Båda hanterar beroenden; välj baserat på ditt projekts preferenser för byggsystemet.
+**Hur hanterar jag stora Excel-filer med Aspose.Cells?**  
+Använd strömmande API:er och justera JVM-inställningar för bättre minneshantering.
 
-4. **Hur anpassar jag logiken för kolumninsättning?**
-   - Använd andra metoder i `Cells` klass för att manipulera arbetsboksstrukturer efter behov.
+**Kan jag använda Aspose.Cells utan licens?**  
+Ja, men resultatet kommer att ha utvärderingsvattenmärken. Överväg att skaffa en tillfällig eller köpt licens.
 
-5. **Finns det några begränsningar när man infogar kolumner med Aspose.Cells?**
-   - Se till att cellvärden och formler justeras korrekt efter infogning för att undvika datainkonsekvenser.
+**Vad är skillnaden mellan Maven- och Gradle-inställningar för Aspose.Cells?**  
+Båda hanterar beroenden; välj baserat på ditt projekts preferenser för byggsystemet.
+
+**Hur anpassar jag logiken för kolumninsättning?**  
+Använd andra metoder i `Cells` klass för att manipulera arbetsboksstrukturer efter behov.
+
+**Finns det några begränsningar när man infogar kolumner med Aspose.Cells?**  
+Se till att cellvärden och formler justeras korrekt efter infogning för att undvika datainkonsekvenser.
 
 ## Resurser
 - [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/java/)

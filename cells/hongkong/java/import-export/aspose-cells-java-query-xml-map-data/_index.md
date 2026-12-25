@@ -122,16 +122,21 @@ Aspose.Cells for Java的XML地圖查詢功能可以應用在各種場景：
 **後續步驟**：嘗試不同的 XML 路徑並探索 Aspose.Cells 中的更多功能以充分利用其潛力。
 
 ## 常見問題部分
-1. **如何使用 Aspose.Cells 處理大型 Excel 檔案？**
-   - 考慮優化查詢並有效管理記憶體以防止效能瓶頸。
-2. **我可以在不購買授權的情況下使用 Aspose.Cells for Java 嗎？**
-   - 是的，您可以先使用免費試用許可證來評估其功能，然後再決定購買。
-3. **查詢 XML 地圖時有哪些常見問題？**
-   - 確保正確指定了路徑並且 XML 對應在 Excel 檔案中正確連結。
-4. **如何將 Aspose.Cells 與其他 Java 應用程式整合？**
-   - 利用其 API 提取數據，然後可以無縫地處理或傳輸到其他系統。
-5. **在哪裡可以找到有關使用 Aspose.Cells for Java 的更多資源？**
-   - 訪問 [Aspose 文檔](https://reference.aspose.com/cells/java/) 並探索各種指南和範例。
+
+**如何使用 Aspose.Cells 處理大型 Excel 檔案？**  
+考慮優化查詢並有效管理記憶體以防止效能瓶頸。
+
+**我可以在不購買授權的情況下使用 Aspose.Cells for Java 嗎？**  
+是的，您可以先使用免費試用許可證來評估其功能，然後再決定購買。
+
+**查詢 XML 地圖時有哪些常見問題？**  
+確保正確指定了路徑並且 XML 對應在 Excel 檔案中正確連結。
+
+**如何將 Aspose.Cells 與其他 Java 應用程式整合？**  
+利用其 API 提取數據，然後可以無縫地處理或傳輸到其他系統。
+
+**在哪裡可以找到有關使用 Aspose.Cells for Java 的更多資源？**  
+訪問 [Aspose 文檔](https://reference.aspose.com/cells/java/) 並探索各種指南和範例。
 
 ## 資源
 - **文件**： [Aspose Cells Java 文檔](https://reference.aspose.com/cells/java/)

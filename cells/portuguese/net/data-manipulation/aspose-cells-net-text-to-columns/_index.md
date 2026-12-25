@@ -134,16 +134,21 @@ Agora, você já deve ter uma boa noção de como dividir colunas de texto usand
 Experimente e veja como essa funcionalidade pode agilizar suas tarefas de processamento de dados!
 
 ## Seção de perguntas frequentes
-1. **Posso usar uma vírgula como separador?**
-   - Sim, basta definir `opts.Separator = ',';` para dividir por vírgulas.
-2. **O que acontece se meu texto não tiver o separador?**
-   - O método não criará colunas adicionais para linhas sem o separador.
-3. **É possível salvar em outros formatos além do XLSX?**
-   - Sim, o Aspose.Cells suporta vários formatos de arquivo; ajuste o `Save` método de acordo.
-4. **Como lidar com erros durante a conversão?**
-   - Implemente blocos try-catch em seu código para gerenciar exceções com elegância.
-5. **Esse recurso pode ser usado para processamento de dados em tempo real?**
-   - Embora seja possível, considerações de desempenho devem ser levadas em conta para grandes volumes de dados.
+
+**Posso usar uma vírgula como separador?**  
+Sim, basta definir `opts.Separator = ',';` para dividir por vírgulas.
+
+**O que acontece se meu texto não tiver o separador?**  
+O método não criará colunas adicionais para linhas sem o separador.
+
+**É possível salvar em outros formatos além do XLSX?**  
+Sim, o Aspose.Cells suporta vários formatos de arquivo; ajuste o `Save` método de acordo.
+
+**Como lidar com erros durante a conversão?**  
+Implemente blocos try-catch em seu código para gerenciar exceções com elegância.
+
+**Esse recurso pode ser usado para processamento de dados em tempo real?**  
+Embora seja possível, considerações de desempenho devem ser levadas em conta para grandes volumes de dados.
 
 ## Recursos
 - [Documentação do Aspose.Cells](https://reference.aspose.com/cells/net/)

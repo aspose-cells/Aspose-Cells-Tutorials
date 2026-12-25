@@ -150,16 +150,20 @@ Gotowy, aby to wypróbować? Wdróż to rozwiązanie w swoim kolejnym projekcie 
 
 ## Sekcja FAQ
 
-1. **Jak obsługiwać duże pliki CSV, aby nie zabrakło mi pamięci?**
-   - Monitoruj rozmiar sterty JVM i dostosowuj konfiguracje w razie potrzeby.
-2. **Czy Aspose.Cells może ładować pliki CSV z niestandardowymi ogranicznikami?**
-   - Tak, skonfiguruj `LoadOptions` aby określić niestandardowe ograniczniki.
-3. **Co zrobić, jeśli mój plik CSV zawiera złożone typy danych?**
-   - Wykorzystaj zaawansowane funkcje analizy składniowej Aspose w celu dokładnego przedstawienia danych.
-4. **Jak przekonwertować załadowany plik CSV do formatu Excel?**
-   - Po załadowaniu użyj `Workbook.save()` metodę z odpowiednim formatem zapisu.
-5. **Czy korzystanie z Aspose.Cells jest bezpłatne?**
-   - Dostępna jest tymczasowa licencja do celów ewaluacyjnych; należy zakupić licencję do użytku komercyjnego.
+**Jak obsługiwać duże pliki CSV, aby nie zabrakło mi pamięci?**  
+Monitoruj rozmiar sterty JVM i dostosowuj konfiguracje w razie potrzeby.
+
+**Czy Aspose.Cells może ładować pliki CSV z niestandardowymi ogranicznikami?**  
+Tak, skonfiguruj `LoadOptions` aby określić niestandardowe ograniczniki.
+
+**Co zrobić, jeśli mój plik CSV zawiera złożone typy danych?**  
+Wykorzystaj zaawansowane funkcje analizy składniowej Aspose w celu dokładnego przedstawienia danych.
+
+**Jak przekonwertować załadowany plik CSV do formatu Excel?**  
+Po załadowaniu użyj `Workbook.save()` metodę z odpowiednim formatem zapisu.
+
+**Czy korzystanie z Aspose.Cells jest bezpłatne?**  
+Dostępna jest tymczasowa licencja do celów ewaluacyjnych; należy zakupić licencję do użytku komercyjnego.
 
 ## Zasoby
 

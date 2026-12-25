@@ -162,20 +162,20 @@ Du har nu bemästrat skapandet och implementeringen av icke-sekvenserade område
 
 ## FAQ-sektion
 
-1. **Vad är ett icke-sekvenserat intervall?**
-   - Ett icke-sekvenserat område hänvisar till flera separata cellgrupper i ett Excel-ark som är logiskt grupperade tillsammans men inte intill varandra.
-   
-2. **Hur hanterar jag fel med Aspose.Cells?**
-   - Kontrollera om det finns undantag under körningen och se till att dina referenser är korrekta.
+**Vad är ett icke-sekvenserat intervall?**  
+Ett icke-sekvenserat område hänvisar till flera separata cellgrupper i ett Excel-ark som är logiskt grupperade tillsammans men inte intill varandra.
 
-3. **Kan jag använda icke-sekvenserade områden i formler?**
-   - Ja, de kan användas i Excel-formler för dynamiska beräkningar.
+**Hur hanterar jag fel med Aspose.Cells?**  
+Kontrollera om det finns undantag under körningen och se till att dina referenser är korrekta.
 
-4. **Vilka är begränsningarna med den kostnadsfria provperioden?**
-   - Den kostnadsfria provperioden kan innebära begränsningar för funktioner eller filstorlekar.
+**Kan jag använda icke-sekvenserade områden i formler?**  
+Ja, de kan användas i Excel-formler för dynamiska beräkningar.
 
-5. **Hur förlänger jag den tillfälliga licensperioden?**
-   - Besök Asposes licenssida för att ansöka om en förlängd utvärderingsperiod om det behövs.
+**Vilka är begränsningarna med den kostnadsfria provperioden?**  
+Den kostnadsfria provperioden kan innebära begränsningar för funktioner eller filstorlekar.
+
+**Hur förlänger jag den tillfälliga licensperioden?**  
+Besök Asposes licenssida för att ansöka om en förlängd utvärderingsperiod om det behövs.
 
 ## Resurser
 

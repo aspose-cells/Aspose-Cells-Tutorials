@@ -140,20 +140,20 @@ workbook.Save(outputDir + "output.out.xls");
 
 ## 常见问题解答部分（H2）
 
-1. **如何使用 Aspose.Cells 处理大型 Excel 文件？** 
-   考虑使用内存高效的做法，如流数据或优化单元访问模式。
-   
-2. **我可以在不购买许可证的情况下使用 Aspose.Cells for .NET 吗？**
-   是的，您可以先免费试用，然后根据需要获得临时或完整许可证。
+**如何使用 Aspose.Cells 处理大型 Excel 文件？**  
+考虑使用内存高效的做法，如流数据或优化单元访问模式。
 
-3. **应用小计时常见的错误有哪些？**
-   确保您的 `CellArea` 被正确定义以避免越界异常。
+**我可以在不购买许可证的情况下使用 Aspose.Cells for .NET 吗？**  
+是的，您可以先免费试用，然后根据需要获得临时或完整许可证。
 
-4. **Aspose.Cells 是否与所有 Excel 版本兼容？**
-   是的，它支持各种格式，包括 XLS、XLSX 和 CSV。
+**应用小计时常见的错误有哪些？**  
+确保您的 `CellArea` 被正确定义以避免越界异常。
 
-5. **我如何为 Aspose 社区做出贡献或获得支持？**
-   访问 [Aspose 支持论坛](https://forum.aspose.com/c/cells/9) 寻求帮助或与其他用户分享您的见解。
+**Aspose.Cells 是否与所有 Excel 版本兼容？**  
+是的，它支持各种格式，包括 XLS、XLSX 和 CSV。
+
+**我如何为 Aspose 社区做出贡献或获得支持？**  
+访问 [Aspose 支持论坛](https://forum.aspose.com/c/cells/9) 寻求帮助或与其他用户分享您的见解。
 
 ## 资源
 

@@ -131,20 +131,20 @@ Ya aprendió a comprobar si una hoja de cálculo de Excel está protegida con co
 
 ## Sección de preguntas frecuentes
 
-1. **¿Para qué se utiliza Aspose.Cells para .NET?** 
-   Aspose.Cells para .NET es una biblioteca diseñada para la manipulación de archivos Excel, incluida la lectura, escritura y modificación de hojas de cálculo mediante programación.
+**¿Para qué se utiliza Aspose.Cells para .NET?**  
+Aspose.Cells para .NET es una biblioteca diseñada para la manipulación de archivos Excel, incluida la lectura, escritura y modificación de hojas de cálculo mediante programación.
 
-2. **¿Cómo puedo verificar si un libro de trabajo completo está protegido con contraseña?**
-   Puedes utilizar `Workbook.Settings.Password` para verificar si el libro de trabajo tiene una contraseña configurada.
+**¿Cómo puedo verificar si un libro de trabajo completo está protegido con contraseña?**  
+Puedes utilizar `Workbook.Settings.Password` para verificar si el libro de trabajo tiene una contraseña configurada.
 
-3. **¿Puede Aspose.Cells manejar archivos grandes de Excel de manera eficiente?**
-   Sí, admite el manejo de archivos grandes con técnicas de rendimiento optimizadas.
+**¿Puede Aspose.Cells manejar archivos grandes de Excel de manera eficiente?**  
+Sí, admite el manejo de archivos grandes con técnicas de rendimiento optimizadas.
 
-4. **¿Hay soporte para diferentes versiones de .NET?**
-   Aspose.Cells es compatible con múltiples marcos .NET, incluidos .NET Core y .NET Framework.
+**¿Hay soporte para diferentes versiones de .NET?**  
+Aspose.Cells es compatible con múltiples marcos .NET, incluidos .NET Core y .NET Framework.
 
-5. **¿Dónde puedo encontrar más ejemplos del uso de Aspose.Cells?**
-   Visita el [Documentación de Aspose](https://reference.aspose.com/cells/net/) para explorar más casos de uso y características.
+**¿Dónde puedo encontrar más ejemplos del uso de Aspose.Cells?**  
+Visita el [Documentación de Aspose](https://reference.aspose.com/cells/net/) para explorar más casos de uso y características.
 
 ## Recursos
 - **Documentación**: [Documentación de Aspose.Cells para .NET](https://reference.aspose.com/cells/net/)

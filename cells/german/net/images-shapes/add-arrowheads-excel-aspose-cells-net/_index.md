@@ -163,20 +163,20 @@ Nächste Schritte? Experimentieren Sie mit verschiedenen Linienkonfigurationen u
 
 ## FAQ-Bereich
 
-1. **Kann ich die Farbe der Pfeilspitzen ändern?**
-   - Ja, Sie können sowohl die Linien- als auch die Pfeilfarben anpassen, indem Sie `SolidFill.Color`.
+**Kann ich die Farbe der Pfeilspitzen ändern?**  
+Ja, Sie können sowohl die Linien- als auch die Pfeilfarben anpassen, indem Sie `SolidFill.Color`.
 
-2. **Wie füge ich mehrere Linien mit unterschiedlichen Pfeilspitzen hinzu?**
-   - Fügen Sie jede Zeile mit dem `worksheet.Shapes.AddLine` Methode, Pfeilspitzen individuell zu konfigurieren.
+**Wie füge ich mehrere Linien mit unterschiedlichen Pfeilspitzen hinzu?**  
+Fügen Sie jede Zeile mit dem `worksheet.Shapes.AddLine` Methode, Pfeilspitzen individuell zu konfigurieren.
 
-3. **Was sind die Best Practices für die Speicherverwaltung in .NET bei Verwendung von Aspose.Cells?**
-   - Entsorgen Sie Objekte und verwenden Sie effiziente Dateivorgänge, um die Ressourcennutzung zu minimieren.
+**Was sind die Best Practices für die Speicherverwaltung in .NET bei Verwendung von Aspose.Cells?**  
+Entsorgen Sie Objekte und verwenden Sie effiziente Dateivorgänge, um die Ressourcennutzung zu minimieren.
 
-4. **Ist es möglich, neben Linien auch andere Formen hinzuzufügen?**
-   - Absolut! Aspose.Cells unterstützt eine Vielzahl von Formen, darunter Rechtecke, Ellipsen usw.
+**Ist es möglich, neben Linien auch andere Formen hinzuzufügen?**  
+Absolut! Aspose.Cells unterstützt eine Vielzahl von Formen, darunter Rechtecke, Ellipsen usw.
 
-5. **Wie kann ich eine temporäre Lizenz zu Evaluierungszwecken erhalten?**
-   - Besuchen Sie die [Aspose-Site](https://purchase.aspose.com/temporary-license/) um eine vorläufige Lizenz anzufordern.
+**Wie kann ich eine temporäre Lizenz zu Evaluierungszwecken erhalten?**  
+Besuchen Sie die [Aspose-Site](https://purchase.aspose.com/temporary-license/) um eine vorläufige Lizenz anzufordern.
 
 ## Ressourcen
 

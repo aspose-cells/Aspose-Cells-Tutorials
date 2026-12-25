@@ -172,16 +172,20 @@ Utforska fler funktioner i Aspose.Cells genom att dyka in i [dokumentation](http
 
 ## FAQ-sektion
 
-1. **Hur kommer jag igång med Aspose.Cells för Java?**
-   - Börja med att konfigurera biblioteket i ditt projekt med hjälp av Maven eller Gradle, som visas ovan.
-2. **Kan jag tillämpa flera stilar på en cell?**
-   - Ja, du kan ställa in olika stilegenskaper på `Style` objektet innan det tillämpas på en cell.
-3. **Vad ska jag göra om min arbetsbok är för stor för minnet?**
-   - Överväg att bearbeta dina data i mindre delar eller optimera resursanvändningen enligt de prestandaaspekter som beskrivs ovan.
-4. **Finns det ett sätt att testa Aspose.Cells funktioner utan att köpa en licens?**
-   - Du kan få en tillfällig licens från [Aspose webbplats](https://purchase.aspose.com/temporary-license/) för att utvärdera dess fulla kapacitet.
-5. **Kan jag integrera Aspose.Cells med andra Java-bibliotek eller ramverk?**
-   - Ja, den är utformad för kompatibilitet och kan integreras sömlöst i olika Java-baserade applikationer.
+**Hur kommer jag igång med Aspose.Cells för Java?**  
+Börja med att konfigurera biblioteket i ditt projekt med hjälp av Maven eller Gradle, som visas ovan.
+
+**Kan jag tillämpa flera stilar på en cell?**  
+Ja, du kan ställa in olika stilegenskaper på `Style` objektet innan det tillämpas på en cell.
+
+**Vad ska jag göra om min arbetsbok är för stor för minnet?**  
+Överväg att bearbeta dina data i mindre delar eller optimera resursanvändningen enligt de prestandaaspekter som beskrivs ovan.
+
+**Finns det ett sätt att testa Aspose.Cells funktioner utan att köpa en licens?**  
+Du kan få en tillfällig licens från [Aspose webbplats](https://purchase.aspose.com/temporary-license/) för att utvärdera dess fulla kapacitet.
+
+**Kan jag integrera Aspose.Cells med andra Java-bibliotek eller ramverk?**  
+Ja, den är utformad för kompatibilitet och kan integreras sömlöst i olika Java-baserade applikationer.
 
 ## Resurser
 - **Dokumentation:** [Aspose.Cells Java-dokumentation](https://reference.aspose.com/cells/java/)

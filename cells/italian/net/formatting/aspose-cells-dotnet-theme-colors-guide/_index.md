@@ -127,20 +127,21 @@ Seguendo questa guida, hai imparato come utilizzare efficacemente Aspose.Cells p
 Scopri ulteriori funzionalità di Aspose.Cells consultando la sua ampia documentazione e sperimentando opzioni di stile più complesse.
 
 ## Sezione FAQ (H2)
-1. **Cosa sono i colori a tema?**
-   - colori del tema sono tavolozze di colori predefinite che garantiscono coerenza visiva nelle diverse versioni dei documenti Excel.
 
-2. **Come faccio ad applicare più stili a una cella?**
-   - Concatenare le proprietà di stile prima di applicarle utilizzando `SetStyle()`.
+**Cosa sono i colori a tema?**  
+colori del tema sono tavolozze di colori predefinite che garantiscono coerenza visiva nelle diverse versioni dei documenti Excel.
 
-3. **Posso usare Aspose.Cells con .NET Core?**
-   - Sì, Aspose.Cells è compatibile sia con le applicazioni .NET Framework che .NET Core.
+**Come faccio ad applicare più stili a una cella?**  
+Concatenare le proprietà di stile prima di applicarle utilizzando `SetStyle()`.
 
-4. **Cosa succede se il mio file non viene salvato correttamente?**
-   - Assicurati di disporre delle autorizzazioni corrette per scrivere file sul disco e che non ci siano errori di sintassi nel codice.
+**Posso usare Aspose.Cells con .NET Core?**  
+Sì, Aspose.Cells è compatibile sia con le applicazioni .NET Framework che .NET Core.
 
-5. **È possibile automatizzare la generazione di report Excel utilizzando Aspose.Cells?**
-   - Assolutamente sì! Aspose.Cells fornisce un framework solido per automatizzare varie attività in Excel, inclusa la generazione di report.
+**Cosa succede se il mio file non viene salvato correttamente?**  
+Assicurati di disporre delle autorizzazioni corrette per scrivere file sul disco e che non ci siano errori di sintassi nel codice.
+
+**È possibile automatizzare la generazione di report Excel utilizzando Aspose.Cells?**  
+Assolutamente sì! Aspose.Cells fornisce un framework solido per automatizzare varie attività in Excel, inclusa la generazione di report.
 
 ## Risorse
 - [Documentazione](https://reference.aspose.com/cells/net/)

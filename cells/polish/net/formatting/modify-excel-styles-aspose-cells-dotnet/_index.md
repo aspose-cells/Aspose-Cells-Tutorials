@@ -145,20 +145,20 @@ Gotowy, aby przenieść swoje umiejętności zarządzania Excelem na wyższy poz
 
 ## Sekcja FAQ
 
-1. **Jak zainstalować Aspose.Cells w moim projekcie?**  
-   Użyj .NET CLI lub Menedżera pakietów, jak pokazano w sekcji konfiguracji.
+**Jak zainstalować Aspose.Cells w moim projekcie?**  
+Użyj .NET CLI lub Menedżera pakietów, jak pokazano w sekcji konfiguracji.
 
-2. **Czy mogę stosować style do całych wierszy lub kolumn?**  
-   Tak, poprzez zdefiniowanie zakresów obejmujących całe wiersze lub kolumny i zastosowanie stylów podobnie do komórek.
+**Czy mogę stosować style do całych wierszy lub kolumn?**  
+Tak, poprzez zdefiniowanie zakresów obejmujących całe wiersze lub kolumny i zastosowanie stylów podobnie do komórek.
 
-3. **Co zrobić, jeśli zmiany w moim stylu nie przynoszą rezultatu?**  
-   Upewnij się, że zapiszesz skoroszyt po wprowadzeniu zmian za pomocą `workbook.Save()` metoda.
+**Co zrobić, jeśli zmiany w moim stylu nie przynoszą rezultatu?**  
+Upewnij się, że zapiszesz skoroszyt po wprowadzeniu zmian za pomocą `workbook.Save()` metoda.
 
-4. **Jak obsługiwać duże pliki Excela za pomocą Aspose.Cells?**  
-   Zoptymalizuj wydajność, stosując style tylko tam, gdzie jest to konieczne, i efektywnie zarządzaj pamięcią.
+**Jak obsługiwać duże pliki Excela za pomocą Aspose.Cells?**  
+Zoptymalizuj wydajność, stosując style tylko tam, gdzie jest to konieczne, i efektywnie zarządzaj pamięcią.
 
-5. **Czy liczba niestandardowych stylów, które mogę utworzyć, jest ograniczona?**  
-   Nie ma ścisłych ograniczeń, ale należy mądrze zarządzać stylami, aby zachować przejrzystość arkuszy kalkulacyjnych.
+**Czy liczba niestandardowych stylów, które mogę utworzyć, jest ograniczona?**  
+Nie ma ścisłych ograniczeń, ale należy mądrze zarządzać stylami, aby zachować przejrzystość arkuszy kalkulacyjnych.
 
 ## Zasoby
 

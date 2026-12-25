@@ -135,20 +135,21 @@ Ez az oktatóanyag végigvezetett az Aspose.Cells Java-hoz való beállításán
 A készségeid fejlesztéséhez fedezd fel az Aspose.Cells haladóbb funkcióit, és gondold át, hogyan alkalmazhatók ezek a projektek más aspektusaira.
 
 ## GYIK szekció
-1. **Hogyan kezelhetek nagy Excel fájlokat az Aspose.Cells segítségével?**
-   - Bontsd le a feldolgozást kisebb feladatokra, és használd ki a Java memóriakezelési képességeit.
-  
-2. **Használhatom az Aspose.Cells-t licenc nélkül éles környezetben?**
-   - Bár használhatsz ingyenes próbaverziót, a kereskedelmi alkalmazásokhoz licenc beszerzése szükséges az értékelési korlátozások megszüntetéséhez.
 
-3. **Milyen gyakori hibák fordulnak elő a névvel ellátott tartományok beállításakor?**
-   - Győződjön meg arról, hogy a képlet szintaxisa megfelel a kívánt területi beállításnak, és ellenőrizze, hogy a tartománynevek nem ütköznek-e a meglévőkkel.
+**Hogyan kezelhetek nagy Excel fájlokat az Aspose.Cells segítségével?**  
+Bontsd le a feldolgozást kisebb feladatokra, és használd ki a Java memóriakezelési képességeit.
 
-4. **Hogyan kezeli az Aspose.Cells a különböző Excel fájlformátumokat?**
-   - Számos formátumot támogat, beleértve az XLSX, XLSM, CSV és egyebeket, így rugalmas adatkezelést tesz lehetővé.
+**Használhatom az Aspose.Cells-t licenc nélkül éles környezetben?**  
+Bár használhatsz ingyenes próbaverziót, a kereskedelmi alkalmazásokhoz licenc beszerzése szükséges az értékelési korlátozások megszüntetéséhez.
 
-5. **Lehetséges az Excel-feladatok automatizálása az alkalmazás megnyitása nélkül?**
-   - Igen, az Aspose.Cells minden műveletet el tud végezni a háttérben, így nincs szükség a Microsoft Excelre a szerveren vagy a kliens gépen.
+**Milyen gyakori hibák fordulnak elő a névvel ellátott tartományok beállításakor?**  
+Győződjön meg arról, hogy a képlet szintaxisa megfelel a kívánt területi beállításnak, és ellenőrizze, hogy a tartománynevek nem ütköznek-e a meglévőkkel.
+
+**Hogyan kezeli az Aspose.Cells a különböző Excel fájlformátumokat?**  
+Számos formátumot támogat, beleértve az XLSX, XLSM, CSV és egyebeket, így rugalmas adatkezelést tesz lehetővé.
+
+**Lehetséges az Excel-feladatok automatizálása az alkalmazás megnyitása nélkül?**  
+Igen, az Aspose.Cells minden műveletet el tud végezni a háttérben, így nincs szükség a Microsoft Excelre a szerveren vagy a kliens gépen.
 
 ## Erőforrás
 - **Dokumentáció**Részletes útmutatók itt: [Aspose dokumentáció](https://reference.aspose.com/cells/java/).

@@ -129,16 +129,21 @@ Neste tutorial, abordamos como exportar gráficos do Excel para SVG usando o Asp
 Experimente implementar esse recurso hoje mesmo e aprimore seus recursos de manipulação de dados baseados em Java!
 
 ## Seção de perguntas frequentes
-1. **O que é SVG e por que usá-lo para gráficos?**
-   - SVG (Scalable Vector Graphics) garante que as imagens permaneçam nítidas em qualquer escala, tornando-as ideais para gráficos visualizados em diferentes dispositivos ou mídias impressas.
-2. **Posso exportar vários gráficos de um único arquivo Excel usando o Aspose.Cells?**
-   - Sim, percorra a coleção de gráficos em uma planilha para exportar cada um individualmente.
-3. **Como lidar com grandes conjuntos de dados ao exportar gráficos?**
-   - Otimize processando apenas dados essenciais e utilize as práticas de gerenciamento de memória do Java para maior eficiência.
-4. **O Aspose.Cells é gratuito?**
-   - Uma licença de teste está disponível, mas o uso comercial exige a compra de uma licença completa.
-5. **Esse método pode ser usado em aplicações web?**
-   - Com certeza! SVGs exportados podem ser facilmente integrados a páginas HTML ou outras tecnologias da web.
+
+**O que é SVG e por que usá-lo para gráficos?**  
+SVG (Scalable Vector Graphics) garante que as imagens permaneçam nítidas em qualquer escala, tornando-as ideais para gráficos visualizados em diferentes dispositivos ou mídias impressas.
+
+**Posso exportar vários gráficos de um único arquivo Excel usando o Aspose.Cells?**  
+Sim, percorra a coleção de gráficos em uma planilha para exportar cada um individualmente.
+
+**Como lidar com grandes conjuntos de dados ao exportar gráficos?**  
+Otimize processando apenas dados essenciais e utilize as práticas de gerenciamento de memória do Java para maior eficiência.
+
+**O Aspose.Cells é gratuito?**  
+Uma licença de teste está disponível, mas o uso comercial exige a compra de uma licença completa.
+
+**Esse método pode ser usado em aplicações web?**  
+Com certeza! SVGs exportados podem ser facilmente integrados a páginas HTML ou outras tecnologias da web.
 
 ## Recursos
 - **Documentação:** [Referência Java Aspose.Cells](https://reference.aspose.com/cells/java/)

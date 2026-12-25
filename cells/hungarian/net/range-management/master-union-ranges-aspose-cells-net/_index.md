@@ -132,16 +132,21 @@ Gratulálunk! Elsajátítottad az elnevezett tartományokon végrehajtandó egye
 Készen állsz a következő lépésre? Alkalmazd ezeket a technikákat a projektjeidben még ma!
 
 ## GYIK szekció
-1. **Hogyan alkalmazhatok egy stílust több, nem összefüggő tartományra?**
-   - Használd a `Union` módszerrel kombinálhatja őket, majd a fent bemutatott stílusokat alkalmazhatja.
-2. **Mi van, ha az unióműveletem átfedő tartományokat ad vissza?**
-   - A `Union` A metódus az átfedéseket összefüggő blokkokba való egyesítéssel kezeli.
-3. **Alkalmazhatok feltételes formázást az Aspose.Cells segítségével?**
-   - Igen, fedezd fel a `ConditionalFormatting` osztály a cellaértékeken alapuló haladó formázáshoz.
-4. **Hogyan kezelhetek nagyon nagy Excel fájlokat az Aspose.Cells segítségével?**
-   - Fontolja meg a kötegelt feldolgozást és a kód optimalizálását a teljesítmény javítása érdekében.
-5. **Lehetséges az Aspose.Cells műveletek integrálása egy webes alkalmazásba?**
-   - Feltétlenül, feltéve, hogy a szerverkörnyezet támogatja a .NET alkalmazásokat.
+
+**Hogyan alkalmazhatok egy stílust több, nem összefüggő tartományra?**  
+Használd a `Union` módszerrel kombinálhatja őket, majd a fent bemutatott stílusokat alkalmazhatja.
+
+**Mi van, ha az unióműveletem átfedő tartományokat ad vissza?**  
+A `Union` A metódus az átfedéseket összefüggő blokkokba való egyesítéssel kezeli.
+
+**Alkalmazhatok feltételes formázást az Aspose.Cells segítségével?**  
+Igen, fedezd fel a `ConditionalFormatting` osztály a cellaértékeken alapuló haladó formázáshoz.
+
+**Hogyan kezelhetek nagyon nagy Excel fájlokat az Aspose.Cells segítségével?**  
+Fontolja meg a kötegelt feldolgozást és a kód optimalizálását a teljesítmény javítása érdekében.
+
+**Lehetséges az Aspose.Cells műveletek integrálása egy webes alkalmazásba?**  
+Feltétlenül, feltéve, hogy a szerverkörnyezet támogatja a .NET alkalmazásokat.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/net/)

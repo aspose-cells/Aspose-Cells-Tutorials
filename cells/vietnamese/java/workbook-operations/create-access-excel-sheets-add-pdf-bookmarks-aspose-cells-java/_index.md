@@ -172,16 +172,21 @@ Khi làm việc với Aspose.Cells, hãy cân nhắc:
 Hướng dẫn này đã chỉ ra cách sử dụng Aspose.Cells for Java để tải các tệp Excel, truy cập bảng tính, tạo dấu trang PDF và lưu sổ làm việc của bạn dưới dạng PDF có thể điều hướng. Các bước này giúp quản lý dữ liệu hiệu quả và tăng cường tương tác của người dùng với các bảng tính phức tạp. Khám phá thêm các tính năng của Aspose.Cells bằng cách thử nghiệm thêm.
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi phải xử lý các tệp Excel lớn như thế nào?**
-   - Chia nhỏ các hoạt động thành những nhiệm vụ nhỏ hơn và sử dụng các biện pháp rèn luyện trí nhớ hiệu quả.
-2. **Tôi có thể tùy chỉnh giao diện dấu trang trong tệp PDF không?**
-   - Điều chỉnh giao diện thông qua các tùy chọn có sẵn trong `PdfSaveOptions`.
-3. **Aspose.Cells Java có tương thích với tất cả các phiên bản Excel không?**
-   - Có, nó hỗ trợ nhiều phiên bản khác nhau bao gồm các định dạng cũ hơn như `.xls` và những cái mới hơn như `.xlsx`.
-4. **Tôi phải làm sao nếu gặp lỗi trong quá trình chuyển đổi PDF?**
-   - Kiểm tra các ngoại lệ do phương thức đưa ra và đảm bảo phiên bản thư viện của bạn được cập nhật.
-5. **Làm thế nào tôi có thể truy cập hỗ trợ của Aspose.Cells?**
-   - Thăm nom [Diễn đàn hỗ trợ của Aspose](https://forum.aspose.com/c/cells/9) để được trợ giúp về các vấn đề hoặc câu hỏi.
+
+**Tôi phải xử lý các tệp Excel lớn như thế nào?**  
+Chia nhỏ các hoạt động thành những nhiệm vụ nhỏ hơn và sử dụng các biện pháp rèn luyện trí nhớ hiệu quả.
+
+**Tôi có thể tùy chỉnh giao diện dấu trang trong tệp PDF không?**  
+Điều chỉnh giao diện thông qua các tùy chọn có sẵn trong `PdfSaveOptions`.
+
+**Aspose.Cells Java có tương thích với tất cả các phiên bản Excel không?**  
+Có, nó hỗ trợ nhiều phiên bản khác nhau bao gồm các định dạng cũ hơn như `.xls` và những cái mới hơn như `.xlsx`.
+
+**Tôi phải làm sao nếu gặp lỗi trong quá trình chuyển đổi PDF?**  
+Kiểm tra các ngoại lệ do phương thức đưa ra và đảm bảo phiên bản thư viện của bạn được cập nhật.
+
+**Làm thế nào tôi có thể truy cập hỗ trợ của Aspose.Cells?**  
+Thăm nom [Diễn đàn hỗ trợ của Aspose](https://forum.aspose.com/c/cells/9) để được trợ giúp về các vấn đề hoặc câu hỏi.
 
 ## Tài nguyên
 - Tài liệu: [Tài liệu tham khảo Java Aspose.Cells](https://reference.aspose.com/cells/java/)

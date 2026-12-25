@@ -178,20 +178,20 @@ workbook.save(outDir + "/test_udf.xlsx", com.aspose.cells.SaveFormat.XLSX);
 
 ## 常见问题解答部分
 
-1. **使用 Aspose.Cells 的先决条件是什么？**
-   - 需要有可运行的Java环境和Excel操作的基本知识。
+**使用 Aspose.Cells 的先决条件是什么？**  
+需要有可运行的Java环境和Excel操作的基本知识。
 
-2. **注册插件函数时如何处理错误？**
-   - 确保文件路径正确，并且函数名称与插件中的函数名称完全匹配。
+**注册插件函数时如何处理错误？**  
+确保文件路径正确，并且函数名称与插件中的函数名称完全匹配。
 
-3. **我可以将此功能用于 .NET 项目吗？**
-   - 本教程重点介绍 Aspose.Cells for Java；但是，Aspose.Cells for .NET 中也存在类似的功能。
+**我可以将此功能用于 .NET 项目吗？**  
+本教程重点介绍 Aspose.Cells for Java；但是，Aspose.Cells for .NET 中也存在类似的功能。
 
-4. **在哪里可以找到更多在 Java 中使用 Excel 函数的示例？**
-   - 这 [Aspose 文档](https://reference.aspose.com/cells/java/) 提供广泛的指南和代码示例。
+**在哪里可以找到更多在 Java 中使用 Excel 函数的示例？**  
+这 [Aspose 文档](https://reference.aspose.com/cells/java/) 提供广泛的指南和代码示例。
 
-5. **如果函数没有按预期执行，我该怎么办？**
-   - 仔细检查您的公式语法，确保插件正确加载，并验证它可能具有的任何依赖关系。
+**如果函数没有按预期执行，我该怎么办？**  
+仔细检查您的公式语法，确保插件正确加载，并验证它可能具有的任何依赖关系。
 
 ## 资源
 

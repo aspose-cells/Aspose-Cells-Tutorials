@@ -120,16 +120,20 @@ I den här handledningen har vi utforskat hur man låser enskilda celler och sky
 
 ## FAQ-sektion
 
-1. **Hur låser jag upp en låst cell i Aspose.Cells?**
-   - Uppsättning `IsLocked` till `false` för den specifika cellens stil.
-2. **Kan jag tillämpa skydd utan lösenord?**
-   - Ja, även om det är mindre säkert än att använda en.
-3. **Vad gör `ProtectionType.All` do?**
-   - Det förhindrar alla ändringar om de inte åsidosätts av ett lösenord.
-4. **Hur kan jag låsa upp ett helt arbetsblad?**
-   - Använd `Unprotect()` metod på kalkylbladsobjektet.
-5. **Finns det några begränsningar för den kostnadsfria testlicensen?**
-   - Den kostnadsfria provperioden ger tillgång till alla funktioner i 30 dagar.
+**Hur låser jag upp en låst cell i Aspose.Cells?**  
+Uppsättning `IsLocked` till `false` för den specifika cellens stil.
+
+**Kan jag tillämpa skydd utan lösenord?**  
+Ja, även om det är mindre säkert än att använda en.
+
+**Vad gör `ProtectionType.All` do?**  
+Det förhindrar alla ändringar om de inte åsidosätts av ett lösenord.
+
+**Hur kan jag låsa upp ett helt arbetsblad?**  
+Använd `Unprotect()` metod på kalkylbladsobjektet.
+
+**Finns det några begränsningar för den kostnadsfria testlicensen?**  
+Den kostnadsfria provperioden ger tillgång till alla funktioner i 30 dagar.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/cells/net/)

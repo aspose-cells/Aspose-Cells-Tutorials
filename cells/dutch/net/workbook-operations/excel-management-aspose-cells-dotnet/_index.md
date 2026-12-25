@@ -128,16 +128,21 @@ In deze tutorial heb je geleerd hoe je Excel-bestanden kunt openen en wijzigen m
 Probeer de oplossing vandaag nog uit en zie hoe het uw Excel-bestandsbeheer vereenvoudigt!
 
 ## FAQ-sectie
-1. **Wat is Aspose.Cells voor .NET?**
-   - Het is een krachtige bibliotheek waarmee ontwikkelaars naadloos met Excel-bestanden in .NET-toepassingen kunnen werken.
-2. **Kan ik Aspose.Cells gebruiken zonder een licentie aan te schaffen?**
-   - Ja, u kunt beginnen met een gratis proefperiode en de functies evalueren voordat u een aankoopbeslissing neemt.
-3. **Hoe verberg ik meerdere rijen of kolommen?**
-   - Gebruik lussen om te itereren over de indices van de rijen/kolommen die u wilt verbergen.
-4. **Welke bestandsformaten ondersteunt Aspose.Cells?**
-   - Het ondersteunt verschillende Excel-formaten, waaronder XLS, XLSX en meer.
-5. **Is er documentatie beschikbaar voor geavanceerde functies?**
-   - Ja, uitgebreide documentatie is beschikbaar op hun officiële site: [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/).
+
+**Wat is Aspose.Cells voor .NET?**  
+Het is een krachtige bibliotheek waarmee ontwikkelaars naadloos met Excel-bestanden in .NET-toepassingen kunnen werken.
+
+**Kan ik Aspose.Cells gebruiken zonder een licentie aan te schaffen?**  
+Ja, u kunt beginnen met een gratis proefperiode en de functies evalueren voordat u een aankoopbeslissing neemt.
+
+**Hoe verberg ik meerdere rijen of kolommen?**  
+Gebruik lussen om te itereren over de indices van de rijen/kolommen die u wilt verbergen.
+
+**Welke bestandsformaten ondersteunt Aspose.Cells?**  
+Het ondersteunt verschillende Excel-formaten, waaronder XLS, XLSX en meer.
+
+**Is er documentatie beschikbaar voor geavanceerde functies?**  
+Ja, uitgebreide documentatie is beschikbaar op hun officiële site: [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/).
 
 ## Bronnen
 - **Documentatie**: Meer informatie vindt u op [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/)

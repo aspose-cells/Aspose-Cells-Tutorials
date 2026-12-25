@@ -158,20 +158,20 @@ Prêt à mettre en œuvre cette solution ? Essayez-la dès aujourd'hui et déco
 
 ## Section FAQ
 
-1. **Quel est le principal avantage de l’utilisation d’Aspose.Cells pour .NET ?**
-   - Il offre un support robuste pour plusieurs formats de fichiers, ce qui le rend idéal pour le partage de données multiplateformes.
+**Quel est le principal avantage de l’utilisation d’Aspose.Cells pour .NET ?**  
+Il offre un support robuste pour plusieurs formats de fichiers, ce qui le rend idéal pour le partage de données multiplateformes.
 
-2. **Comment gérer des classeurs volumineux sans problèmes de performances ?**
-   - Optimisez l’utilisation de la mémoire en supprimant les objets et en traitant les fichiers par lots.
+**Comment gérer des classeurs volumineux sans problèmes de performances ?**  
+Optimisez l’utilisation de la mémoire en supprimant les objets et en traitant les fichiers par lots.
 
-3. **Aspose.Cells peut-il convertir des fichiers Excel en formats d'image ?**
-   - Oui, il prend en charge la conversion vers divers formats d'image tels que PNG et JPEG.
+**Aspose.Cells peut-il convertir des fichiers Excel en formats d'image ?**  
+Oui, il prend en charge la conversion vers divers formats d'image tels que PNG et JPEG.
 
-4. **Existe-t-il un moyen d’automatiser l’enregistrement de fichiers dans différents formats ?**
-   - Vous pouvez créer un script du processus à l'aide de C# pour convertir des fichiers par lots par programmation.
+**Existe-t-il un moyen d’automatiser l’enregistrement de fichiers dans différents formats ?**  
+Vous pouvez créer un script du processus à l'aide de C# pour convertir des fichiers par lots par programmation.
 
-5. **Que dois-je faire si ma licence expire pendant le développement ?**
-   - Demandez une licence temporaire pour continuer à tester sans interruption.
+**Que dois-je faire si ma licence expire pendant le développement ?**  
+Demandez une licence temporaire pour continuer à tester sans interruption.
 
 ## Ressources
 - [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/)

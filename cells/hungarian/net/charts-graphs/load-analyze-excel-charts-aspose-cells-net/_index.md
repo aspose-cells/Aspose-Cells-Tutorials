@@ -142,16 +142,21 @@ Most már megtanultad, hogyan tölthetsz be, érhetsz el és elemezhetsz Excel-d
 Fedezd fel a lehetőségeket az Aspose.Cells más rendszerekkel való integrálásával, vagy merülj el a kiterjedt funkciókészletében. Kísérletezz különböző típusú diagramokkal és adathalmazokkal, hogy lásd, milyen elemzésekre bukkanhatsz!
 
 ## GYIK szekció
-1. **Használhatom az Aspose.Cells-t licenc nélkül?**
-   - Igen, de bizonyos korlátozásokkal kiértékelési módban működik.
-2. **Hogyan kezeljem a nagy Excel fájlokat?**
-   - Használjon hatékony adathozzáférési mintákat, és vegye figyelembe a memóriahasználat optimalizálását.
-3. **Az Aspose.Cells kompatibilis a .NET összes verziójával?**
-   - Több .NET keretrendszert is támogat; a kompatibilitást a hivatalos weboldalon ellenőrizheti.
-4. **Manipulálhatom a diagramstílusokat az Aspose.Cells segítségével?**
-   - Igen, a diagramstílusokat API-metódusokon keresztül széles körben testreszabhatja.
-5. **Hol találok további példákat és dokumentációt?**
-   - Látogatás [Aspose dokumentációja](https://reference.aspose.com/cells/net/) részletes útmutatókért és kódmintákért.
+
+**Használhatom az Aspose.Cells-t licenc nélkül?**  
+Igen, de bizonyos korlátozásokkal kiértékelési módban működik.
+
+**Hogyan kezeljem a nagy Excel fájlokat?**  
+Használjon hatékony adathozzáférési mintákat, és vegye figyelembe a memóriahasználat optimalizálását.
+
+**Az Aspose.Cells kompatibilis a .NET összes verziójával?**  
+Több .NET keretrendszert is támogat; a kompatibilitást a hivatalos weboldalon ellenőrizheti.
+
+**Manipulálhatom a diagramstílusokat az Aspose.Cells segítségével?**  
+Igen, a diagramstílusokat API-metódusokon keresztül széles körben testreszabhatja.
+
+**Hol találok további példákat és dokumentációt?**  
+Látogatás [Aspose dokumentációja](https://reference.aspose.com/cells/net/) részletes útmutatókért és kódmintákért.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells .NET referencia](https://reference.aspose.com/cells/net/)

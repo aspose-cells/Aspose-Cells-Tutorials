@@ -126,16 +126,21 @@ Houd bij het werken met Aspose.Cells en Java rekening met de volgende tips:
 Door deze handleiding te volgen, hebt u geleerd hoe u de tekstrichting in Excel-opmerkingen kunt aanpassen met Aspose.Cells voor Java. Deze functie verbetert de overzichtelijkheid van uw document aanzienlijk, vooral in meertalige omgevingen. Ontdek andere Aspose.Cells-functionaliteiten of integreer uw oplossing met grotere systemen!
 
 ## FAQ-sectie
-1. **Wat is Aspose.Cells voor Java?**
-   - Een bibliotheek die mogelijkheden biedt om met Excel-bestanden in Java-toepassingen te werken.
-2. **Kan ik de tekstrichting in bestaande opmerkingen wijzigen?**
-   - Ja, u kunt eigenschappen van bestaande opmerkingen wijzigen, zoals hierboven gedemonstreerd.
-3. **Hoe kan ik grote Excel-bestanden efficiënt verwerken?**
-   - Gebruik de streamingfuncties van Aspose.Cells en laad alleen de noodzakelijke delen van het bestand om geheugen te besparen.
-4. **Wat moet ik doen als de uitlijning van mijn tekst niet werkt zoals verwacht?**
-   - Controleer de uitlijningsinstellingen nogmaals, zorg dat u de juiste enums gebruikt en verifieer dat er correct naar het opmerkingenobject wordt verwezen.
-5. **Is er een manier om dit proces voor meerdere bestanden te automatiseren?**
-   - Ja, door over een verzameling bestanden in Java te itereren, worden deze wijzigingen programmatisch op alle documenten toegepast.
+
+**Wat is Aspose.Cells voor Java?**  
+Een bibliotheek die mogelijkheden biedt om met Excel-bestanden in Java-toepassingen te werken.
+
+**Kan ik de tekstrichting in bestaande opmerkingen wijzigen?**  
+Ja, u kunt eigenschappen van bestaande opmerkingen wijzigen, zoals hierboven gedemonstreerd.
+
+**Hoe kan ik grote Excel-bestanden efficiënt verwerken?**  
+Gebruik de streamingfuncties van Aspose.Cells en laad alleen de noodzakelijke delen van het bestand om geheugen te besparen.
+
+**Wat moet ik doen als de uitlijning van mijn tekst niet werkt zoals verwacht?**  
+Controleer de uitlijningsinstellingen nogmaals, zorg dat u de juiste enums gebruikt en verifieer dat er correct naar het opmerkingenobject wordt verwezen.
+
+**Is er een manier om dit proces voor meerdere bestanden te automatiseren?**  
+Ja, door over een verzameling bestanden in Java te itereren, worden deze wijzigingen programmatisch op alle documenten toegepast.
 
 ## Bronnen
 Voor meer gedetailleerde informatie kunt u de officiële Aspose-documentatie raadplegen en de extra functies verkennen:

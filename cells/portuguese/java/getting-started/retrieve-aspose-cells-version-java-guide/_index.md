@@ -120,16 +120,20 @@ Agora você aprendeu a verificar a versão da biblioteca Aspose.Cells em uma apl
 
 ## Seção de perguntas frequentes
 
-1. **E se `CellsHelper.getVersion()` retorna nulo?**
-   - Certifique-se de que a biblioteca Aspose.Cells seja adicionada corretamente às dependências do seu projeto e que não haja conflitos com outras bibliotecas.
-2. **Posso usar esse método em um ambiente de produção?**
-   - Sim, verificar a versão pode fazer parte das rotinas de diagnóstico ou registro do seu aplicativo.
-3. **Com que frequência devo verificar se há atualizações no Aspose.Cells?**
-   - É recomendável revisar regularmente novos lançamentos para aproveitar melhorias e novos recursos.
-4. **É necessário tratar exceções ao recuperar a versão da biblioteca?**
-   - É uma boa prática implementar o tratamento de erros para tornar seu aplicativo mais robusto.
-5. **O que são palavras-chave de cauda longa para Aspose.Cells em Java?**
-   - Considere frases como "implementando a verificação de versão do Aspose.Cells" ou "gerenciamento de compatibilidade do Aspose.Cells".
+**E se `CellsHelper.getVersion()` retorna nulo?**  
+Certifique-se de que a biblioteca Aspose.Cells seja adicionada corretamente às dependências do seu projeto e que não haja conflitos com outras bibliotecas.
+
+**Posso usar esse método em um ambiente de produção?**  
+Sim, verificar a versão pode fazer parte das rotinas de diagnóstico ou registro do seu aplicativo.
+
+**Com que frequência devo verificar se há atualizações no Aspose.Cells?**  
+É recomendável revisar regularmente novos lançamentos para aproveitar melhorias e novos recursos.
+
+**É necessário tratar exceções ao recuperar a versão da biblioteca?**  
+É uma boa prática implementar o tratamento de erros para tornar seu aplicativo mais robusto.
+
+**O que são palavras-chave de cauda longa para Aspose.Cells em Java?**  
+Considere frases como "implementando a verificação de versão do Aspose.Cells" ou "gerenciamento de compatibilidade do Aspose.Cells".
 
 ## Recursos
 

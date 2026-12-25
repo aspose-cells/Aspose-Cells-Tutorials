@@ -153,16 +153,21 @@ Esta guía muestra cómo crear y rellenar una DataTable con C# y aprovechar Aspo
 Para una mayor exploración, considere experimentar con plantillas más complejas o integrar características adicionales ofrecidas por Aspose.Cells, lo que le permite personalizar soluciones para necesidades comerciales específicas.
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es un marcador inteligente?**
-   - Un marcador de posición en una plantilla de Excel que se rellena automáticamente con datos mediante Aspose.Cells.
-2. **¿Cómo manejo conjuntos de datos grandes con DataTables y Aspose.Cells?**
-   - Utilice prácticas de gestión de memoria como la eliminación de objetos y considere el procesamiento por lotes para lograr una mayor eficiencia.
-3. **¿Puedo utilizar Aspose.Cells sin una licencia?**
-   - Sí, pero funciona en modo de evaluación con limitaciones. Considere adquirir una licencia temporal o completa para disfrutar de todas sus funciones.
-4. **¿Cuáles son los beneficios de utilizar marcadores inteligentes en lugar de la entrada manual de datos?**
-   - Ahorra tiempo y reduce errores al automatizar la población de datos basándose en plantillas.
-5. **¿Cómo integro Aspose.Cells en aplicaciones .NET existentes?**
-   - Instálelo a través de NuGet, incluya los espacios de nombres necesarios e inicialícelo dentro de su código como se muestra.
+
+**¿Qué es un marcador inteligente?**  
+Un marcador de posición en una plantilla de Excel que se rellena automáticamente con datos mediante Aspose.Cells.
+
+**¿Cómo manejo conjuntos de datos grandes con DataTables y Aspose.Cells?**  
+Utilice prácticas de gestión de memoria como la eliminación de objetos y considere el procesamiento por lotes para lograr una mayor eficiencia.
+
+**¿Puedo utilizar Aspose.Cells sin una licencia?**  
+Sí, pero funciona en modo de evaluación con limitaciones. Considere adquirir una licencia temporal o completa para disfrutar de todas sus funciones.
+
+**¿Cuáles son los beneficios de utilizar marcadores inteligentes en lugar de la entrada manual de datos?**  
+Ahorra tiempo y reduce errores al automatizar la población de datos basándose en plantillas.
+
+**¿Cómo integro Aspose.Cells en aplicaciones .NET existentes?**  
+Instálelo a través de NuGet, incluya los espacios de nombres necesarios e inicialícelo dentro de su código como se muestra.
 
 ## Recursos
 - **Documentación**: [Documentación de Aspose.Cells](https://reference.aspose.com/cells/net/)

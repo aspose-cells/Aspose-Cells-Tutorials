@@ -176,20 +176,20 @@ Daha derine dalmaya hazır mısınız? Bu kavramları bir sonraki projenizde uyg
 
 ## SSS Bölümü
 
-1. **Aspose.Cells for .NET ne için kullanılır?**
-   - Excel görevlerini otomatikleştirir, elektronik tabloların programlı olarak oluşturulmasını ve düzenlenmesini sağlar.
+**Aspose.Cells for .NET ne için kullanılır?**  
+Excel görevlerini otomatikleştirir, elektronik tabloların programlı olarak oluşturulmasını ve düzenlenmesini sağlar.
 
-2. **Aspose.Cells'i projeme nasıl yüklerim?**
-   - Paketi projenize eklemek için NuGet veya .NET CLI komutlarını kullanın.
+**Aspose.Cells'i projeme nasıl yüklerim?**  
+Paketi projenize eklemek için NuGet veya .NET CLI komutlarını kullanın.
 
-3. **Lisans olmadan Aspose.Cells'i kullanabilir miyim?**
-   - Evet, ücretsiz denemeyle başlayabilirsiniz, ancak tüm özellikleri kullanabilmek için satın alınmış veya geçici bir lisansa ihtiyacınız var.
+**Lisans olmadan Aspose.Cells'i kullanabilir miyim?**  
+Evet, ücretsiz denemeyle başlayabilirsiniz, ancak tüm özellikleri kullanabilmek için satın alınmış veya geçici bir lisansa ihtiyacınız var.
 
-4. **Excel'de ListBox kullanmanın faydaları nelerdir?**
-   - Kullanıcıların önceden tanımlanmış bir listeden seçim yapmalarına olanak tanıyarak etkileşimi ve kullanıcı deneyimini artırırlar.
+**Excel'de ListBox kullanmanın faydaları nelerdir?**  
+Kullanıcıların önceden tanımlanmış bir listeden seçim yapmalarına olanak tanıyarak etkileşimi ve kullanıcı deneyimini artırırlar.
 
-5. **Değişikliklerden sonra çalışma kitabımı nasıl kaydedebilirim?**
-   - Kullanın `Workbook.save()` Değişiklikleri depolamak istediğiniz dosya yolunu içeren yöntem.
+**Değişikliklerden sonra çalışma kitabımı nasıl kaydedebilirim?**  
+Kullanın `Workbook.save()` Değişiklikleri depolamak istediğiniz dosya yolunu içeren yöntem.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/)

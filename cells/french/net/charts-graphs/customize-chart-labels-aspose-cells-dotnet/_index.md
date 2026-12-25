@@ -127,16 +127,21 @@ Vous maîtrisez désormais la personnalisation des étiquettes de graphiques dan
 Prochaines étapes ? Explorez les fonctionnalités d'Aspose.Cells en consultant sa documentation complète ou en expérimentant d'autres fonctionnalités comme les types de graphiques et le formatage avancé.
 
 ## Section FAQ
-1. **À quoi sert Aspose.Cells pour .NET ?**
-   - Il s'agit d'une bibliothèque permettant d'automatiser les tâches Excel dans les applications .NET, notamment la création, la modification et l'exportation de feuilles de calcul.
-2. **Puis-je personnaliser des graphiques autres que des graphiques à secteurs ?**
-   - Oui, l’approche peut être adaptée aux types de graphiques à barres, à lignes et à des graphiques plus complexes.
-3. **Comment fonctionne la localisation avec Aspose.Cells ?**
-   - En utilisant `GlobalizationSettings`vous pouvez personnaliser le contenu en fonction des paramètres culturels définis par les identifiants régionaux (LCID).
-4. **Est-il possible de gérer efficacement des fichiers Excel volumineux ?**
-   - Absolument, Aspose.Cells prend en charge diverses techniques d’optimisation pour la gestion de grands ensembles de données.
-5. **Que dois-je faire si les étiquettes des graphiques ne changent pas comme prévu ?**
-   - Vérifiez votre `GetOtherName` logique de la méthode et assurez-vous que les paramètres régionaux du système du classeur correspondent à vos attentes.
+
+**À quoi sert Aspose.Cells pour .NET ?**  
+Il s'agit d'une bibliothèque permettant d'automatiser les tâches Excel dans les applications .NET, notamment la création, la modification et l'exportation de feuilles de calcul.
+
+**Puis-je personnaliser des graphiques autres que des graphiques à secteurs ?**  
+Oui, l’approche peut être adaptée aux types de graphiques à barres, à lignes et à des graphiques plus complexes.
+
+**Comment fonctionne la localisation avec Aspose.Cells ?**  
+En utilisant `GlobalizationSettings`vous pouvez personnaliser le contenu en fonction des paramètres culturels définis par les identifiants régionaux (LCID).
+
+**Est-il possible de gérer efficacement des fichiers Excel volumineux ?**  
+Absolument, Aspose.Cells prend en charge diverses techniques d’optimisation pour la gestion de grands ensembles de données.
+
+**Que dois-je faire si les étiquettes des graphiques ne changent pas comme prévu ?**  
+Vérifiez votre `GetOtherName` logique de la méthode et assurez-vous que les paramètres régionaux du système du classeur correspondent à vos attentes.
 
 ## Ressources
 - [Documentation Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

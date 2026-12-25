@@ -171,20 +171,20 @@ További felfedezéshez érdemes lehet kipróbálni az Aspose.Cells által kín�
 
 ## GYIK szekció
 
-1. **Mi a minimális Java verzió, amire szüksége van az Aspose.Cells-hez?**
-   - Az Aspose.Cells támogatja a Java 8-as és újabb verzióit.
+**Mi a minimális Java verzió, amire szüksége van az Aspose.Cells-hez?**  
+Az Aspose.Cells támogatja a Java 8-as és újabb verzióit.
 
-2. **Használhatom az Aspose.Cells-t Excel fájlok létrehozásához a semmiből?**
-   - Igen, kezdeményezhet újat `Workbook` objektum egy meglévő fájl betöltése nélkül.
+**Használhatom az Aspose.Cells-t Excel fájlok létrehozásához a semmiből?**  
+Igen, kezdeményezhet újat `Workbook` objektum egy meglévő fájl betöltése nélkül.
 
-3. **Hogyan kezelhetek nagyméretű Excel fájlokat hatékonyan az Aspose.Cells segítségével?**
-   - Az adatokat kisebb szegmensekben dolgozza fel, és optimalizálja a memóriabeállításokat a jobb teljesítmény érdekében.
+**Hogyan kezelhetek nagyméretű Excel fájlokat hatékonyan az Aspose.Cells segítségével?**  
+Az adatokat kisebb szegmensekben dolgozza fel, és optimalizálja a memóriabeállításokat a jobb teljesítmény érdekében.
 
-4. **Támogatott-e különböző Excel formátumok, például .xlsx vagy .xlsm?**
-   - Igen, az Aspose.Cells számos Excel formátumot támogat, beleértve a következőket: `.xls`, `.xlsx`, és `.xlsm`.
+**Támogatott-e különböző Excel formátumok, például .xlsx vagy .xlsm?**  
+Igen, az Aspose.Cells számos Excel formátumot támogat, beleértve a következőket: `.xls`, `.xlsx`, és `.xlsm`.
 
-5. **Végezhetek el műveleteket egyszerre több munkalapon?**
-   - Bár a közvetlen többlapos műveletek nem érhetők el, a `WorksheetCollection` kötegelt feldolgozást tesz lehetővé.
+**Végezhetek el műveleteket egyszerre több munkalapon?**  
+Bár a közvetlen többlapos műveletek nem érhetők el, a `WorksheetCollection` kötegelt feldolgozást tesz lehetővé.
 
 ## Erőforrás
 

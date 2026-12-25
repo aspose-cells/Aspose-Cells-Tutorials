@@ -119,16 +119,20 @@ Per approfondire ulteriormente, potresti provare a sperimentare altri formati di
 
 ## Sezione FAQ
 
-1. **Qual è la differenza tra XPS e PDF?**
-   - Entrambi sono formati a layout fisso, ma XPS è stato sviluppato da Microsoft mentre PDF da Adobe.
-2. **Posso convertire più fogli di un file Excel in un singolo documento XPS?**
-   - Sì, Aspose.Cells gestisce tutti i fogli della cartella di lavoro durante la conversione.
-3. **Come posso assicurarmi che l'XPS convertito mantenga la formattazione di Excel?**
-   - Aspose.Cells è progettato per preservare la maggior parte delle caratteristiche di formattazione durante la conversione.
-4. **Esiste un modo per convertire in batch più file contemporaneamente?**
-   - Implementa un ciclo nella tua applicazione Java per elaborare più file in sequenza.
-5. **Posso usare questo metodo per set di dati di grandi dimensioni senza problemi di prestazioni?**
-   - Sì, l'ottimizzazione dell'utilizzo della memoria e l'adozione di pratiche efficienti di gestione dei dati possono attenuare i problemi di prestazioni.
+**Qual è la differenza tra XPS e PDF?**  
+Entrambi sono formati a layout fisso, ma XPS è stato sviluppato da Microsoft mentre PDF da Adobe.
+
+**Posso convertire più fogli di un file Excel in un singolo documento XPS?**  
+Sì, Aspose.Cells gestisce tutti i fogli della cartella di lavoro durante la conversione.
+
+**Come posso assicurarmi che l'XPS convertito mantenga la formattazione di Excel?**  
+Aspose.Cells è progettato per preservare la maggior parte delle caratteristiche di formattazione durante la conversione.
+
+**Esiste un modo per convertire in batch più file contemporaneamente?**  
+Implementa un ciclo nella tua applicazione Java per elaborare più file in sequenza.
+
+**Posso usare questo metodo per set di dati di grandi dimensioni senza problemi di prestazioni?**  
+Sì, l'ottimizzazione dell'utilizzo della memoria e l'adozione di pratiche efficienti di gestione dei dati possono attenuare i problemi di prestazioni.
 
 ## Risorse
 - [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/java/)

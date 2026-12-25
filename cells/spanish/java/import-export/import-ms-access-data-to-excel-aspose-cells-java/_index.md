@@ -166,16 +166,21 @@ En este tutorial, aprendió a conectar una base de datos de Microsoft Access med
 ¿Listo para mejorar tus capacidades de gestión de datos? ¡Implementa los pasos descritos anteriormente hoy mismo!
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo manejo conjuntos de datos grandes al importar desde Access a Excel usando Java?**
-   - Optimice las consultas SQL y considere el procesamiento en lotes para obtener un mejor rendimiento.
-2. **¿Puede Aspose.Cells funcionar con otros tipos de bases de datos además de MS Access?**
-   - Sí, admite varias bases de datos a través de conexiones JDBC.
-3. **¿Se requiere una licencia comercial para el uso de producción de Aspose.Cells?**
-   - Se recomienda una licencia comercial para entornos de producción para eliminar limitaciones.
-4. **¿Cuáles son los beneficios de usar Aspose.Cells sobre las bibliotecas nativas de Excel en Java?**
-   - Aspose.Cells ofrece funciones avanzadas, mejor rendimiento y compatibilidad multiplataforma.
-5. **¿Cómo puedo solucionar problemas de conexión con UCanAccess?**
-   - Asegúrese de que el controlador JDBC esté configurado correctamente y que la ruta de la base de datos sea precisa.
+
+**¿Cómo manejo conjuntos de datos grandes al importar desde Access a Excel usando Java?**  
+Optimice las consultas SQL y considere el procesamiento en lotes para obtener un mejor rendimiento.
+
+**¿Puede Aspose.Cells funcionar con otros tipos de bases de datos además de MS Access?**  
+Sí, admite varias bases de datos a través de conexiones JDBC.
+
+**¿Se requiere una licencia comercial para el uso de producción de Aspose.Cells?**  
+Se recomienda una licencia comercial para entornos de producción para eliminar limitaciones.
+
+**¿Cuáles son los beneficios de usar Aspose.Cells sobre las bibliotecas nativas de Excel en Java?**  
+Aspose.Cells ofrece funciones avanzadas, mejor rendimiento y compatibilidad multiplataforma.
+
+**¿Cómo puedo solucionar problemas de conexión con UCanAccess?**  
+Asegúrese de que el controlador JDBC esté configurado correctamente y que la ruta de la base de datos sea precisa.
 
 ## Recursos
 - [Documentación de Aspose.Cells para Java](https://reference.aspose.com/cells/java/)

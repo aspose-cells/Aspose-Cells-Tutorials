@@ -138,16 +138,21 @@ Door deze handleiding te volgen, hebt u geleerd hoe u uw Excel-werkmappen kunt v
 **Volgende stappen:** Experimenteer met verschillende pagina-instellingen of integreer deze functionaliteit in grotere projecten voor een beter begrip.
 
 ## FAQ-sectie
-1. **Wat is het doel van het gebruik van "&G" in headers?**
-   - Het wordt gebruikt om afbeeldingen in Excel-kopteksten in te voegen, wat de esthetiek van het document verbetert.
-2. **Hoe zorg ik ervoor dat mijn werkmap correct wordt opgeslagen?**
-   - Controleer het pad en de machtigingen van de uitvoermap; sla bestanden op met extensies die door Aspose.Cells worden ondersteund (bijv. `.xls`, `.xlsx`).
-3. **Kan ik deze code gebruiken voor grote datasets in Excel?**
-   - Ja, maar overweeg om afbeeldingen te optimaliseren en het geheugengebruik te beheren om de prestaties te behouden.
-4. **Wat als mijn afbeelding niet wordt weergegeven nadat ik deze heb opgeslagen?**
-   - Controleer of het pad naar de afbeelding correct is en of de indeling door Excel wordt ondersteund.
-5. **Is Aspose.Cells Java compatibel met alle besturingssystemen?**
-   - Aspose.Cells voor Java draait op elk platform waarop Java wordt ondersteund, waaronder Windows, macOS en Linux.
+
+**Wat is het doel van het gebruik van "&G" in headers?**  
+Het wordt gebruikt om afbeeldingen in Excel-kopteksten in te voegen, wat de esthetiek van het document verbetert.
+
+**Hoe zorg ik ervoor dat mijn werkmap correct wordt opgeslagen?**  
+Controleer het pad en de machtigingen van de uitvoermap; sla bestanden op met extensies die door Aspose.Cells worden ondersteund (bijv. `.xls`, `.xlsx`).
+
+**Kan ik deze code gebruiken voor grote datasets in Excel?**  
+Ja, maar overweeg om afbeeldingen te optimaliseren en het geheugengebruik te beheren om de prestaties te behouden.
+
+**Wat als mijn afbeelding niet wordt weergegeven nadat ik deze heb opgeslagen?**  
+Controleer of het pad naar de afbeelding correct is en of de indeling door Excel wordt ondersteund.
+
+**Is Aspose.Cells Java compatibel met alle besturingssystemen?**  
+Aspose.Cells voor Java draait op elk platform waarop Java wordt ondersteund, waaronder Windows, macOS en Linux.
 
 ## Bronnen
 - [Aspose-documentatie](https://reference.aspose.com/cells/java/)

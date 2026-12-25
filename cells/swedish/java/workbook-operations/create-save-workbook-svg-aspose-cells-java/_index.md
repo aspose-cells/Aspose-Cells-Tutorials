@@ -139,16 +139,21 @@ Den här handledningen behandlade hur man skapar och manipulerar arbetsböcker m
 - Utforska Aspose.Cells-dokumentationen för avancerade funktioner som formelberäkningar och pivottabeller.
 
 ## FAQ-sektion
-1. **Kan jag använda Aspose.Cells utan licens?**
-   - Ja, du kan använda det i testläge, vilket har begränsningar i bearbetningskapaciteten.
-2. **Hur hanterar jag stora datamängder med Aspose.Cells?**
-   - Överväg att optimera din datastruktur och använda effektiva metoder för minneshantering.
-3. **Är det möjligt att skapa diagram i arbetsboken?**
-   - Absolut! Aspose.Cells har stöd för att skapa diagram, vilket gör att du kan visualisera data effektivt.
-4. **Kan flera ark sparas som SVG samtidigt?**
-   - Varje ark måste ställas in som aktivt individuellt innan det sparas i SVG-format.
-5. **Vilka är några vanliga fallgropar när man använder Aspose.Cells för Java?**
-   - Att glömma att hantera minne kan leda till resursläckor; se till att du kasserar arbetsboksobjekt på rätt sätt.
+
+**Kan jag använda Aspose.Cells utan licens?**  
+Ja, du kan använda det i testläge, vilket har begränsningar i bearbetningskapaciteten.
+
+**Hur hanterar jag stora datamängder med Aspose.Cells?**  
+Överväg att optimera din datastruktur och använda effektiva metoder för minneshantering.
+
+**Är det möjligt att skapa diagram i arbetsboken?**  
+Absolut! Aspose.Cells har stöd för att skapa diagram, vilket gör att du kan visualisera data effektivt.
+
+**Kan flera ark sparas som SVG samtidigt?**  
+Varje ark måste ställas in som aktivt individuellt innan det sparas i SVG-format.
+
+**Vilka är några vanliga fallgropar när man använder Aspose.Cells för Java?**  
+Att glömma att hantera minne kan leda till resursläckor; se till att du kasserar arbetsboksobjekt på rätt sätt.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/cells/java/)

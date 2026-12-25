@@ -149,16 +149,20 @@ Siguiendo esta guía, ha aprendido a crear y optimizar libros de trabajo con Asp
 
 ## Sección de preguntas frecuentes
 
-1. **¿Para qué se utiliza Aspose.Cells para Java?**
-   - Es una potente biblioteca para gestionar archivos de Excel mediante programación, perfecta para automatizar tareas e integrarse con otras aplicaciones.
-2. **¿Cómo administro la memoria cuando uso Aspose.Cells?**
-   - Llama siempre al `dispose()` Método después de completar las operaciones del libro de trabajo para liberar recursos.
-3. **¿Puedo utilizar Aspose.Cells sin comprar una licencia?**
-   - Sí, puedes empezar con un [prueba gratuita](https://releases.aspose.com/cells/java/) para fines de evaluación.
-4. **¿Cuáles son algunos problemas comunes al utilizar Aspose.Cells?**
-   - Los desafíos comunes incluyen la administración de memoria y las fugas de recursos, que pueden mitigarse mediante la eliminación adecuada de las instancias del libro de trabajo.
-5. **¿Cómo integro Aspose.Cells con otras aplicaciones Java?**
-   - Utilice Maven o Gradle para agregar dependencias y siga los pasos de inicialización descritos en esta guía.
+**¿Para qué se utiliza Aspose.Cells para Java?**  
+Es una potente biblioteca para gestionar archivos de Excel mediante programación, perfecta para automatizar tareas e integrarse con otras aplicaciones.
+
+**¿Cómo administro la memoria cuando uso Aspose.Cells?**  
+Llama siempre al `dispose()` Método después de completar las operaciones del libro de trabajo para liberar recursos.
+
+**¿Puedo utilizar Aspose.Cells sin comprar una licencia?**  
+Sí, puedes empezar con un [prueba gratuita](https://releases.aspose.com/cells/java/) para fines de evaluación.
+
+**¿Cuáles son algunos problemas comunes al utilizar Aspose.Cells?**  
+Los desafíos comunes incluyen la administración de memoria y las fugas de recursos, que pueden mitigarse mediante la eliminación adecuada de las instancias del libro de trabajo.
+
+**¿Cómo integro Aspose.Cells con otras aplicaciones Java?**  
+Utilice Maven o Gradle para agregar dependencias y siga los pasos de inicialización descritos en esta guía.
 
 ## Recursos
 

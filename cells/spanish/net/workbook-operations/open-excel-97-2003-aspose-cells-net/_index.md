@@ -152,20 +152,20 @@ Como próximos pasos, considere explorar funciones más avanzadas de Aspose.Cell
 
 ## Sección de preguntas frecuentes (H2)
 
-1. **¿Cómo convierto un archivo de Excel 97-2003 a un formato más nuevo?**
-   - Utilice el `Workbook.Save` método con un formato de archivo diferente, como `SaveFormat.Xlsx`.
+**¿Cómo convierto un archivo de Excel 97-2003 a un formato más nuevo?**  
+Utilice el `Workbook.Save` método con un formato de archivo diferente, como `SaveFormat.Xlsx`.
 
-2. **¿Puede Aspose.Cells manejar archivos de Excel dañados?**
-   - Proporciona un manejo robusto de errores, pero siempre garantiza la integridad de los datos antes de procesarlos.
+**¿Puede Aspose.Cells manejar archivos de Excel dañados?**  
+Proporciona un manejo robusto de errores, pero siempre garantiza la integridad de los datos antes de procesarlos.
 
-3. **¿Existe soporte para subprocesos múltiples en Aspose.Cells?**
-   - Si bien Aspose.Cells es seguro para subprocesos, las operaciones en la misma instancia del libro de trabajo deben gestionarse con cuidado.
+**¿Existe soporte para subprocesos múltiples en Aspose.Cells?**  
+Si bien Aspose.Cells es seguro para subprocesos, las operaciones en la misma instancia del libro de trabajo deben gestionarse con cuidado.
 
-4. **¿Cuáles son los problemas comunes al abrir archivos de Excel con Aspose.Cells?**
-   - Las rutas de archivo incorrectas y los formatos no compatibles pueden provocar errores; asegúrese de que estén correctos. `LoadOptions` se utilizan.
+**¿Cuáles son los problemas comunes al abrir archivos de Excel con Aspose.Cells?**  
+Las rutas de archivo incorrectas y los formatos no compatibles pueden provocar errores; asegúrese de que estén correctos. `LoadOptions` se utilizan.
 
-5. **¿Cómo actualizo mi licencia de prueba a una versión completa?**
-   - Visita [Página de compra de Aspose](https://purchase.aspose.com/buy) para comprar una licencia o contactar al departamento de ventas para obtener más detalles.
+**¿Cómo actualizo mi licencia de prueba a una versión completa?**  
+Visita [Página de compra de Aspose](https://purchase.aspose.com/buy) para comprar una licencia o contactar al departamento de ventas para obtener más detalles.
 
 ## Recursos
 

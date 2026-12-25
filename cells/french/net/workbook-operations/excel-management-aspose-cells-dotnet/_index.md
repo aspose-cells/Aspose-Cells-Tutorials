@@ -128,16 +128,21 @@ Tout au long de ce tutoriel, vous avez appris à ouvrir et modifier des fichiers
 Essayez d’implémenter la solution dès aujourd’hui pour voir comment elle simplifie vos tâches de gestion de fichiers Excel !
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Cells pour .NET ?**
-   - Il s'agit d'une bibliothèque puissante permettant aux développeurs de travailler de manière transparente avec des fichiers Excel dans des applications .NET.
-2. **Puis-je utiliser Aspose.Cells sans acheter de licence ?**
-   - Oui, vous pouvez commencer par un essai gratuit et évaluer ses fonctionnalités avant de prendre une décision d'achat.
-3. **Comment masquer plusieurs lignes ou colonnes ?**
-   - Utilisez des boucles pour parcourir les indices des lignes/colonnes que vous souhaitez masquer.
-4. **Quels formats de fichiers Aspose.Cells prend-il en charge ?**
-   - Il prend en charge divers formats Excel, notamment XLS, XLSX, etc.
-5. **Existe-t-il une documentation disponible pour les fonctionnalités avancées ?**
-   - Oui, une documentation complète est disponible sur leur site officiel : [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/).
+
+**Qu'est-ce qu'Aspose.Cells pour .NET ?**  
+Il s'agit d'une bibliothèque puissante permettant aux développeurs de travailler de manière transparente avec des fichiers Excel dans des applications .NET.
+
+**Puis-je utiliser Aspose.Cells sans acheter de licence ?**  
+Oui, vous pouvez commencer par un essai gratuit et évaluer ses fonctionnalités avant de prendre une décision d'achat.
+
+**Comment masquer plusieurs lignes ou colonnes ?**  
+Utilisez des boucles pour parcourir les indices des lignes/colonnes que vous souhaitez masquer.
+
+**Quels formats de fichiers Aspose.Cells prend-il en charge ?**  
+Il prend en charge divers formats Excel, notamment XLS, XLSX, etc.
+
+**Existe-t-il une documentation disponible pour les fonctionnalités avancées ?**  
+Oui, une documentation complète est disponible sur leur site officiel : [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/).
 
 ## Ressources
 - **Documentation**: En savoir plus sur [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/)

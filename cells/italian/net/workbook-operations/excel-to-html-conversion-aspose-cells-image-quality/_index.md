@@ -128,20 +128,20 @@ I prossimi passi includono l'esplorazione di funzionalità aggiuntive di Aspose.
 
 ## Sezione FAQ
 
-1. **Come faccio a installare Aspose.Cells?**
-   - Utilizzare .NET CLI o Package Manager per aggiungere Aspose.Cells al progetto.
+**Come faccio a installare Aspose.Cells?**  
+Utilizzare .NET CLI o Package Manager per aggiungere Aspose.Cells al progetto.
 
-2. **Cosa è `SmoothingMode` per?**
-   - Migliora la qualità delle immagini riducendo i bordi frastagliati nella grafica e nel testo.
+**Cosa è `SmoothingMode` per?**  
+Migliora la qualità delle immagini riducendo i bordi frastagliati nella grafica e nel testo.
 
-3. **Posso convertire più fogli di calcolo contemporaneamente?**
-   - Sì, è possibile scorrere i file in una directory utilizzando cicli per l'elaborazione batch.
+**Posso convertire più fogli di calcolo contemporaneamente?**  
+Sì, è possibile scorrere i file in una directory utilizzando cicli per l'elaborazione batch.
 
-4. **Cosa succede se le mie immagini appaiono ancora pixelate?**
-   - Garantire `TextRenderingHint` è impostato su `AntiAlias`.
+**Cosa succede se le mie immagini appaiono ancora pixelate?**  
+Garantire `TextRenderingHint` è impostato su `AntiAlias`.
 
-5. **Aspose.Cells è gratuito?**
-   - Offre una versione di prova; sono disponibili licenze a pagamento o temporanee per un utilizzo prolungato.
+**Aspose.Cells è gratuito?**  
+Offre una versione di prova; sono disponibili licenze a pagamento o temporanee per un utilizzo prolungato.
 
 ## Risorse
 

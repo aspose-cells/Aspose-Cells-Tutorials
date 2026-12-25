@@ -175,16 +175,20 @@ Untuk mengeksplorasi fitur Aspose.Cells lebih lanjut, pertimbangkan untuk mendal
 
 ## GYIK szekció
 
-1. **Untuk apa IStreamProvider digunakan?**
-   - Digunakan untuk menangani pemrosesan aliran khusus selama ekspor berkas, memberikan kontrol atas bagaimana dan di mana data ditulis.
-2. **Bagaimana cara menginstal Aspose.Cells dalam proyek Maven?**
-   - Tambahkan cuplikan dependensi yang disediakan di atas ke `pom.xml`.
-3. **Bisakah saya mengekspor file Excel ke format selain HTML?**
-   - Ya, Aspose.Cells mendukung berbagai format file seperti PDF, CSV, dan banyak lagi.
-4. **Apa keuntungan menggunakan Aspose.Cells untuk Java?**
-   - Ia menawarkan fungsionalitas yang luas, kinerja tinggi, dan kemudahan penggunaan untuk menangani file Excel dalam aplikasi Java.
-5. **Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**
-   - Optimalkan implementasi penyedia aliran Anda untuk mengelola penggunaan memori secara efektif, dan pertimbangkan untuk memproses data dalam potongan jika perlu.
+**Untuk apa IStreamProvider digunakan?**  
+Digunakan untuk menangani pemrosesan aliran khusus selama ekspor berkas, memberikan kontrol atas bagaimana dan di mana data ditulis.
+
+**Bagaimana cara menginstal Aspose.Cells dalam proyek Maven?**  
+Tambahkan cuplikan dependensi yang disediakan di atas ke `pom.xml`.
+
+**Bisakah saya mengekspor file Excel ke format selain HTML?**  
+Ya, Aspose.Cells mendukung berbagai format file seperti PDF, CSV, dan banyak lagi.
+
+**Apa keuntungan menggunakan Aspose.Cells untuk Java?**  
+Ia menawarkan fungsionalitas yang luas, kinerja tinggi, dan kemudahan penggunaan untuk menangani file Excel dalam aplikasi Java.
+
+**Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**  
+Optimalkan implementasi penyedia aliran Anda untuk mengelola penggunaan memori secara efektif, dan pertimbangkan untuk memproses data dalam potongan jika perlu.
 
 ## Erőforrás
 

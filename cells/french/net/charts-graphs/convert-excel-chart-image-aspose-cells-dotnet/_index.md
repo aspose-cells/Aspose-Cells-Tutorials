@@ -123,20 +123,20 @@ Prêt à convertir vos graphiques ? Essayez-le et découvrez la flexibilité of
 
 ## Section FAQ
 
-1. **Dans quels formats de fichiers puis-je convertir des graphiques à l'aide d'Aspose.Cells pour .NET ?**
-   - Vous pouvez convertir des graphiques en différents formats d'image, notamment JPEG, PNG, BMP, etc.
+**Dans quels formats de fichiers puis-je convertir des graphiques à l'aide d'Aspose.Cells pour .NET ?**  
+Vous pouvez convertir des graphiques en différents formats d'image, notamment JPEG, PNG, BMP, etc.
 
-2. **Puis-je utiliser Aspose.Cells pour des projets commerciaux ?**
-   - Oui, mais vous aurez besoin d'une licence valide. Envisagez l'achat si votre projet est à long terme.
+**Puis-je utiliser Aspose.Cells pour des projets commerciaux ?**  
+Oui, mais vous aurez besoin d'une licence valide. Envisagez l'achat si votre projet est à long terme.
 
-3. **Comment gérer les erreurs lors du processus de conversion ?**
-   - Utilisez les blocs try-catch en C# pour capturer et gérer efficacement les exceptions.
+**Comment gérer les erreurs lors du processus de conversion ?**  
+Utilisez les blocs try-catch en C# pour capturer et gérer efficacement les exceptions.
 
-4. **Est-il possible de convertir efficacement des graphiques à partir de fichiers Excel volumineux ?**
-   - Oui, en chargeant uniquement les feuilles de calcul nécessaires et en optimisant l'utilisation des ressources.
+**Est-il possible de convertir efficacement des graphiques à partir de fichiers Excel volumineux ?**  
+Oui, en chargeant uniquement les feuilles de calcul nécessaires et en optimisant l'utilisation des ressources.
 
-5. **Aspose.Cells pour .NET peut-il s'intégrer à d'autres systèmes ?**
-   - Absolument ! Il prend en charge diverses intégrations, ce qui renforce son utilité dans les projets complexes.
+**Aspose.Cells pour .NET peut-il s'intégrer à d'autres systèmes ?**  
+Absolument ! Il prend en charge diverses intégrations, ce qui renforce son utilité dans les projets complexes.
 
 ## Ressources
 

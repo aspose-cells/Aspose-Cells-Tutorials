@@ -150,20 +150,20 @@ Per approfondire ulteriormente, ti consigliamo di approfondire altre funzionalit
 
 ## Sezione FAQ
 
-1. **Che cos'è Aspose.Cells per .NET?**
-   - Si tratta di una potente libreria utilizzata per la manipolazione di fogli di calcolo, compresi i grafici.
+**Che cos'è Aspose.Cells per .NET?**  
+Si tratta di una potente libreria utilizzata per la manipolazione di fogli di calcolo, compresi i grafici.
 
-2. **Posso modificare le etichette di spunta su più grafici contemporaneamente?**
-   - Sì, scorri la raccolta di grafici nel tuo foglio di lavoro per applicare le modifiche a tutti i grafici.
+**Posso modificare le etichette di spunta su più grafici contemporaneamente?**  
+Sì, scorri la raccolta di grafici nel tuo foglio di lavoro per applicare le modifiche a tutti i grafici.
 
-3. **Ho bisogno di una licenza per l'uso commerciale di Aspose.Cells?**
-   - Per le applicazioni commerciali che vanno oltre i limiti di prova è richiesto un acquisto o una licenza temporanea.
+**Ho bisogno di una licenza per l'uso commerciale di Aspose.Cells?**  
+Per le applicazioni commerciali che vanno oltre i limiti di prova è richiesto un acquisto o una licenza temporanea.
 
-4. **Come posso risolvere i problemi relativi alla manipolazione dei grafici?**
-   - Assicurarsi di aver impostato gli indici e i percorsi dei grafici corretti e fare riferimento alla documentazione per i parametri del metodo.
+**Come posso risolvere i problemi relativi alla manipolazione dei grafici?**  
+Assicurarsi di aver impostato gli indici e i percorsi dei grafici corretti e fare riferimento alla documentazione per i parametri del metodo.
 
-5. **Aspose.Cells è in grado di gestire in modo efficiente set di dati di grandi dimensioni?**
-   - Sì, è ottimizzato per le prestazioni, ma per ottenere risultati ottimali è consigliabile elaborare i dati in blocchi gestibili.
+**Aspose.Cells è in grado di gestire in modo efficiente set di dati di grandi dimensioni?**  
+Sì, è ottimizzato per le prestazioni, ma per ottenere risultati ottimali è consigliabile elaborare i dati in blocchi gestibili.
 
 ## Risorse
 - **Documentazione:** [Documentazione di Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

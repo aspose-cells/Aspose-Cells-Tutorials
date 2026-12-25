@@ -123,16 +123,20 @@ Att anpassa decimal- och gruppavgränsare med Aspose.Cells för .NET är ett kra
 
 ## FAQ-sektion
 
-1. **Kan jag ändra avgränsare efter att jag skapat en arbetsbok?**
-   - Ja, inställningarna kan ändras när som helst innan filen sparas.
-2. **Vilka format stöds för decimaltecken och gruppavgränsare?**
-   - De vanligaste tecknen som punkter, kommatecken och mellanslag stöds, beroende på regionala krav.
-3. **Hur hanterar jag stora Excel-filer effektivt?**
-   - Använd Aspose.Cells minnesoptimeringsfunktioner och bearbeta data i bitar om det behövs.
-4. **Finns det begränsningar för att använda ett tillfälligt tillstånd för utveckling?**
-   - Tillfälliga licenser ger åtkomst till alla funktioner men upphör att gälla efter 30 dagar; förnyelse eller köp krävs för fortsatt användning.
-5. **Kan jag integrera den här lösningen med andra .NET-applikationer?**
-   - Absolut, Aspose.Cells integreras sömlöst i alla .NET-baserade applikationer.
+**Kan jag ändra avgränsare efter att jag skapat en arbetsbok?**  
+Ja, inställningarna kan ändras när som helst innan filen sparas.
+
+**Vilka format stöds för decimaltecken och gruppavgränsare?**  
+De vanligaste tecknen som punkter, kommatecken och mellanslag stöds, beroende på regionala krav.
+
+**Hur hanterar jag stora Excel-filer effektivt?**  
+Använd Aspose.Cells minnesoptimeringsfunktioner och bearbeta data i bitar om det behövs.
+
+**Finns det begränsningar för att använda ett tillfälligt tillstånd för utveckling?**  
+Tillfälliga licenser ger åtkomst till alla funktioner men upphör att gälla efter 30 dagar; förnyelse eller köp krävs för fortsatt användning.
+
+**Kan jag integrera den här lösningen med andra .NET-applikationer?**  
+Absolut, Aspose.Cells integreras sömlöst i alla .NET-baserade applikationer.
 
 ## Resurser
 - [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/)

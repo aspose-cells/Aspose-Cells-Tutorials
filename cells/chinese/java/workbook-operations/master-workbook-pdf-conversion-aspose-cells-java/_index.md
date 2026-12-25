@@ -171,16 +171,20 @@ class TestPageSavingCallback implements IPageSavingCallback {
 
 ## 常见问题解答部分
 
-1. **如何设置 Aspose.Cells Java 的试用版？**
-   - 下载地址 [Aspose 免费试用页面](https://releases。aspose.com/cells/java/).
-2. **我可以使用 Aspose.Cells for Java 将特定页面保存为 PDF 吗？**
-   - 是的，通过实施 `IPageSavingCallback` 界面。
-3. **将工作簿保存为 PDF 时常见的问题有哪些？**
-   - 文件路径错误和许可限制是常见的罪魁祸首。
-4. **如何使用 Aspose.Cells 处理大型 Excel 文件？**
-   - 优化内存使用情况并相应地配置 JVM 设置。
-5. **我可以在哪里获得 Aspose.Cells Java 的支持？**
-   - 访问 [Aspose 支持论坛](https://forum.aspose.com/c/cells/9) 寻求帮助。
+**如何设置 Aspose.Cells Java 的试用版？**  
+下载地址 [Aspose 免费试用页面](https://releases。aspose.com/cells/java/).
+
+**我可以使用 Aspose.Cells for Java 将特定页面保存为 PDF 吗？**  
+是的，通过实施 `IPageSavingCallback` 界面。
+
+**将工作簿保存为 PDF 时常见的问题有哪些？**  
+文件路径错误和许可限制是常见的罪魁祸首。
+
+**如何使用 Aspose.Cells 处理大型 Excel 文件？**  
+优化内存使用情况并相应地配置 JVM 设置。
+
+**我可以在哪里获得 Aspose.Cells Java 的支持？**  
+访问 [Aspose 支持论坛](https://forum.aspose.com/c/cells/9) 寻求帮助。
 
 ## 资源
 - **文档：** 综合指南 [Aspose.Cells文档](https://reference.aspose.com/cells/java)

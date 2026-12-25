@@ -109,16 +109,21 @@ Dengan mengikuti tutorial ini, Anda telah mempelajari cara memanfaatkan kekuatan
 Langkah selanjutnya termasuk mengeksplorasi fitur Aspose.Cells yang lebih canggih atau mengintegrasikannya dengan alat lain untuk solusi data yang komprehensif.
 
 ## GYIK szekció
-1. **Használhatom az Aspose.Cells-t licenc nélkül?**
-   - Ya, tetapi ada batasannya. Pertimbangkan untuk mengajukan lisensi sementara untuk akses penuh.
-2. **Az Aspose.Cells támogatja az összes Excel formátumot?**
-   - Mendukung sebagian besar format populer seperti XLSX dan CSV jika dikonfigurasi dengan benar.
-3. **Hogyan kezeljem a fájlok betöltése közben fellépő hibákat?**
-   - Gunakan blok try-catch untuk mengelola pengecualian seperti `FileNotFoundException`.
-4. **Bisakah Aspose.Cells digunakan di lingkungan cloud?**
-   - Ya, dapat diintegrasikan ke berbagai lingkungan termasuk AWS atau Azure.
-5. **Apa cara terbaik untuk mempelajari lebih lanjut tentang fitur Aspose.Cells?**
-   - Jelajahi mereka [hivatalos dokumentáció](https://reference.aspose.com/cells/java/) átfogó útmutatókért és példákért.
+
+**Használhatom az Aspose.Cells-t licenc nélkül?**  
+Ya, tetapi ada batasannya. Pertimbangkan untuk mengajukan lisensi sementara untuk akses penuh.
+
+**Az Aspose.Cells támogatja az összes Excel formátumot?**  
+Mendukung sebagian besar format populer seperti XLSX dan CSV jika dikonfigurasi dengan benar.
+
+**Hogyan kezeljem a fájlok betöltése közben fellépő hibákat?**  
+Gunakan blok try-catch untuk mengelola pengecualian seperti `FileNotFoundException`.
+
+**Bisakah Aspose.Cells digunakan di lingkungan cloud?**  
+Ya, dapat diintegrasikan ke berbagai lingkungan termasuk AWS atau Azure.
+
+**Apa cara terbaik untuk mempelajari lebih lanjut tentang fitur Aspose.Cells?**  
+Jelajahi mereka [hivatalos dokumentáció](https://reference.aspose.com/cells/java/) átfogó útmutatókért és példákért.
 
 ## Erőforrás
 - **Dokumentáció:** Panduan lengkap tersedia di [Dokumentasi Java Aspose Cells](https://reference.aspose.com/cells/java/).

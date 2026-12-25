@@ -99,16 +99,22 @@ Beachten Sie beim Arbeiten mit großen Datensätzen in Aspose.Cells Folgendes:
 In diesem Tutorial haben wir untersucht, wie Sie benutzerdefinierte Zahlentrennzeichen mit Aspose.Cells für Java implementieren. Diese Funktion ist entscheidend für die Datenklarheit und -präzision in verschiedenen internationalen Formaten. Mit diesen Kenntnissen können Sie die Lesbarkeit Ihrer Excel-Dateien an verschiedene regionale Präferenzen anpassen.
 Erwägen Sie als nächsten Schritt, andere von Aspose.Cells bereitgestellte Formatierungsfunktionen zu erkunden oder es in größere Projekte zu integrieren, die erweiterte Funktionen zur Tabellenkalkulationsbearbeitung erfordern.
 ## FAQ-Bereich
-1. **Wie installiere ich Aspose.Cells für Java?**
-   - Fügen Sie die Abhängigkeit über Maven oder Gradle hinzu, wie im Setup-Abschnitt gezeigt.
-2. **Kann ich Trennzeichen nach dem Erstellen einer Arbeitsmappe ändern?**
-   - Ja, Sie können jederzeit benutzerdefinierte Trennzeichen festlegen, bevor Sie Ihre Arbeitsmappe speichern.
-3. **In welchen anderen Formaten kann ich meine Arbeitsmappe speichern?**
-   - Aspose.Cells unterstützt verschiedene Formate, darunter XLSX, CSV und PDF.
-4. **Gibt es Einschränkungen bei der kostenlosen Testversion von Aspose.Cells?**
-   - Die kostenlose Testversion unterliegt möglicherweise einigen Nutzungseinschränkungen. Erwägen Sie den Erwerb einer temporären Lizenz für den vollständigen Zugriff während der Evaluierungsphase.
-5. **Wie behebe ich Formatierungsprobleme in Excel-Dateien?**
-   - Stellen Sie sicher, dass Ihre benutzerdefinierten Formatzeichenfolgen korrekt sind, und überprüfen Sie, ob sie mit den von den Endbenutzern erwarteten regionalen Einstellungen übereinstimmen.
+
+**Wie installiere ich Aspose.Cells für Java?**  
+Fügen Sie die Abhängigkeit über Maven oder Gradle hinzu, wie im Setup-Abschnitt gezeigt.
+
+**Kann ich Trennzeichen nach dem Erstellen einer Arbeitsmappe ändern?**  
+Ja, Sie können jederzeit benutzerdefinierte Trennzeichen festlegen, bevor Sie Ihre Arbeitsmappe speichern.
+
+**In welchen anderen Formaten kann ich meine Arbeitsmappe speichern?**  
+Aspose.Cells unterstützt verschiedene Formate, darunter XLSX, CSV und PDF.
+
+**Gibt es Einschränkungen bei der kostenlosen Testversion von Aspose.Cells?**  
+Die kostenlose Testversion unterliegt möglicherweise einigen Nutzungseinschränkungen. Erwägen Sie den Erwerb einer temporären Lizenz für den vollständigen Zugriff während der Evaluierungsphase.
+
+**Wie behebe ich Formatierungsprobleme in Excel-Dateien?**  
+Stellen Sie sicher, dass Ihre benutzerdefinierten Formatzeichenfolgen korrekt sind, und überprüfen Sie, ob sie mit den von den Endbenutzern erwarteten regionalen Einstellungen übereinstimmen.
+
 ## Ressourcen
 Weitere Informationen finden Sie in den folgenden Ressourcen:
 - [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/java/)

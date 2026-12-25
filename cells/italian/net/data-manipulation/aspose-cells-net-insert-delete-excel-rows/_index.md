@@ -143,16 +143,21 @@ Ora hai imparato a inserire ed eliminare righe nelle cartelle di lavoro di Excel
 Per approfondire ulteriormente, valuta la possibilità di approfondire altre funzionalità offerte da Aspose.Cells o di integrarlo con sistemi aggiuntivi come database o applicazioni web.
 
 ## Sezione FAQ
-1. **Qual è la versione minima .NET richiesta?**
-   - Aspose.Cells supporta .NET Framework 4.0 e versioni successive, incluso .NET Core.
-2. **Come posso gestire in modo efficiente file Excel di grandi dimensioni?**
-   - Utilizzare i metodi di streaming forniti da Aspose.Cells per gestire in modo efficace l'utilizzo della memoria.
-3. **Posso manipolare più fogli di lavoro contemporaneamente?**
-   - Sì, scorrere attraverso il `Worksheets` raccolta per accedere e modificare ogni foglio secondo necessità.
-4. **Sono supportati diversi formati Excel?**
-   - Aspose.Cells supporta vari formati, tra cui XLSX, XLSM e CSV.
-5. **Dove posso trovare esempi più avanzati sull'uso di Aspose.Cells?**
-   - Visita il [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/net/) per guide ed esempi completi.
+
+**Qual è la versione minima .NET richiesta?**  
+Aspose.Cells supporta .NET Framework 4.0 e versioni successive, incluso .NET Core.
+
+**Come posso gestire in modo efficiente file Excel di grandi dimensioni?**  
+Utilizzare i metodi di streaming forniti da Aspose.Cells per gestire in modo efficace l'utilizzo della memoria.
+
+**Posso manipolare più fogli di lavoro contemporaneamente?**  
+Sì, scorrere attraverso il `Worksheets` raccolta per accedere e modificare ogni foglio secondo necessità.
+
+**Sono supportati diversi formati Excel?**  
+Aspose.Cells supporta vari formati, tra cui XLSX, XLSM e CSV.
+
+**Dove posso trovare esempi più avanzati sull'uso di Aspose.Cells?**  
+Visita il [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/net/) per guide ed esempi completi.
 
 ## Risorse
 - **Documentazione:** Esplora le guide dettagliate su [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/net/).

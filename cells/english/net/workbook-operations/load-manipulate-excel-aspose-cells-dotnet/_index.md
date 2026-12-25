@@ -232,5 +232,5 @@ Explore further capabilities of Aspose.Cells by checking out the [documentation]
 
 ## FAQ Section
 
-1. **How do I handle large Excel files?**
-   - Utilize batch processing and asynchronous methods to manage large datasets efficiently.
+**How do I handle large Excel files?**  
+Utilize batch processing and asynchronous methods to manage large datasets efficiently.

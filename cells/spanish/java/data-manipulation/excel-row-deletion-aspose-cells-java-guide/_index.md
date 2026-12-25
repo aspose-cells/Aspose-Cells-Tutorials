@@ -153,16 +153,21 @@ Este tutorial le ha mostrado cómo eliminar de manera eficiente varias filas de 
 - Integre estas operaciones en aplicaciones más grandes para manejar conjuntos de datos complejos.
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo configuro Aspose.Cells para un proyecto que no es Maven/Gradle?**
-   - Descargue el archivo JAR desde [Página de descarga de Aspose](https://releases.aspose.com/cells/java/) e incluirlo en su classpath.
-2. **¿Puedo eliminar filas en función de condiciones específicas con Aspose.Cells?**
-   - Sí, itere a través de las celdas para verificar las condiciones antes de eliminar filas mediante programación.
-3. **¿Existe un límite en la cantidad de filas que puedo eliminar a la vez?**
-   - Los límites prácticos dependen de los recursos de su máquina; Aspose.Cells maneja grandes conjuntos de datos de manera eficiente con una gestión de memoria adecuada.
-4. **¿Cómo manejo archivos de Excel con múltiples hojas usando Aspose.Cells?**
-   - Acceda a cada hoja por índice o nombre y realice operaciones según sea necesario, similares a los métodos demostrados anteriormente.
-5. **¿Cuáles son algunos problemas comunes al eliminar filas en archivos de Excel mediante programación?**
-   - Los problemas incluyen índices de filas incorrectos, permisos de acceso a archivos y restricciones de memoria durante operaciones a gran escala.
+
+**¿Cómo configuro Aspose.Cells para un proyecto que no es Maven/Gradle?**  
+Descargue el archivo JAR desde [Página de descarga de Aspose](https://releases.aspose.com/cells/java/) e incluirlo en su classpath.
+
+**¿Puedo eliminar filas en función de condiciones específicas con Aspose.Cells?**  
+Sí, itere a través de las celdas para verificar las condiciones antes de eliminar filas mediante programación.
+
+**¿Existe un límite en la cantidad de filas que puedo eliminar a la vez?**  
+Los límites prácticos dependen de los recursos de su máquina; Aspose.Cells maneja grandes conjuntos de datos de manera eficiente con una gestión de memoria adecuada.
+
+**¿Cómo manejo archivos de Excel con múltiples hojas usando Aspose.Cells?**  
+Acceda a cada hoja por índice o nombre y realice operaciones según sea necesario, similares a los métodos demostrados anteriormente.
+
+**¿Cuáles son algunos problemas comunes al eliminar filas en archivos de Excel mediante programación?**  
+Los problemas incluyen índices de filas incorrectos, permisos de acceso a archivos y restricciones de memoria durante operaciones a gran escala.
 
 ## Recursos
 - [Documentación de Aspose.Cells para Java](https://reference.aspose.com/cells/java/)

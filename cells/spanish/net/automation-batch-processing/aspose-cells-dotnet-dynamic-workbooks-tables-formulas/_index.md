@@ -171,7 +171,9 @@ Este tutorial ofrece una guía completa sobre la creación de libros de trabajo 
 **Llamada a la acción:** ¡Pruebe implementar estas soluciones en su próximo proyecto y experimente la facilidad de administrar archivos de Excel mediante programación!
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.Cells para .NET?**
-   - Una potente biblioteca que permite a los desarrolladores trabajar con hojas de cálculo de Excel en un entorno .NET, ofreciendo funciones como creación de libros de trabajo, manipulación de datos y cálculos de fórmulas.
-2. **¿Cómo instalo Aspose.Cells para .NET?**
-   - Utilice los comandos de la CLI .NET o de la consola del administrador de paquetes proporcionados anteriormente.
+
+**¿Qué es Aspose.Cells para .NET?**  
+Una potente biblioteca que permite a los desarrolladores trabajar con hojas de cálculo de Excel en un entorno .NET, ofreciendo funciones como creación de libros de trabajo, manipulación de datos y cálculos de fórmulas.
+
+**¿Cómo instalo Aspose.Cells para .NET?**  
+Utilice los comandos de la CLI .NET o de la consola del administrador de paquetes proporcionados anteriormente.

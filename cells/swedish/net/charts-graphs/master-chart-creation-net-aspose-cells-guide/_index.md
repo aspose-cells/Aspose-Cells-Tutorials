@@ -178,20 +178,20 @@ Nästa steg inkluderar att utforska mer avancerade funktioner som villkorsstyrd 
 
 ## FAQ-sektion
 
-1. **Hur installerar jag Aspose.Cells?**
-   - Använd NuGet Package Manager eller .NET CLI enligt installationsavsnittet.
-   
-2. **Kan jag använda Aspose.Cells utan licens?**
-   - Ja, men med begränsningar. Skaffa en tillfällig eller kommersiell licens för full funktionalitet.
+**Hur installerar jag Aspose.Cells?**  
+Använd NuGet Package Manager eller .NET CLI enligt installationsavsnittet.
 
-3. **Vilka diagramtyper stöds av Aspose.Cells?**
-   - Olika typer inklusive kolumn, linje, cirkel och mer.
+**Kan jag använda Aspose.Cells utan licens?**  
+Ja, men med begränsningar. Skaffa en tillfällig eller kommersiell licens för full funktionalitet.
 
-4. **Hur ändrar jag serietyp i ett diagram?**
-   - Ändra `Type` egenskapen för ett NSeries-objekt som visas.
+**Vilka diagramtyper stöds av Aspose.Cells?**  
+Olika typer inklusive kolumn, linje, cirkel och mer.
 
-5. **Var kan jag hitta dokumentation för Aspose.Cells?**
-   - Besök [Aspose-dokumentation](https://reference.aspose.com/cells/net/) för detaljerade guider och exempel.
+**Hur ändrar jag serietyp i ett diagram?**  
+Ändra `Type` egenskapen för ett NSeries-objekt som visas.
+
+**Var kan jag hitta dokumentation för Aspose.Cells?**  
+Besök [Aspose-dokumentation](https://reference.aspose.com/cells/net/) för detaljerade guider och exempel.
 
 ## Resurser
 

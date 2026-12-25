@@ -110,16 +110,21 @@ Az Aspose.Cells egyéni betöltési lehetőségeinek kihasználásával hatékon
 Fedezze fel az Aspose.Cells fejlettebb funkcióit, vagy integrálja projektjeibe a továbbfejlesztett adatfeldolgozási képességek érdekében.
 
 ## GYIK szekció
-1. **Hogyan működik `LightCellsDataHandler` javítani a teljesítményt?**
-   - Lehetővé teszi az egyéni cellalátogatási logika alkalmazását, csökkentve a memóriahasználatot nagy adathalmazok feldolgozása során.
-2. **Használhatom az Aspose.Cells-t egy kereskedelmi projektben?**
-   - Igen, a megfelelő engedély megvásárlása után.
-3. **Milyen gyakori problémák merülnek fel a LoadOptions használatakor?**
-   - Biztosítsa a helyes elérési utakat és konfigurációkat; a helytelen beállítások az adatok helytelen feldolgozásához vezethetnek.
-4. **Hogyan kezelhetek nagy adathalmazokat anélkül, hogy elfogyna a memória?**
-   - Használat `LightCellsDataHandler` a hatékony sejtfeldolgozáshoz és az erőforrások megfelelő kezeléséhez.
-5. **Alkalmas az Aspose.Cells Java valós idejű alkalmazásokhoz?**
-   - Igen, optimális beállításokkal konfigurálva hatékonyan képes feldolgozni az adatokat valós idejű forgatókönyvekben.
+
+**Hogyan működik `LightCellsDataHandler` javítani a teljesítményt?**  
+Lehetővé teszi az egyéni cellalátogatási logika alkalmazását, csökkentve a memóriahasználatot nagy adathalmazok feldolgozása során.
+
+**Használhatom az Aspose.Cells-t egy kereskedelmi projektben?**  
+Igen, a megfelelő engedély megvásárlása után.
+
+**Milyen gyakori problémák merülnek fel a LoadOptions használatakor?**  
+Biztosítsa a helyes elérési utakat és konfigurációkat; a helytelen beállítások az adatok helytelen feldolgozásához vezethetnek.
+
+**Hogyan kezelhetek nagy adathalmazokat anélkül, hogy elfogyna a memória?**  
+Használat `LightCellsDataHandler` a hatékony sejtfeldolgozáshoz és az erőforrások megfelelő kezeléséhez.
+
+**Alkalmas az Aspose.Cells Java valós idejű alkalmazásokhoz?**  
+Igen, optimális beállításokkal konfigurálva hatékonyan képes feldolgozni az adatokat valós idejű forgatókönyvekben.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

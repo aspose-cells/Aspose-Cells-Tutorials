@@ -109,16 +109,21 @@ Az útmutató követésével megtanultad, hogyan tilthatod le a kompatibilitás-
 - Integrálja az Aspose.Cells-t egy nagyobb Java projektbe az Excel-műveletek automatizálásához.
 
 ## GYIK szekció
-1. **Mi az a kompatibilitás-ellenőrző az Excelben?**
-   - Figyelmezteti a felhasználókat a lehetséges problémákról, amikor egy újabb verziókban létrehozott Excel-fájlt régebbi verziókban nyitnak meg.
-2. **Hogyan befolyásolja a fájljaimat a letiltása?**
-   - letiltása megakadályozza a figyelmeztetéseket, de nem távolítja el a nem támogatott funkciókat, amelyek használatuk esetén hibákat okozhatnak.
-3. **Használhatom az Aspose.Cells más funkcióit a kompatibilitás-ellenőrző letiltása után?**
-   - Igen, ez a beállítás csak a kompatibilitási ellenőrzéseket érinti, más funkciókhoz való hozzáférést nem.
-4. **Van teljesítménybeli különbség, ha a kompatibilitás-ellenőrző le van tiltva?**
-   - A letiltása kismértékben javíthatja a teljesítményt azáltal, hogy további ellenőrzéseket hagy ki a fájlok mentése/betöltése során.
-5. **Szükségem van licencre az összes Aspose.Cells funkcióhoz?**
-   - A fejlett funkciók korlátozás nélküli használatához ideiglenes vagy teljes licenc szükséges.
+
+**Mi az a kompatibilitás-ellenőrző az Excelben?**  
+Figyelmezteti a felhasználókat a lehetséges problémákról, amikor egy újabb verziókban létrehozott Excel-fájlt régebbi verziókban nyitnak meg.
+
+**Hogyan befolyásolja a fájljaimat a letiltása?**  
+letiltása megakadályozza a figyelmeztetéseket, de nem távolítja el a nem támogatott funkciókat, amelyek használatuk esetén hibákat okozhatnak.
+
+**Használhatom az Aspose.Cells más funkcióit a kompatibilitás-ellenőrző letiltása után?**  
+Igen, ez a beállítás csak a kompatibilitási ellenőrzéseket érinti, más funkciókhoz való hozzáférést nem.
+
+**Van teljesítménybeli különbség, ha a kompatibilitás-ellenőrző le van tiltva?**  
+A letiltása kismértékben javíthatja a teljesítményt azáltal, hogy további ellenőrzéseket hagy ki a fájlok mentése/betöltése során.
+
+**Szükségem van licencre az összes Aspose.Cells funkcióhoz?**  
+A fejlett funkciók korlátozás nélküli használatához ideiglenes vagy teljes licenc szükséges.
 
 ## Erőforrás
 - [Aspose.Cells Java dokumentáció](https://reference.aspose.com/cells/java/)

@@ -153,16 +153,20 @@ Siap untuk mencobanya? Terapkan solusinya dalam proyek Anda dan lihat bagaimana 
 
 ## GYIK szekció
 
-1. **Apa itu komentar berulir?**
-   - Sebuah fitur yang memungkinkan beberapa balasan untuk satu komentar, memfasilitasi diskusi langsung dalam sel Excel.
-2. **Bagaimana cara menangani buku kerja besar secara efisien dengan Aspose.Cells?**
-   - Gunakan teknik manajemen sumber daya seperti memproses dalam potongan-potongan dan membuang objek dengan benar.
-3. **Bisakah saya menghapus semua komentar sekaligus?**
-   - Igen, ismételje meg a `CommentCollection` dan gunakan `RemoveAt` untuk setiap referensi komentar.
-4. **Bagaimana jika lisensi saya kedaluwarsa selama pengembangan?**
-   - Manfaatkan lisensi sementara untuk terus bekerja tanpa gangguan hingga Anda membeli lisensi penuh.
-5. **Bagaimana cara mengintegrasikan Aspose.Cells dengan sistem lain?**
-   - Memanfaatkan dukungan API yang kuat untuk integrasi yang mulus, baik melalui layanan web atau manipulasi file langsung.
+**Apa itu komentar berulir?**  
+Sebuah fitur yang memungkinkan beberapa balasan untuk satu komentar, memfasilitasi diskusi langsung dalam sel Excel.
+
+**Bagaimana cara menangani buku kerja besar secara efisien dengan Aspose.Cells?**  
+Gunakan teknik manajemen sumber daya seperti memproses dalam potongan-potongan dan membuang objek dengan benar.
+
+**Bisakah saya menghapus semua komentar sekaligus?**  
+Igen, ismételje meg a `CommentCollection` dan gunakan `RemoveAt` untuk setiap referensi komentar.
+
+**Bagaimana jika lisensi saya kedaluwarsa selama pengembangan?**  
+Manfaatkan lisensi sementara untuk terus bekerja tanpa gangguan hingga Anda membeli lisensi penuh.
+
+**Bagaimana cara mengintegrasikan Aspose.Cells dengan sistem lain?**  
+Memanfaatkan dukungan API yang kuat untuk integrasi yang mulus, baik melalui layanan web atau manipulasi file langsung.
 
 ## Erőforrás
 

@@ -152,20 +152,20 @@ Al dominar el formato condicional y los estilos de fuente personalizados con Asp
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo instalo Aspose.Cells para .NET en mi proyecto?**
-   - Utilice el administrador de paquetes NuGet o la CLI como se mostró anteriormente.
+**¿Cómo instalo Aspose.Cells para .NET en mi proyecto?**  
+Utilice el administrador de paquetes NuGet o la CLI como se mostró anteriormente.
 
-2. **¿Puedo aplicar varios estilos de fuente a la vez?**
-   - Sí, configure cada propiedad de estilo como `IsBold`, `IsItalic` dentro de la misma condición.
+**¿Puedo aplicar varios estilos de fuente a la vez?**  
+Sí, configure cada propiedad de estilo como `IsBold`, `IsItalic` dentro de la misma condición.
 
-3. **¿Qué pasa si mi formato condicional no se aplica correctamente?**
-   - Verifique la configuración de su rango y asegúrese de que todas las condiciones estén correctamente definidas.
+**¿Qué pasa si mi formato condicional no se aplica correctamente?**  
+Verifique la configuración de su rango y asegúrese de que todas las condiciones estén correctamente definidas.
 
-4. **¿Existen limitaciones para usar Aspose.Cells para .NET con archivos Excel?**
-   - Si bien es potente, tenga en cuenta los límites de tamaño de archivo y las consideraciones sobre el uso de la memoria.
+**¿Existen limitaciones para usar Aspose.Cells para .NET con archivos Excel?**  
+Si bien es potente, tenga en cuenta los límites de tamaño de archivo y las consideraciones sobre el uso de la memoria.
 
-5. **¿Cómo puedo obtener más información sobre otras opciones de formato en Aspose.Cells?**
-   - Visita el [documentación oficial](https://reference.aspose.com/cells/net/) para guías completas y ejemplos.
+**¿Cómo puedo obtener más información sobre otras opciones de formato en Aspose.Cells?**  
+Visita el [documentación oficial](https://reference.aspose.com/cells/net/) para guías completas y ejemplos.
 
 ## Recursos
 

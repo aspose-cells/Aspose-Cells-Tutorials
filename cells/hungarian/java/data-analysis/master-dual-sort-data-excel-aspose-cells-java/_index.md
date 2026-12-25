@@ -163,20 +163,21 @@ Ebben az útmutatóban azt vizsgáltuk meg, hogyan valósítható meg a fő kett
 Az Aspose.Cells képességeinek további felfedezéséhez érdemes áttanulmányozni a kiterjedt dokumentációját, vagy további funkciókkal kísérletezni.
 
 ## GYIK szekció
-1. **Mi a legjobb módja a nagyon nagy Excel fájlok kezelésének az Aspose.Cells for Java segítségével?**
-   - A memóriahasználat minimalizálása érdekében érdemes lehet streamelési API-kat használni.
 
-2. **Rendezhetem az adatokat ugyanazon munkafüzet különböző munkalapjain?**
-   - Igen, a célmunkalap megadása a meghívásakor `sort` módszer.
+**Mi a legjobb módja a nagyon nagy Excel fájlok kezelésének az Aspose.Cells for Java segítségével?**  
+A memóriahasználat minimalizálása érdekében érdemes lehet streamelési API-kat használni.
 
-3. **Hogyan javíthatom ki a rendezési hibákat?**
-   - Győződjön meg arról, hogy a cellaindexek és a tartománydefiníciók helyesek.
+**Rendezhetem az adatokat ugyanazon munkafüzet különböző munkalapjain?**  
+Igen, a célmunkalap megadása a meghívásakor `sort` módszer.
 
-4. **Kompatibilis az Aspose.Cells más Java keretrendszerekkel vagy könyvtárakkal?**
-   - Jól integrálható különféle Java build eszközökkel, mint például a Maven és a Gradle.
+**Hogyan javíthatom ki a rendezési hibákat?**  
+Győződjön meg arról, hogy a cellaindexek és a tartománydefiníciók helyesek.
 
-5. **Milyen licencelési lehetőségek vannak az Aspose.Cells-hez?**
-   - Szerezzen be ideiglenes licencet a funkciók korlátozás nélküli felfedezéséhez, vagy vásároljon állandó licencet hosszú távú használatra.
+**Kompatibilis az Aspose.Cells más Java keretrendszerekkel vagy könyvtárakkal?**  
+Jól integrálható különféle Java build eszközökkel, mint például a Maven és a Gradle.
+
+**Milyen licencelési lehetőségek vannak az Aspose.Cells-hez?**  
+Szerezzen be ideiglenes licencet a funkciók korlátozás nélküli felfedezéséhez, vagy vásároljon állandó licencet hosszú távú használatra.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

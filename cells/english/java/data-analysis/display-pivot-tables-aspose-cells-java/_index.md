@@ -160,20 +160,20 @@ Explore more advanced features of Aspose.Cells by diving into its comprehensive 
 
 ## FAQ Section
 
-1. **How do I install Aspose.Cells for Java?**
-   - Use Maven or Gradle to add the dependency and ensure your environment is set up correctly.
+**How do I install Aspose.Cells for Java?**  
+Use Maven or Gradle to add the dependency and ensure your environment is set up correctly.
 
-2. **Can I use Aspose.Cells without a license?**
-   - Yes, but with limitations. Consider applying for a temporary license for full access.
+**Can I use Aspose.Cells without a license?**  
+Yes, but with limitations. Consider applying for a temporary license for full access.
 
-3. **What forms can pivot tables be displayed in using Aspose.Cells Java?**
-   - Compact, Outline, and Tabular forms are supported.
+**What forms can pivot tables be displayed in using Aspose.Cells Java?**  
+Compact, Outline, and Tabular forms are supported.
 
-4. **How do I troubleshoot common issues with Aspose.Cells?**
-   - Check the [support forum](https://forum.aspose.com/c/cells/9) for solutions to common problems.
+**How do I troubleshoot common issues with Aspose.Cells?**  
+Check the [support forum](https://forum.aspose.com/c/cells/9) for solutions to common problems.
 
-5. **Is Aspose.Cells Java suitable for large datasets?**
-   - Yes, but ensure your system has sufficient resources and follow best practices for optimal performance.
+**Is Aspose.Cells Java suitable for large datasets?**  
+Yes, but ensure your system has sufficient resources and follow best practices for optimal performance.
 
 ## Resources
 - **Documentation:** [Aspose.Cells for Java Documentation](https://reference.aspose.com/cells/java/)

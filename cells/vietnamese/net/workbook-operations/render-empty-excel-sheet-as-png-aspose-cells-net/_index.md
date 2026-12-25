@@ -129,20 +129,20 @@ Sẵn sàng thử triển khai giải pháp? Hãy tìm hiểu sâu hơn bằng c
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi phải làm sao nếu muốn hiển thị nhiều trang tính dưới dạng hình ảnh?**
-   - Chỉ cần lặp qua từng trang tính trong sổ làm việc của bạn và áp dụng `SheetRender` xử lý riêng lẻ.
+**Tôi phải làm sao nếu muốn hiển thị nhiều trang tính dưới dạng hình ảnh?**  
+Chỉ cần lặp qua từng trang tính trong sổ làm việc của bạn và áp dụng `SheetRender` xử lý riêng lẻ.
 
-2. **Tôi có thể tùy chỉnh kích thước hình ảnh đầu ra không?**
-   - Có, điều chỉnh kích thước bằng các thuộc tính như `HorizontalResolution` Và `VerticalResolution`.
+**Tôi có thể tùy chỉnh kích thước hình ảnh đầu ra không?**  
+Có, điều chỉnh kích thước bằng các thuộc tính như `HorizontalResolution` Và `VerticalResolution`.
 
-3. **Có giới hạn số lượng trang tính tôi có thể kết xuất không?**
-   - Không có giới hạn cố hữu nào, nhưng hãy đảm bảo hệ thống của bạn có đủ tài nguyên để xử lý các bảng tính lớn.
+**Có giới hạn số lượng trang tính tôi có thể kết xuất không?**  
+Không có giới hạn cố hữu nào, nhưng hãy đảm bảo hệ thống của bạn có đủ tài nguyên để xử lý các bảng tính lớn.
 
-4. **Làm thế nào để khắc phục lỗi hiển thị bằng Aspose.Cells?**
-   - Kiểm tra thông báo ngoại lệ để tìm manh mối và tham khảo tài liệu chính thức hoặc diễn đàn hỗ trợ nếu cần.
+**Làm thế nào để khắc phục lỗi hiển thị bằng Aspose.Cells?**  
+Kiểm tra thông báo ngoại lệ để tìm manh mối và tham khảo tài liệu chính thức hoặc diễn đàn hỗ trợ nếu cần.
 
-5. **Tôi có thể sử dụng phương pháp này trong ứng dụng web không?**
-   - Chắc chắn rồi! Đảm bảo bạn quản lý tài nguyên hợp lý để tránh rò rỉ bộ nhớ.
+**Tôi có thể sử dụng phương pháp này trong ứng dụng web không?**  
+Chắc chắn rồi! Đảm bảo bạn quản lý tài nguyên hợp lý để tránh rò rỉ bộ nhớ.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/)

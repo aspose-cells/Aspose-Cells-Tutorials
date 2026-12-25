@@ -155,20 +155,21 @@ Poznaj dodatkowe funkcje, takie jak reguły formatowania warunkowego i eksportow
 Wypróbuj te kroki i już dziś zwiększ możliwości raportowania w programie Excel!
 
 ## Sekcja FAQ
-1. **Jak zainstalować Aspose.Cells dla .NET?**
-   - Zainstaluj za pomocą menedżera pakietów NuGet, używając `dotnet add package Aspose.Cells`.
 
-2. **Czy mogę używać Aspose.Cells bez licencji?**
-   - Tak, możesz zacząć od bezpłatnego okresu próbnego, ale istnieją ograniczenia funkcjonalności.
+**Jak zainstalować Aspose.Cells dla .NET?**  
+Zainstaluj za pomocą menedżera pakietów NuGet, używając `dotnet add package Aspose.Cells`.
 
-3. **Jakie rodzaje ikon mogę dodać do komórek?**
-   - Sygnalizacja świetlna, strzałki, gwiazdy, symbole i flagi `ConditionalFormattingIcon`.
+**Czy mogę używać Aspose.Cells bez licencji?**  
+Tak, możesz zacząć od bezpłatnego okresu próbnego, ale istnieją ograniczenia funkcjonalności.
 
-4. **Jak zarządzać dużymi zbiorami danych w Aspose.Cells?**
-   - Stosuj efektywne metody zarządzania pamięcią i optymalizuj swój skoroszyt.
+**Jakie rodzaje ikon mogę dodać do komórek?**  
+Sygnalizacja świetlna, strzałki, gwiazdy, symbole i flagi `ConditionalFormattingIcon`.
 
-5. **Czy można zintegrować Aspose.Cells z innymi systemami?**
-   - Tak, Aspose.Cells można zintegrować z różnymi platformami w celu usprawnienia przetwarzania danych.
+**Jak zarządzać dużymi zbiorami danych w Aspose.Cells?**  
+Stosuj efektywne metody zarządzania pamięcią i optymalizuj swój skoroszyt.
+
+**Czy można zintegrować Aspose.Cells z innymi systemami?**  
+Tak, Aspose.Cells można zintegrować z różnymi platformami w celu usprawnienia przetwarzania danych.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/cells/net/)

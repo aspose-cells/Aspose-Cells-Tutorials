@@ -94,16 +94,22 @@ System.out.println("Maximum Display Range: " + range.getRefersTo());
 - 探索单元格格式和图表创建等附加功能。
 准备好付诸实践了吗？不妨在下一个项目中尝试一下这个解决方案！
 ## 常见问题解答部分
-1. **Aspose.Cells for Java 的最大显示范围是多少？**
-   - 它指的是 Excel 工作表中单个屏幕或页面上可见的最大连续单元格块。
-2. **我可以在没有许可证的情况下使用 Aspose.Cells 吗？**
-   - 是的，但在评估期间功能有限。
-3. **如何高效地处理大型 Excel 文件？**
-   - 使用 Aspose.Cells 提供的流选项来有效地管理内存使用情况。
-4. **访问显示范围时有哪些常见问题？**
-   - 不正确的文件路径或未配置的许可证可能会导致错误。
-5. **在哪里可以找到有关 Aspose.Cells for Java 的更多信息？**
-   - 访问 [Aspose 文档](https://reference.aspose.com/cells/java/) 并探索其网站上提供的各种资源。
+
+**Aspose.Cells for Java 的最大显示范围是多少？**  
+它指的是 Excel 工作表中单个屏幕或页面上可见的最大连续单元格块。
+
+**我可以在没有许可证的情况下使用 Aspose.Cells 吗？**  
+是的，但在评估期间功能有限。
+
+**如何高效地处理大型 Excel 文件？**  
+使用 Aspose.Cells 提供的流选项来有效地管理内存使用情况。
+
+**访问显示范围时有哪些常见问题？**  
+不正确的文件路径或未配置的许可证可能会导致错误。
+
+**在哪里可以找到有关 Aspose.Cells for Java 的更多信息？**  
+访问 [Aspose 文档](https://reference.aspose.com/cells/java/) 并探索其网站上提供的各种资源。
+
 ## 资源
 - **文档：** [Aspose.Cells Java参考](https://reference.aspose.com/cells/java/)
 - **下载：** [Aspose 版本](https://releases.aspose.com/cells/java/)

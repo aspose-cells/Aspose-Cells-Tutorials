@@ -145,16 +145,21 @@ In dieser Anleitung haben Sie gelernt, wie Sie mit Aspose.Cells in .NET eine Piv
 Sind Sie bereit, Ihre Fähigkeiten zu erweitern? Versuchen Sie, eine Lösung mit Aspose.Cells zu implementieren und sehen Sie, wie sich Ihre Datenvisualisierungsfunktionen dadurch verändern!
 
 ## FAQ-Bereich
-1. **Was ist die primäre Verwendung von Aspose.Cells in .NET-Anwendungen?**
-   - Es wird hauptsächlich zum Erstellen, Ändern und Exportieren von Excel-Dateien verwendet, ohne dass Microsoft Office installiert sein muss.
-2. **Kann ich komplexe Pivot-Tabellen mit mehreren Feldern erstellen?**
-   - Ja, Sie können mehrere Felder in verschiedene Bereiche (Zeile, Spalte, Daten) ziehen, um umfassende PivotTables zu erstellen.
-3. **Wie verwalte ich Lizenzen für Aspose.Cells in meinem Projekt?**
-   - Sie benötigen eine gültige Lizenzdatei, die in Ihrem Projektverzeichnis enthalten ist und zur Laufzeit geladen wird.
-4. **Welche Probleme treten häufig beim Einrichten einer Pivot-Tabelle auf?**
-   - Zu den häufigsten Problemen zählen falsche Datenbereichsreferenzen und falsch konfigurierte Feldindizes.
-5. **Gibt es Einschränkungen bei der kostenlosen Testversion von Aspose.Cells?**
-   - Mit der kostenlosen Testversion können Sie die Funktionen testen. Die Funktionalität kann jedoch eingeschränkt sein oder Ihren Dokumenten können Wasserzeichen hinzugefügt werden.
+
+**Was ist die primäre Verwendung von Aspose.Cells in .NET-Anwendungen?**  
+Es wird hauptsächlich zum Erstellen, Ändern und Exportieren von Excel-Dateien verwendet, ohne dass Microsoft Office installiert sein muss.
+
+**Kann ich komplexe Pivot-Tabellen mit mehreren Feldern erstellen?**  
+Ja, Sie können mehrere Felder in verschiedene Bereiche (Zeile, Spalte, Daten) ziehen, um umfassende PivotTables zu erstellen.
+
+**Wie verwalte ich Lizenzen für Aspose.Cells in meinem Projekt?**  
+Sie benötigen eine gültige Lizenzdatei, die in Ihrem Projektverzeichnis enthalten ist und zur Laufzeit geladen wird.
+
+**Welche Probleme treten häufig beim Einrichten einer Pivot-Tabelle auf?**  
+Zu den häufigsten Problemen zählen falsche Datenbereichsreferenzen und falsch konfigurierte Feldindizes.
+
+**Gibt es Einschränkungen bei der kostenlosen Testversion von Aspose.Cells?**  
+Mit der kostenlosen Testversion können Sie die Funktionen testen. Die Funktionalität kann jedoch eingeschränkt sein oder Ihren Dokumenten können Wasserzeichen hinzugefügt werden.
 
 ## Ressourcen
 Zur weiteren Erkundung und Unterstützung:

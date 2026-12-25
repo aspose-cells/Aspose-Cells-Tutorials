@@ -145,20 +145,20 @@ Sẵn sàng nâng cao kỹ năng quản lý Excel của bạn lên một tầm c
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để cài đặt Aspose.Cells vào dự án của tôi?**  
-   Sử dụng .NET CLI hoặc Package Manager như được hiển thị trong phần thiết lập.
+**Làm thế nào để cài đặt Aspose.Cells vào dự án của tôi?**  
+Sử dụng .NET CLI hoặc Package Manager như được hiển thị trong phần thiết lập.
 
-2. **Tôi có thể áp dụng kiểu cho toàn bộ hàng hoặc cột không?**  
-   Có, bằng cách xác định các phạm vi bao gồm toàn bộ hàng hoặc cột và áp dụng các kiểu tương tự cho các ô.
+**Tôi có thể áp dụng kiểu cho toàn bộ hàng hoặc cột không?**  
+Có, bằng cách xác định các phạm vi bao gồm toàn bộ hàng hoặc cột và áp dụng các kiểu tương tự cho các ô.
 
-3. **Nếu phong cách thay đổi của tôi không được phản ánh thì sao?**  
-   Đảm bảo bạn lưu sổ làm việc của mình sau khi thực hiện sửa đổi bằng cách sử dụng `workbook.Save()` phương pháp.
+**Nếu phong cách thay đổi của tôi không được phản ánh thì sao?**  
+Đảm bảo bạn lưu sổ làm việc của mình sau khi thực hiện sửa đổi bằng cách sử dụng `workbook.Save()` phương pháp.
 
-4. **Làm thế nào để xử lý các tệp Excel lớn bằng Aspose.Cells?**  
-   Tối ưu hóa hiệu suất bằng cách chỉ áp dụng kiểu khi cần thiết và quản lý bộ nhớ hiệu quả.
+**Làm thế nào để xử lý các tệp Excel lớn bằng Aspose.Cells?**  
+Tối ưu hóa hiệu suất bằng cách chỉ áp dụng kiểu khi cần thiết và quản lý bộ nhớ hiệu quả.
 
-5. **Có giới hạn số lượng kiểu tùy chỉnh mà tôi có thể tạo không?**  
-   Không có giới hạn cứng nào, nhưng hãy quản lý các kiểu một cách khôn ngoan để duy trì tính rõ ràng trong bảng tính của bạn.
+**Có giới hạn số lượng kiểu tùy chỉnh mà tôi có thể tạo không?**  
+Không có giới hạn cứng nào, nhưng hãy quản lý các kiểu một cách khôn ngoan để duy trì tính rõ ràng trong bảng tính của bạn.
 
 ## Tài nguyên
 

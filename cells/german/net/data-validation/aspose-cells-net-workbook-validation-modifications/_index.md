@@ -136,16 +136,21 @@ Sie beherrschen nun die Grundlagen der Änderung von Arbeitsmappenvalidierungen 
 Sind Sie bereit, Ihre Excel-Automatisierungskenntnisse auf die nächste Stufe zu heben? Versuchen Sie noch heute, diese Lösungen zu implementieren!
 
 ## FAQ-Bereich
-1. **Wie erhalte ich eine temporäre Lizenz für erweiterte Tests?**  
-   Besuchen [Aspose Temporäre Lizenz](https://purchase.aspose.com/temporary-license/) für weitere Informationen zum Erwerb einer kostenlosen temporären Lizenz.
-2. **Kann Aspose.Cells große Excel-Dateien effizient verarbeiten?**  
-   Ja, mit optimierten Speicherverwaltungstechniken und effizienten Datenhandhabungspraktiken kann Aspose.Cells umfangreiche Excel-Arbeitsmappen effektiv verarbeiten.
-3. **Welche Fehler treten häufig beim Ändern von Validierungen auf?**  
-   Stellen Sie sicher, dass die Arbeitsblatt- und Validierungsindizes vorhanden sind, um zu vermeiden `IndexOutOfRangeException`. Überprüfen Sie immer die Pfade für Quell- und Ausgabeverzeichnisse.
-4. **Wie behebe ich Probleme beim Speichern von Dateien?**  
-   Überprüfen Sie die Dateipfadberechtigungen und stellen Sie sicher, dass Ihre Anwendung Schreibzugriff auf das angegebene Verzeichnis hat.
-5. **Gibt es Einschränkungen hinsichtlich der von Aspose.Cells unterstützten Excel-Versionen?**  
-   Aspose.Cells unterstützt eine Vielzahl von Excel-Formaten, darunter ältere Versionen wie Excel 97-2003 und neuere wie XLSX und XLSM.
+
+**Wie erhalte ich eine temporäre Lizenz für erweiterte Tests?**  
+Besuchen [Aspose Temporäre Lizenz](https://purchase.aspose.com/temporary-license/) für weitere Informationen zum Erwerb einer kostenlosen temporären Lizenz.
+
+**Kann Aspose.Cells große Excel-Dateien effizient verarbeiten?**  
+Ja, mit optimierten Speicherverwaltungstechniken und effizienten Datenhandhabungspraktiken kann Aspose.Cells umfangreiche Excel-Arbeitsmappen effektiv verarbeiten.
+
+**Welche Fehler treten häufig beim Ändern von Validierungen auf?**  
+Stellen Sie sicher, dass die Arbeitsblatt- und Validierungsindizes vorhanden sind, um zu vermeiden `IndexOutOfRangeException`. Überprüfen Sie immer die Pfade für Quell- und Ausgabeverzeichnisse.
+
+**Wie behebe ich Probleme beim Speichern von Dateien?**  
+Überprüfen Sie die Dateipfadberechtigungen und stellen Sie sicher, dass Ihre Anwendung Schreibzugriff auf das angegebene Verzeichnis hat.
+
+**Gibt es Einschränkungen hinsichtlich der von Aspose.Cells unterstützten Excel-Versionen?**  
+Aspose.Cells unterstützt eine Vielzahl von Excel-Formaten, darunter ältere Versionen wie Excel 97-2003 und neuere wie XLSX und XLSM.
 
 ## Ressourcen
 Erkunden Sie Ihre Erkundungen mit diesen wertvollen Ressourcen weiter:

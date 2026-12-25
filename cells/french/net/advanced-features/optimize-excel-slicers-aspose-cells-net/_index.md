@@ -159,20 +159,20 @@ Dans ce tutoriel, vous avez appris à optimiser les segments Excel avec Aspose.C
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Cells pour .NET ?**
-   - Une bibliothèque puissante pour la gestion programmatique des fichiers Excel dans les environnements .NET.
+**Qu'est-ce qu'Aspose.Cells pour .NET ?**  
+Une bibliothèque puissante pour la gestion programmatique des fichiers Excel dans les environnements .NET.
 
-2. **Comment installer Aspose.Cells pour mon projet ?**
-   - Utilisez l’interface de ligne de commande .NET ou le gestionnaire de packages pour l’ajouter en tant que dépendance.
+**Comment installer Aspose.Cells pour mon projet ?**  
+Utilisez l’interface de ligne de commande .NET ou le gestionnaire de packages pour l’ajouter en tant que dépendance.
 
-3. **Puis-je manipuler efficacement de grands classeurs avec Aspose.Cells ?**
-   - Oui, en suivant les meilleures pratiques de gestion de la mémoire et d’utilisation des ressources.
+**Puis-je manipuler efficacement de grands classeurs avec Aspose.Cells ?**  
+Oui, en suivant les meilleures pratiques de gestion de la mémoire et d’utilisation des ressources.
 
-4. **Où puis-je trouver plus d’exemples d’utilisation d’Aspose.Cells ?**
-   - Consultez la documentation officielle et les exemples de code sur leur site Web.
+**Où puis-je trouver plus d’exemples d’utilisation d’Aspose.Cells ?**  
+Consultez la documentation officielle et les exemples de code sur leur site Web.
 
-5. **Que faire si je rencontre des problèmes lors de la configuration des slicers ?**
-   - Consultez la FAQ ou demandez de l’aide sur les forums communautaires.
+**Que faire si je rencontre des problèmes lors de la configuration des slicers ?**  
+Consultez la FAQ ou demandez de l’aide sur les forums communautaires.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/cells/net/)

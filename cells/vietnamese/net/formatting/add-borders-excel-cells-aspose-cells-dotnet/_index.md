@@ -124,16 +124,22 @@ Thêm đường viền vào ô bằng Aspose.Cells cho .NET là một quy trình
 - Khám phá các chức năng bổ sung của Aspose.Cells như biểu đồ hoặc công thức.
 **Bạn đã sẵn sàng cải thiện bảng tính của mình chưa? Hãy thử thêm đường viền bằng Aspose.Cells ngay hôm nay!**
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Cells dành cho .NET là gì?**
-   - Một thư viện cho phép thao tác với các tệp Excel trong các ứng dụng .NET mà không cần cài đặt Microsoft Office.
-2. **Làm thế nào để thêm kiểu đường viền tùy chỉnh?**
-   - Sử dụng `LineStyle` Và `Color` các thuộc tính trong `Style.Borders` mảng để tùy chỉnh đường viền.
-3. **Aspose.Cells có thể xử lý các tệp Excel lớn một cách hiệu quả không?**
-   - Có, nó cung cấp nhiều tùy chọn khác nhau để tối ưu hóa hiệu suất với các tập dữ liệu lớn.
-4. **Tôi có thể tìm thêm tài nguyên về Aspose.Cells ở đâu?**
-   - Thăm nom [Tài liệu Aspose](https://reference.aspose.com/cells/net/) để có hướng dẫn toàn diện và tài liệu tham khảo API.
-5. **Tôi có được hỗ trợ nếu gặp vấn đề không?**
-   - Có, bạn có thể tìm kiếm sự trợ giúp trên [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9).
+
+**Aspose.Cells dành cho .NET là gì?**  
+Một thư viện cho phép thao tác với các tệp Excel trong các ứng dụng .NET mà không cần cài đặt Microsoft Office.
+
+**Làm thế nào để thêm kiểu đường viền tùy chỉnh?**  
+Sử dụng `LineStyle` Và `Color` các thuộc tính trong `Style.Borders` mảng để tùy chỉnh đường viền.
+
+**Aspose.Cells có thể xử lý các tệp Excel lớn một cách hiệu quả không?**  
+Có, nó cung cấp nhiều tùy chọn khác nhau để tối ưu hóa hiệu suất với các tập dữ liệu lớn.
+
+**Tôi có thể tìm thêm tài nguyên về Aspose.Cells ở đâu?**  
+Thăm nom [Tài liệu Aspose](https://reference.aspose.com/cells/net/) để có hướng dẫn toàn diện và tài liệu tham khảo API.
+
+**Tôi có được hỗ trợ nếu gặp vấn đề không?**  
+Có, bạn có thể tìm kiếm sự trợ giúp trên [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9).
+
 ## Tài nguyên
 - **Tài liệu**: Khám phá hướng dẫn chi tiết tại [Tài liệu Aspose](https://reference.aspose.com/cells/net/)
 - **Tải về**: Bắt đầu với Aspose.Cells từ [đây](https://releases.aspose.com/cells/net/)

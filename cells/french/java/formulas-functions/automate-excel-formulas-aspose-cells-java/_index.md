@@ -199,5 +199,6 @@ Nous avons découvert comment créer un classeur Excel dynamique avec Aspose.Cel
 N'hésitez pas à expérimenter et à explorer les nombreuses fonctionnalités d'Aspose.Cells. Bon codage !
 
 ## Section FAQ
-1. **Qu'est-ce qu'une formule de propagation dans Excel ?**
-   Une formule de propagation se met automatiquement à jour à mesure que de nouvelles lignes de données sont ajoutées, garantissant une précision continue sans intervention manuelle.
+
+**Qu'est-ce qu'une formule de propagation dans Excel ?**  
+Une formule de propagation se met automatiquement à jour à mesure que de nouvelles lignes de données sont ajoutées, garantissant une précision continue sans intervention manuelle.

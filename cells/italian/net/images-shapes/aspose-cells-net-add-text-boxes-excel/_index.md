@@ -161,20 +161,20 @@ Sperimenta integrando queste tecniche nei tuoi progetti o esplora altre funziona
 
 ## Sezione FAQ
 
-1. **Posso aggiungere più caselle di testo?**
-   - Sì, usa `sheet.TextBoxes.Add()` ripetutamente con posizioni e nomi diversi.
-   
-2. **Come posso modificare le proprietà della casella di testo?**
-   - Accedi alla casella di testo tramite indice o nome e modifica le proprietà come `.Text`, `.Width`, `.Height`.
-   
-3. **C'è un limite al numero di caselle di testo che posso aggiungere?**
-   - In pratica, è limitato dalle risorse del sistema e da considerazioni sulle prestazioni.
+**Posso aggiungere più caselle di testo?**  
+Sì, usa `sheet.TextBoxes.Add()` ripetutamente con posizioni e nomi diversi.
 
-4. **Cosa succede se la casella di testo da me specificata non viene trovata?**
-   - Prima di provare ad accedervi, assicurarsi che il nome sia scritto correttamente e che sia stato impostato.
+**Come posso modificare le proprietà della casella di testo?**  
+Accedi alla casella di testo tramite indice o nome e modifica le proprietà come `.Text`, `.Width`, `.Height`.
 
-5. **Posso utilizzarlo in un'applicazione web?**
-   - Sì, Aspose.Cells per .NET può essere integrato nelle applicazioni lato server per la generazione dinamica di file Excel.
+**C'è un limite al numero di caselle di testo che posso aggiungere?**  
+In pratica, è limitato dalle risorse del sistema e da considerazioni sulle prestazioni.
+
+**Cosa succede se la casella di testo da me specificata non viene trovata?**  
+Prima di provare ad accedervi, assicurarsi che il nome sia scritto correttamente e che sia stato impostato.
+
+**Posso utilizzarlo in un'applicazione web?**  
+Sì, Aspose.Cells per .NET può essere integrato nelle applicazioni lato server per la generazione dinamica di file Excel.
 
 ## Risorse
 

@@ -134,16 +134,21 @@ In deze tutorial hebben we onderzocht hoe je Aspose.Cells voor Java kunt gebruik
 **Volgende stappen**Experimenteer met andere functies van Aspose.Cells, zoals diagrammanipulatie of gegevensvalidatie, om uw begrip te verdiepen.
 
 ## FAQ-sectie
-1. **Hoe kan ik grote Excel-bestanden efficiënt verwerken?**
-   - Maak gebruik van de streaming- en geheugenbeheertechnieken van Aspose.Cells.
-2. **Kan ik Aspose.Cells voor Java gebruiken in een webapplicatie?**
-   - Ja, het integreert naadloos met de meeste server-side technologieën.
-3. **In welke formaten kan ik een Aspose.Cells-werkmap opslaan?**
-   - Mogelijke formaten zijn onder meer PDF, XLSX, CSV en meer.
-4. **Hoe ga ik om met formules die afhankelijk zijn van externe gegevensbronnen?**
-   - Zorg ervoor dat externe referenties toegankelijk zijn of geef dummywaarden voor tests.
-5. **Is er een gratis versie van Aspose.Cells Java beschikbaar?**
-   - Er is een proefversie beschikbaar met beperkte functionaliteit. Aankoopopties bieden volledige toegang.
+
+**Hoe kan ik grote Excel-bestanden efficiënt verwerken?**  
+Maak gebruik van de streaming- en geheugenbeheertechnieken van Aspose.Cells.
+
+**Kan ik Aspose.Cells voor Java gebruiken in een webapplicatie?**  
+Ja, het integreert naadloos met de meeste server-side technologieën.
+
+**In welke formaten kan ik een Aspose.Cells-werkmap opslaan?**  
+Mogelijke formaten zijn onder meer PDF, XLSX, CSV en meer.
+
+**Hoe ga ik om met formules die afhankelijk zijn van externe gegevensbronnen?**  
+Zorg ervoor dat externe referenties toegankelijk zijn of geef dummywaarden voor tests.
+
+**Is er een gratis versie van Aspose.Cells Java beschikbaar?**  
+Er is een proefversie beschikbaar met beperkte functionaliteit. Aankoopopties bieden volledige toegang.
 
 ## Bronnen
 - **Documentatie**: [Aspose Cells-documentatie](https://reference.aspose.com/cells/java/)

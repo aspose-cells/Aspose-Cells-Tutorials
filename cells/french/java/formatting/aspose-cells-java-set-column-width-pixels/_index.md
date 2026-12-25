@@ -146,20 +146,20 @@ Prêt à mettre en œuvre ces techniques ? Lancez-vous dans vos projets en tout
 
 ## Section FAQ
 
-1. **Quelle est la différence entre `setColumnWidth` et `setViewColumnWidthPixel` dans Aspose.Cells ?**
-   - `setColumnWidth` ajuste la largeur en fonction des caractères, tandis que `setViewColumnWidthPixel` le définit sur une valeur de pixel spécifique.
+**Quelle est la différence entre `setColumnWidth` et `setViewColumnWidthPixel` dans Aspose.Cells ?**  
+`setColumnWidth` ajuste la largeur en fonction des caractères, tandis que `setViewColumnWidthPixel` le définit sur une valeur de pixel spécifique.
 
-2. **Puis-je définir la largeur de colonne pour plusieurs colonnes à la fois ?**
-   - Oui, parcourez les colonnes souhaitées et appliquez `setViewColumnWidthPixel` individuellement ou utilisez des opérations en masse si disponibles dans les versions plus récentes.
+**Puis-je définir la largeur de colonne pour plusieurs colonnes à la fois ?**  
+Oui, parcourez les colonnes souhaitées et appliquez `setViewColumnWidthPixel` individuellement ou utilisez des opérations en masse si disponibles dans les versions plus récentes.
 
-3. **Comment gérer les exceptions lors de l'enregistrement de fichiers avec Aspose.Cells ?**
-   - Enveloppez votre opération de sauvegarde dans un bloc try-catch pour gérer efficacement les IOExceptions.
+**Comment gérer les exceptions lors de l'enregistrement de fichiers avec Aspose.Cells ?**  
+Enveloppez votre opération de sauvegarde dans un bloc try-catch pour gérer efficacement les IOExceptions.
 
-4. **Quelle est la largeur de colonne maximale que je peux définir à l'aide de pixels ?**
-   - Il n'y a pas de limite explicite, mais maintenez la lisibilité et évitez les problèmes de performances avec des largeurs très importantes.
+**Quelle est la largeur de colonne maximale que je peux définir à l'aide de pixels ?**  
+Il n'y a pas de limite explicite, mais maintenez la lisibilité et évitez les problèmes de performances avec des largeurs très importantes.
 
-5. **Puis-je utiliser Aspose.Cells pour Java dans des applications Web ?**
-   - Oui, intégrez Aspose.Cells dans votre logique côté serveur pour traiter les fichiers Excel dans un contexte d’application Web.
+**Puis-je utiliser Aspose.Cells pour Java dans des applications Web ?**  
+Oui, intégrez Aspose.Cells dans votre logique côté serveur pour traiter les fichiers Excel dans un contexte d’application Web.
 
 ## Ressources
 - [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/java/)

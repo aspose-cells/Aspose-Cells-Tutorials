@@ -171,20 +171,20 @@ Sẵn sàng áp dụng kiến thức mới vào thực tế? Hãy thử triển 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Cells dành cho .NET là gì?**
-   - Một thư viện cho phép các nhà phát triển tạo, thao tác và chuyển đổi các tệp Excel trong C# mà không cần cài đặt Microsoft Office.
+**Aspose.Cells dành cho .NET là gì?**  
+Một thư viện cho phép các nhà phát triển tạo, thao tác và chuyển đổi các tệp Excel trong C# mà không cần cài đặt Microsoft Office.
 
-2. **Tôi có thể bắt đầu sử dụng Aspose.Cells như thế nào?**
-   - Cài đặt thông qua trình quản lý gói NuGet hoặc .NET CLI như đã mô tả trước đó. Bắt đầu bằng cách tạo một sổ làm việc đơn giản để làm quen với các tính năng của nó.
+**Tôi có thể bắt đầu sử dụng Aspose.Cells như thế nào?**  
+Cài đặt thông qua trình quản lý gói NuGet hoặc .NET CLI như đã mô tả trước đó. Bắt đầu bằng cách tạo một sổ làm việc đơn giản để làm quen với các tính năng của nó.
 
-3. **Tôi có thể sử dụng Aspose.Cells cho các tập dữ liệu lớn không?**
-   - Có, nó được tối ưu hóa về hiệu suất và có thể xử lý các tập dữ liệu lớn một cách hiệu quả khi sử dụng đúng cách.
+**Tôi có thể sử dụng Aspose.Cells cho các tập dữ liệu lớn không?**  
+Có, nó được tối ưu hóa về hiệu suất và có thể xử lý các tập dữ liệu lớn một cách hiệu quả khi sử dụng đúng cách.
 
-4. **Tôi có được hỗ trợ nếu gặp vấn đề không?**
-   - Chắc chắn rồi! Hãy ghé thăm [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9) để được cộng đồng và chính quyền hỗ trợ.
+**Tôi có được hỗ trợ nếu gặp vấn đề không?**  
+Chắc chắn rồi! Hãy ghé thăm [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9) để được cộng đồng và chính quyền hỗ trợ.
 
-5. **Công thức hoạt động như thế nào trong Aspose.Cells?**
-   - Công thức có thể được gán vào các ô theo chương trình, cho phép tính toán động trong tệp Excel của bạn.
+**Công thức hoạt động như thế nào trong Aspose.Cells?**  
+Công thức có thể được gán vào các ô theo chương trình, cho phép tính toán động trong tệp Excel của bạn.
 
 ## Tài nguyên
 

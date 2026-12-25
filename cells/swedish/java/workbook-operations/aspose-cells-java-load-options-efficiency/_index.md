@@ -110,16 +110,21 @@ Genom att utnyttja Aspose.Cells anpassade laddningsalternativ kan du effektivt h
 Utforska mer avancerade funktioner i Aspose.Cells eller integrera det i dina projekt för förbättrade databehandlingsmöjligheter.
 
 ## FAQ-sektion
-1. **Hur fungerar `LightCellsDataHandler` förbättra prestandan?**
-   - Det möjliggör anpassad cellbesökslogik, vilket minskar minnesanvändningen vid bearbetning av stora datamängder.
-2. **Kan jag använda Aspose.Cells i ett kommersiellt projekt?**
-   - Ja, efter att ha köpt rätt licens.
-3. **Vilka är vanliga problem när man använder LoadOptions?**
-   - Säkerställ korrekta sökvägar och konfigurationer; felaktiga inställningar kan leda till att data inte bearbetas korrekt.
-4. **Hur hanterar jag stora datamängder utan att minnet tar slut?**
-   - Använda `LightCellsDataHandler` för effektiv cellbearbetning och hantera resurser på rätt sätt.
-5. **Är Aspose.Cells Java lämpligt för realtidsapplikationer?**
-   - Ja, när den är konfigurerad med optimala inställningar kan den effektivt bearbeta data i realtidsscenarier.
+
+**Hur fungerar `LightCellsDataHandler` förbättra prestandan?**  
+Det möjliggör anpassad cellbesökslogik, vilket minskar minnesanvändningen vid bearbetning av stora datamängder.
+
+**Kan jag använda Aspose.Cells i ett kommersiellt projekt?**  
+Ja, efter att ha köpt rätt licens.
+
+**Vilka är vanliga problem när man använder LoadOptions?**  
+Säkerställ korrekta sökvägar och konfigurationer; felaktiga inställningar kan leda till att data inte bearbetas korrekt.
+
+**Hur hanterar jag stora datamängder utan att minnet tar slut?**  
+Använda `LightCellsDataHandler` för effektiv cellbearbetning och hantera resurser på rätt sätt.
+
+**Är Aspose.Cells Java lämpligt för realtidsapplikationer?**  
+Ja, när den är konfigurerad med optimala inställningar kan den effektivt bearbeta data i realtidsscenarier.
 
 ## Resurser
 - [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/java/)

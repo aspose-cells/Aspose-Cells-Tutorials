@@ -147,20 +147,20 @@ Pensez à essayer cette solution pour voir comment elle peut rationaliser vos fl
 
 ## Section FAQ
 
-1. **Comment installer Aspose.Cells dans un projet non Maven/Gradle ?**
-   - Téléchargez le JAR à partir du [Page de téléchargement d'Aspose.Cells](https://releases.aspose.com/cells/java/) et ajoutez-le à votre classpath.
+**Comment installer Aspose.Cells dans un projet non Maven/Gradle ?**  
+Téléchargez le JAR à partir du [Page de téléchargement d'Aspose.Cells](https://releases.aspose.com/cells/java/) et ajoutez-le à votre classpath.
 
-2. **Puis-je personnaliser plus que le nom de l'onglet lors de l'exportation au format HTML ?**
-   - Oui, `HtmlSaveOptions` offre de nombreuses options de personnalisation telles que l'encodage, les formats d'exportation d'images et les contrôles de style CSS.
+**Puis-je personnaliser plus que le nom de l'onglet lors de l'exportation au format HTML ?**  
+Oui, `HtmlSaveOptions` offre de nombreuses options de personnalisation telles que l'encodage, les formats d'exportation d'images et les contrôles de style CSS.
 
-3. **Que faire si mon fichier Excel comporte plusieurs feuilles ?**
-   - La configuration actuelle se concentre sur les fichiers à feuille unique ; cependant, vous pouvez parcourir chaque feuille dans un classeur à plusieurs feuilles pour des opérations similaires.
+**Que faire si mon fichier Excel comporte plusieurs feuilles ?**  
+La configuration actuelle se concentre sur les fichiers à feuille unique ; cependant, vous pouvez parcourir chaque feuille dans un classeur à plusieurs feuilles pour des opérations similaires.
 
-4. **Existe-t-il une limite à la taille du fichier Excel que je peux exporter ?**
-   - Aspose.Cells gère efficacement les fichiers volumineux, mais les performances peuvent varier en fonction des ressources système et des configurations spécifiques.
+**Existe-t-il une limite à la taille du fichier Excel que je peux exporter ?**  
+Aspose.Cells gère efficacement les fichiers volumineux, mais les performances peuvent varier en fonction des ressources système et des configurations spécifiques.
 
-5. **Où puis-je trouver des exemples supplémentaires ou de l'aide si nécessaire ?**
-   - Explorez davantage [ici](https://reference.aspose.com/cells/java/) dans leur documentation et participer aux discussions communautaires sur le [Forum Aspose](https://forum.aspose.com/c/cells/9).
+**Où puis-je trouver des exemples supplémentaires ou de l'aide si nécessaire ?**  
+Explorez davantage [ici](https://reference.aspose.com/cells/java/) dans leur documentation et participer aux discussions communautaires sur le [Forum Aspose](https://forum.aspose.com/c/cells/9).
 
 ## Ressources
 

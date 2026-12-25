@@ -140,20 +140,20 @@ workbook.Save(outputDir + "SampleTableWithQueryTable_out.xls");
 
 ## 常見問題部分
 
-1. **如何處理載入 Excel 文件時的錯誤？**
-   - 確保檔案路徑正確且檔案格式受 Aspose.Cells 支援。
+**如何處理載入 Excel 文件時的錯誤？**  
+確保檔案路徑正確且檔案格式受 Aspose.Cells 支援。
 
-2. **除了 Web 查詢之外，我還可以使用其他資料來源修改查詢表嗎？**
-   - 是的，只要它們被認可為 `TableDataSourceType。QueryTable`.
+**除了 Web 查詢之外，我還可以使用其他資料來源修改查詢表嗎？**  
+是的，只要它們被認可為 `TableDataSourceType。QueryTable`.
 
-3. **如果我的表沒有 QueryTable DataSource 怎麼辦？**
-   - 檢查 Excel 檔案的來源並將其轉換為使用基於查詢的來源。
+**如果我的表沒有 QueryTable DataSource 怎麼辦？**  
+檢查 Excel 檔案的來源並將其轉換為使用基於查詢的來源。
 
-4. **如何確保不同版本的 Aspose.Cells 之間的相容性？**
-   - 始終參考 [官方文檔](https://reference.aspose.com/cells/net/) 針對特定版本的功能。
+**如何確保不同版本的 Aspose.Cells 之間的相容性？**  
+始終參考 [官方文檔](https://reference.aspose.com/cells/net/) 針對特定版本的功能。
 
-5. **我可以將 Aspose.Cells for .NET 與其他程式語言一起使用嗎？**
-   - 雖然本指南重點介紹 C#，但 Aspose.Cells 也提供 Java、Python 和其他語言的函式庫。
+**我可以將 Aspose.Cells for .NET 與其他程式語言一起使用嗎？**  
+雖然本指南重點介紹 C#，但 Aspose.Cells 也提供 Java、Python 和其他語言的函式庫。
 
 ## 資源
 

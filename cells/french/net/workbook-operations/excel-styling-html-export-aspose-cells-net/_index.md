@@ -153,20 +153,20 @@ Prêt à améliorer vos capacités de manipulation et d'exportation Excel ? Met
 
 ## Section FAQ
 
-1. **À quoi sert Aspose.Cells pour .NET ?**
-   - Une bibliothèque complète pour la gestion des feuilles de calcul, permettant aux développeurs de créer, modifier et manipuler des fichiers Excel par programmation.
+**À quoi sert Aspose.Cells pour .NET ?**  
+Une bibliothèque complète pour la gestion des feuilles de calcul, permettant aux développeurs de créer, modifier et manipuler des fichiers Excel par programmation.
 
-2. **Comment configurer Aspose.Cells dans mon projet ?**
-   - Installer via le gestionnaire de packages NuGet avec `Install-Package Aspose.Cells`.
+**Comment configurer Aspose.Cells dans mon projet ?**  
+Installer via le gestionnaire de packages NuGet avec `Install-Package Aspose.Cells`.
 
-3. **Puis-je utiliser Aspose.Cells sans licence ?**
-   - Oui, un essai gratuit est disponible pour explorer les fonctionnalités de base.
+**Puis-je utiliser Aspose.Cells sans licence ?**  
+Oui, un essai gratuit est disponible pour explorer les fonctionnalités de base.
 
-4. **Quels sont les avantages de l’exportation de fichiers Excel au format HTML ?**
-   - L'exportation au format HTML permet une intégration Web facile et améliore l'accessibilité grâce à des présentations stylisées.
+**Quels sont les avantages de l’exportation de fichiers Excel au format HTML ?**  
+L'exportation au format HTML permet une intégration Web facile et améliore l'accessibilité grâce à des présentations stylisées.
 
-5. **Comment gérer de grands ensembles de données avec Aspose.Cells ?**
-   - Utiliser des pratiques de codage efficaces, telles que l’élimination rapide des objets et l’optimisation des opérations du classeur.
+**Comment gérer de grands ensembles de données avec Aspose.Cells ?**  
+Utiliser des pratiques de codage efficaces, telles que l’élimination rapide des objets et l’optimisation des opérations du classeur.
 
 ## Ressources
 - [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/)

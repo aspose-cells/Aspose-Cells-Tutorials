@@ -209,16 +209,20 @@ Explorez d'autres fonctionnalités d'Aspose.Cells en l'intégrant à d'autres sy
 
 ## Section FAQ
 
-1. **Quelle est la meilleure façon d’appliquer des filigranes sur plusieurs feuilles de calcul ?**
-   - Parcourez chaque feuille de calcul à l'aide d'une boucle, en appliquant le filigrane de la même manière que démontré.
-2. **Puis-je modifier le style ou la taille de la police dans le WordArt ?**
-   - Oui, ajustez les paramètres dans `addTextEffect` pour les polices et tailles personnalisées.
-3. **Comment gérer les exceptions lors de l’enregistrement de fichiers ?**
-   - Utilisez des blocs try-catch pour gérer les erreurs potentielles d’E/S de fichiers pendant les opérations de sauvegarde.
-4. **Est-il possible d'utiliser des filigranes sans limitations d'évaluation ?**
-   - Oui, appliquez une licence valide comme indiqué dans la section de configuration.
-5. **Où puis-je trouver plus d’exemples de fonctionnalités d’Aspose.Cells ?**
-   - Visite [Documentation d'Aspose](https://reference.aspose.com/cells/java/) pour des guides complets et des références API.
+**Quelle est la meilleure façon d’appliquer des filigranes sur plusieurs feuilles de calcul ?**  
+Parcourez chaque feuille de calcul à l'aide d'une boucle, en appliquant le filigrane de la même manière que démontré.
+
+**Puis-je modifier le style ou la taille de la police dans le WordArt ?**  
+Oui, ajustez les paramètres dans `addTextEffect` pour les polices et tailles personnalisées.
+
+**Comment gérer les exceptions lors de l’enregistrement de fichiers ?**  
+Utilisez des blocs try-catch pour gérer les erreurs potentielles d’E/S de fichiers pendant les opérations de sauvegarde.
+
+**Est-il possible d'utiliser des filigranes sans limitations d'évaluation ?**  
+Oui, appliquez une licence valide comme indiqué dans la section de configuration.
+
+**Où puis-je trouver plus d’exemples de fonctionnalités d’Aspose.Cells ?**  
+Visite [Documentation d'Aspose](https://reference.aspose.com/cells/java/) pour des guides complets et des références API.
 
 ## Ressources
 

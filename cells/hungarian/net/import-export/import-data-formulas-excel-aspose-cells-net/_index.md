@@ -178,16 +178,20 @@ Most már megtanultad, hogyan importálhatsz képletekkel ellátott adatokat Exc
 
 ## GYIK szekció
 
-1. **Hogyan kezeljem a nagy adathalmazokat?**
-   - A kötegelt feldolgozás segítségével hatékonyan kezelheti a memóriahasználatot.
-2. **Lehetnek a képletek dinamikusak több munkalapon?**
-   - Igen, ügyeljen a megfelelő hivatkozásokra a képletek definiálásakor.
-3. **Mi van, ha a képlet szintaxisa helytelen az importálás után?**
-   - Ellenőrizze a `ImportTableOptions` beállítások és képletkarakterláncok hibákhoz.
-4. **Van-e korlátozás az importálható képletek számára?**
-   - A teljesítmény romolhat a túlzott képletek használata esetén; optimalizáljon, ahol lehetséges.
-5. **Hogyan oldhatom meg az importálással kapcsolatos problémákat?**
-   - Ellenőrizd a naplókat, és győződj meg arról, hogy az adattípusok megfelelnek az Aspose.Cells fájlban várt formátumoknak.
+**Hogyan kezeljem a nagy adathalmazokat?**  
+A kötegelt feldolgozás segítségével hatékonyan kezelheti a memóriahasználatot.
+
+**Lehetnek a képletek dinamikusak több munkalapon?**  
+Igen, ügyeljen a megfelelő hivatkozásokra a képletek definiálásakor.
+
+**Mi van, ha a képlet szintaxisa helytelen az importálás után?**  
+Ellenőrizze a `ImportTableOptions` beállítások és képletkarakterláncok hibákhoz.
+
+**Van-e korlátozás az importálható képletek számára?**  
+A teljesítmény romolhat a túlzott képletek használata esetén; optimalizáljon, ahol lehetséges.
+
+**Hogyan oldhatom meg az importálással kapcsolatos problémákat?**  
+Ellenőrizd a naplókat, és győződj meg arról, hogy az adattípusok megfelelnek az Aspose.Cells fájlban várt formátumoknak.
 
 ## Erőforrás
 

@@ -124,16 +124,21 @@ Ora hai imparato come accedere alle celle per nome utilizzando Aspose.Cells per 
 Esplora le funzionalità aggiuntive di Aspose.Cells, come la creazione di grafici o l'automazione degli aggiornamenti dei file Excel nelle tue applicazioni Java.
 
 ## Sezione FAQ
-1. **Qual è il vantaggio di accedere alle celle tramite il nome?**
-   - Rende il codice più leggibile e più facile da gestire.
-2. **Posso usare Aspose.Cells senza una licenza completa?**
-   - Sì, puoi iniziare con una licenza di prova gratuita a scopo di valutazione.
-3. **Come gestire gli intervalli denominati in Aspose.Cells?**
-   - Gli intervalli denominati devono essere predefiniti in Excel o creati a livello di programmazione utilizzando l'API di Aspose.
-4. **Quali sono le migliori pratiche per la gestione della memoria quando si lavora con file di grandi dimensioni?**
-   - Smaltire gli oggetti in modo appropriato e valutare l'elaborazione dei dati in batch.
-5. **Aspose.Cells può essere integrato con altre librerie Java?**
-   - Sì, si integra bene con vari framework e librerie Java.
+
+**Qual è il vantaggio di accedere alle celle tramite il nome?**  
+Rende il codice più leggibile e più facile da gestire.
+
+**Posso usare Aspose.Cells senza una licenza completa?**  
+Sì, puoi iniziare con una licenza di prova gratuita a scopo di valutazione.
+
+**Come gestire gli intervalli denominati in Aspose.Cells?**  
+Gli intervalli denominati devono essere predefiniti in Excel o creati a livello di programmazione utilizzando l'API di Aspose.
+
+**Quali sono le migliori pratiche per la gestione della memoria quando si lavora con file di grandi dimensioni?**  
+Smaltire gli oggetti in modo appropriato e valutare l'elaborazione dei dati in batch.
+
+**Aspose.Cells può essere integrato con altre librerie Java?**  
+Sì, si integra bene con vari framework e librerie Java.
 
 ## Risorse
 - [Documentazione](https://reference.aspose.com/cells/java/)

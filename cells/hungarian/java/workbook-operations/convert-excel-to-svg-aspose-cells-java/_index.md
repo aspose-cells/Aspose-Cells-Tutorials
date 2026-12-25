@@ -168,13 +168,18 @@ Ez az oktatóanyag az Excel-táblázatok SVG formátumba konvertálását mutatt
 Próbáld meg megvalósítani ezeket a lépéseket egy saját projektjeidből származó minta munkafüzet segítségével! Fedezd fel a továbbiakat az SVG-kimenetek webes alkalmazásokba vagy tervezőeszközökbe integrálásával.
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells Java-hoz?**
-   - Egy könyvtár Excel fájlok programozott olvasásához, írásához és kezeléséhez Java nyelven.
-2. **Hogyan szerezhetek Aspose.Cells licencet?**
-   - Ingyenes próbaverziót igényelhet, vagy licencet vásárolhat a következő címen: [Aspose weboldala](https://purchase.aspose.com/buy).
-3. **Méretezhetők az SVG-k minőségromlás nélkül?**
-   - Igen, az SVG vektor alapú, és bármilyen méretarányban megőrzi a képtisztaságot.
-4. **Milyen kimeneti formátumokat támogat az Aspose.Cells?**
-   - Az SVG mellett számos más képformátumot is támogat, például a PNG-t, a JPEG-et és a PDF-et.
-5. **Hogyan kezeljem a nagy Excel fájlokat Java környezetben?**
-   - Optimalizálja a memóriakezelést, és fontolja meg a kötegelt feldolgozást a nagy fájlok hatékony kezelése érdekében.
+
+**Mi az Aspose.Cells Java-hoz?**  
+Egy könyvtár Excel fájlok programozott olvasásához, írásához és kezeléséhez Java nyelven.
+
+**Hogyan szerezhetek Aspose.Cells licencet?**  
+Ingyenes próbaverziót igényelhet, vagy licencet vásárolhat a következő címen: [Aspose weboldala](https://purchase.aspose.com/buy).
+
+**Méretezhetők az SVG-k minőségromlás nélkül?**  
+Igen, az SVG vektor alapú, és bármilyen méretarányban megőrzi a képtisztaságot.
+
+**Milyen kimeneti formátumokat támogat az Aspose.Cells?**  
+Az SVG mellett számos más képformátumot is támogat, például a PNG-t, a JPEG-et és a PDF-et.
+
+**Hogyan kezeljem a nagy Excel fájlokat Java környezetben?**  
+Optimalizálja a memóriakezelést, és fontolja meg a kötegelt feldolgozást a nagy fájlok hatékony kezelése érdekében.

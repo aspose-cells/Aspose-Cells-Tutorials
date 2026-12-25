@@ -128,16 +128,21 @@ Ebben az oktatóanyagban megtanultad, hogyan nyithatsz meg és módosíthatsz Ex
 Próbálja ki a megoldás bevezetését még ma, és nézze meg, hogyan egyszerűsíti le az Excel fájlkezelési feladatait!
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells .NET-hez?**
-   - Ez egy hatékony könyvtár, amely lehetővé teszi a fejlesztők számára, hogy zökkenőmentesen dolgozzanak Excel fájlokkal a .NET alkalmazásokban.
-2. **Használhatom az Aspose.Cells-t licenc vásárlása nélkül?**
-   - Igen, elkezdheti egy ingyenes próbaverzióval, és kiértékelheti a funkcióit, mielőtt vásárlási döntést hozna.
-3. **Hogyan rejthetek el több sort vagy oszlopot?**
-   - Használjon ciklusokat az elrejteni kívánt sorok/oszlopok indexein való iterációhoz.
-4. **Milyen fájlformátumokat támogat az Aspose.Cells?**
-   - Különböző Excel formátumokat támogat, beleértve az XLS-t, az XLSX-et és egyebeket.
-5. **Van elérhető dokumentáció a haladó funkciókról?**
-   - Igen, a hivatalos weboldalukon részletes dokumentáció található: [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/).
+
+**Mi az Aspose.Cells .NET-hez?**  
+Ez egy hatékony könyvtár, amely lehetővé teszi a fejlesztők számára, hogy zökkenőmentesen dolgozzanak Excel fájlokkal a .NET alkalmazásokban.
+
+**Használhatom az Aspose.Cells-t licenc vásárlása nélkül?**  
+Igen, elkezdheti egy ingyenes próbaverzióval, és kiértékelheti a funkcióit, mielőtt vásárlási döntést hozna.
+
+**Hogyan rejthetek el több sort vagy oszlopot?**  
+Használjon ciklusokat az elrejteni kívánt sorok/oszlopok indexein való iterációhoz.
+
+**Milyen fájlformátumokat támogat az Aspose.Cells?**  
+Különböző Excel formátumokat támogat, beleértve az XLS-t, az XLSX-et és egyebeket.
+
+**Van elérhető dokumentáció a haladó funkciókról?**  
+Igen, a hivatalos weboldalukon részletes dokumentáció található: [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/).
 
 ## Erőforrás
 - **Dokumentáció**További információért látogasson el a következő oldalra: [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

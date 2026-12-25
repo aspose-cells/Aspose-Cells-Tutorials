@@ -199,17 +199,17 @@ Aspose.Cells for .NET 可用于多种场景：
 
 ## 常见问题解答部分
 
-1. **如何安装 Aspose.Cells for .NET？**
-   - 使用 NuGet 包管理器： `Install-Package Aspose。Cells`.
+**如何安装 Aspose.Cells for .NET？**  
+使用 NuGet 包管理器： `Install-Package Aspose。Cells`.
 
-2. **我可以在没有许可证的情况下使用 Aspose.Cells 吗？**
-   - 是的，但有评估水印等限制。
+**我可以在没有许可证的情况下使用 Aspose.Cells 吗？**  
+是的，但有评估水印等限制。
 
-3. **使用 Aspose.Cells 可以创建哪些类型的图表？**
-   - 各种图表类型，包括折线图、条形图、饼图、散点图等。
+**使用 Aspose.Cells 可以创建哪些类型的图表？**  
+各种图表类型，包括折线图、条形图、饼图、散点图等。
 
-4. **如何在 Aspose.Cells 中有效管理大型数据集？**
-   - 仅加载所需的数据范围并使用高效的内存管理实践。
+**如何在 Aspose.Cells 中有效管理大型数据集？**  
+仅加载所需的数据范围并使用高效的内存管理实践。
 
-5. **在哪里可以找到学习 Aspose.Cells 的其他资源？**
-   - 访问 [官方文档](https://reference。aspose.com/cells/net/).
+**在哪里可以找到学习 Aspose.Cells 的其他资源？**  
+访问 [官方文档](https://reference。aspose.com/cells/net/).

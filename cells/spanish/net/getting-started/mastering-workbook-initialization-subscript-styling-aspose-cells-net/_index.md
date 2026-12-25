@@ -141,20 +141,20 @@ Aprendió a inicializar un libro y a aplicar estilos de subíndice con Aspose.Ce
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Cells para .NET?**
-   - Una biblioteca que permite a los desarrolladores leer, escribir y manipular archivos de Excel mediante programación en aplicaciones .NET.
+**¿Qué es Aspose.Cells para .NET?**  
+Una biblioteca que permite a los desarrolladores leer, escribir y manipular archivos de Excel mediante programación en aplicaciones .NET.
 
-2. **¿Cómo puedo aplicar estilo superíndice en lugar de subíndice?**
-   - Establezca el `style.Font.IsSuperscript` propiedad a `true`.
+**¿Cómo puedo aplicar estilo superíndice en lugar de subíndice?**  
+Establezca el `style.Font.IsSuperscript` propiedad a `true`.
 
-3. **¿Puede Aspose.Cells manejar archivos grandes de Excel de manera eficiente?**
-   - Sí, con una gestión de memoria adecuada y técnicas de procesamiento por lotes.
+**¿Puede Aspose.Cells manejar archivos grandes de Excel de manera eficiente?**  
+Sí, con una gestión de memoria adecuada y técnicas de procesamiento por lotes.
 
-4. **¿Existe una versión gratuita de Aspose.Cells para .NET?**
-   - Hay una licencia de prueba limitada disponible, pero se requiere una licencia paga para obtener funcionalidad completa en entornos de producción.
+**¿Existe una versión gratuita de Aspose.Cells para .NET?**  
+Hay una licencia de prueba limitada disponible, pero se requiere una licencia paga para obtener funcionalidad completa en entornos de producción.
 
-5. **¿Cómo convierto un archivo de Excel a otro formato usando Aspose.Cells?**
-   - Utilice el `Workbook.Save()` método con el formato de salida deseado especificado.
+**¿Cómo convierto un archivo de Excel a otro formato usando Aspose.Cells?**  
+Utilice el `Workbook.Save()` método con el formato de salida deseado especificado.
 
 ## Recursos
 

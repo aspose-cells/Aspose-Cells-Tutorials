@@ -92,16 +92,21 @@ Excel çalışma kitaplarında formül hücrelerini bulmak için Aspose.Cells fo
 **Sonraki Adımlar**: Excel dosyalarını programlı olarak oluşturma veya değiştirme gibi diğer Aspose.Cells özelliklerini keşfedin. Daha fazla bilgi için belgelere bakın.
 
 ## SSS Bölümü
-1. **Büyük veri kümeleri için Aspose.Cells'i kullanabilir miyim?**
-   - Evet, performans için optimize edilmiştir. Çok büyük dosyalarla bellek yönetimi uygulamalarını göz önünde bulundurun.
-2. **Aspose.Cells'i kullanmanın bir maliyeti var mı?**
-   - Ücretsiz deneme lisansı mevcuttur. Sürekli kullanım için lisans satın alın.
-3. **Yaygın sorunları nasıl giderebilirim?**
-   - Şuna bakın: [Aspose forumu](https://forum.aspose.com/c/cells/9) Topluluk desteği ve sorun giderme ipuçları için.
-4. **Aspose.Cells diğer programlama dilleriyle birlikte kullanılabilir mi?**
-   - Java, C++, Python vb. dahil olmak üzere birden fazla platformu destekler, ancak bu kılavuz özellikle .NET'e odaklanmaktadır.
-5. **Belirli bir formül hücresini bulamazsam ne olur?**
-   - Arama dizesinin tam olarak eşleştiğinden emin olun ve çalışma sayfasının aradığınız formülü içerdiğinden emin olun.
+
+**Büyük veri kümeleri için Aspose.Cells'i kullanabilir miyim?**  
+Evet, performans için optimize edilmiştir. Çok büyük dosyalarla bellek yönetimi uygulamalarını göz önünde bulundurun.
+
+**Aspose.Cells'i kullanmanın bir maliyeti var mı?**  
+Ücretsiz deneme lisansı mevcuttur. Sürekli kullanım için lisans satın alın.
+
+**Yaygın sorunları nasıl giderebilirim?**  
+Şuna bakın: [Aspose forumu](https://forum.aspose.com/c/cells/9) Topluluk desteği ve sorun giderme ipuçları için.
+
+**Aspose.Cells diğer programlama dilleriyle birlikte kullanılabilir mi?**  
+Java, C++, Python vb. dahil olmak üzere birden fazla platformu destekler, ancak bu kılavuz özellikle .NET'e odaklanmaktadır.
+
+**Belirli bir formül hücresini bulamazsam ne olur?**  
+Arama dizesinin tam olarak eşleştiğinden emin olun ve çalışma sayfasının aradığınız formülü içerdiğinden emin olun.
 
 ## Kaynaklar
 Daha detaylı bilgi için:

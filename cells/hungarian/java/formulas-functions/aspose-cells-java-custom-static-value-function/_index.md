@@ -170,5 +170,6 @@ Ebben az oktatóanyagban azt vizsgáltuk meg, hogyan lehet kiterjeszteni a `Abst
 **Cselekvésre ösztönzés:** Próbáld ki ezt a megoldást a következő projektedben, és nézd meg, hogyan egyszerűsítheti az Excel feldolgozási feladataidat!
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells Java-hoz?**
-   - Egy olyan könyvtár, amely lehetővé teszi a fejlesztők számára Excel-fájlok programozott létrehozását, módosítását és konvertálását.
+
+**Mi az Aspose.Cells Java-hoz?**  
+Egy olyan könyvtár, amely lehetővé teszi a fejlesztők számára Excel-fájlok programozott létrehozását, módosítását és konvertálását.

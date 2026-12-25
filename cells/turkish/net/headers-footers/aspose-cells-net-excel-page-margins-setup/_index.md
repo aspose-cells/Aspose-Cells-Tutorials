@@ -146,16 +146,21 @@ Bu eğitimde, .NET için Aspose.Cells kullanarak sayfa kenar boşluklarını nas
 Neden denemiyorsunuz? Bu çözümleri bugün kendi uygulamalarınızda uygulamaya başlayın!
 
 ## SSS Bölümü
-1. **Aspose.Cells'i .NET Core ile kullanabilir miyim?**
-   - Evet, Aspose.Cells hem .NET Framework hem de .NET Core uygulamalarını destekler.
-2. **Sayfa kenar boşluklarını ayarlarken istisnaları nasıl ele alırım?**
-   - Olası hataları zarif bir şekilde yönetmek için kodunuzu try-catch blokları içine sarın.
-3. **İnç dışındaki kenar boşlukları için özel birimler belirlemek mümkün müdür?**
-   - Evet, Aspose.Cells çeşitli ölçüm birimlerini destekler; daha fazla ayrıntı için belgelere bakın.
-4. **Kenar boşluklarını ayarladıktan sonra belgemin düzeni beklenmedik şekilde değişirse ne yapmalıyım?**
-   - Tüm kenar boşluğu ayarlarının doğru uygulandığını doğrulayın ve çakışan stiller veya biçimler olup olmadığını kontrol edin.
-5. **Aspose.Cells ile Excel rapor üretimini nasıl otomatikleştirebilirim?**
-   - Veri gereksinimlerinize göre Excel dosyalarını programlı bir şekilde oluşturmak, değiştirmek ve kaydetmek için Aspose.Cells API'sini kullanın.
+
+**Aspose.Cells'i .NET Core ile kullanabilir miyim?**  
+Evet, Aspose.Cells hem .NET Framework hem de .NET Core uygulamalarını destekler.
+
+**Sayfa kenar boşluklarını ayarlarken istisnaları nasıl ele alırım?**  
+Olası hataları zarif bir şekilde yönetmek için kodunuzu try-catch blokları içine sarın.
+
+**İnç dışındaki kenar boşlukları için özel birimler belirlemek mümkün müdür?**  
+Evet, Aspose.Cells çeşitli ölçüm birimlerini destekler; daha fazla ayrıntı için belgelere bakın.
+
+**Kenar boşluklarını ayarladıktan sonra belgemin düzeni beklenmedik şekilde değişirse ne yapmalıyım?**  
+Tüm kenar boşluğu ayarlarının doğru uygulandığını doğrulayın ve çakışan stiller veya biçimler olup olmadığını kontrol edin.
+
+**Aspose.Cells ile Excel rapor üretimini nasıl otomatikleştirebilirim?**  
+Veri gereksinimlerinize göre Excel dosyalarını programlı bir şekilde oluşturmak, değiştirmek ve kaydetmek için Aspose.Cells API'sini kullanın.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/)

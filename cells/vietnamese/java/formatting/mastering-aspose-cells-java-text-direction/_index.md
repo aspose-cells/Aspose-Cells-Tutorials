@@ -188,20 +188,20 @@ Chúng tôi khuyến khích bạn thử áp dụng các kỹ thuật này vào d
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi có thể thay đổi hướng văn bản trở lại từ trái sang phải không?**  
-   Vâng, thiết lập `style.setTextDirection(TextDirectionType.LEFT_TO_RIGHT);` về kiểu dáng của tế bào.
-   
-2. **Tôi phải xử lý các ngoại lệ trong quá trình vận hành sổ làm việc như thế nào?**  
-   Sử dụng các khối try-catch xung quanh đoạn mã của bạn để bắt và xử lý `CellsException`.
-   
-3. **Aspose.Cells có tương thích với tất cả các định dạng Excel không?**  
-   Có, nó hỗ trợ XLS, XLSX và các định dạng khác.
-   
-4. **Tôi có thể sử dụng Aspose.Cells cho các tập dữ liệu lớn không?**  
-   Hoàn toàn đúng. Nó được thiết kế để xử lý hiệu quả lượng dữ liệu lớn thông qua các thuật toán được tối ưu hóa.
+**Tôi có thể thay đổi hướng văn bản trở lại từ trái sang phải không?**  
+Vâng, thiết lập `style.setTextDirection(TextDirectionType.LEFT_TO_RIGHT);` về kiểu dáng của tế bào.
 
-5. **Tôi có thể tìm thêm ví dụ về cách sử dụng Aspose.Cells ở đâu?**  
-   Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/cells/java/) và khám phá nhiều mẫu mã khác nhau.
+**Tôi phải xử lý các ngoại lệ trong quá trình vận hành sổ làm việc như thế nào?**  
+Sử dụng các khối try-catch xung quanh đoạn mã của bạn để bắt và xử lý `CellsException`.
+
+**Aspose.Cells có tương thích với tất cả các định dạng Excel không?**  
+Có, nó hỗ trợ XLS, XLSX và các định dạng khác.
+
+**Tôi có thể sử dụng Aspose.Cells cho các tập dữ liệu lớn không?**  
+Hoàn toàn đúng. Nó được thiết kế để xử lý hiệu quả lượng dữ liệu lớn thông qua các thuật toán được tối ưu hóa.
+
+**Tôi có thể tìm thêm ví dụ về cách sử dụng Aspose.Cells ở đâu?**  
+Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/cells/java/) và khám phá nhiều mẫu mã khác nhau.
 
 ## Tài nguyên
 

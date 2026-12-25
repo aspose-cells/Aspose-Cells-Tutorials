@@ -109,16 +109,22 @@ Az Aspose.Cells használatakor a teljesítmény optimalizálása érdekében veg
 Anda kini telah menguasai pembuatan dan penerapan gaya kustom menggunakan Aspose.Cells untuk Java. Ini membuka kemungkinan tak terbatas untuk menyempurnakan berkas Excel Anda secara terprogram, menjadikannya lebih profesional dan mudah digunakan.
 Langkah selanjutnya termasuk menjelajahi fitur-fitur Aspose.Cells lainnya atau mengintegrasikannya ke dalam sistem yang lebih besar untuk mengotomatiskan alur kerja Anda lebih jauh. Bereksperimenlah dengan berbagai gaya dan konfigurasi untuk melihat mana yang paling sesuai dengan kebutuhan Anda.
 ## GYIK szekció
-1. **Versi Java apa yang kompatibel dengan Aspose.Cells?**
-   - JDK 8 atau lebih tinggi direkomendasikan untuk kinerja optimal.
-2. **Bagaimana cara mengubah warna latar belakang sel?**
-   - Használat `style.setForegroundColor(Color.getYourChoice());` untuk mengatur warna tertentu.
-3. **Bisakah saya menerapkan beberapa gaya dalam satu buku kerja?**
-   - Ya, Anda dapat membuat dan menerapkan objek gaya yang berbeda sesuai kebutuhan.
-4. **Alkalmas az Aspose.Cells nagy adathalmazokhoz?**
-   - Tentu saja, dengan praktik manajemen memori yang tepat.
-5. **Hol kaphatok támogatást, ha problémákba ütközöm?**
-   - Látogassa meg a [Aspose.Cells Fórum](https://forum.aspose.com/c/cells/9) közösségi és szakmai segítségért.
+
+**Versi Java apa yang kompatibel dengan Aspose.Cells?**  
+JDK 8 atau lebih tinggi direkomendasikan untuk kinerja optimal.
+
+**Bagaimana cara mengubah warna latar belakang sel?**  
+Használat `style.setForegroundColor(Color.getYourChoice());` untuk mengatur warna tertentu.
+
+**Bisakah saya menerapkan beberapa gaya dalam satu buku kerja?**  
+Ya, Anda dapat membuat dan menerapkan objek gaya yang berbeda sesuai kebutuhan.
+
+**Alkalmas az Aspose.Cells nagy adathalmazokhoz?**  
+Tentu saja, dengan praktik manajemen memori yang tepat.
+
+**Hol kaphatok támogatást, ha problémákba ütközöm?**  
+Látogassa meg a [Aspose.Cells Fórum](https://forum.aspose.com/c/cells/9) közösségi és szakmai segítségért.
+
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/java/)
 - [Aspose.Cells letöltése](https://releases.aspose.com/cells/java/)

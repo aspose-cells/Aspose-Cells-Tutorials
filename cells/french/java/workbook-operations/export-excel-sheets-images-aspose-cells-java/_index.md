@@ -126,16 +126,22 @@ Lorsque vous traitez de grands ensembles de données, tenez compte de ces consei
 Vous maîtrisez désormais l'exportation de feuilles Excel sous forme d'images avec Aspose.Cells pour Java. Cette compétence vous permet de transformer des feuilles de calcul complexes en images visuellement attrayantes, adaptées aux présentations ou aux rapports. Poursuivez votre exploration des autres fonctionnalités d'Aspose.Cells et envisagez son intégration à d'autres systèmes pour une gestion optimisée des données.
 Prêt à implémenter ces solutions dans vos projets ? Essayez les extraits de code fournis et explorez la documentation complémentaire sur [Page de documentation d'Aspose](https://reference.aspose.com/cells/java/).
 ## Section FAQ
-1. **Comment changer le format d'image de JPEG à PNG ?**
-   - Modifier `setImageType(ImageType.PNG);` dans la configuration des options d'image.
-2. **Puis-je exporter plusieurs feuilles de calcul dans des images distinctes ?**
-   - Oui, parcourez chaque feuille de calcul en utilisant `getWorksheets().toArray()` et les rendre individuellement.
-3. **Que faire si mes images exportées sont de mauvaise qualité ?**
-   - Augmentez les paramètres de résolution pour une meilleure clarté.
-4. **Comment gérer efficacement les fichiers Excel volumineux avec Aspose.Cells ?**
-   - Envisagez de charger les feuilles une par une ou d’utiliser des fonctionnalités de streaming pour gérer l’utilisation de la mémoire.
-5. **Ce processus peut-il être automatisé dans des scripts batch ?**
-   - Oui, encapsulez votre code Java dans des scripts shell ou batch à des fins d'automatisation.
+
+**Comment changer le format d'image de JPEG à PNG ?**  
+Modifier `setImageType(ImageType.PNG);` dans la configuration des options d'image.
+
+**Puis-je exporter plusieurs feuilles de calcul dans des images distinctes ?**  
+Oui, parcourez chaque feuille de calcul en utilisant `getWorksheets().toArray()` et les rendre individuellement.
+
+**Que faire si mes images exportées sont de mauvaise qualité ?**  
+Augmentez les paramètres de résolution pour une meilleure clarté.
+
+**Comment gérer efficacement les fichiers Excel volumineux avec Aspose.Cells ?**  
+Envisagez de charger les feuilles une par une ou d’utiliser des fonctionnalités de streaming pour gérer l’utilisation de la mémoire.
+
+**Ce processus peut-il être automatisé dans des scripts batch ?**  
+Oui, encapsulez votre code Java dans des scripts shell ou batch à des fins d'automatisation.
+
 ## Ressources
 - [Documentation](https://reference.aspose.com/cells/java/)
 - [Télécharger Aspose.Cells](https://releases.aspose.com/cells/java/)

@@ -164,20 +164,20 @@ Denemeye hazır mısınız? Şuraya gidin: [Aspose'un resmi belgeleri](https://r
 
 ## SSS Bölümü
 
-1. **Lisans olmadan Aspose.Cells'i kullanabilir miyim?**
-   - Evet, 30 gün boyunca tüm işlevleri içeren ücretsiz denemeyle başlayabilirsiniz.
+**Lisans olmadan Aspose.Cells'i kullanabilir miyim?**  
+Evet, 30 gün boyunca tüm işlevleri içeren ücretsiz denemeyle başlayabilirsiniz.
 
-2. **Büyük veri kümelerini nasıl verimli bir şekilde yönetebilirim?**
-   - Performansı optimize etmek için toplu işleme ve uygun sıkıştırma seviyelerini kullanmayı düşünün.
+**Büyük veri kümelerini nasıl verimli bir şekilde yönetebilirim?**  
+Performansı optimize etmek için toplu işleme ve uygun sıkıştırma seviyelerini kullanmayı düşünün.
 
-3. **Aspose.Cells tüm Java sürümleriyle uyumlu mudur?**
-   - Modern Java ortamlarında uyumluluğu garantilemek için JDK 8 veya üzeri gerekir.
+**Aspose.Cells tüm Java sürümleriyle uyumlu mudur?**  
+Modern Java ortamlarında uyumluluğu garantilemek için JDK 8 veya üzeri gerekir.
 
-4. **LEVEL_9 sıkıştırmasını kullanmanın faydaları nelerdir?**
-   - Uzun süreli depolama ve arşivleme amaçları için ideal, maksimum dosya boyutu azaltma.
+**LEVEL_9 sıkıştırmasını kullanmanın faydaları nelerdir?**  
+Uzun süreli depolama ve arşivleme amaçları için ideal, maksimum dosya boyutu azaltma.
 
-5. **Aspose.Cells hakkında daha fazla kaynağı nerede bulabilirim?**
-   - Ziyaret etmek [Aspose'un resmi belgeleri](https://reference.aspose.com/cells/java/) ve kapsamlı rehberler ve topluluk yardımı için destek forumları.
+**Aspose.Cells hakkında daha fazla kaynağı nerede bulabilirim?**  
+Ziyaret etmek [Aspose'un resmi belgeleri](https://reference.aspose.com/cells/java/) ve kapsamlı rehberler ve topluluk yardımı için destek forumları.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/cells/java/)

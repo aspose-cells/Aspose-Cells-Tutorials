@@ -122,16 +122,21 @@ Khi làm việc với các tệp Excel lớn, hãy cân nhắc:
 Để tiếp tục khám phá Aspose.Cells, hãy cân nhắc tìm hiểu sâu hơn về các tính năng khác như xác thực dữ liệu hoặc thao tác biểu đồ. Thử nghiệm thêm sẽ giúp bạn tận dụng hết tiềm năng của công cụ này trong các dự án của mình.
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Cells .NET là gì?**
-   - Một thư viện để quản lý các tệp Excel theo chương trình, cung cấp nhiều chức năng bao gồm tạo, chỉnh sửa và định dạng tệp.
-2. **Làm thế nào để cài đặt Aspose.Cells cho dự án của tôi?**
-   - Sử dụng Trình quản lý gói NuGet với `Install-Package Aspose.Cells` hoặc thông qua .NET CLI.
-3. **Tôi có thể sử dụng Aspose.Cells mà không cần mua giấy phép không?**
-   - Có, bạn có thể dùng thử miễn phí với một số hạn chế khi sử dụng phiên bản dùng thử của họ.
-4. **Aspose.Cells hỗ trợ những định dạng tệp nào?**
-   - Nó hỗ trợ nhiều định dạng Excel khác nhau bao gồm XLS và XLSX.
-5. **Làm thế nào để quản lý các tệp lớn một cách hiệu quả trong Aspose.Cells?**
-   - Tối ưu hóa hiệu suất bằng cách giảm thiểu việc sử dụng tài nguyên và tận dụng các phương pháp xử lý dữ liệu hiệu quả do thư viện cung cấp.
+
+**Aspose.Cells .NET là gì?**  
+Một thư viện để quản lý các tệp Excel theo chương trình, cung cấp nhiều chức năng bao gồm tạo, chỉnh sửa và định dạng tệp.
+
+**Làm thế nào để cài đặt Aspose.Cells cho dự án của tôi?**  
+Sử dụng Trình quản lý gói NuGet với `Install-Package Aspose.Cells` hoặc thông qua .NET CLI.
+
+**Tôi có thể sử dụng Aspose.Cells mà không cần mua giấy phép không?**  
+Có, bạn có thể dùng thử miễn phí với một số hạn chế khi sử dụng phiên bản dùng thử của họ.
+
+**Aspose.Cells hỗ trợ những định dạng tệp nào?**  
+Nó hỗ trợ nhiều định dạng Excel khác nhau bao gồm XLS và XLSX.
+
+**Làm thế nào để quản lý các tệp lớn một cách hiệu quả trong Aspose.Cells?**  
+Tối ưu hóa hiệu suất bằng cách giảm thiểu việc sử dụng tài nguyên và tận dụng các phương pháp xử lý dữ liệu hiệu quả do thư viện cung cấp.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/)

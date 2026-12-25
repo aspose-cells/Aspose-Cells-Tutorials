@@ -145,20 +145,20 @@ Most már elsajátítottad az elnevezett tartományok létrehozását és formá
 
 ## GYIK szekció
 
-1. **Mi az a névvel ellátott tartomány?**
-   Egy elnevezett tartomány lehetővé teszi, hogy leíró nevet rendeljen egy adott cellacsoporthoz egy Excel-táblázaton belül, leegyszerűsítve az adathivatkozásokat.
+**Mi az a névvel ellátott tartomány?**  
+Egy elnevezett tartomány lehetővé teszi, hogy leíró nevet rendeljen egy adott cellacsoporthoz egy Excel-táblázaton belül, leegyszerűsítve az adathivatkozásokat.
 
-2. **Hogyan alkalmazhatok több stílust egy tartományra az Aspose.Cells .NET használatával?**
-   Külön létrehozása `Style` objektumokat minden stílusattribútumhoz, és alkalmazza azokat egymás után a `SetStyle` módszer.
+**Hogyan alkalmazhatok több stílust egy tartományra az Aspose.Cells .NET használatával?**  
+Külön létrehozása `Style` objektumokat minden stílusattribútumhoz, és alkalmazza azokat egymás után a `SetStyle` módszer.
 
-3. **Használhatok névvel ellátott tartományokat ugyanazon munkafüzet különböző munkalapjain belül?**
-   Igen, az elnevezett tartományok definiálhatók ugyanazon munkafüzet bármelyik munkalapján, ami javítja a munkalapok közötti hivatkozásokat.
+**Használhatok névvel ellátott tartományokat ugyanazon munkafüzet különböző munkalapjain belül?**  
+Igen, az elnevezett tartományok definiálhatók ugyanazon munkafüzet bármelyik munkalapján, ami javítja a munkalapok közötti hivatkozásokat.
 
-4. **Milyen gyakori problémák merülnek fel a tartományok Aspose.Cells .NET-tel történő formázása során?**
-   Gyakori problémák közé tartozik a licenc alkalmazásának elfelejtése a műveletek előtt, vagy a stílusattribútumok helytelen beállítása a helytelen tulajdonságnevek miatt.
+**Milyen gyakori problémák merülnek fel a tartományok Aspose.Cells .NET-tel történő formázása során?**  
+Gyakori problémák közé tartozik a licenc alkalmazásának elfelejtése a műveletek előtt, vagy a stílusattribútumok helytelen beállítása a helytelen tulajdonságnevek miatt.
 
-5. **Hogyan biztosíthatom, hogy az Excel-fájljaim optimalizálva maradjanak az Aspose.Cells for .NET használata után?**
-   Rendszeresen tisztítsa meg a nem használt elnevezett tartományokat és stílusokat, és a hatékonyság érdekében fontolja meg a kötegelt frissítések használatát.
+**Hogyan biztosíthatom, hogy az Excel-fájljaim optimalizálva maradjanak az Aspose.Cells for .NET használata után?**  
+Rendszeresen tisztítsa meg a nem használt elnevezett tartományokat és stílusokat, és a hatékonyság érdekében fontolja meg a kötegelt frissítések használatát.
 
 ## Erőforrás
 

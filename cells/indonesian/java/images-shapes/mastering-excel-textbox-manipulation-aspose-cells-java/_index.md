@@ -166,20 +166,20 @@ Pertimbangkan untuk menjelajahi fungsi tambahan seperti manipulasi bagan atau ku
 
 ## GYIK szekció
 
-1. **Bagaimana cara menginstal Aspose.Cells untuk Java?** 
-   Tambahkannya sebagai dependensi menggunakan Maven atau Gradle dengan menyertakan versi yang ditentukan dalam berkas konfigurasi build Anda.
+**Bagaimana cara menginstal Aspose.Cells untuk Java?**  
+Tambahkannya sebagai dependensi menggunakan Maven atau Gradle dengan menyertakan versi yang ditentukan dalam berkas konfigurasi build Anda.
 
-2. **Használhatom az Aspose.Cells-t licenc vásárlása nélkül?**
-   Ya, mulailah dengan uji coba gratis, tetapi ketahuilah batasan evaluasinya. Untuk fitur lengkap, beli lisensi atau minta lisensi sementara.
+**Használhatom az Aspose.Cells-t licenc vásárlása nélkül?**  
+Ya, mulailah dengan uji coba gratis, tetapi ketahuilah batasan evaluasinya. Untuk fitur lengkap, beli lisensi atau minta lisensi sementara.
 
-3. **Apa saja masalah umum saat memanipulasi kotak teks di Excel dengan Java?**
-   Masalah umum meliputi referensi jalur yang salah ke buku kerja dan lupa menyimpan perubahan setelah memodifikasi buku kerja.
+**Apa saja masalah umum saat memanipulasi kotak teks di Excel dengan Java?**  
+Masalah umum meliputi referensi jalur yang salah ke buku kerja dan lupa menyimpan perubahan setelah memodifikasi buku kerja.
 
-4. **Bagaimana cara menangani beberapa lembar dalam file Excel menggunakan Aspose.Cells?**
-   Használat `Workbook.getWorksheets()` untuk mengakses semua lembar, lalu mengulanginya sesuai kebutuhan.
+**Bagaimana cara menangani beberapa lembar dalam file Excel menggunakan Aspose.Cells?**  
+Használat `Workbook.getWorksheets()` untuk mengakses semua lembar, lalu mengulanginya sesuai kebutuhan.
 
-5. **Apakah mungkin membuat kotak teks baru di Excel menggunakan Java?**
-   Igen, használd a `addTextBox` metode pada lembar kerja untuk menambahkan kontrol kotak teks baru secara terprogram.
+**Apakah mungkin membuat kotak teks baru di Excel menggunakan Java?**  
+Igen, használd a `addTextBox` metode pada lembar kerja untuk menambahkan kontrol kotak teks baru secara terprogram.
 
 ## Erőforrás
 - **Dokumentáció**: Jelajahi panduan terperinci dan 

@@ -148,16 +148,20 @@ Jelajahi opsi pemformatan lain yang tersedia dengan Aspose.Cells, seperti gaya f
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells .NET-hez?**
-   - Pustaka yang tangguh untuk memanipulasi berkas Excel secara terprogram.
-2. **Bisakah saya memutar teks pada sudut mana pun menggunakan Aspose.Cells?**
-   - Igen, a `RotationAngle` Properti ini memungkinkan Anda untuk mengatur sudut khusus.
-3. **Szükséges licenc az Aspose.Cells használatához?**
-   - Meskipun Anda dapat mengevaluasi dengan uji coba, lisensi penuh diperlukan untuk penggunaan produksi.
-4. **Bagaimana cara menyimpan file Excel setelah modifikasi?**
-   - Használd a `Save()` a módszer `Workbook` kelas dengan format dan jalur yang Anda inginkan.
-5. **Bisakah rotasi teks diterapkan ke beberapa sel sekaligus?**
-   - Ya, ulangi pada rentang sel dan terapkan gaya secara individual atau massal.
+**Mi az Aspose.Cells .NET-hez?**  
+Pustaka yang tangguh untuk memanipulasi berkas Excel secara terprogram.
+
+**Bisakah saya memutar teks pada sudut mana pun menggunakan Aspose.Cells?**  
+Igen, a `RotationAngle` Properti ini memungkinkan Anda untuk mengatur sudut khusus.
+
+**Szükséges licenc az Aspose.Cells használatához?**  
+Meskipun Anda dapat mengevaluasi dengan uji coba, lisensi penuh diperlukan untuk penggunaan produksi.
+
+**Bagaimana cara menyimpan file Excel setelah modifikasi?**  
+Használd a `Save()` a módszer `Workbook` kelas dengan format dan jalur yang Anda inginkan.
+
+**Bisakah rotasi teks diterapkan ke beberapa sel sekaligus?**  
+Ya, ulangi pada rentang sel dan terapkan gaya secara individual atau massal.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

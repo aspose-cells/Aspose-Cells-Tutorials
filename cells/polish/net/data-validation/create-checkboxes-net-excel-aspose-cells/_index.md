@@ -113,16 +113,21 @@ tym przewodniku przyjrzeliśmy się sposobom ulepszania plików Excela za pomoc�
 **Następne kroki**:Eksperymentuj, dodając inne typy kontrolek lub poznaj zaawansowane funkcje Aspose.Cells, aby jeszcze bardziej udoskonalić swoje projekty.
 
 ## Sekcja FAQ
-1. **Jak zainstalować Aspose.Cells dla projektu .NET Core?**
-   - Użyj `.NET CLI` rozkaz: `dotnet add package Aspose.Cells`.
-2. **Czy mogę powiązać wiele komórek z jednym polem wyboru?**
-   - Choć nie można bezpośrednio połączyć wielu komórek, można użyć języka VBA lub skryptów w celu uzyskania podobnej funkcjonalności.
-3. **Co zrobić, jeśli moje pole wyboru nie pojawia się w programie Excel?**
-   - Sprawdź, czy indeks arkusza kalkulacyjnego jest poprawny i czy wymiary umożliwiają widoczność w widocznym zakresie arkusza kalkulacyjnego.
-4. **Czy istnieje limit liczby pól wyboru, które mogę dodać?**
-   - Nie ma wyraźnych ograniczeń, ale wydajność może się pogorszyć w przypadku nadmiernej kontroli; zarządzaj zasobami rozważnie.
-5. **Czy Aspose.Cells dla .NET może działać w trybie offline?**
-   - Tak, po zainstalowaniu i uzyskaniu licencji możesz korzystać z programu bez połączenia z Internetem.
+
+**Jak zainstalować Aspose.Cells dla projektu .NET Core?**  
+Użyj `.NET CLI` rozkaz: `dotnet add package Aspose.Cells`.
+
+**Czy mogę powiązać wiele komórek z jednym polem wyboru?**  
+Choć nie można bezpośrednio połączyć wielu komórek, można użyć języka VBA lub skryptów w celu uzyskania podobnej funkcjonalności.
+
+**Co zrobić, jeśli moje pole wyboru nie pojawia się w programie Excel?**  
+Sprawdź, czy indeks arkusza kalkulacyjnego jest poprawny i czy wymiary umożliwiają widoczność w widocznym zakresie arkusza kalkulacyjnego.
+
+**Czy istnieje limit liczby pól wyboru, które mogę dodać?**  
+Nie ma wyraźnych ograniczeń, ale wydajność może się pogorszyć w przypadku nadmiernej kontroli; zarządzaj zasobami rozważnie.
+
+**Czy Aspose.Cells dla .NET może działać w trybie offline?**  
+Tak, po zainstalowaniu i uzyskaniu licencji możesz korzystać z programu bez połączenia z Internetem.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/)

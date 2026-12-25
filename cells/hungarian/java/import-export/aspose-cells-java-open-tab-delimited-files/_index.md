@@ -109,16 +109,21 @@ Ezzel az oktatóanyaggal megtanultad, hogyan aknázhatod ki a benne rejlő erőt
 következő lépések közé tartozik az Aspose.Cells fejlettebb funkcióinak feltárása, vagy más eszközökkel való integrálása átfogó adatmegoldások érdekében.
 
 ## GYIK szekció
-1. **Használhatom az Aspose.Cells-t licenc nélkül?**
-   - Igen, de korlátozásokkal. Fontolja meg ideiglenes licenc igénylését a teljes hozzáférés érdekében.
-2. **Az Aspose.Cells támogatja az összes Excel formátumot?**
-   - Helyes konfigurálás esetén támogatja a legnépszerűbb formátumokat, például az XLSX-et és a CSV-t.
-3. **Hogyan kezeljem a fájlok betöltése közben fellépő hibákat?**
-   - Használjon try-catch blokkokat a kivételek kezelésére, például `FileNotFoundException`.
-4. **Használható az Aspose.Cells felhőalapú környezetben?**
-   - Igen, integrálható különféle környezetekbe, beleértve az AWS-t vagy az Azure-t.
-5. **Mi a legjobb módja annak, hogy többet megtudjak az Aspose.Cells funkcióiról?**
-   - Fedezze fel a [hivatalos dokumentáció](https://reference.aspose.com/cells/java/) átfogó útmutatókért és példákért.
+
+**Használhatom az Aspose.Cells-t licenc nélkül?**  
+Igen, de korlátozásokkal. Fontolja meg ideiglenes licenc igénylését a teljes hozzáférés érdekében.
+
+**Az Aspose.Cells támogatja az összes Excel formátumot?**  
+Helyes konfigurálás esetén támogatja a legnépszerűbb formátumokat, például az XLSX-et és a CSV-t.
+
+**Hogyan kezeljem a fájlok betöltése közben fellépő hibákat?**  
+Használjon try-catch blokkokat a kivételek kezelésére, például `FileNotFoundException`.
+
+**Használható az Aspose.Cells felhőalapú környezetben?**  
+Igen, integrálható különféle környezetekbe, beleértve az AWS-t vagy az Azure-t.
+
+**Mi a legjobb módja annak, hogy többet megtudjak az Aspose.Cells funkcióiról?**  
+Fedezze fel a [hivatalos dokumentáció](https://reference.aspose.com/cells/java/) átfogó útmutatókért és példákért.
 
 ## Erőforrás
 - **Dokumentáció:** Átfogó útmutatók elérhetők a következő címen: [Aspose Cells Java dokumentáció](https://reference.aspose.com/cells/java/).

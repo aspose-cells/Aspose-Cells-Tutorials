@@ -176,16 +176,20 @@ We encourage you to try implementing this solution in your projects. For any iss
 
 ## FAQ Section
 
-1. **What is a custom stream provider?**
-   - A component managing file streams during data export processes, allowing customization of paths and lifecycle management.
-2. **How do I set up Aspose.Cells for .NET?**
-   - Install via NuGet Package Manager or .NET CLI, then configure your project with the necessary license.
-3. **Can I use Aspose.Cells to export formats other than HTML?**
-   - Yes, it supports multiple formats like PDF and CSV.
-4. **What are some common issues when using custom stream providers?**
-   - Errors such as `DirectoryNotFoundException` or file access exceptions can occur if paths aren't correctly set up.
-5. **Where can I find further resources on Aspose.Cells .NET?**
-   - Check the [official documentation](https://reference.aspose.com/cells/net/) and support forums for comprehensive guides and community assistance.
+**What is a custom stream provider?**  
+A component managing file streams during data export processes, allowing customization of paths and lifecycle management.
+
+**How do I set up Aspose.Cells for .NET?**  
+Install via NuGet Package Manager or .NET CLI, then configure your project with the necessary license.
+
+**Can I use Aspose.Cells to export formats other than HTML?**  
+Yes, it supports multiple formats like PDF and CSV.
+
+**What are some common issues when using custom stream providers?**  
+Errors such as `DirectoryNotFoundException` or file access exceptions can occur if paths aren't correctly set up.
+
+**Where can I find further resources on Aspose.Cells .NET?**  
+Check the [official documentation](https://reference.aspose.com/cells/net/) and support forums for comprehensive guides and community assistance.
 
 ## Resources
 

@@ -142,16 +142,21 @@ Vous avez maintenant appris à charger, accéder et analyser des graphiques Exce
 Explorez davantage en intégrant Aspose.Cells à d'autres systèmes ou en explorant ses nombreuses fonctionnalités. Expérimentez différents types de graphiques et d'ensembles de données pour découvrir les informations que vous pouvez obtenir !
 
 ## Section FAQ
-1. **Puis-je utiliser Aspose.Cells sans licence ?**
-   - Oui, mais il fonctionne en mode évaluation avec certaines limitations.
-2. **Comment gérer des fichiers Excel volumineux ?**
-   - Utilisez des modèles d’accès aux données efficaces et envisagez des optimisations de l’utilisation de la mémoire.
-3. **Aspose.Cells est-il compatible avec toutes les versions de .NET ?**
-   - Il prend en charge plusieurs frameworks .NET ; vérifiez la compatibilité sur le site officiel.
-4. **Puis-je manipuler les styles de graphique à l’aide d’Aspose.Cells ?**
-   - Oui, vous pouvez personnaliser considérablement les styles de graphiques via les méthodes API.
-5. **Où puis-je trouver plus d'exemples et de documentation ?**
-   - Visite [Documentation d'Aspose](https://reference.aspose.com/cells/net/) pour des guides détaillés et des exemples de code.
+
+**Puis-je utiliser Aspose.Cells sans licence ?**  
+Oui, mais il fonctionne en mode évaluation avec certaines limitations.
+
+**Comment gérer des fichiers Excel volumineux ?**  
+Utilisez des modèles d’accès aux données efficaces et envisagez des optimisations de l’utilisation de la mémoire.
+
+**Aspose.Cells est-il compatible avec toutes les versions de .NET ?**  
+Il prend en charge plusieurs frameworks .NET ; vérifiez la compatibilité sur le site officiel.
+
+**Puis-je manipuler les styles de graphique à l’aide d’Aspose.Cells ?**  
+Oui, vous pouvez personnaliser considérablement les styles de graphiques via les méthodes API.
+
+**Où puis-je trouver plus d'exemples et de documentation ?**  
+Visite [Documentation d'Aspose](https://reference.aspose.com/cells/net/) pour des guides détaillés et des exemples de code.
 
 ## Ressources
 - **Documentation**: [Référence Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

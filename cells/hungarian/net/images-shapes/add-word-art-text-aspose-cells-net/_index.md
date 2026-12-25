@@ -119,16 +119,21 @@ Most már elsajátítottad, hogyan adhatsz hozzá Word Art szöveget beépített
 Készen állsz Excel-dokumentumaid fejlesztésére? Merülj el a [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/) a fejlettebb funkciókért!
 
 ## GYIK szekció
-1. **Testreszabhatom a Word Art stílusokat tovább?**
-   - Míg a beépített stílusok gyors kezdést kínálnak, az Aspose.Cells részletes testreszabást tesz lehetővé, ha szükséges.
-2. **Van-e korlátozás a Word Art elemek számára laponként?**
-   - Nincs szigorú korlát, de a teljesítmény túlzott használattal romolhat.
-3. **Hogyan frissíthetem az Aspose.Cells könyvtáramat?**
-   - Használjon NuGet-parancsokat, vagy töltse le a legújabb verziót innen: [Az Aspose kiadási oldala](https://releases.aspose.com/cells/net/).
-4. **Használható a Word Art az Excel Online-ban?**
-   - Igen, feltéve, hogy kompatibilis formátumban, például .xlsx-ben mented el.
-5. **Mi történik, ha nincs Aspose.Cells licencem?**
-   - A könyvtár továbbra is működni fog, de korlátozásokkal, például vízjelekkel és bizonyos funkciókra vonatkozó korlátozásokkal.
+
+**Testreszabhatom a Word Art stílusokat tovább?**  
+Míg a beépített stílusok gyors kezdést kínálnak, az Aspose.Cells részletes testreszabást tesz lehetővé, ha szükséges.
+
+**Van-e korlátozás a Word Art elemek számára laponként?**  
+Nincs szigorú korlát, de a teljesítmény túlzott használattal romolhat.
+
+**Hogyan frissíthetem az Aspose.Cells könyvtáramat?**  
+Használjon NuGet-parancsokat, vagy töltse le a legújabb verziót innen: [Az Aspose kiadási oldala](https://releases.aspose.com/cells/net/).
+
+**Használható a Word Art az Excel Online-ban?**  
+Igen, feltéve, hogy kompatibilis formátumban, például .xlsx-ben mented el.
+
+**Mi történik, ha nincs Aspose.Cells licencem?**  
+A könyvtár továbbra is működni fog, de korlátozásokkal, például vízjelekkel és bizonyos funkciókra vonatkozó korlátozásokkal.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

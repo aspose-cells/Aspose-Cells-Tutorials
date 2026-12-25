@@ -138,20 +138,20 @@ wb.Save(outputDir + "outputApplySharedFormula.xlsx");
 
 ## 常见问题解答部分
 
-1. **与其他 Excel 库相比，使用 Aspose.Cells 有什么优势？**
-   - Aspose.Cells 为以编程方式管理 Excel 文件提供了全面的功能和高性能。
+**与其他 Excel 库相比，使用 Aspose.Cells 有什么优势？**  
+Aspose.Cells 为以编程方式管理 Excel 文件提供了全面的功能和高性能。
 
-2. **我可以将共享公式应用于不连续的单元格吗？**
-   - 共享公式最适合连续的单元格范围；但是，也可以使用命名范围等替代方法。
+**我可以将共享公式应用于不连续的单元格吗？**  
+共享公式最适合连续的单元格范围；但是，也可以使用命名范围等替代方法。
 
-3. **如何在 Aspose.Cells 中更新共享公式？**
-   - 使用 `SetSharedFormula` 使用更新的参数的方法来修改现有的共享公式。
+**如何在 Aspose.Cells 中更新共享公式？**  
+使用 `SetSharedFormula` 使用更新的参数的方法来修改现有的共享公式。
 
-4. **处理大型 Excel 文件时是否可以限制内存使用量？**
-   - 是的，通过有效的资源管理和设置属性，例如 `MaxRowsOfSharedFormula`。
+**处理大型 Excel 文件时是否可以限制内存使用量？**  
+是的，通过有效的资源管理和设置属性，例如 `MaxRowsOfSharedFormula`。
 
-5. **在哪里可以找到有关 Aspose.Cells 方法的更详细文档？**
-   - 访问 [官方文档](https://reference.aspose.com/cells/net/) 以获得深入的指南和示例。
+**在哪里可以找到有关 Aspose.Cells 方法的更详细文档？**  
+访问 [官方文档](https://reference.aspose.com/cells/net/) 以获得深入的指南和示例。
 
 ## 资源
 - 文档： [Aspose.Cells .NET参考](https://reference.aspose.com/cells/net/)

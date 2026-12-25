@@ -129,20 +129,20 @@ Maintenant que vous savez trouver efficacement des cellules contenant des nombre
 
 ## Section FAQ
 
-1. **À quoi sert Aspose.Cells pour .NET ?**
-   - Il s'agit d'une bibliothèque permettant de gérer des fichiers Excel, notamment de créer, de modifier et d'extraire des données par programmation.
+**À quoi sert Aspose.Cells pour .NET ?**  
+Il s'agit d'une bibliothèque permettant de gérer des fichiers Excel, notamment de créer, de modifier et d'extraire des données par programmation.
 
-2. **Comment installer Aspose.Cells dans mon projet .NET ?**
-   - Utilisez les commandes .NET CLI ou Package Manager Console fournies ci-dessus pour l’ajouter en tant que dépendance.
+**Comment installer Aspose.Cells dans mon projet .NET ?**  
+Utilisez les commandes .NET CLI ou Package Manager Console fournies ci-dessus pour l’ajouter en tant que dépendance.
 
-3. **Puis-je rechercher des cellules à l’aide de chaînes partielles ?**
-   - Oui, en définissant `opts.LookAtType` à `LookAtType.Contains`.
+**Puis-je rechercher des cellules à l’aide de chaînes partielles ?**  
+Oui, en définissant `opts.LookAtType` à `LookAtType.Contains`.
 
-4. **Que dois-je faire si ma recherche ne donne aucun résultat ?**
-   - Vérifiez le type de données et les valeurs que vous recherchez ; assurez-vous qu'ils existent dans votre ensemble de données.
+**Que dois-je faire si ma recherche ne donne aucun résultat ?**  
+Vérifiez le type de données et les valeurs que vous recherchez ; assurez-vous qu'ils existent dans votre ensemble de données.
 
-5. **Aspose.Cells est-il uniquement destiné aux applications .NET ?**
-   - Bien que ce didacticiel se concentre sur .NET, Aspose fournit également des bibliothèques pour d’autres plates-formes comme Java et Python.
+**Aspose.Cells est-il uniquement destiné aux applications .NET ?**  
+Bien que ce didacticiel se concentre sur .NET, Aspose fournit également des bibliothèques pour d’autres plates-formes comme Java et Python.
 
 ## Ressources
 - [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/)

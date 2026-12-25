@@ -141,16 +141,20 @@ Möchten Sie Ihre Fähigkeiten zur Arbeitsmappenbearbeitung verbessern? Experime
 
 ## FAQ-Bereich
 
-1. **Wie installiere ich Aspose.Cells für Java in meinem Projekt?**
-   - Verwenden Sie Maven- oder Gradle-Abhängigkeiten, wie zuvor gezeigt.
-2. **Kann ich mehrere Zeilen/Spalten gleichzeitig automatisch anpassen?**
-   - Ja, durchlaufen Sie die Zeilen- und Spaltenindizes, um `autoFitRow` Und `autoFitColumn`.
-3. **Was passiert, wenn beim Speichern einer Arbeitsmappe ein Fehler auftritt?**
-   - Stellen Sie sicher, dass Sie über Schreibberechtigungen für das Ausgabeverzeichnis verfügen.
-4. **Ist die Nutzung von Aspose.Cells Java kostenlos?**
-   - Eine Testversion ist verfügbar. Kaufen Sie eine temporäre Lizenz oder erwerben Sie sie für den vollständigen Zugriff.
-5. **Wie verarbeitet Aspose.Cells große Excel-Dateien effizient?**
-   - Es bietet optimierte Methoden und Speicherverwaltungstechniken.
+**Wie installiere ich Aspose.Cells für Java in meinem Projekt?**  
+Verwenden Sie Maven- oder Gradle-Abhängigkeiten, wie zuvor gezeigt.
+
+**Kann ich mehrere Zeilen/Spalten gleichzeitig automatisch anpassen?**  
+Ja, durchlaufen Sie die Zeilen- und Spaltenindizes, um `autoFitRow` Und `autoFitColumn`.
+
+**Was passiert, wenn beim Speichern einer Arbeitsmappe ein Fehler auftritt?**  
+Stellen Sie sicher, dass Sie über Schreibberechtigungen für das Ausgabeverzeichnis verfügen.
+
+**Ist die Nutzung von Aspose.Cells Java kostenlos?**  
+Eine Testversion ist verfügbar. Kaufen Sie eine temporäre Lizenz oder erwerben Sie sie für den vollständigen Zugriff.
+
+**Wie verarbeitet Aspose.Cells große Excel-Dateien effizient?**  
+Es bietet optimierte Methoden und Speicherverwaltungstechniken.
 
 ## Ressourcen
 

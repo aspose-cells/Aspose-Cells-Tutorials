@@ -136,20 +136,20 @@ Ontdek meer geavanceerde functionaliteiten in de [Aspose.Cells-documentatie](htt
 
 ## FAQ-sectie
 
-1. **Wat is een werkmap in Aspose.Cells?**
-   - A `Workbook` vertegenwoordigt een Excel-bestand dat meerdere werkbladen en gegevensinvoer kan bevatten.
-   
-2. **Hoe voeg ik meer hyperlinks toe aan een werkblad?**
-   - Gebruik de `Hyperlinks.Add()` methode met verschillende celverwijzingen en URL's.
+**Wat is een werkmap in Aspose.Cells?**  
+A `Workbook` vertegenwoordigt een Excel-bestand dat meerdere werkbladen en gegevensinvoer kan bevatten.
 
-3. **Kan ik bestaande werkmappen wijzigen in plaats van nieuwe te maken?**
-   - Ja, laad een bestaande werkmap met behulp van `new Workbook("existingFile.xlsx")`.
+**Hoe voeg ik meer hyperlinks toe aan een werkblad?**  
+Gebruik de `Hyperlinks.Add()` methode met verschillende celverwijzingen en URL's.
 
-4. **Zijn er beperkingen aan de lengte van hyperlinktekst in Aspose.Cells?**
-   - Over het algemeen is er geen vaste limiet, maar het is een goed idee om teksten beknopt te houden.
+**Kan ik bestaande werkmappen wijzigen in plaats van nieuwe te maken?**  
+Ja, laad een bestaande werkmap met behulp van `new Workbook("existingFile.xlsx")`.
 
-5. **Wat zijn enkele veelvoorkomende problemen bij het opslaan van een werkmap?**
-   - Zorg ervoor dat alle gegevensmanipulaties zijn voltooid en dat de uitvoermap correct is opgegeven.
+**Zijn er beperkingen aan de lengte van hyperlinktekst in Aspose.Cells?**  
+Over het algemeen is er geen vaste limiet, maar het is een goed idee om teksten beknopt te houden.
+
+**Wat zijn enkele veelvoorkomende problemen bij het opslaan van een werkmap?**  
+Zorg ervoor dat alle gegevensmanipulaties zijn voltooid en dat de uitvoermap correct is opgegeven.
 
 ## Bronnen
 

@@ -122,16 +122,22 @@ Nauczyłeś się, jak ładować skoroszyty programu Excel, uzyskiwać dostęp do
 - Eksperymentuj z różnymi regułami walidacji, aby zrozumieć ich wpływ na integralność danych.
 **Wezwanie do działania:** Wypróbuj te rozwiązania w swoich projektach, aby usprawnić zadania w programie Excel!
 ## Sekcja FAQ
-1. **Czym jest Aspose.Cells dla Java?**
-   - Jest to biblioteka umożliwiająca aplikacjom Java programowe odczytywanie, zapisywanie i manipulowanie plikami Excela.
-2. **Czy mogę używać Aspose.Cells z dużymi skoroszytami?**
-   - Tak, ale należy wziąć pod uwagę optymalizację wydajności, np. ładowanie tylko niezbędnych arkuszy i efektywne zarządzanie pamięcią.
-3. **Jak zastosować wiele walidacji do pojedynczego obszaru komórek?**
-   - Uzyskaj dostęp do różnych obiektów walidacyjnych w arkuszu kalkulacyjnym `Validations` kolekcję i konfigurować je według potrzeb.
-4. **Jakie typy plików Excel są obsługiwane przez Aspose.Cells dla Java?**
-   - Obsługuje różne formaty, w tym XLSX, XLSM, CSV i inne.
-5. **Czy istnieje sposób na zautomatyzowanie aktualizacji walidacji w wielu skoroszytach?**
-   - Tak, zapisz te operacje w logice swojej aplikacji, aby zastosować je masowo.
+
+**Czym jest Aspose.Cells dla Java?**  
+Jest to biblioteka umożliwiająca aplikacjom Java programowe odczytywanie, zapisywanie i manipulowanie plikami Excela.
+
+**Czy mogę używać Aspose.Cells z dużymi skoroszytami?**  
+Tak, ale należy wziąć pod uwagę optymalizację wydajności, np. ładowanie tylko niezbędnych arkuszy i efektywne zarządzanie pamięcią.
+
+**Jak zastosować wiele walidacji do pojedynczego obszaru komórek?**  
+Uzyskaj dostęp do różnych obiektów walidacyjnych w arkuszu kalkulacyjnym `Validations` kolekcję i konfigurować je według potrzeb.
+
+**Jakie typy plików Excel są obsługiwane przez Aspose.Cells dla Java?**  
+Obsługuje różne formaty, w tym XLSX, XLSM, CSV i inne.
+
+**Czy istnieje sposób na zautomatyzowanie aktualizacji walidacji w wielu skoroszytach?**  
+Tak, zapisz te operacje w logice swojej aplikacji, aby zastosować je masowo.
+
 ## Zasoby
 - **Dokumentacja:** [Dokumentacja Aspose.Cells dla Java](https://reference.aspose.com/cells/java/)
 - **Pobierz bibliotekę:** [Pobieranie Aspose.Cells](https://releases.aspose.com/cells/java/)

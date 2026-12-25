@@ -170,20 +170,20 @@ Eksperymentuj z dodatkowymi funkcjami Aspose.Cells, aby tworzyć solidne aplikac
 
 ## Sekcja FAQ
 
-1. **Jakie są korzyści ze stosowania Aspose.Cells dla Java?**
-   - Automatyzuje zadania programu Excel, zwiększa produktywność poprzez redukcję pracy ręcznej i płynnie integruje się z aplikacjami Java.
+**Jakie są korzyści ze stosowania Aspose.Cells dla Java?**  
+Automatyzuje zadania programu Excel, zwiększa produktywność poprzez redukcję pracy ręcznej i płynnie integruje się z aplikacjami Java.
 
-2. **Czy mogę używać Aspose.Cells bez licencji?**
-   - Tak, możesz zacząć od bezpłatnego okresu próbnego, aby poznać jego funkcje, zanim zakupisz pełną licencję.
+**Czy mogę używać Aspose.Cells bez licencji?**  
+Tak, możesz zacząć od bezpłatnego okresu próbnego, aby poznać jego funkcje, zanim zakupisz pełną licencję.
 
-3. **Jak obsługiwać duże zbiory danych w Aspose.Cells?**
-   - Użyj interfejsów API przesyłania strumieniowego w celu wydajnego przetwarzania i zarządzania pamięcią.
+**Jak obsługiwać duże zbiory danych w Aspose.Cells?**  
+Użyj interfejsów API przesyłania strumieniowego w celu wydajnego przetwarzania i zarządzania pamięcią.
 
-4. **Czy można manipulować plikami Excela przechowywanymi w chmurze?**
-   - Tak, zintegruj rozwiązania do przechowywania danych w chmurze z Aspose.Cells, korzystając z ich interfejsu API, aby umożliwić bezproblemową obsługę plików.
+**Czy można manipulować plikami Excela przechowywanymi w chmurze?**  
+Tak, zintegruj rozwiązania do przechowywania danych w chmurze z Aspose.Cells, korzystając z ich interfejsu API, aby umożliwić bezproblemową obsługę plików.
 
-5. **Jakie formaty plików obsługuje Aspose.Cells?**
-   - Obsługuje szeroką gamę formatów Excel, m.in. XLS, XLSX i CSV.
+**Jakie formaty plików obsługuje Aspose.Cells?**  
+Obsługuje szeroką gamę formatów Excel, m.in. XLS, XLSX i CSV.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/java/)

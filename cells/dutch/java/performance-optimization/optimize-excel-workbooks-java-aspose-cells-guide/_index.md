@@ -185,10 +185,13 @@ Door deze handleiding te volgen, hebt u geleerd hoe u Excel-werkmappen efficiën
 Klaar om aan de slag te gaan? Implementeer deze oplossing in uw volgende project en ervaar de kracht van geoptimaliseerde Excel-verwerking!
 
 ## FAQ-sectie
-1. **Wat is Aspose.Cells voor Java?**
-   - Een krachtige bibliotheek voor het programmatisch beheren van Excel-bestanden, met uitgebreide functies voor het maken, wijzigen en opslaan van werkmappen.
-2. **Hoe verbetert LightCellsDataProvider de prestaties?**
-   - Het biedt een geheugenefficiënte manier om grote datasets te verwerken door gegevens te streamen in plaats van alles in één keer in het geheugen te laden.
-3. **Kan ik Aspose.Cells gratis gebruiken?**
-   - Ja, u kunt een tijdelijke licentie downloaden voor evaluatiedoeleinden of een volledige licentie kopen voor commercieel gebruik.
+
+**Wat is Aspose.Cells voor Java?**  
+Een krachtige bibliotheek voor het programmatisch beheren van Excel-bestanden, met uitgebreide functies voor het maken, wijzigen en opslaan van werkmappen.
+
+**Hoe verbetert LightCellsDataProvider de prestaties?**  
+Het biedt een geheugenefficiënte manier om grote datasets te verwerken door gegevens te streamen in plaats van alles in één keer in het geheugen te laden.
+
+**Kan ik Aspose.Cells gratis gebruiken?**  
+Ja, u kunt een tijdelijke licentie downloaden voor evaluatiedoeleinden of een volledige licentie kopen voor commercieel gebruik.
 4. **Wat zijn de belangrijkste voordelen

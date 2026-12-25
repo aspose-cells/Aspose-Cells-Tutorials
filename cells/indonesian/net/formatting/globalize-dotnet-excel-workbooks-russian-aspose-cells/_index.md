@@ -184,17 +184,18 @@ Dalam tutorial ini, Anda telah mempelajari cara menerapkan pengaturan globalisas
 Siap untuk menerapkannya? Cobalah solusi ini di proyek Anda berikutnya dan lihat bagaimana solusi ini mengubah interaksi pengguna!
 
 ## GYIK szekció
-1. **Bagaimana cara menerapkan pengaturan globalisasi ke bahasa lain selain bahasa Rusia?**
-   Buat kelas baru yang mirip dengan `RussianGlobalization` untuk bahasa lain, mengganti metode yang diperlukan dengan terjemahan.
 
-2. **Dapatkah saya menyesuaikan pesan kesalahan di luar apa yang ditampilkan dalam tutorial ini?**
-   Ya, perluas pernyataan switch dalam `GetErrorValueString` untuk menangani kesalahan Excel tambahan sesuai kebutuhan.
+**Bagaimana cara menerapkan pengaturan globalisasi ke bahasa lain selain bahasa Rusia?**  
+Buat kelas baru yang mirip dengan `RussianGlobalization` untuk bahasa lain, mengganti metode yang diperlukan dengan terjemahan.
 
-3. **Apa yang harus saya lakukan jika buku kerja tidak tersimpan dengan benar setelah menerapkan pengaturan?**
-   Pastikan semua jalur ditentukan dengan benar dan periksa setiap pengecualian yang muncul selama operasi penyimpanan.
+**Dapatkah saya menyesuaikan pesan kesalahan di luar apa yang ditampilkan dalam tutorial ini?**  
+Ya, perluas pernyataan switch dalam `GetErrorValueString` untuk menangani kesalahan Excel tambahan sesuai kebutuhan.
 
-4. **Bagaimana saya dapat menguji perubahan ini tanpa memengaruhi data langsung?**
-   Gunakan salinan buku kerja Anda atau bekerja dalam lingkungan pengembangan untuk memvalidasi perubahan sebelum penerapan.
+**Apa yang harus saya lakukan jika buku kerja tidak tersimpan dengan benar setelah menerapkan pengaturan?**  
+Pastikan semua jalur ditentukan dengan benar dan periksa setiap pengecualian yang muncul selama operasi penyimpanan.
 
-5. **Di mana saya bisa mendapatkan dukungan jika saya mengalami masalah dengan Aspose.Cells?**
-   Látogassa meg a [Aspose fórum](https://forum.aspose.com/c/cells/9) untuk dukungan komunitas dan profesional terhadap tantangan umum.
+**Bagaimana saya dapat menguji perubahan ini tanpa memengaruhi data langsung?**  
+Gunakan salinan buku kerja Anda atau bekerja dalam lingkungan pengembangan untuk memvalidasi perubahan sebelum penerapan.
+
+**Di mana saya bisa mendapatkan dukungan jika saya mengalami masalah dengan Aspose.Cells?**  
+Látogassa meg a [Aspose fórum](https://forum.aspose.com/c/cells/9) untuk dukungan komunitas dan profesional terhadap tantangan umum.

@@ -135,16 +135,21 @@ Félicitations ! Vous maîtrisez parfaitement la configuration d'un classeur As
 Prêt à améliorer vos compétences en gestion d'Excel ? Essayez d'appliquer ces techniques à vos projets dès aujourd'hui !
 
 ## Section FAQ
-1. **Qu'est-ce qu'un marqueur intelligent ?**
-   - Les marqueurs intelligents sont des espaces réservés dans un fichier Excel qui peuvent être remplacés dynamiquement par des données réelles pendant le traitement.
-2. **Comment gérer de grands ensembles de données avec Aspose.Cells ?**
-   - Traitez les données en blocs plus petits et utilisez des pratiques de gestion de la mémoire efficaces.
-3. **Puis-je utiliser Aspose.Cells pour des projets commerciaux ?**
-   - Oui, mais vous devrez acheter une licence pour les environnements de production.
-4. **Que se passe-t-il si le classeur ne parvient pas à être enregistré ?**
-   - Assurez-vous que votre chemin de sortie est valide et vérifiez les autorisations de fichier.
-5. **Existe-t-il un support pour d’autres formats de fichiers en plus d’Excel ?**
-   - Aspose.Cells prend en charge divers formats de feuille de calcul, notamment XLSX, XLSB, CSV, etc.
+
+**Qu'est-ce qu'un marqueur intelligent ?**  
+Les marqueurs intelligents sont des espaces réservés dans un fichier Excel qui peuvent être remplacés dynamiquement par des données réelles pendant le traitement.
+
+**Comment gérer de grands ensembles de données avec Aspose.Cells ?**  
+Traitez les données en blocs plus petits et utilisez des pratiques de gestion de la mémoire efficaces.
+
+**Puis-je utiliser Aspose.Cells pour des projets commerciaux ?**  
+Oui, mais vous devrez acheter une licence pour les environnements de production.
+
+**Que se passe-t-il si le classeur ne parvient pas à être enregistré ?**  
+Assurez-vous que votre chemin de sortie est valide et vérifiez les autorisations de fichier.
+
+**Existe-t-il un support pour d’autres formats de fichiers en plus d’Excel ?**  
+Aspose.Cells prend en charge divers formats de feuille de calcul, notamment XLSX, XLSB, CSV, etc.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/cells/java/)

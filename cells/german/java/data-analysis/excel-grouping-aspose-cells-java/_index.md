@@ -154,16 +154,21 @@ In diesem Tutorial haben wir die Schritte zum Gruppieren und Ausblenden von Zeil
 **Nächste Schritte:** Experimentieren Sie mit verschiedenen Gruppierungen oder integrieren Sie diese Funktionen in Ihre vorhandenen Java-Anwendungen.
 
 ## FAQ-Bereich
-1. **Was ist der Zweck der Gruppierung von Zeilen/Spalten?**
-   - Durch die Gruppierung werden Daten für eine bessere Lesbarkeit und Analyse organisiert.
-2. **Kann ich die Gruppierung von Zeilen aufheben, nachdem sie gruppiert wurden?**
-   - Ja, Sie können `cells.ungroupRows()` oder `cells.ungroupColumns()` um die Gruppierung umzukehren.
-3. **Was passiert, wenn ich versuche, nicht benachbarte Zeilen/Spalten zu gruppieren?**
-   - Die Gruppierung gilt nur für zusammenhängende Bereiche. Der Versuch, nicht benachbarte Bereiche zu gruppieren, führt zu einem Fehler.
-4. **Wie kann ich sicherstellen, dass meine Lizenz für Aspose.Cells korrekt eingerichtet ist?**
-   - Befolgen Sie die Anweisungen auf der Aspose-Website, um Ihre Lizenzdatei korrekt herunterzuladen und anzuwenden.
-5. **Ist es möglich, Zeilen/Spalten über mehrere Arbeitsblätter hinweg zu gruppieren?**
-   - Sie können zwar über mehrere Blätter iterieren, die Gruppierung erfolgt jedoch pro Arbeitsblattinstanz.
+
+**Was ist der Zweck der Gruppierung von Zeilen/Spalten?**  
+Durch die Gruppierung werden Daten für eine bessere Lesbarkeit und Analyse organisiert.
+
+**Kann ich die Gruppierung von Zeilen aufheben, nachdem sie gruppiert wurden?**  
+Ja, Sie können `cells.ungroupRows()` oder `cells.ungroupColumns()` um die Gruppierung umzukehren.
+
+**Was passiert, wenn ich versuche, nicht benachbarte Zeilen/Spalten zu gruppieren?**  
+Die Gruppierung gilt nur für zusammenhängende Bereiche. Der Versuch, nicht benachbarte Bereiche zu gruppieren, führt zu einem Fehler.
+
+**Wie kann ich sicherstellen, dass meine Lizenz für Aspose.Cells korrekt eingerichtet ist?**  
+Befolgen Sie die Anweisungen auf der Aspose-Website, um Ihre Lizenzdatei korrekt herunterzuladen und anzuwenden.
+
+**Ist es möglich, Zeilen/Spalten über mehrere Arbeitsblätter hinweg zu gruppieren?**  
+Sie können zwar über mehrere Blätter iterieren, die Gruppierung erfolgt jedoch pro Arbeitsblattinstanz.
 
 ## Ressourcen
 - [Aspose.Cells Java-Dokumentation](https://reference.aspose.com/cells/java/)

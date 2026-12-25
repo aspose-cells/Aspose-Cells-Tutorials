@@ -146,16 +146,21 @@ using (FileStream fstream = new FileStream(SourceDir + "/book1.xls", FileMode.Op
 现在，您已经掌握了使用 Aspose.Cells for .NET 控制 Excel 中滚动条可见性的技巧。这些技巧可以增强 Excel 文件的可用性，同时优化文件操作期间的资源管理。尝试将这些功能集成到您的项目中，或探索 Aspose.Cells 提供的更多功能。您可以尝试并调整此处提供的代码片段以满足您的需求！
 
 ## 常见问题解答部分
-1. **如何获得 Aspose.Cells 的许可证？**
-   - 访问 [Aspose的购买页面](https://purchase.aspose.com/buy) 了解获取许可证的选项。
-2. **我可以隐藏 Excel 文件中的滚动条而不保存它们吗？**
-   - 是的，但是除非保存到磁盘，否则更改不会持久。
-3. **与其他库相比，使用 Aspose.Cells 有哪些好处？**
-   - 它提供全面的功能并且不需要安装 Microsoft Office。
-4. **是否可以使用 Aspose.Cells 自动处理 Excel 文件？**
-   - 当然！其强大的 API 支持各种任务的自动化。
-5. **处理大文件时如何有效地管理资源？**
-   - 使用 `using` 流的语句，并在操作完成后立即关闭它们。
+
+**如何获得 Aspose.Cells 的许可证？**  
+访问 [Aspose的购买页面](https://purchase.aspose.com/buy) 了解获取许可证的选项。
+
+**我可以隐藏 Excel 文件中的滚动条而不保存它们吗？**  
+是的，但是除非保存到磁盘，否则更改不会持久。
+
+**与其他库相比，使用 Aspose.Cells 有哪些好处？**  
+它提供全面的功能并且不需要安装 Microsoft Office。
+
+**是否可以使用 Aspose.Cells 自动处理 Excel 文件？**  
+当然！其强大的 API 支持各种任务的自动化。
+
+**处理大文件时如何有效地管理资源？**  
+使用 `using` 流的语句，并在操作完成后立即关闭它们。
 
 ## 资源
 - [Aspose.Cells文档](https://reference.aspose.com/cells/net/)

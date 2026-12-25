@@ -134,16 +134,21 @@ In diesem Tutorial haben wir untersucht, wie Sie Aspose.Cells für Java nutzen k
 **Nächste Schritte**: Experimentieren Sie mit anderen Funktionen von Aspose.Cells, wie z. B. Diagrammmanipulation oder Datenvalidierung, um Ihr Verständnis zu vertiefen.
 
 ## FAQ-Bereich
-1. **Wie kann ich große Excel-Dateien effizient verarbeiten?**
-   - Nutzen Sie die von Aspose.Cells bereitgestellten Streaming- und Speicherverwaltungstechniken.
-2. **Kann ich Aspose.Cells für Java in einer Webanwendung verwenden?**
-   - Ja, es lässt sich nahtlos in die meisten serverseitigen Technologien integrieren.
-3. **In welchen Formaten kann ich eine Aspose.Cells-Arbeitsmappe speichern?**
-   - Zu den Formaten gehören PDF, XLSX, CSV und mehr.
-4. **Wie gehe ich mit Formeln um, die von externen Datenquellen abhängen?**
-   - Stellen Sie sicher, dass auf externe Referenzen zugegriffen werden kann, oder stellen Sie Dummy-Werte zum Testen bereit.
-5. **Gibt es eine kostenlose Version von Aspose.Cells Java?**
-   - Eine Testversion mit eingeschränkter Funktionalität ist verfügbar. Kaufoptionen bieten vollen Zugriff.
+
+**Wie kann ich große Excel-Dateien effizient verarbeiten?**  
+Nutzen Sie die von Aspose.Cells bereitgestellten Streaming- und Speicherverwaltungstechniken.
+
+**Kann ich Aspose.Cells für Java in einer Webanwendung verwenden?**  
+Ja, es lässt sich nahtlos in die meisten serverseitigen Technologien integrieren.
+
+**In welchen Formaten kann ich eine Aspose.Cells-Arbeitsmappe speichern?**  
+Zu den Formaten gehören PDF, XLSX, CSV und mehr.
+
+**Wie gehe ich mit Formeln um, die von externen Datenquellen abhängen?**  
+Stellen Sie sicher, dass auf externe Referenzen zugegriffen werden kann, oder stellen Sie Dummy-Werte zum Testen bereit.
+
+**Gibt es eine kostenlose Version von Aspose.Cells Java?**  
+Eine Testversion mit eingeschränkter Funktionalität ist verfügbar. Kaufoptionen bieten vollen Zugriff.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose Cells Dokumentation](https://reference.aspose.com/cells/java/)

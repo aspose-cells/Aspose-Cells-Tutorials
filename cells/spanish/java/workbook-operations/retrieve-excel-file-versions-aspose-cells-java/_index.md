@@ -212,9 +212,11 @@ En este tutorial, exploramos cómo aprovechar Aspose.Cells para Java para recupe
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo manejo los errores al recuperar versiones de archivos de Excel?**
-   - Asegúrese de que haya un manejo adecuado de las excepciones en el código que accede a las propiedades del libro de trabajo.
-2. **¿Puede Aspose.Cells para Java recuperar información de archivos protegidos con contraseña?**
-   - Sí, puedes utilizarlo `Workbook` con un `LoadOptions` objeto para especificar contraseñas.
-3. **¿Cuáles son algunos errores comunes al trabajar con diferentes versiones de Excel?**
-   - Tenga en cuenta las diferencias en las especificaciones de formato de archivo entre versiones, como el manejo de proyectos VBA o macros.
+**¿Cómo manejo los errores al recuperar versiones de archivos de Excel?**  
+Asegúrese de que haya un manejo adecuado de las excepciones en el código que accede a las propiedades del libro de trabajo.
+
+**¿Puede Aspose.Cells para Java recuperar información de archivos protegidos con contraseña?**  
+Sí, puedes utilizarlo `Workbook` con un `LoadOptions` objeto para especificar contraseñas.
+
+**¿Cuáles son algunos errores comunes al trabajar con diferentes versiones de Excel?**  
+Tenga en cuenta las diferencias en las especificaciones de formato de archivo entre versiones, como el manejo de proyectos VBA o macros.

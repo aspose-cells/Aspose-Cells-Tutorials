@@ -153,16 +153,20 @@ Bereit zum Ausprobieren? Implementieren Sie die Lösung in Ihren Projekten und e
 
 ## FAQ-Bereich
 
-1. **Was ist ein Thread-Kommentar?**
-   - Eine Funktion, die mehrere Antworten auf einen einzelnen Kommentar ermöglicht und so Diskussionen direkt in Excel-Zellen erleichtert.
-2. **Wie verarbeite ich große Arbeitsmappen effizient mit Aspose.Cells?**
-   - Verwenden Sie Ressourcenverwaltungstechniken wie die Verarbeitung in Blöcken und die ordnungsgemäße Entsorgung von Objekten.
-3. **Kann ich alle Kommentare auf einmal entfernen?**
-   - Ja, iterieren Sie durch die `CommentCollection` und verwenden `RemoveAt` für jeden Kommentarverweis.
-4. **Was passiert, wenn meine Lizenz während der Entwicklung abläuft?**
-   - Nutzen Sie eine temporäre Lizenz, um ohne Unterbrechungen weiterarbeiten zu können, bis Sie eine Volllizenz erwerben.
-5. **Wie integriere ich Aspose.Cells mit anderen Systemen?**
-   - Nutzen Sie die robuste API-Unterstützung für eine nahtlose Integration, sei es über Webdienste oder direkte Dateibearbeitung.
+**Was ist ein Thread-Kommentar?**  
+Eine Funktion, die mehrere Antworten auf einen einzelnen Kommentar ermöglicht und so Diskussionen direkt in Excel-Zellen erleichtert.
+
+**Wie verarbeite ich große Arbeitsmappen effizient mit Aspose.Cells?**  
+Verwenden Sie Ressourcenverwaltungstechniken wie die Verarbeitung in Blöcken und die ordnungsgemäße Entsorgung von Objekten.
+
+**Kann ich alle Kommentare auf einmal entfernen?**  
+Ja, iterieren Sie durch die `CommentCollection` und verwenden `RemoveAt` für jeden Kommentarverweis.
+
+**Was passiert, wenn meine Lizenz während der Entwicklung abläuft?**  
+Nutzen Sie eine temporäre Lizenz, um ohne Unterbrechungen weiterarbeiten zu können, bis Sie eine Volllizenz erwerben.
+
+**Wie integriere ich Aspose.Cells mit anderen Systemen?**  
+Nutzen Sie die robuste API-Unterstützung für eine nahtlose Integration, sei es über Webdienste oder direkte Dateibearbeitung.
 
 ## Ressourcen
 

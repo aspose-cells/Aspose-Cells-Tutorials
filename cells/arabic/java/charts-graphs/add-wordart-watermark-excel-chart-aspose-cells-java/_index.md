@@ -139,26 +139,6 @@ workbook.save(dataDir + "AWArtWToC_out.xlsx");
 ## الخلاصة
 الآن لديك فهم عملي لـ **كيفية إضافة علامة مائية سرية إلى مخطط Excel** باستخدام Aspose.Cells للـ Java. هذه الميزة تعزز الجاذبية البصرية وتضيف طبقة من الأمان إلى مستنداتك. للمزيد من الاستكشاف، جرب تأثيرات نصية مختلفة أو دمج هذه الوظيفة في تطبيقات أكبر.
 
-## قسم الأسئلة المتكررة
-1. **ما هو Aspose.Cells؟**  
-   - مكتبة قوية لإدارة ملفات Excel في Java.  
-2. **كيف أبدأ باستخدام Aspose.Cells؟**  
-   - قم بتثبيتها عبر Maven/Gradle وأعدد ترخيصًا إذا لزم الأمر.  
-3. **هل يمكنني إضافة تأثيرات نصية مختلفة إلى العلامة المائية؟**  
-   - نعم، استكشف خيارات `MsoPresetTextEffect` لأنماط مختلفة.  
-4. **ما هي المشكلات الشائعة عند ضبط الشفافية؟**  
-   - تأكد من أن مستوى الشفافية بين 0 (معتم) و 1 (شفاف تمامًا).  
-5. **أين يمكنني العثور على المزيد من الموارد حول Aspose.Cells؟**  
-   - زر [الوثائق](https://reference.aspose.com/cells/java/) للحصول على أدلة شاملة.
-
-## الموارد
-- [الوثائق](https://reference.aspose.com/cells/java/)
-- [تحميل أحدث نسخة](https://releases.aspose.com/cells/java/)
-- [شراء ترخيص](https://purchase.aspose.com/buy)
-- [نسخة تجريبية مجانية](https://releases.aspose.com/cells/java/)
-- [ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
-- [منتدى الدعم](https://forum.aspose.com/c/cells/9)
-
 ## الأسئلة المتكررة
 **س: هل تظهر العلامة المائية في أوراق Excel المطبوعة؟**  
 ج: نعم، شكل WordArt هو جزء من المخطط ويُطبع مع بيانات المخطط.
@@ -174,6 +154,29 @@ workbook.save(dataDir + "AWArtWToC_out.xlsx");
 
 **س: كيف يمكن إزالة العلامة المائية لاحقًا؟**  
 ج: ابحث عن الشكل باسمه أو فهرسه في `chart.getShapes()` واستدعِ `shape.delete()`.
+
+**س: ما هو Aspose.Cells؟**  
+ج: مكتبة قوية لإدارة ملفات Excel في Java.  
+
+**س: كيف أبدأ باستخدام Aspose.Cells؟**  
+ج: قم بتثبيتها عبر Maven/Gradle وأعدد ترخيصًا إذا لزم الأمر.  
+
+**س: هل يمكنني إضافة تأثيرات نصية مختلفة إلى العلامة المائية؟**  
+ج: نعم، استكشف خيارات `MsoPresetTextEffect` لأنماط مختلفة.  
+
+**س: ما هي المشكلات الشائعة عند ضبط الشفافية؟**  
+ج: تأكد من أن مستوى الشفافية بين 0 (معتم) و 1 (شفاف تمامًا).  
+
+**س: أين يمكنني العثور على المزيد من الموارد حول Aspose.Cells؟**  
+ج: زر [الوثائق](https://reference.aspose.com/cells/java/) للحصول على أدلة شاملة.
+
+## الموارد
+- [الوثائق](https://reference.aspose.com/cells/java/)
+- [تحميل أحدث نسخة](https://releases.aspose.com/cells/java/)
+- [شراء ترخيص](https://purchase.aspose.com/buy)
+- [نسخة تجريبية مجانية](https://releases.aspose.com/cells/java/)
+- [ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
+- [منتدى الدعم](https://forum.aspose.com/c/cells/9)
 
 ---
 

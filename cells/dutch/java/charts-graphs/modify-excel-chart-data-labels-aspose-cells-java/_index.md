@@ -170,20 +170,20 @@ Ontdek de extra functies die Aspose.Cells biedt, zoals het helemaal opnieuw make
 
 ## FAQ-sectie
 
-1. **Hoe ga ik om met grote werkmappen met Aspose.Cells?**
-   - Maak gebruik van streaming en optimaliseer het geheugengebruik door één werkblad tegelijk te verwerken.
-   
-2. **Kan ik grafieken in Excel-bestanden wijzigen zonder ze te openen?**
-   - Ja, met Aspose.Cells kunt u Excel-inhoud programmatisch bewerken.
+**Hoe ga ik om met grote werkmappen met Aspose.Cells?**  
+Maak gebruik van streaming en optimaliseer het geheugengebruik door één werkblad tegelijk te verwerken.
 
-3. **Wat als mijn gegevenslabels de grootte van de grafiek overschrijden?**
-   - Pas de opmaakopties voor labels aan of overweeg alternatieve visualisatiemethoden.
+**Kan ik grafieken in Excel-bestanden wijzigen zonder ze te openen?**  
+Ja, met Aspose.Cells kunt u Excel-inhoud programmatisch bewerken.
 
-4. **Wordt er ondersteuning geboden voor andere bestandsformaten dan XLS en XLSX?**
-   - Ja, Aspose.Cells ondersteunt een breed scala aan spreadsheetformaten.
+**Wat als mijn gegevenslabels de grootte van de grafiek overschrijden?**  
+Pas de opmaakopties voor labels aan of overweeg alternatieve visualisatiemethoden.
 
-5. **Hoe beheer ik licenties in productieomgevingen?**
-   - Gebruik een aangeschafte licentie om ononderbroken toegang tot alle functies te garanderen.
+**Wordt er ondersteuning geboden voor andere bestandsformaten dan XLS en XLSX?**  
+Ja, Aspose.Cells ondersteunt een breed scala aan spreadsheetformaten.
+
+**Hoe beheer ik licenties in productieomgevingen?**  
+Gebruik een aangeschafte licentie om ononderbroken toegang tot alle functies te garanderen.
 
 ## Bronnen
 

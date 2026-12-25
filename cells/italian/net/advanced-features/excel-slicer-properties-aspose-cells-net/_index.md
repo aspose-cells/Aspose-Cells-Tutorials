@@ -174,20 +174,20 @@ In questo tutorial, hai imparato come ottimizzare le proprietà dello slicer di 
 
 ## Sezione FAQ
 
-1. **Qual è la differenza tra slicer flottanti e fissi?**
-   - Le sezioni mobili possono essere spostate nel foglio di lavoro, mentre le sezioni fisse restano ancorate a celle specifiche.
+**Qual è la differenza tra slicer flottanti e fissi?**  
+Le sezioni mobili possono essere spostate nel foglio di lavoro, mentre le sezioni fisse restano ancorate a celle specifiche.
 
-2. **Posso utilizzare gli slicer nei file Excel creati senza tabelle?**
-   - Gli slicer sono in genere collegati a tabelle o tabelle pivot. Potrebbe essere necessario convertire prima i dati in un formato tabella.
+**Posso utilizzare gli slicer nei file Excel creati senza tabelle?**  
+Gli slicer sono in genere collegati a tabelle o tabelle pivot. Potrebbe essere necessario convertire prima i dati in un formato tabella.
 
-3. **Come posso ottenere una licenza temporanea per Aspose.Cells?**
-   - Visita [Pagina della licenza temporanea di Aspose](https://purchase.aspose.com/temporary-license/) e seguire le istruzioni fornite.
+**Come posso ottenere una licenza temporanea per Aspose.Cells?**  
+Visita [Pagina della licenza temporanea di Aspose](https://purchase.aspose.com/temporary-license/) e seguire le istruzioni fornite.
 
-4. **Quali sono alcuni errori comuni quando si aggiungono slicer a livello di programmazione?**
-   - Assicurati che il file Excel contenga tabelle o tabelle pivot valide. Riferimenti errati a tabelle possono causare eccezioni in fase di esecuzione.
+**Quali sono alcuni errori comuni quando si aggiungono slicer a livello di programmazione?**  
+Assicurati che il file Excel contenga tabelle o tabelle pivot valide. Riferimenti errati a tabelle possono causare eccezioni in fase di esecuzione.
 
-5. **Posso modificare gli stili dell'affettatrice a livello di programmazione?**
-   - Sì, Aspose.Cells consente di personalizzare gli stili dell'affettatrice utilizzando varie proprietà e metodi.
+**Posso modificare gli stili dell'affettatrice a livello di programmazione?**  
+Sì, Aspose.Cells consente di personalizzare gli stili dell'affettatrice utilizzando varie proprietà e metodi.
 
 ## Risorse
 - [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/net/)

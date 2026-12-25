@@ -177,16 +177,20 @@ Come passaggi successivi, valuta l'opportunità di esplorare altre funzionalità
 
 ## Sezione FAQ
 
-1. **Come posso gestire file Excel di grandi dimensioni con Aspose.Cells?**
-   - Per ottenere prestazioni migliori, si consiglia di utilizzare API di streaming ed elaborare in batch.
-2. **Posso modificare solo fogli di lavoro specifici?**
-   - Sì, accedi ai singoli fogli di lavoro tramite il loro indice o nome all'interno della cartella di lavoro `Worksheets` collezione.
-3. **Cosa succede se riscontro problemi di licenza durante lo sviluppo?**
-   - Assicurati che la tua licenza temporanea sia configurata correttamente e valida per tutta la durata della fase di test del progetto.
-4. **Aspose.Cells può gestire formule Excel complesse?**
-   - Certamente, supporta un'ampia gamma di tipi di formule, comprese le funzioni personalizzate.
-5. **Come posso risolvere gli errori relativi alle modifiche all'impostazione della pagina?**
-   - Verificare che il `PageSetup` l'oggetto non è nullo prima di tentare di modificarne le proprietà.
+**Come posso gestire file Excel di grandi dimensioni con Aspose.Cells?**  
+Per ottenere prestazioni migliori, si consiglia di utilizzare API di streaming ed elaborare in batch.
+
+**Posso modificare solo fogli di lavoro specifici?**  
+Sì, accedi ai singoli fogli di lavoro tramite il loro indice o nome all'interno della cartella di lavoro `Worksheets` collezione.
+
+**Cosa succede se riscontro problemi di licenza durante lo sviluppo?**  
+Assicurati che la tua licenza temporanea sia configurata correttamente e valida per tutta la durata della fase di test del progetto.
+
+**Aspose.Cells può gestire formule Excel complesse?**  
+Certamente, supporta un'ampia gamma di tipi di formule, comprese le funzioni personalizzate.
+
+**Come posso risolvere gli errori relativi alle modifiche all'impostazione della pagina?**  
+Verificare che il `PageSetup` l'oggetto non è nullo prima di tentare di modificarne le proprietà.
 
 ## Risorse
 

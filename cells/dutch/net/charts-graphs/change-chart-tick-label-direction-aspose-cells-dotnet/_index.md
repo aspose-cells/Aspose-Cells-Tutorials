@@ -150,20 +150,20 @@ Voor verdere verkenning kunt u dieper ingaan op de andere grafiekaanpassingsfunc
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Cells voor .NET?**
-   - Het is een krachtige bibliotheek voor het manipuleren van spreadsheets, inclusief grafieken.
+**Wat is Aspose.Cells voor .NET?**  
+Het is een krachtige bibliotheek voor het manipuleren van spreadsheets, inclusief grafieken.
 
-2. **Kan ik de ticklabels op meerdere grafieken tegelijk wijzigen?**
-   - Ja, u kunt de grafiekverzameling in uw werkblad doorlopen om wijzigingen op alle grafieken toe te passen.
+**Kan ik de ticklabels op meerdere grafieken tegelijk wijzigen?**  
+Ja, u kunt de grafiekverzameling in uw werkblad doorlopen om wijzigingen op alle grafieken toe te passen.
 
-3. **Heb ik een licentie nodig voor commercieel gebruik van Aspose.Cells?**
-   - Voor commerciële toepassingen die buiten de proefperiode vallen, is een aankoop of tijdelijke licentie vereist.
+**Heb ik een licentie nodig voor commercieel gebruik van Aspose.Cells?**  
+Voor commerciële toepassingen die buiten de proefperiode vallen, is een aankoop of tijdelijke licentie vereist.
 
-4. **Hoe kan ik problemen met grafiekmanipulatie oplossen?**
-   - Zorg ervoor dat u de juiste grafiekindexen en paden hebt ingesteld en raadpleeg de documentatie voor methodeparameters.
+**Hoe kan ik problemen met grafiekmanipulatie oplossen?**  
+Zorg ervoor dat u de juiste grafiekindexen en paden hebt ingesteld en raadpleeg de documentatie voor methodeparameters.
 
-5. **Kan Aspose.Cells grote datasets efficiënt verwerken?**
-   - Ja, de prestaties zijn geoptimaliseerd, maar voor de beste resultaten moet u de gegevens in beheersbare delen verwerken.
+**Kan Aspose.Cells grote datasets efficiënt verwerken?**  
+Ja, de prestaties zijn geoptimaliseerd, maar voor de beste resultaten moet u de gegevens in beheersbare delen verwerken.
 
 ## Bronnen
 - **Documentatie:** [Aspose.Cells .NET-documentatie](https://reference.aspose.com/cells/net/)

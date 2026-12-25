@@ -143,20 +143,20 @@ Ready to take your Excel styling to the next level? Implement these techniques t
 
 ## FAQ Section
 
-1. **Can I use Aspose.Cells without purchasing a license?**  
-   Yes, you can start with a free trial or request a temporary license for evaluation purposes.
-   
-2. **How does style reuse impact file performance?**  
-   Reusing styles reduces redundancy and improves load times by minimizing resource usage.
+**Can I use Aspose.Cells without purchasing a license?**  
+Yes, you can start with a free trial or request a temporary license for evaluation purposes.
 
-3. **What are some common issues when applying styles?**  
-   Ensure correct cell references and verify that the `Style` object is properly configured before application.
+**How does style reuse impact file performance?**  
+Reusing styles reduces redundancy and improves load times by minimizing resource usage.
 
-4. **Can I apply styles to multiple worksheets at once?**  
-   Yes, iterate through each worksheet and apply styles as needed for consistency across documents.
+**What are some common issues when applying styles?**  
+Ensure correct cell references and verify that the `Style` object is properly configured before application.
 
-5. **Is it possible to revert applied styles?**  
-   You can remove or override styles by applying new configurations to the desired cells.
+**Can I apply styles to multiple worksheets at once?**  
+Yes, iterate through each worksheet and apply styles as needed for consistency across documents.
+
+**Is it possible to revert applied styles?**  
+You can remove or override styles by applying new configurations to the desired cells.
 
 ## Resources
 

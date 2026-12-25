@@ -139,16 +139,20 @@ Ora hai imparato a rilevare ed evidenziare intervalli intersecanti utilizzando A
 
 ## Sezione FAQ
 
-1. **Che cosa è Aspose.Cells?**
-   - Una libreria per la gestione programmatica dei file Excel in ambienti .NET.
-2. **Come faccio a installare Aspose.Cells?**
-   - Utilizzare NuGet Package Manager o .NET CLI come illustrato.
-3. **Questo metodo può gestire fogli Excel di grandi dimensioni?**
-   - Sì, con una corretta gestione della memoria e una gestione efficiente dell'intervallo.
-4. **Quali sono le opzioni di stile disponibili?**
-   - Personalizza utilizzando varie proprietà come `ForegroundColor`, `PatternType`, ecc.
-5. **Aspose.Cells è gratuito?**
-   - È disponibile una versione di prova; per un utilizzo prolungato è necessario acquistare una licenza.
+**Che cosa è Aspose.Cells?**  
+Una libreria per la gestione programmatica dei file Excel in ambienti .NET.
+
+**Come faccio a installare Aspose.Cells?**  
+Utilizzare NuGet Package Manager o .NET CLI come illustrato.
+
+**Questo metodo può gestire fogli Excel di grandi dimensioni?**  
+Sì, con una corretta gestione della memoria e una gestione efficiente dell'intervallo.
+
+**Quali sono le opzioni di stile disponibili?**  
+Personalizza utilizzando varie proprietà come `ForegroundColor`, `PatternType`, ecc.
+
+**Aspose.Cells è gratuito?**  
+È disponibile una versione di prova; per un utilizzo prolungato è necessario acquistare una licenza.
 
 ## Risorse
 - [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/net/)

@@ -129,16 +129,21 @@ By following this guide, you've learned how to efficiently read large Excel file
 Feel free to implement this solution in your projects and explore the full potential of Aspose.Cells!
 
 ## FAQ Section
-1. **How does Aspose.Cells handle very large Excel files?**
-   - It uses optimized memory settings to load data efficiently without overloading system resources.
-2. **What are some common issues when reading large Excel files?**
-   - Issues may include slow processing times or application crashes due to insufficient memory management.
-3. **Can I use Aspose.Cells in a commercial project?**
-   - Yes, after purchasing the appropriate license from Aspose's website.
-4. **Is it necessary to dispose of objects manually when using Aspose.Cells?**
-   - It is good practice to call `Dispose()` on objects to manage memory effectively.
-5. **How can I further improve performance when working with large Excel files?**
-   - Consider loading only essential data, and use the latest version of Aspose.Cells for efficiency improvements.
+
+**How does Aspose.Cells handle very large Excel files?**  
+It uses optimized memory settings to load data efficiently without overloading system resources.
+
+**What are some common issues when reading large Excel files?**  
+Issues may include slow processing times or application crashes due to insufficient memory management.
+
+**Can I use Aspose.Cells in a commercial project?**  
+Yes, after purchasing the appropriate license from Aspose's website.
+
+**Is it necessary to dispose of objects manually when using Aspose.Cells?**  
+It is good practice to call `Dispose()` on objects to manage memory effectively.
+
+**How can I further improve performance when working with large Excel files?**  
+Consider loading only essential data, and use the latest version of Aspose.Cells for efficiency improvements.
 
 ## Resources
 - **Documentation**: [Aspose.Cells .NET Documentation](https://reference.aspose.com/cells/net/)

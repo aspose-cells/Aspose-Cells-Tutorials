@@ -153,16 +153,20 @@ Sẵn sàng nâng cao tính bảo mật cho tài liệu của bạn? Hãy bắt 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Cells for Java được sử dụng để làm gì?**
-   - Aspose.Cells for Java là một thư viện được thiết kế để tạo, sửa đổi và chuyển đổi các tệp Excel trong các ứng dụng Java.
-2. **Làm thế nào để thiết lập sự phụ thuộc Maven cho Aspose.Cells?**
-   - Thêm các nội dung có liên quan `<dependency>` nhập cảnh vào của bạn `pom.xml` tập tin như hiển thị ở trên.
-3. **Tôi có thể ký nhiều tài liệu cùng lúc bằng XAdES không?**
-   - Mặc dù hướng dẫn này chỉ đề cập đến một tài liệu duy nhất, bạn có thể mở rộng nó để xử lý hàng loạt nhiều tệp Excel bằng vòng lặp và logic tương tự.
-4. **Tôi có thể nhận hỗ trợ cho các vấn đề về Aspose.Cells ở đâu?**
-   - Ghé thăm [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9) để được cộng đồng và chính quyền hỗ trợ.
-5. **Sử dụng Aspose.Cells có mất phí không?**
-   - Có bản dùng thử miễn phí, nhưng để sử dụng lâu dài, bạn cần phải mua giấy phép hoặc xin giấy phép tạm thời.
+**Aspose.Cells for Java được sử dụng để làm gì?**  
+Aspose.Cells for Java là một thư viện được thiết kế để tạo, sửa đổi và chuyển đổi các tệp Excel trong các ứng dụng Java.
+
+**Làm thế nào để thiết lập sự phụ thuộc Maven cho Aspose.Cells?**  
+Thêm các nội dung có liên quan `<dependency>` nhập cảnh vào của bạn `pom.xml` tập tin như hiển thị ở trên.
+
+**Tôi có thể ký nhiều tài liệu cùng lúc bằng XAdES không?**  
+Mặc dù hướng dẫn này chỉ đề cập đến một tài liệu duy nhất, bạn có thể mở rộng nó để xử lý hàng loạt nhiều tệp Excel bằng vòng lặp và logic tương tự.
+
+**Tôi có thể nhận hỗ trợ cho các vấn đề về Aspose.Cells ở đâu?**  
+Ghé thăm [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9) để được cộng đồng và chính quyền hỗ trợ.
+
+**Sử dụng Aspose.Cells có mất phí không?**  
+Có bản dùng thử miễn phí, nhưng để sử dụng lâu dài, bạn cần phải mua giấy phép hoặc xin giấy phép tạm thời.
 
 ## Tài nguyên
 - Tài liệu: [Tài liệu tham khảo Java Aspose.Cells](https://reference.aspose.com/cells/java/)

@@ -172,20 +172,20 @@ Untuk terus menjelajah, pertimbangkan untuk mengintegrasikan Aspose.Cells dengan
 
 ## GYIK szekció
 
-1. **Bagaimana cara menangani buku kerja besar dengan Aspose.Cells?**
-   - Gunakan API streaming untuk memproses data dalam potongan-potongan, sehingga mengurangi penggunaan memori.
+**Bagaimana cara menangani buku kerja besar dengan Aspose.Cells?**  
+Gunakan API streaming untuk memproses data dalam potongan-potongan, sehingga mengurangi penggunaan memori.
 
-2. **Bisakah saya memformat sel tanpa memengaruhi kinerja?**
-   - Ya, pembaruan batch dapat meminimalkan dampak pada kinerja saat mendesain beberapa sel.
+**Bisakah saya memformat sel tanpa memengaruhi kinerja?**  
+Ya, pembaruan batch dapat meminimalkan dampak pada kinerja saat mendesain beberapa sel.
 
-3. **Apa yang harus saya lakukan jika buku kerja saya tidak tersimpan dengan benar?**
-   - Pastikan Anda memiliki izin menulis untuk direktori target Anda dan periksa setiap pengecualian yang muncul selama penyimpanan.
+**Apa yang harus saya lakukan jika buku kerja saya tidak tersimpan dengan benar?**  
+Pastikan Anda memiliki izin menulis untuk direktori target Anda dan periksa setiap pengecualian yang muncul selama penyimpanan.
 
-4. **Apakah mungkin menggunakan Aspose.Cells tanpa lisensi penuh?**
-   - Ya, perpustakaan dapat digunakan dengan lisensi sementara atau uji coba untuk tujuan pengujian.
+**Apakah mungkin menggunakan Aspose.Cells tanpa lisensi penuh?**  
+Ya, perpustakaan dapat digunakan dengan lisensi sementara atau uji coba untuk tujuan pengujian.
 
-5. **Bagaimana cara mengintegrasikan Aspose.Cells dengan kerangka kerja Java seperti Spring Boot?**
-   - Gunakan alat manajemen dependensi seperti Maven atau Gradle untuk menyertakan Aspose.Cells dalam proyek Anda dan kelola dependensi secara efektif.
+**Bagaimana cara mengintegrasikan Aspose.Cells dengan kerangka kerja Java seperti Spring Boot?**  
+Gunakan alat manajemen dependensi seperti Maven atau Gradle untuk menyertakan Aspose.Cells dalam proyek Anda dan kelola dependensi secara efektif.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

@@ -147,16 +147,21 @@ Dans ce tutoriel, vous avez appris à créer, enregistrer et gérer des classeur
 Pour améliorer davantage vos compétences, explorez les fonctionnalités supplémentaires fournies par Aspose.Cells et envisagez de les intégrer dans des systèmes ou des flux de travail plus complexes.
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Cells pour Java ?**
-   - Une bibliothèque qui permet aux développeurs de créer et de manipuler des fichiers Excel à l'aide de Java.
-2. **Comment ajouter une référence enregistrée dans VBA ?**
-   - Utilisez le `addRegisteredReference` méthode avec des paramètres appropriés tels que les GUID et les chemins de fichiers.
-3. **Puis-je utiliser Aspose.Cells sans licence ?**
-   - Vous pouvez commencer avec un essai gratuit, mais vous serez confronté à des limitations jusqu'à ce que vous achetiez une licence complète.
-4. **Quels sont les problèmes courants lors de l’enregistrement de classeurs ?**
-   - Assurez-vous que les chemins de répertoire sont corrects et que les autorisations sont suffisantes pour l'écriture des fichiers.
-5. **Comment gérer l'utilisation de la mémoire dans Aspose.Cells ?**
-   - Configurer les paramètres de mémoire via `Workbook.setMemorySetting`.
+
+**Qu'est-ce qu'Aspose.Cells pour Java ?**  
+Une bibliothèque qui permet aux développeurs de créer et de manipuler des fichiers Excel à l'aide de Java.
+
+**Comment ajouter une référence enregistrée dans VBA ?**  
+Utilisez le `addRegisteredReference` méthode avec des paramètres appropriés tels que les GUID et les chemins de fichiers.
+
+**Puis-je utiliser Aspose.Cells sans licence ?**  
+Vous pouvez commencer avec un essai gratuit, mais vous serez confronté à des limitations jusqu'à ce que vous achetiez une licence complète.
+
+**Quels sont les problèmes courants lors de l’enregistrement de classeurs ?**  
+Assurez-vous que les chemins de répertoire sont corrects et que les autorisations sont suffisantes pour l'écriture des fichiers.
+
+**Comment gérer l'utilisation de la mémoire dans Aspose.Cells ?**  
+Configurer les paramètres de mémoire via `Workbook.setMemorySetting`.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/cells/java/)

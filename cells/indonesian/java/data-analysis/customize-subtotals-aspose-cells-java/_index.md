@@ -131,16 +131,21 @@ Jelajahi lebih banyak fitur Aspose.Cells, seperti validasi data dan perhitungan 
 Cobalah menerapkan solusi ini dalam proyek Anda berikutnya untuk melihat bagaimana solusi ini dapat menyederhanakan proses pelaporan Anda!
 
 ## GYIK szekció
-1. **Bagaimana cara mengubah bahasa untuk total?**
-   - Kiterjesztés `GlobalizationSettings` dan mengganti metode seperti `getTotalName`.
-2. **Untuk apa Aspose.Cells digunakan?**
-   - Ini adalah pustaka yang hebat untuk mengelola berkas Excel di Java, menawarkan fitur-fitur seperti membaca, menulis, dan menyesuaikan lembar kerja.
-3. **Bisakah saya menggunakan Aspose.Cells dengan bahasa JVM lainnya?**
-   - Ya, dapat diintegrasikan ke dalam proyek menggunakan Kotlin atau Scala.
-4. **Apa keuntungan menggunakan Aspose.Cells dibandingkan Apache POI?**
-   - Aspose.Cells menawarkan fitur-fitur canggih seperti kinerja yang lebih baik dan serangkaian fungsi yang lebih luas untuk operasi Excel yang rumit.
-5. **Bagaimana cara memecahkan masalah dengan Aspose.Cells?**
-   - Periksa pengaturan lisensi Anda, pastikan Anda menggunakan versi yang benar, dan konsultasikan [Aspose fórum](https://forum.aspose.com/c/cells/9) támogatásért.
+
+**Bagaimana cara mengubah bahasa untuk total?**  
+Kiterjesztés `GlobalizationSettings` dan mengganti metode seperti `getTotalName`.
+
+**Untuk apa Aspose.Cells digunakan?**  
+Ini adalah pustaka yang hebat untuk mengelola berkas Excel di Java, menawarkan fitur-fitur seperti membaca, menulis, dan menyesuaikan lembar kerja.
+
+**Bisakah saya menggunakan Aspose.Cells dengan bahasa JVM lainnya?**  
+Ya, dapat diintegrasikan ke dalam proyek menggunakan Kotlin atau Scala.
+
+**Apa keuntungan menggunakan Aspose.Cells dibandingkan Apache POI?**  
+Aspose.Cells menawarkan fitur-fitur canggih seperti kinerja yang lebih baik dan serangkaian fungsi yang lebih luas untuk operasi Excel yang rumit.
+
+**Bagaimana cara memecahkan masalah dengan Aspose.Cells?**  
+Periksa pengaturan lisensi Anda, pastikan Anda menggunakan versi yang benar, dan konsultasikan [Aspose fórum](https://forum.aspose.com/c/cells/9) támogatásért.
 
 ## Erőforrás
 - **Dokumentáció**: https://reference.aspose.com/sel/java/

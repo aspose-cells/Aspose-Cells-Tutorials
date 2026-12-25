@@ -170,20 +170,20 @@ Nästa steg inkluderar att experimentera med olika filtyper, integrera denna fun
 
 ## Vanliga frågor (H2)
 
-1. **Hur hanterar jag felaktiga lösenord?**
-   - Använd undantagshantering runt `detectFileFormat` metod för att hantera fel på ett smidigt sätt.
+**Hur hanterar jag felaktiga lösenord?**  
+Använd undantagshantering runt `detectFileFormat` metod för att hantera fel på ett smidigt sätt.
 
-2. **Kan Aspose.Cells upptäcka alla filformat?**
-   - Den stöder många format, men kontrollera alltid om det finns uppdateringar eller dokumentation för att se om det finns några begränsningar.
+**Kan Aspose.Cells upptäcka alla filformat?**  
+Den stöder många format, men kontrollera alltid om det finns uppdateringar eller dokumentation för att se om det finns några begränsningar.
 
-3. **Vilket är det bästa sättet att hantera stora filer med Aspose.Cells?**
-   - Bearbeta filer i bitar och använd effektiva minneshanteringstekniker.
+**Vilket är det bästa sättet att hantera stora filer med Aspose.Cells?**  
+Bearbeta filer i bitar och använd effektiva minneshanteringstekniker.
 
-4. **Är det möjligt att automatisera den här processen över flera filer?**
-   - Ja, genom att iterera över en katalog med filer och tillämpa detekteringslogiken programmatiskt.
+**Är det möjligt att automatisera den här processen över flera filer?**  
+Ja, genom att iterera över en katalog med filer och tillämpa detekteringslogiken programmatiskt.
 
-5. **Vad händer om jag behöver stöd för ytterligare filformat?**
-   - Utforska Asposes andra bibliotek eller kontakta deras [supportforum](https://forum.aspose.com/c/cells/9) för vägledning.
+**Vad händer om jag behöver stöd för ytterligare filformat?**  
+Utforska Asposes andra bibliotek eller kontakta deras [supportforum](https://forum.aspose.com/c/cells/9) för vägledning.
 
 ## Resurser
 

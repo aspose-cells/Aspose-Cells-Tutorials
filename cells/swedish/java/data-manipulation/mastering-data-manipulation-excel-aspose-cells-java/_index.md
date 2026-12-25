@@ -182,20 +182,20 @@ För att fördjupa dina kunskaper kan du utforska mer avancerade funktioner som 
 
 ## FAQ-sektion
 
-1. **Hur hanterar jag fel när jag sparar en Excel-fil?**
-   - Se till att du har skrivbehörighet till målkatalogen och att filen inte är öppen i ett annat program.
+**Hur hanterar jag fel när jag sparar en Excel-fil?**  
+Se till att du har skrivbehörighet till målkatalogen och att filen inte är öppen i ett annat program.
 
-2. **Kan Aspose.Cells fungera med äldre versioner av Excel-filer (.xls)?**
-   - Ja, den stöder en mängd olika format inklusive .xls, men överväg att använda .xlsx för förbättrade funktioner.
+**Kan Aspose.Cells fungera med äldre versioner av Excel-filer (.xls)?**  
+Ja, den stöder en mängd olika format inklusive .xls, men överväg att använda .xlsx för förbättrade funktioner.
 
-3. **Finns det en gräns för hur många arbetsblad jag kan lägga till?**
-   - Den praktiska gränsen bestäms av systemets minne och Aspose.Cells hanteringskapacitet.
+**Finns det en gräns för hur många arbetsblad jag kan lägga till?**  
+Den praktiska gränsen bestäms av systemets minne och Aspose.Cells hanteringskapacitet.
 
-4. **Vad händer om min datumformatering inte visas korrekt?**
-   - Dubbelkolla stilinställningarna; felaktiga formatkoder kan leda till oväntade resultat.
+**Vad händer om min datumformatering inte visas korrekt?**  
+Dubbelkolla stilinställningarna; felaktiga formatkoder kan leda till oväntade resultat.
 
-5. **Var kan jag hitta fler exempel på hur man använder Aspose.Cells för Java?**
-   - De [Aspose.Cells GitHub-arkivet](https://github.com/aspose-cells) är en utmärkt resurs för kodexempel och projektidéer.
+**Var kan jag hitta fler exempel på hur man använder Aspose.Cells för Java?**  
+De [Aspose.Cells GitHub-arkivet](https://github.com/aspose-cells) är en utmärkt resurs för kodexempel och projektidéer.
 
 ## Resurser
 

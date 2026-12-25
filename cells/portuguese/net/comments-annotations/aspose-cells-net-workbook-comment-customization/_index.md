@@ -128,16 +128,21 @@ Neste tutorial, você aprendeu a aproveitar o poder do Aspose.Cells para .NET pa
 Os próximos passos incluem aprofundar-se em outras funcionalidades do Aspose.Cells ou integrar esta solução em projetos maiores.
 
 ## Seção de perguntas frequentes
-1. **O que é Aspose.Cells para .NET?**
-   - Uma biblioteca robusta para manipular arquivos do Excel programaticamente, oferecendo uma ampla gama de recursos como criação de pastas de trabalho, gerenciamento de dados e formatação.
-2. **Como instalo o Aspose.Cells no meu projeto?**
-   - Use o .NET CLI ou o Console do Gerenciador de Pacotes, conforme descrito na seção de configuração acima.
-3. **Posso adicionar comentários a várias células de uma só vez?**
-   - Sim, itere por um intervalo de células e use `Comments.Add` para cada célula alvo.
-4. **Quais opções de personalização estão disponíveis para comentários?**
-   - Você pode ajustar o alinhamento do texto, a cor da fonte, a cor de fundo e muito mais usando a API avançada do Aspose.Cells.
-5. **Como lidar com arquivos grandes do Excel de forma eficiente?**
-   - Utilize recursos de streaming e gerencie a memória de forma eficaz descartando objetos quando não forem mais necessários.
+
+**O que é Aspose.Cells para .NET?**  
+Uma biblioteca robusta para manipular arquivos do Excel programaticamente, oferecendo uma ampla gama de recursos como criação de pastas de trabalho, gerenciamento de dados e formatação.
+
+**Como instalo o Aspose.Cells no meu projeto?**  
+Use o .NET CLI ou o Console do Gerenciador de Pacotes, conforme descrito na seção de configuração acima.
+
+**Posso adicionar comentários a várias células de uma só vez?**  
+Sim, itere por um intervalo de células e use `Comments.Add` para cada célula alvo.
+
+**Quais opções de personalização estão disponíveis para comentários?**  
+Você pode ajustar o alinhamento do texto, a cor da fonte, a cor de fundo e muito mais usando a API avançada do Aspose.Cells.
+
+**Como lidar com arquivos grandes do Excel de forma eficiente?**  
+Utilize recursos de streaming e gerencie a memória de forma eficaz descartando objetos quando não forem mais necessários.
 
 ## Recursos
 - [Documentação do Aspose.Cells](https://reference.aspose.com/cells/net/)

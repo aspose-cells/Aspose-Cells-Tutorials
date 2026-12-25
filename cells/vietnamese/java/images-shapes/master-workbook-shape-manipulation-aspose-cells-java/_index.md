@@ -177,20 +177,20 @@ Bạn đã sẵn sàng nâng cao kỹ năng tự động hóa Excel dựa trên 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Cells for Java được sử dụng để làm gì?**  
-   Đây là thư viện dùng để tạo, chỉnh sửa và chuyển đổi các tệp Excel theo chương trình trong các ứng dụng Java.
+**Aspose.Cells for Java được sử dụng để làm gì?**  
+Đây là thư viện dùng để tạo, chỉnh sửa và chuyển đổi các tệp Excel theo chương trình trong các ứng dụng Java.
 
-2. **Làm thế nào để thêm các hình dạng khác nhau vào bảng tính Excel bằng Aspose.Cells?**  
-   Sử dụng các phương pháp như `addTextBox()`, `addChart()`, hoặc `addPicture()` trên bộ sưu tập hình dạng của bài tập.
+**Làm thế nào để thêm các hình dạng khác nhau vào bảng tính Excel bằng Aspose.Cells?**  
+Sử dụng các phương pháp như `addTextBox()`, `addChart()`, hoặc `addPicture()` trên bộ sưu tập hình dạng của bài tập.
 
-3. **Tôi có thể xử lý các tệp Excel lớn bằng Aspose.Cells không?**  
-   Có, nhưng để có hiệu suất tối ưu, hãy quản lý bộ nhớ hiệu quả và cân nhắc xử lý theo từng phần.
+**Tôi có thể xử lý các tệp Excel lớn bằng Aspose.Cells không?**  
+Có, nhưng để có hiệu suất tối ưu, hãy quản lý bộ nhớ hiệu quả và cân nhắc xử lý theo từng phần.
 
-4. **Tôi có được hỗ trợ nếu gặp sự cố với Aspose.Cells không?**  
-   Chắc chắn rồi! Hãy ghé thăm [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9) để được cộng đồng trợ giúp hoặc liên hệ với nhóm hỗ trợ của họ.
+**Tôi có được hỗ trợ nếu gặp sự cố với Aspose.Cells không?**  
+Chắc chắn rồi! Hãy ghé thăm [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9) để được cộng đồng trợ giúp hoặc liên hệ với nhóm hỗ trợ của họ.
 
-5. **Một số ứng dụng phổ biến của Aspose.Cells trong các ứng dụng doanh nghiệp là gì?**  
-   Nó thường được sử dụng để tạo báo cáo, phân tích dữ liệu và tích hợp hệ thống yêu cầu thao tác với tệp Excel.
+**Một số ứng dụng phổ biến của Aspose.Cells trong các ứng dụng doanh nghiệp là gì?**  
+Nó thường được sử dụng để tạo báo cáo, phân tích dữ liệu và tích hợp hệ thống yêu cầu thao tác với tệp Excel.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/java/)

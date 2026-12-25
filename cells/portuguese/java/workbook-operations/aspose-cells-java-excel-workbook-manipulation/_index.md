@@ -134,16 +134,21 @@ Neste tutorial, exploramos como utilizar o Aspose.Cells para Java para realizar 
 **Próximos passos**: Experimente outros recursos do Aspose.Cells, como manipulação de gráficos ou validação de dados, para aprofundar seu entendimento.
 
 ## Seção de perguntas frequentes
-1. **Como posso lidar com arquivos grandes do Excel de forma eficiente?**
-   - Utilize técnicas de streaming e gerenciamento de memória fornecidas pelo Aspose.Cells.
-2. **Posso usar o Aspose.Cells para Java em um aplicativo web?**
-   - Sim, ele se integra perfeitamente com a maioria das tecnologias do lado do servidor.
-3. **Em quais formatos posso salvar uma pasta de trabalho do Aspose.Cells?**
-   - Os formatos incluem PDF, XLSX, CSV e mais.
-4. **Como lidar com fórmulas que dependem de fontes de dados externas?**
-   - Garanta que referências externas sejam acessíveis ou forneça valores fictícios para testes.
-5. **Existe uma versão gratuita do Aspose.Cells Java disponível?**
-   - Uma versão de teste está disponível com funcionalidade limitada. As opções de compra oferecem acesso total.
+
+**Como posso lidar com arquivos grandes do Excel de forma eficiente?**  
+Utilize técnicas de streaming e gerenciamento de memória fornecidas pelo Aspose.Cells.
+
+**Posso usar o Aspose.Cells para Java em um aplicativo web?**  
+Sim, ele se integra perfeitamente com a maioria das tecnologias do lado do servidor.
+
+**Em quais formatos posso salvar uma pasta de trabalho do Aspose.Cells?**  
+Os formatos incluem PDF, XLSX, CSV e mais.
+
+**Como lidar com fórmulas que dependem de fontes de dados externas?**  
+Garanta que referências externas sejam acessíveis ou forneça valores fictícios para testes.
+
+**Existe uma versão gratuita do Aspose.Cells Java disponível?**  
+Uma versão de teste está disponível com funcionalidade limitada. As opções de compra oferecem acesso total.
 
 ## Recursos
 - **Documentação**: [Documentação do Aspose Cells](https://reference.aspose.com/cells/java/)

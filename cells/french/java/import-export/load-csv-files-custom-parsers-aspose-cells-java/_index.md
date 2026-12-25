@@ -221,17 +221,17 @@ Pour continuer à explorer ce qu'Aspose.Cells peut offrir, envisagez de vous plo
 
 ## Section FAQ
 
-1. **Quelle version d'Aspose.Cells dois-je utiliser ?**
-   - La dernière version stable est recommandée pour garantir que vous disposez des fonctionnalités et des correctifs de bogues les plus récents.
+**Quelle version d'Aspose.Cells dois-je utiliser ?**  
+La dernière version stable est recommandée pour garantir que vous disposez des fonctionnalités et des correctifs de bogues les plus récents.
 
-2. **Puis-je analyser différents formats de date avec des analyseurs personnalisés ?**
-   - Oui, en ajustant le `SimpleDateFormat` dans votre `DateParser`.
+**Puis-je analyser différents formats de date avec des analyseurs personnalisés ?**  
+Oui, en ajustant le `SimpleDateFormat` dans votre `DateParser`.
 
-3. **Comment gérer les erreurs lors de l'analyse ?**
-   - Implémentez la gestion des erreurs dans vos méthodes d’analyse personnalisées pour gérer les exceptions avec élégance.
+**Comment gérer les erreurs lors de l'analyse ?**  
+Implémentez la gestion des erreurs dans vos méthodes d’analyse personnalisées pour gérer les exceptions avec élégance.
 
-4. **Est-il possible de charger d'autres formats de fichiers à l'aide d'Aspose.Cells ?**
-   - Absolument ! Aspose.Cells prend en charge une large gamme de formats de fichiers, notamment XLS, XLSX, etc.
+**Est-il possible de charger d'autres formats de fichiers à l'aide d'Aspose.Cells ?**  
+Absolument ! Aspose.Cells prend en charge une large gamme de formats de fichiers, notamment XLS, XLSX, etc.
 
-5. **Où puis-je trouver de l’aide si je rencontre des problèmes ?**
-   - Visitez le [Forum Aspose](https://forum.aspose.com/) pour obtenir l’aide d’experts de la communauté.
+**Où puis-je trouver de l’aide si je rencontre des problèmes ?**  
+Visitez le [Forum Aspose](https://forum.aspose.com/) pour obtenir l’aide d’experts de la communauté.

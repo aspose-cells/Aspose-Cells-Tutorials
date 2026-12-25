@@ -129,20 +129,20 @@ Veri analizi yeteneklerinizi geliştirmeye hazır mısınız? Çözümü bir son
 
 ## SSS Bölümü
 
-1. **Aspose.Cells for .NET nedir?**
-   - Geliştiricilerin Excel dosyalarıyla programlı bir şekilde çalışmasına olanak sağlayan bir kütüphanedir.
+**Aspose.Cells for .NET nedir?**  
+Geliştiricilerin Excel dosyalarıyla programlı bir şekilde çalışmasına olanak sağlayan bir kütüphanedir.
 
-2. **Aspose.Cells ile büyük veri kümelerini nasıl verimli bir şekilde yönetebilirim?**
-   - Veri işlemeyi optimize edin ve bellek yönetiminin en iyi uygulamalarını takip edin.
+**Aspose.Cells ile büyük veri kümelerini nasıl verimli bir şekilde yönetebilirim?**  
+Veri işlemeyi optimize edin ve bellek yönetiminin en iyi uygulamalarını takip edin.
 
-3. **Pivot tablolarda yalnızca null dizelerden fazlasını özelleştirebilir miyim?**
-   - Evet, çeşitli özellikleri keşfedin `DisplayNullString` daha fazla özelleştirme için.
+**Pivot tablolarda yalnızca null dizelerden fazlasını özelleştirebilir miyim?**  
+Evet, çeşitli özellikleri keşfedin `DisplayNullString` daha fazla özelleştirme için.
 
-4. **Aspose.Cells'i kullanmak için lisans gerekiyor mu?**
-   - Ücretsiz deneme sürümü mevcuttur; ancak deneme süresinden sonra da kullanmaya devam etmek için lisansa ihtiyaç vardır.
+**Aspose.Cells'i kullanmak için lisans gerekiyor mu?**  
+Ücretsiz deneme sürümü mevcuttur; ancak deneme süresinden sonra da kullanmaya devam etmek için lisansa ihtiyaç vardır.
 
-5. **Aspose.Cells for .NET kullanımı hakkında daha fazla kaynağı nerede bulabilirim?**
-   - Onları ziyaret edin [belgeleme](https://reference.aspose.com/cells/net/) ve bu rehberde sunulan diğer bağlantıları keşfedin.
+**Aspose.Cells for .NET kullanımı hakkında daha fazla kaynağı nerede bulabilirim?**  
+Onları ziyaret edin [belgeleme](https://reference.aspose.com/cells/net/) ve bu rehberde sunulan diğer bağlantıları keşfedin.
 
 ## Kaynaklar
 

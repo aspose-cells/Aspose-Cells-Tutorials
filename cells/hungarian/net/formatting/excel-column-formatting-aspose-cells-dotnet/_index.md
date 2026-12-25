@@ -163,16 +163,21 @@ Most már elsajátítottad az oszlopformázás művészetét az Excelben az Aspo
 **Cselekvésre ösztönzés:** Próbáld ki ezeket a technikákat a projektjeidben, hogy magasabb szintre emeld az adatprezentációd minőségét!
 
 ## GYIK szekció
-1. **Hogyan alkalmazhatok egyszerre több stílust?**
-   - Használd a `StyleFlag` osztályt, hogy megadd, mely stílusattribútumokat szeretnéd együttesen alkalmazni.
-2. **Az Aspose.Cells tud sorokat és oszlopokat is formázni?**
-   - Igen, hasonló módszerek állnak rendelkezésre a sorok formázására a használatával `Cells.Rows` gyűjtemény.
-3. **Lehetséges fájlokat menteni az .xls-től eltérő formátumban?**
-   - Abszolút! Az Aspose.Cells számos Excel formátumot támogat, például az .xlsx és az .xlsm fájlokat.
-4. **Mi van, ha hibát tapasztalok a telepítés során?**
-   - Győződjön meg arról, hogy a projektje egy kompatibilis .NET-keretrendszer-verziót céloz meg, és ellenőrizze az esetleges csomagütközéseket vagy hálózati problémákat.
-5. **Hogyan tudom tovább testreszabni a cellaszegélyeket?**
-   - Felfedezés `BorderType` olyan opciók, mint a Felső szegély, Bal szegély stb., amelyekkel különböző stílusokat alkalmazhat a cellák különböző oldalain.
+
+**Hogyan alkalmazhatok egyszerre több stílust?**  
+Használd a `StyleFlag` osztályt, hogy megadd, mely stílusattribútumokat szeretnéd együttesen alkalmazni.
+
+**Az Aspose.Cells tud sorokat és oszlopokat is formázni?**  
+Igen, hasonló módszerek állnak rendelkezésre a sorok formázására a használatával `Cells.Rows` gyűjtemény.
+
+**Lehetséges fájlokat menteni az .xls-től eltérő formátumban?**  
+Abszolút! Az Aspose.Cells számos Excel formátumot támogat, például az .xlsx és az .xlsm fájlokat.
+
+**Mi van, ha hibát tapasztalok a telepítés során?**  
+Győződjön meg arról, hogy a projektje egy kompatibilis .NET-keretrendszer-verziót céloz meg, és ellenőrizze az esetleges csomagütközéseket vagy hálózati problémákat.
+
+**Hogyan tudom tovább testreszabni a cellaszegélyeket?**  
+Felfedezés `BorderType` olyan opciók, mint a Felső szegély, Bal szegély stb., amelyekkel különböző stílusokat alkalmazhat a cellák különböző oldalain.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/net/)

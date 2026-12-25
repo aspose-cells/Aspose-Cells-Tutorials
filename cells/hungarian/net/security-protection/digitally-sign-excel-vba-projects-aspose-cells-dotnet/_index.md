@@ -159,20 +159,21 @@ Sikeresen megtanultad, hogyan írhatsz digitálisan alá VBA-projekteket Excel-f
 Készen áll a megoldás megvalósítására? További részletekért látogassa meg az alábbi hivatalos forrásokat!
 
 ## GYIK szekció
-1. **Mi az a digitális aláírás az Excel VBA projektekben?**
-   - A digitális aláírás igazolja, hogy egy Excel-fájl VBA-projektjét nem módosították az aláírása óta, biztosítva az adatok integritását és hitelességét.
 
-2. **Használhatom az Aspose.Cells-t több fájl egyidejű digitális aláírására?**
-   - Igen, automatizálhatja a folyamatot kötegelt szkriptek segítségével, vagy integrálhatja a meglévő rendszereivel a tömeges feldolgozáshoz.
+**Mi az a digitális aláírás az Excel VBA projektekben?**  
+A digitális aláírás igazolja, hogy egy Excel-fájl VBA-projektjét nem módosították az aláírása óta, biztosítva az adatok integritását és hitelességét.
 
-3. **Mit tegyek, ha elveszett a tanúsítványom jelszava?**
-   - Ha lehetséges, vegye fel a kapcsolatot a kibocsátó hitelesítésszolgáltatóval (CA); ellenkező esetben generáljon új tanúsítványt, és írja alá újra a fájlokat.
+**Használhatom az Aspose.Cells-t több fájl egyidejű digitális aláírására?**  
+Igen, automatizálhatja a folyamatot kötegelt szkriptek segítségével, vagy integrálhatja a meglévő rendszereivel a tömeges feldolgozáshoz.
 
-4. **Hogyan befolyásolja a digitális aláírás az Excel fájlok teljesítményét?**
-   - A digitális aláírások minimális hatással vannak a teljesítményre, de alapvető biztonsági réteget biztosítanak a használhatóság befolyásolása nélkül.
+**Mit tegyek, ha elveszett a tanúsítványom jelszava?**  
+Ha lehetséges, vegye fel a kapcsolatot a kibocsátó hitelesítésszolgáltatóval (CA); ellenkező esetben generáljon új tanúsítványt, és írja alá újra a fájlokat.
 
-5. **Vannak-e korlátozások a digitálisan aláírt VBA-projektekre vonatkozóan?**
-   - Az aláírás után a VBA-kód nem módosítható, kivéve, ha új aláírással írják alá, ami a gyakori frissítések miatt nem mindig kivitelezhető.
+**Hogyan befolyásolja a digitális aláírás az Excel fájlok teljesítményét?**  
+A digitális aláírások minimális hatással vannak a teljesítményre, de alapvető biztonsági réteget biztosítanak a használhatóság befolyásolása nélkül.
+
+**Vannak-e korlátozások a digitálisan aláírt VBA-projektekre vonatkozóan?**  
+Az aláírás után a VBA-kód nem módosítható, kivéve, ha új aláírással írják alá, ami a gyakori frissítések miatt nem mindig kivitelezhető.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://docs.aspose.com/cells/net/)

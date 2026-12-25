@@ -160,20 +160,20 @@ Explore características adicionales de Aspose.Cells profundizando en la documen
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Cells para .NET?**
-   - Una potente biblioteca diseñada para la manipulación de archivos Excel en aplicaciones .NET.
+**¿Qué es Aspose.Cells para .NET?**  
+Una potente biblioteca diseñada para la manipulación de archivos Excel en aplicaciones .NET.
 
-2. **¿Cómo instalo Aspose.Cells en mi proyecto?**
-   - Utilice la CLI de .NET o el Administrador de paquetes como se mostró anteriormente.
+**¿Cómo instalo Aspose.Cells en mi proyecto?**  
+Utilice la CLI de .NET o el Administrador de paquetes como se mostró anteriormente.
 
-3. **¿Puedo convertir sólo una parte de una tabla de Excel en un rango?**
-   - Sí, mediante el uso `TableToRangeOptions` para especificar configuraciones personalizadas.
+**¿Puedo convertir sólo una parte de una tabla de Excel en un rango?**  
+Sí, mediante el uso `TableToRangeOptions` para especificar configuraciones personalizadas.
 
-4. **¿Qué debo hacer si las rutas de mi directorio son incorrectas?**
-   - Verifique y corrija las rutas en su código antes de la ejecución.
+**¿Qué debo hacer si las rutas de mi directorio son incorrectas?**  
+Verifique y corrija las rutas en su código antes de la ejecución.
 
-5. **¿Existen limitaciones al convertir tablas a rangos?**
-   - Asegúrese de comprender las estructuras de las tablas, ya que pueden cambiar después de la conversión.
+**¿Existen limitaciones al convertir tablas a rangos?**  
+Asegúrese de comprender las estructuras de las tablas, ya que pueden cambiar después de la conversión.
 
 ## Recursos
 

@@ -144,20 +144,20 @@ Klaar om je Excel-bestanden naar een hoger niveau te tillen? Experimenteer vanda
 
 ## FAQ-sectie
 
-1. **Waarvoor wordt Aspose.Cells voor .NET gebruikt?**
-   - Het is een bibliotheek die is ontworpen voor het programmatisch maken, wijzigen en converteren van Excel-spreadsheets.
+**Waarvoor wordt Aspose.Cells voor .NET gebruikt?**  
+Het is een bibliotheek die is ontworpen voor het programmatisch maken, wijzigen en converteren van Excel-spreadsheets.
 
-2. **Kan ik een ander lettertype dan vetgedrukt gebruiken?**
-   - Jazeker! Je kunt verschillende aspecten, zoals kleur, grootte en cursief, op vergelijkbare wijze aanpassen.
+**Kan ik een ander lettertype dan vetgedrukt gebruiken?**  
+Jazeker! Je kunt verschillende aspecten, zoals kleur, grootte en cursief, op vergelijkbare wijze aanpassen.
 
-3. **Hoe pas ik meerdere stijlen tegelijk toe op verschillende cellen?**
-   - Doorloop het gewenste celbereik en pas uw stijlinstellingen afzonderlijk of in bulk toe.
+**Hoe pas ik meerdere stijlen tegelijk toe op verschillende cellen?**  
+Doorloop het gewenste celbereik en pas uw stijlinstellingen afzonderlijk of in bulk toe.
 
-4. **Is Aspose.Cells compatibel met alle versies van Excel?**
-   - Het ondersteunt een breed scala, van Excel 97/2000 tot nieuwere formaten zoals XLSX.
+**Is Aspose.Cells compatibel met alle versies van Excel?**  
+Het ondersteunt een breed scala, van Excel 97/2000 tot nieuwere formaten zoals XLSX.
 
-5. **Waar kan ik meer informatie vinden over Aspose.Cells voor .NET?**
-   - Bekijk de [officiële documentatie](https://reference.aspose.com/cells/net/) en communityforums voor gedetailleerde handleidingen en ondersteuning.
+**Waar kan ik meer informatie vinden over Aspose.Cells voor .NET?**  
+Bekijk de [officiële documentatie](https://reference.aspose.com/cells/net/) en communityforums voor gedetailleerde handleidingen en ondersteuning.
 
 ## Bronnen
 - **Documentatie**: Uitgebreide handleiding voor het gebruik van Aspose.Cells-functies. [Bezoek hier](https://reference.aspose.com/cells/net/)

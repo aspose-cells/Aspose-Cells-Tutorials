@@ -162,16 +162,20 @@ Gotowy pójść o krok dalej? Wdróż te techniki w swoim kolejnym projekcie!
 
 ## Sekcja FAQ
 
-1. **Jak zainstalować Aspose.Cells dla Java?**
-   - Użyj zależności Maven lub Gradle, jak pokazano powyżej.
-2. **Czy mogę wyrównać tekst w pionie używając Aspose.Cells?**
-   - Tak, użyj `setVerticalAlignment` metoda z odpowiednimi typami wyrównania.
-3. **Co zrobić, jeśli plik Excel nie zostanie zapisany prawidłowo?**
-   - Upewnij się, że masz uprawnienia zapisu i sprawdź, czy w kodzie nie ma wyjątków.
-4. **Czy liczba arkuszy kalkulacyjnych, które mogę utworzyć, jest ograniczona?**
-   - Aspose.Cells obsługuje do 1 048 576 arkuszy na skoroszyt.
-5. **Jak obsługiwać duże zbiory danych za pomocą Aspose.Cells?**
-   - Aby uzyskać lepszą wydajność, korzystaj z przetwarzania wsadowego i optymalizuj ustawienia pamięci.
+**Jak zainstalować Aspose.Cells dla Java?**  
+Użyj zależności Maven lub Gradle, jak pokazano powyżej.
+
+**Czy mogę wyrównać tekst w pionie używając Aspose.Cells?**  
+Tak, użyj `setVerticalAlignment` metoda z odpowiednimi typami wyrównania.
+
+**Co zrobić, jeśli plik Excel nie zostanie zapisany prawidłowo?**  
+Upewnij się, że masz uprawnienia zapisu i sprawdź, czy w kodzie nie ma wyjątków.
+
+**Czy liczba arkuszy kalkulacyjnych, które mogę utworzyć, jest ograniczona?**  
+Aspose.Cells obsługuje do 1 048 576 arkuszy na skoroszyt.
+
+**Jak obsługiwać duże zbiory danych za pomocą Aspose.Cells?**  
+Aby uzyskać lepszą wydajność, korzystaj z przetwarzania wsadowego i optymalizuj ustawienia pamięci.
 
 ## Zasoby
 

@@ -149,16 +149,20 @@ Bu stratejileri projelerinizde uygulamaya hazır mısınız? Bugün başlayın!
 
 ## SSS Bölümü
 
-1. **Java için Aspose.Cells ne için kullanılır?**
-   - Excel dosyalarını programlı olarak yönetmek için güçlü bir kütüphanedir, görevleri otomatikleştirmek ve diğer uygulamalarla entegre etmek için mükemmeldir.
-2. **Aspose.Cells kullanırken belleği nasıl yönetebilirim?**
-   - Her zaman ara `dispose()` Çalışma kitabı işlemlerini tamamladıktan sonra kaynakları serbest bırakmak için kullanılan yöntem.
-3. **Lisans satın almadan Aspose.Cells'i kullanabilir miyim?**
-   - Evet, bir ile başlayabilirsiniz [ücretsiz deneme](https://releases.aspose.com/cells/java/) değerlendirme amaçlı.
-4. **Aspose.Cells kullanırken karşılaşılan yaygın sorunlar nelerdir?**
-   - Yaygın zorluklar arasında bellek yönetimi ve kaynak sızıntıları yer alır; bunlar, çalışma kitabı örneklerinin uygun şekilde imha edilmesiyle azaltılabilir.
-5. **Aspose.Cells'i diğer Java uygulamalarıyla nasıl entegre edebilirim?**
-   - Bağımlılıkları eklemek için Maven veya Gradle kullanın ve bu kılavuzda özetlenen başlatma adımlarını izleyin.
+**Java için Aspose.Cells ne için kullanılır?**  
+Excel dosyalarını programlı olarak yönetmek için güçlü bir kütüphanedir, görevleri otomatikleştirmek ve diğer uygulamalarla entegre etmek için mükemmeldir.
+
+**Aspose.Cells kullanırken belleği nasıl yönetebilirim?**  
+Her zaman ara `dispose()` Çalışma kitabı işlemlerini tamamladıktan sonra kaynakları serbest bırakmak için kullanılan yöntem.
+
+**Lisans satın almadan Aspose.Cells'i kullanabilir miyim?**  
+Evet, bir ile başlayabilirsiniz [ücretsiz deneme](https://releases.aspose.com/cells/java/) değerlendirme amaçlı.
+
+**Aspose.Cells kullanırken karşılaşılan yaygın sorunlar nelerdir?**  
+Yaygın zorluklar arasında bellek yönetimi ve kaynak sızıntıları yer alır; bunlar, çalışma kitabı örneklerinin uygun şekilde imha edilmesiyle azaltılabilir.
+
+**Aspose.Cells'i diğer Java uygulamalarıyla nasıl entegre edebilirim?**  
+Bağımlılıkları eklemek için Maven veya Gradle kullanın ve bu kılavuzda özetlenen başlatma adımlarını izleyin.
 
 ## Kaynaklar
 

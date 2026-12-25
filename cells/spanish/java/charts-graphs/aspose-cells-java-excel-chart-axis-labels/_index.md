@@ -134,18 +134,6 @@ ArrayList<String> lstLabels = ch.getCategoryAxis().getAxisLabels();
 ## Conclusión
 Ahora tienes un método completo y listo para producción para **manejar archivos Excel grandes** y extraer sus etiquetas de eje de gráficos usando Aspose.Cells para Java. Desde cargar el libro hasta leer las etiquetas después del cálculo del gráfico, cada paso está cubierto. Siéntete libre de experimentar con tipos de gráficos adicionales, ejes secundarios o formato personalizado al integrar esto en tus aplicaciones.
 
-## Sección de preguntas frecuentes
-1. **¿Cómo manejo archivos Excel grandes de manera eficiente?**  
-   - Considera dividir el procesamiento en tareas más pequeñas, usar APIs de streaming y desechar explícitamente los objetos.  
-2. **¿Puedo usar Aspose.Cells con otros lenguajes de programación?**  
-   - Sí, Aspose proporciona bibliotecas para .NET, C++, Python y más.  
-3. **¿Qué pasa si mi gráfico tiene varios ejes?**  
-   - Accede a cada eje mediante métodos como `getSecondaryCategoryAxis()`.  
-4. **¿Cómo puedo formatear las etiquetas recuperadas?**  
-   - Usa las APIs de formato de Aspose.Cells después de obtener las cadenas de etiquetas.  
-5. **¿Hay soporte para gráficos 3D?**  
-   - Sí, Aspose.Cells soporta tipos de gráficos 3D; la extracción de ejes funciona de manera similar.
-
 ## Preguntas frecuentes
 **P: ¿Este enfoque funciona con libros de trabajo protegidos con contraseña?**  
 R: Sí. Abre el libro con un objeto `LoadOptions` que incluya la contraseña.
@@ -161,6 +149,21 @@ R: Sí, una licencia permanente elimina los límites de evaluación y brinda sop
 
 **P: ¿Dónde puedo encontrar más ejemplos de manipulación de gráficos?**  
 R: La documentación oficial y los proyectos de ejemplo contienen muchos escenarios adicionales.
+
+**P: ¿Cómo manejo archivos Excel grandes de manera eficiente?**  
+R: Considera dividir el procesamiento en tareas más pequeñas, usar APIs de streaming y desechar explícitamente los objetos.  
+
+**P: ¿Puedo usar Aspose.Cells con otros lenguajes de programación?**  
+R: Sí, Aspose proporciona bibliotecas para .NET, C++, Python y más.  
+
+**P: ¿Qué pasa si mi gráfico tiene varios ejes?**  
+R: Accede a cada eje mediante métodos como `getSecondaryCategoryAxis()`.  
+
+**P: ¿Cómo puedo formatear las etiquetas recuperadas?**  
+R: Usa las APIs de formato de Aspose.Cells después de obtener las cadenas de etiquetas.  
+
+**P: ¿Hay soporte para gráficos 3D?**  
+R: Sí, Aspose.Cells soporta tipos de gráficos 3D; la extracción de ejes funciona de manera similar.
 
 ## Recursos
 - **Documentación:** [Aspose.Cells Java Reference](https://reference.aspose.com/cells/java/)  

@@ -138,16 +138,21 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara menyempurnakan buku ke
 **Következő lépések:** Bereksperimenlah dengan pengaturan halaman yang berbeda atau integrasikan fungsi ini ke dalam proyek yang lebih besar untuk mendapatkan pemahaman yang komprehensif.
 
 ## GYIK szekció
-1. **Apa tujuan penggunaan "&G" pada header?**
-   - Digunakan untuk menyisipkan gambar ke dalam header Excel dan meningkatkan estetika dokumen.
-2. **Bagaimana cara memastikan buku kerja saya tersimpan dengan benar?**
-   - Verifikasi jalur direktori keluaran dan izin; simpan file dengan ekstensi yang didukung oleh Aspose.Cells (misalnya, `.xls`, `.xlsx`).
-3. **Dapatkah saya menggunakan kode ini untuk kumpulan data besar di Excel?**
-   - Ya, tetapi pertimbangkan untuk mengoptimalkan gambar dan mengelola penggunaan memori untuk mempertahankan kinerja.
-4. **Bagaimana jika gambar saya tidak muncul setelah disimpan?**
-   - Pastikan jalur gambar sudah benar dan formatnya didukung oleh Excel.
-5. **Apakah Aspose.Cells Java kompatibel dengan semua sistem operasi?**
-   - Aspose.Cells untuk Java berjalan pada platform apa pun yang mendukung Java, termasuk Windows, macOS, dan Linux.
+
+**Apa tujuan penggunaan "&G" pada header?**  
+Digunakan untuk menyisipkan gambar ke dalam header Excel dan meningkatkan estetika dokumen.
+
+**Bagaimana cara memastikan buku kerja saya tersimpan dengan benar?**  
+Verifikasi jalur direktori keluaran dan izin; simpan file dengan ekstensi yang didukung oleh Aspose.Cells (misalnya, `.xls`, `.xlsx`).
+
+**Dapatkah saya menggunakan kode ini untuk kumpulan data besar di Excel?**  
+Ya, tetapi pertimbangkan untuk mengoptimalkan gambar dan mengelola penggunaan memori untuk mempertahankan kinerja.
+
+**Bagaimana jika gambar saya tidak muncul setelah disimpan?**  
+Pastikan jalur gambar sudah benar dan formatnya didukung oleh Excel.
+
+**Apakah Aspose.Cells Java kompatibel dengan semua sistem operasi?**  
+Aspose.Cells untuk Java berjalan pada platform apa pun yang mendukung Java, termasuk Windows, macOS, dan Linux.
 
 ## Erőforrás
 - [Aspose dokumentáció](https://reference.aspose.com/cells/java/)

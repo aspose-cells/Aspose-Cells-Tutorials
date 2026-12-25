@@ -260,20 +260,20 @@ Dengan menguasai teknik-teknik ini, Anda dapat secara signifikan menyederhanakan
 
 ## Pertanyaan yang Sering Diajukan (FAQ)
 
-1.  **Apa itu Aspose.Cells untuk Java?**
-    * Aspose.Cells untuk Java adalah API Java tangguh yang memungkinkan Anda membuat, memanipulasi, dan mengonversi file Excel tanpa perlu menginstal Microsoft Excel.
+**Apa itu Aspose.Cells untuk Java?**  
+Aspose.Cells untuk Java adalah API Java tangguh yang memungkinkan Anda membuat, memanipulasi, dan mengonversi file Excel tanpa perlu menginstal Microsoft Excel.
 
-2.  **Dapatkah saya menerapkan pemformatan bersyarat pada tabel yang saya buat?**
-    * Ya, Aspose.Cells menyediakan dukungan komprehensif untuk semua opsi pemformatan bersyarat Excel melalui `FormatConditionCollection` API.
+**Dapatkah saya menerapkan pemformatan bersyarat pada tabel yang saya buat?**  
+Ya, Aspose.Cells menyediakan dukungan komprehensif untuk semua opsi pemformatan bersyarat Excel melalui `FormatConditionCollection` API.
 
-3.  **Jenis grafik apa yang didukung oleh Aspose.Cells untuk Java?**
-    * Aspose.Cells mendukung berbagai jenis bagan Excel standar, termasuk kolom, batang, garis, pai, area, sebar, dan masih banyak lagi.
+**Jenis grafik apa yang didukung oleh Aspose.Cells untuk Java?**  
+Aspose.Cells mendukung berbagai jenis bagan Excel standar, termasuk kolom, batang, garis, pai, area, sebar, dan masih banyak lagi.
 
-4.  **Apakah mungkin untuk melindungi bagian tertentu dari buku kerja Excel saya menggunakan Aspose.Cells?**
-    * Tentu saja! Anda dapat menerapkan berbagai tingkat perlindungan, termasuk perlindungan tingkat lembar, tingkat buku kerja, dan bahkan perlindungan rentang sel tertentu dengan pengaturan izin yang berbeda.
+**Apakah mungkin untuk melindungi bagian tertentu dari buku kerja Excel saya menggunakan Aspose.Cells?**  
+Tentu saja! Anda dapat menerapkan berbagai tingkat perlindungan, termasuk perlindungan tingkat lembar, tingkat buku kerja, dan bahkan perlindungan rentang sel tertentu dengan pengaturan izin yang berbeda.
 
-5.  **Apakah Aspose.Cells untuk Java berfungsi dengan format file Excel yang berbeda?**
-    * Ya, Aspose.Cells mendukung beragam format file Excel, termasuk XLS, XLSX, XLSM, XLSB, CSV, dan lainnya, untuk operasi membaca dan menulis.
+**Apakah Aspose.Cells untuk Java berfungsi dengan format file Excel yang berbeda?**  
+Ya, Aspose.Cells mendukung beragam format file Excel, termasuk XLS, XLSX, XLSM, XLSB, CSV, dan lainnya, untuk operasi membaca dan menulis.
 
 ## Sumber Daya Bermanfaat
 

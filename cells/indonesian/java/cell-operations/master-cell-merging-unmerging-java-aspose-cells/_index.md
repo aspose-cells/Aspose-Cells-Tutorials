@@ -184,23 +184,6 @@ Dalam tutorial ini, Anda telah mempelajari cara **java merge excel cells** untuk
 - Coba rentang sel yang berbeda dan perhatikan bagaimana tata letaknya berubah.  
 - Jelajahi [dokumentasi Aspose](https://reference.aspose.com/cells/java/) untuk fitur lanjutan seperti pemformatan bersyarat dan penyisipan formula.
 
-## Bagian FAQ
-
-1. **Apakah saya dapat menggabungkan sel yang tidak bersebelahan menggunakan Aspose.Cells?**  
-   - Tidak, hanya rentang sel yang bersebelahan yang dapat digabung.
-
-2. **Bagaimana saya menangani pengecualian selama penggabungan atau pembatalan penggabungan?**  
-   - Gunakan blok try‑catch untuk mengelola potensi kesalahan dan memastikan integritas file.
-
-3. **Apakah memungkinkan membatalkan operasi penggabungan tanpa menyimpan file?**  
-   - Perubahan terjadi secara langsung di memori tetapi harus disimpan agar tetap ada di file Excel.
-
-4. **Bagaimana jika saya mengalami masalah kinerja dengan file besar?**  
-   - Pertimbangkan menggunakan streaming atau memperbarui versi Aspose.Cells Anda untuk efisiensi yang lebih baik.
-
-5. **Di mana saya dapat menemukan lebih banyak sumber daya tentang fungsionalitas Aspose.Cells?**  
-   - Kunjungi [dokumentasi Aspose](https://reference.aspose.com/cells/java/) dan jelajahi forum komunitas untuk dukungan.
-
 ## Pertanyaan yang Sering Diajukan
 
 **T: Apakah Aspose.Cells mendukung penggabungan sel dalam workbook yang dilindungi kata sandi?**  
@@ -217,6 +200,21 @@ J: Gunakan metode `isMerged()` pada objek `Cell` untuk memeriksa apakah sel ters
 
 **T: Bagaimana cara mengatur perataan teks di dalam header yang digabung?**  
 J: Setelah menggabungkan, ambil sel kiri‑atas dan ubah properti `Style`-nya (mis., `setHorizontalAlignment(HorizontalAlignmentType.CENTER)`).
+
+**T: Apakah saya dapat menggabungkan sel yang tidak bersebelahan menggunakan Aspose.Cells?**  
+J: Tidak, hanya rentang sel yang bersebelahan yang dapat digabung.
+
+**T: Bagaimana saya menangani pengecualian selama penggabungan atau pembatalan penggabungan?**  
+J: Gunakan blok try‑catch untuk mengelola potensi kesalahan dan memastikan integritas file.
+
+**T: Apakah memungkinkan membatalkan operasi penggabungan tanpa menyimpan file?**  
+J: Perubahan terjadi secara langsung di memori tetapi harus disimpan agar tetap ada di file Excel.
+
+**T: Bagaimana jika saya mengalami masalah kinerja dengan file besar?**  
+J: Pertimbangkan menggunakan streaming atau memperbarui versi Aspose.Cells Anda untuk efisiensi yang lebih baik.
+
+**T: Di mana saya dapat menemukan lebih banyak sumber daya tentang fungsionalitas Aspose.Cells?**  
+J: Kunjungi [dokumentasi Aspose](https://reference.aspose.com/cells/java/) dan jelajahi forum komunitas untuk dukungan.
 
 ## Sumber Daya
 - **Dokumentasi:** Jelajahi panduan detail di [Aspose Documentation](https://reference.aspose.com/cells/java/).

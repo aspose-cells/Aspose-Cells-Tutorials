@@ -120,16 +120,20 @@ Hướng dẫn này bao gồm việc thiết lập và sử dụng trình kiểm
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Cells dành cho .NET là gì?**
-   - Một thư viện mạnh mẽ để xử lý các tệp Excel trong các ứng dụng .NET.
-2. **Làm thế nào để cài đặt Aspose.Cells bằng NuGet?**
-   - Sử dụng `dotnet add package Aspose.Cells` hoặc `Install-Package Aspose.Cells` trong Bảng điều khiển Quản lý gói.
-3. **Tại sao phải kiểm tra số phiên bản của thư viện?**
-   - Để đảm bảo khả năng tương thích và xác định các vấn đề tiềm ẩn phát sinh do sự không khớp giữa các phiên bản phần mềm khác nhau.
-4. **Tôi có thể sử dụng Aspose.Cells miễn phí không?**
-   - Có, bạn có thể dùng thử miễn phí để kiểm tra các tính năng trước khi mua giấy phép.
-5. **Một số vấn đề phổ biến khi sử dụng Aspose.Cells trong các dự án .NET là gì?**
-   - Các vấn đề thường gặp bao gồm thiếu phụ thuộc hoặc tham chiếu phiên bản không chính xác, có thể giải quyết bằng cách đảm bảo cài đặt và quản lý gói phù hợp.
+**Aspose.Cells dành cho .NET là gì?**  
+Một thư viện mạnh mẽ để xử lý các tệp Excel trong các ứng dụng .NET.
+
+**Làm thế nào để cài đặt Aspose.Cells bằng NuGet?**  
+Sử dụng `dotnet add package Aspose.Cells` hoặc `Install-Package Aspose.Cells` trong Bảng điều khiển Quản lý gói.
+
+**Tại sao phải kiểm tra số phiên bản của thư viện?**  
+Để đảm bảo khả năng tương thích và xác định các vấn đề tiềm ẩn phát sinh do sự không khớp giữa các phiên bản phần mềm khác nhau.
+
+**Tôi có thể sử dụng Aspose.Cells miễn phí không?**  
+Có, bạn có thể dùng thử miễn phí để kiểm tra các tính năng trước khi mua giấy phép.
+
+**Một số vấn đề phổ biến khi sử dụng Aspose.Cells trong các dự án .NET là gì?**  
+Các vấn đề thường gặp bao gồm thiếu phụ thuộc hoặc tham chiếu phiên bản không chính xác, có thể giải quyết bằng cách đảm bảo cài đặt và quản lý gói phù hợp.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/cells/net/)

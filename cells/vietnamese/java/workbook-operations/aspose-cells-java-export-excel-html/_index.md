@@ -146,20 +146,20 @@ Chúng tôi khuyến khích bạn thử nghiệm giải pháp này trong các d�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để tôi có được giấy phép tạm thời cho Aspose.Cells?**
-   - Ghé thăm [Trang giấy phép tạm thời](https://purchase.aspose.com/temporary-license/) để yêu cầu nó.
-   
-2. **Tôi có thể xuất bảng tính từ tệp Excel được lưu trữ trên ổ đĩa mạng không?**
-   - Có, hãy cung cấp đường dẫn chính xác trong mã của bạn khi truy cập tệp.
+**Làm thế nào để tôi có được giấy phép tạm thời cho Aspose.Cells?**  
+Ghé thăm [Trang giấy phép tạm thời](https://purchase.aspose.com/temporary-license/) để yêu cầu nó.
 
-3. **Nếu tệp HTML tôi xuất ra không giữ nguyên định dạng thì sao?**
-   - Kiểm tra xem bạn đã áp dụng tất cả các kiểu và định dạng cần thiết trước khi xuất.
+**Tôi có thể xuất bảng tính từ tệp Excel được lưu trữ trên ổ đĩa mạng không?**  
+Có, hãy cung cấp đường dẫn chính xác trong mã của bạn khi truy cập tệp.
 
-4. **Có hỗ trợ cho Java 8 hoặc phiên bản mới hơn không?**
-   - Aspose.Cells hỗ trợ Java 8 trở lên, đảm bảo khả năng tương thích với các môi trường hiện đại.
+**Nếu tệp HTML tôi xuất ra không giữ nguyên định dạng thì sao?**  
+Kiểm tra xem bạn đã áp dụng tất cả các kiểu và định dạng cần thiết trước khi xuất.
 
-5. **Làm sao tôi có thể xử lý các tập tin lớn một cách hiệu quả?**
-   - Sử dụng API phát trực tuyến do Aspose cung cấp để quản lý việc sử dụng bộ nhớ hiệu quả.
+**Có hỗ trợ cho Java 8 hoặc phiên bản mới hơn không?**  
+Aspose.Cells hỗ trợ Java 8 trở lên, đảm bảo khả năng tương thích với các môi trường hiện đại.
+
+**Làm sao tôi có thể xử lý các tập tin lớn một cách hiệu quả?**  
+Sử dụng API phát trực tuyến do Aspose cung cấp để quản lý việc sử dụng bộ nhớ hiệu quả.
 
 ## Tài nguyên
 

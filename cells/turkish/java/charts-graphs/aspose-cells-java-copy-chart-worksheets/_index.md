@@ -174,18 +174,6 @@ Artık Aspose.Cells for Java kullanarak çalışma sayfaları arasında **how to
 
 Bilginizi harekete geçirmek için hazırsınız? [Şimdi çözümü uygulamayı deneyin](https://reference.aspose.com/cells/java/).
 
-## SSS Bölümü
-1. **Aspose.Cells for Java ne için kullanılır?**  
-   - Excel dosyalarını programlı olarak oluşturmanıza, değiştirmenize ve dönüştürmenize olanak tanıyan bir kütüphanedir.  
-2. **Aspose.Cells'i ticari uygulamalarda kullanabilir miyim?**  
-   - Evet, ancak uygun lisansa sahip olduğunuzdan emin olun.  
-3. **Aspose.Cells ile büyük Excel dosyalarını nasıl yönetirim?**  
-   - Kullanılmayan nesneleri serbest bırakma gibi bellek yönetimi tekniklerini kullanın.  
-4. **Çalışma kitapları arasında grafik kopyalamak mümkün mü?**  
-   - Bu öğretici bir çalışma kitabı içinde kopyalamayı kapsasa da, çalışma kitapları arası işlemler için benzer yöntemler uygulanabilir.  
-5. **Aspose.Cells kullanmak için sistem gereksinimleri nelerdir?**  
-   - Uyumluluk bir Java SDK ve Java geliştirmeyi destekleyen bir IDE.
-
 ## Sıkça Sorulan Sorular
 
 **S: `addCopy` metodu grafik biçimlendirmesini korur mu?**  
@@ -202,6 +190,21 @@ E: `chart.toImage()` kullanarak grafiği bir görüntü olarak dışa aktarın v
 
 **S: Hangi Java sürümleri destekleniyor?**  
 E: Aspose.Cells for Java JDK 8 ve üzeri sürümleri destekler.
+
+**S: Aspose.Cells for Java ne için kullanılır?**  
+E: Excel dosyalarını programlı olarak oluşturmanıza, değiştirmenize ve dönüştürmenize olanak tanıyan bir kütüphanedir.  
+
+**S: Aspose.Cells'i ticari uygulamalarda kullanabilir miyim?**  
+E: Evet, ancak uygun lisansa sahip olduğunuzdan emin olun.  
+
+**S: Aspose.Cells ile büyük Excel dosyalarını nasıl yönetirim?**  
+E: Kullanılmayan nesneleri serbest bırakma gibi bellek yönetimi tekniklerini kullanın.  
+
+**S: Çalışma kitapları arasında grafik kopyalamak mümkün mü?**  
+E: Bu öğretici bir çalışma kitabı içinde kopyalamayı kapsasa da, çalışma kitapları arası işlemler için benzer yöntemler uygulanabilir.  
+
+**S: Aspose.Cells kullanmak için sistem gereksinimleri nelerdir?**  
+E: Uyumluluk bir Java SDK ve Java geliştirmeyi destekleyen bir IDE.
 
 ## Kaynaklar
 - [Aspose.Cells Documentation](https://reference.aspose.com/cells/java/)

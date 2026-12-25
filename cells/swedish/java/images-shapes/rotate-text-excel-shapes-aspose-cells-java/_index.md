@@ -172,16 +172,20 @@ I den här handledningen har vi utforskat hur man manipulerar text i former i Ex
 
 ## FAQ-sektion
 
-1. **Hur installerar jag Aspose.Cells för Java?**
-   - Installera via Maven eller Gradle enligt installationsavsnittet.
-2. **Kan jag använda den här metoden med äldre Excel-format?**
-   - Ja, Aspose.Cells stöder flera filformat, inklusive XLS och XLSX.
-3. **Vad händer om mina former överlappar varandra efter justeringar av textrotation?**
-   - Justera formegenskaperna manuellt för att säkerställa att de inte överlappar varandra.
-4. **Hur kan jag rotera text med en viss grad?**
-   - Använda `setRotationAngle` på `TextBody` för exakta vinkeljusteringar.
-5. **Finns det support tillgänglig om jag stöter på problem?**
-   - Ja, Aspose erbjuder omfattande [stöd](https://forum.aspose.com/c/cells/9).
+**Hur installerar jag Aspose.Cells för Java?**  
+Installera via Maven eller Gradle enligt installationsavsnittet.
+
+**Kan jag använda den här metoden med äldre Excel-format?**  
+Ja, Aspose.Cells stöder flera filformat, inklusive XLS och XLSX.
+
+**Vad händer om mina former överlappar varandra efter justeringar av textrotation?**  
+Justera formegenskaperna manuellt för att säkerställa att de inte överlappar varandra.
+
+**Hur kan jag rotera text med en viss grad?**  
+Använda `setRotationAngle` på `TextBody` för exakta vinkeljusteringar.
+
+**Finns det support tillgänglig om jag stöter på problem?**  
+Ja, Aspose erbjuder omfattande [stöd](https://forum.aspose.com/c/cells/9).
 
 ## Resurser
 

@@ -185,20 +185,20 @@ Je hebt nu geleerd hoe je Aspose.Cells in Java kunt instellen, Excel-bestanden k
 
 ## FAQ-sectie
 
-1. **Hoe verkrijg ik een licentie voor Aspose.Cells?**
-   - kunt beginnen met een gratis proefperiode of een tijdelijke licentie aanvragen op de Aspose-website.
+**Hoe verkrijg ik een licentie voor Aspose.Cells?**  
+kunt beginnen met een gratis proefperiode of een tijdelijke licentie aanvragen op de Aspose-website.
 
-2. **Wat zijn de systeemvereisten voor het gebruik van Aspose.Cells in Java?**
-   - Er zijn een compatibele JDK-versie en een IDE die Maven of Gradle ondersteunt vereist.
+**Wat zijn de systeemvereisten voor het gebruik van Aspose.Cells in Java?**  
+Er zijn een compatibele JDK-versie en een IDE die Maven of Gradle ondersteunt vereist.
 
-3. **Kan ik Aspose.Cells gebruiken om Excel-bestanden naar PDF te converteren?**
-   - Ja, Aspose.Cells ondersteunt het opslaan van Excel-bestanden als PDF's en andere formaten.
+**Kan ik Aspose.Cells gebruiken om Excel-bestanden naar PDF te converteren?**  
+Ja, Aspose.Cells ondersteunt het opslaan van Excel-bestanden als PDF's en andere formaten.
 
-4. **Is het mogelijk om grafieken in een Excel-bestand aan te passen met Aspose.Cells?**
-   - Jazeker, u kunt de grafiekgegevens in uw werkbladen openen en bewerken.
+**Is het mogelijk om grafieken in een Excel-bestand aan te passen met Aspose.Cells?**  
+Jazeker, u kunt de grafiekgegevens in uw werkbladen openen en bewerken.
 
-5. **Hoe kan ik grote Excel-bestanden efficiënt verwerken met Aspose.Cells?**
-   - Gebruik streamgebaseerde bewerkingen en beheer bronnen zorgvuldig voor betere prestaties.
+**Hoe kan ik grote Excel-bestanden efficiënt verwerken met Aspose.Cells?**  
+Gebruik streamgebaseerde bewerkingen en beheer bronnen zorgvuldig voor betere prestaties.
 
 ## Bronnen
 

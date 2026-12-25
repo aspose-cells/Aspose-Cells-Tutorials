@@ -143,16 +143,21 @@ Az útmutató követésével megtanultad, hogyan használhatod az Aspose.Cells f
 Próbáld ki ezeket a technikákat még ma, és tapasztald meg első kézből az automatizált Excel-feldolgozás erejét!
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells .NET-hez?**
-   - Egy hatékony könyvtár, amely lehetővé teszi az Excel-fájlok programozott kezelését .NET környezetben.
-2. **Hogyan telepíthetem az Aspose.Cells for .NET-et?**
-   - Használja a .NET CLI-t vagy a NuGet csomagkezelőt a fent részletezettek szerint.
-3. **Találhatok képleteket az Aspose.Cells segítségével?**
-   - Igen, beállíthatja a keresési beállításokat úgy, hogy adott képleteket találjon az Excel-fájljaiban.
-4. **Milyen gyakori teljesítményproblémák vannak nagy adathalmazokkal?**
-   - A hatalmas tartományokban való keresés és a nem hatékony memóriakezelés lelassíthatja a feldolgozási időt.
-5. **Hogyan vásárolhatok licencet az Aspose.Cells-hez?**
-   - Látogassa meg a [Aspose vásárlás](https://purchase.aspose.com/buy) oldal, ahol többet is megtudhat a licencelési lehetőségekről.
+
+**Mi az Aspose.Cells .NET-hez?**  
+Egy hatékony könyvtár, amely lehetővé teszi az Excel-fájlok programozott kezelését .NET környezetben.
+
+**Hogyan telepíthetem az Aspose.Cells for .NET-et?**  
+Használja a .NET CLI-t vagy a NuGet csomagkezelőt a fent részletezettek szerint.
+
+**Találhatok képleteket az Aspose.Cells segítségével?**  
+Igen, beállíthatja a keresési beállításokat úgy, hogy adott képleteket találjon az Excel-fájljaiban.
+
+**Milyen gyakori teljesítményproblémák vannak nagy adathalmazokkal?**  
+A hatalmas tartományokban való keresés és a nem hatékony memóriakezelés lelassíthatja a feldolgozási időt.
+
+**Hogyan vásárolhatok licencet az Aspose.Cells-hez?**  
+Látogassa meg a [Aspose vásárlás](https://purchase.aspose.com/buy) oldal, ahol többet is megtudhat a licencelési lehetőségekről.
 
 ## Erőforrás
 - **Dokumentáció:** Részletes útmutatók megtekintése itt: [Aspose dokumentáció](https://reference.aspose.com/cells/net/).

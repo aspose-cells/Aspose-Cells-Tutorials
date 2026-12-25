@@ -175,16 +175,20 @@ Para explorar mais os recursos do Aspose.Cells, considere mergulhar em funcional
 
 ## Seção de perguntas frequentes
 
-1. **Para que é usado o IStreamProvider?**
-   - Ele é usado para lidar com o processamento de fluxo personalizado durante exportações de arquivos, fornecendo controle sobre como e onde os dados são gravados.
-2. **Como instalar o Aspose.Cells em um projeto Maven?**
-   - Adicione o snippet de dependência fornecido acima ao seu `pom.xml`.
-3. **Posso exportar arquivos do Excel para outros formatos além de HTML?**
-   - Sim, o Aspose.Cells suporta vários formatos de arquivo, como PDF, CSV e mais.
-4. **Quais são os benefícios de usar o Aspose.Cells para Java?**
-   - Ele oferece ampla funcionalidade, alto desempenho e facilidade de uso para manipular arquivos Excel em aplicativos Java.
-5. **Como lidar com arquivos grandes do Excel de forma eficiente?**
-   - Otimize a implementação do seu provedor de fluxo para gerenciar o uso de memória de forma eficaz e considere processar dados em blocos, se necessário.
+**Para que é usado o IStreamProvider?**  
+Ele é usado para lidar com o processamento de fluxo personalizado durante exportações de arquivos, fornecendo controle sobre como e onde os dados são gravados.
+
+**Como instalar o Aspose.Cells em um projeto Maven?**  
+Adicione o snippet de dependência fornecido acima ao seu `pom.xml`.
+
+**Posso exportar arquivos do Excel para outros formatos além de HTML?**  
+Sim, o Aspose.Cells suporta vários formatos de arquivo, como PDF, CSV e mais.
+
+**Quais são os benefícios de usar o Aspose.Cells para Java?**  
+Ele oferece ampla funcionalidade, alto desempenho e facilidade de uso para manipular arquivos Excel em aplicativos Java.
+
+**Como lidar com arquivos grandes do Excel de forma eficiente?**  
+Otimize a implementação do seu provedor de fluxo para gerenciar o uso de memória de forma eficaz e considere processar dados em blocos, se necessário.
 
 ## Recursos
 

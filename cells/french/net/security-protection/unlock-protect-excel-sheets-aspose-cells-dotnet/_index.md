@@ -176,16 +176,21 @@ En suivant ce guide, vous avez appris à déverrouiller efficacement toutes les 
 Dans les prochaines étapes, explorez des fonctionnalités plus avancées d’Aspose.Cells ou intégrez ces techniques dans des applications plus volumineuses pour améliorer votre productivité.
 
 ## Section FAQ
-1. **Comment démarrer avec Aspose.Cells ?**
-   - Téléchargez la bibliothèque via NuGet et configurez un projet de base comme indiqué dans ce guide.
-2. **Puis-je déverrouiller des colonnes sans affecter d’autres paramètres ?**
-   - Oui, en ajustant uniquement le `IsLocked` propriété dans le style de chaque colonne.
-3. **Que faire si mon classeur ne s’enregistre pas correctement après l’application des styles ?**
-   - Assurez-vous d'appeler le `Save` méthode avec des paramètres et un format corrects.
-4. **Existe-t-il des limitations au verrouillage des colonnes dans Aspose.Cells ?**
-   - Le verrouillage affecte uniquement les interactions des utilisateurs ; il ne crypte ni ne sécurise les données de manière intrinsèque.
-5. **Comment puis-je protéger davantage mes feuilles de calcul ?**
-   - Combinez la protection au niveau des colonnes avec la protection par mot de passe au niveau des feuilles à l'aide de `Protect` méthode.
+
+**Comment démarrer avec Aspose.Cells ?**  
+Téléchargez la bibliothèque via NuGet et configurez un projet de base comme indiqué dans ce guide.
+
+**Puis-je déverrouiller des colonnes sans affecter d’autres paramètres ?**  
+Oui, en ajustant uniquement le `IsLocked` propriété dans le style de chaque colonne.
+
+**Que faire si mon classeur ne s’enregistre pas correctement après l’application des styles ?**  
+Assurez-vous d'appeler le `Save` méthode avec des paramètres et un format corrects.
+
+**Existe-t-il des limitations au verrouillage des colonnes dans Aspose.Cells ?**  
+Le verrouillage affecte uniquement les interactions des utilisateurs ; il ne crypte ni ne sécurise les données de manière intrinsèque.
+
+**Comment puis-je protéger davantage mes feuilles de calcul ?**  
+Combinez la protection au niveau des colonnes avec la protection par mot de passe au niveau des feuilles à l'aide de `Protect` méthode.
 
 ## Ressources
 - [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/)

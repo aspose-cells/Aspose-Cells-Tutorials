@@ -178,16 +178,20 @@ Teraz wiesz, jak importować dane z formułami do arkuszy kalkulacyjnych program
 
 ## Sekcja FAQ
 
-1. **Jak radzić sobie z dużymi zbiorami danych?**
-   - Wykorzystaj przetwarzanie wsadowe do efektywnego zarządzania wykorzystaniem pamięci.
-2. **Czy formuły mogą być dynamiczne w wielu arkuszach?**
-   - Tak, należy pamiętać o prawidłowym odwoływaniu się przy definiowaniu formuł.
-3. **Co się stanie, jeśli składnia formuły będzie niepoprawna po zaimportowaniu?**
-   - Zweryfikuj swoje `ImportTableOptions` ustawienia i ciągi formuł dla błędów.
-4. **Czy liczba formuł, które mogę zaimportować, jest ograniczona?**
-   - Wydajność może się pogorszyć w przypadku stosowania zbyt dużej liczby formuł. Należy ją optymalizować, jeśli to możliwe.
-5. **Jak rozwiązywać problemy z importem?**
-   - Sprawdź logi i upewnij się, że typy danych odpowiadają oczekiwanym formatom w Aspose.Cells.
+**Jak radzić sobie z dużymi zbiorami danych?**  
+Wykorzystaj przetwarzanie wsadowe do efektywnego zarządzania wykorzystaniem pamięci.
+
+**Czy formuły mogą być dynamiczne w wielu arkuszach?**  
+Tak, należy pamiętać o prawidłowym odwoływaniu się przy definiowaniu formuł.
+
+**Co się stanie, jeśli składnia formuły będzie niepoprawna po zaimportowaniu?**  
+Zweryfikuj swoje `ImportTableOptions` ustawienia i ciągi formuł dla błędów.
+
+**Czy liczba formuł, które mogę zaimportować, jest ograniczona?**  
+Wydajność może się pogorszyć w przypadku stosowania zbyt dużej liczby formuł. Należy ją optymalizować, jeśli to możliwe.
+
+**Jak rozwiązywać problemy z importem?**  
+Sprawdź logi i upewnij się, że typy danych odpowiadają oczekiwanym formatom w Aspose.Cells.
 
 ## Zasoby
 

@@ -131,13 +131,18 @@ Az útmutató követésével megtanultad, hogyan használhatod az Aspose.Cells-t
 - Fedezzen fel más Aspose könyvtárakat átfogó dokumentumkezelési megoldásokért.
 
 ## GYIK szekció
-1. **Hogyan telepíthetem az Aspose.Cells-t Linux környezetre?**
-   - A .NET Core segítségével C# alkalmazásokat futtathatsz, beleértve az Aspose.Cells csomaggal rendelkezőket is.
-2. **Több képet is hozzáadhatok egyetlen munkalaphoz?**
-   - Igen, hívhatsz `worksheet.Pictures.Add` többször különböző képekhez és pozíciókhoz.
-3. **Milyen képformátumokat támogat az Aspose.Cells?**
-   - Az olyan elterjedt formátumok támogatottak, mint a JPEG, PNG, BMP stb.
-4. **Hogyan biztosíthatom, hogy a munkafüzetem megfelelően mentésre kerüljön?**
-   - Ellenőrizze, hogy a kimeneti könyvtár elérési útja helyes-e, és rendelkezik-e írási jogosultságokkal.
-5. **Meg tudom változtatni egy kép méretét programozottan?**
-   - Igen, olyan tulajdonságokat használok, mint `picture.WidthScale` és `picture.HeightScale`.
+
+**Hogyan telepíthetem az Aspose.Cells-t Linux környezetre?**  
+A .NET Core segítségével C# alkalmazásokat futtathatsz, beleértve az Aspose.Cells csomaggal rendelkezőket is.
+
+**Több képet is hozzáadhatok egyetlen munkalaphoz?**  
+Igen, hívhatsz `worksheet.Pictures.Add` többször különböző képekhez és pozíciókhoz.
+
+**Milyen képformátumokat támogat az Aspose.Cells?**  
+Az olyan elterjedt formátumok támogatottak, mint a JPEG, PNG, BMP stb.
+
+**Hogyan biztosíthatom, hogy a munkafüzetem megfelelően mentésre kerüljön?**  
+Ellenőrizze, hogy a kimeneti könyvtár elérési útja helyes-e, és rendelkezik-e írási jogosultságokkal.
+
+**Meg tudom változtatni egy kép méretét programozottan?**  
+Igen, olyan tulajdonságokat használok, mint `picture.WidthScale` és `picture.HeightScale`.

@@ -136,20 +136,20 @@ Khám phá các chức năng nâng cao hơn trong [Tài liệu Aspose.Cells](htt
 
 ## Phần Câu hỏi thường gặp
 
-1. **Workbook trong Aspose.Cells là gì?**
-   - MỘT `Workbook` đại diện cho một tệp Excel có thể chứa nhiều bảng tính và mục nhập dữ liệu.
-   
-2. **Làm thế nào để thêm siêu liên kết vào một bảng tính?**
-   - Sử dụng `Hyperlinks.Add()` phương pháp với các tham chiếu ô và URL khác nhau.
+**Workbook trong Aspose.Cells là gì?**  
+MỘT `Workbook` đại diện cho một tệp Excel có thể chứa nhiều bảng tính và mục nhập dữ liệu.
 
-3. **Tôi có thể sửa đổi bảng tính hiện có thay vì tạo bảng tính mới không?**
-   - Có, tải một bảng tính hiện có bằng cách sử dụng `new Workbook("existingFile.xlsx")`.
+**Làm thế nào để thêm siêu liên kết vào một bảng tính?**  
+Sử dụng `Hyperlinks.Add()` phương pháp với các tham chiếu ô và URL khác nhau.
 
-4. **Có giới hạn nào về độ dài văn bản siêu liên kết trong Aspose.Cells không?**
-   - Nói chung không có giới hạn cứng nào, nhưng tốt nhất là nên viết văn bản ngắn gọn.
+**Tôi có thể sửa đổi bảng tính hiện có thay vì tạo bảng tính mới không?**  
+Có, tải một bảng tính hiện có bằng cách sử dụng `new Workbook("existingFile.xlsx")`.
 
-5. **Một số vấn đề thường gặp khi lưu bảng tính là gì?**
-   - Đảm bảo mọi thao tác dữ liệu đều hoàn tất và thư mục đầu ra được chỉ định chính xác.
+**Có giới hạn nào về độ dài văn bản siêu liên kết trong Aspose.Cells không?**  
+Nói chung không có giới hạn cứng nào, nhưng tốt nhất là nên viết văn bản ngắn gọn.
+
+**Một số vấn đề thường gặp khi lưu bảng tính là gì?**  
+Đảm bảo mọi thao tác dữ liệu đều hoàn tất và thư mục đầu ra được chỉ định chính xác.
 
 ## Tài nguyên
 

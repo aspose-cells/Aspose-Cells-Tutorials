@@ -154,20 +154,20 @@ De volgende stappen omvatten het verkennen van meer functies van Aspose.Cells, z
 
 ## FAQ-sectie
 
-1. **Hoe werk ik met grote Excel-bestanden met Aspose.Cells?**
-   - Gebruik efficiënte geheugenbeheertechnieken en verwerk gegevens indien mogelijk in delen.
+**Hoe werk ik met grote Excel-bestanden met Aspose.Cells?**  
+Gebruik efficiënte geheugenbeheertechnieken en verwerk gegevens indien mogelijk in delen.
 
-2. **Kan ik grafiekeigenschappen wijzigen met Aspose.Cells?**
-   - Ja, Aspose.Cells biedt uitgebreide mogelijkheden voor het manipuleren van grafieken.
+**Kan ik grafiekeigenschappen wijzigen met Aspose.Cells?**  
+Ja, Aspose.Cells biedt uitgebreide mogelijkheden voor het manipuleren van grafieken.
 
-3. **Is Microsoft Office-installatie vereist om Aspose.Cells te gebruiken?**
-   - Nee, Aspose.Cells werkt onafhankelijk van Microsoft Office.
+**Is Microsoft Office-installatie vereist om Aspose.Cells te gebruiken?**  
+Nee, Aspose.Cells werkt onafhankelijk van Microsoft Office.
 
-4. **Wat zijn de licentieopties voor Aspose.Cells?**
-   - U kunt kiezen uit een gratis proefversie, een tijdelijke licentie of een volledige licentie kopen.
+**Wat zijn de licentieopties voor Aspose.Cells?**  
+U kunt kiezen uit een gratis proefversie, een tijdelijke licentie of een volledige licentie kopen.
 
-5. **Hoe los ik problemen met het laden van werkmappen op?**
-   - Controleer of de bestandspaden correct zijn en controleer of er uitzonderingen zijn opgetreden tijdens het laden.
+**Hoe los ik problemen met het laden van werkmappen op?**  
+Controleer of de bestandspaden correct zijn en controleer of er uitzonderingen zijn opgetreden tijdens het laden.
 
 ## Bronnen
 

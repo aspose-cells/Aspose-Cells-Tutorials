@@ -125,16 +125,21 @@ Aspose.Cells ile yolculuğunuzu daha da ileriye taşımak için şunları keşfe
 Bu becerileri bir sonraki projenizde uygulamaya hazır mısınız? Bunları uygulamaya çalışın ve farkı deneyimleyin!
 
 ## SSS Bölümü
-1. **Java için Aspose.Cells ne için kullanılır?**
-   - Excel dosyalarını yönetmek için güçlü bir kütüphanedir ve büyük veri kümelerini verimli bir şekilde yönetmek için idealdir.
-2. **Büyük Excel dosyalarını okurken bellek kullanımını nasıl optimize edebilirim?**
-   - Kullanmak `MemorySetting.MEMORY_PREFERENCE` Belleği etkili bir şekilde yönetmek için yükleme seçeneklerinizde.
-3. **Aspose.Cells farklı Excel formatlarını işleyebilir mi?**
-   - Evet, XLSX ve CSV dahil olmak üzere çeşitli Excel dosya formatlarını destekler.
-4. **Java için Aspose.Cells'i kullanmanın herhangi bir maliyeti var mı?**
-   - Ücretsiz deneme sürümü mevcut; deneme süresinin ötesinde tüm özellikler için lisans satın almanız gerekiyor.
-5. **Aspose.Cells hakkında daha fazla kaynağı nerede bulabilirim?**
-   - Şuna bir göz atın: [resmi belgeler](https://reference.aspose.com/cells/java/) ve aşağıda listelenen diğer kaynaklar.
+
+**Java için Aspose.Cells ne için kullanılır?**  
+Excel dosyalarını yönetmek için güçlü bir kütüphanedir ve büyük veri kümelerini verimli bir şekilde yönetmek için idealdir.
+
+**Büyük Excel dosyalarını okurken bellek kullanımını nasıl optimize edebilirim?**  
+Kullanmak `MemorySetting.MEMORY_PREFERENCE` Belleği etkili bir şekilde yönetmek için yükleme seçeneklerinizde.
+
+**Aspose.Cells farklı Excel formatlarını işleyebilir mi?**  
+Evet, XLSX ve CSV dahil olmak üzere çeşitli Excel dosya formatlarını destekler.
+
+**Java için Aspose.Cells'i kullanmanın herhangi bir maliyeti var mı?**  
+Ücretsiz deneme sürümü mevcut; deneme süresinin ötesinde tüm özellikler için lisans satın almanız gerekiyor.
+
+**Aspose.Cells hakkında daha fazla kaynağı nerede bulabilirim?**  
+Şuna bir göz atın: [resmi belgeler](https://reference.aspose.com/cells/java/) ve aşağıda listelenen diğer kaynaklar.
 
 ## Kaynaklar
 - Belgeler: [Java için Aspose.Cells](https://reference.aspose.com/cells/java/)

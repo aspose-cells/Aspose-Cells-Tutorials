@@ -139,20 +139,20 @@ Artık Aspose.Cells for Java kullanarak Excel dosyalarını XPS formatına nası
 
 ## SSS Bölümü
 
-1. **XPS'e geçmenin faydası nedir?**
-   - XPS, platformlar arasında belge doğruluğunu korumak için ideal olan sabit düzenli bir biçimdir.
-   
-2. **Birden fazla sayfayı aynı anda dönüştürebilir miyim?**
-   - Evet, XPS tüm çalışma kitabını kaydederken tüm sayfaları toplu olarak işler.
+**XPS'e geçmenin faydası nedir?**  
+XPS, platformlar arasında belge doğruluğunu korumak için ideal olan sabit düzenli bir biçimdir.
 
-3. **Büyük dosyaları nasıl verimli bir şekilde yönetebilirim?**
-   - Bellek yönetim tekniklerini kullanın ve kalite ile performansı dengelemek için görüntü ayarlarını optimize edin.
+**Birden fazla sayfayı aynı anda dönüştürebilir miyim?**  
+Evet, XPS tüm çalışma kitabını kaydederken tüm sayfaları toplu olarak işler.
 
-4. **Aspose.Cells .NET ile uyumlu mu?**
-   - Bu eğitim Java'ya odaklansa da, Aspose.Cells .NET uygulamalarını da sorunsuz bir şekilde destekler.
+**Büyük dosyaları nasıl verimli bir şekilde yönetebilirim?**  
+Bellek yönetim tekniklerini kullanın ve kalite ile performansı dengelemek için görüntü ayarlarını optimize edin.
 
-5. **Çıktı XPS dosyam çok büyük olursa ne olur?**
-   - Çözünürlüğü ve sıkıştırmayı ayarlayın `ImageOrPrintOptions` kaliteyi düşürmeden dosya boyutunu küçültmek.
+**Aspose.Cells .NET ile uyumlu mu?**  
+Bu eğitim Java'ya odaklansa da, Aspose.Cells .NET uygulamalarını da sorunsuz bir şekilde destekler.
+
+**Çıktı XPS dosyam çok büyük olursa ne olur?**  
+Çözünürlüğü ve sıkıştırmayı ayarlayın `ImageOrPrintOptions` kaliteyi düşürmeden dosya boyutunu küçültmek.
 
 ## Kaynaklar
 

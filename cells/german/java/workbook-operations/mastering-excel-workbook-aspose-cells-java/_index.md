@@ -232,16 +232,20 @@ Für weitere Informationen können Sie erweiterte Funktionen wie Diagrammbearbei
 
 ## FAQ-Bereich
 
-1. **Wie installiere ich Aspose.Cells für Java?**
-   - Sie können es wie oben beschrieben mit Maven oder Gradle in Ihr Projekt einbinden.
-2. **Kann ich mehrere Zellen gleichzeitig formatieren?**
-   - Ja, iterieren Sie über einen Zellbereich und wenden Sie Stile programmgesteuert an.
-3. **Was passiert, wenn meine Arbeitsmappe zu groß ist, um sie effizient zu verarbeiten?**
-   - Verwenden Sie Streaming-Methoden und stellen Sie sicher, dass Sie den Speicher entsprechend verwalten.
-4. **Ist Aspose.Cells mit allen Java-Versionen kompatibel?**
-   - Es wurde auf JDK 8 und höher getestet. Überprüfen Sie jedoch immer die Kompatibilität für Ihr spezifisches Setup.
-5. **Kann ich diese Bibliothek in kommerziellen Anwendungen verwenden?**
-   - Ja, aber stellen Sie sicher, dass Sie die entsprechende Lizenz von Aspose erhalten.
+**Wie installiere ich Aspose.Cells für Java?**  
+Sie können es wie oben beschrieben mit Maven oder Gradle in Ihr Projekt einbinden.
+
+**Kann ich mehrere Zellen gleichzeitig formatieren?**  
+Ja, iterieren Sie über einen Zellbereich und wenden Sie Stile programmgesteuert an.
+
+**Was passiert, wenn meine Arbeitsmappe zu groß ist, um sie effizient zu verarbeiten?**  
+Verwenden Sie Streaming-Methoden und stellen Sie sicher, dass Sie den Speicher entsprechend verwalten.
+
+**Ist Aspose.Cells mit allen Java-Versionen kompatibel?**  
+Es wurde auf JDK 8 und höher getestet. Überprüfen Sie jedoch immer die Kompatibilität für Ihr spezifisches Setup.
+
+**Kann ich diese Bibliothek in kommerziellen Anwendungen verwenden?**  
+Ja, aber stellen Sie sicher, dass Sie die entsprechende Lizenz von Aspose erhalten.
 
 ## Keyword-Empfehlungen
 - Primäres Schlüsselwort: "Aspose.Cells Java"

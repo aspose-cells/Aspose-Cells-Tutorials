@@ -149,20 +149,20 @@ System.out.println("Is Smart Art Shape: " + sh.isSmartArt());
 
 ## 常見問題部分
 
-1. **如何處理工作表中的多個形狀？**
-   - 使用以下方法迭代形狀集合 `ws.getShapes().toArray()` 單獨處理每一個。
+**如何處理工作表中的多個形狀？**  
+使用以下方法迭代形狀集合 `ws.getShapes().toArray()` 單獨處理每一個。
 
-2. **我也可以檢測其他類型的形狀嗎？**
-   - 是的，Aspose.Cells 提供以下方法 `isChart()`， `isTextBox()`等，用於檢測各種形狀類型。
+**我也可以檢測其他類型的形狀嗎？**  
+是的，Aspose.Cells 提供以下方法 `isChart()`， `isTextBox()`等，用於檢測各種形狀類型。
 
-3. **如果我的 Excel 檔案不包含任何 SmartArt 形狀呢？**
-   - 此方法將傳回 false，表示檢查的形狀集合中不存在 SmartArt。
+**如果我的 Excel 檔案不包含任何 SmartArt 形狀呢？**  
+此方法將傳回 false，表示檢查的形狀集合中不存在 SmartArt。
 
-4. **如何將 Aspose.Cells 與其他 Java 應用程式整合？**
-   - 使用 Aspose 的綜合 API 無縫處理應用程式內的 Excel 操作。
+**如何將 Aspose.Cells 與其他 Java 應用程式整合？**  
+使用 Aspose 的綜合 API 無縫處理應用程式內的 Excel 操作。
 
-5. **我可以處理的 Excel 檔案大小有限制嗎？**
-   - 雖然沒有明確的檔案大小限制，但處理大檔案可能需要額外的記憶體管理策略。
+**我可以處理的 Excel 檔案大小有限制嗎？**  
+雖然沒有明確的檔案大小限制，但處理大檔案可能需要額外的記憶體管理策略。
 
 ## 資源
 

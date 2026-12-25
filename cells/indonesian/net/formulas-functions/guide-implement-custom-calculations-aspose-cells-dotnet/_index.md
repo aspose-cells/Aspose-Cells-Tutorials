@@ -146,16 +146,20 @@ Dengan menerapkan mesin kalkulasi kustom dengan Aspose.Cells untuk .NET, Anda me
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells?**
-   - Pustaka .NET komprehensif yang memungkinkan manipulasi lembar kerja Excel secara terprogram.
-2. **Bagaimana cara menangani kumpulan data besar dengan perhitungan khusus?**
-   - Optimalkan dengan membatasi logika kompleks dan memantau penggunaan memori secara ketat.
-3. **Bisakah saya menggunakan pendekatan ini dalam aplikasi web?**
-   - Ya, integrasikan Aspose.Cells ke dalam proses backend Anda untuk menangani perhitungan spreadsheet.
-4. **Lisensi apa yang tersedia untuk Aspose.Cells?**
-   - Uji coba gratis, lisensi sementara untuk pengujian, dan lisensi penuh untuk penggunaan produksi.
-5. **Di mana saya dapat menemukan lebih banyak contoh penggunaan perhitungan khusus?**
-   - Ellenőrizze a [Aspose dokumentáció](https://reference.aspose.com/cells/net/) átfogó útmutatókért és kódmintákért.
+**Mi az Aspose.Cells?**  
+Pustaka .NET komprehensif yang memungkinkan manipulasi lembar kerja Excel secara terprogram.
+
+**Bagaimana cara menangani kumpulan data besar dengan perhitungan khusus?**  
+Optimalkan dengan membatasi logika kompleks dan memantau penggunaan memori secara ketat.
+
+**Bisakah saya menggunakan pendekatan ini dalam aplikasi web?**  
+Ya, integrasikan Aspose.Cells ke dalam proses backend Anda untuk menangani perhitungan spreadsheet.
+
+**Lisensi apa yang tersedia untuk Aspose.Cells?**  
+Uji coba gratis, lisensi sementara untuk pengujian, dan lisensi penuh untuk penggunaan produksi.
+
+**Di mana saya dapat menemukan lebih banyak contoh penggunaan perhitungan khusus?**  
+Ellenőrizze a [Aspose dokumentáció](https://reference.aspose.com/cells/net/) átfogó útmutatókért és kódmintákért.
 
 ## Erőforrás
 

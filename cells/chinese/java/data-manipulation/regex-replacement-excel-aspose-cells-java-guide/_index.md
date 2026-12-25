@@ -146,16 +146,20 @@ workbook.save(outDir + "/RegexReplace_out.xlsx");
 
 ## 常见问题解答部分
 
-1. **如何配置正则表达式选项以区分大小写？**
-   - 使用 `replace.setCaseSensitive(true);` 启用区分大小写的替换。
-2. **我可以替换工作簿中多个工作表上的文本吗？**
-   - 是的，提供的代码片段会替换整个工作簿中所有可访问单元格的文本。
-3. **如果我的正则表达式模式没有按预期工作怎么办？**
-   - 仔细检查您的模式语法并确保它正确地转义为 Java 的正则表达式引擎。
-4. **在哪里可以找到有关 Aspose.Cells 的其他资源？**
-   - 访问 [Aspose 文档](https://reference.aspose.com/cells/java/) 以获得全面的指南和示例。
-5. **有没有办法在不购买许可证的情况下测试我的实施？**
-   - 是的，请先从免费试用开始 [获取免费试用](https://releases。aspose.com/cells/java/).
+**如何配置正则表达式选项以区分大小写？**  
+使用 `replace.setCaseSensitive(true);` 启用区分大小写的替换。
+
+**我可以替换工作簿中多个工作表上的文本吗？**  
+是的，提供的代码片段会替换整个工作簿中所有可访问单元格的文本。
+
+**如果我的正则表达式模式没有按预期工作怎么办？**  
+仔细检查您的模式语法并确保它正确地转义为 Java 的正则表达式引擎。
+
+**在哪里可以找到有关 Aspose.Cells 的其他资源？**  
+访问 [Aspose 文档](https://reference.aspose.com/cells/java/) 以获得全面的指南和示例。
+
+**有没有办法在不购买许可证的情况下测试我的实施？**  
+是的，请先从免费试用开始 [获取免费试用](https://releases。aspose.com/cells/java/).
 
 ## 资源
 - 文档： [Aspose.Cells Java文档](https://reference.aspose.com/cells/java/)

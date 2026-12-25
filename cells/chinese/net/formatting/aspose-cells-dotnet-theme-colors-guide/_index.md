@@ -127,20 +127,21 @@ workbook.Save(dataDir + "output.out.xlsx");
 深入研究 Aspose.Cells 的广泛文档并尝试更复杂的样式选项，探索其更多功能。
 
 ## 常见问题解答部分（H2）
-1. **什么是主题颜色？**
-   - 主题颜色是预定义的调色板，可确保不同版本的 Excel 文档之间的视觉一致性。
 
-2. **如何将多种样式应用于单元格？**
-   - 在应用样式属性之前，先将它们链接在一起，使用 `SetStyle()`。
+**什么是主题颜色？**  
+主题颜色是预定义的调色板，可确保不同版本的 Excel 文档之间的视觉一致性。
 
-3. **我可以将 Aspose.Cells 与 .NET Core 一起使用吗？**
-   - 是的，Aspose.Cells 与 .NET Framework 和 .NET Core 应用程序兼容。
+**如何将多种样式应用于单元格？**  
+在应用样式属性之前，先将它们链接在一起，使用 `SetStyle()`。
 
-4. **如果我的文件无法正确保存怎么办？**
-   - 确保您具有将文件写入磁盘的正确权限，并且代码中没有语法错误。
+**我可以将 Aspose.Cells 与 .NET Core 一起使用吗？**  
+是的，Aspose.Cells 与 .NET Framework 和 .NET Core 应用程序兼容。
 
-5. **是否可以使用 Aspose.Cells 自动生成 Excel 报告？**
-   - 当然！Aspose.Cells提供了一个强大的框架，用于自动执行Excel中的各种任务，包括报告生成。
+**如果我的文件无法正确保存怎么办？**  
+确保您具有将文件写入磁盘的正确权限，并且代码中没有语法错误。
+
+**是否可以使用 Aspose.Cells 自动生成 Excel 报告？**  
+当然！Aspose.Cells提供了一个强大的框架，用于自动执行Excel中的各种任务，包括报告生成。
 
 ## 资源
 - [文档](https://reference.aspose.com/cells/net/)

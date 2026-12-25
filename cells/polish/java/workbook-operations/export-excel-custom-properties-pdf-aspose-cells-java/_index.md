@@ -131,20 +131,21 @@ Nauczyłeś się, jak eksportować niestandardowe właściwości z pliku Excel d
 **Następne kroki**:Eksperymentuj z innymi funkcjonalnościami Aspose.Cells, aby rozszerzyć możliwości swoich aplikacji Java.
 
 ## Sekcja FAQ
-1. **Jaka jest różnica pomiędzy właściwościami niestandardowymi w programie Excel a właściwościami standardowymi?**
-   - Właściwości niestandardowe to zdefiniowane przez użytkownika pola metadanych, dodawane w celu przechowywania określonych informacji, natomiast właściwości standardowe obejmują wbudowane szczegóły, takie jak autor i tytuł.
-   
-2. **Jak mogę wydajnie obsługiwać duże pliki Excela za pomocą Aspose.Cells?**
-   - Stosuj techniki zarządzania pamięcią, takie jak szybkie usuwanie obiektów, aby zapobiegać nadmiernemu wykorzystaniu pamięci.
 
-3. **Czy mogę eksportować właściwości niestandardowe, korzystając z wersji próbnej Aspose.Cells?**
-   - Tak, ale niektóre funkcje mogą być ograniczone bez stosowania ważnego pliku licencji.
+**Jaka jest różnica pomiędzy właściwościami niestandardowymi w programie Excel a właściwościami standardowymi?**  
+Właściwości niestandardowe to zdefiniowane przez użytkownika pola metadanych, dodawane w celu przechowywania określonych informacji, natomiast właściwości standardowe obejmują wbudowane szczegóły, takie jak autor i tytuł.
 
-4. **Jakie są korzyści z eksportowania metadanych z programu Excel do pliku PDF?**
-   - Jest to nieedytowalny format udostępniania i archiwizowania metadanych, gwarantujący spójność na różnych platformach.
+**Jak mogę wydajnie obsługiwać duże pliki Excela za pomocą Aspose.Cells?**  
+Stosuj techniki zarządzania pamięcią, takie jak szybkie usuwanie obiektów, aby zapobiegać nadmiernemu wykorzystaniu pamięci.
 
-5. **Czy można zautomatyzować ten proces w trybie wsadowym?**
-   - Oczywiście! Możesz napisać skrypt tych kroków w Javie, aby programowo obsługiwać wiele plików.
+**Czy mogę eksportować właściwości niestandardowe, korzystając z wersji próbnej Aspose.Cells?**  
+Tak, ale niektóre funkcje mogą być ograniczone bez stosowania ważnego pliku licencji.
+
+**Jakie są korzyści z eksportowania metadanych z programu Excel do pliku PDF?**  
+Jest to nieedytowalny format udostępniania i archiwizowania metadanych, gwarantujący spójność na różnych platformach.
+
+**Czy można zautomatyzować ten proces w trybie wsadowym?**  
+Oczywiście! Możesz napisać skrypt tych kroków w Javie, aby programowo obsługiwać wiele plików.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/java/)

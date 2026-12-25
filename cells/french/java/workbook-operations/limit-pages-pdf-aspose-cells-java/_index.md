@@ -115,16 +115,20 @@ Pour approfondir vos connaissances, explorez les fonctionnalités supplémentair
 
 ## Section FAQ
 
-1. **Comment démarrer avec Aspose.Cells ?**
-   - Commencez par télécharger la bibliothèque et l’intégrer dans votre projet Java à l’aide de Maven ou Gradle.
-2. **Puis-je limiter les pages à des plages non séquentielles ?**
-   - Oui, vous pouvez définir des index de page spécifiques pour y parvenir.
-3. **Que se passe-t-il si mon PDF contient toujours toutes les pages ?**
-   - Vérifiez votre `PdfSaveOptions` configuration pour des paramètres d'index et de comptage corrects.
-4. **Existe-t-il un moyen de prévisualiser le PDF avant de l'enregistrer ?**
-   - Vous pourriez avoir besoin de bibliothèques ou d’outils supplémentaires pour afficher les aperçus, car Aspose.Cells se concentre sur la création et la manipulation de fichiers.
-5. **Comment puis-je gérer les problèmes de licence avec Aspose.Cells ?**
-   - Utilisez l'essai gratuit pour un test initial, puis demandez une licence temporaire si nécessaire avant d'acheter.
+**Comment démarrer avec Aspose.Cells ?**  
+Commencez par télécharger la bibliothèque et l’intégrer dans votre projet Java à l’aide de Maven ou Gradle.
+
+**Puis-je limiter les pages à des plages non séquentielles ?**  
+Oui, vous pouvez définir des index de page spécifiques pour y parvenir.
+
+**Que se passe-t-il si mon PDF contient toujours toutes les pages ?**  
+Vérifiez votre `PdfSaveOptions` configuration pour des paramètres d'index et de comptage corrects.
+
+**Existe-t-il un moyen de prévisualiser le PDF avant de l'enregistrer ?**  
+Vous pourriez avoir besoin de bibliothèques ou d’outils supplémentaires pour afficher les aperçus, car Aspose.Cells se concentre sur la création et la manipulation de fichiers.
+
+**Comment puis-je gérer les problèmes de licence avec Aspose.Cells ?**  
+Utilisez l'essai gratuit pour un test initial, puis demandez une licence temporaire si nécessaire avant d'acheter.
 
 ## Ressources
 - **Documentation**: [Documentation Java d'Aspose.Cells](https://reference.aspose.com/cells/java/)

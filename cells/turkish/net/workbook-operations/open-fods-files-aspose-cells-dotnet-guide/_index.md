@@ -81,16 +81,22 @@ Tebrikler! Aspose.Cells for .NET kullanarak FODS dosyalarını nasıl açacağı
 - Uygulamanızın yeteneklerini geliştirmek için Aspose.Cells'i diğer sistemlerle entegre edin.
 Becerilerinizi bir üst seviyeye taşımaya hazır mısınız? Bu teknikleri bugün projelerinizde uygulamaya çalışın!
 ## SSS Bölümü (H2)
-1. **FODS dosyası nedir ve neden kullanılır?**
-   - FODS dosyası, endüstriyel ortamlarda veri alışverişi için kullanılan düz bir OPC belge yapısıdır. Basitliği ve çeşitli sistemlerle uyumluluğu nedeniyle tercih edilir.
-2. **Büyük FODS dosyalarını nasıl verimli bir şekilde işleyebilirim?**
-   - Dosyaları parçalar halinde işleyerek ve verimli G/Ç işlemlerini kullanarak bellek kullanımını optimize edin.
-3. **Aspose.Cells diğer dosya formatlarını da destekler mi?**
-   - Evet, Aspose.Cells Excel, CSV ve daha fazlası dahil olmak üzere çok çeşitli dosya biçimlerini destekler.
-4. **Aspose.Cells'i kullanmak için sistem gereksinimleri nelerdir?**
-   - .NET Framework 4.6.1+ veya .NET Core 2.0+ ile, Visual Studio veya eşdeğer IDE'lerle uyumludur.
-5. **Sorunla karşılaşırsam destek alabileceğim bir yer var mı?**
-   - Evet, yardım bulabilirsiniz [Aspose forumları](https://forum.aspose.com/c/cells/9).
+
+**FODS dosyası nedir ve neden kullanılır?**  
+FODS dosyası, endüstriyel ortamlarda veri alışverişi için kullanılan düz bir OPC belge yapısıdır. Basitliği ve çeşitli sistemlerle uyumluluğu nedeniyle tercih edilir.
+
+**Büyük FODS dosyalarını nasıl verimli bir şekilde işleyebilirim?**  
+Dosyaları parçalar halinde işleyerek ve verimli G/Ç işlemlerini kullanarak bellek kullanımını optimize edin.
+
+**Aspose.Cells diğer dosya formatlarını da destekler mi?**  
+Evet, Aspose.Cells Excel, CSV ve daha fazlası dahil olmak üzere çok çeşitli dosya biçimlerini destekler.
+
+**Aspose.Cells'i kullanmak için sistem gereksinimleri nelerdir?**  
+.NET Framework 4.6.1+ veya .NET Core 2.0+ ile, Visual Studio veya eşdeğer IDE'lerle uyumludur.
+
+**Sorunla karşılaşırsam destek alabileceğim bir yer var mı?**  
+Evet, yardım bulabilirsiniz [Aspose forumları](https://forum.aspose.com/c/cells/9).
+
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Cells .NET Belgeleri](https://reference.aspose.com/cells/net/)
 - **İndirmek**: [Aspose.Cells İndirmeleri](https://releases.aspose.com/cells/net/)

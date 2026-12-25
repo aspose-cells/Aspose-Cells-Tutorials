@@ -109,16 +109,21 @@ Anda kini telah menguasai pengelolaan dan tampilan posisi absolut bentuk dalam l
 Siap untuk mengembangkan keterampilan Anda lebih jauh? Terapkan solusi ini dalam proyek Anda berikutnya dan lihat perbedaannya!
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells .NET-hez?**
-   - Pustaka lengkap untuk mengelola file Excel dalam aplikasi .NET, menawarkan berbagai fitur termasuk pemosisian bentuk.
-2. **Használhatom az Aspose.Cells-t .NET Core-ral?**
-   - Ya, Aspose.Cells mendukung proyek .NET Framework dan .NET Core.
-3. **Bagaimana saya dapat menyesuaikan posisi beberapa bentuk sekaligus?**
-   - Memanfaatkan loop untuk mengulang kumpulan bentuk dalam lembar kerja untuk pemrosesan batch.
-4. **Apa saja penggunaan umum untuk posisi bentuk di file Excel?**
-   - Mendesain templat, menyesuaikan laporan, dan menyempurnakan visualisasi data.
-5. **Van elérhető támogatás, ha problémákba ütközöm?**
-   - Ya, Aspose menawarkan dokumentasi terperinci dan forum pengguna aktif untuk pemecahan masalah dan tips.
+
+**Mi az Aspose.Cells .NET-hez?**  
+Pustaka lengkap untuk mengelola file Excel dalam aplikasi .NET, menawarkan berbagai fitur termasuk pemosisian bentuk.
+
+**Használhatom az Aspose.Cells-t .NET Core-ral?**  
+Ya, Aspose.Cells mendukung proyek .NET Framework dan .NET Core.
+
+**Bagaimana saya dapat menyesuaikan posisi beberapa bentuk sekaligus?**  
+Memanfaatkan loop untuk mengulang kumpulan bentuk dalam lembar kerja untuk pemrosesan batch.
+
+**Apa saja penggunaan umum untuk posisi bentuk di file Excel?**  
+Mendesain templat, menyesuaikan laporan, dan menyempurnakan visualisasi data.
+
+**Van elérhető támogatás, ha problémákba ütközöm?**  
+Ya, Aspose menawarkan dokumentasi terperinci dan forum pengguna aktif untuk pemecahan masalah dan tips.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/net/)

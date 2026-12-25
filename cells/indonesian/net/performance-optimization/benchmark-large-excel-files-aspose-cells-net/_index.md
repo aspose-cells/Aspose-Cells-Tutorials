@@ -164,16 +164,20 @@ Jelajahi fitur tambahan Aspose.Cells untuk lebih meningkatkan kemampuan pemroses
 
 ## GYIK szekció
 
-1. **Bagaimana cara menangani file yang sangat besar dengan Aspose.Cells?**
-   - Gunakan pemrosesan potongan dan optimalkan penggunaan memori untuk penanganan yang lebih baik.
-2. **Bisakah Aspose.Cells diintegrasikan ke dalam aplikasi web?**
-   - Ya, dapat diintegrasikan secara mulus untuk tugas pemrosesan backend.
-3. **Milyen licencelési lehetőségek vannak az Aspose.Cells-hez?**
-   - Pilihannya mencakup uji coba gratis, lisensi sementara, atau pembelian langganan.
-4. **Van elérhető támogatás, ha problémákba ütközöm?**
-   - Anda dapat menemukan bantuan di [Aspose Fórum](https://forum.aspose.com/c/cells/9).
-5. **Bisakah Aspose.Cells menangani berbagai format Excel?**
-   - Ya, ini mendukung berbagai format termasuk XLSX, XLSB, dan CSV.
+**Bagaimana cara menangani file yang sangat besar dengan Aspose.Cells?**  
+Gunakan pemrosesan potongan dan optimalkan penggunaan memori untuk penanganan yang lebih baik.
+
+**Bisakah Aspose.Cells diintegrasikan ke dalam aplikasi web?**  
+Ya, dapat diintegrasikan secara mulus untuk tugas pemrosesan backend.
+
+**Milyen licencelési lehetőségek vannak az Aspose.Cells-hez?**  
+Pilihannya mencakup uji coba gratis, lisensi sementara, atau pembelian langganan.
+
+**Van elérhető támogatás, ha problémákba ütközöm?**  
+Anda dapat menemukan bantuan di [Aspose Fórum](https://forum.aspose.com/c/cells/9).
+
+**Bisakah Aspose.Cells menangani berbagai format Excel?**  
+Ya, ini mendukung berbagai format termasuk XLSX, XLSB, dan CSV.
 
 ## Erőforrás
 

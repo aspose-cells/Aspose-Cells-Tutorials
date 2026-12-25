@@ -131,20 +131,21 @@ Bu eğitim, Aspose.Cells kullanarak .NET çalışma kitaplarında ve çalışma 
 **Harekete Geçme Çağrısı:** Verimliliğinizi ilk elden artırmak için bu çözümleri uygulamayı deneyin!
 
 ## SSS Bölümü
-1. **Aspose.Cells Nedir?**
-   - Excel dosyalarıyla çalışmak için güçlü bellek optimizasyon özellikleri sunan bir .NET kütüphanesi.
 
-2. **Aspose.Cells lisansını nasıl edinebilirim?**
-   - Ücretsiz deneme veya geçici lisans edinin [Aspose Satın Alma](https://purchase.aspose.com/temporary-license/).
+**Aspose.Cells Nedir?**  
+Excel dosyalarıyla çalışmak için güçlü bellek optimizasyon özellikleri sunan bir .NET kütüphanesi.
 
-3. **Aspose.Cells'i ticari projelerde kullanabilir miyim?**
-   - Evet, ancak ticari kullanım için lisans satın almanız gerekir.
+**Aspose.Cells lisansını nasıl edinebilirim?**  
+Ücretsiz deneme veya geçici lisans edinin [Aspose Satın Alma](https://purchase.aspose.com/temporary-license/).
 
-4. **Bellek tercihlerini ayarlarken karşılaşılan yaygın sorunlar nelerdir?**
-   - Doğru kütüphane yapılandırmasını sağlayın ve dizin yollarını doğrulayın.
+**Aspose.Cells'i ticari projelerde kullanabilir miyim?**  
+Evet, ancak ticari kullanım için lisans satın almanız gerekir.
 
-5. **Aspose.Cells kullanımı hakkında daha fazla kaynağı nerede bulabilirim?**
-   - Ziyaret etmek [Aspose Belgeleri](https://reference.aspose.com/cells/net/) Kapsamlı kılavuzlar ve örnekler için.
+**Bellek tercihlerini ayarlarken karşılaşılan yaygın sorunlar nelerdir?**  
+Doğru kütüphane yapılandırmasını sağlayın ve dizin yollarını doğrulayın.
+
+**Aspose.Cells kullanımı hakkında daha fazla kaynağı nerede bulabilirim?**  
+Ziyaret etmek [Aspose Belgeleri](https://reference.aspose.com/cells/net/) Kapsamlı kılavuzlar ve örnekler için.
 
 ## Kaynaklar
 - **Belgeler:** Kapsamlı kılavuzlar ve API referansları [Aspose Belgeleri](https://reference.aspose.com/cells/net/).

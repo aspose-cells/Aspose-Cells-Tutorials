@@ -134,20 +134,20 @@ Versuchen Sie, die Lösung selbst zu implementieren und sehen Sie, wie sie Ihre 
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Cells für .NET?**
-   - Eine leistungsstarke Bibliothek zur programmgesteuerten Verwaltung von Excel-Dateien, die es Entwicklern ermöglicht, Arbeitsblätter in .NET-Anwendungen zu erstellen, zu bearbeiten und zu rendern.
+**Was ist Aspose.Cells für .NET?**  
+Eine leistungsstarke Bibliothek zur programmgesteuerten Verwaltung von Excel-Dateien, die es Entwicklern ermöglicht, Arbeitsblätter in .NET-Anwendungen zu erstellen, zu bearbeiten und zu rendern.
 
-2. **Wie stelle ich sicher, dass mein Arbeitsblatt perfekt auf eine Seite passt?**
-   - Nutzen Sie die `FitToPagesWide` Eigenschaft neben Skalierungsberechnungen, um den Inhalt entsprechend anzupassen.
+**Wie stelle ich sicher, dass mein Arbeitsblatt perfekt auf eine Seite passt?**  
+Nutzen Sie die `FitToPagesWide` Eigenschaft neben Skalierungsberechnungen, um den Inhalt entsprechend anzupassen.
 
-3. **Kann Aspose.Cells große Excel-Dateien effizient verarbeiten?**
-   - Ja, es ist auf Leistung optimiert und verfügt über Funktionen, die für die effektive Verwaltung ressourcenintensiver Aufgaben entwickelt wurden.
+**Kann Aspose.Cells große Excel-Dateien effizient verarbeiten?**  
+Ja, es ist auf Leistung optimiert und verfügt über Funktionen, die für die effektive Verwaltung ressourcenintensiver Aufgaben entwickelt wurden.
 
-4. **Welche Lizenzierungsoptionen sind für Aspose.Cells verfügbar?**
-   - Sie können mit einer kostenlosen Testversion beginnen und bei Bedarf auf eine temporäre oder Volllizenz upgraden.
+**Welche Lizenzierungsoptionen sind für Aspose.Cells verfügbar?**  
+Sie können mit einer kostenlosen Testversion beginnen und bei Bedarf auf eine temporäre oder Volllizenz upgraden.
 
-5. **Wo finde ich weitere Ressourcen zu Aspose.Cells?**
-   - Besuchen Sie die [offizielle Dokumentation](https://reference.aspose.com/cells/net/) für umfassende Anleitungen und Beispiele.
+**Wo finde ich weitere Ressourcen zu Aspose.Cells?**  
+Besuchen Sie die [offizielle Dokumentation](https://reference.aspose.com/cells/net/) für umfassende Anleitungen und Beispiele.
 
 ## Ressourcen
 - **Dokumentation**: Entdecken Sie detaillierte Anleitungen unter [Aspose-Dokumentation](https://reference.aspose.com/cells/net/).

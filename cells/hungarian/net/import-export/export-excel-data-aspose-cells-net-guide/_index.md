@@ -143,20 +143,20 @@ Mostanra már alaposan ismernie kell az Excelből történő adatexportálást a
 
 ## GYIK szekció
 
-1. **Milyen rendszerkövetelmények szükségesek az Aspose.Cells .NET használatához?**
-   - Windows környezet telepített .NET-keretrendszerrel vagy .NET Core-ral.
-   
-2. **Használhatom az Aspose.Cells-t nagy Excel fájlok hatékony kezelésére?**
-   - Igen, úgy tervezték, hogy kiterjedt adathalmazokat kezeljen optimalizált memóriahasználattal.
+**Milyen rendszerkövetelmények szükségesek az Aspose.Cells .NET használatához?**  
+Windows környezet telepített .NET-keretrendszerrel vagy .NET Core-ral.
 
-3. **Van támogatás az Excel-képletek olvasásához és írásához az Aspose.Cells használatával?**
-   - Abszolút! Az Aspose.Cells az Excel számos funkcióját támogatja, beleértve a képletszámításokat is.
+**Használhatom az Aspose.Cells-t nagy Excel fájlok hatékony kezelésére?**  
+Igen, úgy tervezték, hogy kiterjedt adathalmazokat kezeljen optimalizált memóriahasználattal.
 
-4. **Hogyan kezeljem a rejtett sorokat/oszlopokat adattáblák exportálásakor?**
-   - Használd a `PlotVisibleColumns` lehetőség az exportálásból való kizárásra.
+**Van támogatás az Excel-képletek olvasásához és írásához az Aspose.Cells használatával?**  
+Abszolút! Az Aspose.Cells az Excel számos funkcióját támogatja, beleértve a képletszámításokat is.
 
-5. **Milyen típusú licencek érhetők el az Aspose.Cells .NET-hez?**
-   - Választhat ideiglenes licenc, ingyenes próbaverzió vagy teljes licenc vásárlása közül kereskedelmi használatra.
+**Hogyan kezeljem a rejtett sorokat/oszlopokat adattáblák exportálásakor?**  
+Használd a `PlotVisibleColumns` lehetőség az exportálásból való kizárásra.
+
+**Milyen típusú licencek érhetők el az Aspose.Cells .NET-hez?**  
+Választhat ideiglenes licenc, ingyenes próbaverzió vagy teljes licenc vásárlása közül kereskedelmi használatra.
 
 ## Erőforrás
 

@@ -129,16 +129,21 @@ Esplora le funzionalità aggiuntive di Aspose.Cells, come la creazione di grafic
 **Prova a implementare queste soluzioni oggi stesso** e scopri come possono trasformare le tue capacità di gestione di Excel in .NET!
 
 ## Sezione FAQ
-1. **Che cos'è Aspose.Cells per .NET?**
-   - È una libreria che consente agli sviluppatori di lavorare con file Excel a livello di programmazione all'interno di applicazioni .NET.
-2. **Come faccio a installare Aspose.Cells?**
-   - Utilizzare .NET CLI o Package Manager come mostrato nella sezione di configurazione sopra.
-3. **Posso usare questo metodo con fogli protetti da password?**
-   - Sì, ma sarà necessario sbloccare il foglio utilizzando metodi aggiuntivi forniti da Aspose.Cells.
-4. **Cosa succede se il nome del mio foglio di lavoro contiene spazi?**
-   - Quando si accede al nome del foglio, racchiuderlo tra virgolette: `workbook.Worksheets["Sheet Name"]`.
-5. **C'è un limite al numero di fogli di lavoro a cui posso accedere in questo modo?**
-   - Non esiste un limite intrinseco, ma le prestazioni potrebbero essere compromesse con file molto grandi o numerosi fogli.
+
+**Che cos'è Aspose.Cells per .NET?**  
+È una libreria che consente agli sviluppatori di lavorare con file Excel a livello di programmazione all'interno di applicazioni .NET.
+
+**Come faccio a installare Aspose.Cells?**  
+Utilizzare .NET CLI o Package Manager come mostrato nella sezione di configurazione sopra.
+
+**Posso usare questo metodo con fogli protetti da password?**  
+Sì, ma sarà necessario sbloccare il foglio utilizzando metodi aggiuntivi forniti da Aspose.Cells.
+
+**Cosa succede se il nome del mio foglio di lavoro contiene spazi?**  
+Quando si accede al nome del foglio, racchiuderlo tra virgolette: `workbook.Worksheets["Sheet Name"]`.
+
+**C'è un limite al numero di fogli di lavoro a cui posso accedere in questo modo?**  
+Non esiste un limite intrinseco, ma le prestazioni potrebbero essere compromesse con file molto grandi o numerosi fogli.
 
 ## Risorse
 - [Documentazione](https://reference.aspose.com/cells/net/)

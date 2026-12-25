@@ -139,16 +139,21 @@ Este tutorial abordou como criar e manipular pastas de trabalho com o Aspose.Cel
 - Explore a documentação do Aspose.Cells para funcionalidades avançadas, como cálculos de fórmulas e tabelas dinâmicas.
 
 ## Seção de perguntas frequentes
-1. **Posso usar o Aspose.Cells sem uma licença?**
-   - Sim, você pode usá-lo no modo de teste, que tem limitações nas capacidades de processamento.
-2. **Como lidar com grandes conjuntos de dados com o Aspose.Cells?**
-   - Considere otimizar sua estrutura de dados e usar práticas eficientes de gerenciamento de memória.
-3. **É possível criar gráficos na pasta de trabalho?**
-   - Com certeza! O Aspose.Cells suporta a criação de gráficos, permitindo que você visualize dados de forma eficaz.
-4. **Várias planilhas podem ser salvas como SVG simultaneamente?**
-   - Cada planilha deve ser definida individualmente como ativa antes de ser salva no formato SVG.
-5. **Quais são algumas armadilhas comuns ao usar Aspose.Cells para Java?**
-   - Esquecer de gerenciar a memória pode levar a vazamentos de recursos; certifique-se de descartar os objetos da pasta de trabalho corretamente.
+
+**Posso usar o Aspose.Cells sem uma licença?**  
+Sim, você pode usá-lo no modo de teste, que tem limitações nas capacidades de processamento.
+
+**Como lidar com grandes conjuntos de dados com o Aspose.Cells?**  
+Considere otimizar sua estrutura de dados e usar práticas eficientes de gerenciamento de memória.
+
+**É possível criar gráficos na pasta de trabalho?**  
+Com certeza! O Aspose.Cells suporta a criação de gráficos, permitindo que você visualize dados de forma eficaz.
+
+**Várias planilhas podem ser salvas como SVG simultaneamente?**  
+Cada planilha deve ser definida individualmente como ativa antes de ser salva no formato SVG.
+
+**Quais são algumas armadilhas comuns ao usar Aspose.Cells para Java?**  
+Esquecer de gerenciar a memória pode levar a vazamentos de recursos; certifique-se de descartar os objetos da pasta de trabalho corretamente.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/cells/java/)

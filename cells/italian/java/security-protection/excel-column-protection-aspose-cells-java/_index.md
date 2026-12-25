@@ -196,20 +196,20 @@ Padroneggiando Aspose.Cells per Java, hai imparato come sbloccare e bloccare le 
 
 ## Sezione FAQ
 
-1. **Qual è il numero massimo di colonne che posso sbloccare?**
-   - È possibile sbloccare fino a 256 colonne utilizzando un ciclo da 0 a 255.
+**Qual è il numero massimo di colonne che posso sbloccare?**  
+È possibile sbloccare fino a 256 colonne utilizzando un ciclo da 0 a 255.
 
-2. **Come faccio ad applicare gli stili a più fogli di lavoro contemporaneamente?**
-   - Sfoglia ogni foglio di lavoro della tua cartella di lavoro e applica individualmente gli stili desiderati.
+**Come faccio ad applicare gli stili a più fogli di lavoro contemporaneamente?**  
+Sfoglia ogni foglio di lavoro della tua cartella di lavoro e applica individualmente gli stili desiderati.
 
-3. **Aspose.Cells può proteggere contemporaneamente sia le righe che le colonne?**
-   - Sì, è possibile impostare la protezione su entrambe le dimensioni utilizzando metodi appropriati per righe e colonne.
+**Aspose.Cells può proteggere contemporaneamente sia le righe che le colonne?**  
+Sì, è possibile impostare la protezione su entrambe le dimensioni utilizzando metodi appropriati per righe e colonne.
 
-4. **Quali sono le insidie più comuni quando si proteggono i fogli di lavoro?**
-   - Se si desidera limitare ulteriormente l'accesso, assicurarsi che la protezione tramite password non sia disattivata.
+**Quali sono le insidie più comuni quando si proteggono i fogli di lavoro?**  
+Se si desidera limitare ulteriormente l'accesso, assicurarsi che la protezione tramite password non sia disattivata.
 
-5. **In che modo Aspose.Cells gestisce i file Excel di grandi dimensioni nelle applicazioni Java?**
-   - Gestisce la memoria in modo efficiente, ma è consigliabile ottimizzare il codice per ridurre i tempi di elaborazione su set di dati molto grandi.
+**In che modo Aspose.Cells gestisce i file Excel di grandi dimensioni nelle applicazioni Java?**  
+Gestisce la memoria in modo efficiente, ma è consigliabile ottimizzare il codice per ridurre i tempi di elaborazione su set di dati molto grandi.
 
 ## Risorse
 - [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/java/)

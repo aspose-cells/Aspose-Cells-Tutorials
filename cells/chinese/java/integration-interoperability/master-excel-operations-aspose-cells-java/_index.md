@@ -200,20 +200,20 @@
 
 ## 常见问题解答部分（H2）
 
-1. **如何安装 Aspose.Cells for Java？**
-   将依赖项添加到项目的构建工具配置中。
+**如何安装 Aspose.Cells for Java？**  
+将依赖项添加到项目的构建工具配置中。
 
-2. **我可以将 Aspose.Cells 与包含宏的 Excel 文件一起使用吗？**
-   是的，但请记住宏功能不由 Aspose.Cells 处理。
+**我可以将 Aspose.Cells 与包含宏的 Excel 文件一起使用吗？**  
+是的，但请记住宏功能不由 Aspose.Cells 处理。
 
-3. **使用 Aspose.Cells for Java 的主要好处是什么？**
-   它为以编程方式读取、写入和操作 Excel 文件提供了全面支持。
+**使用 Aspose.Cells for Java 的主要好处是什么？**  
+它为以编程方式读取、写入和操作 Excel 文件提供了全面支持。
 
-4. **如何使用 Aspose.Cells 高效处理大型 Excel 文件？**
-   以较小的块处理数据以有效地管理内存使用。
+**如何使用 Aspose.Cells 高效处理大型 Excel 文件？**  
+以较小的块处理数据以有效地管理内存使用。
 
-5. **设置全球化设置时应考虑什么？**
-   了解数据集的区域设置要求以确保格式正确。
+**设置全球化设置时应考虑什么？**  
+了解数据集的区域设置要求以确保格式正确。
 
 ## 资源
 - [Aspose.Cells文档](https://reference.aspose.com/cells/java)

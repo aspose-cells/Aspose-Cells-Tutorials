@@ -133,16 +133,21 @@ excel.Save(@"YOUR_OUTPUT_DIRECTORY\output.xls", SaveFormat.Excel97To2003);
 **다음 단계**: 다른 Aspose.Cells 기능을 실험해 보거나 데이터 조작 및 차트 생성과 같은 고급 기능을 살펴보세요.
 
 ## FAQ 섹션
-1. **Aspose.Cells for .NET이란 무엇인가요?**
-   - 개발자가 Excel 파일을 프로그래밍 방식으로 만들고, 수정하고, 변환할 수 있는 라이브러리입니다.
-2. **통합 문서 전체에 보호 설정을 적용하려면 어떻게 해야 하나요?**
-   - 개별 시트를 보호하세요 `worksheet.Protection` 위에 표시된 것과 같은 속성입니다.
-3. **Aspose.Cells를 다른 프로그래밍 언어와 함께 사용할 수 있나요?**
-   - 네, Aspose는 Java, C++ 등의 버전을 제공합니다.
-4. **Aspose.Cells는 어떤 파일 형식을 지원하나요?**
-   - XLS, XLSX, CSV, HTML, PDF 등 다양한 형식을 지원합니다.
-5. **대용량 Excel 파일을 효율적으로 처리하려면 어떻게 해야 하나요?**
-   - FileStreams를 사용하면 처리 중에 메모리 사용량을 효과적으로 관리할 수 있습니다.
+
+**Aspose.Cells for .NET이란 무엇인가요?**  
+개발자가 Excel 파일을 프로그래밍 방식으로 만들고, 수정하고, 변환할 수 있는 라이브러리입니다.
+
+**통합 문서 전체에 보호 설정을 적용하려면 어떻게 해야 하나요?**  
+개별 시트를 보호하세요 `worksheet.Protection` 위에 표시된 것과 같은 속성입니다.
+
+**Aspose.Cells를 다른 프로그래밍 언어와 함께 사용할 수 있나요?**  
+네, Aspose는 Java, C++ 등의 버전을 제공합니다.
+
+**Aspose.Cells는 어떤 파일 형식을 지원하나요?**  
+XLS, XLSX, CSV, HTML, PDF 등 다양한 형식을 지원합니다.
+
+**대용량 Excel 파일을 효율적으로 처리하려면 어떻게 해야 하나요?**  
+FileStreams를 사용하면 처리 중에 메모리 사용량을 효과적으로 관리할 수 있습니다.
 
 ## 자원
 - **선적 서류 비치**: [.NET용 Aspose.Cells 문서](https://reference.aspose.com/cells/net/)

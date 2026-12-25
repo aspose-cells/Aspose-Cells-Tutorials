@@ -137,20 +137,20 @@ Aspose.Cells for .NET 不僅可以開啟檔案；它提供了廣泛的功能。�
 
 ## 常見問題部分
 
-1. **我可以免費使用 Aspose.Cells 嗎？**
-   - 是的，有免費試用版 [這裡](https://releases。aspose.com/cells/net/).
+**我可以免費使用 Aspose.Cells 嗎？**  
+是的，有免費試用版 [這裡](https://releases。aspose.com/cells/net/).
 
-2. **除了 XLSX 之外，Aspose.Cells 還可以處理哪些格式？**
-   - 它支援各種格式，包括 CSV、PDF 等。
+**除了 XLSX 之外，Aspose.Cells 還可以處理哪些格式？**  
+它支援各種格式，包括 CSV、PDF 等。
 
-3. **Aspose.Cells 是否與所有 .NET 版本相容？**
-   - 是的，它與 .NET Framework 和 .NET Core 相容。
+**Aspose.Cells 是否與所有 .NET 版本相容？**  
+是的，它與 .NET Framework 和 .NET Core 相容。
 
-4. **如何解決 Aspose.Cells 中的檔案載入錯誤？**
-   - 確保檔案路徑正確，檢查 Excel 檔案中是否存在任何不受支援的功能，並驗證您是否具有存取該檔案的適當權限。
+**如何解決 Aspose.Cells 中的檔案載入錯誤？**  
+確保檔案路徑正確，檢查 Excel 檔案中是否存在任何不受支援的功能，並驗證您是否具有存取該檔案的適當權限。
 
-5. **Aspose.Cells 有哪些高級功能？**
-   - 它包括圖表創建、公式計算和資料驗證等功能。
+**Aspose.Cells 有哪些高級功能？**  
+它包括圖表創建、公式計算和資料驗證等功能。
 
 ## 資源
 

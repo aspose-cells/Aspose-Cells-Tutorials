@@ -122,16 +122,22 @@ Il rispetto delle best practice di gestione della memoria Java garantisce il fun
 In questo tutorial, hai imparato come utilizzare Aspose.Cells per Java per selezionare intervalli di celle specifici all'interno di un foglio di lavoro Excel. Seguendo questi passaggi, puoi automatizzare le attività del foglio di calcolo e integrarle efficacemente in sistemi più ampi.
 Per ulteriori approfondimenti, prova a manipolare diversi tipi di dati o a integrare la tua soluzione con altre applicazioni. In caso di domande, esplora le risorse fornite di seguito.
 ## Sezione FAQ
-1. **Come faccio a installare Aspose.Cells per Java in Eclipse?**
-   - Aggiungi la dipendenza Maven al tuo `pom.xml`, e Eclipse si occuperà del resto.
-2. **Cosa fa il `selectRange` metodo fare?**
-   - Seleziona un intervallo specificato di celle, consentendo operazioni o formattazione.
-3. **Posso utilizzare Aspose.Cells senza acquistare una licenza?**
-   - Sì, ma con limitazioni. Valuta la possibilità di ottenere una licenza temporanea per le funzionalità estese.
-4. **Come posso ottimizzare le prestazioni quando lavoro con file Excel di grandi dimensioni?**
-   - Carica solo i fogli di lavoro necessari e riduci al minimo le operazioni basate sugli intervalli.
-5. **Dove posso trovare una documentazione più dettagliata su Aspose.Cells?**
-   - Visita il [Documentazione Java di Aspose.Cells](https://reference.aspose.com/cells/java/) per guide complete.
+
+**Come faccio a installare Aspose.Cells per Java in Eclipse?**  
+Aggiungi la dipendenza Maven al tuo `pom.xml`, e Eclipse si occuperà del resto.
+
+**Cosa fa il `selectRange` metodo fare?**  
+Seleziona un intervallo specificato di celle, consentendo operazioni o formattazione.
+
+**Posso utilizzare Aspose.Cells senza acquistare una licenza?**  
+Sì, ma con limitazioni. Valuta la possibilità di ottenere una licenza temporanea per le funzionalità estese.
+
+**Come posso ottimizzare le prestazioni quando lavoro con file Excel di grandi dimensioni?**  
+Carica solo i fogli di lavoro necessari e riduci al minimo le operazioni basate sugli intervalli.
+
+**Dove posso trovare una documentazione più dettagliata su Aspose.Cells?**  
+Visita il [Documentazione Java di Aspose.Cells](https://reference.aspose.com/cells/java/) per guide complete.
+
 ## Risorse
 - **Documentazione:** [Riferimento Java per Aspose.Cells](https://reference.aspose.com/cells/java/)
 - **Scaricamento:** [Ultime uscite](https://releases.aspose.com/cells/java/)

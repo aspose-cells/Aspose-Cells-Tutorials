@@ -138,16 +138,21 @@ workbook.save(outDir + "IGInFirstPageHeaderOnly_out.xlsx");
 如需進一步閱讀和支持，請訪問 [Aspose 的文檔](https://reference。aspose.com/cells/java/).
 
 ## 常見問題部分
-1. **我可以使用其他圖像格式嗎？**
-   - 是的，支援 JPEG、PNG、BMP 等格式。
-2. **如何將頁首應用到所有頁面？**
-   - 消除 `setHFDiffFirst(true)` 並進行全域配置。
-3. **那麼線上圖片呢？**
-   - 使用前請先下載圖像，如上圖所示。
-4. **有效處理大文件？**
-   - 是的，採用適當的記憶體管理實務。
-5. **還有更多 Aspose.Cells 功能的範例嗎？**
-   - 查看 [Aspose官方範例](https://reference。aspose.com/cells/java/).
+
+**我可以使用其他圖像格式嗎？**  
+是的，支援 JPEG、PNG、BMP 等格式。
+
+**如何將頁首應用到所有頁面？**  
+消除 `setHFDiffFirst(true)` 並進行全域配置。
+
+**那麼線上圖片呢？**  
+使用前請先下載圖像，如上圖所示。
+
+**有效處理大文件？**  
+是的，採用適當的記憶體管理實務。
+
+**還有更多 Aspose.Cells 功能的範例嗎？**  
+查看 [Aspose官方範例](https://reference。aspose.com/cells/java/).
 
 ## 資源
 - 文件: [Aspose.Cells for Java 文檔](https://reference.aspose.com/cells/java/)

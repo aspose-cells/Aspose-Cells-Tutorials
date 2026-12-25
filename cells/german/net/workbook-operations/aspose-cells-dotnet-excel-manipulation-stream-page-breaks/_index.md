@@ -122,16 +122,21 @@ In dieser Anleitung haben Sie gelernt, wie Sie Excel-Dateien effizient mit FileS
 Um Ihre Möglichkeiten weiter zu erweitern, erkunden Sie zusätzliche Funktionen von Aspose.Cells oder integrieren Sie es in andere Systeme wie Datenbanken oder Webanwendungen. Die Möglichkeiten sind vielfältig!
 
 ## FAQ-Bereich
-1. **Wie gehe ich mit großen Excel-Dateien um?** 
-   Erwägen Sie, die Datei in Blöcken zu verarbeiten und die optimierten Methoden von Aspose für die Verarbeitung großer Datensätze zu verwenden.
-2. **Kann ich diese Methode auch für XLSX-Dateien verwenden?**
-   Ja, Aspose.Cells unterstützt beides `.xls` Und `.xlsx` Formate nahtlos.
-3. **Was passiert, wenn meine Excel-Datei durch einen anderen Prozess gesperrt ist?**
-   Stellen Sie sicher, dass keine andere Anwendung oder kein anderer Prozess die Datei gleichzeitig verwendet, um Stream-Fehler zu vermeiden.
-4. **Gibt es eine Möglichkeit, Seitenumbrüche direkt in .NET-Anwendungen in der Vorschau anzuzeigen?**
-   Obwohl Aspose.Cells keine direkte Visualisierung bietet, können Sie `IsPageBreakPreview` für die Excel-Wiedergabe in kompatiblen Viewern.
-5. **Wo finde ich weitere Ressourcen zu Aspose.Cells?**
-   Besuchen Sie die [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/) und Support-Forum für zusätzliche Anleitungen.
+
+**Wie gehe ich mit großen Excel-Dateien um?**  
+Erwägen Sie, die Datei in Blöcken zu verarbeiten und die optimierten Methoden von Aspose für die Verarbeitung großer Datensätze zu verwenden.
+
+**Kann ich diese Methode auch für XLSX-Dateien verwenden?**  
+Ja, Aspose.Cells unterstützt beides `.xls` Und `.xlsx` Formate nahtlos.
+
+**Was passiert, wenn meine Excel-Datei durch einen anderen Prozess gesperrt ist?**  
+Stellen Sie sicher, dass keine andere Anwendung oder kein anderer Prozess die Datei gleichzeitig verwendet, um Stream-Fehler zu vermeiden.
+
+**Gibt es eine Möglichkeit, Seitenumbrüche direkt in .NET-Anwendungen in der Vorschau anzuzeigen?**  
+Obwohl Aspose.Cells keine direkte Visualisierung bietet, können Sie `IsPageBreakPreview` für die Excel-Wiedergabe in kompatiblen Viewern.
+
+**Wo finde ich weitere Ressourcen zu Aspose.Cells?**  
+Besuchen Sie die [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/) und Support-Forum für zusätzliche Anleitungen.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/cells/net/)

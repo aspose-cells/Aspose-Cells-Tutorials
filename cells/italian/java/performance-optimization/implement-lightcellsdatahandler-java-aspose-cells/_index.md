@@ -179,11 +179,21 @@ In questa guida hai imparato come implementare `LightCellsDataHandler` in Java u
 - Interagisci con la comunità su [Forum di Aspose](https://forum.aspose.com/c/cells/9) per condividere opinioni o chiedere consigli.
 
 ## Sezione FAQ
-1. **Come gestisco gli errori durante l'elaborazione?** Implementa la gestione delle eccezioni nei blocchi di codice e consulta la documentazione di Aspose per codici di errore specifici.
-2. **Posso elaborare file Excel da un database?** Sì, scarica il file nella memoria o nell'archiviazione su disco prima di caricarlo con Aspose.Cells.
-3. **Quali sono i vantaggi dell'utilizzo `LightCellsDataHandler`?** Consente un'elaborazione efficiente con un utilizzo minimo di memoria, ideale per set di dati di grandi dimensioni.
-4. **Aspose.Cells è compatibile con tutti i formati Excel?** Sì, supporta un'ampia gamma di formati Excel, tra cui XLS, XLSX e altri.
-5. **Come posso estendere le funzionalità oltre il semplice conteggio delle cellule?** Esplora l'API Aspose.Cells per sfruttare funzionalità avanzate come il calcolo delle formule o l'applicazione di stili.
+
+**Come gestisco gli errori durante l'elaborazione?**  
+Implementa la gestione delle eccezioni nei blocchi di codice e consulta la documentazione di Aspose per codici di errore specifici.
+
+**Posso elaborare file Excel da un database?**  
+Sì, scarica il file nella memoria o nell'archiviazione su disco prima di caricarlo con Aspose.Cells.
+
+**Quali sono i vantaggi dell'utilizzo `LightCellsDataHandler`?**  
+Consente un'elaborazione efficiente con un utilizzo minimo di memoria, ideale per set di dati di grandi dimensioni.
+
+**Aspose.Cells è compatibile con tutti i formati Excel?**  
+Sì, supporta un'ampia gamma di formati Excel, tra cui XLS, XLSX e altri.
+
+**Come posso estendere le funzionalità oltre il semplice conteggio delle cellule?**  
+Esplora l'API Aspose.Cells per sfruttare funzionalità avanzate come il calcolo delle formule o l'applicazione di stili.
 
 ## Risorse
 - [Documentazione Java di Aspose.Cells](https://reference.aspose.com/cells/java/)

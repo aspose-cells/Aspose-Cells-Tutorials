@@ -124,16 +124,20 @@ Becerilerinizi test etmeye hazır mısınız? Bu adımları örnek bir projede u
 
 ## SSS Bölümü
 
-1. **Aspose.Cells for .NET nedir?**
-   - Microsoft Office'in kurulmasına gerek kalmadan, Otomatik Filtreleme gibi özellikler sunan, Excel dosyalarını programlı olarak yönetmeye yarayan bir kütüphane.
-2. **Birden fazla sütuna aynı anda nasıl filtre uygulayabilirim?**
-   - Ayarla `AutoFilter.Range` İstenilen tüm sütunları içeren bir aralığa sahip özellik.
-3. **Aspose.Cells'i ticari projelerde kullanabilir miyim?**
-   - Evet, ancak ticari kullanım için geçerli bir lisansa ihtiyacınız olacak.
-4. **Aspose.Cells kullanırken karşılaşılan yaygın sorunlar nelerdir?**
-   - Dosya yolu hataları ve izin sorunları sık görülür; yolların doğru ve erişilebilir olduğundan emin olun.
-5. **Sorunla karşılaşırsam destek alabileceğim bir yer var mı?**
-   - Evet, ziyaret edin [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9) Topluluk uzmanlarından ve Aspose çalışanlarından yardım isteyin.
+**Aspose.Cells for .NET nedir?**  
+Microsoft Office'in kurulmasına gerek kalmadan, Otomatik Filtreleme gibi özellikler sunan, Excel dosyalarını programlı olarak yönetmeye yarayan bir kütüphane.
+
+**Birden fazla sütuna aynı anda nasıl filtre uygulayabilirim?**  
+Ayarla `AutoFilter.Range` İstenilen tüm sütunları içeren bir aralığa sahip özellik.
+
+**Aspose.Cells'i ticari projelerde kullanabilir miyim?**  
+Evet, ancak ticari kullanım için geçerli bir lisansa ihtiyacınız olacak.
+
+**Aspose.Cells kullanırken karşılaşılan yaygın sorunlar nelerdir?**  
+Dosya yolu hataları ve izin sorunları sık görülür; yolların doğru ve erişilebilir olduğundan emin olun.
+
+**Sorunla karşılaşırsam destek alabileceğim bir yer var mı?**  
+Evet, ziyaret edin [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9) Topluluk uzmanlarından ve Aspose çalışanlarından yardım isteyin.
 
 ## Kaynaklar
 - **Belgeler:** [Aspose.Cells .NET Belgeleri](https://reference.aspose.com/cells/net/)

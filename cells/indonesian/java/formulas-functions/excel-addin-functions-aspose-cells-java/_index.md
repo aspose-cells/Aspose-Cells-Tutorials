@@ -178,20 +178,20 @@ Jelajahi lebih banyak fitur yang ditawarkan oleh Aspose.Cells atau integrasikan 
 
 ## GYIK szekció
 
-1. **Apa saja prasyarat untuk menggunakan Aspose.Cells?**
-   - Diperlukan lingkungan Java yang berfungsi dan pengetahuan dasar tentang operasi Excel.
+**Apa saja prasyarat untuk menggunakan Aspose.Cells?**  
+Diperlukan lingkungan Java yang berfungsi dan pengetahuan dasar tentang operasi Excel.
 
-2. **Bagaimana cara menangani kesalahan saat mendaftarkan fungsi add-in?**
-   - Pastikan jalur berkas sudah benar, dan nama fungsi sama persis dengan yang ada di add-in Anda.
+**Bagaimana cara menangani kesalahan saat mendaftarkan fungsi add-in?**  
+Pastikan jalur berkas sudah benar, dan nama fungsi sama persis dengan yang ada di add-in Anda.
 
-3. **Dapatkah saya menggunakan fitur ini untuk proyek .NET juga?**
-   - Tutorial ini berfokus pada Aspose.Cells untuk Java; namun, fungsi serupa ada di Aspose.Cells untuk .NET.
+**Dapatkah saya menggunakan fitur ini untuk proyek .NET juga?**  
+Tutorial ini berfokus pada Aspose.Cells untuk Java; namun, fungsi serupa ada di Aspose.Cells untuk .NET.
 
-4. **Di mana saya dapat menemukan lebih banyak contoh penggunaan fungsi Excel di Java?**
-   - A [Aspose dokumentáció](https://reference.aspose.com/cells/java/) menawarkan panduan lengkap dan contoh kode.
+**Di mana saya dapat menemukan lebih banyak contoh penggunaan fungsi Excel di Java?**  
+A [Aspose dokumentáció](https://reference.aspose.com/cells/java/) menawarkan panduan lengkap dan contoh kode.
 
-5. **Apa yang harus saya lakukan jika fungsi tidak berjalan sesuai harapan?**
-   - Periksa ulang sintaksis rumus Anda, pastikan add-in dimuat dengan benar, dan verifikasi dependensi yang mungkin dimilikinya.
+**Apa yang harus saya lakukan jika fungsi tidak berjalan sesuai harapan?**  
+Periksa ulang sintaksis rumus Anda, pastikan add-in dimuat dengan benar, dan verifikasi dependensi yang mungkin dimilikinya.
 
 ## Erőforrás
 

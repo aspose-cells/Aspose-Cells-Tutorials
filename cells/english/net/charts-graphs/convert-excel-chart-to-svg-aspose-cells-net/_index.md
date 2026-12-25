@@ -140,20 +140,20 @@ You've learned how to convert an Excel chart into SVG using Aspose.Cells for .NE
 
 ## FAQ Section
 
-1. **What is SVG?**
-   - SVG stands for Scalable Vector Graphics, a format that ensures images scale without losing quality.
+**What is SVG?**  
+SVG stands for Scalable Vector Graphics, a format that ensures images scale without losing quality.
 
-2. **Can I convert multiple charts at once?**
-   - Yes, iterate through the `Charts` collection and apply the conversion logic to each chart.
+**Can I convert multiple charts at once?**  
+Yes, iterate through the `Charts` collection and apply the conversion logic to each chart.
 
-3. **How do I handle exceptions during conversion?**
-   - Use try-catch blocks around your code to manage potential errors gracefully.
+**How do I handle exceptions during conversion?**  
+Use try-catch blocks around your code to manage potential errors gracefully.
 
-4. **Is Aspose.Cells free for commercial use?**
-   - A trial version is available, but a license must be purchased for commercial applications.
+**Is Aspose.Cells free for commercial use?**  
+A trial version is available, but a license must be purchased for commercial applications.
 
-5. **What other formats can I save my charts in?**
-   - Aspose.Cells supports various image and document formats, including PNG, JPEG, PDF, etc.
+**What other formats can I save my charts in?**  
+Aspose.Cells supports various image and document formats, including PNG, JPEG, PDF, etc.
 
 ## Resources
 

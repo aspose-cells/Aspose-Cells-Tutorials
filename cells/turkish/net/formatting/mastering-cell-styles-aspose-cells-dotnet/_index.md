@@ -155,20 +155,20 @@ Sonraki adımlar arasında koşullu biçimlendirme seçeneklerini keşfetmek vey
 
 ## SSS Bölümü
 
-1. **Aspose.Cells for .NET'in birincil kullanımı nedir?**
-   - Excel dosyalarını programlı olarak düzenlemek için kullanılır ve hücreleri okuma, yazma ve biçimlendirme gibi geniş bir işlevsellik yelpazesi sunar.
-   
-2. **Aspose.Cells'i kullanarak tüm sütunlara veya satırlara stiller uygulayabilir miyim?**
-   - Evet, stil uygulama mantığını tek tek hücrelerden tüm satırları veya sütunları kapsayan aralıklara genişletebilirsiniz.
+**Aspose.Cells for .NET'in birincil kullanımı nedir?**  
+Excel dosyalarını programlı olarak düzenlemek için kullanılır ve hücreleri okuma, yazma ve biçimlendirme gibi geniş bir işlevsellik yelpazesi sunar.
 
-3. **Excel 97-2003 dışındaki formatlarda dosya kaydetmek mümkün müdür?**
-   - Kesinlikle! Aspose.Cells, XLSX ve PDF dahil olmak üzere çeşitli dosya formatlarını destekler.
+**Aspose.Cells'i kullanarak tüm sütunlara veya satırlara stiller uygulayabilir miyim?**  
+Evet, stil uygulama mantığını tek tek hücrelerden tüm satırları veya sütunları kapsayan aralıklara genişletebilirsiniz.
 
-4. **Aspose.Cells ile büyük veri kümelerini nasıl verimli bir şekilde yönetebilirim?**
-   - Aşırı bellek tüketmeden büyük veri kümelerini işlemek için Aspose tarafından sağlanan akış API'lerini kullanın.
+**Excel 97-2003 dışındaki formatlarda dosya kaydetmek mümkün müdür?**  
+Kesinlikle! Aspose.Cells, XLSX ve PDF dahil olmak üzere çeşitli dosya formatlarını destekler.
 
-5. **Aspose.Cells'i kullanarak koşullu biçimlendirmeyi uygulayabilir miyim?**
-   - Evet, kütüphane rapor okunabilirliğini ve içgörü çıkarımını geliştirmek için kurallara dayalı stil ayarlamayı destekler.
+**Aspose.Cells ile büyük veri kümelerini nasıl verimli bir şekilde yönetebilirim?**  
+Aşırı bellek tüketmeden büyük veri kümelerini işlemek için Aspose tarafından sağlanan akış API'lerini kullanın.
+
+**Aspose.Cells'i kullanarak koşullu biçimlendirmeyi uygulayabilir miyim?**  
+Evet, kütüphane rapor okunabilirliğini ve içgörü çıkarımını geliştirmek için kurallara dayalı stil ayarlamayı destekler.
 
 ## Kaynaklar
 

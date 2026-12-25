@@ -183,16 +183,20 @@ Próbáld meg ezeket a megoldásokat megvalósítani a projektjeidben, és figye
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells?**
-   - Egy hatékony függvénykönyvtár az Excel fájlok kezeléséhez .NET alkalmazásokban, amely lehetővé teszi az összetett műveletek egyszerű elvégzését.
-2. **Hogyan kezdjem el az Aspose.Cells használatát?**
-   - Telepítse a NuGet-en keresztül, és kövesse a részletes telepítési útmutatónkat.
-3. **Ingyenesen használhatom az Aspose.Cells-t?**
-   - Igen, elérhető próbaverzió. A teljes hozzáféréshez érdemes megfontolni egy ideiglenes licenc megvásárlását vagy beszerzését.
-4. **Melyek az Aspose.Cells használatának fő előnyei?**
-   - Átfogó Excel-manipulációs lehetőségeket kínál nagy teljesítmény és megbízhatóság mellett.
-5. **Vannak-e korlátozások a fájlformátumok tekintetében?**
-   - Több Excel formátumot támogat, többek között az XLS, XLSX és CSV fájlokat.
+**Mi az Aspose.Cells?**  
+Egy hatékony függvénykönyvtár az Excel fájlok kezeléséhez .NET alkalmazásokban, amely lehetővé teszi az összetett műveletek egyszerű elvégzését.
+
+**Hogyan kezdjem el az Aspose.Cells használatát?**  
+Telepítse a NuGet-en keresztül, és kövesse a részletes telepítési útmutatónkat.
+
+**Ingyenesen használhatom az Aspose.Cells-t?**  
+Igen, elérhető próbaverzió. A teljes hozzáféréshez érdemes megfontolni egy ideiglenes licenc megvásárlását vagy beszerzését.
+
+**Melyek az Aspose.Cells használatának fő előnyei?**  
+Átfogó Excel-manipulációs lehetőségeket kínál nagy teljesítmény és megbízhatóság mellett.
+
+**Vannak-e korlátozások a fájlformátumok tekintetében?**  
+Több Excel formátumot támogat, többek között az XLS, XLSX és CSV fájlokat.
 
 ## Erőforrás
 

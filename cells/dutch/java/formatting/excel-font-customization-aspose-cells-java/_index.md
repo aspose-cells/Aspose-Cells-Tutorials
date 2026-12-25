@@ -150,20 +150,21 @@ Je hebt met succes geleerd hoe je lettertype-instellingen binnen specifieke dele
 - Experimenteer met de integratie van Aspose.Cells met databases voor automatische rapportgeneratie.
 
 ## FAQ-sectie
-1. **Wat zijn de systeemvereisten voor het gebruik van Aspose.Cells?**
-   - Een machine waarop Java JDK draait en een IDE die Maven- of Gradle-projecten ondersteunt.
 
-2. **Kan ik meerdere lettertype-instellingen tegelijk wijzigen?**
-   - Ja, je kunt over alle `FontSetting` objecten binnen een cel om wijzigingen collectief toe te passen.
+**Wat zijn de systeemvereisten voor het gebruik van Aspose.Cells?**  
+Een machine waarop Java JDK draait en een IDE die Maven- of Gradle-projecten ondersteunt.
 
-3. **Is het mogelijk om lettertypewijzigingen die met Aspose.Cells zijn gemaakt, ongedaan te maken?**
-   - Jazeker, u kunt de originele lettertypen herstellen door de oorspronkelijke staat op te slaan voordat u wijzigingen aanbrengt.
+**Kan ik meerdere lettertype-instellingen tegelijk wijzigen?**  
+Ja, je kunt over alle `FontSetting` objecten binnen een cel om wijzigingen collectief toe te passen.
 
-4. **Hoe ga ik om met fouten tijdens lettertype-updates in Excel-bestanden?**
-   - Implementeer uitzonderingsafhandeling rond uw codelogica om eventuele runtime-problemen op te sporen en te beheren.
+**Is het mogelijk om lettertypewijzigingen die met Aspose.Cells zijn gemaakt, ongedaan te maken?**  
+Jazeker, u kunt de originele lettertypen herstellen door de oorspronkelijke staat op te slaan voordat u wijzigingen aanbrengt.
 
-5. **Kunnen Aspose.Cells gebruikt worden voor grootschalige dataverwerking?**
-   - Ja, maar overweeg om het resourcegebruik te optimaliseren zoals eerder besproken voor de beste prestaties.
+**Hoe ga ik om met fouten tijdens lettertype-updates in Excel-bestanden?**  
+Implementeer uitzonderingsafhandeling rond uw codelogica om eventuele runtime-problemen op te sporen en te beheren.
+
+**Kunnen Aspose.Cells gebruikt worden voor grootschalige dataverwerking?**  
+Ja, maar overweeg om het resourcegebruik te optimaliseren zoals eerder besproken voor de beste prestaties.
 
 ## Bronnen
 - [Aspose.Cells-documentatie](https://reference.aspose.com/cells/java/)

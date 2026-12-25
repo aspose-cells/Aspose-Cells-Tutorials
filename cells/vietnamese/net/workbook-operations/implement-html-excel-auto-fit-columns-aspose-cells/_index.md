@@ -115,16 +115,22 @@ workbook.Save(outputDir + "AutoFittedColumns_out.xlsx");
 Bằng cách tích hợp Aspose.Cells for .NET vào các dự án của bạn, bạn có thể dễ dàng nâng cao khả năng trình bày của Excel. Cho dù đó là nhúng nội dung HTML phong phú hay tự động điều chỉnh độ rộng cột, các tính năng này đảm bảo bảng tính của bạn vừa có chức năng vừa hấp dẫn về mặt trực quan. 
 **Các bước tiếp theo:** Thử nghiệm các chức năng khác của Aspose.Cells để tùy chỉnh thêm các giải pháp Excel của bạn.
 ## Phần Câu hỏi thường gặp
-1. **Lợi ích chính của việc sử dụng Aspose.Cells cho .NET là gì?**
-   - Nó cho phép tích hợp liền mạch nội dung phong phú vào các tệp Excel theo chương trình.
-2. **Tôi có thể sử dụng kiểu HTML trong tất cả các phiên bản Excel không?**
-   - Các `HtmlString` Tính năng này hoạt động với Excel 2007 trở lên, hỗ trợ định dạng văn bản có định dạng.
-3. **Làm thế nào để xử lý các tập dữ liệu lớn bằng Aspose.Cells?**
-   - Sử dụng xử lý hàng loạt và theo dõi việc sử dụng tài nguyên để tối ưu hóa hiệu suất.
-4. **Có cần giấy phép để sử dụng Aspose.Cells trong sản xuất không?**
-   - Có, bạn sẽ cần giấy phép hợp lệ để sử dụng lâu dài sau thời gian dùng thử miễn phí.
-5. **Tôi có thể tìm thêm tài nguyên về Aspose.Cells ở đâu?**
-   - Thăm nom [Tài liệu Aspose](https://reference.aspose.com/cells/net/) và khám phá diễn đàn cộng đồng để được hỗ trợ.
+
+**Lợi ích chính của việc sử dụng Aspose.Cells cho .NET là gì?**  
+Nó cho phép tích hợp liền mạch nội dung phong phú vào các tệp Excel theo chương trình.
+
+**Tôi có thể sử dụng kiểu HTML trong tất cả các phiên bản Excel không?**  
+Các `HtmlString` Tính năng này hoạt động với Excel 2007 trở lên, hỗ trợ định dạng văn bản có định dạng.
+
+**Làm thế nào để xử lý các tập dữ liệu lớn bằng Aspose.Cells?**  
+Sử dụng xử lý hàng loạt và theo dõi việc sử dụng tài nguyên để tối ưu hóa hiệu suất.
+
+**Có cần giấy phép để sử dụng Aspose.Cells trong sản xuất không?**  
+Có, bạn sẽ cần giấy phép hợp lệ để sử dụng lâu dài sau thời gian dùng thử miễn phí.
+
+**Tôi có thể tìm thêm tài nguyên về Aspose.Cells ở đâu?**  
+Thăm nom [Tài liệu Aspose](https://reference.aspose.com/cells/net/) và khám phá diễn đàn cộng đồng để được hỗ trợ.
+
 ## Tài nguyên
 - **Tài liệu:** https://reference.aspose.com/cells/net/
 - **Tải xuống:** https://releases.aspose.com/cells/net/

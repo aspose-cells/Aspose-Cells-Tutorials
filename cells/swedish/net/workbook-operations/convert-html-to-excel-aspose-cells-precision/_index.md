@@ -173,16 +173,21 @@ I den här handledningen har du lärt dig hur du konverterar HTML-innehåll till
 **Redo att ta nästa steg?** Implementera dessa tekniker i dina projekt idag!
 
 ## FAQ-sektion
-1. **Hur bibehåller jag talprecisionen när jag konverterar HTML till Excel?**
-   - Använda `HtmlLoadOptions` med `KeepPrecision = true`.
-2. **Kan Aspose.Cells hantera stora HTML-filer effektivt?**
-   - Ja, den är optimerad för prestanda och kan bearbeta stora datamängder.
-3. **Behöver jag en licens för full funktionalitet?**
-   - En tillfällig eller köpt licens låser upp alla funktioner utan begränsningar.
-4. **Är den här lösningen kompatibel med .NET Core-projekt?**
-   - Absolut, Aspose.Cells stöder både .NET Framework och .NET Core.
-5. **Vilka är några vanliga problem vid konvertering?**
-   - Se till att din HTML-kod är korrekt utformad; annars bör du förbehandla den innan konvertering.
+
+**Hur bibehåller jag talprecisionen när jag konverterar HTML till Excel?**  
+Använda `HtmlLoadOptions` med `KeepPrecision = true`.
+
+**Kan Aspose.Cells hantera stora HTML-filer effektivt?**  
+Ja, den är optimerad för prestanda och kan bearbeta stora datamängder.
+
+**Behöver jag en licens för full funktionalitet?**  
+En tillfällig eller köpt licens låser upp alla funktioner utan begränsningar.
+
+**Är den här lösningen kompatibel med .NET Core-projekt?**  
+Absolut, Aspose.Cells stöder både .NET Framework och .NET Core.
+
+**Vilka är några vanliga problem vid konvertering?**  
+Se till att din HTML-kod är korrekt utformad; annars bör du förbehandla den innan konvertering.
 
 ## Resurser
 - [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/)

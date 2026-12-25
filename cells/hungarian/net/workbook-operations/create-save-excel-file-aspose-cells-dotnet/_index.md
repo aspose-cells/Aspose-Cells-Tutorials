@@ -134,20 +134,20 @@ Ez az oktatóanyag bemutatta az Excel-fájlok létrehozását és mentését az 
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells .NET-hez?**
-   - Egy könyvtár Excel-fájlok programozott létrehozásához, módosításához és mentéséhez .NET környezetben.
+**Mi az Aspose.Cells .NET-hez?**  
+Egy könyvtár Excel-fájlok programozott létrehozásához, módosításához és mentéséhez .NET környezetben.
 
-2. **Használhatom az Aspose.Cells-t nagy adathalmazokhoz?**
-   - Igen, úgy tervezték, hogy hatékonyan kezelje a nagy adathalmazokat optimalizált memóriakezelési funkciókkal.
+**Használhatom az Aspose.Cells-t nagy adathalmazokhoz?**  
+Igen, úgy tervezték, hogy hatékonyan kezelje a nagy adathalmazokat optimalizált memóriakezelési funkciókkal.
 
-3. **Ingyenesen használható az Aspose.Cells?**
-   - Próbaverzió érhető el kiértékelésre. A teljes funkcionalitás eléréséhez licenc szükséges.
+**Ingyenesen használható az Aspose.Cells?**  
+Próbaverzió érhető el kiértékelésre. A teljes funkcionalitás eléréséhez licenc szükséges.
 
-4. **Hogyan telepíthetem az Aspose.Cells-t a projektembe?**
-   - Használja a .NET CLI-t vagy a csomagkezelőt a fent részletezettek szerint.
+**Hogyan telepíthetem az Aspose.Cells-t a projektembe?**  
+Használja a .NET CLI-t vagy a csomagkezelőt a fent részletezettek szerint.
 
-5. **Testreszabhatom a cellaformátumokat az Aspose.Cells segítségével?**
-   - Igen, a cellák formázására számos lehetőség áll rendelkezésre, beleértve a stílusokat, színeket és betűtípusokat.
+**Testreszabhatom a cellaformátumokat az Aspose.Cells segítségével?**  
+Igen, a cellák formázására számos lehetőség áll rendelkezésre, beleértve a stílusokat, színeket és betűtípusokat.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

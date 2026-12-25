@@ -116,16 +116,22 @@ Integracja Aspose.Cells z innymi systemami pozwala na automatyzację generowania
 Dzięki temu przewodnikowi nauczyłeś się, jak załadować plik Excel, uzyskać dostęp do określonych elementów w nim zawartych i programowo dodawać slicery przy użyciu Aspose.Cells dla .NET. Teraz, gdy posiadasz te umiejętności, rozważ eksplorację dalszych funkcji Aspose.Cells, aby zwiększyć możliwości zarządzania danymi.
 **Następne kroki:** Spróbuj zintegrować te techniki w ramach większego projektu lub zapoznaj się z dodatkowymi funkcjonalnościami pakietu Aspose.Cells, takimi jak wykresy i tabele przestawne.
 ## Sekcja FAQ
-1. **Jak obsługiwać duże pliki Excela za pomocą slicerów?**
-   - Użyj metod oszczędzających pamięć, takich jak interfejsy API przesyłania strumieniowego, udostępnianych przez Aspose.Cells.
-2. **Czy mogę dodać wiele slicerów do tej samej tabeli?**
-   - Tak, utwórz dodatkowe slicery, wywołując `worksheet.Slicers.Add()` różnymi parametrami.
-3. **Co zrobić, jeśli mój slicer nie pojawia się w programie Excel?**
-   - Sprawdź, czy ścieżka do katalogu wyjściowego jest prawidłowa i czy skoroszyt został pomyślnie zapisany.
-4. **Czy mogę programowo dostosować wygląd slicera?**
-   - Tak, Aspose.Cells pozwala na dostosowywanie stylów fragmentatora za pomocą dodatkowych właściwości.
-5. **Czy Aspose.Cells obsługuje inne formaty plików?**
-   - Tak, Aspose.Cells obsługuje różne formaty plików, w tym XLSX, CSV i inne.
+
+**Jak obsługiwać duże pliki Excela za pomocą slicerów?**  
+Użyj metod oszczędzających pamięć, takich jak interfejsy API przesyłania strumieniowego, udostępnianych przez Aspose.Cells.
+
+**Czy mogę dodać wiele slicerów do tej samej tabeli?**  
+Tak, utwórz dodatkowe slicery, wywołując `worksheet.Slicers.Add()` różnymi parametrami.
+
+**Co zrobić, jeśli mój slicer nie pojawia się w programie Excel?**  
+Sprawdź, czy ścieżka do katalogu wyjściowego jest prawidłowa i czy skoroszyt został pomyślnie zapisany.
+
+**Czy mogę programowo dostosować wygląd slicera?**  
+Tak, Aspose.Cells pozwala na dostosowywanie stylów fragmentatora za pomocą dodatkowych właściwości.
+
+**Czy Aspose.Cells obsługuje inne formaty plików?**  
+Tak, Aspose.Cells obsługuje różne formaty plików, w tym XLSX, CSV i inne.
+
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/)
 - [Pobierz Aspose.Cells dla .NET](https://releases.aspose.com/cells/net/)

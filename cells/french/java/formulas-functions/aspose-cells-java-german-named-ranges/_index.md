@@ -135,20 +135,21 @@ Ce tutoriel vous a guidé dans la configuration d'Aspose.Cells pour Java, la cr�
 Pour approfondir vos compétences, explorez les fonctionnalités plus avancées d'Aspose.Cells et réfléchissez à la manière dont elles pourraient s'appliquer à d'autres aspects de vos projets.
 
 ## Section FAQ
-1. **Comment gérer des fichiers Excel volumineux avec Aspose.Cells ?**
-   - Décomposez le traitement en tâches plus petites et exploitez les capacités de gestion de la mémoire de Java.
-  
-2. **Puis-je utiliser Aspose.Cells sans licence pour la production ?**
-   - Bien que vous puissiez utiliser un essai gratuit, l’acquisition d’une licence est nécessaire pour les applications commerciales afin de supprimer les limitations d’évaluation.
 
-3. **Quelles sont les erreurs courantes lors de la définition de plages nommées ?**
-   - Assurez-vous que la syntaxe de la formule correspond aux paramètres régionaux prévus et vérifiez que les noms de plage ne sont pas en conflit avec ceux existants.
+**Comment gérer des fichiers Excel volumineux avec Aspose.Cells ?**  
+Décomposez le traitement en tâches plus petites et exploitez les capacités de gestion de la mémoire de Java.
 
-4. **Comment Aspose.Cells gère-t-il les différents formats de fichiers Excel ?**
-   - Il prend en charge un large éventail de formats, notamment XLSX, XLSM, CSV, etc., permettant une gestion flexible des données.
+**Puis-je utiliser Aspose.Cells sans licence pour la production ?**  
+Bien que vous puissiez utiliser un essai gratuit, l’acquisition d’une licence est nécessaire pour les applications commerciales afin de supprimer les limitations d’évaluation.
 
-5. **Est-il possible d'automatiser des tâches Excel sans ouvrir l'application ?**
-   - Oui, Aspose.Cells peut effectuer toutes les opérations en arrière-plan, éliminant ainsi le besoin de Microsoft Excel sur votre serveur ou votre ordinateur client.
+**Quelles sont les erreurs courantes lors de la définition de plages nommées ?**  
+Assurez-vous que la syntaxe de la formule correspond aux paramètres régionaux prévus et vérifiez que les noms de plage ne sont pas en conflit avec ceux existants.
+
+**Comment Aspose.Cells gère-t-il les différents formats de fichiers Excel ?**  
+Il prend en charge un large éventail de formats, notamment XLSX, XLSM, CSV, etc., permettant une gestion flexible des données.
+
+**Est-il possible d'automatiser des tâches Excel sans ouvrir l'application ?**  
+Oui, Aspose.Cells peut effectuer toutes les opérations en arrière-plan, éliminant ainsi le besoin de Microsoft Excel sur votre serveur ou votre ordinateur client.
 
 ## Ressources
 - **Documentation**: Explorez des guides détaillés sur [Documentation Aspose](https://reference.aspose.com/cells/java/).

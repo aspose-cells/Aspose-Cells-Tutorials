@@ -135,16 +135,20 @@ Jika Anda merasa tutorial ini bermanfaat, cobalah menerapkan teknik-teknik ini d
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells?**
-   - Egy könyvtár Excel-fájlok programozott kezeléséhez.
-2. **Bagaimana cara menangani kesalahan saat mengedit komentar?**
-   - Pastikan jalur berkas Anda benar dan lembar kerja/indeks ada.
-3. **Használhatom az Aspose.Cells-t licenc nélkül?**
-   - Ya, dengan batasan. Pertimbangkan untuk mendapatkan lisensi sementara atau penuh untuk fitur yang diperluas.
-4. **Apakah mungkin untuk mengedit elemen Excel lainnya menggunakan Aspose.Cells?**
-   - Tentu saja! Aspose.Cells mendukung manipulasi berbagai komponen Excel secara menyeluruh.
-5. **Apa praktik terbaik untuk manajemen memori dengan Aspose.Cells?**
-   - Alokasikan memori JVM yang memadai dan proses buku kerja secara efisien.
+**Mi az Aspose.Cells?**  
+Egy könyvtár Excel-fájlok programozott kezeléséhez.
+
+**Bagaimana cara menangani kesalahan saat mengedit komentar?**  
+Pastikan jalur berkas Anda benar dan lembar kerja/indeks ada.
+
+**Használhatom az Aspose.Cells-t licenc nélkül?**  
+Ya, dengan batasan. Pertimbangkan untuk mendapatkan lisensi sementara atau penuh untuk fitur yang diperluas.
+
+**Apakah mungkin untuk mengedit elemen Excel lainnya menggunakan Aspose.Cells?**  
+Tentu saja! Aspose.Cells mendukung manipulasi berbagai komponen Excel secara menyeluruh.
+
+**Apa praktik terbaik untuk manajemen memori dengan Aspose.Cells?**  
+Alokasikan memori JVM yang memadai dan proses buku kerja secara efisien.
 
 ## Erőforrás
 

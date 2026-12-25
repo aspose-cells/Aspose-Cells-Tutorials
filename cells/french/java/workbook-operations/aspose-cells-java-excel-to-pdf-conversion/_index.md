@@ -158,20 +158,20 @@ Expérimentez des fonctionnalités supplémentaires d'Aspose.Cells comme la conv
 
 ## Section FAQ
 
-1. **Comment mettre à jour Aspose.Cells pour Java ?**
-   - Mettez à jour en modifiant le numéro de version dans la configuration de votre outil de build et en réimportant les dépendances.
+**Comment mettre à jour Aspose.Cells pour Java ?**  
+Mettez à jour en modifiant le numéro de version dans la configuration de votre outil de build et en réimportant les dépendances.
 
-2. **Puis-je convertir plusieurs feuilles Excel en un seul PDF ?**
-   - Oui, configurez les options d’enregistrement PDF pour combiner toutes les feuilles de calcul en un seul document.
+**Puis-je convertir plusieurs feuilles Excel en un seul PDF ?**  
+Oui, configurez les options d’enregistrement PDF pour combiner toutes les feuilles de calcul en un seul document.
 
-3. **Quelle est la meilleure façon de gérer des fichiers Excel volumineux ?**
-   - Utilisez les fonctionnalités d’optimisation de la mémoire d’Aspose.Cells et envisagez le traitement en morceaux plus petits.
+**Quelle est la meilleure façon de gérer des fichiers Excel volumineux ?**  
+Utilisez les fonctionnalités d’optimisation de la mémoire d’Aspose.Cells et envisagez le traitement en morceaux plus petits.
 
-4. **Existe-t-il une limite de taille de fichier pour la conversion ?**
-   - Aucune limite inhérente, mais les performances peuvent se dégrader avec des fichiers très volumineux ; optimisez votre approche en conséquence.
+**Existe-t-il une limite de taille de fichier pour la conversion ?**  
+Aucune limite inhérente, mais les performances peuvent se dégrader avec des fichiers très volumineux ; optimisez votre approche en conséquence.
 
-5. **Comment puis-je obtenir de l’aide si je rencontre des problèmes ?**
-   - Visite [Forum d'Aspose](https://forum.aspose.com/c/cells/9) ou vérifiez le [documentation](https://reference.aspose.com/cells/java/) pour des conseils de dépannage.
+**Comment puis-je obtenir de l’aide si je rencontre des problèmes ?**  
+Visite [Forum d'Aspose](https://forum.aspose.com/c/cells/9) ou vérifiez le [documentation](https://reference.aspose.com/cells/java/) pour des conseils de dépannage.
 
 ## Ressources
 

@@ -147,16 +147,20 @@ Aspose.Cells for .NET可以集成到各种应用程序中，例如：
 
 ## 常见问题解答部分
 
-1. **什么是 Aspose.Cells for .NET？**
-   - 用于在 .NET 环境中以编程方式管理 Excel 文件的综合库。
-2. **如何安装 Aspose.Cells for .NET？**
-   - 使用 .NET CLI 或 NuGet 包管理器将其添加为项目中的依赖项。
-3. **我可以在没有许可证的情况下使用 Aspose.Cells 吗？**
-   - 是的，但功能有限。您可以考虑购买临时许可证或购买许可证来获得完整功能。
-4. **使用 Aspose.Cells 时常见问题有哪些？**
-   - 确保您拥有正确版本的 .NET，并且该库已获得完整功能的适当许可。
-5. **如果我遇到问题，我可以在哪里找到支持？**
-   - 访问 [Aspose 论坛](https://forum.aspose.com/c/cells/9) 获得社区和官方支持。
+**什么是 Aspose.Cells for .NET？**  
+用于在 .NET 环境中以编程方式管理 Excel 文件的综合库。
+
+**如何安装 Aspose.Cells for .NET？**  
+使用 .NET CLI 或 NuGet 包管理器将其添加为项目中的依赖项。
+
+**我可以在没有许可证的情况下使用 Aspose.Cells 吗？**  
+是的，但功能有限。您可以考虑购买临时许可证或购买许可证来获得完整功能。
+
+**使用 Aspose.Cells 时常见问题有哪些？**  
+确保您拥有正确版本的 .NET，并且该库已获得完整功能的适当许可。
+
+**如果我遇到问题，我可以在哪里找到支持？**  
+访问 [Aspose 论坛](https://forum.aspose.com/c/cells/9) 获得社区和官方支持。
 
 ## 资源
 - [文档](https://reference.aspose.com/cells/net/)

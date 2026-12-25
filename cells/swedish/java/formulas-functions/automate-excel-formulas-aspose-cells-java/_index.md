@@ -199,5 +199,6 @@ Vi har utforskat hur man skapar en dynamisk Excel-arbetsbok med Aspose.Cells fö
 Tveka inte att experimentera och utforska de omfattande funktionerna som Aspose.Cells erbjuder. Lycka till med kodningen!
 
 ## FAQ-sektion
-1. **Vad är en förökningsformel i Excel?**
-   En fortplantningsformel uppdateras automatiskt när nya datarader läggs till, vilket säkerställer kontinuerlig noggrannhet utan manuell inblandning.
+
+**Vad är en förökningsformel i Excel?**  
+En fortplantningsformel uppdateras automatiskt när nya datarader läggs till, vilket säkerställer kontinuerlig noggrannhet utan manuell inblandning.

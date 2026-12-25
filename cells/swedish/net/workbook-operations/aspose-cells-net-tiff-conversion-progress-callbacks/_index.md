@@ -114,16 +114,22 @@ För optimal prestanda:
 Du har framgångsrikt lärt dig hur du använder Aspose.Cells för .NET för att konvertera Excel-dokument till TIFF-bilder med förloppsspårning. Genom att använda återanrop kan du kontrollera vilka sidor som renderas och få insikter i konverteringsprocessen i realtid.
 Redo att omsätta dina nya färdigheter i praktiken? Experimentera med olika konfigurationer och utforska ytterligare funktioner som Aspose.Cells erbjuder. Lycka till med kodningen!
 ## FAQ-sektion
-1. **Vad används Aspose.Cells för .NET till?**
-   - Det är ett bibliotek utformat för att skapa, modifiera och rendera Excel-filer i olika format.
-2. **Hur hanterar jag stora Excel-dokument med Aspose.Cells?**
-   - Optimera minnesanvändningen genom att selektivt rendera sidor och kassera objekt när de inte längre behövs.
-3. **Kan jag konvertera till andra format än TIFF?**
-   - Ja, Aspose.Cells stöder flera bildtyper, inklusive PNG, JPEG, BMP, etc.
-4. **Vilka är fördelarna med att använda återanrop vid dokumentkonvertering?**
-   - Återanrop ger realtidsövervakning och kontroll över vilka sidor som konverteras, vilket förbättrar prestanda och flexibilitet.
-5. **Var kan jag få hjälp om jag stöter på problem med Aspose.Cells?**
-   - Besök [Aspose-forumet](https://forum.aspose.com/c/cells/9) för support eller kontakta deras omfattande [dokumentation](https://reference.aspose.com/cells/net/).
+
+**Vad används Aspose.Cells för .NET till?**  
+Det är ett bibliotek utformat för att skapa, modifiera och rendera Excel-filer i olika format.
+
+**Hur hanterar jag stora Excel-dokument med Aspose.Cells?**  
+Optimera minnesanvändningen genom att selektivt rendera sidor och kassera objekt när de inte längre behövs.
+
+**Kan jag konvertera till andra format än TIFF?**  
+Ja, Aspose.Cells stöder flera bildtyper, inklusive PNG, JPEG, BMP, etc.
+
+**Vilka är fördelarna med att använda återanrop vid dokumentkonvertering?**  
+Återanrop ger realtidsövervakning och kontroll över vilka sidor som konverteras, vilket förbättrar prestanda och flexibilitet.
+
+**Var kan jag få hjälp om jag stöter på problem med Aspose.Cells?**  
+Besök [Aspose-forumet](https://forum.aspose.com/c/cells/9) för support eller kontakta deras omfattande [dokumentation](https://reference.aspose.com/cells/net/).
+
 ## Resurser
 - **Dokumentation**Utforska detaljerade guider och API-referenser på [Aspose-dokumentation](https://reference.aspose.com/cells/net/)
 - **Ladda ner**Hämta den senaste versionen från [Utgåvor](https://releases.aspose.com/cells/net/)

@@ -131,20 +131,20 @@ Redo att komma igång? Försök att implementera den här lösningen i ditt näs
 
 ## FAQ-sektion
 
-1. **Vad används Aspose.Cells för .NET till?** 
-   Aspose.Cells för .NET är ett bibliotek utformat för manipulation av Excel-filer, inklusive att läsa, skriva och modifiera kalkylblad programmatiskt.
+**Vad används Aspose.Cells för .NET till?**  
+Aspose.Cells för .NET är ett bibliotek utformat för manipulation av Excel-filer, inklusive att läsa, skriva och modifiera kalkylblad programmatiskt.
 
-2. **Hur kontrollerar jag om en hel arbetsbok är lösenordsskyddad?**
-   Du kan använda `Workbook.Settings.Password` för att kontrollera om själva arbetsboken har ett lösenord angett.
+**Hur kontrollerar jag om en hel arbetsbok är lösenordsskyddad?**  
+Du kan använda `Workbook.Settings.Password` för att kontrollera om själva arbetsboken har ett lösenord angett.
 
-3. **Kan Aspose.Cells hantera stora Excel-filer effektivt?**
-   Ja, den stöder hantering av stora filer med optimerade prestandatekniker.
+**Kan Aspose.Cells hantera stora Excel-filer effektivt?**  
+Ja, den stöder hantering av stora filer med optimerade prestandatekniker.
 
-4. **Finns det stöd för olika .NET-versioner?**
-   Aspose.Cells är kompatibelt med flera .NET-ramverk, inklusive .NET Core och .NET Framework.
+**Finns det stöd för olika .NET-versioner?**  
+Aspose.Cells är kompatibelt med flera .NET-ramverk, inklusive .NET Core och .NET Framework.
 
-5. **Var kan jag hitta fler exempel på hur man använder Aspose.Cells?**
-   Besök [Aspose-dokumentation](https://reference.aspose.com/cells/net/) för att utforska ytterligare användningsfall och funktioner.
+**Var kan jag hitta fler exempel på hur man använder Aspose.Cells?**  
+Besök [Aspose-dokumentation](https://reference.aspose.com/cells/net/) för att utforska ytterligare användningsfall och funktioner.
 
 ## Resurser
 - **Dokumentation**: [Aspose.Cells för .NET-dokumentation](https://reference.aspose.com/cells/net/)

@@ -139,16 +139,20 @@ Je beheerst nu hoe je snijdende bereiken kunt detecteren en markeren met Aspose.
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Cells?**
-   - Een bibliotheek voor het programmatisch beheren van Excel-bestanden in .NET-omgevingen.
-2. **Hoe installeer ik Aspose.Cells?**
-   - Gebruik NuGet Package Manager of de .NET CLI zoals gedemonstreerd.
-3. **Kan ik met deze methode grote Excel-sheets verwerken?**
-   - Ja, met goed geheugenbeheer en efficiënte bereikafhandeling.
-4. **Welke stylingopties zijn er beschikbaar?**
-   - Pas aan met behulp van verschillende eigenschappen zoals `ForegroundColor`, `PatternType`, enz.
-5. **Is Aspose.Cells gratis te gebruiken?**
-   - Er is een proefversie beschikbaar. Voor uitgebreid gebruik is een licentie nodig.
+**Wat is Aspose.Cells?**  
+Een bibliotheek voor het programmatisch beheren van Excel-bestanden in .NET-omgevingen.
+
+**Hoe installeer ik Aspose.Cells?**  
+Gebruik NuGet Package Manager of de .NET CLI zoals gedemonstreerd.
+
+**Kan ik met deze methode grote Excel-sheets verwerken?**  
+Ja, met goed geheugenbeheer en efficiënte bereikafhandeling.
+
+**Welke stylingopties zijn er beschikbaar?**  
+Pas aan met behulp van verschillende eigenschappen zoals `ForegroundColor`, `PatternType`, enz.
+
+**Is Aspose.Cells gratis te gebruiken?**  
+Er is een proefversie beschikbaar. Voor uitgebreid gebruik is een licentie nodig.
 
 ## Bronnen
 - [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/)

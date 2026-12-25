@@ -170,16 +170,21 @@ Trong hướng dẫn này, chúng tôi đã khám phá cách thay đổi màu ch
 Các bước tiếp theo bao gồm thử nghiệm các tính năng khác của Aspose.Cells hoặc tích hợp những thay đổi này vào các dự án hiện tại của bạn. Hãy cân nhắc khám phá các chức năng bổ sung như thao tác biểu đồ hoặc tính toán công thức.
 
 ## Phần Câu hỏi thường gặp
-1. **Phiên bản Java nào tương thích với Aspose.Cells?**
-   - Aspose.Cells for Java tương thích với JDK 8 trở lên.
-2. **Làm thế nào để tôi có được giấy phép tạm thời cho Aspose.Cells?**
-   - Xin giấy phép tạm thời [đây](https://purchase.aspose.com/temporary-license/).
-3. **Có thể thay đổi màu chủ đề trên nhiều trang tính cùng lúc không?**
-   - Có, bằng cách lặp lại từng bảng tính và áp dụng các thay đổi.
-4. **Một số vấn đề thường gặp khi sửa đổi tệp Excel theo chương trình là gì?**
-   - Các vấn đề thường gặp bao gồm lỗi tệp nếu sổ làm việc không được lưu đúng cách hoặc lỗi bộ nhớ với các tệp lớn.
-5. **Có cách nào để xem trước những thay đổi về chủ đề trước khi lưu tài liệu không?**
-   - Mặc dù Aspose.Cells không cung cấp tính năng xem trước trực tiếp, bạn vẫn có thể lưu phiên bản tạm thời của tệp Excel để thử nghiệm.
+
+**Phiên bản Java nào tương thích với Aspose.Cells?**  
+Aspose.Cells for Java tương thích với JDK 8 trở lên.
+
+**Làm thế nào để tôi có được giấy phép tạm thời cho Aspose.Cells?**  
+Xin giấy phép tạm thời [đây](https://purchase.aspose.com/temporary-license/).
+
+**Có thể thay đổi màu chủ đề trên nhiều trang tính cùng lúc không?**  
+Có, bằng cách lặp lại từng bảng tính và áp dụng các thay đổi.
+
+**Một số vấn đề thường gặp khi sửa đổi tệp Excel theo chương trình là gì?**  
+Các vấn đề thường gặp bao gồm lỗi tệp nếu sổ làm việc không được lưu đúng cách hoặc lỗi bộ nhớ với các tệp lớn.
+
+**Có cách nào để xem trước những thay đổi về chủ đề trước khi lưu tài liệu không?**  
+Mặc dù Aspose.Cells không cung cấp tính năng xem trước trực tiếp, bạn vẫn có thể lưu phiên bản tạm thời của tệp Excel để thử nghiệm.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/java/)

@@ -129,20 +129,20 @@ Console.WriteLine("SettingScaleCropAndLinksUpToDateProperties executed successfu
 
 ## 常見問題部分
 
-1. **Aspose.Cells .NET 用於什麼？**
-   - 它是一個以程式設計方式管理和操作 Excel 檔案的函式庫，非常適合自動執行報表任務。
+**Aspose.Cells .NET 用於什麼？**  
+它是一個以程式設計方式管理和操作 Excel 檔案的函式庫，非常適合自動執行報表任務。
 
-2. **我可以在商業專案中使用 Aspose.Cells 嗎？**
-   - 是的，但您需要購買或獲得適當的許可證。
+**我可以在商業專案中使用 Aspose.Cells 嗎？**  
+是的，但您需要購買或獲得適當的許可證。
 
-3. **如何使用 Aspose.Cells 處理大型資料集？**
-   - 利用高效的資料處理技術並透過在不再需要時處置物件來管理記憶體。
+**如何使用 Aspose.Cells 處理大型資料集？**  
+利用高效的資料處理技術並透過在不再需要時處置物件來管理記憶體。
 
-4. **設定 Aspose.Cells for .NET 時常見問題有哪些？**
-   - 常見的挑戰包括庫安裝路徑不正確或許可證文件錯誤。
+**設定 Aspose.Cells for .NET 時常見問題有哪些？**  
+常見的挑戰包括庫安裝路徑不正確或許可證文件錯誤。
 
-5. **我可以將 Aspose.Cells 與其他程式語言整合嗎？**
-   - 雖然主要用於 .NET，但它可以使用互通服務與支援 COM 物件的其他環境整合。
+**我可以將 Aspose.Cells 與其他程式語言整合嗎？**  
+雖然主要用於 .NET，但它可以使用互通服務與支援 COM 物件的其他環境整合。
 
 ## 資源
 

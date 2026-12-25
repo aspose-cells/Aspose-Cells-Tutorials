@@ -117,16 +117,21 @@ Daha fazla araştırma için Aspose.Cells tarafından sunulan veri işleme ve d�
 Bu çözümü bugün projelerinize uygulamayı deneyin ve SpreadsheetML dosyalarının kullanımında yeni olanakların kilidini açın!
 
 ## SSS Bölümü
-1. **SpreadsheetML dosyası nedir?**
-   - Microsoft tarafından XML tabanlı elektronik tablolar için geliştirilen, farklı sistemler arasında veri alışverişini destekleyen bir dosya biçimidir.
-2. **Aspose.Cells'i diğer .NET sürümleriyle kullanabilir miyim?**
-   - Evet, birden fazla .NET framework'ünü destekler; projenizle uyumluluğunu garanti eder.
-3. **Büyük SpreadsheetML dosyalarını nasıl verimli bir şekilde işleyebilirim?**
-   - Performansı optimize etmek için bellek yönetim tekniklerini kullanın ve dosyaları parçalar halinde işleyin.
-4. **Aspose.Cells için lisanslama seçenekleri nelerdir?**
-   - İhtiyaçlarınıza göre ücretsiz deneme, geçici lisans veya ticari lisans satın alma seçeneğini tercih edebilirsiniz.
-5. **Aspose.Cells hakkında daha fazla bilgi edinmek için ek kaynakları nerede bulabilirim?**
-   - Ziyaret etmek [Aspose Belgeleri](https://reference.aspose.com/cells/net/) ve onların [forum](https://forum.aspose.com/c/cells/9) destek için.
+
+**SpreadsheetML dosyası nedir?**  
+Microsoft tarafından XML tabanlı elektronik tablolar için geliştirilen, farklı sistemler arasında veri alışverişini destekleyen bir dosya biçimidir.
+
+**Aspose.Cells'i diğer .NET sürümleriyle kullanabilir miyim?**  
+Evet, birden fazla .NET framework'ünü destekler; projenizle uyumluluğunu garanti eder.
+
+**Büyük SpreadsheetML dosyalarını nasıl verimli bir şekilde işleyebilirim?**  
+Performansı optimize etmek için bellek yönetim tekniklerini kullanın ve dosyaları parçalar halinde işleyin.
+
+**Aspose.Cells için lisanslama seçenekleri nelerdir?**  
+İhtiyaçlarınıza göre ücretsiz deneme, geçici lisans veya ticari lisans satın alma seçeneğini tercih edebilirsiniz.
+
+**Aspose.Cells hakkında daha fazla bilgi edinmek için ek kaynakları nerede bulabilirim?**  
+Ziyaret etmek [Aspose Belgeleri](https://reference.aspose.com/cells/net/) ve onların [forum](https://forum.aspose.com/c/cells/9) destek için.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose Hücreleri .NET Referansı](https://reference.aspose.com/cells/net/)

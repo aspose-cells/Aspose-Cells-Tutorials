@@ -175,20 +175,20 @@ Bunu daha da ileriye götürmek için, Aspose.Cells'in gelişmiş Excel manipül
 
 ## SSS Bölümü
 
-1. **CSV dosyamda hala kodlama sorunları varsa ne yapmalıyım?**
-   - Tüm karakter kodlamalarının doğru şekilde tanımlandığından ve TxtLoadOptions ayarları tarafından desteklendiğinden emin olun.
-   
-2. **Aspose.Cells ile büyük CSV dosyalarını verimli bir şekilde işleyebilir miyim?**
-   - Evet, parça işleme veya bellek kullanımını optimize etme gibi stratejileri kullanmak, daha büyük veri kümelerini etkili bir şekilde yönetmenize yardımcı olabilir.
+**CSV dosyamda hala kodlama sorunları varsa ne yapmalıyım?**  
+Tüm karakter kodlamalarının doğru şekilde tanımlandığından ve TxtLoadOptions ayarları tarafından desteklendiğinden emin olun.
 
-3. **CSV dışında başka dosya formatlarını da işlemek mümkün mü?**
-   - Kesinlikle! Aspose.Cells, Excel çalışma kitapları da dahil olmak üzere çeşitli dosya türlerini destekler ve bunlar arasında sorunsuz bir şekilde dönüşüm yapabilirsiniz.
+**Aspose.Cells ile büyük CSV dosyalarını verimli bir şekilde işleyebilir miyim?**  
+Evet, parça işleme veya bellek kullanımını optimize etme gibi stratejileri kullanmak, daha büyük veri kümelerini etkili bir şekilde yönetmenize yardımcı olabilir.
 
-4. **Bu çözümü mevcut veri hatlarına nasıl entegre edebilirim?**
-   - Aspose.Cells, ETL sürecinizin bir parçası olabilir; uygulama mantığınızın kusursuz entegrasyon için kütüphanenin yeteneklerini barındırdığından emin olun.
+**CSV dışında başka dosya formatlarını da işlemek mümkün mü?**  
+Kesinlikle! Aspose.Cells, Excel çalışma kitapları da dahil olmak üzere çeşitli dosya türlerini destekler ve bunlar arasında sorunsuz bir şekilde dönüşüm yapabilirsiniz.
 
-5. **Aspose.Cells for .NET kullanırken karşılaşılan yaygın tuzaklar nelerdir?**
-   - Yaygın sorunlar arasında yanlış yol işleme ve uygun kodlama seçeneklerinin ayarlanmaması yer alır; bu da veri bozulmasına veya hatalara yol açabilir.
+**Bu çözümü mevcut veri hatlarına nasıl entegre edebilirim?**  
+Aspose.Cells, ETL sürecinizin bir parçası olabilir; uygulama mantığınızın kusursuz entegrasyon için kütüphanenin yeteneklerini barındırdığından emin olun.
+
+**Aspose.Cells for .NET kullanırken karşılaşılan yaygın tuzaklar nelerdir?**  
+Yaygın sorunlar arasında yanlış yol işleme ve uygun kodlama seçeneklerinin ayarlanmaması yer alır; bu da veri bozulmasına veya hatalara yol açabilir.
 
 ## Kaynaklar
 

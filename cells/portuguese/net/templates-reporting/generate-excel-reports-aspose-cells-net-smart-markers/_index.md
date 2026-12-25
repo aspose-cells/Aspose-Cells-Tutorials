@@ -190,16 +190,21 @@ Neste tutorial, você aprendeu a utilizar o Aspose.Cells para .NET com Marcadore
 **Próximos passos:** Explore recursos mais avançados, como gráficos e tabelas dinâmicas, com o Aspose.Cells. Experimente integrar a solução a projetos maiores para ver como ela se adapta aos seus fluxos de trabalho de processamento de dados.
 
 ## Seção de perguntas frequentes
-1. **O que são marcadores inteligentes?**
-   - Marcadores inteligentes são marcadores de posição em planilhas do Excel que se vinculam automaticamente a fontes de dados, simplificando a geração de relatórios.
-2. **Posso usar o Aspose.Cells gratuitamente?**
-   - Você pode começar com um teste gratuito, mas precisará de uma licença para uso a longo prazo e recursos adicionais.
-3. **Como atualizo minha biblioteca Aspose.Cells?**
-   - Use o Gerenciador de Pacotes NuGet para atualizar seu pacote para a versão mais recente.
-4. **O que devo considerar ao trabalhar com grandes conjuntos de dados?**
-   - Otimize o uso da memória processando dados em blocos e descartando objetos da pasta de trabalho após o uso.
-5. **Os marcadores inteligentes podem ser usados com outras linguagens de programação?**
-   - Sim, o Aspose.Cells suporta diversas plataformas, incluindo Java e Python, para funcionalidades semelhantes.
+
+**O que são marcadores inteligentes?**  
+Marcadores inteligentes são marcadores de posição em planilhas do Excel que se vinculam automaticamente a fontes de dados, simplificando a geração de relatórios.
+
+**Posso usar o Aspose.Cells gratuitamente?**  
+Você pode começar com um teste gratuito, mas precisará de uma licença para uso a longo prazo e recursos adicionais.
+
+**Como atualizo minha biblioteca Aspose.Cells?**  
+Use o Gerenciador de Pacotes NuGet para atualizar seu pacote para a versão mais recente.
+
+**O que devo considerar ao trabalhar com grandes conjuntos de dados?**  
+Otimize o uso da memória processando dados em blocos e descartando objetos da pasta de trabalho após o uso.
+
+**Os marcadores inteligentes podem ser usados com outras linguagens de programação?**  
+Sim, o Aspose.Cells suporta diversas plataformas, incluindo Java e Python, para funcionalidades semelhantes.
 
 ## Recursos
 - [Documentação do Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

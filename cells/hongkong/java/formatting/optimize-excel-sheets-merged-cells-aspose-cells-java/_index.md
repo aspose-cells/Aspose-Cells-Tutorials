@@ -181,20 +181,20 @@ workbook.save(dataDir);
 
 ## 常見問題部分
 
-1. **如何安裝 Aspose.Cells for Java？**
-   - 使用 Maven 或 Gradle（如上所示）將相依性新增至您的專案。
+**如何安裝 Aspose.Cells for Java？**  
+使用 Maven 或 Gradle（如上所示）將相依性新增至您的專案。
 
-2. **什麼是合併儲存格？**
-   - 合併儲存格將兩個或多個儲存格合併為一個，適用於標題和標題。
+**什麼是合併儲存格？**  
+合併儲存格將兩個或多個儲存格合併為一個，適用於標題和標題。
 
-3. **我可以將合併的儲存格的樣式設定為與其他儲存格不同嗎？**
-   - 是的，使用 Style 物件將樣式專門套用至合併儲存格。
+**我可以將合併的儲存格的樣式設定為與其他儲存格不同嗎？**  
+是的，使用 Style 物件將樣式專門套用至合併儲存格。
 
-4. **如何使用 Aspose.Cells 處理大型 Excel 檔案？**
-   - 使用批次技術並按照建議優化記憶體管理。
+**如何使用 Aspose.Cells 處理大型 Excel 檔案？**  
+使用批次技術並按照建議優化記憶體管理。
 
-5. **哪裡可以免費試用 Aspose.Cells for Java？**
-   - 從下載 [Aspose 的發佈頁面](https://releases。aspose.com/cells/java/).
+**哪裡可以免費試用 Aspose.Cells for Java？**  
+從下載 [Aspose 的發佈頁面](https://releases。aspose.com/cells/java/).
 
 ## 資源
 - **文件**：了解更多關於圖書館的信息 [Aspose Cells 文檔](https://reference.aspose.com/cells/java)

@@ -131,16 +131,21 @@ Anda kini telah mempelajari cara mengekspor komentar dari file Excel ke HTML men
 **Cselekvésre ösztönzés**Terapkan solusi ini dalam proyek Anda untuk menyederhanakan cara Anda berbagi data Excel secara daring!
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells .NET-hez?**
-   - Pustaka yang memungkinkan pengembang .NET bekerja dengan berkas Excel secara terprogram.
-2. **Bagaimana cara menangani perizinan untuk penggunaan produksi?**
-   - Beli lisensi melalui situs web resmi Aspose.
-3. **Bisakah saya mengekspor elemen lain bersama dengan komentar?**
-   - Igen, fedezd fel `HtmlSaveOptions` untuk menyesuaikan kebutuhan ekspor Anda.
-4. **Bagaimana jika file Excel saya sangat besar?**
-   - Pertimbangkan untuk mengoptimalkan penggunaan memori dan pemrosesan dalam potongan-potongan jika perlu.
-5. **Di mana saya dapat menemukan dukungan untuk masalah Aspose.Cells?**
-   - Kunjungi forum Aspose atau lihat dokumentasi resmi di [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/).
+
+**Mi az Aspose.Cells .NET-hez?**  
+Pustaka yang memungkinkan pengembang .NET bekerja dengan berkas Excel secara terprogram.
+
+**Bagaimana cara menangani perizinan untuk penggunaan produksi?**  
+Beli lisensi melalui situs web resmi Aspose.
+
+**Bisakah saya mengekspor elemen lain bersama dengan komentar?**  
+Igen, fedezd fel `HtmlSaveOptions` untuk menyesuaikan kebutuhan ekspor Anda.
+
+**Bagaimana jika file Excel saya sangat besar?**  
+Pertimbangkan untuk mengoptimalkan penggunaan memori dan pemrosesan dalam potongan-potongan jika perlu.
+
+**Di mana saya dapat menemukan dukungan untuk masalah Aspose.Cells?**  
+Kunjungi forum Aspose atau lihat dokumentasi resmi di [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/).
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/net/)

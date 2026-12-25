@@ -150,20 +150,21 @@ System.out.println("Page setup copied successfully.");
 **尝试一下：** 在您的下一个项目中实施此解决方案并亲身体验其好处！
 
 ## 常见问题解答部分（H2）
-1. **什么是 Aspose.Cells？**
-   - Aspose.Cells for Java 是一个以编程方式管理 Excel 文件的库，无需安装 Microsoft Office。
 
-2. **我可以在工作簿之间复制页面设置吗？**
-   - 是的，可以使用类似的方法在不同的工作簿实例之间传输设置。
+**什么是 Aspose.Cells？**  
+Aspose.Cells for Java 是一个以编程方式管理 Excel 文件的库，无需安装 Microsoft Office。
 
-3. **其他编程语言是否也提供此功能？**
-   - Aspose.Cells 在 .NET、C++ 等中提供类似的功能。
+**我可以在工作簿之间复制页面设置吗？**  
+是的，可以使用类似的方法在不同的工作簿实例之间传输设置。
 
-4. **使用 Aspose.Cells Java 的系统要求是什么？**
-   - 需要 JDK 8 或更高版本；无需特定的操作系统依赖，因为它可在任何支持 Java 的平台上运行。
+**其他编程语言是否也提供此功能？**  
+Aspose.Cells 在 .NET、C++ 等中提供类似的功能。
 
-5. **如何处理页面设置复制过程中的错误？**
-   - 围绕关键操作实施异常处理，以优雅地管理潜在问题。
+**使用 Aspose.Cells Java 的系统要求是什么？**  
+需要 JDK 8 或更高版本；无需特定的操作系统依赖，因为它可在任何支持 Java 的平台上运行。
+
+**如何处理页面设置复制过程中的错误？**  
+围绕关键操作实施异常处理，以优雅地管理潜在问题。
 
 ## 资源
 - **文档：** [Aspose.Cells Java参考](https://reference.aspose.com/cells/java/)

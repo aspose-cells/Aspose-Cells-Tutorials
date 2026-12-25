@@ -115,16 +115,20 @@ Para aprofundar seus conhecimentos, explore recursos adicionais oferecidos pelo 
 
 ## Seção de perguntas frequentes
 
-1. **Como começo a usar o Aspose.Cells?**
-   - Comece baixando a biblioteca e integrando-a ao seu projeto Java usando Maven ou Gradle.
-2. **Posso limitar páginas a intervalos não sequenciais?**
-   - Sim, você pode definir índices de página específicos para conseguir isso.
-3. **E se meu PDF ainda incluir todas as páginas?**
-   - Verifique novamente o seu `PdfSaveOptions` configuração para configurações corretas de índice e contagem.
-4. **Existe uma maneira de visualizar o PDF antes de salvar?**
-   - Você pode precisar de bibliotecas ou ferramentas adicionais para visualizar as visualizações, já que o Aspose.Cells se concentra na criação e manipulação de arquivos.
-5. **Como posso lidar com problemas de licenciamento com o Aspose.Cells?**
-   - Utilize o teste gratuito para testes iniciais e, depois, solicite uma licença temporária, se necessário, antes de comprar.
+**Como começo a usar o Aspose.Cells?**  
+Comece baixando a biblioteca e integrando-a ao seu projeto Java usando Maven ou Gradle.
+
+**Posso limitar páginas a intervalos não sequenciais?**  
+Sim, você pode definir índices de página específicos para conseguir isso.
+
+**E se meu PDF ainda incluir todas as páginas?**  
+Verifique novamente o seu `PdfSaveOptions` configuração para configurações corretas de índice e contagem.
+
+**Existe uma maneira de visualizar o PDF antes de salvar?**  
+Você pode precisar de bibliotecas ou ferramentas adicionais para visualizar as visualizações, já que o Aspose.Cells se concentra na criação e manipulação de arquivos.
+
+**Como posso lidar com problemas de licenciamento com o Aspose.Cells?**  
+Utilize o teste gratuito para testes iniciais e, depois, solicite uma licença temporária, se necessário, antes de comprar.
 
 ## Recursos
 - **Documentação**: [Documentação Java do Aspose.Cells](https://reference.aspose.com/cells/java/)

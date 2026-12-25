@@ -186,20 +186,20 @@ Next steps include experimenting with different datasets and exploring other fea
 
 ## FAQ Section
 
-1. **Can I use Aspose.Cells for Java without a license?**
-   - Yes, but with some limitations such as evaluation watermarks on generated documents.
+**Can I use Aspose.Cells for Java without a license?**  
+Yes, but with some limitations such as evaluation watermarks on generated documents.
 
-2. **How do I handle large datasets in Excel using Aspose.Cells?**
-   - Utilize efficient data loading techniques and optimize your Java application's memory management.
+**How do I handle large datasets in Excel using Aspose.Cells?**  
+Utilize efficient data loading techniques and optimize your Java application's memory management.
 
-3. **Is it possible to create multiple pivot tables in one workbook?**
-   - Absolutely, you can add several pivot tables across different worksheets within a single workbook.
+**Is it possible to create multiple pivot tables in one workbook?**  
+Absolutely, you can add several pivot tables across different worksheets within a single workbook.
 
-4. **What are the best practices for formatting pivot table fields?**
-   - Use Aspose.Cells’ built-in styles and formats to maintain consistency and readability.
+**What are the best practices for formatting pivot table fields?**  
+Use Aspose.Cells’ built-in styles and formats to maintain consistency and readability.
 
-5. **How do I update an existing pivot table in Excel using Aspose.Cells?**
-   - Access the pivot table object, modify its properties or data sources, and save the workbook again.
+**How do I update an existing pivot table in Excel using Aspose.Cells?**  
+Access the pivot table object, modify its properties or data sources, and save the workbook again.
 
 ## Resources
 

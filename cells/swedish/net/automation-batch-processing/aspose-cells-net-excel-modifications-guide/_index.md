@@ -115,16 +115,21 @@ den här guiden har vi utforskat hur Aspose.Cells för .NET kan användas för a
 Redo att börja automatisera dina Excel-uppgifter? Dyk ner i Aspose.Cells värld för .NET idag och revolutionera hur du hanterar kalkylblad!
 
 ## FAQ-sektion
-1. **Vad är Aspose.Cells för .NET?**
-   - Ett kraftfullt bibliotek som låter utvecklare skapa, manipulera och konvertera Excel-filer programmatiskt.
-2. **Kan jag använda Aspose.Cells utan licens?**
-   - Ja, men med begränsningar. Överväg att skaffa en tillfällig eller fullständig licens för obegränsad användning.
-3. **Är det möjligt att infoga flera kolumner samtidigt?**
-   - Ja, du kan ange antalet kolumner och deras positioner med hjälp av `Cells.InsertColumn`.
-4. **Hur hanterar jag stora Excel-filer effektivt?**
-   - Optimera resurshanteringen genom att kassera objekt när de är klara och bearbeta data i hanterbara delar.
-5. **Vilka är några avancerade funktioner i Aspose.Cells för .NET?**
-   - Utöver grundläggande modifieringar stöder den bland annat skapande av diagram, pivottabeller och villkorlig formatering.
+
+**Vad är Aspose.Cells för .NET?**  
+Ett kraftfullt bibliotek som låter utvecklare skapa, manipulera och konvertera Excel-filer programmatiskt.
+
+**Kan jag använda Aspose.Cells utan licens?**  
+Ja, men med begränsningar. Överväg att skaffa en tillfällig eller fullständig licens för obegränsad användning.
+
+**Är det möjligt att infoga flera kolumner samtidigt?**  
+Ja, du kan ange antalet kolumner och deras positioner med hjälp av `Cells.InsertColumn`.
+
+**Hur hanterar jag stora Excel-filer effektivt?**  
+Optimera resurshanteringen genom att kassera objekt när de är klara och bearbeta data i hanterbara delar.
+
+**Vilka är några avancerade funktioner i Aspose.Cells för .NET?**  
+Utöver grundläggande modifieringar stöder den bland annat skapande av diagram, pivottabeller och villkorlig formatering.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/cells/net/)

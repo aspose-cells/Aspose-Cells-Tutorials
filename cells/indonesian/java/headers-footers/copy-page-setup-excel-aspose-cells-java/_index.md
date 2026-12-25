@@ -150,20 +150,21 @@ Sebagai langkah selanjutnya, pertimbangkan untuk menjelajahi fitur Aspose.Cells 
 **Cobalah:** Terapkan solusi ini dalam proyek Anda berikutnya dan rasakan manfaatnya secara langsung!
 
 ## GYIK szekció (H2)
-1. **Mi az Aspose.Cells?**
-   - Aspose.Cells untuk Java adalah pustaka untuk mengelola file Excel secara terprogram tanpa perlu menginstal Microsoft Office.
 
-2. **Bisakah saya menyalin pengaturan halaman antar buku kerja?**
-   - Ya, metode serupa dapat digunakan untuk mentransfer pengaturan antara beberapa contoh buku kerja yang berbeda.
+**Mi az Aspose.Cells?**  
+Aspose.Cells untuk Java adalah pustaka untuk mengelola file Excel secara terprogram tanpa perlu menginstal Microsoft Office.
 
-3. **Apakah fitur ini tersedia dalam bahasa pemrograman lain?**
-   - Aspose.Cells menawarkan fungsionalitas serupa di .NET, C++, dan banyak lagi.
+**Bisakah saya menyalin pengaturan halaman antar buku kerja?**  
+Ya, metode serupa dapat digunakan untuk mentransfer pengaturan antara beberapa contoh buku kerja yang berbeda.
 
-4. **Apa persyaratan sistem untuk menggunakan Aspose.Cells Java?**
-   - Memerlukan JDK 8 atau lebih tinggi; tidak ada dependensi OS khusus karena berjalan pada platform apa pun yang mendukung Java.
+**Apakah fitur ini tersedia dalam bahasa pemrograman lain?**  
+Aspose.Cells menawarkan fungsionalitas serupa di .NET, C++, dan banyak lagi.
 
-5. **Bagaimana cara menangani kesalahan selama penyalinan pengaturan halaman?**
-   - Terapkan penanganan pengecualian di sekitar operasi utama untuk mengelola potensi masalah dengan baik.
+**Apa persyaratan sistem untuk menggunakan Aspose.Cells Java?**  
+Memerlukan JDK 8 atau lebih tinggi; tidak ada dependensi OS khusus karena berjalan pada platform apa pun yang mendukung Java.
+
+**Bagaimana cara menangani kesalahan selama penyalinan pengaturan halaman?**  
+Terapkan penanganan pengecualian di sekitar operasi utama untuk mengelola potensi masalah dengan baik.
 
 ## Erőforrás
 - **Dokumentáció:** [Referensi Java Aspose.Cells](https://reference.aspose.com/cells/java/)

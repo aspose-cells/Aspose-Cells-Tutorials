@@ -130,16 +130,21 @@ Anda kini telah menguasai cara mengekstrak jalur XML dari Excel ListObjects meng
 Siap untuk menerapkan keterampilan baru Anda? Cobalah menerapkan solusi ini dalam proyek Anda berikutnya!
 
 ## GYIK szekció
-1. **Apa itu ListObject di Aspose.Cells?**
-   - ListObject mewakili tabel Excel atau rentang sel yang berfungsi sebagai kumpulan data terstruktur.
-2. **Bisakah saya mengekstrak jalur XML dari beberapa ListObject sekaligus?**
-   - Ya, ulangi semua ListObjects di lembar kerja dan terapkan logika yang sama.
-3. **Ingyenesen használható az Aspose.Cells?**
-   - Versi uji coba tersedia untuk tujuan pengujian; fitur lengkap memerlukan pembelian lisensi.
-4. **Bagaimana cara menangani file Excel besar dengan banyak ListObjects secara efisien?**
-   - Muat hanya lembar kerja yang diperlukan dan gunakan indeks tertentu alih-alih mengulangi semua objek.
-5. **Hol találok további példákat az Aspose.Cells használatára?**
-   - Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/net/) átfogó útmutatókért és kódmintákért.
+
+**Apa itu ListObject di Aspose.Cells?**  
+ListObject mewakili tabel Excel atau rentang sel yang berfungsi sebagai kumpulan data terstruktur.
+
+**Bisakah saya mengekstrak jalur XML dari beberapa ListObject sekaligus?**  
+Ya, ulangi semua ListObjects di lembar kerja dan terapkan logika yang sama.
+
+**Ingyenesen használható az Aspose.Cells?**  
+Versi uji coba tersedia untuk tujuan pengujian; fitur lengkap memerlukan pembelian lisensi.
+
+**Bagaimana cara menangani file Excel besar dengan banyak ListObjects secara efisien?**  
+Muat hanya lembar kerja yang diperlukan dan gunakan indeks tertentu alih-alih mengulangi semua objek.
+
+**Hol találok további példákat az Aspose.Cells használatára?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/net/) átfogó útmutatókért és kódmintákért.
 
 ## Erőforrás
 - **Dokumentáció**: [Referensi API Aspose Cells .NET](https://reference.aspose.com/cells/net/)

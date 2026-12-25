@@ -110,16 +110,22 @@ Lors de l'utilisation d'Aspose.Cells, l'optimisation des performances est crucia
 Vous maîtrisez désormais les bases de la création et de l'enregistrement de classeurs Excel avec Aspose.Cells en Java. Pour approfondir vos compétences, explorez les fonctionnalités supplémentaires de la bibliothèque, telles que le calcul de formules, la création de graphiques et les options de style.
 Les prochaines étapes pourraient impliquer l’intégration de ces fonctionnalités dans des projets plus vastes ou l’exploration d’autres bibliothèques pour des solutions complètes de gestion des données.
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Cells pour Java ?**
-   - C'est une bibliothèque permettant la manipulation de fichiers Excel dans les applications Java.
-2. **Comment installer Aspose.Cells à l'aide de Gradle ?**
-   - Ajoutez le `aspose-cells` dépendance à votre `build.gradle`.
-3. **Puis-je créer des graphiques avec Aspose.Cells ?**
-   - Oui, il prend en charge la création et la personnalisation de graphiques.
-4. **Existe-t-il une version gratuite d'Aspose.Cells ?**
-   - Une licence d'essai est disponible pour tester toutes les fonctionnalités sans limitations.
-5. **Comment gérer les erreurs lors de l’enregistrement des classeurs ?**
-   - Assurez-vous que le chemin de votre répertoire de sortie est correct et que vous disposez des autorisations d'écriture.
+
+**Qu'est-ce qu'Aspose.Cells pour Java ?**  
+C'est une bibliothèque permettant la manipulation de fichiers Excel dans les applications Java.
+
+**Comment installer Aspose.Cells à l'aide de Gradle ?**  
+Ajoutez le `aspose-cells` dépendance à votre `build.gradle`.
+
+**Puis-je créer des graphiques avec Aspose.Cells ?**  
+Oui, il prend en charge la création et la personnalisation de graphiques.
+
+**Existe-t-il une version gratuite d'Aspose.Cells ?**  
+Une licence d'essai est disponible pour tester toutes les fonctionnalités sans limitations.
+
+**Comment gérer les erreurs lors de l’enregistrement des classeurs ?**  
+Assurez-vous que le chemin de votre répertoire de sortie est correct et que vous disposez des autorisations d'écriture.
+
 ## Ressources
 - [Documentation](https://reference.aspose.com/cells/java/)
 - [Télécharger](https://releases.aspose.com/cells/java/)

@@ -143,20 +143,20 @@ Artık, Aspose.Cells for .NET kullanarak Excel'den veri aktarma konusunda sağla
 
 ## SSS Bölümü
 
-1. **Aspose.Cells .NET'i kullanmak için sistem gereksinimleri nelerdir?**
-   - .NET Framework veya .NET Core yüklü bir Windows ortamı.
-   
-2. **Büyük Excel dosyalarını verimli bir şekilde yönetmek için Aspose.Cells'i kullanabilir miyim?**
-   - Evet, optimize edilmiş bellek kullanımıyla kapsamlı veri kümelerini yönetmek için tasarlanmıştır.
+**Aspose.Cells .NET'i kullanmak için sistem gereksinimleri nelerdir?**  
+.NET Framework veya .NET Core yüklü bir Windows ortamı.
 
-3. **Aspose.Cells kullanarak Excel formüllerini okuma ve yazma desteği var mı?**
-   - Kesinlikle! Aspose.Cells formül hesaplamaları da dahil olmak üzere geniş bir Excel işlevselliği yelpazesini destekler.
+**Büyük Excel dosyalarını verimli bir şekilde yönetmek için Aspose.Cells'i kullanabilir miyim?**  
+Evet, optimize edilmiş bellek kullanımıyla kapsamlı veri kümelerini yönetmek için tasarlanmıştır.
 
-4. **Veri tablolarını dışa aktarırken gizli satırları/sütunları nasıl işlerim?**
-   - Kullanın `PlotVisibleColumns` bunları ihracatınızdan hariç tutma seçeneği.
+**Aspose.Cells kullanarak Excel formüllerini okuma ve yazma desteği var mı?**  
+Kesinlikle! Aspose.Cells formül hesaplamaları da dahil olmak üzere geniş bir Excel işlevselliği yelpazesini destekler.
 
-5. **Aspose.Cells .NET için hangi lisans türleri mevcuttur?**
-   - Geçici lisans, ücretsiz deneme veya ticari kullanım için tam lisans satın alma seçeneklerinden birini seçebilirsiniz.
+**Veri tablolarını dışa aktarırken gizli satırları/sütunları nasıl işlerim?**  
+Kullanın `PlotVisibleColumns` bunları ihracatınızdan hariç tutma seçeneği.
+
+**Aspose.Cells .NET için hangi lisans türleri mevcuttur?**  
+Geçici lisans, ücretsiz deneme veya ticari kullanım için tam lisans satın alma seçeneklerinden birini seçebilirsiniz.
 
 ## Kaynaklar
 

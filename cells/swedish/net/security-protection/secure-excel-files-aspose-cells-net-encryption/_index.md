@@ -137,20 +137,21 @@ I den här handledningen har du lärt dig hur du skyddar dina Excel-filer med st
 Utforska sedan fler funktioner i Aspose.Cells eller integrera det ytterligare i dina applikationer för förbättrade dokumenthanteringsfunktioner.
 
 ## Vanliga frågor (H2)
-1. **Vad är stark kryptering?**
-   - Stark kryptering avser användning av komplexa algoritmer och nyckellängder för att säkra data, vilket gör det svårt för obehöriga parter att dechiffrera innehållet.
 
-2. **Hur får jag en tillfällig licens för Aspose.Cells?**
-   - Besök [Asposes tillfälliga licenssida](https://purchase.aspose.com/temporary-license/) för att ansöka om en testversion med åtkomst till alla funktioner.
+**Vad är stark kryptering?**  
+Stark kryptering avser användning av komplexa algoritmer och nyckellängder för att säkra data, vilket gör det svårt för obehöriga parter att dechiffrera innehållet.
 
-3. **Kan jag använda Aspose.Cells i .NET Core-projekt?**
-   - Ja, Aspose.Cells är kompatibelt med både .NET Framework- och .NET Core-applikationer.
+**Hur får jag en tillfällig licens för Aspose.Cells?**  
+Besök [Asposes tillfälliga licenssida](https://purchase.aspose.com/temporary-license/) för att ansöka om en testversion med åtkomst till alla funktioner.
 
-4. **Vilka är vanliga fel när man använder kryptering med Aspose.Cells?**
-   - Vanliga problem inkluderar felaktiga sökvägar eller saknade DLL-referenser – se till att dina projektinställningar är korrekta.
+**Kan jag använda Aspose.Cells i .NET Core-projekt?**  
+Ja, Aspose.Cells är kompatibelt med både .NET Framework- och .NET Core-applikationer.
 
-5. **Hur förbättrar lösenordssäkerheten i Excel-filer?**
-   - Ett lösenord begränsar åtkomsten till filen och kräver autentisering innan den kan öppnas eller ändras.
+**Vilka är vanliga fel när man använder kryptering med Aspose.Cells?**  
+Vanliga problem inkluderar felaktiga sökvägar eller saknade DLL-referenser – se till att dina projektinställningar är korrekta.
+
+**Hur förbättrar lösenordssäkerheten i Excel-filer?**  
+Ett lösenord begränsar åtkomsten till filen och kräver autentisering innan den kan öppnas eller ändras.
 
 ## Resurser
 - [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/)

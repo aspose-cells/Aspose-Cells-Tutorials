@@ -158,20 +158,20 @@ Experimente con funciones adicionales de Aspose.Cells como la conversión de gr�
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo actualizo Aspose.Cells para Java?**
-   - Actualice cambiando el número de versión en la configuración de su herramienta de compilación y volviendo a importar las dependencias.
+**¿Cómo actualizo Aspose.Cells para Java?**  
+Actualice cambiando el número de versión en la configuración de su herramienta de compilación y volviendo a importar las dependencias.
 
-2. **¿Puedo convertir varias hojas de Excel en un solo PDF?**
-   - Sí, configure las opciones de guardado de PDF para combinar todas las hojas de trabajo en un solo documento.
+**¿Puedo convertir varias hojas de Excel en un solo PDF?**  
+Sí, configure las opciones de guardado de PDF para combinar todas las hojas de trabajo en un solo documento.
 
-3. **¿Cuál es la mejor manera de manejar archivos grandes de Excel?**
-   - Utilice las funciones de optimización de memoria de Aspose.Cells y considere procesar en fragmentos más pequeños.
+**¿Cuál es la mejor manera de manejar archivos grandes de Excel?**  
+Utilice las funciones de optimización de memoria de Aspose.Cells y considere procesar en fragmentos más pequeños.
 
-4. **¿Existe un límite en el tamaño de archivo para la conversión?**
-   - No hay límites inherentes, pero el rendimiento puede degradarse con archivos muy grandes; optimice su enfoque en consecuencia.
+**¿Existe un límite en el tamaño de archivo para la conversión?**  
+No hay límites inherentes, pero el rendimiento puede degradarse con archivos muy grandes; optimice su enfoque en consecuencia.
 
-5. **¿Cómo puedo obtener ayuda si encuentro problemas?**
-   - Visita [Foro de Aspose](https://forum.aspose.com/c/cells/9) o comprobar el [documentación](https://reference.aspose.com/cells/java/) para obtener sugerencias para la solución de problemas.
+**¿Cómo puedo obtener ayuda si encuentro problemas?**  
+Visita [Foro de Aspose](https://forum.aspose.com/c/cells/9) o comprobar el [documentación](https://reference.aspose.com/cells/java/) para obtener sugerencias para la solución de problemas.
 
 ## Recursos
 

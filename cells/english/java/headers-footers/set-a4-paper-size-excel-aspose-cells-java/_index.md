@@ -163,20 +163,20 @@ To expand your skills further:
 
 ## FAQ Section
 
-1. **What is Aspose.Cells Java?**
-   - It's a powerful library for manipulating Excel files without needing Microsoft Office installed.
-   
-2. **Can I change the paper size after creating an Excel file?**
-   - Yes, you can modify the paper size at any point by accessing the `PageSetup` object.
-   
-3. **What other paper sizes are supported?**
-   - Aspose.Cells supports various standard and custom-sized papers.
-   
-4. **How do I ensure my code runs efficiently with large files?**
-   - Use performance optimization techniques like memory management and updating to the latest library version.
-   
-5. **Where can I get more help if needed?**
-   - Visit the Aspose support forum for assistance from community experts and developers.
+**What is Aspose.Cells Java?**  
+It's a powerful library for manipulating Excel files without needing Microsoft Office installed.
+
+**Can I change the paper size after creating an Excel file?**  
+Yes, you can modify the paper size at any point by accessing the `PageSetup` object.
+
+**What other paper sizes are supported?**  
+Aspose.Cells supports various standard and custom-sized papers.
+
+**How do I ensure my code runs efficiently with large files?**  
+Use performance optimization techniques like memory management and updating to the latest library version.
+
+**Where can I get more help if needed?**  
+Visit the Aspose support forum for assistance from community experts and developers.
 
 ## Resources
 - [Aspose.Cells Java Documentation](https://reference.aspose.com/cells/java/)

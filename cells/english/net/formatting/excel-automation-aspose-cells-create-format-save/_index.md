@@ -177,20 +177,20 @@ To further explore Aspose.Cells features, consider diving into its comprehensive
 
 ## FAQ Section
 
-1. **How do I obtain a temporary license for Aspose.Cells?**
-   Visit the [temporary license page](https://purchase.aspose.com/temporary-license/) to apply.
+**How do I obtain a temporary license for Aspose.Cells?**  
+Visit the [temporary license page](https://purchase.aspose.com/temporary-license/) to apply.
 
-2. **Can I use Aspose.Cells with .NET Core or .NET 5/6?**
-   Yes, Aspose.Cells supports .NET Standard, making it compatible with .NET Core and newer versions.
+**Can I use Aspose.Cells with .NET Core or .NET 5/6?**  
+Yes, Aspose.Cells supports .NET Standard, making it compatible with .NET Core and newer versions.
 
-3. **What is the difference between two-color and three-color scales in conditional formatting?**
-   Two-color scales use a gradient between two colors, while three-color scales include an intermediate color to represent median values.
+**What is the difference between two-color and three-color scales in conditional formatting?**  
+Two-color scales use a gradient between two colors, while three-color scales include an intermediate color to represent median values.
 
-4. **How can I troubleshoot errors during workbook saving?**
-   Ensure file paths are correct, check for write permissions on the output directory, and verify that your Aspose.Cells license is valid.
+**How can I troubleshoot errors during workbook saving?**  
+Ensure file paths are correct, check for write permissions on the output directory, and verify that your Aspose.Cells license is valid.
 
-5. **Where can I find community support if I encounter issues with Aspose.Cells?**
-   The [Aspose forums](https://forum.aspose.com/c/cells/9) are a great resource for troubleshooting and tips from both developers and the Aspose team.
+**Where can I find community support if I encounter issues with Aspose.Cells?**  
+The [Aspose forums](https://forum.aspose.com/c/cells/9) are a great resource for troubleshooting and tips from both developers and the Aspose team.
 
 ## Resources
 - **Documentation**: Comprehensive guides and API references at [Aspose Documentation](https://reference.aspose.com/cells/net/)

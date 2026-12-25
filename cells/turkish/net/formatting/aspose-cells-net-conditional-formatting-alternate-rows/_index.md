@@ -161,20 +161,20 @@ Veri sunumunuzu daha da özelleştirmek için farklı stiller ve koşullar deney
 
 ## SSS Bölümü (H2)
 
-1. **Aspose.Cells for .NET nedir?**
-   - Excel dosyalarını programlı olarak yönetmek için bir kütüphane olup, koşullu biçimlendirme de dahil olmak üzere geniş bir işlevsellik yelpazesi sunmaktadır.
+**Aspose.Cells for .NET nedir?**  
+Excel dosyalarını programlı olarak yönetmek için bir kütüphane olup, koşullu biçimlendirme de dahil olmak üzere geniş bir işlevsellik yelpazesi sunmaktadır.
 
-2. **Aspose.Cells'i nasıl kurarım?**
-   - Kurulum bölümünde anlatıldığı gibi NuGet paket yöneticisini veya .NET CLI'yi kullanın.
+**Aspose.Cells'i nasıl kurarım?**  
+Kurulum bölümünde anlatıldığı gibi NuGet paket yöneticisini veya .NET CLI'yi kullanın.
 
-3. **Alternatif satırlara farklı stiller uygulayabilir miyim?**
-   - Evet, özelleştirin `Style` yazı rengi ve desen türü gibi çeşitli özelliklere sahip nesne.
+**Alternatif satırlara farklı stiller uygulayabilir miyim?**  
+Evet, özelleştirin `Style` yazı rengi ve desen türü gibi çeşitli özelliklere sahip nesne.
 
-4. **Koşullu biçimlendirmeyi uygularken karşılaşılan yaygın sorunlar nelerdir?**
-   - Yanlış formüller veya yollar hatalara yol açabilir; tüm parametrelerin doğru ayarlandığından emin olun.
+**Koşullu biçimlendirmeyi uygularken karşılaşılan yaygın sorunlar nelerdir?**  
+Yanlış formüller veya yollar hatalara yol açabilir; tüm parametrelerin doğru ayarlandığından emin olun.
 
-5. **Bu işlevselliği daha karmaşık senaryolar için nasıl genişletebilirim?**
-   - Veri doğrulama, grafik oluşturma ve pivot tablolar gibi gelişmiş özellikler için Aspose.Cells belgelerini inceleyin.
+**Bu işlevselliği daha karmaşık senaryolar için nasıl genişletebilirim?**  
+Veri doğrulama, grafik oluşturma ve pivot tablolar gibi gelişmiş özellikler için Aspose.Cells belgelerini inceleyin.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/)

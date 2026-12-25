@@ -146,20 +146,20 @@ Bạn đã sẵn sàng thử nghiệm toàn bộ tiềm năng của Aspose.Cells
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để tôi có được giấy phép Aspose.Cells?**
-   - Thăm nom [Trang mua hàng của Aspose](https://purchase.aspose.com/buy) để có các lựa chọn cấp phép.
-   
-2. **Tôi có thể sử dụng Aspose.Cells mà không cần giấy phép không?**
-   - Có, nhưng có giới hạn. Hãy cân nhắc bắt đầu bằng bản dùng thử miễn phí.
+**Làm thế nào để tôi có được giấy phép Aspose.Cells?**  
+Thăm nom [Trang mua hàng của Aspose](https://purchase.aspose.com/buy) để có các lựa chọn cấp phép.
 
-3. **Nếu tệp PNG được kết xuất của tôi trống thì sao?**
-   - Đảm bảo `opts.setOutputBlankPageWhenNothingToPrint(true);` được đặt thành đúng trong cấu hình của bạn.
+**Tôi có thể sử dụng Aspose.Cells mà không cần giấy phép không?**  
+Có, nhưng có giới hạn. Hãy cân nhắc bắt đầu bằng bản dùng thử miễn phí.
 
-4. **Tôi có thể khắc phục sự cố về phiên bản thư viện như thế nào?**
-   - Xác minh phiên bản Aspose.Cells chính xác được chỉ định trong trình quản lý phụ thuộc của dự án (Maven/Gradle).
+**Nếu tệp PNG được kết xuất của tôi trống thì sao?**  
+Đảm bảo `opts.setOutputBlankPageWhenNothingToPrint(true);` được đặt thành đúng trong cấu hình của bạn.
 
-5. **Có mẹo nào cải thiện hiệu suất cho các tệp Excel lớn không?**
-   - Tối ưu hóa bằng cách xử lý từng trang tính riêng lẻ và quản lý bộ nhớ hiệu quả.
+**Tôi có thể khắc phục sự cố về phiên bản thư viện như thế nào?**  
+Xác minh phiên bản Aspose.Cells chính xác được chỉ định trong trình quản lý phụ thuộc của dự án (Maven/Gradle).
+
+**Có mẹo nào cải thiện hiệu suất cho các tệp Excel lớn không?**  
+Tối ưu hóa bằng cách xử lý từng trang tính riêng lẻ và quản lý bộ nhớ hiệu quả.
 
 ## Tài nguyên
 

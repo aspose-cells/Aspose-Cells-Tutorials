@@ -188,11 +188,12 @@ In this guide, you've learned how to exclude VBA macros from Excel workbooks usi
 Ready to implement this solution? Start with a free trial today!
 
 ## FAQ Section
-1. **How do I set up Aspose.Cells without Maven or Gradle?**
-   - Download the JAR from [Aspose Downloads](https://releases.aspose.com/cells/java/), and add it to your project's build path manually.
 
-2. **Can I exclude other components besides VBA macros?**
-   - Yes, adjust `LoadFilter` options accordingly to filter out different workbook components.
+**How do I set up Aspose.Cells without Maven or Gradle?**  
+Download the JAR from [Aspose Downloads](https://releases.aspose.com/cells/java/), and add it to your project's build path manually.
 
-3. **What if my workbook still includes VBA after filtering?**
-   - Ensure the correct file path and verify that `LoadOptions` are properly configured.
+**Can I exclude other components besides VBA macros?**  
+Yes, adjust `LoadFilter` options accordingly to filter out different workbook components.
+
+**What if my workbook still includes VBA after filtering?**  
+Ensure the correct file path and verify that `LoadOptions` are properly configured.

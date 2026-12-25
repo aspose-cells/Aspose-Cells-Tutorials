@@ -109,16 +109,21 @@ Nagy adathalmazok kezelésekor:
 Mostanra már alaposan ismernie kell a képleteket tartalmazó CSV-fájlok Excelbe importálásának módját az Aspose.Cells for .NET segítségével. Ez a képesség kulcsfontosságú az adatok integritásának és funkcionalitásának megőrzéséhez a formátumok vagy platformok közötti váltás során. Az Aspose.Cells képességeinek további felfedezéséhez érdemes kipróbálni más funkciókat, például diagramkészítést és speciális adatkezelést.
 
 ## GYIK szekció
-1. **Importálhatok képleteket tartalmazó CSV-fájlokat az Excelbe anélkül, hogy elveszíteném őket?**
-   - Igen, a `HasFormula` A TxtLoadOptions kapcsoló biztosítja, hogy a képletek az importálás során megmaradjanak.
-2. **Hogyan kezelhetek nagy CSV fájlokat az Aspose.Cells for .NET segítségével?**
-   - Módosítsa a memóriabeállításokat, és ha szükséges, fontolja meg az adatok darabokban történő feldolgozását a teljesítmény optimalizálása érdekében.
-3. **Lehetséges egy adott cellából kiinduló CSV fájlt importálni az Excelben az Aspose.Cells használatával?**
-   - Feltétlenül használd ki a `ImportCSV` metódus megadott sor- és oszlopindexekkel ennek eléréséhez.
-4. **Mit tegyek, ha a képleteim nem működnek az importálás után?**
-   - Ellenőrizze duplán a TxtLoadOptions konfigurációját, és győződjön meg arról, hogy a képletek megfelelően vannak formázva az Excel-kompatibilitás érdekében.
-5. **Az Aspose.Cells képes kezelni a különböző elválasztó karakterekkel rendelkező CSV fájlokat?**
-   - Igen, állítsa be a `Separator` tulajdonságát a TxtLoadOptions részben, hogy illeszkedjen a fájl elválasztójeléhez (pl. pontosvessző vagy tabulátor).
+
+**Importálhatok képleteket tartalmazó CSV-fájlokat az Excelbe anélkül, hogy elveszíteném őket?**  
+Igen, a `HasFormula` A TxtLoadOptions kapcsoló biztosítja, hogy a képletek az importálás során megmaradjanak.
+
+**Hogyan kezelhetek nagy CSV fájlokat az Aspose.Cells for .NET segítségével?**  
+Módosítsa a memóriabeállításokat, és ha szükséges, fontolja meg az adatok darabokban történő feldolgozását a teljesítmény optimalizálása érdekében.
+
+**Lehetséges egy adott cellából kiinduló CSV fájlt importálni az Excelben az Aspose.Cells használatával?**  
+Feltétlenül használd ki a `ImportCSV` metódus megadott sor- és oszlopindexekkel ennek eléréséhez.
+
+**Mit tegyek, ha a képleteim nem működnek az importálás után?**  
+Ellenőrizze duplán a TxtLoadOptions konfigurációját, és győződjön meg arról, hogy a képletek megfelelően vannak formázva az Excel-kompatibilitás érdekében.
+
+**Az Aspose.Cells képes kezelni a különböző elválasztó karakterekkel rendelkező CSV fájlokat?**  
+Igen, állítsa be a `Separator` tulajdonságát a TxtLoadOptions részben, hogy illeszkedjen a fájl elválasztójeléhez (pl. pontosvessző vagy tabulátor).
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

@@ -148,20 +148,20 @@ workbook.save(outDir + dataDir);
 
 ## 常见问题解答部分
 
-1. **什么是 Aspose.Cells for Java？**
-   - 它是一个强大的库，允许您在 Java 应用程序中以编程方式管理 Excel 文件。
+**什么是 Aspose.Cells for Java？**  
+它是一个强大的库，允许您在 Java 应用程序中以编程方式管理 Excel 文件。
 
-2. **如何使用 Aspose.Cells 处理大型数据集？**
-   - 增加内存分配并使用流功能来增强性能。
+**如何使用 Aspose.Cells 处理大型数据集？**  
+增加内存分配并使用流功能来增强性能。
 
-3. **我可以自定义总计计算方法吗？**
-   - 是的，您可以为不同的列设置各种计算，如 SUM、AVERAGE 等。
+**我可以自定义总计计算方法吗？**  
+是的，您可以为不同的列设置各种计算，如 SUM、AVERAGE 等。
 
-4. **在我的项目中设置 Aspose.Cells 时有哪些常见问题？**
-   - 确保版本和库路径正确；检查任何依赖冲突。
+**在我的项目中设置 Aspose.Cells 时有哪些常见问题？**  
+确保版本和库路径正确；检查任何依赖冲突。
 
-5. **在哪里可以找到更多使用 Aspose.Cells 列表对象的示例？**
-   - 访问 [Aspose.Cells Java文档](https://reference.aspose.com/cells/java/) 以获得详细的指南和示例。
+**在哪里可以找到更多使用 Aspose.Cells 列表对象的示例？**  
+访问 [Aspose.Cells Java文档](https://reference.aspose.com/cells/java/) 以获得详细的指南和示例。
 
 ## 资源
 - **文档：** [Aspose.Cells Java文档](https://reference.aspose.com/cells/java/)

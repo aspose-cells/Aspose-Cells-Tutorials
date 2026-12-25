@@ -135,20 +135,21 @@ Este tutorial guiou você pela configuração do Aspose.Cells para Java, pela cr
 Para aprimorar suas habilidades, explore recursos mais avançados do Aspose.Cells e considere como eles podem ser aplicados a outros aspectos dos seus projetos.
 
 ## Seção de perguntas frequentes
-1. **Como lidar com arquivos grandes do Excel com o Aspose.Cells?**
-   - Divida o processamento em tarefas menores e aproveite os recursos de gerenciamento de memória do Java.
-  
-2. **Posso usar o Aspose.Cells sem uma licença para produção?**
-   - Embora você possa usar uma avaliação gratuita, é necessário adquirir uma licença para aplicativos comerciais para remover as limitações de avaliação.
 
-3. **Quais são alguns erros comuns ao definir intervalos nomeados?**
-   - Certifique-se de que a sintaxe da fórmula corresponda ao local pretendido e verifique se os nomes de intervalo não entram em conflito com os existentes.
+**Como lidar com arquivos grandes do Excel com o Aspose.Cells?**  
+Divida o processamento em tarefas menores e aproveite os recursos de gerenciamento de memória do Java.
 
-4. **Como o Aspose.Cells lida com diferentes formatos de arquivo do Excel?**
-   - Ele suporta uma ampla variedade de formatos, incluindo XLSX, XLSM, CSV e mais, permitindo um manuseio flexível de dados.
+**Posso usar o Aspose.Cells sem uma licença para produção?**  
+Embora você possa usar uma avaliação gratuita, é necessário adquirir uma licença para aplicativos comerciais para remover as limitações de avaliação.
 
-5. **É possível automatizar tarefas do Excel sem abrir o aplicativo?**
-   - Sim, o Aspose.Cells pode executar todas as operações em segundo plano, eliminando a necessidade do Microsoft Excel no seu servidor ou máquina cliente.
+**Quais são alguns erros comuns ao definir intervalos nomeados?**  
+Certifique-se de que a sintaxe da fórmula corresponda ao local pretendido e verifique se os nomes de intervalo não entram em conflito com os existentes.
+
+**Como o Aspose.Cells lida com diferentes formatos de arquivo do Excel?**  
+Ele suporta uma ampla variedade de formatos, incluindo XLSX, XLSM, CSV e mais, permitindo um manuseio flexível de dados.
+
+**É possível automatizar tarefas do Excel sem abrir o aplicativo?**  
+Sim, o Aspose.Cells pode executar todas as operações em segundo plano, eliminando a necessidade do Microsoft Excel no seu servidor ou máquina cliente.
 
 ## Recursos
 - **Documentação**: Explore guias detalhados em [Documentação Aspose](https://reference.aspose.com/cells/java/).

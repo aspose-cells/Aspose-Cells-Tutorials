@@ -144,20 +144,20 @@ Hãy hành động ngay và thử áp dụng giải pháp này vào dự án c�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Cells là gì?**
-   - Đây là thư viện Java mạnh mẽ để quản lý các tệp Excel, bao gồm cả bảo vệ dự án VBA.
+**Aspose.Cells là gì?**  
+Đây là thư viện Java mạnh mẽ để quản lý các tệp Excel, bao gồm cả bảo vệ dự án VBA.
 
-2. **Làm thế nào để tôi có được giấy phép sử dụng Aspose.Cells?**
-   - Ghé thăm [trang mua hàng](https://purchase.aspose.com/buy) hoặc đăng ký giấy phép tạm thời để bắt đầu sử dụng tất cả các tính năng.
+**Làm thế nào để tôi có được giấy phép sử dụng Aspose.Cells?**  
+Ghé thăm [trang mua hàng](https://purchase.aspose.com/buy) hoặc đăng ký giấy phép tạm thời để bắt đầu sử dụng tất cả các tính năng.
 
-3. **Tôi có thể sử dụng Aspose.Cells với các framework Java khác không?**
-   - Có, nó tích hợp trơn tru với các dự án Maven và Gradle, khiến nó trở nên linh hoạt trên nhiều môi trường khác nhau.
+**Tôi có thể sử dụng Aspose.Cells với các framework Java khác không?**  
+Có, nó tích hợp trơn tru với các dự án Maven và Gradle, khiến nó trở nên linh hoạt trên nhiều môi trường khác nhau.
 
-4. **Nếu dự án VBA của tôi đã được bảo vệ thì sao?**
-   - Bạn vẫn có thể truy cập vào các thuộc tính của nó; chỉ cần đảm bảo bạn có đúng mật khẩu khi thiết lập chế độ bảo vệ.
+**Nếu dự án VBA của tôi đã được bảo vệ thì sao?**  
+Bạn vẫn có thể truy cập vào các thuộc tính của nó; chỉ cần đảm bảo bạn có đúng mật khẩu khi thiết lập chế độ bảo vệ.
 
-5. **Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả?**
-   - Sử dụng các tính năng quản lý bộ nhớ của Aspose.Cells và các biện pháp thực hành tốt nhất của Java để tối ưu hóa hiệu suất.
+**Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả?**  
+Sử dụng các tính năng quản lý bộ nhớ của Aspose.Cells và các biện pháp thực hành tốt nhất của Java để tối ưu hóa hiệu suất.
 
 ## Tài nguyên
 

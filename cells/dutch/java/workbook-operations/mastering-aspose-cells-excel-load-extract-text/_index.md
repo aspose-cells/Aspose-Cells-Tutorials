@@ -170,16 +170,20 @@ De volgende stappen omvatten het verkennen van aanvullende functies van Aspose.C
 
 ## FAQ-sectie
 
-1. **Hoe kan ik grote Excel-bestanden efficiënt verwerken?**
-   - Gebruik streaming API's en beheer het geheugen effectief.
-2. **Kunnen Aspose.Cellen met beide werken? `.xls` En `.xlsx` bestanden?**
-   - Ja, meerdere Excel-formaten worden naadloos ondersteund.
-3. **Wat als mijn licentie verloopt tijdens de proefperiode?**
-   - Uw applicatie blijft draaien, maar er wordt een watermerk aan de documenten toegevoegd.
-4. **Hoe kan ik tekst uit niet-SmartArt-vormen halen?**
-   - Krijg direct toegang tot vormen via hun indexen zonder dat u ze hoeft te gebruiken. `getResultOfSmartArt()`.
-5. **Is Aspose.Cells compatibel met alle Java IDE's?**
-   - Ja, het integreert goed met populaire IDE's zoals IntelliJ IDEA en Eclipse.
+**Hoe kan ik grote Excel-bestanden efficiënt verwerken?**  
+Gebruik streaming API's en beheer het geheugen effectief.
+
+**Kunnen Aspose.Cellen met beide werken? `.xls` En `.xlsx` bestanden?**  
+Ja, meerdere Excel-formaten worden naadloos ondersteund.
+
+**Wat als mijn licentie verloopt tijdens de proefperiode?**  
+Uw applicatie blijft draaien, maar er wordt een watermerk aan de documenten toegevoegd.
+
+**Hoe kan ik tekst uit niet-SmartArt-vormen halen?**  
+Krijg direct toegang tot vormen via hun indexen zonder dat u ze hoeft te gebruiken. `getResultOfSmartArt()`.
+
+**Is Aspose.Cells compatibel met alle Java IDE's?**  
+Ja, het integreert goed met populaire IDE's zoals IntelliJ IDEA en Eclipse.
 
 ## Bronnen
 

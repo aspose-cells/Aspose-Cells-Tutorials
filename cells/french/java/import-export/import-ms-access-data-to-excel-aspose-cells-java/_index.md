@@ -166,16 +166,21 @@ Dans ce tutoriel, vous avez appris à connecter une base de données Microsoft A
 Prêt à améliorer vos capacités de traitement de données ? Mettez en œuvre les étapes décrites ci-dessus dès aujourd'hui !
 
 ## Section FAQ
-1. **Comment gérer de grands ensembles de données lors de l’importation d’Access vers Excel à l’aide de Java ?**
-   - Optimisez les requêtes SQL et envisagez le traitement par lots pour de meilleures performances.
-2. **Aspose.Cells peut-il fonctionner avec d’autres types de bases de données en plus de MS Access ?**
-   - Oui, il prend en charge diverses bases de données via des connexions JDBC.
-3. **Une licence commerciale est-elle requise pour l'utilisation en production d'Aspose.Cells ?**
-   - Une licence commerciale est recommandée pour les environnements de production afin de supprimer les limitations.
-4. **Quels sont les avantages de l’utilisation d’Aspose.Cells par rapport aux bibliothèques Excel natives en Java ?**
-   - Aspose.Cells offre des fonctionnalités avancées, de meilleures performances et une compatibilité multiplateforme.
-5. **Comment puis-je résoudre les problèmes de connexion avec UCanAccess ?**
-   - Assurez-vous que le pilote JDBC est correctement configuré et que le chemin d’accès à la base de données est précis.
+
+**Comment gérer de grands ensembles de données lors de l’importation d’Access vers Excel à l’aide de Java ?**  
+Optimisez les requêtes SQL et envisagez le traitement par lots pour de meilleures performances.
+
+**Aspose.Cells peut-il fonctionner avec d’autres types de bases de données en plus de MS Access ?**  
+Oui, il prend en charge diverses bases de données via des connexions JDBC.
+
+**Une licence commerciale est-elle requise pour l'utilisation en production d'Aspose.Cells ?**  
+Une licence commerciale est recommandée pour les environnements de production afin de supprimer les limitations.
+
+**Quels sont les avantages de l’utilisation d’Aspose.Cells par rapport aux bibliothèques Excel natives en Java ?**  
+Aspose.Cells offre des fonctionnalités avancées, de meilleures performances et une compatibilité multiplateforme.
+
+**Comment puis-je résoudre les problèmes de connexion avec UCanAccess ?**  
+Assurez-vous que le pilote JDBC est correctement configuré et que le chemin d’accès à la base de données est précis.
 
 ## Ressources
 - [Documentation d'Aspose.Cells pour Java](https://reference.aspose.com/cells/java/)

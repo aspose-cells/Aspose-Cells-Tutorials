@@ -134,16 +134,21 @@ Vid det här laget borde du ha en god förståelse för hur man delar textkolumn
 Testa det och se hur den här funktionen kan effektivisera dina databehandlingsuppgifter!
 
 ## FAQ-sektion
-1. **Kan jag använda ett kommatecken som avgränsare?**
-   - Ja, bara att ställa in `opts.Separator = ',';` att dela med kommatecken.
-2. **Vad händer om min text inte har någon avgränsare?**
-   - Metoden skapar inte ytterligare kolumner för rader som saknar avgränsaren.
-3. **Är det möjligt att spara i andra format än XLSX?**
-   - Ja, Aspose.Cells stöder flera filformat; justera `Save` metod i enlighet därmed.
-4. **Hur hanterar jag fel under konvertering?**
-   - Implementera try-catch-block runt din kod för att hantera undantag på ett smidigt sätt.
-5. **Kan den här funktionen användas för databehandling i realtid?**
-   - Även om det är möjligt måste prestandaaspekter beaktas för stora datamängder.
+
+**Kan jag använda ett kommatecken som avgränsare?**  
+Ja, bara att ställa in `opts.Separator = ',';` att dela med kommatecken.
+
+**Vad händer om min text inte har någon avgränsare?**  
+Metoden skapar inte ytterligare kolumner för rader som saknar avgränsaren.
+
+**Är det möjligt att spara i andra format än XLSX?**  
+Ja, Aspose.Cells stöder flera filformat; justera `Save` metod i enlighet därmed.
+
+**Hur hanterar jag fel under konvertering?**  
+Implementera try-catch-block runt din kod för att hantera undantag på ett smidigt sätt.
+
+**Kan den här funktionen användas för databehandling i realtid?**  
+Även om det är möjligt måste prestandaaspekter beaktas för stora datamängder.
 
 ## Resurser
 - [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/)

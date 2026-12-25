@@ -181,20 +181,20 @@ Nästa steg inkluderar att experimentera med olika datamängder och utforska and
 
 ## FAQ-sektion
 
-1. **Kan jag använda Aspose.Cells för Java utan licens?**
-   - Ja, men med vissa begränsningar, såsom utvärderingsvattenstämplar på genererade dokument.
+**Kan jag använda Aspose.Cells för Java utan licens?**  
+Ja, men med vissa begränsningar, såsom utvärderingsvattenstämplar på genererade dokument.
 
-2. **Hur hanterar jag stora datamängder i Excel med hjälp av Aspose.Cells?**
-   - Använd effektiva tekniker för datainläsning och optimera din Java-applikations minneshantering.
+**Hur hanterar jag stora datamängder i Excel med hjälp av Aspose.Cells?**  
+Använd effektiva tekniker för datainläsning och optimera din Java-applikations minneshantering.
 
-3. **Är det möjligt att skapa flera pivottabeller i en och samma arbetsbok?**
-   - Absolut, du kan lägga till flera pivottabeller över olika kalkylblad i en enda arbetsbok.
+**Är det möjligt att skapa flera pivottabeller i en och samma arbetsbok?**  
+Absolut, du kan lägga till flera pivottabeller över olika kalkylblad i en enda arbetsbok.
 
-4. **Vilka är de bästa metoderna för att formatera pivottabellfält?**
-   - Använd Aspose.Cells inbyggda stilar och format för att bibehålla konsekvens och läsbarhet.
+**Vilka är de bästa metoderna för att formatera pivottabellfält?**  
+Använd Aspose.Cells inbyggda stilar och format för att bibehålla konsekvens och läsbarhet.
 
-5. **Hur uppdaterar jag en befintlig pivottabell i Excel med hjälp av Aspose.Cells?**
-   - Få åtkomst till pivottabellobjektet, ändra dess egenskaper eller datakällor och spara arbetsboken igen.
+**Hur uppdaterar jag en befintlig pivottabell i Excel med hjälp av Aspose.Cells?**  
+Få åtkomst till pivottabellobjektet, ändra dess egenskaper eller datakällor och spara arbetsboken igen.
 
 ## Resurser
 

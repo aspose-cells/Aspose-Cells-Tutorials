@@ -127,16 +127,21 @@ Ora hai imparato a personalizzare le etichette dei grafici nei file Excel utiliz
 Prossimi passi? Scopri di più su Aspose.Cells, consultando la sua documentazione completa o sperimentando altre funzionalità come i tipi di grafico e la formattazione avanzata.
 
 ## Sezione FAQ
-1. **A cosa serve Aspose.Cells per .NET?**
-   - È una libreria per automatizzare le attività di Excel nelle applicazioni .NET, tra cui la creazione, la modifica e l'esportazione di fogli di calcolo.
-2. **Posso personalizzare grafici diversi dai grafici a torta?**
-   - Sì, l'approccio può essere adattato a grafici a barre, a linee e a tipi di grafici più complessi.
-3. **Come funziona la localizzazione con Aspose.Cells?**
-   - Utilizzando `GlobalizationSettings`puoi personalizzare i contenuti in base alle impostazioni culturali definite dagli identificatori locali (LCID).
-4. **È possibile gestire in modo efficiente file Excel di grandi dimensioni?**
-   - Certamente, Aspose.Cells supporta varie tecniche di ottimizzazione per la gestione di set di dati di grandi dimensioni.
-5. **Cosa devo fare se le etichette del grafico non cambiano come previsto?**
-   - Ricontrolla il tuo `GetOtherName` logica del metodo e assicurati che le impostazioni locali del sistema della cartella di lavoro corrispondano alle tue aspettative.
+
+**A cosa serve Aspose.Cells per .NET?**  
+È una libreria per automatizzare le attività di Excel nelle applicazioni .NET, tra cui la creazione, la modifica e l'esportazione di fogli di calcolo.
+
+**Posso personalizzare grafici diversi dai grafici a torta?**  
+Sì, l'approccio può essere adattato a grafici a barre, a linee e a tipi di grafici più complessi.
+
+**Come funziona la localizzazione con Aspose.Cells?**  
+Utilizzando `GlobalizationSettings`puoi personalizzare i contenuti in base alle impostazioni culturali definite dagli identificatori locali (LCID).
+
+**È possibile gestire in modo efficiente file Excel di grandi dimensioni?**  
+Certamente, Aspose.Cells supporta varie tecniche di ottimizzazione per la gestione di set di dati di grandi dimensioni.
+
+**Cosa devo fare se le etichette del grafico non cambiano come previsto?**  
+Ricontrolla il tuo `GetOtherName` logica del metodo e assicurati che le impostazioni locali del sistema della cartella di lavoro corrispondano alle tue aspettative.
 
 ## Risorse
 - [Documentazione di Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

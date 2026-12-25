@@ -118,16 +118,21 @@ Vous avez appris à manipuler la visibilité des onglets Excel avec Aspose.Cells
 **Prochaines étapes**:Intégrez la fonctionnalité d'affichage des onglets dans une application plus grande ou automatisez votre processus de génération de rapports avec cette nouvelle fonctionnalité !
 
 ## Section FAQ
-1. **Comment masquer les onglets au lieu de les afficher ?**
-   - Ensemble `showTabs` à `false`: `workbook.getSettings().setShowTabs(false);`
-2. **Quels formats de fichiers Aspose.Cells prend-il en charge ?**
-   - Il prend en charge divers formats tels que XLS, XLSX, CSV, etc.
-3. **Puis-je utiliser Aspose.Cells avec d’autres bibliothèques Java ?**
-   - Oui, il s'intègre bien aux bibliothèques pour des tâches telles que la connectivité aux bases de données ou la création de services Web.
-4. **Que se passe-t-il si mon application génère un `FileNotFoundException` lors du chargement d'un fichier Excel ?**
-   - Assurez-vous que le chemin du fichier est correct et que le fichier existe à l’emplacement spécifié.
-5. **Comment puis-je optimiser les performances lors du traitement de fichiers volumineux ?**
-   - Envisagez d'utiliser l'API de streaming d'Aspose.Cells pour gérer les données par blocs plutôt que de charger des classeurs entiers en mémoire.
+
+**Comment masquer les onglets au lieu de les afficher ?**  
+Ensemble `showTabs` à `false`: `workbook.getSettings().setShowTabs(false);`
+
+**Quels formats de fichiers Aspose.Cells prend-il en charge ?**  
+Il prend en charge divers formats tels que XLS, XLSX, CSV, etc.
+
+**Puis-je utiliser Aspose.Cells avec d’autres bibliothèques Java ?**  
+Oui, il s'intègre bien aux bibliothèques pour des tâches telles que la connectivité aux bases de données ou la création de services Web.
+
+**Que se passe-t-il si mon application génère un `FileNotFoundException` lors du chargement d'un fichier Excel ?**  
+Assurez-vous que le chemin du fichier est correct et que le fichier existe à l’emplacement spécifié.
+
+**Comment puis-je optimiser les performances lors du traitement de fichiers volumineux ?**  
+Envisagez d'utiliser l'API de streaming d'Aspose.Cells pour gérer les données par blocs plutôt que de charger des classeurs entiers en mémoire.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/cells/java/)

@@ -150,20 +150,20 @@ Para explorar más a fondo, considere profundizar en otras funciones de personal
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Cells para .NET?**
-   - Es una potente biblioteca que se utiliza para manipular hojas de cálculo, incluidos gráficos.
+**¿Qué es Aspose.Cells para .NET?**  
+Es una potente biblioteca que se utiliza para manipular hojas de cálculo, incluidos gráficos.
 
-2. **¿Puedo cambiar las etiquetas de las marcas en varios gráficos a la vez?**
-   - Sí, recorra la colección de gráficos en su hoja de cálculo para aplicar los cambios en todos los gráficos.
+**¿Puedo cambiar las etiquetas de las marcas en varios gráficos a la vez?**  
+Sí, recorra la colección de gráficos en su hoja de cálculo para aplicar los cambios en todos los gráficos.
 
-3. **¿Necesito una licencia para el uso comercial de Aspose.Cells?**
-   - Se requiere una compra o una licencia temporal para aplicaciones comerciales más allá de las limitaciones de prueba.
+**¿Necesito una licencia para el uso comercial de Aspose.Cells?**  
+Se requiere una compra o una licencia temporal para aplicaciones comerciales más allá de las limitaciones de prueba.
 
-4. **¿Cómo puedo solucionar problemas con la manipulación de gráficos?**
-   - Asegúrese de tener configurados los índices y rutas de gráfico correctos y consulte la documentación para conocer los parámetros del método.
+**¿Cómo puedo solucionar problemas con la manipulación de gráficos?**  
+Asegúrese de tener configurados los índices y rutas de gráfico correctos y consulte la documentación para conocer los parámetros del método.
 
-5. **¿Puede Aspose.Cells gestionar grandes conjuntos de datos de manera eficiente?**
-   - Sí, está optimizado para el rendimiento, pero considere procesar datos en fragmentos manejables para obtener mejores resultados.
+**¿Puede Aspose.Cells gestionar grandes conjuntos de datos de manera eficiente?**  
+Sí, está optimizado para el rendimiento, pero considere procesar datos en fragmentos manejables para obtener mejores resultados.
 
 ## Recursos
 - **Documentación:** [Documentación de Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

@@ -127,16 +127,21 @@ tym samouczku nauczyłeś się, jak zarządzać katalogami i tworzyć, manipulow
 **Następne kroki**:Eksperymentuj z dodatkowymi funkcjonalnościami, takimi jak tworzenie wykresów lub tabel przestawnych, aby jeszcze bardziej udoskonalić rozwiązania automatyzacji w programie Excel.
 
 ## Sekcja FAQ
-1. **Jak obsługiwać duże zbiory danych za pomocą Aspose.Cells?**
-   - Korzystaj z interfejsów API przesyłania strumieniowego i optymalizuj wykorzystanie pamięci, ładując dane w blokach, gdy jest to możliwe.
-2. **Czy mogę w szerokim zakresie dostosować formatowanie komórek?**
-   - Tak, Aspose.Cells oferuje kompleksowy zestaw opcji stylistycznych umożliwiających dostosowanie arkuszy programu Excel.
-3. **Czy konieczne jest zainstalowanie pakietu Microsoft Office dla Aspose.Cells?**
-   - Nie, Aspose.Cells jest niezależny i nie wymaga instalacji pakietu Microsoft Office na komputerze.
-4. **Jak mogę przekazać opinię lub zgłosić błędy?**
-   - Odwiedź [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9) w celu uzyskania pomocy lub przesłania próśb o dodanie funkcji.
-5. **Jakie są najczęstsze pułapki przy zapisywaniu plików Excela?**
-   - Upewnij się, że ścieżki do plików są prawidłowe i obsługuj wyjątki związane z miejscem na dysku lub uprawnieniami podczas operacji zapisywania.
+
+**Jak obsługiwać duże zbiory danych za pomocą Aspose.Cells?**  
+Korzystaj z interfejsów API przesyłania strumieniowego i optymalizuj wykorzystanie pamięci, ładując dane w blokach, gdy jest to możliwe.
+
+**Czy mogę w szerokim zakresie dostosować formatowanie komórek?**  
+Tak, Aspose.Cells oferuje kompleksowy zestaw opcji stylistycznych umożliwiających dostosowanie arkuszy programu Excel.
+
+**Czy konieczne jest zainstalowanie pakietu Microsoft Office dla Aspose.Cells?**  
+Nie, Aspose.Cells jest niezależny i nie wymaga instalacji pakietu Microsoft Office na komputerze.
+
+**Jak mogę przekazać opinię lub zgłosić błędy?**  
+Odwiedź [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9) w celu uzyskania pomocy lub przesłania próśb o dodanie funkcji.
+
+**Jakie są najczęstsze pułapki przy zapisywaniu plików Excela?**  
+Upewnij się, że ścieżki do plików są prawidłowe i obsługuj wyjątki związane z miejscem na dysku lub uprawnieniami podczas operacji zapisywania.
 
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

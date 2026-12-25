@@ -111,16 +111,21 @@ In deze tutorial heb je geleerd hoe je VBA-modules in Excel-bestanden kunt laden
 Probeer deze oplossing te implementeren in een praktijkscenario of experimenteer door extra logica toe te voegen om VBA-modules te manipuleren op basis van specifieke zakelijke vereisten.
 
 ## FAQ-sectie
-1. **Kan ik Aspose.Cells voor .NET gebruiken zonder een licentie aan te schaffen?**
-   - Ja, u kunt beginnen met een gratis proefperiode om alle mogelijkheden van de bibliotheek uit te proberen.
-2. **Hoe ga ik om met fouten bij het laden van Excel-bestanden?**
-   - Wikkel uw code in try-catch-blokken en behandel uitzonderingen op de juiste manier, zoals: `FileLoadException`.
-3. **Is het mogelijk om alleen specifieke typen VBA-modules te wijzigen?**
-   - Ja, u kunt voorwaardelijke controles toevoegen aan doelmodules op basis van hun naam of andere eigenschappen.
-4. **Wat gebeurt er als de opgegeven tekenreeks niet in de code van de module wordt gevonden?**
-   - De code blijft ongewijzigd, aangezien er geen vervanging wordt uitgevoerd zonder een match.
-5. **Kan ik VBA-projectverwijzingen wijzigen met Aspose.Cells?**
-   - Hoewel directe manipulatie van referenties niet wordt ondersteund, kunt u modulecodes programmatisch aanpassen om het gedrag indirect te wijzigen.
+
+**Kan ik Aspose.Cells voor .NET gebruiken zonder een licentie aan te schaffen?**  
+Ja, u kunt beginnen met een gratis proefperiode om alle mogelijkheden van de bibliotheek uit te proberen.
+
+**Hoe ga ik om met fouten bij het laden van Excel-bestanden?**  
+Wikkel uw code in try-catch-blokken en behandel uitzonderingen op de juiste manier, zoals: `FileLoadException`.
+
+**Is het mogelijk om alleen specifieke typen VBA-modules te wijzigen?**  
+Ja, u kunt voorwaardelijke controles toevoegen aan doelmodules op basis van hun naam of andere eigenschappen.
+
+**Wat gebeurt er als de opgegeven tekenreeks niet in de code van de module wordt gevonden?**  
+De code blijft ongewijzigd, aangezien er geen vervanging wordt uitgevoerd zonder een match.
+
+**Kan ik VBA-projectverwijzingen wijzigen met Aspose.Cells?**  
+Hoewel directe manipulatie van referenties niet wordt ondersteund, kunt u modulecodes programmatisch aanpassen om het gedrag indirect te wijzigen.
 
 ## Bronnen
 - [Aspose.Cells voor .NET-documentatie](https://reference.aspose.com/cells/net/)

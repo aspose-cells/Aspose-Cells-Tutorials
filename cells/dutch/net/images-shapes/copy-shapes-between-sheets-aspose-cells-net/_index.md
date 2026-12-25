@@ -204,18 +204,14 @@ Voor verdere verkenning kunt u de documentatie op hun website raadplegen. [offic
 
 ## FAQ-sectie
 
-1. **Wat heb ik nodig om Aspose.Cells in mijn .NET-project te installeren?**
-   
-   Gebruik de meegeleverde .NET CLI of Package Manager Console-opdrachten om Aspose.Cells aan uw project toe te voegen.
+**Wat heb ik nodig om Aspose.Cells in mijn .NET-project te installeren?**  
+Gebruik de meegeleverde .NET CLI of Package Manager Console-opdrachten om Aspose.Cells aan uw project toe te voegen.
 
-2. **Kan ik Aspose.Cells gebruiken met oudere versies van Visual Studio?**
-   
-   Ja, het is compatibel met de meest recente versies van Visual Studio. Controleer de compatibiliteit van de specifieke versie op de documentatiepagina.
+**Kan ik Aspose.Cells gebruiken met oudere versies van Visual Studio?**  
+Ja, het is compatibel met de meest recente versies van Visual Studio. Controleer de compatibiliteit van de specifieke versie op de documentatiepagina.
 
-3. **Hoe kan ik het geheugengebruik effectief beheren bij het werken met grote Excel-bestanden in .NET?**
-   
-   Gooi objecten weg en sluit stromen na gebruik. Overweeg om data in delen te verwerken als de prestaties een probleem vormen.
+**Hoe kan ik het geheugengebruik effectief beheren bij het werken met grote Excel-bestanden in .NET?**  
+Gooi objecten weg en sluit stromen na gebruik. Overweeg om data in delen te verwerken als de prestaties een probleem vormen.
 
-4. **Kan Aspose.Cells complexe vormen zoals afbeeldingen en grafieken verwerken?**
-   
-   Ja, het ondersteunt het kopiëren van een breed scala aan vormen, waaronder afbeeldingen, diagrammen en tekstvakken.
+**Kan Aspose.Cells complexe vormen zoals afbeeldingen en grafieken verwerken?**  
+Ja, het ondersteunt het kopiëren van een breed scala aan vormen, waaronder afbeeldingen, diagrammen en tekstvakken.

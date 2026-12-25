@@ -149,16 +149,20 @@ Pertimbangkan untuk bereksperimen dengan properti gaya lain dan mengeksplorasi k
 
 ## GYIK szekció
 
-1. **Apa itu awalan kutipan dalam lembar kerja?**
-   - Awalan tanda kutip digunakan untuk menyertakan teks dalam tanda kutip, yang memengaruhi bagaimana data ditafsirkan oleh aplikasi seperti Excel.
-2. **Bisakah saya menerapkan beberapa gaya sekaligus menggunakan Aspose.Cells?**
-   - Igen, használom `StyleFlag` untuk mengontrol properti gaya mana yang diterapkan selama pembaruan.
-3. **Bagaimana cara mengelola memori saat bekerja dengan spreadsheet besar di .NET?**
-   - Buang objek buku kerja dan lembar kerja dengan benar setelah digunakan untuk mengosongkan sumber daya.
-4. **Di mana saya dapat menemukan lebih banyak contoh penggunaan Aspose.Cells untuk pemformatan tingkat lanjut?**
-   - A [Aspose dokumentáció](https://reference.aspose.com/cells/net/) menyediakan panduan lengkap dan contoh kode.
-5. **Apa keuntungan menggunakan lisensi sementara untuk Aspose.Cells?**
-   - Lisensi sementara memungkinkan Anda mengevaluasi semua fitur tanpa batasan, membantu Anda memutuskan pembelian.
+**Apa itu awalan kutipan dalam lembar kerja?**  
+Awalan tanda kutip digunakan untuk menyertakan teks dalam tanda kutip, yang memengaruhi bagaimana data ditafsirkan oleh aplikasi seperti Excel.
+
+**Bisakah saya menerapkan beberapa gaya sekaligus menggunakan Aspose.Cells?**  
+Igen, használom `StyleFlag` untuk mengontrol properti gaya mana yang diterapkan selama pembaruan.
+
+**Bagaimana cara mengelola memori saat bekerja dengan spreadsheet besar di .NET?**  
+Buang objek buku kerja dan lembar kerja dengan benar setelah digunakan untuk mengosongkan sumber daya.
+
+**Di mana saya dapat menemukan lebih banyak contoh penggunaan Aspose.Cells untuk pemformatan tingkat lanjut?**  
+A [Aspose dokumentáció](https://reference.aspose.com/cells/net/) menyediakan panduan lengkap dan contoh kode.
+
+**Apa keuntungan menggunakan lisensi sementara untuk Aspose.Cells?**  
+Lisensi sementara memungkinkan Anda mengevaluasi semua fitur tanpa batasan, membantu Anda memutuskan pembelian.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

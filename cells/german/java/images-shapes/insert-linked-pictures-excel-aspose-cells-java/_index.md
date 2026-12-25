@@ -147,16 +147,21 @@ Sie haben gelernt, wie Sie mit Aspose.Cells für Java ein verknüpftes Bild aus 
 Bereit für den nächsten Schritt? Implementieren Sie diese Lösungen noch heute in Ihren Projekten!
 
 ## FAQ-Bereich
-1. **Was ist ein verknüpftes Bild in Excel?**
-   - Ein verknüpftes Bild zeigt ein außerhalb der Excel-Datei gespeichertes Bild an und wird automatisch aktualisiert, wenn sich das externe Bild ändert.
-2. **Kann ich neben JPEG und GIF auch andere Bildformate verwenden?**
-   - Ja, Aspose.Cells unterstützt verschiedene Bildformate, einschließlich PNG und BMP.
-3. **Wie stelle ich sicher, dass meine Arbeitsmappe bei Verwendung externer Links sicher ist?**
-   - Validieren Sie URLs und verwenden Sie vertrauenswürdige Quellen, um Sicherheitsrisiken zu vermeiden.
-4. **Was soll ich tun, wenn das verlinkte Bild nicht geladen werden kann?**
-   - Überprüfen Sie Ihre Netzwerkverbindung, URL-Gültigkeit und Aspose.Cells-Versionskompatibilität.
-5. **Kann diese Methode für große Datensätze automatisiert werden?**
-   - Ja, Sie können das Einfügen von Bildern mithilfe von Schleifen oder Stapelverarbeitung in Java automatisieren.
+
+**Was ist ein verknüpftes Bild in Excel?**  
+Ein verknüpftes Bild zeigt ein außerhalb der Excel-Datei gespeichertes Bild an und wird automatisch aktualisiert, wenn sich das externe Bild ändert.
+
+**Kann ich neben JPEG und GIF auch andere Bildformate verwenden?**  
+Ja, Aspose.Cells unterstützt verschiedene Bildformate, einschließlich PNG und BMP.
+
+**Wie stelle ich sicher, dass meine Arbeitsmappe bei Verwendung externer Links sicher ist?**  
+Validieren Sie URLs und verwenden Sie vertrauenswürdige Quellen, um Sicherheitsrisiken zu vermeiden.
+
+**Was soll ich tun, wenn das verlinkte Bild nicht geladen werden kann?**  
+Überprüfen Sie Ihre Netzwerkverbindung, URL-Gültigkeit und Aspose.Cells-Versionskompatibilität.
+
+**Kann diese Methode für große Datensätze automatisiert werden?**  
+Ja, Sie können das Einfügen von Bildern mithilfe von Schleifen oder Stapelverarbeitung in Java automatisieren.
 
 ## Ressourcen
 - [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/java/)

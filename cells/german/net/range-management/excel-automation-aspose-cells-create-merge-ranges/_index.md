@@ -149,20 +149,20 @@ Durch die Beherrschung der Arbeitsmappenerstellung und Bereichszusammenführung 
 
 ## FAQ-Bereich
 
-1. **Wie installiere ich Aspose.Cells für .NET?**  
-   Verwenden Sie die NuGet-CLI oder die Paket-Manager-Konsole wie oben gezeigt.
+**Wie installiere ich Aspose.Cells für .NET?**  
+Verwenden Sie die NuGet-CLI oder die Paket-Manager-Konsole wie oben gezeigt.
 
-2. **Kann ich mehrere Bereiche gleichzeitig zusammenführen?**  
-   Ja, durch die Schaffung separater `Range` Objekte für jeden Abschnitt, den Sie zusammenführen möchten.
+**Kann ich mehrere Bereiche gleichzeitig zusammenführen?**  
+Ja, durch die Schaffung separater `Range` Objekte für jeden Abschnitt, den Sie zusammenführen möchten.
 
-3. **Was passiert, wenn das angegebene Verzeichnis nicht existiert?**  
-   Der Speichervorgang schlägt fehl. Stellen Sie sicher, dass Ihr Verzeichnispfad korrekt und zugänglich ist.
+**Was passiert, wenn das angegebene Verzeichnis nicht existiert?**  
+Der Speichervorgang schlägt fehl. Stellen Sie sicher, dass Ihr Verzeichnispfad korrekt und zugänglich ist.
 
-4. **Gibt es eine Begrenzung für die Anzahl der Zellen, die ich zusammenführen kann?**  
-   Aspose.Cells unterstützt große Bereiche, die Leistung kann jedoch je nach Systemressourcen variieren.
+**Gibt es eine Begrenzung für die Anzahl der Zellen, die ich zusammenführen kann?**  
+Aspose.Cells unterstützt große Bereiche, die Leistung kann jedoch je nach Systemressourcen variieren.
 
-5. **Wie wende ich Formatierungen auf verbundene Zellen an?**  
-   Verwenden `Style` Objekte, die nach dem Zusammenführen in Aspose.Cells zur Anpassung verfügbar sind.
+**Wie wende ich Formatierungen auf verbundene Zellen an?**  
+Verwenden `Style` Objekte, die nach dem Zusammenführen in Aspose.Cells zur Anpassung verfügbar sind.
 
 ## Ressourcen
 

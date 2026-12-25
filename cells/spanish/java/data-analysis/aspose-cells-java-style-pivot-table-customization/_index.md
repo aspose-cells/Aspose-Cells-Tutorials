@@ -157,16 +157,22 @@ wb.save(outDir + "/ModifyPivotTableQuickStyle_out.xlsx");
 Siguiendo esta guía, ha aprendido a mejorar sus informes de Excel con Aspose.Cells para Java. Estas técnicas aportan claridad y atractivo visual a sus presentaciones de datos, haciéndolas más perspicaces y profesionales.
 **Próximos pasos:** Experimente integrando estos estilos en sus propios proyectos o ampliando la funcionalidad con personalizaciones adicionales disponibles en la biblioteca Aspose.Cells.
 ## Sección de preguntas frecuentes
-1. **¿Cómo puedo cambiar el tamaño de la fuente junto con el color?**
-   - Utilizar `style.getFont().setSize(int size)` para ajustar el tamaño de la fuente junto con la configuración de colores.
-2. **¿Puedo aplicar estos estilos a varias tablas dinámicas a la vez?**
-   - Sí, itere sobre todas las tablas dinámicas en una hoja de cálculo y aplique el estilo deseado mediante programación.
-3. **¿Cuáles son algunas de las mejores prácticas para administrar archivos grandes de Excel con Aspose.Cells?**
-   - Cargue únicamente los datos necesarios en la memoria, utilice las API de transmisión si están disponibles y borre periódicamente los objetos no utilizados.
-4. **¿Es posible exportar archivos de Excel con estilo a PDF o imágenes?**
-   - Por supuesto, Aspose.Cells admite la exportación de documentos con estilo directamente a formatos como PDF y archivos de imagen.
-5. **¿Puedo automatizar el estilo en procesos por lotes?**
-   - Sí, programar la aplicación de estilos en varios archivos es eficiente con Aspose.Cells, lo que mejora la productividad.
+
+**¿Cómo puedo cambiar el tamaño de la fuente junto con el color?**  
+Utilizar `style.getFont().setSize(int size)` para ajustar el tamaño de la fuente junto con la configuración de colores.
+
+**¿Puedo aplicar estos estilos a varias tablas dinámicas a la vez?**  
+Sí, itere sobre todas las tablas dinámicas en una hoja de cálculo y aplique el estilo deseado mediante programación.
+
+**¿Cuáles son algunas de las mejores prácticas para administrar archivos grandes de Excel con Aspose.Cells?**  
+Cargue únicamente los datos necesarios en la memoria, utilice las API de transmisión si están disponibles y borre periódicamente los objetos no utilizados.
+
+**¿Es posible exportar archivos de Excel con estilo a PDF o imágenes?**  
+Por supuesto, Aspose.Cells admite la exportación de documentos con estilo directamente a formatos como PDF y archivos de imagen.
+
+**¿Puedo automatizar el estilo en procesos por lotes?**  
+Sí, programar la aplicación de estilos en varios archivos es eficiente con Aspose.Cells, lo que mejora la productividad.
+
 ## Recursos
 - [Documentación de Aspose.Cells](https://reference.aspose.com/cells/java/)
 - [Descargar Aspose.Cells para Java](https://releases.aspose.com/cells/java)

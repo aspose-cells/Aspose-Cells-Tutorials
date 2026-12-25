@@ -154,20 +154,20 @@ Pronto para se aprofundar? Experimente implementar essas soluções em seus proj
 
 ## Seção de perguntas frequentes
 
-1. **Para que é usado o Aspose.Cells para Java?**
-   - É uma biblioteca poderosa usada para criar, modificar e converter arquivos do Excel programaticamente.
+**Para que é usado o Aspose.Cells para Java?**  
+É uma biblioteca poderosa usada para criar, modificar e converter arquivos do Excel programaticamente.
 
-2. **Como aplico outros tipos de filtros com o Aspose.Cells?**
-   - Use o `custom` método com diferentes `FilterOperatorType` valores como `CONTAINS`, `ENDS_WITH`, etc.
+**Como aplico outros tipos de filtros com o Aspose.Cells?**  
+Use o `custom` método com diferentes `FilterOperatorType` valores como `CONTAINS`, `ENDS_WITH`, etc.
 
-3. **Posso usar o Aspose.Cells para Java em um ambiente de nuvem?**
-   - Sim, ele pode ser integrado a aplicativos baseados em nuvem usando máquinas virtuais ou contêineres que suportam Java.
+**Posso usar o Aspose.Cells para Java em um ambiente de nuvem?**  
+Sim, ele pode ser integrado a aplicativos baseados em nuvem usando máquinas virtuais ou contêineres que suportam Java.
 
-4. **Quais são alguns problemas comuns ao configurar filtros e como posso resolvê-los?**
-   - Certifique-se de que o intervalo de células correto esteja especificado. Verifique novamente os critérios de filtragem para corresponder os tipos de dados com precisão.
+**Quais são alguns problemas comuns ao configurar filtros e como posso resolvê-los?**  
+Certifique-se de que o intervalo de células correto esteja especificado. Verifique novamente os critérios de filtragem para corresponder os tipos de dados com precisão.
 
-5. **O Aspose.Cells para Java está disponível gratuitamente?**
-   - Uma versão de teste com limitações está disponível, mas é necessário adquirir uma licença para obter a funcionalidade completa.
+**O Aspose.Cells para Java está disponível gratuitamente?**  
+Uma versão de teste com limitações está disponível, mas é necessário adquirir uma licença para obter a funcionalidade completa.
 
 ## Recursos
 

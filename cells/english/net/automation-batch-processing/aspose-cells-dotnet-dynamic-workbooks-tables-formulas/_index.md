@@ -176,7 +176,9 @@ This tutorial provided a comprehensive guide on creating dynamic workbooks with 
 **Call-to-Action:** Try implementing these solutions in your next project and experience the ease of managing Excel files programmatically!
 
 ## FAQ Section
-1. **What is Aspose.Cells for .NET?**
-   - A powerful library that enables developers to work with Excel spreadsheets in a .NET environment, offering features like workbook creation, data manipulation, and formula calculations.
-2. **How do I install Aspose.Cells for .NET?**
-   - Use the .NET CLI or Package Manager Console commands provided above.
+
+**What is Aspose.Cells for .NET?**  
+A powerful library that enables developers to work with Excel spreadsheets in a .NET environment, offering features like workbook creation, data manipulation, and formula calculations.
+
+**How do I install Aspose.Cells for .NET?**  
+Use the .NET CLI or Package Manager Console commands provided above.

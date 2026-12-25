@@ -212,9 +212,11 @@ Sind Sie bereit, diese Lösung in Ihren Projekten zu implementieren? Probieren S
 
 ## FAQ-Bereich
 
-1. **Wie gehe ich mit Fehlern beim Abrufen von Excel-Dateiversionen um?**
-   - Stellen Sie eine ordnungsgemäße Ausnahmebehandlung für den Code sicher, der auf Arbeitsmappeneigenschaften zugreift.
-2. **Kann Aspose.Cells für Java Informationen aus passwortgeschützten Dateien abrufen?**
-   - Ja, Sie können `Workbook` mit einem `LoadOptions` Objekt zum Angeben von Passwörtern.
-3. **Welche häufigen Fehler gibt es bei der Arbeit mit verschiedenen Excel-Versionen?**
-   - Beachten Sie, dass es zwischen den Versionen Unterschiede in den Dateiformatspezifikationen gibt, beispielsweise bei der Handhabung von VBA-Projekten oder Makros.
+**Wie gehe ich mit Fehlern beim Abrufen von Excel-Dateiversionen um?**  
+Stellen Sie eine ordnungsgemäße Ausnahmebehandlung für den Code sicher, der auf Arbeitsmappeneigenschaften zugreift.
+
+**Kann Aspose.Cells für Java Informationen aus passwortgeschützten Dateien abrufen?**  
+Ja, Sie können `Workbook` mit einem `LoadOptions` Objekt zum Angeben von Passwörtern.
+
+**Welche häufigen Fehler gibt es bei der Arbeit mit verschiedenen Excel-Versionen?**  
+Beachten Sie, dass es zwischen den Versionen Unterschiede in den Dateiformatspezifikationen gibt, beispielsweise bei der Handhabung von VBA-Projekten oder Makros.

@@ -227,5 +227,5 @@ Aspose.Cells'in daha fazla özelliğini keşfetmek için şuraya göz atın: [be
 
 ## SSS Bölümü
 
-1. **Büyük Excel dosyalarını nasıl idare edebilirim?**
-   - Büyük veri kümelerini verimli bir şekilde yönetmek için toplu işleme ve asenkron yöntemleri kullanın.
+**Büyük Excel dosyalarını nasıl idare edebilirim?**  
+Büyük veri kümelerini verimli bir şekilde yönetmek için toplu işleme ve asenkron yöntemleri kullanın.

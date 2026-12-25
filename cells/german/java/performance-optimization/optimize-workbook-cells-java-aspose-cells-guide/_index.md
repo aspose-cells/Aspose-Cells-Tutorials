@@ -172,20 +172,20 @@ Um die Erkundung fortzusetzen, können Sie Aspose.Cells in andere Systeme integr
 
 ## FAQ-Bereich
 
-1. **Wie verarbeite ich große Arbeitsmappen mit Aspose.Cells?**
-   - Verwenden Sie Streaming-APIs, um Daten in Blöcken zu verarbeiten und so den Speicherverbrauch zu reduzieren.
+**Wie verarbeite ich große Arbeitsmappen mit Aspose.Cells?**  
+Verwenden Sie Streaming-APIs, um Daten in Blöcken zu verarbeiten und so den Speicherverbrauch zu reduzieren.
 
-2. **Kann ich Zellen formatieren, ohne die Leistung zu beeinträchtigen?**
-   - Ja, Stapelaktualisierungen können die Auswirkungen auf die Leistung beim Stylen mehrerer Zellen minimieren.
+**Kann ich Zellen formatieren, ohne die Leistung zu beeinträchtigen?**  
+Ja, Stapelaktualisierungen können die Auswirkungen auf die Leistung beim Stylen mehrerer Zellen minimieren.
 
-3. **Was soll ich tun, wenn meine Arbeitsmappe nicht richtig gespeichert wird?**
-   - Stellen Sie sicher, dass Sie über Schreibberechtigungen für Ihr Zielverzeichnis verfügen, und prüfen Sie, ob beim Speichern Ausnahmen aufgetreten sind.
+**Was soll ich tun, wenn meine Arbeitsmappe nicht richtig gespeichert wird?**  
+Stellen Sie sicher, dass Sie über Schreibberechtigungen für Ihr Zielverzeichnis verfügen, und prüfen Sie, ob beim Speichern Ausnahmen aufgetreten sind.
 
-4. **Ist es möglich, Aspose.Cells ohne Volllizenz zu verwenden?**
-   - Ja, die Bibliothek kann mit einer temporären bzw. Testlizenz zu Testzwecken genutzt werden.
+**Ist es möglich, Aspose.Cells ohne Volllizenz zu verwenden?**  
+Ja, die Bibliothek kann mit einer temporären bzw. Testlizenz zu Testzwecken genutzt werden.
 
-5. **Wie integriere ich Aspose.Cells in Java-Frameworks wie Spring Boot?**
-   - Verwenden Sie Tools zur Abhängigkeitsverwaltung wie Maven oder Gradle, um Aspose.Cells in Ihr Projekt einzubinden und Abhängigkeiten effektiv zu verwalten.
+**Wie integriere ich Aspose.Cells in Java-Frameworks wie Spring Boot?**  
+Verwenden Sie Tools zur Abhängigkeitsverwaltung wie Maven oder Gradle, um Aspose.Cells in Ihr Projekt einzubinden und Abhängigkeiten effektiv zu verwalten.
 
 ## Ressourcen
 - [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/java/)

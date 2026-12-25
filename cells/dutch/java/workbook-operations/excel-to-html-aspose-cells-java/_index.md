@@ -114,16 +114,21 @@ Met Aspose.Cells voor Java kunt u moeiteloos Excel-spreadsheets naar HTML conver
 Klaar om je eigen spreadsheets te converteren? Begin vandaag nog met het integreren van de bovenstaande stappen in je project!
 
 ## FAQ-sectie
-1. **Waarvoor wordt Aspose.Cells voor Java gebruikt?**
-   - Het is een bibliotheek waarmee u Excel-bestanden in Java-toepassingen kunt maken, bewerken en converteren.
-2. **Hoe zorg ik ervoor dat mijn HTML-uitvoer de opmaak behoudt?**
-   - Gebruik `HtmlSaveOptions` met `setPresentationPreference(true)` om de visuele presentatie van uw HTML-bestand te verbeteren.
-3. **Kan Aspose.Cells grote Excel-bestanden efficiënt verwerken?**
-   - Ja, door gebruik te maken van streaming API's en het geheugenbeheer in Java te optimaliseren.
-4. **Is het mogelijk om meerdere vellen om te zetten in afzonderlijke HTML-pagina's?**
-   - Hoewel dit hier niet expliciet wordt besproken, kunt u door elk werkblad bladeren en ze afzonderlijk opslaan met hun specifieke opties.
-5. **Hoe los ik veelvoorkomende problemen met Aspose.Cells op?**
-   - Controleer de [Aspose-ondersteuningsforum](https://forum.aspose.com/c/cells/9) voor oplossingen of neem contact op met hun ondersteuningsteam.
+
+**Waarvoor wordt Aspose.Cells voor Java gebruikt?**  
+Het is een bibliotheek waarmee u Excel-bestanden in Java-toepassingen kunt maken, bewerken en converteren.
+
+**Hoe zorg ik ervoor dat mijn HTML-uitvoer de opmaak behoudt?**  
+Gebruik `HtmlSaveOptions` met `setPresentationPreference(true)` om de visuele presentatie van uw HTML-bestand te verbeteren.
+
+**Kan Aspose.Cells grote Excel-bestanden efficiënt verwerken?**  
+Ja, door gebruik te maken van streaming API's en het geheugenbeheer in Java te optimaliseren.
+
+**Is het mogelijk om meerdere vellen om te zetten in afzonderlijke HTML-pagina's?**  
+Hoewel dit hier niet expliciet wordt besproken, kunt u door elk werkblad bladeren en ze afzonderlijk opslaan met hun specifieke opties.
+
+**Hoe los ik veelvoorkomende problemen met Aspose.Cells op?**  
+Controleer de [Aspose-ondersteuningsforum](https://forum.aspose.com/c/cells/9) voor oplossingen of neem contact op met hun ondersteuningsteam.
 
 ## Bronnen
 - **Documentatie**: [Aspose.Cells Java-referentie](https://reference.aspose.com/cells/java/)

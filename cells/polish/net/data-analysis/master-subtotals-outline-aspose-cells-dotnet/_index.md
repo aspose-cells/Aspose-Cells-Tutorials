@@ -140,20 +140,20 @@ Eksperymentuj dalej, eksperymentując z różnymi funkcjami konsolidacji lub dos
 
 ## Sekcja FAQ
 
-1. **Jak zainstalować Aspose.Cells dla .NET?** 
-   Użyj interfejsu wiersza poleceń .NET CLI lub Menedżera pakietów, tak jak pokazano w sekcji konfiguracji.
+**Jak zainstalować Aspose.Cells dla .NET?**  
+Użyj interfejsu wiersza poleceń .NET CLI lub Menedżera pakietów, tak jak pokazano w sekcji konfiguracji.
 
-2. **Czy mogę zastosować sumy częściowe do wielu kolumn jednocześnie?**
-   Tak, określ dodatkowe indeksy kolumn w `Subtotal` parametr tablicowy metody.
+**Czy mogę zastosować sumy częściowe do wielu kolumn jednocześnie?**  
+Tak, określ dodatkowe indeksy kolumn w `Subtotal` parametr tablicowy metody.
 
-3. **Co się stanie, jeśli obliczenia sumy częściowej okażą się nieprawidłowe?**
-   Sprawdź dokładnie ustawienia zakresu komórek i funkcji konsolidacji, aby upewnić się, że są prawidłowe.
+**Co się stanie, jeśli obliczenia sumy częściowej okażą się nieprawidłowe?**  
+Sprawdź dokładnie ustawienia zakresu komórek i funkcji konsolidacji, aby upewnić się, że są prawidłowe.
 
-4. **Jak uzyskać tymczasową licencję?**
-   Odwiedzać [Strona tymczasowej licencji Aspose](https://purchase.aspose.com/temporary-license/) poprosić o jeden.
+**Jak uzyskać tymczasową licencję?**  
+Odwiedzać [Strona tymczasowej licencji Aspose](https://purchase.aspose.com/temporary-license/) poprosić o jeden.
 
-5. **Gdzie mogę znaleźć więcej przykładów funkcjonalności Aspose.Cells?**
-   Ten [oficjalna dokumentacja i fora](https://forum.aspose.com/c/cells/9) są doskonałym źródłem informacji do dalszych badań.
+**Gdzie mogę znaleźć więcej przykładów funkcjonalności Aspose.Cells?**  
+Ten [oficjalna dokumentacja i fora](https://forum.aspose.com/c/cells/9) są doskonałym źródłem informacji do dalszych badań.
 
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja Aspose.Cells dla .NET](https://reference.aspose.com/cells/net/)

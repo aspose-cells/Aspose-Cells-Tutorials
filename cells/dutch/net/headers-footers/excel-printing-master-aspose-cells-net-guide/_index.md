@@ -147,16 +147,21 @@ U beschikt nu over de vaardigheden om specifieke pagina's uit Excel-werkmappen e
 - Integreer deze functionaliteiten in grotere projecten om documentworkflows te automatiseren.
 
 ## FAQ-sectie
-1. **Wat zijn de systeemvereisten voor het gebruik van Aspose.Cells voor .NET?**
-   - Compatibel met .NET Framework versie 4.6 of hoger en .NET Core/Standard-toepassingen.
-2. **Hoe kan ik printerfouten oplossen bij het gebruik van Aspose.Cells?**
-   - Controleer de printerconnectiviteit, zorg dat de printernaamspecificatie correct is en controleer of het paginabereik in uw code geldig is.
-3. **Kan ik naar een PDF-bestand afdrukken in plaats van een fysieke printer?**
-   - Ja, configureren `ImageOrPrintOptions` om de uitvoer op te slaan als PDF-bestanden voor verdere verspreiding of archiveringsdoeleinden.
-4. **Wat moet ik doen als ik licentieproblemen met Aspose.Cells ondervind?**
-   - Controleer uw licentie-instellingen en neem contact op [Aspose-ondersteuning](https://forum.aspose.com/c/cells/9) indien nodig.
-5. **Zijn er beperkingen bij het afdrukken van grote werkboeken?**
-   - Prestaties kunnen variëren afhankelijk van systeembronnen. Overweeg om zeer grote documenten te splitsen voor optimale verwerking.
+
+**Wat zijn de systeemvereisten voor het gebruik van Aspose.Cells voor .NET?**  
+Compatibel met .NET Framework versie 4.6 of hoger en .NET Core/Standard-toepassingen.
+
+**Hoe kan ik printerfouten oplossen bij het gebruik van Aspose.Cells?**  
+Controleer de printerconnectiviteit, zorg dat de printernaamspecificatie correct is en controleer of het paginabereik in uw code geldig is.
+
+**Kan ik naar een PDF-bestand afdrukken in plaats van een fysieke printer?**  
+Ja, configureren `ImageOrPrintOptions` om de uitvoer op te slaan als PDF-bestanden voor verdere verspreiding of archiveringsdoeleinden.
+
+**Wat moet ik doen als ik licentieproblemen met Aspose.Cells ondervind?**  
+Controleer uw licentie-instellingen en neem contact op [Aspose-ondersteuning](https://forum.aspose.com/c/cells/9) indien nodig.
+
+**Zijn er beperkingen bij het afdrukken van grote werkboeken?**  
+Prestaties kunnen variëren afhankelijk van systeembronnen. Overweeg om zeer grote documenten te splitsen voor optimale verwerking.
 
 ## Bronnen
 - **Documentatie**: Ontdek uitgebreide gidsen op de [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/).

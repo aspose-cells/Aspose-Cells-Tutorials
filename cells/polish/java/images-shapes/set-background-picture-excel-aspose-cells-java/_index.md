@@ -136,16 +136,21 @@ W tym samouczku sprawdziliśmy, jak ustawić obraz tła dla arkusza kalkulacyjne
 **Następne kroki**: Poznaj dalsze opcje dostosowywania za pomocą Aspose.Cells lub spróbuj zintegrować tę funkcję ze swoimi istniejącymi projektami.
 
 ## Sekcja FAQ
-1. **Jak używać Aspose.Cells w przypadku dużych plików Excela?**
-   - Zoptymalizuj wykorzystanie pamięci, używając `Workbook` obiektów i minimalizuje rozmiary obrazów.
-2. **Czy mogę ustawić obraz tła w wielu arkuszach kalkulacyjnych jednocześnie?**
-   - Tak, przejrzyj zbiór arkuszy roboczych i stosuj obrazy w razie potrzeby.
-3. **Jakie formaty są obsługiwane dla obrazów tła?**
-   - Obsługiwane są popularne formaty obrazów, takie jak PNG, JPEG i BMP.
-4. **Jak rozwiązywać problemy w Aspose.Cells Java?**
-   - Sprawdź logi i upewnij się, że Twoje środowisko spełnia wszystkie wymagania konfiguracyjne.
-5. **Czy istnieje ograniczenie rozmiaru pliku Excel przy korzystaniu z Aspose.Cells?**
-   - Wydajność może się pogorszyć w przypadku bardzo dużych plików, nie ma jednak żadnego sztywnego limitu. Aby uzyskać lepsze wyniki, należy przeprowadzić optymalizację.
+
+**Jak używać Aspose.Cells w przypadku dużych plików Excela?**  
+Zoptymalizuj wykorzystanie pamięci, używając `Workbook` obiektów i minimalizuje rozmiary obrazów.
+
+**Czy mogę ustawić obraz tła w wielu arkuszach kalkulacyjnych jednocześnie?**  
+Tak, przejrzyj zbiór arkuszy roboczych i stosuj obrazy w razie potrzeby.
+
+**Jakie formaty są obsługiwane dla obrazów tła?**  
+Obsługiwane są popularne formaty obrazów, takie jak PNG, JPEG i BMP.
+
+**Jak rozwiązywać problemy w Aspose.Cells Java?**  
+Sprawdź logi i upewnij się, że Twoje środowisko spełnia wszystkie wymagania konfiguracyjne.
+
+**Czy istnieje ograniczenie rozmiaru pliku Excel przy korzystaniu z Aspose.Cells?**  
+Wydajność może się pogorszyć w przypadku bardzo dużych plików, nie ma jednak żadnego sztywnego limitu. Aby uzyskać lepsze wyniki, należy przeprowadzić optymalizację.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells Java](https://reference.aspose.com/cells/java/)

@@ -169,20 +169,20 @@ Vous avez maintenant appris à lire, modifier et écrire des tables de requêtes
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Cells pour Java ?**
-   - Une bibliothèque vous permettant de travailler avec des fichiers Excel en Java, permettant la création, la modification et la conversion sans avoir besoin d'installer Microsoft Office.
+**Qu'est-ce qu'Aspose.Cells pour Java ?**  
+Une bibliothèque vous permettant de travailler avec des fichiers Excel en Java, permettant la création, la modification et la conversion sans avoir besoin d'installer Microsoft Office.
 
-2. **Comment installer Aspose.Cells pour Java à l'aide de Maven ?**
-   - Ajoutez la dépendance à votre `pom.xml` comme indiqué dans la section de configuration ci-dessus.
+**Comment installer Aspose.Cells pour Java à l'aide de Maven ?**  
+Ajoutez la dépendance à votre `pom.xml` comme indiqué dans la section de configuration ci-dessus.
 
-3. **Puis-je modifier plusieurs tables de requête à la fois ?**
-   - Oui, vous pouvez parcourir toutes les tables de requête dans une feuille de calcul et appliquer les modifications par programmation.
+**Puis-je modifier plusieurs tables de requête à la fois ?**  
+Oui, vous pouvez parcourir toutes les tables de requête dans une feuille de calcul et appliquer les modifications par programmation.
 
-4. **Quels sont les problèmes courants lors de l’utilisation d’Aspose.Cells ?**
-   - Les problèmes courants incluent les erreurs de chemin d'accès aux fichiers ou les problèmes de licence. Assurez-vous que les chemins d'accès sont corrects et que la licence est correctement définie.
+**Quels sont les problèmes courants lors de l’utilisation d’Aspose.Cells ?**  
+Les problèmes courants incluent les erreurs de chemin d'accès aux fichiers ou les problèmes de licence. Assurez-vous que les chemins d'accès sont corrects et que la licence est correctement définie.
 
-5. **Comment obtenir de l'aide pour Aspose.Cells ?**
-   - Visitez le [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9) pour poser des questions ou rechercher des discussions existantes.
+**Comment obtenir de l'aide pour Aspose.Cells ?**  
+Visitez le [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9) pour poser des questions ou rechercher des discussions existantes.
 
 ## Ressources
 - **Documentation:** Explorez des guides détaillés sur [Documentation des cellules Aspose](https://reference.aspose.com/cells/java/)

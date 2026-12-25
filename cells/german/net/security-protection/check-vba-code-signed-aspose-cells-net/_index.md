@@ -127,20 +127,20 @@ Versuchen Sie, diese Schritte in Ihrer eigenen .NET-Anwendung zu implementieren,
 
 ## FAQ-Bereich
 
-1. **Was bedeutet es, wenn ein VBA-Projekt signiert ist?**
-   - Ein signiertes VBA-Projekt zeigt an, dass der Code digital überprüft wurde, wodurch Integrität und Vertrauenswürdigkeit des Ursprungs sichergestellt werden.
+**Was bedeutet es, wenn ein VBA-Projekt signiert ist?**  
+Ein signiertes VBA-Projekt zeigt an, dass der Code digital überprüft wurde, wodurch Integrität und Vertrauenswürdigkeit des Ursprungs sichergestellt werden.
 
-2. **Wie kann ich die Überprüfung auf signierte VBA-Projekte automatisieren?**
-   - Integrieren Sie diese Prüfung mithilfe der API von Aspose.Cells in Ihren Build-Prozess oder Ihre Sicherheitsüberprüfungen.
+**Wie kann ich die Überprüfung auf signierte VBA-Projekte automatisieren?**  
+Integrieren Sie diese Prüfung mithilfe der API von Aspose.Cells in Ihren Build-Prozess oder Ihre Sicherheitsüberprüfungen.
 
-3. **Kann Aspose.Cells große Excel-Dateien effizient verarbeiten?**
-   - Ja, mit der richtigen Ressourcenverwaltung ist es für die effektive Verarbeitung großer Arbeitsmappen ausgelegt.
+**Kann Aspose.Cells große Excel-Dateien effizient verarbeiten?**  
+Ja, mit der richtigen Ressourcenverwaltung ist es für die effektive Verarbeitung großer Arbeitsmappen ausgelegt.
 
-4. **Ist für alle Funktionen von Aspose.Cells eine Lizenz erforderlich?**
-   - Für einige erweiterte Funktionen ist eine kostenpflichtige Lizenz erforderlich, viele Funktionen sind jedoch auch in der kostenlosen Testversion verfügbar.
+**Ist für alle Funktionen von Aspose.Cells eine Lizenz erforderlich?**  
+Für einige erweiterte Funktionen ist eine kostenpflichtige Lizenz erforderlich, viele Funktionen sind jedoch auch in der kostenlosen Testversion verfügbar.
 
-5. **Wie erhalte ich Unterstützung, wenn Probleme auftreten?**
-   - Besuchen [Aspose Support Forum](https://forum.aspose.com/c/cells/9) für Hilfe und Tipps zur Fehlerbehebung.
+**Wie erhalte ich Unterstützung, wenn Probleme auftreten?**  
+Besuchen [Aspose Support Forum](https://forum.aspose.com/c/cells/9) für Hilfe und Tipps zur Fehlerbehebung.
 
 ## Ressourcen
 

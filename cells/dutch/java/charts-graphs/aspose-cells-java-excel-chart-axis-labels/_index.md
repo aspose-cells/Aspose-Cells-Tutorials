@@ -134,18 +134,6 @@ ArrayList<String> lstLabels = ch.getCategoryAxis().getAxisLabels();
 ## Conclusie
 Je hebt nu een volledige, productie‑klare methode voor **grote Excel‑bestanden verwerken** en het extraheren van hun grafiek‑as‑labels met Aspose.Cells for Java. Van het laden van de werkmap tot het lezen van de labels na een grafiekberekening, elke stap is gedekt. Voel je vrij om te experimenteren met extra grafiektype­n, secundaire assen of aangepaste opmaak terwijl je dit in je applicaties integreert.
 
-## FAQ‑sectie
-1. **Hoe verwerk ik grote Excel‑bestanden efficiënt?**  
-   - Overweeg de verwerking op te splitsen in kleinere taken, gebruik streaming‑API’s, en vernietig objecten expliciet.  
-2. **Kan ik Aspose.Cells gebruiken met andere programmeertalen?**  
-   - Ja, Aspose biedt bibliotheken voor .NET, C++, Python en meer.  
-3. **Wat als mijn grafiek meerdere assen heeft?**  
-   - Benader elke as via methoden zoals `getSecondaryCategoryAxis()`.  
-4. **Hoe kan ik de opgehaalde labels formatteren?**  
-   - Gebruik de formatterings‑API’s van Aspose.Cells nadat je de label‑strings hebt.  
-5. **Is er ondersteuning voor 3D‑grafieken?**  
-   - Ja, Aspose.Cells ondersteunt 3D‑grafiektype­n; as‑extractie werkt op dezelfde manier.
-
 ## Veelgestelde vragen
 **Q: Werkt deze aanpak met met een wachtwoord beveiligde werkmappen?**  
 A: Ja. Open de werkmap met een `LoadOptions`‑object dat het wachtwoord bevat.
@@ -161,6 +149,21 @@ A: Ja, een permanente licentie verwijdert evaluatielimieten en biedt technische 
 
 **Q: Waar kan ik meer voorbeelden vinden voor grafiekmanipulatie?**  
 A: De officiële documentatie en voorbeeldprojecten bevatten veel extra scenario's.
+
+**Q: Hoe verwerk ik grote Excel‑bestanden efficiënt?**  
+A: Overweeg de verwerking op te splitsen in kleinere taken, gebruik streaming‑API’s, en vernietig objecten expliciet.  
+
+**Q: Kan ik Aspose.Cells gebruiken met andere programmeertalen?**  
+A: Ja, Aspose biedt bibliotheken voor .NET, C++, Python en meer.  
+
+**Q: Wat als mijn grafiek meerdere assen heeft?**  
+A: Benader elke as via methoden zoals `getSecondaryCategoryAxis()`.  
+
+**Q: Hoe kan ik de opgehaalde labels formatteren?**  
+A: Gebruik de formatterings‑API’s van Aspose.Cells nadat je de label‑strings hebt.  
+
+**Q: Is er ondersteuning voor 3D‑grafieken?**  
+A: Ja, Aspose.Cells ondersteunt 3D‑grafiektype­n; as‑extractie werkt op dezelfde manier.
 
 ## Bronnen
 - **Documentatie:** [Aspose.Cells Java Reference](https://reference.aspose.com/cells/java/)  

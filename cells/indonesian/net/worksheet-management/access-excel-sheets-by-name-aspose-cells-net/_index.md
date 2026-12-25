@@ -129,16 +129,21 @@ Fedezd fel az Aspose.Cells további funkcióit, például diagramok létrehozás
 **Próbálja meg megvalósítani ezeket a megoldásokat még ma** és nézd meg, hogyan alakíthatják át az Excel-kezelési képességeidet a .NET-ben!
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells .NET-hez?**
-   - Ez egy olyan könyvtár, amely lehetővé teszi a fejlesztők számára, hogy programozottan dolgozzanak Excel-fájlokkal a .NET-alkalmazásokon belül.
-2. **Hogyan telepítsem az Aspose.Cells-t?**
-   - Használja a .NET CLI-t vagy a csomagkezelőt a fenti beállítási szakaszban látható módon.
-3. **Használhatom ezt a módszert jelszóval védett munkalapokkal?**
-   - Igen, de fel kell oldanod a munkalapot az Aspose.Cells által biztosított további metódusok használatával.
-4. **Mi van, ha a munkalapom neve szóközöket tartalmaz?**
-   - A munkalap nevét idézőjelek közé kell tenni, amikor megnyitjuk: `workbook.Worksheets["Sheet Name"]`.
-5. **Van-e korlátozás arra vonatkozóan, hogy hány munkalaphoz férhetek hozzá így?**
-   - Nincsenek inherens korlátok, de a teljesítményt befolyásolhatják a nagyon nagy fájlok vagy a nagyszámú munkalap.
+
+**Mi az Aspose.Cells .NET-hez?**  
+Ez egy olyan könyvtár, amely lehetővé teszi a fejlesztők számára, hogy programozottan dolgozzanak Excel-fájlokkal a .NET-alkalmazásokon belül.
+
+**Hogyan telepítsem az Aspose.Cells-t?**  
+Használja a .NET CLI-t vagy a csomagkezelőt a fenti beállítási szakaszban látható módon.
+
+**Használhatom ezt a módszert jelszóval védett munkalapokkal?**  
+Igen, de fel kell oldanod a munkalapot az Aspose.Cells által biztosított további metódusok használatával.
+
+**Mi van, ha a munkalapom neve szóközöket tartalmaz?**  
+A munkalap nevét idézőjelek közé kell tenni, amikor megnyitjuk: `workbook.Worksheets["Sheet Name"]`.
+
+**Van-e korlátozás arra vonatkozóan, hogy hány munkalaphoz férhetek hozzá így?**  
+Nincsenek inherens korlátok, de a teljesítményt befolyásolhatják a nagyon nagy fájlok vagy a nagyszámú munkalap.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/net/)

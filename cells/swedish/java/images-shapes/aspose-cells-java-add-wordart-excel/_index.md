@@ -133,16 +133,21 @@ För att säkerställa optimal prestanda när du arbetar med Aspose.Cells:
 Genom att följa den här handledningen har du lärt dig hur du lägger till WordArt-text i Excel-filer med hjälp av Aspose.Cells för Java. Den här funktionen kan avsevärt förbättra dina kalkylblads visuella attraktionskraft, vilket gör dem mer engagerande och informativa. För att utforska mer vad Aspose.Cells har att erbjuda, överväg att dyka ner i dess omfattande dokumentation.
 
 ## FAQ-sektion
-1. **Hur ändrar jag teckenstorleken i WordArt?**
-   - För närvarande avgör förinställda stilar stilen; anpassade teckensnitt kräver manuella justeringar med hjälp av formegenskaper.
-2. **Kan jag integrera Aspose.Cells med andra system?**
-   - Ja! Aspose.Cells kan integreras i olika Java-applikationer och databehandlingspipelines.
-3. **Vad händer om min Excel-fil innehåller makron? Kommer de att fungera efter att jag har lagt till WordArt?**
-   - Makron påverkas inte av tillägg av WordArt-element, vilket säkerställer full funktionalitet.
-4. **Finns det en gräns för hur många former jag kan lägga till i ett Excel-ark?**
-   - Ingen explicit gräns finns, men prestandan kan försämras med alltför komplexa former.
-5. **Kan jag använda Aspose.Cells gratis för kommersiella ändamål?**
-   - En gratis provperiod är tillgänglig, men för kommersiellt bruk måste du skaffa en licens.
+
+**Hur ändrar jag teckenstorleken i WordArt?**  
+För närvarande avgör förinställda stilar stilen; anpassade teckensnitt kräver manuella justeringar med hjälp av formegenskaper.
+
+**Kan jag integrera Aspose.Cells med andra system?**  
+Ja! Aspose.Cells kan integreras i olika Java-applikationer och databehandlingspipelines.
+
+**Vad händer om min Excel-fil innehåller makron? Kommer de att fungera efter att jag har lagt till WordArt?**  
+Makron påverkas inte av tillägg av WordArt-element, vilket säkerställer full funktionalitet.
+
+**Finns det en gräns för hur många former jag kan lägga till i ett Excel-ark?**  
+Ingen explicit gräns finns, men prestandan kan försämras med alltför komplexa former.
+
+**Kan jag använda Aspose.Cells gratis för kommersiella ändamål?**  
+En gratis provperiod är tillgänglig, men för kommersiellt bruk måste du skaffa en licens.
 
 ## Resurser
 - [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/java/)

@@ -147,20 +147,21 @@ Bereksperimen lebih jauh dengan menjelajahi fitur-fitur Aspose.Cells lainnya sep
 **Cselekvésre ösztönzés**:Coba terapkan solusi ini dalam proyek Anda dan jelajahi potensi penuh Aspose.Cells!
 
 ## GYIK szekció (H2)
-1. **Hogyan kezelhetek nagy Excel fájlokat az Aspose.Cells segítségével?**
-   - Gunakan API streaming dan sesuaikan pengaturan JVM untuk manajemen memori yang lebih baik.
-   
-2. **Használhatom az Aspose.Cells-t licenc nélkül?**
-   - Ya, tetapi hasilnya akan memiliki tanda air evaluasi. Pertimbangkan untuk mendapatkan lisensi sementara atau yang dibeli.
 
-3. **Apa perbedaan antara pengaturan Maven dan Gradle untuk Aspose.Cells?**
-   - Keduanya mengelola dependensi; pilih berdasarkan preferensi sistem pembangunan proyek Anda.
+**Hogyan kezelhetek nagy Excel fájlokat az Aspose.Cells segítségével?**  
+Gunakan API streaming dan sesuaikan pengaturan JVM untuk manajemen memori yang lebih baik.
 
-4. **Bagaimana cara menyesuaikan logika penyisipan kolom?**
-   - Memanfaatkan metode lain dalam `Cells` kelas untuk memanipulasi struktur buku kerja sesuai kebutuhan.
+**Használhatom az Aspose.Cells-t licenc nélkül?**  
+Ya, tetapi hasilnya akan memiliki tanda air evaluasi. Pertimbangkan untuk mendapatkan lisensi sementara atau yang dibeli.
 
-5. **Apakah ada batasan saat menyisipkan kolom menggunakan Aspose.Cells?**
-   - Pastikan nilai sel dan rumus disesuaikan dengan benar setelah penyisipan untuk menghindari ketidakkonsistenan data.
+**Apa perbedaan antara pengaturan Maven dan Gradle untuk Aspose.Cells?**  
+Keduanya mengelola dependensi; pilih berdasarkan preferensi sistem pembangunan proyek Anda.
+
+**Bagaimana cara menyesuaikan logika penyisipan kolom?**  
+Memanfaatkan metode lain dalam `Cells` kelas untuk memanipulasi struktur buku kerja sesuai kebutuhan.
+
+**Apakah ada batasan saat menyisipkan kolom menggunakan Aspose.Cells?**  
+Pastikan nilai sel dan rumus disesuaikan dengan benar setelah penyisipan untuk menghindari ketidakkonsistenan data.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

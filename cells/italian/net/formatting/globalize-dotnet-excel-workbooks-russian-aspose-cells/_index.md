@@ -184,17 +184,18 @@ In questo tutorial, hai imparato a implementare le impostazioni di globalizzazio
 Pronto per l'implementazione? Prova questa soluzione nel tuo prossimo progetto e scopri come trasforma le interazioni degli utenti!
 
 ## Sezione FAQ
-1. **Come posso applicare le impostazioni di globalizzazione a lingue diverse dal russo?**
-   Crea nuove classi simili a `RussianGlobalization` per altre lingue, sovrascrivendo i metodi necessari con le traduzioni.
 
-2. **Posso personalizzare i messaggi di errore oltre a quanto mostrato in questo tutorial?**
-   Sì, estendi l'istruzione switch all'interno `GetErrorValueString` per gestire ulteriori errori di Excel secondo necessità.
+**Come posso applicare le impostazioni di globalizzazione a lingue diverse dal russo?**  
+Crea nuove classi simili a `RussianGlobalization` per altre lingue, sovrascrivendo i metodi necessari con le traduzioni.
 
-3. **Cosa devo fare se la cartella di lavoro non viene salvata correttamente dopo aver applicato le impostazioni?**
-   Assicurarsi che tutti i percorsi siano specificati correttamente e controllare eventuali eccezioni generate durante l'operazione di salvataggio.
+**Posso personalizzare i messaggi di errore oltre a quanto mostrato in questo tutorial?**  
+Sì, estendi l'istruzione switch all'interno `GetErrorValueString` per gestire ulteriori errori di Excel secondo necessità.
 
-4. **Come posso testare queste modifiche senza influire sui dati in tempo reale?**
-   Utilizza una copia della tua cartella di lavoro o lavora all'interno di un ambiente di sviluppo per convalidare le modifiche prima della distribuzione.
+**Cosa devo fare se la cartella di lavoro non viene salvata correttamente dopo aver applicato le impostazioni?**  
+Assicurarsi che tutti i percorsi siano specificati correttamente e controllare eventuali eccezioni generate durante l'operazione di salvataggio.
 
-5. **Dove posso ottenere supporto se riscontro problemi con Aspose.Cells?**
-   Visita il [Forum di Aspose](https://forum.aspose.com/c/cells/9) per il supporto della comunità e dei professionisti nelle sfide comuni.
+**Come posso testare queste modifiche senza influire sui dati in tempo reale?**  
+Utilizza una copia della tua cartella di lavoro o lavora all'interno di un ambiente di sviluppo per convalidare le modifiche prima della distribuzione.
+
+**Dove posso ottenere supporto se riscontro problemi con Aspose.Cells?**  
+Visita il [Forum di Aspose](https://forum.aspose.com/c/cells/9) per il supporto della comunità e dei professionisti nelle sfide comuni.

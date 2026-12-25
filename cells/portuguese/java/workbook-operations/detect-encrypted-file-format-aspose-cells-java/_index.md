@@ -170,20 +170,20 @@ Os próximos passos incluem experimentar diferentes tipos de arquivo, integrar e
 
 ## Seção de perguntas frequentes (H2)
 
-1. **Como lidar com senhas incorretas?**
-   - Use o tratamento de exceções em torno de `detectFileFormat` método para gerenciar erros com elegância.
+**Como lidar com senhas incorretas?**  
+Use o tratamento de exceções em torno de `detectFileFormat` método para gerenciar erros com elegância.
 
-2. **O Aspose.Cells pode detectar todos os formatos de arquivo?**
-   - Ele suporta vários formatos, mas sempre verifique se há atualizações ou documentação para verificar quaisquer limitações.
+**O Aspose.Cells pode detectar todos os formatos de arquivo?**  
+Ele suporta vários formatos, mas sempre verifique se há atualizações ou documentação para verificar quaisquer limitações.
 
-3. **Qual é a melhor maneira de gerenciar arquivos grandes com o Aspose.Cells?**
-   - Processe arquivos em pedaços e utilize técnicas eficientes de gerenciamento de memória.
+**Qual é a melhor maneira de gerenciar arquivos grandes com o Aspose.Cells?**  
+Processe arquivos em pedaços e utilize técnicas eficientes de gerenciamento de memória.
 
-4. **É possível automatizar esse processo em vários arquivos?**
-   - Sim, iterando sobre um diretório de arquivos e aplicando a lógica de detecção programaticamente.
+**É possível automatizar esse processo em vários arquivos?**  
+Sim, iterando sobre um diretório de arquivos e aplicando a lógica de detecção programaticamente.
 
-5. **E se eu precisar de suporte para formatos de arquivo adicionais?**
-   - Explore outras bibliotecas da Aspose ou entre em contato com eles [fórum de suporte](https://forum.aspose.com/c/cells/9) para orientação.
+**E se eu precisar de suporte para formatos de arquivo adicionais?**  
+Explore outras bibliotecas da Aspose ou entre em contato com eles [fórum de suporte](https://forum.aspose.com/c/cells/9) para orientação.
 
 ## Recursos
 

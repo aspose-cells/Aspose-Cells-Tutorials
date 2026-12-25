@@ -145,20 +145,20 @@ Ya domina la creación y el estilo de rangos con nombre en Excel con Aspose.Cell
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es un rango con nombre?**
-   Un rango con nombre le permite asignar un nombre descriptivo a un conjunto específico de celdas dentro de una hoja de Excel, lo que simplifica la referencia a los datos.
+**¿Qué es un rango con nombre?**  
+Un rango con nombre le permite asignar un nombre descriptivo a un conjunto específico de celdas dentro de una hoja de Excel, lo que simplifica la referencia a los datos.
 
-2. **¿Cómo aplico múltiples estilos a un rango usando Aspose.Cells .NET?**
-   Crear separado `Style` objetos para cada atributo de estilo y aplicarlos secuencialmente usando el `SetStyle` método.
+**¿Cómo aplico múltiples estilos a un rango usando Aspose.Cells .NET?**  
+Crear separado `Style` objetos para cada atributo de estilo y aplicarlos secuencialmente usando el `SetStyle` método.
 
-3. **¿Puedo utilizar rangos con nombre en diferentes hojas de trabajo en el mismo libro?**
-   Sí, se pueden definir rangos con nombre en cualquier hoja de cálculo dentro del mismo libro, lo que mejora las referencias entre hojas.
+**¿Puedo utilizar rangos con nombre en diferentes hojas de trabajo en el mismo libro?**  
+Sí, se pueden definir rangos con nombre en cualquier hoja de cálculo dentro del mismo libro, lo que mejora las referencias entre hojas.
 
-4. **¿Cuáles son algunos problemas comunes al aplicar estilo a rangos con Aspose.Cells .NET?**
-   Los problemas comunes incluyen olvidar aplicar una licencia antes de las operaciones o configurar incorrectamente atributos de estilo debido a nombres de propiedad incorrectos.
+**¿Cuáles son algunos problemas comunes al aplicar estilo a rangos con Aspose.Cells .NET?**  
+Los problemas comunes incluyen olvidar aplicar una licencia antes de las operaciones o configurar incorrectamente atributos de estilo debido a nombres de propiedad incorrectos.
 
-5. **¿Cómo puedo asegurarme de que mis archivos de Excel permanezcan optimizados después de usar Aspose.Cells para .NET?**
-   Limpie periódicamente los rangos y estilos con nombre que no se utilicen y considere utilizar actualizaciones por lotes para lograr mayor eficiencia.
+**¿Cómo puedo asegurarme de que mis archivos de Excel permanezcan optimizados después de usar Aspose.Cells para .NET?**  
+Limpie periódicamente los rangos y estilos con nombre que no se utilicen y considere utilizar actualizaciones por lotes para lograr mayor eficiencia.
 
 ## Recursos
 

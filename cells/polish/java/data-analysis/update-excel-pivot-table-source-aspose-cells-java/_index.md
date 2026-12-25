@@ -174,16 +174,21 @@ Zmiana danych źródłowych tabeli przestawnej za pomocą Aspose.Cells może by�
 W tym przewodniku dowiesz się, jak zmienić dane źródłowe tabeli przestawnej za pomocą **Aspose.Cells dla Javy**. To podejście zapewnia, że wszystkie konfiguracje pozostają nienaruszone podczas aktualizacji podstawowego zestawu danych. W celu dalszej eksploracji rozważ eksperymentowanie z innymi funkcjami oferowanymi przez Aspose.Cells, aby w pełni wykorzystać jego możliwości w swoich projektach.
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.Cells?**
-   - Aspose.Cells for Java to biblioteka umożliwiająca programowe zarządzanie plikami Excela bez konieczności instalowania pakietu Microsoft Office.
-2. **Czy mogę aktualizować wiele tabel przestawnych jednocześnie?**
-   - Tak, przejrzyj arkusze kalkulacyjne i w razie potrzeby zastosuj zmiany w każdej tabeli przestawnej.
-3. **Jak poradzić sobie z wyjątkami podczas zapisywania pliku?**
-   - Użyj bloków try-catch do zarządzania wszelkimi wyjątkami związanymi z wejściem/wyjściem (IO) lub formatem podczas operacji zapisywania.
-4. **Czym są nazwane zakresy w programie Excel?**
-   - Zakresy nazwane umożliwiają zdefiniowanie etykiety dla konkretnej komórki lub zakresu komórek, dzięki czemu formuły i funkcje stają się bardziej czytelne.
-5. **Czy korzystanie z Aspose.Cells jest bezpłatne?**
-   - Dostępna jest bezpłatna wersja próbna, jednak aby korzystać ze wszystkich funkcji, należy zakupić licencję.
+
+**Czym jest Aspose.Cells?**  
+Aspose.Cells for Java to biblioteka umożliwiająca programowe zarządzanie plikami Excela bez konieczności instalowania pakietu Microsoft Office.
+
+**Czy mogę aktualizować wiele tabel przestawnych jednocześnie?**  
+Tak, przejrzyj arkusze kalkulacyjne i w razie potrzeby zastosuj zmiany w każdej tabeli przestawnej.
+
+**Jak poradzić sobie z wyjątkami podczas zapisywania pliku?**  
+Użyj bloków try-catch do zarządzania wszelkimi wyjątkami związanymi z wejściem/wyjściem (IO) lub formatem podczas operacji zapisywania.
+
+**Czym są nazwane zakresy w programie Excel?**  
+Zakresy nazwane umożliwiają zdefiniowanie etykiety dla konkretnej komórki lub zakresu komórek, dzięki czemu formuły i funkcje stają się bardziej czytelne.
+
+**Czy korzystanie z Aspose.Cells jest bezpłatne?**  
+Dostępna jest bezpłatna wersja próbna, jednak aby korzystać ze wszystkich funkcji, należy zakupić licencję.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/java/)

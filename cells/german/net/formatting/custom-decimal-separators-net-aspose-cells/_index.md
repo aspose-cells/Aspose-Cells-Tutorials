@@ -123,16 +123,20 @@ Die Anpassung von Dezimal- und Gruppentrennzeichen mit Aspose.Cells für .NET is
 
 ## FAQ-Bereich
 
-1. **Kann ich Trennzeichen nach dem Erstellen einer Arbeitsmappe ändern?**
-   - Ja, die Einstellungen können jederzeit vor dem Speichern der Datei geändert werden.
-2. **Welche Formate werden für Dezimal- und Gruppentrennzeichen unterstützt?**
-   - Die gängigsten Zeichen wie Punkte, Kommas und Leerzeichen werden je nach regionalen Anforderungen unterstützt.
-3. **Wie gehe ich effizient mit großen Excel-Dateien um?**
-   - Nutzen Sie die Speicheroptimierungsfunktionen von Aspose.Cells und verarbeiten Sie Daten bei Bedarf in Blöcken.
-4. **Gibt es Einschränkungen bei der Verwendung einer temporären Lizenz für die Entwicklung?**
-   - Temporäre Lizenzen ermöglichen den Zugriff auf alle Funktionen, laufen jedoch nach 30 Tagen ab. Für die weitere Nutzung ist eine Verlängerung oder ein Kauf erforderlich.
-5. **Kann ich diese Lösung in andere .NET-Anwendungen integrieren?**
-   - Absolut, Aspose.Cells lässt sich nahtlos in jede .NET-basierte Anwendung integrieren.
+**Kann ich Trennzeichen nach dem Erstellen einer Arbeitsmappe ändern?**  
+Ja, die Einstellungen können jederzeit vor dem Speichern der Datei geändert werden.
+
+**Welche Formate werden für Dezimal- und Gruppentrennzeichen unterstützt?**  
+Die gängigsten Zeichen wie Punkte, Kommas und Leerzeichen werden je nach regionalen Anforderungen unterstützt.
+
+**Wie gehe ich effizient mit großen Excel-Dateien um?**  
+Nutzen Sie die Speicheroptimierungsfunktionen von Aspose.Cells und verarbeiten Sie Daten bei Bedarf in Blöcken.
+
+**Gibt es Einschränkungen bei der Verwendung einer temporären Lizenz für die Entwicklung?**  
+Temporäre Lizenzen ermöglichen den Zugriff auf alle Funktionen, laufen jedoch nach 30 Tagen ab. Für die weitere Nutzung ist eine Verlängerung oder ein Kauf erforderlich.
+
+**Kann ich diese Lösung in andere .NET-Anwendungen integrieren?**  
+Absolut, Aspose.Cells lässt sich nahtlos in jede .NET-basierte Anwendung integrieren.
 
 ## Ressourcen
 - [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/)

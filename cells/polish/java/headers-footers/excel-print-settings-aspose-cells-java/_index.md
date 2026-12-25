@@ -168,11 +168,15 @@ Opanowując te funkcje konfiguracji drukowania za pomocą Aspose.Cells Java, mo�
 **Następne kroki**: Eksperymentuj z różnymi ustawieniami, aby zobaczyć, jak wpływają one na konkretne przypadki użycia. Rozważ eksplorację bardziej zaawansowanych funkcji dostępnych w Aspose.Cells w celu dalszej personalizacji.
 
 ## Sekcja FAQ
-1. **Czy mogę ustawić obszary wydruku dynamicznie na podstawie danych?**
-   - Tak, można programowo określić i ustawić obszar wydruku, wykorzystując logikę opartą na danych.
-2. **Jak obsługiwać wiele arkuszy kalkulacyjnych z różnymi ustawieniami drukowania?**
-   - Możesz przeglądać każdy arkusz w skoroszycie i w razie potrzeby stosować określone ustawienia drukowania.
-3. **Co zrobić, jeśli wydrukowany dokument nie wygląda prawidłowo?**
-   - Sprawdź konfigurację ustawień drukowania, taką jak rozmiar strony, orientacja i marginesy, aby mieć pewność, że odpowiadają Twoim oczekiwaniom.
-4. **Czy Aspose.Cells nadaje się do przetwarzania danych w programie Excel na dużą skalę?**
-   - Oczywiście! Jest zaprojektowany do wydajnego obsługiwania dużych zestawów danych.
+
+**Czy mogę ustawić obszary wydruku dynamicznie na podstawie danych?**  
+Tak, można programowo określić i ustawić obszar wydruku, wykorzystując logikę opartą na danych.
+
+**Jak obsługiwać wiele arkuszy kalkulacyjnych z różnymi ustawieniami drukowania?**  
+Możesz przeglądać każdy arkusz w skoroszycie i w razie potrzeby stosować określone ustawienia drukowania.
+
+**Co zrobić, jeśli wydrukowany dokument nie wygląda prawidłowo?**  
+Sprawdź konfigurację ustawień drukowania, taką jak rozmiar strony, orientacja i marginesy, aby mieć pewność, że odpowiadają Twoim oczekiwaniom.
+
+**Czy Aspose.Cells nadaje się do przetwarzania danych w programie Excel na dużą skalę?**  
+Oczywiście! Jest zaprojektowany do wydajnego obsługiwania dużych zestawów danych.

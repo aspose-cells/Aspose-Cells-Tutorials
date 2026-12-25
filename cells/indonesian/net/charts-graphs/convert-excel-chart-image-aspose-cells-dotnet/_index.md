@@ -123,20 +123,20 @@ Siap untuk mulai mengonversi grafik Anda? Cobalah dan jelajahi fleksibilitas yan
 
 ## GYIK szekció
 
-1. **Format file apa yang dapat saya gunakan untuk mengonversi grafik menggunakan Aspose.Cells untuk .NET?**
-   - Anda dapat mengonversi bagan ke berbagai format gambar, termasuk JPEG, PNG, BMP, dan banyak lagi.
+**Format file apa yang dapat saya gunakan untuk mengonversi grafik menggunakan Aspose.Cells untuk .NET?**  
+Anda dapat mengonversi bagan ke berbagai format gambar, termasuk JPEG, PNG, BMP, dan banyak lagi.
 
-2. **Használhatom az Aspose.Cells-t kereskedelmi projektekhez?**
-   - Ya, tetapi Anda memerlukan lisensi yang valid. Pertimbangkan untuk membeli jika proyek Anda berjangka panjang.
+**Használhatom az Aspose.Cells-t kereskedelmi projektekhez?**  
+Ya, tetapi Anda memerlukan lisensi yang valid. Pertimbangkan untuk membeli jika proyek Anda berjangka panjang.
 
-3. **Bagaimana cara menangani kesalahan selama proses konversi?**
-   - Gunakan blok try-catch di C# untuk menangkap dan mengelola pengecualian secara efektif.
+**Bagaimana cara menangani kesalahan selama proses konversi?**  
+Gunakan blok try-catch di C# untuk menangkap dan mengelola pengecualian secara efektif.
 
-4. **Apakah mungkin untuk mengonversi grafik dari file Excel berukuran besar secara efisien?**
-   - Ya, dengan hanya memuat lembar kerja yang diperlukan dan mengoptimalkan penggunaan sumber daya.
+**Apakah mungkin untuk mengonversi grafik dari file Excel berukuran besar secara efisien?**  
+Ya, dengan hanya memuat lembar kerja yang diperlukan dan mengoptimalkan penggunaan sumber daya.
 
-5. **Bisakah Aspose.Cells for .NET terintegrasi dengan sistem lain?**
-   - Tentu saja! Mendukung berbagai integrasi, meningkatkan kegunaannya dalam proyek yang kompleks.
+**Bisakah Aspose.Cells for .NET terintegrasi dengan sistem lain?**  
+Tentu saja! Mendukung berbagai integrasi, meningkatkan kegunaannya dalam proyek yang kompleks.
 
 ## Erőforrás
 

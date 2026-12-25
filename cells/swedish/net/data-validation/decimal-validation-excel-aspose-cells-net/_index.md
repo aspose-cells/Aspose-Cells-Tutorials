@@ -140,20 +140,20 @@ Nästa steg kan innefatta att utforska mer avancerade funktioner i Aspose.Cells 
 
 ## FAQ-sektion
 
-1. **Vad är syftet med cellvalidering?**
-   - För att säkerställa att data som matas in i celler uppfyller specifika kriterier, samtidigt som dataintegriteten bibehålls.
-   
-2. **Kan jag validera icke-decimala värden med hjälp av Aspose.Cells?**
-   - Ja, du kan tillämpa och verifiera olika typer av valideringar, till exempel textlängd eller datumformat.
+**Vad är syftet med cellvalidering?**  
+För att säkerställa att data som matas in i celler uppfyller specifika kriterier, samtidigt som dataintegriteten bibehålls.
 
-3. **Hur hanterar jag flera valideringsregler i en enda cell?**
-   - Använd `ValidationCollection` för att hantera flera regler för en given cell.
+**Kan jag validera icke-decimala värden med hjälp av Aspose.Cells?**  
+Ja, du kan tillämpa och verifiera olika typer av valideringar, till exempel textlängd eller datumformat.
 
-4. **Vilka licensalternativ finns tillgängliga för Aspose.Cells?**
-   - Alternativen inkluderar gratis provperioder, tillfälliga licenser för utvärderingsändamål och kommersiella köp för kontinuerlig användning.
+**Hur hanterar jag flera valideringsregler i en enda cell?**  
+Använd `ValidationCollection` för att hantera flera regler för en given cell.
 
-5. **Hur optimerar jag prestandan när jag arbetar med stora Excel-filer?**
-   - Begränsa åtkomsten till nödvändig data, hantera minne effektivt och använd Asposes optimerade metoder.
+**Vilka licensalternativ finns tillgängliga för Aspose.Cells?**  
+Alternativen inkluderar gratis provperioder, tillfälliga licenser för utvärderingsändamål och kommersiella köp för kontinuerlig användning.
+
+**Hur optimerar jag prestandan när jag arbetar med stora Excel-filer?**  
+Begränsa åtkomsten till nödvändig data, hantera minne effektivt och använd Asposes optimerade metoder.
 
 ## Resurser
 

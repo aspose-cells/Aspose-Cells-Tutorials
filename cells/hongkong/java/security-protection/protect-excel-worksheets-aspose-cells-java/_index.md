@@ -177,16 +177,20 @@ excel.save(outDir + "EditableWorksheet_out.xls");
 
 ## 常見問題部分
 
-1. **如何在 Maven 中更改 Aspose.Cells 的版本？**
-   - 更新 `<version>` 在你的標籤中 `pom。xml`.
-2. **我可以僅限制工作表上的某些操作嗎？**
-   - 是的，Aspose.Cells 允許您自訂每個操作的權限。
-3. **如果保護設定沒有如預期套用，我該怎麼辦？**
-   - 確保在儲存工作簿之前呼叫所有保護方法並驗證檔案路徑。
-4. **使用 Aspose.Cells 與 Java 有什麼限制嗎？**
-   - 雖然功能強大，但請確保您的系統符合大檔案的記憶體需求。
-5. **如果遇到問題，如何獲得支援？**
-   - 訪問 [Aspose 支援論壇](https://forum.aspose.com/c/cells/9) 尋求社區和專家的幫助。
+**如何在 Maven 中更改 Aspose.Cells 的版本？**  
+更新 `<version>` 在你的標籤中 `pom。xml`.
+
+**我可以僅限制工作表上的某些操作嗎？**  
+是的，Aspose.Cells 允許您自訂每個操作的權限。
+
+**如果保護設定沒有如預期套用，我該怎麼辦？**  
+確保在儲存工作簿之前呼叫所有保護方法並驗證檔案路徑。
+
+**使用 Aspose.Cells 與 Java 有什麼限制嗎？**  
+雖然功能強大，但請確保您的系統符合大檔案的記憶體需求。
+
+**如果遇到問題，如何獲得支援？**  
+訪問 [Aspose 支援論壇](https://forum.aspose.com/c/cells/9) 尋求社區和專家的幫助。
 
 ## 資源
 - **文件**： [Aspose.Cells Java文檔](https://reference.aspose.com/cells/java/)

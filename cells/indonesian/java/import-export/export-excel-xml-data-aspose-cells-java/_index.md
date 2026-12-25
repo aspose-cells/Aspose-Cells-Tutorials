@@ -129,16 +129,21 @@ Dalam tutorial ini, Anda telah mempelajari cara memuat buku kerja Excel dan meng
 Pertimbangkan untuk menjelajahi fungsionalitas tambahan seperti membaca, memodifikasi, atau menyimpan file Excel dalam berbagai format menggunakan Aspose.Cells.
 
 ## GYIK szekció
-1. **Dapatkah saya menggunakan Aspose.Cells untuk Java tanpa lisensi?**
-   - Ya, Anda dapat memulai dengan uji coba gratis, tetapi mungkin ada batasannya. Pertimbangkan untuk mendapatkan lisensi sementara atau komersial untuk fungsionalitas penuh.
-2. **Format file apa lagi yang didukung Aspose.Cells?**
-   - Selain file Excel, Aspose.Cells mendukung CSV, ODS, dan lainnya. Lihat [dokumentáció](https://reference.aspose.com/cells/java/) a részletekért.
-3. **Bagaimana cara menangani kumpulan data besar secara efisien di Java menggunakan Aspose.Cells?**
-   - Alokasikan memori yang cukup dan pertimbangkan untuk memproses data dalam potongan atau batch yang lebih kecil.
-4. **Apakah ada dukungan untuk struktur XML khusus saat mengekspor data?**
-   - Ya, Anda dapat menyesuaikan keluaran XML sesuai kebutuhan dengan memanipulasi buku kerja dan isinya sebelum mengekspor.
-5. **Di mana saya bisa mendapatkan bantuan jika saya menghadapi masalah?**
-   - Untuk bantuan, kunjungi [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9) tempat Anda dapat mengajukan pertanyaan atau mencari solusi dari pengguna lain.
+
+**Dapatkah saya menggunakan Aspose.Cells untuk Java tanpa lisensi?**  
+Ya, Anda dapat memulai dengan uji coba gratis, tetapi mungkin ada batasannya. Pertimbangkan untuk mendapatkan lisensi sementara atau komersial untuk fungsionalitas penuh.
+
+**Format file apa lagi yang didukung Aspose.Cells?**  
+Selain file Excel, Aspose.Cells mendukung CSV, ODS, dan lainnya. Lihat [dokumentáció](https://reference.aspose.com/cells/java/) a részletekért.
+
+**Bagaimana cara menangani kumpulan data besar secara efisien di Java menggunakan Aspose.Cells?**  
+Alokasikan memori yang cukup dan pertimbangkan untuk memproses data dalam potongan atau batch yang lebih kecil.
+
+**Apakah ada dukungan untuk struktur XML khusus saat mengekspor data?**  
+Ya, Anda dapat menyesuaikan keluaran XML sesuai kebutuhan dengan memanipulasi buku kerja dan isinya sebelum mengekspor.
+
+**Di mana saya bisa mendapatkan bantuan jika saya menghadapi masalah?**  
+Untuk bantuan, kunjungi [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9) tempat Anda dapat mengajukan pertanyaan atau mencari solusi dari pengguna lain.
 
 ## Erőforrás
 - **Dokumentáció**Részletes útmutatókat és API-referenciákat itt talál: [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/).

@@ -149,20 +149,20 @@ Sperimenta diversi tipi e stili di forme oppure integra la libreria in applicazi
 
 ## Sezione FAQ
 
-1. **Quali versioni di Aspose.Cells sono compatibili con Java 11?**
-   - La versione 25.3 e successive dovrebbero essere compatibili, ma è sempre consigliabile controllare le note di rilascio per eventuali requisiti specifici.
-   
-2. **Come faccio ad applicare un riempimento sfumato ad altre forme oltre ai rettangoli?**
-   - Il metodo `setOneColorGradient` può essere applicato in modo simile a diversi tipi di forma che supportano i riempimenti.
+**Quali versioni di Aspose.Cells sono compatibili con Java 11?**  
+La versione 25.3 e successive dovrebbero essere compatibili, ma è sempre consigliabile controllare le note di rilascio per eventuali requisiti specifici.
 
-3. **Aspose.Cells è in grado di gestire in modo efficiente file Excel di grandi dimensioni?**
-   - Sì, con un'adeguata gestione della memoria e aggiornamenti delle librerie, gestisce bene i file di grandi dimensioni.
+**Come faccio ad applicare un riempimento sfumato ad altre forme oltre ai rettangoli?**  
+Il metodo `setOneColorGradient` può essere applicato in modo simile a diversi tipi di forma che supportano i riempimenti.
 
-4. **Quali sono alcuni problemi comuni quando si assegna lo stile alle forme in Aspose.Cells?**
-   - Tra le insidie più comuni rientrano impostazioni di coordinate errate o la mancata applicazione degli stili prima di salvare la cartella di lavoro.
+**Aspose.Cells è in grado di gestire in modo efficiente file Excel di grandi dimensioni?**  
+Sì, con un'adeguata gestione della memoria e aggiornamenti delle librerie, gestisce bene i file di grandi dimensioni.
 
-5. **Come posso contribuire a migliorare la documentazione o le funzionalità di Aspose.Cells?**
-   - Interagisci con la comunità sul loro [forum di supporto](https://forum.aspose.com/c/cells/9) e condividere feedback o suggerimenti per miglioramenti.
+**Quali sono alcuni problemi comuni quando si assegna lo stile alle forme in Aspose.Cells?**  
+Tra le insidie più comuni rientrano impostazioni di coordinate errate o la mancata applicazione degli stili prima di salvare la cartella di lavoro.
+
+**Come posso contribuire a migliorare la documentazione o le funzionalità di Aspose.Cells?**  
+Interagisci con la comunità sul loro [forum di supporto](https://forum.aspose.com/c/cells/9) e condividere feedback o suggerimenti per miglioramenti.
 
 ## Risorse
 - **Documentazione:** Esplora le guide dettagliate su [Documentazione di Aspose](https://reference.aspose.com/cells/java/).

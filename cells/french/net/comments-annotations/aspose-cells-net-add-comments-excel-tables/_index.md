@@ -110,16 +110,21 @@ Félicitations ! Vous avez ajouté des commentaires à des tableaux ou des list
 Expérimentez ces concepts pour voir comment ils s’intègrent dans vos projets.
 
 ## Section FAQ
-1. **Comment installer Aspose.Cells ?** 
-   Installer via NuGet en utilisant `dotnet add package Aspose.Cells` ou via la console du gestionnaire de paquets.
-2. **Puis-je utiliser cette bibliothèque dans une application .NET Core ?**
-   Oui, Aspose.Cells prend en charge les applications .NET Framework et .NET Core.
-3. **Que faire si mon fichier Excel contient plusieurs objets de liste ?**
-   Accédez-y en utilisant leurs index comme `worksheet.ListObjects[index]`.
-4. **L’utilisation d’Aspose.Cells entraîne-t-elle des coûts ?**
-   Un essai gratuit est disponible, mais pour une utilisation en production, un achat de licence ou une demande de licence temporaire peut être nécessaire.
-5. **Comment puis-je personnaliser davantage le texte du commentaire ?**
-   Explorez d'autres propriétés de `ListObject.Comment` pour formater et styliser vos commentaires selon vos besoins.
+
+**Comment installer Aspose.Cells ?**  
+Installer via NuGet en utilisant `dotnet add package Aspose.Cells` ou via la console du gestionnaire de paquets.
+
+**Puis-je utiliser cette bibliothèque dans une application .NET Core ?**  
+Oui, Aspose.Cells prend en charge les applications .NET Framework et .NET Core.
+
+**Que faire si mon fichier Excel contient plusieurs objets de liste ?**  
+Accédez-y en utilisant leurs index comme `worksheet.ListObjects[index]`.
+
+**L’utilisation d’Aspose.Cells entraîne-t-elle des coûts ?**  
+Un essai gratuit est disponible, mais pour une utilisation en production, un achat de licence ou une demande de licence temporaire peut être nécessaire.
+
+**Comment puis-je personnaliser davantage le texte du commentaire ?**  
+Explorez d'autres propriétés de `ListObject.Comment` pour formater et styliser vos commentaires selon vos besoins.
 
 ## Ressources
 - [Documentation Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

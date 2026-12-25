@@ -143,16 +143,21 @@ Aspose.Cells for .NET 可與各種系統無縫集成，提供眾多實際應用�
 嘗試在一個小的專案中實施這些技術來鞏固您的理解。嘗試不同的 Excel 檔案來探索透過 Aspose.Cells for .NET 提供的全部樣式選項。
 
 ## 常見問題部分
-1. **我可以一次從多個工作簿中提取主題資料嗎？**
-   - 是的，您可以遍歷工作簿物件集合並應用類似的提取邏輯。
-2. **如果我的文件沒有應用任何主題怎麼辦？**
-   - 程式碼將透過輸出「主題沒有定義前景色」等預設訊息來指示缺少主題訊息。
-3. **Aspose.Cells for .NET 是否與所有版本的 Excel 檔案相容？**
-   - 是的，它支援多種 Excel 格式，包括 XLSX 和 XLSB。
-4. **如何處理主題提取過程中的錯誤？**
-   - 在程式碼周圍實作 try-catch 區塊以優雅地管理異常。
-5. **在哪裡可以找到有關 Aspose.Cells for .NET 的更多資訊？**
-   - 查看官方文件： [Aspose.Cells文檔](https://reference。aspose.com/cells/net/).
+
+**我可以一次從多個工作簿中提取主題資料嗎？**  
+是的，您可以遍歷工作簿物件集合並應用類似的提取邏輯。
+
+**如果我的文件沒有應用任何主題怎麼辦？**  
+程式碼將透過輸出「主題沒有定義前景色」等預設訊息來指示缺少主題訊息。
+
+**Aspose.Cells for .NET 是否與所有版本的 Excel 檔案相容？**  
+是的，它支援多種 Excel 格式，包括 XLSX 和 XLSB。
+
+**如何處理主題提取過程中的錯誤？**  
+在程式碼周圍實作 try-catch 區塊以優雅地管理異常。
+
+**在哪裡可以找到有關 Aspose.Cells for .NET 的更多資訊？**  
+查看官方文件： [Aspose.Cells文檔](https://reference。aspose.com/cells/net/).
 
 ## 資源
 - **文件:** [Aspose.Cells文檔](https://reference.aspose.com/cells/net/)

@@ -146,20 +146,20 @@ Gotowy na głębsze nurkowanie? Sprawdź [Dokumentacja Aspose.Cells](https://ref
 
 ## Sekcja FAQ
 
-1. **Czym są metadane w plikach Excela?**
-   - Metadane obejmują informacje o pliku programu Excel, takie jak szczegóły dotyczące autorstwa, data utworzenia i właściwości niestandardowe dodane w określonych celach.
+**Czym są metadane w plikach Excela?**  
+Metadane obejmują informacje o pliku programu Excel, takie jak szczegóły dotyczące autorstwa, data utworzenia i właściwości niestandardowe dodane w określonych celach.
 
-2. **Jak dodać tymczasową licencję do Aspose.Cells?**
-   - Odwiedź [tymczasowa strona licencji](https://purchase.aspose.com/temporary-license/) aby poprosić o jeden. Postępuj zgodnie z podanymi tam instrukcjami.
+**Jak dodać tymczasową licencję do Aspose.Cells?**  
+Odwiedź [tymczasowa strona licencji](https://purchase.aspose.com/temporary-license/) aby poprosić o jeden. Postępuj zgodnie z podanymi tam instrukcjami.
 
-3. **Czy mogę używać Aspose.Cells z projektami .NET Core?**
-   - Tak, Aspose.Cells jest kompatybilny zarówno z aplikacjami .NET Framework, jak i .NET Core.
+**Czy mogę używać Aspose.Cells z projektami .NET Core?**  
+Tak, Aspose.Cells jest kompatybilny zarówno z aplikacjami .NET Framework, jak i .NET Core.
 
-4. **Jakie są najczęstsze problemy przy ustawianiu metadanych?**
-   - Sprawdź, czy ścieżki plików są poprawne i czy masz odpowiednie uprawnienia do odczytu/zapisu plików w tych lokalizacjach.
+**Jakie są najczęstsze problemy przy ustawianiu metadanych?**  
+Sprawdź, czy ścieżki plików są poprawne i czy masz odpowiednie uprawnienia do odczytu/zapisu plików w tych lokalizacjach.
 
-5. **Jak mogę usunąć niestandardowe właściwości dokumentu?**
-   - Używać `meta.CustomDocumentProperties.Remove("PropertyName")` aby usunąć określone właściwości.
+**Jak mogę usunąć niestandardowe właściwości dokumentu?**  
+Używać `meta.CustomDocumentProperties.Remove("PropertyName")` aby usunąć określone właściwości.
 
 ## Zasoby
 

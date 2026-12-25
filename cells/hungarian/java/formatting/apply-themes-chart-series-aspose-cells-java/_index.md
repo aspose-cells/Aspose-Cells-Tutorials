@@ -156,20 +156,20 @@ Megtanultad, hogyan alkalmazhatsz témákat egy diagramsorozatra az Aspose.Cells
 
 ## GYIK szekció
 
-1. **Mi a különbség az Accent_6 és más ThemeColors színek között?**
-   - Az Accent_6 az Aspose.Cells számos előre definiált témaszínének egyike, amelyek mindegyike különálló színpalettát biztosít, amely testreszabható az átlátszóság és az intenzitás érdekében.
+**Mi a különbség az Accent_6 és más ThemeColors színek között?**  
+Az Accent_6 az Aspose.Cells számos előre definiált témaszínének egyike, amelyek mindegyike különálló színpalettát biztosít, amely testreszabható az átlátszóság és az intenzitás érdekében.
 
-2. **Alkalmazhatok témákat egyszerre több diagramsorozatra?**
-   - Igen, a sorozatgyűjteményben is végigmehetsz, és a témákat hasonlóképpen alkalmazhatod, mint ahogy az az első sorozatnál látható volt.
+**Alkalmazhatok témákat egyszerre több diagramsorozatra?**  
+Igen, a sorozatgyűjteményben is végigmehetsz, és a témákat hasonlóképpen alkalmazhatod, mint ahogy az az első sorozatnál látható volt.
 
-3. **Hogyan tudom megváltoztatni egy diagramterület kitöltési típusát?**
-   - Használat `setFillType(FillType)` metódus különböző kitöltési stílusok, például színátmenetes vagy mintázatos kitöltések megadására.
+**Hogyan tudom megváltoztatni egy diagramterület kitöltési típusát?**  
+Használat `setFillType(FillType)` metódus különböző kitöltési stílusok, például színátmenetes vagy mintázatos kitöltések megadására.
 
-4. **Az Aspose.Cells for Java kompatibilis az Excel fájlok összes verziójával?**
-   - Igen, az Aspose.Cells az Excel formátumok számos verzióját támogatja, beleértve az XLS-t és az XLSX-et is.
+**Az Aspose.Cells for Java kompatibilis az Excel fájlok összes verziójával?**  
+Igen, az Aspose.Cells az Excel formátumok számos verzióját támogatja, beleértve az XLS-t és az XLSX-et is.
 
-5. **Milyen gyakori problémákkal találkozom a témák beállításakor?**
-   - Problémák adódhatnak helytelen fájlelérési utakból vagy nem támogatott kitöltési típusokból; győződjön meg arról, hogy az elérési utak pontosak, és támogatott kitöltési konfigurációkat használjon.
+**Milyen gyakori problémákkal találkozom a témák beállításakor?**  
+Problémák adódhatnak helytelen fájlelérési utakból vagy nem támogatott kitöltési típusokból; győződjön meg arról, hogy az elérési utak pontosak, és támogatott kitöltési konfigurációkat használjon.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose Cells Java referencia](https://reference.aspose.com/cells/java/)

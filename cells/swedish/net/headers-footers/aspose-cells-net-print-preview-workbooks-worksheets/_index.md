@@ -141,16 +141,21 @@ Vi har gått igenom hur man implementerar förhandsgranskningar i både arbetsb�
 Redo att ta det ett steg längre? Försök att implementera dessa lösningar i dina projekt idag!
 
 ## FAQ-sektion
-1. **Vad är Aspose.Cells för .NET?**
-   - Ett omfattande bibliotek som låter utvecklare hantera Excel-filer programmatiskt inom .NET-applikationer.
-2. **Kan jag använda Aspose.Cells utan att köpa något om mina behov är begränsade?**
-   - Ja, du kan börja med den kostnadsfria testversionen och utvärdera dess funktioner innan du köper en fullständig licens.
-3. **Är det möjligt att anpassa utskriftsalternativ i Aspose.Cells?**
-   - Absolut! Du kan justera olika inställningar med hjälp av `ImageOrPrintOptions` klass som passar dina specifika behov.
-4. **Hur hanterar jag stora Excel-filer med Aspose.Cells?**
-   - Använd effektiva minneshanteringsmetoder och överväg att dela upp stora filer i mindre segment om det behövs.
-5. **Finns det några begränsningar när man genererar förhandsgranskningar?**
-   - Även om Aspose.Cells är kraftfullt, se till att du följer licensvillkoren för kommersiellt bruk för att låsa upp alla funktioner.
+
+**Vad är Aspose.Cells för .NET?**  
+Ett omfattande bibliotek som låter utvecklare hantera Excel-filer programmatiskt inom .NET-applikationer.
+
+**Kan jag använda Aspose.Cells utan att köpa något om mina behov är begränsade?**  
+Ja, du kan börja med den kostnadsfria testversionen och utvärdera dess funktioner innan du köper en fullständig licens.
+
+**Är det möjligt att anpassa utskriftsalternativ i Aspose.Cells?**  
+Absolut! Du kan justera olika inställningar med hjälp av `ImageOrPrintOptions` klass som passar dina specifika behov.
+
+**Hur hanterar jag stora Excel-filer med Aspose.Cells?**  
+Använd effektiva minneshanteringsmetoder och överväg att dela upp stora filer i mindre segment om det behövs.
+
+**Finns det några begränsningar när man genererar förhandsgranskningar?**  
+Även om Aspose.Cells är kraftfullt, se till att du följer licensvillkoren för kommersiellt bruk för att låsa upp alla funktioner.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/cells/net/)

@@ -152,16 +152,20 @@ Sẵn sàng dùng thử chưa? Việc triển khai hàm FORMULA TEXT trong các 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Một số cách sử dụng phổ biến để trích xuất văn bản công thức là gì?**
-   - Kiểm tra, lập tài liệu và gỡ lỗi các tệp Excel.
-2. **Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả bằng Aspose.Cells?**
-   - Sử dụng luồng thay vì thao tác trên tệp để tiết kiệm bộ nhớ.
-3. **Tôi có thể tích hợp Aspose.Cells với các ngôn ngữ lập trình khác không?**
-   - Có, Aspose cung cấp thư viện cho Java, C++ và nhiều ngôn ngữ khác.
-4. **Tôi phải làm gì nếu công thức của tôi không tính toán chính xác?**
-   - Đảm bảo cú pháp đúng và tài liệu tham khảo chính xác.
-5. **Tôi có thể tìm sự hỗ trợ ở đâu nếu gặp vấn đề?**
-   - Truy cập diễn đàn Aspose hoặc kiểm tra tài liệu chính thức của họ để biết hướng dẫn.
+**Một số cách sử dụng phổ biến để trích xuất văn bản công thức là gì?**  
+Kiểm tra, lập tài liệu và gỡ lỗi các tệp Excel.
+
+**Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả bằng Aspose.Cells?**  
+Sử dụng luồng thay vì thao tác trên tệp để tiết kiệm bộ nhớ.
+
+**Tôi có thể tích hợp Aspose.Cells với các ngôn ngữ lập trình khác không?**  
+Có, Aspose cung cấp thư viện cho Java, C++ và nhiều ngôn ngữ khác.
+
+**Tôi phải làm gì nếu công thức của tôi không tính toán chính xác?**  
+Đảm bảo cú pháp đúng và tài liệu tham khảo chính xác.
+
+**Tôi có thể tìm sự hỗ trợ ở đâu nếu gặp vấn đề?**  
+Truy cập diễn đàn Aspose hoặc kiểm tra tài liệu chính thức của họ để biết hướng dẫn.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/cells/net/)

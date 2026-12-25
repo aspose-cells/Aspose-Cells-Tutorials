@@ -129,16 +129,21 @@ long largeCellCount = worksheet.getCells().getCountLarge();
 為了進一步探索，請考慮深入研究資料操作和建立新的 Excel 檔案等進階功能。嘗試在您的專案中實施這些解決方案，以充分發揮 Aspose.Cells 的潛力。
 
 ## 常見問題部分
-1. **什麼是 Aspose.Cells for Java？**
-   - 一個強大的電子表格管理庫，可以透過程式設計對 Excel 檔案進行操作。
-2. **如何使用 Aspose.Cells 處理大型 Excel 檔案？**
-   - 使用 `getCountLarge()` 對於超出標準整數限制的工作表。
-3. **我可以使用 Aspose.Cells 操作單元格資料嗎？**
-   - 是的，該庫提供了大量讀取和寫入單元格值的方法。
-4. **Aspose.Cells 適合企業應用嗎？**
-   - 絕對地。它旨在高效處理大型數據集並與其他系統良好整合。
-5. **在哪裡可以找到更多有關使用 Aspose.Cells 的資源？**
-   - 訪問 [Aspose 文檔](https://reference.aspose.com/cells/java/) 以獲得詳細的指南和範例。
+
+**什麼是 Aspose.Cells for Java？**  
+一個強大的電子表格管理庫，可以透過程式設計對 Excel 檔案進行操作。
+
+**如何使用 Aspose.Cells 處理大型 Excel 檔案？**  
+使用 `getCountLarge()` 對於超出標準整數限制的工作表。
+
+**我可以使用 Aspose.Cells 操作單元格資料嗎？**  
+是的，該庫提供了大量讀取和寫入單元格值的方法。
+
+**Aspose.Cells 適合企業應用嗎？**  
+絕對地。它旨在高效處理大型數據集並與其他系統良好整合。
+
+**在哪裡可以找到更多有關使用 Aspose.Cells 的資源？**  
+訪問 [Aspose 文檔](https://reference.aspose.com/cells/java/) 以獲得詳細的指南和範例。
 
 ## 資源
 - **文件**：綜合指南和 API 參考 [Aspose 文檔](https://reference。aspose.com/cells/java/).

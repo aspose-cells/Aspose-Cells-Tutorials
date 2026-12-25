@@ -138,16 +138,21 @@ Aprendió a agregar encabezados de imagen en Excel con Aspose.Cells para Java, l
 Para obtener más información y ayuda, visite [Documentación de Aspose](https://reference.aspose.com/cells/java/).
 
 ## Sección de preguntas frecuentes
-1. **¿Puedo utilizar otros formatos de imagen?**
-   - Sí, se admiten formatos como JPEG, PNG, BMP.
-2. **¿Cómo aplicar encabezados a todas las páginas?**
-   - Eliminar `setHFDiffFirst(true)` y configurar globalmente.
-3. **¿Qué pasa con las imágenes en línea?**
-   - Descargue la imagen antes de usarla como se muestra arriba.
-4. **¿Cómo manejar archivos grandes de manera eficiente?**
-   - Sí, con prácticas adecuadas de gestión de memoria.
-5. **¿Más ejemplos de características de Aspose.Cells?**
-   - Controlar [Ejemplos oficiales de Aspose](https://reference.aspose.com/cells/java/).
+
+**¿Puedo utilizar otros formatos de imagen?**  
+Sí, se admiten formatos como JPEG, PNG, BMP.
+
+**¿Cómo aplicar encabezados a todas las páginas?**  
+Eliminar `setHFDiffFirst(true)` y configurar globalmente.
+
+**¿Qué pasa con las imágenes en línea?**  
+Descargue la imagen antes de usarla como se muestra arriba.
+
+**¿Cómo manejar archivos grandes de manera eficiente?**  
+Sí, con prácticas adecuadas de gestión de memoria.
+
+**¿Más ejemplos de características de Aspose.Cells?**  
+Controlar [Ejemplos oficiales de Aspose](https://reference.aspose.com/cells/java/).
 
 ## Recursos
 - Documentación: [Aspose.Cells para documentación de Java](https://reference.aspose.com/cells/java/)

@@ -150,16 +150,20 @@ Készen állsz kipróbálni? Implementáld ezt a megoldást a következő projek
 
 ## GYIK szekció
 
-1. **Hogyan kezelhetek nagy CSV fájlokat anélkül, hogy elfogyna a memória?**
-   - Figyelemmel kíséri a JVM heap méretét, és szükség szerint módosítja a konfigurációkat.
-2. **Az Aspose.Cells betölthet CSV fájlokat nem szabványos elválasztókkal?**
-   - Igen, konfigurálás `LoadOptions` egyéni elválasztójelek megadásához.
-3. **Mi van, ha a CSV-fájlom összetett adattípusokat tartalmaz?**
-   - Használja az Aspose fejlett elemzési funkcióit a pontos adatábrázoláshoz.
-4. **Hogyan konvertálhatok egy betöltött CSV fájlt Excel formátumba?**
-   - Betöltés után használja a `Workbook.save()` módszer megfelelő mentési formátummal.
-5. **Ingyenesen használható az Aspose.Cells?**
-   - Ideiglenes licenc áll rendelkezésre kiértékeléshez; kereskedelmi használatra licencek vásárolhatók.
+**Hogyan kezelhetek nagy CSV fájlokat anélkül, hogy elfogyna a memória?**  
+Figyelemmel kíséri a JVM heap méretét, és szükség szerint módosítja a konfigurációkat.
+
+**Az Aspose.Cells betölthet CSV fájlokat nem szabványos elválasztókkal?**  
+Igen, konfigurálás `LoadOptions` egyéni elválasztójelek megadásához.
+
+**Mi van, ha a CSV-fájlom összetett adattípusokat tartalmaz?**  
+Használja az Aspose fejlett elemzési funkcióit a pontos adatábrázoláshoz.
+
+**Hogyan konvertálhatok egy betöltött CSV fájlt Excel formátumba?**  
+Betöltés után használja a `Workbook.save()` módszer megfelelő mentési formátummal.
+
+**Ingyenesen használható az Aspose.Cells?**  
+Ideiglenes licenc áll rendelkezésre kiértékeléshez; kereskedelmi használatra licencek vásárolhatók.
 
 ## Erőforrás
 

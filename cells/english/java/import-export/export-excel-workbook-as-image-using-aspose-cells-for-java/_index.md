@@ -115,16 +115,20 @@ Ready to try it out? Visit the [Aspose documentation](https://reference.aspose.c
 
 ## FAQ Section
 
-1. **How do I convert only specific sheets to an image?**
-   - Use `WorkbookRender` with selected worksheets by indexing them before rendering.
-2. **Can Aspose.Cells handle large Excel files efficiently?**
-   - Yes, but ensure optimal memory management and possibly adjust JVM settings for better performance.
-3. **What other file formats can I export to besides TIFF?**
-   - Aspose.Cells supports multiple image types including PNG, JPEG, and BMP.
-4. **How do I troubleshoot rendering issues with Aspose.Cells?**
-   - Check your `ImageOrPrintOptions` configuration and ensure the workbook is properly loaded before rendering.
-5. **Is it possible to automate this process for regular reporting needs?**
-   - Absolutely! Schedule scripts using Aspose.Cells to export reports at specified intervals.
+**How do I convert only specific sheets to an image?**  
+Use `WorkbookRender` with selected worksheets by indexing them before rendering.
+
+**Can Aspose.Cells handle large Excel files efficiently?**  
+Yes, but ensure optimal memory management and possibly adjust JVM settings for better performance.
+
+**What other file formats can I export to besides TIFF?**  
+Aspose.Cells supports multiple image types including PNG, JPEG, and BMP.
+
+**How do I troubleshoot rendering issues with Aspose.Cells?**  
+Check your `ImageOrPrintOptions` configuration and ensure the workbook is properly loaded before rendering.
+
+**Is it possible to automate this process for regular reporting needs?**  
+Absolutely! Schedule scripts using Aspose.Cells to export reports at specified intervals.
 
 ## Resources
 - [Aspose Documentation](https://reference.aspose.com/cells/java/)

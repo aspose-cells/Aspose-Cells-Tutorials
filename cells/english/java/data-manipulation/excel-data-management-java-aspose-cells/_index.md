@@ -154,16 +154,21 @@ By following this guide, you've learned how to load and iterate through Excel wo
 Ready to take control of your Excel data? Dive deeper into Aspose.Cells by exploring the [official documentation](https://reference.aspose.com/cells/java/).
 
 ## FAQ Section
-1. **What is Aspose.Cells for Java?**  
-   A powerful library for managing Excel files programmatically in Java applications.
-2. **How do I install Aspose.Cells?**  
-   Use Maven or Gradle dependencies as shown above, and ensure you have the correct version.
-3. **Can I use Aspose.Cells without a license?**  
-   Yes, but with limitations. Consider applying for a temporary license to unlock full features.
-4. **How do I iterate over non-empty cells only?**  
-   Use `getMaxDataRow` and `getMaxDataColumn` methods to limit your loops.
-5. **What are the performance best practices?**  
-   Efficient memory management, batch processing, and optimized iteration are key.
+
+**What is Aspose.Cells for Java?**  
+A powerful library for managing Excel files programmatically in Java applications.
+
+**How do I install Aspose.Cells?**  
+Use Maven or Gradle dependencies as shown above, and ensure you have the correct version.
+
+**Can I use Aspose.Cells without a license?**  
+Yes, but with limitations. Consider applying for a temporary license to unlock full features.
+
+**How do I iterate over non-empty cells only?**  
+Use `getMaxDataRow` and `getMaxDataColumn` methods to limit your loops.
+
+**What are the performance best practices?**  
+Efficient memory management, batch processing, and optimized iteration are key.
 
 ## Resources
 - **Documentation:** [Aspose.Cells Java Documentation](https://reference.aspose.com/cells/java/)

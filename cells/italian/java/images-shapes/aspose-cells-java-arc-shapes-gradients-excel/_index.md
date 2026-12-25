@@ -170,16 +170,21 @@ Ora hai imparato come aggiungere forme ad arco con riempimenti sfumati in Excel 
 **Prossimi passi:** Sperimenta aggiungendo forme diverse o integrando i file Excel in progetti più ampi.
 
 ## Sezione FAQ
-1. **Come posso iniziare a utilizzare Aspose.Cells per Java?**
-   - Installare la libreria tramite Maven/Gradle e applicare una licenza se necessario.
-2. **Posso aggiungere altre forme oltre agli archi?**
-   - Sì, esplora `MsoDrawingType` per varie opzioni.
-3. **Quali sono le migliori pratiche per gestire file Excel di grandi dimensioni?**
-   - Utilizzare le API di streaming per gestire i dati in modo efficiente.
-4. **Come posso personalizzare ulteriormente i gradienti?**
-   - Sperimenta diversi stili di gradiente e passaggi di colore.
-5. **Aspose.Cells Java è gratuito?**
-   - È disponibile una versione di prova, ma per usufruire di tutte le funzionalità potrebbe essere necessaria una licenza.
+
+**Come posso iniziare a utilizzare Aspose.Cells per Java?**  
+Installare la libreria tramite Maven/Gradle e applicare una licenza se necessario.
+
+**Posso aggiungere altre forme oltre agli archi?**  
+Sì, esplora `MsoDrawingType` per varie opzioni.
+
+**Quali sono le migliori pratiche per gestire file Excel di grandi dimensioni?**  
+Utilizzare le API di streaming per gestire i dati in modo efficiente.
+
+**Come posso personalizzare ulteriormente i gradienti?**  
+Sperimenta diversi stili di gradiente e passaggi di colore.
+
+**Aspose.Cells Java è gratuito?**  
+È disponibile una versione di prova, ma per usufruire di tutte le funzionalità potrebbe essere necessaria una licenza.
 
 ## Risorse
 - [Documentazione](https://reference.aspose.com/cells/java/)

@@ -146,20 +146,20 @@ wb.Save(OutputFilePath);
 
 ## 常见问题解答部分
 
-1. **什么是 Aspose.Cells？**
-   - 用于处理 Excel 文件的 .NET 库，提供以编程方式读取、写入和自定义 Excel 文档等功能。
+**什么是 Aspose.Cells？**  
+用于处理 Excel 文件的 .NET 库，提供以编程方式读取、写入和自定义 Excel 文档等功能。
 
-2. **如何开始免费试用 Aspose.Cells？**
-   - 下载 [免费试用](https://releases.aspose.com/cells/net/) 从官方网站购买前了解其功能。
+**如何开始免费试用 Aspose.Cells？**  
+下载 [免费试用](https://releases.aspose.com/cells/net/) 从官方网站购买前了解其功能。
 
-3. **除了功能区之外，我还可以自定义 Excel 的其他部分吗？**
-   - 是的，Aspose.Cells 允许您操作 Excel 文件的各个方面，包括单元格格式和数据处理。
+**除了功能区之外，我还可以自定义 Excel 的其他部分吗？**  
+是的，Aspose.Cells 允许您操作 Excel 文件的各个方面，包括单元格格式和数据处理。
 
-4. **是否可以针对多个工作簿自动执行此过程？**
-   - 当然！在代码中使用循环或批处理技术，可以高效地在多个 Excel 文件中应用 XML 自定义功能。
+**是否可以针对多个工作簿自动执行此过程？**  
+当然！在代码中使用循环或批处理技术，可以高效地在多个 Excel 文件中应用 XML 自定义功能。
 
-5. **如果我的 XML 文件未正确应用，我该怎么办？**
-   - 仔细检查 XML 结构并确保路径正确。请参阅 Aspose.Cells [支持论坛](https://forum.aspose.com/c/cells/9) 以获得有关具体问题的帮助。
+**如果我的 XML 文件未正确应用，我该怎么办？**  
+仔细检查 XML 结构并确保路径正确。请参阅 Aspose.Cells [支持论坛](https://forum.aspose.com/c/cells/9) 以获得有关具体问题的帮助。
 
 ## 资源
 

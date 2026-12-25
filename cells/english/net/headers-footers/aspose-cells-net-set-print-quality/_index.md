@@ -149,20 +149,20 @@ Take action today and implement this powerful feature in your projects!
 
 ## FAQ Section
 
-1. **What is the maximum print quality I can set?**
-   - You can set up to 600 dpi, offering high-resolution outputs for detailed documents.
+**What is the maximum print quality I can set?**  
+You can set up to 600 dpi, offering high-resolution outputs for detailed documents.
 
-2. **Can I use Aspose.Cells without purchasing a license?**
-   - Yes, you can start with a free trial or temporary license, but it has limitations on features and usage time.
+**Can I use Aspose.Cells without purchasing a license?**  
+Yes, you can start with a free trial or temporary license, but it has limitations on features and usage time.
 
-3. **How do I handle large Excel files efficiently in .NET using Aspose.Cells?**
-   - Utilize efficient memory management techniques like object disposal and stream processing to optimize performance.
+**How do I handle large Excel files efficiently in .NET using Aspose.Cells?**  
+Utilize efficient memory management techniques like object disposal and stream processing to optimize performance.
 
-4. **Is there support for other file formats besides Excel?**
-   - Yes, Aspose.Cells supports various formats including CSV, JSON, PDF, and more.
+**Is there support for other file formats besides Excel?**  
+Yes, Aspose.Cells supports various formats including CSV, JSON, PDF, and more.
 
-5. **Can I modify print settings programmatically in existing files?**
-   - Absolutely! You can load an existing workbook and adjust its print quality as demonstrated above.
+**Can I modify print settings programmatically in existing files?**  
+Absolutely! You can load an existing workbook and adjust its print quality as demonstrated above.
 
 ## Resources
 - [Aspose.Cells Documentation](https://reference.aspose.com/cells/net/)

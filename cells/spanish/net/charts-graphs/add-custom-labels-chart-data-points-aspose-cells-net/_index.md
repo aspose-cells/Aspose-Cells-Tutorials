@@ -162,20 +162,21 @@ Ya aprendió a agregar etiquetas personalizadas a los puntos de datos de una ser
 ¡Pruebe implementar esta solución en sus proyectos y experimente con diferentes tipos de gráficos y configuraciones!
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.Cells para .NET?**  
-   Es una biblioteca que permite a los desarrolladores trabajar con archivos de Excel de forma programada, ofreciendo funciones como leer, escribir y modificar hojas de cálculo.
 
-2. **¿Puedo agregar etiquetas a todos los tipos de gráficos en Aspose.Cells?**  
-   Sí, puede personalizar las etiquetas de los puntos de datos en varios tipos de gráficos, incluidos gráficos de barras, de líneas, circulares y de dispersión.
+**¿Qué es Aspose.Cells para .NET?**  
+Es una biblioteca que permite a los desarrolladores trabajar con archivos de Excel de forma programada, ofreciendo funciones como leer, escribir y modificar hojas de cálculo.
 
-3. **¿Cómo manejo conjuntos de datos grandes al agregar etiquetas personalizadas?**  
-   Optimice el rendimiento procesando datos de manera eficiente y utilizando las funciones de Aspose.Cells diseñadas para manejar archivos grandes.
+**¿Puedo agregar etiquetas a todos los tipos de gráficos en Aspose.Cells?**  
+Sí, puede personalizar las etiquetas de los puntos de datos en varios tipos de gráficos, incluidos gráficos de barras, de líneas, circulares y de dispersión.
 
-4. **¿Existe un límite en la cantidad de etiquetas personalizadas que puedo agregar?**  
-   No hay límites explícitos, pero debes tener en cuenta las restricciones de filas y celdas de Excel al trabajar con conjuntos de datos extensos.
+**¿Cómo manejo conjuntos de datos grandes al agregar etiquetas personalizadas?**  
+Optimice el rendimiento procesando datos de manera eficiente y utilizando las funciones de Aspose.Cells diseñadas para manejar archivos grandes.
 
-5. **¿Puedo cambiar el formato de etiqueta en Aspose.Cells?**  
-   Sí, Aspose.Cells ofrece opciones para modificar las fuentes, los colores y las posiciones de las etiquetas para adaptarlas a sus necesidades de estilo.
+**¿Existe un límite en la cantidad de etiquetas personalizadas que puedo agregar?**  
+No hay límites explícitos, pero debes tener en cuenta las restricciones de filas y celdas de Excel al trabajar con conjuntos de datos extensos.
+
+**¿Puedo cambiar el formato de etiqueta en Aspose.Cells?**  
+Sí, Aspose.Cells ofrece opciones para modificar las fuentes, los colores y las posiciones de las etiquetas para adaptarlas a sus necesidades de estilo.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/cells/net/)

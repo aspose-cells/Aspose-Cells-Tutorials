@@ -221,17 +221,17 @@ Az Aspose.Cells további funkcióinak felfedezéséhez érdemes lehet belemerül
 
 ## GYIK szekció
 
-1. **Az Aspose.Cells melyik verzióját használjam?**
-   - A legújabb stabil kiadás ajánlott, hogy a legfrissebb funkciókkal és hibajavításokkal rendelkezzen.
+**Az Aspose.Cells melyik verzióját használjam?**  
+A legújabb stabil kiadás ajánlott, hogy a legfrissebb funkciókkal és hibajavításokkal rendelkezzen.
 
-2. **Elemezhetek különböző dátumformátumokat egyéni elemzőkkel?**
-   - Igen, a beállítással `SimpleDateFormat` a te `DateParser`.
+**Elemezhetek különböző dátumformátumokat egyéni elemzőkkel?**  
+Igen, a beállítással `SimpleDateFormat` a te `DateParser`.
 
-3. **Hogyan kezeljem a hibákat az elemzés során?**
-   - Implementáljon hibakezelést az egyéni elemző metódusaiban a kivételek szabályos kezelése érdekében.
+**Hogyan kezeljem a hibákat az elemzés során?**  
+Implementáljon hibakezelést az egyéni elemző metódusaiban a kivételek szabályos kezelése érdekében.
 
-4. **Lehetséges más fájlformátumokat betölteni az Aspose.Cells használatával?**
-   - Abszolút! Az Aspose.Cells számos fájlformátumot támogat, beleértve az XLS-t, XLSX-et és egyebeket.
+**Lehetséges más fájlformátumokat betölteni az Aspose.Cells használatával?**  
+Abszolút! Az Aspose.Cells számos fájlformátumot támogat, beleértve az XLS-t, XLSX-et és egyebeket.
 
-5. **Hol találok támogatást, ha problémákba ütközöm?**
-   - Látogassa meg a [Aspose Fórum](https://forum.aspose.com/) közösségi szakértők segítségét kérni.
+**Hol találok támogatást, ha problémákba ütközöm?**  
+Látogassa meg a [Aspose Fórum](https://forum.aspose.com/) közösségi szakértők segítségét kérni.

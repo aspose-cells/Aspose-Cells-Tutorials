@@ -121,16 +121,21 @@ Aby zoptymalizować wydajność:
 Teraz możesz rozszerzyć możliwości programu Excel, używając Aspose.Cells do rejestrowania i wywoływania funkcji UDF z dodatków. Poznaj bardziej zaawansowane funkcje, takie jak formatowanie warunkowe lub import/eksport danych z Aspose.Cells, aby uzyskać dalsze udoskonalenia.
 
 ## Sekcja FAQ
-1. **Jak radzić sobie z błędami w moim UDF?**
-   - Wdrożenie obsługi błędów w samej funkcji umożliwia płynne zarządzanie wyjątkami.
-2. **Czy mogę używać tych funkcji UDF w różnych wersjach programu Excel?**
-   - Tak, pod warunkiem, że są zgodne z docelową wersją programu Excel.
-3. **Jaki jest najlepszy sposób debugowania funkcji UDF w Aspose.Cells?**
-   - Podczas testowania użyj komórek rejestrowania lub wyjściowych w skoroszycie, aby uzyskać wyniki pośrednie.
-4. **Czy mogę zarejestrować wiele dodatków jednocześnie?**
-   - Tak, zadzwoń `RegisterAddInFunction` wielokrotnie, pod różnymi ścieżkami i nazwami.
-5. **Jak mogę mieć pewność, że moje UDF-y są bezpieczne?**
-   - Stosuj najlepsze praktyki dotyczące bezpieczeństwa kodowania w ramach swoich funkcji, aby zapobiegać powstawaniu luk w zabezpieczeniach.
+
+**Jak radzić sobie z błędami w moim UDF?**  
+Wdrożenie obsługi błędów w samej funkcji umożliwia płynne zarządzanie wyjątkami.
+
+**Czy mogę używać tych funkcji UDF w różnych wersjach programu Excel?**  
+Tak, pod warunkiem, że są zgodne z docelową wersją programu Excel.
+
+**Jaki jest najlepszy sposób debugowania funkcji UDF w Aspose.Cells?**  
+Podczas testowania użyj komórek rejestrowania lub wyjściowych w skoroszycie, aby uzyskać wyniki pośrednie.
+
+**Czy mogę zarejestrować wiele dodatków jednocześnie?**  
+Tak, zadzwoń `RegisterAddInFunction` wielokrotnie, pod różnymi ścieżkami i nazwami.
+
+**Jak mogę mieć pewność, że moje UDF-y są bezpieczne?**  
+Stosuj najlepsze praktyki dotyczące bezpieczeństwa kodowania w ramach swoich funkcji, aby zapobiegać powstawaniu luk w zabezpieczeniach.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/)

@@ -138,20 +138,20 @@ Vous savez maintenant comment copier efficacement des lignes dans Excel avec Asp
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Cells pour .NET ?**
-   - Il s'agit d'une bibliothèque puissante pour la manipulation de fichiers Excel, permettant la création, la modification et la conversion programmatiques de feuilles de calcul.
+**Qu'est-ce qu'Aspose.Cells pour .NET ?**  
+Il s'agit d'une bibliothèque puissante pour la manipulation de fichiers Excel, permettant la création, la modification et la conversion programmatiques de feuilles de calcul.
 
-2. **Puis-je copier plusieurs lignes à la fois ?**
-   - Oui, ajustez les conditions de boucle pour spécifier plusieurs lignes.
+**Puis-je copier plusieurs lignes à la fois ?**  
+Oui, ajustez les conditions de boucle pour spécifier plusieurs lignes.
 
-3. **Comment gérer les erreurs lors de l'exécution ?**
-   - Implémentez des blocs try-catch autour de votre code pour gérer les exceptions avec élégance.
+**Comment gérer les erreurs lors de l'exécution ?**  
+Implémentez des blocs try-catch autour de votre code pour gérer les exceptions avec élégance.
 
-4. **Cette méthode convient-elle aux fichiers Excel volumineux ?**
-   - Aspose.Cells gère efficacement les fichiers volumineux, mais tenez toujours compte des pratiques de gestion de la mémoire.
+**Cette méthode convient-elle aux fichiers Excel volumineux ?**  
+Aspose.Cells gère efficacement les fichiers volumineux, mais tenez toujours compte des pratiques de gestion de la mémoire.
 
-5. **Où puis-je trouver plus de ressources sur Aspose.Cells ?**
-   - Visite [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/) et explorez davantage via leurs forums d'assistance.
+**Où puis-je trouver plus de ressources sur Aspose.Cells ?**  
+Visite [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/) et explorez davantage via leurs forums d'assistance.
 
 ## Ressources
 

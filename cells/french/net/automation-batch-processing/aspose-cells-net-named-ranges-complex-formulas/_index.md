@@ -140,20 +140,20 @@ Les prochaines étapes incluent l’exploration d’autres fonctionnalités d’
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Cells pour .NET ?**  
-   Une bibliothèque qui permet aux développeurs de créer, manipuler et convertir des fichiers Excel par programmation dans des applications .NET.
+**Qu'est-ce qu'Aspose.Cells pour .NET ?**  
+Une bibliothèque qui permet aux développeurs de créer, manipuler et convertir des fichiers Excel par programmation dans des applications .NET.
 
-2. **Puis-je utiliser Aspose.Cells avec des projets ASP.NET ?**  
-   Oui, il s’intègre parfaitement aux applications .NET basées sur le Web.
+**Puis-je utiliser Aspose.Cells avec des projets ASP.NET ?**  
+Oui, il s’intègre parfaitement aux applications .NET basées sur le Web.
 
-3. **Comment les plages nommées améliorent-elles la gestion des données ?**  
-   Ils offrent un moyen de référencer des cellules ou des plages de cellules spécifiques par leur nom, ce qui rend les formules plus faciles à lire et à gérer.
+**Comment les plages nommées améliorent-elles la gestion des données ?**  
+Ils offrent un moyen de référencer des cellules ou des plages de cellules spécifiques par leur nom, ce qui rend les formules plus faciles à lire et à gérer.
 
-4. **Quels sont les avantages de l’utilisation de formules complexes dans les classeurs Excel ?**  
-   Les formules complexes permettent des calculs avancés et une automatisation dans les feuilles de calcul, réduisant ainsi les erreurs manuelles et augmentant l'efficacité.
+**Quels sont les avantages de l’utilisation de formules complexes dans les classeurs Excel ?**  
+Les formules complexes permettent des calculs avancés et une automatisation dans les feuilles de calcul, réduisant ainsi les erreurs manuelles et augmentant l'efficacité.
 
-5. **Où puis-je trouver plus d'informations sur Aspose.Cells pour .NET ?**  
-   Visitez le [Documentation Aspose](https://reference.aspose.com/cells/net/) pour des guides et des ressources détaillés.
+**Où puis-je trouver plus d'informations sur Aspose.Cells pour .NET ?**  
+Visitez le [Documentation Aspose](https://reference.aspose.com/cells/net/) pour des guides et des ressources détaillés.
 
 ## Ressources
 

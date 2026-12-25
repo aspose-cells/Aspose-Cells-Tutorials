@@ -177,16 +177,21 @@ In diesem Tutorial haben Sie gelernt, wie Sie mithilfe der Aspose.Cells für .NE
 **Handlungsaufforderung**: Versuchen Sie, diese Lösung in Ihrem nächsten Projekt zu implementieren und erleben Sie die nahtlose Integration der Papierformatanpassung!
 
 ## FAQ-Bereich
-1. **Was ist Aspose.Cells?**
-   - Eine Bibliothek zur programmgesteuerten Verwaltung von Excel-Dateien mit erweiterten Bearbeitungsmöglichkeiten.
-2. **Kann ich benutzerdefinierte Papiergrößen einstellen, die hier nicht aufgeführt sind?**
-   - Ja, durch die Verwendung `CustomPaperSize` In `PageSetup`.
-3. **Wie gehe ich effizient mit großen Arbeitsmappen um?**
-   - Laden Sie nur die erforderlichen Arbeitsblätter und nutzen Sie die Speicherverwaltungsfunktionen von Aspose.
-4. **Welche Vorteile bietet die Verwendung von Aspose.Cells für .NET?**
-   - Es vereinfacht die Bearbeitung von Excel-Dateien, unterstützt mehrere Formate und gewährleistet eine hohe Leistung.
-5. **Wo finde ich weitere Dokumentation zu Aspose.Cells?**
-   - Besuchen [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/) für umfassende Anleitungen und Beispiele.
+
+**Was ist Aspose.Cells?**  
+Eine Bibliothek zur programmgesteuerten Verwaltung von Excel-Dateien mit erweiterten Bearbeitungsmöglichkeiten.
+
+**Kann ich benutzerdefinierte Papiergrößen einstellen, die hier nicht aufgeführt sind?**  
+Ja, durch die Verwendung `CustomPaperSize` In `PageSetup`.
+
+**Wie gehe ich effizient mit großen Arbeitsmappen um?**  
+Laden Sie nur die erforderlichen Arbeitsblätter und nutzen Sie die Speicherverwaltungsfunktionen von Aspose.
+
+**Welche Vorteile bietet die Verwendung von Aspose.Cells für .NET?**  
+Es vereinfacht die Bearbeitung von Excel-Dateien, unterstützt mehrere Formate und gewährleistet eine hohe Leistung.
+
+**Wo finde ich weitere Dokumentation zu Aspose.Cells?**  
+Besuchen [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/) für umfassende Anleitungen und Beispiele.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose.Cells .NET-Referenz](https://reference.aspose.com/cells/net/)

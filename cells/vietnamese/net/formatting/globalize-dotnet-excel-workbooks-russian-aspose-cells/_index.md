@@ -184,17 +184,18 @@ Trong hướng dẫn này, bạn đã học cách triển khai cài đặt toàn
 Sẵn sàng triển khai? Hãy thử giải pháp này trong dự án tiếp theo của bạn và xem nó biến đổi tương tác của người dùng như thế nào!
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để áp dụng cài đặt toàn cầu hóa cho các ngôn ngữ khác ngoài tiếng Nga?**
-   Tạo các lớp mới tương tự như `RussianGlobalization` đối với các ngôn ngữ khác, ghi đè các phương pháp cần thiết bằng bản dịch.
 
-2. **Tôi có thể tùy chỉnh thông báo lỗi ngoài những thông tin hiển thị trong hướng dẫn này không?**
-   Có, mở rộng câu lệnh chuyển đổi trong `GetErrorValueString` để xử lý các lỗi Excel bổ sung nếu cần.
+**Làm thế nào để áp dụng cài đặt toàn cầu hóa cho các ngôn ngữ khác ngoài tiếng Nga?**  
+Tạo các lớp mới tương tự như `RussianGlobalization` đối với các ngôn ngữ khác, ghi đè các phương pháp cần thiết bằng bản dịch.
 
-3. **Tôi phải làm gì nếu sổ làm việc không lưu đúng cách sau khi áp dụng cài đặt?**
-   Đảm bảo tất cả đường dẫn được chỉ định chính xác và kiểm tra xem có bất kỳ ngoại lệ nào được phát hiện trong quá trình lưu không.
+**Tôi có thể tùy chỉnh thông báo lỗi ngoài những thông tin hiển thị trong hướng dẫn này không?**  
+Có, mở rộng câu lệnh chuyển đổi trong `GetErrorValueString` để xử lý các lỗi Excel bổ sung nếu cần.
 
-4. **Làm sao tôi có thể kiểm tra những thay đổi này mà không ảnh hưởng đến dữ liệu trực tiếp?**
-   Sử dụng bản sao sổ làm việc hoặc làm việc trong môi trường phát triển để xác thực các thay đổi trước khi triển khai.
+**Tôi phải làm gì nếu sổ làm việc không lưu đúng cách sau khi áp dụng cài đặt?**  
+Đảm bảo tất cả đường dẫn được chỉ định chính xác và kiểm tra xem có bất kỳ ngoại lệ nào được phát hiện trong quá trình lưu không.
 
-5. **Tôi có thể nhận hỗ trợ ở đâu nếu gặp sự cố với Aspose.Cells?**
-   Ghé thăm [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9) để cộng đồng và chuyên gia hỗ trợ giải quyết những thách thức chung.
+**Làm sao tôi có thể kiểm tra những thay đổi này mà không ảnh hưởng đến dữ liệu trực tiếp?**  
+Sử dụng bản sao sổ làm việc hoặc làm việc trong môi trường phát triển để xác thực các thay đổi trước khi triển khai.
+
+**Tôi có thể nhận hỗ trợ ở đâu nếu gặp sự cố với Aspose.Cells?**  
+Ghé thăm [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9) để cộng đồng và chuyên gia hỗ trợ giải quyết những thách thức chung.

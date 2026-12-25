@@ -182,16 +182,21 @@ Az Aspose.Cells Java-hoz való megvalósításával hatékonyan kezelheti a HTML
 Készen állsz arra, hogy Java projektjeidet a következő szintre emeld? Próbáld ki ezeket a megoldásokat még ma, és nézd meg, milyen különbséget jelentenek az adatkezelésedben!
 
 ## GYIK szekció
-1. **Mire használják az Aspose.Cells for Java-t?**
-   - Ez egy olyan könyvtár, amelyet Excel fájlok Java alkalmazásokon belüli létrehozására, módosítására és konvertálására terveztek.
-2. **Hogyan kezelhetek nagy munkafüzeteket az Aspose.Cells segítségével?**
-   - Optimalizálja a memóriahasználatot az adatok kisebb egységekben történő feldolgozásával vagy a JVM heap méretének növelésével.
-3. **Használhatom az Aspose.Cells-t licenc vásárlása nélkül?**
-   - Igen, elkezdheted az ingyenes próbaverzióval a funkciók felfedezését, de hosszú távú kereskedelmi használathoz vásárlás szükséges.
-4. **Hogyan távolíthatok el felesleges szóközöket a HTML-ből Java használatával?**
-   - Használat `HtmlLoadOptions` és beállítva `deleteRedundantSpaces(true)` amikor a HTML-tartalmat egy Aspose.Cells munkafüzetbe tölti.
-5. **Az oszlopok automatikus illesztése befolyásolja a teljesítményt?**
-   - Az automatikus illesztés nagy adathalmazok esetén erőforrás-igényes lehet, ezért az adatméret alapján körültekintően használd.
+
+**Mire használják az Aspose.Cells for Java-t?**  
+Ez egy olyan könyvtár, amelyet Excel fájlok Java alkalmazásokon belüli létrehozására, módosítására és konvertálására terveztek.
+
+**Hogyan kezelhetek nagy munkafüzeteket az Aspose.Cells segítségével?**  
+Optimalizálja a memóriahasználatot az adatok kisebb egységekben történő feldolgozásával vagy a JVM heap méretének növelésével.
+
+**Használhatom az Aspose.Cells-t licenc vásárlása nélkül?**  
+Igen, elkezdheted az ingyenes próbaverzióval a funkciók felfedezését, de hosszú távú kereskedelmi használathoz vásárlás szükséges.
+
+**Hogyan távolíthatok el felesleges szóközöket a HTML-ből Java használatával?**  
+Használat `HtmlLoadOptions` és beállítva `deleteRedundantSpaces(true)` amikor a HTML-tartalmat egy Aspose.Cells munkafüzetbe tölti.
+
+**Az oszlopok automatikus illesztése befolyásolja a teljesítményt?**  
+Az automatikus illesztés nagy adathalmazok esetén erőforrás-igényes lehet, ezért az adatméret alapján körültekintően használd.
 
 ## Erőforrás
 - [Aspose.Cells Java dokumentáció](https://reference.aspose.com/cells/java/)

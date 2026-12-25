@@ -129,16 +129,21 @@ I den här handledningen har du lärt dig hur du laddar en Excel-arbetsbok och e
 Överväg att utforska ytterligare funktioner som att läsa, ändra eller spara Excel-filer i olika format med hjälp av Aspose.Cells.
 
 ## FAQ-sektion
-1. **Kan jag använda Aspose.Cells för Java utan licens?**
-   - Ja, du kan börja med en gratis provperiod, men det kan finnas begränsningar. Överväg att skaffa en tillfällig eller kommersiell licens för full funktionalitet.
-2. **Vilka andra filformat stöder Aspose.Cells?**
-   - Förutom Excel-filer stöder Aspose.Cells CSV, ODS med mera. Se [dokumentation](https://reference.aspose.com/cells/java/) för detaljer.
-3. **Hur hanterar jag stora datamängder effektivt i Java med hjälp av Aspose.Cells?**
-   - Allokera tillräckligt med minne och överväg att bearbeta data i mindre bitar eller batchar.
-4. **Finns det stöd för anpassade XML-strukturer vid export av data?**
-   - Ja, du kan anpassa XML-utdata efter behov genom att manipulera arbetsboken och dess innehåll före export.
-5. **Var kan jag få hjälp om jag stöter på problem?**
-   - För hjälp, besök [Aspose Supportforum](https://forum.aspose.com/c/cells/9) där du kan ställa frågor eller hitta lösningar från andra användare.
+
+**Kan jag använda Aspose.Cells för Java utan licens?**  
+Ja, du kan börja med en gratis provperiod, men det kan finnas begränsningar. Överväg att skaffa en tillfällig eller kommersiell licens för full funktionalitet.
+
+**Vilka andra filformat stöder Aspose.Cells?**  
+Förutom Excel-filer stöder Aspose.Cells CSV, ODS med mera. Se [dokumentation](https://reference.aspose.com/cells/java/) för detaljer.
+
+**Hur hanterar jag stora datamängder effektivt i Java med hjälp av Aspose.Cells?**  
+Allokera tillräckligt med minne och överväg att bearbeta data i mindre bitar eller batchar.
+
+**Finns det stöd för anpassade XML-strukturer vid export av data?**  
+Ja, du kan anpassa XML-utdata efter behov genom att manipulera arbetsboken och dess innehåll före export.
+
+**Var kan jag få hjälp om jag stöter på problem?**  
+För hjälp, besök [Aspose Supportforum](https://forum.aspose.com/c/cells/9) där du kan ställa frågor eller hitta lösningar från andra användare.
 
 ## Resurser
 - **Dokumentation**Utforska detaljerade guider och API-referenser på [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/java/).

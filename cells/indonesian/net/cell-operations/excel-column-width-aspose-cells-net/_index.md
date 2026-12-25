@@ -152,20 +152,20 @@ Siap menerapkan perubahan ini? Coba atur lingkungan Anda hari ini!
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells .NET-hez való használatának fő előnye?**
-   - Memungkinkan manipulasi terprogram pada file Excel, menghemat waktu dan meningkatkan konsistensi.
+**Mi az Aspose.Cells .NET-hez való használatának fő előnye?**  
+Memungkinkan manipulasi terprogram pada file Excel, menghemat waktu dan meningkatkan konsistensi.
 
-2. **Használhatom az Aspose.Cells-t egy webes alkalmazásban?**
-   - Ya, ini terintegrasi secara mulus dengan aplikasi ASP.NET.
+**Használhatom az Aspose.Cells-t egy webes alkalmazásban?**  
+Ya, ini terintegrasi secara mulus dengan aplikasi ASP.NET.
 
-3. **Bagaimana cara menangani kumpulan data besar secara efisien?**
-   - Gunakan batching untuk operasi baca/tulis dan pastikan manajemen memori yang tepat.
+**Bagaimana cara menangani kumpulan data besar secara efisien?**  
+Gunakan batching untuk operasi baca/tulis dan pastikan manajemen memori yang tepat.
 
-4. **Apa yang terjadi jika file Excel tidak ditemukan saat pemuatan?**
-   - Pengecualian akan terjadi; tangani pengecualian tersebut menggunakan blok try-catch untuk meningkatkan ketahanan.
+**Apa yang terjadi jika file Excel tidak ditemukan saat pemuatan?**  
+Pengecualian akan terjadi; tangani pengecualian tersebut menggunakan blok try-catch untuk meningkatkan ketahanan.
 
-5. **Van az Aspose.Cells ingyenes verziója?**
-   - Versi uji coba tersedia, menawarkan fungsionalitas penuh untuk tujuan evaluasi.
+**Van az Aspose.Cells ingyenes verziója?**  
+Versi uji coba tersedia, menawarkan fungsionalitas penuh untuk tujuan evaluasi.
 
 ## Erőforrás
 

@@ -164,20 +164,20 @@ Prêt à améliorer vos compétences en automatisation Excel ? Commencez dès a
 
 ## Section FAQ
 
-1. **Comment démarrer avec Aspose.Cells pour Java ?**
-   - Commencez par l’ajouter en tant que dépendance dans votre projet Maven ou Gradle et suivez les instructions de configuration fournies ici.
+**Comment démarrer avec Aspose.Cells pour Java ?**  
+Commencez par l’ajouter en tant que dépendance dans votre projet Maven ou Gradle et suivez les instructions de configuration fournies ici.
 
-2. **Puis-je gérer plusieurs extensions Web simultanément ?**
-   - Oui, vous pouvez parcourir tous les volets de tâches associés aux feuilles de calcul du classeur.
+**Puis-je gérer plusieurs extensions Web simultanément ?**  
+Oui, vous pouvez parcourir tous les volets de tâches associés aux feuilles de calcul du classeur.
 
-3. **Quels sont les problèmes courants rencontrés lors de l’utilisation d’Aspose.Cells pour Java ?**
-   - Les problèmes courants incluent des chemins de fichiers incorrects et des incompatibilités de version de bibliothèque ; assurez-vous que votre configuration correspond aux exigences décrites dans ce didacticiel.
+**Quels sont les problèmes courants rencontrés lors de l’utilisation d’Aspose.Cells pour Java ?**  
+Les problèmes courants incluent des chemins de fichiers incorrects et des incompatibilités de version de bibliothèque ; assurez-vous que votre configuration correspond aux exigences décrites dans ce didacticiel.
 
-4. **Comment optimiser les performances lors de l'utilisation d'Aspose.Cells pour Java ?**
-   - Utilisez des pratiques de gestion de la mémoire efficaces et maintenez vos paramètres JVM optimisés pour votre cas d’utilisation spécifique.
+**Comment optimiser les performances lors de l'utilisation d'Aspose.Cells pour Java ?**  
+Utilisez des pratiques de gestion de la mémoire efficaces et maintenez vos paramètres JVM optimisés pour votre cas d’utilisation spécifique.
 
-5. **Où puis-je trouver plus de ressources sur Aspose.Cells pour Java ?**
-   - Visitez le [Documentation Aspose](https://reference.aspose.com/cells/java/) et explorez des tutoriels, des guides et des forums supplémentaires.
+**Où puis-je trouver plus de ressources sur Aspose.Cells pour Java ?**  
+Visitez le [Documentation Aspose](https://reference.aspose.com/cells/java/) et explorez des tutoriels, des guides et des forums supplémentaires.
 
 ## Ressources
 - **Documentation**: [Documentation des cellules Aspose](https://reference.aspose.com/cells/java/)

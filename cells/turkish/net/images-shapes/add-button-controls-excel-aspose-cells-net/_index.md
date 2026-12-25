@@ -136,20 +136,21 @@ Bu kılavuzu takip ederek, Aspose.Cells for .NET kullanarak etkileşimli düğme
 Denemeye hazır mısınız? Bu teknikleri projelerinize uygulayın ve otomatik Excel işlevlerinin gücünü deneyimleyin!
 
 ## SSS Bölümü
-1. **Aspose.Cells for .NET nedir?** 
-   Geliştiricilerin Excel dosyalarını programlı bir şekilde oluşturmalarına, değiştirmelerine ve dönüştürmelerine olanak tanıyan bir kütüphane.
 
-2. **Aspose.Cells for .NET'i nasıl kurarım?**
-   Bu eğitimde gösterildiği gibi NuGet Paket Yöneticisini veya .NET CLI'yi kullanın.
+**Aspose.Cells for .NET nedir?**  
+Geliştiricilerin Excel dosyalarını programlı bir şekilde oluşturmalarına, değiştirmelerine ve dönüştürmelerine olanak tanıyan bir kütüphane.
 
-3. **Programlama bilgim olmasa bile Excel'de butonları kullanabilir miyim?**
-   Aspose.Cells biraz kodlama gerektirse de, temel C# kavramlarını öğrenmeye istekli olan herkesin kullanabileceği güçlü bir otomasyon sağlıyor.
+**Aspose.Cells for .NET'i nasıl kurarım?**  
+Bu eğitimde gösterildiği gibi NuGet Paket Yöneticisini veya .NET CLI'yi kullanın.
 
-4. **Düğme denetimleri eklerken karşılaşılan yaygın sorunlar nelerdir?**
-   Dosyaları kaydetme yolunun doğru olduğundan ve yazı tiplerinin veya kaynakların sisteminizde mevcut olduğundan emin olun.
+**Programlama bilgim olmasa bile Excel'de butonları kullanabilir miyim?**  
+Aspose.Cells biraz kodlama gerektirse de, temel C# kavramlarını öğrenmeye istekli olan herkesin kullanabileceği güçlü bir otomasyon sağlıyor.
 
-5. **Aspose.Cells hakkında daha fazla kaynağı nerede bulabilirim?**
-   Ziyaret edin [Aspose belgeleri](https://reference.aspose.com/cells/net/) Ayrıntılı kılavuzlar ve API referansları için.
+**Düğme denetimleri eklerken karşılaşılan yaygın sorunlar nelerdir?**  
+Dosyaları kaydetme yolunun doğru olduğundan ve yazı tiplerinin veya kaynakların sisteminizde mevcut olduğundan emin olun.
+
+**Aspose.Cells hakkında daha fazla kaynağı nerede bulabilirim?**  
+Ziyaret edin [Aspose belgeleri](https://reference.aspose.com/cells/net/) Ayrıntılı kılavuzlar ve API referansları için.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/cells/net/)

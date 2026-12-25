@@ -189,20 +189,20 @@ Siap untuk memulai? Jelajahi sumber daya kami dan mulailah menerapkan solusi ini
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells .NET-hez?**
-   - Pustaka yang memungkinkan Anda bekerja dengan berkas Excel di aplikasi .NET Anda, menawarkan berbagai fungsi termasuk pencarian sel.
+**Mi az Aspose.Cells .NET-hez?**  
+Pustaka yang memungkinkan Anda bekerja dengan berkas Excel di aplikasi .NET Anda, menawarkan berbagai fungsi termasuk pencarian sel.
 
-2. **Hogyan telepíthetem az Aspose.Cells-t a projektembe?**
-   - Gunakan .NET CLI atau Manajer Paket seperti yang ditunjukkan di atas untuk menambahkannya ke dependensi proyek Anda.
+**Hogyan telepíthetem az Aspose.Cells-t a projektembe?**  
+Gunakan .NET CLI atau Manajer Paket seperti yang ditunjukkan di atas untuk menambahkannya ke dependensi proyek Anda.
 
-3. **Ingyenesen használhatom az Aspose.Cells-t?**
-   - Ya, Anda dapat memulai dengan uji coba gratis, tetapi Anda memerlukan lisensi untuk fungsionalitas dan dukungan penuh.
+**Ingyenesen használhatom az Aspose.Cells-t?**  
+Ya, Anda dapat memulai dengan uji coba gratis, tetapi Anda memerlukan lisensi untuk fungsionalitas dan dukungan penuh.
 
-4. **Apa saja masalah umum saat menggunakan FindOptions?**
-   - Pastikan bahwa `LookInType` és `LookAtType` pengaturan disesuaikan dengan kriteria pencarian Anda untuk menghindari hasil yang tidak diharapkan.
+**Apa saja masalah umum saat menggunakan FindOptions?**  
+Pastikan bahwa `LookInType` és `LookAtType` pengaturan disesuaikan dengan kriteria pencarian Anda untuk menghindari hasil yang tidak diharapkan.
 
-5. **Bagaimana cara mengoptimalkan kinerja saat mencari berkas Excel berukuran besar?**
-   - Fokus pada pencarian yang ditargetkan, kelola memori dengan bijak, dan gunakan praktik pengkodean yang efisien.
+**Bagaimana cara mengoptimalkan kinerja saat mencari berkas Excel berukuran besar?**  
+Fokus pada pencarian yang ditargetkan, kelola memori dengan bijak, dan gunakan praktik pengkodean yang efisien.
 
 ## Erőforrás
 

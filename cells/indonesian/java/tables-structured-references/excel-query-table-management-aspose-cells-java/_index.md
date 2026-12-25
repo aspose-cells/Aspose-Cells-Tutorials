@@ -169,20 +169,20 @@ Anda kini telah mempelajari cara membaca, memodifikasi, dan menulis Tabel Kueri 
 
 ## GYIK szekció
 
-1. **Apa itu Aspose.Cells untuk Java?**
-   - Pustaka yang memungkinkan Anda bekerja dengan file Excel di Java, memungkinkan pembuatan, modifikasi, dan konversi tanpa perlu menginstal Microsoft Office.
+**Apa itu Aspose.Cells untuk Java?**  
+Pustaka yang memungkinkan Anda bekerja dengan file Excel di Java, memungkinkan pembuatan, modifikasi, dan konversi tanpa perlu menginstal Microsoft Office.
 
-2. **Bagaimana cara menginstal Aspose.Cells untuk Java menggunakan Maven?**
-   - Tambahkan ketergantungan ke `pom.xml` seperti yang ditunjukkan pada bagian pengaturan di atas.
+**Bagaimana cara menginstal Aspose.Cells untuk Java menggunakan Maven?**  
+Tambahkan ketergantungan ke `pom.xml` seperti yang ditunjukkan pada bagian pengaturan di atas.
 
-3. **Bisakah saya mengubah beberapa tabel kueri sekaligus?**
-   - Ya, Anda dapat mengulangi semua Tabel Kueri dalam lembar kerja dan menerapkan perubahan secara terprogram.
+**Bisakah saya mengubah beberapa tabel kueri sekaligus?**  
+Ya, Anda dapat mengulangi semua Tabel Kueri dalam lembar kerja dan menerapkan perubahan secara terprogram.
 
-4. **Apa saja masalah umum saat menggunakan Aspose.Cells?**
-   - Masalah umum meliputi kesalahan jalur berkas atau masalah lisensi. Pastikan jalur sudah benar dan lisensi telah ditetapkan dengan benar.
+**Apa saja masalah umum saat menggunakan Aspose.Cells?**  
+Masalah umum meliputi kesalahan jalur berkas atau masalah lisensi. Pastikan jalur sudah benar dan lisensi telah ditetapkan dengan benar.
 
-5. **Hogyan kaphatok támogatást az Aspose.Cells-hez?**
-   - Látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9) untuk mengajukan pertanyaan atau mencari diskusi yang ada.
+**Hogyan kaphatok támogatást az Aspose.Cells-hez?**  
+Látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9) untuk mengajukan pertanyaan atau mencari diskusi yang ada.
 
 ## Erőforrás
 - **Dokumentáció:** Jelajahi panduan terperinci di [Aspose Cells dokumentáció](https://reference.aspose.com/cells/java/)

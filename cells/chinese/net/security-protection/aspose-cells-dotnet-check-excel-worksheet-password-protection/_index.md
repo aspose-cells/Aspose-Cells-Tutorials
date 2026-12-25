@@ -131,20 +131,20 @@ Aspose.Cells for .NET 提供丰富的功能。以下是一些实际用例：
 
 ## 常见问题解答部分
 
-1. **Aspose.Cells for .NET 用于什么？** 
-   Aspose.Cells for .NET 是一个专为 Excel 文件操作而设计的库，包括以编程方式读取、写入和修改电子表格。
+**Aspose.Cells for .NET 用于什么？**  
+Aspose.Cells for .NET 是一个专为 Excel 文件操作而设计的库，包括以编程方式读取、写入和修改电子表格。
 
-2. **如何检查整个工作簿是否受密码保护？**
-   您可以使用 `Workbook.Settings.Password` 验证工作簿本身是否设置了密码。
+**如何检查整个工作簿是否受密码保护？**  
+您可以使用 `Workbook.Settings.Password` 验证工作簿本身是否设置了密码。
 
-3. **Aspose.Cells 能有效处理大型 Excel 文件吗？**
-   是的，它支持使用优化的性能技术处理大文件。
+**Aspose.Cells 能有效处理大型 Excel 文件吗？**  
+是的，它支持使用优化的性能技术处理大文件。
 
-4. **是否支持不同的 .NET 版本？**
-   Aspose.Cells 与多个 .NET 框架兼容，包括 .NET Core 和 .NET Framework。
+**是否支持不同的 .NET 版本？**  
+Aspose.Cells 与多个 .NET 框架兼容，包括 .NET Core 和 .NET Framework。
 
-5. **在哪里可以找到更多使用 Aspose.Cells 的示例？**
-   访问 [Aspose 文档](https://reference.aspose.com/cells/net/) 探索进一步的用例和特性。
+**在哪里可以找到更多使用 Aspose.Cells 的示例？**  
+访问 [Aspose 文档](https://reference.aspose.com/cells/net/) 探索进一步的用例和特性。
 
 ## 资源
 - **文档**： [Aspose.Cells for .NET文档](https://reference.aspose.com/cells/net/)

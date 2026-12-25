@@ -171,16 +171,20 @@ Prêt à approfondir vos compétences ? Plongez dans le [Documentation d'Aspose
 
 ## Section FAQ
 
-1. **Comment configurer une version d'essai d'Aspose.Cells Java ?**
-   - Télécharger depuis [Page d'essai gratuite d'Aspose](https://releases.aspose.com/cells/java/).
-2. **Puis-je enregistrer des pages spécifiques au format PDF à l'aide d'Aspose.Cells pour Java ?**
-   - Oui, en mettant en œuvre la `IPageSavingCallback` interface.
-3. **Quels sont les problèmes courants lors de l’enregistrement de classeurs au format PDF ?**
-   - Les erreurs de chemin de fichier et les restrictions de licence sont des coupables fréquents.
-4. **Comment gérer des fichiers Excel volumineux avec Aspose.Cells ?**
-   - Optimisez l’utilisation de la mémoire et configurez les paramètres JVM en conséquence.
-5. **Où puis-je obtenir de l'aide pour Aspose.Cells Java ?**
-   - Visitez le [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9) pour obtenir de l'aide.
+**Comment configurer une version d'essai d'Aspose.Cells Java ?**  
+Télécharger depuis [Page d'essai gratuite d'Aspose](https://releases.aspose.com/cells/java/).
+
+**Puis-je enregistrer des pages spécifiques au format PDF à l'aide d'Aspose.Cells pour Java ?**  
+Oui, en mettant en œuvre la `IPageSavingCallback` interface.
+
+**Quels sont les problèmes courants lors de l’enregistrement de classeurs au format PDF ?**  
+Les erreurs de chemin de fichier et les restrictions de licence sont des coupables fréquents.
+
+**Comment gérer des fichiers Excel volumineux avec Aspose.Cells ?**  
+Optimisez l’utilisation de la mémoire et configurez les paramètres JVM en conséquence.
+
+**Où puis-je obtenir de l'aide pour Aspose.Cells Java ?**  
+Visitez le [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9) pour obtenir de l'aide.
 
 ## Ressources
 - **Documentation:** Guide complet à [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/java)

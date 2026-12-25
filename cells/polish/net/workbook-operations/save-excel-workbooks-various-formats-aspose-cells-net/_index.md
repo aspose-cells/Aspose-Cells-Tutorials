@@ -158,16 +158,22 @@ Ten samouczek pokazał Ci, jak wykorzystać Aspose.Cells dla .NET do zapisywania
 - Poznaj inne operacje na plikach dostępne w Aspose.Cells dla .NET.
 **Wezwanie do działania:** Spróbuj wdrożyć te rozwiązania w swoim kolejnym projekcie, aby usprawnić procesy obsługi danych!
 ## Sekcja FAQ
-1. **W jakich formatach mogę zapisać skoroszyty programu Excel, używając Aspose.Cells?**
-   - Formaty XLS, XLSX, XLSB, ODS, PDF, HTML oraz SpreadsheetML.
-2. **Czy korzystanie z Aspose.Cells dla .NET wiąże się z jakimiś kosztami?**
-   - Tak, choć oferuje bezpłatną wersję próbną, może być konieczne zakupienie licencji w celu dłuższego użytkowania.
-3. **Czy mogę zapisać skoroszyty ze złożonymi formułami w tych formatach?**
-   - Większość formatów zachowuje formuły, jednak niektóre, np. PDF, nie obsługują elementów interaktywnych.
-4. **Jak mogę wydajnie zarządzać dużymi plikami Excela?**
-   - Zoptymalizuj swój kod, korzystając z funkcji Aspose.Cells zaprojektowanych w celu zwiększenia wydajności.
-5. **Co mam zrobić, jeśli zapisany plik nie wyświetla się prawidłowo w innym formacie?**
-   - Sprawdź, czy wszystkie dane są zgodne z formatem docelowym i w razie potrzeby dostosuj ustawienia.
+
+**W jakich formatach mogę zapisać skoroszyty programu Excel, używając Aspose.Cells?**  
+Formaty XLS, XLSX, XLSB, ODS, PDF, HTML oraz SpreadsheetML.
+
+**Czy korzystanie z Aspose.Cells dla .NET wiąże się z jakimiś kosztami?**  
+Tak, choć oferuje bezpłatną wersję próbną, może być konieczne zakupienie licencji w celu dłuższego użytkowania.
+
+**Czy mogę zapisać skoroszyty ze złożonymi formułami w tych formatach?**  
+Większość formatów zachowuje formuły, jednak niektóre, np. PDF, nie obsługują elementów interaktywnych.
+
+**Jak mogę wydajnie zarządzać dużymi plikami Excela?**  
+Zoptymalizuj swój kod, korzystając z funkcji Aspose.Cells zaprojektowanych w celu zwiększenia wydajności.
+
+**Co mam zrobić, jeśli zapisany plik nie wyświetla się prawidłowo w innym formacie?**  
+Sprawdź, czy wszystkie dane są zgodne z formatem docelowym i w razie potrzeby dostosuj ustawienia.
+
 ## Zasoby
 - **Dokumentacja:** [Dokumentacja Aspose.Cells .NET](https://reference.aspose.com/cells/net/)
 - **Pobierać:** [Wydania Aspose.Cells](https://releases.aspose.com/cells/net/)

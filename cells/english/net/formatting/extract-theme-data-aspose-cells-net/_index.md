@@ -148,16 +148,21 @@ By now, you should have a good understanding of how to extract theme data from E
 Try implementing these techniques in a small project to solidify your understanding. Experiment with different Excel files to explore the full range of styling options available through Aspose.Cells for .NET.
 
 ## FAQ Section
-1. **Can I extract theme data from multiple workbooks at once?**
-   - Yes, you can iterate over a collection of workbook objects and apply similar extraction logic.
-2. **What if my file doesn't have any theme applied?**
-   - The code will indicate the absence of theme information by outputting default messages like "Theme has no Foreground Color defined."
-3. **Is Aspose.Cells for .NET compatible with all versions of Excel files?**
-   - Yes, it supports a wide range of Excel formats including XLSX and XLSB.
-4. **How do I handle errors during theme extraction?**
-   - Implement try-catch blocks around your code to gracefully manage exceptions.
-5. **Where can I find more information on Aspose.Cells for .NET?**
-   - Check the official documentation: [Aspose.Cells Documentation](https://reference.aspose.com/cells/net/).
+
+**Can I extract theme data from multiple workbooks at once?**  
+Yes, you can iterate over a collection of workbook objects and apply similar extraction logic.
+
+**What if my file doesn't have any theme applied?**  
+The code will indicate the absence of theme information by outputting default messages like "Theme has no Foreground Color defined."
+
+**Is Aspose.Cells for .NET compatible with all versions of Excel files?**  
+Yes, it supports a wide range of Excel formats including XLSX and XLSB.
+
+**How do I handle errors during theme extraction?**  
+Implement try-catch blocks around your code to gracefully manage exceptions.
+
+**Where can I find more information on Aspose.Cells for .NET?**  
+Check the official documentation: [Aspose.Cells Documentation](https://reference.aspose.com/cells/net/).
 
 ## Resources
 - **Documentation:** [Aspose.Cells Documentation](https://reference.aspose.com/cells/net/)

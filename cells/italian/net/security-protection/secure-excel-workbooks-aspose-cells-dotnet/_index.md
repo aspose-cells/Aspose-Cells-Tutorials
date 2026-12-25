@@ -126,16 +126,22 @@ Per migliorare ulteriormente la tua competenza:
 - Sperimenta altri linguaggi di programmazione supportati da Aspose.Cells.
 - Unisciti alla comunità su [Forum di Aspose](https://forum.aspose.com/c/cells/9) per condividere idee e ottenere supporto.
 ## Sezione FAQ
-1. **Come gestire gli errori di protezione della cartella di lavoro?**
-   - Assicurarsi che la password sia corretta e corrisponda a quella utilizzata durante la protezione.
-2. **Aspose.Cells può proteggere le cartelle di lavoro non condivise?**
-   - Sì, usa `Protect` metodo per singoli fogli o intere cartelle di lavoro.
-3. **Quali sono alcuni problemi di prestazioni comuni con file Excel di grandi dimensioni?**
-   - I file di grandi dimensioni possono rallentare l'elaborazione; valutare la possibilità di suddividere i dati in più fogli o file.
-4. **Come posso impostare proprietà personalizzate in una cartella di lavoro?**
-   - Utilizzare il `Workbook.Properties` raccolta per aggiungere o modificare metadati.
-5. **Aspose.Cells è compatibile con tutte le versioni di .NET?**
-   - Sì, supporta vari framework .NET; controlla la compatibilità su [Sito web di Aspose](https://reference.aspose.com/cells/net/).
+
+**Come gestire gli errori di protezione della cartella di lavoro?**  
+Assicurarsi che la password sia corretta e corrisponda a quella utilizzata durante la protezione.
+
+**Aspose.Cells può proteggere le cartelle di lavoro non condivise?**  
+Sì, usa `Protect` metodo per singoli fogli o intere cartelle di lavoro.
+
+**Quali sono alcuni problemi di prestazioni comuni con file Excel di grandi dimensioni?**  
+I file di grandi dimensioni possono rallentare l'elaborazione; valutare la possibilità di suddividere i dati in più fogli o file.
+
+**Come posso impostare proprietà personalizzate in una cartella di lavoro?**  
+Utilizzare il `Workbook.Properties` raccolta per aggiungere o modificare metadati.
+
+**Aspose.Cells è compatibile con tutte le versioni di .NET?**  
+Sì, supporta vari framework .NET; controlla la compatibilità su [Sito web di Aspose](https://reference.aspose.com/cells/net/).
+
 ## Risorse
 - **Documentazione:** Esplora guide dettagliate e riferimenti API su [Documentazione di Aspose](https://reference.aspose.com/cells/net/).
 - **Scaricamento:** Accedi alle ultime versioni di Aspose.Cells per .NET [Qui](https://releases.aspose.com/cells/net/).

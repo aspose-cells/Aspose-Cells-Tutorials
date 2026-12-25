@@ -147,20 +147,21 @@ I den här handledningen har du lärt dig hur du effektivt skapar och namnger ce
 Redo att ta nästa steg? Försök att implementera dessa lösningar i dina projekt idag!
 
 ## FAQ-sektion
-1. **Vad används Aspose.Cells för .NET till?**
-   - Aspose.Cells för .NET är ett kraftfullt bibliotek som låter dig skapa, manipulera och hantera Excel-filer programmatiskt i .NET-applikationer.
 
-2. **Kan jag använda Aspose.Cells gratis?**
-   - Ja, det finns en gratis provperiod som låter dig testa funktionerna utan begränsningar under en begränsad period.
+**Vad används Aspose.Cells för .NET till?**  
+Aspose.Cells för .NET är ett kraftfullt bibliotek som låter dig skapa, manipulera och hantera Excel-filer programmatiskt i .NET-applikationer.
 
-3. **Hur namnger jag ett cellområde i en Excel-fil med hjälp av C#?**
-   - Använd `CreateRange` metod för att definiera ditt cellområde och ge det ett namn med `Name` egendom.
+**Kan jag använda Aspose.Cells gratis?**  
+Ja, det finns en gratis provperiod som låter dig testa funktionerna utan begränsningar under en begränsad period.
 
-4. **Finns det support tillgänglig om jag stöter på problem med Aspose.Cells?**
-   - Ja, du kan få tillgång till communityforum och officiell support för alla frågor eller felsökningsbehov.
+**Hur namnger jag ett cellområde i en Excel-fil med hjälp av C#?**  
+Använd `CreateRange` metod för att definiera ditt cellområde och ge det ett namn med `Name` egendom.
 
-5. **Hur integreras Aspose.Cells med andra system?**
-   - Aspose.Cells kan integreras i .NET-applikationer, vilket möjliggör sömlöst datautbyte mellan Excel-filer och dina programvarulösningar.
+**Finns det support tillgänglig om jag stöter på problem med Aspose.Cells?**  
+Ja, du kan få tillgång till communityforum och officiell support för alla frågor eller felsökningsbehov.
+
+**Hur integreras Aspose.Cells med andra system?**  
+Aspose.Cells kan integreras i .NET-applikationer, vilket möjliggör sömlöst datautbyte mellan Excel-filer och dina programvarulösningar.
 
 ## Resurser
 - [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/)

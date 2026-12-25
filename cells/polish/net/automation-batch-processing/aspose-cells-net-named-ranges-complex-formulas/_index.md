@@ -140,20 +140,20 @@ Kolejne kroki obejmują eksplorację dalszych funkcji Aspose.Cells, takich jak t
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Cells dla .NET?**  
-   Biblioteka umożliwiająca programistom tworzenie, edytowanie i konwertowanie plików Excel programowo w aplikacjach .NET.
+**Czym jest Aspose.Cells dla .NET?**  
+Biblioteka umożliwiająca programistom tworzenie, edytowanie i konwertowanie plików Excel programowo w aplikacjach .NET.
 
-2. **Czy mogę używać Aspose.Cells z projektami ASP.NET?**  
-   Tak, integruje się bezproblemowo z aplikacjami internetowymi .NET.
+**Czy mogę używać Aspose.Cells z projektami ASP.NET?**  
+Tak, integruje się bezproblemowo z aplikacjami internetowymi .NET.
 
-3. **W jaki sposób nazwane zakresy usprawniają zarządzanie danymi?**  
-   Umożliwiają odwoływanie się do konkretnych komórek lub zakresów komórek według nazwy, dzięki czemu formuły są łatwiejsze do odczytania i zarządzania.
+**W jaki sposób nazwane zakresy usprawniają zarządzanie danymi?**  
+Umożliwiają odwoływanie się do konkretnych komórek lub zakresów komórek według nazwy, dzięki czemu formuły są łatwiejsze do odczytania i zarządzania.
 
-4. **Jakie są korzyści ze stosowania złożonych formuł w skoroszytach programu Excel?**  
-   Złożone formuły umożliwiają wykonywanie zaawansowanych obliczeń i automatyzację arkuszy kalkulacyjnych, redukując błędy popełniane ręcznie i zwiększając wydajność.
+**Jakie są korzyści ze stosowania złożonych formuł w skoroszytach programu Excel?**  
+Złożone formuły umożliwiają wykonywanie zaawansowanych obliczeń i automatyzację arkuszy kalkulacyjnych, redukując błędy popełniane ręcznie i zwiększając wydajność.
 
-5. **Gdzie mogę znaleźć więcej informacji na temat Aspose.Cells dla .NET?**  
-   Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/cells/net/) aby uzyskać szczegółowe przewodniki i zasoby.
+**Gdzie mogę znaleźć więcej informacji na temat Aspose.Cells dla .NET?**  
+Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/cells/net/) aby uzyskać szczegółowe przewodniki i zasoby.
 
 ## Zasoby
 

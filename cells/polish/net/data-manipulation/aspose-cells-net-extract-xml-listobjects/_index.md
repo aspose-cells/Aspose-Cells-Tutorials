@@ -130,16 +130,21 @@ Opanowałeś już wyodrębnianie ścieżek XML z obiektów Excel ListObjects prz
 Gotowy, aby wykorzystać swoje nowe umiejętności w działaniu? Spróbuj wdrożyć to rozwiązanie w swoim kolejnym projekcie!
 
 ## Sekcja FAQ
-1. **Czym jest ListObject w Aspose.Cells?**
-   - Obiekt ListObject reprezentuje tabelę lub zakres komórek programu Excel, który działa jak zbiór uporządkowanych danych.
-2. **Czy mogę wyodrębnić ścieżki XML z wielu obiektów ListObject jednocześnie?**
-   - Tak, przejrzyj wszystkie obiekty ListObject w arkuszu i zastosuj tę samą logikę.
-3. **Czy korzystanie z Aspose.Cells jest bezpłatne?**
-   - Dostępna jest wersja próbna do celów testowych. Pełny dostęp do funkcji wymaga zakupu licencji.
-4. **Jak wydajnie obsługiwać duże pliki Excela zawierające wiele obiektów ListObject?**
-   - Załaduj tylko niezbędne arkusze kalkulacyjne i użyj konkretnych indeksów zamiast iterować po wszystkich obiektach.
-5. **Gdzie mogę znaleźć więcej przykładów użycia Aspose.Cells?**
-   - Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/cells/net/) aby uzyskać kompleksowe przewodniki i przykłady kodu.
+
+**Czym jest ListObject w Aspose.Cells?**  
+Obiekt ListObject reprezentuje tabelę lub zakres komórek programu Excel, który działa jak zbiór uporządkowanych danych.
+
+**Czy mogę wyodrębnić ścieżki XML z wielu obiektów ListObject jednocześnie?**  
+Tak, przejrzyj wszystkie obiekty ListObject w arkuszu i zastosuj tę samą logikę.
+
+**Czy korzystanie z Aspose.Cells jest bezpłatne?**  
+Dostępna jest wersja próbna do celów testowych. Pełny dostęp do funkcji wymaga zakupu licencji.
+
+**Jak wydajnie obsługiwać duże pliki Excela zawierające wiele obiektów ListObject?**  
+Załaduj tylko niezbędne arkusze kalkulacyjne i użyj konkretnych indeksów zamiast iterować po wszystkich obiektach.
+
+**Gdzie mogę znaleźć więcej przykładów użycia Aspose.Cells?**  
+Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/cells/net/) aby uzyskać kompleksowe przewodniki i przykłady kodu.
 
 ## Zasoby
 - **Dokumentacja**: [Aspose Cells .NET API Referencyjny](https://reference.aspose.com/cells/net/)

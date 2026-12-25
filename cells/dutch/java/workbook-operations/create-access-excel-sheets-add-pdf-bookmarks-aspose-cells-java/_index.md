@@ -172,16 +172,21 @@ Houd bij het werken met Aspose.Cells rekening met het volgende:
 Deze tutorial laat zien hoe je Aspose.Cells voor Java kunt gebruiken om Excel-bestanden te laden, werkbladen te openen, PDF-bladwijzers te maken en je werkmap op te slaan als een navigeerbare PDF. Deze stappen maken efficiënt gegevensbeheer mogelijk en verbeteren de gebruikersinteractie met complexe spreadsheets. Ontdek meer functies van Aspose.Cells door verder te experimenteren.
 
 ## FAQ-sectie
-1. **Hoe ga ik om met grote Excel-bestanden?**
-   - Verdeel bewerkingen in kleinere taken en maak gebruik van efficiënte geheugentechnieken.
-2. **Kan ik het uiterlijk van bladwijzers in PDF's aanpassen?**
-   - Pas het uiterlijk aan via de opties die beschikbaar zijn in `PdfSaveOptions`.
-3. **Is Aspose.Cells Java compatibel met alle versies van Excel?**
-   - Ja, het ondersteunt verschillende versies, inclusief oudere formaten zoals `.xls` en nieuwere zoals `.xlsx`.
-4. **Wat moet ik doen als er fouten optreden tijdens de PDF-conversie?**
-   - Controleer op uitzonderingen die door methoden worden gegenereerd en zorg dat uw bibliotheekversie up-to-date is.
-5. **Hoe krijg ik toegang tot Aspose.Cells-ondersteuning?**
-   - Bezoek [Aspose's Support Forum](https://forum.aspose.com/c/cells/9) voor hulp bij problemen of vragen.
+
+**Hoe ga ik om met grote Excel-bestanden?**  
+Verdeel bewerkingen in kleinere taken en maak gebruik van efficiënte geheugentechnieken.
+
+**Kan ik het uiterlijk van bladwijzers in PDF's aanpassen?**  
+Pas het uiterlijk aan via de opties die beschikbaar zijn in `PdfSaveOptions`.
+
+**Is Aspose.Cells Java compatibel met alle versies van Excel?**  
+Ja, het ondersteunt verschillende versies, inclusief oudere formaten zoals `.xls` en nieuwere zoals `.xlsx`.
+
+**Wat moet ik doen als er fouten optreden tijdens de PDF-conversie?**  
+Controleer op uitzonderingen die door methoden worden gegenereerd en zorg dat uw bibliotheekversie up-to-date is.
+
+**Hoe krijg ik toegang tot Aspose.Cells-ondersteuning?**  
+Bezoek [Aspose's Support Forum](https://forum.aspose.com/c/cells/9) voor hulp bij problemen of vragen.
 
 ## Bronnen
 - Documentatie: [Aspose.Cells Java-referentie](https://reference.aspose.com/cells/java/)

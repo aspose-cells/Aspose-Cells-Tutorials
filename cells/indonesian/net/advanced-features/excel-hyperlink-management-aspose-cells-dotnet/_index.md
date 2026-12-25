@@ -131,20 +131,20 @@ Siap untuk menyelami lebih dalam? Cobalah menerapkan solusi ini dalam proyek And
 
 ## GYIK szekció
 
-1. **Bagaimana cara menangani file Excel besar dengan hyperlink secara efisien?**
-   - Gunakan metode Aspose yang hemat memori dan proses data dalam kelompok yang lebih kecil.
+**Bagaimana cara menangani file Excel besar dengan hyperlink secara efisien?**  
+Gunakan metode Aspose yang hemat memori dan proses data dalam kelompok yang lebih kecil.
 
-2. **Bisakah saya mengubah beberapa hyperlink sekaligus?**
-   - Igen, ismételje meg a `Hyperlink[]` array untuk menerapkan perubahan di seluruh rentang.
+**Bisakah saya mengubah beberapa hyperlink sekaligus?**  
+Igen, ismételje meg a `Hyperlink[]` array untuk menerapkan perubahan di seluruh rentang.
 
-3. **Bagaimana jika rentang hyperlink saya dinamis?**
-   - Gunakan metode lembar kerja untuk menentukan rentang secara dinamis berdasarkan kriteria Anda.
+**Bagaimana jika rentang hyperlink saya dinamis?**  
+Gunakan metode lembar kerja untuk menentukan rentang secara dinamis berdasarkan kriteria Anda.
 
-4. **Apakah ada dukungan untuk format lembar kerja lainnya?**
-   - Aspose.Cells mendukung berbagai format termasuk CSV, PDF, dan banyak lagi.
+**Apakah ada dukungan untuk format lembar kerja lainnya?**  
+Aspose.Cells mendukung berbagai format termasuk CSV, PDF, dan banyak lagi.
 
-5. **Bagaimana cara memecahkan masalah umum dengan hyperlink di Aspose.Cells?**
-   - Periksa dokumentasi dan forum resmi untuk panduan tentang pesan kesalahan atau perilaku yang tidak diharapkan.
+**Bagaimana cara memecahkan masalah umum dengan hyperlink di Aspose.Cells?**  
+Periksa dokumentasi dan forum resmi untuk panduan tentang pesan kesalahan atau perilaku yang tidak diharapkan.
 
 ## Erőforrás
 

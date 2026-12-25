@@ -180,16 +180,21 @@ This tutorial covered key aspects of managing Excel workbooks and configuring PD
 For further exploration, consider diving into more advanced features like chart manipulation or custom styles in Aspose.Cells. Ready to take the next step? Implement these techniques in your projects today!
 
 ## FAQ Section
-1. **How do I set up Aspose.Cells for Java with Gradle?**
-   - Include `implementation 'com.aspose:aspose-cells:25.3'` in your `build.gradle`.
-2. **Can I use Aspose.Cells without a license?**
-   - Yes, but the output will have evaluation limitations. Obtain a temporary or full license for unrestricted functionality.
-3. **How do I handle large Excel files efficiently?**
-   - Process data in smaller chunks and leverage Java's garbage collection to manage memory usage effectively.
-4. **What are the best practices for managing worksheets?**
-   - Use meaningful names and organize your sheets logically to enhance readability and accessibility.
-5. **Is it possible to export only specific pages as PDFs?**
-   - Yes, configure `PdfSaveOptions` to specify page ranges or bookmarks that direct to particular sections of your workbook.
+
+**How do I set up Aspose.Cells for Java with Gradle?**  
+Include `implementation 'com.aspose:aspose-cells:25.3'` in your `build.gradle`.
+
+**Can I use Aspose.Cells without a license?**  
+Yes, but the output will have evaluation limitations. Obtain a temporary or full license for unrestricted functionality.
+
+**How do I handle large Excel files efficiently?**  
+Process data in smaller chunks and leverage Java's garbage collection to manage memory usage effectively.
+
+**What are the best practices for managing worksheets?**  
+Use meaningful names and organize your sheets logically to enhance readability and accessibility.
+
+**Is it possible to export only specific pages as PDFs?**  
+Yes, configure `PdfSaveOptions` to specify page ranges or bookmarks that direct to particular sections of your workbook.
 
 ## Resources
 - [Aspose.Cells Documentation](https://reference.aspose.com/cells/java/)

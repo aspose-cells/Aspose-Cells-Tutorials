@@ -126,16 +126,21 @@ Vid det här laget borde du vara van vid att anpassa diagramförklaringar med As
 **Nästa steg**Försök att implementera den här lösningen i ditt nästa projekt eller utforska mer avancerade anpassningsalternativ som finns i Aspose.Cells.
 
 ## FAQ-sektion
-1. **Hur ansöker jag om en tillfällig licens?**
-   - Besök [Aspose tillfällig licens](https://purchase.aspose.com/temporary-license/) sidan och följ instruktionerna för att tillämpa den i din kod.
-2. **Kan jag använda den här funktionen med Excel-filer från olika versioner?**
-   - Ja, Aspose.Cells stöder olika Excel-format, inklusive XLSX, XLS, etc.
-3. **Vad ska jag göra om mitt diagramindex är felaktigt?**
-   - Dubbelkolla arbetsboken för att säkerställa att du får åtkomst till rätt diagram via dess index.
-4. **Hur kan jag optimera prestanda för stora datamängder?**
-   - Överväg att använda Aspose.Cells strömningsalternativ och ladda endast nödvändiga delar av din data.
-5. **Var kan jag hitta mer dokumentation om Aspose.Cells?**
-   - Besök [Aspose-dokumentation](https://reference.aspose.com/cells/java/) för omfattande guider och API-referenser.
+
+**Hur ansöker jag om en tillfällig licens?**  
+Besök [Aspose tillfällig licens](https://purchase.aspose.com/temporary-license/) sidan och följ instruktionerna för att tillämpa den i din kod.
+
+**Kan jag använda den här funktionen med Excel-filer från olika versioner?**  
+Ja, Aspose.Cells stöder olika Excel-format, inklusive XLSX, XLS, etc.
+
+**Vad ska jag göra om mitt diagramindex är felaktigt?**  
+Dubbelkolla arbetsboken för att säkerställa att du får åtkomst till rätt diagram via dess index.
+
+**Hur kan jag optimera prestanda för stora datamängder?**  
+Överväg att använda Aspose.Cells strömningsalternativ och ladda endast nödvändiga delar av din data.
+
+**Var kan jag hitta mer dokumentation om Aspose.Cells?**  
+Besök [Aspose-dokumentation](https://reference.aspose.com/cells/java/) för omfattande guider och API-referenser.
 
 ## Resurser
 - **Dokumentation**Utforska alla funktioner på [Aspose Cells Java-referens](https://reference.aspose.com/cells/java/).

@@ -110,16 +110,21 @@ Az útmutató követésével megtanultad, hogyan konvertálhatsz Excel munkalapo
 További felfedezésért tekintse meg a [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/).
 
 ## GYIK szekció
-1. **Hogyan kezeljem a nagy Excel fájlokat?**
-   - Optimalizálja a memóriát a darabokban történő feldolgozással és az objektumok gyors eltávolításával.
-2. **Konvertálhatok TIFF-en kívül más formátumba is?**
-   - Igen, az Aspose.Cells több képtípust is támogat. `ImageType` ennek megfelelően.
-3. **Milyen gyakori problémák merülnek fel a képek konvertálásakor?**
-   - Győződjön meg arról, hogy minden munkalap megfelelően be van töltve; ellenőrizze a fájlelérési utakat és az engedélyeket.
-4. **Hogyan javíthatom a konverziós sebességet?**
-   - Csökkentse a képfelbontást, ha a magas minőség nem kritikus fontosságú, ami csökkenti a feldolgozási időt.
-5. **Hol kaphatok támogatást az Aspose.Cells-hez?**
-   - Látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9) közösségi és szakmai segítségért.
+
+**Hogyan kezeljem a nagy Excel fájlokat?**  
+Optimalizálja a memóriát a darabokban történő feldolgozással és az objektumok gyors eltávolításával.
+
+**Konvertálhatok TIFF-en kívül más formátumba is?**  
+Igen, az Aspose.Cells több képtípust is támogat. `ImageType` ennek megfelelően.
+
+**Milyen gyakori problémák merülnek fel a képek konvertálásakor?**  
+Győződjön meg arról, hogy minden munkalap megfelelően be van töltve; ellenőrizze a fájlelérési utakat és az engedélyeket.
+
+**Hogyan javíthatom a konverziós sebességet?**  
+Csökkentse a képfelbontást, ha a magas minőség nem kritikus fontosságú, ami csökkenti a feldolgozási időt.
+
+**Hol kaphatok támogatást az Aspose.Cells-hez?**  
+Látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9) közösségi és szakmai segítségért.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

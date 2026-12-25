@@ -172,20 +172,20 @@ Trong hướng dẫn này, bạn đã học cách sử dụng Aspose.Cells cho .
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi có thể sử dụng định dạng HTML cho toàn bộ hàng hoặc cột không?**
-   - Trong khi từng ô riêng lẻ hỗ trợ HTML, bạn có thể áp dụng kiểu cho nhiều ô bằng cách sử dụng các phạm vi ô.
+**Tôi có thể sử dụng định dạng HTML cho toàn bộ hàng hoặc cột không?**  
+Trong khi từng ô riêng lẻ hỗ trợ HTML, bạn có thể áp dụng kiểu cho nhiều ô bằng cách sử dụng các phạm vi ô.
 
-2. **Aspose.Cells hỗ trợ những loại thẻ HTML nào?**
-   - Hỗ trợ kiểu văn bản cơ bản và các thuộc tính phông chữ như in đậm, in nghiêng, gạch chân, màu sắc và họ phông chữ.
+**Aspose.Cells hỗ trợ những loại thẻ HTML nào?**  
+Hỗ trợ kiểu văn bản cơ bản và các thuộc tính phông chữ như in đậm, in nghiêng, gạch chân, màu sắc và họ phông chữ.
 
-3. **Có thể nhập các ô có định dạng phong phú trong Excel không?**
-   - Có, bạn có thể hợp nhất các ô bằng cách sử dụng `Merge` phương pháp trên một phạm vi ô trước khi áp dụng kiểu HTML.
+**Có thể nhập các ô có định dạng phong phú trong Excel không?**  
+Có, bạn có thể hợp nhất các ô bằng cách sử dụng `Merge` phương pháp trên một phạm vi ô trước khi áp dụng kiểu HTML.
 
-4. **Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả bằng Aspose.Cells?**
-   - Sử dụng các kỹ thuật xử lý dữ liệu hiệu quả và tận dụng các tính năng tối ưu hóa bộ nhớ của Aspose.Cells cho các sổ làm việc lớn.
+**Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả bằng Aspose.Cells?**  
+Sử dụng các kỹ thuật xử lý dữ liệu hiệu quả và tận dụng các tính năng tối ưu hóa bộ nhớ của Aspose.Cells cho các sổ làm việc lớn.
 
-5. **Tôi có thể áp dụng định dạng có điều kiện cùng với văn bản HTML trong ô không?**
-   - Định dạng có điều kiện có thể được áp dụng riêng biệt với kiểu HTML, cho phép bạn sử dụng cả hai một cách hiệu quả.
+**Tôi có thể áp dụng định dạng có điều kiện cùng với văn bản HTML trong ô không?**  
+Định dạng có điều kiện có thể được áp dụng riêng biệt với kiểu HTML, cho phép bạn sử dụng cả hai một cách hiệu quả.
 
 ## Tài nguyên
 

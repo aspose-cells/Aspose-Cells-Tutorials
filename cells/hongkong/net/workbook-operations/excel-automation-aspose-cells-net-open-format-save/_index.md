@@ -147,16 +147,21 @@ using Aspose.Cells;
 **後續步驟：** 嘗試實現自訂功能或將 Aspose.Cells 與您當前的應用程式整合以查看實際優勢。
 
 ## 常見問題部分
-1. **Q：什麼是 Aspose.Cells？**
-   答：Aspose.Cells 是一個功能強大的 .NET 函式庫，用於以程式設計方式管理 Excel 文件，提供廣泛的自動化和操作功能。
-2. **Q：我可以將 Aspose.Cells 與 .NET Core 一起使用嗎？**
-   答：是的，Aspose.Cells 同時支援 .NET Framework 和 .NET Core 應用程式。
-3. **Q：如何有效率地處理大型 Excel 檔案？**
-   答：使用FileStream分塊讀寫數據，減少記憶體開銷。
-4. **Q：複製條件格式時有哪些常見問題？**
-   答：確保來源範圍和目標範圍具有相容的單元格結構，以避免複製過程中出現錯誤。
-5. **Q：在哪裡可以找到有關 Aspose.Cells 的更多資源？**
-   答：參觀 [Aspose的官方文檔](https://reference.aspose.com/cells/net/) 以獲得詳細的指南和教程。
+
+**什麼是 Aspose.Cells？**  
+Aspose.Cells 是一個功能強大的 .NET 函式庫，用於以程式設計方式管理 Excel 文件，提供廣泛的自動化和操作功能。
+
+**我可以將 Aspose.Cells 與 .NET Core 一起使用嗎？**  
+是的，Aspose.Cells 同時支援 .NET Framework 和 .NET Core 應用程式。
+
+**如何有效率地處理大型 Excel 檔案？**  
+使用FileStream分塊讀寫數據，減少記憶體開銷。
+
+**複製條件格式時有哪些常見問題？**  
+確保來源範圍和目標範圍具有相容的單元格結構，以避免複製過程中出現錯誤。
+
+**在哪裡可以找到有關 Aspose.Cells 的更多資源？**  
+參觀 [Aspose的官方文檔](https://reference.aspose.com/cells/net/) 以獲得詳細的指南和教程。
 
 ## 資源
 - **文件:** 探索詳細的 API 參考 [Aspose 文檔](https://reference.aspose.com/cells/net/)

@@ -232,20 +232,20 @@ Siap untuk membawa keterampilan visualisasi data Anda ke tingkat berikutnya? Pel
 
 ## GYIK szekció
 
-1. **Untuk apa Aspose.Cells digunakan?**
-   - Ini adalah pustaka untuk mengelola berkas Excel secara terprogram, yang memungkinkan Anda membuat, memodifikasi, dan menganalisis lembar kerja.
+**Untuk apa Aspose.Cells digunakan?**  
+Ini adalah pustaka untuk mengelola berkas Excel secara terprogram, yang memungkinkan Anda membuat, memodifikasi, dan menganalisis lembar kerja.
 
-2. **Használhatom az Aspose.Cells-t licenc nélkül?**
-   - Ya, tetapi ada batasannya. Uji coba gratis atau lisensi sementara memungkinkan akses penuh ke berbagai fitur.
+**Használhatom az Aspose.Cells-t licenc nélkül?**  
+Ya, tetapi ada batasannya. Uji coba gratis atau lisensi sementara memungkinkan akses penuh ke berbagai fitur.
 
-3. **Bagaimana cara menyesuaikan tampilan diagram lingkaran saya lebih lanjut?**
-   - Gunakan properti tambahan seperti `pie.NSeries[0].Area.Formatting` untuk kontrol lebih besar atas estetika.
+**Bagaimana cara menyesuaikan tampilan diagram lingkaran saya lebih lanjut?**  
+Gunakan properti tambahan seperti `pie.NSeries[0].Area.Formatting` untuk kontrol lebih besar atas estetika.
 
-4. **Apa saja masalah umum saat membuat bagan di Aspose.Cells?**
-   - Pastikan rentang data ditentukan dengan benar dan Anda telah mengonfigurasi semua properti bagan yang diperlukan sebelum merender.
+**Apa saja masalah umum saat membuat bagan di Aspose.Cells?**  
+Pastikan rentang data ditentukan dengan benar dan Anda telah mengonfigurasi semua properti bagan yang diperlukan sebelum merender.
 
-5. **Bagaimana saya dapat mengintegrasikan Aspose.Cells dengan pustaka .NET lainnya?**
-   - Gunakan Aspose.Cells sebagai bagian dari solusi .NET yang lebih besar, manfaatkan kemampuannya bersama pustaka lain untuk aplikasi yang komprehensif.
+**Bagaimana saya dapat mengintegrasikan Aspose.Cells dengan pustaka .NET lainnya?**  
+Gunakan Aspose.Cells sebagai bagian dari solusi .NET yang lebih besar, manfaatkan kemampuannya bersama pustaka lain untuk aplikasi yang komprehensif.
 
 ## Erőforrás
 

@@ -136,20 +136,20 @@ Siap untuk menyelami lebih dalam? Mulailah menerapkan teknik-teknik ini dalam pr
 
 ## GYIK szekció
 
-1. **Berapa versi .NET minimum yang diperlukan untuk Aspose.Cells?**
-   - Mendukung .NET Framework 4.0+ dan .NET Standard 2.0.
+**Berapa versi .NET minimum yang diperlukan untuk Aspose.Cells?**  
+Mendukung .NET Framework 4.0+ dan .NET Standard 2.0.
 
-2. **Dapatkah saya menggunakan Aspose.Cells tanpa koneksi internet setelah diinstal?**
-   - Ya, semua fungsi berfungsi offline setelah instalasi.
+**Dapatkah saya menggunakan Aspose.Cells tanpa koneksi internet setelah diinstal?**  
+Ya, semua fungsi berfungsi offline setelah instalasi.
 
-3. **Apakah ada cara untuk menangani tautan eksternal yang rusak secara otomatis?**
-   - Anda dapat menulis logika khusus menggunakan `IsReferred` properti untuk mengelola skenario ini.
+**Apakah ada cara untuk menangani tautan eksternal yang rusak secara otomatis?**  
+Anda dapat menulis logika khusus menggunakan `IsReferred` properti untuk mengelola skenario ini.
 
-4. **Bagaimana Aspose.Cells dibandingkan dengan pustaka lain untuk menangani berkas Excel?**
-   - Menawarkan fitur dan dukungan yang komprehensif, menjadikannya ideal untuk solusi perusahaan.
+**Bagaimana Aspose.Cells dibandingkan dengan pustaka lain untuk menangani berkas Excel?**  
+Menawarkan fitur dan dukungan yang komprehensif, menjadikannya ideal untuk solusi perusahaan.
 
-5. **Használhatom az Aspose.Cells-t kereskedelmi célokra?**
-   - Ya, tetapi Anda memerlukan lisensi yang dibeli untuk penggunaan komersial jangka panjang.
+**Használhatom az Aspose.Cells-t kereskedelmi célokra?**  
+Ya, tetapi Anda memerlukan lisensi yang dibeli untuk penggunaan komersial jangka panjang.
 
 ## Erőforrás
 

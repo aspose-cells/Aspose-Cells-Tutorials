@@ -156,20 +156,20 @@ Siap untuk mempraktikkan pengetahuan ini? Cobalah menerapkan solusi khusus yang 
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells .NET-hez?**
-   - Pustaka canggih yang memungkinkan manipulasi berkas Excel terprogram.
-   
-2. **Használhatom az Aspose.Cells-t más programozási nyelvekkel?**
-   - Ya, ini mendukung banyak bahasa termasuk Java dan Python.
+**Mi az Aspose.Cells .NET-hez?**  
+Pustaka canggih yang memungkinkan manipulasi berkas Excel terprogram.
 
-3. **Apakah ada batasan jumlah grafik yang dapat saya tambahkan?**
-   - Secara teori tidak; namun, pertimbangkan implikasi kinerja untuk buku kerja besar.
+**Használhatom az Aspose.Cells-t más programozási nyelvekkel?**  
+Ya, ini mendukung banyak bahasa termasuk Java dan Python.
 
-4. **Bagaimana cara memperbarui sumber data diagram pivot yang ada?**
-   - Használd a `PivotSource` properti untuk mengubah rentang data tertaut.
+**Apakah ada batasan jumlah grafik yang dapat saya tambahkan?**  
+Secara teori tidak; namun, pertimbangkan implikasi kinerja untuk buku kerja besar.
 
-5. **Apa sajakah praktik terbaik untuk menggunakan Aspose.Cells dalam aplikasi .NET?**
-   - Tangani pengecualian secara teratur, kelola memori secara efisien, dan selalu perbarui dependensi.
+**Bagaimana cara memperbarui sumber data diagram pivot yang ada?**  
+Használd a `PivotSource` properti untuk mengubah rentang data tertaut.
+
+**Apa sajakah praktik terbaik untuk menggunakan Aspose.Cells dalam aplikasi .NET?**  
+Tangani pengecualian secara teratur, kelola memori secara efisien, dan selalu perbarui dependensi.
 
 ## Erőforrás
 

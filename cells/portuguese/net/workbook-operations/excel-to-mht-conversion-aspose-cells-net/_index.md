@@ -108,16 +108,21 @@ Você dominou a conversão de arquivos do Excel para o formato MHT usando o Aspo
 Pronto para aprimorar os recursos do seu aplicativo? Experimente implementar esta solução no seu próximo projeto!
 
 ## Seção de perguntas frequentes
-1. **O que é o formato MHT e por que usá-lo?**
-   - MHT (MIME HTML) combina todos os recursos de uma página da web em um único arquivo para fácil compartilhamento e visualização offline.
-2. **Posso converter arquivos do Excel para outros formatos usando o Aspose.Cells?**
-   - Sim! O Aspose.Cells suporta vários formatos, como PDF, CSV e muito mais.
-3. **Existe alguma limitação quanto ao tamanho dos arquivos do Excel que posso converter?**
-   - Embora o Aspose.Cells lide com arquivos grandes de forma eficiente, o desempenho pode variar dependendo dos recursos do sistema.
-4. **Como lidar com imagens em conversões MHT?**
-   - As imagens são incorporadas automaticamente ao arquivo MHT, preservando sua qualidade original.
-5. **O que devo fazer se minha conversão falhar?**
-   - Verifique as mensagens de erro para obter detalhes, garanta os caminhos e licenças corretos e consulte o fórum de suporte do Aspose para obter assistência.
+
+**O que é o formato MHT e por que usá-lo?**  
+MHT (MIME HTML) combina todos os recursos de uma página da web em um único arquivo para fácil compartilhamento e visualização offline.
+
+**Posso converter arquivos do Excel para outros formatos usando o Aspose.Cells?**  
+Sim! O Aspose.Cells suporta vários formatos, como PDF, CSV e muito mais.
+
+**Existe alguma limitação quanto ao tamanho dos arquivos do Excel que posso converter?**  
+Embora o Aspose.Cells lide com arquivos grandes de forma eficiente, o desempenho pode variar dependendo dos recursos do sistema.
+
+**Como lidar com imagens em conversões MHT?**  
+As imagens são incorporadas automaticamente ao arquivo MHT, preservando sua qualidade original.
+
+**O que devo fazer se minha conversão falhar?**  
+Verifique as mensagens de erro para obter detalhes, garanta os caminhos e licenças corretos e consulte o fórum de suporte do Aspose para obter assistência.
 
 ## Recursos
 - [Documentação do Aspose.Cells](https://reference.aspose.com/cells/net/)

@@ -159,16 +159,21 @@ Sikeresen megtanultad, hogyan implementálhatsz tükröződéseffektusokat Excel
 Próbáld ki ezt a megoldást a következő projektedben, hogy lásd, hogyan javítja az Excel-fájljaid teljesítményét!
 
 ## GYIK szekció
-1. **Alkalmazhatok több tükröződési effektust egyetlen alakzatra?**
-   - Igen, ugyanazt az alakzatpéldányt szükség szerint módosíthatja különböző beállításokkal.
-2. **Milyen korlátai vannak az Aspose.Cells Java-ban való használatának?**
-   - Bár hatékony, az Aspose.Cells teljes funkcionalitásához és a fejlett funkciók támogatásához licencre lehet szükség.
-3. **Hogyan kezeljem a reflektív kódomban található hibákat?**
-   - A try-catch blokkokkal kezelheted a kivételeket, és ellenőrizheted, hogy a fájlelérési utak és indexek helyesek-e.
-4. **Lehetséges automatizálni a tükröződési effektusok alkalmazását több alakzatra?**
-   - Igen, végigmehet az alakzatgyűjteményeken, és programozottan alkalmazhatja a beállításokat.
-5. **Hol találok további példákat az Aspose.Cells függvényre?**
-   - Felfedezés [Aspose dokumentáció](https://reference.aspose.com/cells/java/) és közösségi fórumokon további forrásokért és támogatásért.
+
+**Alkalmazhatok több tükröződési effektust egyetlen alakzatra?**  
+Igen, ugyanazt az alakzatpéldányt szükség szerint módosíthatja különböző beállításokkal.
+
+**Milyen korlátai vannak az Aspose.Cells Java-ban való használatának?**  
+Bár hatékony, az Aspose.Cells teljes funkcionalitásához és a fejlett funkciók támogatásához licencre lehet szükség.
+
+**Hogyan kezeljem a reflektív kódomban található hibákat?**  
+A try-catch blokkokkal kezelheted a kivételeket, és ellenőrizheted, hogy a fájlelérési utak és indexek helyesek-e.
+
+**Lehetséges automatizálni a tükröződési effektusok alkalmazását több alakzatra?**  
+Igen, végigmehet az alakzatgyűjteményeken, és programozottan alkalmazhatja a beállításokat.
+
+**Hol találok további példákat az Aspose.Cells függvényre?**  
+Felfedezés [Aspose dokumentáció](https://reference.aspose.com/cells/java/) és közösségi fórumokon további forrásokért és támogatásért.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Cells Java-dokumentációhoz](https://reference.aspose.com/cells/java/)

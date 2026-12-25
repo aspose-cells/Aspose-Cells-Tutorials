@@ -126,16 +126,21 @@ Aspose.Cells ve Java ile çalışırken şu ipuçlarını göz önünde bulundur
 Bu kılavuzu takip ederek, Aspose.Cells for Java kullanarak Excel yorumlarında metin yönünü nasıl değiştireceğinizi öğrendiniz. Bu özellik, özellikle çok dilli ortamlarda belge netliğini önemli ölçüde artırır. Diğer Aspose.Cells işlevlerini keşfedin veya çözümünüzü daha büyük sistemlerle entegre edin!
 
 ## SSS Bölümü
-1. **Java için Aspose.Cells nedir?**
-   - Java uygulamalarında Excel dosyalarıyla çalışma olanağı sağlayan bir kütüphane.
-2. **Mevcut yorumlardaki metin yönünü değiştirebilir miyim?**
-   - Evet, yukarıda gösterildiği gibi mevcut yorumların özelliklerini değiştirebilirsiniz.
-3. **Büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**
-   - Aspose.Cells'in akış özelliklerini kullanın ve hafızayı korumak için dosyanın yalnızca gerekli kısımlarını yükleyin.
-4. **Metnimin hizalaması beklendiği gibi çalışmıyorsa ne yapmalıyım?**
-   - Hizalama ayarlarınızı iki kez kontrol edin, doğru enumları kullandığınızdan emin olun ve yorum nesnesine doğru şekilde başvurulduğunu doğrulayın.
-5. **Bu işlemi birden fazla dosya için otomatikleştirmenin bir yolu var mı?**
-   - Evet, Java'da bir dosya koleksiyonu üzerinde yineleme yaparak bu değişiklikleri programlı bir şekilde tüm belgelere uygulayın.
+
+**Java için Aspose.Cells nedir?**  
+Java uygulamalarında Excel dosyalarıyla çalışma olanağı sağlayan bir kütüphane.
+
+**Mevcut yorumlardaki metin yönünü değiştirebilir miyim?**  
+Evet, yukarıda gösterildiği gibi mevcut yorumların özelliklerini değiştirebilirsiniz.
+
+**Büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**  
+Aspose.Cells'in akış özelliklerini kullanın ve hafızayı korumak için dosyanın yalnızca gerekli kısımlarını yükleyin.
+
+**Metnimin hizalaması beklendiği gibi çalışmıyorsa ne yapmalıyım?**  
+Hizalama ayarlarınızı iki kez kontrol edin, doğru enumları kullandığınızdan emin olun ve yorum nesnesine doğru şekilde başvurulduğunu doğrulayın.
+
+**Bu işlemi birden fazla dosya için otomatikleştirmenin bir yolu var mı?**  
+Evet, Java'da bir dosya koleksiyonu üzerinde yineleme yaparak bu değişiklikleri programlı bir şekilde tüm belgelere uygulayın.
 
 ## Kaynaklar
 Daha ayrıntılı bilgi için resmi Aspose belgelerini ziyaret edin ve ek özellikleri keşfedin:

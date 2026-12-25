@@ -123,16 +123,21 @@ Tout au long de ce guide, nous avons exploré comment Aspose.Cells pour .NET sim
 **Prochaines étapes :** Explorez des fonctionnalités supplémentaires telles que les options d'exportation de données ou la manipulation de style pour exploiter davantage la puissance d'Aspose.Cells.
 
 ## Section FAQ
-1. **Quelle est la différence entre une licence temporaire et un achat complet ?**
-   - Une licence temporaire permet des tests étendus avec un accès complet aux fonctionnalités, tandis qu'une licence achetée prend en charge l'utilisation en production sans limitation de temps.
-2. **Puis-je charger plusieurs classeurs simultanément ?**
-   - Oui, mais soyez attentif à l'utilisation de la mémoire. Chaque `Workbook` l'instance consomme des ressources.
-3. **Comment puis-je tracer les précédents pour une plage entière au lieu d'une seule cellule ?**
-   - Utilisez le `GetPrecedents()` méthode sur chaque cellule dans la plage souhaitée ou itérer sur les cellules par programmation.
-4. **Que faire si mon classeur ne se charge pas correctement ?**
-   - Assurez-vous que les chemins d'accès aux fichiers sont corrects et que vous disposez des autorisations nécessaires pour les lire. Vérifiez également les problèmes de compatibilité avec les versions d'Excel.
-5. **Aspose.Cells .NET est-il adapté aux applications d’entreprise à grande échelle ?**
-   - Oui, ses optimisations de performances et son riche ensemble de fonctionnalités le rendent idéal pour les projets de niveau entreprise nécessitant de solides capacités de gestion des données.
+
+**Quelle est la différence entre une licence temporaire et un achat complet ?**  
+Une licence temporaire permet des tests étendus avec un accès complet aux fonctionnalités, tandis qu'une licence achetée prend en charge l'utilisation en production sans limitation de temps.
+
+**Puis-je charger plusieurs classeurs simultanément ?**  
+Oui, mais soyez attentif à l'utilisation de la mémoire. Chaque `Workbook` l'instance consomme des ressources.
+
+**Comment puis-je tracer les précédents pour une plage entière au lieu d'une seule cellule ?**  
+Utilisez le `GetPrecedents()` méthode sur chaque cellule dans la plage souhaitée ou itérer sur les cellules par programmation.
+
+**Que faire si mon classeur ne se charge pas correctement ?**  
+Assurez-vous que les chemins d'accès aux fichiers sont corrects et que vous disposez des autorisations nécessaires pour les lire. Vérifiez également les problèmes de compatibilité avec les versions d'Excel.
+
+**Aspose.Cells .NET est-il adapté aux applications d’entreprise à grande échelle ?**  
+Oui, ses optimisations de performances et son riche ensemble de fonctionnalités le rendent idéal pour les projets de niveau entreprise nécessitant de solides capacités de gestion des données.
 
 ## Ressources
 - [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/)

@@ -129,16 +129,21 @@ Genom att följa den här guiden har du lärt dig hur du skapar och hanterar Exc
 **Nästa steg:** Experimentera med olika funktioner i Aspose.Cells för att ytterligare förbättra dina applikationer.
 
 ## Vanliga frågor (H2)
-1. **Hur felsöker jag fel i arbetsboken när jag sparar den?**
-   - Se till att utdatakatalogen finns och har skrivbehörighet.
-2. **Kan jag använda namngivna områden över flera ark?**
-   - Ja, definiera området med hjälp av arknamn i `setRefersTo` metod.
-3. **Vilket är det bästa sättet att hantera stora Excel-filer med Aspose.Cells?**
-   - Använd strömmande API:er eller bearbeta data i bitar för att minimera minnesanvändningen.
-4. **Finns det en gräns för hur många namngivna områden jag kan skapa?**
-   - Även om det inte finns någon hård gräns är det lämpligt att hantera dem effektivt av prestandaskäl.
-5. **Hur uppdaterar jag en befintlig arbetsbok med Aspose.Cells?**
-   - Ladda in arbetsboken i en `Workbook` objekt och tillämpa ändringarna innan du sparar.
+
+**Hur felsöker jag fel i arbetsboken när jag sparar den?**  
+Se till att utdatakatalogen finns och har skrivbehörighet.
+
+**Kan jag använda namngivna områden över flera ark?**  
+Ja, definiera området med hjälp av arknamn i `setRefersTo` metod.
+
+**Vilket är det bästa sättet att hantera stora Excel-filer med Aspose.Cells?**  
+Använd strömmande API:er eller bearbeta data i bitar för att minimera minnesanvändningen.
+
+**Finns det en gräns för hur många namngivna områden jag kan skapa?**  
+Även om det inte finns någon hård gräns är det lämpligt att hantera dem effektivt av prestandaskäl.
+
+**Hur uppdaterar jag en befintlig arbetsbok med Aspose.Cells?**  
+Ladda in arbetsboken i en `Workbook` objekt och tillämpa ändringarna innan du sparar.
 
 ## Resurser
 - [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/java/)

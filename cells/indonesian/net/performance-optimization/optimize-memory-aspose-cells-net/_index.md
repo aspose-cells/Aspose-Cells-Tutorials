@@ -131,20 +131,21 @@ Tutorial ini membahas cara mengoptimalkan penggunaan memori dalam buku kerja dan
 **Cselekvésre ösztönzés:** Cobalah menerapkan solusi ini untuk merasakan peningkatan efisiensi secara langsung!
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells?**
-   - Pustaka .NET untuk bekerja dengan berkas Excel, menawarkan fitur pengoptimalan memori yang canggih.
 
-2. **Bagaimana cara memperoleh lisensi Aspose.Cells?**
-   - Dapatkan uji coba gratis atau lisensi sementara dari [Aspose vásárlás](https://purchase.aspose.com/temporary-license/).
+**Mi az Aspose.Cells?**  
+Pustaka .NET untuk bekerja dengan berkas Excel, menawarkan fitur pengoptimalan memori yang canggih.
 
-3. **Dapatkah saya menggunakan Aspose.Cells dalam proyek komersial?**
-   - Ya, tetapi Anda perlu membeli lisensi untuk penggunaan komersial.
+**Bagaimana cara memperoleh lisensi Aspose.Cells?**  
+Dapatkan uji coba gratis atau lisensi sementara dari [Aspose vásárlás](https://purchase.aspose.com/temporary-license/).
 
-4. **Apa saja masalah umum saat mengatur preferensi memori?**
-   - Pastikan konfigurasi pustaka yang benar dan verifikasi jalur direktori.
+**Dapatkah saya menggunakan Aspose.Cells dalam proyek komersial?**  
+Ya, tetapi Anda perlu membeli lisensi untuk penggunaan komersial.
 
-5. **Di mana saya dapat menemukan lebih banyak sumber daya tentang penggunaan Aspose.Cells?**
-   - Látogatás [Aspose dokumentáció](https://reference.aspose.com/cells/net/) átfogó útmutatókért és példákért.
+**Apa saja masalah umum saat mengatur preferensi memori?**  
+Pastikan konfigurasi pustaka yang benar dan verifikasi jalur direktori.
+
+**Di mana saya dapat menemukan lebih banyak sumber daya tentang penggunaan Aspose.Cells?**  
+Látogatás [Aspose dokumentáció](https://reference.aspose.com/cells/net/) átfogó útmutatókért és példákért.
 
 ## Erőforrás
 - **Dokumentáció:** Panduan lengkap dan referensi API di [Aspose dokumentáció](https://reference.aspose.com/cells/net/).

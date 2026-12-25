@@ -136,20 +136,20 @@ Entdecken Sie erweiterte Funktionen in der [Aspose.Cells-Dokumentation](https://
 
 ## FAQ-Bereich
 
-1. **Was ist eine Arbeitsmappe in Aspose.Cells?**
-   - A `Workbook` stellt eine Excel-Datei dar, die mehrere Arbeitsblätter und Dateneinträge enthalten kann.
-   
-2. **Wie füge ich einem Arbeitsblatt weitere Hyperlinks hinzu?**
-   - Verwenden Sie die `Hyperlinks.Add()` Methode mit unterschiedlichen Zellreferenzen und URLs.
+**Was ist eine Arbeitsmappe in Aspose.Cells?**  
+A `Workbook` stellt eine Excel-Datei dar, die mehrere Arbeitsblätter und Dateneinträge enthalten kann.
 
-3. **Kann ich vorhandene Arbeitsmappen ändern, anstatt neue zu erstellen?**
-   - Ja, laden Sie eine vorhandene Arbeitsmappe mit `new Workbook("existingFile.xlsx")`.
+**Wie füge ich einem Arbeitsblatt weitere Hyperlinks hinzu?**  
+Verwenden Sie die `Hyperlinks.Add()` Methode mit unterschiedlichen Zellreferenzen und URLs.
 
-4. **Gibt es Einschränkungen hinsichtlich der Hyperlink-Textlänge in Aspose.Cells?**
-   - Im Allgemeinen gibt es keine feste Grenze, aber es empfiehlt sich, Texte kurz zu halten.
+**Kann ich vorhandene Arbeitsmappen ändern, anstatt neue zu erstellen?**  
+Ja, laden Sie eine vorhandene Arbeitsmappe mit `new Workbook("existingFile.xlsx")`.
 
-5. **Welche Probleme treten häufig beim Speichern einer Arbeitsmappe auf?**
-   - Stellen Sie sicher, dass alle Datenmanipulationen abgeschlossen sind und das Ausgabeverzeichnis richtig angegeben ist.
+**Gibt es Einschränkungen hinsichtlich der Hyperlink-Textlänge in Aspose.Cells?**  
+Im Allgemeinen gibt es keine feste Grenze, aber es empfiehlt sich, Texte kurz zu halten.
+
+**Welche Probleme treten häufig beim Speichern einer Arbeitsmappe auf?**  
+Stellen Sie sicher, dass alle Datenmanipulationen abgeschlossen sind und das Ausgabeverzeichnis richtig angegeben ist.
 
 ## Ressourcen
 

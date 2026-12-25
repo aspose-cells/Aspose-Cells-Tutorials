@@ -112,20 +112,21 @@ string cellValue = cell.StringValue;
 準備好提升您的資料管理技能了嗎？今天就嘗試實施這個解決方案吧！
 
 ## 常見問題部分
-1. **使用 Aspose.Cells 處理大型 TSV 檔案的最佳方法是什麼？**
-   - 使用基於流的載入和卸載來有效地管理記憶體。
 
-2. **我可以使用 Aspose.Cells 將 TSV 檔案轉換為其他格式嗎？**
-   - 是的，一旦加載，您可以將其儲存為各種格式，例如 XLSX 或 CSV。
+**使用 Aspose.Cells 處理大型 TSV 檔案的最佳方法是什麼？**  
+使用基於流的載入和卸載來有效地管理記憶體。
 
-3. **我是否需要 Aspose.Cells 所有功能的授權？**
-   - 臨時許可證涵蓋試用期間的全部功能；需要購買才能繼續使用。
+**我可以使用 Aspose.Cells 將 TSV 檔案轉換為其他格式嗎？**  
+是的，一旦加載，您可以將其儲存為各種格式，例如 XLSX 或 CSV。
 
-4. **如果我遇到問題，可以獲得支援嗎？**
-   - 是的，訪問 [Aspose 支援](https://forum.aspose.com/c/cells/9) 尋求幫助。
+**我是否需要 Aspose.Cells 所有功能的授權？**  
+臨時許可證涵蓋試用期間的全部功能；需要購買才能繼續使用。
 
-5. **如何使用 Aspose.Cells 處理 TSV 檔案中的特殊字元？**
-   - 確保您的載入選項配置為正確解釋字元編碼。
+**如果我遇到問題，可以獲得支援嗎？**  
+是的，訪問 [Aspose 支援](https://forum.aspose.com/c/cells/9) 尋求幫助。
+
+**如何使用 Aspose.Cells 處理 TSV 檔案中的特殊字元？**  
+確保您的載入選項配置為正確解釋字元編碼。
 
 ## 資源
 - **文件**： [Aspose.Cells文檔](https://reference.aspose.com/cells/net/)

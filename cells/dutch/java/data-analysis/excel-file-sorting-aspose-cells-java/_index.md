@@ -153,16 +153,21 @@ In deze handleiding hebt u geleerd hoe u Excel-bestanden kunt laden, sorteren op
 Ontdek de extra functies van Aspose.Cells, zoals gegevensfiltering en diagramgeneratie, om uw toepassingen verder te verbeteren.
 
 ## FAQ-sectie
-1. **Wat is Aspose.Cells?**
-   - Een krachtige bibliotheek voor het bewerken van Excel-bestanden in Java.
-2. **Kan ik op andere criteria dan kleur sorteren?**
-   - Ja, u kunt sorteren op basis van tekst, getallen, datums, etc.
-3. **Hoe ga ik efficiënt om met grote datasets?**
-   - Optimaliseer sorteerbereiken en beheer het geheugengebruik effectief.
-4. **Wat moet ik doen als de celkleuren niet consistent zijn in al mijn gegevens?**
-   - Zorg voor uniformiteit in uw dataset voordat u op kleur sorteert.
-5. **Zit er een limiet aan het aantal bestanden dat ik met Aspose.Cells kan verwerken?**
-   - De verwerkingscapaciteit is afhankelijk van de systeembronnen; optimaliseer voor grote datasets.
+
+**Wat is Aspose.Cells?**  
+Een krachtige bibliotheek voor het bewerken van Excel-bestanden in Java.
+
+**Kan ik op andere criteria dan kleur sorteren?**  
+Ja, u kunt sorteren op basis van tekst, getallen, datums, etc.
+
+**Hoe ga ik efficiënt om met grote datasets?**  
+Optimaliseer sorteerbereiken en beheer het geheugengebruik effectief.
+
+**Wat moet ik doen als de celkleuren niet consistent zijn in al mijn gegevens?**  
+Zorg voor uniformiteit in uw dataset voordat u op kleur sorteert.
+
+**Zit er een limiet aan het aantal bestanden dat ik met Aspose.Cells kan verwerken?**  
+De verwerkingscapaciteit is afhankelijk van de systeembronnen; optimaliseer voor grote datasets.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/cells/java/)

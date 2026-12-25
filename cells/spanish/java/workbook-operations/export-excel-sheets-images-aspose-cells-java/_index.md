@@ -126,16 +126,22 @@ Al trabajar con grandes conjuntos de datos, tenga en cuenta estos consejos:
 Ya domina la exportación de hojas de Excel como imágenes con Aspose.Cells para Java. Esta habilidad le permite transformar hojas de cálculo complejas en imágenes visualmente atractivas, ideales para presentaciones o informes. Continúe explorando otras funciones de Aspose.Cells y considere integrarlo con otros sistemas para optimizar la gestión de datos.
 ¿Listo para implementar estas soluciones en tus proyectos? Prueba los fragmentos de código proporcionados y explora más documentación en [Página de documentación de Aspose](https://reference.aspose.com/cells/java/).
 ## Sección de preguntas frecuentes
-1. **¿Cómo cambio el formato de imagen de JPEG a PNG?**
-   - Modificar `setImageType(ImageType.PNG);` en la configuración de opciones de imagen.
-2. **¿Puedo exportar varias hojas de trabajo en imágenes separadas?**
-   - Sí, recorra cada hoja de trabajo usando `getWorksheets().toArray()` renderizarlos individualmente.
-3. **¿Qué pasa si mis imágenes exportadas son de baja calidad?**
-   - Aumente la configuración de resolución para obtener una mejor claridad.
-4. **¿Cómo puedo manejar archivos grandes de Excel de manera eficiente con Aspose.Cells?**
-   - Considere cargar hojas una a la vez o utilizar funciones de transmisión para administrar el uso de la memoria.
-5. **¿Es posible automatizar este proceso mediante scripts por lotes?**
-   - Sí, envuelva su código Java dentro de scripts de shell o por lotes para fines de automatización.
+
+**¿Cómo cambio el formato de imagen de JPEG a PNG?**  
+Modificar `setImageType(ImageType.PNG);` en la configuración de opciones de imagen.
+
+**¿Puedo exportar varias hojas de trabajo en imágenes separadas?**  
+Sí, recorra cada hoja de trabajo usando `getWorksheets().toArray()` renderizarlos individualmente.
+
+**¿Qué pasa si mis imágenes exportadas son de baja calidad?**  
+Aumente la configuración de resolución para obtener una mejor claridad.
+
+**¿Cómo puedo manejar archivos grandes de Excel de manera eficiente con Aspose.Cells?**  
+Considere cargar hojas una a la vez o utilizar funciones de transmisión para administrar el uso de la memoria.
+
+**¿Es posible automatizar este proceso mediante scripts por lotes?**  
+Sí, envuelva su código Java dentro de scripts de shell o por lotes para fines de automatización.
+
 ## Recursos
 - [Documentación](https://reference.aspose.com/cells/java/)
 - [Descargar Aspose.Cells](https://releases.aspose.com/cells/java/)

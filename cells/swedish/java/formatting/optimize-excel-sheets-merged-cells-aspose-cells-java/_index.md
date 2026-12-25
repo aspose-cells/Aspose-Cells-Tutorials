@@ -181,20 +181,20 @@ Utforska ytterligare funktioner i Aspose.Cells genom att dyka ner i dess omfatta
 
 ## FAQ-sektion
 
-1. **Hur installerar jag Aspose.Cells för Java?**
-   - Använd Maven eller Gradle som visas ovan för att lägga till beroendet i ditt projekt.
+**Hur installerar jag Aspose.Cells för Java?**  
+Använd Maven eller Gradle som visas ovan för att lägga till beroendet i ditt projekt.
 
-2. **Vad är en sammanslagen cell?**
-   - En sammanslagen cell kombinerar två eller flera celler till en, vilket är användbart för rubriker och titlar.
+**Vad är en sammanslagen cell?**  
+En sammanslagen cell kombinerar två eller flera celler till en, vilket är användbart för rubriker och titlar.
 
-3. **Kan jag utforma sammanslagna celler annorlunda än andra?**
-   - Ja, använd stilar specifikt för sammanslagna celler med hjälp av Style-objektet.
+**Kan jag utforma sammanslagna celler annorlunda än andra?**  
+Ja, använd stilar specifikt för sammanslagna celler med hjälp av Style-objektet.
 
-4. **Hur hanterar jag stora Excel-filer med Aspose.Cells?**
-   - Använd batchbehandlingstekniker och optimera minneshanteringen enligt förslag.
+**Hur hanterar jag stora Excel-filer med Aspose.Cells?**  
+Använd batchbehandlingstekniker och optimera minneshanteringen enligt förslag.
 
-5. **Var kan jag få en gratis testversion av Aspose.Cells för Java?**
-   - Ladda ner den från [Asposes lanseringssida](https://releases.aspose.com/cells/java/).
+**Var kan jag få en gratis testversion av Aspose.Cells för Java?**  
+Ladda ner den från [Asposes lanseringssida](https://releases.aspose.com/cells/java/).
 
 ## Resurser
 - **Dokumentation**Läs mer om biblioteket på [Aspose Cells-dokumentation](https://reference.aspose.com/cells/java)

@@ -153,16 +153,20 @@ Chúng tôi khuyến khích bạn thử triển khai các giải pháp này vào
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để thiết lập Aspose.Cells cho Java bằng các công cụ xây dựng khác?**
-   - Bạn có thể sử dụng Ivy hoặc tải xuống JAR theo cách thủ công và thêm nó vào classpath của dự án.
-2. **Tôi có thể tìm kiếm công thức trong nhiều bảng tính cùng một lúc không?**
-   - Có, lặp lại tất cả các bảng tính và áp dụng thao tác tìm kiếm trên từng bảng tính.
-3. **Nếu cú pháp công thức trong tệp Excel của tôi không đúng thì sao?**
-   - Đảm bảo rằng tệp Excel của bạn không có lỗi trước khi chạy mã để tránh những kết quả không mong muốn.
-4. **Làm thế nào để xử lý hiệu quả các tập dữ liệu lớn bằng Aspose.Cells?**
-   - Sử dụng API phát trực tuyến và tối ưu hóa kỹ thuật tải sổ làm việc.
-5. **Có thể tìm công thức trên nhiều bảng tính không?**
-   - Có, hãy lặp lại bộ sưu tập sổ làm việc của bạn tương tự như cách bạn xử lý các bảng tính.
+**Làm thế nào để thiết lập Aspose.Cells cho Java bằng các công cụ xây dựng khác?**  
+Bạn có thể sử dụng Ivy hoặc tải xuống JAR theo cách thủ công và thêm nó vào classpath của dự án.
+
+**Tôi có thể tìm kiếm công thức trong nhiều bảng tính cùng một lúc không?**  
+Có, lặp lại tất cả các bảng tính và áp dụng thao tác tìm kiếm trên từng bảng tính.
+
+**Nếu cú pháp công thức trong tệp Excel của tôi không đúng thì sao?**  
+Đảm bảo rằng tệp Excel của bạn không có lỗi trước khi chạy mã để tránh những kết quả không mong muốn.
+
+**Làm thế nào để xử lý hiệu quả các tập dữ liệu lớn bằng Aspose.Cells?**  
+Sử dụng API phát trực tuyến và tối ưu hóa kỹ thuật tải sổ làm việc.
+
+**Có thể tìm công thức trên nhiều bảng tính không?**  
+Có, hãy lặp lại bộ sưu tập sổ làm việc của bạn tương tự như cách bạn xử lý các bảng tính.
 
 ## Tài nguyên
 - [Tài liệu Java Aspose.Cells](https://reference.aspose.com/cells/java/)

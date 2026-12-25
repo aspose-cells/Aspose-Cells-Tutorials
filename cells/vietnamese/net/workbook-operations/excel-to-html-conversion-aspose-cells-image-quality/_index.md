@@ -128,20 +128,20 @@ Các bước tiếp theo bao gồm khám phá các tính năng bổ sung của A
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để cài đặt Aspose.Cells?**
-   - Sử dụng .NET CLI hoặc Package Manager để thêm Aspose.Cells vào dự án của bạn.
+**Làm thế nào để cài đặt Aspose.Cells?**  
+Sử dụng .NET CLI hoặc Package Manager để thêm Aspose.Cells vào dự án của bạn.
 
-2. **Là gì `SmoothingMode` vì?**
-   - Nó cải thiện chất lượng hình ảnh bằng cách giảm các cạnh răng cưa trong đồ họa và văn bản.
+**Là gì `SmoothingMode` vì?**  
+Nó cải thiện chất lượng hình ảnh bằng cách giảm các cạnh răng cưa trong đồ họa và văn bản.
 
-3. **Tôi có thể chuyển đổi nhiều bảng tính cùng lúc không?**
-   - Có, lặp lại các tệp trong thư mục bằng vòng lặp để xử lý hàng loạt.
+**Tôi có thể chuyển đổi nhiều bảng tính cùng lúc không?**  
+Có, lặp lại các tệp trong thư mục bằng vòng lặp để xử lý hàng loạt.
 
-4. **Nếu hình ảnh của tôi vẫn bị vỡ điểm ảnh thì sao?**
-   - Đảm bảo `TextRenderingHint` được thiết lập để `AntiAlias`.
+**Nếu hình ảnh của tôi vẫn bị vỡ điểm ảnh thì sao?**  
+Đảm bảo `TextRenderingHint` được thiết lập để `AntiAlias`.
 
-5. **Aspose.Cells có miễn phí sử dụng không?**
-   - Nó cung cấp phiên bản dùng thử; có thể mua hoặc cấp giấy phép tạm thời để sử dụng lâu dài.
+**Aspose.Cells có miễn phí sử dụng không?**  
+Nó cung cấp phiên bản dùng thử; có thể mua hoặc cấp giấy phép tạm thời để sử dụng lâu dài.
 
 ## Tài nguyên
 

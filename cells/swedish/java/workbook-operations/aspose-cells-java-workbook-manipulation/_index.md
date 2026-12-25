@@ -158,16 +158,21 @@ Du har nu bemästrat grunderna i att skapa och manipulera Excel-arbetsböcker me
 För hjälp eller feedback, gå med i [Aspose-forumet](https://forum.aspose.com/c/cells/9).
 
 ## FAQ-sektion
-1. **Vad är Aspose.Cells för Java?**
-   - Det är ett kraftfullt bibliotek för att manipulera Excel-filer programmatiskt i Java-applikationer.
-2. **Hur hanterar jag stora Excel-filer med Aspose.Cells?**
-   - Optimera minnesinställningar och använd effektiva databehandlingsmetoder som tillhandahålls av biblioteket.
-3. **Kan jag formatera celler med Aspose.Cells?**
-   - Ja, du kan använda olika formateringsalternativ för att förbättra arbetsbokens utseende.
-4. **Är det möjligt att lägga till formler i celler?**
-   - Absolut! Aspose.Cells har stöd för att lägga till och beräkna Excel-formler i arbetsböcker.
-5. **Vad ska jag göra om min biblioteksversion är föråldrad?**
-   - Kontrollera [Aspose nedladdningssida](https://releases.aspose.com/cells/java/) för uppdateringar och uppgradera dina beroenden därefter.
+
+**Vad är Aspose.Cells för Java?**  
+Det är ett kraftfullt bibliotek för att manipulera Excel-filer programmatiskt i Java-applikationer.
+
+**Hur hanterar jag stora Excel-filer med Aspose.Cells?**  
+Optimera minnesinställningar och använd effektiva databehandlingsmetoder som tillhandahålls av biblioteket.
+
+**Kan jag formatera celler med Aspose.Cells?**  
+Ja, du kan använda olika formateringsalternativ för att förbättra arbetsbokens utseende.
+
+**Är det möjligt att lägga till formler i celler?**  
+Absolut! Aspose.Cells har stöd för att lägga till och beräkna Excel-formler i arbetsböcker.
+
+**Vad ska jag göra om min biblioteksversion är föråldrad?**  
+Kontrollera [Aspose nedladdningssida](https://releases.aspose.com/cells/java/) för uppdateringar och uppgradera dina beroenden därefter.
 
 ## Resurser
 - **Dokumentation**Utforska detaljerade guider på [Aspose.Cells Java-dokumentation](https://reference.aspose.com/cells/java/).

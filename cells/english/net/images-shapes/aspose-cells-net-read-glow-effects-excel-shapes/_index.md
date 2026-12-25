@@ -138,20 +138,20 @@ Try implementing these techniques in your projects to see how they streamline yo
 
 ## FAQ Section
 
-1. **What is the purpose of reading glow effects from Excel shapes?**
-   - Reading glow effects allows for programmatic manipulation, ensuring consistent styling across documents.
+**What is the purpose of reading glow effects from Excel shapes?**  
+Reading glow effects allows for programmatic manipulation, ensuring consistent styling across documents.
 
-2. **Can I use Aspose.Cells without a license?**
-   - Yes, you can start with a free trial or temporary license to evaluate its features.
+**Can I use Aspose.Cells without a license?**  
+Yes, you can start with a free trial or temporary license to evaluate its features.
 
-3. **How do I handle multiple shapes in an Excel file?**
-   - Loop through the `Shapes` collection of the worksheet and apply your logic to each shape.
+**How do I handle multiple shapes in an Excel file?**  
+Loop through the `Shapes` collection of the worksheet and apply your logic to each shape.
 
-4. **What are some common issues when working with Aspose.Cells?**
-   - Ensure that you've referenced the correct version of the library, as there might be breaking changes between versions.
+**What are some common issues when working with Aspose.Cells?**  
+Ensure that you've referenced the correct version of the library, as there might be breaking changes between versions.
 
-5. **Is it possible to modify glow effects after reading them?**
-   - Yes, Aspose.Cells allows modification of existing shape properties, including glow effects.
+**Is it possible to modify glow effects after reading them?**  
+Yes, Aspose.Cells allows modification of existing shape properties, including glow effects.
 
 ## Resources
 - [Aspose.Cells Documentation](https://reference.aspose.com/cells/net/)

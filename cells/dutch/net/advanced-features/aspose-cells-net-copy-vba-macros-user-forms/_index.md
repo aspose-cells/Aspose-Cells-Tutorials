@@ -172,20 +172,21 @@ Ontdek de verdere functionaliteiten die Aspose.Cells biedt, zoals geavanceerde g
 Klaar om uw Excel-projecten naar een hoger niveau te tillen? Probeer deze oplossing vandaag nog in uw omgeving!
 
 ## FAQ-sectie
-1. **Wat is Aspose.Cells voor .NET?**
-   - Een bibliotheek voor het programmatisch beheren van Excel-bestanden.
 
-2. **Hoe verkrijg ik een licentie voor Aspose.Cells?**
-   - Bezoek [De aankooppagina van Aspose](https://purchase.aspose.com/buy) of vraag een tijdelijke vergunning aan.
+**Wat is Aspose.Cells voor .NET?**  
+Een bibliotheek voor het programmatisch beheren van Excel-bestanden.
 
-3. **Kan ik alleen specifieke macro's uit de bronwerkmap kopiëren?**
-   - Ja, door over de modules te itereren en de modules te selecteren die u wilt overzetten.
+**Hoe verkrijg ik een licentie voor Aspose.Cells?**  
+Bezoek [De aankooppagina van Aspose](https://purchase.aspose.com/buy) of vraag een tijdelijke vergunning aan.
 
-4. **Wat gebeurt er als mijn doelwerkmap al VBA-code bevat?**
-   - De bestaande code wordt overschreven, tenzij dit specifiek is geregeld in uw implementatielogica.
+**Kan ik alleen specifieke macro's uit de bronwerkmap kopiëren?**  
+Ja, door over de modules te itereren en de modules te selecteren die u wilt overzetten.
 
-5. **Hoe ga ik om met fouten tijdens het kopieerproces?**
-   - Gebruik try-catch-blokken voor het verwerken van fouten en het opsporen van fouten in probleemoplossingen.
+**Wat gebeurt er als mijn doelwerkmap al VBA-code bevat?**  
+De bestaande code wordt overschreven, tenzij dit specifiek is geregeld in uw implementatielogica.
+
+**Hoe ga ik om met fouten tijdens het kopieerproces?**  
+Gebruik try-catch-blokken voor het verwerken van fouten en het opsporen van fouten in probleemoplossingen.
 
 ## Bronnen
 - [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/)

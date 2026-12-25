@@ -126,16 +126,21 @@ I den här handledningen har du lärt dig hur du använder Aspose.Cells för Jav
 För att fortsätta utforska vad Aspose.Cells har att erbjuda, överväg att experimentera med olika funktioner och konfigurationer.
 
 ## FAQ-sektion
-1. **Vilken är den maximala talstorleken som Aspose.Cells kan hantera?**
-   - Aspose.Cells hanterar som standard mycket stora tal så länge de får plats inom Javas `BigDecimal` gränser.
-2. **Hur säkerställer jag kompatibilitet mellan olika system?**
-   - Använd alltid den senaste versionen av Aspose.Cells för att dra nytta av plattformsoberoende funktioner och uppdateringar.
-3. **Kan jag konvertera HTML med komplexa strukturer?**
-   - Ja, Aspose.Cells stöder olika HTML-strukturer, men se till att din `HtmlLoadOptions` är korrekt konfigurerade.
-4. **Vad händer om jag stöter på minnesproblem när jag bearbetar stora filer?**
-   - Justera Javas inställningar för heapstorlek eller använd strömningsalternativ för att bearbeta data i mindre bitar.
-5. **Finns det stöd för andra filformat förutom Excel och HTML?**
-   - Ja, Aspose.Cells stöder ett brett utbud av filformat, inklusive CSV, PDF och mer.
+
+**Vilken är den maximala talstorleken som Aspose.Cells kan hantera?**  
+Aspose.Cells hanterar som standard mycket stora tal så länge de får plats inom Javas `BigDecimal` gränser.
+
+**Hur säkerställer jag kompatibilitet mellan olika system?**  
+Använd alltid den senaste versionen av Aspose.Cells för att dra nytta av plattformsoberoende funktioner och uppdateringar.
+
+**Kan jag konvertera HTML med komplexa strukturer?**  
+Ja, Aspose.Cells stöder olika HTML-strukturer, men se till att din `HtmlLoadOptions` är korrekt konfigurerade.
+
+**Vad händer om jag stöter på minnesproblem när jag bearbetar stora filer?**  
+Justera Javas inställningar för heapstorlek eller använd strömningsalternativ för att bearbeta data i mindre bitar.
+
+**Finns det stöd för andra filformat förutom Excel och HTML?**  
+Ja, Aspose.Cells stöder ett brett utbud av filformat, inklusive CSV, PDF och mer.
 
 ## Resurser
 - **Dokumentation**: [Aspose.Cells Java-referens](https://reference.aspose.com/cells/java/)

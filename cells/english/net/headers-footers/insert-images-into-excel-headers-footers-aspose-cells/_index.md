@@ -158,20 +158,20 @@ Next steps include experimenting with different header/footer configurations and
 
 ## FAQ Section
 
-1. **Can I use this method in all versions of .NET?**
-   - Yes, but ensure compatibility with your version of Aspose.Cells.
-   
-2. **What are the size limitations for images?**
-   - There are no strict limits, but larger images may affect performance.
+**Can I use this method in all versions of .NET?**  
+Yes, but ensure compatibility with your version of Aspose.Cells.
 
-3. **How do I add an image to a footer instead of a header?**
-   - Use `SetFooterPicture` and related methods similarly.
+**What are the size limitations for images?**  
+There are no strict limits, but larger images may affect performance.
 
-4. **Is it possible to automate this process for multiple sheets?**
-   - Yes, iterate through the workbook's worksheets collection.
+**How do I add an image to a footer instead of a header?**  
+Use `SetFooterPicture` and related methods similarly.
 
-5. **What if my image isn't displaying correctly?**
-   - Double-check the path and ensure your byte array is not empty or corrupted.
+**Is it possible to automate this process for multiple sheets?**  
+Yes, iterate through the workbook's worksheets collection.
+
+**What if my image isn't displaying correctly?**  
+Double-check the path and ensure your byte array is not empty or corrupted.
 
 ## Resources
 

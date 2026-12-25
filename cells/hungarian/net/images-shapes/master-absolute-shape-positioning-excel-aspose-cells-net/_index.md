@@ -109,16 +109,21 @@ Most már elsajátítottad az alakzatok abszolút pozicionálásának kezelésé
 Készen állsz arra, hogy továbbfejleszd a képességeidet? Alkalmazd ezeket a megoldásokat a következő projektedben, és nézd meg a különbséget!
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells .NET-hez?**
-   - Átfogó könyvtár Excel fájlok .NET alkalmazásokban történő kezeléséhez, amely számos funkciót kínál, beleértve az alakzatok pozicionálását is.
-2. **Használhatom az Aspose.Cells-t .NET Core-ral?**
-   - Igen, az Aspose.Cells mind a .NET Framework, mind a .NET Core projekteket támogatja.
-3. **Hogyan tudom egyszerre több alakzat pozícióját beállítani?**
-   - Ciklusok segítségével haladhat végig egy munkalapon belüli alakzatok gyűjteményén kötegelt feldolgozás céljából.
-4. **Milyen gyakori felhasználási módjai vannak az alakzatok pozicionálásának az Excel fájlokban?**
-   - Sablonok tervezése, jelentések testreszabása és az adatvizualizációk fejlesztése.
-5. **Van elérhető támogatás, ha problémákba ütközöm?**
-   - Igen, az Aspose részletes dokumentációt és aktív felhasználói fórumot kínál a hibaelhárításhoz és tippekhez.
+
+**Mi az Aspose.Cells .NET-hez?**  
+Átfogó könyvtár Excel fájlok .NET alkalmazásokban történő kezeléséhez, amely számos funkciót kínál, beleértve az alakzatok pozicionálását is.
+
+**Használhatom az Aspose.Cells-t .NET Core-ral?**  
+Igen, az Aspose.Cells mind a .NET Framework, mind a .NET Core projekteket támogatja.
+
+**Hogyan tudom egyszerre több alakzat pozícióját beállítani?**  
+Ciklusok segítségével haladhat végig egy munkalapon belüli alakzatok gyűjteményén kötegelt feldolgozás céljából.
+
+**Milyen gyakori felhasználási módjai vannak az alakzatok pozicionálásának az Excel fájlokban?**  
+Sablonok tervezése, jelentések testreszabása és az adatvizualizációk fejlesztése.
+
+**Van elérhető támogatás, ha problémákba ütközöm?**  
+Igen, az Aspose részletes dokumentációt és aktív felhasználói fórumot kínál a hibaelhárításhoz és tippekhez.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/net/)

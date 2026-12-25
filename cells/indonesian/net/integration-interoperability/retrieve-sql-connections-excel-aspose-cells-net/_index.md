@@ -154,20 +154,20 @@ Siap untuk melangkah ke tahap berikutnya? Terapkan teknik-teknik ini dalam proye
 
 ## GYIK szekció
 
-1. **Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**
-   - Gunakan opsi streaming yang disediakan oleh Aspose.Cells untuk memproses kumpulan data besar secara bertahap.
+**Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**  
+Gunakan opsi streaming yang disediakan oleh Aspose.Cells untuk memproses kumpulan data besar secara bertahap.
 
-2. **Dapatkah saya menggunakan Aspose.Cells untuk aplikasi lintas platform?**
-   - Ya, selama platform tersebut mendukung lingkungan runtime .NET seperti .NET Core atau Mono.
+**Dapatkah saya menggunakan Aspose.Cells untuk aplikasi lintas platform?**  
+Ya, selama platform tersebut mendukung lingkungan runtime .NET seperti .NET Core atau Mono.
 
-3. **Apa saja masalah umum dengan pengambilan koneksi SQL?**
-   - Pastikan semua koneksi di Excel didefinisikan dengan benar dan kompatibel dengan pengaturan basis data Anda.
+**Apa saja masalah umum dengan pengambilan koneksi SQL?**  
+Pastikan semua koneksi di Excel didefinisikan dengan benar dan kompatibel dengan pengaturan basis data Anda.
 
-4. **Bagaimana cara memecahkan masalah kesalahan terkait lisensi?**
-   - Verifikasi bahwa jalur berkas lisensi sudah benar dan dapat diakses selama runtime.
+**Bagaimana cara memecahkan masalah kesalahan terkait lisensi?**  
+Verifikasi bahwa jalur berkas lisensi sudah benar dan dapat diakses selama runtime.
 
-5. **Apakah mungkin untuk memperbarui koneksi data yang ada secara terprogram?**
-   - Ya, Anda dapat mengubah rincian koneksi menggunakan metode API Aspose.Cells.
+**Apakah mungkin untuk memperbarui koneksi data yang ada secara terprogram?**  
+Ya, Anda dapat mengubah rincian koneksi menggunakan metode API Aspose.Cells.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells .NET dokumentációhoz](https://reference.aspose.com/cells/net/)

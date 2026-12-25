@@ -120,16 +120,20 @@ Sie haben nun gelernt, wie Sie die Version der Aspose.Cells-Bibliothek in einer 
 
 ## FAQ-Bereich
 
-1. **Was ist, wenn `CellsHelper.getVersion()` gibt null zurück?**
-   - Stellen Sie sicher, dass die Bibliothek Aspose.Cells korrekt zu den Abhängigkeiten Ihres Projekts hinzugefügt wurde und dass keine Konflikte mit anderen Bibliotheken bestehen.
-2. **Kann ich diese Methode in einer Produktionsumgebung verwenden?**
-   - Ja, die Überprüfung der Version kann Teil der Diagnose- oder Protokollierungsroutinen Ihrer Anwendung sein.
-3. **Wie oft sollte ich nach Updates für Aspose.Cells suchen?**
-   - Es wird empfohlen, regelmäßig neue Versionen durchzusehen, um von Verbesserungen und neuen Funktionen zu profitieren.
-4. **Ist es notwendig, beim Abrufen der Bibliotheksversion Ausnahmen zu behandeln?**
-   - Es empfiehlt sich, eine Fehlerbehandlung zu implementieren, um Ihre Anwendung robuster zu machen.
-5. **Was sind Long-Tail-Keywords für Aspose.Cells in Java?**
-   - Denken Sie an Ausdrücke wie „Implementierung der Aspose.Cells-Versionsprüfung“ oder „Aspose.Cells-Kompatibilitätsverwaltung“.
+**Was ist, wenn `CellsHelper.getVersion()` gibt null zurück?**  
+Stellen Sie sicher, dass die Bibliothek Aspose.Cells korrekt zu den Abhängigkeiten Ihres Projekts hinzugefügt wurde und dass keine Konflikte mit anderen Bibliotheken bestehen.
+
+**Kann ich diese Methode in einer Produktionsumgebung verwenden?**  
+Ja, die Überprüfung der Version kann Teil der Diagnose- oder Protokollierungsroutinen Ihrer Anwendung sein.
+
+**Wie oft sollte ich nach Updates für Aspose.Cells suchen?**  
+Es wird empfohlen, regelmäßig neue Versionen durchzusehen, um von Verbesserungen und neuen Funktionen zu profitieren.
+
+**Ist es notwendig, beim Abrufen der Bibliotheksversion Ausnahmen zu behandeln?**  
+Es empfiehlt sich, eine Fehlerbehandlung zu implementieren, um Ihre Anwendung robuster zu machen.
+
+**Was sind Long-Tail-Keywords für Aspose.Cells in Java?**  
+Denken Sie an Ausdrücke wie „Implementierung der Aspose.Cells-Versionsprüfung“ oder „Aspose.Cells-Kompatibilitätsverwaltung“.
 
 ## Ressourcen
 

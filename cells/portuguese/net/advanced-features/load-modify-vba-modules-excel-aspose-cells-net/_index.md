@@ -111,16 +111,21 @@ Neste tutorial, você aprendeu a carregar e modificar módulos VBA em arquivos d
 Tente implementar esta solução em um cenário do mundo real ou experimente adicionar lógica adicional para manipular módulos VBA com base em requisitos comerciais específicos.
 
 ## Seção de perguntas frequentes
-1. **Posso usar o Aspose.Cells para .NET sem comprar uma licença?**
-   - Sim, você pode começar com um teste gratuito para testar todos os recursos da biblioteca.
-2. **Como lidar com erros ao carregar arquivos do Excel?**
-   - Envolva seu código em blocos try-catch e trate as exceções adequadamente, como `FileLoadException`.
-3. **É possível modificar apenas tipos específicos de módulos VBA?**
-   - Sim, você pode adicionar verificações condicionais aos módulos de destino com base em seus nomes ou outras propriedades.
-4. **O que acontece se a string especificada não for encontrada no código do módulo?**
-   - O código permanece inalterado, pois nenhuma substituição é executada sem uma correspondência.
-5. **Posso modificar referências de projetos VBA usando Aspose.Cells?**
-   - Embora a manipulação direta de referências não seja suportada, você pode ajustar programaticamente os códigos dos módulos para alterar o comportamento indiretamente.
+
+**Posso usar o Aspose.Cells para .NET sem comprar uma licença?**  
+Sim, você pode começar com um teste gratuito para testar todos os recursos da biblioteca.
+
+**Como lidar com erros ao carregar arquivos do Excel?**  
+Envolva seu código em blocos try-catch e trate as exceções adequadamente, como `FileLoadException`.
+
+**É possível modificar apenas tipos específicos de módulos VBA?**  
+Sim, você pode adicionar verificações condicionais aos módulos de destino com base em seus nomes ou outras propriedades.
+
+**O que acontece se a string especificada não for encontrada no código do módulo?**  
+O código permanece inalterado, pois nenhuma substituição é executada sem uma correspondência.
+
+**Posso modificar referências de projetos VBA usando Aspose.Cells?**  
+Embora a manipulação direta de referências não seja suportada, você pode ajustar programaticamente os códigos dos módulos para alterar o comportamento indiretamente.
 
 ## Recursos
 - [Documentação do Aspose.Cells para .NET](https://reference.aspose.com/cells/net/)

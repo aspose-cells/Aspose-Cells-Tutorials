@@ -115,16 +115,22 @@ workbook.Save(outputDir + "AutoFittedColumns_out.xlsx");
 Door Aspose.Cells voor .NET in uw projecten te integreren, kunt u de presentatiemogelijkheden van Excel moeiteloos verbeteren. Of het nu gaat om het insluiten van rijke HTML-inhoud of het automatisch aanpassen van kolombreedtes, deze functies zorgen ervoor dat uw spreadsheets zowel functioneel als visueel aantrekkelijk zijn. 
 **Volgende stappen:** Experimenteer met andere Aspose.Cells-functionaliteiten om uw Excel-oplossingen verder aan te passen.
 ## FAQ-sectie
-1. **Wat is het belangrijkste voordeel van het gebruik van Aspose.Cells voor .NET?**
-   - Het maakt naadloze integratie van rijke inhoud in Excel-bestanden mogelijk via een programma.
-2. **Kan ik HTML-stijlen in alle Excel-versies gebruiken?**
-   - De `HtmlString` Deze functie werkt met Excel 2007 en later, waarin RTF-opmaak wordt ondersteund.
-3. **Hoe ga ik om met grote datasets met Aspose.Cells?**
-   - Gebruik batchverwerking en bewaak het resourcegebruik om de prestaties te optimaliseren.
-4. **Is er een licentie vereist voor het gebruik van Aspose.Cells in productie?**
-   - Ja, voor langdurig gebruik na de gratis proefperiode hebt u een geldige licentie nodig.
-5. **Waar kan ik aanvullende informatie over Aspose.Cells vinden?**
-   - Bezoek [Aspose-documentatie](https://reference.aspose.com/cells/net/) en verken het communityforum voor ondersteuning.
+
+**Wat is het belangrijkste voordeel van het gebruik van Aspose.Cells voor .NET?**  
+Het maakt naadloze integratie van rijke inhoud in Excel-bestanden mogelijk via een programma.
+
+**Kan ik HTML-stijlen in alle Excel-versies gebruiken?**  
+De `HtmlString` Deze functie werkt met Excel 2007 en later, waarin RTF-opmaak wordt ondersteund.
+
+**Hoe ga ik om met grote datasets met Aspose.Cells?**  
+Gebruik batchverwerking en bewaak het resourcegebruik om de prestaties te optimaliseren.
+
+**Is er een licentie vereist voor het gebruik van Aspose.Cells in productie?**  
+Ja, voor langdurig gebruik na de gratis proefperiode hebt u een geldige licentie nodig.
+
+**Waar kan ik aanvullende informatie over Aspose.Cells vinden?**  
+Bezoek [Aspose-documentatie](https://reference.aspose.com/cells/net/) en verken het communityforum voor ondersteuning.
+
 ## Bronnen
 - **Documentatie:** https://reference.aspose.com/cells/net/
 - **Downloaden:** https://releases.aspose.com/cells/net/

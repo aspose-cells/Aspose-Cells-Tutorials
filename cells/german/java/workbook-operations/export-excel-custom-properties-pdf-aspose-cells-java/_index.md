@@ -131,20 +131,21 @@ Sie haben gelernt, wie Sie benutzerdefinierte Eigenschaften aus einer Excel-Date
 **Nächste Schritte**: Experimentieren Sie mit anderen Aspose.Cells-Funktionen, um die Fähigkeiten Ihrer Java-Anwendungen zu erweitern.
 
 ## FAQ-Bereich
-1. **Was ist der Unterschied zwischen benutzerdefinierten Eigenschaften in Excel und Standardeigenschaften?**
-   - Benutzerdefinierte Eigenschaften sind benutzerdefinierte Metadatenfelder, die für bestimmte Informationen hinzugefügt werden, während Standardeigenschaften integrierte Details wie Autor und Titel enthalten.
-   
-2. **Wie kann ich große Excel-Dateien mit Aspose.Cells effizient verarbeiten?**
-   - Verwenden Sie Speicherverwaltungstechniken wie das sofortige Entsorgen von Objekten, um eine übermäßige Speichernutzung zu verhindern.
 
-3. **Kann ich benutzerdefinierte Eigenschaften mit einer Testversion von Aspose.Cells exportieren?**
-   - Ja, aber ohne die Anwendung einer gültigen Lizenzdatei können einige Funktionen eingeschränkt sein.
+**Was ist der Unterschied zwischen benutzerdefinierten Eigenschaften in Excel und Standardeigenschaften?**  
+Benutzerdefinierte Eigenschaften sind benutzerdefinierte Metadatenfelder, die für bestimmte Informationen hinzugefügt werden, während Standardeigenschaften integrierte Details wie Autor und Titel enthalten.
 
-4. **Welche Vorteile bietet der Export von Excel-Metadaten in PDF?**
-   - Es bietet ein nicht editierbares Format zum Teilen und Archivieren von Metadaten und gewährleistet so die Konsistenz über verschiedene Plattformen hinweg.
+**Wie kann ich große Excel-Dateien mit Aspose.Cells effizient verarbeiten?**  
+Verwenden Sie Speicherverwaltungstechniken wie das sofortige Entsorgen von Objekten, um eine übermäßige Speichernutzung zu verhindern.
 
-5. **Ist es möglich, diesen Prozess im Batchmodus zu automatisieren?**
-   - Absolut! Sie können diese Schritte in Java skripten, um mehrere Dateien programmgesteuert zu verarbeiten.
+**Kann ich benutzerdefinierte Eigenschaften mit einer Testversion von Aspose.Cells exportieren?**  
+Ja, aber ohne die Anwendung einer gültigen Lizenzdatei können einige Funktionen eingeschränkt sein.
+
+**Welche Vorteile bietet der Export von Excel-Metadaten in PDF?**  
+Es bietet ein nicht editierbares Format zum Teilen und Archivieren von Metadaten und gewährleistet so die Konsistenz über verschiedene Plattformen hinweg.
+
+**Ist es möglich, diesen Prozess im Batchmodus zu automatisieren?**  
+Absolut! Sie können diese Schritte in Java skripten, um mehrere Dateien programmgesteuert zu verarbeiten.
 
 ## Ressourcen
 - [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/java/)

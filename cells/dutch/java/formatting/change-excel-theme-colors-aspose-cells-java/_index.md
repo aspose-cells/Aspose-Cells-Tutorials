@@ -170,16 +170,21 @@ In deze tutorial hebben we onderzocht hoe je themakleuren in Excel kunt wijzigen
 De volgende stappen omvatten het experimenteren met andere functies van Aspose.Cells of het integreren van deze wijzigingen in uw bestaande projecten. Overweeg om aanvullende functionaliteiten te verkennen, zoals diagrammanipulatie of formuleberekeningen.
 
 ## FAQ-sectie
-1. **Welke Java-versies zijn compatibel met Aspose.Cells?**
-   - Aspose.Cells voor Java is compatibel met JDK 8 en hoger.
-2. **Hoe verkrijg ik een tijdelijke licentie voor Aspose.Cells?**
-   - Vraag een tijdelijke vergunning aan [hier](https://purchase.aspose.com/temporary-license/).
-3. **Kunnen thema-kleuren op meerdere bladen tegelijk worden gewijzigd?**
-   - Ja, door elk werkblad te doorlopen en de wijzigingen toe te passen.
-4. **Wat zijn enkele veelvoorkomende problemen bij het programmatisch wijzigen van Excel-bestanden?**
-   - Veelvoorkomende problemen zijn onder meer bestandsbeschadiging als de werkmap niet correct wordt opgeslagen, of geheugenfouten bij grote bestanden.
-5. **Is er een manier om een voorbeeld van themawijzigingen te bekijken voordat ik het document opsla?**
-   - Hoewel Aspose.Cells geen directe voorvertoning biedt, kunt u tijdelijke versies van uw Excel-bestand opslaan voor testdoeleinden.
+
+**Welke Java-versies zijn compatibel met Aspose.Cells?**  
+Aspose.Cells voor Java is compatibel met JDK 8 en hoger.
+
+**Hoe verkrijg ik een tijdelijke licentie voor Aspose.Cells?**  
+Vraag een tijdelijke vergunning aan [hier](https://purchase.aspose.com/temporary-license/).
+
+**Kunnen thema-kleuren op meerdere bladen tegelijk worden gewijzigd?**  
+Ja, door elk werkblad te doorlopen en de wijzigingen toe te passen.
+
+**Wat zijn enkele veelvoorkomende problemen bij het programmatisch wijzigen van Excel-bestanden?**  
+Veelvoorkomende problemen zijn onder meer bestandsbeschadiging als de werkmap niet correct wordt opgeslagen, of geheugenfouten bij grote bestanden.
+
+**Is er een manier om een voorbeeld van themawijzigingen te bekijken voordat ik het document opsla?**  
+Hoewel Aspose.Cells geen directe voorvertoning biedt, kunt u tijdelijke versies van uw Excel-bestand opslaan voor testdoeleinden.
 
 ## Bronnen
 - [Aspose.Cells-documentatie](https://reference.aspose.com/cells/java/)

@@ -143,20 +143,20 @@ Gotowy, aby zacząć zapisywać swoje skoroszyty w różnych formatach? Wypróbu
 
 ## Sekcja FAQ
 
-1. **Jak skonfigurować Aspose.Cells dla Java w moim systemie?**
-   - Postępuj zgodnie z instrukcjami konfiguracji Maven lub Gradle podanymi powyżej.
+**Jak skonfigurować Aspose.Cells dla Java w moim systemie?**  
+Postępuj zgodnie z instrukcjami konfiguracji Maven lub Gradle podanymi powyżej.
 
-2. **Czy mogę zapisać pliki Excela w niestandardowych formatach, używając Aspose.Cells?**
-   - Tak, Aspose.Cells obsługuje różne standardowe i niestandardowe formaty.
+**Czy mogę zapisać pliki Excela w niestandardowych formatach, używając Aspose.Cells?**  
+Tak, Aspose.Cells obsługuje różne standardowe i niestandardowe formaty.
 
-3. **Co zrobić, jeśli podczas zapisywania pliku pojawi się błąd?**
-   - Sprawdź, czy wszystkie zależności są poprawnie skonfigurowane i czy licencja jest poprawnie skonfigurowana.
+**Co zrobić, jeśli podczas zapisywania pliku pojawi się błąd?**  
+Sprawdź, czy wszystkie zależności są poprawnie skonfigurowane i czy licencja jest poprawnie skonfigurowana.
 
-4. **Czy Aspose.Cells nadaje się do dużych plików Excela?**
-   - Oczywiście, przy zastosowaniu odpowiednich technik zarządzania pamięcią, radzi sobie wydajnie z dużymi plikami.
+**Czy Aspose.Cells nadaje się do dużych plików Excela?**  
+Oczywiście, przy zastosowaniu odpowiednich technik zarządzania pamięcią, radzi sobie wydajnie z dużymi plikami.
 
-5. **Gdzie mogę znaleźć więcej informacji o funkcjach Aspose.Cells?**
-   - Odwiedź [Aspose.Cells Dokumentacja Java](https://reference.aspose.com/cells/java/) aby uzyskać kompleksowe przewodniki i przykłady.
+**Gdzie mogę znaleźć więcej informacji o funkcjach Aspose.Cells?**  
+Odwiedź [Aspose.Cells Dokumentacja Java](https://reference.aspose.com/cells/java/) aby uzyskać kompleksowe przewodniki i przykłady.
 
 ## Zasoby
 - **Dokumentacja**: [Aspose.Cells Dokumentacja Java](https://reference.aspose.com/cells/java/)

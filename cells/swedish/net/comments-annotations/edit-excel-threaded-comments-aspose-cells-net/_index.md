@@ -162,20 +162,20 @@ Att redigera trådade kommentarer i Excel med Aspose.Cells förenklar samarbete 
 
 ## FAQ-sektion
 
-1. **Vad är fördelen med att använda Aspose.Cells för att redigera trådade kommentarer?**
-   - Automatiserar repetitiva uppgifter, vilket sparar tid och minskar fel jämfört med manuella redigeringar.
-   
-2. **Kan jag redigera flera trådade kommentarer samtidigt?**
-   - Även om den här handledningen fokuserar på kommentarer i enskilda celler kan du loopa igenom celler eller kalkylblad för att tillämpa liknande logik.
+**Vad är fördelen med att använda Aspose.Cells för att redigera trådade kommentarer?**  
+Automatiserar repetitiva uppgifter, vilket sparar tid och minskar fel jämfört med manuella redigeringar.
 
-3. **Är Aspose.Cells .NET kompatibelt med alla Excel-filformat?**
-   - Ja, den stöder olika format som XLSX, XLS och CSV.
-   
-4. **Hur hanterar jag licensiering för en kommersiell applikation?**
-   - Köp en fullständig licens via [Aspose köpsida](https://purchase.aspose.com/buy).
+**Kan jag redigera flera trådade kommentarer samtidigt?**  
+Även om den här handledningen fokuserar på kommentarer i enskilda celler kan du loopa igenom celler eller kalkylblad för att tillämpa liknande logik.
 
-5. **Vad händer om mina trådade kommentarer behöver nås av användare med olika versioner av Excel?**
-   - Aspose.Cells säkerställer kompatibilitet mellan olika Excel-versioner och erbjuder konsekvent funktionalitet.
+**Är Aspose.Cells .NET kompatibelt med alla Excel-filformat?**  
+Ja, den stöder olika format som XLSX, XLS och CSV.
+
+**Hur hanterar jag licensiering för en kommersiell applikation?**  
+Köp en fullständig licens via [Aspose köpsida](https://purchase.aspose.com/buy).
+
+**Vad händer om mina trådade kommentarer behöver nås av användare med olika versioner av Excel?**  
+Aspose.Cells säkerställer kompatibilitet mellan olika Excel-versioner och erbjuder konsekvent funktionalitet.
 
 ## Resurser
 

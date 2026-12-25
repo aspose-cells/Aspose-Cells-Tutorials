@@ -160,16 +160,20 @@ Gotowy na więcej? Spróbuj wdrożyć to rozwiązanie w swoim następnym projekc
 
 ## Sekcja FAQ
 
-1. **Jak zainstalować Aspose.Cells dla Java za pomocą Maven?**  
-   Dodaj podany powyżej fragment kodu zależności do swojego `pom.xml`.
-2. **Czym jest 'ListObject' w Aspose.Cells?**  
-   Obiekt ListObject reprezentuje tabelę lub listę w arkuszu kalkulacyjnym programu Excel.
-3. **Czy mogę modyfikować wiele tabel w skoroszycie?**  
-   Tak, powtórz `worksheet.getListObjects()` aby uzyskać dostęp i modyfikować każdą tabelę.
-4. **Jak wydajnie obsługiwać duże skoroszyty?**  
-   Używaj funkcji zbierania śmieci Javy i przetwarzaj dane w blokach, o ile to możliwe.
-5. **Gdzie mogę znaleźć więcej dokumentacji na temat Aspose.Cells dla Java?**  
-   Odwiedź [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/java/) aby uzyskać kompleksowe przewodniki i odniesienia do API.
+**Jak zainstalować Aspose.Cells dla Java za pomocą Maven?**  
+Dodaj podany powyżej fragment kodu zależności do swojego `pom.xml`.
+
+**Czym jest 'ListObject' w Aspose.Cells?**  
+Obiekt ListObject reprezentuje tabelę lub listę w arkuszu kalkulacyjnym programu Excel.
+
+**Czy mogę modyfikować wiele tabel w skoroszycie?**  
+Tak, powtórz `worksheet.getListObjects()` aby uzyskać dostęp i modyfikować każdą tabelę.
+
+**Jak wydajnie obsługiwać duże skoroszyty?**  
+Używaj funkcji zbierania śmieci Javy i przetwarzaj dane w blokach, o ile to możliwe.
+
+**Gdzie mogę znaleźć więcej dokumentacji na temat Aspose.Cells dla Java?**  
+Odwiedź [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/java/) aby uzyskać kompleksowe przewodniki i odniesienia do API.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/cells/java/)

@@ -150,20 +150,21 @@ Como próximos passos, considere explorar outros recursos do Aspose.Cells, como 
 **Experimente:** Implemente esta solução em seu próximo projeto e experimente os benefícios em primeira mão!
 
 ## Seção de perguntas frequentes (H2)
-1. **O que é Aspose.Cells?**
-   - Aspose.Cells para Java é uma biblioteca para gerenciar arquivos do Excel programaticamente, sem precisar instalar o Microsoft Office.
 
-2. **Posso copiar configurações de página entre pastas de trabalho?**
-   - Sim, métodos semelhantes podem ser usados para transferir configurações entre diferentes instâncias de pasta de trabalho.
+**O que é Aspose.Cells?**  
+Aspose.Cells para Java é uma biblioteca para gerenciar arquivos do Excel programaticamente, sem precisar instalar o Microsoft Office.
 
-3. **Esse recurso está disponível em outras linguagens de programação?**
-   - Aspose.Cells oferece funcionalidades semelhantes em .NET, C++ e muito mais.
+**Posso copiar configurações de página entre pastas de trabalho?**  
+Sim, métodos semelhantes podem ser usados para transferir configurações entre diferentes instâncias de pasta de trabalho.
 
-4. **Quais são os requisitos de sistema para usar o Aspose.Cells Java?**
-   - Requer JDK 8 ou superior; não há dependências específicas de sistema operacional, pois ele é executado em qualquer plataforma com suporte a Java.
+**Esse recurso está disponível em outras linguagens de programação?**  
+Aspose.Cells oferece funcionalidades semelhantes em .NET, C++ e muito mais.
 
-5. **Como lidar com erros durante a cópia da configuração de página?**
-   - Implemente o tratamento de exceções em torno de operações importantes para gerenciar possíveis problemas com elegância.
+**Quais são os requisitos de sistema para usar o Aspose.Cells Java?**  
+Requer JDK 8 ou superior; não há dependências específicas de sistema operacional, pois ele é executado em qualquer plataforma com suporte a Java.
+
+**Como lidar com erros durante a cópia da configuração de página?**  
+Implemente o tratamento de exceções em torno de operações importantes para gerenciar possíveis problemas com elegância.
 
 ## Recursos
 - **Documentação:** [Referência Java Aspose.Cells](https://reference.aspose.com/cells/java/)

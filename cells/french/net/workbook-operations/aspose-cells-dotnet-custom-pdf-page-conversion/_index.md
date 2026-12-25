@@ -130,16 +130,21 @@ Vous avez appris à utiliser Aspose.Cells pour .NET pour la conversion de pages 
 Expérimentez d’autres fonctionnalités telles que l’exportation de graphiques ou le calcul de formules lors des conversions pour améliorer davantage vos applications.
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Cells ?**
-   - Une bibliothèque robuste pour la manipulation de feuilles de calcul dans .NET, permettant la gestion de fichiers Excel sans Microsoft Office.
-2. **Puis-je convertir des fichiers Excel en PDF sans que le package Excel complet soit installé ?**
-   - Oui, Aspose.Cells permet un travail programmatique avec des fichiers Excel sans avoir besoin d'installer Excel sur votre machine.
-3. **Comment gérer de grands ensembles de données lors de la conversion ?**
-   - Utilisez des techniques efficaces de gestion de la mémoire et de traitement par lots pour des performances optimales.
-4. **Y a-t-il une limite au nombre de pages que je peux convertir ?**
-   - Aucune limite inhérente, mais tenez compte des contraintes de ressources avec des fichiers très volumineux.
-5. **Aspose.Cells peut-il être utilisé dans des applications cloud ?**
-   - Oui, Aspose propose des API cloud qui s'intègrent parfaitement aux flux de travail basés sur le cloud.
+
+**Qu'est-ce qu'Aspose.Cells ?**  
+Une bibliothèque robuste pour la manipulation de feuilles de calcul dans .NET, permettant la gestion de fichiers Excel sans Microsoft Office.
+
+**Puis-je convertir des fichiers Excel en PDF sans que le package Excel complet soit installé ?**  
+Oui, Aspose.Cells permet un travail programmatique avec des fichiers Excel sans avoir besoin d'installer Excel sur votre machine.
+
+**Comment gérer de grands ensembles de données lors de la conversion ?**  
+Utilisez des techniques efficaces de gestion de la mémoire et de traitement par lots pour des performances optimales.
+
+**Y a-t-il une limite au nombre de pages que je peux convertir ?**  
+Aucune limite inhérente, mais tenez compte des contraintes de ressources avec des fichiers très volumineux.
+
+**Aspose.Cells peut-il être utilisé dans des applications cloud ?**  
+Oui, Aspose propose des API cloud qui s'intègrent parfaitement aux flux de travail basés sur le cloud.
 
 ## Ressources
 - [Documentation Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

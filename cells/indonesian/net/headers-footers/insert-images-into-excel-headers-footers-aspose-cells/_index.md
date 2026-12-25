@@ -151,20 +151,20 @@ Langkah selanjutnya termasuk bereksperimen dengan konfigurasi header/footer yang
 
 ## GYIK szekció
 
-1. **Bisakah saya menggunakan metode ini di semua versi .NET?**
-   - Ya, tetapi pastikan kompatibilitas dengan versi Aspose.Cells Anda.
-   
-2. **Apa batasan ukuran gambar?**
-   - Tidak ada batasan yang ketat, tetapi gambar yang lebih besar dapat memengaruhi kinerja.
+**Bisakah saya menggunakan metode ini di semua versi .NET?**  
+Ya, tetapi pastikan kompatibilitas dengan versi Aspose.Cells Anda.
 
-3. **Bagaimana cara menambahkan gambar ke footer, bukan ke header?**
-   - Használat `SetFooterPicture` dan metode terkait secara serupa.
+**Apa batasan ukuran gambar?**  
+Tidak ada batasan yang ketat, tetapi gambar yang lebih besar dapat memengaruhi kinerja.
 
-4. **Apakah mungkin untuk mengotomatiskan proses ini untuk beberapa lembar?**
-   - Ya, ulangi melalui koleksi lembar kerja buku kerja.
+**Bagaimana cara menambahkan gambar ke footer, bukan ke header?**  
+Használat `SetFooterPicture` dan metode terkait secara serupa.
 
-5. **Bagaimana jika gambar saya tidak ditampilkan dengan benar?**
-   - Periksa ulang jalurnya dan pastikan array byte Anda tidak kosong atau rusak.
+**Apakah mungkin untuk mengotomatiskan proses ini untuk beberapa lembar?**  
+Ya, ulangi melalui koleksi lembar kerja buku kerja.
+
+**Bagaimana jika gambar saya tidak ditampilkan dengan benar?**  
+Periksa ulang jalurnya dan pastikan array byte Anda tidak kosong atau rusak.
 
 ## Erőforrás
 

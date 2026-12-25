@@ -113,16 +113,21 @@ Dans ce guide, nous avons exploré comment enrichir vos fichiers Excel avec des 
 **Prochaines étapes**: Expérimentez en ajoutant d'autres types de contrôles ou explorez les fonctionnalités avancées d'Aspose.Cells pour améliorer davantage vos projets.
 
 ## Section FAQ
-1. **Comment installer Aspose.Cells pour un projet .NET Core ?**
-   - Utilisez le `.NET CLI` commande: `dotnet add package Aspose.Cells`.
-2. **Puis-je lier plusieurs cellules à une case à cocher ?**
-   - Bien que vous ne puissiez pas lier directement plusieurs cellules, vous pouvez utiliser VBA ou des scripts pour obtenir des fonctionnalités similaires.
-3. **Que faire si ma case à cocher n’apparaît pas dans Excel ?**
-   - Vérifiez que l’index de votre feuille de calcul est correct et assurez-vous que les dimensions permettent une visibilité dans la plage visible de la feuille de calcul.
-4. **Y a-t-il une limite au nombre de cases à cocher que je peux ajouter ?**
-   - Il n'y a pas de limites explicites, mais les performances peuvent se dégrader avec des contrôles excessifs ; gérez les ressources judicieusement.
-5. **Aspose.Cells pour .NET peut-il fonctionner hors ligne ?**
-   - Oui, une fois installé et sous licence, vous pouvez l'utiliser sans connexion Internet.
+
+**Comment installer Aspose.Cells pour un projet .NET Core ?**  
+Utilisez le `.NET CLI` commande: `dotnet add package Aspose.Cells`.
+
+**Puis-je lier plusieurs cellules à une case à cocher ?**  
+Bien que vous ne puissiez pas lier directement plusieurs cellules, vous pouvez utiliser VBA ou des scripts pour obtenir des fonctionnalités similaires.
+
+**Que faire si ma case à cocher n’apparaît pas dans Excel ?**  
+Vérifiez que l’index de votre feuille de calcul est correct et assurez-vous que les dimensions permettent une visibilité dans la plage visible de la feuille de calcul.
+
+**Y a-t-il une limite au nombre de cases à cocher que je peux ajouter ?**  
+Il n'y a pas de limites explicites, mais les performances peuvent se dégrader avec des contrôles excessifs ; gérez les ressources judicieusement.
+
+**Aspose.Cells pour .NET peut-il fonctionner hors ligne ?**  
+Oui, une fois installé et sous licence, vous pouvez l'utiliser sans connexion Internet.
 
 ## Ressources
 - [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/)

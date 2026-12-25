@@ -141,20 +141,20 @@ Bạn đã học cách khởi tạo sổ làm việc và áp dụng kiểu chỉ
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Cells dành cho .NET là gì?**
-   - Một thư viện cho phép các nhà phát triển đọc, ghi và thao tác các tệp Excel theo chương trình trong các ứng dụng .NET.
+**Aspose.Cells dành cho .NET là gì?**  
+Một thư viện cho phép các nhà phát triển đọc, ghi và thao tác các tệp Excel theo chương trình trong các ứng dụng .NET.
 
-2. **Làm thế nào để áp dụng kiểu chữ mũ thay vì chữ chỉ số dưới?**
-   - Đặt `style.Font.IsSuperscript` tài sản để `true`.
+**Làm thế nào để áp dụng kiểu chữ mũ thay vì chữ chỉ số dưới?**  
+Đặt `style.Font.IsSuperscript` tài sản để `true`.
 
-3. **Aspose.Cells có thể xử lý các tệp Excel lớn một cách hiệu quả không?**
-   - Có, với kỹ thuật quản lý bộ nhớ và xử lý hàng loạt phù hợp.
+**Aspose.Cells có thể xử lý các tệp Excel lớn một cách hiệu quả không?**  
+Có, với kỹ thuật quản lý bộ nhớ và xử lý hàng loạt phù hợp.
 
-4. **Có phiên bản miễn phí của Aspose.Cells dành cho .NET không?**
-   - Có sẵn giấy phép dùng thử có giới hạn, nhưng cần phải có giấy phép trả phí để có đầy đủ chức năng trong môi trường sản xuất.
+**Có phiên bản miễn phí của Aspose.Cells dành cho .NET không?**  
+Có sẵn giấy phép dùng thử có giới hạn, nhưng cần phải có giấy phép trả phí để có đầy đủ chức năng trong môi trường sản xuất.
 
-5. **Làm thế nào để chuyển đổi tệp Excel sang định dạng khác bằng Aspose.Cells?**
-   - Sử dụng `Workbook.Save()` phương pháp có định dạng đầu ra mong muốn được chỉ định.
+**Làm thế nào để chuyển đổi tệp Excel sang định dạng khác bằng Aspose.Cells?**  
+Sử dụng `Workbook.Save()` phương pháp có định dạng đầu ra mong muốn được chỉ định.
 
 ## Tài nguyên
 

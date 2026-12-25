@@ -158,18 +158,6 @@ Teraz opanowałeś **jak skopiować wykres** między arkuszami przy użyciu Aspo
 
 Gotowy, aby zastosować swoją wiedzę w praktyce? [Spróbuj wdrożyć rozwiązanie teraz](https://reference.aspose.com/cells/java/).
 
-## Sekcja FAQ
-1. **Do czego służy Aspose.Cells for Java?**  
-   - To biblioteka umożliwiająca programowe tworzenie, modyfikowanie i konwertowanie plików Excel.  
-2. **Czy mogę używać Aspose.Cells w aplikacjach komercyjnych?**  
-   - Tak, ale upewnij się, że posiadasz odpowiednią licencję.  
-3. **Jak obsługiwać duże pliki Excel przy użyciu Aspose.Cells?**  
-   - Stosuj techniki zarządzania pamięcią, takie jak usuwanie nieużywanych obiektów.  
-4. **Czy możliwe jest kopiowanie wykresów między skoroszytami?**  
-   - Choć ten poradnik opisuje kopiowanie w obrębie jednego skoroszytu, podobne metody mają zastosowanie przy operacjach między skoroszytami.  
-5. **Jakie są wymagania systemowe dla Aspose.Cells?**  
-   - Kompatybilny Java SDK oraz IDE wspierające rozwój w Javie.
-
 ## Najczęściej zadawane pytania
 
 **P: Czy metoda `addCopy` zachowuje formatowanie wykresu?**  
@@ -186,6 +174,21 @@ Gotowy, aby zastosować swoją wiedzę w praktyce? [Spróbuj wdrożyć rozwiąza
 
 **P: Jakie wersje Javy są obsługiwane?**  
 **O:** Aspose.Cells for Java obsługuje JDK 8 i nowsze.
+
+**P: Do czego służy Aspose.Cells for Java?**  
+**O:** To biblioteka umożliwiająca programowe tworzenie, modyfikowanie i konwertowanie plików Excel.  
+
+**P: Czy mogę używać Aspose.Cells w aplikacjach komercyjnych?**  
+**O:** Tak, ale upewnij się, że posiadasz odpowiednią licencję.  
+
+**P: Jak obsługiwać duże pliki Excel przy użyciu Aspose.Cells?**  
+**O:** Stosuj techniki zarządzania pamięcią, takie jak usuwanie nieużywanych obiektów.  
+
+**P: Czy możliwe jest kopiowanie wykresów między skoroszytami?**  
+**O:** Choć ten poradnik opisuje kopiowanie w obrębie jednego skoroszytu, podobne metody mają zastosowanie przy operacjach między skoroszytami.  
+
+**P: Jakie są wymagania systemowe dla Aspose.Cells?**  
+**O:** Kompatybilny Java SDK oraz IDE wspierające rozwój w Javie.
 
 ## Zasoby
 - [Aspose.Cells Documentation](https://reference.aspose.com/cells/java/)

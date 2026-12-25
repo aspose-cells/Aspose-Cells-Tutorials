@@ -131,20 +131,20 @@ Prêt à aller plus loin ? Essayez d'intégrer ces solutions à vos projets !
 
 ## Section FAQ
 
-1. **Comment gérer efficacement des fichiers Excel volumineux contenant des hyperliens ?**
-   - Utilisez les méthodes efficaces en termes de mémoire d’Aspose et traitez les données par lots plus petits.
+**Comment gérer efficacement des fichiers Excel volumineux contenant des hyperliens ?**  
+Utilisez les méthodes efficaces en termes de mémoire d’Aspose et traitez les données par lots plus petits.
 
-2. **Puis-je modifier plusieurs hyperliens à la fois ?**
-   - Oui, parcourez le `Hyperlink[]` tableau pour appliquer des modifications sur une plage.
+**Puis-je modifier plusieurs hyperliens à la fois ?**  
+Oui, parcourez le `Hyperlink[]` tableau pour appliquer des modifications sur une plage.
 
-3. **Que faire si ma plage d’hyperliens est dynamique ?**
-   - Utilisez des méthodes de feuille de calcul pour déterminer les plages de manière dynamique en fonction de vos critères.
+**Que faire si ma plage d’hyperliens est dynamique ?**  
+Utilisez des méthodes de feuille de calcul pour déterminer les plages de manière dynamique en fonction de vos critères.
 
-4. **Existe-t-il un support pour d’autres formats de feuille de calcul ?**
-   - Aspose.Cells prend en charge divers formats, notamment CSV, PDF, etc.
+**Existe-t-il un support pour d’autres formats de feuille de calcul ?**  
+Aspose.Cells prend en charge divers formats, notamment CSV, PDF, etc.
 
-5. **Comment résoudre les problèmes courants liés aux hyperliens dans Aspose.Cells ?**
-   - Consultez la documentation officielle et les forums pour obtenir des conseils sur les messages d’erreur ou les comportements inattendus.
+**Comment résoudre les problèmes courants liés aux hyperliens dans Aspose.Cells ?**  
+Consultez la documentation officielle et les forums pour obtenir des conseils sur les messages d’erreur ou les comportements inattendus.
 
 ## Ressources
 

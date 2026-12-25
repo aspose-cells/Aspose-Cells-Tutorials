@@ -139,16 +139,21 @@ W tym samouczku opisano, jak tworzyć i manipulować skoroszytami za pomocą Asp
 - Zapoznaj się z dokumentacją Aspose.Cells, aby poznać zaawansowane funkcje, takie jak obliczenia formuł i tabele przestawne.
 
 ## Sekcja FAQ
-1. **Czy mogę używać Aspose.Cells bez licencji?**
-   - Tak, można używać go w trybie próbnym, jednak ma on ograniczenia co do możliwości przetwarzania.
-2. **Jak obsługiwać duże zbiory danych za pomocą Aspose.Cells?**
-   - Rozważ optymalizację struktury danych i skorzystaj z efektywnych praktyk zarządzania pamięcią.
-3. **Czy można tworzyć wykresy w skoroszycie?**
-   - Oczywiście! Aspose.Cells obsługuje tworzenie wykresów, umożliwiając skuteczną wizualizację danych.
-4. **Czy wiele arkuszy można jednocześnie zapisać w formacie SVG?**
-   - Każdy arkusz musi zostać osobno ustawiony jako aktywny przed zapisaniem go w formacie SVG.
-5. **Jakie są najczęstsze pułapki przy korzystaniu z Aspose.Cells w Javie?**
-   - Zapomnienie o zarządzaniu pamięcią może doprowadzić do wycieków zasobów, dlatego należy zadbać o prawidłowe usuwanie obiektów skoroszytu.
+
+**Czy mogę używać Aspose.Cells bez licencji?**  
+Tak, można używać go w trybie próbnym, jednak ma on ograniczenia co do możliwości przetwarzania.
+
+**Jak obsługiwać duże zbiory danych za pomocą Aspose.Cells?**  
+Rozważ optymalizację struktury danych i skorzystaj z efektywnych praktyk zarządzania pamięcią.
+
+**Czy można tworzyć wykresy w skoroszycie?**  
+Oczywiście! Aspose.Cells obsługuje tworzenie wykresów, umożliwiając skuteczną wizualizację danych.
+
+**Czy wiele arkuszy można jednocześnie zapisać w formacie SVG?**  
+Każdy arkusz musi zostać osobno ustawiony jako aktywny przed zapisaniem go w formacie SVG.
+
+**Jakie są najczęstsze pułapki przy korzystaniu z Aspose.Cells w Javie?**  
+Zapomnienie o zarządzaniu pamięcią może doprowadzić do wycieków zasobów, dlatego należy zadbać o prawidłowe usuwanie obiektów skoroszytu.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/cells/java/)

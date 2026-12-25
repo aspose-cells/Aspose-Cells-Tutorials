@@ -150,20 +150,20 @@ Készen áll a megoldások megvalósítására? Kezdje a szükséges fájlok let
 
 ## GYIK szekció
 
-1. **Hogyan validálhatom a cellákat legördülő menük nélkül az Aspose.Cells használatával?**
-   - Más érvényesítési típusokat, például dátum- vagy számformátumokat is ellenőrizhet a cellatulajdonságokon belül.
+**Hogyan validálhatom a cellákat legördülő menük nélkül az Aspose.Cells használatával?**  
+Más érvényesítési típusokat, például dátum- vagy számformátumokat is ellenőrizhet a cellatulajdonságokon belül.
 
-2. **Mit tegyek, ha a munkalap neve helytelen?**
-   - Ellenőrizd a munkafüzetedet, hogy megbizonyosodj arról, hogy a helyes munkalapnevekre hivatkozol.
+**Mit tegyek, ha a munkalap neve helytelen?**  
+Ellenőrizd a munkafüzetedet, hogy megbizonyosodj arról, hogy a helyes munkalapnevekre hivatkozol.
 
-3. **Az Aspose.Cells hatékonyan tudja kezelni a nagy Excel fájlokat?**
-   - Igen, használok olyan funkciókat, mint `LoadOptions` csak a szükséges adatok betöltése, optimalizálva a teljesítményt.
+**Az Aspose.Cells hatékonyan tudja kezelni a nagy Excel fájlokat?**  
+Igen, használok olyan funkciókat, mint `LoadOptions` csak a szükséges adatok betöltése, optimalizálva a teljesítményt.
 
-4. **Szükséges kereskedelmi engedély a termelési felhasználáshoz?**
-   - Fejlesztéshez elegendő egy ideiglenes vagy próbalicenc; éles telepítéshez vásároljon licencet.
+**Szükséges kereskedelmi engedély a termelési felhasználáshoz?**  
+Fejlesztéshez elegendő egy ideiglenes vagy próbalicenc; éles telepítéshez vásároljon licencet.
 
-5. **Hogyan integrálhatom az Aspose.Cells-t más rendszerekkel?**
-   - Fedezze fel azokat az API-kat és könyvtárakat, amelyek lehetővé teszik az adatok Excelből más formátumokba, például JSON vagy XML formátumba exportálását, megkönnyítve az integrációt.
+**Hogyan integrálhatom az Aspose.Cells-t más rendszerekkel?**  
+Fedezze fel azokat az API-kat és könyvtárakat, amelyek lehetővé teszik az adatok Excelből más formátumokba, például JSON vagy XML formátumba exportálását, megkönnyítve az integrációt.
 
 ## Erőforrás
 

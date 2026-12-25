@@ -144,20 +144,20 @@ Kolejne kroki mogą obejmować zbadanie innych typów ostrzeżeń lub integracj�
 
 ## Sekcja FAQ
 
-1. **Czym jest ostrzeżenie o zamianie czcionek?**
-   - Wyświetla alert, gdy określona czcionka nie jest dostępna podczas konwersji i zamiast niej używana jest czcionka zamienna.
+**Czym jest ostrzeżenie o zamianie czcionek?**  
+Wyświetla alert, gdy określona czcionka nie jest dostępna podczas konwersji i zamiast niej używana jest czcionka zamienna.
 
-2. **Jak ubiegać się o tymczasową licencję na Aspose.Cells?**
-   - Uzyskaj tymczasową licencję od [Licencja tymczasowa Aspose](https://purchase.aspose.com/temporary-license/) i uwzględnij go w konfiguracji projektu.
+**Jak ubiegać się o tymczasową licencję na Aspose.Cells?**  
+Uzyskaj tymczasową licencję od [Licencja tymczasowa Aspose](https://purchase.aspose.com/temporary-license/) i uwzględnij go w konfiguracji projektu.
 
-3. **Czy mogę używać tej funkcji w przypadku innych formatów plików niż PDF?**
-   - Tak, podobne wywołania zwrotne można wykorzystać w przypadku różnych formatów wyjściowych obsługiwanych przez Aspose.Cells.
+**Czy mogę używać tej funkcji w przypadku innych formatów plików niż PDF?**  
+Tak, podobne wywołania zwrotne można wykorzystać w przypadku różnych formatów wyjściowych obsługiwanych przez Aspose.Cells.
 
-4. **Co powinienem zrobić, jeśli podczas konwersji nie wyświetlają się żadne ostrzeżenia?**
-   - Upewnij się, że `WarningCallback` jest poprawnie ustawiona w opcjach zapisu i sprawdź, czy faktycznie występują zamiany czcionek.
+**Co powinienem zrobić, jeśli podczas konwersji nie wyświetlają się żadne ostrzeżenia?**  
+Upewnij się, że `WarningCallback` jest poprawnie ustawiona w opcjach zapisu i sprawdź, czy faktycznie występują zamiany czcionek.
 
-5. **Gdzie mogę znaleźć więcej przykładów wykorzystania Aspose.Cells w Javie?**
-   - Wymeldować się [Dokumentacja Aspose](https://reference.aspose.com/cells/java/) aby uzyskać kompleksowe przewodniki i przykłady kodu.
+**Gdzie mogę znaleźć więcej przykładów wykorzystania Aspose.Cells w Javie?**  
+Wymeldować się [Dokumentacja Aspose](https://reference.aspose.com/cells/java/) aby uzyskać kompleksowe przewodniki i przykłady kodu.
 
 ## Zasoby
 

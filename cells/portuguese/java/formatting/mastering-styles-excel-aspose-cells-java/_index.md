@@ -109,16 +109,22 @@ Ao trabalhar com Aspose.Cells, considere estas dicas para otimizar o desempenho:
 Agora você domina a criação e a aplicação de estilos personalizados usando o Aspose.Cells para Java. Isso abre infinitas possibilidades para aprimorar seus arquivos do Excel programaticamente, tornando-os mais profissionais e fáceis de usar.
 Os próximos passos incluem explorar outros recursos do Aspose.Cells ou integrá-lo a sistemas maiores para automatizar ainda mais seus fluxos de trabalho. Experimente diferentes estilos e configurações para ver o que funciona melhor para suas necessidades.
 ## Seção de perguntas frequentes
-1. **Quais versões do Java são compatíveis com o Aspose.Cells?**
-   - JDK 8 ou superior é recomendado para desempenho ideal.
-2. **Como posso alterar a cor de fundo de uma célula?**
-   - Usar `style.setForegroundColor(Color.getYourChoice());` para definir cores específicas.
-3. **Posso aplicar vários estilos em uma pasta de trabalho?**
-   - Sim, você pode criar e aplicar diferentes objetos de estilo conforme necessário.
-4. **O Aspose.Cells é adequado para grandes conjuntos de dados?**
-   - Com certeza, com práticas adequadas de gerenciamento de memória.
-5. **Onde posso obter suporte se tiver problemas?**
-   - Visite o [Fórum Aspose.Cells](https://forum.aspose.com/c/cells/9) para assistência comunitária e profissional.
+
+**Quais versões do Java são compatíveis com o Aspose.Cells?**  
+JDK 8 ou superior é recomendado para desempenho ideal.
+
+**Como posso alterar a cor de fundo de uma célula?**  
+Usar `style.setForegroundColor(Color.getYourChoice());` para definir cores específicas.
+
+**Posso aplicar vários estilos em uma pasta de trabalho?**  
+Sim, você pode criar e aplicar diferentes objetos de estilo conforme necessário.
+
+**O Aspose.Cells é adequado para grandes conjuntos de dados?**  
+Com certeza, com práticas adequadas de gerenciamento de memória.
+
+**Onde posso obter suporte se tiver problemas?**  
+Visite o [Fórum Aspose.Cells](https://forum.aspose.com/c/cells/9) para assistência comunitária e profissional.
+
 ## Recursos
 - [Documentação](https://reference.aspose.com/cells/java/)
 - [Baixar Aspose.Cells](https://releases.aspose.com/cells/java/)

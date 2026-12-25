@@ -136,20 +136,20 @@ Console.WriteLine($"Is VBA Project Protected? {isProtectedAfter}");
 
 ## 常見問題部分
 
-1. **如何取得 Aspose.Cells 的臨時授權？**
-   - 訪問 [此連結](https://purchase.aspose.com/temporary-license/) 申請臨時執照。
+**如何取得 Aspose.Cells 的臨時授權？**  
+訪問 [此連結](https://purchase.aspose.com/temporary-license/) 申請臨時執照。
 
-2. **我可以在任何.NET應用程式中使用Aspose.Cells嗎？**
-   - 是的，它支援各種 .NET 應用程序，包括 Web 和桌面專案。
+**我可以在任何.NET應用程式中使用Aspose.Cells嗎？**  
+是的，它支援各種 .NET 應用程序，包括 Web 和桌面專案。
 
-3. **是否同時支援 32 位元和 64 位元平台？**
-   - 絕對地！ Aspose.Cells 可在不同的平台架構上無縫運作。
+**是否同時支援 32 位元和 64 位元平台？**  
+絕對地！ Aspose.Cells 可在不同的平台架構上無縫運作。
 
-4. **保護 VBA 專案有哪些好處？**
-   - 它可以防止未經授權的修改，確保資料的完整性和安全性。
+**保護 VBA 專案有哪些好處？**  
+它可以防止未經授權的修改，確保資料的完整性和安全性。
 
-5. **使用大型 Excel 檔案時如何優化效能？**
-   - 實施記憶體管理最佳實踐，例如及時處理未使用的物件。
+**使用大型 Excel 檔案時如何優化效能？**  
+實施記憶體管理最佳實踐，例如及時處理未使用的物件。
 
 ## 資源
 - [Aspose.Cells文檔](https://reference.aspose.com/cells/net/)

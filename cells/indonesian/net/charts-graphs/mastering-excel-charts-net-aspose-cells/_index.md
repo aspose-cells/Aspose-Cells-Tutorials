@@ -154,20 +154,20 @@ Langkah selanjutnya termasuk menjelajahi lebih banyak fitur Aspose.Cells, sepert
 
 ## GYIK szekció
 
-1. **Hogyan kezelhetek nagy Excel fájlokat az Aspose.Cells segítségével?**
-   - Gunakan teknik manajemen memori yang efisien dan proses data dalam potongan-potongan jika memungkinkan.
+**Hogyan kezelhetek nagy Excel fájlokat az Aspose.Cells segítségével?**  
+Gunakan teknik manajemen memori yang efisien dan proses data dalam potongan-potongan jika memungkinkan.
 
-2. **Bisakah saya mengubah properti bagan menggunakan Aspose.Cells?**
-   - Ya, Aspose.Cells menyediakan kemampuan manipulasi bagan yang luas.
+**Bisakah saya mengubah properti bagan menggunakan Aspose.Cells?**  
+Ya, Aspose.Cells menyediakan kemampuan manipulasi bagan yang luas.
 
-3. **Apakah instalasi Microsoft Office diperlukan untuk menggunakan Aspose.Cells?**
-   - Tidak, Aspose.Cells beroperasi secara independen dari Microsoft Office.
+**Apakah instalasi Microsoft Office diperlukan untuk menggunakan Aspose.Cells?**  
+Tidak, Aspose.Cells beroperasi secara independen dari Microsoft Office.
 
-4. **Milyen licencelési lehetőségek vannak az Aspose.Cells-hez?**
-   - Anda dapat memilih uji coba gratis, lisensi sementara, atau membeli lisensi penuh.
+**Milyen licencelési lehetőségek vannak az Aspose.Cells-hez?**  
+Anda dapat memilih uji coba gratis, lisensi sementara, atau membeli lisensi penuh.
 
-5. **Bagaimana cara memecahkan masalah saat memuat buku kerja?**
-   - Pastikan jalur berkas sudah benar dan periksa pengecualian apa pun yang muncul selama proses pemuatan.
+**Bagaimana cara memecahkan masalah saat memuat buku kerja?**  
+Pastikan jalur berkas sudah benar dan periksa pengecualian apa pun yang muncul selama proses pemuatan.
 
 ## Erőforrás
 

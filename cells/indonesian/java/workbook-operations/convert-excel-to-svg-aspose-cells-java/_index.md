@@ -168,13 +168,18 @@ Tutorial ini membahas cara mengonversi lembar Excel ke format SVG menggunakan As
 Cobalah menerapkan langkah-langkah ini dengan contoh buku kerja dari proyek Anda sendiri! Jelajahi lebih jauh dengan mengintegrasikan output SVG ke dalam aplikasi web atau alat desain.
 
 ## GYIK szekció
-1. **Apa itu Aspose.Cells untuk Java?**
-   - Pustaka untuk membaca, menulis, dan memanipulasi file Excel secara terprogram dalam Java.
-2. **Bagaimana cara memperoleh lisensi Aspose.Cells?**
-   - Anda bisa mendapatkan uji coba gratis atau membeli lisensi dari [Situs web Aspose](https://purchase.aspose.com/buy).
-3. **Bisakah SVG diskalakan tanpa kehilangan kualitas?**
-   - Ya, SVG berbasis vektor dan mempertahankan kejelasan gambar dalam skala apa pun.
-4. **Format apa yang didukung Aspose.Cells untuk keluaran?**
-   - Selain SVG, ia mendukung berbagai format gambar lain seperti PNG, JPEG, dan PDF.
-5. **Bagaimana cara menangani file Excel berukuran besar dalam penggunaan Java?**
-   - Optimalkan manajemen memori dan pertimbangkan pemrosesan batch untuk menangani file besar secara efisien.
+
+**Apa itu Aspose.Cells untuk Java?**  
+Pustaka untuk membaca, menulis, dan memanipulasi file Excel secara terprogram dalam Java.
+
+**Bagaimana cara memperoleh lisensi Aspose.Cells?**  
+Anda bisa mendapatkan uji coba gratis atau membeli lisensi dari [Situs web Aspose](https://purchase.aspose.com/buy).
+
+**Bisakah SVG diskalakan tanpa kehilangan kualitas?**  
+Ya, SVG berbasis vektor dan mempertahankan kejelasan gambar dalam skala apa pun.
+
+**Format apa yang didukung Aspose.Cells untuk keluaran?**  
+Selain SVG, ia mendukung berbagai format gambar lain seperti PNG, JPEG, dan PDF.
+
+**Bagaimana cara menangani file Excel berukuran besar dalam penggunaan Java?**  
+Optimalkan manajemen memori dan pertimbangkan pemrosesan batch untuk menangani file besar secara efisien.

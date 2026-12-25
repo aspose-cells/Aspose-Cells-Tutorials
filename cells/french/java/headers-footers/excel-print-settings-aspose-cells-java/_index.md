@@ -168,11 +168,15 @@ En maîtrisant ces fonctionnalités de configuration d'impression avec Aspose.Ce
 **Prochaines étapes**: Expérimentez différents paramètres pour voir leur impact sur vos cas d'utilisation spécifiques. Explorez les fonctionnalités plus avancées d'Aspose.Cells pour une personnalisation plus poussée.
 
 ## Section FAQ
-1. **Puis-je définir des zones d’impression de manière dynamique en fonction des données ?**
-   - Oui, vous pouvez déterminer et définir par programmation la zone d’impression à l’aide d’une logique pilotée par les données.
-2. **Comment gérer plusieurs feuilles de calcul avec différents paramètres d’impression ?**
-   - Vous pouvez parcourir chaque feuille de calcul de votre classeur et appliquer des paramètres d'impression spécifiques selon vos besoins.
-3. **Que faire si mon document imprimé ne semble pas correct ?**
-   - Vérifiez vos configurations d’impression, telles que la taille de la page, l’orientation et les marges, pour vous assurer qu’elles correspondent à vos attentes.
-4. **Aspose.Cells est-il adapté au traitement Excel à grande échelle ?**
-   - Absolument ! Il est conçu pour gérer efficacement de grands ensembles de données.
+
+**Puis-je définir des zones d’impression de manière dynamique en fonction des données ?**  
+Oui, vous pouvez déterminer et définir par programmation la zone d’impression à l’aide d’une logique pilotée par les données.
+
+**Comment gérer plusieurs feuilles de calcul avec différents paramètres d’impression ?**  
+Vous pouvez parcourir chaque feuille de calcul de votre classeur et appliquer des paramètres d'impression spécifiques selon vos besoins.
+
+**Que faire si mon document imprimé ne semble pas correct ?**  
+Vérifiez vos configurations d’impression, telles que la taille de la page, l’orientation et les marges, pour vous assurer qu’elles correspondent à vos attentes.
+
+**Aspose.Cells est-il adapté au traitement Excel à grande échelle ?**  
+Absolument ! Il est conçu pour gérer efficacement de grands ensembles de données.

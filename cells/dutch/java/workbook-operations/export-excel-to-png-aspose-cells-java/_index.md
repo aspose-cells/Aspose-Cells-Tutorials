@@ -143,16 +143,21 @@ Ontdek de extra functies van Aspose.Cells, zoals PDF-conversie of spreadsheetman
 **Oproep tot actie:** Probeer de oplossing vandaag nog uit en zie hoe het uw gegevensverwerkingsprocessen kan transformeren!
 
 ## FAQ-sectie
-1. **Wat is Aspose.Cells voor Java?**
-   - Het is een bibliotheek die is ontworpen voor het programmatisch maken, bewerken en weergeven van Excel-spreadsheets.
-2. **Kan ik meerdere spreadsheets tegelijk exporteren?**
-   - Ja, loop door de `getWorksheets()` verzameling om elk blad afzonderlijk weer te geven.
-3. **Is het mogelijk om de afmetingen van afbeeldingen dynamisch te wijzigen?**
-   - Absoluut! Aanpassen `setDesiredSize(width, height)` op basis van uw vereisten.
-4. **Hoe kan ik grote Excel-bestanden efficiënt verwerken?**
-   - Maak gebruik van de geheugenefficiënte methoden van Aspose.Cells en beheer de garbage collection van Java effectief.
-5. **Waar kan ik meer informatie vinden over Aspose.Cells voor Java?**
-   - Bezoek de [Aspose.Cells-documentatie](https://reference.aspose.com/cells/java/) en verken hun forums voor community-ondersteuning.
+
+**Wat is Aspose.Cells voor Java?**  
+Het is een bibliotheek die is ontworpen voor het programmatisch maken, bewerken en weergeven van Excel-spreadsheets.
+
+**Kan ik meerdere spreadsheets tegelijk exporteren?**  
+Ja, loop door de `getWorksheets()` verzameling om elk blad afzonderlijk weer te geven.
+
+**Is het mogelijk om de afmetingen van afbeeldingen dynamisch te wijzigen?**  
+Absoluut! Aanpassen `setDesiredSize(width, height)` op basis van uw vereisten.
+
+**Hoe kan ik grote Excel-bestanden efficiënt verwerken?**  
+Maak gebruik van de geheugenefficiënte methoden van Aspose.Cells en beheer de garbage collection van Java effectief.
+
+**Waar kan ik meer informatie vinden over Aspose.Cells voor Java?**  
+Bezoek de [Aspose.Cells-documentatie](https://reference.aspose.com/cells/java/) en verken hun forums voor community-ondersteuning.
 
 ## Bronnen
 - **Documentatie:** [Aspose.Cells voor Java-referentie](https://reference.aspose.com/cells/java/)

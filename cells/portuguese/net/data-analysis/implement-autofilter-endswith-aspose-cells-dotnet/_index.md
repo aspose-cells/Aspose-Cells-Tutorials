@@ -130,16 +130,21 @@ Agora você aprendeu a implementar o Filtro Automático "EndsWith" do Excel usan
 Como próximos passos, experimente diferentes critérios de filtro ou integre essa funcionalidade em aplicativos maiores para ver como ela pode otimizar seus fluxos de trabalho.
 
 ## Seção de perguntas frequentes
-1. **Posso usar o Filtro Automático para colunas diferentes da primeira?**
-   - Sim! Ajuste o índice da coluna em `worksheet.AutoFilter.Custom(0,...)` de acordo.
-2. **Como aplico vários critérios de filtro simultaneamente?**
-   - Use o `Add` método para combinar diferentes filtros usando operadores lógicos como AND/OR.
-3. **E se meu conjunto de dados for excepcionalmente grande?**
-   - Considere processar dados em blocos ou otimizar sua lógica de filtro para desempenho.
-4. **O Aspose.Cells é gratuito?**
-   - Há um teste gratuito disponível, mas o acesso a todos os recursos requer uma licença.
-5. **Posso aplicar filtros sem saber o comprimento exato da string?**
-   - O filtro automático foi projetado para funcionar com critérios específicos, como "Termina com", portanto, certifique-se de que seus critérios correspondam aos padrões de dados esperados.
+
+**Posso usar o Filtro Automático para colunas diferentes da primeira?**  
+Sim! Ajuste o índice da coluna em `worksheet.AutoFilter.Custom(0,...)` de acordo.
+
+**Como aplico vários critérios de filtro simultaneamente?**  
+Use o `Add` método para combinar diferentes filtros usando operadores lógicos como AND/OR.
+
+**E se meu conjunto de dados for excepcionalmente grande?**  
+Considere processar dados em blocos ou otimizar sua lógica de filtro para desempenho.
+
+**O Aspose.Cells é gratuito?**  
+Há um teste gratuito disponível, mas o acesso a todos os recursos requer uma licença.
+
+**Posso aplicar filtros sem saber o comprimento exato da string?**  
+O filtro automático foi projetado para funcionar com critérios específicos, como "Termina com", portanto, certifique-se de que seus critérios correspondam aos padrões de dados esperados.
 
 ## Recursos
 Para mais exploração e suporte:

@@ -150,16 +150,20 @@ Bereit zum Einstieg? Implementieren Sie diese Lösung in Ihrem nächsten Projekt
 
 ## FAQ-Bereich
 
-1. **Wofür wird Aspose.Cells für .NET verwendet?**
-   - Es handelt sich um eine leistungsstarke Bibliothek zum programmgesteuerten Erstellen, Ändern und Konvertieren von Excel-Dateien.
-2. **Wie kann ich eine große Anzahl von Excel-Dateien effizient zusammenführen?**
-   - Verwenden Sie Stapelverarbeitungstechniken, um mehrere Dateien gleichzeitig zu verarbeiten, ohne die Systemressourcen zu überlasten.
-3. **Was passiert, wenn meine zusammengeführte Datei die Tabellengrenzen von Excel überschreitet?**
-   - Beachten Sie beim Zusammenführen die Begrenzung auf 1.048.576 Zeilen und 16.384 Spalten pro Arbeitsblatt.
-4. **Kann ich Aspose.Cells für .NET auf jeder Plattform verwenden?**
-   - Ja, es ist mit Windows, Linux und macOS kompatibel, solange Sie über eine unterstützte Version des .NET-Frameworks verfügen.
-5. **Gibt es Support, wenn ich auf Probleme stoße?**
-   - Besuchen [Asposes Support-Forum](https://forum.aspose.com/c/cells/9) um Hilfe von der Community und dem Support-Team von Aspose.
+**Wofür wird Aspose.Cells für .NET verwendet?**  
+Es handelt sich um eine leistungsstarke Bibliothek zum programmgesteuerten Erstellen, Ändern und Konvertieren von Excel-Dateien.
+
+**Wie kann ich eine große Anzahl von Excel-Dateien effizient zusammenführen?**  
+Verwenden Sie Stapelverarbeitungstechniken, um mehrere Dateien gleichzeitig zu verarbeiten, ohne die Systemressourcen zu überlasten.
+
+**Was passiert, wenn meine zusammengeführte Datei die Tabellengrenzen von Excel überschreitet?**  
+Beachten Sie beim Zusammenführen die Begrenzung auf 1.048.576 Zeilen und 16.384 Spalten pro Arbeitsblatt.
+
+**Kann ich Aspose.Cells für .NET auf jeder Plattform verwenden?**  
+Ja, es ist mit Windows, Linux und macOS kompatibel, solange Sie über eine unterstützte Version des .NET-Frameworks verfügen.
+
+**Gibt es Support, wenn ich auf Probleme stoße?**  
+Besuchen [Asposes Support-Forum](https://forum.aspose.com/c/cells/9) um Hilfe von der Community und dem Support-Team von Aspose.
 
 ## Ressourcen
 

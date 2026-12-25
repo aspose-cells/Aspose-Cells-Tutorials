@@ -153,20 +153,20 @@ Készen állsz arra, hogy az Excel-manipulációs és exportálási képességei
 
 ## GYIK szekció
 
-1. **Mire használják az Aspose.Cells for .NET-et?**
-   - Átfogó könyvtár táblázatok kezeléséhez, amely lehetővé teszi a fejlesztők számára, hogy programozottan hozzanak létre, szerkeszthessenek és manipulálhassanak Excel-fájlokat.
+**Mire használják az Aspose.Cells for .NET-et?**  
+Átfogó könyvtár táblázatok kezeléséhez, amely lehetővé teszi a fejlesztők számára, hogy programozottan hozzanak létre, szerkeszthessenek és manipulálhassanak Excel-fájlokat.
 
-2. **Hogyan tudom beállítani az Aspose.Cells-t a projektemben?**
-   - Telepítés a NuGet csomagkezelőn keresztül `Install-Package Aspose.Cells`.
+**Hogyan tudom beállítani az Aspose.Cells-t a projektemben?**  
+Telepítés a NuGet csomagkezelőn keresztül `Install-Package Aspose.Cells`.
 
-3. **Használhatom az Aspose.Cells-t licenc nélkül?**
-   - Igen, ingyenes próbaverzió áll rendelkezésre az alapvető funkciók megismeréséhez.
+**Használhatom az Aspose.Cells-t licenc nélkül?**  
+Igen, ingyenes próbaverzió áll rendelkezésre az alapvető funkciók megismeréséhez.
 
-4. **Milyen előnyei vannak az Excel fájlok HTML formátumban történő exportálásának?**
-   - A HTML formátumban történő exportálás egyszerű webes integrációt tesz lehetővé, és a stílusos prezentációk révén javítja az akadálymentességet.
+**Milyen előnyei vannak az Excel fájlok HTML formátumban történő exportálásának?**  
+A HTML formátumban történő exportálás egyszerű webes integrációt tesz lehetővé, és a stílusos prezentációk révén javítja az akadálymentességet.
 
-5. **Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells segítségével?**
-   - Hatékony kódolási gyakorlatokat alkalmazzon, például az objektumok gyors megsemmisítését és a munkafüzet-műveletek optimalizálását.
+**Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells segítségével?**  
+Hatékony kódolási gyakorlatokat alkalmazzon, például az objektumok gyors megsemmisítését és a munkafüzet-műveletek optimalizálását.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

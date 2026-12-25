@@ -119,16 +119,21 @@ Most már elsajátítottad, hogyan hozhatsz létre átlátszó PNG képeket Exce
 Próbáljon meg különböző típusú lapokat konvertálni, és fedezze fel az Aspose.Cells által kínált további testreszabási funkciókat. Ha bármilyen kihívásba ütközik, forduljon az Aspose fórumhoz támogatásért.
 
 ## GYIK szekció
-1. **Több munkalapot is lehet egyszerre képpé alakítani?**
-   - Igen, ciklus segítségével ismételje meg az egyes munkalapokon, és alkalmazza `SheetRender` mindegyikért.
-2. **Hogyan kezeljem a különböző képformátumokat?**
-   - Használat `ImageOrPrintOptions.ImageType` a kívánt formátum megadásához (pl. JPEG, BMP).
-3. **Mit tegyek, ha a PNG-im nem jelennek meg megfelelően egy weboldalon?**
-   - Ellenőrizd az átlátszósági beállításokat, és győződj meg róla, hogy a weboldalad támogatja a PNG átlátszóságát.
-4. **Lehetséges több Excel fájlt kötegelt feldolgozással kezelni?**
-   - Feltétlenül. Fájlrendszeri műveletek segítségével haladhat végig az Excel-fájlok könyvtárain.
-5. **Hogyan csökkenthetem a kimeneti kép méretét a minőség romlása nélkül?**
-   - Állítsa be a felbontást, vagy tömörítse a kép létrehozás utáni állapotát egy külső könyvtár segítségével.
+
+**Több munkalapot is lehet egyszerre képpé alakítani?**  
+Igen, ciklus segítségével ismételje meg az egyes munkalapokon, és alkalmazza `SheetRender` mindegyikért.
+
+**Hogyan kezeljem a különböző képformátumokat?**  
+Használat `ImageOrPrintOptions.ImageType` a kívánt formátum megadásához (pl. JPEG, BMP).
+
+**Mit tegyek, ha a PNG-im nem jelennek meg megfelelően egy weboldalon?**  
+Ellenőrizd az átlátszósági beállításokat, és győződj meg róla, hogy a weboldalad támogatja a PNG átlátszóságát.
+
+**Lehetséges több Excel fájlt kötegelt feldolgozással kezelni?**  
+Feltétlenül. Fájlrendszeri műveletek segítségével haladhat végig az Excel-fájlok könyvtárain.
+
+**Hogyan csökkenthetem a kimeneti kép méretét a minőség romlása nélkül?**  
+Állítsa be a felbontást, vagy tömörítse a kép létrehozás utáni állapotát egy külső könyvtár segítségével.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells .NET dokumentáció](https://reference.aspose.com/cells/net/)

@@ -137,20 +137,20 @@ Wypróbuj te rozwiązania już dziś i wdróż je w swoje projekty, aby zachowa�
 
 ## Sekcja FAQ
 
-1. **Jaka jest korzyść z ustawiania cyfr znaczących?**
-   - Gwarantuje dokładność liczbową poprzez kontrolowanie liczby przechowywanych cyfr o znaczącym znaczeniu, co zmniejsza liczbę błędów zaokrągleń i niespójności danych.
+**Jaka jest korzyść z ustawiania cyfr znaczących?**  
+Gwarantuje dokładność liczbową poprzez kontrolowanie liczby przechowywanych cyfr o znaczącym znaczeniu, co zmniejsza liczbę błędów zaokrągleń i niespójności danych.
 
-2. **Czy mogę zmienić cyfry znaczące po utworzeniu skoroszytu?**
-   - Tak, `CellsHelper.SignificantDigits` można ustawić w dowolnym momencie przed zapisaniem skoroszytu.
+**Czy mogę zmienić cyfry znaczące po utworzeniu skoroszytu?**  
+Tak, `CellsHelper.SignificantDigits` można ustawić w dowolnym momencie przed zapisaniem skoroszytu.
 
-3. **W jaki sposób Aspose.Cells efektywnie obsługuje duże pliki Excela?**
-   - Wykorzystując techniki oszczędzania pamięci i umożliwiając przetwarzanie w blokach, można skutecznie zarządzać wykorzystaniem zasobów.
+**W jaki sposób Aspose.Cells efektywnie obsługuje duże pliki Excela?**  
+Wykorzystując techniki oszczędzania pamięci i umożliwiając przetwarzanie w blokach, można skutecznie zarządzać wykorzystaniem zasobów.
 
-4. **Czy Aspose.Cells jest kompatybilny ze wszystkimi wersjami .NET?**
-   - Tak, obsługuje szeroką gamę wersji .NET Framework i Core.
+**Czy Aspose.Cells jest kompatybilny ze wszystkimi wersjami .NET?**  
+Tak, obsługuje szeroką gamę wersji .NET Framework i Core.
 
-5. **Gdzie mogę znaleźć więcej materiałów na temat Aspose.Cells dla .NET?**
-   - Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/cells/net/) i przejrzyj fora społeczności, aby uzyskać dodatkowe wskazówki.
+**Gdzie mogę znaleźć więcej materiałów na temat Aspose.Cells dla .NET?**  
+Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/cells/net/) i przejrzyj fora społeczności, aby uzyskać dodatkowe wskazówki.
 
 ## Zasoby
 

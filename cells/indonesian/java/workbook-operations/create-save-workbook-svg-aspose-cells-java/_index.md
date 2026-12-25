@@ -139,16 +139,21 @@ Tutorial ini membahas cara membuat dan memanipulasi buku kerja dengan Aspose.Cel
 - Jelajahi dokumentasi Aspose.Cells untuk fungsionalitas tingkat lanjut seperti kalkulasi rumus dan tabel pivot.
 
 ## GYIK szekció
-1. **Használhatom az Aspose.Cells-t licenc nélkül?**
-   - Ya, Anda dapat menggunakannya dalam mode uji coba, yang memiliki keterbatasan pada kemampuan pemrosesan.
-2. **Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells segítségével?**
-   - Pertimbangkan untuk mengoptimalkan struktur data Anda dan menggunakan praktik manajemen memori yang efisien.
-3. **Apakah mungkin untuk membuat bagan di buku kerja?**
-   - Tentu saja! Aspose.Cells mendukung pembuatan bagan, sehingga Anda dapat memvisualisasikan data secara efektif.
-4. **Bisakah beberapa lembar disimpan sebagai SVG secara bersamaan?**
-   - Setiap lembar harus ditetapkan sebagai aktif secara individual sebelum menyimpannya ke format SVG.
-5. **Apa saja kendala umum saat menggunakan Aspose.Cells untuk Java?**
-   - Lupa mengelola memori dapat menyebabkan kebocoran sumber daya; pastikan Anda membuang objek buku kerja dengan benar.
+
+**Használhatom az Aspose.Cells-t licenc nélkül?**  
+Ya, Anda dapat menggunakannya dalam mode uji coba, yang memiliki keterbatasan pada kemampuan pemrosesan.
+
+**Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells segítségével?**  
+Pertimbangkan untuk mengoptimalkan struktur data Anda dan menggunakan praktik manajemen memori yang efisien.
+
+**Apakah mungkin untuk membuat bagan di buku kerja?**  
+Tentu saja! Aspose.Cells mendukung pembuatan bagan, sehingga Anda dapat memvisualisasikan data secara efektif.
+
+**Bisakah beberapa lembar disimpan sebagai SVG secara bersamaan?**  
+Setiap lembar harus ditetapkan sebagai aktif secara individual sebelum menyimpannya ke format SVG.
+
+**Apa saja kendala umum saat menggunakan Aspose.Cells untuk Java?**  
+Lupa mengelola memori dapat menyebabkan kebocoran sumber daya; pastikan Anda membuang objek buku kerja dengan benar.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/java/)

@@ -140,20 +140,21 @@ W tym przewodniku dowiedziałeś się, jak wykorzystać Aspose.Cells dla .NET do
 Wypróbuj to rozwiązanie w swoich projektach już dziś!
 
 ## Sekcja FAQ
-1. **Czym jest plik XLSB?**
-   - Plik XLSB (Excel Binary Workbook) to binarna wersja tradycyjnych formatów .xls lub .xlsx zoptymalizowana pod kątem wydajności.
 
-2. **Czy Aspose.Cells obsługuje inne typy plików Excel?**
-   - Tak, obsługuje różne formaty plików Excel, w tym .xls, .xlsx i .xlsm.
+**Czym jest plik XLSB?**  
+Plik XLSB (Excel Binary Workbook) to binarna wersja tradycyjnych formatów .xls lub .xlsx zoptymalizowana pod kątem wydajności.
 
-3. **Jak rozwiązywać problemy z połączeniem w plikach XLSB?**
-   - Sprawdź poprawność ciągów połączenia z bazą danych i upewnij się, że zainstalowano wszystkie niezbędne sterowniki.
+**Czy Aspose.Cells obsługuje inne typy plików Excel?**  
+Tak, obsługuje różne formaty plików Excel, w tym .xls, .xlsx i .xlsm.
 
-4. **Co się stanie, jeśli moje modyfikacje nie zostaną zapisane prawidłowo?**
-   - Sprawdź uprawnienia zapisu do katalogu wyjściowego i sprawdź ścieżki plików.
+**Jak rozwiązywać problemy z połączeniem w plikach XLSB?**  
+Sprawdź poprawność ciągów połączenia z bazą danych i upewnij się, że zainstalowano wszystkie niezbędne sterowniki.
 
-5. **Czy istnieje możliwość modyfikowania wielu połączeń jednocześnie?**
-   - Tak, możesz to powtórzyć `wb.DataConnections` aby modyfikować wiele wpisów w pętli.
+**Co się stanie, jeśli moje modyfikacje nie zostaną zapisane prawidłowo?**  
+Sprawdź uprawnienia zapisu do katalogu wyjściowego i sprawdź ścieżki plików.
+
+**Czy istnieje możliwość modyfikowania wielu połączeń jednocześnie?**  
+Tak, możesz to powtórzyć `wb.DataConnections` aby modyfikować wiele wpisów w pętli.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/)

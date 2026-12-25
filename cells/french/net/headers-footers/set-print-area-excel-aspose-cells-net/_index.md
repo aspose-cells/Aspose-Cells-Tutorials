@@ -126,16 +126,21 @@ En suivant ce guide, vous avez appris à définir une zone d'impression spécifi
 Prêt à approfondir vos connaissances ? Appliquez ces techniques à vos projets et découvrez comment elles peuvent transformer la gestion de vos fichiers Excel !
 
 ## Section FAQ
-1. **Comment installer Aspose.Cells sur mon projet ?**
-   - Utilisez le gestionnaire de packages NuGet ou l’interface de ligne de commande .NET comme indiqué ci-dessus pour intégrer Aspose.Cells dans votre solution.
-2. **Puis-je utiliser Aspose.Cells gratuitement ?**
-   - Oui, un essai gratuit est disponible avec des fonctionnalités limitées. Pensez à demander une licence temporaire pour un accès complet pendant le développement.
-3. **Quels sont les problèmes courants lors de la définition des zones d’impression ?**
-   - Assurez-vous que l'index de la feuille de calcul et la plage de cellules sont spécifiés dans `PrintArea` sont correctes pour éviter les erreurs.
-4. **Comment gérer la gestion de la mémoire avec Aspose.Cells ?**
-   - Éliminez correctement les objets du classeur après utilisation, en particulier dans les applications à grande échelle, pour éviter les fuites de mémoire.
-5. **Quelles autres fonctionnalités offre Aspose.Cells ?**
-   - Au-delà de la définition des zones d'impression, il inclut l'importation/exportation de données, la création de graphiques et la prise en charge avancée des formules Excel.
+
+**Comment installer Aspose.Cells sur mon projet ?**  
+Utilisez le gestionnaire de packages NuGet ou l’interface de ligne de commande .NET comme indiqué ci-dessus pour intégrer Aspose.Cells dans votre solution.
+
+**Puis-je utiliser Aspose.Cells gratuitement ?**  
+Oui, un essai gratuit est disponible avec des fonctionnalités limitées. Pensez à demander une licence temporaire pour un accès complet pendant le développement.
+
+**Quels sont les problèmes courants lors de la définition des zones d’impression ?**  
+Assurez-vous que l'index de la feuille de calcul et la plage de cellules sont spécifiés dans `PrintArea` sont correctes pour éviter les erreurs.
+
+**Comment gérer la gestion de la mémoire avec Aspose.Cells ?**  
+Éliminez correctement les objets du classeur après utilisation, en particulier dans les applications à grande échelle, pour éviter les fuites de mémoire.
+
+**Quelles autres fonctionnalités offre Aspose.Cells ?**  
+Au-delà de la définition des zones d'impression, il inclut l'importation/exportation de données, la création de graphiques et la prise en charge avancée des formules Excel.
 
 ## Ressources
 - **Documentation:** [Référence Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

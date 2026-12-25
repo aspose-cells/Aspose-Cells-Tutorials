@@ -108,16 +108,21 @@ Tutorial ini menunjukkan cara menggunakan Aspose.Cells for .NET untuk menata tab
 - Jelajahi fungsi lain seperti pembuatan grafik atau tabel pivot.
 
 ## GYIK szekció
-1. **Bagaimana cara mengubah gaya tabel untuk beberapa sel?**
-   - Gunakan loop untuk mengulangi rentang sel yang diinginkan dan menerapkan gaya secara terprogram.
-2. **Használhatom az Aspose.Cells-t licenc vásárlása nélkül?**
-   - Ya, Anda dapat mencoba fitur-fiturnya dengan lisensi uji coba sementara.
-3. **Format file apa yang didukung oleh Aspose.Cells untuk konversi?**
-   - Mendukung format Excel seperti XLSX, XLS, dan CSV antara lain.
-4. **Hogyan kezelhetek nagy adathalmazokat hatékonyan az Aspose.Cells-ben?**
-   - Memanfaatkan teknik manajemen memori dan mengoptimalkan logika pemrosesan data.
-5. **Hol találok további forrásokat az Aspose.Cells-szel kapcsolatban?**
-   - Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/net/) átfogó útmutatókért és példákért.
+
+**Bagaimana cara mengubah gaya tabel untuk beberapa sel?**  
+Gunakan loop untuk mengulangi rentang sel yang diinginkan dan menerapkan gaya secara terprogram.
+
+**Használhatom az Aspose.Cells-t licenc vásárlása nélkül?**  
+Ya, Anda dapat mencoba fitur-fiturnya dengan lisensi uji coba sementara.
+
+**Format file apa yang didukung oleh Aspose.Cells untuk konversi?**  
+Mendukung format Excel seperti XLSX, XLS, dan CSV antara lain.
+
+**Hogyan kezelhetek nagy adathalmazokat hatékonyan az Aspose.Cells-ben?**  
+Memanfaatkan teknik manajemen memori dan mengoptimalkan logika pemrosesan data.
+
+**Hol találok további forrásokat az Aspose.Cells-szel kapcsolatban?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/net/) átfogó útmutatókért és példákért.
 
 ## Erőforrás
 - Dokumentáció: [Aspose.Cells .NET referencia](https://reference.aspose.com/cells/net/)

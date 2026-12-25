@@ -156,20 +156,20 @@ workbook.Save(outputDir + "outputRefreshValueOfLinkedShapes.pdf", SaveFormat.Pdf
 
 ## 常見問題部分
 
-1. **Excel 中的連結形狀是什麼？**
-   - 連結形狀是指根據特定單元格的資料動態更新的物件。
+**Excel 中的連結形狀是什麼？**  
+連結形狀是指根據特定單元格的資料動態更新的物件。
 
-2. **我可以將 Aspose.Cells for .NET 與任何版本的 Excel 一起使用嗎？**
-   - 是的，但請檢查 Aspose.Cells 文件中支援的版本以確保相容性。
+**我可以將 Aspose.Cells for .NET 與任何版本的 Excel 一起使用嗎？**  
+是的，但請檢查 Aspose.Cells 文件中支援的版本以確保相容性。
 
-3. **如何處理工作簿載入期間的錯誤？**
-   - 使用 try-catch 區塊來捕獲異常並有效地調試問題。
+**如何處理工作簿載入期間的錯誤？**  
+使用 try-catch 區塊來捕獲異常並有效地調試問題。
 
-4. **有沒有辦法一次更新多個連結的形狀？**
-   - 循環遍歷每個形狀並根據需要使用 Aspose.Cells API 方法套用更新。
+**有沒有辦法一次更新多個連結的形狀？**  
+循環遍歷每個形狀並根據需要使用 Aspose.Cells API 方法套用更新。
 
-5. **Aspose.Cells 可以使用外部資料來源刷新電子表格中的連結嗎？**
-   - 是的，但請確保在執行更新時資料來源是可存取的。
+**Aspose.Cells 可以使用外部資料來源刷新電子表格中的連結嗎？**  
+是的，但請確保在執行更新時資料來源是可存取的。
 
 ## 資源
 - [Aspose.Cells文檔](https://reference.aspose.com/cells/net/)

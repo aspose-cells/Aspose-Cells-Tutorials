@@ -139,20 +139,21 @@ Excel sayfalarını resimlere dönüştürmek için Aspose.Cells for .NET'i nas�
 Başlamaya hazır mısınız? Bu adımları uygulayın ve bunların veri sunumu görevlerinizi nasıl kolaylaştırabileceğini görün!
 
 ## SSS Bölümü
-1. **Aspose.Cells for .NET ne için kullanılır?**
-   - Excel dosyalarını programlı olarak yönetmek için güçlü bir kütüphanedir ve sayfaları resim olarak işlemek gibi karmaşık işlemleri gerçekleştirmenize olanak tanır.
 
-2. **Aspose.Cells için geçici lisansı nasıl alabilirim?**
-   - Bir talepte bulunabilirsiniz [geçici lisans](https://purchase.aspose.com/temporary-license/) deneme amaçlı tüm özelliklerin kilidini açmak için.
+**Aspose.Cells for .NET ne için kullanılır?**  
+Excel dosyalarını programlı olarak yönetmek için güçlü bir kütüphanedir ve sayfaları resim olarak işlemek gibi karmaşık işlemleri gerçekleştirmenize olanak tanır.
 
-3. **Excel dosyasının belirli sayfalarını resim olarak oluşturabilir miyim?**
-   - Evet, ayarlayarak `PageIndex` Ve `PageCount` içinde `ImageOrPrintOptions`.
+**Aspose.Cells için geçici lisansı nasıl alabilirim?**  
+Bir talepte bulunabilirsiniz [geçici lisans](https://purchase.aspose.com/temporary-license/) deneme amaçlı tüm özelliklerin kilidini açmak için.
 
-4. **Hangi görüntü formatları render için destekleniyor?**
-   - Aspose.Cells PNG, JPEG, BMP gibi çeşitli formatları destekler.
+**Excel dosyasının belirli sayfalarını resim olarak oluşturabilir miyim?**  
+Evet, ayarlayarak `PageIndex` Ve `PageCount` içinde `ImageOrPrintOptions`.
 
-5. **Aspose.Cells kullanırken optimum performansı nasıl sağlayabilirim?**
-   - Nesneleri elden çıkararak ve büyük dosyaları yönetilebilir parçalara bölerek belleği yönetin.
+**Hangi görüntü formatları render için destekleniyor?**  
+Aspose.Cells PNG, JPEG, BMP gibi çeşitli formatları destekler.
+
+**Aspose.Cells kullanırken optimum performansı nasıl sağlayabilirim?**  
+Nesneleri elden çıkararak ve büyük dosyaları yönetilebilir parçalara bölerek belleği yönetin.
 
 ### Kaynaklar
 - [Aspose.Cells .NET Belgeleri](https://reference.aspose.com/cells/net/)

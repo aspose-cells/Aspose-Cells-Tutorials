@@ -149,16 +149,20 @@ Fontolja meg más stílustulajdonságokkal való kísérletezést, és a külön
 
 ## GYIK szekció
 
-1. **Mi az idézőjel előtag a táblázatokban?**
-   - Az idézőjel előtagot arra használják, hogy szöveget foglaljanak idézőjelek közé, ami befolyásolja, hogy az alkalmazások, például az Excel, hogyan értelmezik az adatokat.
-2. **Alkalmazhatok egyszerre több stílust az Aspose.Cells használatával?**
-   - Igen, használom `StyleFlag` annak szabályozására, hogy mely stílustulajdonságok kerüljenek alkalmazásra a frissítések során.
-3. **Hogyan kezeljem a memóriát, amikor nagy táblázatokkal dolgozom .NET-ben?**
-   - Használat után a munkafüzet és a munkalap objektumait megfelelően selejtezd ki az erőforrások felszabadítása érdekében.
-4. **Hol találok további példákat az Aspose.Cells speciális formázási használatára?**
-   - A [Aspose dokumentáció](https://reference.aspose.com/cells/net/) kiterjedt útmutatókat és kódmintákat kínál.
-5. **Milyen előnyei vannak az Aspose.Cells ideiglenes licencének használatának?**
-   - Egy ideiglenes licenc lehetővé teszi az összes funkció korlátozás nélküli kipróbálását, így segítve a vásárlási döntés meghozatalát.
+**Mi az idézőjel előtag a táblázatokban?**  
+Az idézőjel előtagot arra használják, hogy szöveget foglaljanak idézőjelek közé, ami befolyásolja, hogy az alkalmazások, például az Excel, hogyan értelmezik az adatokat.
+
+**Alkalmazhatok egyszerre több stílust az Aspose.Cells használatával?**  
+Igen, használom `StyleFlag` annak szabályozására, hogy mely stílustulajdonságok kerüljenek alkalmazásra a frissítések során.
+
+**Hogyan kezeljem a memóriát, amikor nagy táblázatokkal dolgozom .NET-ben?**  
+Használat után a munkafüzet és a munkalap objektumait megfelelően selejtezd ki az erőforrások felszabadítása érdekében.
+
+**Hol találok további példákat az Aspose.Cells speciális formázási használatára?**  
+A [Aspose dokumentáció](https://reference.aspose.com/cells/net/) kiterjedt útmutatókat és kódmintákat kínál.
+
+**Milyen előnyei vannak az Aspose.Cells ideiglenes licencének használatának?**  
+Egy ideiglenes licenc lehetővé teszi az összes funkció korlátozás nélküli kipróbálását, így segítve a vásárlási döntés meghozatalát.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

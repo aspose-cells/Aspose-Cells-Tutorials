@@ -179,11 +179,21 @@ public boolean processCell(Cell cell) {
 - 与社区互动 [Aspose 的论坛](https://forum.aspose.com/c/cells/9) 分享见解或寻求建议。
 
 ## 常见问题解答部分
-1. **如何处理处理过程中的错误？** 在代码块周围实现异常处理并查阅 Aspose 文档以了解具体的错误代码。
-2. **我可以从数据库处理 Excel 文件吗？** 是的，在使用 Aspose.Cells 加载文件之前，请先将其下载到内存或磁盘存储中。
-3. **使用 `LightCellsDataHandler`？** 它允许以最少的内存使用实现高效处理，非常适合大型数据集。
-4. **Aspose.Cells 是否与所有 Excel 格式兼容？** 是的，它支持多种 Excel 格式，包括 XLS、XLSX 等。
-5. **我如何扩展基本细胞计数以外的功能？** 探索 Aspose.Cells API 以利用公式计算或样式等高级功能。
+
+**如何处理处理过程中的错误？**  
+在代码块周围实现异常处理并查阅 Aspose 文档以了解具体的错误代码。
+
+**我可以从数据库处理 Excel 文件吗？**  
+是的，在使用 Aspose.Cells 加载文件之前，请先将其下载到内存或磁盘存储中。
+
+**使用 `LightCellsDataHandler`？**  
+它允许以最少的内存使用实现高效处理，非常适合大型数据集。
+
+**Aspose.Cells 是否与所有 Excel 格式兼容？**  
+是的，它支持多种 Excel 格式，包括 XLS、XLSX 等。
+
+**我如何扩展基本细胞计数以外的功能？**  
+探索 Aspose.Cells API 以利用公式计算或样式等高级功能。
 
 ## 资源
 - [Aspose.Cells Java文档](https://reference.aspose.com/cells/java/)

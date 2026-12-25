@@ -147,16 +147,21 @@ Kini Anda tahu cara menggunakan Aspose.Cells untuk Java guna menghapus baris kos
 Bereksperimenlah dengan kemampuan lain seperti memformat sel atau menggabungkan lembar. Lihat [Aspose dokumentáció](https://reference.aspose.com/cells/java/) untuk metode dan fungsi tambahan.
 
 ## GYIK szekció
-1. **Apa itu Aspose.Cells untuk Java?**
-   Pustaka canggih yang memungkinkan Anda bekerja dengan berkas Excel secara terprogram dalam Java.
-2. **Bagaimana cara menangani kumpulan data besar secara efisien?**
-   Gunakan praktik manajemen memori dan pertimbangkan pemrosesan data dalam potongan-potongan.
-3. **Dapatkah saya menggunakan kode ini dengan format spreadsheet lain seperti CSV?**
-   Ya, Aspose.Cells mendukung berbagai format termasuk XLSX, XLS, dan CSV.
-4. **Apa yang harus saya lakukan jika perpustakaan tidak berfungsi seperti yang diharapkan?**
-   Periksa ulang pengaturan lingkungan Anda dan pastikan Anda menggunakan versi dependensi yang kompatibel.
-5. **Apakah ada batasan dalam menghapus baris kosong dengan metode ini?**
-   Keterbatasan utama adalah kinerja; file yang sangat besar mungkin memerlukan strategi pengoptimalan.
+
+**Apa itu Aspose.Cells untuk Java?**  
+Pustaka canggih yang memungkinkan Anda bekerja dengan berkas Excel secara terprogram dalam Java.
+
+**Bagaimana cara menangani kumpulan data besar secara efisien?**  
+Gunakan praktik manajemen memori dan pertimbangkan pemrosesan data dalam potongan-potongan.
+
+**Dapatkah saya menggunakan kode ini dengan format spreadsheet lain seperti CSV?**  
+Ya, Aspose.Cells mendukung berbagai format termasuk XLSX, XLS, dan CSV.
+
+**Apa yang harus saya lakukan jika perpustakaan tidak berfungsi seperti yang diharapkan?**  
+Periksa ulang pengaturan lingkungan Anda dan pastikan Anda menggunakan versi dependensi yang kompatibel.
+
+**Apakah ada batasan dalam menghapus baris kosong dengan metode ini?**  
+Keterbatasan utama adalah kinerja; file yang sangat besar mungkin memerlukan strategi pengoptimalan.
 
 ## Erőforrás
 - [Dokumentasi Aspose.Cells untuk Java](https://reference.aspose.com/cells/java/)

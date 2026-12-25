@@ -140,20 +140,20 @@ Uygulamalarınızı daha da geliştirmek için Aspose.Cells'in grafik ve biçiml
 
 ## SSS Bölümü
 
-1. **Excel dosyası yüklenirken oluşan hataları nasıl çözerim?**
-   - Dosya yolunun doğru olduğundan ve dosya biçiminin Aspose.Cells tarafından desteklendiğinden emin olun.
+**Excel dosyası yüklenirken oluşan hataları nasıl çözerim?**  
+Dosya yolunun doğru olduğundan ve dosya biçiminin Aspose.Cells tarafından desteklendiğinden emin olun.
 
-2. **Web sorguları dışında diğer veri kaynaklarıyla da sorgu tablolarını değiştirebilir miyim?**
-   - Evet, tanındıkları sürece `TableDataSourceType.QueryTable`.
+**Web sorguları dışında diğer veri kaynaklarıyla da sorgu tablolarını değiştirebilir miyim?**  
+Evet, tanındıkları sürece `TableDataSourceType.QueryTable`.
 
-3. **Ya tablomda bir QueryTable DataSource yoksa?**
-   - Excel dosyanızın kaynağını kontrol edin ve sorgu tabanlı bir kaynak kullanacak şekilde dönüştürün.
+**Ya tablomda bir QueryTable DataSource yoksa?**  
+Excel dosyanızın kaynağını kontrol edin ve sorgu tabanlı bir kaynak kullanacak şekilde dönüştürün.
 
-4. **Aspose.Cells'in farklı sürümleri arasında uyumluluğu nasıl sağlayabilirim?**
-   - Her zaman şuna bakın: [resmi belgeler](https://reference.aspose.com/cells/net/) sürüme özgü özellikler için.
+**Aspose.Cells'in farklı sürümleri arasında uyumluluğu nasıl sağlayabilirim?**  
+Her zaman şuna bakın: [resmi belgeler](https://reference.aspose.com/cells/net/) sürüme özgü özellikler için.
 
-5. **Aspose.Cells for .NET'i diğer programlama dilleriyle birlikte kullanabilir miyim?**
-   - Bu kılavuz C# üzerine odaklanmış olsa da, Aspose.Cells ayrıca Java, Python ve diğerleri için de kütüphaneler sunmaktadır.
+**Aspose.Cells for .NET'i diğer programlama dilleriyle birlikte kullanabilir miyim?**  
+Bu kılavuz C# üzerine odaklanmış olsa da, Aspose.Cells ayrıca Java, Python ve diğerleri için de kütüphaneler sunmaktadır.
 
 ## Kaynaklar
 

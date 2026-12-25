@@ -146,16 +146,20 @@ Rozważ zapoznanie się z innymi funkcjami pakietu Aspose.Cells, takimi jak spra
 
 ## Sekcja FAQ
 
-1. **Jak skonfigurować opcje wyrażeń regularnych uwzględniające wielkość liter?**
-   - Używać `replace.setCaseSensitive(true);` aby umożliwić zamianę z uwzględnieniem wielkości liter.
-2. **Czy mogę zamienić tekst na wielu arkuszach skoroszytu?**
-   - Tak, podany fragment kodu zastępuje tekst we wszystkich dostępnych komórkach w całym skoroszycie.
-3. **Co zrobić, jeśli mój wzorzec wyrażenia regularnego nie działa zgodnie z oczekiwaniami?**
-   - Sprawdź jeszcze raz składnię wzorca i upewnij się, że jest ona poprawnie zapisana w kodach ucieczki dla mechanizmu wyrażeń regularnych Java.
-4. **Gdzie mogę znaleźć dodatkowe materiały na temat Aspose.Cells?**
-   - Odwiedzać [Dokumentacja Aspose](https://reference.aspose.com/cells/java/) aby uzyskać kompleksowe przewodniki i przykłady.
-5. **Czy istnieje sposób na przetestowanie mojej implementacji bez konieczności zakupu licencji?**
-   - Tak, zacznij od bezpłatnego okresu próbnego dostępnego pod adresem [Uzyskaj bezpłatną wersję próbną](https://releases.aspose.com/cells/java/).
+**Jak skonfigurować opcje wyrażeń regularnych uwzględniające wielkość liter?**  
+Używać `replace.setCaseSensitive(true);` aby umożliwić zamianę z uwzględnieniem wielkości liter.
+
+**Czy mogę zamienić tekst na wielu arkuszach skoroszytu?**  
+Tak, podany fragment kodu zastępuje tekst we wszystkich dostępnych komórkach w całym skoroszycie.
+
+**Co zrobić, jeśli mój wzorzec wyrażenia regularnego nie działa zgodnie z oczekiwaniami?**  
+Sprawdź jeszcze raz składnię wzorca i upewnij się, że jest ona poprawnie zapisana w kodach ucieczki dla mechanizmu wyrażeń regularnych Java.
+
+**Gdzie mogę znaleźć dodatkowe materiały na temat Aspose.Cells?**  
+Odwiedzać [Dokumentacja Aspose](https://reference.aspose.com/cells/java/) aby uzyskać kompleksowe przewodniki i przykłady.
+
+**Czy istnieje sposób na przetestowanie mojej implementacji bez konieczności zakupu licencji?**  
+Tak, zacznij od bezpłatnego okresu próbnego dostępnego pod adresem [Uzyskaj bezpłatną wersję próbną](https://releases.aspose.com/cells/java/).
 
 ## Zasoby
 - Dokumentacja: [Dokumentacja Aspose.Cells Java](https://reference.aspose.com/cells/java/)

@@ -137,20 +137,20 @@ Sie beherrschen nun das Festlegen von Drucktiteln in Excel-Arbeitsblättern mit 
 
 ## FAQ-Bereich
 
-1. **Kann ich Drucktitel für mehrere Arbeitsblätter festlegen?**
-   - Ja, iterieren Sie durch jedes Arbeitsblatt und wenden Sie die `PrintTitleColumns` Und `PrintTitleRows` Einstellungen individuell vornehmen.
+**Kann ich Drucktitel für mehrere Arbeitsblätter festlegen?**  
+Ja, iterieren Sie durch jedes Arbeitsblatt und wenden Sie die `PrintTitleColumns` Und `PrintTitleRows` Einstellungen individuell vornehmen.
 
-2. **Was ist, wenn meine Arbeitsmappe mehr als ein Blatt hat?**
-   - Greifen Sie in Ihrem Code über den Index oder Namen auf jedes Blatt zu, um die Drucktitel nach Bedarf zu konfigurieren.
+**Was ist, wenn meine Arbeitsmappe mehr als ein Blatt hat?**  
+Greifen Sie in Ihrem Code über den Index oder Namen auf jedes Blatt zu, um die Drucktitel nach Bedarf zu konfigurieren.
 
-3. **Wie behandle ich Ausnahmen in Aspose.Cells-Operationen?**
-   - Verwenden Sie Try-Catch-Blöcke um kritische Vorgänge, um Fehler effektiv zu verwalten und zu protokollieren.
+**Wie behandle ich Ausnahmen in Aspose.Cells-Operationen?**  
+Verwenden Sie Try-Catch-Blöcke um kritische Vorgänge, um Fehler effektiv zu verwalten und zu protokollieren.
 
-4. **Ist Aspose.Cells mit allen .NET-Versionen kompatibel?**
-   - Es unterstützt eine Reihe von .NET Framework- und Core-Versionen. Überprüfen Sie die [Dokumentation](https://reference.aspose.com/cells/net/) für Einzelheiten.
+**Ist Aspose.Cells mit allen .NET-Versionen kompatibel?**  
+Es unterstützt eine Reihe von .NET Framework- und Core-Versionen. Überprüfen Sie die [Dokumentation](https://reference.aspose.com/cells/net/) für Einzelheiten.
 
-5. **Kann ich mit Aspose.Cells direkt aus meiner Anwendung drucken?**
-   - Während Aspose.Cells in erster Linie die Bearbeitung von Excel-Dateien übernimmt, kann es zusammen mit anderen Bibliotheken zur Ausführung direkter Druckaufgaben verwendet werden.
+**Kann ich mit Aspose.Cells direkt aus meiner Anwendung drucken?**  
+Während Aspose.Cells in erster Linie die Bearbeitung von Excel-Dateien übernimmt, kann es zusammen mit anderen Bibliotheken zur Ausführung direkter Druckaufgaben verwendet werden.
 
 ## Ressourcen
 - **Dokumentation:** [Aspose.Cells .NET-Referenz](https://reference.aspose.com/cells/net/)

@@ -148,16 +148,21 @@ Vous savez maintenant comment automatiser la création et la conversion de class
 Explorez des fonctionnalités avancées telles que le style de cellule ou la gestion des types de données dans Aspose.Cells pour enrichir davantage vos projets.
 
 ## Section FAQ
-1. **Comment gérer les exceptions dans Aspose.Cells ?**
-   - Utilisez des blocs try-catch autour des opérations qui pourraient générer des erreurs `CellsException`, comme l'enregistrement de fichiers.
-2. **Puis-je interrompre n'importe quelle tâche dans Aspose.Cells ?**
-   - Oui, l’utilisation de la fonction InterruptMonitor permet une gestion efficace des tâches de longue durée.
-3. **Quels sont les problèmes courants lors de la conversion au format PDF ?**
-   - Les problèmes peuvent inclure des chemins incorrects ou des autorisations insuffisantes pour l'écriture de fichiers.
-4. **Comment puis-je améliorer les performances de conversion ?**
-   - Optimisez les structures de données du classeur et utilisez des pratiques de threading efficaces.
-5. **Aspose.Cells est-il compatible avec tous les environnements .NET ?**
-   - Oui, mais assurez-vous que votre environnement prend en charge les bibliothèques et dépendances nécessaires.
+
+**Comment gérer les exceptions dans Aspose.Cells ?**  
+Utilisez des blocs try-catch autour des opérations qui pourraient générer des erreurs `CellsException`, comme l'enregistrement de fichiers.
+
+**Puis-je interrompre n'importe quelle tâche dans Aspose.Cells ?**  
+Oui, l’utilisation de la fonction InterruptMonitor permet une gestion efficace des tâches de longue durée.
+
+**Quels sont les problèmes courants lors de la conversion au format PDF ?**  
+Les problèmes peuvent inclure des chemins incorrects ou des autorisations insuffisantes pour l'écriture de fichiers.
+
+**Comment puis-je améliorer les performances de conversion ?**  
+Optimisez les structures de données du classeur et utilisez des pratiques de threading efficaces.
+
+**Aspose.Cells est-il compatible avec tous les environnements .NET ?**  
+Oui, mais assurez-vous que votre environnement prend en charge les bibliothèques et dépendances nécessaires.
 
 ## Ressources
 - [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/)

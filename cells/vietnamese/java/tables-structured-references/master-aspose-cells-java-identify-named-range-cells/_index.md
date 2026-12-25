@@ -167,20 +167,20 @@ Xin chúc mừng! Bạn đã triển khai thành công Aspose.Cells cho Java đ�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Phạm vi được đặt tên trong Excel là gì?**
-   - Một phạm vi được đặt tên sẽ gán tên cho một ô, nhóm ô, hàng, cột hoặc thậm chí là một phạm vi phức tạp.
+**Phạm vi được đặt tên trong Excel là gì?**  
+Một phạm vi được đặt tên sẽ gán tên cho một ô, nhóm ô, hàng, cột hoặc thậm chí là một phạm vi phức tạp.
 
-2. **Tôi có thể sử dụng Aspose.Cells với các ngôn ngữ lập trình khác không?**
-   - Có! Aspose.Cells hỗ trợ nhiều ngôn ngữ bao gồm .NET, C++ và Python.
+**Tôi có thể sử dụng Aspose.Cells với các ngôn ngữ lập trình khác không?**  
+Có! Aspose.Cells hỗ trợ nhiều ngôn ngữ bao gồm .NET, C++ và Python.
 
-3. **Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả?**
-   - Sử dụng các tùy chọn phát trực tuyến có sẵn trong Aspose.Cells để xử lý dữ liệu mà không cần tải toàn bộ tệp vào bộ nhớ.
+**Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả?**  
+Sử dụng các tùy chọn phát trực tuyến có sẵn trong Aspose.Cells để xử lý dữ liệu mà không cần tải toàn bộ tệp vào bộ nhớ.
 
-4. **Một số vấn đề thường gặp với Aspose.Cells là gì?**
-   - Các vấn đề thường gặp bao gồm lỗi giấy phép hoặc ngoại lệ khi xử lý các tệp bị hỏng; hãy đảm bảo môi trường của bạn được thiết lập chính xác.
+**Một số vấn đề thường gặp với Aspose.Cells là gì?**  
+Các vấn đề thường gặp bao gồm lỗi giấy phép hoặc ngoại lệ khi xử lý các tệp bị hỏng; hãy đảm bảo môi trường của bạn được thiết lập chính xác.
 
-5. **Tôi có thể tùy chỉnh định dạng ô bằng Aspose.Cells không?**
-   - Chắc chắn rồi! Aspose.Cells cung cấp hỗ trợ toàn diện cho việc tùy chỉnh kiểu và định dạng ô theo chương trình.
+**Tôi có thể tùy chỉnh định dạng ô bằng Aspose.Cells không?**  
+Chắc chắn rồi! Aspose.Cells cung cấp hỗ trợ toàn diện cho việc tùy chỉnh kiểu và định dạng ô theo chương trình.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/java/)

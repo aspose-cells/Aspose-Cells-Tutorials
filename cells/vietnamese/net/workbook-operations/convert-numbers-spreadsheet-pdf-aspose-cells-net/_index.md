@@ -126,16 +126,21 @@ Khám phá thêm các chức năng của Aspose.Cells, như thao tác bảng tí
 Bạn đã sẵn sàng triển khai giải pháp này trong dự án tiếp theo của mình chưa? Hãy thử và xem nó biến đổi quy trình làm việc của bạn như thế nào!
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể sử dụng Aspose.Cells miễn phí không?**
-   - Có, bạn có thể bắt đầu với bản dùng thử miễn phí có sẵn trên [trang phát hành](https://releases.aspose.com/cells/net/).
-2. **Aspose.Cells hỗ trợ những định dạng tệp nào?**
-   - Nó hỗ trợ nhiều định dạng bảng tính khác nhau như XLSX, CSV và Numbers.
-3. **Làm thế nào để xử lý các tập tin lớn một cách hiệu quả?**
-   - Tối ưu hóa hiệu suất bằng cách quản lý tài nguyên hiệu quả và xử lý theo từng đợt.
-4. **Nó có tương thích với tất cả các phiên bản .NET không?**
-   - Có, Aspose.Cells tương thích với cả .NET Core và .NET Framework.
-5. **Tôi có thể tìm thêm ví dụ về cách sử dụng Aspose.Cells ở đâu?**
-   - Người chính thức [Tài liệu Aspose](https://reference.aspose.com/cells/net/) cung cấp hướng dẫn và mẫu toàn diện.
+
+**Tôi có thể sử dụng Aspose.Cells miễn phí không?**  
+Có, bạn có thể bắt đầu với bản dùng thử miễn phí có sẵn trên [trang phát hành](https://releases.aspose.com/cells/net/).
+
+**Aspose.Cells hỗ trợ những định dạng tệp nào?**  
+Nó hỗ trợ nhiều định dạng bảng tính khác nhau như XLSX, CSV và Numbers.
+
+**Làm thế nào để xử lý các tập tin lớn một cách hiệu quả?**  
+Tối ưu hóa hiệu suất bằng cách quản lý tài nguyên hiệu quả và xử lý theo từng đợt.
+
+**Nó có tương thích với tất cả các phiên bản .NET không?**  
+Có, Aspose.Cells tương thích với cả .NET Core và .NET Framework.
+
+**Tôi có thể tìm thêm ví dụ về cách sử dụng Aspose.Cells ở đâu?**  
+Người chính thức [Tài liệu Aspose](https://reference.aspose.com/cells/net/) cung cấp hướng dẫn và mẫu toàn diện.
 
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/)

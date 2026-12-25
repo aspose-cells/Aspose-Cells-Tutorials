@@ -110,16 +110,22 @@ Agora você tem uma base sólida para usar o Aspose.Cells para Java e criar plan
 **Chamada para ação:**
 Experimente implementar essas soluções em seus projetos para ver como elas podem transformar seus recursos de gerenciamento de dados e geração de relatórios!
 ## Seção de perguntas frequentes
-1. **Qual é o uso principal do Aspose.Cells para Java?**
-   - Ele é usado para criar, modificar e gerenciar arquivos do Excel programaticamente em Java.
-2. **Posso personalizar o estilo das células além do texto em negrito?**
-   - Sim, você pode aplicar várias opções de estilo, como tamanho da fonte, cor, alinhamento, etc.
-3. **Como as caixas de combinação funcionam com células vinculadas?**
-   - Células vinculadas recuperam valores selecionados da caixa de combinação para uso em outro lugar na planilha.
-4. **É possível modificar um arquivo Excel existente usando Aspose.Cells?**
-   - Com certeza! Você pode carregar e manipular arquivos existentes da mesma forma que criaria novos.
-5. **Como lidar com grandes conjuntos de dados de forma eficiente com o Aspose.Cells?**
-   - Otimize dividindo tarefas em operações menores, gerenciando estilos de células cuidadosamente e utilizando estruturas de dados eficientes.
+
+**Qual é o uso principal do Aspose.Cells para Java?**  
+Ele é usado para criar, modificar e gerenciar arquivos do Excel programaticamente em Java.
+
+**Posso personalizar o estilo das células além do texto em negrito?**  
+Sim, você pode aplicar várias opções de estilo, como tamanho da fonte, cor, alinhamento, etc.
+
+**Como as caixas de combinação funcionam com células vinculadas?**  
+Células vinculadas recuperam valores selecionados da caixa de combinação para uso em outro lugar na planilha.
+
+**É possível modificar um arquivo Excel existente usando Aspose.Cells?**  
+Com certeza! Você pode carregar e manipular arquivos existentes da mesma forma que criaria novos.
+
+**Como lidar com grandes conjuntos de dados de forma eficiente com o Aspose.Cells?**  
+Otimize dividindo tarefas em operações menores, gerenciando estilos de células cuidadosamente e utilizando estruturas de dados eficientes.
+
 ## Recursos
 - [Documentação do Aspose.Cells](https://reference.aspose.com/cells/java/)
 - [Baixe Aspose.Cells para Java](https://releases.aspose.com/cells/java/)

@@ -161,16 +161,21 @@ Os próximos passos podem incluir explorar funcionalidades mais avançadas ofere
 Experimente implementar a solução hoje mesmo e veja como ela transforma suas práticas de gerenciamento de documentos!
 
 ## Seção de perguntas frequentes
-1. **Posso usar um estilo de texto diferente para minha marca d'água?**
-   - Sim, personalize o estilo, tamanho e efeito da fonte usando `MsoPresetTextEffect`.
-2. **Como posso garantir que a marca d'água permaneça visível em todas as folhas?**
-   - Adicione a marca d'água a cada folha individualmente ou copie-a entre folhas.
-3. **É possível alterar a cor do gradiente na marca d'água?**
-   - Com certeza! Use cores diferentes com `setOneColorGradient` para efeitos variados.
-4. **E se eu tiver problemas de desempenho ao processar arquivos grandes?**
-   - Considere otimizar o tamanho da sua pasta de trabalho e explorar o tratamento de tarefas assíncronas.
-5. **O Aspose.Cells pode manipular arquivos criptografados do Excel?**
-   - Sim, ele suporta abertura e manipulação de pastas de trabalho protegidas com as licenças apropriadas.
+
+**Posso usar um estilo de texto diferente para minha marca d'água?**  
+Sim, personalize o estilo, tamanho e efeito da fonte usando `MsoPresetTextEffect`.
+
+**Como posso garantir que a marca d'água permaneça visível em todas as folhas?**  
+Adicione a marca d'água a cada folha individualmente ou copie-a entre folhas.
+
+**É possível alterar a cor do gradiente na marca d'água?**  
+Com certeza! Use cores diferentes com `setOneColorGradient` para efeitos variados.
+
+**E se eu tiver problemas de desempenho ao processar arquivos grandes?**  
+Considere otimizar o tamanho da sua pasta de trabalho e explorar o tratamento de tarefas assíncronas.
+
+**O Aspose.Cells pode manipular arquivos criptografados do Excel?**  
+Sim, ele suporta abertura e manipulação de pastas de trabalho protegidas com as licenças apropriadas.
 
 ## Recursos
 - [Documentação do Aspose.Cells para Java](https://reference.aspose.com/cells/java/)

@@ -150,20 +150,21 @@ Integre Aspose.Cells con sus aplicaciones .NET existentes para automatizar y mej
 **Próximos pasos:** Experimente con diferentes tipos de formatos condicionales y explore la extensa documentación en [Documentación de Aspose](https://reference.aspose.com/cells/net/).
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo puedo aplicar múltiples condiciones a un rango de celdas?**
-   - Utilice adicional `AddCondition()` exige que cada regla se incluya dentro de una única `FormatConditionCollection`.
 
-2. **¿Puede el formato condicional afectar el rendimiento con conjuntos de datos grandes?**
-   - Sí, limite el número de reglas y el tamaño de los rangos de celdas cuando sea posible.
+**¿Cómo puedo aplicar múltiples condiciones a un rango de celdas?**  
+Utilice adicional `AddCondition()` exige que cada regla se incluya dentro de una única `FormatConditionCollection`.
 
-3. **¿Es posible utilizar Aspose.Cells sin comprar una licencia?**
-   - Puede utilizar una prueba gratuita o solicitar una licencia temporal para fines de evaluación.
+**¿Puede el formato condicional afectar el rendimiento con conjuntos de datos grandes?**  
+Sí, limite el número de reglas y el tamaño de los rangos de celdas cuando sea posible.
 
-4. **¿Cuáles son algunos errores comunes al configurar Aspose.Cells?**
-   - Asegúrese de que todos los espacios de nombres se hayan importado correctamente y que la biblioteca esté instalada correctamente en su proyecto.
+**¿Es posible utilizar Aspose.Cells sin comprar una licencia?**  
+Puede utilizar una prueba gratuita o solicitar una licencia temporal para fines de evaluación.
 
-5. **¿Cómo puedo restablecer el formato condicional si es necesario?**
-   - Eliminar reglas existentes usando `sheet.ConditionalFormattings.RemoveAt(index)` o borrar todo con `sheet.ConditionalFormattings.Clear()`.
+**¿Cuáles son algunos errores comunes al configurar Aspose.Cells?**  
+Asegúrese de que todos los espacios de nombres se hayan importado correctamente y que la biblioteca esté instalada correctamente en su proyecto.
+
+**¿Cómo puedo restablecer el formato condicional si es necesario?**  
+Eliminar reglas existentes usando `sheet.ConditionalFormattings.RemoveAt(index)` o borrar todo con `sheet.ConditionalFormattings.Clear()`.
 
 ## Recursos
 - [Documentación de Aspose.Cells](https://reference.aspose.com/cells/net/)

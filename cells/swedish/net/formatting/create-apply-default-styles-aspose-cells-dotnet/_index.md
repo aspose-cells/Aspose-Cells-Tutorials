@@ -150,20 +150,20 @@ Nästa steg inkluderar att utforska mer avancerade funktioner i Aspose.Cells, s�
 
 ## FAQ-sektion
 
-1. **Hur tillämpar jag formatering endast på specifika celler?**
-   - Du kan använda `StyleFlag` för att ange vilka stilattribut som ska tillämpas när en cells stil anges.
+**Hur tillämpar jag formatering endast på specifika celler?**  
+Du kan använda `StyleFlag` för att ange vilka stilattribut som ska tillämpas när en cells stil anges.
 
-2. **Kan jag ändra standardteckensnittet med Aspose.Cells?**
-   - Ja, du kan anpassa teckensnitt genom att ändra `Font` egenskapen inom ett Style-objekt.
+**Kan jag ändra standardteckensnittet med Aspose.Cells?**  
+Ja, du kan anpassa teckensnitt genom att ändra `Font` egenskapen inom ett Style-objekt.
 
-3. **Vad händer om mina stilar inte tillämpas efter att jag har sparat?**
-   - Se till att arbetsboken sparas efter att alla ändringar och format har tillämpats.
+**Vad händer om mina stilar inte tillämpas efter att jag har sparat?**  
+Se till att arbetsboken sparas efter att alla ändringar och format har tillämpats.
 
-4. **Hur hanterar Aspose.Cells stora Excel-filer?**
-   - Den hanterar resurser effektivt, men överväg att använda strömning för mycket stora datamängder för att optimera prestandan.
+**Hur hanterar Aspose.Cells stora Excel-filer?**  
+Den hanterar resurser effektivt, men överväg att använda strömning för mycket stora datamängder för att optimera prestandan.
 
-5. **Är det möjligt att skapa villkorliga stilar med Aspose.Cells?**
-   - Ja, du kan använda `ConditionalFormatting` funktion för att tillämpa stilar baserat på specifika villkor.
+**Är det möjligt att skapa villkorliga stilar med Aspose.Cells?**  
+Ja, du kan använda `ConditionalFormatting` funktion för att tillämpa stilar baserat på specifika villkor.
 
 ## Resurser
 

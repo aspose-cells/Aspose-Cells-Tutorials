@@ -139,16 +139,21 @@ Dzięki temu przewodnikowi nauczyłeś się wykorzystywać moc Aspose.Cells for 
 **Następne kroki**: Eksperymentuj z różnymi konfiguracjami, poznaj dodatkowe funkcje Aspose.Cells i rozważ integrację tego rozwiązania z większymi przepływami pracy.
 
 ## Sekcja FAQ
-1. **Czym jest wykres sparkline w programie Excel?**
-   - Sparkline to niewielkie wykresy w komórce, które pozwalają na szybkie przedstawienie trendów danych.
-2. **Czy mogę używać Aspose.Cells dla Java bez licencji?**
-   - Tak, ale z ograniczeniami. Bezpłatna wersja próbna lub tymczasowa licencja zapewnia pełną funkcjonalność tymczasowo.
-3. **Jak zaktualizować zakres wykresu sparkline w istniejącym skoroszycie?**
-   - Uzyskaj dostęp do `SparklineGroup` i modyfikować zakresy danych za pomocą metod takich jak `add`.
-4. **Jakie typowe problemy można napotkać rozpoczynając pracę z Aspose.Cells dla Java?**
-   - Sprawdź, czy wszystkie zależności są poprawnie skonfigurowane, a ścieżki do plików są dokładne.
-5. **Gdzie mogę znaleźć więcej materiałów na temat Aspose.Cells dla Java?**
-   - Odwiedź [oficjalna dokumentacja](https://reference.aspose.com/cells/java/) i sprawdź fora społecznościowe, aby uzyskać wsparcie.
+
+**Czym jest wykres sparkline w programie Excel?**  
+Sparkline to niewielkie wykresy w komórce, które pozwalają na szybkie przedstawienie trendów danych.
+
+**Czy mogę używać Aspose.Cells dla Java bez licencji?**  
+Tak, ale z ograniczeniami. Bezpłatna wersja próbna lub tymczasowa licencja zapewnia pełną funkcjonalność tymczasowo.
+
+**Jak zaktualizować zakres wykresu sparkline w istniejącym skoroszycie?**  
+Uzyskaj dostęp do `SparklineGroup` i modyfikować zakresy danych za pomocą metod takich jak `add`.
+
+**Jakie typowe problemy można napotkać rozpoczynając pracę z Aspose.Cells dla Java?**  
+Sprawdź, czy wszystkie zależności są poprawnie skonfigurowane, a ścieżki do plików są dokładne.
+
+**Gdzie mogę znaleźć więcej materiałów na temat Aspose.Cells dla Java?**  
+Odwiedź [oficjalna dokumentacja](https://reference.aspose.com/cells/java/) i sprawdź fora społecznościowe, aby uzyskać wsparcie.
 
 ## Zasoby
 - Dokumentacja: [Aspose.Cells dla dokumentacji Java](https://reference.aspose.com/cells/java/)

@@ -164,20 +164,20 @@ Jelajahi fitur Aspose.Cells lainnya seperti perhitungan rumus, pembuatan bagan, 
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells .NET-hez?**
-   - Hatékony könyvtár Excel-táblázatok programozott kezeléséhez.
-   
-2. **Használhatom az Aspose.Cells-t más programozási nyelvekkel?**
-   - Ya, ini mendukung banyak bahasa termasuk Java dan Python.
+**Mi az Aspose.Cells .NET-hez?**  
+Hatékony könyvtár Excel-táblázatok programozott kezeléséhez.
 
-3. **Apakah ada biaya untuk menggunakan Aspose.Cells?**
-   - Tersedia uji coba gratis. Agar dapat terus digunakan, Anda harus membeli lisensi.
+**Használhatom az Aspose.Cells-t más programozási nyelvekkel?**  
+Ya, ini mendukung banyak bahasa termasuk Java dan Python.
 
-4. **Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**
-   - Gunakan metode pemrosesan batch yang disediakan oleh Aspose.Cells untuk kinerja optimal.
+**Apakah ada biaya untuk menggunakan Aspose.Cells?**  
+Tersedia uji coba gratis. Agar dapat terus digunakan, Anda harus membeli lisensi.
 
-5. **Bisakah Aspose.Cells diintegrasikan dengan layanan cloud?**
-   - Ya, dapat digunakan bersama berbagai platform cloud untuk meningkatkan skalabilitas dan aksesibilitas.
+**Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**  
+Gunakan metode pemrosesan batch yang disediakan oleh Aspose.Cells untuk kinerja optimal.
+
+**Bisakah Aspose.Cells diintegrasikan dengan layanan cloud?**  
+Ya, dapat digunakan bersama berbagai platform cloud untuk meningkatkan skalabilitas dan aksesibilitas.
 
 ## Erőforrás
 

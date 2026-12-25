@@ -123,20 +123,20 @@ Klaar om te implementeren? Probeer vandaag nog je eigen celindices te convertere
 
 ## FAQ-sectie
 
-1. **Wat is het primaire gebruik van `CellsHelper.CellIndexToName` in Aspose.Cells voor .NET?**
-   - Hiermee worden op nul gebaseerde rij- en kolomindices omgezet in voor mensen leesbare celverwijzingen van Excel, zoals 'A1'.
+**Wat is het primaire gebruik van `CellsHelper.CellIndexToName` in Aspose.Cells voor .NET?**  
+Hiermee worden op nul gebaseerde rij- en kolomindices omgezet in voor mensen leesbare celverwijzingen van Excel, zoals 'A1'.
 
-2. **Kan ik deze functie gebruiken met grote datasets zonder prestatieproblemen?**
-   - Ja, maar overweeg batchbewerkingen om het gebruik van resources te optimaliseren.
+**Kan ik deze functie gebruiken met grote datasets zonder prestatieproblemen?**  
+Ja, maar overweeg batchbewerkingen om het gebruik van resources te optimaliseren.
 
-3. **Hoe verkrijg ik een tijdelijke licentie voor Aspose.Cells?**
-   - Bezoek de [Aspose-website](https://purchase.aspose.com/temporary-license/) en volg de instructies voor het verkrijgen van een tijdelijke licentie.
+**Hoe verkrijg ik een tijdelijke licentie voor Aspose.Cells?**  
+Bezoek de [Aspose-website](https://purchase.aspose.com/temporary-license/) en volg de instructies voor het verkrijgen van een tijdelijke licentie.
 
-4. **Bestaat er een manier om ongeldige indices netjes te verwerken?**
-   - Voer controles uit voordat u belt `CellIndexToName` om ervoor te zorgen dat de indices binnen geldige bereiken vallen.
+**Bestaat er een manier om ongeldige indices netjes te verwerken?**  
+Voer controles uit voordat u belt `CellIndexToName` om ervoor te zorgen dat de indices binnen geldige bereiken vallen.
 
-5. **Kan deze functionaliteit worden geïntegreerd in bestaande .NET-toepassingen?**
-   - Absoluut! Aspose.Cells is ontworpen om naadloos te integreren met elk .NET-project.
+**Kan deze functionaliteit worden geïntegreerd in bestaande .NET-toepassingen?**  
+Absoluut! Aspose.Cells is ontworpen om naadloos te integreren met elk .NET-project.
 
 ## Bronnen
 

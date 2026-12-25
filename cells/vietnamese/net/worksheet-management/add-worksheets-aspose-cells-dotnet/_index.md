@@ -125,16 +125,20 @@ Trong hướng dẫn này, bạn đã học cách sử dụng Aspose.Cells cho .
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để cài đặt Aspose.Cells cho .NET?**
-   - Sử dụng .NET CLI hoặc NuGet Package Manager để thêm nó vào dự án của bạn.
-2. **Tôi có thể sửa đổi các bảng tính hiện có không?**
-   - Có, bạn có thể chỉnh sửa bất kỳ bảng tính nào bằng Aspose.Cells.
-3. **Có mất phí khi sử dụng Aspose.Cells cho .NET không?**
-   - Có bản dùng thử miễn phí; hãy cân nhắc mua giấy phép để sử dụng lâu dài.
-4. **Tôi phải làm sao nếu gặp lỗi khi thêm bảng tính?**
-   - Đảm bảo đường dẫn tệp chính xác và bạn có đủ quyền cần thiết để đọc/ghi tệp.
-5. **Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả?**
-   - Sử dụng các tính năng phát trực tuyến do Aspose.Cells cung cấp và tuân theo các biện pháp thực hành tốt nhất của .NET để quản lý bộ nhớ.
+**Làm thế nào để cài đặt Aspose.Cells cho .NET?**  
+Sử dụng .NET CLI hoặc NuGet Package Manager để thêm nó vào dự án của bạn.
+
+**Tôi có thể sửa đổi các bảng tính hiện có không?**  
+Có, bạn có thể chỉnh sửa bất kỳ bảng tính nào bằng Aspose.Cells.
+
+**Có mất phí khi sử dụng Aspose.Cells cho .NET không?**  
+Có bản dùng thử miễn phí; hãy cân nhắc mua giấy phép để sử dụng lâu dài.
+
+**Tôi phải làm sao nếu gặp lỗi khi thêm bảng tính?**  
+Đảm bảo đường dẫn tệp chính xác và bạn có đủ quyền cần thiết để đọc/ghi tệp.
+
+**Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả?**  
+Sử dụng các tính năng phát trực tuyến do Aspose.Cells cung cấp và tuân theo các biện pháp thực hành tốt nhất của .NET để quản lý bộ nhớ.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/)

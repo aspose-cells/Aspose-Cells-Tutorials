@@ -161,16 +161,21 @@ PivotTable'ları verimli bir şekilde yönetmek için Aspose.Cells for .NET'i na
 **Harekete Geçme Çağrısı:** Bu çözümü bir sonraki projenizde uygulayın ve Excel iş akışlarınızı dönüştürün!
 
 ## SSS Bölümü
-1. **Aspose.Cells for .NET'i nasıl kurarım?**
-   - Yukarıda açıklandığı gibi NuGet paket yöneticisini veya .NET CLI komutunu kullanın.
-2. **Lisans olmadan Aspose.Cells'i kullanabilir miyim?**
-   - Evet, özellikleri değerlendirmek için ücretsiz denemeyle başlayın.
-3. **PivotTable'larda büyük toplamlar ile alt toplamlar arasındaki fark nedir?**
-   - Genel toplamlar tüm veri satırları için genel bir özet sunarken, alt toplamlar veri hiyerarşiniz içindeki farklı düzeylerde özetler sunar.
-4. **Aspose.Cells kullanarak Excel görevlerini otomatikleştirmek mümkün müdür?**
-   - Kesinlikle! Aspose.Cells, Excel çalışma kitaplarında kapsamlı otomasyon yeteneklerine olanak tanır.
-5. **Aspose.Cells hakkında daha fazla kaynağı nerede bulabilirim?**
-   - Keşfedin [resmi belgeler](https://reference.aspose.com/cells/net/) ve daha fazla rehberlik için topluluk destek forumlarına başvurun.
+
+**Aspose.Cells for .NET'i nasıl kurarım?**  
+Yukarıda açıklandığı gibi NuGet paket yöneticisini veya .NET CLI komutunu kullanın.
+
+**Lisans olmadan Aspose.Cells'i kullanabilir miyim?**  
+Evet, özellikleri değerlendirmek için ücretsiz denemeyle başlayın.
+
+**PivotTable'larda büyük toplamlar ile alt toplamlar arasındaki fark nedir?**  
+Genel toplamlar tüm veri satırları için genel bir özet sunarken, alt toplamlar veri hiyerarşiniz içindeki farklı düzeylerde özetler sunar.
+
+**Aspose.Cells kullanarak Excel görevlerini otomatikleştirmek mümkün müdür?**  
+Kesinlikle! Aspose.Cells, Excel çalışma kitaplarında kapsamlı otomasyon yeteneklerine olanak tanır.
+
+**Aspose.Cells hakkında daha fazla kaynağı nerede bulabilirim?**  
+Keşfedin [resmi belgeler](https://reference.aspose.com/cells/net/) ve daha fazla rehberlik için topluluk destek forumlarına başvurun.
 
 ## Kaynaklar
 - Belgeler: [Aspose.Cells .NET API Başvurusu](https://reference.aspose.com/cells/net/)

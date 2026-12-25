@@ -145,20 +145,20 @@ Pronto para experimentar? Implemente a solução em seus projetos hoje mesmo!
 
 ## Seção de perguntas frequentes
 
-1. **Posso exportar apenas planilhas específicas para HTML?**  
-   Sim, você pode configurar `HtmlSaveOptions` para exportar planilhas selecionadas usando índices de planilhas.
+**Posso exportar apenas planilhas específicas para HTML?**  
+Sim, você pode configurar `HtmlSaveOptions` para exportar planilhas selecionadas usando índices de planilhas.
 
-2. **se meu arquivo Excel contiver gráficos e imagens? Como eles são tratados durante a exportação?**  
-   Gráficos e imagens são convertidos automaticamente em seus equivalentes HTML para compatibilidade na web.
+**se meu arquivo Excel contiver gráficos e imagens? Como eles são tratados durante a exportação?**  
+Gráficos e imagens são convertidos automaticamente em seus equivalentes HTML para compatibilidade na web.
 
-3. **É possível manter a formatação original em HTML?**  
-   O Aspose.Cells visa preservar o máximo de formatação possível, mas recursos complexos do Excel podem precisar de ajustes manuais após a exportação.
+**É possível manter a formatação original em HTML?**  
+O Aspose.Cells visa preservar o máximo de formatação possível, mas recursos complexos do Excel podem precisar de ajustes manuais após a exportação.
 
-4. **Como posso lidar com arquivos grandes sem ficar sem memória?**  
-   Considere processar arquivos em pedaços ou usar os recursos de streaming do Aspose.Cells, se disponíveis para sua versão.
+**Como posso lidar com arquivos grandes sem ficar sem memória?**  
+Considere processar arquivos em pedaços ou usar os recursos de streaming do Aspose.Cells, se disponíveis para sua versão.
 
-5. **Onde posso encontrar opções de personalização mais avançadas para exportação de HTML?**  
-   Visite o [Documentação do Aspose.Cells](https://reference.aspose.com/cells/net/) para uma lista abrangente de recursos e configurações.
+**Onde posso encontrar opções de personalização mais avançadas para exportação de HTML?**  
+Visite o [Documentação do Aspose.Cells](https://reference.aspose.com/cells/net/) para uma lista abrangente de recursos e configurações.
 
 ## Recursos
 - **Documentação**: [Referência Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

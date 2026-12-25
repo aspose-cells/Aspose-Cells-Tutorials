@@ -137,16 +137,20 @@ Vous savez désormais appliquer des effets d'ombre avec Aspose.Cells pour Java, 
 
 ## Section FAQ
 
-1. **Comment appliquer des effets d’ombre à plusieurs formes ?**
-   - Parcourez la collection de formes et appliquez le `ShadowEffect` à chaque forme.
-2. **Puis-je ajuster les couleurs des ombres dans Aspose.Cells ?**
-   - Oui, utilisez le `setColor()` méthode sur `ShadowEffect`.
-3. **Que faire si mon classeur ne s'enregistre pas correctement après l'application des effets ?**
-   - Assurez-vous que le chemin de votre fichier est correct et que vous disposez des autorisations d'écriture.
-4. **Comment gérer efficacement les fichiers Excel volumineux avec Aspose.Cells ?**
-   - Utilisez des techniques efficaces en termes de mémoire, telles que le traitement des données en continu.
-5. **Est-il possible d'appliquer d'autres effets visuels à l'aide d'Aspose.Cells ?**
-   - Absolument ! Explorez les dégradés, les effets 3D et bien plus encore dans [Documentation Aspose](https://reference.aspose.com/cells/java/).
+**Comment appliquer des effets d’ombre à plusieurs formes ?**  
+Parcourez la collection de formes et appliquez le `ShadowEffect` à chaque forme.
+
+**Puis-je ajuster les couleurs des ombres dans Aspose.Cells ?**  
+Oui, utilisez le `setColor()` méthode sur `ShadowEffect`.
+
+**Que faire si mon classeur ne s'enregistre pas correctement après l'application des effets ?**  
+Assurez-vous que le chemin de votre fichier est correct et que vous disposez des autorisations d'écriture.
+
+**Comment gérer efficacement les fichiers Excel volumineux avec Aspose.Cells ?**  
+Utilisez des techniques efficaces en termes de mémoire, telles que le traitement des données en continu.
+
+**Est-il possible d'appliquer d'autres effets visuels à l'aide d'Aspose.Cells ?**  
+Absolument ! Explorez les dégradés, les effets 3D et bien plus encore dans [Documentation Aspose](https://reference.aspose.com/cells/java/).
 
 ## Ressources
 

@@ -163,20 +163,21 @@ Bu kılavuzu takip ederek, .NET'te Aspose.Cells kullanarak dosyaları yönetmek 
 Bu çözümleri bir sonraki projenizde uygulamaya çalışın ve yarattığı farkı görün!
 
 ## SSS Bölümü
-1. **Aspose.Cells for .NET nedir?**
-   - Excel dosyalarıyla programlı bir şekilde çalışmanıza olanak tanıyan, çalışma kitabı oluşturma, düzenleme ve stil verme gibi özellikler sunan bir kütüphane.
 
-2. **Aspose.Cells'i projeme nasıl yüklerim?**
-   - .NET CLI veya Paket Yöneticisini kullanın `dotnet add package Aspose.Cells` veya `PM> NuGet\Install-Package Aspose.Cells`.
+**Aspose.Cells for .NET nedir?**  
+Excel dosyalarıyla programlı bir şekilde çalışmanıza olanak tanıyan, çalışma kitabı oluşturma, düzenleme ve stil verme gibi özellikler sunan bir kütüphane.
 
-3. **Tüm satırları veya sütunları biçimlendirebilir miyim?**
-   - Evet, Aspose.Cells tarafından sağlanan yöntemleri kullanarak tüm satırlara ve sütunlara stiller uygulayabilirsiniz.
+**Aspose.Cells'i projeme nasıl yüklerim?**  
+.NET CLI veya Paket Yöneticisini kullanın `dotnet add package Aspose.Cells` veya `PM> NuGet\Install-Package Aspose.Cells`.
 
-4. **Çalışma kitaplarını kaydederken karşılaşılan yaygın sorunlar nelerdir?**
-   - Dosyaları kaydetmeye çalışmadan önce dizinlerin mevcut olduğundan emin olun ve dosya izinleriyle ilgili istisnaları işleyin.
+**Tüm satırları veya sütunları biçimlendirebilir miyim?**  
+Evet, Aspose.Cells tarafından sağlanan yöntemleri kullanarak tüm satırlara ve sütunlara stiller uygulayabilirsiniz.
 
-5. **Büyük Excel dosyalarında performansı nasıl optimize edebilirim?**
-   - Tüm dosyaları belleğe yüklemek yerine, veri akışı gibi hafızayı verimli kullanan uygulamaları kullanın.
+**Çalışma kitaplarını kaydederken karşılaşılan yaygın sorunlar nelerdir?**  
+Dosyaları kaydetmeye çalışmadan önce dizinlerin mevcut olduğundan emin olun ve dosya izinleriyle ilgili istisnaları işleyin.
+
+**Büyük Excel dosyalarında performansı nasıl optimize edebilirim?**  
+Tüm dosyaları belleğe yüklemek yerine, veri akışı gibi hafızayı verimli kullanan uygulamaları kullanın.
 
 ## Kaynaklar
 - [Aspose.Cells .NET Belgeleri](https://reference.aspose.com/cells/net/)

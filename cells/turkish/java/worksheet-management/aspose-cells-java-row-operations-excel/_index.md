@@ -137,16 +137,21 @@ Bu kılavuzu takip ederek, Aspose.Cells for Java kullanarak Excel'de satırları
 Bir sonraki adım olarak, Excel yönetim araç setinizi daha da genişletmek için hücre biçimlendirme veya grafik oluşturma gibi Aspose.Cells'in diğer özelliklerini keşfetmeyi düşünün.
 
 ## SSS Bölümü
-1. **Aspose.Cells Nedir?** 
-   Aspose.Cells, Java da dahil olmak üzere çeşitli programlama dillerinde Excel dosyalarını programlı olarak yönetmek için güçlü bir kütüphanedir.
-2. **Aspose.Cells'i diğer elektronik tablo formatlarıyla birlikte kullanabilir miyim?**
-   Evet, Aspose.Cells XLSX, CSV ve PDF gibi birden fazla formatı destekler.
-3. **Satır eklerken veya silerken istisnaları nasıl ele alırım?**
-   Olası hataları zarif bir şekilde yönetmek için işlemlerinizi her zaman try-catch blokları içine sarın.
-4. **Eklenecek veya silinecek satır sayısında bir sınırlama var mı?**
-   Aspose.Cells büyük veri kümelerini desteklerken, performans sistem kaynaklarına ve Excel dosyasının karmaşıklığına bağlı olarak değişebilir.
-5. **Bu süreçleri birden fazla dosya için aynı anda otomatikleştirebilir miyim?**
-   Evet, uygulamanızdaki birden fazla dosya arasında döngü oluşturarak satır işlemlerini programlı olarak uygulayabilirsiniz.
+
+**Aspose.Cells Nedir?**  
+Aspose.Cells, Java da dahil olmak üzere çeşitli programlama dillerinde Excel dosyalarını programlı olarak yönetmek için güçlü bir kütüphanedir.
+
+**Aspose.Cells'i diğer elektronik tablo formatlarıyla birlikte kullanabilir miyim?**  
+Evet, Aspose.Cells XLSX, CSV ve PDF gibi birden fazla formatı destekler.
+
+**Satır eklerken veya silerken istisnaları nasıl ele alırım?**  
+Olası hataları zarif bir şekilde yönetmek için işlemlerinizi her zaman try-catch blokları içine sarın.
+
+**Eklenecek veya silinecek satır sayısında bir sınırlama var mı?**  
+Aspose.Cells büyük veri kümelerini desteklerken, performans sistem kaynaklarına ve Excel dosyasının karmaşıklığına bağlı olarak değişebilir.
+
+**Bu süreçleri birden fazla dosya için aynı anda otomatikleştirebilir miyim?**  
+Evet, uygulamanızdaki birden fazla dosya arasında döngü oluşturarak satır işlemlerini programlı olarak uygulayabilirsiniz.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/java/)

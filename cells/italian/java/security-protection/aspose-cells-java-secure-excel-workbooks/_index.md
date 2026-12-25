@@ -140,13 +140,18 @@ Quando si utilizza Aspose.Cells per Java:
 In questo tutorial, hai imparato come proteggere le tue cartelle di lavoro Excel utilizzando Aspose.Cells per Java. Applicando la protezione tramite password e la crittografia, puoi proteggere efficacemente le informazioni sensibili. Per approfondire ulteriormente, valuta la possibilità di sperimentare altre funzionalità di Aspose.Cells o di integrarlo in applicazioni più grandi. Buona programmazione!
 
 ## Sezione FAQ
-1. **Qual è lo scopo di impostare una password su una cartella di lavoro di Excel?**
-   - Impostando una password si limita l'accesso alla cartella di lavoro, assicurando che solo gli utenti autorizzati possano aprirla e visualizzarne il contenuto.
-2. **In che modo la crittografia migliora la sicurezza delle cartelle di lavoro?**
-   - La crittografia trasforma i dati in un formato illeggibile senza chiavi di decrittazione, proteggendoli da accessi non autorizzati anche se i file vengono intercettati o rubati.
-3. **Posso utilizzare Aspose.Cells per Java in progetti commerciali?**
-   - Sì, Aspose.Cells può essere utilizzato commercialmente con la licenza appropriata acquistata da [Posare](https://purchase.aspose.com/buy).
-4. **Cosa devo fare se la mia cartella di lavoro non viene salvata dopo la crittografia?**
-   - Assicurati che tutti i percorsi siano specificati correttamente e di disporre delle autorizzazioni di scrittura per la directory di output.
-5. **Aspose.Cells è compatibile con diverse versioni dei file Excel?**
-   - Sì, Aspose.Cells supporta un'ampia gamma di formati di file Excel, comprese le versioni precedenti come `.xls` quelli più nuovi come `.xlsx`.
+
+**Qual è lo scopo di impostare una password su una cartella di lavoro di Excel?**  
+Impostando una password si limita l'accesso alla cartella di lavoro, assicurando che solo gli utenti autorizzati possano aprirla e visualizzarne il contenuto.
+
+**In che modo la crittografia migliora la sicurezza delle cartelle di lavoro?**  
+La crittografia trasforma i dati in un formato illeggibile senza chiavi di decrittazione, proteggendoli da accessi non autorizzati anche se i file vengono intercettati o rubati.
+
+**Posso utilizzare Aspose.Cells per Java in progetti commerciali?**  
+Sì, Aspose.Cells può essere utilizzato commercialmente con la licenza appropriata acquistata da [Posare](https://purchase.aspose.com/buy).
+
+**Cosa devo fare se la mia cartella di lavoro non viene salvata dopo la crittografia?**  
+Assicurati che tutti i percorsi siano specificati correttamente e di disporre delle autorizzazioni di scrittura per la directory di output.
+
+**Aspose.Cells è compatibile con diverse versioni dei file Excel?**  
+Sì, Aspose.Cells supporta un'ampia gamma di formati di file Excel, comprese le versioni precedenti come `.xls` quelli più nuovi come `.xlsx`.

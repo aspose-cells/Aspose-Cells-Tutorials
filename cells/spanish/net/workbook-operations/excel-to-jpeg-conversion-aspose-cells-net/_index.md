@@ -123,16 +123,21 @@ Siguiendo esta guía, ha aprendido a convertir eficazmente hojas de cálculo de 
 Los próximos pasos incluyen experimentar con diferentes opciones de renderizado y explorar funciones adicionales de Aspose.Cells. Para obtener información más detallada, consulte [Documentación de Aspose](https://reference.aspose.com/cells/net/).
 
 ## Sección de preguntas frecuentes
-1. **¿Puedo convertir hojas de Excel a otros formatos de imagen?**
-   - Sí, mediante ajustes `ImageType` en `ImageOrPrintOptions`Puede generar archivos PNG, BMP, GIF y más.
-2. **¿Cómo manejo archivos grandes de Excel?**
-   - Considere procesar hojas individualmente u optimizar los datos antes de la conversión para administrar el uso de memoria de manera efectiva.
-3. **¿Se requiere una licencia para Aspose.Cells?**
-   - Si bien hay una prueba gratuita disponible, el uso comercial requiere la compra de una licencia.
-4. **¿Se puede automatizar este proceso en aplicaciones .NET?**
-   - ¡Por supuesto! Integre estos pasos en la lógica de su aplicación para el procesamiento por lotes o las conversiones basadas en eventos.
-5. **¿Dónde puedo encontrar ayuda si tengo problemas?**
-   - El [Foros de Aspose](https://forum.aspose.com/c/cells/9) Son un excelente lugar para buscar ayuda de la comunidad y del personal de Aspose.
+
+**¿Puedo convertir hojas de Excel a otros formatos de imagen?**  
+Sí, mediante ajustes `ImageType` en `ImageOrPrintOptions`Puede generar archivos PNG, BMP, GIF y más.
+
+**¿Cómo manejo archivos grandes de Excel?**  
+Considere procesar hojas individualmente u optimizar los datos antes de la conversión para administrar el uso de memoria de manera efectiva.
+
+**¿Se requiere una licencia para Aspose.Cells?**  
+Si bien hay una prueba gratuita disponible, el uso comercial requiere la compra de una licencia.
+
+**¿Se puede automatizar este proceso en aplicaciones .NET?**  
+¡Por supuesto! Integre estos pasos en la lógica de su aplicación para el procesamiento por lotes o las conversiones basadas en eventos.
+
+**¿Dónde puedo encontrar ayuda si tengo problemas?**  
+El [Foros de Aspose](https://forum.aspose.com/c/cells/9) Son un excelente lugar para buscar ayuda de la comunidad y del personal de Aspose.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/cells/net/)

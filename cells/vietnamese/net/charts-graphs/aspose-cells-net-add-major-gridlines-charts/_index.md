@@ -134,16 +134,21 @@ Bằng cách làm theo hướng dẫn này, bạn đã học được cách cả
 Sẵn sàng tiến xa hơn một bước nữa? Hãy thử nghiệm với các loại biểu đồ và tùy chỉnh khác nhau hoặc tích hợp các biểu đồ này vào quy trình làm việc của ứng dụng lớn hơn!
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để cài đặt Aspose.Cells cho .NET nếu tôi đang sử dụng Visual Studio 2019?**
-   - Sử dụng NuGet Package Manager để tìm kiếm và cài đặt `Aspose.Cells`.
-2. **Tôi có thể sử dụng Aspose.Cells mà không cần mua giấy phép ngay lập tức không?**
-   - Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí hoặc yêu cầu cấp giấy phép tạm thời.
-3. **Một số loại biểu đồ nào khác được Aspose.Cells hỗ trợ cho .NET?**
-   - Bên cạnh biểu đồ Cột, Aspose.Cells còn hỗ trợ biểu đồ Tròn, Đường, Thanh, Diện tích, v.v.
-4. **Làm thế nào để đảm bảo biểu đồ của tôi trông chuyên nghiệp trong các tệp Excel được tạo bằng Aspose.Cells?**
-   - Tùy chỉnh màu sắc, sử dụng đường lưới và tận dụng các tùy chọn định dạng chuỗi để có giao diện đẹp mắt.
-5. **Có bất kỳ hạn chế nào khi sử dụng Aspose.Cells cho .NET về mặt kích thước dữ liệu hoặc độ phức tạp không?**
-   - Mặc dù Aspose.Cells xử lý hiệu quả các tập dữ liệu lớn, hãy luôn theo dõi hiệu suất khi làm việc với các biểu đồ rất phức tạp.
+
+**Làm thế nào để cài đặt Aspose.Cells cho .NET nếu tôi đang sử dụng Visual Studio 2019?**  
+Sử dụng NuGet Package Manager để tìm kiếm và cài đặt `Aspose.Cells`.
+
+**Tôi có thể sử dụng Aspose.Cells mà không cần mua giấy phép ngay lập tức không?**  
+Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí hoặc yêu cầu cấp giấy phép tạm thời.
+
+**Một số loại biểu đồ nào khác được Aspose.Cells hỗ trợ cho .NET?**  
+Bên cạnh biểu đồ Cột, Aspose.Cells còn hỗ trợ biểu đồ Tròn, Đường, Thanh, Diện tích, v.v.
+
+**Làm thế nào để đảm bảo biểu đồ của tôi trông chuyên nghiệp trong các tệp Excel được tạo bằng Aspose.Cells?**  
+Tùy chỉnh màu sắc, sử dụng đường lưới và tận dụng các tùy chọn định dạng chuỗi để có giao diện đẹp mắt.
+
+**Có bất kỳ hạn chế nào khi sử dụng Aspose.Cells cho .NET về mặt kích thước dữ liệu hoặc độ phức tạp không?**  
+Mặc dù Aspose.Cells xử lý hiệu quả các tập dữ liệu lớn, hãy luôn theo dõi hiệu suất khi làm việc với các biểu đồ rất phức tạp.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/cells/net/)

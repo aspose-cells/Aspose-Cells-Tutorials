@@ -106,16 +106,21 @@ Dieses Tutorial hat gezeigt, wie Aspose.Cells für .NET Excel-Arbeitsmappen als 
 Experimentieren Sie mit verschiedenen Sparmöglichkeiten von `TxtSaveOptions` um Ihre Ausgaben weiter anzupassen. Weitere erweiterte Funktionen finden Sie in der Dokumentation von Aspose.Cells.
 
 ## FAQ-Bereich
-1. **Was ist der Hauptvorteil der Verwendung von Aspose.Cells für .NET für CSV-Konvertierungen?**
-   - Vereinfacht komplexe Excel-Manipulationen, einschließlich Trimmoptionen während der Konvertierung.
-2. **Wie verarbeite ich große Datensätze mit Aspose.Cells?**
-   - Optimieren Sie die Speichernutzung und entsorgen Sie Objekte ordnungsgemäß, um die Leistung aufrechtzuerhalten.
-3. **Kann ich den Konvertierungsprozess planmäßig automatisieren?**
-   - Ja, integrieren Sie diese Funktionalität in Skripte oder Anwendungen, die nach einem Zeitplan ausgeführt werden können.
-4. **Welche anderen Dateiformate kann ich mit Aspose.Cells konvertieren?**
-   - Neben CSV unterstützt es verschiedene Excel-bezogene Formate wie XLSX, XLSM und mehr.
-5. **Gibt es Unterstützung für Multithread-Operationen mit Aspose.Cells?**
-   - Obwohl Ihre Anwendung nicht grundsätzlich threadsicher ist, sollten Sie sie so gestalten, dass die Arbeitsmappenverarbeitung in separaten Threads sorgfältig erfolgt.
+
+**Was ist der Hauptvorteil der Verwendung von Aspose.Cells für .NET für CSV-Konvertierungen?**  
+Vereinfacht komplexe Excel-Manipulationen, einschließlich Trimmoptionen während der Konvertierung.
+
+**Wie verarbeite ich große Datensätze mit Aspose.Cells?**  
+Optimieren Sie die Speichernutzung und entsorgen Sie Objekte ordnungsgemäß, um die Leistung aufrechtzuerhalten.
+
+**Kann ich den Konvertierungsprozess planmäßig automatisieren?**  
+Ja, integrieren Sie diese Funktionalität in Skripte oder Anwendungen, die nach einem Zeitplan ausgeführt werden können.
+
+**Welche anderen Dateiformate kann ich mit Aspose.Cells konvertieren?**  
+Neben CSV unterstützt es verschiedene Excel-bezogene Formate wie XLSX, XLSM und mehr.
+
+**Gibt es Unterstützung für Multithread-Operationen mit Aspose.Cells?**  
+Obwohl Ihre Anwendung nicht grundsätzlich threadsicher ist, sollten Sie sie so gestalten, dass die Arbeitsmappenverarbeitung in separaten Threads sorgfältig erfolgt.
 
 ## Ressourcen
 - [Aspose.Cells .NET-Dokumentation](https://reference.aspose.com/cells/net/)

@@ -166,20 +166,20 @@ Para explorar más a fondo las capacidades de Aspose.Cells, considere experiment
 
 ## Sección de preguntas frecuentes
 
-1. **¿Puedo vincular varias propiedades al mismo rango?**
-   - Sí, puede asociar varias propiedades con una sola área de contenido dentro de su archivo Excel.
+**¿Puedo vincular varias propiedades al mismo rango?**  
+Sí, puede asociar varias propiedades con una sola área de contenido dentro de su archivo Excel.
 
-2. **¿Qué pasa si se elimina mi rango vinculado?**
-   - La propiedad permanecerá en su lugar pero perderá su vínculo dinámico hasta que se vuelva a vincular a una gama existente.
+**¿Qué pasa si se elimina mi rango vinculado?**  
+La propiedad permanecerá en su lugar pero perderá su vínculo dinámico hasta que se vuelva a vincular a una gama existente.
 
-3. **¿Cómo puedo eliminar un enlace de una propiedad de un documento?**
-   - Simplemente configure la propiedad `IsLinkedToContent` atribuir a `false`.
+**¿Cómo puedo eliminar un enlace de una propiedad de un documento?**  
+Simplemente configure la propiedad `IsLinkedToContent` atribuir a `false`.
 
-4. **¿Es posible automatizar este proceso para varios archivos a la vez?**
-   - Sí, iterando sobre un directorio de archivos de Excel y aplicando la misma lógica de vinculación.
+**¿Es posible automatizar este proceso para varios archivos a la vez?**  
+Sí, iterando sobre un directorio de archivos de Excel y aplicando la misma lógica de vinculación.
 
-5. **¿Cuáles son algunas palabras clave de cola larga relacionadas con las propiedades de vinculación de Aspose.Cells .NET?**
-   - "Vinculación dinámica de propiedades de documentos en Aspose.Cells", "Automatización de propiedades de rango de contenido de Excel con Aspose".
+**¿Cuáles son algunas palabras clave de cola larga relacionadas con las propiedades de vinculación de Aspose.Cells .NET?**  
+"Vinculación dinámica de propiedades de documentos en Aspose.Cells", "Automatización de propiedades de rango de contenido de Excel con Aspose".
 
 ## Recursos
 

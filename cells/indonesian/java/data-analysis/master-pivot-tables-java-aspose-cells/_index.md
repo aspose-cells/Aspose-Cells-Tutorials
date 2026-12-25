@@ -215,20 +215,20 @@ Anda kini telah menguasai dasar-dasar pengaturan dan manipulasi tabel pivot di J
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells?**
-   - Pustaka yang memungkinkan pengembang untuk membuat, memodifikasi, dan mengonversi file Excel dalam Java.
-   
-2. **Bagaimana cara memulai dengan Aspose.Cells untuk Java?**
-   - Instal pustaka melalui Maven atau Gradle seperti yang ditunjukkan di atas, dan dapatkan lisensi dari situs web Aspose.
+**Mi az Aspose.Cells?**  
+Pustaka yang memungkinkan pengembang untuk membuat, memodifikasi, dan mengonversi file Excel dalam Java.
 
-3. **Használhatom az Aspose.Cells-t licenc nélkül?**
-   - Ya, tetapi akan ada batasan pada fungsionalitas dan tanda air evaluasi pada dokumen Anda.
-   
-4. **Bagaimana cara menyegarkan data tabel pivot?**
-   - Használat `pvtTable.refreshData()` diikuti oleh `pvtTable.calculateData()` untuk memperbarui data.
+**Bagaimana cara memulai dengan Aspose.Cells untuk Java?**  
+Instal pustaka melalui Maven atau Gradle seperti yang ditunjukkan di atas, dan dapatkan lisensi dari situs web Aspose.
 
-5. **Apa saja masalah umum dengan Aspose.Cells?**
-   - Kinerja mungkin menurun jika file berukuran besar; pastikan manajemen memori yang efisien dan optimalkan struktur buku kerja Anda.
+**Használhatom az Aspose.Cells-t licenc nélkül?**  
+Ya, tetapi akan ada batasan pada fungsionalitas dan tanda air evaluasi pada dokumen Anda.
+
+**Bagaimana cara menyegarkan data tabel pivot?**  
+Használat `pvtTable.refreshData()` diikuti oleh `pvtTable.calculateData()` untuk memperbarui data.
+
+**Apa saja masalah umum dengan Aspose.Cells?**  
+Kinerja mungkin menurun jika file berukuran besar; pastikan manajemen memori yang efisien dan optimalkan struktur buku kerja Anda.
 
 ## Erőforrás
 

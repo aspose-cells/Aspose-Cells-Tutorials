@@ -133,20 +133,20 @@ Pronto para experimentar? Implemente esta solução e veja como ela otimiza seus
 
 ## Seção de perguntas frequentes
 
-1. **O que é LoadDataFilterOptions?**
-   - É uma enumeração que permite especificar quais partes da pasta de trabalho devem ser carregadas, como planilhas ou gráficos.
-   
-2. **Posso carregar pastas de trabalho de um banco de dados usando o Aspose.Cells?**
-   - Sim, depois de buscar os dados na memória, você pode usar o Aspose.Cells para processá-los de forma semelhante.
+**O que é LoadDataFilterOptions?**  
+É uma enumeração que permite especificar quais partes da pasta de trabalho devem ser carregadas, como planilhas ou gráficos.
 
-3. **Como posso lidar com arquivos grandes do Excel de forma eficiente com o Aspose.Cells?**
-   - Utilizar `LoadFilter` opções para excluir elementos desnecessários e considere dividir arquivos grandes em arquivos menores, se possível.
+**Posso carregar pastas de trabalho de um banco de dados usando o Aspose.Cells?**  
+Sim, depois de buscar os dados na memória, você pode usar o Aspose.Cells para processá-los de forma semelhante.
 
-4. **Em quais formatos posso salvar uma pasta de trabalho usando o Aspose.Cells?**
-   - Além de PDF, você pode salvar pastas de trabalho em vários formatos, incluindo Excel, CSV, HTML e muito mais.
+**Como posso lidar com arquivos grandes do Excel de forma eficiente com o Aspose.Cells?**  
+Utilizar `LoadFilter` opções para excluir elementos desnecessários e considere dividir arquivos grandes em arquivos menores, se possível.
 
-5. **Há suporte para manipulação de gráficos com Aspose.Cells?**
-   - Embora este tutorial se concentre na exclusão de gráficos, o Aspose.Cells fornece recursos abrangentes para manipular dados de gráficos quando necessário.
+**Em quais formatos posso salvar uma pasta de trabalho usando o Aspose.Cells?**  
+Além de PDF, você pode salvar pastas de trabalho em vários formatos, incluindo Excel, CSV, HTML e muito mais.
+
+**Há suporte para manipulação de gráficos com Aspose.Cells?**  
+Embora este tutorial se concentre na exclusão de gráficos, o Aspose.Cells fornece recursos abrangentes para manipular dados de gráficos quando necessário.
 
 ## Recursos
 

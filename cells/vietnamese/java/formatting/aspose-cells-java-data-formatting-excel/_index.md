@@ -148,16 +148,20 @@ Bây giờ bạn đã học cách áp dụng định dạng số và ngày tùy 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Cells dành cho Java là gì?**
-   - Một thư viện để quản lý các tệp Excel theo chương trình trong Java.
-2. **Làm thế nào để định dạng nhiều hàng theo cùng một kiểu?**
-   - Lặp qua từng hàng và áp dụng kiểu bằng cách sử dụng `applyStyle` phương pháp.
-3. **Tôi có thể sử dụng thư viện này mà không cần mua giấy phép không?**
-   - Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí để khám phá các tính năng của nó.
-4. **Có thể định dạng toàn bộ trang tính cùng một lúc không?**
-   - Mặc dù không được hỗ trợ trực tiếp cho toàn bộ trang tính, nhưng vẫn có thể áp dụng kiểu cho các hàng hoặc cột một cách hiệu quả.
-5. **Yêu cầu hệ thống để sử dụng Aspose.Cells là gì?**
-   - Một môi trường Java tương thích (JDK 8+) và một IDE như IntelliJ IDEA hoặc Eclipse.
+**Aspose.Cells dành cho Java là gì?**  
+Một thư viện để quản lý các tệp Excel theo chương trình trong Java.
+
+**Làm thế nào để định dạng nhiều hàng theo cùng một kiểu?**  
+Lặp qua từng hàng và áp dụng kiểu bằng cách sử dụng `applyStyle` phương pháp.
+
+**Tôi có thể sử dụng thư viện này mà không cần mua giấy phép không?**  
+Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí để khám phá các tính năng của nó.
+
+**Có thể định dạng toàn bộ trang tính cùng một lúc không?**  
+Mặc dù không được hỗ trợ trực tiếp cho toàn bộ trang tính, nhưng vẫn có thể áp dụng kiểu cho các hàng hoặc cột một cách hiệu quả.
+
+**Yêu cầu hệ thống để sử dụng Aspose.Cells là gì?**  
+Một môi trường Java tương thích (JDK 8+) và một IDE như IntelliJ IDEA hoặc Eclipse.
 
 ## Tài nguyên
 

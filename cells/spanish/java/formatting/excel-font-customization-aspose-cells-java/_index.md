@@ -150,20 +150,21 @@ Ha aprendido a acceder y actualizar la configuración de fuentes en secciones es
 - Experimente con la integración de Aspose.Cells con bases de datos para la generación automatizada de informes.
 
 ## Sección de preguntas frecuentes
-1. **¿Cuáles son los requisitos del sistema para utilizar Aspose.Cells?**
-   - Una máquina que ejecuta Java JDK y un IDE que admite proyectos Maven o Gradle.
 
-2. **¿Puedo modificar varias configuraciones de fuente a la vez?**
-   - Sí, puedes iterar sobre todo `FontSetting` objetos dentro de una celda para aplicar cambios colectivamente.
+**¿Cuáles son los requisitos del sistema para utilizar Aspose.Cells?**  
+Una máquina que ejecuta Java JDK y un IDE que admite proyectos Maven o Gradle.
 
-3. **¿Es posible revertir los cambios de fuente realizados utilizando Aspose.Cells?**
-   - Por supuesto, puedes restaurar las fuentes originales guardando el estado inicial antes de realizar modificaciones.
+**¿Puedo modificar varias configuraciones de fuente a la vez?**  
+Sí, puedes iterar sobre todo `FontSetting` objetos dentro de una celda para aplicar cambios colectivamente.
 
-4. **¿Cómo puedo manejar los errores durante las actualizaciones de fuentes en los archivos de Excel?**
-   - Implemente el manejo de excepciones en torno a la lógica de su código para detectar y administrar cualquier problema de tiempo de ejecución.
+**¿Es posible revertir los cambios de fuente realizados utilizando Aspose.Cells?**  
+Por supuesto, puedes restaurar las fuentes originales guardando el estado inicial antes de realizar modificaciones.
 
-5. **¿Se puede utilizar Aspose.Cells para el procesamiento de datos a gran escala?**
-   - Sí, pero considere optimizar el uso de recursos como se discutió anteriormente para obtener el mejor rendimiento.
+**¿Cómo puedo manejar los errores durante las actualizaciones de fuentes en los archivos de Excel?**  
+Implemente el manejo de excepciones en torno a la lógica de su código para detectar y administrar cualquier problema de tiempo de ejecución.
+
+**¿Se puede utilizar Aspose.Cells para el procesamiento de datos a gran escala?**  
+Sí, pero considere optimizar el uso de recursos como se discutió anteriormente para obtener el mejor rendimiento.
 
 ## Recursos
 - [Documentación de Aspose.Cells](https://reference.aspose.com/cells/java/)

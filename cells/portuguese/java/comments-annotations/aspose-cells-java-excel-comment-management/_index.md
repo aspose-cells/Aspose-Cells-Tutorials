@@ -155,13 +155,18 @@ Este tutorial explorou o uso do Aspose.Cells para Java para gerenciar comentári
 - Aprofunde-se no ajuste de desempenho para processamento de Excel em larga escala.
 **Chamada para ação:** Experimente implementar esta solução no seu próximo projeto Java e veja como ela aumenta a produtividade!
 ## Seção de perguntas frequentes
-1. **Como lidar com erros ao carregar uma pasta de trabalho?**
-   - Certifique-se de que o caminho do arquivo esteja correto e use blocos try-catch para gerenciar exceções com elegância.
-2. **O Aspose.Cells pode funcionar com arquivos do Excel baseados em nuvem?**
-   - Sim, integrando-se com soluções de armazenamento em nuvem como AWS S3 ou Azure Blob Storage.
-3. **se eu precisar remover todos os comentários de uma planilha?**
-   - Iterar sobre o `CommentCollection` e usar `removeAt(index)` para cada comentário.
-4. **É possível adicionar novos comentários encadeados programaticamente?**
-   - Sim, usando métodos como `addThreadedComment(String cellName, String text)` no `CommentCollection`.
-5. **Como lidar com pastas de trabalho grandes de forma eficiente?**
-   - Carregue apenas as planilhas necessárias e otimize o uso da memória processando os dados em blocos.
+
+**Como lidar com erros ao carregar uma pasta de trabalho?**  
+Certifique-se de que o caminho do arquivo esteja correto e use blocos try-catch para gerenciar exceções com elegância.
+
+**O Aspose.Cells pode funcionar com arquivos do Excel baseados em nuvem?**  
+Sim, integrando-se com soluções de armazenamento em nuvem como AWS S3 ou Azure Blob Storage.
+
+**se eu precisar remover todos os comentários de uma planilha?**  
+Iterar sobre o `CommentCollection` e usar `removeAt(index)` para cada comentário.
+
+**É possível adicionar novos comentários encadeados programaticamente?**  
+Sim, usando métodos como `addThreadedComment(String cellName, String text)` no `CommentCollection`.
+
+**Como lidar com pastas de trabalho grandes de forma eficiente?**  
+Carregue apenas as planilhas necessárias e otimize o uso da memória processando os dados em blocos.

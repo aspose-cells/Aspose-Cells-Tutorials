@@ -187,20 +187,20 @@ wb.save(outDir + "/outputPasswordProtectVBAProject.xlsm");
 
 ## 常見問題部分
 
-1. **什麼是 VBA 專案？**
-   - VBA 專案是用於自動執行 Excel 檔案中的任務的巨集、模組和流程的集合。
+**什麼是 VBA 專案？**  
+VBA 專案是用於自動執行 Excel 檔案中的任務的巨集、模組和流程的集合。
 
-2. **沒有 Aspose.Cells 我怎麼保護我的工作簿？**
-   - 雖然存在本機保護功能，但 Aspose.Cells 提供了對安全設定的進階控制。
+**沒有 Aspose.Cells 我怎麼保護我的工作簿？**  
+雖然存在本機保護功能，但 Aspose.Cells 提供了對安全設定的進階控制。
 
-3. **我可以將 Aspose.Cells for Java 與其他電子表格格式一起使用嗎？**
-   - 是的，Aspose.Cells 支援多種格式，包括 XLS、XLSX 等。
+**我可以將 Aspose.Cells for Java 與其他電子表格格式一起使用嗎？**  
+是的，Aspose.Cells 支援多種格式，包括 XLS、XLSX 等。
 
-4. **使用 Aspose.Cells 臨時授權有什麼好處？**
-   - 臨時許可證可讓您在評估期間不受限制地探索全部功能。
+**使用 Aspose.Cells 臨時授權有什麼好處？**  
+臨時許可證可讓您在評估期間不受限制地探索全部功能。
 
-5. **如果需要的話我可以在哪裡找到額外的支援？**
-   - 訪問 [Aspose.Cells 論壇](https://forum.aspose.com/c/cells/9) 獲得社區和官方支持。
+**如果需要的話我可以在哪裡找到額外的支援？**  
+訪問 [Aspose.Cells 論壇](https://forum.aspose.com/c/cells/9) 獲得社區和官方支持。
 
 ## 資源
 - **文件**： [Aspose.Cells Java文檔](https://docs.aspose.com/cells/java/)

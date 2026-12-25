@@ -146,16 +146,21 @@ Ottimizza le prestazioni quando si utilizza Aspose.Cells in .NET:
 Hai imparato a creare intervalli denominati, ad aggiungere ComboBox collegati a questi intervalli, a riempire le celle con dati, a creare formule dinamiche e a configurare grafici utilizzando Aspose.Cells per .NET. Queste funzionalità migliorano l'interattività e l'efficienza dei tuoi report Excel. Esplora funzionalità aggiuntive come la formattazione condizionale o le tabelle pivot per arricchire ulteriormente le tue applicazioni.
 
 ## Sezione FAQ
-1. **Che cos'è Aspose.Cells per .NET?** 
-   Una libreria che consente agli sviluppatori di creare, modificare e gestire file Excel a livello di programmazione.
-2. **Come faccio a installare Aspose.Cells per .NET?**
-   Utilizzare .NET CLI o Package Manager come mostrato sopra.
-3. **Posso usare Aspose.Cells senza licenza?**
-   Sì, ma con limitazioni. Ottieni una licenza temporanea per usufruire di tutte le funzionalità.
-4. **Cosa sono le formule dinamiche?**
-   Formule che si adattano automaticamente in base agli input dell'utente o alle modifiche dei dati.
-5. **Come posso collegare una ComboBox a un intervallo denominato in Excel utilizzando Aspose.Cells?**
-   Imposta il `InputRange` proprietà del ComboBox sul nome dell'intervallo, come dimostrato sopra.
+
+**Che cos'è Aspose.Cells per .NET?**  
+Una libreria che consente agli sviluppatori di creare, modificare e gestire file Excel a livello di programmazione.
+
+**Come faccio a installare Aspose.Cells per .NET?**  
+Utilizzare .NET CLI o Package Manager come mostrato sopra.
+
+**Posso usare Aspose.Cells senza licenza?**  
+Sì, ma con limitazioni. Ottieni una licenza temporanea per usufruire di tutte le funzionalità.
+
+**Cosa sono le formule dinamiche?**  
+Formule che si adattano automaticamente in base agli input dell'utente o alle modifiche dei dati.
+
+**Come posso collegare una ComboBox a un intervallo denominato in Excel utilizzando Aspose.Cells?**  
+Imposta il `InputRange` proprietà del ComboBox sul nome dell'intervallo, come dimostrato sopra.
 
 ## Risorse
 - [Documentazione di Aspose.Cells per .NET](https://reference.aspose.com/cells/net/)

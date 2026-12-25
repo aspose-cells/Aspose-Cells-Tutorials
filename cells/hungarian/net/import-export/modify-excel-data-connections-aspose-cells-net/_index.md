@@ -144,16 +144,20 @@ Most már elsajátítottad az Excel adatkapcsolatok módosítását az Aspose.Ce
 
 ## GYIK szekció
 
-1. **Hogyan kezelhetek több adatkapcsolatot?**
-   - Hozzáférésükhöz egy index segítségével, például `workbook.DataConnections[1]`, és szükség esetén ismételje meg az összes kapcsolatot.
-2. **Dinamikusan módosíthatom az adatforrás típusát?**
-   - Igen, olyan tulajdonságok módosításával, mint például `ConnectionInfo` az alkalmazásod logikája alapján.
-3. **Mi történik, ha az adatkapcsolat frissítése sikertelen?**
-   - Győződjön meg arról, hogy az elérési utak és az engedélyek helyesek; naplózza a kivételeket a hibaelhárítás érdekében.
-4. **Lehetséges-e automatizálni ezeket a módosításokat kötegelt folyamatokban?**
-   - Feltétlenül integráld ezt a kódot kötegelt szkriptekbe vagy ütemezett feladatokba az automatikus frissítésekhez.
-5. **Hogyan tudok hibakeresni az Aspose.Cells hibáival?**
-   - Használja széles körben a naplózást, és tekintse meg a [Aspose fórumok](https://forum.aspose.com/c/cells/9) közösségi támogatásért.
+**Hogyan kezelhetek több adatkapcsolatot?**  
+Hozzáférésükhöz egy index segítségével, például `workbook.DataConnections[1]`, és szükség esetén ismételje meg az összes kapcsolatot.
+
+**Dinamikusan módosíthatom az adatforrás típusát?**  
+Igen, olyan tulajdonságok módosításával, mint például `ConnectionInfo` az alkalmazásod logikája alapján.
+
+**Mi történik, ha az adatkapcsolat frissítése sikertelen?**  
+Győződjön meg arról, hogy az elérési utak és az engedélyek helyesek; naplózza a kivételeket a hibaelhárítás érdekében.
+
+**Lehetséges-e automatizálni ezeket a módosításokat kötegelt folyamatokban?**  
+Feltétlenül integráld ezt a kódot kötegelt szkriptekbe vagy ütemezett feladatokba az automatikus frissítésekhez.
+
+**Hogyan tudok hibakeresni az Aspose.Cells hibáival?**  
+Használja széles körben a naplózást, és tekintse meg a [Aspose fórumok](https://forum.aspose.com/c/cells/9) közösségi támogatásért.
 
 ## Erőforrás
 

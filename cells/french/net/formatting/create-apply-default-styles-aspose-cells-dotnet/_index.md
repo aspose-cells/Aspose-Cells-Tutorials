@@ -150,20 +150,20 @@ Les prochaines étapes incluent l’exploration de fonctionnalités plus avancé
 
 ## Section FAQ
 
-1. **Comment appliquer des styles uniquement à des cellules spécifiques ?**
-   - Vous pouvez utiliser `StyleFlag` pour spécifier quels attributs de style doivent être appliqués lors de la définition du style d'une cellule.
+**Comment appliquer des styles uniquement à des cellules spécifiques ?**  
+Vous pouvez utiliser `StyleFlag` pour spécifier quels attributs de style doivent être appliqués lors de la définition du style d'une cellule.
 
-2. **Puis-je modifier la police par défaut à l'aide d'Aspose.Cells ?**
-   - Oui, vous pouvez personnaliser les polices en modifiant le `Font` propriété dans un objet Style.
+**Puis-je modifier la police par défaut à l'aide d'Aspose.Cells ?**  
+Oui, vous pouvez personnaliser les polices en modifiant le `Font` propriété dans un objet Style.
 
-3. **Que faire si mes styles ne s'appliquent pas après l'enregistrement ?**
-   - Assurez-vous que le classeur est enregistré une fois toutes les modifications et tous les styles appliqués.
+**Que faire si mes styles ne s'appliquent pas après l'enregistrement ?**  
+Assurez-vous que le classeur est enregistré une fois toutes les modifications et tous les styles appliqués.
 
-4. **Comment Aspose.Cells gère-t-il les fichiers Excel volumineux ?**
-   - Il gère efficacement les ressources, mais envisagez d'utiliser le streaming pour les très grands ensembles de données afin d'optimiser les performances.
+**Comment Aspose.Cells gère-t-il les fichiers Excel volumineux ?**  
+Il gère efficacement les ressources, mais envisagez d'utiliser le streaming pour les très grands ensembles de données afin d'optimiser les performances.
 
-5. **Est-il possible de créer des styles conditionnels avec Aspose.Cells ?**
-   - Oui, vous pouvez utiliser le `ConditionalFormatting` fonctionnalité permettant d'appliquer des styles en fonction de conditions spécifiques.
+**Est-il possible de créer des styles conditionnels avec Aspose.Cells ?**  
+Oui, vous pouvez utiliser le `ConditionalFormatting` fonctionnalité permettant d'appliquer des styles en fonction de conditions spécifiques.
 
 ## Ressources
 

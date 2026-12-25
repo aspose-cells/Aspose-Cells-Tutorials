@@ -140,20 +140,21 @@ Ebben az útmutatóban megismerkedhetett azzal, hogyan használhatja az Aspose.C
 Próbálja meg ezt a megoldást megvalósítani a projektjeiben még ma!
 
 ## GYIK szekció
-1. **Mi az XLSB fájl?**
-   - Az XLSB (Excel Binary Workbook) fájl a hagyományos .xls vagy .xlsx formátumok bináris változata, amelyet a teljesítményre optimalizáltak.
 
-2. **Az Aspose.Cells képes más Excel fájltípusokat kezelni?**
-   - Igen, támogatja a különféle Excel formátumokat, beleértve az .xls, .xlsx és .xlsm fájlokat.
+**Mi az XLSB fájl?**  
+Az XLSB (Excel Binary Workbook) fájl a hagyományos .xls vagy .xlsx formátumok bináris változata, amelyet a teljesítményre optimalizáltak.
 
-3. **Hogyan oldhatom meg az XLSB fájlok kapcsolódási problémáit?**
-   - Ellenőrizze az adatbázis-kapcsolati karakterláncok helyességét, és győződjön meg arról, hogy minden szükséges illesztőprogram telepítve van.
+**Az Aspose.Cells képes más Excel fájltípusokat kezelni?**  
+Igen, támogatja a különféle Excel formátumokat, beleértve az .xls, .xlsx és .xlsm fájlokat.
 
-4. **Mi van, ha a módosításaim nem mentődnek el megfelelően?**
-   - Ellenőrizze az írási jogosultságokat a kimeneti könyvtárban, és ellenőrizze a fájlelérési utakat.
+**Hogyan oldhatom meg az XLSB fájlok kapcsolódási problémáit?**  
+Ellenőrizze az adatbázis-kapcsolati karakterláncok helyességét, és győződjön meg arról, hogy minden szükséges illesztőprogram telepítve van.
 
-5. **Van támogatás több kapcsolat egyidejű módosítására?**
-   - Igen, iterálhatsz újra és újra `wb.DataConnections` több bejegyzés módosítása egy cikluson belül.
+**Mi van, ha a módosításaim nem mentődnek el megfelelően?**  
+Ellenőrizze az írási jogosultságokat a kimeneti könyvtárban, és ellenőrizze a fájlelérési utakat.
+
+**Van támogatás több kapcsolat egyidejű módosítására?**  
+Igen, iterálhatsz újra és újra `wb.DataConnections` több bejegyzés módosítása egy cikluson belül.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

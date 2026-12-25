@@ -136,20 +136,20 @@ Als u nog meer functies en mogelijkheden wilt verkennen, kunt u aanvullende bron
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Cells?**
-   - Een krachtige bibliotheek voor het programmatisch beheren van Excel-spreadsheets.
+**Wat is Aspose.Cells?**  
+Een krachtige bibliotheek voor het programmatisch beheren van Excel-spreadsheets.
 
-2. **Hoe ga ik om met grote HTML-bestanden in Aspose.Cells?**
-   - Gebruik chunkverwerking en beheer geheugeninstellingen om de prestaties te verbeteren.
+**Hoe ga ik om met grote HTML-bestanden in Aspose.Cells?**  
+Gebruik chunkverwerking en beheer geheugeninstellingen om de prestaties te verbeteren.
 
-3. **Kan ik meerdere HTML-bestanden tegelijk converteren?**
-   - Ja, u kunt over bestanden itereren met behulp van lussen terwijl u dezelfde configuratie toepast.
+**Kan ik meerdere HTML-bestanden tegelijk converteren?**  
+Ja, u kunt over bestanden itereren met behulp van lussen terwijl u dezelfde configuratie toepast.
 
-4. **Wat moet ik doen als mijn conversie onjuist is?**
-   - Controleer de laadopties en de integriteit van het bestand; overweeg aanpassingen `HtmlLoadOptions` instellingen.
+**Wat moet ik doen als mijn conversie onjuist is?**  
+Controleer de laadopties en de integriteit van het bestand; overweeg aanpassingen `HtmlLoadOptions` instellingen.
 
-5. **Is er ondersteuning voor andere programmeertalen?**
-   - Aspose.Cells ondersteunt Java, C++ en meer. Raadpleeg de documentatie voor meer informatie.
+**Is er ondersteuning voor andere programmeertalen?**  
+Aspose.Cells ondersteunt Java, C++ en meer. Raadpleeg de documentatie voor meer informatie.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/cells/net/)

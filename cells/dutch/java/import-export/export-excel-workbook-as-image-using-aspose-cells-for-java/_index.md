@@ -110,16 +110,20 @@ Klaar om het uit te proberen? Bezoek de [Aspose-documentatie](https://reference.
 
 ## FAQ-sectie
 
-1. **Hoe kan ik alleen specifieke bladen naar een afbeelding converteren?**
-   - Gebruik `WorkbookRender` met geselecteerde werkbladen door ze te indexeren voordat ze worden weergegeven.
-2. **Kan Aspose.Cells grote Excel-bestanden efficiënt verwerken?**
-   - Ja, maar zorg voor optimaal geheugenbeheer en pas eventueel de JVM-instellingen aan voor betere prestaties.
-3. **Naar welke andere bestandsformaten kan ik exporteren naast TIFF?**
-   - Aspose.Cells ondersteunt meerdere afbeeldingstypen, waaronder PNG, JPEG en BMP.
-4. **Hoe los ik problemen met de weergave van Aspose.Cells op?**
-   - Controleer uw `ImageOrPrintOptions` configuratie en zorg ervoor dat de werkmap correct is geladen voordat u gaat renderen.
-5. **Is het mogelijk om dit proces te automatiseren voor regelmatige rapportagebehoeften?**
-   - Absoluut! Plan scripts met Aspose.Cells om rapporten met bepaalde intervallen te exporteren.
+**Hoe kan ik alleen specifieke bladen naar een afbeelding converteren?**  
+Gebruik `WorkbookRender` met geselecteerde werkbladen door ze te indexeren voordat ze worden weergegeven.
+
+**Kan Aspose.Cells grote Excel-bestanden efficiënt verwerken?**  
+Ja, maar zorg voor optimaal geheugenbeheer en pas eventueel de JVM-instellingen aan voor betere prestaties.
+
+**Naar welke andere bestandsformaten kan ik exporteren naast TIFF?**  
+Aspose.Cells ondersteunt meerdere afbeeldingstypen, waaronder PNG, JPEG en BMP.
+
+**Hoe los ik problemen met de weergave van Aspose.Cells op?**  
+Controleer uw `ImageOrPrintOptions` configuratie en zorg ervoor dat de werkmap correct is geladen voordat u gaat renderen.
+
+**Is het mogelijk om dit proces te automatiseren voor regelmatige rapportagebehoeften?**  
+Absoluut! Plan scripts met Aspose.Cells om rapporten met bepaalde intervallen te exporteren.
 
 ## Bronnen
 - [Aspose-documentatie](https://reference.aspose.com/cells/java/)

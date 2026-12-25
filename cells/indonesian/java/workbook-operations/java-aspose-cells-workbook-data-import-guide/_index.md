@@ -167,16 +167,21 @@ Dengan mengikuti panduan ini, Anda kini memiliki alat untuk mengimpor dan mengel
 Jelajahi lebih jauh dengan bereksperimen dengan berbagai struktur data atau mengintegrasikan Aspose.Cells ke dalam proyek yang lebih besar untuk fungsionalitas yang lebih baik.
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells?**  
-   Pustaka yang canggih untuk mengelola berkas Excel secara terprogram, ideal untuk pengembang Java.
-2. **Bagaimana cara menangani kumpulan data besar secara efisien?**  
-   Gunakan praktik terbaik manajemen memori dan manfaatkan fitur penanganan data Aspose.Cells yang efisien.
-3. **Bisakah saya mengimpor data tanpa menggeser baris pertama ke bawah?**  
-   Ya, konfigurasikan `ImportTableOptions` -vel `setShiftFirstRowDown(false)` untuk mencegah pergeseran baris selama impor.
-4. **Apakah ada biaya yang terkait dengan penggunaan Aspose.Cells?**  
-   Meskipun ada aspek komersial, Anda dapat memulai dengan uji coba gratis untuk mengevaluasi kemampuannya.
-5. **Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.Cells untuk Java?**  
-   Kunjungi situs resminya [Aspose dokumentáció](https://reference.aspose.com/cells/java/) dan forum komunitas untuk dukungan dan contoh.
+
+**Mi az Aspose.Cells?**  
+Pustaka yang canggih untuk mengelola berkas Excel secara terprogram, ideal untuk pengembang Java.
+
+**Bagaimana cara menangani kumpulan data besar secara efisien?**  
+Gunakan praktik terbaik manajemen memori dan manfaatkan fitur penanganan data Aspose.Cells yang efisien.
+
+**Bisakah saya mengimpor data tanpa menggeser baris pertama ke bawah?**  
+Ya, konfigurasikan `ImportTableOptions` -vel `setShiftFirstRowDown(false)` untuk mencegah pergeseran baris selama impor.
+
+**Apakah ada biaya yang terkait dengan penggunaan Aspose.Cells?**  
+Meskipun ada aspek komersial, Anda dapat memulai dengan uji coba gratis untuk mengevaluasi kemampuannya.
+
+**Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.Cells untuk Java?**  
+Kunjungi situs resminya [Aspose dokumentáció](https://reference.aspose.com/cells/java/) dan forum komunitas untuk dukungan dan contoh.
 
 ## Erőforrás
 - **Dokumentáció:** [Referensi Aspose.Cells](https://reference.aspose.com/cells/java/)

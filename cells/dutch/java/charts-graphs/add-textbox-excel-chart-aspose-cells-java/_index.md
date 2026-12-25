@@ -195,19 +195,6 @@ We hebben stap voor stap laten zien hoe u een TextBox toevoegt aan een Excel‑g
 
 **Volgende stappen:** Experimenteer verder door verschillende stijlen toe te passen of andere grafiektype­s te verkennen die beschikbaar zijn in Aspose.Cells. Bekijk hun documentatie op [Aspose Reference](https://reference.aspose.com/cells/java/) voor meer geavanceerde functionaliteiten.
 
-## FAQ‑sectie
-
-1. **Kan ik meerdere TextBoxes aan een grafiek toevoegen?**
-   - Ja, u kunt de `addTextBoxInChart`‑methode herhalen met verschillende coördinaten.
-2. **Wat gebeurt er als mijn Excel‑bestand geen grafieken bevat?**
-   - Het proberen te benaderen van een niet‑bestaande grafiek resulteert in een uitzondering. Zorg ervoor dat uw werkboek minstens één grafiek bevat voordat u doorgaat.
-3. **Is het mogelijk bestanden op te slaan in andere formaten dan .xls?**
-   - Ja, u kunt verschillende `SaveFormat`‑opties gebruiken zoals `XLSX`, afhankelijk van uw behoeften.
-4. **Hoe ga ik om met uitzonderingen tijdens bestandsbewerkingen?**
-   - Implementeer try‑catch‑blokken rond het laden en opslaan van bestanden om fouten netjes af te handelen.
-5. **Kan Aspose.Cells voor Java worden gebruikt met andere programmeertalen?**
-   - Hoewel deze gids zich richt op Java, is Aspose.Cells ook beschikbaar voor .NET, C++ en meer. Raadpleeg hun [documentatie](https://reference.aspose.com/cells/java/) voor taalspecifieke handleidingen.
-
 ## Veelgestelde vragen
 
 **Q: Heeft het toevoegen van een TextBox invloed op de prestaties van de grafiek?**  
@@ -224,6 +211,21 @@ A: Een aangeschafte Aspose.Cells‑licentie verwijdert alle evaluatiebeperkingen
 
 **Q: Waar vind ik meer voorbeelden van grafiekmanipulatie?**  
 A: De officiële Aspose.Cells‑documentatie en voorbeeldrepository bevatten tal van scenario’s, waaronder dynamische series, grafiektype­s en styling.
+
+**Q: Kan ik meerdere TextBoxes aan een grafiek toevoegen?**  
+A: Ja, u kunt de `addTextBoxInChart`‑methode herhalen met verschillende coördinaten.
+
+**Q: Wat gebeurt er als mijn Excel‑bestand geen grafieken bevat?**  
+A: Het proberen te benaderen van een niet‑bestaande grafiek resulteert in een uitzondering. Zorg ervoor dat uw werkboek minstens één grafiek bevat voordat u doorgaat.
+
+**Q: Is het mogelijk bestanden op te slaan in andere formaten dan .xls?**  
+A: Ja, u kunt verschillende `SaveFormat`‑opties gebruiken zoals `XLSX`, afhankelijk van uw behoeften.
+
+**Q: Hoe ga ik om met uitzonderingen tijdens bestandsbewerkingen?**  
+A: Implementeer try‑catch‑blokken rond het laden en opslaan van bestanden om fouten netjes af te handelen.
+
+**Q: Kan Aspose.Cells voor Java worden gebruikt met andere programmeertalen?**  
+A: Hoewel deze gids zich richt op Java, is Aspose.Cells ook beschikbaar voor .NET, C++ en meer. Raadpleeg hun [documentatie](https://reference.aspose.com/cells/java/) voor taalspecifieke handleidingen.
 
 ## Bronnen
 

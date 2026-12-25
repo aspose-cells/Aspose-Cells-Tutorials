@@ -142,20 +142,20 @@ Nästa steg inkluderar att utforska mer avancerade funktioner som att formatera 
 
 ## FAQ-sektion
 
-1. **Vad händer om kalkylbladet fortfarande är skyddat efter att det körts? `Unprotect()`?**
-   - Se till att det inte finns några ytterligare skydd, som lösenord på arbetsboksnivå.
-   
-2. **Kan jag spara Excel-filer i andra format än Excel 97-2003?**
-   - Ja, Aspose.Cells stöder olika format, inklusive XLSX, CSV och mer.
+**Vad händer om kalkylbladet fortfarande är skyddat efter att det körts? `Unprotect()`?**  
+Se till att det inte finns några ytterligare skydd, som lösenord på arbetsboksnivå.
 
-3. **Hur hanterar jag stora Excel-filer effektivt med Aspose.Cells?**
-   - Använd minneseffektiva metoder som att strömma data istället för att läsa in hela arbetsböcker i minnet.
+**Kan jag spara Excel-filer i andra format än Excel 97-2003?**  
+Ja, Aspose.Cells stöder olika format, inklusive XLSX, CSV och mer.
 
-4. **Är det nödvändigt att ha en licens för alla funktioner?**
-   - Vissa avancerade funktioner kräver en giltig licens, men grundläggande funktioner kan testas med den kostnadsfria testversionen.
+**Hur hanterar jag stora Excel-filer effektivt med Aspose.Cells?**  
+Använd minneseffektiva metoder som att strömma data istället för att läsa in hela arbetsböcker i minnet.
 
-5. **Vad händer om jag stöter på fel under hantering av arbetsboken?**
-   - Kontrollera felmeddelanden för ledtrådar och hänvisa till [Asposes dokumentation](https://reference.aspose.com/cells/net/) eller [supportforum](https://forum.aspose.com/c/cells/9).
+**Är det nödvändigt att ha en licens för alla funktioner?**  
+Vissa avancerade funktioner kräver en giltig licens, men grundläggande funktioner kan testas med den kostnadsfria testversionen.
+
+**Vad händer om jag stöter på fel under hantering av arbetsboken?**  
+Kontrollera felmeddelanden för ledtrådar och hänvisa till [Asposes dokumentation](https://reference.aspose.com/cells/net/) eller [supportforum](https://forum.aspose.com/c/cells/9).
 
 ## Resurser
 

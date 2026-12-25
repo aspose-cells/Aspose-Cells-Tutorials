@@ -156,20 +156,20 @@ Pour continuer à explorer les fonctionnalités d'Aspose.Cells, pensez à vous p
 
 ## Section FAQ
 
-1. **Que sont les marqueurs intelligents ?**
-   - Les marqueurs intelligents dans Aspose.Cells pour .NET agissent comme des espaces réservés dans les modèles Excel qui peuvent être automatiquement remplacés par des données réelles pendant le traitement.
+**Que sont les marqueurs intelligents ?**  
+Les marqueurs intelligents dans Aspose.Cells pour .NET agissent comme des espaces réservés dans les modèles Excel qui peuvent être automatiquement remplacés par des données réelles pendant le traitement.
 
-2. **Comment gérer efficacement de grands ensembles de données ?**
-   - Divisez votre ensemble de données en morceaux plus petits et traitez-les de manière incrémentielle pour éviter tout débordement de mémoire.
+**Comment gérer efficacement de grands ensembles de données ?**  
+Divisez votre ensemble de données en morceaux plus petits et traitez-les de manière incrémentielle pour éviter tout débordement de mémoire.
 
-3. **Puis-je intégrer Aspose.Cells avec d’autres applications ?**
-   - Oui, Aspose.Cells pour .NET peut être intégré à divers systèmes tels que CRM ou ERP pour automatiser les flux de données.
+**Puis-je intégrer Aspose.Cells avec d’autres applications ?**  
+Oui, Aspose.Cells pour .NET peut être intégré à divers systèmes tels que CRM ou ERP pour automatiser les flux de données.
 
-4. **Existe-t-il une version gratuite d'Aspose.Cells ?**
-   - Une version d'essai est disponible qui vous permet de tester les fonctionnalités, bien qu'elle présente des limitations par rapport à la version complète sous licence.
+**Existe-t-il une version gratuite d'Aspose.Cells ?**  
+Une version d'essai est disponible qui vous permet de tester les fonctionnalités, bien qu'elle présente des limitations par rapport à la version complète sous licence.
 
-5. **Que dois-je faire si les marqueurs intelligents ne sont pas traités correctement ?**
-   - Vérifiez la syntaxe de l'espace réservé de votre modèle et assurez-vous qu'elle correspond exactement à la structure de votre source de données.
+**Que dois-je faire si les marqueurs intelligents ne sont pas traités correctement ?**  
+Vérifiez la syntaxe de l'espace réservé de votre modèle et assurez-vous qu'elle correspond exactement à la structure de votre source de données.
 
 ## Ressources
 

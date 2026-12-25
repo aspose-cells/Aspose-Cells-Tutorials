@@ -155,20 +155,20 @@ Deze tutorial heeft u begeleid bij het implementeren van een aangepaste rekeneng
 
 ## FAQ-sectie
 
-1. **Hoe installeer ik Aspose.Cells voor .NET?**
-   - Gebruik de .NET CLI of Package Manager zoals beschreven in het gedeelte Setup.
+**Hoe installeer ik Aspose.Cells voor .NET?**  
+Gebruik de .NET CLI of Package Manager zoals beschreven in het gedeelte Setup.
 
-2. **Kan ik een gratis proefversie van Aspose.Cells gebruiken?**
-   - Ja, u kunt de beperkte functionaliteiten downloaden en uitproberen met een gratis proefversie.
+**Kan ik een gratis proefversie van Aspose.Cells gebruiken?**  
+Ja, u kunt de beperkte functionaliteiten downloaden en uitproberen met een gratis proefversie.
 
-3. **Wat is `CalcModeType.Manual` waarvoor gebruikt?**
-   - Hiermee wordt de werkmap ingesteld op de handmatige berekeningsmodus, zodat u zelf kunt bepalen wanneer formules opnieuw worden berekend.
+**Wat is `CalcModeType.Manual` waarvoor gebruikt?**  
+Hiermee wordt de werkmap ingesteld op de handmatige berekeningsmodus, zodat u zelf kunt bepalen wanneer formules opnieuw worden berekend.
 
-4. **Hoe sla ik mijn werkmap in verschillende formaten op?**
-   - Gebruik de `Save` van de klasse Workbook en geef de gewenste bestandsindeling op.
+**Hoe sla ik mijn werkmap in verschillende formaten op?**  
+Gebruik de `Save` van de klasse Workbook en geef de gewenste bestandsindeling op.
 
-5. **Kan deze functie worden geïntegreerd met andere .NET-toepassingen?**
-   - Absoluut! Aspose.Cells kan worden geïntegreerd in elke applicatie die .NET-bibliotheken ondersteunt.
+**Kan deze functie worden geïntegreerd met andere .NET-toepassingen?**  
+Absoluut! Aspose.Cells kan worden geïntegreerd in elke applicatie die .NET-bibliotheken ondersteunt.
 
 ## Bronnen
 - [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/)

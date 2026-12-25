@@ -157,16 +157,22 @@ wb.save(outDir + "/ModifyPivotTableQuickStyle_out.xlsx");
 Dengan mengikuti panduan ini, Anda telah mempelajari cara menyempurnakan laporan Excel Anda menggunakan Aspose.Cells untuk Java. Teknik-teknik ini memberikan kejelasan dan daya tarik visual pada presentasi data Anda, sehingga membuatnya lebih berwawasan dan profesional.
 **Következő lépések:** Bereksperimenlah dengan mengintegrasikan gaya ini ke dalam proyek Anda sendiri atau memperluas fungsionalitas dengan penyesuaian tambahan yang tersedia di pustaka Aspose.Cells.
 ## GYIK szekció
-1. **Bagaimana cara mengubah ukuran font dan warnanya?**
-   - Használd `style.getFont().setSize(int size)` untuk menyesuaikan ukuran font dan mengatur warna.
-2. **Bisakah saya menerapkan gaya ini ke beberapa tabel pivot sekaligus?**
-   - Ya, ulangi semua tabel pivot dalam lembar kerja dan terapkan gaya yang diinginkan secara terprogram.
-3. **Apa sajakah praktik terbaik untuk mengelola file Excel besar dengan Aspose.Cells?**
-   - Hanya muat data yang diperlukan ke dalam memori, gunakan API streaming jika tersedia, dan hapus objek yang tidak digunakan secara berkala.
-4. **Apakah mungkin untuk mengekspor file Excel yang diberi gaya ke PDF atau gambar?**
-   - Tentu saja, Aspose.Cells mendukung pengeksporan dokumen bergaya langsung ke format seperti PDF dan berkas gambar.
-5. **Bisakah saya mengotomatiskan penataan gaya dalam proses batch?**
-   - Ya, pembuatan skrip penerapan gaya di beberapa file efisien dengan Aspose.Cells, sehingga meningkatkan produktivitas.
+
+**Bagaimana cara mengubah ukuran font dan warnanya?**  
+Használd `style.getFont().setSize(int size)` untuk menyesuaikan ukuran font dan mengatur warna.
+
+**Bisakah saya menerapkan gaya ini ke beberapa tabel pivot sekaligus?**  
+Ya, ulangi semua tabel pivot dalam lembar kerja dan terapkan gaya yang diinginkan secara terprogram.
+
+**Apa sajakah praktik terbaik untuk mengelola file Excel besar dengan Aspose.Cells?**  
+Hanya muat data yang diperlukan ke dalam memori, gunakan API streaming jika tersedia, dan hapus objek yang tidak digunakan secara berkala.
+
+**Apakah mungkin untuk mengekspor file Excel yang diberi gaya ke PDF atau gambar?**  
+Tentu saja, Aspose.Cells mendukung pengeksporan dokumen bergaya langsung ke format seperti PDF dan berkas gambar.
+
+**Bisakah saya mengotomatiskan penataan gaya dalam proses batch?**  
+Ya, pembuatan skrip penerapan gaya di beberapa file efisien dengan Aspose.Cells, sehingga meningkatkan produktivitas.
+
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)
 - [Unduh Aspose.Cells untuk Java](https://releases.aspose.com/cells/java)

@@ -149,20 +149,20 @@ Next steps include exploring more advanced functionalities such as formatting ce
 
 ## FAQ Section
 
-1. **What if the worksheet is still protected after running `Unprotect()`?**
-   - Ensure there are no additional protections like workbook-level passwords.
-   
-2. **Can I save Excel files in formats other than Excel 97-2003?**
-   - Yes, Aspose.Cells supports various formats including XLSX, CSV, and more.
+**What if the worksheet is still protected after running `Unprotect()`?**  
+Ensure there are no additional protections like workbook-level passwords.
 
-3. **How do I handle large Excel files efficiently with Aspose.Cells?**
-   - Utilize memory-efficient practices like streaming data instead of loading entire workbooks into memory.
+**Can I save Excel files in formats other than Excel 97-2003?**  
+Yes, Aspose.Cells supports various formats including XLSX, CSV, and more.
 
-4. **Is it necessary to have a license for all functionalities?**
-   - Some advanced features require a valid license, but basic operations can be tested using the free trial version.
+**How do I handle large Excel files efficiently with Aspose.Cells?**  
+Utilize memory-efficient practices like streaming data instead of loading entire workbooks into memory.
 
-5. **What if I encounter errors during workbook manipulation?**
-   - Check error messages for clues and refer to [Aspose's documentation](https://reference.aspose.com/cells/net/) or [support forum](https://forum.aspose.com/c/cells/9).
+**Is it necessary to have a license for all functionalities?**  
+Some advanced features require a valid license, but basic operations can be tested using the free trial version.
+
+**What if I encounter errors during workbook manipulation?**  
+Check error messages for clues and refer to [Aspose's documentation](https://reference.aspose.com/cells/net/) or [support forum](https://forum.aspose.com/c/cells/9).
 
 ## Resources
 

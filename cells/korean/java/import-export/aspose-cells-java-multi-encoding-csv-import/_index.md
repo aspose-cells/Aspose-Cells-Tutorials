@@ -123,16 +123,21 @@ Aspose.Cells Java가 다중 인코딩 CSV 파일 처리를 어떻게 간소화�
 오늘부터 이 솔루션을 구현하여 데이터 가져오기 프로세스를 간소화해 보세요!
 
 ## FAQ 섹션
-1. **CSV 파일이 제대로 로드되지 않으면 어떻게 해야 하나요?**
-   - 보장하다 `setMultiEncoded(true)` 파일에 여러 인코딩이 포함되어 있는 경우 사용됩니다.
-2. **Aspose.Cells를 사용하여 다양한 파일 형식을 처리할 수 있나요?**
-   - 네, Aspose.Cells는 XLSX, CSV 등 다양한 형식을 지원합니다.
-3. **단일 인코딩 파일과 다중 인코딩 파일에 TxtLoadOptions를 사용하는 데 성능 차이가 있습니까?**
-   - 다중 인코딩 옵션은 추가적인 인코딩 감지로 인해 처리 시간을 약간 증가시킬 수 있지만 올바른 데이터 해석을 위해 필요합니다.
-4. **라이선스 없이 Aspose.Cells를 사용할 수 있나요?**
-   - 무료 체험판을 이용할 수 있으며, 임시 라이센스를 신청할 수도 있습니다.
-5. **Java에서 Aspose.Cells를 사용하는 더 많은 예는 어디에서 볼 수 있나요?**
-   - 방문하세요 [Aspose.Cells 문서](https://reference.aspose.com/cells/java/) 다양한 코드 샘플을 살펴보세요.
+
+**CSV 파일이 제대로 로드되지 않으면 어떻게 해야 하나요?**  
+보장하다 `setMultiEncoded(true)` 파일에 여러 인코딩이 포함되어 있는 경우 사용됩니다.
+
+**Aspose.Cells를 사용하여 다양한 파일 형식을 처리할 수 있나요?**  
+네, Aspose.Cells는 XLSX, CSV 등 다양한 형식을 지원합니다.
+
+**단일 인코딩 파일과 다중 인코딩 파일에 TxtLoadOptions를 사용하는 데 성능 차이가 있습니까?**  
+다중 인코딩 옵션은 추가적인 인코딩 감지로 인해 처리 시간을 약간 증가시킬 수 있지만 올바른 데이터 해석을 위해 필요합니다.
+
+**라이선스 없이 Aspose.Cells를 사용할 수 있나요?**  
+무료 체험판을 이용할 수 있으며, 임시 라이센스를 신청할 수도 있습니다.
+
+**Java에서 Aspose.Cells를 사용하는 더 많은 예는 어디에서 볼 수 있나요?**  
+방문하세요 [Aspose.Cells 문서](https://reference.aspose.com/cells/java/) 다양한 코드 샘플을 살펴보세요.
 
 ## 자원
 - **선적 서류 비치**: [Aspose.Cells Java API 참조](https://reference.aspose.com/cells/java/)

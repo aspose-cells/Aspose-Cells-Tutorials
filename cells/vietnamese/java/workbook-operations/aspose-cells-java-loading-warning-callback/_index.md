@@ -120,16 +120,21 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách thiết lập
 - Khám phá các tính năng khác của Aspose.Cells như định dạng hoặc thao tác biểu đồ.
 
 ## Phần Câu hỏi thường gặp
-1. **Cảnh báo gọi lại trong Aspose.Cells là gì?**
-   - Đây là cơ chế để phát hiện và xử lý các cảnh báo xảy ra trong quá trình tải tệp Excel.
-2. **Tôi có thể sử dụng Aspose.Cells cho Java mà không cần mua giấy phép ngay lập tức không?**
-   - Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí.
-3. **Làm thế nào để thiết lập tùy chọn tải trong dự án của tôi?**
-   - Sử dụng `LoadOptions` và thiết lập cấu hình mong muốn trước khi tải bảng tính.
-4. **Một số cảnh báo phổ biến mà lệnh gọi lại cảnh báo phát hiện được là gì?**
-   - Tên được định nghĩa trùng lặp, định dạng dữ liệu không chính xác, v.v.
-5. **Aspose.Cells có tương thích với tất cả các IDE Java không?**
-   - Có, nó tích hợp liền mạch với hầu hết các môi trường phát triển Java phổ biến như IntelliJ IDEA và Eclipse.
+
+**Cảnh báo gọi lại trong Aspose.Cells là gì?**  
+Đây là cơ chế để phát hiện và xử lý các cảnh báo xảy ra trong quá trình tải tệp Excel.
+
+**Tôi có thể sử dụng Aspose.Cells cho Java mà không cần mua giấy phép ngay lập tức không?**  
+Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí.
+
+**Làm thế nào để thiết lập tùy chọn tải trong dự án của tôi?**  
+Sử dụng `LoadOptions` và thiết lập cấu hình mong muốn trước khi tải bảng tính.
+
+**Một số cảnh báo phổ biến mà lệnh gọi lại cảnh báo phát hiện được là gì?**  
+Tên được định nghĩa trùng lặp, định dạng dữ liệu không chính xác, v.v.
+
+**Aspose.Cells có tương thích với tất cả các IDE Java không?**  
+Có, nó tích hợp liền mạch với hầu hết các môi trường phát triển Java phổ biến như IntelliJ IDEA và Eclipse.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu tham khảo Aspose.Cells cho Java](https://reference.aspose.com/cells/java/)

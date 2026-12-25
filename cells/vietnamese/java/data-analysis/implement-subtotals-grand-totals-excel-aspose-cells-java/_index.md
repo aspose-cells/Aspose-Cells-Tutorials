@@ -171,20 +171,20 @@ Việc triển khai tổng phụ và tổng lớn trong Excel bằng Aspose.Cell
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Cells dành cho Java là gì?**
-   - Aspose.Cells for Java là một thư viện cho phép các nhà phát triển tạo, sửa đổi và chuyển đổi các tệp Excel mà không cần đến Microsoft Office.
+**Aspose.Cells dành cho Java là gì?**  
+Aspose.Cells for Java là một thư viện cho phép các nhà phát triển tạo, sửa đổi và chuyển đổi các tệp Excel mà không cần đến Microsoft Office.
 
-2. **Làm thế nào để cài đặt Aspose.Cells bằng Maven hoặc Gradle?**
-   - Thêm phần phụ thuộc như được hiển thị trong phần "Thiết lập" ở trên.
+**Làm thế nào để cài đặt Aspose.Cells bằng Maven hoặc Gradle?**  
+Thêm phần phụ thuộc như được hiển thị trong phần "Thiết lập" ở trên.
 
-3. **Tôi có thể tùy chỉnh nhãn tổng phụ không?**
-   - Có, bằng cách thiết lập cài đặt toàn cầu hóa trước khi áp dụng tổng phụ.
+**Tôi có thể tùy chỉnh nhãn tổng phụ không?**  
+Có, bằng cách thiết lập cài đặt toàn cầu hóa trước khi áp dụng tổng phụ.
 
-4. **Tôi có thể tải xuống bản dùng thử miễn phí Aspose.Cells ở đâu?**
-   - Thăm nom [Aspose phát hành](https://releases.aspose.com/cells/java/).
+**Tôi có thể tải xuống bản dùng thử miễn phí Aspose.Cells ở đâu?**  
+Thăm nom [Aspose phát hành](https://releases.aspose.com/cells/java/).
 
-5. **Nếu ứng dụng của tôi cần xử lý các tệp Excel lớn thì sao?**
-   - Tối ưu hóa việc quản lý bộ nhớ Java và sử dụng các phương pháp xử lý dữ liệu hiệu quả do Aspose.Cells cung cấp.
+**Nếu ứng dụng của tôi cần xử lý các tệp Excel lớn thì sao?**  
+Tối ưu hóa việc quản lý bộ nhớ Java và sử dụng các phương pháp xử lý dữ liệu hiệu quả do Aspose.Cells cung cấp.
 
 ## Tài nguyên
 

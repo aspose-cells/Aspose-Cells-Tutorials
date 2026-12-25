@@ -178,20 +178,20 @@ Ontdek meer functies die Aspose.Cells biedt of integreer het met andere systemen
 
 ## FAQ-sectie
 
-1. **Wat zijn de vereisten voor het gebruik van Aspose.Cells?**
-   - Een werkende Java-omgeving en basiskennis van Excel-bewerkingen zijn vereist.
+**Wat zijn de vereisten voor het gebruik van Aspose.Cells?**  
+Een werkende Java-omgeving en basiskennis van Excel-bewerkingen zijn vereist.
 
-2. **Hoe ga ik om met fouten bij het registreren van een invoegtoepassingsfunctie?**
-   - Zorg ervoor dat het bestandspad correct is en dat de functienamen exact overeenkomen met die in uw invoegtoepassing.
+**Hoe ga ik om met fouten bij het registreren van een invoegtoepassingsfunctie?**  
+Zorg ervoor dat het bestandspad correct is en dat de functienamen exact overeenkomen met die in uw invoegtoepassing.
 
-3. **Kan ik deze functie ook gebruiken voor .NET-projecten?**
-   - Deze tutorial richt zich op Aspose.Cells voor Java; er is echter ook vergelijkbare functionaliteit beschikbaar in Aspose.Cells voor .NET.
+**Kan ik deze functie ook gebruiken voor .NET-projecten?**  
+Deze tutorial richt zich op Aspose.Cells voor Java; er is echter ook vergelijkbare functionaliteit beschikbaar in Aspose.Cells voor .NET.
 
-4. **Waar kan ik meer voorbeelden vinden van het gebruik van Excel-functies in Java?**
-   - De [Aspose-documentatie](https://reference.aspose.com/cells/java/) biedt uitgebreide handleidingen en codevoorbeelden.
+**Waar kan ik meer voorbeelden vinden van het gebruik van Excel-functies in Java?**  
+De [Aspose-documentatie](https://reference.aspose.com/cells/java/) biedt uitgebreide handleidingen en codevoorbeelden.
 
-5. **Wat moet ik doen als de functie niet wordt uitgevoerd zoals verwacht?**
-   - Controleer de syntaxis van uw formule nogmaals, zorg dat de invoegtoepassing correct is geladen en controleer eventuele afhankelijkheden.
+**Wat moet ik doen als de functie niet wordt uitgevoerd zoals verwacht?**  
+Controleer de syntaxis van uw formule nogmaals, zorg dat de invoegtoepassing correct is geladen en controleer eventuele afhankelijkheden.
 
 ## Bronnen
 

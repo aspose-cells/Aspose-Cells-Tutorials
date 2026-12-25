@@ -158,20 +158,20 @@ Redo att implementera dessa lösningar? Börja med att testa ett enkelt projekt 
 
 ## FAQ-sektion
 
-1. **Kan jag använda Aspose.Cells utan Java?**
-   - Nej, den här guiden är specifik för Java-implementeringar med Aspose.Cells för Java.
+**Kan jag använda Aspose.Cells utan Java?**  
+Nej, den här guiden är specifik för Java-implementeringar med Aspose.Cells för Java.
 
-2. **Hur uppdaterar jag min Aspose.Cells-biblioteksversion i Maven?**
-   - Uppdatera `<version>` tagga in din `pom.xml` filen med önskat versionsnummer.
+**Hur uppdaterar jag min Aspose.Cells-biblioteksversion i Maven?**  
+Uppdatera `<version>` tagga in din `pom.xml` filen med önskat versionsnummer.
 
-3. **Vilka är några vanliga problem vid export av PDF-filer?**
-   - Se till att all data är beräknad innan du sparar och kontrollera att alla inställningar överensstämmer med dina exportbehov.
+**Vilka är några vanliga problem vid export av PDF-filer?**  
+Se till att all data är beräknad innan du sparar och kontrollera att alla inställningar överensstämmer med dina exportbehov.
 
-4. **Finns det en gräns för hur många pivottabeller jag kan anpassa per arbetsbok?**
-   - Det finns inga betydande begränsningar, men hantera resurser effektivt för optimal prestanda.
+**Finns det en gräns för hur många pivottabeller jag kan anpassa per arbetsbok?**  
+Det finns inga betydande begränsningar, men hantera resurser effektivt för optimal prestanda.
 
-5. **Hur felsöker jag fel vid etikettanpassning?**
-   - Dubbelkolla metodöverskridningar i din `GlobalizationSettings` tillägget och se till att de matchar Aspose.Cells förväntade format.
+**Hur felsöker jag fel vid etikettanpassning?**  
+Dubbelkolla metodöverskridningar i din `GlobalizationSettings` tillägget och se till att de matchar Aspose.Cells förväntade format.
 
 ## Resurser
 - [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/java/)

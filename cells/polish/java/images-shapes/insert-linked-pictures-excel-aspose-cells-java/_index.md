@@ -147,16 +147,21 @@ Nauczyłeś się, jak wstawiać połączony obraz z adresu internetowego do plik
 Gotowy pójść dalej? Wdrażaj te rozwiązania w swoich projektach już dziś!
 
 ## Sekcja FAQ
-1. **Czym jest połączony obraz w programie Excel?**
-   - Połączony obraz wyświetla obraz zapisany poza plikiem Excela i aktualizuje się automatycznie w przypadku zmiany zewnętrznego obrazu.
-2. **Czy mogę używać innych formatów obrazów oprócz JPEG i GIF?**
-   - Tak, Aspose.Cells obsługuje różne formaty obrazów, w tym PNG i BMP.
-3. **Jak mogę mieć pewność, że mój skoroszyt jest bezpieczny, gdy korzystam z linków zewnętrznych?**
-   - Sprawdzaj poprawność adresów URL i korzystaj z zaufanych źródeł, aby zapobiegać zagrożeniom bezpieczeństwa.
-4. **Co zrobić, jeśli nie uda się załadować powiązanego zdjęcia?**
-   - Sprawdź połączenie sieciowe, poprawność adresu URL i zgodność wersji Aspose.Cells.
-5. **Czy tę metodę można zautomatyzować w przypadku dużych zbiorów danych?**
-   - Tak, wstawianie obrazów można zautomatyzować za pomocą pętli lub przetwarzania wsadowego w Javie.
+
+**Czym jest połączony obraz w programie Excel?**  
+Połączony obraz wyświetla obraz zapisany poza plikiem Excela i aktualizuje się automatycznie w przypadku zmiany zewnętrznego obrazu.
+
+**Czy mogę używać innych formatów obrazów oprócz JPEG i GIF?**  
+Tak, Aspose.Cells obsługuje różne formaty obrazów, w tym PNG i BMP.
+
+**Jak mogę mieć pewność, że mój skoroszyt jest bezpieczny, gdy korzystam z linków zewnętrznych?**  
+Sprawdzaj poprawność adresów URL i korzystaj z zaufanych źródeł, aby zapobiegać zagrożeniom bezpieczeństwa.
+
+**Co zrobić, jeśli nie uda się załadować powiązanego zdjęcia?**  
+Sprawdź połączenie sieciowe, poprawność adresu URL i zgodność wersji Aspose.Cells.
+
+**Czy tę metodę można zautomatyzować w przypadku dużych zbiorów danych?**  
+Tak, wstawianie obrazów można zautomatyzować za pomocą pętli lub przetwarzania wsadowego w Javie.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/java/)

@@ -137,16 +137,21 @@ Vous savez désormais comment ajouter une signature numérique à un fichier Exc
 Prêt à développer vos compétences ? Essayez d'implémenter cette solution dans votre prochain projet !
 
 ## Section FAQ
-1. **Qu'est-ce qu'une signature numérique dans les fichiers Excel ?**
-   - Une signature numérique confirme l’authenticité et l’intégrité d’un fichier Excel, de la même manière que la signature numérique de documents.
-2. **Puis-je supprimer ou modifier des signatures existantes avec Aspose.Cells ?**
-   - Aspose.Cells vous permet de gérer mais pas de supprimer directement les signatures ; à la place, de re-signer le document si nécessaire.
-3. **Dans quelle mesure le processus de signature numérique dans Aspose.Cells est-il sécurisé ?**
-   - Il utilise des méthodes de cryptage standard de l’industrie pour garantir une sécurité élevée.
-4. **Quels sont les problèmes courants lors de l’ajout de signatures numériques ?**
-   - Des chemins de certificat ou des mots de passe incorrects peuvent entraîner des erreurs d'authentification.
-5. **Puis-je utiliser Aspose.Cells gratuitement ?**
-   - Oui, avec un essai gratuit disponible ; cependant, une licence est requise pour une utilisation commerciale.
+
+**Qu'est-ce qu'une signature numérique dans les fichiers Excel ?**  
+Une signature numérique confirme l’authenticité et l’intégrité d’un fichier Excel, de la même manière que la signature numérique de documents.
+
+**Puis-je supprimer ou modifier des signatures existantes avec Aspose.Cells ?**  
+Aspose.Cells vous permet de gérer mais pas de supprimer directement les signatures ; à la place, de re-signer le document si nécessaire.
+
+**Dans quelle mesure le processus de signature numérique dans Aspose.Cells est-il sécurisé ?**  
+Il utilise des méthodes de cryptage standard de l’industrie pour garantir une sécurité élevée.
+
+**Quels sont les problèmes courants lors de l’ajout de signatures numériques ?**  
+Des chemins de certificat ou des mots de passe incorrects peuvent entraîner des erreurs d'authentification.
+
+**Puis-je utiliser Aspose.Cells gratuitement ?**  
+Oui, avec un essai gratuit disponible ; cependant, une licence est requise pour une utilisation commerciale.
 
 ## Ressources
 - [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/)

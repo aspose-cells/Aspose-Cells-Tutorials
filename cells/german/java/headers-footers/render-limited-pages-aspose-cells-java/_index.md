@@ -145,16 +145,21 @@ Sie haben erfolgreich gelernt, wie Sie begrenzte aufeinanderfolgende Seiten aus 
 - Entdecken Sie andere Funktionen von Aspose.Cells wie Datenmanipulation und Diagrammerstellung.
 
 ## FAQ-Bereich
-1. **Wie rendere ich nicht-sequenzielle Seiten?**
-   - Verwenden Sie mehrere `ImageOrPrintOptions` Konfigurationen und durchlaufen Sie sie in einer Schleife, um ein nicht-sequenzielles Rendering zu erreichen.
-2. **Kann ich diese Methode mit großen Excel-Dateien verwenden?**
-   - Ja, aber stellen Sie sicher, dass Ihre Systemressourcen für die effiziente Verarbeitung größerer Arbeitsmappen ausreichen.
-3. **Ist es möglich, in andere Formate als PNG zu rendern?**
-   - Absolut! Aspose.Cells unterstützt mehrere Bildformate wie JPEG und BMP.
-4. **Was passiert, wenn ein Rendering-Fehler auftritt?**
-   - Überprüfen Sie die Seitenlayouteinstellungen der Arbeitsmappe und stellen Sie sicher, dass sie Ihren Rendering-Optionen entsprechen.
-5. **Wie kann ich die Leistung weiter optimieren?**
-   - Experimentieren Sie mit den JVM-Speicherparametern und ziehen Sie in Erwägung, große Arbeitsmappen zur Verarbeitung in kleinere Teile aufzuteilen.
+
+**Wie rendere ich nicht-sequenzielle Seiten?**  
+Verwenden Sie mehrere `ImageOrPrintOptions` Konfigurationen und durchlaufen Sie sie in einer Schleife, um ein nicht-sequenzielles Rendering zu erreichen.
+
+**Kann ich diese Methode mit großen Excel-Dateien verwenden?**  
+Ja, aber stellen Sie sicher, dass Ihre Systemressourcen für die effiziente Verarbeitung größerer Arbeitsmappen ausreichen.
+
+**Ist es möglich, in andere Formate als PNG zu rendern?**  
+Absolut! Aspose.Cells unterstützt mehrere Bildformate wie JPEG und BMP.
+
+**Was passiert, wenn ein Rendering-Fehler auftritt?**  
+Überprüfen Sie die Seitenlayouteinstellungen der Arbeitsmappe und stellen Sie sicher, dass sie Ihren Rendering-Optionen entsprechen.
+
+**Wie kann ich die Leistung weiter optimieren?**  
+Experimentieren Sie mit den JVM-Speicherparametern und ziehen Sie in Erwägung, große Arbeitsmappen zur Verarbeitung in kleinere Teile aufzuteilen.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/cells/java/)

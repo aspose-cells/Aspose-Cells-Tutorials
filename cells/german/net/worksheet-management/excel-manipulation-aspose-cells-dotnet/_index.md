@@ -171,20 +171,21 @@ Sie beherrschen nun das Kopieren und Verschieben von Arbeitsblättern innerhalb 
 Entdecken Sie weitere Funktionen von Aspose.Cells, wie z. B. Datenmanipulations- und Formatierungsfunktionen, um das Potenzial in Ihren Projekten voll auszuschöpfen.
 
 ## FAQ-Bereich (H2)
-1. **Kann ich mehrere Blätter gleichzeitig kopieren?**
-   - Ja, iterieren Sie durch eine Sammlung von Arbeitsblättern und verwenden Sie die `Copy` Methode für jeden.
-   
-2. **Was passiert, wenn das Zielblatt beim Kopieren zwischen Arbeitsmappen bereits vorhanden ist?**
-   - Der `Add()` Die Methode erstellt ein neues Arbeitsblatt ohne Rücksicht auf vorhandene Namen. Stellen Sie eine eindeutige Benennung sicher, um ein Überschreiben zu vermeiden.
-   
-3. **Wie gehe ich effizient mit großen Dateien um?**
-   - Erwägen Sie, Aufgaben in kleinere Teile aufzuteilen und, wo möglich, asynchrone Vorgänge zu nutzen.
 
-4. **Ist es möglich, nur ausgewählte Daten innerhalb eines Blattes zu kopieren?**
-   - Aspose.Cells ermöglicht das Kopieren von Zellbereichen und bietet Flexibilität bei der Auswahl der zu duplizierenden Daten.
+**Kann ich mehrere Blätter gleichzeitig kopieren?**  
+Ja, iterieren Sie durch eine Sammlung von Arbeitsblättern und verwenden Sie die `Copy` Methode für jeden.
 
-5. **Welche Lizenzoptionen gibt es für die kommerzielle Nutzung?**
-   - Aspose bietet verschiedene Preismodelle an. Kontaktieren Sie das Vertriebsteam für detaillierte, auf Ihre Bedürfnisse zugeschnittene Informationen.
+**Was passiert, wenn das Zielblatt beim Kopieren zwischen Arbeitsmappen bereits vorhanden ist?**  
+Der `Add()` Die Methode erstellt ein neues Arbeitsblatt ohne Rücksicht auf vorhandene Namen. Stellen Sie eine eindeutige Benennung sicher, um ein Überschreiben zu vermeiden.
+
+**Wie gehe ich effizient mit großen Dateien um?**  
+Erwägen Sie, Aufgaben in kleinere Teile aufzuteilen und, wo möglich, asynchrone Vorgänge zu nutzen.
+
+**Ist es möglich, nur ausgewählte Daten innerhalb eines Blattes zu kopieren?**  
+Aspose.Cells ermöglicht das Kopieren von Zellbereichen und bietet Flexibilität bei der Auswahl der zu duplizierenden Daten.
+
+**Welche Lizenzoptionen gibt es für die kommerzielle Nutzung?**  
+Aspose bietet verschiedene Preismodelle an. Kontaktieren Sie das Vertriebsteam für detaillierte, auf Ihre Bedürfnisse zugeschnittene Informationen.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/cells/net/)

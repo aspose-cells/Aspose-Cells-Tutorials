@@ -119,16 +119,22 @@ Definir um tamanho de papel personalizado com o Aspose.Cells é simples, mas pod
 
 Pronto para experimentar? Comece a implementar suas configurações personalizadas de tamanho de papel hoje mesmo!
 ## Seção de perguntas frequentes
-1. **Como defino um tamanho de papel personalizado em polegadas?**
-   - Use o `PageSetup.CustomPaperSize` método, especificando dimensões como parâmetros.
-2. **O Aspose.Cells pode lidar com diferentes formatos de arquivo além do PDF?**
-   - Sim, ele suporta vários formatos como Excel, CSV e mais.
-3. **E se meus documentos excederem os limites de memória?**
-   - Considere otimizar seu código ou usar uma licença temporária para maior capacidade.
-4. **Onde posso encontrar suporte se tiver problemas?**
-   - Visite o [Fórum Aspose](https://forum.aspose.com/c/cells/9) para assistência comunitária e profissional.
-5. **Existe uma maneira de testar os recursos do Aspose.Cells antes de comprar?**
-   - Sim, você pode começar com um teste gratuito ou solicitar uma licença temporária.
+
+**Como defino um tamanho de papel personalizado em polegadas?**  
+Use o `PageSetup.CustomPaperSize` método, especificando dimensões como parâmetros.
+
+**O Aspose.Cells pode lidar com diferentes formatos de arquivo além do PDF?**  
+Sim, ele suporta vários formatos como Excel, CSV e mais.
+
+**E se meus documentos excederem os limites de memória?**  
+Considere otimizar seu código ou usar uma licença temporária para maior capacidade.
+
+**Onde posso encontrar suporte se tiver problemas?**  
+Visite o [Fórum Aspose](https://forum.aspose.com/c/cells/9) para assistência comunitária e profissional.
+
+**Existe uma maneira de testar os recursos do Aspose.Cells antes de comprar?**  
+Sim, você pode começar com um teste gratuito ou solicitar uma licença temporária.
+
 ## Recursos
 - **Documentação**: [Referência Aspose.Cells .NET](https://reference.aspose.com/cells/net/)
 - **Download**: [Lançamentos do Aspose para .NET](https://releases.aspose.com/cells/net/)

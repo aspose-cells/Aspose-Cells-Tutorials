@@ -115,16 +115,20 @@ För att fördjupa dina kunskaper kan du utforska ytterligare funktioner som erb
 
 ## FAQ-sektion
 
-1. **Hur kommer jag igång med Aspose.Cells?**
-   - Börja med att ladda ner biblioteket och integrera det i ditt Java-projekt med hjälp av Maven eller Gradle.
-2. **Kan jag begränsa sidor till icke-sekventiella intervall?**
-   - Ja, du kan ställa in specifika sidindex för att uppnå detta.
-3. **Vad händer om min PDF fortfarande innehåller alla sidor?**
-   - Dubbelkolla din `PdfSaveOptions` konfiguration för korrekta index- och räkneinställningar.
-4. **Finns det något sätt att förhandsgranska PDF-filen innan man sparar den?**
-   - Du kan behöva ytterligare bibliotek eller verktyg för att visa förhandsvisningar, eftersom Aspose.Cells fokuserar på att skapa och manipulera filer.
-5. **Hur kan jag hantera licensproblem med Aspose.Cells?**
-   - Använd den kostnadsfria provperioden för en första testperiod och ansök sedan om en tillfällig licens om det behövs innan du köper.
+**Hur kommer jag igång med Aspose.Cells?**  
+Börja med att ladda ner biblioteket och integrera det i ditt Java-projekt med hjälp av Maven eller Gradle.
+
+**Kan jag begränsa sidor till icke-sekventiella intervall?**  
+Ja, du kan ställa in specifika sidindex för att uppnå detta.
+
+**Vad händer om min PDF fortfarande innehåller alla sidor?**  
+Dubbelkolla din `PdfSaveOptions` konfiguration för korrekta index- och räkneinställningar.
+
+**Finns det något sätt att förhandsgranska PDF-filen innan man sparar den?**  
+Du kan behöva ytterligare bibliotek eller verktyg för att visa förhandsvisningar, eftersom Aspose.Cells fokuserar på att skapa och manipulera filer.
+
+**Hur kan jag hantera licensproblem med Aspose.Cells?**  
+Använd den kostnadsfria provperioden för en första testperiod och ansök sedan om en tillfällig licens om det behövs innan du köper.
 
 ## Resurser
 - **Dokumentation**: [Aspose.Cells Java-dokumentation](https://reference.aspose.com/cells/java/)

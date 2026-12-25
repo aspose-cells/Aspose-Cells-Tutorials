@@ -163,20 +163,21 @@ En esta guía, exploramos cómo implementar la función de ordenación dual maes
 Para explorar más a fondo las capacidades de Aspose.Cells, considere profundizar en su extensa documentación o experimentar con funciones adicionales.
 
 ## Sección de preguntas frecuentes
-1. **¿Cuál es la mejor manera de manejar archivos Excel muy grandes con Aspose.Cells para Java?**
-   - Considere utilizar API de transmisión para minimizar el uso de memoria.
 
-2. **¿Puedo ordenar datos en diferentes hojas de trabajo dentro del mismo libro?**
-   - Sí, especifique la hoja de trabajo de destino al llamar al `sort` método.
+**¿Cuál es la mejor manera de manejar archivos Excel muy grandes con Aspose.Cells para Java?**  
+Considere utilizar API de transmisión para minimizar el uso de memoria.
 
-3. **¿Cómo puedo solucionar errores de clasificación?**
-   - Asegúrese de que los índices de celda y las definiciones de rango sean correctos.
+**¿Puedo ordenar datos en diferentes hojas de trabajo dentro del mismo libro?**  
+Sí, especifique la hoja de trabajo de destino al llamar al `sort` método.
 
-4. **¿Es Aspose.Cells compatible con otros frameworks o bibliotecas de Java?**
-   - Se integra bien con varias herramientas de compilación de Java como Maven y Gradle.
+**¿Cómo puedo solucionar errores de clasificación?**  
+Asegúrese de que los índices de celda y las definiciones de rango sean correctos.
 
-5. **¿Cuáles son las opciones de licencia para Aspose.Cells?**
-   - Obtenga una licencia temporal para explorar funciones sin limitaciones o compre una licencia permanente para uso a largo plazo.
+**¿Es Aspose.Cells compatible con otros frameworks o bibliotecas de Java?**  
+Se integra bien con varias herramientas de compilación de Java como Maven y Gradle.
+
+**¿Cuáles son las opciones de licencia para Aspose.Cells?**  
+Obtenga una licencia temporal para explorar funciones sin limitaciones o compre una licencia permanente para uso a largo plazo.
 
 ## Recursos
 - [Documentación de Aspose.Cells](https://reference.aspose.com/cells/java/)

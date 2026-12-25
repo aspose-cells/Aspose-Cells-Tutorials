@@ -159,20 +159,21 @@ Je hebt met succes geleerd hoe je VBA-projecten in Excel-bestanden digitaal kunt
 Klaar om deze oplossing te implementeren? Ga naar de officiële bronnen hieronder voor meer informatie!
 
 ## FAQ-sectie
-1. **Wat is een digitale handtekening in Excel VBA-projecten?**
-   - Met een digitale handtekening wordt geverifieerd dat het VBA-project van een Excel-bestand niet is gewijzigd sinds het is ondertekend. Hierdoor worden de integriteit en authenticiteit van de gegevens gewaarborgd.
 
-2. **Kan ik Aspose.Cells gebruiken om meerdere bestanden tegelijk digitaal te ondertekenen?**
-   - Ja, u kunt het proces automatiseren met batchscripts of integreren met uw bestaande systemen voor bulkverwerking.
+**Wat is een digitale handtekening in Excel VBA-projecten?**  
+Met een digitale handtekening wordt geverifieerd dat het VBA-project van een Excel-bestand niet is gewijzigd sinds het is ondertekend. Hierdoor worden de integriteit en authenticiteit van de gegevens gewaarborgd.
 
-3. **Wat moet ik doen als ik mijn certificaatwachtwoord kwijt ben?**
-   - Neem indien mogelijk contact op met de uitgevende certificeringsinstantie (CA). Anders moet u een nieuw certificaat genereren en de bestanden opnieuw ondertekenen.
+**Kan ik Aspose.Cells gebruiken om meerdere bestanden tegelijk digitaal te ondertekenen?**  
+Ja, u kunt het proces automatiseren met batchscripts of integreren met uw bestaande systemen voor bulkverwerking.
 
-4. **Welke invloed heeft digitale ondertekening op de prestaties van Excel-bestanden?**
-   - Digitale handtekeningen hebben een minimale impact op de prestaties, maar voegen een essentiële beveiligingslaag toe zonder dat dit ten koste gaat van de bruikbaarheid.
+**Wat moet ik doen als ik mijn certificaatwachtwoord kwijt ben?**  
+Neem indien mogelijk contact op met de uitgevende certificeringsinstantie (CA). Anders moet u een nieuw certificaat genereren en de bestanden opnieuw ondertekenen.
 
-5. **Zijn er beperkingen voor digitaal ondertekende VBA-projecten?**
-   - Nadat VBA-code is ondertekend, kan deze niet meer worden gewijzigd, tenzij deze opnieuw wordt ondertekend met een nieuwe handtekening. Bij regelmatige updates is dit niet altijd haalbaar.
+**Welke invloed heeft digitale ondertekening op de prestaties van Excel-bestanden?**  
+Digitale handtekeningen hebben een minimale impact op de prestaties, maar voegen een essentiële beveiligingslaag toe zonder dat dit ten koste gaat van de bruikbaarheid.
+
+**Zijn er beperkingen voor digitaal ondertekende VBA-projecten?**  
+Nadat VBA-code is ondertekend, kan deze niet meer worden gewijzigd, tenzij deze opnieuw wordt ondertekend met een nieuwe handtekening. Bij regelmatige updates is dit niet altijd haalbaar.
 
 ## Bronnen
 - [Aspose.Cells-documentatie](https://docs.aspose.com/cells/net/)

@@ -150,20 +150,20 @@ Bu çözümleri uygulamaya hazır mısınız? Gerekli dosyaları indirerek başl
 
 ## SSS Bölümü
 
-1. **Aspose.Cells kullanarak açılır menüler olmadan hücreleri nasıl doğrularım?**
-   - Hücre özelliklerinde tarih veya sayı biçimleri gibi diğer doğrulama türlerini kontrol edebilirsiniz.
+**Aspose.Cells kullanarak açılır menüler olmadan hücreleri nasıl doğrularım?**  
+Hücre özelliklerinde tarih veya sayı biçimleri gibi diğer doğrulama türlerini kontrol edebilirsiniz.
 
-2. **Çalışma sayfasının adı yanlışsa ne yapmalıyım?**
-   - Doğru çalışma sayfası adlarına başvurduğunuzdan emin olmak için çalışma kitabınızı iki kez kontrol edin.
+**Çalışma sayfasının adı yanlışsa ne yapmalıyım?**  
+Doğru çalışma sayfası adlarına başvurduğunuzdan emin olmak için çalışma kitabınızı iki kez kontrol edin.
 
-3. **Aspose.Cells büyük Excel dosyalarını verimli bir şekilde yönetebilir mi?**
-   - Evet, şu gibi özellikleri kullanın: `LoadOptions` sadece gerekli verileri yüklemek, performansı optimize etmek.
+**Aspose.Cells büyük Excel dosyalarını verimli bir şekilde yönetebilir mi?**  
+Evet, şu gibi özellikleri kullanın: `LoadOptions` sadece gerekli verileri yüklemek, performansı optimize etmek.
 
-4. **Üretim amaçlı kullanım için ticari lisansa ihtiyaç var mı?**
-   - Geliştirme için geçici veya deneme lisansı yeterlidir; üretim dağıtımı için lisans satın alın.
+**Üretim amaçlı kullanım için ticari lisansa ihtiyaç var mı?**  
+Geliştirme için geçici veya deneme lisansı yeterlidir; üretim dağıtımı için lisans satın alın.
 
-5. **Aspose.Cells'i diğer sistemlerle nasıl entegre edebilirim?**
-   - Verileri Excel'den JSON veya XML gibi diğer biçimlere aktarmayı sağlayan ve entegrasyonu kolaylaştıran API'leri ve kitaplıkları keşfedin.
+**Aspose.Cells'i diğer sistemlerle nasıl entegre edebilirim?**  
+Verileri Excel'den JSON veya XML gibi diğer biçimlere aktarmayı sağlayan ve entegrasyonu kolaylaştıran API'leri ve kitaplıkları keşfedin.
 
 ## Kaynaklar
 

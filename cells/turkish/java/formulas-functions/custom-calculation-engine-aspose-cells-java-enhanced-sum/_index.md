@@ -187,20 +187,20 @@ Bir sonraki adım olarak Aspose.Cells'in daha gelişmiş özelliklerini keşfetm
 
 ## SSS Bölümü
 
-1. **Aspose.Cells Java Nedir?**
-   - Aspose.Cells for Java, Java uygulamalarında Excel dosyalarıyla programlı olarak çalışmanıza olanak sağlayan bir kütüphanedir.
+**Aspose.Cells Java Nedir?**  
+Aspose.Cells for Java, Java uygulamalarında Excel dosyalarıyla programlı olarak çalışmanıza olanak sağlayan bir kütüphanedir.
 
-2. **Aspose.Cells kütüphanesini nasıl kurarım?**
-   - Projenizin yapılandırma dosyanıza uygun bağımlılığı ekleyerek Maven veya Gradle kullanarak kurulum yapın.
+**Aspose.Cells kütüphanesini nasıl kurarım?**  
+Projenizin yapılandırma dosyanıza uygun bağımlılığı ekleyerek Maven veya Gradle kullanarak kurulum yapın.
 
-3. **SUM dışında başka fonksiyonları da değiştirebilir miyim?**
-   - Evet, uzatabilirsiniz `AbstractCalculationEngine` Excel tarafından desteklenen herhangi bir işlevi özelleştirmek için.
+**SUM dışında başka fonksiyonları da değiştirebilir miyim?**  
+Evet, uzatabilirsiniz `AbstractCalculationEngine` Excel tarafından desteklenen herhangi bir işlevi özelleştirmek için.
 
-4. **Özel motorlarda karşılaşılan yaygın sorunlar nelerdir?**
-   - Yaygın sorunlar arasında yanlış yöntem geçersiz kılmaları ve güncel olmayan kitaplık sürümleri nedeniyle oluşan uyumluluk sorunları yer alır.
+**Özel motorlarda karşılaşılan yaygın sorunlar nelerdir?**  
+Yaygın sorunlar arasında yanlış yöntem geçersiz kılmaları ve güncel olmayan kitaplık sürümleri nedeniyle oluşan uyumluluk sorunları yer alır.
 
-5. **Java için Aspose.Cells hakkında daha fazla bilgiyi nerede bulabilirim?**
-   - Ziyaret edin [Aspose belgeleri](https://reference.aspose.com/cells/java/) Ayrıntılı kılavuzlar ve API referansları için.
+**Java için Aspose.Cells hakkında daha fazla bilgiyi nerede bulabilirim?**  
+Ziyaret edin [Aspose belgeleri](https://reference.aspose.com/cells/java/) Ayrıntılı kılavuzlar ve API referansları için.
 
 ## Kaynaklar
 

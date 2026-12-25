@@ -146,16 +146,21 @@ En este tutorial, hemos explorado cómo crear libros de trabajo, personalizar ta
 Para explorar más a fondo las características de Aspose.Cells, profundice en [documentación](https://reference.aspose.com/cells/java/) o experimente con diferentes configuraciones para adaptarse a sus necesidades.
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo cambio el tamaño de papel predeterminado?**
-   - Usar `customPaperSize()` método en la clase PageSetup.
-2. **¿Puede Aspose.Cells manejar archivos grandes de Excel de manera eficiente?**
-   - Sí, está diseñado para manejar grandes conjuntos de datos con un rendimiento optimizado.
-3. **¿Se requiere una licencia para utilizar Aspose.Cells?**
-   - Hay una prueba gratuita disponible; sin embargo, se necesita una licencia para uso comercial.
-4. **¿Cómo convierto un archivo Excel a PDF usando Java?**
-   - Utilice el `save()` método con `SaveFormat.PDF`.
-5. **¿Cuáles son algunos problemas comunes al configurar tamaños de papel personalizados?**
-   - Asegúrese de que las dimensiones coincidan con las capacidades de la impresora y verifique la configuración de su entorno.
+
+**¿Cómo cambio el tamaño de papel predeterminado?**  
+Usar `customPaperSize()` método en la clase PageSetup.
+
+**¿Puede Aspose.Cells manejar archivos grandes de Excel de manera eficiente?**  
+Sí, está diseñado para manejar grandes conjuntos de datos con un rendimiento optimizado.
+
+**¿Se requiere una licencia para utilizar Aspose.Cells?**  
+Hay una prueba gratuita disponible; sin embargo, se necesita una licencia para uso comercial.
+
+**¿Cómo convierto un archivo Excel a PDF usando Java?**  
+Utilice el `save()` método con `SaveFormat.PDF`.
+
+**¿Cuáles son algunos problemas comunes al configurar tamaños de papel personalizados?**  
+Asegúrese de que las dimensiones coincidan con las capacidades de la impresora y verifique la configuración de su entorno.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/cells/java/)

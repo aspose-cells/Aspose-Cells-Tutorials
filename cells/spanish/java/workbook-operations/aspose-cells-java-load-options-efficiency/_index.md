@@ -110,16 +110,21 @@ Al aprovechar las opciones de carga personalizadas de Aspose.Cells, puede gestio
 Explore funciones más avanzadas de Aspose.Cells o intégrelo en sus proyectos para obtener capacidades mejoradas de procesamiento de datos.
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo funciona? `LightCellsDataHandler` ¿Mejorar el rendimiento?**
-   - Permite una lógica de visitas de celdas personalizada, lo que reduce el uso de memoria durante el procesamiento de grandes conjuntos de datos.
-2. **¿Puedo utilizar Aspose.Cells en un proyecto comercial?**
-   - Sí, después de comprar la licencia correspondiente.
-3. **¿Cuáles son los problemas comunes al utilizar LoadOptions?**
-   - Asegúrese de que las rutas y configuraciones sean correctas; las configuraciones incorrectas pueden provocar que los datos no se procesen correctamente.
-4. **¿Cómo puedo manejar grandes conjuntos de datos sin quedarme sin memoria?**
-   - Usar `LightCellsDataHandler` para un procesamiento celular eficiente y gestionar adecuadamente los recursos.
-5. **¿Es Aspose.Cells Java adecuado para aplicaciones en tiempo real?**
-   - Sí, cuando se configura con configuraciones óptimas, puede procesar datos de manera eficiente en escenarios de tiempo real.
+
+**¿Cómo funciona? `LightCellsDataHandler` ¿Mejorar el rendimiento?**  
+Permite una lógica de visitas de celdas personalizada, lo que reduce el uso de memoria durante el procesamiento de grandes conjuntos de datos.
+
+**¿Puedo utilizar Aspose.Cells en un proyecto comercial?**  
+Sí, después de comprar la licencia correspondiente.
+
+**¿Cuáles son los problemas comunes al utilizar LoadOptions?**  
+Asegúrese de que las rutas y configuraciones sean correctas; las configuraciones incorrectas pueden provocar que los datos no se procesen correctamente.
+
+**¿Cómo puedo manejar grandes conjuntos de datos sin quedarme sin memoria?**  
+Usar `LightCellsDataHandler` para un procesamiento celular eficiente y gestionar adecuadamente los recursos.
+
+**¿Es Aspose.Cells Java adecuado para aplicaciones en tiempo real?**  
+Sí, cuando se configura con configuraciones óptimas, puede procesar datos de manera eficiente en escenarios de tiempo real.
 
 ## Recursos
 - [Documentación de Aspose.Cells](https://reference.aspose.com/cells/java/)

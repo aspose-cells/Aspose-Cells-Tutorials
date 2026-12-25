@@ -148,20 +148,20 @@ By following this guide, you've learned how to efficiently manage revision logs 
 
 ## FAQ Section
 
-1. **What if I encounter errors when saving a workbook?**
-   - Ensure all paths are correctly set, and permissions allow writing files.
+**What if I encounter errors when saving a workbook?**  
+Ensure all paths are correctly set, and permissions allow writing files.
 
-2. **How can I adjust the number of days dynamically?**
-   - Modify `DaysPreservingHistory` based on user input or predefined conditions.
+**How can I adjust the number of days dynamically?**  
+Modify `DaysPreservingHistory` based on user input or predefined conditions.
 
-3. **Is it possible to disable revision logs entirely?**
-   - Yes, by setting `DaysPreservingHistory` to 0, you effectively disable log preservation.
+**Is it possible to disable revision logs entirely?**  
+Yes, by setting `DaysPreservingHistory` to 0, you effectively disable log preservation.
 
-4. **Can I apply this feature in batch processes?**
-   - Absolutely! This can be integrated into scripts for processing multiple workbooks.
+**Can I apply this feature in batch processes?**  
+Absolutely! This can be integrated into scripts for processing multiple workbooks.
 
-5. **How do I handle large Excel files efficiently?**
-   - Utilize Aspose.Cells' features designed for performance optimization with extensive datasets.
+**How do I handle large Excel files efficiently?**  
+Utilize Aspose.Cells' features designed for performance optimization with extensive datasets.
 
 ## Resources
 

@@ -174,16 +174,21 @@ Het wijzigen van de brongegevens van een draaitabel met Aspose.Cells kan in vers
 In deze handleiding hebt u geleerd hoe u de brongegevens van een draaitabel kunt wijzigen met behulp van **Aspose.Cells voor Java**Deze aanpak zorgt ervoor dat alle configuraties intact blijven tijdens het bijwerken van de onderliggende dataset. Overweeg voor verdere verkenning om te experimenteren met andere functies van Aspose.Cells om de mogelijkheden ervan in uw projecten optimaal te benutten.
 
 ## FAQ-sectie
-1. **Wat is Aspose.Cells?**
-   - Aspose.Cells voor Java is een bibliotheek waarmee u Excel-bestanden programmatisch kunt beheren zonder dat u Microsoft Office hoeft te installeren.
-2. **Kan ik meerdere draaitabellen tegelijk bijwerken?**
-   - Ja, u kunt over werkbladen itereren en indien nodig wijzigingen in elke draaitabel toepassen.
-3. **Hoe ga ik om met uitzonderingen bij het opslaan van het bestand?**
-   - Gebruik try-catch-blokken om I/O- of opmaakgerelateerde uitzonderingen te beheren tijdens de opslagbewerking.
-4. **Wat zijn benoemde bereiken in Excel?**
-   - Met benoemde bereiken kunt u een label definiëren voor een specifieke cel of een bereik van cellen, waardoor uw formules en functies beter leesbaar worden.
-5. **Is Aspose.Cells gratis te gebruiken?**
-   - Er is een gratis proefversie beschikbaar, maar om alle functies te kunnen gebruiken, moet u een licentie aanschaffen.
+
+**Wat is Aspose.Cells?**  
+Aspose.Cells voor Java is een bibliotheek waarmee u Excel-bestanden programmatisch kunt beheren zonder dat u Microsoft Office hoeft te installeren.
+
+**Kan ik meerdere draaitabellen tegelijk bijwerken?**  
+Ja, u kunt over werkbladen itereren en indien nodig wijzigingen in elke draaitabel toepassen.
+
+**Hoe ga ik om met uitzonderingen bij het opslaan van het bestand?**  
+Gebruik try-catch-blokken om I/O- of opmaakgerelateerde uitzonderingen te beheren tijdens de opslagbewerking.
+
+**Wat zijn benoemde bereiken in Excel?**  
+Met benoemde bereiken kunt u een label definiëren voor een specifieke cel of een bereik van cellen, waardoor uw formules en functies beter leesbaar worden.
+
+**Is Aspose.Cells gratis te gebruiken?**  
+Er is een gratis proefversie beschikbaar, maar om alle functies te kunnen gebruiken, moet u een licentie aanschaffen.
 
 ## Bronnen
 - [Aspose.Cells-documentatie](https://reference.aspose.com/cells/java/)

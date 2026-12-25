@@ -148,20 +148,20 @@ Javasoljuk, hogy alkalmazza ezeket a megoldásokat projektjeiben. Próbálja ki,
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells .NET-hez?**
-   - Ez egy olyan könyvtár, amelyet az Excel-fájlok programozott kezelésére terveztek a .NET-alkalmazásokon belül.
+**Mi az Aspose.Cells .NET-hez?**  
+Ez egy olyan könyvtár, amelyet az Excel-fájlok programozott kezelésére terveztek a .NET-alkalmazásokon belül.
 
-2. **Használhatom az Aspose.Cells-t licenc nélkül?**
-   - Igen, elkezdheti egy ingyenes próbaverzióval, majd később vásárolhat teljes licencet éles használatra.
+**Használhatom az Aspose.Cells-t licenc nélkül?**  
+Igen, elkezdheti egy ingyenes próbaverzióval, majd később vásárolhat teljes licencet éles használatra.
 
-3. **Hogyan kezeljem hatékonyan a nagy adathalmazokat?**
-   - Használjon kötegelt műveleteket, és biztosítsa a megfelelő memóriakezelést a nem szükséges objektumok eltávolításával.
+**Hogyan kezeljem hatékonyan a nagy adathalmazokat?**  
+Használjon kötegelt műveleteket, és biztosítsa a megfelelő memóriakezelést a nem szükséges objektumok eltávolításával.
 
-4. **Lehetséges cellákat formázni az Aspose.Cells segítségével?**
-   - Igen, az Aspose.Cells széleskörű lehetőségeket kínál a cellaformázáshoz és -stílusozáshoz.
+**Lehetséges cellákat formázni az Aspose.Cells segítségével?**  
+Igen, az Aspose.Cells széleskörű lehetőségeket kínál a cellaformázáshoz és -stílusozáshoz.
 
-5. **Integrálhatom az Aspose.Cells-t más .NET könyvtárakkal vagy szolgáltatásokkal?**
-   - Abszolút! Zökkenőmentesen integrálható különféle .NET alkalmazásokba és szolgáltatásokba.
+**Integrálhatom az Aspose.Cells-t más .NET könyvtárakkal vagy szolgáltatásokkal?**  
+Abszolút! Zökkenőmentesen integrálható különféle .NET alkalmazásokba és szolgáltatásokba.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells .NET dokumentációhoz](https://reference.aspose.com/cells/net/)

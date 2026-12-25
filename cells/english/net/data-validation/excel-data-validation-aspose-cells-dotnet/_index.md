@@ -232,8 +232,8 @@ We encourage you to try these techniques in your projects!
 
 ## FAQ Section (H2)
 
-1. **How do I configure a custom validation message?**
-   Use `validation.ErrorMessage` property to set a user-friendly error message.
+**How do I configure a custom validation message?**  
+Use `validation.ErrorMessage` property to set a user-friendly error message.
 
-2. **Can validations be applied dynamically based on data changes?**
-   Yes, use event handlers for dynamic data change handling.
+**Can validations be applied dynamically based on data changes?**  
+Yes, use event handlers for dynamic data change handling.

@@ -153,16 +153,21 @@ Dalam tutorial ini, kami mempelajari cara menambahkan baris tanda tangan ke gamb
 Kami menganjurkan Anda untuk mencoba menerapkan solusi ini dan melihat bagaimana solusi tersebut dapat memperlancar alur kerja Anda. Untuk bantuan lebih lanjut, jangan ragu untuk menghubungi komunitas Aspose atau memeriksa dokumentasi lengkap mereka.
 
 ## GYIK szekció
-1. **Bagaimana cara mengatur lisensi sementara untuk pengujian?**
-   - Látogatás [Aspose ideiglenes engedély](https://purchase.aspose.com/temporary-license/) és kövesse a megadott utasításokat.
-2. **Bisakah saya menambahkan beberapa baris tanda tangan pada satu gambar?**
-   - Saat ini, Aspose.Cells mendukung penambahan satu baris tanda tangan per objek gambar.
-3. **Milyen fájlformátumokat támogat az Aspose.Cells?**
-   - Mendukung berbagai format Excel termasuk XLSX, XLSM, dan CSV.
-4. **Apakah mungkin untuk memanipulasi gambar yang ada di Excel?**
-   - Ya, Anda dapat mengubah gambar menggunakan `getPictures()` metode setelah mengaksesnya.
-5. **Di mana saya dapat menemukan dokumentasi API terperinci untuk Aspose.Cells?**
-   - Látogatás [Aspose dokumentáció](https://reference.aspose.com/cells/java/) untuk panduan dan referensi yang lengkap.
+
+**Bagaimana cara mengatur lisensi sementara untuk pengujian?**  
+Látogatás [Aspose ideiglenes engedély](https://purchase.aspose.com/temporary-license/) és kövesse a megadott utasításokat.
+
+**Bisakah saya menambahkan beberapa baris tanda tangan pada satu gambar?**  
+Saat ini, Aspose.Cells mendukung penambahan satu baris tanda tangan per objek gambar.
+
+**Milyen fájlformátumokat támogat az Aspose.Cells?**  
+Mendukung berbagai format Excel termasuk XLSX, XLSM, dan CSV.
+
+**Apakah mungkin untuk memanipulasi gambar yang ada di Excel?**  
+Ya, Anda dapat mengubah gambar menggunakan `getPictures()` metode setelah mengaksesnya.
+
+**Di mana saya dapat menemukan dokumentasi API terperinci untuk Aspose.Cells?**  
+Látogatás [Aspose dokumentáció](https://reference.aspose.com/cells/java/) untuk panduan dan referensi yang lengkap.
 
 ## Erőforrás
 - **Dokumentáció:** Jelajahi panduan terperinci di [Referensi Aspose](https://reference.aspose.com/cells/java/).

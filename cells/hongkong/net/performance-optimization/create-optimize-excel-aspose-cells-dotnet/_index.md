@@ -124,16 +124,21 @@ Aspose.Cells 可用於多種實際場景，例如：
 準備好嘗試了嗎？今天就在您的專案中實施這些技術吧！
 
 ## 常見問題部分
-1. **如何安裝 Aspose.Cells for .NET？**
-   - 依照說明使用 .NET CLI 或套件管理器。
-2. **我可以建立沒有許可證問題的 Excel 檔案嗎？**
-   - 從免費試用開始，如果需要，可以申請臨時許可證。
-3. **是否有可能更快地建立 Excel 文件？**
-   - 是的，透過優化記憶體使用並可能使用並行處理。
-4. **建立 Excel 檔案時有哪些常見錯誤？**
-   - 確保路徑正確且資源得到妥善管理。
-5. **在哪裡可以找到更多有關 Aspose.Cells 的資源？**
-   - 訪問 [Aspose 文檔](https://reference.aspose.com/cells/net/) 以獲得詳細的指南和範例。
+
+**如何安裝 Aspose.Cells for .NET？**  
+依照說明使用 .NET CLI 或套件管理器。
+
+**我可以建立沒有許可證問題的 Excel 檔案嗎？**  
+從免費試用開始，如果需要，可以申請臨時許可證。
+
+**是否有可能更快地建立 Excel 文件？**  
+是的，透過優化記憶體使用並可能使用並行處理。
+
+**建立 Excel 檔案時有哪些常見錯誤？**  
+確保路徑正確且資源得到妥善管理。
+
+**在哪裡可以找到更多有關 Aspose.Cells 的資源？**  
+訪問 [Aspose 文檔](https://reference.aspose.com/cells/net/) 以獲得詳細的指南和範例。
 
 ## 資源
 - **文件**： [Aspose.Cells .NET文檔](https://reference.aspose.com/cells/net/)

@@ -170,20 +170,20 @@ Sonraki adımlar arasında farklı dosya türleriyle denemeler yapmak, bu işlev
 
 ## SSS Bölümü (H2)
 
-1. **Hatalı şifrelerle nasıl başa çıkabilirim?**
-   - Çevresinde istisna işlemeyi kullanın `detectFileFormat` hataları zarif bir şekilde yönetme yöntemi.
+**Hatalı şifrelerle nasıl başa çıkabilirim?**  
+Çevresinde istisna işlemeyi kullanın `detectFileFormat` hataları zarif bir şekilde yönetme yöntemi.
 
-2. **Aspose.Cells tüm dosya formatlarını algılayabilir mi?**
-   - Çok sayıda formatı destekler, ancak herhangi bir sınırlama olup olmadığını görmek için daima güncellemeleri veya belgeleri kontrol edin.
+**Aspose.Cells tüm dosya formatlarını algılayabilir mi?**  
+Çok sayıda formatı destekler, ancak herhangi bir sınırlama olup olmadığını görmek için daima güncellemeleri veya belgeleri kontrol edin.
 
-3. **Aspose.Cells ile büyük dosyaları yönetmenin en iyi yolu nedir?**
-   - Dosyaları parçalar halinde işleyin ve verimli bellek yönetim tekniklerini kullanın.
+**Aspose.Cells ile büyük dosyaları yönetmenin en iyi yolu nedir?**  
+Dosyaları parçalar halinde işleyin ve verimli bellek yönetim tekniklerini kullanın.
 
-4. **Bu işlemi birden fazla dosyada otomatikleştirmek mümkün mü?**
-   - Evet, bir dosya dizini üzerinde yineleme yaparak ve algılama mantığını programlı olarak uygulayarak.
+**Bu işlemi birden fazla dosyada otomatikleştirmek mümkün mü?**  
+Evet, bir dosya dizini üzerinde yineleme yaparak ve algılama mantığını programlı olarak uygulayarak.
 
-5. **Ek dosya biçimleri için desteğe ihtiyacım olursa ne olur?**
-   - Aspose'un diğer kütüphanelerini keşfedin veya onlara ulaşın [destek forumu](https://forum.aspose.com/c/cells/9) rehberlik için.
+**Ek dosya biçimleri için desteğe ihtiyacım olursa ne olur?**  
+Aspose'un diğer kütüphanelerini keşfedin veya onlara ulaşın [destek forumu](https://forum.aspose.com/c/cells/9) rehberlik için.
 
 ## Kaynaklar
 

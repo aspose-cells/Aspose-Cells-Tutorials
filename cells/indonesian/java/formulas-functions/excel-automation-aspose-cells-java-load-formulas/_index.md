@@ -144,16 +144,21 @@ Dengan mengikuti tutorial ini, Anda telah mempelajari cara memuat buku kerja Exc
 Siap untuk mempraktikkan keterampilan ini? Terapkan solusi ini dalam proyek Anda dan rasakan kekuatan otomatisasi Excel!
 
 ## GYIK szekció
-1. **Apa itu Aspose.Cells untuk Java?**
-   - Pustaka canggih yang memungkinkan manipulasi terprogram berkas Excel dalam aplikasi Java.
-2. **Bagaimana cara menginstal Aspose.Cells menggunakan Maven atau Gradle?**
-   - Lihat bagian pengaturan di atas untuk konfigurasi ketergantungan.
-3. **Bisakah rumus bersama diterapkan pada ukuran rentang apa pun?**
-   - Ya, tetapi pastikan sumber daya sistem Anda memadai untuk rentang yang besar.
-4. **Milyen fájlformátumokat támogat az Aspose.Cells?**
-   - Mendukung beragam format Excel termasuk XLSX, CSV, dan banyak lagi.
-5. **Hol találok további dokumentációt az Aspose.Cells-ről?**
-   - Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/java/) átfogó útmutatókért és API-referenciákért.
+
+**Apa itu Aspose.Cells untuk Java?**  
+Pustaka canggih yang memungkinkan manipulasi terprogram berkas Excel dalam aplikasi Java.
+
+**Bagaimana cara menginstal Aspose.Cells menggunakan Maven atau Gradle?**  
+Lihat bagian pengaturan di atas untuk konfigurasi ketergantungan.
+
+**Bisakah rumus bersama diterapkan pada ukuran rentang apa pun?**  
+Ya, tetapi pastikan sumber daya sistem Anda memadai untuk rentang yang besar.
+
+**Milyen fájlformátumokat támogat az Aspose.Cells?**  
+Mendukung beragam format Excel termasuk XLSX, CSV, dan banyak lagi.
+
+**Hol találok további dokumentációt az Aspose.Cells-ről?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/java/) átfogó útmutatókért és API-referenciákért.
 
 ## Erőforrás
 - **Dokumentáció:** [Referensi Java Aspose.Cells](https://reference.aspose.com/cells/java/)

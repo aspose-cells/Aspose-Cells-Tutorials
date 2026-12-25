@@ -94,16 +94,22 @@ Sie haben gelernt, wie Sie mit Aspose.Cells für .NET, einem leistungsstarken To
 - Experimentieren Sie mit anderen Zeichenobjekten und ihren Eigenschaften.
 - Erkunden Sie die Integration mit Datenbanksystemen, um datengesteuerte Arbeitsabläufe zu automatisieren.
 ## FAQ-Bereich
-1. **Was sind Verbindungspunkte?**
-   Verbindungspunkte sind bestimmte Stellen auf einer Form, die zum Verbinden von Linien oder Pfeilen verwendet werden und in Flussdiagrammen und Schaubildern von entscheidender Bedeutung sind.
-2. **Wie kann ich mehrere Formen gleichzeitig verarbeiten?**
-   Iterieren Sie über die `Shapes` Sammlung Ihres Arbeitsblattes, um jede Form einzeln zu verarbeiten.
-3. **Ist die Nutzung von Aspose.Cells kostenlos?**
-   Sie können mit einer kostenlosen Testversion beginnen, für eine erweiterte Nutzung müssen Sie jedoch eine Lizenz erwerben.
-4. **Kann ich mit Aspose.Cells andere Excel-Elemente bearbeiten?**
-   Ja, Aspose.Cells bietet über Formen hinaus umfangreiche Funktionen, darunter Zellen, Arbeitsblätter und Datenmanipulation.
-5. **Was soll ich tun, wenn ein Fehler auftritt?**
-   Überprüfen Sie die Syntax und stellen Sie sicher, dass Ihre Bibliotheksversion aktuell ist. Bei spezifischen Problemen konsultieren Sie die Dokumentation oder die Foren von Aspose.
+
+**Was sind Verbindungspunkte?**  
+Verbindungspunkte sind bestimmte Stellen auf einer Form, die zum Verbinden von Linien oder Pfeilen verwendet werden und in Flussdiagrammen und Schaubildern von entscheidender Bedeutung sind.
+
+**Wie kann ich mehrere Formen gleichzeitig verarbeiten?**  
+Iterieren Sie über die `Shapes` Sammlung Ihres Arbeitsblattes, um jede Form einzeln zu verarbeiten.
+
+**Ist die Nutzung von Aspose.Cells kostenlos?**  
+Sie können mit einer kostenlosen Testversion beginnen, für eine erweiterte Nutzung müssen Sie jedoch eine Lizenz erwerben.
+
+**Kann ich mit Aspose.Cells andere Excel-Elemente bearbeiten?**  
+Ja, Aspose.Cells bietet über Formen hinaus umfangreiche Funktionen, darunter Zellen, Arbeitsblätter und Datenmanipulation.
+
+**Was soll ich tun, wenn ein Fehler auftritt?**  
+Überprüfen Sie die Syntax und stellen Sie sicher, dass Ihre Bibliotheksversion aktuell ist. Bei spezifischen Problemen konsultieren Sie die Dokumentation oder die Foren von Aspose.
+
 ## Ressourcen
 - [Aspose.Cells .NET-Dokumentation](https://reference.aspose.com/cells/net/)
 - [Laden Sie Aspose.Cells .NET herunter](https://releases.aspose.com/cells/net/)

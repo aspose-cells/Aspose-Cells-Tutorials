@@ -140,20 +140,20 @@ Aspose.Cells를 사용할 때 최적의 성능을 보장하려면 다음 사항�
 
 ## FAQ 섹션
 
-1. **Java용 Aspose.Cells란 무엇인가요?**
-   - 이는 개발자가 Java 애플리케이션에서 Excel 파일을 프로그래밍 방식으로 관리할 수 있도록 해주는 라이브러리입니다.
+**Java용 Aspose.Cells란 무엇인가요?**  
+이는 개발자가 Java 애플리케이션에서 Excel 파일을 프로그래밍 방식으로 관리할 수 있도록 해주는 라이브러리입니다.
 
-2. **Aspose.Cells의 무료 평가판을 설정하려면 어떻게 해야 하나요?**
-   - 에서 다운로드하세요 [Aspose 무료 체험 페이지](https://releases.aspose.com/cells/java/).
+**Aspose.Cells의 무료 평가판을 설정하려면 어떻게 해야 하나요?**  
+에서 다운로드하세요 [Aspose 무료 체험 페이지](https://releases.aspose.com/cells/java/).
 
-3. **Aspose.Cells를 다른 프로그래밍 언어와 함께 사용할 수 있나요?**
-   - 네, Aspose는 .NET, C++ 등에 대한 유사한 라이브러리를 제공합니다.
+**Aspose.Cells를 다른 프로그래밍 언어와 함께 사용할 수 있나요?**  
+네, Aspose는 .NET, C++ 등에 대한 유사한 라이브러리를 제공합니다.
 
-4. **Excel 파일에 암호화를 사용하면 성능에 비용이 발생합니까?**
-   - 암호화를 하면 파일 크기와 로드 시간이 약간 늘어나지만 필수적인 데이터 보호 기능이 제공됩니다.
+**Excel 파일에 암호화를 사용하면 성능에 비용이 발생합니까?**  
+암호화를 하면 파일 크기와 로드 시간이 약간 늘어나지만 필수적인 데이터 보호 기능이 제공됩니다.
 
-5. **Aspose.Cells 사용에 대한 더 많은 예는 어디에서 볼 수 있나요?**
-   - 확인하세요 [Aspose 문서](https://reference.aspose.com/cells/java/) 포괄적인 가이드와 코드 샘플을 확인하세요.
+**Aspose.Cells 사용에 대한 더 많은 예는 어디에서 볼 수 있나요?**  
+확인하세요 [Aspose 문서](https://reference.aspose.com/cells/java/) 포괄적인 가이드와 코드 샘플을 확인하세요.
 
 ## 자원
 

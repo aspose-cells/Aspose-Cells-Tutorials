@@ -135,20 +135,20 @@ Bereit, tiefer einzutauchen? Implementieren Sie diese Lösung noch heute in Ihr 
 
 ## FAQ-Bereich
 
-1. **Wie gehe ich mit Ausnahmen beim Laden von Arbeitsmappen um?** 
-   Verwenden Sie Try-Catch-Blöcke um den Ladecode der Arbeitsmappe, um Fehler beim Finden nicht gefundener oder beschädigter Dateien ordnungsgemäß zu verwalten.
+**Wie gehe ich mit Ausnahmen beim Laden von Arbeitsmappen um?**  
+Verwenden Sie Try-Catch-Blöcke um den Ladecode der Arbeitsmappe, um Fehler beim Finden nicht gefundener oder beschädigter Dateien ordnungsgemäß zu verwalten.
 
-2. **Kann ich Daten in andere Formate als DataTables exportieren?**
-   Ja, Aspose.Cells unterstützt den Export in verschiedene Formate wie CSV, JSON und XML mithilfe verschiedener in der Bibliothek verfügbarer Methoden.
+**Kann ich Daten in andere Formate als DataTables exportieren?**  
+Ja, Aspose.Cells unterstützt den Export in verschiedene Formate wie CSV, JSON und XML mithilfe verschiedener in der Bibliothek verfügbarer Methoden.
 
-3. **Was passiert, wenn mein benannter Bereich in der Arbeitsmappe nicht vorhanden ist?**
-   Überprüfen Sie nach dem Versuch, einen benannten Bereich abzurufen, immer, ob Nullwerte vorliegen, um Laufzeitfehler zu vermeiden.
+**Was passiert, wenn mein benannter Bereich in der Arbeitsmappe nicht vorhanden ist?**  
+Überprüfen Sie nach dem Versuch, einen benannten Bereich abzurufen, immer, ob Nullwerte vorliegen, um Laufzeitfehler zu vermeiden.
 
-4. **Wie beantrage ich eine vorläufige Lizenz?**
-   Befolgen Sie die unter „Lizenzerwerb“ beschriebenen Schritte und stellen Sie sicher, dass Ihr Anwendungspfad auf den richtigen Speicherort der Lizenzdatei verweist.
+**Wie beantrage ich eine vorläufige Lizenz?**  
+Befolgen Sie die unter „Lizenzerwerb“ beschriebenen Schritte und stellen Sie sicher, dass Ihr Anwendungspfad auf den richtigen Speicherort der Lizenzdatei verweist.
 
-5. **Welche häufigen Fallstricke gibt es bei der Verwendung von Aspose.Cells für .NET?**
-   Zu den häufigsten Problemen zählen das falsche Einstellen der Lizenz, das Vernachlässigen der Ausnahmebehandlung oder das Vergessen der Entsorgung von Objekten, was zu Speicherlecks führen kann.
+**Welche häufigen Fallstricke gibt es bei der Verwendung von Aspose.Cells für .NET?**  
+Zu den häufigsten Problemen zählen das falsche Einstellen der Lizenz, das Vernachlässigen der Ausnahmebehandlung oder das Vergessen der Entsorgung von Objekten, was zu Speicherlecks führen kann.
 
 ## Ressourcen
 

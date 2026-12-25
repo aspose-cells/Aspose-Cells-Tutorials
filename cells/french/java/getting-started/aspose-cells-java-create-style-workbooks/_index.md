@@ -120,16 +120,21 @@ Vous maîtrisez désormais les bases de la création et de la mise en forme de c
 - Découvrez d’autres formats de fichiers pris en charge par Aspose.Cells.
 Prêt à relever le prochain défi ? Essayez d'implémenter une solution dans votre projet dès aujourd'hui !
 ## Section FAQ
-1. **Comment installer Aspose.Cells pour Java ?**
-   - Utilisez la gestion des dépendances Maven ou Gradle comme indiqué ci-dessus.
-2. **Puis-je styliser des cellules par programmation avec Aspose.Cells ?**
-   - Oui, vous pouvez appliquer différents styles, notamment des polices, des couleurs et des bordures, pour améliorer l'apparence de votre classeur.
-3. **Est-il possible d'enregistrer des fichiers Excel dans d'autres formats que PDF ?**
-   - Absolument ! Aspose.Cells prend en charge plusieurs formats de fichiers tels que XLSX, CSV, HTML, etc.
-4. **Comment gérer de grands ensembles de données avec Aspose.Cells ?**
-   - Envisagez d’utiliser des API de streaming ou de traiter les données par lots pour une gestion efficace de la mémoire.
-5. **Quels sont les pièges courants lors du style des cellules ?**
-   - Assurez-vous que les objets de style sont correctement clonés avant de les appliquer à plusieurs cellules pour éviter des modifications involontaires.
+
+**Comment installer Aspose.Cells pour Java ?**  
+Utilisez la gestion des dépendances Maven ou Gradle comme indiqué ci-dessus.
+
+**Puis-je styliser des cellules par programmation avec Aspose.Cells ?**  
+Oui, vous pouvez appliquer différents styles, notamment des polices, des couleurs et des bordures, pour améliorer l'apparence de votre classeur.
+
+**Est-il possible d'enregistrer des fichiers Excel dans d'autres formats que PDF ?**  
+Absolument ! Aspose.Cells prend en charge plusieurs formats de fichiers tels que XLSX, CSV, HTML, etc.
+
+**Comment gérer de grands ensembles de données avec Aspose.Cells ?**  
+Envisagez d’utiliser des API de streaming ou de traiter les données par lots pour une gestion efficace de la mémoire.
+
+**Quels sont les pièges courants lors du style des cellules ?**  
+Assurez-vous que les objets de style sont correctement clonés avant de les appliquer à plusieurs cellules pour éviter des modifications involontaires.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/cells/java/)

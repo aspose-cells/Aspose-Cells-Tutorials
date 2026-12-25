@@ -183,20 +183,20 @@ Trong hướng dẫn này, bạn đã học cách sử dụng Aspose.Cells for J
 
 ## Phần Câu hỏi thường gặp (H2)
 
-1. **Làm thế nào để cài đặt Aspose.Cells cho Java?** 
-   Làm theo hướng dẫn của Maven hoặc Gradle được cung cấp trong phần thiết lập để thêm nó dưới dạng phụ thuộc.
+**Làm thế nào để cài đặt Aspose.Cells cho Java?**  
+Làm theo hướng dẫn của Maven hoặc Gradle được cung cấp trong phần thiết lập để thêm nó dưới dạng phụ thuộc.
 
-2. **Tôi có thể sử dụng Aspose.Cells mà không cần mua giấy phép ngay lập tức không?**
-   Có, bạn có thể tải xuống bản dùng thử miễn phí và nhận giấy phép tạm thời từ trang web của Aspose.
+**Tôi có thể sử dụng Aspose.Cells mà không cần mua giấy phép ngay lập tức không?**  
+Có, bạn có thể tải xuống bản dùng thử miễn phí và nhận giấy phép tạm thời từ trang web của Aspose.
 
-3. **Một số vấn đề thường gặp khi đặt tiêu đề biểu đồ là gì?**
-   Đảm bảo rằng phạm vi dữ liệu của bạn được chỉ định chính xác và đối tượng biểu đồ được khởi tạo đúng cách.
+**Một số vấn đề thường gặp khi đặt tiêu đề biểu đồ là gì?**  
+Đảm bảo rằng phạm vi dữ liệu của bạn được chỉ định chính xác và đối tượng biểu đồ được khởi tạo đúng cách.
 
-4. **Làm thế nào để tùy chỉnh tiêu đề trục trong biểu đồ của tôi?**
-   Sử dụng `getCategoryAxis()` Và `getValueAxis()` phương pháp truy cập và đặt tiêu đề cho cả hai trục.
+**Làm thế nào để tùy chỉnh tiêu đề trục trong biểu đồ của tôi?**  
+Sử dụng `getCategoryAxis()` Và `getValueAxis()` phương pháp truy cập và đặt tiêu đề cho cả hai trục.
 
-5. **Có thể thay đổi màu chuỗi động dựa trên các điều kiện không?**
-   Có, bạn có thể sử dụng logic có điều kiện trong mã Java để thiết lập màu chuỗi theo chương trình.
+**Có thể thay đổi màu chuỗi động dựa trên các điều kiện không?**  
+Có, bạn có thể sử dụng logic có điều kiện trong mã Java để thiết lập màu chuỗi theo chương trình.
 
 ## Tài nguyên
 - **Tài liệu**: [API Java của Aspose.Cells](https://reference.aspose.com/cells/java/)

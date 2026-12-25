@@ -163,20 +163,21 @@ Postępując zgodnie z tym przewodnikiem, nauczyłeś się, jak skonfigurować k
 Wypróbuj te rozwiązania w swoim kolejnym projekcie i zobacz, jaką różnicę zrobią!
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.Cells dla .NET?**
-   - Biblioteka umożliwiająca programową pracę z plikami Excela, oferująca funkcje takie jak tworzenie skoroszytów, manipulacja nimi i stylizowanie.
 
-2. **Jak zainstalować Aspose.Cells w moim projekcie?**
-   - Użyj interfejsu wiersza poleceń .NET CLI lub Menedżera pakietów z `dotnet add package Aspose.Cells` Lub `PM> NuGet\Install-Package Aspose.Cells`.
+**Czym jest Aspose.Cells dla .NET?**  
+Biblioteka umożliwiająca programową pracę z plikami Excela, oferująca funkcje takie jak tworzenie skoroszytów, manipulacja nimi i stylizowanie.
 
-3. **Czy mogę stylizować całe wiersze lub kolumny?**
-   - Tak, możesz stosować style do całych wierszy i kolumn, korzystając z metod udostępnianych przez Aspose.Cells.
+**Jak zainstalować Aspose.Cells w moim projekcie?**  
+Użyj interfejsu wiersza poleceń .NET CLI lub Menedżera pakietów z `dotnet add package Aspose.Cells` Lub `PM> NuGet\Install-Package Aspose.Cells`.
 
-4. **Jakie są najczęstsze problemy występujące przy zapisywaniu skoroszytów?**
-   - Przed próbą zapisania plików upewnij się, że katalogi istnieją, i obsługuj wyjątki związane z uprawnieniami do plików.
+**Czy mogę stylizować całe wiersze lub kolumny?**  
+Tak, możesz stosować style do całych wierszy i kolumn, korzystając z metod udostępnianych przez Aspose.Cells.
 
-5. **Jak zoptymalizować wydajność w przypadku dużych plików Excela?**
-   - Stosuj rozwiązania oszczędzające pamięć, takie jak strumieniowe przesyłanie danych zamiast ładowania całych plików do pamięci.
+**Jakie są najczęstsze problemy występujące przy zapisywaniu skoroszytów?**  
+Przed próbą zapisania plików upewnij się, że katalogi istnieją, i obsługuj wyjątki związane z uprawnieniami do plików.
+
+**Jak zoptymalizować wydajność w przypadku dużych plików Excela?**  
+Stosuj rozwiązania oszczędzające pamięć, takie jak strumieniowe przesyłanie danych zamiast ładowania całych plików do pamięci.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

@@ -151,20 +151,20 @@ Bereit für den nächsten Schritt? Entdecken Sie weitere Funktionen von Aspose.C
 
 ## FAQ-Bereich
 
-1. **Wie installiere ich Aspose.Cells für .NET?**
-   - Verwenden Sie den NuGet-Paketmanager oder .NET-CLI-Befehle, wie im Setup-Abschnitt beschrieben.
+**Wie installiere ich Aspose.Cells für .NET?**  
+Verwenden Sie den NuGet-Paketmanager oder .NET-CLI-Befehle, wie im Setup-Abschnitt beschrieben.
 
-2. **Kann ich mit Aspose.Cells Felder nach benutzerdefinierten Zeiträumen gruppieren?**
-   - Ja, geben Sie einen beliebigen Zeitraum an, indem Sie die `DateTime` Bereichs- und Gruppierungstypliste.
+**Kann ich mit Aspose.Cells Felder nach benutzerdefinierten Zeiträumen gruppieren?**  
+Ja, geben Sie einen beliebigen Zeitraum an, indem Sie die `DateTime` Bereichs- und Gruppierungstypliste.
 
-3. **Was soll ich tun, wenn meine Pivot-Tabelle nicht richtig aktualisiert wird?**
-   - Stellen Sie sicher, dass `RefreshDataFlag` wird auf „true“ gesetzt, bevor die Daten aktualisiert und anschließend neu berechnet werden.
+**Was soll ich tun, wenn meine Pivot-Tabelle nicht richtig aktualisiert wird?**  
+Stellen Sie sicher, dass `RefreshDataFlag` wird auf „true“ gesetzt, bevor die Daten aktualisiert und anschließend neu berechnet werden.
 
-4. **Gibt es eine Möglichkeit, dies in Stapelverarbeitungsszenarien anzuwenden?**
-   - Verarbeiten Sie mehrere Excel-Dateien oder Arbeitsblätter iterativ innerhalb derselben Anwendungslogik.
+**Gibt es eine Möglichkeit, dies in Stapelverarbeitungsszenarien anzuwenden?**  
+Verarbeiten Sie mehrere Excel-Dateien oder Arbeitsblätter iterativ innerhalb derselben Anwendungslogik.
 
-5. **Wo erhalte ich Unterstützung, wenn Probleme auftreten?**
-   - Besuchen Sie das offizielle Support-Forum von Aspose, um Hilfe bei allen technischen Problemen zu erhalten, auf die Sie stoßen.
+**Wo erhalte ich Unterstützung, wenn Probleme auftreten?**  
+Besuchen Sie das offizielle Support-Forum von Aspose, um Hilfe bei allen technischen Problemen zu erhalten, auf die Sie stoßen.
 
 ## Ressourcen
 

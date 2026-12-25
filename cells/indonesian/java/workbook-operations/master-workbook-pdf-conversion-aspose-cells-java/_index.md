@@ -171,16 +171,20 @@ Siap untuk mengembangkan keterampilan Anda lebih jauh? Terjunlah ke dalam [Aspos
 
 ## GYIK szekció
 
-1. **Bagaimana cara menyiapkan versi uji coba Aspose.Cells Java?**
-   - Letöltés innen [Halaman Uji Coba Gratis Aspose](https://releases.aspose.com/cells/java/).
-2. **Bisakah saya menyimpan halaman tertentu ke PDF menggunakan Aspose.Cells untuk Java?**
-   - Ya, dengan menerapkan `IPageSavingCallback` felület.
-3. **Apa saja masalah umum saat menyimpan buku kerja sebagai PDF?**
-   - Kesalahan jalur berkas dan pembatasan lisensi merupakan penyebab yang sering terjadi.
-4. **Hogyan kezelhetek nagy Excel fájlokat az Aspose.Cells segítségével?**
-   - Optimalkan penggunaan memori dan konfigurasikan pengaturan JVM sebagaimana mestinya.
-5. **Di mana saya bisa mendapatkan dukungan untuk Aspose.Cells Java?**
-   - Látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9) segítségért.
+**Bagaimana cara menyiapkan versi uji coba Aspose.Cells Java?**  
+Letöltés innen [Halaman Uji Coba Gratis Aspose](https://releases.aspose.com/cells/java/).
+
+**Bisakah saya menyimpan halaman tertentu ke PDF menggunakan Aspose.Cells untuk Java?**  
+Ya, dengan menerapkan `IPageSavingCallback` felület.
+
+**Apa saja masalah umum saat menyimpan buku kerja sebagai PDF?**  
+Kesalahan jalur berkas dan pembatasan lisensi merupakan penyebab yang sering terjadi.
+
+**Hogyan kezelhetek nagy Excel fájlokat az Aspose.Cells segítségével?**  
+Optimalkan penggunaan memori dan konfigurasikan pengaturan JVM sebagaimana mestinya.
+
+**Di mana saya bisa mendapatkan dukungan untuk Aspose.Cells Java?**  
+Látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9) segítségért.
 
 ## Erőforrás
 - **Dokumentáció:** Panduan lengkap di [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java)

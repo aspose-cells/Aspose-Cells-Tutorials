@@ -136,16 +136,21 @@ Door deze handleiding te volgen, hebt u geleerd hoe u een werkmap initialiseert,
 **Volgende stappen**Experimenteer met extra stylingopties of integreer Aspose.Cells in grotere toepassingen om te zien wat het nog meer kan!
 
 ## FAQ-sectie
-1. **Wat is het primaire gebruik van Aspose.Cells voor Java?**
-   - Het maakt uitgebreide manipulatie en beheer van Excel-bestanden in Java-toepassingen mogelijk.
-2. **Hoe kan ik meerdere cellen tegelijk stylen?**
-   - Loop door celbereiken en pas stijlen programmatisch toe.
-3. **Kan ik de lettergrootte wijzigen met Aspose.Cells?**
-   - Ja, toegang tot de `Font` eigenschappen van het object om de grootte indien nodig aan te passen.
-4. **Wat moet ik doen als mijn Excel-bestand niet goed wordt geladen?**
-   - Controleer het bestandspad en zorg dat u de afhankelijkheden correct hebt ingesteld.
-5. **Is er een manier om stijlen voorwaardelijk toe te passen?**
-   - Gebruik Java-logica om de voorwaarden te bepalen waaronder stijlen moeten worden toegepast.
+
+**Wat is het primaire gebruik van Aspose.Cells voor Java?**  
+Het maakt uitgebreide manipulatie en beheer van Excel-bestanden in Java-toepassingen mogelijk.
+
+**Hoe kan ik meerdere cellen tegelijk stylen?**  
+Loop door celbereiken en pas stijlen programmatisch toe.
+
+**Kan ik de lettergrootte wijzigen met Aspose.Cells?**  
+Ja, toegang tot de `Font` eigenschappen van het object om de grootte indien nodig aan te passen.
+
+**Wat moet ik doen als mijn Excel-bestand niet goed wordt geladen?**  
+Controleer het bestandspad en zorg dat u de afhankelijkheden correct hebt ingesteld.
+
+**Is er een manier om stijlen voorwaardelijk toe te passen?**  
+Gebruik Java-logica om de voorwaarden te bepalen waaronder stijlen moeten worden toegepast.
 
 ## Bronnen
 Voor meer informatie kunt u de volgende bronnen raadplegen:

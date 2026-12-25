@@ -150,16 +150,20 @@ Başlamaya hazır mısınız? Bu çözümü bir sonraki projenizde uygulayın ve
 
 ## SSS Bölümü
 
-1. **Aspose.Cells for .NET ne için kullanılır?**
-   - Excel dosyalarını programlı olarak oluşturmak, değiştirmek ve dönüştürmek için kullanılan güçlü bir kütüphanedir.
-2. **Çok sayıda Excel dosyasını etkili bir şekilde nasıl birleştirebilirim?**
-   - Sistem kaynaklarını aşırı yüklemeden birden fazla dosyayı aynı anda işlemek için toplu işleme tekniklerini kullanın.
-3. **Birleştirilmiş dosyam Excel'in sayfa sınırlarını aşarsa ne olur?**
-   - Birleştirme yaparken çalışma sayfası başına 1.048.576 satır ve 16.384 sütun sınırlamasını göz önünde bulundurun.
-4. **Aspose.Cells for .NET'i herhangi bir platformda kullanabilir miyim?**
-   - Evet, .NET framework'ün desteklenen bir sürümüne sahip olduğunuz sürece Windows, Linux ve macOS ile uyumludur.
-5. **Sorunla karşılaşırsam destek alabileceğim bir yer var mı?**
-   - Ziyaret etmek [Aspose'un Destek Forumu](https://forum.aspose.com/c/cells/9) Topluluktan ve Aspose destek ekibinden yardım isteyin.
+**Aspose.Cells for .NET ne için kullanılır?**  
+Excel dosyalarını programlı olarak oluşturmak, değiştirmek ve dönüştürmek için kullanılan güçlü bir kütüphanedir.
+
+**Çok sayıda Excel dosyasını etkili bir şekilde nasıl birleştirebilirim?**  
+Sistem kaynaklarını aşırı yüklemeden birden fazla dosyayı aynı anda işlemek için toplu işleme tekniklerini kullanın.
+
+**Birleştirilmiş dosyam Excel'in sayfa sınırlarını aşarsa ne olur?**  
+Birleştirme yaparken çalışma sayfası başına 1.048.576 satır ve 16.384 sütun sınırlamasını göz önünde bulundurun.
+
+**Aspose.Cells for .NET'i herhangi bir platformda kullanabilir miyim?**  
+Evet, .NET framework'ün desteklenen bir sürümüne sahip olduğunuz sürece Windows, Linux ve macOS ile uyumludur.
+
+**Sorunla karşılaşırsam destek alabileceğim bir yer var mı?**  
+Ziyaret etmek [Aspose'un Destek Forumu](https://forum.aspose.com/c/cells/9) Topluluktan ve Aspose destek ekibinden yardım isteyin.
 
 ## Kaynaklar
 

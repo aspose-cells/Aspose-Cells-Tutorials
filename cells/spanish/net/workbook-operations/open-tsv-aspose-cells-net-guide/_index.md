@@ -112,20 +112,21 @@ Ha aprendido a abrir y administrar archivos TSV con Aspose.Cells para .NET. Esta
 ¿Listo para mejorar tus habilidades de gestión de datos? ¡Prueba esta solución hoy mismo!
 
 ## Sección de preguntas frecuentes
-1. **¿Cuál es la mejor manera de manejar archivos TSV grandes con Aspose.Cells?**
-   - Utilice la carga y descarga basadas en secuencias para administrar la memoria de manera eficiente.
 
-2. **¿Puedo convertir un archivo TSV a otro formato usando Aspose.Cells?**
-   - Sí, una vez cargado, puedes guardarlo en varios formatos como XLSX o CSV.
+**¿Cuál es la mejor manera de manejar archivos TSV grandes con Aspose.Cells?**  
+Utilice la carga y descarga basadas en secuencias para administrar la memoria de manera eficiente.
 
-3. **¿Necesito una licencia para todas las funciones de Aspose.Cells?**
-   - Una licencia temporal cubre la funcionalidad completa durante el período de prueba; es necesario comprarla para el uso continuo.
+**¿Puedo convertir un archivo TSV a otro formato usando Aspose.Cells?**  
+Sí, una vez cargado, puedes guardarlo en varios formatos como XLSX o CSV.
 
-4. **¿Hay soporte disponible si encuentro problemas?**
-   - Sí, visita [Soporte de Aspose](https://forum.aspose.com/c/cells/9) para obtener ayuda.
+**¿Necesito una licencia para todas las funciones de Aspose.Cells?**  
+Una licencia temporal cubre la funcionalidad completa durante el período de prueba; es necesario comprarla para el uso continuo.
 
-5. **¿Cómo manejo caracteres especiales en archivos TSV usando Aspose.Cells?**
-   - Asegúrese de que sus opciones de carga estén configuradas para interpretar correctamente la codificación de caracteres.
+**¿Hay soporte disponible si encuentro problemas?**  
+Sí, visita [Soporte de Aspose](https://forum.aspose.com/c/cells/9) para obtener ayuda.
+
+**¿Cómo manejo caracteres especiales en archivos TSV usando Aspose.Cells?**  
+Asegúrese de que sus opciones de carga estén configuradas para interpretar correctamente la codificación de caracteres.
 
 ## Recursos
 - **Documentación**: [Documentación de Aspose.Cells](https://reference.aspose.com/cells/net/)

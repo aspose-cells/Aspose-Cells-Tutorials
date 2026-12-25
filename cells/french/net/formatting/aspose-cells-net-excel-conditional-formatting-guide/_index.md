@@ -150,20 +150,21 @@ Félicitations ! Vous avez appris à utiliser Aspose.Cells pour .NET pour ajout
 **Prochaines étapes :** Expérimentez différents types de formats conditionnels et explorez la documentation complète sur [Documentation Aspose](https://reference.aspose.com/cells/net/).
 
 ## Section FAQ
-1. **Comment puis-je appliquer plusieurs conditions à une plage de cellules ?**
-   - Utiliser des éléments supplémentaires `AddCondition()` appelle chaque règle dans un seul `FormatConditionCollection`.
 
-2. **La mise en forme conditionnelle peut-elle affecter les performances avec de grands ensembles de données ?**
-   - Oui, limitez le nombre de règles et la taille des plages de cellules lorsque cela est possible.
+**Comment puis-je appliquer plusieurs conditions à une plage de cellules ?**  
+Utiliser des éléments supplémentaires `AddCondition()` appelle chaque règle dans un seul `FormatConditionCollection`.
 
-3. **Est-il possible d'utiliser Aspose.Cells sans acheter de licence ?**
-   - Vous pouvez utiliser un essai gratuit ou demander une licence temporaire à des fins d'évaluation.
+**La mise en forme conditionnelle peut-elle affecter les performances avec de grands ensembles de données ?**  
+Oui, limitez le nombre de règles et la taille des plages de cellules lorsque cela est possible.
 
-4. **Quelles sont les erreurs courantes lors de la configuration d’Aspose.Cells ?**
-   - Assurez-vous que tous les espaces de noms sont correctement importés et que la bibliothèque est correctement installée dans votre projet.
+**Est-il possible d'utiliser Aspose.Cells sans acheter de licence ?**  
+Vous pouvez utiliser un essai gratuit ou demander une licence temporaire à des fins d'évaluation.
 
-5. **Comment réinitialiser la mise en forme conditionnelle si nécessaire ?**
-   - Supprimer les règles existantes en utilisant `sheet.ConditionalFormattings.RemoveAt(index)` ou tout effacer avec `sheet.ConditionalFormattings.Clear()`.
+**Quelles sont les erreurs courantes lors de la configuration d’Aspose.Cells ?**  
+Assurez-vous que tous les espaces de noms sont correctement importés et que la bibliothèque est correctement installée dans votre projet.
+
+**Comment réinitialiser la mise en forme conditionnelle si nécessaire ?**  
+Supprimer les règles existantes en utilisant `sheet.ConditionalFormattings.RemoveAt(index)` ou tout effacer avec `sheet.ConditionalFormattings.Clear()`.
 
 ## Ressources
 - [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/)

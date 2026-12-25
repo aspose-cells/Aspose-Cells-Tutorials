@@ -148,16 +148,21 @@ Hai imparato come recuperare in modo efficiente le informazioni sulla versione d
 Pronti a fare il passo successivo? Implementate questa soluzione nei vostri progetti ed esplorate [Documentazione di Aspose](https://reference.aspose.com/cells/net/).
 
 ## Sezione FAQ
-1. **Quali formati supporta Aspose.Cells per il recupero della versione?**
-   - Entrambi i formati XLS e XLSX.
-2. **Posso utilizzare questa funzionalità in un'applicazione web?**
-   - Sì, può essere integrato nelle applicazioni ASP.NET per gestire i file Excel online.
-3. **Ho bisogno di una licenza per l'uso in produzione?**
-   - Per usufruire della piena funzionalità negli ambienti di produzione è necessaria una licenza valida.
-4. **Cosa succede se mancano le informazioni sulla versione in un file Excel?**
-   - `BuiltInDocumentProperties.Version` potrebbe restituire valori nulli o predefiniti.
-5. **Come posso gestire diverse impostazioni locali nelle stringhe di versione?**
-   - Utilizzare le funzionalità di globalizzazione di .NET per formattare e interpretare in modo appropriato i numeri di versione.
+
+**Quali formati supporta Aspose.Cells per il recupero della versione?**  
+Entrambi i formati XLS e XLSX.
+
+**Posso utilizzare questa funzionalità in un'applicazione web?**  
+Sì, può essere integrato nelle applicazioni ASP.NET per gestire i file Excel online.
+
+**Ho bisogno di una licenza per l'uso in produzione?**  
+Per usufruire della piena funzionalità negli ambienti di produzione è necessaria una licenza valida.
+
+**Cosa succede se mancano le informazioni sulla versione in un file Excel?**  
+`BuiltInDocumentProperties.Version` potrebbe restituire valori nulli o predefiniti.
+
+**Come posso gestire diverse impostazioni locali nelle stringhe di versione?**  
+Utilizzare le funzionalità di globalizzazione di .NET per formattare e interpretare in modo appropriato i numeri di versione.
 
 ## Risorse
 - [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/net/)

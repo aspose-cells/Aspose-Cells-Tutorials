@@ -141,20 +141,20 @@ Você aprendeu a inicializar uma pasta de trabalho e aplicar estilo de subscrito
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.Cells para .NET?**
-   - Uma biblioteca que permite aos desenvolvedores ler, escrever e manipular arquivos do Excel programaticamente em aplicativos .NET.
+**O que é Aspose.Cells para .NET?**  
+Uma biblioteca que permite aos desenvolvedores ler, escrever e manipular arquivos do Excel programaticamente em aplicativos .NET.
 
-2. **Como aplico estilo sobrescrito em vez de subscrito?**
-   - Defina o `style.Font.IsSuperscript` propriedade para `true`.
+**Como aplico estilo sobrescrito em vez de subscrito?**  
+Defina o `style.Font.IsSuperscript` propriedade para `true`.
 
-3. **O Aspose.Cells pode manipular arquivos grandes do Excel com eficiência?**
-   - Sim, com técnicas adequadas de gerenciamento de memória e processamento em lote.
+**O Aspose.Cells pode manipular arquivos grandes do Excel com eficiência?**  
+Sim, com técnicas adequadas de gerenciamento de memória e processamento em lote.
 
-4. **Existe uma versão gratuita do Aspose.Cells para .NET?**
-   - Uma licença de teste limitada está disponível, mas uma licença paga é necessária para funcionalidade completa em ambientes de produção.
+**Existe uma versão gratuita do Aspose.Cells para .NET?**  
+Uma licença de teste limitada está disponível, mas uma licença paga é necessária para funcionalidade completa em ambientes de produção.
 
-5. **Como faço para converter um arquivo do Excel para outro formato usando o Aspose.Cells?**
-   - Use o `Workbook.Save()` método com o formato de saída desejado especificado.
+**Como faço para converter um arquivo do Excel para outro formato usando o Aspose.Cells?**  
+Use o `Workbook.Save()` método com o formato de saída desejado especificado.
 
 ## Recursos
 

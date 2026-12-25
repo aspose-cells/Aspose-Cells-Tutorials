@@ -134,16 +134,21 @@ Teraz wiesz, jak wdrożyć ostrzeżenia o zamianie czcionek w Aspose.Cells dla .
 Gotowy do rozpoczęcia? Spróbuj wdrożyć to rozwiązanie w swoim następnym projekcie!
 
 ## Sekcja FAQ
-1. **Czym jest ostrzeżenie o zamianie czcionek?**
-   - Powiadomienie wyświetlane, gdy określona czcionka jest niedostępna i zamiast niej używana jest inna.
-2. **Dlaczego warto używać Aspose.Cells dla .NET?**
-   - Zawiera solidne narzędzia do przetwarzania plików Excel i konwertowania ich do innych formatów z dużą dokładnością.
-3. **Czy mogę poradzić sobie z ostrzeżeniami innymi niż te dotyczące zamiany czcionek?**
-   - Tak, Aspose.Cells obsługuje różne typy ostrzeżeń. W razie potrzeby można rozszerzyć metodę wywołania zwrotnego, aby uwzględnić te typy ostrzeżeń.
-4. **Jak uzyskać tymczasową licencję zapewniającą pełny dostęp?**
-   - Złóż wniosek o tymczasową licencję na [Strona internetowa Aspose](https://purchase.aspose.com/temporary-license/).
-5. **Czy Aspose.Cells jest kompatybilny ze wszystkimi wersjami .NET?**
-   - Tak, obsługuje różne środowiska .NET. Szczegóły dotyczące zgodności można znaleźć w dokumentacji.
+
+**Czym jest ostrzeżenie o zamianie czcionek?**  
+Powiadomienie wyświetlane, gdy określona czcionka jest niedostępna i zamiast niej używana jest inna.
+
+**Dlaczego warto używać Aspose.Cells dla .NET?**  
+Zawiera solidne narzędzia do przetwarzania plików Excel i konwertowania ich do innych formatów z dużą dokładnością.
+
+**Czy mogę poradzić sobie z ostrzeżeniami innymi niż te dotyczące zamiany czcionek?**  
+Tak, Aspose.Cells obsługuje różne typy ostrzeżeń. W razie potrzeby można rozszerzyć metodę wywołania zwrotnego, aby uwzględnić te typy ostrzeżeń.
+
+**Jak uzyskać tymczasową licencję zapewniającą pełny dostęp?**  
+Złóż wniosek o tymczasową licencję na [Strona internetowa Aspose](https://purchase.aspose.com/temporary-license/).
+
+**Czy Aspose.Cells jest kompatybilny ze wszystkimi wersjami .NET?**  
+Tak, obsługuje różne środowiska .NET. Szczegóły dotyczące zgodności można znaleźć w dokumentacji.
 
 ## Zasoby
 - **Dokumentacja:** [Aspose.Cells dla .NET Odniesienie](https://reference.aspose.com/cells/net/)

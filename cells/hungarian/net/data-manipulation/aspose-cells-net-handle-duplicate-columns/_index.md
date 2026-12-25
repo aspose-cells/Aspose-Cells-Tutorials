@@ -113,16 +113,22 @@ Az Aspose.Cells for .NET különféle forgatókönyvekben használható:
 Ebben az oktatóanyagban azt vizsgáltuk meg, hogyan egyszerűsítheti le az Aspose.Cells for .NET a munkafüzetek létrehozását és az adatkezelést Excel-fájlokban, miközben hatékonyan kezeli az ismétlődő oszlopokat. Akár jelentéseket automatizál, akár más rendszerekkel integrál, ezek az eszközök felbecsülhetetlen értékűek.
 **Következő lépések**Kísérletezz az Aspose.Cells fejlettebb funkcióival az Excel automatizálási feladataid további fejlesztése érdekében. Próbáld ki az itt tárgyalt megoldás megvalósítását, és fedezd fel a további funkciókat.
 ## GYIK szekció
-1. **Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells segítségével?**
-   - Optimalizálja a memóriahasználatot az objektumok gyors eltávolításával és hatékony adatstruktúrák használatával.
-2. **Használhatom az Aspose.Cells for .NET-et felhőalapú környezetekben?**
-   - Igen, úgy tervezték, hogy zökkenőmentesen működjön különböző platformokon.
-3. **Milyen korlátai vannak az ingyenes próbalicencnek?**
-   - Az ingyenes próbaverziókhoz értékelési vízjelek vagy használati korlátozások tartozhatnak.
-4. **Hogyan kezeljem a hibákat az adatexportálás során?**
-   - Hibakezelési mechanizmusok megvalósítása és felülvizsgálata `ExportTableOptions` konfigurációk.
-5. **Az Aspose.Cells kompatibilis az Excel összes verziójával?**
-   - Számos Excel formátumot támogat, de mindig ellenőrizze a legújabb kompatibilitási frissítéseket.
+
+**Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells segítségével?**  
+Optimalizálja a memóriahasználatot az objektumok gyors eltávolításával és hatékony adatstruktúrák használatával.
+
+**Használhatom az Aspose.Cells for .NET-et felhőalapú környezetekben?**  
+Igen, úgy tervezték, hogy zökkenőmentesen működjön különböző platformokon.
+
+**Milyen korlátai vannak az ingyenes próbalicencnek?**  
+Az ingyenes próbaverziókhoz értékelési vízjelek vagy használati korlátozások tartozhatnak.
+
+**Hogyan kezeljem a hibákat az adatexportálás során?**  
+Hibakezelési mechanizmusok megvalósítása és felülvizsgálata `ExportTableOptions` konfigurációk.
+
+**Az Aspose.Cells kompatibilis az Excel összes verziójával?**  
+Számos Excel formátumot támogat, de mindig ellenőrizze a legújabb kompatibilitási frissítéseket.
+
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/net/)
 - [Letöltés](https://releases.aspose.com/cells/net/)

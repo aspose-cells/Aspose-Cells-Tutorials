@@ -111,16 +111,21 @@ In questo tutorial, hai imparato come utilizzare Aspose.Cells per .NET per elimi
 - Per funzionalità avanzate, prova ad integrare Aspose.Cells con altre applicazioni .NET.
 
 ## Sezione FAQ
-1. **Come faccio a installare Aspose.Cells sul mio sistema?**
-   - Utilizzare NuGet Package Manager con il comando `dotnet add package Aspose.Cells`.
-2. **Posso usare Aspose.Cells senza licenza?**
-   - Sì, ma con funzionalità limitate disponibili nella modalità di prova.
-3. **Qual è il modo migliore per gestire file Excel di grandi dimensioni?**
-   - Utilizzare operazioni batch e ottimizzare l'uso della memoria eliminando correttamente gli oggetti.
-4. **Come posso eliminare le righe in base a condizioni specifiche?**
-   - Implementare la logica prima di chiamare `DeleteRows` per selezionare le righe che soddisfano i tuoi criteri.
-5. **Aspose.Cells è compatibile con tutte le versioni di .NET?**
-   - Sì, supporta un'ampia gamma di framework .NET, tra cui Core e Framework.
+
+**Come faccio a installare Aspose.Cells sul mio sistema?**  
+Utilizzare NuGet Package Manager con il comando `dotnet add package Aspose.Cells`.
+
+**Posso usare Aspose.Cells senza licenza?**  
+Sì, ma con funzionalità limitate disponibili nella modalità di prova.
+
+**Qual è il modo migliore per gestire file Excel di grandi dimensioni?**  
+Utilizzare operazioni batch e ottimizzare l'uso della memoria eliminando correttamente gli oggetti.
+
+**Come posso eliminare le righe in base a condizioni specifiche?**  
+Implementare la logica prima di chiamare `DeleteRows` per selezionare le righe che soddisfano i tuoi criteri.
+
+**Aspose.Cells è compatibile con tutte le versioni di .NET?**  
+Sì, supporta un'ampia gamma di framework .NET, tra cui Core e Framework.
 
 ## Risorse
 Per ulteriori letture e approfondimenti:

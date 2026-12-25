@@ -123,16 +123,21 @@ W tym samouczku nauczysz się, jak wyodrębnić i wyświetlić podtytuły wykres
 Aby jeszcze lepiej poznać możliwości pakietu Aspose.Cells, warto zapoznać się z bardziej zaawansowanymi funkcjami, takimi jak formatowanie komórek i manipulowanie danymi.
 
 ## Sekcja FAQ
-1. **Co zrobić, jeśli mój wykres ma wiele podtytułów?**
-   - Dostęp do każdego napisu można uzyskać za pomocą odpowiednich indeksów za pośrednictwem `chart.getSubTitle().get(index).getText()`.
-2. **Jak obsługiwać pliki ODS z różnymi kodowaniami?**
-   - Aspose.Cells bezproblemowo obsługuje różne kodowania plików. Aby uzyskać optymalne wyniki, należy upewnić się, że ustawienia środowiska odpowiadają kodowaniu pliku.
-3. **Czy można to zintegrować z aplikacją internetową?**
-   - Tak, zintegruj je, konfigurując usługę zaplecza, która przetwarza pliki ODS za pomocą Aspose.Cells i zwraca wymagane dane do Twojego front-endu.
-4. **Jakie są alternatywy dla Aspose.Cells do obsługi plików ODS w Javie?**
-   - Apache POI to kolejna biblioteka obsługująca formaty ODS, która jednak może nie oferować tak rozbudowanych funkcji, jak Aspose.Cells.
-5. **Jak rozwiązywać typowe błędy w Aspose.Cells?**
-   - Sprawdź [Forum Aspose](https://forum.aspose.com/c/cells/9) w celu znalezienia rozwiązań i sprawdzenia, czy zależności są poprawnie skonfigurowane.
+
+**Co zrobić, jeśli mój wykres ma wiele podtytułów?**  
+Dostęp do każdego napisu można uzyskać za pomocą odpowiednich indeksów za pośrednictwem `chart.getSubTitle().get(index).getText()`.
+
+**Jak obsługiwać pliki ODS z różnymi kodowaniami?**  
+Aspose.Cells bezproblemowo obsługuje różne kodowania plików. Aby uzyskać optymalne wyniki, należy upewnić się, że ustawienia środowiska odpowiadają kodowaniu pliku.
+
+**Czy można to zintegrować z aplikacją internetową?**  
+Tak, zintegruj je, konfigurując usługę zaplecza, która przetwarza pliki ODS za pomocą Aspose.Cells i zwraca wymagane dane do Twojego front-endu.
+
+**Jakie są alternatywy dla Aspose.Cells do obsługi plików ODS w Javie?**  
+Apache POI to kolejna biblioteka obsługująca formaty ODS, która jednak może nie oferować tak rozbudowanych funkcji, jak Aspose.Cells.
+
+**Jak rozwiązywać typowe błędy w Aspose.Cells?**  
+Sprawdź [Forum Aspose](https://forum.aspose.com/c/cells/9) w celu znalezienia rozwiązań i sprawdzenia, czy zależności są poprawnie skonfigurowane.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/cells/java/)

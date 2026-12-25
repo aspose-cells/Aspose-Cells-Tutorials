@@ -158,16 +158,21 @@ Hướng dẫn này hướng dẫn bạn cách đọc và mở tệp Excel, cũn
 Khám phá các tính năng nâng cao như thao tác dữ liệu, định dạng ô hoặc tích hợp cơ sở dữ liệu. Kiểm tra tài liệu toàn diện để khám phá các chức năng bổ sung có thể hợp lý hóa hơn nữa các dự án của bạn.
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả?**
-   - Sử dụng các kỹ thuật phát trực tuyến và tối ưu hóa việc sử dụng bộ nhớ thông qua việc xử lý đối tượng hợp lý.
-2. **Tôi có thể sử dụng Aspose.Cells cho cả ứng dụng .NET Framework và Core không?**
-   - Có, nó hỗ trợ nhiều phiên bản .NET, bao gồm các ứng dụng Core và Framework.
-3. **Sự khác biệt giữa giấy phép tạm thời và giấy phép mua đầy đủ là gì?**
-   - Giấy phép tạm thời cung cấp quyền đánh giá tính năng không giới hạn trong thời gian có hạn, trong khi mua giấy phép sẽ cấp quyền truy cập vĩnh viễn với sự hỗ trợ chính thức.
-4. **Có cách nào để định dạng ô khi thêm trang tính mới không?**
-   - Aspose.Cells cung cấp các tùy chọn kiểu dáng toàn diện được nêu chi tiết trong tài liệu.
-5. **Làm thế nào để đảm bảo ứng dụng của tôi xử lý quyền tệp một cách chính xác?**
-   - Triển khai xử lý ngoại lệ xung quanh các hoạt động của tệp và xác minh quyền thư mục trong quá trình thiết lập.
+
+**Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả?**  
+Sử dụng các kỹ thuật phát trực tuyến và tối ưu hóa việc sử dụng bộ nhớ thông qua việc xử lý đối tượng hợp lý.
+
+**Tôi có thể sử dụng Aspose.Cells cho cả ứng dụng .NET Framework và Core không?**  
+Có, nó hỗ trợ nhiều phiên bản .NET, bao gồm các ứng dụng Core và Framework.
+
+**Sự khác biệt giữa giấy phép tạm thời và giấy phép mua đầy đủ là gì?**  
+Giấy phép tạm thời cung cấp quyền đánh giá tính năng không giới hạn trong thời gian có hạn, trong khi mua giấy phép sẽ cấp quyền truy cập vĩnh viễn với sự hỗ trợ chính thức.
+
+**Có cách nào để định dạng ô khi thêm trang tính mới không?**  
+Aspose.Cells cung cấp các tùy chọn kiểu dáng toàn diện được nêu chi tiết trong tài liệu.
+
+**Làm thế nào để đảm bảo ứng dụng của tôi xử lý quyền tệp một cách chính xác?**  
+Triển khai xử lý ngoại lệ xung quanh các hoạt động của tệp và xác minh quyền thư mục trong quá trình thiết lập.
 
 ## Tài nguyên
 Để khám phá và hỗ trợ thêm:

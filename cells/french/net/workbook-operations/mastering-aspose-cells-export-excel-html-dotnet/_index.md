@@ -187,16 +187,20 @@ Pour les prochaines étapes, explorez d'autres fonctionnalités comme les export
 
 ## Section FAQ
 
-1. **Quelle est la configuration système requise pour utiliser Aspose.Cells ?**
-   - .NET Framework 4.0+ ou .NET Core/5+/6+.
-2. **Puis-je exporter des graphiques à partir de feuilles Excel vers HTML avec Aspose.Cells ?**
-   - Oui, les graphiques sont pris en charge dans les exportations HTML.
-3. **Comment résoudre les problèmes de licence avec Aspose.Cells ?**
-   - Assurez-vous que le chemin est correct et accessible ; vérifiez les fautes de frappe ou les erreurs d’autorisation.
-4. **Que dois-je faire si mon exportation échoue en raison des limites de taille de fichier ?**
-   - Pensez à diviser les fichiers volumineux en segments plus petits avant de les exporter.
-5. **Comment puis-je conserver les styles lors de l'exportation HTML ?**
-   - Utiliser `HtmlSaveOptions` pour personnaliser les paramètres de préservation du style.
+**Quelle est la configuration système requise pour utiliser Aspose.Cells ?**  
+.NET Framework 4.0+ ou .NET Core/5+/6+.
+
+**Puis-je exporter des graphiques à partir de feuilles Excel vers HTML avec Aspose.Cells ?**  
+Oui, les graphiques sont pris en charge dans les exportations HTML.
+
+**Comment résoudre les problèmes de licence avec Aspose.Cells ?**  
+Assurez-vous que le chemin est correct et accessible ; vérifiez les fautes de frappe ou les erreurs d’autorisation.
+
+**Que dois-je faire si mon exportation échoue en raison des limites de taille de fichier ?**  
+Pensez à diviser les fichiers volumineux en segments plus petits avant de les exporter.
+
+**Comment puis-je conserver les styles lors de l'exportation HTML ?**  
+Utiliser `HtmlSaveOptions` pour personnaliser les paramètres de préservation du style.
 
 ## Ressources
 - [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/)

@@ -146,20 +146,20 @@ workbook.save("YOUR_OUTPUT_DIRECTORY/SetColumnViewWidthInPixels_Out.xlsx");
 
 ## 常見問題部分
 
-1. **有什麼區別 `setColumnWidth` 和 `setViewColumnWidthPixel` 在 Aspose.Cells 中？**
-   - `setColumnWidth` 根據字元調整寬度，同時 `setViewColumnWidthPixel` 將其設定為特定的像素值。
+**有什麼區別 `setColumnWidth` 和 `setViewColumnWidthPixel` 在 Aspose.Cells 中？**  
+`setColumnWidth` 根據字元調整寬度，同時 `setViewColumnWidthPixel` 將其設定為特定的像素值。
 
-2. **我可以一次設定多列的列寬嗎？**
-   - 是的，遍歷所需的列並應用 `setViewColumnWidthPixel` 單獨執行或使用批次操作（如果在較新版本中可用）。
+**我可以一次設定多列的列寬嗎？**  
+是的，遍歷所需的列並應用 `setViewColumnWidthPixel` 單獨執行或使用批次操作（如果在較新版本中可用）。
 
-3. **使用 Aspose.Cells 儲存檔案時如何處理異常？**
-   - 將保存作業包裝在 try-catch 區塊中以有效管理 IOException。
+**使用 Aspose.Cells 儲存檔案時如何處理異常？**  
+將保存作業包裝在 try-catch 區塊中以有效管理 IOException。
 
-4. **我可以使用像素設定的最大列寬是多少？**
-   - 沒有明確的限制，但保持可讀性並避免因寬度過大而出現效能問題。
+**我可以使用像素設定的最大列寬是多少？**  
+沒有明確的限制，但保持可讀性並避免因寬度過大而出現效能問題。
 
-5. **我可以在 Web 應用程式中使用 Aspose.Cells for Java 嗎？**
-   - 是的，將 Aspose.Cells 整合到您的伺服器端邏輯中，以在 Web 應用程式上下文中處理 Excel 檔案。
+**我可以在 Web 應用程式中使用 Aspose.Cells for Java 嗎？**  
+是的，將 Aspose.Cells 整合到您的伺服器端邏輯中，以在 Web 應用程式上下文中處理 Excel 檔案。
 
 ## 資源
 - [Aspose.Cells文檔](https://reference.aspose.com/cells/java/)

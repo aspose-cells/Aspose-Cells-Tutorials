@@ -162,20 +162,20 @@ Overweeg om andere functies van Aspose.Cells te verkennen om uw Excel-automatise
 
 ## FAQ-sectie
 
-1. **Wat is een niet-gesequentieerd bereik?**
-   - Een niet-gesequentieerd bereik verwijst naar meerdere, afzonderlijke celgroepen in een Excel-werkblad die logisch gegroepeerd zijn, maar niet aangrenzend.
-   
-2. **Hoe ga ik om met fouten in Aspose.Cells?**
-   - Controleer tijdens de uitvoering op uitzonderingen en zorg dat uw verwijzingen correct zijn.
+**Wat is een niet-gesequentieerd bereik?**  
+Een niet-gesequentieerd bereik verwijst naar meerdere, afzonderlijke celgroepen in een Excel-werkblad die logisch gegroepeerd zijn, maar niet aangrenzend.
 
-3. **Kan ik niet-gesequentieerde bereiken in formules gebruiken?**
-   - Ja, ze kunnen in Excel-formules worden gebruikt voor dynamische berekeningen.
+**Hoe ga ik om met fouten in Aspose.Cells?**  
+Controleer tijdens de uitvoering op uitzonderingen en zorg dat uw verwijzingen correct zijn.
 
-4. **Wat zijn de beperkingen van de gratis proefperiode?**
-   - Bij de gratis proefperiode kunnen er beperkingen gelden voor functies of de grootte van uitvoerbestanden.
+**Kan ik niet-gesequentieerde bereiken in formules gebruiken?**  
+Ja, ze kunnen in Excel-formules worden gebruikt voor dynamische berekeningen.
 
-5. **Hoe verleng ik de tijdelijke licentieperiode?**
-   - Bezoek de licentiepagina van Aspose om, indien nodig, een aanvraag in te dienen voor een verlengde evaluatieperiode.
+**Wat zijn de beperkingen van de gratis proefperiode?**  
+Bij de gratis proefperiode kunnen er beperkingen gelden voor functies of de grootte van uitvoerbestanden.
+
+**Hoe verleng ik de tijdelijke licentieperiode?**  
+Bezoek de licentiepagina van Aspose om, indien nodig, een aanvraag in te dienen voor een verlengde evaluatieperiode.
 
 ## Bronnen
 

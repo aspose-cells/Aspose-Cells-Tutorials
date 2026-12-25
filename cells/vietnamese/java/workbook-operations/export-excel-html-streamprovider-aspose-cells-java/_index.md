@@ -175,16 +175,20 @@ Trong hướng dẫn này, chúng tôi đã đề cập đến cách triển kha
 
 ## Phần Câu hỏi thường gặp
 
-1. **IStreamProvider được sử dụng để làm gì?**
-   - Nó được sử dụng để xử lý luồng tùy chỉnh trong quá trình xuất tệp, cung cấp khả năng kiểm soát cách thức và vị trí ghi dữ liệu.
-2. **Làm thế nào để cài đặt Aspose.Cells vào dự án Maven?**
-   - Thêm đoạn mã phụ thuộc được cung cấp ở trên vào `pom.xml`.
-3. **Tôi có thể xuất tệp Excel sang định dạng khác ngoài HTML không?**
-   - Có, Aspose.Cells hỗ trợ nhiều định dạng tệp như PDF, CSV, v.v.
-4. **Lợi ích của việc sử dụng Aspose.Cells cho Java là gì?**
-   - Nó cung cấp chức năng mở rộng, hiệu suất cao và dễ sử dụng để xử lý các tệp Excel trong các ứng dụng Java.
-5. **Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả?**
-   - Tối ưu hóa việc triển khai nhà cung cấp luồng để quản lý việc sử dụng bộ nhớ hiệu quả và cân nhắc xử lý dữ liệu theo từng phần nếu cần.
+**IStreamProvider được sử dụng để làm gì?**  
+Nó được sử dụng để xử lý luồng tùy chỉnh trong quá trình xuất tệp, cung cấp khả năng kiểm soát cách thức và vị trí ghi dữ liệu.
+
+**Làm thế nào để cài đặt Aspose.Cells vào dự án Maven?**  
+Thêm đoạn mã phụ thuộc được cung cấp ở trên vào `pom.xml`.
+
+**Tôi có thể xuất tệp Excel sang định dạng khác ngoài HTML không?**  
+Có, Aspose.Cells hỗ trợ nhiều định dạng tệp như PDF, CSV, v.v.
+
+**Lợi ích của việc sử dụng Aspose.Cells cho Java là gì?**  
+Nó cung cấp chức năng mở rộng, hiệu suất cao và dễ sử dụng để xử lý các tệp Excel trong các ứng dụng Java.
+
+**Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả?**  
+Tối ưu hóa việc triển khai nhà cung cấp luồng để quản lý việc sử dụng bộ nhớ hiệu quả và cân nhắc xử lý dữ liệu theo từng phần nếu cần.
 
 ## Tài nguyên
 

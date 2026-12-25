@@ -163,16 +163,20 @@ In dieser Anleitung erfahren Sie, wie Sie Excel-Diagramme mit Aspose.Cells für 
 
 ## FAQ-Bereich
 
-1. **Wie gehe ich am besten mit großen Excel-Dateien um?**
-   - Verwenden Sie effiziente Speicherverwaltungsverfahren, z. B. das ordnungsgemäße Entsorgen von Objekten und die Optimierung der Datenverarbeitungslogik.
-2. **Kann ich mehrere Diagramme gleichzeitig konvertieren?**
-   - Ja, iterieren Sie über alle Diagramme in einem Arbeitsblatt mithilfe von Schleifen und wenden Sie die `ToPdf` Methode individuell.
-3. **Wie gehe ich mit Ausnahmen während der Konvertierung um?**
-   - Implementieren Sie Try-Catch-Blöcke, um potenzielle Fehler wie Dateizugriffsprobleme oder Formatkonflikte zu bewältigen.
-4. **Ist Aspose.Cells mit anderen Programmiersprachen außer C# kompatibel?**
-   - Ja, es unterstützt mehrere Sprachen über seine .NET- und Java-Bibliotheken.
-5. **Was passiert, wenn es zu Leistungsengpässen kommt?**
-   - Erstellen Sie ein Profil Ihrer Anwendung, um langsame Abschnitte zu identifizieren und diese durch Aktualisieren der Bibliothek oder Anpassen der Ressourcennutzung zu optimieren.
+**Wie gehe ich am besten mit großen Excel-Dateien um?**  
+Verwenden Sie effiziente Speicherverwaltungsverfahren, z. B. das ordnungsgemäße Entsorgen von Objekten und die Optimierung der Datenverarbeitungslogik.
+
+**Kann ich mehrere Diagramme gleichzeitig konvertieren?**  
+Ja, iterieren Sie über alle Diagramme in einem Arbeitsblatt mithilfe von Schleifen und wenden Sie die `ToPdf` Methode individuell.
+
+**Wie gehe ich mit Ausnahmen während der Konvertierung um?**  
+Implementieren Sie Try-Catch-Blöcke, um potenzielle Fehler wie Dateizugriffsprobleme oder Formatkonflikte zu bewältigen.
+
+**Ist Aspose.Cells mit anderen Programmiersprachen außer C# kompatibel?**  
+Ja, es unterstützt mehrere Sprachen über seine .NET- und Java-Bibliotheken.
+
+**Was passiert, wenn es zu Leistungsengpässen kommt?**  
+Erstellen Sie ein Profil Ihrer Anwendung, um langsame Abschnitte zu identifizieren und diese durch Aktualisieren der Bibliothek oder Anpassen der Ressourcennutzung zu optimieren.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/cells/net/)

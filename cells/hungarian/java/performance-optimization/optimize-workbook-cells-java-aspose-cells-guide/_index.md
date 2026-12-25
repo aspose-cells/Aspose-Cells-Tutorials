@@ -172,20 +172,20 @@ A további felfedezéshez érdemes lehet az Aspose.Cells-t más rendszerekkel in
 
 ## GYIK szekció
 
-1. **Hogyan kezelhetek nagy munkafüzeteket az Aspose.Cells segítségével?**
-   - Használjon streamelési API-kat az adatok darabokban történő feldolgozásához, csökkentve a memóriahasználatot.
+**Hogyan kezelhetek nagy munkafüzeteket az Aspose.Cells segítségével?**  
+Használjon streamelési API-kat az adatok darabokban történő feldolgozásához, csökkentve a memóriahasználatot.
 
-2. **Formázhatom a cellákat a teljesítmény befolyásolása nélkül?**
-   - Igen, a kötegelt frissítések minimalizálhatják a teljesítményre gyakorolt hatást több cella formázása esetén.
+**Formázhatom a cellákat a teljesítmény befolyásolása nélkül?**  
+Igen, a kötegelt frissítések minimalizálhatják a teljesítményre gyakorolt hatást több cella formázása esetén.
 
-3. **Mit tegyek, ha a munkafüzetem nem menti el megfelelően?**
-   - Győződjön meg arról, hogy rendelkezik írási jogosultságokkal a célkönyvtárhoz, és ellenőrizze, hogy nem történt-e kivétel mentés közben.
+**Mit tegyek, ha a munkafüzetem nem menti el megfelelően?**  
+Győződjön meg arról, hogy rendelkezik írási jogosultságokkal a célkönyvtárhoz, és ellenőrizze, hogy nem történt-e kivétel mentés közben.
 
-4. **Lehetséges az Aspose.Cells teljes licenc nélkül használni?**
-   - Igen, a könyvtár ideiglenes vagy próbalicenccel használható tesztelési célokra.
+**Lehetséges az Aspose.Cells teljes licenc nélkül használni?**  
+Igen, a könyvtár ideiglenes vagy próbalicenccel használható tesztelési célokra.
 
-5. **Hogyan integrálhatom az Aspose.Cells-t Java keretrendszerekkel, például a Spring Boot-tal?**
-   - Használj függőségkezelő eszközöket, mint például a Maven vagy a Gradle, hogy az Aspose.Cells-t beépítsd a projektedbe, és hatékonyan kezeld a függőségeket.
+**Hogyan integrálhatom az Aspose.Cells-t Java keretrendszerekkel, például a Spring Boot-tal?**  
+Használj függőségkezelő eszközöket, mint például a Maven vagy a Gradle, hogy az Aspose.Cells-t beépítsd a projektedbe, és hatékonyan kezeld a függőségeket.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

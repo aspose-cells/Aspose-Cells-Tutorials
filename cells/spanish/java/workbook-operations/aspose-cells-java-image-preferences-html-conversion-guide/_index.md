@@ -134,17 +134,22 @@ Siguiendo esta guía, ha aprendido a configurar las preferencias de imagen al co
 Para explorar más a fondo, considere profundizar en otras opciones de conversión proporcionadas por Aspose.Cells o explorar sus capacidades con archivos PDF y hojas de cálculo.
 
 ## Sección de preguntas frecuentes
-1. **¿Cuáles son los problemas comunes al convertir Excel a HTML?**
-   - Asegúrese de que todas las rutas de archivos sean correctas.
-   - Verifique que la codificación Base64 esté habilitada para las imágenes.
-2. **¿Puedo utilizar este método para conjuntos de datos grandes?**
-   - Sí, pero considere optimizar el uso de la memoria y los tiempos de procesamiento.
-3. **¿Cómo puedo integrar gráficos como imágenes en la salida HTML?**
-   - Usar `setExportImagesAsBase64(true)` para garantizar que los gráficos estén insertados correctamente.
-4. **¿Qué pasa si mi HTML convertido no se muestra correctamente en los navegadores?**
-   - Compruebe que la configuración de HtmlSaveOptions se ajuste a los requisitos de su navegador.
-5. **¿Hay alguna forma de personalizar la apariencia de las imágenes en el HTML de salida?**
-   - Personalice utilizando CSS dentro del archivo HTML generado para realizar ajustes de estilo y diseño.
+
+**¿Cuáles son los problemas comunes al convertir Excel a HTML?**  
+Asegúrese de que todas las rutas de archivos sean correctas.
+- Verifique que la codificación Base64 esté habilitada para las imágenes.
+
+**¿Puedo utilizar este método para conjuntos de datos grandes?**  
+Sí, pero considere optimizar el uso de la memoria y los tiempos de procesamiento.
+
+**¿Cómo puedo integrar gráficos como imágenes en la salida HTML?**  
+Usar `setExportImagesAsBase64(true)` para garantizar que los gráficos estén insertados correctamente.
+
+**¿Qué pasa si mi HTML convertido no se muestra correctamente en los navegadores?**  
+Compruebe que la configuración de HtmlSaveOptions se ajuste a los requisitos de su navegador.
+
+**¿Hay alguna forma de personalizar la apariencia de las imágenes en el HTML de salida?**  
+Personalice utilizando CSS dentro del archivo HTML generado para realizar ajustes de estilo y diseño.
 
 ## Recursos
 - **Documentación**: [Referencia de Java de Aspose.Cells](https://reference.aspose.com/cells/java/)

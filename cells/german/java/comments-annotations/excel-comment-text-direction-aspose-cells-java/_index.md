@@ -126,16 +126,21 @@ Beachten Sie bei der Arbeit mit Aspose.Cells und Java diese Tipps:
 In dieser Anleitung haben Sie gelernt, wie Sie die Textrichtung in Excel-Kommentaren mit Aspose.Cells für Java ändern. Diese Funktion verbessert die Dokumentübersicht deutlich, insbesondere in mehrsprachigen Umgebungen. Entdecken Sie weitere Funktionen von Aspose.Cells oder integrieren Sie Ihre Lösung in größere Systeme!
 
 ## FAQ-Bereich
-1. **Was ist Aspose.Cells für Java?**
-   - Eine Bibliothek, die Funktionen zum Arbeiten mit Excel-Dateien in Java-Anwendungen bietet.
-2. **Kann ich die Textrichtung in vorhandenen Kommentaren ändern?**
-   - Ja, Sie können die Eigenschaften vorhandener Kommentare wie oben gezeigt ändern.
-3. **Wie gehe ich effizient mit großen Excel-Dateien um?**
-   - Verwenden Sie die Streaming-Funktionen von Aspose.Cells und laden Sie nur die erforderlichen Teile der Datei, um Speicher zu sparen.
-4. **Was ist, wenn meine Textausrichtung nicht wie erwartet funktioniert?**
-   - Überprüfen Sie Ihre Ausrichtungseinstellungen noch einmal, stellen Sie sicher, dass Sie die richtigen Enumerationen verwenden, und überprüfen Sie, ob auf das Kommentarobjekt richtig verwiesen wird.
-5. **Gibt es eine Möglichkeit, diesen Vorgang für mehrere Dateien zu automatisieren?**
-   - Ja, indem Sie in Java über eine Sammlung von Dateien iterieren, wenden Sie diese Änderungen programmgesteuert auf alle Dokumente an.
+
+**Was ist Aspose.Cells für Java?**  
+Eine Bibliothek, die Funktionen zum Arbeiten mit Excel-Dateien in Java-Anwendungen bietet.
+
+**Kann ich die Textrichtung in vorhandenen Kommentaren ändern?**  
+Ja, Sie können die Eigenschaften vorhandener Kommentare wie oben gezeigt ändern.
+
+**Wie gehe ich effizient mit großen Excel-Dateien um?**  
+Verwenden Sie die Streaming-Funktionen von Aspose.Cells und laden Sie nur die erforderlichen Teile der Datei, um Speicher zu sparen.
+
+**Was ist, wenn meine Textausrichtung nicht wie erwartet funktioniert?**  
+Überprüfen Sie Ihre Ausrichtungseinstellungen noch einmal, stellen Sie sicher, dass Sie die richtigen Enumerationen verwenden, und überprüfen Sie, ob auf das Kommentarobjekt richtig verwiesen wird.
+
+**Gibt es eine Möglichkeit, diesen Vorgang für mehrere Dateien zu automatisieren?**  
+Ja, indem Sie in Java über eine Sammlung von Dateien iterieren, wenden Sie diese Änderungen programmgesteuert auf alle Dokumente an.
 
 ## Ressourcen
 Ausführlichere Informationen finden Sie in der offiziellen Aspose-Dokumentation. Dort können Sie auch zusätzliche Funktionen entdecken:

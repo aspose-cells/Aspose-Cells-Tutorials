@@ -137,20 +137,20 @@ Redo att omsätta denna kunskap i praktiken? Implementera dessa tekniker i dina 
 
 ## FAQ-sektion
 
-1. **Vilka är förutsättningarna för att använda Aspose.Cells?**
-   - Du behöver ha .NET installerat och grundläggande C#-kunskaper.
+**Vilka är förutsättningarna för att använda Aspose.Cells?**  
+Du behöver ha .NET installerat och grundläggande C#-kunskaper.
 
-2. **Hur får jag en gratis provlicens för Aspose.Cells?**
-   - Besök [Asposes kostnadsfria provperiodsida](https://releases.aspose.com/cells/net/).
+**Hur får jag en gratis provlicens för Aspose.Cells?**  
+Besök [Asposes kostnadsfria provperiodsida](https://releases.aspose.com/cells/net/).
 
-3. **Kan jag ange anpassade pappersstorlekar med Aspose.Cells?**
-   - Ja, genom att ange anpassade dimensioner i `PageSetup` egenskaper.
+**Kan jag ange anpassade pappersstorlekar med Aspose.Cells?**  
+Ja, genom att ange anpassade dimensioner i `PageSetup` egenskaper.
 
-4. **Vilka är några vanliga problem när man ställer in siddimensioner?**
-   - Se till att din arbetsbok inte är låst eller skadad och att du har en giltig licens.
+**Vilka är några vanliga problem när man ställer in siddimensioner?**  
+Se till att din arbetsbok inte är låst eller skadad och att du har en giltig licens.
 
-5. **Hur hanterar Aspose.Cells stora Excel-filer?**
-   - Den hanterar minnet effektivt, vilket möjliggör smidig bearbetning av stora dokument.
+**Hur hanterar Aspose.Cells stora Excel-filer?**  
+Den hanterar minnet effektivt, vilket möjliggör smidig bearbetning av stora dokument.
 
 ## Resurser
 - [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/)

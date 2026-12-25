@@ -154,20 +154,20 @@ Nästa steg inkluderar att utforska fler funktioner i Aspose.Cells, till exempel
 
 ## FAQ-sektion
 
-1. **Hur hanterar jag stora Excel-filer med Aspose.Cells?**
-   - Använd effektiva minneshanteringstekniker och bearbeta data i bitar om möjligt.
+**Hur hanterar jag stora Excel-filer med Aspose.Cells?**  
+Använd effektiva minneshanteringstekniker och bearbeta data i bitar om möjligt.
 
-2. **Kan jag ändra diagramegenskaper med Aspose.Cells?**
-   - Ja, Aspose.Cells erbjuder omfattande funktioner för diagrambehandling.
+**Kan jag ändra diagramegenskaper med Aspose.Cells?**  
+Ja, Aspose.Cells erbjuder omfattande funktioner för diagrambehandling.
 
-3. **Krävs en Microsoft Office-installation för att använda Aspose.Cells?**
-   - Nej, Aspose.Cells fungerar oberoende av Microsoft Office.
+**Krävs en Microsoft Office-installation för att använda Aspose.Cells?**  
+Nej, Aspose.Cells fungerar oberoende av Microsoft Office.
 
-4. **Vilka licensalternativ finns det för Aspose.Cells?**
-   - Du kan välja mellan en gratis provperiod, en tillfällig licens eller köpa en fullständig licens.
+**Vilka licensalternativ finns det för Aspose.Cells?**  
+Du kan välja mellan en gratis provperiod, en tillfällig licens eller köpa en fullständig licens.
 
-5. **Hur felsöker jag problem med att läsa in arbetsböcker?**
-   - Se till att filsökvägarna är korrekta och kontrollera om det finns några undantag som genereras under laddningsprocessen.
+**Hur felsöker jag problem med att läsa in arbetsböcker?**  
+Se till att filsökvägarna är korrekta och kontrollera om det finns några undantag som genereras under laddningsprocessen.
 
 ## Resurser
 

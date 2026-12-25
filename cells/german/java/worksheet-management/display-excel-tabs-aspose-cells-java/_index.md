@@ -118,16 +118,21 @@ Sie haben gelernt, wie Sie die Sichtbarkeit von Excel-Registerkarten mit Aspose.
 **Nächste Schritte**: Integrieren Sie die Registerkartenanzeigefunktion in eine größere Anwendung oder automatisieren Sie Ihren Berichterstellungsprozess mit dieser neuen Funktion!
 
 ## FAQ-Bereich
-1. **Wie verstecke ich Registerkarten, anstatt sie anzuzeigen?**
-   - Satz `showTabs` Zu `false`: `workbook.getSettings().setShowTabs(false);`
-2. **Welche Dateiformate unterstützt Aspose.Cells?**
-   - Es unterstützt verschiedene Formate wie XLS, XLSX, CSV und mehr.
-3. **Kann ich Aspose.Cells mit anderen Java-Bibliotheken verwenden?**
-   - Ja, es lässt sich gut in Bibliotheken für Aufgaben wie Datenbankkonnektivität oder Webdiensterstellung integrieren.
-4. **Was passiert, wenn meine Anwendung einen `FileNotFoundException` beim Laden einer Excel-Datei?**
-   - Stellen Sie sicher, dass der Dateipfad korrekt ist und dass die Datei am angegebenen Speicherort vorhanden ist.
-5. **Wie kann ich die Leistung bei der Verarbeitung großer Dateien optimieren?**
-   - Erwägen Sie die Verwendung der Streaming-API von Aspose.Cells, um Daten in Blöcken zu verarbeiten, anstatt ganze Arbeitsmappen in den Speicher zu laden.
+
+**Wie verstecke ich Registerkarten, anstatt sie anzuzeigen?**  
+Satz `showTabs` Zu `false`: `workbook.getSettings().setShowTabs(false);`
+
+**Welche Dateiformate unterstützt Aspose.Cells?**  
+Es unterstützt verschiedene Formate wie XLS, XLSX, CSV und mehr.
+
+**Kann ich Aspose.Cells mit anderen Java-Bibliotheken verwenden?**  
+Ja, es lässt sich gut in Bibliotheken für Aufgaben wie Datenbankkonnektivität oder Webdiensterstellung integrieren.
+
+**Was passiert, wenn meine Anwendung einen `FileNotFoundException` beim Laden einer Excel-Datei?**  
+Stellen Sie sicher, dass der Dateipfad korrekt ist und dass die Datei am angegebenen Speicherort vorhanden ist.
+
+**Wie kann ich die Leistung bei der Verarbeitung großer Dateien optimieren?**  
+Erwägen Sie die Verwendung der Streaming-API von Aspose.Cells, um Daten in Blöcken zu verarbeiten, anstatt ganze Arbeitsmappen in den Speicher zu laden.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/cells/java/)

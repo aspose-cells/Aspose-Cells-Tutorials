@@ -158,20 +158,20 @@ W tym samouczku omówiono podstawowe techniki tworzenia i zarządzania skoroszyt
 
 ## Sekcja FAQ
 
-1. **Jaki jest najlepszy sposób obsługi dużych plików Excela?**
-   - Pracując z dużymi zbiorami danych, stosuj metody oszczędzające pamięć, takie jak strumieniowe przesyłanie danych.
-   
-2. **Czy mogę używać Aspose.Cells w środowisku chmurowym?**
-   - Tak, Aspose oferuje interfejsy API w chmurze, które można zintegrować z aplikacjami.
+**Jaki jest najlepszy sposób obsługi dużych plików Excela?**  
+Pracując z dużymi zbiorami danych, stosuj metody oszczędzające pamięć, takie jak strumieniowe przesyłanie danych.
 
-3. **Jak rozwiązywać problemy występujące podczas zapisywania skoroszytu?**
-   - Sprawdź, czy ścieżki do plików są poprawne i czy uprawnienia do zapisu plików są odpowiednio ustawione.
+**Czy mogę używać Aspose.Cells w środowisku chmurowym?**  
+Tak, Aspose oferuje interfejsy API w chmurze, które można zintegrować z aplikacjami.
 
-4. **Co zrobić, jeśli hiperłącze nie działa po zapisaniu?**
-   - Sprawdź ponownie ścieżkę docelową w `Hyperlinks.Add` i upewnij się, że jest on prawidłowy po zapisaniu.
-   
-5. **Czy Aspose.Cells nadaje się do zastosowań korporacyjnych?**
-   - Zdecydowanie tak, rozbudowany zestaw funkcji sprawia, że idealnie nadaje się do obsługi złożonych zadań w programie Excel na dużą skalę.
+**Jak rozwiązywać problemy występujące podczas zapisywania skoroszytu?**  
+Sprawdź, czy ścieżki do plików są poprawne i czy uprawnienia do zapisu plików są odpowiednio ustawione.
+
+**Co zrobić, jeśli hiperłącze nie działa po zapisaniu?**  
+Sprawdź ponownie ścieżkę docelową w `Hyperlinks.Add` i upewnij się, że jest on prawidłowy po zapisaniu.
+
+**Czy Aspose.Cells nadaje się do zastosowań korporacyjnych?**  
+Zdecydowanie tak, rozbudowany zestaw funkcji sprawia, że idealnie nadaje się do obsługi złożonych zadań w programie Excel na dużą skalę.
 
 ## Zasoby
 

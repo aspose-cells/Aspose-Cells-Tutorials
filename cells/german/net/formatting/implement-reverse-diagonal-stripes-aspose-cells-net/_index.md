@@ -138,16 +138,20 @@ In dieser Anleitung haben Sie gelernt, wie Sie mit Aspose.Cells umgekehrte diago
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Cells für .NET?**
-   - Es handelt sich um eine leistungsstarke API zur Tabellenkalkulationsbearbeitung, mit der Entwickler Excel-Dateien erstellen, ändern, konvertieren und rendern können, ohne dass Microsoft Office installiert sein muss.
-2. **Kann ich Aspose.Cells in kommerziellen Projekten verwenden?**
-   - Ja, Sie können es nach Erhalt der entsprechenden Lizenz kommerziell nutzen.
-3. **Wie wende ich mehrere Bedingungen in einem Bereich an?**
-   - Mehrere hinzufügen `FormatCondition` Objekte zum gleichen `FormatConditionCollection`.
-4. **Gibt es eine Begrenzung für die Anzahl bedingter Formate, die ich hinzufügen kann?**
-   - Das Limit wird in erster Linie durch die Speicher- und Leistungskapazität Ihres Systems begrenzt.
-5. **Wo finde ich weitere Beispiele für Aspose.Cells-Funktionen?**
-   - Kasse [Asposes Dokumentation](https://reference.aspose.com/cells/net/) für umfassende Anleitungen und Beispiele.
+**Was ist Aspose.Cells für .NET?**  
+Es handelt sich um eine leistungsstarke API zur Tabellenkalkulationsbearbeitung, mit der Entwickler Excel-Dateien erstellen, ändern, konvertieren und rendern können, ohne dass Microsoft Office installiert sein muss.
+
+**Kann ich Aspose.Cells in kommerziellen Projekten verwenden?**  
+Ja, Sie können es nach Erhalt der entsprechenden Lizenz kommerziell nutzen.
+
+**Wie wende ich mehrere Bedingungen in einem Bereich an?**  
+Mehrere hinzufügen `FormatCondition` Objekte zum gleichen `FormatConditionCollection`.
+
+**Gibt es eine Begrenzung für die Anzahl bedingter Formate, die ich hinzufügen kann?**  
+Das Limit wird in erster Linie durch die Speicher- und Leistungskapazität Ihres Systems begrenzt.
+
+**Wo finde ich weitere Beispiele für Aspose.Cells-Funktionen?**  
+Kasse [Asposes Dokumentation](https://reference.aspose.com/cells/net/) für umfassende Anleitungen und Beispiele.
 
 ## Ressourcen
 

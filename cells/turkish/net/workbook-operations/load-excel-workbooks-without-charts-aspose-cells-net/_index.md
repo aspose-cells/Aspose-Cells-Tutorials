@@ -133,20 +133,20 @@ Denemeye hazır mısınız? Bu çözümü uygulayın ve veri işleme süreçleri
 
 ## SSS Bölümü
 
-1. **LoadDataFilterOptions nedir?**
-   - Çalışma kitabının hangi bölümlerinin (çalışma sayfaları veya grafikler gibi) yükleneceğini belirtmenize olanak tanıyan bir numaralandırmadır.
-   
-2. **Aspose.Cells kullanarak bir veritabanından çalışma kitapları yükleyebilir miyim?**
-   - Evet, verileri belleğe aldıktan sonra Aspose.Cells'i kullanarak benzer şekilde işlem yapabilirsiniz.
+**LoadDataFilterOptions nedir?**  
+Çalışma kitabının hangi bölümlerinin (çalışma sayfaları veya grafikler gibi) yükleneceğini belirtmenize olanak tanıyan bir numaralandırmadır.
 
-3. **Aspose.Cells ile büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**
-   - Faydalanmak `LoadFilter` Gereksiz öğeleri hariç tutma seçeneklerini değerlendirin ve mümkünse büyük dosyaları daha küçük dosyalara bölmeyi düşünün.
+**Aspose.Cells kullanarak bir veritabanından çalışma kitapları yükleyebilir miyim?**  
+Evet, verileri belleğe aldıktan sonra Aspose.Cells'i kullanarak benzer şekilde işlem yapabilirsiniz.
 
-4. **Aspose.Cells kullanarak bir çalışma kitabını hangi formatlarda kaydedebilirim?**
-   - Çalışma kitaplarınızı PDF'in yanı sıra Excel, CSV, HTML ve daha fazlası gibi çeşitli formatlarda kaydedebilirsiniz.
+**Aspose.Cells ile büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**  
+Faydalanmak `LoadFilter` Gereksiz öğeleri hariç tutma seçeneklerini değerlendirin ve mümkünse büyük dosyaları daha küçük dosyalara bölmeyi düşünün.
 
-5. **Aspose.Cells ile grafik manipülasyonu desteği var mı?**
-   - Bu eğitim grafikleri hariç tutmaya odaklanırken, Aspose.Cells gerektiğinde grafik verilerini düzenlemek için kapsamlı özellikler sunar.
+**Aspose.Cells kullanarak bir çalışma kitabını hangi formatlarda kaydedebilirim?**  
+Çalışma kitaplarınızı PDF'in yanı sıra Excel, CSV, HTML ve daha fazlası gibi çeşitli formatlarda kaydedebilirsiniz.
+
+**Aspose.Cells ile grafik manipülasyonu desteği var mı?**  
+Bu eğitim grafikleri hariç tutmaya odaklanırken, Aspose.Cells gerektiğinde grafik verilerini düzenlemek için kapsamlı özellikler sunar.
 
 ## Kaynaklar
 

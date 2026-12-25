@@ -126,16 +126,21 @@ Bu kılavuzu takip ederek, Aspose.Cells for .NET kullanarak bir Excel çalışma
 Daha derinlere dalmaya hazır mısınız? Bu teknikleri projelerinize uygulayın ve Excel dosya işlemenizi nasıl dönüştürebileceklerini görün!
 
 ## SSS Bölümü
-1. **Projeme Aspose.Cells'i nasıl yüklerim?**
-   - Aspose.Cells'i çözümünüze entegre etmek için yukarıda gösterildiği gibi NuGet Paket Yöneticisi'ni veya .NET CLI'yi kullanın.
-2. **Aspose.Cells'i ücretsiz kullanabilir miyim?**
-   - Evet, sınırlı işlevselliğe sahip ücretsiz bir deneme mevcuttur. Geliştirme sırasında tam erişim için geçici bir lisans talep etmeyi düşünün.
-3. **Yazdırma alanlarını ayarlarken karşılaşılan yaygın sorunlar nelerdir?**
-   - Çalışma sayfası dizinini ve hücre aralığını belirtilen şekilde sağlayın `PrintArea` Hatalardan kaçınmak için doğrudur.
-4. **Aspose.Cells ile bellek yönetimini nasıl hallederim?**
-   - Özellikle büyük ölçekli uygulamalarda bellek sızıntılarını önlemek için Çalışma Kitabı nesnelerini kullandıktan sonra uygun şekilde atın.
-5. **Aspose.Cells başka hangi özellikleri sunuyor?**
-   - Yazdırma alanlarını ayarlamanın ötesinde, veri içe/dışa aktarma, grafik oluşturma ve gelişmiş Excel formül desteği içerir.
+
+**Projeme Aspose.Cells'i nasıl yüklerim?**  
+Aspose.Cells'i çözümünüze entegre etmek için yukarıda gösterildiği gibi NuGet Paket Yöneticisi'ni veya .NET CLI'yi kullanın.
+
+**Aspose.Cells'i ücretsiz kullanabilir miyim?**  
+Evet, sınırlı işlevselliğe sahip ücretsiz bir deneme mevcuttur. Geliştirme sırasında tam erişim için geçici bir lisans talep etmeyi düşünün.
+
+**Yazdırma alanlarını ayarlarken karşılaşılan yaygın sorunlar nelerdir?**  
+Çalışma sayfası dizinini ve hücre aralığını belirtilen şekilde sağlayın `PrintArea` Hatalardan kaçınmak için doğrudur.
+
+**Aspose.Cells ile bellek yönetimini nasıl hallederim?**  
+Özellikle büyük ölçekli uygulamalarda bellek sızıntılarını önlemek için Çalışma Kitabı nesnelerini kullandıktan sonra uygun şekilde atın.
+
+**Aspose.Cells başka hangi özellikleri sunuyor?**  
+Yazdırma alanlarını ayarlamanın ötesinde, veri içe/dışa aktarma, grafik oluşturma ve gelişmiş Excel formül desteği içerir.
 
 ## Kaynaklar
 - **Belgeler:** [Aspose.Cells .NET Başvurusu](https://reference.aspose.com/cells/net/)

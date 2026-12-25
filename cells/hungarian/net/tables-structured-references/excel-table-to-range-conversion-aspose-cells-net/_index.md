@@ -160,20 +160,20 @@ Fedezd fel az Aspose.Cells további funkcióit a dokumentáció elolvasásával,
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells .NET-hez?**
-   - Egy nagy teljesítményű függvénytár, amelyet Excel fájlok .NET alkalmazásokban történő kezeléséhez terveztek.
+**Mi az Aspose.Cells .NET-hez?**  
+Egy nagy teljesítményű függvénytár, amelyet Excel fájlok .NET alkalmazásokban történő kezeléséhez terveztek.
 
-2. **Hogyan telepíthetem az Aspose.Cells-t a projektembe?**
-   - Használja a .NET CLI-t vagy a csomagkezelőt a korábban bemutatott módon.
+**Hogyan telepíthetem az Aspose.Cells-t a projektembe?**  
+Használja a .NET CLI-t vagy a csomagkezelőt a korábban bemutatott módon.
 
-3. **Átalakíthatom egy Excel-táblázat egy részét tartomnyá?**
-   - Igen, a használatával `TableToRangeOptions` egyéni konfigurációk megadásához.
+**Átalakíthatom egy Excel-táblázat egy részét tartomnyá?**  
+Igen, a használatával `TableToRangeOptions` egyéni konfigurációk megadásához.
 
-4. **Mit tegyek, ha a könyvtárak elérési útjai helytelenek?**
-   - Futtatás előtt ellenőrizd és javítsd ki a kódodban található elérési utakat.
+**Mit tegyek, ha a könyvtárak elérési útjai helytelenek?**  
+Futtatás előtt ellenőrizd és javítsd ki a kódodban található elérési utakat.
 
-5. **Vannak-e korlátozások a táblázatok tartományokká konvertálásakor?**
-   - Győződjön meg róla, hogy megérti a táblázatok szerkezetét, mivel azok a konvertálás után megváltozhatnak.
+**Vannak-e korlátozások a táblázatok tartományokká konvertálásakor?**  
+Győződjön meg róla, hogy megérti a táblázatok szerkezetét, mivel azok a konvertálás után megváltozhatnak.
 
 ## Erőforrás
 

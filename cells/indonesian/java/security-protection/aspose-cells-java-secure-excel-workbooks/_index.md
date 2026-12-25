@@ -140,13 +140,18 @@ Saat menggunakan Aspose.Cells untuk Java:
 Dalam tutorial ini, Anda telah mempelajari cara mengamankan buku kerja Excel Anda menggunakan Aspose.Cells untuk Java. Dengan menerapkan perlindungan kata sandi dan enkripsi, Anda dapat melindungi informasi sensitif secara efektif. Untuk eksplorasi lebih lanjut, pertimbangkan untuk bereksperimen dengan fitur Aspose.Cells lainnya atau mengintegrasikannya ke dalam aplikasi yang lebih besar. Selamat membuat kode!
 
 ## GYIK szekció
-1. **Apa tujuan menetapkan kata sandi pada buku kerja Excel?**
-   - Menetapkan kata sandi membatasi akses ke buku kerja, memastikan bahwa hanya pengguna yang berwenang yang dapat membuka dan melihat isinya.
-2. **Bagaimana enkripsi meningkatkan keamanan buku kerja?**
-   - Enkripsi mengubah data ke dalam format yang tidak dapat dibaca tanpa kunci dekripsi, melindunginya dari akses tidak sah bahkan jika file dicegat atau dicuri.
-3. **Dapatkah saya menggunakan Aspose.Cells untuk Java dalam proyek komersial?**
-   - Ya, Aspose.Cells dapat digunakan secara komersial dengan lisensi yang sesuai yang dibeli dari [Aspose](https://purchase.aspose.com/buy).
-4. **Apa yang harus saya lakukan jika buku kerja saya tidak tersimpan setelah enkripsi?**
-   - Pastikan semua jalur ditentukan dengan benar dan Anda memiliki izin menulis untuk direktori keluaran Anda.
-5. **Apakah Aspose.Cells kompatibel dengan berbagai versi file Excel?**
-   - Ya, Aspose.Cells mendukung berbagai format file Excel, termasuk versi lama seperti `.xls` dan yang lebih baru seperti `.xlsx`.
+
+**Apa tujuan menetapkan kata sandi pada buku kerja Excel?**  
+Menetapkan kata sandi membatasi akses ke buku kerja, memastikan bahwa hanya pengguna yang berwenang yang dapat membuka dan melihat isinya.
+
+**Bagaimana enkripsi meningkatkan keamanan buku kerja?**  
+Enkripsi mengubah data ke dalam format yang tidak dapat dibaca tanpa kunci dekripsi, melindunginya dari akses tidak sah bahkan jika file dicegat atau dicuri.
+
+**Dapatkah saya menggunakan Aspose.Cells untuk Java dalam proyek komersial?**  
+Ya, Aspose.Cells dapat digunakan secara komersial dengan lisensi yang sesuai yang dibeli dari [Aspose](https://purchase.aspose.com/buy).
+
+**Apa yang harus saya lakukan jika buku kerja saya tidak tersimpan setelah enkripsi?**  
+Pastikan semua jalur ditentukan dengan benar dan Anda memiliki izin menulis untuk direktori keluaran Anda.
+
+**Apakah Aspose.Cells kompatibel dengan berbagai versi file Excel?**  
+Ya, Aspose.Cells mendukung berbagai format file Excel, termasuk versi lama seperti `.xls` dan yang lebih baru seperti `.xlsx`.

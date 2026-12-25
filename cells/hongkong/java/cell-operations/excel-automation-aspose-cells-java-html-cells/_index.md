@@ -168,22 +168,20 @@ workbook.save(outDir + "/DisplayBullets_out.xlsx");
 
 ## 常見問答
 
-1. **如何使用 Aspose.Cells for Java 處理大型資料集？**  
-   - 使用批次處理與記憶體最佳化技術，有效管理大型工作簿。
+**如何使用 Aspose.Cells for Java 處理大型資料集？**  
+使用批次處理與記憶體最佳化技術，有效管理大型工作簿。
 
-2. **我可以在 HTML 儲存格中自訂字型樣式，超出此處示範的範圍嗎？**  
-   - 可以，`setHtmlString` 支援廣泛的 CSS 樣式選項，以進行豐富文字格式化。
+**我可以在 HTML 儲存格中自訂字型樣式，超出此處示範的範圍嗎？**  
+可以，`setHtmlString` 支援廣泛的 CSS 樣式選項，以進行豐富文字格式化。
 
-3. **如果工作簿因權限問題無法儲存該怎麼辦？**  
-   - 確認應用程式對指定的輸出目錄具有寫入權限。
+**如果工作簿因權限問題無法儲存該怎麼辦？**  
+確認應用程式對指定的輸出目錄具有寫入權限。
 
-4. **如何使用 Aspose.Cells 在不同格式之間轉換 Excel 檔案？**  
-   - 使用 `save` 方法搭配目標副檔名（例如 `.csv`、`.pdf`）或特定格式的儲存選項。
+**如何使用 Aspose.Cells 在不同格式之間轉換 Excel 檔案？**  
+使用 `save` 方法搭配目標副檔名（例如 `.csv`、`.pdf`）或特定格式的儲存選項。
 
-5. **除了 Java，Aspose.Cells 是否支援其他腳本語言？**  
-   - 有，Aspose.Cells 亦提供 .NET、Python 等平台的版本。
-
-## 常見問題
+**除了 Java，Aspose.Cells 是否支援其他腳本語言？**  
+有，Aspose.Cells 亦提供 .NET、Python 等平台的版本。
 
 **問：如何在 Excel 儲存格中 **embed html in excel** 而不使用 Wingdings 產生項目符號？**  
 答：你可以在 HTML 字串中使用標準的 Unicode 項目符號 (•)，或在目標 Excel 版本支援時使用 CSS `list-style-type`。

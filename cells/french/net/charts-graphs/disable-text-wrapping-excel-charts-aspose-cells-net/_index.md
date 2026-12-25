@@ -116,16 +116,21 @@ Vous savez maintenant comment désactiver le retour à la ligne du texte pour le
 Explorez davantage avec [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/) et expérimentez d'autres fonctionnalités. Essayez d'implémenter cette solution dans vos projets dès aujourd'hui !
 
 ## Section FAQ
-1. **Quels sont les avantages de l’utilisation d’Aspose.Cells pour .NET ?**
-   - Il permet des manipulations de fichiers Excel transparentes sans avoir besoin d'installer Microsoft Office.
-2. **Comment mettre à jour vers une version plus récente d'Aspose.Cells ?**
-   - Utilisez NuGet ou téléchargez-le depuis le site officiel.
-3. **Puis-je utiliser Aspose.Cells dans mes projets commerciaux ?**
-   - Oui, avec une licence appropriée ; voir [Achat Aspose](https://purchase.aspose.com/buy) pour plus de détails.
-4. **Que faire si l'habillage du texte est toujours visible après le réglage ? `IsTextWrapped` à faux ?**
-   - Assurez-vous que les séries de graphiques sont mises à jour et enregistrées correctement. Revérifiez également la logique de votre code.
-5. **Où puis-je trouver plus d'exemples de fonctionnalités d'Aspose.Cells ?**
-   - Explorer [Documentation officielle d'Aspose](https://reference.aspose.com/cells/net/) pour divers cas d'utilisation et exemples de code.
+
+**Quels sont les avantages de l’utilisation d’Aspose.Cells pour .NET ?**  
+Il permet des manipulations de fichiers Excel transparentes sans avoir besoin d'installer Microsoft Office.
+
+**Comment mettre à jour vers une version plus récente d'Aspose.Cells ?**  
+Utilisez NuGet ou téléchargez-le depuis le site officiel.
+
+**Puis-je utiliser Aspose.Cells dans mes projets commerciaux ?**  
+Oui, avec une licence appropriée ; voir [Achat Aspose](https://purchase.aspose.com/buy) pour plus de détails.
+
+**Que faire si l'habillage du texte est toujours visible après le réglage ? `IsTextWrapped` à faux ?**  
+Assurez-vous que les séries de graphiques sont mises à jour et enregistrées correctement. Revérifiez également la logique de votre code.
+
+**Où puis-je trouver plus d'exemples de fonctionnalités d'Aspose.Cells ?**  
+Explorer [Documentation officielle d'Aspose](https://reference.aspose.com/cells/net/) pour divers cas d'utilisation et exemples de code.
 
 ## Ressources
 - **Documentation:** [Documentation Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

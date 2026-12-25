@@ -169,20 +169,20 @@ Sẵn sàng đưa tính năng tự động hóa Excel của bạn lên một t�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Cells dành cho .NET là gì?**
-   - Một thư viện mạnh mẽ để quản lý và tự động hóa các tệp Excel trong các ứng dụng .NET.
+**Aspose.Cells dành cho .NET là gì?**  
+Một thư viện mạnh mẽ để quản lý và tự động hóa các tệp Excel trong các ứng dụng .NET.
 
-2. **Làm thế nào để áp dụng các hàm hợp nhất khác nhau trong PivotTable?**
-   - Truy cập vào `DataFields` bộ sưu tập PivotTable của bạn và thiết lập chức năng mong muốn, chẳng hạn như `ConsolidationFunction.Average`.
+**Làm thế nào để áp dụng các hàm hợp nhất khác nhau trong PivotTable?**  
+Truy cập vào `DataFields` bộ sưu tập PivotTable của bạn và thiết lập chức năng mong muốn, chẳng hạn như `ConsolidationFunction.Average`.
 
-3. **Tôi có thể sử dụng Aspose.Cells cho .NET với các ngôn ngữ lập trình khác không?**
-   - Có, trong khi hướng dẫn này tập trung vào C#, Aspose.Cells cũng có sẵn cho Java, Python và nhiều ngôn ngữ khác.
+**Tôi có thể sử dụng Aspose.Cells cho .NET với các ngôn ngữ lập trình khác không?**  
+Có, trong khi hướng dẫn này tập trung vào C#, Aspose.Cells cũng có sẵn cho Java, Python và nhiều ngôn ngữ khác.
 
-4. **Một số vấn đề thường gặp khi tạo bảng tính là gì?**
-   - Đảm bảo đường dẫn tệp chính xác và xử lý các trường hợp ngoại lệ liên quan đến quyền truy cập tệp.
+**Một số vấn đề thường gặp khi tạo bảng tính là gì?**  
+Đảm bảo đường dẫn tệp chính xác và xử lý các trường hợp ngoại lệ liên quan đến quyền truy cập tệp.
 
-5. **Làm thế nào để tối ưu hóa hiệu suất của Aspose.Cells trong các ứng dụng của tôi?**
-   - Quản lý bộ nhớ hiệu quả bằng cách sắp xếp các đối tượng hợp lý và xử lý dữ liệu theo từng đợt có thể quản lý được.
+**Làm thế nào để tối ưu hóa hiệu suất của Aspose.Cells trong các ứng dụng của tôi?**  
+Quản lý bộ nhớ hiệu quả bằng cách sắp xếp các đối tượng hợp lý và xử lý dữ liệu theo từng đợt có thể quản lý được.
 
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

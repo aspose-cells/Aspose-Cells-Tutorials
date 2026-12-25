@@ -153,16 +153,20 @@ Du har lärt dig hur du automatiserar datainmatning i Excel med hjälp av Aspose
 
 ## FAQ-sektion
 
-1. **Hur installerar jag Aspose.Cells för .NET?**
-   - Använd NuGet eller .NET CLI som visats tidigare för att lägga till det i ditt projekt.
-2. **Kan jag använda det här biblioteket med andra programmeringsspråk?**
-   - Ja, Aspose erbjuder liknande bibliotek för Java, C++ och mer.
-3. **Vilka filformat stöder Aspose.Cells?**
-   - Den stöder flera format inklusive XLSX, CSV och PDF.
-4. **Finns det en gräns för hur mycket data jag kan importera?**
-   - Även om det inte finns någon strikt gräns, var uppmärksam på minnesanvändningen för stora datamängder.
-5. **Kan jag exportera data tillbaka från Excel?**
-   - Ja, Aspose.Cells tillåter även läsning från Excel-filer.
+**Hur installerar jag Aspose.Cells för .NET?**  
+Använd NuGet eller .NET CLI som visats tidigare för att lägga till det i ditt projekt.
+
+**Kan jag använda det här biblioteket med andra programmeringsspråk?**  
+Ja, Aspose erbjuder liknande bibliotek för Java, C++ och mer.
+
+**Vilka filformat stöder Aspose.Cells?**  
+Den stöder flera format inklusive XLSX, CSV och PDF.
+
+**Finns det en gräns för hur mycket data jag kan importera?**  
+Även om det inte finns någon strikt gräns, var uppmärksam på minnesanvändningen för stora datamängder.
+
+**Kan jag exportera data tillbaka från Excel?**  
+Ja, Aspose.Cells tillåter även läsning från Excel-filer.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/cells/net/)

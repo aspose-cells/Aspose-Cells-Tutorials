@@ -167,20 +167,20 @@ Explora más funcionalidades de Aspose.Cells o integra esta solución en proyect
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Cells para .NET?**
-   - Una biblioteca para administrar archivos Excel en aplicaciones .NET.
+**¿Qué es Aspose.Cells para .NET?**  
+Una biblioteca para administrar archivos Excel en aplicaciones .NET.
 
-2. **¿Cómo agrego hipervínculos a celdas usando Aspose.Cells?**
-   - Utilice el `Hyperlinks.Add` Método que especifica la ubicación de la celda y la URL.
+**¿Cómo agrego hipervínculos a celdas usando Aspose.Cells?**  
+Utilice el `Hyperlinks.Add` Método que especifica la ubicación de la celda y la URL.
 
-3. **¿Puedo cambiar los colores de los hipervínculos con Aspose.Cells?**
-   - Sí, modificando el color de fuente del texto vinculado en una celda.
+**¿Puedo cambiar los colores de los hipervínculos con Aspose.Cells?**  
+Sí, modificando el color de fuente del texto vinculado en una celda.
 
-4. **¿Cuáles son algunos problemas comunes al guardar libros de trabajo?**
-   - Asegúrese de que las rutas sean correctas y que los permisos estén configurados para escribir archivos.
+**¿Cuáles son algunos problemas comunes al guardar libros de trabajo?**  
+Asegúrese de que las rutas sean correctas y que los permisos estén configurados para escribir archivos.
 
-5. **¿Dónde puedo encontrar más recursos sobre Aspose.Cells?**
-   - Visita [Documentación de Aspose](https://reference.aspose.com/cells/net/).
+**¿Dónde puedo encontrar más recursos sobre Aspose.Cells?**  
+Visita [Documentación de Aspose](https://reference.aspose.com/cells/net/).
 
 ## Recursos
 

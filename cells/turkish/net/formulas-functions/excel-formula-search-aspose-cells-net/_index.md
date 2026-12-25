@@ -120,20 +120,20 @@ Sonraki adımlar arasında daha karmaşık arama sorgularıyla denemeler yapmak 
 
 ## SSS Bölümü
 
-1. **Aspose.Cells for .NET'i nasıl kurarım?**
-   - Projenize Aspose.Cells eklemek için verilen CLI veya Paket Yöneticisi komutlarını kullanın.
-   
-2. **Nedir? `LookInType` için kullanıldı `FindOptions`?**
-   - Aramanın formüller içinde olduğu gibi nereye odaklanacağını belirtir.
+**Aspose.Cells for .NET'i nasıl kurarım?**  
+Projenize Aspose.Cells eklemek için verilen CLI veya Paket Yöneticisi komutlarını kullanın.
 
-3. **Bir formülün birden fazla örneğini bulabilir miyim?**
-   - Evet, sonuçları yineleyerek `Find` yöntem ve parametrelerin ayarlanması.
-   
-4. **Aspose.Cells ile büyük Excel dosyalarını verimli bir şekilde yönetmek mümkün müdür?**
-   - Evet, toplu işlem yapma ve bellek kullanımını optimize etme gibi performans ipuçlarını kullanarak.
+**Nedir? `LookInType` için kullanıldı `FindOptions`?**  
+Aramanın formüller içinde olduğu gibi nereye odaklanacağını belirtir.
 
-5. **Formül ararken karşılaşılan yaygın sorunlar nelerdir?**
-   - Uygun yapılandırmayı sağlayın `FindOptions` ve formülün tam sözdizimini doğrulayın.
+**Bir formülün birden fazla örneğini bulabilir miyim?**  
+Evet, sonuçları yineleyerek `Find` yöntem ve parametrelerin ayarlanması.
+
+**Aspose.Cells ile büyük Excel dosyalarını verimli bir şekilde yönetmek mümkün müdür?**  
+Evet, toplu işlem yapma ve bellek kullanımını optimize etme gibi performans ipuçlarını kullanarak.
+
+**Formül ararken karşılaşılan yaygın sorunlar nelerdir?**  
+Uygun yapılandırmayı sağlayın `FindOptions` ve formülün tam sözdizimini doğrulayın.
 
 ## Kaynaklar
 

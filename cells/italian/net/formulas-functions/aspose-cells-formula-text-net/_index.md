@@ -152,16 +152,20 @@ Pronti a provarlo? Implementare la funzione FORMULA TEXT nei vostri progetti è 
 
 ## Sezione FAQ
 
-1. **Quali sono alcuni utilizzi comuni per l'estrazione del testo delle formule?**
-   - Audit, documentazione e debug dei file Excel.
-2. **Come posso gestire in modo efficiente file Excel di grandi dimensioni con Aspose.Cells?**
-   - Per risparmiare memoria, utilizzare flussi anziché operazioni sui file.
-3. **Posso integrare Aspose.Cells con altri linguaggi di programmazione?**
-   - Sì, Aspose fornisce librerie per Java, C++ e altro ancora.
-4. **Cosa devo fare se la mia formula non calcola correttamente?**
-   - Assicurarsi che la sintassi sia corretta e che i riferimenti siano accurati.
-5. **Dove posso trovare supporto se riscontro dei problemi?**
-   - Per maggiori informazioni, visita il forum di Aspose o consulta la documentazione ufficiale.
+**Quali sono alcuni utilizzi comuni per l'estrazione del testo delle formule?**  
+Audit, documentazione e debug dei file Excel.
+
+**Come posso gestire in modo efficiente file Excel di grandi dimensioni con Aspose.Cells?**  
+Per risparmiare memoria, utilizzare flussi anziché operazioni sui file.
+
+**Posso integrare Aspose.Cells con altri linguaggi di programmazione?**  
+Sì, Aspose fornisce librerie per Java, C++ e altro ancora.
+
+**Cosa devo fare se la mia formula non calcola correttamente?**  
+Assicurarsi che la sintassi sia corretta e che i riferimenti siano accurati.
+
+**Dove posso trovare supporto se riscontro dei problemi?**  
+Per maggiori informazioni, visita il forum di Aspose o consulta la documentazione ufficiale.
 
 ## Risorse
 - [Documentazione](https://reference.aspose.com/cells/net/)

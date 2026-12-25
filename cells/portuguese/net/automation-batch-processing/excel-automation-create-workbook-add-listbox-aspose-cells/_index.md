@@ -176,20 +176,20 @@ Pronto para se aprofundar? Experimente implementar esses conceitos no seu próxi
 
 ## Seção de perguntas frequentes
 
-1. **Para que é usado o Aspose.Cells for .NET?**
-   - Ele automatiza tarefas do Excel, permitindo a criação e manipulação de planilhas programaticamente.
+**Para que é usado o Aspose.Cells for .NET?**  
+Ele automatiza tarefas do Excel, permitindo a criação e manipulação de planilhas programaticamente.
 
-2. **Como instalo o Aspose.Cells no meu projeto?**
-   - Use os comandos NuGet ou .NET CLI para adicionar o pacote ao seu projeto.
+**Como instalo o Aspose.Cells no meu projeto?**  
+Use os comandos NuGet ou .NET CLI para adicionar o pacote ao seu projeto.
 
-3. **Posso usar o Aspose.Cells sem uma licença?**
-   - Sim, você pode começar com uma avaliação gratuita, mas os recursos completos exigem uma licença temporária ou adquirida.
+**Posso usar o Aspose.Cells sem uma licença?**  
+Sim, você pode começar com uma avaliação gratuita, mas os recursos completos exigem uma licença temporária ou adquirida.
 
-4. **Quais são os benefícios de usar ListBoxes no Excel?**
-   - Eles permitem que os usuários selecionem em uma lista predefinida, melhorando a interatividade e a experiência do usuário.
+**Quais são os benefícios de usar ListBoxes no Excel?**  
+Eles permitem que os usuários selecionem em uma lista predefinida, melhorando a interatividade e a experiência do usuário.
 
-5. **Como faço para salvar minha pasta de trabalho após modificações?**
-   - Use o `Workbook.save()` método com o caminho do arquivo desejado para armazenar alterações.
+**Como faço para salvar minha pasta de trabalho após modificações?**  
+Use o `Workbook.save()` método com o caminho do arquivo desejado para armazenar alterações.
 
 ## Recursos
 - [Documentação do Aspose.Cells](https://reference.aspose.com/cells/net/)

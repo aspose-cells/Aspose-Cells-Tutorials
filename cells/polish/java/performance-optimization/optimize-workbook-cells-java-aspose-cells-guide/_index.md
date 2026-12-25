@@ -172,20 +172,20 @@ Aby kontynuować eksplorację, rozważ integrację Aspose.Cells z innymi systema
 
 ## Sekcja FAQ
 
-1. **Jak obsługiwać duże skoroszyty za pomocą Aspose.Cells?**
-   - Korzystaj z interfejsów API przesyłania strumieniowego, aby przetwarzać dane w blokach, redukując wykorzystanie pamięci.
+**Jak obsługiwać duże skoroszyty za pomocą Aspose.Cells?**  
+Korzystaj z interfejsów API przesyłania strumieniowego, aby przetwarzać dane w blokach, redukując wykorzystanie pamięci.
 
-2. **Czy mogę formatować komórki bez wpływu na wydajność?**
-   - Tak, aktualizacje wsadowe mogą zminimalizować wpływ na wydajność podczas stylizowania wielu komórek.
+**Czy mogę formatować komórki bez wpływu na wydajność?**  
+Tak, aktualizacje wsadowe mogą zminimalizować wpływ na wydajność podczas stylizowania wielu komórek.
 
-3. **Co mam zrobić, jeśli skoroszyt nie zapisuje się prawidłowo?**
-   - Upewnij się, że masz uprawnienia do zapisu w katalogu docelowym i sprawdź, czy podczas zapisywania nie wystąpiły żadne wyjątki.
+**Co mam zrobić, jeśli skoroszyt nie zapisuje się prawidłowo?**  
+Upewnij się, że masz uprawnienia do zapisu w katalogu docelowym i sprawdź, czy podczas zapisywania nie wystąpiły żadne wyjątki.
 
-4. **Czy można używać Aspose.Cells bez pełnej licencji?**
-   - Tak, biblioteki można używać na podstawie licencji tymczasowej lub próbnej w celach testowych.
+**Czy można używać Aspose.Cells bez pełnej licencji?**  
+Tak, biblioteki można używać na podstawie licencji tymczasowej lub próbnej w celach testowych.
 
-5. **Jak zintegrować Aspose.Cells z frameworkami Java, takimi jak Spring Boot?**
-   - Użyj narzędzi do zarządzania zależnościami, takich jak Maven lub Gradle, aby uwzględnić Aspose.Cells w swoim projekcie i skutecznie zarządzać zależnościami.
+**Jak zintegrować Aspose.Cells z frameworkami Java, takimi jak Spring Boot?**  
+Użyj narzędzi do zarządzania zależnościami, takich jak Maven lub Gradle, aby uwzględnić Aspose.Cells w swoim projekcie i skutecznie zarządzać zależnościami.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/java/)

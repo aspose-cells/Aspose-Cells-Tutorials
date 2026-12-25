@@ -141,16 +141,21 @@ Vous maîtrisez désormais l'ajout et la gestion des propriétés ContentType av
 Prêt à améliorer vos solutions Excel ? Implémentez cette solution dans votre prochain projet et constatez la différence !
 
 ## Section FAQ
-1. **Qu'est-ce qu'une propriété ContentType dans Aspose.Cells pour .NET ?**
-   - Il s'agit d'une propriété personnalisée que vous pouvez ajouter à un classeur Excel pour la gestion des métadonnées ou des informations supplémentaires.
-2. **Puis-je utiliser les propriétés ContentType avec d’autres langages de programmation pris en charge par Aspose.Cells ?**
-   - Oui, des fonctionnalités similaires sont disponibles dans différents langages de programmation comme Java et C++.
-3. **Comment gérer les erreurs lors de l’ajout de propriétés ContentType ?**
-   - Enveloppez votre code dans des blocs try-catch pour gérer les exceptions avec élégance.
-4. **Quel est le nombre maximal de propriétés ContentType autorisées par classeur ?**
-   - Il n'y a pas de limite spécifique, mais assurez-vous qu'ils sont utilisés judicieusement pour des raisons de performances.
-5. **Puis-je supprimer les propriétés ContentType d’un classeur existant ?**
-   - Oui, vous pouvez utiliser les méthodes fournies par Aspose.Cells pour supprimer ou modifier ces propriétés.
+
+**Qu'est-ce qu'une propriété ContentType dans Aspose.Cells pour .NET ?**  
+Il s'agit d'une propriété personnalisée que vous pouvez ajouter à un classeur Excel pour la gestion des métadonnées ou des informations supplémentaires.
+
+**Puis-je utiliser les propriétés ContentType avec d’autres langages de programmation pris en charge par Aspose.Cells ?**  
+Oui, des fonctionnalités similaires sont disponibles dans différents langages de programmation comme Java et C++.
+
+**Comment gérer les erreurs lors de l’ajout de propriétés ContentType ?**  
+Enveloppez votre code dans des blocs try-catch pour gérer les exceptions avec élégance.
+
+**Quel est le nombre maximal de propriétés ContentType autorisées par classeur ?**  
+Il n'y a pas de limite spécifique, mais assurez-vous qu'ils sont utilisés judicieusement pour des raisons de performances.
+
+**Puis-je supprimer les propriétés ContentType d’un classeur existant ?**  
+Oui, vous pouvez utiliser les méthodes fournies par Aspose.Cells pour supprimer ou modifier ces propriétés.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/cells/net/)

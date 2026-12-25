@@ -137,20 +137,20 @@ workbook.Save(outputDir + "/SetPrintTitle_out.xls");
 
 ## 常見問題部分
 
-1. **我可以為多個工作表設定列印標題嗎？**
-   - 是的，遍歷每個工作表並應用 `PrintTitleColumns` 和 `PrintTitleRows` 單獨設定。
+**我可以為多個工作表設定列印標題嗎？**  
+是的，遍歷每個工作表並應用 `PrintTitleColumns` 和 `PrintTitleRows` 單獨設定。
 
-2. **如果我的工作簿有多張工作紙怎麼辦？**
-   - 透過程式碼中的索引或名稱存取每個工作表，以根據需要配置列印標題。
+**如果我的工作簿有多張工作紙怎麼辦？**  
+透過程式碼中的索引或名稱存取每個工作表，以根據需要配置列印標題。
 
-3. **如何處理 Aspose.Cells 操作中的異常？**
-   - 在關鍵操作周圍使用 try-catch 區塊來有效地管理和記錄錯誤。
+**如何處理 Aspose.Cells 操作中的異常？**  
+在關鍵操作周圍使用 try-catch 區塊來有效地管理和記錄錯誤。
 
-4. **Aspose.Cells 是否與所有 .NET 版本相容？**
-   - 它支援一系列.NET Framework 和 Core 版本；檢查 [文件](https://reference.aspose.com/cells/net/) 了解詳情。
+**Aspose.Cells 是否與所有 .NET 版本相容？**  
+它支援一系列.NET Framework 和 Core 版本；檢查 [文件](https://reference.aspose.com/cells/net/) 了解詳情。
 
-5. **我可以使用 Aspose.Cells 直接從我的應用程式列印嗎？**
-   - 雖然 Aspose.Cells 主要處理 Excel 檔案操作，但它可以與其他程式庫一起使用來處理直接列印任務。
+**我可以使用 Aspose.Cells 直接從我的應用程式列印嗎？**  
+雖然 Aspose.Cells 主要處理 Excel 檔案操作，但它可以與其他程式庫一起使用來處理直接列印任務。
 
 ## 資源
 - **文件:** [Aspose.Cells .NET參考](https://reference.aspose.com/cells/net/)

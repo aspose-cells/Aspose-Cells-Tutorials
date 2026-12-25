@@ -144,16 +144,21 @@ Congratulazioni! Hai imparato come impostare commenti sugli oggetti elenco di Ex
 **Prossimi passi:** Prova a implementare queste funzionalità nei tuoi progetti per semplificare i processi di gestione dei dati.
 
 ## Sezione FAQ
-1. **Come posso richiedere una licenza per Aspose.Cells?**
-   - Scarica il file di licenza e utilizzalo `License` classe come mostrato in precedenza.
-2. **Posso impostare commenti su più oggetti elenco contemporaneamente?**
-   - Sì, puoi scorrere tutti gli oggetti dell'elenco nel tuo foglio di lavoro utilizzando un ciclo.
-3. **Quali sono i problemi più comuni quando si impostano i commenti?**
-   - Assicurarsi che la cartella di lavoro non sia di sola lettura e controllare le directory dei dati valide.
-4. **Aspose.Cells è compatibile con altri framework Java?**
-   - Assolutamente! Si integra bene con Maven, Gradle e vari IDE.
-5. **Come posso gestire in modo efficiente set di dati di grandi dimensioni?**
-   - Utilizzare l'elaborazione batch e gestire le impostazioni di memoria in modo appropriato.
+
+**Come posso richiedere una licenza per Aspose.Cells?**  
+Scarica il file di licenza e utilizzalo `License` classe come mostrato in precedenza.
+
+**Posso impostare commenti su più oggetti elenco contemporaneamente?**  
+Sì, puoi scorrere tutti gli oggetti dell'elenco nel tuo foglio di lavoro utilizzando un ciclo.
+
+**Quali sono i problemi più comuni quando si impostano i commenti?**  
+Assicurarsi che la cartella di lavoro non sia di sola lettura e controllare le directory dei dati valide.
+
+**Aspose.Cells è compatibile con altri framework Java?**  
+Assolutamente! Si integra bene con Maven, Gradle e vari IDE.
+
+**Come posso gestire in modo efficiente set di dati di grandi dimensioni?**  
+Utilizzare l'elaborazione batch e gestire le impostazioni di memoria in modo appropriato.
 
 ## Risorse
 - [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/java/)

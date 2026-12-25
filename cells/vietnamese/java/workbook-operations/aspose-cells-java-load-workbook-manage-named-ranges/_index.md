@@ -132,20 +132,20 @@ Sẵn sàng thực hiện bước tiếp theo? Hãy đến [Tài liệu của As
 
 ## Phần Câu hỏi thường gặp
 
-1. **Phạm vi được đặt tên trong Excel là gì?**
-   - Phạm vi được đặt tên cho phép bạn tham chiếu đến các ô hoặc nhóm ô theo tên thay vì tham chiếu ô, giúp đơn giản hóa các thao tác dữ liệu phức tạp.
+**Phạm vi được đặt tên trong Excel là gì?**  
+Phạm vi được đặt tên cho phép bạn tham chiếu đến các ô hoặc nhóm ô theo tên thay vì tham chiếu ô, giúp đơn giản hóa các thao tác dữ liệu phức tạp.
 
-2. **Làm thế nào để xử lý hiệu quả các bảng tính lớn bằng Aspose.Cells?**
-   - Sử dụng các biện pháp quản lý bộ nhớ và xử lý hàng loạt khi có thể để nâng cao hiệu suất.
+**Làm thế nào để xử lý hiệu quả các bảng tính lớn bằng Aspose.Cells?**  
+Sử dụng các biện pháp quản lý bộ nhớ và xử lý hàng loạt khi có thể để nâng cao hiệu suất.
 
-3. **Tôi có thể sử dụng Aspose.Cells trong ứng dụng web không?**
-   - Có, Aspose.Cells có thể được tích hợp vào cả ứng dụng trên máy tính để bàn và máy chủ, bao gồm cả ứng dụng web.
+**Tôi có thể sử dụng Aspose.Cells trong ứng dụng web không?**  
+Có, Aspose.Cells có thể được tích hợp vào cả ứng dụng trên máy tính để bàn và máy chủ, bao gồm cả ứng dụng web.
 
-4. **Có hỗ trợ nhiều định dạng tệp Excel khác nhau không?**
-   - Chắc chắn rồi! Aspose.Cells hỗ trợ nhiều định dạng khác nhau như XLS, XLSX, CSV, v.v.
+**Có hỗ trợ nhiều định dạng tệp Excel khác nhau không?**  
+Chắc chắn rồi! Aspose.Cells hỗ trợ nhiều định dạng khác nhau như XLS, XLSX, CSV, v.v.
 
-5. **Tôi phải xử lý ngoại lệ như thế nào khi tải tệp?**
-   - Triển khai các khối try-catch để quản lý các ngoại lệ tiềm ẩn liên quan đến IO hoặc định dạng trong các hoạt động của sổ làm việc.
+**Tôi phải xử lý ngoại lệ như thế nào khi tải tệp?**  
+Triển khai các khối try-catch để quản lý các ngoại lệ tiềm ẩn liên quan đến IO hoặc định dạng trong các hoạt động của sổ làm việc.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/java/)

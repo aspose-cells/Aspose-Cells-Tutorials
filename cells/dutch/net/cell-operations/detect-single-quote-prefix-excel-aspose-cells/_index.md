@@ -121,16 +121,21 @@ Je hebt nu geleerd hoe je celwaarden met een enkel aanhalingsteken als voorvoegs
 **Oproep tot actie:** Probeer deze oplossing in uw volgende project om naadloos met vooraf ingestelde celwaarden om te gaan!
 
 ## FAQ-sectie
-1. **Wat is een enkel aanhalingsteken als voorvoegsel?**
-   - Een enkele aanhalingsteken aan het begin van een tekst in Excel voorkomt dat de tekst als formule wordt herkend.
-2. **Hoe detecteert Aspose.Cells deze prefixen?**
-   - Het maakt gebruik van de `QuotePrefix` Eigenschap binnen de stijl van de cel om voorvoegsels te identificeren.
-3. **Kan ik deze methode gebruiken voor numerieke gegevens?**
-   - U kunt dit controleren, maar enkele aanhalingstekens worden doorgaans bij tekst gebruikt om te voorkomen dat Excel de tekst als een formule interpreteert.
-4. **Wat moet ik doen als mijn Aspose.Cells-versie verouderd is?**
-   - Controleer op updates via NuGet en zorg voor compatibiliteit met uw projectinstellingen.
-5. **Waar kan ik meer voorbeelden vinden?**
-   - Bezoek [Aspose-documentatie](https://reference.aspose.com/cells/net/) voor uitgebreide handleidingen en tutorials.
+
+**Wat is een enkel aanhalingsteken als voorvoegsel?**  
+Een enkele aanhalingsteken aan het begin van een tekst in Excel voorkomt dat de tekst als formule wordt herkend.
+
+**Hoe detecteert Aspose.Cells deze prefixen?**  
+Het maakt gebruik van de `QuotePrefix` Eigenschap binnen de stijl van de cel om voorvoegsels te identificeren.
+
+**Kan ik deze methode gebruiken voor numerieke gegevens?**  
+U kunt dit controleren, maar enkele aanhalingstekens worden doorgaans bij tekst gebruikt om te voorkomen dat Excel de tekst als een formule interpreteert.
+
+**Wat moet ik doen als mijn Aspose.Cells-versie verouderd is?**  
+Controleer op updates via NuGet en zorg voor compatibiliteit met uw projectinstellingen.
+
+**Waar kan ik meer voorbeelden vinden?**  
+Bezoek [Aspose-documentatie](https://reference.aspose.com/cells/net/) voor uitgebreide handleidingen en tutorials.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/cells/net/)

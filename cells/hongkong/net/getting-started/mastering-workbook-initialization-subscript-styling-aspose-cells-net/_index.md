@@ -141,20 +141,20 @@ workbook.Save(outputDir + "outputSettingSubscriptEffect.xlsx");
 
 ## 常見問題部分
 
-1. **什麼是 Aspose.Cells for .NET？**
-   - 允許開發人員在 .NET 應用程式中以程式設計方式讀取、寫入和操作 Excel 檔案的程式庫。
+**什麼是 Aspose.Cells for .NET？**  
+允許開發人員在 .NET 應用程式中以程式設計方式讀取、寫入和操作 Excel 檔案的程式庫。
 
-2. **如何套用上標樣式而不是下標？**
-   - 設定 `style.Font.IsSuperscript` 財產 `true`。
+**如何套用上標樣式而不是下標？**  
+設定 `style.Font.IsSuperscript` 財產 `true`。
 
-3. **Aspose.Cells 能有效處理大型 Excel 檔案嗎？**
-   - 是的，採用適當的記憶體管理和批次技術。
+**Aspose.Cells 能有效處理大型 Excel 檔案嗎？**  
+是的，採用適當的記憶體管理和批次技術。
 
-4. **是否有 .NET 的 Aspose.Cells 免費版本？**
-   - 提供有限的試用許可證，但要在生產環境中實現全部功能則需要付費許可證。
+**是否有 .NET 的 Aspose.Cells 免費版本？**  
+提供有限的試用許可證，但要在生產環境中實現全部功能則需要付費許可證。
 
-5. **如何使用 Aspose.Cells 將 Excel 檔案轉換為其他格式？**
-   - 使用 `Workbook.Save()` 方法並指定所需的輸出格式。
+**如何使用 Aspose.Cells 將 Excel 檔案轉換為其他格式？**  
+使用 `Workbook.Save()` 方法並指定所需的輸出格式。
 
 ## 資源
 

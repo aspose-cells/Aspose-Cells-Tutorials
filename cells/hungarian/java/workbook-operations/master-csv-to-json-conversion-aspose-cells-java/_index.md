@@ -152,16 +152,21 @@ Az útmutató követésével elsajátítottad a CSV JSON-ba konvertálását az 
 Ne habozz kísérletezni és bővíteni ezt az alapot, hogy megfeleljen az igényeidnek!
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells használatának fő előnye CSV-JSON konverzióhoz?**
-   - Leegyszerűsíti az adatátalakítást a különféle Excellel kapcsolatos feladatok robusztus támogatásával, növelve a termelékenységet és a kompatibilitást.
-2. **Konvertálhatok nagy CSV fájlokat memóriaproblémák nélkül?**
-   - Igen, a memóriahasználat optimalizálásával kötegelt feldolgozás és hatékony erőforrás-gazdálkodási technikák segítségével.
-3. **Lehetséges a JSON kimeneti formátum testreszabása?**
-   - Abszolút, használva `ExportRangeToJsonOptions` lehetővé teszi a JSON struktúra testreszabott konfigurációit.
-4. **Hogyan kezelhetem a különböző elválasztójeleket tartalmazó CSV fájlokat?**
-   - Állítsa be a `LoadOptions` egyéni elválasztójelek megadásához szükség szerint a fájl betöltése során.
-5. **Mi van, ha a Java környezetem nem támogat bizonyos könyvtárverziókat?**
-   - A kompatibilitást az Aspose dokumentációjának áttekintésével biztosíthatod, és érdemes lehet frissítened a JDK-dat, vagy kompatibilis könyvtárverziókat használnod.
+
+**Mi az Aspose.Cells használatának fő előnye CSV-JSON konverzióhoz?**  
+Leegyszerűsíti az adatátalakítást a különféle Excellel kapcsolatos feladatok robusztus támogatásával, növelve a termelékenységet és a kompatibilitást.
+
+**Konvertálhatok nagy CSV fájlokat memóriaproblémák nélkül?**  
+Igen, a memóriahasználat optimalizálásával kötegelt feldolgozás és hatékony erőforrás-gazdálkodási technikák segítségével.
+
+**Lehetséges a JSON kimeneti formátum testreszabása?**  
+Abszolút, használva `ExportRangeToJsonOptions` lehetővé teszi a JSON struktúra testreszabott konfigurációit.
+
+**Hogyan kezelhetem a különböző elválasztójeleket tartalmazó CSV fájlokat?**  
+Állítsa be a `LoadOptions` egyéni elválasztójelek megadásához szükség szerint a fájl betöltése során.
+
+**Mi van, ha a Java környezetem nem támogat bizonyos könyvtárverziókat?**  
+A kompatibilitást az Aspose dokumentációjának áttekintésével biztosíthatod, és érdemes lehet frissítened a JDK-dat, vagy kompatibilis könyvtárverziókat használnod.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

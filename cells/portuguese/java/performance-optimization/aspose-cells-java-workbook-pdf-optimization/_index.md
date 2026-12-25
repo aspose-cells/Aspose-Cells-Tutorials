@@ -157,16 +157,21 @@ Ao integrar esses recursos, você aprimora a capacidade dos seus aplicativos Jav
 **Próximos passos:** Mergulhe na extensa documentação da API e experimente outros recursos, como criação de gráficos ou ferramentas de análise de dados.
 
 ## Seção de perguntas frequentes
-1. **Para que é usado o Aspose.Cells para Java?**
-   - Ele é usado principalmente para criar, modificar e converter arquivos Excel em aplicativos Java.
-2. **Como evito páginas em branco ao salvar como PDF?**
-   - Use o `setOutputBlankPageWhenNothingToPrint(false)` opção em `PdfSaveOptions`.
-3. **O Aspose.Cells pode manipular grandes conjuntos de dados com eficiência?**
-   - Sim, ele é otimizado para desempenho, mas sempre considere as práticas de gerenciamento de memória.
-4. **Existe algum custo para usar o Aspose.Cells para Java?**
-   - Um teste gratuito está disponível; licenças temporárias ou de compra podem ser adquiridas no site da Aspose.
-5. **Como integro o Aspose.Cells com outros sistemas?**
-   - Você pode usar seus amplos recursos de API para se conectar a bancos de dados, serviços web e muito mais.
+
+**Para que é usado o Aspose.Cells para Java?**  
+Ele é usado principalmente para criar, modificar e converter arquivos Excel em aplicativos Java.
+
+**Como evito páginas em branco ao salvar como PDF?**  
+Use o `setOutputBlankPageWhenNothingToPrint(false)` opção em `PdfSaveOptions`.
+
+**O Aspose.Cells pode manipular grandes conjuntos de dados com eficiência?**  
+Sim, ele é otimizado para desempenho, mas sempre considere as práticas de gerenciamento de memória.
+
+**Existe algum custo para usar o Aspose.Cells para Java?**  
+Um teste gratuito está disponível; licenças temporárias ou de compra podem ser adquiridas no site da Aspose.
+
+**Como integro o Aspose.Cells com outros sistemas?**  
+Você pode usar seus amplos recursos de API para se conectar a bancos de dados, serviços web e muito mais.
 
 ## Recursos
 - [Documentação do Aspose.Cells](https://reference.aspose.com/cells/java/)

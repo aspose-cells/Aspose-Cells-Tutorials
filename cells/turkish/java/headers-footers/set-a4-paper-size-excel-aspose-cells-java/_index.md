@@ -158,20 +158,20 @@ Becerilerinizi daha da geliştirmek için:
 
 ## SSS Bölümü
 
-1. **Aspose.Cells Java Nedir?**
-   - Microsoft Office'in kurulmasına gerek kalmadan Excel dosyalarını düzenlemek için güçlü bir kütüphanedir.
-   
-2. **Excel dosyası oluşturduktan sonra kağıt boyutunu değiştirebilir miyim?**
-   - Evet, istediğiniz zaman şuraya erişerek kağıt boyutunu değiştirebilirsiniz: `PageSetup` nesne.
-   
-3. **Başka hangi kağıt boyutları destekleniyor?**
-   - Aspose.Cells çeşitli standart ve özel boyutlu kağıtları destekler.
-   
-4. **Kodumun büyük dosyalarla verimli bir şekilde çalışmasını nasıl sağlarım?**
-   - Bellek yönetimi ve en son kütüphane sürümüne güncelleme gibi performans iyileştirme tekniklerini kullanın.
-   
-5. **Gerektiğinde daha fazla yardıma nereden ulaşabilirim?**
-   - Topluluk uzmanlarından ve geliştiricilerden yardım almak için Aspose destek forumunu ziyaret edin.
+**Aspose.Cells Java Nedir?**  
+Microsoft Office'in kurulmasına gerek kalmadan Excel dosyalarını düzenlemek için güçlü bir kütüphanedir.
+
+**Excel dosyası oluşturduktan sonra kağıt boyutunu değiştirebilir miyim?**  
+Evet, istediğiniz zaman şuraya erişerek kağıt boyutunu değiştirebilirsiniz: `PageSetup` nesne.
+
+**Başka hangi kağıt boyutları destekleniyor?**  
+Aspose.Cells çeşitli standart ve özel boyutlu kağıtları destekler.
+
+**Kodumun büyük dosyalarla verimli bir şekilde çalışmasını nasıl sağlarım?**  
+Bellek yönetimi ve en son kütüphane sürümüne güncelleme gibi performans iyileştirme tekniklerini kullanın.
+
+**Gerektiğinde daha fazla yardıma nereden ulaşabilirim?**  
+Topluluk uzmanlarından ve geliştiricilerden yardım almak için Aspose destek forumunu ziyaret edin.
 
 ## Kaynaklar
 - [Aspose.Cells Java Belgeleri](https://reference.aspose.com/cells/java/)

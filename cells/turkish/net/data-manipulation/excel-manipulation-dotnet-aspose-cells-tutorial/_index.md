@@ -158,16 +158,21 @@ Bu eğitim, Excel dosyalarını okuma ve açma ve Aspose.Cells for .NET kullanar
 Veri işleme, hücre biçimlendirme veya veritabanı entegrasyonu gibi gelişmiş özellikleri keşfedin. Projelerinizi daha da kolaylaştırabilecek ek işlevleri keşfetmek için kapsamlı belgeleri inceleyin.
 
 ## SSS Bölümü
-1. **Büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**
-   - Akış tekniklerini kullanın ve nesne bertarafını doğru şekilde yaparak bellek kullanımını optimize edin.
-2. **Aspose.Cells'i hem .NET Framework hem de Core uygulamaları için kullanabilir miyim?**
-   - Evet, Core ve Framework uygulamaları da dahil olmak üzere .NET'in birden fazla sürümünü destekler.
-3. **Geçici lisans ile tam satın alma arasındaki fark nedir?**
-   - Geçici lisans, sınırlı bir süre için sınırlama olmaksızın özellik değerlendirmesi sunarken, satın alma işlemi resmi destekle kalıcı erişim sağlar.
-4. **Yeni sayfalar eklerken hücreleri biçimlendirmenin bir yolu var mı?**
-   - Aspose.Cells, belgelerde ayrıntılı olarak açıklanan kapsamlı stil seçenekleri sunar.
-5. **Uygulamamın dosya izinlerini doğru şekilde işlediğinden nasıl emin olabilirim?**
-   - Kurulum sırasında dosya işlemleri etrafında istisna işlemeyi uygulayın ve dizin izinlerini doğrulayın.
+
+**Büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**  
+Akış tekniklerini kullanın ve nesne bertarafını doğru şekilde yaparak bellek kullanımını optimize edin.
+
+**Aspose.Cells'i hem .NET Framework hem de Core uygulamaları için kullanabilir miyim?**  
+Evet, Core ve Framework uygulamaları da dahil olmak üzere .NET'in birden fazla sürümünü destekler.
+
+**Geçici lisans ile tam satın alma arasındaki fark nedir?**  
+Geçici lisans, sınırlı bir süre için sınırlama olmaksızın özellik değerlendirmesi sunarken, satın alma işlemi resmi destekle kalıcı erişim sağlar.
+
+**Yeni sayfalar eklerken hücreleri biçimlendirmenin bir yolu var mı?**  
+Aspose.Cells, belgelerde ayrıntılı olarak açıklanan kapsamlı stil seçenekleri sunar.
+
+**Uygulamamın dosya izinlerini doğru şekilde işlediğinden nasıl emin olabilirim?**  
+Kurulum sırasında dosya işlemleri etrafında istisna işlemeyi uygulayın ve dizin izinlerini doğrulayın.
 
 ## Kaynaklar
 Daha fazla araştırma ve destek için:

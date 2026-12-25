@@ -171,20 +171,20 @@ Untuk menjelajahi fitur Aspose.Cells lebih lanjut, lihat [Aspose dokumentáció]
 
 ## GYIK szekció
 
-1. **Apa itu Aspose.Cells untuk Java?**
-   - Aspose.Cells untuk Java adalah pustaka yang memungkinkan pengembang untuk membuat, memodifikasi, dan mengonversi file Excel tanpa memerlukan Microsoft Office.
+**Apa itu Aspose.Cells untuk Java?**  
+Aspose.Cells untuk Java adalah pustaka yang memungkinkan pengembang untuk membuat, memodifikasi, dan mengonversi file Excel tanpa memerlukan Microsoft Office.
 
-2. **Bagaimana cara menginstal Aspose.Cells menggunakan Maven atau Gradle?**
-   - Tambahkan ketergantungan seperti yang ditunjukkan pada bagian "Pengaturan" di atas.
+**Bagaimana cara menginstal Aspose.Cells menggunakan Maven atau Gradle?**  
+Tambahkan ketergantungan seperti yang ditunjukkan pada bagian "Pengaturan" di atas.
 
-3. **Bisakah saya menyesuaikan label subtotal?**
-   - Ya, dengan menetapkan pengaturan globalisasi sebelum menerapkan subtotal.
+**Bisakah saya menyesuaikan label subtotal?**  
+Ya, dengan menetapkan pengaturan globalisasi sebelum menerapkan subtotal.
 
-4. **Di mana saya dapat mengunduh uji coba gratis Aspose.Cells?**
-   - Látogatás [Aspose kiadások](https://releases.aspose.com/cells/java/).
+**Di mana saya dapat mengunduh uji coba gratis Aspose.Cells?**  
+Látogatás [Aspose kiadások](https://releases.aspose.com/cells/java/).
 
-5. **Bagaimana jika aplikasi saya perlu menangani file Excel yang besar?**
-   - Optimalkan manajemen memori Java Anda dan gunakan metode pemrosesan data efisien yang disediakan oleh Aspose.Cells.
+**Bagaimana jika aplikasi saya perlu menangani file Excel yang besar?**  
+Optimalkan manajemen memori Java Anda dan gunakan metode pemrosesan data efisien yang disediakan oleh Aspose.Cells.
 
 ## Erőforrás
 

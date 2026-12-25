@@ -103,16 +103,21 @@ En suivant ce guide, vous avez appris à automatiser la saisie de données dans 
 Prêt à essayer ? Mettez en œuvre ces techniques dès aujourd'hui et découvrez la puissance de l'automatisation avec Aspose.Cells .NET !
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Cells ?**
-   - Une bibliothèque puissante utilisée pour la manipulation de feuilles de calcul dans les applications .NET.
-2. **Puis-je utiliser Aspose.Cells sans acheter de licence ?**
-   - Oui, commencez par un essai gratuit pour explorer ses fonctionnalités.
-3. **Comment gérer efficacement les fichiers Excel volumineux ?**
-   - Optimisez l’utilisation de la mémoire et envisagez le traitement asynchrone pour de meilleures performances.
-4. **Quelles sont les utilisations courantes d’Aspose.Cells dans les entreprises ?**
-   - Automatisation de la génération de rapports, gestion des données financières, rationalisation du suivi des stocks.
-5. **Existe-t-il une assistance disponible si je rencontre des problèmes avec Aspose.Cells ?**
-   - Oui, visitez le [Forum Aspose](https://forum.aspose.com/c/cells/9) pour obtenir de l'aide auprès de la communauté ou contactez directement leur service client.
+
+**Qu'est-ce qu'Aspose.Cells ?**  
+Une bibliothèque puissante utilisée pour la manipulation de feuilles de calcul dans les applications .NET.
+
+**Puis-je utiliser Aspose.Cells sans acheter de licence ?**  
+Oui, commencez par un essai gratuit pour explorer ses fonctionnalités.
+
+**Comment gérer efficacement les fichiers Excel volumineux ?**  
+Optimisez l’utilisation de la mémoire et envisagez le traitement asynchrone pour de meilleures performances.
+
+**Quelles sont les utilisations courantes d’Aspose.Cells dans les entreprises ?**  
+Automatisation de la génération de rapports, gestion des données financières, rationalisation du suivi des stocks.
+
+**Existe-t-il une assistance disponible si je rencontre des problèmes avec Aspose.Cells ?**  
+Oui, visitez le [Forum Aspose](https://forum.aspose.com/c/cells/9) pour obtenir de l'aide auprès de la communauté ou contactez directement leur service client.
 
 ## Ressources
 - Documentation: [Référence Aspose Cells .NET](https://reference.aspose.com/cells/net/)

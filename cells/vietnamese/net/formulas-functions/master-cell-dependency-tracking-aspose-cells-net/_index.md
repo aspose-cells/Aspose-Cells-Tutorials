@@ -126,16 +126,21 @@ Bạn đã học cách sử dụng Aspose.Cells .NET để theo dõi các ô ph�
 Khám phá việc tích hợp các kỹ thuật này vào các ứng dụng lớn hơn hoặc tìm hiểu sâu hơn về các tính năng của Aspose.Cells như thao tác biểu đồ hoặc định dạng nâng cao.
 
 ## Phần Câu hỏi thường gặp
-1. **Công dụng chính của việc theo dõi sự phụ thuộc của tế bào là gì?**
-   - Hiểu về mối liên kết dữ liệu ảnh hưởng đến việc tính toán trong bảng tính Excel.
-2. **Tôi có thể theo dõi sự phụ thuộc của nhiều ô cùng một lúc không?**
-   - Có, lặp lại trên một phạm vi và áp dụng kiểm tra phụ thuộc vào từng ô.
-3. **Tôi phải làm gì nếu thư viện Aspose.Cells không được nhận dạng?**
-   - Đảm bảo cài đặt đúng thông qua NuGet và tham chiếu dự án phù hợp.
-4. **Có mất phí gì khi sử dụng Aspose.Cells cho .NET không?**
-   - Có bản dùng thử miễn phí, nhưng cần phải mua giấy phép để sử dụng lâu dài.
-5. **Tôi phải xử lý lỗi như thế nào khi theo dõi các phụ thuộc?**
-   - Triển khai các khối try-catch để quản lý các ngoại lệ và đảm bảo thực hiện trơn tru.
+
+**Công dụng chính của việc theo dõi sự phụ thuộc của tế bào là gì?**  
+Hiểu về mối liên kết dữ liệu ảnh hưởng đến việc tính toán trong bảng tính Excel.
+
+**Tôi có thể theo dõi sự phụ thuộc của nhiều ô cùng một lúc không?**  
+Có, lặp lại trên một phạm vi và áp dụng kiểm tra phụ thuộc vào từng ô.
+
+**Tôi phải làm gì nếu thư viện Aspose.Cells không được nhận dạng?**  
+Đảm bảo cài đặt đúng thông qua NuGet và tham chiếu dự án phù hợp.
+
+**Có mất phí gì khi sử dụng Aspose.Cells cho .NET không?**  
+Có bản dùng thử miễn phí, nhưng cần phải mua giấy phép để sử dụng lâu dài.
+
+**Tôi phải xử lý lỗi như thế nào khi theo dõi các phụ thuộc?**  
+Triển khai các khối try-catch để quản lý các ngoại lệ và đảm bảo thực hiện trơn tru.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/)

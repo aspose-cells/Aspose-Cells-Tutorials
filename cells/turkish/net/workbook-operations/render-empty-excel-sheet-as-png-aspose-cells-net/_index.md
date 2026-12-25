@@ -129,20 +129,20 @@ Aspose.Cells for .NET kullanarak boş bir çalışma sayfasını PNG görüntüs
 
 ## SSS Bölümü
 
-1. **Birden fazla sayfayı resim olarak işlemek istersem ne olur?**
-   - Çalışma kitabınızdaki her çalışma sayfasını dolaşın ve uygulayın `SheetRender` bireysel olarak süreci yönetir.
+**Birden fazla sayfayı resim olarak işlemek istersem ne olur?**  
+Çalışma kitabınızdaki her çalışma sayfasını dolaşın ve uygulayın `SheetRender` bireysel olarak süreci yönetir.
 
-2. **Çıktı resminin boyutunu özelleştirebilir miyim?**
-   - Evet, şu özellikleri kullanarak boyutları ayarlayın: `HorizontalResolution` Ve `VerticalResolution`.
+**Çıktı resminin boyutunu özelleştirebilir miyim?**  
+Evet, şu özellikleri kullanarak boyutları ayarlayın: `HorizontalResolution` Ve `VerticalResolution`.
 
-3. **Oluşturabileceğim sayfa sayısında bir sınır var mı?**
-   - Doğal bir sınır yoktur, ancak sisteminizin büyük çalışma kitaplarını işleyebilecek yeterli kaynağa sahip olduğundan emin olun.
+**Oluşturabileceğim sayfa sayısında bir sınır var mı?**  
+Doğal bir sınır yoktur, ancak sisteminizin büyük çalışma kitaplarını işleyebilecek yeterli kaynağa sahip olduğundan emin olun.
 
-4. **Aspose.Cells ile işleme hatalarını nasıl giderebilirim?**
-   - İpuçları için istisna mesajlarını kontrol edin ve gerekirse resmi belgelere veya destek forumlarına başvurun.
+**Aspose.Cells ile işleme hatalarını nasıl giderebilirim?**  
+İpuçları için istisna mesajlarını kontrol edin ve gerekirse resmi belgelere veya destek forumlarına başvurun.
 
-5. **Bu yöntemi bir web uygulamasında kullanabilir miyim?**
-   - Kesinlikle! Bellek sızıntılarını önlemek için uygun kaynak yönetimine sahip olduğunuzdan emin olun.
+**Bu yöntemi bir web uygulamasında kullanabilir miyim?**  
+Kesinlikle! Bellek sızıntılarını önlemek için uygun kaynak yönetimine sahip olduğunuzdan emin olun.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/)

@@ -144,16 +144,20 @@ Sie haben gelernt, wie Sie mit Aspose.Cells für .NET effektiv den Stammelementn
 
 ## FAQ-Bereich
 
-1. **Was ist der Hauptzweck der Suche nach dem Stammelementnamen einer XML-Zuordnung?**
-   - Es hilft bei der Identifizierung und Arbeit mit dem Hauptknoten und erleichtert die Datenintegration und -manipulation.
-2. **Kann ich mehrere XML-Maps aus einer einzigen Excel-Datei extrahieren?**
-   - Ja, Sie können iterieren über `workbook.Worksheets.XmlMaps` um auf alle verfügbaren Karten zuzugreifen.
-3. **Ist Aspose.Cells für .NET nur mit Windows-Umgebungen kompatibel?**
-   - Nein, es unterstützt die plattformübergreifende Entwicklung mit .NET Core und ist daher auch unter Linux und macOS nutzbar.
-4. **Wie verarbeite ich große Excel-Dateien ohne Leistungseinbußen?**
-   - Implementieren Sie bewährte Methoden zur Speicherverwaltung und ziehen Sie die Verarbeitung von Daten in kleineren Stapeln in Betracht.
-5. **Wo erhalte ich Unterstützung, wenn Probleme auftreten?**
-   - Asposes [Support-Forum](https://forum.aspose.com/c/cells/9) ist eine großartige Ressource zur Fehlerbehebung und Beratung.
+**Was ist der Hauptzweck der Suche nach dem Stammelementnamen einer XML-Zuordnung?**  
+Es hilft bei der Identifizierung und Arbeit mit dem Hauptknoten und erleichtert die Datenintegration und -manipulation.
+
+**Kann ich mehrere XML-Maps aus einer einzigen Excel-Datei extrahieren?**  
+Ja, Sie können iterieren über `workbook.Worksheets.XmlMaps` um auf alle verfügbaren Karten zuzugreifen.
+
+**Ist Aspose.Cells für .NET nur mit Windows-Umgebungen kompatibel?**  
+Nein, es unterstützt die plattformübergreifende Entwicklung mit .NET Core und ist daher auch unter Linux und macOS nutzbar.
+
+**Wie verarbeite ich große Excel-Dateien ohne Leistungseinbußen?**  
+Implementieren Sie bewährte Methoden zur Speicherverwaltung und ziehen Sie die Verarbeitung von Daten in kleineren Stapeln in Betracht.
+
+**Wo erhalte ich Unterstützung, wenn Probleme auftreten?**  
+Asposes [Support-Forum](https://forum.aspose.com/c/cells/9) ist eine großartige Ressource zur Fehlerbehebung und Beratung.
 
 ## Ressourcen
 - **Dokumentation**: Entdecken Sie detaillierte Anleitungen unter [Aspose-Dokumentation](https://reference.aspose.com/cells/net/)

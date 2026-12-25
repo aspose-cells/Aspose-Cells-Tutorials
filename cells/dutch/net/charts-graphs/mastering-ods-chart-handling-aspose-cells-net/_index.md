@@ -146,20 +146,20 @@ Je beheerst nu de basisprincipes van het werken met ODS-bestanden met Aspose.Cel
 
 ## FAQ-sectie
 
-1. **Hoe installeer ik Aspose.Cells op verschillende IDE's?**
-   U kunt de .NET CLI of de Package Manager Console in Visual Studio gebruiken om het pakket toe te voegen.
+**Hoe installeer ik Aspose.Cells op verschillende IDE's?**  
+U kunt de .NET CLI of de Package Manager Console in Visual Studio gebruiken om het pakket toe te voegen.
 
-2. **Kan ik meerdere grafieken in één ODS-bestand verwerken?**
-   Ja, herhaal `worksheet.Charts` om toegang te krijgen tot alle beschikbare grafieken.
+**Kan ik meerdere grafieken in één ODS-bestand verwerken?**  
+Ja, herhaal `worksheet.Charts` om toegang te krijgen tot alle beschikbare grafieken.
 
-3. **Wat gebeurt er als de grafiekindex buiten het bereik valt?**
-   Er wordt een uitzondering gegenereerd. Zorg ervoor dat uw indices binnen de grenzen van de verzameling vallen.
+**Wat gebeurt er als de grafiekindex buiten het bereik valt?**  
+Er wordt een uitzondering gegenereerd. Zorg ervoor dat uw indices binnen de grenzen van de verzameling vallen.
 
-4. **Hoe beheer ik grote bestanden met Aspose.Cells?**
-   Optimaliseer door alleen de noodzakelijke onderdelen te laden en objecten zo snel mogelijk af te voeren.
+**Hoe beheer ik grote bestanden met Aspose.Cells?**  
+Optimaliseer door alleen de noodzakelijke onderdelen te laden en objecten zo snel mogelijk af te voeren.
 
-5. **Is er een manier om uitzonderingen bij het verwerken van grafieken te verwerken?**
-   Implementeer try-catch-blokken in uw code voor robuuste foutverwerking.
+**Is er een manier om uitzonderingen bij het verwerken van grafieken te verwerken?**  
+Implementeer try-catch-blokken in uw code voor robuuste foutverwerking.
 
 ## Bronnen
 - [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/)

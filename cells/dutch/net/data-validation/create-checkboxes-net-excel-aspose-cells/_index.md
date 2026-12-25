@@ -113,16 +113,21 @@ In deze handleiding hebben we besproken hoe u uw Excel-bestanden kunt verbeteren
 **Volgende stappen**: Experimenteer door andere typen besturingselementen toe te voegen of verken de geavanceerde functies van Aspose.Cells om uw projecten verder te verbeteren.
 
 ## FAQ-sectie
-1. **Hoe installeer ik Aspose.Cells voor een .NET Core-project?**
-   - Gebruik de `.NET CLI` commando: `dotnet add package Aspose.Cells`.
-2. **Kan ik meerdere cellen aan één selectievakje koppelen?**
-   - Hoewel u niet rechtstreeks meerdere cellen kunt koppelen, kunt u VBA of scripts gebruiken om vergelijkbare functionaliteit te bereiken.
-3. **Wat moet ik doen als mijn selectievakje niet in Excel verschijnt?**
-   - Controleer of de index van uw werkblad correct is en of de afmetingen geschikt zijn voor de zichtbaarheid binnen het zichtbare bereik van het spreadsheet.
-4. **Zit er een limiet aan het aantal selectievakjes dat ik kan toevoegen?**
-   - Er zijn geen expliciete limieten, maar overmatige controles kunnen de prestaties verslechteren. Beheer uw middelen verstandig.
-5. **Kan Aspose.Cells voor .NET offline werken?**
-   - Ja, zodra u het programma hebt geïnstalleerd en de licentie hebt, kunt u het zonder internetverbinding gebruiken.
+
+**Hoe installeer ik Aspose.Cells voor een .NET Core-project?**  
+Gebruik de `.NET CLI` commando: `dotnet add package Aspose.Cells`.
+
+**Kan ik meerdere cellen aan één selectievakje koppelen?**  
+Hoewel u niet rechtstreeks meerdere cellen kunt koppelen, kunt u VBA of scripts gebruiken om vergelijkbare functionaliteit te bereiken.
+
+**Wat moet ik doen als mijn selectievakje niet in Excel verschijnt?**  
+Controleer of de index van uw werkblad correct is en of de afmetingen geschikt zijn voor de zichtbaarheid binnen het zichtbare bereik van het spreadsheet.
+
+**Zit er een limiet aan het aantal selectievakjes dat ik kan toevoegen?**  
+Er zijn geen expliciete limieten, maar overmatige controles kunnen de prestaties verslechteren. Beheer uw middelen verstandig.
+
+**Kan Aspose.Cells voor .NET offline werken?**  
+Ja, zodra u het programma hebt geïnstalleerd en de licentie hebt, kunt u het zonder internetverbinding gebruiken.
 
 ## Bronnen
 - [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/)

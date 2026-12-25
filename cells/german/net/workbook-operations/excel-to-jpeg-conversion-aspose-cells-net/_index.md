@@ -123,16 +123,21 @@ In dieser Anleitung haben Sie gelernt, wie Sie Excel-Arbeitsblätter mit Aspose.
 Die nächsten Schritte umfassen das Experimentieren mit verschiedenen Rendering-Optionen und das Erkunden zusätzlicher Funktionen von Aspose.Cells. Weitere Informationen finden Sie im [Aspose-Dokumentation](https://reference.aspose.com/cells/net/).
 
 ## FAQ-Bereich
-1. **Kann ich Excel-Tabellen in andere Bildformate konvertieren?**
-   - Ja, durch Anpassung `ImageType` In `ImageOrPrintOptions`, Sie können PNG, BMP, GIF und mehr ausgeben.
-2. **Wie gehe ich mit großen Excel-Dateien um?**
-   - Erwägen Sie die Einzelverarbeitung von Blättern oder die Optimierung der Daten vor der Konvertierung, um die Speichernutzung effektiv zu verwalten.
-3. **Ist für Aspose.Cells eine Lizenz erforderlich?**
-   - Es steht zwar eine kostenlose Testversion zur Verfügung, für die kommerzielle Nutzung ist jedoch der Erwerb einer Lizenz erforderlich.
-4. **Kann dieser Prozess in .NET-Anwendungen automatisiert werden?**
-   - Absolut! Integrieren Sie diese Schritte in Ihre Anwendungslogik für Stapelverarbeitung oder ereignisgesteuerte Konvertierungen.
-5. **Wo finde ich Unterstützung, wenn ich auf Probleme stoße?**
-   - Der [Aspose-Foren](https://forum.aspose.com/c/cells/9) sind ein großartiger Ort, um Hilfe von der Community und den Aspose-Mitarbeitern zu erhalten.
+
+**Kann ich Excel-Tabellen in andere Bildformate konvertieren?**  
+Ja, durch Anpassung `ImageType` In `ImageOrPrintOptions`, Sie können PNG, BMP, GIF und mehr ausgeben.
+
+**Wie gehe ich mit großen Excel-Dateien um?**  
+Erwägen Sie die Einzelverarbeitung von Blättern oder die Optimierung der Daten vor der Konvertierung, um die Speichernutzung effektiv zu verwalten.
+
+**Ist für Aspose.Cells eine Lizenz erforderlich?**  
+Es steht zwar eine kostenlose Testversion zur Verfügung, für die kommerzielle Nutzung ist jedoch der Erwerb einer Lizenz erforderlich.
+
+**Kann dieser Prozess in .NET-Anwendungen automatisiert werden?**  
+Absolut! Integrieren Sie diese Schritte in Ihre Anwendungslogik für Stapelverarbeitung oder ereignisgesteuerte Konvertierungen.
+
+**Wo finde ich Unterstützung, wenn ich auf Probleme stoße?**  
+Der [Aspose-Foren](https://forum.aspose.com/c/cells/9) sind ein großartiger Ort, um Hilfe von der Community und den Aspose-Mitarbeitern zu erhalten.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/cells/net/)

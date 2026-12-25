@@ -206,20 +206,20 @@ En este tutorial, aprendiste a implementar analizadores personalizados con Aspos
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Cells?**
-   - Una biblioteca .NET robusta para la manipulación de hojas de cálculo, que permite a los desarrolladores leer/escribir archivos Excel mediante programación.
+**¿Qué es Aspose.Cells?**  
+Una biblioteca .NET robusta para la manipulación de hojas de cálculo, que permite a los desarrolladores leer/escribir archivos Excel mediante programación.
 
-2. **¿Puedo utilizar analizadores personalizados con otros formatos de datos además de CSV?**
-   - Sí, Aspose.Cells admite múltiples formatos de archivos y puedes implementar una lógica de análisis similar para ellos.
+**¿Puedo utilizar analizadores personalizados con otros formatos de datos además de CSV?**  
+Sí, Aspose.Cells admite múltiples formatos de archivos y puedes implementar una lógica de análisis similar para ellos.
 
-3. **¿Cuáles son los beneficios de utilizar Aspose.Cells en lugar de las bibliotecas nativas .NET?**
-   - Ofrece una amplia gama de funciones, incluidas capacidades avanzadas de formato, creación de gráficos y manipulación de datos que van más allá de lo que está disponible en las bibliotecas .NET estándar.
+**¿Cuáles son los beneficios de utilizar Aspose.Cells en lugar de las bibliotecas nativas .NET?**  
+Ofrece una amplia gama de funciones, incluidas capacidades avanzadas de formato, creación de gráficos y manipulación de datos que van más allá de lo que está disponible en las bibliotecas .NET estándar.
 
-4. **¿Cómo manejo los errores durante el análisis de CSV con analizadores personalizados?**
-   - Implemente el manejo de excepciones para detectar errores de análisis y registrarlos para su revisión o notificación al usuario.
+**¿Cómo manejo los errores durante el análisis de CSV con analizadores personalizados?**  
+Implemente el manejo de excepciones para detectar errores de análisis y registrarlos para su revisión o notificación al usuario.
 
-5. **¿Es Aspose.Cells adecuado para aplicaciones empresariales a gran escala?**
-   - Sí, está diseñado para manejar tareas complejas de procesamiento de datos de manera eficiente, lo que lo hace ideal para proyectos de nivel empresarial.
+**¿Es Aspose.Cells adecuado para aplicaciones empresariales a gran escala?**  
+Sí, está diseñado para manejar tareas complejas de procesamiento de datos de manera eficiente, lo que lo hace ideal para proyectos de nivel empresarial.
 
 ## Recursos
 

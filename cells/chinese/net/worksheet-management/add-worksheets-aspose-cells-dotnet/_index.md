@@ -125,16 +125,20 @@ workbook.Save(outputPath);
 
 ## 常见问题解答部分
 
-1. **如何安装 Aspose.Cells for .NET？**
-   - 使用 .NET CLI 或 NuGet 包管理器将其添加到您的项目中。
-2. **我也可以修改现有的工作表吗？**
-   - 是的，您可以使用 Aspose.Cells 编辑任何工作表。
-3. **使用 Aspose.Cells for .NET 是否需要付费？**
-   - 可以免费试用；考虑购买许可证以供长期使用。
-4. **如果我在添加工作表时遇到错误怎么办？**
-   - 确保文件路径正确并且您具有读/写文件的必要权限。
-5. **如何高效地处理大型 Excel 文件？**
-   - 利用 Aspose.Cells 提供的流功能并遵循 .NET 内存管理最佳实践。
+**如何安装 Aspose.Cells for .NET？**  
+使用 .NET CLI 或 NuGet 包管理器将其添加到您的项目中。
+
+**我也可以修改现有的工作表吗？**  
+是的，您可以使用 Aspose.Cells 编辑任何工作表。
+
+**使用 Aspose.Cells for .NET 是否需要付费？**  
+可以免费试用；考虑购买许可证以供长期使用。
+
+**如果我在添加工作表时遇到错误怎么办？**  
+确保文件路径正确并且您具有读/写文件的必要权限。
+
+**如何高效地处理大型 Excel 文件？**  
+利用 Aspose.Cells 提供的流功能并遵循 .NET 内存管理最佳实践。
 
 ## 资源
 - [Aspose.Cells文档](https://reference.aspose.com/cells/net/)

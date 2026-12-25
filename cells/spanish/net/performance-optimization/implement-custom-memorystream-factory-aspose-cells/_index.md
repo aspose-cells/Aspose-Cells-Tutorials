@@ -167,20 +167,20 @@ Te animamos a que pruebes estas soluciones en tus proyectos. ¡Que disfrutes pro
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cuál es el propósito de una costumbre? `MemoryStream` ¿fábrica?**
-   - Proporciona capacidades de gestión de memoria personalizadas, lo que permite una utilización más eficiente de los recursos en aplicaciones .NET.
+**¿Cuál es el propósito de una costumbre? `MemoryStream` ¿fábrica?**  
+Proporciona capacidades de gestión de memoria personalizadas, lo que permite una utilización más eficiente de los recursos en aplicaciones .NET.
 
-2. **¿Cómo integro Aspose.Cells con mi proyecto .NET existente?**
-   - Utilice NuGet para instalar Aspose.Cells y configurar su licencia como se describió anteriormente.
+**¿Cómo integro Aspose.Cells con mi proyecto .NET existente?**  
+Utilice NuGet para instalar Aspose.Cells y configurar su licencia como se describió anteriormente.
 
-3. **¿Se puede utilizar la fábrica personalizada con otras bibliotecas además de Aspose.Cells?**
-   - Sí, pero asegúrese de la compatibilidad y ajuste las implementaciones según sea necesario para diferentes casos de uso.
+**¿Se puede utilizar la fábrica personalizada con otras bibliotecas además de Aspose.Cells?**  
+Sí, pero asegúrese de la compatibilidad y ajuste las implementaciones según sea necesario para diferentes casos de uso.
 
-4. **¿Cuáles son algunos problemas comunes al implementar una `MemoryStream` ¿fábrica?**
-   - Los desafíos típicos incluyen la eliminación inadecuada que provoca fugas de memoria o capacidades de flujo no coincidentes que causan ineficiencias.
+**¿Cuáles son algunos problemas comunes al implementar una `MemoryStream` ¿fábrica?**  
+Los desafíos típicos incluyen la eliminación inadecuada que provoca fugas de memoria o capacidades de flujo no coincidentes que causan ineficiencias.
 
-5. **¿Dónde puedo encontrar más recursos sobre Aspose.Cells y el desarrollo .NET?**
-   - Visita [Documentación oficial de Aspose](https://reference.aspose.com/cells/net/) para guías completas y foros de soporte.
+**¿Dónde puedo encontrar más recursos sobre Aspose.Cells y el desarrollo .NET?**  
+Visita [Documentación oficial de Aspose](https://reference.aspose.com/cells/net/) para guías completas y foros de soporte.
 
 ## Recursos
 

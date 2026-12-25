@@ -146,16 +146,21 @@ Ebben az oktatóanyagban azt vizsgáltuk meg, hogyan hozhat létre munkafüzetek
 Az Aspose.Cells funkcióinak további felfedezéséhez tekintse meg a következőt: [dokumentáció](https://reference.aspose.com/cells/java/) vagy kísérletezzen különböző konfigurációkkal az igényeinek megfelelően.
 
 ## GYIK szekció
-1. **Hogyan tudom megváltoztatni az alapértelmezett papírméretet?**
-   - Használat `customPaperSize()` metódus a PageSetup osztályban.
-2. **Az Aspose.Cells hatékonyan tudja kezelni a nagy Excel fájlokat?**
-   - Igen, nagy adathalmazok optimalizált teljesítményű kezelésére tervezték.
-3. **Szükséges licenc az Aspose.Cells használatához?**
-   - Ingyenes próbaverzió érhető el, azonban kereskedelmi célú felhasználáshoz licenc szükséges.
-4. **Hogyan konvertálhatok egy Excel fájlt PDF-be Java használatával?**
-   - Használd ki a `save()` módszerrel `SaveFormat.PDF`.
-5. **Milyen gyakori problémák merülhetnek fel az egyedi papírméretek beállításakor?**
-   - Győződjön meg arról, hogy a méretek megegyeznek a nyomtató képességeivel, és ellenőrizze a környezeti beállításokat.
+
+**Hogyan tudom megváltoztatni az alapértelmezett papírméretet?**  
+Használat `customPaperSize()` metódus a PageSetup osztályban.
+
+**Az Aspose.Cells hatékonyan tudja kezelni a nagy Excel fájlokat?**  
+Igen, nagy adathalmazok optimalizált teljesítményű kezelésére tervezték.
+
+**Szükséges licenc az Aspose.Cells használatához?**  
+Ingyenes próbaverzió érhető el, azonban kereskedelmi célú felhasználáshoz licenc szükséges.
+
+**Hogyan konvertálhatok egy Excel fájlt PDF-be Java használatával?**  
+Használd ki a `save()` módszerrel `SaveFormat.PDF`.
+
+**Milyen gyakori problémák merülhetnek fel az egyedi papírméretek beállításakor?**  
+Győződjön meg arról, hogy a méretek megegyeznek a nyomtató képességeivel, és ellenőrizze a környezeti beállításokat.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/java/)

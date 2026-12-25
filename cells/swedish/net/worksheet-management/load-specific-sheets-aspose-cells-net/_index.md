@@ -142,20 +142,20 @@ I den här guiden har du lärt dig hur du använder **Aspose.Cells för .NET** f
 
 ## FAQ-sektion
 
-1. **Hur säkerställer jag att endast specifika ark laddas?** 
-   Använd en anpassad `LoadFilter` för att ange vilka ark som ska bearbetas baserat på deras namn eller andra kriterier.
+**Hur säkerställer jag att endast specifika ark laddas?**  
+Använd en anpassad `LoadFilter` för att ange vilka ark som ska bearbetas baserat på deras namn eller andra kriterier.
 
-2. **Kan jag läsa in flera specifika ark med Aspose.Cells?**
-   Ja, ändra `StartSheet` metod i ditt anpassade filter för att inkludera ytterligare villkor för att läsa in flera ark.
+**Kan jag läsa in flera specifika ark med Aspose.Cells?**  
+Ja, ändra `StartSheet` metod i ditt anpassade filter för att inkludera ytterligare villkor för att läsa in flera ark.
 
-3. **Vad händer om ett ark inte finns när det anges i LoadFilter?**
-   Arbetsboken kommer fortfarande att läsas in, men det icke-existerande arket kommer inte att inkluderas i bearbetningen.
+**Vad händer om ett ark inte finns när det anges i LoadFilter?**  
+Arbetsboken kommer fortfarande att läsas in, men det icke-existerande arket kommer inte att inkluderas i bearbetningen.
 
-4. **Är det möjligt att ladda data från specifika områden i ett kalkylblad?**
-   Ja, du kan förlänga din `LoadFilter` logik för att ange laddningsalternativ för specifika cellområden.
+**Är det möjligt att ladda data från specifika områden i ett kalkylblad?**  
+Ja, du kan förlänga din `LoadFilter` logik för att ange laddningsalternativ för specifika cellområden.
 
-5. **Hur hanterar jag licensiering med Aspose.Cells?**
-   Skaffa en gratis testlicens eller köp en via [Aspose webbplats](https://purchase.aspose.com/buy) för att ta bort utvärderingsbegränsningar.
+**Hur hanterar jag licensiering med Aspose.Cells?**  
+Skaffa en gratis testlicens eller köp en via [Aspose webbplats](https://purchase.aspose.com/buy) för att ta bort utvärderingsbegränsningar.
 
 ## Resurser
 

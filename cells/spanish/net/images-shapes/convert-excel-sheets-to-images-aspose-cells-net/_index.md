@@ -165,16 +165,20 @@ Experimente con diferentes `ImageOrPrintOptions` Configuración o integrar esta 
 
 ## Sección de preguntas frecuentes
 
-1. **¿Puedo utilizar Aspose.Cells para .NET en proyectos comerciales?**
-   Sí, pero necesitarás comprar una licencia. Puedes empezar con una licencia temporal para evaluación.
-2. **¿Qué formatos de imagen admite Aspose.Cells?**
-   JPEG, PNG, BMP y más. Consulta el `ImageType` propiedad para más detalles.
-3. **¿Cómo puedo manejar archivos grandes de Excel de manera eficiente?**
-   Considere procesar datos en fragmentos o utilizar operaciones asincrónicas para administrar el uso de la memoria de manera efectiva.
-4. **¿Puede este método convertir varias hojas a la vez?**
-   Sí, puede recorrer todas las hojas de trabajo de un libro y aplicar el mismo proceso de representación.
-5. **¿Cuáles son algunos consejos comunes para la solución de problemas de Aspose.Cells .NET?**
-   Asegúrese de que la versión de su biblioteca esté actualizada y verifique que las rutas de archivos estén especificadas correctamente.
+**¿Puedo utilizar Aspose.Cells para .NET en proyectos comerciales?**  
+Sí, pero necesitarás comprar una licencia. Puedes empezar con una licencia temporal para evaluación.
+
+**¿Qué formatos de imagen admite Aspose.Cells?**  
+JPEG, PNG, BMP y más. Consulta el `ImageType` propiedad para más detalles.
+
+**¿Cómo puedo manejar archivos grandes de Excel de manera eficiente?**  
+Considere procesar datos en fragmentos o utilizar operaciones asincrónicas para administrar el uso de la memoria de manera efectiva.
+
+**¿Puede este método convertir varias hojas a la vez?**  
+Sí, puede recorrer todas las hojas de trabajo de un libro y aplicar el mismo proceso de representación.
+
+**¿Cuáles son algunos consejos comunes para la solución de problemas de Aspose.Cells .NET?**  
+Asegúrese de que la versión de su biblioteca esté actualizada y verifique que las rutas de archivos estén especificadas correctamente.
 
 ## Recursos
 - [Documentación de Aspose](https://reference.aspose.com/cells/net/)

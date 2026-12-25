@@ -172,20 +172,21 @@ Console.WriteLine("Workbook saved successfully.");
 準備好將您的 Excel 專案提升到新的水平了嗎？今天就嘗試在您的環境中實施此解決方案！
 
 ## 常見問題部分
-1. **什麼是 Aspose.Cells for .NET？**
-   - 用於以程式設計方式管理 Excel 檔案的函式庫。
 
-2. **如何取得 Aspose.Cells 的授權？**
-   - 訪問 [Aspose的購買頁面](https://purchase.aspose.com/buy) 或申請臨時執照。
+**什麼是 Aspose.Cells for .NET？**  
+用於以程式設計方式管理 Excel 檔案的函式庫。
 
-3. **我可以僅從來源工作簿複製特定的巨集嗎？**
-   - 是的，透過迭代模組並選擇您想要傳輸的模組。
+**如何取得 Aspose.Cells 的授權？**  
+訪問 [Aspose的購買頁面](https://purchase.aspose.com/buy) 或申請臨時執照。
 
-4. **如果我的目標工作簿已經包含 VBA 程式碼會發生什麼事？**
-   - 除非在您的實作邏輯中特別管理，否則現有程式碼將被覆寫。
+**我可以僅從來源工作簿複製特定的巨集嗎？**  
+是的，透過迭代模組並選擇您想要傳輸的模組。
 
-5. **如何處理複製過程中的錯誤？**
-   - 使用 try-catch 區塊進行錯誤處理並使用偵錯訊息進行故障排除。
+**如果我的目標工作簿已經包含 VBA 程式碼會發生什麼事？**  
+除非在您的實作邏輯中特別管理，否則現有程式碼將被覆寫。
+
+**如何處理複製過程中的錯誤？**  
+使用 try-catch 區塊進行錯誤處理並使用偵錯訊息進行故障排除。
 
 ## 資源
 - [Aspose.Cells文檔](https://reference.aspose.com/cells/net/)

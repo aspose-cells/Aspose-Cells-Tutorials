@@ -100,16 +100,22 @@ Kini Anda memahami cara memuat, mengonfigurasi, dan menyimpan buku kerja Excel s
 **Következő lépések:**
 Jelajahi lebih lanjut fitur Aspose.Cells seperti manipulasi data dan pemformatan lanjutan untuk meningkatkan fungsionalitas.
 ## GYIK szekció
-1. **Bagaimana cara menangani file besar dengan Aspose.Cells?**
-   - Gunakan API streaming dan optimalkan penggunaan memori dengan membuang sumber daya secara cepat.
-2. **Dapatkah saya menggunakan Aspose.Cells tanpa lisensi untuk produksi?**
-   - Lisensi komersial diperlukan untuk produksi; mulailah dengan uji coba untuk mengeksplorasi kemampuan.
-3. **Bagaimana cara menangani pembatas CSV yang berbeda?**
-   - Konfigurálás `TxtSaveOptions` menggunakan metode seperti `setSeparator(';')`.
-4. **Bagaimana jika buku kerja saya berisi rumus?**
-   - Aspose.Cells akan menghitung dan mengekspor hasil rumus saat menyimpan ke format teks.
-5. **Bisakah saya menyesuaikan format sel selama konversi?**
-   - Ya, jelajahi opsi tambahan dalam Aspose.Cells untuk gaya dan presentasi data.
+
+**Bagaimana cara menangani file besar dengan Aspose.Cells?**  
+Gunakan API streaming dan optimalkan penggunaan memori dengan membuang sumber daya secara cepat.
+
+**Dapatkah saya menggunakan Aspose.Cells tanpa lisensi untuk produksi?**  
+Lisensi komersial diperlukan untuk produksi; mulailah dengan uji coba untuk mengeksplorasi kemampuan.
+
+**Bagaimana cara menangani pembatas CSV yang berbeda?**  
+Konfigurálás `TxtSaveOptions` menggunakan metode seperti `setSeparator(';')`.
+
+**Bagaimana jika buku kerja saya berisi rumus?**  
+Aspose.Cells akan menghitung dan mengekspor hasil rumus saat menyimpan ke format teks.
+
+**Bisakah saya menyesuaikan format sel selama konversi?**  
+Ya, jelajahi opsi tambahan dalam Aspose.Cells untuk gaya dan presentasi data.
+
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)
 - [Aspose.Cells letöltése](https://releases.aspose.com/cells/java/)

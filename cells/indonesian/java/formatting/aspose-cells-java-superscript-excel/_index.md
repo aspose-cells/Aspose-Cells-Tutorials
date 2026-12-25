@@ -157,16 +157,20 @@ Terapkan solusi ini pada proyek Anda berikutnya untuk menyederhanakan tugas pemr
 
 ## GYIK szekció
 
-1. **Bagaimana cara menerapkan format subskrip?**
-   - Mirip dengan superskrip, set `font.setSubscript(true)` pada gaya font sel.
-2. **Bisakah saya mengubah ukuran dan warna font beserta superskrip?**
-   - Ya, ubah properti lain dari `Font` objek seperti `setSize()` vagy `setColor()` sebelum mengatur gaya.
-3. **Bagaimana jika buku kerja saya tidak tersimpan dengan benar?**
-   - Pastikan Anda memiliki izin menulis untuk direktori tempat aplikasi Anda mencoba menyimpan berkas.
-4. **Bagaimana cara menerapkan superskrip ke suatu rentang sel?**
-   - Ulangi rentang sel yang diinginkan dan terapkan gaya satu per satu.
-5. **Ingyenes az Aspose.Cells?**
-   - Aplikasi ini menawarkan uji coba gratis dengan batasan. Untuk akses penuh, pertimbangkan untuk membeli lisensi.
+**Bagaimana cara menerapkan format subskrip?**  
+Mirip dengan superskrip, set `font.setSubscript(true)` pada gaya font sel.
+
+**Bisakah saya mengubah ukuran dan warna font beserta superskrip?**  
+Ya, ubah properti lain dari `Font` objek seperti `setSize()` vagy `setColor()` sebelum mengatur gaya.
+
+**Bagaimana jika buku kerja saya tidak tersimpan dengan benar?**  
+Pastikan Anda memiliki izin menulis untuk direktori tempat aplikasi Anda mencoba menyimpan berkas.
+
+**Bagaimana cara menerapkan superskrip ke suatu rentang sel?**  
+Ulangi rentang sel yang diinginkan dan terapkan gaya satu per satu.
+
+**Ingyenes az Aspose.Cells?**  
+Aplikasi ini menawarkan uji coba gratis dengan batasan. Untuk akses penuh, pertimbangkan untuk membeli lisensi.
 
 ## Erőforrás
 

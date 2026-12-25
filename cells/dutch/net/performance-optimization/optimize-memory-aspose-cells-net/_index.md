@@ -131,20 +131,21 @@ In deze tutorial hebben we het optimaliseren van geheugengebruik in .NET-werkmap
 **Oproep tot actie:** Probeer deze oplossingen eens uit en ervaar zelf de verbeterde efficiëntie!
 
 ## FAQ-sectie
-1. **Wat is Aspose.Cells?**
-   - Een .NET-bibliotheek voor het werken met Excel-bestanden, met krachtige functies voor geheugenoptimalisatie.
 
-2. **Hoe kan ik een Aspose.Cells-licentie verkrijgen?**
-   - Ontvang een gratis proefversie of tijdelijke licentie van [Aspose Aankoop](https://purchase.aspose.com/temporary-license/).
+**Wat is Aspose.Cells?**  
+Een .NET-bibliotheek voor het werken met Excel-bestanden, met krachtige functies voor geheugenoptimalisatie.
 
-3. **Kan ik Aspose.Cells gebruiken in commerciële projecten?**
-   - Ja, maar voor commercieel gebruik moet u een licentie aanschaffen.
+**Hoe kan ik een Aspose.Cells-licentie verkrijgen?**  
+Ontvang een gratis proefversie of tijdelijke licentie van [Aspose Aankoop](https://purchase.aspose.com/temporary-license/).
 
-4. **Wat zijn veelvoorkomende problemen bij het instellen van geheugenvoorkeuren?**
-   - Zorg dat de bibliotheek correct is geconfigureerd en controleer de directorypaden.
+**Kan ik Aspose.Cells gebruiken in commerciële projecten?**  
+Ja, maar voor commercieel gebruik moet u een licentie aanschaffen.
 
-5. **Waar kan ik meer informatie vinden over het gebruik van Aspose.Cells?**
-   - Bezoek [Aspose-documentatie](https://reference.aspose.com/cells/net/) voor uitgebreide handleidingen en voorbeelden.
+**Wat zijn veelvoorkomende problemen bij het instellen van geheugenvoorkeuren?**  
+Zorg dat de bibliotheek correct is geconfigureerd en controleer de directorypaden.
+
+**Waar kan ik meer informatie vinden over het gebruik van Aspose.Cells?**  
+Bezoek [Aspose-documentatie](https://reference.aspose.com/cells/net/) voor uitgebreide handleidingen en voorbeelden.
 
 ## Bronnen
 - **Documentatie:** Uitgebreide handleidingen en API-referenties op [Aspose-documentatie](https://reference.aspose.com/cells/net/).

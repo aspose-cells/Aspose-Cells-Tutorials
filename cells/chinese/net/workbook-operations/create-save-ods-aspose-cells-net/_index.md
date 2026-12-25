@@ -166,20 +166,20 @@ workbook.Save(outputDir + "/ODF1.1_out.ods", options);
 
 ## 常见问题解答部分
 
-1. **什么是 ODS？**
-   - ODS（开放文档电子表格）是一种开放的 XML 文件格式，供电子表格应用程序使用，尤其是基于 LibreOffice 和 OpenOffice 的应用程序。
+**什么是 ODS？**  
+ODS（开放文档电子表格）是一种开放的 XML 文件格式，供电子表格应用程序使用，尤其是基于 LibreOffice 和 OpenOffice 的应用程序。
 
-2. **如何安装 Aspose.Cells for .NET？**
-   - 使用 NuGet 包管理器或 .NET CLI，如本教程所示。
+**如何安装 Aspose.Cells for .NET？**  
+使用 NuGet 包管理器或 .NET CLI，如本教程所示。
 
-3. **ODF规格有哪些？**
-   - ODF（开放文档格式）是文档文件的标准，包括电子表格、文本文档和演示文稿。
+**ODF规格有哪些？**  
+ODF（开放文档格式）是文档文件的标准，包括电子表格、文本文档和演示文稿。
 
-4. **我可以将 Aspose.Cells 与其他电子表格格式一起使用吗？**
-   - 是的，Aspose.Cells 支持多种格式，如 XLSX、CSV、PDF 等。
+**我可以将 Aspose.Cells 与其他电子表格格式一起使用吗？**  
+是的，Aspose.Cells 支持多种格式，如 XLSX、CSV、PDF 等。
 
-5. **如果我的 ODS 文件无法正确保存怎么办？**
-   - 确保您的目录路径正确，并且您拥有必要的写入权限。检查代码中是否存在任何异常。
+**如果我的 ODS 文件无法正确保存怎么办？**  
+确保您的目录路径正确，并且您拥有必要的写入权限。检查代码中是否存在任何异常。
 
 ## 资源
 

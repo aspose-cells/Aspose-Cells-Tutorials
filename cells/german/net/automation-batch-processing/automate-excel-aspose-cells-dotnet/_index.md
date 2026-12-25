@@ -162,16 +162,21 @@ Wir haben erläutert, wie Sie mit Aspose.Cells für .NET Excel-Aufgaben effektiv
 - Integrieren Sie Aspose.Cells in größere .NET-Anwendungen, um die Funktionalität zu verbessern.
 
 ## FAQ-Bereich
-1. **Was ist Aspose.Cells?**
-   - Aspose.Cells ist eine leistungsstarke Bibliothek zum Verwalten und Bearbeiten von Excel-Dateien in .NET-Anwendungen.
-2. **Kann ich Aspose.Cells unter Linux oder macOS verwenden?**
-   - Ja, Aspose.Cells unterstützt die plattformübergreifende Nutzung mit .NET Core.
-3. **Fallen für die Nutzung der kostenlosen Testversion von Aspose.Cells Kosten an?**
-   - Die kostenlose Testversion ist voll funktionsfähig, weist jedoch Einschränkungen hinsichtlich der Dateigröße und der Funktionen auf.
-4. **Wie gehe ich mit Fehlern bei Formelberechnungen um?**
-   - Verwenden Sie Try-Catch-Blöcke um Ihre Berechnungslogik und prüfen Sie, ob von Aspose.Cells bestimmte Ausnahmen bereitgestellt werden.
-5. **Kann ich in andere Formate als Excel exportieren?**
-   - Ja, Aspose.Cells unterstützt den Export in PDF, CSV, HTML und mehr.
+
+**Was ist Aspose.Cells?**  
+Aspose.Cells ist eine leistungsstarke Bibliothek zum Verwalten und Bearbeiten von Excel-Dateien in .NET-Anwendungen.
+
+**Kann ich Aspose.Cells unter Linux oder macOS verwenden?**  
+Ja, Aspose.Cells unterstützt die plattformübergreifende Nutzung mit .NET Core.
+
+**Fallen für die Nutzung der kostenlosen Testversion von Aspose.Cells Kosten an?**  
+Die kostenlose Testversion ist voll funktionsfähig, weist jedoch Einschränkungen hinsichtlich der Dateigröße und der Funktionen auf.
+
+**Wie gehe ich mit Fehlern bei Formelberechnungen um?**  
+Verwenden Sie Try-Catch-Blöcke um Ihre Berechnungslogik und prüfen Sie, ob von Aspose.Cells bestimmte Ausnahmen bereitgestellt werden.
+
+**Kann ich in andere Formate als Excel exportieren?**  
+Ja, Aspose.Cells unterstützt den Export in PDF, CSV, HTML und mehr.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/cells/net/)

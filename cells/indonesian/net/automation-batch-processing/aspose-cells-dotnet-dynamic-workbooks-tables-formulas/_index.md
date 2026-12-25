@@ -171,7 +171,9 @@ Tutorial ini menyediakan panduan lengkap tentang cara membuat buku kerja dinamis
 **Cselekvésre ösztönzés:** Cobalah menerapkan solusi ini dalam proyek Anda berikutnya dan rasakan kemudahan mengelola file Excel secara terprogram!
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells .NET-hez?**
-   - Pustaka canggih yang memungkinkan pengembang bekerja dengan lembar kerja Excel di lingkungan .NET, menawarkan fitur seperti pembuatan buku kerja, manipulasi data, dan perhitungan rumus.
-2. **Hogyan telepíthetem az Aspose.Cells for .NET-et?**
-   - Gunakan perintah .NET CLI atau Konsol Manajer Paket yang disediakan di atas.
+
+**Mi az Aspose.Cells .NET-hez?**  
+Pustaka canggih yang memungkinkan pengembang bekerja dengan lembar kerja Excel di lingkungan .NET, menawarkan fitur seperti pembuatan buku kerja, manipulasi data, dan perhitungan rumus.
+
+**Hogyan telepíthetem az Aspose.Cells for .NET-et?**  
+Gunakan perintah .NET CLI atau Konsol Manajer Paket yang disediakan di atas.

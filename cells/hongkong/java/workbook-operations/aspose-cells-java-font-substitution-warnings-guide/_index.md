@@ -144,20 +144,20 @@ public class FontSubstitutionHandler {
 
 ## 常見問題部分
 
-1. **什麼是字型替換警告？**
-   - 當轉換過程中指定的字體不可用時，它會提醒您，並使用替代字體。
+**什麼是字型替換警告？**  
+當轉換過程中指定的字體不可用時，它會提醒您，並使用替代字體。
 
-2. **如何申請 Aspose.Cells 的臨時許可證？**
-   - 取得臨時駕照 [Aspose臨時許可證](https://purchase.aspose.com/temporary-license/) 並將其包含在您的項目設定中。
+**如何申請 Aspose.Cells 的臨時許可證？**  
+取得臨時駕照 [Aspose臨時許可證](https://purchase.aspose.com/temporary-license/) 並將其包含在您的項目設定中。
 
-3. **除了 PDF 之外，我可以將此功能用於其他文件格式嗎？**
-   - 是的，類似的回呼可用於 Aspose.Cells 支援的不同輸出格式。
+**除了 PDF 之外，我可以將此功能用於其他文件格式嗎？**  
+是的，類似的回呼可用於 Aspose.Cells 支援的不同輸出格式。
 
-4. **如果轉換過程中沒有顯示任何警告，我該怎麼辦？**
-   - 確保 `WarningCallback` 在您的儲存選項中正確設定並驗證確實發生了字體替換。
+**如果轉換過程中沒有顯示任何警告，我該怎麼辦？**  
+確保 `WarningCallback` 在您的儲存選項中正確設定並驗證確實發生了字體替換。
 
-5. **在哪裡可以找到更多使用 Aspose.Cells for Java 的範例？**
-   - 查看 [Aspose 文檔](https://reference.aspose.com/cells/java/) 以獲得全面的指南和程式碼範例。
+**在哪裡可以找到更多使用 Aspose.Cells for Java 的範例？**  
+查看 [Aspose 文檔](https://reference.aspose.com/cells/java/) 以獲得全面的指南和程式碼範例。
 
 ## 資源
 

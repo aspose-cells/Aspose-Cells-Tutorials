@@ -119,16 +119,20 @@ Um die Möglichkeiten weiter zu erkunden, können Sie mit anderen von Aspose.Cel
 
 ## FAQ-Bereich
 
-1. **Was ist der Unterschied zwischen XPS und PDF?**
-   - Beides sind Formate mit festem Layout, aber XPS wurde von Microsoft entwickelt, während PDF von Adobe stammt.
-2. **Kann ich mehrere Blätter einer Excel-Datei in ein einzelnes XPS-Dokument konvertieren?**
-   - Ja, Aspose.Cells verarbeitet während der Konvertierung alle Arbeitsmappenblätter.
-3. **Wie stelle ich sicher, dass das konvertierte XPS die Formatierung von Excel beibehält?**
-   - Aspose.Cells ist so konzipiert, dass die meisten Formatierungsfunktionen während der Konvertierung erhalten bleiben.
-4. **Gibt es eine Möglichkeit, mehrere Dateien gleichzeitig im Stapel zu konvertieren?**
-   - Implementieren Sie eine Schleife in Ihrer Java-Anwendung, um mehrere Dateien nacheinander zu verarbeiten.
-5. **Kann ich diese Methode ohne Leistungsprobleme für große Datensätze verwenden?**
-   - Ja, durch die Optimierung der Speichernutzung und die Verwendung effizienter Datenverarbeitungsverfahren können Leistungsprobleme gemildert werden.
+**Was ist der Unterschied zwischen XPS und PDF?**  
+Beides sind Formate mit festem Layout, aber XPS wurde von Microsoft entwickelt, während PDF von Adobe stammt.
+
+**Kann ich mehrere Blätter einer Excel-Datei in ein einzelnes XPS-Dokument konvertieren?**  
+Ja, Aspose.Cells verarbeitet während der Konvertierung alle Arbeitsmappenblätter.
+
+**Wie stelle ich sicher, dass das konvertierte XPS die Formatierung von Excel beibehält?**  
+Aspose.Cells ist so konzipiert, dass die meisten Formatierungsfunktionen während der Konvertierung erhalten bleiben.
+
+**Gibt es eine Möglichkeit, mehrere Dateien gleichzeitig im Stapel zu konvertieren?**  
+Implementieren Sie eine Schleife in Ihrer Java-Anwendung, um mehrere Dateien nacheinander zu verarbeiten.
+
+**Kann ich diese Methode ohne Leistungsprobleme für große Datensätze verwenden?**  
+Ja, durch die Optimierung der Speichernutzung und die Verwendung effizienter Datenverarbeitungsverfahren können Leistungsprobleme gemildert werden.
 
 ## Ressourcen
 - [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/java/)

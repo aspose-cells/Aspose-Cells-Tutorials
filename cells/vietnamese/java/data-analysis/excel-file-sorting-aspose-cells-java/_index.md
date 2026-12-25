@@ -153,16 +153,21 @@ Trong hướng dẫn này, bạn đã học cách tải, sắp xếp theo màu v
 Khám phá các tính năng bổ sung của Aspose.Cells, chẳng hạn như lọc dữ liệu và tạo biểu đồ, để nâng cao hơn nữa ứng dụng của bạn.
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Cells là gì?**
-   - Một thư viện mạnh mẽ để thao tác các tệp Excel trong Java.
-2. **Tôi có thể sắp xếp theo tiêu chí khác ngoài màu sắc không?**
-   - Có, bạn có thể sắp xếp theo văn bản, số, ngày tháng, v.v.
-3. **Làm thế nào để xử lý các tập dữ liệu lớn một cách hiệu quả?**
-   - Tối ưu hóa phạm vi sắp xếp và quản lý việc sử dụng bộ nhớ hiệu quả.
-4. **Nếu màu của ô không nhất quán trong dữ liệu của tôi thì sao?**
-   - Đảm bảo tính thống nhất trong tập dữ liệu của bạn trước khi áp dụng sắp xếp theo màu sắc.
-5. **Có giới hạn số lượng tệp tôi có thể xử lý bằng Aspose.Cells không?**
-   - Khả năng xử lý phụ thuộc vào tài nguyên hệ thống; tối ưu hóa cho các tập dữ liệu lớn.
+
+**Aspose.Cells là gì?**  
+Một thư viện mạnh mẽ để thao tác các tệp Excel trong Java.
+
+**Tôi có thể sắp xếp theo tiêu chí khác ngoài màu sắc không?**  
+Có, bạn có thể sắp xếp theo văn bản, số, ngày tháng, v.v.
+
+**Làm thế nào để xử lý các tập dữ liệu lớn một cách hiệu quả?**  
+Tối ưu hóa phạm vi sắp xếp và quản lý việc sử dụng bộ nhớ hiệu quả.
+
+**Nếu màu của ô không nhất quán trong dữ liệu của tôi thì sao?**  
+Đảm bảo tính thống nhất trong tập dữ liệu của bạn trước khi áp dụng sắp xếp theo màu sắc.
+
+**Có giới hạn số lượng tệp tôi có thể xử lý bằng Aspose.Cells không?**  
+Khả năng xử lý phụ thuộc vào tài nguyên hệ thống; tối ưu hóa cho các tập dữ liệu lớn.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/cells/java/)

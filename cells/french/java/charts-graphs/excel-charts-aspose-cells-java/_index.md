@@ -217,20 +217,20 @@ Prêt à améliorer vos compétences Excel ? Essayez dès aujourd'hui d'intégr
 
 ## Section FAQ
 
-1. **Comment installer Aspose.Cells pour Java ?**
-   - Utilisez les dépendances Maven ou Gradle comme indiqué ci-dessus.
+**Comment installer Aspose.Cells pour Java ?**  
+Utilisez les dépendances Maven ou Gradle comme indiqué ci-dessus.
 
-2. **Puis-je utiliser Aspose.Cells sans licence ?**
-   - Oui, mais avec des limitations. Envisagez d'obtenir une licence temporaire pour un accès complet.
+**Puis-je utiliser Aspose.Cells sans licence ?**  
+Oui, mais avec des limitations. Envisagez d'obtenir une licence temporaire pour un accès complet.
 
-3. **Quelles versions de Java sont compatibles avec Aspose.Cells ?**
-   - La version 8 et supérieure sont recommandées.
+**Quelles versions de Java sont compatibles avec Aspose.Cells ?**  
+La version 8 et supérieure sont recommandées.
 
-4. **Comment formater les données d'un graphique dans Excel à l'aide d'Aspose.Cells ?**
-   - Utilisez le `setValuesFormatCode` méthode pour appliquer des formats spécifiques.
+**Comment formater les données d'un graphique dans Excel à l'aide d'Aspose.Cells ?**  
+Utilisez le `setValuesFormatCode` méthode pour appliquer des formats spécifiques.
 
-5. **Où puis-je trouver plus de ressources sur Aspose.Cells pour Java ?**
-   - Visitez le [documentation officielle](https://reference.aspose.com/cells/java/) et [forum d'assistance](https://forum.aspose.com/c/cells/9).
+**Où puis-je trouver plus de ressources sur Aspose.Cells pour Java ?**  
+Visitez le [documentation officielle](https://reference.aspose.com/cells/java/) et [forum d'assistance](https://forum.aspose.com/c/cells/9).
 
 ## Ressources
 

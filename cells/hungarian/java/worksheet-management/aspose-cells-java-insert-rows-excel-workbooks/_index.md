@@ -167,20 +167,20 @@ Gratulálunk! Megtanultad, hogyan szúrhatsz be hatékonyan sorokat Excel munkaf
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells Java-hoz?**
-   - Egy könyvtár, amely lehetővé teszi az Excel fájlok programozott kezelését a Microsoft Office telepítése nélkül.
-   
-2. **Módosíthatom egy Excel fájl más aspektusait az Aspose.Cells használatával?**
-   - Igen, frissítheti a cellaértékeket, formázhatja a cellákat, sőt összetett diagramokat is létrehozhat programozottan.
+**Mi az Aspose.Cells Java-hoz?**  
+Egy könyvtár, amely lehetővé teszi az Excel fájlok programozott kezelését a Microsoft Office telepítése nélkül.
 
-3. **Hogyan kezelhetek nagy Excel fájlokat az Aspose.Cells segítségével?**
-   - Kisebb szakaszokban dolgozza fel, vagy memóriakezelési technikákat használjon a teljesítmény optimalizálása érdekében.
+**Módosíthatom egy Excel fájl más aspektusait az Aspose.Cells használatával?**  
+Igen, frissítheti a cellaértékeket, formázhatja a cellákat, sőt összetett diagramokat is létrehozhat programozottan.
 
-4. **Vannak más fájlformátumok is támogatása az .xls és .xlsx mellett?**
-   - Igen, az Aspose.Cells számos táblázatformátumot támogat, például CSV-t, JSON-t és egyebeket.
+**Hogyan kezelhetek nagy Excel fájlokat az Aspose.Cells segítségével?**  
+Kisebb szakaszokban dolgozza fel, vagy memóriakezelési technikákat használjon a teljesítmény optimalizálása érdekében.
 
-5. **Mi van, ha hibákba ütközöm a megvalósítás során?**
-   - Ellenőrizze a dokumentációt a következő címen: [Aspose dokumentáció](https://reference.aspose.com/cells/java/) vagy kérjen segítséget a közösségi fórumon.
+**Vannak más fájlformátumok is támogatása az .xls és .xlsx mellett?**  
+Igen, az Aspose.Cells számos táblázatformátumot támogat, például CSV-t, JSON-t és egyebeket.
+
+**Mi van, ha hibákba ütközöm a megvalósítás során?**  
+Ellenőrizze a dokumentációt a következő címen: [Aspose dokumentáció](https://reference.aspose.com/cells/java/) vagy kérjen segítséget a közösségi fórumon.
 
 ## Erőforrás
 

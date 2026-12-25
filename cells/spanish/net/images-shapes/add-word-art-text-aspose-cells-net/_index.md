@@ -119,16 +119,21 @@ Ya dominas la adición de texto de Word Art con estilos integrados en archivos d
 ¿Listo para mejorar tus documentos de Excel? Sumérgete en... [Documentación de Aspose.Cells](https://reference.aspose.com/cells/net/) ¡Para funciones más avanzadas!
 
 ## Sección de preguntas frecuentes
-1. **¿Puedo personalizar aún más los estilos de Word Art?**
-   - Si bien los estilos integrados ofrecen un inicio rápido, Aspose.Cells permite una personalización detallada si la necesita.
-2. **¿Existe un límite en la cantidad de elementos de Word Art por hoja?**
-   - No existe un límite estricto, pero el rendimiento puede degradarse con un uso excesivo.
-3. **¿Cómo actualizo mi biblioteca Aspose.Cells?**
-   - Utilice los comandos NuGet o descargue la última versión desde [Página de lanzamientos de Aspose](https://releases.aspose.com/cells/net/).
-4. **¿Se puede utilizar Word Art en Excel Online?**
-   - Sí, siempre que lo guardes en un formato compatible como .xlsx.
-5. **¿Qué pasa si no tengo una licencia para Aspose.Cells?**
-   - La biblioteca seguirá funcionando, pero con limitaciones, como marcas de agua y restricciones en ciertas funciones.
+
+**¿Puedo personalizar aún más los estilos de Word Art?**  
+Si bien los estilos integrados ofrecen un inicio rápido, Aspose.Cells permite una personalización detallada si la necesita.
+
+**¿Existe un límite en la cantidad de elementos de Word Art por hoja?**  
+No existe un límite estricto, pero el rendimiento puede degradarse con un uso excesivo.
+
+**¿Cómo actualizo mi biblioteca Aspose.Cells?**  
+Utilice los comandos NuGet o descargue la última versión desde [Página de lanzamientos de Aspose](https://releases.aspose.com/cells/net/).
+
+**¿Se puede utilizar Word Art en Excel Online?**  
+Sí, siempre que lo guardes en un formato compatible como .xlsx.
+
+**¿Qué pasa si no tengo una licencia para Aspose.Cells?**  
+La biblioteca seguirá funcionando, pero con limitaciones, como marcas de agua y restricciones en ciertas funciones.
 
 ## Recursos
 - **Documentación**: [Documentación de Aspose.Cells](https://reference.aspose.com/cells/net/)

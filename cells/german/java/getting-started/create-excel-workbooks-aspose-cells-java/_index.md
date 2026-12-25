@@ -172,16 +172,20 @@ Entdecken Sie weitere Funktionen von Aspose.Cells, indem Sie in die [Dokumentati
 
 ## FAQ-Bereich
 
-1. **Wie beginne ich mit Aspose.Cells für Java?**
-   - Beginnen Sie mit der Einrichtung der Bibliothek in Ihrem Projekt mit Maven oder Gradle, wie oben gezeigt.
-2. **Kann ich einer Zelle mehrere Stile zuweisen?**
-   - Ja, Sie können verschiedene Stileigenschaften auf der `Style` Objekt, bevor Sie es auf eine Zelle anwenden.
-3. **Was soll ich tun, wenn meine Arbeitsmappe zu groß für den Speicher ist?**
-   - Erwägen Sie, Ihre Daten in kleineren Blöcken zu verarbeiten oder die Ressourcennutzung gemäß den oben beschriebenen Leistungsaspekten zu optimieren.
-4. **Gibt es eine Möglichkeit, die Funktionen von Aspose.Cells zu testen, ohne eine Lizenz zu erwerben?**
-   - Eine vorläufige Lizenz erhalten Sie bei der [Aspose-Website](https://purchase.aspose.com/temporary-license/) um seine gesamten Fähigkeiten zu bewerten.
-5. **Kann ich Aspose.Cells in andere Java-Bibliotheken oder Frameworks integrieren?**
-   - Ja, es ist auf Kompatibilität ausgelegt und kann nahtlos in verschiedene Java-basierte Anwendungen integriert werden.
+**Wie beginne ich mit Aspose.Cells für Java?**  
+Beginnen Sie mit der Einrichtung der Bibliothek in Ihrem Projekt mit Maven oder Gradle, wie oben gezeigt.
+
+**Kann ich einer Zelle mehrere Stile zuweisen?**  
+Ja, Sie können verschiedene Stileigenschaften auf der `Style` Objekt, bevor Sie es auf eine Zelle anwenden.
+
+**Was soll ich tun, wenn meine Arbeitsmappe zu groß für den Speicher ist?**  
+Erwägen Sie, Ihre Daten in kleineren Blöcken zu verarbeiten oder die Ressourcennutzung gemäß den oben beschriebenen Leistungsaspekten zu optimieren.
+
+**Gibt es eine Möglichkeit, die Funktionen von Aspose.Cells zu testen, ohne eine Lizenz zu erwerben?**  
+Eine vorläufige Lizenz erhalten Sie bei der [Aspose-Website](https://purchase.aspose.com/temporary-license/) um seine gesamten Fähigkeiten zu bewerten.
+
+**Kann ich Aspose.Cells in andere Java-Bibliotheken oder Frameworks integrieren?**  
+Ja, es ist auf Kompatibilität ausgelegt und kann nahtlos in verschiedene Java-basierte Anwendungen integriert werden.
 
 ## Ressourcen
 - **Dokumentation:** [Aspose.Cells Java-Dokumentation](https://reference.aspose.com/cells/java/)

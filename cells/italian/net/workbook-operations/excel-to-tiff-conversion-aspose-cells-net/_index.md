@@ -110,16 +110,21 @@ Seguendo questa guida, hai imparato a convertire fogli di lavoro Excel in immagi
 Per ulteriori approfondimenti, consultare il [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/net/).
 
 ## Sezione FAQ
-1. **Come gestire file Excel di grandi dimensioni?**
-   - Ottimizza la memoria elaborando in blocchi ed eliminando rapidamente gli oggetti.
-2. **Posso convertire in formati diversi dal TIFF?**
-   - Sì, Aspose.Cells supporta più tipi di immagini. Regola `ImageType` di conseguenza.
-3. **Quali sono i problemi più comuni durante la conversione delle immagini?**
-   - Assicurarsi che tutti i fogli di lavoro siano caricati correttamente; controllare i percorsi dei file e le autorizzazioni.
-4. **Come posso migliorare la velocità di conversione?**
-   - Ridurre la risoluzione dell'immagine se la qualità elevata non è essenziale, in quanto ciò riduce i tempi di elaborazione.
-5. **Dove posso ottenere supporto per Aspose.Cells?**
-   - Visita il [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9) per l'assistenza alla comunità e ai professionisti.
+
+**Come gestire file Excel di grandi dimensioni?**  
+Ottimizza la memoria elaborando in blocchi ed eliminando rapidamente gli oggetti.
+
+**Posso convertire in formati diversi dal TIFF?**  
+Sì, Aspose.Cells supporta più tipi di immagini. Regola `ImageType` di conseguenza.
+
+**Quali sono i problemi più comuni durante la conversione delle immagini?**  
+Assicurarsi che tutti i fogli di lavoro siano caricati correttamente; controllare i percorsi dei file e le autorizzazioni.
+
+**Come posso migliorare la velocità di conversione?**  
+Ridurre la risoluzione dell'immagine se la qualità elevata non è essenziale, in quanto ciò riduce i tempi di elaborazione.
+
+**Dove posso ottenere supporto per Aspose.Cells?**  
+Visita il [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9) per l'assistenza alla comunità e ai professionisti.
 
 ## Risorse
 - **Documentazione**: [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/net/)

@@ -148,16 +148,20 @@ Excel raporlarınızı daha da geliştirmek için Aspose.Cells ile kullanılabil
 
 ## SSS Bölümü
 
-1. **Aspose.Cells for .NET nedir?**
-   - Excel dosyalarını programlı olarak düzenlemek için sağlam bir kütüphane.
-2. **Aspose.Cells kullanarak metni istediğim açıda döndürebilir miyim?**
-   - Evet, `RotationAngle` özelliği özel açılar ayarlamanıza olanak tanır.
-3. **Aspose.Cells'i kullanmak için lisans gerekiyor mu?**
-   - Deneme sürümüyle değerlendirme yapabilirsiniz ancak üretim amaçlı kullanım için tam lisansa ihtiyaç vardır.
-4. **Değişikliklerden sonra Excel dosyasını nasıl kaydedebilirim?**
-   - Kullanın `Save()` yöntemi `Workbook` İstediğiniz format ve yol ile sınıf.
-5. **Metin döndürme işlemi aynı anda birden fazla hücreye uygulanabilir mi?**
-   - Evet, bir dizi hücre üzerinde yineleme yapın ve stilleri tek tek veya toplu olarak uygulayın.
+**Aspose.Cells for .NET nedir?**  
+Excel dosyalarını programlı olarak düzenlemek için sağlam bir kütüphane.
+
+**Aspose.Cells kullanarak metni istediğim açıda döndürebilir miyim?**  
+Evet, `RotationAngle` özelliği özel açılar ayarlamanıza olanak tanır.
+
+**Aspose.Cells'i kullanmak için lisans gerekiyor mu?**  
+Deneme sürümüyle değerlendirme yapabilirsiniz ancak üretim amaçlı kullanım için tam lisansa ihtiyaç vardır.
+
+**Değişikliklerden sonra Excel dosyasını nasıl kaydedebilirim?**  
+Kullanın `Save()` yöntemi `Workbook` İstediğiniz format ve yol ile sınıf.
+
+**Metin döndürme işlemi aynı anda birden fazla hücreye uygulanabilir mi?**  
+Evet, bir dizi hücre üzerinde yineleme yapın ve stilleri tek tek veya toplu olarak uygulayın.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/)

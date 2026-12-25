@@ -150,20 +150,21 @@ Bạn đã học thành công cách truy cập và cập nhật cài đặt phô
 - Thử nghiệm tích hợp Aspose.Cells với cơ sở dữ liệu để tạo báo cáo tự động.
 
 ## Phần Câu hỏi thường gặp
-1. **Yêu cầu hệ thống để sử dụng Aspose.Cells là gì?**
-   - Một máy chạy Java JDK và IDE hỗ trợ các dự án Maven hoặc Gradle.
 
-2. **Tôi có thể sửa đổi nhiều cài đặt phông chữ cùng lúc không?**
-   - Vâng, bạn có thể lặp lại tất cả `FontSetting` các đối tượng trong một ô để áp dụng các thay đổi một cách tập thể.
+**Yêu cầu hệ thống để sử dụng Aspose.Cells là gì?**  
+Một máy chạy Java JDK và IDE hỗ trợ các dự án Maven hoặc Gradle.
 
-3. **Có thể khôi phục lại những thay đổi về phông chữ đã thực hiện bằng Aspose.Cells không?**
-   - Hoàn toàn có thể khôi phục phông chữ gốc bằng cách lưu trạng thái ban đầu trước khi thực hiện sửa đổi.
+**Tôi có thể sửa đổi nhiều cài đặt phông chữ cùng lúc không?**  
+Vâng, bạn có thể lặp lại tất cả `FontSetting` các đối tượng trong một ô để áp dụng các thay đổi một cách tập thể.
 
-4. **Làm thế nào để xử lý lỗi khi cập nhật phông chữ trong tệp Excel?**
-   - Triển khai xử lý ngoại lệ xung quanh logic mã của bạn để phát hiện và quản lý mọi sự cố thời gian chạy.
+**Có thể khôi phục lại những thay đổi về phông chữ đã thực hiện bằng Aspose.Cells không?**  
+Hoàn toàn có thể khôi phục phông chữ gốc bằng cách lưu trạng thái ban đầu trước khi thực hiện sửa đổi.
 
-5. **Aspose.Cells có thể được sử dụng để xử lý dữ liệu quy mô lớn không?**
-   - Có, nhưng hãy cân nhắc tối ưu hóa việc sử dụng tài nguyên như đã thảo luận trước đó để có hiệu suất tốt nhất.
+**Làm thế nào để xử lý lỗi khi cập nhật phông chữ trong tệp Excel?**  
+Triển khai xử lý ngoại lệ xung quanh logic mã của bạn để phát hiện và quản lý mọi sự cố thời gian chạy.
+
+**Aspose.Cells có thể được sử dụng để xử lý dữ liệu quy mô lớn không?**  
+Có, nhưng hãy cân nhắc tối ưu hóa việc sử dụng tài nguyên như đã thảo luận trước đó để có hiệu suất tốt nhất.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/java/)

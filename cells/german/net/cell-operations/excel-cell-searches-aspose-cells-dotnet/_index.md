@@ -189,20 +189,20 @@ Bereit zum Einstieg? Entdecken Sie unsere Ressourcen und beginnen Sie noch heute
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Cells für .NET?**
-   - Eine Bibliothek, die Ihnen die Arbeit mit Excel-Dateien in Ihren .NET-Anwendungen ermöglicht und eine breite Palette an Funktionen bietet, einschließlich der Zellensuche.
+**Was ist Aspose.Cells für .NET?**  
+Eine Bibliothek, die Ihnen die Arbeit mit Excel-Dateien in Ihren .NET-Anwendungen ermöglicht und eine breite Palette an Funktionen bietet, einschließlich der Zellensuche.
 
-2. **Wie installiere ich Aspose.Cells in meinem Projekt?**
-   - Verwenden Sie die .NET-CLI oder den Paket-Manager wie oben gezeigt, um es zu Ihren Projektabhängigkeiten hinzuzufügen.
+**Wie installiere ich Aspose.Cells in meinem Projekt?**  
+Verwenden Sie die .NET-CLI oder den Paket-Manager wie oben gezeigt, um es zu Ihren Projektabhängigkeiten hinzuzufügen.
 
-3. **Kann ich Aspose.Cells kostenlos nutzen?**
-   - Ja, Sie können mit einer kostenlosen Testversion beginnen, für die volle Funktionalität und den vollen Support benötigen Sie jedoch eine Lizenz.
+**Kann ich Aspose.Cells kostenlos nutzen?**  
+Ja, Sie können mit einer kostenlosen Testversion beginnen, für die volle Funktionalität und den vollen Support benötigen Sie jedoch eine Lizenz.
 
-4. **Welche häufigen Probleme treten bei der Verwendung von FindOptions auf?**
-   - Stellen Sie sicher, dass die `LookInType` Und `LookAtType` Einstellungen stimmen mit Ihren Suchkriterien überein, um unerwartete Ergebnisse zu vermeiden.
+**Welche häufigen Probleme treten bei der Verwendung von FindOptions auf?**  
+Stellen Sie sicher, dass die `LookInType` Und `LookAtType` Einstellungen stimmen mit Ihren Suchkriterien überein, um unerwartete Ergebnisse zu vermeiden.
 
-5. **Wie optimiere ich die Leistung beim Durchsuchen großer Excel-Dateien?**
-   - Konzentrieren Sie sich auf gezielte Suchen, verwalten Sie den Speicher sinnvoll und verwenden Sie effiziente Codierungspraktiken.
+**Wie optimiere ich die Leistung beim Durchsuchen großer Excel-Dateien?**  
+Konzentrieren Sie sich auf gezielte Suchen, verwalten Sie den Speicher sinnvoll und verwenden Sie effiziente Codierungspraktiken.
 
 ## Ressourcen
 

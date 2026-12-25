@@ -161,16 +161,21 @@ Nauczyłeś się, jak używać Aspose.Cells dla .NET do wydajnego zarządzania t
 **Wezwanie do działania:** Wdróż to rozwiązanie w swoim kolejnym projekcie i przekształć swoje przepływy pracy w programie Excel!
 
 ## Sekcja FAQ
-1. **Jak zainstalować Aspose.Cells dla .NET?**
-   - Użyj menedżera pakietów NuGet lub polecenia .NET CLI, jak opisano powyżej.
-2. **Czy mogę używać Aspose.Cells bez licencji?**
-   - Tak, zacznij od bezpłatnego okresu próbnego, aby ocenić funkcje.
-3. **Jaka jest różnica między sumami ogólnymi i sumami częściowymi w tabelach przestawnych?**
-   - Sumy całkowite stanowią ogólne podsumowanie wszystkich wierszy danych, natomiast sumy częściowe oferują podsumowania na różnych poziomach hierarchii danych.
-4. **Czy można zautomatyzować zadania programu Excel przy użyciu Aspose.Cells?**
-   - Oczywiście! Aspose.Cells umożliwia rozbudowane możliwości automatyzacji w skoroszytach programu Excel.
-5. **Gdzie mogę znaleźć więcej materiałów na temat Aspose.Cells?**
-   - Odkryj [oficjalna dokumentacja](https://reference.aspose.com/cells/net/) oraz na forach wsparcia społeczności, gdzie można uzyskać dalsze wskazówki.
+
+**Jak zainstalować Aspose.Cells dla .NET?**  
+Użyj menedżera pakietów NuGet lub polecenia .NET CLI, jak opisano powyżej.
+
+**Czy mogę używać Aspose.Cells bez licencji?**  
+Tak, zacznij od bezpłatnego okresu próbnego, aby ocenić funkcje.
+
+**Jaka jest różnica między sumami ogólnymi i sumami częściowymi w tabelach przestawnych?**  
+Sumy całkowite stanowią ogólne podsumowanie wszystkich wierszy danych, natomiast sumy częściowe oferują podsumowania na różnych poziomach hierarchii danych.
+
+**Czy można zautomatyzować zadania programu Excel przy użyciu Aspose.Cells?**  
+Oczywiście! Aspose.Cells umożliwia rozbudowane możliwości automatyzacji w skoroszytach programu Excel.
+
+**Gdzie mogę znaleźć więcej materiałów na temat Aspose.Cells?**  
+Odkryj [oficjalna dokumentacja](https://reference.aspose.com/cells/net/) oraz na forach wsparcia społeczności, gdzie można uzyskać dalsze wskazówki.
 
 ## Zasoby
 - Dokumentacja: [Aspose.Cells .NET API Referencyjny](https://reference.aspose.com/cells/net/)

@@ -154,20 +154,20 @@ Zu den nächsten Schritten gehört das Erkunden weiterer Funktionen von Aspose.C
 
 ## FAQ-Bereich
 
-1. **Wie verarbeite ich große Excel-Dateien mit Aspose.Cells?**
-   - Verwenden Sie effiziente Speicherverwaltungstechniken und verarbeiten Sie Daten nach Möglichkeit in Blöcken.
+**Wie verarbeite ich große Excel-Dateien mit Aspose.Cells?**  
+Verwenden Sie effiziente Speicherverwaltungstechniken und verarbeiten Sie Daten nach Möglichkeit in Blöcken.
 
-2. **Kann ich Diagrammeigenschaften mit Aspose.Cells ändern?**
-   - Ja, Aspose.Cells bietet umfangreiche Funktionen zur Diagrammbearbeitung.
+**Kann ich Diagrammeigenschaften mit Aspose.Cells ändern?**  
+Ja, Aspose.Cells bietet umfangreiche Funktionen zur Diagrammbearbeitung.
 
-3. **Ist für die Verwendung von Aspose.Cells eine Microsoft Office-Installation erforderlich?**
-   - Nein, Aspose.Cells arbeitet unabhängig von Microsoft Office.
+**Ist für die Verwendung von Aspose.Cells eine Microsoft Office-Installation erforderlich?**  
+Nein, Aspose.Cells arbeitet unabhängig von Microsoft Office.
 
-4. **Welche Lizenzierungsoptionen gibt es für Aspose.Cells?**
-   - Sie können zwischen einer kostenlosen Testversion, einer temporären Lizenz oder dem Kauf einer Volllizenz wählen.
+**Welche Lizenzierungsoptionen gibt es für Aspose.Cells?**  
+Sie können zwischen einer kostenlosen Testversion, einer temporären Lizenz oder dem Kauf einer Volllizenz wählen.
 
-5. **Wie behebe ich Probleme beim Laden von Arbeitsmappen?**
-   - Stellen Sie sicher, dass die Dateipfade korrekt sind, und prüfen Sie, ob während des Ladevorgangs Ausnahmen aufgetreten sind.
+**Wie behebe ich Probleme beim Laden von Arbeitsmappen?**  
+Stellen Sie sicher, dass die Dateipfade korrekt sind, und prüfen Sie, ob während des Ladevorgangs Ausnahmen aufgetreten sind.
 
 ## Ressourcen
 

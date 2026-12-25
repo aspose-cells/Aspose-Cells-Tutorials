@@ -140,20 +140,20 @@ Ready to give it a try? Implement this solution and see how it optimizes your da
 
 ## FAQ Section
 
-1. **What is LoadDataFilterOptions?**
-   - It's an enumeration that allows you to specify which parts of the workbook should be loaded, like worksheets or charts.
-   
-2. **Can I load workbooks from a database using Aspose.Cells?**
-   - Yes, after fetching the data into memory, you can use Aspose.Cells to process it similarly.
+**What is LoadDataFilterOptions?**  
+It's an enumeration that allows you to specify which parts of the workbook should be loaded, like worksheets or charts.
 
-3. **How do I handle large Excel files efficiently with Aspose.Cells?**
-   - Utilize `LoadFilter` options to exclude unnecessary elements and consider breaking down large files into smaller ones if possible.
+**Can I load workbooks from a database using Aspose.Cells?**  
+Yes, after fetching the data into memory, you can use Aspose.Cells to process it similarly.
 
-4. **What formats can I save a workbook in using Aspose.Cells?**
-   - Besides PDF, you can save workbooks in various formats including Excel, CSV, HTML, and more.
+**How do I handle large Excel files efficiently with Aspose.Cells?**  
+Utilize `LoadFilter` options to exclude unnecessary elements and consider breaking down large files into smaller ones if possible.
 
-5. **Is there support for charts manipulation with Aspose.Cells?**
-   - While this tutorial focuses on excluding charts, Aspose.Cells provides extensive features to manipulate chart data when needed.
+**What formats can I save a workbook in using Aspose.Cells?**  
+Besides PDF, you can save workbooks in various formats including Excel, CSV, HTML, and more.
+
+**Is there support for charts manipulation with Aspose.Cells?**  
+While this tutorial focuses on excluding charts, Aspose.Cells provides extensive features to manipulate chart data when needed.
 
 ## Resources
 

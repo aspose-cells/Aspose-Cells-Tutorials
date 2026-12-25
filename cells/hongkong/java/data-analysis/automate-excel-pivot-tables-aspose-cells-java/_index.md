@@ -153,16 +153,22 @@ Aspose.Cells 可以透過以下應用程式徹底改變您的資料管理：
 - 將 Aspose.Cells 整合到更大的專案中
 準備好嘗試了嗎？深入研究 [Aspose.Cells文檔](https://reference.aspose.com/cells/java/) 了解更多見解！
 ## 常見問題部分（H2）
-1. **如何在我的 Java 專案中安裝 Aspose.Cells？**
-   - 使用 Maven 或 Gradle 依賴項，如上所示。
-2. **我可以同時設定多個儲存格的樣式嗎？**
-   - 是的，遍歷單元格集合併使用循環應用樣式。
-3. **存取資料透視表時有哪些常見問題？**
-   - 在嘗試存取之前，請確保工作簿包含資料透視表，以避免 `NullPointerException`。
-4. **如何有效率地處理大型 Excel 文件？**
-   - 考慮分塊讀取和處理資料或透過及時處理物件來優化記憶體使用。
-5. **如果遇到問題，我可以在哪裡獲得支援？**
-   - 訪問 [Aspose 支援論壇](https://forum.aspose.com/c/cells/9) 尋求社區和專家的幫助。
+
+**如何在我的 Java 專案中安裝 Aspose.Cells？**  
+使用 Maven 或 Gradle 依賴項，如上所示。
+
+**我可以同時設定多個儲存格的樣式嗎？**  
+是的，遍歷單元格集合併使用循環應用樣式。
+
+**存取資料透視表時有哪些常見問題？**  
+在嘗試存取之前，請確保工作簿包含資料透視表，以避免 `NullPointerException`。
+
+**如何有效率地處理大型 Excel 文件？**  
+考慮分塊讀取和處理資料或透過及時處理物件來優化記憶體使用。
+
+**如果遇到問題，我可以在哪裡獲得支援？**  
+訪問 [Aspose 支援論壇](https://forum.aspose.com/c/cells/9) 尋求社區和專家的幫助。
+
 ## 資源
 - **文件:** 探索更多 [Aspose.Cells文檔](https://reference.aspose.com/cells/java/)
 - **下載：** 取得最新版本 [這裡](https://releases.aspose.com/cells/java/)

@@ -156,20 +156,20 @@ Bây giờ bạn đã biết cách khai thác sức mạnh của Aspose.Cells .N
 
 ## Phần Câu hỏi thường gặp
 
-1. **Smart Marker là gì?**
-   - Smart Marker trong Aspose.Cells cho .NET hoạt động như trình giữ chỗ trong các mẫu Excel có thể tự động thay thế bằng dữ liệu thực tế trong quá trình xử lý.
+**Smart Marker là gì?**  
+Smart Marker trong Aspose.Cells cho .NET hoạt động như trình giữ chỗ trong các mẫu Excel có thể tự động thay thế bằng dữ liệu thực tế trong quá trình xử lý.
 
-2. **Làm thế nào để xử lý các tập dữ liệu lớn một cách hiệu quả?**
-   - Chia tập dữ liệu của bạn thành các phần nhỏ hơn và xử lý chúng theo từng bước để tránh tràn bộ nhớ.
+**Làm thế nào để xử lý các tập dữ liệu lớn một cách hiệu quả?**  
+Chia tập dữ liệu của bạn thành các phần nhỏ hơn và xử lý chúng theo từng bước để tránh tràn bộ nhớ.
 
-3. **Tôi có thể tích hợp Aspose.Cells với các ứng dụng khác không?**
-   - Có, Aspose.Cells for .NET có thể được tích hợp với nhiều hệ thống khác nhau như CRM hoặc ERP để tự động hóa quy trình làm việc dữ liệu.
+**Tôi có thể tích hợp Aspose.Cells với các ứng dụng khác không?**  
+Có, Aspose.Cells for .NET có thể được tích hợp với nhiều hệ thống khác nhau như CRM hoặc ERP để tự động hóa quy trình làm việc dữ liệu.
 
-4. **Có phiên bản miễn phí của Aspose.Cells không?**
-   - Có phiên bản dùng thử cho phép bạn kiểm tra các tính năng, mặc dù nó có một số hạn chế so với phiên bản đầy đủ được cấp phép.
+**Có phiên bản miễn phí của Aspose.Cells không?**  
+Có phiên bản dùng thử cho phép bạn kiểm tra các tính năng, mặc dù nó có một số hạn chế so với phiên bản đầy đủ được cấp phép.
 
-5. **Tôi phải làm gì nếu Smart Markers không xử lý đúng cách?**
-   - Kiểm tra lại cú pháp giữ chỗ của mẫu và đảm bảo nó khớp chính xác với cấu trúc nguồn dữ liệu của bạn.
+**Tôi phải làm gì nếu Smart Markers không xử lý đúng cách?**  
+Kiểm tra lại cú pháp giữ chỗ của mẫu và đảm bảo nó khớp chính xác với cấu trúc nguồn dữ liệu của bạn.
 
 ## Tài nguyên
 

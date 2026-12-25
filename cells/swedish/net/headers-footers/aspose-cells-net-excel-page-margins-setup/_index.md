@@ -146,16 +146,21 @@ I den här handledningen har vi utforskat hur man ställer in sidmarginaler med 
 Varför inte prova det? Börja implementera dessa lösningar i dina egna applikationer idag!
 
 ## FAQ-sektion
-1. **Kan jag använda Aspose.Cells med .NET Core?**
-   - Ja, Aspose.Cells stöder både .NET Framework- och .NET Core-applikationer.
-2. **Hur hanterar jag undantag när jag anger sidmarginaler?**
-   - Slå in din kod i try-catch-block för att hantera potentiella fel på ett smidigt sätt.
-3. **Är det möjligt att ställa in egna enheter för marginaler utöver tum?**
-   - Ja, Aspose.Cells stöder olika måttenheter; se dokumentationen för mer information.
-4. **Vad ska jag göra om mitt dokuments layout ändras oväntat efter att marginalerna har ställts in?**
-   - Kontrollera att alla marginalinställningar är korrekt tillämpade och kontrollera om det finns några motstridiga stilar eller format.
-5. **Hur kan jag automatisera generering av Excel-rapporter med Aspose.Cells?**
-   - Använd Aspose.Cells API för att programmatiskt skapa, modifiera och spara Excel-filer baserat på dina datakrav.
+
+**Kan jag använda Aspose.Cells med .NET Core?**  
+Ja, Aspose.Cells stöder både .NET Framework- och .NET Core-applikationer.
+
+**Hur hanterar jag undantag när jag anger sidmarginaler?**  
+Slå in din kod i try-catch-block för att hantera potentiella fel på ett smidigt sätt.
+
+**Är det möjligt att ställa in egna enheter för marginaler utöver tum?**  
+Ja, Aspose.Cells stöder olika måttenheter; se dokumentationen för mer information.
+
+**Vad ska jag göra om mitt dokuments layout ändras oväntat efter att marginalerna har ställts in?**  
+Kontrollera att alla marginalinställningar är korrekt tillämpade och kontrollera om det finns några motstridiga stilar eller format.
+
+**Hur kan jag automatisera generering av Excel-rapporter med Aspose.Cells?**  
+Använd Aspose.Cells API för att programmatiskt skapa, modifiera och spara Excel-filer baserat på dina datakrav.
 
 ## Resurser
 - [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/)

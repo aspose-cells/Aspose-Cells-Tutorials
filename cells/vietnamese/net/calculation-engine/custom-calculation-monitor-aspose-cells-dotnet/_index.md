@@ -154,20 +154,20 @@ Bằng cách làm theo hướng dẫn này, giờ đây bạn đã có các côn
 
 ## Phần Câu hỏi thường gặp
 
-1. **Màn hình tính toán là gì?**
-   - Một công cụ kiểm soát thời điểm tính toán lại các công thức Excel, cho phép tối ưu hóa các ô hoặc trang tính cụ thể.
+**Màn hình tính toán là gì?**  
+Một công cụ kiểm soát thời điểm tính toán lại các công thức Excel, cho phép tối ưu hóa các ô hoặc trang tính cụ thể.
 
-2. **Tôi phải xử lý tình trạng gián đoạn nhiều cell như thế nào?**
-   - Mở rộng `if` tình trạng trong `BeforeCalculate` để khớp các ô bổ sung bằng cách sử dụng các toán tử logic như `||`.
+**Tôi phải xử lý tình trạng gián đoạn nhiều cell như thế nào?**  
+Mở rộng `if` tình trạng trong `BeforeCalculate` để khớp các ô bổ sung bằng cách sử dụng các toán tử logic như `||`.
 
-3. **Aspose.Cells có thể xử lý hiệu quả các bảng tính lớn không?**
-   - Có, với các kỹ thuật quản lý và tối ưu hóa bộ nhớ phù hợp.
+**Aspose.Cells có thể xử lý hiệu quả các bảng tính lớn không?**  
+Có, với các kỹ thuật quản lý và tối ưu hóa bộ nhớ phù hợp.
 
-4. **Tôi có thể tìm thêm ví dụ về cách sử dụng Aspose.Cells ở đâu?**
-   - Các [Tài liệu Aspose](https://reference.aspose.com/cells/net/) cung cấp hướng dẫn toàn diện và mẫu mã.
+**Tôi có thể tìm thêm ví dụ về cách sử dụng Aspose.Cells ở đâu?**  
+Các [Tài liệu Aspose](https://reference.aspose.com/cells/net/) cung cấp hướng dẫn toàn diện và mẫu mã.
 
-5. **Nếu giấy phép của tôi không được thiết lập đúng cách thì sao?**
-   - Đảm bảo tệp giấy phép của bạn được tham chiếu đúng trong dự án hoặc yêu cầu giấy phép tạm thời để thử nghiệm.
+**Nếu giấy phép của tôi không được thiết lập đúng cách thì sao?**  
+Đảm bảo tệp giấy phép của bạn được tham chiếu đúng trong dự án hoặc yêu cầu giấy phép tạm thời để thử nghiệm.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

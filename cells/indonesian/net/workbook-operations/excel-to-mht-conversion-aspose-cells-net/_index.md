@@ -108,16 +108,21 @@ Elsajátítottad az Excel fájlok MHT formátumba konvertálását az Aspose.Cel
 Készen állsz az alkalmazása képességeinek bővítésére? Próbáld ki ezt a megoldást a következő projektedben!
 
 ## GYIK szekció
-1. **Mi az MHT formátum, és miért érdemes használni?**
-   - Az MHT (MIME HTML) egyetlen fájlba egyesíti a weboldal összes erőforrását az egyszerű megosztás és offline megtekintés érdekében.
-2. **Átalakíthatok Excel fájlokat más formátumokba az Aspose.Cells segítségével?**
-   - Igen! Az Aspose.Cells különféle formátumokat támogat, például PDF-et, CSV-t és egyebeket.
-3. **Van bármilyen korlátozás az átalakítható Excel fájlok méretére vonatkozóan?**
-   - Bár az Aspose.Cells hatékonyan kezeli a nagy fájlokat, a teljesítménye a rendszer erőforrásaitól függően változhat.
-4. **Hogyan kezeljem a képeket MHT konverziók során?**
-   - A képek automatikusan beágyazódnak az MHT fájlba, megőrzve eredeti minőségüket.
-5. **Mit tegyek, ha a konverzió sikertelen?**
-   - A részletekért tekintse meg a hibaüzeneteket, győződjön meg a helyes elérési utakat és licenceket, és segítségért forduljon az Aspose támogatási fórumához.
+
+**Mi az MHT formátum, és miért érdemes használni?**  
+Az MHT (MIME HTML) egyetlen fájlba egyesíti a weboldal összes erőforrását az egyszerű megosztás és offline megtekintés érdekében.
+
+**Átalakíthatok Excel fájlokat más formátumokba az Aspose.Cells segítségével?**  
+Igen! Az Aspose.Cells különféle formátumokat támogat, például PDF-et, CSV-t és egyebeket.
+
+**Van bármilyen korlátozás az átalakítható Excel fájlok méretére vonatkozóan?**  
+Bár az Aspose.Cells hatékonyan kezeli a nagy fájlokat, a teljesítménye a rendszer erőforrásaitól függően változhat.
+
+**Hogyan kezeljem a képeket MHT konverziók során?**  
+A képek automatikusan beágyazódnak az MHT fájlba, megőrzve eredeti minőségüket.
+
+**Mit tegyek, ha a konverzió sikertelen?**  
+A részletekért tekintse meg a hibaüzeneteket, győződjön meg a helyes elérési utakat és licenceket, és segítségért forduljon az Aspose támogatási fórumához.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

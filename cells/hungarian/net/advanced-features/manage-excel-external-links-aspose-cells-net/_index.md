@@ -117,16 +117,21 @@ Most már megtanultad, hogyan kezelheted hatékonyan a külső hivatkozásokat a
 **Következő lépések**Kísérletezzen különböző linkkezelési forgatókönyvekkel, vagy merüljön el mélyebben az Aspose.Cells átfogó dokumentációjában a fejlettebb funkciók feloldásához.
 
 ## GYIK szekció
-1. **Hogyan kezelhetek több külső hivatkozást egy munkafüzetben?**
-   - Használjon ciklust az iterációhoz `Worksheets.ExternalLinks`.
-2. **Megváltoztathatom egyszerre az összes külső hivatkozás adatforrását?**
-   - Igen, kötegelt módosításokhoz ciklust kell használni.
-3. **Mi van, ha a munkafüzetemben nincsenek külső hivatkozások?**
-   - Hozzáférés előtt ellenőrizze a darabszámot; a kivételeket megfelelően kezelje.
-4. **Hogyan biztosíthatom, hogy a kódom hatékonyan kezelje a nagy fájlokat?**
-   - Optimalizálja a memóriahasználatot, és vegye figyelembe az aszinkron feldolgozást.
-5. **Alkalmas az Aspose.Cells .NET vállalati szintű alkalmazásokhoz?**
-   - Igen, úgy tervezték, hogy robusztus, skálázható megoldásokat támogasson.
+
+**Hogyan kezelhetek több külső hivatkozást egy munkafüzetben?**  
+Használjon ciklust az iterációhoz `Worksheets.ExternalLinks`.
+
+**Megváltoztathatom egyszerre az összes külső hivatkozás adatforrását?**  
+Igen, kötegelt módosításokhoz ciklust kell használni.
+
+**Mi van, ha a munkafüzetemben nincsenek külső hivatkozások?**  
+Hozzáférés előtt ellenőrizze a darabszámot; a kivételeket megfelelően kezelje.
+
+**Hogyan biztosíthatom, hogy a kódom hatékonyan kezelje a nagy fájlokat?**  
+Optimalizálja a memóriahasználatot, és vegye figyelembe az aszinkron feldolgozást.
+
+**Alkalmas az Aspose.Cells .NET vállalati szintű alkalmazásokhoz?**  
+Igen, úgy tervezték, hogy robusztus, skálázható megoldásokat támogasson.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/net/)

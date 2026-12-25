@@ -150,16 +150,20 @@ Workbook workbook = new Workbook(dataDir + "Book_CSV.csv", loadOptions);
 
 ## 常見問題部分
 
-1. **如何處理大型 CSV 檔案而不耗盡記憶體？**
-   - 監控 JVM 堆大小並根據需要調整配置。
-2. **Aspose.Cells 可以載入有非標準分隔符號的 CSV 檔案嗎？**
-   - 是的，配置 `LoadOptions` 指定自訂分隔符號。
-3. **如果我的 CSV 檔案包含複雜資料類型怎麼辦？**
-   - 利用 Aspose 的高階解析功能來準確表示資料。
-4. **如何將載入的 CSV 轉換為 Excel 格式？**
-   - 載入後，使用 `Workbook.save()` 採用適當的保存格式。
-5. **Aspose.Cells 可以免費使用嗎？**
-   - 臨時許可證可供評估；購買商業用途的許可證。
+**如何處理大型 CSV 檔案而不耗盡記憶體？**  
+監控 JVM 堆大小並根據需要調整配置。
+
+**Aspose.Cells 可以載入有非標準分隔符號的 CSV 檔案嗎？**  
+是的，配置 `LoadOptions` 指定自訂分隔符號。
+
+**如果我的 CSV 檔案包含複雜資料類型怎麼辦？**  
+利用 Aspose 的高階解析功能來準確表示資料。
+
+**如何將載入的 CSV 轉換為 Excel 格式？**  
+載入後，使用 `Workbook.save()` 採用適當的保存格式。
+
+**Aspose.Cells 可以免費使用嗎？**  
+臨時許可證可供評估；購買商業用途的許可證。
 
 ## 資源
 

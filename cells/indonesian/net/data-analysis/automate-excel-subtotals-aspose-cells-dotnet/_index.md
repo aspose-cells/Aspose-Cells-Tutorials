@@ -140,20 +140,20 @@ Cobalah menerapkan solusi ini hari ini dan lihat berapa banyak waktu yang dapat 
 
 ## GYIK szekció (H2)
 
-1. **Hogyan kezelhetek nagy Excel fájlokat az Aspose.Cells segítségével?** 
-   Pertimbangkan untuk menggunakan praktik hemat memori seperti streaming data atau mengoptimalkan pola akses sel.
-   
-2. **Dapatkah saya menggunakan Aspose.Cells untuk .NET tanpa membeli lisensi?**
-   Ya, Anda dapat memulai dengan uji coba gratis dan kemudian memperoleh lisensi sementara atau penuh sesuai kebutuhan.
+**Hogyan kezelhetek nagy Excel fájlokat az Aspose.Cells segítségével?**  
+Pertimbangkan untuk menggunakan praktik hemat memori seperti streaming data atau mengoptimalkan pola akses sel.
 
-3. **Apa saja kesalahan umum saat menerapkan subtotal?**
-   Biztosítsa a `CellArea` didefinisikan dengan benar untuk menghindari pengecualian di luar batas.
+**Dapatkah saya menggunakan Aspose.Cells untuk .NET tanpa membeli lisensi?**  
+Ya, Anda dapat memulai dengan uji coba gratis dan kemudian memperoleh lisensi sementara atau penuh sesuai kebutuhan.
 
-4. **Az Aspose.Cells kompatibilis az összes Excel verzióval?**
-   Ya, ini mendukung berbagai format termasuk XLS, XLSX, dan CSV.
+**Apa saja kesalahan umum saat menerapkan subtotal?**  
+Biztosítsa a `CellArea` didefinisikan dengan benar untuk menghindari pengecualian di luar batas.
 
-5. **Bagaimana saya dapat berkontribusi ke komunitas Aspose atau mendapatkan dukungan?**
-   Látogatás [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9) untuk bantuan atau untuk berbagi wawasan Anda dengan pengguna lain.
+**Az Aspose.Cells kompatibilis az összes Excel verzióval?**  
+Ya, ini mendukung berbagai format termasuk XLS, XLSX, dan CSV.
+
+**Bagaimana saya dapat berkontribusi ke komunitas Aspose atau mendapatkan dukungan?**  
+Látogatás [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9) untuk bantuan atau untuk berbagi wawasan Anda dengan pengguna lain.
 
 ## Erőforrás
 

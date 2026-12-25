@@ -133,16 +133,21 @@ En suivant ce guide, vous avez appris à charger un classeur Excel, à accéder 
 **Prochaines étapes :** Découvrez les fonctionnalités supplémentaires d'Aspose.Cells pour améliorer encore les fonctionnalités de votre application. Essayez d'implémenter cette solution dans un projet dès aujourd'hui !
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Cells pour Java ?**
-   Une bibliothèque puissante permettant aux développeurs de travailler avec des fichiers Excel par programmation sans avoir besoin d'installer Microsoft Office.
-2. **Comment gérer efficacement les fichiers Excel volumineux ?**
-   Utiliser des méthodes comme `Workbook.setMemorySetting()` pour gérer efficacement l'utilisation de la mémoire lorsque vous travaillez avec des fichiers volumineux.
-3. **Aspose.Cells peut-il fonctionner sur n’importe quelle plate-forme Java ?**
-   Oui, il est compatible avec toutes les principales plates-formes Java, y compris JDK 8 et supérieur.
-4. **Quels sont les avantages de la vérification programmatique des mots de passe des feuilles de calcul ?**
-   Il améliore la sécurité des données en garantissant uniquement l'accès autorisé aux feuilles protégées.
-5. **Comment intégrer Aspose.Cells avec d'autres systèmes ?**
-   Utilisez son API étendue pour vous connecter à des bases de données ou à des services Web pour des solutions complètes de gestion des données.
+
+**Qu'est-ce qu'Aspose.Cells pour Java ?**  
+Une bibliothèque puissante permettant aux développeurs de travailler avec des fichiers Excel par programmation sans avoir besoin d'installer Microsoft Office.
+
+**Comment gérer efficacement les fichiers Excel volumineux ?**  
+Utiliser des méthodes comme `Workbook.setMemorySetting()` pour gérer efficacement l'utilisation de la mémoire lorsque vous travaillez avec des fichiers volumineux.
+
+**Aspose.Cells peut-il fonctionner sur n’importe quelle plate-forme Java ?**  
+Oui, il est compatible avec toutes les principales plates-formes Java, y compris JDK 8 et supérieur.
+
+**Quels sont les avantages de la vérification programmatique des mots de passe des feuilles de calcul ?**  
+Il améliore la sécurité des données en garantissant uniquement l'accès autorisé aux feuilles protégées.
+
+**Comment intégrer Aspose.Cells avec d'autres systèmes ?**  
+Utilisez son API étendue pour vous connecter à des bases de données ou à des services Web pour des solutions complètes de gestion des données.
 
 ## Ressources
 - **Documentation:** [Référence Java Aspose.Cells](https://reference.aspose.com/cells/java/)

@@ -135,16 +135,20 @@ Pour explorer davantage le potentiel de la bibliothèque, envisagez d'expérimen
 
 ## Section FAQ
 
-1. **Comment gérer de grands classeurs Excel avec Aspose.Cells ?**
-   - Utiliser des techniques efficaces de gestion de la mémoire, comme jeter les objets après utilisation.
-2. **Puis-je personnaliser davantage d’options d’enregistrement HTML ?**
-   - Oui, explorez `HtmlSaveOptions` pour des configurations supplémentaires comme le style CSS et les balises méta.
-3. **Que faire si mon fichier Excel contient des formules qui doivent être conservées au format HTML ?**
-   - Assurez-vous que les résultats de la formule sont visibles en évaluant le classeur avant la conversion.
-4. **Comment puis-je obtenir une licence permanente pour Aspose.Cells ?**
-   - Visite [Page d'achat d'Aspose](https://purchase.aspose.com/buy) pour explorer les options de licence.
-5. **Que faire si mon fichier HTML de sortie ne s'affiche pas correctement dans les navigateurs ?**
-   - Vérifiez la compatibilité du navigateur et assurez-vous que vos options d’enregistrement HTML sont correctement définies.
+**Comment gérer de grands classeurs Excel avec Aspose.Cells ?**  
+Utiliser des techniques efficaces de gestion de la mémoire, comme jeter les objets après utilisation.
+
+**Puis-je personnaliser davantage d’options d’enregistrement HTML ?**  
+Oui, explorez `HtmlSaveOptions` pour des configurations supplémentaires comme le style CSS et les balises méta.
+
+**Que faire si mon fichier Excel contient des formules qui doivent être conservées au format HTML ?**  
+Assurez-vous que les résultats de la formule sont visibles en évaluant le classeur avant la conversion.
+
+**Comment puis-je obtenir une licence permanente pour Aspose.Cells ?**  
+Visite [Page d'achat d'Aspose](https://purchase.aspose.com/buy) pour explorer les options de licence.
+
+**Que faire si mon fichier HTML de sortie ne s'affiche pas correctement dans les navigateurs ?**  
+Vérifiez la compatibilité du navigateur et assurez-vous que vos options d’enregistrement HTML sont correctement définies.
 
 ## Ressources
 

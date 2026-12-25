@@ -166,16 +166,20 @@ Trong hướng dẫn này, chúng tôi đã khám phá cách thêm hình mờ Wo
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Cells dành cho .NET là gì?**
-   - Một thư viện cho phép các nhà phát triển tạo, thao tác và chuyển đổi các tệp Excel trong các ứng dụng .NET.
-2. **Làm thế nào tôi có thể xin được giấy phép tạm thời cho Aspose.Cells?**
-   - Ghé thăm [Trang web Aspose](https://purchase.aspose.com/temporary-license/) để yêu cầu cấp giấy phép tạm thời.
-3. **Tôi có thể thêm hình mờ vào nhiều biểu đồ cùng lúc không?**
-   - Có, hãy lặp qua các biểu đồ trong bảng tính của bạn và áp dụng các đoạn mã tương tự cho từng biểu đồ.
-4. **Aspose.Cells hỗ trợ những định dạng nào để lưu tệp?**
-   - Nó hỗ trợ nhiều định dạng tệp Excel khác nhau như XLSX, XLS, CSV, v.v.
-5. **Làm sao để đảm bảo hình mờ của tôi có thể nhìn thấy được nhưng không gây khó chịu?**
-   - Điều chỉnh độ trong suốt và kích thước phông chữ của WordArt để đạt được sự cân bằng giữa khả năng hiển thị và sự tinh tế.
+**Aspose.Cells dành cho .NET là gì?**  
+Một thư viện cho phép các nhà phát triển tạo, thao tác và chuyển đổi các tệp Excel trong các ứng dụng .NET.
+
+**Làm thế nào tôi có thể xin được giấy phép tạm thời cho Aspose.Cells?**  
+Ghé thăm [Trang web Aspose](https://purchase.aspose.com/temporary-license/) để yêu cầu cấp giấy phép tạm thời.
+
+**Tôi có thể thêm hình mờ vào nhiều biểu đồ cùng lúc không?**  
+Có, hãy lặp qua các biểu đồ trong bảng tính của bạn và áp dụng các đoạn mã tương tự cho từng biểu đồ.
+
+**Aspose.Cells hỗ trợ những định dạng nào để lưu tệp?**  
+Nó hỗ trợ nhiều định dạng tệp Excel khác nhau như XLSX, XLS, CSV, v.v.
+
+**Làm sao để đảm bảo hình mờ của tôi có thể nhìn thấy được nhưng không gây khó chịu?**  
+Điều chỉnh độ trong suốt và kích thước phông chữ của WordArt để đạt được sự cân bằng giữa khả năng hiển thị và sự tinh tế.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/)

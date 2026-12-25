@@ -164,20 +164,20 @@ Como próximos pasos, considere profundizar en funcionalidades más avanzadas o 
 
 ## Sección de preguntas frecuentes
 
-1. **¿Para qué se utiliza Aspose.Cells para Java?**  
-   Es una potente biblioteca para manipular hojas de cálculo de Excel mediante programación en aplicaciones Java.
+**¿Para qué se utiliza Aspose.Cells para Java?**  
+Es una potente biblioteca para manipular hojas de cálculo de Excel mediante programación en aplicaciones Java.
 
-2. **¿Cómo obtengo una licencia temporal para Aspose.Cells?**  
-   Visita el [Sitio web de Aspose](https://purchase.aspose.com/temporary-license/) y siga las instrucciones para solicitar una licencia temporal.
+**¿Cómo obtengo una licencia temporal para Aspose.Cells?**  
+Visita el [Sitio web de Aspose](https://purchase.aspose.com/temporary-license/) y siga las instrucciones para solicitar una licencia temporal.
 
-3. **¿Puede Aspose.Cells manejar archivos grandes de Excel de manera eficiente?**  
-   Sí, está diseñado para administrar grandes conjuntos de datos con un rendimiento optimizado.
+**¿Puede Aspose.Cells manejar archivos grandes de Excel de manera eficiente?**  
+Sí, está diseñado para administrar grandes conjuntos de datos con un rendimiento optimizado.
 
-4. **¿Qué versiones de Java son compatibles con Aspose.Cells para Java 25.3?**  
-   Se recomienda Java 8 o posterior para compatibilidad y rendimiento óptimo.
+**¿Qué versiones de Java son compatibles con Aspose.Cells para Java 25.3?**  
+Se recomienda Java 8 o posterior para compatibilidad y rendimiento óptimo.
 
-5. **¿Dónde puedo encontrar más ejemplos del uso de Aspose.Cells para Java?**  
-   El [Documentación de Aspose](https://reference.aspose.com/cells/java/) Proporciona guías completas y ejemplos de código.
+**¿Dónde puedo encontrar más ejemplos del uso de Aspose.Cells para Java?**  
+El [Documentación de Aspose](https://reference.aspose.com/cells/java/) Proporciona guías completas y ejemplos de código.
 
 ## Recursos
 

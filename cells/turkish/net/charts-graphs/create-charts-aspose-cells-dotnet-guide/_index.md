@@ -178,16 +178,21 @@ Bu eğitim, .NET'te Aspose.Cells ile grafikler oluşturma ve yönetme konusunda 
 **Sonraki Adımlar:** Farklı grafik stilleri deneyin ve Aspose.Cells'in potansiyelinden tam olarak yararlanmak için onu daha büyük projelere entegre edin.
 
 ## SSS Bölümü
-1. **Aspose.Cells başka hangi grafik türlerini destekliyor?**
-   - Aspose.Cells, çubuk, çizgi, pasta, dağılım ve daha fazlası dahil olmak üzere çeşitli grafik türlerini destekler.
-2. **Aspose.Cells kullanarak Excel dosyasındaki mevcut grafikleri değiştirebilir miyim?**
-   - Evet, çalışma kitabını yükleyip şuraya erişerek mevcut tüm grafiklere erişebilir ve bunları değiştirebilirsiniz: `Charts` koleksiyon.
-3. **Dinamik verilerle grafik güncellemelerini otomatikleştirmek mümkün müdür?**
-   - Kesinlikle! Grafikler için veri kaynaklarını gerçek zamanlı değişiklikleri yansıtacak şekilde programatik olarak güncelleyebilirsiniz.
-4. **Performans düşüşü yaşamadan büyük veri kümelerini nasıl yönetebilirim?**
-   - Görünür satır/sütun sayısını sınırlayarak ve verimli bellek yönetimi uygulamalarını kullanarak optimize edin.
-5. **Aspose.Cells hem .NET Framework hem de .NET Core uygulamaları için kullanılabilir mi?**
-   - Evet, her iki platformla da uyumludur ve farklı ortamlarda esneklik sağlar.
+
+**Aspose.Cells başka hangi grafik türlerini destekliyor?**  
+Aspose.Cells, çubuk, çizgi, pasta, dağılım ve daha fazlası dahil olmak üzere çeşitli grafik türlerini destekler.
+
+**Aspose.Cells kullanarak Excel dosyasındaki mevcut grafikleri değiştirebilir miyim?**  
+Evet, çalışma kitabını yükleyip şuraya erişerek mevcut tüm grafiklere erişebilir ve bunları değiştirebilirsiniz: `Charts` koleksiyon.
+
+**Dinamik verilerle grafik güncellemelerini otomatikleştirmek mümkün müdür?**  
+Kesinlikle! Grafikler için veri kaynaklarını gerçek zamanlı değişiklikleri yansıtacak şekilde programatik olarak güncelleyebilirsiniz.
+
+**Performans düşüşü yaşamadan büyük veri kümelerini nasıl yönetebilirim?**  
+Görünür satır/sütun sayısını sınırlayarak ve verimli bellek yönetimi uygulamalarını kullanarak optimize edin.
+
+**Aspose.Cells hem .NET Framework hem de .NET Core uygulamaları için kullanılabilir mi?**  
+Evet, her iki platformla da uyumludur ve farklı ortamlarda esneklik sağlar.
 
 ## Kaynaklar
 - **Belgeler:** Daha fazlasını keşfedin [Aspose'un resmi belgeleri](https://docs.aspose.com/cells/net/).

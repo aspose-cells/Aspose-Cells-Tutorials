@@ -123,16 +123,21 @@ Ao longo deste guia, exploramos como o Aspose.Cells para .NET simplifica operaç
 **Próximos passos:** Explore recursos adicionais, como opções de exportação de dados ou manipulação de estilo, para aproveitar ainda mais o poder do Aspose.Cells.
 
 ## Seção de perguntas frequentes
-1. **Qual é a diferença entre uma licença temporária e uma compra completa?**
-   - Uma licença temporária permite testes estendidos com acesso a todos os recursos, enquanto uma licença adquirida oferece suporte ao uso em produção sem limitações de tempo.
-2. **Posso carregar várias pastas de trabalho simultaneamente?**
-   - Sim, mas esteja atento ao uso da memória. Cada `Workbook` instância consome recursos.
-3. **Como posso rastrear precedentes para um intervalo inteiro em vez de uma única célula?**
-   - Use o `GetPrecedents()` método em cada célula dentro do intervalo desejado ou iterar sobre as células programaticamente.
-4. **E se minha pasta de trabalho não estiver carregando corretamente?**
-   - Verifique se os caminhos dos arquivos estão corretos e se você tem permissões suficientes para ler os arquivos. Além disso, verifique se há problemas de compatibilidade com as versões do Excel.
-5. **O Aspose.Cells .NET é adequado para aplicações empresariais de larga escala?**
-   - Sim, suas otimizações de desempenho e rico conjunto de recursos o tornam ideal para projetos de nível empresarial que exigem recursos robustos de manipulação de dados.
+
+**Qual é a diferença entre uma licença temporária e uma compra completa?**  
+Uma licença temporária permite testes estendidos com acesso a todos os recursos, enquanto uma licença adquirida oferece suporte ao uso em produção sem limitações de tempo.
+
+**Posso carregar várias pastas de trabalho simultaneamente?**  
+Sim, mas esteja atento ao uso da memória. Cada `Workbook` instância consome recursos.
+
+**Como posso rastrear precedentes para um intervalo inteiro em vez de uma única célula?**  
+Use o `GetPrecedents()` método em cada célula dentro do intervalo desejado ou iterar sobre as células programaticamente.
+
+**E se minha pasta de trabalho não estiver carregando corretamente?**  
+Verifique se os caminhos dos arquivos estão corretos e se você tem permissões suficientes para ler os arquivos. Além disso, verifique se há problemas de compatibilidade com as versões do Excel.
+
+**O Aspose.Cells .NET é adequado para aplicações empresariais de larga escala?**  
+Sim, suas otimizações de desempenho e rico conjunto de recursos o tornam ideal para projetos de nível empresarial que exigem recursos robustos de manipulação de dados.
 
 ## Recursos
 - [Documentação do Aspose.Cells](https://reference.aspose.com/cells/net/)

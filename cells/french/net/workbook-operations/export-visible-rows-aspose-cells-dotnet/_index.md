@@ -125,16 +125,20 @@ Vous maîtrisez désormais parfaitement l'utilisation d'Aspose.Cells pour .NET p
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Cells pour .NET ?** 
-   Une bibliothèque puissante pour créer, modifier et convertir des fichiers Excel par programmation dans des applications .NET.
-2. **Puis-je utiliser Aspose.Cells à titre d'essai ?**
-   Oui, téléchargez un essai gratuit pour tester les fonctionnalités d'Aspose.Cells [ici](https://releases.aspose.com/cells/net/).
-3. **Comment gérer efficacement les fichiers Excel volumineux avec Aspose.Cells ?**
-   Utilisez des plages spécifiques pour l’exportation de données et gérez la mémoire en supprimant correctement les objets.
-4. **Est-il possible d'exporter uniquement les lignes visibles d'une feuille Excel ?**
-   Absolument, en utilisant `ExportTableOptions` vous pouvez définir `PlotVisibleRows` à vrai.
-5. **Où puis-je obtenir de l'aide si je rencontre des problèmes avec Aspose.Cells pour .NET ?**
-   Visitez le [Forum Aspose](https://forum.aspose.com/c/cells/9) pour le soutien communautaire et officiel.
+**Qu'est-ce qu'Aspose.Cells pour .NET ?**  
+Une bibliothèque puissante pour créer, modifier et convertir des fichiers Excel par programmation dans des applications .NET.
+
+**Puis-je utiliser Aspose.Cells à titre d'essai ?**  
+Oui, téléchargez un essai gratuit pour tester les fonctionnalités d'Aspose.Cells [ici](https://releases.aspose.com/cells/net/).
+
+**Comment gérer efficacement les fichiers Excel volumineux avec Aspose.Cells ?**  
+Utilisez des plages spécifiques pour l’exportation de données et gérez la mémoire en supprimant correctement les objets.
+
+**Est-il possible d'exporter uniquement les lignes visibles d'une feuille Excel ?**  
+Absolument, en utilisant `ExportTableOptions` vous pouvez définir `PlotVisibleRows` à vrai.
+
+**Où puis-je obtenir de l'aide si je rencontre des problèmes avec Aspose.Cells pour .NET ?**  
+Visitez le [Forum Aspose](https://forum.aspose.com/c/cells/9) pour le soutien communautaire et officiel.
 
 ## Ressources
 

@@ -110,16 +110,22 @@ Wanneer u met Aspose.Cells in Java werkt, dient u rekening te houden met het vol
 In deze tutorial heb je geleerd hoe je aangepaste themakleuren in Aspose.Cells implementeert met Java. Door deze stappen te volgen, kun je visueel aantrekkelijke Excel-rapporten maken die zijn afgestemd op jouw behoeften. Overweeg om te experimenteren met verschillende kleurencombinaties of Aspose.Cells te integreren in grotere dataverwerkingsworkflows.
 **Volgende stappen:** Ontdek de [Aspose-documentatie](https://reference.aspose.com/cells/java/) voor meer geavanceerde functies en functionaliteiten van Aspose.Cells.
 ## FAQ-sectie
-1. **Hoe stel ik Aspose.Cells in voor een nieuw project?**
-   - Gebruik Maven of Gradle om de afhankelijkheid op te nemen en initialiseer vervolgens uw `Workbook` object zoals getoond in deze tutorial.
-2. **Kan ik aangepaste thema's gebruiken in meerdere werkmappen?**
-   - Ja, nadat u deze hebt gedefinieerd, kunt u een aangepaste thema-array op elk werkmapexemplaar toepassen.
-3. **Wat moet ik doen als mijn kleuren niet correct worden weergegeven?**
-   - Zorg ervoor dat de kleurtoewijzingen overeenkomen met de posities van de thematische elementen, zoals gespecificeerd in de Aspose.Cells-documentatie.
-4. **Zit er een limiet aan het aantal aangepaste thema's dat ik kan definiëren?**
-   - U kunt talloze thema's maken, maar het is voor de prestaties van groot belang dat u deze thema's efficiënt beheert binnen uw toepassing.
-5. **Waar kan ik meer informatie of ondersteuning vinden als ik dat nodig heb?**
-   - Bezoek [Aspose-ondersteuning](https://forum.aspose.com/c/cells/9) voor hulp en aanvullende bronnen, zoals documentatie en communityforums.
+
+**Hoe stel ik Aspose.Cells in voor een nieuw project?**  
+Gebruik Maven of Gradle om de afhankelijkheid op te nemen en initialiseer vervolgens uw `Workbook` object zoals getoond in deze tutorial.
+
+**Kan ik aangepaste thema's gebruiken in meerdere werkmappen?**  
+Ja, nadat u deze hebt gedefinieerd, kunt u een aangepaste thema-array op elk werkmapexemplaar toepassen.
+
+**Wat moet ik doen als mijn kleuren niet correct worden weergegeven?**  
+Zorg ervoor dat de kleurtoewijzingen overeenkomen met de posities van de thematische elementen, zoals gespecificeerd in de Aspose.Cells-documentatie.
+
+**Zit er een limiet aan het aantal aangepaste thema's dat ik kan definiëren?**  
+U kunt talloze thema's maken, maar het is voor de prestaties van groot belang dat u deze thema's efficiënt beheert binnen uw toepassing.
+
+**Waar kan ik meer informatie of ondersteuning vinden als ik dat nodig heb?**  
+Bezoek [Aspose-ondersteuning](https://forum.aspose.com/c/cells/9) voor hulp en aanvullende bronnen, zoals documentatie en communityforums.
+
 ## Bronnen
 - Documentatie: [Aspose.Cells Java-referentie](https://reference.aspose.com/cells/java/)
 - Aspose.Cellen downloaden: [Releases-pagina](https://releases.aspose.com/cells/java/)

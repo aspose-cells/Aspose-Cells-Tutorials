@@ -127,20 +127,21 @@ Genom att följa den här guiden har du lärt dig hur du effektivt använder Asp
 Utforska ytterligare funktioner i Aspose.Cells genom att dyka ner i dess omfattande dokumentation och experimentera med mer komplexa stylingalternativ.
 
 ## Vanliga frågor (H2)
-1. **Vad är temafärger?**
-   - Temafärger är fördefinierade färgpaletter som säkerställer visuell konsekvens mellan olika versioner av Excel-dokument.
 
-2. **Hur använder jag flera stilar i en cell?**
-   - Kedja ihop stilegenskaper innan du tillämpar dem med `SetStyle()`.
+**Vad är temafärger?**  
+Temafärger är fördefinierade färgpaletter som säkerställer visuell konsekvens mellan olika versioner av Excel-dokument.
 
-3. **Kan jag använda Aspose.Cells med .NET Core?**
-   - Ja, Aspose.Cells är kompatibelt med både .NET Framework- och .NET Core-applikationer.
+**Hur använder jag flera stilar i en cell?**  
+Kedja ihop stilegenskaper innan du tillämpar dem med `SetStyle()`.
 
-4. **Vad händer om min fil inte sparas korrekt?**
-   - Se till att du har rätt behörighet för att skriva filer till disk och att det inte finns några syntaxfel i din kod.
+**Kan jag använda Aspose.Cells med .NET Core?**  
+Ja, Aspose.Cells är kompatibelt med både .NET Framework- och .NET Core-applikationer.
 
-5. **Är det möjligt att automatisera generering av Excel-rapporter med hjälp av Aspose.Cells?**
-   - Absolut! Aspose.Cells tillhandahåller ett robust ramverk för att automatisera olika uppgifter i Excel, inklusive rapportgenerering.
+**Vad händer om min fil inte sparas korrekt?**  
+Se till att du har rätt behörighet för att skriva filer till disk och att det inte finns några syntaxfel i din kod.
+
+**Är det möjligt att automatisera generering av Excel-rapporter med hjälp av Aspose.Cells?**  
+Absolut! Aspose.Cells tillhandahåller ett robust ramverk för att automatisera olika uppgifter i Excel, inklusive rapportgenerering.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/cells/net/)

@@ -140,20 +140,20 @@ Les prochaines étapes pourraient inclure l’exploration de fonctionnalités pl
 
 ## Section FAQ
 
-1. **Quel est le but de la validation cellulaire ?**
-   - Pour garantir que les données saisies dans les cellules répondent à des critères spécifiques, en préservant l'intégrité des données.
-   
-2. **Puis-je valider des valeurs non décimales à l’aide d’Aspose.Cells ?**
-   - Oui, vous pouvez appliquer et vérifier différents types de validations telles que la longueur du texte ou les formats de date.
+**Quel est le but de la validation cellulaire ?**  
+Pour garantir que les données saisies dans les cellules répondent à des critères spécifiques, en préservant l'intégrité des données.
 
-3. **Comment gérer plusieurs règles de validation dans une seule cellule ?**
-   - Utilisez le `ValidationCollection` pour gérer plusieurs règles pour une cellule donnée.
+**Puis-je valider des valeurs non décimales à l’aide d’Aspose.Cells ?**  
+Oui, vous pouvez appliquer et vérifier différents types de validations telles que la longueur du texte ou les formats de date.
 
-4. **Quelles sont les options de licence disponibles pour Aspose.Cells ?**
-   - Les options incluent des essais gratuits, des licences temporaires à des fins d’évaluation et des achats commerciaux pour une utilisation continue.
+**Comment gérer plusieurs règles de validation dans une seule cellule ?**  
+Utilisez le `ValidationCollection` pour gérer plusieurs règles pour une cellule donnée.
 
-5. **Comment optimiser les performances lorsque je travaille avec des fichiers Excel volumineux ?**
-   - Limitez l'accès aux données requises, gérez efficacement la mémoire et utilisez les méthodes optimisées d'Aspose.
+**Quelles sont les options de licence disponibles pour Aspose.Cells ?**  
+Les options incluent des essais gratuits, des licences temporaires à des fins d’évaluation et des achats commerciaux pour une utilisation continue.
+
+**Comment optimiser les performances lorsque je travaille avec des fichiers Excel volumineux ?**  
+Limitez l'accès aux données requises, gérez efficacement la mémoire et utilisez les méthodes optimisées d'Aspose.
 
 ## Ressources
 

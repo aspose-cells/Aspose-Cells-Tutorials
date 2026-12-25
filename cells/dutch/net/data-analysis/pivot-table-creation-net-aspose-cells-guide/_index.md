@@ -145,16 +145,21 @@ In deze handleiding hebt u geleerd hoe u een draaitabel maakt met Aspose.Cells i
 Klaar om je vaardigheden verder te ontwikkelen? Probeer een oplossing met Aspose.Cells en zie hoe het je datavisualisatiemogelijkheden transformeert!
 
 ## FAQ-sectie
-1. **Wat is het primaire gebruik van Aspose.Cells in .NET-toepassingen?**
-   - Het wordt voornamelijk gebruikt voor het maken, wijzigen en exporteren van Excel-bestanden zonder dat Microsoft Office geïnstalleerd hoeft te zijn.
-2. **Kan ik complexe draaitabellen met meerdere velden maken?**
-   - Ja, u kunt meerdere velden naar verschillende gebieden (rij, kolom, gegevens) slepen om uitgebreide draaitabellen te maken.
-3. **Hoe beheer ik licenties voor Aspose.Cells in mijn project?**
-   - Er is een geldig licentiebestand nodig dat is opgenomen in de projectmap en dat tijdens runtime is geladen.
-4. **Wat zijn enkele veelvoorkomende problemen bij het instellen van een draaitabel?**
-   - Veelvoorkomende problemen zijn onder meer onjuiste gegevensbereikverwijzingen en verkeerd geconfigureerde veldindexen.
-5. **Zijn er beperkingen aan de gratis proefperiode van Aspose.Cells?**
-   - Met de gratis proefversie kunt u de functies uitproberen, maar de functionaliteit kan beperkt zijn of er kunnen watermerken in uw documenten worden toegevoegd.
+
+**Wat is het primaire gebruik van Aspose.Cells in .NET-toepassingen?**  
+Het wordt voornamelijk gebruikt voor het maken, wijzigen en exporteren van Excel-bestanden zonder dat Microsoft Office geïnstalleerd hoeft te zijn.
+
+**Kan ik complexe draaitabellen met meerdere velden maken?**  
+Ja, u kunt meerdere velden naar verschillende gebieden (rij, kolom, gegevens) slepen om uitgebreide draaitabellen te maken.
+
+**Hoe beheer ik licenties voor Aspose.Cells in mijn project?**  
+Er is een geldig licentiebestand nodig dat is opgenomen in de projectmap en dat tijdens runtime is geladen.
+
+**Wat zijn enkele veelvoorkomende problemen bij het instellen van een draaitabel?**  
+Veelvoorkomende problemen zijn onder meer onjuiste gegevensbereikverwijzingen en verkeerd geconfigureerde veldindexen.
+
+**Zijn er beperkingen aan de gratis proefperiode van Aspose.Cells?**  
+Met de gratis proefversie kunt u de functies uitproberen, maar de functionaliteit kan beperkt zijn of er kunnen watermerken in uw documenten worden toegevoegd.
 
 ## Bronnen
 Voor verdere verkenning en ondersteuning:

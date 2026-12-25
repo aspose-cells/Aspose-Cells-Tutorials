@@ -161,20 +161,20 @@ Hãy thử nghiệm bằng cách tích hợp các kỹ thuật này vào dự á
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi có thể thêm nhiều hộp văn bản không?**
-   - Có, sử dụng `sheet.TextBoxes.Add()` nhiều lần với các vị trí và tên gọi khác nhau.
-   
-2. **Làm thế nào để thay đổi thuộc tính hộp văn bản?**
-   - Truy cập hộp văn bản thông qua chỉ mục hoặc tên và sửa đổi các thuộc tính như `.Text`, `.Width`, `.Height`.
-   
-3. **Có giới hạn số lượng hộp văn bản tôi có thể thêm không?**
-   - Trên thực tế, nó bị giới hạn bởi tài nguyên hệ thống và các cân nhắc về hiệu suất.
+**Tôi có thể thêm nhiều hộp văn bản không?**  
+Có, sử dụng `sheet.TextBoxes.Add()` nhiều lần với các vị trí và tên gọi khác nhau.
 
-4. **Nếu hộp văn bản có tên của tôi không được tìm thấy thì sao?**
-   - Đảm bảo tên được viết đúng chính tả và đã được đặt trước khi thử truy cập.
+**Làm thế nào để thay đổi thuộc tính hộp văn bản?**  
+Truy cập hộp văn bản thông qua chỉ mục hoặc tên và sửa đổi các thuộc tính như `.Text`, `.Width`, `.Height`.
 
-5. **Tôi có thể sử dụng nó trong ứng dụng web không?**
-   - Có, Aspose.Cells for .NET có thể được tích hợp vào các ứng dụng phía máy chủ để tạo tệp Excel động.
+**Có giới hạn số lượng hộp văn bản tôi có thể thêm không?**  
+Trên thực tế, nó bị giới hạn bởi tài nguyên hệ thống và các cân nhắc về hiệu suất.
+
+**Nếu hộp văn bản có tên của tôi không được tìm thấy thì sao?**  
+Đảm bảo tên được viết đúng chính tả và đã được đặt trước khi thử truy cập.
+
+**Tôi có thể sử dụng nó trong ứng dụng web không?**  
+Có, Aspose.Cells for .NET có thể được tích hợp vào các ứng dụng phía máy chủ để tạo tệp Excel động.
 
 ## Tài nguyên
 

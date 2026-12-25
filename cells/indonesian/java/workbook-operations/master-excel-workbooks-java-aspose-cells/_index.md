@@ -164,20 +164,20 @@ Sebagai langkah berikutnya, pertimbangkan untuk mendalami lebih banyak fungsi ti
 
 ## GYIK szekció
 
-1. **Untuk apa Aspose.Cells for Java digunakan?**  
-   Ini adalah pustaka yang hebat untuk memanipulasi program spreadsheet Excel dalam aplikasi Java.
+**Untuk apa Aspose.Cells for Java digunakan?**  
+Ini adalah pustaka yang hebat untuk memanipulasi program spreadsheet Excel dalam aplikasi Java.
 
-2. **Hogyan szerezhetek ideiglenes licencet az Aspose.Cells-hez?**  
-   Látogassa meg a [Aspose weboldal](https://purchase.aspose.com/temporary-license/) dan ikuti petunjuk untuk meminta lisensi sementara.
+**Hogyan szerezhetek ideiglenes licencet az Aspose.Cells-hez?**  
+Látogassa meg a [Aspose weboldal](https://purchase.aspose.com/temporary-license/) dan ikuti petunjuk untuk meminta lisensi sementara.
 
-3. **Az Aspose.Cells hatékonyan tudja kezelni a nagy Excel fájlokat?**  
-   Ya, ini dirancang untuk mengelola kumpulan data besar dengan kinerja yang dioptimalkan.
+**Az Aspose.Cells hatékonyan tudja kezelni a nagy Excel fájlokat?**  
+Ya, ini dirancang untuk mengelola kumpulan data besar dengan kinerja yang dioptimalkan.
 
-4. **Versi Java apa yang kompatibel dengan Aspose.Cells untuk Java 25.3?**  
-   Java 8 atau yang lebih baru direkomendasikan untuk kompatibilitas dan kinerja optimal.
+**Versi Java apa yang kompatibel dengan Aspose.Cells untuk Java 25.3?**  
+Java 8 atau yang lebih baru direkomendasikan untuk kompatibilitas dan kinerja optimal.
 
-5. **Di mana saya dapat menemukan lebih banyak contoh penggunaan Aspose.Cells untuk Java?**  
-   A [Aspose dokumentáció](https://reference.aspose.com/cells/java/) menyediakan panduan lengkap dan contoh kode.
+**Di mana saya dapat menemukan lebih banyak contoh penggunaan Aspose.Cells untuk Java?**  
+A [Aspose dokumentáció](https://reference.aspose.com/cells/java/) menyediakan panduan lengkap dan contoh kode.
 
 ## Erőforrás
 

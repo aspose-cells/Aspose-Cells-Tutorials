@@ -175,16 +175,21 @@ Dieses Tutorial behandelte wichtige Aspekte der Verwaltung von Excel-Arbeitsmapp
 Für weitere Informationen können Sie sich mit erweiterten Funktionen wie Diagrammbearbeitung oder benutzerdefinierten Stilen in Aspose.Cells befassen. Bereit für den nächsten Schritt? Implementieren Sie diese Techniken noch heute in Ihren Projekten!
 
 ## FAQ-Bereich
-1. **Wie richte ich Aspose.Cells für Java mit Gradle ein?**
-   - Enthalten `implementation 'com.aspose:aspose-cells:25.3'` in Ihrem `build.gradle`.
-2. **Kann ich Aspose.Cells ohne Lizenz verwenden?**
-   - Ja, allerdings unterliegt die Ausgabe Einschränkungen bei der Auswertung. Erwerben Sie eine temporäre oder Volllizenz für uneingeschränkte Funktionalität.
-3. **Wie gehe ich effizient mit großen Excel-Dateien um?**
-   - Verarbeiten Sie Daten in kleineren Blöcken und nutzen Sie die Garbage Collection von Java, um die Speichernutzung effektiv zu verwalten.
-4. **Was sind die Best Practices für die Verwaltung von Arbeitsblättern?**
-   - Verwenden Sie aussagekräftige Namen und ordnen Sie Ihre Blätter logisch an, um die Lesbarkeit und Zugänglichkeit zu verbessern.
-5. **Ist es möglich, nur bestimmte Seiten als PDF zu exportieren?**
-   - Ja, konfigurieren `PdfSaveOptions` um Seitenbereiche oder Lesezeichen anzugeben, die zu bestimmten Abschnitten Ihrer Arbeitsmappe führen.
+
+**Wie richte ich Aspose.Cells für Java mit Gradle ein?**  
+Enthalten `implementation 'com.aspose:aspose-cells:25.3'` in Ihrem `build.gradle`.
+
+**Kann ich Aspose.Cells ohne Lizenz verwenden?**  
+Ja, allerdings unterliegt die Ausgabe Einschränkungen bei der Auswertung. Erwerben Sie eine temporäre oder Volllizenz für uneingeschränkte Funktionalität.
+
+**Wie gehe ich effizient mit großen Excel-Dateien um?**  
+Verarbeiten Sie Daten in kleineren Blöcken und nutzen Sie die Garbage Collection von Java, um die Speichernutzung effektiv zu verwalten.
+
+**Was sind die Best Practices für die Verwaltung von Arbeitsblättern?**  
+Verwenden Sie aussagekräftige Namen und ordnen Sie Ihre Blätter logisch an, um die Lesbarkeit und Zugänglichkeit zu verbessern.
+
+**Ist es möglich, nur bestimmte Seiten als PDF zu exportieren?**  
+Ja, konfigurieren `PdfSaveOptions` um Seitenbereiche oder Lesezeichen anzugeben, die zu bestimmten Abschnitten Ihrer Arbeitsmappe führen.
 
 ## Ressourcen
 - [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/java/)

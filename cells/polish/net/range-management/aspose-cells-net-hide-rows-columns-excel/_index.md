@@ -147,16 +147,20 @@ Gotowy na kolejny krok? Wdrażaj te rozwiązania w swoich projektach już dziś!
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Cells dla .NET?**
-   - Biblioteka umożliwiająca programistom programowe tworzenie, modyfikowanie i renderowanie arkuszy kalkulacyjnych programu Excel.
-2. **Czy mogę używać Aspose.Cells z innymi językami programowania?**
-   - Tak, obsługuje Java, C++, Python i inne.
-3. **Jak uzyskać licencję na Aspose.Cells?**
-   - Odwiedź [Strona zakupu Aspose](https://purchase.aspose.com/buy) kupić pełną licencję lub ubiegać się o licencję tymczasową.
-4. **Jakie są najczęstsze problemy przy ukrywaniu wierszy/kolumn?**
-   - Upewnij się, że używasz poprawnie indeksu i ustawień ścieżki pliku, aby uniknąć błędów w czasie wykonywania.
-5. **Czy Aspose.Cells może wydajnie obsługiwać duże pliki Excela?**
-   - Tak, jest zoptymalizowany pod kątem wydajności i posiada funkcje takie jak strumieniowy odczyt/zapis.
+**Czym jest Aspose.Cells dla .NET?**  
+Biblioteka umożliwiająca programistom programowe tworzenie, modyfikowanie i renderowanie arkuszy kalkulacyjnych programu Excel.
+
+**Czy mogę używać Aspose.Cells z innymi językami programowania?**  
+Tak, obsługuje Java, C++, Python i inne.
+
+**Jak uzyskać licencję na Aspose.Cells?**  
+Odwiedź [Strona zakupu Aspose](https://purchase.aspose.com/buy) kupić pełną licencję lub ubiegać się o licencję tymczasową.
+
+**Jakie są najczęstsze problemy przy ukrywaniu wierszy/kolumn?**  
+Upewnij się, że używasz poprawnie indeksu i ustawień ścieżki pliku, aby uniknąć błędów w czasie wykonywania.
+
+**Czy Aspose.Cells może wydajnie obsługiwać duże pliki Excela?**  
+Tak, jest zoptymalizowany pod kątem wydajności i posiada funkcje takie jak strumieniowy odczyt/zapis.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/cells/net/)

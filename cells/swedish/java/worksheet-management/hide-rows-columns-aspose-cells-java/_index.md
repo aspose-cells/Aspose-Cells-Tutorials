@@ -123,16 +123,20 @@ Du har lärt dig hur du använder Aspose.Cells med Java för att dölja specifik
 
 ## FAQ-sektion
 
-1. **Kan jag dölja flera rader eller kolumner samtidigt?**
-   - Ja, du kan loopa igenom index och anropa `hideRow()` eller `hideColumn()` för varje.
-2. **Vad händer med informationen i dolda rader/kolumner?**
-   - Informationen förblir intakt men blir osynlig förrän den visas.
-3. **Hur gör jag för att visa en rad eller kolumn?**
-   - Använd `unHideRow(index)` och `unHideColumn(index)` metoder, respektive.
-4. **Finns det några begränsningar när man använder Aspose.Cells med stora filer?**
-   - Även om det är effektivt kan prestandan variera beroende på systemresurser och filstorlek.
-5. **Kan jag tillämpa den här metoden i en webbapplikation?**
-   - Absolut! Aspose.Cells kan integreras sömlöst i Java-baserade serverapplikationer.
+**Kan jag dölja flera rader eller kolumner samtidigt?**  
+Ja, du kan loopa igenom index och anropa `hideRow()` eller `hideColumn()` för varje.
+
+**Vad händer med informationen i dolda rader/kolumner?**  
+Informationen förblir intakt men blir osynlig förrän den visas.
+
+**Hur gör jag för att visa en rad eller kolumn?**  
+Använd `unHideRow(index)` och `unHideColumn(index)` metoder, respektive.
+
+**Finns det några begränsningar när man använder Aspose.Cells med stora filer?**  
+Även om det är effektivt kan prestandan variera beroende på systemresurser och filstorlek.
+
+**Kan jag tillämpa den här metoden i en webbapplikation?**  
+Absolut! Aspose.Cells kan integreras sömlöst i Java-baserade serverapplikationer.
 
 ## Resurser
 - [Aspose.Cells för Java-dokumentation](https://reference.aspose.com/cells/java/)

@@ -158,20 +158,20 @@ Aby rozwinąć swoje umiejętności:
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Cells Java?**
-   - To potężna biblioteka umożliwiająca przetwarzanie plików Excela bez konieczności instalowania pakietu Microsoft Office.
-   
-2. **Czy mogę zmienić rozmiar papieru po utworzeniu pliku Excel?**
-   - Tak, możesz w dowolnym momencie zmienić rozmiar papieru, uzyskując dostęp do `PageSetup` obiekt.
-   
-3. **Jakie inne formaty papieru są obsługiwane?**
-   - Aspose.Cells obsługuje wiele standardowych i niestandardowych rozmiarów papierów.
-   
-4. **Jak mogę mieć pewność, że mój kod będzie działał wydajnie w przypadku dużych plików?**
-   - Stosuj techniki optymalizacji wydajności, takie jak zarządzanie pamięcią i aktualizacja do najnowszej wersji biblioteki.
-   
-5. **Gdzie mogę uzyskać dodatkową pomoc, jeśli zajdzie taka potrzeba?**
-   - Odwiedź forum wsparcia Aspose, aby uzyskać pomoc od ekspertów i deweloperów społeczności.
+**Czym jest Aspose.Cells Java?**  
+To potężna biblioteka umożliwiająca przetwarzanie plików Excela bez konieczności instalowania pakietu Microsoft Office.
+
+**Czy mogę zmienić rozmiar papieru po utworzeniu pliku Excel?**  
+Tak, możesz w dowolnym momencie zmienić rozmiar papieru, uzyskując dostęp do `PageSetup` obiekt.
+
+**Jakie inne formaty papieru są obsługiwane?**  
+Aspose.Cells obsługuje wiele standardowych i niestandardowych rozmiarów papierów.
+
+**Jak mogę mieć pewność, że mój kod będzie działał wydajnie w przypadku dużych plików?**  
+Stosuj techniki optymalizacji wydajności, takie jak zarządzanie pamięcią i aktualizacja do najnowszej wersji biblioteki.
+
+**Gdzie mogę uzyskać dodatkową pomoc, jeśli zajdzie taka potrzeba?**  
+Odwiedź forum wsparcia Aspose, aby uzyskać pomoc od ekspertów i deweloperów społeczności.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells Java](https://reference.aspose.com/cells/java/)

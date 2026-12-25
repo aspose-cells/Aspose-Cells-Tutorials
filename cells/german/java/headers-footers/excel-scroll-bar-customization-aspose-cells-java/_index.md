@@ -143,16 +143,21 @@ Mit Aspose.Cells für Java können Sie die Einstellungen der Bildlaufleiste in E
 - Treten Sie der [Aspose Support Forum](https://forum.aspose.com/c/cells/9) für Community-Unterstützung und Updates
 
 ## FAQ-Bereich
-1. **Wie richte ich Aspose.Cells in meinem Java-Projekt ein?**
-   - Verwenden Sie Maven- oder Gradle-Abhängigkeiten, um Aspose.Cells hinzuzufügen und sicherzustellen, dass Ihre `pom.xml` oder `build.gradle` wird entsprechend aktualisiert.
-2. **Kann ich diese Funktion mit anderen Versionen von Excel-Dateien (z. B. .xlsx) verwenden?**
-   - Ja, Aspose.Cells unterstützt mehrere Dateiformate, darunter `.xls` Und `.xlsx`.
-3. **Was passiert, wenn die Bildlaufleisten nicht wie erwartet ausgeblendet werden?**
-   - Überprüfen Sie Ihren Arbeitsmappenpfad, stellen Sie sicher, dass die Abhängigkeiten richtig konfiguriert sind, und konsultieren Sie zur Fehlerbehebung die Aspose-Dokumentation.
-4. **Fallen für die Nutzung von Aspose.Cells Kosten an?**
-   - Eine kostenlose Testversion ist verfügbar. Sie können auch eine temporäre Lizenz erwerben oder je nach Bedarf den Vollzugriff erwerben.
-5. **Wie integriere ich diese Einstellungen in meine bestehende Java-Anwendung?**
-   - Integrieren Sie den bereitgestellten Beispielcode und passen Sie die Dateipfade und Einstellungen nach Bedarf an, um eine nahtlose Integration zu gewährleisten.
+
+**Wie richte ich Aspose.Cells in meinem Java-Projekt ein?**  
+Verwenden Sie Maven- oder Gradle-Abhängigkeiten, um Aspose.Cells hinzuzufügen und sicherzustellen, dass Ihre `pom.xml` oder `build.gradle` wird entsprechend aktualisiert.
+
+**Kann ich diese Funktion mit anderen Versionen von Excel-Dateien (z. B. .xlsx) verwenden?**  
+Ja, Aspose.Cells unterstützt mehrere Dateiformate, darunter `.xls` Und `.xlsx`.
+
+**Was passiert, wenn die Bildlaufleisten nicht wie erwartet ausgeblendet werden?**  
+Überprüfen Sie Ihren Arbeitsmappenpfad, stellen Sie sicher, dass die Abhängigkeiten richtig konfiguriert sind, und konsultieren Sie zur Fehlerbehebung die Aspose-Dokumentation.
+
+**Fallen für die Nutzung von Aspose.Cells Kosten an?**  
+Eine kostenlose Testversion ist verfügbar. Sie können auch eine temporäre Lizenz erwerben oder je nach Bedarf den Vollzugriff erwerben.
+
+**Wie integriere ich diese Einstellungen in meine bestehende Java-Anwendung?**  
+Integrieren Sie den bereitgestellten Beispielcode und passen Sie die Dateipfade und Einstellungen nach Bedarf an, um eine nahtlose Integration zu gewährleisten.
 
 ## Ressourcen
 - [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/java/)

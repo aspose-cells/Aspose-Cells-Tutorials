@@ -173,16 +173,20 @@ Aspose.Cells 是一个功能强大的库，提供丰富的功能，可在 Java �
 
 ## 常见问题解答部分
 
-1. **如何使用 Aspose.Cells 处理大型 Excel 文件？**
-   - 使用高效的内存管理技术并优化读/写操作。
-2. **我可以使用 Aspose.Cells Java 修改现有的 Excel 文件吗？**
-   - 是的，您可以加载文件、进行更改并将其无缝保存回磁盘。
-3. **运行 Aspose.Cells Java 的系统要求是什么？**
-   - 建议与您选择的 IDE 一起使用 JDK 8 或更高版本。
-4. **有没有办法处理工作簿加载期间的错误？**
-   - 在代码周围实施异常处理，以有效地捕获和管理任何问题。
-5. **如何检查命名范围是否有外部链接？**
-   - 使用 `getReferredAreas(true)` 方法并检查每一个 `ReferredArea` 用于外部链接。
+**如何使用 Aspose.Cells 处理大型 Excel 文件？**  
+使用高效的内存管理技术并优化读/写操作。
+
+**我可以使用 Aspose.Cells Java 修改现有的 Excel 文件吗？**  
+是的，您可以加载文件、进行更改并将其无缝保存回磁盘。
+
+**运行 Aspose.Cells Java 的系统要求是什么？**  
+建议与您选择的 IDE 一起使用 JDK 8 或更高版本。
+
+**有没有办法处理工作簿加载期间的错误？**  
+在代码周围实施异常处理，以有效地捕获和管理任何问题。
+
+**如何检查命名范围是否有外部链接？**  
+使用 `getReferredAreas(true)` 方法并检查每一个 `ReferredArea` 用于外部链接。
 
 ## 资源
 - [Aspose.Cells文档](https://reference.aspose.com/cells/java)

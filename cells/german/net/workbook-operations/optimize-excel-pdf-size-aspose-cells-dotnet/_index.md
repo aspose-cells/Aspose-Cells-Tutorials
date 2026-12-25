@@ -142,20 +142,20 @@ Bereit zum Ausprobieren? Beginnen Sie noch heute mit der Implementierung dieser 
 
 ## FAQ-Bereich
 
-1. **Was ist der Hauptvorteil der Verwendung `MinimumSize` Optimierung für PDFs?**
-   Dadurch wird die Dateigröße reduziert, sodass große Excel-Dokumente leichter als PDF gespeichert und freigegeben werden können.
+**Was ist der Hauptvorteil der Verwendung `MinimumSize` Optimierung für PDFs?**  
+Dadurch wird die Dateigröße reduziert, sodass große Excel-Dokumente leichter als PDF gespeichert und freigegeben werden können.
 
-2. **Wie erhalte ich eine temporäre Lizenz für Aspose.Cells?**
-   Sie können auf der offiziellen Website eine temporäre Lizenz anfordern, um vor dem Kauf alle Funktionen zu testen.
+**Wie erhalte ich eine temporäre Lizenz für Aspose.Cells?**  
+Sie können auf der offiziellen Website eine temporäre Lizenz anfordern, um vor dem Kauf alle Funktionen zu testen.
 
-3. **Kann ich neben der Größe auch andere Aspekte der PDF-Ausgabe anpassen?**
-   Ja, Sie können Qualitätseinstellungen anpassen und zusätzliche Optionen wie das Einbetten von Schriftarten oder das Festlegen von Sicherheitsberechtigungen hinzufügen.
+**Kann ich neben der Größe auch andere Aspekte der PDF-Ausgabe anpassen?**  
+Ja, Sie können Qualitätseinstellungen anpassen und zusätzliche Optionen wie das Einbetten von Schriftarten oder das Festlegen von Sicherheitsberechtigungen hinzufügen.
 
-4. **Was passiert, wenn mein Konvertierungsprozess fehlschlägt?**
-   Überprüfen Sie die Dateipfade, stellen Sie sicher, dass die Abhängigkeiten korrekt installiert sind, und überprüfen Sie die Umgebungskonfigurationen.
+**Was passiert, wenn mein Konvertierungsprozess fehlschlägt?**  
+Überprüfen Sie die Dateipfade, stellen Sie sicher, dass die Abhängigkeiten korrekt installiert sind, und überprüfen Sie die Umgebungskonfigurationen.
 
-5. **Ist Aspose.Cells für .NET für Anwendungen auf Unternehmensebene geeignet?**
-   Auf jeden Fall, es ist darauf ausgelegt, große Datenmengen in einer Produktionsumgebung effizient zu verarbeiten.
+**Ist Aspose.Cells für .NET für Anwendungen auf Unternehmensebene geeignet?**  
+Auf jeden Fall, es ist darauf ausgelegt, große Datenmengen in einer Produktionsumgebung effizient zu verarbeiten.
 
 ## Ressourcen
 - [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/)

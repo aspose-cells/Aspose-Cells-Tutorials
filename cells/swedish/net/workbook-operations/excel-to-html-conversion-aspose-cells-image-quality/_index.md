@@ -128,20 +128,20 @@ Nästa steg inkluderar att utforska ytterligare funktioner i Aspose.Cells eller 
 
 ## FAQ-sektion
 
-1. **Hur installerar jag Aspose.Cells?**
-   - Använd .NET CLI eller pakethanteraren för att lägga till Aspose.Cells i ditt projekt.
+**Hur installerar jag Aspose.Cells?**  
+Använd .NET CLI eller pakethanteraren för att lägga till Aspose.Cells i ditt projekt.
 
-2. **Vad är `SmoothingMode` för?**
-   - Det förbättrar bildkvaliteten genom att minska ojämna kanter i grafik och text.
+**Vad är `SmoothingMode` för?**  
+Det förbättrar bildkvaliteten genom att minska ojämna kanter i grafik och text.
 
-3. **Kan jag konvertera flera kalkylblad samtidigt?**
-   - Ja, iterera över filer i en katalog med hjälp av loopar för batchbearbetning.
+**Kan jag konvertera flera kalkylblad samtidigt?**  
+Ja, iterera över filer i en katalog med hjälp av loopar för batchbearbetning.
 
-4. **Vad händer om mina bilder fortfarande ser pixelerade ut?**
-   - Säkerställa `TextRenderingHint` är inställd på `AntiAlias`.
+**Vad händer om mina bilder fortfarande ser pixelerade ut?**  
+Säkerställa `TextRenderingHint` är inställd på `AntiAlias`.
 
-5. **Är Aspose.Cells gratis att använda?**
-   - Den erbjuder en testversion; köp eller tillfälliga licenser är tillgängliga för längre användning.
+**Är Aspose.Cells gratis att använda?**  
+Den erbjuder en testversion; köp eller tillfälliga licenser är tillgängliga för längre användning.
 
 ## Resurser
 

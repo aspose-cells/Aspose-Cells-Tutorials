@@ -170,16 +170,21 @@ Most már megtanultad, hogyan adhatsz hozzá ív alakzatokat színátmenetes kit
 **Következő lépések:** Kísérletezz különböző alakzatok hozzáadásával, vagy integráld Excel-fájljaidat nagyobb projektekbe.
 
 ## GYIK szekció
-1. **Hogyan kezdhetem el használni az Aspose.Cells-t Java-ban?**
-   - Telepítsd a könyvtárat Maven/Gradle segítségével, és szükség esetén alkalmazz licencet.
-2. **Hozzáadhatok más alakzatokat is az íveken kívül?**
-   - Igen, fedezd fel `MsoDrawingType` különféle lehetőségekhez.
-3. **Melyek a legjobb gyakorlatok nagy Excel fájlok kezelésére?**
-   - Használjon streamelési API-kat az adatok hatékony kezeléséhez.
-4. **Hogyan tudom tovább testreszabni a színátmeneteket?**
-   - Kísérletezzen különböző színátmenet stílusokkal és színmegállításokkal.
-5. **Ingyenesen használható az Aspose.Cells Java?**
-   - Létezik próbaverzió, de a teljes funkcionalitás eléréséhez licenc szükséges lehet.
+
+**Hogyan kezdhetem el használni az Aspose.Cells-t Java-ban?**  
+Telepítsd a könyvtárat Maven/Gradle segítségével, és szükség esetén alkalmazz licencet.
+
+**Hozzáadhatok más alakzatokat is az íveken kívül?**  
+Igen, fedezd fel `MsoDrawingType` különféle lehetőségekhez.
+
+**Melyek a legjobb gyakorlatok nagy Excel fájlok kezelésére?**  
+Használjon streamelési API-kat az adatok hatékony kezeléséhez.
+
+**Hogyan tudom tovább testreszabni a színátmeneteket?**  
+Kísérletezzen különböző színátmenet stílusokkal és színmegállításokkal.
+
+**Ingyenesen használható az Aspose.Cells Java?**  
+Létezik próbaverzió, de a teljes funkcionalitás eléréséhez licenc szükséges lehet.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/java/)

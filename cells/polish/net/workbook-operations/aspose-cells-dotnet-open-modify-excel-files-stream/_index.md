@@ -144,11 +144,21 @@ Gratulacje! Opanowałeś otwieranie i modyfikowanie plików Excela za pomocą As
 W kolejnych krokach rozważ eksplorację bardziej zaawansowanych funkcji Aspose.Cells lub zintegrowanie go z innymi technologiami w Twoim stosie. Nie wahaj się eksperymentować i wprowadzać innowacji!
 
 ## Sekcja FAQ
-1. **Jakie jest główne zastosowanie FileStream w połączeniu z Aspose.Cells?** Umożliwia otwieranie i edytowanie plików Excela programowo, bez konieczności korzystania z pakietu Microsoft Office.
-2. **Czy mogę modyfikować inne właściwości oprócz widoczności?** Tak, możesz uzyskać dostęp do szerokiej gamy właściwości arkusza kalkulacyjnego, takich jak nazwy, kolory i formuły.
-3. **Czy istnieje ograniczenie rozmiaru plików Excel obsługiwanych przez Aspose.Cells?** Aspose.Cells sprawnie obsługuje duże pliki, ale wydajność może się różnić w zależności od zasobów systemu.
-4. **Jak rozpocząć pracę z Aspose.Cells, jeśli nie mam zainstalowanego programu Visual Studio?** Można użyć .NET CLI lub dowolnego innego środowiska IDE obsługującego pakiety C# i NuGet.
-5. **Co powinienem zrobić, jeśli mój plik Excel jest chroniony hasłem?** Użyj `Workbook` konstruktor akceptujący parametr hasła w celu obsługi zaszyfrowanych plików.
+
+**Jakie jest główne zastosowanie FileStream w połączeniu z Aspose.Cells?**  
+Umożliwia otwieranie i edytowanie plików Excela programowo, bez konieczności korzystania z pakietu Microsoft Office.
+
+**Czy mogę modyfikować inne właściwości oprócz widoczności?**  
+Tak, możesz uzyskać dostęp do szerokiej gamy właściwości arkusza kalkulacyjnego, takich jak nazwy, kolory i formuły.
+
+**Czy istnieje ograniczenie rozmiaru plików Excel obsługiwanych przez Aspose.Cells?**  
+Aspose.Cells sprawnie obsługuje duże pliki, ale wydajność może się różnić w zależności od zasobów systemu.
+
+**Jak rozpocząć pracę z Aspose.Cells, jeśli nie mam zainstalowanego programu Visual Studio?**  
+Można użyć .NET CLI lub dowolnego innego środowiska IDE obsługującego pakiety C# i NuGet.
+
+**Co powinienem zrobić, jeśli mój plik Excel jest chroniony hasłem?**  
+Użyj `Workbook` konstruktor akceptujący parametr hasła w celu obsługi zaszyfrowanych plików.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/)

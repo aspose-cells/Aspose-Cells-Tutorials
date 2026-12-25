@@ -158,16 +158,21 @@ public class AddVBAModuleAndCode {
 **後續步驟**：嘗試更複雜的 VBA 腳本或探索其他 Aspose.Cells 功能，如圖表操作或資料分析工具。
 
 ## 常見問題部分
-1. **Aspose.Cells 所需的最低 Java 版本是多少？**
-   - 確保您使用相容的 JDK 版本（Java 8 或更新版本）以避免相容性問題。
-2. **如果我的 VBA 程式碼沒有如預期運行，我該如何排除故障？**
-   - 檢查 VBA 腳本中的語法錯誤，並確保工作簿已儲存 `.xlsm` 擴大。
-3. **Aspose.Cells 能有效處理大型 Excel 檔案嗎？**
-   - 是的，它旨在有效地管理大型資料集，但效能會根據系統資源而有所不同。
-4. **我可以新增的 VBA 模組數量有限制嗎？**
-   - Aspose.Cells 沒有施加任何硬性限制；但是，請記住基於您的特定用例和 Excel 版本的實際限制。
-5. **在哪裡可以找到 Aspose.Cells 的更多範例或文件？**
-   - 訪問 [Aspose 文檔](https://reference.aspose.com/cells/java/) 探索詳細的指南和程式碼範例。
+
+**Aspose.Cells 所需的最低 Java 版本是多少？**  
+確保您使用相容的 JDK 版本（Java 8 或更新版本）以避免相容性問題。
+
+**如果我的 VBA 程式碼沒有如預期運行，我該如何排除故障？**  
+檢查 VBA 腳本中的語法錯誤，並確保工作簿已儲存 `.xlsm` 擴大。
+
+**Aspose.Cells 能有效處理大型 Excel 檔案嗎？**  
+是的，它旨在有效地管理大型資料集，但效能會根據系統資源而有所不同。
+
+**我可以新增的 VBA 模組數量有限制嗎？**  
+Aspose.Cells 沒有施加任何硬性限制；但是，請記住基於您的特定用例和 Excel 版本的實際限制。
+
+**在哪裡可以找到 Aspose.Cells 的更多範例或文件？**  
+訪問 [Aspose 文檔](https://reference.aspose.com/cells/java/) 探索詳細的指南和程式碼範例。
 
 ## 資源
 - **文件**：深入了解 [Aspose.Cells Java參考](https://reference。aspose.com/cells/java/).

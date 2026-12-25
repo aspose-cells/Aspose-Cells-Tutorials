@@ -145,16 +145,21 @@ Você aprendeu com sucesso como renderizar páginas sequenciais limitadas de um 
 - Explore outros recursos do Aspose.Cells, como manipulação de dados e geração de gráficos.
 
 ## Seção de perguntas frequentes
-1. **Como renderizo páginas não sequenciais?**
-   - Use múltiplos `ImageOrPrintOptions` configurações e percorrê-las para obter uma renderização não sequencial.
-2. **Posso usar esse método com arquivos grandes do Excel?**
-   - Sim, mas certifique-se de que os recursos do sistema sejam adequados para lidar com pastas de trabalho maiores com eficiência.
-3. **É possível renderizar em outros formatos além de PNG?**
-   - Com certeza! O Aspose.Cells suporta vários formatos de imagem, como JPEG e BMP.
-4. **E se eu encontrar um erro de renderização?**
-   - Verifique as configurações de layout de página da pasta de trabalho e certifique-se de que elas correspondem às suas opções de renderização.
-5. **Como posso otimizar ainda mais o desempenho?**
-   - Experimente os parâmetros de memória da JVM e considere dividir pastas de trabalho grandes em partes menores para processamento.
+
+**Como renderizo páginas não sequenciais?**  
+Use múltiplos `ImageOrPrintOptions` configurações e percorrê-las para obter uma renderização não sequencial.
+
+**Posso usar esse método com arquivos grandes do Excel?**  
+Sim, mas certifique-se de que os recursos do sistema sejam adequados para lidar com pastas de trabalho maiores com eficiência.
+
+**É possível renderizar em outros formatos além de PNG?**  
+Com certeza! O Aspose.Cells suporta vários formatos de imagem, como JPEG e BMP.
+
+**E se eu encontrar um erro de renderização?**  
+Verifique as configurações de layout de página da pasta de trabalho e certifique-se de que elas correspondem às suas opções de renderização.
+
+**Como posso otimizar ainda mais o desempenho?**  
+Experimente os parâmetros de memória da JVM e considere dividir pastas de trabalho grandes em partes menores para processamento.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/cells/java/)

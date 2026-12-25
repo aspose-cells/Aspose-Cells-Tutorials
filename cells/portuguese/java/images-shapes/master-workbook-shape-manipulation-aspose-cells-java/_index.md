@@ -177,20 +177,20 @@ Pronto para levar suas habilidades de automação do Excel em Java para o próxi
 
 ## Seção de perguntas frequentes
 
-1. **Para que é usado o Aspose.Cells para Java?**  
-   É uma biblioteca para criar, editar e converter arquivos do Excel programaticamente em aplicativos Java.
+**Para que é usado o Aspose.Cells para Java?**  
+É uma biblioteca para criar, editar e converter arquivos do Excel programaticamente em aplicativos Java.
 
-2. **Como adiciono formas diferentes a uma planilha do Excel usando o Aspose.Cells?**  
-   Use métodos como `addTextBox()`, `addChart()`, ou `addPicture()` na coleção de formas da planilha.
+**Como adiciono formas diferentes a uma planilha do Excel usando o Aspose.Cells?**  
+Use métodos como `addTextBox()`, `addChart()`, ou `addPicture()` na coleção de formas da planilha.
 
-3. **Posso manipular arquivos grandes do Excel com o Aspose.Cells?**  
-   Sim, mas para um desempenho ideal, gerencie a memória de forma eficaz e considere o processamento em blocos.
+**Posso manipular arquivos grandes do Excel com o Aspose.Cells?**  
+Sim, mas para um desempenho ideal, gerencie a memória de forma eficaz e considere o processamento em blocos.
 
-4. **Há suporte disponível caso eu encontre problemas com o Aspose.Cells?**  
-   Com certeza! Visite o [Fóruns Aspose](https://forum.aspose.com/c/cells/9) para obter ajuda da comunidade ou entre em contato com a equipe de suporte.
+**Há suporte disponível caso eu encontre problemas com o Aspose.Cells?**  
+Com certeza! Visite o [Fóruns Aspose](https://forum.aspose.com/c/cells/9) para obter ajuda da comunidade ou entre em contato com a equipe de suporte.
 
-5. **Quais são alguns usos comuns do Aspose.Cells em aplicativos corporativos?**  
-   Ele é frequentemente usado para geração de relatórios, análise de dados e integrações de sistemas que exigem manipulação de arquivos do Excel.
+**Quais são alguns usos comuns do Aspose.Cells em aplicativos corporativos?**  
+Ele é frequentemente usado para geração de relatórios, análise de dados e integrações de sistemas que exigem manipulação de arquivos do Excel.
 
 ## Recursos
 - [Documentação do Aspose.Cells](https://reference.aspose.com/cells/java/)

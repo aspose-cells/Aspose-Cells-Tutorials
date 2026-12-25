@@ -119,16 +119,21 @@ vPageBreaks.removeAt(0); // İlk dikey sayfa sonunu kaldırın
 Bu eğitimde, Aspose.Cells Java kullanarak Excel dosyalarından sayfa sonlarını etkili bir şekilde yönetmeyi ve kaldırmayı öğrendiniz. Ana hatlarıyla belirtilen adımları izleyerek belge işleme süreçlerinizi sorunsuz bir şekilde otomatikleştirebilirsiniz. Daha fazla araştırma için Aspose.Cells'in daha gelişmiş özelliklerine dalmayı veya sağlam bir çözüm için diğer sistemlerle entegre etmeyi düşünün.
 
 ## SSS Bölümü
-1. **Java için Aspose.Cells nedir?**
-   - Excel dosyalarını Java'da programlı olarak yönetmek ve düzenlemek için kapsamlı bir kütüphane.
-2. **Birden fazla sayfa sonunu aynı anda nasıl kaldırabilirim?**
-   - Üzerinde yineleme yapın `HveyaizontalPageBreakCollection` or `VerticalPageBreakCollection`, çağrı `removeAt()` silmek istediğiniz her dizin için.
-3. **Aspose.Cells büyük Excel dosyalarını verimli bir şekilde yönetebilir mi?**
-   - Evet, performans için tasarlanmıştır ve uygun optimizasyon teknikleriyle büyük çalışma kitaplarını etkili bir şekilde yönetebilir.
-4. **Aspose.Cells özellikleri hakkında daha fazla dokümanı nerede bulabilirim?**
-   - Ziyaret edin [Aspose.Cells Java Belgeleri](https://reference.aspose.com/cells/java/) Ayrıntılı kılavuzlar ve API referansları için.
-5. **Aspose ürünleri için bir topluluk destek forumu var mı?**
-   - Evet, şu adresten desteğe erişebilirsiniz: [Aspose Forum](https://forum.aspose.com/c/cells/9).
+
+**Java için Aspose.Cells nedir?**  
+Excel dosyalarını Java'da programlı olarak yönetmek ve düzenlemek için kapsamlı bir kütüphane.
+
+**Birden fazla sayfa sonunu aynı anda nasıl kaldırabilirim?**  
+Üzerinde yineleme yapın `HveyaizontalPageBreakCollection` or `VerticalPageBreakCollection`, çağrı `removeAt()` silmek istediğiniz her dizin için.
+
+**Aspose.Cells büyük Excel dosyalarını verimli bir şekilde yönetebilir mi?**  
+Evet, performans için tasarlanmıştır ve uygun optimizasyon teknikleriyle büyük çalışma kitaplarını etkili bir şekilde yönetebilir.
+
+**Aspose.Cells özellikleri hakkında daha fazla dokümanı nerede bulabilirim?**  
+Ziyaret edin [Aspose.Cells Java Belgeleri](https://reference.aspose.com/cells/java/) Ayrıntılı kılavuzlar ve API referansları için.
+
+**Aspose ürünleri için bir topluluk destek forumu var mı?**  
+Evet, şu adresten desteğe erişebilirsiniz: [Aspose Forum](https://forum.aspose.com/c/cells/9).
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Cells Java Belgeleri](https://reference.aspose.com/cells/java/)

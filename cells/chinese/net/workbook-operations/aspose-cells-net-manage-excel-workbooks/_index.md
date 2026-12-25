@@ -130,16 +130,21 @@ Aspose.Cells for .NET 可以应用于各种实际场景：
 **后续步骤**：尝试使用 Aspose.Cells for .NET 实现一个小项目，自动化您当前工作流程的某个方面。探索图表创建或数据验证等其他功能，扩展您的工具包。
 
 ## 常见问题解答部分
-1. **什么是 Aspose.Cells for .NET？**
-   - 它是一个用于在 .NET 应用程序中管理 Excel 文件的强大库，提供工作簿创建、公式计算和工作表管理等功能。
-2. **如何安装 Aspose.Cells for .NET？**
-   - 使用 NuGet 包管理器或 .NET CLI（如前所述）将其添加到您的项目中。
-3. **我可以在不购买许可证的情况下使用 Aspose.Cells 吗？**
-   - 是的，您可以先免费试用，并在需要时申请临时许可证。
-4. **使用 Aspose.Cells 删除 Excel 中的行/列时如何更新引用？**
-   - 使用 `DeleteOptions` 与 `UpdateReference` 属性设置为 true。
-5. **在哪里可以找到有关 Aspose.Cells for .NET 的更多文档？**
-   - 访问 [Aspose的官方文档](https://reference.aspose.com/cells/net/) 以获得全面的指南和示例。
+
+**什么是 Aspose.Cells for .NET？**  
+它是一个用于在 .NET 应用程序中管理 Excel 文件的强大库，提供工作簿创建、公式计算和工作表管理等功能。
+
+**如何安装 Aspose.Cells for .NET？**  
+使用 NuGet 包管理器或 .NET CLI（如前所述）将其添加到您的项目中。
+
+**我可以在不购买许可证的情况下使用 Aspose.Cells 吗？**  
+是的，您可以先免费试用，并在需要时申请临时许可证。
+
+**使用 Aspose.Cells 删除 Excel 中的行/列时如何更新引用？**  
+使用 `DeleteOptions` 与 `UpdateReference` 属性设置为 true。
+
+**在哪里可以找到有关 Aspose.Cells for .NET 的更多文档？**  
+访问 [Aspose的官方文档](https://reference.aspose.com/cells/net/) 以获得全面的指南和示例。
 
 ## 资源
 - **文档**：查看详细指南 [Aspose 文档](https://reference.aspose.com/cells/net/)

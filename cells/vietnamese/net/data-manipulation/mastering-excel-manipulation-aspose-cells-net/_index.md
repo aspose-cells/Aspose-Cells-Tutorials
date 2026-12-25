@@ -172,20 +172,20 @@ Bây giờ bạn có các công cụ để tự động hóa thao tác Excel b�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để cài đặt Aspose.Cells?**
-   - Sử dụng lệnh .NET CLI hoặc Package Manager được cung cấp ở trên.
+**Làm thế nào để cài đặt Aspose.Cells?**  
+Sử dụng lệnh .NET CLI hoặc Package Manager được cung cấp ở trên.
 
-2. **Tôi có thể sử dụng Aspose.Cells mà không cần giấy phép cho mục đích thương mại không?**
-   - Cần có giấy phép tạm thời để sử dụng cho mục đích thương mại sau thời gian dùng thử miễn phí.
+**Tôi có thể sử dụng Aspose.Cells mà không cần giấy phép cho mục đích thương mại không?**  
+Cần có giấy phép tạm thời để sử dụng cho mục đích thương mại sau thời gian dùng thử miễn phí.
 
-3. **Một số vấn đề thường gặp khi tải bảng tính là gì?**
-   - Đảm bảo đường dẫn tệp chính xác và có thể truy cập được từ môi trường ứng dụng của bạn.
+**Một số vấn đề thường gặp khi tải bảng tính là gì?**  
+Đảm bảo đường dẫn tệp chính xác và có thể truy cập được từ môi trường ứng dụng của bạn.
 
-4. **Làm thế nào để lưu kết quả định dạng có điều kiện dưới dạng hình ảnh?**
-   - Sử dụng `ConditionalFormattingIcon` lớp để trích xuất và lưu bộ biểu tượng.
+**Làm thế nào để lưu kết quả định dạng có điều kiện dưới dạng hình ảnh?**  
+Sử dụng `ConditionalFormattingIcon` lớp để trích xuất và lưu bộ biểu tượng.
 
-5. **Tôi có thể tìm thấy các tính năng nâng cao hơn của Aspose.Cells ở đâu?**
-   - Khám phá [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/) để biết hướng dẫn chi tiết và ví dụ.
+**Tôi có thể tìm thấy các tính năng nâng cao hơn của Aspose.Cells ở đâu?**  
+Khám phá [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/) để biết hướng dẫn chi tiết và ví dụ.
 
 ## Tài nguyên
 

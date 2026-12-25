@@ -160,16 +160,20 @@ Aspose.Cells를 사용하는 동안 최적의 성능을 보장하려면 다음 �
 
 ## FAQ 섹션
 
-1. **Maven을 사용하여 Java용 Aspose.Cells를 어떻게 설치합니까?**  
-   위에 제공된 종속성 스니펫을 추가하세요. `pom.xml`.
-2. **Aspose.Cells의 'ListObject'는 무엇인가요?**  
-   ListObject는 Excel 워크시트 내의 테이블이나 목록을 나타냅니다.
-3. **통합 문서에서 여러 개의 표를 수정할 수 있나요?**  
-   네, 반복합니다 `worksheet.getListObjects()` 각 테이블에 접근하여 수정합니다.
-4. **대용량 통합 문서를 효율적으로 처리하려면 어떻게 해야 하나요?**  
-   가능하면 Java의 가비지 컬렉션을 사용하고 데이터를 청크로 처리합니다.
-5. **Java용 Aspose.Cells에 대한 추가 문서는 어디에서 찾을 수 있나요?**  
-   방문하세요 [Aspose.Cells 문서](https://reference.aspose.com/cells/java/) 포괄적인 가이드와 API 참조를 확인하세요.
+**Maven을 사용하여 Java용 Aspose.Cells를 어떻게 설치합니까?**  
+위에 제공된 종속성 스니펫을 추가하세요. `pom.xml`.
+
+**Aspose.Cells의 'ListObject'는 무엇인가요?**  
+ListObject는 Excel 워크시트 내의 테이블이나 목록을 나타냅니다.
+
+**통합 문서에서 여러 개의 표를 수정할 수 있나요?**  
+네, 반복합니다 `worksheet.getListObjects()` 각 테이블에 접근하여 수정합니다.
+
+**대용량 통합 문서를 효율적으로 처리하려면 어떻게 해야 하나요?**  
+가능하면 Java의 가비지 컬렉션을 사용하고 데이터를 청크로 처리합니다.
+
+**Java용 Aspose.Cells에 대한 추가 문서는 어디에서 찾을 수 있나요?**  
+방문하세요 [Aspose.Cells 문서](https://reference.aspose.com/cells/java/) 포괄적인 가이드와 API 참조를 확인하세요.
 
 ## 자원
 - [선적 서류 비치](https://reference.aspose.com/cells/java/)

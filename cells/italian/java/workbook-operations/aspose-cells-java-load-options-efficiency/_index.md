@@ -110,16 +110,21 @@ Sfruttando le opzioni di caricamento personalizzate di Aspose.Cells, è possibil
 Esplora le funzionalità più avanzate di Aspose.Cells o integralo nei tuoi progetti per ottenere maggiori capacità di elaborazione dei dati.
 
 ## Sezione FAQ
-1. **Come fa `LightCellsDataHandler` migliorare le prestazioni?**
-   - Consente una logica di visita delle celle personalizzata, riducendo l'utilizzo di memoria durante l'elaborazione di grandi set di dati.
-2. **Posso utilizzare Aspose.Cells in un progetto commerciale?**
-   - Sì, dopo aver acquistato la licenza appropriata.
-3. **Quali sono i problemi più comuni quando si utilizza LoadOptions?**
-   - Assicurare percorsi e configurazioni corretti: impostazioni errate possono impedire l'elaborazione corretta dei dati.
-4. **Come posso gestire grandi set di dati senza esaurire la memoria?**
-   - Utilizzo `LightCellsDataHandler` per un'elaborazione efficiente delle cellule e per gestire adeguatamente le risorse.
-5. **Aspose.Cells Java è adatto alle applicazioni in tempo reale?**
-   - Sì, se configurato con le impostazioni ottimali, può elaborare in modo efficiente i dati in scenari in tempo reale.
+
+**Come fa `LightCellsDataHandler` migliorare le prestazioni?**  
+Consente una logica di visita delle celle personalizzata, riducendo l'utilizzo di memoria durante l'elaborazione di grandi set di dati.
+
+**Posso utilizzare Aspose.Cells in un progetto commerciale?**  
+Sì, dopo aver acquistato la licenza appropriata.
+
+**Quali sono i problemi più comuni quando si utilizza LoadOptions?**  
+Assicurare percorsi e configurazioni corretti: impostazioni errate possono impedire l'elaborazione corretta dei dati.
+
+**Come posso gestire grandi set di dati senza esaurire la memoria?**  
+Utilizzo `LightCellsDataHandler` per un'elaborazione efficiente delle cellule e per gestire adeguatamente le risorse.
+
+**Aspose.Cells Java è adatto alle applicazioni in tempo reale?**  
+Sì, se configurato con le impostazioni ottimali, può elaborare in modo efficiente i dati in scenari in tempo reale.
 
 ## Risorse
 - [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/java/)

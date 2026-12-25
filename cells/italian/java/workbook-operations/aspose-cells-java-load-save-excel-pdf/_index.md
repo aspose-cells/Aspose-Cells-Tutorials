@@ -126,16 +126,21 @@ In questo tutorial, hai imparato come caricare in modo efficiente le cartelle di
 I prossimi passi prevedono l'esplorazione di funzionalità più avanzate di Aspose.Cells o l'integrazione di questa soluzione in applicazioni più grandi.
 
 ## Sezione FAQ
-1. **Cosa succede se riscontro un errore "file non trovato"?**
-   - Assicurare i percorsi dei file in `dataDir` E `outDir` siano impostati correttamente.
-2. **Come posso salvare fogli specifici come PDF?**
-   - Utilizzare `Workbook.save(String fileName, int[] sheetIndexes, PdfSaveOptions opts)` per specificare gli indici dei fogli.
-3. **Esiste un modo per applicare filtri diversi dall'esclusione dei grafici?**
-   - Sì, modifica il `LoadFilter` opzioni per escludere o includere diversi componenti della cartella di lavoro.
-4. **Posso utilizzare Aspose.Cells per Java in progetti commerciali?**
-   - Assolutamente sì! Puoi acquistare da Aspose una licenza adatta alle esigenze del tuo progetto.
-5. **Come posso gestire in modo efficiente cartelle di lavoro di grandi dimensioni?**
-   - Si consiglia di utilizzare API di streaming e di impostare opzioni di carico appropriate per gestire in modo efficace l'utilizzo della memoria.
+
+**Cosa succede se riscontro un errore "file non trovato"?**  
+Assicurare i percorsi dei file in `dataDir` E `outDir` siano impostati correttamente.
+
+**Come posso salvare fogli specifici come PDF?**  
+Utilizzare `Workbook.save(String fileName, int[] sheetIndexes, PdfSaveOptions opts)` per specificare gli indici dei fogli.
+
+**Esiste un modo per applicare filtri diversi dall'esclusione dei grafici?**  
+Sì, modifica il `LoadFilter` opzioni per escludere o includere diversi componenti della cartella di lavoro.
+
+**Posso utilizzare Aspose.Cells per Java in progetti commerciali?**  
+Assolutamente sì! Puoi acquistare da Aspose una licenza adatta alle esigenze del tuo progetto.
+
+**Come posso gestire in modo efficiente cartelle di lavoro di grandi dimensioni?**  
+Si consiglia di utilizzare API di streaming e di impostare opzioni di carico appropriate per gestire in modo efficace l'utilizzo della memoria.
 
 ## Risorse
 - [Documentazione](https://reference.aspose.com/cells/java/)

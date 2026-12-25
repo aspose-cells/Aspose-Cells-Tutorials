@@ -173,16 +173,20 @@ Ebben az oktatóanyagban megtanultad, hogyan tölthetsz be egy Excel-munkafüzet
 
 ## GYIK szekció
 
-1. **Hogyan kezelhetek nagy Excel fájlokat az Aspose.Cells segítségével?**
-   - Használjon hatékony memóriakezelési technikákat és optimalizálja az olvasási/írási műveleteket.
-2. **Módosíthatok egy meglévő Excel fájlt Aspose.Cells Java használatával?**
-   - Igen, betöltheti a fájlt, módosításokat végezhet rajta, és zökkenőmentesen visszamentheti a lemezre.
-3. **Milyen rendszerkövetelmények vannak az Aspose.Cells Java futtatásához?**
-   - A választott IDE mellett egy JDK 8-as vagy újabb verzió ajánlott.
-4. **Van mód a munkafüzet betöltése közbeni hibák kezelésére?**
-   - Implementálj kivételkezelést a kódod köré, hogy hatékonyan észlelhesd és kezelhesd a problémákat.
-5. **Hogyan tudom ellenőrizni, hogy egy elnevezett tartományhoz tartoznak-e külső hivatkozások?**
-   - Használd a `getReferredAreas(true)` módszert, és mindegyiket vizsgálja meg `ReferredArea` külső linkek esetén.
+**Hogyan kezelhetek nagy Excel fájlokat az Aspose.Cells segítségével?**  
+Használjon hatékony memóriakezelési technikákat és optimalizálja az olvasási/írási műveleteket.
+
+**Módosíthatok egy meglévő Excel fájlt Aspose.Cells Java használatával?**  
+Igen, betöltheti a fájlt, módosításokat végezhet rajta, és zökkenőmentesen visszamentheti a lemezre.
+
+**Milyen rendszerkövetelmények vannak az Aspose.Cells Java futtatásához?**  
+A választott IDE mellett egy JDK 8-as vagy újabb verzió ajánlott.
+
+**Van mód a munkafüzet betöltése közbeni hibák kezelésére?**  
+Implementálj kivételkezelést a kódod köré, hogy hatékonyan észlelhesd és kezelhesd a problémákat.
+
+**Hogyan tudom ellenőrizni, hogy egy elnevezett tartományhoz tartoznak-e külső hivatkozások?**  
+Használd a `getReferredAreas(true)` módszert, és mindegyiket vizsgálja meg `ReferredArea` külső linkek esetén.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java)

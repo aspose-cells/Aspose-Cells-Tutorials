@@ -146,16 +146,21 @@ Trong hướng dẫn này, chúng tôi đã khám phá cách thiết lập lề 
 Tại sao không thử? Hãy bắt đầu triển khai các giải pháp này vào ứng dụng của bạn ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể sử dụng Aspose.Cells với .NET Core không?**
-   - Có, Aspose.Cells hỗ trợ cả ứng dụng .NET Framework và .NET Core.
-2. **Tôi phải xử lý ngoại lệ như thế nào khi thiết lập lề trang?**
-   - Bọc mã của bạn trong các khối try-catch để quản lý các lỗi tiềm ẩn một cách khéo léo.
-3. **Có thể thiết lập đơn vị tùy chỉnh cho lề ngoài inch không?**
-   - Có, Aspose.Cells hỗ trợ nhiều đơn vị đo lường khác nhau; tham khảo tài liệu để biết thêm chi tiết.
-4. **Tôi phải làm gì nếu bố cục tài liệu của tôi thay đổi đột ngột sau khi đặt lề?**
-   - Xác minh rằng tất cả cài đặt lề được áp dụng chính xác và kiểm tra xem có bất kỳ kiểu hoặc định dạng nào xung đột không.
-5. **Làm thế nào tôi có thể tự động tạo báo cáo Excel bằng Aspose.Cells?**
-   - Sử dụng API của Aspose.Cells để tạo, sửa đổi và lưu các tệp Excel theo chương trình dựa trên yêu cầu dữ liệu của bạn.
+
+**Tôi có thể sử dụng Aspose.Cells với .NET Core không?**  
+Có, Aspose.Cells hỗ trợ cả ứng dụng .NET Framework và .NET Core.
+
+**Tôi phải xử lý ngoại lệ như thế nào khi thiết lập lề trang?**  
+Bọc mã của bạn trong các khối try-catch để quản lý các lỗi tiềm ẩn một cách khéo léo.
+
+**Có thể thiết lập đơn vị tùy chỉnh cho lề ngoài inch không?**  
+Có, Aspose.Cells hỗ trợ nhiều đơn vị đo lường khác nhau; tham khảo tài liệu để biết thêm chi tiết.
+
+**Tôi phải làm gì nếu bố cục tài liệu của tôi thay đổi đột ngột sau khi đặt lề?**  
+Xác minh rằng tất cả cài đặt lề được áp dụng chính xác và kiểm tra xem có bất kỳ kiểu hoặc định dạng nào xung đột không.
+
+**Làm thế nào tôi có thể tự động tạo báo cáo Excel bằng Aspose.Cells?**  
+Sử dụng API của Aspose.Cells để tạo, sửa đổi và lưu các tệp Excel theo chương trình dựa trên yêu cầu dữ liệu của bạn.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/)

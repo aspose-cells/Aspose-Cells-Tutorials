@@ -178,16 +178,20 @@ Untuk lebih mengeksplorasi fitur Aspose.Cells atau mempelajari lebih dalam kemam
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells?**
-   - Aspose.Cells untuk .NET adalah pustaka yang memungkinkan pengembang untuk bekerja dengan file Excel secara terprogram.
-2. **Hogyan telepíthetem az Aspose.Cells-t a projektembe?**
-   - Anda dapat menambahkannya melalui .NET CLI atau NuGet Package Manager seperti yang ditunjukkan sebelumnya.
-3. **Ingyenesen használhatom az Aspose.Cells-t?**
-   - Ya, Anda dapat mengunduh versi uji coba untuk menguji fitur-fiturnya sebelum membeli lisensi.
-4. **Apa itu slicer di Excel?**
-   - Pemotong menyediakan kontrol pemfilteran interaktif yang memudahkan pemfilteran data dalam tabel dan bagan pivot.
-5. **Van elérhető támogatás, ha problémákba ütközöm?**
-   - Ya, Aspose menawarkan dukungan melalui [fórum](https://forum.aspose.com/c/cells/9).
+**Mi az Aspose.Cells?**  
+Aspose.Cells untuk .NET adalah pustaka yang memungkinkan pengembang untuk bekerja dengan file Excel secara terprogram.
+
+**Hogyan telepíthetem az Aspose.Cells-t a projektembe?**  
+Anda dapat menambahkannya melalui .NET CLI atau NuGet Package Manager seperti yang ditunjukkan sebelumnya.
+
+**Ingyenesen használhatom az Aspose.Cells-t?**  
+Ya, Anda dapat mengunduh versi uji coba untuk menguji fitur-fiturnya sebelum membeli lisensi.
+
+**Apa itu slicer di Excel?**  
+Pemotong menyediakan kontrol pemfilteran interaktif yang memudahkan pemfilteran data dalam tabel dan bagan pivot.
+
+**Van elérhető támogatás, ha problémákba ütközöm?**  
+Ya, Aspose menawarkan dukungan melalui [fórum](https://forum.aspose.com/c/cells/9).
 
 ## Erőforrás
 

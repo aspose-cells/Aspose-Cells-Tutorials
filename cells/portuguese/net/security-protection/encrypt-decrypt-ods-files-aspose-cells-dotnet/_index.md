@@ -162,20 +162,20 @@ Para obter documentação e recursos mais detalhados, visite o [Documentação d
 
 ## Seção de perguntas frequentes
 
-1. **Qual é a diferença entre criptografia ODS e proteção por senha no Excel?**
-   Embora ambos os métodos restrinjam o acesso, o Aspose.Cells fornece uma API robusta para controle programático sobre arquivos ODS.
+**Qual é a diferença entre criptografia ODS e proteção por senha no Excel?**  
+Embora ambos os métodos restrinjam o acesso, o Aspose.Cells fornece uma API robusta para controle programático sobre arquivos ODS.
 
-2. **Posso usar o Aspose.Cells para criptografar PDFs também?**
-   Sim, o Aspose.Cells pode manipular vários formatos de arquivo, incluindo PDFs, com sua biblioteca irmã, Aspose.PDF para .NET.
+**Posso usar o Aspose.Cells para criptografar PDFs também?**  
+Sim, o Aspose.Cells pode manipular vários formatos de arquivo, incluindo PDFs, com sua biblioteca irmã, Aspose.PDF para .NET.
 
-3. **Como soluciono problemas de tentativas de criptografia com falha?**
-   Verifique a precisão da sua senha e certifique-se de que o caminho do arquivo esteja correto.
+**Como soluciono problemas de tentativas de criptografia com falha?**  
+Verifique a precisão da sua senha e certifique-se de que o caminho do arquivo esteja correto.
 
-4. **É possível integrar o Aspose.Cells com serviços de nuvem?**
-   Com certeza! Você pode integrar perfeitamente com soluções de armazenamento em nuvem como AWS S3 ou Azure Blob Storage para aprimorar o gerenciamento de dados.
+**É possível integrar o Aspose.Cells com serviços de nuvem?**  
+Com certeza! Você pode integrar perfeitamente com soluções de armazenamento em nuvem como AWS S3 ou Azure Blob Storage para aprimorar o gerenciamento de dados.
 
-5. **O que devo fazer se meu arquivo descriptografado parecer corrompido?**
-   Verifique a senha e certifique-se de que não houve erros durante o processo de descriptografia. Considere criptografar e descriptografar novamente para testar a integridade do arquivo.
+**O que devo fazer se meu arquivo descriptografado parecer corrompido?**  
+Verifique a senha e certifique-se de que não houve erros durante o processo de descriptografia. Considere criptografar e descriptografar novamente para testar a integridade do arquivo.
 
 ## Recursos
 

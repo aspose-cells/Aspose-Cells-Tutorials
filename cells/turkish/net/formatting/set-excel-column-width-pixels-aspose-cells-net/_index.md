@@ -153,20 +153,20 @@ Excel otomasyonuna daha derinlemesine dalmaya hazır mısınız? Bir sonraki pro
 
 ## SSS Bölümü
 
-1. **Aspose.Cells for .NET nedir?**  
-   Excel dosyalarını programlı olarak oluşturmak, değiştirmek ve dönüştürmek için güçlü bir kütüphane.
+**Aspose.Cells for .NET nedir?**  
+Excel dosyalarını programlı olarak oluşturmak, değiştirmek ve dönüştürmek için güçlü bir kütüphane.
 
-2. **Lisans olmadan sütun genişliğini ayarlayabilir miyim?**  
-   Evet, ancak sınırlamalarla. Tam erişim için geçici veya kalıcı bir lisans edinmeyi düşünün.
+**Lisans olmadan sütun genişliğini ayarlayabilir miyim?**  
+Evet, ancak sınırlamalarla. Tam erişim için geçici veya kalıcı bir lisans edinmeyi düşünün.
 
-3. **Değişikliklerimin doğru şekilde kaydedildiğinden nasıl emin olabilirim?**  
-   Her zaman ara `Save` Çalışma kitabı nesnenizde değişiklikleri kalıcı hale getirmek için bir yöntem.
+**Değişikliklerimin doğru şekilde kaydedildiğinden nasıl emin olabilirim?**  
+Her zaman ara `Save` Çalışma kitabı nesnenizde değişiklikleri kalıcı hale getirmek için bir yöntem.
 
-4. **Sütun genişliklerini piksel cinsinden ayarlamak işe yaramazsa ne olur?**  
-   Sütun dizininizi ve piksel değerlerinizi iki kez kontrol edin ve bunların belgeniz için geçerli aralıklarda olduğundan emin olun.
+**Sütun genişliklerini piksel cinsinden ayarlamak işe yaramazsa ne olur?**  
+Sütun dizininizi ve piksel değerlerinizi iki kez kontrol edin ve bunların belgeniz için geçerli aralıklarda olduğundan emin olun.
 
-5. **Aspose.Cells'i diğer programlama dilleriyle birlikte kullanabilir miyim?**  
-   Evet, Aspose.Cells Java, Python ve daha fazlası dahil olmak üzere birden fazla dili destekler.
+**Aspose.Cells'i diğer programlama dilleriyle birlikte kullanabilir miyim?**  
+Evet, Aspose.Cells Java, Python ve daha fazlası dahil olmak üzere birden fazla dili destekler.
 
 ## Kaynaklar
 

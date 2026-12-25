@@ -144,11 +144,21 @@ fstream.Close();
 接下来，您可以考虑探索 Aspose.Cells 的更多高级功能，或将其与您技术栈中的其他技术集成。不要犹豫，勇于尝试，勇于创新！
 
 ## 常见问题解答部分
-1. **FileStream 与 Aspose.Cells 的主要用途是什么？** 它允许您以编程方式打开和操作 Excel 文件，而无需依赖 Microsoft Office。
-2. **除了可见性之外，我还可以修改其他属性吗？** 是的，您可以访问各种工作表属性，例如名称、颜色和公式。
-3. **Aspose.Cells 可以处理的 Excel 文件大小有限制吗？** Aspose.Cells 可以有效地支持大文件，但性能可能会根据系统资源而有所不同。
-4. **如果我没有安装 Visual Studio，该如何开始使用 Aspose.Cells？** 您可以使用 .NET CLI 或任何其他支持 C# 和 NuGet 包的 IDE。
-5. **如果我的 Excel 文件受密码保护，我该怎么办？** 使用 `Workbook` 构造函数接受密码参数来处理加密文件。
+
+**FileStream 与 Aspose.Cells 的主要用途是什么？**  
+它允许您以编程方式打开和操作 Excel 文件，而无需依赖 Microsoft Office。
+
+**除了可见性之外，我还可以修改其他属性吗？**  
+是的，您可以访问各种工作表属性，例如名称、颜色和公式。
+
+**Aspose.Cells 可以处理的 Excel 文件大小有限制吗？**  
+Aspose.Cells 可以有效地支持大文件，但性能可能会根据系统资源而有所不同。
+
+**如果我没有安装 Visual Studio，该如何开始使用 Aspose.Cells？**  
+您可以使用 .NET CLI 或任何其他支持 C# 和 NuGet 包的 IDE。
+
+**如果我的 Excel 文件受密码保护，我该怎么办？**  
+使用 `Workbook` 构造函数接受密码参数来处理加密文件。
 
 ## 资源
 - [Aspose.Cells文档](https://reference.aspose.com/cells/net/)

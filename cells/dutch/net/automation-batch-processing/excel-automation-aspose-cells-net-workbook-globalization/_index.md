@@ -159,16 +159,21 @@ Je hebt geleerd hoe je Aspose.Cells voor .NET kunt gebruiken om werkmapbewerking
 Volgende stappen kunnen zijn dat deze automatiseringstaken worden geïntegreerd in grotere workflows of dat andere geavanceerde Excel-bewerkingen worden onderzocht die door de bibliotheek worden ondersteund.
 
 ## FAQ-sectie
-1. **Wat is het primaire gebruik van Aspose.Cells voor .NET?**
-   - Het wordt gebruikt om Excel-bestanden programmatisch te automatiseren en te bewerken, waardoor de productiviteit bij taken op het gebied van gegevensbeheer wordt verbeterd.
-2. **Hoe kan ik de namen van subtotalen in verschillende talen aanpassen?**
-   - Implementeer een aangepaste `GlobalizationSettings` klasse- en override-methoden zoals `GetTotalName`.
-3. **Met welke prestatieoverwegingen moet ik rekening houden?**
-   - Efficiënt geheugenbeheer en minimale bewerkingen zijn essentieel bij het verwerken van grote Excel-bestanden.
-4. **Kan Aspose.Cells complexe berekeningen in werkmappen verwerken?**
-   - Ja, het ondersteunt een breed scala aan functies, waaronder subtotaalberekeningen en aangepaste formules.
-5. **Waar kan ik aanvullende informatie vinden over Aspose.Cells?**
-   - Bezoek de [Aspose.Cells .NET-documentatie](https://reference.aspose.com/cells/net/) en verken de beschikbare [downloaden](https://releases.aspose.com/cells/net/).
+
+**Wat is het primaire gebruik van Aspose.Cells voor .NET?**  
+Het wordt gebruikt om Excel-bestanden programmatisch te automatiseren en te bewerken, waardoor de productiviteit bij taken op het gebied van gegevensbeheer wordt verbeterd.
+
+**Hoe kan ik de namen van subtotalen in verschillende talen aanpassen?**  
+Implementeer een aangepaste `GlobalizationSettings` klasse- en override-methoden zoals `GetTotalName`.
+
+**Met welke prestatieoverwegingen moet ik rekening houden?**  
+Efficiënt geheugenbeheer en minimale bewerkingen zijn essentieel bij het verwerken van grote Excel-bestanden.
+
+**Kan Aspose.Cells complexe berekeningen in werkmappen verwerken?**  
+Ja, het ondersteunt een breed scala aan functies, waaronder subtotaalberekeningen en aangepaste formules.
+
+**Waar kan ik aanvullende informatie vinden over Aspose.Cells?**  
+Bezoek de [Aspose.Cells .NET-documentatie](https://reference.aspose.com/cells/net/) en verken de beschikbare [downloaden](https://releases.aspose.com/cells/net/).
 
 ## Bronnen
 - Documentatie: [Aspose.Cells .NET-documentatie](https://reference.aspose.com/cells/net/)

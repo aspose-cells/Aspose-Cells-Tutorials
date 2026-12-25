@@ -141,16 +141,21 @@ namespace Aspose.Cells.Examples.CSharp._Workbook
 准备好增强您的 Excel 解决方案了吗？在您的下一个项目中实施此解决方案，看看它带来的变化！
 
 ## 常见问题解答部分
-1. **Aspose.Cells for .NET 中的 ContentType 属性是什么？**
-   - 它是一个自定义属性，您可以将其添加到 Excel 工作簿中以进行元数据或其他信息管理。
-2. **我可以将 ContentType 属性与 Aspose.Cells 支持的其他编程语言一起使用吗？**
-   - 是的，Java 和 C++ 等各种编程语言都具有类似的功能。
-3. **添加 ContentType 属性时如何处理错误？**
-   - 将代码包装在 try-catch 块中，以便优雅地管理异常。
-4. **每个工作簿允许的最大 ContentType 属性数量是多少？**
-   - 没有具体的限制，但为了性能原因，请确保明智地使用它们。
-5. **我可以从现有工作簿中删除 ContentType 属性吗？**
-   - 是的，您可以使用 Aspose.Cells 提供的方法来删除或修改这些属性。
+
+**Aspose.Cells for .NET 中的 ContentType 属性是什么？**  
+它是一个自定义属性，您可以将其添加到 Excel 工作簿中以进行元数据或其他信息管理。
+
+**我可以将 ContentType 属性与 Aspose.Cells 支持的其他编程语言一起使用吗？**  
+是的，Java 和 C++ 等各种编程语言都具有类似的功能。
+
+**添加 ContentType 属性时如何处理错误？**  
+将代码包装在 try-catch 块中，以便优雅地管理异常。
+
+**每个工作簿允许的最大 ContentType 属性数量是多少？**  
+没有具体的限制，但为了性能原因，请确保明智地使用它们。
+
+**我可以从现有工作簿中删除 ContentType 属性吗？**  
+是的，您可以使用 Aspose.Cells 提供的方法来删除或修改这些属性。
 
 ## 资源
 - [文档](https://reference.aspose.com/cells/net/)

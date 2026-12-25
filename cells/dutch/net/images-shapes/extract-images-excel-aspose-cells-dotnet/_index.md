@@ -110,16 +110,21 @@ Volgende stappen? Ontdek de verdere mogelijkheden van Aspose.Cells, zoals het be
 **Oproep tot actie:** Implementeer deze oplossing vandaag nog in uw projecten!
 
 ## FAQ-sectie
-1. **Hoe kan ik afbeeldingen uit meerdere werkbladen tegelijk halen?**
-   - Doorloop elk werkblad met behulp van een lus en pas de extractielogica toe op alle gevonden afbeeldingen.
-2. **Kan ik andere afbeeldingen dan JPEG's extraheren?**
-   - Ja, verander de `ImageType` in `ImageOrPrintOptions` naar formaten zoals PNG of BMP.
-3. **Wat als mijn Excel-bestand geen afbeeldingen bevat?**
-   - Zorg ervoor dat er afbeeldingen in het werkblad zijn ingesloten. Anders moet u de gevallen behandelen waarin geen afbeeldingen zijn opgenomen.
-4. **Hoe stel ik Aspose.Cells in op Linux?**
-   - Volg vergelijkbare installatiestappen met .NET Core en zorg ervoor dat het compatibel is met uw Linux-distributie.
-5. **Wat is het verschil tussen een tijdelijke licentie en een gekochte licentie?**
-   - Met een tijdelijke licentie kunt u gedurende een beperkte tijd testen, terwijl u met een gekochte licentie volledige toegang krijgt.
+
+**Hoe kan ik afbeeldingen uit meerdere werkbladen tegelijk halen?**  
+Doorloop elk werkblad met behulp van een lus en pas de extractielogica toe op alle gevonden afbeeldingen.
+
+**Kan ik andere afbeeldingen dan JPEG's extraheren?**  
+Ja, verander de `ImageType` in `ImageOrPrintOptions` naar formaten zoals PNG of BMP.
+
+**Wat als mijn Excel-bestand geen afbeeldingen bevat?**  
+Zorg ervoor dat er afbeeldingen in het werkblad zijn ingesloten. Anders moet u de gevallen behandelen waarin geen afbeeldingen zijn opgenomen.
+
+**Hoe stel ik Aspose.Cells in op Linux?**  
+Volg vergelijkbare installatiestappen met .NET Core en zorg ervoor dat het compatibel is met uw Linux-distributie.
+
+**Wat is het verschil tussen een tijdelijke licentie en een gekochte licentie?**  
+Met een tijdelijke licentie kunt u gedurende een beperkte tijd testen, terwijl u met een gekochte licentie volledige toegang krijgt.
 
 ## Bronnen
 - [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/)

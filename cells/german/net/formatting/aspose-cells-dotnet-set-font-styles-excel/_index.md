@@ -144,20 +144,20 @@ Bereit, Ihre Excel-Dateien zu verbessern? Experimentieren Sie noch heute mit Asp
 
 ## FAQ-Bereich
 
-1. **Wofür wird Aspose.Cells für .NET verwendet?**
-   - Es handelt sich um eine Bibliothek zum programmgesteuerten Erstellen, Ändern und Konvertieren von Excel-Tabellen.
+**Wofür wird Aspose.Cells für .NET verwendet?**  
+Es handelt sich um eine Bibliothek zum programmgesteuerten Erstellen, Ändern und Konvertieren von Excel-Tabellen.
 
-2. **Kann ich andere Schriftarten als Fettdruck ändern?**
-   - Ja! Sie können verschiedene Aspekte wie Farbe, Größe und Kursivschrift mit ähnlichen Methoden ändern.
+**Kann ich andere Schriftarten als Fettdruck ändern?**  
+Ja! Sie können verschiedene Aspekte wie Farbe, Größe und Kursivschrift mit ähnlichen Methoden ändern.
 
-3. **Wie wende ich mehrere Stile gleichzeitig auf verschiedene Zellen an?**
-   - Durchlaufen Sie den gewünschten Zellbereich und wenden Sie Ihre Stileinstellungen einzeln oder in großen Mengen an.
+**Wie wende ich mehrere Stile gleichzeitig auf verschiedene Zellen an?**  
+Durchlaufen Sie den gewünschten Zellbereich und wenden Sie Ihre Stileinstellungen einzeln oder in großen Mengen an.
 
-4. **Ist Aspose.Cells mit allen Excel-Versionen kompatibel?**
-   - Es unterstützt ein breites Spektrum, von Excel 97/2000 bis hin zu neueren Formaten wie XLSX.
+**Ist Aspose.Cells mit allen Excel-Versionen kompatibel?**  
+Es unterstützt ein breites Spektrum, von Excel 97/2000 bis hin zu neueren Formaten wie XLSX.
 
-5. **Wo finde ich weitere Ressourcen zu Aspose.Cells für .NET?**
-   - Schauen Sie sich die [offizielle Dokumentation](https://reference.aspose.com/cells/net/) und Community-Foren für detaillierte Anleitungen und Support.
+**Wo finde ich weitere Ressourcen zu Aspose.Cells für .NET?**  
+Schauen Sie sich die [offizielle Dokumentation](https://reference.aspose.com/cells/net/) und Community-Foren für detaillierte Anleitungen und Support.
 
 ## Ressourcen
 - **Dokumentation**: Umfassende Anleitung zur Verwendung der Aspose.Cells-Funktionen. [Besuchen Sie hier](https://reference.aspose.com/cells/net/)

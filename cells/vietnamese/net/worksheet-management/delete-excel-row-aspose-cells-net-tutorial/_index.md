@@ -158,28 +158,23 @@ Bây giờ bạn đã biết cách xóa các hàng trong bảng tính Excel bằ
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để xóa nhiều hàng cùng một lúc?**
-   
-   Sử dụng `DeleteRows` phương pháp, chỉ định chỉ mục bắt đầu và số hàng cần xóa:
-   ```csharp
+**Làm thế nào để xóa nhiều hàng cùng một lúc?**  
+Sử dụng `DeleteRows` phương pháp, chỉ định chỉ mục bắt đầu và số hàng cần xóa:
+```csharp
    worksheet.Cells.DeleteRows(2, 3); // Xóa 3 hàng bắt đầu từ chỉ số hàng 2
    ```
 
-2. **Aspose.Cells có thể xử lý các tệp Excel lớn một cách hiệu quả không?**
-   
-   Có, nó được thiết kế để có hiệu suất cao với các kỹ thuật quản lý bộ nhớ hiệu quả.
+**Aspose.Cells có thể xử lý các tệp Excel lớn một cách hiệu quả không?**  
+Có, nó được thiết kế để có hiệu suất cao với các kỹ thuật quản lý bộ nhớ hiệu quả.
 
-3. **Có những tùy chọn cấp phép nào cho Aspose.Cells?**
-   
-   Bạn có thể bắt đầu bằng bản dùng thử miễn phí và mua giấy phép dựa trên nhu cầu của mình.
+**Có những tùy chọn cấp phép nào cho Aspose.Cells?**  
+Bạn có thể bắt đầu bằng bản dùng thử miễn phí và mua giấy phép dựa trên nhu cầu của mình.
 
-4. **Tôi có được hỗ trợ nếu gặp vấn đề không?**
-   
-   Các [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9) là nguồn hỗ trợ và giúp đỡ cộng đồng tuyệt vời.
+**Tôi có được hỗ trợ nếu gặp vấn đề không?**  
+Các [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9) là nguồn hỗ trợ và giúp đỡ cộng đồng tuyệt vời.
 
-5. **Làm thế nào để định dạng ô sau khi xóa hàng?**
-   
-   Sử dụng `Cells` thuộc tính để truy cập và định dạng các ô trong bảng tính của bạn khi cần.
+**Làm thế nào để định dạng ô sau khi xóa hàng?**  
+Sử dụng `Cells` thuộc tính để truy cập và định dạng các ô trong bảng tính của bạn khi cần.
 
 ## Tài nguyên
 

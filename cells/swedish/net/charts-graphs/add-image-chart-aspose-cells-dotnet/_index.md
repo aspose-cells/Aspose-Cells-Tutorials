@@ -125,16 +125,21 @@ Utforska sedan andra alternativ för diagramanpassning som Aspose.Cells erbjuder
 Redo att prova det? Dyk ner i [Aspose-dokumentation](https://reference.aspose.com/cells/net/) för mer detaljerade insikter!
 
 ## FAQ-sektion
-1. **Vad är Aspose.Cells för .NET?**
-   - Ett bibliotek som möjliggör manipulation av Excel-filer i .NET-applikationer, med funktioner som att skapa diagram och infoga bilder.
-2. **Kan jag lägga till flera bilder i ett och samma diagram?**
-   - Ja, iterera över `chart.Shapes` samling för att lägga till så många bilder som behövs.
-3. **Hur hanterar jag stora bilder effektivt?**
-   - Optimera dina bilder innan du lägger till dem och hantera strömningsresurser effektivt för att förhindra minnesläckor.
-4. **Är Aspose.Cells kompatibelt med alla .NET-versioner?**
-   - Den stöder olika .NET-ramverk; kontrollera [dokumentation](https://reference.aspose.com/cells/net/) för specifika kompatibilitetsdetaljer.
-5. **Vilka är några vanliga problem när man lägger till bilder?**
-   - Vanliga fallgropar inkluderar felaktiga sökvägsreferenser och minnesläckor på grund av att strömmar inte stängs korrekt.
+
+**Vad är Aspose.Cells för .NET?**  
+Ett bibliotek som möjliggör manipulation av Excel-filer i .NET-applikationer, med funktioner som att skapa diagram och infoga bilder.
+
+**Kan jag lägga till flera bilder i ett och samma diagram?**  
+Ja, iterera över `chart.Shapes` samling för att lägga till så många bilder som behövs.
+
+**Hur hanterar jag stora bilder effektivt?**  
+Optimera dina bilder innan du lägger till dem och hantera strömningsresurser effektivt för att förhindra minnesläckor.
+
+**Är Aspose.Cells kompatibelt med alla .NET-versioner?**  
+Den stöder olika .NET-ramverk; kontrollera [dokumentation](https://reference.aspose.com/cells/net/) för specifika kompatibilitetsdetaljer.
+
+**Vilka är några vanliga problem när man lägger till bilder?**  
+Vanliga fallgropar inkluderar felaktiga sökvägsreferenser och minnesläckor på grund av att strömmar inte stängs korrekt.
 
 ## Resurser
 - **Dokumentation:** [Aspose.Cells .NET-referens](https://reference.aspose.com/cells/net/)

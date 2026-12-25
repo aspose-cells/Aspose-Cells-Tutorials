@@ -144,20 +144,20 @@ Werden Sie noch heute aktiv und implementieren Sie diese leistungsstarke Funktio
 
 ## FAQ-Bereich
 
-1. **Welche maximale Druckqualität kann ich einstellen?**
-   - Sie können bis zu 600 dpi einstellen und so hochauflösende Ausgaben für detaillierte Dokumente erzielen.
+**Welche maximale Druckqualität kann ich einstellen?**  
+Sie können bis zu 600 dpi einstellen und so hochauflösende Ausgaben für detaillierte Dokumente erzielen.
 
-2. **Kann ich Aspose.Cells verwenden, ohne eine Lizenz zu erwerben?**
-   - Ja, Sie können mit einer kostenlosen Testversion oder einer temporären Lizenz beginnen, allerdings sind die Funktionen und die Nutzungsdauer eingeschränkt.
+**Kann ich Aspose.Cells verwenden, ohne eine Lizenz zu erwerben?**  
+Ja, Sie können mit einer kostenlosen Testversion oder einer temporären Lizenz beginnen, allerdings sind die Funktionen und die Nutzungsdauer eingeschränkt.
 
-3. **Wie verarbeite ich große Excel-Dateien effizient in .NET mit Aspose.Cells?**
-   - Nutzen Sie effiziente Speicherverwaltungstechniken wie Objektentsorgung und Stream-Verarbeitung, um die Leistung zu optimieren.
+**Wie verarbeite ich große Excel-Dateien effizient in .NET mit Aspose.Cells?**  
+Nutzen Sie effiziente Speicherverwaltungstechniken wie Objektentsorgung und Stream-Verarbeitung, um die Leistung zu optimieren.
 
-4. **Gibt es Unterstützung für andere Dateiformate außer Excel?**
-   - Ja, Aspose.Cells unterstützt verschiedene Formate, darunter CSV, JSON, PDF und mehr.
+**Gibt es Unterstützung für andere Dateiformate außer Excel?**  
+Ja, Aspose.Cells unterstützt verschiedene Formate, darunter CSV, JSON, PDF und mehr.
 
-5. **Kann ich Druckeinstellungen in vorhandenen Dateien programmgesteuert ändern?**
-   - Absolut! Sie können eine vorhandene Arbeitsmappe laden und deren Druckqualität wie oben gezeigt anpassen.
+**Kann ich Druckeinstellungen in vorhandenen Dateien programmgesteuert ändern?**  
+Absolut! Sie können eine vorhandene Arbeitsmappe laden und deren Druckqualität wie oben gezeigt anpassen.
 
 ## Ressourcen
 - [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/)

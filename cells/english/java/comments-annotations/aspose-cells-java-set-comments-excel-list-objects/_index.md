@@ -149,16 +149,21 @@ Congratulations! You've learned how to set comments on Excel list objects using 
 **Next Steps:** Try implementing these features in your projects to streamline data management processes.
 
 ## FAQ Section
-1. **How do I apply a license for Aspose.Cells?**
-   - Download the license file and use the `License` class as shown earlier.
-2. **Can I set comments on multiple list objects at once?**
-   - Yes, iterate over all list objects in your worksheet using a loop.
-3. **What are common issues when setting comments?**
-   - Ensure that the workbook is not read-only and check for valid data directories.
-4. **Is Aspose.Cells compatible with other Java frameworks?**
-   - Absolutely! It integrates well with Maven, Gradle, and various IDEs.
-5. **How do I handle large datasets efficiently?**
-   - Utilize batch processing and manage memory settings appropriately.
+
+**How do I apply a license for Aspose.Cells?**  
+Download the license file and use the `License` class as shown earlier.
+
+**Can I set comments on multiple list objects at once?**  
+Yes, iterate over all list objects in your worksheet using a loop.
+
+**What are common issues when setting comments?**  
+Ensure that the workbook is not read-only and check for valid data directories.
+
+**Is Aspose.Cells compatible with other Java frameworks?**  
+Absolutely! It integrates well with Maven, Gradle, and various IDEs.
+
+**How do I handle large datasets efficiently?**  
+Utilize batch processing and manage memory settings appropriately.
 
 ## Resources
 - [Aspose.Cells Documentation](https://reference.aspose.com/cells/java/)

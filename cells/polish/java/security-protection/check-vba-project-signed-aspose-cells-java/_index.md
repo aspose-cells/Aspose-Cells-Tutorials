@@ -121,20 +121,20 @@ Gotowy, aby zabezpieczyć swoje skoroszyty Excela? Zacznij wdrażać te techniki
 
 ## Sekcja FAQ
 
-1. **Czym jest podpis projektu VBA?**
-   - Podpis cyfrowy potwierdzający autentyczność i integralność skoroszytu z włączoną obsługą makr.
+**Czym jest podpis projektu VBA?**  
+Podpis cyfrowy potwierdzający autentyczność i integralność skoroszytu z włączoną obsługą makr.
 
-2. **Czy mogę używać Aspose.Cells w celach niekomercyjnych?**
-   - Tak, możesz zacząć od bezpłatnego okresu próbnego, aby poznać możliwości narzędzia w kontekście projektów osobistych lub edukacyjnych.
+**Czy mogę używać Aspose.Cells w celach niekomercyjnych?**  
+Tak, możesz zacząć od bezpłatnego okresu próbnego, aby poznać możliwości narzędzia w kontekście projektów osobistych lub edukacyjnych.
 
-3. **Jak obsługiwać duże pliki Excela za pomocą Aspose.Cells?**
-   - Zoptymalizuj wykorzystanie pamięci, odpowiednio usuwając obiekty i, jeśli to konieczne, rozważ przetwarzanie plików w częściach.
+**Jak obsługiwać duże pliki Excela za pomocą Aspose.Cells?**  
+Zoptymalizuj wykorzystanie pamięci, odpowiednio usuwając obiekty i, jeśli to konieczne, rozważ przetwarzanie plików w częściach.
 
-4. **Czy mogę liczyć na pomoc, jeśli wystąpią jakieś problemy?**
-   - Oczywiście, sprawdź fora Aspose, aby uzyskać wsparcie społeczności, lub skontaktuj się z ich działem obsługi klienta.
+**Czy mogę liczyć na pomoc, jeśli wystąpią jakieś problemy?**  
+Oczywiście, sprawdź fora Aspose, aby uzyskać wsparcie społeczności, lub skontaktuj się z ich działem obsługi klienta.
 
-5. **Jakie inne formaty dokumentów obsługuje Aspose.Cells?**
-   - Oprócz skoroszytów programu Excel obsługuje różne formaty plików, takie jak CSV, ODS i PDF.
+**Jakie inne formaty dokumentów obsługuje Aspose.Cells?**  
+Oprócz skoroszytów programu Excel obsługuje różne formaty plików, takie jak CSV, ODS i PDF.
 
 ## Zasoby
 

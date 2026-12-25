@@ -138,20 +138,20 @@ Je hebt nu geleerd hoe je efficiënt rijen in Excel kunt kopiëren met Aspose.Ce
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Cells voor .NET?**
-   - Het is een krachtige bibliotheek voor het bewerken van Excel-bestanden, waarmee u programmatisch spreadsheets kunt maken, wijzigen en converteren.
+**Wat is Aspose.Cells voor .NET?**  
+Het is een krachtige bibliotheek voor het bewerken van Excel-bestanden, waarmee u programmatisch spreadsheets kunt maken, wijzigen en converteren.
 
-2. **Kan ik meer dan één rij tegelijk kopiëren?**
-   - Ja, pas de lusvoorwaarden aan om meerdere rijen te specificeren.
+**Kan ik meer dan één rij tegelijk kopiëren?**  
+Ja, pas de lusvoorwaarden aan om meerdere rijen te specificeren.
 
-3. **Hoe ga ik om met fouten tijdens de uitvoering?**
-   - Implementeer try-catch-blokken in uw code om uitzonderingen op een elegante manier te beheren.
+**Hoe ga ik om met fouten tijdens de uitvoering?**  
+Implementeer try-catch-blokken in uw code om uitzonderingen op een elegante manier te beheren.
 
-4. **Is deze methode geschikt voor grote Excel-bestanden?**
-   - Aspose.Cells verwerkt grote bestanden efficiënt, maar houdt altijd rekening met geheugenbeheer.
+**Is deze methode geschikt voor grote Excel-bestanden?**  
+Aspose.Cells verwerkt grote bestanden efficiënt, maar houdt altijd rekening met geheugenbeheer.
 
-5. **Waar kan ik meer informatie over Aspose.Cells vinden?**
-   - Bezoek [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/) en ga verder op onderzoek uit via hun ondersteuningsforums.
+**Waar kan ik meer informatie over Aspose.Cells vinden?**  
+Bezoek [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/) en ga verder op onderzoek uit via hun ondersteuningsforums.
 
 ## Bronnen
 

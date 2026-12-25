@@ -136,20 +136,20 @@ Daha fazla özellik ve olasılığı keşfetmek için ek kaynaklara göz atmayı
 
 ## SSS Bölümü
 
-1. **Aspose.Cells Nedir?**
-   - Excel elektronik tablolarını programlı olarak yönetmek için güçlü bir kütüphane.
+**Aspose.Cells Nedir?**  
+Excel elektronik tablolarını programlı olarak yönetmek için güçlü bir kütüphane.
 
-2. **Aspose.Cells'te büyük HTML dosyalarını nasıl işlerim?**
-   - Performansı artırmak için parça işlemeyi kullanın ve bellek ayarlarını yönetin.
+**Aspose.Cells'te büyük HTML dosyalarını nasıl işlerim?**  
+Performansı artırmak için parça işlemeyi kullanın ve bellek ayarlarını yönetin.
 
-3. **Birden fazla HTML dosyasını aynı anda dönüştürebilir miyim?**
-   - Evet, aynı yapılandırmayı uygulayarak döngüler kullanarak dosyalar üzerinde yineleme yapın.
+**Birden fazla HTML dosyasını aynı anda dönüştürebilir miyim?**  
+Evet, aynı yapılandırmayı uygulayarak döngüler kullanarak dosyalar üzerinde yineleme yapın.
 
-4. **Dönüşümüm yanlışsa ne yapmalıyım?**
-   - Yükleme seçeneklerini ve dosya bütünlüğünü doğrulayın; ayarlamayı düşünün `HtmlLoadOptions` Ayarlar.
+**Dönüşümüm yanlışsa ne yapmalıyım?**  
+Yükleme seçeneklerini ve dosya bütünlüğünü doğrulayın; ayarlamayı düşünün `HtmlLoadOptions` Ayarlar.
 
-5. **Diğer programlama dilleri için destek var mı?**
-   - Aspose.Cells Java, C++ ve daha fazlasını destekler; ayrıntılar için belgelerine bakın.
+**Diğer programlama dilleri için destek var mı?**  
+Aspose.Cells Java, C++ ve daha fazlasını destekler; ayrıntılar için belgelerine bakın.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/cells/net/)

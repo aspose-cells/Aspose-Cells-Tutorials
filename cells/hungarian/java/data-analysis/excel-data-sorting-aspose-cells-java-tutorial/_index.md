@@ -180,20 +180,20 @@ Javasoljuk, hogy próbáld meg megvalósítani az itt tárgyalt megoldást a pro
 
 ## GYIK szekció
 
-1. **Mi a minimális Java verzió, amire szüksége van az Aspose.Cells-hez?**  
-   - Java 8 vagy újabb verzió ajánlott.
+**Mi a minimális Java verzió, amire szüksége van az Aspose.Cells-hez?**  
+Java 8 vagy újabb verzió ajánlott.
 
-2. **Rendezhetek adatokat több oszlopban?**  
-   - Igen, további kulcsok hozzáadásával a rendezőhöz a következővel: `sorter.addKey()`.
+**Rendezhetek adatokat több oszlopban?**  
+Igen, további kulcsok hozzáadásával a rendezőhöz a következővel: `sorter.addKey()`.
 
-3. **Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**  
-   - Használd az Aspose.Cells streamelési képességeit és kezeld gondosan a memóriahasználatot.
+**Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**  
+Használd az Aspose.Cells streamelési képességeit és kezeld gondosan a memóriahasználatot.
 
-4. **Lehetséges rendezési műveleteket végezni külső forrásokból származó adatokon?**  
-   - Természetesen úgy, hogy először betölti vagy importálja a külső adatokat egy munkafüzetbe.
+**Lehetséges rendezési műveleteket végezni külső forrásokból származó adatokon?**  
+Természetesen úgy, hogy először betölti vagy importálja a külső adatokat egy munkafüzetbe.
 
-5. **Milyen gyakori hibák fordulnak elő az Aspose.Cells Java-ban való használatakor?**  
-   - Gyakori problémák lehetnek a fájlelérési útvonal hibák és a helytelen cellahivatkozások. Győződjön meg arról, hogy az elérési utak helyesek, és a tartományok pontosan vannak meghatározva.
+**Milyen gyakori hibák fordulnak elő az Aspose.Cells Java-ban való használatakor?**  
+Gyakori problémák lehetnek a fájlelérési útvonal hibák és a helytelen cellahivatkozások. Győződjön meg arról, hogy az elérési utak helyesek, és a tartományok pontosan vannak meghatározva.
 
 ## Erőforrás
 

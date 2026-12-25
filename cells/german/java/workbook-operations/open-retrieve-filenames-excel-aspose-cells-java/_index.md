@@ -108,16 +108,21 @@ Sie haben gelernt, wie Sie eine Excel 2007 XLSX-Datei öffnen und ihren Dateinam
 Bereit für den nächsten Schritt? Experimentieren Sie mit verschiedenen Aspose.Cells-Funktionen und sehen Sie, wie sie Ihre Java-Anwendungen verbessern können.
 
 ## FAQ-Bereich
-1. **Was ist der Unterschied zwischen XLS- und XLSX-Dateien?**
-   - XLS ist ein älteres Excel-Format, während XLSX ein neueres XML-basiertes Format ist, das in Excel 2007 eingeführt wurde.
-2. **Kann ich Aspose.Cells mit anderen Tabellenkalkulationsformaten wie CSV oder ODS verwenden?**
-   - Ja, Aspose.Cells unterstützt neben Excel verschiedene Dateiformate.
-3. **Wie gehe ich mit Ausnahmen beim Öffnen von Dateien um?**
-   - Verwenden Sie Try-Catch-Blöcke, um Ausnahmen zu verwalten, wie z. B. `FileNotFoundException`.
-4. **Gibt es eine Größenbeschränkung für Excel-Dateien, die ich mit Aspose.Cells verarbeiten kann?**
-   - Die Bibliothek ist für die Verarbeitung großer Datensätze konzipiert, die Leistung kann jedoch je nach Systemressourcen variieren.
-5. **Kann ich eine Excel-Datei ändern, nachdem ich sie mit Aspose.Cells geöffnet habe?**
-   - Absolut! Sie können Änderungen an der Arbeitsmappe mit dem umfangreichen Funktionsumfang von Aspose.Cells bearbeiten und speichern.
+
+**Was ist der Unterschied zwischen XLS- und XLSX-Dateien?**  
+XLS ist ein älteres Excel-Format, während XLSX ein neueres XML-basiertes Format ist, das in Excel 2007 eingeführt wurde.
+
+**Kann ich Aspose.Cells mit anderen Tabellenkalkulationsformaten wie CSV oder ODS verwenden?**  
+Ja, Aspose.Cells unterstützt neben Excel verschiedene Dateiformate.
+
+**Wie gehe ich mit Ausnahmen beim Öffnen von Dateien um?**  
+Verwenden Sie Try-Catch-Blöcke, um Ausnahmen zu verwalten, wie z. B. `FileNotFoundException`.
+
+**Gibt es eine Größenbeschränkung für Excel-Dateien, die ich mit Aspose.Cells verarbeiten kann?**  
+Die Bibliothek ist für die Verarbeitung großer Datensätze konzipiert, die Leistung kann jedoch je nach Systemressourcen variieren.
+
+**Kann ich eine Excel-Datei ändern, nachdem ich sie mit Aspose.Cells geöffnet habe?**  
+Absolut! Sie können Änderungen an der Arbeitsmappe mit dem umfangreichen Funktionsumfang von Aspose.Cells bearbeiten und speichern.
 
 ## Ressourcen
 - [Aspose.Cells Java-Dokumentation](https://reference.aspose.com/cells/java/)

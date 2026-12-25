@@ -154,16 +154,21 @@ Al dominar las funciones de salto de página de Aspose.Cells para Java, podrá m
 - Experimente con diferentes métodos para manejar grandes conjuntos de datos de manera eficiente.
 
 ## Sección de preguntas frecuentes
-1. **¿Puedo agregar varios saltos de página a la vez?**
-   - Sí, recorra las ubicaciones deseadas y utilice el `add()` método para cada uno.
-2. **¿Qué sucede si una referencia de celda no es válida al agregar un salto de página?**
-   - Se puede lanzar una excepción; asegúrese de que las referencias de celda sean válidas dentro del contexto de la hoja de cálculo.
-3. **¿Cómo elimino un salto de página?**
-   - Utilice métodos como `removeAt(int index)` para eliminar saltos específicos de colecciones.
-4. **¿Es Aspose.Cells Java adecuado para la manipulación de datos en tiempo real?**
-   - Si bien es posible, tenga en cuenta las implicaciones de rendimiento al procesar grandes conjuntos de datos en tiempo real.
-5. **¿Puede esta configuración funcionar con otros idiomas?**
-   - Sí, Aspose ofrece una funcionalidad similar en C#, Python y más, así que consulte su documentación para implementaciones específicas.
+
+**¿Puedo agregar varios saltos de página a la vez?**  
+Sí, recorra las ubicaciones deseadas y utilice el `add()` método para cada uno.
+
+**¿Qué sucede si una referencia de celda no es válida al agregar un salto de página?**  
+Se puede lanzar una excepción; asegúrese de que las referencias de celda sean válidas dentro del contexto de la hoja de cálculo.
+
+**¿Cómo elimino un salto de página?**  
+Utilice métodos como `removeAt(int index)` para eliminar saltos específicos de colecciones.
+
+**¿Es Aspose.Cells Java adecuado para la manipulación de datos en tiempo real?**  
+Si bien es posible, tenga en cuenta las implicaciones de rendimiento al procesar grandes conjuntos de datos en tiempo real.
+
+**¿Puede esta configuración funcionar con otros idiomas?**  
+Sí, Aspose ofrece una funcionalidad similar en C#, Python y más, así que consulte su documentación para implementaciones específicas.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/cells/java/)

@@ -154,20 +154,20 @@ Spróbuj wdrożyć to rozwiązanie w swoim kolejnym projekcie i zobacz, jak udos
 
 ## Sekcja FAQ (H2)
 
-1. **Jak stosować formatowanie warunkowe?**
-   - Formatowanie warunkowe można stosować za pomocą wbudowanych metod Aspose.Cells w celu dynamicznej oceny warunków.
+**Jak stosować formatowanie warunkowe?**  
+Formatowanie warunkowe można stosować za pomocą wbudowanych metod Aspose.Cells w celu dynamicznej oceny warunków.
 
-2. **Czy mogę stylizować wiele tabel przestawnych jednocześnie?**
-   - Tak, przejrzyj wszystkie tabele przestawne w skoroszycie i zastosuj style w razie potrzeby.
+**Czy mogę stylizować wiele tabel przestawnych jednocześnie?**  
+Tak, przejrzyj wszystkie tabele przestawne w skoroszycie i zastosuj style w razie potrzeby.
 
-3. **Jakie są korzyści ze stosowania Aspose.Cells do stylizowania tabel przestawnych?**
-   - Zapewnia solidne wsparcie API, płynnie integruje się z aplikacjami .NET i oferuje szerokie możliwości dostosowywania.
+**Jakie są korzyści ze stosowania Aspose.Cells do stylizowania tabel przestawnych?**  
+Zapewnia solidne wsparcie API, płynnie integruje się z aplikacjami .NET i oferuje szerokie możliwości dostosowywania.
 
-4. **Czy można zmienić czcionkę lub obramowanie komórek?**
-   - Oczywiście! Dostosuj właściwości czcionki i style obramowania za pomocą `Font` I `Borders` klasy w Aspose.Cells.
+**Czy można zmienić czcionkę lub obramowanie komórek?**  
+Oczywiście! Dostosuj właściwości czcionki i style obramowania za pomocą `Font` I `Borders` klasy w Aspose.Cells.
 
-5. **Jak wydajnie obsługiwać duże pliki Excela?**
-   - Wykorzystaj zoptymalizowane techniki zarządzania pamięcią Aspose, takie jak strumieniowe przetwarzanie danych w przypadku bardzo dużych plików.
+**Jak wydajnie obsługiwać duże pliki Excela?**  
+Wykorzystaj zoptymalizowane techniki zarządzania pamięcią Aspose, takie jak strumieniowe przetwarzanie danych w przypadku bardzo dużych plików.
 
 ## Zasoby
 

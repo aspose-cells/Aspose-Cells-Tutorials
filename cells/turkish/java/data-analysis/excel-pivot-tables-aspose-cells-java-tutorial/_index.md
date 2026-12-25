@@ -155,16 +155,21 @@ Bu eğitimde, Excel çalışma kitaplarını ve pivot tablolarını yüklemek, k
 Bir sonraki adım olarak, Aspose.Cells'in veri işleme uygulamalarındaki kullanışlılığını daha da artıran grafik oluşturma veya formül değerlendirme gibi ek özelliklerini keşfetmeyi düşünün.
 
 ## SSS Bölümü
-1. **Java için Aspose.Cells nedir?**
-   - Java uygulamaları içerisinde Excel dosyalarını programlı bir şekilde oluşturmanıza, düzenlemenize ve kaydetmenize olanak sağlayan bir kütüphanedir.
-2. **Java için Aspose.Cells'i kullanmaya nasıl başlayabilirim?**
-   - Aspose.Cells bağımlılığını Maven veya Gradle aracılığıyla projenize ekleyin ve gerekli kütüphaneleri buradan indirin. [indirme sayfası](https://releases.aspose.com/cells/java/).
-3. **Lisans olmadan Aspose.Cells'i kullanabilir miyim?**
-   - Evet, ücretsiz denemeyle başlayabilirsiniz ancak çıktı dosyalarında filigran gibi sınırlamalarla karşılaşacaksınız.
-4. **Aspose.Cells'i kullanarak pivot tabloların diğer özelliklerini nasıl değiştirebilirim?**
-   - Keşfedin `PivotTable` sınıfta [Aspose belgeleri](https://reference.aspose.com/cells/java/) Satır alanları, sütun alanları ve daha fazlası gibi farklı yönleri özelleştirmek için yöntemler.
-5. **Excel dosyalarıyla programlı olarak çalışırken karşılaşılan yaygın sorunlar nelerdir?**
-   - Yaygın zorluklar arasında dosya G/Ç istisnalarını yönetme, bellek tükenmeden büyük veri kümelerini yönetme ve Excel biçimlerinin farklı sürümleri arasında uyumluluğu sağlama yer alır.
+
+**Java için Aspose.Cells nedir?**  
+Java uygulamaları içerisinde Excel dosyalarını programlı bir şekilde oluşturmanıza, düzenlemenize ve kaydetmenize olanak sağlayan bir kütüphanedir.
+
+**Java için Aspose.Cells'i kullanmaya nasıl başlayabilirim?**  
+Aspose.Cells bağımlılığını Maven veya Gradle aracılığıyla projenize ekleyin ve gerekli kütüphaneleri buradan indirin. [indirme sayfası](https://releases.aspose.com/cells/java/).
+
+**Lisans olmadan Aspose.Cells'i kullanabilir miyim?**  
+Evet, ücretsiz denemeyle başlayabilirsiniz ancak çıktı dosyalarında filigran gibi sınırlamalarla karşılaşacaksınız.
+
+**Aspose.Cells'i kullanarak pivot tabloların diğer özelliklerini nasıl değiştirebilirim?**  
+Keşfedin `PivotTable` sınıfta [Aspose belgeleri](https://reference.aspose.com/cells/java/) Satır alanları, sütun alanları ve daha fazlası gibi farklı yönleri özelleştirmek için yöntemler.
+
+**Excel dosyalarıyla programlı olarak çalışırken karşılaşılan yaygın sorunlar nelerdir?**  
+Yaygın zorluklar arasında dosya G/Ç istisnalarını yönetme, bellek tükenmeden büyük veri kümelerini yönetme ve Excel biçimlerinin farklı sürümleri arasında uyumluluğu sağlama yer alır.
 
 ## Kaynaklar
 - [Java için Aspose.Cells Belgeleri](https://reference.aspose.com/cells/java/)

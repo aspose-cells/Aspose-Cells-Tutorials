@@ -168,20 +168,20 @@ Pronto para aprimorar seus fluxos de trabalho no Excel? Experimente implementar 
 
 ## Seção de perguntas frequentes
 
-1. **Qual é a versão mais recente do Aspose.Cells para Java?**
-   - A versão estável atual é 25.3, mas sempre verifique [Site da Aspose](https://releases.aspose.com/cells/java/) para atualizações.
+**Qual é a versão mais recente do Aspose.Cells para Java?**  
+A versão estável atual é 25.3, mas sempre verifique [Site da Aspose](https://releases.aspose.com/cells/java/) para atualizações.
 
-2. **Como resolvo problemas de licenciamento com o Aspose.Cells?**
-   - Certifique-se de que seu arquivo de licença esteja configurado corretamente em seu projeto. Visite o [página de licença](https://purchase.aspose.com/temporary-license/) se você precisar de uma solução temporária ou permanente.
+**Como resolvo problemas de licenciamento com o Aspose.Cells?**  
+Certifique-se de que seu arquivo de licença esteja configurado corretamente em seu projeto. Visite o [página de licença](https://purchase.aspose.com/temporary-license/) se você precisar de uma solução temporária ou permanente.
 
-3. **Posso aplicar vários estilos a um único intervalo de células?**
-   - Sim, crie e configure adicionais `Style` objetos conforme necessário antes de aplicá-los usando `applyStyle()`.
+**Posso aplicar vários estilos a um único intervalo de células?**  
+Sim, crie e configure adicionais `Style` objetos conforme necessário antes de aplicá-los usando `applyStyle()`.
 
-4. **Quais são as implicações de desempenho ao estilizar arquivos grandes do Excel?**
-   - Esteja atento ao uso da memória; considere processar grandes conjuntos de dados em blocos ou otimizar o gerenciamento de recursos com métodos como `Workbook.dispose()`.
+**Quais são as implicações de desempenho ao estilizar arquivos grandes do Excel?**  
+Esteja atento ao uso da memória; considere processar grandes conjuntos de dados em blocos ou otimizar o gerenciamento de recursos com métodos como `Workbook.dispose()`.
 
-5. **O Aspose.Cells Java é adequado para aplicações comerciais?**
-   - Com certeza, é amplamente utilizado em ambientes corporativos por seus recursos robustos e desempenho confiável. Para obter detalhes sobre o licenciamento, visite [Página de compras da Aspose](https://purchase.aspose.com/buy).
+**O Aspose.Cells Java é adequado para aplicações comerciais?**  
+Com certeza, é amplamente utilizado em ambientes corporativos por seus recursos robustos e desempenho confiável. Para obter detalhes sobre o licenciamento, visite [Página de compras da Aspose](https://purchase.aspose.com/buy).
 
 ## Recursos
 - **Documentação**: [Documentação do Aspose Cells](https://reference.aspose.com/cells/java/)

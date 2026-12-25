@@ -177,16 +177,20 @@ I den här handledningen utforskade vi hur Aspose.Cells för Java kan användas 
 
 ## FAQ-sektion
 
-1. **Hur ändrar jag versionen av Aspose.Cells i Maven?**
-   - Uppdatera `<version>` tagga in din `pom.xml`.
-2. **Kan jag begränsa endast vissa operationer i ett kalkylblad?**
-   - Ja, Aspose.Cells låter dig anpassa behörigheter för varje operation.
-3. **Vad ska jag göra om skyddsinställningarna inte tillämpas som förväntat?**
-   - Se till att alla skyddsmetoder anropas innan du sparar arbetsboken och verifiera filsökvägarna.
-4. **Finns det några begränsningar för att använda Aspose.Cells med Java?**
-   - Även om det är kraftfullt, se till att ditt system uppfyller minneskraven för stora filer.
-5. **Hur kan jag få support om jag stöter på problem?**
-   - Besök [Aspose Supportforum](https://forum.aspose.com/c/cells/9) för samhälls- och experthjälp.
+**Hur ändrar jag versionen av Aspose.Cells i Maven?**  
+Uppdatera `<version>` tagga in din `pom.xml`.
+
+**Kan jag begränsa endast vissa operationer i ett kalkylblad?**  
+Ja, Aspose.Cells låter dig anpassa behörigheter för varje operation.
+
+**Vad ska jag göra om skyddsinställningarna inte tillämpas som förväntat?**  
+Se till att alla skyddsmetoder anropas innan du sparar arbetsboken och verifiera filsökvägarna.
+
+**Finns det några begränsningar för att använda Aspose.Cells med Java?**  
+Även om det är kraftfullt, se till att ditt system uppfyller minneskraven för stora filer.
+
+**Hur kan jag få support om jag stöter på problem?**  
+Besök [Aspose Supportforum](https://forum.aspose.com/c/cells/9) för samhälls- och experthjälp.
 
 ## Resurser
 - **Dokumentation**: [Aspose.Cells Java-dokumentation](https://reference.aspose.com/cells/java/)

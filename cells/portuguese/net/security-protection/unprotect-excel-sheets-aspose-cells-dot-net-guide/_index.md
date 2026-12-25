@@ -148,16 +148,20 @@ Seguindo este guia, você aprendeu a desproteger planilhas do Excel com eficiên
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.Cells?**
-   - Uma biblioteca abrangente para manipulação de arquivos do Excel em ambientes .NET.
-2. **Posso proteger uma planilha depois de desprotegê-la?**
-   - Sim, você pode reaplicar a proteção usando o `Protect` método com seus parâmetros desejados.
-3. **Preciso especificar uma senha ao desproteger uma planilha?**
-   - Se nenhuma senha for definida, você não precisa fornecer uma ao ligar `Unprotect()`.
-4. **Quais formatos de arquivo o Aspose.Cells suporta?**
-   - Ele suporta vários formatos do Excel, incluindo XLS e XLSX.
-5. **Onde posso encontrar documentação para recursos avançados?**
-   - Visite o [Documentação do Aspose.Cells](https://reference.aspose.com/cells/net/) para guias detalhados sobre funcionalidades adicionais.
+**O que é Aspose.Cells?**  
+Uma biblioteca abrangente para manipulação de arquivos do Excel em ambientes .NET.
+
+**Posso proteger uma planilha depois de desprotegê-la?**  
+Sim, você pode reaplicar a proteção usando o `Protect` método com seus parâmetros desejados.
+
+**Preciso especificar uma senha ao desproteger uma planilha?**  
+Se nenhuma senha for definida, você não precisa fornecer uma ao ligar `Unprotect()`.
+
+**Quais formatos de arquivo o Aspose.Cells suporta?**  
+Ele suporta vários formatos do Excel, incluindo XLS e XLSX.
+
+**Onde posso encontrar documentação para recursos avançados?**  
+Visite o [Documentação do Aspose.Cells](https://reference.aspose.com/cells/net/) para guias detalhados sobre funcionalidades adicionais.
 
 ## Recursos
 - **Documentação:** [Visite aqui](https://reference.aspose.com/cells/net/)

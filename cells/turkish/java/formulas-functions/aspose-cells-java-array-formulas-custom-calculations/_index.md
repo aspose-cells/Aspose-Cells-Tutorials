@@ -211,16 +211,21 @@ Artık dizi formülleri ayarlama, sayı stilleri uygulama, hesaplamaları özell
 Bir sonraki adımı atmaya hazır mısınız? Daha gelişmiş konulara dalın veya bu çözümleri mevcut projelerinize entegre edin!
 
 ## SSS Bölümü
-1. **Excel'de dizi formülü nedir?**
-   - Dizi formülleri, bir aralıktaki bir veya daha fazla öğe üzerinde birden fazla hesaplama gerçekleştirir.
-2. **Aspose.Cells kullanarak sayı stilleri nasıl uygularım?**
-   - Kullanın `setNumber` Bir hücrenin stil nesnesini biçimlendirmek için kullanılan yöntem.
-3. **Aspose.Cells ile hesaplama mantığını özelleştirebilir miyim?**
-   - Evet, özel işlevler ayarlayarak ve kullanarak `CalculationOptions`.
-4. **Manuel hesaplama modunun faydaları nelerdir?**
-   - Gereksiz yeniden hesaplamaların önüne geçerek performansı artırır.
-5. **Aspose.Cells kullanarak bir çalışma kitabını PDF olarak nasıl kaydederim?**
-   - Kullanın `save` uygun dosya uzantısına sahip yöntem (`.pdf`).
+
+**Excel'de dizi formülü nedir?**  
+Dizi formülleri, bir aralıktaki bir veya daha fazla öğe üzerinde birden fazla hesaplama gerçekleştirir.
+
+**Aspose.Cells kullanarak sayı stilleri nasıl uygularım?**  
+Kullanın `setNumber` Bir hücrenin stil nesnesini biçimlendirmek için kullanılan yöntem.
+
+**Aspose.Cells ile hesaplama mantığını özelleştirebilir miyim?**  
+Evet, özel işlevler ayarlayarak ve kullanarak `CalculationOptions`.
+
+**Manuel hesaplama modunun faydaları nelerdir?**  
+Gereksiz yeniden hesaplamaların önüne geçerek performansı artırır.
+
+**Aspose.Cells kullanarak bir çalışma kitabını PDF olarak nasıl kaydederim?**  
+Kullanın `save` uygun dosya uzantısına sahip yöntem (`.pdf`).
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/java/)

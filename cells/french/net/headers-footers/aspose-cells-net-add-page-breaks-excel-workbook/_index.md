@@ -153,16 +153,22 @@ Vous maîtrisez désormais l'ajout de sauts de page dans les classeurs Excel gr�
 Explorez davantage en expérimentant d'autres fonctionnalités offertes par Aspose.Cells, telles que la manipulation de graphiques ou les calculs de formules complexes.
 **Appel à l'action**:Essayez d’implémenter ces solutions dans vos projets pour voir la différence qu’elles peuvent faire !
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Cells pour .NET ?**
-   - Une bibliothèque puissante qui fournit des fonctionnalités complètes de gestion de fichiers Excel dans les applications .NET.
-2. **Comment acquérir une licence pour Aspose.Cells ?**
-   - Obtenez un essai gratuit ou achetez une licence via les liens fournis dans la section ressources.
-3. **Puis-je utiliser Aspose.Cells avec différentes versions de .NET ?**
-   - Oui, il prend en charge les applications .NET Framework et .NET Core.
-4. **Quels sont les problèmes courants lors de l’ajout de sauts de page ?**
-   - Des références de cellule incorrectes ou un manque d'autorisations dans le répertoire de sortie peuvent provoquer des erreurs.
-5. **Comment optimiser les performances à l’aide d’Aspose.Cells ?**
-   - Utilisez des pratiques de gestion de la mémoire, réduisez la taille des fichiers en enregistrant uniquement les données nécessaires et utilisez des opérations en masse lorsque cela est possible.
+
+**Qu'est-ce qu'Aspose.Cells pour .NET ?**  
+Une bibliothèque puissante qui fournit des fonctionnalités complètes de gestion de fichiers Excel dans les applications .NET.
+
+**Comment acquérir une licence pour Aspose.Cells ?**  
+Obtenez un essai gratuit ou achetez une licence via les liens fournis dans la section ressources.
+
+**Puis-je utiliser Aspose.Cells avec différentes versions de .NET ?**  
+Oui, il prend en charge les applications .NET Framework et .NET Core.
+
+**Quels sont les problèmes courants lors de l’ajout de sauts de page ?**  
+Des références de cellule incorrectes ou un manque d'autorisations dans le répertoire de sortie peuvent provoquer des erreurs.
+
+**Comment optimiser les performances à l’aide d’Aspose.Cells ?**  
+Utilisez des pratiques de gestion de la mémoire, réduisez la taille des fichiers en enregistrant uniquement les données nécessaires et utilisez des opérations en masse lorsque cela est possible.
+
 ## Ressources
 - [Documentation](https://reference.aspose.com/cells/net/)
 - [Télécharger Aspose.Cells pour .NET](https://releases.aspose.com/cells/net/)

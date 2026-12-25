@@ -176,20 +176,20 @@ In deze handleiding hebt u geleerd hoe u Aspose.Cells voor .NET effectief kunt g
 
 ## FAQ-sectie
 
-1. **Wat is het verschil tussen XPS en PDF?**
-   - Beide formaten hebben een vaste lay-out, maar XPS sluit beter aan bij de afdrukarchitectuur van Windows.
+**Wat is het verschil tussen XPS en PDF?**  
+Beide formaten hebben een vaste lay-out, maar XPS sluit beter aan bij de afdrukarchitectuur van Windows.
 
-2. **Kan ik Excel naar andere afbeeldingsformaten converteren met Aspose.Cells?**
-   - Ja, u kunt configureren `ImageOrPrintOptions` om op te slaan in verschillende afbeeldingsformaten, zoals PNG of JPEG.
+**Kan ik Excel naar andere afbeeldingsformaten converteren met Aspose.Cells?**  
+Ja, u kunt configureren `ImageOrPrintOptions` om op te slaan in verschillende afbeeldingsformaten, zoals PNG of JPEG.
 
-3. **Hoe ga ik om met licenties voor grootschalige applicaties?**
-   - Voor zakelijk gebruik kunt u overwegen een commerciële licentie aan te schaffen bij [Aspose](https://purchase.aspose.com/buy).
+**Hoe ga ik om met licenties voor grootschalige applicaties?**  
+Voor zakelijk gebruik kunt u overwegen een commerciële licentie aan te schaffen bij [Aspose](https://purchase.aspose.com/buy).
 
-4. **Zijn er beperkingen bij het renderen van grote werkmappen?**
-   - Voor het renderen van zeer grote werkmappen zijn mogelijk optimalisaties nodig om het geheugengebruik effectief te beheren.
+**Zijn er beperkingen bij het renderen van grote werkmappen?**  
+Voor het renderen van zeer grote werkmappen zijn mogelijk optimalisaties nodig om het geheugengebruik effectief te beheren.
 
-5. **Hoe kan ik problemen met Aspose.Cells oplossen?**
-   - Raadpleeg de uitgebreide documentatie of neem contact op met de [Aspose communityforum](https://forum.aspose.com/c/cells/9) voor ondersteuning.
+**Hoe kan ik problemen met Aspose.Cells oplossen?**  
+Raadpleeg de uitgebreide documentatie of neem contact op met de [Aspose communityforum](https://forum.aspose.com/c/cells/9) voor ondersteuning.
 
 ## Bronnen
 

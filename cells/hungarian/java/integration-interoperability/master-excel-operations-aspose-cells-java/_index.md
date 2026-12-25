@@ -200,20 +200,20 @@ Ebben az oktatóanyagban megtanultad, hogyan használhatod az Aspose.Cells for J
 
 ## GYIK szekció (H2)
 
-1. **Hogyan telepíthetem az Aspose.Cells-t Java-hoz?**
-   Adja hozzá a függőséget a projekt build eszköz konfigurációjához.
+**Hogyan telepíthetem az Aspose.Cells-t Java-hoz?**  
+Adja hozzá a függőséget a projekt build eszköz konfigurációjához.
 
-2. **Használhatom az Aspose.Cells függvényt makrókat tartalmazó Excel fájlokkal?**
-   Igen, de ne feledd, hogy a makrófunkciókat az Aspose.Cells nem dolgozza fel.
+**Használhatom az Aspose.Cells függvényt makrókat tartalmazó Excel fájlokkal?**  
+Igen, de ne feledd, hogy a makrófunkciókat az Aspose.Cells nem dolgozza fel.
 
-3. **Melyek az Aspose.Cells Java-ban való használatának fő előnyei?**
-   Átfogó támogatást nyújt az Excel fájlok programozott olvasásához, írásához és kezeléséhez.
+**Melyek az Aspose.Cells Java-ban való használatának fő előnyei?**  
+Átfogó támogatást nyújt az Excel fájlok programozott olvasásához, írásához és kezeléséhez.
 
-4. **Hogyan kezelhetek nagyméretű Excel fájlokat hatékonyan az Aspose.Cells segítségével?**
-   Az adatokat kisebb darabokban dolgozza fel a memóriahasználat hatékony kezelése érdekében.
+**Hogyan kezelhetek nagyméretű Excel fájlokat hatékonyan az Aspose.Cells segítségével?**  
+Az adatokat kisebb darabokban dolgozza fel a memóriahasználat hatékony kezelése érdekében.
 
-5. **Mire kell figyelni a globalizációs beállítások megadásakor?**
-   A helyes formázás biztosítása érdekében ismerje meg az adathalmazok területi követelményeit.
+**Mire kell figyelni a globalizációs beállítások megadásakor?**  
+A helyes formázás biztosítása érdekében ismerje meg az adathalmazok területi követelményeit.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java)

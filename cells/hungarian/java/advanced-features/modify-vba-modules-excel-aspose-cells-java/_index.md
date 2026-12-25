@@ -184,20 +184,21 @@ Bemutattuk, hogyan teszi lehetővé az **aspose cells vba**, hogy egy Excel munk
 **Felhívás:** Töltse le az Aspose.Cells for Java ingyenes próbaverzióját még ma, és kezdje el automatizálni VBA munkafolyamatait!
 
 ## Gyakran Ismételt Kérdések (H2)
-1. **Hogyan kezeljem az olyan Excel fájlokat, amelyek nem tartalmaznak VBA modulokat?**  
-   Ha a munkafüzet nem tartalmaz VBA projekteket, a `getVbaProject()` hívás `null`‑t ad vissza.
 
-2. **Módosíthatok-e egyszerre több munkafüzetet ezzel a megközelítéssel?**  
-   Igen, iterálhat egy fájlútvonal‑gyűjteményen, és ugyanazt a logikát alkalmazhatja minden munkafüzetre.
+**Hogyan kezeljem az olyan Excel fájlokat, amelyek nem tartalmaznak VBA modulokat?**  
+Ha a munkafüzet nem tartalmaz VBA projekteket, a `getVbaProject()` hívás `null`‑t ad vissza.
 
-3. **Mely Java verziók kompatibilisek az Aspose.Cells for Java‑val?**  
-   JDK 8 vagy újabb ajánlott a legjobb teljesítmény és kompatibilitás érdekében.
+**Módosíthatok-e egyszerre több munkafüzetet ezzel a megközelítéssel?**  
+Igen, iterálhat egy fájlútvonal‑gyűjteményen, és ugyanazt a logikát alkalmazhatja minden munkafüzetre.
 
-4. **Létrehozhatok-e VBA modulokat, ha a munkafüzetben egyáltalán nincsenek?**  
-   Természetesen. Használja a `workbook.getVbaProject().addModule("ModuleName")` metódust új modul létrehozásához.
+**Mely Java verziók kompatibilisek az Aspose.Cells for Java‑val?**  
+JDK 8 vagy újabb ajánlott a legjobb teljesítmény és kompatibilitás érdekében.
 
-5. **Hogyan kezeljem a fájlengedélyeket Excel fájlok programozott elérésekor?**  
-   Győződjön meg arról, hogy alkalmazása rendelkezik olvasási/írási jogosultsággal a célkönyvtárakhoz, és a fájlok nincsenek más folyamat által zárolva.
+**Létrehozhatok-e VBA modulokat, ha a munkafüzetben egyáltalán nincsenek?**  
+Természetesen. Használja a `workbook.getVbaProject().addModule("ModuleName")` metódust új modul létrehozásához.
+
+**Hogyan kezeljem a fájlengedélyeket Excel fájlok programozott elérésekor?**  
+Győződjön meg arról, hogy alkalmazása rendelkezik olvasási/írási jogosultsággal a célkönyvtárakhoz, és a fájlok nincsenek más folyamat által zárolva.
 
 ## Források
 - [Aspose.Cells Java dokumentáció](https://reference.aspose.com/cells/java/)

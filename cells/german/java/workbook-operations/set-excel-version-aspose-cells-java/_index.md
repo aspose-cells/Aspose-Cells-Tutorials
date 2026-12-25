@@ -142,16 +142,21 @@ Sie haben gelernt, wie Sie die Dokumentversion in einer Excel-Datei mit Aspose.C
 - Entdecken Sie die umfassende [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/java/) für weitere Funktionen.
 
 ## FAQ-Bereich
-1. **Was ist Aspose.Cells für Java?**
-   - Eine robuste Bibliothek zum Verwalten von Excel-Dateien in Java-Anwendungen, die eine breite Palette von Formaten und Funktionen unterstützt.
-2. **Kann ich Aspose.Cells ohne Internetverbindung verwenden?**
-   - Ja, nach der Installation läuft es lokal auf Ihrem System.
-3. **Wie verarbeite ich große Excel-Dateien mit Aspose.Cells?**
-   - Optimieren Sie die Speichernutzung, indem Sie Daten in Blöcken verarbeiten oder Streaming-APIs verwenden, die in neueren Versionen verfügbar sind.
-4. **Welche Vorteile bietet das Festlegen von Dokumenteigenschaften wie der Versionierung?**
-   - Es trägt dazu bei, die Konsistenz und Rückverfolgbarkeit über mehrere Dokumente hinweg aufrechtzuerhalten, was besonders bei Gemeinschaftsprojekten nützlich ist.
-5. **Fallen Kosten für die Nutzung von Aspose.Cells für Java an?**
-   - Eine kostenlose Testversion ist verfügbar, für den produktiven Einsatz ist jedoch eine Lizenz erforderlich.
+
+**Was ist Aspose.Cells für Java?**  
+Eine robuste Bibliothek zum Verwalten von Excel-Dateien in Java-Anwendungen, die eine breite Palette von Formaten und Funktionen unterstützt.
+
+**Kann ich Aspose.Cells ohne Internetverbindung verwenden?**  
+Ja, nach der Installation läuft es lokal auf Ihrem System.
+
+**Wie verarbeite ich große Excel-Dateien mit Aspose.Cells?**  
+Optimieren Sie die Speichernutzung, indem Sie Daten in Blöcken verarbeiten oder Streaming-APIs verwenden, die in neueren Versionen verfügbar sind.
+
+**Welche Vorteile bietet das Festlegen von Dokumenteigenschaften wie der Versionierung?**  
+Es trägt dazu bei, die Konsistenz und Rückverfolgbarkeit über mehrere Dokumente hinweg aufrechtzuerhalten, was besonders bei Gemeinschaftsprojekten nützlich ist.
+
+**Fallen Kosten für die Nutzung von Aspose.Cells für Java an?**  
+Eine kostenlose Testversion ist verfügbar, für den produktiven Einsatz ist jedoch eine Lizenz erforderlich.
 
 ## Ressourcen
 - [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/java/)

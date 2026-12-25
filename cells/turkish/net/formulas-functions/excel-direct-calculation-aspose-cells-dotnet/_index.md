@@ -110,16 +110,21 @@ Artık Aspose.Cells for .NET kullanarak Excel'de doğrudan hesaplama formülleri
 **Sonraki Adımlar**:Uygulamalarınızı daha da geliştirmek için Aspose.Cells'in veri içe/dışa aktarma veya grafik oluşturma gibi diğer özelliklerini keşfedin.
 
 ## SSS Bölümü
-1. **Aspose.Cells for .NET nedir?**
-   - Geliştiricilerin .NET ortamlarında Excel dosyalarıyla programlı bir şekilde çalışmasına olanak tanıyan çok yönlü bir kütüphanedir.
-2. **Lisans satın almadan Aspose.Cells'i kullanabilir miyim?**
-   - Evet, yeteneklerini keşfetmek için ücretsiz denemeye başlayabilirsiniz.
-3. **Aspose.Cells ile büyük veri kümelerini nasıl verimli bir şekilde yönetebilirim?**
-   - Bellek yönetimi uygulamalarını kullanın ve formüllerinizi performans açısından optimize edin.
-4. **Aspose.Cells'i diğer sistemlerle entegre etmek mümkün müdür?**
-   - Kesinlikle, Aspose.Cells çeşitli entegrasyonları destekleyerek farklı uygulamalarda işlevselliğini artırır.
-5. **Formülüm doğru hesaplanmıyorsa ne yapmalıyım?**
-   - Hücre başvurularını iki kez kontrol edin ve bunların çalışma sayfanızın veri aralığının kapsamında olduğundan emin olun.
+
+**Aspose.Cells for .NET nedir?**  
+Geliştiricilerin .NET ortamlarında Excel dosyalarıyla programlı bir şekilde çalışmasına olanak tanıyan çok yönlü bir kütüphanedir.
+
+**Lisans satın almadan Aspose.Cells'i kullanabilir miyim?**  
+Evet, yeteneklerini keşfetmek için ücretsiz denemeye başlayabilirsiniz.
+
+**Aspose.Cells ile büyük veri kümelerini nasıl verimli bir şekilde yönetebilirim?**  
+Bellek yönetimi uygulamalarını kullanın ve formüllerinizi performans açısından optimize edin.
+
+**Aspose.Cells'i diğer sistemlerle entegre etmek mümkün müdür?**  
+Kesinlikle, Aspose.Cells çeşitli entegrasyonları destekleyerek farklı uygulamalarda işlevselliğini artırır.
+
+**Formülüm doğru hesaplanmıyorsa ne yapmalıyım?**  
+Hücre başvurularını iki kez kontrol edin ve bunların çalışma sayfanızın veri aralığının kapsamında olduğundan emin olun.
 
 ## Kaynaklar
 Daha fazla bilgi ve kaynak için şuraya göz atın:

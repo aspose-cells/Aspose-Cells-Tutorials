@@ -120,16 +120,20 @@ Bu eğitim, .NET için Aspose.Cells için bir sürüm denetleyicisinin kurulumun
 
 ## SSS Bölümü
 
-1. **Aspose.Cells for .NET nedir?**
-   - .NET uygulamaları içerisinde Excel dosyalarını işlemek için güçlü bir kütüphane.
-2. **NuGet kullanarak Aspose.Cells'i nasıl kurarım?**
-   - Kullanmak `dotnet add package Aspose.Cells` veya `Install-Package Aspose.Cells` Paket Yöneticisi Konsolunda.
-3. **Bir kütüphanenin sürüm numarasını neden kontrol etmeliyiz?**
-   - Farklı yazılım sürümleri arasındaki uyumluluğu sağlamak ve uyumsuzluklardan kaynaklanan potansiyel sorunları belirlemek.
-4. **Aspose.Cells'i ücretsiz kullanabilir miyim?**
-   - Evet, lisans satın almadan önce özelliklerini test edebilmeniz için ücretsiz deneme sürümü mevcuttur.
-5. **.NET projelerinde Aspose.Cells kullanımında karşılaşılan yaygın sorunlar nelerdir?**
-   - Yaygın sorunlar arasında eksik bağımlılıklar veya yanlış sürüm referansları yer alır; bunlar, uygun paket kurulumu ve yönetimi sağlanarak çözülebilir.
+**Aspose.Cells for .NET nedir?**  
+.NET uygulamaları içerisinde Excel dosyalarını işlemek için güçlü bir kütüphane.
+
+**NuGet kullanarak Aspose.Cells'i nasıl kurarım?**  
+Kullanmak `dotnet add package Aspose.Cells` veya `Install-Package Aspose.Cells` Paket Yöneticisi Konsolunda.
+
+**Bir kütüphanenin sürüm numarasını neden kontrol etmeliyiz?**  
+Farklı yazılım sürümleri arasındaki uyumluluğu sağlamak ve uyumsuzluklardan kaynaklanan potansiyel sorunları belirlemek.
+
+**Aspose.Cells'i ücretsiz kullanabilir miyim?**  
+Evet, lisans satın almadan önce özelliklerini test edebilmeniz için ücretsiz deneme sürümü mevcuttur.
+
+**.NET projelerinde Aspose.Cells kullanımında karşılaşılan yaygın sorunlar nelerdir?**  
+Yaygın sorunlar arasında eksik bağımlılıklar veya yanlış sürüm referansları yer alır; bunlar, uygun paket kurulumu ve yönetimi sağlanarak çözülebilir.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/cells/net/)

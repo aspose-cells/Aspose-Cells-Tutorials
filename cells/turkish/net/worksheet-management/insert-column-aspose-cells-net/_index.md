@@ -133,16 +133,21 @@ Aspose.Cells for .NET kullanarak bir Excel dosyasına sütun eklemeyi öğrendin
 - Bu işlevselliği daha büyük bir otomasyon projesine entegre edin.
 
 ## SSS Bölümü
-1. **Aspose.Cells'in birincil kullanım durumu nedir?**
-   - Sunucunuzda Microsoft Office'in kurulu olmasına gerek kalmadan Excel dosyası işlemlerini otomatikleştirin.
-2. **Aspose.Cells'i bulut ortamında kullanabilir miyim?**
-   - Evet, .NET Core uygulamaları ve web servisleri de dahil olmak üzere çeşitli ortamları destekler.
-3. **Aspose.Cells ile büyük veri kümelerini nasıl verimli bir şekilde yönetebilirim?**
-   - Toplu işlem tekniklerini kullanın ve nesneleri derhal ortadan kaldırarak bellek kullanımını optimize edin.
-4. **Aspose.Cells kullanılarak hangi tip Excel dosyaları işlenebilir?**
-   - XLS, XLSX ve diğer desteklenen formatlarla çalışabilirsiniz.
-5. **Aspose.Cells'i satın almadan önce deneme şansım var mı?**
-   - Evet, ücretsiz denemeye buradan başlayabilirsiniz [yayın sayfası](https://releases.aspose.com/cells/net/).
+
+**Aspose.Cells'in birincil kullanım durumu nedir?**  
+Sunucunuzda Microsoft Office'in kurulu olmasına gerek kalmadan Excel dosyası işlemlerini otomatikleştirin.
+
+**Aspose.Cells'i bulut ortamında kullanabilir miyim?**  
+Evet, .NET Core uygulamaları ve web servisleri de dahil olmak üzere çeşitli ortamları destekler.
+
+**Aspose.Cells ile büyük veri kümelerini nasıl verimli bir şekilde yönetebilirim?**  
+Toplu işlem tekniklerini kullanın ve nesneleri derhal ortadan kaldırarak bellek kullanımını optimize edin.
+
+**Aspose.Cells kullanılarak hangi tip Excel dosyaları işlenebilir?**  
+XLS, XLSX ve diğer desteklenen formatlarla çalışabilirsiniz.
+
+**Aspose.Cells'i satın almadan önce deneme şansım var mı?**  
+Evet, ücretsiz denemeye buradan başlayabilirsiniz [yayın sayfası](https://releases.aspose.com/cells/net/).
 
 ## Kaynaklar
 - **Belgeleme**: Ayrıntılı API referansları için şu adresi ziyaret edin: [Aspose'un belgeleri](https://reference.aspose.com/cells/net/).

@@ -120,16 +120,21 @@ Sie haben nun gelernt, wie Sie Arbeitsblätter in Excel-Dateien mit Aspose.Cells
 - Erkunden Sie die Aspose.Cells-Dokumentation, um weiteres Potenzial freizusetzen.
 
 ## FAQ-Bereich
-1. **Wie installiere ich Aspose.Cells für Java?**
-   - Verwenden Sie Maven oder Gradle, um Abhängigkeiten hinzuzufügen, oder laden Sie die JAR-Datei herunter von [Aspose Downloads](https://releases.aspose.com/cells/java/).
-2. **Kann ich mehrere Arbeitsblätter gleichzeitig ausblenden?**
-   - Ja, Schleife durch die `WorksheetCollection` und bewerben `setVisible(false)` zu jedem.
-3. **In welchen Formaten kann ich meine Arbeitsmappe speichern?**
-   - Aspose.Cells unterstützt verschiedene Formate wie XLSX, PDF, CSV usw.
-4. **Benötige ich für alle Funktionen eine Lizenz?**
-   - Eine kostenlose Testversion oder eine temporäre Lizenz ermöglicht den Zugriff auf die meisten Funktionen. Für einige erweiterte Funktionen ist jedoch eine kostenpflichtige Lizenz erforderlich.
-5. **Wie kann ich Probleme beim Laden von Arbeitsmappen beheben?**
-   - Stellen Sie sicher, dass der Dateipfad korrekt und zugänglich ist. Überprüfen Sie, ob Ihr System über Leseberechtigungen verfügt.
+
+**Wie installiere ich Aspose.Cells für Java?**  
+Verwenden Sie Maven oder Gradle, um Abhängigkeiten hinzuzufügen, oder laden Sie die JAR-Datei herunter von [Aspose Downloads](https://releases.aspose.com/cells/java/).
+
+**Kann ich mehrere Arbeitsblätter gleichzeitig ausblenden?**  
+Ja, Schleife durch die `WorksheetCollection` und bewerben `setVisible(false)` zu jedem.
+
+**In welchen Formaten kann ich meine Arbeitsmappe speichern?**  
+Aspose.Cells unterstützt verschiedene Formate wie XLSX, PDF, CSV usw.
+
+**Benötige ich für alle Funktionen eine Lizenz?**  
+Eine kostenlose Testversion oder eine temporäre Lizenz ermöglicht den Zugriff auf die meisten Funktionen. Für einige erweiterte Funktionen ist jedoch eine kostenpflichtige Lizenz erforderlich.
+
+**Wie kann ich Probleme beim Laden von Arbeitsmappen beheben?**  
+Stellen Sie sicher, dass der Dateipfad korrekt und zugänglich ist. Überprüfen Sie, ob Ihr System über Leseberechtigungen verfügt.
 
 ## Ressourcen
 - [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/java/)

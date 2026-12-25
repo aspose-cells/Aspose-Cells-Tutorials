@@ -141,20 +141,20 @@ Siguiendo esta guía, ha aprendido a gestionar eficientemente los registros de r
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué pasa si encuentro errores al guardar un libro de trabajo?**
-   - Asegúrese de que todas las rutas estén configuradas correctamente y que los permisos permitan escribir archivos.
+**¿Qué pasa si encuentro errores al guardar un libro de trabajo?**  
+Asegúrese de que todas las rutas estén configuradas correctamente y que los permisos permitan escribir archivos.
 
-2. **¿Cómo puedo ajustar el número de días dinámicamente?**
-   - Modificar `DaysPreservingHistory` basado en la entrada del usuario o condiciones predefinidas.
+**¿Cómo puedo ajustar el número de días dinámicamente?**  
+Modificar `DaysPreservingHistory` basado en la entrada del usuario o condiciones predefinidas.
 
-3. **¿Es posible desactivar los registros de revisión por completo?**
-   - Sí, mediante la configuración `DaysPreservingHistory` a 0, deshabilita efectivamente la preservación del registro.
+**¿Es posible desactivar los registros de revisión por completo?**  
+Sí, mediante la configuración `DaysPreservingHistory` a 0, deshabilita efectivamente la preservación del registro.
 
-4. **¿Puedo aplicar esta función en procesos por lotes?**
-   - ¡Por supuesto! Esto se puede integrar en scripts para procesar varios libros de trabajo.
+**¿Puedo aplicar esta función en procesos por lotes?**  
+¡Por supuesto! Esto se puede integrar en scripts para procesar varios libros de trabajo.
 
-5. **¿Cómo puedo manejar archivos grandes de Excel de manera eficiente?**
-   - Utilice las funciones de Aspose.Cells diseñadas para la optimización del rendimiento con amplios conjuntos de datos.
+**¿Cómo puedo manejar archivos grandes de Excel de manera eficiente?**  
+Utilice las funciones de Aspose.Cells diseñadas para la optimización del rendimiento con amplios conjuntos de datos.
 
 ## Recursos
 

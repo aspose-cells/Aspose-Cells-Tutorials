@@ -146,20 +146,20 @@ Denemeye hazır mısınız? Bu adımları uygulamak, Excel verilerinizi web plat
 
 ## SSS Bölümü
 
-1. **Aspose.Cells for .NET ne için kullanılır?**
-   - HTML de dahil olmak üzere çeşitli formatlardaki elektronik tablo dosyalarını yönetmek ve dönüştürmek için güçlü bir kütüphanedir.
-   
-2. **Aspose.Cells'i kullanmaya nasıl başlarım?**
-   - Paketi NuGet veya CLI aracılığıyla yükleyin ve ortamınızı anlatıldığı şekilde ayarlayın.
+**Aspose.Cells for .NET ne için kullanılır?**  
+HTML de dahil olmak üzere çeşitli formatlardaki elektronik tablo dosyalarını yönetmek ve dönüştürmek için güçlü bir kütüphanedir.
 
-3. **Büyük Excel dosyalarını performans sorunları yaşamadan HTML'e dönüştürebilir miyim?**
-   - Evet, bellek yönetimi ve toplu işlem için en iyi uygulamaları izleyerek.
+**Aspose.Cells'i kullanmaya nasıl başlarım?**  
+Paketi NuGet veya CLI aracılığıyla yükleyin ve ortamınızı anlatıldığı şekilde ayarlayın.
 
-4. **HTML çıktısında ölçeklenebilir sütunlar nelerdir?**
-   - Ölçeklenebilir sütunlar, verilerin farklı ekran boyutlarına dinamik olarak sığmasını sağlar.
+**Büyük Excel dosyalarını performans sorunları yaşamadan HTML'e dönüştürebilir miyim?**  
+Evet, bellek yönetimi ve toplu işlem için en iyi uygulamaları izleyerek.
 
-5. **HTML çıktıma resimleri Base64 olarak nasıl gömerim?**
-   - Ayarlamak `ExportImagesAsBase64` HtmlSaveOptions yapılandırmanızda true değerini kullanın.
+**HTML çıktısında ölçeklenebilir sütunlar nelerdir?**  
+Ölçeklenebilir sütunlar, verilerin farklı ekran boyutlarına dinamik olarak sığmasını sağlar.
+
+**HTML çıktıma resimleri Base64 olarak nasıl gömerim?**  
+Ayarlamak `ExportImagesAsBase64` HtmlSaveOptions yapılandırmanızda true değerini kullanın.
 
 ## Kaynaklar
 

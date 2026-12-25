@@ -110,16 +110,21 @@ Anda kini telah mempelajari cara menerapkan rumus perhitungan langsung di Excel 
 **Következő lépések**: Jelajahi fitur Aspose.Cells lainnya seperti impor/ekspor data atau pembuatan bagan untuk lebih menyempurnakan aplikasi Anda.
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells .NET-hez?**
-   - Ini adalah pustaka serbaguna yang memungkinkan pengembang untuk bekerja dengan file Excel secara terprogram di lingkungan .NET.
-2. **Használhatom az Aspose.Cells-t licenc vásárlása nélkül?**
-   - Ya, Anda dapat memulai dengan uji coba gratis untuk mengeksplorasi kemampuannya.
-3. **Hogyan kezelhetek nagy adathalmazokat hatékonyan az Aspose.Cells segítségével?**
-   - Memanfaatkan praktik manajemen memori dan mengoptimalkan rumus Anda untuk kinerja.
-4. **Lehetséges az Aspose.Cells integrálása más rendszerekkel?**
-   - Tentu saja, Aspose.Cells mendukung berbagai integrasi, meningkatkan fungsinya dalam beragam aplikasi.
-5. **Apa yang harus saya lakukan jika rumus saya tidak menghitung dengan benar?**
-   - Periksa ulang referensi sel dan pastikan referensi tersebut berada dalam cakupan rentang data lembar kerja Anda.
+
+**Mi az Aspose.Cells .NET-hez?**  
+Ini adalah pustaka serbaguna yang memungkinkan pengembang untuk bekerja dengan file Excel secara terprogram di lingkungan .NET.
+
+**Használhatom az Aspose.Cells-t licenc vásárlása nélkül?**  
+Ya, Anda dapat memulai dengan uji coba gratis untuk mengeksplorasi kemampuannya.
+
+**Hogyan kezelhetek nagy adathalmazokat hatékonyan az Aspose.Cells segítségével?**  
+Memanfaatkan praktik manajemen memori dan mengoptimalkan rumus Anda untuk kinerja.
+
+**Lehetséges az Aspose.Cells integrálása más rendszerekkel?**  
+Tentu saja, Aspose.Cells mendukung berbagai integrasi, meningkatkan fungsinya dalam beragam aplikasi.
+
+**Apa yang harus saya lakukan jika rumus saya tidak menghitung dengan benar?**  
+Periksa ulang referensi sel dan pastikan referensi tersebut berada dalam cakupan rentang data lembar kerja Anda.
 
 ## Erőforrás
 Untuk bacaan dan sumber daya lebih lanjut, lihat:

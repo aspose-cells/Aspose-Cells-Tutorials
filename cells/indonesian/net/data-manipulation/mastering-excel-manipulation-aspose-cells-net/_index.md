@@ -172,20 +172,20 @@ Kini Anda memiliki alat untuk mengotomatiskan manipulasi Excel menggunakan Aspos
 
 ## GYIK szekció
 
-1. **Hogyan telepítsem az Aspose.Cells-t?**
-   - Gunakan perintah .NET CLI atau Package Manager yang disediakan di atas.
+**Hogyan telepítsem az Aspose.Cells-t?**  
+Gunakan perintah .NET CLI atau Package Manager yang disediakan di atas.
 
-2. **Dapatkah saya menggunakan Aspose.Cells tanpa lisensi untuk tujuan komersial?**
-   - Lisensi sementara diperlukan untuk penggunaan komersial di luar masa uji coba gratis.
+**Dapatkah saya menggunakan Aspose.Cells tanpa lisensi untuk tujuan komersial?**  
+Lisensi sementara diperlukan untuk penggunaan komersial di luar masa uji coba gratis.
 
-3. **Apa saja masalah umum saat memuat buku kerja?**
-   - Pastikan jalur berkas benar dan dapat diakses dari lingkungan aplikasi Anda.
+**Apa saja masalah umum saat memuat buku kerja?**  
+Pastikan jalur berkas benar dan dapat diakses dari lingkungan aplikasi Anda.
 
-4. **Bagaimana cara menyimpan hasil pemformatan bersyarat sebagai gambar?**
-   - Használd a `ConditionalFormattingIcon` kelas untuk mengekstrak dan menyimpan set ikon.
+**Bagaimana cara menyimpan hasil pemformatan bersyarat sebagai gambar?**  
+Használd a `ConditionalFormattingIcon` kelas untuk mengekstrak dan menyimpan set ikon.
 
-5. **Di mana saya dapat menemukan fitur Aspose.Cells yang lebih canggih?**
-   - Fedezze fel a [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/) részletes útmutatókért és példákért.
+**Di mana saya dapat menemukan fitur Aspose.Cells yang lebih canggih?**  
+Fedezze fel a [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/) részletes útmutatókért és példákért.
 
 ## Erőforrás
 

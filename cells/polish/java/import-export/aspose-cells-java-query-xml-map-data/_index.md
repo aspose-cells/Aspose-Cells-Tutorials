@@ -122,16 +122,21 @@ Opanowując bibliotekę Aspose.Cells do wyszukiwania danych map XML w programie 
 **Następne kroki**:Eksperymentuj z różnymi ścieżkami XML i poznaj dodatkowe funkcjonalności Aspose.Cells, aby w pełni wykorzystać jego potencjał.
 
 ## Sekcja FAQ
-1. **Jak obsługiwać duże pliki Excela za pomocą Aspose.Cells?**
-   - Rozważ optymalizację zapytań i efektywne zarządzanie pamięcią, aby zapobiec powstawaniu wąskich gardeł wydajnościowych.
-2. **Czy mogę używać Aspose.Cells dla Java bez zakupu licencji?**
-   - Tak, możesz zacząć od bezpłatnej licencji próbnej, aby zapoznać się z funkcjami przed podjęciem decyzji o zakupie.
-3. **Jakie są najczęstsze problemy występujące podczas wykonywania zapytań na mapach XML?**
-   - Upewnij się, że ścieżki są poprawnie określone i że mapa XML jest poprawnie połączona w pliku Excel.
-4. **Jak zintegrować Aspose.Cells z innymi aplikacjami Java?**
-   - Wykorzystaj API do wyodrębnienia danych, które następnie można bezproblemowo przetworzyć lub przesłać do innych systemów.
-5. **Gdzie mogę znaleźć więcej materiałów na temat korzystania z Aspose.Cells w Javie?**
-   - Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/cells/java/) i zapoznaj się z różnymi przewodnikami i przykładami.
+
+**Jak obsługiwać duże pliki Excela za pomocą Aspose.Cells?**  
+Rozważ optymalizację zapytań i efektywne zarządzanie pamięcią, aby zapobiec powstawaniu wąskich gardeł wydajnościowych.
+
+**Czy mogę używać Aspose.Cells dla Java bez zakupu licencji?**  
+Tak, możesz zacząć od bezpłatnej licencji próbnej, aby zapoznać się z funkcjami przed podjęciem decyzji o zakupie.
+
+**Jakie są najczęstsze problemy występujące podczas wykonywania zapytań na mapach XML?**  
+Upewnij się, że ścieżki są poprawnie określone i że mapa XML jest poprawnie połączona w pliku Excel.
+
+**Jak zintegrować Aspose.Cells z innymi aplikacjami Java?**  
+Wykorzystaj API do wyodrębnienia danych, które następnie można bezproblemowo przetworzyć lub przesłać do innych systemów.
+
+**Gdzie mogę znaleźć więcej materiałów na temat korzystania z Aspose.Cells w Javie?**  
+Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/cells/java/) i zapoznaj się z różnymi przewodnikami i przykładami.
 
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja Aspose Cells Java](https://reference.aspose.com/cells/java/)

@@ -211,20 +211,20 @@ Genom att följa den här guiden har du lärt dig hur du öppnar, får åtkomst 
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Cells för .NET?**
-   - Det är ett kraftfullt bibliotek som möjliggör programmatisk manipulation av Excel-filer och erbjuder funktioner som att läsa, skriva, redigera och konvertera mellan olika format.
+**Vad är Aspose.Cells för .NET?**  
+Det är ett kraftfullt bibliotek som möjliggör programmatisk manipulation av Excel-filer och erbjuder funktioner som att läsa, skriva, redigera och konvertera mellan olika format.
 
-2. **Hur installerar jag Aspose.Cells i mitt projekt?**
-   - Använd NuGet Package Manager eller .NET CLI för att lägga till den enligt beskrivningen tidigare.
+**Hur installerar jag Aspose.Cells i mitt projekt?**  
+Använd NuGet Package Manager eller .NET CLI för att lägga till den enligt beskrivningen tidigare.
 
-3. **Kan jag använda Aspose.Cells för kommersiella ändamål?**
-   - Ja, men du måste köpa en licens för kommersiellt bruk. Du kan skaffa en gratis provperiod eller en tillfällig licens för att utvärdera dess funktioner.
+**Kan jag använda Aspose.Cells för kommersiella ändamål?**  
+Ja, men du måste köpa en licens för kommersiellt bruk. Du kan skaffa en gratis provperiod eller en tillfällig licens för att utvärdera dess funktioner.
 
-4. **Är Aspose.Cells kompatibelt med alla Excel-versioner?**
-   - Aspose.Cells stöder ett brett utbud av Excel-format, inklusive XLSX, XLS och CSV bland andra.
+**Är Aspose.Cells kompatibelt med alla Excel-versioner?**  
+Aspose.Cells stöder ett brett utbud av Excel-format, inklusive XLSX, XLS och CSV bland andra.
 
-5. **Vad ska jag göra om jag stöter på prestandaproblem?**
-   - Granska din kod för effektiv minnesanvändning, överväg att optimera sorteringslogiken eller konsultera [Aspose-dokumentation](https://reference.aspose.com/cells/net/) för bästa praxis.
+**Vad ska jag göra om jag stöter på prestandaproblem?**  
+Granska din kod för effektiv minnesanvändning, överväg att optimera sorteringslogiken eller konsultera [Aspose-dokumentation](https://reference.aspose.com/cells/net/) för bästa praxis.
 
 ## Resurser
 

@@ -122,16 +122,21 @@ Genom att bemästra Aspose.Cells-biblioteket för att fråga XML-kartdata i Exce
 **Nästa steg**Experimentera med olika XML-sökvägar och utforska ytterligare funktioner i Aspose.Cells för att fullt utnyttja dess potential.
 
 ## FAQ-sektion
-1. **Hur hanterar jag stora Excel-filer med Aspose.Cells?**
-   - Överväg att optimera dina frågor och hantera minne effektivt för att förhindra prestandaflaskhalsar.
-2. **Kan jag använda Aspose.Cells för Java utan att köpa en licens?**
-   - Ja, du kan börja med en gratis provlicens för att utvärdera funktionerna innan du bestämmer dig för ett köp.
-3. **Vilka är några vanliga problem vid frågor om XML-mappningar?**
-   - Se till att dina sökvägar är korrekt angivna och att XML-mappningen är korrekt länkad i din Excel-fil.
-4. **Hur integrerar jag Aspose.Cells med andra Java-applikationer?**
-   - Använd dess API för att extrahera data, som sedan kan bearbetas eller överföras till andra system sömlöst.
-5. **Var kan jag hitta fler resurser om hur man använder Aspose.Cells för Java?**
-   - Besök [Aspose-dokumentation](https://reference.aspose.com/cells/java/) och utforska olika guider och exempel.
+
+**Hur hanterar jag stora Excel-filer med Aspose.Cells?**  
+Överväg att optimera dina frågor och hantera minne effektivt för att förhindra prestandaflaskhalsar.
+
+**Kan jag använda Aspose.Cells för Java utan att köpa en licens?**  
+Ja, du kan börja med en gratis provlicens för att utvärdera funktionerna innan du bestämmer dig för ett köp.
+
+**Vilka är några vanliga problem vid frågor om XML-mappningar?**  
+Se till att dina sökvägar är korrekt angivna och att XML-mappningen är korrekt länkad i din Excel-fil.
+
+**Hur integrerar jag Aspose.Cells med andra Java-applikationer?**  
+Använd dess API för att extrahera data, som sedan kan bearbetas eller överföras till andra system sömlöst.
+
+**Var kan jag hitta fler resurser om hur man använder Aspose.Cells för Java?**  
+Besök [Aspose-dokumentation](https://reference.aspose.com/cells/java/) och utforska olika guider och exempel.
 
 ## Resurser
 - **Dokumentation**: [Aspose Cells Java-dokumentation](https://reference.aspose.com/cells/java/)

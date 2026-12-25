@@ -140,20 +140,21 @@ wb.Save(outputDir + "outputExternalConnection_XLSB.xlsb");
 今天就嘗試在您的專案中實施此解決方案！
 
 ## 常見問題部分
-1. **什麼是 XLSB 檔？**
-   - XLSB（Excel 二進位工作簿）檔案是傳統 .xls 或 .xlsx 格式的二進位版本，針對效能進行了最佳化。
 
-2. **Aspose.Cells 可以處理其他 Excel 檔案類型嗎？**
-   - 是的，它支援各種 Excel 格式，包括 .xls、.xlsx 和 .xlsm。
+**什麼是 XLSB 檔？**  
+XLSB（Excel 二進位工作簿）檔案是傳統 .xls 或 .xlsx 格式的二進位版本，針對效能進行了最佳化。
 
-3. **如何解決 XLSB 檔案中的連線問題？**
-   - 驗證資料庫連接字串的正確性並確保安裝了所有必要的驅動程式。
+**Aspose.Cells 可以處理其他 Excel 檔案類型嗎？**  
+是的，它支援各種 Excel 格式，包括 .xls、.xlsx 和 .xlsm。
 
-4. **如果我的修改無法正確保存怎麼辦？**
-   - 檢查輸出目錄的寫入權限並驗證檔案路徑。
+**如何解決 XLSB 檔案中的連線問題？**  
+驗證資料庫連接字串的正確性並確保安裝了所有必要的驅動程式。
 
-5. **是否支援一次修改多個連線？**
-   - 是的，你可以迭代 `wb.DataConnections` 循環修改多個條目。
+**如果我的修改無法正確保存怎麼辦？**  
+檢查輸出目錄的寫入權限並驗證檔案路徑。
+
+**是否支援一次修改多個連線？**  
+是的，你可以迭代 `wb.DataConnections` 循環修改多個條目。
 
 ## 資源
 - [Aspose.Cells文檔](https://reference.aspose.com/cells/net/)

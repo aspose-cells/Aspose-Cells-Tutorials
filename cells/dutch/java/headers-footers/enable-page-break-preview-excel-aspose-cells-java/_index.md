@@ -162,20 +162,20 @@ Door deze tutorial te volgen, heb je geleerd hoe je pagina-eindevoorbeelden in E
 
 ## FAQ-sectie (H2)
 
-1. **Wat is Aspose.Cells voor Java?**
-   - Het is een krachtige bibliotheek waarmee u programmatisch Excel-bestanden kunt maken, wijzigen en converteren met behulp van Java.
-   
-2. **Hoe kan ik grote Excel-bestanden efficiënt verwerken met Aspose.Cells?**
-   - Gebruik streamingfuncties om gegevens in delen te verwerken in plaats van hele werkmappen in het geheugen te laden.
+**Wat is Aspose.Cells voor Java?**  
+Het is een krachtige bibliotheek waarmee u programmatisch Excel-bestanden kunt maken, wijzigen en converteren met behulp van Java.
 
-3. **Kan ik Aspose.Cells voor commerciële doeleinden gebruiken?**
-   - Ja, maar u hebt een geldige licentie nodig als u de app na de proefperiode wilt gebruiken.
+**Hoe kan ik grote Excel-bestanden efficiënt verwerken met Aspose.Cells?**  
+Gebruik streamingfuncties om gegevens in delen te verwerken in plaats van hele werkmappen in het geheugen te laden.
 
-4. **Is er ondersteuning beschikbaar als ik problemen ondervind met Aspose.Cells?**
-   - U kunt ondersteuning krijgen via de [Aspose Forum](https://forum.aspose.com/c/cells/9).
+**Kan ik Aspose.Cells voor commerciële doeleinden gebruiken?**  
+Ja, maar u hebt een geldige licentie nodig als u de app na de proefperiode wilt gebruiken.
 
-5. **Welke bestandsformaten ondersteunt Aspose.Cells?**
-   - Het ondersteunt een breed scala aan Excel-gerelateerde formaten, waaronder .xls, .xlsx en meer.
+**Is er ondersteuning beschikbaar als ik problemen ondervind met Aspose.Cells?**  
+U kunt ondersteuning krijgen via de [Aspose Forum](https://forum.aspose.com/c/cells/9).
+
+**Welke bestandsformaten ondersteunt Aspose.Cells?**  
+Het ondersteunt een breed scala aan Excel-gerelateerde formaten, waaronder .xls, .xlsx en meer.
 
 ## Bronnen
 

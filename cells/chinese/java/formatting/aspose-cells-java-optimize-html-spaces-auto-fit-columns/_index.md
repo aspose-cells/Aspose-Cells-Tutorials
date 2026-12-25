@@ -182,16 +182,21 @@ workbook.save(outDir + "/AutoFitSample_out.xlsx", SaveFormat.XLSX);
 准备好将您的 Java 项目提升到新的水平了吗？立即尝试实施这些解决方案，看看它们对您的数据处理有何不同！
 
 ## 常见问题解答部分
-1. **Aspose.Cells for Java 用于什么？**
-   - 它是一个用于在 Java 应用程序中创建、修改和转换 Excel 文件的库。
-2. **如何使用 Aspose.Cells 处理大型工作簿？**
-   - 通过以更小的块处理数据或增加 JVM 堆大小来优化内存使用情况。
-3. **我可以在不购买许可证的情况下使用 Aspose.Cells 吗？**
-   - 是的，您可以从免费试用开始探索其功能，但长期商业使用则需要购买。
-4. **如何使用 Java 从 HTML 中删除多余的空格？**
-   - 使用 `HtmlLoadOptions` 并设置 `deleteRedundantSpaces(true)` 将 HTML 内容加载到 Aspose.Cells 工作簿时。
-5. **自动调整列是否会影响性能？**
-   - 自动拟合对于大型数据集来说可能会占用大量资源，因此请根据数据大小明智地使用它。
+
+**Aspose.Cells for Java 用于什么？**  
+它是一个用于在 Java 应用程序中创建、修改和转换 Excel 文件的库。
+
+**如何使用 Aspose.Cells 处理大型工作簿？**  
+通过以更小的块处理数据或增加 JVM 堆大小来优化内存使用情况。
+
+**我可以在不购买许可证的情况下使用 Aspose.Cells 吗？**  
+是的，您可以从免费试用开始探索其功能，但长期商业使用则需要购买。
+
+**如何使用 Java 从 HTML 中删除多余的空格？**  
+使用 `HtmlLoadOptions` 并设置 `deleteRedundantSpaces(true)` 将 HTML 内容加载到 Aspose.Cells 工作簿时。
+
+**自动调整列是否会影响性能？**  
+自动拟合对于大型数据集来说可能会占用大量资源，因此请根据数据大小明智地使用它。
 
 ## 资源
 - [Aspose.Cells Java文档](https://reference.aspose.com/cells/java/)

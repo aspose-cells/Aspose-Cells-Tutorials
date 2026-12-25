@@ -174,20 +174,20 @@ Klaar om deze oplossing te implementeren? Probeer het eens in uw volgende projec
 
 ## FAQ-sectie
 
-1. **Hoe installeer ik Aspose.Cells voor .NET op mijn computer?**
-   - Gebruik de meegeleverde CLI- of Package Manager-opdrachten om Aspose.Cells aan uw projectafhankelijkheden toe te voegen.
+**Hoe installeer ik Aspose.Cells voor .NET op mijn computer?**  
+Gebruik de meegeleverde CLI- of Package Manager-opdrachten om Aspose.Cells aan uw projectafhankelijkheden toe te voegen.
 
-2. **Kan ik deze methode gebruiken met grote datasets?**
-   - Ja, maar overweeg prestatie-optimalisaties zoals batch- en async-methoden voor een soepelere werking.
+**Kan ik deze methode gebruiken met grote datasets?**  
+Ja, maar overweeg prestatie-optimalisaties zoals batch- en async-methoden voor een soepelere werking.
 
-3. **Wat is `ImportTableOptions` gebruikt voor in Aspose.Cells?**
-   - Hiermee kunt u aanpassen hoe gegevens uit een DataTable in Excel worden geïmporteerd, zoals het weergeven van veldnamen of het selecteren van specifieke kolommen.
+**Wat is `ImportTableOptions` gebruikt voor in Aspose.Cells?**  
+Hiermee kunt u aanpassen hoe gegevens uit een DataTable in Excel worden geïmporteerd, zoals het weergeven van veldnamen of het selecteren van specifieke kolommen.
 
-4. **Is het mogelijk om de werkmap in andere formaten op te slaan dan `.xls`?**
-   - Absoluut! Je kunt je werkmap in verschillende formaten opslaan, zoals `.xlsx`, `.csv`, enz., door de bestandsextensie in de `Save` methode.
+**Is het mogelijk om de werkmap in andere formaten op te slaan dan `.xls`?**  
+Absoluut! Je kunt je werkmap in verschillende formaten opslaan, zoals `.xlsx`, `.csv`, enz., door de bestandsextensie in de `Save` methode.
 
-5. **Wat moet ik doen als een map niet bestaat wanneer ik mijn werkmap probeer op te slaan?**
-   - Gebruik de methoden Directory.Exists en Directory.CreateDirectory om ervoor te zorgen dat het uitvoerpad bestaat voordat u uw bestand opslaat.
+**Wat moet ik doen als een map niet bestaat wanneer ik mijn werkmap probeer op te slaan?**  
+Gebruik de methoden Directory.Exists en Directory.CreateDirectory om ervoor te zorgen dat het uitvoerpad bestaat voordat u uw bestand opslaat.
 
 ## Bronnen
 - [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/)

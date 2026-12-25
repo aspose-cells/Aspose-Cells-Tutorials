@@ -134,16 +134,21 @@ You've now learned how to leverage Aspose.Cells for Java to load Excel files whi
 Ready to get started? Try implementing this solution in your next Java project!
 
 ## FAQ Section
-1. **What is Aspose.Cells for Java?**
-   - Aspose.Cells is a powerful library that enables developers to work with Excel files programmatically, offering extensive data manipulation capabilities.
-2. **Can I use Aspose.Cells for free?**
-   - Yes, you can start with a free trial and request a temporary license to explore its features without limitations.
-3. **How do I exclude specific elements like charts when loading an Excel file?**
-   - Use `LoadDataFilterOptions` in conjunction with the `setLoadDataFilterOptions` method to specify which parts of the Excel file should be loaded or ignored.
-4. **What are some common issues while using Aspose.Cells for Java?**
-   - Common issues include incorrect library versions, misconfigured paths, and insufficient licensing settings. Ensure your environment is correctly set up and consult documentation if needed.
-5. **How can I optimize performance when processing large Excel files?**
-   - Exclude unnecessary elements like charts to reduce memory usage, manage resources efficiently, and consider breaking down tasks into smaller processes for better handling.
+
+**What is Aspose.Cells for Java?**  
+Aspose.Cells is a powerful library that enables developers to work with Excel files programmatically, offering extensive data manipulation capabilities.
+
+**Can I use Aspose.Cells for free?**  
+Yes, you can start with a free trial and request a temporary license to explore its features without limitations.
+
+**How do I exclude specific elements like charts when loading an Excel file?**  
+Use `LoadDataFilterOptions` in conjunction with the `setLoadDataFilterOptions` method to specify which parts of the Excel file should be loaded or ignored.
+
+**What are some common issues while using Aspose.Cells for Java?**  
+Common issues include incorrect library versions, misconfigured paths, and insufficient licensing settings. Ensure your environment is correctly set up and consult documentation if needed.
+
+**How can I optimize performance when processing large Excel files?**  
+Exclude unnecessary elements like charts to reduce memory usage, manage resources efficiently, and consider breaking down tasks into smaller processes for better handling.
 
 ## Resources
 - [Aspose.Cells Documentation](https://reference.aspose.com/cells/java/)

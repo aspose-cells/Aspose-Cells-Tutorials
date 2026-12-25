@@ -122,16 +122,21 @@ Excel'de XML harita verilerini sorgulamak için Aspose.Cells kütüphanesinde us
 **Sonraki Adımlar**: Farklı XML yollarını deneyin ve Aspose.Cells'in potansiyelinden tam olarak yararlanmak için daha fazla işlevselliği keşfedin.
 
 ## SSS Bölümü
-1. **Aspose.Cells ile büyük Excel dosyalarını nasıl işlerim?**
-   - Performans darboğazlarını önlemek için sorgularınızı optimize etmeyi ve belleği etkili bir şekilde yönetmeyi düşünün.
-2. **Lisans satın almadan Aspose.Cells for Java'yı kullanabilir miyim?**
-   - Evet, satın alma işlemine geçmeden önce özelliklerini değerlendirmek için ücretsiz deneme lisansıyla başlayabilirsiniz.
-3. **XML haritalarını sorgularken karşılaşılan yaygın sorunlar nelerdir?**
-   - Yollarınızın doğru bir şekilde belirtildiğinden ve XML haritasının Excel dosyanız içerisinde düzgün bir şekilde bağlandığından emin olun.
-4. **Aspose.Cells'i diğer Java uygulamalarıyla nasıl entegre edebilirim?**
-   - Verileri çıkarmak için API'sini kullanın, böylece veriler sorunsuz bir şekilde işlenebilir veya diğer sistemlere aktarılabilir.
-5. **Java için Aspose.Cells kullanımı hakkında daha fazla kaynağı nerede bulabilirim?**
-   - Ziyaret edin [Aspose belgeleri](https://reference.aspose.com/cells/java/) ve çeşitli rehberleri ve örnekleri keşfedin.
+
+**Aspose.Cells ile büyük Excel dosyalarını nasıl işlerim?**  
+Performans darboğazlarını önlemek için sorgularınızı optimize etmeyi ve belleği etkili bir şekilde yönetmeyi düşünün.
+
+**Lisans satın almadan Aspose.Cells for Java'yı kullanabilir miyim?**  
+Evet, satın alma işlemine geçmeden önce özelliklerini değerlendirmek için ücretsiz deneme lisansıyla başlayabilirsiniz.
+
+**XML haritalarını sorgularken karşılaşılan yaygın sorunlar nelerdir?**  
+Yollarınızın doğru bir şekilde belirtildiğinden ve XML haritasının Excel dosyanız içerisinde düzgün bir şekilde bağlandığından emin olun.
+
+**Aspose.Cells'i diğer Java uygulamalarıyla nasıl entegre edebilirim?**  
+Verileri çıkarmak için API'sini kullanın, böylece veriler sorunsuz bir şekilde işlenebilir veya diğer sistemlere aktarılabilir.
+
+**Java için Aspose.Cells kullanımı hakkında daha fazla kaynağı nerede bulabilirim?**  
+Ziyaret edin [Aspose belgeleri](https://reference.aspose.com/cells/java/) ve çeşitli rehberleri ve örnekleri keşfedin.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose Hücreleri Java Belgeleri](https://reference.aspose.com/cells/java/)

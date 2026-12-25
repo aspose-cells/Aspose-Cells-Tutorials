@@ -178,20 +178,20 @@ Langkah selanjutnya termasuk menjelajahi fitur yang lebih canggih seperti pemfor
 
 ## GYIK szekció
 
-1. **Hogyan telepítsem az Aspose.Cells-t?**
-   - Gunakan NuGet Package Manager atau .NET CLI seperti yang ditunjukkan di bagian pengaturan.
-   
-2. **Használhatom az Aspose.Cells-t licenc nélkül?**
-   - Ya, tetapi ada batasannya. Dapatkan lisensi sementara atau komersial untuk fungsionalitas penuh.
+**Hogyan telepítsem az Aspose.Cells-t?**  
+Gunakan NuGet Package Manager atau .NET CLI seperti yang ditunjukkan di bagian pengaturan.
 
-3. **Jenis bagan apa yang didukung oleh Aspose.Cells?**
-   - Berbagai jenis termasuk Kolom, Garis, Pai, dan banyak lagi.
+**Használhatom az Aspose.Cells-t licenc nélkül?**  
+Ya, tetapi ada batasannya. Dapatkan lisensi sementara atau komersial untuk fungsionalitas penuh.
 
-4. **Bagaimana cara mengubah jenis seri pada bagan?**
-   - Ubah `Type` properti objek NSeries seperti yang ditunjukkan.
+**Jenis bagan apa yang didukung oleh Aspose.Cells?**  
+Berbagai jenis termasuk Kolom, Garis, Pai, dan banyak lagi.
 
-5. **Hol találok dokumentációt az Aspose.Cells-hez?**
-   - Látogatás [Aspose dokumentáció](https://reference.aspose.com/cells/net/) részletes útmutatókért és példákért.
+**Bagaimana cara mengubah jenis seri pada bagan?**  
+Ubah `Type` properti objek NSeries seperti yang ditunjukkan.
+
+**Hol találok dokumentációt az Aspose.Cells-hez?**  
+Látogatás [Aspose dokumentáció](https://reference.aspose.com/cells/net/) részletes útmutatókért és példákért.
 
 ## Erőforrás
 

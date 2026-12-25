@@ -108,16 +108,21 @@ wb.Save("outputTableCssId.html", opts);
 - 探索其他功能，如图表或数据透视表。
 
 ## 常见问题解答部分
-1. **如何更改多个单元格的表格样式？**
-   - 使用循环遍历所需的单元格范围并以编程方式应用样式。
-2. **我可以在不购买许可证的情况下使用 Aspose.Cells 吗？**
-   - 是的，您可以使用临时试用许可证来尝试其功能。
-3. **Aspose.Cells 支持转换哪些文件格式？**
-   - 它支持 XLSX、XLS 和 CSV 等 Excel 格式。
-4. **如何在 Aspose.Cells 中有效处理大型数据集？**
-   - 利用内存管理技术，优化数据处理逻辑。
-5. **在哪里可以找到有关 Aspose.Cells 的更多资源？**
-   - 访问 [Aspose 文档](https://reference.aspose.com/cells/net/) 以获得全面的指南和示例。
+
+**如何更改多个单元格的表格样式？**  
+使用循环遍历所需的单元格范围并以编程方式应用样式。
+
+**我可以在不购买许可证的情况下使用 Aspose.Cells 吗？**  
+是的，您可以使用临时试用许可证来尝试其功能。
+
+**Aspose.Cells 支持转换哪些文件格式？**  
+它支持 XLSX、XLS 和 CSV 等 Excel 格式。
+
+**如何在 Aspose.Cells 中有效处理大型数据集？**  
+利用内存管理技术，优化数据处理逻辑。
+
+**在哪里可以找到有关 Aspose.Cells 的更多资源？**  
+访问 [Aspose 文档](https://reference.aspose.com/cells/net/) 以获得全面的指南和示例。
 
 ## 资源
 - 文档： [Aspose.Cells .NET参考](https://reference.aspose.com/cells/net/)

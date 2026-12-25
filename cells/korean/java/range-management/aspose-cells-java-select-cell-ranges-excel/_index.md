@@ -122,16 +122,22 @@ Java 메모리 관리 모범 사례를 준수하면 Aspose.Cells를 사용하여
 이 튜토리얼에서는 Aspose.Cells for Java를 사용하여 Excel 워크시트에서 특정 셀 범위를 선택하는 방법을 알아보았습니다. 이 단계를 따라 하면 스프레드시트 작업을 자동화하고 더 큰 시스템에 효과적으로 통합할 수 있습니다.
 더 자세히 알아보려면 다양한 데이터 유형을 조작하거나 다른 애플리케이션과 솔루션을 통합해 보세요. 궁금한 점이 있으면 아래 제공된 자료를 살펴보세요.
 ## FAQ 섹션
-1. **Eclipse에 Java용 Aspose.Cells를 어떻게 설치하나요?**
-   - Maven 종속성을 추가하세요 `pom.xml`, 나머지는 Eclipse가 처리합니다.
-2. **무엇을합니까 `selectRange` 방법은?**
-   - 지정된 셀 범위를 선택하여 작업이나 서식을 지정할 수 있습니다.
-3. **라이선스를 구매하지 않고도 Aspose.Cells를 사용할 수 있나요?**
-   - 네, 하지만 제한이 있습니다. 확장 기능을 사용하려면 임시 라이선스를 구매하는 것을 고려해 보세요.
-4. **대용량 Excel 파일로 작업할 때 성능을 최적화하려면 어떻게 해야 하나요?**
-   - 필요한 워크시트만 로드하고 범위 기반 작업을 최소화합니다.
-5. **Aspose.Cells에 대한 더 자세한 문서는 어디에서 찾을 수 있나요?**
-   - 방문하세요 [Aspose.Cells Java 문서](https://reference.aspose.com/cells/java/) 포괄적인 가이드를 보려면 클릭하세요.
+
+**Eclipse에 Java용 Aspose.Cells를 어떻게 설치하나요?**  
+Maven 종속성을 추가하세요 `pom.xml`, 나머지는 Eclipse가 처리합니다.
+
+**무엇을합니까 `selectRange` 방법은?**  
+지정된 셀 범위를 선택하여 작업이나 서식을 지정할 수 있습니다.
+
+**라이선스를 구매하지 않고도 Aspose.Cells를 사용할 수 있나요?**  
+네, 하지만 제한이 있습니다. 확장 기능을 사용하려면 임시 라이선스를 구매하는 것을 고려해 보세요.
+
+**대용량 Excel 파일로 작업할 때 성능을 최적화하려면 어떻게 해야 하나요?**  
+필요한 워크시트만 로드하고 범위 기반 작업을 최소화합니다.
+
+**Aspose.Cells에 대한 더 자세한 문서는 어디에서 찾을 수 있나요?**  
+방문하세요 [Aspose.Cells Java 문서](https://reference.aspose.com/cells/java/) 포괄적인 가이드를 보려면 클릭하세요.
+
 ## 자원
 - **선적 서류 비치:** [Aspose.Cells Java 참조](https://reference.aspose.com/cells/java/)
 - **다운로드:** [최신 릴리스](https://releases.aspose.com/cells/java/)

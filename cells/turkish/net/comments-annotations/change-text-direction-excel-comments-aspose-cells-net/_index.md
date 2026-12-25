@@ -142,16 +142,20 @@ Excel özelleştirme becerilerinizi daha da ileri götürmeye hazır mısınız?
 
 ## SSS Bölümü
 
-1. **Yorumlarda metin yönünü değiştirmenin birincil kullanım durumu nedir?**
-   - Çok dilli belgeler ve RTL dil desteği için idealdir.
-2. **Metin yönünü değiştirmeden metin hizalamasını değiştirebilir miyim?**
-   - Evet, hem dikey hem de yatay hizalamalar bağımsız olarak yapılandırılabilir.
-3. **Aspose.Cells'i kullanmak ücretsiz mi?**
-   - Deneme sürümü mevcuttur; tüm özellikleri kullanabilmek için lisans satın alınması veya geçici lisans başvurusu yapılması gerekmektedir.
-4. **Değişikliklerim doğru şekilde kaydedilmiyorsa ne yapmalıyım?**
-   - Dosyayı kaydettiğiniz dizinde yazma izinlerini kontrol edin.
-5. **Aspose.Cells'i diğer sistemlerle etkili bir şekilde nasıl entegre edebilirim?**
-   - Veritabanlarına, CRM araçlarına veya raporlama platformlarına sorunsuz bir şekilde bağlanmak için API'sini kullanın.
+**Yorumlarda metin yönünü değiştirmenin birincil kullanım durumu nedir?**  
+Çok dilli belgeler ve RTL dil desteği için idealdir.
+
+**Metin yönünü değiştirmeden metin hizalamasını değiştirebilir miyim?**  
+Evet, hem dikey hem de yatay hizalamalar bağımsız olarak yapılandırılabilir.
+
+**Aspose.Cells'i kullanmak ücretsiz mi?**  
+Deneme sürümü mevcuttur; tüm özellikleri kullanabilmek için lisans satın alınması veya geçici lisans başvurusu yapılması gerekmektedir.
+
+**Değişikliklerim doğru şekilde kaydedilmiyorsa ne yapmalıyım?**  
+Dosyayı kaydettiğiniz dizinde yazma izinlerini kontrol edin.
+
+**Aspose.Cells'i diğer sistemlerle etkili bir şekilde nasıl entegre edebilirim?**  
+Veritabanlarına, CRM araçlarına veya raporlama platformlarına sorunsuz bir şekilde bağlanmak için API'sini kullanın.
 
 ## Kaynaklar
 

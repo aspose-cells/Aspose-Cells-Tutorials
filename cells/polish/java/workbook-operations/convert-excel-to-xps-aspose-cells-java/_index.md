@@ -139,20 +139,20 @@ Teraz nauczyłeś się, jak konwertować pliki Excel do formatu XPS za pomocą A
 
 ## Sekcja FAQ
 
-1. **Jakie są korzyści z konwersji na XPS?**
-   - XPS to format o stałym układzie, idealny do zachowania wierności dokumentów na różnych platformach.
-   
-2. **Czy mogę przekonwertować wiele arkuszy jednocześnie?**
-   - Tak, zapisanie całego skoroszytu w formacie XPS obsługuje wszystkie arkusze łącznie.
+**Jakie są korzyści z konwersji na XPS?**  
+XPS to format o stałym układzie, idealny do zachowania wierności dokumentów na różnych platformach.
 
-3. **Jak wydajnie obsługiwać duże pliki?**
-   - Stosuj techniki zarządzania pamięcią i optymalizuj ustawienia obrazu, aby zrównoważyć jakość i wydajność.
+**Czy mogę przekonwertować wiele arkuszy jednocześnie?**  
+Tak, zapisanie całego skoroszytu w formacie XPS obsługuje wszystkie arkusze łącznie.
 
-4. **Czy Aspose.Cells jest kompatybilny z .NET?**
-   - Choć ten samouczek skupia się na Javie, Aspose.Cells bezproblemowo obsługuje również aplikacje .NET.
+**Jak wydajnie obsługiwać duże pliki?**  
+Stosuj techniki zarządzania pamięcią i optymalizuj ustawienia obrazu, aby zrównoważyć jakość i wydajność.
 
-5. **Co zrobić, jeśli plik wyjściowy XPS jest za duży?**
-   - Dostosuj rozdzielczość i kompresję w `ImageOrPrintOptions` aby zmniejszyć rozmiar pliku bez utraty jakości.
+**Czy Aspose.Cells jest kompatybilny z .NET?**  
+Choć ten samouczek skupia się na Javie, Aspose.Cells bezproblemowo obsługuje również aplikacje .NET.
+
+**Co zrobić, jeśli plik wyjściowy XPS jest za duży?**  
+Dostosuj rozdzielczość i kompresję w `ImageOrPrintOptions` aby zmniejszyć rozmiar pliku bez utraty jakości.
 
 ## Zasoby
 

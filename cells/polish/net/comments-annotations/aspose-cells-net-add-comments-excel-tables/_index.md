@@ -110,16 +110,21 @@ Gratulacje! Udało Ci się dodać komentarze do tabel lub obiektów listy przy u
 Eksperymentuj z tymi koncepcjami, aby sprawdzić, jak pasują do Twoich projektów.
 
 ## Sekcja FAQ
-1. **Jak zainstalować Aspose.Cells?** 
-   Zainstaluj za pomocą NuGet używając `dotnet add package Aspose.Cells` lub poprzez Konsolę Menedżera Pakietów.
-2. **Czy mogę używać tej biblioteki w aplikacji .NET Core?**
-   Tak, Aspose.Cells obsługuje zarówno aplikacje .NET Framework, jak i .NET Core.
-3. **Co zrobić, jeśli mój plik Excel zawiera wiele obiektów listy?**
-   Dostęp do nich można uzyskać za pomocą indeksów, takich jak `worksheet.ListObjects[index]`.
-4. **Czy korzystanie z Aspose.Cells wiąże się z jakimiś kosztami?**
-   Dostępna jest bezpłatna wersja próbna, jednak w przypadku zastosowań produkcyjnych może być konieczny zakup licencji lub złożenie wniosku o licencję tymczasową.
-5. **Jak mogę dodatkowo dostosować tekst komentarza?**
-   Odkryj dodatkowe właściwości `ListObject.Comment` aby sformatować i wystylizować komentarze według potrzeb.
+
+**Jak zainstalować Aspose.Cells?**  
+Zainstaluj za pomocą NuGet używając `dotnet add package Aspose.Cells` lub poprzez Konsolę Menedżera Pakietów.
+
+**Czy mogę używać tej biblioteki w aplikacji .NET Core?**  
+Tak, Aspose.Cells obsługuje zarówno aplikacje .NET Framework, jak i .NET Core.
+
+**Co zrobić, jeśli mój plik Excel zawiera wiele obiektów listy?**  
+Dostęp do nich można uzyskać za pomocą indeksów, takich jak `worksheet.ListObjects[index]`.
+
+**Czy korzystanie z Aspose.Cells wiąże się z jakimiś kosztami?**  
+Dostępna jest bezpłatna wersja próbna, jednak w przypadku zastosowań produkcyjnych może być konieczny zakup licencji lub złożenie wniosku o licencję tymczasową.
+
+**Jak mogę dodatkowo dostosować tekst komentarza?**  
+Odkryj dodatkowe właściwości `ListObject.Comment` aby sformatować i wystylizować komentarze według potrzeb.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

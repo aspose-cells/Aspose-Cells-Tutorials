@@ -122,16 +122,21 @@ Bu eğitimde, Excel çalışma kitaplarından OData ayrıntılarını çıkarmak
 Daha derine dalmaya hazır mısınız? Bu çözümleri uygulamaya çalışın ve Aspose.Cells'in tüm potansiyelini keşfedin!
 
 ## SSS Bölümü
-1. **Aspose.Cells for .NET nedir?**
-   - Geliştiricilerin Excel dosyalarını programlı bir şekilde yönetmelerine olanak tanıyan, elektronik tabloları okuma, yazma ve değiştirme gibi özellikler sunan bir kütüphane.
-2. **Aspose.Cells'i ücretsiz kullanabilir miyim?**
-   - Geçici lisansla veya sınırlı deneme sürümüyle deneyebilirsiniz.
-3. **Hangi .NET sürümleri destekleniyor?**
-   - Aspose.Cells hem .NET Framework 4.6.1+ hem de .NET Core'u destekler.
-4. **Aspose.Cells'i kullanarak Excel'de büyük veri kümelerini nasıl işlerim?**
-   - Kullandıktan sonra nesneleri atmak gibi etkili bellek yönetimi uygulamalarını kullanın.
-5. **Aspose.Cells kurumsal uygulamalar için uygun mudur?**
-   - Evet, karmaşık veri işleme görevlerini yerine getirmek üzere tasarlanmıştır ve bu da onu kurumsal ortamlar için ideal hale getirir.
+
+**Aspose.Cells for .NET nedir?**  
+Geliştiricilerin Excel dosyalarını programlı bir şekilde yönetmelerine olanak tanıyan, elektronik tabloları okuma, yazma ve değiştirme gibi özellikler sunan bir kütüphane.
+
+**Aspose.Cells'i ücretsiz kullanabilir miyim?**  
+Geçici lisansla veya sınırlı deneme sürümüyle deneyebilirsiniz.
+
+**Hangi .NET sürümleri destekleniyor?**  
+Aspose.Cells hem .NET Framework 4.6.1+ hem de .NET Core'u destekler.
+
+**Aspose.Cells'i kullanarak Excel'de büyük veri kümelerini nasıl işlerim?**  
+Kullandıktan sonra nesneleri atmak gibi etkili bellek yönetimi uygulamalarını kullanın.
+
+**Aspose.Cells kurumsal uygulamalar için uygun mudur?**  
+Evet, karmaşık veri işleme görevlerini yerine getirmek üzere tasarlanmıştır ve bu da onu kurumsal ortamlar için ideal hale getirir.
 
 ## Kaynaklar
 - [Aspose Belgeleri](https://reference.aspose.com/cells/net/)

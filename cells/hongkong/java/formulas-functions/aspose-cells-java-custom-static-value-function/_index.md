@@ -170,5 +170,6 @@ public class Main {
 **號召性用語：** 嘗試在您的下一個專案中實施此解決方案，看看它如何簡化您的 Excel 處理任務！
 
 ## 常見問題部分
-1. **什麼是 Aspose.Cells for Java？**
-   - 允許開發人員以程式設計方式建立、修改和轉換 Excel 檔案的程式庫。
+
+**什麼是 Aspose.Cells for Java？**  
+允許開發人員以程式設計方式建立、修改和轉換 Excel 檔案的程式庫。

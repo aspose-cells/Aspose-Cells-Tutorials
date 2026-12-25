@@ -198,20 +198,20 @@ Pronti a implementare queste soluzioni? Immergetevi nella documentazione fornita
 
 ## Sezione FAQ
 
-1. **Come posso gestire file Excel di grandi dimensioni con Aspose.Cells?**  
-   Utilizzare API di streaming o elaborare i dati in blocchi per gestire la memoria in modo efficiente.
+**Come posso gestire file Excel di grandi dimensioni con Aspose.Cells?**  
+Utilizzare API di streaming o elaborare i dati in blocchi per gestire la memoria in modo efficiente.
 
-2. **Posso esportare più fogli di lavoro contemporaneamente?**  
-   Sì, scorrere attraverso il `WorksheetCollection` e applicare le impostazioni individualmente.
+**Posso esportare più fogli di lavoro contemporaneamente?**  
+Sì, scorrere attraverso il `WorksheetCollection` e applicare le impostazioni individualmente.
 
-3. **Cosa devo fare se l'area di stampa non viene esportata correttamente?**  
-   Prima di salvare, ricontrolla la sintassi dell'intervallo e assicurati che sia impostata correttamente.
+**Cosa devo fare se l'area di stampa non viene esportata correttamente?**  
+Prima di salvare, ricontrolla la sintassi dell'intervallo e assicurati che sia impostata correttamente.
 
-4. **Aspose.Cells è compatibile con tutti i formati Excel?**  
-   Sì, supporta vari formati come XLS, XLSX, CSV e altri.
+**Aspose.Cells è compatibile con tutti i formati Excel?**  
+Sì, supporta vari formati come XLS, XLSX, CSV e altri.
 
-5. **Dove posso trovare altri esempi per Aspose.Cells Java?**  
-   Visita il [documentazione ufficiale](https://reference.aspose.com/cells/java/) o esplorare gli esempi di codice su di loro [Repository GitHub](https://github.com/aspose-cells/Aspose.Cells-for-Java).
+**Dove posso trovare altri esempi per Aspose.Cells Java?**  
+Visita il [documentazione ufficiale](https://reference.aspose.com/cells/java/) o esplorare gli esempi di codice su di loro [Repository GitHub](https://github.com/aspose-cells/Aspose.Cells-for-Java).
 
 ## Risorse
 

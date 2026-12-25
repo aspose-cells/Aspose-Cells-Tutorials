@@ -209,16 +209,20 @@ Entdecken Sie weitere Funktionen von Aspose.Cells, indem Sie es in andere System
 
 ## FAQ-Bereich
 
-1. **Wie kann ich Wasserzeichen am besten auf mehrere Arbeitsblätter anwenden?**
-   - Durchlaufen Sie jedes Arbeitsblatt in einer Schleife und wenden Sie das Wasserzeichen auf die gleiche Weise an, wie gezeigt.
-2. **Kann ich den Schriftstil oder die Schriftgröße im WordArt ändern?**
-   - Ja, passen Sie die Parameter in `addTextEffect` für benutzerdefinierte Schriftarten und -größen.
-3. **Wie gehe ich mit Ausnahmen beim Speichern von Dateien um?**
-   - Verwenden Sie Try-Catch-Blöcke, um potenzielle Datei-E/A-Fehler während Speichervorgängen zu verwalten.
-4. **Ist die Verwendung von Wasserzeichen ohne Auswertungseinschränkung möglich?**
-   - Ja, wenden Sie eine gültige Lizenz an, wie im Abschnitt „Setup“ beschrieben.
-5. **Wo finde ich weitere Beispiele für Aspose.Cells-Funktionen?**
-   - Besuchen [Asposes Dokumentation](https://reference.aspose.com/cells/java/) für umfassende Anleitungen und API-Referenzen.
+**Wie kann ich Wasserzeichen am besten auf mehrere Arbeitsblätter anwenden?**  
+Durchlaufen Sie jedes Arbeitsblatt in einer Schleife und wenden Sie das Wasserzeichen auf die gleiche Weise an, wie gezeigt.
+
+**Kann ich den Schriftstil oder die Schriftgröße im WordArt ändern?**  
+Ja, passen Sie die Parameter in `addTextEffect` für benutzerdefinierte Schriftarten und -größen.
+
+**Wie gehe ich mit Ausnahmen beim Speichern von Dateien um?**  
+Verwenden Sie Try-Catch-Blöcke, um potenzielle Datei-E/A-Fehler während Speichervorgängen zu verwalten.
+
+**Ist die Verwendung von Wasserzeichen ohne Auswertungseinschränkung möglich?**  
+Ja, wenden Sie eine gültige Lizenz an, wie im Abschnitt „Setup“ beschrieben.
+
+**Wo finde ich weitere Beispiele für Aspose.Cells-Funktionen?**  
+Besuchen [Asposes Dokumentation](https://reference.aspose.com/cells/java/) für umfassende Anleitungen und API-Referenzen.
 
 ## Ressourcen
 

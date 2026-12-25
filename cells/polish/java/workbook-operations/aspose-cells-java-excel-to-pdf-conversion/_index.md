@@ -158,20 +158,20 @@ Eksperymentuj z dodatkowymi funkcjami Aspose.Cells, takimi jak konwersja wykres�
 
 ## Sekcja FAQ
 
-1. **Jak zaktualizować Aspose.Cells dla Java?**
-   - Zaktualizuj, zmieniając numer wersji w konfiguracji narzędzia do kompilacji i ponownie importując zależności.
+**Jak zaktualizować Aspose.Cells dla Java?**  
+Zaktualizuj, zmieniając numer wersji w konfiguracji narzędzia do kompilacji i ponownie importując zależności.
 
-2. **Czy mogę przekonwertować wiele arkuszy Excela do jednego pliku PDF?**
-   - Tak, skonfiguruj opcje zapisywania pliku PDF, aby połączyć wszystkie arkusze w jeden dokument.
+**Czy mogę przekonwertować wiele arkuszy Excela do jednego pliku PDF?**  
+Tak, skonfiguruj opcje zapisywania pliku PDF, aby połączyć wszystkie arkusze w jeden dokument.
 
-3. **Jaki jest najlepszy sposób obsługi dużych plików Excela?**
-   - Wykorzystaj funkcje optymalizacji pamięci programu Aspose.Cells i rozważ przetwarzanie w mniejszych blokach.
+**Jaki jest najlepszy sposób obsługi dużych plików Excela?**  
+Wykorzystaj funkcje optymalizacji pamięci programu Aspose.Cells i rozważ przetwarzanie w mniejszych blokach.
 
-4. **Czy istnieje limit rozmiaru pliku podlegającego konwersji?**
-   - Nie ma żadnych ograniczeń, ale wydajność może się pogorszyć w przypadku bardzo dużych plików; należy odpowiednio zoptymalizować podejście.
+**Czy istnieje limit rozmiaru pliku podlegającego konwersji?**  
+Nie ma żadnych ograniczeń, ale wydajność może się pogorszyć w przypadku bardzo dużych plików; należy odpowiednio zoptymalizować podejście.
 
-5. **Gdzie mogę uzyskać pomoc, jeśli napotkam problemy?**
-   - Odwiedzać [Forum Aspose'a](https://forum.aspose.com/c/cells/9) lub sprawdź [dokumentacja](https://reference.aspose.com/cells/java/) aby uzyskać wskazówki dotyczące rozwiązywania problemów.
+**Gdzie mogę uzyskać pomoc, jeśli napotkam problemy?**  
+Odwiedzać [Forum Aspose'a](https://forum.aspose.com/c/cells/9) lub sprawdź [dokumentacja](https://reference.aspose.com/cells/java/) aby uzyskać wskazówki dotyczące rozwiązywania problemów.
 
 ## Zasoby
 

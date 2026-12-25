@@ -128,20 +128,20 @@ Yeni edindiğiniz bilgileri uygulamaya koymaya hazır mısınız? Bu adımları 
 
 ## SSS Bölümü
 
-1. **Birden fazla tabloyu aynı anda dönüştürebilir miyim?**
-   - Evet, yinelemeyi deneyin `ListObjects` toplama ve uygulama `ConvertToRange()` Her masada.
-   
-2. **Bir tabloyu aralığa dönüştürmek mevcut formülleri etkiler mi?**
-   - Formüller, yeni aralık yapısına göre yeniden hesaplandıkça aynı kalır.
+**Birden fazla tabloyu aynı anda dönüştürebilir miyim?**  
+Evet, yinelemeyi deneyin `ListObjects` toplama ve uygulama `ConvertToRange()` Her masada.
 
-3. **Aspose.Cells ile büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**
-   - Bellek kullanımını etkili bir şekilde yönetmek için akış ve toplu işlem tekniklerini kullanın.
+**Bir tabloyu aralığa dönüştürmek mevcut formülleri etkiler mi?**  
+Formüller, yeni aralık yapısına göre yeniden hesaplandıkça aynı kalır.
 
-4. **Aspose.Cells kullanarak bir aralığı tekrar tabloya döndürmek mümkün müdür?**
-   - Doğrudan desteklenmese de, mevcut yöntemleri kullanarak tablo yapısını programlı olarak yeniden oluşturabilirsiniz.
+**Aspose.Cells ile büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**  
+Bellek kullanımını etkili bir şekilde yönetmek için akış ve toplu işlem tekniklerini kullanın.
 
-5. **Tabloları aralıklara dönüştürürken karşılaşılan yaygın sorunlar nelerdir?**
-   - Beklenmeyen sonuçlardan kaçınmak için, dönüştürmeden önce tablodaki tüm verilerin tutarlı bir şekilde biçimlendirildiğinden emin olun.
+**Aspose.Cells kullanarak bir aralığı tekrar tabloya döndürmek mümkün müdür?**  
+Doğrudan desteklenmese de, mevcut yöntemleri kullanarak tablo yapısını programlı olarak yeniden oluşturabilirsiniz.
+
+**Tabloları aralıklara dönüştürürken karşılaşılan yaygın sorunlar nelerdir?**  
+Beklenmeyen sonuçlardan kaçınmak için, dönüştürmeden önce tablodaki tüm verilerin tutarlı bir şekilde biçimlendirildiğinden emin olun.
 
 ## Kaynaklar
 

@@ -150,20 +150,20 @@ Para uma exploração mais aprofundada, considere se aprofundar em outros recurs
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.Cells para .NET?**
-   - É uma biblioteca poderosa usada para manipulação de planilhas, incluindo gráficos.
+**O que é Aspose.Cells para .NET?**  
+É uma biblioteca poderosa usada para manipulação de planilhas, incluindo gráficos.
 
-2. **Posso alterar rótulos de marcação em vários gráficos ao mesmo tempo?**
-   - Sim, percorra a coleção de gráficos na sua planilha para aplicar as alterações em todos os gráficos.
+**Posso alterar rótulos de marcação em vários gráficos ao mesmo tempo?**  
+Sim, percorra a coleção de gráficos na sua planilha para aplicar as alterações em todos os gráficos.
 
-3. **Preciso de uma licença para uso comercial do Aspose.Cells?**
-   - Uma compra ou licença temporária é necessária para aplicações comerciais além das limitações de teste.
+**Preciso de uma licença para uso comercial do Aspose.Cells?**  
+Uma compra ou licença temporária é necessária para aplicações comerciais além das limitações de teste.
 
-4. **Como posso solucionar problemas com manipulação de gráficos?**
-   - Certifique-se de ter os índices e caminhos do gráfico corretos definidos e consulte a documentação para obter os parâmetros do método.
+**Como posso solucionar problemas com manipulação de gráficos?**  
+Certifique-se de ter os índices e caminhos do gráfico corretos definidos e consulte a documentação para obter os parâmetros do método.
 
-5. **O Aspose.Cells pode manipular grandes conjuntos de dados com eficiência?**
-   - Sim, ele é otimizado para desempenho, mas considere processar dados em partes gerenciáveis para obter melhores resultados.
+**O Aspose.Cells pode manipular grandes conjuntos de dados com eficiência?**  
+Sim, ele é otimizado para desempenho, mas considere processar dados em partes gerenciáveis para obter melhores resultados.
 
 ## Recursos
 - **Documentação:** [Documentação do Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

@@ -131,20 +131,21 @@ Den här handledningen utforskade optimering av minnesanvändning i .NET-arbetsb
 **Uppmaning till handling:** Försök att implementera dessa lösningar för att uppleva förbättrad effektivitet på egen hand!
 
 ## FAQ-sektion
-1. **Vad är Aspose.Cells?**
-   - Ett .NET-bibliotek för att arbeta med Excel-filer, med kraftfulla funktioner för minnesoptimering.
 
-2. **Hur får jag tag i en Aspose.Cells-licens?**
-   - Skaffa en gratis provperiod eller tillfällig licens från [Aspose-köp](https://purchase.aspose.com/temporary-license/).
+**Vad är Aspose.Cells?**  
+Ett .NET-bibliotek för att arbeta med Excel-filer, med kraftfulla funktioner för minnesoptimering.
 
-3. **Kan jag använda Aspose.Cells i kommersiella projekt?**
-   - Ja, men du måste köpa en licens för kommersiellt bruk.
+**Hur får jag tag i en Aspose.Cells-licens?**  
+Skaffa en gratis provperiod eller tillfällig licens från [Aspose-köp](https://purchase.aspose.com/temporary-license/).
 
-4. **Vilka är vanliga problem när man ställer in minnesinställningar?**
-   - Säkerställ korrekt bibliotekskonfiguration och verifiera katalogsökvägar.
+**Kan jag använda Aspose.Cells i kommersiella projekt?**  
+Ja, men du måste köpa en licens för kommersiellt bruk.
 
-5. **Var kan jag hitta fler resurser om hur man använder Aspose.Cells?**
-   - Besök [Aspose-dokumentation](https://reference.aspose.com/cells/net/) för omfattande guider och exempel.
+**Vilka är vanliga problem när man ställer in minnesinställningar?**  
+Säkerställ korrekt bibliotekskonfiguration och verifiera katalogsökvägar.
+
+**Var kan jag hitta fler resurser om hur man använder Aspose.Cells?**  
+Besök [Aspose-dokumentation](https://reference.aspose.com/cells/net/) för omfattande guider och exempel.
 
 ## Resurser
 - **Dokumentation:** Omfattande guider och API-referenser på [Aspose-dokumentation](https://reference.aspose.com/cells/net/).

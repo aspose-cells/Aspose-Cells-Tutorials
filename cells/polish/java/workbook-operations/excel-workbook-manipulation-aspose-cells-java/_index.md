@@ -145,16 +145,20 @@ Poznaj dodatkowe funkcje pakietu Aspose.Cells, takie jak manipulowanie wykresami
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Cells?**
-   - Biblioteka Java umożliwiająca pracę z plikami Excela bez konieczności instalowania pakietu Microsoft Office.
-2. **Jak obsługiwać wyjątki podczas korzystania z Aspose.Cells?**
-   - Użyj bloków try-catch do sprawnego zarządzania błędami podczas operacji na skoroszycie.
-3. **Czy mogę używać Aspose.Cells ze starszymi wersjami plików Excel?**
-   - Tak, obsługuje różne formaty, w tym starsze, takie jak `.xls`.
-4. **Czy liczba arkuszy kalkulacyjnych, którymi mogę manipulować, jest ograniczona?**
-   - Biblioteka sprawnie obsługuje duże skoroszyty, ale należy pamiętać o zasobach systemowych.
-5. **Jak zoptymalizować wydajność podczas przetwarzania dużych plików?**
-   - Skup się na określonych zakresach danych i wykorzystaj najlepsze praktyki zarządzania pamięcią.
+**Czym jest Aspose.Cells?**  
+Biblioteka Java umożliwiająca pracę z plikami Excela bez konieczności instalowania pakietu Microsoft Office.
+
+**Jak obsługiwać wyjątki podczas korzystania z Aspose.Cells?**  
+Użyj bloków try-catch do sprawnego zarządzania błędami podczas operacji na skoroszycie.
+
+**Czy mogę używać Aspose.Cells ze starszymi wersjami plików Excel?**  
+Tak, obsługuje różne formaty, w tym starsze, takie jak `.xls`.
+
+**Czy liczba arkuszy kalkulacyjnych, którymi mogę manipulować, jest ograniczona?**  
+Biblioteka sprawnie obsługuje duże skoroszyty, ale należy pamiętać o zasobach systemowych.
+
+**Jak zoptymalizować wydajność podczas przetwarzania dużych plików?**  
+Skup się na określonych zakresach danych i wykorzystaj najlepsze praktyki zarządzania pamięcią.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/java/)

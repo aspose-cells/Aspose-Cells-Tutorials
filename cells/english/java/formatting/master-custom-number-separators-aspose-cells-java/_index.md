@@ -104,16 +104,22 @@ When working with large datasets in Aspose.Cells, consider the following:
 In this tutorial, we explored how to implement custom number separators using Aspose.Cells for Java. This capability is crucial for ensuring data clarity and precision across diverse international formats. With these skills, you can enhance the readability of your Excel files tailored to various regional preferences.
 As a next step, consider exploring other formatting features provided by Aspose.Cells or integrating it into larger projects that require advanced spreadsheet manipulation capabilities.
 ## FAQ Section
-1. **How do I install Aspose.Cells for Java?**
-   - Add the dependency via Maven or Gradle as shown in the setup section.
-2. **Can I change separators after creating a workbook?**
-   - Yes, you can set custom separators at any point before saving your workbook.
-3. **What other formats can I save my workbook to?**
-   - Aspose.Cells supports various formats including XLSX, CSV, and PDF.
-4. **Are there limitations with the free trial of Aspose.Cells?**
-   - The free trial may have some usage restrictions; consider obtaining a temporary license for full access during evaluation.
-5. **How do I troubleshoot formatting issues in Excel files?**
-   - Ensure your custom format strings are correct and check if they align with regional settings expected by the end users.
+
+**How do I install Aspose.Cells for Java?**  
+Add the dependency via Maven or Gradle as shown in the setup section.
+
+**Can I change separators after creating a workbook?**  
+Yes, you can set custom separators at any point before saving your workbook.
+
+**What other formats can I save my workbook to?**  
+Aspose.Cells supports various formats including XLSX, CSV, and PDF.
+
+**Are there limitations with the free trial of Aspose.Cells?**  
+The free trial may have some usage restrictions; consider obtaining a temporary license for full access during evaluation.
+
+**How do I troubleshoot formatting issues in Excel files?**  
+Ensure your custom format strings are correct and check if they align with regional settings expected by the end users.
+
 ## Resources
 For further information, you can explore these resources:
 - [Aspose.Cells Documentation](https://reference.aspose.com/cells/java/)

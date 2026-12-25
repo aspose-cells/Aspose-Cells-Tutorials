@@ -151,16 +151,20 @@ Consider exploring other features of Aspose.Cells, such as data validation or ch
 
 ## FAQ Section
 
-1. **How do I configure regex options for case sensitivity?**
-   - Use `replace.setCaseSensitive(true);` to enable case-sensitive replacements.
-2. **Can I replace text across multiple sheets in a workbook?**
-   - Yes, the provided code snippet replaces text throughout all accessible cells in the entire workbook.
-3. **What if my regex pattern doesn't work as expected?**
-   - Double-check your pattern syntax and ensure it’s correctly escaped for Java's regex engine.
-4. **Where can I find additional resources on Aspose.Cells?**
-   - Visit [Aspose Documentation](https://reference.aspose.com/cells/java/) for comprehensive guides and examples.
-5. **Is there a way to test my implementation without purchasing a license?**
-   - Yes, start with the free trial available at [Get Free Trial](https://releases.aspose.com/cells/java/).
+**How do I configure regex options for case sensitivity?**  
+Use `replace.setCaseSensitive(true);` to enable case-sensitive replacements.
+
+**Can I replace text across multiple sheets in a workbook?**  
+Yes, the provided code snippet replaces text throughout all accessible cells in the entire workbook.
+
+**What if my regex pattern doesn't work as expected?**  
+Double-check your pattern syntax and ensure it’s correctly escaped for Java's regex engine.
+
+**Where can I find additional resources on Aspose.Cells?**  
+Visit [Aspose Documentation](https://reference.aspose.com/cells/java/) for comprehensive guides and examples.
+
+**Is there a way to test my implementation without purchasing a license?**  
+Yes, start with the free trial available at [Get Free Trial](https://releases.aspose.com/cells/java/).
 
 ## Resources
 - Documentation: [Aspose.Cells Java Documentation](https://reference.aspose.com/cells/java/)

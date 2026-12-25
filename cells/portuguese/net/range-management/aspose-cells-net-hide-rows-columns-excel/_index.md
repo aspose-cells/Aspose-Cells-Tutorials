@@ -147,16 +147,20 @@ Pronto para dar o próximo passo? Implemente essas soluções em seus projetos h
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.Cells para .NET?**
-   - Uma biblioteca que permite aos desenvolvedores criar, manipular e renderizar planilhas do Excel programaticamente.
-2. **Posso usar o Aspose.Cells com outras linguagens de programação?**
-   - Sim, ele suporta Java, C++, Python e muito mais.
-3. **Como obtenho uma licença para o Aspose.Cells?**
-   - Visite o [Página de compra Aspose](https://purchase.aspose.com/buy) para comprar uma licença completa ou solicitar uma temporária.
-4. **Quais são os problemas comuns ao ocultar linhas/colunas?**
-   - Garanta o uso correto do índice e as configurações do caminho do arquivo para evitar erros de tempo de execução.
-5. **O Aspose.Cells pode manipular arquivos grandes do Excel com eficiência?**
-   - Sim, ele é otimizado para desempenho com recursos como streaming de leitura/gravação.
+**O que é Aspose.Cells para .NET?**  
+Uma biblioteca que permite aos desenvolvedores criar, manipular e renderizar planilhas do Excel programaticamente.
+
+**Posso usar o Aspose.Cells com outras linguagens de programação?**  
+Sim, ele suporta Java, C++, Python e muito mais.
+
+**Como obtenho uma licença para o Aspose.Cells?**  
+Visite o [Página de compra Aspose](https://purchase.aspose.com/buy) para comprar uma licença completa ou solicitar uma temporária.
+
+**Quais são os problemas comuns ao ocultar linhas/colunas?**  
+Garanta o uso correto do índice e as configurações do caminho do arquivo para evitar erros de tempo de execução.
+
+**O Aspose.Cells pode manipular arquivos grandes do Excel com eficiência?**  
+Sim, ele é otimizado para desempenho com recursos como streaming de leitura/gravação.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/cells/net/)

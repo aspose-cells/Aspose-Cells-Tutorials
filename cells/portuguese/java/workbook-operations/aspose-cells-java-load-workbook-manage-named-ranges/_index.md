@@ -132,20 +132,20 @@ Pronto para dar o próximo passo? Acesse [Documentação do Aspose](https://refe
 
 ## Seção de perguntas frequentes
 
-1. **que é um intervalo nomeado no Excel?**
-   - Um intervalo nomeado permite que você se refira a células ou grupos de células pelo nome em vez de referências de célula, simplificando operações de dados complexas.
+**que é um intervalo nomeado no Excel?**  
+Um intervalo nomeado permite que você se refira a células ou grupos de células pelo nome em vez de referências de célula, simplificando operações de dados complexas.
 
-2. **Como posso lidar com pastas de trabalho grandes de forma eficiente com o Aspose.Cells?**
-   - Use práticas de gerenciamento de memória e processamento em lote quando aplicável para melhorar o desempenho.
+**Como posso lidar com pastas de trabalho grandes de forma eficiente com o Aspose.Cells?**  
+Use práticas de gerenciamento de memória e processamento em lote quando aplicável para melhorar o desempenho.
 
-3. **Posso usar o Aspose.Cells em um aplicativo web?**
-   - Sim, o Aspose.Cells pode ser integrado a aplicativos de desktop e de servidor, incluindo aplicativos da web.
+**Posso usar o Aspose.Cells em um aplicativo web?**  
+Sim, o Aspose.Cells pode ser integrado a aplicativos de desktop e de servidor, incluindo aplicativos da web.
 
-4. **Há suporte para diferentes formatos de arquivo do Excel?**
-   - Com certeza! O Aspose.Cells suporta vários formatos, como XLS, XLSX, CSV e muito mais.
+**Há suporte para diferentes formatos de arquivo do Excel?**  
+Com certeza! O Aspose.Cells suporta vários formatos, como XLS, XLSX, CSV e muito mais.
 
-5. **Como lidar com exceções ao carregar arquivos?**
-   - Implemente blocos try-catch para gerenciar possíveis exceções de E/S ou relacionadas ao formato durante operações de pasta de trabalho.
+**Como lidar com exceções ao carregar arquivos?**  
+Implemente blocos try-catch para gerenciar possíveis exceções de E/S ou relacionadas ao formato durante operações de pasta de trabalho.
 
 ## Recursos
 - [Documentação do Aspose.Cells](https://reference.aspose.com/cells/java/)

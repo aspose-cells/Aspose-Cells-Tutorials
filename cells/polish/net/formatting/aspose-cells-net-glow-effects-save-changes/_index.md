@@ -148,16 +148,21 @@ Jeśli chcesz dowiedzieć się więcej, rozważ dokładniejsze zapoznanie się z
 - Skontaktuj się ze społecznością poprzez fora, aby uzyskać wsparcie i nowe pomysły.
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.Cells?**
-   - Potężna biblioteka .NET do programowej pracy z plikami Excel, udostępniająca funkcje wykraczające poza te dostępne w samym Excelu.
-2. **Jak mogę zastosować różne efekty wizualne do kształtów?**
-   - Oprócz blasku, poznaj właściwości takie jak cień i odbicie pod `Shape` klasa.
-3. **Czy Aspose.Cells może wydajnie obsługiwać duże pliki Excela?**
-   - Tak, przy zastosowaniu odpowiednich praktyk zarządzania pamięcią, system ten skutecznie radzi sobie z dużymi plikami.
-4. **Co zrobić, jeśli podczas zapisywania skoroszytu wystąpią błędy?**
-   - Sprawdź, czy ścieżki do plików są poprawne i czy masz uprawnienia do zapisu w określonym katalogu.
-5. **Czy istnieje sposób na warunkowe zastosowanie efektów?**
-   - Można użyć logiki języka C# do zastosowania warunków przed modyfikacją właściwości kształtu, co zwiększa możliwości personalizacji.
+
+**Czym jest Aspose.Cells?**  
+Potężna biblioteka .NET do programowej pracy z plikami Excel, udostępniająca funkcje wykraczające poza te dostępne w samym Excelu.
+
+**Jak mogę zastosować różne efekty wizualne do kształtów?**  
+Oprócz blasku, poznaj właściwości takie jak cień i odbicie pod `Shape` klasa.
+
+**Czy Aspose.Cells może wydajnie obsługiwać duże pliki Excela?**  
+Tak, przy zastosowaniu odpowiednich praktyk zarządzania pamięcią, system ten skutecznie radzi sobie z dużymi plikami.
+
+**Co zrobić, jeśli podczas zapisywania skoroszytu wystąpią błędy?**  
+Sprawdź, czy ścieżki do plików są poprawne i czy masz uprawnienia do zapisu w określonym katalogu.
+
+**Czy istnieje sposób na warunkowe zastosowanie efektów?**  
+Można użyć logiki języka C# do zastosowania warunków przed modyfikacją właściwości kształtu, co zwiększa możliwości personalizacji.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/cells/net/)

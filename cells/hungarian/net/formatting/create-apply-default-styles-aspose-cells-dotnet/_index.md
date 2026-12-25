@@ -150,20 +150,20 @@ A következő lépések közé tartozik az Aspose.Cells fejlettebb funkcióinak,
 
 ## GYIK szekció
 
-1. **Hogyan alkalmazhatok stílusokat csak bizonyos cellákra?**
-   - Használhatod `StyleFlag` annak megadására, hogy mely stílusattribútumokat kell alkalmazni egy cella stílusának beállításakor.
+**Hogyan alkalmazhatok stílusokat csak bizonyos cellákra?**  
+Használhatod `StyleFlag` annak megadására, hogy mely stílusattribútumokat kell alkalmazni egy cella stílusának beállításakor.
 
-2. **Meg tudom változtatni az alapértelmezett betűtípust az Aspose.Cells segítségével?**
-   - Igen, testreszabhatja a betűtípusokat a `Font` tulajdonság egy Style objektumon belül.
+**Meg tudom változtatni az alapértelmezett betűtípust az Aspose.Cells segítségével?**  
+Igen, testreszabhatja a betűtípusokat a `Font` tulajdonság egy Style objektumon belül.
 
-3. **Mi van, ha a stílusaim nem érvényesek a mentés után?**
-   - Győződjön meg arról, hogy a munkafüzet mentésre kerül az összes módosítás és stílus alkalmazása után.
+**Mi van, ha a stílusaim nem érvényesek a mentés után?**  
+Győződjön meg arról, hogy a munkafüzet mentésre kerül az összes módosítás és stílus alkalmazása után.
 
-4. **Hogyan kezeli az Aspose.Cells a nagy Excel fájlokat?**
-   - Hatékonyan kezeli az erőforrásokat, de a teljesítmény optimalizálása érdekében érdemes lehet nagyon nagy adathalmazok esetén streamelni.
+**Hogyan kezeli az Aspose.Cells a nagy Excel fájlokat?**  
+Hatékonyan kezeli az erőforrásokat, de a teljesítmény optimalizálása érdekében érdemes lehet nagyon nagy adathalmazok esetén streamelni.
 
-5. **Lehetséges feltételes stílusokat létrehozni az Aspose.Cells segítségével?**
-   - Igen, használhatod a `ConditionalFormatting` funkció stílusok alkalmazására adott feltételek alapján.
+**Lehetséges feltételes stílusokat létrehozni az Aspose.Cells segítségével?**  
+Igen, használhatod a `ConditionalFormatting` funkció stílusok alkalmazására adott feltételek alapján.
 
 ## Erőforrás
 

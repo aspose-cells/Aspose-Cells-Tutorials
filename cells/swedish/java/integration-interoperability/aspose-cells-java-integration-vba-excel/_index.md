@@ -158,16 +158,21 @@ Nu har du kunskapen för att lägga till VBA-moduler i Excel-filer med Aspose.Ce
 **Nästa steg**Experimentera med mer komplexa VBA-skript eller utforska ytterligare Aspose.Cells-funktioner som diagrammanipulation eller dataanalysverktyg.
 
 ## FAQ-sektion
-1. **Vilken är den lägsta Java-versionen som krävs för Aspose.Cells?**
-   - Se till att du använder en kompatibel JDK-version (Java 8 eller senare) för att undvika kompatibilitetsproblem.
-2. **Hur kan jag felsöka om min VBA-kod inte körs som förväntat?**
-   - Kontrollera om det finns syntaxfel i ditt VBA-skript och se till att arbetsboken sparas med `.xlsm` förlängning.
-3. **Kan Aspose.Cells hantera stora Excel-filer effektivt?**
-   - Ja, den är utformad för att hantera stora datamängder effektivt, även om prestandan kan variera beroende på systemresurser.
-4. **Finns det en gräns för antalet VBA-moduler jag kan lägga till?**
-   - Aspose.Cells har ingen hård gräns, men tänk på praktiska begränsningar baserade på ditt specifika användningsfall och Excel-version.
-5. **Var kan jag hitta fler exempel eller dokumentation för Aspose.Cells?**
-   - Besök [Aspose-dokumentation](https://reference.aspose.com/cells/java/) för att utforska detaljerade guider och kodexempel.
+
+**Vilken är den lägsta Java-versionen som krävs för Aspose.Cells?**  
+Se till att du använder en kompatibel JDK-version (Java 8 eller senare) för att undvika kompatibilitetsproblem.
+
+**Hur kan jag felsöka om min VBA-kod inte körs som förväntat?**  
+Kontrollera om det finns syntaxfel i ditt VBA-skript och se till att arbetsboken sparas med `.xlsm` förlängning.
+
+**Kan Aspose.Cells hantera stora Excel-filer effektivt?**  
+Ja, den är utformad för att hantera stora datamängder effektivt, även om prestandan kan variera beroende på systemresurser.
+
+**Finns det en gräns för antalet VBA-moduler jag kan lägga till?**  
+Aspose.Cells har ingen hård gräns, men tänk på praktiska begränsningar baserade på ditt specifika användningsfall och Excel-version.
+
+**Var kan jag hitta fler exempel eller dokumentation för Aspose.Cells?**  
+Besök [Aspose-dokumentation](https://reference.aspose.com/cells/java/) för att utforska detaljerade guider och kodexempel.
 
 ## Resurser
 - **Dokumentation**Dyk ner i omfattande guider på [Aspose.Cells Java-referens](https://reference.aspose.com/cells/java/).

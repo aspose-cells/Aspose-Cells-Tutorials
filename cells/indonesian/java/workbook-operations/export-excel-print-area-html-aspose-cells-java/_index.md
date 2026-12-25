@@ -198,20 +198,20 @@ Siap untuk menerapkan solusi ini? Pelajari dokumentasi yang disediakan oleh [Asp
 
 ## GYIK szekció
 
-1. **Hogyan kezelhetek nagy Excel fájlokat az Aspose.Cells segítségével?**  
-   Gunakan API streaming atau proses data dalam potongan-potongan untuk mengelola memori secara efisien.
+**Hogyan kezelhetek nagy Excel fájlokat az Aspose.Cells segítségével?**  
+Gunakan API streaming atau proses data dalam potongan-potongan untuk mengelola memori secara efisien.
 
-2. **Bisakah saya mengekspor beberapa lembar kerja sekaligus?**  
-   Igen, ismételje meg a `WorksheetCollection` dan menerapkan pengaturan secara individual.
+**Bisakah saya mengekspor beberapa lembar kerja sekaligus?**  
+Igen, ismételje meg a `WorksheetCollection` dan menerapkan pengaturan secara individual.
 
-3. **Apa yang harus saya lakukan jika area cetak saya diekspor secara tidak benar?**  
-   Periksa kembali sintaksis rentang Anda dan pastikan sudah diatur dengan benar sebelum menyimpan.
+**Apa yang harus saya lakukan jika area cetak saya diekspor secara tidak benar?**  
+Periksa kembali sintaksis rentang Anda dan pastikan sudah diatur dengan benar sebelum menyimpan.
 
-4. **Apakah Aspose.Cells kompatibel dengan semua format Excel?**  
-   Ya, ini mendukung berbagai format seperti XLS, XLSX, CSV, dan banyak lagi.
+**Apakah Aspose.Cells kompatibel dengan semua format Excel?**  
+Ya, ini mendukung berbagai format seperti XLS, XLSX, CSV, dan banyak lagi.
 
-5. **Di mana saya dapat menemukan contoh tambahan untuk Aspose.Cells Java?**  
-   Látogassa meg a [hivatalos dokumentáció](https://reference.aspose.com/cells/java/) atau jelajahi contoh kode di [repositori GitHub](https://github.com/aspose-cells/Aspose.Cells-for-Java).
+**Di mana saya dapat menemukan contoh tambahan untuk Aspose.Cells Java?**  
+Látogassa meg a [hivatalos dokumentáció](https://reference.aspose.com/cells/java/) atau jelajahi contoh kode di [repositori GitHub](https://github.com/aspose-cells/Aspose.Cells-for-Java).
 
 ## Erőforrás
 

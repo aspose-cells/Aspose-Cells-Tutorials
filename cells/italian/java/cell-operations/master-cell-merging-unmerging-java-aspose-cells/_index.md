@@ -184,23 +184,6 @@ In questo tutorial, hai imparato come **java merge excel cells** per **creare in
 - Prova diverse gamme di celle e osserva come cambia il layout.  
 - Esplora la [documentazione Aspose](https://reference.aspose.com/cells/java/) per funzionalità avanzate come la formattazione condizionale e l'inserimento di formule.
 
-## Sezione FAQ
-
-1. **Posso unire celle non contigue usando Aspose.Cells?**  
-   - No, è possibile unire solo intervalli di celle contigue.
-
-2. **Come gestisco le eccezioni durante l'unione o l'annullamento dell'unione?**  
-   - Usa blocchi try‑catch per gestire gli errori potenziali e garantire l'integrità del file.
-
-3. **È possibile annullare l'operazione di unione senza salvare il file?**  
-   - Le modifiche sono immediate in memoria ma devono essere salvate per persistere nel file Excel.
-
-4. **Cosa fare se riscontro problemi di prestazioni con file di grandi dimensioni?**  
-   - Considera l'uso di stream o l'aggiornamento della versione di Aspose.Cells per una maggiore efficienza.
-
-5. **Dove posso trovare più risorse sulle funzionalità di Aspose.Cells?**  
-   - Visita la [documentazione Aspose](https://reference.aspose.com/cells/java/) e esplora i forum della community per supporto.
-
 ## Domande frequenti
 
 **D: Aspose.Cells supporta l'unione di celle in cartelle di lavoro protette da password?**  
@@ -217,6 +200,21 @@ R: Usa il metodo `isMerged()` su un oggetto `Cell` per verificare se appartiene 
 
 **D: Come impostare l'allineamento del testo all'interno di un'intestazione unita?**  
 R: Dopo l'unione, recupera la cella in alto a sinistra e modifica la sua proprietà `Style` (ad esempio, `setHorizontalAlignment(HorizontalAlignmentType.CENTER)`).
+
+**D: Posso unire celle non contigue usando Aspose.Cells?**  
+R: No, è possibile unire solo intervalli di celle contigue.
+
+**D: Come gestisco le eccezioni durante l'unione o l'annullamento dell'unione?**  
+R: Usa blocchi try‑catch per gestire gli errori potenziali e garantire l'integrità del file.
+
+**D: È possibile annullare l'operazione di unione senza salvare il file?**  
+R: Le modifiche sono immediate in memoria ma devono essere salvate per persistere nel file Excel.
+
+**D: Cosa fare se riscontro problemi di prestazioni con file di grandi dimensioni?**  
+R: Considera l'uso di stream o l'aggiornamento della versione di Aspose.Cells per una maggiore efficienza.
+
+**D: Dove posso trovare più risorse sulle funzionalità di Aspose.Cells?**  
+R: Visita la [documentazione Aspose](https://reference.aspose.com/cells/java/) e esplora i forum della community per supporto.
 
 ## Risorse
 - **Documentazione:** Esplora guide dettagliate su [Aspose Documentation](https://reference.aspose.com/cells/java/).

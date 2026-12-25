@@ -140,20 +140,20 @@ Ready to try it out? Implement this solution in your projects today!
 
 ## FAQ Section
 
-1. **What is the primary use case for sorting by cell color?**
-   - Sorting by cell color is ideal for visually distinguishing data and automating tasks based on specific conditions.
+**What is the primary use case for sorting by cell color?**  
+Sorting by cell color is ideal for visually distinguishing data and automating tasks based on specific conditions.
 
-2. **Can I sort multiple columns by different colors simultaneously?**
-   - Yes, you can add multiple keys to the `DataSorter` object, each with its own criteria.
+**Can I sort multiple columns by different colors simultaneously?**  
+Yes, you can add multiple keys to the `DataSorter` object, each with its own criteria.
 
-3. **What should I do if my sorting operation fails?**
-   - Check for common issues like incorrect cell references or unsupported data types in your dataset.
+**What should I do if my sorting operation fails?**  
+Check for common issues like incorrect cell references or unsupported data types in your dataset.
 
-4. **Is it possible to sort data without using Aspose.Cells?**
-   - While possible, Aspose.Cells provides a more efficient and feature-rich solution tailored for .NET applications.
+**Is it possible to sort data without using Aspose.Cells?**  
+While possible, Aspose.Cells provides a more efficient and feature-rich solution tailored for .NET applications.
 
-5. **How can I obtain support if I encounter an issue?**
-   - Visit the [Aspose Support Forum](https://forum.aspose.com/c/cells/9) for assistance from community experts and developers.
+**How can I obtain support if I encounter an issue?**  
+Visit the [Aspose Support Forum](https://forum.aspose.com/c/cells/9) for assistance from community experts and developers.
 
 ## Resources
 - **Documentation:** Explore detailed guides at [Aspose.Cells Documentation](https://reference.aspose.com/cells/net/).

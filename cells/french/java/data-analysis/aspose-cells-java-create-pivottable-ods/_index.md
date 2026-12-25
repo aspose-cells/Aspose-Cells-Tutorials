@@ -130,16 +130,21 @@ Vous maîtrisez désormais la création et l'enregistrement d'un tableau croisé
 - Explorez les fonctionnalités supplémentaires d'Aspose.Cells telles que la création de graphiques et la mise en forme.
 
 ## Section FAQ
-1. **Comment installer Aspose.Cells pour Java ?**
-   - Utilisez Maven ou Gradle pour ajouter des dépendances comme indiqué dans la section de configuration.
-2. **Puis-je utiliser une version gratuite d'Aspose.Cells ?**
-   - Oui, une version d'essai est disponible avec des fonctionnalités limitées.
-3. **Quels formats de fichiers Aspose.Cells prend-il en charge ?**
-   - Il prend en charge divers formats, notamment XLSX, CSV et ODS, entre autres.
-4. **Est-il possible de créer des graphiques dans Aspose.Cells ?**
-   - Absolument, Aspose.Cells permet des capacités de cartographie étendues.
-5. **Comment puis-je optimiser les performances avec de grands ensembles de données ?**
-   - Optimisez l'utilisation de la mémoire en gérant les cycles de vie des objets et en utilisant des structures de données efficaces.
+
+**Comment installer Aspose.Cells pour Java ?**  
+Utilisez Maven ou Gradle pour ajouter des dépendances comme indiqué dans la section de configuration.
+
+**Puis-je utiliser une version gratuite d'Aspose.Cells ?**  
+Oui, une version d'essai est disponible avec des fonctionnalités limitées.
+
+**Quels formats de fichiers Aspose.Cells prend-il en charge ?**  
+Il prend en charge divers formats, notamment XLSX, CSV et ODS, entre autres.
+
+**Est-il possible de créer des graphiques dans Aspose.Cells ?**  
+Absolument, Aspose.Cells permet des capacités de cartographie étendues.
+
+**Comment puis-je optimiser les performances avec de grands ensembles de données ?**  
+Optimisez l'utilisation de la mémoire en gérant les cycles de vie des objets et en utilisant des structures de données efficaces.
 
 ## Ressources
 - [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/java/)

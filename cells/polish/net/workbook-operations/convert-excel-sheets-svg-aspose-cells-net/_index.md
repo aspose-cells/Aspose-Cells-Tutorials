@@ -151,20 +151,20 @@ Opanowałeś już konwersję arkuszy Excela do formatu SVG przy użyciu Aspose.C
 
 ## Sekcja FAQ
 
-1. **Czy mogę przekonwertować wiele plików Excela jednocześnie?**
-   - Tak, przejrzyj pliki i zastosuj tę samą logikę.
+**Czy mogę przekonwertować wiele plików Excela jednocześnie?**  
+Tak, przejrzyj pliki i zastosuj tę samą logikę.
 
-2. **Co zrobić, jeśli mój plik SVG nie wyświetla się prawidłowo na stronie internetowej?**
-   - Sprawdź, czy istnieją jakieś ograniczenia CSS lub HTML, które mogą mieć wpływ na renderowanie.
+**Co zrobić, jeśli mój plik SVG nie wyświetla się prawidłowo na stronie internetowej?**  
+Sprawdź, czy istnieją jakieś ograniczenia CSS lub HTML, które mogą mieć wpływ na renderowanie.
 
-3. **Jak wydajnie obsługiwać duże skoroszyty?**
-   - Indywidualne przetwarzanie arkuszy pozwala efektywnie zarządzać wykorzystaniem pamięci.
+**Jak wydajnie obsługiwać duże skoroszyty?**  
+Indywidualne przetwarzanie arkuszy pozwala efektywnie zarządzać wykorzystaniem pamięci.
 
-4. **Czy korzystanie z Aspose.Cells jest bezpłatne?**
-   - Dostępna jest wersja próbna, ale do użytku produkcyjnego może być potrzebna licencja.
+**Czy korzystanie z Aspose.Cells jest bezpłatne?**  
+Dostępna jest wersja próbna, ale do użytku produkcyjnego może być potrzebna licencja.
 
-5. **Do jakich innych formatów można eksportować z Aspose.Cells?**
-   - Oprócz SVG obsługuje również PDF, HTML i wiele innych formatów.
+**Do jakich innych formatów można eksportować z Aspose.Cells?**  
+Oprócz SVG obsługuje również PDF, HTML i wiele innych formatów.
 
 ## Zasoby
 

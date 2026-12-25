@@ -170,18 +170,6 @@ Je hebt nu **how to copy chart** tussen werkbladen onder de knie met Aspose.Cell
 
 Klaar om je kennis in de praktijk te brengen? [Probeer de oplossing nu te implementeren](https://reference.aspose.com/cells/java/).
 
-## FAQ‑sectie
-1. **Waar wordt Aspose.Cells voor Java voor gebruikt?**
-   - Het is een bibliotheek die je in staat stelt Excel‑bestanden programmatisch te maken, te wijzigen en te converteren.
-2. **Kan ik Aspose.Cells gebruiken in commerciële toepassingen?**
-   - Ja, maar zorg ervoor dat je de juiste licentie hebt.
-3. **Hoe ga ik om met grote Excel‑bestanden met Aspose.Cells?**
-   - Gebruik geheugenbeheer‑technieken zoals het vrijgeven van ongebruikte objecten.
-4. **Is het mogelijk om grafieken tussen werkmappen te kopiëren?**
-   - Hoewel deze tutorial het kopiëren binnen één werkmap behandelt, zijn vergelijkbare methoden van toepassing op inter‑werkmap‑operaties.
-5. **Wat zijn de systeemvereisten voor het gebruik van Aspose.Cells?**
-   - Een compatibele Java‑SDK en een IDE die Java‑ontwikkeling ondersteunt.
-
 ## Veelgestelde vragen
 
 **Q: Preserves de `addCopy`‑methode de grafiekopmaak?**  
@@ -198,6 +186,21 @@ A: Exporteer de grafiek als afbeelding met `chart.toImage()` en voeg deze vervol
 
 **Q: Welke Java‑versies worden ondersteund?**  
 A: Aspose.Cells voor Java ondersteunt JDK 8 en later.
+
+**Q: Waar wordt Aspose.Cells voor Java voor gebruikt?**  
+A: Het is een bibliotheek die je in staat stelt Excel‑bestanden programmatisch te maken, te wijzigen en te converteren.
+
+**Q: Kan ik Aspose.Cells gebruiken in commerciële toepassingen?**  
+A: Ja, maar zorg ervoor dat je de juiste licentie hebt.
+
+**Q: Hoe ga ik om met grote Excel‑bestanden met Aspose.Cells?**  
+A: Gebruik geheugenbeheer‑technieken zoals het vrijgeven van ongebruikte objecten.
+
+**Q: Is het mogelijk om grafieken tussen werkmappen te kopiëren?**  
+A: Hoewel deze tutorial het kopiëren binnen één werkmap behandelt, zijn vergelijkbare methoden van toepassing op inter‑werkmap‑operaties.
+
+**Q: Wat zijn de systeemvereisten voor het gebruik van Aspose.Cells?**  
+A: Een compatibele Java‑SDK en een IDE die Java‑ontwikkeling ondersteunt.
 
 ## Resources
 - [Aspose.Cells Documentation](https://reference.aspose.com/cells/java/)

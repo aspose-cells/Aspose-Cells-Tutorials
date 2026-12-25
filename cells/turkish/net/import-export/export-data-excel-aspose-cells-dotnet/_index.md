@@ -134,16 +134,20 @@ Bu kılavuz, Aspose.Cells for .NET kullanarak Excel'den veri aktarmayı gösterm
 
 ## SSS Bölümü (H2)
 
-1. **Aspose.Cells Nedir?**
-   - .NET ortamlarında Excel dosyalarını yönetmek için kapsamlı bir kütüphane.
-2. **Ücretsiz deneme lisansını nasıl alabilirim?**
-   - Ziyaret edin [Aspose geçici lisans sayfası](https://purchase.aspose.com/temporary-license/) Birini talep etmek.
-3. **Birden fazla çalışma sayfasından aynı anda veri aktarabilir miyim?**
-   - Evet, tekrarla `Workbook.Worksheets` ve her çalışma sayfası için benzer mantığı kullanın.
-4. **Aspose.Cells hangi dosya formatlarını destekliyor?**
-   - XLS, XLSX, CSV ve daha fazlası dahil olmak üzere çok çeşitli formatları destekler.
-5. **Dosyalarla çalışırken istisnaları nasıl ele alırım?**
-   - Hataları zarif bir şekilde ele almak için dosya işlemlerinin etrafına try-catch blokları uygulayın.
+**Aspose.Cells Nedir?**  
+.NET ortamlarında Excel dosyalarını yönetmek için kapsamlı bir kütüphane.
+
+**Ücretsiz deneme lisansını nasıl alabilirim?**  
+Ziyaret edin [Aspose geçici lisans sayfası](https://purchase.aspose.com/temporary-license/) Birini talep etmek.
+
+**Birden fazla çalışma sayfasından aynı anda veri aktarabilir miyim?**  
+Evet, tekrarla `Workbook.Worksheets` ve her çalışma sayfası için benzer mantığı kullanın.
+
+**Aspose.Cells hangi dosya formatlarını destekliyor?**  
+XLS, XLSX, CSV ve daha fazlası dahil olmak üzere çok çeşitli formatları destekler.
+
+**Dosyalarla çalışırken istisnaları nasıl ele alırım?**  
+Hataları zarif bir şekilde ele almak için dosya işlemlerinin etrafına try-catch blokları uygulayın.
 
 ## Kaynaklar (H2)
 

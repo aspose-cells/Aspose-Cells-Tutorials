@@ -156,20 +156,20 @@ Siap untuk menerapkan keterampilan ini? Cobalah menerapkannya dalam proyek Anda 
 
 ## GYIK szekció
 
-1. **Apa itu Aspose.Cells untuk Java?**
-   - Pustaka yang canggih untuk bekerja dengan berkas spreadsheet di Java.
-   
-2. **Bagaimana cara memeriksa apakah suatu berkas dienkripsi menggunakan Aspose.Cells?**
-   - Használd a `isEncrypted` metode dari `FileFormatInfo` objektum.
+**Apa itu Aspose.Cells untuk Java?**  
+Pustaka yang canggih untuk bekerja dengan berkas spreadsheet di Java.
 
-3. **Bisakah saya mendeteksi beberapa format file sekaligus?**
-   - Ya, ulangi satu direktori untuk menerapkan deteksi format pada setiap file.
+**Bagaimana cara memeriksa apakah suatu berkas dienkripsi menggunakan Aspose.Cells?**  
+Használd a `isEncrypted` metode dari `FileFormatInfo` objektum.
 
-4. **Apa saja masalah umum saat mendeteksi format file?**
-   - Pastikan jalur yang benar dan jenis file yang valid; periksa pengecualian yang terkait dengan izin akses file.
+**Bisakah saya mendeteksi beberapa format file sekaligus?**  
+Ya, ulangi satu direktori untuk menerapkan deteksi format pada setiap file.
 
-5. **Apakah Aspose.Cells kompatibel dengan semua versi Java?**
-   - Mendukung Java 8 dan versi yang lebih baru, memastikan kompatibilitas yang luas.
+**Apa saja masalah umum saat mendeteksi format file?**  
+Pastikan jalur yang benar dan jenis file yang valid; periksa pengecualian yang terkait dengan izin akses file.
+
+**Apakah Aspose.Cells kompatibel dengan semua versi Java?**  
+Mendukung Java 8 dan versi yang lebih baru, memastikan kompatibilitas yang luas.
 
 ## Erőforrás
 

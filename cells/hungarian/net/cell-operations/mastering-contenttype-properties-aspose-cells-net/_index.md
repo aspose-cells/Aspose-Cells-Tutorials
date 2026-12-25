@@ -141,16 +141,21 @@ Most már elsajátítottad a ContentType tulajdonságok hozzáadását és kezel
 Készen állsz Excel-megoldásaid fejlesztésére? Alkalmazd ezt a megoldást a következő projektedben, és nézd meg a különbséget!
 
 ## GYIK szekció
-1. **Mi az a ContentType tulajdonság az Aspose.Cells for .NET-ben?**
-   - Ez egy egyéni tulajdonság, amelyet hozzáadhat egy Excel-munkafüzethez metaadatok vagy további információkezelés céljából.
-2. **Használhatom a ContentType Properties tulajdonságokat más, az Aspose.Cells által támogatott programozási nyelvekkel?**
-   - Igen, hasonló funkciók érhetők el különböző programozási nyelveken, például a Java és a C++.
-3. **Hogyan kezeljem a hibákat a ContentType tulajdonságok hozzáadásakor?**
-   - A kivételek szabályos kezelése érdekében csomagold be a kódodat try-catch blokkokba.
-4. **Maximum hány ContentType tulajdonság engedélyezett munkafüzetenként?**
-   - Nincsenek konkrét korlátok, de ügyeljen arra, hogy a teljesítmény szempontjából körültekintően használja őket.
-5. **Eltávolíthatom a ContentType tulajdonságokat egy meglévő munkafüzetből?**
-   - Igen, az Aspose.Cells által biztosított metódusokkal törölheti vagy módosíthatja ezeket a tulajdonságokat.
+
+**Mi az a ContentType tulajdonság az Aspose.Cells for .NET-ben?**  
+Ez egy egyéni tulajdonság, amelyet hozzáadhat egy Excel-munkafüzethez metaadatok vagy további információkezelés céljából.
+
+**Használhatom a ContentType Properties tulajdonságokat más, az Aspose.Cells által támogatott programozási nyelvekkel?**  
+Igen, hasonló funkciók érhetők el különböző programozási nyelveken, például a Java és a C++.
+
+**Hogyan kezeljem a hibákat a ContentType tulajdonságok hozzáadásakor?**  
+A kivételek szabályos kezelése érdekében csomagold be a kódodat try-catch blokkokba.
+
+**Maximum hány ContentType tulajdonság engedélyezett munkafüzetenként?**  
+Nincsenek konkrét korlátok, de ügyeljen arra, hogy a teljesítmény szempontjából körültekintően használja őket.
+
+**Eltávolíthatom a ContentType tulajdonságokat egy meglévő munkafüzetből?**  
+Igen, az Aspose.Cells által biztosított metódusokkal törölheti vagy módosíthatja ezeket a tulajdonságokat.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/net/)

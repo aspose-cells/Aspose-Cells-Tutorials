@@ -133,16 +133,21 @@ Bu eğitimde, Aspose.Cells for .NET'in FileStream oluşturma ve çalışma sayfa
 **Sonraki Adımlar**: Diğer Aspose.Cells işlevlerini deneyin veya veri işleme ve grafik oluşturma gibi daha gelişmiş özellikleri keşfedin.
 
 ## SSS Bölümü
-1. **Aspose.Cells for .NET nedir?**
-   - Geliştiricilerin Excel dosyalarını programlı bir şekilde oluşturmalarına, değiştirmelerine ve dönüştürmelerine olanak tanıyan bir kütüphane.
-2. **Koruma ayarlarını tüm çalışma kitabına nasıl uygularım?**
-   - Tek tek sayfaları kullanarak koruyun `worksheet.Protection` özellikleri yukarıda gösterildiği gibidir.
-3. **Aspose.Cells'i diğer programlama dilleriyle birlikte kullanabilir miyim?**
-   - Evet, Aspose Java, C++ ve daha fazlası için sürümler sunuyor.
-4. **Aspose.Cells hangi dosya formatlarını destekler?**
-   - XLS, XLSX, CSV, HTML, PDF ve daha birçok formatı destekler.
-5. **Büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**
-   - İşlem sırasında bellek kullanımını etkili bir şekilde yönetmek için FileStreams'i kullanın.
+
+**Aspose.Cells for .NET nedir?**  
+Geliştiricilerin Excel dosyalarını programlı bir şekilde oluşturmalarına, değiştirmelerine ve dönüştürmelerine olanak tanıyan bir kütüphane.
+
+**Koruma ayarlarını tüm çalışma kitabına nasıl uygularım?**  
+Tek tek sayfaları kullanarak koruyun `worksheet.Protection` özellikleri yukarıda gösterildiği gibidir.
+
+**Aspose.Cells'i diğer programlama dilleriyle birlikte kullanabilir miyim?**  
+Evet, Aspose Java, C++ ve daha fazlası için sürümler sunuyor.
+
+**Aspose.Cells hangi dosya formatlarını destekler?**  
+XLS, XLSX, CSV, HTML, PDF ve daha birçok formatı destekler.
+
+**Büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**  
+İşlem sırasında bellek kullanımını etkili bir şekilde yönetmek için FileStreams'i kullanın.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Cells for .NET Belgeleri](https://reference.aspose.com/cells/net/)

@@ -156,20 +156,21 @@ Ten samouczek poprowadził Cię przez tworzenie i stylizowanie skoroszytów prog
 **Wezwanie do działania**:Wdróż te techniki w swoim kolejnym projekcie, a zobaczysz, jaką różnicę zrobią!
 
 ## Sekcja FAQ
-1. **Jak poradzić sobie z brakującymi czcionkami podczas konwersji do pliku PDF?**
-   - Sprawdź, czy w systemie zainstalowano wymagane czcionki i w razie potrzeby skorzystaj z ustawień zastępowania czcionek.
-  
-2. **Czy mogę przekonwertować wiele skoroszytów jednocześnie?**
-   - Tak, przejrzyj zbiór ścieżek skoroszytów i zastosuj tę samą logikę konwersji do przetwarzania wsadowego.
 
-3. **Do czego służy myślnik nierozdzielający w komórkach programu Excel?**
-   - Nierozdzielający myślnik zapobiega podziałowi wiersza w tym miejscu tekstu, co jest przydatne w celu zachowania integralności danych podczas konwersji.
+**Jak poradzić sobie z brakującymi czcionkami podczas konwersji do pliku PDF?**  
+Sprawdź, czy w systemie zainstalowano wymagane czcionki i w razie potrzeby skorzystaj z ustawień zastępowania czcionek.
 
-4. **Jak mogę nabyć tymczasową licencję Aspose.Cells?**
-   - Złóż wniosek o tymczasową licencję za pośrednictwem ich [portal zakupowy](https://purchase.aspose.com/temporary-license/).
+**Czy mogę przekonwertować wiele skoroszytów jednocześnie?**  
+Tak, przejrzyj zbiór ścieżek skoroszytów i zastosuj tę samą logikę konwersji do przetwarzania wsadowego.
 
-5. **Jakie są korzyści ze stosowania PdfSaveOptions z Aspose.Cells?**
-   - Umożliwia dostosowanie zapisu dokumentu, w tym zastępowanie czcionek i opcje renderowania.
+**Do czego służy myślnik nierozdzielający w komórkach programu Excel?**  
+Nierozdzielający myślnik zapobiega podziałowi wiersza w tym miejscu tekstu, co jest przydatne w celu zachowania integralności danych podczas konwersji.
+
+**Jak mogę nabyć tymczasową licencję Aspose.Cells?**  
+Złóż wniosek o tymczasową licencję za pośrednictwem ich [portal zakupowy](https://purchase.aspose.com/temporary-license/).
+
+**Jakie są korzyści ze stosowania PdfSaveOptions z Aspose.Cells?**  
+Umożliwia dostosowanie zapisu dokumentu, w tym zastępowanie czcionek i opcje renderowania.
 
 ## Zasoby
 - **Dokumentacja**:Przeglądaj szczegółowe instrukcje użytkowania na stronie [Dokumentacja Aspose](https://docs.aspose.com/cells/net/)

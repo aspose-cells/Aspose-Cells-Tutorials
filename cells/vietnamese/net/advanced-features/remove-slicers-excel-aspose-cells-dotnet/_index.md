@@ -138,20 +138,20 @@ Khám phá các tính năng khác của Aspose.Cells như tạo biểu đồ đ�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Slicer trong Excel là gì?**
-   - Bộ lọc là bộ lọc trực quan cho phép người dùng dễ dàng lọc dữ liệu trong các bảng tổng hợp bằng cách nhấp vào các mục họ muốn đưa vào hoặc loại trừ.
+**Slicer trong Excel là gì?**  
+Bộ lọc là bộ lọc trực quan cho phép người dùng dễ dàng lọc dữ liệu trong các bảng tổng hợp bằng cách nhấp vào các mục họ muốn đưa vào hoặc loại trừ.
 
-2. **Tôi có thể xóa nhiều slicer cùng lúc bằng Aspose.Cells cho .NET không?**
-   - Vâng, lặp lại `Slicers` thu thập và sử dụng `Remove` phương pháp trong một vòng lặp.
+**Tôi có thể xóa nhiều slicer cùng lúc bằng Aspose.Cells cho .NET không?**  
+Vâng, lặp lại `Slicers` thu thập và sử dụng `Remove` phương pháp trong một vòng lặp.
 
-3. **Có mất phí cấp phép khi sử dụng Aspose.Cells cho .NET không?**
-   - Có bản dùng thử miễn phí; tuy nhiên, hãy cân nhắc mua giấy phép tạm thời hoặc đầy đủ để có các tính năng mở rộng.
+**Có mất phí cấp phép khi sử dụng Aspose.Cells cho .NET không?**  
+Có bản dùng thử miễn phí; tuy nhiên, hãy cân nhắc mua giấy phép tạm thời hoặc đầy đủ để có các tính năng mở rộng.
 
-4. **Tôi phải xử lý lỗi như thế nào khi xóa bộ lọc?**
-   - Đảm bảo đường dẫn đến sổ làm việc và trang tính là chính xác và xác minh rằng các bộ lọc tồn tại trước khi cố gắng xóa chúng.
+**Tôi phải xử lý lỗi như thế nào khi xóa bộ lọc?**  
+Đảm bảo đường dẫn đến sổ làm việc và trang tính là chính xác và xác minh rằng các bộ lọc tồn tại trước khi cố gắng xóa chúng.
 
-5. **Aspose.Cells có thể sử dụng trong môi trường không phải .NET không?**
-   - Aspose.Cells được thiết kế cho các ứng dụng .NET, nhưng cũng có các thư viện tương đương cho các nền tảng khác như Java hoặc Python.
+**Aspose.Cells có thể sử dụng trong môi trường không phải .NET không?**  
+Aspose.Cells được thiết kế cho các ứng dụng .NET, nhưng cũng có các thư viện tương đương cho các nền tảng khác như Java hoặc Python.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/)

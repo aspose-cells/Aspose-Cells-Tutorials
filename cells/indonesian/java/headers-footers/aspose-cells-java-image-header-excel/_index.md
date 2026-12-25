@@ -138,16 +138,21 @@ Anda telah mempelajari cara menambahkan header gambar di Excel menggunakan Aspos
 Untuk bacaan lebih lanjut dan dukungan, kunjungi [Az Aspose dokumentációja](https://reference.aspose.com/cells/java/).
 
 ## GYIK szekció
-1. **Bisakah saya menggunakan format gambar lain?**
-   - Ya, format seperti JPEG, PNG, BMP didukung.
-2. **Bagaimana cara menerapkan header ke semua halaman?**
-   - Menghapus `setHFDiffFirst(true)` dan dikonfigurasikan secara global.
-3. **Bagaimana dengan gambar daring?**
-   - Unduh gambar sebelum menggunakannya seperti yang ditunjukkan di atas.
-4. **Menangani berkas besar secara efisien?**
-   - Ya, dengan praktik manajemen memori yang tepat.
-5. **Contoh fitur Aspose.Cells lainnya?**
-   - Memeriksa [Contoh resmi Aspose](https://reference.aspose.com/cells/java/).
+
+**Bisakah saya menggunakan format gambar lain?**  
+Ya, format seperti JPEG, PNG, BMP didukung.
+
+**Bagaimana cara menerapkan header ke semua halaman?**  
+Menghapus `setHFDiffFirst(true)` dan dikonfigurasikan secara global.
+
+**Bagaimana dengan gambar daring?**  
+Unduh gambar sebelum menggunakannya seperti yang ditunjukkan di atas.
+
+**Menangani berkas besar secara efisien?**  
+Ya, dengan praktik manajemen memori yang tepat.
+
+**Contoh fitur Aspose.Cells lainnya?**  
+Memeriksa [Contoh resmi Aspose](https://reference.aspose.com/cells/java/).
 
 ## Erőforrás
 - Dokumentáció: [Aspose.Cells untuk Dokumen Java](https://reference.aspose.com/cells/java/)

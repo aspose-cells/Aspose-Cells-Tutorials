@@ -180,16 +180,20 @@ You now have the skills to group rows and columns, as well as configure summary 
 
 ## FAQ Section
 
-1. **How do I install Aspose.Cells for Java?**
-   - Use Maven or Gradle to add the dependency as shown in the setup section above.
-2. **Can I use Aspose.Cells without a license?**
-   - Yes, but with limitations. Obtain a temporary license for full access.
-3. **What if my grouped rows/columns don't appear hidden by default?**
-   - Ensure the `hidden` parameter is set to true when calling `groupRows()` or `groupColumns()`.
-4. **How do I handle large Excel files efficiently?**
-   - Use streams and optimize your code for memory usage as detailed in the performance section.
-5. **Where can I find support if I encounter issues?**
-   - Visit Aspose's [support forum](https://forum.aspose.com/c/cells/9) for assistance from their community and experts.
+**How do I install Aspose.Cells for Java?**  
+Use Maven or Gradle to add the dependency as shown in the setup section above.
+
+**Can I use Aspose.Cells without a license?**  
+Yes, but with limitations. Obtain a temporary license for full access.
+
+**What if my grouped rows/columns don't appear hidden by default?**  
+Ensure the `hidden` parameter is set to true when calling `groupRows()` or `groupColumns()`.
+
+**How do I handle large Excel files efficiently?**  
+Use streams and optimize your code for memory usage as detailed in the performance section.
+
+**Where can I find support if I encounter issues?**  
+Visit Aspose's [support forum](https://forum.aspose.com/c/cells/9) for assistance from their community and experts.
 
 ## Resources
 - **Documentation**: [Aspose.Cells Java Documentation](https://reference.aspose.com/cells/java/)

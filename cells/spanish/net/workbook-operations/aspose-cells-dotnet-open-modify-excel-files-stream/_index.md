@@ -144,11 +144,21 @@ fstream.Close();
 Como próximos pasos, considere explorar funciones más avanzadas de Aspose.Cells o integrarlo con otras tecnologías de su stack. ¡No dude en experimentar e innovar!
 
 ## Sección de preguntas frecuentes
-1. **¿Cuál es el uso principal de FileStream con Aspose.Cells?** Le permite abrir y manipular archivos de Excel mediante programación sin depender de Microsoft Office.
-2. **¿Puedo modificar otras propiedades además de la visibilidad?** Sí, puede acceder a una amplia gama de propiedades de la hoja de cálculo, como nombres, colores y fórmulas.
-3. **¿Existe un límite en el tamaño de los archivos de Excel que Aspose.Cells puede manejar?** Aspose.Cells admite archivos grandes de manera eficiente, pero el rendimiento puede variar según los recursos de su sistema.
-4. **¿Cómo puedo empezar a utilizar Aspose.Cells si no tengo Visual Studio instalado?** Puede utilizar .NET CLI o cualquier otro IDE que admita paquetes C# y NuGet.
-5. **¿Qué debo hacer si mi archivo de Excel está protegido con contraseña?** Utilice el `Workbook` constructor que acepta un parámetro de contraseña para manejar archivos cifrados.
+
+**¿Cuál es el uso principal de FileStream con Aspose.Cells?**  
+Le permite abrir y manipular archivos de Excel mediante programación sin depender de Microsoft Office.
+
+**¿Puedo modificar otras propiedades además de la visibilidad?**  
+Sí, puede acceder a una amplia gama de propiedades de la hoja de cálculo, como nombres, colores y fórmulas.
+
+**¿Existe un límite en el tamaño de los archivos de Excel que Aspose.Cells puede manejar?**  
+Aspose.Cells admite archivos grandes de manera eficiente, pero el rendimiento puede variar según los recursos de su sistema.
+
+**¿Cómo puedo empezar a utilizar Aspose.Cells si no tengo Visual Studio instalado?**  
+Puede utilizar .NET CLI o cualquier otro IDE que admita paquetes C# y NuGet.
+
+**¿Qué debo hacer si mi archivo de Excel está protegido con contraseña?**  
+Utilice el `Workbook` constructor que acepta un parámetro de contraseña para manejar archivos cifrados.
 
 ## Recursos
 - [Documentación de Aspose.Cells](https://reference.aspose.com/cells/net/)

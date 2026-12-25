@@ -117,16 +117,21 @@ Teraz wiesz, jak skutecznie zarządzać linkami zewnętrznymi w programie Excel 
 **Następne kroki**Eksperymentuj z różnymi scenariuszami zarządzania linkami lub zapoznaj się ze szczegółową dokumentacją Aspose.Cells, aby odblokować bardziej zaawansowane funkcje.
 
 ## Sekcja FAQ
-1. **Jak poradzić sobie z wieloma linkami zewnętrznymi w skoroszycie?**
-   - Użyj pętli, aby przejść przez iterację `Worksheets.ExternalLinks`.
-2. **Czy mogę zmienić źródło danych wszystkich linków zewnętrznych jednocześnie?**
-   - Tak, użyj pętli do modyfikacji wsadowych.
-3. **Co zrobić, jeśli mój skoroszyt nie ma linków zewnętrznych?**
-   - Przed uzyskaniem dostępu sprawdź liczbę i odpowiednio obsługuj wyjątki.
-4. **Jak mogę mieć pewność, że mój kod będzie efektywnie obsługiwał duże pliki?**
-   - Zoptymalizuj wykorzystanie pamięci i rozważ zastosowanie przetwarzania asynchronicznego.
-5. **Czy Aspose.Cells .NET nadaje się do zastosowań korporacyjnych?**
-   - Tak, jest on przeznaczony do obsługi solidnych, skalowalnych rozwiązań.
+
+**Jak poradzić sobie z wieloma linkami zewnętrznymi w skoroszycie?**  
+Użyj pętli, aby przejść przez iterację `Worksheets.ExternalLinks`.
+
+**Czy mogę zmienić źródło danych wszystkich linków zewnętrznych jednocześnie?**  
+Tak, użyj pętli do modyfikacji wsadowych.
+
+**Co zrobić, jeśli mój skoroszyt nie ma linków zewnętrznych?**  
+Przed uzyskaniem dostępu sprawdź liczbę i odpowiednio obsługuj wyjątki.
+
+**Jak mogę mieć pewność, że mój kod będzie efektywnie obsługiwał duże pliki?**  
+Zoptymalizuj wykorzystanie pamięci i rozważ zastosowanie przetwarzania asynchronicznego.
+
+**Czy Aspose.Cells .NET nadaje się do zastosowań korporacyjnych?**  
+Tak, jest on przeznaczony do obsługi solidnych, skalowalnych rozwiązań.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/cells/net/)

@@ -134,20 +134,20 @@ Gotowy, aby przenieść swoje możliwości przetwarzania w programie Excel na wy
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Cells dla .NET?**
-   - Potężna biblioteka do zarządzania plikami Excel i manipulowania nimi w aplikacjach .NET.
+**Czym jest Aspose.Cells dla .NET?**  
+Potężna biblioteka do zarządzania plikami Excel i manipulowania nimi w aplikacjach .NET.
 
-2. **Jak rozpocząć korzystanie z Aspose.Cells?**
-   - Zainstaluj za pomocą Menedżera pakietów NuGet lub .NET CLI, jak pokazano powyżej.
+**Jak rozpocząć korzystanie z Aspose.Cells?**  
+Zainstaluj za pomocą Menedżera pakietów NuGet lub .NET CLI, jak pokazano powyżej.
 
-3. **Czy mogę obliczać wzory bez włączania łańcucha obliczeniowego?**
-   - Tak, wyłączenie tej opcji może zoptymalizować wydajność w konkretnych przypadkach użycia.
+**Czy mogę obliczać wzory bez włączania łańcucha obliczeniowego?**  
+Tak, wyłączenie tej opcji może zoptymalizować wydajność w konkretnych przypadkach użycia.
 
-4. **Jakie są najlepsze praktyki korzystania z Aspose.Cells?**
-   - Optymalizuj obliczenia formuł i skutecznie zarządzaj wykorzystaniem pamięci.
+**Jakie są najlepsze praktyki korzystania z Aspose.Cells?**  
+Optymalizuj obliczenia formuł i skutecznie zarządzaj wykorzystaniem pamięci.
 
-5. **Gdzie mogę znaleźć więcej materiałów na temat Aspose.Cells?**
-   - Odwiedzać [Dokumentacja Aspose](https://reference.aspose.com/cells/net/) aby uzyskać kompleksowe przewodniki i przykłady.
+**Gdzie mogę znaleźć więcej materiałów na temat Aspose.Cells?**  
+Odwiedzać [Dokumentacja Aspose](https://reference.aspose.com/cells/net/) aby uzyskać kompleksowe przewodniki i przykłady.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/cells/net/)

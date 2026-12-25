@@ -172,20 +172,21 @@ Anda kini telah menguasai pembuatan validasi data daftar dinamis menggunakan Asp
 Siap menerapkan solusi Anda? Pelajari dokumentasinya [itt](https://reference.aspose.com/cells/net/) untuk rincian lebih lanjut dan mulai menjelajahi kemampuan Aspose.Cells hari ini!
 
 ## GYIK szekció
-1. **Bagaimana cara memperbarui rentang bernama secara dinamis?**
-   - Használat `worksheet.Cells.RemoveRange()` untuk menghapus nama yang ada sebelum mendefinisikannya ulang.
 
-2. **Bisakah saya menerapkan validasi daftar di beberapa lembar kerja?**
-   - Ya, ulangi proses untuk setiap lembar kerja yang memerlukan validasi.
+**Bagaimana cara memperbarui rentang bernama secara dinamis?**  
+Használat `worksheet.Cells.RemoveRange()` untuk menghapus nama yang ada sebelum mendefinisikannya ulang.
 
-3. **Bagaimana jika daftar dropdown saya besar?**
-   - Pertimbangkan untuk membaginya ke dalam kategori atau menggunakan daftar hierarki untuk kinerja yang lebih baik.
+**Bisakah saya menerapkan validasi daftar di beberapa lembar kerja?**  
+Ya, ulangi proses untuk setiap lembar kerja yang memerlukan validasi.
 
-4. **Bagaimana cara menangani kesalahan saat menerapkan validasi?**
-   - Terapkan blok try-catch untuk mengelola pengecualian dan memberikan umpan balik pengguna.
+**Bagaimana jika daftar dropdown saya besar?**  
+Pertimbangkan untuk membaginya ke dalam kategori atau menggunakan daftar hierarki untuk kinerja yang lebih baik.
 
-5. **Bisakah Aspose.Cells bekerja dengan format file lain?**
-   - Tentu saja! Aplikasi ini mendukung berbagai format, termasuk XLSX, CSV, PDF, dan banyak lagi.
+**Bagaimana cara menangani kesalahan saat menerapkan validasi?**  
+Terapkan blok try-catch untuk mengelola pengecualian dan memberikan umpan balik pengguna.
+
+**Bisakah Aspose.Cells bekerja dengan format file lain?**  
+Tentu saja! Aplikasi ini mendukung berbagai format, termasuk XLSX, CSV, PDF, dan banyak lagi.
 
 Untuk bantuan lebih lanjut, bergabunglah dengan [Aspose Közösségi Fórum](https://forum.aspose.com/c/cells/9)Selamat membuat kode!
 

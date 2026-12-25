@@ -123,16 +123,21 @@ Fedezze fel az Aspose.Cells egyéb funkcióit, például a megjegyzések létreh
 Készen állsz mélyebbre merülni? Próbáld ki ezt a megoldást a saját projektjeidben is!
 
 ## GYIK szekció
-1. **Hogyan kezelhetek több munkalapot a hozzászólásláncokhoz?**
-   - Végigmegyünk az egyes munkalapokon a következő használatával: `workbook.getWorksheets().forEach()` és ugyanazt a logikát alkalmazza.
-2. **Az Aspose.Cells tud .xlsx formátumon kívül más Excel fájlokat is kezelni?**
-   - Igen, támogatja a különféle formátumokat, beleértve `.xls`, `.xlsm`, és még sok más.
-3. **Mi van, ha hibákat találok a hozzászólások olvasása közben?**
-   - Győződjön meg arról, hogy a fájlelérési utak helyesek, és hogy rendelkezik a fájlok olvasásához szükséges engedélyekkel.
-4. **Hogyan frissíthetek vagy törölhetek egy hozzászólásláncot az Aspose.Cells használatával?**
-   - Használat `worksheet.getComments().add()` frissítésekért, és `worksheet.getComments().removeAt(index)` törlésekért.
-5. **Van támogatás más programozási nyelvekhez is a Javán kívül?**
-   - Igen, az Aspose.Cells elérhető C#, .NET, Python és más nyelveken.
+
+**Hogyan kezelhetek több munkalapot a hozzászólásláncokhoz?**  
+Végigmegyünk az egyes munkalapokon a következő használatával: `workbook.getWorksheets().forEach()` és ugyanazt a logikát alkalmazza.
+
+**Az Aspose.Cells tud .xlsx formátumon kívül más Excel fájlokat is kezelni?**  
+Igen, támogatja a különféle formátumokat, beleértve `.xls`, `.xlsm`, és még sok más.
+
+**Mi van, ha hibákat találok a hozzászólások olvasása közben?**  
+Győződjön meg arról, hogy a fájlelérési utak helyesek, és hogy rendelkezik a fájlok olvasásához szükséges engedélyekkel.
+
+**Hogyan frissíthetek vagy törölhetek egy hozzászólásláncot az Aspose.Cells használatával?**  
+Használat `worksheet.getComments().add()` frissítésekért, és `worksheet.getComments().removeAt(index)` törlésekért.
+
+**Van támogatás más programozási nyelvekhez is a Javán kívül?**  
+Igen, az Aspose.Cells elérhető C#, .NET, Python és más nyelveken.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

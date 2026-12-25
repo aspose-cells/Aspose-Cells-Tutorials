@@ -129,16 +129,21 @@ Utforska ytterligare funktioner i Aspose.Cells, som att skapa diagram eller utf�
 **Försök att implementera dessa lösningar idag** och se hur de kan omvandla dina Excel-hanteringsmöjligheter i .NET!
 
 ## FAQ-sektion
-1. **Vad är Aspose.Cells för .NET?**
-   - Det är ett bibliotek som låter utvecklare arbeta med Excel-filer programmatiskt inom .NET-applikationer.
-2. **Hur installerar jag Aspose.Cells?**
-   - Använd .NET CLI eller pakethanteraren som visas i installationsavsnittet ovan.
-3. **Kan jag använda den här metoden med lösenordsskyddade ark?**
-   - Ja, men du måste låsa upp arket med hjälp av ytterligare metoder som tillhandahålls av Aspose.Cells.
-4. **Vad händer om mitt kalkylbladsnamn innehåller mellanslag?**
-   - Omge bladnamnet inom citationstecken när du öppnar det: `workbook.Worksheets["Sheet Name"]`.
-5. **Finns det en gräns för hur många arbetsblad jag kan komma åt på det här sättet?**
-   - Det finns ingen inneboende gräns, men prestandan kan påverkas med mycket stora filer eller många ark.
+
+**Vad är Aspose.Cells för .NET?**  
+Det är ett bibliotek som låter utvecklare arbeta med Excel-filer programmatiskt inom .NET-applikationer.
+
+**Hur installerar jag Aspose.Cells?**  
+Använd .NET CLI eller pakethanteraren som visas i installationsavsnittet ovan.
+
+**Kan jag använda den här metoden med lösenordsskyddade ark?**  
+Ja, men du måste låsa upp arket med hjälp av ytterligare metoder som tillhandahålls av Aspose.Cells.
+
+**Vad händer om mitt kalkylbladsnamn innehåller mellanslag?**  
+Omge bladnamnet inom citationstecken när du öppnar det: `workbook.Worksheets["Sheet Name"]`.
+
+**Finns det en gräns för hur många arbetsblad jag kan komma åt på det här sättet?**  
+Det finns ingen inneboende gräns, men prestandan kan påverkas med mycket stora filer eller många ark.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/cells/net/)

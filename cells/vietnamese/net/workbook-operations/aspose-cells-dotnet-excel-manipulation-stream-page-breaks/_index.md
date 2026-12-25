@@ -122,16 +122,21 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách mở và thao
 Để nâng cao hơn nữa khả năng của bạn, hãy khám phá các tính năng bổ sung của Aspose.Cells hoặc tích hợp nó với các hệ thống khác như cơ sở dữ liệu hoặc ứng dụng web. Khả năng là rất lớn!
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi phải xử lý các tệp Excel lớn như thế nào?** 
-   Hãy cân nhắc xử lý tệp thành từng phần và sử dụng các phương pháp tối ưu hóa của Aspose để xử lý các tập dữ liệu lớn.
-2. **Tôi có thể sử dụng phương pháp này cho các tệp .xlsx không?**
-   Có, Aspose.Cells hỗ trợ cả hai `.xls` Và `.xlsx` định dạng liền mạch.
-3. **Điều gì xảy ra nếu tệp Excel của tôi bị khóa bởi một tiến trình khác?**
-   Đảm bảo không có ứng dụng hoặc quy trình nào khác đang sử dụng tệp cùng lúc để tránh lỗi luồng.
-4. **Có cách nào để xem trước ngắt trang trực tiếp trong các ứng dụng .NET không?**
-   Mặc dù Aspose.Cells không cung cấp khả năng trực quan hóa trực tiếp, bạn có thể bật `IsPageBreakPreview` để hiển thị Excel trong các trình xem tương thích.
-5. **Tôi có thể tìm thêm tài nguyên về Aspose.Cells ở đâu?**
-   Ghé thăm [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/) và diễn đàn hỗ trợ để được hướng dẫn thêm.
+
+**Tôi phải xử lý các tệp Excel lớn như thế nào?**  
+Hãy cân nhắc xử lý tệp thành từng phần và sử dụng các phương pháp tối ưu hóa của Aspose để xử lý các tập dữ liệu lớn.
+
+**Tôi có thể sử dụng phương pháp này cho các tệp .xlsx không?**  
+Có, Aspose.Cells hỗ trợ cả hai `.xls` Và `.xlsx` định dạng liền mạch.
+
+**Điều gì xảy ra nếu tệp Excel của tôi bị khóa bởi một tiến trình khác?**  
+Đảm bảo không có ứng dụng hoặc quy trình nào khác đang sử dụng tệp cùng lúc để tránh lỗi luồng.
+
+**Có cách nào để xem trước ngắt trang trực tiếp trong các ứng dụng .NET không?**  
+Mặc dù Aspose.Cells không cung cấp khả năng trực quan hóa trực tiếp, bạn có thể bật `IsPageBreakPreview` để hiển thị Excel trong các trình xem tương thích.
+
+**Tôi có thể tìm thêm tài nguyên về Aspose.Cells ở đâu?**  
+Ghé thăm [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/) và diễn đàn hỗ trợ để được hướng dẫn thêm.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/cells/net/)

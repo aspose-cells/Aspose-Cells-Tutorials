@@ -148,20 +148,20 @@ Sẵn sàng triển khai những gì bạn đã học? Hãy bắt đầu xây d�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để quản lý các phụ thuộc khi sử dụng Aspose.Cells cho Java?**
-   - Sử dụng Maven hoặc Gradle để xử lý các phụ thuộc thư viện một cách hiệu quả.
+**Làm thế nào để quản lý các phụ thuộc khi sử dụng Aspose.Cells cho Java?**  
+Sử dụng Maven hoặc Gradle để xử lý các phụ thuộc thư viện một cách hiệu quả.
 
-2. **Tôi phải làm gì nếu công thức phạm vi được đặt tên của tôi không hoạt động?**
-   - Kiểm tra lại các tham chiếu ô và tên trang tính trong công thức của bạn.
+**Tôi phải làm gì nếu công thức phạm vi được đặt tên của tôi không hoạt động?**  
+Kiểm tra lại các tham chiếu ô và tên trang tính trong công thức của bạn.
 
-3. **Aspose.Cells có thể xử lý các tệp Excel lớn không?**
-   - Có, với việc quản lý bộ nhớ phù hợp và thực hành mã hóa hiệu quả.
+**Aspose.Cells có thể xử lý các tệp Excel lớn không?**  
+Có, với việc quản lý bộ nhớ phù hợp và thực hành mã hóa hiệu quả.
 
-4. **Có thể sử dụng Aspose.Cells miễn phí không?**
-   - Bạn có thể tải xuống phiên bản dùng thử hoặc xin giấy phép tạm thời để đánh giá.
+**Có thể sử dụng Aspose.Cells miễn phí không?**  
+Bạn có thể tải xuống phiên bản dùng thử hoặc xin giấy phép tạm thời để đánh giá.
 
-5. **Tôi có thể tìm thêm tài nguyên về cách sử dụng Aspose.Cells ở đâu?**
-   - Truy cập tài liệu chính thức và diễn đàn hỗ trợ tại [Tài liệu Aspose](https://reference.aspose.com/cells/java/).
+**Tôi có thể tìm thêm tài nguyên về cách sử dụng Aspose.Cells ở đâu?**  
+Truy cập tài liệu chính thức và diễn đàn hỗ trợ tại [Tài liệu Aspose](https://reference.aspose.com/cells/java/).
 
 ## Tài nguyên
 - **Tài liệu:** [Ghé thăm ở đây](https://reference.aspose.com/cells/java/)

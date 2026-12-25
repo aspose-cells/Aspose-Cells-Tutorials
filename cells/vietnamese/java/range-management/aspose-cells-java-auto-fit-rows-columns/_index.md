@@ -141,16 +141,20 @@ Sẵn sàng nâng cao kỹ năng thao tác sổ làm việc của bạn? Hãy th
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để cài đặt Aspose.Cells for Java vào dự án của tôi?**
-   - Sử dụng các phụ thuộc Maven hoặc Gradle như đã trình bày trước đó.
-2. **Tôi có thể tự động điều chỉnh nhiều hàng/cột cùng lúc không?**
-   - Có, lặp qua các chỉ số hàng và cột để áp dụng `autoFitRow` Và `autoFitColumn`.
-3. **Tôi phải làm gì nếu gặp lỗi khi lưu bảng tính?**
-   - Đảm bảo bạn có quyền ghi vào thư mục đầu ra.
-4. **Aspose.Cells Java có miễn phí sử dụng không?**
-   - Có phiên bản dùng thử; hãy mua hoặc xin giấy phép tạm thời để có quyền truy cập đầy đủ.
-5. **Aspose.Cells xử lý các tệp Excel lớn hiệu quả như thế nào?**
-   - Nó cung cấp các phương pháp tối ưu và kỹ thuật quản lý bộ nhớ.
+**Làm thế nào để cài đặt Aspose.Cells for Java vào dự án của tôi?**  
+Sử dụng các phụ thuộc Maven hoặc Gradle như đã trình bày trước đó.
+
+**Tôi có thể tự động điều chỉnh nhiều hàng/cột cùng lúc không?**  
+Có, lặp qua các chỉ số hàng và cột để áp dụng `autoFitRow` Và `autoFitColumn`.
+
+**Tôi phải làm gì nếu gặp lỗi khi lưu bảng tính?**  
+Đảm bảo bạn có quyền ghi vào thư mục đầu ra.
+
+**Aspose.Cells Java có miễn phí sử dụng không?**  
+Có phiên bản dùng thử; hãy mua hoặc xin giấy phép tạm thời để có quyền truy cập đầy đủ.
+
+**Aspose.Cells xử lý các tệp Excel lớn hiệu quả như thế nào?**  
+Nó cung cấp các phương pháp tối ưu và kỹ thuật quản lý bộ nhớ.
 
 ## Tài nguyên
 

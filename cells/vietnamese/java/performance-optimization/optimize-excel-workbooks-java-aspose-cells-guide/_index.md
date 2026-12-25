@@ -185,10 +185,13 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách quản lý v�
 Sẵn sàng bắt đầu chưa? Triển khai giải pháp này vào dự án tiếp theo của bạn và trải nghiệm sức mạnh của việc xử lý Excel được tối ưu hóa!
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Cells dành cho Java là gì?**
-   - Một thư viện mạnh mẽ để quản lý các tệp Excel theo chương trình, cung cấp các tính năng mở rộng để tạo, sửa đổi và lưu bảng tính.
-2. **LightCellsDataProvider cải thiện hiệu suất như thế nào?**
-   - Nó cung cấp một giải pháp hiệu quả về bộ nhớ để xử lý các tập dữ liệu lớn bằng cách truyền dữ liệu trực tuyến thay vì tải mọi thứ vào bộ nhớ cùng một lúc.
-3. **Tôi có thể sử dụng Aspose.Cells miễn phí không?**
-   - Có, bạn có thể tải xuống giấy phép tạm thời để đánh giá hoặc mua giấy phép đầy đủ để sử dụng cho mục đích thương mại.
+
+**Aspose.Cells dành cho Java là gì?**  
+Một thư viện mạnh mẽ để quản lý các tệp Excel theo chương trình, cung cấp các tính năng mở rộng để tạo, sửa đổi và lưu bảng tính.
+
+**LightCellsDataProvider cải thiện hiệu suất như thế nào?**  
+Nó cung cấp một giải pháp hiệu quả về bộ nhớ để xử lý các tập dữ liệu lớn bằng cách truyền dữ liệu trực tuyến thay vì tải mọi thứ vào bộ nhớ cùng một lúc.
+
+**Tôi có thể sử dụng Aspose.Cells miễn phí không?**  
+Có, bạn có thể tải xuống giấy phép tạm thời để đánh giá hoặc mua giấy phép đầy đủ để sử dụng cho mục đích thương mại.
 4. **Những lợi ích chính là gì?

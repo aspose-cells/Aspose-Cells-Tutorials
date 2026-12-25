@@ -123,20 +123,20 @@ Gotowy do wdrożenia? Spróbuj przekonwertować własne indeksy komórek już dz
 
 ## Sekcja FAQ
 
-1. **Jakie jest główne zastosowanie `CellsHelper.CellIndexToName` w Aspose.Cells dla .NET?**
-   - Konwertuje indeksy wierszy i kolumn rozpoczynające się od zera na czytelne dla człowieka odwołania do komórek w programie Excel, takie jak „A1”.
+**Jakie jest główne zastosowanie `CellsHelper.CellIndexToName` w Aspose.Cells dla .NET?**  
+Konwertuje indeksy wierszy i kolumn rozpoczynające się od zera na czytelne dla człowieka odwołania do komórek w programie Excel, takie jak „A1”.
 
-2. **Czy mogę używać tej funkcji w przypadku dużych zbiorów danych bez problemów z wydajnością?**
-   - Tak, ale warto rozważyć przetwarzanie wsadowe operacji w celu optymalizacji wykorzystania zasobów.
+**Czy mogę używać tej funkcji w przypadku dużych zbiorów danych bez problemów z wydajnością?**  
+Tak, ale warto rozważyć przetwarzanie wsadowe operacji w celu optymalizacji wykorzystania zasobów.
 
-3. **Jak uzyskać tymczasową licencję na Aspose.Cells?**
-   - Odwiedź [Strona internetowa Aspose](https://purchase.aspose.com/temporary-license/) i postępuj zgodnie z instrukcją dotyczącą uzyskania tymczasowej licencji.
+**Jak uzyskać tymczasową licencję na Aspose.Cells?**  
+Odwiedź [Strona internetowa Aspose](https://purchase.aspose.com/temporary-license/) i postępuj zgodnie z instrukcją dotyczącą uzyskania tymczasowej licencji.
 
-4. **Czy istnieje sposób na prawidłowe obsłużenie nieprawidłowych indeksów?**
-   - Wdrażaj kontrole przed wywołaniem `CellIndexToName` aby zapewnić, że indeksy mieszczą się w prawidłowych zakresach.
+**Czy istnieje sposób na prawidłowe obsłużenie nieprawidłowych indeksów?**  
+Wdrażaj kontrole przed wywołaniem `CellIndexToName` aby zapewnić, że indeksy mieszczą się w prawidłowych zakresach.
 
-5. **Czy tę funkcję można zintegrować z istniejącymi aplikacjami .NET?**
-   - Oczywiście! Aspose.Cells jest zaprojektowany tak, aby bezproblemowo integrować się z dowolnym projektem .NET.
+**Czy tę funkcję można zintegrować z istniejącymi aplikacjami .NET?**  
+Oczywiście! Aspose.Cells jest zaprojektowany tak, aby bezproblemowo integrować się z dowolnym projektem .NET.
 
 ## Zasoby
 

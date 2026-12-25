@@ -164,20 +164,20 @@ Siap untuk menerapkannya? Mulailah dengan menyiapkan lingkungan Anda dan mulai m
 
 ## GYIK szekció
 
-1. **Apa itu Aspose.Cells untuk Java?**
-   - Ini adalah pustaka hebat yang digunakan untuk membuat, memodifikasi, dan mengonversi file Excel secara terprogram.
+**Apa itu Aspose.Cells untuk Java?**  
+Ini adalah pustaka hebat yang digunakan untuk membuat, memodifikasi, dan mengonversi file Excel secara terprogram.
 
-2. **Bagaimana cara mendapatkan lisensi untuk Aspose.Cells?**
-   - Anda dapat memperoleh uji coba gratis atau membeli lisensi penuh dari [Aspose weboldal](https://purchase.aspose.com/buy).
+**Bagaimana cara mendapatkan lisensi untuk Aspose.Cells?**  
+Anda dapat memperoleh uji coba gratis atau membeli lisensi penuh dari [Aspose weboldal](https://purchase.aspose.com/buy).
 
-3. **Dapatkah saya menggunakan font khusus di semua jenis dokumen Excel?**
-   - Ya, font khusus dapat diterapkan ke berbagai jenis dokumen selama didukung oleh Aspose.Cells.
+**Dapatkah saya menggunakan font khusus di semua jenis dokumen Excel?**  
+Ya, font khusus dapat diterapkan ke berbagai jenis dokumen selama didukung oleh Aspose.Cells.
 
-4. **Apa yang harus saya lakukan jika font tidak ditampilkan dengan benar?**
-   - Pastikan jalur berkas font sudah benar dan dapat diakses oleh aplikasi Anda.
+**Apa yang harus saya lakukan jika font tidak ditampilkan dengan benar?**  
+Pastikan jalur berkas font sudah benar dan dapat diakses oleh aplikasi Anda.
 
-5. **Apakah ada batasan jumlah font khusus yang dapat saya gunakan?**
-   - Meskipun tidak ada batasan yang jelas, perhatikan sumber daya sistem saat menggunakan banyak file font yang besar.
+**Apakah ada batasan jumlah font khusus yang dapat saya gunakan?**  
+Meskipun tidak ada batasan yang jelas, perhatikan sumber daya sistem saat menggunakan banyak file font yang besar.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

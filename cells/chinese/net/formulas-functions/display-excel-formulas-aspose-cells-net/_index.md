@@ -145,20 +145,21 @@ Aspose.Cells .NET 可以在各种实际场景中使用：
 准备好提升你的 Excel 管理技能了吗？立即尝试在你的项目中实施这些解决方案！
 
 ## 常见问题解答部分（H2）
-1. **Aspose.Cells for .NET 用于什么？**
-   - 它是一个以编程方式管理和操作 Excel 文件的库。
 
-2. **我可以仅显示特定单元格而不是整个工作表的公式吗？**
-   - 是的，通过设置 `ShowFormulas` 在工作表对象内的各个单元格范围上。
+**Aspose.Cells for .NET 用于什么？**  
+它是一个以编程方式管理和操作 Excel 文件的库。
 
-3. **如何使用 Aspose.Cells 处理大型 Excel 文件？**
-   - 通过分块处理数据并及时释放资源来优化内存使用情况。
+**我可以仅显示特定单元格而不是整个工作表的公式吗？**  
+是的，通过设置 `ShowFormulas` 在工作表对象内的各个单元格范围上。
 
-4. **有没有办法将公式的可见性恢复为值？**
-   - 简单设置 `worksheet.ShowFormulas = false;` 再次隐藏它们。
+**如何使用 Aspose.Cells 处理大型 Excel 文件？**  
+通过分块处理数据并及时释放资源来优化内存使用情况。
 
-5. **加载工作簿时有哪些常见问题？**
-   - 确保文件路径正确，并处理以下异常 `FileNotFoundException`。
+**有没有办法将公式的可见性恢复为值？**  
+简单设置 `worksheet.ShowFormulas = false;` 再次隐藏它们。
+
+**加载工作簿时有哪些常见问题？**  
+确保文件路径正确，并处理以下异常 `FileNotFoundException`。
 
 ## 资源
 - [Aspose.Cells .NET文档](https://reference.aspose.com/cells/net/)

@@ -140,20 +140,20 @@ Bir sonraki adımlar arasında Aspose.Cells'in daha gelişmiş özelliklerini ke
 
 ## SSS Bölümü
 
-1. **Hücre doğrulamasının amacı nedir?**
-   - Hücrelere girilen verilerin belirli kriterlere uygun olmasını sağlamak, veri bütünlüğünü korumak.
-   
-2. **Aspose.Cells kullanarak ondalık olmayan değerleri doğrulayabilir miyim?**
-   - Evet, metin uzunluğu veya tarih biçimleri gibi farklı doğrulama türlerini uygulayabilir ve doğrulayabilirsiniz.
+**Hücre doğrulamasının amacı nedir?**  
+Hücrelere girilen verilerin belirli kriterlere uygun olmasını sağlamak, veri bütünlüğünü korumak.
 
-3. **Tek bir hücrede birden fazla doğrulama kuralını nasıl işlerim?**
-   - Kullanın `ValidationCollection` Belirli bir hücre için birden fazla kuralı yönetmek.
+**Aspose.Cells kullanarak ondalık olmayan değerleri doğrulayabilir miyim?**  
+Evet, metin uzunluğu veya tarih biçimleri gibi farklı doğrulama türlerini uygulayabilir ve doğrulayabilirsiniz.
 
-4. **Aspose.Cells için hangi lisanslama seçenekleri mevcuttur?**
-   - Seçenekler arasında ücretsiz denemeler, değerlendirme amaçlı geçici lisanslar ve devam eden kullanım için ticari satın alımlar yer almaktadır.
+**Tek bir hücrede birden fazla doğrulama kuralını nasıl işlerim?**  
+Kullanın `ValidationCollection` Belirli bir hücre için birden fazla kuralı yönetmek.
 
-5. **Büyük Excel dosyalarıyla çalışırken performansı nasıl optimize edebilirim?**
-   - Gerekli verilere erişimi sınırlayın, belleği verimli bir şekilde yönetin ve Aspose'un optimize edilmiş yöntemlerinden yararlanın.
+**Aspose.Cells için hangi lisanslama seçenekleri mevcuttur?**  
+Seçenekler arasında ücretsiz denemeler, değerlendirme amaçlı geçici lisanslar ve devam eden kullanım için ticari satın alımlar yer almaktadır.
+
+**Büyük Excel dosyalarıyla çalışırken performansı nasıl optimize edebilirim?**  
+Gerekli verilere erişimi sınırlayın, belleği verimli bir şekilde yönetin ve Aspose'un optimize edilmiş yöntemlerinden yararlanın.
 
 ## Kaynaklar
 

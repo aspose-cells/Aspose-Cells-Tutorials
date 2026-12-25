@@ -137,16 +137,21 @@ Mostanra már alaposan ismernie kell az Aspose.Cells for Java használatát az E
 **Cselekvésre ösztönzés:** Próbálja ki ezt a megoldást még ma az adatkészleteivel, és nézze meg a különbséget!
 
 ## GYIK szekció
-1. **Hogyan kezelhetek nagy Excel fájlokat anélkül, hogy elfogyna a memória?** 
-   - Használja a kötegelt feldolgozást és optimalizálja a Java memóriabeállításait az erőforrások hatékony kezelése érdekében.
-2. **Törölhetek üres sorokat is az Aspose.Cells segítségével?**
-   - Igen, használd a `deleteBlankRows()` módszer hasonló, mint `deleteBlankColumns()` a sorkezeléshez.
-3. **Mit tegyek, ha hibákat tapasztalok a megvalósítás során?**
-   - Ellenőrizze a függőségeket, a fájlelérési utakat, és győződjön meg arról, hogy a megfelelő könyvtárverziókat használja. Tekintse meg a következőt: [Aspose dokumentáció](https://reference.aspose.com/cells/java/) útmutatásért.
-4. **Az Aspose.Cells kompatibilis az összes Excel formátummal?**
-   - Igen, különféle formátumokat támogat, beleértve az XLSX, XLS, CSV és egyebeket.
-5. **Hol találok támogatást, ha segítségre van szükségem?**
-   - Látogassa meg a [Aspose fórumok](https://forum.aspose.com/c/cells/9) közösségi segítségért, vagy közvetlenül az Aspose ügyfélszolgálatával való kapcsolatfelvételhez.
+
+**Hogyan kezelhetek nagy Excel fájlokat anélkül, hogy elfogyna a memória?**  
+Használja a kötegelt feldolgozást és optimalizálja a Java memóriabeállításait az erőforrások hatékony kezelése érdekében.
+
+**Törölhetek üres sorokat is az Aspose.Cells segítségével?**  
+Igen, használd a `deleteBlankRows()` módszer hasonló, mint `deleteBlankColumns()` a sorkezeléshez.
+
+**Mit tegyek, ha hibákat tapasztalok a megvalósítás során?**  
+Ellenőrizze a függőségeket, a fájlelérési utakat, és győződjön meg arról, hogy a megfelelő könyvtárverziókat használja. Tekintse meg a következőt: [Aspose dokumentáció](https://reference.aspose.com/cells/java/) útmutatásért.
+
+**Az Aspose.Cells kompatibilis az összes Excel formátummal?**  
+Igen, különféle formátumokat támogat, beleértve az XLSX, XLS, CSV és egyebeket.
+
+**Hol találok támogatást, ha segítségre van szükségem?**  
+Látogassa meg a [Aspose fórumok](https://forum.aspose.com/c/cells/9) közösségi segítségért, vagy közvetlenül az Aspose ügyfélszolgálatával való kapcsolatfelvételhez.
 
 ## Erőforrás
 - **Dokumentáció:** Részletes útmutatók megtekintése itt: [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

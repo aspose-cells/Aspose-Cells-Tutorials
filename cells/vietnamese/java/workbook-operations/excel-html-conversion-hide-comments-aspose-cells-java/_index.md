@@ -135,16 +135,20 @@ Bạn đã học cách tải sổ làm việc Excel, cấu hình tùy chọn lư
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để xử lý các bảng tính Excel lớn bằng Aspose.Cells?**
-   - Sử dụng các kỹ thuật quản lý bộ nhớ hiệu quả, chẳng hạn như vứt bỏ đồ vật sau khi sử dụng.
-2. **Tôi có thể tùy chỉnh thêm tùy chọn lưu HTML không?**
-   - Vâng, khám phá `HtmlSaveOptions` để có thêm các cấu hình như kiểu CSS và thẻ meta.
-3. **Nếu tệp Excel của tôi có các công thức cần được lưu giữ trong HTML thì sao?**
-   - Đảm bảo kết quả công thức có thể nhìn thấy được bằng cách đánh giá sổ làm việc trước khi chuyển đổi.
-4. **Làm thế nào tôi có thể có được giấy phép vĩnh viễn cho Aspose.Cells?**
-   - Thăm nom [Trang mua hàng của Aspose](https://purchase.aspose.com/buy) để khám phá các lựa chọn cấp phép.
-5. **Phải làm sao nếu tệp HTML đầu ra của tôi không hiển thị đúng trên trình duyệt?**
-   - Kiểm tra khả năng tương thích của trình duyệt và đảm bảo tùy chọn lưu HTML của bạn được thiết lập phù hợp.
+**Làm thế nào để xử lý các bảng tính Excel lớn bằng Aspose.Cells?**  
+Sử dụng các kỹ thuật quản lý bộ nhớ hiệu quả, chẳng hạn như vứt bỏ đồ vật sau khi sử dụng.
+
+**Tôi có thể tùy chỉnh thêm tùy chọn lưu HTML không?**  
+Vâng, khám phá `HtmlSaveOptions` để có thêm các cấu hình như kiểu CSS và thẻ meta.
+
+**Nếu tệp Excel của tôi có các công thức cần được lưu giữ trong HTML thì sao?**  
+Đảm bảo kết quả công thức có thể nhìn thấy được bằng cách đánh giá sổ làm việc trước khi chuyển đổi.
+
+**Làm thế nào tôi có thể có được giấy phép vĩnh viễn cho Aspose.Cells?**  
+Thăm nom [Trang mua hàng của Aspose](https://purchase.aspose.com/buy) để khám phá các lựa chọn cấp phép.
+
+**Phải làm sao nếu tệp HTML đầu ra của tôi không hiển thị đúng trên trình duyệt?**  
+Kiểm tra khả năng tương thích của trình duyệt và đảm bảo tùy chọn lưu HTML của bạn được thiết lập phù hợp.
 
 ## Tài nguyên
 

@@ -116,16 +116,21 @@ Bu kılavuz, çalışma kitaplarını XLSB biçiminde kaydetmek için Aspose.Cel
 Bu teknikleri bugün uygulamaya çalışın ve Excel dosyalarını .NET'te yönetme şeklinizi geliştirin!
 
 ## SSS Bölümü
-1. **XLSB formatı nedir?**
-   - XLSB veya Excel İkili Çalışma Kitabı, dosya boyutunu küçültmek ve performansı artırmak için Excel 2007 ile tanıtılan bir ikili biçimdir.
-2. **Çalışma sayfalarını ayrı ayrı XLSB olarak kaydedebilir miyim?**
-   - Evet, XLSB biçiminde kaydetmeden önce her sayfa için ayrı çalışma kitabı örnekleri oluşturarak tek tek sayfaları kaydedebilirsiniz.
-3. **Aspose.Cells'i kullanmak ücretsiz mi?**
-   - Deneme sürümü mevcut ancak tam işlevsellik ve ticari kullanım için lisans gerekiyor.
-4. **XLSB, geleneksel XLSX formatından nasıl farklıdır?**
-   - XLSB dosyaları ikili yapılarından dolayı XLSX'ten genellikle daha küçüktür ve daha hızlı yüklenir.
-5. **XLSB olarak kaydederken karşılaşılan yaygın sorunlar nelerdir?**
-   - Özellikle formüller ve makrolar açısından verilerinizin Excel'in özelliklerine uygun olduğundan emin olun; bunlar XLSB biçiminde aynı şekilde çalışmayabilir.
+
+**XLSB formatı nedir?**  
+XLSB veya Excel İkili Çalışma Kitabı, dosya boyutunu küçültmek ve performansı artırmak için Excel 2007 ile tanıtılan bir ikili biçimdir.
+
+**Çalışma sayfalarını ayrı ayrı XLSB olarak kaydedebilir miyim?**  
+Evet, XLSB biçiminde kaydetmeden önce her sayfa için ayrı çalışma kitabı örnekleri oluşturarak tek tek sayfaları kaydedebilirsiniz.
+
+**Aspose.Cells'i kullanmak ücretsiz mi?**  
+Deneme sürümü mevcut ancak tam işlevsellik ve ticari kullanım için lisans gerekiyor.
+
+**XLSB, geleneksel XLSX formatından nasıl farklıdır?**  
+XLSB dosyaları ikili yapılarından dolayı XLSX'ten genellikle daha küçüktür ve daha hızlı yüklenir.
+
+**XLSB olarak kaydederken karşılaşılan yaygın sorunlar nelerdir?**  
+Özellikle formüller ve makrolar açısından verilerinizin Excel'in özelliklerine uygun olduğundan emin olun; bunlar XLSB biçiminde aynı şekilde çalışmayabilir.
 
 ## Kaynaklar
 Aspose.Cells for .NET hakkında daha fazla bilgi için:

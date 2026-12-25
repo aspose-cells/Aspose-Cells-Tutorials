@@ -154,20 +154,20 @@ Készen állsz a mélyebb elmélyülésre? Próbáld ki ezeket a megoldásokat a
 
 ## GYIK szekció
 
-1. **Mire használják az Aspose.Cells for Java-t?**
-   - Ez egy hatékony könyvtár, amely Excel-fájlok programozott létrehozására, módosítására és konvertálására szolgál.
+**Mire használják az Aspose.Cells for Java-t?**  
+Ez egy hatékony könyvtár, amely Excel-fájlok programozott létrehozására, módosítására és konvertálására szolgál.
 
-2. **Hogyan alkalmazhatok más típusú szűrőket az Aspose.Cells segítségével?**
-   - Használd a `custom` módszer különböző `FilterOperatorType` olyan értékek, mint `CONTAINS`, `ENDS_WITH`, stb.
+**Hogyan alkalmazhatok más típusú szűrőket az Aspose.Cells segítségével?**  
+Használd a `custom` módszer különböző `FilterOperatorType` olyan értékek, mint `CONTAINS`, `ENDS_WITH`, stb.
 
-3. **Használhatom az Aspose.Cells-t Java-ban felhőalapú környezetben?**
-   - Igen, integrálható felhőalapú alkalmazásokba virtuális gépek vagy Java-t támogató konténerek segítségével.
+**Használhatom az Aspose.Cells-t Java-ban felhőalapú környezetben?**  
+Igen, integrálható felhőalapú alkalmazásokba virtuális gépek vagy Java-t támogató konténerek segítségével.
 
-4. **Milyen gyakori problémák merülhetnek fel a szűrők beállításakor, és hogyan oldhatom meg őket?**
-   - Győződjön meg arról, hogy a megfelelő cellatartomány van megadva. Ellenőrizze a szűrőfeltételeket az adattípusok pontos egyezése érdekében.
+**Milyen gyakori problémák merülhetnek fel a szűrők beállításakor, és hogyan oldhatom meg őket?**  
+Győződjön meg arról, hogy a megfelelő cellatartomány van megadva. Ellenőrizze a szűrőfeltételeket az adattípusok pontos egyezése érdekében.
 
-5. **Ingyenesen elérhető az Aspose.Cells Java-hoz?**
-   - Létezik egy próbaverzió korlátozásokkal, de a teljes funkcionalitás eléréséhez licencet kell vásárolni.
+**Ingyenesen elérhető az Aspose.Cells Java-hoz?**  
+Létezik egy próbaverzió korlátozásokkal, de a teljes funkcionalitás eléréséhez licencet kell vásárolni.
 
 ## Erőforrás
 

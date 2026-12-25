@@ -152,20 +152,20 @@ Pronto para automatizar suas tarefas do Excel? Implemente o Aspose.Cells em seus
 
 ## Seção de perguntas frequentes
 
-1. **Qual é o benefício de usar o Aspose.Cells para .NET?**
-   - Automatiza as operações do Excel, reduz cargas de trabalho manuais e fornece recursos robustos de manipulação de dados.
+**Qual é o benefício de usar o Aspose.Cells para .NET?**  
+Automatiza as operações do Excel, reduz cargas de trabalho manuais e fornece recursos robustos de manipulação de dados.
 
-2. **Como lidar com grandes conjuntos de dados com o Aspose.Cells?**
-   - Utilize recursos de gerenciamento de memória e otimize fontes de dados para processar grandes volumes de dados com eficiência.
+**Como lidar com grandes conjuntos de dados com o Aspose.Cells?**  
+Utilize recursos de gerenciamento de memória e otimize fontes de dados para processar grandes volumes de dados com eficiência.
 
-3. **O Aspose.Cells pode ser integrado a outros aplicativos?**
-   - Sim, ele pode ser integrado a aplicativos .NET ou usado junto com bancos de dados e sistemas de CRM para um fluxo de dados perfeito.
+**O Aspose.Cells pode ser integrado a outros aplicativos?**  
+Sim, ele pode ser integrado a aplicativos .NET ou usado junto com bancos de dados e sistemas de CRM para um fluxo de dados perfeito.
 
-4. **Que suporte está disponível se eu tiver problemas?**
-   - Acesse fóruns da comunidade, documentação detalhada e opções de suporte direto pelo site da Aspose.
+**Que suporte está disponível se eu tiver problemas?**  
+Acesse fóruns da comunidade, documentação detalhada e opções de suporte direto pelo site da Aspose.
 
-5. **Existe algum custo para usar o Aspose.Cells?**
-   - Um teste gratuito está disponível, com opções de licenças temporárias ou completas, de acordo com suas necessidades.
+**Existe algum custo para usar o Aspose.Cells?**  
+Um teste gratuito está disponível, com opções de licenças temporárias ou completas, de acordo com suas necessidades.
 
 ## Recursos
 

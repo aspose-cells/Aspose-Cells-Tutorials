@@ -100,16 +100,22 @@ Ahora sabe cómo cargar, configurar y guardar libros de Excel como archivos CSV 
 **Próximos pasos:**
 Explore más funciones de Aspose.Cells, como la manipulación de datos y el formato avanzado, para mejorar la funcionalidad.
 ## Sección de preguntas frecuentes
-1. **¿Cómo manejo archivos grandes con Aspose.Cells?**
-   - Utilice API de transmisión y optimice el uso de la memoria eliminando recursos rápidamente.
-2. **¿Puedo utilizar Aspose.Cells sin una licencia para producción?**
-   - Se requiere una licencia comercial para la producción; comience con una prueba para explorar las capacidades.
-3. **¿Cómo manejo diferentes delimitadores CSV?**
-   - Configurar `TxtSaveOptions` utilizando métodos como `setSeparator(';')`.
-4. **¿Qué pasa si mi libro de trabajo contiene fórmulas?**
-   - Aspose.Cells calculará y exportará los resultados de las fórmulas al guardarlas en formatos de texto.
-5. **¿Puedo personalizar el formato de celda durante la conversión?**
-   - Sí, explore opciones adicionales dentro de Aspose.Cells para el estilo y la presentación de datos.
+
+**¿Cómo manejo archivos grandes con Aspose.Cells?**  
+Utilice API de transmisión y optimice el uso de la memoria eliminando recursos rápidamente.
+
+**¿Puedo utilizar Aspose.Cells sin una licencia para producción?**  
+Se requiere una licencia comercial para la producción; comience con una prueba para explorar las capacidades.
+
+**¿Cómo manejo diferentes delimitadores CSV?**  
+Configurar `TxtSaveOptions` utilizando métodos como `setSeparator(';')`.
+
+**¿Qué pasa si mi libro de trabajo contiene fórmulas?**  
+Aspose.Cells calculará y exportará los resultados de las fórmulas al guardarlas en formatos de texto.
+
+**¿Puedo personalizar el formato de celda durante la conversión?**  
+Sí, explore opciones adicionales dentro de Aspose.Cells para el estilo y la presentación de datos.
+
 ## Recursos
 - [Documentación de Aspose.Cells](https://reference.aspose.com/cells/java/)
 - [Descargar Aspose.Cells](https://releases.aspose.com/cells/java/)

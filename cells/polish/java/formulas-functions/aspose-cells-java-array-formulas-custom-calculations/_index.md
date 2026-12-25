@@ -211,16 +211,21 @@ Opanowałeś już ustawianie formuł tablicowych, stosowanie stylów liczbowych,
 Gotowy na kolejny krok? Zanurz się w bardziej zaawansowanych tematach lub zintegruj te rozwiązania ze swoimi obecnymi projektami!
 
 ## Sekcja FAQ
-1. **Czym jest formuła tablicowa w programie Excel?**
-   - Formuły tablicowe wykonują wielokrotne obliczenia na jednym lub większej liczbie elementów w zakresie.
-2. **Jak stosować style liczbowe za pomocą Aspose.Cells?**
-   - Użyj `setNumber` metodę na obiekcie stylu komórki, aby go sformatować.
-3. **Czy mogę dostosować logikę obliczeń za pomocą Aspose.Cells?**
-   - Tak, poprzez skonfigurowanie funkcji niestandardowych i użycie `CalculationOptions`.
-4. **Jakie są korzyści z trybu obliczeń ręcznych?**
-   - Poprawia wydajność, zapobiegając niepotrzebnym przeliczeniom.
-5. **Jak zapisać skoroszyt w formacie PDF za pomocą Aspose.Cells?**
-   - Użyj `save` metodę z odpowiednim rozszerzeniem pliku (`.pdf`).
+
+**Czym jest formuła tablicowa w programie Excel?**  
+Formuły tablicowe wykonują wielokrotne obliczenia na jednym lub większej liczbie elementów w zakresie.
+
+**Jak stosować style liczbowe za pomocą Aspose.Cells?**  
+Użyj `setNumber` metodę na obiekcie stylu komórki, aby go sformatować.
+
+**Czy mogę dostosować logikę obliczeń za pomocą Aspose.Cells?**  
+Tak, poprzez skonfigurowanie funkcji niestandardowych i użycie `CalculationOptions`.
+
+**Jakie są korzyści z trybu obliczeń ręcznych?**  
+Poprawia wydajność, zapobiegając niepotrzebnym przeliczeniom.
+
+**Jak zapisać skoroszyt w formacie PDF za pomocą Aspose.Cells?**  
+Użyj `save` metodę z odpowiednim rozszerzeniem pliku (`.pdf`).
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/java/)

@@ -193,17 +193,17 @@ Bây giờ bạn đã thành thạo việc tạo, sao chép và xóa các phạm
 
 ## Phần Câu hỏi thường gặp (H2)
 
-1. **Aspose.Cells là gì?**
-   - Một thư viện cho phép các nhà phát triển quản lý các tệp Excel theo chương trình mà không cần cài đặt Microsoft Office.
+**Aspose.Cells là gì?**  
+Một thư viện cho phép các nhà phát triển quản lý các tệp Excel theo chương trình mà không cần cài đặt Microsoft Office.
 
-2. **Tôi có thể sử dụng Aspose.Cells với các ngôn ngữ lập trình khác không?**
-   - Có, nó hỗ trợ .NET, Java, C++ và nhiều ngôn ngữ khác, giúp nó trở nên linh hoạt trên nhiều nền tảng.
+**Tôi có thể sử dụng Aspose.Cells với các ngôn ngữ lập trình khác không?**  
+Có, nó hỗ trợ .NET, Java, C++ và nhiều ngôn ngữ khác, giúp nó trở nên linh hoạt trên nhiều nền tảng.
 
-3. **Làm thế nào để xử lý các tập dữ liệu lớn một cách hiệu quả?**
-   - Sử dụng các thao tác hàng loạt và quản lý việc sử dụng bộ nhớ cẩn thận để duy trì hiệu suất.
+**Làm thế nào để xử lý các tập dữ liệu lớn một cách hiệu quả?**  
+Sử dụng các thao tác hàng loạt và quản lý việc sử dụng bộ nhớ cẩn thận để duy trì hiệu suất.
 
-4. **Có hỗ trợ nhiều định dạng Excel khác nhau không?**
-   - Có, Aspose.Cells hỗ trợ nhiều định dạng tệp Excel bao gồm XLSX, XLS, CSV, v.v.
+**Có hỗ trợ nhiều định dạng Excel khác nhau không?**  
+Có, Aspose.Cells hỗ trợ nhiều định dạng tệp Excel bao gồm XLSX, XLS, CSV, v.v.
 
-5. **Tôi có thể tìm thêm tài nguyên hoặc sự trợ giúp của cộng đồng ở đâu?**
-   - Ghé thăm [Tài liệu Aspose.Cells](https://docs.aspose.com/cells/java/) và tham gia cùng họ [diễn đàn cộng đồng](https://forum.aspose.com/).
+**Tôi có thể tìm thêm tài nguyên hoặc sự trợ giúp của cộng đồng ở đâu?**  
+Ghé thăm [Tài liệu Aspose.Cells](https://docs.aspose.com/cells/java/) và tham gia cùng họ [diễn đàn cộng đồng](https://forum.aspose.com/).

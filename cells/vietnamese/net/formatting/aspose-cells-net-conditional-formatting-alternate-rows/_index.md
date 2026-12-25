@@ -161,20 +161,20 @@ Thử nghiệm với các kiểu và điều kiện khác nhau để tùy chỉn
 
 ## Phần Câu hỏi thường gặp (H2)
 
-1. **Aspose.Cells dành cho .NET là gì?**
-   - Một thư viện để quản lý các tệp Excel theo chương trình, cung cấp nhiều chức năng bao gồm định dạng có điều kiện.
+**Aspose.Cells dành cho .NET là gì?**  
+Một thư viện để quản lý các tệp Excel theo chương trình, cung cấp nhiều chức năng bao gồm định dạng có điều kiện.
 
-2. **Làm thế nào để cài đặt Aspose.Cells?**
-   - Sử dụng trình quản lý gói NuGet hoặc .NET CLI như mô tả trong phần thiết lập.
+**Làm thế nào để cài đặt Aspose.Cells?**  
+Sử dụng trình quản lý gói NuGet hoặc .NET CLI như mô tả trong phần thiết lập.
 
-3. **Tôi có thể áp dụng các kiểu khác nhau cho các hàng xen kẽ không?**
-   - Có, tùy chỉnh `Style` đối tượng có nhiều thuộc tính khác nhau như màu phông chữ và kiểu mẫu.
+**Tôi có thể áp dụng các kiểu khác nhau cho các hàng xen kẽ không?**  
+Có, tùy chỉnh `Style` đối tượng có nhiều thuộc tính khác nhau như màu phông chữ và kiểu mẫu.
 
-4. **Một số vấn đề thường gặp khi áp dụng định dạng có điều kiện là gì?**
-   - Công thức hoặc đường dẫn không chính xác có thể dẫn đến lỗi; hãy đảm bảo tất cả các tham số được thiết lập chính xác.
+**Một số vấn đề thường gặp khi áp dụng định dạng có điều kiện là gì?**  
+Công thức hoặc đường dẫn không chính xác có thể dẫn đến lỗi; hãy đảm bảo tất cả các tham số được thiết lập chính xác.
 
-5. **Làm thế nào để mở rộng chức năng này cho những tình huống phức tạp hơn?**
-   - Khám phá tài liệu Aspose.Cells để biết các tính năng nâng cao như xác thực dữ liệu, tạo biểu đồ và bảng tổng hợp.
+**Làm thế nào để mở rộng chức năng này cho những tình huống phức tạp hơn?**  
+Khám phá tài liệu Aspose.Cells để biết các tính năng nâng cao như xác thực dữ liệu, tạo biểu đồ và bảng tổng hợp.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/)

@@ -172,16 +172,20 @@ Je hebt het gebruik van slimme markeringen met een aangepaste gegevensbron onder
 
 ## FAQ-sectie
 
-1. **Hoe los ik fouten met slimme markers op?**
-   - Controleer de namen van de markers op typefouten en zorg dat alle gegevensvelden correct zijn toegewezen.
-2. **Kan ik andere gegevensbronnen gebruiken met slimme markeringen?**
-   - Ja, u kunt deze aanpak gebruiken om met arrays, databases of web-API's te werken.
-3. **Is er een limiet aan het aantal slimme markers per werkblad?**
-   - Praktische beperkingen zijn afhankelijk van de systeembronnen; Aspose.Cells kan grote datasets efficiënt verwerken.
-4. **Wat als ik rapporten in PDF-formaat moet genereren in plaats van in Excel?**
-   - Aspose.Cells ondersteunt het opslaan van documenten in verschillende formaten, waaronder PDF. Raadpleeg de documentatie voor conversieopties.
-5. **Hoe kan ik rapporten nog verder personaliseren met Aspose.Cells?**
-   - Ontdek functies zoals voorwaardelijke opmaak, formules en grafiekintegratie om uw rapporten te verrijken.
+**Hoe los ik fouten met slimme markers op?**  
+Controleer de namen van de markers op typefouten en zorg dat alle gegevensvelden correct zijn toegewezen.
+
+**Kan ik andere gegevensbronnen gebruiken met slimme markeringen?**  
+Ja, u kunt deze aanpak gebruiken om met arrays, databases of web-API's te werken.
+
+**Is er een limiet aan het aantal slimme markers per werkblad?**  
+Praktische beperkingen zijn afhankelijk van de systeembronnen; Aspose.Cells kan grote datasets efficiënt verwerken.
+
+**Wat als ik rapporten in PDF-formaat moet genereren in plaats van in Excel?**  
+Aspose.Cells ondersteunt het opslaan van documenten in verschillende formaten, waaronder PDF. Raadpleeg de documentatie voor conversieopties.
+
+**Hoe kan ik rapporten nog verder personaliseren met Aspose.Cells?**  
+Ontdek functies zoals voorwaardelijke opmaak, formules en grafiekintegratie om uw rapporten te verrijken.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/cells/net/)

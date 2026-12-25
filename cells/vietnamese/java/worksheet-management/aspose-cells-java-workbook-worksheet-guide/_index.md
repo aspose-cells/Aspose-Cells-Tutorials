@@ -196,13 +196,18 @@ Bằng cách nắm vững các tính năng thiết yếu này của Aspose.Cells
 Khám phá sâu hơn bằng cách tìm hiểu sâu hơn về Aspose.Cells [tài liệu](https://reference.aspose.com/cells/java/) hoặc thử tích hợp nó với các hệ thống Java khác để tăng cường chức năng.
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Cells dành cho Java là gì?**
-   - Đây là thư viện mạnh mẽ để quản lý các tệp Excel trong các ứng dụng Java, tạo điều kiện thuận lợi cho việc thao tác dữ liệu và tự động hóa các tác vụ.
-2. **Làm thế nào để đặt tiêu đề in bằng Aspose.Cells?**
-   - Sử dụng `PageSetup.setPrintTitleColumns()` Và `setPrintTitleRows()` phương pháp xác định cột và hàng làm tiêu đề in.
-3. **Aspose.Cells có thể xử lý các tệp Excel lớn một cách hiệu quả không?**
-   - Có, nếu quản lý tài nguyên hợp lý và tuân thủ các biện pháp tốt nhất về sử dụng bộ nhớ.
-4. **Một số trường hợp sử dụng phổ biến của Aspose.Cells trong Java là gì?**
-   - Báo cáo tài chính, xuất dữ liệu và tạo mẫu động là những ứng dụng phổ biến.
-5. **Làm thế nào tôi có thể khắc phục sự cố với Aspose.Cells?**
-   - Tham khảo [tài liệu chính thức](https://reference.aspose.com/cells/java/) hoặc tìm kiếm sự hỗ trợ từ các diễn đàn cộng đồng.
+
+**Aspose.Cells dành cho Java là gì?**  
+Đây là thư viện mạnh mẽ để quản lý các tệp Excel trong các ứng dụng Java, tạo điều kiện thuận lợi cho việc thao tác dữ liệu và tự động hóa các tác vụ.
+
+**Làm thế nào để đặt tiêu đề in bằng Aspose.Cells?**  
+Sử dụng `PageSetup.setPrintTitleColumns()` Và `setPrintTitleRows()` phương pháp xác định cột và hàng làm tiêu đề in.
+
+**Aspose.Cells có thể xử lý các tệp Excel lớn một cách hiệu quả không?**  
+Có, nếu quản lý tài nguyên hợp lý và tuân thủ các biện pháp tốt nhất về sử dụng bộ nhớ.
+
+**Một số trường hợp sử dụng phổ biến của Aspose.Cells trong Java là gì?**  
+Báo cáo tài chính, xuất dữ liệu và tạo mẫu động là những ứng dụng phổ biến.
+
+**Làm thế nào tôi có thể khắc phục sự cố với Aspose.Cells?**  
+Tham khảo [tài liệu chính thức](https://reference.aspose.com/cells/java/) hoặc tìm kiếm sự hỗ trợ từ các diễn đàn cộng đồng.

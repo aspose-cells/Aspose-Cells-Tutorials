@@ -143,16 +143,21 @@ Du har nu bemästrat hur man infogar och tar bort rader i Excel-arbetsböcker me
 För vidare utforskning kan du överväga att dyka in i andra funktioner som erbjuds av Aspose.Cells eller integrera det med ytterligare system som databaser eller webbapplikationer.
 
 ## FAQ-sektion
-1. **Vilken .NET-version krävs minst?**
-   - Aspose.Cells stöder .NET Framework 4.0 och senare versioner, inklusive .NET Core.
-2. **Hur hanterar jag stora Excel-filer effektivt?**
-   - Använd strömningsmetoder som tillhandahålls av Aspose.Cells för att hantera minnesanvändningen effektivt.
-3. **Kan jag hantera flera arbetsblad samtidigt?**
-   - Ja, iterera igenom `Worksheets` samling för att komma åt och ändra varje ark efter behov.
-4. **Finns det stöd för olika Excel-format?**
-   - Aspose.Cells stöder olika format, inklusive XLSX, XLSM och CSV.
-5. **Var kan jag hitta mer avancerade exempel på hur man använder Aspose.Cells?**
-   - Besök [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/) för omfattande guider och exempel.
+
+**Vilken .NET-version krävs minst?**  
+Aspose.Cells stöder .NET Framework 4.0 och senare versioner, inklusive .NET Core.
+
+**Hur hanterar jag stora Excel-filer effektivt?**  
+Använd strömningsmetoder som tillhandahålls av Aspose.Cells för att hantera minnesanvändningen effektivt.
+
+**Kan jag hantera flera arbetsblad samtidigt?**  
+Ja, iterera igenom `Worksheets` samling för att komma åt och ändra varje ark efter behov.
+
+**Finns det stöd för olika Excel-format?**  
+Aspose.Cells stöder olika format, inklusive XLSX, XLSM och CSV.
+
+**Var kan jag hitta mer avancerade exempel på hur man använder Aspose.Cells?**  
+Besök [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/) för omfattande guider och exempel.
 
 ## Resurser
 - **Dokumentation:** Utforska detaljerade guider på [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/).

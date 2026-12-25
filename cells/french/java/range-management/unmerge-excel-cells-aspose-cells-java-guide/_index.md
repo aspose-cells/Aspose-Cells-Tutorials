@@ -147,16 +147,21 @@ Vous maîtrisez désormais le processus de fusion de cellules avec Aspose.Cells 
 Prêt à développer vos compétences ? Essayez d'implémenter cette solution dans votre prochain projet !
 
 ## Section FAQ
-1. **Quelle est l’utilisation principale d’Aspose.Cells pour Java ?**
-   - Il est utilisé pour lire, écrire et manipuler des fichiers Excel par programmation.
-2. **Puis-je annuler la fusion de toutes les cellules à la fois ?**
-   - Oui, en itérant sur toutes les zones de cellules fusionnées comme indiqué dans ce guide.
-3. **Comment gérer efficacement les fichiers Excel volumineux ?**
-   - Optimisez l’utilisation de la mémoire en traitant les données en segments plus petits.
-4. **Une licence est-elle requise pour utiliser Aspose.Cells Java ?**
-   - Un essai gratuit est disponible ; cependant, pour une utilisation intensive, l'obtention d'une licence est recommandée.
-5. **Où puis-je trouver plus de ressources sur Aspose.Cells ?**
-   - Visitez le [Documentation Aspose](https://reference.aspose.com/cells/java/) pour des guides et des exemples complets.
+
+**Quelle est l’utilisation principale d’Aspose.Cells pour Java ?**  
+Il est utilisé pour lire, écrire et manipuler des fichiers Excel par programmation.
+
+**Puis-je annuler la fusion de toutes les cellules à la fois ?**  
+Oui, en itérant sur toutes les zones de cellules fusionnées comme indiqué dans ce guide.
+
+**Comment gérer efficacement les fichiers Excel volumineux ?**  
+Optimisez l’utilisation de la mémoire en traitant les données en segments plus petits.
+
+**Une licence est-elle requise pour utiliser Aspose.Cells Java ?**  
+Un essai gratuit est disponible ; cependant, pour une utilisation intensive, l'obtention d'une licence est recommandée.
+
+**Où puis-je trouver plus de ressources sur Aspose.Cells ?**  
+Visitez le [Documentation Aspose](https://reference.aspose.com/cells/java/) pour des guides et des exemples complets.
 
 ## Ressources
 - **Documentation:** Explorez des guides détaillés sur [Documentation Aspose](https://reference.aspose.com/cells/java/).

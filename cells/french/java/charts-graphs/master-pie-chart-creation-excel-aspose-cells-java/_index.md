@@ -165,9 +165,12 @@ Pour optimiser les performances :
 En suivant ce guide, vous avez appris à créer, configurer et personnaliser des graphiques à secteurs dans Excel avec Aspose.Cells pour Java. Cette puissante bibliothèque permet aux développeurs d'intégrer facilement des fonctionnalités avancées de tableur à leurs applications Java.
 Pour une exploration plus approfondie, envisagez d'explorer d'autres types de graphiques ou d'étendre vos capacités de manipulation de données avec des fonctionnalités supplémentaires offertes par Aspose.Cells.
 ## Section FAQ
-1. **Puis-je utiliser Aspose.Cells gratuitement ?**
-   - Oui, un essai gratuit est disponible. Pour accéder à toutes les fonctionnalités sans limitation, vous pouvez demander une licence temporaire.
-2. **Est-il possible de créer d’autres types de graphiques à l’aide d’Aspose.Cells ?**
-   - Absolument ! Vous pouvez créer des graphiques à barres, des graphiques linéaires et bien plus encore en ajustant `ChartType`.
-3. **Comment gérer de grands ensembles de données dans Excel avec Java ?**
-   - Utilisez des techniques de chargement de données efficaces et envisagez le streaming pour les fichiers très volumineux.
+
+**Puis-je utiliser Aspose.Cells gratuitement ?**  
+Oui, un essai gratuit est disponible. Pour accéder à toutes les fonctionnalités sans limitation, vous pouvez demander une licence temporaire.
+
+**Est-il possible de créer d’autres types de graphiques à l’aide d’Aspose.Cells ?**  
+Absolument ! Vous pouvez créer des graphiques à barres, des graphiques linéaires et bien plus encore en ajustant `ChartType`.
+
+**Comment gérer de grands ensembles de données dans Excel avec Java ?**  
+Utilisez des techniques de chargement de données efficaces et envisagez le streaming pour les fichiers très volumineux.

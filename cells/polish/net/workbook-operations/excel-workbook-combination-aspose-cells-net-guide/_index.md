@@ -139,16 +139,21 @@ Dzięki temu przewodnikowi nauczyłeś się definiować, otwierać, łączyć i 
 Aby jeszcze bardziej poszerzyć swoją wiedzę, poznaj więcej funkcji pakietu Aspose.Cells lub zintegruj go z innymi bibliotekami, aby uzyskać kompleksowe rozwiązania. 
 
 ## Sekcja FAQ
-1. **Jakie jest główne zastosowanie Aspose.Cells w środowisku .NET?**
-   - Służy do programowego zarządzania i manipulowania plikami Excela w aplikacjach .NET.
-2. **Czy mogę połączyć więcej niż dwa skoroszyty jednocześnie?**
-   - Tak, możesz przejść przez wiele pętli `Workbook` obiekty i łączyć je sekwencyjnie.
-3. **A co jeśli ścieżka do pliku wyjściowego nie istnieje?**
-   - Przed zapisaniem lub utworzeniem programowo upewnij się, że katalog istnieje `Directory.CreateDirectory(outputDir);`.
-4. **Jak obsługiwać wyjątki podczas operacji na skoroszycie?**
-   - Zaimplementuj bloki try-catch wokół krytycznych sekcji kodu, aby płynnie zarządzać potencjalnymi błędami.
-5. **Czy podczas pracy z dużymi skoroszytami należy brać pod uwagę kwestie zarządzania pamięcią?**
-   - Tak, należy pozbyć się przedmiotów bezzwłocznie i w razie potrzeby rozważyć przetwarzanie ich w mniejszych partiach.
+
+**Jakie jest główne zastosowanie Aspose.Cells w środowisku .NET?**  
+Służy do programowego zarządzania i manipulowania plikami Excela w aplikacjach .NET.
+
+**Czy mogę połączyć więcej niż dwa skoroszyty jednocześnie?**  
+Tak, możesz przejść przez wiele pętli `Workbook` obiekty i łączyć je sekwencyjnie.
+
+**A co jeśli ścieżka do pliku wyjściowego nie istnieje?**  
+Przed zapisaniem lub utworzeniem programowo upewnij się, że katalog istnieje `Directory.CreateDirectory(outputDir);`.
+
+**Jak obsługiwać wyjątki podczas operacji na skoroszycie?**  
+Zaimplementuj bloki try-catch wokół krytycznych sekcji kodu, aby płynnie zarządzać potencjalnymi błędami.
+
+**Czy podczas pracy z dużymi skoroszytami należy brać pod uwagę kwestie zarządzania pamięcią?**  
+Tak, należy pozbyć się przedmiotów bezzwłocznie i w razie potrzeby rozważyć przetwarzanie ich w mniejszych partiach.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells dla .NET](https://reference.aspose.com/cells/net/)

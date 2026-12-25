@@ -154,20 +154,20 @@ Az útmutató követésével most már rendelkezik az eszközökkel egyéni szá
 
 ## GYIK szekció
 
-1. **Mi az a Számítási Monitor?**
-   - Egy eszköz az Excel-képletek újraszámításának szabályozására, lehetővé téve az egyes cellák vagy munkalapok optimalizálását.
+**Mi az a Számítási Monitor?**  
+Egy eszköz az Excel-képletek újraszámításának szabályozására, lehetővé téve az egyes cellák vagy munkalapok optimalizálását.
 
-2. **Hogyan kezeljem a többszörös cellakapcsolat-megszakításokat?**
-   - Nyújtsa ki a `if` állapotban `BeforeCalculate` további cellák egyeztetéséhez logikai operátorok, például `||`.
+**Hogyan kezeljem a többszörös cellakapcsolat-megszakításokat?**  
+Nyújtsa ki a `if` állapotban `BeforeCalculate` további cellák egyeztetéséhez logikai operátorok, például `||`.
 
-3. **Az Aspose.Cells hatékonyan tudja kezelni a nagy munkafüzeteket?**
-   - Igen, megfelelő memóriakezelési és optimalizálási technikákkal.
+**Az Aspose.Cells hatékonyan tudja kezelni a nagy munkafüzeteket?**  
+Igen, megfelelő memóriakezelési és optimalizálási technikákkal.
 
-4. **Hol találok további példákat az Aspose.Cells használatára?**
-   - A [Aspose dokumentáció](https://reference.aspose.com/cells/net/) átfogó útmutatókat és kódmintákat biztosít.
+**Hol találok további példákat az Aspose.Cells használatára?**  
+A [Aspose dokumentáció](https://reference.aspose.com/cells/net/) átfogó útmutatókat és kódmintákat biztosít.
 
-5. **Mi van, ha a licencem nincs megfelelően beállítva?**
-   - Győződjön meg arról, hogy a licencfájlra megfelelően hivatkozik a projektben, vagy kérjen ideiglenes licencet teszteléshez.
+**Mi van, ha a licencem nincs megfelelően beállítva?**  
+Győződjön meg arról, hogy a licencfájlra megfelelően hivatkozik a projektben, vagy kérjen ideiglenes licencet teszteléshez.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells .NET dokumentáció](https://reference.aspose.com/cells/net/)

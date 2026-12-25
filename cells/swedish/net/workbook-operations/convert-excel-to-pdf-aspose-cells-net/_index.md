@@ -156,20 +156,21 @@ Den här handledningen guidade dig genom att skapa och utforma Excel-arbetsböck
 **Uppmaning till handling**Implementera dessa tekniker i ditt nästa projekt för att se vilken skillnad de gör!
 
 ## FAQ-sektion
-1. **Hur hanterar jag saknade teckensnitt när jag konverterar till PDF?**
-   - Se till att nödvändiga teckensnitt är installerade på ditt system och använd inställningar för teckensnittsersättning om det behövs.
-  
-2. **Kan jag konvertera flera arbetsböcker samtidigt?**
-   - Ja, iterera genom en samling arbetsbokssökvägar och tillämpa samma konverteringslogik för batchbearbetning.
 
-3. **Vad används fast bindestreck i Excel-celler?**
-   - Ett fast bindestreck förhindrar radbrytningar vid den punkten i texten, vilket är användbart för att upprätthålla dataintegriteten under konverteringar.
+**Hur hanterar jag saknade teckensnitt när jag konverterar till PDF?**  
+Se till att nödvändiga teckensnitt är installerade på ditt system och använd inställningar för teckensnittsersättning om det behövs.
 
-4. **Hur får jag en tillfällig Aspose.Cells-licens?**
-   - Ansök om ett tillfälligt körkort via deras [köpportal](https://purchase.aspose.com/temporary-license/).
+**Kan jag konvertera flera arbetsböcker samtidigt?**  
+Ja, iterera genom en samling arbetsbokssökvägar och tillämpa samma konverteringslogik för batchbearbetning.
 
-5. **Vilka är fördelarna med att använda PdfSaveOptions med Aspose.Cells?**
-   - Det möjliggör anpassning av dokumentsparning, inklusive alternativ för teckensnittsersättning och rendering.
+**Vad används fast bindestreck i Excel-celler?**  
+Ett fast bindestreck förhindrar radbrytningar vid den punkten i texten, vilket är användbart för att upprätthålla dataintegriteten under konverteringar.
+
+**Hur får jag en tillfällig Aspose.Cells-licens?**  
+Ansök om ett tillfälligt körkort via deras [köpportal](https://purchase.aspose.com/temporary-license/).
+
+**Vilka är fördelarna med att använda PdfSaveOptions med Aspose.Cells?**  
+Det möjliggör anpassning av dokumentsparning, inklusive alternativ för teckensnittsersättning och rendering.
 
 ## Resurser
 - **Dokumentation**Utforska detaljerade användarguider på [Aspose-dokumentation](https://docs.aspose.com/cells/net/)

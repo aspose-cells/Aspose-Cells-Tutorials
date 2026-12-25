@@ -142,20 +142,20 @@ Készen állsz, hogy az Excel fájlok generálását a következő szintre emeld
 
 ## GYIK szekció
 
-1. **Ingyenesen használhatom az Aspose.Cells-t?**  
-   Kipróbálhatsz egy ingyenes próbaverziót, de a teljes funkciók használatához licenc szükséges.
+**Ingyenesen használhatom az Aspose.Cells-t?**  
+Kipróbálhatsz egy ingyenes próbaverziót, de a teljes funkciók használatához licenc szükséges.
 
-2. **Hogyan kezeljem hatékonyan a nagy adathalmazokat?**  
-   Optimalizálás a memóriahasználat kezelésével és a párhuzamos feldolgozás lehetőség szerinti kihasználásával.
+**Hogyan kezeljem hatékonyan a nagy adathalmazokat?**  
+Optimalizálás a memóriahasználat kezelésével és a párhuzamos feldolgozás lehetőség szerinti kihasználásával.
 
-3. **Kompatibilis az összes .NET verzióval?**  
-   Igen, az Aspose.Cells támogatja mind a .NET Framework, mind a .NET Core rendszert.
+**Kompatibilis az összes .NET verzióval?**  
+Igen, az Aspose.Cells támogatja mind a .NET Framework, mind a .NET Core rendszert.
 
-4. **Létrehozhatok diagramokat Excel fájlokban az Aspose.Cells használatával?**  
-   Abszolút! Az Aspose.Cells robusztus támogatást nyújt különféle diagramtípusok hozzáadásához.
+**Létrehozhatok diagramokat Excel fájlokban az Aspose.Cells használatával?**  
+Abszolút! Az Aspose.Cells robusztus támogatást nyújt különféle diagramtípusok hozzáadásához.
 
-5. **Mi van, ha a fájlelérési utak helytelenek a mentés során?**  
-   Ellenőrizd duplán a forrás- és kimeneti könyvtárakat a kódodban, hogy biztosan helyesen vannak-e beállítva.
+**Mi van, ha a fájlelérési utak helytelenek a mentés során?**  
+Ellenőrizd duplán a forrás- és kimeneti könyvtárakat a kódodban, hogy biztosan helyesen vannak-e beállítva.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

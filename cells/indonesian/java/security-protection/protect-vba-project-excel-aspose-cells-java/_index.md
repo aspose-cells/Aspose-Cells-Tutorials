@@ -144,20 +144,20 @@ Ambil tindakan sekarang dan coba terapkan solusi ini dalam proyek Anda!
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells?**
-   - Ini adalah pustaka Java yang hebat untuk mengelola berkas Excel, termasuk proteksi proyek VBA.
+**Mi az Aspose.Cells?**  
+Ini adalah pustaka Java yang hebat untuk mengelola berkas Excel, termasuk proteksi proyek VBA.
 
-2. **Bagaimana cara mendapatkan lisensi untuk Aspose.Cells?**
-   - Látogassa meg a [vásárlási oldal](https://purchase.aspose.com/buy) atau mengajukan lisensi sementara untuk mulai menggunakan semua fitur.
+**Bagaimana cara mendapatkan lisensi untuk Aspose.Cells?**  
+Látogassa meg a [vásárlási oldal](https://purchase.aspose.com/buy) atau mengajukan lisensi sementara untuk mulai menggunakan semua fitur.
 
-3. **Bisakah saya menggunakan Aspose.Cells dengan framework Java lainnya?**
-   - Ya, ini terintegrasi dengan lancar dengan proyek Maven dan Gradle, membuatnya serbaguna di berbagai lingkungan.
+**Bisakah saya menggunakan Aspose.Cells dengan framework Java lainnya?**  
+Ya, ini terintegrasi dengan lancar dengan proyek Maven dan Gradle, membuatnya serbaguna di berbagai lingkungan.
 
-4. **Bagaimana jika proyek VBA saya sudah dilindungi?**
-   - Anda masih dapat mengakses propertinya; pastikan Anda memiliki kata sandi yang benar saat mengatur proteksi.
+**Bagaimana jika proyek VBA saya sudah dilindungi?**  
+Anda masih dapat mengakses propertinya; pastikan Anda memiliki kata sandi yang benar saat mengatur proteksi.
 
-5. **Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**
-   - Manfaatkan fitur manajemen memori Aspose.Cells dan praktik terbaik Java untuk mengoptimalkan kinerja.
+**Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**  
+Manfaatkan fitur manajemen memori Aspose.Cells dan praktik terbaik Java untuk mengoptimalkan kinerja.
 
 ## Erőforrás
 

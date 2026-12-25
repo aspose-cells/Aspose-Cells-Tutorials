@@ -123,19 +123,19 @@ Sẵn sàng bắt đầu chưa? Hãy thử áp dụng các bước này vào d�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi có thể sử dụng Aspose.Cells miễn phí không?**
-   - Có, bạn có thể nhận giấy phép tạm thời hoặc dùng thử thư viện với một số hạn chế trong thời gian dùng thử.
+**Tôi có thể sử dụng Aspose.Cells miễn phí không?**  
+Có, bạn có thể nhận giấy phép tạm thời hoặc dùng thử thư viện với một số hạn chế trong thời gian dùng thử.
 
-2. **Aspose.Cells hỗ trợ những định dạng Excel nào?**
-   - Nó hỗ trợ các tệp .xls và .xlsx, cùng nhiều tệp khác.
+**Aspose.Cells hỗ trợ những định dạng Excel nào?**  
+Nó hỗ trợ các tệp .xls và .xlsx, cùng nhiều tệp khác.
 
-3. **Làm thế nào để xử lý các tập dữ liệu lớn một cách hiệu quả?**
-   - Sử dụng luồng để quản lý việc sử dụng bộ nhớ hiệu quả.
+**Làm thế nào để xử lý các tập dữ liệu lớn một cách hiệu quả?**  
+Sử dụng luồng để quản lý việc sử dụng bộ nhớ hiệu quả.
 
-4. **Aspose.Cells có tương thích với tất cả các phiên bản Java không?**
-   - Hoạt động tốt nhất với JDK 8 trở lên.
+**Aspose.Cells có tương thích với tất cả các phiên bản Java không?**  
+Hoạt động tốt nhất với JDK 8 trở lên.
 
-5. **Nếu tệp Excel của tôi được bảo vệ bằng mật khẩu thì sao?**
-   - Aspose.Cells có thể mở khóa các tập tin bằng cách sử dụng các lệnh gọi phương thức phù hợp.
+**Nếu tệp Excel của tôi được bảo vệ bằng mật khẩu thì sao?**  
+Aspose.Cells có thể mở khóa các tập tin bằng cách sử dụng các lệnh gọi phương thức phù hợp.
 
 Để biết thông tin chi tiết hơn, hãy tham khảo [Tài liệu Aspose](https://reference.aspose.com/cells/java/) và khám phá thêm các nguồn tài nguyên khác để mở rộng hiểu biết của bạn về thư viện mạnh mẽ này.

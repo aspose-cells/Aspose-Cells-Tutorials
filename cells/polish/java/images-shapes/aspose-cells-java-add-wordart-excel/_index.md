@@ -133,16 +133,21 @@ Aby zapewnić optymalną wydajność podczas pracy z Aspose.Cells:
 Dzięki temu samouczkowi nauczyłeś się, jak dodawać tekst WordArt do plików Excela za pomocą Aspose.Cells for Java. Ta funkcja może znacznie poprawić atrakcyjność wizualną Twoich arkuszy kalkulacyjnych, czyniąc je bardziej angażującymi i informacyjnymi. Aby lepiej poznać ofertę Aspose.Cells, rozważ zapoznanie się z jego kompleksową dokumentacją.
 
 ## Sekcja FAQ
-1. **Jak zmienić rozmiar czcionki w programie WordArt?**
-   - Obecnie styl określają predefiniowane style; niestandardowe czcionki wymagają ręcznych dostosowań za pomocą właściwości kształtu.
-2. **Czy mogę zintegrować Aspose.Cells z innymi systemami?**
-   - Tak! Aspose.Cells można zintegrować z różnymi aplikacjami Java i potokami przetwarzania danych.
-3. **Co jeśli mój plik Excel zawiera makra? Czy będą działać po dodaniu WordArt?**
-   - Dodanie elementów WordArt nie ma wpływu na makra, co zapewnia pełną funkcjonalność.
-4. **Czy liczba kształtów, które mogę dodać do arkusza Excela, jest ograniczona?**
-   - Nie ma wyraźnego limitu, ale wydajność może się pogorszyć przy zbyt skomplikowanych kształtach.
-5. **Czy mogę używać Aspose.Cells bezpłatnie w celach komercyjnych?**
-   - Dostępna jest bezpłatna wersja próbna, jednak do użytku komercyjnego konieczne będzie nabycie licencji.
+
+**Jak zmienić rozmiar czcionki w programie WordArt?**  
+Obecnie styl określają predefiniowane style; niestandardowe czcionki wymagają ręcznych dostosowań za pomocą właściwości kształtu.
+
+**Czy mogę zintegrować Aspose.Cells z innymi systemami?**  
+Tak! Aspose.Cells można zintegrować z różnymi aplikacjami Java i potokami przetwarzania danych.
+
+**Co jeśli mój plik Excel zawiera makra? Czy będą działać po dodaniu WordArt?**  
+Dodanie elementów WordArt nie ma wpływu na makra, co zapewnia pełną funkcjonalność.
+
+**Czy liczba kształtów, które mogę dodać do arkusza Excela, jest ograniczona?**  
+Nie ma wyraźnego limitu, ale wydajność może się pogorszyć przy zbyt skomplikowanych kształtach.
+
+**Czy mogę używać Aspose.Cells bezpłatnie w celach komercyjnych?**  
+Dostępna jest bezpłatna wersja próbna, jednak do użytku komercyjnego konieczne będzie nabycie licencji.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/java/)

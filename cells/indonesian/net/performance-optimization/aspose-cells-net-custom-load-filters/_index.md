@@ -179,20 +179,20 @@ Következő lépések:
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells?**  
-   Aspose.Cells adalah pustaka yang memungkinkan pengembang untuk membuat, memanipulasi, dan mengonversi file Excel secara terprogram dalam aplikasi .NET.
+**Mi az Aspose.Cells?**  
+Aspose.Cells adalah pustaka yang memungkinkan pengembang untuk membuat, memanipulasi, dan mengonversi file Excel secara terprogram dalam aplikasi .NET.
 
-2. **Bagaimana cara menerapkan filter khusus ke seluruh buku kerja?**  
-   Használd a `LoadOptions` kelas dengan definisi anda `CustomLoadFilter`.
+**Bagaimana cara menerapkan filter khusus ke seluruh buku kerja?**  
+Használd a `LoadOptions` kelas dengan definisi anda `CustomLoadFilter`.
 
-3. **Dapatkah saya mengecualikan komponen lain seperti validasi data dari pemuatan?**  
-   Igen, beállítással `LoadDataFilterOptions` dalam logika filter khusus Anda.
+**Dapatkah saya mengecualikan komponen lain seperti validasi data dari pemuatan?**  
+Igen, beállítással `LoadDataFilterOptions` dalam logika filter khusus Anda.
 
-4. **Apa saja masalah umum saat menyajikan lembar Excel sebagai gambar?**  
-   Pastikan direktori tersedia dan tangani segala pengecualian selama proses rendering untuk memecahkan masalah secara efisien.
+**Apa saja masalah umum saat menyajikan lembar Excel sebagai gambar?**  
+Pastikan direktori tersedia dan tangani segala pengecualian selama proses rendering untuk memecahkan masalah secara efisien.
 
-5. **Bagaimana saya dapat mengoptimalkan waktu pemuatan buku kerja lebih lanjut?**  
-   Gunakan filter beban khusus secara strategis dan kelola sumber daya memori dengan cermat.
+**Bagaimana saya dapat mengoptimalkan waktu pemuatan buku kerja lebih lanjut?**  
+Gunakan filter beban khusus secara strategis dan kelola sumber daya memori dengan cermat.
 
 ## Erőforrás
 

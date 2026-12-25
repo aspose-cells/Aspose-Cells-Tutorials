@@ -134,16 +134,21 @@ Sie sollten nun gut verstehen, wie Sie Textspalten mit Aspose.Cells für .NET au
 Probieren Sie es aus und sehen Sie, wie diese Funktionalität Ihre Datenverarbeitungsaufgaben rationalisieren kann!
 
 ## FAQ-Bereich
-1. **Kann ich ein Komma als Trennzeichen verwenden?**
-   - Ja, einfach einstellen `opts.Separator = ',';` durch Kommas trennen.
-2. **Was passiert, wenn mein Text kein Trennzeichen enthält?**
-   - Die Methode erstellt keine zusätzlichen Spalten für Zeilen, denen das Trennzeichen fehlt.
-3. **Ist es möglich, in anderen Formaten als XLSX zu speichern?**
-   - Ja, Aspose.Cells unterstützt mehrere Dateiformate; passen Sie die `Save` Methode entsprechend.
-4. **Wie gehe ich mit Fehlern während der Konvertierung um?**
-   - Implementieren Sie Try-Catch-Blöcke um Ihren Code, um Ausnahmen elegant zu verwalten.
-5. **Kann diese Funktion für die Echtzeit-Datenverarbeitung verwendet werden?**
-   - Obwohl dies möglich ist, müssen bei großen Datenmengen Leistungsaspekte berücksichtigt werden.
+
+**Kann ich ein Komma als Trennzeichen verwenden?**  
+Ja, einfach einstellen `opts.Separator = ',';` durch Kommas trennen.
+
+**Was passiert, wenn mein Text kein Trennzeichen enthält?**  
+Die Methode erstellt keine zusätzlichen Spalten für Zeilen, denen das Trennzeichen fehlt.
+
+**Ist es möglich, in anderen Formaten als XLSX zu speichern?**  
+Ja, Aspose.Cells unterstützt mehrere Dateiformate; passen Sie die `Save` Methode entsprechend.
+
+**Wie gehe ich mit Fehlern während der Konvertierung um?**  
+Implementieren Sie Try-Catch-Blöcke um Ihren Code, um Ausnahmen elegant zu verwalten.
+
+**Kann diese Funktion für die Echtzeit-Datenverarbeitung verwendet werden?**  
+Obwohl dies möglich ist, müssen bei großen Datenmengen Leistungsaspekte berücksichtigt werden.
 
 ## Ressourcen
 - [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/)

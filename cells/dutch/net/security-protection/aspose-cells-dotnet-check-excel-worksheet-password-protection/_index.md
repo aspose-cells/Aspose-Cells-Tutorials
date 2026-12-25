@@ -131,20 +131,20 @@ Klaar om aan de slag te gaan? Probeer deze oplossing eens in uw volgende project
 
 ## FAQ-sectie
 
-1. **Waarvoor wordt Aspose.Cells voor .NET gebruikt?** 
-   Aspose.Cells voor .NET is een bibliotheek die is ontworpen voor het bewerken van Excel-bestanden, waaronder het programmatisch lezen, schrijven en wijzigen van spreadsheets.
+**Waarvoor wordt Aspose.Cells voor .NET gebruikt?**  
+Aspose.Cells voor .NET is een bibliotheek die is ontworpen voor het bewerken van Excel-bestanden, waaronder het programmatisch lezen, schrijven en wijzigen van spreadsheets.
 
-2. **Hoe controleer ik of een hele werkmap met een wachtwoord is beveiligd?**
-   Je kunt gebruiken `Workbook.Settings.Password` om te controleren of er voor de werkmap zelf een wachtwoord is ingesteld.
+**Hoe controleer ik of een hele werkmap met een wachtwoord is beveiligd?**  
+Je kunt gebruiken `Workbook.Settings.Password` om te controleren of er voor de werkmap zelf een wachtwoord is ingesteld.
 
-3. **Kan Aspose.Cells grote Excel-bestanden efficiënt verwerken?**
-   Ja, het ondersteunt de verwerking van grote bestanden met geoptimaliseerde prestatietechnieken.
+**Kan Aspose.Cells grote Excel-bestanden efficiënt verwerken?**  
+Ja, het ondersteunt de verwerking van grote bestanden met geoptimaliseerde prestatietechnieken.
 
-4. **Wordt er ondersteuning geboden voor verschillende .NET-versies?**
-   Aspose.Cells is compatibel met meerdere .NET-frameworks, waaronder .NET Core en .NET Framework.
+**Wordt er ondersteuning geboden voor verschillende .NET-versies?**  
+Aspose.Cells is compatibel met meerdere .NET-frameworks, waaronder .NET Core en .NET Framework.
 
-5. **Waar kan ik meer voorbeelden vinden van het gebruik van Aspose.Cells?**
-   Bezoek de [Aspose-documentatie](https://reference.aspose.com/cells/net/) om verdere use cases en functies te verkennen.
+**Waar kan ik meer voorbeelden vinden van het gebruik van Aspose.Cells?**  
+Bezoek de [Aspose-documentatie](https://reference.aspose.com/cells/net/) om verdere use cases en functies te verkennen.
 
 ## Bronnen
 - **Documentatie**: [Aspose.Cells voor .NET-documentatie](https://reference.aspose.com/cells/net/)

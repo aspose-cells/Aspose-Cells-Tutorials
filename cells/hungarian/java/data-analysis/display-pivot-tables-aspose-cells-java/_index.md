@@ -155,20 +155,20 @@ Fedezze fel az Aspose.Cells fejlettebb funkcióit az átfogó áttekintéssel [d
 
 ## GYIK szekció
 
-1. **Hogyan telepíthetem az Aspose.Cells-t Java-hoz?**
-   - Használj Mavent vagy Gradle-t a függőség hozzáadásához, és győződj meg róla, hogy a környezeted megfelelően van beállítva.
+**Hogyan telepíthetem az Aspose.Cells-t Java-hoz?**  
+Használj Mavent vagy Gradle-t a függőség hozzáadásához, és győződj meg róla, hogy a környezeted megfelelően van beállítva.
 
-2. **Használhatom az Aspose.Cells-t licenc nélkül?**
-   - Igen, de korlátozásokkal. Fontolja meg ideiglenes licenc igénylését a teljes hozzáférés érdekében.
+**Használhatom az Aspose.Cells-t licenc nélkül?**  
+Igen, de korlátozásokkal. Fontolja meg ideiglenes licenc igénylését a teljes hozzáférés érdekében.
 
-3. **Milyen űrlapokon jeleníthetők meg a pivot táblák az Aspose.Cells Java használatával?**
-   - A kompakt, a vázlatos és a táblázatos űrlapok támogatottak.
+**Milyen űrlapokon jeleníthetők meg a pivot táblák az Aspose.Cells Java használatával?**  
+A kompakt, a vázlatos és a táblázatos űrlapok támogatottak.
 
-4. **Hogyan oldhatom meg az Aspose.Cells gyakori problémáit?**
-   - Ellenőrizze a [támogató fórum](https://forum.aspose.com/c/cells/9) gyakori problémák megoldásaiért.
+**Hogyan oldhatom meg az Aspose.Cells gyakori problémáit?**  
+Ellenőrizze a [támogató fórum](https://forum.aspose.com/c/cells/9) gyakori problémák megoldásaiért.
 
-5. **Alkalmas az Aspose.Cells Java nagy adathalmazokhoz?**
-   - Igen, de győződjön meg arról, hogy a rendszer elegendő erőforrással rendelkezik, és kövesse a legjobb gyakorlatokat az optimális teljesítmény érdekében.
+**Alkalmas az Aspose.Cells Java nagy adathalmazokhoz?**  
+Igen, de győződjön meg arról, hogy a rendszer elegendő erőforrással rendelkezik, és kövesse a legjobb gyakorlatokat az optimális teljesítmény érdekében.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Cells Java-dokumentációhoz](https://reference.aspose.com/cells/java/)

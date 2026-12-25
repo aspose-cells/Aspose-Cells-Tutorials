@@ -148,16 +148,20 @@ Je hebt geleerd hoe je aangepaste lettertypemappen instelt en lettertypevervangi
 
 ## FAQ-sectie
 
-1. **Wat moet ik doen als mijn aangepaste lettertypen niet worden geladen?**
-   - Zorg ervoor dat de lettertypemappen correct zijn gespecificeerd en toegankelijk zijn.
-2. **Kan ik meerdere lettertypen tegelijk vervangen?**
-   - Ja, gebruik `SetFontSubstitutes` met een scala aan alternatieven.
-3. **Heeft het gebruik van veel lettertypemappen invloed op de prestaties?**
-   - Minimaliseer het aantal mappen voor optimale prestaties.
-4. **Hoe ga ik om met licentieproblemen tijdens de ontwikkeling?**
-   - Vraag een tijdelijke licentie aan om de volledige functies van Aspose.Cells te benutten.
-5. **Kan ik lettertypen beheren in toepassingen die alleen over geheugen beschikken?**
-   - Ja, gebruik `MemoryFontSource` om lettertypen rechtstreeks uit het geheugen te laden.
+**Wat moet ik doen als mijn aangepaste lettertypen niet worden geladen?**  
+Zorg ervoor dat de lettertypemappen correct zijn gespecificeerd en toegankelijk zijn.
+
+**Kan ik meerdere lettertypen tegelijk vervangen?**  
+Ja, gebruik `SetFontSubstitutes` met een scala aan alternatieven.
+
+**Heeft het gebruik van veel lettertypemappen invloed op de prestaties?**  
+Minimaliseer het aantal mappen voor optimale prestaties.
+
+**Hoe ga ik om met licentieproblemen tijdens de ontwikkeling?**  
+Vraag een tijdelijke licentie aan om de volledige functies van Aspose.Cells te benutten.
+
+**Kan ik lettertypen beheren in toepassingen die alleen over geheugen beschikken?**  
+Ja, gebruik `MemoryFontSource` om lettertypen rechtstreeks uit het geheugen te laden.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/cells/net/)

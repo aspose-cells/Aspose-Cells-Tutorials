@@ -120,20 +120,20 @@ Các bước tiếp theo bao gồm thử nghiệm các truy vấn tìm kiếm ph
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để cài đặt Aspose.Cells cho .NET?**
-   - Sử dụng lệnh CLI hoặc Package Manager được cung cấp để thêm Aspose.Cells vào dự án của bạn.
-   
-2. **Là gì `LookInType` được sử dụng cho trong `FindOptions`?**
-   - Nó chỉ rõ nơi cần tập trung tìm kiếm, chẳng hạn như trong các công thức.
+**Làm thế nào để cài đặt Aspose.Cells cho .NET?**  
+Sử dụng lệnh CLI hoặc Package Manager được cung cấp để thêm Aspose.Cells vào dự án của bạn.
 
-3. **Tôi có thể tìm thấy nhiều lần xuất hiện của một công thức không?**
-   - Có, bằng cách lặp lại các kết quả từ `Find` phương pháp và điều chỉnh các thông số.
-   
-4. **Có thể xử lý các tệp Excel lớn một cách hiệu quả bằng Aspose.Cells không?**
-   - Có, bằng cách sử dụng các mẹo về hiệu suất như xử lý hàng loạt và tối ưu hóa việc sử dụng bộ nhớ.
+**Là gì `LookInType` được sử dụng cho trong `FindOptions`?**  
+Nó chỉ rõ nơi cần tập trung tìm kiếm, chẳng hạn như trong các công thức.
 
-5. **Một số vấn đề thường gặp khi tìm kiếm công thức là gì?**
-   - Đảm bảo cấu hình đúng của `FindOptions` và kiểm tra cú pháp chính xác của công thức.
+**Tôi có thể tìm thấy nhiều lần xuất hiện của một công thức không?**  
+Có, bằng cách lặp lại các kết quả từ `Find` phương pháp và điều chỉnh các thông số.
+
+**Có thể xử lý các tệp Excel lớn một cách hiệu quả bằng Aspose.Cells không?**  
+Có, bằng cách sử dụng các mẹo về hiệu suất như xử lý hàng loạt và tối ưu hóa việc sử dụng bộ nhớ.
+
+**Một số vấn đề thường gặp khi tìm kiếm công thức là gì?**  
+Đảm bảo cấu hình đúng của `FindOptions` và kiểm tra cú pháp chính xác của công thức.
 
 ## Tài nguyên
 

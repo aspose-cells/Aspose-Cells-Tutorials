@@ -152,20 +152,20 @@ Excel görevlerinizi otomatikleştirmeye hazır mısınız? Aspose.Cells'i bugü
 
 ## SSS Bölümü
 
-1. **Aspose.Cells for .NET kullanmanın faydası nedir?**
-   - Excel işlemlerini otomatikleştirir, manuel iş yükünü azaltır ve güçlü veri işleme yetenekleri sağlar.
+**Aspose.Cells for .NET kullanmanın faydası nedir?**  
+Excel işlemlerini otomatikleştirir, manuel iş yükünü azaltır ve güçlü veri işleme yetenekleri sağlar.
 
-2. **Aspose.Cells ile büyük veri kümelerini nasıl işlerim?**
-   - Büyük miktardaki verileri verimli bir şekilde işlemek için bellek yönetimi özelliklerini kullanın ve veri kaynaklarını optimize edin.
+**Aspose.Cells ile büyük veri kümelerini nasıl işlerim?**  
+Büyük miktardaki verileri verimli bir şekilde işlemek için bellek yönetimi özelliklerini kullanın ve veri kaynaklarını optimize edin.
 
-3. **Aspose.Cells diğer uygulamalarla entegre olabilir mi?**
-   - Evet, .NET uygulamalarına entegre edilebilir veya kesintisiz veri akışı için veritabanları ve CRM sistemleriyle birlikte kullanılabilir.
+**Aspose.Cells diğer uygulamalarla entegre olabilir mi?**  
+Evet, .NET uygulamalarına entegre edilebilir veya kesintisiz veri akışı için veritabanları ve CRM sistemleriyle birlikte kullanılabilir.
 
-4. **Sorunlarla karşılaşırsam hangi desteği alabilirim?**
-   - Aspose web sitesi aracılığıyla topluluk forumlarına, ayrıntılı belgelere ve doğrudan destek seçeneklerine erişin.
+**Sorunlarla karşılaşırsam hangi desteği alabilirim?**  
+Aspose web sitesi aracılığıyla topluluk forumlarına, ayrıntılı belgelere ve doğrudan destek seçeneklerine erişin.
 
-5. **Aspose.Cells'i kullanmanın bir maliyeti var mı?**
-   - İhtiyaçlarınıza göre geçici veya tam lisans seçenekleriyle ücretsiz deneme imkanı mevcuttur.
+**Aspose.Cells'i kullanmanın bir maliyeti var mı?**  
+İhtiyaçlarınıza göre geçici veya tam lisans seçenekleriyle ücretsiz deneme imkanı mevcuttur.
 
 ## Kaynaklar
 

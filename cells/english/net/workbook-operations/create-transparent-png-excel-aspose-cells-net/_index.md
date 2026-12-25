@@ -124,16 +124,21 @@ You've now mastered how to create transparent PNG images from Excel using Aspose
 Try converting different types of sheets and explore additional customization features offered by Aspose.Cells. If you encounter any challenges, refer to the Aspose forum for support.
 
 ## FAQ Section
-1. **Can I convert multiple worksheets into images at once?**
-   - Yes, iterate over each worksheet using a loop and apply `SheetRender` for each one.
-2. **How do I handle different image formats?**
-   - Use `ImageOrPrintOptions.ImageType` to specify the desired format (e.g., JPEG, BMP).
-3. **What should I do if my PNGs aren't displaying correctly on a website?**
-   - Check the transparency settings and ensure your web page supports PNG transparency.
-4. **Is it possible to batch process multiple Excel files?**
-   - Absolutely. Use file system operations to iterate through directories of Excel files.
-5. **How can I reduce the output image size without losing quality?**
-   - Adjust the resolution or compress the image post-generation using an external library.
+
+**Can I convert multiple worksheets into images at once?**  
+Yes, iterate over each worksheet using a loop and apply `SheetRender` for each one.
+
+**How do I handle different image formats?**  
+Use `ImageOrPrintOptions.ImageType` to specify the desired format (e.g., JPEG, BMP).
+
+**What should I do if my PNGs aren't displaying correctly on a website?**  
+Check the transparency settings and ensure your web page supports PNG transparency.
+
+**Is it possible to batch process multiple Excel files?**  
+Absolutely. Use file system operations to iterate through directories of Excel files.
+
+**How can I reduce the output image size without losing quality?**  
+Adjust the resolution or compress the image post-generation using an external library.
 
 ## Resources
 - **Documentation**: [Aspose.Cells .NET Documentation](https://reference.aspose.com/cells/net/)

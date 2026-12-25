@@ -136,20 +136,20 @@ Redo att dyka djupare? Kolla in resurserna nedan för att utöka dina kunskaper:
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Cells för .NET?**
-   - Ett kraftfullt bibliotek för att hantera Excel-filer programmatiskt i .NET-miljöer.
+**Vad är Aspose.Cells för .NET?**  
+Ett kraftfullt bibliotek för att hantera Excel-filer programmatiskt i .NET-miljöer.
 
-2. **Hur installerar jag Aspose.Cells?**
-   - Använd NuGet CLI eller pakethanteraren som visas ovan.
+**Hur installerar jag Aspose.Cells?**  
+Använd NuGet CLI eller pakethanteraren som visas ovan.
 
-3. **Kan jag använda Aspose.Cells utan att köpa en licens?**
-   - Ja, för teständamål genom en gratis provperiod, men långvarig användning kräver en köpt licens.
+**Kan jag använda Aspose.Cells utan att köpa en licens?**  
+Ja, för teständamål genom en gratis provperiod, men långvarig användning kräver en köpt licens.
 
-4. **Vilka är några vanliga problem när man beräknar textbredd?**
-   - Se till att teckensnittsinformation och cellinnehåll är korrekt angivna för att undvika felberäkningar.
+**Vilka är några vanliga problem när man beräknar textbredd?**  
+Se till att teckensnittsinformation och cellinnehåll är korrekt angivna för att undvika felberäkningar.
 
-5. **Hur optimerar jag prestandan med Aspose.Cells?**
-   - Använd effektiva resurshanteringsmetoder och hantera operationer i omgångar.
+**Hur optimerar jag prestandan med Aspose.Cells?**  
+Använd effektiva resurshanteringsmetoder och hantera operationer i omgångar.
 
 ## Resurser
 

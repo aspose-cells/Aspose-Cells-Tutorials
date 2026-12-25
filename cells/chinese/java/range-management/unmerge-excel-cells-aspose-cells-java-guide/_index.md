@@ -147,16 +147,21 @@ workbook.save("path/to/your/output/file.xlsx");
 准备好进一步提升你的技能了吗？不妨在你的下一个项目中尝试一下这个解决方案！
 
 ## 常见问题解答部分
-1. **Aspose.Cells for Java 的主要用途是什么？**
-   - 它用于以编程方式读取、写入和操作 Excel 文件。
-2. **我可以一次性取消合并所有单元格吗？**
-   - 是的，通过遍历所有合并的单元格区域，如本指南所示。
-3. **如何高效地处理大型 Excel 文件？**
-   - 通过以更小的段来处理数据来优化内存使用。
-4. **使用 Aspose.Cells Java 是否需要许可证？**
-   - 可以免费试用；然而，为了广泛使用，建议获取许可证。
-5. **在哪里可以找到有关 Aspose.Cells 的更多资源？**
-   - 访问 [Aspose 文档](https://reference.aspose.com/cells/java/) 以获得全面的指南和示例。
+
+**Aspose.Cells for Java 的主要用途是什么？**  
+它用于以编程方式读取、写入和操作 Excel 文件。
+
+**我可以一次性取消合并所有单元格吗？**  
+是的，通过遍历所有合并的单元格区域，如本指南所示。
+
+**如何高效地处理大型 Excel 文件？**  
+通过以更小的段来处理数据来优化内存使用。
+
+**使用 Aspose.Cells Java 是否需要许可证？**  
+可以免费试用；然而，为了广泛使用，建议获取许可证。
+
+**在哪里可以找到有关 Aspose.Cells 的更多资源？**  
+访问 [Aspose 文档](https://reference.aspose.com/cells/java/) 以获得全面的指南和示例。
 
 ## 资源
 - **文档：** 详细指南请见 [Aspose 文档](https://reference。aspose.com/cells/java/).

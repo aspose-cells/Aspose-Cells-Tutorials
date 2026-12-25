@@ -103,16 +103,21 @@ To further enhance your skills, explore additional features offered by Aspose.Ce
 **Next Steps**: Try implementing this solution in your projects and experiment with other customization options provided by Aspose.Cells.
 
 ## FAQ Section
-1. **What file formats can I use for custom fonts?**
-   - Supported font formats include .ttf and .otf files.
-2. **Can I apply these settings to multiple workbooks simultaneously?**
-   - Yes, you can configure the `IndividualFontConfigs` once and reuse it across different workbooks.
-3. **Is Aspose.Cells free to use?**
-   - A trial version is available for evaluation. For full functionality, a license is required.
-4. **Can I integrate this feature with other systems?**
-   - Yes, you can easily integrate Aspose.Cells into your existing .NET applications and workflows.
-5. **How do I handle font licensing issues?**
-   - Ensure that you have the necessary licenses for any custom fonts used in your documents.
+
+**What file formats can I use for custom fonts?**  
+Supported font formats include .ttf and .otf files.
+
+**Can I apply these settings to multiple workbooks simultaneously?**  
+Yes, you can configure the `IndividualFontConfigs` once and reuse it across different workbooks.
+
+**Is Aspose.Cells free to use?**  
+A trial version is available for evaluation. For full functionality, a license is required.
+
+**Can I integrate this feature with other systems?**  
+Yes, you can easily integrate Aspose.Cells into your existing .NET applications and workflows.
+
+**How do I handle font licensing issues?**  
+Ensure that you have the necessary licenses for any custom fonts used in your documents.
 
 ## Resources
 - [Aspose.Cells Documentation](https://reference.aspose.com/cells/net/)

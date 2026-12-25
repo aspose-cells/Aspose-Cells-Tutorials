@@ -167,16 +167,21 @@ Các bước tiếp theo bao gồm khám phá các tính năng nâng cao hơn c�
 **Bạn đã sẵn sàng thử áp dụng những kỹ thuật này chưa?** Đi đến [Tài liệu Aspose](https://reference.aspose.com/cells/java/) để đọc thêm và tải xuống thư viện từ [trang web chính thức](https://releases.aspose.com/cells/java/).
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Cells for Java được sử dụng để làm gì?**
-   - Đây là một thư viện mạnh mẽ để tạo, sửa đổi và chuyển đổi các tệp Excel trong các ứng dụng Java.
-2. **Tôi có thể sử dụng Aspose.Cells mà không cần mua giấy phép không?**
-   - Có, bạn có thể sử dụng nó với chức năng hạn chế bằng cách dùng thử miễn phí hoặc giấy phép tạm thời.
-3. **Làm thế nào để áp dụng kiểu cho nhiều ô cùng một lúc?**
-   - Sử dụng vòng lặp hoặc đối tượng phạm vi để áp dụng hiệu quả các kiểu trên một phạm vi ô.
-4. **Có hỗ trợ các định dạng tệp khác ngoài Excel không?**
-   - Aspose.Cells hỗ trợ nhiều định dạng khác nhau như CSV, ODS, v.v.
-5. **Lợi ích của việc gộp ô trong tệp Excel là gì?**
-   - Việc hợp nhất giúp cải thiện khả năng đọc bằng cách hợp nhất thông tin thành các ô riêng lẻ, lý tưởng cho tiêu đề hoặc trường dữ liệu kết hợp.
+
+**Aspose.Cells for Java được sử dụng để làm gì?**  
+Đây là một thư viện mạnh mẽ để tạo, sửa đổi và chuyển đổi các tệp Excel trong các ứng dụng Java.
+
+**Tôi có thể sử dụng Aspose.Cells mà không cần mua giấy phép không?**  
+Có, bạn có thể sử dụng nó với chức năng hạn chế bằng cách dùng thử miễn phí hoặc giấy phép tạm thời.
+
+**Làm thế nào để áp dụng kiểu cho nhiều ô cùng một lúc?**  
+Sử dụng vòng lặp hoặc đối tượng phạm vi để áp dụng hiệu quả các kiểu trên một phạm vi ô.
+
+**Có hỗ trợ các định dạng tệp khác ngoài Excel không?**  
+Aspose.Cells hỗ trợ nhiều định dạng khác nhau như CSV, ODS, v.v.
+
+**Lợi ích của việc gộp ô trong tệp Excel là gì?**  
+Việc hợp nhất giúp cải thiện khả năng đọc bằng cách hợp nhất thông tin thành các ô riêng lẻ, lý tưởng cho tiêu đề hoặc trường dữ liệu kết hợp.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/cells/java/)

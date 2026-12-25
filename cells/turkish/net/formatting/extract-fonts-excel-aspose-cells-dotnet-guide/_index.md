@@ -111,16 +111,21 @@ Artık Aspose.Cells for .NET kullanarak bir Excel çalışma kitabından yazı t
 **Sonraki Adımlar**:Bu bilgiyi kendi projenizde uygulamaya çalışın ve faydalarını ilk elden görün!
 
 ## SSS Bölümü
-1. **Aspose.Cells for .NET nedir?**
-   - .NET uygulamaları içerisinde Excel dosyalarını programlı olarak düzenlemek için kapsamlı bir kütüphane.
-2. **Aspose.Cells'i diğer programlama dilleriyle birlikte kullanabilir miyim?**
-   - Evet, Aspose Java, Python ve daha fazlası için kütüphaneler sunar. Ayrıntılar için belgelerine bakın.
-3. **Aspose.Cells'i kullanmak için sistem gereksinimleri nelerdir?**
-   - Makinenizde uyumlu bir .NET ortamının (Framework veya Core) yüklü olması gerekir.
-4. **Aspose.Cells ile büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**
-   - Performansı optimize etmek için, bellek açısından verimli yöntemler kullanın ve ihtiyaç duyulmadığında nesneleri elden çıkarın.
-5. **Yazı tipleriyle birlikte görselleri de çıkarma desteği var mı?**
-   - Evet, Aspose.Cells, resimler de dahil olmak üzere tüm çalışma kitabı öğelerini yönetmek için kapsamlı özellikler sunar.
+
+**Aspose.Cells for .NET nedir?**  
+.NET uygulamaları içerisinde Excel dosyalarını programlı olarak düzenlemek için kapsamlı bir kütüphane.
+
+**Aspose.Cells'i diğer programlama dilleriyle birlikte kullanabilir miyim?**  
+Evet, Aspose Java, Python ve daha fazlası için kütüphaneler sunar. Ayrıntılar için belgelerine bakın.
+
+**Aspose.Cells'i kullanmak için sistem gereksinimleri nelerdir?**  
+Makinenizde uyumlu bir .NET ortamının (Framework veya Core) yüklü olması gerekir.
+
+**Aspose.Cells ile büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**  
+Performansı optimize etmek için, bellek açısından verimli yöntemler kullanın ve ihtiyaç duyulmadığında nesneleri elden çıkarın.
+
+**Yazı tipleriyle birlikte görselleri de çıkarma desteği var mı?**  
+Evet, Aspose.Cells, resimler de dahil olmak üzere tüm çalışma kitabı öğelerini yönetmek için kapsamlı özellikler sunar.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/)

@@ -183,20 +183,21 @@ workbook.save(outDir + "/MVBAorMacroCode_out.xlsm");
 **행동 촉구:** 오늘 Aspose.Cells for Java 무료 체험판을 다운로드하고 VBA 워크플로를 자동화해 보세요!
 
 ## FAQ 섹션 (H2)
-1. **Excel 파일에 VBA 모듈이 없을 경우 어떻게 처리하나요?**  
-   워크북에 VBA 프로젝트가 포함되어 있지 않으면 `getVbaProject()` 호출이 `null`을 반환합니다.
 
-2. **이 방법으로 여러 워크북을 동시에 수정할 수 있나요?**  
-   예, 파일 경로 컬렉션을 순회하면서 각 워크북에 동일한 로직을 적용하면 됩니다.
+**Excel 파일에 VBA 모듈이 없을 경우 어떻게 처리하나요?**  
+워크북에 VBA 프로젝트가 포함되어 있지 않으면 `getVbaProject()` 호출이 `null`을 반환합니다.
 
-3. **Aspose.Cells for Java와 호환되는 Java 버전은 무엇인가요?**  
-   최적의 성능과 호환성을 위해 JDK 8 이상을 권장합니다.
+**이 방법으로 여러 워크북을 동시에 수정할 수 있나요?**  
+예, 파일 경로 컬렉션을 순회하면서 각 워크북에 동일한 로직을 적용하면 됩니다.
 
-4. **워크북에 VBA 모듈이 전혀 없을 경우 새로 만들 수 있나요?**  
-   물론 가능합니다. `workbook.getVbaProject().addModule("ModuleName")`을 사용해 새 모듈을 생성합니다.
+**Aspose.Cells for Java와 호환되는 Java 버전은 무엇인가요?**  
+최적의 성능과 호환성을 위해 JDK 8 이상을 권장합니다.
 
-5. **프로그램matically Excel 파일에 접근할 때 파일 권한을 어떻게 관리하나요?**  
-   애플리케이션이 대상 디렉터리에 대한 읽기/쓰기 권한을 가지고 있는지 확인하고, 파일이 다른 프로세스에 의해 잠겨 있지 않은지 확인합니다.
+**워크북에 VBA 모듈이 전혀 없을 경우 새로 만들 수 있나요?**  
+물론 가능합니다. `workbook.getVbaProject().addModule("ModuleName")`을 사용해 새 모듈을 생성합니다.
+
+**프로그램matically Excel 파일에 접근할 때 파일 권한을 어떻게 관리하나요?**  
+애플리케이션이 대상 디렉터리에 대한 읽기/쓰기 권한을 가지고 있는지 확인하고, 파일이 다른 프로세스에 의해 잠겨 있지 않은지 확인합니다.
 
 ## 리소스
 - [Aspose.Cells Java 문서](https://reference.aspose.com/cells/java/)

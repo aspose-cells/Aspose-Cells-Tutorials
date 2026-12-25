@@ -192,20 +192,20 @@ Kísérletezz további diagramstílusokkal, és fedezd fel az Aspose.Cells egyé
 
 ## GYIK szekció
 
-1. **Hogyan telepíthetem az Aspose.Cells for .NET-et?**
-   - Használja a NuGet csomagkezelőt vagy a .NET parancssori felületet a beállítási szakaszban leírtak szerint.
+**Hogyan telepíthetem az Aspose.Cells for .NET-et?**  
+Használja a NuGet csomagkezelőt vagy a .NET parancssori felületet a beállítási szakaszban leírtak szerint.
 
-2. **Exportálhatok diagramokat képeken és PDF-en kívül más formátumba is?**
-   - Igen, további exportálási lehetőségeket is felfedezhet az Aspose.Cells dokumentációjában.
+**Exportálhatok diagramokat képeken és PDF-en kívül más formátumba is?**  
+Igen, további exportálási lehetőségeket is felfedezhet az Aspose.Cells dokumentációjában.
 
-3. **Milyen diagramtípusokat támogat az Aspose.Cells?**
-   - Az Aspose.Cells a diagramtípusok széles skáláját támogatja, az alapvető oszlopdiagramoktól az összetett 3D-s vizualizációkig.
+**Milyen diagramtípusokat támogat az Aspose.Cells?**  
+Az Aspose.Cells a diagramtípusok széles skáláját támogatja, az alapvető oszlopdiagramoktól az összetett 3D-s vizualizációkig.
 
-4. **Lehetséges a diagramok megjelenését testre szabni?**
-   - Abszolút! Az Aspose.Cells széleskörű testreszabási lehetőségeket kínál a diagramstílusokhoz és -formátumokhoz.
+**Lehetséges a diagramok megjelenését testre szabni?**  
+Abszolút! Az Aspose.Cells széleskörű testreszabási lehetőségeket kínál a diagramstílusokhoz és -formátumokhoz.
 
-5. **Hogyan oldhatom meg a diagramok megjelenítési problémáit?**
-   - Győződjön meg arról, hogy az adatai megfelelően vannak formázva, és ellenőrizze a képmegjelenítési beállításokat a minőségi módosítások érdekében.
+**Hogyan oldhatom meg a diagramok megjelenítési problémáit?**  
+Győződjön meg arról, hogy az adatai megfelelően vannak formázva, és ellenőrizze a képmegjelenítési beállításokat a minőségi módosítások érdekében.
 
 ## Erőforrás
 

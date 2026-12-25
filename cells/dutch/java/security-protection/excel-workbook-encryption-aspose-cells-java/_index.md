@@ -166,9 +166,11 @@ Probeer vervolgens deze technieken in uw projecten te implementeren of verdiep u
 
 ## FAQ-sectie
 
-1. **Hoe zorg ik ervoor dat mijn versleutelde Excel-bestand veilig blijft?**
-   - Gebruik sterke wachtwoorden en encryptie-instellingen. Werk deze regelmatig bij volgens uw beveiligingsbeleid.
-2. **Wat als gebruikers geen toegang hebben tot het beveiligde Excel-bestand?**
-   - Zorg ervoor dat ze het juiste wachtwoord hebben en controleer of er extra rechten moeten worden ingesteld.
-3. **Kan ik Aspose.Cells gebruiken voor batchverwerking van bestanden?**
-   - Ja, batchbewerkingen worden ondersteund, wat de productiviteit bij het verwerken van meerdere bestanden aanzienlijk kan verbeteren.
+**Hoe zorg ik ervoor dat mijn versleutelde Excel-bestand veilig blijft?**  
+Gebruik sterke wachtwoorden en encryptie-instellingen. Werk deze regelmatig bij volgens uw beveiligingsbeleid.
+
+**Wat als gebruikers geen toegang hebben tot het beveiligde Excel-bestand?**  
+Zorg ervoor dat ze het juiste wachtwoord hebben en controleer of er extra rechten moeten worden ingesteld.
+
+**Kan ik Aspose.Cells gebruiken voor batchverwerking van bestanden?**  
+Ja, batchbewerkingen worden ondersteund, wat de productiviteit bij het verwerken van meerdere bestanden aanzienlijk kan verbeteren.

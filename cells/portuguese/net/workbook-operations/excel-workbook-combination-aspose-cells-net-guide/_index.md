@@ -139,16 +139,21 @@ Seguindo este guia, você aprendeu a definir, abrir, combinar e salvar várias p
 Para aprimorar ainda mais sua experiência, explore mais recursos do Aspose.Cells ou integre-o com outras bibliotecas para obter soluções abrangentes. 
 
 ## Seção de perguntas frequentes
-1. **Qual é o uso principal do Aspose.Cells para .NET?**
-   - Ele é usado para gerenciar e manipular programaticamente arquivos do Excel em aplicativos .NET.
-2. **Posso combinar mais de duas pastas de trabalho ao mesmo tempo?**
-   - Sim, você pode percorrer vários `Workbook` objetos e combiná-los sequencialmente.
-3. **E se o caminho do arquivo de saída não existir?**
-   - Certifique-se de que o diretório existe antes de salvá-lo ou criá-lo programaticamente usando `Directory.CreateDirectory(outputDir);`.
-4. **Como lidar com exceções durante operações de pasta de trabalho?**
-   - Implemente blocos try-catch em torno de seções críticas de código para gerenciar possíveis erros com elegância.
-5. **Há considerações sobre gerenciamento de memória ao trabalhar com pastas de trabalho grandes?**
-   - Sim, descarte os objetos imediatamente e considere processá-los em lotes menores, se necessário.
+
+**Qual é o uso principal do Aspose.Cells para .NET?**  
+Ele é usado para gerenciar e manipular programaticamente arquivos do Excel em aplicativos .NET.
+
+**Posso combinar mais de duas pastas de trabalho ao mesmo tempo?**  
+Sim, você pode percorrer vários `Workbook` objetos e combiná-los sequencialmente.
+
+**E se o caminho do arquivo de saída não existir?**  
+Certifique-se de que o diretório existe antes de salvá-lo ou criá-lo programaticamente usando `Directory.CreateDirectory(outputDir);`.
+
+**Como lidar com exceções durante operações de pasta de trabalho?**  
+Implemente blocos try-catch em torno de seções críticas de código para gerenciar possíveis erros com elegância.
+
+**Há considerações sobre gerenciamento de memória ao trabalhar com pastas de trabalho grandes?**  
+Sim, descarte os objetos imediatamente e considere processá-los em lotes menores, se necessário.
 
 ## Recursos
 - [Documentação do Aspose.Cells para .NET](https://reference.aspose.com/cells/net/)

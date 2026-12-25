@@ -153,16 +153,20 @@ Redo att förbättra din dokumentsäkerhet? Börja implementera idag!
 
 ## FAQ-sektion
 
-1. **Vad används Aspose.Cells för Java till?**
-   - Aspose.Cells för Java är ett bibliotek utformat för att skapa, modifiera och konvertera Excel-filer i Java-applikationer.
-2. **Hur konfigurerar jag Maven-beroendet för Aspose.Cells?**
-   - Lägg till relevant `<dependency>` inträde till din `pom.xml` filen som visas ovan.
-3. **Kan jag signera flera dokument samtidigt med XAdES?**
-   - Även om den här handledningen täcker ett enda dokument, kan du utöka den till att batchbearbeta flera Excel-filer med hjälp av loopar och liknande logik.
-4. **Var kan jag få support för Aspose.Cells-problem?**
-   - Besök [Aspose-forumet](https://forum.aspose.com/c/cells/9) för stöd från samhället och myndigheterna.
-5. **Kostar det något att använda Aspose.Cells?**
-   - En gratis provperiod är tillgänglig, men långvarig användning kräver att man köper en licens eller anskaffar en tillfällig.
+**Vad används Aspose.Cells för Java till?**  
+Aspose.Cells för Java är ett bibliotek utformat för att skapa, modifiera och konvertera Excel-filer i Java-applikationer.
+
+**Hur konfigurerar jag Maven-beroendet för Aspose.Cells?**  
+Lägg till relevant `<dependency>` inträde till din `pom.xml` filen som visas ovan.
+
+**Kan jag signera flera dokument samtidigt med XAdES?**  
+Även om den här handledningen täcker ett enda dokument, kan du utöka den till att batchbearbeta flera Excel-filer med hjälp av loopar och liknande logik.
+
+**Var kan jag få support för Aspose.Cells-problem?**  
+Besök [Aspose-forumet](https://forum.aspose.com/c/cells/9) för stöd från samhället och myndigheterna.
+
+**Kostar det något att använda Aspose.Cells?**  
+En gratis provperiod är tillgänglig, men långvarig användning kräver att man köper en licens eller anskaffar en tillfällig.
 
 ## Resurser
 - Dokumentation: [Aspose.Cells Java-referens](https://reference.aspose.com/cells/java/)

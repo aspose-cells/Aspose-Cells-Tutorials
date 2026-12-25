@@ -98,16 +98,21 @@ Om uw vaardigheden verder te verbeteren, kunt u de extra functies verkennen die 
 **Volgende stappen**: Probeer deze oplossing in uw projecten te implementeren en experimenteer met andere aanpassingsopties die Aspose.Cells biedt.
 
 ## FAQ-sectie
-1. **Welke bestandsindelingen kan ik gebruiken voor aangepaste lettertypen?**
-   - Ondersteunde lettertypeformaten zijn .ttf- en .otf-bestanden.
-2. **Kan ik deze instellingen tegelijkertijd op meerdere werkmappen toepassen?**
-   - Ja, u kunt de `IndividualFontConfigs` één keer en hergebruik het in verschillende werkmappen.
-3. **Is Aspose.Cells gratis te gebruiken?**
-   - Er is een proefversie beschikbaar om te evalueren. Voor volledige functionaliteit is een licentie vereist.
-4. **Kan ik deze functionaliteit integreren met andere systemen?**
-   - Ja, u kunt Aspose.Cells eenvoudig integreren in uw bestaande .NET-toepassingen en -workflows.
-5. **Hoe ga ik om met problemen met lettertypelicenties?**
-   - Zorg ervoor dat u over de benodigde licenties beschikt voor aangepaste lettertypen die u in uw documenten gebruikt.
+
+**Welke bestandsindelingen kan ik gebruiken voor aangepaste lettertypen?**  
+Ondersteunde lettertypeformaten zijn .ttf- en .otf-bestanden.
+
+**Kan ik deze instellingen tegelijkertijd op meerdere werkmappen toepassen?**  
+Ja, u kunt de `IndividualFontConfigs` één keer en hergebruik het in verschillende werkmappen.
+
+**Is Aspose.Cells gratis te gebruiken?**  
+Er is een proefversie beschikbaar om te evalueren. Voor volledige functionaliteit is een licentie vereist.
+
+**Kan ik deze functionaliteit integreren met andere systemen?**  
+Ja, u kunt Aspose.Cells eenvoudig integreren in uw bestaande .NET-toepassingen en -workflows.
+
+**Hoe ga ik om met problemen met lettertypelicenties?**  
+Zorg ervoor dat u over de benodigde licenties beschikt voor aangepaste lettertypen die u in uw documenten gebruikt.
 
 ## Bronnen
 - [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/)

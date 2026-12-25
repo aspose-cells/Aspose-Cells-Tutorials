@@ -135,20 +135,21 @@ Considere explorar funcionalidades adicionais oferecidas pelo Aspose.Cells, como
 **Chamada para ação**: Experimente implementar a solução e explore como ela se encaixa nos seus projetos!
 
 ## Seção de perguntas frequentes
-1. **Como instalo o Aspose.Cells para .NET?**
-   - Use o .NET CLI ou o Gerenciador de Pacotes no Visual Studio para adicioná-lo ao seu projeto.
 
-2. **Posso usar esta biblioteca para arquivos grandes do Excel?**
-   - Sim, mas considere otimizar o uso de memória processando dados em blocos.
+**Como instalo o Aspose.Cells para .NET?**  
+Use o .NET CLI ou o Gerenciador de Pacotes no Visual Studio para adicioná-lo ao seu projeto.
 
-3. **Quais são alguns problemas comuns com a cópia de colunas?**
-   - Certifique-se de que os índices de coluna e os caminhos da pasta de trabalho estejam definidos corretamente para evitar exceções.
+**Posso usar esta biblioteca para arquivos grandes do Excel?**  
+Sim, mas considere otimizar o uso de memória processando dados em blocos.
 
-4. **Existe um limite para o número de colunas que posso copiar?**
-   - Teoricamente, não; no entanto, o desempenho pode variar dependendo das capacidades do sistema.
+**Quais são alguns problemas comuns com a cópia de colunas?**  
+Certifique-se de que os índices de coluna e os caminhos da pasta de trabalho estejam definidos corretamente para evitar exceções.
 
-5. **Como lidar com erros durante a operação?**
-   - Implemente blocos try-catch para gerenciar exceções e depurar efetivamente.
+**Existe um limite para o número de colunas que posso copiar?**  
+Teoricamente, não; no entanto, o desempenho pode variar dependendo das capacidades do sistema.
+
+**Como lidar com erros durante a operação?**  
+Implemente blocos try-catch para gerenciar exceções e depurar efetivamente.
 
 ## Recursos
 - [Documentação do Aspose.Cells](https://reference.aspose.com/cells/net/)

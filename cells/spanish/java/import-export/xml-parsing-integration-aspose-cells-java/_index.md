@@ -177,16 +177,20 @@ Experimente con estructuras XML más complejas u otros formatos compatibles con 
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo manejo archivos XML grandes?**
-   - Utilice analizadores de streaming como SAX para lograr mayor eficiencia.
-2. **¿Puedo integrar otros formatos de datos con Aspose.Cells?**
-   - Sí, admite CSV y JSON entre otros.
-3. **¿Qué pasa si la cadena XML está mal formada?**
-   - Implementar el manejo de errores para detectar excepciones de análisis.
-4. **¿Cómo actualizo mi biblioteca Aspose.Cells?**
-   - Busque actualizaciones en su herramienta de gestión de dependencias (Maven/Gradle).
-5. **¿Es Aspose.Cells adecuado para aplicaciones empresariales?**
-   - Por supuesto, está diseñado teniendo en cuenta el rendimiento y la escalabilidad.
+**¿Cómo manejo archivos XML grandes?**  
+Utilice analizadores de streaming como SAX para lograr mayor eficiencia.
+
+**¿Puedo integrar otros formatos de datos con Aspose.Cells?**  
+Sí, admite CSV y JSON entre otros.
+
+**¿Qué pasa si la cadena XML está mal formada?**  
+Implementar el manejo de errores para detectar excepciones de análisis.
+
+**¿Cómo actualizo mi biblioteca Aspose.Cells?**  
+Busque actualizaciones en su herramienta de gestión de dependencias (Maven/Gradle).
+
+**¿Es Aspose.Cells adecuado para aplicaciones empresariales?**  
+Por supuesto, está diseñado teniendo en cuenta el rendimiento y la escalabilidad.
 
 ## Recursos
 

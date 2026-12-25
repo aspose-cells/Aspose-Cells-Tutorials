@@ -129,20 +129,20 @@ In diesem Handbuch haben Sie gelernt, wie Sie Aspose.Cells .NET verwenden, um Fo
 
 ## FAQ-Bereich
 
-1. **Wofür wird Aspose.Cells .NET verwendet?**
-   - Es handelt sich um eine Bibliothek zum programmgesteuerten Verwalten und Bearbeiten von Excel-Dateien, ideal für die Automatisierung von Berichtsaufgaben.
+**Wofür wird Aspose.Cells .NET verwendet?**  
+Es handelt sich um eine Bibliothek zum programmgesteuerten Verwalten und Bearbeiten von Excel-Dateien, ideal für die Automatisierung von Berichtsaufgaben.
 
-2. **Kann ich Aspose.Cells in kommerziellen Projekten verwenden?**
-   - Ja, aber Sie müssen eine entsprechende Lizenz kaufen oder erwerben.
+**Kann ich Aspose.Cells in kommerziellen Projekten verwenden?**  
+Ja, aber Sie müssen eine entsprechende Lizenz kaufen oder erwerben.
 
-3. **Wie verarbeite ich große Datensätze mit Aspose.Cells?**
-   - Nutzen Sie effiziente Datenhandhabungstechniken und verwalten Sie den Speicher, indem Sie Objekte entsorgen, wenn sie nicht mehr benötigt werden.
+**Wie verarbeite ich große Datensätze mit Aspose.Cells?**  
+Nutzen Sie effiziente Datenhandhabungstechniken und verwalten Sie den Speicher, indem Sie Objekte entsorgen, wenn sie nicht mehr benötigt werden.
 
-4. **Welche Probleme treten häufig beim Einrichten von Aspose.Cells für .NET auf?**
-   - Zu den häufigsten Problemen zählen falsche Installationspfade für Bibliotheken oder Lizenzdateifehler.
+**Welche Probleme treten häufig beim Einrichten von Aspose.Cells für .NET auf?**  
+Zu den häufigsten Problemen zählen falsche Installationspfade für Bibliotheken oder Lizenzdateifehler.
 
-5. **Kann ich Aspose.Cells in andere Programmiersprachen integrieren?**
-   - Obwohl es hauptsächlich in .NET verwendet wird, kann es mithilfe von Interop-Diensten in andere Umgebungen integriert werden, die COM-Objekte unterstützen.
+**Kann ich Aspose.Cells in andere Programmiersprachen integrieren?**  
+Obwohl es hauptsächlich in .NET verwendet wird, kann es mithilfe von Interop-Diensten in andere Umgebungen integriert werden, die COM-Objekte unterstützen.
 
 ## Ressourcen
 

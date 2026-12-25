@@ -158,16 +158,21 @@ Dengan menguasai Aspose.Cells untuk Java, Anda dapat mengotomatiskan tugas-tugas
 **Cselekvésre ösztönzés:** Cobalah menerapkan teknik ini dalam proyek Anda hari ini dan saksikan peningkatan signifikan dalam penanganan data spreadsheet!
 
 ## GYIK szekció
-1. **Apa itu Aspose.Cells untuk Java?**
-   - Ini adalah pustaka hebat yang memungkinkan Anda memanipulasi file Excel secara terprogram dalam Java, menawarkan fitur ekstensif untuk bekerja dengan lembar kerja.
-2. **Hogyan telepíthetem az Aspose.Cells-t a projektembe?**
-   - Gunakan Maven atau Gradle seperti yang ditunjukkan di atas untuk menambahkan dependensi dan memastikan lingkungan Anda disiapkan dengan benar.
-3. **Használhatom az Aspose.Cells-t licenc vásárlása nélkül?**
-   - Ya, Anda dapat memulai dengan lisensi uji coba gratis untuk menjelajahi fungsinya sebelum melakukan pembelian.
-4. **Apa saja masalah kinerja umum saat menggunakan file Excel berukuran besar?**
-   - Masalah potensial meliputi kebocoran memori dan waktu pemrosesan yang lambat; ini dapat diatasi dengan mengoptimalkan kode dan mengelola sumber daya secara efisien.
-5. **Bagaimana cara menyimpan perubahan yang dibuat pada berkas Excel?**
-   - Használd a `save` metode pada suatu `Workbook` objek, yang menentukan jalur keluaran dan nama file yang Anda inginkan.
+
+**Apa itu Aspose.Cells untuk Java?**  
+Ini adalah pustaka hebat yang memungkinkan Anda memanipulasi file Excel secara terprogram dalam Java, menawarkan fitur ekstensif untuk bekerja dengan lembar kerja.
+
+**Hogyan telepíthetem az Aspose.Cells-t a projektembe?**  
+Gunakan Maven atau Gradle seperti yang ditunjukkan di atas untuk menambahkan dependensi dan memastikan lingkungan Anda disiapkan dengan benar.
+
+**Használhatom az Aspose.Cells-t licenc vásárlása nélkül?**  
+Ya, Anda dapat memulai dengan lisensi uji coba gratis untuk menjelajahi fungsinya sebelum melakukan pembelian.
+
+**Apa saja masalah kinerja umum saat menggunakan file Excel berukuran besar?**  
+Masalah potensial meliputi kebocoran memori dan waktu pemrosesan yang lambat; ini dapat diatasi dengan mengoptimalkan kode dan mengelola sumber daya secara efisien.
+
+**Bagaimana cara menyimpan perubahan yang dibuat pada berkas Excel?**  
+Használd a `save` metode pada suatu `Workbook` objek, yang menentukan jalur keluaran dan nama file yang Anda inginkan.
 
 ## Erőforrás
 - **Dokumentáció:** [Referensi Aspose.Cells untuk Java](https://reference.aspose.com/cells/java/)

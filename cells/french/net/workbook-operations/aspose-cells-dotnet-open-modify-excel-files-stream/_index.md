@@ -144,11 +144,21 @@ Félicitations ! Vous maîtrisez désormais l'ouverture et la modification de f
 Pour les prochaines étapes, envisagez d'explorer des fonctionnalités plus avancées d'Aspose.Cells ou de l'intégrer à d'autres technologies de votre pile. N'hésitez pas à expérimenter et à innover !
 
 ## Section FAQ
-1. **Quelle est l’utilisation principale de FileStream avec Aspose.Cells ?** Il vous permet d'ouvrir et de manipuler des fichiers Excel par programmation sans avoir recours à Microsoft Office.
-2. **Puis-je modifier d’autres propriétés en plus de la visibilité ?** Oui, vous pouvez accéder à une large gamme de propriétés de feuille de calcul telles que les noms, les couleurs et les formules.
-3. **Existe-t-il une limite à la taille des fichiers Excel qu'Aspose.Cells peut gérer ?** Aspose.Cells prend en charge efficacement les fichiers volumineux, mais les performances peuvent varier en fonction des ressources de votre système.
-4. **Comment démarrer avec Aspose.Cells si je n’ai pas installé Visual Studio ?** Vous pouvez utiliser .NET CLI ou tout autre IDE prenant en charge les packages C# et NuGet.
-5. **Que dois-je faire si mon fichier Excel est protégé par mot de passe ?** Utilisez le `Workbook` constructeur qui accepte un paramètre de mot de passe pour gérer les fichiers cryptés.
+
+**Quelle est l’utilisation principale de FileStream avec Aspose.Cells ?**  
+Il vous permet d'ouvrir et de manipuler des fichiers Excel par programmation sans avoir recours à Microsoft Office.
+
+**Puis-je modifier d’autres propriétés en plus de la visibilité ?**  
+Oui, vous pouvez accéder à une large gamme de propriétés de feuille de calcul telles que les noms, les couleurs et les formules.
+
+**Existe-t-il une limite à la taille des fichiers Excel qu'Aspose.Cells peut gérer ?**  
+Aspose.Cells prend en charge efficacement les fichiers volumineux, mais les performances peuvent varier en fonction des ressources de votre système.
+
+**Comment démarrer avec Aspose.Cells si je n’ai pas installé Visual Studio ?**  
+Vous pouvez utiliser .NET CLI ou tout autre IDE prenant en charge les packages C# et NuGet.
+
+**Que dois-je faire si mon fichier Excel est protégé par mot de passe ?**  
+Utilisez le `Workbook` constructeur qui accepte un paramètre de mot de passe pour gérer les fichiers cryptés.
 
 ## Ressources
 - [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/)

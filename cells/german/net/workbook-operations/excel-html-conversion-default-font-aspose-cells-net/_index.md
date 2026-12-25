@@ -158,16 +158,21 @@ Sie haben gelernt, wie Sie beim Konvertieren von Excel-Dateien in HTML mit Aspos
 **Nächste Schritte**: Versuchen Sie, diese Lösung in Ihren Projekten zu implementieren und passen Sie sie an Ihre spezifischen Anforderungen an.
 
 ## FAQ-Bereich
-1. **Was ist Aspose.Cells für .NET?**
-   - Eine Bibliothek, die die Bearbeitung und Konvertierung von Excel-Dateien innerhalb von .NET-Anwendungen ermöglicht.
-2. **Wie installiere ich Aspose.Cells?**
-   - Verwenden Sie den NuGet-Paket-Manager oder die .NET-CLI wie oben gezeigt.
-3. **Kann ich diese Funktion mit älteren Versionen von .NET verwenden?**
-   - Stellen Sie die Kompatibilität sicher, indem Sie die Systemanforderungen der Bibliothek überprüfen.
-4. **Was ist, wenn meine Standardschriftart nicht auf allen Systemen unterstützt wird?**
-   - Um plattformübergreifende Konsistenz zu gewährleisten, wird die angegebene Standardschriftart verwendet.
-5. **Wo finde ich weitere Ressourcen und Support für Aspose.Cells?**
-   - Siehe [Aspose-Dokumentation](https://reference.aspose.com/cells/net/) oder die [Support-Forum](https://forum.aspose.com/c/cells/9).
+
+**Was ist Aspose.Cells für .NET?**  
+Eine Bibliothek, die die Bearbeitung und Konvertierung von Excel-Dateien innerhalb von .NET-Anwendungen ermöglicht.
+
+**Wie installiere ich Aspose.Cells?**  
+Verwenden Sie den NuGet-Paket-Manager oder die .NET-CLI wie oben gezeigt.
+
+**Kann ich diese Funktion mit älteren Versionen von .NET verwenden?**  
+Stellen Sie die Kompatibilität sicher, indem Sie die Systemanforderungen der Bibliothek überprüfen.
+
+**Was ist, wenn meine Standardschriftart nicht auf allen Systemen unterstützt wird?**  
+Um plattformübergreifende Konsistenz zu gewährleisten, wird die angegebene Standardschriftart verwendet.
+
+**Wo finde ich weitere Ressourcen und Support für Aspose.Cells?**  
+Siehe [Aspose-Dokumentation](https://reference.aspose.com/cells/net/) oder die [Support-Forum](https://forum.aspose.com/c/cells/9).
 
 ## Ressourcen
 - **Dokumentation**: [Aspose.Cells .NET-Referenz](https://reference.aspose.com/cells/net/)

@@ -128,20 +128,21 @@ Untuk eksplorasi lebih lanjut, pertimbangkan untuk mengintegrasikan fungsi ini k
 **Következő lépések**Bereksperimenlah dengan berbagai efek visual dalam file Excel Anda dan lihat bagaimana Aspose.Cells dapat menyederhanakan alur kerja Anda.
 
 ## GYIK szekció
-1. **Bagaimana cara mengatur Aspose.Cells untuk Java?**
-   - Gunakan dependensi Maven atau Gradle, seperti yang ditunjukkan di atas, dan pastikan Anda memiliki pengaturan lingkungan yang benar.
-   
-2. **Bisakah saya membaca efek visual lain selain cahaya dalam file Excel menggunakan Aspose.Cells?**
-   - Ya, Aspose.Cells mendukung berbagai efek bentuk seperti bayangan, pantulan, dll.
 
-3. **Bagaimana jika berkas Excel saya tidak berisi bentuk dengan efek cahaya?**
-   - Kode tersebut tidak akan menimbulkan kesalahan; hanya saja tidak akan menemukan properti untuk dibaca.
+**Bagaimana cara mengatur Aspose.Cells untuk Java?**  
+Gunakan dependensi Maven atau Gradle, seperti yang ditunjukkan di atas, dan pastikan Anda memiliki pengaturan lingkungan yang benar.
 
-4. **Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**
-   - Manfaatkan fitur pengoptimalan memori Aspose.Cells dan pertimbangkan untuk memproses buku kerja dalam segmen yang lebih kecil jika memungkinkan.
+**Bisakah saya membaca efek visual lain selain cahaya dalam file Excel menggunakan Aspose.Cells?**  
+Ya, Aspose.Cells mendukung berbagai efek bentuk seperti bayangan, pantulan, dll.
 
-5. **Hol kaphatok segítséget, ha problémákba ütközöm az Aspose.Cells használatával?**
-   - Látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9) untuk panduan dari pakar komunitas dan staf Aspose.
+**Bagaimana jika berkas Excel saya tidak berisi bentuk dengan efek cahaya?**  
+Kode tersebut tidak akan menimbulkan kesalahan; hanya saja tidak akan menemukan properti untuk dibaca.
+
+**Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**  
+Manfaatkan fitur pengoptimalan memori Aspose.Cells dan pertimbangkan untuk memproses buku kerja dalam segmen yang lebih kecil jika memungkinkan.
+
+**Hol kaphatok segítséget, ha problémákba ütközöm az Aspose.Cells használatával?**  
+Látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9) untuk panduan dari pakar komunitas dan staf Aspose.
 
 ## Erőforrás
 - **Dokumentáció**: [Dokumentasi Java Aspose.Cells](https://reference.aspose.com/cells/java/)

@@ -147,16 +147,21 @@ public class OpeningExcel95_5_0XLSFiles {
 **号召性用语：** 立即尝试实施此解决方案，以充分发挥 Java 应用程序中处理旧版 Excel 文件的潜力！
 
 ## 常见问题解答部分
-1. **我可以将 Aspose.Cells 与其他文件格式一起使用吗？**
-   - 是的，Aspose.Cells 支持多种文件格式，包括 XLSX、CSV 等。
-2. **打开 XLS 文件时常见问题有哪些？**
-   - 路径错误或缺少依赖项可能会导致文件加载失败。
-3. **对于大型数据集使用 Aspose.Cells 是否会产生性能开销？**
-   - 虽然 Aspose.Cells 针对性能进行了优化，但请考虑对非常大的数据集进行批处理，以有效地管理资源使用情况。
-4. **如何处理打开 Excel 文件时出现的异常？**
-   - 在代码周围使用 try-catch 块来优雅地处理文件操作期间的任何潜在错误。
-5. **在哪里可以找到有关 Aspose.Cells 功能的更多文档？**
-   - 详细文档可参见 [Aspose 文档](https://reference。aspose.com/cells/java/).
+
+**我可以将 Aspose.Cells 与其他文件格式一起使用吗？**  
+是的，Aspose.Cells 支持多种文件格式，包括 XLSX、CSV 等。
+
+**打开 XLS 文件时常见问题有哪些？**  
+路径错误或缺少依赖项可能会导致文件加载失败。
+
+**对于大型数据集使用 Aspose.Cells 是否会产生性能开销？**  
+虽然 Aspose.Cells 针对性能进行了优化，但请考虑对非常大的数据集进行批处理，以有效地管理资源使用情况。
+
+**如何处理打开 Excel 文件时出现的异常？**  
+在代码周围使用 try-catch 块来优雅地处理文件操作期间的任何潜在错误。
+
+**在哪里可以找到有关 Aspose.Cells 功能的更多文档？**  
+详细文档可参见 [Aspose 文档](https://reference。aspose.com/cells/java/).
 
 ## 资源
 - **文档**：探索全面的指南和 API 参考 [这里](https://reference。aspose.com/cells/java/).

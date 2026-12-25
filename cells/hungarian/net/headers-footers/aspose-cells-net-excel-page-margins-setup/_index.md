@@ -146,16 +146,21 @@ Ebben az oktatóanyagban azt vizsgáltuk meg, hogyan állíthatunk be oldalmarg�
 Miért ne próbálná ki? Kezdje el ezeket a megoldásokat a saját alkalmazásaiban még ma!
 
 ## GYIK szekció
-1. **Használhatom az Aspose.Cells-t .NET Core-ral?**
-   - Igen, az Aspose.Cells támogatja mind a .NET Framework, mind a .NET Core alkalmazásokat.
-2. **Hogyan kezeljem a kivételeket az oldalmargók beállításakor?**
-   - Csomagold be a kódodat try-catch blokkokba a lehetséges hibák szabályos kezelése érdekében.
-3. **Lehetséges a margókhoz hüvelyktől eltérő egyedi mértékegységet beállítani?**
-   - Igen, az Aspose.Cells különféle mértékegységeket támogat; további részletekért lásd a dokumentációt.
-4. **Mit tegyek, ha a dokumentumom elrendezése váratlanul megváltozik a margók beállítása után?**
-   - Ellenőrizze, hogy minden margóbeállítás helyesen van-e alkalmazva, és keressen ütköző stílusokat vagy formátumokat.
-5. **Hogyan automatizálhatom az Excel-jelentések generálását az Aspose.Cells segítségével?**
-   - Az Aspose.Cells API-jával programozottan hozhat létre, módosíthat és menthet Excel-fájlokat az adatigényei alapján.
+
+**Használhatom az Aspose.Cells-t .NET Core-ral?**  
+Igen, az Aspose.Cells támogatja mind a .NET Framework, mind a .NET Core alkalmazásokat.
+
+**Hogyan kezeljem a kivételeket az oldalmargók beállításakor?**  
+Csomagold be a kódodat try-catch blokkokba a lehetséges hibák szabályos kezelése érdekében.
+
+**Lehetséges a margókhoz hüvelyktől eltérő egyedi mértékegységet beállítani?**  
+Igen, az Aspose.Cells különféle mértékegységeket támogat; további részletekért lásd a dokumentációt.
+
+**Mit tegyek, ha a dokumentumom elrendezése váratlanul megváltozik a margók beállítása után?**  
+Ellenőrizze, hogy minden margóbeállítás helyesen van-e alkalmazva, és keressen ütköző stílusokat vagy formátumokat.
+
+**Hogyan automatizálhatom az Excel-jelentések generálását az Aspose.Cells segítségével?**  
+Az Aspose.Cells API-jával programozottan hozhat létre, módosíthat és menthet Excel-fájlokat az adatigényei alapján.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

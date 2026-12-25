@@ -215,9 +215,11 @@ Dalam panduan ini, Anda telah mempelajari cara membuat dan mengonfigurasi buku k
 
 ## GYIK szekció
 
-1. **Hogyan tudom beállítani az Aspose.Cells-t a projektemben?**
-   - Gunakan dependensi Maven atau Gradle seperti yang diuraikan dalam panduan ini.
-2. **Bisakah saya menata seluruh baris atau kolom dengan Aspose.Cells?**
-   - Ya, Anda dapat menerapkan gaya ke rentang menggunakan `StyleFlag` osztály.
-3. **Format file apa yang didukung Aspose.Cells untuk Java?**
-   - Mendukung berbagai format Excel, termasuk XLSX dan CSV.
+**Hogyan tudom beállítani az Aspose.Cells-t a projektemben?**  
+Gunakan dependensi Maven atau Gradle seperti yang diuraikan dalam panduan ini.
+
+**Bisakah saya menata seluruh baris atau kolom dengan Aspose.Cells?**  
+Ya, Anda dapat menerapkan gaya ke rentang menggunakan `StyleFlag` osztály.
+
+**Format file apa yang didukung Aspose.Cells untuk Java?**  
+Mendukung berbagai format Excel, termasuk XLSX dan CSV.

@@ -131,16 +131,21 @@ Aspose.Cells for Java kullanarak Excel filtreleme görevlerini otomatikleştirme
 **Sonraki Adımlar**: Uygulamalarınızı zenginleştirmek için grafik ve pivot tablolar gibi daha fazla özelliği keşfedin. Daha sonra ek işlevler uygulamayı deneyin!
 
 ## SSS Bölümü
-1. **Java için Aspose.Cells nedir?**
-   - Java'da Excel dosyalarıyla çalışmak, dosya oluşturma, düzenleme ve dönüştürme olanağı sağlayan güçlü bir kütüphane.
-2. **Aspose.Cells ile büyük veri kümelerini nasıl verimli bir şekilde yönetebilirim?**
-   - Çalışma kitaplarını derhal kapatmak ve gerektiğinde verileri parçalar halinde işlemek gibi bellek yönetimi uygulamalarını kullanın.
-3. **Birden fazla sütuna aynı anda filtre uygulayabilir miyim?**
-   - Evet, indekslerini belirterek çeşitli sütunlar için otomatik filtreler ayarlayın.
-4. **Aradaki fark nedir? `matchBlanks` ve diğer filtre türleri?**
-   - `matchBlanks` Diğer yöntemler belirli değerlere veya koşullara odaklanırken, boş olmayan hücreleri hedefler.
-5. **Aspose.Cells kullanımına dair daha fazla örneği nerede bulabilirim?**
-   - Ziyaret etmek [Aspose Belgeleri](https://reference.aspose.com/cells/java/) Ayrıntılı kılavuzlar ve kod örnekleri için.
+
+**Java için Aspose.Cells nedir?**  
+Java'da Excel dosyalarıyla çalışmak, dosya oluşturma, düzenleme ve dönüştürme olanağı sağlayan güçlü bir kütüphane.
+
+**Aspose.Cells ile büyük veri kümelerini nasıl verimli bir şekilde yönetebilirim?**  
+Çalışma kitaplarını derhal kapatmak ve gerektiğinde verileri parçalar halinde işlemek gibi bellek yönetimi uygulamalarını kullanın.
+
+**Birden fazla sütuna aynı anda filtre uygulayabilir miyim?**  
+Evet, indekslerini belirterek çeşitli sütunlar için otomatik filtreler ayarlayın.
+
+**Aradaki fark nedir? `matchBlanks` ve diğer filtre türleri?**  
+`matchBlanks` Diğer yöntemler belirli değerlere veya koşullara odaklanırken, boş olmayan hücreleri hedefler.
+
+**Aspose.Cells kullanımına dair daha fazla örneği nerede bulabilirim?**  
+Ziyaret etmek [Aspose Belgeleri](https://reference.aspose.com/cells/java/) Ayrıntılı kılavuzlar ve kod örnekleri için.
 
 ## Kaynaklar
 - **Belgeleme**: Kapsamlı kılavuzları keşfedin [Aspose Belgeleri](https://reference.aspose.com/cells/java/).

@@ -156,20 +156,20 @@ Para continuar explorando os recursos do Aspose.Cells, considere mergulhar em su
 
 ## Seção de perguntas frequentes
 
-1. **O que são marcadores inteligentes?**
-   - Os marcadores inteligentes no Aspose.Cells para .NET funcionam como marcadores de posição em modelos do Excel que podem ser substituídos automaticamente por dados reais durante o processamento.
+**O que são marcadores inteligentes?**  
+Os marcadores inteligentes no Aspose.Cells para .NET funcionam como marcadores de posição em modelos do Excel que podem ser substituídos automaticamente por dados reais durante o processamento.
 
-2. **Como lidar com grandes conjuntos de dados de forma eficiente?**
-   - Divida seu conjunto de dados em pedaços menores e processe-os incrementalmente para evitar estouro de memória.
+**Como lidar com grandes conjuntos de dados de forma eficiente?**  
+Divida seu conjunto de dados em pedaços menores e processe-os incrementalmente para evitar estouro de memória.
 
-3. **Posso integrar o Aspose.Cells com outros aplicativos?**
-   - Sim, o Aspose.Cells para .NET pode ser integrado a vários sistemas como CRM ou ERP para automatizar fluxos de trabalho de dados.
+**Posso integrar o Aspose.Cells com outros aplicativos?**  
+Sim, o Aspose.Cells para .NET pode ser integrado a vários sistemas como CRM ou ERP para automatizar fluxos de trabalho de dados.
 
-4. **Existe uma versão gratuita do Aspose.Cells?**
-   - Uma versão de teste está disponível para permitir que você teste os recursos, embora tenha limitações em comparação à versão completa licenciada.
+**Existe uma versão gratuita do Aspose.Cells?**  
+Uma versão de teste está disponível para permitir que você teste os recursos, embora tenha limitações em comparação à versão completa licenciada.
 
-5. **O que devo fazer se os marcadores inteligentes não estiverem sendo processados corretamente?**
-   - Verifique novamente a sintaxe do espaço reservado do seu modelo e certifique-se de que ela corresponda com precisão à estrutura da sua fonte de dados.
+**O que devo fazer se os marcadores inteligentes não estiverem sendo processados corretamente?**  
+Verifique novamente a sintaxe do espaço reservado do seu modelo e certifique-se de que ela corresponda com precisão à estrutura da sua fonte de dados.
 
 ## Recursos
 

@@ -122,16 +122,21 @@ Door deze handleiding te volgen, hebt u geleerd hoe u alle pagina-einden in een 
 We raden u aan deze oplossing te proberen en de uitgebreide mogelijkheden van Aspose.Cells te verkennen. Veel plezier met coderen!
 
 ## FAQ-sectie
-1. **Wat is Aspose.Cells voor .NET?**
-   - Een krachtige bibliotheek voor het programmatisch bewerken van Excel-bestanden met behulp van C#.
-2. **Hoe installeer ik Aspose.Cells in mijn project?**
-   - Gebruik de .NET CLI of Package Manager om het als afhankelijkheid toe te voegen.
-3. **Kan ik Aspose.Cells gebruiken zonder een licentie aan te schaffen?**
-   - Ja, u kunt beginnen met een gratis proefperiode of een tijdelijke licentie voor uitgebreide toegang aanschaffen.
-4. **Is deze methode compatibel met alle versies van Excel-bestanden?**
-   - Ja, Aspose.Cells ondersteunt verschillende formaten, waaronder .xls en .xlsx.
-5. **Wat moet ik doen als er fouten optreden bij het opslaan van het bestand?**
-   - Zorg ervoor dat de directorypaden juist zijn en controleer of er voldoende schrijfrechten zijn.
+
+**Wat is Aspose.Cells voor .NET?**  
+Een krachtige bibliotheek voor het programmatisch bewerken van Excel-bestanden met behulp van C#.
+
+**Hoe installeer ik Aspose.Cells in mijn project?**  
+Gebruik de .NET CLI of Package Manager om het als afhankelijkheid toe te voegen.
+
+**Kan ik Aspose.Cells gebruiken zonder een licentie aan te schaffen?**  
+Ja, u kunt beginnen met een gratis proefperiode of een tijdelijke licentie voor uitgebreide toegang aanschaffen.
+
+**Is deze methode compatibel met alle versies van Excel-bestanden?**  
+Ja, Aspose.Cells ondersteunt verschillende formaten, waaronder .xls en .xlsx.
+
+**Wat moet ik doen als er fouten optreden bij het opslaan van het bestand?**  
+Zorg ervoor dat de directorypaden juist zijn en controleer of er voldoende schrijfrechten zijn.
 
 ## Bronnen
 - **Documentatie:** [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/)

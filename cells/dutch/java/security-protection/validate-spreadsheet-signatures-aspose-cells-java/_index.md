@@ -180,16 +180,20 @@ Voor verdere verkenning kunt u dieper ingaan op de andere functionaliteiten van 
 
 ## FAQ-sectie
 
-1. **Kan ik Aspose.Cells gebruiken zonder licentie?**
-   - Ja, maar de evaluatieversie heeft beperkingen wat betreft functionaliteit en bestandsgrootte.
-2. **Hoe kan ik meerdere digitale handtekeningen in één spreadsheet verwerken?**
-   - Gebruik de `DigitalSignatureCollection` om door elke handtekening te itereren ter validatie.
-3. **Wat als mijn handtekening ongeldig is?**
-   - Doe nader onderzoek door de certificaatgegevens te controleren of contact op te nemen met uw IT-afdeling.
-4. **Kan Aspose.Cells Excel-bestanden op een server valideren?**
-   - Absoluut, het is ontworpen voor zowel desktop- als server-side applicaties.
-5. **Wordt er ondersteuning geboden voor andere spreadsheetformaten dan Excel?**
-   - Ja, Aspose.Cells ondersteunt verschillende formaten, waaronder XLSX, CSV en meer.
+**Kan ik Aspose.Cells gebruiken zonder licentie?**  
+Ja, maar de evaluatieversie heeft beperkingen wat betreft functionaliteit en bestandsgrootte.
+
+**Hoe kan ik meerdere digitale handtekeningen in één spreadsheet verwerken?**  
+Gebruik de `DigitalSignatureCollection` om door elke handtekening te itereren ter validatie.
+
+**Wat als mijn handtekening ongeldig is?**  
+Doe nader onderzoek door de certificaatgegevens te controleren of contact op te nemen met uw IT-afdeling.
+
+**Kan Aspose.Cells Excel-bestanden op een server valideren?**  
+Absoluut, het is ontworpen voor zowel desktop- als server-side applicaties.
+
+**Wordt er ondersteuning geboden voor andere spreadsheetformaten dan Excel?**  
+Ja, Aspose.Cells ondersteunt verschillende formaten, waaronder XLSX, CSV en meer.
 
 ## Bronnen
 - [Aspose.Cells-documentatie](https://reference.aspose.com/cells/java/)

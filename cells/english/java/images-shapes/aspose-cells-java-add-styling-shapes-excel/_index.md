@@ -154,20 +154,20 @@ Experiment with different shape types and styles or integrate the library into l
 
 ## FAQ Section
 
-1. **What versions of Aspose.Cells are compatible with Java 11?**
-   - Version 25.3 and later should be compatible, but always check the release notes for any specific requirements.
-   
-2. **How do I apply a gradient fill to other shapes besides rectangles?**
-   - The method `setOneColorGradient` can be applied similarly across different shape types that support fills.
+**What versions of Aspose.Cells are compatible with Java 11?**  
+Version 25.3 and later should be compatible, but always check the release notes for any specific requirements.
 
-3. **Can Aspose.Cells handle large Excel files efficiently?**
-   - Yes, with appropriate memory management and library updates, it handles large files well.
+**How do I apply a gradient fill to other shapes besides rectangles?**  
+The method `setOneColorGradient` can be applied similarly across different shape types that support fills.
 
-4. **What are some common issues when styling shapes in Aspose.Cells?**
-   - Common pitfalls include incorrect coordinate settings or not applying styles before saving the workbook.
+**Can Aspose.Cells handle large Excel files efficiently?**  
+Yes, with appropriate memory management and library updates, it handles large files well.
 
-5. **How can I contribute to improving Aspose.Cells documentation or features?**
-   - Engage with the community on their [support forum](https://forum.aspose.com/c/cells/9) and share feedback or suggestions for improvements.
+**What are some common issues when styling shapes in Aspose.Cells?**  
+Common pitfalls include incorrect coordinate settings or not applying styles before saving the workbook.
+
+**How can I contribute to improving Aspose.Cells documentation or features?**  
+Engage with the community on their [support forum](https://forum.aspose.com/c/cells/9) and share feedback or suggestions for improvements.
 
 ## Resources
 - **Documentation:** Explore detailed guides at [Aspose Documentation](https://reference.aspose.com/cells/java/).

@@ -135,20 +135,21 @@ Este tutorial le ha guiado en la configuración de Aspose.Cells para Java, la cr
 Para llevar sus habilidades más allá, explore las funciones más avanzadas de Aspose.Cells y considere cómo podrían aplicarse a otros aspectos de sus proyectos.
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo manejo archivos grandes de Excel con Aspose.Cells?**
-   - Divida el procesamiento en tareas más pequeñas y aproveche las capacidades de gestión de memoria de Java.
-  
-2. **¿Puedo utilizar Aspose.Cells sin una licencia para producción?**
-   - Si bien puede utilizar una prueba gratuita, es necesario adquirir una licencia para que las aplicaciones comerciales eliminen las limitaciones de evaluación.
 
-3. **¿Cuáles son algunos errores comunes al configurar rangos con nombre?**
-   - Asegúrese de que la sintaxis de la fórmula coincida con la configuración regional deseada y verifique que los nombres de rango no entren en conflicto con los existentes.
+**¿Cómo manejo archivos grandes de Excel con Aspose.Cells?**  
+Divida el procesamiento en tareas más pequeñas y aproveche las capacidades de gestión de memoria de Java.
 
-4. **¿Cómo maneja Aspose.Cells los diferentes formatos de archivos de Excel?**
-   - Admite una amplia gama de formatos, incluidos XLSX, XLSM, CSV y más, lo que permite un manejo flexible de datos.
+**¿Puedo utilizar Aspose.Cells sin una licencia para producción?**  
+Si bien puede utilizar una prueba gratuita, es necesario adquirir una licencia para que las aplicaciones comerciales eliminen las limitaciones de evaluación.
 
-5. **¿Es posible automatizar tareas de Excel sin abrir la aplicación?**
-   - Sí, Aspose.Cells puede realizar todas las operaciones en segundo plano, eliminando la necesidad de tener Microsoft Excel en su servidor o máquina cliente.
+**¿Cuáles son algunos errores comunes al configurar rangos con nombre?**  
+Asegúrese de que la sintaxis de la fórmula coincida con la configuración regional deseada y verifique que los nombres de rango no entren en conflicto con los existentes.
+
+**¿Cómo maneja Aspose.Cells los diferentes formatos de archivos de Excel?**  
+Admite una amplia gama de formatos, incluidos XLSX, XLSM, CSV y más, lo que permite un manejo flexible de datos.
+
+**¿Es posible automatizar tareas de Excel sin abrir la aplicación?**  
+Sí, Aspose.Cells puede realizar todas las operaciones en segundo plano, eliminando la necesidad de tener Microsoft Excel en su servidor o máquina cliente.
 
 ## Recursos
 - **Documentación**:Explora guías detalladas en [Documentación de Aspose](https://reference.aspose.com/cells/java/).

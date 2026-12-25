@@ -119,16 +119,21 @@ With Aspose.Cells for Java, converting Excel worksheets into images is straightf
 **Next Steps:** Try implementing additional features like batch processing of multiple sheets or customizing output formats to expand your project's functionality.
 
 ## FAQ Section
-1. **What is Aspose.Cells for Java?**
-   - It's a library allowing you to manage and convert Excel files in Java applications.
-2. **How do I handle large Excel files with Aspose.Cells?**
-   - Optimize memory usage by managing object lifecycles and using streaming APIs if available.
-3. **Can I customize image dimensions when converting sheets to images?**
-   - Yes, adjust the rendering options or post-process images as needed for specific dimension requirements.
-4. **What are some common errors during conversion?**
-   - Ensure paths are correct and check for sufficient permissions on directories involved in reading/writing files.
-5. **How can I improve image quality?**
-   - Increase DPI settings in `ImageOrPrintOptions` but be mindful of performance trade-offs.
+
+**What is Aspose.Cells for Java?**  
+It's a library allowing you to manage and convert Excel files in Java applications.
+
+**How do I handle large Excel files with Aspose.Cells?**  
+Optimize memory usage by managing object lifecycles and using streaming APIs if available.
+
+**Can I customize image dimensions when converting sheets to images?**  
+Yes, adjust the rendering options or post-process images as needed for specific dimension requirements.
+
+**What are some common errors during conversion?**  
+Ensure paths are correct and check for sufficient permissions on directories involved in reading/writing files.
+
+**How can I improve image quality?**  
+Increase DPI settings in `ImageOrPrintOptions` but be mindful of performance trade-offs.
 
 ## Resources
 - [Aspose.Cells Documentation](https://reference.aspose.com/cells/java/)

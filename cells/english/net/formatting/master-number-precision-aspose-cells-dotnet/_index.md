@@ -144,20 +144,20 @@ Try implementing these solutions in your projects today to maintain precision in
 
 ## FAQ Section
 
-1. **What is the benefit of setting significant digits?**
-   - It ensures numerical accuracy by controlling how many meaningful digits are stored, reducing rounding errors and data inconsistencies.
+**What is the benefit of setting significant digits?**  
+It ensures numerical accuracy by controlling how many meaningful digits are stored, reducing rounding errors and data inconsistencies.
 
-2. **Can I change significant digits after creating a workbook?**
-   - Yes, `CellsHelper.SignificantDigits` can be set at any point before saving your workbook.
+**Can I change significant digits after creating a workbook?**  
+Yes, `CellsHelper.SignificantDigits` can be set at any point before saving your workbook.
 
-3. **How does Aspose.Cells handle large Excel files efficiently?**
-   - By using memory-efficient techniques and allowing processing in chunks to manage resource usage effectively.
+**How does Aspose.Cells handle large Excel files efficiently?**  
+By using memory-efficient techniques and allowing processing in chunks to manage resource usage effectively.
 
-4. **Is Aspose.Cells compatible with all .NET versions?**
-   - Yes, it supports a wide range of .NET Frameworks and Core versions.
+**Is Aspose.Cells compatible with all .NET versions?**  
+Yes, it supports a wide range of .NET Frameworks and Core versions.
 
-5. **Where can I find more resources on Aspose.Cells for .NET?**
-   - Visit the [Aspose Documentation](https://reference.aspose.com/cells/net/) and explore community forums for additional guidance.
+**Where can I find more resources on Aspose.Cells for .NET?**  
+Visit the [Aspose Documentation](https://reference.aspose.com/cells/net/) and explore community forums for additional guidance.
 
 ## Resources
 

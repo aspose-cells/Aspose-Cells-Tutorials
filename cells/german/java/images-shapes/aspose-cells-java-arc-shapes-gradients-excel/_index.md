@@ -170,16 +170,21 @@ Sie haben nun gelernt, wie Sie mit Aspose.Cells für Java Bogenformen mit Verlau
 **Nächste Schritte:** Experimentieren Sie, indem Sie verschiedene Formen hinzufügen oder Ihre Excel-Dateien in größere Projekte integrieren.
 
 ## FAQ-Bereich
-1. **Wie beginne ich mit der Verwendung von Aspose.Cells für Java?**
-   - Installieren Sie die Bibliothek über Maven/Gradle und wenden Sie bei Bedarf eine Lizenz an.
-2. **Kann ich außer Bögen auch andere Formen hinzufügen?**
-   - Ja, erkunden `MsoDrawingType` für verschiedene Optionen.
-3. **Was sind die Best Practices für die Verwaltung großer Excel-Dateien?**
-   - Verwenden Sie Streaming-APIs, um Daten effizient zu verarbeiten.
-4. **Wie kann ich Farbverläufe weiter anpassen?**
-   - Experimentieren Sie mit verschiedenen Farbverlaufsstilen und Farbstopps.
-5. **Ist die Nutzung von Aspose.Cells Java kostenlos?**
-   - Es ist eine Testversion verfügbar, für die volle Funktionalität ist jedoch möglicherweise eine Lizenz erforderlich.
+
+**Wie beginne ich mit der Verwendung von Aspose.Cells für Java?**  
+Installieren Sie die Bibliothek über Maven/Gradle und wenden Sie bei Bedarf eine Lizenz an.
+
+**Kann ich außer Bögen auch andere Formen hinzufügen?**  
+Ja, erkunden `MsoDrawingType` für verschiedene Optionen.
+
+**Was sind die Best Practices für die Verwaltung großer Excel-Dateien?**  
+Verwenden Sie Streaming-APIs, um Daten effizient zu verarbeiten.
+
+**Wie kann ich Farbverläufe weiter anpassen?**  
+Experimentieren Sie mit verschiedenen Farbverlaufsstilen und Farbstopps.
+
+**Ist die Nutzung von Aspose.Cells Java kostenlos?**  
+Es ist eine Testversion verfügbar, für die volle Funktionalität ist jedoch möglicherweise eine Lizenz erforderlich.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/cells/java/)

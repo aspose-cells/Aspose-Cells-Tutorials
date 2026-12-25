@@ -137,16 +137,21 @@ Dzięki temu przewodnikowi nauczyłeś się, jak skutecznie zarządzać wierszam
 W kolejnym kroku rozważ zapoznanie się z innymi funkcjami Aspose.Cells, takimi jak formatowanie komórek lub generowanie wykresów, aby jeszcze bardziej rozszerzyć zestaw narzędzi do zarządzania programem Excel.
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.Cells?** 
-   Aspose.Cells to potężna biblioteka umożliwiająca programowe zarządzanie plikami Excela w różnych językach programowania, w tym Java.
-2. **Czy mogę używać Aspose.Cells z innymi formatami arkuszy kalkulacyjnych?**
-   Tak, Aspose.Cells obsługuje wiele formatów, m.in. XLSX, CSV i PDF.
-3. **Jak radzić sobie z wyjątkami podczas wstawiania lub usuwania wierszy?**
-   Zawsze umieszczaj swoje operacje w blokach try-catch, aby sprawnie zarządzać potencjalnymi błędami.
-4. **Czy istnieje ograniczenie liczby wierszy, które można wstawić lub usunąć?**
-   Choć Aspose.Cells obsługuje duże zbiory danych, wydajność może się różnić w zależności od zasobów systemowych i złożoności plików Excel.
-5. **Czy mogę zautomatyzować te procesy dla wielu plików jednocześnie?**
-   Tak, w swojej aplikacji możesz przechodzić przez wiele plików w pętli, aby programowo stosować operacje na wierszach.
+
+**Czym jest Aspose.Cells?**  
+Aspose.Cells to potężna biblioteka umożliwiająca programowe zarządzanie plikami Excela w różnych językach programowania, w tym Java.
+
+**Czy mogę używać Aspose.Cells z innymi formatami arkuszy kalkulacyjnych?**  
+Tak, Aspose.Cells obsługuje wiele formatów, m.in. XLSX, CSV i PDF.
+
+**Jak radzić sobie z wyjątkami podczas wstawiania lub usuwania wierszy?**  
+Zawsze umieszczaj swoje operacje w blokach try-catch, aby sprawnie zarządzać potencjalnymi błędami.
+
+**Czy istnieje ograniczenie liczby wierszy, które można wstawić lub usunąć?**  
+Choć Aspose.Cells obsługuje duże zbiory danych, wydajność może się różnić w zależności od zasobów systemowych i złożoności plików Excel.
+
+**Czy mogę zautomatyzować te procesy dla wielu plików jednocześnie?**  
+Tak, w swojej aplikacji możesz przechodzić przez wiele plików w pętli, aby programowo stosować operacje na wierszach.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/java/)

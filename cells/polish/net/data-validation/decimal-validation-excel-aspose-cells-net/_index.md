@@ -140,20 +140,20 @@ Kolejne kroki mogą obejmować eksplorację bardziej zaawansowanych funkcji Aspo
 
 ## Sekcja FAQ
 
-1. **Jaki jest cel walidacji komórek?**
-   - Aby mieć pewność, że dane wprowadzane do komórek spełniają określone kryteria, zachowując integralność danych.
-   
-2. **Czy mogę sprawdzać wartości niebędące liczbami dziesiętnymi za pomocą Aspose.Cells?**
-   - Tak, można stosować i weryfikować różne rodzaje walidacji, takie jak długość tekstu lub formaty dat.
+**Jaki jest cel walidacji komórek?**  
+Aby mieć pewność, że dane wprowadzane do komórek spełniają określone kryteria, zachowując integralność danych.
 
-3. **Jak obsługiwać wiele reguł walidacji w jednej komórce?**
-   - Użyj `ValidationCollection` aby zarządzać wieloma regułami dla danej komórki.
+**Czy mogę sprawdzać wartości niebędące liczbami dziesiętnymi za pomocą Aspose.Cells?**  
+Tak, można stosować i weryfikować różne rodzaje walidacji, takie jak długość tekstu lub formaty dat.
 
-4. **Jakie są dostępne opcje licencjonowania dla Aspose.Cells?**
-   - Dostępne opcje obejmują bezpłatne wersje próbne, tymczasowe licencje w celach ewaluacyjnych oraz zakupy komercyjne do ciągłego użytkowania.
+**Jak obsługiwać wiele reguł walidacji w jednej komórce?**  
+Użyj `ValidationCollection` aby zarządzać wieloma regułami dla danej komórki.
 
-5. **Jak zoptymalizować wydajność pracy z dużymi plikami Excela?**
-   - Ogranicz dostęp do wymaganych danych, efektywnie zarządzaj pamięcią i wykorzystuj zoptymalizowane metody Aspose.
+**Jakie są dostępne opcje licencjonowania dla Aspose.Cells?**  
+Dostępne opcje obejmują bezpłatne wersje próbne, tymczasowe licencje w celach ewaluacyjnych oraz zakupy komercyjne do ciągłego użytkowania.
+
+**Jak zoptymalizować wydajność pracy z dużymi plikami Excela?**  
+Ogranicz dostęp do wymaganych danych, efektywnie zarządzaj pamięcią i wykorzystuj zoptymalizowane metody Aspose.
 
 ## Zasoby
 

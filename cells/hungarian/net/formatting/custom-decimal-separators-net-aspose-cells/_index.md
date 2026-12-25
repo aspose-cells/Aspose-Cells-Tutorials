@@ -123,16 +123,20 @@ A tizedesjelek és csoportelválasztók testreszabása az Aspose.Cells for .NET 
 
 ## GYIK szekció
 
-1. **Módosíthatom az elválasztókat egy munkafüzet létrehozása után?**
-   - Igen, a beállítások bármikor módosíthatók a fájl mentése előtt.
-2. **Milyen formátumok támogatottak a tizedesjelek és a csoportelválasztók esetében?**
-   - A leggyakoribb karakterek, például a pontok, vesszők és szóközök támogatottak, a regionális követelményektől függően.
-3. **Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**
-   - Használd az Aspose.Cells memóriaoptimalizálási funkcióit, és szükség esetén darabokban dolgozd fel az adatokat.
-4. **Vannak-e korlátozások az ideiglenes licenc fejlesztési célú használatára?**
-   - Az ideiglenes licencek teljes hozzáférést biztosítanak a funkciókhoz, de 30 nap után lejárnak; a további használathoz megújítás vagy vásárlás szükséges.
-5. **Integrálhatom ezt a megoldást más .NET alkalmazásokkal?**
-   - Az Aspose.Cells természetesen zökkenőmentesen integrálható bármilyen .NET alapú alkalmazásba.
+**Módosíthatom az elválasztókat egy munkafüzet létrehozása után?**  
+Igen, a beállítások bármikor módosíthatók a fájl mentése előtt.
+
+**Milyen formátumok támogatottak a tizedesjelek és a csoportelválasztók esetében?**  
+A leggyakoribb karakterek, például a pontok, vesszők és szóközök támogatottak, a regionális követelményektől függően.
+
+**Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**  
+Használd az Aspose.Cells memóriaoptimalizálási funkcióit, és szükség esetén darabokban dolgozd fel az adatokat.
+
+**Vannak-e korlátozások az ideiglenes licenc fejlesztési célú használatára?**  
+Az ideiglenes licencek teljes hozzáférést biztosítanak a funkciókhoz, de 30 nap után lejárnak; a további használathoz megújítás vagy vásárlás szükséges.
+
+**Integrálhatom ezt a megoldást más .NET alkalmazásokkal?**  
+Az Aspose.Cells természetesen zökkenőmentesen integrálható bármilyen .NET alapú alkalmazásba.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

@@ -109,16 +109,22 @@ Podczas pracy z Aspose.Cells należy wziąć pod uwagę poniższe wskazówki, ab
 Opanowałeś już tworzenie i stosowanie niestandardowych stylów za pomocą Aspose.Cells for Java. Otwiera to nieskończone możliwości programowego ulepszania plików Excel, czyniąc je bardziej profesjonalnymi i przyjaznymi dla użytkownika.
 Następne kroki obejmują eksplorację innych funkcji Aspose.Cells lub integrację z większymi systemami w celu dalszej automatyzacji przepływów pracy. Eksperymentuj z różnymi stylami i konfiguracjami, aby zobaczyć, co najlepiej odpowiada Twoim potrzebom.
 ## Sekcja FAQ
-1. **Które wersje Javy są kompatybilne z Aspose.Cells?**
-   - Aby uzyskać optymalną wydajność, zaleca się korzystanie z JDK 8 lub nowszego.
-2. **Jak mogę zmienić kolor tła komórki?**
-   - Używać `style.setForegroundColor(Color.getYourChoice());` aby ustawić określone kolory.
-3. **Czy mogę zastosować wiele stylów w jednym skoroszycie?**
-   - Tak, możesz tworzyć i stosować różne style obiektów według potrzeb.
-4. **Czy Aspose.Cells nadaje się do dużych zbiorów danych?**
-   - Oczywiście, przy zastosowaniu odpowiednich praktyk zarządzania pamięcią.
-5. **Gdzie mogę uzyskać pomoc, jeśli napotkam problemy?**
-   - Odwiedź [Forum Aspose.Cells](https://forum.aspose.com/c/cells/9) w celu uzyskania pomocy społecznej i zawodowej.
+
+**Które wersje Javy są kompatybilne z Aspose.Cells?**  
+Aby uzyskać optymalną wydajność, zaleca się korzystanie z JDK 8 lub nowszego.
+
+**Jak mogę zmienić kolor tła komórki?**  
+Używać `style.setForegroundColor(Color.getYourChoice());` aby ustawić określone kolory.
+
+**Czy mogę zastosować wiele stylów w jednym skoroszycie?**  
+Tak, możesz tworzyć i stosować różne style obiektów według potrzeb.
+
+**Czy Aspose.Cells nadaje się do dużych zbiorów danych?**  
+Oczywiście, przy zastosowaniu odpowiednich praktyk zarządzania pamięcią.
+
+**Gdzie mogę uzyskać pomoc, jeśli napotkam problemy?**  
+Odwiedź [Forum Aspose.Cells](https://forum.aspose.com/c/cells/9) w celu uzyskania pomocy społecznej i zawodowej.
+
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/cells/java/)
 - [Pobierz Aspose.Cells](https://releases.aspose.com/cells/java/)

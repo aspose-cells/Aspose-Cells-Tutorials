@@ -187,20 +187,20 @@ W kolejnym kroku rozważ zapoznanie się z bardziej zaawansowanymi funkcjami pak
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Cells Java?**
-   - Aspose.Cells for Java to biblioteka umożliwiająca programową pracę z plikami Excela w aplikacjach Java.
+**Czym jest Aspose.Cells Java?**  
+Aspose.Cells for Java to biblioteka umożliwiająca programową pracę z plikami Excela w aplikacjach Java.
 
-2. **Jak skonfigurować bibliotekę Aspose.Cells?**
-   - Skonfiguruj za pomocą Maven lub Gradle, dodając odpowiednią zależność do pliku konfiguracji projektu.
+**Jak skonfigurować bibliotekę Aspose.Cells?**  
+Skonfiguruj za pomocą Maven lub Gradle, dodając odpowiednią zależność do pliku konfiguracji projektu.
 
-3. **Czy mogę modyfikować inne funkcje oprócz SUMA?**
-   - Tak, możesz przedłużyć `AbstractCalculationEngine` aby dostosować dowolną funkcję obsługiwaną przez program Excel.
+**Czy mogę modyfikować inne funkcje oprócz SUMA?**  
+Tak, możesz przedłużyć `AbstractCalculationEngine` aby dostosować dowolną funkcję obsługiwaną przez program Excel.
 
-4. **Jakie są najczęstsze problemy z niestandardowymi silnikami?**
-   - Do typowych problemów zaliczają się nieprawidłowe nadpisywanie metod i problemy ze zgodnością wynikające z nieaktualnych wersji bibliotek.
+**Jakie są najczęstsze problemy z niestandardowymi silnikami?**  
+Do typowych problemów zaliczają się nieprawidłowe nadpisywanie metod i problemy ze zgodnością wynikające z nieaktualnych wersji bibliotek.
 
-5. **Gdzie mogę znaleźć więcej informacji o Aspose.Cells dla Java?**
-   - Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/cells/java/) Aby uzyskać szczegółowe przewodniki i odniesienia do API.
+**Gdzie mogę znaleźć więcej informacji o Aspose.Cells dla Java?**  
+Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/cells/java/) Aby uzyskać szczegółowe przewodniki i odniesienia do API.
 
 ## Zasoby
 

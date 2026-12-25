@@ -127,16 +127,21 @@ Det här steget skriver din optimerade PDF-fil till den angivna katalogen.
 Genom att följa den här guiden har du lärt dig hur du laddar en Excel-fil till en `Workbook` objekt och spara det som en optimerad PDF med Aspose.Cells för Java. Dessa färdigheter är ovärderliga i många professionella situationer där effektivitet och kvalitet är av största vikt. Redo att ta dina färdigheter vidare? Utforska mer avancerade funktioner i Aspose.Cells!
 
 ## FAQ-sektion
-1. **Vilken är den lägsta versionen av JDK som krävs för Aspose.Cells?**
-   - JDK 8 eller högre.
-2. **Hur minskar jag PDF-filstorleken med Aspose.Cells?**
-   - Använda `PdfSaveOptions` med optimeringstyper som `MINIMUM_SIZE`.
-3. **Kan Aspose.Cells hantera komplexa Excel-filer med makron?**
-   - Ja, men vissa funktioner kan kräva en betald licens för full funktionalitet.
-4. **Finns det en gräns för hur många arbetsblad jag kan konvertera till PDF?**
-   - Ingen inneboende begränsning, men prestandan kan variera beroende på systemresurser.
-5. **Hur felsöker jag problem med filsökvägar i Aspose.Cells?**
-   - Se till att alla kataloger är korrekt angivna och tillgängliga för ditt Java-program.
+
+**Vilken är den lägsta versionen av JDK som krävs för Aspose.Cells?**  
+JDK 8 eller högre.
+
+**Hur minskar jag PDF-filstorleken med Aspose.Cells?**  
+Använda `PdfSaveOptions` med optimeringstyper som `MINIMUM_SIZE`.
+
+**Kan Aspose.Cells hantera komplexa Excel-filer med makron?**  
+Ja, men vissa funktioner kan kräva en betald licens för full funktionalitet.
+
+**Finns det en gräns för hur många arbetsblad jag kan konvertera till PDF?**  
+Ingen inneboende begränsning, men prestandan kan variera beroende på systemresurser.
+
+**Hur felsöker jag problem med filsökvägar i Aspose.Cells?**  
+Se till att alla kataloger är korrekt angivna och tillgängliga för ditt Java-program.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/cells/java/)

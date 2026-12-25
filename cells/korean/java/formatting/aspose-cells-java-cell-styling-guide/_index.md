@@ -119,16 +119,22 @@ Worksheet worksheet = workbook.getWorksheets().get(0);
 이 가이드를 따라 하면 Aspose.Cells for Java를 사용하여 Excel 파일의 셀 스타일을 효율적으로 지정할 수 있습니다. 이 도구는 데이터 표현을 향상시킬 뿐만 아니라 수동 조정에 비해 시간을 절약해 줍니다. Aspose.Cells의 더 많은 기능을 살펴보려면 해당 사이트를 방문하세요. [선적 서류 비치](https://reference.aspose.com/cells/java/).
 Excel 시트에 스타일을 적용할 준비가 되셨나요? 한번 시도해 보고 그 가능성을 탐험해 보세요!
 ## FAQ 섹션
-1. **셀에 사용자 정의 글꼴을 설정하려면 어떻게 해야 하나요?**
-   - 사용 `Font` 클래스 메서드와 같은 `setFontName()` 그리고 `setBold()`.
-2. **셀 값에 따라 조건부로 스타일을 적용할 수 있나요?**
-   - 네, 스타일을 적용하기 전에 Java 로직을 사용하여 조건을 결정합니다.
-3. **내 통합 문서에 여러 개의 시트가 포함되어 있는 경우는 어떻게 되나요?**
-   - 다음을 사용하여 액세스하세요. `getWorksheets().get(index)` 방법.
-4. **대용량 Excel 파일을 효율적으로 처리하려면 어떻게 해야 하나요?**
-   - Aspose의 스트리밍 기능을 사용하여 데이터를 덩어리 단위로 처리하고 메모리 사용량을 최적화하세요.
-5. **추가 스타일링 옵션은 어디에서 찾을 수 있나요?**
-   - 를 참조하십시오 [Java용 Aspose.Cells 문서](https://reference.aspose.com/cells/java/).
+
+**셀에 사용자 정의 글꼴을 설정하려면 어떻게 해야 하나요?**  
+사용 `Font` 클래스 메서드와 같은 `setFontName()` 그리고 `setBold()`.
+
+**셀 값에 따라 조건부로 스타일을 적용할 수 있나요?**  
+네, 스타일을 적용하기 전에 Java 로직을 사용하여 조건을 결정합니다.
+
+**내 통합 문서에 여러 개의 시트가 포함되어 있는 경우는 어떻게 되나요?**  
+다음을 사용하여 액세스하세요. `getWorksheets().get(index)` 방법.
+
+**대용량 Excel 파일을 효율적으로 처리하려면 어떻게 해야 하나요?**  
+Aspose의 스트리밍 기능을 사용하여 데이터를 덩어리 단위로 처리하고 메모리 사용량을 최적화하세요.
+
+**추가 스타일링 옵션은 어디에서 찾을 수 있나요?**  
+를 참조하십시오 [Java용 Aspose.Cells 문서](https://reference.aspose.com/cells/java/).
+
 ## 자원
 - [선적 서류 비치](https://reference.aspose.com/cells/java/)
 - [라이브러리 다운로드](https://releases.aspose.com/cells/java/)

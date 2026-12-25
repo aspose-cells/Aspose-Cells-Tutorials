@@ -129,16 +129,22 @@ Wdrażanie niestandardowego `IStreamProvider` Aspose.Cells for Java to skuteczny
 - Poznaj dodatkowe funkcje Aspose.Cells, aby uzyskać bardziej zaawansowane możliwości obsługi dokumentów.
 Gotowy do rozpoczęcia wdrażania? Zanurz się w naszych zasobach poniżej, aby uzyskać dalsze wskazówki i wsparcie!
 ## Sekcja FAQ
-1. **Do czego służy Aspose.Cells for Java?**
-   - Jest to biblioteka umożliwiająca manipulowanie plikami Excela, w tym konwersję do formatu PDF z niestandardowym zarządzaniem zasobami.
-2. **Jak poradzić sobie z dużymi obrazami podczas konwersji plików Excel do PDF?**
-   - Zoptymalizuj rozmiary obrazów przed ich osadzeniem za pomocą `IStreamProvider`.
-3. **Czy mogę używać Aspose.Cells bez konieczności natychmiastowego zakupu licencji?**
-   - Tak, możesz zacząć od bezpłatnego okresu próbnego, aby ocenić jego funkcje.
-4. **Jakie są najczęstsze problemy występujące podczas konwersji plików Excel do formatu PDF?**
-   - Częstymi pułapkami są niewłaściwe zarządzanie zasobami, nieprawidłowe ścieżki plików i niewystarczająca alokacja pamięci.
-5. **Jak zintegrować Aspose.Cells z moimi istniejącymi projektami Java?**
-   - Do zarządzania zależnościami użyj Maven lub Gradle, zgodnie z opisem w sekcji dotyczącej konfiguracji.
+
+**Do czego służy Aspose.Cells for Java?**  
+Jest to biblioteka umożliwiająca manipulowanie plikami Excela, w tym konwersję do formatu PDF z niestandardowym zarządzaniem zasobami.
+
+**Jak poradzić sobie z dużymi obrazami podczas konwersji plików Excel do PDF?**  
+Zoptymalizuj rozmiary obrazów przed ich osadzeniem za pomocą `IStreamProvider`.
+
+**Czy mogę używać Aspose.Cells bez konieczności natychmiastowego zakupu licencji?**  
+Tak, możesz zacząć od bezpłatnego okresu próbnego, aby ocenić jego funkcje.
+
+**Jakie są najczęstsze problemy występujące podczas konwersji plików Excel do formatu PDF?**  
+Częstymi pułapkami są niewłaściwe zarządzanie zasobami, nieprawidłowe ścieżki plików i niewystarczająca alokacja pamięci.
+
+**Jak zintegrować Aspose.Cells z moimi istniejącymi projektami Java?**  
+Do zarządzania zależnościami użyj Maven lub Gradle, zgodnie z opisem w sekcji dotyczącej konfiguracji.
+
 ## Zasoby
 - **Dokumentacja:** [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/java/)
 - **Pobierać:** [Wydania Aspose.Cells](https://releases.aspose.com/cells/java/)

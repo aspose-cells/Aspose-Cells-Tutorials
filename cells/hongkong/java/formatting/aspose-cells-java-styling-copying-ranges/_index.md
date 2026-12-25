@@ -149,20 +149,20 @@ workbook.save(outDir + "/CopyRangeDataOnly_out.xlsx", SaveFormat.XLSX);
 
 ## 常見問題部分
 
-1. **如何取得 Aspose.Cells 的臨時授權？**
-   - 訪問 [臨時許可證頁面](https://purchase.aspose.com/temporary-license/) 申請。
+**如何取得 Aspose.Cells 的臨時授權？**  
+訪問 [臨時許可證頁面](https://purchase.aspose.com/temporary-license/) 申請。
 
-2. **我可以將 Aspose.Cells 與其他程式語言一起使用嗎？**
-   - 是的，它適用於.NET 和 C++。檢查他們的文件。
+**我可以將 Aspose.Cells 與其他程式語言一起使用嗎？**  
+是的，它適用於.NET 和 C++。檢查他們的文件。
 
-3. **如果我的樣式應用不正確怎麼辦？**
-   - 確保 `StyleFlag` 設定與您的樣式選項相符。
+**如果我的樣式應用不正確怎麼辦？**  
+確保 `StyleFlag` 設定與您的樣式選項相符。
 
-4. **是否可以在 Java 中複製帶有格式的範圍？**
-   - 是的， `copyData()` 方法預設複製資料和格式。
+**是否可以在 Java 中複製帶有格式的範圍？**  
+是的， `copyData()` 方法預設複製資料和格式。
 
-5. **如何解決效能問題？**
-   - 審查記憶體管理實踐並考慮大檔案的串流 API。
+**如何解決效能問題？**  
+審查記憶體管理實踐並考慮大檔案的串流 API。
 
 ## 資源
 - [文件](https://reference.aspose.com/cells/java/)

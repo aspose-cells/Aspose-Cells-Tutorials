@@ -126,16 +126,21 @@ In diesem Tutorial haben Sie gelernt, wie Sie Excel-Arbeitsmappen effizient lade
 Zu den nächsten Schritten gehören die Erkundung erweiterter Funktionen von Aspose.Cells oder die Integration dieser Lösung in größere Anwendungen.
 
 ## FAQ-Bereich
-1. **Was passiert, wenn die Fehlermeldung „Datei nicht gefunden“ auftritt?**
-   - Stellen Sie sicher, dass die Dateipfade in `dataDir` Und `outDir` richtig eingestellt sind.
-2. **Wie kann ich bestimmte Blätter als PDF speichern?**
-   - Nutzen `Workbook.save(String fileName, int[] sheetIndexes, PdfSaveOptions opts)` um Blattindizes anzugeben.
-3. **Gibt es eine Möglichkeit, Filter anzuwenden, ohne Diagramme auszuschließen?**
-   - Ja, ändern Sie die `LoadFilter` Optionen zum Ausschließen oder Einschließen verschiedener Arbeitsmappenkomponenten.
-4. **Kann ich Aspose.Cells für Java in kommerziellen Projekten verwenden?**
-   - Absolut! Sie können bei Aspose eine Lizenz erwerben, die den Anforderungen Ihres Projekts entspricht.
-5. **Wie gehe ich effizient mit großen Arbeitsmappen um?**
-   - Erwägen Sie die Verwendung von Streaming-APIs und das Festlegen entsprechender Ladeoptionen, um die Speichernutzung effektiv zu verwalten.
+
+**Was passiert, wenn die Fehlermeldung „Datei nicht gefunden“ auftritt?**  
+Stellen Sie sicher, dass die Dateipfade in `dataDir` Und `outDir` richtig eingestellt sind.
+
+**Wie kann ich bestimmte Blätter als PDF speichern?**  
+Nutzen `Workbook.save(String fileName, int[] sheetIndexes, PdfSaveOptions opts)` um Blattindizes anzugeben.
+
+**Gibt es eine Möglichkeit, Filter anzuwenden, ohne Diagramme auszuschließen?**  
+Ja, ändern Sie die `LoadFilter` Optionen zum Ausschließen oder Einschließen verschiedener Arbeitsmappenkomponenten.
+
+**Kann ich Aspose.Cells für Java in kommerziellen Projekten verwenden?**  
+Absolut! Sie können bei Aspose eine Lizenz erwerben, die den Anforderungen Ihres Projekts entspricht.
+
+**Wie gehe ich effizient mit großen Arbeitsmappen um?**  
+Erwägen Sie die Verwendung von Streaming-APIs und das Festlegen entsprechender Ladeoptionen, um die Speichernutzung effektiv zu verwalten.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/cells/java/)

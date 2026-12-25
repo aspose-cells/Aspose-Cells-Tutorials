@@ -204,18 +204,14 @@ För ytterligare information, besök dokumentationen på deras webbplats [offici
 
 ## FAQ-sektion
 
-1. **Vad behöver jag för att installera Aspose.Cells i mitt .NET-projekt?**
-   
-   Använd de medföljande .NET CLI- eller Package Manager-konsolkommandona för att lägga till Aspose.Cells i ditt projekt.
+**Vad behöver jag för att installera Aspose.Cells i mitt .NET-projekt?**  
+Använd de medföljande .NET CLI- eller Package Manager-konsolkommandona för att lägga till Aspose.Cells i ditt projekt.
 
-2. **Kan jag använda Aspose.Cells med äldre versioner av Visual Studio?**
-   
-   Ja, den är kompatibel med de senaste versionerna av Visual Studio; kontrollera specifik versionskompatibilitet på deras dokumentationssida.
+**Kan jag använda Aspose.Cells med äldre versioner av Visual Studio?**  
+Ja, den är kompatibel med de senaste versionerna av Visual Studio; kontrollera specifik versionskompatibilitet på deras dokumentationssida.
 
-3. **Hur hanterar jag minnesanvändningen effektivt när jag arbetar med stora Excel-filer i .NET?**
-   
-   Kassera objekt och stäng strömmar efter användning. Överväg att bearbeta data i bitar om prestandan är ett problem.
+**Hur hanterar jag minnesanvändningen effektivt när jag arbetar med stora Excel-filer i .NET?**  
+Kassera objekt och stäng strömmar efter användning. Överväg att bearbeta data i bitar om prestandan är ett problem.
 
-4. **Kan Aspose.Cells hantera komplexa former som bilder och diagram?**
-   
-   Ja, den stöder kopiering av en mängd olika former, inklusive bilder, diagram och textrutor.
+**Kan Aspose.Cells hantera komplexa former som bilder och diagram?**  
+Ja, den stöder kopiering av en mängd olika former, inklusive bilder, diagram och textrutor.

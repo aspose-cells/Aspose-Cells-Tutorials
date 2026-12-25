@@ -198,20 +198,20 @@ wb.save(outDir + "/outputInlineCharts.html", options);
 
 ## FAQ 섹션
 
-1. **Aspose.Cells를 사용하여 대용량 Excel 파일을 처리하려면 어떻게 해야 하나요?**  
-   스트리밍 API를 사용하거나 데이터를 청크로 처리하여 메모리를 효율적으로 관리합니다.
+**Aspose.Cells를 사용하여 대용량 Excel 파일을 처리하려면 어떻게 해야 하나요?**  
+스트리밍 API를 사용하거나 데이터를 청크로 처리하여 메모리를 효율적으로 관리합니다.
 
-2. **여러 개의 워크시트를 한 번에 내보낼 수 있나요?**  
-   네, 반복합니다. `WorksheetCollection` 설정을 개별적으로 적용합니다.
+**여러 개의 워크시트를 한 번에 내보낼 수 있나요?**  
+네, 반복합니다. `WorksheetCollection` 설정을 개별적으로 적용합니다.
 
-3. **인쇄 영역이 잘못 내보내지면 어떻게 해야 하나요?**  
-   저장하기 전에 범위 구문을 다시 한 번 확인하고 올바르게 설정되었는지 확인하세요.
+**인쇄 영역이 잘못 내보내지면 어떻게 해야 하나요?**  
+저장하기 전에 범위 구문을 다시 한 번 확인하고 올바르게 설정되었는지 확인하세요.
 
-4. **Aspose.Cells는 모든 Excel 형식과 호환됩니까?**  
-   네, XLS, XLSX, CSV 등 다양한 형식을 지원합니다.
+**Aspose.Cells는 모든 Excel 형식과 호환됩니까?**  
+네, XLS, XLSX, CSV 등 다양한 형식을 지원합니다.
 
-5. **Aspose.Cells Java에 대한 추가 예제는 어디에서 찾을 수 있나요?**  
-   방문하세요 [공식 문서](https://reference.aspose.com/cells/java/) 또는 해당 코드 샘플을 탐색하세요. [GitHub 저장소](https://github.com/aspose-cells/Aspose.Cells-for-Java).
+**Aspose.Cells Java에 대한 추가 예제는 어디에서 찾을 수 있나요?**  
+방문하세요 [공식 문서](https://reference.aspose.com/cells/java/) 또는 해당 코드 샘플을 탐색하세요. [GitHub 저장소](https://github.com/aspose-cells/Aspose.Cells-for-Java).
 
 ## 자원
 

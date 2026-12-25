@@ -170,20 +170,20 @@ Jelajahi fitur tambahan yang disediakan oleh Aspose.Cells, seperti membuat bagan
 
 ## GYIK szekció
 
-1. **Bagaimana cara menangani buku kerja besar dengan Aspose.Cells?**
-   - Gunakan streaming dan optimalkan penggunaan memori dengan memproses satu lembar kerja dalam satu waktu.
-   
-2. **Bisakah saya mengubah grafik di file Excel tanpa membukanya?**
-   - Ya, Aspose.Cells memungkinkan Anda memanipulasi konten Excel secara terprogram.
+**Bagaimana cara menangani buku kerja besar dengan Aspose.Cells?**  
+Gunakan streaming dan optimalkan penggunaan memori dengan memproses satu lembar kerja dalam satu waktu.
 
-3. **Bagaimana jika label data saya melebihi ukuran bagan?**
-   - Sesuaikan opsi pemformatan label atau pertimbangkan metode visualisasi alternatif.
+**Bisakah saya mengubah grafik di file Excel tanpa membukanya?**  
+Ya, Aspose.Cells memungkinkan Anda memanipulasi konten Excel secara terprogram.
 
-4. **Apakah ada dukungan untuk format file lain selain XLS dan XLSX?**
-   - Ya, Aspose.Cells mendukung berbagai format spreadsheet.
+**Bagaimana jika label data saya melebihi ukuran bagan?**  
+Sesuaikan opsi pemformatan label atau pertimbangkan metode visualisasi alternatif.
 
-5. **Bagaimana cara mengelola lisensi di lingkungan produksi?**
-   - Gunakan lisensi yang dibeli untuk memastikan akses tanpa gangguan ke semua fitur.
+**Apakah ada dukungan untuk format file lain selain XLS dan XLSX?**  
+Ya, Aspose.Cells mendukung berbagai format spreadsheet.
+
+**Bagaimana cara mengelola lisensi di lingkungan produksi?**  
+Gunakan lisensi yang dibeli untuk memastikan akses tanpa gangguan ke semua fitur.
 
 ## Erőforrás
 

@@ -137,16 +137,21 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách triển khai 
 **Các bước tiếp theo**Thử nghiệm các tùy chọn định dạng khác có sẵn trong Aspose.Cells, chẳng hạn như định dạng có điều kiện hoặc cải tiến biểu đồ.
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để tôi có được giấy phép tạm thời cho Aspose.Cells?**
-   - Nộp đơn tại [Trang giấy phép tạm thời](https://purchase.aspose.com/temporary-license/).
-2. **Những định dạng nào được hỗ trợ cho kiểu số tùy chỉnh trong Aspose.Cells?**
-   - Ngày tháng, phần trăm, tiền tệ và nhiều thông tin khác bằng cách sử dụng chuỗi định dạng Excel chuẩn.
-3. **Tôi có thể sử dụng Aspose.Cells với các ngôn ngữ .NET khác như VB.NET không?**
-   - Có, thư viện này tương thích với tất cả các ngôn ngữ hỗ trợ .NET.
-4. **Tôi phải làm gì nếu số được định dạng của tôi không hiển thị đúng?**
-   - Kiểm tra lại chuỗi định dạng số tùy chỉnh của bạn để tìm lỗi đánh máy hoặc lỗi cú pháp.
-5. **Tôi có thể tìm thêm ví dụ về cách sử dụng Aspose.Cells ở đâu?**
-   - Khám phá tài liệu chi tiết và mã mẫu tại [Tài liệu Aspose](https://reference.aspose.com/cells/net/).
+
+**Làm thế nào để tôi có được giấy phép tạm thời cho Aspose.Cells?**  
+Nộp đơn tại [Trang giấy phép tạm thời](https://purchase.aspose.com/temporary-license/).
+
+**Những định dạng nào được hỗ trợ cho kiểu số tùy chỉnh trong Aspose.Cells?**  
+Ngày tháng, phần trăm, tiền tệ và nhiều thông tin khác bằng cách sử dụng chuỗi định dạng Excel chuẩn.
+
+**Tôi có thể sử dụng Aspose.Cells với các ngôn ngữ .NET khác như VB.NET không?**  
+Có, thư viện này tương thích với tất cả các ngôn ngữ hỗ trợ .NET.
+
+**Tôi phải làm gì nếu số được định dạng của tôi không hiển thị đúng?**  
+Kiểm tra lại chuỗi định dạng số tùy chỉnh của bạn để tìm lỗi đánh máy hoặc lỗi cú pháp.
+
+**Tôi có thể tìm thêm ví dụ về cách sử dụng Aspose.Cells ở đâu?**  
+Khám phá tài liệu chi tiết và mã mẫu tại [Tài liệu Aspose](https://reference.aspose.com/cells/net/).
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells cho .NET](https://reference.aspose.com/cells/net/)

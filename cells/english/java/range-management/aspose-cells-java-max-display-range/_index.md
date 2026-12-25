@@ -99,16 +99,22 @@ Mastering how to access the maximum display range of a worksheet in Java using A
 - Explore additional features like cell formatting and chart creation.
 Ready to put this into practice? Try implementing the solution in your next project!
 ## FAQ Section
-1. **What is the maximum display range in Aspose.Cells for Java?**
-   - It refers to the largest contiguous block of cells visible on a single screen or page in an Excel worksheet.
-2. **Can I use Aspose.Cells without a license?**
-   - Yes, but with limited functionality during the evaluation period.
-3. **How do I handle large Excel files efficiently?**
-   - Use streaming options provided by Aspose.Cells to manage memory usage effectively.
-4. **What are some common issues when accessing display ranges?**
-   - Incorrect file paths or unconfigured licenses can lead to errors.
-5. **Where can I find more information about Aspose.Cells for Java?**
-   - Visit the [Aspose Documentation](https://reference.aspose.com/cells/java/) and explore various resources available on their website.
+
+**What is the maximum display range in Aspose.Cells for Java?**  
+It refers to the largest contiguous block of cells visible on a single screen or page in an Excel worksheet.
+
+**Can I use Aspose.Cells without a license?**  
+Yes, but with limited functionality during the evaluation period.
+
+**How do I handle large Excel files efficiently?**  
+Use streaming options provided by Aspose.Cells to manage memory usage effectively.
+
+**What are some common issues when accessing display ranges?**  
+Incorrect file paths or unconfigured licenses can lead to errors.
+
+**Where can I find more information about Aspose.Cells for Java?**  
+Visit the [Aspose Documentation](https://reference.aspose.com/cells/java/) and explore various resources available on their website.
+
 ## Resources
 - **Documentation:** [Aspose.Cells Java Reference](https://reference.aspose.com/cells/java/)
 - **Download:** [Aspose Releases](https://releases.aspose.com/cells/java/)

@@ -127,20 +127,20 @@ Készen állsz kipróbálni? Kezdd azzal, hogy integrálod az Aspose.Cells-t a k
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells elsődleges felhasználási esete?**
-   - Excel fájlok konvertálása különféle formátumokba, beleértve a PDF-et is.
-   
-2. **Átalakíthatok több munkalapot egy munkafüzetben különálló PDF fájlokká?**
-   - Igen, az egyes munkalapokon való végighaladva és egyenként mentve őket.
+**Mi az Aspose.Cells elsődleges felhasználási esete?**  
+Excel fájlok konvertálása különféle formátumokba, beleértve a PDF-et is.
 
-3. **Lehetséges a PDF kimenet testreszabása (pl. vízjelek hozzáadása)?**
-   - Az Aspose.Cells testreszabási lehetőségeket kínál, például az oldalbeállítások tulajdonságainak megadását a konvertálás előtt.
+**Átalakíthatok több munkalapot egy munkafüzetben különálló PDF fájlokká?**  
+Igen, az egyes munkalapokon való végighaladva és egyenként mentve őket.
 
-4. **Hogyan kezeli az Aspose.Cells a nagy Excel fájlokat?**
-   - Hatékonyan kezeli a memóriahasználatot, de a teljesítmény optimalizálható az Excel-dokumentumok lehetőség szerinti egyszerűsítésével.
+**Lehetséges a PDF kimenet testreszabása (pl. vízjelek hozzáadása)?**  
+Az Aspose.Cells testreszabási lehetőségeket kínál, például az oldalbeállítások tulajdonságainak megadását a konvertálás előtt.
 
-5. **Milyen korlátai vannak az ingyenes próbalicenc használatának?**
-   - A próbaverzió korlátozásokkal rendelkezhet a fájlméret vagy a konvertálási funkciók tekintetében; a tesztelés idejére érdemes lehet ideiglenes licencet beszerezni a teljes funkcionalitás eléréséhez.
+**Hogyan kezeli az Aspose.Cells a nagy Excel fájlokat?**  
+Hatékonyan kezeli a memóriahasználatot, de a teljesítmény optimalizálható az Excel-dokumentumok lehetőség szerinti egyszerűsítésével.
+
+**Milyen korlátai vannak az ingyenes próbalicenc használatának?**  
+A próbaverzió korlátozásokkal rendelkezhet a fájlméret vagy a konvertálási funkciók tekintetében; a tesztelés idejére érdemes lehet ideiglenes licencet beszerezni a teljes funkcionalitás eléréséhez.
 
 ## Erőforrás
 

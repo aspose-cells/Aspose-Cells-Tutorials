@@ -173,16 +173,21 @@ Explore additional functionalities of Aspose.Cells by diving into the official d
 Try implementing these techniques in your projects today and experience the enhanced functionality they offer!
 
 ## FAQ Section
-1. **How do I install Aspose.Cells for Java?**
-   - Use Maven or Gradle to include it as a dependency in your project, ensuring you have version 25.3 or higher.
-2. **Can text boxes be added programmatically without Excel installed?**
-   - Yes, Aspose.Cells handles all operations internally, requiring no Excel installation on the server.
-3. **Is there a limit to how many text boxes can be added?**
-   - There is no inherent limit, but performance may vary with large numbers of complex shapes.
-4. **How do I manage styles for multiple text boxes efficiently?**
-   - Use style objects and apply them to multiple text boxes to maintain consistency and reduce redundancy.
-5. **What are the best practices for memory management when using Aspose.Cells?**
-   - Dispose of workbooks and resources promptly after use, and monitor memory usage during processing.
+
+**How do I install Aspose.Cells for Java?**  
+Use Maven or Gradle to include it as a dependency in your project, ensuring you have version 25.3 or higher.
+
+**Can text boxes be added programmatically without Excel installed?**  
+Yes, Aspose.Cells handles all operations internally, requiring no Excel installation on the server.
+
+**Is there a limit to how many text boxes can be added?**  
+There is no inherent limit, but performance may vary with large numbers of complex shapes.
+
+**How do I manage styles for multiple text boxes efficiently?**  
+Use style objects and apply them to multiple text boxes to maintain consistency and reduce redundancy.
+
+**What are the best practices for memory management when using Aspose.Cells?**  
+Dispose of workbooks and resources promptly after use, and monitor memory usage during processing.
 
 ## Resources
 - [Aspose.Cells Documentation](https://reference.aspose.com/cells/java/)

@@ -137,20 +137,20 @@ Artık Aspose.Cells for .NET kullanarak Excel çalışma sayfalarında yazdırma
 
 ## SSS Bölümü
 
-1. **Birden fazla çalışma sayfası için yazdırma başlığı ayarlayabilir miyim?**
-   - Evet, her çalışma sayfasını yineleyin ve uygulayın `PrintTitleColumns` Ve `PrintTitleRows` ayarlarını ayrı ayrı yapabilirsiniz.
+**Birden fazla çalışma sayfası için yazdırma başlığı ayarlayabilir miyim?**  
+Evet, her çalışma sayfasını yineleyin ve uygulayın `PrintTitleColumns` Ve `PrintTitleRows` ayarlarını ayrı ayrı yapabilirsiniz.
 
-2. **Çalışma kitabımın birden fazla sayfası varsa ne yapmalıyım?**
-   - Gerektiğinde baskı başlıklarını yapılandırmak için kodunuz içindeki her sayfaya dizine veya ada göre erişin.
+**Çalışma kitabımın birden fazla sayfası varsa ne yapmalıyım?**  
+Gerektiğinde baskı başlıklarını yapılandırmak için kodunuz içindeki her sayfaya dizine veya ada göre erişin.
 
-3. **Aspose.Cells işlemlerinde istisnaları nasıl ele alırım?**
-   - Kritik operasyonlarda hataları etkin bir şekilde yönetmek ve kaydetmek için try-catch bloklarını kullanın.
+**Aspose.Cells işlemlerinde istisnaları nasıl ele alırım?**  
+Kritik operasyonlarda hataları etkin bir şekilde yönetmek ve kaydetmek için try-catch bloklarını kullanın.
 
-4. **Aspose.Cells tüm .NET sürümleriyle uyumlu mudur?**
-   - Bir dizi .NET Framework ve Core sürümünü destekler; kontrol edin [belgeleme](https://reference.aspose.com/cells/net/) ayrıntılar için.
+**Aspose.Cells tüm .NET sürümleriyle uyumlu mudur?**  
+Bir dizi .NET Framework ve Core sürümünü destekler; kontrol edin [belgeleme](https://reference.aspose.com/cells/net/) ayrıntılar için.
 
-5. **Aspose.Cells'i kullanarak doğrudan uygulamamdan yazdırabilir miyim?**
-   - Aspose.Cells öncelikli olarak Excel dosya yönetimini ele alsa da, doğrudan yazdırma görevlerini yerine getirmek için diğer kütüphanelerle birlikte de kullanılabilir.
+**Aspose.Cells'i kullanarak doğrudan uygulamamdan yazdırabilir miyim?**  
+Aspose.Cells öncelikli olarak Excel dosya yönetimini ele alsa da, doğrudan yazdırma görevlerini yerine getirmek için diğer kütüphanelerle birlikte de kullanılabilir.
 
 ## Kaynaklar
 - **Belgeler:** [Aspose.Cells .NET Başvurusu](https://reference.aspose.com/cells/net/)

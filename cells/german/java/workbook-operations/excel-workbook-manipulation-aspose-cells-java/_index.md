@@ -145,16 +145,20 @@ Entdecken Sie zusätzliche Funktionen von Aspose.Cells wie Diagrammmanipulation 
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Cells?**
-   - Eine Java-Bibliothek zur Bearbeitung von Excel-Dateien, ohne dass Microsoft Office installiert sein muss.
-2. **Wie behandle ich Ausnahmen bei der Verwendung von Aspose.Cells?**
-   - Verwenden Sie Try-Catch-Blöcke, um Fehler während Arbeitsmappenvorgängen ordnungsgemäß zu verwalten.
-3. **Kann ich Aspose.Cells mit älteren Versionen von Excel-Dateien verwenden?**
-   - Ja, es unterstützt verschiedene Formate, darunter auch ältere wie `.xls`.
-4. **Gibt es eine Begrenzung für die Anzahl der Arbeitsblätter, die ich bearbeiten kann?**
-   - Die Bibliothek verarbeitet große Arbeitsmappen effizient, achten Sie jedoch auf die Systemressourcen.
-5. **Wie optimiere ich die Leistung bei der Verarbeitung großer Dateien?**
-   - Konzentrieren Sie sich auf bestimmte Datenbereiche und nutzen Sie bewährte Methoden zur Speicherverwaltung.
+**Was ist Aspose.Cells?**  
+Eine Java-Bibliothek zur Bearbeitung von Excel-Dateien, ohne dass Microsoft Office installiert sein muss.
+
+**Wie behandle ich Ausnahmen bei der Verwendung von Aspose.Cells?**  
+Verwenden Sie Try-Catch-Blöcke, um Fehler während Arbeitsmappenvorgängen ordnungsgemäß zu verwalten.
+
+**Kann ich Aspose.Cells mit älteren Versionen von Excel-Dateien verwenden?**  
+Ja, es unterstützt verschiedene Formate, darunter auch ältere wie `.xls`.
+
+**Gibt es eine Begrenzung für die Anzahl der Arbeitsblätter, die ich bearbeiten kann?**  
+Die Bibliothek verarbeitet große Arbeitsmappen effizient, achten Sie jedoch auf die Systemressourcen.
+
+**Wie optimiere ich die Leistung bei der Verarbeitung großer Dateien?**  
+Konzentrieren Sie sich auf bestimmte Datenbereiche und nutzen Sie bewährte Methoden zur Speicherverwaltung.
 
 ## Ressourcen
 - [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/java/)

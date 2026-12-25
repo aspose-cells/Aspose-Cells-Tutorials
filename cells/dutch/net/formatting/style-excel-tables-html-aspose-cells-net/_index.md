@@ -108,16 +108,21 @@ In deze tutorial heb je geleerd hoe je Aspose.Cells voor .NET kunt gebruiken om 
 - Ontdek andere functionaliteiten, zoals grafieken of draaitabellen.
 
 ## FAQ-sectie
-1. **Hoe wijzig ik de tabelstijl voor meerdere cellen?**
-   - Gebruik een lus om over het gewenste celbereik te itereren en pas stijlen programmatisch toe.
-2. **Kan ik Aspose.Cells gebruiken zonder een licentie aan te schaffen?**
-   - Ja, u kunt de functies uitproberen met een tijdelijke proeflicentie.
-3. **Welke bestandsformaten worden door Aspose.Cells ondersteund voor conversie?**
-   - Het ondersteunt onder andere Excel-formaten zoals XLSX, XLS en CSV.
-4. **Hoe kan ik grote datasets efficiënt verwerken in Aspose.Cells?**
-   - Maak gebruik van geheugenbeheertechnieken en optimaliseer de logica voor gegevensverwerking.
-5. **Waar kan ik meer informatie over Aspose.Cells vinden?**
-   - Bezoek de [Aspose-documentatie](https://reference.aspose.com/cells/net/) voor uitgebreide handleidingen en voorbeelden.
+
+**Hoe wijzig ik de tabelstijl voor meerdere cellen?**  
+Gebruik een lus om over het gewenste celbereik te itereren en pas stijlen programmatisch toe.
+
+**Kan ik Aspose.Cells gebruiken zonder een licentie aan te schaffen?**  
+Ja, u kunt de functies uitproberen met een tijdelijke proeflicentie.
+
+**Welke bestandsformaten worden door Aspose.Cells ondersteund voor conversie?**  
+Het ondersteunt onder andere Excel-formaten zoals XLSX, XLS en CSV.
+
+**Hoe kan ik grote datasets efficiënt verwerken in Aspose.Cells?**  
+Maak gebruik van geheugenbeheertechnieken en optimaliseer de logica voor gegevensverwerking.
+
+**Waar kan ik meer informatie over Aspose.Cells vinden?**  
+Bezoek de [Aspose-documentatie](https://reference.aspose.com/cells/net/) voor uitgebreide handleidingen en voorbeelden.
 
 ## Bronnen
 - Documentatie: [Aspose.Cells .NET-referentie](https://reference.aspose.com/cells/net/)

@@ -141,16 +141,21 @@ En este tutorial, aprendiste a cargar un archivo de Excel, acceder a hojas de c�
 **Próximos pasos**:Intente integrar estas funciones en una aplicación más grande o explore las funcionalidades adicionales que ofrece Aspose.Cells.
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.Cells para .NET?**
-   - Una potente biblioteca para administrar archivos Excel en aplicaciones .NET.
-2. **¿Puedo utilizar Aspose.Cells con Java?**
-   - Este tutorial se centra en el uso de Aspose.Cells para .NET, pero la biblioteca también admite Java.
-3. **¿Cómo manejo archivos grandes de Excel?**
-   - Utilice transmisiones y optimice el uso de la memoria como se describe en la sección de consideraciones de rendimiento.
-4. **¿Existe una versión gratuita de Aspose.Cells?**
-   - Hay una versión de prueba disponible con limitaciones. Considere obtener una licencia temporal o completa para un uso prolongado.
-5. **¿Dónde puedo obtener ayuda si tengo problemas?**
-   - Visita el [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9) para obtener ayuda.
+
+**¿Qué es Aspose.Cells para .NET?**  
+Una potente biblioteca para administrar archivos Excel en aplicaciones .NET.
+
+**¿Puedo utilizar Aspose.Cells con Java?**  
+Este tutorial se centra en el uso de Aspose.Cells para .NET, pero la biblioteca también admite Java.
+
+**¿Cómo manejo archivos grandes de Excel?**  
+Utilice transmisiones y optimice el uso de la memoria como se describe en la sección de consideraciones de rendimiento.
+
+**¿Existe una versión gratuita de Aspose.Cells?**  
+Hay una versión de prueba disponible con limitaciones. Considere obtener una licencia temporal o completa para un uso prolongado.
+
+**¿Dónde puedo obtener ayuda si tengo problemas?**  
+Visita el [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9) para obtener ayuda.
 
 ## Recursos
 - **Documentación**: [Documentación de Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

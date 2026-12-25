@@ -177,16 +177,21 @@ Ebben az oktatóanyagban megtanultad, hogyan állíthatsz be és jeleníthetsz m
 **Cselekvésre ösztönzés**Próbálja ki ezt a megoldást a következő projektjében, és tapasztalja meg a papírméret-testreszabás zökkenőmentes integrációját!
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells?**
-   - Egy könyvtár Excel-fájlok programozott kezeléséhez, fejlett manipulációs lehetőségeket kínálva.
-2. **Beállíthatok itt fel nem sorolt egyedi papírméreteket?**
-   - Igen, a használatával `CustomPaperSize` ban `PageSetup`.
-3. **Hogyan kezeljem hatékonyan a nagy munkafüzeteket?**
-   - Csak a szükséges munkalapokat töltsd be, és használd az Aspose memóriakezelési funkcióit.
-4. **Milyen előnyei vannak az Aspose.Cells .NET-hez való használatának?**
-   - Leegyszerűsíti az Excel fájlok kezelését, több formátumot támogat, és nagy teljesítményt biztosít.
-5. **Hol találok további dokumentációt az Aspose.Cells-ről?**
-   - Látogatás [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/) átfogó útmutatókért és példákért.
+
+**Mi az Aspose.Cells?**  
+Egy könyvtár Excel-fájlok programozott kezeléséhez, fejlett manipulációs lehetőségeket kínálva.
+
+**Beállíthatok itt fel nem sorolt egyedi papírméreteket?**  
+Igen, a használatával `CustomPaperSize` ban `PageSetup`.
+
+**Hogyan kezeljem hatékonyan a nagy munkafüzeteket?**  
+Csak a szükséges munkalapokat töltsd be, és használd az Aspose memóriakezelési funkcióit.
+
+**Milyen előnyei vannak az Aspose.Cells .NET-hez való használatának?**  
+Leegyszerűsíti az Excel fájlok kezelését, több formátumot támogat, és nagy teljesítményt biztosít.
+
+**Hol találok további dokumentációt az Aspose.Cells-ről?**  
+Látogatás [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/) átfogó útmutatókért és példákért.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells .NET referencia](https://reference.aspose.com/cells/net/)

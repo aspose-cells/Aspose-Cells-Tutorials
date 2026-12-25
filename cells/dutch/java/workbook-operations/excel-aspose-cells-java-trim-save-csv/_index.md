@@ -129,16 +129,21 @@ We hebben onderzocht hoe je de krachtige functies van Aspose.Cells voor Java kun
 Voor verdere verkenning kunt u dieper ingaan op de geavanceerdere functionaliteiten die Aspose.Cells biedt.
 
 ## FAQ-sectie
-1. **Wat zijn de systeemvereisten voor het gebruik van Aspose.Cells in Java?**
-   - JDK 8 of hoger en een moderne IDE zoals IntelliJ IDEA of Eclipse.
-2. **Hoe kan ik een gratis proefversie van Aspose.Cells voor Java krijgen?**
-   - Download het direct van [Aspose's releasepagina](https://releases.aspose.com/cells/java/).
-3. **Kan Aspose.Cells grote Excel-bestanden efficiënt verwerken?**
-   - Ja, maar het is van cruciaal belang dat u het geheugengebruik in de gaten houdt en codepaden optimaliseert.
-4. **Naar welke formaten kan ik Excel converteren met Aspose.Cells?**
-   - Naast CSV kunt u ook opslaan als XLSX, PDF, HTML en meer.
-5. **Hoe kan ik lege rijen en kolommen omzetten bij het opslaan in CSV?**
-   - Gebruik `TxtSaveOptions` met `setTrimLeadingBlankRowAndColumn(true)` voor bijsnijdopties.
+
+**Wat zijn de systeemvereisten voor het gebruik van Aspose.Cells in Java?**  
+JDK 8 of hoger en een moderne IDE zoals IntelliJ IDEA of Eclipse.
+
+**Hoe kan ik een gratis proefversie van Aspose.Cells voor Java krijgen?**  
+Download het direct van [Aspose's releasepagina](https://releases.aspose.com/cells/java/).
+
+**Kan Aspose.Cells grote Excel-bestanden efficiënt verwerken?**  
+Ja, maar het is van cruciaal belang dat u het geheugengebruik in de gaten houdt en codepaden optimaliseert.
+
+**Naar welke formaten kan ik Excel converteren met Aspose.Cells?**  
+Naast CSV kunt u ook opslaan als XLSX, PDF, HTML en meer.
+
+**Hoe kan ik lege rijen en kolommen omzetten bij het opslaan in CSV?**  
+Gebruik `TxtSaveOptions` met `setTrimLeadingBlankRowAndColumn(true)` voor bijsnijdopties.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/cells/java/)

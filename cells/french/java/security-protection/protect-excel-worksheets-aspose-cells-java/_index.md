@@ -177,16 +177,20 @@ Dans ce tutoriel, nous avons exploré comment utiliser Aspose.Cells pour Java po
 
 ## Section FAQ
 
-1. **Comment changer la version d'Aspose.Cells dans Maven ?**
-   - Mettre à jour le `<version>` tag dans votre `pom.xml`.
-2. **Puis-je restreindre uniquement certaines opérations sur une feuille de calcul ?**
-   - Oui, Aspose.Cells vous permet de personnaliser les autorisations pour chaque opération.
-3. **Que dois-je faire si les paramètres de protection ne s’appliquent pas comme prévu ?**
-   - Assurez-vous que toutes les méthodes de protection sont appelées avant d’enregistrer le classeur et vérifiez les chemins d’accès aux fichiers.
-4. **Existe-t-il des limitations à l’utilisation d’Aspose.Cells avec Java ?**
-   - Bien que puissant, assurez-vous que votre système répond aux exigences de mémoire pour les fichiers volumineux.
-5. **Comment puis-je obtenir de l’aide si je rencontre des problèmes ?**
-   - Visite [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9) pour l'assistance communautaire et experte.
+**Comment changer la version d'Aspose.Cells dans Maven ?**  
+Mettre à jour le `<version>` tag dans votre `pom.xml`.
+
+**Puis-je restreindre uniquement certaines opérations sur une feuille de calcul ?**  
+Oui, Aspose.Cells vous permet de personnaliser les autorisations pour chaque opération.
+
+**Que dois-je faire si les paramètres de protection ne s’appliquent pas comme prévu ?**  
+Assurez-vous que toutes les méthodes de protection sont appelées avant d’enregistrer le classeur et vérifiez les chemins d’accès aux fichiers.
+
+**Existe-t-il des limitations à l’utilisation d’Aspose.Cells avec Java ?**  
+Bien que puissant, assurez-vous que votre système répond aux exigences de mémoire pour les fichiers volumineux.
+
+**Comment puis-je obtenir de l’aide si je rencontre des problèmes ?**  
+Visite [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9) pour l'assistance communautaire et experte.
 
 ## Ressources
 - **Documentation**: [Documentation Java d'Aspose.Cells](https://reference.aspose.com/cells/java/)

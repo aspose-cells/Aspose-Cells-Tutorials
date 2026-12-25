@@ -163,20 +163,21 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách thiết lập
 Hãy thử áp dụng các giải pháp này vào dự án tiếp theo của bạn và xem sự khác biệt chúng tạo ra!
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Cells dành cho .NET là gì?**
-   - Một thư viện cho phép bạn làm việc với các tệp Excel theo chương trình, cung cấp các tính năng như tạo bảng tính, thao tác và định dạng.
 
-2. **Làm thế nào để cài đặt Aspose.Cells vào dự án của tôi?**
-   - Sử dụng .NET CLI hoặc Package Manager với `dotnet add package Aspose.Cells` hoặc `PM> NuGet\Install-Package Aspose.Cells`.
+**Aspose.Cells dành cho .NET là gì?**  
+Một thư viện cho phép bạn làm việc với các tệp Excel theo chương trình, cung cấp các tính năng như tạo bảng tính, thao tác và định dạng.
 
-3. **Tôi có thể định dạng toàn bộ hàng hoặc cột không?**
-   - Có, bạn có thể áp dụng kiểu cho toàn bộ hàng và cột bằng các phương thức do Aspose.Cells cung cấp.
+**Làm thế nào để cài đặt Aspose.Cells vào dự án của tôi?**  
+Sử dụng .NET CLI hoặc Package Manager với `dotnet add package Aspose.Cells` hoặc `PM> NuGet\Install-Package Aspose.Cells`.
 
-4. **Một số vấn đề thường gặp khi lưu bảng tính là gì?**
-   - Đảm bảo các thư mục tồn tại trước khi cố gắng lưu tệp và xử lý các ngoại lệ liên quan đến quyền tệp.
+**Tôi có thể định dạng toàn bộ hàng hoặc cột không?**  
+Có, bạn có thể áp dụng kiểu cho toàn bộ hàng và cột bằng các phương thức do Aspose.Cells cung cấp.
 
-5. **Làm thế nào để tối ưu hóa hiệu suất với các tệp Excel lớn?**
-   - Sử dụng các biện pháp tiết kiệm bộ nhớ như truyền dữ liệu trực tuyến thay vì tải toàn bộ tệp vào bộ nhớ.
+**Một số vấn đề thường gặp khi lưu bảng tính là gì?**  
+Đảm bảo các thư mục tồn tại trước khi cố gắng lưu tệp và xử lý các ngoại lệ liên quan đến quyền tệp.
+
+**Làm thế nào để tối ưu hóa hiệu suất với các tệp Excel lớn?**  
+Sử dụng các biện pháp tiết kiệm bộ nhớ như truyền dữ liệu trực tuyến thay vì tải toàn bộ tệp vào bộ nhớ.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

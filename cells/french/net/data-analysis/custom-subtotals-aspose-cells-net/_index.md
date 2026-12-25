@@ -139,16 +139,21 @@ Ce tutoriel explique comment implémenter des sous-totaux personnalisés avec As
 **Prochaines étapes :** Expérimentez davantage en ajoutant d’autres fonctions de consolidation ou en intégrant ces fonctionnalités dans des applications plus grandes.
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Cells pour .NET ?**
-   - Il s'agit d'une bibliothèque permettant aux développeurs de travailler avec des fichiers Excel par programmation sans avoir besoin d'installer Microsoft Office.
-2. **Comment gérer les erreurs lors du calcul des formules ?**
-   - Assurez-vous que toutes les plages de cellules sont correctement spécifiées et vérifiez les références circulaires dans votre classeur.
-3. **Puis-je appliquer des étiquettes de sous-totaux personnalisées pour différentes fonctions ?**
-   - Oui, prolongez le `GetTotalName` méthode permettant de gérer différents types de fonctions de consolidation au-delà des simples moyennes.
-4. **Aspose.Cells est-il gratuit à utiliser ?**
-   - Une version d'essai est disponible avec accès à toutes les fonctionnalités pendant 30 jours. Pour une utilisation continue, l'achat d'une licence est requis.
-5. **Puis-je traiter plusieurs classeurs à la fois à l’aide de cette bibliothèque ?**
-   - Oui, en parcourant chaque classeur dans une boucle et en appliquant des opérations similaires à celles démontrées ci-dessus.
+
+**Qu'est-ce qu'Aspose.Cells pour .NET ?**  
+Il s'agit d'une bibliothèque permettant aux développeurs de travailler avec des fichiers Excel par programmation sans avoir besoin d'installer Microsoft Office.
+
+**Comment gérer les erreurs lors du calcul des formules ?**  
+Assurez-vous que toutes les plages de cellules sont correctement spécifiées et vérifiez les références circulaires dans votre classeur.
+
+**Puis-je appliquer des étiquettes de sous-totaux personnalisées pour différentes fonctions ?**  
+Oui, prolongez le `GetTotalName` méthode permettant de gérer différents types de fonctions de consolidation au-delà des simples moyennes.
+
+**Aspose.Cells est-il gratuit à utiliser ?**  
+Une version d'essai est disponible avec accès à toutes les fonctionnalités pendant 30 jours. Pour une utilisation continue, l'achat d'une licence est requis.
+
+**Puis-je traiter plusieurs classeurs à la fois à l’aide de cette bibliothèque ?**  
+Oui, en parcourant chaque classeur dans une boucle et en appliquant des opérations similaires à celles démontrées ci-dessus.
 
 ## Ressources
 - [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/)

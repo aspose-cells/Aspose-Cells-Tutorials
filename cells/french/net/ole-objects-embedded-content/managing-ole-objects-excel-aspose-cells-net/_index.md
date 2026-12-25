@@ -129,20 +129,20 @@ En suivant ce guide, vous avez appris à gérer efficacement les objets OLE inco
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'un objet OLE ?**
-   - Un objet OLE (Object Linking and Embedding) permet d'intégrer du contenu provenant d'applications telles que PowerPoint dans des documents Excel.
+**Qu'est-ce qu'un objet OLE ?**  
+Un objet OLE (Object Linking and Embedding) permet d'intégrer du contenu provenant d'applications telles que PowerPoint dans des documents Excel.
 
-2. **Comment puis-je gérer plusieurs objets OLE dans une feuille de calcul ?**
-   - Itérer sur le `ws.OleObjects` collection pour gérer chaque élément intégré individuellement.
+**Comment puis-je gérer plusieurs objets OLE dans une feuille de calcul ?**  
+Itérer sur le `ws.OleObjects` collection pour gérer chaque élément intégré individuellement.
 
-3. **Que faire si mon GUID est incorrect ou non reconnu ?**
-   - Assurez-vous que votre format GUID respecte les conventions standard et correspond à des identifiants d’application valides.
+**Que faire si mon GUID est incorrect ou non reconnu ?**  
+Assurez-vous que votre format GUID respecte les conventions standard et correspond à des identifiants d’application valides.
 
-4. **Puis-je utiliser Aspose.Cells dans un projet commercial ?**
-   - Oui, après avoir acheté la licence nécessaire auprès de [Achat Aspose](https://purchase.aspose.com/buy).
+**Puis-je utiliser Aspose.Cells dans un projet commercial ?**  
+Oui, après avoir acheté la licence nécessaire auprès de [Achat Aspose](https://purchase.aspose.com/buy).
 
-5. **Comment signaler des problèmes ou demander de l’aide ?**
-   - Visitez le [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9) pour obtenir de l'aide.
+**Comment signaler des problèmes ou demander de l’aide ?**  
+Visitez le [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9) pour obtenir de l'aide.
 
 ## Ressources
 - **Documentation**: Des guides complets et des références API sont disponibles sur [Documentation Aspose](https://reference.aspose.com/cells/net/).

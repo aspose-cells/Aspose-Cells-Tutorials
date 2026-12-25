@@ -172,20 +172,20 @@ In deze tutorial hebt u geleerd hoe u mappen aanmaakt, een nieuwe Excel-werkmap 
 
 ## FAQ-sectie
 
-1. **Kan ik meerdere validatieregels op één cel toepassen?**
-   - Ja, u kunt verschillende validaties toevoegen met behulp van aparte `Validation` objecten binnen hetzelfde werkblad.
-   
-2. **Is het mogelijk om gegevens over meerdere werkbladen in één werkmap te valideren?**
-   - Absoluut! Open elk werkblad via de index of naam en voer de benodigde validaties individueel uit.
+**Kan ik meerdere validatieregels op één cel toepassen?**  
+Ja, u kunt verschillende validaties toevoegen met behulp van aparte `Validation` objecten binnen hetzelfde werkblad.
 
-3. **Hoe ga ik om met uitzonderingen wanneer een validatieregel wordt overtreden?**
-   - Gebruik try-catch-blokken in uw code om specifieke Aspose.Cells-uitzonderingen op te vangen en geef de gebruiker hierover feedback.
-   
-4. **Wat moet ik doen als mijn werkmap niet correct wordt opgeslagen?**
-   - Zorg ervoor dat alle paden geldig zijn en controleer op problemen met de rechten. Als de problemen aanhouden, controleer dan of u een compatibel bestandsformaat gebruikt.
+**Is het mogelijk om gegevens over meerdere werkbladen in één werkmap te valideren?**  
+Absoluut! Open elk werkblad via de index of naam en voer de benodigde validaties individueel uit.
 
-5. **Kan Aspose.Cells Excel-bestanden met complexe formules verwerken?**
-   - Ja, het ondersteunt volledige formule-evaluatie en -manipulatie in Excel-werkmappen.
+**Hoe ga ik om met uitzonderingen wanneer een validatieregel wordt overtreden?**  
+Gebruik try-catch-blokken in uw code om specifieke Aspose.Cells-uitzonderingen op te vangen en geef de gebruiker hierover feedback.
+
+**Wat moet ik doen als mijn werkmap niet correct wordt opgeslagen?**  
+Zorg ervoor dat alle paden geldig zijn en controleer op problemen met de rechten. Als de problemen aanhouden, controleer dan of u een compatibel bestandsformaat gebruikt.
+
+**Kan Aspose.Cells Excel-bestanden met complexe formules verwerken?**  
+Ja, het ondersteunt volledige formule-evaluatie en -manipulatie in Excel-werkmappen.
 
 ## Bronnen
 

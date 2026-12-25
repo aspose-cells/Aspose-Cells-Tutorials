@@ -141,20 +141,20 @@ Anda telah mempelajari cara menginisialisasi buku kerja dan menerapkan gaya subs
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells .NET-hez?**
-   - Pustaka yang memungkinkan pengembang untuk membaca, menulis, dan memanipulasi file Excel secara terprogram dalam aplikasi .NET.
+**Mi az Aspose.Cells .NET-hez?**  
+Pustaka yang memungkinkan pengembang untuk membaca, menulis, dan memanipulasi file Excel secara terprogram dalam aplikasi .NET.
 
-2. **Bagaimana cara menerapkan gaya superskrip alih-alih subskrip?**
-   - Mengatur `style.Font.IsSuperscript` ingatlan `true`.
+**Bagaimana cara menerapkan gaya superskrip alih-alih subskrip?**  
+Mengatur `style.Font.IsSuperscript` ingatlan `true`.
 
-3. **Az Aspose.Cells hatékonyan tudja kezelni a nagy Excel fájlokat?**
-   - Ya, dengan manajemen memori dan teknik pemrosesan batch yang tepat.
+**Az Aspose.Cells hatékonyan tudja kezelni a nagy Excel fájlokat?**  
+Ya, dengan manajemen memori dan teknik pemrosesan batch yang tepat.
 
-4. **Apakah ada versi gratis Aspose.Cells untuk .NET?**
-   - Lisensi uji coba terbatas tersedia, tetapi lisensi berbayar diperlukan untuk fungsionalitas penuh dalam lingkungan produksi.
+**Apakah ada versi gratis Aspose.Cells untuk .NET?**  
+Lisensi uji coba terbatas tersedia, tetapi lisensi berbayar diperlukan untuk fungsionalitas penuh dalam lingkungan produksi.
 
-5. **Bagaimana cara mengonversi file Excel ke format lain menggunakan Aspose.Cells?**
-   - Használd a `Workbook.Save()` metode dengan format keluaran yang diinginkan ditentukan.
+**Bagaimana cara mengonversi file Excel ke format lain menggunakan Aspose.Cells?**  
+Használd a `Workbook.Save()` metode dengan format keluaran yang diinginkan ditentukan.
 
 ## Erőforrás
 

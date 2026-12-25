@@ -157,16 +157,20 @@ Implementera den här lösningen i ditt nästa projekt för att effektivisera do
 
 ## FAQ-sektion
 
-1. **Hur använder jag prenumerationsformatering?**
-   - Liknar upphöjd skrift, uppsättning `font.setSubscript(true)` på cellens teckensnitt.
-2. **Kan jag ändra teckenstorlek och färg tillsammans med upphöjd skrift?**
-   - Ja, ändra andra egenskaper hos `Font` föremål såsom `setSize()` eller `setColor()` innan stilen ställs in.
-3. **Vad händer om min arbetsbok inte sparas korrekt?**
-   - Se till att du har skrivbehörighet för den katalog där ditt program försöker spara filen.
-4. **Hur kan jag använda upphöjd skrift på ett cellområde?**
-   - Iterera över önskat cellområde och använd formateringen individuellt.
-5. **Är Aspose.Cells gratis?**
-   - Den erbjuder en gratis provperiod med begränsningar. För fullständig åtkomst, överväg att köpa en licens.
+**Hur använder jag prenumerationsformatering?**  
+Liknar upphöjd skrift, uppsättning `font.setSubscript(true)` på cellens teckensnitt.
+
+**Kan jag ändra teckenstorlek och färg tillsammans med upphöjd skrift?**  
+Ja, ändra andra egenskaper hos `Font` föremål såsom `setSize()` eller `setColor()` innan stilen ställs in.
+
+**Vad händer om min arbetsbok inte sparas korrekt?**  
+Se till att du har skrivbehörighet för den katalog där ditt program försöker spara filen.
+
+**Hur kan jag använda upphöjd skrift på ett cellområde?**  
+Iterera över önskat cellområde och använd formateringen individuellt.
+
+**Är Aspose.Cells gratis?**  
+Den erbjuder en gratis provperiod med begränsningar. För fullständig åtkomst, överväg att köpa en licens.
 
 ## Resurser
 

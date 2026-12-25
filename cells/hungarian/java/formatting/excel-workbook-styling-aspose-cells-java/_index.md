@@ -151,20 +151,21 @@ Ebben az oktatóanyagban azt vizsgáltuk meg, hogyan használható az Aspose.Cel
 **Következő lépések**Próbáld meg megvalósítani ezeket a funkciókat egy valós projektben, vagy kísérletezz az Aspose.Cells-ben elérhető további formázási lehetőségekkel.
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells elsődleges felhasználása Java-ban?**
-   - Excel-fájlok programozott létrehozására, szerkesztésére és formázására szolgál.
 
-2. **Alkalmazhatok stílusokat teljes munkalapokra?**
-   - Igen, alkalmazhat stílusokat adott tartományokra vagy teljes munkalapokra.
+**Mi az Aspose.Cells elsődleges felhasználása Java-ban?**  
+Excel-fájlok programozott létrehozására, szerkesztésére és formázására szolgál.
 
-3. **Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells segítségével?**
-   - Optimalizáljon az adatok darabokban történő kezelésével és hatékony memóriakezelési gyakorlatok alkalmazásával.
+**Alkalmazhatok stílusokat teljes munkalapokra?**  
+Igen, alkalmazhat stílusokat adott tartományokra vagy teljes munkalapokra.
 
-4. **Lehetséges stílusos Excel fájlokat más formátumokba exportálni?**
-   - Az Aspose.Cells támogatja a különféle fájlformátumokba, például PDF, CSV stb. történő exportálást.
+**Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells segítségével?**  
+Optimalizáljon az adatok darabokban történő kezelésével és hatékony memóriakezelési gyakorlatok alkalmazásával.
 
-5. **Milyen gyakori problémák merülhetnek fel a cellák formázásakor?**
-   - Győződjön meg arról, hogy a stílusok megfelelően vannak konfigurálva érvényes tulajdonságokkal, és a szegélyek/stílusok nem fedik át egymást váratlanul.
+**Lehetséges stílusos Excel fájlokat más formátumokba exportálni?**  
+Az Aspose.Cells támogatja a különféle fájlformátumokba, például PDF, CSV stb. történő exportálást.
+
+**Milyen gyakori problémák merülhetnek fel a cellák formázásakor?**  
+Győződjön meg arról, hogy a stílusok megfelelően vannak konfigurálva érvényes tulajdonságokkal, és a szegélyek/stílusok nem fedik át egymást váratlanul.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells Java referencia](https://reference.aspose.com/cells/java/)

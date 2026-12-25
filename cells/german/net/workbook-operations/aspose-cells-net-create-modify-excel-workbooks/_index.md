@@ -150,16 +150,21 @@ Wenn Sie die in diesem Handbuch beschriebenen Funktionen und Techniken beherrsch
 - Erkunden Sie Integrationsmöglichkeiten, indem Sie Ihre Anwendungen mithilfe der robusten API von Aspose.Cells mit anderen Systemen verbinden.
 
 ## FAQ-Bereich
-1. **Wie kann ich verschiedene Texteffekte in Excel-Zellen anwenden?**
-   - Verwenden Sie die `Style` Objekt zum Ändern der Schrifteigenschaften, einschließlich Hochstellung, Tiefstellung, Fettdruck, Kursivschrift usw.
-2. **Ist es möglich, mit Aspose.Cells mit vorhandenen Excel-Dateien zu arbeiten?**
-   - Ja, Sie können jede vorhandene Excel-Datei laden und bearbeiten, indem Sie ihren Pfad an die `Workbook` Konstruktor.
-3. **Welche Probleme treten häufig beim Speichern einer Arbeitsmappe auf?**
-   - Stellen Sie sicher, dass alle Pfade gültig sind und dass Sie über Schreibberechtigungen für das angegebene Verzeichnis verfügen.
-4. **Kann ich Aspose.Cells mit Nicht-.NET-Sprachen verwenden?**
-   - Ja, Aspose bietet Versionen seiner Bibliotheken für Java, C++ und weitere Sprachen an. Weitere Informationen finden Sie in der Dokumentation.
-5. **Wie gehe ich effizient mit großen Excel-Dateien um?**
-   - Verwenden Sie Streaming-APIs und optimieren Sie die Datenverarbeitung, um die Speichernutzung effektiv zu verwalten.
+
+**Wie kann ich verschiedene Texteffekte in Excel-Zellen anwenden?**  
+Verwenden Sie die `Style` Objekt zum Ändern der Schrifteigenschaften, einschließlich Hochstellung, Tiefstellung, Fettdruck, Kursivschrift usw.
+
+**Ist es möglich, mit Aspose.Cells mit vorhandenen Excel-Dateien zu arbeiten?**  
+Ja, Sie können jede vorhandene Excel-Datei laden und bearbeiten, indem Sie ihren Pfad an die `Workbook` Konstruktor.
+
+**Welche Probleme treten häufig beim Speichern einer Arbeitsmappe auf?**  
+Stellen Sie sicher, dass alle Pfade gültig sind und dass Sie über Schreibberechtigungen für das angegebene Verzeichnis verfügen.
+
+**Kann ich Aspose.Cells mit Nicht-.NET-Sprachen verwenden?**  
+Ja, Aspose bietet Versionen seiner Bibliotheken für Java, C++ und weitere Sprachen an. Weitere Informationen finden Sie in der Dokumentation.
+
+**Wie gehe ich effizient mit großen Excel-Dateien um?**  
+Verwenden Sie Streaming-APIs und optimieren Sie die Datenverarbeitung, um die Speichernutzung effektiv zu verwalten.
 
 ## Ressourcen
 - [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/)

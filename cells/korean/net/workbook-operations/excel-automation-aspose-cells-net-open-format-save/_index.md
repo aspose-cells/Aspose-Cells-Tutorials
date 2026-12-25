@@ -147,16 +147,21 @@ Aspose.Cells를 데이터베이스나 CRM 솔루션 등의 다른 시스템과 �
 **다음 단계:** 사용자 정의 기능을 구현해 보거나 Aspose.Cells를 현재 애플리케이션에 통합하여 실제적인 이점을 확인해 보세요.
 
 ## FAQ 섹션
-1. **질문: Aspose.Cells란 무엇인가요?**
-   답변: Aspose.Cells는 Excel 파일을 프로그래밍 방식으로 관리하기 위한 강력한 .NET 라이브러리로, 자동화 및 조작을 위한 광범위한 기능을 제공합니다.
-2. **질문: Aspose.Cells를 .NET Core와 함께 사용할 수 있나요?**
-   A: 네, Aspose.Cells는 .NET Framework와 .NET Core 애플리케이션을 모두 지원합니다.
-3. **질문: 대용량 Excel 파일을 효율적으로 처리하려면 어떻게 해야 하나요?**
-   답변: FileStream을 사용하여 데이터를 청크 단위로 읽고 쓰면 메모리 오버헤드가 줄어듭니다.
-4. **질문: 조건부 서식을 복사할 때 흔히 발생하는 문제는 무엇인가요?**
-   답변: 복사 과정에서 오류가 발생하지 않도록 소스 범위와 대상 범위가 호환되는 셀 구조를 가지고 있는지 확인하세요.
-5. **질문: Aspose.Cells에 대한 더 많은 자료는 어디에서 찾을 수 있나요?**
-   A: 방문 [Aspose 공식 문서](https://reference.aspose.com/cells/net/) 자세한 가이드와 튜토리얼을 확인하세요.
+
+**Aspose.Cells란 무엇인가요?**  
+Aspose.Cells는 Excel 파일을 프로그래밍 방식으로 관리하기 위한 강력한 .NET 라이브러리로, 자동화 및 조작을 위한 광범위한 기능을 제공합니다.
+
+**Aspose.Cells를 .NET Core와 함께 사용할 수 있나요?**  
+네, Aspose.Cells는 .NET Framework와 .NET Core 애플리케이션을 모두 지원합니다.
+
+**대용량 Excel 파일을 효율적으로 처리하려면 어떻게 해야 하나요?**  
+FileStream을 사용하여 데이터를 청크 단위로 읽고 쓰면 메모리 오버헤드가 줄어듭니다.
+
+**조건부 서식을 복사할 때 흔히 발생하는 문제는 무엇인가요?**  
+복사 과정에서 오류가 발생하지 않도록 소스 범위와 대상 범위가 호환되는 셀 구조를 가지고 있는지 확인하세요.
+
+**Aspose.Cells에 대한 더 많은 자료는 어디에서 찾을 수 있나요?**  
+방문 [Aspose 공식 문서](https://reference.aspose.com/cells/net/) 자세한 가이드와 튜토리얼을 확인하세요.
 
 ## 자원
 - **선적 서류 비치:** 자세한 API 참조를 살펴보세요. [Aspose 문서](https://reference.aspose.com/cells/net/)

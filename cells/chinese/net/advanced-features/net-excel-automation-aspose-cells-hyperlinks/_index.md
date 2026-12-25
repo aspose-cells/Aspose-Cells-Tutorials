@@ -167,20 +167,20 @@ Aspose.Cells 与各种系统无缝集成，增强了不同部门的数据工作�
 
 ## 常见问题解答部分
 
-1. **什么是 Aspose.Cells for .NET？**
-   - 用于在 .NET 应用程序中管理 Excel 文件的库。
+**什么是 Aspose.Cells for .NET？**  
+用于在 .NET 应用程序中管理 Excel 文件的库。
 
-2. **如何使用 Aspose.Cells 向单元格添加超链接？**
-   - 使用 `Hyperlinks.Add` 指定单元格位置和 URL 的方法。
+**如何使用 Aspose.Cells 向单元格添加超链接？**  
+使用 `Hyperlinks.Add` 指定单元格位置和 URL 的方法。
 
-3. **我可以使用 Aspose.Cells 更改超链接颜色吗？**
-   - 是的，通过修改单元格中链接文本的字体颜色。
+**我可以使用 Aspose.Cells 更改超链接颜色吗？**  
+是的，通过修改单元格中链接文本的字体颜色。
 
-4. **保存工作簿时有哪些常见问题？**
-   - 确保路径正确并且设置了写入文件的权限。
+**保存工作簿时有哪些常见问题？**  
+确保路径正确并且设置了写入文件的权限。
 
-5. **在哪里可以找到有关 Aspose.Cells 的更多资源？**
-   - 访问 [Aspose 文档](https://reference。aspose.com/cells/net/).
+**在哪里可以找到有关 Aspose.Cells 的更多资源？**  
+访问 [Aspose 文档](https://reference。aspose.com/cells/net/).
 
 ## 资源
 

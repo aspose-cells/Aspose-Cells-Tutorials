@@ -122,16 +122,21 @@ fstream.Close();
 若要繼續探索 Aspose.Cells，請考慮深入研究其他功能，例如資料驗證或圖表操作。進一步的實驗將幫助您在專案中充分利用此工具的潛力。
 
 ## 常見問題部分
-1. **什麼是 Aspose.Cells .NET？**
-   - 以程式設計方式管理 Excel 檔案的程式庫，提供包括檔案建立、編輯和格式化在內的廣泛功能。
-2. **如何為我的專案安裝 Aspose.Cells？**
-   - 使用 NuGet 套件管理器 `Install-Package Aspose.Cells` 或透過 .NET CLI。
-3. **我可以在不購買許可證的情況下使用 Aspose.Cells 嗎？**
-   - 是的，您可以使用試用版免費試用，但有限制。
-4. **Aspose.Cells 支援哪些檔案格式？**
-   - 它支援各種 Excel 格式，包括 XLS 和 XLSX。
-5. **如何在 Aspose.Cells 中有效管理大檔案？**
-   - 透過最小化資源使用並利用庫提供的高效資料處理方法來優化效能。
+
+**什麼是 Aspose.Cells .NET？**  
+以程式設計方式管理 Excel 檔案的程式庫，提供包括檔案建立、編輯和格式化在內的廣泛功能。
+
+**如何為我的專案安裝 Aspose.Cells？**  
+使用 NuGet 套件管理器 `Install-Package Aspose.Cells` 或透過 .NET CLI。
+
+**我可以在不購買許可證的情況下使用 Aspose.Cells 嗎？**  
+是的，您可以使用試用版免費試用，但有限制。
+
+**Aspose.Cells 支援哪些檔案格式？**  
+它支援各種 Excel 格式，包括 XLS 和 XLSX。
+
+**如何在 Aspose.Cells 中有效管理大檔案？**  
+透過最小化資源使用並利用庫提供的高效資料處理方法來優化效能。
 
 ## 資源
 - [Aspose.Cells文檔](https://reference.aspose.com/cells/net/)

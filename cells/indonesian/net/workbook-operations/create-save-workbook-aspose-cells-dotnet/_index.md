@@ -136,16 +136,21 @@ Most már megtanulta, hogyan hozhat létre, szabhat testre és menthet Excel-mun
 Készségeid további fejlesztéséhez fedezd fel az Aspose.Cells további funkcióit, mint például a diagramkészítés, az adatok importálása/exportálása és a speciális formázási lehetőségek.
 
 ## GYIK szekció
-1. **Hogyan adhatok hozzá több címkét?**
-   - Használjon ciklust az egyes címkék egyenkénti létrehozásához és konfigurálásához.
-2. **Megváltoztathatom a munkafüzet formátumát (pl. XLSX)?**
-   - Igen, adja meg a kívánt formátumot a mentési metódusban, például `workbook.Save(OutputDir + "/book1.xlsx");`.
-3. **Mi van, ha a munkafüzetem nincs megfelelően mentve?**
-   - Ellenőrizd a fájlengedélyeket, és győződj meg arról, hogy a fájlútvonalak helyesek.
-4. **Hogyan kezeljem a munkafüzet létrehozásakor fellépő hibákat?**
-   - Implementáljon try-catch blokkokat a kivételek szabályos kezeléséhez.
-5. **Az Aspose.Cells elérhető a C#-tól eltérő nyelvekhez?**
-   - Igen, több .NET-kompatibilis nyelvet támogat.
+
+**Hogyan adhatok hozzá több címkét?**  
+Használjon ciklust az egyes címkék egyenkénti létrehozásához és konfigurálásához.
+
+**Megváltoztathatom a munkafüzet formátumát (pl. XLSX)?**  
+Igen, adja meg a kívánt formátumot a mentési metódusban, például `workbook.Save(OutputDir + "/book1.xlsx");`.
+
+**Mi van, ha a munkafüzetem nincs megfelelően mentve?**  
+Ellenőrizd a fájlengedélyeket, és győződj meg arról, hogy a fájlútvonalak helyesek.
+
+**Hogyan kezeljem a munkafüzet létrehozásakor fellépő hibákat?**  
+Implementáljon try-catch blokkokat a kivételek szabályos kezeléséhez.
+
+**Az Aspose.Cells elérhető a C#-tól eltérő nyelvekhez?**  
+Igen, több .NET-kompatibilis nyelvet támogat.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

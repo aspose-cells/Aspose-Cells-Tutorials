@@ -102,16 +102,22 @@ Az optimális teljesítmény biztosítása érdekében Aspose.Cells Java haszná
 Ez az útmutató bemutatta, hogyan másolhat több oszlopot egy munkalapon belül az Aspose.Cells Java használatával, a környezet beállításától a kód megvalósításáig. Automatizálhatja az ismétlődő feladatokat az Excelben, és egyszerűsítheti az adatkezelési folyamatokat.
 **Következő lépések**Fedezd fel az Aspose.Cells for Java további funkcióit, például a feltételes formázást vagy a diagramkészítést, hogy tovább fejleszd Excel automatizálási készségeidet.
 ## GYIK szekció
-1. **Hogyan oldhatom meg az oszlopok másolásakor fellépő hibákat?**
-   - Győződjön meg arról, hogy a forrás- és célindexek helyesek és a rendelkezésre álló adatok határain belül vannak.
-2. **Másolhatok oszlopokat különböző munkalapok között az Aspose.Cells segítségével?**
-   - Igen, egy másik munkalap elérésével `Cells` gyűjteményt hasonlóan ahhoz, ahogyan az „Oszlopok” lapot elértük.
-3. **Mit tegyek, ha a másolt oszlopaim frissítésre szoruló képleteket tartalmaznak?**
-   - Függő cellák újraszámítása vagy frissítése másolás után munkafüzet-módszerekkel, például `calculateFormula()`.
-4. **Van-e korlátozás az oszlopok számára, amelyeket másolhatok?**
-   - Általában nincs szigorú korlát, kivéve a memóriakorlátokat és az Excel oszlopkorlátait (pl. 16 384 a modern verziókban).
-5. **Hogyan integrálhatom ezt a funkciót egy meglévő Java alkalmazásba?**
-   - Importáld az Aspose.Cells osztályokat, inicializálj egy `Workbook` objektumot a fájl elérési útjával, és alkalmazza a metódusokat a bemutatott módon.
+
+**Hogyan oldhatom meg az oszlopok másolásakor fellépő hibákat?**  
+Győződjön meg arról, hogy a forrás- és célindexek helyesek és a rendelkezésre álló adatok határain belül vannak.
+
+**Másolhatok oszlopokat különböző munkalapok között az Aspose.Cells segítségével?**  
+Igen, egy másik munkalap elérésével `Cells` gyűjteményt hasonlóan ahhoz, ahogyan az „Oszlopok” lapot elértük.
+
+**Mit tegyek, ha a másolt oszlopaim frissítésre szoruló képleteket tartalmaznak?**  
+Függő cellák újraszámítása vagy frissítése másolás után munkafüzet-módszerekkel, például `calculateFormula()`.
+
+**Van-e korlátozás az oszlopok számára, amelyeket másolhatok?**  
+Általában nincs szigorú korlát, kivéve a memóriakorlátokat és az Excel oszlopkorlátait (pl. 16 384 a modern verziókban).
+
+**Hogyan integrálhatom ezt a funkciót egy meglévő Java alkalmazásba?**  
+Importáld az Aspose.Cells osztályokat, inicializálj egy `Workbook` objektumot a fájl elérési útjával, és alkalmazza a metódusokat a bemutatott módon.
+
 ## Erőforrás
 - [Aspose.Cells Java-dokumentációhoz](https://reference.aspose.com/cells/java/)
 - [Legújabb kiadás letöltése](https://releases.aspose.com/cells/java/)

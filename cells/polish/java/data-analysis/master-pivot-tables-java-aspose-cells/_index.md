@@ -215,20 +215,20 @@ Opanowałeś już podstawy konfigurowania i manipulowania tabelami przestawnymi 
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Cells?**
-   - Biblioteka umożliwiająca programistom tworzenie, modyfikowanie i konwertowanie plików Excel w języku Java.
-   
-2. **Jak rozpocząć pracę z Aspose.Cells dla Java?**
-   - Zainstaluj bibliotekę za pomocą Maven lub Gradle, jak pokazano powyżej, i uzyskaj licencję na stronie internetowej Aspose.
+**Czym jest Aspose.Cells?**  
+Biblioteka umożliwiająca programistom tworzenie, modyfikowanie i konwertowanie plików Excel w języku Java.
 
-3. **Czy mogę używać Aspose.Cells bez licencji?**
-   - Tak, ale będą ograniczenia funkcjonalności i znak wodny oceny w dokumentach.
-   
-4. **Jak odświeżyć dane w tabeli przestawnej?**
-   - Używać `pvtTable.refreshData()` po którym następuje `pvtTable.calculateData()` aby zaktualizować dane.
+**Jak rozpocząć pracę z Aspose.Cells dla Java?**  
+Zainstaluj bibliotekę za pomocą Maven lub Gradle, jak pokazano powyżej, i uzyskaj licencję na stronie internetowej Aspose.
 
-5. **Jakie są najczęstsze problemy z Aspose.Cells?**
-   - Wydajność może się pogorszyć w przypadku dużych plików. Zapewnij efektywne zarządzanie pamięcią i zoptymalizuj strukturę skoroszytu.
+**Czy mogę używać Aspose.Cells bez licencji?**  
+Tak, ale będą ograniczenia funkcjonalności i znak wodny oceny w dokumentach.
+
+**Jak odświeżyć dane w tabeli przestawnej?**  
+Używać `pvtTable.refreshData()` po którym następuje `pvtTable.calculateData()` aby zaktualizować dane.
+
+**Jakie są najczęstsze problemy z Aspose.Cells?**  
+Wydajność może się pogorszyć w przypadku dużych plików. Zapewnij efektywne zarządzanie pamięcią i zoptymalizuj strukturę skoroszytu.
 
 ## Zasoby
 

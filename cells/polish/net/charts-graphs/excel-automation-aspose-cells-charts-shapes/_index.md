@@ -144,16 +144,21 @@ W tym samouczku dowiedziałeś się, jak zautomatyzować tworzenie skoroszytów 
 **Wezwanie do działania:** Wdróż te rozwiązania w swoim kolejnym projekcie i przekonaj się na własne oczy, jak ogromny wpływ mają na Ciebie!
 
 ## Sekcja FAQ
-1. **Jak mogę zintegrować Aspose.Cells z innymi systemami?**
-   - Użyj interfejsów API do połączenia z bazą danych lub integracji pamięci masowej w chmurze.
-2. **Jakie są wymagania systemowe dla korzystania z Aspose.Cells?**
-   - Wymagany jest .NET Framework 4.0+ oraz zgodne środowisko IDE, np. Visual Studio.
-3. **Czy mogę tworzyć tabele przestawne za pomocą Aspose.Cells?**
-   - Tak, tabele przestawne można tworzyć i modyfikować programowo.
-4. **W jaki sposób Aspose.Cells obsługuje duże zbiory danych?**
-   - Efektywnie zarządza wykorzystaniem pamięci, ale w przypadku bardzo dużych plików należy rozważyć strumieniowe przetwarzanie danych.
-5. **Czy istnieje wsparcie dla niestandardowych typów wykresów?**
-   - Standardowe wykresy są obsługiwane domyślnie, ale dostępne są także rozbudowane opcje dostosowywania.
+
+**Jak mogę zintegrować Aspose.Cells z innymi systemami?**  
+Użyj interfejsów API do połączenia z bazą danych lub integracji pamięci masowej w chmurze.
+
+**Jakie są wymagania systemowe dla korzystania z Aspose.Cells?**  
+Wymagany jest .NET Framework 4.0+ oraz zgodne środowisko IDE, np. Visual Studio.
+
+**Czy mogę tworzyć tabele przestawne za pomocą Aspose.Cells?**  
+Tak, tabele przestawne można tworzyć i modyfikować programowo.
+
+**W jaki sposób Aspose.Cells obsługuje duże zbiory danych?**  
+Efektywnie zarządza wykorzystaniem pamięci, ale w przypadku bardzo dużych plików należy rozważyć strumieniowe przetwarzanie danych.
+
+**Czy istnieje wsparcie dla niestandardowych typów wykresów?**  
+Standardowe wykresy są obsługiwane domyślnie, ale dostępne są także rozbudowane opcje dostosowywania.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/)

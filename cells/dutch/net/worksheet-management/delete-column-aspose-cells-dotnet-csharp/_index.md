@@ -141,20 +141,20 @@ Het verwijderen van een kolom uit een Excel-werkblad met Aspose.Cells in C# is e
 
 ## FAQ-sectie
 
-1. **Hoe pas ik een licentie toe in Aspose.Cells?**
-   - Verkrijg een tijdelijke of volledige licentie van [Aspose](https://purchase.aspose.com/buy) en stel het in met behulp van de `License` klasse voordat u de `Workbook` voorwerp.
+**Hoe pas ik een licentie toe in Aspose.Cells?**  
+Verkrijg een tijdelijke of volledige licentie van [Aspose](https://purchase.aspose.com/buy) en stel het in met behulp van de `License` klasse voordat u de `Workbook` voorwerp.
 
-2. **Kan ik meerdere kolommen tegelijk verwijderen?**
-   - Ja, gebruik de overbelaste methode `DeleteColumns(startIndex, totalColumns, updateReference)` om meerdere aaneengesloten kolommen te verwijderen.
+**Kan ik meerdere kolommen tegelijk verwijderen?**  
+Ja, gebruik de overbelaste methode `DeleteColumns(startIndex, totalColumns, updateReference)` om meerdere aaneengesloten kolommen te verwijderen.
 
-3. **Wat gebeurt er als de kolomindex buiten bereik is?**
-   - Aspose.Cells genereert een uitzondering. Zorg ervoor dat de indices geldig zijn voordat u ze verwijdert.
+**Wat gebeurt er als de kolomindex buiten bereik is?**  
+Aspose.Cells genereert een uitzondering. Zorg ervoor dat de indices geldig zijn voordat u ze verwijdert.
 
-4. **Is er een manier om een voorbeeld van de wijzigingen te bekijken voordat ik ze opsla?**
-   - Hoewel er geen directe voorbeelden beschikbaar zijn, kunt u tijdelijke bestandspaden gebruiken voor tussentijdse opslag en de bestanden handmatig bekijken.
+**Is er een manier om een voorbeeld van de wijzigingen te bekijken voordat ik ze opsla?**  
+Hoewel er geen directe voorbeelden beschikbaar zijn, kunt u tijdelijke bestandspaden gebruiken voor tussentijdse opslag en de bestanden handmatig bekijken.
 
-5. **Hoe kan ik grote Excel-bestanden efficiënt verwerken?**
-   - Gebruik de geheugenoptimalisatiefuncties van Aspose en sluit alle streams direct na verwerking.
+**Hoe kan ik grote Excel-bestanden efficiënt verwerken?**  
+Gebruik de geheugenoptimalisatiefuncties van Aspose en sluit alle streams direct na verwerking.
 
 ## Bronnen
 

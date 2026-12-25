@@ -138,20 +138,21 @@ implementation(group: 'com.aspose', name: 'aspose-cells', version: '25.3')
 准备好迈出下一步了吗？将这些技巧运用到你的项目中，看看效果如何！
 
 ## 常见问题解答部分
-1. **什么是 Aspose.Cells for Java？**
-   - 一个提供使用 Java 以编程方式操作 Excel 文件的广泛功能的库，允许开发人员创建、修改和转换 Excel 文件。
 
-2. **处理大型工作簿时如何优化性能？**
-   - 利用 Aspose.Cells 提供的流选项，高效管理内存，并定期分析应用程序以进行改进。
+**什么是 Aspose.Cells for Java？**  
+一个提供使用 Java 以编程方式操作 Excel 文件的广泛功能的库，允许开发人员创建、修改和转换 Excel 文件。
 
-3. **我可以将 Aspose.Cells 功能集成到我现有的 Java 应用程序中吗？**
-   - 当然！它与 Java 项目无缝集成，让您可以在软件解决方案中扩展 Excel 功能。
+**处理大型工作簿时如何优化性能？**  
+利用 Aspose.Cells 提供的流选项，高效管理内存，并定期分析应用程序以进行改进。
 
-4. **使用 Aspose.Cells 时有哪些常见问题？**
-   - 确保正确的库版本兼容性并验证所有依赖项都正确包含在项目设置中。
+**我可以将 Aspose.Cells 功能集成到我现有的 Java 应用程序中吗？**  
+当然！它与 Java 项目无缝集成，让您可以在软件解决方案中扩展 Excel 功能。
 
-5. **在哪里可以找到有关使用 Aspose.Cells for Java 的更多资源？**
-   - 访问 [Aspose 的文档](https://reference.aspose.com/cells/java/) 了解全面的指南，或探索他们的 [论坛](https://forum.aspose.com/c/cells/9) 寻求社区支持。
+**使用 Aspose.Cells 时有哪些常见问题？**  
+确保正确的库版本兼容性并验证所有依赖项都正确包含在项目设置中。
+
+**在哪里可以找到有关使用 Aspose.Cells for Java 的更多资源？**  
+访问 [Aspose 的文档](https://reference.aspose.com/cells/java/) 了解全面的指南，或探索他们的 [论坛](https://forum.aspose.com/c/cells/9) 寻求社区支持。
 
 ## 资源
 - **文档：** [Aspose.Cells文档](https://reference.aspose.com/cells/java/)

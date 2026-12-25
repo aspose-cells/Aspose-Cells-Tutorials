@@ -143,16 +143,21 @@ You've learned how to add image headers in Excel using Aspose.Cells for Java, en
 For further reading and support, visit [Aspose's documentation](https://reference.aspose.com/cells/java/).
 
 ## FAQ Section
-1. **Can I use other image formats?**
-   - Yes, formats like JPEG, PNG, BMP are supported.
-2. **How to apply headers to all pages?**
-   - Remove `setHFDiffFirst(true)` and configure globally.
-3. **What about online images?**
-   - Download the image before using it as shown above.
-4. **Handling large files efficiently?**
-   - Yes, with proper memory management practices.
-5. **More examples of Aspose.Cells features?**
-   - Check [Aspose's official examples](https://reference.aspose.com/cells/java/).
+
+**Can I use other image formats?**  
+Yes, formats like JPEG, PNG, BMP are supported.
+
+**How to apply headers to all pages?**  
+Remove `setHFDiffFirst(true)` and configure globally.
+
+**What about online images?**  
+Download the image before using it as shown above.
+
+**Handling large files efficiently?**  
+Yes, with proper memory management practices.
+
+**More examples of Aspose.Cells features?**  
+Check [Aspose's official examples](https://reference.aspose.com/cells/java/).
 
 ## Resources
 - Documentation: [Aspose.Cells for Java Docs](https://reference.aspose.com/cells/java/)

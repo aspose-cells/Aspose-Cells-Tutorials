@@ -130,16 +130,22 @@ Aspose.Cells for .NET은 다양한 실제 시나리오에서 사용할 수 있�
 - 귀사의 비즈니스 요구에 맞춰 맞춤형 솔루션을 구현해보세요.
 Excel 관리 능력을 한 단계 끌어올릴 준비가 되셨나요? 지금 바로 Aspose.Cells를 사용해 보세요!
 ## FAQ 섹션
-1. **Aspose.Cells for .NET은 무엇에 사용되나요?**
-   - .NET 애플리케이션에서 Excel 파일을 프로그래밍 방식으로 만들고, 수정하고, 저장하기 위한 강력한 라이브러리입니다.
-2. **Aspose.Cells를 무료로 사용할 수 있나요?**
-   - 당신은 ~로 시작할 수 있습니다 [무료 체험](https://releases.aspose.com/cells/net/)여기에는 모든 기능에 대한 임시 액세스가 포함됩니다.
-3. **Aspose.Cells를 사용하여 Excel 파일을 SVG로 저장하려면 어떻게 해야 하나요?**
-   - 사용하세요 `Save` 방법을 사용하여 `.svg` 활성 워크시트만 렌더링하도록 형식을 지정합니다.
-4. **비즈니스 애플리케이션에서 Aspose.Cells의 일반적인 사용 사례는 무엇입니까?**
-   - 자동화된 데이터 보고, 동적 입력을 기반으로 한 스프레드시트 생성, 대규모 데이터 변환.
-5. **문제가 발생하면 어디에서 지원을 받을 수 있나요?**
-   - 확인해 보세요 [Aspose 포럼](https://forum.aspose.com/c/cells/9) 커뮤니티 지원을 원하시거나 Aspose 지원팀에 직접 문의하세요.
+
+**Aspose.Cells for .NET은 무엇에 사용되나요?**  
+.NET 애플리케이션에서 Excel 파일을 프로그래밍 방식으로 만들고, 수정하고, 저장하기 위한 강력한 라이브러리입니다.
+
+**Aspose.Cells를 무료로 사용할 수 있나요?**  
+당신은 ~로 시작할 수 있습니다 [무료 체험](https://releases.aspose.com/cells/net/)여기에는 모든 기능에 대한 임시 액세스가 포함됩니다.
+
+**Aspose.Cells를 사용하여 Excel 파일을 SVG로 저장하려면 어떻게 해야 하나요?**  
+사용하세요 `Save` 방법을 사용하여 `.svg` 활성 워크시트만 렌더링하도록 형식을 지정합니다.
+
+**비즈니스 애플리케이션에서 Aspose.Cells의 일반적인 사용 사례는 무엇입니까?**  
+자동화된 데이터 보고, 동적 입력을 기반으로 한 스프레드시트 생성, 대규모 데이터 변환.
+
+**문제가 발생하면 어디에서 지원을 받을 수 있나요?**  
+확인해 보세요 [Aspose 포럼](https://forum.aspose.com/c/cells/9) 커뮤니티 지원을 원하시거나 Aspose 지원팀에 직접 문의하세요.
+
 ## 자원
 - **선적 서류 비치:** [Aspose.Cells 문서](https://reference.aspose.com/cells/net/)
 - **라이브러리 다운로드:** [Aspose 릴리스](https://releases.aspose.com/cells/net/)

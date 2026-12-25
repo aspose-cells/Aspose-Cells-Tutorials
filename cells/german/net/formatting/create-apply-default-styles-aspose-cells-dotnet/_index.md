@@ -150,20 +150,20 @@ Zu den nächsten Schritten gehört die Erkundung erweiterter Funktionen von Aspo
 
 ## FAQ-Bereich
 
-1. **Wie wende ich Stile nur auf bestimmte Zellen an?**
-   - Sie können `StyleFlag` um anzugeben, welche Stilattribute beim Festlegen des Stils einer Zelle angewendet werden sollen.
+**Wie wende ich Stile nur auf bestimmte Zellen an?**  
+Sie können `StyleFlag` um anzugeben, welche Stilattribute beim Festlegen des Stils einer Zelle angewendet werden sollen.
 
-2. **Kann ich die Standardschriftart mit Aspose.Cells ändern?**
-   - Ja, Sie können Schriftarten anpassen, indem Sie die `Font` Eigenschaft innerhalb eines Style-Objekts.
+**Kann ich die Standardschriftart mit Aspose.Cells ändern?**  
+Ja, Sie können Schriftarten anpassen, indem Sie die `Font` Eigenschaft innerhalb eines Style-Objekts.
 
-3. **Was passiert, wenn meine Stile nach dem Speichern nicht angewendet werden?**
-   - Stellen Sie sicher, dass die Arbeitsmappe gespeichert wird, nachdem alle Änderungen und Stile angewendet wurden.
+**Was passiert, wenn meine Stile nach dem Speichern nicht angewendet werden?**  
+Stellen Sie sicher, dass die Arbeitsmappe gespeichert wird, nachdem alle Änderungen und Stile angewendet wurden.
 
-4. **Wie verarbeitet Aspose.Cells große Excel-Dateien?**
-   - Es verwaltet Ressourcen effizient, aber ziehen Sie zur Leistungsoptimierung bei sehr großen Datensätzen die Verwendung von Streaming in Betracht.
+**Wie verarbeitet Aspose.Cells große Excel-Dateien?**  
+Es verwaltet Ressourcen effizient, aber ziehen Sie zur Leistungsoptimierung bei sehr großen Datensätzen die Verwendung von Streaming in Betracht.
 
-5. **Ist es möglich, mit Aspose.Cells bedingte Stile zu erstellen?**
-   - Ja, Sie können die `ConditionalFormatting` Funktion zum Anwenden von Stilen basierend auf bestimmten Bedingungen.
+**Ist es möglich, mit Aspose.Cells bedingte Stile zu erstellen?**  
+Ja, Sie können die `ConditionalFormatting` Funktion zum Anwenden von Stilen basierend auf bestimmten Bedingungen.
 
 ## Ressourcen
 

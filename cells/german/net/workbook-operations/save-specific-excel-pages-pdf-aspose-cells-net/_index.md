@@ -156,16 +156,21 @@ Sie haben gelernt, wie Sie eine Excel-Datei öffnen, PDF-Speicheroptionen für b
 Sind Sie bereit, diese Fähigkeiten in die Tat umzusetzen? Testen Sie die Implementierung der Lösung und sehen Sie, wie sie Ihren Dokumentenverwaltungsprozess optimiert!
 
 ## FAQ-Bereich
-1. **Was ist Aspose.Cells für .NET?**
-   - Es handelt sich um eine leistungsstarke Bibliothek zum Verwalten von Tabellenkalkulationen in .NET, einschließlich dem Öffnen, Ändern und Speichern von Excel-Dateien.
-2. **Wie wähle ich aus, welche Seiten als PDF gespeichert werden sollen?**
-   - Verwenden Sie die `PageIndex` Und `PageCount` Eigenschaften von `PdfSaveOptions`.
-3. **Kann Aspose.Cells große Excel-Dateien effizient verarbeiten?**
-   - Ja, aber für die effektive Bearbeitung größerer Dokumente ist die Optimierung der Ressourcennutzung von entscheidender Bedeutung.
-4. **Gibt es eine Begrenzung für die Anzahl der Seiten, die ich in PDF konvertieren kann?**
-   - Die Bibliothek unterstützt die Konvertierung beliebiger Bereiche innerhalb der Seitengrenzen des Dokuments.
-5. **Wie beginne ich mit Aspose.Cells, wenn ich neu in der .NET-Programmierung bin?**
-   - Beginnen Sie mit der Installation der Bibliothek und erkunden Sie die Dokumentation mit Tutorials und Beispielen.
+
+**Was ist Aspose.Cells für .NET?**  
+Es handelt sich um eine leistungsstarke Bibliothek zum Verwalten von Tabellenkalkulationen in .NET, einschließlich dem Öffnen, Ändern und Speichern von Excel-Dateien.
+
+**Wie wähle ich aus, welche Seiten als PDF gespeichert werden sollen?**  
+Verwenden Sie die `PageIndex` Und `PageCount` Eigenschaften von `PdfSaveOptions`.
+
+**Kann Aspose.Cells große Excel-Dateien effizient verarbeiten?**  
+Ja, aber für die effektive Bearbeitung größerer Dokumente ist die Optimierung der Ressourcennutzung von entscheidender Bedeutung.
+
+**Gibt es eine Begrenzung für die Anzahl der Seiten, die ich in PDF konvertieren kann?**  
+Die Bibliothek unterstützt die Konvertierung beliebiger Bereiche innerhalb der Seitengrenzen des Dokuments.
+
+**Wie beginne ich mit Aspose.Cells, wenn ich neu in der .NET-Programmierung bin?**  
+Beginnen Sie mit der Installation der Bibliothek und erkunden Sie die Dokumentation mit Tutorials und Beispielen.
 
 ## Ressourcen
 - [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/)

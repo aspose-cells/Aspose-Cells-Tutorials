@@ -138,16 +138,21 @@ Bạn đã học cách thêm tiêu đề hình ảnh trong Excel bằng Aspose.C
 Để đọc thêm và hỗ trợ, hãy truy cập [Tài liệu của Aspose](https://reference.aspose.com/cells/java/).
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể sử dụng định dạng hình ảnh khác không?**
-   - Có, các định dạng như JPEG, PNG, BMP đều được hỗ trợ.
-2. **Làm thế nào để áp dụng tiêu đề cho tất cả các trang?**
-   - Di dời `setHFDiffFirst(true)` và cấu hình toàn cầu.
-3. **Còn hình ảnh trực tuyến thì sao?**
-   - Tải hình ảnh xuống trước khi sử dụng như hình minh họa ở trên.
-4. **Xử lý các tập tin lớn một cách hiệu quả?**
-   - Có, nếu có biện pháp quản lý trí nhớ phù hợp.
-5. **Bạn có biết thêm ví dụ về tính năng của Aspose.Cells không?**
-   - Kiểm tra [Ví dụ chính thức của Aspose](https://reference.aspose.com/cells/java/).
+
+**Tôi có thể sử dụng định dạng hình ảnh khác không?**  
+Có, các định dạng như JPEG, PNG, BMP đều được hỗ trợ.
+
+**Làm thế nào để áp dụng tiêu đề cho tất cả các trang?**  
+Di dời `setHFDiffFirst(true)` và cấu hình toàn cầu.
+
+**Còn hình ảnh trực tuyến thì sao?**  
+Tải hình ảnh xuống trước khi sử dụng như hình minh họa ở trên.
+
+**Xử lý các tập tin lớn một cách hiệu quả?**  
+Có, nếu có biện pháp quản lý trí nhớ phù hợp.
+
+**Bạn có biết thêm ví dụ về tính năng của Aspose.Cells không?**  
+Kiểm tra [Ví dụ chính thức của Aspose](https://reference.aspose.com/cells/java/).
 
 ## Tài nguyên
 - Tài liệu: [Tài liệu Aspose.Cells cho Java](https://reference.aspose.com/cells/java/)

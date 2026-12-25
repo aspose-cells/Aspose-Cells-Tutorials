@@ -137,20 +137,20 @@ Cobalah menerapkan fitur ekstraksi ini hari ini, dan tingkatkan keterampilan man
 
 ## GYIK szekció (H2)
 
-1. **Bisakah saya mengekstrak file selain .mol menggunakan Aspose.Cells?**
-   - Ya, Anda dapat mengekstrak berbagai jenis file yang disematkan sebagai objek OLE dalam buku kerja Excel.
+**Bisakah saya mengekstrak file selain .mol menggunakan Aspose.Cells?**  
+Ya, Anda dapat mengekstrak berbagai jenis file yang disematkan sebagai objek OLE dalam buku kerja Excel.
 
-2. **Bagaimana jika buku kerja saya berisi beberapa lembar dengan objek yang tertanam?**
-   - Kode tersebut berulang melalui setiap lembar dan memproses semua objek OLE yang tertanam.
+**Bagaimana jika buku kerja saya berisi beberapa lembar dengan objek yang tertanam?**  
+Kode tersebut berulang melalui setiap lembar dan memproses semua objek OLE yang tertanam.
 
-3. **Hogyan kezeljem hatékonyan a nagy fájlokat?**
-   - Memproses data dalam potongan-potongan atau mengoptimalkan lingkungan Anda untuk manajemen memori yang lebih baik.
+**Hogyan kezeljem hatékonyan a nagy fájlokat?**  
+Memproses data dalam potongan-potongan atau mengoptimalkan lingkungan Anda untuk manajemen memori yang lebih baik.
 
-4. **Ingyenesen használható az Aspose.Cells?**
-   - Uji coba gratis tersedia, tetapi pembelian lisensi mungkin diperlukan untuk penggunaan lanjutan di luar masa uji coba.
+**Ingyenesen használható az Aspose.Cells?**  
+Uji coba gratis tersedia, tetapi pembelian lisensi mungkin diperlukan untuk penggunaan lanjutan di luar masa uji coba.
 
-5. **Bisakah metode ini diintegrasikan dengan bahasa pemrograman lain?**
-   - Ya, fungsionalitas serupa dapat dicapai menggunakan Aspose.Cells di lingkungan .NET atau C++.
+**Bisakah metode ini diintegrasikan dengan bahasa pemrograman lain?**  
+Ya, fungsionalitas serupa dapat dicapai menggunakan Aspose.Cells di lingkungan .NET atau C++.
 
 ## Erőforrás
 - **Dokumentáció**: [Dokumentasi Java Aspose.Cells](https://reference.aspose.com/cells/java/)

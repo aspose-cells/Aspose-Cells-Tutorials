@@ -165,20 +165,20 @@ Prêt à l'essayer ? Commencez à mettre en œuvre ces étapes dès aujourd'hui
 
 ## Section FAQ
 
-1. **Quelle est la version Java minimale requise pour Aspose.Cells ?** 
-   Vous avez besoin d'au moins Java 8 pour travailler avec Aspose.Cells pour Java.
+**Quelle est la version Java minimale requise pour Aspose.Cells ?**  
+Vous avez besoin d'au moins Java 8 pour travailler avec Aspose.Cells pour Java.
 
-2. **Comment gérer des fichiers volumineux sans rencontrer de problèmes de mémoire ?**
-   Optimisez les paramètres JVM et envisagez de décomposer les tâches si nécessaire.
+**Comment gérer des fichiers volumineux sans rencontrer de problèmes de mémoire ?**  
+Optimisez les paramètres JVM et envisagez de décomposer les tâches si nécessaire.
 
-3. **Puis-je utiliser Aspose.Cells dans un projet commercial ?**
-   Oui, mais assurez-vous de disposer de la licence appropriée pour un accès complet aux fonctionnalités.
+**Puis-je utiliser Aspose.Cells dans un projet commercial ?**  
+Oui, mais assurez-vous de disposer de la licence appropriée pour un accès complet aux fonctionnalités.
 
-4. **Que se passe-t-il si mon fichier Excel contient des images ? Seront-elles conservées dans le PDF ?**
-   Les images sont conservées pendant la conversion ; vérifiez les paramètres pour les ajustements de qualité d'image.
+**Que se passe-t-il si mon fichier Excel contient des images ? Seront-elles conservées dans le PDF ?**  
+Les images sont conservées pendant la conversion ; vérifiez les paramètres pour les ajustements de qualité d'image.
 
-5. **Comment personnaliser l’orientation de la page lors de l’enregistrement au format PDF ?**
-   Utiliser des éléments supplémentaires `PdfSaveOptions` propriétés comme `setPageOrientation()` pour définir l'orientation souhaitée.
+**Comment personnaliser l’orientation de la page lors de l’enregistrement au format PDF ?**  
+Utiliser des éléments supplémentaires `PdfSaveOptions` propriétés comme `setPageOrientation()` pour définir l'orientation souhaitée.
 
 ## Ressources
 - [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/java/)

@@ -144,11 +144,21 @@ Gefeliciteerd! Je beheerst nu het openen en bewerken van Excel-bestanden met Asp
 Overweeg als volgende stap om meer geavanceerde functies van Aspose.Cells te verkennen of het te integreren met andere technologieën in je stack. Aarzel niet om te experimenteren en te innoveren!
 
 ## FAQ-sectie
-1. **Wat is het primaire doel van FileStream met Aspose.Cells?** Hiermee kunt u Excel-bestanden programmatisch openen en bewerken zonder dat u afhankelijk bent van Microsoft Office.
-2. **Kan ik naast de zichtbaarheid ook andere eigenschappen wijzigen?** Ja, u hebt toegang tot een breed scala aan werkbladeigenschappen, zoals namen, kleuren en formules.
-3. **Zit er een limiet aan de grootte van Excel-bestanden die Aspose.Cells aankan?** Aspose.Cells ondersteunt grote bestanden efficiënt, maar de prestaties kunnen variëren afhankelijk van de bronnen van uw systeem.
-4. **Hoe kan ik aan de slag met Aspose.Cells als ik Visual Studio niet heb geïnstalleerd?** kunt .NET CLI of een andere IDE gebruiken die C#- en NuGet-pakketten ondersteunt.
-5. **Wat moet ik doen als mijn Excel-bestand met een wachtwoord is beveiligd?** Gebruik de `Workbook` constructor die een wachtwoordparameter accepteert om versleutelde bestanden te verwerken.
+
+**Wat is het primaire doel van FileStream met Aspose.Cells?**  
+Hiermee kunt u Excel-bestanden programmatisch openen en bewerken zonder dat u afhankelijk bent van Microsoft Office.
+
+**Kan ik naast de zichtbaarheid ook andere eigenschappen wijzigen?**  
+Ja, u hebt toegang tot een breed scala aan werkbladeigenschappen, zoals namen, kleuren en formules.
+
+**Zit er een limiet aan de grootte van Excel-bestanden die Aspose.Cells aankan?**  
+Aspose.Cells ondersteunt grote bestanden efficiënt, maar de prestaties kunnen variëren afhankelijk van de bronnen van uw systeem.
+
+**Hoe kan ik aan de slag met Aspose.Cells als ik Visual Studio niet heb geïnstalleerd?**  
+kunt .NET CLI of een andere IDE gebruiken die C#- en NuGet-pakketten ondersteunt.
+
+**Wat moet ik doen als mijn Excel-bestand met een wachtwoord is beveiligd?**  
+Gebruik de `Workbook` constructor die een wachtwoordparameter accepteert om versleutelde bestanden te verwerken.
 
 ## Bronnen
 - [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/)

@@ -153,16 +153,21 @@ Este guia demonstrou como criar e preencher uma DataTable usando C# e aproveitar
 Para uma exploração mais aprofundada, considere experimentar modelos mais complexos ou integrar recursos adicionais oferecidos pelo Aspose.Cells, permitindo que você personalize soluções para necessidades comerciais específicas.
 
 ## Seção de perguntas frequentes
-1. **O que é um marcador inteligente?**
-   - Um espaço reservado em um modelo do Excel preenchido automaticamente com dados usando Aspose.Cells.
-2. **Como lidar com grandes conjuntos de dados com DataTables e Aspose.Cells?**
-   - Use práticas de gerenciamento de memória, como descartar objetos, e considere o processamento em lote para maior eficiência.
-3. **Posso usar o Aspose.Cells sem uma licença?**
-   - Sim, mas funciona em modo de avaliação com limitações. Considere adquirir uma licença temporária ou completa para obter a funcionalidade completa.
-4. **Quais são os benefícios de usar marcadores inteligentes em vez da entrada manual de dados?**
-   - Economiza tempo e reduz erros automatizando o preenchimento de dados com base em modelos.
-5. **Como integro o Aspose.Cells em aplicativos .NET existentes?**
-   - Instale via NuGet, inclua os namespaces necessários e inicialize dentro do seu código, conforme demonstrado.
+
+**O que é um marcador inteligente?**  
+Um espaço reservado em um modelo do Excel preenchido automaticamente com dados usando Aspose.Cells.
+
+**Como lidar com grandes conjuntos de dados com DataTables e Aspose.Cells?**  
+Use práticas de gerenciamento de memória, como descartar objetos, e considere o processamento em lote para maior eficiência.
+
+**Posso usar o Aspose.Cells sem uma licença?**  
+Sim, mas funciona em modo de avaliação com limitações. Considere adquirir uma licença temporária ou completa para obter a funcionalidade completa.
+
+**Quais são os benefícios de usar marcadores inteligentes em vez da entrada manual de dados?**  
+Economiza tempo e reduz erros automatizando o preenchimento de dados com base em modelos.
+
+**Como integro o Aspose.Cells em aplicativos .NET existentes?**  
+Instale via NuGet, inclua os namespaces necessários e inicialize dentro do seu código, conforme demonstrado.
 
 ## Recursos
 - **Documentação**: [Documentação do Aspose.Cells](https://reference.aspose.com/cells/net/)

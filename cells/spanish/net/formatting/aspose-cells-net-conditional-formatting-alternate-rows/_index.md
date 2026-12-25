@@ -161,20 +161,20 @@ Experimente con diferentes estilos y condiciones para personalizar aún más la 
 
 ## Sección de preguntas frecuentes (H2)
 
-1. **¿Qué es Aspose.Cells para .NET?**
-   - Una biblioteca para administrar archivos de Excel mediante programación, que ofrece una amplia gama de funcionalidades, incluido el formato condicional.
+**¿Qué es Aspose.Cells para .NET?**  
+Una biblioteca para administrar archivos de Excel mediante programación, que ofrece una amplia gama de funcionalidades, incluido el formato condicional.
 
-2. **¿Cómo instalo Aspose.Cells?**
-   - Utilice el administrador de paquetes NuGet o la CLI de .NET como se describe en la sección de configuración.
+**¿Cómo instalo Aspose.Cells?**  
+Utilice el administrador de paquetes NuGet o la CLI de .NET como se describe en la sección de configuración.
 
-3. **¿Puedo aplicar diferentes estilos a filas alternas?**
-   - Sí, personaliza el `Style` objeto con varias propiedades como color de fuente y tipo de patrón.
+**¿Puedo aplicar diferentes estilos a filas alternas?**  
+Sí, personaliza el `Style` objeto con varias propiedades como color de fuente y tipo de patrón.
 
-4. **¿Cuáles son algunos problemas comunes al aplicar formato condicional?**
-   - Las fórmulas o rutas incorrectas pueden provocar errores; asegúrese de que todos los parámetros estén configurados correctamente.
+**¿Cuáles son algunos problemas comunes al aplicar formato condicional?**  
+Las fórmulas o rutas incorrectas pueden provocar errores; asegúrese de que todos los parámetros estén configurados correctamente.
 
-5. **¿Cómo puedo ampliar esta funcionalidad para escenarios más complejos?**
-   - Explore la documentación de Aspose.Cells para conocer funciones avanzadas como validación de datos, creación de gráficos y tablas dinámicas.
+**¿Cómo puedo ampliar esta funcionalidad para escenarios más complejos?**  
+Explore la documentación de Aspose.Cells para conocer funciones avanzadas como validación de datos, creación de gráficos y tablas dinámicas.
 
 ## Recursos
 - [Documentación de Aspose.Cells](https://reference.aspose.com/cells/net/)

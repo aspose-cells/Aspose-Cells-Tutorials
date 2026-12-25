@@ -172,20 +172,21 @@ Ya domina la creación de validaciones de datos de listas dinámicas con Aspose.
 ¿Listo para implementar tu solución? Explora la documentación. [aquí](https://reference.aspose.com/cells/net/) ¡Para más detalles y comience a explorar las capacidades de Aspose.Cells hoy mismo!
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo actualizo dinámicamente un rango con nombre?**
-   - Usar `worksheet.Cells.RemoveRange()` para borrar los nombres existentes antes de redefinirlos.
 
-2. **¿Puedo aplicar la validación de listas en varias hojas de trabajo?**
-   - Sí, repita el proceso para cada hoja de trabajo donde necesite validación.
+**¿Cómo actualizo dinámicamente un rango con nombre?**  
+Usar `worksheet.Cells.RemoveRange()` para borrar los nombres existentes antes de redefinirlos.
 
-3. **¿Qué pasa si mi lista desplegable es grande?**
-   - Considere dividirlo en categorías o utilizar listas jerárquicas para un mejor rendimiento.
+**¿Puedo aplicar la validación de listas en varias hojas de trabajo?**  
+Sí, repita el proceso para cada hoja de trabajo donde necesite validación.
 
-4. **¿Cómo manejo los errores al aplicar validaciones?**
-   - Implemente bloques try-catch para administrar excepciones y proporcionar comentarios a los usuarios.
+**¿Qué pasa si mi lista desplegable es grande?**  
+Considere dividirlo en categorías o utilizar listas jerárquicas para un mejor rendimiento.
 
-5. **¿Puede Aspose.Cells funcionar con otros formatos de archivos?**
-   - ¡Por supuesto! Admite varios formatos, como XLSX, CSV, PDF y más.
+**¿Cómo manejo los errores al aplicar validaciones?**  
+Implemente bloques try-catch para administrar excepciones y proporcionar comentarios a los usuarios.
+
+**¿Puede Aspose.Cells funcionar con otros formatos de archivos?**  
+¡Por supuesto! Admite varios formatos, como XLSX, CSV, PDF y más.
 
 Para obtener más ayuda, únase a [Foro de la comunidad de Aspose](https://forum.aspose.com/c/cells/9)¡Feliz codificación!
 

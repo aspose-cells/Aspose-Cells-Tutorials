@@ -109,16 +109,21 @@ workbook.Save("YOUR_OUTPUT_DIRECTORY/outputImportCSVWithFormulas.xlsx");
 이제 Aspose.Cells for .NET을 사용하여 수식이 포함된 CSV 파일을 Excel로 가져오는 방법을 확실히 이해하셨을 것입니다. 이 기능은 형식이나 플랫폼 간 전환 시 데이터의 무결성과 기능을 유지하는 데 매우 중요합니다. Aspose.Cells의 기능을 더 자세히 알아보려면 차트 및 고급 데이터 조작과 같은 다른 기능들을 실험해 보세요.
 
 ## FAQ 섹션
-1. **수식이 포함된 CSV 파일을 손실하지 않고 Excel로 가져올 수 있나요?**
-   - 네, 사용 중 `HasFormula` TxtLoadOptions의 옵션을 사용하면 가져오기 중에 수식이 보존됩니다.
-2. **Aspose.Cells for .NET을 사용하여 대용량 CSV 파일을 처리하려면 어떻게 해야 하나요?**
-   - 성능을 최적화하기 위해 메모리 설정을 조정하고 필요한 경우 데이터를 청크로 처리하는 것을 고려하세요.
-3. **Aspose.Cells를 사용하여 Excel의 특정 셀에서 시작하는 CSV를 가져올 수 있나요?**
-   - 물론입니다. `ImportCSV` 이를 달성하기 위해 지정된 행과 열 인덱스를 사용하는 방법이 있습니다.
-4. **가져온 후 수식이 작동하지 않으면 어떻게 해야 하나요?**
-   - TxtLoadOptions 구성을 다시 한 번 확인하고 수식이 Excel 호환성을 위해 올바르게 형식화되었는지 확인하세요.
-5. **Aspose.Cells는 구분 기호가 다른 CSV 파일을 처리할 수 있나요?**
-   - 네, 설정하세요 `Separator` TxtLoadOptions의 속성을 파일 구분 기호(예: 세미콜론 또는 탭)와 일치시킵니다.
+
+**수식이 포함된 CSV 파일을 손실하지 않고 Excel로 가져올 수 있나요?**  
+네, 사용 중 `HasFormula` TxtLoadOptions의 옵션을 사용하면 가져오기 중에 수식이 보존됩니다.
+
+**Aspose.Cells for .NET을 사용하여 대용량 CSV 파일을 처리하려면 어떻게 해야 하나요?**  
+성능을 최적화하기 위해 메모리 설정을 조정하고 필요한 경우 데이터를 청크로 처리하는 것을 고려하세요.
+
+**Aspose.Cells를 사용하여 Excel의 특정 셀에서 시작하는 CSV를 가져올 수 있나요?**  
+물론입니다. `ImportCSV` 이를 달성하기 위해 지정된 행과 열 인덱스를 사용하는 방법이 있습니다.
+
+**가져온 후 수식이 작동하지 않으면 어떻게 해야 하나요?**  
+TxtLoadOptions 구성을 다시 한 번 확인하고 수식이 Excel 호환성을 위해 올바르게 형식화되었는지 확인하세요.
+
+**Aspose.Cells는 구분 기호가 다른 CSV 파일을 처리할 수 있나요?**  
+네, 설정하세요 `Separator` TxtLoadOptions의 속성을 파일 구분 기호(예: 세미콜론 또는 탭)와 일치시킵니다.
 
 ## 자원
 - [Aspose.Cells 문서](https://reference.aspose.com/cells/net/)

@@ -156,20 +156,20 @@ Gotowy, aby przenieść swoje umiejętności Excela na wyższy poziom? Wdrażaj 
 
 ## Sekcja FAQ
 
-1. **Czym jest połączony kształt w programie Excel?**
-   - Powiązany kształt to obiekt, który dynamicznie aktualizuje się na podstawie danych z określonych komórek.
+**Czym jest połączony kształt w programie Excel?**  
+Powiązany kształt to obiekt, który dynamicznie aktualizuje się na podstawie danych z określonych komórek.
 
-2. **Czy mogę używać Aspose.Cells dla .NET z dowolną wersją programu Excel?**
-   - Tak, ale aby zapewnić zgodność, sprawdź dokumentację Aspose.Cells pod kątem obsługiwanych wersji.
+**Czy mogę używać Aspose.Cells dla .NET z dowolną wersją programu Excel?**  
+Tak, ale aby zapewnić zgodność, sprawdź dokumentację Aspose.Cells pod kątem obsługiwanych wersji.
 
-3. **Jak radzić sobie z błędami podczas ładowania skoroszytu?**
-   - Użyj bloków try-catch do wychwytywania wyjątków i efektywnego debugowania problemów.
+**Jak radzić sobie z błędami podczas ładowania skoroszytu?**  
+Użyj bloków try-catch do wychwytywania wyjątków i efektywnego debugowania problemów.
 
-4. **Czy istnieje możliwość jednoczesnej aktualizacji wielu powiązanych kształtów?**
-   - Przejrzyj każdy kształt i zastosuj aktualizacje w razie potrzeby, korzystając z metod API Aspose.Cells.
+**Czy istnieje możliwość jednoczesnej aktualizacji wielu powiązanych kształtów?**  
+Przejrzyj każdy kształt i zastosuj aktualizacje w razie potrzeby, korzystając z metod API Aspose.Cells.
 
-5. **Czy Aspose.Cells może odświeżać linki w arkuszach kalkulacyjnych zawierających zewnętrzne źródła danych?**
-   - Tak, ale upewnij się, że źródło danych jest dostępne podczas wykonywania aktualizacji.
+**Czy Aspose.Cells może odświeżać linki w arkuszach kalkulacyjnych zawierających zewnętrzne źródła danych?**  
+Tak, ale upewnij się, że źródło danych jest dostępne podczas wykonywania aktualizacji.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/)

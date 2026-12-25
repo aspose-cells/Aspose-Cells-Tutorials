@@ -122,16 +122,22 @@ Przestrzeganie najlepszych praktyk zarządzania pamięcią Java zapewnia płynne
 W tym samouczku nauczyłeś się, jak używać Aspose.Cells for Java do wybierania określonych zakresów komórek w arkuszu kalkulacyjnym Excel. Postępując zgodnie z tymi krokami, możesz zautomatyzować zadania arkusza kalkulacyjnego i skutecznie zintegrować je z większymi systemami.
 Aby uzyskać dalsze informacje, spróbuj manipulować różnymi typami danych lub zintegrować swoje rozwiązanie z innymi aplikacjami. Jeśli masz pytania, przejrzyj zasoby podane poniżej.
 ## Sekcja FAQ
-1. **Jak zainstalować Aspose.Cells for Java w Eclipse?**
-   - Dodaj zależność Maven do swojego `pom.xml`, a Eclipse zajmie się resztą.
-2. **Co to jest `selectRange` metoda działa?**
-   - Wybiera określony zakres komórek, umożliwiając wykonywanie operacji lub formatowanie.
-3. **Czy mogę używać Aspose.Cells bez zakupu licencji?**
-   - Tak, ale z ograniczeniami. Rozważ uzyskanie tymczasowej licencji na rozszerzone funkcje.
-4. **Jak mogę zoptymalizować wydajność pracy z dużymi plikami Excela?**
-   - Załaduj tylko niezbędne arkusze kalkulacyjne i zminimalizuj liczbę operacji opartych na zakresach.
-5. **Gdzie mogę znaleźć bardziej szczegółową dokumentację dotyczącą Aspose.Cells?**
-   - Odwiedź [Dokumentacja Aspose.Cells Java](https://reference.aspose.com/cells/java/) aby uzyskać kompleksowe przewodniki.
+
+**Jak zainstalować Aspose.Cells for Java w Eclipse?**  
+Dodaj zależność Maven do swojego `pom.xml`, a Eclipse zajmie się resztą.
+
+**Co to jest `selectRange` metoda działa?**  
+Wybiera określony zakres komórek, umożliwiając wykonywanie operacji lub formatowanie.
+
+**Czy mogę używać Aspose.Cells bez zakupu licencji?**  
+Tak, ale z ograniczeniami. Rozważ uzyskanie tymczasowej licencji na rozszerzone funkcje.
+
+**Jak mogę zoptymalizować wydajność pracy z dużymi plikami Excela?**  
+Załaduj tylko niezbędne arkusze kalkulacyjne i zminimalizuj liczbę operacji opartych na zakresach.
+
+**Gdzie mogę znaleźć bardziej szczegółową dokumentację dotyczącą Aspose.Cells?**  
+Odwiedź [Dokumentacja Aspose.Cells Java](https://reference.aspose.com/cells/java/) aby uzyskać kompleksowe przewodniki.
+
 ## Zasoby
 - **Dokumentacja:** [Aspose.Cells Dokumentacja Java](https://reference.aspose.com/cells/java/)
 - **Pobierać:** [Najnowsze wydania](https://releases.aspose.com/cells/java/)

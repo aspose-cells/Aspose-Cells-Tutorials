@@ -130,16 +130,22 @@ Bây giờ bạn đã biết cách quản lý sổ làm việc Excel bằng Aspo
 - Hãy thử triển khai các giải pháp tùy chỉnh phù hợp với nhu cầu kinh doanh của bạn.
 Bạn đã sẵn sàng nâng cao kỹ năng quản lý Excel của mình chưa? Hãy bắt đầu thử nghiệm với Aspose.Cells ngay hôm nay!
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Cells for .NET được sử dụng để làm gì?**
-   - Đây là thư viện mạnh mẽ để tạo, sửa đổi và lưu các tệp Excel theo chương trình trong các ứng dụng .NET.
-2. **Tôi có thể sử dụng Aspose.Cells miễn phí không?**
-   - Bạn có thể bắt đầu với một [dùng thử miễn phí](https://releases.aspose.com/cells/net/), bao gồm quyền truy cập tạm thời vào tất cả các tính năng.
-3. **Làm thế nào để lưu tệp Excel dưới dạng SVG bằng Aspose.Cells?**
-   - Sử dụng `Save` phương pháp với `.svg` định dạng, chỉ xác định trang tính đang hoạt động để hiển thị.
-4. **Một số trường hợp sử dụng phổ biến của Aspose.Cells trong các ứng dụng kinh doanh là gì?**
-   - Báo cáo dữ liệu tự động, tạo bảng tính dựa trên dữ liệu đầu vào động và chuyển đổi dữ liệu quy mô lớn.
-5. **Tôi có thể tìm sự hỗ trợ ở đâu nếu gặp vấn đề?**
-   - Kiểm tra các [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9) để được cộng đồng hỗ trợ hoặc liên hệ trực tiếp với bộ phận hỗ trợ của Aspose.
+
+**Aspose.Cells for .NET được sử dụng để làm gì?**  
+Đây là thư viện mạnh mẽ để tạo, sửa đổi và lưu các tệp Excel theo chương trình trong các ứng dụng .NET.
+
+**Tôi có thể sử dụng Aspose.Cells miễn phí không?**  
+Bạn có thể bắt đầu với một [dùng thử miễn phí](https://releases.aspose.com/cells/net/), bao gồm quyền truy cập tạm thời vào tất cả các tính năng.
+
+**Làm thế nào để lưu tệp Excel dưới dạng SVG bằng Aspose.Cells?**  
+Sử dụng `Save` phương pháp với `.svg` định dạng, chỉ xác định trang tính đang hoạt động để hiển thị.
+
+**Một số trường hợp sử dụng phổ biến của Aspose.Cells trong các ứng dụng kinh doanh là gì?**  
+Báo cáo dữ liệu tự động, tạo bảng tính dựa trên dữ liệu đầu vào động và chuyển đổi dữ liệu quy mô lớn.
+
+**Tôi có thể tìm sự hỗ trợ ở đâu nếu gặp vấn đề?**  
+Kiểm tra các [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9) để được cộng đồng hỗ trợ hoặc liên hệ trực tiếp với bộ phận hỗ trợ của Aspose.
+
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/)
 - **Tải xuống thư viện:** [Aspose phát hành](https://releases.aspose.com/cells/net/)

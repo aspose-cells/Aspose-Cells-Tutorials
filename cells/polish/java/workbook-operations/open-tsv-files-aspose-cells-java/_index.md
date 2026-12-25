@@ -133,16 +133,20 @@ Poznaj więcej funkcji Aspose.Cells, aby jeszcze bardziej udoskonalić swoje pro
 
 ## Sekcja FAQ
 
-1. **Jak wydajnie obsługiwać duże pliki TSV?**
-   - Wykorzystaj techniki przesyłania strumieniowego udostępniane przez Aspose.Cells do przyrostowego przetwarzania danych.
-2. **Czy mogę przekonwertować pliki TSV do innego formatu za pomocą Aspose.Cells?**
-   - Tak, możesz łatwo eksportować skoroszyt do różnych formatów, takich jak XLSX lub CSV.
-3. **Jakie są ograniczenia bezpłatnej licencji próbnej?**
-   - Ostrzeżenia dotyczące oceny mogą pojawiać się w dokumentach utworzonych przy użyciu bezpłatnej licencji próbnej.
-4. **Czy Aspose.Cells Java nadaje się do przetwarzania danych w czasie rzeczywistym?**
-   - Mimo że program ten doskonale sprawdza się w przetwarzaniu wsadowym, warto rozważyć dodatkowe optymalizacje pod kątem aplikacji czasu rzeczywistego.
-5. **Jak rozwiązać błędy formatu pliku występujące podczas otwierania plików TSV?**
-   - Upewnij się, że opcje LoadOptions są ustawione prawidłowo i odpowiadają formatowi pliku.
+**Jak wydajnie obsługiwać duże pliki TSV?**  
+Wykorzystaj techniki przesyłania strumieniowego udostępniane przez Aspose.Cells do przyrostowego przetwarzania danych.
+
+**Czy mogę przekonwertować pliki TSV do innego formatu za pomocą Aspose.Cells?**  
+Tak, możesz łatwo eksportować skoroszyt do różnych formatów, takich jak XLSX lub CSV.
+
+**Jakie są ograniczenia bezpłatnej licencji próbnej?**  
+Ostrzeżenia dotyczące oceny mogą pojawiać się w dokumentach utworzonych przy użyciu bezpłatnej licencji próbnej.
+
+**Czy Aspose.Cells Java nadaje się do przetwarzania danych w czasie rzeczywistym?**  
+Mimo że program ten doskonale sprawdza się w przetwarzaniu wsadowym, warto rozważyć dodatkowe optymalizacje pod kątem aplikacji czasu rzeczywistego.
+
+**Jak rozwiązać błędy formatu pliku występujące podczas otwierania plików TSV?**  
+Upewnij się, że opcje LoadOptions są ustawione prawidłowo i odpowiadają formatowi pliku.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/java/)

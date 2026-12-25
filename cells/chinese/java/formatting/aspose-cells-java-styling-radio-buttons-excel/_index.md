@@ -180,16 +180,21 @@ public class SaveWorkbookWithControls {
 在本教程中，我们探索了如何使用 Aspose.Cells for Java 创建和设置工作表样式、添加交互式单选按钮以及保存 Excel 文件。这些技能使您能够以编程方式生成动态且外观精美的 Excel 文档。为了进一步提升您的专业知识，您可以探索 Aspose.Cells 提供的更多功能，并考虑将它们集成到更大的项目中。
 
 ## 常见问题解答部分
-1. **Aspose.Cells 所需的最低 Java 版本是多少？**
-   - 建议使用 Java 8 或更高版本。
-2. **我可以将 Aspose.Cells 与其他编程语言一起使用吗？**
-   - 是的，Aspose 提供 .NET、C++ 等库。
-3. **如何在 Java 中高效处理大型 Excel 文件？**
-   - 使用流式 API 并优化内存设置。
-4. **是否可以使用 Aspose.Cells 应用条件格式？**
-   - 是的，您可以使用 `Style` 类来实现复杂的格式规则。
-5. **有哪些支持选项可用于解决 Aspose.Cells 的问题？**
-   - 访问 [Aspose 论坛](https://forum.aspose.com/c/cells/9) 或直接联系他们的支持人员。
+
+**Aspose.Cells 所需的最低 Java 版本是多少？**  
+建议使用 Java 8 或更高版本。
+
+**我可以将 Aspose.Cells 与其他编程语言一起使用吗？**  
+是的，Aspose 提供 .NET、C++ 等库。
+
+**如何在 Java 中高效处理大型 Excel 文件？**  
+使用流式 API 并优化内存设置。
+
+**是否可以使用 Aspose.Cells 应用条件格式？**  
+是的，您可以使用 `Style` 类来实现复杂的格式规则。
+
+**有哪些支持选项可用于解决 Aspose.Cells 的问题？**  
+访问 [Aspose 论坛](https://forum.aspose.com/c/cells/9) 或直接联系他们的支持人员。
 
 ## 资源
 - **文档**：可以在以下位置找到综合指南和 API 参考 [Aspose.Cells文档](https://reference.aspose.com/cells/java/)

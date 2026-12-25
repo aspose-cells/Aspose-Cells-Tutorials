@@ -175,16 +175,21 @@ Ce tutoriel aborde les aspects clés de la gestion des classeurs Excel et de la 
 Pour approfondir vos recherches, explorez des fonctionnalités plus avancées comme la manipulation de graphiques ou les styles personnalisés dans Aspose.Cells. Prêt à passer à l'étape suivante ? Mettez en œuvre ces techniques dans vos projets dès aujourd'hui !
 
 ## Section FAQ
-1. **Comment configurer Aspose.Cells pour Java avec Gradle ?**
-   - Inclure `implementation 'com.aspose:aspose-cells:25.3'` dans votre `build.gradle`.
-2. **Puis-je utiliser Aspose.Cells sans licence ?**
-   - Oui, mais le résultat sera limité en termes d'évaluation. Obtenez une licence temporaire ou complète pour bénéficier de fonctionnalités illimitées.
-3. **Comment gérer efficacement les fichiers Excel volumineux ?**
-   - Traitez les données en blocs plus petits et exploitez le ramasse-miettes de Java pour gérer efficacement l'utilisation de la mémoire.
-4. **Quelles sont les meilleures pratiques pour gérer les feuilles de travail ?**
-   - Utilisez des noms significatifs et organisez vos feuilles de manière logique pour améliorer la lisibilité et l’accessibilité.
-5. **Est-il possible d'exporter uniquement des pages spécifiques au format PDF ?**
-   - Oui, configurer `PdfSaveOptions` pour spécifier des plages de pages ou des signets qui dirigent vers des sections particulières de votre classeur.
+
+**Comment configurer Aspose.Cells pour Java avec Gradle ?**  
+Inclure `implementation 'com.aspose:aspose-cells:25.3'` dans votre `build.gradle`.
+
+**Puis-je utiliser Aspose.Cells sans licence ?**  
+Oui, mais le résultat sera limité en termes d'évaluation. Obtenez une licence temporaire ou complète pour bénéficier de fonctionnalités illimitées.
+
+**Comment gérer efficacement les fichiers Excel volumineux ?**  
+Traitez les données en blocs plus petits et exploitez le ramasse-miettes de Java pour gérer efficacement l'utilisation de la mémoire.
+
+**Quelles sont les meilleures pratiques pour gérer les feuilles de travail ?**  
+Utilisez des noms significatifs et organisez vos feuilles de manière logique pour améliorer la lisibilité et l’accessibilité.
+
+**Est-il possible d'exporter uniquement des pages spécifiques au format PDF ?**  
+Oui, configurer `PdfSaveOptions` pour spécifier des plages de pages ou des signets qui dirigent vers des sections particulières de votre classeur.
 
 ## Ressources
 - [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/java/)

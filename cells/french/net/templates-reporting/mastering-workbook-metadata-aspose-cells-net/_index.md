@@ -146,20 +146,20 @@ Prêt à approfondir ? Découvrez [Documentation d'Aspose.Cells](https://refere
 
 ## Section FAQ
 
-1. **Que sont les métadonnées dans les fichiers Excel ?**
-   - Les métadonnées incluent des informations sur un fichier Excel, telles que les détails de paternité, la date de création et les propriétés personnalisées ajoutées à des fins spécifiques.
+**Que sont les métadonnées dans les fichiers Excel ?**  
+Les métadonnées incluent des informations sur un fichier Excel, telles que les détails de paternité, la date de création et les propriétés personnalisées ajoutées à des fins spécifiques.
 
-2. **Comment ajouter une licence temporaire à Aspose.Cells ?**
-   - Visitez le [page de licence temporaire](https://purchase.aspose.com/temporary-license/) Pour en faire la demande, suivez les instructions qui y sont fournies.
+**Comment ajouter une licence temporaire à Aspose.Cells ?**  
+Visitez le [page de licence temporaire](https://purchase.aspose.com/temporary-license/) Pour en faire la demande, suivez les instructions qui y sont fournies.
 
-3. **Puis-je utiliser Aspose.Cells avec des projets .NET Core ?**
-   - Oui, Aspose.Cells est compatible avec les applications .NET Framework et .NET Core.
+**Puis-je utiliser Aspose.Cells avec des projets .NET Core ?**  
+Oui, Aspose.Cells est compatible avec les applications .NET Framework et .NET Core.
 
-4. **Quels sont les problèmes courants lors de la définition des métadonnées ?**
-   - Assurez-vous que vos chemins de fichiers sont corrects et que vous disposez des autorisations nécessaires pour lire/écrire des fichiers dans ces emplacements.
+**Quels sont les problèmes courants lors de la définition des métadonnées ?**  
+Assurez-vous que vos chemins de fichiers sont corrects et que vous disposez des autorisations nécessaires pour lire/écrire des fichiers dans ces emplacements.
 
-5. **Comment puis-je supprimer les propriétés de document personnalisées ?**
-   - Utiliser `meta.CustomDocumentProperties.Remove("PropertyName")` pour supprimer des propriétés spécifiques.
+**Comment puis-je supprimer les propriétés de document personnalisées ?**  
+Utiliser `meta.CustomDocumentProperties.Remove("PropertyName")` pour supprimer des propriétés spécifiques.
 
 ## Ressources
 

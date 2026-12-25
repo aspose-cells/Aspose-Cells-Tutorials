@@ -141,20 +141,20 @@ Dönüştürmeye başlamaya hazır mısınız? Bu çözümü bugün projenize uy
 
 ## SSS Bölümü
 
-1. **Tüm Unicode karakterlerinin doğru şekilde işlenmesini nasıl sağlarım?**
-   - Kaynak Excel dosyanızdaki kodlamayı doğrulayın ve Aspose.Cells'in en son sürümünü kullanın.
+**Tüm Unicode karakterlerinin doğru şekilde işlenmesini nasıl sağlarım?**  
+Kaynak Excel dosyanızdaki kodlamayı doğrulayın ve Aspose.Cells'in en son sürümünü kullanın.
 
-2. **Aspose.Cells büyük dosyaları verimli bir şekilde işleyebilir mi?**
-   - Evet, ancak en iyi performans için yukarıda açıklandığı gibi bellek kullanımını optimize etmeyi düşünün.
+**Aspose.Cells büyük dosyaları verimli bir şekilde işleyebilir mi?**  
+Evet, ancak en iyi performans için yukarıda açıklandığı gibi bellek kullanımını optimize etmeyi düşünün.
 
-3. **Aspose.Cells for .NET'i kullanmak için lisans gerekiyor mu?**
-   - Sınırlama olmaksızın tam işlevsellik için lisans önerilir; ancak ücretsiz deneme veya geçici lisans alınabilir.
+**Aspose.Cells for .NET'i kullanmak için lisans gerekiyor mu?**  
+Sınırlama olmaksızın tam işlevsellik için lisans önerilir; ancak ücretsiz deneme veya geçici lisans alınabilir.
 
-4. **Aspose.Cells'i CRM veya ERP gibi diğer sistemlerle entegre edebilir miyim?**
-   - Kesinlikle! Sorunsuz entegrasyon imkânı sunar.
+**Aspose.Cells'i CRM veya ERP gibi diğer sistemlerle entegre edebilir miyim?**  
+Kesinlikle! Sorunsuz entegrasyon imkânı sunar.
 
-5. **Unicode karakterlerim PDF çıktısında görünmüyorsa ne yapmalıyım?**
-   - Excel dosyanızda kodlama sorunları olup olmadığını kontrol edin ve Aspose.Cells kitaplığınızın güncel olduğundan emin olun.
+**Unicode karakterlerim PDF çıktısında görünmüyorsa ne yapmalıyım?**  
+Excel dosyanızda kodlama sorunları olup olmadığını kontrol edin ve Aspose.Cells kitaplığınızın güncel olduğundan emin olun.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/)

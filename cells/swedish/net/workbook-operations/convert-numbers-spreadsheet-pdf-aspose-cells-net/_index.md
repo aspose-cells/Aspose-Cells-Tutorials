@@ -126,16 +126,21 @@ Utforska ytterligare funktioner i Aspose.Cells, som att manipulera kalkylblad el
 Redo att implementera den här lösningen i ditt nästa projekt? Testa den och se hur den förändrar ditt arbetsflöde!
 
 ## FAQ-sektion
-1. **Kan jag använda Aspose.Cells gratis?**
-   - Ja, du kan börja med en gratis provperiod som är tillgänglig på deras [släppsida](https://releases.aspose.com/cells/net/).
-2. **Vilka filformat stöder Aspose.Cells?**
-   - Den stöder olika kalkylbladsformat som XLSX, CSV och Numbers.
-3. **Hur hanterar jag stora filer effektivt?**
-   - Optimera prestandan genom att hantera resurser effektivt och bearbeta i omgångar.
-4. **Är den kompatibel med alla .NET-versioner?**
-   - Ja, Aspose.Cells är kompatibelt med både .NET Core och .NET Framework.
-5. **Var kan jag hitta fler exempel på hur man använder Aspose.Cells?**
-   - Den officiella [Aspose-dokumentation](https://reference.aspose.com/cells/net/) erbjuder omfattande guider och exempel.
+
+**Kan jag använda Aspose.Cells gratis?**  
+Ja, du kan börja med en gratis provperiod som är tillgänglig på deras [släppsida](https://releases.aspose.com/cells/net/).
+
+**Vilka filformat stöder Aspose.Cells?**  
+Den stöder olika kalkylbladsformat som XLSX, CSV och Numbers.
+
+**Hur hanterar jag stora filer effektivt?**  
+Optimera prestandan genom att hantera resurser effektivt och bearbeta i omgångar.
+
+**Är den kompatibel med alla .NET-versioner?**  
+Ja, Aspose.Cells är kompatibelt med både .NET Core och .NET Framework.
+
+**Var kan jag hitta fler exempel på hur man använder Aspose.Cells?**  
+Den officiella [Aspose-dokumentation](https://reference.aspose.com/cells/net/) erbjuder omfattande guider och exempel.
 
 ## Resurser
 - **Dokumentation:** [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/)

@@ -144,16 +144,21 @@ Trong hướng dẫn này, bạn đã học cách tự động tạo sổ làm v
 **Kêu gọi hành động:** Hãy triển khai các giải pháp này vào dự án tiếp theo của bạn để tận mắt chứng kiến tác động mạnh mẽ của chúng!
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào tôi có thể tích hợp Aspose.Cells với các hệ thống khác?**
-   - Sử dụng API để kết nối cơ sở dữ liệu hoặc tích hợp lưu trữ đám mây.
-2. **Yêu cầu hệ thống để sử dụng Aspose.Cells là gì?**
-   - Cần phải có .NET Framework 4.0 trở lên, cùng với IDE tương thích như Visual Studio.
-3. **Tôi có thể tạo bảng trục bằng Aspose.Cells không?**
-   - Có, bảng trục có thể được tạo và thao tác theo chương trình.
-4. **Aspose.Cells xử lý các tập dữ liệu lớn như thế nào?**
-   - Nó quản lý hiệu quả việc sử dụng bộ nhớ nhưng vẫn cân nhắc đến việc xử lý dữ liệu trực tuyến đối với các tệp rất lớn.
-5. **Có hỗ trợ cho các loại biểu đồ tùy chỉnh không?**
-   - Biểu đồ chuẩn được hỗ trợ ngay lập tức, với nhiều tùy chọn tùy chỉnh mở rộng.
+
+**Làm thế nào tôi có thể tích hợp Aspose.Cells với các hệ thống khác?**  
+Sử dụng API để kết nối cơ sở dữ liệu hoặc tích hợp lưu trữ đám mây.
+
+**Yêu cầu hệ thống để sử dụng Aspose.Cells là gì?**  
+Cần phải có .NET Framework 4.0 trở lên, cùng với IDE tương thích như Visual Studio.
+
+**Tôi có thể tạo bảng trục bằng Aspose.Cells không?**  
+Có, bảng trục có thể được tạo và thao tác theo chương trình.
+
+**Aspose.Cells xử lý các tập dữ liệu lớn như thế nào?**  
+Nó quản lý hiệu quả việc sử dụng bộ nhớ nhưng vẫn cân nhắc đến việc xử lý dữ liệu trực tuyến đối với các tệp rất lớn.
+
+**Có hỗ trợ cho các loại biểu đồ tùy chỉnh không?**  
+Biểu đồ chuẩn được hỗ trợ ngay lập tức, với nhiều tùy chọn tùy chỉnh mở rộng.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/)

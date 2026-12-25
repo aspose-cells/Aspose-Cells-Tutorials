@@ -110,16 +110,21 @@ Bu kılavuzu takip ederek, Aspose.Cells for .NET kullanarak Excel çalışma say
 Daha fazla araştırma için şuraya göz atın: [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/).
 
 ## SSS Bölümü
-1. **Büyük Excel dosyalarını nasıl idare edebilirim?**
-   - Belleğinizi, nesneleri parçalara bölerek ve hızlı bir şekilde ortadan kaldırarak optimize edin.
-2. **TIFF dışındaki formatlara dönüştürebilir miyim?**
-   - Evet, Aspose.Cells birden fazla görüntü türünü destekler. Ayarla `ImageType` buna göre.
-3. **Resimleri dönüştürürken karşılaşılan yaygın sorunlar nelerdir?**
-   - Tüm çalışma sayfalarının doğru şekilde yüklendiğinden emin olun; dosya yollarını ve izinleri kontrol edin.
-4. **Dönüşüm hızını nasıl artırabilirim?**
-   - Yüksek kalite kritik değilse görüntü çözünürlüğünü düşürün, bu işlem süresini azaltır.
-5. **Aspose.Cells için desteği nereden alabilirim?**
-   - Ziyaret edin [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9) Topluluk ve profesyonel yardım için.
+
+**Büyük Excel dosyalarını nasıl idare edebilirim?**  
+Belleğinizi, nesneleri parçalara bölerek ve hızlı bir şekilde ortadan kaldırarak optimize edin.
+
+**TIFF dışındaki formatlara dönüştürebilir miyim?**  
+Evet, Aspose.Cells birden fazla görüntü türünü destekler. Ayarla `ImageType` buna göre.
+
+**Resimleri dönüştürürken karşılaşılan yaygın sorunlar nelerdir?**  
+Tüm çalışma sayfalarının doğru şekilde yüklendiğinden emin olun; dosya yollarını ve izinleri kontrol edin.
+
+**Dönüşüm hızını nasıl artırabilirim?**  
+Yüksek kalite kritik değilse görüntü çözünürlüğünü düşürün, bu işlem süresini azaltır.
+
+**Aspose.Cells için desteği nereden alabilirim?**  
+Ziyaret edin [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9) Topluluk ve profesyonel yardım için.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/)

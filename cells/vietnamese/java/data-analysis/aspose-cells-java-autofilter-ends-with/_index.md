@@ -132,16 +132,20 @@ Sẵn sàng nâng cao kỹ năng tự động hóa của bạn? Hãy tìm hiểu
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để bắt đầu sử dụng Aspose.Cells cho Java?** 
-   Thêm phụ thuộc vào thư viện bằng Maven hoặc Gradle, sau đó xin giấy phép từ Aspose.
-2. **Tôi có thể áp dụng nhiều bộ lọc cùng lúc không?**
-   Có, hãy kết hợp các tiêu chí lọc khác nhau để tinh chỉnh tập dữ liệu của bạn hơn nữa.
-3. **Nếu dữ liệu của tôi không được lọc như mong đợi thì sao?**
-   Đảm bảo phạm vi được thiết lập chính xác và văn bản phải khớp chính xác với phân biệt chữ hoa chữ thường.
-4. **Aspose.Cells có phù hợp cho các ứng dụng quy mô lớn không?**
-   Chắc chắn rồi! Nó được thiết kế để có độ bền cao, lý tưởng cho các giải pháp doanh nghiệp.
-5. **Tôi có thể tìm thêm ví dụ về cách sử dụng bộ lọc tự động ở đâu?**
-   Khám phá tài liệu chính thức và diễn đàn cộng đồng để biết các trường hợp sử dụng nâng cao và mẫu mã.
+**Làm thế nào để bắt đầu sử dụng Aspose.Cells cho Java?**  
+Thêm phụ thuộc vào thư viện bằng Maven hoặc Gradle, sau đó xin giấy phép từ Aspose.
+
+**Tôi có thể áp dụng nhiều bộ lọc cùng lúc không?**  
+Có, hãy kết hợp các tiêu chí lọc khác nhau để tinh chỉnh tập dữ liệu của bạn hơn nữa.
+
+**Nếu dữ liệu của tôi không được lọc như mong đợi thì sao?**  
+Đảm bảo phạm vi được thiết lập chính xác và văn bản phải khớp chính xác với phân biệt chữ hoa chữ thường.
+
+**Aspose.Cells có phù hợp cho các ứng dụng quy mô lớn không?**  
+Chắc chắn rồi! Nó được thiết kế để có độ bền cao, lý tưởng cho các giải pháp doanh nghiệp.
+
+**Tôi có thể tìm thêm ví dụ về cách sử dụng bộ lọc tự động ở đâu?**  
+Khám phá tài liệu chính thức và diễn đàn cộng đồng để biết các trường hợp sử dụng nâng cao và mẫu mã.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/java/)

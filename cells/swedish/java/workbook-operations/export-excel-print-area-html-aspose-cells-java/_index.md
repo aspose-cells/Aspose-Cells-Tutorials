@@ -198,20 +198,20 @@ Redo att implementera dessa lösningar? Fördjupa dig i dokumentationen från [A
 
 ## FAQ-sektion
 
-1. **Hur hanterar jag stora Excel-filer med Aspose.Cells?**  
-   Använd strömmande API:er eller bearbeta data i bitar för att hantera minne effektivt.
+**Hur hanterar jag stora Excel-filer med Aspose.Cells?**  
+Använd strömmande API:er eller bearbeta data i bitar för att hantera minne effektivt.
 
-2. **Kan jag exportera flera kalkylblad samtidigt?**  
-   Ja, iterera igenom `WorksheetCollection` och tillämpa inställningarna individuellt.
+**Kan jag exportera flera kalkylblad samtidigt?**  
+Ja, iterera igenom `WorksheetCollection` och tillämpa inställningarna individuellt.
 
-3. **Vad ska jag göra om mitt utskriftsområde exporteras felaktigt?**  
-   Dubbelkolla din intervallsyntax och se till att den är korrekt inställd innan du sparar.
+**Vad ska jag göra om mitt utskriftsområde exporteras felaktigt?**  
+Dubbelkolla din intervallsyntax och se till att den är korrekt inställd innan du sparar.
 
-4. **Är Aspose.Cells kompatibelt med alla Excel-format?**  
-   Ja, den stöder olika format som XLS, XLSX, CSV och mer.
+**Är Aspose.Cells kompatibelt med alla Excel-format?**  
+Ja, den stöder olika format som XLS, XLSX, CSV och mer.
 
-5. **Var kan jag hitta fler exempel för Aspose.Cells Java?**  
-   Besök [officiell dokumentation](https://reference.aspose.com/cells/java/) eller utforska kodexemplen på deras [GitHub-arkiv](https://github.com/aspose-cells/Aspose.Cells-for-Java).
+**Var kan jag hitta fler exempel för Aspose.Cells Java?**  
+Besök [officiell dokumentation](https://reference.aspose.com/cells/java/) eller utforska kodexemplen på deras [GitHub-arkiv](https://github.com/aspose-cells/Aspose.Cells-for-Java).
 
 ## Resurser
 

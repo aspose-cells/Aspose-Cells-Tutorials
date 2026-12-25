@@ -148,20 +148,20 @@ Anda telah mempelajari cara mengotomatiskan konfigurasi perintah cetak dalam buk
 
 ## GYIK szekció
 
-1. **Apa kegunaan utama Aspose.Cells untuk Java?**
-   - Digunakan untuk membuat, memodifikasi, dan mengelola file Excel secara terprogram tanpa perlu menginstal Microsoft Office.
+**Apa kegunaan utama Aspose.Cells untuk Java?**  
+Digunakan untuk membuat, memodifikasi, dan mengelola file Excel secara terprogram tanpa perlu menginstal Microsoft Office.
 
-2. **Dapatkah saya menyesuaikan pengaturan cetak untuk beberapa lembar kerja?**
-   - Ya, Anda dapat mengulanginya `WorksheetCollection` untuk menerapkan konfigurasi secara individual atau massal.
+**Dapatkah saya menyesuaikan pengaturan cetak untuk beberapa lembar kerja?**  
+Ya, Anda dapat mengulanginya `WorksheetCollection` untuk menerapkan konfigurasi secara individual atau massal.
 
-3. **Bagaimana Aspose.Cells menangani kumpulan data besar secara efisien?**
-   - Mendukung operasi hemat memori dan teknik pemrosesan batch untuk mengelola kumpulan data besar tanpa penurunan kinerja.
+**Bagaimana Aspose.Cells menangani kumpulan data besar secara efisien?**  
+Mendukung operasi hemat memori dan teknik pemrosesan batch untuk mengelola kumpulan data besar tanpa penurunan kinerja.
 
-4. **Bagaimana jika pengaturan perintah cetak saya tidak berlaku seperti yang diharapkan?**
-   - Pastikan Anda mengatur pengaturan yang benar `PrintOrderType` dan menyimpan buku kerja setelah perubahan. Periksa konfigurasi yang menggantikan apa pun dalam file Excel Anda.
+**Bagaimana jika pengaturan perintah cetak saya tidak berlaku seperti yang diharapkan?**  
+Pastikan Anda mengatur pengaturan yang benar `PrintOrderType` dan menyimpan buku kerja setelah perubahan. Periksa konfigurasi yang menggantikan apa pun dalam file Excel Anda.
 
-5. **Apakah Aspose.Cells cocok untuk aplikasi web?**
-   - Tentu saja, ini dirancang untuk bekerja lancar dengan lingkungan Java sisi server.
+**Apakah Aspose.Cells cocok untuk aplikasi web?**  
+Tentu saja, ini dirancang untuk bekerja lancar dengan lingkungan Java sisi server.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/java/)

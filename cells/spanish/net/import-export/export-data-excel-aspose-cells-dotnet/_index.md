@@ -134,16 +134,20 @@ Esta guía muestra cómo exportar datos de Excel con Aspose.Cells para .NET. Sig
 
 ## Sección de preguntas frecuentes (H2)
 
-1. **¿Qué es Aspose.Cells?**
-   - Una biblioteca completa para administrar archivos Excel en entornos .NET.
-2. **¿Cómo obtengo una licencia de prueba gratuita?**
-   - Visita el [Página de licencia temporal de Aspose](https://purchase.aspose.com/temporary-license/) para solicitar uno.
-3. **¿Puedo exportar datos de varias hojas de trabajo simultáneamente?**
-   - Sí, iterar sobre `Workbook.Worksheets` y use una lógica similar para cada hoja de trabajo.
-4. **¿Qué formatos de archivos admite Aspose.Cells?**
-   - Admite una amplia gama de formatos, incluidos XLS, XLSX, CSV y más.
-5. **¿Cómo manejo las excepciones cuando trabajo con archivos?**
-   - Implemente bloques try-catch alrededor de operaciones de archivos para manejar errores con elegancia.
+**¿Qué es Aspose.Cells?**  
+Una biblioteca completa para administrar archivos Excel en entornos .NET.
+
+**¿Cómo obtengo una licencia de prueba gratuita?**  
+Visita el [Página de licencia temporal de Aspose](https://purchase.aspose.com/temporary-license/) para solicitar uno.
+
+**¿Puedo exportar datos de varias hojas de trabajo simultáneamente?**  
+Sí, iterar sobre `Workbook.Worksheets` y use una lógica similar para cada hoja de trabajo.
+
+**¿Qué formatos de archivos admite Aspose.Cells?**  
+Admite una amplia gama de formatos, incluidos XLS, XLSX, CSV y más.
+
+**¿Cómo manejo las excepciones cuando trabajo con archivos?**  
+Implemente bloques try-catch alrededor de operaciones de archivos para manejar errores con elegancia.
 
 ## Recursos (H2)
 

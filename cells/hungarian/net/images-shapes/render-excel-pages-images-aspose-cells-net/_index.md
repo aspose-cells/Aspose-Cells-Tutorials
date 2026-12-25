@@ -139,20 +139,21 @@ Megtanultad, hogyan használhatod az Aspose.Cells for .NET-et Excel-táblázatok
 Készen állsz az indulásra? Hajtsd végre ezeket a lépéseket, és nézd meg, hogyan egyszerűsíthetik az adatprezentációs feladataidat!
 
 ## GYIK szekció
-1. **Mire használják az Aspose.Cells for .NET-et?**
-   - Ez egy hatékony könyvtár az Excel-fájlok programozott kezeléséhez, amely lehetővé teszi összetett műveletek végrehajtását, például a munkalapok képként való renderelését.
 
-2. **Hogyan szerezhetek ideiglenes licencet az Aspose.Cells-hez?**
-   - Kérhet egy [ideiglenes engedély](https://purchase.aspose.com/temporary-license/) a teljes funkciók feloldásához próbaverzió céljából.
+**Mire használják az Aspose.Cells for .NET-et?**  
+Ez egy hatékony könyvtár az Excel-fájlok programozott kezeléséhez, amely lehetővé teszi összetett műveletek végrehajtását, például a munkalapok képként való renderelését.
 
-3. **Képként renderelhetek egy Excel fájl egyes oldalait?**
-   - Igen, beállítással `PageIndex` és `PageCount` a `ImageOrPrintOptions`.
+**Hogyan szerezhetek ideiglenes licencet az Aspose.Cells-hez?**  
+Kérhet egy [ideiglenes engedély](https://purchase.aspose.com/temporary-license/) a teljes funkciók feloldásához próbaverzió céljából.
 
-4. **Milyen képformátumok támogatottak a rendereléshez?**
-   - Az Aspose.Cells különféle formátumokat támogat, például PNG, JPEG, BMP stb.
+**Képként renderelhetek egy Excel fájl egyes oldalait?**  
+Igen, beállítással `PageIndex` és `PageCount` a `ImageOrPrintOptions`.
 
-5. **Hogyan biztosíthatom az optimális teljesítményt az Aspose.Cells használatakor?**
-   - A memória kezelése objektumok törlésével és nagy fájlok kezelhető darabokban történő feldolgozásával.
+**Milyen képformátumok támogatottak a rendereléshez?**  
+Az Aspose.Cells különféle formátumokat támogat, például PNG, JPEG, BMP stb.
+
+**Hogyan biztosíthatom az optimális teljesítményt az Aspose.Cells használatakor?**  
+A memória kezelése objektumok törlésével és nagy fájlok kezelhető darabokban történő feldolgozásával.
 
 ### Erőforrás
 - [Aspose.Cells .NET dokumentáció](https://reference.aspose.com/cells/net/)

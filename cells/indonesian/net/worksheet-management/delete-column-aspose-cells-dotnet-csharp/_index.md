@@ -141,20 +141,20 @@ Egy oszlop törlése egy Excel-munkalapról az Aspose.Cells segítségével C#-b
 
 ## GYIK szekció
 
-1. **Hogyan igényelhetek licencet az Aspose.Cells-ben?**
-   - Szerezzen be ideiglenes vagy teljes jogosítványt [Aspose](https://purchase.aspose.com/buy) és állítsa be a `License` osztály létrehozása előtt `Workbook` objektum.
+**Hogyan igényelhetek licencet az Aspose.Cells-ben?**  
+Szerezzen be ideiglenes vagy teljes jogosítványt [Aspose](https://purchase.aspose.com/buy) és állítsa be a `License` osztály létrehozása előtt `Workbook` objektum.
 
-2. **Törölhetek egyszerre több oszlopot?**
-   - Igen, használd a túlterhelt módszert `DeleteColumns(startIndex, totalColumns, updateReference)` több összefüggő oszlop eltávolításához.
+**Törölhetek egyszerre több oszlopot?**  
+Igen, használd a túlterhelt módszert `DeleteColumns(startIndex, totalColumns, updateReference)` több összefüggő oszlop eltávolításához.
 
-3. **Mi történik, ha az oszlopindex kívül esik a tartományon?**
-   - Az Aspose.Cells kivételt dob; törlés előtt győződjön meg az érvényes indexekről.
+**Mi történik, ha az oszlopindex kívül esik a tartományon?**  
+Az Aspose.Cells kivételt dob; törlés előtt győződjön meg az érvényes indexekről.
 
-4. **Van mód a változtatások előnézetére mentés előtt?**
-   - Bár a közvetlen előnézetek nem érhetők el, ideiglenes fájlelérési utakat használhat a közbenső mentésekhez, és manuálisan is megtekintheti azokat.
+**Van mód a változtatások előnézetére mentés előtt?**  
+Bár a közvetlen előnézetek nem érhetők el, ideiglenes fájlelérési utakat használhat a közbenső mentésekhez, és manuálisan is megtekintheti azokat.
 
-5. **Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**
-   - Használd az Aspose memóriaoptimalizálási funkcióit, és a feldolgozás után azonnal zárd be az összes streamet.
+**Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**  
+Használd az Aspose memóriaoptimalizálási funkcióit, és a feldolgozás után azonnal zárd be az összes streamet.
 
 ## Erőforrás
 

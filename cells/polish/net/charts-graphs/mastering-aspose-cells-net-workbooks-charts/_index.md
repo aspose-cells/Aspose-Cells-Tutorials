@@ -199,17 +199,17 @@ Następnym krokiem może być wypróbowanie bardziej zaawansowanych typów wykre
 
 ## Sekcja FAQ
 
-1. **Jak zainstalować Aspose.Cells dla .NET?**
-   - Użyj Menedżera pakietów NuGet: `Install-Package Aspose.Cells`.
+**Jak zainstalować Aspose.Cells dla .NET?**  
+Użyj Menedżera pakietów NuGet: `Install-Package Aspose.Cells`.
 
-2. **Czy mogę używać Aspose.Cells bez licencji?**
-   - Tak, ale z ograniczeniami, takimi jak znaki wodne w ocenie.
+**Czy mogę używać Aspose.Cells bez licencji?**  
+Tak, ale z ograniczeniami, takimi jak znaki wodne w ocenie.
 
-3. **Jakie typy wykresów można tworzyć za pomocą Aspose.Cells?**
-   - Różne typy wykresów, w tym liniowy, słupkowy, kołowy, punktowy i inne.
+**Jakie typy wykresów można tworzyć za pomocą Aspose.Cells?**  
+Różne typy wykresów, w tym liniowy, słupkowy, kołowy, punktowy i inne.
 
-4. **Jak wydajnie zarządzać dużymi zbiorami danych w Aspose.Cells?**
-   - Ładuj tylko wymagane zakresy danych i stosuj efektywne metody zarządzania pamięcią.
+**Jak wydajnie zarządzać dużymi zbiorami danych w Aspose.Cells?**  
+Ładuj tylko wymagane zakresy danych i stosuj efektywne metody zarządzania pamięcią.
 
-5. **Gdzie mogę znaleźć dodatkowe materiały do nauki Aspose.Cells?**
-   - Odwiedź [oficjalna dokumentacja](https://reference.aspose.com/cells/net/).
+**Gdzie mogę znaleźć dodatkowe materiały do nauki Aspose.Cells?**  
+Odwiedź [oficjalna dokumentacja](https://reference.aspose.com/cells/net/).

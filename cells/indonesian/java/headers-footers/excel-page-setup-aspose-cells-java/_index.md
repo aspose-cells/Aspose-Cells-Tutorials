@@ -202,20 +202,20 @@ Siap menerapkan solusi ini? Coba konfigurasikan file Excel hari ini!
 
 ## GYIK szekció
 
-1. **Apa manfaat utama menggunakan Aspose.Cells untuk Java?**
-   - Menyederhanakan operasi Excel yang rumit, meningkatkan kinerja, dan menyediakan opsi pemformatan yang luas.
+**Apa manfaat utama menggunakan Aspose.Cells untuk Java?**  
+Menyederhanakan operasi Excel yang rumit, meningkatkan kinerja, dan menyediakan opsi pemformatan yang luas.
 
-2. **Dapatkah saya menggunakan Aspose.Cells dengan aplikasi cloud?**
-   - Ya! Aspose menawarkan Cloud API yang memungkinkan integrasi ke solusi berbasis cloud.
+**Dapatkah saya menggunakan Aspose.Cells dengan aplikasi cloud?**  
+Ya! Aspose menawarkan Cloud API yang memungkinkan integrasi ke solusi berbasis cloud.
 
-3. **Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**
-   - Memproses data dalam potongan-potongan dan memanfaatkan aliran untuk mengelola penggunaan memori secara efektif.
+**Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**  
+Memproses data dalam potongan-potongan dan memanfaatkan aliran untuk mengelola penggunaan memori secara efektif.
 
-4. **Apakah ada dukungan untuk beberapa bahasa dalam dokumen Excel menggunakan Aspose.Cells?**
-   - Tentu saja, Anda dapat menerapkan pengaturan bahasa yang berbeda per tingkat lembar kerja atau buku kerja.
+**Apakah ada dukungan untuk beberapa bahasa dalam dokumen Excel menggunakan Aspose.Cells?**  
+Tentu saja, Anda dapat menerapkan pengaturan bahasa yang berbeda per tingkat lembar kerja atau buku kerja.
 
-5. **Bagaimana jika saya mengalami kesalahan saat mengatur opsi halaman?**
-   - Ellenőrizze a hivatalos [Aspose Fórum](https://forum.aspose.com/c/cells/9) untuk kiat pemecahan masalah dan dukungan komunitas.
+**Bagaimana jika saya mengalami kesalahan saat mengatur opsi halaman?**  
+Ellenőrizze a hivatalos [Aspose Fórum](https://forum.aspose.com/c/cells/9) untuk kiat pemecahan masalah dan dukungan komunitas.
 
 ## Erőforrás
 

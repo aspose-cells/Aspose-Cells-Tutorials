@@ -184,16 +184,20 @@ Dengan Aspose.Cells, Anda dapat mengubah cara Anda menangani data Excel di Java.
 
 ## GYIK szekció
 
-1. **Bagaimana cara menerapkan gaya ke beberapa sel secara efisien?**
-   - Buat dan gunakan kembali objek gaya alih-alih menentukan objek baru untuk setiap sel.
-2. **Bisakah Aspose.Cells menangani file Excel berukuran besar dengan lancar?**
-   - Ya, tetapi pertimbangkan untuk mengoptimalkan kode Anda dan menggunakan praktik manajemen memori yang efisien.
-3. **Apakah mungkin untuk mengotomatiskan validasi data di berbagai lembar?**
-   - Tentu saja! Gunakan metode validasi data di seluruh buku kerja yang disediakan oleh Aspose.Cells.
-4. **Bagaimana cara memastikan aplikasi saya dapat diskalakan dengan Aspose.Cells?**
-   - Memanfaatkan pemrosesan batch dan menghindari pembuatan objek yang berulang-ulang.
-5. **Apa saja kendala umum saat memformat file Excel menggunakan Java?**
-   - Mengabaikan penggunaan kembali gaya, penanganan kesalahan yang tidak tepat, dan mengabaikan pengoptimalan kinerja.
+**Bagaimana cara menerapkan gaya ke beberapa sel secara efisien?**  
+Buat dan gunakan kembali objek gaya alih-alih menentukan objek baru untuk setiap sel.
+
+**Bisakah Aspose.Cells menangani file Excel berukuran besar dengan lancar?**  
+Ya, tetapi pertimbangkan untuk mengoptimalkan kode Anda dan menggunakan praktik manajemen memori yang efisien.
+
+**Apakah mungkin untuk mengotomatiskan validasi data di berbagai lembar?**  
+Tentu saja! Gunakan metode validasi data di seluruh buku kerja yang disediakan oleh Aspose.Cells.
+
+**Bagaimana cara memastikan aplikasi saya dapat diskalakan dengan Aspose.Cells?**  
+Memanfaatkan pemrosesan batch dan menghindari pembuatan objek yang berulang-ulang.
+
+**Apa saja kendala umum saat memformat file Excel menggunakan Java?**  
+Mengabaikan penggunaan kembali gaya, penanganan kesalahan yang tidak tepat, dan mengabaikan pengoptimalan kinerja.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/java/)

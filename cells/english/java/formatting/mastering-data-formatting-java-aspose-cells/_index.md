@@ -189,16 +189,20 @@ With Aspose.Cells, you can transform the way you handle Excel data in Java. By m
 
 ## FAQ Section
 
-1. **How do I apply styles to multiple cells efficiently?**
-   - Create and reuse style objects instead of defining new ones for each cell.
-2. **Can Aspose.Cells handle large Excel files smoothly?**
-   - Yes, but consider optimizing your code and using efficient memory management practices.
-3. **Is it possible to automate data validation across various sheets?**
-   - Absolutely! Use the workbook-wide data validation methods provided by Aspose.Cells.
-4. **How do I ensure my application is scalable with Aspose.Cells?**
-   - Utilize batch processing and avoid redundant object creation in loops.
-5. **What are some common pitfalls when formatting Excel files using Java?**
-   - Overlooking style reuse, improper error handling, and neglecting performance optimizations.
+**How do I apply styles to multiple cells efficiently?**  
+Create and reuse style objects instead of defining new ones for each cell.
+
+**Can Aspose.Cells handle large Excel files smoothly?**  
+Yes, but consider optimizing your code and using efficient memory management practices.
+
+**Is it possible to automate data validation across various sheets?**  
+Absolutely! Use the workbook-wide data validation methods provided by Aspose.Cells.
+
+**How do I ensure my application is scalable with Aspose.Cells?**  
+Utilize batch processing and avoid redundant object creation in loops.
+
+**What are some common pitfalls when formatting Excel files using Java?**  
+Overlooking style reuse, improper error handling, and neglecting performance optimizations.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/cells/java/)

@@ -131,20 +131,21 @@ Aspose.Cells for Java kullanarak özel özellikleri bir Excel dosyasından PDF'y
 **Sonraki Adımlar**: Java uygulamalarınızın yeteneklerini genişletmek için diğer Aspose.Cells işlevlerini deneyin.
 
 ## SSS Bölümü
-1. **Excel'deki özel özellikler ile standart özellikler arasındaki fark nedir?**
-   - Özel özellikler, belirli bilgiler için eklenen kullanıcı tanımlı meta veri alanlarıdır; standart özellikler ise yazar ve başlık gibi yerleşik ayrıntıları içerir.
-   
-2. **Aspose.Cells ile büyük Excel dosyalarını nasıl verimli bir şekilde işleyebilirim?**
-   - Aşırı bellek kullanımını önlemek için nesneleri derhal elden çıkarmak gibi bellek yönetimi tekniklerini kullanın.
 
-3. **Aspose.Cells'in deneme sürümünü kullanarak özel özellikleri dışa aktarabilir miyim?**
-   - Evet, ancak geçerli bir lisans dosyası uygulanmadan bazı özellikler kısıtlanabilir.
+**Excel'deki özel özellikler ile standart özellikler arasındaki fark nedir?**  
+Özel özellikler, belirli bilgiler için eklenen kullanıcı tanımlı meta veri alanlarıdır; standart özellikler ise yazar ve başlık gibi yerleşik ayrıntıları içerir.
 
-4. **Excel meta verilerini PDF'e aktarmanın faydaları nelerdir?**
-   - Farklı platformlar arasında tutarlılığı garanti altına alarak meta verilerin paylaşılması ve arşivlenmesi için düzenlenemeyen bir format sağlar.
+**Aspose.Cells ile büyük Excel dosyalarını nasıl verimli bir şekilde işleyebilirim?**  
+Aşırı bellek kullanımını önlemek için nesneleri derhal elden çıkarmak gibi bellek yönetimi tekniklerini kullanın.
 
-5. **Bu işlemi toplu modda otomatikleştirmek mümkün müdür?**
-   - Kesinlikle! Birden fazla dosyayı programlı olarak işlemek için bu adımları Java'da yazabilirsiniz.
+**Aspose.Cells'in deneme sürümünü kullanarak özel özellikleri dışa aktarabilir miyim?**  
+Evet, ancak geçerli bir lisans dosyası uygulanmadan bazı özellikler kısıtlanabilir.
+
+**Excel meta verilerini PDF'e aktarmanın faydaları nelerdir?**  
+Farklı platformlar arasında tutarlılığı garanti altına alarak meta verilerin paylaşılması ve arşivlenmesi için düzenlenemeyen bir format sağlar.
+
+**Bu işlemi toplu modda otomatikleştirmek mümkün müdür?**  
+Kesinlikle! Birden fazla dosyayı programlı olarak işlemek için bu adımları Java'da yazabilirsiniz.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/java/)

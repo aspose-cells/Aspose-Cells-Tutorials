@@ -118,16 +118,21 @@ Has aprendido a manipular la visibilidad de las pestañas de Excel con Aspose.Ce
 **Próximos pasos**¡Integre la funcionalidad de visualización de pestañas en una aplicación más grande o automatice su proceso de generación de informes con esta nueva capacidad!
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo puedo ocultar las pestañas en lugar de mostrarlas?**
-   - Colocar `showTabs` a `false`: `workbook.getSettings().setShowTabs(false);`
-2. **¿Qué formatos de archivos admite Aspose.Cells?**
-   - Admite varios formatos como XLS, XLSX, CSV y más.
-3. **¿Puedo utilizar Aspose.Cells con otras bibliotecas Java?**
-   - Sí, se integra bien con bibliotecas para tareas como conectividad de bases de datos o creación de servicios web.
-4. **¿Qué pasa si mi aplicación arroja un error? `FileNotFoundException` ¿Al cargar un archivo Excel?**
-   - Asegúrese de que la ruta del archivo sea correcta y que el archivo exista en la ubicación especificada.
-5. **¿Cómo puedo optimizar el rendimiento al procesar archivos grandes?**
-   - Considere usar la API de transmisión de Aspose.Cells para manejar datos en fragmentos en lugar de cargar libros de trabajo completos en la memoria.
+
+**¿Cómo puedo ocultar las pestañas en lugar de mostrarlas?**  
+Colocar `showTabs` a `false`: `workbook.getSettings().setShowTabs(false);`
+
+**¿Qué formatos de archivos admite Aspose.Cells?**  
+Admite varios formatos como XLS, XLSX, CSV y más.
+
+**¿Puedo utilizar Aspose.Cells con otras bibliotecas Java?**  
+Sí, se integra bien con bibliotecas para tareas como conectividad de bases de datos o creación de servicios web.
+
+**¿Qué pasa si mi aplicación arroja un error? `FileNotFoundException` ¿Al cargar un archivo Excel?**  
+Asegúrese de que la ruta del archivo sea correcta y que el archivo exista en la ubicación especificada.
+
+**¿Cómo puedo optimizar el rendimiento al procesar archivos grandes?**  
+Considere usar la API de transmisión de Aspose.Cells para manejar datos en fragmentos en lugar de cargar libros de trabajo completos en la memoria.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/cells/java/)

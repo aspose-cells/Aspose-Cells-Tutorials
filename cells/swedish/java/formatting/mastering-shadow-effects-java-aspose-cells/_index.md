@@ -137,16 +137,20 @@ Nu vet du hur du använder skuggeffekter med Aspose.Cells för Java, vilket gör
 
 ## FAQ-sektion
 
-1. **Hur använder jag skuggeffekter på flera former?**
-   - Loopa igenom formsamlingen och applicera `ShadowEffect` till varje form.
-2. **Kan jag justera skuggfärger i Aspose.Cells?**
-   - Ja, använd `setColor()` metod på `ShadowEffect`.
-3. **Vad händer om min arbetsbok inte sparas korrekt efter att jag har tillämpat effekter?**
-   - Se till att din filsökväg är korrekt och att du har skrivbehörighet.
-4. **Hur hanterar jag stora Excel-filer effektivt med Aspose.Cells?**
-   - Använd minneseffektiva tekniker som strömmande databehandling.
-5. **Är det möjligt att tillämpa andra visuella effekter med Aspose.Cells?**
-   - Absolut! Utforska gradientfyllningar, 3D-effekter och mer i [Aspose-dokumentation](https://reference.aspose.com/cells/java/).
+**Hur använder jag skuggeffekter på flera former?**  
+Loopa igenom formsamlingen och applicera `ShadowEffect` till varje form.
+
+**Kan jag justera skuggfärger i Aspose.Cells?**  
+Ja, använd `setColor()` metod på `ShadowEffect`.
+
+**Vad händer om min arbetsbok inte sparas korrekt efter att jag har tillämpat effekter?**  
+Se till att din filsökväg är korrekt och att du har skrivbehörighet.
+
+**Hur hanterar jag stora Excel-filer effektivt med Aspose.Cells?**  
+Använd minneseffektiva tekniker som strömmande databehandling.
+
+**Är det möjligt att tillämpa andra visuella effekter med Aspose.Cells?**  
+Absolut! Utforska gradientfyllningar, 3D-effekter och mer i [Aspose-dokumentation](https://reference.aspose.com/cells/java/).
 
 ## Resurser
 

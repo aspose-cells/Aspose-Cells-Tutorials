@@ -156,20 +156,20 @@ Készen állsz arra, hogy ezt a tudást a gyakorlatban is alkalmazd? Próbálj k
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells .NET-hez?**
-   - Egy hatékony könyvtár, amely lehetővé teszi a programozott Excel-fájlok kezelését.
-   
-2. **Használhatom az Aspose.Cells-t más programozási nyelvekkel?**
-   - Igen, több nyelvet is támogat, beleértve a Java-t és a Python-t.
+**Mi az Aspose.Cells .NET-hez?**  
+Egy hatékony könyvtár, amely lehetővé teszi a programozott Excel-fájlok kezelését.
 
-3. **Van-e korlátozás a hozzáadható diagramok számára?**
-   - Elméletileg nem; azonban vegye figyelembe a teljesítményre gyakorolt hatásokat nagy munkafüzetek esetén.
+**Használhatom az Aspose.Cells-t más programozási nyelvekkel?**  
+Igen, több nyelvet is támogat, beleértve a Java-t és a Python-t.
 
-4. **Hogyan frissíthetem egy meglévő pivot diagram adatforrását?**
-   - Használd a `PivotSource` tulajdonság a csatolt adattartomány módosításához.
+**Van-e korlátozás a hozzáadható diagramok számára?**  
+Elméletileg nem; azonban vegye figyelembe a teljesítményre gyakorolt hatásokat nagy munkafüzetek esetén.
 
-5. **Milyen bevált gyakorlatok vannak az Aspose.Cells .NET alkalmazásokban való használatára?**
-   - Rendszeresen kezelje a kivételeket, hatékonyan kezelje a memóriát, és tartsa naprakészen a függőségeket.
+**Hogyan frissíthetem egy meglévő pivot diagram adatforrását?**  
+Használd a `PivotSource` tulajdonság a csatolt adattartomány módosításához.
+
+**Milyen bevált gyakorlatok vannak az Aspose.Cells .NET alkalmazásokban való használatára?**  
+Rendszeresen kezelje a kivételeket, hatékonyan kezelje a memóriát, és tartsa naprakészen a függőségeket.
 
 ## Erőforrás
 

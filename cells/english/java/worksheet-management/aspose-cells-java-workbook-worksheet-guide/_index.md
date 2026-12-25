@@ -201,13 +201,18 @@ By mastering these essential features of Aspose.Cells for Java, you can automate
 Explore further by diving into Aspose.Cells' extensive [documentation](https://reference.aspose.com/cells/java/) or try integrating it with other Java systems for enhanced functionality.
 
 ## FAQ Section
-1. **What is Aspose.Cells for Java?**
-   - It's a powerful library for managing Excel files in Java applications, facilitating data manipulation and automation tasks.
-2. **How do I set print titles using Aspose.Cells?**
-   - Use the `PageSetup.setPrintTitleColumns()` and `setPrintTitleRows()` methods to define columns and rows as print titles.
-3. **Can Aspose.Cells handle large Excel files efficiently?**
-   - Yes, with proper resource management and by following best practices for memory usage.
-4. **What are some common use cases for Aspose.Cells in Java?**
-   - Financial reporting, data exporting, and dynamic template generation are popular applications.
-5. **How can I troubleshoot issues with Aspose.Cells?**
-   - Consult the [official documentation](https://reference.aspose.com/cells/java/) or seek support from the community forums.
+
+**What is Aspose.Cells for Java?**  
+It's a powerful library for managing Excel files in Java applications, facilitating data manipulation and automation tasks.
+
+**How do I set print titles using Aspose.Cells?**  
+Use the `PageSetup.setPrintTitleColumns()` and `setPrintTitleRows()` methods to define columns and rows as print titles.
+
+**Can Aspose.Cells handle large Excel files efficiently?**  
+Yes, with proper resource management and by following best practices for memory usage.
+
+**What are some common use cases for Aspose.Cells in Java?**  
+Financial reporting, data exporting, and dynamic template generation are popular applications.
+
+**How can I troubleshoot issues with Aspose.Cells?**  
+Consult the [official documentation](https://reference.aspose.com/cells/java/) or seek support from the community forums.

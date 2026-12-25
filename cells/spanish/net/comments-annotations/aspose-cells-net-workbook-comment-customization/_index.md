@@ -128,16 +128,21 @@ En este tutorial, aprendió a aprovechar la potencia de Aspose.Cells para .NET p
 Los próximos pasos incluyen profundizar en otras funcionalidades de Aspose.Cells o integrar esta solución en proyectos más grandes.
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.Cells para .NET?**
-   - Una biblioteca sólida para manipular archivos de Excel mediante programación, que ofrece una amplia gama de funciones como creación de libros de trabajo, gestión de datos y formato.
-2. **¿Cómo instalo Aspose.Cells en mi proyecto?**
-   - Utilice la CLI de .NET o la consola del administrador de paquetes como se describe en la sección de configuración anterior.
-3. **¿Puedo agregar comentarios a varias celdas a la vez?**
-   - Sí, itere a través de un rango de celdas y use `Comments.Add` para cada célula objetivo.
-4. **¿Qué opciones de personalización están disponibles para los comentarios?**
-   - Puede ajustar la alineación del texto, el color de la fuente, el color de fondo y más utilizando la rica API de Aspose.Cells.
-5. **¿Cómo puedo manejar archivos grandes de Excel de manera eficiente?**
-   - Utilice las funciones de transmisión y administre la memoria de manera eficaz eliminando objetos cuando ya no los necesite.
+
+**¿Qué es Aspose.Cells para .NET?**  
+Una biblioteca sólida para manipular archivos de Excel mediante programación, que ofrece una amplia gama de funciones como creación de libros de trabajo, gestión de datos y formato.
+
+**¿Cómo instalo Aspose.Cells en mi proyecto?**  
+Utilice la CLI de .NET o la consola del administrador de paquetes como se describe en la sección de configuración anterior.
+
+**¿Puedo agregar comentarios a varias celdas a la vez?**  
+Sí, itere a través de un rango de celdas y use `Comments.Add` para cada célula objetivo.
+
+**¿Qué opciones de personalización están disponibles para los comentarios?**  
+Puede ajustar la alineación del texto, el color de la fuente, el color de fondo y más utilizando la rica API de Aspose.Cells.
+
+**¿Cómo puedo manejar archivos grandes de Excel de manera eficiente?**  
+Utilice las funciones de transmisión y administre la memoria de manera eficaz eliminando objetos cuando ya no los necesite.
 
 ## Recursos
 - [Documentación de Aspose.Cells](https://reference.aspose.com/cells/net/)

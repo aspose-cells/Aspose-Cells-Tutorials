@@ -126,20 +126,20 @@ Jelajahi fungsionalitas lain yang disediakan oleh Aspose.Cells, seperti manipula
 
 ## GYIK szekció
 
-1. **Apa itu sertifikat VBA?**
-   - Tanda tangan digital yang digunakan untuk mengautentikasi dan melindungi integritas proyek VBA dalam berkas Excel.
+**Apa itu sertifikat VBA?**  
+Tanda tangan digital yang digunakan untuk mengautentikasi dan melindungi integritas proyek VBA dalam berkas Excel.
 
-2. **Bagaimana cara saya memecahkan masalah jika `CertRawData` mengembalikan null?**
-   - Pastikan buku kerja Anda berisi proyek VBA aktif dengan sertifikat digital yang valid.
+**Bagaimana cara saya memecahkan masalah jika `CertRawData` mengembalikan null?**  
+Pastikan buku kerja Anda berisi proyek VBA aktif dengan sertifikat digital yang valid.
 
-3. **Bisakah Aspose.Cells mengelola file Excel berukuran besar secara efisien?**
-   - Ya, dioptimalkan untuk kinerja tinggi dan dapat menangani kumpulan data besar secara efektif.
+**Bisakah Aspose.Cells mengelola file Excel berukuran besar secara efisien?**  
+Ya, dioptimalkan untuk kinerja tinggi dan dapat menangani kumpulan data besar secara efektif.
 
-4. **Milyen licencelési lehetőségek vannak az Aspose.Cells-hez?**
-   - Pilihannya meliputi uji coba gratis, lisensi sementara, atau pembelian akses permanen.
+**Milyen licencelési lehetőségek vannak az Aspose.Cells-hez?**  
+Pilihannya meliputi uji coba gratis, lisensi sementara, atau pembelian akses permanen.
 
-5. **Di mana saya dapat menemukan sumber daya tambahan?**
-   - Látogatás [Az Aspose hivatalos dokumentációja](https://reference.aspose.com/cells/net/) dan forum dukungan untuk panduan lengkap dan bantuan komunitas.
+**Di mana saya dapat menemukan sumber daya tambahan?**  
+Látogatás [Az Aspose hivatalos dokumentációja](https://reference.aspose.com/cells/net/) dan forum dukungan untuk panduan lengkap dan bantuan komunitas.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells .NET referencia](https://reference.aspose.com/cells/net/)

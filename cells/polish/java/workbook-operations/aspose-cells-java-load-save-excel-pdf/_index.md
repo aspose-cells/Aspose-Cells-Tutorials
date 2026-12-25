@@ -126,16 +126,21 @@ W tym samouczku nauczyłeś się, jak sprawnie ładować skoroszyty programu Exc
 Kolejne kroki obejmują eksplorację bardziej zaawansowanych funkcji Aspose.Cells lub integrację tego rozwiązania z większymi aplikacjami.
 
 ## Sekcja FAQ
-1. **Co zrobić, jeśli pojawi się błąd „plik nie został znaleziony”?**
-   - Upewnij się, że ścieżki plików w `dataDir` I `outDir` są ustawione poprawnie.
-2. **Jak mogę zapisać określone arkusze jako pliki PDF?**
-   - Wykorzystać `Workbook.save(String fileName, int[] sheetIndexes, PdfSaveOptions opts)` aby określić indeksy arkuszy.
-3. **Czy istnieje sposób na zastosowanie innych filtrów niż wykluczanie wykresów?**
-   - Tak, zmodyfikuj `LoadFilter` opcje wykluczania lub uwzględniania różnych składników skoroszytu.
-4. **Czy mogę używać Aspose.Cells for Java w projektach komercyjnych?**
-   - Oczywiście! Możesz kupić licencję odpowiednią do potrzeb swojego projektu od Aspose.
-5. **Jak wydajnie obsługiwać duże skoroszyty?**
-   - Należy rozważyć wykorzystanie interfejsów API przesyłania strumieniowego i ustawienie odpowiednich opcji ładowania, aby skutecznie zarządzać wykorzystaniem pamięci.
+
+**Co zrobić, jeśli pojawi się błąd „plik nie został znaleziony”?**  
+Upewnij się, że ścieżki plików w `dataDir` I `outDir` są ustawione poprawnie.
+
+**Jak mogę zapisać określone arkusze jako pliki PDF?**  
+Wykorzystać `Workbook.save(String fileName, int[] sheetIndexes, PdfSaveOptions opts)` aby określić indeksy arkuszy.
+
+**Czy istnieje sposób na zastosowanie innych filtrów niż wykluczanie wykresów?**  
+Tak, zmodyfikuj `LoadFilter` opcje wykluczania lub uwzględniania różnych składników skoroszytu.
+
+**Czy mogę używać Aspose.Cells for Java w projektach komercyjnych?**  
+Oczywiście! Możesz kupić licencję odpowiednią do potrzeb swojego projektu od Aspose.
+
+**Jak wydajnie obsługiwać duże skoroszyty?**  
+Należy rozważyć wykorzystanie interfejsów API przesyłania strumieniowego i ustawienie odpowiednich opcji ładowania, aby skutecznie zarządzać wykorzystaniem pamięci.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/cells/java/)

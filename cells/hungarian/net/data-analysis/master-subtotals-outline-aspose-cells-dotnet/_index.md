@@ -140,20 +140,20 @@ Fedezze fel a továbbiakat kísérletezve különböző konszolidációs függv�
 
 ## GYIK szekció
 
-1. **Hogyan telepíthetem az Aspose.Cells for .NET-et?** 
-   Használja a .NET CLI-t vagy a csomagkezelőt a beállítási részben látható módon.
+**Hogyan telepíthetem az Aspose.Cells for .NET-et?**  
+Használja a .NET CLI-t vagy a csomagkezelőt a beállítási részben látható módon.
 
-2. **Alkalmazhatok részösszegeket egyszerre több oszlopra?**
-   Igen, adjon meg további oszlopindexeket a `Subtotal` a metódus tömbparamétere.
+**Alkalmazhatok részösszegeket egyszerre több oszlopra?**  
+Igen, adjon meg további oszlopindexeket a `Subtotal` a metódus tömbparamétere.
 
-3. **Mi van, ha a részösszeg-számításaim helytelenek?**
-   Ellenőrizze a cellatartomány és az összevonási függvény beállításainak pontosságát.
+**Mi van, ha a részösszeg-számításaim helytelenek?**  
+Ellenőrizze a cellatartomány és az összevonási függvény beállításainak pontosságát.
 
-4. **Hogyan szerezhetek ideiglenes jogosítványt?**
-   Látogatás [Az Aspose ideiglenes licencoldala](https://purchase.aspose.com/temporary-license/) hogy kérjen egyet.
+**Hogyan szerezhetek ideiglenes jogosítványt?**  
+Látogatás [Az Aspose ideiglenes licencoldala](https://purchase.aspose.com/temporary-license/) hogy kérjen egyet.
 
-5. **Hol találok további példákat az Aspose.Cells funkcióira?**
-   A [hivatalos dokumentáció és fórumok](https://forum.aspose.com/c/cells/9) kiváló forrásokat jelentenek a további kutatásokhoz.
+**Hol találok további példákat az Aspose.Cells funkcióira?**  
+A [hivatalos dokumentáció és fórumok](https://forum.aspose.com/c/cells/9) kiváló forrásokat jelentenek a további kutatásokhoz.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells .NET dokumentációhoz](https://reference.aspose.com/cells/net/)

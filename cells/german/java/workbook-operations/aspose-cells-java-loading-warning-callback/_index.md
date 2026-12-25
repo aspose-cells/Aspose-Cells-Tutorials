@@ -120,16 +120,21 @@ In diesem Tutorial haben Sie gelernt, wie Sie Aspose.Cells Java zum Laden von Ex
 - Entdecken Sie weitere Funktionen von Aspose.Cells wie Formatierung oder Diagrammbearbeitung.
 
 ## FAQ-Bereich
-1. **Was ist ein Warnrückruf in Aspose.Cells?**
-   - Es handelt sich um einen Mechanismus zum Abfangen und Behandeln von Warnungen, die beim Laden einer Excel-Datei auftreten.
-2. **Kann ich Aspose.Cells für Java verwenden, ohne sofort eine Lizenz zu erwerben?**
-   - Ja, Sie können mit einer kostenlosen Testversion beginnen.
-3. **Wie richte ich Ladeoptionen in meinem Projekt ein?**
-   - Verwenden `LoadOptions` und legen Sie Ihre gewünschten Konfigurationen fest, bevor Sie eine Arbeitsmappe laden.
-4. **Welche häufigen Warnungen werden vom Warn-Callback erfasst?**
-   - Doppelt definierte Namen, falsche Datenformate usw.
-5. **Ist Aspose.Cells mit allen Java-IDEs kompatibel?**
-   - Ja, es lässt sich nahtlos in die meisten gängigen Java-Entwicklungsumgebungen wie IntelliJ IDEA und Eclipse integrieren.
+
+**Was ist ein Warnrückruf in Aspose.Cells?**  
+Es handelt sich um einen Mechanismus zum Abfangen und Behandeln von Warnungen, die beim Laden einer Excel-Datei auftreten.
+
+**Kann ich Aspose.Cells für Java verwenden, ohne sofort eine Lizenz zu erwerben?**  
+Ja, Sie können mit einer kostenlosen Testversion beginnen.
+
+**Wie richte ich Ladeoptionen in meinem Projekt ein?**  
+Verwenden `LoadOptions` und legen Sie Ihre gewünschten Konfigurationen fest, bevor Sie eine Arbeitsmappe laden.
+
+**Welche häufigen Warnungen werden vom Warn-Callback erfasst?**  
+Doppelt definierte Namen, falsche Datenformate usw.
+
+**Ist Aspose.Cells mit allen Java-IDEs kompatibel?**  
+Ja, es lässt sich nahtlos in die meisten gängigen Java-Entwicklungsumgebungen wie IntelliJ IDEA und Eclipse integrieren.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose.Cells für Java-Referenz](https://reference.aspose.com/cells/java/)

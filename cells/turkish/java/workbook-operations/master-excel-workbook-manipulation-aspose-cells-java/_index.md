@@ -228,5 +228,5 @@ Bu kılavuzda, Excel çalışma kitaplarını etkili bir şekilde yönetmek içi
 
 ## SSS Bölümü
 
-1. **Java için Aspose.Cells'i nasıl yüklerim?**
-   - Maven veya Gradle'ı kullanarak doğrudan deponuzdan projenize dahil edebilirsiniz.
+**Java için Aspose.Cells'i nasıl yüklerim?**  
+Maven veya Gradle'ı kullanarak doğrudan deponuzdan projenize dahil edebilirsiniz.

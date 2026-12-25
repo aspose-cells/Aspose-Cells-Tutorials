@@ -199,11 +199,11 @@ Ora hai imparato a creare e gestire cartelle di lavoro di Excel utilizzando Aspo
 
 ## Sezione FAQ
 
-1. **Come posso installare Aspose.Cells per Java nel mio progetto?**
-   - Aggiungerlo come dipendenza utilizzando Maven o Gradle, come mostrato in questo tutorial.
+**Come posso installare Aspose.Cells per Java nel mio progetto?**  
+Aggiungerlo come dipendenza utilizzando Maven o Gradle, come mostrato in questo tutorial.
 
-2. **Posso copiare i formati delle celle insieme alle altezze delle righe?**
-   - Sì, usa `PasteType.FORMATS` per mantenere gli attributi di formattazione durante la copia.
+**Posso copiare i formati delle celle insieme alle altezze delle righe?**  
+Sì, usa `PasteType.FORMATS` per mantenere gli attributi di formattazione durante la copia.
 
-3. **Sono supportati altri formati di file Excel oltre a XLSX?**
-   - Assolutamente! Aspose.Cells supporta vari formati, tra cui XLS e CSV.
+**Sono supportati altri formati di file Excel oltre a XLSX?**  
+Assolutamente! Aspose.Cells supporta vari formati, tra cui XLS e CSV.

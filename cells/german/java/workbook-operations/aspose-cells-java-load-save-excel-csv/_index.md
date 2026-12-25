@@ -100,16 +100,22 @@ Sie wissen nun, wie Sie Excel-Arbeitsmappen mit Aspose.Cells für Java als CSV-D
 **Nächste Schritte:**
 Entdecken Sie weitere Funktionen von Aspose.Cells wie Datenmanipulation und erweiterte Formatierung zur Verbesserung der Funktionalität.
 ## FAQ-Bereich
-1. **Wie verarbeite ich große Dateien mit Aspose.Cells?**
-   - Verwenden Sie Streaming-APIs und optimieren Sie die Speichernutzung, indem Sie Ressourcen umgehend freigeben.
-2. **Kann ich Aspose.Cells ohne Lizenz für die Produktion verwenden?**
-   - Für die Produktion ist eine kommerzielle Lizenz erforderlich. Beginnen Sie mit einer Testversion, um die Funktionen kennenzulernen.
-3. **Wie gehe ich mit unterschiedlichen CSV-Trennzeichen um?**
-   - Konfigurieren `TxtSaveOptions` mit Methoden wie `setSeparator(';')`.
-4. **Was ist, wenn meine Arbeitsmappe Formeln enthält?**
-   - Aspose.Cells berechnet und exportiert Formelergebnisse beim Speichern in Textformaten.
-5. **Kann ich die Zellenformatierung während der Konvertierung anpassen?**
-   - Ja, erkunden Sie zusätzliche Optionen in Aspose.Cells für die Formatierung und Datenpräsentation.
+
+**Wie verarbeite ich große Dateien mit Aspose.Cells?**  
+Verwenden Sie Streaming-APIs und optimieren Sie die Speichernutzung, indem Sie Ressourcen umgehend freigeben.
+
+**Kann ich Aspose.Cells ohne Lizenz für die Produktion verwenden?**  
+Für die Produktion ist eine kommerzielle Lizenz erforderlich. Beginnen Sie mit einer Testversion, um die Funktionen kennenzulernen.
+
+**Wie gehe ich mit unterschiedlichen CSV-Trennzeichen um?**  
+Konfigurieren `TxtSaveOptions` mit Methoden wie `setSeparator(';')`.
+
+**Was ist, wenn meine Arbeitsmappe Formeln enthält?**  
+Aspose.Cells berechnet und exportiert Formelergebnisse beim Speichern in Textformaten.
+
+**Kann ich die Zellenformatierung während der Konvertierung anpassen?**  
+Ja, erkunden Sie zusätzliche Optionen in Aspose.Cells für die Formatierung und Datenpräsentation.
+
 ## Ressourcen
 - [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/java/)
 - [Laden Sie Aspose.Cells herunter](https://releases.aspose.com/cells/java/)

@@ -155,16 +155,21 @@ Bu eğitim, çalışma kitabı hücrelerini biçimlendirmek ve HTML çıktısın
 - Çıktıları daha da özelleştirmek için Aspose.Cells'in ek özelliklerini keşfedin.
 
 ## SSS Bölümü
-1. **Java için Aspose.Cells nedir?** 
-   Geliştiricilerin Java uygulamaları içerisinde Excel dosyalarını yönetmelerini ve dönüştürmelerini sağlayan bir kütüphane.
-2. **Hücrelerime nasıl daha fazla stil ekleyebilirim?**
-   Kullanın `Style` Yazı tipi boyutu, arka plan rengi, kenarlıklar vb. gibi biçimlendirme seçeneklerini ayarlamak için kullanılan sınıf.
-3. **Çalışma kitabındaki her tablo için farklı CSS kimlikleri uygulayabilir miyim?**
-   Evet, benzersiz CSS kimliklerini kullanarak ayarlayın `setTableCssId` ihtiyaca göre bireysel sayfalar veya tablolar için.
-4. **Java projem Maven veya Gradle kullanmıyorsa ne yapmalıyım?**
-   JAR dosyalarını doğrudan Aspose'dan indirin [indirme sayfası](https://releases.aspose.com/cells/java/) ve bunları projenizin yapı yoluna dahil edin.
-5. **Büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**
-   Akışları kullanarak, verileri parçalar halinde işleyerek veya mümkün olduğunda paralel işlemeyi kullanarak optimize edin.
+
+**Java için Aspose.Cells nedir?**  
+Geliştiricilerin Java uygulamaları içerisinde Excel dosyalarını yönetmelerini ve dönüştürmelerini sağlayan bir kütüphane.
+
+**Hücrelerime nasıl daha fazla stil ekleyebilirim?**  
+Kullanın `Style` Yazı tipi boyutu, arka plan rengi, kenarlıklar vb. gibi biçimlendirme seçeneklerini ayarlamak için kullanılan sınıf.
+
+**Çalışma kitabındaki her tablo için farklı CSS kimlikleri uygulayabilir miyim?**  
+Evet, benzersiz CSS kimliklerini kullanarak ayarlayın `setTableCssId` ihtiyaca göre bireysel sayfalar veya tablolar için.
+
+**Java projem Maven veya Gradle kullanmıyorsa ne yapmalıyım?**  
+JAR dosyalarını doğrudan Aspose'dan indirin [indirme sayfası](https://releases.aspose.com/cells/java/) ve bunları projenizin yapı yoluna dahil edin.
+
+**Büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**  
+Akışları kullanarak, verileri parçalar halinde işleyerek veya mümkün olduğunda paralel işlemeyi kullanarak optimize edin.
 
 ## Kaynaklar
 - **Belgeler:** [Aspose.Cells Java Referansı](https://reference.aspose.com/cells/java/)

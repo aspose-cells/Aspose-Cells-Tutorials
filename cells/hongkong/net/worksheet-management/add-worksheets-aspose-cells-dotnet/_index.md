@@ -125,16 +125,20 @@ workbook.Save(outputPath);
 
 ## 常見問題部分
 
-1. **如何安裝 Aspose.Cells for .NET？**
-   - 使用 .NET CLI 或 NuGet 套件管理器將其新增至您的專案。
-2. **我也可以修改現有的工作紙嗎？**
-   - 是的，您可以使用 Aspose.Cells 編輯任何工作表。
-3. **使用 Aspose.Cells for .NET 是否需要付費？**
-   - 可免費試用；考慮購買長期使用的許可證。
-4. **如果我在新增工作表時遇到錯誤怎麼辦？**
-   - 確保檔案路徑正確並且您具有讀取/寫入檔案的必要權限。
-5. **如何有效率地處理大型 Excel 文件？**
-   - 利用 Aspose.Cells 提供的串流功能並遵循 .NET 記憶體管理最佳實務。
+**如何安裝 Aspose.Cells for .NET？**  
+使用 .NET CLI 或 NuGet 套件管理器將其新增至您的專案。
+
+**我也可以修改現有的工作紙嗎？**  
+是的，您可以使用 Aspose.Cells 編輯任何工作表。
+
+**使用 Aspose.Cells for .NET 是否需要付費？**  
+可免費試用；考慮購買長期使用的許可證。
+
+**如果我在新增工作表時遇到錯誤怎麼辦？**  
+確保檔案路徑正確並且您具有讀取/寫入檔案的必要權限。
+
+**如何有效率地處理大型 Excel 文件？**  
+利用 Aspose.Cells 提供的串流功能並遵循 .NET 記憶體管理最佳實務。
 
 ## 資源
 - [Aspose.Cells文檔](https://reference.aspose.com/cells/net/)

@@ -139,20 +139,20 @@ Ya aprendió a convertir archivos de Excel a formato XPS con Aspose.Cells para J
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cuál es el beneficio de convertir a XPS?**
-   - XPS es un formato de diseño fijo ideal para preservar la fidelidad del documento en diferentes plataformas.
-   
-2. **¿Puedo convertir varias hojas a la vez?**
-   - Sí, al guardar un libro completo como XPS se manejan todas las hojas colectivamente.
+**¿Cuál es el beneficio de convertir a XPS?**  
+XPS es un formato de diseño fijo ideal para preservar la fidelidad del documento en diferentes plataformas.
 
-3. **¿Cómo puedo manejar archivos grandes de manera eficiente?**
-   - Utilice técnicas de gestión de memoria y optimice la configuración de imagen para equilibrar la calidad y el rendimiento.
+**¿Puedo convertir varias hojas a la vez?**  
+Sí, al guardar un libro completo como XPS se manejan todas las hojas colectivamente.
 
-4. **¿Es Aspose.Cells compatible con .NET?**
-   - Si bien este tutorial se centra en Java, Aspose.Cells también admite aplicaciones .NET sin problemas.
+**¿Cómo puedo manejar archivos grandes de manera eficiente?**  
+Utilice técnicas de gestión de memoria y optimice la configuración de imagen para equilibrar la calidad y el rendimiento.
 
-5. **¿Qué pasa si mi archivo XPS de salida es demasiado grande?**
-   - Ajuste la resolución y la compresión en `ImageOrPrintOptions` para reducir el tamaño del archivo sin comprometer la calidad.
+**¿Es Aspose.Cells compatible con .NET?**  
+Si bien este tutorial se centra en Java, Aspose.Cells también admite aplicaciones .NET sin problemas.
+
+**¿Qué pasa si mi archivo XPS de salida es demasiado grande?**  
+Ajuste la resolución y la compresión en `ImageOrPrintOptions` para reducir el tamaño del archivo sin comprometer la calidad.
 
 ## Recursos
 

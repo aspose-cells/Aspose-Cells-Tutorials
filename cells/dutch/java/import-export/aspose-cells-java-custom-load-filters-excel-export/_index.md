@@ -160,16 +160,21 @@ In deze tutorial heb je geleerd hoe je Aspose.Cells voor Java kunt gebruiken om 
 De volgende stappen zijn het experimenteren met andere functies van Aspose.Cells of het integreren ervan in uw bestaande projecten voor naadloze gegevensverwerking.
 
 ## FAQ-sectie
-1. **Wat is een aangepast laadfilter?**
-   - Met een aangepast laadfilter kunt u bepalen welke onderdelen van een Excel-werkmap worden geladen, waardoor u efficiënter werkt.
-2. **Kan ik werkbladen exporteren in andere formaten dan PNG?**
-   - Ja, Aspose.Cells ondersteunt verschillende afbeeldingstypen; pas de `setImageType` parameter dienovereenkomstig.
-3. **Hoe kan ik grote Excel-bestanden efficiënt verwerken?**
-   - Gebruik aangepaste laadfilters om alleen de benodigde gegevens te laden en de geheugeninstellingen effectief te beheren.
-4. **Is het mogelijk om meerdere filters tegelijkertijd toe te passen?**
-   - Absoluut, configureer meerdere voorwaarden binnen de `startSheet` Methode voor alomvattende controle.
-5. **Wat moet ik doen als mijn werkmap niet correct wordt geladen?**
-   - Controleer uw filterconfiguraties nogmaals en zorg dat de bestandspaden correct zijn.
+
+**Wat is een aangepast laadfilter?**  
+Met een aangepast laadfilter kunt u bepalen welke onderdelen van een Excel-werkmap worden geladen, waardoor u efficiënter werkt.
+
+**Kan ik werkbladen exporteren in andere formaten dan PNG?**  
+Ja, Aspose.Cells ondersteunt verschillende afbeeldingstypen; pas de `setImageType` parameter dienovereenkomstig.
+
+**Hoe kan ik grote Excel-bestanden efficiënt verwerken?**  
+Gebruik aangepaste laadfilters om alleen de benodigde gegevens te laden en de geheugeninstellingen effectief te beheren.
+
+**Is het mogelijk om meerdere filters tegelijkertijd toe te passen?**  
+Absoluut, configureer meerdere voorwaarden binnen de `startSheet` Methode voor alomvattende controle.
+
+**Wat moet ik doen als mijn werkmap niet correct wordt geladen?**  
+Controleer uw filterconfiguraties nogmaals en zorg dat de bestandspaden correct zijn.
 
 ## Bronnen
 - [Aspose.Cells-documentatie](https://reference.aspose.com/cells/java/)

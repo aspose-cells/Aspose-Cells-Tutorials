@@ -162,20 +162,20 @@ Aspose.Cells for .NET kullanarak pivot tablolar için dilimleyiciler oluşturmak
 
 ## SSS Bölümü
 
-1. **Excel'de dilimleyici nedir?**
-   - Dilimleyici, pivot tablolardaki verileri filtrelemek için etkileşimli bir yol sunarak kullanıcıların veri kümelerini görsel olarak hızla segmentlere ayırmasına olanak tanır.
+**Excel'de dilimleyici nedir?**  
+Dilimleyici, pivot tablolardaki verileri filtrelemek için etkileşimli bir yol sunarak kullanıcıların veri kümelerini görsel olarak hızla segmentlere ayırmasına olanak tanır.
 
-2. **Aspose.Cells'i .NET Core ile kullanabilir miyim?**
-   - Evet, Aspose.Cells hem .NET Framework hem de .NET Core ortamlarını destekler.
+**Aspose.Cells'i .NET Core ile kullanabilir miyim?**  
+Evet, Aspose.Cells hem .NET Framework hem de .NET Core ortamlarını destekler.
 
-3. **Aspose.Cells için ücretsiz deneme lisansını nasıl alabilirim?**
-   - Ziyaret edin [Aspose web sitesi](https://releases.aspose.com/cells/net/) deneme sürümünü indirmek veya geçici lisans talebinde bulunmak için.
+**Aspose.Cells için ücretsiz deneme lisansını nasıl alabilirim?**  
+Ziyaret edin [Aspose web sitesi](https://releases.aspose.com/cells/net/) deneme sürümünü indirmek veya geçici lisans talebinde bulunmak için.
 
-4. **Ücretsiz denemeyi kullanmanın bazı sınırlamaları nelerdir?**
-   - Ücretsiz deneme sürümünde, satın alınan bir lisansla açılabilen özellikler ve dosya boyutu üzerinde kısıtlamalar olabilir.
+**Ücretsiz denemeyi kullanmanın bazı sınırlamaları nelerdir?**  
+Ücretsiz deneme sürümünde, satın alınan bir lisansla açılabilen özellikler ve dosya boyutu üzerinde kısıtlamalar olabilir.
 
-5. **Dilimleyiciler Aspose.Cells'de büyük veri kümelerini verimli bir şekilde işleyebilir mi?**
-   - Evet, ancak performans veri kümenizin karmaşıklığına bağlıdır. En iyi sonuçlar için veri aralıklarını optimize edin.
+**Dilimleyiciler Aspose.Cells'de büyük veri kümelerini verimli bir şekilde işleyebilir mi?**  
+Evet, ancak performans veri kümenizin karmaşıklığına bağlıdır. En iyi sonuçlar için veri aralıklarını optimize edin.
 
 ## Kaynaklar
 

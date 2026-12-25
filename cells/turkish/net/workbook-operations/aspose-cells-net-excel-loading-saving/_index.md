@@ -110,16 +110,21 @@ Bu kılavuzla, .NET uygulamalarınızda Aspose.Cells kullanarak Excel dosyaları
 **Sonraki Adımlar**: Aspose.Cells'in daha fazla özelliğini keşfetmek için kapsamlı dokümanlarını inceleyin ve farklı dosya formatlarını deneyin.
 
 ## SSS Bölümü
-1. **Aspose.Cells Nedir?**
-   - .NET uygulamaları içerisinde Excel işlemleri için kapsamlı bir kütüphane.
-2. **Büyük Excel dosyalarını nasıl idare edebilirim?**
-   - Verileri parçalar halinde işlemek için akış yöntemini kullanın ve bellek alanını azaltın.
-3. **Şifre korumalı Excel dosyalarını yükleyebilir miyim?**
-   - Evet, kullanın `Workbook` bir yapıcı ile `LoadOptions` şifreyi belirten nesne.
-4. **HTML dışında başka dosya formatları için destek var mı?**
-   - Aspose.Cells, PDF, CSV ve resim dosyaları gibi çeşitli formatları destekler.
-5. **Test sırasında lisans hatasıyla karşılaşırsam ne olur?**
-   - Projede deneme veya geçici lisansınızı doğru bir şekilde ayarladığınızdan emin olun.
+
+**Aspose.Cells Nedir?**  
+.NET uygulamaları içerisinde Excel işlemleri için kapsamlı bir kütüphane.
+
+**Büyük Excel dosyalarını nasıl idare edebilirim?**  
+Verileri parçalar halinde işlemek için akış yöntemini kullanın ve bellek alanını azaltın.
+
+**Şifre korumalı Excel dosyalarını yükleyebilir miyim?**  
+Evet, kullanın `Workbook` bir yapıcı ile `LoadOptions` şifreyi belirten nesne.
+
+**HTML dışında başka dosya formatları için destek var mı?**  
+Aspose.Cells, PDF, CSV ve resim dosyaları gibi çeşitli formatları destekler.
+
+**Test sırasında lisans hatasıyla karşılaşırsam ne olur?**  
+Projede deneme veya geçici lisansınızı doğru bir şekilde ayarladığınızdan emin olun.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Cells for .NET Belgeleri](https://reference.aspose.com/cells/net/)

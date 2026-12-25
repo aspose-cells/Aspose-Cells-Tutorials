@@ -150,16 +150,20 @@ Dengan menguasai Aspose.Cells untuk Java, Anda dapat meningkatkan kemampuan visu
 
 ## GYIK szekció
 
-1. **Apa format terbaik untuk mengekspor lembar kerja sebagai gambar?**
-   - JPEG umum digunakan karena keseimbangan antara kualitas dan ukuran berkas.
-2. **Bisakah saya menyesuaikan resolusi gambar keluaran?**
-   - Igen, használom `setHorizontalResolution` és `setVerticalResolution` metode dalam `ImageOrPrintOptions`.
-3. **Bisakah saya merender hanya lembar tertentu saja?**
-   - Tentu saja, pilih lembar berdasarkan indeks atau nama selama iterasi.
-4. **Bagaimana cara memecahkan masalah umum saat merender?**
-   - Pastikan semua dependensi terpasang dengan benar dan periksa pengecualian apa pun yang muncul selama eksekusi.
-5. **Az Aspose.Cells hatékonyan tudja kezelni a nagy Excel fájlokat?**
-   - Ya, dioptimalkan untuk kinerja tetapi memastikan sumber daya sistem memadai.
+**Apa format terbaik untuk mengekspor lembar kerja sebagai gambar?**  
+JPEG umum digunakan karena keseimbangan antara kualitas dan ukuran berkas.
+
+**Bisakah saya menyesuaikan resolusi gambar keluaran?**  
+Igen, használom `setHorizontalResolution` és `setVerticalResolution` metode dalam `ImageOrPrintOptions`.
+
+**Bisakah saya merender hanya lembar tertentu saja?**  
+Tentu saja, pilih lembar berdasarkan indeks atau nama selama iterasi.
+
+**Bagaimana cara memecahkan masalah umum saat merender?**  
+Pastikan semua dependensi terpasang dengan benar dan periksa pengecualian apa pun yang muncul selama eksekusi.
+
+**Az Aspose.Cells hatékonyan tudja kezelni a nagy Excel fájlokat?**  
+Ya, dioptimalkan untuk kinerja tetapi memastikan sumber daya sistem memadai.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/java/)

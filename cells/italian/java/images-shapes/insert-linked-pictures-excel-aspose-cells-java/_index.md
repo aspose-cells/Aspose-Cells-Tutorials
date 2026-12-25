@@ -147,16 +147,21 @@ Hai imparato come inserire un'immagine collegata da un indirizzo web in un file 
 Pronti a spingervi oltre? Implementate queste soluzioni nei vostri progetti oggi stesso!
 
 ## Sezione FAQ
-1. **Cos'è un'immagine collegata in Excel?**
-   - Un'immagine collegata visualizza un'immagine memorizzata all'esterno del file Excel, aggiornandosi automaticamente se l'immagine esterna cambia.
-2. **Posso usare altri formati di immagine oltre a JPEG e GIF?**
-   - Sì, Aspose.Cells supporta vari formati di immagine, tra cui PNG e BMP.
-3. **Come posso garantire che la mia cartella di lavoro sia protetta quando utilizzo link esterni?**
-   - Convalida gli URL e utilizza fonti attendibili per prevenire rischi per la sicurezza.
-4. **Cosa devo fare se l'immagine collegata non si carica?**
-   - Controlla la connessione di rete, la validità dell'URL e la compatibilità della versione di Aspose.Cells.
-5. **Questo metodo può essere automatizzato per set di dati di grandi dimensioni?**
-   - Sì, è possibile automatizzare l'inserimento delle immagini utilizzando cicli o elaborazione batch in Java.
+
+**Cos'è un'immagine collegata in Excel?**  
+Un'immagine collegata visualizza un'immagine memorizzata all'esterno del file Excel, aggiornandosi automaticamente se l'immagine esterna cambia.
+
+**Posso usare altri formati di immagine oltre a JPEG e GIF?**  
+Sì, Aspose.Cells supporta vari formati di immagine, tra cui PNG e BMP.
+
+**Come posso garantire che la mia cartella di lavoro sia protetta quando utilizzo link esterni?**  
+Convalida gli URL e utilizza fonti attendibili per prevenire rischi per la sicurezza.
+
+**Cosa devo fare se l'immagine collegata non si carica?**  
+Controlla la connessione di rete, la validità dell'URL e la compatibilità della versione di Aspose.Cells.
+
+**Questo metodo può essere automatizzato per set di dati di grandi dimensioni?**  
+Sì, è possibile automatizzare l'inserimento delle immagini utilizzando cicli o elaborazione batch in Java.
 
 ## Risorse
 - [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/java/)

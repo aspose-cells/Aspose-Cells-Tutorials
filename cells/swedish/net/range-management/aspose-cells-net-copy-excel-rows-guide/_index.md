@@ -138,20 +138,20 @@ Du har nu lärt dig hur du effektivt kopierar rader i Excel med Aspose.Cells fö
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Cells för .NET?**
-   - Det är ett kraftfullt bibliotek för manipulering av Excel-filer, vilket möjliggör programmatisk skapande, modifiering och konvertering av kalkylblad.
+**Vad är Aspose.Cells för .NET?**  
+Det är ett kraftfullt bibliotek för manipulering av Excel-filer, vilket möjliggör programmatisk skapande, modifiering och konvertering av kalkylblad.
 
-2. **Kan jag kopiera mer än en rad åt gången?**
-   - Ja, justera loopvillkoren för att ange flera rader.
+**Kan jag kopiera mer än en rad åt gången?**  
+Ja, justera loopvillkoren för att ange flera rader.
 
-3. **Hur hanterar jag fel under körning?**
-   - Implementera try-catch-block runt din kod för att hantera undantag på ett smidigt sätt.
+**Hur hanterar jag fel under körning?**  
+Implementera try-catch-block runt din kod för att hantera undantag på ett smidigt sätt.
 
-4. **Är den här metoden lämplig för stora Excel-filer?**
-   - Aspose.Cells hanterar stora filer effektivt, men tänk alltid på minneshantering.
+**Är den här metoden lämplig för stora Excel-filer?**  
+Aspose.Cells hanterar stora filer effektivt, men tänk alltid på minneshantering.
 
-5. **Var kan jag hitta fler resurser om Aspose.Cells?**
-   - Besök [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/) och utforska vidare via deras supportforum.
+**Var kan jag hitta fler resurser om Aspose.Cells?**  
+Besök [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/) och utforska vidare via deras supportforum.
 
 ## Resurser
 

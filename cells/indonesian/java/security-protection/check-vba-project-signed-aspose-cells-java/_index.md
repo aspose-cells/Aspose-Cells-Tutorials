@@ -121,20 +121,20 @@ Siap mengamankan buku kerja Excel Anda? Mulailah menerapkan teknik ini hari ini!
 
 ## GYIK szekció
 
-1. **Apa itu tanda tangan proyek VBA?**
-   - Tanda tangan digital yang mengonfirmasi keaslian dan integritas buku kerja yang mendukung makro.
+**Apa itu tanda tangan proyek VBA?**  
+Tanda tangan digital yang mengonfirmasi keaslian dan integritas buku kerja yang mendukung makro.
 
-2. **Dapatkah saya menggunakan Aspose.Cells untuk tujuan nonkomersial?**
-   - Ya, Anda dapat memulai dengan uji coba gratis untuk mengeksplorasi kemampuannya untuk proyek pribadi atau pendidikan.
+**Dapatkah saya menggunakan Aspose.Cells untuk tujuan nonkomersial?**  
+Ya, Anda dapat memulai dengan uji coba gratis untuk mengeksplorasi kemampuannya untuk proyek pribadi atau pendidikan.
 
-3. **Hogyan kezelhetek nagy Excel fájlokat az Aspose.Cells segítségével?**
-   - Optimalkan penggunaan memori dengan membuang objek secara tepat dan pertimbangkan untuk memproses file dalam beberapa bagian jika perlu.
+**Hogyan kezelhetek nagy Excel fájlokat az Aspose.Cells segítségével?**  
+Optimalkan penggunaan memori dengan membuang objek secara tepat dan pertimbangkan untuk memproses file dalam beberapa bagian jika perlu.
 
-4. **Van elérhető támogatás, ha problémákba ütközöm?**
-   - Tentu saja, periksa forum Aspose untuk dukungan komunitas atau hubungi layanan pelanggan mereka.
+**Van elérhető támogatás, ha problémákba ütközöm?**  
+Tentu saja, periksa forum Aspose untuk dukungan komunitas atau hubungi layanan pelanggan mereka.
 
-5. **Format dokumen lain apa yang dapat ditangani Aspose.Cells?**
-   - Selain buku kerja Excel, ia mendukung berbagai format file seperti CSV, ODS, dan PDF.
+**Format dokumen lain apa yang dapat ditangani Aspose.Cells?**  
+Selain buku kerja Excel, ia mendukung berbagai format file seperti CSV, ODS, dan PDF.
 
 ## Erőforrás
 

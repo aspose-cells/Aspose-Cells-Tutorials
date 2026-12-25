@@ -147,16 +147,21 @@ Vous avez appris à insérer une image liée à une adresse web dans un fichier 
 Prêt à aller plus loin ? Mettez en œuvre ces solutions dans vos projets dès aujourd'hui !
 
 ## Section FAQ
-1. **Qu'est-ce qu'une image liée dans Excel ?**
-   - Une image liée affiche une image stockée en dehors du fichier Excel, se mettant à jour automatiquement si l'image externe change.
-2. **Puis-je utiliser d’autres formats d’image en plus de JPEG et GIF ?**
-   - Oui, Aspose.Cells prend en charge divers formats d'image, notamment PNG et BMP.
-3. **Comment puis-je m’assurer que mon classeur est sécurisé lorsque j’utilise des liens externes ?**
-   - Validez les URL et utilisez des sources fiables pour prévenir les risques de sécurité.
-4. **Que dois-je faire si l’image liée ne parvient pas à se charger ?**
-   - Vérifiez votre connexion réseau, la validité de l'URL et la compatibilité de la version d'Aspose.Cells.
-5. **Cette méthode peut-elle être automatisée pour de grands ensembles de données ?**
-   - Oui, vous pouvez automatiser l’insertion d’images à l’aide de boucles ou de traitement par lots en Java.
+
+**Qu'est-ce qu'une image liée dans Excel ?**  
+Une image liée affiche une image stockée en dehors du fichier Excel, se mettant à jour automatiquement si l'image externe change.
+
+**Puis-je utiliser d’autres formats d’image en plus de JPEG et GIF ?**  
+Oui, Aspose.Cells prend en charge divers formats d'image, notamment PNG et BMP.
+
+**Comment puis-je m’assurer que mon classeur est sécurisé lorsque j’utilise des liens externes ?**  
+Validez les URL et utilisez des sources fiables pour prévenir les risques de sécurité.
+
+**Que dois-je faire si l’image liée ne parvient pas à se charger ?**  
+Vérifiez votre connexion réseau, la validité de l'URL et la compatibilité de la version d'Aspose.Cells.
+
+**Cette méthode peut-elle être automatisée pour de grands ensembles de données ?**  
+Oui, vous pouvez automatiser l’insertion d’images à l’aide de boucles ou de traitement par lots en Java.
 
 ## Ressources
 - [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/java/)

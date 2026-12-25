@@ -163,16 +163,21 @@ Door deze handleiding te volgen, hebt u geleerd hoe u kolommen kunt ontgrendelen
 Wilt u de mogelijkheden van Aspose.Cells verder verkennen? Overweeg dan om u te verdiepen in geavanceerdere functionaliteiten zoals het maken van diagrammen of PDF-conversies. Implementeer deze oplossingen vandaag nog in uw projecten!
 
 ## FAQ-sectie
-1. **Hoe ontgrendel ik een specifieke kolom in plaats van alle kolommen?**
-   - Pas de lusvoorwaarde aan om specifieke kolommen te targeten op basis van hun indices.
-2. **Kan ik voorwaardelijke opmaak toepassen bij het ontgrendelen van cellen?**
-   - Ja, u kunt de uitgebreide stylingopties van Aspose.Cells gebruiken in combinatie met celontgrendeling.
-3. **Wat zijn de verschillen tussen `ProtectionType` instellingen?**
-   - Elk type beperkt verschillende acties (bijvoorbeeld het bewerken van inhoud versus het invoegen van rijen).
-4. **Hoe kan ik het geheugengebruik bij grote werkmappen optimaliseren?**
-   - Pas lazy loading-technieken toe en gooi objecten weg als ze niet meer gebruikt worden.
-5. **Is er een manier om bescherming toe te passen zonder de celstijl te wijzigen?**
-   - Gebruik de `Protect` methode rechtstreeks op werkbladobjecten, waarbij stijlwijzigingen worden omzeild.
+
+**Hoe ontgrendel ik een specifieke kolom in plaats van alle kolommen?**  
+Pas de lusvoorwaarde aan om specifieke kolommen te targeten op basis van hun indices.
+
+**Kan ik voorwaardelijke opmaak toepassen bij het ontgrendelen van cellen?**  
+Ja, u kunt de uitgebreide stylingopties van Aspose.Cells gebruiken in combinatie met celontgrendeling.
+
+**Wat zijn de verschillen tussen `ProtectionType` instellingen?**  
+Elk type beperkt verschillende acties (bijvoorbeeld het bewerken van inhoud versus het invoegen van rijen).
+
+**Hoe kan ik het geheugengebruik bij grote werkmappen optimaliseren?**  
+Pas lazy loading-technieken toe en gooi objecten weg als ze niet meer gebruikt worden.
+
+**Is er een manier om bescherming toe te passen zonder de celstijl te wijzigen?**  
+Gebruik de `Protect` methode rechtstreeks op werkbladobjecten, waarbij stijlwijzigingen worden omzeild.
 
 ## Bronnen
 Voor meer informatie en bronnen:

@@ -172,16 +172,20 @@ Ahora ya dominas cómo implementar un `Person` Clase con Aspose.Cells que usa Sm
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo manejo conjuntos de datos grandes con Aspose.Cells?**
-   - Utilice transmisiones y procesamiento por lotes para administrar la memoria de manera eficiente.
-2. **¿Puedo utilizar Aspose.Cells con otros frameworks de Java?**
-   - Sí, se integra perfectamente con Spring Boot, Hibernate, etc.
-3. **¿Qué son los SmartMarkers?**
-   - Permiten la vinculación dinámica de datos en plantillas de Excel utilizando marcadores especiales.
-4. **¿Cómo puedo solucionar errores durante el procesamiento?**
-   - Verifique si hay sintaxis de marcador faltante o incorrecta y asegúrese de que todas las dependencias estén configuradas correctamente.
-5. **¿Es Aspose.Cells adecuado para aplicaciones de alto rendimiento?**
-   - Sí, con técnicas de optimización adecuadas como las mencionadas anteriormente.
+**¿Cómo manejo conjuntos de datos grandes con Aspose.Cells?**  
+Utilice transmisiones y procesamiento por lotes para administrar la memoria de manera eficiente.
+
+**¿Puedo utilizar Aspose.Cells con otros frameworks de Java?**  
+Sí, se integra perfectamente con Spring Boot, Hibernate, etc.
+
+**¿Qué son los SmartMarkers?**  
+Permiten la vinculación dinámica de datos en plantillas de Excel utilizando marcadores especiales.
+
+**¿Cómo puedo solucionar errores durante el procesamiento?**  
+Verifique si hay sintaxis de marcador faltante o incorrecta y asegúrese de que todas las dependencias estén configuradas correctamente.
+
+**¿Es Aspose.Cells adecuado para aplicaciones de alto rendimiento?**  
+Sí, con técnicas de optimización adecuadas como las mencionadas anteriormente.
 
 ## Recursos
 

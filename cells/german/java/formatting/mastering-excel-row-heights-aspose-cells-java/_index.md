@@ -135,16 +135,21 @@ In diesem Tutorial haben Sie gelernt, wie Sie mit Aspose.Cells für Java Zeilenh
 Experimentieren Sie mit weiteren Aspose.Cells-Funktionen, um Ihre Tabellenkalkulationsaufgaben weiter zu automatisieren und zu optimieren. Tauchen Sie tiefer in die Dokumentation ein, um mehr über erweiterte Funktionen zu erfahren!
 
 ## FAQ-Bereich
-1. **Wie stelle ich die Höhe einzelner Zeilen ein?**
-   - Verwenden `getCells().setRowHeight(row, height)` Methode, bei der `row` ist der Index und `height` in Punkten.
-2. **Kann ich die Spaltenbreiten analog anpassen?**
-   - Ja, verwenden `setColumnWidth(columnIndex, widthInPoints)` für Spalten.
-3. **Was ist, wenn meine Aspose.Cells-Version veraltet ist?**
-   - Aktualisieren Sie Ihre Abhängigkeiten auf die neueste stabile Version, um auf neue Funktionen und Fehlerbehebungen zuzugreifen.
-4. **Wie gehe ich mit Ausnahmen während Dateivorgängen um?**
-   - Implementieren Sie Try-Catch-Blöcke um Dateivorgänge, um Fehler reibungslos zu verwalten.
-5. **Wo finde ich weitere Beispiele zur Verwendung von Aspose.Cells?**
-   - Entdecken Sie die offizielle [Aspose.Cells Java-Referenz](https://reference.aspose.com/cells/java/) für umfassende Anleitungen und Codebeispiele.
+
+**Wie stelle ich die Höhe einzelner Zeilen ein?**  
+Verwenden `getCells().setRowHeight(row, height)` Methode, bei der `row` ist der Index und `height` in Punkten.
+
+**Kann ich die Spaltenbreiten analog anpassen?**  
+Ja, verwenden `setColumnWidth(columnIndex, widthInPoints)` für Spalten.
+
+**Was ist, wenn meine Aspose.Cells-Version veraltet ist?**  
+Aktualisieren Sie Ihre Abhängigkeiten auf die neueste stabile Version, um auf neue Funktionen und Fehlerbehebungen zuzugreifen.
+
+**Wie gehe ich mit Ausnahmen während Dateivorgängen um?**  
+Implementieren Sie Try-Catch-Blöcke um Dateivorgänge, um Fehler reibungslos zu verwalten.
+
+**Wo finde ich weitere Beispiele zur Verwendung von Aspose.Cells?**  
+Entdecken Sie die offizielle [Aspose.Cells Java-Referenz](https://reference.aspose.com/cells/java/) für umfassende Anleitungen und Codebeispiele.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose.Cells Java-Referenz](https://reference.aspose.com/cells/java/)

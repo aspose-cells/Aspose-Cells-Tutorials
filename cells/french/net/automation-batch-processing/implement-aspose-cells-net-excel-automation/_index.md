@@ -158,20 +158,20 @@ Ce tutoriel a abordé les techniques essentielles pour créer et gérer des clas
 
 ## Section FAQ
 
-1. **Quelle est la meilleure façon de gérer des fichiers Excel volumineux ?**
-   - Utilisez des méthodes économes en mémoire, comme le streaming de données, lorsque vous travaillez avec de grands ensembles de données.
-   
-2. **Puis-je utiliser Aspose.Cells dans un environnement cloud ?**
-   - Oui, Aspose propose des API cloud qui peuvent être intégrées à vos applications.
+**Quelle est la meilleure façon de gérer des fichiers Excel volumineux ?**  
+Utilisez des méthodes économes en mémoire, comme le streaming de données, lorsque vous travaillez avec de grands ensembles de données.
 
-3. **Comment résoudre les erreurs lors de l’enregistrement d’un classeur ?**
-   - Assurez-vous que les chemins d’accès aux fichiers sont corrects et que les autorisations sont définies de manière appropriée pour l’écriture des fichiers.
+**Puis-je utiliser Aspose.Cells dans un environnement cloud ?**  
+Oui, Aspose propose des API cloud qui peuvent être intégrées à vos applications.
 
-4. **Que faire si le lien hypertexte ne fonctionne pas après l'enregistrement ?**
-   - Vérifiez à nouveau le chemin cible dans `Hyperlinks.Add` et assurez-vous qu'il est valide après la sauvegarde.
-   
-5. **Aspose.Cells est-il adapté aux applications de niveau entreprise ?**
-   - Absolument, son ensemble de fonctionnalités robustes le rend idéal pour gérer des tâches Excel complexes à grande échelle.
+**Comment résoudre les erreurs lors de l’enregistrement d’un classeur ?**  
+Assurez-vous que les chemins d’accès aux fichiers sont corrects et que les autorisations sont définies de manière appropriée pour l’écriture des fichiers.
+
+**Que faire si le lien hypertexte ne fonctionne pas après l'enregistrement ?**  
+Vérifiez à nouveau le chemin cible dans `Hyperlinks.Add` et assurez-vous qu'il est valide après la sauvegarde.
+
+**Aspose.Cells est-il adapté aux applications de niveau entreprise ?**  
+Absolument, son ensemble de fonctionnalités robustes le rend idéal pour gérer des tâches Excel complexes à grande échelle.
 
 ## Ressources
 

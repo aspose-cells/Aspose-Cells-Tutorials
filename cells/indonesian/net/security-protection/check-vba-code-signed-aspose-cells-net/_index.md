@@ -127,20 +127,20 @@ Cobalah menerapkan langkah-langkah ini di aplikasi .NET Anda sendiri untuk menin
 
 ## GYIK szekció
 
-1. **Apa artinya jika proyek VBA ditandatangani?**
-   - Proyek VBA yang ditandatangani menunjukkan bahwa kode tersebut telah diverifikasi secara digital, memastikan integritas dan kepercayaan asal.
+**Apa artinya jika proyek VBA ditandatangani?**  
+Proyek VBA yang ditandatangani menunjukkan bahwa kode tersebut telah diverifikasi secara digital, memastikan integritas dan kepercayaan asal.
 
-2. **Bagaimana saya dapat mengotomatiskan pemeriksaan proyek VBA yang ditandatangani?**
-   - Integrasikan pemeriksaan ini ke dalam proses pembuatan atau audit keamanan Anda menggunakan API Aspose.Cells.
+**Bagaimana saya dapat mengotomatiskan pemeriksaan proyek VBA yang ditandatangani?**  
+Integrasikan pemeriksaan ini ke dalam proses pembuatan atau audit keamanan Anda menggunakan API Aspose.Cells.
 
-3. **Az Aspose.Cells hatékonyan tudja kezelni a nagy Excel fájlokat?**
-   - Ya, dengan manajemen sumber daya yang tepat, ia dirancang untuk menangani buku kerja besar secara efektif.
+**Az Aspose.Cells hatékonyan tudja kezelni a nagy Excel fájlokat?**  
+Ya, dengan manajemen sumber daya yang tepat, ia dirancang untuk menangani buku kerja besar secara efektif.
 
-4. **Apakah lisensi diperlukan untuk semua fitur Aspose.Cells?**
-   - Beberapa fitur lanjutan memerlukan lisensi yang dibeli, tetapi banyak fungsi tersedia dalam uji coba gratis.
+**Apakah lisensi diperlukan untuk semua fitur Aspose.Cells?**  
+Beberapa fitur lanjutan memerlukan lisensi yang dibeli, tetapi banyak fungsi tersedia dalam uji coba gratis.
 
-5. **Bagaimana cara mendapatkan dukungan jika saya mengalami masalah?**
-   - Látogatás [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9) untuk bantuan dan kiat pemecahan masalah.
+**Bagaimana cara mendapatkan dukungan jika saya mengalami masalah?**  
+Látogatás [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9) untuk bantuan dan kiat pemecahan masalah.
 
 ## Erőforrás
 

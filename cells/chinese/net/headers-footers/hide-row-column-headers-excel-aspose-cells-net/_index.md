@@ -122,16 +122,21 @@ fstream.Close();
 要继续探索 Aspose.Cells，请考虑深入研究其他功能，例如数据验证或图表操作。进一步的尝试将有助于您在项目中充分发挥此工具的潜力。
 
 ## 常见问题解答部分
-1. **什么是 Aspose.Cells .NET？**
-   - 以编程方式管理 Excel 文件的库，提供包括文件创建、编辑和格式化在内的广泛功能。
-2. **如何为我的项目安装 Aspose.Cells？**
-   - 使用 NuGet 包管理器 `Install-Package Aspose.Cells` 或通过 .NET CLI。
-3. **我可以在不购买许可证的情况下使用 Aspose.Cells 吗？**
-   - 是的，您可以使用试用版免费试用，但有限制。
-4. **Aspose.Cells 支持哪些文件格式？**
-   - 它支持各种 Excel 格式，包括 XLS 和 XLSX。
-5. **如何在 Aspose.Cells 中有效管理大文件？**
-   - 通过最小化资源使用并利用库提供的高效数据处理方法来优化性能。
+
+**什么是 Aspose.Cells .NET？**  
+以编程方式管理 Excel 文件的库，提供包括文件创建、编辑和格式化在内的广泛功能。
+
+**如何为我的项目安装 Aspose.Cells？**  
+使用 NuGet 包管理器 `Install-Package Aspose.Cells` 或通过 .NET CLI。
+
+**我可以在不购买许可证的情况下使用 Aspose.Cells 吗？**  
+是的，您可以使用试用版免费试用，但有限制。
+
+**Aspose.Cells 支持哪些文件格式？**  
+它支持各种 Excel 格式，包括 XLS 和 XLSX。
+
+**如何在 Aspose.Cells 中有效管理大文件？**  
+通过最小化资源使用并利用库提供的高效数据处理方法来优化性能。
 
 ## 资源
 - [Aspose.Cells文档](https://reference.aspose.com/cells/net/)

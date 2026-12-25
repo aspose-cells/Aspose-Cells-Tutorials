@@ -227,8 +227,8 @@ Vi uppmuntrar dig att prova dessa tekniker i dina projekt!
 
 ## Vanliga frågor (H2)
 
-1. **Hur konfigurerar jag ett anpassat valideringsmeddelande?**
-   Använda `validation.ErrorMessage` egenskap för att ställa in ett användarvänligt felmeddelande.
+**Hur konfigurerar jag ett anpassat valideringsmeddelande?**  
+Använda `validation.ErrorMessage` egenskap för att ställa in ett användarvänligt felmeddelande.
 
-2. **Kan valideringar tillämpas dynamiskt baserat på dataändringar?**
-   Ja, använd händelsehanterare för dynamisk hantering av dataändringar.
+**Kan valideringar tillämpas dynamiskt baserat på dataändringar?**  
+Ja, använd händelsehanterare för dynamisk hantering av dataändringar.

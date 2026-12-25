@@ -130,16 +130,21 @@ Bây giờ bạn đã thành thạo việc tạo và lưu PivotTable bằng Aspo
 - Khám phá các khả năng bổ sung của Aspose.Cells như lập biểu đồ và định dạng.
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để cài đặt Aspose.Cells cho Java?**
-   - Sử dụng Maven hoặc Gradle để thêm các phụ thuộc như được hiển thị trong phần thiết lập.
-2. **Tôi có thể sử dụng phiên bản miễn phí của Aspose.Cells không?**
-   - Có, có bản dùng thử với chức năng hạn chế.
-3. **Aspose.Cells hỗ trợ những định dạng tệp nào?**
-   - Nó hỗ trợ nhiều định dạng khác nhau bao gồm XLSX, CSV và ODS.
-4. **Có thể tạo biểu đồ trong Aspose.Cells không?**
-   - Đúng vậy, Aspose.Cells cho phép tạo biểu đồ mở rộng.
-5. **Làm thế nào tôi có thể tối ưu hóa hiệu suất với các tập dữ liệu lớn?**
-   - Tối ưu hóa việc sử dụng bộ nhớ bằng cách quản lý vòng đời đối tượng và sử dụng cấu trúc dữ liệu hiệu quả.
+
+**Làm thế nào để cài đặt Aspose.Cells cho Java?**  
+Sử dụng Maven hoặc Gradle để thêm các phụ thuộc như được hiển thị trong phần thiết lập.
+
+**Tôi có thể sử dụng phiên bản miễn phí của Aspose.Cells không?**  
+Có, có bản dùng thử với chức năng hạn chế.
+
+**Aspose.Cells hỗ trợ những định dạng tệp nào?**  
+Nó hỗ trợ nhiều định dạng khác nhau bao gồm XLSX, CSV và ODS.
+
+**Có thể tạo biểu đồ trong Aspose.Cells không?**  
+Đúng vậy, Aspose.Cells cho phép tạo biểu đồ mở rộng.
+
+**Làm thế nào tôi có thể tối ưu hóa hiệu suất với các tập dữ liệu lớn?**  
+Tối ưu hóa việc sử dụng bộ nhớ bằng cách quản lý vòng đời đối tượng và sử dụng cấu trúc dữ liệu hiệu quả.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/java/)

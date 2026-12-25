@@ -115,16 +115,22 @@ workbook.Save(outputDir + "AutoFittedColumns_out.xlsx");
 Dzięki integracji Aspose.Cells for .NET ze swoimi projektami możesz bez wysiłku zwiększyć możliwości prezentacji w programie Excel. Niezależnie od tego, czy chodzi o osadzanie bogatej zawartości HTML, czy automatyczne dostosowywanie szerokości kolumn, te funkcje zapewniają, że Twoje arkusze kalkulacyjne są zarówno funkcjonalne, jak i atrakcyjne wizualnie. 
 **Następne kroki:** Eksperymentuj z innymi funkcjonalnościami Aspose.Cells, aby jeszcze bardziej dostosować rozwiązania w programie Excel.
 ## Sekcja FAQ
-1. **Jaka jest główna korzyść ze stosowania Aspose.Cells dla .NET?**
-   - Umożliwia bezproblemową integrację bogatej zawartości z plikami Excela za pomocą programowania.
-2. **Czy mogę używać stylów HTML we wszystkich wersjach programu Excel?**
-   - Ten `HtmlString` Funkcja ta działa w programie Excel 2007 i nowszych, w których obsługiwane jest formatowanie tekstu.
-3. **Jak obsługiwać duże zbiory danych za pomocą Aspose.Cells?**
-   - Aby zoptymalizować wydajność, korzystaj z przetwarzania wsadowego i monitoruj wykorzystanie zasobów.
-4. **Czy do używania Aspose.Cells w środowisku produkcyjnym wymagana jest licencja?**
-   - Tak, do długoterminowego użytkowania po zakończeniu bezpłatnego okresu próbnego potrzebna będzie ważna licencja.
-5. **Gdzie mogę znaleźć dodatkowe materiały na temat Aspose.Cells?**
-   - Odwiedzać [Dokumentacja Aspose](https://reference.aspose.com/cells/net/) i przejrzyj forum społeczności, aby uzyskać wsparcie.
+
+**Jaka jest główna korzyść ze stosowania Aspose.Cells dla .NET?**  
+Umożliwia bezproblemową integrację bogatej zawartości z plikami Excela za pomocą programowania.
+
+**Czy mogę używać stylów HTML we wszystkich wersjach programu Excel?**  
+Ten `HtmlString` Funkcja ta działa w programie Excel 2007 i nowszych, w których obsługiwane jest formatowanie tekstu.
+
+**Jak obsługiwać duże zbiory danych za pomocą Aspose.Cells?**  
+Aby zoptymalizować wydajność, korzystaj z przetwarzania wsadowego i monitoruj wykorzystanie zasobów.
+
+**Czy do używania Aspose.Cells w środowisku produkcyjnym wymagana jest licencja?**  
+Tak, do długoterminowego użytkowania po zakończeniu bezpłatnego okresu próbnego potrzebna będzie ważna licencja.
+
+**Gdzie mogę znaleźć dodatkowe materiały na temat Aspose.Cells?**  
+Odwiedzać [Dokumentacja Aspose](https://reference.aspose.com/cells/net/) i przejrzyj forum społeczności, aby uzyskać wsparcie.
+
 ## Zasoby
 - **Dokumentacja:** https://reference.aspose.com/cells/net/
 - **Pobierać:** https://releases.aspose.com/cells/net/

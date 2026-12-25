@@ -164,16 +164,20 @@ Fedezze fel az Aspose.Cells további funkcióit az adatfeldolgozási képessége
 
 ## GYIK szekció
 
-1. **Hogyan kezelhetek nagyon nagy fájlokat az Aspose.Cells segítségével?**
-   - Használjon darabfeldolgozást és optimalizálja a memóriahasználatot a jobb kezelés érdekében.
-2. **Integrálható az Aspose.Cells webes alkalmazásokba?**
-   - Igen, zökkenőmentesen integrálható a háttérfeldolgozási feladatokhoz.
-3. **Milyen licencelési lehetőségek vannak az Aspose.Cells-hez?**
-   - A lehetőségek közé tartozik az ingyenes próbaverzió, az ideiglenes licencek vagy az előfizetés vásárlása.
-4. **Van elérhető támogatás, ha problémákba ütközöm?**
-   - Segítséget találhatsz a [Aspose Fórum](https://forum.aspose.com/c/cells/9).
-5. **Az Aspose.Cells képes kezelni a különböző Excel formátumokat?**
-   - Igen, számos formátumot támogat, beleértve az XLSX, XLSB és CSV fájlokat.
+**Hogyan kezelhetek nagyon nagy fájlokat az Aspose.Cells segítségével?**  
+Használjon darabfeldolgozást és optimalizálja a memóriahasználatot a jobb kezelés érdekében.
+
+**Integrálható az Aspose.Cells webes alkalmazásokba?**  
+Igen, zökkenőmentesen integrálható a háttérfeldolgozási feladatokhoz.
+
+**Milyen licencelési lehetőségek vannak az Aspose.Cells-hez?**  
+A lehetőségek közé tartozik az ingyenes próbaverzió, az ideiglenes licencek vagy az előfizetés vásárlása.
+
+**Van elérhető támogatás, ha problémákba ütközöm?**  
+Segítséget találhatsz a [Aspose Fórum](https://forum.aspose.com/c/cells/9).
+
+**Az Aspose.Cells képes kezelni a különböző Excel formátumokat?**  
+Igen, számos formátumot támogat, beleértve az XLSX, XLSB és CSV fájlokat.
 
 ## Erőforrás
 

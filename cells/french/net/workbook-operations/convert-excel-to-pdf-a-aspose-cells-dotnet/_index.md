@@ -139,20 +139,20 @@ Découvrez les autres fonctionnalités d'Aspose.Cells, comme la manipulation de 
 
 ## Section FAQ
 
-1. **Comment puis-je m’assurer que mon PDF répond à des normes de conformité spécifiques ?**
-   - Utiliser `PdfSaveOptions` pour définir le niveau de conformité souhaité, tel que `PdfA1b`.
+**Comment puis-je m’assurer que mon PDF répond à des normes de conformité spécifiques ?**  
+Utiliser `PdfSaveOptions` pour définir le niveau de conformité souhaité, tel que `PdfA1b`.
 
-2. **Aspose.Cells peut-il gérer efficacement les fichiers Excel volumineux ?**
-   - Oui, Aspose.Cells est optimisé pour les performances et peut gérer efficacement les fichiers volumineux.
+**Aspose.Cells peut-il gérer efficacement les fichiers Excel volumineux ?**  
+Oui, Aspose.Cells est optimisé pour les performances et peut gérer efficacement les fichiers volumineux.
 
-3. **Une licence est-elle requise pour utiliser Aspose.Cells ?**
-   - Bien que vous puissiez commencer avec un essai gratuit, une licence est nécessaire pour bénéficier de toutes les fonctionnalités sans limitations.
+**Une licence est-elle requise pour utiliser Aspose.Cells ?**  
+Bien que vous puissiez commencer avec un essai gratuit, une licence est nécessaire pour bénéficier de toutes les fonctionnalités sans limitations.
 
-4. **Quels sont les avantages de l’utilisation de la conformité PDF/A ?**
-   - Assure l’accessibilité et la préservation à long terme en adhérant aux normes d’archivage.
+**Quels sont les avantages de l’utilisation de la conformité PDF/A ?**  
+Assure l’accessibilité et la préservation à long terme en adhérant aux normes d’archivage.
 
-5. **Comment résoudre les erreurs d’enregistrement lors de la conversion au format PDF ?**
-   - Vérifiez les chemins d'accès aux fichiers, assurez-vous de l'initialisation correcte de `Workbook` et `PdfSaveOptions`et vérifier la compatibilité de l'environnement .NET.
+**Comment résoudre les erreurs d’enregistrement lors de la conversion au format PDF ?**  
+Vérifiez les chemins d'accès aux fichiers, assurez-vous de l'initialisation correcte de `Workbook` et `PdfSaveOptions`et vérifier la compatibilité de l'environnement .NET.
 
 ## Ressources
 

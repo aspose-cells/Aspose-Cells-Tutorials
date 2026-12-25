@@ -146,16 +146,21 @@ Optimalkan kinerja saat menggunakan Aspose.Cells di .NET:
 Anda telah mempelajari cara membuat rentang bernama, menambahkan ComboBox yang ditautkan ke rentang ini, mengisi sel dengan data, membuat rumus dinamis, dan mengonfigurasi bagan menggunakan Aspose.Cells untuk .NET. Fitur-fitur ini meningkatkan interaktivitas dan efisiensi laporan Excel Anda. Jelajahi fungsi tambahan seperti pemformatan bersyarat atau tabel pivot untuk lebih memperkaya aplikasi Anda.
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells .NET-hez?** 
-   Pustaka yang memungkinkan pengembang untuk membuat, memodifikasi, dan mengelola file Excel secara terprogram.
-2. **Hogyan telepíthetem az Aspose.Cells for .NET-et?**
-   Gunakan .NET CLI atau Manajer Paket seperti yang ditunjukkan di atas.
-3. **Használhatom az Aspose.Cells-t licenc nélkül?**
-   Ya, tetapi ada batasannya. Dapatkan lisensi sementara untuk fungsionalitas penuh.
-4. **Apa itu rumus dinamis?**
-   Rumus yang menyesuaikan secara otomatis berdasarkan masukan pengguna atau perubahan data.
-5. **Bagaimana cara menautkan ComboBox ke rentang bernama di Excel menggunakan Aspose.Cells?**
-   Mengatur `InputRange` properti ComboBox ke nama rentang Anda, seperti yang ditunjukkan di atas.
+
+**Mi az Aspose.Cells .NET-hez?**  
+Pustaka yang memungkinkan pengembang untuk membuat, memodifikasi, dan mengelola file Excel secara terprogram.
+
+**Hogyan telepíthetem az Aspose.Cells for .NET-et?**  
+Gunakan .NET CLI atau Manajer Paket seperti yang ditunjukkan di atas.
+
+**Használhatom az Aspose.Cells-t licenc nélkül?**  
+Ya, tetapi ada batasannya. Dapatkan lisensi sementara untuk fungsionalitas penuh.
+
+**Apa itu rumus dinamis?**  
+Rumus yang menyesuaikan secara otomatis berdasarkan masukan pengguna atau perubahan data.
+
+**Bagaimana cara menautkan ComboBox ke rentang bernama di Excel menggunakan Aspose.Cells?**  
+Mengatur `InputRange` properti ComboBox ke nama rentang Anda, seperti yang ditunjukkan di atas.
 
 ## Erőforrás
 - [Aspose.Cells .NET dokumentációhoz](https://reference.aspose.com/cells/net/)

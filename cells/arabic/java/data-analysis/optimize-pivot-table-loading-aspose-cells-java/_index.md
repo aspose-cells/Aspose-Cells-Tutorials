@@ -132,16 +132,21 @@ wb.save(outDir + "outputParsingPivotCachedRecordsWhileLoadingExcelFile.xlsx");
 **دعوة إلى العمل**:حاول تنفيذ هذا الحل في مشاريعك وشاركنا تجربتك!
 
 ## قسم الأسئلة الشائعة
-1. **ما هو Aspose.Cells لـ Java؟**
-   - مكتبة لإنشاء ملفات Excel وتعديلها ومعالجتها برمجيًا في تطبيقات Java.
-2. **كيف أقوم بإعداد نسخة تجريبية مجانية من Aspose.Cells؟**
-   - تنزيل النسخة التجريبية من [صفحة إصدار Aspose](https://releases.aspose.com/cells/java/).
-3. **هل يمكنني استخدام Aspose.Cells لأغراض تجارية؟**
-   - نعم، بعد شراء الترخيص من خلال [بوابة شراء Aspose](https://purchase.aspose.com/buy).
-4. **أين يمكنني العثور على وثائق لـ Aspose.Cells؟**
-   - قم بزيارة [صفحة التوثيق الرسمية](https://reference.aspose.com/cells/java/).
-5. **ماذا لو واجهت مشاكل أثناء استخدام Aspose.Cells؟**
-   - اطلب الدعم في [منتدى Aspose](https://forum.aspose.com/c/cells/9) للحصول على المساعدة.
+
+**ما هو Aspose.Cells لـ Java؟**  
+مكتبة لإنشاء ملفات Excel وتعديلها ومعالجتها برمجيًا في تطبيقات Java.
+
+**كيف أقوم بإعداد نسخة تجريبية مجانية من Aspose.Cells؟**  
+تنزيل النسخة التجريبية من [صفحة إصدار Aspose](https://releases.aspose.com/cells/java/).
+
+**هل يمكنني استخدام Aspose.Cells لأغراض تجارية؟**  
+نعم، بعد شراء الترخيص من خلال [بوابة شراء Aspose](https://purchase.aspose.com/buy).
+
+**أين يمكنني العثور على وثائق لـ Aspose.Cells؟**  
+قم بزيارة [صفحة التوثيق الرسمية](https://reference.aspose.com/cells/java/).
+
+**ماذا لو واجهت مشاكل أثناء استخدام Aspose.Cells؟**  
+اطلب الدعم في [منتدى Aspose](https://forum.aspose.com/c/cells/9) للحصول على المساعدة.
 
 ## موارد
 - **التوثيق**: [توثيق Aspose.Cells لـ Java](https://reference.aspose.com/cells/java/)

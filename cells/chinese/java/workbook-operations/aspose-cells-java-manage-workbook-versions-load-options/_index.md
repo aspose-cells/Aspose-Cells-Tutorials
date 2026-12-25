@@ -146,16 +146,21 @@ workbook.save(outDir + "/outputFilterDefinedNamesWhileLoadingWorkbook.xlsx");
 下一步包括尝试不同的配置或将这些功能集成到更大的项目中。探索 [Aspose 文档](https://reference.aspose.com/cells/java/) 以获得更高级的功能。
 
 ## 常见问题解答部分
-1. **如何检查我的 Aspose.Cells 许可证是否有效？**
-   - 确保许可证文件路径设置正确并调用 `license.setLicense()` 进行验证。
-2. **我可以同时加载具有不同过滤器的多个工作簿吗？**
-   - 是的，单独配置 `LoadOptions` 根据需要为每个工作簿创建实例。
-3. **工作簿保存失败怎么办？**
-   - 验证输出目录中的文件权限并确保有足够的磁盘空间。
-4. **如何在加载时排除评论或工作表等其他元素？**
-   - 使用其他过滤器，例如 `LoadDataFilterOptions.COMMENTS` 之内 `LoadFilter`。
-5. **使用 Aspose.Cells 进行版本管理有什么好处？**
-   - 它简化了跟踪并确保了跨不同环境的兼容性。
+
+**如何检查我的 Aspose.Cells 许可证是否有效？**  
+确保许可证文件路径设置正确并调用 `license.setLicense()` 进行验证。
+
+**我可以同时加载具有不同过滤器的多个工作簿吗？**  
+是的，单独配置 `LoadOptions` 根据需要为每个工作簿创建实例。
+
+**工作簿保存失败怎么办？**  
+验证输出目录中的文件权限并确保有足够的磁盘空间。
+
+**如何在加载时排除评论或工作表等其他元素？**  
+使用其他过滤器，例如 `LoadDataFilterOptions.COMMENTS` 之内 `LoadFilter`。
+
+**使用 Aspose.Cells 进行版本管理有什么好处？**  
+它简化了跟踪并确保了跨不同环境的兼容性。
 
 ## 资源
 - [Aspose Cells 文档](https://reference.aspose.com/cells/java/)

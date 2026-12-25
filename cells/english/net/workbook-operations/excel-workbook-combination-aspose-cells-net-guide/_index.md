@@ -144,16 +144,21 @@ By following this guide, you've learned how to define, open, combine, and save m
 To further enhance your expertise, explore more features of Aspose.Cells or integrate it with other libraries for comprehensive solutions. 
 
 ## FAQ Section
-1. **What is the primary use of Aspose.Cells for .NET?**
-   - It's used to programmatically manage and manipulate Excel files within .NET applications.
-2. **Can I combine more than two workbooks at once?**
-   - Yes, you can loop through multiple `Workbook` objects and combine them sequentially.
-3. **What if the output file path doesn't exist?**
-   - Ensure the directory exists before saving or create it programmatically using `Directory.CreateDirectory(outputDir);`.
-4. **How do I handle exceptions during workbook operations?**
-   - Implement try-catch blocks around critical code sections to manage potential errors gracefully.
-5. **Are there memory management considerations when working with large workbooks?**
-   - Yes, dispose of objects promptly and consider processing in smaller batches if necessary.
+
+**What is the primary use of Aspose.Cells for .NET?**  
+It's used to programmatically manage and manipulate Excel files within .NET applications.
+
+**Can I combine more than two workbooks at once?**  
+Yes, you can loop through multiple `Workbook` objects and combine them sequentially.
+
+**What if the output file path doesn't exist?**  
+Ensure the directory exists before saving or create it programmatically using `Directory.CreateDirectory(outputDir);`.
+
+**How do I handle exceptions during workbook operations?**  
+Implement try-catch blocks around critical code sections to manage potential errors gracefully.
+
+**Are there memory management considerations when working with large workbooks?**  
+Yes, dispose of objects promptly and consider processing in smaller batches if necessary.
 
 ## Resources
 - [Aspose.Cells for .NET Documentation](https://reference.aspose.com/cells/net/)

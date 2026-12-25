@@ -130,16 +130,21 @@ Vous avez maintenant appris à identifier et à convertir des formes SmartArt en
 Essayez d’implémenter ces techniques dans vos projets et voyez comment elles rationalisent votre flux de travail !
 
 ## Section FAQ
-1. **Comment installer Aspose.Cells pour .NET ?**
-   - Utilisez le gestionnaire de packages NuGet ou l’interface de ligne de commande .NET comme indiqué ci-dessus.
-2. **Puis-je convertir plusieurs formes SmartArt à la fois ?**
-   - Oui, parcourez la boucle `Worksheet.Shapes` collection pour traiter chaque forme individuellement.
-3. **Qu'est-ce qu'une forme de groupe dans Excel ?**
-   - Une forme de groupe vous permet de traiter plusieurs éléments comme une seule unité pour une manipulation plus facile.
-4. **Comment puis-je appliquer des styles aux formes de groupe converties ?**
-   - Utilisez les méthodes de style d'Aspose.Cells après la conversion pour personnaliser les apparences.
-5. **Existe-t-il un support si je rencontre des problèmes ?**
-   - Oui, visitez le [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9) pour obtenir de l'aide.
+
+**Comment installer Aspose.Cells pour .NET ?**  
+Utilisez le gestionnaire de packages NuGet ou l’interface de ligne de commande .NET comme indiqué ci-dessus.
+
+**Puis-je convertir plusieurs formes SmartArt à la fois ?**  
+Oui, parcourez la boucle `Worksheet.Shapes` collection pour traiter chaque forme individuellement.
+
+**Qu'est-ce qu'une forme de groupe dans Excel ?**  
+Une forme de groupe vous permet de traiter plusieurs éléments comme une seule unité pour une manipulation plus facile.
+
+**Comment puis-je appliquer des styles aux formes de groupe converties ?**  
+Utilisez les méthodes de style d'Aspose.Cells après la conversion pour personnaliser les apparences.
+
+**Existe-t-il un support si je rencontre des problèmes ?**  
+Oui, visitez le [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9) pour obtenir de l'aide.
 
 ## Ressources
 - Documentation: [Référence Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

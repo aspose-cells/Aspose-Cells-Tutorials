@@ -165,16 +165,20 @@ Försök att implementera dessa lösningar i dina projekt och se hur de effektiv
 
 ## FAQ-sektion
 
-1. **Vad är fördelen med att använda Aspose.Cells för Java för Excel-operationer?**
-   - Det tillhandahåller ett robust API för att effektivt hantera komplexa kalkylbladsuppgifter.
-2. **Kan jag spara filer med andra avgränsare än ';'?**
-   - Ja, `TxtSaveOptions` tillåter anpassning av valfritt tecken som avgränsare.
-3. **Vad ska jag göra om min arbetsbok laddas långsamt?**
-   - Kontrollera storleken på din Excel-fil och överväg att optimera minnesanvändningen i ditt program.
-4. **Hur kan jag få support för Aspose.Cells Java?**
-   - Besök [Aspose Supportforum](https://forum.aspose.com/c/cells/9) för hjälp.
-5. **Finns det något sätt att hantera stora Excel-filer utan att stöta på minnesproblem?**
-   - Använd strömmande API:er och hantera resurser effektivt för att hantera större datamängder.
+**Vad är fördelen med att använda Aspose.Cells för Java för Excel-operationer?**  
+Det tillhandahåller ett robust API för att effektivt hantera komplexa kalkylbladsuppgifter.
+
+**Kan jag spara filer med andra avgränsare än ';'?**  
+Ja, `TxtSaveOptions` tillåter anpassning av valfritt tecken som avgränsare.
+
+**Vad ska jag göra om min arbetsbok laddas långsamt?**  
+Kontrollera storleken på din Excel-fil och överväg att optimera minnesanvändningen i ditt program.
+
+**Hur kan jag få support för Aspose.Cells Java?**  
+Besök [Aspose Supportforum](https://forum.aspose.com/c/cells/9) för hjälp.
+
+**Finns det något sätt att hantera stora Excel-filer utan att stöta på minnesproblem?**  
+Använd strömmande API:er och hantera resurser effektivt för att hantera större datamängder.
 
 ## Resurser
 

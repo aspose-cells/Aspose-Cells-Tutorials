@@ -126,16 +126,21 @@ Aspose.Cells를 사용할 때 성능을 최적화하는 것은 필수입니다.
 - 이 기능을 귀하의 프로젝트에 통합해보세요.
 
 ## FAQ 섹션
-1. **Java용 Aspose.Cells란 무엇인가요?**
-   - Java를 사용하여 Excel 파일을 프로그래밍 방식으로 관리하는 포괄적인 라이브러리입니다.
-2. **Aspose.Cells 라이선스는 어떻게 얻을 수 있나요?**
-   - 방문하다 [Aspose 구매 페이지](https://purchase.aspose.com/buy) 또는 해당 사이트를 통해 임시 라이센스를 요청하세요.
-3. **Aspose.Cells를 구매하지 않고도 사용할 수 있나요?**
-   - 네, 무료 체험판을 통해 기능을 평가해 보실 수 있습니다.
-4. **Aspose.Cells를 사용할 때 메모리를 어떻게 관리하나요?**
-   - 사용 `Workbook.dispose()` 효율성을 위해 필요한 데이터만 로드합니다.
-5. **HTML 교차 유형을 문자열로 변환하는 목적은 무엇입니까?**
-   - Excel 내용이 HTML 형식으로 렌더링되는 방식을 사용자 지정하는 데 도움이 됩니다.
+
+**Java용 Aspose.Cells란 무엇인가요?**  
+Java를 사용하여 Excel 파일을 프로그래밍 방식으로 관리하는 포괄적인 라이브러리입니다.
+
+**Aspose.Cells 라이선스는 어떻게 얻을 수 있나요?**  
+방문하다 [Aspose 구매 페이지](https://purchase.aspose.com/buy) 또는 해당 사이트를 통해 임시 라이센스를 요청하세요.
+
+**Aspose.Cells를 구매하지 않고도 사용할 수 있나요?**  
+네, 무료 체험판을 통해 기능을 평가해 보실 수 있습니다.
+
+**Aspose.Cells를 사용할 때 메모리를 어떻게 관리하나요?**  
+사용 `Workbook.dispose()` 효율성을 위해 필요한 데이터만 로드합니다.
+
+**HTML 교차 유형을 문자열로 변환하는 목적은 무엇입니까?**  
+Excel 내용이 HTML 형식으로 렌더링되는 방식을 사용자 지정하는 데 도움이 됩니다.
 
 ## 자원
 - [Aspose.Cells 문서](https://reference.aspose.com/cells/java/)

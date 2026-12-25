@@ -114,16 +114,21 @@ Mit Aspose.Cells für Java ist die Konvertierung von Excel-Arbeitsblättern in B
 **Nächste Schritte:** Versuchen Sie, zusätzliche Funktionen wie die Stapelverarbeitung mehrerer Blätter oder die Anpassung von Ausgabeformaten zu implementieren, um die Funktionalität Ihres Projekts zu erweitern.
 
 ## FAQ-Bereich
-1. **Was ist Aspose.Cells für Java?**
-   - Es handelt sich um eine Bibliothek, mit der Sie Excel-Dateien in Java-Anwendungen verwalten und konvertieren können.
-2. **Wie verarbeite ich große Excel-Dateien mit Aspose.Cells?**
-   - Optimieren Sie die Speichernutzung, indem Sie die Lebenszyklen von Objekten verwalten und Streaming-APIs verwenden, sofern verfügbar.
-3. **Kann ich die Bildabmessungen beim Konvertieren von Blättern in Bilder anpassen?**
-   - Ja, passen Sie die Rendering-Optionen an oder bearbeiten Sie Bilder nach Bedarf nachträglich, um den spezifischen Dimensionsanforderungen gerecht zu werden.
-4. **Welche Fehler treten häufig bei der Konvertierung auf?**
-   - Stellen Sie sicher, dass die Pfade korrekt sind, und überprüfen Sie, ob für die Verzeichnisse, die am Lesen/Schreiben von Dateien beteiligt sind, ausreichende Berechtigungen vorhanden sind.
-5. **Wie kann ich die Bildqualität verbessern?**
-   - Erhöhen Sie die DPI-Einstellungen in `ImageOrPrintOptions` aber seien Sie sich der Leistungseinbußen bewusst.
+
+**Was ist Aspose.Cells für Java?**  
+Es handelt sich um eine Bibliothek, mit der Sie Excel-Dateien in Java-Anwendungen verwalten und konvertieren können.
+
+**Wie verarbeite ich große Excel-Dateien mit Aspose.Cells?**  
+Optimieren Sie die Speichernutzung, indem Sie die Lebenszyklen von Objekten verwalten und Streaming-APIs verwenden, sofern verfügbar.
+
+**Kann ich die Bildabmessungen beim Konvertieren von Blättern in Bilder anpassen?**  
+Ja, passen Sie die Rendering-Optionen an oder bearbeiten Sie Bilder nach Bedarf nachträglich, um den spezifischen Dimensionsanforderungen gerecht zu werden.
+
+**Welche Fehler treten häufig bei der Konvertierung auf?**  
+Stellen Sie sicher, dass die Pfade korrekt sind, und überprüfen Sie, ob für die Verzeichnisse, die am Lesen/Schreiben von Dateien beteiligt sind, ausreichende Berechtigungen vorhanden sind.
+
+**Wie kann ich die Bildqualität verbessern?**  
+Erhöhen Sie die DPI-Einstellungen in `ImageOrPrintOptions` aber seien Sie sich der Leistungseinbußen bewusst.
 
 ## Ressourcen
 - [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/java/)

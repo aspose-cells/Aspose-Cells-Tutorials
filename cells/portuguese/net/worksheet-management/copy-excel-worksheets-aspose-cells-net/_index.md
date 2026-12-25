@@ -161,16 +161,20 @@ Pronto para experimentar? Implemente a solução no seu próximo projeto e veja 
 
 ## Seção de perguntas frequentes
 
-1. **Posso copiar células formatadas usando o Aspose.Cells?**
-   - Sim, a formatação das células é preservada ao copiar planilhas.
-2. **Como lidar com erros durante o carregamento de arquivos?**
-   - Certifique-se de que os caminhos dos arquivos estejam corretos e use blocos try-catch para gerenciar exceções.
-3. **É possível copiar regras de formatação condicional?**
-   - Com certeza! O Aspose.Cells suporta a cópia de todos os elementos da planilha, incluindo formatos condicionais.
-4. **Posso automatizar esse processo para vários arquivos?**
-   - Sim, você pode percorrer um diretório de pastas de trabalho e aplicar a mesma lógica programaticamente.
-5. **E se minha pasta de trabalho tiver mais de uma planilha para copiar?**
-   - Iterar sobre o `Worksheets` coleta e uso do `Copy` método em cada planilha, conforme necessário.
+**Posso copiar células formatadas usando o Aspose.Cells?**  
+Sim, a formatação das células é preservada ao copiar planilhas.
+
+**Como lidar com erros durante o carregamento de arquivos?**  
+Certifique-se de que os caminhos dos arquivos estejam corretos e use blocos try-catch para gerenciar exceções.
+
+**É possível copiar regras de formatação condicional?**  
+Com certeza! O Aspose.Cells suporta a cópia de todos os elementos da planilha, incluindo formatos condicionais.
+
+**Posso automatizar esse processo para vários arquivos?**  
+Sim, você pode percorrer um diretório de pastas de trabalho e aplicar a mesma lógica programaticamente.
+
+**E se minha pasta de trabalho tiver mais de uma planilha para copiar?**  
+Iterar sobre o `Worksheets` coleta e uso do `Copy` método em cada planilha, conforme necessário.
 
 ## Recursos
 - [Documentação do Aspose.Cells](https://reference.aspose.com/cells/net/)

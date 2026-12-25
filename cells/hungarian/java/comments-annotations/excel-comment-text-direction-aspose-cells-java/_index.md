@@ -126,16 +126,21 @@ Az Aspose.Cells és a Java használatakor vegye figyelembe a következő tippeke
 Az útmutató követésével megtanultad, hogyan manipulálhatod a szöveg irányát az Excel megjegyzésekben az Aspose.Cells for Java használatával. Ez a funkció jelentősen javítja a dokumentumok olvashatóságát, különösen többnyelvű környezetekben. Fedezz fel további Aspose.Cells funkciókat, vagy integráld a megoldásodat nagyobb rendszerekkel legközelebb!
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells Java-hoz?**
-   - Egy olyan könyvtár, amely lehetővé teszi az Excel-fájlok használatát Java-alkalmazásokban.
-2. **Meg tudom változtatni a szöveg irányát a meglévő hozzászólásokban?**
-   - Igen, a meglévő megjegyzések tulajdonságait a fent bemutatott módon módosíthatja.
-3. **Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**
-   - Használd az Aspose.Cells streamelési funkcióit, és csak a fájl szükséges részeit töltsd be a memória megtakarítása érdekében.
-4. **Mi van, ha a szöveg igazítása nem a várt módon működik?**
-   - Ellenőrizd az igazítási beállításokat, győződj meg róla, hogy helyes felsorolásokat használsz, és hogy a megjegyzés objektumra helyesen van-e hivatkozva.
-5. **Van mód arra, hogy ezt a folyamatot több fájl esetében automatizáljam?**
-   - Igen, Java-ban fájlok egy gyűjteményén iterálva ezeket a módosításokat programozottan alkalmazhatja az összes dokumentumra.
+
+**Mi az Aspose.Cells Java-hoz?**  
+Egy olyan könyvtár, amely lehetővé teszi az Excel-fájlok használatát Java-alkalmazásokban.
+
+**Meg tudom változtatni a szöveg irányát a meglévő hozzászólásokban?**  
+Igen, a meglévő megjegyzések tulajdonságait a fent bemutatott módon módosíthatja.
+
+**Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**  
+Használd az Aspose.Cells streamelési funkcióit, és csak a fájl szükséges részeit töltsd be a memória megtakarítása érdekében.
+
+**Mi van, ha a szöveg igazítása nem a várt módon működik?**  
+Ellenőrizd az igazítási beállításokat, győződj meg róla, hogy helyes felsorolásokat használsz, és hogy a megjegyzés objektumra helyesen van-e hivatkozva.
+
+**Van mód arra, hogy ezt a folyamatot több fájl esetében automatizáljam?**  
+Igen, Java-ban fájlok egy gyűjteményén iterálva ezeket a módosításokat programozottan alkalmazhatja az összes dokumentumra.
 
 ## Erőforrás
 Részletesebb információkért látogassa meg a hivatalos Aspose dokumentációt, és fedezze fel a további funkciókat:

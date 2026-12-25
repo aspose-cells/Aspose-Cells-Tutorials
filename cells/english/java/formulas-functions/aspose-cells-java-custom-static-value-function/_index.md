@@ -175,5 +175,6 @@ In this tutorial, we've explored how to extend the `AbstractCalculationEngine` i
 **Call-to-action:** Try implementing this solution in your next project and see how it can streamline your Excel processing tasks!
 
 ## FAQ Section
-1. **What is Aspose.Cells for Java?**
-   - A library that allows developers to create, modify, and convert Excel files programmatically.
+
+**What is Aspose.Cells for Java?**  
+A library that allows developers to create, modify, and convert Excel files programmatically.

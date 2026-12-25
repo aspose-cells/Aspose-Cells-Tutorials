@@ -147,16 +147,21 @@ You’ve now mastered accessing non-primitive shapes using Aspose.Cells for .NET
 Ready to dive deeper? Try implementing these solutions in your projects today!
 
 ## FAQ Section
-1. **What is a non-primitive shape in Excel?**
-   - Non-primitive shapes are complex graphics beyond basic geometric forms, allowing for intricate designs.
-2. **How do I handle large Excel files with many shapes using Aspose.Cells?**
-   - Optimize by processing shapes in batches and leveraging Aspose’s caching features.
-3. **Can non-primitive shapes be edited after being accessed through Aspose.Cells?**
-   - Yes, you can modify properties like size and position once they are accessed.
-4. **What should I do if my shape is not recognized as non-primitive?**
-   - Verify the shape type using `AutoShapeType` and ensure it's correctly defined in Excel.
-5. **Are there any limitations when accessing shapes with Aspose.Cells?**
-   - While comprehensive, Aspose.Cells may have limited support for very complex or custom graphics created outside standard tools.
+
+**What is a non-primitive shape in Excel?**  
+Non-primitive shapes are complex graphics beyond basic geometric forms, allowing for intricate designs.
+
+**How do I handle large Excel files with many shapes using Aspose.Cells?**  
+Optimize by processing shapes in batches and leveraging Aspose’s caching features.
+
+**Can non-primitive shapes be edited after being accessed through Aspose.Cells?**  
+Yes, you can modify properties like size and position once they are accessed.
+
+**What should I do if my shape is not recognized as non-primitive?**  
+Verify the shape type using `AutoShapeType` and ensure it's correctly defined in Excel.
+
+**Are there any limitations when accessing shapes with Aspose.Cells?**  
+While comprehensive, Aspose.Cells may have limited support for very complex or custom graphics created outside standard tools.
 
 ## Resources
 - [Aspose.Cells Documentation](https://reference.aspose.com/cells/net/)

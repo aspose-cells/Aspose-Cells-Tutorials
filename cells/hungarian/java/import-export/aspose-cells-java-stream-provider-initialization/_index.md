@@ -153,16 +153,21 @@ Ebben az oktatóanyagban egy egyéni adatfolyam-szolgáltató inicializálását
 Készen áll a megoldás megvalósítására? Próbálja meg még ma beállítani a Stream Providert a projektjében!
 
 ## GYIK szekció
-1. **Mi az a stream szolgáltató, és miért van szükségem rá?**
-   - A stream szolgáltató dinamikusan kezeli a fájlok kimeneti útvonalait, ami elengedhetetlen a számos fájlt kezelő alkalmazásokhoz.
-2. **Hogyan oldhatom meg a nem létrehozott fájlelérési utak problémáit?**
-   - Ellenőrizze a könyvtár jogosultságait, és győződjön meg arról, hogy a megadott elérési út `FileOutputStream` érvényes.
-3. **Szükséges manuálisan lezárni a streameket Java-ban?**
-   - Igen, a streamek lezárása segít megelőzni az erőforrás-szivárgásokat és biztosítja az adatok integritását.
-4. **Ez a megvalósítás az Excelen kívül más fájlformátumokhoz is használható?**
-   - Az Aspose.Cells kifejezetten Excel fájlokat kezel, de hasonló koncepciók vonatkoznak más könyvtárakra is.
-5. **Hogyan javítja a teljesítményt egy egyéni streamszolgáltató használata?**
-   - Optimalizálja a fájlok mentésének módját és helyét, csökkentve a lemez I/O műveleteinek számát és növelve a hatékonyságot.
+
+**Mi az a stream szolgáltató, és miért van szükségem rá?**  
+A stream szolgáltató dinamikusan kezeli a fájlok kimeneti útvonalait, ami elengedhetetlen a számos fájlt kezelő alkalmazásokhoz.
+
+**Hogyan oldhatom meg a nem létrehozott fájlelérési utak problémáit?**  
+Ellenőrizze a könyvtár jogosultságait, és győződjön meg arról, hogy a megadott elérési út `FileOutputStream` érvényes.
+
+**Szükséges manuálisan lezárni a streameket Java-ban?**  
+Igen, a streamek lezárása segít megelőzni az erőforrás-szivárgásokat és biztosítja az adatok integritását.
+
+**Ez a megvalósítás az Excelen kívül más fájlformátumokhoz is használható?**  
+Az Aspose.Cells kifejezetten Excel fájlokat kezel, de hasonló koncepciók vonatkoznak más könyvtárakra is.
+
+**Hogyan javítja a teljesítményt egy egyéni streamszolgáltató használata?**  
+Optimalizálja a fájlok mentésének módját és helyét, csökkentve a lemez I/O műveleteinek számát és növelve a hatékonyságot.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/java/)

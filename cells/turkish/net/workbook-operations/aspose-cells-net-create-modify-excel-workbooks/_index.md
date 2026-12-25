@@ -150,16 +150,21 @@ Bu kılavuzda özetlenen özellikleri ve teknikleri öğrenerek, Excel dosyalar�
 - Aspose.Cells'in güçlü API'sini kullanarak uygulamalarınızı diğer sistemlere bağlayarak entegrasyon olanaklarını keşfedin.
 
 ## SSS Bölümü
-1. **Excel hücrelerine farklı metin efektleri nasıl uygulayabilirim?**
-   - Kullanın `Style` üst simge, alt simge, kalın, italik vb. yazı tipi özelliklerini değiştirmek için nesne.
-2. **Aspose.Cells kullanarak mevcut Excel dosyalarıyla çalışmak mümkün müdür?**
-   - Evet, mevcut herhangi bir Excel dosyasını yolunu ileterek yükleyebilir ve düzenleyebilirsiniz. `Workbook` inşaatçı.
-3. **Bir çalışma kitabını kaydederken karşılaşılan yaygın sorunlar nelerdir?**
-   - Tüm yolların geçerli olduğundan ve belirtilen dizin için yazma izinlerine sahip olduğunuzdan emin olun.
-4. **Aspose.Cells'i .NET dışındaki dillerle kullanabilir miyim?**
-   - Evet, Aspose, Java, C++ ve daha fazlası için kütüphanelerinin sürümlerini sunar. Ayrıntılar için belgelerine bakın.
-5. **Büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**
-   - Bellek kullanımını etkili bir şekilde yönetmek için akış API'lerini kullanın ve veri işlemeyi optimize edin.
+
+**Excel hücrelerine farklı metin efektleri nasıl uygulayabilirim?**  
+Kullanın `Style` üst simge, alt simge, kalın, italik vb. yazı tipi özelliklerini değiştirmek için nesne.
+
+**Aspose.Cells kullanarak mevcut Excel dosyalarıyla çalışmak mümkün müdür?**  
+Evet, mevcut herhangi bir Excel dosyasını yolunu ileterek yükleyebilir ve düzenleyebilirsiniz. `Workbook` inşaatçı.
+
+**Bir çalışma kitabını kaydederken karşılaşılan yaygın sorunlar nelerdir?**  
+Tüm yolların geçerli olduğundan ve belirtilen dizin için yazma izinlerine sahip olduğunuzdan emin olun.
+
+**Aspose.Cells'i .NET dışındaki dillerle kullanabilir miyim?**  
+Evet, Aspose, Java, C++ ve daha fazlası için kütüphanelerinin sürümlerini sunar. Ayrıntılar için belgelerine bakın.
+
+**Büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**  
+Bellek kullanımını etkili bir şekilde yönetmek için akış API'lerini kullanın ve veri işlemeyi optimize edin.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/)

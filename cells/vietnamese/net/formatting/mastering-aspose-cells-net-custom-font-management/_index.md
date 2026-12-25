@@ -148,16 +148,20 @@ Bạn đã học cách thiết lập thư mục phông chữ tùy chỉnh và x�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Phải làm sao nếu phông chữ tùy chỉnh của tôi không tải được?**
-   - Đảm bảo thư mục phông chữ được chỉ định chính xác và có thể truy cập được.
-2. **Tôi có thể thay thế nhiều phông chữ cùng một lúc không?**
-   - Có, sử dụng `SetFontSubstitutes` với một loạt các lựa chọn thay thế.
-3. **Có ảnh hưởng gì đến hiệu suất khi sử dụng nhiều thư mục phông chữ không?**
-   - Giảm thiểu số lượng thư mục để có hiệu suất tối ưu.
-4. **Tôi phải xử lý các vấn đề cấp phép trong quá trình phát triển như thế nào?**
-   - Yêu cầu giấy phép tạm thời để sử dụng đầy đủ các tính năng của Aspose.Cells.
-5. **Tôi có thể quản lý phông chữ trong các ứng dụng chỉ sử dụng bộ nhớ không?**
-   - Có, sử dụng `MemoryFontSource` để tải phông chữ trực tiếp từ bộ nhớ.
+**Phải làm sao nếu phông chữ tùy chỉnh của tôi không tải được?**  
+Đảm bảo thư mục phông chữ được chỉ định chính xác và có thể truy cập được.
+
+**Tôi có thể thay thế nhiều phông chữ cùng một lúc không?**  
+Có, sử dụng `SetFontSubstitutes` với một loạt các lựa chọn thay thế.
+
+**Có ảnh hưởng gì đến hiệu suất khi sử dụng nhiều thư mục phông chữ không?**  
+Giảm thiểu số lượng thư mục để có hiệu suất tối ưu.
+
+**Tôi phải xử lý các vấn đề cấp phép trong quá trình phát triển như thế nào?**  
+Yêu cầu giấy phép tạm thời để sử dụng đầy đủ các tính năng của Aspose.Cells.
+
+**Tôi có thể quản lý phông chữ trong các ứng dụng chỉ sử dụng bộ nhớ không?**  
+Có, sử dụng `MemoryFontSource` để tải phông chữ trực tiếp từ bộ nhớ.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/cells/net/)

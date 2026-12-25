@@ -148,16 +148,20 @@ Aspose.Cells .NET kullanarak özel yazı tipi klasörlerini nasıl ayarlayacağ�
 
 ## SSS Bölümü
 
-1. **Özel yazı tiplerim yüklenmiyorsa ne yapmalıyım?**
-   - Yazı tipi dizinlerinin doğru şekilde belirtildiğinden ve erişilebilir olduğundan emin olun.
-2. **Birden fazla yazı tipini aynı anda değiştirebilir miyim?**
-   - Evet, kullan `SetFontSubstitutes` bir dizi alternatifle.
-3. **Çok sayıda font klasörü kullanmanın performans üzerinde bir etkisi var mı?**
-   - En iyi performans için dizin sayısını en aza indirin.
-4. **Geliştirme sırasında lisanslama sorunlarını nasıl çözerim?**
-   - Aspose.Cells özelliklerinin tamamını kullanmak için geçici lisans talebinde bulunun.
-5. **Yalnızca bellek kullanan uygulamalarda yazı tiplerini yönetebilir miyim?**
-   - Evet, kullan `MemoryFontSource` yazı tiplerini doğrudan bellekten yüklemek için.
+**Özel yazı tiplerim yüklenmiyorsa ne yapmalıyım?**  
+Yazı tipi dizinlerinin doğru şekilde belirtildiğinden ve erişilebilir olduğundan emin olun.
+
+**Birden fazla yazı tipini aynı anda değiştirebilir miyim?**  
+Evet, kullan `SetFontSubstitutes` bir dizi alternatifle.
+
+**Çok sayıda font klasörü kullanmanın performans üzerinde bir etkisi var mı?**  
+En iyi performans için dizin sayısını en aza indirin.
+
+**Geliştirme sırasında lisanslama sorunlarını nasıl çözerim?**  
+Aspose.Cells özelliklerinin tamamını kullanmak için geçici lisans talebinde bulunun.
+
+**Yalnızca bellek kullanan uygulamalarda yazı tiplerini yönetebilir miyim?**  
+Evet, kullan `MemoryFontSource` yazı tiplerini doğrudan bellekten yüklemek için.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/cells/net/)

@@ -221,11 +221,14 @@ workbook.Save(outputDir + "outputSettingCategoryData.xlsx");
 
 ## FAQ 섹션
 
-1. **Aspose.Cells for .NET이란 무엇인가요?**
-   - Microsoft Office를 설치하지 않고도 개발자가 Excel 문서를 프로그래밍 방식으로 조작할 수 있는 기능을 제공하는 라이브러리입니다.
-2. **Aspose.Cells를 상업용 프로젝트에 사용할 수 있나요?**
-   - 네, 하지만 Aspose 웹사이트에서 라이센스를 구매하거나 임시 라이센스를 신청해야 합니다.
-3. **Aspose.Cells는 모든 Excel 차트 유형을 지원합니까?**
-   - 네, 막대형, 선형, 원형 등 다양한 차트 유형을 지원합니다.
-4. **Aspose.Cells에는 어떤 프로그래밍 언어를 사용할 수 있나요?**
-   - 주로 C#과 VB.NET을 지원하지만 Java, Python 및 기타 언어에 대한 API도 제공합니다.
+**Aspose.Cells for .NET이란 무엇인가요?**  
+Microsoft Office를 설치하지 않고도 개발자가 Excel 문서를 프로그래밍 방식으로 조작할 수 있는 기능을 제공하는 라이브러리입니다.
+
+**Aspose.Cells를 상업용 프로젝트에 사용할 수 있나요?**  
+네, 하지만 Aspose 웹사이트에서 라이센스를 구매하거나 임시 라이센스를 신청해야 합니다.
+
+**Aspose.Cells는 모든 Excel 차트 유형을 지원합니까?**  
+네, 막대형, 선형, 원형 등 다양한 차트 유형을 지원합니다.
+
+**Aspose.Cells에는 어떤 프로그래밍 언어를 사용할 수 있나요?**  
+주로 C#과 VB.NET을 지원하지만 Java, Python 및 기타 언어에 대한 API도 제공합니다.

@@ -171,20 +171,20 @@ wb.save(dataDir + "ImplementTotallabels_out.xlsx");
 
 ## 常见问题解答部分
 
-1. **什么是 Aspose.Cells for Java？**
-   - Aspose.Cells for Java 是一个库，允许开发人员无需 Microsoft Office 即可创建、修改和转换 Excel 文件。
+**什么是 Aspose.Cells for Java？**  
+Aspose.Cells for Java 是一个库，允许开发人员无需 Microsoft Office 即可创建、修改和转换 Excel 文件。
 
-2. **如何使用 Maven 或 Gradle 安装 Aspose.Cells？**
-   - 按照上面的“设置”部分所示添加依赖项。
+**如何使用 Maven 或 Gradle 安装 Aspose.Cells？**  
+按照上面的“设置”部分所示添加依赖项。
 
-3. **我可以自定义小计标签吗？**
-   - 是的，通过在应用小计之前设置全球化设置。
+**我可以自定义小计标签吗？**  
+是的，通过在应用小计之前设置全球化设置。
 
-4. **在哪里可以下载 Aspose.Cells 的免费试用版？**
-   - 访问 [Aspose 版本](https://releases。aspose.com/cells/java/).
+**在哪里可以下载 Aspose.Cells 的免费试用版？**  
+访问 [Aspose 版本](https://releases。aspose.com/cells/java/).
 
-5. **如果我的应用程序需要处理大型 Excel 文件怎么办？**
-   - 优化您的 Java 内存管理并使用 Aspose.Cells 提供的高效数据处理方法。
+**如果我的应用程序需要处理大型 Excel 文件怎么办？**  
+优化您的 Java 内存管理并使用 Aspose.Cells 提供的高效数据处理方法。
 
 ## 资源
 

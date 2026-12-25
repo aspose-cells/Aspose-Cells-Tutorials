@@ -144,20 +144,20 @@ Podejmij działania już dziś i wdróż tę potężną funkcję w swoich projek
 
 ## Sekcja FAQ
 
-1. **Jaka jest maksymalna jakość wydruku, jaką mogę ustawić?**
-   - Można ustawić rozdzielczość do 600 dpi, co pozwala na uzyskanie dokumentów o wysokiej rozdzielczości i szczegółowych danych.
+**Jaka jest maksymalna jakość wydruku, jaką mogę ustawić?**  
+Można ustawić rozdzielczość do 600 dpi, co pozwala na uzyskanie dokumentów o wysokiej rozdzielczości i szczegółowych danych.
 
-2. **Czy mogę używać Aspose.Cells bez zakupu licencji?**
-   - Tak, możesz zacząć od bezpłatnego okresu próbnego lub licencji tymczasowej, ale wiążą się z tym ograniczenia dotyczące funkcji i czasu użytkowania.
+**Czy mogę używać Aspose.Cells bez zakupu licencji?**  
+Tak, możesz zacząć od bezpłatnego okresu próbnego lub licencji tymczasowej, ale wiążą się z tym ograniczenia dotyczące funkcji i czasu użytkowania.
 
-3. **Jak wydajnie obsługiwać duże pliki Excela w środowisku .NET przy użyciu Aspose.Cells?**
-   - Wykorzystuj efektywne techniki zarządzania pamięcią, takie jak usuwanie obiektów i przetwarzanie strumieniowe, w celu optymalizacji wydajności.
+**Jak wydajnie obsługiwać duże pliki Excela w środowisku .NET przy użyciu Aspose.Cells?**  
+Wykorzystuj efektywne techniki zarządzania pamięcią, takie jak usuwanie obiektów i przetwarzanie strumieniowe, w celu optymalizacji wydajności.
 
-4. **Czy są obsługiwane inne formaty plików oprócz Excela?**
-   - Tak, Aspose.Cells obsługuje różne formaty, w tym CSV, JSON, PDF i inne.
+**Czy są obsługiwane inne formaty plików oprócz Excela?**  
+Tak, Aspose.Cells obsługuje różne formaty, w tym CSV, JSON, PDF i inne.
 
-5. **Czy mogę programowo modyfikować ustawienia drukowania w istniejących plikach?**
-   - Oczywiście! Możesz załadować istniejący skoroszyt i dostosować jego jakość wydruku, jak pokazano powyżej.
+**Czy mogę programowo modyfikować ustawienia drukowania w istniejących plikach?**  
+Oczywiście! Możesz załadować istniejący skoroszyt i dostosować jego jakość wydruku, jak pokazano powyżej.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/)

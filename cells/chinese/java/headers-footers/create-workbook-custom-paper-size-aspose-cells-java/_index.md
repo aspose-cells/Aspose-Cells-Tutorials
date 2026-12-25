@@ -146,16 +146,21 @@ import com.aspose.cells.Workbook;
 为了进一步探索 Aspose.Cells 的功能，深入研究 [文档](https://reference.aspose.com/cells/java/) 或者尝试不同的配置以满足您的需要。
 
 ## 常见问题解答部分
-1. **如何更改默认纸张尺寸？**
-   - 使用 `customPaperSize()` PageSetup 类中的方法。
-2. **Aspose.Cells 能有效处理大型 Excel 文件吗？**
-   - 是的，它专为处理具有优化性能的大型数据集而设计。
-3. **使用 Aspose.Cells 是否需要许可证？**
-   - 可以免费试用；但是，商业使用需要许可证。
-4. **如何使用 Java 将 Excel 文件转换为 PDF？**
-   - 利用 `save()` 方法 `SaveFormat。PDF`.
-5. **设置自定义纸张尺寸时有哪些常见问题？**
-   - 确保尺寸与打印机功能相符并检查您的环境设置。
+
+**如何更改默认纸张尺寸？**  
+使用 `customPaperSize()` PageSetup 类中的方法。
+
+**Aspose.Cells 能有效处理大型 Excel 文件吗？**  
+是的，它专为处理具有优化性能的大型数据集而设计。
+
+**使用 Aspose.Cells 是否需要许可证？**  
+可以免费试用；但是，商业使用需要许可证。
+
+**如何使用 Java 将 Excel 文件转换为 PDF？**  
+利用 `save()` 方法 `SaveFormat。PDF`.
+
+**设置自定义纸张尺寸时有哪些常见问题？**  
+确保尺寸与打印机功能相符并检查您的环境设置。
 
 ## 资源
 - [文档](https://reference.aspose.com/cells/java/)

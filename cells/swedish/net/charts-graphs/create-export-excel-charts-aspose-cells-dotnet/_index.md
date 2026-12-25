@@ -192,20 +192,20 @@ Experimentera med fler diagramstilar och utforska andra funktioner i Aspose.Cell
 
 ## FAQ-sektion
 
-1. **Hur installerar jag Aspose.Cells för .NET?**
-   - Använd NuGet Package Manager eller .NET CLI enligt beskrivningen i installationsavsnittet.
+**Hur installerar jag Aspose.Cells för .NET?**  
+Använd NuGet Package Manager eller .NET CLI enligt beskrivningen i installationsavsnittet.
 
-2. **Kan jag exportera diagram till andra format än bilder och PDF?**
-   - Ja, du kan utforska ytterligare exportalternativ som finns i Aspose.Cells-dokumentationen.
+**Kan jag exportera diagram till andra format än bilder och PDF?**  
+Ja, du kan utforska ytterligare exportalternativ som finns i Aspose.Cells-dokumentationen.
 
-3. **Vilka diagramtyper stöds av Aspose.Cells?**
-   - Aspose.Cells stöder ett brett utbud av diagramtyper, från enkla stapeldiagram till komplexa 3D-visualiseringar.
+**Vilka diagramtyper stöds av Aspose.Cells?**  
+Aspose.Cells stöder ett brett utbud av diagramtyper, från enkla stapeldiagram till komplexa 3D-visualiseringar.
 
-4. **Är det möjligt att anpassa utseendet på diagram?**
-   - Absolut! Aspose.Cells erbjuder omfattande anpassningsmöjligheter för diagramstilar och format.
+**Är det möjligt att anpassa utseendet på diagram?**  
+Absolut! Aspose.Cells erbjuder omfattande anpassningsmöjligheter för diagramstilar och format.
 
-5. **Hur felsöker jag renderingsproblem med diagram?**
-   - Se till att dina data är korrekt formaterade och kontrollera inställningarna för bildrendering för kvalitetsjusteringar.
+**Hur felsöker jag renderingsproblem med diagram?**  
+Se till att dina data är korrekt formaterade och kontrollera inställningarna för bildrendering för kvalitetsjusteringar.
 
 ## Resurser
 

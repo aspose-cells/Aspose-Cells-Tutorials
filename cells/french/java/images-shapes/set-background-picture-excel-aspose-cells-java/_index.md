@@ -136,16 +136,21 @@ Dans ce tutoriel, nous avons découvert comment définir une image d'arrière-pl
 **Prochaines étapes**: Explorez d'autres options de personnalisation avec Aspose.Cells ou essayez d'intégrer cette fonctionnalité dans vos projets existants.
 
 ## Section FAQ
-1. **Comment utiliser Aspose.Cells pour les fichiers Excel volumineux ?**
-   - Optimisez l'utilisation de la mémoire en utilisant `Workbook` objets de manière efficace et en minimisant la taille des images.
-2. **Puis-je définir une image d’arrière-plan sur plusieurs feuilles de calcul à la fois ?**
-   - Oui, parcourez la collection de feuilles de calcul et appliquez les images selon vos besoins.
-3. **Quels formats sont pris en charge pour les images d’arrière-plan ?**
-   - Les formats d'image courants tels que PNG, JPEG et BMP sont pris en charge.
-4. **Comment résoudre les erreurs dans Aspose.Cells Java ?**
-   - Vérifiez les journaux et assurez-vous que votre environnement répond à toutes les exigences de configuration.
-5. **Existe-t-il une limite à la taille du fichier Excel lors de l'utilisation d'Aspose.Cells ?**
-   - Bien que les performances puissent se dégrader avec des fichiers très volumineux, il n'existe aucune limite stricte ; optimisez pour de meilleurs résultats.
+
+**Comment utiliser Aspose.Cells pour les fichiers Excel volumineux ?**  
+Optimisez l'utilisation de la mémoire en utilisant `Workbook` objets de manière efficace et en minimisant la taille des images.
+
+**Puis-je définir une image d’arrière-plan sur plusieurs feuilles de calcul à la fois ?**  
+Oui, parcourez la collection de feuilles de calcul et appliquez les images selon vos besoins.
+
+**Quels formats sont pris en charge pour les images d’arrière-plan ?**  
+Les formats d'image courants tels que PNG, JPEG et BMP sont pris en charge.
+
+**Comment résoudre les erreurs dans Aspose.Cells Java ?**  
+Vérifiez les journaux et assurez-vous que votre environnement répond à toutes les exigences de configuration.
+
+**Existe-t-il une limite à la taille du fichier Excel lors de l'utilisation d'Aspose.Cells ?**  
+Bien que les performances puissent se dégrader avec des fichiers très volumineux, il n'existe aucune limite stricte ; optimisez pour de meilleurs résultats.
 
 ## Ressources
 - [Documentation Java d'Aspose.Cells](https://reference.aspose.com/cells/java/)

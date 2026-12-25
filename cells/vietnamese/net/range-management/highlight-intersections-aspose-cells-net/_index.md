@@ -139,16 +139,20 @@ Bây giờ bạn đã thành thạo cách phát hiện và làm nổi bật các
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Cells là gì?**
-   - Một thư viện để quản lý các tệp Excel theo chương trình trong môi trường .NET.
-2. **Làm thế nào để cài đặt Aspose.Cells?**
-   - Sử dụng NuGet Package Manager hoặc .NET CLI như đã trình bày.
-3. **Phương pháp này có thể xử lý được các bảng tính Excel lớn không?**
-   - Có, với khả năng quản lý bộ nhớ phù hợp và xử lý phạm vi hiệu quả.
-4. **Có những tùy chọn kiểu dáng nào?**
-   - Tùy chỉnh bằng cách sử dụng nhiều thuộc tính khác nhau như `ForegroundColor`, `PatternType`, vân vân.
-5. **Aspose.Cells có miễn phí sử dụng không?**
-   - Có phiên bản dùng thử; để sử dụng lâu dài, cần phải mua giấy phép.
+**Aspose.Cells là gì?**  
+Một thư viện để quản lý các tệp Excel theo chương trình trong môi trường .NET.
+
+**Làm thế nào để cài đặt Aspose.Cells?**  
+Sử dụng NuGet Package Manager hoặc .NET CLI như đã trình bày.
+
+**Phương pháp này có thể xử lý được các bảng tính Excel lớn không?**  
+Có, với khả năng quản lý bộ nhớ phù hợp và xử lý phạm vi hiệu quả.
+
+**Có những tùy chọn kiểu dáng nào?**  
+Tùy chỉnh bằng cách sử dụng nhiều thuộc tính khác nhau như `ForegroundColor`, `PatternType`, vân vân.
+
+**Aspose.Cells có miễn phí sử dụng không?**  
+Có phiên bản dùng thử; để sử dụng lâu dài, cần phải mua giấy phép.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/)

@@ -137,16 +137,21 @@ Ora hai imparato come aggiungere una firma digitale a un file Excel già firmato
 Pronti a mettere a frutto le vostre competenze? Provate a implementare questa soluzione nel vostro prossimo progetto!
 
 ## Sezione FAQ
-1. **Che cos'è una firma digitale nei file Excel?**
-   - Una firma digitale conferma l'autenticità e l'integrità di un file Excel, in modo simile alla firma digitale dei documenti.
-2. **Posso rimuovere o modificare le firme esistenti con Aspose.Cells?**
-   - Aspose.Cells consente di gestire le firme, ma non di rimuoverle direttamente; consente invece di firmare nuovamente il documento, se necessario.
-3. **Quanto è sicuro il processo di firma digitale in Aspose.Cells?**
-   - Utilizza metodi di crittografia standard del settore per garantire un elevato livello di sicurezza.
-4. **Quali sono alcuni problemi comuni quando si aggiungono firme digitali?**
-   - Percorsi di certificati o password errati possono causare errori di autenticazione.
-5. **Posso usare Aspose.Cells gratuitamente?**
-   - Sì, è disponibile una prova gratuita; tuttavia, per l'uso commerciale è richiesta una licenza.
+
+**Che cos'è una firma digitale nei file Excel?**  
+Una firma digitale conferma l'autenticità e l'integrità di un file Excel, in modo simile alla firma digitale dei documenti.
+
+**Posso rimuovere o modificare le firme esistenti con Aspose.Cells?**  
+Aspose.Cells consente di gestire le firme, ma non di rimuoverle direttamente; consente invece di firmare nuovamente il documento, se necessario.
+
+**Quanto è sicuro il processo di firma digitale in Aspose.Cells?**  
+Utilizza metodi di crittografia standard del settore per garantire un elevato livello di sicurezza.
+
+**Quali sono alcuni problemi comuni quando si aggiungono firme digitali?**  
+Percorsi di certificati o password errati possono causare errori di autenticazione.
+
+**Posso usare Aspose.Cells gratuitamente?**  
+Sì, è disponibile una prova gratuita; tuttavia, per l'uso commerciale è richiesta una licenza.
 
 ## Risorse
 - [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/net/)

@@ -139,16 +139,21 @@ Genom den här handledningen har du lärt dig hur du laddar arbetsböcker från 
 För att utforska Aspose.Cells ytterligare, överväg att dyka ner i dess omfattande dokumentation eller experimentera med mer avancerade funktioner som datamanipulation och diagram. Nästa steg kan vara att integrera dessa färdigheter i en större applikation eller optimera befintliga arbetsflöden.
 
 ## FAQ-sektion
-1. **Vad är Aspose.Cells för Java?**
-   - Ett kraftfullt bibliotek för att hantera Excel-filer programmatiskt i Java-applikationer.
-2. **Hur konfigurerar jag Aspose.Cells i mitt projekt?**
-   - Använd Maven eller Gradle för att inkludera beroendet och konfigurera ditt projekt därefter.
-3. **Kan jag använda Aspose.Cells utan att köpa en licens?**
-   - Ja, du kan börja med en gratis provlicens som finns tillgänglig på deras webbplats.
-4. **Hur kontrollerar jag om ett kalkylblads pappersstorlek är automatisk?**
-   - Använd `isAutomaticPaperSize()` metod från `PageSetup` klass av en `Worksheet`.
-5. **Vilka är vanliga problem när man använder Aspose.Cells för Java?**
-   - Felaktiga filsökvägar, saknade beroenden och felaktig hantering av resurser.
+
+**Vad är Aspose.Cells för Java?**  
+Ett kraftfullt bibliotek för att hantera Excel-filer programmatiskt i Java-applikationer.
+
+**Hur konfigurerar jag Aspose.Cells i mitt projekt?**  
+Använd Maven eller Gradle för att inkludera beroendet och konfigurera ditt projekt därefter.
+
+**Kan jag använda Aspose.Cells utan att köpa en licens?**  
+Ja, du kan börja med en gratis provlicens som finns tillgänglig på deras webbplats.
+
+**Hur kontrollerar jag om ett kalkylblads pappersstorlek är automatisk?**  
+Använd `isAutomaticPaperSize()` metod från `PageSetup` klass av en `Worksheet`.
+
+**Vilka är vanliga problem när man använder Aspose.Cells för Java?**  
+Felaktiga filsökvägar, saknade beroenden och felaktig hantering av resurser.
 
 ## Resurser
 För mer information, utforska dessa resurser:

@@ -158,16 +158,21 @@ Este tutorial le guiará en la lectura y apertura de archivos de Excel, así com
 Explore funciones avanzadas como la manipulación de datos, el formato de celdas o la integración con bases de datos. Consulte la documentación completa para descubrir funcionalidades adicionales que pueden optimizar aún más sus proyectos.
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo puedo manejar archivos grandes de Excel de manera eficiente?**
-   - Utilice técnicas de transmisión y optimice el uso de la memoria mediante la eliminación adecuada de objetos.
-2. **¿Puedo usar Aspose.Cells tanto para aplicaciones .NET Framework como Core?**
-   - Sí, admite varias versiones de .NET, incluidas las aplicaciones Core y Framework.
-3. **¿Cuál es la diferencia entre una licencia temporal y una compra completa?**
-   - Una licencia temporal ofrece evaluación de funciones sin limitaciones por un tiempo limitado, mientras que la compra otorga acceso permanente con soporte oficial.
-4. **¿Hay alguna manera de dar formato a las celdas al agregar nuevas hojas?**
-   - Aspose.Cells proporciona opciones de estilo integrales detalladas en la documentación.
-5. **¿Cómo puedo asegurarme de que mi aplicación gestione correctamente los permisos de archivos?**
-   - Implemente el manejo de excepciones en torno a las operaciones de archivos y verifique los permisos de directorio durante la configuración.
+
+**¿Cómo puedo manejar archivos grandes de Excel de manera eficiente?**  
+Utilice técnicas de transmisión y optimice el uso de la memoria mediante la eliminación adecuada de objetos.
+
+**¿Puedo usar Aspose.Cells tanto para aplicaciones .NET Framework como Core?**  
+Sí, admite varias versiones de .NET, incluidas las aplicaciones Core y Framework.
+
+**¿Cuál es la diferencia entre una licencia temporal y una compra completa?**  
+Una licencia temporal ofrece evaluación de funciones sin limitaciones por un tiempo limitado, mientras que la compra otorga acceso permanente con soporte oficial.
+
+**¿Hay alguna manera de dar formato a las celdas al agregar nuevas hojas?**  
+Aspose.Cells proporciona opciones de estilo integrales detalladas en la documentación.
+
+**¿Cómo puedo asegurarme de que mi aplicación gestione correctamente los permisos de archivos?**  
+Implemente el manejo de excepciones en torno a las operaciones de archivos y verifique los permisos de directorio durante la configuración.
 
 ## Recursos
 Para mayor exploración y soporte:

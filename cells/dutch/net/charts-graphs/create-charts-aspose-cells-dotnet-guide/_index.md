@@ -178,16 +178,21 @@ Deze tutorial biedt een stapsgewijze handleiding voor het maken en beheren van g
 **Volgende stappen:** Experimenteer met verschillende grafiekstijlen en integreer Aspose.Cells in grotere projecten om het volledige potentieel ervan te benutten.
 
 ## FAQ-sectie
-1. **Welke andere grafiektypen ondersteunt Aspose.Cells?**
-   - Aspose.Cells ondersteunt verschillende diagramtypen, waaronder staafdiagrammen, lijndiagrammen, cirkeldiagrammen, spreidingsdiagrammen en meer.
-2. **Kan ik bestaande grafieken in een Excel-bestand wijzigen met Aspose.Cells?**
-   - Ja, u kunt bestaande grafieken openen en wijzigen door de werkmap te laden en de `Charts` verzameling.
-3. **Is het mogelijk om grafiekupdates te automatiseren met dynamische gegevens?**
-   - Absoluut! Je kunt gegevensbronnen voor grafieken programmatisch bijwerken om wijzigingen in realtime weer te geven.
-4. **Hoe kan ik grote datasets verwerken zonder dat de prestaties verslechteren?**
-   - Optimaliseer door het aantal zichtbare rijen/kolommen te beperken en efficiënt geheugenbeheer toe te passen.
-5. **Kan Aspose.Cells gebruikt worden voor zowel .NET Framework als .NET Core toepassingen?**
-   - Ja, het is compatibel met beide platforms en biedt flexibiliteit in verschillende omgevingen.
+
+**Welke andere grafiektypen ondersteunt Aspose.Cells?**  
+Aspose.Cells ondersteunt verschillende diagramtypen, waaronder staafdiagrammen, lijndiagrammen, cirkeldiagrammen, spreidingsdiagrammen en meer.
+
+**Kan ik bestaande grafieken in een Excel-bestand wijzigen met Aspose.Cells?**  
+Ja, u kunt bestaande grafieken openen en wijzigen door de werkmap te laden en de `Charts` verzameling.
+
+**Is het mogelijk om grafiekupdates te automatiseren met dynamische gegevens?**  
+Absoluut! Je kunt gegevensbronnen voor grafieken programmatisch bijwerken om wijzigingen in realtime weer te geven.
+
+**Hoe kan ik grote datasets verwerken zonder dat de prestaties verslechteren?**  
+Optimaliseer door het aantal zichtbare rijen/kolommen te beperken en efficiënt geheugenbeheer toe te passen.
+
+**Kan Aspose.Cells gebruikt worden voor zowel .NET Framework als .NET Core toepassingen?**  
+Ja, het is compatibel met beide platforms en biedt flexibiliteit in verschillende omgevingen.
 
 ## Bronnen
 - **Documentatie:** Ontdek meer op [Officiële documentatie van Aspose](https://docs.aspose.com/cells/net/).

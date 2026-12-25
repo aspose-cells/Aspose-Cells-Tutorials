@@ -77,24 +77,6 @@ Sí, puede insertar imágenes o íconos en los mensajes de error para hacerlos v
 
 Sí, Aspose.Cells para Java le permite validar datos en múltiples celdas y definir mensajes de error para cada regla de validación.
 
-## Conclusión
-
-Los mensajes de error de validación de datos son esenciales para mejorar la experiencia del usuario y la calidad de los datos en sus aplicaciones. Con Aspose.Cells para Java, puede crear y personalizar fácilmente estos mensajes para proporcionar información valiosa a los usuarios.
-
-## Preguntas frecuentes
-
-### ¿Cómo puedo personalizar aún más los mensajes de error?
-
-Puede formatear mensajes de error utilizando etiquetas HTML, agregar información específica del contexto e incluso localizar mensajes para diferentes idiomas.
-
-### ¿Puedo utilizar iconos o imágenes en los mensajes de error?
-
-Sí, puede insertar imágenes o íconos en los mensajes de error para hacerlos visualmente más atractivos e informativos.
-
-### ¿Es posible validar datos en múltiples celdas simultáneamente?
-
-Sí, Aspose.Cells para Java le permite validar datos en múltiples celdas y definir mensajes de error para cada regla de validación.
-
 ### ¿Puedo automatizar la generación de mensajes de error de validación de datos?
 
 Sí, puede automatizar el proceso de generación de mensajes de error basados en reglas de validación específicas utilizando Aspose.Cells para Java.
@@ -102,3 +84,7 @@ Sí, puede automatizar el proceso de generación de mensajes de error basados en
 ### ¿Cómo puedo gestionar con elegancia los errores de validación en mi aplicación?
 
 Puede detectar errores de validación y mostrar mensajes de error personalizados a los usuarios, guiándolos para corregir sus entradas.
+
+## Conclusión
+
+Los mensajes de error de validación de datos son esenciales para mejorar la experiencia del usuario y la calidad de los datos en sus aplicaciones. Con Aspose.Cells para Java, puede crear y personalizar fácilmente estos mensajes para proporcionar información valiosa a los usuarios.

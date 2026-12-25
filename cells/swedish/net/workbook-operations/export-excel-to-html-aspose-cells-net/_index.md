@@ -133,16 +133,21 @@ Redo att testa det? Implementera dessa steg i ditt projekt och se skillnaden!
 ## FAQ-sektion
 
 ### Vanliga frågor
-1. **Hur kan jag få en tillfällig licens för Aspose.Cells?**
-   - Besök [Sida för tillfällig licens](https://purchase.aspose.com/temporary-license/) på Asposes hemsida.
-2. **Kan jag exportera flera Excel-filer samtidigt?**
-   - Ja, loopa igenom din filsamling och tillämpa samma logik på varje arbetsbok.
-3. **Vad ska jag göra om min HTML-utdata inte är som förväntat?**
-   - Verifiera att `ExportFrameScriptsAndProperties` är satt till falskt och kontrollera katalogsökvägarna för fel.
-4. **Finns det några begränsningar med att använda Aspose.Cells för .NET?**
-   - Även om det är kraftfullt, se till att du granskar bibliotekets dokumentation för specifika funktionsbegränsningar.
-5. **Hur kan jag integrera den här lösningen i en större applikation?**
-   - Överväg att kapsla in din logik i en serviceklass och integrera den via beroendeinjektion.
+
+**Hur kan jag få en tillfällig licens för Aspose.Cells?**  
+Besök [Sida för tillfällig licens](https://purchase.aspose.com/temporary-license/) på Asposes hemsida.
+
+**Kan jag exportera flera Excel-filer samtidigt?**  
+Ja, loopa igenom din filsamling och tillämpa samma logik på varje arbetsbok.
+
+**Vad ska jag göra om min HTML-utdata inte är som förväntat?**  
+Verifiera att `ExportFrameScriptsAndProperties` är satt till falskt och kontrollera katalogsökvägarna för fel.
+
+**Finns det några begränsningar med att använda Aspose.Cells för .NET?**  
+Även om det är kraftfullt, se till att du granskar bibliotekets dokumentation för specifika funktionsbegränsningar.
+
+**Hur kan jag integrera den här lösningen i en större applikation?**  
+Överväg att kapsla in din logik i en serviceklass och integrera den via beroendeinjektion.
 
 ## Resurser
 - [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/)

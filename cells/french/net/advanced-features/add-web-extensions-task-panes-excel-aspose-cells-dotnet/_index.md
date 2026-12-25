@@ -174,20 +174,20 @@ Vous savez désormais comment enrichir vos classeurs Excel avec des extensions w
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'une extension Web dans Excel ?**
-   - Une extension Web intègre un site Web ou une application externe dans un classeur Excel, permettant aux utilisateurs d'accéder à des fonctionnalités supplémentaires sans quitter Excel.
+**Qu'est-ce qu'une extension Web dans Excel ?**  
+Une extension Web intègre un site Web ou une application externe dans un classeur Excel, permettant aux utilisateurs d'accéder à des fonctionnalités supplémentaires sans quitter Excel.
 
-2. **Comment obtenir une licence pour Aspose.Cells ?**
-   - Demandez une licence temporaire via le [Permis temporaire](https://purchase.aspose.com/temporary-license/) page. Pour acheter une licence complète, visitez [Acheter Aspose](https://purchase.aspose.com/buy).
+**Comment obtenir une licence pour Aspose.Cells ?**  
+Demandez une licence temporaire via le [Permis temporaire](https://purchase.aspose.com/temporary-license/) page. Pour acheter une licence complète, visitez [Acheter Aspose](https://purchase.aspose.com/buy).
 
-3. **Puis-je ajouter plusieurs volets de tâches à un classeur ?**
-   - Oui, vous pouvez ajouter plusieurs volets de tâches et les configurer indépendamment pour différentes extensions Web.
+**Puis-je ajouter plusieurs volets de tâches à un classeur ?**  
+Oui, vous pouvez ajouter plusieurs volets de tâches et les configurer indépendamment pour différentes extensions Web.
 
-4. **Existe-t-il des limitations lors de l’utilisation d’Aspose.Cells pour .NET ?**
-   - Bien qu'Aspose.Cells offre des fonctionnalités étendues, il nécessite une licence appropriée pour bénéficier de toutes les fonctionnalités au-delà de la période d'essai.
+**Existe-t-il des limitations lors de l’utilisation d’Aspose.Cells pour .NET ?**  
+Bien qu'Aspose.Cells offre des fonctionnalités étendues, il nécessite une licence appropriée pour bénéficier de toutes les fonctionnalités au-delà de la période d'essai.
 
-5. **Comment résoudre les problèmes de visibilité du volet Office ?**
-   - Assurer `IsVisible` est défini sur vrai et vérifiez que votre version Excel prend en charge les volets de tâches.
+**Comment résoudre les problèmes de visibilité du volet Office ?**  
+Assurer `IsVisible` est défini sur vrai et vérifiez que votre version Excel prend en charge les volets de tâches.
 
 ## Ressources
 

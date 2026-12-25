@@ -147,16 +147,21 @@ Most már elsajátítottad a cellák szétválasztásának folyamatát az Aspose
 Készen állsz arra, hogy továbbfejleszd a képességeidet? Próbáld ki ezt a megoldást a következő projektedben!
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells elsődleges felhasználása Java-ban?**
-   - Excel-fájlok programozott olvasására, írására és kezelésére szolgál.
-2. **Egyszerre szétválaszthatom az összes cellát?**
-   - Igen, az összes egyesített cellaterületen iterációval, ahogy az ebben az útmutatóban látható.
-3. **Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**
-   - Optimalizálja a memóriahasználatot az adatok kisebb szegmensekben történő feldolgozásával.
-4. **Szükséges licenc az Aspose.Cells Java használatához?**
-   - Ingyenes próbaverzió érhető el; széleskörű használathoz azonban licenc beszerzése ajánlott.
-5. **Hol találok további forrásokat az Aspose.Cells-szel kapcsolatban?**
-   - Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/java/) átfogó útmutatókért és példákért.
+
+**Mi az Aspose.Cells elsődleges felhasználása Java-ban?**  
+Excel-fájlok programozott olvasására, írására és kezelésére szolgál.
+
+**Egyszerre szétválaszthatom az összes cellát?**  
+Igen, az összes egyesített cellaterületen iterációval, ahogy az ebben az útmutatóban látható.
+
+**Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**  
+Optimalizálja a memóriahasználatot az adatok kisebb szegmensekben történő feldolgozásával.
+
+**Szükséges licenc az Aspose.Cells Java használatához?**  
+Ingyenes próbaverzió érhető el; széleskörű használathoz azonban licenc beszerzése ajánlott.
+
+**Hol találok további forrásokat az Aspose.Cells-szel kapcsolatban?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/java/) átfogó útmutatókért és példákért.
 
 ## Erőforrás
 - **Dokumentáció:** Részletes útmutatók megtekintése itt: [Aspose dokumentáció](https://reference.aspose.com/cells/java/).

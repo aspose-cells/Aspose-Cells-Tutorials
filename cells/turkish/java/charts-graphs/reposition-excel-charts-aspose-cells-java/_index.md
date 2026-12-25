@@ -152,16 +152,21 @@ Bu eğitimde, Aspose.Cells for Java kullanarak Excel çalışma kitabındaki gra
 **Sonraki Adımlar:** Aspose.Cells tarafından sunulan diğer grafik düzenleme özelliklerini deneyin veya birden fazla sayfayı yönetme veya tüm iş akışlarını otomatikleştirme gibi farklı senaryolardaki yeteneklerini keşfedin.
 
 ## SSS Bölümü
-1. **Maven/Gradle dışındaki projeler için Aspose.Cells'i nasıl kurarım?**
-   - JAR'ı şuradan indirin: [Aspose İndirmeleri](https://releases.aspose.com/cells/java/) ve bunu projenizin derleme yoluna manuel olarak ekleyin.
-2. **Bir çalışma kitabındaki birden fazla grafiği yeniden konumlandırabilir miyim?**
-   - Evet, tekrarla `worksheet.getCharts()` Her bir grafiğe ayrı ayrı erişip değişiklik yapabilirsiniz.
-3. **Excel dosyam şifreyle korunuyorsa ne olur?**
-   - Dosyayı yüklemeden önce kilidini açmak için Aspose.Cells'in şifre çözme özelliklerini kullanın.
-4. **CSV veya XLSX gibi diğer dosya formatları için destek var mı?**
-   - Evet, Aspose.Cells çeşitli dosya biçimlerini destekler; her tür için doğru yükleme seçeneklerini kullandığınızdan emin olun.
-5. **Daha gelişmiş grafik manipülasyon tekniklerini nerede bulabilirim?**
-   - Çıkış yapmak [Aspose'un kapsamlı dokümantasyonu](https://reference.aspose.com/cells/java/) ve ek bilgiler için topluluk forumlarını keşfedin.
+
+**Maven/Gradle dışındaki projeler için Aspose.Cells'i nasıl kurarım?**  
+JAR'ı şuradan indirin: [Aspose İndirmeleri](https://releases.aspose.com/cells/java/) ve bunu projenizin derleme yoluna manuel olarak ekleyin.
+
+**Bir çalışma kitabındaki birden fazla grafiği yeniden konumlandırabilir miyim?**  
+Evet, tekrarla `worksheet.getCharts()` Her bir grafiğe ayrı ayrı erişip değişiklik yapabilirsiniz.
+
+**Excel dosyam şifreyle korunuyorsa ne olur?**  
+Dosyayı yüklemeden önce kilidini açmak için Aspose.Cells'in şifre çözme özelliklerini kullanın.
+
+**CSV veya XLSX gibi diğer dosya formatları için destek var mı?**  
+Evet, Aspose.Cells çeşitli dosya biçimlerini destekler; her tür için doğru yükleme seçeneklerini kullandığınızdan emin olun.
+
+**Daha gelişmiş grafik manipülasyon tekniklerini nerede bulabilirim?**  
+Çıkış yapmak [Aspose'un kapsamlı dokümantasyonu](https://reference.aspose.com/cells/java/) ve ek bilgiler için topluluk forumlarını keşfedin.
 
 ## Kaynaklar
 - **Belgeleme**: Ayrıntılı kılavuzları keşfedin [Aspose Belgeleri](https://reference.aspose.com/cells/java/).

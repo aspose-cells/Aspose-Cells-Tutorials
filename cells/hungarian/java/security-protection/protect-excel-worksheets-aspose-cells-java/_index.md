@@ -177,16 +177,20 @@ Ebben az oktatóanyagban azt vizsgáltuk meg, hogyan használható az Aspose.Cel
 
 ## GYIK szekció
 
-1. **Hogyan tudom megváltoztatni az Aspose.Cells verzióját Mavenben?**
-   - Frissítse a `<version>` címke a `pom.xml`.
-2. **Korlátozhatok csak bizonyos műveleteket egy munkalapon?**
-   - Igen, az Aspose.Cells lehetővé teszi az egyes műveletekhez tartozó jogosultságok testreszabását.
-3. **Mit tegyek, ha a védelmi beállítások nem a várt módon érvényesülnek?**
-   - A munkafüzet mentése előtt győződjön meg arról, hogy minden védelmi metódus meghívásra került, és ellenőrizze a fájlok elérési útját.
-4. **Vannak-e korlátozások az Aspose.Cells Java-val való használatára?**
-   - Bár nagy teljesítményű, győződjön meg róla, hogy a rendszer megfelel a nagy fájlok memóriakövetelményeinek.
-5. **Hogyan kaphatok támogatást, ha problémákba ütközöm?**
-   - Látogatás [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9) közösségi és szakértői segítségért.
+**Hogyan tudom megváltoztatni az Aspose.Cells verzióját Mavenben?**  
+Frissítse a `<version>` címke a `pom.xml`.
+
+**Korlátozhatok csak bizonyos műveleteket egy munkalapon?**  
+Igen, az Aspose.Cells lehetővé teszi az egyes műveletekhez tartozó jogosultságok testreszabását.
+
+**Mit tegyek, ha a védelmi beállítások nem a várt módon érvényesülnek?**  
+A munkafüzet mentése előtt győződjön meg arról, hogy minden védelmi metódus meghívásra került, és ellenőrizze a fájlok elérési útját.
+
+**Vannak-e korlátozások az Aspose.Cells Java-val való használatára?**  
+Bár nagy teljesítményű, győződjön meg róla, hogy a rendszer megfelel a nagy fájlok memóriakövetelményeinek.
+
+**Hogyan kaphatok támogatást, ha problémákba ütközöm?**  
+Látogatás [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9) közösségi és szakértői segítségért.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells Java dokumentáció](https://reference.aspose.com/cells/java/)

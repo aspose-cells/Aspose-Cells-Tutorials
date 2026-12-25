@@ -113,16 +113,21 @@ Dzięki temu samouczkowi nauczyłeś się, jak skonfigurować Aspose.Cells dla .
 Gotowy na głębsze zanurzenie? Spróbuj wdrożyć te techniki w swoich projektach już dziś!
 
 ## Sekcja FAQ
-1. **Jakie jest główne zastosowanie Aspose.Cells w środowisku .NET?**
-   - Służy do zarządzania arkuszami kalkulacyjnymi programu Excel, w tym do ich odczytywania, modyfikowania i konwertowania do różnych formatów, takich jak pliki PDF.
-2. **Czy mogę eksportować wykresy do innych formatów plików za pomocą Aspose.Cells?**
-   - Tak, Aspose.Cells obsługuje wiele opcji eksportu, obejmujących m.in. obrazy i różne typy dokumentów.
-3. **Jak obsługiwać duże zbiory danych za pomocą Aspose.Cells?**
-   - Zoptymalizuj swoją pracę, skutecznie zarządzając pamięcią, dzieląc zadania na mniejsze operacje i wykorzystując wydajne metody przetwarzania danych udostępniane przez bibliotekę.
-4. **Czy liczba wykresów, które mogę wyeksportować za jednym razem, jest ograniczona?**
-   - Chociaż Aspose.Cells jest rozwiązaniem rozbudowanym, należy zawsze monitorować wykorzystanie zasobów podczas pracy z rozległymi zestawami danych lub wieloma eksportami jednocześnie.
-5. **Gdzie mogę znaleźć dodatkowe zasoby dotyczące zaawansowanej manipulacji wykresami?**
-   - Badać [Dokumentacja Aspose'a](https://reference.aspose.com/cells/net/) oraz fora społecznościowe oferujące szczegółowe poradniki i wsparcie.
+
+**Jakie jest główne zastosowanie Aspose.Cells w środowisku .NET?**  
+Służy do zarządzania arkuszami kalkulacyjnymi programu Excel, w tym do ich odczytywania, modyfikowania i konwertowania do różnych formatów, takich jak pliki PDF.
+
+**Czy mogę eksportować wykresy do innych formatów plików za pomocą Aspose.Cells?**  
+Tak, Aspose.Cells obsługuje wiele opcji eksportu, obejmujących m.in. obrazy i różne typy dokumentów.
+
+**Jak obsługiwać duże zbiory danych za pomocą Aspose.Cells?**  
+Zoptymalizuj swoją pracę, skutecznie zarządzając pamięcią, dzieląc zadania na mniejsze operacje i wykorzystując wydajne metody przetwarzania danych udostępniane przez bibliotekę.
+
+**Czy liczba wykresów, które mogę wyeksportować za jednym razem, jest ograniczona?**  
+Chociaż Aspose.Cells jest rozwiązaniem rozbudowanym, należy zawsze monitorować wykorzystanie zasobów podczas pracy z rozległymi zestawami danych lub wieloma eksportami jednocześnie.
+
+**Gdzie mogę znaleźć dodatkowe zasoby dotyczące zaawansowanej manipulacji wykresami?**  
+Badać [Dokumentacja Aspose'a](https://reference.aspose.com/cells/net/) oraz fora społecznościowe oferujące szczegółowe poradniki i wsparcie.
 
 ## Zasoby
 - **Dokumentacja:** Kompleksowe przewodniki na [Dokumentacja Aspose Cells](https://reference.aspose.com/cells/net/)

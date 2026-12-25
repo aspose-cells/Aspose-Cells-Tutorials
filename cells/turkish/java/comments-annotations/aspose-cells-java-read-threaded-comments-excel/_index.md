@@ -123,16 +123,21 @@ Aspose.Cells'in yorum oluşturma veya değiştirme gibi diğer özelliklerini ke
 Daha derine dalmaya hazır mısınız? Bu çözümü kendi projelerinizde uygulamaya çalışın!
 
 ## SSS Bölümü
-1. **Birden fazla çalışma sayfasındaki yorum dizilerini nasıl yönetebilirim?**
-   - Her çalışma sayfasını kullanarak döngü oluşturun `workbook.getWorksheets().forEach()` ve aynı mantığı uygulayalım.
-2. **Aspose.Cells .xlsx dışındaki Excel dosyalarını yönetebilir mi?**
-   - Evet, aşağıdakiler de dahil olmak üzere çeşitli formatları destekler: `.xls`, `.xlsm`ve daha fazlası.
-3. **Yorumları okurken hatalarla karşılaşırsam ne olur?**
-   - Dosya yollarınızın doğru olduğundan ve dosyaları okumak için gerekli izinlere sahip olduğunuzdan emin olun.
-4. **Aspose.Cells kullanarak bir konu başlığı altındaki yorumu nasıl güncelleyebilir veya silerim?**
-   - Kullanmak `worksheet.getComments().add()` güncellemeler için ve `worksheet.getComments().removeAt(index)` silinmeler için.
-5. **Java dışında başka programlama dillerine destek var mı?**
-   - Evet, Aspose.Cells C#, .NET, Python ve daha birçok dilde mevcuttur.
+
+**Birden fazla çalışma sayfasındaki yorum dizilerini nasıl yönetebilirim?**  
+Her çalışma sayfasını kullanarak döngü oluşturun `workbook.getWorksheets().forEach()` ve aynı mantığı uygulayalım.
+
+**Aspose.Cells .xlsx dışındaki Excel dosyalarını yönetebilir mi?**  
+Evet, aşağıdakiler de dahil olmak üzere çeşitli formatları destekler: `.xls`, `.xlsm`ve daha fazlası.
+
+**Yorumları okurken hatalarla karşılaşırsam ne olur?**  
+Dosya yollarınızın doğru olduğundan ve dosyaları okumak için gerekli izinlere sahip olduğunuzdan emin olun.
+
+**Aspose.Cells kullanarak bir konu başlığı altındaki yorumu nasıl güncelleyebilir veya silerim?**  
+Kullanmak `worksheet.getComments().add()` güncellemeler için ve `worksheet.getComments().removeAt(index)` silinmeler için.
+
+**Java dışında başka programlama dillerine destek var mı?**  
+Evet, Aspose.Cells C#, .NET, Python ve daha birçok dilde mevcuttur.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/java/)

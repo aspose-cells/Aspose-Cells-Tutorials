@@ -167,20 +167,20 @@ Tebrikler! Aspose.Cells for Java kullanarak Excel çalışma kitaplarına satır
 
 ## SSS Bölümü
 
-1. **Java için Aspose.Cells nedir?**
-   - Microsoft Office kurulumuna ihtiyaç duymadan Excel dosyalarının programlı olarak düzenlenmesine olanak sağlayan bir kütüphane.
-   
-2. **Aspose.Cells'i kullanarak bir Excel dosyasının diğer yönlerini değiştirebilir miyim?**
-   - Evet, hücre değerlerini güncelleyebilir, hücreleri biçimlendirebilir ve hatta karmaşık grafikleri program aracılığıyla oluşturabilirsiniz.
+**Java için Aspose.Cells nedir?**  
+Microsoft Office kurulumuna ihtiyaç duymadan Excel dosyalarının programlı olarak düzenlenmesine olanak sağlayan bir kütüphane.
 
-3. **Aspose.Cells ile büyük Excel dosyalarını nasıl işlerim?**
-   - Performansı optimize etmek için işlemleri daha küçük bölümler halinde gerçekleştirin veya bellek yönetim tekniklerini kullanın.
+**Aspose.Cells'i kullanarak bir Excel dosyasının diğer yönlerini değiştirebilir miyim?**  
+Evet, hücre değerlerini güncelleyebilir, hücreleri biçimlendirebilir ve hatta karmaşık grafikleri program aracılığıyla oluşturabilirsiniz.
 
-4. **.xls ve .xlsx dışında başka dosya formatları için destek var mı?**
-   - Evet, Aspose.Cells CSV, JSON ve daha fazlası gibi çeşitli elektronik tablo formatlarını destekler.
+**Aspose.Cells ile büyük Excel dosyalarını nasıl işlerim?**  
+Performansı optimize etmek için işlemleri daha küçük bölümler halinde gerçekleştirin veya bellek yönetim tekniklerini kullanın.
 
-5. **Uygulama sırasında hatalarla karşılaşırsam ne olur?**
-   - Belgeleri şu adreste kontrol edin: [Aspose Belgeleri](https://reference.aspose.com/cells/java/) veya yardım için topluluk forumuna ulaşın.
+**.xls ve .xlsx dışında başka dosya formatları için destek var mı?**  
+Evet, Aspose.Cells CSV, JSON ve daha fazlası gibi çeşitli elektronik tablo formatlarını destekler.
+
+**Uygulama sırasında hatalarla karşılaşırsam ne olur?**  
+Belgeleri şu adreste kontrol edin: [Aspose Belgeleri](https://reference.aspose.com/cells/java/) veya yardım için topluluk forumuna ulaşın.
 
 ## Kaynaklar
 

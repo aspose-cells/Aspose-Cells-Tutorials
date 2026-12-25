@@ -209,21 +209,21 @@ Aspose.Cells'in daha fazla özelliğini keşfetmek için şuraya göz atın: [be
 
 ### Sık Sorulan Sorular
 
-1. **Çalışma kitaplarını aşağıdaki biçimlerden farklı biçimlerde kaydedebilir miyim? `.xls`?**
-   - Evet, Aspose.Cells aşağıdakiler de dahil olmak üzere çeşitli formatları destekler: `.xlsx`, `.csv`, `.pdf`ve daha fazlası.
+**Çalışma kitaplarını aşağıdaki biçimlerden farklı biçimlerde kaydedebilir miyim? `.xls`?**  
+Evet, Aspose.Cells aşağıdakiler de dahil olmak üzere çeşitli formatları destekler: `.xlsx`, `.csv`, `.pdf`ve daha fazlası.
 
-2. **Aspose.Cells'i kullanmak için sistem gereksinimleri nelerdir?**
-   - .NET Core, .NET Framework veya .NET Standard desteği olan herhangi bir .NET ortamında (Windows, Linux, macOS) çalışır.
+**Aspose.Cells'i kullanmak için sistem gereksinimleri nelerdir?**  
+.NET Core, .NET Framework veya .NET Standard desteği olan herhangi bir .NET ortamında (Windows, Linux, macOS) çalışır.
 
-3. **Excel dosyalarındaki büyük veri kümelerini nasıl işlerim?**
-   - Verimli bellek yönetim tekniklerini kullanın ve büyük dosyalar için eşzamansız işlemeyi göz önünde bulundurun.
+**Excel dosyalarındaki büyük veri kümelerini nasıl işlerim?**  
+Verimli bellek yönetim tekniklerini kullanın ve büyük dosyalar için eşzamansız işlemeyi göz önünde bulundurun.
 
-4. **Oluşturabileceğim sayfa sayısında bir sınırlama var mı?**
-   - Kesin bir sınır yok ancak aşırı sayfa sayısı veya veri hacmi performansı düşürebilir.
+**Oluşturabileceğim sayfa sayısında bir sınırlama var mı?**  
+Kesin bir sınır yok ancak aşırı sayfa sayısı veya veri hacmi performansı düşürebilir.
 
-5. **Kaydedilen dosyam Excel 97-2003'te açılmıyorsa ne yapmalıyım?**
-   - Kullandığınızdan emin olun `SaveFormat.Excel97To2003` ve sisteminizdeki uyumluluk ayarlarını doğrulayın.
-   - 97-2003 formatında desteklenmeyen özellikleri kullanıp kullanmadığınızı kontrol edin.
+**Kaydedilen dosyam Excel 97-2003'te açılmıyorsa ne yapmalıyım?**  
+Kullandığınızdan emin olun `SaveFormat.Excel97To2003` ve sisteminizdeki uyumluluk ayarlarını doğrulayın.
+- 97-2003 formatında desteklenmeyen özellikleri kullanıp kullanmadığınızı kontrol edin.
 
 Aspose.Cells hakkındaki anlayışınızı derinleştirmek için bu kaynakları keşfedin:
 

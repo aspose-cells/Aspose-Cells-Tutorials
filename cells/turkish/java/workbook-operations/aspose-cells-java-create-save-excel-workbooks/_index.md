@@ -190,8 +190,8 @@ Aspose.Cells'in yeteneklerini daha derinlemesine incelemek için, veri içe/dı�
 
 ## SSS Bölümü
 
-1. **Aspose.Cells için gereken minimum Java sürümü nedir?**
-   - JDK 8 veya üzeri.
+**Aspose.Cells için gereken minimum Java sürümü nedir?**  
+JDK 8 veya üzeri.
 
-2. **Aspose.Cells'i Maven/Gradle dışında başka derleme araçlarıyla kullanabilir miyim?**
-   - Evet, JAR dosyalarını manuel olarak indirebilir ve projenizin sınıf yoluna ekleyebilirsiniz.
+**Aspose.Cells'i Maven/Gradle dışında başka derleme araçlarıyla kullanabilir miyim?**  
+Evet, JAR dosyalarını manuel olarak indirebilir ve projenizin sınıf yoluna ekleyebilirsiniz.

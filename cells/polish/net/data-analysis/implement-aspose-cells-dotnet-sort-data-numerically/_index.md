@@ -141,20 +141,20 @@ Gotowy do wdrożenia tego rozwiązania? Wypróbuj je już dziś!
 
 ## Sekcja FAQ
 
-1. **Jaka jest główna zaleta korzystania z Aspose.Cells for .NET do sortowania danych?**
-   - Zapewnia solidną strukturę do programistycznej obsługi plików Excel, zapewniając wysoką wydajność i dokładność, co jest szczególnie przydatne w przypadku dużych zbiorów danych.
+**Jaka jest główna zaleta korzystania z Aspose.Cells for .NET do sortowania danych?**  
+Zapewnia solidną strukturę do programistycznej obsługi plików Excel, zapewniając wysoką wydajność i dokładność, co jest szczególnie przydatne w przypadku dużych zbiorów danych.
 
-2. **Czy mogę sortować dane w wielu kolumnach jednocześnie?**
-   - Tak, możesz dodać wiele kluczy do obiektu sortowania, aby uzyskać sortowanie wielokolumnowe.
+**Czy mogę sortować dane w wielu kolumnach jednocześnie?**  
+Tak, możesz dodać wiele kluczy do obiektu sortowania, aby uzyskać sortowanie wielokolumnowe.
 
-3. **Jak mogę mieć pewność, że moje dane będą sortowane numerycznie, a nie alfabetycznie?**
-   - Użyj `SortAsNumber` Właściwość klasy DataSorter wymuszająca sortowanie numeryczne.
+**Jak mogę mieć pewność, że moje dane będą sortowane numerycznie, a nie alfabetycznie?**  
+Użyj `SortAsNumber` Właściwość klasy DataSorter wymuszająca sortowanie numeryczne.
 
-4. **Co powinienem zrobić, jeśli mój zestaw danych jest zbyt duży i powoduje problemy z wydajnością?**
-   - Optymalizuj, zawężając zakres sortowania, i efektywnie zarządzaj wykorzystaniem pamięci.
+**Co powinienem zrobić, jeśli mój zestaw danych jest zbyt duży i powoduje problemy z wydajnością?**  
+Optymalizuj, zawężając zakres sortowania, i efektywnie zarządzaj wykorzystaniem pamięci.
 
-5. **Czy Aspose.Cells jest kompatybilny ze wszystkimi wersjami plików Excel?**
-   - Tak, obsługuje szeroką gamę formatów plików Excel, włącznie ze starszymi wersjami, takimi jak XLS.
+**Czy Aspose.Cells jest kompatybilny ze wszystkimi wersjami plików Excel?**  
+Tak, obsługuje szeroką gamę formatów plików Excel, włącznie ze starszymi wersjami, takimi jak XLS.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells dla .NET](https://reference.aspose.com/cells/net/)

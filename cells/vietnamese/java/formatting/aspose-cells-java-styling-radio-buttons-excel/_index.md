@@ -180,16 +180,21 @@ Khi làm việc với Aspose.Cells cho Java, hãy cân nhắc những mẹo sau:
 Trong hướng dẫn này, chúng tôi đã khám phá cách tạo và định dạng bảng tính, thêm các nút radio tương tác và lưu tệp Excel bằng Aspose.Cells for Java. Các kỹ năng này cho phép bạn tạo các tài liệu Excel động và hấp dẫn về mặt hình ảnh theo chương trình. Để nâng cao hơn nữa chuyên môn của mình, hãy khám phá thêm các tính năng do Aspose.Cells cung cấp và cân nhắc tích hợp chúng vào các dự án lớn hơn.
 
 ## Phần Câu hỏi thường gặp
-1. **Phiên bản Java tối thiểu cần có cho Aspose.Cells là bao nhiêu?**
-   - Khuyến khích sử dụng Java 8 trở lên.
-2. **Tôi có thể sử dụng Aspose.Cells với các ngôn ngữ lập trình khác không?**
-   - Có, Aspose cung cấp thư viện cho .NET, C++ và nhiều ngôn ngữ khác.
-3. **Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả trong Java?**
-   - Sử dụng API phát trực tuyến và tối ưu hóa cài đặt bộ nhớ.
-4. **Có thể áp dụng định dạng có điều kiện bằng Aspose.Cells không?**
-   - Có, bạn có thể sử dụng `Style` lớp để triển khai các quy tắc định dạng phức tạp.
-5. **Có những tùy chọn hỗ trợ nào để khắc phục sự cố với Aspose.Cells?**
-   - Truy cập vào [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9) hoặc liên hệ trực tiếp với bộ phận hỗ trợ của họ.
+
+**Phiên bản Java tối thiểu cần có cho Aspose.Cells là bao nhiêu?**  
+Khuyến khích sử dụng Java 8 trở lên.
+
+**Tôi có thể sử dụng Aspose.Cells với các ngôn ngữ lập trình khác không?**  
+Có, Aspose cung cấp thư viện cho .NET, C++ và nhiều ngôn ngữ khác.
+
+**Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả trong Java?**  
+Sử dụng API phát trực tuyến và tối ưu hóa cài đặt bộ nhớ.
+
+**Có thể áp dụng định dạng có điều kiện bằng Aspose.Cells không?**  
+Có, bạn có thể sử dụng `Style` lớp để triển khai các quy tắc định dạng phức tạp.
+
+**Có những tùy chọn hỗ trợ nào để khắc phục sự cố với Aspose.Cells?**  
+Truy cập vào [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9) hoặc liên hệ trực tiếp với bộ phận hỗ trợ của họ.
 
 ## Tài nguyên
 - **Tài liệu**: Hướng dẫn toàn diện và tài liệu tham khảo API có thể được tìm thấy tại [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/java/)

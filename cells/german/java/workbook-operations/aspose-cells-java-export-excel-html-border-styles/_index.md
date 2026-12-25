@@ -182,20 +182,20 @@ Bereit, tiefer einzutauchen? Versuchen Sie noch heute, diese Lösungen in Ihren 
 
 ## FAQ-Bereich
 
-1. **Wofür wird Aspose.Cells für Java verwendet?**
-   - Es handelt sich um eine Bibliothek zur programmgesteuerten Verwaltung von Excel-Tabellen, die Funktionen wie das Lesen, Schreiben und Konvertieren von Dateien bietet.
+**Wofür wird Aspose.Cells für Java verwendet?**  
+Es handelt sich um eine Bibliothek zur programmgesteuerten Verwaltung von Excel-Tabellen, die Funktionen wie das Lesen, Schreiben und Konvertieren von Dateien bietet.
 
-2. **Wie stelle ich beim Exportieren in HTML eine einheitliche Formatierung sicher?**
-   - Verwenden Sie die `HtmlSaveOptions` Klasse, um bestimmte Exporteinstellungen zu konfigurieren, z. B. ähnliche Rahmenstile.
+**Wie stelle ich beim Exportieren in HTML eine einheitliche Formatierung sicher?**  
+Verwenden Sie die `HtmlSaveOptions` Klasse, um bestimmte Exporteinstellungen zu konfigurieren, z. B. ähnliche Rahmenstile.
 
-3. **Kann Aspose.Cells große Excel-Dateien effizient verarbeiten?**
-   - Ja, es ist auf Leistung ausgelegt, aber Sie müssen möglicherweise die JVM-Speichereinstellungen für sehr große Datensätze anpassen.
+**Kann Aspose.Cells große Excel-Dateien effizient verarbeiten?**  
+Ja, es ist auf Leistung ausgelegt, aber Sie müssen möglicherweise die JVM-Speichereinstellungen für sehr große Datensätze anpassen.
 
-4. **Ist für Aspose.Cells für Java eine Lizenz erforderlich?**
-   - Eine kostenlose Testversion ist verfügbar und für eine erweiterte Nutzung kann von Aspose eine temporäre oder Volllizenz erworben werden.
+**Ist für Aspose.Cells für Java eine Lizenz erforderlich?**  
+Eine kostenlose Testversion ist verfügbar und für eine erweiterte Nutzung kann von Aspose eine temporäre oder Volllizenz erworben werden.
 
-5. **Wo finde ich weitere Informationen zu Aspose.Cells für Java?**
-   - Besuchen Sie die [Aspose-Dokumentation](https://reference.aspose.com/cells/java/) für umfassende Anleitungen und API-Referenzen.
+**Wo finde ich weitere Informationen zu Aspose.Cells für Java?**  
+Besuchen Sie die [Aspose-Dokumentation](https://reference.aspose.com/cells/java/) für umfassende Anleitungen und API-Referenzen.
 
 ## Ressourcen
 - **Dokumentation**: Entdecken Sie detaillierte Anleitungen unter [Referenzseite von Aspose](https://reference.aspose.com/cells/java/).

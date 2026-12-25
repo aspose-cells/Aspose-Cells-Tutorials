@@ -138,20 +138,20 @@ Fedezze fel az Aspose.Cells további funkcióit, például a dinamikus diagramok
 
 ## GYIK szekció
 
-1. **Mi az a szeletelő az Excelben?**
-   - A szeletelő egy vizuális szűrő, amely lehetővé teszi a felhasználók számára, hogy egyszerűen szűrjék az adatokat a kimutatástáblázatokban a belefoglalni vagy kizárni kívánt elemekre kattintva.
+**Mi az a szeletelő az Excelben?**  
+A szeletelő egy vizuális szűrő, amely lehetővé teszi a felhasználók számára, hogy egyszerűen szűrjék az adatokat a kimutatástáblázatokban a belefoglalni vagy kizárni kívánt elemekre kattintva.
 
-2. **Eltávolíthatok egyszerre több szeletelőt az Aspose.Cells for .NET segítségével?**
-   - Igen, ismételje meg a `Slicers` gyűjtés és felhasználás `Remove` metódus egy ciklusban.
+**Eltávolíthatok egyszerre több szeletelőt az Aspose.Cells for .NET segítségével?**  
+Igen, ismételje meg a `Slicers` gyűjtés és felhasználás `Remove` metódus egy ciklusban.
 
-3. **Van-e licencköltsége az Aspose.Cells for .NET használatának?**
-   - Ingyenes próbaverzió érhető el; azonban érdemes lehet ideiglenes vagy teljes licencet vásárolni a kibővített funkciókhoz.
+**Van-e licencköltsége az Aspose.Cells for .NET használatának?**  
+Ingyenes próbaverzió érhető el; azonban érdemes lehet ideiglenes vagy teljes licencet vásárolni a kibővített funkciókhoz.
 
-4. **Hogyan kezeljem a szeletelők eltávolításakor fellépő hibákat?**
-   - Győződjön meg arról, hogy a munkafüzet és a munkalap elérési útja helyes, és ellenőrizze, hogy léteznek-e szeletelők, mielőtt megpróbálná eltávolítani őket.
+**Hogyan kezeljem a szeletelők eltávolításakor fellépő hibákat?**  
+Győződjön meg arról, hogy a munkafüzet és a munkalap elérési útja helyes, és ellenőrizze, hogy léteznek-e szeletelők, mielőtt megpróbálná eltávolítani őket.
 
-5. **Használható az Aspose.Cells nem .NET környezetekben?**
-   - Az Aspose.Cells .NET alkalmazásokhoz készült, de léteznek hasonló könyvtárak más platformokhoz, például Java vagy Python.
+**Használható az Aspose.Cells nem .NET környezetekben?**  
+Az Aspose.Cells .NET alkalmazásokhoz készült, de léteznek hasonló könyvtárak más platformokhoz, például Java vagy Python.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

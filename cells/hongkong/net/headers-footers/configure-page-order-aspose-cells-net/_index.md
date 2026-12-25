@@ -139,16 +139,20 @@ namespace PageOrderExample
 
 ## 常見問題部分
 
-1. **如何安裝 Aspose.Cells for .NET？**
-   - 使用提供的命令透過 NuGet 安裝。
-2. **我可以自訂頁面順序以外的列印設定嗎？**
-   - 是的，Aspose.Cells 提供廣泛的自訂選項，包括邊距、方向和縮放比例。
-3. **設定頁面順序時有哪些常見問題？**
-   - 確保檔案路徑和庫安裝正確以防止錯誤。
-4. **對於大檔案使用 Aspose.Cells 是否會對效能產生影響？**
-   - 適當的資源管理可以最大限度地減少潛在的效能影響。
-5. **在哪裡可以找到有關 Aspose.Cells 功能的更多資源？**
-   - 訪問 [Aspose 文檔](https://reference.aspose.com/cells/net/) 以取得詳細指南和 API 參考。
+**如何安裝 Aspose.Cells for .NET？**  
+使用提供的命令透過 NuGet 安裝。
+
+**我可以自訂頁面順序以外的列印設定嗎？**  
+是的，Aspose.Cells 提供廣泛的自訂選項，包括邊距、方向和縮放比例。
+
+**設定頁面順序時有哪些常見問題？**  
+確保檔案路徑和庫安裝正確以防止錯誤。
+
+**對於大檔案使用 Aspose.Cells 是否會對效能產生影響？**  
+適當的資源管理可以最大限度地減少潛在的效能影響。
+
+**在哪裡可以找到有關 Aspose.Cells 功能的更多資源？**  
+訪問 [Aspose 文檔](https://reference.aspose.com/cells/net/) 以取得詳細指南和 API 參考。
 
 ## 資源
 - **文件**： [探索 Aspose.Cells .NET 文檔](https://reference.aspose.com/cells/net/)

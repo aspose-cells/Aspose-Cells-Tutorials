@@ -147,16 +147,20 @@ Dzięki temu przewodnikowi nauczyłeś się, jak skutecznie manipulować plikami
 
 ## Sekcja FAQ
 
-1. **Jak obsługiwać bardzo duże pliki Excela za pomocą Aspose.Cells?**
-   - Użyj interfejsów API przesyłania strumieniowego w celu efektywnego przetwarzania dużych zbiorów danych pod względem wykorzystania pamięci.
-2. **Czy Aspose.Cells działa zarówno z formatami .xls, jak i .xlsx?**
-   - Tak, obsługuje wiele formatów plików Excel, w tym .xls i .xlsx.
-3. **Czy używanie Aspose.Cells w środowisku produkcyjnym wiąże się z kosztami?**
-   - Do użytkowania produkcyjnego wymagana jest licencja komercyjna, dostępna jest jednak bezpłatna wersja próbna.
-4. **Czy mogę manipulować wykresami za pomocą Aspose.Cells?**
-   - Oczywiście! Biblioteka zapewnia kompleksowe możliwości manipulacji wykresami.
-5. **Co zrobić, jeśli podczas wstawiania wierszy wystąpią błędy?**
-   - Sprawdź, czy plik nie jest uszkodzony i czy masz uprawnienia do jego modyfikacji.
+**Jak obsługiwać bardzo duże pliki Excela za pomocą Aspose.Cells?**  
+Użyj interfejsów API przesyłania strumieniowego w celu efektywnego przetwarzania dużych zbiorów danych pod względem wykorzystania pamięci.
+
+**Czy Aspose.Cells działa zarówno z formatami .xls, jak i .xlsx?**  
+Tak, obsługuje wiele formatów plików Excel, w tym .xls i .xlsx.
+
+**Czy używanie Aspose.Cells w środowisku produkcyjnym wiąże się z kosztami?**  
+Do użytkowania produkcyjnego wymagana jest licencja komercyjna, dostępna jest jednak bezpłatna wersja próbna.
+
+**Czy mogę manipulować wykresami za pomocą Aspose.Cells?**  
+Oczywiście! Biblioteka zapewnia kompleksowe możliwości manipulacji wykresami.
+
+**Co zrobić, jeśli podczas wstawiania wierszy wystąpią błędy?**  
+Sprawdź, czy plik nie jest uszkodzony i czy masz uprawnienia do jego modyfikacji.
 
 ## Zasoby
 

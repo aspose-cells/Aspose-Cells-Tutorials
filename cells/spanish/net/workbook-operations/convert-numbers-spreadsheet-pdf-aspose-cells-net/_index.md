@@ -126,16 +126,21 @@ Explore más funcionalidades de Aspose.Cells, como manipular hojas de cálculo o
 ¿Listo para implementar esta solución en tu próximo proyecto? ¡Pruébala y descubre cómo transforma tu flujo de trabajo!
 
 ## Sección de preguntas frecuentes
-1. **¿Puedo utilizar Aspose.Cells gratis?**
-   - Sí, puedes comenzar con una prueba gratuita disponible en su [página de lanzamiento](https://releases.aspose.com/cells/net/).
-2. **¿Qué formatos de archivos admite Aspose.Cells?**
-   - Admite varios formatos de hojas de cálculo como XLSX, CSV y Numbers.
-3. **¿Cómo puedo manejar archivos grandes de manera eficiente?**
-   - Optimice el rendimiento administrando eficazmente los recursos y procesando en lotes.
-4. **¿Es compatible con todas las versiones .NET?**
-   - Sí, Aspose.Cells es compatible con .NET Core y .NET Framework.
-5. **¿Dónde puedo encontrar más ejemplos del uso de Aspose.Cells?**
-   - El oficial [Documentación de Aspose](https://reference.aspose.com/cells/net/) Ofrece guías completas y muestras.
+
+**¿Puedo utilizar Aspose.Cells gratis?**  
+Sí, puedes comenzar con una prueba gratuita disponible en su [página de lanzamiento](https://releases.aspose.com/cells/net/).
+
+**¿Qué formatos de archivos admite Aspose.Cells?**  
+Admite varios formatos de hojas de cálculo como XLSX, CSV y Numbers.
+
+**¿Cómo puedo manejar archivos grandes de manera eficiente?**  
+Optimice el rendimiento administrando eficazmente los recursos y procesando en lotes.
+
+**¿Es compatible con todas las versiones .NET?**  
+Sí, Aspose.Cells es compatible con .NET Core y .NET Framework.
+
+**¿Dónde puedo encontrar más ejemplos del uso de Aspose.Cells?**  
+El oficial [Documentación de Aspose](https://reference.aspose.com/cells/net/) Ofrece guías completas y muestras.
 
 ## Recursos
 - **Documentación:** [Documentación de Aspose.Cells](https://reference.aspose.com/cells/net/)

@@ -170,5 +170,6 @@ Trong hướng dẫn này, chúng tôi đã khám phá cách mở rộng `Abstra
 **Kêu gọi hành động:** Hãy thử triển khai giải pháp này vào dự án tiếp theo của bạn và xem nó có thể hợp lý hóa các tác vụ xử lý Excel của bạn như thế nào!
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Cells dành cho Java là gì?**
-   - Một thư viện cho phép các nhà phát triển tạo, sửa đổi và chuyển đổi các tệp Excel theo chương trình.
+
+**Aspose.Cells dành cho Java là gì?**  
+Một thư viện cho phép các nhà phát triển tạo, sửa đổi và chuyển đổi các tệp Excel theo chương trình.

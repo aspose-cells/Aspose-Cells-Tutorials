@@ -205,16 +205,20 @@ Bu işlevselliği daha büyük sistemlere entegre ederek veya koşullu biçimlen
 
 ## SSS Bölümü
 
-1. **Java için Aspose.Cells nedir?**
-   - Java uygulamaları içerisinde Excel dosyalarının programlı olarak işlenmesine olanak sağlayan bir kütüphane.
-2. **Projemde Aspose.Cells'i nasıl kurarım?**
-   - Bağımlılığı Maven veya Gradle yapılandırmanıza ekleyin ve JAR'ı Aspose'un sitesinden indirin.
-3. **Verileri birden fazla kritere göre sıralayabilir miyim?**
-   - Evet, birden fazla anahtar ve sipariş ayarlayarak `DataSorter`.
-4. **Aspose.Cells için geçici lisans nedir?**
-   - Geçici lisans, değerlendirme amaçlı olarak tüm özelliklere sınırlama olmaksızın tam erişim sağlar.
-5. **Büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**
-   - Belleği dikkatli yönetin ve gerekirse Java'nın yığın boyutunu artırmayı düşünün.
+**Java için Aspose.Cells nedir?**  
+Java uygulamaları içerisinde Excel dosyalarının programlı olarak işlenmesine olanak sağlayan bir kütüphane.
+
+**Projemde Aspose.Cells'i nasıl kurarım?**  
+Bağımlılığı Maven veya Gradle yapılandırmanıza ekleyin ve JAR'ı Aspose'un sitesinden indirin.
+
+**Verileri birden fazla kritere göre sıralayabilir miyim?**  
+Evet, birden fazla anahtar ve sipariş ayarlayarak `DataSorter`.
+
+**Aspose.Cells için geçici lisans nedir?**  
+Geçici lisans, değerlendirme amaçlı olarak tüm özelliklere sınırlama olmaksızın tam erişim sağlar.
+
+**Büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**  
+Belleği dikkatli yönetin ve gerekirse Java'nın yığın boyutunu artırmayı düşünün.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/java/)

@@ -166,23 +166,6 @@ workbook.save(outDir + "/DisplayBullets_out.xlsx");
 - **HTML ไม่แสดงผล** – Ensure the HTML is well‑formed and uses supported CSS properties; Aspose.Cells does not support every CSS rule.  
 - **หัวข้อไม่แสดง** – The Wingdings font must be available on the machine where the Excel file is opened.
 
-## ส่วนคำถามที่พบบ่อย
-
-1. **ฉันจะจัดการชุดข้อมูลขนาดใหญ่กับ Aspose.Cells for Java อย่างไร?**  
-   - Use batch processing and memory‑optimization techniques to manage large workbooks effectively.
-
-2. **ฉันสามารถปรับแต่งสไตล์ฟอนต์ในเซลล์ HTML ได้เกินกว่าที่แสดงที่นี่หรือไม่?**  
-   - Yes, `setHtmlString` supports a wide range of CSS styling options for rich text formatting.
-
-3. **ถ้า workbook ของฉันไม่สามารถบันทึกได้เนื่องจากปัญหาการอนุญาตจะทำอย่างไร?**  
-   - Ensure your application has write permissions for the specified output directory.
-
-4. **ฉันจะเปลี่ยนไฟล์ Excel ระหว่างรูปแบบต่าง ๆ ด้วย Aspose.Cells อย่างไร?**  
-   - Use the `save` method with the desired file extension (e.g., `.csv`, `.pdf`) or format‑specific save options.
-
-5. **มีการสนับสนุนภาษาสคริปต์อื่น ๆ นอกจาก Java กับ Aspose.Cells หรือไม่?**  
-   - Yes, Aspose.Cells is available for .NET, Python, and other platforms.
-
 ## คำถามที่พบบ่อย
 
 **Q: ฉันจะ **embed html in excel** เซลล์โดยไม่ใช้ Wingdings สำหรับหัวข้ออย่างไร?**  
@@ -196,6 +179,21 @@ A: มี—ใช้เมธอด `Cell.setValue` กับ Unicode bullet �
 
 **Q: วิธีนี้ทำงานกับ **generate excel file java** บนแพลตฟอร์มคลาวด์หรือไม่?**  
 A: ทำได้แน่นอน ไลบรารีเป็น Java แท้และทำงานในสภาพแวดล้อมใดก็ได้ที่มี JRE, รวมถึง AWS Lambda, Azure Functions, และ Google Cloud Run.
+
+**Q: ฉันจะจัดการชุดข้อมูลขนาดใหญ่กับ Aspose.Cells for Java อย่างไร?**  
+Use batch processing and memory‑optimization techniques to manage large workbooks effectively.
+
+**Q: ฉันสามารถปรับแต่งสไตล์ฟอนต์ในเซลล์ HTML ได้เกินกว่าที่แสดงที่นี่หรือไม่?**  
+Yes, `setHtmlString` supports a wide range of CSS styling options for rich text formatting.
+
+**Q: ถ้า workbook ของฉันไม่สามารถบันทึกได้เนื่องจากปัญหาการอนุญาตจะทำอย่างไร?**  
+Ensure your application has write permissions for the specified output directory.
+
+**Q: ฉันจะเปลี่ยนไฟล์ Excel ระหว่างรูปแบบต่าง ๆ ด้วย Aspose.Cells อย่างไร?**  
+Use the `save` method with the desired file extension (e.g., `.csv`, `.pdf`) or format‑specific save options.
+
+**Q: มีการสนับสนุนภาษาสคริปต์อื่น ๆ นอกจาก Java กับ Aspose.Cells หรือไม่?**  
+Yes, Aspose.Cells is available for .NET, Python, and other platforms.
 
 ## แหล่งข้อมูล
 

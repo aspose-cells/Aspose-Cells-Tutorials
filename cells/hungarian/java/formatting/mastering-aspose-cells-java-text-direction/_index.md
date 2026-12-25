@@ -188,20 +188,20 @@ Arra biztatunk, hogy próbáld ki ezeket a technikákat a projektjeidben, és os
 
 ## GYIK szekció
 
-1. **Visszaállíthatom a szöveg irányát balról jobbra?**  
-   Igen, beállítva `style.setTextDirection(TextDirectionType.LEFT_TO_RIGHT);` a cella stílusáról.
-   
-2. **Hogyan kezeljem a kivételeket a munkafüzet-műveletek során?**  
-   Használj try-catch blokkokat a kódrészletek körül a catch és handle elemek elkapásához és kezeléséhez. `CellsException`.
-   
-3. **Az Aspose.Cells kompatibilis az összes Excel formátummal?**  
-   Igen, támogatja az XLS, XLSX és más formátumokat.
-   
-4. **Használhatom az Aspose.Cells-t nagy adathalmazokhoz?**  
-   Abszolút. Úgy tervezték, hogy optimalizált algoritmusokon keresztül hatékonyan kezeljen nagy mennyiségű adatot.
+**Visszaállíthatom a szöveg irányát balról jobbra?**  
+Igen, beállítva `style.setTextDirection(TextDirectionType.LEFT_TO_RIGHT);` a cella stílusáról.
 
-5. **Hol találok további példákat az Aspose.Cells használatára?**  
-   Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/java/) és vizsgáljon meg különféle kódmintákat.
+**Hogyan kezeljem a kivételeket a munkafüzet-műveletek során?**  
+Használj try-catch blokkokat a kódrészletek körül a catch és handle elemek elkapásához és kezeléséhez. `CellsException`.
+
+**Az Aspose.Cells kompatibilis az összes Excel formátummal?**  
+Igen, támogatja az XLS, XLSX és más formátumokat.
+
+**Használhatom az Aspose.Cells-t nagy adathalmazokhoz?**  
+Abszolút. Úgy tervezték, hogy optimalizált algoritmusokon keresztül hatékonyan kezeljen nagy mennyiségű adatot.
+
+**Hol találok további példákat az Aspose.Cells használatára?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/java/) és vizsgáljon meg különféle kódmintákat.
 
 ## Erőforrás
 

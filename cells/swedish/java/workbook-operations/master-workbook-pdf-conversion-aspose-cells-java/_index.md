@@ -171,16 +171,20 @@ Redo att ta dina färdigheter vidare? Dyk ner i [Aspose.Cells-dokumentation](htt
 
 ## FAQ-sektion
 
-1. **Hur installerar jag en testversion av Aspose.Cells Java?**
-   - Ladda ner från [Aspose gratis provperiodssida](https://releases.aspose.com/cells/java/).
-2. **Kan jag spara specifika sidor till PDF med Aspose.Cells för Java?**
-   - Ja, genom att implementera `IPageSavingCallback` gränssnitt.
-3. **Vilka är vanliga problem när man sparar arbetsböcker som PDF?**
-   - Fel i filsökvägen och licensbegränsningar är vanliga boven.
-4. **Hur hanterar jag stora Excel-filer med Aspose.Cells?**
-   - Optimera minnesanvändningen och konfigurera JVM-inställningarna därefter.
-5. **Var kan jag få support för Aspose.Cells Java?**
-   - Besök [Aspose Supportforum](https://forum.aspose.com/c/cells/9) för hjälp.
+**Hur installerar jag en testversion av Aspose.Cells Java?**  
+Ladda ner från [Aspose gratis provperiodssida](https://releases.aspose.com/cells/java/).
+
+**Kan jag spara specifika sidor till PDF med Aspose.Cells för Java?**  
+Ja, genom att implementera `IPageSavingCallback` gränssnitt.
+
+**Vilka är vanliga problem när man sparar arbetsböcker som PDF?**  
+Fel i filsökvägen och licensbegränsningar är vanliga boven.
+
+**Hur hanterar jag stora Excel-filer med Aspose.Cells?**  
+Optimera minnesanvändningen och konfigurera JVM-inställningarna därefter.
+
+**Var kan jag få support för Aspose.Cells Java?**  
+Besök [Aspose Supportforum](https://forum.aspose.com/c/cells/9) för hjälp.
 
 ## Resurser
 - **Dokumentation:** Omfattande guide på [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/java)

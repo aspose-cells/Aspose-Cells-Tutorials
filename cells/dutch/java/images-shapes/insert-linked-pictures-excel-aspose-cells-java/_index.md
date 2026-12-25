@@ -147,16 +147,21 @@ Je hebt geleerd hoe je een gekoppelde afbeelding van een webadres in een Excel-b
 Klaar om verder te gaan? Implementeer deze oplossingen vandaag nog in uw projecten!
 
 ## FAQ-sectie
-1. **Wat is een gekoppelde afbeelding in Excel?**
-   - Een gekoppelde afbeelding geeft een afbeelding weer die buiten het Excel-bestand is opgeslagen. Deze wordt automatisch bijgewerkt als de externe afbeelding verandert.
-2. **Kan ik andere afbeeldingformaten gebruiken dan JPEG en GIF?**
-   - Ja, Aspose.Cells ondersteunt verschillende afbeeldingformaten, waaronder PNG en BMP.
-3. **Hoe zorg ik ervoor dat mijn werkmap veilig is bij gebruik van externe links?**
-   - Valideer URL's en gebruik vertrouwde bronnen om beveiligingsrisico's te voorkomen.
-4. **Wat moet ik doen als de gelinkte afbeelding niet geladen wordt?**
-   - Controleer uw netwerkverbinding, de geldigheid van de URL en de compatibiliteit van de Aspose.Cells-versie.
-5. **Kan deze methode geautomatiseerd worden voor grote datasets?**
-   - Ja, u kunt het invoegen van afbeeldingen automatiseren met behulp van lussen of batchverwerking in Java.
+
+**Wat is een gekoppelde afbeelding in Excel?**  
+Een gekoppelde afbeelding geeft een afbeelding weer die buiten het Excel-bestand is opgeslagen. Deze wordt automatisch bijgewerkt als de externe afbeelding verandert.
+
+**Kan ik andere afbeeldingformaten gebruiken dan JPEG en GIF?**  
+Ja, Aspose.Cells ondersteunt verschillende afbeeldingformaten, waaronder PNG en BMP.
+
+**Hoe zorg ik ervoor dat mijn werkmap veilig is bij gebruik van externe links?**  
+Valideer URL's en gebruik vertrouwde bronnen om beveiligingsrisico's te voorkomen.
+
+**Wat moet ik doen als de gelinkte afbeelding niet geladen wordt?**  
+Controleer uw netwerkverbinding, de geldigheid van de URL en de compatibiliteit van de Aspose.Cells-versie.
+
+**Kan deze methode geautomatiseerd worden voor grote datasets?**  
+Ja, u kunt het invoegen van afbeeldingen automatiseren met behulp van lussen of batchverwerking in Java.
 
 ## Bronnen
 - [Aspose.Cells-documentatie](https://reference.aspose.com/cells/java/)

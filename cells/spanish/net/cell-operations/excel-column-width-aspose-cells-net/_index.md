@@ -152,20 +152,20 @@ Siguiendo esta guía, ha aprendido a configurar el ancho de todas las columnas e
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cuál es el beneficio principal de utilizar Aspose.Cells para .NET?**
-   - Permite la manipulación programática de archivos Excel, ahorrando tiempo y mejorando la consistencia.
+**¿Cuál es el beneficio principal de utilizar Aspose.Cells para .NET?**  
+Permite la manipulación programática de archivos Excel, ahorrando tiempo y mejorando la consistencia.
 
-2. **¿Puedo utilizar Aspose.Cells en una aplicación web?**
-   - Sí, se integra perfectamente con las aplicaciones ASP.NET.
+**¿Puedo utilizar Aspose.Cells en una aplicación web?**  
+Sí, se integra perfectamente con las aplicaciones ASP.NET.
 
-3. **¿Cómo puedo manejar grandes conjuntos de datos de manera eficiente?**
-   - Utilice el procesamiento por lotes para las operaciones de lectura y escritura y garantice una gestión adecuada de la memoria.
+**¿Cómo puedo manejar grandes conjuntos de datos de manera eficiente?**  
+Utilice el procesamiento por lotes para las operaciones de lectura y escritura y garantice una gestión adecuada de la memoria.
 
-4. **¿Qué sucede si no se encuentra el archivo Excel durante la carga?**
-   - Se lanzará una excepción; manéjela utilizando bloques try-catch para mejorar la robustez.
+**¿Qué sucede si no se encuentra el archivo Excel durante la carga?**  
+Se lanzará una excepción; manéjela utilizando bloques try-catch para mejorar la robustez.
 
-5. **¿Existe una versión gratuita de Aspose.Cells?**
-   - Hay una versión de prueba disponible, que ofrece funcionalidad completa para fines de evaluación.
+**¿Existe una versión gratuita de Aspose.Cells?**  
+Hay una versión de prueba disponible, que ofrece funcionalidad completa para fines de evaluación.
 
 ## Recursos
 

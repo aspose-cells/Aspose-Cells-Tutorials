@@ -114,16 +114,21 @@ Với Aspose.Cells for Java, việc chuyển đổi bảng tính Excel thành h�
 **Các bước tiếp theo:** Hãy thử triển khai các tính năng bổ sung như xử lý hàng loạt nhiều trang tính hoặc tùy chỉnh định dạng đầu ra để mở rộng chức năng của dự án.
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Cells dành cho Java là gì?**
-   - Đây là thư viện cho phép bạn quản lý và chuyển đổi các tệp Excel trong các ứng dụng Java.
-2. **Làm thế nào để xử lý các tệp Excel lớn bằng Aspose.Cells?**
-   - Tối ưu hóa việc sử dụng bộ nhớ bằng cách quản lý vòng đời đối tượng và sử dụng API phát trực tuyến nếu có.
-3. **Tôi có thể tùy chỉnh kích thước hình ảnh khi chuyển đổi trang tính thành hình ảnh không?**
-   - Có, hãy điều chỉnh tùy chọn kết xuất hoặc xử lý hậu kỳ hình ảnh nếu cần cho các yêu cầu về kích thước cụ thể.
-4. **Một số lỗi thường gặp trong quá trình chuyển đổi là gì?**
-   - Đảm bảo đường dẫn chính xác và kiểm tra xem có đủ quyền trên các thư mục liên quan đến việc đọc/ghi tệp hay không.
-5. **Làm thế nào để tôi có thể cải thiện chất lượng hình ảnh?**
-   - Tăng cài đặt DPI trong `ImageOrPrintOptions` nhưng hãy lưu ý đến sự đánh đổi về hiệu suất.
+
+**Aspose.Cells dành cho Java là gì?**  
+Đây là thư viện cho phép bạn quản lý và chuyển đổi các tệp Excel trong các ứng dụng Java.
+
+**Làm thế nào để xử lý các tệp Excel lớn bằng Aspose.Cells?**  
+Tối ưu hóa việc sử dụng bộ nhớ bằng cách quản lý vòng đời đối tượng và sử dụng API phát trực tuyến nếu có.
+
+**Tôi có thể tùy chỉnh kích thước hình ảnh khi chuyển đổi trang tính thành hình ảnh không?**  
+Có, hãy điều chỉnh tùy chọn kết xuất hoặc xử lý hậu kỳ hình ảnh nếu cần cho các yêu cầu về kích thước cụ thể.
+
+**Một số lỗi thường gặp trong quá trình chuyển đổi là gì?**  
+Đảm bảo đường dẫn chính xác và kiểm tra xem có đủ quyền trên các thư mục liên quan đến việc đọc/ghi tệp hay không.
+
+**Làm thế nào để tôi có thể cải thiện chất lượng hình ảnh?**  
+Tăng cài đặt DPI trong `ImageOrPrintOptions` nhưng hãy lưu ý đến sự đánh đổi về hiệu suất.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/java/)

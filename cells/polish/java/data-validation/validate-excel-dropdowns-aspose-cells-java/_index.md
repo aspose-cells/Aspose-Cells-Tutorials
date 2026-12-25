@@ -169,16 +169,21 @@ Nauczyłeś się już, jak sprawdzać poprawność rozwijanych list Excela za po
 **Wezwanie do działania:** Wdróż te rozwiązania w swoim kolejnym projekcie i zobacz, jaką różnicę zrobisz, efektywniej zarządzając plikami Excela!
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.Cells dla Java?**
-   - Potężna biblioteka umożliwiająca programowe przetwarzanie plików Excel, obsługująca różne funkcje, takie jak tworzenie, edytowanie i sprawdzanie poprawności dokumentów Excel.
-2. **Jak zainstalować Aspose.Cells w moim projekcie?**
-   - Użyj Maven lub Gradle, jak pokazano powyżej, aby dodać Aspose.Cells jako zależność w pliku konfiguracji projektu.
-3. **Czy mogę używać Aspose.Cells bez zakupu licencji?**
-   - Tak, możesz wypróbować aplikację za darmo, ale niektóre funkcje mogą być ograniczone do momentu uzyskania licencji tymczasowej lub zakupu licencji.
-4. **Jakie są główne korzyści ze stosowania walidacji rozwijanych w plikach Excela?**
-   - Listy rozwijane pomagają zapewnić spójne i dokładne wprowadzanie danych, ograniczając wprowadzane dane do wstępnie zdefiniowanych opcji.
-5. **Jak rozwiązywać problemy podczas walidacji list rozwijanych?**
-   - Sprawdź poprawność ścieżek plików, nazw arkuszy kalkulacyjnych i odwołań do komórek. Zaawansowane wskazówki dotyczące rozwiązywania problemów znajdziesz w dokumentacji Aspose.Cells.
+
+**Czym jest Aspose.Cells dla Java?**  
+Potężna biblioteka umożliwiająca programowe przetwarzanie plików Excel, obsługująca różne funkcje, takie jak tworzenie, edytowanie i sprawdzanie poprawności dokumentów Excel.
+
+**Jak zainstalować Aspose.Cells w moim projekcie?**  
+Użyj Maven lub Gradle, jak pokazano powyżej, aby dodać Aspose.Cells jako zależność w pliku konfiguracji projektu.
+
+**Czy mogę używać Aspose.Cells bez zakupu licencji?**  
+Tak, możesz wypróbować aplikację za darmo, ale niektóre funkcje mogą być ograniczone do momentu uzyskania licencji tymczasowej lub zakupu licencji.
+
+**Jakie są główne korzyści ze stosowania walidacji rozwijanych w plikach Excela?**  
+Listy rozwijane pomagają zapewnić spójne i dokładne wprowadzanie danych, ograniczając wprowadzane dane do wstępnie zdefiniowanych opcji.
+
+**Jak rozwiązywać problemy podczas walidacji list rozwijanych?**  
+Sprawdź poprawność ścieżek plików, nazw arkuszy kalkulacyjnych i odwołań do komórek. Zaawansowane wskazówki dotyczące rozwiązywania problemów znajdziesz w dokumentacji Aspose.Cells.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells Java](https://reference.aspose.com/cells/java/)

@@ -126,16 +126,21 @@ Para garantizar un rendimiento óptimo al trabajar con Aspose.Cells y conjuntos 
 Ya ha aprendido a configurar y utilizar Aspose.Cells para .NET para realizar consultas de mapas XML en Excel con C#. Con este conocimiento, podrá optimizar sus aplicaciones integrando estructuras de datos complejas de forma eficiente. Para una exploración más profunda, considere experimentar con diferentes rutas de consulta o integrar estas funciones en sistemas más grandes.
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es un mapa XML en Excel?**
-   - Un mapa XML permite asignar elementos de datos XML a celdas específicas dentro de una hoja de cálculo de Excel.
-2. **¿Puedo usar Aspose.Cells para .NET sin comprar una licencia inmediatamente?**
-   - Sí, puedes comenzar con una prueba gratuita o una licencia temporal para fines de evaluación.
-3. **¿Cómo puedo manejar archivos XML grandes de manera eficiente?**
-   - Optimice consultando rutas precisas y administrando la memoria de manera efectiva durante el procesamiento.
-4. **¿Es posible actualizar datos de Excel desde una fuente XML automáticamente?**
-   - Por supuesto, el aprovechamiento de la función Mapa XML permite realizar actualizaciones dinámicas basadas en cambios en los datos XML.
-5. **¿Dónde puedo encontrar más recursos o soporte para Aspose.Cells?**
-   - Visita [Documentación de Aspose](https://reference.aspose.com/cells/net/) y sus [Foro de soporte](https://forum.aspose.com/c/cells/9) para obtener guías detalladas y ayuda de la comunidad.
+
+**¿Qué es un mapa XML en Excel?**  
+Un mapa XML permite asignar elementos de datos XML a celdas específicas dentro de una hoja de cálculo de Excel.
+
+**¿Puedo usar Aspose.Cells para .NET sin comprar una licencia inmediatamente?**  
+Sí, puedes comenzar con una prueba gratuita o una licencia temporal para fines de evaluación.
+
+**¿Cómo puedo manejar archivos XML grandes de manera eficiente?**  
+Optimice consultando rutas precisas y administrando la memoria de manera efectiva durante el procesamiento.
+
+**¿Es posible actualizar datos de Excel desde una fuente XML automáticamente?**  
+Por supuesto, el aprovechamiento de la función Mapa XML permite realizar actualizaciones dinámicas basadas en cambios en los datos XML.
+
+**¿Dónde puedo encontrar más recursos o soporte para Aspose.Cells?**  
+Visita [Documentación de Aspose](https://reference.aspose.com/cells/net/) y sus [Foro de soporte](https://forum.aspose.com/c/cells/9) para obtener guías detalladas y ayuda de la comunidad.
 
 ## Recursos
 - **Documentación**: [Referencia de Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

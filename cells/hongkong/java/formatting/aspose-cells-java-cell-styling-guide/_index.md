@@ -119,16 +119,22 @@ Worksheet worksheet = workbook.getWorksheets().get(0);
 透過遵循本指南，您現在可以使用 Aspose.Cells for Java 有效地設定 Excel 檔案中儲存格樣式的工具。這不僅可以增強您的數據呈現效果，而且與手動調整相比還可以節省時間。請造訪 Aspose.Cells 以了解更多功能 [文件](https://reference。aspose.com/cells/java/).
 準備好開始設計你的 Excel 表格樣式了嗎？試試看並探索各種可能性！
 ## 常見問題部分
-1. **如何在儲存格中設定自訂字體？**
-   - 使用 `Font` 類別方法類似 `setFontName()` 和 `setBold()`。
-2. **我可以根據單元格值有條件地套用樣式嗎？**
-   - 是的，在套用樣式之前使用 Java 邏輯來確定條件。
-3. **如果我的工作簿包含多張工作表怎麼辦？**
-   - 使用 `getWorksheets().get(index)` 方法。
-4. **如何有效率地處理大型 Excel 文件？**
-   - 使用 Aspose 的流功能分塊處理資料並優化記憶體使用。
-5. **在哪裡可以找到其他樣式選項？**
-   - 諮詢 [Aspose.Cells for Java文檔](https://reference。aspose.com/cells/java/).
+
+**如何在儲存格中設定自訂字體？**  
+使用 `Font` 類別方法類似 `setFontName()` 和 `setBold()`。
+
+**我可以根據單元格值有條件地套用樣式嗎？**  
+是的，在套用樣式之前使用 Java 邏輯來確定條件。
+
+**如果我的工作簿包含多張工作表怎麼辦？**  
+使用 `getWorksheets().get(index)` 方法。
+
+**如何有效率地處理大型 Excel 文件？**  
+使用 Aspose 的流功能分塊處理資料並優化記憶體使用。
+
+**在哪裡可以找到其他樣式選項？**  
+諮詢 [Aspose.Cells for Java文檔](https://reference。aspose.com/cells/java/).
+
 ## 資源
 - [文件](https://reference.aspose.com/cells/java/)
 - [下載庫](https://releases.aspose.com/cells/java/)

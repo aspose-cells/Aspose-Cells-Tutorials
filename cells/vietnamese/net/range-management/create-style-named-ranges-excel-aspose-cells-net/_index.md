@@ -145,20 +145,20 @@ Bây giờ bạn đã thành thạo việc tạo và định dạng các phạm 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Phạm vi được đặt tên là gì?**
-   Phạm vi được đặt tên cho phép bạn gán tên mô tả cho một tập hợp ô cụ thể trong trang tính Excel, giúp đơn giản hóa việc tham chiếu dữ liệu.
+**Phạm vi được đặt tên là gì?**  
+Phạm vi được đặt tên cho phép bạn gán tên mô tả cho một tập hợp ô cụ thể trong trang tính Excel, giúp đơn giản hóa việc tham chiếu dữ liệu.
 
-2. **Làm thế nào để áp dụng nhiều kiểu cho một phạm vi bằng Aspose.Cells .NET?**
-   Tạo riêng biệt `Style` đối tượng cho mỗi thuộc tính kiểu và áp dụng chúng theo trình tự bằng cách sử dụng `SetStyle` phương pháp.
+**Làm thế nào để áp dụng nhiều kiểu cho một phạm vi bằng Aspose.Cells .NET?**  
+Tạo riêng biệt `Style` đối tượng cho mỗi thuộc tính kiểu và áp dụng chúng theo trình tự bằng cách sử dụng `SetStyle` phương pháp.
 
-3. **Tôi có thể sử dụng các phạm vi được đặt tên trên nhiều trang tính khác nhau trong cùng một sổ làm việc không?**
-   Có, phạm vi được đặt tên có thể được xác định trên bất kỳ bảng tính nào trong cùng một sổ làm việc, giúp tăng cường tham chiếu giữa các bảng tính.
+**Tôi có thể sử dụng các phạm vi được đặt tên trên nhiều trang tính khác nhau trong cùng một sổ làm việc không?**  
+Có, phạm vi được đặt tên có thể được xác định trên bất kỳ bảng tính nào trong cùng một sổ làm việc, giúp tăng cường tham chiếu giữa các bảng tính.
 
-4. **Một số vấn đề thường gặp khi tạo kiểu cho phạm vi bằng Aspose.Cells .NET là gì?**
-   Các vấn đề thường gặp bao gồm quên áp dụng giấy phép trước khi vận hành hoặc thiết lập sai thuộc tính kiểu do tên thuộc tính không đúng.
+**Một số vấn đề thường gặp khi tạo kiểu cho phạm vi bằng Aspose.Cells .NET là gì?**  
+Các vấn đề thường gặp bao gồm quên áp dụng giấy phép trước khi vận hành hoặc thiết lập sai thuộc tính kiểu do tên thuộc tính không đúng.
 
-5. **Làm thế nào để đảm bảo các tệp Excel của tôi vẫn được tối ưu hóa sau khi sử dụng Aspose.Cells cho .NET?**
-   Thường xuyên dọn dẹp các phạm vi và kiểu được đặt tên không sử dụng và cân nhắc sử dụng các bản cập nhật hàng loạt để tăng hiệu quả.
+**Làm thế nào để đảm bảo các tệp Excel của tôi vẫn được tối ưu hóa sau khi sử dụng Aspose.Cells cho .NET?**  
+Thường xuyên dọn dẹp các phạm vi và kiểu được đặt tên không sử dụng và cân nhắc sử dụng các bản cập nhật hàng loạt để tăng hiệu quả.
 
 ## Tài nguyên
 

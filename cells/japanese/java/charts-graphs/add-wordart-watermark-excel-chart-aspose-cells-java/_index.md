@@ -143,26 +143,6 @@ Aspose.Cells を使用する際は、以下を考慮してください：
 ## 結論
 これで、Aspose.Cells for Java を使用して **機密透かし付き Excel** チャートを追加する方法について実用的に理解できました。この機能は視覚的な魅力を高め、文書にセキュリティ層を追加します。さらに探求するには、さまざまなテキスト効果を試したり、この機能を大規模なアプリケーションに統合したりしてください。
 
-## FAQ セクション
-1. **Aspose.Cells とは何ですか？**  
-   - Java で Excel ファイルを管理するための強力なライブラリです。  
-2. **Aspose.Cells の始め方は？**  
-   - Maven/Gradle でインストールし、必要に応じてライセンスを設定します。  
-3. **透かしに異なるテキスト効果を追加できますか？**  
-   - はい、さまざまなスタイルの `MsoPresetTextEffect` オプションを試してください。  
-4. **透明度設定時の一般的な問題は何ですか？**  
-   - 透明度のレベルが 0（不透明）から 1（完全に透明）の範囲にあることを確認してください。  
-5. **Aspose.Cells のリソースはどこで見つけられますか？**  
-   - 包括的なガイドは、[ドキュメント](https://reference.aspose.com/cells/java/) をご覧ください。
-
-## リソース
-- [ドキュメント](https://reference.aspose.com/cells/java/)
-- [最新バージョンのダウンロード](https://releases.aspose.com/cells/java/)
-- [ライセンス購入](https://purchase.aspose.com/buy)
-- [無料トライアル](https://releases.aspose.com/cells/java/)
-- [一時ライセンス](https://purchase.aspose.com/temporary-license/)
-- [サポートフォーラム](https://forum.aspose.com/c/cells/9)
-
 ## よくある質問
 **Q: 透かしは印刷された Excel シートに表示されますか？**  
 A: はい、WordArt シェイプはチャートの一部であり、チャートデータと共に印刷されます。
@@ -178,6 +158,29 @@ A: 増加は最小限です。追加されるのは単一のシェイプオブ�
 
 **Q: 後で透かしを削除するにはどうすればよいですか？**  
 A: `chart.getShapes()` で名前またはインデックスでシェイプを見つけ、`shape.delete()` を呼び出します。
+
+**Q: Aspose.Cells とは何ですか？**  
+A: Java で Excel ファイルを管理するための強力なライブラリです。  
+
+**Q: Aspose.Cells の始め方は？**  
+A: Maven/Gradle でインストールし、必要に応じてライセンスを設定します。  
+
+**Q: 透かしに異なるテキスト効果を追加できますか？**  
+A: はい、さまざまなスタイルの `MsoPresetTextEffect` オプションを試してください。  
+
+**Q: 透明度設定時の一般的な問題は何ですか？**  
+A: 透明度のレベルが 0（不透明）から 1（完全に透明）の範囲にあることを確認してください。  
+
+**Q: Aspose.Cells のリソースはどこで見つけられますか？**  
+A: 包括的なガイドは、[ドキュメント](https://reference.aspose.com/cells/java/) をご覧ください。
+
+## リソース
+- [ドキュメント](https://reference.aspose.com/cells/java/)
+- [最新バージョンのダウンロード](https://releases.aspose.com/cells/java/)
+- [ライセンス購入](https://purchase.aspose.com/buy)
+- [無料トライアル](https://releases.aspose.com/cells/java/)
+- [一時ライセンス](https://purchase.aspose.com/temporary-license/)
+- [サポートフォーラム](https://forum.aspose.com/c/cells/9)
 
 ---
 

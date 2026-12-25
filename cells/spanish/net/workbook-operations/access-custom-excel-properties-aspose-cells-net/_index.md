@@ -146,20 +146,20 @@ A estas alturas, ya debería tener una comprensión sólida de cómo acceder a l
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo instalo Aspose.Cells para .NET?**
-   - Instálelo a través de .NET CLI o el Administrador de paquetes como se describió anteriormente.
+**¿Cómo instalo Aspose.Cells para .NET?**  
+Instálelo a través de .NET CLI o el Administrador de paquetes como se describió anteriormente.
 
-2. **¿Puedo utilizar Aspose.Cells sin una licencia?**
-   - Sí, pero con limitaciones. Obtén una licencia de prueba o temporal para acceder a todas las funciones.
+**¿Puedo utilizar Aspose.Cells sin una licencia?**  
+Sí, pero con limitaciones. Obtén una licencia de prueba o temporal para acceder a todas las funciones.
 
-3. **¿Cuáles son los errores comunes al acceder a las propiedades?**
-   - Los problemas comunes incluyen rutas de archivo incorrectas y nombres de propiedad inexistentes. Asegúrese de que la configuración sea correcta antes de ejecutar el código.
+**¿Cuáles son los errores comunes al acceder a las propiedades?**  
+Los problemas comunes incluyen rutas de archivo incorrectas y nombres de propiedad inexistentes. Asegúrese de que la configuración sea correcta antes de ejecutar el código.
 
-4. **¿Cómo puedo integrar Aspose.Cells con otros sistemas?**
-   - Admite integración a través de API, lo que le permite conectarse con bases de datos o servicios web sin problemas.
+**¿Cómo puedo integrar Aspose.Cells con otros sistemas?**  
+Admite integración a través de API, lo que le permite conectarse con bases de datos o servicios web sin problemas.
 
-5. **¿Existe un costo de rendimiento al acceder con frecuencia a propiedades personalizadas?**
-   - El acceso a propiedades personalizadas de forma masiva puede tener implicaciones en el rendimiento; optimice leyendo una sola vez y almacenando en caché los resultados cuando sea posible.
+**¿Existe un costo de rendimiento al acceder con frecuencia a propiedades personalizadas?**  
+El acceso a propiedades personalizadas de forma masiva puede tener implicaciones en el rendimiento; optimice leyendo una sola vez y almacenando en caché los resultados cuando sea posible.
 
 ## Recursos
 - [Documentación de Aspose.Cells](https://reference.aspose.com/cells/net/)

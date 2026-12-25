@@ -76,16 +76,22 @@ Ebben az oktatóanyagban áttekintettük az Excel szeletelők PDF-be exportálá
 - Kísérletezz az Aspose.Cells által támogatott különböző fájlformátumokkal.
 Készen áll a megvalósításra? Próbálja ki a megoldást még ma, és nézze meg, hogyan növelheti termelékenységét!
 ## GYIK szekció
-1. **Ingyenesen használhatom az Aspose.Cells-t?**
-   - Igen, ingyenes próbaverzióval kezdheti. Bővített funkciókért érdemes lehet megfontolni egy ideiglenes licenc megvásárlását vagy beszerzését.
-2. **Az Aspose.Cells kompatibilis az összes Excel verzióval?**
-   - Az Aspose.Cells számos Excel formátumot támogat, beleértve az .xlsx és a régebbi verziókat, például az .xls fájlokat.
-3. **Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**
-   - Optimalizálja a fájlkezelést hatékony könyvtárelérési utak használatával és a memóriahasználat megfelelő kezelésével.
-4. **Testreszabhatom az exportált PDF-et?**
-   - Bár ez az oktatóanyag a közvetlen exportra összpontosít, az Aspose.Cells testreszabási lehetőségeket kínál a kiterjedt API-ján keresztül.
-5. **Hol találok további forrásokat az Aspose.Cells-hez?**
-   - Felfedezés [Az Aspose dokumentációja](https://reference.aspose.com/cells/net/) és a részletes útmutatásért látogasson el a támogató fórumokra.
+
+**Ingyenesen használhatom az Aspose.Cells-t?**  
+Igen, ingyenes próbaverzióval kezdheti. Bővített funkciókért érdemes lehet megfontolni egy ideiglenes licenc megvásárlását vagy beszerzését.
+
+**Az Aspose.Cells kompatibilis az összes Excel verzióval?**  
+Az Aspose.Cells számos Excel formátumot támogat, beleértve az .xlsx és a régebbi verziókat, például az .xls fájlokat.
+
+**Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**  
+Optimalizálja a fájlkezelést hatékony könyvtárelérési utak használatával és a memóriahasználat megfelelő kezelésével.
+
+**Testreszabhatom az exportált PDF-et?**  
+Bár ez az oktatóanyag a közvetlen exportra összpontosít, az Aspose.Cells testreszabási lehetőségeket kínál a kiterjedt API-ján keresztül.
+
+**Hol találok további forrásokat az Aspose.Cells-hez?**  
+Felfedezés [Az Aspose dokumentációja](https://reference.aspose.com/cells/net/) és a részletes útmutatásért látogasson el a támogató fórumokra.
+
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells .NET dokumentáció](https://reference.aspose.com/cells/net/)
 - **Letöltés**: [Aspose.Cells kiadások](https://releases.aspose.com/cells/net/)

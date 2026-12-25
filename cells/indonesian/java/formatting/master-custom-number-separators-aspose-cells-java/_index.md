@@ -99,16 +99,22 @@ Saat bekerja dengan kumpulan data besar di Aspose.Cells, pertimbangkan hal berik
 Dalam tutorial ini, kami mengeksplorasi cara menerapkan pemisah angka kustom menggunakan Aspose.Cells untuk Java. Kemampuan ini sangat penting untuk memastikan kejelasan dan ketepatan data di berbagai format internasional. Dengan keterampilan ini, Anda dapat meningkatkan keterbacaan file Excel yang disesuaikan dengan berbagai preferensi regional.
 Sebagai langkah berikutnya, pertimbangkan untuk menjelajahi fitur pemformatan lain yang disediakan oleh Aspose.Cells atau mengintegrasikannya ke dalam proyek yang lebih besar yang memerlukan kemampuan manipulasi spreadsheet tingkat lanjut.
 ## GYIK szekció
-1. **Bagaimana cara menginstal Aspose.Cells untuk Java?**
-   - Tambahkan dependensi melalui Maven atau Gradle seperti yang ditunjukkan di bagian pengaturan.
-2. **Bisakah saya mengubah pemisah setelah membuat buku kerja?**
-   - Ya, Anda dapat mengatur pemisah khusus kapan saja sebelum menyimpan buku kerja Anda.
-3. **Format apa lagi yang dapat saya gunakan untuk menyimpan buku kerja saya?**
-   - Aspose.Cells mendukung berbagai format termasuk XLSX, CSV, dan PDF.
-4. **Apakah ada batasan dengan uji coba gratis Aspose.Cells?**
-   - Uji coba gratis mungkin memiliki beberapa batasan penggunaan; pertimbangkan untuk mendapatkan lisensi sementara untuk akses penuh selama evaluasi.
-5. **Bagaimana cara memecahkan masalah pemformatan dalam file Excel?**
-   - Pastikan string format kustom Anda benar dan periksa apakah sudah sesuai dengan pengaturan regional yang diharapkan oleh pengguna akhir.
+
+**Bagaimana cara menginstal Aspose.Cells untuk Java?**  
+Tambahkan dependensi melalui Maven atau Gradle seperti yang ditunjukkan di bagian pengaturan.
+
+**Bisakah saya mengubah pemisah setelah membuat buku kerja?**  
+Ya, Anda dapat mengatur pemisah khusus kapan saja sebelum menyimpan buku kerja Anda.
+
+**Format apa lagi yang dapat saya gunakan untuk menyimpan buku kerja saya?**  
+Aspose.Cells mendukung berbagai format termasuk XLSX, CSV, dan PDF.
+
+**Apakah ada batasan dengan uji coba gratis Aspose.Cells?**  
+Uji coba gratis mungkin memiliki beberapa batasan penggunaan; pertimbangkan untuk mendapatkan lisensi sementara untuk akses penuh selama evaluasi.
+
+**Bagaimana cara memecahkan masalah pemformatan dalam file Excel?**  
+Pastikan string format kustom Anda benar dan periksa apakah sudah sesuai dengan pengaturan regional yang diharapkan oleh pengguna akhir.
+
 ## Erőforrás
 Untuk informasi lebih lanjut, Anda dapat menjelajahi sumber daya berikut:
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

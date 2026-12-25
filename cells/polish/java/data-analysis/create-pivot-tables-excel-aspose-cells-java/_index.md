@@ -181,20 +181,20 @@ Kolejne kroki obejmują eksperymentowanie z różnymi zbiorami danych i eksplora
 
 ## Sekcja FAQ
 
-1. **Czy mogę używać Aspose.Cells dla Java bez licencji?**
-   - Tak, ale z pewnymi ograniczeniami, takimi jak znaki wodne oceniające na generowanych dokumentach.
+**Czy mogę używać Aspose.Cells dla Java bez licencji?**  
+Tak, ale z pewnymi ograniczeniami, takimi jak znaki wodne oceniające na generowanych dokumentach.
 
-2. **Jak obsługiwać duże zbiory danych w programie Excel za pomocą Aspose.Cells?**
-   - Wykorzystaj efektywne techniki ładowania danych i zoptymalizuj zarządzanie pamięcią w swojej aplikacji Java.
+**Jak obsługiwać duże zbiory danych w programie Excel za pomocą Aspose.Cells?**  
+Wykorzystaj efektywne techniki ładowania danych i zoptymalizuj zarządzanie pamięcią w swojej aplikacji Java.
 
-3. **Czy można utworzyć wiele tabel przestawnych w jednym skoroszycie?**
-   - Oczywiście, możesz dodać kilka tabel przestawnych w różnych arkuszach w ramach jednego skoroszytu.
+**Czy można utworzyć wiele tabel przestawnych w jednym skoroszycie?**  
+Oczywiście, możesz dodać kilka tabel przestawnych w różnych arkuszach w ramach jednego skoroszytu.
 
-4. **Jakie są najlepsze praktyki formatowania pól tabeli przestawnej?**
-   - Aby zachować spójność i czytelność, użyj wbudowanych stylów i formatów Aspose.Cells.
+**Jakie są najlepsze praktyki formatowania pól tabeli przestawnej?**  
+Aby zachować spójność i czytelność, użyj wbudowanych stylów i formatów Aspose.Cells.
 
-5. **Jak zaktualizować istniejącą tabelę przestawną w programie Excel za pomocą Aspose.Cells?**
-   - Uzyskaj dostęp do obiektu tabeli przestawnej, zmodyfikuj jego właściwości lub źródła danych i ponownie zapisz skoroszyt.
+**Jak zaktualizować istniejącą tabelę przestawną w programie Excel za pomocą Aspose.Cells?**  
+Uzyskaj dostęp do obiektu tabeli przestawnej, zmodyfikuj jego właściwości lub źródła danych i ponownie zapisz skoroszyt.
 
 ## Zasoby
 

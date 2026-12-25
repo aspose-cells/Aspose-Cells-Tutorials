@@ -145,20 +145,20 @@ Explore further by experimenting with different consolidation functions or adjus
 
 ## FAQ Section
 
-1. **How do I install Aspose.Cells for .NET?** 
-   Use the .NET CLI or Package Manager as shown in the setup section.
+**How do I install Aspose.Cells for .NET?**  
+Use the .NET CLI or Package Manager as shown in the setup section.
 
-2. **Can I apply subtotals to multiple columns at once?**
-   Yes, specify additional column indexes in the `Subtotal` method's array parameter.
+**Can I apply subtotals to multiple columns at once?**  
+Yes, specify additional column indexes in the `Subtotal` method's array parameter.
 
-3. **What if my subtotal calculations are incorrect?**
-   Double-check your cell range and consolidation function settings for accuracy.
+**What if my subtotal calculations are incorrect?**  
+Double-check your cell range and consolidation function settings for accuracy.
 
-4. **How do I obtain a temporary license?**
-   Visit [Aspose's temporary license page](https://purchase.aspose.com/temporary-license/) to request one.
+**How do I obtain a temporary license?**  
+Visit [Aspose's temporary license page](https://purchase.aspose.com/temporary-license/) to request one.
 
-5. **Where can I find more examples of Aspose.Cells functionalities?**
-   The [official documentation and forums](https://forum.aspose.com/c/cells/9) are excellent resources for further exploration.
+**Where can I find more examples of Aspose.Cells functionalities?**  
+The [official documentation and forums](https://forum.aspose.com/c/cells/9) are excellent resources for further exploration.
 
 ## Resources
 - **Documentation**: [Aspose.Cells for .NET Documentation](https://reference.aspose.com/cells/net/)

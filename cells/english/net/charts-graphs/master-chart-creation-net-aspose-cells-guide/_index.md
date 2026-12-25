@@ -185,20 +185,20 @@ Next steps include exploring more advanced features like conditional formatting 
 
 ## FAQ Section
 
-1. **How do I install Aspose.Cells?**
-   - Use NuGet Package Manager or .NET CLI as shown in the setup section.
-   
-2. **Can I use Aspose.Cells without a license?**
-   - Yes, but with limitations. Obtain a temporary or commercial license for full functionality.
+**How do I install Aspose.Cells?**  
+Use NuGet Package Manager or .NET CLI as shown in the setup section.
 
-3. **What chart types are supported by Aspose.Cells?**
-   - Various types including Column, Line, Pie, and more.
+**Can I use Aspose.Cells without a license?**  
+Yes, but with limitations. Obtain a temporary or commercial license for full functionality.
 
-4. **How do I change the series type in a chart?**
-   - Modify the `Type` property of an NSeries object as demonstrated.
+**What chart types are supported by Aspose.Cells?**  
+Various types including Column, Line, Pie, and more.
 
-5. **Where can I find documentation for Aspose.Cells?**
-   - Visit [Aspose Documentation](https://reference.aspose.com/cells/net/) for detailed guides and examples.
+**How do I change the series type in a chart?**  
+Modify the `Type` property of an NSeries object as demonstrated.
+
+**Where can I find documentation for Aspose.Cells?**  
+Visit [Aspose Documentation](https://reference.aspose.com/cells/net/) for detailed guides and examples.
 
 ## Resources
 

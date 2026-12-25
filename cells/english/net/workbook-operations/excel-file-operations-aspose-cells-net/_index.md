@@ -218,20 +218,20 @@ By following this guide, you've learned how to open, access, sort, and save Exce
 
 ## FAQ Section
 
-1. **What is Aspose.Cells for .NET?**
-   - It's a powerful library that allows programmatic Excel file manipulation, offering features like reading, writing, editing, and converting between different formats.
+**What is Aspose.Cells for .NET?**  
+It's a powerful library that allows programmatic Excel file manipulation, offering features like reading, writing, editing, and converting between different formats.
 
-2. **How do I install Aspose.Cells in my project?**
-   - Use the NuGet Package Manager or .NET CLI to add it as described earlier.
+**How do I install Aspose.Cells in my project?**  
+Use the NuGet Package Manager or .NET CLI to add it as described earlier.
 
-3. **Can I use Aspose.Cells for commercial purposes?**
-   - Yes, but you need to purchase a license for commercial use. You can acquire a free trial or temporary license to evaluate its features.
+**Can I use Aspose.Cells for commercial purposes?**  
+Yes, but you need to purchase a license for commercial use. You can acquire a free trial or temporary license to evaluate its features.
 
-4. **Is Aspose.Cells compatible with all Excel versions?**
-   - Aspose.Cells supports a wide range of Excel formats including XLSX, XLS, and CSV among others.
+**Is Aspose.Cells compatible with all Excel versions?**  
+Aspose.Cells supports a wide range of Excel formats including XLSX, XLS, and CSV among others.
 
-5. **What should I do if I encounter performance issues?**
-   - Review your code for efficient memory use, consider optimizing sorting logic, or consult the [Aspose documentation](https://reference.aspose.com/cells/net/) for best practices.
+**What should I do if I encounter performance issues?**  
+Review your code for efficient memory use, consider optimizing sorting logic, or consult the [Aspose documentation](https://reference.aspose.com/cells/net/) for best practices.
 
 ## Resources
 

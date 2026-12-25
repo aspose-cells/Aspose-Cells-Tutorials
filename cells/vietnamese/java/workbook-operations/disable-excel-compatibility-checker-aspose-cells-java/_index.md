@@ -109,16 +109,21 @@ Bằng cách làm theo hướng dẫn này, bạn đã biết cách tắt trình
 - Tích hợp Aspose.Cells vào một dự án Java lớn hơn để tự động hóa các hoạt động của Excel.
 
 ## Phần Câu hỏi thường gặp
-1. **Công cụ kiểm tra khả năng tương thích trong Excel là gì?**
-   - Tính năng này sẽ cảnh báo người dùng về các sự cố tiềm ẩn khi mở tệp Excel được tạo ở phiên bản mới hơn trong phiên bản cũ hơn.
-2. **Việc tắt nó sẽ ảnh hưởng thế nào tới các tập tin của tôi?**
-   - Việc tắt tính năng này sẽ ngăn chặn các cảnh báo nhưng không xóa các tính năng không được hỗ trợ, có thể gây ra lỗi nếu sử dụng.
-3. **Tôi vẫn có thể sử dụng các tính năng khác của Aspose.Cells sau khi tắt trình kiểm tra khả năng tương thích chứ?**
-   - Có, cài đặt này chỉ ảnh hưởng đến việc kiểm tra khả năng tương thích chứ không ảnh hưởng đến quyền truy cập vào các tính năng khác.
-4. **Có sự khác biệt về hiệu suất khi tắt trình kiểm tra khả năng tương thích không?**
-   - Vô hiệu hóa tính năng này có thể cải thiện hiệu suất đôi chút bằng cách bỏ qua các lần kiểm tra bổ sung trong quá trình lưu/tải tệp.
-5. **Tôi có cần giấy phép cho tất cả các chức năng của Aspose.Cells không?**
-   - Cần có giấy phép tạm thời hoặc đầy đủ để sử dụng các tính năng nâng cao mà không bị giới hạn.
+
+**Công cụ kiểm tra khả năng tương thích trong Excel là gì?**  
+Tính năng này sẽ cảnh báo người dùng về các sự cố tiềm ẩn khi mở tệp Excel được tạo ở phiên bản mới hơn trong phiên bản cũ hơn.
+
+**Việc tắt nó sẽ ảnh hưởng thế nào tới các tập tin của tôi?**  
+Việc tắt tính năng này sẽ ngăn chặn các cảnh báo nhưng không xóa các tính năng không được hỗ trợ, có thể gây ra lỗi nếu sử dụng.
+
+**Tôi vẫn có thể sử dụng các tính năng khác của Aspose.Cells sau khi tắt trình kiểm tra khả năng tương thích chứ?**  
+Có, cài đặt này chỉ ảnh hưởng đến việc kiểm tra khả năng tương thích chứ không ảnh hưởng đến quyền truy cập vào các tính năng khác.
+
+**Có sự khác biệt về hiệu suất khi tắt trình kiểm tra khả năng tương thích không?**  
+Vô hiệu hóa tính năng này có thể cải thiện hiệu suất đôi chút bằng cách bỏ qua các lần kiểm tra bổ sung trong quá trình lưu/tải tệp.
+
+**Tôi có cần giấy phép cho tất cả các chức năng của Aspose.Cells không?**  
+Cần có giấy phép tạm thời hoặc đầy đủ để sử dụng các tính năng nâng cao mà không bị giới hạn.
 
 ## Tài nguyên
 - [Tài liệu Java Aspose.Cells](https://reference.aspose.com/cells/java/)

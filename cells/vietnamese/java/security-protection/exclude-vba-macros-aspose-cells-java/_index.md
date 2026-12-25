@@ -183,11 +183,12 @@ Trong hướng dẫn này, bạn đã học cách loại trừ macro VBA khỏi 
 Sẵn sàng triển khai giải pháp này? Hãy bắt đầu dùng thử miễn phí ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để thiết lập Aspose.Cells mà không cần Maven hoặc Gradle?**
-   - Tải JAR từ [Tải xuống Aspose](https://releases.aspose.com/cells/java/)và thêm nó vào đường dẫn xây dựng dự án của bạn theo cách thủ công.
 
-2. **Tôi có thể loại trừ các thành phần khác ngoài macro VBA không?**
-   - Vâng, điều chỉnh `LoadFilter` tùy chọn phù hợp để lọc ra các thành phần khác nhau của sổ làm việc.
+**Làm thế nào để thiết lập Aspose.Cells mà không cần Maven hoặc Gradle?**  
+Tải JAR từ [Tải xuống Aspose](https://releases.aspose.com/cells/java/)và thêm nó vào đường dẫn xây dựng dự án của bạn theo cách thủ công.
 
-3. **Nếu bảng tính của tôi vẫn chứa VBA sau khi lọc thì sao?**
-   - Đảm bảo đường dẫn tệp chính xác và xác minh rằng `LoadOptions` được cấu hình đúng cách.
+**Tôi có thể loại trừ các thành phần khác ngoài macro VBA không?**  
+Vâng, điều chỉnh `LoadFilter` tùy chọn phù hợp để lọc ra các thành phần khác nhau của sổ làm việc.
+
+**Nếu bảng tính của tôi vẫn chứa VBA sau khi lọc thì sao?**  
+Đảm bảo đường dẫn tệp chính xác và xác minh rằng `LoadOptions` được cấu hình đúng cách.

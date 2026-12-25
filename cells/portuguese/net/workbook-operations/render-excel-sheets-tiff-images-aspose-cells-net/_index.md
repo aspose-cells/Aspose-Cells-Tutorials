@@ -167,16 +167,21 @@ Seguindo este guia, você aprendeu a usar o Aspose.Cells para .NET para renderiz
 Pronto para se aprofundar? Experimente implementar a solução em seus projetos hoje mesmo!
 
 ## Seção de perguntas frequentes
-1. **Como lidar com várias folhas?**
-   - Iterar sobre `book.Worksheets` coleção para acessar cada folha individualmente.
-2. **Posso renderizar apenas células específicas em uma imagem?**
-   - Sim, especificando um intervalo dentro da planilha usando `SheetRender` opções.
-3. **O Aspose.Cells é gratuito para uso comercial?**
-   - Uma licença de teste está disponível; no entanto, você precisa de uma licença comprada para ambientes de produção.
-4. **Quais são as alternativas à compactação TIFF?**
-   - Considere outros formatos suportados pelo Aspose, como PNG ou JPEG, com base em suas necessidades.
-5. **Como soluciono erros de renderização?**
-   - Verifique cuidadosamente as mensagens de erro e certifique-se de que todos os caminhos e índices estejam corretos; consulte o [Documentação Aspose](https://reference.aspose.com/cells/net/) para dicas de solução de problemas.
+
+**Como lidar com várias folhas?**  
+Iterar sobre `book.Worksheets` coleção para acessar cada folha individualmente.
+
+**Posso renderizar apenas células específicas em uma imagem?**  
+Sim, especificando um intervalo dentro da planilha usando `SheetRender` opções.
+
+**O Aspose.Cells é gratuito para uso comercial?**  
+Uma licença de teste está disponível; no entanto, você precisa de uma licença comprada para ambientes de produção.
+
+**Quais são as alternativas à compactação TIFF?**  
+Considere outros formatos suportados pelo Aspose, como PNG ou JPEG, com base em suas necessidades.
+
+**Como soluciono erros de renderização?**  
+Verifique cuidadosamente as mensagens de erro e certifique-se de que todos os caminhos e índices estejam corretos; consulte o [Documentação Aspose](https://reference.aspose.com/cells/net/) para dicas de solução de problemas.
 
 ## Recursos
 - **Documentação**: Explore guias abrangentes em [Documentação do Aspose.Cells](https://docs.aspose.com/cells/net/).

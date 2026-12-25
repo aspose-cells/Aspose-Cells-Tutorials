@@ -165,9 +165,12 @@ A teljesítmény optimalizálása érdekében:
 Dengan mengikuti panduan ini, Anda telah mempelajari cara membuat, mengonfigurasi, dan menyesuaikan diagram pai di Excel menggunakan Aspose.Cells untuk Java. Pustaka canggih ini memungkinkan pengembang untuk mengintegrasikan fungsionalitas spreadsheet tingkat lanjut ke dalam aplikasi Java mereka dengan lancar.
 Untuk penjelajahan lebih lanjut, pertimbangkan untuk mempelajari jenis bagan lain atau memperluas kemampuan manipulasi data Anda dengan fitur tambahan yang ditawarkan oleh Aspose.Cells.
 ## GYIK szekció
-1. **Ingyenesen használhatom az Aspose.Cells-t?**
-   - Ya, uji coba gratis tersedia. Untuk akses fitur lengkap tanpa batasan, Anda dapat mengajukan lisensi sementara.
-2. **Apakah mungkin untuk membuat jenis bagan lain menggunakan Aspose.Cells?**
-   - Tentu saja! Anda dapat membuat diagram batang, diagram garis, dan lainnya dengan menyesuaikan `ChartType`.
-3. **Bagaimana cara menangani kumpulan data besar di Excel dengan Java?**
-   - Gunakan teknik pemuatan data yang efisien dan pertimbangkan streaming untuk file yang sangat besar.
+
+**Ingyenesen használhatom az Aspose.Cells-t?**  
+Ya, uji coba gratis tersedia. Untuk akses fitur lengkap tanpa batasan, Anda dapat mengajukan lisensi sementara.
+
+**Apakah mungkin untuk membuat jenis bagan lain menggunakan Aspose.Cells?**  
+Tentu saja! Anda dapat membuat diagram batang, diagram garis, dan lainnya dengan menyesuaikan `ChartType`.
+
+**Bagaimana cara menangani kumpulan data besar di Excel dengan Java?**  
+Gunakan teknik pemuatan data yang efisien dan pertimbangkan streaming untuk file yang sangat besar.

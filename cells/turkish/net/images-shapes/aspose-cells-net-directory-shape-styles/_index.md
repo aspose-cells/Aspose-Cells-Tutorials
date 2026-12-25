@@ -207,11 +207,12 @@ Bu eğitim boyunca, Java'nın Excel dosyalarındaki dizinleri yönetmek ve veri 
 **Harekete Geçme Çağrısı:** Bu çözümleri bugün projenizde uygulamaya çalışın!
 
 ## SSS Bölümü
-1. **Aspose.Cells kullanırken Java ile .NET arasındaki uyumluluğu nasıl sağlayabilirim?**
-   - Her iki ortamın da doğru şekilde ayarlandığından emin olun; bağımlılıklara ve kitaplık sürümlerine odaklanın.
 
-2. **Java'da dizin oluştururken karşılaşılan yaygın sorunlar nelerdir?**
-   - İstisnaları önlemek için izin hatalarını kontrol edin ve yolun doğruluğunu doğrulayın.
+**Aspose.Cells kullanırken Java ile .NET arasındaki uyumluluğu nasıl sağlayabilirim?**  
+Her iki ortamın da doğru şekilde ayarlandığından emin olun; bağımlılıklara ve kitaplık sürümlerine odaklanın.
 
-3. **Aspose.Cells'deki önceden tanımlanmış seçeneklerin ötesinde çizgi stilini özelleştirebilir miyim?**
-   - Düz veya kesikli gibi standart stiller olmasına rağmen, özelleştirmeler yerleşik yöntemlerin dışında ek mantık gerektirebilir.
+**Java'da dizin oluştururken karşılaşılan yaygın sorunlar nelerdir?**  
+İstisnaları önlemek için izin hatalarını kontrol edin ve yolun doğruluğunu doğrulayın.
+
+**Aspose.Cells'deki önceden tanımlanmış seçeneklerin ötesinde çizgi stilini özelleştirebilir miyim?**  
+Düz veya kesikli gibi standart stiller olmasına rağmen, özelleştirmeler yerleşik yöntemlerin dışında ek mantık gerektirebilir.

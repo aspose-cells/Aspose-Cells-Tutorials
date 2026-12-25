@@ -129,20 +129,20 @@ Sẵn sàng nâng cao khả năng phân tích dữ liệu của bạn? Triển k
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Cells dành cho .NET là gì?**
-   - Đây là thư viện cho phép các nhà phát triển làm việc với các tệp Excel theo cách lập trình.
+**Aspose.Cells dành cho .NET là gì?**  
+Đây là thư viện cho phép các nhà phát triển làm việc với các tệp Excel theo cách lập trình.
 
-2. **Làm thế nào để xử lý hiệu quả các tập dữ liệu lớn bằng Aspose.Cells?**
-   - Tối ưu hóa xử lý dữ liệu và thực hiện các biện pháp quản lý bộ nhớ tốt nhất.
+**Làm thế nào để xử lý hiệu quả các tập dữ liệu lớn bằng Aspose.Cells?**  
+Tối ưu hóa xử lý dữ liệu và thực hiện các biện pháp quản lý bộ nhớ tốt nhất.
 
-3. **Tôi có thể tùy chỉnh nhiều hơn chuỗi null trong bảng tổng hợp không?**
-   - Vâng, hãy khám phá nhiều đặc tính khác nhau như `DisplayNullString` để tùy chỉnh thêm.
+**Tôi có thể tùy chỉnh nhiều hơn chuỗi null trong bảng tổng hợp không?**  
+Vâng, hãy khám phá nhiều đặc tính khác nhau như `DisplayNullString` để tùy chỉnh thêm.
 
-4. **Tôi có cần giấy phép để sử dụng Aspose.Cells không?**
-   - Có bản dùng thử miễn phí; tuy nhiên, cần phải có giấy phép để tiếp tục sử dụng sau thời gian dùng thử.
+**Tôi có cần giấy phép để sử dụng Aspose.Cells không?**  
+Có bản dùng thử miễn phí; tuy nhiên, cần phải có giấy phép để tiếp tục sử dụng sau thời gian dùng thử.
 
-5. **Tôi có thể tìm thêm tài nguyên về cách sử dụng Aspose.Cells cho .NET ở đâu?**
-   - Ghé thăm họ [tài liệu](https://reference.aspose.com/cells/net/) và khám phá các liên kết khác được cung cấp trong hướng dẫn này.
+**Tôi có thể tìm thêm tài nguyên về cách sử dụng Aspose.Cells cho .NET ở đâu?**  
+Ghé thăm họ [tài liệu](https://reference.aspose.com/cells/net/) và khám phá các liên kết khác được cung cấp trong hướng dẫn này.
 
 ## Tài nguyên
 

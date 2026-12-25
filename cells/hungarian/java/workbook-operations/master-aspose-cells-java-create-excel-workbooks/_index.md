@@ -147,16 +147,21 @@ Ebben az oktatóanyagban megtanultad, hogyan hozhatsz létre, menthetsz és keze
 Készségeid további fejlesztéséhez fedezd fel az Aspose.Cells által kínált további funkciókat, és fontold meg azok integrálását összetettebb rendszerekbe vagy munkafolyamatokba.
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells Java-hoz?**
-   - Egy olyan könyvtár, amely lehetővé teszi a fejlesztők számára Excel fájlok létrehozását és kezelését Java használatával.
-2. **Hogyan adhatok hozzá regisztrált hivatkozást VBA-ban?**
-   - Használd a `addRegisteredReference` metódus megfelelő paraméterekkel, például GUID-okkal és fájlelérési utakkal.
-3. **Használhatom az Aspose.Cells-t licenc nélkül?**
-   - Ingyenes próbaverzióval kezdheted, de a teljes licenc megvásárlásáig korlátozásokkal kell szembenézned.
-4. **Milyen gyakori problémák merülhetnek fel munkafüzetek mentésekor?**
-   - Győződjön meg a helyes könyvtárelérési utakat és a fájlok írásához szükséges jogosultságokat.
-5. **Hogyan kezelhetem a memóriahasználatot az Aspose.Cells-ben?**
-   - Konfigurálja a memóriabeállításokat a `Workbook.setMemorySetting`.
+
+**Mi az Aspose.Cells Java-hoz?**  
+Egy olyan könyvtár, amely lehetővé teszi a fejlesztők számára Excel fájlok létrehozását és kezelését Java használatával.
+
+**Hogyan adhatok hozzá regisztrált hivatkozást VBA-ban?**  
+Használd a `addRegisteredReference` metódus megfelelő paraméterekkel, például GUID-okkal és fájlelérési utakkal.
+
+**Használhatom az Aspose.Cells-t licenc nélkül?**  
+Ingyenes próbaverzióval kezdheted, de a teljes licenc megvásárlásáig korlátozásokkal kell szembenézned.
+
+**Milyen gyakori problémák merülhetnek fel munkafüzetek mentésekor?**  
+Győződjön meg a helyes könyvtárelérési utakat és a fájlok írásához szükséges jogosultságokat.
+
+**Hogyan kezelhetem a memóriahasználatot az Aspose.Cells-ben?**  
+Konfigurálja a memóriabeállításokat a `Workbook.setMemorySetting`.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/java/)

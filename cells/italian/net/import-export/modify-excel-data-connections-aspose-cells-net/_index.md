@@ -144,16 +144,20 @@ Ora hai imparato a modificare le connessioni dati di Excel utilizzando Aspose.Ce
 
 ## Sezione FAQ
 
-1. **Come posso gestire più connessioni dati?**
-   - Accedi ad essi utilizzando un indice, come `workbook.DataConnections[1]`e ripetere l'operazione su tutte le connessioni, se necessario.
-2. **Posso modificare dinamicamente il tipo di origine dati?**
-   - Sì, modificando proprietà come `ConnectionInfo` in base alla logica della tua applicazione.
-3. **Cosa succede se l'aggiornamento della connessione dati non riesce?**
-   - Assicurarsi che percorsi e autorizzazioni siano corretti; registrare eventuali eccezioni per la risoluzione dei problemi.
-4. **È possibile automatizzare queste modifiche nei processi batch?**
-   - Certamente, integra questo codice in script batch o attività pianificate per aggiornamenti automatici.
-5. **Come posso risolvere i problemi con Aspose.Cells?**
-   - Utilizzare la registrazione in modo estensivo e fare riferimento a [Forum di Aspose](https://forum.aspose.com/c/cells/9) per il sostegno della comunità.
+**Come posso gestire più connessioni dati?**  
+Accedi ad essi utilizzando un indice, come `workbook.DataConnections[1]`e ripetere l'operazione su tutte le connessioni, se necessario.
+
+**Posso modificare dinamicamente il tipo di origine dati?**  
+Sì, modificando proprietà come `ConnectionInfo` in base alla logica della tua applicazione.
+
+**Cosa succede se l'aggiornamento della connessione dati non riesce?**  
+Assicurarsi che percorsi e autorizzazioni siano corretti; registrare eventuali eccezioni per la risoluzione dei problemi.
+
+**È possibile automatizzare queste modifiche nei processi batch?**  
+Certamente, integra questo codice in script batch o attività pianificate per aggiornamenti automatici.
+
+**Come posso risolvere i problemi con Aspose.Cells?**  
+Utilizzare la registrazione in modo estensivo e fare riferimento a [Forum di Aspose](https://forum.aspose.com/c/cells/9) per il sostegno della comunità.
 
 ## Risorse
 

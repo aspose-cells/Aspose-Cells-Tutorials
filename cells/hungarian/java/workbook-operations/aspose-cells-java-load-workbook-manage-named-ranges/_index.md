@@ -132,20 +132,20 @@ Készen állsz a következő lépésre? Látogass el ide: [Az Aspose dokumentác
 
 ## GYIK szekció
 
-1. **Mi az a névvel ellátott tartomány az Excelben?**
-   - Egy elnevezett tartomány lehetővé teszi, hogy cellákra vagy cellacsoportokra név szerint hivatkozzunk cellahivatkozások helyett, ami leegyszerűsíti az összetett adatműveleteket.
+**Mi az a névvel ellátott tartomány az Excelben?**  
+Egy elnevezett tartomány lehetővé teszi, hogy cellákra vagy cellacsoportokra név szerint hivatkozzunk cellahivatkozások helyett, ami leegyszerűsíti az összetett adatműveleteket.
 
-2. **Hogyan kezelhetek hatékonyan nagy munkafüzeteket az Aspose.Cells segítségével?**
-   - Használjon memóriakezelési gyakorlatokat és kötegelt feldolgozást, ahol lehetséges, a teljesítmény növelése érdekében.
+**Hogyan kezelhetek hatékonyan nagy munkafüzeteket az Aspose.Cells segítségével?**  
+Használjon memóriakezelési gyakorlatokat és kötegelt feldolgozást, ahol lehetséges, a teljesítmény növelése érdekében.
 
-3. **Használhatom az Aspose.Cells-t egy webes alkalmazásban?**
-   - Igen, az Aspose.Cells integrálható mind asztali, mind szerveroldali alkalmazásokba, beleértve a webes alkalmazásokat is.
+**Használhatom az Aspose.Cells-t egy webes alkalmazásban?**  
+Igen, az Aspose.Cells integrálható mind asztali, mind szerveroldali alkalmazásokba, beleértve a webes alkalmazásokat is.
 
-4. **Van támogatás a különböző Excel fájlformátumokhoz?**
-   - Abszolút! Az Aspose.Cells különféle formátumokat támogat, például XLS, XLSX, CSV és egyebeket.
+**Van támogatás a különböző Excel fájlformátumokhoz?**  
+Abszolút! Az Aspose.Cells különféle formátumokat támogat, például XLS, XLSX, CSV és egyebeket.
 
-5. **Hogyan kezeljem a kivételeket fájlok betöltésekor?**
-   - Implementáljon try-catch blokkokat a munkafüzet-műveletek során fellépő potenciális IO- vagy formátummal kapcsolatos kivételek kezelésére.
+**Hogyan kezeljem a kivételeket fájlok betöltésekor?**  
+Implementáljon try-catch blokkokat a munkafüzet-műveletek során fellépő potenciális IO- vagy formátummal kapcsolatos kivételek kezelésére.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

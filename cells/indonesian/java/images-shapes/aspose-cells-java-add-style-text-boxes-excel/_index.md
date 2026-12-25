@@ -168,16 +168,21 @@ Jelajahi fungsionalitas tambahan Aspose.Cells dengan mempelajari dokumentasi res
 Cobalah menerapkan teknik ini dalam proyek Anda hari ini dan rasakan peningkatan fungsionalitas yang ditawarkannya!
 
 ## GYIK szekció
-1. **Bagaimana cara menginstal Aspose.Cells untuk Java?**
-   - Gunakan Maven atau Gradle untuk memasukkannya sebagai dependensi dalam proyek Anda, pastikan Anda memiliki versi 25.3 atau lebih tinggi.
-2. **Bisakah kotak teks ditambahkan secara terprogram tanpa menginstal Excel?**
-   - Ya, Aspose.Cells menangani semua operasi secara internal, tidak memerlukan instalasi Excel di server.
-3. **Apakah ada batasan berapa banyak kotak teks yang dapat ditambahkan?**
-   - Tidak ada batasan yang melekat, tetapi kinerja dapat bervariasi dengan sejumlah besar bentuk yang kompleks.
-4. **Bagaimana cara mengelola gaya untuk beberapa kotak teks secara efisien?**
-   - Gunakan objek gaya dan terapkan ke beberapa kotak teks untuk menjaga konsistensi dan mengurangi redundansi.
-5. **Apa praktik terbaik untuk manajemen memori saat menggunakan Aspose.Cells?**
-   - Buang buku kerja dan sumber daya segera setelah digunakan, dan pantau penggunaan memori selama pemrosesan.
+
+**Bagaimana cara menginstal Aspose.Cells untuk Java?**  
+Gunakan Maven atau Gradle untuk memasukkannya sebagai dependensi dalam proyek Anda, pastikan Anda memiliki versi 25.3 atau lebih tinggi.
+
+**Bisakah kotak teks ditambahkan secara terprogram tanpa menginstal Excel?**  
+Ya, Aspose.Cells menangani semua operasi secara internal, tidak memerlukan instalasi Excel di server.
+
+**Apakah ada batasan berapa banyak kotak teks yang dapat ditambahkan?**  
+Tidak ada batasan yang melekat, tetapi kinerja dapat bervariasi dengan sejumlah besar bentuk yang kompleks.
+
+**Bagaimana cara mengelola gaya untuk beberapa kotak teks secara efisien?**  
+Gunakan objek gaya dan terapkan ke beberapa kotak teks untuk menjaga konsistensi dan mengurangi redundansi.
+
+**Apa praktik terbaik untuk manajemen memori saat menggunakan Aspose.Cells?**  
+Buang buku kerja dan sumber daya segera setelah digunakan, dan pantau penggunaan memori selama pemrosesan.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

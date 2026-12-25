@@ -135,16 +135,21 @@ ArrayList<String> lstLabels = ch.getCategoryAxis().getAxisLabels();
 Masz teraz kompletną, gotową do produkcji metodę **obsługi dużych plików Excel** i wyodrębniania ich etykiet osi wykresów przy użyciu Aspose.Cells for Java. Od ładowania skoroszytu po odczyt etykiet po obliczeniu wykresu, każdy krok został omówiony. Śmiało eksperymentuj z dodatkowymi typami wykresów, osiami pomocniczymi lub niestandardowym formatowaniem, integrując to w swoich aplikacjach.
 
 ## Sekcja FAQ
-1. **Jak efektywnie obsługiwać duże pliki Excel?**  
-   - Rozważ podzielenie przetwarzania na mniejsze zadania, użycie API strumieniowych oraz jawne zwalnianie obiektów.  
-2. **Czy mogę używać Aspose.Cells w innych językach programowania?**  
-   - Tak, Aspose udostępnia biblioteki dla .NET, C++, Pythona i innych.  
-3. **Co zrobić, jeśli mój wykres ma wiele osi?**  
-   - Uzyskaj dostęp do każdej osi metodami takimi jak `getSecondaryCategoryAxis()`.  
-4. **Jak sformatować pobrane etykiety?**  
-   - Skorzystaj z API formatowania Aspose.Cells po uzyskaniu ciągów etykiet.  
-5. **Czy istnieje wsparcie dla wykresów 3D?**  
-   - Tak, Aspose.Cells obsługuje typy wykresów 3D; wyodrębnianie osi działa podobnie.
+
+**Jak efektywnie obsługiwać duże pliki Excel?**  
+Rozważ podzielenie przetwarzania na mniejsze zadania, użycie API strumieniowych oraz jawne zwalnianie obiektów.  
+
+**Czy mogę używać Aspose.Cells w innych językach programowania?**  
+Tak, Aspose udostępnia biblioteki dla .NET, C++, Pythona i innych.  
+
+**Co zrobić, jeśli mój wykres ma wiele osi?**  
+Uzyskaj dostęp do każdej osi metodami takimi jak `getSecondaryCategoryAxis()`.  
+
+**Jak sformatować pobrane etykiety?**  
+Skorzystaj z API formatowania Aspose.Cells po uzyskaniu ciągów etykiet.  
+
+**Czy istnieje wsparcie dla wykresów 3D?**  
+Tak, Aspose.Cells obsługuje typy wykresów 3D; wyodrębnianie osi działa podobnie.
 
 ## Często zadawane pytania
 **P:** Czy to podejście działa z chronionymi hasłem skoroszytami?  

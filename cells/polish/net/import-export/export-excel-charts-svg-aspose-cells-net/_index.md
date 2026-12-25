@@ -101,16 +101,21 @@ Postępując zgodnie z tym przewodnikiem, nauczyłeś się, jak eksportować wyk
 Aby dowiedzieć się więcej o możliwościach pakietu Aspose.Cells, zapoznaj się z jego dokumentacją lub poeksperymentuj z dodatkowymi funkcjami wykresów.
 
 ## Sekcja FAQ
-1. **Czy mogę eksportować wiele wykresów z jednego arkusza kalkulacyjnego?**
-   - Tak, powtórz `Charts` kolekcja umożliwiająca indywidualny dostęp do każdego wykresu.
-2. **Do czego służy SVGFitToViewPort?**
-   - Gwarantuje to, że eksportowany plik SVG będzie mieścił się w wymiarach obszaru widoku, zachowując proporcje obrazu.
-3. **Jak wydajnie obsługiwać duże pliki Excela?**
-   - Przy przetwarzaniu większych zbiorów danych należy stosować strumienie i metody oszczędzające pamięć.
-4. **Czy Aspose.Cells jest kompatybilny ze wszystkimi wersjami .NET?**
-   - Tak, obsługuje różne wersje .NET Framework i .NET Core.
-5. **Jakie są zalety używania formatu SVG w porównaniu z innymi formatami, np. PNG?**
-   - Pliki SVG można skalować bez utraty jakości, a w przypadku grafiki wektorowej mają one zazwyczaj mniejszy rozmiar.
+
+**Czy mogę eksportować wiele wykresów z jednego arkusza kalkulacyjnego?**  
+Tak, powtórz `Charts` kolekcja umożliwiająca indywidualny dostęp do każdego wykresu.
+
+**Do czego służy SVGFitToViewPort?**  
+Gwarantuje to, że eksportowany plik SVG będzie mieścił się w wymiarach obszaru widoku, zachowując proporcje obrazu.
+
+**Jak wydajnie obsługiwać duże pliki Excela?**  
+Przy przetwarzaniu większych zbiorów danych należy stosować strumienie i metody oszczędzające pamięć.
+
+**Czy Aspose.Cells jest kompatybilny ze wszystkimi wersjami .NET?**  
+Tak, obsługuje różne wersje .NET Framework i .NET Core.
+
+**Jakie są zalety używania formatu SVG w porównaniu z innymi formatami, np. PNG?**  
+Pliki SVG można skalować bez utraty jakości, a w przypadku grafiki wektorowej mają one zazwyczaj mniejszy rozmiar.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/)

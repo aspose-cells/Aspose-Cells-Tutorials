@@ -137,16 +137,21 @@ Seguendo questa guida, hai imparato a gestire efficacemente le righe in Excel ut
 Come passaggi successivi, valuta la possibilità di esplorare altre funzionalità di Aspose.Cells, come la formattazione delle celle o la generazione di grafici, per ampliare ulteriormente il tuo kit di strumenti di gestione di Excel.
 
 ## Sezione FAQ
-1. **Che cosa è Aspose.Cells?** 
-   Aspose.Cells è una potente libreria per la gestione programmatica dei file Excel in vari linguaggi di programmazione, tra cui Java.
-2. **Posso usare Aspose.Cells con altri formati di fogli di calcolo?**
-   Sì, Aspose.Cells supporta numerosi formati, tra cui XLSX, CSV e PDF.
-3. **Come gestisco le eccezioni durante l'inserimento o l'eliminazione di righe?**
-   Inserisci sempre le tue operazioni in blocchi try-catch per gestire con eleganza i potenziali errori.
-4. **Esiste un limite al numero di righe che possono essere inserite o eliminate?**
-   Sebbene Aspose.Cells supporti set di dati di grandi dimensioni, le prestazioni possono variare a seconda delle risorse di sistema e della complessità del file Excel.
-5. **Posso automatizzare questi processi per più file contemporaneamente?**
-   Sì, puoi scorrere più file nella tua applicazione per applicare operazioni sulle righe a livello di programmazione.
+
+**Che cosa è Aspose.Cells?**  
+Aspose.Cells è una potente libreria per la gestione programmatica dei file Excel in vari linguaggi di programmazione, tra cui Java.
+
+**Posso usare Aspose.Cells con altri formati di fogli di calcolo?**  
+Sì, Aspose.Cells supporta numerosi formati, tra cui XLSX, CSV e PDF.
+
+**Come gestisco le eccezioni durante l'inserimento o l'eliminazione di righe?**  
+Inserisci sempre le tue operazioni in blocchi try-catch per gestire con eleganza i potenziali errori.
+
+**Esiste un limite al numero di righe che possono essere inserite o eliminate?**  
+Sebbene Aspose.Cells supporti set di dati di grandi dimensioni, le prestazioni possono variare a seconda delle risorse di sistema e della complessità del file Excel.
+
+**Posso automatizzare questi processi per più file contemporaneamente?**  
+Sì, puoi scorrere più file nella tua applicazione per applicare operazioni sulle righe a livello di programmazione.
 
 ## Risorse
 - [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/java/)

@@ -160,20 +160,21 @@ Durch die Integration von Aspose.Cells für .NET können Sie Textfelder in Excel
 **Handlungsaufforderung**: Versuchen Sie, diese Lösungen in Ihren Projekten zu implementieren und erleben Sie die erweiterten Funktionen von Excel durch Aspose.Cells!
 
 ## FAQ-Bereich (H2)
-1. **Wie installiere ich Aspose.Cells für .NET?**
-   - Verwenden Sie entweder die .NET-CLI oder den Paket-Manager wie oben gezeigt, um es Ihrem Projekt hinzuzufügen.
 
-2. **Kann ich Textfeldschriftarten mit Aspose.Cells anpassen?**
-   - Ja, Sie können Schrifteigenschaften wie Farbe, Größe und Stil programmgesteuert festlegen.
+**Wie installiere ich Aspose.Cells für .NET?**  
+Verwenden Sie entweder die .NET-CLI oder den Paket-Manager wie oben gezeigt, um es Ihrem Projekt hinzuzufügen.
 
-3. **Was ist PlacementType in Aspose.Cells?**
-   - Es definiert, wie sich ein Textfeld relativ zum Arbeitsblatt verhält, z. B. FREE_FLOATING oder MOVE_AND_SIZE.
+**Kann ich Textfeldschriftarten mit Aspose.Cells anpassen?**  
+Ja, Sie können Schrifteigenschaften wie Farbe, Größe und Stil programmgesteuert festlegen.
 
-4. **Wie füge ich Textfeldern Hyperlinks hinzu?**
-   - Verwenden `addHyperlink` -Methode auf dem TextBox-Objekt mit der gewünschten URL.
+**Was ist PlacementType in Aspose.Cells?**  
+Es definiert, wie sich ein Textfeld relativ zum Arbeitsblatt verhält, z. B. FREE_FLOATING oder MOVE_AND_SIZE.
 
-5. **Wo finde ich weitere Beispiele zur Verwendung von Aspose.Cells für .NET?**
-   - Besuchen Sie die [Aspose-Dokumentation](https://reference.aspose.com/cells/net/) und erkunden Sie verschiedene Tutorials und API-Referenzen.
+**Wie füge ich Textfeldern Hyperlinks hinzu?**  
+Verwenden `addHyperlink` -Methode auf dem TextBox-Objekt mit der gewünschten URL.
+
+**Wo finde ich weitere Beispiele zur Verwendung von Aspose.Cells für .NET?**  
+Besuchen Sie die [Aspose-Dokumentation](https://reference.aspose.com/cells/net/) und erkunden Sie verschiedene Tutorials und API-Referenzen.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/)

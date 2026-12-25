@@ -141,16 +141,21 @@ We hebben besproken hoe u afdrukvoorbeelden kunt implementeren in zowel werkmapp
 Klaar om een stap verder te gaan? Probeer deze oplossingen vandaag nog in uw projecten te implementeren!
 
 ## FAQ-sectie
-1. **Wat is Aspose.Cells voor .NET?**
-   - Een uitgebreide bibliotheek waarmee ontwikkelaars Excel-bestanden programmatisch kunnen beheren binnen .NET-toepassingen.
-2. **Kan ik Aspose.Cells gebruiken zonder een aankoop te doen als mijn behoeften beperkt zijn?**
-   - Ja, u kunt beginnen met de gratis proefversie en de functies ervan uitproberen voordat u een volledige licentie aanschaft.
-3. **Is het mogelijk om afdrukopties in Aspose.Cells aan te passen?**
-   - Absoluut! Je kunt verschillende instellingen aanpassen met de `ImageOrPrintOptions` een klasse die aan uw specifieke vereisten voldoet.
-4. **Hoe werk ik met grote Excel-bestanden met Aspose.Cells?**
-   - Maak gebruik van efficiënte geheugenbeheermethoden en overweeg indien nodig om grote bestanden op te splitsen in kleinere segmenten.
-5. **Zijn er beperkingen bij het genereren van afdrukvoorbeelden?**
-   - Hoewel Aspose.Cells krachtig is, moet u wel voldoen aan de licentievoorwaarden voor commercieel gebruik om alle mogelijkheden te kunnen benutten.
+
+**Wat is Aspose.Cells voor .NET?**  
+Een uitgebreide bibliotheek waarmee ontwikkelaars Excel-bestanden programmatisch kunnen beheren binnen .NET-toepassingen.
+
+**Kan ik Aspose.Cells gebruiken zonder een aankoop te doen als mijn behoeften beperkt zijn?**  
+Ja, u kunt beginnen met de gratis proefversie en de functies ervan uitproberen voordat u een volledige licentie aanschaft.
+
+**Is het mogelijk om afdrukopties in Aspose.Cells aan te passen?**  
+Absoluut! Je kunt verschillende instellingen aanpassen met de `ImageOrPrintOptions` een klasse die aan uw specifieke vereisten voldoet.
+
+**Hoe werk ik met grote Excel-bestanden met Aspose.Cells?**  
+Maak gebruik van efficiënte geheugenbeheermethoden en overweeg indien nodig om grote bestanden op te splitsen in kleinere segmenten.
+
+**Zijn er beperkingen bij het genereren van afdrukvoorbeelden?**  
+Hoewel Aspose.Cells krachtig is, moet u wel voldoen aan de licentievoorwaarden voor commercieel gebruik om alle mogelijkheden te kunnen benutten.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/cells/net/)

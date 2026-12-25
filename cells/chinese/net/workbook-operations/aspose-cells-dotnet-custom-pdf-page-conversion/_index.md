@@ -130,16 +130,21 @@ workbook.Save("output-file-path.pdf", pdfSaveOptions);
 尝试其他功能（例如图表导出或转换期间的公式计算），以进一步增强您的应用程序。
 
 ## 常见问题解答部分
-1. **什么是 Aspose.Cells？**
-   - .NET 中用于电子表格操作的强大库，无需 Microsoft Office 即可处理 Excel 文件。
-2. **我可以在没有安装完整 Excel 包的情况下将 Excel 文件转换为 PDF 吗？**
-   - 是的，Aspose.Cells 允许以编程方式处理 Excel 文件，而无需在您的机器上安装 Excel。
-3. **转换期间如何处理大型数据集？**
-   - 使用高效的内存管理技术和批处理以获得最佳性能。
-4. **我可以转换的页面数量有限制吗？**
-   - 没有固有的限制，但要考虑非常大文件的资源限制。
-5. **Aspose.Cells 可以在云应用程序中使用吗？**
-   - 是的，Aspose 提供可无缝集成到基于云的工作流程的云 API。
+
+**什么是 Aspose.Cells？**  
+.NET 中用于电子表格操作的强大库，无需 Microsoft Office 即可处理 Excel 文件。
+
+**我可以在没有安装完整 Excel 包的情况下将 Excel 文件转换为 PDF 吗？**  
+是的，Aspose.Cells 允许以编程方式处理 Excel 文件，而无需在您的机器上安装 Excel。
+
+**转换期间如何处理大型数据集？**  
+使用高效的内存管理技术和批处理以获得最佳性能。
+
+**我可以转换的页面数量有限制吗？**  
+没有固有的限制，但要考虑非常大文件的资源限制。
+
+**Aspose.Cells 可以在云应用程序中使用吗？**  
+是的，Aspose 提供可无缝集成到基于云的工作流程的云 API。
 
 ## 资源
 - [Aspose.Cells .NET文档](https://reference.aspose.com/cells/net/)

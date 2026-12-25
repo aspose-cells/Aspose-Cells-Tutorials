@@ -118,16 +118,21 @@ System.out.println("Tabs are now displayed, please check the output file.");
 **後續步驟**：將選項卡顯示功能整合到更大的應用程式中，或使用此新功能自動化報告產生過程！
 
 ## 常見問題部分
-1. **如何隱藏標籤而不是顯示它們？**
-   - 放 `showTabs` 到 `false`： `workbook.getSettings().setShowTabs(false);`
-2. **Aspose.Cells 支援哪些檔案格式？**
-   - 它支援各種格式，如 XLS、XLSX、CSV 等。
-3. **我可以將 Aspose.Cells 與其他 Java 程式庫一起使用嗎？**
-   - 是的，它與資料庫連接或 Web 服務建立等任務的庫很好地整合。
-4. **如果我的應用程式拋出 `FileNotFoundException` 載入 Excel 文件時？**
-   - 確保檔案路徑正確且檔案存在於指定位置。
-5. **處理大檔案時如何優化效能？**
-   - 考慮使用 Aspose.Cells 的串流 API 來分塊處理數據，而不是將整個工作簿載入記憶體。
+
+**如何隱藏標籤而不是顯示它們？**  
+放 `showTabs` 到 `false`： `workbook.getSettings().setShowTabs(false);`
+
+**Aspose.Cells 支援哪些檔案格式？**  
+它支援各種格式，如 XLS、XLSX、CSV 等。
+
+**我可以將 Aspose.Cells 與其他 Java 程式庫一起使用嗎？**  
+是的，它與資料庫連接或 Web 服務建立等任務的庫很好地整合。
+
+**如果我的應用程式拋出 `FileNotFoundException` 載入 Excel 文件時？**  
+確保檔案路徑正確且檔案存在於指定位置。
+
+**處理大檔案時如何優化效能？**  
+考慮使用 Aspose.Cells 的串流 API 來分塊處理數據，而不是將整個工作簿載入記憶體。
 
 ## 資源
 - [文件](https://reference.aspose.com/cells/java/)

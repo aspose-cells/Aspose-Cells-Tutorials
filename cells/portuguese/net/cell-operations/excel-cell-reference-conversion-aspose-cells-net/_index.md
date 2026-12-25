@@ -123,20 +123,20 @@ Pronto para implementar? Experimente converter seus próprios índices de célul
 
 ## Seção de perguntas frequentes
 
-1. **Qual é o uso principal de `CellsHelper.CellIndexToName` no Aspose.Cells para .NET?**
-   - Ele converte índices de linha e coluna de base zero em referências de células legíveis do Excel, como "A1".
+**Qual é o uso principal de `CellsHelper.CellIndexToName` no Aspose.Cells para .NET?**  
+Ele converte índices de linha e coluna de base zero em referências de células legíveis do Excel, como "A1".
 
-2. **Posso usar esse recurso com grandes conjuntos de dados sem problemas de desempenho?**
-   - Sim, mas considere operações em lote para otimizar o uso de recursos.
+**Posso usar esse recurso com grandes conjuntos de dados sem problemas de desempenho?**  
+Sim, mas considere operações em lote para otimizar o uso de recursos.
 
-3. **Como obtenho uma licença temporária para o Aspose.Cells?**
-   - Visite o [Site Aspose](https://purchase.aspose.com/temporary-license/) e siga as instruções para adquirir uma licença temporária.
+**Como obtenho uma licença temporária para o Aspose.Cells?**  
+Visite o [Site Aspose](https://purchase.aspose.com/temporary-license/) e siga as instruções para adquirir uma licença temporária.
 
-4. **Existe uma maneira de lidar com índices inválidos de forma elegante?**
-   - Implementar verificações antes de chamar `CellIndexToName` para garantir que os índices estejam dentro de intervalos válidos.
+**Existe uma maneira de lidar com índices inválidos de forma elegante?**  
+Implementar verificações antes de chamar `CellIndexToName` para garantir que os índices estejam dentro de intervalos válidos.
 
-5. **Esse recurso pode ser integrado a aplicativos .NET existentes?**
-   - Com certeza! O Aspose.Cells foi projetado para se integrar perfeitamente a qualquer projeto .NET.
+**Esse recurso pode ser integrado a aplicativos .NET existentes?**  
+Com certeza! O Aspose.Cells foi projetado para se integrar perfeitamente a qualquer projeto .NET.
 
 ## Recursos
 

@@ -140,20 +140,20 @@ Envisagez d’explorer des fonctionnalités supplémentaires d’Aspose.Cells, t
 
 ## Section FAQ
 
-1. **Comment gérer les erreurs lors du chargement d'un fichier Excel ?**
-   - Assurez-vous que le chemin du fichier est correct et que le format de fichier est pris en charge par Aspose.Cells.
+**Comment gérer les erreurs lors du chargement d'un fichier Excel ?**  
+Assurez-vous que le chemin du fichier est correct et que le format de fichier est pris en charge par Aspose.Cells.
 
-2. **Puis-je modifier les tables de requête avec d’autres sources de données en plus des requêtes Web ?**
-   - Oui, à condition qu’ils soient reconnus comme `TableDataSourceType.QueryTable`.
+**Puis-je modifier les tables de requête avec d’autres sources de données en plus des requêtes Web ?**  
+Oui, à condition qu’ils soient reconnus comme `TableDataSourceType.QueryTable`.
 
-3. **Que faire si ma table n'a pas de source de données QueryTable ?**
-   - Vérifiez la source de votre fichier Excel et convertissez-la pour utiliser une source basée sur une requête.
+**Que faire si ma table n'a pas de source de données QueryTable ?**  
+Vérifiez la source de votre fichier Excel et convertissez-la pour utiliser une source basée sur une requête.
 
-4. **Comment garantir la compatibilité entre les différentes versions d'Aspose.Cells ?**
-   - Toujours se référer à la [documentation officielle](https://reference.aspose.com/cells/net/) pour les fonctionnalités spécifiques à la version.
+**Comment garantir la compatibilité entre les différentes versions d'Aspose.Cells ?**  
+Toujours se référer à la [documentation officielle](https://reference.aspose.com/cells/net/) pour les fonctionnalités spécifiques à la version.
 
-5. **Puis-je utiliser Aspose.Cells pour .NET avec d’autres langages de programmation ?**
-   - Bien que ce guide se concentre sur C#, Aspose.Cells propose également des bibliothèques pour Java, Python et autres.
+**Puis-je utiliser Aspose.Cells pour .NET avec d’autres langages de programmation ?**  
+Bien que ce guide se concentre sur C#, Aspose.Cells propose également des bibliothèques pour Java, Python et autres.
 
 ## Ressources
 

@@ -133,16 +133,21 @@ Du har nu kunskaperna att identifiera filformat och kontrollera krypteringsstatu
 Försök att implementera dessa tekniker i dina projekt idag och se vilken skillnad de kan göra!
 
 ## FAQ-sektion
-1. **Hur hanterar jag filformat som inte stöds?**
-   - Kontrollera Aspose.Cells-dokumentationen för uppdateringar om format som stöds eller konvertera filer till ett kompatibelt format med hjälp av verktyg från tredje part.
-2. **Kan jag automatisera krypteringskontroller i batchprocesser?**
-   - Ja, använd loopar och samlingar för att bearbeta flera filer samtidigt, och se till att krypteringsstatusen för varje fil kontrolleras.
-3. **Vad händer om mitt program kraschar när det identifierar filformat?**
-   - Se till att du använder den senaste versionen av Aspose.Cells. Granska felloggarna för specifika problem relaterade till filsökvägar eller format som inte stöds.
-4. **Är det möjligt att integrera Aspose.Cells med andra datatjänster?**
-   - Absolut! Använd API:er och SDK:er som tillhandahålls av tjänster som Azure, AWS eller Google Cloud för att förbättra funktionaliteten.
-5. **Hur länge är den kostnadsfria provperioden för Aspose.Cells giltig?**
-   - Den kostnadsfria provperioden ger fullständig åtkomst till funktionerna under en begränsad period, vanligtvis 30 dagar. Därefter kan du överväga att skaffa en tillfällig licens för förlängd utvärdering.
+
+**Hur hanterar jag filformat som inte stöds?**  
+Kontrollera Aspose.Cells-dokumentationen för uppdateringar om format som stöds eller konvertera filer till ett kompatibelt format med hjälp av verktyg från tredje part.
+
+**Kan jag automatisera krypteringskontroller i batchprocesser?**  
+Ja, använd loopar och samlingar för att bearbeta flera filer samtidigt, och se till att krypteringsstatusen för varje fil kontrolleras.
+
+**Vad händer om mitt program kraschar när det identifierar filformat?**  
+Se till att du använder den senaste versionen av Aspose.Cells. Granska felloggarna för specifika problem relaterade till filsökvägar eller format som inte stöds.
+
+**Är det möjligt att integrera Aspose.Cells med andra datatjänster?**  
+Absolut! Använd API:er och SDK:er som tillhandahålls av tjänster som Azure, AWS eller Google Cloud för att förbättra funktionaliteten.
+
+**Hur länge är den kostnadsfria provperioden för Aspose.Cells giltig?**  
+Den kostnadsfria provperioden ger fullständig åtkomst till funktionerna under en begränsad period, vanligtvis 30 dagar. Därefter kan du överväga att skaffa en tillfällig licens för förlängd utvärdering.
 
 ## Resurser
 - [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/)

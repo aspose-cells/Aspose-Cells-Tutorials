@@ -167,20 +167,20 @@ Jeśli chcesz dowiedzieć się więcej, rozważ zapoznanie się z bardziej zaawa
 
 ## Sekcja FAQ
 
-1. **Co to jest zakres nazwany w programie Excel?**
-   - Zakres nazwany przypisuje nazwę komórce, grupie komórek, wierszowi, kolumnie, a nawet całemu zakresowi złożonemu.
+**Co to jest zakres nazwany w programie Excel?**  
+Zakres nazwany przypisuje nazwę komórce, grupie komórek, wierszowi, kolumnie, a nawet całemu zakresowi złożonemu.
 
-2. **Czy mogę używać Aspose.Cells z innymi językami programowania?**
-   - Tak! Aspose.Cells obsługuje wiele języków, w tym .NET, C++ i Python.
+**Czy mogę używać Aspose.Cells z innymi językami programowania?**  
+Tak! Aspose.Cells obsługuje wiele języków, w tym .NET, C++ i Python.
 
-3. **Jak wydajnie obsługiwać duże pliki Excela?**
-   - Użyj opcji przesyłania strumieniowego dostępnych w Aspose.Cells, aby przetworzyć dane bez ładowania całego pliku do pamięci.
+**Jak wydajnie obsługiwać duże pliki Excela?**  
+Użyj opcji przesyłania strumieniowego dostępnych w Aspose.Cells, aby przetworzyć dane bez ładowania całego pliku do pamięci.
 
-4. **Jakie są najczęstsze problemy z Aspose.Cells?**
-   - Do typowych problemów zaliczają się błędy licencji lub wyjątki występujące podczas obsługi uszkodzonych plików. Upewnij się, że Twoje środowisko jest poprawnie skonfigurowane.
+**Jakie są najczęstsze problemy z Aspose.Cells?**  
+Do typowych problemów zaliczają się błędy licencji lub wyjątki występujące podczas obsługi uszkodzonych plików. Upewnij się, że Twoje środowisko jest poprawnie skonfigurowane.
 
-5. **Czy mogę dostosować formatowanie komórek za pomocą Aspose.Cells?**
-   - Oczywiście! Aspose.Cells oferuje rozbudowane wsparcie dla programowego dostosowywania stylów i formatów komórek.
+**Czy mogę dostosować formatowanie komórek za pomocą Aspose.Cells?**  
+Oczywiście! Aspose.Cells oferuje rozbudowane wsparcie dla programowego dostosowywania stylów i formatów komórek.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/java/)

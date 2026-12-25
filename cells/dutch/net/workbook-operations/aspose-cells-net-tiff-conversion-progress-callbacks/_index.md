@@ -114,16 +114,22 @@ Voor optimale prestaties:
 Je hebt succesvol geleerd hoe je Aspose.Cells voor .NET kunt gebruiken om Excel-documenten te converteren naar TIFF-afbeeldingen met voortgangsbewaking. Door gebruik te maken van callbacks kun je bepalen welke pagina's worden gerenderd en krijg je realtime inzicht in het conversieproces.
 Klaar om je nieuwe vaardigheden in de praktijk te brengen? Experimenteer met verschillende configuraties en ontdek de verdere functionaliteiten van Aspose.Cells. Veel plezier met coderen!
 ## FAQ-sectie
-1. **Waarvoor wordt Aspose.Cells voor .NET gebruikt?**
-   - Het is een bibliotheek waarmee u Excel-bestanden in verschillende formaten kunt maken, wijzigen en weergeven.
-2. **Hoe werk ik met grote Excel-documenten met Aspose.Cells?**
-   - Optimaliseer het geheugengebruik door pagina's selectief te renderen en objecten te verwijderen wanneer u ze niet meer nodig hebt.
-3. **Kan ik converteren naar andere formaten dan TIFF?**
-   - Ja, Aspose.Cells ondersteunt meerdere afbeeldingstypen, waaronder PNG, JPEG, BMP, enz.
-4. **Wat zijn de voordelen van het gebruik van callbacks bij documentconversie?**
-   - Met callbacks kunt u in realtime controleren en controleren welke pagina's worden geconverteerd, waardoor de prestaties en flexibiliteit worden verbeterd.
-5. **Waar kan ik hulp krijgen als ik problemen ondervind met Aspose.Cells?**
-   - Bezoek de [Aspose-forum](https://forum.aspose.com/c/cells/9) voor ondersteuning of raadpleeg hun uitgebreide [documentatie](https://reference.aspose.com/cells/net/).
+
+**Waarvoor wordt Aspose.Cells voor .NET gebruikt?**  
+Het is een bibliotheek waarmee u Excel-bestanden in verschillende formaten kunt maken, wijzigen en weergeven.
+
+**Hoe werk ik met grote Excel-documenten met Aspose.Cells?**  
+Optimaliseer het geheugengebruik door pagina's selectief te renderen en objecten te verwijderen wanneer u ze niet meer nodig hebt.
+
+**Kan ik converteren naar andere formaten dan TIFF?**  
+Ja, Aspose.Cells ondersteunt meerdere afbeeldingstypen, waaronder PNG, JPEG, BMP, enz.
+
+**Wat zijn de voordelen van het gebruik van callbacks bij documentconversie?**  
+Met callbacks kunt u in realtime controleren en controleren welke pagina's worden geconverteerd, waardoor de prestaties en flexibiliteit worden verbeterd.
+
+**Waar kan ik hulp krijgen als ik problemen ondervind met Aspose.Cells?**  
+Bezoek de [Aspose-forum](https://forum.aspose.com/c/cells/9) voor ondersteuning of raadpleeg hun uitgebreide [documentatie](https://reference.aspose.com/cells/net/).
+
 ## Bronnen
 - **Documentatie**: Ontdek gedetailleerde handleidingen en API-referenties op [Aspose-documentatie](https://reference.aspose.com/cells/net/)
 - **Download**: Download de nieuwste versie van [Uitgaven](https://releases.aspose.com/cells/net/)

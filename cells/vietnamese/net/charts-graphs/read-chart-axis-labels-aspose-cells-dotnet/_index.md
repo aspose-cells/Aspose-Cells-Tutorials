@@ -137,16 +137,20 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách đọc nhãn 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Cells dành cho .NET là gì?**
-   - Một thư viện được thiết kế để xử lý các tệp Excel theo chương trình trong các ứng dụng .NET.
-2. **Làm thế nào để xử lý các tệp Excel lớn bằng Aspose.Cells?**
-   - Xử lý dữ liệu theo từng phần và đảm bảo thực hiện các biện pháp quản lý bộ nhớ hiệu quả.
-3. **Tôi có thể sử dụng Aspose.Cells mà không cần giấy phép sản xuất không?**
-   - Cần phải có giấy phép tạm thời hoặc giấy phép mua để sử dụng cho mục đích thương mại sau thời gian dùng thử.
-4. **Nếu chỉ mục biểu đồ của tôi không tồn tại thì sao?**
-   - Đảm bảo mã của bạn kiểm tra xem biểu đồ có tồn tại hay không trước khi truy cập biểu đồ đó để tránh lỗi thời gian chạy.
-5. **Tôi có thể tùy chỉnh nhãn trục thêm như thế nào?**
-   - Khám phá tài liệu Aspose.Cells để biết các phương pháp cho phép tùy chỉnh chi tiết các thành phần biểu đồ.
+**Aspose.Cells dành cho .NET là gì?**  
+Một thư viện được thiết kế để xử lý các tệp Excel theo chương trình trong các ứng dụng .NET.
+
+**Làm thế nào để xử lý các tệp Excel lớn bằng Aspose.Cells?**  
+Xử lý dữ liệu theo từng phần và đảm bảo thực hiện các biện pháp quản lý bộ nhớ hiệu quả.
+
+**Tôi có thể sử dụng Aspose.Cells mà không cần giấy phép sản xuất không?**  
+Cần phải có giấy phép tạm thời hoặc giấy phép mua để sử dụng cho mục đích thương mại sau thời gian dùng thử.
+
+**Nếu chỉ mục biểu đồ của tôi không tồn tại thì sao?**  
+Đảm bảo mã của bạn kiểm tra xem biểu đồ có tồn tại hay không trước khi truy cập biểu đồ đó để tránh lỗi thời gian chạy.
+
+**Tôi có thể tùy chỉnh nhãn trục thêm như thế nào?**  
+Khám phá tài liệu Aspose.Cells để biết các phương pháp cho phép tùy chỉnh chi tiết các thành phần biểu đồ.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/)

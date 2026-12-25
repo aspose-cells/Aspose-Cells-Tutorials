@@ -151,20 +151,20 @@ Fedezz fel többet az Aspose.Cells további funkcióinak és képességeinek meg
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells legújabb verziója?**
-   - A legújabb stabil kiadás jelen írás pillanatában a 25.3-as verzió.
+**Mi az Aspose.Cells legújabb verziója?**  
+A legújabb stabil kiadás jelen írás pillanatában a 25.3-as verzió.
 
-2. **Hogyan kezelhetek hatékonyan nagy Excel fájlokat az Aspose.Cells segítségével?**
-   - Használja ki a streamelési képességeket és biztosítsa a hatékony memóriakezelést a nagy fájlok zökkenőmentes feldolgozásához.
+**Hogyan kezelhetek hatékonyan nagy Excel fájlokat az Aspose.Cells segítségével?**  
+Használja ki a streamelési képességeket és biztosítsa a hatékony memóriakezelést a nagy fájlok zökkenőmentes feldolgozásához.
 
-3. **Hozzáférhetek a pivot táblákhoz több munkalapról egy munkafüzetben?**
-   - Igen, haladjon végig a munkalapgyűjteményen, és szükség szerint kérje le az egyes kimutatástáblákat.
+**Hozzáférhetek a pivot táblákhoz több munkalapról egy munkafüzetben?**  
+Igen, haladjon végig a munkalapgyűjteményen, és szükség szerint kérje le az egyes kimutatástáblákat.
 
-4. **Van mód arra, hogy az Aspose.Cells segítségével módosítsuk az adatokat egy pivot táblában?**
-   - Bár a pivot tábla szerkezetének közvetlen módosítása korlátozott, frissítheti a forrásadatokat, ami tükrözi a pivot tábla változásait.
+**Van mód arra, hogy az Aspose.Cells segítségével módosítsuk az adatokat egy pivot táblában?**  
+Bár a pivot tábla szerkezetének közvetlen módosítása korlátozott, frissítheti a forrásadatokat, ami tükrözi a pivot tábla változásait.
 
-5. **Hogyan oldhatom meg a licencelési problémákat az Aspose.Cells for Java használatával?**
-   - Győződjön meg arról, hogy a licencfájl elérési útja helyes, és hogy az inicializálási részben látható módon van beállítva.
+**Hogyan oldhatom meg a licencelési problémákat az Aspose.Cells for Java használatával?**  
+Győződjön meg arról, hogy a licencfájl elérési útja helyes, és hogy az inicializálási részben látható módon van beállítva.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

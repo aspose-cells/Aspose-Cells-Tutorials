@@ -127,16 +127,21 @@ Artık Aspose.Cells for .NET kullanarak Excel dosyalarındaki grafik etiketlerin
 Sonraki adımlar? Aspose.Cells'in sunduğu daha fazla şeyi kapsamlı belgelerine dalarak veya grafik türleri ve gelişmiş biçimlendirme gibi diğer özellikleri deneyerek keşfedin.
 
 ## SSS Bölümü
-1. **Aspose.Cells for .NET ne için kullanılır?**
-   - .NET uygulamalarında Excel görevlerini otomatikleştirmek, elektronik tablolar oluşturmak, değiştirmek ve dışa aktarmak da dahil olmak üzere bir kütüphanedir.
-2. **Pasta grafikleri dışındaki grafikleri özelleştirebilir miyim?**
-   - Evet, yaklaşım çubuk, çizgi ve daha karmaşık grafik türlerine uyarlanabilir.
-3. **Aspose.Cells ile yerelleştirme nasıl çalışır?**
-   - Kullanarak `GlobalizationSettings`yerel tanımlayıcılar (LCID) tarafından tanımlanan kültürel ayarlara göre içerikleri özelleştirebilirsiniz.
-4. **Büyük Excel dosyalarını verimli bir şekilde yönetmek mümkün müdür?**
-   - Kesinlikle, Aspose.Cells büyük veri kümelerini işlemek için çeşitli optimizasyon tekniklerini destekler.
-5. **Grafik etiketleri beklendiği gibi değişmezse ne yapmalıyım?**
-   - İki kez kontrol edin `GetOtherName` yöntem mantığını kullanın ve çalışma kitabının sistem yerel ayarının beklentilerinizle eşleştiğinden emin olun.
+
+**Aspose.Cells for .NET ne için kullanılır?**  
+.NET uygulamalarında Excel görevlerini otomatikleştirmek, elektronik tablolar oluşturmak, değiştirmek ve dışa aktarmak da dahil olmak üzere bir kütüphanedir.
+
+**Pasta grafikleri dışındaki grafikleri özelleştirebilir miyim?**  
+Evet, yaklaşım çubuk, çizgi ve daha karmaşık grafik türlerine uyarlanabilir.
+
+**Aspose.Cells ile yerelleştirme nasıl çalışır?**  
+Kullanarak `GlobalizationSettings`yerel tanımlayıcılar (LCID) tarafından tanımlanan kültürel ayarlara göre içerikleri özelleştirebilirsiniz.
+
+**Büyük Excel dosyalarını verimli bir şekilde yönetmek mümkün müdür?**  
+Kesinlikle, Aspose.Cells büyük veri kümelerini işlemek için çeşitli optimizasyon tekniklerini destekler.
+
+**Grafik etiketleri beklendiği gibi değişmezse ne yapmalıyım?**  
+İki kez kontrol edin `GetOtherName` yöntem mantığını kullanın ve çalışma kitabının sistem yerel ayarının beklentilerinizle eşleştiğinden emin olun.
 
 ## Kaynaklar
 - [Aspose.Cells .NET Belgeleri](https://reference.aspose.com/cells/net/)

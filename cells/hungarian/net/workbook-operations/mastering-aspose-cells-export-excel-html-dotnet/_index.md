@@ -187,16 +187,20 @@ Következő lépésként fedezzen fel további funkciókat, mint például a fel
 
 ## GYIK szekció
 
-1. **Milyen rendszerkövetelmények szükségesek az Aspose.Cells használatához?**
-   - .NET-keretrendszer 4.0+ vagy .NET Core/5+/6+.
-2. **Exportálhatok diagramokat Excel-táblázatokból HTML-be az Aspose.Cells segítségével?**
-   - Igen, a HTML exportok támogatják a diagramokat.
-3. **Hogyan oldhatom meg a licencproblémákat az Aspose.Cells használatával?**
-   - Győződjön meg arról, hogy az elérési út helyes és elérhető; ellenőrizze az elgépeléseket vagy jogosultsági hibákat.
-4. **Mit tegyek, ha az exportálás fájlméret-korlátozások miatt sikertelen?**
-   - Exportálás előtt érdemes lehet a nagy fájlokat kisebb részekre bontani.
-5. **Hogyan tudom megőrizni a stílusokat HTML exportálás közben?**
-   - Használat `HtmlSaveOptions` a stílusmegőrzési beállítások testreszabásához.
+**Milyen rendszerkövetelmények szükségesek az Aspose.Cells használatához?**  
+.NET-keretrendszer 4.0+ vagy .NET Core/5+/6+.
+
+**Exportálhatok diagramokat Excel-táblázatokból HTML-be az Aspose.Cells segítségével?**  
+Igen, a HTML exportok támogatják a diagramokat.
+
+**Hogyan oldhatom meg a licencproblémákat az Aspose.Cells használatával?**  
+Győződjön meg arról, hogy az elérési út helyes és elérhető; ellenőrizze az elgépeléseket vagy jogosultsági hibákat.
+
+**Mit tegyek, ha az exportálás fájlméret-korlátozások miatt sikertelen?**  
+Exportálás előtt érdemes lehet a nagy fájlokat kisebb részekre bontani.
+
+**Hogyan tudom megőrizni a stílusokat HTML exportálás közben?**  
+Használat `HtmlSaveOptions` a stílusmegőrzési beállítások testreszabásához.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

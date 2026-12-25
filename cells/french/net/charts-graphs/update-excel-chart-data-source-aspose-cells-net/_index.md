@@ -148,16 +148,21 @@ Vous savez maintenant comment modifier la source de données d'un graphique Exce
 Prêt à appliquer vos connaissances ? Mettez ces solutions en pratique dans vos projets dès aujourd'hui !
 
 ## Section FAQ
-1. **À quoi sert Aspose.Cells pour .NET ?**
-   - Il s'agit d'une bibliothèque qui permet la manipulation programmatique des fichiers Excel, notamment la lecture, l'écriture et la modification des données et des graphiques.
-2. **Puis-je utiliser Aspose.Cells avec d’autres langages de programmation ?**
-   - Oui, il prend en charge plusieurs plates-formes, notamment Java, C++ et Python.
-3. **Comment gérer efficacement de grands ensembles de données avec Aspose.Cells ?**
-   - Utilisez des structures de données efficaces et un traitement par lots pour gérer efficacement les ressources.
-4. **Quels sont les principaux avantages de l’utilisation d’Aspose.Cells pour .NET ?**
-   - Il offre des performances élevées, un support multiplateforme et des capacités complètes de manipulation Excel.
-5. **Existe-t-il une limite au nombre de feuilles de calcul que je peux ajouter avec Aspose.Cells ?**
-   - Il n'y a pas de limite stricte, mais il est recommandé de gérer les ressources avec soin lorsque vous traitez de nombreuses feuilles.
+
+**À quoi sert Aspose.Cells pour .NET ?**  
+Il s'agit d'une bibliothèque qui permet la manipulation programmatique des fichiers Excel, notamment la lecture, l'écriture et la modification des données et des graphiques.
+
+**Puis-je utiliser Aspose.Cells avec d’autres langages de programmation ?**  
+Oui, il prend en charge plusieurs plates-formes, notamment Java, C++ et Python.
+
+**Comment gérer efficacement de grands ensembles de données avec Aspose.Cells ?**  
+Utilisez des structures de données efficaces et un traitement par lots pour gérer efficacement les ressources.
+
+**Quels sont les principaux avantages de l’utilisation d’Aspose.Cells pour .NET ?**  
+Il offre des performances élevées, un support multiplateforme et des capacités complètes de manipulation Excel.
+
+**Existe-t-il une limite au nombre de feuilles de calcul que je peux ajouter avec Aspose.Cells ?**  
+Il n'y a pas de limite stricte, mais il est recommandé de gérer les ressources avec soin lorsque vous traitez de nombreuses feuilles.
 
 ## Ressources
 - [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/)

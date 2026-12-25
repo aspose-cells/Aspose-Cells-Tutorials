@@ -129,16 +129,22 @@ Een aangepaste implementatie uitvoeren `IStreamProvider` Met Aspose.Cells voor J
 - Ontdek de aanvullende Aspose.Cells-functies voor geavanceerdere mogelijkheden voor documentverwerking.
 Klaar om te beginnen met implementeren? Duik in onze bronnen hieronder voor verdere begeleiding en ondersteuning!
 ## FAQ-sectie
-1. **Waarvoor wordt Aspose.Cells voor Java gebruikt?**
-   - Het is een bibliotheek waarmee Excel-bestanden kunnen worden bewerkt, inclusief conversie naar PDF met aangepast bronbeheer.
-2. **Hoe verwerk ik grote afbeeldingen bij mijn Excel-naar-PDF-conversie?**
-   - Optimaliseer de afbeeldingsgroottes voordat u ze insluit met behulp van de `IStreamProvider`.
-3. **Kan ik Aspose.Cells gebruiken zonder meteen een licentie aan te schaffen?**
-   - Ja, u kunt beginnen met een gratis proefperiode om de functies te evalueren.
-4. **Wat zijn enkele veelvoorkomende problemen bij het converteren van Excel-bestanden naar PDF?**
-   - Vaak voorkomende valkuilen zijn slecht beheer van bronnen, onjuiste bestandspaden en onvoldoende geheugentoewijzing.
-5. **Hoe integreer ik Aspose.Cells in mijn bestaande Java-projecten?**
-   - Gebruik Maven of Gradle voor afhankelijkheidsbeheer zoals beschreven in het installatiegedeelte.
+
+**Waarvoor wordt Aspose.Cells voor Java gebruikt?**  
+Het is een bibliotheek waarmee Excel-bestanden kunnen worden bewerkt, inclusief conversie naar PDF met aangepast bronbeheer.
+
+**Hoe verwerk ik grote afbeeldingen bij mijn Excel-naar-PDF-conversie?**  
+Optimaliseer de afbeeldingsgroottes voordat u ze insluit met behulp van de `IStreamProvider`.
+
+**Kan ik Aspose.Cells gebruiken zonder meteen een licentie aan te schaffen?**  
+Ja, u kunt beginnen met een gratis proefperiode om de functies te evalueren.
+
+**Wat zijn enkele veelvoorkomende problemen bij het converteren van Excel-bestanden naar PDF?**  
+Vaak voorkomende valkuilen zijn slecht beheer van bronnen, onjuiste bestandspaden en onvoldoende geheugentoewijzing.
+
+**Hoe integreer ik Aspose.Cells in mijn bestaande Java-projecten?**  
+Gebruik Maven of Gradle voor afhankelijkheidsbeheer zoals beschreven in het installatiegedeelte.
+
 ## Bronnen
 - **Documentatie:** [Aspose.Cells-documentatie](https://reference.aspose.com/cells/java/)
 - **Downloaden:** [Aspose.Cells-releases](https://releases.aspose.com/cells/java/)

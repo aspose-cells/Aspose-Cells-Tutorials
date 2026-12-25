@@ -166,16 +166,20 @@ Bu eğitimde, Aspose.Cells .NET kullanarak Excel grafiklerine WordArt filigranla
 
 ## SSS Bölümü
 
-1. **Aspose.Cells for .NET nedir?**
-   - Geliştiricilerin .NET uygulamalarında Excel dosyaları oluşturmasına, düzenlemesine ve dönüştürmesine olanak tanıyan bir kütüphane.
-2. **Aspose.Cells için geçici lisansı nasıl alabilirim?**
-   - Ziyaret edin [Aspose web sitesi](https://purchase.aspose.com/temporary-license/) geçici lisans talebinde bulunmak.
-3. **Birden fazla grafiğe aynı anda filigran ekleyebilir miyim?**
-   - Evet, çalışma sayfanızdaki grafikler arasında dolaşın ve her bir grafiğe benzer kod parçacıkları uygulayın.
-4. **Aspose.Cells dosyaları kaydetmek için hangi formatları destekler?**
-   - XLSX, XLS, CSV gibi çeşitli Excel dosya formatlarını destekler.
-5. **Filigranımın görünür olmasını ancak rahatsız edici olmamasını nasıl sağlayabilirim?**
-   - Görünürlük ve incelik arasında bir denge sağlamak için WordArt'ın şeffaflığını ve yazı tipi boyutunu ayarlayın.
+**Aspose.Cells for .NET nedir?**  
+Geliştiricilerin .NET uygulamalarında Excel dosyaları oluşturmasına, düzenlemesine ve dönüştürmesine olanak tanıyan bir kütüphane.
+
+**Aspose.Cells için geçici lisansı nasıl alabilirim?**  
+Ziyaret edin [Aspose web sitesi](https://purchase.aspose.com/temporary-license/) geçici lisans talebinde bulunmak.
+
+**Birden fazla grafiğe aynı anda filigran ekleyebilir miyim?**  
+Evet, çalışma sayfanızdaki grafikler arasında dolaşın ve her bir grafiğe benzer kod parçacıkları uygulayın.
+
+**Aspose.Cells dosyaları kaydetmek için hangi formatları destekler?**  
+XLSX, XLS, CSV gibi çeşitli Excel dosya formatlarını destekler.
+
+**Filigranımın görünür olmasını ancak rahatsız edici olmamasını nasıl sağlayabilirim?**  
+Görünürlük ve incelik arasında bir denge sağlamak için WordArt'ın şeffaflığını ve yazı tipi boyutunu ayarlayın.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/)

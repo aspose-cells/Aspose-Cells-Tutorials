@@ -129,20 +129,20 @@ Gotowy na wypróbowanie rozwiązania? Zanurz się głębiej, poznając więcej f
 
 ## Sekcja FAQ
 
-1. **A co jeśli chcę wyrenderować wiele arkuszy jako obrazy?**
-   - Po prostu przejrzyj każdy arkusz w skoroszycie i zastosuj `SheetRender` przetwarzać indywidualnie.
+**A co jeśli chcę wyrenderować wiele arkuszy jako obrazy?**  
+Po prostu przejrzyj każdy arkusz w skoroszycie i zastosuj `SheetRender` przetwarzać indywidualnie.
 
-2. **Czy mogę dostosować rozmiar obrazu wyjściowego?**
-   - Tak, dostosuj wymiary za pomocą właściwości takich jak `HorizontalResolution` I `VerticalResolution`.
+**Czy mogę dostosować rozmiar obrazu wyjściowego?**  
+Tak, dostosuj wymiary za pomocą właściwości takich jak `HorizontalResolution` I `VerticalResolution`.
 
-3. **Czy liczba arkuszy, które mogę renderować, jest ograniczona?**
-   - Nie ma tu żadnego ograniczenia, ale należy upewnić się, że system ma wystarczające zasoby do obsługi dużych skoroszytów.
+**Czy liczba arkuszy, które mogę renderować, jest ograniczona?**  
+Nie ma tu żadnego ograniczenia, ale należy upewnić się, że system ma wystarczające zasoby do obsługi dużych skoroszytów.
 
-4. **Jak rozwiązywać problemy z renderowaniem w Aspose.Cells?**
-   - Sprawdź komunikaty o wyjątkach pod kątem wskazówek i w razie potrzeby zapoznaj się z oficjalną dokumentacją lub forami pomocy technicznej.
+**Jak rozwiązywać problemy z renderowaniem w Aspose.Cells?**  
+Sprawdź komunikaty o wyjątkach pod kątem wskazówek i w razie potrzeby zapoznaj się z oficjalną dokumentacją lub forami pomocy technicznej.
 
-5. **Czy mogę użyć tej metody w aplikacji internetowej?**
-   - Oczywiście! Upewnij się, że masz odpowiednie zarządzanie zasobami, aby uniknąć wycieków pamięci.
+**Czy mogę użyć tej metody w aplikacji internetowej?**  
+Oczywiście! Upewnij się, że masz odpowiednie zarządzanie zasobami, aby uniknąć wycieków pamięci.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/)

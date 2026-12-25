@@ -159,16 +159,21 @@ Wir haben erläutert, wie Sie Arbeitsmappen mit Aspose.Cells in Java erstellen, 
 Bereit für die Implementierung? Sichern Sie sich noch heute eine kostenlose Testversion oder eine temporäre Lizenz!
 
 ## FAQ-Bereich
-1. **Wie installiere ich Aspose.Cells für Java am besten in meinem Projekt?**
-   - Verwenden Sie die Abhängigkeitsverwaltung von Maven oder Gradle, wie zuvor gezeigt.
-2. **Kann ich mit Aspose.Cells zusätzliche Eigenschaften in einer Arbeitsmappe anpassen?**
-   - Ja, neben den integrierten Eigenschaften können Sie auch benutzerdefinierte Dokumenteigenschaften festlegen.
-3. **Gibt es eine Begrenzung für die Anzahl der Arbeitsmappen, die ich gleichzeitig erstellen kann?**
-   - Es gibt keine inhärenten Grenzen; verwalten Sie die Ressourcen entsprechend der Kapazität Ihres Systems.
-4. **Wie gehe ich mit großen Datensätzen in Aspose.Cells um?**
-   - Optimieren Sie die Speicherverwaltung und erwägen Sie die Verwendung von Streams zur Verarbeitung großer Dateien.
-5. **Wo finde ich fortgeschrittenere Beispiele zur Verwendung von Aspose.Cells?**
-   - Besuchen Sie die [Aspose-Dokumentation](https://reference.aspose.com/cells/java/) für umfassende Anleitungen und Tutorials.
+
+**Wie installiere ich Aspose.Cells für Java am besten in meinem Projekt?**  
+Verwenden Sie die Abhängigkeitsverwaltung von Maven oder Gradle, wie zuvor gezeigt.
+
+**Kann ich mit Aspose.Cells zusätzliche Eigenschaften in einer Arbeitsmappe anpassen?**  
+Ja, neben den integrierten Eigenschaften können Sie auch benutzerdefinierte Dokumenteigenschaften festlegen.
+
+**Gibt es eine Begrenzung für die Anzahl der Arbeitsmappen, die ich gleichzeitig erstellen kann?**  
+Es gibt keine inhärenten Grenzen; verwalten Sie die Ressourcen entsprechend der Kapazität Ihres Systems.
+
+**Wie gehe ich mit großen Datensätzen in Aspose.Cells um?**  
+Optimieren Sie die Speicherverwaltung und erwägen Sie die Verwendung von Streams zur Verarbeitung großer Dateien.
+
+**Wo finde ich fortgeschrittenere Beispiele zur Verwendung von Aspose.Cells?**  
+Besuchen Sie die [Aspose-Dokumentation](https://reference.aspose.com/cells/java/) für umfassende Anleitungen und Tutorials.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose.Cells Java-Referenz](https://reference.aspose.com/cells/java/)

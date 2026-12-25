@@ -146,20 +146,20 @@ Vi invitiamo a provare questa soluzione nei vostri progetti e a condividere le v
 
 ## Sezione FAQ
 
-1. **Come posso ottenere una licenza temporanea per Aspose.Cells?**
-   - Visita il [Pagina della licenza temporanea](https://purchase.aspose.com/temporary-license/) per richiederlo.
-   
-2. **Posso esportare fogli di lavoro da un file Excel archiviato su un'unità di rete?**
-   - Sì, quando si accede ai file, specificare il percorso corretto nel codice.
+**Come posso ottenere una licenza temporanea per Aspose.Cells?**  
+Visita il [Pagina della licenza temporanea](https://purchase.aspose.com/temporary-license/) per richiederlo.
 
-3. **Cosa succede se il codice HTML esportato non mantiene la formattazione?**
-   - Prima di esportare, verifica di aver applicato tutti gli stili e i formati necessari.
+**Posso esportare fogli di lavoro da un file Excel archiviato su un'unità di rete?**  
+Sì, quando si accede ai file, specificare il percorso corretto nel codice.
 
-4. **Esiste supporto per Java 8 o versioni più recenti?**
-   - Aspose.Cells supporta Java 8 e versioni successive, garantendo la compatibilità con gli ambienti moderni.
+**Cosa succede se il codice HTML esportato non mantiene la formattazione?**  
+Prima di esportare, verifica di aver applicato tutti gli stili e i formati necessari.
 
-5. **Come posso gestire in modo efficiente file di grandi dimensioni?**
-   - Utilizzare le API di streaming fornite da Aspose per gestire in modo efficace l'utilizzo della memoria.
+**Esiste supporto per Java 8 o versioni più recenti?**  
+Aspose.Cells supporta Java 8 e versioni successive, garantendo la compatibilità con gli ambienti moderni.
+
+**Come posso gestire in modo efficiente file di grandi dimensioni?**  
+Utilizzare le API di streaming fornite da Aspose per gestire in modo efficace l'utilizzo della memoria.
 
 ## Risorse
 

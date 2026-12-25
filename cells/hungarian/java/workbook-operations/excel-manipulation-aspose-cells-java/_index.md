@@ -145,16 +145,21 @@ Sikeresen megtanultad, hogyan tölts be és iterálj végig egy Excel fájl sora
 - Ismerkedjen meg az Aspose.Cells feltételes formázási vagy adatérvényesítési funkcióival.
 
 ## GYIK szekció
-1. **Hogyan telepíthetem az Aspose.Cells-t Java-hoz?**
-   - A függőség hozzáadásához használd a Mavent vagy a Gradle-t a fent részletezettek szerint.
-2. **Használhatom az Aspose.Cells-t licenc nélkül?**
-   - Igen, de olyan korlátozásokkal, mint az értékelési vízjelek és a korlátozott funkciók.
-3. **Melyek az Aspose.Cells használatának fő előnyei?**
-   - Robusztus Excel-manipulációs lehetőségeket kínál minimális kódolási erőfeszítéssel.
-4. **Hogyan kezeljem hatékonyan a nagy adathalmazokat?**
-   - Az adatokat kötegekben dolgozza fel, és gondosan kezelje a memóriahasználatot.
-5. **Lehetséges az Aspose.Cells integrálása más Java könyvtárakkal?**
-   - Teljesen igaz, mivel kompatibilis a legtöbb Java fejlesztői környezettel és eszközzel.
+
+**Hogyan telepíthetem az Aspose.Cells-t Java-hoz?**  
+A függőség hozzáadásához használd a Mavent vagy a Gradle-t a fent részletezettek szerint.
+
+**Használhatom az Aspose.Cells-t licenc nélkül?**  
+Igen, de olyan korlátozásokkal, mint az értékelési vízjelek és a korlátozott funkciók.
+
+**Melyek az Aspose.Cells használatának fő előnyei?**  
+Robusztus Excel-manipulációs lehetőségeket kínál minimális kódolási erőfeszítéssel.
+
+**Hogyan kezeljem hatékonyan a nagy adathalmazokat?**  
+Az adatokat kötegekben dolgozza fel, és gondosan kezelje a memóriahasználatot.
+
+**Lehetséges az Aspose.Cells integrálása más Java könyvtárakkal?**  
+Teljesen igaz, mivel kompatibilis a legtöbb Java fejlesztői környezettel és eszközzel.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

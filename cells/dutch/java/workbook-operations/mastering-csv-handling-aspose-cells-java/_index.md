@@ -139,16 +139,21 @@ In deze handleiding hebt u geleerd hoe u CSV-bestanden opent en opschoont met As
 Klaar om er dieper in te duiken? Probeer deze oplossingen eens in je volgende project!
 
 ## FAQ-sectie
-1. **Kan ik CSV-bestanden rechtstreeks vanaf een URL laden?**
-   - Ja, u kunt het bestand streamen naar een werkmapobject met behulp van `Workbook` constructor die een InputStream accepteert.
-2. **Welke tekencodering ondersteunt Aspose.Cells?**
-   - Het ondersteunt verschillende coderingen, waaronder UTF-8, ISO-8859-1 en meer.
-3. **Hoe verwerk ik grote CSV-bestanden efficiënt?**
-   - Verwerk in delen of gebruik parallelle verwerkingstechnieken om het geheugengebruik te optimaliseren.
-4. **Bestaat er een gratis versie van Aspose.Cells voor Java?**
-   - Ja, u kunt beginnen met een gratis proefperiode om de functies te verkennen.
-5. **Kan Aspose.Cells bestanden converteren tussen verschillende bestandsformaten, naast CSV?**
-   - Absoluut! Het ondersteunt een breed scala aan formaten, zoals XLSX, PDF en meer.
+
+**Kan ik CSV-bestanden rechtstreeks vanaf een URL laden?**  
+Ja, u kunt het bestand streamen naar een werkmapobject met behulp van `Workbook` constructor die een InputStream accepteert.
+
+**Welke tekencodering ondersteunt Aspose.Cells?**  
+Het ondersteunt verschillende coderingen, waaronder UTF-8, ISO-8859-1 en meer.
+
+**Hoe verwerk ik grote CSV-bestanden efficiënt?**  
+Verwerk in delen of gebruik parallelle verwerkingstechnieken om het geheugengebruik te optimaliseren.
+
+**Bestaat er een gratis versie van Aspose.Cells voor Java?**  
+Ja, u kunt beginnen met een gratis proefperiode om de functies te verkennen.
+
+**Kan Aspose.Cells bestanden converteren tussen verschillende bestandsformaten, naast CSV?**  
+Absoluut! Het ondersteunt een breed scala aan formaten, zoals XLSX, PDF en meer.
 
 ## Bronnen
 - [Aspose.Cells-documentatie](https://reference.aspose.com/cells/java/)

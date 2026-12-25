@@ -221,11 +221,14 @@ Terapkan teknik ini dalam proyek Anda berikutnya dan lihat bagaimana teknik ini 
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells .NET-hez?**
-   - Ini adalah pustaka yang memberi pengembang kemampuan untuk memanipulasi dokumen Excel secara terprogram, tanpa perlu menginstal Microsoft Office.
-2. **Használhatom az Aspose.Cells-t kereskedelmi projektekhez?**
-   - Ya, tetapi Anda perlu membeli lisensi atau mengajukan lisensi sementara dari situs web Aspose.
-3. **Apakah Aspose.Cells mendukung semua jenis bagan Excel?**
-   - Ya, ia mendukung berbagai jenis grafik termasuk kolom, garis, pai, dan banyak lagi.
-4. **Bahasa pemrograman apa yang dapat digunakan dengan Aspose.Cells?**
-   - Ia terutama mendukung C# dan VB.NET tetapi juga menawarkan API untuk Java, Python, dan bahasa lainnya.
+**Mi az Aspose.Cells .NET-hez?**  
+Ini adalah pustaka yang memberi pengembang kemampuan untuk memanipulasi dokumen Excel secara terprogram, tanpa perlu menginstal Microsoft Office.
+
+**Használhatom az Aspose.Cells-t kereskedelmi projektekhez?**  
+Ya, tetapi Anda perlu membeli lisensi atau mengajukan lisensi sementara dari situs web Aspose.
+
+**Apakah Aspose.Cells mendukung semua jenis bagan Excel?**  
+Ya, ia mendukung berbagai jenis grafik termasuk kolom, garis, pai, dan banyak lagi.
+
+**Bahasa pemrograman apa yang dapat digunakan dengan Aspose.Cells?**  
+Ia terutama mendukung C# dan VB.NET tetapi juga menawarkan API untuk Java, Python, dan bahasa lainnya.

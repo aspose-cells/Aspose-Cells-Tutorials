@@ -141,16 +141,20 @@ Prêt à améliorer vos compétences en manipulation de classeurs ? Testez d'au
 
 ## Section FAQ
 
-1. **Comment installer Aspose.Cells pour Java dans mon projet ?**
-   - Utilisez les dépendances Maven ou Gradle comme indiqué précédemment.
-2. **Puis-je ajuster automatiquement plusieurs lignes/colonnes à la fois ?**
-   - Oui, parcourez les indices de ligne et de colonne à appliquer `autoFitRow` et `autoFitColumn`.
-3. **Que faire si je rencontre une erreur lors de l’enregistrement d’un classeur ?**
-   - Assurez-vous que vous disposez des autorisations d’écriture pour le répertoire de sortie.
-4. **Aspose.Cells Java est-il gratuit à utiliser ?**
-   - Une version d'essai est disponible ; achetez ou obtenez une licence temporaire pour un accès complet.
-5. **Comment Aspose.Cells gère-t-il efficacement les fichiers Excel volumineux ?**
-   - Il fournit des méthodes optimisées et des techniques de gestion de la mémoire.
+**Comment installer Aspose.Cells pour Java dans mon projet ?**  
+Utilisez les dépendances Maven ou Gradle comme indiqué précédemment.
+
+**Puis-je ajuster automatiquement plusieurs lignes/colonnes à la fois ?**  
+Oui, parcourez les indices de ligne et de colonne à appliquer `autoFitRow` et `autoFitColumn`.
+
+**Que faire si je rencontre une erreur lors de l’enregistrement d’un classeur ?**  
+Assurez-vous que vous disposez des autorisations d’écriture pour le répertoire de sortie.
+
+**Aspose.Cells Java est-il gratuit à utiliser ?**  
+Une version d'essai est disponible ; achetez ou obtenez une licence temporaire pour un accès complet.
+
+**Comment Aspose.Cells gère-t-il efficacement les fichiers Excel volumineux ?**  
+Il fournit des méthodes optimisées et des techniques de gestion de la mémoire.
 
 ## Ressources
 

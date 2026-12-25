@@ -126,16 +126,21 @@ Vous avez appris à utiliser Aspose.Cells .NET pour tracer les cellules dépenda
 Explorez l'intégration de ces techniques dans des applications plus vastes ou approfondissez les fonctionnalités d'Aspose.Cells telles que la manipulation de graphiques ou le formatage avancé.
 
 ## Section FAQ
-1. **Quelle est l’utilité principale du traçage des dépendances cellulaires ?**
-   - Comprendre les interconnexions de données affectant les calculs dans un classeur Excel.
-2. **Puis-je tracer les dépendances de plusieurs cellules à la fois ?**
-   - Oui, parcourez une plage et appliquez des contrôles de dépendance à chaque cellule.
-3. **Que dois-je faire si la bibliothèque Aspose.Cells n'est pas reconnue ?**
-   - Assurez une installation correcte via NuGet et des références de projet appropriées.
-4. **Y a-t-il un coût associé à l’utilisation d’Aspose.Cells pour .NET ?**
-   - Un essai gratuit est disponible, mais l'achat d'une licence est requis pour une utilisation à long terme.
-5. **Comment gérer les erreurs lors du traçage des dépendances ?**
-   - Implémentez des blocs try-catch pour gérer les exceptions et garantir une exécution fluide.
+
+**Quelle est l’utilité principale du traçage des dépendances cellulaires ?**  
+Comprendre les interconnexions de données affectant les calculs dans un classeur Excel.
+
+**Puis-je tracer les dépendances de plusieurs cellules à la fois ?**  
+Oui, parcourez une plage et appliquez des contrôles de dépendance à chaque cellule.
+
+**Que dois-je faire si la bibliothèque Aspose.Cells n'est pas reconnue ?**  
+Assurez une installation correcte via NuGet et des références de projet appropriées.
+
+**Y a-t-il un coût associé à l’utilisation d’Aspose.Cells pour .NET ?**  
+Un essai gratuit est disponible, mais l'achat d'une licence est requis pour une utilisation à long terme.
+
+**Comment gérer les erreurs lors du traçage des dépendances ?**  
+Implémentez des blocs try-catch pour gérer les exceptions et garantir une exécution fluide.
 
 ## Ressources
 - [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/)

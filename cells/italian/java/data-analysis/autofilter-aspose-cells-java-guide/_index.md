@@ -168,20 +168,20 @@ Seguendo questa guida, hai imparato a sfruttare la potenza dei filtri automatici
 
 ## Sezione FAQ
 
-1. **Qual è il caso d'uso principale per i filtri automatici in Aspose.Cells?**  
-   I filtri automatici aiutano a gestire grandi set di dati Excel nascondendo dinamicamente le righe non pertinenti in base a criteri specificati.
+**Qual è il caso d'uso principale per i filtri automatici in Aspose.Cells?**  
+I filtri automatici aiutano a gestire grandi set di dati Excel nascondendo dinamicamente le righe non pertinenti in base a criteri specificati.
 
-2. **Come gestisco gli errori durante l'applicazione dei filtri?**  
-   Assicurarsi che vengano utilizzati gli indici di colonna corretti e che i tipi di dati corrispondano ai criteri di filtro per evitare eccezioni in fase di esecuzione.
+**Come gestisco gli errori durante l'applicazione dei filtri?**  
+Assicurarsi che vengano utilizzati gli indici di colonna corretti e che i tipi di dati corrispondano ai criteri di filtro per evitare eccezioni in fase di esecuzione.
 
-3. **È possibile applicare il filtro automatico a più colonne contemporaneamente?**  
-   Sì, puoi impostare filtri complessi che si estendono su più colonne utilizzando `addFilter` metodo con parametri appropriati.
+**È possibile applicare il filtro automatico a più colonne contemporaneamente?**  
+Sì, puoi impostare filtri complessi che si estendono su più colonne utilizzando `addFilter` metodo con parametri appropriati.
 
-4. **Cosa succede se ho bisogno di applicare una logica di filtro personalizzata?**  
-   Aspose.Cells consente condizioni di filtraggio personalizzate tramite API avanzate e interfacce di scripting.
+**Cosa succede se ho bisogno di applicare una logica di filtro personalizzata?**  
+Aspose.Cells consente condizioni di filtraggio personalizzate tramite API avanzate e interfacce di scripting.
 
-5. **Come posso garantire prestazioni ottimali quando lavoro con file Excel di grandi dimensioni?**  
-   Utilizzare l'elaborazione in batch, ridurre al minimo l'utilizzo della memoria chiudendo prontamente gli oggetti e aggiornare selettivamente i filtri solo quando necessario.
+**Come posso garantire prestazioni ottimali quando lavoro con file Excel di grandi dimensioni?**  
+Utilizzare l'elaborazione in batch, ridurre al minimo l'utilizzo della memoria chiudendo prontamente gli oggetti e aggiornare selettivamente i filtri solo quando necessario.
 
 ## Risorse
 

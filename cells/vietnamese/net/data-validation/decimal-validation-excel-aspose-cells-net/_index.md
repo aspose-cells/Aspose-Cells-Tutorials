@@ -140,20 +140,20 @@ Các bước tiếp theo có thể bao gồm khám phá các tính năng nâng c
 
 ## Phần Câu hỏi thường gặp
 
-1. **Mục đích của việc xác nhận tế bào là gì?**
-   - Để đảm bảo dữ liệu nhập vào ô đáp ứng các tiêu chí cụ thể, duy trì tính toàn vẹn của dữ liệu.
-   
-2. **Tôi có thể xác thực các giá trị không phải thập phân bằng Aspose.Cells không?**
-   - Có, bạn có thể áp dụng và xác minh nhiều loại xác thực khác nhau như độ dài văn bản hoặc định dạng ngày tháng.
+**Mục đích của việc xác nhận tế bào là gì?**  
+Để đảm bảo dữ liệu nhập vào ô đáp ứng các tiêu chí cụ thể, duy trì tính toàn vẹn của dữ liệu.
 
-3. **Làm thế nào để xử lý nhiều quy tắc xác thực trong một ô?**
-   - Sử dụng `ValidationCollection` để quản lý nhiều quy tắc cho một ô nhất định.
+**Tôi có thể xác thực các giá trị không phải thập phân bằng Aspose.Cells không?**  
+Có, bạn có thể áp dụng và xác minh nhiều loại xác thực khác nhau như độ dài văn bản hoặc định dạng ngày tháng.
 
-4. **Có những tùy chọn cấp phép nào cho Aspose.Cells?**
-   - Các tùy chọn bao gồm dùng thử miễn phí, giấy phép tạm thời để đánh giá và mua bản quyền thương mại để sử dụng lâu dài.
+**Làm thế nào để xử lý nhiều quy tắc xác thực trong một ô?**  
+Sử dụng `ValidationCollection` để quản lý nhiều quy tắc cho một ô nhất định.
 
-5. **Làm thế nào để tối ưu hóa hiệu suất khi làm việc với các tệp Excel lớn?**
-   - Hạn chế quyền truy cập vào dữ liệu cần thiết, quản lý bộ nhớ hiệu quả và sử dụng các phương pháp tối ưu của Aspose.
+**Có những tùy chọn cấp phép nào cho Aspose.Cells?**  
+Các tùy chọn bao gồm dùng thử miễn phí, giấy phép tạm thời để đánh giá và mua bản quyền thương mại để sử dụng lâu dài.
+
+**Làm thế nào để tối ưu hóa hiệu suất khi làm việc với các tệp Excel lớn?**  
+Hạn chế quyền truy cập vào dữ liệu cần thiết, quản lý bộ nhớ hiệu quả và sử dụng các phương pháp tối ưu của Aspose.
 
 ## Tài nguyên
 

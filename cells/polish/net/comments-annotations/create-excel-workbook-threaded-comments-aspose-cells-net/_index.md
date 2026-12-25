@@ -120,16 +120,20 @@ Aby uzyskać więcej informacji, rozważ zanurzenie się w bardziej zaawansowany
 
 ## Sekcja FAQ
 
-1. **Czy mogę używać Aspose.Cells bez licencji?**
-   - Tak, ale z pewnymi ograniczeniami. Rozważ złożenie wniosku o tymczasową lub pełną licencję na pełną funkcjonalność.
-2. **Jakie są główne korzyści wynikające ze stosowania komentarzy wątkowych?**
-   - Komentarze podzielone na wątki umożliwiają wielu użytkownikom dodawanie notatek i opinii na temat konkretnych komórek bez nadpisywania swoich danych wejściowych.
-3. **Jak obsługiwać duże pliki Excela za pomocą Aspose.Cells?**
-   - Wykorzystuj strategie przetwarzania wsadowego i zarządzania pamięcią, aby efektywnie zarządzać wykorzystaniem zasobów.
-4. **Czy istnieją alternatywy dla Aspose.Cells dla platformy .NET?**
-   - Chociaż istnieją inne biblioteki, Aspose.Cells znana jest z bogatego zestawu funkcji i wysokiej wydajności.
-5. **Czy mogę dostosować wygląd komentarzy?**
-   - Tak, w Aspose.Cells możesz korzystać z dodatkowych funkcji umożliwiających formatowanie i stylizowanie komentarzy według potrzeb.
+**Czy mogę używać Aspose.Cells bez licencji?**  
+Tak, ale z pewnymi ograniczeniami. Rozważ złożenie wniosku o tymczasową lub pełną licencję na pełną funkcjonalność.
+
+**Jakie są główne korzyści wynikające ze stosowania komentarzy wątkowych?**  
+Komentarze podzielone na wątki umożliwiają wielu użytkownikom dodawanie notatek i opinii na temat konkretnych komórek bez nadpisywania swoich danych wejściowych.
+
+**Jak obsługiwać duże pliki Excela za pomocą Aspose.Cells?**  
+Wykorzystuj strategie przetwarzania wsadowego i zarządzania pamięcią, aby efektywnie zarządzać wykorzystaniem zasobów.
+
+**Czy istnieją alternatywy dla Aspose.Cells dla platformy .NET?**  
+Chociaż istnieją inne biblioteki, Aspose.Cells znana jest z bogatego zestawu funkcji i wysokiej wydajności.
+
+**Czy mogę dostosować wygląd komentarzy?**  
+Tak, w Aspose.Cells możesz korzystać z dodatkowych funkcji umożliwiających formatowanie i stylizowanie komentarzy według potrzeb.
 
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/)

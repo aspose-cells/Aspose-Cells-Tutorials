@@ -178,20 +178,20 @@ En suivant ce guide, vous disposez désormais des outils nécessaires pour gére
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Cells ?**
-   - Une bibliothèque permettant de gérer des fichiers Excel par programmation dans divers langages de programmation, dont Java.
-   
-2. **Comment gérer plusieurs tableaux croisés dynamiques dans une feuille de calcul ?**
-   - Utilisez des structures de boucle pour parcourir la collection renvoyée par `getPivotTables()`.
+**Qu'est-ce qu'Aspose.Cells ?**  
+Une bibliothèque permettant de gérer des fichiers Excel par programmation dans divers langages de programmation, dont Java.
 
-3. **Puis-je mettre à jour les sources de données des tableaux croisés dynamiques de manière dynamique ?**
-   - Oui, Aspose.Cells permet des mises à jour dynamiques de la plage de sources de données des tableaux croisés dynamiques.
-   
-4. **Existe-t-il une différence de performances entre la suppression des tableaux croisés dynamiques par référence et par position ?**
-   - Généralement négligeable pour les petits classeurs ; cependant, la suppression des références d'objet peut être plus intuitive.
+**Comment gérer plusieurs tableaux croisés dynamiques dans une feuille de calcul ?**  
+Utilisez des structures de boucle pour parcourir la collection renvoyée par `getPivotTables()`.
 
-5. **Puis-je utiliser Aspose.Cells efficacement pour les fichiers Excel volumineux ?**
-   - Oui, l’utilisation de techniques d’optimisation de la mémoire garantit une gestion efficace des fichiers plus volumineux.
+**Puis-je mettre à jour les sources de données des tableaux croisés dynamiques de manière dynamique ?**  
+Oui, Aspose.Cells permet des mises à jour dynamiques de la plage de sources de données des tableaux croisés dynamiques.
+
+**Existe-t-il une différence de performances entre la suppression des tableaux croisés dynamiques par référence et par position ?**  
+Généralement négligeable pour les petits classeurs ; cependant, la suppression des références d'objet peut être plus intuitive.
+
+**Puis-je utiliser Aspose.Cells efficacement pour les fichiers Excel volumineux ?**  
+Oui, l’utilisation de techniques d’optimisation de la mémoire garantit une gestion efficace des fichiers plus volumineux.
 
 ## Ressources
 

@@ -163,20 +163,21 @@ workbook.save(outDir + "DataSorting_out.xls");
 为了进一步探索 Aspose.Cells 的功能，请考虑深入研究其广泛的文档或尝试其他功能。
 
 ## 常见问题解答部分
-1. **使用 Aspose.Cells for Java 处理非常大的 Excel 文件的最佳方法是什么？**
-   - 考虑使用流式 API 来最大限度地减少内存使用。
 
-2. **我可以对同一工作簿中不同工作表中的数据进行排序吗？**
-   - 是的，调用时指定目标工作表 `sort` 方法。
+**使用 Aspose.Cells for Java 处理非常大的 Excel 文件的最佳方法是什么？**  
+考虑使用流式 API 来最大限度地减少内存使用。
 
-3. **如何解决排序错误？**
-   - 确保您的单元格索引和范围定义正确。
+**我可以对同一工作簿中不同工作表中的数据进行排序吗？**  
+是的，调用时指定目标工作表 `sort` 方法。
 
-4. **Aspose.Cells 是否与其他 Java 框架或库兼容？**
-   - 它与 Maven 和 Gradle 等各种 Java 构建工具很好地集成。
+**如何解决排序错误？**  
+确保您的单元格索引和范围定义正确。
 
-5. **Aspose.Cells 有哪些许可选项？**
-   - 获取临时许可证以无限制地探索功能，或购买永久许可证以供长期使用。
+**Aspose.Cells 是否与其他 Java 框架或库兼容？**  
+它与 Maven 和 Gradle 等各种 Java 构建工具很好地集成。
+
+**Aspose.Cells 有哪些许可选项？**  
+获取临时许可证以无限制地探索功能，或购买永久许可证以供长期使用。
 
 ## 资源
 - [Aspose.Cells文档](https://reference.aspose.com/cells/java/)

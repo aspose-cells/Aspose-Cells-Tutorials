@@ -144,20 +144,20 @@ Agissez dès aujourd’hui et implémentez cette fonctionnalité puissante dans 
 
 ## Section FAQ
 
-1. **Quelle est la qualité d’impression maximale que je peux définir ?**
-   - Vous pouvez configurer jusqu'à 600 dpi, offrant des sorties haute résolution pour des documents détaillés.
+**Quelle est la qualité d’impression maximale que je peux définir ?**  
+Vous pouvez configurer jusqu'à 600 dpi, offrant des sorties haute résolution pour des documents détaillés.
 
-2. **Puis-je utiliser Aspose.Cells sans acheter de licence ?**
-   - Oui, vous pouvez commencer avec un essai gratuit ou une licence temporaire, mais cela comporte des limitations en termes de fonctionnalités et de durée d'utilisation.
+**Puis-je utiliser Aspose.Cells sans acheter de licence ?**  
+Oui, vous pouvez commencer avec un essai gratuit ou une licence temporaire, mais cela comporte des limitations en termes de fonctionnalités et de durée d'utilisation.
 
-3. **Comment gérer efficacement les fichiers Excel volumineux dans .NET à l'aide d'Aspose.Cells ?**
-   - Utilisez des techniques efficaces de gestion de la mémoire telles que la suppression d’objets et le traitement de flux pour optimiser les performances.
+**Comment gérer efficacement les fichiers Excel volumineux dans .NET à l'aide d'Aspose.Cells ?**  
+Utilisez des techniques efficaces de gestion de la mémoire telles que la suppression d’objets et le traitement de flux pour optimiser les performances.
 
-4. **Existe-t-il un support pour d’autres formats de fichiers en plus d’Excel ?**
-   - Oui, Aspose.Cells prend en charge divers formats, notamment CSV, JSON, PDF, etc.
+**Existe-t-il un support pour d’autres formats de fichiers en plus d’Excel ?**  
+Oui, Aspose.Cells prend en charge divers formats, notamment CSV, JSON, PDF, etc.
 
-5. **Puis-je modifier les paramètres d’impression par programmation dans des fichiers existants ?**
-   - Absolument ! Vous pouvez charger un classeur existant et ajuster sa qualité d'impression comme indiqué ci-dessus.
+**Puis-je modifier les paramètres d’impression par programmation dans des fichiers existants ?**  
+Absolument ! Vous pouvez charger un classeur existant et ajuster sa qualité d'impression comme indiqué ci-dessus.
 
 ## Ressources
 - [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/)

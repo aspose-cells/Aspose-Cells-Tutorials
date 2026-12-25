@@ -184,16 +184,20 @@ Az Aspose.Cells segítségével átalakíthatod az Excel-adatok Java-ban törté
 
 ## GYIK szekció
 
-1. **Hogyan alkalmazhatok stílusokat hatékonyan több cellára?**
-   - Stílusobjektumok létrehozása és újrafelhasználása ahelyett, hogy minden cellához újakat definiálna.
-2. **Az Aspose.Cells simán kezeli a nagy Excel fájlokat?**
-   - Igen, de érdemes lehet optimalizálni a kódot és hatékony memóriakezelési gyakorlatokat alkalmazni.
-3. **Lehetséges automatizálni az adatellenőrzést különböző munkalapokon?**
-   - Feltétlenül! Használd az Aspose.Cells által biztosított munkafüzet szintű adatérvényesítési metódusokat.
-4. **Hogyan biztosíthatom az alkalmazásom skálázhatóságát az Aspose.Cells segítségével?**
-   - Használja a kötegelt feldolgozást, és kerülje a redundáns objektumlétrehozást a ciklusokban.
-5. **Milyen gyakori buktatók vannak az Excel fájlok Java használatával történő formázásakor?**
-   - A stílusok újrafelhasználásának figyelmen kívül hagyása, nem megfelelő hibakezelés és a teljesítményoptimalizálás elhanyagolása.
+**Hogyan alkalmazhatok stílusokat hatékonyan több cellára?**  
+Stílusobjektumok létrehozása és újrafelhasználása ahelyett, hogy minden cellához újakat definiálna.
+
+**Az Aspose.Cells simán kezeli a nagy Excel fájlokat?**  
+Igen, de érdemes lehet optimalizálni a kódot és hatékony memóriakezelési gyakorlatokat alkalmazni.
+
+**Lehetséges automatizálni az adatellenőrzést különböző munkalapokon?**  
+Feltétlenül! Használd az Aspose.Cells által biztosított munkafüzet szintű adatérvényesítési metódusokat.
+
+**Hogyan biztosíthatom az alkalmazásom skálázhatóságát az Aspose.Cells segítségével?**  
+Használja a kötegelt feldolgozást, és kerülje a redundáns objektumlétrehozást a ciklusokban.
+
+**Milyen gyakori buktatók vannak az Excel fájlok Java használatával történő formázásakor?**  
+A stílusok újrafelhasználásának figyelmen kívül hagyása, nem megfelelő hibakezelés és a teljesítményoptimalizálás elhanyagolása.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/java/)

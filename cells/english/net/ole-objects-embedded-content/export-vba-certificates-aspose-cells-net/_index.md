@@ -131,20 +131,20 @@ Explore other functionalities provided by Aspose.Cells, such as workbook manipul
 
 ## FAQ Section
 
-1. **What is a VBA certificate?**
-   - A digital signature used to authenticate and protect the integrity of VBA projects within Excel files.
+**What is a VBA certificate?**  
+A digital signature used to authenticate and protect the integrity of VBA projects within Excel files.
 
-2. **How do I troubleshoot if `CertRawData` returns null?**
-   - Ensure your workbook contains an active VBA project with a valid digital certificate.
+**How do I troubleshoot if `CertRawData` returns null?**  
+Ensure your workbook contains an active VBA project with a valid digital certificate.
 
-3. **Can Aspose.Cells manage large Excel files efficiently?**
-   - Yes, it is optimized for high performance and can handle large datasets effectively.
+**Can Aspose.Cells manage large Excel files efficiently?**  
+Yes, it is optimized for high performance and can handle large datasets effectively.
 
-4. **What are the licensing options for Aspose.Cells?**
-   - Options include free trials, temporary licenses, or purchasing permanent access.
+**What are the licensing options for Aspose.Cells?**  
+Options include free trials, temporary licenses, or purchasing permanent access.
 
-5. **Where do I find additional resources?**
-   - Visit [Aspose's official documentation](https://reference.aspose.com/cells/net/) and support forums for comprehensive guides and community help.
+**Where do I find additional resources?**  
+Visit [Aspose's official documentation](https://reference.aspose.com/cells/net/) and support forums for comprehensive guides and community help.
 
 ## Resources
 - **Documentation**: [Aspose.Cells .NET Reference](https://reference.aspose.com/cells/net/)

@@ -170,16 +170,21 @@ Bây giờ bạn đã khám phá cách tải, làm mới, sắp xếp, ẩn các
 Sẵn sàng thử chưa? Triển khai các giải pháp này và kiểm soát việc quản lý dữ liệu Excel của bạn!
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Cells Java được sử dụng để làm gì?**
-   - Đây là thư viện dùng để quản lý các tệp Excel theo chương trình, lý tưởng để tự động hóa các tác vụ dữ liệu.
-2. **Làm thế nào để xử lý các tập dữ liệu lớn bằng Aspose.Cells?**
-   - Tối ưu hóa bằng cách xóa dữ liệu không sử dụng và cấu hình cài đặt bộ nhớ JVM.
-3. **Tôi có thể sử dụng Aspose.Cells trong môi trường không phải Java không?**
-   - Phiên bản này có sẵn cho .NET và các nền tảng khác; tuy nhiên, hướng dẫn này tập trung vào Java.
-4. **Tôi phải làm gì nếu bảng trục của tôi không làm mới đúng cách?**
-   - Đảm bảo dữ liệu nguồn của bạn được cập nhật và kiểm tra cài đặt kết nối bảng trục.
-5. **Tôi có thể tùy chỉnh thêm cách sắp xếp bảng trục như thế nào?**
-   - Khám phá `PivotField` phương pháp thiết lập các trường cụ thể và sắp xếp thứ tự dựa trên nhu cầu của bạn.
+
+**Aspose.Cells Java được sử dụng để làm gì?**  
+Đây là thư viện dùng để quản lý các tệp Excel theo chương trình, lý tưởng để tự động hóa các tác vụ dữ liệu.
+
+**Làm thế nào để xử lý các tập dữ liệu lớn bằng Aspose.Cells?**  
+Tối ưu hóa bằng cách xóa dữ liệu không sử dụng và cấu hình cài đặt bộ nhớ JVM.
+
+**Tôi có thể sử dụng Aspose.Cells trong môi trường không phải Java không?**  
+Phiên bản này có sẵn cho .NET và các nền tảng khác; tuy nhiên, hướng dẫn này tập trung vào Java.
+
+**Tôi phải làm gì nếu bảng trục của tôi không làm mới đúng cách?**  
+Đảm bảo dữ liệu nguồn của bạn được cập nhật và kiểm tra cài đặt kết nối bảng trục.
+
+**Tôi có thể tùy chỉnh thêm cách sắp xếp bảng trục như thế nào?**  
+Khám phá `PivotField` phương pháp thiết lập các trường cụ thể và sắp xếp thứ tự dựa trên nhu cầu của bạn.
 
 ## Tài nguyên
 - **Tài liệu:** Truy cập hướng dẫn chuyên sâu tại [Tài liệu tham khảo của Aspose](https://reference.aspose.com/cells/java/).

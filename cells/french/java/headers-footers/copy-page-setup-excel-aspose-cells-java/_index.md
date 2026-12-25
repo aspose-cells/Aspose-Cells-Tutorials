@@ -150,20 +150,21 @@ Dans les prochaines étapes, envisagez d’explorer d’autres fonctionnalités 
 **Essayez-le :** Mettez en œuvre cette solution dans votre prochain projet et découvrez les avantages par vous-même !
 
 ## Section FAQ (H2)
-1. **Qu'est-ce qu'Aspose.Cells ?**
-   - Aspose.Cells pour Java est une bibliothèque permettant de gérer les fichiers Excel par programmation sans avoir besoin d'installer Microsoft Office.
 
-2. **Puis-je copier les configurations de page entre les classeurs ?**
-   - Oui, des méthodes similaires peuvent être utilisées pour transférer des paramètres entre différentes instances de classeur.
+**Qu'est-ce qu'Aspose.Cells ?**  
+Aspose.Cells pour Java est une bibliothèque permettant de gérer les fichiers Excel par programmation sans avoir besoin d'installer Microsoft Office.
 
-3. **Cette fonctionnalité est-elle disponible dans d’autres langages de programmation ?**
-   - Aspose.Cells offre des fonctionnalités similaires sur .NET, C++ et plus encore.
+**Puis-je copier les configurations de page entre les classeurs ?**  
+Oui, des méthodes similaires peuvent être utilisées pour transférer des paramètres entre différentes instances de classeur.
 
-4. **Quelle est la configuration système requise pour utiliser Aspose.Cells Java ?**
-   - Nécessite JDK 8 ou supérieur ; aucune dépendance spécifique au système d'exploitation car il fonctionne sur n'importe quelle plate-forme prenant en charge Java.
+**Cette fonctionnalité est-elle disponible dans d’autres langages de programmation ?**  
+Aspose.Cells offre des fonctionnalités similaires sur .NET, C++ et plus encore.
 
-5. **Comment gérer les erreurs lors de la copie de la configuration de la page ?**
-   - Implémentez la gestion des exceptions autour des opérations clés pour gérer les problèmes potentiels avec élégance.
+**Quelle est la configuration système requise pour utiliser Aspose.Cells Java ?**  
+Nécessite JDK 8 ou supérieur ; aucune dépendance spécifique au système d'exploitation car il fonctionne sur n'importe quelle plate-forme prenant en charge Java.
+
+**Comment gérer les erreurs lors de la copie de la configuration de la page ?**  
+Implémentez la gestion des exceptions autour des opérations clés pour gérer les problèmes potentiels avec élégance.
 
 ## Ressources
 - **Documentation:** [Référence Java Aspose.Cells](https://reference.aspose.com/cells/java/)

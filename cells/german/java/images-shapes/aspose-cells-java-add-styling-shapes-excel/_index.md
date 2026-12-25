@@ -149,20 +149,20 @@ Experimentieren Sie mit verschiedenen Formtypen und Stilen oder integrieren Sie 
 
 ## FAQ-Bereich
 
-1. **Welche Versionen von Aspose.Cells sind mit Java 11 kompatibel?**
-   - Version 25.3 und höher sollten kompatibel sein, überprüfen Sie jedoch immer die Versionshinweise auf etwaige spezifische Anforderungen.
-   
-2. **Wie wende ich eine Verlaufsfüllung auf andere Formen als Rechtecke an?**
-   - Die Methode `setOneColorGradient` kann in ähnlicher Weise auf verschiedene Formtypen angewendet werden, die Füllungen unterstützen.
+**Welche Versionen von Aspose.Cells sind mit Java 11 kompatibel?**  
+Version 25.3 und höher sollten kompatibel sein, überprüfen Sie jedoch immer die Versionshinweise auf etwaige spezifische Anforderungen.
 
-3. **Kann Aspose.Cells große Excel-Dateien effizient verarbeiten?**
-   - Ja, mit entsprechender Speicherverwaltung und Bibliotheksaktualisierungen kann es große Dateien gut verarbeiten.
+**Wie wende ich eine Verlaufsfüllung auf andere Formen als Rechtecke an?**  
+Die Methode `setOneColorGradient` kann in ähnlicher Weise auf verschiedene Formtypen angewendet werden, die Füllungen unterstützen.
 
-4. **Welche häufigen Probleme treten beim Stylen von Formen in Aspose.Cells auf?**
-   - Zu den häufigen Fehlern zählen falsche Koordinateneinstellungen oder das Nichtanwenden von Stilen vor dem Speichern der Arbeitsmappe.
+**Kann Aspose.Cells große Excel-Dateien effizient verarbeiten?**  
+Ja, mit entsprechender Speicherverwaltung und Bibliotheksaktualisierungen kann es große Dateien gut verarbeiten.
 
-5. **Wie kann ich zur Verbesserung der Dokumentation oder Funktionen von Aspose.Cells beitragen?**
-   - Engagieren Sie sich mit der Community auf ihrer [Support-Forum](https://forum.aspose.com/c/cells/9) und geben Sie Feedback oder Verbesserungsvorschläge weiter.
+**Welche häufigen Probleme treten beim Stylen von Formen in Aspose.Cells auf?**  
+Zu den häufigen Fehlern zählen falsche Koordinateneinstellungen oder das Nichtanwenden von Stilen vor dem Speichern der Arbeitsmappe.
+
+**Wie kann ich zur Verbesserung der Dokumentation oder Funktionen von Aspose.Cells beitragen?**  
+Engagieren Sie sich mit der Community auf ihrer [Support-Forum](https://forum.aspose.com/c/cells/9) und geben Sie Feedback oder Verbesserungsvorschläge weiter.
 
 ## Ressourcen
 - **Dokumentation:** Entdecken Sie detaillierte Anleitungen unter [Aspose-Dokumentation](https://reference.aspose.com/cells/java/).

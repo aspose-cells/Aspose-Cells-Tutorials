@@ -119,16 +119,21 @@ Vous maîtrisez désormais la création d'images PNG transparentes depuis Excel 
 Essayez de convertir différents types de feuilles et explorez les fonctionnalités de personnalisation supplémentaires offertes par Aspose.Cells. En cas de difficulté, consultez le forum Aspose pour obtenir de l'aide.
 
 ## Section FAQ
-1. **Puis-je convertir plusieurs feuilles de calcul en images à la fois ?**
-   - Oui, parcourez chaque feuille de calcul à l'aide d'une boucle et appliquez `SheetRender` pour chacun.
-2. **Comment gérer les différents formats d’image ?**
-   - Utiliser `ImageOrPrintOptions.ImageType` pour spécifier le format souhaité (par exemple, JPEG, BMP).
-3. **Que dois-je faire si mes fichiers PNG ne s'affichent pas correctement sur un site Web ?**
-   - Vérifiez les paramètres de transparence et assurez-vous que votre page Web prend en charge la transparence PNG.
-4. **Est-il possible de traiter par lots plusieurs fichiers Excel ?**
-   - Absolument. Utilisez les opérations du système de fichiers pour parcourir les répertoires des fichiers Excel.
-5. **Comment puis-je réduire la taille de l’image de sortie sans perdre en qualité ?**
-   - Ajustez la résolution ou compressez l'image après la génération à l'aide d'une bibliothèque externe.
+
+**Puis-je convertir plusieurs feuilles de calcul en images à la fois ?**  
+Oui, parcourez chaque feuille de calcul à l'aide d'une boucle et appliquez `SheetRender` pour chacun.
+
+**Comment gérer les différents formats d’image ?**  
+Utiliser `ImageOrPrintOptions.ImageType` pour spécifier le format souhaité (par exemple, JPEG, BMP).
+
+**Que dois-je faire si mes fichiers PNG ne s'affichent pas correctement sur un site Web ?**  
+Vérifiez les paramètres de transparence et assurez-vous que votre page Web prend en charge la transparence PNG.
+
+**Est-il possible de traiter par lots plusieurs fichiers Excel ?**  
+Absolument. Utilisez les opérations du système de fichiers pour parcourir les répertoires des fichiers Excel.
+
+**Comment puis-je réduire la taille de l’image de sortie sans perdre en qualité ?**  
+Ajustez la résolution ou compressez l'image après la génération à l'aide d'une bibliothèque externe.
 
 ## Ressources
 - **Documentation**: [Documentation Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

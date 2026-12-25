@@ -131,16 +131,21 @@ Ebből az útmutatóból megtanultad, hogyan használhatod az Aspose.Cells for .
 Kezdje el alkalmazni ezeket a technikákat még ma!
 
 ## GYIK szekció
-1. **Hogyan kezdhetem el az Aspose.Cells for .NET használatát?**
-   - Telepítsd a NuGet segítségével a fent leírtak szerint, és kezdd a részletes dokumentáció megismerésével.
-2. **Alkalmazhatok témákat egyszerre az összes diagramsorozatra?**
-   - Igen, ismételje meg újra `chart.NSeries` témaszínek alkalmazásához több sorozaton keresztül.
-3. **Milyen fájlformátumokat támogat az Aspose.Cells a témaalkalmazásokban?**
-   - Elsősorban Excel fájlokat (.xlsx), de számos más formátumot is támogat.
-4. **Hogyan oldhatom meg a diagram megjelenítésével kapcsolatos problémákat?**
-   - Ellenőrizd a konzol kimenetét hibák szempontjából, győződj meg a megadott elérési utak helyességéről, és útmutatásért tekintsd át az Aspose.Cells dokumentációját.
-5. **Van közösségi fórum vagy támogató fórum, ahol segítséget lehet kérni?**
-   - Látogatás [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9) hogy más felhasználókkal kommunikáljon és megoldásokat találjon.
+
+**Hogyan kezdhetem el az Aspose.Cells for .NET használatát?**  
+Telepítsd a NuGet segítségével a fent leírtak szerint, és kezdd a részletes dokumentáció megismerésével.
+
+**Alkalmazhatok témákat egyszerre az összes diagramsorozatra?**  
+Igen, ismételje meg újra `chart.NSeries` témaszínek alkalmazásához több sorozaton keresztül.
+
+**Milyen fájlformátumokat támogat az Aspose.Cells a témaalkalmazásokban?**  
+Elsősorban Excel fájlokat (.xlsx), de számos más formátumot is támogat.
+
+**Hogyan oldhatom meg a diagram megjelenítésével kapcsolatos problémákat?**  
+Ellenőrizd a konzol kimenetét hibák szempontjából, győződj meg a megadott elérési utak helyességéről, és útmutatásért tekintsd át az Aspose.Cells dokumentációját.
+
+**Van közösségi fórum vagy támogató fórum, ahol segítséget lehet kérni?**  
+Látogatás [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9) hogy más felhasználókkal kommunikáljon és megoldásokat találjon.
 
 ## Erőforrás
 - **Dokumentáció**Fedezze fel az Aspose.Cells teljes képességeit a következő címen: [Aspose dokumentáció](https://reference.aspose.com/cells/net/).

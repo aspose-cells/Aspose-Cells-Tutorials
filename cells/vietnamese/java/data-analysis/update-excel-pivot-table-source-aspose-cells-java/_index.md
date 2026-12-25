@@ -174,16 +174,21 @@ Việc thay đổi dữ liệu nguồn của bảng trục bằng Aspose.Cells c
 Trong hướng dẫn này, bạn đã học cách thay đổi dữ liệu nguồn của bảng trục bằng cách sử dụng **Aspose.Cells cho Java**. Phương pháp này đảm bảo tất cả các cấu hình vẫn nguyên vẹn trong khi cập nhật tập dữ liệu cơ bản. Để khám phá thêm, hãy cân nhắc thử nghiệm các tính năng khác do Aspose.Cells cung cấp để tận dụng tối đa khả năng của nó trong các dự án của bạn.
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Cells là gì?**
-   - Aspose.Cells for Java là một thư viện dùng để quản lý các tệp Excel theo chương trình mà không cần cài đặt Microsoft Office.
-2. **Tôi có thể cập nhật nhiều bảng trục cùng lúc không?**
-   - Có, hãy lặp lại các bảng tính và áp dụng các thay đổi cho từng bảng tổng hợp khi cần.
-3. **Tôi phải xử lý ngoại lệ như thế nào khi lưu tệp?**
-   - Sử dụng khối try-catch để quản lý mọi ngoại lệ liên quan đến IO hoặc định dạng trong quá trình lưu.
-4. **Phạm vi được đặt tên trong Excel là gì?**
-   - Phạm vi được đặt tên cho phép bạn xác định nhãn cho một ô hoặc phạm vi ô cụ thể, giúp công thức và hàm của bạn dễ đọc hơn.
-5. **Aspose.Cells có miễn phí sử dụng không?**
-   - Mặc dù có bản dùng thử miễn phí nhưng để có đầy đủ tính năng, bạn cần phải mua giấy phép.
+
+**Aspose.Cells là gì?**  
+Aspose.Cells for Java là một thư viện dùng để quản lý các tệp Excel theo chương trình mà không cần cài đặt Microsoft Office.
+
+**Tôi có thể cập nhật nhiều bảng trục cùng lúc không?**  
+Có, hãy lặp lại các bảng tính và áp dụng các thay đổi cho từng bảng tổng hợp khi cần.
+
+**Tôi phải xử lý ngoại lệ như thế nào khi lưu tệp?**  
+Sử dụng khối try-catch để quản lý mọi ngoại lệ liên quan đến IO hoặc định dạng trong quá trình lưu.
+
+**Phạm vi được đặt tên trong Excel là gì?**  
+Phạm vi được đặt tên cho phép bạn xác định nhãn cho một ô hoặc phạm vi ô cụ thể, giúp công thức và hàm của bạn dễ đọc hơn.
+
+**Aspose.Cells có miễn phí sử dụng không?**  
+Mặc dù có bản dùng thử miễn phí nhưng để có đầy đủ tính năng, bạn cần phải mua giấy phép.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/java/)

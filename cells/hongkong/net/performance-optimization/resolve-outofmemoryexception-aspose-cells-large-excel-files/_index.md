@@ -135,20 +135,20 @@ Console.WriteLine("File has been loaded successfully");
 
 ## 常見問題部分
 
-1. **什麼是 `OutOfMemoryException`？** 
-   當程式在資料載入或處理過程中耗盡可用系統記憶體時發生的錯誤。
+**什麼是 `OutOfMemoryException`？**  
+當程式在資料載入或處理過程中耗盡可用系統記憶體時發生的錯誤。
 
-2. **Aspose.Cells 如何幫助解決這個問題？**
-   透過配置記憶體設置，它可以優化文件操作期間記憶體的使用方式。
+**Aspose.Cells 如何幫助解決這個問題？**  
+透過配置記憶體設置，它可以優化文件操作期間記憶體的使用方式。
 
-3. **我可以免費使用 Aspose.Cells 嗎？**
-   是的，可以免費試用 [這裡](https://releases。aspose.com/cells/net/).
+**我可以免費使用 Aspose.Cells 嗎？**  
+是的，可以免費試用 [這裡](https://releases。aspose.com/cells/net/).
 
-4. **如果設定後仍然遇到記憶體問題該怎麼辦 `MemoryPreference`？**
-   檢查系統的 RAM 可用性並考慮以較小的區塊處理資料。
+**如果設定後仍然遇到記憶體問題該怎麼辦 `MemoryPreference`？**  
+檢查系統的 RAM 可用性並考慮以較小的區塊處理資料。
 
-5. **我可以在哪裡獲得 Aspose.Cells 的支援？**
-   加入 [Aspose 論壇](https://forum.aspose.com/c/cells/9) 提出問題並與其他使用者分享見解。
+**我可以在哪裡獲得 Aspose.Cells 的支援？**  
+加入 [Aspose 論壇](https://forum.aspose.com/c/cells/9) 提出問題並與其他使用者分享見解。
 
 ## 資源
 - **文件**：探索指南 [Aspose 文檔](https://reference.aspose.com/cells/net/)

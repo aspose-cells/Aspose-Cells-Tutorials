@@ -186,16 +186,20 @@ Genom den här handledningen har du lärt dig hur du effektivt skapar, laddar oc
 
 ## FAQ-sektion
 
-1. **Kan jag formatera flera pivottabeller samtidigt?**
-   - Ja, iterera igenom alla pivottabeller i ett kalkylblad och tillämpa stilar efter behov.
-2. **Hur hanterar jag stora arbetsböcker utan prestandaproblem?**
-   - Optimera genom att bearbeta data i mindre segment eller använda funktioner som streaming för att minska minnesbehovet.
-3. **Är det möjligt att anpassa teckensnitt och bakgrundsfärger?**
-   - Absolut, Aspose.Cells möjliggör omfattande styling, inklusive teckensnitt, ramar och mer.
-4. **Vad händer om kalkylbladets namn innehåller specialtecken?**
-   - Se till att din kod hanterar sådana fall korrekt genom att använda korrekta strängescape- eller kodningstekniker.
-5. **Kan jag återställa en pivottabell till dess ursprungliga stil efter att jag har tillämpat ändringarna?**
-   - Att återställa stilar kräver att man lagrar originaltillståndet innan man gör ändringar, och sedan återställer det vid behov.
+**Kan jag formatera flera pivottabeller samtidigt?**  
+Ja, iterera igenom alla pivottabeller i ett kalkylblad och tillämpa stilar efter behov.
+
+**Hur hanterar jag stora arbetsböcker utan prestandaproblem?**  
+Optimera genom att bearbeta data i mindre segment eller använda funktioner som streaming för att minska minnesbehovet.
+
+**Är det möjligt att anpassa teckensnitt och bakgrundsfärger?**  
+Absolut, Aspose.Cells möjliggör omfattande styling, inklusive teckensnitt, ramar och mer.
+
+**Vad händer om kalkylbladets namn innehåller specialtecken?**  
+Se till att din kod hanterar sådana fall korrekt genom att använda korrekta strängescape- eller kodningstekniker.
+
+**Kan jag återställa en pivottabell till dess ursprungliga stil efter att jag har tillämpat ändringarna?**  
+Att återställa stilar kräver att man lagrar originaltillståndet innan man gör ändringar, och sedan återställer det vid behov.
 
 ## Resurser
 - [Aspose.Cells Java-dokumentation](https://reference.aspose.com/cells/java/)

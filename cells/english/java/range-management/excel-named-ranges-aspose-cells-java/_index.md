@@ -167,20 +167,20 @@ You've now mastered creating and using named ranges with Aspose.Cells for Java, 
 
 ## FAQ Section
 
-1. **How do I update a named range?**
-   - Access the `Name` object using `getNames().get(index)` and modify its `RefersTo` property.
-   
-2. **Can named ranges span multiple cells?**
-   - Yes, you can set `RefersTo` to a cell range like `"=Sheet1!$A$3:$B$10"`.
+**How do I update a named range?**  
+Access the `Name` object using `getNames().get(index)` and modify its `RefersTo` property.
 
-3. **What if my formula doesn't update automatically?**
-   - Ensure you call `book.calculateFormula()` after setting values or formulas.
+**Can named ranges span multiple cells?**  
+Yes, you can set `RefersTo` to a cell range like `"=Sheet1!$A$3:$B$10"`.
 
-4. **How do I remove a named range?**
-   - Use `worksheets.getNames().remove(index)` where `index` is the position of the named range in the collection.
+**What if my formula doesn't update automatically?**  
+Ensure you call `book.calculateFormula()` after setting values or formulas.
 
-5. **Is there any limit to the number of named ranges?**
-   - While technically limited, practical constraints depend on your workbook's complexity and size.
+**How do I remove a named range?**  
+Use `worksheets.getNames().remove(index)` where `index` is the position of the named range in the collection.
+
+**Is there any limit to the number of named ranges?**  
+While technically limited, practical constraints depend on your workbook's complexity and size.
 
 ## Resources
 

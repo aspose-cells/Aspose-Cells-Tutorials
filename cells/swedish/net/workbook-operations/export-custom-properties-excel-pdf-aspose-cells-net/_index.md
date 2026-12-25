@@ -179,20 +179,20 @@ Redo att ta dina färdigheter till nästa nivå? Försök att implementera dessa
 
 ## FAQ-sektion
 
-1. **Vad är anpassade egenskaper i Excel?**
-   - Anpassade egenskaper är metadataelement som läggs till i en Excel-fil för ytterligare informationslagring utöver standarddata.
-   
-2. **Kan jag bara exportera specifika anpassade egenskaper?**
-   - Ja, du kan konfigurera vilka egenskaper som ska inkluderas med hjälp av `PdfSaveOptions`.
-   
-3. **Är Aspose.Cells fri att använda på obestämd tid?**
-   - En testversion finns tillgänglig, men fullständig åtkomst kräver köp av licens eller en tillfällig licensansökan.
+**Vad är anpassade egenskaper i Excel?**  
+Anpassade egenskaper är metadataelement som läggs till i en Excel-fil för ytterligare informationslagring utöver standarddata.
 
-4. **Hur hanterar jag stora Excel-filer effektivt med Aspose.Cells?**
-   - Använd strömningstekniker och optimera dina PdfSaveOptions-inställningar för bättre prestanda.
+**Kan jag bara exportera specifika anpassade egenskaper?**  
+Ja, du kan konfigurera vilka egenskaper som ska inkluderas med hjälp av `PdfSaveOptions`.
 
-5. **Var kan jag hitta stöd om jag stöter på problem?**
-   - Besök [Aspose-forumet](https://forum.aspose.com/c/cells/9) för samhälls- och professionell hjälp.
+**Är Aspose.Cells fri att använda på obestämd tid?**  
+En testversion finns tillgänglig, men fullständig åtkomst kräver köp av licens eller en tillfällig licensansökan.
+
+**Hur hanterar jag stora Excel-filer effektivt med Aspose.Cells?**  
+Använd strömningstekniker och optimera dina PdfSaveOptions-inställningar för bättre prestanda.
+
+**Var kan jag hitta stöd om jag stöter på problem?**  
+Besök [Aspose-forumet](https://forum.aspose.com/c/cells/9) för samhälls- och professionell hjälp.
 
 ## Resurser
 

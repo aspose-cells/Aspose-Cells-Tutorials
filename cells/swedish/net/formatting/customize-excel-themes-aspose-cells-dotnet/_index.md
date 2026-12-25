@@ -131,16 +131,21 @@ Genom att följa den här handledningen har du lärt dig hur du anpassar Excel-t
 
 ## FAQ-sektion
 ### Vanliga frågor
-1. **Vilket är det maximala antalet färger jag kan använda i ett anpassat tema?**
-   - Ett tema kan använda upp till 12 specifika färger, enligt definitionen i Excels temastruktur.
-2. **Kan jag tillämpa teman på flera kalkylblad i en Excel-fil?**
-   - Ja, du kan definiera och tillämpa teman på alla blad i arbetsboken.
-3. **Hur uppdaterar jag ett befintligt tema med nya färger?**
-   - Omdefiniera din färgmatris och anropa `CustomTheme` igen i din arbetsbok.
-4. **Finns det några begränsningar när man använder Aspose.Cells för .NET?**
-   - Även om den är kraftfull kan prestandan variera beroende på systemresurser och filkomplexitet.
-5. **Var kan jag få stöd om jag stöter på problem?**
-   - Besök [Aspose Supportforum](https://forum.aspose.com/c/cells/9) för hjälp.
+
+**Vilket är det maximala antalet färger jag kan använda i ett anpassat tema?**  
+Ett tema kan använda upp till 12 specifika färger, enligt definitionen i Excels temastruktur.
+
+**Kan jag tillämpa teman på flera kalkylblad i en Excel-fil?**  
+Ja, du kan definiera och tillämpa teman på alla blad i arbetsboken.
+
+**Hur uppdaterar jag ett befintligt tema med nya färger?**  
+Omdefiniera din färgmatris och anropa `CustomTheme` igen i din arbetsbok.
+
+**Finns det några begränsningar när man använder Aspose.Cells för .NET?**  
+Även om den är kraftfull kan prestandan variera beroende på systemresurser och filkomplexitet.
+
+**Var kan jag få stöd om jag stöter på problem?**  
+Besök [Aspose Supportforum](https://forum.aspose.com/c/cells/9) för hjälp.
 
 ## Resurser
 - **Dokumentation:** Utforska detaljerade guider på [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/)

@@ -137,20 +137,20 @@ Excel dosyalarınızda hassasiyeti korumak için bu çözümleri bugün projeler
 
 ## SSS Bölümü
 
-1. **Anlamlı basamak belirlemenin faydası nedir?**
-   - Kaç tane anlamlı rakamın saklandığını kontrol ederek sayısal doğruluğu garanti altına alır, yuvarlama hatalarını ve veri tutarsızlıklarını azaltır.
+**Anlamlı basamak belirlemenin faydası nedir?**  
+Kaç tane anlamlı rakamın saklandığını kontrol ederek sayısal doğruluğu garanti altına alır, yuvarlama hatalarını ve veri tutarsızlıklarını azaltır.
 
-2. **Çalışma kitabı oluşturduktan sonra anlamlı rakamları değiştirebilir miyim?**
-   - Evet, `CellsHelper.SignificantDigits` çalışma kitabınızı kaydetmeden önce herhangi bir noktada ayarlanabilir.
+**Çalışma kitabı oluşturduktan sonra anlamlı rakamları değiştirebilir miyim?**  
+Evet, `CellsHelper.SignificantDigits` çalışma kitabınızı kaydetmeden önce herhangi bir noktada ayarlanabilir.
 
-3. **Aspose.Cells büyük Excel dosyalarını nasıl verimli bir şekilde işler?**
-   - Kaynak kullanımını etkin bir şekilde yönetmek için hafızayı verimli kullanan teknikler kullanarak ve parçalar halinde işlemeye izin vererek.
+**Aspose.Cells büyük Excel dosyalarını nasıl verimli bir şekilde işler?**  
+Kaynak kullanımını etkin bir şekilde yönetmek için hafızayı verimli kullanan teknikler kullanarak ve parçalar halinde işlemeye izin vererek.
 
-4. **Aspose.Cells tüm .NET sürümleriyle uyumlu mudur?**
-   - Evet, geniş yelpazede .NET Framework ve Core sürümlerini destekler.
+**Aspose.Cells tüm .NET sürümleriyle uyumlu mudur?**  
+Evet, geniş yelpazede .NET Framework ve Core sürümlerini destekler.
 
-5. **Aspose.Cells for .NET hakkında daha fazla kaynağı nerede bulabilirim?**
-   - Ziyaret edin [Aspose Belgeleri](https://reference.aspose.com/cells/net/) ve ek rehberlik için topluluk forumlarını keşfedin.
+**Aspose.Cells for .NET hakkında daha fazla kaynağı nerede bulabilirim?**  
+Ziyaret edin [Aspose Belgeleri](https://reference.aspose.com/cells/net/) ve ek rehberlik için topluluk forumlarını keşfedin.
 
 ## Kaynaklar
 

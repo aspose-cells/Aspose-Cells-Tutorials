@@ -149,20 +149,20 @@ Bu bilgiyi pratiğe dökmeye hazır mısınız? Çeşitli metin kaydırma senary
 
 ## SSS Bölümü
 
-1. **Java'da Aspose.Cells kullanarak sarılmış metinde hücre boyutlarını dinamik olarak ayarlamanın en iyi yolu nedir?**
-   - Kullanmak `autoFitRow` Ve `autoFitColumn` İçeriğe göre boyutları otomatik olarak ayarlama yöntemleri.
+**Java'da Aspose.Cells kullanarak sarılmış metinde hücre boyutlarını dinamik olarak ayarlamanın en iyi yolu nedir?**  
+Kullanmak `autoFitRow` Ve `autoFitColumn` İçeriğe göre boyutları otomatik olarak ayarlama yöntemleri.
 
-2. **Birden fazla hücreye yayılmış sarılmış metinlere farklı stiller uygulayabilir miyim?**
-   - Evet, çeşitli Stil nesneleri yaratın ve bunları ihtiyaç duyduğunuzda tek tek uygulayın.
+**Birden fazla hücreye yayılmış sarılmış metinlere farklı stiller uygulayabilir miyim?**  
+Evet, çeşitli Stil nesneleri yaratın ve bunları ihtiyaç duyduğunuzda tek tek uygulayın.
 
-3. **Java'da Aspose.Cells kullanarak bir Excel dosyasını kaydederken istisnaları nasıl ele alabilirim?**
-   - Try-catch bloklarını kullanın `save` Oluşabilecek herhangi bir IOException'ı yakalamak için kullanılan yöntem.
+**Java'da Aspose.Cells kullanarak bir Excel dosyasını kaydederken istisnaları nasıl ele alabilirim?**  
+Try-catch bloklarını kullanın `save` Oluşabilecek herhangi bir IOException'ı yakalamak için kullanılan yöntem.
 
-4. **Aspose.Cells ile çalışma kitabını kaydetmeden önce değişiklikleri önizlemenin bir yolu var mı?**
-   - Doğrudan önizleme kullanılamıyor olsa da, kaydetmeden önce hücre değerlerini ve stillerini program aracılığıyla inceleyebilirsiniz.
+**Aspose.Cells ile çalışma kitabını kaydetmeden önce değişiklikleri önizlemenin bir yolu var mı?**  
+Doğrudan önizleme kullanılamıyor olsa da, kaydetmeden önce hücre değerlerini ve stillerini program aracılığıyla inceleyebilirsiniz.
 
-5. **Java'da Aspose.Cells kullanılarak içerik uzunluğuna bağlı olarak metin kaydırma uygulanabilir mi?**
-   - Evet, içerik uzunluğunu kontrol eden ve buna göre metin kaydırma uygulayan mantığı uygulayın.
+**Java'da Aspose.Cells kullanılarak içerik uzunluğuna bağlı olarak metin kaydırma uygulanabilir mi?**  
+Evet, içerik uzunluğunu kontrol eden ve buna göre metin kaydırma uygulayan mantığı uygulayın.
 
 ## Kaynaklar
 

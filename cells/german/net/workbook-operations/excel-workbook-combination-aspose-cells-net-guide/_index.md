@@ -139,16 +139,21 @@ In dieser Anleitung haben Sie gelernt, wie Sie mit Aspose.Cells für .NET mehrer
 Um Ihr Fachwissen weiter zu erweitern, erkunden Sie weitere Funktionen von Aspose.Cells oder integrieren Sie es mit anderen Bibliotheken für umfassende Lösungen. 
 
 ## FAQ-Bereich
-1. **Was ist die Hauptverwendung von Aspose.Cells für .NET?**
-   - Es wird verwendet, um Excel-Dateien in .NET-Anwendungen programmgesteuert zu verwalten und zu bearbeiten.
-2. **Kann ich mehr als zwei Arbeitsmappen gleichzeitig kombinieren?**
-   - Ja, Sie können mehrere Schleifen durchlaufen `Workbook` Objekte und kombinieren Sie sie nacheinander.
-3. **Was passiert, wenn der Ausgabedateipfad nicht existiert?**
-   - Stellen Sie sicher, dass das Verzeichnis vor dem Speichern vorhanden ist, oder erstellen Sie es programmgesteuert mit `Directory.CreateDirectory(outputDir);`.
-4. **Wie behandle ich Ausnahmen während Arbeitsmappenvorgängen?**
-   - Implementieren Sie Try-Catch-Blöcke um kritische Codeabschnitte, um potenzielle Fehler elegant zu bewältigen.
-5. **Gibt es beim Arbeiten mit großen Arbeitsmappen Überlegungen zur Speicherverwaltung?**
-   - Ja, entsorgen Sie die Gegenstände umgehend und überlegen Sie gegebenenfalls, ob Sie sie in kleineren Chargen verarbeiten.
+
+**Was ist die Hauptverwendung von Aspose.Cells für .NET?**  
+Es wird verwendet, um Excel-Dateien in .NET-Anwendungen programmgesteuert zu verwalten und zu bearbeiten.
+
+**Kann ich mehr als zwei Arbeitsmappen gleichzeitig kombinieren?**  
+Ja, Sie können mehrere Schleifen durchlaufen `Workbook` Objekte und kombinieren Sie sie nacheinander.
+
+**Was passiert, wenn der Ausgabedateipfad nicht existiert?**  
+Stellen Sie sicher, dass das Verzeichnis vor dem Speichern vorhanden ist, oder erstellen Sie es programmgesteuert mit `Directory.CreateDirectory(outputDir);`.
+
+**Wie behandle ich Ausnahmen während Arbeitsmappenvorgängen?**  
+Implementieren Sie Try-Catch-Blöcke um kritische Codeabschnitte, um potenzielle Fehler elegant zu bewältigen.
+
+**Gibt es beim Arbeiten mit großen Arbeitsmappen Überlegungen zur Speicherverwaltung?**  
+Ja, entsorgen Sie die Gegenstände umgehend und überlegen Sie gegebenenfalls, ob Sie sie in kleineren Chargen verarbeiten.
 
 ## Ressourcen
 - [Aspose.Cells für .NET-Dokumentation](https://reference.aspose.com/cells/net/)

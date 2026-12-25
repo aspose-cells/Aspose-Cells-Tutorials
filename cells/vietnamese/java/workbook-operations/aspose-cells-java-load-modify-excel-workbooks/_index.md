@@ -171,20 +171,20 @@ Thông qua hướng dẫn này, bạn đã học cách tải, truy cập và s�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Phiên bản Java tối thiểu cần có cho Aspose.Cells là bao nhiêu?**
-   - Aspose.Cells hỗ trợ Java 8 và các phiên bản mới hơn.
+**Phiên bản Java tối thiểu cần có cho Aspose.Cells là bao nhiêu?**  
+Aspose.Cells hỗ trợ Java 8 và các phiên bản mới hơn.
 
-2. **Tôi có thể sử dụng Aspose.Cells để tạo tệp Excel từ đầu không?**
-   - Có, bạn có thể bắt đầu một cái mới `Workbook` đối tượng mà không cần tải tệp hiện có.
+**Tôi có thể sử dụng Aspose.Cells để tạo tệp Excel từ đầu không?**  
+Có, bạn có thể bắt đầu một cái mới `Workbook` đối tượng mà không cần tải tệp hiện có.
 
-3. **Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả bằng Aspose.Cells?**
-   - Xử lý dữ liệu thành các phân đoạn nhỏ hơn và tối ưu hóa cài đặt bộ nhớ để có hiệu suất tốt hơn.
+**Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả bằng Aspose.Cells?**  
+Xử lý dữ liệu thành các phân đoạn nhỏ hơn và tối ưu hóa cài đặt bộ nhớ để có hiệu suất tốt hơn.
 
-4. **Có hỗ trợ các định dạng Excel khác nhau như .xlsx hoặc .xlsm không?**
-   - Có, Aspose.Cells hỗ trợ nhiều định dạng Excel bao gồm `.xls`, `.xlsx`, Và `.xlsm`.
+**Có hỗ trợ các định dạng Excel khác nhau như .xlsx hoặc .xlsm không?**  
+Có, Aspose.Cells hỗ trợ nhiều định dạng Excel bao gồm `.xls`, `.xlsx`, Và `.xlsm`.
 
-5. **Tôi có thể thực hiện thao tác trên nhiều trang tính cùng lúc không?**
-   - Trong khi các hoạt động đa trang tính trực tiếp không khả dụng, việc lặp lại thông qua `WorksheetCollection` cho phép xử lý hàng loạt.
+**Tôi có thể thực hiện thao tác trên nhiều trang tính cùng lúc không?**  
+Trong khi các hoạt động đa trang tính trực tiếp không khả dụng, việc lặp lại thông qua `WorksheetCollection` cho phép xử lý hàng loạt.
 
 ## Tài nguyên
 

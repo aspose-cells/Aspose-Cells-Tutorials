@@ -130,16 +130,20 @@ In this guide, you've learned how to use Aspose.Cells for .NET to add worksheets
 
 ## FAQ Section
 
-1. **How do I install Aspose.Cells for .NET?**
-   - Use either the .NET CLI or NuGet Package Manager to add it to your project.
-2. **Can I modify existing worksheets as well?**
-   - Yes, you can edit any worksheet using Aspose.Cells.
-3. **Is there a cost associated with using Aspose.Cells for .NET?**
-   - A free trial is available; consider purchasing a license for long-term use.
-4. **What if I encounter errors while adding worksheets?**
-   - Ensure file paths are correct and you have necessary permissions to read/write files.
-5. **How do I handle large Excel files efficiently?**
-   - Utilize streaming features provided by Aspose.Cells and follow .NET best practices for memory management.
+**How do I install Aspose.Cells for .NET?**  
+Use either the .NET CLI or NuGet Package Manager to add it to your project.
+
+**Can I modify existing worksheets as well?**  
+Yes, you can edit any worksheet using Aspose.Cells.
+
+**Is there a cost associated with using Aspose.Cells for .NET?**  
+A free trial is available; consider purchasing a license for long-term use.
+
+**What if I encounter errors while adding worksheets?**  
+Ensure file paths are correct and you have necessary permissions to read/write files.
+
+**How do I handle large Excel files efficiently?**  
+Utilize streaming features provided by Aspose.Cells and follow .NET best practices for memory management.
 
 ## Resources
 - [Aspose.Cells Documentation](https://reference.aspose.com/cells/net/)

@@ -179,20 +179,20 @@ Sonraki Adımlar:
 
 ## SSS Bölümü
 
-1. **Aspose.Cells Nedir?**  
-   Aspose.Cells, geliştiricilerin .NET uygulamalarında Excel dosyalarını program aracılığıyla oluşturmalarına, düzenlemelerine ve dönüştürmelerine olanak tanıyan bir kütüphanedir.
+**Aspose.Cells Nedir?**  
+Aspose.Cells, geliştiricilerin .NET uygulamalarında Excel dosyalarını program aracılığıyla oluşturmalarına, düzenlemelerine ve dönüştürmelerine olanak tanıyan bir kütüphanedir.
 
-2. **Özel filtreleri tüm çalışma kitabına nasıl uygularım?**  
-   Kullanın `LoadOptions` tanımladığınız sınıfla `CustomLoadFilter`.
+**Özel filtreleri tüm çalışma kitabına nasıl uygularım?**  
+Kullanın `LoadOptions` tanımladığınız sınıfla `CustomLoadFilter`.
 
-3. **Veri doğrulama gibi diğer bileşenleri yüklemeden hariç tutabilir miyim?**  
-   Evet, ayarlayarak `LoadDataFilterOptions` özel filtre mantığınızda.
+**Veri doğrulama gibi diğer bileşenleri yüklemeden hariç tutabilir miyim?**  
+Evet, ayarlayarak `LoadDataFilterOptions` özel filtre mantığınızda.
 
-4. **Excel sayfalarını resim olarak oluştururken karşılaşılan yaygın sorunlar nelerdir?**  
-   Sorun gidermeyi verimli bir şekilde gerçekleştirmek için dizinlerin mevcut olduğundan emin olun ve işleme süreci sırasında oluşabilecek istisnaları işleyin.
+**Excel sayfalarını resim olarak oluştururken karşılaşılan yaygın sorunlar nelerdir?**  
+Sorun gidermeyi verimli bir şekilde gerçekleştirmek için dizinlerin mevcut olduğundan emin olun ve işleme süreci sırasında oluşabilecek istisnaları işleyin.
 
-5. **Çalışma kitabı yükleme süresini nasıl daha da optimize edebilirim?**  
-   Özel yükleme filtrelerini stratejik olarak kullanın ve bellek kaynaklarını dikkatli bir şekilde yönetin.
+**Çalışma kitabı yükleme süresini nasıl daha da optimize edebilirim?**  
+Özel yükleme filtrelerini stratejik olarak kullanın ve bellek kaynaklarını dikkatli bir şekilde yönetin.
 
 ## Kaynaklar
 

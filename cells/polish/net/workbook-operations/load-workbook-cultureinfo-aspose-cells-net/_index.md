@@ -135,20 +135,20 @@ W kolejnych krokach eksperymentuj z różnymi kulturami lub eksploruj dodatkowe 
 
 ## Sekcja FAQ
 
-1. **Co zrobić, jeśli napotkam błędy w ciągach kulturowych?**
-   - Sprawdź dokładnie kody regionów i upewnij się, że są zgodne z kodami .NET `CultureInfo` standardy.
+**Co zrobić, jeśli napotkam błędy w ciągach kulturowych?**  
+Sprawdź dokładnie kody regionów i upewnij się, że są zgodne z kodami .NET `CultureInfo` standardy.
 
-2. **Czy mogę użyć tej metody w przypadku danych nieliczbowych?**
-   - Chociaż niniejszy przewodnik skupia się na liczbach, podobne zasady dotyczą także innych formatów regionalnych, na przykład dat.
+**Czy mogę użyć tej metody w przypadku danych nieliczbowych?**  
+Chociaż niniejszy przewodnik skupia się na liczbach, podobne zasady dotyczą także innych formatów regionalnych, na przykład dat.
 
-3. **Czy istnieje limit liczby skoroszytów, które mogę przetwarzać jednocześnie?**
-   - Wydajność zależy od zasobów systemowych, jednak Aspose.Cells jest zoptymalizowany pod kątem wydajnej obsługi dużych zbiorów danych.
+**Czy istnieje limit liczby skoroszytów, które mogę przetwarzać jednocześnie?**  
+Wydajność zależy od zasobów systemowych, jednak Aspose.Cells jest zoptymalizowany pod kątem wydajnej obsługi dużych zbiorów danych.
 
-4. **Jakie są najczęstsze pułapki przy ustawianiu CultureInfo?**
-   - Nieprawidłowa konfiguracja `NumberFLubmat` or `DateTimeFormat` właściwości mogą prowadzić do nieprawidłowego przetwarzania danych.
+**Jakie są najczęstsze pułapki przy ustawianiu CultureInfo?**  
+Nieprawidłowa konfiguracja `NumberFLubmat` or `DateTimeFormat` właściwości mogą prowadzić do nieprawidłowego przetwarzania danych.
 
-5. **Jak postępować z nieobsługiwanymi formatami plików?**
-   - Upewnij się, że pliki wejściowe są w formacie obsługiwanym przez Aspose.Cells, takim jak Excel lub HTML.
+**Jak postępować z nieobsługiwanymi formatami plików?**  
+Upewnij się, że pliki wejściowe są w formacie obsługiwanym przez Aspose.Cells, takim jak Excel lub HTML.
 
 ## Zasoby
 

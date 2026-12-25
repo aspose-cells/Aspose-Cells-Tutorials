@@ -148,16 +148,20 @@ Nauczyłeś się, jak ustawiać niestandardowe foldery czcionek i obsługiwać p
 
 ## Sekcja FAQ
 
-1. **Co zrobić, jeśli moje niestandardowe czcionki się nie ładują?**
-   - Upewnij się, że katalogi czcionek są poprawnie określone i dostępne.
-2. **Czy mogę zastąpić wiele czcionek jednocześnie?**
-   - Tak, użyj `SetFontSubstitutes` z szeregiem alternatyw.
-3. **Czy korzystanie z wielu folderów czcionek ma wpływ na wydajność?**
-   - Zminimalizuj liczbę katalogów, aby uzyskać optymalną wydajność.
-4. **Jak radzić sobie z problemami licencyjnymi w trakcie tworzenia oprogramowania?**
-   - Poproś o tymczasową licencję, aby móc w pełni korzystać z funkcji Aspose.Cells.
-5. **Czy mogę zarządzać czcionkami w aplikacjach korzystających wyłącznie z pamięci?**
-   - Tak, użyj `MemoryFontSource` aby ładować czcionki bezpośrednio z pamięci.
+**Co zrobić, jeśli moje niestandardowe czcionki się nie ładują?**  
+Upewnij się, że katalogi czcionek są poprawnie określone i dostępne.
+
+**Czy mogę zastąpić wiele czcionek jednocześnie?**  
+Tak, użyj `SetFontSubstitutes` z szeregiem alternatyw.
+
+**Czy korzystanie z wielu folderów czcionek ma wpływ na wydajność?**  
+Zminimalizuj liczbę katalogów, aby uzyskać optymalną wydajność.
+
+**Jak radzić sobie z problemami licencyjnymi w trakcie tworzenia oprogramowania?**  
+Poproś o tymczasową licencję, aby móc w pełni korzystać z funkcji Aspose.Cells.
+
+**Czy mogę zarządzać czcionkami w aplikacjach korzystających wyłącznie z pamięci?**  
+Tak, użyj `MemoryFontSource` aby ładować czcionki bezpośrednio z pamięci.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/cells/net/)

@@ -135,20 +135,20 @@ Bước tiếp theo, hãy thử nghiệm với các nền văn hóa khác nhau h
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi phải làm sao nếu gặp lỗi với chuỗi văn hóa?**
-   - Kiểm tra lại mã vùng và đảm bảo chúng khớp với .NET `CultureInfo` tiêu chuẩn.
+**Tôi phải làm sao nếu gặp lỗi với chuỗi văn hóa?**  
+Kiểm tra lại mã vùng và đảm bảo chúng khớp với .NET `CultureInfo` tiêu chuẩn.
 
-2. **Tôi có thể sử dụng phương pháp này cho dữ liệu không phải số không?**
-   - Mặc dù hướng dẫn này tập trung vào các con số, nhưng các nguyên tắc tương tự cũng áp dụng cho các định dạng khu vực khác như ngày tháng.
+**Tôi có thể sử dụng phương pháp này cho dữ liệu không phải số không?**  
+Mặc dù hướng dẫn này tập trung vào các con số, nhưng các nguyên tắc tương tự cũng áp dụng cho các định dạng khu vực khác như ngày tháng.
 
-3. **Có giới hạn số lượng sổ làm việc mà tôi có thể xử lý cùng một lúc không?**
-   - Hiệu suất phụ thuộc vào tài nguyên hệ thống; tuy nhiên, Aspose.Cells được tối ưu hóa để xử lý hiệu quả các tập dữ liệu lớn.
+**Có giới hạn số lượng sổ làm việc mà tôi có thể xử lý cùng một lúc không?**  
+Hiệu suất phụ thuộc vào tài nguyên hệ thống; tuy nhiên, Aspose.Cells được tối ưu hóa để xử lý hiệu quả các tập dữ liệu lớn.
 
-4. **Một số sai lầm thường gặp khi thiết lập CultureInfo là gì?**
-   - Cấu hình sai `NumberFhoặcmat` or `DateTimeFormat` thuộc tính có thể dẫn đến việc phân tích dữ liệu không chính xác.
+**Một số sai lầm thường gặp khi thiết lập CultureInfo là gì?**  
+Cấu hình sai `NumberFhoặcmat` or `DateTimeFormat` thuộc tính có thể dẫn đến việc phân tích dữ liệu không chính xác.
 
-5. **Tôi phải xử lý các định dạng tệp không được hỗ trợ như thế nào?**
-   - Đảm bảo tệp đầu vào của bạn có định dạng được Aspose.Cells hỗ trợ, chẳng hạn như Excel hoặc HTML.
+**Tôi phải xử lý các định dạng tệp không được hỗ trợ như thế nào?**  
+Đảm bảo tệp đầu vào của bạn có định dạng được Aspose.Cells hỗ trợ, chẳng hạn như Excel hoặc HTML.
 
 ## Tài nguyên
 

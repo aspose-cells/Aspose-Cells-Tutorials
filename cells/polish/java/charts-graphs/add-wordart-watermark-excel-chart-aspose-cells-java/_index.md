@@ -139,26 +139,6 @@ Podczas korzystania z Aspose.Cells, rozważ:
 ## Zakończenie
 Teraz masz praktyczną wiedzę **jak dodać poufny znak wodny do wykresu Excel** przy użyciu Aspose.Cells dla Javy. Funkcja ta zwiększa atrakcyjność wizualną i dodaje warstwę zabezpieczeń do Twoich dokumentów. Aby dalej eksplorować, eksperymentuj z różnymi efektami tekstu lub zintegrować tę funkcjonalność z większymi aplikacjami.
 
-## Sekcja FAQ
-1. **Czym jest Aspose.Cells?**  
-   - Potężna biblioteka do zarządzania plikami Excel w Javie.  
-2. **Jak rozpocząć pracę z Aspose.Cells?**  
-   - Zainstaluj ją za pomocą Maven/Gradle i skonfiguruj licencję w razie potrzeby.  
-3. **Czy mogę dodać różne efekty tekstowe do znaku wodnego?**  
-   - Tak, eksploruj opcje `MsoPresetTextEffect` dla różnych stylów.  
-4. **Jakie są typowe problemy przy ustawianiu przezroczystości?**  
-   - Upewnij się, że poziom przezroczystości mieści się w przedziale od 0 (nieprzezroczysty) do 1 (całkowicie przezroczysty).  
-5. **Gdzie mogę znaleźć więcej zasobów na temat Aspose.Cells?**  
-   - Odwiedź ich [documentation](https://reference.aspose.com/cells/java/) po kompleksowe przewodniki.
-
-## Zasoby
-- [Documentation](https://reference.aspose.com/cells/java/)
-- [Download Latest Version](https://releases.aspose.com/cells/java/)
-- [Purchase License](https://purchase.aspose.com/buy)
-- [Free Trial](https://releases.aspose.com/cells/java/)
-- [Temporary License](https://purchase.aspose.com/temporary-license/)
-- [Support Forum](https://forum.aspose.com/c/cells/9)
-
 ## Najczęściej zadawane pytania
 
 **P: Czy znak wodny pojawia się w drukowanych arkuszach Excel?**  
@@ -175,6 +155,29 @@ O: Zwiększenie jest minimalne, ponieważ dodawany jest tylko jeden obiekt kszta
 
 **P: Jak później usunąć znak wodny?**  
 O: Znajdź kształt po nazwie lub indeksie w `chart.getShapes()` i wywołaj `shape.delete()`.
+
+**P: Czym jest Aspose.Cells?**  
+O: Potężna biblioteka do zarządzania plikami Excel w Javie.  
+
+**P: Jak rozpocząć pracę z Aspose.Cells?**  
+O: Zainstaluj ją za pomocą Maven/Gradle i skonfiguruj licencję w razie potrzeby.  
+
+**P: Czy mogę dodać różne efekty tekstowe do znaku wodnego?**  
+O: Tak, eksploruj opcje `MsoPresetTextEffect` dla różnych stylów.  
+
+**P: Jakie są typowe problemy przy ustawianiu przezroczystości?**  
+O: Upewnij się, że poziom przezroczystości mieści się w przedziale od 0 (nieprzezroczysty) do 1 (całkowicie przezroczysty).  
+
+**P: Gdzie mogę znaleźć więcej zasobów na temat Aspose.Cells?**  
+O: Odwiedź ich [documentation](https://reference.aspose.com/cells/java/) po kompleksowe przewodniki.
+
+## Zasoby
+- [Documentation](https://reference.aspose.com/cells/java/)
+- [Download Latest Version](https://releases.aspose.com/cells/java/)
+- [Purchase License](https://purchase.aspose.com/buy)
+- [Free Trial](https://releases.aspose.com/cells/java/)
+- [Temporary License](https://purchase.aspose.com/temporary-license/)
+- [Support Forum](https://forum.aspose.com/c/cells/9)
 
 ---
 

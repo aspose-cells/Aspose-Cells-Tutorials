@@ -120,16 +120,21 @@ Làm chủ việc xử lý sổ làm việc và tách nhóm hàng/cột với As
 Khám phá các tính năng nâng cao của Aspose.Cells để cải thiện hơn nữa kỹ năng tự động hóa Excel của bạn.
 
 ## Phần Câu hỏi thường gặp
-1. **Trường hợp sử dụng chính của Aspose.Cells trong .NET là gì?**
-   - Tự động hóa các tác vụ xử lý tệp Excel như mở, chỉnh sửa và lưu bảng tính theo chương trình.
-2. **Tôi có thể mở các tệp Excel được bảo vệ bằng mật khẩu bằng Aspose.Cells không?**
-   - Có, bằng cách cung cấp các thông tin xác thực cần thiết.
-3. **Việc sử dụng luồng tệp có lợi như thế nào đối với việc xử lý sổ làm việc trong .NET?**
-   - Nó đảm bảo quản lý tài nguyên hiệu quả và kiểm soát thời điểm giải phóng tài nguyên.
-4. **Tôi phải làm gì nếu ứng dụng của tôi bị sập khi lưu các tệp Excel lớn?**
-   - Tối ưu hóa việc sử dụng bộ nhớ, xử lý dữ liệu theo từng bước hoặc tăng tài nguyên hệ thống.
-5. **Có thể tích hợp Aspose.Cells với các thư viện .NET khác không?**
-   - Có, việc tích hợp liền mạch với nhiều thư viện và khung .NET khác nhau sẽ nâng cao chức năng.
+
+**Trường hợp sử dụng chính của Aspose.Cells trong .NET là gì?**  
+Tự động hóa các tác vụ xử lý tệp Excel như mở, chỉnh sửa và lưu bảng tính theo chương trình.
+
+**Tôi có thể mở các tệp Excel được bảo vệ bằng mật khẩu bằng Aspose.Cells không?**  
+Có, bằng cách cung cấp các thông tin xác thực cần thiết.
+
+**Việc sử dụng luồng tệp có lợi như thế nào đối với việc xử lý sổ làm việc trong .NET?**  
+Nó đảm bảo quản lý tài nguyên hiệu quả và kiểm soát thời điểm giải phóng tài nguyên.
+
+**Tôi phải làm gì nếu ứng dụng của tôi bị sập khi lưu các tệp Excel lớn?**  
+Tối ưu hóa việc sử dụng bộ nhớ, xử lý dữ liệu theo từng bước hoặc tăng tài nguyên hệ thống.
+
+**Có thể tích hợp Aspose.Cells với các thư viện .NET khác không?**  
+Có, việc tích hợp liền mạch với nhiều thư viện và khung .NET khác nhau sẽ nâng cao chức năng.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/)

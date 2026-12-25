@@ -162,20 +162,20 @@ Chỉnh sửa chú thích theo luồng trong Excel bằng Aspose.Cells giúp đ�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Lợi ích của việc sử dụng Aspose.Cells để chỉnh sửa chú thích có luồng là gì?**
-   - Tự động hóa các tác vụ lặp đi lặp lại, tiết kiệm thời gian và giảm lỗi so với chỉnh sửa thủ công.
-   
-2. **Tôi có thể chỉnh sửa nhiều bình luận có chủ đề cùng một lúc không?**
-   - Mặc dù hướng dẫn này tập trung vào các chú thích ô đơn lẻ, bạn có thể lặp qua các ô hoặc bảng tính để áp dụng logic tương tự.
+**Lợi ích của việc sử dụng Aspose.Cells để chỉnh sửa chú thích có luồng là gì?**  
+Tự động hóa các tác vụ lặp đi lặp lại, tiết kiệm thời gian và giảm lỗi so với chỉnh sửa thủ công.
 
-3. **Aspose.Cells .NET có tương thích với tất cả các định dạng tệp Excel không?**
-   - Có, nó hỗ trợ nhiều định dạng khác nhau như XLSX, XLS và CSV.
-   
-4. **Tôi phải xử lý việc cấp phép cho một ứng dụng thương mại như thế nào?**
-   - Mua giấy phép đầy đủ thông qua [Trang mua hàng Aspose](https://purchase.aspose.com/buy).
+**Tôi có thể chỉnh sửa nhiều bình luận có chủ đề cùng một lúc không?**  
+Mặc dù hướng dẫn này tập trung vào các chú thích ô đơn lẻ, bạn có thể lặp qua các ô hoặc bảng tính để áp dụng logic tương tự.
 
-5. **Tôi phải làm sao nếu người dùng sử dụng các phiên bản Excel khác nhau cần truy cập vào các bình luận có luồng của tôi?**
-   - Aspose.Cells đảm bảo khả năng tương thích trên nhiều phiên bản Excel khác nhau, mang lại chức năng nhất quán.
+**Aspose.Cells .NET có tương thích với tất cả các định dạng tệp Excel không?**  
+Có, nó hỗ trợ nhiều định dạng khác nhau như XLSX, XLS và CSV.
+
+**Tôi phải xử lý việc cấp phép cho một ứng dụng thương mại như thế nào?**  
+Mua giấy phép đầy đủ thông qua [Trang mua hàng Aspose](https://purchase.aspose.com/buy).
+
+**Tôi phải làm sao nếu người dùng sử dụng các phiên bản Excel khác nhau cần truy cập vào các bình luận có luồng của tôi?**  
+Aspose.Cells đảm bảo khả năng tương thích trên nhiều phiên bản Excel khác nhau, mang lại chức năng nhất quán.
 
 ## Tài nguyên
 

@@ -130,16 +130,21 @@ In deze handleiding hebt u geleerd hoe u Aspose.Cells voor .NET kunt gebruiken o
 Om verder te ontdekken wat Aspose.Cells allemaal kan, kunt u zich verdiepen in geavanceerdere functies zoals voorwaardelijke opmaak en diagrammanipulatie. Probeer deze vaardigheden in uw volgende project en zie hoe ze uw workflow stroomlijnen!
 
 ## FAQ-sectie
-1. **Hoe pas ik bescherming toe op meerdere rijen?**
-   - Gebruik `ApplyRowStyle` binnen een lus voor elke rij die u wilt vergrendelen.
-2. **Kan ik zowel rijen als kolommen tegelijkertijd beveiligen?**
-   - Ja, u kunt de hier getoonde technieken combineren om indien nodig zowel rijen als kolommen te beveiligen.
-3. **Is het mogelijk om bepaalde cellen in een vergrendelde rij selectief te ontgrendelen?**
-   - Jazeker, pas stijlen rechtstreeks toe op specifieke cellen, zelfs in beveiligde rijen.
-4. **Wat zijn enkele veelvoorkomende problemen bij het instellen van beveiliging?**
-   - Zorg ervoor dat alle benodigde licenties en machtigingen correct zijn ingesteld. Anders wordt de beveiliging mogelijk niet toegepast zoals verwacht.
-5. **Hoe zorg ik ervoor dat mijn applicatie grote Excel-bestanden efficiënt verwerkt met Aspose.Cells?**
-   - Maak gebruik van best practices voor geheugenbeheer, zoals het zo snel mogelijk weggooien van ongebruikte objecten.
+
+**Hoe pas ik bescherming toe op meerdere rijen?**  
+Gebruik `ApplyRowStyle` binnen een lus voor elke rij die u wilt vergrendelen.
+
+**Kan ik zowel rijen als kolommen tegelijkertijd beveiligen?**  
+Ja, u kunt de hier getoonde technieken combineren om indien nodig zowel rijen als kolommen te beveiligen.
+
+**Is het mogelijk om bepaalde cellen in een vergrendelde rij selectief te ontgrendelen?**  
+Jazeker, pas stijlen rechtstreeks toe op specifieke cellen, zelfs in beveiligde rijen.
+
+**Wat zijn enkele veelvoorkomende problemen bij het instellen van beveiliging?**  
+Zorg ervoor dat alle benodigde licenties en machtigingen correct zijn ingesteld. Anders wordt de beveiliging mogelijk niet toegepast zoals verwacht.
+
+**Hoe zorg ik ervoor dat mijn applicatie grote Excel-bestanden efficiënt verwerkt met Aspose.Cells?**  
+Maak gebruik van best practices voor geheugenbeheer, zoals het zo snel mogelijk weggooien van ongebruikte objecten.
 
 ## Bronnen
 - [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/)

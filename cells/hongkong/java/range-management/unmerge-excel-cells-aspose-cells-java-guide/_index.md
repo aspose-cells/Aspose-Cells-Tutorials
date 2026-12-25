@@ -147,16 +147,21 @@ workbook.save("path/to/your/output/file.xlsx");
 準備好進一步提升你的技能了嗎？嘗試在您的下一個專案中實施此解決方案！
 
 ## 常見問題部分
-1. **Aspose.Cells for Java 的主要用途是什麼？**
-   - 它用於以程式設計方式讀取、寫入和操作 Excel 檔案。
-2. **我可以一次取消合併所有儲存格嗎？**
-   - 是的，透過遍歷所有合併的儲存格區域，如本指南所示。
-3. **如何有效率地處理大型 Excel 文件？**
-   - 透過以更小的段來處理資料來優化記憶體使用。
-4. **使用 Aspose.Cells Java 是否需要許可證？**
-   - 可免費試用；然而，為了廣泛使用，建議獲得許可證。
-5. **在哪裡可以找到更多有關 Aspose.Cells 的資源？**
-   - 訪問 [Aspose 文檔](https://reference.aspose.com/cells/java/) 以獲得全面的指南和範例。
+
+**Aspose.Cells for Java 的主要用途是什麼？**  
+它用於以程式設計方式讀取、寫入和操作 Excel 檔案。
+
+**我可以一次取消合併所有儲存格嗎？**  
+是的，透過遍歷所有合併的儲存格區域，如本指南所示。
+
+**如何有效率地處理大型 Excel 文件？**  
+透過以更小的段來處理資料來優化記憶體使用。
+
+**使用 Aspose.Cells Java 是否需要許可證？**  
+可免費試用；然而，為了廣泛使用，建議獲得許可證。
+
+**在哪裡可以找到更多有關 Aspose.Cells 的資源？**  
+訪問 [Aspose 文檔](https://reference.aspose.com/cells/java/) 以獲得全面的指南和範例。
 
 ## 資源
 - **文件:** 詳細指南請見 [Aspose 文檔](https://reference。aspose.com/cells/java/).

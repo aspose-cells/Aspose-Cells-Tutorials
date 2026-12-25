@@ -199,11 +199,11 @@ Du har nu bemästrat hur man skapar och hanterar Excel-arbetsböcker med Aspose.
 
 ## FAQ-sektion
 
-1. **Hur installerar jag Aspose.Cells för Java i mitt projekt?**
-   - Lägg till det som ett beroende med hjälp av Maven eller Gradle, som visas i den här handledningen.
+**Hur installerar jag Aspose.Cells för Java i mitt projekt?**  
+Lägg till det som ett beroende med hjälp av Maven eller Gradle, som visas i den här handledningen.
 
-2. **Kan jag kopiera cellformat tillsammans med radhöjder?**
-   - Ja, använd `PasteType.FORMATS` för att behålla formateringsattribut under kopiering.
+**Kan jag kopiera cellformat tillsammans med radhöjder?**  
+Ja, använd `PasteType.FORMATS` för att behålla formateringsattribut under kopiering.
 
-3. **Finns det stöd för andra Excel-filformat förutom XLSX?**
-   - Absolut! Aspose.Cells stöder olika format inklusive XLS och CSV.
+**Finns det stöd för andra Excel-filformat förutom XLSX?**  
+Absolut! Aspose.Cells stöder olika format inklusive XLS och CSV.

@@ -128,16 +128,21 @@ A estas alturas, ya deberías tener una sólida comprensión de cómo filtrar da
 **Próximos pasos**¡Pruebe implementar esta solución en su propio proyecto para ver los beneficios de primera mano!
 
 ## Sección de preguntas frecuentes
-1. **¿Puedo cargar archivos de Excel sin gráficos usando Aspose.Cells?**
-   Sí, estableciendo las condiciones adecuadas `LoadDataFilterOptions`.
-2. **¿En qué formatos puedo guardar mi libro de trabajo?**
-   Se admiten formatos como PDF, XLSX y CSV.
-3. **¿Aspose.Cells es de uso gratuito?**
-   Ofrece un período de prueba; para tener acceso completo se requiere compra.
-4. **¿Cómo puedo manejar archivos grandes de Excel de manera eficiente?**
-   Utilice filtros para cargar únicamente las partes necesarias del libro de trabajo.
-5. **¿Puede utilizarse este enfoque en aplicaciones web?**
-   ¡Por supuesto! Es ideal para cargar datos selectivamente antes de renderizarlos en páginas web.
+
+**¿Puedo cargar archivos de Excel sin gráficos usando Aspose.Cells?**  
+Sí, estableciendo las condiciones adecuadas `LoadDataFilterOptions`.
+
+**¿En qué formatos puedo guardar mi libro de trabajo?**  
+Se admiten formatos como PDF, XLSX y CSV.
+
+**¿Aspose.Cells es de uso gratuito?**  
+Ofrece un período de prueba; para tener acceso completo se requiere compra.
+
+**¿Cómo puedo manejar archivos grandes de Excel de manera eficiente?**  
+Utilice filtros para cargar únicamente las partes necesarias del libro de trabajo.
+
+**¿Puede utilizarse este enfoque en aplicaciones web?**  
+¡Por supuesto! Es ideal para cargar datos selectivamente antes de renderizarlos en páginas web.
 
 ## Recursos
 - [Documentación de Aspose.Cells](https://reference.aspose.com/cells/java/)

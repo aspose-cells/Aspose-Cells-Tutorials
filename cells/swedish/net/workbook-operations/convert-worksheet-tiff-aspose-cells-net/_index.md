@@ -119,20 +119,22 @@ Du har nu lärt dig hur man konverterar ett Excel-kalkylblad till en TIFF-bild m
 
 Försök att implementera den här lösningen i ditt nästa projekt för att se hur den förbättrar datadelning och presentation!
 ## FAQ-sektion
-1. **Hur kan jag konvertera Excel-filer till andra format än TIFF?**
-   - Du kan ställa in `ImageType` egendom av `ImageOrPrintOptions` till olika stödda typer som JPEG eller PNG.
 
-2. **Vad händer om min utdatabild inte är av hög kvalitet?**
-   - Se till att dina upplösningsinställningar är korrekt konfigurerade, vanligtvis 300 DPI för bilder av hög kvalitet.
+**Hur kan jag konvertera Excel-filer till andra format än TIFF?**  
+Du kan ställa in `ImageType` egendom av `ImageOrPrintOptions` till olika stödda typer som JPEG eller PNG.
 
-3. **Kan jag använda Aspose.Cells utan licens?**
-   - Ja, men med begränsningar som vattenstämpel på utdata och användningsrestriktioner.
+**Vad händer om min utdatabild inte är av hög kvalitet?**  
+Se till att dina upplösningsinställningar är korrekt konfigurerade, vanligtvis 300 DPI för bilder av hög kvalitet.
 
-4. **Är det möjligt att bara konvertera specifika celler eller områden i ett Excel-ark?**
-   - Även om direkt konvertering av specifika cellområden inte stöds, kan du ändra ditt kalkylblad därefter innan rendering.
+**Kan jag använda Aspose.Cells utan licens?**  
+Ja, men med begränsningar som vattenstämpel på utdata och användningsrestriktioner.
 
-5. **Hur hanterar jag stora Excel-filer effektivt med Aspose.Cells?**
-   - Överväg att optimera minnesanvändningen genom att bearbeta data i bitar och utnyttja Aspose.Cells prestandainställningar.
+**Är det möjligt att bara konvertera specifika celler eller områden i ett Excel-ark?**  
+Även om direkt konvertering av specifika cellområden inte stöds, kan du ändra ditt kalkylblad därefter innan rendering.
+
+**Hur hanterar jag stora Excel-filer effektivt med Aspose.Cells?**  
+Överväg att optimera minnesanvändningen genom att bearbeta data i bitar och utnyttja Aspose.Cells prestandainställningar.
+
 ## Resurser
 - [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/)
 - [Ladda ner Aspose.Cells för .NET](https://releases.aspose.com/cells/net/)

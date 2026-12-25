@@ -162,20 +162,20 @@ Valuta l'opportunità di esplorare altre funzionalità di Aspose.Cells per migli
 
 ## Sezione FAQ
 
-1. **Che cosa è un intervallo non sequenziato?**
-   - Un intervallo non sequenziato si riferisce a più gruppi di celle separati all'interno di un foglio Excel che sono raggruppati logicamente insieme ma non adiacenti.
-   
-2. **Come gestisco gli errori con Aspose.Cells?**
-   - Controllare eventuali eccezioni durante l'esecuzione e assicurarsi che i riferimenti siano corretti.
+**Che cosa è un intervallo non sequenziato?**  
+Un intervallo non sequenziato si riferisce a più gruppi di celle separati all'interno di un foglio Excel che sono raggruppati logicamente insieme ma non adiacenti.
 
-3. **Posso utilizzare intervalli non sequenziati nelle formule?**
-   - Sì, possono essere utilizzati all'interno delle formule di Excel per calcoli dinamici.
+**Come gestisco gli errori con Aspose.Cells?**  
+Controllare eventuali eccezioni durante l'esecuzione e assicurarsi che i riferimenti siano corretti.
 
-4. **Quali sono le limitazioni della prova gratuita?**
-   - La versione di prova gratuita potrebbe imporre restrizioni sulle funzionalità o sulle dimensioni dei file di output.
+**Posso utilizzare intervalli non sequenziati nelle formule?**  
+Sì, possono essere utilizzati all'interno delle formule di Excel per calcoli dinamici.
 
-5. **Come posso estendere il periodo di licenza temporanea?**
-   - Se necessario, visita la pagina delle licenze di Aspose per richiedere un periodo di valutazione esteso.
+**Quali sono le limitazioni della prova gratuita?**  
+La versione di prova gratuita potrebbe imporre restrizioni sulle funzionalità o sulle dimensioni dei file di output.
+
+**Come posso estendere il periodo di licenza temporanea?**  
+Se necessario, visita la pagina delle licenze di Aspose per richiedere un periodo di valutazione esteso.
 
 ## Risorse
 

@@ -146,20 +146,20 @@ Gotowy, aby to wypróbować? Wdrożenie tych kroków może znacznie poprawić sp
 
 ## Sekcja FAQ
 
-1. **Do czego służy Aspose.Cells for .NET?**
-   - To potężna biblioteka umożliwiająca zarządzanie i konwersję plików arkuszy kalkulacyjnych w różnych formatach, w tym HTML.
-   
-2. **Jak rozpocząć korzystanie z Aspose.Cells?**
-   - Zainstaluj pakiet za pomocą NuGet lub CLI i skonfiguruj środowisko zgodnie z opisem.
+**Do czego służy Aspose.Cells for .NET?**  
+To potężna biblioteka umożliwiająca zarządzanie i konwersję plików arkuszy kalkulacyjnych w różnych formatach, w tym HTML.
 
-3. **Czy mogę konwertować duże pliki Excela do formatu HTML bez problemów z wydajnością?**
-   - Tak, stosując się do najlepszych praktyk zarządzania pamięcią i przetwarzania wsadowego.
+**Jak rozpocząć korzystanie z Aspose.Cells?**  
+Zainstaluj pakiet za pomocą NuGet lub CLI i skonfiguruj środowisko zgodnie z opisem.
 
-4. **Czym są skalowalne kolumny w wynikach HTML?**
-   - Skalowalne kolumny zapewniają dynamiczne dopasowanie danych do różnych rozmiarów ekranu.
+**Czy mogę konwertować duże pliki Excela do formatu HTML bez problemów z wydajnością?**  
+Tak, stosując się do najlepszych praktyk zarządzania pamięcią i przetwarzania wsadowego.
 
-5. **Jak osadzić obrazy w formacie Base64 w wynikach HTML?**
-   - Ustawić `ExportImagesAsBase64` na true w konfiguracji HtmlSaveOptions.
+**Czym są skalowalne kolumny w wynikach HTML?**  
+Skalowalne kolumny zapewniają dynamiczne dopasowanie danych do różnych rozmiarów ekranu.
+
+**Jak osadzić obrazy w formacie Base64 w wynikach HTML?**  
+Ustawić `ExportImagesAsBase64` na true w konfiguracji HtmlSaveOptions.
 
 ## Zasoby
 

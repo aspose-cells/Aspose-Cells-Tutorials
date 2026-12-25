@@ -135,20 +135,20 @@ Du har lärt dig hur man konverterar ett Excel-diagram till SVG med hjälp av As
 
 ## FAQ-sektion
 
-1. **Vad är SVG?**
-   - SVG står för Scalable Vector Graphics, ett format som säkerställer att bilder skalas utan att förlora kvalitet.
+**Vad är SVG?**  
+SVG står för Scalable Vector Graphics, ett format som säkerställer att bilder skalas utan att förlora kvalitet.
 
-2. **Kan jag konvertera flera diagram samtidigt?**
-   - Ja, iterera igenom `Charts` samling och tillämpa konverteringslogiken på varje diagram.
+**Kan jag konvertera flera diagram samtidigt?**  
+Ja, iterera igenom `Charts` samling och tillämpa konverteringslogiken på varje diagram.
 
-3. **Hur hanterar jag undantag under konvertering?**
-   - Använd try-catch-block runt din kod för att hantera potentiella fel på ett smidigt sätt.
+**Hur hanterar jag undantag under konvertering?**  
+Använd try-catch-block runt din kod för att hantera potentiella fel på ett smidigt sätt.
 
-4. **Är Aspose.Cells gratis för kommersiellt bruk?**
-   - En testversion finns tillgänglig, men en licens måste köpas för kommersiella tillämpningar.
+**Är Aspose.Cells gratis för kommersiellt bruk?**  
+En testversion finns tillgänglig, men en licens måste köpas för kommersiella tillämpningar.
 
-5. **Vilka andra format kan jag spara mina diagram i?**
-   - Aspose.Cells stöder olika bild- och dokumentformat, inklusive PNG, JPEG, PDF, etc.
+**Vilka andra format kan jag spara mina diagram i?**  
+Aspose.Cells stöder olika bild- och dokumentformat, inklusive PNG, JPEG, PDF, etc.
 
 ## Resurser
 

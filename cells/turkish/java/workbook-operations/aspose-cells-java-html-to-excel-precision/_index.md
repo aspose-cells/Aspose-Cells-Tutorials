@@ -137,16 +137,21 @@ Bu kılavuzu takip ederek, Aspose.Cells for Java kullanarak HTML dosyalarını h
 **Sonraki Adımlar**: Farklı yapılandırmalarla denemeler yapın `HtmlLoadOptions` HTML ayrıştırma sürecini özel ihtiyaçlarınıza göre uyarlamak için. Gelişmiş işlevler için Aspose'un belgelerine daha derinlemesine dalın.
 
 ## SSS Bölümü
-1. **Aspose.Cells ile büyük HTML dosyalarını nasıl işlerim?**
-   - Daha iyi performans için büyük HTML belgelerini parçalayın veya Java yığın boyutunu artırın.
-2. **Aspose.Cells kullanarak standart dışı HTML etiketlerini ayrıştırabilir miyim?**
-   - Belirli ayrıştırma gereksinimlerini karşılamak için HtmlLoadOptions'ı özelleştirin.
-3. **Birden fazla HTML dosyasını aynı anda dönüştürmek mümkün müdür?**
-   - Bir dosya listesi üzerinde yineleme yaparak ve aynı yükleme ve kaydetme işlemlerini uygulayarak toplu işlemeyi uygulayın.
-4. **Uygulamamda Aspose.Cells için lisansları nasıl yönetebilirim?**
-   - Lisansınızı Java projenize programlı olarak yerleştirmek veya uygulamak için Aspose'un lisanslama belgelerini takip edin.
-5. **Aspose.Cells ile HTML yüklerken karşılaşılan yaygın sorunlar nelerdir?**
-   - Uyumsuz etiketler ve desteklenmeyen öznitelikler ayrıştırma hatalarına neden olabilir; dönüştürmeden önce HTML kodunuzun düzgün biçimlendirildiğinden emin olun.
+
+**Aspose.Cells ile büyük HTML dosyalarını nasıl işlerim?**  
+Daha iyi performans için büyük HTML belgelerini parçalayın veya Java yığın boyutunu artırın.
+
+**Aspose.Cells kullanarak standart dışı HTML etiketlerini ayrıştırabilir miyim?**  
+Belirli ayrıştırma gereksinimlerini karşılamak için HtmlLoadOptions'ı özelleştirin.
+
+**Birden fazla HTML dosyasını aynı anda dönüştürmek mümkün müdür?**  
+Bir dosya listesi üzerinde yineleme yaparak ve aynı yükleme ve kaydetme işlemlerini uygulayarak toplu işlemeyi uygulayın.
+
+**Uygulamamda Aspose.Cells için lisansları nasıl yönetebilirim?**  
+Lisansınızı Java projenize programlı olarak yerleştirmek veya uygulamak için Aspose'un lisanslama belgelerini takip edin.
+
+**Aspose.Cells ile HTML yüklerken karşılaşılan yaygın sorunlar nelerdir?**  
+Uyumsuz etiketler ve desteklenmeyen öznitelikler ayrıştırma hatalarına neden olabilir; dönüştürmeden önce HTML kodunuzun düzgün biçimlendirildiğinden emin olun.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/java/)

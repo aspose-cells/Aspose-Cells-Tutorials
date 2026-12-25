@@ -209,21 +209,21 @@ Odkryj więcej funkcji Aspose.Cells, sprawdzając jego [dokumentacja](https://re
 
 ### Często zadawane pytania
 
-1. **Czy mogę zapisać skoroszyty w innych formatach niż `.xls`?**
-   - Tak, Aspose.Cells obsługuje różne formaty, w tym: `.xlsx`, `.csv`, `.pdf`i wiele więcej.
+**Czy mogę zapisać skoroszyty w innych formatach niż `.xls`?**  
+Tak, Aspose.Cells obsługuje różne formaty, w tym: `.xlsx`, `.csv`, `.pdf`i wiele więcej.
 
-2. **Jakie są wymagania systemowe dla korzystania z Aspose.Cells?**
-   - Działa w dowolnym środowisku .NET (Windows, Linux, macOS) obsługującym .NET Core, .NET Framework lub .NET Standard.
+**Jakie są wymagania systemowe dla korzystania z Aspose.Cells?**  
+Działa w dowolnym środowisku .NET (Windows, Linux, macOS) obsługującym .NET Core, .NET Framework lub .NET Standard.
 
-3. **Jak obsługiwać duże zbiory danych w plikach Excela?**
-   - Stosuj efektywne techniki zarządzania pamięcią i rozważ asynchroniczne przetwarzanie dużych plików.
+**Jak obsługiwać duże zbiory danych w plikach Excela?**  
+Stosuj efektywne techniki zarządzania pamięcią i rozważ asynchroniczne przetwarzanie dużych plików.
 
-4. **Czy liczba arkuszy, które mogę utworzyć, jest ograniczona?**
-   - Nie ma ścisłych ograniczeń, ale wydajność może się pogorszyć przy zbyt dużej liczbie arkuszy lub objętości danych.
+**Czy liczba arkuszy, które mogę utworzyć, jest ograniczona?**  
+Nie ma ścisłych ograniczeń, ale wydajność może się pogorszyć przy zbyt dużej liczbie arkuszy lub objętości danych.
 
-5. **Co mam zrobić, jeśli zapisany plik nie otwiera się w programie Excel 97-2003?**
-   - Upewnij się, że używasz `SaveFormat.Excel97To2003` i sprawdź ustawienia zgodności w swoim systemie.
-   - Sprawdź, czy używasz funkcji nieobsługiwanych w formacie 97-2003.
+**Co mam zrobić, jeśli zapisany plik nie otwiera się w programie Excel 97-2003?**  
+Upewnij się, że używasz `SaveFormat.Excel97To2003` i sprawdź ustawienia zgodności w swoim systemie.
+- Sprawdź, czy używasz funkcji nieobsługiwanych w formacie 97-2003.
 
 Zapoznaj się z poniższymi zasobami, aby pogłębić swoją wiedzę na temat Aspose.Cells:
 

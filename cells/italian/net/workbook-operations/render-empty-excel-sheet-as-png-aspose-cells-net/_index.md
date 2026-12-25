@@ -129,20 +129,20 @@ Pronti a provare a implementare la soluzione? Approfondite l'argomento esplorand
 
 ## Sezione FAQ
 
-1. **Cosa succede se voglio elaborare più fogli come immagini?**
-   - Basta scorrere ogni foglio di lavoro nella cartella di lavoro e applicare il `SheetRender` elaborare individualmente.
+**Cosa succede se voglio elaborare più fogli come immagini?**  
+Basta scorrere ogni foglio di lavoro nella cartella di lavoro e applicare il `SheetRender` elaborare individualmente.
 
-2. **Posso personalizzare le dimensioni dell'immagine di output?**
-   - Sì, regola le dimensioni utilizzando proprietà come `HorizontalResolution` E `VerticalResolution`.
+**Posso personalizzare le dimensioni dell'immagine di output?**  
+Sì, regola le dimensioni utilizzando proprietà come `HorizontalResolution` E `VerticalResolution`.
 
-3. **C'è un limite al numero di fogli che posso elaborare?**
-   - Non esiste alcun limite intrinseco, ma assicurati che il tuo sistema abbia risorse sufficienti per gestire cartelle di lavoro di grandi dimensioni.
+**C'è un limite al numero di fogli che posso elaborare?**  
+Non esiste alcun limite intrinseco, ma assicurati che il tuo sistema abbia risorse sufficienti per gestire cartelle di lavoro di grandi dimensioni.
 
-4. **Come posso risolvere gli errori di rendering con Aspose.Cells?**
-   - Per avere indizi, controlla i messaggi di eccezione e, se necessario, consulta la documentazione ufficiale o i forum di supporto.
+**Come posso risolvere gli errori di rendering con Aspose.Cells?**  
+Per avere indizi, controlla i messaggi di eccezione e, se necessario, consulta la documentazione ufficiale o i forum di supporto.
 
-5. **Posso utilizzare questo metodo in un'applicazione web?**
-   - Assolutamente! Assicurati di gestire correttamente le risorse per evitare perdite di memoria.
+**Posso utilizzare questo metodo in un'applicazione web?**  
+Assolutamente! Assicurati di gestire correttamente le risorse per evitare perdite di memoria.
 
 ## Risorse
 - [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/net/)

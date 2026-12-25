@@ -134,20 +134,21 @@ Nauczyłeś się, jak zautomatyzować aktualizację tekstu SmartArt w skoroszyta
 Kolejne kroki obejmują eksplorację większej liczby funkcji pakietu Aspose.Cells i integrację ich z projektami w celu uzyskania jeszcze większej wydajności.
 
 ## Sekcja FAQ
-1. **Czy mogę używać Aspose.Cells z innymi językami programowania?**
-   Tak, Aspose oferuje biblioteki dla kilku języków, w tym Java, C++ i Python.
 
-2. **Czy liczba arkuszy kalkulacyjnych lub kształtów, które mogę przetworzyć, jest ograniczona?**
-   Biblioteka została zaprojektowana z myślą o wydajnej obsłudze dużych plików, jednak jej wydajność może się różnić w zależności od zasobów systemowych.
+**Czy mogę używać Aspose.Cells z innymi językami programowania?**  
+Tak, Aspose oferuje biblioteki dla kilku języków, w tym Java, C++ i Python.
 
-3. **Jak rozwiązać problemy z wyświetlaniem aktualizacji SmartArt?**
-   Zapewnić `UpdateSmartArt` jest ustawiona na true w opcjach zapisu i sprawdź, czy ścieżka do pliku źródłowego jest prawidłowa.
+**Czy liczba arkuszy kalkulacyjnych lub kształtów, które mogę przetworzyć, jest ograniczona?**  
+Biblioteka została zaprojektowana z myślą o wydajnej obsłudze dużych plików, jednak jej wydajność może się różnić w zależności od zasobów systemowych.
 
-4. **Czy mogę modyfikować inne właściwości kształtów oprócz tekstu?**
-   Tak, Aspose.Cells pozwala na dostosowanie różnych atrybutów kształtu, takich jak rozmiar, kolor i położenie.
+**Jak rozwiązać problemy z wyświetlaniem aktualizacji SmartArt?**  
+Zapewnić `UpdateSmartArt` jest ustawiona na true w opcjach zapisu i sprawdź, czy ścieżka do pliku źródłowego jest prawidłowa.
 
-5. **Jakie są typowe przypadki użycia Aspose.Cells w aplikacjach .NET?**
-   Oprócz aktualizacji SmartArt służy on do automatyzacji analizy danych, generowania raportów i integrowania funkcji programu Excel z aplikacjami internetowymi lub komputerowymi.
+**Czy mogę modyfikować inne właściwości kształtów oprócz tekstu?**  
+Tak, Aspose.Cells pozwala na dostosowanie różnych atrybutów kształtu, takich jak rozmiar, kolor i położenie.
+
+**Jakie są typowe przypadki użycia Aspose.Cells w aplikacjach .NET?**  
+Oprócz aktualizacji SmartArt służy on do automatyzacji analizy danych, generowania raportów i integrowania funkcji programu Excel z aplikacjami internetowymi lub komputerowymi.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/)

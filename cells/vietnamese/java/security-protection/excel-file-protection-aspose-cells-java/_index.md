@@ -156,16 +156,20 @@ Khám phá các tính năng nâng cao hơn như thao tác biểu đồ hoặc li
 
 ## Phần Câu hỏi thường gặp
 
-1. **Công dụng chính của tính năng bảo vệ trang tính trong Excel là gì?**
-   - Bảo vệ bảng tính ngăn chặn những thay đổi trái phép, đảm bảo tính toàn vẹn của dữ liệu.
-2. **Làm thế nào tôi có thể xử lý các tệp Excel lớn một cách hiệu quả bằng Aspose.Cells?**
-   - Xử lý dữ liệu thành các phần có thể quản lý được và tận dụng đa luồng để có hiệu suất tốt hơn.
-3. **Tôi có thể tùy chỉnh độ mạnh của mật khẩu khi bảo vệ bảng tính không?**
-   - Có, mật khẩu mạnh sẽ tăng cường tính bảo mật hơn nữa.
-4. **Tôi phải làm gì nếu gặp lỗi khi lưu tệp Excel?**
-   - Đảm bảo thư mục đầu ra của bạn là chính xác và có thể truy cập được. Xác nhận Aspose.Cells hỗ trợ định dạng lưu mong muốn cho phiên bản Excel của bạn.
-5. **Có giới hạn số lượng trang tính tôi có thể bảo vệ trong một bảng tính không?**
-   - Không, bạn có thể áp dụng các thiết lập bảo vệ riêng lẻ cho từng trang tính khi cần.
+**Công dụng chính của tính năng bảo vệ trang tính trong Excel là gì?**  
+Bảo vệ bảng tính ngăn chặn những thay đổi trái phép, đảm bảo tính toàn vẹn của dữ liệu.
+
+**Làm thế nào tôi có thể xử lý các tệp Excel lớn một cách hiệu quả bằng Aspose.Cells?**  
+Xử lý dữ liệu thành các phần có thể quản lý được và tận dụng đa luồng để có hiệu suất tốt hơn.
+
+**Tôi có thể tùy chỉnh độ mạnh của mật khẩu khi bảo vệ bảng tính không?**  
+Có, mật khẩu mạnh sẽ tăng cường tính bảo mật hơn nữa.
+
+**Tôi phải làm gì nếu gặp lỗi khi lưu tệp Excel?**  
+Đảm bảo thư mục đầu ra của bạn là chính xác và có thể truy cập được. Xác nhận Aspose.Cells hỗ trợ định dạng lưu mong muốn cho phiên bản Excel của bạn.
+
+**Có giới hạn số lượng trang tính tôi có thể bảo vệ trong một bảng tính không?**  
+Không, bạn có thể áp dụng các thiết lập bảo vệ riêng lẻ cho từng trang tính khi cần.
 
 ## Tài nguyên
 - [Tài liệu Java Aspose.Cells](https://reference.aspose.com/cells/java/)

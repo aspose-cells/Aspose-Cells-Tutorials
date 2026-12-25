@@ -121,20 +121,21 @@ Agora você domina os conceitos básicos de desmembramento de células do Excel 
 Pronto para levar suas habilidades de gerenciamento de planilhas para o próximo nível? Experimente implementar essas técnicas em seus projetos hoje mesmo!
 
 ## Seção de perguntas frequentes
-1. **Posso usar o Aspose.Cells para Java em aplicativos comerciais?**
-   Sim, é necessária uma licença para uso comercial. Você pode começar com um teste gratuito ou obter uma licença temporária.
 
-2. **Quais são alguns problemas comuns ao usar o Aspose.Cells Java?**
-   Problemas típicos incluem caminhos de arquivo incorretos e vazamentos de memória. Certifique-se de que os caminhos estejam corretos e libere objetos não utilizados para gerenciar recursos com eficiência.
+**Posso usar o Aspose.Cells para Java em aplicativos comerciais?**  
+Sim, é necessária uma licença para uso comercial. Você pode começar com um teste gratuito ou obter uma licença temporária.
 
-3. **Como lidar com diferentes formatos do Excel, como .xlsx ou .csv, com o Aspose.Cells?**
-   Aspose.Cells suporta vários formatos, incluindo `.xls`, `.xlsx`, e `.csv`. Use o apropriado `Workbook` construtor para cada formato.
+**Quais são alguns problemas comuns ao usar o Aspose.Cells Java?**  
+Problemas típicos incluem caminhos de arquivo incorretos e vazamentos de memória. Certifique-se de que os caminhos estejam corretos e libere objetos não utilizados para gerenciar recursos com eficiência.
 
-4. **O Aspose.Cells Java pode ser usado em aplicativos web?**
-   Com certeza! Ele se integra bem a ambientes Java do lado do servidor, como Spring Boot ou Jakarta EE.
+**Como lidar com diferentes formatos do Excel, como .xlsx ou .csv, com o Aspose.Cells?**  
+Aspose.Cells suporta vários formatos, incluindo `.xls`, `.xlsx`, e `.csv`. Use o apropriado `Workbook` construtor para cada formato.
 
-5. **E se eu encontrar um bug ao usar o Aspose.Cells?**
-   Denunciar através de [Suporte Aspose](https://forum.aspose.com/c/cells/9) para obter assistência e atualizações sobre correções.
+**O Aspose.Cells Java pode ser usado em aplicativos web?**  
+Com certeza! Ele se integra bem a ambientes Java do lado do servidor, como Spring Boot ou Jakarta EE.
+
+**E se eu encontrar um bug ao usar o Aspose.Cells?**  
+Denunciar através de [Suporte Aspose](https://forum.aspose.com/c/cells/9) para obter assistência e atualizações sobre correções.
 
 ## Recursos
 - **Documentação**: Explore o abrangente [Documentação Java do Aspose.Cells](https://reference.aspose.com/cells/java/)

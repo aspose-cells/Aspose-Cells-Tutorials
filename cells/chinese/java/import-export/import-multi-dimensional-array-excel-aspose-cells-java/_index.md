@@ -127,20 +127,20 @@ workbook.save("YOUR_OUTPUT_DIRECTORY/IFMDA_out.xlsx");
 
 ## 常见问题解答部分（H2）
 
-1. **问：导入时如何处理数组中的空值？**
-   - 答：如果相应的值为 `null`。
+**导入时如何处理数组中的空值？**  
+如果相应的值为 `null`。
 
-2. **问：我可以将数组导入“Sheet1”以外的特定工作表吗？**
-   - 答：是的，使用以下方式创建或访问任何工作表 `workbook。getWorksheets().add("SheetName")`.
+**我可以将数组导入“Sheet1”以外的特定工作表吗？**  
+是的，使用以下方式创建或访问任何工作表 `workbook。getWorksheets().add("SheetName")`.
 
-3. **问：导入大型数据集时有哪些常见问题？**
-   - 答：内存消耗是一个常见问题；请确保为您的 JVM 分配足够的内存。
+**导入大型数据集时有哪些常见问题？**  
+内存消耗是一个常见问题；请确保为您的 JVM 分配足够的内存。
 
-4. **问：数组是否支持非字符串数据类型？**
-   - 答：是的，Aspose.Cells 支持各种数据类型，如整数和日期。
+**数组是否支持非字符串数据类型？**  
+是的，Aspose.Cells 支持各种数据类型，如整数和日期。
 
-5. **问：导入数组后如何格式化单元格？**
-   - 答：使用 `Style` 导入后应用格式的对象 `cells。get(rowIndex, colIndex).setStyle(style)`.
+**导入数组后如何格式化单元格？**  
+使用 `Style` 导入后应用格式的对象 `cells。get(rowIndex, colIndex).setStyle(style)`.
 
 ## 资源
 - [Aspose.Cells Java文档](https://reference.aspose.com/cells/java/)

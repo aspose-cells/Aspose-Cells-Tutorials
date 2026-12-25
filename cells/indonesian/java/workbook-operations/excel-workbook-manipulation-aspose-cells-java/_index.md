@@ -145,16 +145,20 @@ Jelajahi fitur tambahan Aspose.Cells seperti manipulasi bagan atau perhitungan r
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells?**
-   - Pustaka Java untuk manipulasi berkas Excel tanpa perlu menginstal Microsoft Office.
-2. **Bagaimana cara menangani pengecualian saat menggunakan Aspose.Cells?**
-   - Gunakan blok try-catch untuk mengelola kesalahan dengan baik selama operasi buku kerja.
-3. **Bisakah saya menggunakan Aspose.Cells dengan versi file Excel yang lama?**
-   - Ya, ini mendukung berbagai format termasuk yang lama seperti `.xls`.
-4. **Apakah ada batasan jumlah lembar kerja yang dapat saya manipulasi?**
-   - Pustaka secara efisien menangani buku kerja besar tetapi memperhatikan sumber daya sistem.
-5. **Bagaimana cara mengoptimalkan kinerja saat memproses file besar?**
-   - Fokus pada rentang data tertentu dan gunakan praktik terbaik manajemen memori.
+**Mi az Aspose.Cells?**  
+Pustaka Java untuk manipulasi berkas Excel tanpa perlu menginstal Microsoft Office.
+
+**Bagaimana cara menangani pengecualian saat menggunakan Aspose.Cells?**  
+Gunakan blok try-catch untuk mengelola kesalahan dengan baik selama operasi buku kerja.
+
+**Bisakah saya menggunakan Aspose.Cells dengan versi file Excel yang lama?**  
+Ya, ini mendukung berbagai format termasuk yang lama seperti `.xls`.
+
+**Apakah ada batasan jumlah lembar kerja yang dapat saya manipulasi?**  
+Pustaka secara efisien menangani buku kerja besar tetapi memperhatikan sumber daya sistem.
+
+**Bagaimana cara mengoptimalkan kinerja saat memproses file besar?**  
+Fokus pada rentang data tertentu dan gunakan praktik terbaik manajemen memori.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

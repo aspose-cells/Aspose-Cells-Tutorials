@@ -153,20 +153,20 @@ Bạn đã sẵn sàng nâng cao khả năng thao tác và xuất Excel của m�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Cells for .NET được sử dụng để làm gì?**
-   - Một thư viện toàn diện để quản lý bảng tính, cho phép các nhà phát triển tạo, chỉnh sửa và thao tác các tệp Excel theo chương trình.
+**Aspose.Cells for .NET được sử dụng để làm gì?**  
+Một thư viện toàn diện để quản lý bảng tính, cho phép các nhà phát triển tạo, chỉnh sửa và thao tác các tệp Excel theo chương trình.
 
-2. **Làm thế nào để thiết lập Aspose.Cells trong dự án của tôi?**
-   - Cài đặt thông qua NuGet Package Manager với `Install-Package Aspose.Cells`.
+**Làm thế nào để thiết lập Aspose.Cells trong dự án của tôi?**  
+Cài đặt thông qua NuGet Package Manager với `Install-Package Aspose.Cells`.
 
-3. **Tôi có thể sử dụng Aspose.Cells mà không cần giấy phép không?**
-   - Có, bạn có thể dùng thử miễn phí để khám phá các tính năng cơ bản.
+**Tôi có thể sử dụng Aspose.Cells mà không cần giấy phép không?**  
+Có, bạn có thể dùng thử miễn phí để khám phá các tính năng cơ bản.
 
-4. **Lợi ích của việc xuất tệp Excel dưới dạng HTML là gì?**
-   - Xuất dưới dạng HTML cho phép tích hợp web dễ dàng và tăng cường khả năng truy cập thông qua các bài thuyết trình có phong cách.
+**Lợi ích của việc xuất tệp Excel dưới dạng HTML là gì?**  
+Xuất dưới dạng HTML cho phép tích hợp web dễ dàng và tăng cường khả năng truy cập thông qua các bài thuyết trình có phong cách.
 
-5. **Làm thế nào để xử lý các tập dữ liệu lớn bằng Aspose.Cells?**
-   - Sử dụng các phương pháp mã hóa hiệu quả, chẳng hạn như loại bỏ các đối tượng kịp thời và tối ưu hóa các hoạt động của sổ làm việc.
+**Làm thế nào để xử lý các tập dữ liệu lớn bằng Aspose.Cells?**  
+Sử dụng các phương pháp mã hóa hiệu quả, chẳng hạn như loại bỏ các đối tượng kịp thời và tối ưu hóa các hoạt động của sổ làm việc.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/)

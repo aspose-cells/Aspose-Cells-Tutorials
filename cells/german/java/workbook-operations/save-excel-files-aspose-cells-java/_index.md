@@ -143,20 +143,20 @@ Sind Sie bereit, Ihre Arbeitsmappen in verschiedenen Formaten zu speichern? Prob
 
 ## FAQ-Bereich
 
-1. **Wie richte ich Aspose.Cells für Java auf meinem System ein?**
-   - Befolgen Sie die oben angegebenen Einrichtungsanweisungen für Maven oder Gradle.
+**Wie richte ich Aspose.Cells für Java auf meinem System ein?**  
+Befolgen Sie die oben angegebenen Einrichtungsanweisungen für Maven oder Gradle.
 
-2. **Kann ich mit Aspose.Cells Excel-Dateien in benutzerdefinierten Formaten speichern?**
-   - Ja, Aspose.Cells unterstützt verschiedene Standard- und benutzerdefinierte Formate.
+**Kann ich mit Aspose.Cells Excel-Dateien in benutzerdefinierten Formaten speichern?**  
+Ja, Aspose.Cells unterstützt verschiedene Standard- und benutzerdefinierte Formate.
 
-3. **Was soll ich tun, wenn beim Speichern einer Datei ein Fehler auftritt?**
-   - Stellen Sie sicher, dass alle Abhängigkeiten richtig eingerichtet und Ihre Lizenz richtig konfiguriert ist.
+**Was soll ich tun, wenn beim Speichern einer Datei ein Fehler auftritt?**  
+Stellen Sie sicher, dass alle Abhängigkeiten richtig eingerichtet und Ihre Lizenz richtig konfiguriert ist.
 
-4. **Ist Aspose.Cells für große Excel-Dateien geeignet?**
-   - Auf jeden Fall. Mit den richtigen Speicherverwaltungstechniken lassen sich große Dateien effizient verarbeiten.
+**Ist Aspose.Cells für große Excel-Dateien geeignet?**  
+Auf jeden Fall. Mit den richtigen Speicherverwaltungstechniken lassen sich große Dateien effizient verarbeiten.
 
-5. **Wo finde ich weitere Informationen zu den Funktionen von Aspose.Cells?**
-   - Besuchen Sie die [Aspose.Cells Java-Referenz](https://reference.aspose.com/cells/java/) für umfassende Anleitungen und Beispiele.
+**Wo finde ich weitere Informationen zu den Funktionen von Aspose.Cells?**  
+Besuchen Sie die [Aspose.Cells Java-Referenz](https://reference.aspose.com/cells/java/) für umfassende Anleitungen und Beispiele.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose.Cells Java-Referenz](https://reference.aspose.com/cells/java/)

@@ -161,20 +161,20 @@ Vi uppmuntrar dig att [försök att implementera den här lösningen](https://re
 
 ## Vanliga frågor (H2)
 
-1. **Hur kan jag filtrera bort celler som inte är tomma istället?**
-   - Använda `matchNonBlanks` metod för att rikta in sig på icke-tomma celler.
+**Hur kan jag filtrera bort celler som inte är tomma istället?**  
+Använda `matchNonBlanks` metod för att rikta in sig på icke-tomma celler.
 
-2. **Vad händer om jag vill använda filter över flera kolumner?**
-   - Samtal `matchBlanks` eller `matchNonBlanks` för varje kolumnindex du vill filtrera.
+**Vad händer om jag vill använda filter över flera kolumner?**  
+Samtal `matchBlanks` eller `matchNonBlanks` för varje kolumnindex du vill filtrera.
 
-3. **Kan Aspose.Cells hantera stora Excel-filer effektivt?**
-   - Ja, den är utformad för att fungera effektivt med omfattande datamängder.
+**Kan Aspose.Cells hantera stora Excel-filer effektivt?**  
+Ja, den är utformad för att fungera effektivt med omfattande datamängder.
 
-4. **Vad händer om jag stöter på ett licensfel under installationen?**
-   - Se till att din licensfils sökväg är korrekt och att biblioteksversionen matchar din licens.
+**Vad händer om jag stöter på ett licensfel under installationen?**  
+Se till att din licensfils sökväg är korrekt och att biblioteksversionen matchar din licens.
 
-5. **Finns det stöd för andra kalkylbladsformat?**
-   - Aspose.Cells stöder olika format som XLSX, CSV, ODS, etc.
+**Finns det stöd för andra kalkylbladsformat?**  
+Aspose.Cells stöder olika format som XLSX, CSV, ODS, etc.
 
 ## Resurser
 - [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/java/)

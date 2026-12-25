@@ -125,16 +125,20 @@ Sie verfügen nun über ein solides Verständnis für die Verwendung von Aspose.
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Cells für .NET?** 
-   Eine leistungsstarke Bibliothek zum programmgesteuerten Erstellen, Ändern und Konvertieren von Excel-Dateien in .NET-Anwendungen.
-2. **Kann ich Aspose.Cells testweise nutzen?**
-   Ja, laden Sie eine kostenlose Testversion herunter, um die Funktionen von Aspose.Cells zu testen [Hier](https://releases.aspose.com/cells/net/).
-3. **Wie verarbeite ich große Excel-Dateien effizient mit Aspose.Cells?**
-   Verwenden Sie bestimmte Bereiche für den Datenexport und verwalten Sie den Speicher, indem Sie Objekte ordnungsgemäß entsorgen.
-4. **Ist es möglich, nur sichtbare Zeilen aus einem Excel-Blatt zu exportieren?**
-   Absolut, mit `ExportTableOptions` Sie können einstellen `PlotVisibleRows` auf wahr.
-5. **Wo erhalte ich Unterstützung, wenn bei Aspose.Cells für .NET Probleme auftreten?**
-   Besuchen Sie die [Aspose-Forum](https://forum.aspose.com/c/cells/9) für die Unterstützung durch die Community und von offizieller Seite.
+**Was ist Aspose.Cells für .NET?**  
+Eine leistungsstarke Bibliothek zum programmgesteuerten Erstellen, Ändern und Konvertieren von Excel-Dateien in .NET-Anwendungen.
+
+**Kann ich Aspose.Cells testweise nutzen?**  
+Ja, laden Sie eine kostenlose Testversion herunter, um die Funktionen von Aspose.Cells zu testen [Hier](https://releases.aspose.com/cells/net/).
+
+**Wie verarbeite ich große Excel-Dateien effizient mit Aspose.Cells?**  
+Verwenden Sie bestimmte Bereiche für den Datenexport und verwalten Sie den Speicher, indem Sie Objekte ordnungsgemäß entsorgen.
+
+**Ist es möglich, nur sichtbare Zeilen aus einem Excel-Blatt zu exportieren?**  
+Absolut, mit `ExportTableOptions` Sie können einstellen `PlotVisibleRows` auf wahr.
+
+**Wo erhalte ich Unterstützung, wenn bei Aspose.Cells für .NET Probleme auftreten?**  
+Besuchen Sie die [Aspose-Forum](https://forum.aspose.com/c/cells/9) für die Unterstützung durch die Community und von offizieller Seite.
 
 ## Ressourcen
 

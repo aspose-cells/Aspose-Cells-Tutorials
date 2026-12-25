@@ -134,16 +134,21 @@ Anda kini telah mempelajari cara menerapkan peringatan penggantian font di Aspos
 Siap untuk memulai? Coba terapkan solusi ini di proyek Anda berikutnya!
 
 ## GYIK szekció
-1. **Apa itu peringatan penggantian font?**
-   - Pemberitahuan yang muncul saat font tertentu tidak tersedia, dan alternatif digunakan sebagai gantinya.
-2. **Mengapa menggunakan Aspose.Cells untuk .NET?**
-   - Aplikasi ini menyediakan peralatan tangguh untuk memanipulasi berkas Excel dan mengonversinya ke format lain dengan akurasi tinggi.
-3. **Bisakah saya menangani peringatan selain penggantian font?**
-   - Ya, Aspose.Cells mendukung berbagai jenis peringatan; Anda dapat memperluas metode panggilan balik untuk mengatasinya sesuai kebutuhan.
-4. **Bagaimana cara mendapatkan lisensi sementara untuk akses penuh?**
-   - Ajukan permohonan lisensi sementara di [Aspose weboldala](https://purchase.aspose.com/temporary-license/).
-5. **Az Aspose.Cells kompatibilis az összes .NET verzióval?**
-   - Ya, ini mendukung berbagai lingkungan .NET; periksa dokumentasi untuk detail kompatibilitas spesifik.
+
+**Apa itu peringatan penggantian font?**  
+Pemberitahuan yang muncul saat font tertentu tidak tersedia, dan alternatif digunakan sebagai gantinya.
+
+**Mengapa menggunakan Aspose.Cells untuk .NET?**  
+Aplikasi ini menyediakan peralatan tangguh untuk memanipulasi berkas Excel dan mengonversinya ke format lain dengan akurasi tinggi.
+
+**Bisakah saya menangani peringatan selain penggantian font?**  
+Ya, Aspose.Cells mendukung berbagai jenis peringatan; Anda dapat memperluas metode panggilan balik untuk mengatasinya sesuai kebutuhan.
+
+**Bagaimana cara mendapatkan lisensi sementara untuk akses penuh?**  
+Ajukan permohonan lisensi sementara di [Aspose weboldala](https://purchase.aspose.com/temporary-license/).
+
+**Az Aspose.Cells kompatibilis az összes .NET verzióval?**  
+Ya, ini mendukung berbagai lingkungan .NET; periksa dokumentasi untuk detail kompatibilitas spesifik.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Cells .NET-hez referencia](https://reference.aspose.com/cells/net/)

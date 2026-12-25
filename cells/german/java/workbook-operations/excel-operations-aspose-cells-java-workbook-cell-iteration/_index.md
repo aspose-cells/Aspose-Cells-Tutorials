@@ -162,20 +162,21 @@ Sie sollten nun ein solides Verständnis davon haben, wie Sie mit Aspose.Cells f
 Wir ermutigen Sie, diese Lösungen in Ihren eigenen Projekten zu implementieren!
 
 ## FAQ-Bereich (H2)
-1. **Wie installiere ich Aspose.Cells für Java?**
-   - Sie können es über Maven oder Gradle hinzufügen, wie im Setup-Abschnitt gezeigt.
 
-2. **Kann ich über mehrere Arbeitsblätter iterieren?**
-   - Ja, verwenden Sie eine Schleife, um auf jedes Arbeitsblatt zuzugreifen und Zelliterationsmethoden anzuwenden.
+**Wie installiere ich Aspose.Cells für Java?**  
+Sie können es über Maven oder Gradle hinzufügen, wie im Setup-Abschnitt gezeigt.
 
-3. **Wie gehe ich am besten mit großen Excel-Dateien um?**
-   - Verwenden Sie Streaming- und effiziente Speicherverwaltungstechniken.
+**Kann ich über mehrere Arbeitsblätter iterieren?**  
+Ja, verwenden Sie eine Schleife, um auf jedes Arbeitsblatt zuzugreifen und Zelliterationsmethoden anzuwenden.
 
-4. **Ist Aspose.Cells Java für die kommerzielle Nutzung kostenlos?**
-   - Eine Testversion ist verfügbar, für die kommerzielle Nutzung benötigen Sie eine Lizenz.
+**Wie gehe ich am besten mit großen Excel-Dateien um?**  
+Verwenden Sie Streaming- und effiziente Speicherverwaltungstechniken.
 
-5. **Wie debugge ich Probleme bei der Zelleniteration?**
-   - Überprüfen Sie Ihre Bereichsdefinitionen und stellen Sie sicher, dass die Arbeitsmappe ordnungsgemäß geladen wird.
+**Ist Aspose.Cells Java für die kommerzielle Nutzung kostenlos?**  
+Eine Testversion ist verfügbar, für die kommerzielle Nutzung benötigen Sie eine Lizenz.
+
+**Wie debugge ich Probleme bei der Zelleniteration?**  
+Überprüfen Sie Ihre Bereichsdefinitionen und stellen Sie sicher, dass die Arbeitsmappe ordnungsgemäß geladen wird.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/cells/java/)

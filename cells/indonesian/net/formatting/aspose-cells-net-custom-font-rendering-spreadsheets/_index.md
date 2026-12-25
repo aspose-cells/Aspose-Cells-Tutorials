@@ -132,16 +132,21 @@ Panduan ini memungkinkan Anda untuk merender spreadsheet dengan font default khu
 **Következő lépések:** Terapkan metode ini dalam skenario dunia nyata di organisasi Anda untuk merasakan manfaatnya secara langsung.
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells .NET?**
-   - Pustaka yang canggih untuk mengelola lembar kerja, yang memungkinkan pengembang untuk membaca, menulis, dan memanipulasi file Excel secara terprogram.
-2. **Bagaimana cara menangani font yang hilang dalam rendering spreadsheet saya?**
-   - Tetapkan font default menggunakan `DefaultFont` ingatlan `ImageOrPrintOptions`, memastikan tampilan teks yang konsisten.
-3. **Bisakah Aspose.Cells juga menampilkan PDF?**
-   - Ya, ia mendukung berbagai format keluaran termasuk PDF, file Excel, dan gambar.
-4. **Apa sajakah praktik terbaik untuk mengoptimalkan kinerja dengan Aspose.Cells?**
-   - Memanfaatkan praktik manajemen memori yang efisien dan menyesuaikan opsi rendering untuk menyeimbangkan kualitas dan kinerja.
-5. **Di mana saya dapat menemukan lebih banyak sumber daya tentang penggunaan Aspose.Cells .NET?**
-   - Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/net/) átfogó útmutatókért és példákért.
+
+**Mi az Aspose.Cells .NET?**  
+Pustaka yang canggih untuk mengelola lembar kerja, yang memungkinkan pengembang untuk membaca, menulis, dan memanipulasi file Excel secara terprogram.
+
+**Bagaimana cara menangani font yang hilang dalam rendering spreadsheet saya?**  
+Tetapkan font default menggunakan `DefaultFont` ingatlan `ImageOrPrintOptions`, memastikan tampilan teks yang konsisten.
+
+**Bisakah Aspose.Cells juga menampilkan PDF?**  
+Ya, ia mendukung berbagai format keluaran termasuk PDF, file Excel, dan gambar.
+
+**Apa sajakah praktik terbaik untuk mengoptimalkan kinerja dengan Aspose.Cells?**  
+Memanfaatkan praktik manajemen memori yang efisien dan menyesuaikan opsi rendering untuk menyeimbangkan kualitas dan kinerja.
+
+**Di mana saya dapat menemukan lebih banyak sumber daya tentang penggunaan Aspose.Cells .NET?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/net/) átfogó útmutatókért és példákért.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells .NET dokumentációhoz](https://reference.aspose.com/cells/net/)

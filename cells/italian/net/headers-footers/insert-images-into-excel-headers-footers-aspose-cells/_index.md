@@ -151,20 +151,20 @@ prossimi passi prevedono la sperimentazione di diverse configurazioni di intesta
 
 ## Sezione FAQ
 
-1. **Posso usare questo metodo in tutte le versioni di .NET?**
-   - Sì, ma assicurati che sia compatibile con la tua versione di Aspose.Cells.
-   
-2. **Quali sono i limiti di dimensione per le immagini?**
-   - Non ci sono limiti rigorosi, ma le immagini più grandi potrebbero influire sulle prestazioni.
+**Posso usare questo metodo in tutte le versioni di .NET?**  
+Sì, ma assicurati che sia compatibile con la tua versione di Aspose.Cells.
 
-3. **Come faccio ad aggiungere un'immagine a un piè di pagina invece che a un'intestazione?**
-   - Utilizzo `SetFooterPicture` e metodi correlati in modo simile.
+**Quali sono i limiti di dimensione per le immagini?**  
+Non ci sono limiti rigorosi, ma le immagini più grandi potrebbero influire sulle prestazioni.
 
-4. **È possibile automatizzare questo processo per più fogli?**
-   - Sì, scorrere la raccolta di fogli di lavoro della cartella di lavoro.
+**Come faccio ad aggiungere un'immagine a un piè di pagina invece che a un'intestazione?**  
+Utilizzo `SetFooterPicture` e metodi correlati in modo simile.
 
-5. **Cosa succede se la mia immagine non viene visualizzata correttamente?**
-   - Controlla attentamente il percorso e assicurati che l'array di byte non sia vuoto o danneggiato.
+**È possibile automatizzare questo processo per più fogli?**  
+Sì, scorrere la raccolta di fogli di lavoro della cartella di lavoro.
+
+**Cosa succede se la mia immagine non viene visualizzata correttamente?**  
+Controlla attentamente il percorso e assicurati che l'array di byte non sia vuoto o danneggiato.
 
 ## Risorse
 

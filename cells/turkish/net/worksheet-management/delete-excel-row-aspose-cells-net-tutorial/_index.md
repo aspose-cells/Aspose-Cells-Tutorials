@@ -158,28 +158,23 @@ Aspose.Cells'in yeteneklerini daha fazla keşfetmek için kapsamlı belgelerini 
 
 ## SSS Bölümü
 
-1. **Birden fazla satırı aynı anda nasıl silebilirim?**
-   
-   Kullanın `DeleteRows` silinecek başlangıç indeksini ve satır sayısını belirten yöntem:
-   ```csharp
+**Birden fazla satırı aynı anda nasıl silebilirim?**  
+Kullanın `DeleteRows` silinecek başlangıç indeksini ve satır sayısını belirten yöntem:
+```csharp
    worksheet.Cells.DeleteRows(2, 3); // 2. satır dizininden başlayarak 3 satırı siler
    ```
 
-2. **Aspose.Cells büyük Excel dosyalarını verimli bir şekilde yönetebilir mi?**
-   
-   Evet, verimli bellek yönetim teknikleriyle performans için tasarlanmıştır.
+**Aspose.Cells büyük Excel dosyalarını verimli bir şekilde yönetebilir mi?**  
+Evet, verimli bellek yönetim teknikleriyle performans için tasarlanmıştır.
 
-3. **Aspose.Cells için lisanslama seçenekleri nelerdir?**
-   
-   Ücretsiz denemeyle başlayabilir ve ihtiyaçlarınıza göre lisans satın alabilirsiniz.
+**Aspose.Cells için lisanslama seçenekleri nelerdir?**  
+Ücretsiz denemeyle başlayabilir ve ihtiyaçlarınıza göre lisans satın alabilirsiniz.
 
-4. **Sorunla karşılaşırsam destek alabileceğim bir yer var mı?**
-   
-   The [Aspose forumu](https://forum.aspose.com/c/cells/9) destek ve toplum yardımı için mükemmel bir kaynaktır.
+**Sorunla karşılaşırsam destek alabileceğim bir yer var mı?**  
+The [Aspose forumu](https://forum.aspose.com/c/cells/9) destek ve toplum yardımı için mükemmel bir kaynaktır.
 
-5. **Satırları sildikten sonra hücreleri nasıl biçimlendiririm?**
-   
-   Kullanın `Cells` Çalışma sayfanızın hücrelerine gerektiği gibi erişmek ve onları biçimlendirmek için özellik.
+**Satırları sildikten sonra hücreleri nasıl biçimlendiririm?**  
+Kullanın `Cells` Çalışma sayfanızın hücrelerine gerektiği gibi erişmek ve onları biçimlendirmek için özellik.
 
 ## Kaynaklar
 

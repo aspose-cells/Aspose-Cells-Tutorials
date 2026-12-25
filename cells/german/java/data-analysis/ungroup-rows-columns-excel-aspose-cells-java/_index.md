@@ -136,20 +136,20 @@ Um die Funktionen von Aspose.Cells weiter zu erkunden oder erweiterte Funktionen
 
 ## FAQ-Bereich
 
-1. **Kann ich Aspose.Cells für Java mit anderen Programmiersprachen verwenden?**
-   - Während sich dieser Leitfaden auf Java konzentriert, bietet Aspose Bibliotheken für .NET, C++, Python und andere.
+**Kann ich Aspose.Cells für Java mit anderen Programmiersprachen verwenden?**  
+Während sich dieser Leitfaden auf Java konzentriert, bietet Aspose Bibliotheken für .NET, C++, Python und andere.
 
-2. **Was soll ich tun, wenn mein Aufhebungsvorgang fehlschlägt?**
-   - Überprüfen Sie Ihren Dateipfad und stellen Sie sicher, dass Sie über die erforderlichen Berechtigungen zum Lesen/Schreiben von Dateien verfügen.
+**Was soll ich tun, wenn mein Aufhebungsvorgang fehlschlägt?**  
+Überprüfen Sie Ihren Dateipfad und stellen Sie sicher, dass Sie über die erforderlichen Berechtigungen zum Lesen/Schreiben von Dateien verfügen.
 
-3. **Wie verarbeitet Aspose.Cells große Excel-Dateien effizient?**
-   - Verwenden Sie speichereffiziente Methoden der Bibliothek, um Ressourcen besser zu verwalten.
+**Wie verarbeitet Aspose.Cells große Excel-Dateien effizient?**  
+Verwenden Sie speichereffiziente Methoden der Bibliothek, um Ressourcen besser zu verwalten.
 
-4. **Gibt es eine Begrenzung für die Anzahl der Zeilen oder Spalten, die ich gleichzeitig aufheben kann?**
-   - Die API unterstützt die Aufhebung der Gruppierung innerhalb definierter Bereiche. Führen Sie jedoch immer einen Leistungstest mit Ihrem spezifischen Datensatz durch.
+**Gibt es eine Begrenzung für die Anzahl der Zeilen oder Spalten, die ich gleichzeitig aufheben kann?**  
+Die API unterstützt die Aufhebung der Gruppierung innerhalb definierter Bereiche. Führen Sie jedoch immer einen Leistungstest mit Ihrem spezifischen Datensatz durch.
 
-5. **Welche erweiterten Funktionen bietet Aspose.Cells über das Gruppieren und Aufheben der Gruppierung hinaus?**
-   - Entdecken Sie Funktionen wie Formelberechnung, Diagrammerstellung und PDF-Konvertierung anhand der offiziellen Dokumentation.
+**Welche erweiterten Funktionen bietet Aspose.Cells über das Gruppieren und Aufheben der Gruppierung hinaus?**  
+Entdecken Sie Funktionen wie Formelberechnung, Diagrammerstellung und PDF-Konvertierung anhand der offiziellen Dokumentation.
 
 ## Ressourcen
 

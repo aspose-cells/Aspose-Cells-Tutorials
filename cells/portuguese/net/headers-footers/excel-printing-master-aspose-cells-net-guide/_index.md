@@ -147,16 +147,21 @@ Agora você tem as habilidades necessárias para imprimir páginas específicas 
 - Integre essas funcionalidades em projetos maiores para automatizar fluxos de trabalho de documentos.
 
 ## Seção de perguntas frequentes
-1. **Quais são os requisitos de sistema para usar o Aspose.Cells para .NET?**
-   - Compatível com o .NET Framework versões 4.6 ou superiores e aplicativos .NET Core/Standard.
-2. **Como posso lidar com erros de impressora ao usar o Aspose.Cells?**
-   - Verifique a conectividade da impressora, garanta a especificação correta do nome da impressora e verifique a validade do intervalo de páginas no seu código.
-3. **Posso imprimir em um arquivo PDF em vez de usar uma impressora física?**
-   - Sim, configurar `ImageOrPrintOptions` para salvar a saída como PDF para distribuição posterior ou fins de arquivamento.
-4. **O que devo fazer se tiver problemas de licenciamento com o Aspose.Cells?**
-   - Revise a configuração da sua licença e entre em contato [Suporte Aspose](https://forum.aspose.com/c/cells/9) se necessário.
-5. **Há alguma limitação ao imprimir pastas de trabalho grandes?**
-   - desempenho pode variar dependendo dos recursos do sistema; considere dividir documentos muito grandes para um processamento ideal.
+
+**Quais são os requisitos de sistema para usar o Aspose.Cells para .NET?**  
+Compatível com o .NET Framework versões 4.6 ou superiores e aplicativos .NET Core/Standard.
+
+**Como posso lidar com erros de impressora ao usar o Aspose.Cells?**  
+Verifique a conectividade da impressora, garanta a especificação correta do nome da impressora e verifique a validade do intervalo de páginas no seu código.
+
+**Posso imprimir em um arquivo PDF em vez de usar uma impressora física?**  
+Sim, configurar `ImageOrPrintOptions` para salvar a saída como PDF para distribuição posterior ou fins de arquivamento.
+
+**O que devo fazer se tiver problemas de licenciamento com o Aspose.Cells?**  
+Revise a configuração da sua licença e entre em contato [Suporte Aspose](https://forum.aspose.com/c/cells/9) se necessário.
+
+**Há alguma limitação ao imprimir pastas de trabalho grandes?**  
+desempenho pode variar dependendo dos recursos do sistema; considere dividir documentos muito grandes para um processamento ideal.
 
 ## Recursos
 - **Documentação**: Explore guias abrangentes em [Documentação do Aspose.Cells](https://reference.aspose.com/cells/net/).

@@ -101,16 +101,21 @@ En suivant ce guide, vous avez appris à exporter des graphiques Excel au format
 Pour explorer davantage ce qu'Aspose.Cells peut offrir, pensez à consulter leur documentation ou à expérimenter des fonctionnalités de création de graphiques supplémentaires.
 
 ## Section FAQ
-1. **Puis-je exporter plusieurs graphiques à partir d’une seule feuille de calcul ?**
-   - Oui, itérer sur le `Charts` collection pour accéder à chaque graphique individuellement.
-2. **À quoi sert SVGFitToViewPort ?**
-   - Il garantit que votre SVG exporté s'adapte aux dimensions de la fenêtre d'affichage, en préservant les rapports hauteur/largeur.
-3. **Comment gérer efficacement les fichiers Excel volumineux ?**
-   - Utilisez des flux et des méthodes économes en mémoire lors du traitement d’ensembles de données plus volumineux.
-4. **Aspose.Cells est-il compatible avec toutes les versions de .NET ?**
-   - Oui, il prend en charge diverses versions de .NET Frameworks et de .NET Core.
-5. **Quels sont les avantages de l’utilisation de SVG par rapport à d’autres formats comme PNG ?**
-   - Les fichiers SVG sont évolutifs sans perte de qualité et ont généralement des tailles de fichier plus petites pour les graphiques vectoriels.
+
+**Puis-je exporter plusieurs graphiques à partir d’une seule feuille de calcul ?**  
+Oui, itérer sur le `Charts` collection pour accéder à chaque graphique individuellement.
+
+**À quoi sert SVGFitToViewPort ?**  
+Il garantit que votre SVG exporté s'adapte aux dimensions de la fenêtre d'affichage, en préservant les rapports hauteur/largeur.
+
+**Comment gérer efficacement les fichiers Excel volumineux ?**  
+Utilisez des flux et des méthodes économes en mémoire lors du traitement d’ensembles de données plus volumineux.
+
+**Aspose.Cells est-il compatible avec toutes les versions de .NET ?**  
+Oui, il prend en charge diverses versions de .NET Frameworks et de .NET Core.
+
+**Quels sont les avantages de l’utilisation de SVG par rapport à d’autres formats comme PNG ?**  
+Les fichiers SVG sont évolutifs sans perte de qualité et ont généralement des tailles de fichier plus petites pour les graphiques vectoriels.
 
 ## Ressources
 - [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/)

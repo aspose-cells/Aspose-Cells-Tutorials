@@ -124,16 +124,22 @@ Aspose.Cells for .NET을 사용하여 셀에 테두리를 추가하는 것은 �
 - 차트나 수식 등 Aspose.Cells의 추가 기능을 살펴보세요.
 **스프레드시트를 더욱 멋지게 꾸밀 준비가 되셨나요? 지금 바로 Aspose.Cells를 사용하여 테두리를 추가해 보세요!**
 ## FAQ 섹션
-1. **Aspose.Cells for .NET이란 무엇인가요?**
-   - Microsoft Office를 설치하지 않고도 .NET 애플리케이션에서 Excel 파일을 조작할 수 있는 라이브러리입니다.
-2. **사용자 정의 테두리 스타일을 추가하려면 어떻게 해야 하나요?**
-   - 사용 `LineStyle` 그리고 `Color` 내의 속성 `Style.Borders` 테두리를 사용자 정의하기 위한 배열입니다.
-3. **Aspose.Cells는 대용량 Excel 파일을 효율적으로 처리할 수 있나요?**
-   - 네, 대규모 데이터 세트의 성능을 최적화하기 위한 다양한 옵션을 제공합니다.
-4. **Aspose.Cells에 대한 추가 리소스는 어디에서 찾을 수 있나요?**
-   - 방문하다 [Aspose 문서](https://reference.aspose.com/cells/net/) 포괄적인 가이드와 API 참조를 확인하세요.
-5. **문제가 발생하면 지원을 받을 수 있나요?**
-   - 네, 도움을 요청할 수 있습니다. [Aspose 포럼](https://forum.aspose.com/c/cells/9).
+
+**Aspose.Cells for .NET이란 무엇인가요?**  
+Microsoft Office를 설치하지 않고도 .NET 애플리케이션에서 Excel 파일을 조작할 수 있는 라이브러리입니다.
+
+**사용자 정의 테두리 스타일을 추가하려면 어떻게 해야 하나요?**  
+사용 `LineStyle` 그리고 `Color` 내의 속성 `Style.Borders` 테두리를 사용자 정의하기 위한 배열입니다.
+
+**Aspose.Cells는 대용량 Excel 파일을 효율적으로 처리할 수 있나요?**  
+네, 대규모 데이터 세트의 성능을 최적화하기 위한 다양한 옵션을 제공합니다.
+
+**Aspose.Cells에 대한 추가 리소스는 어디에서 찾을 수 있나요?**  
+방문하다 [Aspose 문서](https://reference.aspose.com/cells/net/) 포괄적인 가이드와 API 참조를 확인하세요.
+
+**문제가 발생하면 지원을 받을 수 있나요?**  
+네, 도움을 요청할 수 있습니다. [Aspose 포럼](https://forum.aspose.com/c/cells/9).
+
 ## 자원
 - **선적 서류 비치**: 자세한 가이드를 살펴보세요 [Aspose 문서](https://reference.aspose.com/cells/net/)
 - **다운로드**: Aspose.Cells를 시작하세요 [여기](https://releases.aspose.com/cells/net/)

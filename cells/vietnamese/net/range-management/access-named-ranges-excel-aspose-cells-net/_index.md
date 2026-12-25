@@ -122,16 +122,21 @@ Bây giờ bạn đã thành thạo việc truy cập tất cả các phạm vi 
 - Tham gia diễn đàn cộng đồng Aspose để chia sẻ hiểu biết và nhận hỗ trợ.
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Cells dành cho .NET là gì?**
-   - Một thư viện cho phép thao tác các tệp Excel theo chương trình sử dụng .NET.
-2. **Tôi có thể sử dụng Aspose.Cells mà không cần giấy phép không?**
-   - Có, nhưng có giới hạn. Hãy cân nhắc việc mua giấy phép tạm thời hoặc đầy đủ để truy cập hoàn toàn.
-3. **Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả?**
-   - Tối ưu hóa việc sử dụng bộ nhớ và loại bỏ các đối tượng khi không còn cần thiết.
-4. **Một số vấn đề phổ biến khi truy cập vào các phạm vi được đặt tên là gì?**
-   - Đường dẫn tệp không đúng hoặc thiếu giấy phép có thể gây ra lỗi.
-5. **Aspose.Cells có tương thích với tất cả các phiên bản .NET không?**
-   - Có, nó hỗ trợ nhiều loại .NET framework.
+
+**Aspose.Cells dành cho .NET là gì?**  
+Một thư viện cho phép thao tác các tệp Excel theo chương trình sử dụng .NET.
+
+**Tôi có thể sử dụng Aspose.Cells mà không cần giấy phép không?**  
+Có, nhưng có giới hạn. Hãy cân nhắc việc mua giấy phép tạm thời hoặc đầy đủ để truy cập hoàn toàn.
+
+**Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả?**  
+Tối ưu hóa việc sử dụng bộ nhớ và loại bỏ các đối tượng khi không còn cần thiết.
+
+**Một số vấn đề phổ biến khi truy cập vào các phạm vi được đặt tên là gì?**  
+Đường dẫn tệp không đúng hoặc thiếu giấy phép có thể gây ra lỗi.
+
+**Aspose.Cells có tương thích với tất cả các phiên bản .NET không?**  
+Có, nó hỗ trợ nhiều loại .NET framework.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/)

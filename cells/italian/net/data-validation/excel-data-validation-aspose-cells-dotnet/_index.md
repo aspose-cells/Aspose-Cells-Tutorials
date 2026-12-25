@@ -227,8 +227,8 @@ Vi invitiamo a provare queste tecniche nei vostri progetti!
 
 ## Sezione FAQ (H2)
 
-1. **Come posso configurare un messaggio di convalida personalizzato?**
-   Utilizzo `validation.ErrorMessage` proprietà per impostare un messaggio di errore di facile utilizzo.
+**Come posso configurare un messaggio di convalida personalizzato?**  
+Utilizzo `validation.ErrorMessage` proprietà per impostare un messaggio di errore di facile utilizzo.
 
-2. **Le convalide possono essere applicate dinamicamente in base alle modifiche dei dati?**
-   Sì, utilizzare i gestori di eventi per la gestione dinamica delle modifiche dei dati.
+**Le convalide possono essere applicate dinamicamente in base alle modifiche dei dati?**  
+Sì, utilizzare i gestori di eventi per la gestione dinamica delle modifiche dei dati.

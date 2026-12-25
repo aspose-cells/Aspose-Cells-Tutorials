@@ -162,20 +162,20 @@ Prêt à mettre en pratique ce que vous avez appris ? Commencez par tester le c
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'un segment dans Excel ?**
-   - Un segmenteur fournit un moyen interactif de filtrer les données dans les tableaux croisés dynamiques, permettant aux utilisateurs de segmenter rapidement les ensembles de données visuellement.
+**Qu'est-ce qu'un segment dans Excel ?**  
+Un segmenteur fournit un moyen interactif de filtrer les données dans les tableaux croisés dynamiques, permettant aux utilisateurs de segmenter rapidement les ensembles de données visuellement.
 
-2. **Puis-je utiliser Aspose.Cells avec .NET Core ?**
-   - Oui, Aspose.Cells prend en charge les environnements .NET Framework et .NET Core.
+**Puis-je utiliser Aspose.Cells avec .NET Core ?**  
+Oui, Aspose.Cells prend en charge les environnements .NET Framework et .NET Core.
 
-3. **Comment obtenir une licence d'essai gratuite pour Aspose.Cells ?**
-   - Visitez le [Site Web d'Aspose](https://releases.aspose.com/cells/net/) pour télécharger une version d'essai ou demander une licence temporaire.
+**Comment obtenir une licence d'essai gratuite pour Aspose.Cells ?**  
+Visitez le [Site Web d'Aspose](https://releases.aspose.com/cells/net/) pour télécharger une version d'essai ou demander une licence temporaire.
 
-4. **Quelles sont les limites de l’utilisation d’un essai gratuit ?**
-   - L'essai gratuit peut comporter des restrictions sur les fonctionnalités et la taille des fichiers, qui peuvent être débloquées avec une licence achetée.
+**Quelles sont les limites de l’utilisation d’un essai gratuit ?**  
+L'essai gratuit peut comporter des restrictions sur les fonctionnalités et la taille des fichiers, qui peuvent être débloquées avec une licence achetée.
 
-5. **Les slicers peuvent-ils gérer efficacement de grands ensembles de données dans Aspose.Cells ?**
-   - Oui, mais les performances dépendent de la complexité de votre jeu de données. Optimisez les plages de données pour de meilleurs résultats.
+**Les slicers peuvent-ils gérer efficacement de grands ensembles de données dans Aspose.Cells ?**  
+Oui, mais les performances dépendent de la complexité de votre jeu de données. Optimisez les plages de données pour de meilleurs résultats.
 
 ## Ressources
 

@@ -157,16 +157,22 @@ wb.save(outDir + "/ModifyPivotTableQuickStyle_out.xlsx");
 Door deze handleiding te volgen, hebt u geleerd hoe u uw Excel-rapporten kunt verbeteren met Aspose.Cells voor Java. Deze technieken zorgen voor helderheid en visuele aantrekkingskracht in uw datapresentaties, waardoor ze inzichtelijker en professioneler worden.
 **Volgende stappen:** Experimenteer door deze stijlen te integreren in uw eigen projecten of breid de functionaliteit uit met aanvullende aanpassingen die beschikbaar zijn in de Aspose.Cells-bibliotheek.
 ## FAQ-sectie
-1. **Hoe kan ik het lettertype en de kleur wijzigen?**
-   - Gebruik maken `style.getFont().setSize(int size)` om de lettergrootte aan te passen en de kleuren in te stellen.
-2. **Kan ik deze stijlen op meerdere draaitabellen tegelijk toepassen?**
-   - Ja, u kunt over alle draaitabellen in een werkblad itereren en de gewenste stijl programmatisch toepassen.
-3. **Wat zijn enkele best practices voor het beheren van grote Excel-bestanden met Aspose.Cells?**
-   - Laad alleen de noodzakelijke gegevens in het geheugen, gebruik streaming-API's indien beschikbaar en wis regelmatig ongebruikte objecten.
-4. **Is het mogelijk om opgemaakte Excel-bestanden te exporteren naar PDF of afbeeldingen?**
-   - Jazeker, Aspose.Cells ondersteunt het rechtstreeks exporteren van opgemaakte documenten naar formaten zoals PDF en afbeeldingsbestanden.
-5. **Kan ik styling in batchprocessen automatiseren?**
-   - Ja, het toepassen van stijlen op meerdere bestanden met Aspose.Cells is efficiënt met scripts, waardoor de productiviteit wordt verbeterd.
+
+**Hoe kan ik het lettertype en de kleur wijzigen?**  
+Gebruik maken `style.getFont().setSize(int size)` om de lettergrootte aan te passen en de kleuren in te stellen.
+
+**Kan ik deze stijlen op meerdere draaitabellen tegelijk toepassen?**  
+Ja, u kunt over alle draaitabellen in een werkblad itereren en de gewenste stijl programmatisch toepassen.
+
+**Wat zijn enkele best practices voor het beheren van grote Excel-bestanden met Aspose.Cells?**  
+Laad alleen de noodzakelijke gegevens in het geheugen, gebruik streaming-API's indien beschikbaar en wis regelmatig ongebruikte objecten.
+
+**Is het mogelijk om opgemaakte Excel-bestanden te exporteren naar PDF of afbeeldingen?**  
+Jazeker, Aspose.Cells ondersteunt het rechtstreeks exporteren van opgemaakte documenten naar formaten zoals PDF en afbeeldingsbestanden.
+
+**Kan ik styling in batchprocessen automatiseren?**  
+Ja, het toepassen van stijlen op meerdere bestanden met Aspose.Cells is efficiënt met scripts, waardoor de productiviteit wordt verbeterd.
+
 ## Bronnen
 - [Aspose.Cells-documentatie](https://reference.aspose.com/cells/java/)
 - [Download Aspose.Cells voor Java](https://releases.aspose.com/cells/java)

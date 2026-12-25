@@ -159,20 +159,20 @@ By following this guide, you now have the tools to create a custom calculation m
 
 ## FAQ Section
 
-1. **What is a Calculation Monitor?**
-   - A tool to control when Excel formulas are recalculated, enabling optimizations for specific cells or sheets.
+**What is a Calculation Monitor?**  
+A tool to control when Excel formulas are recalculated, enabling optimizations for specific cells or sheets.
 
-2. **How do I handle multiple cell interruptions?**
-   - Extend the `if` condition in `BeforeCalculate` to match additional cells using logical operators like `||`.
+**How do I handle multiple cell interruptions?**  
+Extend the `if` condition in `BeforeCalculate` to match additional cells using logical operators like `||`.
 
-3. **Can Aspose.Cells handle large workbooks efficiently?**
-   - Yes, with proper memory management and optimization techniques.
+**Can Aspose.Cells handle large workbooks efficiently?**  
+Yes, with proper memory management and optimization techniques.
 
-4. **Where can I find more examples of Aspose.Cells usage?**
-   - The [Aspose Documentation](https://reference.aspose.com/cells/net/) provides comprehensive guides and code samples.
+**Where can I find more examples of Aspose.Cells usage?**  
+The [Aspose Documentation](https://reference.aspose.com/cells/net/) provides comprehensive guides and code samples.
 
-5. **What if my license is not set up correctly?**
-   - Ensure your license file is referenced properly in your project, or request a temporary license for testing.
+**What if my license is not set up correctly?**  
+Ensure your license file is referenced properly in your project, or request a temporary license for testing.
 
 ## Resources
 - **Documentation**: [Aspose.Cells .NET Documentation](https://reference.aspose.com/cells/net/)

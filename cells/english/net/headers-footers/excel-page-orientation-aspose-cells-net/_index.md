@@ -164,16 +164,21 @@ To further explore Aspose.Cells capabilities, consider delving into advanced fea
 **Next Steps:** Experiment with different page settings and explore other functionalities provided by Aspose.Cells for .NET.
 
 ## FAQ Section
-1. **Can I change the orientation of multiple worksheets at once?**
-   - Yes, iterate over the `Worksheets` collection to modify each sheet individually.
-2. **What if I encounter an error during setup?**
-   - Verify your environment and package installations; refer to Aspose documentation for troubleshooting steps.
-3. **How do I ensure compatibility with different Excel versions?**
-   - Aspose.Cells supports a wide range of Excel formats. Test your files across multiple versions for assurance.
-4. **Is there support available if I run into issues?**
-   - Yes, visit the [Aspose Support Forum](https://forum.aspose.com/c/cells/9) for assistance from community experts and Aspose staff.
-5. **Can Aspose.Cells handle large Excel files efficiently?**
-   - It is optimized for performance; however, consider breaking down extremely large files for optimal processing speeds.
+
+**Can I change the orientation of multiple worksheets at once?**  
+Yes, iterate over the `Worksheets` collection to modify each sheet individually.
+
+**What if I encounter an error during setup?**  
+Verify your environment and package installations; refer to Aspose documentation for troubleshooting steps.
+
+**How do I ensure compatibility with different Excel versions?**  
+Aspose.Cells supports a wide range of Excel formats. Test your files across multiple versions for assurance.
+
+**Is there support available if I run into issues?**  
+Yes, visit the [Aspose Support Forum](https://forum.aspose.com/c/cells/9) for assistance from community experts and Aspose staff.
+
+**Can Aspose.Cells handle large Excel files efficiently?**  
+It is optimized for performance; however, consider breaking down extremely large files for optimal processing speeds.
 
 ## Resources
 For further information on using Aspose.Cells for .NET:

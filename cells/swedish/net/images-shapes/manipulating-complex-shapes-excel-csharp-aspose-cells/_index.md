@@ -142,16 +142,21 @@ Du har nu bemästrat hur du kan komma åt icke-primitiva former med hjälp av As
 Redo att dyka djupare? Försök att implementera dessa lösningar i dina projekt idag!
 
 ## FAQ-sektion
-1. **Vad är en icke-primitiv form i Excel?**
-   - Icke-primitiva former är komplex grafik utöver grundläggande geometriska former, vilket möjliggör invecklade mönster.
-2. **Hur hanterar jag stora Excel-filer med många former med hjälp av Aspose.Cells?**
-   - Optimera genom att bearbeta former i batcher och utnyttja Asposes cachningsfunktioner.
-3. **Kan icke-primitiva former redigeras efter att de har öppnats via Aspose.Cells?**
-   - Ja, du kan ändra egenskaper som storlek och position när de väl är öppnade.
-4. **Vad ska jag göra om min form inte känns igen som icke-primitiv?**
-   - Verifiera formtypen med hjälp av `AutoShapeType` och se till att den är korrekt definierad i Excel.
-5. **Finns det några begränsningar vid åtkomst till former med Aspose.Cells?**
-   - Även om Aspose.Cells är omfattande kan det ha begränsat stöd för mycket komplex eller anpassad grafik som skapats utanför standardverktyg.
+
+**Vad är en icke-primitiv form i Excel?**  
+Icke-primitiva former är komplex grafik utöver grundläggande geometriska former, vilket möjliggör invecklade mönster.
+
+**Hur hanterar jag stora Excel-filer med många former med hjälp av Aspose.Cells?**  
+Optimera genom att bearbeta former i batcher och utnyttja Asposes cachningsfunktioner.
+
+**Kan icke-primitiva former redigeras efter att de har öppnats via Aspose.Cells?**  
+Ja, du kan ändra egenskaper som storlek och position när de väl är öppnade.
+
+**Vad ska jag göra om min form inte känns igen som icke-primitiv?**  
+Verifiera formtypen med hjälp av `AutoShapeType` och se till att den är korrekt definierad i Excel.
+
+**Finns det några begränsningar vid åtkomst till former med Aspose.Cells?**  
+Även om Aspose.Cells är omfattande kan det ha begränsat stöd för mycket komplex eller anpassad grafik som skapats utanför standardverktyg.
 
 ## Resurser
 - [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/)

@@ -129,16 +129,21 @@ Trong hướng dẫn này, bạn đã học cách tải sổ làm việc Excel v
 Hãy cân nhắc khám phá các chức năng bổ sung như đọc, sửa đổi hoặc lưu tệp Excel ở nhiều định dạng khác nhau bằng Aspose.Cells.
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể sử dụng Aspose.Cells cho Java mà không cần giấy phép không?**
-   - Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí, nhưng có thể có một số hạn chế. Hãy cân nhắc việc mua giấy phép tạm thời hoặc thương mại để có đầy đủ chức năng.
-2. **Aspose.Cells còn hỗ trợ những định dạng tệp nào khác?**
-   - Bên cạnh các tệp Excel, Aspose.Cells hỗ trợ CSV, ODS và nhiều tệp khác. Tham khảo [tài liệu](https://reference.aspose.com/cells/java/) để biết thêm chi tiết.
-3. **Làm thế nào để xử lý hiệu quả các tập dữ liệu lớn trong Java bằng Aspose.Cells?**
-   - Phân bổ đủ bộ nhớ và cân nhắc xử lý dữ liệu thành nhiều phần hoặc từng đợt nhỏ hơn.
-4. **Có hỗ trợ cấu trúc XML tùy chỉnh khi xuất dữ liệu không?**
-   - Có, bạn có thể tùy chỉnh đầu ra XML theo nhu cầu bằng cách thao tác trên bảng tính và nội dung của nó trước khi xuất.
-5. **Tôi có thể nhận trợ giúp ở đâu nếu gặp vấn đề?**
-   - Để được hỗ trợ, hãy truy cập [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9) nơi bạn có thể đặt câu hỏi hoặc tìm giải pháp từ những người dùng khác.
+
+**Tôi có thể sử dụng Aspose.Cells cho Java mà không cần giấy phép không?**  
+Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí, nhưng có thể có một số hạn chế. Hãy cân nhắc việc mua giấy phép tạm thời hoặc thương mại để có đầy đủ chức năng.
+
+**Aspose.Cells còn hỗ trợ những định dạng tệp nào khác?**  
+Bên cạnh các tệp Excel, Aspose.Cells hỗ trợ CSV, ODS và nhiều tệp khác. Tham khảo [tài liệu](https://reference.aspose.com/cells/java/) để biết thêm chi tiết.
+
+**Làm thế nào để xử lý hiệu quả các tập dữ liệu lớn trong Java bằng Aspose.Cells?**  
+Phân bổ đủ bộ nhớ và cân nhắc xử lý dữ liệu thành nhiều phần hoặc từng đợt nhỏ hơn.
+
+**Có hỗ trợ cấu trúc XML tùy chỉnh khi xuất dữ liệu không?**  
+Có, bạn có thể tùy chỉnh đầu ra XML theo nhu cầu bằng cách thao tác trên bảng tính và nội dung của nó trước khi xuất.
+
+**Tôi có thể nhận trợ giúp ở đâu nếu gặp vấn đề?**  
+Để được hỗ trợ, hãy truy cập [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9) nơi bạn có thể đặt câu hỏi hoặc tìm giải pháp từ những người dùng khác.
 
 ## Tài nguyên
 - **Tài liệu**: Khám phá hướng dẫn chi tiết và tài liệu tham khảo API tại [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/java/).

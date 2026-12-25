@@ -163,20 +163,20 @@ Következő lépések? Kísérletezz különböző vonalkonfigurációkkal, és 
 
 ## GYIK szekció
 
-1. **Meg tudom változtatni a nyílhegyek színét?**
-   - Igen, a vonalak és a nyílfejek színét is testreszabhatja a következő beállítással: `SolidFill.Color`.
+**Meg tudom változtatni a nyílhegyek színét?**  
+Igen, a vonalak és a nyílfejek színét is testreszabhatja a következő beállítással: `SolidFill.Color`.
 
-2. **Hogyan adhatok hozzá több, különböző nyílhegyekkel rendelkező vonalat?**
-   - Adja hozzá az egyes sorokat a `worksheet.Shapes.AddLine` módszer, a nyílhegyek egyenkénti konfigurálása.
+**Hogyan adhatok hozzá több, különböző nyílhegyekkel rendelkező vonalat?**  
+Adja hozzá az egyes sorokat a `worksheet.Shapes.AddLine` módszer, a nyílhegyek egyenkénti konfigurálása.
 
-3. **Melyek a memóriakezelés legjobb gyakorlatai .NET-ben az Aspose.Cells használatakor?**
-   - Szüntesse meg az objektumokat, és hatékony fájlműveleteket használjon az erőforrás-felhasználás minimalizálása érdekében.
+**Melyek a memóriakezelés legjobb gyakorlatai .NET-ben az Aspose.Cells használatakor?**  
+Szüntesse meg az objektumokat, és hatékony fájlműveleteket használjon az erőforrás-felhasználás minimalizálása érdekében.
 
-4. **Lehetséges más alakzatokat is hozzáadni a vonalak mellett?**
-   - Abszolút! Az Aspose.Cells számos alakzatot támogat, beleértve a téglalapokat, ellipsziseket stb.
+**Lehetséges más alakzatokat is hozzáadni a vonalak mellett?**  
+Abszolút! Az Aspose.Cells számos alakzatot támogat, beleértve a téglalapokat, ellipsziseket stb.
 
-5. **Hogyan szerezhetek ideiglenes engedélyt értékelési célokra?**
-   - Látogassa meg a [Aspose oldal](https://purchase.aspose.com/temporary-license/) ideiglenes engedélyt kérni.
+**Hogyan szerezhetek ideiglenes engedélyt értékelési célokra?**  
+Látogassa meg a [Aspose oldal](https://purchase.aspose.com/temporary-license/) ideiglenes engedélyt kérni.
 
 ## Erőforrás
 

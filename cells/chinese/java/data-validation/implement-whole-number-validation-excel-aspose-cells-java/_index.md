@@ -162,16 +162,21 @@ tWorkbook.save(dataDir + "WNDValidation_out.xls", SaveFormat.EXCEL_97_TO_2003);
 下一步可能包括探索 Aspose.Cells 提供的其他类型的数据验证或将这些功能集成到更大的项目中。
 
 ## 常见问题解答部分
-1. **什么是 Aspose.Cells for Java？**
-   - 它是一个强大的库，无需安装 Microsoft Office 即可以编程方式管理 Excel 文件。
-2. **我如何测试 Aspose.Cells 功能？**
-   - 使用免费试用版来广泛探索和测试其功能。
-3. **我可以使用 Aspose.Cells 应用不同类型的验证吗？**
-   - 是的，除了整数验证，您还可以使用日期、列表、文本长度和自定义公式进行数据验证。
-4. **设置 Aspose.Cells 时有哪些常见问题？**
-   - 确保项目依赖项中包含正确的库版本。验证许可证文件（如果适用）是否已正确配置。
-5. **在哪里可以找到有关 Aspose.Cells 的更详细文档？**
-   - 访问 [Aspose.Cells for Java文档](https://reference.aspose.com/cells/java/) 以获得全面的指南和 API 参考。
+
+**什么是 Aspose.Cells for Java？**  
+它是一个强大的库，无需安装 Microsoft Office 即可以编程方式管理 Excel 文件。
+
+**我如何测试 Aspose.Cells 功能？**  
+使用免费试用版来广泛探索和测试其功能。
+
+**我可以使用 Aspose.Cells 应用不同类型的验证吗？**  
+是的，除了整数验证，您还可以使用日期、列表、文本长度和自定义公式进行数据验证。
+
+**设置 Aspose.Cells 时有哪些常见问题？**  
+确保项目依赖项中包含正确的库版本。验证许可证文件（如果适用）是否已正确配置。
+
+**在哪里可以找到有关 Aspose.Cells 的更详细文档？**  
+访问 [Aspose.Cells for Java文档](https://reference.aspose.com/cells/java/) 以获得全面的指南和 API 参考。
 
 ## 资源
 - **文档：** https://reference.aspose.com/cells/java/

@@ -182,20 +182,20 @@ Aspose.Cells for Java를 사용하여 일관된 테두리 스타일을 적용한
 
 ## FAQ 섹션
 
-1. **Aspose.Cells for Java는 무엇에 사용되나요?**
-   - Excel 스프레드시트를 프로그래밍 방식으로 관리하기 위한 라이브러리로, 파일 읽기, 쓰기, 변환 등의 기능을 제공합니다.
+**Aspose.Cells for Java는 무엇에 사용되나요?**  
+Excel 스프레드시트를 프로그래밍 방식으로 관리하기 위한 라이브러리로, 파일 읽기, 쓰기, 변환 등의 기능을 제공합니다.
 
-2. **HTML로 내보낼 때 일관된 스타일을 유지하려면 어떻게 해야 하나요?**
-   - 사용하세요 `HtmlSaveOptions` 테두리 스타일과 같은 특정 내보내기 설정을 구성하는 클래스입니다.
+**HTML로 내보낼 때 일관된 스타일을 유지하려면 어떻게 해야 하나요?**  
+사용하세요 `HtmlSaveOptions` 테두리 스타일과 같은 특정 내보내기 설정을 구성하는 클래스입니다.
 
-3. **Aspose.Cells는 대용량 Excel 파일을 효율적으로 처리할 수 있나요?**
-   - 네, 성능을 높이기 위해 설계되었지만 매우 큰 데이터 세트의 경우 JVM 메모리 설정을 조정해야 할 수도 있습니다.
+**Aspose.Cells는 대용량 Excel 파일을 효율적으로 처리할 수 있나요?**  
+네, 성능을 높이기 위해 설계되었지만 매우 큰 데이터 세트의 경우 JVM 메모리 설정을 조정해야 할 수도 있습니다.
 
-4. **Aspose.Cells for Java에 라이센스가 필요합니까?**
-   - 무료 체험판을 이용할 수 있으며, 장기 사용을 원할 경우 Aspose에서 임시 또는 전체 라이선스를 받을 수 있습니다.
+**Aspose.Cells for Java에 라이센스가 필요합니까?**  
+무료 체험판을 이용할 수 있으며, 장기 사용을 원할 경우 Aspose에서 임시 또는 전체 라이선스를 받을 수 있습니다.
 
-5. **Aspose.Cells for Java에 대한 자세한 정보는 어디에서 찾을 수 있나요?**
-   - 방문하세요 [Aspose 문서](https://reference.aspose.com/cells/java/) 포괄적인 가이드와 API 참조를 확인하세요.
+**Aspose.Cells for Java에 대한 자세한 정보는 어디에서 찾을 수 있나요?**  
+방문하세요 [Aspose 문서](https://reference.aspose.com/cells/java/) 포괄적인 가이드와 API 참조를 확인하세요.
 
 ## 자원
 - **선적 서류 비치**: 자세한 가이드를 살펴보세요 [Aspose의 참조 사이트](https://reference.aspose.com/cells/java/).

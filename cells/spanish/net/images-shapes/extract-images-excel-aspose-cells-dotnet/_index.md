@@ -110,16 +110,21 @@ Ya aprendió a extraer imágenes de hojas de cálculo de Excel con Aspose.Cells 
 **Llamada a la acción:** ¡Implementa esta solución en tus proyectos hoy!
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo extraigo imágenes de varias hojas de trabajo a la vez?**
-   - Recorra cada hoja de trabajo mediante un bucle y aplique la lógica de extracción a todas las imágenes encontradas.
-2. **¿Puedo extraer imágenes que no sean JPEG?**
-   - Sí, cambia el `ImageType` en `ImageOrPrintOptions` a formatos como PNG o BMP.
-3. **¿Qué pasa si mi archivo de Excel no contiene ninguna imagen?**
-   - Asegúrese de que la hoja de trabajo tenga imágenes incrustadas; de lo contrario, maneje los casos en los que no haya imágenes presentes.
-4. **¿Cómo configuro Aspose.Cells en Linux?**
-   - Siga pasos de instalación similares utilizando .NET Core y asegúrese de la compatibilidad con su distribución de Linux.
-5. **¿Cuál es la diferencia entre una licencia temporal y una comprada?**
-   - Una licencia temporal permite realizar pruebas por un tiempo limitado, mientras que una licencia comprada ofrece acceso completo.
+
+**¿Cómo extraigo imágenes de varias hojas de trabajo a la vez?**  
+Recorra cada hoja de trabajo mediante un bucle y aplique la lógica de extracción a todas las imágenes encontradas.
+
+**¿Puedo extraer imágenes que no sean JPEG?**  
+Sí, cambia el `ImageType` en `ImageOrPrintOptions` a formatos como PNG o BMP.
+
+**¿Qué pasa si mi archivo de Excel no contiene ninguna imagen?**  
+Asegúrese de que la hoja de trabajo tenga imágenes incrustadas; de lo contrario, maneje los casos en los que no haya imágenes presentes.
+
+**¿Cómo configuro Aspose.Cells en Linux?**  
+Siga pasos de instalación similares utilizando .NET Core y asegúrese de la compatibilidad con su distribución de Linux.
+
+**¿Cuál es la diferencia entre una licencia temporal y una comprada?**  
+Una licencia temporal permite realizar pruebas por un tiempo limitado, mientras que una licencia comprada ofrece acceso completo.
 
 ## Recursos
 - [Documentación de Aspose.Cells](https://reference.aspose.com/cells/net/)

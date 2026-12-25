@@ -128,20 +128,20 @@ Gotowy, aby wprowadzić swoją nową wiedzę w życie? Zacznij od wdrożenia tyc
 
 ## Sekcja FAQ
 
-1. **Czy mogę przekonwertować wiele tabel jednocześnie?**
-   - Tak, powtórz `ListObjects` zbieranie i stosowanie `ConvertToRange()` na każdym stole.
-   
-2. **Czy konwersja tabeli na zakres ma wpływ na istniejące formuły?**
-   - Formuły pozostają nienaruszone podczas przeliczania ich na podstawie nowej struktury zakresu.
+**Czy mogę przekonwertować wiele tabel jednocześnie?**  
+Tak, powtórz `ListObjects` zbieranie i stosowanie `ConvertToRange()` na każdym stole.
 
-3. **Jak efektywnie obsługiwać duże pliki Excela za pomocą Aspose.Cells?**
-   - Wykorzystuj techniki przesyłania strumieniowego i przetwarzania wsadowego, aby efektywnie zarządzać wykorzystaniem pamięci.
+**Czy konwersja tabeli na zakres ma wpływ na istniejące formuły?**  
+Formuły pozostają nienaruszone podczas przeliczania ich na podstawie nowej struktury zakresu.
 
-4. **Czy można przywrócić zakres do tabeli za pomocą Aspose.Cells?**
-   - Chociaż nie jest to bezpośrednio obsługiwane, można programowo odtworzyć strukturę tabeli, korzystając z dostępnych metod.
+**Jak efektywnie obsługiwać duże pliki Excela za pomocą Aspose.Cells?**  
+Wykorzystuj techniki przesyłania strumieniowego i przetwarzania wsadowego, aby efektywnie zarządzać wykorzystaniem pamięci.
 
-5. **Jakie są najczęstsze problemy występujące przy konwersji tabel na zakresy?**
-   - Przed konwersją upewnij się, że wszystkie dane w tabeli są spójnie sformatowane, aby uniknąć nieoczekiwanych wyników.
+**Czy można przywrócić zakres do tabeli za pomocą Aspose.Cells?**  
+Chociaż nie jest to bezpośrednio obsługiwane, można programowo odtworzyć strukturę tabeli, korzystając z dostępnych metod.
+
+**Jakie są najczęstsze problemy występujące przy konwersji tabel na zakresy?**  
+Przed konwersją upewnij się, że wszystkie dane w tabeli są spójnie sformatowane, aby uniknąć nieoczekiwanych wyników.
 
 ## Zasoby
 

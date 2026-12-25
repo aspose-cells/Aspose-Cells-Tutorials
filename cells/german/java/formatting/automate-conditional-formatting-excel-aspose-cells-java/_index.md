@@ -157,16 +157,21 @@ In diesem Tutorial haben Sie gelernt, wie Sie mit Aspose.Cells für Java bedingt
 Zu den nächsten Schritten gehören das Experimentieren mit verschiedenen Arten von Bedingungen und das Erkunden anderer Funktionen der Aspose.Cells-Bibliothek.
 
 ## FAQ-Bereich
-1. **Was ist Aspose.Cells für Java?** 
-   Eine leistungsstarke Bibliothek zur programmgesteuerten Verwaltung von Excel-Dateien in Java.
-2. **Kann ich mehrere Regeln zur bedingten Formatierung anwenden?**
-   Ja, Sie können beliebig viele Regeln hinzufügen, indem Sie `ConditionalFormattingCollection`.
-3. **Wie verarbeite ich große Datensätze mit Aspose.Cells?**
-   Optimieren Sie, indem Sie die Anzahl der angewendeten Bedingungen begrenzen und die Speichernutzung effektiv verwalten.
-4. **Fallen Kosten für die Nutzung von Aspose.Cells für Java an?**
-   Es ist zwar eine kostenlose Testversion verfügbar, für die langfristige Nutzung ist jedoch der Kauf einer Lizenz erforderlich.
-5. **Wo finde ich weitere Ressourcen zu Aspose.Cells für Java?**
-   Besuchen Sie die [offizielle Dokumentation](https://reference.aspose.com/cells/java/) und Support-Forum.
+
+**Was ist Aspose.Cells für Java?**  
+Eine leistungsstarke Bibliothek zur programmgesteuerten Verwaltung von Excel-Dateien in Java.
+
+**Kann ich mehrere Regeln zur bedingten Formatierung anwenden?**  
+Ja, Sie können beliebig viele Regeln hinzufügen, indem Sie `ConditionalFormattingCollection`.
+
+**Wie verarbeite ich große Datensätze mit Aspose.Cells?**  
+Optimieren Sie, indem Sie die Anzahl der angewendeten Bedingungen begrenzen und die Speichernutzung effektiv verwalten.
+
+**Fallen Kosten für die Nutzung von Aspose.Cells für Java an?**  
+Es ist zwar eine kostenlose Testversion verfügbar, für die langfristige Nutzung ist jedoch der Kauf einer Lizenz erforderlich.
+
+**Wo finde ich weitere Ressourcen zu Aspose.Cells für Java?**  
+Besuchen Sie die [offizielle Dokumentation](https://reference.aspose.com/cells/java/) und Support-Forum.
 
 ## Ressourcen
 - Dokumentation: [Aspose.Cells Java-Referenz](https://reference.aspose.com/cells/java/)

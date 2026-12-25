@@ -151,20 +151,20 @@ De volgende stappen omvatten het experimenteren met verschillende header-/voette
 
 ## FAQ-sectie
 
-1. **Kan ik deze methode in alle versies van .NET gebruiken?**
-   - Ja, maar zorg ervoor dat het compatibel is met uw versie van Aspose.Cells.
-   
-2. **Wat zijn de beperkingen qua bestandsgrootte voor afbeeldingen?**
-   - Er zijn geen strikte limieten, maar grotere afbeeldingen kunnen de prestaties beïnvloeden.
+**Kan ik deze methode in alle versies van .NET gebruiken?**  
+Ja, maar zorg ervoor dat het compatibel is met uw versie van Aspose.Cells.
 
-3. **Hoe voeg ik een afbeelding toe aan de voettekst in plaats van aan de koptekst?**
-   - Gebruik `SetFooterPicture` en verwante methoden op vergelijkbare wijze.
+**Wat zijn de beperkingen qua bestandsgrootte voor afbeeldingen?**  
+Er zijn geen strikte limieten, maar grotere afbeeldingen kunnen de prestaties beïnvloeden.
 
-4. **Is het mogelijk om dit proces voor meerdere vellen te automatiseren?**
-   - Ja, doorloop de verzameling werkbladen van de werkmap.
+**Hoe voeg ik een afbeelding toe aan de voettekst in plaats van aan de koptekst?**  
+Gebruik `SetFooterPicture` en verwante methoden op vergelijkbare wijze.
 
-5. **Wat moet ik doen als mijn afbeelding niet correct wordt weergegeven?**
-   - Controleer het pad nogmaals en zorg ervoor dat uw byte-array niet leeg of beschadigd is.
+**Is het mogelijk om dit proces voor meerdere vellen te automatiseren?**  
+Ja, doorloop de verzameling werkbladen van de werkmap.
+
+**Wat moet ik doen als mijn afbeelding niet correct wordt weergegeven?**  
+Controleer het pad nogmaals en zorg ervoor dat uw byte-array niet leeg of beschadigd is.
 
 ## Bronnen
 

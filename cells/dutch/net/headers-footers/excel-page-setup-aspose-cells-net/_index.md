@@ -137,20 +137,20 @@ Klaar om deze kennis in de praktijk te brengen? Implementeer deze technieken van
 
 ## FAQ-sectie
 
-1. **Wat zijn de vereisten voor het gebruik van Aspose.Cells?**
-   - U moet .NET geïnstalleerd hebben en over basiskennis van C# beschikken.
+**Wat zijn de vereisten voor het gebruik van Aspose.Cells?**  
+U moet .NET geïnstalleerd hebben en over basiskennis van C# beschikken.
 
-2. **Hoe kan ik een gratis proeflicentie voor Aspose.Cells verkrijgen?**
-   - Bezoek [Aspose's gratis proefpagina](https://releases.aspose.com/cells/net/).
+**Hoe kan ik een gratis proeflicentie voor Aspose.Cells verkrijgen?**  
+Bezoek [Aspose's gratis proefpagina](https://releases.aspose.com/cells/net/).
 
-3. **Kan ik aangepaste papierformaten instellen met Aspose.Cells?**
-   - Ja, door aangepaste afmetingen op te geven in de `PageSetup` eigenschappen.
+**Kan ik aangepaste papierformaten instellen met Aspose.Cells?**  
+Ja, door aangepaste afmetingen op te geven in de `PageSetup` eigenschappen.
 
-4. **Wat zijn enkele veelvoorkomende problemen bij het instellen van pagina-afmetingen?**
-   - Zorg ervoor dat uw werkmap niet vergrendeld of beschadigd is en dat u over een geldige licentie beschikt.
+**Wat zijn enkele veelvoorkomende problemen bij het instellen van pagina-afmetingen?**  
+Zorg ervoor dat uw werkmap niet vergrendeld of beschadigd is en dat u over een geldige licentie beschikt.
 
-5. **Hoe verwerkt Aspose.Cells grote Excel-bestanden?**
-   - Het geheugen wordt efficiënt beheerd, waardoor ook omvangrijke documenten soepel kunnen worden verwerkt.
+**Hoe verwerkt Aspose.Cells grote Excel-bestanden?**  
+Het geheugen wordt efficiënt beheerd, waardoor ook omvangrijke documenten soepel kunnen worden verwerkt.
 
 ## Bronnen
 - [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/)

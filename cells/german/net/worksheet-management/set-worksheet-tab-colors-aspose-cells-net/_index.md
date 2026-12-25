@@ -134,20 +134,20 @@ Sie haben gelernt, wie Sie Excel-Arbeitsmappen mit Aspose.Cells für .NET öffne
 
 ## FAQ-Bereich
 
-1. **F: Wie lege ich Registerkartenfarben für mehrere Arbeitsblätter fest?**
-   - A: Schleife durch die `Worksheets` Sammlung und wenden Sie Farben einzeln anhand ihres Index oder Namens an.
+**Wie lege ich Registerkartenfarben für mehrere Arbeitsblätter fest?**  
+Schleife durch die `Worksheets` Sammlung und wenden Sie Farben einzeln anhand ihres Index oder Namens an.
 
-2. **F: Kann ich jede beliebige Farbe verwenden oder gibt es Einschränkungen?**
-   - A: Sie können jede verfügbare Farbe verwenden in `System.Drawing.Color`, achten Sie jedoch auf einen guten Kontrast, um die Lesbarkeit zu gewährleisten.
+**Kann ich jede beliebige Farbe verwenden oder gibt es Einschränkungen?**  
+Sie können jede verfügbare Farbe verwenden in `System.Drawing.Color`, achten Sie jedoch auf einen guten Kontrast, um die Lesbarkeit zu gewährleisten.
 
-3. **F: Was ist, wenn meine Excel-Datei passwortgeschützt ist?**
-   - A: Verwenden Sie die Entschlüsselungsmethoden von Aspose.Cells, um die Arbeitsmappe zu öffnen, bevor Sie Vorgänge ausführen.
+**Was ist, wenn meine Excel-Datei passwortgeschützt ist?**  
+Verwenden Sie die Entschlüsselungsmethoden von Aspose.Cells, um die Arbeitsmappe zu öffnen, bevor Sie Vorgänge ausführen.
 
-4. **F: Wie gehe ich effizient mit großen Excel-Dateien um?**
-   - A: Laden Sie nur die erforderlichen Arbeitsblätter und entsorgen Sie Objekte umgehend, um die Speichernutzung effektiv zu verwalten.
+**Wie gehe ich effizient mit großen Excel-Dateien um?**  
+Laden Sie nur die erforderlichen Arbeitsblätter und entsorgen Sie Objekte umgehend, um die Speichernutzung effektiv zu verwalten.
 
-5. **F: Gibt es Alternativen zum manuellen Festlegen der Registerkartenfarben?**
-   - A: Obwohl Aspose.Cells dies nicht automatisiert, können Sie die Farbeinstellungen basierend auf bestimmten Kriterien oder Metadaten in Ihrer Arbeitsmappe skripten.
+**Gibt es Alternativen zum manuellen Festlegen der Registerkartenfarben?**  
+Obwohl Aspose.Cells dies nicht automatisiert, können Sie die Farbeinstellungen basierend auf bestimmten Kriterien oder Metadaten in Ihrer Arbeitsmappe skripten.
 
 ## Ressourcen
 - **Dokumentation:** [Aspose.Cells für .NET-Referenz](https://reference.aspose.com/cells/net/)

@@ -163,17 +163,18 @@ Sonraki adımlar arasında Aspose.Cells'in daha fazla özelliğini keşfetmek ve
 **Bu çözümü uygulamaya çalışın** Bugün projenize katılın ve küresel veri kümelerini yönetmenin kolaylığını deneyimleyin!
 
 ## SSS Bölümü
-1. **Nedir? `CultureInfo`?**
-   - Tarih-saat ayrıştırması için kritik öneme sahip, kültürlere özgü biçimlendirme bilgisi sağlayan bir .NET sınıfıdır.
 
-2. **Aspose.Cells'i diğer programlama dilleriyle birlikte kullanabilir miyim?**
-   - Evet, Aspose.Cells Java, Python vb. dahil olmak üzere birden fazla platformu ve dili destekler.
+**Nedir? `CultureInfo`?**  
+Tarih-saat ayrıştırması için kritik öneme sahip, kültürlere özgü biçimlendirme bilgisi sağlayan bir .NET sınıfıdır.
 
-3. **Aspose.Cells'de farklı yerel ayarları nasıl idare edebilirim?**
-   - Yapılandır `CultureInfo` gösterildiği gibi yerel tarih biçimlerini yönetmek için.
+**Aspose.Cells'i diğer programlama dilleriyle birlikte kullanabilir miyim?**  
+Evet, Aspose.Cells Java, Python vb. dahil olmak üzere birden fazla platformu ve dili destekler.
 
-4. **Aynı anda işleyebileceğim çalışma kitabı sayısında bir sınırlama var mı?**
-   - Büyük sayıların işlenmesi toplu işlem ve bellek optimizasyon teknikleri kullanılarak yönetilmelidir.
+**Aspose.Cells'de farklı yerel ayarları nasıl idare edebilirim?**  
+Yapılandır `CultureInfo` gösterildiği gibi yerel tarih biçimlerini yönetmek için.
 
-5. **Aspose.Cells hakkında daha fazla kaynağı nerede bulabilirim?**
-   - Ziyaret edin [resmi belgeler](https://reference.aspose.com/cells/net/) kapsamlı kılavuzlar ve API referansları için.
+**Aynı anda işleyebileceğim çalışma kitabı sayısında bir sınırlama var mı?**  
+Büyük sayıların işlenmesi toplu işlem ve bellek optimizasyon teknikleri kullanılarak yönetilmelidir.
+
+**Aspose.Cells hakkında daha fazla kaynağı nerede bulabilirim?**  
+Ziyaret edin [resmi belgeler](https://reference.aspose.com/cells/net/) kapsamlı kılavuzlar ve API referansları için.

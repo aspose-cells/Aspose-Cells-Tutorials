@@ -139,16 +139,20 @@ Próbálja meg megvalósítani a megoldást a következő projektjében, és tá
 
 ## GYIK szekció
 
-1. **Hogyan telepíthetem az Aspose.Cells for .NET-et?**
-   - Telepítés a NuGet segítségével a megadott parancsok használatával.
-2. **Testreszabhatom a nyomtatási beállításokat az oldalsorrenden túl is?**
-   - Igen, az Aspose.Cells széleskörű testreszabási lehetőségeket kínál, beleértve a margókat, a tájolást és a méretezést.
-3. **Milyen gyakori problémák merülnek fel az oldalsorrend beállításakor?**
-   - A hibák elkerülése érdekében ügyeljen a helyes fájlelérési utak és könyvtártelepítések beállítására.
-4. **Van-e teljesítménybeli hatása az Aspose.Cells használatának nagy fájlok esetén?**
-   - A megfelelő erőforrás-gazdálkodás minimalizálhatja a teljesítményre gyakorolt potenciális hatásokat.
-5. **Hol találok további forrásokat az Aspose.Cells funkcióiról?**
-   - Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/net/) részletes útmutatókért és API-referenciákért.
+**Hogyan telepíthetem az Aspose.Cells for .NET-et?**  
+Telepítés a NuGet segítségével a megadott parancsok használatával.
+
+**Testreszabhatom a nyomtatási beállításokat az oldalsorrenden túl is?**  
+Igen, az Aspose.Cells széleskörű testreszabási lehetőségeket kínál, beleértve a margókat, a tájolást és a méretezést.
+
+**Milyen gyakori problémák merülnek fel az oldalsorrend beállításakor?**  
+A hibák elkerülése érdekében ügyeljen a helyes fájlelérési utak és könyvtártelepítések beállítására.
+
+**Van-e teljesítménybeli hatása az Aspose.Cells használatának nagy fájlok esetén?**  
+A megfelelő erőforrás-gazdálkodás minimalizálhatja a teljesítményre gyakorolt potenciális hatásokat.
+
+**Hol találok további forrásokat az Aspose.Cells funkcióiról?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/net/) részletes útmutatókért és API-referenciákért.
 
 ## Erőforrás
 - **Dokumentáció**: [Ismerkedjen meg az Aspose.Cells .NET dokumentációjával](https://reference.aspose.com/cells/net/)

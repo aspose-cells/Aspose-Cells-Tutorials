@@ -124,16 +124,21 @@ Tworzenie i optymalizacja plików Excel za pomocą Aspose.Cells dla .NET może z
 Gotowy, żeby spróbować? Wdróż te techniki w swoich projektach już dziś!
 
 ## Sekcja FAQ
-1. **Jak zainstalować Aspose.Cells dla .NET?**
-   - Użyj .NET CLI lub Menedżera pakietów zgodnie z opisem.
-2. **Czy mogę tworzyć pliki Excela bez problemów licencyjnych?**
-   - Zacznij od bezpłatnego okresu próbnego i w razie potrzeby złóż wniosek o tymczasową licencję.
-3. **Czy można tworzyć pliki Excela szybciej?**
-   - Tak, poprzez optymalizację wykorzystania pamięci i ewentualne wykorzystanie przetwarzania równoległego.
-4. **Jakie są najczęstsze błędy przy tworzeniu plików Excela?**
-   - Upewnij się, że ścieżki są poprawne i zasoby są właściwie zarządzane.
-5. **Gdzie mogę znaleźć więcej materiałów na temat Aspose.Cells?**
-   - Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/cells/net/) aby uzyskać szczegółowe wskazówki i przykłady.
+
+**Jak zainstalować Aspose.Cells dla .NET?**  
+Użyj .NET CLI lub Menedżera pakietów zgodnie z opisem.
+
+**Czy mogę tworzyć pliki Excela bez problemów licencyjnych?**  
+Zacznij od bezpłatnego okresu próbnego i w razie potrzeby złóż wniosek o tymczasową licencję.
+
+**Czy można tworzyć pliki Excela szybciej?**  
+Tak, poprzez optymalizację wykorzystania pamięci i ewentualne wykorzystanie przetwarzania równoległego.
+
+**Jakie są najczęstsze błędy przy tworzeniu plików Excela?**  
+Upewnij się, że ścieżki są poprawne i zasoby są właściwie zarządzane.
+
+**Gdzie mogę znaleźć więcej materiałów na temat Aspose.Cells?**  
+Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/cells/net/) aby uzyskać szczegółowe wskazówki i przykłady.
 
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

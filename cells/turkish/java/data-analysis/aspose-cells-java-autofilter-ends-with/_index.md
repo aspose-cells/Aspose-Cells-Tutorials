@@ -132,16 +132,20 @@ Otomasyon becerilerinizi daha da ileri götürmeye hazır mısınız? Belgelere 
 
 ## SSS Bölümü
 
-1. **Java için Aspose.Cells'i nasıl kullanmaya başlarım?** 
-   Maven veya Gradle kullanarak kütüphane bağımlılığını ekleyin, ardından Aspose'dan lisans alın.
-2. **Birden fazla filtreyi aynı anda uygulayabilir miyim?**
-   Evet, veri kümenizi daha da daraltmak için farklı filtre kriterlerini zincirleyin.
-3. **Verilerim beklendiği gibi filtrelenmezse ne olur?**
-   Aralığınızın doğru ayarlandığından ve metnin büyük/küçük harf duyarlılığıyla tam olarak eşleştiğinden emin olun.
-4. **Aspose.Cells büyük ölçekli uygulamalar için uygun mudur?**
-   Kesinlikle! Sağlamlık için tasarlanmıştır ve bu da onu kurumsal çözümler için ideal hale getirir.
-5. **Otomatik filtrelerin kullanımına ilişkin daha fazla örneği nerede bulabilirim?**
-   Gelişmiş kullanım örnekleri ve kod örnekleri için resmi belgeleri ve topluluk forumlarını inceleyin.
+**Java için Aspose.Cells'i nasıl kullanmaya başlarım?**  
+Maven veya Gradle kullanarak kütüphane bağımlılığını ekleyin, ardından Aspose'dan lisans alın.
+
+**Birden fazla filtreyi aynı anda uygulayabilir miyim?**  
+Evet, veri kümenizi daha da daraltmak için farklı filtre kriterlerini zincirleyin.
+
+**Verilerim beklendiği gibi filtrelenmezse ne olur?**  
+Aralığınızın doğru ayarlandığından ve metnin büyük/küçük harf duyarlılığıyla tam olarak eşleştiğinden emin olun.
+
+**Aspose.Cells büyük ölçekli uygulamalar için uygun mudur?**  
+Kesinlikle! Sağlamlık için tasarlanmıştır ve bu da onu kurumsal çözümler için ideal hale getirir.
+
+**Otomatik filtrelerin kullanımına ilişkin daha fazla örneği nerede bulabilirim?**  
+Gelişmiş kullanım örnekleri ve kod örnekleri için resmi belgeleri ve topluluk forumlarını inceleyin.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/java/)

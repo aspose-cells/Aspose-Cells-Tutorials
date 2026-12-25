@@ -171,16 +171,20 @@ Le animamos a que intente implementar esta solución en sus proyectos. Si tiene 
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es un proveedor de transmisión personalizado?**
-   - Un componente que administra flujos de archivos durante los procesos de exportación de datos, lo que permite la personalización de rutas y la gestión del ciclo de vida.
-2. **¿Cómo configuro Aspose.Cells para .NET?**
-   - Instálelo a través del Administrador de paquetes NuGet o la CLI de .NET y luego configure su proyecto con la licencia necesaria.
-3. **¿Puedo usar Aspose.Cells para exportar formatos distintos a HTML?**
-   - Sí, admite múltiples formatos como PDF y CSV.
-4. **¿Cuáles son algunos problemas comunes al utilizar proveedores de transmisión personalizados?**
-   - Errores como `DirectoryNotFoundException` o pueden ocurrir excepciones de acceso a archivos si las rutas no están configuradas correctamente.
-5. **¿Dónde puedo encontrar más recursos sobre Aspose.Cells .NET?**
-   - Comprueba el [documentación oficial](https://reference.aspose.com/cells/net/) y foros de soporte para guías completas y asistencia de la comunidad.
+**¿Qué es un proveedor de transmisión personalizado?**  
+Un componente que administra flujos de archivos durante los procesos de exportación de datos, lo que permite la personalización de rutas y la gestión del ciclo de vida.
+
+**¿Cómo configuro Aspose.Cells para .NET?**  
+Instálelo a través del Administrador de paquetes NuGet o la CLI de .NET y luego configure su proyecto con la licencia necesaria.
+
+**¿Puedo usar Aspose.Cells para exportar formatos distintos a HTML?**  
+Sí, admite múltiples formatos como PDF y CSV.
+
+**¿Cuáles son algunos problemas comunes al utilizar proveedores de transmisión personalizados?**  
+Errores como `DirectoryNotFoundException` o pueden ocurrir excepciones de acceso a archivos si las rutas no están configuradas correctamente.
+
+**¿Dónde puedo encontrar más recursos sobre Aspose.Cells .NET?**  
+Comprueba el [documentación oficial](https://reference.aspose.com/cells/net/) y foros de soporte para guías completas y asistencia de la comunidad.
 
 ## Recursos
 

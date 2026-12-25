@@ -132,16 +132,21 @@ Den här guiden hjälper dig att rendera kalkylblad med anpassade standardtecken
 **Nästa steg:** Implementera dessa metoder i ett verkligt scenario inom din organisation för att uppleva fördelarna på nära håll.
 
 ## FAQ-sektion
-1. **Vad är Aspose.Cells .NET?**
-   - Ett kraftfullt bibliotek för att hantera kalkylblad, vilket gör det möjligt för utvecklare att läsa, skriva och manipulera Excel-filer programmatiskt.
-2. **Hur hanterar jag saknade teckensnitt i min kalkylbladsrendering?**
-   - Ställ in ett standardteckensnitt med hjälp av `DefaultFont` fastighet i `ImageOrPrintOptions`, vilket säkerställer en konsekvent textvisning.
-3. **Kan Aspose.Cells även rendera PDF-filer?**
-   - Ja, den stöder olika utdataformat, inklusive PDF, Excel-filer och bilder.
-4. **Vilka är några bästa metoder för att optimera prestanda med Aspose.Cells?**
-   - Använd effektiva minneshanteringsmetoder och justera renderingsalternativ för att balansera kvalitet och prestanda.
-5. **Var kan jag hitta fler resurser om hur man använder Aspose.Cells .NET?**
-   - Besök [Aspose-dokumentation](https://reference.aspose.com/cells/net/) för omfattande guider och exempel.
+
+**Vad är Aspose.Cells .NET?**  
+Ett kraftfullt bibliotek för att hantera kalkylblad, vilket gör det möjligt för utvecklare att läsa, skriva och manipulera Excel-filer programmatiskt.
+
+**Hur hanterar jag saknade teckensnitt i min kalkylbladsrendering?**  
+Ställ in ett standardteckensnitt med hjälp av `DefaultFont` fastighet i `ImageOrPrintOptions`, vilket säkerställer en konsekvent textvisning.
+
+**Kan Aspose.Cells även rendera PDF-filer?**  
+Ja, den stöder olika utdataformat, inklusive PDF, Excel-filer och bilder.
+
+**Vilka är några bästa metoder för att optimera prestanda med Aspose.Cells?**  
+Använd effektiva minneshanteringsmetoder och justera renderingsalternativ för att balansera kvalitet och prestanda.
+
+**Var kan jag hitta fler resurser om hur man använder Aspose.Cells .NET?**  
+Besök [Aspose-dokumentation](https://reference.aspose.com/cells/net/) för omfattande guider och exempel.
 
 ## Resurser
 - **Dokumentation**: [Aspose.Cells för .NET-dokumentation](https://reference.aspose.com/cells/net/)

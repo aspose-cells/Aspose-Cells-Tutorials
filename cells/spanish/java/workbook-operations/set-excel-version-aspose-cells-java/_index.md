@@ -142,16 +142,21 @@ Aprendió a configurar la versión de un documento en un archivo de Excel con As
 - Explora la completa [Documentación de Aspose.Cells](https://reference.aspose.com/cells/java/) para más funciones.
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.Cells para Java?**
-   - Una biblioteca robusta para administrar archivos Excel en aplicaciones Java, que admite una amplia gama de formatos y funciones.
-2. **¿Puedo usar Aspose.Cells sin una conexión a Internet?**
-   - Sí, una vez instalado, se ejecuta localmente en su sistema.
-3. **¿Cómo manejo archivos grandes de Excel con Aspose.Cells?**
-   - Optimice el uso de la memoria procesando datos en fragmentos o utilizando API de transmisión disponibles en versiones más nuevas.
-4. **¿Cuáles son los beneficios de configurar propiedades de documentos como el control de versiones?**
-   - Ayuda a mantener la coherencia y la trazabilidad en múltiples documentos, lo que resulta especialmente útil para proyectos colaborativos.
-5. **¿Hay algún costo por utilizar Aspose.Cells para Java?**
-   - Hay una prueba gratuita disponible, pero se requiere una licencia para su uso en producción.
+
+**¿Qué es Aspose.Cells para Java?**  
+Una biblioteca robusta para administrar archivos Excel en aplicaciones Java, que admite una amplia gama de formatos y funciones.
+
+**¿Puedo usar Aspose.Cells sin una conexión a Internet?**  
+Sí, una vez instalado, se ejecuta localmente en su sistema.
+
+**¿Cómo manejo archivos grandes de Excel con Aspose.Cells?**  
+Optimice el uso de la memoria procesando datos en fragmentos o utilizando API de transmisión disponibles en versiones más nuevas.
+
+**¿Cuáles son los beneficios de configurar propiedades de documentos como el control de versiones?**  
+Ayuda a mantener la coherencia y la trazabilidad en múltiples documentos, lo que resulta especialmente útil para proyectos colaborativos.
+
+**¿Hay algún costo por utilizar Aspose.Cells para Java?**  
+Hay una prueba gratuita disponible, pero se requiere una licencia para su uso en producción.
 
 ## Recursos
 - [Documentación de Aspose.Cells](https://reference.aspose.com/cells/java/)

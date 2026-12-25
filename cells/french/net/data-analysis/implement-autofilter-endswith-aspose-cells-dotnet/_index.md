@@ -130,16 +130,21 @@ Vous savez maintenant comment implémenter le filtre automatique Excel « EndsW
 Dans les prochaines étapes, expérimentez différents critères de filtrage ou intégrez cette fonctionnalité dans des applications plus volumineuses pour voir comment elle peut rationaliser vos flux de travail.
 
 ## Section FAQ
-1. **Puis-je utiliser le filtre automatique pour d’autres colonnes que la première ?**
-   - Oui ! Ajustez l'index de la colonne dans `worksheet.AutoFilter.Custom(0,...)` par conséquent.
-2. **Comment appliquer plusieurs critères de filtrage simultanément ?**
-   - Utilisez le `Add` méthode pour combiner différents filtres à l'aide d'opérateurs logiques comme ET/OU.
-3. **Que faire si mon ensemble de données est exceptionnellement volumineux ?**
-   - Envisagez de traiter les données par blocs ou d’optimiser votre logique de filtrage pour les performances.
-4. **Aspose.Cells est-il gratuit à utiliser ?**
-   - Un essai gratuit est disponible, mais l'accès à toutes les fonctionnalités nécessite une licence.
-5. **Puis-je appliquer des filtres sans connaître la longueur exacte de la chaîne ?**
-   - Le filtre automatique est conçu pour fonctionner avec des critères spécifiques tels que « EndsWith », assurez-vous donc que vos critères correspondent aux modèles de données attendus.
+
+**Puis-je utiliser le filtre automatique pour d’autres colonnes que la première ?**  
+Oui ! Ajustez l'index de la colonne dans `worksheet.AutoFilter.Custom(0,...)` par conséquent.
+
+**Comment appliquer plusieurs critères de filtrage simultanément ?**  
+Utilisez le `Add` méthode pour combiner différents filtres à l'aide d'opérateurs logiques comme ET/OU.
+
+**Que faire si mon ensemble de données est exceptionnellement volumineux ?**  
+Envisagez de traiter les données par blocs ou d’optimiser votre logique de filtrage pour les performances.
+
+**Aspose.Cells est-il gratuit à utiliser ?**  
+Un essai gratuit est disponible, mais l'accès à toutes les fonctionnalités nécessite une licence.
+
+**Puis-je appliquer des filtres sans connaître la longueur exacte de la chaîne ?**  
+Le filtre automatique est conçu pour fonctionner avec des critères spécifiques tels que « EndsWith », assurez-vous donc que vos critères correspondent aux modèles de données attendus.
 
 ## Ressources
 Pour une exploration et un soutien plus approfondis :

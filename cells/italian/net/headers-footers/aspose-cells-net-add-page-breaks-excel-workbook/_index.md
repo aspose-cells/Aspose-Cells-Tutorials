@@ -153,16 +153,22 @@ Ora hai imparato ad aggiungere interruzioni di pagina nelle cartelle di lavoro d
 Esplora ulteriormente sperimentando altre funzionalità offerte da Aspose.Cells, come la manipolazione di grafici o calcoli di formule complesse.
 **invito all'azione**: Prova a implementare queste soluzioni nei tuoi progetti per vedere la differenza che possono fare!
 ## Sezione FAQ
-1. **Che cos'è Aspose.Cells per .NET?**
-   - Una potente libreria che fornisce funzionalità complete di gestione dei file Excel all'interno delle applicazioni .NET.
-2. **Come posso acquisire una licenza per Aspose.Cells?**
-   - Ottieni una prova gratuita o acquista una licenza tramite i link forniti nella sezione risorse.
-3. **Posso usare Aspose.Cells con diverse versioni di .NET?**
-   - Sì, supporta sia le applicazioni .NET Framework che .NET Core.
-4. **Quali sono alcuni problemi comuni quando si aggiungono interruzioni di pagina?**
-   - Riferimenti di cella errati o mancanza di autorizzazioni nella directory di output possono causare errori.
-5. **Come posso ottimizzare le prestazioni utilizzando Aspose.Cells?**
-   - Utilizzare pratiche di gestione della memoria, ridurre al minimo le dimensioni dei file salvando solo i dati necessari e ricorrere alle operazioni in blocco ove possibile.
+
+**Che cos'è Aspose.Cells per .NET?**  
+Una potente libreria che fornisce funzionalità complete di gestione dei file Excel all'interno delle applicazioni .NET.
+
+**Come posso acquisire una licenza per Aspose.Cells?**  
+Ottieni una prova gratuita o acquista una licenza tramite i link forniti nella sezione risorse.
+
+**Posso usare Aspose.Cells con diverse versioni di .NET?**  
+Sì, supporta sia le applicazioni .NET Framework che .NET Core.
+
+**Quali sono alcuni problemi comuni quando si aggiungono interruzioni di pagina?**  
+Riferimenti di cella errati o mancanza di autorizzazioni nella directory di output possono causare errori.
+
+**Come posso ottimizzare le prestazioni utilizzando Aspose.Cells?**  
+Utilizzare pratiche di gestione della memoria, ridurre al minimo le dimensioni dei file salvando solo i dati necessari e ricorrere alle operazioni in blocco ove possibile.
+
 ## Risorse
 - [Documentazione](https://reference.aspose.com/cells/net/)
 - [Scarica Aspose.Cells per .NET](https://releases.aspose.com/cells/net/)

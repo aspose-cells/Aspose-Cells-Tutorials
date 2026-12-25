@@ -126,16 +126,21 @@ Ebben az oktatóanyagban bemutattuk, hogyan lehet kinyerni és menteni egy ODS h
 Készen állsz kipróbálni? Merülj el a dokumentációban, és kezdd el a megvalósítást!
 
 ## GYIK szekció
-1. **Mire használják az Aspose.Cells for .NET-et?**
-   - Ez egy könyvtár táblázatkezelő fájlok létrehozásához, kezeléséhez és konvertálásához .NET alkalmazásokban.
-2. **Használhatom az Aspose.Cells-t különböző fájlformátumokkal?**
-   - Igen, különféle formátumokat támogat, beleértve az XLSX-et, CSV-t, ODS-t és egyebeket.
-3. **Vannak-e költségek az Aspose.Cells használatának?**
-   - Ingyenes próbaverzióval kezdheted; teljes hozzáféréshez vásárlás vagy ideiglenes licencek állnak rendelkezésre.
-4. **Hogyan kezelhetek hatékonyan nagy fájlokat .NET-ben az Aspose.Cells segítségével?**
-   - Használjon memóriahatékony technikákat, például az objektumok és streamek megfelelő megsemmisítését.
-5. **A háttereken kívül a táblázat más részeiből is kinyerhetek képeket?**
-   - Igen, az Aspose.Cells lehetővé teszi a cellákba ágyazott vagy diagramok részeként használt képek kinyerését.
+
+**Mire használják az Aspose.Cells for .NET-et?**  
+Ez egy könyvtár táblázatkezelő fájlok létrehozásához, kezeléséhez és konvertálásához .NET alkalmazásokban.
+
+**Használhatom az Aspose.Cells-t különböző fájlformátumokkal?**  
+Igen, különféle formátumokat támogat, beleértve az XLSX-et, CSV-t, ODS-t és egyebeket.
+
+**Vannak-e költségek az Aspose.Cells használatának?**  
+Ingyenes próbaverzióval kezdheted; teljes hozzáféréshez vásárlás vagy ideiglenes licencek állnak rendelkezésre.
+
+**Hogyan kezelhetek hatékonyan nagy fájlokat .NET-ben az Aspose.Cells segítségével?**  
+Használjon memóriahatékony technikákat, például az objektumok és streamek megfelelő megsemmisítését.
+
+**A háttereken kívül a táblázat más részeiből is kinyerhetek képeket?**  
+Igen, az Aspose.Cells lehetővé teszi a cellákba ágyazott vagy diagramok részeként használt képek kinyerését.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

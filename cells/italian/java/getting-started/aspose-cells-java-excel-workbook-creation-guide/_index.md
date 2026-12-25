@@ -129,16 +129,21 @@ Seguendo questa guida, hai imparato a creare e gestire cartelle di lavoro di Exc
 **Prossimi passi:** Sperimenta le diverse funzionalità di Aspose.Cells per migliorare ulteriormente le tue applicazioni.
 
 ## Sezione FAQ (H2)
-1. **Come posso risolvere gli errori di salvataggio della cartella di lavoro?**
-   - Assicurarsi che la directory di output esista e disponga dei permessi di scrittura.
-2. **Posso utilizzare intervalli denominati su più fogli?**
-   - Sì, definisci l'intervallo utilizzando i nomi dei fogli in `setRefersTo` metodo.
-3. **Qual è il modo migliore per gestire file Excel di grandi dimensioni con Aspose.Cells?**
-   - Utilizzare API di streaming o elaborare i dati in blocchi per ridurre al minimo l'utilizzo della memoria.
-4. **Esiste un limite al numero di intervalli denominati che posso creare?**
-   - Sebbene non esista un limite massimo, è consigliabile gestirli in modo efficiente per motivi di prestazioni.
-5. **Come posso aggiornare una cartella di lavoro esistente con Aspose.Cells?**
-   - Caricare la cartella di lavoro in un `Workbook` oggetto e applicare le modifiche prima di salvarle.
+
+**Come posso risolvere gli errori di salvataggio della cartella di lavoro?**  
+Assicurarsi che la directory di output esista e disponga dei permessi di scrittura.
+
+**Posso utilizzare intervalli denominati su più fogli?**  
+Sì, definisci l'intervallo utilizzando i nomi dei fogli in `setRefersTo` metodo.
+
+**Qual è il modo migliore per gestire file Excel di grandi dimensioni con Aspose.Cells?**  
+Utilizzare API di streaming o elaborare i dati in blocchi per ridurre al minimo l'utilizzo della memoria.
+
+**Esiste un limite al numero di intervalli denominati che posso creare?**  
+Sebbene non esista un limite massimo, è consigliabile gestirli in modo efficiente per motivi di prestazioni.
+
+**Come posso aggiornare una cartella di lavoro esistente con Aspose.Cells?**  
+Caricare la cartella di lavoro in un `Workbook` oggetto e applicare le modifiche prima di salvarle.
 
 ## Risorse
 - [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/java/)

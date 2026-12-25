@@ -153,16 +153,20 @@ Incentivamos você a tentar implementar essas soluções em seus projetos! Para 
 
 ## Seção de perguntas frequentes
 
-1. **Como configuro o Aspose.Cells para Java usando outras ferramentas de compilação?**
-   - Você pode usar o Ivy ou baixar manualmente o JAR e adicioná-lo ao classpath do seu projeto.
-2. **Posso pesquisar fórmulas em várias planilhas ao mesmo tempo?**
-   - Sim, itere em todas as planilhas e aplique a operação de localização em cada uma.
-3. **se a sintaxe da fórmula estiver incorreta no meu arquivo do Excel?**
-   - Certifique-se de que seus arquivos do Excel estejam livres de erros antes de executar o código para evitar resultados inesperados.
-4. **Como lidar com grandes conjuntos de dados de forma eficiente com o Aspose.Cells?**
-   - Utilize APIs de streaming e otimize técnicas de carregamento de pastas de trabalho.
-5. **É possível encontrar fórmulas em várias pastas de trabalho?**
-   - Sim, itere em sua coleção de pastas de trabalho da mesma forma que você processa planilhas.
+**Como configuro o Aspose.Cells para Java usando outras ferramentas de compilação?**  
+Você pode usar o Ivy ou baixar manualmente o JAR e adicioná-lo ao classpath do seu projeto.
+
+**Posso pesquisar fórmulas em várias planilhas ao mesmo tempo?**  
+Sim, itere em todas as planilhas e aplique a operação de localização em cada uma.
+
+**se a sintaxe da fórmula estiver incorreta no meu arquivo do Excel?**  
+Certifique-se de que seus arquivos do Excel estejam livres de erros antes de executar o código para evitar resultados inesperados.
+
+**Como lidar com grandes conjuntos de dados de forma eficiente com o Aspose.Cells?**  
+Utilize APIs de streaming e otimize técnicas de carregamento de pastas de trabalho.
+
+**É possível encontrar fórmulas em várias pastas de trabalho?**  
+Sim, itere em sua coleção de pastas de trabalho da mesma forma que você processa planilhas.
 
 ## Recursos
 - [Documentação Java do Aspose.Cells](https://reference.aspose.com/cells/java/)

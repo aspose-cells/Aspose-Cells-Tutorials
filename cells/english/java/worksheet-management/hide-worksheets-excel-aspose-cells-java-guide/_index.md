@@ -125,16 +125,21 @@ You've now learned how to hide worksheets in Excel files using Aspose.Cells Java
 - Explore Aspose.Cells documentation to unlock more potential.
 
 ## FAQ Section
-1. **How do I install Aspose.Cells for Java?**
-   - Use Maven or Gradle to add dependencies, or download the JAR file from [Aspose Downloads](https://releases.aspose.com/cells/java/).
-2. **Can I hide multiple worksheets at once?**
-   - Yes, loop through the `WorksheetCollection` and apply `setVisible(false)` to each.
-3. **What formats can I save my workbook in?**
-   - Aspose.Cells supports various formats like XLSX, PDF, CSV, etc.
-4. **Do I need a license for all features?**
-   - A free trial or temporary license allows access to most functionalities; however, some advanced features require a paid license.
-5. **How can I troubleshoot issues with workbook loading?**
-   - Ensure the file path is correct and accessible. Check for read permissions on your system.
+
+**How do I install Aspose.Cells for Java?**  
+Use Maven or Gradle to add dependencies, or download the JAR file from [Aspose Downloads](https://releases.aspose.com/cells/java/).
+
+**Can I hide multiple worksheets at once?**  
+Yes, loop through the `WorksheetCollection` and apply `setVisible(false)` to each.
+
+**What formats can I save my workbook in?**  
+Aspose.Cells supports various formats like XLSX, PDF, CSV, etc.
+
+**Do I need a license for all features?**  
+A free trial or temporary license allows access to most functionalities; however, some advanced features require a paid license.
+
+**How can I troubleshoot issues with workbook loading?**  
+Ensure the file path is correct and accessible. Check for read permissions on your system.
 
 ## Resources
 - [Aspose.Cells Documentation](https://reference.aspose.com/cells/java/)

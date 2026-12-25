@@ -205,20 +205,20 @@ Ready to implement these solutions? Dive into the documentation provided by [Asp
 
 ## FAQ Section
 
-1. **How do I handle large Excel files with Aspose.Cells?**  
-   Use streaming APIs or process data in chunks to manage memory efficiently.
+**How do I handle large Excel files with Aspose.Cells?**  
+Use streaming APIs or process data in chunks to manage memory efficiently.
 
-2. **Can I export multiple worksheets at once?**  
-   Yes, iterate through the `WorksheetCollection` and apply settings individually.
+**Can I export multiple worksheets at once?**  
+Yes, iterate through the `WorksheetCollection` and apply settings individually.
 
-3. **What should I do if my print area exports incorrectly?**  
-   Double-check your range syntax and ensure it's correctly set before saving.
+**What should I do if my print area exports incorrectly?**  
+Double-check your range syntax and ensure it's correctly set before saving.
 
-4. **Is Aspose.Cells compatible with all Excel formats?**  
-   Yes, it supports various formats like XLS, XLSX, CSV, and more.
+**Is Aspose.Cells compatible with all Excel formats?**  
+Yes, it supports various formats like XLS, XLSX, CSV, and more.
 
-5. **Where can I find additional examples for Aspose.Cells Java?**  
-   Visit the [official documentation](https://reference.aspose.com/cells/java/) or explore the code samples on their [GitHub repository](https://github.com/aspose-cells/Aspose.Cells-for-Java).
+**Where can I find additional examples for Aspose.Cells Java?**  
+Visit the [official documentation](https://reference.aspose.com/cells/java/) or explore the code samples on their [GitHub repository](https://github.com/aspose-cells/Aspose.Cells-for-Java).
 
 ## Resources
 

@@ -140,20 +140,20 @@ Pertimbangkan untuk menjelajahi fitur tambahan Aspose.Cells, seperti opsi pembua
 
 ## GYIK szekció
 
-1. **Bagaimana cara menangani kesalahan saat memuat berkas Excel?**
-   - Pastikan jalur file benar dan format file didukung oleh Aspose.Cells.
+**Bagaimana cara menangani kesalahan saat memuat berkas Excel?**  
+Pastikan jalur file benar dan format file didukung oleh Aspose.Cells.
 
-2. **Bisakah saya memodifikasi tabel kueri dengan sumber data lain selain kueri web?**
-   - Ya, selama mereka diakui sebagai `TableDataSourceType.QueryTable`.
+**Bisakah saya memodifikasi tabel kueri dengan sumber data lain selain kueri web?**  
+Ya, selama mereka diakui sebagai `TableDataSourceType.QueryTable`.
 
-3. **Bagaimana jika tabel saya tidak memiliki QueryTable DataSource?**
-   - Periksa sumber berkas Excel Anda dan konversikan untuk menggunakan sumber berbasis kueri.
+**Bagaimana jika tabel saya tidak memiliki QueryTable DataSource?**  
+Periksa sumber berkas Excel Anda dan konversikan untuk menggunakan sumber berbasis kueri.
 
-4. **Bagaimana cara memastikan kompatibilitas di berbagai versi Aspose.Cells?**
-   - Selalu merujuk ke [hivatalos dokumentáció](https://reference.aspose.com/cells/net/) untuk fitur khusus versi.
+**Bagaimana cara memastikan kompatibilitas di berbagai versi Aspose.Cells?**  
+Selalu merujuk ke [hivatalos dokumentáció](https://reference.aspose.com/cells/net/) untuk fitur khusus versi.
 
-5. **Dapatkah saya menggunakan Aspose.Cells untuk .NET dengan bahasa pemrograman lain?**
-   - Meskipun panduan ini berfokus pada C#, Aspose.Cells juga menawarkan pustaka untuk Java, Python, dan lainnya.
+**Dapatkah saya menggunakan Aspose.Cells untuk .NET dengan bahasa pemrograman lain?**  
+Meskipun panduan ini berfokus pada C#, Aspose.Cells juga menawarkan pustaka untuk Java, Python, dan lainnya.
 
 ## Erőforrás
 

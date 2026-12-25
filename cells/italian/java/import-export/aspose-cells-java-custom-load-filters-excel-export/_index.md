@@ -160,16 +160,21 @@ In questo tutorial, hai imparato come sfruttare Aspose.Cells per Java per implem
 I passaggi successivi prevedono la sperimentazione di altre funzionalità di Aspose.Cells o la sua integrazione nei progetti esistenti per una gestione ottimale dei dati.
 
 ## Sezione FAQ
-1. **Che cos'è un filtro di carico personalizzato?**
-   - Un filtro di caricamento personalizzato consente di controllare quali parti di una cartella di lavoro di Excel vengono caricate, migliorando l'efficienza.
-2. **Posso esportare i fogli di lavoro in formati diversi da PNG?**
-   - Sì, Aspose.Cells supporta vari tipi di immagini; regola il `setImageType` parametro di conseguenza.
-3. **Come posso gestire in modo efficiente file Excel di grandi dimensioni?**
-   - Utilizza filtri di caricamento personalizzati per caricare solo i dati necessari e gestire efficacemente le impostazioni di memoria.
-4. **È possibile applicare più filtri contemporaneamente?**
-   - Assolutamente, configura più condizioni all'interno del `startSheet` metodo per il controllo completo.
-5. **Cosa devo fare se la mia cartella di lavoro non si carica correttamente?**
-   - Ricontrolla le configurazioni dei filtri e assicurati che i percorsi dei file siano corretti.
+
+**Che cos'è un filtro di carico personalizzato?**  
+Un filtro di caricamento personalizzato consente di controllare quali parti di una cartella di lavoro di Excel vengono caricate, migliorando l'efficienza.
+
+**Posso esportare i fogli di lavoro in formati diversi da PNG?**  
+Sì, Aspose.Cells supporta vari tipi di immagini; regola il `setImageType` parametro di conseguenza.
+
+**Come posso gestire in modo efficiente file Excel di grandi dimensioni?**  
+Utilizza filtri di caricamento personalizzati per caricare solo i dati necessari e gestire efficacemente le impostazioni di memoria.
+
+**È possibile applicare più filtri contemporaneamente?**  
+Assolutamente, configura più condizioni all'interno del `startSheet` metodo per il controllo completo.
+
+**Cosa devo fare se la mia cartella di lavoro non si carica correttamente?**  
+Ricontrolla le configurazioni dei filtri e assicurati che i percorsi dei file siano corretti.
 
 ## Risorse
 - [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/java/)

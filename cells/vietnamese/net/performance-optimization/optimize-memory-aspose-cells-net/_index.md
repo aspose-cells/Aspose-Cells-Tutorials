@@ -131,20 +131,21 @@ Hướng dẫn này khám phá cách tối ưu hóa việc sử dụng bộ nh�
 **Kêu gọi hành động:** Hãy thử áp dụng các giải pháp này để trải nghiệm hiệu quả được cải thiện trực tiếp!
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Cells là gì?**
-   - Thư viện .NET để làm việc với các tệp Excel, cung cấp các tính năng tối ưu hóa bộ nhớ mạnh mẽ.
 
-2. **Làm thế nào để tôi có thể mua được giấy phép Aspose.Cells?**
-   - Nhận bản dùng thử miễn phí hoặc giấy phép tạm thời từ [Mua Aspose](https://purchase.aspose.com/temporary-license/).
+**Aspose.Cells là gì?**  
+Thư viện .NET để làm việc với các tệp Excel, cung cấp các tính năng tối ưu hóa bộ nhớ mạnh mẽ.
 
-3. **Tôi có thể sử dụng Aspose.Cells trong các dự án thương mại không?**
-   - Có, nhưng bạn cần phải mua giấy phép để sử dụng cho mục đích thương mại.
+**Làm thế nào để tôi có thể mua được giấy phép Aspose.Cells?**  
+Nhận bản dùng thử miễn phí hoặc giấy phép tạm thời từ [Mua Aspose](https://purchase.aspose.com/temporary-license/).
 
-4. **Những vấn đề thường gặp khi thiết lập tùy chọn bộ nhớ là gì?**
-   - Đảm bảo cấu hình thư viện đúng và xác minh đường dẫn thư mục.
+**Tôi có thể sử dụng Aspose.Cells trong các dự án thương mại không?**  
+Có, nhưng bạn cần phải mua giấy phép để sử dụng cho mục đích thương mại.
 
-5. **Tôi có thể tìm thêm tài nguyên về cách sử dụng Aspose.Cells ở đâu?**
-   - Thăm nom [Tài liệu Aspose](https://reference.aspose.com/cells/net/) để có hướng dẫn và ví dụ toàn diện.
+**Những vấn đề thường gặp khi thiết lập tùy chọn bộ nhớ là gì?**  
+Đảm bảo cấu hình thư viện đúng và xác minh đường dẫn thư mục.
+
+**Tôi có thể tìm thêm tài nguyên về cách sử dụng Aspose.Cells ở đâu?**  
+Thăm nom [Tài liệu Aspose](https://reference.aspose.com/cells/net/) để có hướng dẫn và ví dụ toàn diện.
 
 ## Tài nguyên
 - **Tài liệu:** Hướng dẫn toàn diện và tài liệu tham khảo API tại [Tài liệu Aspose](https://reference.aspose.com/cells/net/).

@@ -131,16 +131,21 @@ Most már megtanultad, hogyan exportálhatsz megjegyzéseket egy Excel-fájlból
 **Cselekvésre ösztönzés**: Implementálja ezt a megoldást a projektjeiben, hogy egyszerűsítse az Excel-adatok online megosztását!
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells .NET-hez?**
-   - Egy könyvtár, amely lehetővé teszi a .NET-fejlesztők számára, hogy programozottan dolgozzanak Excel-fájlokkal.
-2. **Hogyan kezeljem a licencelést termelési célú felhasználásra?**
-   - Vásároljon licencet az Aspose hivatalos weboldalán keresztül.
-3. **Exportálhatok más elemeket is a megjegyzésekkel együtt?**
-   - Igen, fedezd fel `HtmlSaveOptions` az exportigények testreszabásához.
-4. **Mi van, ha az Excel fájlom túl nagy?**
-   - Szükség esetén érdemes lehet optimalizálni a memóriahasználatot és a feldolgozást darabokban.
-5. **Hol találok támogatást az Aspose.Cells problémákhoz?**
-   - Látogassa meg az Aspose fórumot, vagy tekintse meg a hivatalos dokumentációt a következő címen: [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/).
+
+**Mi az Aspose.Cells .NET-hez?**  
+Egy könyvtár, amely lehetővé teszi a .NET-fejlesztők számára, hogy programozottan dolgozzanak Excel-fájlokkal.
+
+**Hogyan kezeljem a licencelést termelési célú felhasználásra?**  
+Vásároljon licencet az Aspose hivatalos weboldalán keresztül.
+
+**Exportálhatok más elemeket is a megjegyzésekkel együtt?**  
+Igen, fedezd fel `HtmlSaveOptions` az exportigények testreszabásához.
+
+**Mi van, ha az Excel fájlom túl nagy?**  
+Szükség esetén érdemes lehet optimalizálni a memóriahasználatot és a feldolgozást darabokban.
+
+**Hol találok támogatást az Aspose.Cells problémákhoz?**  
+Látogassa meg az Aspose fórumot, vagy tekintse meg a hivatalos dokumentációt a következő címen: [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/).
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/net/)

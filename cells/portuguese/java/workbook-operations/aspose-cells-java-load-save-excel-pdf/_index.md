@@ -126,16 +126,21 @@ Neste tutorial, você aprendeu a carregar pastas de trabalho do Excel com efici�
 Os próximos passos incluem explorar recursos mais avançados do Aspose.Cells ou integrar esta solução em aplicativos maiores.
 
 ## Seção de perguntas frequentes
-1. **O que acontece se eu encontrar um erro "arquivo não encontrado"?**
-   - Certifique-se de que os caminhos dos arquivos em `dataDir` e `outDir` estão corretamente configurados.
-2. **Como posso salvar planilhas específicas como PDFs?**
-   - Utilizar `Workbook.save(String fileName, int[] sheetIndexes, PdfSaveOptions opts)` para especificar índices de planilhas.
-3. **Existe uma maneira de aplicar filtros além de excluir gráficos?**
-   - Sim, modifique o `LoadFilter` opções para excluir ou incluir diferentes componentes da pasta de trabalho.
-4. **Posso usar o Aspose.Cells para Java em projetos comerciais?**
-   - Com certeza! Você pode adquirir uma licença adequada às necessidades do seu projeto na Aspose.
-5. **Como lidar com pastas de trabalho grandes de forma eficiente?**
-   - Considere usar APIs de streaming e definir opções de carga apropriadas para gerenciar o uso de memória de forma eficaz.
+
+**O que acontece se eu encontrar um erro "arquivo não encontrado"?**  
+Certifique-se de que os caminhos dos arquivos em `dataDir` e `outDir` estão corretamente configurados.
+
+**Como posso salvar planilhas específicas como PDFs?**  
+Utilizar `Workbook.save(String fileName, int[] sheetIndexes, PdfSaveOptions opts)` para especificar índices de planilhas.
+
+**Existe uma maneira de aplicar filtros além de excluir gráficos?**  
+Sim, modifique o `LoadFilter` opções para excluir ou incluir diferentes componentes da pasta de trabalho.
+
+**Posso usar o Aspose.Cells para Java em projetos comerciais?**  
+Com certeza! Você pode adquirir uma licença adequada às necessidades do seu projeto na Aspose.
+
+**Como lidar com pastas de trabalho grandes de forma eficiente?**  
+Considere usar APIs de streaming e definir opções de carga apropriadas para gerenciar o uso de memória de forma eficaz.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/cells/java/)

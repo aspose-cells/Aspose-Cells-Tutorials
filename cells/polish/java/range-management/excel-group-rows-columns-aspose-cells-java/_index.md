@@ -175,16 +175,20 @@ Posiadasz teraz umiejętności grupowania wierszy i kolumn, a także konfigurowa
 
 ## Sekcja FAQ
 
-1. **Jak zainstalować Aspose.Cells dla Java?**
-   - Użyj Maven lub Gradle, aby dodać zależność, tak jak pokazano w sekcji konfiguracji powyżej.
-2. **Czy mogę używać Aspose.Cells bez licencji?**
-   - Tak, ale z ograniczeniami. Uzyskaj tymczasową licencję, aby uzyskać pełny dostęp.
-3. **Co zrobić, jeśli moje zgrupowane wiersze/kolumny nie są domyślnie ukryte?**
-   - Zapewnij `hidden` parametr jest ustawiony na true podczas wywołania `groupRows()` Lub `groupColumns()`.
-4. **Jak wydajnie obsługiwać duże pliki Excela?**
-   - Użyj strumieni i zoptymalizuj swój kod pod kątem wykorzystania pamięci, zgodnie ze szczegółowymi informacjami podanymi w sekcji dotyczącej wydajności.
-5. **Gdzie mogę znaleźć pomoc, jeśli napotkam problemy?**
-   - Odwiedź Aspose'a [forum wsparcia](https://forum.aspose.com/c/cells/9) o pomoc ze strony społeczności i ekspertów.
+**Jak zainstalować Aspose.Cells dla Java?**  
+Użyj Maven lub Gradle, aby dodać zależność, tak jak pokazano w sekcji konfiguracji powyżej.
+
+**Czy mogę używać Aspose.Cells bez licencji?**  
+Tak, ale z ograniczeniami. Uzyskaj tymczasową licencję, aby uzyskać pełny dostęp.
+
+**Co zrobić, jeśli moje zgrupowane wiersze/kolumny nie są domyślnie ukryte?**  
+Zapewnij `hidden` parametr jest ustawiony na true podczas wywołania `groupRows()` Lub `groupColumns()`.
+
+**Jak wydajnie obsługiwać duże pliki Excela?**  
+Użyj strumieni i zoptymalizuj swój kod pod kątem wykorzystania pamięci, zgodnie ze szczegółowymi informacjami podanymi w sekcji dotyczącej wydajności.
+
+**Gdzie mogę znaleźć pomoc, jeśli napotkam problemy?**  
+Odwiedź Aspose'a [forum wsparcia](https://forum.aspose.com/c/cells/9) o pomoc ze strony społeczności i ekspertów.
 
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja Aspose.Cells Java](https://reference.aspose.com/cells/java/)

@@ -136,20 +136,20 @@ Para explorar más características y posibilidades, considere explorar recursos
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Cells?**
-   - Una potente biblioteca para gestionar hojas de cálculo de Excel mediante programación.
+**¿Qué es Aspose.Cells?**  
+Una potente biblioteca para gestionar hojas de cálculo de Excel mediante programación.
 
-2. **¿Cómo manejo archivos HTML grandes en Aspose.Cells?**
-   - Utilice el procesamiento de fragmentos y administre la configuración de memoria para mejorar el rendimiento.
+**¿Cómo manejo archivos HTML grandes en Aspose.Cells?**  
+Utilice el procesamiento de fragmentos y administre la configuración de memoria para mejorar el rendimiento.
 
-3. **¿Puedo convertir varios archivos HTML a la vez?**
-   - Sí, itere sobre archivos usando bucles mientras aplica la misma configuración.
+**¿Puedo convertir varios archivos HTML a la vez?**  
+Sí, itere sobre archivos usando bucles mientras aplica la misma configuración.
 
-4. **¿Qué debo hacer si mi conversión es inexacta?**
-   - Verifique las opciones de carga y la integridad del archivo; considere realizar ajustes `HtmlLoadOptions` ajustes.
+**¿Qué debo hacer si mi conversión es inexacta?**  
+Verifique las opciones de carga y la integridad del archivo; considere realizar ajustes `HtmlLoadOptions` ajustes.
 
-5. **¿Hay soporte para otros lenguajes de programación?**
-   - Aspose.Cells admite Java, C++ y más; consulte su documentación para obtener más detalles.
+**¿Hay soporte para otros lenguajes de programación?**  
+Aspose.Cells admite Java, C++ y más; consulte su documentación para obtener más detalles.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/cells/net/)

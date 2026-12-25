@@ -162,20 +162,21 @@ Vous devriez maintenant maîtriser parfaitement le chargement de classeurs et l'
 Nous vous encourageons à essayer de mettre en œuvre ces solutions dans vos propres projets !
 
 ## Section FAQ (H2)
-1. **Comment installer Aspose.Cells pour Java ?**
-   - Vous pouvez l'ajouter via Maven ou Gradle comme indiqué dans la section de configuration.
 
-2. **Puis-je effectuer une itération sur plusieurs feuilles de calcul ?**
-   - Oui, utilisez une boucle pour accéder à chaque feuille de calcul et appliquer des méthodes d’itération de cellule.
+**Comment installer Aspose.Cells pour Java ?**  
+Vous pouvez l'ajouter via Maven ou Gradle comme indiqué dans la section de configuration.
 
-3. **Quelle est la meilleure façon de gérer des fichiers Excel volumineux ?**
-   - Utilisez des techniques de streaming et de gestion efficace de la mémoire.
+**Puis-je effectuer une itération sur plusieurs feuilles de calcul ?**  
+Oui, utilisez une boucle pour accéder à chaque feuille de calcul et appliquer des méthodes d’itération de cellule.
 
-4. **Aspose.Cells Java est-il gratuit pour une utilisation commerciale ?**
-   - Une version d'essai est disponible ; vous avez besoin d'une licence pour une utilisation commerciale.
+**Quelle est la meilleure façon de gérer des fichiers Excel volumineux ?**  
+Utilisez des techniques de streaming et de gestion efficace de la mémoire.
 
-5. **Comment déboguer les problèmes d’itération de cellule ?**
-   - Vérifiez vos définitions de plage et assurez-vous que le chargement du classeur est correct.
+**Aspose.Cells Java est-il gratuit pour une utilisation commerciale ?**  
+Une version d'essai est disponible ; vous avez besoin d'une licence pour une utilisation commerciale.
+
+**Comment déboguer les problèmes d’itération de cellule ?**  
+Vérifiez vos définitions de plage et assurez-vous que le chargement du classeur est correct.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/cells/java/)

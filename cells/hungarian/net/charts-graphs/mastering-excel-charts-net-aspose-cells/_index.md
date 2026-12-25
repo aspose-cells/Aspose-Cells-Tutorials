@@ -154,20 +154,20 @@ A következő lépések közé tartozik az Aspose.Cells további funkcióinak fe
 
 ## GYIK szekció
 
-1. **Hogyan kezelhetek nagy Excel fájlokat az Aspose.Cells segítségével?**
-   - Használjon hatékony memóriakezelési technikákat, és lehetőség szerint darabokban dolgozza fel az adatokat.
+**Hogyan kezelhetek nagy Excel fájlokat az Aspose.Cells segítségével?**  
+Használjon hatékony memóriakezelési technikákat, és lehetőség szerint darabokban dolgozza fel az adatokat.
 
-2. **Módosíthatom a diagram tulajdonságait az Aspose.Cells segítségével?**
-   - Igen, az Aspose.Cells kiterjedt diagrammanipulációs képességeket kínál.
+**Módosíthatom a diagram tulajdonságait az Aspose.Cells segítségével?**  
+Igen, az Aspose.Cells kiterjedt diagrammanipulációs képességeket kínál.
 
-3. **Szükséges a Microsoft Office telepítése az Aspose.Cells használatához?**
-   - Nem, az Aspose.Cells a Microsoft Office-tól függetlenül működik.
+**Szükséges a Microsoft Office telepítése az Aspose.Cells használatához?**  
+Nem, az Aspose.Cells a Microsoft Office-tól függetlenül működik.
 
-4. **Milyen licencelési lehetőségek vannak az Aspose.Cells-hez?**
-   - Választhat ingyenes próbaverzió, ideiglenes licenc vagy teljes licenc megvásárlása közül.
+**Milyen licencelési lehetőségek vannak az Aspose.Cells-hez?**  
+Választhat ingyenes próbaverzió, ideiglenes licenc vagy teljes licenc megvásárlása közül.
 
-5. **Hogyan oldhatom meg a munkafüzetek betöltésével kapcsolatos problémákat?**
-   - Győződjön meg arról, hogy a fájlelérési utak helyesek, és ellenőrizze, hogy nem történt-e kivétel a betöltési folyamat során.
+**Hogyan oldhatom meg a munkafüzetek betöltésével kapcsolatos problémákat?**  
+Győződjön meg arról, hogy a fájlelérési utak helyesek, és ellenőrizze, hogy nem történt-e kivétel a betöltési folyamat során.
 
 ## Erőforrás
 

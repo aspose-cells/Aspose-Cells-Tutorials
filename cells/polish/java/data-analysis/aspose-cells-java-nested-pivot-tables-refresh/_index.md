@@ -169,20 +169,20 @@ W tym przewodniku nauczyłeś się, jak skutecznie zarządzać zagnieżdżonymi 
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Cells dla Java?**
-   - Biblioteka umożliwiająca programistom Java programowe tworzenie, edytowanie i konwertowanie plików Excel.
-   
-2. **Jak mogę mieć pewność, że moje tabele przestawne będą odświeżane automatycznie w Javie?**
-   - Użyj `refreshData()` metoda w pętli obejmującej wszystkie tabele przestawne podrzędne.
-   
-3. **Czy Aspose.Cells może wydajnie obsługiwać bardzo duże pliki Excela?**
-   - Tak, przy odpowiednim zarządzaniu pamięcią i przetwarzaniu danych w mniejszych porcjach.
+**Czym jest Aspose.Cells dla Java?**  
+Biblioteka umożliwiająca programistom Java programowe tworzenie, edytowanie i konwertowanie plików Excel.
 
-4. **Czy można zintegrować Aspose.Cells z innymi frameworkami Java?**
-   - Oczywiście! Można go bezproblemowo zintegrować ze Spring Boot, JPA i innymi.
+**Jak mogę mieć pewność, że moje tabele przestawne będą odświeżane automatycznie w Javie?**  
+Użyj `refreshData()` metoda w pętli obejmującej wszystkie tabele przestawne podrzędne.
 
-5. **Jak rozwiązywać problemy z aktualizacją tabel przestawnych?**
-   - Upewnij się, że dzwonisz do obu `refreshData()` I `calculateData()` metod w każdej tabeli przestawnej podrzędnej.
+**Czy Aspose.Cells może wydajnie obsługiwać bardzo duże pliki Excela?**  
+Tak, przy odpowiednim zarządzaniu pamięcią i przetwarzaniu danych w mniejszych porcjach.
+
+**Czy można zintegrować Aspose.Cells z innymi frameworkami Java?**  
+Oczywiście! Można go bezproblemowo zintegrować ze Spring Boot, JPA i innymi.
+
+**Jak rozwiązywać problemy z aktualizacją tabel przestawnych?**  
+Upewnij się, że dzwonisz do obu `refreshData()` I `calculateData()` metod w każdej tabeli przestawnej podrzędnej.
 
 ## Zasoby
 

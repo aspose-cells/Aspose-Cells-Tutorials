@@ -151,16 +151,21 @@ Optimize performance when using Aspose.Cells in .NET:
 You've learned how to create named ranges, add ComboBoxes linked to these ranges, fill cells with data, create dynamic formulas, and configure charts using Aspose.Cells for .NET. These features enhance the interactivity and efficiency of your Excel reports. Explore additional functionalities like conditional formatting or pivot tables to enrich your applications further.
 
 ## FAQ Section
-1. **What is Aspose.Cells for .NET?** 
-   A library that enables developers to create, modify, and manage Excel files programmatically.
-2. **How do I install Aspose.Cells for .NET?**
-   Use the .NET CLI or Package Manager as shown above.
-3. **Can I use Aspose.Cells without a license?**
-   Yes, but with limitations. Obtain a temporary license for full functionality.
-4. **What are dynamic formulas?**
-   Formulas that adjust automatically based on user inputs or data changes.
-5. **How do I link a ComboBox to a named range in Excel using Aspose.Cells?**
-   Set the `InputRange` property of the ComboBox to the name of your range, as demonstrated above.
+
+**What is Aspose.Cells for .NET?**  
+A library that enables developers to create, modify, and manage Excel files programmatically.
+
+**How do I install Aspose.Cells for .NET?**  
+Use the .NET CLI or Package Manager as shown above.
+
+**Can I use Aspose.Cells without a license?**  
+Yes, but with limitations. Obtain a temporary license for full functionality.
+
+**What are dynamic formulas?**  
+Formulas that adjust automatically based on user inputs or data changes.
+
+**How do I link a ComboBox to a named range in Excel using Aspose.Cells?**  
+Set the `InputRange` property of the ComboBox to the name of your range, as demonstrated above.
 
 ## Resources
 - [Aspose.Cells for .NET Documentation](https://reference.aspose.com/cells/net/)

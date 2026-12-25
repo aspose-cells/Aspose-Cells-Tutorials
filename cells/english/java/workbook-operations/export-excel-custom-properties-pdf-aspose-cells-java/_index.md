@@ -136,20 +136,21 @@ You've learned how to export custom properties from an Excel file into a PDF usi
 **Next Steps**: Experiment with other Aspose.Cells functionalities to expand your Java applications' capabilities.
 
 ## FAQ Section
-1. **What is the difference between custom properties in Excel and standard properties?**
-   - Custom properties are user-defined metadata fields added for specific information, while standard properties include built-in details like author and title.
-   
-2. **How can I handle large Excel files with Aspose.Cells efficiently?**
-   - Use memory management techniques such as disposing of objects promptly to prevent excessive memory usage.
 
-3. **Can I export custom properties using a trial version of Aspose.Cells?**
-   - Yes, but some features may be limited without applying a valid license file.
+**What is the difference between custom properties in Excel and standard properties?**  
+Custom properties are user-defined metadata fields added for specific information, while standard properties include built-in details like author and title.
 
-4. **What are the benefits of exporting Excel metadata to PDF?**
-   - It provides a non-editable format for sharing and archiving metadata, ensuring consistency across different platforms.
+**How can I handle large Excel files with Aspose.Cells efficiently?**  
+Use memory management techniques such as disposing of objects promptly to prevent excessive memory usage.
 
-5. **Is it possible to automate this process in batch mode?**
-   - Absolutely! You can script these steps in Java to handle multiple files programmatically.
+**Can I export custom properties using a trial version of Aspose.Cells?**  
+Yes, but some features may be limited without applying a valid license file.
+
+**What are the benefits of exporting Excel metadata to PDF?**  
+It provides a non-editable format for sharing and archiving metadata, ensuring consistency across different platforms.
+
+**Is it possible to automate this process in batch mode?**  
+Absolutely! You can script these steps in Java to handle multiple files programmatically.
 
 ## Resources
 - [Aspose.Cells Documentation](https://reference.aspose.com/cells/java/)

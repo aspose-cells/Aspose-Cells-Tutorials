@@ -129,20 +129,20 @@ Ya aprendió a usar Aspose.Cells para .NET eficazmente para optimizar tablas din
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Cells para .NET?**
-   - Es una biblioteca que permite a los desarrolladores trabajar con archivos de Excel mediante programación.
+**¿Qué es Aspose.Cells para .NET?**  
+Es una biblioteca que permite a los desarrolladores trabajar con archivos de Excel mediante programación.
 
-2. **¿Cómo puedo manejar grandes conjuntos de datos de manera eficiente con Aspose.Cells?**
-   - Optimice el procesamiento de datos y siga las mejores prácticas de gestión de memoria.
+**¿Cómo puedo manejar grandes conjuntos de datos de manera eficiente con Aspose.Cells?**  
+Optimice el procesamiento de datos y siga las mejores prácticas de gestión de memoria.
 
-3. **¿Puedo personalizar más que solo cadenas nulas en las tablas dinámicas?**
-   - Sí, explora varias propiedades como `DisplayNullString` Para una mayor personalización.
+**¿Puedo personalizar más que solo cadenas nulas en las tablas dinámicas?**  
+Sí, explora varias propiedades como `DisplayNullString` Para una mayor personalización.
 
-4. **¿Se requiere una licencia para utilizar Aspose.Cells?**
-   - Hay una prueba gratuita disponible; sin embargo, se necesita una licencia para continuar usándola más allá del período de prueba.
+**¿Se requiere una licencia para utilizar Aspose.Cells?**  
+Hay una prueba gratuita disponible; sin embargo, se necesita una licencia para continuar usándola más allá del período de prueba.
 
-5. **¿Dónde puedo encontrar más recursos sobre el uso de Aspose.Cells para .NET?**
-   - Visita sus [documentación](https://reference.aspose.com/cells/net/) y explorar otros enlaces proporcionados en esta guía.
+**¿Dónde puedo encontrar más recursos sobre el uso de Aspose.Cells para .NET?**  
+Visita sus [documentación](https://reference.aspose.com/cells/net/) y explorar otros enlaces proporcionados en esta guía.
 
 ## Recursos
 

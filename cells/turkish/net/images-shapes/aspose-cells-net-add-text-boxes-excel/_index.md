@@ -161,20 +161,20 @@ Bu teknikleri projelerinize entegre ederek deneyler yapın veya Aspose.Cells'in 
 
 ## SSS Bölümü
 
-1. **Birden fazla metin kutusu ekleyebilir miyim?**
-   - Evet, kullan `sheet.TextBoxes.Add()` farklı pozisyon ve isimlerle tekrar tekrar.
-   
-2. **Metin kutusu özelliklerini nasıl değiştirebilirim?**
-   - Metin kutusuna dizin veya ad aracılığıyla erişin ve şu gibi özellikleri değiştirin: `.Text`, `.Width`, `.Height`.
-   
-3. **Ekleyebileceğim metin kutusu sayısında bir sınır var mı?**
-   - Pratikte sistem kaynakları ve performans kaygılarıyla sınırlıdır.
+**Birden fazla metin kutusu ekleyebilir miyim?**  
+Evet, kullan `sheet.TextBoxes.Add()` farklı pozisyon ve isimlerle tekrar tekrar.
 
-4. **Adlandırdığım metin kutusu bulunamazsa ne olur?**
-   - Erişime başlamadan önce ismin doğru yazıldığından ve ayarlandığından emin olun.
+**Metin kutusu özelliklerini nasıl değiştirebilirim?**  
+Metin kutusuna dizin veya ad aracılığıyla erişin ve şu gibi özellikleri değiştirin: `.Text`, `.Width`, `.Height`.
 
-5. **Bunu bir web uygulamasında kullanabilir miyim?**
-   - Evet, Aspose.Cells for .NET, dinamik Excel dosyası üretimi için sunucu tarafı uygulamalara entegre edilebilir.
+**Ekleyebileceğim metin kutusu sayısında bir sınır var mı?**  
+Pratikte sistem kaynakları ve performans kaygılarıyla sınırlıdır.
+
+**Adlandırdığım metin kutusu bulunamazsa ne olur?**  
+Erişime başlamadan önce ismin doğru yazıldığından ve ayarlandığından emin olun.
+
+**Bunu bir web uygulamasında kullanabilir miyim?**  
+Evet, Aspose.Cells for .NET, dinamik Excel dosyası üretimi için sunucu tarafı uygulamalara entegre edilebilir.
 
 ## Kaynaklar
 

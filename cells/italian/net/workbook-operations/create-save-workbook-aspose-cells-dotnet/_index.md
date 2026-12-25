@@ -136,16 +136,21 @@ Ora hai imparato come creare, personalizzare e salvare una cartella di lavoro di
 Per migliorare ulteriormente le tue competenze, esplora le funzionalità aggiuntive di Aspose.Cells, come la creazione di grafici, l'importazione/esportazione di dati e le opzioni di formattazione avanzate.
 
 ## Sezione FAQ
-1. **Come posso aggiungere più etichette?**
-   - Utilizzare un ciclo per creare e configurare ciascuna etichetta singolarmente.
-2. **Posso modificare il formato della cartella di lavoro (ad esempio, XLSX)?**
-   - Sì, specifica il formato desiderato nel metodo di salvataggio come `workbook.Save(OutputDir + "/book1.xlsx");`.
-3. **Cosa succede se la mia cartella di lavoro non viene salvata correttamente?**
-   - Controllare i permessi dei file e assicurarsi che i percorsi siano corretti.
-4. **Come gestisco gli errori durante la creazione della cartella di lavoro?**
-   - Implementare blocchi try-catch per gestire le eccezioni in modo efficiente.
-5. **Aspose.Cells è disponibile per linguaggi diversi da C#?**
-   - Sì, supporta più linguaggi compatibili con .NET.
+
+**Come posso aggiungere più etichette?**  
+Utilizzare un ciclo per creare e configurare ciascuna etichetta singolarmente.
+
+**Posso modificare il formato della cartella di lavoro (ad esempio, XLSX)?**  
+Sì, specifica il formato desiderato nel metodo di salvataggio come `workbook.Save(OutputDir + "/book1.xlsx");`.
+
+**Cosa succede se la mia cartella di lavoro non viene salvata correttamente?**  
+Controllare i permessi dei file e assicurarsi che i percorsi siano corretti.
+
+**Come gestisco gli errori durante la creazione della cartella di lavoro?**  
+Implementare blocchi try-catch per gestire le eccezioni in modo efficiente.
+
+**Aspose.Cells è disponibile per linguaggi diversi da C#?**  
+Sì, supporta più linguaggi compatibili con .NET.
 
 ## Risorse
 - [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/net/)

@@ -146,16 +146,21 @@ Nagy adathalmazokkal vagy számos fájllal végzett munka során vegye figyelemb
 Most már elsajátítottad a görgetősáv láthatóságának szabályozását Excelben az Aspose.Cells for .NET segítségével. Ezek a technikák javítják az Excel-fájlok használhatóságát, miközben optimalizálják az erőforrás-kezelést a fájlműveletek során. Próbáld ki ezeket a funkciókat integrálni a projektjeidbe, vagy fedezd fel az Aspose.Cells által kínált további lehetőségeket. Kísérletezz, és igazítsd az itt megadott kódrészleteket az igényeidhez!
 
 ## GYIK szekció
-1. **Hogyan szerezhetek licencet az Aspose.Cells-hez?**
-   - Látogatás [Az Aspose vásárlási oldala](https://purchase.aspose.com/buy) a licencek beszerzésének lehetőségeiről.
-2. **Elrejthetek görgetősávokat az Excel fájlokban mentés nélkül?**
-   - Igen, de a módosítások csak lemezre mentés esetén maradnak meg.
-3. **Milyen előnyei vannak az Aspose.Cells használatának más könyvtárakkal szemben?**
-   - Átfogó funkciókat kínál, és nem igényel Microsoft Office telepítést.
-4. **Lehetséges automatizálni az Excel fájlok feldolgozását az Aspose.Cells segítségével?**
-   - Abszolút! A robusztus API támogatja a különféle feladatok automatizálását.
-5. **Hogyan kezelhetem hatékonyan az erőforrásokat nagy fájlokkal való munka közben?**
-   - Használat `using` utasításokat a streamekhez, és zárja be őket, amint a műveletek befejeződtek.
+
+**Hogyan szerezhetek licencet az Aspose.Cells-hez?**  
+Látogatás [Az Aspose vásárlási oldala](https://purchase.aspose.com/buy) a licencek beszerzésének lehetőségeiről.
+
+**Elrejthetek görgetősávokat az Excel fájlokban mentés nélkül?**  
+Igen, de a módosítások csak lemezre mentés esetén maradnak meg.
+
+**Milyen előnyei vannak az Aspose.Cells használatának más könyvtárakkal szemben?**  
+Átfogó funkciókat kínál, és nem igényel Microsoft Office telepítést.
+
+**Lehetséges automatizálni az Excel fájlok feldolgozását az Aspose.Cells segítségével?**  
+Abszolút! A robusztus API támogatja a különféle feladatok automatizálását.
+
+**Hogyan kezelhetem hatékonyan az erőforrásokat nagy fájlokkal való munka közben?**  
+Használat `using` utasításokat a streamekhez, és zárja be őket, amint a műveletek befejeződtek.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

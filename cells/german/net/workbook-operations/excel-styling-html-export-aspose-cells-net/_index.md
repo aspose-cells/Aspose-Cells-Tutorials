@@ -153,20 +153,20 @@ Sind Sie bereit, Ihre Excel-Bearbeitungs- und Exportfähigkeiten auf die nächst
 
 ## FAQ-Bereich
 
-1. **Wofür wird Aspose.Cells für .NET verwendet?**
-   - Eine umfassende Bibliothek zur Verwaltung von Tabellenkalkulationen, die es Entwicklern ermöglicht, Excel-Dateien programmgesteuert zu erstellen, zu bearbeiten und zu manipulieren.
+**Wofür wird Aspose.Cells für .NET verwendet?**  
+Eine umfassende Bibliothek zur Verwaltung von Tabellenkalkulationen, die es Entwicklern ermöglicht, Excel-Dateien programmgesteuert zu erstellen, zu bearbeiten und zu manipulieren.
 
-2. **Wie richte ich Aspose.Cells in meinem Projekt ein?**
-   - Installieren Sie über den NuGet-Paketmanager mit `Install-Package Aspose.Cells`.
+**Wie richte ich Aspose.Cells in meinem Projekt ein?**  
+Installieren Sie über den NuGet-Paketmanager mit `Install-Package Aspose.Cells`.
 
-3. **Kann ich Aspose.Cells ohne Lizenz verwenden?**
-   - Ja, es ist eine kostenlose Testversion verfügbar, um die grundlegenden Funktionen kennenzulernen.
+**Kann ich Aspose.Cells ohne Lizenz verwenden?**  
+Ja, es ist eine kostenlose Testversion verfügbar, um die grundlegenden Funktionen kennenzulernen.
 
-4. **Welche Vorteile bietet der Export von Excel-Dateien als HTML?**
-   - Der Export als HTML ermöglicht eine einfache Webintegration und verbessert die Zugänglichkeit durch gestaltete Präsentationen.
+**Welche Vorteile bietet der Export von Excel-Dateien als HTML?**  
+Der Export als HTML ermöglicht eine einfache Webintegration und verbessert die Zugänglichkeit durch gestaltete Präsentationen.
 
-5. **Wie verarbeite ich große Datensätze mit Aspose.Cells?**
-   - Nutzen Sie effiziente Codierungspraktiken, wie etwa das sofortige Entsorgen von Objekten und die Optimierung von Arbeitsmappenvorgängen.
+**Wie verarbeite ich große Datensätze mit Aspose.Cells?**  
+Nutzen Sie effiziente Codierungspraktiken, wie etwa das sofortige Entsorgen von Objekten und die Optimierung von Arbeitsmappenvorgängen.
 
 ## Ressourcen
 - [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/)

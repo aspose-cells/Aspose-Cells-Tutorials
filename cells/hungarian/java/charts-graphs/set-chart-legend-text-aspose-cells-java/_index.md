@@ -126,16 +126,21 @@ Mostanra már magabiztosan testreszabhatja a diagramjelmagyarázatokat az Aspose
 **Következő lépések**Próbáld meg megvalósítani ezt a megoldást a következő projektedben, vagy fedezd fel az Aspose.Cells-ben elérhető fejlettebb testreszabási lehetőségeket.
 
 ## GYIK szekció
-1. **Hogyan igényelhetek ideiglenes jogosítványt?**
-   - Látogassa meg a [Aspose ideiglenes engedély](https://purchase.aspose.com/temporary-license/) oldalt, és kövesse az utasításokat a kódban való alkalmazásához.
-2. **Használhatom ezt a funkciót különböző verziójú Excel-fájlokkal?**
-   - Igen, az Aspose.Cells számos Excel formátumot támogat, beleértve az XLSX-et, XLS-t stb.
-3. **Mit tegyek, ha a diagramindexem helytelen?**
-   - Ellenőrizd a munkafüzetet, hogy megbizonyosodj arról, hogy a megfelelő diagramot éred el az indexe alapján.
-4. **Hogyan optimalizálhatom a teljesítményt nagy adathalmazok esetén?**
-   - Fontold meg az Aspose.Cells streamelési lehetőségeinek használatát, és csak az adatok szükséges részeit töltsd be.
-5. **Hol találok további dokumentációt az Aspose.Cells-ről?**
-   - Látogatás [Aspose dokumentáció](https://reference.aspose.com/cells/java/) átfogó útmutatókért és API-referenciákért.
+
+**Hogyan igényelhetek ideiglenes jogosítványt?**  
+Látogassa meg a [Aspose ideiglenes engedély](https://purchase.aspose.com/temporary-license/) oldalt, és kövesse az utasításokat a kódban való alkalmazásához.
+
+**Használhatom ezt a funkciót különböző verziójú Excel-fájlokkal?**  
+Igen, az Aspose.Cells számos Excel formátumot támogat, beleértve az XLSX-et, XLS-t stb.
+
+**Mit tegyek, ha a diagramindexem helytelen?**  
+Ellenőrizd a munkafüzetet, hogy megbizonyosodj arról, hogy a megfelelő diagramot éred el az indexe alapján.
+
+**Hogyan optimalizálhatom a teljesítményt nagy adathalmazok esetén?**  
+Fontold meg az Aspose.Cells streamelési lehetőségeinek használatát, és csak az adatok szükséges részeit töltsd be.
+
+**Hol találok további dokumentációt az Aspose.Cells-ről?**  
+Látogatás [Aspose dokumentáció](https://reference.aspose.com/cells/java/) átfogó útmutatókért és API-referenciákért.
 
 ## Erőforrás
 - **Dokumentáció**Fedezze fel a teljes funkcióválasztékot itt: [Aspose Cells Java referencia](https://reference.aspose.com/cells/java/).

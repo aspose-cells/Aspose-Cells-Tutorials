@@ -148,16 +148,20 @@ Siguiendo esta guía, ha aprendido a desproteger hojas de cálculo de Excel de f
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Cells?**
-   - Una biblioteca completa para la manipulación de archivos Excel en entornos .NET.
-2. **¿Puedo proteger una hoja de trabajo después de desprotegerla?**
-   - Sí, puedes volver a aplicar la protección usando el `Protect` método con los parámetros deseados.
-3. **¿Necesito especificar una contraseña al desproteger una hoja?**
-   - Si no se establece ninguna contraseña, no es necesario que proporcione una al llamar `Unprotect()`.
-4. **¿Qué formatos de archivos admite Aspose.Cells?**
-   - Admite múltiples formatos de Excel, incluidos XLS y XLSX.
-5. **¿Dónde puedo encontrar documentación sobre funciones avanzadas?**
-   - Visita el [Documentación de Aspose.Cells](https://reference.aspose.com/cells/net/) para guías detalladas sobre funcionalidades adicionales.
+**¿Qué es Aspose.Cells?**  
+Una biblioteca completa para la manipulación de archivos Excel en entornos .NET.
+
+**¿Puedo proteger una hoja de trabajo después de desprotegerla?**  
+Sí, puedes volver a aplicar la protección usando el `Protect` método con los parámetros deseados.
+
+**¿Necesito especificar una contraseña al desproteger una hoja?**  
+Si no se establece ninguna contraseña, no es necesario que proporcione una al llamar `Unprotect()`.
+
+**¿Qué formatos de archivos admite Aspose.Cells?**  
+Admite múltiples formatos de Excel, incluidos XLS y XLSX.
+
+**¿Dónde puedo encontrar documentación sobre funciones avanzadas?**  
+Visita el [Documentación de Aspose.Cells](https://reference.aspose.com/cells/net/) para guías detalladas sobre funcionalidades adicionales.
 
 ## Recursos
 - **Documentación:** [Visita aquí](https://reference.aspose.com/cells/net/)

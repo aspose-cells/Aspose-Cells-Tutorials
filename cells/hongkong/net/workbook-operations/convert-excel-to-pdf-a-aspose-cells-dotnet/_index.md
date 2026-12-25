@@ -139,20 +139,20 @@ workbook.Save(outputDir + "/output.pdf", pdfSaveOptions);
 
 ## 常見問題部分
 
-1. **如何確保我的 PDF 符合特定的合規標準？**
-   - 使用 `PdfSaveOptions` 設定所需的合規級別，例如 `PdfA1b`。
+**如何確保我的 PDF 符合特定的合規標準？**  
+使用 `PdfSaveOptions` 設定所需的合規級別，例如 `PdfA1b`。
 
-2. **Aspose.Cells 能有效處理大型 Excel 檔案嗎？**
-   - 是的，Aspose.Cells 針對效能進行了最佳化，可以有效地管理大型檔案。
+**Aspose.Cells 能有效處理大型 Excel 檔案嗎？**  
+是的，Aspose.Cells 針對效能進行了最佳化，可以有效地管理大型檔案。
 
-3. **使用 Aspose.Cells 是否需要許可證？**
-   - 雖然您可以開始免費試用，但需要許可證才能不受限制地使用全部功能。
+**使用 Aspose.Cells 是否需要許可證？**  
+雖然您可以開始免費試用，但需要許可證才能不受限制地使用全部功能。
 
-4. **使用 PDF/A 合規性有哪些好處？**
-   - 遵守檔案標準，確保長期可及性和保存性。
+**使用 PDF/A 合規性有哪些好處？**  
+遵守檔案標準，確保長期可及性和保存性。
 
-5. **轉換為 PDF 時如何解決儲存錯誤？**
-   - 檢查檔案路徑，確保正確初始化 `Workbook` 和 `PdfSaveOptions`，並驗證.NET環境相容性。
+**轉換為 PDF 時如何解決儲存錯誤？**  
+檢查檔案路徑，確保正確初始化 `Workbook` 和 `PdfSaveOptions`，並驗證.NET環境相容性。
 
 ## 資源
 

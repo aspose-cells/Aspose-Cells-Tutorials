@@ -145,16 +145,21 @@ Ontdek meer functies van Aspose.Cells, zoals gegevens importeren/exporteren of g
 Implementeer deze oplossing in uw volgende project en ervaar de kracht van Aspose.Cells voor .NET!
 
 ## FAQ-sectie
-1. **Hoe kan ik een bestaande gekoppelde foto bijwerken?**
-   - Wijzig de URL van de afbeelding met `AddLinkedPicture` met het nieuwe adres.
-2. **Mag ik linken naar privé-webadressen?**
-   - Ja, zolang uw applicatie toegangsrechten heeft.
-3. **Wat zijn veelvoorkomende problemen bij het koppelen van afbeeldingen?**
-   - Onjuiste URL's of netwerkbeperkingen kunnen het laden van afbeeldingen verhinderen.
-4. **Welke invloed hebben gekoppelde afbeeldingen op de bestandsgrootte?**
-   - Gekoppelde afbeeldingen vergroten de Excel-bestandsgrootte niet, omdat ze niet zijn ingesloten.
-5. **Kan Aspose.Cells verschillende afbeeldingsformaten verwerken?**
-   - Ja, webvriendelijke formaten zoals JPEG en PNG worden ondersteund.
+
+**Hoe kan ik een bestaande gekoppelde foto bijwerken?**  
+Wijzig de URL van de afbeelding met `AddLinkedPicture` met het nieuwe adres.
+
+**Mag ik linken naar privé-webadressen?**  
+Ja, zolang uw applicatie toegangsrechten heeft.
+
+**Wat zijn veelvoorkomende problemen bij het koppelen van afbeeldingen?**  
+Onjuiste URL's of netwerkbeperkingen kunnen het laden van afbeeldingen verhinderen.
+
+**Welke invloed hebben gekoppelde afbeeldingen op de bestandsgrootte?**  
+Gekoppelde afbeeldingen vergroten de Excel-bestandsgrootte niet, omdat ze niet zijn ingesloten.
+
+**Kan Aspose.Cells verschillende afbeeldingsformaten verwerken?**  
+Ja, webvriendelijke formaten zoals JPEG en PNG worden ondersteund.
 
 ## Bronnen
 - **Documentatie:** [Aspose.Cells voor .NET-documentatie](https://reference.aspose.com/cells/net/)

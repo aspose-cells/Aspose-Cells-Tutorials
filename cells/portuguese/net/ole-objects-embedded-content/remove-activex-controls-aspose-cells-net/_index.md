@@ -130,16 +130,21 @@ Aderir às práticas recomendadas do .NET garantirá um desempenho tranquilo e u
 Seguindo este guia, você aprendeu a remover controles ActiveX de pastas de trabalho do Excel com eficiência usando o Aspose.Cells para .NET. Esse recurso pode simplificar significativamente seu fluxo de trabalho ao lidar com planilhas complexas. Para aprimorar ainda mais suas habilidades, explore mais recursos da biblioteca Aspose.Cells e integre-os aos seus projetos.
 
 ## Seção de perguntas frequentes
-1. **O que é um controle ActiveX?**
-   - Um controle ActiveX é um componente de software usado para adicionar elementos interativos, como botões ou caixas de combinação, a arquivos do Excel.
-2. **Posso usar o Aspose.Cells com o .NET Core?**
-   - Sim, o Aspose.Cells para .NET oferece suporte ao .NET Core e versões posteriores.
-3. **Existe algum custo envolvido no uso do Aspose.Cells?**
-   - Um teste gratuito está disponível, mas o uso a longo prazo exige a compra de uma licença ou a obtenção de uma temporária.
-4. **Como lidar com erros ao remover controles ActiveX?**
-   - Use blocos try-catch para gerenciar exceções e registrar erros para solução de problemas.
-5. **Posso remover vários controles ActiveX de uma só vez?**
-   - Sim, itere através do `Shapes` coleta e aplica lógica de remoção conforme necessário.
+
+**O que é um controle ActiveX?**  
+Um controle ActiveX é um componente de software usado para adicionar elementos interativos, como botões ou caixas de combinação, a arquivos do Excel.
+
+**Posso usar o Aspose.Cells com o .NET Core?**  
+Sim, o Aspose.Cells para .NET oferece suporte ao .NET Core e versões posteriores.
+
+**Existe algum custo envolvido no uso do Aspose.Cells?**  
+Um teste gratuito está disponível, mas o uso a longo prazo exige a compra de uma licença ou a obtenção de uma temporária.
+
+**Como lidar com erros ao remover controles ActiveX?**  
+Use blocos try-catch para gerenciar exceções e registrar erros para solução de problemas.
+
+**Posso remover vários controles ActiveX de uma só vez?**  
+Sim, itere através do `Shapes` coleta e aplica lógica de remoção conforme necessário.
 
 ## Recursos
 - [Documentação do Aspose.Cells](https://reference.aspose.com/cells/net/)

@@ -175,20 +175,20 @@ Langkah selanjutnya dapat mencakup penjelajahan fitur-fitur Aspose.Cells lainnya
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells?**
-   - Aspose.Cells adalah pustaka yang memungkinkan pengembang untuk bekerja dengan file Excel secara terprogram dalam berbagai bahasa pemrograman, termasuk Java.
-   
-2. **Bagaimana cara menginstal Aspose.Cells untuk Java?**
-   - Gunakan alat manajemen dependensi Maven atau Gradle seperti yang ditunjukkan di atas.
+**Mi az Aspose.Cells?**  
+Aspose.Cells adalah pustaka yang memungkinkan pengembang untuk bekerja dengan file Excel secara terprogram dalam berbagai bahasa pemrograman, termasuk Java.
 
-3. **Dapatkah saya menggunakan solusi ini dalam aplikasi komersial?**
-   - Ya, tetapi Anda memerlukan lisensi yang valid dari Aspose untuk menghindari batasan evaluasi.
+**Bagaimana cara menginstal Aspose.Cells untuk Java?**  
+Gunakan alat manajemen dependensi Maven atau Gradle seperti yang ditunjukkan di atas.
 
-4. **Mengapa lebar kolom yang dapat diskalakan itu penting?**
-   - Mereka memastikan bahwa ekspor HTML Anda beradaptasi dengan baik di berbagai ukuran layar dan resolusi.
+**Dapatkah saya menggunakan solusi ini dalam aplikasi komersial?**  
+Ya, tetapi Anda memerlukan lisensi yang valid dari Aspose untuk menghindari batasan evaluasi.
 
-5. **Format apa lagi yang dapat ditangani Aspose.Cells selain Excel?**
-   - Selain file Excel (XLS, XLSX), ia mendukung CSV, PDF, dan banyak lagi.
+**Mengapa lebar kolom yang dapat diskalakan itu penting?**  
+Mereka memastikan bahwa ekspor HTML Anda beradaptasi dengan baik di berbagai ukuran layar dan resolusi.
+
+**Format apa lagi yang dapat ditangani Aspose.Cells selain Excel?**  
+Selain file Excel (XLS, XLSX), ia mendukung CSV, PDF, dan banyak lagi.
 
 Untuk eksplorasi dan dokumentasi lebih lanjut, kunjungi [Dokumentasi Aspose.Cells untuk Java](https://reference.aspose.com/cells/java/).
 

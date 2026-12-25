@@ -147,20 +147,21 @@ Eksperymentuj dalej, poznając inne funkcje Aspose.Cells, takie jak wstawianie w
 **Wezwanie do działania**: Spróbuj wdrożyć to rozwiązanie w swoich projektach i odkryj pełen potencjał Aspose.Cells!
 
 ## Sekcja FAQ (H2)
-1. **Jak obsługiwać duże pliki Excela za pomocą Aspose.Cells?**
-   - Użyj interfejsów API przesyłania strumieniowego i dostosuj ustawienia JVM w celu lepszego zarządzania pamięcią.
-   
-2. **Czy mogę używać Aspose.Cells bez licencji?**
-   - Tak, ale wynik będzie miał znaki wodne oceny. Rozważ uzyskanie tymczasowej lub zakupionej licencji.
 
-3. **Jaka jest różnica pomiędzy konfiguracjami Maven i Gradle dla Aspose.Cells?**
-   - Oba zarządzają zależnościami. Wybierz opcję zależnie od preferencji systemu kompilacji swojego projektu.
+**Jak obsługiwać duże pliki Excela za pomocą Aspose.Cells?**  
+Użyj interfejsów API przesyłania strumieniowego i dostosuj ustawienia JVM w celu lepszego zarządzania pamięcią.
 
-4. **Jak dostosować logikę wstawiania kolumn?**
-   - Wykorzystaj inne metody w `Cells` klasa umożliwiająca manipulowanie strukturami skoroszytu w razie potrzeby.
+**Czy mogę używać Aspose.Cells bez licencji?**  
+Tak, ale wynik będzie miał znaki wodne oceny. Rozważ uzyskanie tymczasowej lub zakupionej licencji.
 
-5. **Czy istnieją jakieś ograniczenia przy wstawianiu kolumn za pomocą Aspose.Cells?**
-   - Upewnij się, że wartości komórek i formuły zostaną prawidłowo dostosowane po ich wstawieniu, aby uniknąć niespójności danych.
+**Jaka jest różnica pomiędzy konfiguracjami Maven i Gradle dla Aspose.Cells?**  
+Oba zarządzają zależnościami. Wybierz opcję zależnie od preferencji systemu kompilacji swojego projektu.
+
+**Jak dostosować logikę wstawiania kolumn?**  
+Wykorzystaj inne metody w `Cells` klasa umożliwiająca manipulowanie strukturami skoroszytu w razie potrzeby.
+
+**Czy istnieją jakieś ograniczenia przy wstawianiu kolumn za pomocą Aspose.Cells?**  
+Upewnij się, że wartości komórek i formuły zostaną prawidłowo dostosowane po ich wstawieniu, aby uniknąć niespójności danych.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/java/)

@@ -121,20 +121,20 @@ Ya aprendió a usar Aspose.Cells para Java para comprobar si un proyecto de VBA 
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es una firma de proyecto VBA?**
-   - Una firma digital que confirma la autenticidad e integridad de un libro de trabajo habilitado para macros.
+**¿Qué es una firma de proyecto VBA?**  
+Una firma digital que confirma la autenticidad e integridad de un libro de trabajo habilitado para macros.
 
-2. **¿Puedo utilizar Aspose.Cells para fines no comerciales?**
-   - Sí, puedes comenzar con una prueba gratuita para explorar sus capacidades para proyectos personales o educativos.
+**¿Puedo utilizar Aspose.Cells para fines no comerciales?**  
+Sí, puedes comenzar con una prueba gratuita para explorar sus capacidades para proyectos personales o educativos.
 
-3. **¿Cómo manejo archivos grandes de Excel con Aspose.Cells?**
-   - Optimice el uso de la memoria eliminando los objetos de forma adecuada y considere procesar los archivos en fragmentos si es necesario.
+**¿Cómo manejo archivos grandes de Excel con Aspose.Cells?**  
+Optimice el uso de la memoria eliminando los objetos de forma adecuada y considere procesar los archivos en fragmentos si es necesario.
 
-4. **¿Hay soporte disponible si encuentro problemas?**
-   - Por supuesto, consulta los foros de Aspose para obtener soporte de la comunidad o comunícate con su servicio de atención al cliente.
+**¿Hay soporte disponible si encuentro problemas?**  
+Por supuesto, consulta los foros de Aspose para obtener soporte de la comunidad o comunícate con su servicio de atención al cliente.
 
-5. **¿Qué otros formatos de documentos puede manejar Aspose.Cells?**
-   - Además de los libros de Excel, admite varios formatos de archivos como CSV, ODS y PDF.
+**¿Qué otros formatos de documentos puede manejar Aspose.Cells?**  
+Además de los libros de Excel, admite varios formatos de archivos como CSV, ODS y PDF.
 
 ## Recursos
 

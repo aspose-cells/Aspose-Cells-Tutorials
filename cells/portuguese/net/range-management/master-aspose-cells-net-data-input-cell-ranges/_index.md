@@ -103,16 +103,21 @@ Seguindo este guia, você aprendeu a automatizar o processo de entrada de dados 
 Pronto para experimentar? Implemente essas técnicas hoje mesmo e experimente o poder da automação com o Aspose.Cells .NET!
 
 ## Seção de perguntas frequentes
-1. **O que é Aspose.Cells?**
-   - Uma biblioteca poderosa usada para manipulação de planilhas em aplicativos .NET.
-2. **Posso usar o Aspose.Cells sem comprar uma licença?**
-   - Sim, comece com um teste gratuito para explorar seus recursos.
-3. **Como lidar com arquivos grandes do Excel de forma eficiente?**
-   - Otimize o uso de memória e considere o processamento assíncrono para melhor desempenho.
-4. **Quais são alguns usos comuns do Aspose.Cells nas empresas?**
-   - Automatizando a geração de relatórios, gerenciando dados financeiros e simplificando o controle de estoque.
-5. **Há suporte disponível caso eu encontre problemas com o Aspose.Cells?**
-   - Sim, visite o [Fórum Aspose](https://forum.aspose.com/c/cells/9) para obter suporte da comunidade ou entre em contato diretamente com o atendimento ao cliente.
+
+**O que é Aspose.Cells?**  
+Uma biblioteca poderosa usada para manipulação de planilhas em aplicativos .NET.
+
+**Posso usar o Aspose.Cells sem comprar uma licença?**  
+Sim, comece com um teste gratuito para explorar seus recursos.
+
+**Como lidar com arquivos grandes do Excel de forma eficiente?**  
+Otimize o uso de memória e considere o processamento assíncrono para melhor desempenho.
+
+**Quais são alguns usos comuns do Aspose.Cells nas empresas?**  
+Automatizando a geração de relatórios, gerenciando dados financeiros e simplificando o controle de estoque.
+
+**Há suporte disponível caso eu encontre problemas com o Aspose.Cells?**  
+Sim, visite o [Fórum Aspose](https://forum.aspose.com/c/cells/9) para obter suporte da comunidade ou entre em contato diretamente com o atendimento ao cliente.
 
 ## Recursos
 - Documentação: [Referência do Aspose Cells .NET](https://reference.aspose.com/cells/net/)

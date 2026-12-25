@@ -141,16 +141,21 @@ Ya domina la adición y administración de propiedades ContentType con Aspose.Ce
 ¿Listo para mejorar tus soluciones de Excel? ¡Implementa esta solución en tu próximo proyecto y descubre la diferencia!
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es una propiedad ContentType en Aspose.Cells para .NET?**
-   - Es una propiedad personalizada que puede agregar a un libro de Excel para administrar metadatos o información adicional.
-2. **¿Puedo utilizar propiedades ContentType con otros lenguajes de programación compatibles con Aspose.Cells?**
-   - Sí, hay funcionalidades similares disponibles en varios lenguajes de programación como Java y C++.
-3. **¿Cómo manejo los errores al agregar propiedades ContentType?**
-   - Envuelva su código en bloques try-catch para administrar las excepciones con elegancia.
-4. **¿Cuál es el número máximo de propiedades ContentType permitidas por libro de trabajo?**
-   - No hay un límite específico, pero asegúrese de usarlos con criterio por razones de rendimiento.
-5. **¿Puedo eliminar propiedades de ContentType de un libro de trabajo existente?**
-   - Sí, puede utilizar los métodos proporcionados por Aspose.Cells para eliminar o modificar estas propiedades.
+
+**¿Qué es una propiedad ContentType en Aspose.Cells para .NET?**  
+Es una propiedad personalizada que puede agregar a un libro de Excel para administrar metadatos o información adicional.
+
+**¿Puedo utilizar propiedades ContentType con otros lenguajes de programación compatibles con Aspose.Cells?**  
+Sí, hay funcionalidades similares disponibles en varios lenguajes de programación como Java y C++.
+
+**¿Cómo manejo los errores al agregar propiedades ContentType?**  
+Envuelva su código en bloques try-catch para administrar las excepciones con elegancia.
+
+**¿Cuál es el número máximo de propiedades ContentType permitidas por libro de trabajo?**  
+No hay un límite específico, pero asegúrese de usarlos con criterio por razones de rendimiento.
+
+**¿Puedo eliminar propiedades de ContentType de un libro de trabajo existente?**  
+Sí, puede utilizar los métodos proporcionados por Aspose.Cells para eliminar o modificar estas propiedades.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/cells/net/)

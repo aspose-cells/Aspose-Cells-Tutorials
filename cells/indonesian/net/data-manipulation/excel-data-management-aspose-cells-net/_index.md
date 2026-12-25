@@ -123,16 +123,21 @@ Anda kini telah mempelajari cara memuat file ODS ke dalam aplikasi .NET mengguna
 Untuk menjelajahi lebih jauh fitur-fitur Aspose.Cells, pertimbangkan untuk menyelami [dokumentáció](https://reference.aspose.com/cells/net/) atau bereksperimen dengan fungsi yang lebih canggih yang tersedia di perpustakaan mereka.
 
 ## GYIK szekció
-1. **Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells segítségével?**
-   - Gunakan operasi massal dan kelola sumber daya dengan hati-hati untuk mengoptimalkan kinerja.
-2. **Ingyenesen használhatom az Aspose.Cells-t?**
-   - Ya, uji coba gratis tersedia, tetapi Anda mungkin memerlukan lisensi untuk penggunaan jangka panjang.
-3. **Format file apa yang didukung oleh Aspose.Cells?**
-   - Mendukung berbagai format termasuk XLSX, ODS, dan CSV.
-4. **Bagaimana cara menangani masalah lisensi dengan Aspose.Cells?**
-   - Ikuti langkah-langkah untuk memperoleh lisensi sementara atau penuh dari situs web mereka.
-5. **Hol találok támogatást, ha problémákba ütközöm?**
-   - Látogassa meg a [Aspose támogatói fórum](https://forum.aspose.com/c/cells/9) segítségért.
+
+**Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells segítségével?**  
+Gunakan operasi massal dan kelola sumber daya dengan hati-hati untuk mengoptimalkan kinerja.
+
+**Ingyenesen használhatom az Aspose.Cells-t?**  
+Ya, uji coba gratis tersedia, tetapi Anda mungkin memerlukan lisensi untuk penggunaan jangka panjang.
+
+**Format file apa yang didukung oleh Aspose.Cells?**  
+Mendukung berbagai format termasuk XLSX, ODS, dan CSV.
+
+**Bagaimana cara menangani masalah lisensi dengan Aspose.Cells?**  
+Ikuti langkah-langkah untuk memperoleh lisensi sementara atau penuh dari situs web mereka.
+
+**Hol találok támogatást, ha problémákba ütközöm?**  
+Látogassa meg a [Aspose támogatói fórum](https://forum.aspose.com/c/cells/9) segítségért.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/net/)

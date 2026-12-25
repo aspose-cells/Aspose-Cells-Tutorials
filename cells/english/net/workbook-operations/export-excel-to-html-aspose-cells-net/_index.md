@@ -138,16 +138,21 @@ Ready to try it out? Implement these steps in your project and see the differenc
 ## FAQ Section
 
 ### Frequently Asked Questions
-1. **How can I obtain a temporary license for Aspose.Cells?**
-   - Visit the [Temporary License Page](https://purchase.aspose.com/temporary-license/) on Aspose's website.
-2. **Can I export multiple Excel files at once?**
-   - Yes, loop through your file collection and apply the same logic to each workbook.
-3. **What should I do if my output HTML is not as expected?**
-   - Verify that `ExportFrameScriptsAndProperties` is set to false and check directory paths for errors.
-4. **Are there any limitations in using Aspose.Cells for .NET?**
-   - While powerful, ensure you review the library’s documentation for specific feature limitations.
-5. **How can I integrate this solution into a larger application?**
-   - Consider encapsulating your logic within a service class and integrating it via dependency injection.
+
+**How can I obtain a temporary license for Aspose.Cells?**  
+Visit the [Temporary License Page](https://purchase.aspose.com/temporary-license/) on Aspose's website.
+
+**Can I export multiple Excel files at once?**  
+Yes, loop through your file collection and apply the same logic to each workbook.
+
+**What should I do if my output HTML is not as expected?**  
+Verify that `ExportFrameScriptsAndProperties` is set to false and check directory paths for errors.
+
+**Are there any limitations in using Aspose.Cells for .NET?**  
+While powerful, ensure you review the library’s documentation for specific feature limitations.
+
+**How can I integrate this solution into a larger application?**  
+Consider encapsulating your logic within a service class and integrating it via dependency injection.
 
 ## Resources
 - [Aspose.Cells Documentation](https://reference.aspose.com/cells/net/)

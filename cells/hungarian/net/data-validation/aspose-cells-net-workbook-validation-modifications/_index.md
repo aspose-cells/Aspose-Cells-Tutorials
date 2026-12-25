@@ -136,16 +136,21 @@ Most már elsajátítottad a munkafüzet-érvényesítések módosításának al
 Készen állsz arra, hogy Excel automatizálási készségeidet a következő szintre emeld? Próbáld ki ezeket a megoldásokat még ma!
 
 ## GYIK szekció
-1. **Hogyan szerezhetek ideiglenes engedélyt hosszabbított tesztelésre?**  
-   Látogatás [Aspose ideiglenes engedély](https://purchase.aspose.com/temporary-license/) további információért az ingyenes ideiglenes jogosítvány beszerzéséről.
-2. **Az Aspose.Cells hatékonyan tudja kezelni a nagy Excel fájlokat?**  
-   Igen, optimalizált memóriakezelési technikákkal és hatékony adatfeldolgozási gyakorlatokkal az Aspose.Cells hatékonyan képes feldolgozni a jelentős Excel-munkafüzeteket.
-3. **Milyen gyakori hibák fordulnak elő az érvényesítések módosításakor?**  
-   Győződjön meg arról, hogy a munkalap és az érvényesítési indexek léteznek a probléma elkerülése érdekében. `IndexOutOfRangeException`Mindig ellenőrizze a forrás- és kimeneti könyvtárak elérési útját.
-4. **Hogyan oldhatom meg a fájlok mentésével kapcsolatos problémákat?**  
-   Ellenőrizze a fájlelérési út jogosultságait, és győződjön meg arról, hogy az alkalmazás rendelkezik írási hozzáféréssel a megadott könyvtárhoz.
-5. **Vannak-e korlátozások az Aspose.Cells által támogatott Excel-verziókra vonatkozóan?**  
-   Az Aspose.Cells számos Excel formátumot támogat, beleértve a régebbi verziókat, mint például az Excel 97-2003, és az újabbakat, mint például az XLSX és az XLSM.
+
+**Hogyan szerezhetek ideiglenes engedélyt hosszabbított tesztelésre?**  
+Látogatás [Aspose ideiglenes engedély](https://purchase.aspose.com/temporary-license/) további információért az ingyenes ideiglenes jogosítvány beszerzéséről.
+
+**Az Aspose.Cells hatékonyan tudja kezelni a nagy Excel fájlokat?**  
+Igen, optimalizált memóriakezelési technikákkal és hatékony adatfeldolgozási gyakorlatokkal az Aspose.Cells hatékonyan képes feldolgozni a jelentős Excel-munkafüzeteket.
+
+**Milyen gyakori hibák fordulnak elő az érvényesítések módosításakor?**  
+Győződjön meg arról, hogy a munkalap és az érvényesítési indexek léteznek a probléma elkerülése érdekében. `IndexOutOfRangeException`Mindig ellenőrizze a forrás- és kimeneti könyvtárak elérési útját.
+
+**Hogyan oldhatom meg a fájlok mentésével kapcsolatos problémákat?**  
+Ellenőrizze a fájlelérési út jogosultságait, és győződjön meg arról, hogy az alkalmazás rendelkezik írási hozzáféréssel a megadott könyvtárhoz.
+
+**Vannak-e korlátozások az Aspose.Cells által támogatott Excel-verziókra vonatkozóan?**  
+Az Aspose.Cells számos Excel formátumot támogat, beleértve a régebbi verziókat, mint például az Excel 97-2003, és az újabbakat, mint például az XLSX és az XLSM.
 
 ## Erőforrás
 Fedezze fel további információit ezekkel az értékes forrásokkal:

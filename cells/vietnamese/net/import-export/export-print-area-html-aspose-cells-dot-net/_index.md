@@ -163,20 +163,20 @@ Hãy thực hiện bước tiếp theo: thử triển khai các giải pháp nà
 
 ## Phần Câu hỏi thường gặp
 
-1. **Yêu cầu hệ thống để sử dụng Aspose.Cells với .NET là gì?**
-   - Phiên bản tương thích của .NET Framework (4.7.2+) và Visual Studio hoặc IDE tương tự.
-   
-2. **Tôi có thể xuất toàn bộ bảng tính sang HTML thay vì chỉ in một số vùng không?**
-   - Vâng, thiết lập `ExportPrintAreaOnly` để sai trong `HtmlSaveOptions`.
+**Yêu cầu hệ thống để sử dụng Aspose.Cells với .NET là gì?**  
+Phiên bản tương thích của .NET Framework (4.7.2+) và Visual Studio hoặc IDE tương tự.
 
-3. **Làm thế nào tôi có thể xử lý các tệp Excel lớn mà không gặp phải vấn đề về bộ nhớ?**
-   - Sử dụng các kỹ thuật xử lý dữ liệu hiệu quả và quản lý tài nguyên bằng cách phân bổ các đối tượng hợp lý.
+**Tôi có thể xuất toàn bộ bảng tính sang HTML thay vì chỉ in một số vùng không?**  
+Vâng, thiết lập `ExportPrintAreaOnly` để sai trong `HtmlSaveOptions`.
 
-4. **Có thể áp dụng kiểu tùy chỉnh khi xuất HTML không?**
-   - Có, bạn có thể cấu hình kiểu bằng cách sử dụng các thuộc tính có sẵn trong `HtmlSaveOptions`.
+**Làm thế nào tôi có thể xử lý các tệp Excel lớn mà không gặp phải vấn đề về bộ nhớ?**  
+Sử dụng các kỹ thuật xử lý dữ liệu hiệu quả và quản lý tài nguyên bằng cách phân bổ các đối tượng hợp lý.
 
-5. **Tôi sẽ nhận được hỗ trợ nào nếu gặp sự cố với Aspose.Cells?**
-   - Truy cập diễn đàn Aspose hoặc tham khảo tài liệu của họ để khắc phục sự cố và được cộng đồng hỗ trợ.
+**Có thể áp dụng kiểu tùy chỉnh khi xuất HTML không?**  
+Có, bạn có thể cấu hình kiểu bằng cách sử dụng các thuộc tính có sẵn trong `HtmlSaveOptions`.
+
+**Tôi sẽ nhận được hỗ trợ nào nếu gặp sự cố với Aspose.Cells?**  
+Truy cập diễn đàn Aspose hoặc tham khảo tài liệu của họ để khắc phục sự cố và được cộng đồng hỗ trợ.
 
 ## Tài nguyên
 

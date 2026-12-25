@@ -131,16 +131,21 @@ Ontdek meer functies van Aspose.Cells, zoals gegevensvalidatie en formulebereken
 Probeer deze oplossingen in uw volgende project te implementeren en ontdek hoe ze uw rapportageprocessen kunnen stroomlijnen!
 
 ## FAQ-sectie
-1. **Hoe verander ik de taal voor totalen?**
-   - Verlengen `GlobalizationSettings` en overschrijfmethoden zoals `getTotalName`.
-2. **Waarvoor wordt Aspose.Cells gebruikt?**
-   - Het is een krachtige bibliotheek voor het beheren van Excel-bestanden in Java, met functies zoals het lezen, schrijven en aanpassen van spreadsheets.
-3. **Kan ik Aspose.Cells gebruiken met andere JVM-talen?**
-   - Ja, het kan worden geïntegreerd in projecten met behulp van Kotlin of Scala.
-4. **Wat zijn de voordelen van Aspose.Cells ten opzichte van Apache POI?**
-   - Aspose.Cells biedt geavanceerde functies, zoals betere prestaties en een uitgebreidere set functionaliteiten voor complexe Excel-bewerkingen.
-5. **Hoe los ik problemen met Aspose.Cells op?**
-   - Controleer uw licentie-instellingen, zorg ervoor dat u de juiste versie gebruikt en raadpleeg de [Aspose-forum](https://forum.aspose.com/c/cells/9) voor ondersteuning.
+
+**Hoe verander ik de taal voor totalen?**  
+Verlengen `GlobalizationSettings` en overschrijfmethoden zoals `getTotalName`.
+
+**Waarvoor wordt Aspose.Cells gebruikt?**  
+Het is een krachtige bibliotheek voor het beheren van Excel-bestanden in Java, met functies zoals het lezen, schrijven en aanpassen van spreadsheets.
+
+**Kan ik Aspose.Cells gebruiken met andere JVM-talen?**  
+Ja, het kan worden geïntegreerd in projecten met behulp van Kotlin of Scala.
+
+**Wat zijn de voordelen van Aspose.Cells ten opzichte van Apache POI?**  
+Aspose.Cells biedt geavanceerde functies, zoals betere prestaties en een uitgebreidere set functionaliteiten voor complexe Excel-bewerkingen.
+
+**Hoe los ik problemen met Aspose.Cells op?**  
+Controleer uw licentie-instellingen, zorg ervoor dat u de juiste versie gebruikt en raadpleeg de [Aspose-forum](https://forum.aspose.com/c/cells/9) voor ondersteuning.
 
 ## Bronnen
 - **Documentatie**: https://reference.aspose.com/cells/java/

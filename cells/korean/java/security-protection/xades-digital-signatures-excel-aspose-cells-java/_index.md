@@ -153,16 +153,20 @@ Aspose.Cells의 광범위한 API를 사용하여 SAP나 Oracle과 같은 엔터�
 
 ## FAQ 섹션
 
-1. **Aspose.Cells for Java는 무엇에 사용되나요?**
-   - Aspose.Cells for Java는 Java 애플리케이션에서 Excel 파일을 만들고, 수정하고, 변환하도록 설계된 라이브러리입니다.
-2. **Aspose.Cells에 대한 Maven 종속성을 어떻게 설정합니까?**
-   - 관련 내용을 추가하세요 `<dependency>` 당신의 입장 `pom.xml` 위에 표시된 대로 파일입니다.
-3. **XAdES를 사용하여 여러 문서에 동시에 서명할 수 있나요?**
-   - 이 튜토리얼에서는 단일 문서를 다루지만 루프와 비슷한 논리를 사용하여 여러 Excel 파일을 일괄 처리하도록 확장할 수 있습니다.
-4. **Aspose.Cells 문제에 대한 지원은 어디에서 받을 수 있나요?**
-   - 방문하세요 [Aspose 포럼](https://forum.aspose.com/c/cells/9) 커뮤니티와 공식적인 지원을 위해.
-5. **Aspose.Cells를 사용하는 데 비용이 드나요?**
-   - 무료 체험판은 제공되지만, 장기간 사용하려면 라이선스를 구매하거나 임시 라이선스를 받아야 합니다.
+**Aspose.Cells for Java는 무엇에 사용되나요?**  
+Aspose.Cells for Java는 Java 애플리케이션에서 Excel 파일을 만들고, 수정하고, 변환하도록 설계된 라이브러리입니다.
+
+**Aspose.Cells에 대한 Maven 종속성을 어떻게 설정합니까?**  
+관련 내용을 추가하세요 `<dependency>` 당신의 입장 `pom.xml` 위에 표시된 대로 파일입니다.
+
+**XAdES를 사용하여 여러 문서에 동시에 서명할 수 있나요?**  
+이 튜토리얼에서는 단일 문서를 다루지만 루프와 비슷한 논리를 사용하여 여러 Excel 파일을 일괄 처리하도록 확장할 수 있습니다.
+
+**Aspose.Cells 문제에 대한 지원은 어디에서 받을 수 있나요?**  
+방문하세요 [Aspose 포럼](https://forum.aspose.com/c/cells/9) 커뮤니티와 공식적인 지원을 위해.
+
+**Aspose.Cells를 사용하는 데 비용이 드나요?**  
+무료 체험판은 제공되지만, 장기간 사용하려면 라이선스를 구매하거나 임시 라이선스를 받아야 합니다.
 
 ## 자원
 - 선적 서류 비치: [Aspose.Cells Java 참조](https://reference.aspose.com/cells/java/)

@@ -177,16 +177,21 @@ tym samouczku nauczyłeś się, jak ustawiać i wyświetlać różne rozmiary pa
 **Wezwanie do działania**:Wypróbuj to rozwiązanie w swoim kolejnym projekcie i przekonaj się, jak bezproblemowo można dostosować rozmiar papieru!
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.Cells?**
-   - Biblioteka umożliwiająca programowe zarządzanie plikami Excela, oferująca zaawansowane możliwości manipulacji.
-2. **Czy mogę ustawić niestandardowe rozmiary papieru, których nie ma na liście?**
-   - Tak, za pomocą `CustomPaperSize` W `PageSetup`.
-3. **Jak wydajnie obsługiwać duże skoroszyty?**
-   - Załaduj tylko niezbędne arkusze kalkulacyjne i wykorzystaj funkcje zarządzania pamięcią Aspose.
-4. **Jakie są korzyści ze stosowania Aspose.Cells dla .NET?**
-   - Ułatwia pracę z plikami Excela, obsługuje wiele formatów i zapewnia wysoką wydajność.
-5. **Gdzie mogę znaleźć więcej dokumentacji na temat Aspose.Cells?**
-   - Odwiedzać [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/) aby uzyskać kompleksowe przewodniki i przykłady.
+
+**Czym jest Aspose.Cells?**  
+Biblioteka umożliwiająca programowe zarządzanie plikami Excela, oferująca zaawansowane możliwości manipulacji.
+
+**Czy mogę ustawić niestandardowe rozmiary papieru, których nie ma na liście?**  
+Tak, za pomocą `CustomPaperSize` W `PageSetup`.
+
+**Jak wydajnie obsługiwać duże skoroszyty?**  
+Załaduj tylko niezbędne arkusze kalkulacyjne i wykorzystaj funkcje zarządzania pamięcią Aspose.
+
+**Jakie są korzyści ze stosowania Aspose.Cells dla .NET?**  
+Ułatwia pracę z plikami Excela, obsługuje wiele formatów i zapewnia wysoką wydajność.
+
+**Gdzie mogę znaleźć więcej dokumentacji na temat Aspose.Cells?**  
+Odwiedzać [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/) aby uzyskać kompleksowe przewodniki i przykłady.
 
 ## Zasoby
 - **Dokumentacja**: [Aspose.Cells .NET Dokumentacja](https://reference.aspose.com/cells/net/)

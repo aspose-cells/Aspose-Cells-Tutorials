@@ -148,16 +148,20 @@ Artık Aspose.Cells for Java kullanarak sayı ve özel tarih biçimlerinin nası
 
 ## SSS Bölümü
 
-1. **Java için Aspose.Cells nedir?**
-   - Excel dosyalarını Java'da programlı olarak yönetmeye yarayan bir kütüphane.
-2. **Aynı stile sahip birden fazla satırı nasıl biçimlendirebilirim?**
-   - Her satırda döngü yapın ve stili kullanarak uygulayın `applyStyle` yöntem.
-3. **Lisans satın almadan bu kütüphaneyi kullanabilir miyim?**
-   - Evet, özelliklerini keşfetmek için ücretsiz denemeye başlayabilirsiniz.
-4. **Tüm sayfaları aynı anda biçimlendirmek mümkün müdür?**
-   - Tüm sayfalar için doğrudan desteklenmese de, satırlara veya sütunlara stilleri etkili bir şekilde uygulayın.
-5. **Aspose.Cells'i kullanmak için sistem gereksinimleri nelerdir?**
-   - Uyumlu bir Java ortamı (JDK 8+) ve IntelliJ IDEA veya Eclipse gibi bir IDE.
+**Java için Aspose.Cells nedir?**  
+Excel dosyalarını Java'da programlı olarak yönetmeye yarayan bir kütüphane.
+
+**Aynı stile sahip birden fazla satırı nasıl biçimlendirebilirim?**  
+Her satırda döngü yapın ve stili kullanarak uygulayın `applyStyle` yöntem.
+
+**Lisans satın almadan bu kütüphaneyi kullanabilir miyim?**  
+Evet, özelliklerini keşfetmek için ücretsiz denemeye başlayabilirsiniz.
+
+**Tüm sayfaları aynı anda biçimlendirmek mümkün müdür?**  
+Tüm sayfalar için doğrudan desteklenmese de, satırlara veya sütunlara stilleri etkili bir şekilde uygulayın.
+
+**Aspose.Cells'i kullanmak için sistem gereksinimleri nelerdir?**  
+Uyumlu bir Java ortamı (JDK 8+) ve IntelliJ IDEA veya Eclipse gibi bir IDE.
 
 ## Kaynaklar
 

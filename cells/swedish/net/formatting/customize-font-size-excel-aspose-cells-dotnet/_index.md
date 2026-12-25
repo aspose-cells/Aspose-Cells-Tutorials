@@ -106,16 +106,22 @@ Nästa steg:
 - Experimentera med andra stilalternativ som färg, fetstil eller kursiv stil
 Redo att dyka djupare? Försök att implementera dessa lösningar i dina projekt idag!
 ## Vanliga frågor (H2)
-1. **Hur ändrar jag teckensnitt förutom storlek?**
-   - Använda `style.Font.Bold`, `style.Font.Italic` för fetstil och kursiv stil.
-2. **Vad händer om skapandet av katalogen misslyckas?**
-   - Kontrollera filbehörigheter eller problem med diskutrymme.
-3. **Kan Aspose.Cells hantera stora Excel-filer effektivt?**
-   - Ja, den är optimerad för att hantera komplexa kalkylblad med hög prestanda.
-4. **Finns det stöd för andra programmeringsspråk förutom C#?**
-   - Aspose.Cells stöder olika .NET-kompatibla språk och har även bibliotek för Java, Python, etc.
-5. **Hur använder jag stilar på flera celler samtidigt?**
-   - Använd en loop- eller områdesmarkering för att tillämpa stilar på flera celler samtidigt.
+
+**Hur ändrar jag teckensnitt förutom storlek?**  
+Använda `style.Font.Bold`, `style.Font.Italic` för fetstil och kursiv stil.
+
+**Vad händer om skapandet av katalogen misslyckas?**  
+Kontrollera filbehörigheter eller problem med diskutrymme.
+
+**Kan Aspose.Cells hantera stora Excel-filer effektivt?**  
+Ja, den är optimerad för att hantera komplexa kalkylblad med hög prestanda.
+
+**Finns det stöd för andra programmeringsspråk förutom C#?**  
+Aspose.Cells stöder olika .NET-kompatibla språk och har även bibliotek för Java, Python, etc.
+
+**Hur använder jag stilar på flera celler samtidigt?**  
+Använd en loop- eller områdesmarkering för att tillämpa stilar på flera celler samtidigt.
+
 ## Resurser
 - [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/)
 - [Ladda ner Aspose.Cells](https://releases.aspose.com/cells/net/)

@@ -164,16 +164,21 @@ Bây giờ bạn đã khám phá những điều cơ bản về việc tạo và
 - Tích hợp Aspose.Cells vào các ứng dụng rộng hơn để tận dụng hết tiềm năng của nó.
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Cells dành cho .NET là gì?**
-   - Một thư viện mạnh mẽ để quản lý các tệp Excel trong các ứng dụng .NET, cho phép tạo và định dạng sổ làm việc theo chương trình.
-2. **Làm thế nào để cài đặt Aspose.Cells cho .NET?**
-   - Sử dụng trình quản lý gói NuGet hoặc .NET CLI như đã trình bày trước đó để thêm gói này vào dự án của bạn.
-3. **Tôi có thể áp dụng kiểu cho nhiều ô cùng lúc không?**
-   - Có, bằng cách tạo một đối tượng kiểu và áp dụng nó vào từng ô riêng lẻ.
-4. **Một số ứng dụng phổ biến của Aspose.Cells trong các ứng dụng kinh doanh là gì?**
-   - Báo cáo tài chính, phân tích dữ liệu và quản lý hàng tồn kho là những trường hợp sử dụng phổ biến.
-5. **Làm thế nào để lưu tệp Excel bằng Aspose.Cells?**
-   - Sử dụng `Save` phương thức của đối tượng Workbook để lưu trữ workbook của bạn tại vị trí mong muốn.
+
+**Aspose.Cells dành cho .NET là gì?**  
+Một thư viện mạnh mẽ để quản lý các tệp Excel trong các ứng dụng .NET, cho phép tạo và định dạng sổ làm việc theo chương trình.
+
+**Làm thế nào để cài đặt Aspose.Cells cho .NET?**  
+Sử dụng trình quản lý gói NuGet hoặc .NET CLI như đã trình bày trước đó để thêm gói này vào dự án của bạn.
+
+**Tôi có thể áp dụng kiểu cho nhiều ô cùng lúc không?**  
+Có, bằng cách tạo một đối tượng kiểu và áp dụng nó vào từng ô riêng lẻ.
+
+**Một số ứng dụng phổ biến của Aspose.Cells trong các ứng dụng kinh doanh là gì?**  
+Báo cáo tài chính, phân tích dữ liệu và quản lý hàng tồn kho là những trường hợp sử dụng phổ biến.
+
+**Làm thế nào để lưu tệp Excel bằng Aspose.Cells?**  
+Sử dụng `Save` phương thức của đối tượng Workbook để lưu trữ workbook của bạn tại vị trí mong muốn.
 
 ## Tài nguyên
 Để biết thêm thông tin:

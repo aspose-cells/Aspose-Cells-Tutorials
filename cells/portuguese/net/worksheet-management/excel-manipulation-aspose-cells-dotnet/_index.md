@@ -171,20 +171,21 @@ Agora você domina a arte de copiar e mover planilhas dentro e entre pastas de t
 Explore outros recursos do Aspose.Cells, como manipulação de dados e recursos de formatação, para aproveitar totalmente seu potencial em seus projetos.
 
 ## Seção de perguntas frequentes (H2)
-1. **Posso copiar várias folhas de uma vez?**
-   - Sim, itere por uma coleção de planilhas e use o `Copy` método para cada um.
-   
-2. **E se a planilha de destino já existir ao copiar entre pastas de trabalho?**
-   - O `Add()` O método criará uma nova planilha independentemente dos nomes existentes; garanta uma nomenclatura exclusiva para evitar sobrescrever.
-   
-3. **Como lidar com arquivos grandes de forma eficiente?**
-   - Considere dividir as tarefas em partes menores e aproveitar operações assíncronas sempre que possível.
 
-4. **É possível copiar somente dados selecionados dentro de uma planilha?**
-   - Aspose.Cells permite a cópia de intervalos de células, proporcionando flexibilidade em quais dados você duplica.
+**Posso copiar várias folhas de uma vez?**  
+Sim, itere por uma coleção de planilhas e use o `Copy` método para cada um.
 
-5. **Quais opções de licenciamento estão disponíveis para uso comercial?**
-   - A Aspose oferece vários modelos de preços; entre em contato com a equipe de vendas para obter informações detalhadas adaptadas às suas necessidades.
+**E se a planilha de destino já existir ao copiar entre pastas de trabalho?**  
+O `Add()` O método criará uma nova planilha independentemente dos nomes existentes; garanta uma nomenclatura exclusiva para evitar sobrescrever.
+
+**Como lidar com arquivos grandes de forma eficiente?**  
+Considere dividir as tarefas em partes menores e aproveitar operações assíncronas sempre que possível.
+
+**É possível copiar somente dados selecionados dentro de uma planilha?**  
+Aspose.Cells permite a cópia de intervalos de células, proporcionando flexibilidade em quais dados você duplica.
+
+**Quais opções de licenciamento estão disponíveis para uso comercial?**  
+A Aspose oferece vários modelos de preços; entre em contato com a equipe de vendas para obter informações detalhadas adaptadas às suas necessidades.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/cells/net/)

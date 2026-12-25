@@ -165,25 +165,20 @@ Pronto para experimentar? Implemente esta solução hoje mesmo!
 
 ## Seção de perguntas frequentes
 
-1. **Qual é o uso principal de exportar comentários do Excel para HTML?**
+**Qual é o uso principal de exportar comentários do Excel para HTML?**  
+Exportar comentários pode melhorar a compreensão dos dados ao fornecer contexto diretamente em aplicativos baseados na web.
 
-   Exportar comentários pode melhorar a compreensão dos dados ao fornecer contexto diretamente em aplicativos baseados na web.
+**Posso personalizar quais comentários são exportados?**  
+Sim, modificando a pasta de trabalho antes de salvar ou usando recursos adicionais do Aspose.Cells para filtrar dados.
 
-2. **Posso personalizar quais comentários são exportados?**
+**Aspose.Cells é gratuito para uso em projetos comerciais?**  
+Você precisará de uma licença adquirida para obter funcionalidade completa em ambientes comerciais, embora uma versão de teste esteja disponível.
 
-   Sim, modificando a pasta de trabalho antes de salvar ou usando recursos adicionais do Aspose.Cells para filtrar dados.
+**Como lidar com arquivos grandes do Excel com muitos comentários?**  
+Utilize métodos de streaming e otimize as práticas de gerenciamento de memória, conforme descrito na seção de desempenho.
 
-3. **Aspose.Cells é gratuito para uso em projetos comerciais?**
-
-   Você precisará de uma licença adquirida para obter funcionalidade completa em ambientes comerciais, embora uma versão de teste esteja disponível.
-
-4. **Como lidar com arquivos grandes do Excel com muitos comentários?**
-
-   Utilize métodos de streaming e otimize as práticas de gerenciamento de memória, conforme descrito na seção de desempenho.
-
-5. **Onde posso encontrar mais recursos sobre Aspose.Cells para Java?**
-
-   Visite o [documentação oficial](https://reference.aspose.com/cells/java/) ou explore fóruns da comunidade para obter suporte.
+**Onde posso encontrar mais recursos sobre Aspose.Cells para Java?**  
+Visite o [documentação oficial](https://reference.aspose.com/cells/java/) ou explore fóruns da comunidade para obter suporte.
 
 ## Recursos
 

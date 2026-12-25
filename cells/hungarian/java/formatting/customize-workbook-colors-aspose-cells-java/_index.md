@@ -194,20 +194,20 @@ Próbáld meg ezeket a testreszabásokat megvalósítani a projektjeidben, és f
 
 ## GYIK szekció (H2)
 
-1. **Hogyan telepíthetem az Aspose.Cells-t Java-hoz?**
-   - Használja a Maven vagy Gradle függőségeket a fent leírtak szerint.
-   
-2. **Testreszabhatok egyszerre több színt is?**
-   - Igen, indexeken keresztül ciklikusan több egyéni színt is hozzáadhat.
+**Hogyan telepíthetem az Aspose.Cells-t Java-hoz?**  
+Használja a Maven vagy Gradle függőségeket a fent leírtak szerint.
 
-3. **Mi van, ha a megadott index már foglalt?**
-   - Válasszon egy elérhető indexet, vagy távolítsa el a meglévő színeket a `removePaletteColor`.
+**Testreszabhatok egyszerre több színt is?**  
+Igen, indexeken keresztül ciklikusan több egyéni színt is hozzáadhat.
 
-4. **Kompatibilis az Aspose.Cells más Java IDE-kkel?**
-   - Kompatibilis a népszerű IDE-kkel, mint például az IntelliJ IDEA és az Eclipse.
-   
-5. **Hogyan kezeljem a cellák elérésekor fellépő hibákat?**
-   - A kivételek szabályos kezeléséhez használj try-catch blokkokat.
+**Mi van, ha a megadott index már foglalt?**  
+Válasszon egy elérhető indexet, vagy távolítsa el a meglévő színeket a `removePaletteColor`.
+
+**Kompatibilis az Aspose.Cells más Java IDE-kkel?**  
+Kompatibilis a népszerű IDE-kkel, mint például az IntelliJ IDEA és az Eclipse.
+
+**Hogyan kezeljem a cellák elérésekor fellépő hibákat?**  
+A kivételek szabályos kezeléséhez használj try-catch blokkokat.
 
 ## Erőforrás
 

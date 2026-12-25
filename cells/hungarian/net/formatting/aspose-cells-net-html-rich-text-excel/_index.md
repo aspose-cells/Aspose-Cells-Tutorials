@@ -172,20 +172,20 @@ Az Aspose.Cells kínálta lehetőségek további felfedezéséhez érdemes lehet
 
 ## GYIK szekció
 
-1. **Használhatok HTML formázást teljes sorokra vagy oszlopokra?**
-   - Míg az egyes cellák támogatják a HTML-t, cellatartományok használatával több cellára is alkalmazhat stílusokat.
+**Használhatok HTML formázást teljes sorokra vagy oszlopokra?**  
+Míg az egyes cellák támogatják a HTML-t, cellatartományok használatával több cellára is alkalmazhat stílusokat.
 
-2. **Milyen típusú HTML-címkéket támogat az Aspose.Cells?**
-   - Az alapvető szövegstílus- és betűtípus-tulajdonságok, mint például a félkövér, dőlt, aláhúzott, szín és betűcsalád támogatottak.
+**Milyen típusú HTML-címkéket támogat az Aspose.Cells?**  
+Az alapvető szövegstílus- és betűtípus-tulajdonságok, mint például a félkövér, dőlt, aláhúzott, szín és betűcsalád támogatottak.
 
-3. **Lehetséges cellákat egyesíteni gazdag formázással Excelben?**
-   - Igen, a cellákat egyesítheted a használatával. `Merge` metódus egy cellatartományon a HTML stílusok alkalmazása előtt.
+**Lehetséges cellákat egyesíteni gazdag formázással Excelben?**  
+Igen, a cellákat egyesítheted a használatával. `Merge` metódus egy cellatartományon a HTML stílusok alkalmazása előtt.
 
-4. **Hogyan kezelhetek nagyméretű Excel fájlokat hatékonyan az Aspose.Cells segítségével?**
-   - Használjon hatékony adatfeldolgozási technikákat, és használja ki az Aspose.Cells memóriaoptimalizálási funkcióit nagyméretű munkafüzetekhez.
+**Hogyan kezelhetek nagyméretű Excel fájlokat hatékonyan az Aspose.Cells segítségével?**  
+Használjon hatékony adatfeldolgozási technikákat, és használja ki az Aspose.Cells memóriaoptimalizálási funkcióit nagyméretű munkafüzetekhez.
 
-5. **Alkalmazhatok feltételes formázást a cellákban található HTML szöveggel együtt?**
-   - A feltételes formázás a HTML-stílusoktól függetlenül is alkalmazható, így mindkettőt hatékonyan használhatja.
+**Alkalmazhatok feltételes formázást a cellákban található HTML szöveggel együtt?**  
+A feltételes formázás a HTML-stílusoktól függetlenül is alkalmazható, így mindkettőt hatékonyan használhatja.
 
 ## Erőforrás
 

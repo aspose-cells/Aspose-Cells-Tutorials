@@ -152,16 +152,21 @@ I den här handledningen har vi gått igenom hur man flyttar diagram i en Excel-
 **Nästa steg:** Experimentera med andra funktioner för diagrammanipulation som erbjuds av Aspose.Cells eller utforska dess möjligheter i olika scenarier, som att hantera flera ark eller automatisera hela arbetsflöden.
 
 ## FAQ-sektion
-1. **Hur installerar jag Aspose.Cells för projekt som inte är Maven/Gradle?**
-   - Ladda ner JAR-filen från [Aspose-nedladdningar](https://releases.aspose.com/cells/java/) och lägg till den manuellt i ditt projekts byggsökväg.
-2. **Kan jag flytta flera diagram i en arbetsbok?**
-   - Ja, upprepa `worksheet.getCharts()` för att komma åt och ändra varje diagram individuellt.
-3. **Vad händer om min Excel-fil är lösenordsskyddad?**
-   - Använd Aspose.Cells dekrypteringsfunktioner för att låsa upp filen innan du laddar den.
-4. **Finns det stöd för andra filformat som CSV eller XLSX?**
-   - Ja, Aspose.Cells stöder olika filformat; se till att du använder rätt laddningsalternativ för varje typ.
-5. **Var kan jag hitta mer avancerade tekniker för diagrammanipulation?**
-   - Checka ut [Asposes omfattande dokumentation](https://reference.aspose.com/cells/java/) och utforska deras communityforum för ytterligare insikter.
+
+**Hur installerar jag Aspose.Cells för projekt som inte är Maven/Gradle?**  
+Ladda ner JAR-filen från [Aspose-nedladdningar](https://releases.aspose.com/cells/java/) och lägg till den manuellt i ditt projekts byggsökväg.
+
+**Kan jag flytta flera diagram i en arbetsbok?**  
+Ja, upprepa `worksheet.getCharts()` för att komma åt och ändra varje diagram individuellt.
+
+**Vad händer om min Excel-fil är lösenordsskyddad?**  
+Använd Aspose.Cells dekrypteringsfunktioner för att låsa upp filen innan du laddar den.
+
+**Finns det stöd för andra filformat som CSV eller XLSX?**  
+Ja, Aspose.Cells stöder olika filformat; se till att du använder rätt laddningsalternativ för varje typ.
+
+**Var kan jag hitta mer avancerade tekniker för diagrammanipulation?**  
+Checka ut [Asposes omfattande dokumentation](https://reference.aspose.com/cells/java/) och utforska deras communityforum för ytterligare insikter.
 
 ## Resurser
 - **Dokumentation**Utforska djupgående guider på [Aspose-dokumentation](https://reference.aspose.com/cells/java/).

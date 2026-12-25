@@ -110,16 +110,21 @@ Wykorzystując niestandardowe opcje ładowania Aspose.Cells, możesz wydajnie za
 Poznaj bardziej zaawansowane funkcje pakietu Aspose.Cells lub zintegruj go ze swoimi projektami, aby uzyskać lepsze możliwości przetwarzania danych.
 
 ## Sekcja FAQ
-1. **Jak to działa? `LightCellsDataHandler` poprawić wydajność?**
-   - Umożliwia stosowanie niestandardowej logiki odwiedzin komórek, redukując wykorzystanie pamięci podczas przetwarzania dużych zbiorów danych.
-2. **Czy mogę używać Aspose.Cells w projekcie komercyjnym?**
-   - Tak, po zakupieniu odpowiedniej licencji.
-3. **Jakie są najczęstsze problemy przy korzystaniu z LoadOptions?**
-   - Upewnij się, że ścieżki i konfiguracje są prawidłowe; nieprawidłowe ustawienia mogą spowodować, że dane nie zostaną przetworzone prawidłowo.
-4. **Jak obsługiwać duże zbiory danych, nie wyczerpując przy tym pamięci?**
-   - Używać `LightCellsDataHandler` do wydajnego przetwarzania komórek i właściwego zarządzania zasobami.
-5. **Czy Aspose.Cells Java nadaje się do zastosowań w czasie rzeczywistym?**
-   - Tak, po skonfigurowaniu z optymalnymi ustawieniami może wydajnie przetwarzać dane w czasie rzeczywistym.
+
+**Jak to działa? `LightCellsDataHandler` poprawić wydajność?**  
+Umożliwia stosowanie niestandardowej logiki odwiedzin komórek, redukując wykorzystanie pamięci podczas przetwarzania dużych zbiorów danych.
+
+**Czy mogę używać Aspose.Cells w projekcie komercyjnym?**  
+Tak, po zakupieniu odpowiedniej licencji.
+
+**Jakie są najczęstsze problemy przy korzystaniu z LoadOptions?**  
+Upewnij się, że ścieżki i konfiguracje są prawidłowe; nieprawidłowe ustawienia mogą spowodować, że dane nie zostaną przetworzone prawidłowo.
+
+**Jak obsługiwać duże zbiory danych, nie wyczerpując przy tym pamięci?**  
+Używać `LightCellsDataHandler` do wydajnego przetwarzania komórek i właściwego zarządzania zasobami.
+
+**Czy Aspose.Cells Java nadaje się do zastosowań w czasie rzeczywistym?**  
+Tak, po skonfigurowaniu z optymalnymi ustawieniami może wydajnie przetwarzać dane w czasie rzeczywistym.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/java/)

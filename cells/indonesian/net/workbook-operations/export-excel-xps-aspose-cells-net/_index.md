@@ -176,20 +176,20 @@ Ebből az útmutatóból megtanultad, hogyan használhatod hatékonyan az Aspose
 
 ## GYIK szekció
 
-1. **Mi a különbség az XPS és a PDF között?**
-   - Mindkettő fix elrendezésű dokumentumformátum, de az XPS jobban igazodik a Windows nyomtatási architektúrájához.
+**Mi a különbség az XPS és a PDF között?**  
+Mindkettő fix elrendezésű dokumentumformátum, de az XPS jobban igazodik a Windows nyomtatási architektúrájához.
 
-2. **Átalakíthatom az Excelt más képformátumokba az Aspose.Cells segítségével?**
-   - Igen, beállíthatja `ImageOrPrintOptions` különféle képformátumokban, például PNG-ben vagy JPEG-ben menthető.
+**Átalakíthatom az Excelt más képformátumokba az Aspose.Cells segítségével?**  
+Igen, beállíthatja `ImageOrPrintOptions` különféle képformátumokban, például PNG-ben vagy JPEG-ben menthető.
 
-3. **Hogyan kezeljem a licencelést nagyméretű alkalmazások esetén?**
-   - Vállalati használatra érdemes kereskedelmi licencet vásárolni a következő cégtől: [Aspose](https://purchase.aspose.com/buy).
+**Hogyan kezeljem a licencelést nagyméretű alkalmazások esetén?**  
+Vállalati használatra érdemes kereskedelmi licencet vásárolni a következő cégtől: [Aspose](https://purchase.aspose.com/buy).
 
-4. **Vannak-e korlátozások nagy munkafüzetek renderelésekor?**
-   - Nagyon nagy munkafüzetek rendereléséhez optimalizálásra lehet szükség a memóriahasználat hatékony kezelése érdekében.
+**Vannak-e korlátozások nagy munkafüzetek renderelésekor?**  
+Nagyon nagy munkafüzetek rendereléséhez optimalizálásra lehet szükség a memóriahasználat hatékony kezelése érdekében.
 
-5. **Hogyan tudom elhárítani az Aspose.Cells hibáit?**
-   - Tekintse meg a részletes dokumentációt, vagy vegye fel a kapcsolatot a [Aspose közösségi fórum](https://forum.aspose.com/c/cells/9) támogatásért.
+**Hogyan tudom elhárítani az Aspose.Cells hibáit?**  
+Tekintse meg a részletes dokumentációt, vagy vegye fel a kapcsolatot a [Aspose közösségi fórum](https://forum.aspose.com/c/cells/9) támogatásért.
 
 ## Erőforrás
 

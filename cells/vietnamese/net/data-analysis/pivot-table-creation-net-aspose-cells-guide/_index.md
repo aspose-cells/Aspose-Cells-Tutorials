@@ -145,16 +145,21 @@ Trong hướng dẫn này, bạn đã học cách tạo PivotTable bằng Aspose
 Sẵn sàng nâng cao kỹ năng của bạn? Hãy thử triển khai giải pháp sử dụng Aspose.Cells và xem cách nó biến đổi khả năng trực quan hóa dữ liệu của bạn!
 
 ## Phần Câu hỏi thường gặp
-1. **Công dụng chính của Aspose.Cells trong các ứng dụng .NET là gì?**
-   - Nó chủ yếu được sử dụng để tạo, chỉnh sửa và xuất các tệp Excel mà không cần cài đặt Microsoft Office.
-2. **Tôi có thể tạo các bảng trục phức tạp với nhiều trường không?**
-   - Có, bạn có thể kéo nhiều trường vào các vùng khác nhau (hàng, cột, dữ liệu) để xây dựng Bảng tổng hợp toàn diện.
-3. **Làm thế nào để quản lý giấy phép cho Aspose.Cells trong dự án của tôi?**
-   - Bạn cần có một tệp giấy phép hợp lệ được đưa vào thư mục dự án của bạn và được tải khi chạy.
-4. **Một số vấn đề thường gặp khi thiết lập bảng trục là gì?**
-   - Các vấn đề thường gặp bao gồm tham chiếu phạm vi dữ liệu không chính xác và chỉ mục trường được cấu hình sai.
-5. **Có hạn chế nào khi dùng thử Aspose.Cells miễn phí không?**
-   - Bản dùng thử miễn phí cho phép bạn kiểm tra các tính năng, nhưng có thể hạn chế chức năng hoặc thêm hình mờ vào tài liệu của bạn.
+
+**Công dụng chính của Aspose.Cells trong các ứng dụng .NET là gì?**  
+Nó chủ yếu được sử dụng để tạo, chỉnh sửa và xuất các tệp Excel mà không cần cài đặt Microsoft Office.
+
+**Tôi có thể tạo các bảng trục phức tạp với nhiều trường không?**  
+Có, bạn có thể kéo nhiều trường vào các vùng khác nhau (hàng, cột, dữ liệu) để xây dựng Bảng tổng hợp toàn diện.
+
+**Làm thế nào để quản lý giấy phép cho Aspose.Cells trong dự án của tôi?**  
+Bạn cần có một tệp giấy phép hợp lệ được đưa vào thư mục dự án của bạn và được tải khi chạy.
+
+**Một số vấn đề thường gặp khi thiết lập bảng trục là gì?**  
+Các vấn đề thường gặp bao gồm tham chiếu phạm vi dữ liệu không chính xác và chỉ mục trường được cấu hình sai.
+
+**Có hạn chế nào khi dùng thử Aspose.Cells miễn phí không?**  
+Bản dùng thử miễn phí cho phép bạn kiểm tra các tính năng, nhưng có thể hạn chế chức năng hoặc thêm hình mờ vào tài liệu của bạn.
 
 ## Tài nguyên
 Để khám phá và hỗ trợ thêm:

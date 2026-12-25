@@ -140,20 +140,21 @@ In dieser Anleitung haben Sie gelernt, wie Sie Aspose.Cells für .NET nutzen, um
 Versuchen Sie, diese Lösung noch heute in Ihren Projekten zu implementieren!
 
 ## FAQ-Bereich
-1. **Was ist eine XLSB-Datei?**
-   - Eine XLSB-Datei (Excel Binary Workbook) ist eine auf Leistung optimierte Binärversion der herkömmlichen XLS- oder XLSX-Formate.
 
-2. **Kann Aspose.Cells andere Excel-Dateitypen verarbeiten?**
-   - Ja, es unterstützt verschiedene Excel-Formate, darunter .xls, .xlsx und .xlsm.
+**Was ist eine XLSB-Datei?**  
+Eine XLSB-Datei (Excel Binary Workbook) ist eine auf Leistung optimierte Binärversion der herkömmlichen XLS- oder XLSX-Formate.
 
-3. **Wie behebe ich Verbindungsprobleme in XLSB-Dateien?**
-   - Überprüfen Sie die Richtigkeit Ihrer Datenbankverbindungszeichenfolgen und stellen Sie sicher, dass alle erforderlichen Treiber installiert sind.
+**Kann Aspose.Cells andere Excel-Dateitypen verarbeiten?**  
+Ja, es unterstützt verschiedene Excel-Formate, darunter .xls, .xlsx und .xlsm.
 
-4. **Was passiert, wenn meine Änderungen nicht korrekt gespeichert werden?**
-   - Überprüfen Sie die Schreibberechtigungen für das Ausgabeverzeichnis und validieren Sie die Dateipfade.
+**Wie behebe ich Verbindungsprobleme in XLSB-Dateien?**  
+Überprüfen Sie die Richtigkeit Ihrer Datenbankverbindungszeichenfolgen und stellen Sie sicher, dass alle erforderlichen Treiber installiert sind.
 
-5. **Gibt es Unterstützung für die gleichzeitige Änderung mehrerer Verbindungen?**
-   - Ja, Sie können iterieren über `wb.DataConnections` um mehrere Einträge in einer Schleife zu ändern.
+**Was passiert, wenn meine Änderungen nicht korrekt gespeichert werden?**  
+Überprüfen Sie die Schreibberechtigungen für das Ausgabeverzeichnis und validieren Sie die Dateipfade.
+
+**Gibt es Unterstützung für die gleichzeitige Änderung mehrerer Verbindungen?**  
+Ja, Sie können iterieren über `wb.DataConnections` um mehrere Einträge in einer Schleife zu ändern.
 
 ## Ressourcen
 - [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/)

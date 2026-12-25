@@ -110,16 +110,21 @@ Seguindo este guia, você aprendeu a converter planilhas do Excel em imagens TIF
 Para uma exploração mais aprofundada, consulte o [Documentação do Aspose.Cells](https://reference.aspose.com/cells/net/).
 
 ## Seção de perguntas frequentes
-1. **Como lidar com arquivos grandes do Excel?**
-   - Otimize a memória processando em partes e descartando objetos prontamente.
-2. **Posso converter para outros formatos além de TIFF?**
-   - Sim, o Aspose.Cells suporta vários tipos de imagem. Ajuste `ImageType` de acordo.
-3. **Quais são os problemas comuns ao converter imagens?**
-   - Certifique-se de que todas as planilhas estejam carregadas corretamente; verifique os caminhos e as permissões dos arquivos.
-4. **Como posso melhorar a velocidade de conversão?**
-   - Reduza a resolução da imagem se a alta qualidade não for essencial, o que diminui o tempo de processamento.
-5. **Onde posso obter suporte para o Aspose.Cells?**
-   - Visite o [Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9) para assistência comunitária e profissional.
+
+**Como lidar com arquivos grandes do Excel?**  
+Otimize a memória processando em partes e descartando objetos prontamente.
+
+**Posso converter para outros formatos além de TIFF?**  
+Sim, o Aspose.Cells suporta vários tipos de imagem. Ajuste `ImageType` de acordo.
+
+**Quais são os problemas comuns ao converter imagens?**  
+Certifique-se de que todas as planilhas estejam carregadas corretamente; verifique os caminhos e as permissões dos arquivos.
+
+**Como posso melhorar a velocidade de conversão?**  
+Reduza a resolução da imagem se a alta qualidade não for essencial, o que diminui o tempo de processamento.
+
+**Onde posso obter suporte para o Aspose.Cells?**  
+Visite o [Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9) para assistência comunitária e profissional.
 
 ## Recursos
 - **Documentação**: [Documentação do Aspose.Cells](https://reference.aspose.com/cells/net/)

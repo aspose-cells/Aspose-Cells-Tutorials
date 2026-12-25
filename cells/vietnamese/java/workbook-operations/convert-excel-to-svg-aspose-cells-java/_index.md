@@ -168,13 +168,18 @@ Hướng dẫn này khám phá cách chuyển đổi các trang tính Excel sang
 Hãy thử thực hiện các bước này với một sổ làm việc mẫu từ các dự án của riêng bạn! Khám phá thêm bằng cách tích hợp đầu ra SVG vào các ứng dụng web hoặc công cụ thiết kế.
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Cells dành cho Java là gì?**
-   - Một thư viện để đọc, ghi và xử lý các tệp Excel theo chương trình trong Java.
-2. **Làm thế nào để tôi có được giấy phép Aspose.Cells?**
-   - Bạn có thể dùng thử miễn phí hoặc mua giấy phép từ [Trang web của Aspose](https://purchase.aspose.com/buy).
-3. **Có thể thu nhỏ SVG mà không làm giảm chất lượng không?**
-   - Có, SVG dựa trên vector và duy trì độ rõ nét của hình ảnh ở mọi tỷ lệ.
-4. **Aspose.Cells hỗ trợ những định dạng đầu ra nào?**
-   - Bên cạnh SVG, nó còn hỗ trợ nhiều định dạng hình ảnh khác như PNG, JPEG và PDF.
-5. **Làm thế nào để xử lý các tệp Excel lớn bằng cách sử dụng Java?**
-   - Tối ưu hóa quản lý bộ nhớ và xem xét xử lý hàng loạt để xử lý hiệu quả các tệp lớn.
+
+**Aspose.Cells dành cho Java là gì?**  
+Một thư viện để đọc, ghi và xử lý các tệp Excel theo chương trình trong Java.
+
+**Làm thế nào để tôi có được giấy phép Aspose.Cells?**  
+Bạn có thể dùng thử miễn phí hoặc mua giấy phép từ [Trang web của Aspose](https://purchase.aspose.com/buy).
+
+**Có thể thu nhỏ SVG mà không làm giảm chất lượng không?**  
+Có, SVG dựa trên vector và duy trì độ rõ nét của hình ảnh ở mọi tỷ lệ.
+
+**Aspose.Cells hỗ trợ những định dạng đầu ra nào?**  
+Bên cạnh SVG, nó còn hỗ trợ nhiều định dạng hình ảnh khác như PNG, JPEG và PDF.
+
+**Làm thế nào để xử lý các tệp Excel lớn bằng cách sử dụng Java?**  
+Tối ưu hóa quản lý bộ nhớ và xem xét xử lý hàng loạt để xử lý hiệu quả các tệp lớn.

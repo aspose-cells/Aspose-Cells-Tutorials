@@ -161,16 +161,21 @@ Vous avez appris à utiliser Aspose.Cells pour .NET pour gérer efficacement les
 **Appel à l'action :** Implémentez cette solution dans votre prochain projet et transformez vos flux de travail Excel !
 
 ## Section FAQ
-1. **Comment installer Aspose.Cells pour .NET ?**
-   - Utilisez le gestionnaire de packages NuGet ou la commande CLI .NET comme décrit ci-dessus.
-2. **Puis-je utiliser Aspose.Cells sans licence ?**
-   - Oui, commencez par un essai gratuit pour évaluer les fonctionnalités.
-3. **Quelle est la différence entre les totaux généraux et les sous-totaux dans les tableaux croisés dynamiques ?**
-   - Les totaux généraux fournissent un résumé global de toutes les lignes de données, tandis que les sous-totaux offrent des résumés à différents niveaux au sein de votre hiérarchie de données.
-4. **Est-il possible d'automatiser les tâches Excel à l'aide d'Aspose.Cells ?**
-   - Absolument ! Aspose.Cells offre des fonctionnalités d'automatisation étendues dans les classeurs Excel.
-5. **Où puis-je trouver plus de ressources sur Aspose.Cells ?**
-   - Explorez le [documentation officielle](https://reference.aspose.com/cells/net/) et des forums de soutien communautaire pour des conseils supplémentaires.
+
+**Comment installer Aspose.Cells pour .NET ?**  
+Utilisez le gestionnaire de packages NuGet ou la commande CLI .NET comme décrit ci-dessus.
+
+**Puis-je utiliser Aspose.Cells sans licence ?**  
+Oui, commencez par un essai gratuit pour évaluer les fonctionnalités.
+
+**Quelle est la différence entre les totaux généraux et les sous-totaux dans les tableaux croisés dynamiques ?**  
+Les totaux généraux fournissent un résumé global de toutes les lignes de données, tandis que les sous-totaux offrent des résumés à différents niveaux au sein de votre hiérarchie de données.
+
+**Est-il possible d'automatiser les tâches Excel à l'aide d'Aspose.Cells ?**  
+Absolument ! Aspose.Cells offre des fonctionnalités d'automatisation étendues dans les classeurs Excel.
+
+**Où puis-je trouver plus de ressources sur Aspose.Cells ?**  
+Explorez le [documentation officielle](https://reference.aspose.com/cells/net/) et des forums de soutien communautaire pour des conseils supplémentaires.
 
 ## Ressources
 - Documentation: [Référence de l'API Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

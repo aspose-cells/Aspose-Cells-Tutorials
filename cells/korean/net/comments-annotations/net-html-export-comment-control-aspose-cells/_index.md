@@ -144,20 +144,20 @@ Aspose.Cells의 다른 기능을 살펴보고 애플리케이션을 더욱 향�
 
 ## FAQ 섹션
 
-1. **Aspose.Cells란 무엇인가요?** 
-   .NET에서 Excel 파일을 프로그래밍 방식으로 작업하기 위한 강력한 라이브러리입니다.
+**Aspose.Cells란 무엇인가요?**  
+.NET에서 Excel 파일을 프로그래밍 방식으로 작업하기 위한 강력한 라이브러리입니다.
 
-2. **대용량 Excel 파일을 효율적으로 처리하려면 어떻게 해야 하나요?** 
-   메모리 사용량을 최적화하고 필요한 경우 큰 통합 문서를 분할하는 것을 고려하세요.
+**대용량 Excel 파일을 효율적으로 처리하려면 어떻게 해야 하나요?**  
+메모리 사용량을 최적화하고 필요한 경우 큰 통합 문서를 분할하는 것을 고려하세요.
 
-3. **HTML 외에 다른 형식에도 Aspose.Cells를 사용할 수 있나요?** 
-   네, PDF, CSV 등 다양한 내보내기 옵션을 지원합니다.
+**HTML 외에 다른 형식에도 Aspose.Cells를 사용할 수 있나요?**  
+네, PDF, CSV 등 다양한 내보내기 옵션을 지원합니다.
 
-4. **내보낸 HTML에 여전히 주석이 표시되면 어떻게 해야 하나요?** 
-   보장하다 `DisableDownlevelRevealedComments` 구성에서 true로 설정되어 있습니다.
+**내보낸 HTML에 여전히 주석이 표시되면 어떻게 해야 하나요?**  
+보장하다 `DisableDownlevelRevealedComments` 구성에서 true로 설정되어 있습니다.
 
-5. **Aspose.Cells에 대한 더 많은 자료는 어디에서 찾을 수 있나요?** 
-   방문하세요 [Aspose 문서](https://reference.aspose.com/cells/net/) 자세한 가이드와 예시를 확인하세요.
+**Aspose.Cells에 대한 더 많은 자료는 어디에서 찾을 수 있나요?**  
+방문하세요 [Aspose 문서](https://reference.aspose.com/cells/net/) 자세한 가이드와 예시를 확인하세요.
 
 ## 자원
 

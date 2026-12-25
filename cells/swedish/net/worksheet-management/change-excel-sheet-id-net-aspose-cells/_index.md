@@ -109,20 +109,21 @@ I den här handledningen har du lärt dig hur du använder Aspose.Cells för .NE
 Redo att ta nästa steg? Implementera dessa tekniker i dina applikationer!
 
 ## FAQ-sektion
-1. **Vad är TabId i Excel?**
-   - `TabId` är en unik identifierare som tilldelas varje kalkylblad, vilket underlättar konsekventa referenser i olika miljöer.
 
-2. **Kan jag ändra TabIds för flera ark samtidigt?**
-   - Ja, iterera över kalkylbladssamlingen och ändra varje `TabId` efter behov.
+**Vad är TabId i Excel?**  
+`TabId` är en unik identifierare som tilldelas varje kalkylblad, vilket underlättar konsekventa referenser i olika miljöer.
 
-3. **Finns det en gräns för hur många gånger jag kan ändra ett ark-ID?**
-   - Det finns ingen hård gräns, men se till att ID:n förblir unika i arbetsboken för att undvika konflikter.
+**Kan jag ändra TabIds för flera ark samtidigt?**  
+Ja, iterera över kalkylbladssamlingen och ändra varje `TabId` efter behov.
 
-4. **Vad händer om jag stöter på ett fel när jag ändrar TabIds?**
-   - Kontrollera om det finns ogiltiga värden eller problem med filsökvägen och se till att din miljö är korrekt konfigurerad med nödvändiga beroenden.
+**Finns det en gräns för hur många gånger jag kan ändra ett ark-ID?**  
+Det finns ingen hård gräns, men se till att ID:n förblir unika i arbetsboken för att undvika konflikter.
 
-5. **Hur hanterar jag stora Excel-filer effektivt med Aspose.Cells?**
-   - Använd minneseffektiva metoder som tillhandahålls av Aspose.Cells och undvik att öppna flera arbetsböcker samtidigt.
+**Vad händer om jag stöter på ett fel när jag ändrar TabIds?**  
+Kontrollera om det finns ogiltiga värden eller problem med filsökvägen och se till att din miljö är korrekt konfigurerad med nödvändiga beroenden.
+
+**Hur hanterar jag stora Excel-filer effektivt med Aspose.Cells?**  
+Använd minneseffektiva metoder som tillhandahålls av Aspose.Cells och undvik att öppna flera arbetsböcker samtidigt.
 
 ## Resurser
 - [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/)

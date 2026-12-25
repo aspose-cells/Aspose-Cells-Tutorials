@@ -146,20 +146,20 @@ Kami mendorong Anda untuk mencoba solusi ini dalam proyek Anda dan berbagi penga
 
 ## GYIK szekció
 
-1. **Hogyan szerezhetek ideiglenes licencet az Aspose.Cells-hez?**
-   - Látogassa meg a [Ideiglenes licencoldal](https://purchase.aspose.com/temporary-license/) untuk memintanya.
-   
-2. **Dapatkah saya mengekspor lembar kerja dari file Excel yang disimpan di drive jaringan?**
-   - Ya, berikan jalur yang benar dalam kode Anda saat mengakses file.
+**Hogyan szerezhetek ideiglenes licencet az Aspose.Cells-hez?**  
+Látogassa meg a [Ideiglenes licencoldal](https://purchase.aspose.com/temporary-license/) untuk memintanya.
 
-3. **Bagaimana jika HTML yang saya ekspor tidak mempertahankan formatnya?**
-   - Periksa apakah Anda telah menerapkan semua gaya dan format yang diperlukan sebelum mengekspor.
+**Dapatkah saya mengekspor lembar kerja dari file Excel yang disimpan di drive jaringan?**  
+Ya, berikan jalur yang benar dalam kode Anda saat mengakses file.
 
-4. **Apakah ada dukungan untuk Java 8 atau versi yang lebih baru?**
-   - Aspose.Cells mendukung Java 8 dan yang lebih baru, memastikan kompatibilitas dengan lingkungan modern.
+**Bagaimana jika HTML yang saya ekspor tidak mempertahankan formatnya?**  
+Periksa apakah Anda telah menerapkan semua gaya dan format yang diperlukan sebelum mengekspor.
 
-5. **Bagaimana saya dapat menangani berkas besar secara efisien?**
-   - Gunakan API streaming yang disediakan oleh Aspose untuk mengelola penggunaan memori secara efektif.
+**Apakah ada dukungan untuk Java 8 atau versi yang lebih baru?**  
+Aspose.Cells mendukung Java 8 dan yang lebih baru, memastikan kompatibilitas dengan lingkungan modern.
+
+**Bagaimana saya dapat menangani berkas besar secara efisien?**  
+Gunakan API streaming yang disediakan oleh Aspose untuk mengelola penggunaan memori secara efektif.
 
 ## Erőforrás
 

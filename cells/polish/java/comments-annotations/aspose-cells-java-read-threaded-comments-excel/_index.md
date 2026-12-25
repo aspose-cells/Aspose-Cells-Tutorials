@@ -123,16 +123,21 @@ Zapoznaj się z innymi funkcjami pakietu Aspose.Cells, takimi jak tworzenie lub 
 Gotowy na głębsze zanurzenie? Spróbuj wdrożyć to rozwiązanie w swoich projektach!
 
 ## Sekcja FAQ
-1. **Jak obsługiwać wiele arkuszy roboczych w przypadku komentarzy powiązanych ze sobą?**
-   - Przejdź przez każdy arkusz roboczy za pomocą `workbook.getWorksheets().forEach()` i zastosować tę samą logikę.
-2. **Czy Aspose.Cells może zarządzać plikami Excel innymi niż .xlsx?**
-   - Tak, obsługuje różne formaty, w tym: `.xls`, `.xlsm`i wiele więcej.
-3. **Co zrobić, jeśli podczas czytania komentarzy napotkam błędy?**
-   - Sprawdź, czy ścieżki do plików są poprawne i czy masz odpowiednie uprawnienia do odczytu plików.
-4. **Jak zaktualizować lub usunąć komentarz wątkowy za pomocą Aspose.Cells?**
-   - Używać `worksheet.getComments().add()` aby uzyskać aktualizacje i `worksheet.getComments().removeAt(index)` do usunięć.
-5. **Czy oprócz Javy istnieją inne języki programowania?**
-   - Tak, Aspose.Cells jest dostępny w językach C#, .NET, Python i innych.
+
+**Jak obsługiwać wiele arkuszy roboczych w przypadku komentarzy powiązanych ze sobą?**  
+Przejdź przez każdy arkusz roboczy za pomocą `workbook.getWorksheets().forEach()` i zastosować tę samą logikę.
+
+**Czy Aspose.Cells może zarządzać plikami Excel innymi niż .xlsx?**  
+Tak, obsługuje różne formaty, w tym: `.xls`, `.xlsm`i wiele więcej.
+
+**Co zrobić, jeśli podczas czytania komentarzy napotkam błędy?**  
+Sprawdź, czy ścieżki do plików są poprawne i czy masz odpowiednie uprawnienia do odczytu plików.
+
+**Jak zaktualizować lub usunąć komentarz wątkowy za pomocą Aspose.Cells?**  
+Używać `worksheet.getComments().add()` aby uzyskać aktualizacje i `worksheet.getComments().removeAt(index)` do usunięć.
+
+**Czy oprócz Javy istnieją inne języki programowania?**  
+Tak, Aspose.Cells jest dostępny w językach C#, .NET, Python i innych.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/java/)

@@ -140,20 +140,20 @@ Erwägen Sie die Erkundung zusätzlicher Funktionen von Aspose.Cells, wie z. B. 
 
 ## FAQ-Bereich
 
-1. **Wie gehe ich mit Fehlern beim Laden einer Excel-Datei um?**
-   - Stellen Sie sicher, dass der Dateipfad korrekt ist und das Dateiformat von Aspose.Cells unterstützt wird.
+**Wie gehe ich mit Fehlern beim Laden einer Excel-Datei um?**  
+Stellen Sie sicher, dass der Dateipfad korrekt ist und das Dateiformat von Aspose.Cells unterstützt wird.
 
-2. **Kann ich Abfragetabellen mit anderen Datenquellen als Webabfragen ändern?**
-   - Ja, sofern sie anerkannt sind als `TableDataSourceType.QueryTable`.
+**Kann ich Abfragetabellen mit anderen Datenquellen als Webabfragen ändern?**  
+Ja, sofern sie anerkannt sind als `TableDataSourceType.QueryTable`.
 
-3. **Was ist, wenn meine Tabelle keine QueryTable-Datenquelle hat?**
-   - Überprüfen Sie die Quelle Ihrer Excel-Datei und konvertieren Sie sie, um eine abfragebasierte Quelle zu verwenden.
+**Was ist, wenn meine Tabelle keine QueryTable-Datenquelle hat?**  
+Überprüfen Sie die Quelle Ihrer Excel-Datei und konvertieren Sie sie, um eine abfragebasierte Quelle zu verwenden.
 
-4. **Wie stelle ich die Kompatibilität zwischen verschiedenen Versionen von Aspose.Cells sicher?**
-   - Beziehen Sie sich immer auf die [offizielle Dokumentation](https://reference.aspose.com/cells/net/) für versionsspezifische Funktionen.
+**Wie stelle ich die Kompatibilität zwischen verschiedenen Versionen von Aspose.Cells sicher?**  
+Beziehen Sie sich immer auf die [offizielle Dokumentation](https://reference.aspose.com/cells/net/) für versionsspezifische Funktionen.
 
-5. **Kann ich Aspose.Cells für .NET mit anderen Programmiersprachen verwenden?**
-   - Während sich dieser Leitfaden auf C# konzentriert, bietet Aspose.Cells auch Bibliotheken für Java, Python und andere.
+**Kann ich Aspose.Cells für .NET mit anderen Programmiersprachen verwenden?**  
+Während sich dieser Leitfaden auf C# konzentriert, bietet Aspose.Cells auch Bibliotheken für Java, Python und andere.
 
 ## Ressourcen
 

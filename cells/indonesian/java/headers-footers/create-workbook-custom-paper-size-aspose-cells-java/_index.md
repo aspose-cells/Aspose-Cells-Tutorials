@@ -146,16 +146,21 @@ Dalam tutorial ini, kami telah mempelajari cara membuat buku kerja, menyesuaikan
 Untuk menjelajahi lebih jauh fitur-fitur Aspose.Cells, pelajari [dokumentáció](https://reference.aspose.com/cells/java/) atau bereksperimen dengan konfigurasi berbeda untuk memenuhi kebutuhan Anda.
 
 ## GYIK szekció
-1. **Bagaimana cara mengubah ukuran kertas default?**
-   - Használat `customPaperSize()` metode di kelas PageSetup.
-2. **Az Aspose.Cells hatékonyan tudja kezelni a nagy Excel fájlokat?**
-   - Ya, ini dirancang untuk menangani kumpulan data besar dengan kinerja yang dioptimalkan.
-3. **Szükséges licenc az Aspose.Cells használatához?**
-   - Uji coba gratis tersedia; namun, lisensi diperlukan untuk penggunaan komersial.
-4. **Bagaimana cara mengonversi berkas Excel ke PDF menggunakan Java?**
-   - Használd ki a `save()` módszerrel `SaveFormat.PDF`.
-5. **Apa saja masalah umum saat mengatur ukuran kertas khusus?**
-   - Pastikan dimensi sesuai dengan kemampuan printer dan periksa pengaturan lingkungan Anda.
+
+**Bagaimana cara mengubah ukuran kertas default?**  
+Használat `customPaperSize()` metode di kelas PageSetup.
+
+**Az Aspose.Cells hatékonyan tudja kezelni a nagy Excel fájlokat?**  
+Ya, ini dirancang untuk menangani kumpulan data besar dengan kinerja yang dioptimalkan.
+
+**Szükséges licenc az Aspose.Cells használatához?**  
+Uji coba gratis tersedia; namun, lisensi diperlukan untuk penggunaan komersial.
+
+**Bagaimana cara mengonversi berkas Excel ke PDF menggunakan Java?**  
+Használd ki a `save()` módszerrel `SaveFormat.PDF`.
+
+**Apa saja masalah umum saat mengatur ukuran kertas khusus?**  
+Pastikan dimensi sesuai dengan kemampuan printer dan periksa pengaturan lingkungan Anda.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/java/)

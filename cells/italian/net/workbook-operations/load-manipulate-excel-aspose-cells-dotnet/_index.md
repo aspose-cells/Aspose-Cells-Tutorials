@@ -227,5 +227,5 @@ Esplora ulteriori funzionalità di Aspose.Cells consultando [documentazione](htt
 
 ## Sezione FAQ
 
-1. **Come gestire file Excel di grandi dimensioni?**
-   - Utilizzare l'elaborazione batch e metodi asincroni per gestire in modo efficiente grandi set di dati.
+**Come gestire file Excel di grandi dimensioni?**  
+Utilizzare l'elaborazione batch e metodi asincroni per gestire in modo efficiente grandi set di dati.

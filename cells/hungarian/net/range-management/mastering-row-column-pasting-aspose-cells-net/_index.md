@@ -145,16 +145,21 @@ Most már érted, hogyan kell használni `CopyOptions` és `PasteOptions` az Asp
 Készen állsz a következő lépésre? Merülj el mélyebben a hivatalos... [dokumentáció](https://reference.aspose.com/cells/net/) és kísérletezz a különböző funkciókkal!
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells .NET-hez?**
-   - Ez egy olyan könyvtár, amely átfogó funkciókat biztosít az Excel-fájlok .NET-alkalmazásokban történő kezeléséhez.
-2. **Használhatom a PasteOptions funkciót képletek másolásához?**
-   - Igen, állítsa be a `PasteType` ban `PasteOptions` képletek beillesztéséhez, ha szükséges.
-3. **Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**
-   - Használjon streamelési és objektumeldobási technikákat a jobb memóriakezelés érdekében.
-4. **Hol találok további példákat az Aspose.Cells használatára?**
-   - Nézd meg az ő [GitHub adattár](https://github.com/aspose-cells/Aspose.Cells-for-.NET) átfogó példákért.
-5. **Milyen támogatási lehetőségek állnak rendelkezésre, ha problémákba ütközöm?**
-   - Látogassa meg a [Aspose fórum](https://forum.aspose.com/c/cells/9) hogy segítséget kapjon a közösségtől és a támogató csapattól.
+
+**Mi az Aspose.Cells .NET-hez?**  
+Ez egy olyan könyvtár, amely átfogó funkciókat biztosít az Excel-fájlok .NET-alkalmazásokban történő kezeléséhez.
+
+**Használhatom a PasteOptions funkciót képletek másolásához?**  
+Igen, állítsa be a `PasteType` ban `PasteOptions` képletek beillesztéséhez, ha szükséges.
+
+**Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**  
+Használjon streamelési és objektumeldobási technikákat a jobb memóriakezelés érdekében.
+
+**Hol találok további példákat az Aspose.Cells használatára?**  
+Nézd meg az ő [GitHub adattár](https://github.com/aspose-cells/Aspose.Cells-for-.NET) átfogó példákért.
+
+**Milyen támogatási lehetőségek állnak rendelkezésre, ha problémákba ütközöm?**  
+Látogassa meg a [Aspose fórum](https://forum.aspose.com/c/cells/9) hogy segítséget kapjon a közösségtől és a támogató csapattól.
 
 ## Erőforrás
 - **Dokumentáció**Részletes útmutatók itt: [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

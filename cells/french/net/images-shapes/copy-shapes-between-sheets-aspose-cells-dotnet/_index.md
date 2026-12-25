@@ -116,20 +116,20 @@ Prêt à appliquer ce que vous avez appris ? Essayez d'appliquer ces techniques
 
 ## Section FAQ
 
-1. **Comment installer Aspose.Cells pour .NET si je n'utilise pas .NET CLI ?** 
-   Vous pouvez utiliser la console du gestionnaire de packages dans Visual Studio : `PM> NuGet\Install-Package Aspose.Cells`.
+**Comment installer Aspose.Cells pour .NET si je n'utilise pas .NET CLI ?**  
+Vous pouvez utiliser la console du gestionnaire de packages dans Visual Studio : `PM> NuGet\Install-Package Aspose.Cells`.
 
-2. **Puis-je copier d’autres types de formes en plus des zones de texte et des ovales ?**
-   Absolument ! Explorez les différents indices de la collection de formes pour trouver et copier différents types de formes.
+**Puis-je copier d’autres types de formes en plus des zones de texte et des ovales ?**  
+Absolument ! Explorez les différents indices de la collection de formes pour trouver et copier différents types de formes.
 
-3. **Que faire si les noms de mes feuilles de calcul diffèrent de « Feuille1 » et « Résultat » ?**
-   Remplacez ces chaînes par les noms de vos feuilles réelles dans le code.
+**Que faire si les noms de mes feuilles de calcul diffèrent de « Feuille1 » et « Résultat » ?**  
+Remplacez ces chaînes par les noms de vos feuilles réelles dans le code.
 
-4. **Comment puis-je obtenir de l’aide si je rencontre des problèmes ?**
-   Visitez le [Forum Aspose.Cells](https://forum.aspose.com/c/cells/9) pour le soutien.
+**Comment puis-je obtenir de l’aide si je rencontre des problèmes ?**  
+Visitez le [Forum Aspose.Cells](https://forum.aspose.com/c/cells/9) pour le soutien.
 
-5. **Y a-t-il une limite au nombre de formes que je peux copier à la fois ?**
-   En général, les performances peuvent se dégrader avec des fichiers très volumineux et de nombreuses opérations ; pensez à optimiser si nécessaire.
+**Y a-t-il une limite au nombre de formes que je peux copier à la fois ?**  
+En général, les performances peuvent se dégrader avec des fichiers très volumineux et de nombreuses opérations ; pensez à optimiser si nécessaire.
 
 ## Ressources
 - **Documentation**: [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/)

@@ -153,16 +153,21 @@ In questo tutorial ti abbiamo mostrato come eliminare in modo efficiente più ri
 - Integrare queste operazioni in applicazioni più grandi per gestire set di dati complessi.
 
 ## Sezione FAQ
-1. **Come posso configurare Aspose.Cells per un progetto non Maven/Gradle?**
-   - Scarica il file JAR da [Pagina di download di Aspose](https://releases.aspose.com/cells/java/) e includilo nel tuo classpath.
-2. **Posso eliminare righe in base a condizioni specifiche con Aspose.Cells?**
-   - Sì, è possibile scorrere le celle per verificare le condizioni prima di eliminare le righe a livello di programmazione.
-3. **C'è un limite al numero di righe che posso eliminare contemporaneamente?**
-   - I limiti pratici dipendono dalle risorse della macchina; Aspose.Cells gestisce in modo efficiente grandi set di dati con una corretta gestione della memoria.
-4. **Come posso gestire i file Excel con più fogli utilizzando Aspose.Cells?**
-   - Accedi a ciascun foglio tramite indice o nome ed esegui le operazioni necessarie, in modo simile ai metodi illustrati sopra.
-5. **Quali sono alcuni problemi comuni quando si eliminano righe nei file Excel a livello di programmazione?**
-   - Tra i problemi rientrano indici di riga errati, autorizzazioni di accesso ai file e limitazioni di memoria durante le operazioni su larga scala.
+
+**Come posso configurare Aspose.Cells per un progetto non Maven/Gradle?**  
+Scarica il file JAR da [Pagina di download di Aspose](https://releases.aspose.com/cells/java/) e includilo nel tuo classpath.
+
+**Posso eliminare righe in base a condizioni specifiche con Aspose.Cells?**  
+Sì, è possibile scorrere le celle per verificare le condizioni prima di eliminare le righe a livello di programmazione.
+
+**C'è un limite al numero di righe che posso eliminare contemporaneamente?**  
+I limiti pratici dipendono dalle risorse della macchina; Aspose.Cells gestisce in modo efficiente grandi set di dati con una corretta gestione della memoria.
+
+**Come posso gestire i file Excel con più fogli utilizzando Aspose.Cells?**  
+Accedi a ciascun foglio tramite indice o nome ed esegui le operazioni necessarie, in modo simile ai metodi illustrati sopra.
+
+**Quali sono alcuni problemi comuni quando si eliminano righe nei file Excel a livello di programmazione?**  
+Tra i problemi rientrano indici di riga errati, autorizzazioni di accesso ai file e limitazioni di memoria durante le operazioni su larga scala.
 
 ## Risorse
 - [Documentazione di Aspose.Cells per Java](https://reference.aspose.com/cells/java/)

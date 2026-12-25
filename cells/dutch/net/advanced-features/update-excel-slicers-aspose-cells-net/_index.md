@@ -178,16 +178,20 @@ Om de functies van Aspose.Cells verder te verkennen of dieper in de mogelijkhede
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Cells?**
-   - Aspose.Cells voor .NET is een bibliotheek waarmee ontwikkelaars programmatisch met Excel-bestanden kunnen werken.
-2. **Hoe installeer ik Aspose.Cells in mijn project?**
-   - U kunt het toevoegen via de .NET CLI of NuGet Package Manager, zoals eerder getoond.
-3. **Kan ik Aspose.Cells gratis gebruiken?**
-   - Ja, u kunt een proefversie downloaden om de functies te testen voordat u een licentie koopt.
-4. **Wat zijn slicers in Excel?**
-   - Slicers bieden interactieve filterfuncties waarmee u eenvoudig gegevens in draaitabellen en grafieken kunt filteren.
-5. **Is er ondersteuning beschikbaar als ik problemen ondervind?**
-   - Ja, Aspose biedt ondersteuning via hun [forum](https://forum.aspose.com/c/cells/9).
+**Wat is Aspose.Cells?**  
+Aspose.Cells voor .NET is een bibliotheek waarmee ontwikkelaars programmatisch met Excel-bestanden kunnen werken.
+
+**Hoe installeer ik Aspose.Cells in mijn project?**  
+U kunt het toevoegen via de .NET CLI of NuGet Package Manager, zoals eerder getoond.
+
+**Kan ik Aspose.Cells gratis gebruiken?**  
+Ja, u kunt een proefversie downloaden om de functies te testen voordat u een licentie koopt.
+
+**Wat zijn slicers in Excel?**  
+Slicers bieden interactieve filterfuncties waarmee u eenvoudig gegevens in draaitabellen en grafieken kunt filteren.
+
+**Is er ondersteuning beschikbaar als ik problemen ondervind?**  
+Ja, Aspose biedt ondersteuning via hun [forum](https://forum.aspose.com/c/cells/9).
 
 ## Bronnen
 

@@ -133,16 +133,20 @@ Projelerinizi daha da geliştirmek için Aspose.Cells'in daha fazla özelliğini
 
 ## SSS Bölümü
 
-1. **Büyük TSV dosyalarını nasıl verimli bir şekilde işleyebilirim?**
-   - Verileri artımlı olarak işlemek için Aspose.Cells tarafından sağlanan akış tekniklerini kullanın.
-2. **Aspose.Cells kullanarak TSV dosyalarını başka bir formata dönüştürebilir miyim?**
-   - Evet, Çalışma Kitabınızı XLSX veya CSV gibi çeşitli formatlara kolayca aktarabilirsiniz.
-3. **Ücretsiz deneme lisansının sınırlamaları nelerdir?**
-   - Ücretsiz deneme lisansı ile oluşturulan dokümanlarda değerlendirme uyarıları görünebilir.
-4. **Aspose.Cells Java gerçek zamanlı veri işleme için uygun mudur?**
-   - Toplu işlemlerde mükemmel olsa da, gerçek zamanlı uygulamalar için ek optimizasyonları göz önünde bulundurun.
-5. **TSV dosyalarını açarken dosya biçimi hatalarını nasıl çözebilirim?**
-   - LoadOptions'ın dosyanızın biçimine uygun şekilde ayarlandığından emin olun.
+**Büyük TSV dosyalarını nasıl verimli bir şekilde işleyebilirim?**  
+Verileri artımlı olarak işlemek için Aspose.Cells tarafından sağlanan akış tekniklerini kullanın.
+
+**Aspose.Cells kullanarak TSV dosyalarını başka bir formata dönüştürebilir miyim?**  
+Evet, Çalışma Kitabınızı XLSX veya CSV gibi çeşitli formatlara kolayca aktarabilirsiniz.
+
+**Ücretsiz deneme lisansının sınırlamaları nelerdir?**  
+Ücretsiz deneme lisansı ile oluşturulan dokümanlarda değerlendirme uyarıları görünebilir.
+
+**Aspose.Cells Java gerçek zamanlı veri işleme için uygun mudur?**  
+Toplu işlemlerde mükemmel olsa da, gerçek zamanlı uygulamalar için ek optimizasyonları göz önünde bulundurun.
+
+**TSV dosyalarını açarken dosya biçimi hatalarını nasıl çözebilirim?**  
+LoadOptions'ın dosyanızın biçimine uygun şekilde ayarlandığından emin olun.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/java/)

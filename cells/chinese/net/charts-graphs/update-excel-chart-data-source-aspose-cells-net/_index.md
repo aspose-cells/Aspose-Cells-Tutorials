@@ -148,16 +148,21 @@ wb.Save(outputDir + "/outputWorkbook.xlsx", SaveFormat.Xlsx);
 准备好学以致用了吗？立即将这些解决方案应用到您的项目中！
 
 ## 常见问题解答部分
-1. **Aspose.Cells for .NET 用于什么？**
-   - 它是一个允许以编程方式操作 Excel 文件的库，包括读取、写入和修改数据和图表。
-2. **我可以将 Aspose.Cells 与其他编程语言一起使用吗？**
-   - 是的，它支持多种平台，包括 Java、C++ 和 Python。
-3. **如何使用 Aspose.Cells 高效处理大型数据集？**
-   - 使用高效的数据结构和批处理来有效地管理资源。
-4. **使用 Aspose.Cells for .NET 的主要好处是什么？**
-   - 它提供高性能、跨平台支持和全面的 Excel 操作功能。
-5. **使用 Aspose.Cells 添加的工作表数量有限制吗？**
-   - 没有硬性限制，但建议在处理多张表时谨慎管理资源。
+
+**Aspose.Cells for .NET 用于什么？**  
+它是一个允许以编程方式操作 Excel 文件的库，包括读取、写入和修改数据和图表。
+
+**我可以将 Aspose.Cells 与其他编程语言一起使用吗？**  
+是的，它支持多种平台，包括 Java、C++ 和 Python。
+
+**如何使用 Aspose.Cells 高效处理大型数据集？**  
+使用高效的数据结构和批处理来有效地管理资源。
+
+**使用 Aspose.Cells for .NET 的主要好处是什么？**  
+它提供高性能、跨平台支持和全面的 Excel 操作功能。
+
+**使用 Aspose.Cells 添加的工作表数量有限制吗？**  
+没有硬性限制，但建议在处理多张表时谨慎管理资源。
 
 ## 资源
 - [Aspose.Cells文档](https://reference.aspose.com/cells/net/)

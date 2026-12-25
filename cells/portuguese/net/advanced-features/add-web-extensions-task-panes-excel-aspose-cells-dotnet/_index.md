@@ -174,20 +174,20 @@ Agora você sabe como enriquecer planilhas do Excel com extensões da web e pain
 
 ## Seção de perguntas frequentes
 
-1. **O que é uma extensão da web no Excel?**
-   - Uma extensão da Web integra um site ou aplicativo externo a uma pasta de trabalho do Excel, permitindo que os usuários acessem funcionalidades adicionais sem sair do Excel.
+**O que é uma extensão da web no Excel?**  
+Uma extensão da Web integra um site ou aplicativo externo a uma pasta de trabalho do Excel, permitindo que os usuários acessem funcionalidades adicionais sem sair do Excel.
 
-2. **Como obtenho uma licença para o Aspose.Cells?**
-   - Solicite uma licença temporária através do [Licença Temporária](https://purchase.aspose.com/temporary-license/) página. Para adquirir uma licença completa, visite [Comprar Aspose](https://purchase.aspose.com/buy).
+**Como obtenho uma licença para o Aspose.Cells?**  
+Solicite uma licença temporária através do [Licença Temporária](https://purchase.aspose.com/temporary-license/) página. Para adquirir uma licença completa, visite [Comprar Aspose](https://purchase.aspose.com/buy).
 
-3. **Posso adicionar vários painéis de tarefas a uma pasta de trabalho?**
-   - Sim, você pode adicionar vários painéis de tarefas e configurá-los independentemente para diferentes extensões da web.
+**Posso adicionar vários painéis de tarefas a uma pasta de trabalho?**  
+Sim, você pode adicionar vários painéis de tarefas e configurá-los independentemente para diferentes extensões da web.
 
-4. **Há alguma limitação ao usar o Aspose.Cells para .NET?**
-   - Embora o Aspose.Cells ofereça recursos abrangentes, ele exige uma licença adequada para funcionalidade completa além do período de teste.
+**Há alguma limitação ao usar o Aspose.Cells para .NET?**  
+Embora o Aspose.Cells ofereça recursos abrangentes, ele exige uma licença adequada para funcionalidade completa além do período de teste.
 
-5. **Como soluciono problemas com a visibilidade do painel de tarefas?**
-   - Garantir `IsVisible` está definido como verdadeiro e verifique se sua versão do Excel oferece suporte a painéis de tarefas.
+**Como soluciono problemas com a visibilidade do painel de tarefas?**  
+Garantir `IsVisible` está definido como verdadeiro e verifique se sua versão do Excel oferece suporte a painéis de tarefas.
 
 ## Recursos
 

@@ -162,20 +162,21 @@ Sie haben nun gelernt, wie Sie mit Aspose.Cells für .NET Datenpunkten in einer 
 Versuchen Sie, diese Lösung in Ihren Projekten zu implementieren und experimentieren Sie mit verschiedenen Diagrammtypen und -konfigurationen!
 
 ## FAQ-Bereich
-1. **Was ist Aspose.Cells für .NET?**  
-   Es handelt sich um eine Bibliothek, die es Entwicklern ermöglicht, programmgesteuert mit Excel-Dateien zu arbeiten und Funktionen wie das Lesen, Schreiben und Ändern von Tabellenkalkulationen bietet.
 
-2. **Kann ich allen Diagrammtypen in Aspose.Cells Beschriftungen hinzufügen?**  
-   Ja, Sie können Datenpunktbeschriftungen in verschiedenen Diagrammtypen anpassen, einschließlich Balken-, Linien-, Kreis- und Streudiagrammen.
+**Was ist Aspose.Cells für .NET?**  
+Es handelt sich um eine Bibliothek, die es Entwicklern ermöglicht, programmgesteuert mit Excel-Dateien zu arbeiten und Funktionen wie das Lesen, Schreiben und Ändern von Tabellenkalkulationen bietet.
 
-3. **Wie gehe ich mit großen Datensätzen um, wenn ich benutzerdefinierte Beschriftungen hinzufüge?**  
-   Optimieren Sie die Leistung, indem Sie Daten effizient verarbeiten und die Funktionen von Aspose.Cells nutzen, die für die Verarbeitung großer Dateien entwickelt wurden.
+**Kann ich allen Diagrammtypen in Aspose.Cells Beschriftungen hinzufügen?**  
+Ja, Sie können Datenpunktbeschriftungen in verschiedenen Diagrammtypen anpassen, einschließlich Balken-, Linien-, Kreis- und Streudiagrammen.
 
-4. **Gibt es eine Begrenzung für die Anzahl der benutzerdefinierten Etiketten, die ich hinzufügen kann?**  
-   Es gibt keine expliziten Beschränkungen, Sie sollten jedoch beim Umgang mit umfangreichen Datensätzen die Zeilen- und Zellenbeschränkungen von Excel beachten.
+**Wie gehe ich mit großen Datensätzen um, wenn ich benutzerdefinierte Beschriftungen hinzufüge?**  
+Optimieren Sie die Leistung, indem Sie Daten effizient verarbeiten und die Funktionen von Aspose.Cells nutzen, die für die Verarbeitung großer Dateien entwickelt wurden.
 
-5. **Kann ich die Beschriftungsformatierung in Aspose.Cells ändern?**  
-   Ja, Aspose.Cells bietet Optionen zum Ändern von Schriftarten, Farben und Positionen von Beschriftungen, um sie Ihren Stilanforderungen anzupassen.
+**Gibt es eine Begrenzung für die Anzahl der benutzerdefinierten Etiketten, die ich hinzufügen kann?**  
+Es gibt keine expliziten Beschränkungen, Sie sollten jedoch beim Umgang mit umfangreichen Datensätzen die Zeilen- und Zellenbeschränkungen von Excel beachten.
+
+**Kann ich die Beschriftungsformatierung in Aspose.Cells ändern?**  
+Ja, Aspose.Cells bietet Optionen zum Ändern von Schriftarten, Farben und Positionen von Beschriftungen, um sie Ihren Stilanforderungen anzupassen.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/cells/net/)

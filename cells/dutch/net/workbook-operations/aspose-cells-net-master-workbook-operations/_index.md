@@ -123,16 +123,21 @@ In deze handleiding hebben we besproken hoe Aspose.Cells voor .NET Excel-bewerki
 **Volgende stappen:** Ontdek extra functies zoals opties voor gegevensexport of stijlmanipulatie om de kracht van Aspose.Cells nog beter te benutten.
 
 ## FAQ-sectie
-1. **Wat is het verschil tussen een tijdelijke licentie en een volledige aankoop?**
-   - Met een tijdelijke licentie kunt u uitgebreid testen met volledige toegang tot de functies, terwijl u met een aangeschafte licentie zonder tijdsbeperkingen in productie kunt nemen.
-2. **Kan ik meerdere werkmappen tegelijk laden?**
-   - Ja, maar let op het geheugengebruik. `Workbook` instantie verbruikt bronnen.
-3. **Hoe kan ik precedenten voor een volledig bereik traceren in plaats van voor één enkele cel?**
-   - Gebruik de `GetPrecedents()` op elke cel binnen het gewenste bereik, of herhaal dit programmatisch over de cellen.
-4. **Wat moet ik doen als mijn werkmap niet goed laadt?**
-   - Zorg ervoor dat de bestandspaden correct zijn en dat u voldoende rechten hebt om bestanden te lezen. Controleer ook op compatibiliteitsproblemen met Excel-versies.
-5. **Is Aspose.Cells .NET geschikt voor grootschalige bedrijfstoepassingen?**
-   - Ja, dankzij de prestatie-optimalisaties en uitgebreide functies is het ideaal voor projecten op ondernemingsniveau die robuuste gegevensverwerkingsmogelijkheden vereisen.
+
+**Wat is het verschil tussen een tijdelijke licentie en een volledige aankoop?**  
+Met een tijdelijke licentie kunt u uitgebreid testen met volledige toegang tot de functies, terwijl u met een aangeschafte licentie zonder tijdsbeperkingen in productie kunt nemen.
+
+**Kan ik meerdere werkmappen tegelijk laden?**  
+Ja, maar let op het geheugengebruik. `Workbook` instantie verbruikt bronnen.
+
+**Hoe kan ik precedenten voor een volledig bereik traceren in plaats van voor één enkele cel?**  
+Gebruik de `GetPrecedents()` op elke cel binnen het gewenste bereik, of herhaal dit programmatisch over de cellen.
+
+**Wat moet ik doen als mijn werkmap niet goed laadt?**  
+Zorg ervoor dat de bestandspaden correct zijn en dat u voldoende rechten hebt om bestanden te lezen. Controleer ook op compatibiliteitsproblemen met Excel-versies.
+
+**Is Aspose.Cells .NET geschikt voor grootschalige bedrijfstoepassingen?**  
+Ja, dankzij de prestatie-optimalisaties en uitgebreide functies is het ideaal voor projecten op ondernemingsniveau die robuuste gegevensverwerkingsmogelijkheden vereisen.
 
 ## Bronnen
 - [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/)

@@ -145,16 +145,21 @@ Ahora entiendes cómo utilizar `CopyOptions` y `PasteOptions` Con Aspose.Cells p
 ¿Listo para dar el siguiente paso? Descubre más sobre la información oficial. [documentación](https://reference.aspose.com/cells/net/) ¡y experimenta con diferentes funciones!
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.Cells para .NET?**
-   - Es una biblioteca que proporciona funcionalidades integrales para trabajar con archivos Excel en aplicaciones .NET.
-2. **¿Puedo usar PasteOptions para copiar fórmulas?**
-   - Sí, ajusta el `PasteType` en `PasteOptions` para incluir fórmulas si es necesario.
-3. **¿Cómo puedo manejar archivos grandes de Excel de manera eficiente?**
-   - Utilice técnicas de transmisión y eliminación de objetos para una mejor gestión de la memoria.
-4. **¿Dónde puedo encontrar más ejemplos del uso de Aspose.Cells?**
-   - Echa un vistazo a sus [repositorio de GitHub](https://github.com/aspose-cells/Aspose.Cells-for-.NET) para ejemplos completos.
-5. **¿Qué opciones de soporte están disponibles si encuentro problemas?**
-   - Visita el [Foro de Aspose](https://forum.aspose.com/c/cells/9) para obtener ayuda de la comunidad y del equipo de soporte.
+
+**¿Qué es Aspose.Cells para .NET?**  
+Es una biblioteca que proporciona funcionalidades integrales para trabajar con archivos Excel en aplicaciones .NET.
+
+**¿Puedo usar PasteOptions para copiar fórmulas?**  
+Sí, ajusta el `PasteType` en `PasteOptions` para incluir fórmulas si es necesario.
+
+**¿Cómo puedo manejar archivos grandes de Excel de manera eficiente?**  
+Utilice técnicas de transmisión y eliminación de objetos para una mejor gestión de la memoria.
+
+**¿Dónde puedo encontrar más ejemplos del uso de Aspose.Cells?**  
+Echa un vistazo a sus [repositorio de GitHub](https://github.com/aspose-cells/Aspose.Cells-for-.NET) para ejemplos completos.
+
+**¿Qué opciones de soporte están disponibles si encuentro problemas?**  
+Visita el [Foro de Aspose](https://forum.aspose.com/c/cells/9) para obtener ayuda de la comunidad y del equipo de soporte.
 
 ## Recursos
 - **Documentación**:Explora guías detalladas en [Documentación de Aspose.Cells](https://reference.aspose.com/cells/net/)

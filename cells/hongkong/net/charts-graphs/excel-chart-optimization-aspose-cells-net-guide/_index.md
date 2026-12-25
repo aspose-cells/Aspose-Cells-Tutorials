@@ -136,16 +136,21 @@ book.Save(outputDir + "outputResizeChartDataLabelToFit.xlsx");
 下一步包括探索 Aspose.Cells 的更多高級功能或將此解決方案與其他業務系統整合以增強資料視覺化功能。
 
 ## 常見問題部分
-1. **什麼是 Aspose.Cells .NET？**
-   - 一個用於在 .NET 應用程式中管理和操作 Excel 檔案的強大程式庫，提供超出基本 Excel 操作的廣泛功能。
-2. **我可以根據內容大小動態調整圖表大小嗎？**
-   - 是的，您可以配置圖表元素（如資料標籤）以使用 `IsResizeShapeToFitText` 財產。
-3. **如何使用 Aspose.Cells 處理大型資料集？**
-   - 考慮分塊處理資料並利用高效的資料結構來有效地管理記憶體使用。
-4. **儲存包含最佳化圖表的工作簿時是否有限制？**
-   - 確保您的輸出目錄具有必要的寫入權限；否則，您可能會遇到檔案存取問題。
-5. **如果我遇到挑戰，有哪些支援選項？**
-   - Aspose 提供全面的文件和支援性社群論壇，用於故障排除（[Aspose 支援論壇](https://forum.aspose.com/c/cells/9)）。
+
+**什麼是 Aspose.Cells .NET？**  
+一個用於在 .NET 應用程式中管理和操作 Excel 檔案的強大程式庫，提供超出基本 Excel 操作的廣泛功能。
+
+**我可以根據內容大小動態調整圖表大小嗎？**  
+是的，您可以配置圖表元素（如資料標籤）以使用 `IsResizeShapeToFitText` 財產。
+
+**如何使用 Aspose.Cells 處理大型資料集？**  
+考慮分塊處理資料並利用高效的資料結構來有效地管理記憶體使用。
+
+**儲存包含最佳化圖表的工作簿時是否有限制？**  
+確保您的輸出目錄具有必要的寫入權限；否則，您可能會遇到檔案存取問題。
+
+**如果我遇到挑戰，有哪些支援選項？**  
+Aspose 提供全面的文件和支援性社群論壇，用於故障排除（[Aspose 支援論壇](https://forum.aspose.com/c/cells/9)）。
 
 ## 資源
 - [文件](https://reference.aspose.com/cells/net/)

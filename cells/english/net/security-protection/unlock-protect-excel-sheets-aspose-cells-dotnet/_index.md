@@ -181,16 +181,21 @@ By following this guide, you've learned how to efficiently unlock all columns, l
 As next steps, explore more advanced features of Aspose.Cells or integrate these techniques into larger applications to enhance your productivity.
 
 ## FAQ Section
-1. **How do I get started with Aspose.Cells?**
-   - Download the library via NuGet and set up a basic project as outlined in this guide.
-2. **Can I unlock columns without affecting other settings?**
-   - Yes, by adjusting only the `IsLocked` property within each column's style.
-3. **What if my workbook isn't saving correctly after applying styles?**
-   - Ensure that you're calling the `Save` method with correct parameters and format.
-4. **Are there limitations to locking columns in Aspose.Cells?**
-   - Locking affects only user interactions; it doesn’t encrypt or secure data inherently.
-5. **How can I further protect my worksheets?**
-   - Combine column-level protection with sheet-level password protection using the `Protect` method.
+
+**How do I get started with Aspose.Cells?**  
+Download the library via NuGet and set up a basic project as outlined in this guide.
+
+**Can I unlock columns without affecting other settings?**  
+Yes, by adjusting only the `IsLocked` property within each column's style.
+
+**What if my workbook isn't saving correctly after applying styles?**  
+Ensure that you're calling the `Save` method with correct parameters and format.
+
+**Are there limitations to locking columns in Aspose.Cells?**  
+Locking affects only user interactions; it doesn’t encrypt or secure data inherently.
+
+**How can I further protect my worksheets?**  
+Combine column-level protection with sheet-level password protection using the `Protect` method.
 
 ## Resources
 - [Aspose.Cells Documentation](https://reference.aspose.com/cells/net/)

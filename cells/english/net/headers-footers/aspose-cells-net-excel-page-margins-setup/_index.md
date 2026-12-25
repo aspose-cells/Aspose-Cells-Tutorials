@@ -151,16 +151,21 @@ In this tutorial, we've explored how to set page margins using Aspose.Cells for 
 Why not give it a try? Start implementing these solutions in your own applications today!
 
 ## FAQ Section
-1. **Can I use Aspose.Cells with .NET Core?**
-   - Yes, Aspose.Cells supports both .NET Framework and .NET Core applications.
-2. **How do I handle exceptions when setting page margins?**
-   - Wrap your code in try-catch blocks to manage potential errors gracefully.
-3. **Is it possible to set custom units for margins other than inches?**
-   - Yes, Aspose.Cells supports various measurement units; refer to the documentation for more details.
-4. **What should I do if my document's layout changes unexpectedly after setting margins?**
-   - Verify that all margin settings are correctly applied and check for any conflicting styles or formats.
-5. **How can I automate Excel report generation with Aspose.Cells?**
-   - Use Aspose.Cells' API to programmatically create, modify, and save Excel files based on your data requirements.
+
+**Can I use Aspose.Cells with .NET Core?**  
+Yes, Aspose.Cells supports both .NET Framework and .NET Core applications.
+
+**How do I handle exceptions when setting page margins?**  
+Wrap your code in try-catch blocks to manage potential errors gracefully.
+
+**Is it possible to set custom units for margins other than inches?**  
+Yes, Aspose.Cells supports various measurement units; refer to the documentation for more details.
+
+**What should I do if my document's layout changes unexpectedly after setting margins?**  
+Verify that all margin settings are correctly applied and check for any conflicting styles or formats.
+
+**How can I automate Excel report generation with Aspose.Cells?**  
+Use Aspose.Cells' API to programmatically create, modify, and save Excel files based on your data requirements.
 
 ## Resources
 - [Aspose.Cells Documentation](https://reference.aspose.com/cells/net/)

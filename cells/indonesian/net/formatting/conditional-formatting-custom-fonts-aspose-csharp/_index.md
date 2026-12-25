@@ -152,20 +152,20 @@ Siap mengubah keterampilan manajemen spreadsheet Anda? Mulailah menerapkan solus
 
 ## GYIK szekció
 
-1. **Bagaimana cara menginstal Aspose.Cells untuk .NET di proyek saya?**
-   - Gunakan manajer paket NuGet atau CLI seperti yang ditunjukkan sebelumnya.
+**Bagaimana cara menginstal Aspose.Cells untuk .NET di proyek saya?**  
+Gunakan manajer paket NuGet atau CLI seperti yang ditunjukkan sebelumnya.
 
-2. **Bisakah saya menerapkan beberapa gaya font sekaligus?**
-   - Ya, konfigurasikan setiap properti gaya seperti `IsBold`, `IsItalic` dalam kondisi yang sama.
+**Bisakah saya menerapkan beberapa gaya font sekaligus?**  
+Ya, konfigurasikan setiap properti gaya seperti `IsBold`, `IsItalic` dalam kondisi yang sama.
 
-3. **Bagaimana jika pemformatan kondisional saya tidak diterapkan dengan benar?**
-   - Periksa pengaturan jangkauan Anda dan pastikan semua kondisi ditetapkan dengan benar.
+**Bagaimana jika pemformatan kondisional saya tidak diterapkan dengan benar?**  
+Periksa pengaturan jangkauan Anda dan pastikan semua kondisi ditetapkan dengan benar.
 
-4. **Apakah ada batasan dalam menggunakan Aspose.Cells for .NET dengan file Excel?**
-   - Meskipun hebat, waspadalah terhadap batasan ukuran file dan pertimbangan penggunaan memori.
+**Apakah ada batasan dalam menggunakan Aspose.Cells for .NET dengan file Excel?**  
+Meskipun hebat, waspadalah terhadap batasan ukuran file dan pertimbangan penggunaan memori.
 
-5. **Bagaimana saya dapat mempelajari lebih lanjut tentang opsi pemformatan lainnya di Aspose.Cells?**
-   - Látogassa meg a [hivatalos dokumentáció](https://reference.aspose.com/cells/net/) átfogó útmutatókért és példákért.
+**Bagaimana saya dapat mempelajari lebih lanjut tentang opsi pemformatan lainnya di Aspose.Cells?**  
+Látogassa meg a [hivatalos dokumentáció](https://reference.aspose.com/cells/net/) átfogó útmutatókért és példákért.
 
 ## Erőforrás
 

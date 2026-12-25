@@ -167,20 +167,20 @@ Pour une exploration plus approfondie, envisagez de vous plonger dans des foncti
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'une plage nommée dans Excel ?**
-   - Une plage nommée attribue un nom à une cellule, un groupe de cellules, une ligne, une colonne ou même une plage complexe.
+**Qu'est-ce qu'une plage nommée dans Excel ?**  
+Une plage nommée attribue un nom à une cellule, un groupe de cellules, une ligne, une colonne ou même une plage complexe.
 
-2. **Puis-je utiliser Aspose.Cells avec d’autres langages de programmation ?**
-   - Oui ! Aspose.Cells prend en charge plusieurs langages, notamment .NET, C++ et Python.
+**Puis-je utiliser Aspose.Cells avec d’autres langages de programmation ?**  
+Oui ! Aspose.Cells prend en charge plusieurs langages, notamment .NET, C++ et Python.
 
-3. **Comment gérer efficacement les fichiers Excel volumineux ?**
-   - Utilisez les options de streaming disponibles dans Aspose.Cells pour traiter les données sans charger l'intégralité du fichier en mémoire.
+**Comment gérer efficacement les fichiers Excel volumineux ?**  
+Utilisez les options de streaming disponibles dans Aspose.Cells pour traiter les données sans charger l'intégralité du fichier en mémoire.
 
-4. **Quels sont les problèmes courants avec Aspose.Cells ?**
-   - Les problèmes courants incluent des erreurs de licence ou des exceptions lors de la gestion de fichiers corrompus ; assurez-vous que votre environnement est correctement configuré.
+**Quels sont les problèmes courants avec Aspose.Cells ?**  
+Les problèmes courants incluent des erreurs de licence ou des exceptions lors de la gestion de fichiers corrompus ; assurez-vous que votre environnement est correctement configuré.
 
-5. **Puis-je personnaliser la mise en forme des cellules à l’aide d’Aspose.Cells ?**
-   - Absolument ! Aspose.Cells offre une prise en charge complète de la personnalisation des styles et formats de cellules par programmation.
+**Puis-je personnaliser la mise en forme des cellules à l’aide d’Aspose.Cells ?**  
+Absolument ! Aspose.Cells offre une prise en charge complète de la personnalisation des styles et formats de cellules par programmation.
 
 ## Ressources
 - [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/java/)

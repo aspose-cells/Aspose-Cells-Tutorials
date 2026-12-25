@@ -135,20 +135,20 @@ En este tutorial, explicamos cómo usar Aspose.Cells para .NET para automatizar 
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo manejo las excepciones al cargar libros de trabajo?** 
-   Utilice bloques try-catch alrededor del código de carga del libro de trabajo para administrar errores de archivos no encontrados o archivos dañados de manera elegante.
+**¿Cómo manejo las excepciones al cargar libros de trabajo?**  
+Utilice bloques try-catch alrededor del código de carga del libro de trabajo para administrar errores de archivos no encontrados o archivos dañados de manera elegante.
 
-2. **¿Puedo exportar datos a formatos distintos de DataTables?**
-   Sí, Aspose.Cells admite la exportación a varios formatos como CSV, JSON y XML utilizando diferentes métodos disponibles en la biblioteca.
+**¿Puedo exportar datos a formatos distintos de DataTables?**  
+Sí, Aspose.Cells admite la exportación a varios formatos como CSV, JSON y XML utilizando diferentes métodos disponibles en la biblioteca.
 
-3. **¿Qué pasa si mi rango con nombre no existe en el libro de trabajo?**
-   Siempre verifique si hay valores nulos después de intentar recuperar un rango con nombre para evitar errores de tiempo de ejecución.
+**¿Qué pasa si mi rango con nombre no existe en el libro de trabajo?**  
+Siempre verifique si hay valores nulos después de intentar recuperar un rango con nombre para evitar errores de tiempo de ejecución.
 
-4. **¿Cómo solicito una licencia temporal?**
-   Siga los pasos descritos en “Adquisición de licencia” y asegúrese de que la ruta de su aplicación apunte a la ubicación correcta del archivo de licencia.
+**¿Cómo solicito una licencia temporal?**  
+Siga los pasos descritos en “Adquisición de licencia” y asegúrese de que la ruta de su aplicación apunte a la ubicación correcta del archivo de licencia.
 
-5. **¿Cuáles son algunos errores comunes al utilizar Aspose.Cells para .NET?**
-   Los problemas comunes incluyen no configurar correctamente la licencia, descuidar el manejo de excepciones u olvidarse de eliminar objetos, lo que puede provocar pérdidas de memoria.
+**¿Cuáles son algunos errores comunes al utilizar Aspose.Cells para .NET?**  
+Los problemas comunes incluyen no configurar correctamente la licencia, descuidar el manejo de excepciones u olvidarse de eliminar objetos, lo que puede provocar pérdidas de memoria.
 
 ## Recursos
 

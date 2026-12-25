@@ -108,16 +108,21 @@ Teraz wiesz, jak konwertować wykresy kołowe z plików Excela na obrazy za pomo
 **Następne kroki**: Spróbuj zintegrować to rozwiązanie z istniejącymi projektami lub zapoznaj się z bardziej zaawansowanymi technikami manipulacji wykresami za pomocą Aspose.Cells.
 
 ## Sekcja FAQ
-1. **Jaki format obrazu zapewni najlepszą jakość?**
-   - EMF oferuje wysokiej jakości obrazy wektorowe, nadające się do druku.
-2. **Czy mogę konwertować wykresy inne niż kołowe?**
-   - Tak, Aspose.Cells obsługuje różne typy wykresów, w tym wykresy słupkowe, liniowe i powierzchniowe.
-3. **Jak wydajnie obsługiwać duże pliki Excela?**
-   - Zoptymalizuj wydajność, przetwarzając tylko niezbędne dane i korzystając z efektywnych technik zarządzania pamięcią.
-4. **Co zrobić, jeśli napotkam błędy w ścieżkach plików?**
-   - Sprawdź dokładnie uprawnienia do katalogów i poprawność ścieżek w kodzie.
-5. **Czy Aspose.Cells jest kompatybilny ze wszystkimi wersjami .NET?**
-   - Obsługuje różne struktury .NET; sprawdź zgodność na [Strona internetowa Aspose](https://reference.aspose.com/cells/net/).
+
+**Jaki format obrazu zapewni najlepszą jakość?**  
+EMF oferuje wysokiej jakości obrazy wektorowe, nadające się do druku.
+
+**Czy mogę konwertować wykresy inne niż kołowe?**  
+Tak, Aspose.Cells obsługuje różne typy wykresów, w tym wykresy słupkowe, liniowe i powierzchniowe.
+
+**Jak wydajnie obsługiwać duże pliki Excela?**  
+Zoptymalizuj wydajność, przetwarzając tylko niezbędne dane i korzystając z efektywnych technik zarządzania pamięcią.
+
+**Co zrobić, jeśli napotkam błędy w ścieżkach plików?**  
+Sprawdź dokładnie uprawnienia do katalogów i poprawność ścieżek w kodzie.
+
+**Czy Aspose.Cells jest kompatybilny ze wszystkimi wersjami .NET?**  
+Obsługuje różne struktury .NET; sprawdź zgodność na [Strona internetowa Aspose](https://reference.aspose.com/cells/net/).
 
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/)

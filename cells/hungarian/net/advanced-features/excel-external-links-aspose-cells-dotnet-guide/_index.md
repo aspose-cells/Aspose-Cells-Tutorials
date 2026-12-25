@@ -136,20 +136,20 @@ Készen állsz mélyebbre merülni? Kezdd el alkalmazni ezeket a technikákat a 
 
 ## GYIK szekció
 
-1. **Mi a minimális .NET verzió, amire szüksége van az Aspose.Cells-nek?**
-   - Támogatja a .NET Framework 4.0+ és a .NET Standard 2.0 verziókat.
+**Mi a minimális .NET verzió, amire szüksége van az Aspose.Cells-nek?**  
+Támogatja a .NET Framework 4.0+ és a .NET Standard 2.0 verziókat.
 
-2. **Használhatom az Aspose.Cells-t internetkapcsolat nélkül a telepítés után?**
-   - Igen, a telepítés után minden funkció offline is működik.
+**Használhatom az Aspose.Cells-t internetkapcsolat nélkül a telepítés után?**  
+Igen, a telepítés után minden funkció offline is működik.
 
-3. **Van mód a hibás külső linkek automatikus kezelésére?**
-   - Egyéni logikát írhatsz a következő használatával: `IsReferred` tulajdonság ezen forgatókönyvek kezelésére.
+**Van mód a hibás külső linkek automatikus kezelésére?**  
+Egyéni logikát írhatsz a következő használatával: `IsReferred` tulajdonság ezen forgatókönyvek kezelésére.
 
-4. **Hogyan viszonyul az Aspose.Cells más könyvtárakhoz az Excel fájlok kezelésében?**
-   - Átfogó funkciókat és támogatást kínál, így ideális vállalati megoldások számára.
+**Hogyan viszonyul az Aspose.Cells más könyvtárakhoz az Excel fájlok kezelésében?**  
+Átfogó funkciókat és támogatást kínál, így ideális vállalati megoldások számára.
 
-5. **Használhatom az Aspose.Cells-t kereskedelmi célokra?**
-   - Igen, de hosszú távú kereskedelmi használatra licencet kell vásárolnia.
+**Használhatom az Aspose.Cells-t kereskedelmi célokra?**  
+Igen, de hosszú távú kereskedelmi használatra licencet kell vásárolnia.
 
 ## Erőforrás
 

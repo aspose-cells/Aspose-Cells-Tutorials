@@ -148,20 +148,20 @@ Hãy thử triển khai giải pháp này vào dự án tiếp theo của bạn 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để xử lý các tập tin lớn một cách hiệu quả?**
-   - Sử dụng API phát trực tuyến do Aspose.Cells cung cấp để xử lý các tập dữ liệu lớn mà không tốn quá nhiều bộ nhớ.
+**Làm thế nào để xử lý các tập tin lớn một cách hiệu quả?**  
+Sử dụng API phát trực tuyến do Aspose.Cells cung cấp để xử lý các tập dữ liệu lớn mà không tốn quá nhiều bộ nhớ.
 
-2. **Tôi có thể sửa đổi nhiều hình dạng cùng một lúc không?**
-   - Vâng, lặp lại thông qua `getShapes()` thu thập và áp dụng các thay đổi cho từng hình dạng theo chương trình.
+**Tôi có thể sửa đổi nhiều hình dạng cùng một lúc không?**  
+Vâng, lặp lại thông qua `getShapes()` thu thập và áp dụng các thay đổi cho từng hình dạng theo chương trình.
 
-3. **Nếu kiểu hình dạng không được hỗ trợ trong Java thì sao?**
-   - Kiểm tra [Tài liệu Aspose](https://reference.aspose.com/cells/java/) để biết danh sách khả năng tương thích hoặc cân nhắc các phương pháp thay thế như phủ hình ảnh.
+**Nếu kiểu hình dạng không được hỗ trợ trong Java thì sao?**  
+Kiểm tra [Tài liệu Aspose](https://reference.aspose.com/cells/java/) để biết danh sách khả năng tương thích hoặc cân nhắc các phương pháp thay thế như phủ hình ảnh.
 
-4. **Làm sao để đảm bảo mã của tôi chạy được trên nhiều hệ điều hành khác nhau?**
-   - Aspose.Cells tóm tắt việc xử lý tệp ở cấp độ hệ điều hành, giúp nó trở nên đa nền tảng. Đảm bảo JDK của bạn được thiết lập đúng trên mỗi hệ thống.
+**Làm sao để đảm bảo mã của tôi chạy được trên nhiều hệ điều hành khác nhau?**  
+Aspose.Cells tóm tắt việc xử lý tệp ở cấp độ hệ điều hành, giúp nó trở nên đa nền tảng. Đảm bảo JDK của bạn được thiết lập đúng trên mỗi hệ thống.
 
-5. **Có cách nào để tự động hóa các tác vụ Excel mà không cần viết mã không?**
-   - Trong khi Aspose.Cells tập trung vào các giải pháp theo chương trình, hãy cân nhắc sử dụng các tập lệnh VBA để tự động hóa không cần mã hóa trong chính Excel.
+**Có cách nào để tự động hóa các tác vụ Excel mà không cần viết mã không?**  
+Trong khi Aspose.Cells tập trung vào các giải pháp theo chương trình, hãy cân nhắc sử dụng các tập lệnh VBA để tự động hóa không cần mã hóa trong chính Excel.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu tham khảo Java Aspose.Cells](https://reference.aspose.com/cells/java/)

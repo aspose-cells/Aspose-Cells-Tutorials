@@ -149,20 +149,20 @@ In deze tutorial heb je geleerd hoe je SmartArt-vormen in Excel-bestanden kunt d
 
 ## FAQ-sectie
 
-1. **Hoe ga ik om met meerdere vormen in een werkblad?**
-   - Herhaal over de verzameling vormen met behulp van `ws.getShapes().toArray()` om ze elk afzonderlijk te verwerken.
+**Hoe ga ik om met meerdere vormen in een werkblad?**  
+Herhaal over de verzameling vormen met behulp van `ws.getShapes().toArray()` om ze elk afzonderlijk te verwerken.
 
-2. **Kan ik ook andere vormen detecteren?**
-   - Ja, Aspose.Cells biedt methoden zoals `isChart()`, `isTextBox()`enz., voor het detecteren van verschillende vormtypen.
+**Kan ik ook andere vormen detecteren?**  
+Ja, Aspose.Cells biedt methoden zoals `isChart()`, `isTextBox()`enz., voor het detecteren van verschillende vormtypen.
 
-3. **Wat als mijn Excel-bestand geen SmartArt-vormen bevat?**
-   - De methode retourneert false, wat aangeeft dat er geen SmartArt aanwezig is in de geïnspecteerde vormverzameling.
+**Wat als mijn Excel-bestand geen SmartArt-vormen bevat?**  
+De methode retourneert false, wat aangeeft dat er geen SmartArt aanwezig is in de geïnspecteerde vormverzameling.
 
-4. **Hoe kan ik Aspose.Cells integreren met andere Java-applicaties?**
-   - Gebruik de uitgebreide API van Aspose om Excel-bewerkingen binnen uw applicatie naadloos uit te voeren.
+**Hoe kan ik Aspose.Cells integreren met andere Java-applicaties?**  
+Gebruik de uitgebreide API van Aspose om Excel-bewerkingen binnen uw applicatie naadloos uit te voeren.
 
-5. **Zit er een limiet aan de grootte van de Excel-bestanden die ik kan verwerken?**
-   - Hoewel er geen expliciete limiet is voor de bestandsgrootte, zijn voor de verwerking van grote bestanden mogelijk aanvullende strategieën voor geheugenbeheer nodig.
+**Zit er een limiet aan de grootte van de Excel-bestanden die ik kan verwerken?**  
+Hoewel er geen expliciete limiet is voor de bestandsgrootte, zijn voor de verwerking van grote bestanden mogelijk aanvullende strategieën voor geheugenbeheer nodig.
 
 ## Bronnen
 

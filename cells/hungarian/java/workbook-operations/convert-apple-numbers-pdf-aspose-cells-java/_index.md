@@ -155,16 +155,20 @@ Próbálja ki a megoldást egy ingyenes próbaverzióval, és tudjon meg többet
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells Java-hoz?**
-   - Ez egy robusztus könyvtár, amely lehetővé teszi a táblázatkezelést Java alkalmazásokban.
-2. **Az Aspose.Cells segítségével Excel fájlokat is konvertálhatok?**
-   - Igen, támogatja a különféle formátumokat, beleértve az Excelt és a Numberst.
-3. **Vannak-e költségek az Aspose.Cells használatának?**
-   - Ingyenes próbaverzió érhető el; a bővített funkciókhoz licencvásárlás szükséges.
-4. **Hogyan kezeljem a táblázat betöltésekor fellépő hibákat?**
-   - Győződjön meg arról, hogy a fájl elérési útja helyes, és hogy támogatott formátumokat használ.
-5. **Milyen rendszerkövetelmények szükségesek az Aspose.Cells futtatásához?**
-   - Java 8 vagy újabb verzió ajánlott; nincsenek speciális hardverkorlátozások a tipikus alkalmazásigényeken túl.
+**Mi az Aspose.Cells Java-hoz?**  
+Ez egy robusztus könyvtár, amely lehetővé teszi a táblázatkezelést Java alkalmazásokban.
+
+**Az Aspose.Cells segítségével Excel fájlokat is konvertálhatok?**  
+Igen, támogatja a különféle formátumokat, beleértve az Excelt és a Numberst.
+
+**Vannak-e költségek az Aspose.Cells használatának?**  
+Ingyenes próbaverzió érhető el; a bővített funkciókhoz licencvásárlás szükséges.
+
+**Hogyan kezeljem a táblázat betöltésekor fellépő hibákat?**  
+Győződjön meg arról, hogy a fájl elérési útja helyes, és hogy támogatott formátumokat használ.
+
+**Milyen rendszerkövetelmények szükségesek az Aspose.Cells futtatásához?**  
+Java 8 vagy újabb verzió ajánlott; nincsenek speciális hardverkorlátozások a tipikus alkalmazásigényeken túl.
 
 ## Erőforrás
 

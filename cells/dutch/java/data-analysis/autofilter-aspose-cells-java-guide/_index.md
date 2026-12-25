@@ -168,20 +168,20 @@ Door deze handleiding te volgen, hebt u geleerd hoe u de kracht van autofilters 
 
 ## FAQ-sectie
 
-1. **Wat is het primaire gebruiksscenario voor autofilters in Aspose.Cells?**  
-   Met automatische filters kunt u grote Excel-datasets beheren door niet-relevante rijen dynamisch te verbergen op basis van opgegeven criteria.
+**Wat is het primaire gebruiksscenario voor autofilters in Aspose.Cells?**  
+Met automatische filters kunt u grote Excel-datasets beheren door niet-relevante rijen dynamisch te verbergen op basis van opgegeven criteria.
 
-2. **Hoe ga ik om met fouten bij het toepassen van filters?**  
-   Zorg ervoor dat de juiste kolomindexen worden gebruikt en dat gegevenstypen overeenkomen met filtercriteria om runtime-uitzonderingen te voorkomen.
+**Hoe ga ik om met fouten bij het toepassen van filters?**  
+Zorg ervoor dat de juiste kolomindexen worden gebruikt en dat gegevenstypen overeenkomen met filtercriteria om runtime-uitzonderingen te voorkomen.
 
-3. **Kan een autofilter op meerdere kolommen tegelijk worden toegepast?**  
-   Ja, u kunt complexe filters instellen die meerdere kolommen beslaan met behulp van de `addFilter` methode met geschikte parameters.
+**Kan een autofilter op meerdere kolommen tegelijk worden toegepast?**  
+Ja, u kunt complexe filters instellen die meerdere kolommen beslaan met behulp van de `addFilter` methode met geschikte parameters.
 
-4. **Wat moet ik doen als ik een aangepaste filterlogica moet toepassen?**  
-   Aspose.Cells maakt aangepaste filtervoorwaarden mogelijk via geavanceerde API's en scriptinterfaces.
+**Wat moet ik doen als ik een aangepaste filterlogica moet toepassen?**  
+Aspose.Cells maakt aangepaste filtervoorwaarden mogelijk via geavanceerde API's en scriptinterfaces.
 
-5. **Hoe zorg ik voor optimale prestaties bij het werken met grote Excel-bestanden?**  
-   Maak gebruik van batchverwerking, minimaliseer het geheugengebruik door objecten direct te sluiten en vernieuw filters alleen selectief wanneer dat nodig is.
+**Hoe zorg ik voor optimale prestaties bij het werken met grote Excel-bestanden?**  
+Maak gebruik van batchverwerking, minimaliseer het geheugengebruik door objecten direct te sluiten en vernieuw filters alleen selectief wanneer dat nodig is.
 
 ## Bronnen
 

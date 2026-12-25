@@ -130,16 +130,20 @@ You now have a solid understanding of how to use Aspose.Cells for .NET to load E
 
 ## FAQ Section
 
-1. **What is Aspose.Cells for .NET?** 
-   A powerful library for creating, modifying, and converting Excel files programmatically in .NET applications.
-2. **Can I use Aspose.Cells on a trial basis?**
-   Yes, download a free trial to test the features of Aspose.Cells [here](https://releases.aspose.com/cells/net/).
-3. **How do I handle large Excel files efficiently with Aspose.Cells?**
-   Use specific ranges for data export and manage memory by disposing objects properly.
-4. **Is it possible to export only visible rows from an Excel sheet?**
-   Absolutely, using `ExportTableOptions` you can set `PlotVisibleRows` to true.
-5. **Where can I get support if I encounter issues with Aspose.Cells for .NET?**
-   Visit the [Aspose forum](https://forum.aspose.com/c/cells/9) for community and official support.
+**What is Aspose.Cells for .NET?**  
+A powerful library for creating, modifying, and converting Excel files programmatically in .NET applications.
+
+**Can I use Aspose.Cells on a trial basis?**  
+Yes, download a free trial to test the features of Aspose.Cells [here](https://releases.aspose.com/cells/net/).
+
+**How do I handle large Excel files efficiently with Aspose.Cells?**  
+Use specific ranges for data export and manage memory by disposing objects properly.
+
+**Is it possible to export only visible rows from an Excel sheet?**  
+Absolutely, using `ExportTableOptions` you can set `PlotVisibleRows` to true.
+
+**Where can I get support if I encounter issues with Aspose.Cells for .NET?**  
+Visit the [Aspose forum](https://forum.aspose.com/c/cells/9) for community and official support.
 
 ## Resources
 

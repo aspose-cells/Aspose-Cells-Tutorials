@@ -164,16 +164,21 @@ workbook.Save(outputDir + "styled_workbook.xlsx");
 - 將 Aspose.Cells 整合到更廣泛的應用程式中以充分發揮其潛力。
 
 ## 常見問題部分
-1. **什麼是 Aspose.Cells for .NET？**
-   - 用於在 .NET 應用程式中管理 Excel 檔案的強大程式庫，允許以程式設計方式建立和設定工作簿的樣式。
-2. **如何安裝 Aspose.Cells for .NET？**
-   - 使用前面所示的 NuGet 套件管理器或 .NET CLI 將其新增至您的專案。
-3. **我可以一次將樣式套用到多個儲存格嗎？**
-   - 是的，透過建立樣式物件並將其套用至單一儲存格。
-4. **Aspose.Cells 在商業應用上有哪些常見用途？**
-   - 財務報告、數據分析和庫存管理是常見的用例。
-5. **如何使用 Aspose.Cells 儲存 Excel 檔案？**
-   - 使用 `Save` Workbook 物件的方法將您的工作簿儲存到所需的位置。
+
+**什麼是 Aspose.Cells for .NET？**  
+用於在 .NET 應用程式中管理 Excel 檔案的強大程式庫，允許以程式設計方式建立和設定工作簿的樣式。
+
+**如何安裝 Aspose.Cells for .NET？**  
+使用前面所示的 NuGet 套件管理器或 .NET CLI 將其新增至您的專案。
+
+**我可以一次將樣式套用到多個儲存格嗎？**  
+是的，透過建立樣式物件並將其套用至單一儲存格。
+
+**Aspose.Cells 在商業應用上有哪些常見用途？**  
+財務報告、數據分析和庫存管理是常見的用例。
+
+**如何使用 Aspose.Cells 儲存 Excel 檔案？**  
+使用 `Save` Workbook 物件的方法將您的工作簿儲存到所需的位置。
 
 ## 資源
 更多資訊：

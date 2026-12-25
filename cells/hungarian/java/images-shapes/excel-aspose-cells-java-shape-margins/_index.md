@@ -183,20 +183,21 @@ Következő lépésként érdemes lehet megfontolni az Aspose.Cells fejlettebb f
 **Cselekedj!**Próbáld ki ezeket a technikákat a projektjeidben még ma!
 
 ## GYIK szekció (H2)
-1. **Hogyan tudom ellenőrizni az Aspose.Cells telepített verzióját?**
-   - Használat `CellsHelper.getVersion()` a könyvtár aktuális verziójának megjelenítéséhez.
 
-2. **Beállíthatom egyszerre a munkafüzet összes alakzatának margóit?**
-   - Igen, végigmehetsz az egyes munkalapokon, és ciklusok segítségével elérheted az alakzataikat.
+**Hogyan tudom ellenőrizni az Aspose.Cells telepített verzióját?**  
+Használat `CellsHelper.getVersion()` a könyvtár aktuális verziójának megjelenítéséhez.
 
-3. **Milyen gyakori problémák merülnek fel az alakzatmargók beállításakor?**
-   - Győződjön meg arról, hogy az elérési utak helyesek, és hogy a munkafüzet megfelelően van betöltve, hogy elkerülje a `FileNotFoundException`.
+**Beállíthatom egyszerre a munkafüzet összes alakzatának margóit?**  
+Igen, végigmehetsz az egyes munkalapokon, és ciklusok segítségével elérheted az alakzataikat.
 
-4. **Lehetséges ez a folyamat automatizálni több fájl esetében?**
-   - Feltétlenül használd a Java fájl I/O képességeit az Excel fájlok könyvtárainak végigböngészéséhez.
+**Milyen gyakori problémák merülnek fel az alakzatmargók beállításakor?**  
+Győződjön meg arról, hogy az elérési utak helyesek, és hogy a munkafüzet megfelelően van betöltve, hogy elkerülje a `FileNotFoundException`.
 
-5. **Hogyan járulhatok hozzá az Aspose.Cells fejlesztéséhez vagy hogyan kérhetek segítséget?**
-   - Lépjen kapcsolatba a közösséggel a saját oldalukon [támogató fórum](https://forum.aspose.com/c/cells/9) segítségért és hozzájárulásért.
+**Lehetséges ez a folyamat automatizálni több fájl esetében?**  
+Feltétlenül használd a Java fájl I/O képességeit az Excel fájlok könyvtárainak végigböngészéséhez.
+
+**Hogyan járulhatok hozzá az Aspose.Cells fejlesztéséhez vagy hogyan kérhetek segítséget?**  
+Lépjen kapcsolatba a közösséggel a saját oldalukon [támogató fórum](https://forum.aspose.com/c/cells/9) segítségért és hozzájárulásért.
 
 ## Erőforrás
 - **Dokumentáció**Részletes útmutatók itt: [Aspose.Cells Java dokumentáció](https://reference.aspose.com/cells/java/)

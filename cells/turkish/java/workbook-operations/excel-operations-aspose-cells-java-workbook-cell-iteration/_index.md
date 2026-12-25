@@ -162,20 +162,21 @@ Artık, çalışma kitaplarını nasıl yükleyeceğiniz, Aspose.Cells for Java 
 Bu çözümleri kendi projelerinizde uygulamaya çalışmanızı öneririz!
 
 ## SSS Bölümü (H2)
-1. **Java için Aspose.Cells'i nasıl yüklerim?**
-   - Kurulum kısmında gösterildiği gibi Maven veya Gradle üzerinden ekleyebilirsiniz.
 
-2. **Birden fazla çalışma sayfası üzerinde yineleme yapabilir miyim?**
-   - Evet, her çalışma sayfasına erişmek ve hücre yineleme yöntemlerini uygulamak için bir döngü kullanın.
+**Java için Aspose.Cells'i nasıl yüklerim?**  
+Kurulum kısmında gösterildiği gibi Maven veya Gradle üzerinden ekleyebilirsiniz.
 
-3. **Büyük Excel dosyalarını yönetmenin en iyi yolu nedir?**
-   - Akış ve verimli bellek yönetimi tekniklerini kullanın.
+**Birden fazla çalışma sayfası üzerinde yineleme yapabilir miyim?**  
+Evet, her çalışma sayfasına erişmek ve hücre yineleme yöntemlerini uygulamak için bir döngü kullanın.
 
-4. **Aspose.Cells Java ticari kullanım için ücretsiz midir?**
-   - Deneme sürümü mevcut; ticari kullanım için lisansa ihtiyacınız var.
+**Büyük Excel dosyalarını yönetmenin en iyi yolu nedir?**  
+Akış ve verimli bellek yönetimi tekniklerini kullanın.
 
-5. **Hücre yineleme sorunlarını nasıl giderebilirim?**
-   - Aralık tanımlarınızı kontrol edin ve çalışma kitabının düzgün yüklendiğinden emin olun.
+**Aspose.Cells Java ticari kullanım için ücretsiz midir?**  
+Deneme sürümü mevcut; ticari kullanım için lisansa ihtiyacınız var.
+
+**Hücre yineleme sorunlarını nasıl giderebilirim?**  
+Aralık tanımlarınızı kontrol edin ve çalışma kitabının düzgün yüklendiğinden emin olun.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/cells/java/)

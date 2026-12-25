@@ -146,20 +146,20 @@ Az útmutató követésével megtanultad, hogyan olvashatsz XML fájlokat és sz
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells?**
-   - Egy .NET könyvtár Excel-fájlokkal való munkához, amely olyan funkciókat kínál, mint az Excel-dokumentumok programozott olvasása, írása és testreszabása.
+**Mi az Aspose.Cells?**  
+Egy .NET könyvtár Excel-fájlokkal való munkához, amely olyan funkciókat kínál, mint az Excel-dokumentumok programozott olvasása, írása és testreszabása.
 
-2. **Hogyan kezdhetem el az Aspose.Cells ingyenes próbaverzióját?**
-   - Tölts le egy [ingyenes próba](https://releases.aspose.com/cells/net/) hivatalos weboldalról, hogy vásárlás előtt megismerkedhessen a funkcióival.
+**Hogyan kezdhetem el az Aspose.Cells ingyenes próbaverzióját?**  
+Tölts le egy [ingyenes próba](https://releases.aspose.com/cells/net/) hivatalos weboldalról, hogy vásárlás előtt megismerkedhessen a funkcióival.
 
-3. **Testreszabhatom az Excel más részeit is a menüszalagon kívül?**
-   - Igen, az Aspose.Cells lehetővé teszi az Excel fájlok különböző aspektusainak kezelését, beleértve a cellaformázást és az adatfeldolgozást.
+**Testreszabhatom az Excel más részeit is a menüszalagon kívül?**  
+Igen, az Aspose.Cells lehetővé teszi az Excel fájlok különböző aspektusainak kezelését, beleértve a cellaformázást és az adatfeldolgozást.
 
-4. **Lehetséges ez a folyamat automatizálni több munkafüzet esetében?**
-   - Feltétlenül! Használjon ciklusokat vagy kötegelt feldolgozási technikákat a kódjában, hogy hatékonyan alkalmazhasson XML-testreszabásokat számos Excel-fájlon.
+**Lehetséges ez a folyamat automatizálni több munkafüzet esetében?**  
+Feltétlenül! Használjon ciklusokat vagy kötegelt feldolgozási technikákat a kódjában, hogy hatékonyan alkalmazhasson XML-testreszabásokat számos Excel-fájlon.
 
-5. **Mit tegyek, ha az XML fájlom nem megfelelően kerül alkalmazásra?**
-   - Ellenőrizd az XML struktúrát, és győződj meg arról, hogy az elérési utak helyesek. Lásd: Aspose.Cells. [támogatási fórumok](https://forum.aspose.com/c/cells/9) konkrét problémák megoldásához segítségért.
+**Mit tegyek, ha az XML fájlom nem megfelelően kerül alkalmazásra?**  
+Ellenőrizd az XML struktúrát, és győződj meg arról, hogy az elérési utak helyesek. Lásd: Aspose.Cells. [támogatási fórumok](https://forum.aspose.com/c/cells/9) konkrét problémák megoldásához segítségért.
 
 ## Erőforrás
 

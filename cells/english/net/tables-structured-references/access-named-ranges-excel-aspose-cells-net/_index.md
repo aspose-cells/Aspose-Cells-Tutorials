@@ -111,16 +111,21 @@ By following this guide, you've learned how to access specific named ranges with
 Ready to explore more? Try implementing this solution in your projects today!
 
 ## FAQ Section
-1. **What is a named range in Excel?**
-   - A named range is an identifiable label for a specific cell or group of cells within an Excel workbook.
-2. **How do I obtain a temporary license for Aspose.Cells?**
-   - Visit [Aspose's Temporary License Page](https://purchase.aspose.com/temporary-license/) to request one.
-3. **Can I access multiple named ranges in a single operation?**
-   - Yes, you can loop through all named ranges using `workbook.Worksheets.Names` collection.
-4. **What if the named range doesn’t exist?**
-   - The `GetRangeByName()` method will return `null`, allowing you to handle such cases gracefully.
-5. **How does Aspose.Cells compare with other libraries for Excel manipulation?**
-   - Aspose.Cells provides robust features and support across multiple platforms, making it a versatile choice.
+
+**What is a named range in Excel?**  
+A named range is an identifiable label for a specific cell or group of cells within an Excel workbook.
+
+**How do I obtain a temporary license for Aspose.Cells?**  
+Visit [Aspose's Temporary License Page](https://purchase.aspose.com/temporary-license/) to request one.
+
+**Can I access multiple named ranges in a single operation?**  
+Yes, you can loop through all named ranges using `workbook.Worksheets.Names` collection.
+
+**What if the named range doesn’t exist?**  
+The `GetRangeByName()` method will return `null`, allowing you to handle such cases gracefully.
+
+**How does Aspose.Cells compare with other libraries for Excel manipulation?**  
+Aspose.Cells provides robust features and support across multiple platforms, making it a versatile choice.
 
 ## Resources
 - [Aspose.Cells Documentation](https://reference.aspose.com/cells/net/)

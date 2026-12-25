@@ -173,16 +173,21 @@ Neste tutorial, você aprendeu a automatizar a conversão de planilhas do Excel 
 **Próximos passos**: Tente integrar essas técnicas em seus aplicativos ou experimente opções de personalização adicionais oferecidas pelo Aspose.Cells.
 
 ## Seção de perguntas frequentes
-1. **Como lidar com arquivos grandes do Excel?**
-   - Use um tratamento de memória eficiente e considere dividir pastas de trabalho muito grandes em várias sessões.
-2. **Posso converter planilhas específicas somente para PDF?**
-   - Sim, especifique as planilhas que você deseja processar em seu loop por seus índices ou nomes.
-3. **E se meu diretório de saída não existir?**
-   - Certifique-se de que o diretório seja criado antes de salvar os arquivos para evitar exceções.
-4. **Como posso personalizar a saída em PDF?**
-   - Aspose.Cells oferece várias configurações para personalizar o layout da página, a orientação e a qualidade no processo de conversão de PDF.
-5. **Há suporte para outros formatos de arquivo além do Excel e PDF?**
-   - Sim, o Aspose.Cells suporta uma variedade de formatos de planilha, incluindo XLSX, CSV, HTML e muito mais.
+
+**Como lidar com arquivos grandes do Excel?**  
+Use um tratamento de memória eficiente e considere dividir pastas de trabalho muito grandes em várias sessões.
+
+**Posso converter planilhas específicas somente para PDF?**  
+Sim, especifique as planilhas que você deseja processar em seu loop por seus índices ou nomes.
+
+**E se meu diretório de saída não existir?**  
+Certifique-se de que o diretório seja criado antes de salvar os arquivos para evitar exceções.
+
+**Como posso personalizar a saída em PDF?**  
+Aspose.Cells oferece várias configurações para personalizar o layout da página, a orientação e a qualidade no processo de conversão de PDF.
+
+**Há suporte para outros formatos de arquivo além do Excel e PDF?**  
+Sim, o Aspose.Cells suporta uma variedade de formatos de planilha, incluindo XLSX, CSV, HTML e muito mais.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/cells/net/)

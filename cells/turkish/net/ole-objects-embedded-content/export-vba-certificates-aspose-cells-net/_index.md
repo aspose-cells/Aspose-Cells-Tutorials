@@ -126,20 +126,20 @@ Artık Aspose.Cells for .NET kullanarak VBA sertifikalarını nasıl dışa akta
 
 ## SSS Bölümü
 
-1. **VBA sertifikası nedir?**
-   - Excel dosyaları içindeki VBA projelerinin bütünlüğünü doğrulamak ve korumak için kullanılan dijital imza.
+**VBA sertifikası nedir?**  
+Excel dosyaları içindeki VBA projelerinin bütünlüğünü doğrulamak ve korumak için kullanılan dijital imza.
 
-2. **Eğer sorun giderilirse nasıl giderebilirim? `CertRawData` null döndürür mü?**
-   - Çalışma kitabınızın geçerli bir dijital sertifikaya sahip etkin bir VBA projesi içerdiğinden emin olun.
+**Eğer sorun giderilirse nasıl giderebilirim? `CertRawData` null döndürür mü?**  
+Çalışma kitabınızın geçerli bir dijital sertifikaya sahip etkin bir VBA projesi içerdiğinden emin olun.
 
-3. **Aspose.Cells büyük Excel dosyalarını verimli bir şekilde yönetebilir mi?**
-   - Evet, yüksek performans için optimize edilmiştir ve büyük veri kümelerini etkili bir şekilde işleyebilir.
+**Aspose.Cells büyük Excel dosyalarını verimli bir şekilde yönetebilir mi?**  
+Evet, yüksek performans için optimize edilmiştir ve büyük veri kümelerini etkili bir şekilde işleyebilir.
 
-4. **Aspose.Cells için lisanslama seçenekleri nelerdir?**
-   - Seçenekler arasında ücretsiz denemeler, geçici lisanslar veya kalıcı erişim satın alma yer alıyor.
+**Aspose.Cells için lisanslama seçenekleri nelerdir?**  
+Seçenekler arasında ücretsiz denemeler, geçici lisanslar veya kalıcı erişim satın alma yer alıyor.
 
-5. **Ek kaynakları nerede bulabilirim?**
-   - Ziyaret etmek [Aspose'un resmi belgeleri](https://reference.aspose.com/cells/net/) ve kapsamlı kılavuzlar ve topluluk yardımı için destek forumları.
+**Ek kaynakları nerede bulabilirim?**  
+Ziyaret etmek [Aspose'un resmi belgeleri](https://reference.aspose.com/cells/net/) ve kapsamlı kılavuzlar ve topluluk yardımı için destek forumları.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Cells .NET Başvurusu](https://reference.aspose.com/cells/net/)

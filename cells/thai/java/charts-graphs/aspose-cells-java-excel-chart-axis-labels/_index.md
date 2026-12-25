@@ -133,18 +133,6 @@ ArrayList<String> lstLabels = ch.getCategoryAxis().getAxisLabels();
 ## สรุป
 คุณมีวิธีการที่ครบถ้วนและพร้อมใช้งานสำหรับ **การจัดการไฟล์ Excel ขนาดใหญ่** และการดึงป้ายแกนจากแผนภูมิด้วย Aspose.Cells for Java ตั้งแต่การโหลดเวิร์กบุ๊กจนถึงการอ่านป้ายหลังจากคำนวณแผนภูมิ ทุกขั้นตอนได้รับการอธิบายอย่างละเอียด อย่าลังเลที่จะทดลองกับประเภทแผนภูมิอื่น ๆ, แกนรอง, หรือการจัดรูปแบบแบบกำหนดเองเมื่อคุณนำวิธีนี้ไปใช้ในแอปพลิเคชันของคุณ.
 
-## ส่วนคำถามที่พบบ่อย
-1. **How do I handle large Excel files efficiently?**  
-   - พิจารณาแบ่งการประมวลผลเป็นงานย่อย, ใช้ Streaming API, และปิดอ็อบเจ็กต์อย่างชัดเจน.  
-2. **Can I use Aspose.Cells with other programming languages?**  
-   - ใช่, Aspose มีไลบรารีสำหรับ .NET, C++, Python, และอื่น ๆ.  
-3. **What if my chart has multiple axes?**  
-   - เข้าถึงแต่ละแกนผ่านเมธอดเช่น `getSecondaryCategoryAxis()`.  
-4. **How can I format the retrieved labels?**  
-   - ใช้ API การจัดรูปแบบของ Aspose.Cells หลังจากที่คุณได้สตริงของป้ายแล้ว.  
-5. **Is there support for 3D charts?**  
-   - ใช่, Aspose.Cells รองรับประเภทแผนภูมิ 3D; การดึงแกนทำงานเช่นเดียวกัน.
-
 ## คำถามที่พบบ่อย
 **Q: วิธีนี้ทำงานกับเวิร์กบุ๊กที่มีรหัสผ่านหรือไม่?**  
 A: ใช่. เปิดเวิร์กบุ๊กด้วยอ็อบเจ็กต์ `LoadOptions` ที่รวมรหัสผ่าน.
@@ -160,6 +148,21 @@ A: ใช่, ไลเซนส์ถาวรจะลบข้อจำกั
 
 **Q: จะหา ตัวอย่างเพิ่มเติมสำหรับการจัดการแผนภูมิได้จากที่ไหน?**  
 A: เอกสารอย่างเป็นทางการและโครงการตัวอย่างมีหลายสถานการณ์เพิ่มเติม.
+
+**Q: How do I handle large Excel files efficiently?**  
+A: พิจารณาแบ่งการประมวลผลเป็นงานย่อย, ใช้ Streaming API, และปิดอ็อบเจ็กต์อย่างชัดเจน.  
+
+**Q: Can I use Aspose.Cells with other programming languages?**  
+A: ใช่, Aspose มีไลบรารีสำหรับ .NET, C++, Python, และอื่น ๆ.  
+
+**Q: What if my chart has multiple axes?**  
+A: เข้าถึงแต่ละแกนผ่านเมธอดเช่น `getSecondaryCategoryAxis()`.  
+
+**Q: How can I format the retrieved labels?**  
+A: ใช้ API การจัดรูปแบบของ Aspose.Cells หลังจากที่คุณได้สตริงของป้ายแล้ว.  
+
+**Q: Is there support for 3D charts?**  
+A: ใช่, Aspose.Cells รองรับประเภทแผนภูมิ 3D; การดึงแกนทำงานเช่นเดียวกัน.
 
 ## แหล่งข้อมูล
 - **เอกสาร:** [Aspose.Cells Java Reference](https://reference.aspose.com/cells/java/)  

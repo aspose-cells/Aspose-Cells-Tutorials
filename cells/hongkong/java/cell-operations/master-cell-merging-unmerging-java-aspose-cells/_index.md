@@ -182,23 +182,6 @@ workbook.save(outDir + "UnMURangeofCells_out.xlsx");
 - 嘗試不同的儲存格範圍，觀察版面如何變化。  
 - 探索 [Aspose documentation](https://reference.aspose.com/cells/java/) 以了解更多進階功能，如條件格式設定與公式插入。
 
-## 常見問答
-
-1. **我可以使用 Aspose.Cells 合併非相鄰的儲存格嗎？**  
-   - 不行，僅能合併相鄰的儲存格範圍。
-
-2. **合併或解除合併時，我該如何處理例外情況？**  
-   - 使用 try‑catch 區塊管理可能的錯誤，並確保檔案完整性。
-
-3. **是否可以在不儲存檔案的情況下還原合併操作？**  
-   - 變更會立即在記憶體中生效，但必須儲存才能永久寫入 Excel 檔案。
-
-4. **如果在處理大型檔案時遇到效能問題，該怎麼辦？**  
-   - 考慮使用串流或升級 Aspose.Cells 版本以提升效能。
-
-5. **在哪裡可以找到更多關於 Aspose.Cells 功能的資源？**  
-   - 前往 [Aspose documentation](https://reference.aspose.com/cells/java/) 並參與社群論壇取得支援。
-
 ## 常見問題
 
 **Q: Aspose.Cells 是否支援在受密碼保護的活頁簿中合併儲存格？**  
@@ -215,6 +198,21 @@ A: 可在 `Cell` 物件上使用 `isMerged()` 方法檢查其是否屬於合併�
 
 **Q: 如何設定合併標題內文字的對齊方式？**  
 A: 合併後，取得左上角儲存格並修改其 `Style` 屬性（例如 `setHorizontalAlignment(HorizontalAlignmentType.CENTER)`）。
+
+**Q: 我可以使用 Aspose.Cells 合併非相鄰的儲存格嗎？**  
+A: 不行，僅能合併相鄰的儲存格範圍。
+
+**Q: 合併或解除合併時，我該如何處理例外情況？**  
+A: 使用 try‑catch 區塊管理可能的錯誤，並確保檔案完整性。
+
+**Q: 是否可以在不儲存檔案的情況下還原合併操作？**  
+A: 變更會立即在記憶體中生效，但必須儲存才能永久寫入 Excel 檔案。
+
+**Q: 如果在處理大型檔案時遇到效能問題，該怎麼辦？**  
+A: 考慮使用串流或升級 Aspose.Cells 版本以提升效能。
+
+**Q: 在哪裡可以找到更多關於 Aspose.Cells 功能的資源？**  
+A: 前往 [Aspose documentation](https://reference.aspose.com/cells/java/) 並參與社群論壇取得支援。
 
 ## 資源
 - **Documentation：** 前往 [Aspose Documentation](https://reference.aspose.com/cells/java/) 探索詳細指南。

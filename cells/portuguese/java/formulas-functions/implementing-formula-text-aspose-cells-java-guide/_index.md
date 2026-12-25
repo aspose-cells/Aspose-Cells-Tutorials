@@ -155,20 +155,20 @@ Pronto para levar suas habilidades de automação de planilhas para o próximo n
 
 ## Seção de perguntas frequentes
 
-1. **Como posso lidar com arquivos grandes do Excel de forma eficiente com o Aspose.Cells?**
-   Otimize carregando apenas planilhas necessárias e usando estruturas de dados com eficiência de memória.
+**Como posso lidar com arquivos grandes do Excel de forma eficiente com o Aspose.Cells?**  
+Otimize carregando apenas planilhas necessárias e usando estruturas de dados com eficiência de memória.
 
-2. **Posso usar `FormulaText` para células contendo fórmulas de matriz?**
-   Sim, `FormulaText` pode extrair texto de fórmulas de célula única e de matriz.
+**Posso usar `FormulaText` para células contendo fórmulas de matriz?**  
+Sim, `FormulaText` pode extrair texto de fórmulas de célula única e de matriz.
 
-3. **Quais são as limitações do uso de Aspose.Cells em Java?**
-   Embora seja poderoso, esteja ciente das restrições de licenciamento ao implantar em larga escala sem comprar uma licença completa.
+**Quais são as limitações do uso de Aspose.Cells em Java?**  
+Embora seja poderoso, esteja ciente das restrições de licenciamento ao implantar em larga escala sem comprar uma licença completa.
 
-4. **É possível modificar o texto da fórmula programaticamente?**
-   Sim, você pode definir fórmulas como strings, permitindo geração e modificação dinâmicas.
+**É possível modificar o texto da fórmula programaticamente?**  
+Sim, você pode definir fórmulas como strings, permitindo geração e modificação dinâmicas.
 
-5. **Como posso garantir a compatibilidade com diferentes versões do Excel?**
-   O Aspose.Cells suporta vários formatos do Excel; verifique o suporte à versão específica por meio da documentação.
+**Como posso garantir a compatibilidade com diferentes versões do Excel?**  
+O Aspose.Cells suporta vários formatos do Excel; verifique o suporte à versão específica por meio da documentação.
 
 ## Recursos
 - [Documentação Java do Aspose.Cells](https://reference.aspose.com/cells/java/)

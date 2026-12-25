@@ -163,16 +163,21 @@ Opanowałeś już podstawowe funkcje Aspose.Cells for Java, od inicjowania skoro
 Gotowy na głębsze zanurzenie? Spróbuj wdrożyć te funkcje w swoim kolejnym projekcie!
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.Cells dla Java?**
-   - Biblioteka zapewniająca wszechstronne możliwości pracy z plikami Excela w aplikacjach Java.
-2. **Jak zainstalować Aspose.Cells za pomocą Maven?**
-   - Dodaj podany powyżej fragment kodu zależności do swojego `pom.xml`.
-3. **Czy mogę używać Aspose.Cells za darmo?**
-   - Możesz zacząć od bezpłatnego okresu próbnego, a następnie uzyskać tymczasową licencję na potrzeby dłuższej oceny.
-4. **Jakie formaty plików są obsługiwane przez Aspose.Cells?**
-   - Obsługuje szeroką gamę formatów Excela, w tym: `.xls`, `.xlsx`i wiele więcej.
-5. **Jak rozgrupować wiersze w Aspose.Cells?**
-   - Użyj `ungroupRows(int firstRow, int totalRows)` metoda na twoją `Cells` obiekt.
+
+**Czym jest Aspose.Cells dla Java?**  
+Biblioteka zapewniająca wszechstronne możliwości pracy z plikami Excela w aplikacjach Java.
+
+**Jak zainstalować Aspose.Cells za pomocą Maven?**  
+Dodaj podany powyżej fragment kodu zależności do swojego `pom.xml`.
+
+**Czy mogę używać Aspose.Cells za darmo?**  
+Możesz zacząć od bezpłatnego okresu próbnego, a następnie uzyskać tymczasową licencję na potrzeby dłuższej oceny.
+
+**Jakie formaty plików są obsługiwane przez Aspose.Cells?**  
+Obsługuje szeroką gamę formatów Excela, w tym: `.xls`, `.xlsx`i wiele więcej.
+
+**Jak rozgrupować wiersze w Aspose.Cells?**  
+Użyj `ungroupRows(int firstRow, int totalRows)` metoda na twoją `Cells` obiekt.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/java/)

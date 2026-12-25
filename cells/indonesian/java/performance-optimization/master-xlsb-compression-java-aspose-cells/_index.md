@@ -164,20 +164,20 @@ Készen állsz kipróbálni? Látogass el ide: [Az Aspose hivatalos dokumentáci
 
 ## GYIK szekció
 
-1. **Használhatom az Aspose.Cells-t licenc nélkül?**
-   - Ya, Anda dapat memulai dengan uji coba gratis yang mencakup fungsionalitas penuh selama 30 hari.
+**Használhatom az Aspose.Cells-t licenc nélkül?**  
+Ya, Anda dapat memulai dengan uji coba gratis yang mencakup fungsionalitas penuh selama 30 hari.
 
-2. **Bagaimana cara menangani kumpulan data besar secara efisien?**
-   - Pertimbangkan untuk menggunakan pemrosesan batch dan tingkat kompresi yang tepat untuk mengoptimalkan kinerja.
+**Bagaimana cara menangani kumpulan data besar secara efisien?**  
+Pertimbangkan untuk menggunakan pemrosesan batch dan tingkat kompresi yang tepat untuk mengoptimalkan kinerja.
 
-3. **Apakah Aspose.Cells kompatibel dengan semua versi Java?**
-   - Memerlukan JDK 8 atau yang lebih tinggi, memastikan kompatibilitas di seluruh lingkungan Java modern.
+**Apakah Aspose.Cells kompatibel dengan semua versi Java?**  
+Memerlukan JDK 8 atau yang lebih tinggi, memastikan kompatibilitas di seluruh lingkungan Java modern.
 
-4. **Apa keuntungan menggunakan kompresi LEVEL_9?**
-   - Pengurangan ukuran file secara maksimal, ideal untuk penyimpanan jangka panjang dan keperluan pengarsipan.
+**Apa keuntungan menggunakan kompresi LEVEL_9?**  
+Pengurangan ukuran file secara maksimal, ideal untuk penyimpanan jangka panjang dan keperluan pengarsipan.
 
-5. **Hol találok további forrásokat az Aspose.Cells-szel kapcsolatban?**
-   - Látogatás [Az Aspose hivatalos dokumentációja](https://reference.aspose.com/cells/java/) dan forum dukungan untuk panduan lengkap dan bantuan komunitas.
+**Hol találok további forrásokat az Aspose.Cells-szel kapcsolatban?**  
+Látogatás [Az Aspose hivatalos dokumentációja](https://reference.aspose.com/cells/java/) dan forum dukungan untuk panduan lengkap dan bantuan komunitas.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/java/)

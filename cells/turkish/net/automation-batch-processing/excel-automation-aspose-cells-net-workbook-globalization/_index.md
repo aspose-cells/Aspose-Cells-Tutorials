@@ -159,16 +159,21 @@ Platformlar arası belge işlemeyi kolaylaştırmak için Aspose.Cells'i CRM vey
 Sonraki adımlar arasında bu otomasyon görevlerinin daha büyük iş akışlarına entegre edilmesi veya kütüphane tarafından desteklenen diğer gelişmiş Excel işlemlerinin araştırılması yer alabilir.
 
 ## SSS Bölümü
-1. **Aspose.Cells for .NET'in birincil kullanımı nedir?**
-   - Excel dosyalarını programlı olarak otomatikleştirmek ve düzenlemek için kullanılır ve veri yönetimi görevlerinde verimliliği artırır.
-2. **Farklı dillerdeki ara toplam adlarını nasıl özelleştirebilirim?**
-   - Özel bir uygulama yapın `GlobalizationSettings` sınıf ve geçersiz kılma yöntemleri gibi `GetTotalName`.
-3. **Performans açısından hangi hususları aklımda tutmalıyım?**
-   - Büyük Excel dosyalarıyla çalışırken verimli bellek yönetimi ve minimum işlem sayısı önemlidir.
-4. **Aspose.Cells çalışma kitaplarındaki karmaşık hesaplamaları işleyebilir mi?**
-   - Evet, ara toplam hesaplamaları ve özel formüller de dahil olmak üzere geniş bir yelpazede işlevi destekler.
-5. **Aspose.Cells hakkında daha fazla bilgi edinmek için ek kaynakları nerede bulabilirim?**
-   - Ziyaret edin [Aspose.Cells .NET Belgeleri](https://reference.aspose.com/cells/net/) ve mevcut olanı keşfedin [indirmeler](https://releases.aspose.com/cells/net/).
+
+**Aspose.Cells for .NET'in birincil kullanımı nedir?**  
+Excel dosyalarını programlı olarak otomatikleştirmek ve düzenlemek için kullanılır ve veri yönetimi görevlerinde verimliliği artırır.
+
+**Farklı dillerdeki ara toplam adlarını nasıl özelleştirebilirim?**  
+Özel bir uygulama yapın `GlobalizationSettings` sınıf ve geçersiz kılma yöntemleri gibi `GetTotalName`.
+
+**Performans açısından hangi hususları aklımda tutmalıyım?**  
+Büyük Excel dosyalarıyla çalışırken verimli bellek yönetimi ve minimum işlem sayısı önemlidir.
+
+**Aspose.Cells çalışma kitaplarındaki karmaşık hesaplamaları işleyebilir mi?**  
+Evet, ara toplam hesaplamaları ve özel formüller de dahil olmak üzere geniş bir yelpazede işlevi destekler.
+
+**Aspose.Cells hakkında daha fazla bilgi edinmek için ek kaynakları nerede bulabilirim?**  
+Ziyaret edin [Aspose.Cells .NET Belgeleri](https://reference.aspose.com/cells/net/) ve mevcut olanı keşfedin [indirmeler](https://releases.aspose.com/cells/net/).
 
 ## Kaynaklar
 - Belgeler: [Aspose.Cells .NET Belgeleri](https://reference.aspose.com/cells/net/)

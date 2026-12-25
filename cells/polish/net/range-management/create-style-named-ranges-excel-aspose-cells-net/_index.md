@@ -145,20 +145,20 @@ Opanowałeś już tworzenie i stylizowanie nazwanych zakresów w programie Excel
 
 ## Sekcja FAQ
 
-1. **Czym jest zakres nazwany?**
-   Zakres nazwany umożliwia przypisanie opisowej nazwy do określonego zestawu komórek w arkuszu Excela, co upraszcza odwoływanie się do danych.
+**Czym jest zakres nazwany?**  
+Zakres nazwany umożliwia przypisanie opisowej nazwy do określonego zestawu komórek w arkuszu Excela, co upraszcza odwoływanie się do danych.
 
-2. **Jak zastosować wiele stylów do zakresu za pomocą Aspose.Cells .NET?**
-   Utwórz osobne `Style` obiekty dla każdego atrybutu stylu i stosować je sekwencyjnie, używając `SetStyle` metoda.
+**Jak zastosować wiele stylów do zakresu za pomocą Aspose.Cells .NET?**  
+Utwórz osobne `Style` obiekty dla każdego atrybutu stylu i stosować je sekwencyjnie, używając `SetStyle` metoda.
 
-3. **Czy mogę używać zakresów nazwanych w różnych arkuszach w tym samym skoroszycie?**
-   Tak, zakresy nazwane można definiować w dowolnym arkuszu w obrębie tego samego skoroszytu, co usprawnia odwołania między arkuszami.
+**Czy mogę używać zakresów nazwanych w różnych arkuszach w tym samym skoroszycie?**  
+Tak, zakresy nazwane można definiować w dowolnym arkuszu w obrębie tego samego skoroszytu, co usprawnia odwołania między arkuszami.
 
-4. **Jakie są najczęstsze problemy przy stylizowaniu zakresów w Aspose.Cells .NET?**
-   Do typowych problemów zalicza się zapomnienie o zastosowaniu licencji przed operacjami lub nieprawidłowe ustawienie atrybutów stylu z powodu nieprawidłowych nazw właściwości.
+**Jakie są najczęstsze problemy przy stylizowaniu zakresów w Aspose.Cells .NET?**  
+Do typowych problemów zalicza się zapomnienie o zastosowaniu licencji przed operacjami lub nieprawidłowe ustawienie atrybutów stylu z powodu nieprawidłowych nazw właściwości.
 
-5. **Jak mogę mieć pewność, że pliki Excel pozostaną zoptymalizowane po użyciu Aspose.Cells dla .NET?**
-   Regularnie usuwaj nieużywane nazwane zakresy i style oraz rozważ użycie aktualizacji wsadowych w celu zwiększenia wydajności.
+**Jak mogę mieć pewność, że pliki Excel pozostaną zoptymalizowane po użyciu Aspose.Cells dla .NET?**  
+Regularnie usuwaj nieużywane nazwane zakresy i style oraz rozważ użycie aktualizacji wsadowych w celu zwiększenia wydajności.
 
 ## Zasoby
 

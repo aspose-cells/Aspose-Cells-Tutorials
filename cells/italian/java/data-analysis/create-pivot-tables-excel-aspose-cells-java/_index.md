@@ -181,20 +181,20 @@ I passaggi successivi prevedono la sperimentazione di diversi set di dati e l'es
 
 ## Sezione FAQ
 
-1. **Posso utilizzare Aspose.Cells per Java senza licenza?**
-   - Sì, ma con alcune limitazioni, come le filigrane di valutazione sui documenti generati.
+**Posso utilizzare Aspose.Cells per Java senza licenza?**  
+Sì, ma con alcune limitazioni, come le filigrane di valutazione sui documenti generati.
 
-2. **Come posso gestire grandi set di dati in Excel utilizzando Aspose.Cells?**
-   - Utilizza tecniche efficienti di caricamento dati e ottimizza la gestione della memoria della tua applicazione Java.
+**Come posso gestire grandi set di dati in Excel utilizzando Aspose.Cells?**  
+Utilizza tecniche efficienti di caricamento dati e ottimizza la gestione della memoria della tua applicazione Java.
 
-3. **È possibile creare più tabelle pivot in una cartella di lavoro?**
-   - Certamente, puoi aggiungere più tabelle pivot su fogli di lavoro diversi all'interno di un'unica cartella di lavoro.
+**È possibile creare più tabelle pivot in una cartella di lavoro?**  
+Certamente, puoi aggiungere più tabelle pivot su fogli di lavoro diversi all'interno di un'unica cartella di lavoro.
 
-4. **Quali sono le best practice per formattare i campi della tabella pivot?**
-   - Utilizza gli stili e i formati integrati di Aspose.Cells per mantenere coerenza e leggibilità.
+**Quali sono le best practice per formattare i campi della tabella pivot?**  
+Utilizza gli stili e i formati integrati di Aspose.Cells per mantenere coerenza e leggibilità.
 
-5. **Come posso aggiornare una tabella pivot esistente in Excel utilizzando Aspose.Cells?**
-   - Accedere all'oggetto tabella pivot, modificarne le proprietà o le origini dati e salvare nuovamente la cartella di lavoro.
+**Come posso aggiornare una tabella pivot esistente in Excel utilizzando Aspose.Cells?**  
+Accedere all'oggetto tabella pivot, modificarne le proprietà o le origini dati e salvare nuovamente la cartella di lavoro.
 
 ## Risorse
 

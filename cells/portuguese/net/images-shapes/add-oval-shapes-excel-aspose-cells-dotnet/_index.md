@@ -215,16 +215,20 @@ Neste tutorial, exploramos como adicionar e configurar formas ovais em planilhas
 
 ## Seção de perguntas frequentes
 
-1. **Posso usar o Aspose.Cells sem uma licença?**
-   - Sim, mas com algumas limitações. Uma versão de teste está disponível para fins de teste.
-2. **Como faço para alterar a cor de uma forma oval?**
-   - Use o `FillFormat` propriedade para personalizar a cor e o estilo de preenchimento.
-3. **É possível adicionar texto dentro de uma forma oval?**
-   - Sim, você pode inserir formas de texto dentro de ovais usando a API do Aspose.Cells.
-4. **Posso automatizar esse processo para vários arquivos?**
-   - Claro, faça um loop no seu conjunto de arquivos e aplique esses métodos programaticamente.
-5. **Quais são os requisitos de sistema para executar o Aspose.Cells?**
-   - Ele suporta .NET Framework 2.0 e superior, incluindo .NET Core e .NET 5/6.
+**Posso usar o Aspose.Cells sem uma licença?**  
+Sim, mas com algumas limitações. Uma versão de teste está disponível para fins de teste.
+
+**Como faço para alterar a cor de uma forma oval?**  
+Use o `FillFormat` propriedade para personalizar a cor e o estilo de preenchimento.
+
+**É possível adicionar texto dentro de uma forma oval?**  
+Sim, você pode inserir formas de texto dentro de ovais usando a API do Aspose.Cells.
+
+**Posso automatizar esse processo para vários arquivos?**  
+Claro, faça um loop no seu conjunto de arquivos e aplique esses métodos programaticamente.
+
+**Quais são os requisitos de sistema para executar o Aspose.Cells?**  
+Ele suporta .NET Framework 2.0 e superior, incluindo .NET Core e .NET 5/6.
 
 ## Recursos
 - [Documentação do Aspose.Cells](https://reference.aspose.com/cells/net/)

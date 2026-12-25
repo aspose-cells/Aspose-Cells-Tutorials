@@ -144,16 +144,20 @@ Bây giờ bạn đã thành thạo cách sửa đổi kết nối dữ liệu E
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi phải xử lý nhiều kết nối dữ liệu như thế nào?**
-   - Truy cập chúng bằng cách sử dụng một chỉ mục, như `workbook.DataConnections[1]`và lặp lại tất cả các kết nối nếu cần thiết.
-2. **Tôi có thể thay đổi loại nguồn dữ liệu một cách linh hoạt không?**
-   - Có, bằng cách điều chỉnh các thuộc tính như `ConnectionInfo` dựa trên logic của ứng dụng của bạn.
-3. **Điều gì xảy ra nếu kết nối dữ liệu không cập nhật được?**
-   - Đảm bảo đường dẫn và quyền là chính xác; ghi lại mọi ngoại lệ để khắc phục sự cố.
-4. **Có thể tự động hóa những sửa đổi này trong các quy trình hàng loạt không?**
-   - Hoàn toàn có thể tích hợp mã này vào các tập lệnh hàng loạt hoặc tác vụ theo lịch trình để cập nhật tự động.
-5. **Làm thế nào để gỡ lỗi sự cố với Aspose.Cells?**
-   - Sử dụng ghi nhật ký rộng rãi và tham khảo [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9) để hỗ trợ cộng đồng.
+**Tôi phải xử lý nhiều kết nối dữ liệu như thế nào?**  
+Truy cập chúng bằng cách sử dụng một chỉ mục, như `workbook.DataConnections[1]`và lặp lại tất cả các kết nối nếu cần thiết.
+
+**Tôi có thể thay đổi loại nguồn dữ liệu một cách linh hoạt không?**  
+Có, bằng cách điều chỉnh các thuộc tính như `ConnectionInfo` dựa trên logic của ứng dụng của bạn.
+
+**Điều gì xảy ra nếu kết nối dữ liệu không cập nhật được?**  
+Đảm bảo đường dẫn và quyền là chính xác; ghi lại mọi ngoại lệ để khắc phục sự cố.
+
+**Có thể tự động hóa những sửa đổi này trong các quy trình hàng loạt không?**  
+Hoàn toàn có thể tích hợp mã này vào các tập lệnh hàng loạt hoặc tác vụ theo lịch trình để cập nhật tự động.
+
+**Làm thế nào để gỡ lỗi sự cố với Aspose.Cells?**  
+Sử dụng ghi nhật ký rộng rãi và tham khảo [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9) để hỗ trợ cộng đồng.
 
 ## Tài nguyên
 

@@ -126,16 +126,21 @@ foreach (var item in results)
 現在您已經了解如何設定和利用 Aspose.Cells for .NET 使用 C# 在 Excel 中執行 XML 對應查詢。有了這些知識，您就可以透過有效地整合複雜的資料結構來增強您的應用程式。為了進一步探索，請考慮嘗試不同的查詢路徑或將這些功能整合到更大的系統中。
 
 ## 常見問題部分
-1. **Excel 中的 XML 對應是什麼？**
-   - XML 對應允許將 XML 資料元素對應到 Excel 工作表中的特定儲存格。
-2. **我可以立即使用 Aspose.Cells for .NET 而不購買授權嗎？**
-   - 是的，您可以從免費試用版或臨時授權開始進行評估。
-3. **如何有效處理大型 XML 檔案？**
-   - 透過查詢精確路徑和在處理過程中有效地管理記憶體進行最佳化。
-4. **是否可以從 XML 來源自動更新 Excel 資料？**
-   - 當然，利用 XML Map 功能可以實現基於 XML 資料變化的動態更新。
-5. **在哪裡可以找到有關 Aspose.Cells 的更多資源或支援？**
-   - 訪問 [Aspose 文檔](https://reference.aspose.com/cells/net/) 和他們的 [支援論壇](https://forum.aspose.com/c/cells/9) 以獲得廣泛的指南和社區幫助。
+
+**Excel 中的 XML 對應是什麼？**  
+XML 對應允許將 XML 資料元素對應到 Excel 工作表中的特定儲存格。
+
+**我可以立即使用 Aspose.Cells for .NET 而不購買授權嗎？**  
+是的，您可以從免費試用版或臨時授權開始進行評估。
+
+**如何有效處理大型 XML 檔案？**  
+透過查詢精確路徑和在處理過程中有效地管理記憶體進行最佳化。
+
+**是否可以從 XML 來源自動更新 Excel 資料？**  
+當然，利用 XML Map 功能可以實現基於 XML 資料變化的動態更新。
+
+**在哪裡可以找到有關 Aspose.Cells 的更多資源或支援？**  
+訪問 [Aspose 文檔](https://reference.aspose.com/cells/net/) 和他們的 [支援論壇](https://forum.aspose.com/c/cells/9) 以獲得廣泛的指南和社區幫助。
 
 ## 資源
 - **文件**： [Aspose.Cells .NET參考](https://reference.aspose.com/cells/net/)

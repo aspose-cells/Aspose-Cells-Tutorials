@@ -169,20 +169,20 @@ Trong hướng dẫn này, bạn đã học cách quản lý hiệu quả các b
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Cells dành cho Java là gì?**
-   - Một thư viện cho phép các nhà phát triển Java tạo, thao tác và chuyển đổi các tệp Excel theo cách lập trình.
-   
-2. **Làm thế nào để đảm bảo bảng trục của tôi được làm mới tự động trong Java?**
-   - Sử dụng `refreshData()` phương pháp trong một vòng lặp trên tất cả các bảng trục con.
-   
-3. **Aspose.Cells có thể xử lý hiệu quả các tệp Excel rất lớn không?**
-   - Có, bằng cách quản lý bộ nhớ hợp lý và xử lý dữ liệu thành những phần nhỏ hơn.
+**Aspose.Cells dành cho Java là gì?**  
+Một thư viện cho phép các nhà phát triển Java tạo, thao tác và chuyển đổi các tệp Excel theo cách lập trình.
 
-4. **Có thể tích hợp Aspose.Cells với các framework Java khác không?**
-   - Hoàn toàn có thể! Nó có thể được tích hợp liền mạch với Spring Boot, JPA và nhiều hơn nữa.
+**Làm thế nào để đảm bảo bảng trục của tôi được làm mới tự động trong Java?**  
+Sử dụng `refreshData()` phương pháp trong một vòng lặp trên tất cả các bảng trục con.
 
-5. **Làm thế nào để khắc phục sự cố bảng trục không cập nhật?**
-   - Đảm bảo rằng bạn gọi cả hai `refreshData()` Và `calculateData()` phương pháp trên mỗi bảng trục con.
+**Aspose.Cells có thể xử lý hiệu quả các tệp Excel rất lớn không?**  
+Có, bằng cách quản lý bộ nhớ hợp lý và xử lý dữ liệu thành những phần nhỏ hơn.
+
+**Có thể tích hợp Aspose.Cells với các framework Java khác không?**  
+Hoàn toàn có thể! Nó có thể được tích hợp liền mạch với Spring Boot, JPA và nhiều hơn nữa.
+
+**Làm thế nào để khắc phục sự cố bảng trục không cập nhật?**  
+Đảm bảo rằng bạn gọi cả hai `refreshData()` Và `calculateData()` phương pháp trên mỗi bảng trục con.
 
 ## Tài nguyên
 

@@ -130,16 +130,21 @@ Most már elsajátítottad az XML elérési utak kinyerését Excel ListObjects 
 Készen állsz arra, hogy új készségeidet a gyakorlatban is alkalmazd? Próbáld ki ezt a megoldást a következő projektedben!
 
 ## GYIK szekció
-1. **Mi az a ListObject az Aspose.Cells-ben?**
-   - A ListObject egy Excel-táblázatot vagy cellatartományt jelöl, amely strukturált adatgyűjteményként működik.
-2. **Ki tudok nyerni XML elérési utakat több ListObjectből egyszerre?**
-   - Igen, menj végig az összes ListObject-en a munkalapon, és alkalmazd ugyanazt a logikát.
-3. **Ingyenesen használható az Aspose.Cells?**
-   - Tesztelési célokra próbaverzió érhető el; a teljes funkciók eléréséhez licenc vásárlása szükséges.
-4. **Hogyan kezelhetek hatékonyan nagyméretű Excel fájlokat sok ListObject-tel?**
-   - Csak a szükséges munkalapokat töltsd be, és az összes objektumon való végigjárás helyett használj adott indexeket.
-5. **Hol találok további példákat az Aspose.Cells használatára?**
-   - Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/net/) átfogó útmutatókért és kódmintákért.
+
+**Mi az a ListObject az Aspose.Cells-ben?**  
+A ListObject egy Excel-táblázatot vagy cellatartományt jelöl, amely strukturált adatgyűjteményként működik.
+
+**Ki tudok nyerni XML elérési utakat több ListObjectből egyszerre?**  
+Igen, menj végig az összes ListObject-en a munkalapon, és alkalmazd ugyanazt a logikát.
+
+**Ingyenesen használható az Aspose.Cells?**  
+Tesztelési célokra próbaverzió érhető el; a teljes funkciók eléréséhez licenc vásárlása szükséges.
+
+**Hogyan kezelhetek hatékonyan nagyméretű Excel fájlokat sok ListObject-tel?**  
+Csak a szükséges munkalapokat töltsd be, és az összes objektumon való végigjárás helyett használj adott indexeket.
+
+**Hol találok további példákat az Aspose.Cells használatára?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/net/) átfogó útmutatókért és kódmintákért.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose Cells .NET API referencia](https://reference.aspose.com/cells/net/)

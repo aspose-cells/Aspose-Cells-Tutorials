@@ -126,16 +126,21 @@ Anda kini telah mempelajari cara menampilkan versi Aspose.Cells untuk Java dan m
 - Cobalah memadukan fungsi ini ke dalam proyek Anda.
 
 ## GYIK szekció
-1. **Apa itu Aspose.Cells untuk Java?**
-   - Pustaka lengkap untuk mengelola berkas Excel secara terprogram dengan Java.
-2. **Bagaimana cara mendapatkan lisensi untuk Aspose.Cells?**
-   - Látogatás [Az Aspose vásárlási oldala](https://purchase.aspose.com/buy) atau meminta lisensi sementara melalui situs mereka.
-3. **Bisakah saya menggunakan Aspose.Cells tanpa membelinya?**
-   - Ya, Anda dapat memulai dengan uji coba gratis untuk mengevaluasi fitur-fiturnya.
-4. **Bagaimana cara mengelola memori saat menggunakan Aspose.Cells?**
-   - Használat `Workbook.dispose()` dan memuat hanya data yang diperlukan demi efisiensi.
-5. **Apa tujuan mengubah tipe silang HTML menjadi string?**
-   - Ini membantu dalam menyesuaikan bagaimana konten Excel ditampilkan dalam format HTML.
+
+**Apa itu Aspose.Cells untuk Java?**  
+Pustaka lengkap untuk mengelola berkas Excel secara terprogram dengan Java.
+
+**Bagaimana cara mendapatkan lisensi untuk Aspose.Cells?**  
+Látogatás [Az Aspose vásárlási oldala](https://purchase.aspose.com/buy) atau meminta lisensi sementara melalui situs mereka.
+
+**Bisakah saya menggunakan Aspose.Cells tanpa membelinya?**  
+Ya, Anda dapat memulai dengan uji coba gratis untuk mengevaluasi fitur-fiturnya.
+
+**Bagaimana cara mengelola memori saat menggunakan Aspose.Cells?**  
+Használat `Workbook.dispose()` dan memuat hanya data yang diperlukan demi efisiensi.
+
+**Apa tujuan mengubah tipe silang HTML menjadi string?**  
+Ini membantu dalam menyesuaikan bagaimana konten Excel ditampilkan dalam format HTML.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

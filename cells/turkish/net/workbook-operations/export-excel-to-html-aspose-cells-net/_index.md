@@ -133,16 +133,21 @@ Denemeye hazır mısınız? Bu adımları projenize uygulayın ve farkı görün
 ## SSS Bölümü
 
 ### Sıkça Sorulan Sorular
-1. **Aspose.Cells için geçici lisansı nasıl alabilirim?**
-   - Ziyaret edin [Geçici Lisans Sayfası](https://purchase.aspose.com/temporary-license/) Aspose'un web sitesinde.
-2. **Birden fazla Excel dosyasını aynı anda dışarı aktarabilir miyim?**
-   - Evet, dosya koleksiyonunuzda döngü oluşturun ve aynı mantığı her çalışma kitabına uygulayın.
-3. **Çıktı HTML'im beklendiği gibi değilse ne yapmalıyım?**
-   - Bunu doğrulayın `ExportFrameScriptsAndProperties` false olarak ayarlanır ve dizin yollarında hata olup olmadığı kontrol edilir.
-4. **Aspose.Cells'i .NET için kullanmanın herhangi bir sınırlaması var mı?**
-   - Güçlü olmasına rağmen, belirli özellik sınırlamaları için kütüphanenin belgelerini incelediğinizden emin olun.
-5. **Bu çözümü daha büyük bir uygulamaya nasıl entegre edebilirim?**
-   - Mantığınızı bir servis sınıfı içerisinde kapsüllemeyi ve bağımlılık enjeksiyonu yoluyla entegre etmeyi düşünün.
+
+**Aspose.Cells için geçici lisansı nasıl alabilirim?**  
+Ziyaret edin [Geçici Lisans Sayfası](https://purchase.aspose.com/temporary-license/) Aspose'un web sitesinde.
+
+**Birden fazla Excel dosyasını aynı anda dışarı aktarabilir miyim?**  
+Evet, dosya koleksiyonunuzda döngü oluşturun ve aynı mantığı her çalışma kitabına uygulayın.
+
+**Çıktı HTML'im beklendiği gibi değilse ne yapmalıyım?**  
+Bunu doğrulayın `ExportFrameScriptsAndProperties` false olarak ayarlanır ve dizin yollarında hata olup olmadığı kontrol edilir.
+
+**Aspose.Cells'i .NET için kullanmanın herhangi bir sınırlaması var mı?**  
+Güçlü olmasına rağmen, belirli özellik sınırlamaları için kütüphanenin belgelerini incelediğinizden emin olun.
+
+**Bu çözümü daha büyük bir uygulamaya nasıl entegre edebilirim?**  
+Mantığınızı bir servis sınıfı içerisinde kapsüllemeyi ve bağımlılık enjeksiyonu yoluyla entegre etmeyi düşünün.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/)

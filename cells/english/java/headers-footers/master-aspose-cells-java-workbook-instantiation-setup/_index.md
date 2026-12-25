@@ -185,16 +185,21 @@ In this tutorial, you've learned how to instantiate a new Excel workbook and cus
 To further enhance your skills, consider exploring additional features of the Aspose.Cells library, such as formula calculation or chart creation.
 
 ## FAQ Section
-1. **What is Aspose.Cells?**
-   - A robust Java library for advanced spreadsheet manipulation, designed to work with Excel files programmatically.
-2. **How do I handle large datasets in Aspose.Cells?**
-   - Use worksheet caching and memory optimization techniques provided by the library for optimal performance.
-3. **Can I modify existing Excel files using Aspose.Cells for Java?**
-   - Yes, open and edit existing workbooks, making it versatile for creation and modification tasks.
-4. **What if I encounter evaluation limitations in Aspose.Cells?**
-   - Apply for a temporary license to explore full features without restrictions during the testing phase.
-5. **Where can I find more documentation on Aspose.Cells for Java?**
-   - Visit [Aspose.Cells Documentation](https://reference.aspose.com/cells/java/) for comprehensive guides and examples.
+
+**What is Aspose.Cells?**  
+A robust Java library for advanced spreadsheet manipulation, designed to work with Excel files programmatically.
+
+**How do I handle large datasets in Aspose.Cells?**  
+Use worksheet caching and memory optimization techniques provided by the library for optimal performance.
+
+**Can I modify existing Excel files using Aspose.Cells for Java?**  
+Yes, open and edit existing workbooks, making it versatile for creation and modification tasks.
+
+**What if I encounter evaluation limitations in Aspose.Cells?**  
+Apply for a temporary license to explore full features without restrictions during the testing phase.
+
+**Where can I find more documentation on Aspose.Cells for Java?**  
+Visit [Aspose.Cells Documentation](https://reference.aspose.com/cells/java/) for comprehensive guides and examples.
 
 ## Resources
 - **Documentation:** Explore detailed guides at [Aspose.Cells Documentation](https://reference.aspose.com/cells/java/).

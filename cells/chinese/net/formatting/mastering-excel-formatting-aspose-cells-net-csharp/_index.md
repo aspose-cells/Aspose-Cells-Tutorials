@@ -164,20 +164,20 @@ Aspose.Cells for .NET 可用于各种场景：
 
 ## 常见问题解答部分
 
-1. **如何安装 Aspose.Cells for .NET？**
-   - 使用 .NET CLI 或包管理器，如先决条件部分所示。
+**如何安装 Aspose.Cells for .NET？**  
+使用 .NET CLI 或包管理器，如先决条件部分所示。
 
-2. **我可以将多种样式应用于一个单元格区域吗？**
-   - 是的，使用 `Range.ApplyStyle` 与 `StyleFlag` 对象来指定要应用的样式属性。
+**我可以将多种样式应用于一个单元格区域吗？**  
+是的，使用 `Range.ApplyStyle` 与 `StyleFlag` 对象来指定要应用的样式属性。
 
-3. **什么是条件格式？**
-   - 条件格式根据单元格值或条件动态应用样式。
+**什么是条件格式？**  
+条件格式根据单元格值或条件动态应用样式。
 
-4. **如何有效地处理大型数据集？**
-   - 对造型操作进行分组并精心管理资源以优化性能。
+**如何有效地处理大型数据集？**  
+对造型操作进行分组并精心管理资源以优化性能。
 
-5. **在哪里可以找到更多 Aspose.Cells 使用示例？**
-   - 访问 [Aspose 文档](https://reference.aspose.com/cells/net/) 以获得全面的指南和代码示例。
+**在哪里可以找到更多 Aspose.Cells 使用示例？**  
+访问 [Aspose 文档](https://reference.aspose.com/cells/net/) 以获得全面的指南和代码示例。
 
 ## 资源
 

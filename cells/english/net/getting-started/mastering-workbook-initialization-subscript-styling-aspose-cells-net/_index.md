@@ -148,20 +148,20 @@ You've learned how to initialize a workbook and apply subscript styling using As
 
 ## FAQ Section
 
-1. **What is Aspose.Cells for .NET?**
-   - A library that allows developers to read, write, and manipulate Excel files programmatically in .NET applications.
+**What is Aspose.Cells for .NET?**  
+A library that allows developers to read, write, and manipulate Excel files programmatically in .NET applications.
 
-2. **How do I apply superscript styling instead of subscript?**
-   - Set the `style.Font.IsSuperscript` property to `true`.
+**How do I apply superscript styling instead of subscript?**  
+Set the `style.Font.IsSuperscript` property to `true`.
 
-3. **Can Aspose.Cells handle large Excel files efficiently?**
-   - Yes, with proper memory management and batch processing techniques.
+**Can Aspose.Cells handle large Excel files efficiently?**  
+Yes, with proper memory management and batch processing techniques.
 
-4. **Is there a free version of Aspose.Cells for .NET?**
-   - A limited trial license is available, but a paid license is required for full functionality in production environments.
+**Is there a free version of Aspose.Cells for .NET?**  
+A limited trial license is available, but a paid license is required for full functionality in production environments.
 
-5. **How do I convert an Excel file to another format using Aspose.Cells?**
-   - Use the `Workbook.Save()` method with the desired output format specified.
+**How do I convert an Excel file to another format using Aspose.Cells?**  
+Use the `Workbook.Save()` method with the desired output format specified.
 
 ## Resources
 

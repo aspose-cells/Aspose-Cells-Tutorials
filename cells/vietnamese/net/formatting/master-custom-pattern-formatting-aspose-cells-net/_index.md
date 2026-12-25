@@ -143,20 +143,20 @@ Hãy thử nghiệm các định dạng khác, khám phá các tùy chọn tích
 
 ## Phần Câu hỏi thường gặp (H2)
 
-1. **Làm thế nào để áp dụng các định dạng tùy chỉnh khác nhau?**
-   - Sử dụng mã định dạng cụ thể trong `st.Custom` theo tài liệu định dạng của Excel.
+**Làm thế nào để áp dụng các định dạng tùy chỉnh khác nhau?**  
+Sử dụng mã định dạng cụ thể trong `st.Custom` theo tài liệu định dạng của Excel.
 
-2. **Tôi có thể thao tác nhiều trang tính cùng lúc không?**
-   - Vâng, lặp lại `Worksheets` thu thập và áp dụng các thay đổi cho từng trang tính riêng lẻ.
+**Tôi có thể thao tác nhiều trang tính cùng lúc không?**  
+Vâng, lặp lại `Worksheets` thu thập và áp dụng các thay đổi cho từng trang tính riêng lẻ.
 
-3. **Nếu mẫu tùy chỉnh của tôi không hiển thị đúng thì sao?**
-   - Kiểm tra lại mã của bạn để tìm lỗi cú pháp và đảm bảo bạn đang sử dụng mã định dạng hợp lệ.
+**Nếu mẫu tùy chỉnh của tôi không hiển thị đúng thì sao?**  
+Kiểm tra lại mã của bạn để tìm lỗi cú pháp và đảm bảo bạn đang sử dụng mã định dạng hợp lệ.
 
-4. **Aspose.Cells có tương thích với tất cả các phiên bản Excel không?**
-   - Có, nó hỗ trợ nhiều định dạng tệp Excel bao gồm XLS, XLSX, v.v.
+**Aspose.Cells có tương thích với tất cả các phiên bản Excel không?**  
+Có, nó hỗ trợ nhiều định dạng tệp Excel bao gồm XLS, XLSX, v.v.
 
-5. **Làm thế nào để xử lý các tập dữ liệu lớn một cách hiệu quả?**
-   - Sử dụng các kỹ thuật xử lý luồng và tối ưu hóa việc sử dụng bộ nhớ bằng cách giải phóng kịp thời các đối tượng không sử dụng.
+**Làm thế nào để xử lý các tập dữ liệu lớn một cách hiệu quả?**  
+Sử dụng các kỹ thuật xử lý luồng và tối ưu hóa việc sử dụng bộ nhớ bằng cách giải phóng kịp thời các đối tượng không sử dụng.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/)

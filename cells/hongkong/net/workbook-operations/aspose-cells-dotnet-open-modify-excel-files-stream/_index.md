@@ -144,11 +144,21 @@ fstream.Close();
 接下來，請考慮探索 Aspose.Cells 的更多高級功能或將其與堆疊中的其他技術整合。不要猶豫去嘗試和創新！
 
 ## 常見問題部分
-1. **FileStream 與 Arspose.Cells 的主要用途是什麼？** 它允許您以程式設計方式開啟和操作 Excel 文件，而無需依賴 Microsoft Office。
-2. **除了可見性之外，我還可以修改其他屬性嗎？** 是的，您可以存取各種工作表屬性，例如名稱、顏色和公式。
-3. **Aspose.Cells 可以處理的 Excel 檔案大小有限制嗎？** Aspose.Cells 可以有效地支援大文件，但效能可能會根據系統資源而有所不同。
-4. **如果我沒有安裝 Visual Studio，該如何開始使用 Aspose.Cells？** 您可以使用 .NET CLI 或任何其他支援 C# 和 NuGet 套件的 IDE。
-5. **如果我的 Excel 檔案受密碼保護，我該怎麼辦？** 使用 `Workbook` 建構函數接受密碼參數來處理加密檔案。
+
+**FileStream 與 Arspose.Cells 的主要用途是什麼？**  
+它允許您以程式設計方式開啟和操作 Excel 文件，而無需依賴 Microsoft Office。
+
+**除了可見性之外，我還可以修改其他屬性嗎？**  
+是的，您可以存取各種工作表屬性，例如名稱、顏色和公式。
+
+**Aspose.Cells 可以處理的 Excel 檔案大小有限制嗎？**  
+Aspose.Cells 可以有效地支援大文件，但效能可能會根據系統資源而有所不同。
+
+**如果我沒有安裝 Visual Studio，該如何開始使用 Aspose.Cells？**  
+您可以使用 .NET CLI 或任何其他支援 C# 和 NuGet 套件的 IDE。
+
+**如果我的 Excel 檔案受密碼保護，我該怎麼辦？**  
+使用 `Workbook` 建構函數接受密碼參數來處理加密檔案。
 
 ## 資源
 - [Aspose.Cells文檔](https://reference.aspose.com/cells/net/)

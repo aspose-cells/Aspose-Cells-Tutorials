@@ -179,20 +179,20 @@ Gotowy, aby przenieść swoje umiejętności na wyższy poziom? Spróbuj wdroży
 
 ## Sekcja FAQ
 
-1. **Czym są właściwości niestandardowe w programie Excel?**
-   - Właściwości niestandardowe to elementy metadanych dodawane do pliku Excel w celu przechowywania dodatkowych informacji wykraczających poza standardowe dane.
-   
-2. **Czy mogę eksportować tylko określone właściwości niestandardowe?**
-   - Tak, możesz skonfigurować, które właściwości mają zostać uwzględnione, korzystając z `PdfSaveOptions`.
-   
-3. **Czy Aspose.Cells jest darmowe i można z niego korzystać bezterminowo?**
-   - Dostępna jest wersja próbna, jednak pełny dostęp wymaga zakupu licencji lub złożenia wniosku o licencję tymczasową.
+**Czym są właściwości niestandardowe w programie Excel?**  
+Właściwości niestandardowe to elementy metadanych dodawane do pliku Excel w celu przechowywania dodatkowych informacji wykraczających poza standardowe dane.
 
-4. **Jak efektywnie obsługiwać duże pliki Excela za pomocą Aspose.Cells?**
-   - Użyj technik przesyłania strumieniowego i zoptymalizuj ustawienia PdfSaveOptions, aby uzyskać lepszą wydajność.
+**Czy mogę eksportować tylko określone właściwości niestandardowe?**  
+Tak, możesz skonfigurować, które właściwości mają zostać uwzględnione, korzystając z `PdfSaveOptions`.
 
-5. **Gdzie mogę znaleźć pomoc, jeśli napotkam problemy?**
-   - Odwiedź [Forum Aspose](https://forum.aspose.com/c/cells/9) w celu uzyskania pomocy społecznej i zawodowej.
+**Czy Aspose.Cells jest darmowe i można z niego korzystać bezterminowo?**  
+Dostępna jest wersja próbna, jednak pełny dostęp wymaga zakupu licencji lub złożenia wniosku o licencję tymczasową.
+
+**Jak efektywnie obsługiwać duże pliki Excela za pomocą Aspose.Cells?**  
+Użyj technik przesyłania strumieniowego i zoptymalizuj ustawienia PdfSaveOptions, aby uzyskać lepszą wydajność.
+
+**Gdzie mogę znaleźć pomoc, jeśli napotkam problemy?**  
+Odwiedź [Forum Aspose](https://forum.aspose.com/c/cells/9) w celu uzyskania pomocy społecznej i zawodowej.
 
 ## Zasoby
 

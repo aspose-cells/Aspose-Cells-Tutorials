@@ -134,17 +134,22 @@ Az útmutató követésével megtanultad, hogyan állíthatod be a képbeállít
 További információkért érdemes lehet megfontolni az Aspose.Cells által kínált egyéb konverziós lehetőségeket, vagy felfedezni a PDF-ekkel és táblázatokkal való képességeit.
 
 ## GYIK szekció
-1. **Milyen gyakori problémák merülnek fel az Excel HTML-be konvertálásakor?**
-   - Győződjön meg arról, hogy minden fájlútvonal helyes.
-   - Ellenőrizze, hogy a Base64 kódolás engedélyezve van-e a képekhez.
-2. **Használhatom ezt a módszert nagy adathalmazok esetén?**
-   - Igen, de érdemes lehet optimalizálni a memóriahasználatot és a feldolgozási időket.
-3. **Hogyan ágyazhatok be diagramokat képként a HTML kimenetbe?**
-   - Használat `setExportImagesAsBase64(true)` hogy a diagramok megfelelően legyenek beágyazva.
-4. **Mi van, ha a konvertált HTML-kódom nem jelenik meg megfelelően a böngészőkben?**
-   - Ellenőrizd, hogy a HtmlSaveOptions beállításaid megfelelnek-e a böngésződ követelményeinek.
-5. **Van mód a képek megjelenésének testreszabására a kimeneti HTML-ben?**
-   - Testreszabás CSS használatával a létrehozott HTML fájlon belül a stílus és az elrendezés módosításához.
+
+**Milyen gyakori problémák merülnek fel az Excel HTML-be konvertálásakor?**  
+Győződjön meg arról, hogy minden fájlútvonal helyes.
+- Ellenőrizze, hogy a Base64 kódolás engedélyezve van-e a képekhez.
+
+**Használhatom ezt a módszert nagy adathalmazok esetén?**  
+Igen, de érdemes lehet optimalizálni a memóriahasználatot és a feldolgozási időket.
+
+**Hogyan ágyazhatok be diagramokat képként a HTML kimenetbe?**  
+Használat `setExportImagesAsBase64(true)` hogy a diagramok megfelelően legyenek beágyazva.
+
+**Mi van, ha a konvertált HTML-kódom nem jelenik meg megfelelően a böngészőkben?**  
+Ellenőrizd, hogy a HtmlSaveOptions beállításaid megfelelnek-e a böngésződ követelményeinek.
+
+**Van mód a képek megjelenésének testreszabására a kimeneti HTML-ben?**  
+Testreszabás CSS használatával a létrehozott HTML fájlon belül a stílus és az elrendezés módosításához.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells Java referencia](https://reference.aspose.com/cells/java/)

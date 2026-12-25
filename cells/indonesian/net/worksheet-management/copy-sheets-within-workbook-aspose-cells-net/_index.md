@@ -104,16 +104,22 @@ Az alkalmazás teljesítményének optimalizálása az Aspose.Cells használatak
 Ebben az oktatóanyagban megtanultad, hogyan használhatod az Aspose.Cells for .NET-et munkafüzeteken belüli munkalapok másolására C# használatával. Ez a hatékony funkció jelentősen javíthatja az Excel automatizálási feladatait. Az Aspose.Cells képességeinek további felfedezéséhez érdemes lehet elmélyülni a fejlettebb funkciókban, vagy integrálni őket a technológiai rendszereid más rendszereivel.
 **Következő lépések**Próbálja ki ezt a megoldást a projektjeiben, és első kézből tapasztalja meg a hatékonyságnövekedést!
 ## GYIK szekció
-1. **Több munkalapot is lehet egyszerre másolni?**
-   - Igen, menj végig egy listán a munkalapneveken, és használd `AddCopy` mindegyikért.
-2. **Az Aspose.Cells csak a .NET Core-ral kompatibilis?**
-   - Nem, mind a .NET Framework, mind a .NET Core alkalmazásokat támogatja.
-3. **Hogyan kezeljem hatékonyan a nagy munkafüzeteket?**
-   - A memóriahasználat jobb kezelése érdekében érdemes lehet kötegelt lapfeldolgozást végezni.
-4. **Mi van, ha az eredeti munkalapon más munkalapokra hivatkozó képletek vannak?**
-   - Ügyeljen arra, hogy a hivatkozások megfelelően frissüljenek a lapok másolásakor.
-5. **Hol találok további példákat az Aspose.Cells használatára?**
-   - Nézd meg a hivatalos [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/).
+
+**Több munkalapot is lehet egyszerre másolni?**  
+Igen, menj végig egy listán a munkalapneveken, és használd `AddCopy` mindegyikért.
+
+**Az Aspose.Cells csak a .NET Core-ral kompatibilis?**  
+Nem, mind a .NET Framework, mind a .NET Core alkalmazásokat támogatja.
+
+**Hogyan kezeljem hatékonyan a nagy munkafüzeteket?**  
+A memóriahasználat jobb kezelése érdekében érdemes lehet kötegelt lapfeldolgozást végezni.
+
+**Mi van, ha az eredeti munkalapon más munkalapokra hivatkozó képletek vannak?**  
+Ügyeljen arra, hogy a hivatkozások megfelelően frissüljenek a lapok másolásakor.
+
+**Hol találok további példákat az Aspose.Cells használatára?**  
+Nézd meg a hivatalos [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/).
+
 ## Erőforrás
 - **Dokumentáció**Útmutatók és API-referenciák itt: [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/).
 - **Letöltés**: Szerezd meg a legújabb verziót innen: [Aspose kiadások](https://releases.aspose.com/cells/net/).

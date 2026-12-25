@@ -151,20 +151,21 @@ Bu eğitimde, etkili çalışma kitabı başlatma, biçimlendirme ve veri kopyal
 **Sonraki Adımlar**Bu özellikleri gerçek dünyadaki bir projeye uygulamayı deneyin veya Aspose.Cells'te bulunan ek stil seçeneklerini deneyin.
 
 ## SSS Bölümü
-1. **Java için Aspose.Cells'in birincil kullanımı nedir?**
-   - Excel dosyalarını programlı olarak oluşturmak, düzenlemek ve biçimlendirmek için kullanılır.
 
-2. **Stilleri tüm çalışma sayfalarına uygulayabilir miyim?**
-   - Evet, belirli aralıklara veya tüm sayfalara stiller uygulayabilirsiniz.
+**Java için Aspose.Cells'in birincil kullanımı nedir?**  
+Excel dosyalarını programlı olarak oluşturmak, düzenlemek ve biçimlendirmek için kullanılır.
 
-3. **Aspose.Cells ile büyük veri kümelerini nasıl işlerim?**
-   - Verileri parçalar halinde yöneterek ve verimli bellek yönetimi uygulamalarını kullanarak optimize edin.
+**Stilleri tüm çalışma sayfalarına uygulayabilir miyim?**  
+Evet, belirli aralıklara veya tüm sayfalara stiller uygulayabilirsiniz.
 
-4. **Biçimlendirilmiş Excel dosyalarını diğer formatlara aktarmak mümkün müdür?**
-   - Aspose.Cells, PDF, CSV gibi çeşitli dosya biçimlerine aktarımı destekler.
+**Aspose.Cells ile büyük veri kümelerini nasıl işlerim?**  
+Verileri parçalar halinde yöneterek ve verimli bellek yönetimi uygulamalarını kullanarak optimize edin.
 
-5. **Hücreleri şekillendirirken karşılaşılan yaygın sorunlar nelerdir?**
-   - Stillerin geçerli özelliklerle doğru şekilde yapılandırıldığından ve sınırların/stilin beklenmedik şekilde çakışmadığından emin olun.
+**Biçimlendirilmiş Excel dosyalarını diğer formatlara aktarmak mümkün müdür?**  
+Aspose.Cells, PDF, CSV gibi çeşitli dosya biçimlerine aktarımı destekler.
+
+**Hücreleri şekillendirirken karşılaşılan yaygın sorunlar nelerdir?**  
+Stillerin geçerli özelliklerle doğru şekilde yapılandırıldığından ve sınırların/stilin beklenmedik şekilde çakışmadığından emin olun.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Cells Java Referansı](https://reference.aspose.com/cells/java/)

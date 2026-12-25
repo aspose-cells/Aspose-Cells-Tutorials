@@ -126,16 +126,21 @@ Ebben az oktatóanyagban azt vizsgáltuk meg, hogyan használható az Aspose.Cel
 **Cselekvésre ösztönzés:** Próbáld ki ezt a megoldást a következő projektedben, hogy lásd, hogyan alakítja át az Excel-jelentéseidet!
 
 ## GYIK szekció
-1. **Mi a kép textúraként való csempézésének elsődleges felhasználási módja?**
-   - A vizuális vonzerő és a márkafelismerhetőség fokozása az alakzatokon belüli minták ismétlődésével.
-2. **Bármilyen képformátumot használhatok textúrákhoz?**
-   - Igen, az Aspose.Cells különféle formátumokat támogat, például PNG, JPEG, BMP stb., a PNG formátumokban pedig átlátszósági támogatást nyújt.
-3. **Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**
-   - Használja ki az olyan funkciókat, mint a memóriaoptimalizálási beállítások és a kötegelt feldolgozás az erőforrás-felhasználás hatékony kezeléséhez.
-4. **Milyen licencelési lehetőségek vannak az Aspose.Cells-hez?**
-   - A lehetőségek közé tartozik az ingyenes próbaverzió, az ideiglenes licenc teszteléshez, vagy egy teljes licenc vásárlása éles használatra.
-5. **Hol találok további forrásokat az Aspose.Cells-szel kapcsolatban?**
-   - Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/net/) és közösségi fórumokon részletes útmutatókat és támogatást talál.
+
+**Mi a kép textúraként való csempézésének elsődleges felhasználási módja?**  
+A vizuális vonzerő és a márkafelismerhetőség fokozása az alakzatokon belüli minták ismétlődésével.
+
+**Bármilyen képformátumot használhatok textúrákhoz?**  
+Igen, az Aspose.Cells különféle formátumokat támogat, például PNG, JPEG, BMP stb., a PNG formátumokban pedig átlátszósági támogatást nyújt.
+
+**Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**  
+Használja ki az olyan funkciókat, mint a memóriaoptimalizálási beállítások és a kötegelt feldolgozás az erőforrás-felhasználás hatékony kezeléséhez.
+
+**Milyen licencelési lehetőségek vannak az Aspose.Cells-hez?**  
+A lehetőségek közé tartozik az ingyenes próbaverzió, az ideiglenes licenc teszteléshez, vagy egy teljes licenc vásárlása éles használatra.
+
+**Hol találok további forrásokat az Aspose.Cells-szel kapcsolatban?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/net/) és közösségi fórumokon részletes útmutatókat és támogatást talál.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Cells .NET referencia](https://reference.aspose.com/cells/net/)

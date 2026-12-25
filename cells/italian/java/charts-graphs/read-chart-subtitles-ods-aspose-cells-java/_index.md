@@ -123,16 +123,21 @@ In questo tutorial, hai imparato come estrarre e visualizzare i sottotitoli del 
 Per esplorare ulteriormente le funzionalità di Aspose.Cells, prendi in considerazione l'idea di approfondire funzionalità più avanzate come la formattazione delle celle e la manipolazione dei dati.
 
 ## Sezione FAQ
-1. **Cosa succede se il mio grafico ha più sottotitoli?**
-   - Accedi a ciascun sottotitolo utilizzando i rispettivi indici tramite `chart.getSubTitle().get(index).getText()`.
-2. **Come posso gestire i file ODS con codifiche diverse?**
-   - Aspose.Cells gestisce senza problemi varie codifiche di file, ma per risultati ottimali assicurati che le impostazioni dell'ambiente corrispondano alla codifica del file.
-3. **È possibile integrarlo in un'applicazione web?**
-   - Sì, esegui l'integrazione impostando un servizio backend che elabora i file ODS utilizzando Aspose.Cells e restituisce i dati richiesti al tuo frontend.
-4. **Quali sono alcune alternative ad Aspose.Cells per la gestione dei file ODS in Java?**
-   - Apache POI è un'altra libreria che supporta i formati ODS, ma potrebbe non offrire le ampie funzionalità disponibili con Aspose.Cells.
-5. **Come posso risolvere gli errori più comuni con Aspose.Cells?**
-   - Controllare il [Forum di Aspose](https://forum.aspose.com/c/cells/9) per trovare soluzioni e assicurarti che le tue dipendenze siano configurate correttamente.
+
+**Cosa succede se il mio grafico ha più sottotitoli?**  
+Accedi a ciascun sottotitolo utilizzando i rispettivi indici tramite `chart.getSubTitle().get(index).getText()`.
+
+**Come posso gestire i file ODS con codifiche diverse?**  
+Aspose.Cells gestisce senza problemi varie codifiche di file, ma per risultati ottimali assicurati che le impostazioni dell'ambiente corrispondano alla codifica del file.
+
+**È possibile integrarlo in un'applicazione web?**  
+Sì, esegui l'integrazione impostando un servizio backend che elabora i file ODS utilizzando Aspose.Cells e restituisce i dati richiesti al tuo frontend.
+
+**Quali sono alcune alternative ad Aspose.Cells per la gestione dei file ODS in Java?**  
+Apache POI è un'altra libreria che supporta i formati ODS, ma potrebbe non offrire le ampie funzionalità disponibili con Aspose.Cells.
+
+**Come posso risolvere gli errori più comuni con Aspose.Cells?**  
+Controllare il [Forum di Aspose](https://forum.aspose.com/c/cells/9) per trovare soluzioni e assicurarti che le tue dipendenze siano configurate correttamente.
 
 ## Risorse
 - [Documentazione](https://reference.aspose.com/cells/java/)

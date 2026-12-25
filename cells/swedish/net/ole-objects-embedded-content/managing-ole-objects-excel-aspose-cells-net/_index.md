@@ -129,20 +129,20 @@ Genom att följa den här guiden har du lärt dig hur du effektivt hanterar inb�
 
 ## FAQ-sektion
 
-1. **Vad är ett OLE-objekt?**
-   - Ett OLE-objekt (Object Linking and Embedding) gör det möjligt att bädda in innehåll från program som PowerPoint i Excel-dokument.
+**Vad är ett OLE-objekt?**  
+Ett OLE-objekt (Object Linking and Embedding) gör det möjligt att bädda in innehåll från program som PowerPoint i Excel-dokument.
 
-2. **Hur kan jag hantera flera OLE-objekt i ett kalkylblad?**
-   - Iterera över `ws.OleObjects` samling för att hantera varje inbäddat objekt individuellt.
+**Hur kan jag hantera flera OLE-objekt i ett kalkylblad?**  
+Iterera över `ws.OleObjects` samling för att hantera varje inbäddat objekt individuellt.
 
-3. **Vad händer om mitt GUID är felaktigt eller inte känns igen?**
-   - Se till att ditt GUID-format följer standardkonventioner och motsvarar giltiga programidentifierare.
+**Vad händer om mitt GUID är felaktigt eller inte känns igen?**  
+Se till att ditt GUID-format följer standardkonventioner och motsvarar giltiga programidentifierare.
 
-4. **Kan jag använda Aspose.Cells i ett kommersiellt projekt?**
-   - Ja, efter att ha köpt den nödvändiga licensen från [Aspose-köp](https://purchase.aspose.com/buy).
+**Kan jag använda Aspose.Cells i ett kommersiellt projekt?**  
+Ja, efter att ha köpt den nödvändiga licensen från [Aspose-köp](https://purchase.aspose.com/buy).
 
-5. **Hur rapporterar jag problem eller söker support?**
-   - Besök [Aspose Supportforum](https://forum.aspose.com/c/cells/9) för hjälp.
+**Hur rapporterar jag problem eller söker support?**  
+Besök [Aspose Supportforum](https://forum.aspose.com/c/cells/9) för hjälp.
 
 ## Resurser
 - **Dokumentation**Omfattande guider och API-referenser finns tillgängliga på [Aspose-dokumentation](https://reference.aspose.com/cells/net/).

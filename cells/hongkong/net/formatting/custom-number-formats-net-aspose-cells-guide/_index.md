@@ -137,16 +137,21 @@ Workbook workbook = new Workbook();
 **後續步驟**：嘗試使用 Aspose.Cells 中可用的其他格式選項，例如條件格式或圖表增強功能。
 
 ## 常見問題部分
-1. **如何取得 Aspose.Cells 的臨時授權？**
-   - 申請 [臨時許可證頁面](https://purchase。aspose.com/temporary-license/).
-2. **Aspose.Cells 中的自訂數字樣式支援哪些格式？**
-   - 日期、百分比、貨幣等，使用標準 Excel 格式字串。
-3. **我可以將 Aspose.Cells 與其他 .NET 語言（如 VB.NET）一起使用嗎？**
-   - 是的，該程式庫相容於所有 .NET 支援的語言。
-4. **如果我的格式化數字顯示不正確，我該怎麼辦？**
-   - 仔細檢查您的自訂數字格式字串是否有拼字錯誤或語法錯誤。
-5. **在哪裡可以找到更多 Aspose.Cells 使用範例？**
-   - 探索詳細文件和範例程式碼 [Aspose 文檔](https://reference。aspose.com/cells/net/).
+
+**如何取得 Aspose.Cells 的臨時授權？**  
+申請 [臨時許可證頁面](https://purchase。aspose.com/temporary-license/).
+
+**Aspose.Cells 中的自訂數字樣式支援哪些格式？**  
+日期、百分比、貨幣等，使用標準 Excel 格式字串。
+
+**我可以將 Aspose.Cells 與其他 .NET 語言（如 VB.NET）一起使用嗎？**  
+是的，該程式庫相容於所有 .NET 支援的語言。
+
+**如果我的格式化數字顯示不正確，我該怎麼辦？**  
+仔細檢查您的自訂數字格式字串是否有拼字錯誤或語法錯誤。
+
+**在哪裡可以找到更多 Aspose.Cells 使用範例？**  
+探索詳細文件和範例程式碼 [Aspose 文檔](https://reference。aspose.com/cells/net/).
 
 ## 資源
 - [Aspose.Cells for .NET文檔](https://reference.aspose.com/cells/net/)

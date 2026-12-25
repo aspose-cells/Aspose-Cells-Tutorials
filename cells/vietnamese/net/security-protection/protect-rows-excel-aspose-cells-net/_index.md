@@ -130,16 +130,21 @@ Trong hướng dẫn này, bạn đã học cách tận dụng Aspose.Cells cho 
 Để khám phá thêm những gì Aspose.Cells có thể làm, hãy cân nhắc tìm hiểu sâu hơn về các tính năng nâng cao như định dạng có điều kiện và thao tác biểu đồ. Hãy thử triển khai các kỹ năng này trong dự án tiếp theo của bạn và xem chúng hợp lý hóa quy trình làm việc của bạn như thế nào!
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để áp dụng bảo vệ cho nhiều hàng?**
-   - Sử dụng `ApplyRowStyle` trong một vòng lặp cho mỗi hàng bạn muốn khóa.
-2. **Tôi có thể bảo vệ cả hàng và cột cùng lúc không?**
-   - Có, hãy kết hợp các kỹ thuật được trình bày ở đây để bảo vệ cả hàng và cột khi cần.
-3. **Có thể mở khóa có chọn lọc một số ô nhất định trong một hàng đã khóa không?**
-   - Hoàn toàn có thể áp dụng kiểu trực tiếp vào các ô cụ thể ngay cả trong các hàng được bảo vệ.
-4. **Một số vấn đề thường gặp khi thiết lập chế độ bảo vệ là gì?**
-   - Đảm bảo tất cả các giấy phép và quyền cần thiết được thiết lập chính xác; nếu không, khả năng bảo vệ có thể không được áp dụng như mong đợi.
-5. **Làm thế nào để đảm bảo ứng dụng của tôi xử lý các tệp Excel lớn một cách hiệu quả với Aspose.Cells?**
-   - Sử dụng các biện pháp quản lý bộ nhớ tốt nhất như loại bỏ ngay các đối tượng không sử dụng.
+
+**Làm thế nào để áp dụng bảo vệ cho nhiều hàng?**  
+Sử dụng `ApplyRowStyle` trong một vòng lặp cho mỗi hàng bạn muốn khóa.
+
+**Tôi có thể bảo vệ cả hàng và cột cùng lúc không?**  
+Có, hãy kết hợp các kỹ thuật được trình bày ở đây để bảo vệ cả hàng và cột khi cần.
+
+**Có thể mở khóa có chọn lọc một số ô nhất định trong một hàng đã khóa không?**  
+Hoàn toàn có thể áp dụng kiểu trực tiếp vào các ô cụ thể ngay cả trong các hàng được bảo vệ.
+
+**Một số vấn đề thường gặp khi thiết lập chế độ bảo vệ là gì?**  
+Đảm bảo tất cả các giấy phép và quyền cần thiết được thiết lập chính xác; nếu không, khả năng bảo vệ có thể không được áp dụng như mong đợi.
+
+**Làm thế nào để đảm bảo ứng dụng của tôi xử lý các tệp Excel lớn một cách hiệu quả với Aspose.Cells?**  
+Sử dụng các biện pháp quản lý bộ nhớ tốt nhất như loại bỏ ngay các đối tượng không sử dụng.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/)

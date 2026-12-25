@@ -165,20 +165,20 @@ Siap untuk mencobanya? Mulailah menerapkan langkah-langkah ini hari ini, dan uba
 
 ## GYIK szekció
 
-1. **Berapa versi Java minimum yang diperlukan untuk Aspose.Cells?** 
-   Anda memerlukan setidaknya Java 8 untuk bekerja dengan Aspose.Cells untuk Java.
+**Berapa versi Java minimum yang diperlukan untuk Aspose.Cells?**  
+Anda memerlukan setidaknya Java 8 untuk bekerja dengan Aspose.Cells untuk Java.
 
-2. **Bagaimana cara menangani file besar tanpa mengalami masalah memori?**
-   Optimalkan pengaturan JVM dan pertimbangkan untuk memecah tugas jika perlu.
+**Bagaimana cara menangani file besar tanpa mengalami masalah memori?**  
+Optimalkan pengaturan JVM dan pertimbangkan untuk memecah tugas jika perlu.
 
-3. **Használhatom az Aspose.Cells-t egy kereskedelmi projektben?**
-   Ya, tetapi pastikan Anda memiliki lisensi yang sesuai untuk mengakses fitur lengkap.
+**Használhatom az Aspose.Cells-t egy kereskedelmi projektben?**  
+Ya, tetapi pastikan Anda memiliki lisensi yang sesuai untuk mengakses fitur lengkap.
 
-4. **Apa yang terjadi jika file Excel saya berisi gambar? Apakah gambar akan disimpan dalam format PDF?**
-   Gambar dipertahankan selama konversi; periksa pengaturan untuk penyesuaian kualitas gambar.
+**Apa yang terjadi jika file Excel saya berisi gambar? Apakah gambar akan disimpan dalam format PDF?**  
+Gambar dipertahankan selama konversi; periksa pengaturan untuk penyesuaian kualitas gambar.
 
-5. **Bagaimana cara menyesuaikan orientasi halaman saat menyimpan sebagai PDF?**
-   Gunakan tambahan `PdfSaveOptions` properti seperti `setPageOrientation()` untuk mengatur orientasi yang Anda inginkan.
+**Bagaimana cara menyesuaikan orientasi halaman saat menyimpan sebagai PDF?**  
+Gunakan tambahan `PdfSaveOptions` properti seperti `setPageOrientation()` untuk mengatur orientasi yang Anda inginkan.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

@@ -145,20 +145,20 @@ Készen állsz arra, hogy Excel-kezelési készségeidet a következő szintre e
 
 ## GYIK szekció
 
-1. **Hogyan telepíthetem az Aspose.Cells-t a projektembe?**  
-   Használja a .NET CLI-t vagy a Package Managert a beállítási szakaszban látható módon.
+**Hogyan telepíthetem az Aspose.Cells-t a projektembe?**  
+Használja a .NET CLI-t vagy a Package Managert a beállítási szakaszban látható módon.
 
-2. **Alkalmazhatok stílusokat teljes sorokra vagy oszlopokra?**  
-   Igen, úgy, hogy teljes sorokat vagy oszlopokat lefedő tartományokat definiálunk, és a cellákhoz hasonló stílusokat alkalmazunk.
+**Alkalmazhatok stílusokat teljes sorokra vagy oszlopokra?**  
+Igen, úgy, hogy teljes sorokat vagy oszlopokat lefedő tartományokat definiálunk, és a cellákhoz hasonló stílusokat alkalmazunk.
 
-3. **Mi van, ha a stílusváltásaim nem tükröződnek a szervezetemben?**  
-   módosítások elvégzése után feltétlenül mentse el a munkafüzetet a `workbook.Save()` módszer.
+**Mi van, ha a stílusváltásaim nem tükröződnek a szervezetemben?**  
+módosítások elvégzése után feltétlenül mentse el a munkafüzetet a `workbook.Save()` módszer.
 
-4. **Hogyan kezelhetek nagy Excel fájlokat az Aspose.Cells segítségével?**  
-   Optimalizálja a teljesítményt a stílusok csak a szükséges területeken történő alkalmazásával és a memória hatékony kezelésével.
+**Hogyan kezelhetek nagy Excel fájlokat az Aspose.Cells segítségével?**  
+Optimalizálja a teljesítményt a stílusok csak a szükséges területeken történő alkalmazásával és a memória hatékony kezelésével.
 
-5. **Van-e korlátozás a létrehozható egyéni stílusok számára?**  
-   Nincsenek szigorú korlátok, de a stílusok okos kezelésével megőrizheted az áttekinthetőséget a táblázataidban.
+**Van-e korlátozás a létrehozható egyéni stílusok számára?**  
+Nincsenek szigorú korlátok, de a stílusok okos kezelésével megőrizheted az áttekinthetőséget a táblázataidban.
 
 ## Erőforrás
 

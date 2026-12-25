@@ -115,16 +115,21 @@ Congratulations! You've successfully added comments to tables or list objects us
 Experiment with these concepts to see how they fit into your projects.
 
 ## FAQ Section
-1. **How do I install Aspose.Cells?** 
-   Install via NuGet using `dotnet add package Aspose.Cells` or through the Package Manager Console.
-2. **Can I use this library in a .NET Core application?**
-   Yes, Aspose.Cells supports both .NET Framework and .NET Core applications.
-3. **What if my Excel file has multiple list objects?**
-   Access them using their indices like `worksheet.ListObjects[index]`.
-4. **Are there any costs involved with using Aspose.Cells?**
-   A free trial is available, but for production use, a license purchase or temporary license application may be necessary.
-5. **How can I customize the comment text further?**
-   Explore additional properties of `ListObject.Comment` to format and style your comments as needed.
+
+**How do I install Aspose.Cells?**  
+Install via NuGet using `dotnet add package Aspose.Cells` or through the Package Manager Console.
+
+**Can I use this library in a .NET Core application?**  
+Yes, Aspose.Cells supports both .NET Framework and .NET Core applications.
+
+**What if my Excel file has multiple list objects?**  
+Access them using their indices like `worksheet.ListObjects[index]`.
+
+**Are there any costs involved with using Aspose.Cells?**  
+A free trial is available, but for production use, a license purchase or temporary license application may be necessary.
+
+**How can I customize the comment text further?**  
+Explore additional properties of `ListObject.Comment` to format and style your comments as needed.
 
 ## Resources
 - [Aspose.Cells .NET Documentation](https://reference.aspose.com/cells/net/)

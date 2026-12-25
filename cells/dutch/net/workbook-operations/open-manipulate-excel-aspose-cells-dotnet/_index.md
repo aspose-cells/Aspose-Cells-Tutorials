@@ -130,16 +130,21 @@ Je hebt geleerd hoe je Aspose.Cells voor .NET kunt gebruiken om Excel-bestanden 
 **Probeer deze oplossing eens in uw volgende project!**
 
 ## FAQ-sectie
-1. **Wat is het verschil tussen het lezen van Excel-bestanden en tekstbestanden met C#?**
-   - Bij het lezen van Excel-bestanden worden celgegevens en formules verwerkt, terwijl tekstbestanden als gewone tekenreeksen worden verwerkt.
-2. **Kan Aspose.Cells grote Excel-bestanden efficiënt verwerken?**
-   - Ja, de prestaties zijn geoptimaliseerd en er zijn opties om met specifieke werkbladen of cellen te werken.
-3. **Wat heb ik nodig om Aspose.Cells in mijn project te gebruiken?**
-   - Installeer het pakket via NuGet en zorg ervoor dat u een .NET-omgeving hebt ingesteld.
-4. **Zijn er kosten verbonden aan het gebruik van Aspose.Cells?**
-   - Er is een gratis proefversie beschikbaar, maar om alle functies te kunnen gebruiken, moet u een licentie aanschaffen of een tijdelijke licentie aanvragen.
-5. **Hoe kan ik fouten oplossen bij het openen van bestanden met Aspose.Cells?**
-   - Gebruik try-catch-blokken om uitzonderingen te beheren en ervoor te zorgen dat uw toepassing problemen met de toegang tot bestanden op een soepele manier kan afhandelen.
+
+**Wat is het verschil tussen het lezen van Excel-bestanden en tekstbestanden met C#?**  
+Bij het lezen van Excel-bestanden worden celgegevens en formules verwerkt, terwijl tekstbestanden als gewone tekenreeksen worden verwerkt.
+
+**Kan Aspose.Cells grote Excel-bestanden efficiënt verwerken?**  
+Ja, de prestaties zijn geoptimaliseerd en er zijn opties om met specifieke werkbladen of cellen te werken.
+
+**Wat heb ik nodig om Aspose.Cells in mijn project te gebruiken?**  
+Installeer het pakket via NuGet en zorg ervoor dat u een .NET-omgeving hebt ingesteld.
+
+**Zijn er kosten verbonden aan het gebruik van Aspose.Cells?**  
+Er is een gratis proefversie beschikbaar, maar om alle functies te kunnen gebruiken, moet u een licentie aanschaffen of een tijdelijke licentie aanvragen.
+
+**Hoe kan ik fouten oplossen bij het openen van bestanden met Aspose.Cells?**  
+Gebruik try-catch-blokken om uitzonderingen te beheren en ervoor te zorgen dat uw toepassing problemen met de toegang tot bestanden op een soepele manier kan afhandelen.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/cells/net/)

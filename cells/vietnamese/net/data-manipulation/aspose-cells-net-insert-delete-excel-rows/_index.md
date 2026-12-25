@@ -143,16 +143,21 @@ Bây giờ bạn đã thành thạo việc chèn và xóa hàng trong sổ làm 
 Để khám phá sâu hơn, hãy cân nhắc tìm hiểu các tính năng khác do Aspose.Cells cung cấp hoặc tích hợp nó với các hệ thống bổ sung như cơ sở dữ liệu hoặc ứng dụng web.
 
 ## Phần Câu hỏi thường gặp
-1. **Phiên bản .NET tối thiểu cần có là bao nhiêu?**
-   - Aspose.Cells hỗ trợ .NET Framework 4.0 và các phiên bản mới hơn, bao gồm .NET Core.
-2. **Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả?**
-   - Sử dụng phương pháp phát trực tuyến do Aspose.Cells cung cấp để quản lý việc sử dụng bộ nhớ hiệu quả.
-3. **Tôi có thể thao tác nhiều trang tính cùng lúc không?**
-   - Vâng, lặp lại thông qua `Worksheets` bộ sưu tập để truy cập và sửa đổi từng trang tính khi cần.
-4. **Có hỗ trợ nhiều định dạng Excel khác nhau không?**
-   - Aspose.Cells hỗ trợ nhiều định dạng khác nhau, bao gồm XLSX, XLSM và CSV.
-5. **Tôi có thể tìm thêm ví dụ nâng cao về cách sử dụng Aspose.Cells ở đâu?**
-   - Ghé thăm [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/) để có hướng dẫn và ví dụ toàn diện.
+
+**Phiên bản .NET tối thiểu cần có là bao nhiêu?**  
+Aspose.Cells hỗ trợ .NET Framework 4.0 và các phiên bản mới hơn, bao gồm .NET Core.
+
+**Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả?**  
+Sử dụng phương pháp phát trực tuyến do Aspose.Cells cung cấp để quản lý việc sử dụng bộ nhớ hiệu quả.
+
+**Tôi có thể thao tác nhiều trang tính cùng lúc không?**  
+Vâng, lặp lại thông qua `Worksheets` bộ sưu tập để truy cập và sửa đổi từng trang tính khi cần.
+
+**Có hỗ trợ nhiều định dạng Excel khác nhau không?**  
+Aspose.Cells hỗ trợ nhiều định dạng khác nhau, bao gồm XLSX, XLSM và CSV.
+
+**Tôi có thể tìm thêm ví dụ nâng cao về cách sử dụng Aspose.Cells ở đâu?**  
+Ghé thăm [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/) để có hướng dẫn và ví dụ toàn diện.
 
 ## Tài nguyên
 - **Tài liệu:** Khám phá hướng dẫn chi tiết tại [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/).

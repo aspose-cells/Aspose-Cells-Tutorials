@@ -119,16 +119,22 @@ Ez a szakasz bemutatja, hogyan formázhat meg egy cellát különböző formáz�
 Az útmutató követésével most már rendelkezik az eszközökkel, hogy hatékonyan formázza a cellákat Excel fájlokban az Aspose.Cells for Java segítségével. Ez nemcsak az adatok megjelenítését javítja, hanem időt is takarít meg a manuális beállításokhoz képest. Fedezze fel az Aspose.Cells további funkcióit a weboldalukon. [dokumentáció](https://reference.aspose.com/cells/java/).
 Készen állsz az Excel-táblázataid formázására? Próbáld ki, és fedezd fel a lehetőségeket!
 ## GYIK szekció
-1. **Hogyan állíthatok be egyéni betűtípusokat a cellákban?**
-   - Használat `Font` osztálymetódusok, mint például `setFontName()` és `setBold()`.
-2. **Alkalmazhatok stílusokat feltételesen cellaértékek alapján?**
-   - Igen, Java logikával kell meghatározni a feltételeket a stílusok alkalmazása előtt.
-3. **Mi van, ha a munkafüzetem több munkalapot tartalmaz?**
-   - Hozzáférésükhöz használja a `getWorksheets().get(index)` módszer.
-4. **Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**
-   - Az Aspose streamelési funkcióival darabokban dolgozhatja fel az adatokat, és optimalizálhatja a memóriahasználatot.
-5. **Hol találok további stílusbeállításokat?**
-   - Forduljon a [Aspose.Cells Java-dokumentációhoz](https://reference.aspose.com/cells/java/).
+
+**Hogyan állíthatok be egyéni betűtípusokat a cellákban?**  
+Használat `Font` osztálymetódusok, mint például `setFontName()` és `setBold()`.
+
+**Alkalmazhatok stílusokat feltételesen cellaértékek alapján?**  
+Igen, Java logikával kell meghatározni a feltételeket a stílusok alkalmazása előtt.
+
+**Mi van, ha a munkafüzetem több munkalapot tartalmaz?**  
+Hozzáférésükhöz használja a `getWorksheets().get(index)` módszer.
+
+**Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**  
+Az Aspose streamelési funkcióival darabokban dolgozhatja fel az adatokat, és optimalizálhatja a memóriahasználatot.
+
+**Hol találok további stílusbeállításokat?**  
+Forduljon a [Aspose.Cells Java-dokumentációhoz](https://reference.aspose.com/cells/java/).
+
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/java/)
 - [Letöltési könyvtár](https://releases.aspose.com/cells/java/)

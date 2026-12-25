@@ -183,20 +183,20 @@ In deze tutorial heb je geleerd hoe je Aspose.Cells voor Java kunt gebruiken om 
 
 ## FAQ-sectie (H2)
 
-1. **Hoe installeer ik Aspose.Cells voor Java?** 
-   Volg de Maven- of Gradle-instructies in het installatiegedeelte om het als afhankelijkheid toe te voegen.
+**Hoe installeer ik Aspose.Cells voor Java?**  
+Volg de Maven- of Gradle-instructies in het installatiegedeelte om het als afhankelijkheid toe te voegen.
 
-2. **Kan ik Aspose.Cells gebruiken zonder meteen een licentie aan te schaffen?**
-   Ja, u kunt een gratis proefversie downloaden en een tijdelijke licentie verkrijgen via de website van Aspose.
+**Kan ik Aspose.Cells gebruiken zonder meteen een licentie aan te schaffen?**  
+Ja, u kunt een gratis proefversie downloaden en een tijdelijke licentie verkrijgen via de website van Aspose.
 
-3. **Wat zijn enkele veelvoorkomende problemen bij het instellen van grafiektitels?**
-   Zorg ervoor dat het gegevensbereik correct is opgegeven en dat het grafiekobject correct is geïnstantieerd.
+**Wat zijn enkele veelvoorkomende problemen bij het instellen van grafiektitels?**  
+Zorg ervoor dat het gegevensbereik correct is opgegeven en dat het grafiekobject correct is geïnstantieerd.
 
-4. **Hoe pas ik astitels in mijn diagrammen aan?**
-   Gebruik `getCategoryAxis()` En `getValueAxis()` Methoden om toegang te krijgen tot en titels in te stellen voor beide assen.
+**Hoe pas ik astitels in mijn diagrammen aan?**  
+Gebruik `getCategoryAxis()` En `getValueAxis()` Methoden om toegang te krijgen tot en titels in te stellen voor beide assen.
 
-5. **Is het mogelijk om seriekleuren dynamisch te wijzigen op basis van omstandigheden?**
-   Ja, u kunt voorwaardelijke logica in uw Java-code gebruiken om reekskleuren programmatisch in te stellen.
+**Is het mogelijk om seriekleuren dynamisch te wijzigen op basis van omstandigheden?**  
+Ja, u kunt voorwaardelijke logica in uw Java-code gebruiken om reekskleuren programmatisch in te stellen.
 
 ## Bronnen
 - **Documentatie**: [Aspose.Cells Java API](https://reference.aspose.com/cells/java/)

@@ -164,20 +164,20 @@ Készen állsz kipróbálni? Látogass el ide: [Az Aspose hivatalos dokumentáci
 
 ## GYIK szekció
 
-1. **Használhatom az Aspose.Cells-t licenc nélkül?**
-   - Igen, kérhetsz egy ingyenes próbaverziót, amely 30 napig tartalmazza a teljes funkcionalitást.
+**Használhatom az Aspose.Cells-t licenc nélkül?**  
+Igen, kérhetsz egy ingyenes próbaverziót, amely 30 napig tartalmazza a teljes funkcionalitást.
 
-2. **Hogyan kezeljem hatékonyan a nagy adathalmazokat?**
-   - teljesítmény optimalizálása érdekében érdemes kötegelt feldolgozást és megfelelő tömörítési szinteket használni.
+**Hogyan kezeljem hatékonyan a nagy adathalmazokat?**  
+teljesítmény optimalizálása érdekében érdemes kötegelt feldolgozást és megfelelő tömörítési szinteket használni.
 
-3. **Az Aspose.Cells kompatibilis az összes Java verzióval?**
-   - JDK 8-as vagy újabb verziót igényel, biztosítva a kompatibilitást a modern Java környezetekkel.
+**Az Aspose.Cells kompatibilis az összes Java verzióval?**  
+JDK 8-as vagy újabb verziót igényel, biztosítva a kompatibilitást a modern Java környezetekkel.
 
-4. **Milyen előnyei vannak a LEVEL_9 tömörítés használatának?**
-   - Maximális fájlméret-csökkentés, ideális hosszú távú tárolásra és archiválási célokra.
+**Milyen előnyei vannak a LEVEL_9 tömörítés használatának?**  
+Maximális fájlméret-csökkentés, ideális hosszú távú tárolásra és archiválási célokra.
 
-5. **Hol találok további forrásokat az Aspose.Cells-szel kapcsolatban?**
-   - Látogatás [Az Aspose hivatalos dokumentációja](https://reference.aspose.com/cells/java/) és támogató fórumok átfogó útmutatókért és közösségi segítségnyújtásért.
+**Hol találok további forrásokat az Aspose.Cells-szel kapcsolatban?**  
+Látogatás [Az Aspose hivatalos dokumentációja](https://reference.aspose.com/cells/java/) és támogató fórumok átfogó útmutatókért és közösségi segítségnyújtásért.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/java/)

@@ -132,16 +132,21 @@ if (!IsExists)
 - 探索 Aspose.Cells 文件以了解更多功能。
 
 ## 常見問題部分
-1. **如何在 Visual Studio 中安裝 Aspose.Cells？**
-   - 使用 .NET CLI 或套件管理器，如上所示。
-2. **我可以修改現有的 Excel 檔案嗎？**
-   - 是的，使用以下命令載入現有文件 `new Workbook("path_to_file。xlsx")`.
-3. **Aspose.Cells for .NET 的主要功能是什麼？**
-   - 它允許以程式設計方式建立、修改和儲存 Excel 電子表格。
-4. **如何有效處理大型資料集？**
-   - 使用流和批次操作來有效地管理記憶體使用情況。
-5. **Aspose.Cells 可以免費使用嗎？**
-   - 有試用版可用，但商業使用需要許可證。
+
+**如何在 Visual Studio 中安裝 Aspose.Cells？**  
+使用 .NET CLI 或套件管理器，如上所示。
+
+**我可以修改現有的 Excel 檔案嗎？**  
+是的，使用以下命令載入現有文件 `new Workbook("path_to_file。xlsx")`.
+
+**Aspose.Cells for .NET 的主要功能是什麼？**  
+它允許以程式設計方式建立、修改和儲存 Excel 電子表格。
+
+**如何有效處理大型資料集？**  
+使用流和批次操作來有效地管理記憶體使用情況。
+
+**Aspose.Cells 可以免費使用嗎？**  
+有試用版可用，但商業使用需要許可證。
 
 ## 資源
 - [Aspose.Cells文檔](https://reference.aspose.com/cells/net/)

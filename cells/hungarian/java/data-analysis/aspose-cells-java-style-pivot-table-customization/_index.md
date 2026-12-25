@@ -157,16 +157,22 @@ wb.save(outDir + "/ModifyPivotTableQuickStyle_out.xlsx");
 Az útmutató követésével megtanultad, hogyan javíthatod Excel-jelentéseidet az Aspose.Cells for Java segítségével. Ezek a technikák világosabbá és vizuálisan vonzóbbá teszik az adatprezentációidat, ezáltal informatívabbá és professzionálisabbá téve azokat.
 **Következő lépések:** Kísérletezz ezen stílusok saját projektjeidbe való integrálásával, vagy bővítsd a funkcionalitást az Aspose.Cells könyvtárban elérhető további testreszabási lehetőségekkel.
 ## GYIK szekció
-1. **Hogyan tudom a betűméretet a színnel együtt módosítani?**
-   - Használd `style.getFont().setSize(int size)` a betűméret módosításához a színek beállítása mellett.
-2. **Alkalmazhatom ezeket a stílusokat egyszerre több pivot táblázatra?**
-   - Igen, végigmehet az összes kimutatástáblán egy munkalapon, és programozottan alkalmazhatja a kívánt stílust.
-3. **Milyen bevált gyakorlatok vannak nagyméretű Excel-fájlok Aspose.Cells segítségével történő kezelésére?**
-   - Csak a szükséges adatokat töltsd be a memóriába, használj folyamatos átviteli API-kat, ha elérhetők, és rendszeresen töröld a nem használt objektumokat.
-4. **Lehetséges formázott Excel fájlokat PDF-be vagy képekbe exportálni?**
-   - Az Aspose.Cells természetesen támogatja a formázott dokumentumok közvetlen exportálását PDF és képfájlokba.
-5. **Automatizálhatom a formázást kötegelt folyamatokban?**
-   - Igen, a stílusok több fájlon keresztüli szkriptelése hatékony az Aspose.Cells segítségével, növelve a termelékenységet.
+
+**Hogyan tudom a betűméretet a színnel együtt módosítani?**  
+Használd `style.getFont().setSize(int size)` a betűméret módosításához a színek beállítása mellett.
+
+**Alkalmazhatom ezeket a stílusokat egyszerre több pivot táblázatra?**  
+Igen, végigmehet az összes kimutatástáblán egy munkalapon, és programozottan alkalmazhatja a kívánt stílust.
+
+**Milyen bevált gyakorlatok vannak nagyméretű Excel-fájlok Aspose.Cells segítségével történő kezelésére?**  
+Csak a szükséges adatokat töltsd be a memóriába, használj folyamatos átviteli API-kat, ha elérhetők, és rendszeresen töröld a nem használt objektumokat.
+
+**Lehetséges formázott Excel fájlokat PDF-be vagy képekbe exportálni?**  
+Az Aspose.Cells természetesen támogatja a formázott dokumentumok közvetlen exportálását PDF és képfájlokba.
+
+**Automatizálhatom a formázást kötegelt folyamatokban?**  
+Igen, a stílusok több fájlon keresztüli szkriptelése hatékony az Aspose.Cells segítségével, növelve a termelékenységet.
+
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)
 - [Aspose.Cells letöltése Java-hoz](https://releases.aspose.com/cells/java)

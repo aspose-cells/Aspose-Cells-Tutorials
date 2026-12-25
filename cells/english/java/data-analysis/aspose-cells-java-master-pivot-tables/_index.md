@@ -154,16 +154,20 @@ Explore other features of Aspose.Cells like chart creation, formula calculations
 
 ## FAQ Section
 
-1. **How do I integrate Aspose.Cells in a Spring Boot application?**
-   - Add the dependency to your `pom.xml` and configure it within your service layer.
-2. **Can Aspose.Cells handle large files efficiently?**
-   - Yes, with proper memory management and streaming APIs, it can process large datasets effectively.
-3. **What are some common issues when modifying pivot tables?**
-   - Ensure data fields exist before applying functions; check for correct indices to avoid errors.
-4. **Is there a way to automate Excel report generation daily?**
-   - Schedule tasks using cron jobs or similar tools, integrating Aspose.Cells within these scripts.
-5. **How do I get support if I encounter issues with Aspose.Cells?**
-   - Visit the [Aspose forum](https://forum.aspose.com/c/cells/9) for community assistance and official support.
+**How do I integrate Aspose.Cells in a Spring Boot application?**  
+Add the dependency to your `pom.xml` and configure it within your service layer.
+
+**Can Aspose.Cells handle large files efficiently?**  
+Yes, with proper memory management and streaming APIs, it can process large datasets effectively.
+
+**What are some common issues when modifying pivot tables?**  
+Ensure data fields exist before applying functions; check for correct indices to avoid errors.
+
+**Is there a way to automate Excel report generation daily?**  
+Schedule tasks using cron jobs or similar tools, integrating Aspose.Cells within these scripts.
+
+**How do I get support if I encounter issues with Aspose.Cells?**  
+Visit the [Aspose forum](https://forum.aspose.com/c/cells/9) for community assistance and official support.
 
 ## Resources
 - **Documentation:** [Aspose.Cells Java Reference](https://reference.aspose.com/cells/java/)

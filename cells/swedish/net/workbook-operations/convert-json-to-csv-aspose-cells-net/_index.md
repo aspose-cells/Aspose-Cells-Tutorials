@@ -169,20 +169,20 @@ Experimentera med olika `JsonLayoutOptions` konfigurationer för att se hur de p
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Cells?**
-   - Det är ett omfattande bibliotek för att arbeta med Excel-kalkylblad i .NET, inklusive datakonverteringsuppgifter som JSON till CSV.
+**Vad är Aspose.Cells?**  
+Det är ett omfattande bibliotek för att arbeta med Excel-kalkylblad i .NET, inklusive datakonverteringsuppgifter som JSON till CSV.
 
-2. **Kan jag konvertera stora JSON-filer effektivt?**
-   - Ja, genom att bearbeta i segment och använda effektiva minneshanteringstekniker.
+**Kan jag konvertera stora JSON-filer effektivt?**  
+Ja, genom att bearbeta i segment och använda effektiva minneshanteringstekniker.
 
-3. **Finns det stöd för kapslade JSON-strukturer?**
-   - Aspose.Cells hanterar komplexa, kapslade strukturer bra och plattar ut dem på lämpligt sätt under konverteringen.
+**Finns det stöd för kapslade JSON-strukturer?**  
+Aspose.Cells hanterar komplexa, kapslade strukturer bra och plattar ut dem på lämpligt sätt under konverteringen.
 
-4. **Hur kan jag hantera olika datatyper under konvertering?**
-   - Använda `JsonLayoutOptions` för att ange hur numeriska, datum- och andra specialformat ska hanteras.
+**Hur kan jag hantera olika datatyper under konvertering?**  
+Använda `JsonLayoutOptions` för att ange hur numeriska, datum- och andra specialformat ska hanteras.
 
-5. **Vad händer om min CSV-utdata behöver specifik formatering?**
-   - Anpassa CSV-formatet genom att justera Aspose.Cells sparalternativ eller efterbehandla den resulterande filen.
+**Vad händer om min CSV-utdata behöver specifik formatering?**  
+Anpassa CSV-formatet genom att justera Aspose.Cells sparalternativ eller efterbehandla den resulterande filen.
 
 ## Resurser
 

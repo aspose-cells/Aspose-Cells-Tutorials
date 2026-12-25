@@ -139,20 +139,20 @@ Al dominar estas funciones de Aspose.Cells .NET con Java, podrá mejorar su capa
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo manejo las excepciones al eliminar una hoja de cálculo?**
-   - Envuelva su código en bloques try-catch para manejar errores con elegancia y proporcionar mensajes informativos.
-   
-2. **¿Puedo usar Aspose.Cells con archivos grandes de Excel?**
-   - Sí, administra eficientemente el uso de la memoria, pero considere dividir archivos muy grandes si es necesario.
+**¿Cómo manejo las excepciones al eliminar una hoja de cálculo?**  
+Envuelva su código en bloques try-catch para manejar errores con elegancia y proporcionar mensajes informativos.
 
-3. **¿Cuáles son los beneficios de utilizar flujos de archivos con Aspose.Cells?**
-   - Los flujos permiten un manejo eficiente de datos sin cargar archivos completos en la memoria, lo que reduce el consumo de recursos.
-   
-4. **¿Aspose.Cells es adecuado para todas las versiones de Excel?**
-   - Sí, admite una amplia gama de formatos de Excel, lo que garantiza la compatibilidad entre diferentes versiones.
+**¿Puedo usar Aspose.Cells con archivos grandes de Excel?**  
+Sí, administra eficientemente el uso de la memoria, pero considere dividir archivos muy grandes si es necesario.
 
-5. **¿Cómo puedo obtener ayuda si encuentro problemas?**
-   - Visita el [Foro de Aspose](https://forum.aspose.com/c/cells/9) para apoyo comunitario y profesional.
+**¿Cuáles son los beneficios de utilizar flujos de archivos con Aspose.Cells?**  
+Los flujos permiten un manejo eficiente de datos sin cargar archivos completos en la memoria, lo que reduce el consumo de recursos.
+
+**¿Aspose.Cells es adecuado para todas las versiones de Excel?**  
+Sí, admite una amplia gama de formatos de Excel, lo que garantiza la compatibilidad entre diferentes versiones.
+
+**¿Cómo puedo obtener ayuda si encuentro problemas?**  
+Visita el [Foro de Aspose](https://forum.aspose.com/c/cells/9) para apoyo comunitario y profesional.
 
 ## Recursos
 

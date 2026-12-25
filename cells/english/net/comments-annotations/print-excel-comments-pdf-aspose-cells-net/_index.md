@@ -119,20 +119,21 @@ By following this guide, you've learned how to print comments from an Excel work
 **Next Steps**: Explore additional features of Aspose.Cells like data manipulation or chart generation to further enrich your applications.
 
 ## FAQ Section
-1. **How do I install Aspose.Cells for .NET on my system?**
-   - Use either the .NET CLI or Package Manager as shown above.
 
-2. **Can I print comments within the sheet instead of at the end?**
-   - Yes, use `PrintCommentsType.PrintInPlace` to achieve this effect.
+**How do I install Aspose.Cells for .NET on my system?**  
+Use either the .NET CLI or Package Manager as shown above.
 
-3. **Is Aspose.Cells free to use?**
-   - A trial is available, but a license is needed for extended use.
+**Can I print comments within the sheet instead of at the end?**  
+Yes, use `PrintCommentsType.PrintInPlace` to achieve this effect.
 
-4. **What file formats can I export from Excel using Aspose.Cells?**
-   - It supports multiple formats including PDF, XLSX, CSV, and more.
+**Is Aspose.Cells free to use?**  
+A trial is available, but a license is needed for extended use.
 
-5. **Where can I find support if I encounter issues?**
-   - Visit the official Aspose forum for community and professional support.
+**What file formats can I export from Excel using Aspose.Cells?**  
+It supports multiple formats including PDF, XLSX, CSV, and more.
+
+**Where can I find support if I encounter issues?**  
+Visit the official Aspose forum for community and professional support.
 
 ## Resources
 - [Aspose.Cells Documentation](https://reference.aspose.com/cells/net/)

@@ -177,16 +177,21 @@ Aspose.Cells 可以整合到 Web 應用程式、桌面軟體和自動文件處�
 **號召性用語**：嘗試在您的下一個專案中實施此解決方案，並體驗紙張尺寸客製化的無縫整合！
 
 ## 常見問題部分
-1. **什麼是 Aspose.Cells？**
-   - 以程式設計方式管理 Excel 檔案的函式庫，提供進階操作功能。
-2. **我可以設定這裡未列出的自訂紙張尺寸嗎？**
-   - 是的，透過使用 `CustomPaperSize` 在 `PageSetup`。
-3. **如何有效率地處理大型工作簿？**
-   - 僅載入必要的工作表並利用 Aspose 的記憶體管理功能。
-4. **使用 Aspose.Cells for .NET 有哪些好處？**
-   - 它簡化了 Excel 文件操作，支援多種格式並確保高效能。
-5. **在哪裡可以找到有關 Aspose.Cells 的更多文件？**
-   - 訪問 [Aspose.Cells文檔](https://reference.aspose.com/cells/net/) 以獲得全面的指南和範例。
+
+**什麼是 Aspose.Cells？**  
+以程式設計方式管理 Excel 檔案的函式庫，提供進階操作功能。
+
+**我可以設定這裡未列出的自訂紙張尺寸嗎？**  
+是的，透過使用 `CustomPaperSize` 在 `PageSetup`。
+
+**如何有效率地處理大型工作簿？**  
+僅載入必要的工作表並利用 Aspose 的記憶體管理功能。
+
+**使用 Aspose.Cells for .NET 有哪些好處？**  
+它簡化了 Excel 文件操作，支援多種格式並確保高效能。
+
+**在哪裡可以找到有關 Aspose.Cells 的更多文件？**  
+訪問 [Aspose.Cells文檔](https://reference.aspose.com/cells/net/) 以獲得全面的指南和範例。
 
 ## 資源
 - **文件**： [Aspose.Cells .NET參考](https://reference.aspose.com/cells/net/)

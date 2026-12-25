@@ -169,20 +169,20 @@ En este tutorial, exploramos cómo verificar la contraseña de archivos de Excel
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Cells para .NET?**
-   - Es una potente biblioteca que permite a los desarrolladores administrar archivos de Excel mediante programación en aplicaciones .NET.
+**¿Qué es Aspose.Cells para .NET?**  
+Es una potente biblioteca que permite a los desarrolladores administrar archivos de Excel mediante programación en aplicaciones .NET.
 
-2. **¿Puedo utilizar Aspose.Cells con cualquier versión de .NET?**
-   - Sí, es compatible con las versiones .NET Framework y .NET Core a partir de la 4.5.
+**¿Puedo utilizar Aspose.Cells con cualquier versión de .NET?**  
+Sí, es compatible con las versiones .NET Framework y .NET Core a partir de la 4.5.
 
-3. **¿Cómo manejo las excepciones al verificar contraseñas?**
-   - Utilice bloques try-catch para gestionar con elegancia errores como rutas incorrectas o contraseñas no válidas.
+**¿Cómo manejo las excepciones al verificar contraseñas?**  
+Utilice bloques try-catch para gestionar con elegancia errores como rutas incorrectas o contraseñas no válidas.
 
-4. **¿Cuáles son algunos problemas comunes con la gestión del flujo de archivos?**
-   - No cerrar los flujos correctamente puede provocar fugas de recursos y corrupción de datos.
+**¿Cuáles son algunos problemas comunes con la gestión del flujo de archivos?**  
+No cerrar los flujos correctamente puede provocar fugas de recursos y corrupción de datos.
 
-5. **¿Existe un límite en el tamaño de los archivos de Excel que puedo procesar?**
-   - Si bien Aspose.Cells admite archivos grandes, el rendimiento puede variar según los recursos del sistema.
+**¿Existe un límite en el tamaño de los archivos de Excel que puedo procesar?**  
+Si bien Aspose.Cells admite archivos grandes, el rendimiento puede variar según los recursos del sistema.
 
 ## Recursos
 

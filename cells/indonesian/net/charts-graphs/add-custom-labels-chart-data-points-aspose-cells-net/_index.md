@@ -162,20 +162,21 @@ Anda kini telah mempelajari cara menambahkan label khusus ke titik data dalam ra
 Cobalah menerapkan solusi ini dalam proyek Anda dan bereksperimen dengan berbagai jenis dan konfigurasi bagan!
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells .NET-hez?**  
-   Ini adalah pustaka yang memungkinkan pengembang untuk bekerja dengan berkas Excel secara terprogram, menawarkan fitur-fitur seperti membaca, menulis, dan memodifikasi lembar kerja.
 
-2. **Bisakah saya menambahkan label ke semua jenis bagan di Aspose.Cells?**  
-   Ya, Anda dapat menyesuaikan label titik data dalam berbagai jenis bagan, termasuk bagan batang, garis, pai, dan sebar.
+**Mi az Aspose.Cells .NET-hez?**  
+Ini adalah pustaka yang memungkinkan pengembang untuk bekerja dengan berkas Excel secara terprogram, menawarkan fitur-fitur seperti membaca, menulis, dan memodifikasi lembar kerja.
 
-3. **Bagaimana cara menangani kumpulan data besar saat menambahkan label khusus?**  
-   Optimalkan kinerja dengan memproses data secara efisien dan menggunakan fitur Aspose.Cells yang dirancang untuk menangani file besar.
+**Bisakah saya menambahkan label ke semua jenis bagan di Aspose.Cells?**  
+Ya, Anda dapat menyesuaikan label titik data dalam berbagai jenis bagan, termasuk bagan batang, garis, pai, dan sebar.
 
-4. **Apakah ada batasan jumlah label khusus yang dapat saya tambahkan?**  
-   Tidak ada batasan yang jelas, tetapi Anda harus memperhatikan batasan baris dan sel Excel saat menangani kumpulan data yang luas.
+**Bagaimana cara menangani kumpulan data besar saat menambahkan label khusus?**  
+Optimalkan kinerja dengan memproses data secara efisien dan menggunakan fitur Aspose.Cells yang dirancang untuk menangani file besar.
 
-5. **Bisakah saya mengubah format label di Aspose.Cells?**  
-   Ya, Aspose.Cells menyediakan opsi untuk memodifikasi font, warna, dan posisi label agar sesuai dengan kebutuhan gaya Anda.
+**Apakah ada batasan jumlah label khusus yang dapat saya tambahkan?**  
+Tidak ada batasan yang jelas, tetapi Anda harus memperhatikan batasan baris dan sel Excel saat menangani kumpulan data yang luas.
+
+**Bisakah saya mengubah format label di Aspose.Cells?**  
+Ya, Aspose.Cells menyediakan opsi untuk memodifikasi font, warna, dan posisi label agar sesuai dengan kebutuhan gaya Anda.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/net/)

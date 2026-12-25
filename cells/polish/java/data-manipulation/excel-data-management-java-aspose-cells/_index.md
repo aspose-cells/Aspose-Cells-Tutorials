@@ -149,16 +149,21 @@ Dzięki temu przewodnikowi nauczyłeś się, jak ładować i iterować skoroszyt
 Gotowy przejąć kontrolę nad swoimi danymi w Excelu? Zanurz się głębiej w Aspose.Cells, eksplorując [oficjalna dokumentacja](https://reference.aspose.com/cells/java/).
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.Cells dla Java?**  
-   Potężna biblioteka umożliwiająca programowe zarządzanie plikami Excel w aplikacjach Java.
-2. **Jak zainstalować Aspose.Cells?**  
-   Użyj zależności Maven lub Gradle, jak pokazano powyżej, i upewnij się, że masz prawidłową wersję.
-3. **Czy mogę używać Aspose.Cells bez licencji?**  
-   Tak, ale z ograniczeniami. Rozważ złożenie wniosku o tymczasową licencję, aby odblokować pełne funkcje.
-4. **W jaki sposób mogę iterować tylko po komórkach, które nie są puste?**  
-   Używać `getMaxDataRow` I `getMaxDataColumn` metody ograniczania pętli.
-5. **Jakie są najlepsze praktyki w zakresie wydajności?**  
-   Kluczowe znaczenie mają efektywne zarządzanie pamięcią, przetwarzanie wsadowe i zoptymalizowana iteracja.
+
+**Czym jest Aspose.Cells dla Java?**  
+Potężna biblioteka umożliwiająca programowe zarządzanie plikami Excel w aplikacjach Java.
+
+**Jak zainstalować Aspose.Cells?**  
+Użyj zależności Maven lub Gradle, jak pokazano powyżej, i upewnij się, że masz prawidłową wersję.
+
+**Czy mogę używać Aspose.Cells bez licencji?**  
+Tak, ale z ograniczeniami. Rozważ złożenie wniosku o tymczasową licencję, aby odblokować pełne funkcje.
+
+**W jaki sposób mogę iterować tylko po komórkach, które nie są puste?**  
+Używać `getMaxDataRow` I `getMaxDataColumn` metody ograniczania pętli.
+
+**Jakie są najlepsze praktyki w zakresie wydajności?**  
+Kluczowe znaczenie mają efektywne zarządzanie pamięcią, przetwarzanie wsadowe i zoptymalizowana iteracja.
 
 ## Zasoby
 - **Dokumentacja:** [Dokumentacja Aspose.Cells Java](https://reference.aspose.com/cells/java/)

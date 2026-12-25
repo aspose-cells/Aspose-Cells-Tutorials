@@ -188,20 +188,20 @@ In this tutorial, you've learned how to leverage Aspose.Cells for Java to export
 
 ## FAQ Section
 
-1. **How do I install Aspose.Cells for a different project type?**
-   - Refer to the Maven/Gradle setup guides and adjust according to your build tool.
+**How do I install Aspose.Cells for a different project type?**  
+Refer to the Maven/Gradle setup guides and adjust according to your build tool.
 
-2. **Can I export data bars to formats other than PNG?**
-   - Yes, modify `ImageOrPrintOptions` to use other supported image types like JPEG or BMP.
+**Can I export data bars to formats other than PNG?**  
+Yes, modify `ImageOrPrintOptions` to use other supported image types like JPEG or BMP.
 
-3. **What are some alternatives if Aspose.Cells is too expensive?**
-   - Consider open-source libraries like Apache POI for basic Excel manipulation needs.
+**What are some alternatives if Aspose.Cells is too expensive?**  
+Consider open-source libraries like Apache POI for basic Excel manipulation needs.
 
-4. **How do I troubleshoot issues with data bar visibility?**
-   - Ensure the cell range specified for conditional formatting aligns correctly and contains numeric values.
+**How do I troubleshoot issues with data bar visibility?**  
+Ensure the cell range specified for conditional formatting aligns correctly and contains numeric values.
 
-5. **Can I apply multiple types of conditional formatting?**
-   - Absolutely, Aspose.Cells supports stacking different formats on the same cell or range.
+**Can I apply multiple types of conditional formatting?**  
+Absolutely, Aspose.Cells supports stacking different formats on the same cell or range.
 
 ## Resources
 

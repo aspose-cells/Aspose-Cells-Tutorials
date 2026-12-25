@@ -129,16 +129,21 @@ Aspose.Cells for Java의 강력한 기능을 활용하여 Excel 통합 문서를
 더 자세히 알아보려면 Aspose.Cells가 제공하는 고급 기능을 살펴보세요.
 
 ## FAQ 섹션
-1. **Java에서 Aspose.Cells를 사용하기 위한 시스템 요구 사항은 무엇입니까?**
-   - JDK 8 이상 및 IntelliJ IDEA 또는 Eclipse와 같은 최신 IDE.
-2. **Java용 Aspose.Cells의 무료 평가판을 어떻게 받을 수 있나요?**
-   - 에서 직접 다운로드하세요 [Aspose의 릴리스 페이지](https://releases.aspose.com/cells/java/).
-3. **Aspose.Cells는 대용량 Excel 파일을 효율적으로 처리할 수 있나요?**
-   - 네, 하지만 메모리 사용량을 모니터링하고 코드 경로를 최적화하는 것이 중요합니다.
-4. **Aspose.Cells를 사용하여 Excel을 어떤 형식으로 변환할 수 있나요?**
-   - CSV 외에도 XLSX, PDF, HTML 등으로 저장할 수 있습니다.
-5. **CSV로 저장할 때 빈 행과 열을 어떻게 처리합니까?**
-   - 사용 `TxtSaveOptions` ~와 함께 `setTrimLeadingBlankRowAndColumn(true)` 트리밍 옵션에 대해.
+
+**Java에서 Aspose.Cells를 사용하기 위한 시스템 요구 사항은 무엇입니까?**  
+JDK 8 이상 및 IntelliJ IDEA 또는 Eclipse와 같은 최신 IDE.
+
+**Java용 Aspose.Cells의 무료 평가판을 어떻게 받을 수 있나요?**  
+에서 직접 다운로드하세요 [Aspose의 릴리스 페이지](https://releases.aspose.com/cells/java/).
+
+**Aspose.Cells는 대용량 Excel 파일을 효율적으로 처리할 수 있나요?**  
+네, 하지만 메모리 사용량을 모니터링하고 코드 경로를 최적화하는 것이 중요합니다.
+
+**Aspose.Cells를 사용하여 Excel을 어떤 형식으로 변환할 수 있나요?**  
+CSV 외에도 XLSX, PDF, HTML 등으로 저장할 수 있습니다.
+
+**CSV로 저장할 때 빈 행과 열을 어떻게 처리합니까?**  
+사용 `TxtSaveOptions` ~와 함께 `setTrimLeadingBlankRowAndColumn(true)` 트리밍 옵션에 대해.
 
 ## 자원
 - [선적 서류 비치](https://reference.aspose.com/cells/java/)

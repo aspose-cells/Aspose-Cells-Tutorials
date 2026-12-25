@@ -123,19 +123,19 @@ System.out.println("Cell A1 Value: " + cellValue);
 
 ## 常見問題部分
 
-1. **我可以免費使用 Aspose.Cells 嗎？**
-   - 是的，您可以獲得臨時許可證或在試用期內嘗試有限制的庫。
+**我可以免費使用 Aspose.Cells 嗎？**  
+是的，您可以獲得臨時許可證或在試用期內嘗試有限制的庫。
 
-2. **Aspose.Cells 支援哪些 Excel 格式？**
-   - 它支援.xls和.xlsx檔案等。
+**Aspose.Cells 支援哪些 Excel 格式？**  
+它支援.xls和.xlsx檔案等。
 
-3. **如何有效處理大型資料集？**
-   - 使用流來有效地管理記憶體使用。
+**如何有效處理大型資料集？**  
+使用流來有效地管理記憶體使用。
 
-4. **Aspose.Cells 是否與所有 Java 版本相容？**
-   - 它最適合與 JDK 8 或更高版本配合使用。
+**Aspose.Cells 是否與所有 Java 版本相容？**  
+它最適合與 JDK 8 或更高版本配合使用。
 
-5. **如果我的 Excel 檔案受密碼保護怎麼辦？**
-   - Aspose.Cells 可以使用適當的方法呼叫來解鎖檔案。
+**如果我的 Excel 檔案受密碼保護怎麼辦？**  
+Aspose.Cells 可以使用適當的方法呼叫來解鎖檔案。
 
 有關詳細信息，請參閱 [Aspose 文檔](https://reference.aspose.com/cells/java/) 並探索其他資源來擴展您對這個強大圖書館的理解。

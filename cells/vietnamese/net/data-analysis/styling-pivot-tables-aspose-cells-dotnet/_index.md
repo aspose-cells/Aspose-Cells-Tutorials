@@ -154,20 +154,20 @@ Hãy thử triển khai giải pháp này vào dự án tiếp theo của bạn 
 
 ## Phần Câu hỏi thường gặp (H2)
 
-1. **Làm thế nào để áp dụng định dạng có điều kiện?**
-   - Định dạng có điều kiện có thể được áp dụng bằng các phương pháp tích hợp của Aspose.Cells để đánh giá các điều kiện một cách động.
+**Làm thế nào để áp dụng định dạng có điều kiện?**  
+Định dạng có điều kiện có thể được áp dụng bằng các phương pháp tích hợp của Aspose.Cells để đánh giá các điều kiện một cách động.
 
-2. **Tôi có thể định dạng nhiều bảng trục cùng lúc không?**
-   - Có, lặp lại tất cả các bảng tổng hợp trong một bảng tính và áp dụng các kiểu khi cần.
+**Tôi có thể định dạng nhiều bảng trục cùng lúc không?**  
+Có, lặp lại tất cả các bảng tổng hợp trong một bảng tính và áp dụng các kiểu khi cần.
 
-3. **Lợi ích của việc sử dụng Aspose.Cells để tạo kiểu cho bảng trục là gì?**
-   - Cung cấp hỗ trợ API mạnh mẽ, tích hợp liền mạch với các ứng dụng .NET và cung cấp nhiều tùy chọn tùy chỉnh.
+**Lợi ích của việc sử dụng Aspose.Cells để tạo kiểu cho bảng trục là gì?**  
+Cung cấp hỗ trợ API mạnh mẽ, tích hợp liền mạch với các ứng dụng .NET và cung cấp nhiều tùy chọn tùy chỉnh.
 
-4. **Có thể thay đổi phông chữ hoặc đường viền ô không?**
-   - Chắc chắn rồi! Tùy chỉnh các thuộc tính phông chữ và kiểu đường viền bằng cách sử dụng `Font` Và `Borders` các lớp trong Aspose.Cells.
+**Có thể thay đổi phông chữ hoặc đường viền ô không?**  
+Chắc chắn rồi! Tùy chỉnh các thuộc tính phông chữ và kiểu đường viền bằng cách sử dụng `Font` Và `Borders` các lớp trong Aspose.Cells.
 
-5. **Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả?**
-   - Sử dụng các kỹ thuật quản lý bộ nhớ được tối ưu hóa của Aspose, chẳng hạn như xử lý dữ liệu trực tuyến cho các tệp rất lớn.
+**Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả?**  
+Sử dụng các kỹ thuật quản lý bộ nhớ được tối ưu hóa của Aspose, chẳng hạn như xử lý dữ liệu trực tuyến cho các tệp rất lớn.
 
 ## Tài nguyên
 

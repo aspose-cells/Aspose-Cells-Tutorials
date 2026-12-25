@@ -137,16 +137,21 @@ Door deze handleiding te volgen, hebt u geleerd hoe u aangepaste getalnotaties k
 **Volgende stappen**Experimenteer met andere opmaakopties die beschikbaar zijn in Aspose.Cells, zoals voorwaardelijke opmaak of grafiekverbeteringen.
 
 ## FAQ-sectie
-1. **Hoe verkrijg ik een tijdelijke licentie voor Aspose.Cells?**
-   - Solliciteer bij de [Tijdelijke licentiepagina](https://purchase.aspose.com/temporary-license/).
-2. **Welke formaten worden ondersteund voor aangepaste getalstijlen in Aspose.Cells?**
-   - Datum, percentage, valuta en meer, met behulp van standaard Excel-opmaakreeksen.
-3. **Kan ik Aspose.Cells gebruiken met andere .NET-talen zoals VB.NET?**
-   - Ja, de bibliotheek is compatibel met alle door .NET ondersteunde talen.
-4. **Wat moet ik doen als mijn opgemaakte getallen niet correct worden weergegeven?**
-   - Controleer uw aangepaste getalnotatie op typefouten en syntaxisfouten.
-5. **Waar kan ik meer voorbeelden vinden van het gebruik van Aspose.Cells?**
-   - Ontdek gedetailleerde documentatie en voorbeeldcodes op [Aspose-documentatie](https://reference.aspose.com/cells/net/).
+
+**Hoe verkrijg ik een tijdelijke licentie voor Aspose.Cells?**  
+Solliciteer bij de [Tijdelijke licentiepagina](https://purchase.aspose.com/temporary-license/).
+
+**Welke formaten worden ondersteund voor aangepaste getalstijlen in Aspose.Cells?**  
+Datum, percentage, valuta en meer, met behulp van standaard Excel-opmaakreeksen.
+
+**Kan ik Aspose.Cells gebruiken met andere .NET-talen zoals VB.NET?**  
+Ja, de bibliotheek is compatibel met alle door .NET ondersteunde talen.
+
+**Wat moet ik doen als mijn opgemaakte getallen niet correct worden weergegeven?**  
+Controleer uw aangepaste getalnotatie op typefouten en syntaxisfouten.
+
+**Waar kan ik meer voorbeelden vinden van het gebruik van Aspose.Cells?**  
+Ontdek gedetailleerde documentatie en voorbeeldcodes op [Aspose-documentatie](https://reference.aspose.com/cells/net/).
 
 ## Bronnen
 - [Aspose.Cells voor .NET-documentatie](https://reference.aspose.com/cells/net/)

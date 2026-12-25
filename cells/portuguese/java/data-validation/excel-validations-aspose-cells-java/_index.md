@@ -122,16 +122,22 @@ Você aprendeu a carregar pastas de trabalho do Excel, acessar planilhas, gerenc
 - Experimente diferentes regras de validação para entender seu impacto na integridade dos dados.
 **Chamada para ação:** Experimente implementar essas soluções em seus projetos para otimizar suas tarefas do Excel!
 ## Seção de perguntas frequentes
-1. **O que é Aspose.Cells para Java?**
-   - É uma biblioteca que permite que aplicativos Java leiam, gravem e manipulem arquivos do Excel programaticamente.
-2. **Posso usar o Aspose.Cells com pastas de trabalho grandes?**
-   - Sim, mas considere otimizações de desempenho, como carregar apenas planilhas necessárias e gerenciamento eficiente de memória.
-3. **Como aplico múltiplas validações a uma única área de célula?**
-   - Acesse diferentes objetos de validação dentro da planilha `Validations` coleção e configurá-los conforme necessário.
-4. **Quais tipos de arquivos Excel são suportados pelo Aspose.Cells para Java?**
-   - Ele suporta vários formatos, incluindo XLSX, XLSM, CSV e mais.
-5. **Existe uma maneira de automatizar atualizações de validação em várias pastas de trabalho?**
-   - Sim, crie um script dessas operações na lógica do seu aplicativo para aplicá-las em massa.
+
+**O que é Aspose.Cells para Java?**  
+É uma biblioteca que permite que aplicativos Java leiam, gravem e manipulem arquivos do Excel programaticamente.
+
+**Posso usar o Aspose.Cells com pastas de trabalho grandes?**  
+Sim, mas considere otimizações de desempenho, como carregar apenas planilhas necessárias e gerenciamento eficiente de memória.
+
+**Como aplico múltiplas validações a uma única área de célula?**  
+Acesse diferentes objetos de validação dentro da planilha `Validations` coleção e configurá-los conforme necessário.
+
+**Quais tipos de arquivos Excel são suportados pelo Aspose.Cells para Java?**  
+Ele suporta vários formatos, incluindo XLSX, XLSM, CSV e mais.
+
+**Existe uma maneira de automatizar atualizações de validação em várias pastas de trabalho?**  
+Sim, crie um script dessas operações na lógica do seu aplicativo para aplicá-las em massa.
+
 ## Recursos
 - **Documentação:** [Documentação do Aspose.Cells para Java](https://reference.aspose.com/cells/java/)
 - **Biblioteca de downloads:** [Downloads do Aspose.Cells](https://releases.aspose.com/cells/java/)

@@ -138,20 +138,20 @@ Bây giờ bạn đã biết cách sao chép hiệu quả các hàng trong Excel
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Cells dành cho .NET là gì?**
-   - Đây là thư viện mạnh mẽ để thao tác với tệp Excel, cho phép tạo, sửa đổi và chuyển đổi bảng tính theo chương trình.
+**Aspose.Cells dành cho .NET là gì?**  
+Đây là thư viện mạnh mẽ để thao tác với tệp Excel, cho phép tạo, sửa đổi và chuyển đổi bảng tính theo chương trình.
 
-2. **Tôi có thể sao chép nhiều hơn một hàng cùng một lúc không?**
-   - Có, hãy điều chỉnh điều kiện vòng lặp để chỉ định nhiều hàng.
+**Tôi có thể sao chép nhiều hơn một hàng cùng một lúc không?**  
+Có, hãy điều chỉnh điều kiện vòng lặp để chỉ định nhiều hàng.
 
-3. **Tôi xử lý lỗi trong quá trình thực hiện như thế nào?**
-   - Triển khai các khối try-catch xung quanh mã của bạn để quản lý các ngoại lệ một cách khéo léo.
+**Tôi xử lý lỗi trong quá trình thực hiện như thế nào?**  
+Triển khai các khối try-catch xung quanh mã của bạn để quản lý các ngoại lệ một cách khéo léo.
 
-4. **Phương pháp này có phù hợp với các tệp Excel lớn không?**
-   - Aspose.Cells xử lý các tệp lớn một cách hiệu quả, nhưng luôn cân nhắc đến các biện pháp quản lý bộ nhớ.
+**Phương pháp này có phù hợp với các tệp Excel lớn không?**  
+Aspose.Cells xử lý các tệp lớn một cách hiệu quả, nhưng luôn cân nhắc đến các biện pháp quản lý bộ nhớ.
 
-5. **Tôi có thể tìm thêm tài nguyên về Aspose.Cells ở đâu?**
-   - Thăm nom [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/) và khám phá thêm thông qua diễn đàn hỗ trợ của họ.
+**Tôi có thể tìm thêm tài nguyên về Aspose.Cells ở đâu?**  
+Thăm nom [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/) và khám phá thêm thông qua diễn đàn hỗ trợ của họ.
 
 ## Tài nguyên
 

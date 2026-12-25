@@ -196,13 +196,18 @@ Az Aspose.Cells for Java ezen alapvető funkcióinak elsajátításával könnye
 Fedezze fel tovább az Aspose.Cells átfogó tárházát [dokumentáció](https://reference.aspose.com/cells/java/) vagy próbálja meg integrálni más Java rendszerekkel a jobb funkcionalitás érdekében.
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells Java-hoz?**
-   - Ez egy hatékony könyvtár Excel fájlok Java alkalmazásokban történő kezeléséhez, megkönnyítve az adatkezelést és az automatizálási feladatokat.
-2. **Hogyan állíthatok be nyomtatási címeket az Aspose.Cells használatával?**
-   - Használd a `PageSetup.setPrintTitleColumns()` és `setPrintTitleRows()` metódusok oszlopok és sorok nyomtatási címként való definiálására.
-3. **Az Aspose.Cells hatékonyan tudja kezelni a nagy Excel fájlokat?**
-   - Igen, megfelelő erőforrás-gazdálkodással és a memóriahasználatra vonatkozó legjobb gyakorlatok betartásával.
-4. **Milyen gyakori felhasználási esetei vannak az Aspose.Cells függvénynek Java-ban?**
-   - pénzügyi jelentéskészítés, az adatexportálás és a dinamikus sablongenerálás népszerű alkalmazások.
-5. **Hogyan tudom elhárítani az Aspose.Cells hibáit?**
-   - Forduljon a [hivatalos dokumentáció](https://reference.aspose.com/cells/java/) vagy kérjen támogatást a közösségi fórumokon.
+
+**Mi az Aspose.Cells Java-hoz?**  
+Ez egy hatékony könyvtár Excel fájlok Java alkalmazásokban történő kezeléséhez, megkönnyítve az adatkezelést és az automatizálási feladatokat.
+
+**Hogyan állíthatok be nyomtatási címeket az Aspose.Cells használatával?**  
+Használd a `PageSetup.setPrintTitleColumns()` és `setPrintTitleRows()` metódusok oszlopok és sorok nyomtatási címként való definiálására.
+
+**Az Aspose.Cells hatékonyan tudja kezelni a nagy Excel fájlokat?**  
+Igen, megfelelő erőforrás-gazdálkodással és a memóriahasználatra vonatkozó legjobb gyakorlatok betartásával.
+
+**Milyen gyakori felhasználási esetei vannak az Aspose.Cells függvénynek Java-ban?**  
+pénzügyi jelentéskészítés, az adatexportálás és a dinamikus sablongenerálás népszerű alkalmazások.
+
+**Hogyan tudom elhárítani az Aspose.Cells hibáit?**  
+Forduljon a [hivatalos dokumentáció](https://reference.aspose.com/cells/java/) vagy kérjen támogatást a közösségi fórumokon.

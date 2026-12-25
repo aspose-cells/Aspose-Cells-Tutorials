@@ -163,20 +163,20 @@ Prossimi passi? Sperimentare diverse configurazioni di linea e integrare queste 
 
 ## Sezione FAQ
 
-1. **Posso cambiare il colore delle punte delle frecce?**
-   - Sì, puoi personalizzare i colori sia della linea che della punta della freccia impostando `SolidFill.Color`.
+**Posso cambiare il colore delle punte delle frecce?**  
+Sì, puoi personalizzare i colori sia della linea che della punta della freccia impostando `SolidFill.Color`.
 
-2. **Come faccio ad aggiungere più linee con punte di freccia diverse?**
-   - Aggiungi ogni riga utilizzando il `worksheet.Shapes.AddLine` metodo, configurando le punte delle frecce singolarmente.
+**Come faccio ad aggiungere più linee con punte di freccia diverse?**  
+Aggiungi ogni riga utilizzando il `worksheet.Shapes.AddLine` metodo, configurando le punte delle frecce singolarmente.
 
-3. **Quali sono le best practice per la gestione della memoria in .NET quando si utilizza Aspose.Cells?**
-   - Smaltire gli oggetti e utilizzare operazioni efficienti sui file per ridurre al minimo l'utilizzo delle risorse.
+**Quali sono le best practice per la gestione della memoria in .NET quando si utilizza Aspose.Cells?**  
+Smaltire gli oggetti e utilizzare operazioni efficienti sui file per ridurre al minimo l'utilizzo delle risorse.
 
-4. **È possibile aggiungere altre forme insieme alle linee?**
-   - Assolutamente! Aspose.Cells supporta un'ampia gamma di forme, tra cui rettangoli, ellissi, ecc.
+**È possibile aggiungere altre forme insieme alle linee?**  
+Assolutamente! Aspose.Cells supporta un'ampia gamma di forme, tra cui rettangoli, ellissi, ecc.
 
-5. **Come posso ottenere una licenza temporanea a scopo di valutazione?**
-   - Visita il [Sito di Aspose](https://purchase.aspose.com/temporary-license/) per richiedere una licenza temporanea.
+**Come posso ottenere una licenza temporanea a scopo di valutazione?**  
+Visita il [Sito di Aspose](https://purchase.aspose.com/temporary-license/) per richiedere una licenza temporanea.
 
 ## Risorse
 

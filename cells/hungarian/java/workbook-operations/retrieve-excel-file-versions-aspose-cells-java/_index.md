@@ -212,9 +212,11 @@ Készen állsz arra, hogy elkezdd alkalmazni ezt a megoldást a projektjeidben? 
 
 ## GYIK szekció
 
-1. **Hogyan kezeljem a hibákat az Excel fájlverziók lekérésekor?**
-   - Biztosítsa a megfelelő kivételkezelést a munkafüzet tulajdonságaihoz hozzáférő kód körül.
-2. **Az Aspose.Cells for Java képes információkat lekérni jelszóval védett fájlokból?**
-   - Igen, használhatod `Workbook` egy `LoadOptions` objektum jelszavak megadásához.
-3. **Milyen gyakori buktatók merülhetnek fel az Excel különböző verzióival való munka során?**
-   - Ügyeljen a fájlformátum-specifikációk közötti eltérésekre a verziók között, például a VBA-projektek vagy makrók kezelésével kapcsolatban.
+**Hogyan kezeljem a hibákat az Excel fájlverziók lekérésekor?**  
+Biztosítsa a megfelelő kivételkezelést a munkafüzet tulajdonságaihoz hozzáférő kód körül.
+
+**Az Aspose.Cells for Java képes információkat lekérni jelszóval védett fájlokból?**  
+Igen, használhatod `Workbook` egy `LoadOptions` objektum jelszavak megadásához.
+
+**Milyen gyakori buktatók merülhetnek fel az Excel különböző verzióival való munka során?**  
+Ügyeljen a fájlformátum-specifikációk közötti eltérésekre a verziók között, például a VBA-projektek vagy makrók kezelésével kapcsolatban.

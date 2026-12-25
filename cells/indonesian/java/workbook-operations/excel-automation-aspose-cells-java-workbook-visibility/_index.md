@@ -195,20 +195,20 @@ Sekarang, Anda seharusnya sudah memiliki pemahaman yang kuat tentang cara membua
 
 ## GYIK szekció
 
-1. **Bagaimana cara memulai dengan Aspose.Cells untuk Java?**
-   - Mulailah dengan menambahkan perpustakaan ke proyek Anda melalui Maven atau Gradle dan jelajahi [Aspose dokumentáció](https://reference.aspose.com/cells/java/).
+**Bagaimana cara memulai dengan Aspose.Cells untuk Java?**  
+Mulailah dengan menambahkan perpustakaan ke proyek Anda melalui Maven atau Gradle dan jelajahi [Aspose dokumentáció](https://reference.aspose.com/cells/java/).
 
-2. **Dapatkah saya menggunakan Aspose.Cells dalam aplikasi komersial?**
-   - Ya, tetapi Anda harus membeli lisensi untuk penggunaan jangka panjang.
+**Dapatkah saya menggunakan Aspose.Cells dalam aplikasi komersial?**  
+Ya, tetapi Anda harus membeli lisensi untuk penggunaan jangka panjang.
 
-3. **Apa saja masalah umum saat menggunakan Aspose.Cells?**
-   - Masalah umum meliputi versi pustaka yang salah atau inisialisasi yang tidak tepat. Pastikan pengaturan Anda sesuai dengan panduan dokumentasi.
+**Apa saja masalah umum saat menggunakan Aspose.Cells?**  
+Masalah umum meliputi versi pustaka yang salah atau inisialisasi yang tidak tepat. Pastikan pengaturan Anda sesuai dengan panduan dokumentasi.
 
-4. **Bagaimana saya dapat mengoptimalkan kinerja dengan file Excel yang besar?**
-   - Memanfaatkan API streaming dan mengelola memori dengan membuang objek dengan benar.
+**Bagaimana saya dapat mengoptimalkan kinerja dengan file Excel yang besar?**  
+Memanfaatkan API streaming dan mengelola memori dengan membuang objek dengan benar.
 
-5. **Apakah ada dukungan yang tersedia untuk pemecahan masalah?**
-   - Aspose menawarkan [támogató fórum](https://forum.aspose.com/c/cells/9) tempat Anda dapat mengajukan pertanyaan dan mendapatkan bantuan dari komunitas dan pengembang.
+**Apakah ada dukungan yang tersedia untuk pemecahan masalah?**  
+Aspose menawarkan [támogató fórum](https://forum.aspose.com/c/cells/9) tempat Anda dapat mengajukan pertanyaan dan mendapatkan bantuan dari komunitas dan pengembang.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

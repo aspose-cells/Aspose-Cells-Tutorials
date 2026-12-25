@@ -169,20 +169,20 @@ Sẵn sàng để tìm hiểu sâu hơn? Hãy thử triển khai giải pháp v�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Cells dành cho .NET là gì?**
-   - Đây là một thư viện mạnh mẽ cho phép các nhà phát triển quản lý các tệp Excel theo chương trình trong các ứng dụng .NET.
+**Aspose.Cells dành cho .NET là gì?**  
+Đây là một thư viện mạnh mẽ cho phép các nhà phát triển quản lý các tệp Excel theo chương trình trong các ứng dụng .NET.
 
-2. **Tôi có thể sử dụng Aspose.Cells với bất kỳ phiên bản .NET nào không?**
-   - Có, nó hỗ trợ cả phiên bản .NET Framework và .NET Core bắt đầu từ 4.5.
+**Tôi có thể sử dụng Aspose.Cells với bất kỳ phiên bản .NET nào không?**  
+Có, nó hỗ trợ cả phiên bản .NET Framework và .NET Core bắt đầu từ 4.5.
 
-3. **Tôi phải xử lý các trường hợp ngoại lệ khi xác minh mật khẩu như thế nào?**
-   - Sử dụng khối try-catch để quản lý các lỗi như đường dẫn không chính xác hoặc mật khẩu không hợp lệ một cách khéo léo.
+**Tôi phải xử lý các trường hợp ngoại lệ khi xác minh mật khẩu như thế nào?**  
+Sử dụng khối try-catch để quản lý các lỗi như đường dẫn không chính xác hoặc mật khẩu không hợp lệ một cách khéo léo.
 
-4. **Một số vấn đề phổ biến khi quản lý luồng tập tin là gì?**
-   - Không đóng luồng đúng cách có thể dẫn đến rò rỉ tài nguyên và hỏng dữ liệu.
+**Một số vấn đề phổ biến khi quản lý luồng tập tin là gì?**  
+Không đóng luồng đúng cách có thể dẫn đến rò rỉ tài nguyên và hỏng dữ liệu.
 
-5. **Có giới hạn về kích thước tệp Excel mà tôi có thể xử lý không?**
-   - Mặc dù Aspose.Cells hỗ trợ các tệp lớn nhưng hiệu suất có thể thay đổi tùy theo tài nguyên hệ thống.
+**Có giới hạn về kích thước tệp Excel mà tôi có thể xử lý không?**  
+Mặc dù Aspose.Cells hỗ trợ các tệp lớn nhưng hiệu suất có thể thay đổi tùy theo tài nguyên hệ thống.
 
 ## Tài nguyên
 

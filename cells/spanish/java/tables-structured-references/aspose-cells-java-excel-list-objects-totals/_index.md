@@ -148,20 +148,20 @@ Los próximos pasos podrían incluir explorar funcionalidades adicionales de Asp
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Cells para Java?**
-   - Es una potente biblioteca que le permite administrar archivos de Excel mediante programación en aplicaciones Java.
+**¿Qué es Aspose.Cells para Java?**  
+Es una potente biblioteca que le permite administrar archivos de Excel mediante programación en aplicaciones Java.
 
-2. **¿Cómo manejo grandes conjuntos de datos con Aspose.Cells?**
-   - Aumente la asignación de memoria y utilice funciones de transmisión para mejorar el rendimiento.
+**¿Cómo manejo grandes conjuntos de datos con Aspose.Cells?**  
+Aumente la asignación de memoria y utilice funciones de transmisión para mejorar el rendimiento.
 
-3. **¿Puedo personalizar el método de cálculo total?**
-   - Sí, puede configurar varios cálculos como SUMA, PROMEDIO, etc., para diferentes columnas.
+**¿Puedo personalizar el método de cálculo total?**  
+Sí, puede configurar varios cálculos como SUMA, PROMEDIO, etc., para diferentes columnas.
 
-4. **¿Cuáles son algunos problemas comunes al configurar Aspose.Cells en mi proyecto?**
-   - Asegúrese de que las versiones y las rutas de las bibliotecas sean correctas; verifique si hay conflictos de dependencia.
+**¿Cuáles son algunos problemas comunes al configurar Aspose.Cells en mi proyecto?**  
+Asegúrese de que las versiones y las rutas de las bibliotecas sean correctas; verifique si hay conflictos de dependencia.
 
-5. **¿Dónde puedo encontrar más ejemplos de uso de objetos de lista con Aspose.Cells?**
-   - Visita el [Documentación de Java de Aspose.Cells](https://reference.aspose.com/cells/java/) para guías detalladas y muestras.
+**¿Dónde puedo encontrar más ejemplos de uso de objetos de lista con Aspose.Cells?**  
+Visita el [Documentación de Java de Aspose.Cells](https://reference.aspose.com/cells/java/) para guías detalladas y muestras.
 
 ## Recursos
 - **Documentación:** [Documentación de Java de Aspose.Cells](https://reference.aspose.com/cells/java/)

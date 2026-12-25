@@ -109,16 +109,21 @@ Dzięki temu samouczkowi nauczyłeś się, jak wykorzystać moc **Aspose.Cells J
 Kolejne kroki obejmują eksplorację bardziej zaawansowanych funkcji pakietu Aspose.Cells lub integrację go z innymi narzędziami w celu uzyskania kompleksowych rozwiązań dotyczących danych.
 
 ## Sekcja FAQ
-1. **Czy mogę używać Aspose.Cells bez licencji?**
-   - Tak, ale z ograniczeniami. Rozważ złożenie wniosku o tymczasową licencję na pełny dostęp.
-2. **Czy Aspose.Cells obsługuje wszystkie formaty Excela?**
-   - Po poprawnym skonfigurowaniu obsługuje większość popularnych formatów, takich jak XLSX i CSV.
-3. **Jak poradzić sobie z błędami podczas ładowania pliku?**
-   - Użyj bloków try-catch do zarządzania wyjątkami, takimi jak `FileNotFoundException`.
-4. **Czy Aspose.Cells można używać w środowisku chmurowym?**
-   - Tak, można go zintegrować z różnymi środowiskami, w tym AWS i Azure.
-5. **Jaki jest najlepszy sposób, aby dowiedzieć się więcej o funkcjach Aspose.Cells?**
-   - Odkryj ich [oficjalna dokumentacja](https://reference.aspose.com/cells/java/) aby uzyskać kompleksowe przewodniki i przykłady.
+
+**Czy mogę używać Aspose.Cells bez licencji?**  
+Tak, ale z ograniczeniami. Rozważ złożenie wniosku o tymczasową licencję na pełny dostęp.
+
+**Czy Aspose.Cells obsługuje wszystkie formaty Excela?**  
+Po poprawnym skonfigurowaniu obsługuje większość popularnych formatów, takich jak XLSX i CSV.
+
+**Jak poradzić sobie z błędami podczas ładowania pliku?**  
+Użyj bloków try-catch do zarządzania wyjątkami, takimi jak `FileNotFoundException`.
+
+**Czy Aspose.Cells można używać w środowisku chmurowym?**  
+Tak, można go zintegrować z różnymi środowiskami, w tym AWS i Azure.
+
+**Jaki jest najlepszy sposób, aby dowiedzieć się więcej o funkcjach Aspose.Cells?**  
+Odkryj ich [oficjalna dokumentacja](https://reference.aspose.com/cells/java/) aby uzyskać kompleksowe przewodniki i przykłady.
 
 ## Zasoby
 - **Dokumentacja:** Kompleksowe przewodniki są dostępne pod adresem [Dokumentacja Aspose Cells Java](https://reference.aspose.com/cells/java/).

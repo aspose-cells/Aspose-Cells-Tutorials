@@ -153,20 +153,20 @@ Gotowy na głębsze zanurzenie się w automatyzację Excela? Spróbuj wdrożyć 
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Cells dla .NET?**  
-   Potężna biblioteka umożliwiająca programowe tworzenie, modyfikowanie i konwertowanie plików Excel.
+**Czym jest Aspose.Cells dla .NET?**  
+Potężna biblioteka umożliwiająca programowe tworzenie, modyfikowanie i konwertowanie plików Excel.
 
-2. **Czy mogę ustawić szerokość kolumny bez licencji?**  
-   Tak, ale z ograniczeniami. Rozważ uzyskanie tymczasowej lub stałej licencji na pełny dostęp.
+**Czy mogę ustawić szerokość kolumny bez licencji?**  
+Tak, ale z ograniczeniami. Rozważ uzyskanie tymczasowej lub stałej licencji na pełny dostęp.
 
-3. **Jak mogę mieć pewność, że moje zmiany zostaną prawidłowo zapisane?**  
-   Zawsze dzwoń `Save` metodę w obiekcie skoroszytu, aby zachować zmiany.
+**Jak mogę mieć pewność, że moje zmiany zostaną prawidłowo zapisane?**  
+Zawsze dzwoń `Save` metodę w obiekcie skoroszytu, aby zachować zmiany.
 
-4. **Co zrobić, jeśli ustawienie szerokości kolumn w pikselach nie działa?**  
-   Sprawdź dokładnie indeks kolumny i wartości pikseli, upewniając się, że mieszczą się w prawidłowych zakresach dla Twojego dokumentu.
+**Co zrobić, jeśli ustawienie szerokości kolumn w pikselach nie działa?**  
+Sprawdź dokładnie indeks kolumny i wartości pikseli, upewniając się, że mieszczą się w prawidłowych zakresach dla Twojego dokumentu.
 
-5. **Czy mogę używać Aspose.Cells z innymi językami programowania?**  
-   Tak, Aspose.Cells obsługuje wiele języków, w tym Java, Python i inne.
+**Czy mogę używać Aspose.Cells z innymi językami programowania?**  
+Tak, Aspose.Cells obsługuje wiele języków, w tym Java, Python i inne.
 
 ## Zasoby
 

@@ -147,16 +147,21 @@ Aspose.Cells Java kullanarak Excel 95/5.0 XLS dosyalarını açmak, kurulum ve u
 **Harekete Geçme Çağrısı:** Java uygulamalarınızda eski Excel dosyalarını kullanmanın tüm potansiyelini ortaya çıkarmak için bu çözümü bugün deneyin!
 
 ## SSS Bölümü
-1. **Aspose.Cells'i diğer dosya formatlarıyla kullanabilir miyim?**
-   - Evet, Aspose.Cells XLSX, CSV ve daha fazlası dahil olmak üzere çok çeşitli dosya formatlarını destekler.
-2. **XLS dosyalarını açarken karşılaşılan yaygın sorunlar nelerdir?**
-   - Yol hataları veya eksik bağımlılıklar dosyaların yüklenmesinde hatalara yol açabilir.
-3. **Büyük veri kümeleri için Aspose.Cells kullanmanın herhangi bir performans kaybı var mı?**
-   - Aspose.Cells performans için optimize edilmiş olsa da kaynak kullanımını etkili bir şekilde yönetmek için çok büyük veri kümeleri için toplu işlemeyi göz önünde bulundurun.
-4. **Excel dosyasını açarken istisnaları nasıl hallederim?**
-   - Dosya işlemleri sırasında oluşabilecek olası hataları zarif bir şekilde ele almak için kodunuzun etrafına try-catch blokları kullanın.
-5. **Aspose.Cells özellikleri hakkında daha fazla dokümanı nerede bulabilirim?**
-   - Ayrıntılı dokümantasyon şu adreste mevcuttur: [Aspose Belgeleri](https://reference.aspose.com/cells/java/).
+
+**Aspose.Cells'i diğer dosya formatlarıyla kullanabilir miyim?**  
+Evet, Aspose.Cells XLSX, CSV ve daha fazlası dahil olmak üzere çok çeşitli dosya formatlarını destekler.
+
+**XLS dosyalarını açarken karşılaşılan yaygın sorunlar nelerdir?**  
+Yol hataları veya eksik bağımlılıklar dosyaların yüklenmesinde hatalara yol açabilir.
+
+**Büyük veri kümeleri için Aspose.Cells kullanmanın herhangi bir performans kaybı var mı?**  
+Aspose.Cells performans için optimize edilmiş olsa da kaynak kullanımını etkili bir şekilde yönetmek için çok büyük veri kümeleri için toplu işlemeyi göz önünde bulundurun.
+
+**Excel dosyasını açarken istisnaları nasıl hallederim?**  
+Dosya işlemleri sırasında oluşabilecek olası hataları zarif bir şekilde ele almak için kodunuzun etrafına try-catch blokları kullanın.
+
+**Aspose.Cells özellikleri hakkında daha fazla dokümanı nerede bulabilirim?**  
+Ayrıntılı dokümantasyon şu adreste mevcuttur: [Aspose Belgeleri](https://reference.aspose.com/cells/java/).
 
 ## Kaynaklar
 - **Belgeleme**: Kapsamlı kılavuzları ve API referanslarını keşfedin [Burada](https://reference.aspose.com/cells/java/).

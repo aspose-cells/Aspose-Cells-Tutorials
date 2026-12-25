@@ -109,16 +109,21 @@ Vous maîtrisez désormais la gestion et l'affichage du positionnement absolu de
 Prêt à développer vos compétences ? Mettez en œuvre ces solutions dans votre prochain projet et constatez leur impact !
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Cells pour .NET ?**
-   - Une bibliothèque complète pour la gestion des fichiers Excel dans les applications .NET, offrant une vaste gamme de fonctionnalités, notamment le positionnement des formes.
-2. **Puis-je utiliser Aspose.Cells avec .NET Core ?**
-   - Oui, Aspose.Cells prend en charge les projets .NET Framework et .NET Core.
-3. **Comment puis-je ajuster la position de plusieurs formes à la fois ?**
-   - Utilisez des boucles pour parcourir une collection de formes dans une feuille de calcul pour le traitement par lots.
-4. **Quelles sont les utilisations courantes du positionnement des formes dans les fichiers Excel ?**
-   - Conception de modèles, personnalisation de rapports et amélioration des visualisations de données.
-5. **Existe-t-il une assistance disponible si je rencontre des problèmes ?**
-   - Oui, Aspose propose une documentation détaillée et un forum d'utilisateurs actif pour le dépannage et les conseils.
+
+**Qu'est-ce qu'Aspose.Cells pour .NET ?**  
+Une bibliothèque complète pour la gestion des fichiers Excel dans les applications .NET, offrant une vaste gamme de fonctionnalités, notamment le positionnement des formes.
+
+**Puis-je utiliser Aspose.Cells avec .NET Core ?**  
+Oui, Aspose.Cells prend en charge les projets .NET Framework et .NET Core.
+
+**Comment puis-je ajuster la position de plusieurs formes à la fois ?**  
+Utilisez des boucles pour parcourir une collection de formes dans une feuille de calcul pour le traitement par lots.
+
+**Quelles sont les utilisations courantes du positionnement des formes dans les fichiers Excel ?**  
+Conception de modèles, personnalisation de rapports et amélioration des visualisations de données.
+
+**Existe-t-il une assistance disponible si je rencontre des problèmes ?**  
+Oui, Aspose propose une documentation détaillée et un forum d'utilisateurs actif pour le dépannage et les conseils.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/cells/net/)

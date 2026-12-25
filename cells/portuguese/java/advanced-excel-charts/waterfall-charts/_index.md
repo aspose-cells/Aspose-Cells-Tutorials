@@ -143,22 +143,20 @@ Você pode adicionar mais séries chamando `chart.getNSeries().add("C2:C6", true
 ### Onde posso encontrar mais recursos e exemplos para Aspose.Cells para Java?
 Explore a documentação completa na referência da API Aspose.Cells Java: [Aspose.Cells Java API reference](https://reference.aspose.com/cells/java/).
 
-## FAQ
+### Como definir o intervalo de dados do gráfico para um gráfico de cascata financeiro?
+Use o método `add` na série do gráfico, passando o intervalo de células que contém seus valores, por exemplo, `"B2:B6"`.
 
-**P: Como definir o intervalo de dados do gráfico para um gráfico de cascata financeiro?**  
-R: Use o método `add` na série do gráfico, passando o intervalo de células que contém seus valores, por exemplo, `"B2:B6"`.
+### Posso exportar a pasta de trabalho para PDF em vez de XLSX?
+Sim, chame `workbook.save("WaterfallChart.pdf", SaveFormat.PDF);` para gerar uma versão em PDF.
 
-**P: Posso exportar a pasta de trabalho para PDF em vez de XLSX?**  
-R: Sim, chame `workbook.save("WaterfallChart.pdf", SaveFormat.PDF);` para gerar uma versão em PDF.
+### E se eu precisar criar um gráfico de cascata com mais categorias?
+Expanda o intervalo de dados tanto na coluna de valores quanto na coluna de categorias, então atualize as chamadas `add` e `setCategoryData` de acordo.
 
-**P: E se eu precisar criar um gráfico de cascata com mais categorias?**  
-R: Expanda o intervalo de dados tanto na coluna de valores quanto na coluna de categorias, então atualize as chamadas `add` e `setCategoryData` de acordo.
+### Existe uma maneira de formatar automaticamente barras positivas e negativas?
+Percorra a coleção `Series` e defina a cor `FillFormat` com base no sinal de cada valor; o Aspose.Cells permite aplicar formatação condicional programaticamente.
 
-**P: Existe uma maneira de formatar automaticamente barras positivas e negativas?**  
-R: Percorra a coleção `Series` e defina a cor `FillFormat` com base no sinal de cada valor; o Aspose.Cells permite aplicar formatação condicional programaticamente.
-
-**P: O Aspose.Cells suporta atualizações dinâmicas de dados para gráficos?**  
-R: Sim. Após modificar os valores das células, basta salvar novamente a pasta de trabalho — o gráfico refletirá os novos dados automaticamente.
+### O Aspose.Cells suporta atualizações dinâmicas de dados para gráficos?
+Sim. Após modificar os valores das células, basta salvar novamente a pasta de trabalho — o gráfico refletirá os novos dados automaticamente.
 
 ---
 

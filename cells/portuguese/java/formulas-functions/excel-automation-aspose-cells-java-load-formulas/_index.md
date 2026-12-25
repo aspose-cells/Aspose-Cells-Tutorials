@@ -144,16 +144,21 @@ Seguindo este tutorial, você aprendeu a carregar uma pasta de trabalho do Excel
 Pronto para colocar essas habilidades em prática? Implemente esta solução em seus projetos e experimente o poder da automação do Excel!
 
 ## Seção de perguntas frequentes
-1. **O que é Aspose.Cells para Java?**
-   - Uma biblioteca poderosa que permite a manipulação programática de arquivos Excel em aplicativos Java.
-2. **Como instalo o Aspose.Cells usando Maven ou Gradle?**
-   - Consulte a seção de configuração acima para configurações de dependência.
-3. **Fórmulas compartilhadas podem ser aplicadas a qualquer tamanho de intervalo?**
-   - Sim, mas certifique-se de que os recursos do sistema sejam adequados para grandes intervalos.
-4. **Quais formatos de arquivo o Aspose.Cells suporta?**
-   - Suporta uma ampla variedade de formatos do Excel, incluindo XLSX, CSV e mais.
-5. **Onde posso encontrar mais documentação sobre o Aspose.Cells?**
-   - Visite o [Documentação Aspose](https://reference.aspose.com/cells/java/) para guias abrangentes e referências de API.
+
+**O que é Aspose.Cells para Java?**  
+Uma biblioteca poderosa que permite a manipulação programática de arquivos Excel em aplicativos Java.
+
+**Como instalo o Aspose.Cells usando Maven ou Gradle?**  
+Consulte a seção de configuração acima para configurações de dependência.
+
+**Fórmulas compartilhadas podem ser aplicadas a qualquer tamanho de intervalo?**  
+Sim, mas certifique-se de que os recursos do sistema sejam adequados para grandes intervalos.
+
+**Quais formatos de arquivo o Aspose.Cells suporta?**  
+Suporta uma ampla variedade de formatos do Excel, incluindo XLSX, CSV e mais.
+
+**Onde posso encontrar mais documentação sobre o Aspose.Cells?**  
+Visite o [Documentação Aspose](https://reference.aspose.com/cells/java/) para guias abrangentes e referências de API.
 
 ## Recursos
 - **Documentação:** [Referência Java Aspose.Cells](https://reference.aspose.com/cells/java/)

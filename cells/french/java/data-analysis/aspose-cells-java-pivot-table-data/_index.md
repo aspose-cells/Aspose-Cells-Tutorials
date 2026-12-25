@@ -151,20 +151,20 @@ Explorez davantage en explorant les fonctionnalités supplémentaires d'Aspose.C
 
 ## Section FAQ
 
-1. **Quelle est la dernière version d'Aspose.Cells ?**
-   - La dernière version stable au moment de la rédaction de cet article est la version 25.3.
+**Quelle est la dernière version d'Aspose.Cells ?**  
+La dernière version stable au moment de la rédaction de cet article est la version 25.3.
 
-2. **Comment puis-je gérer efficacement des fichiers Excel volumineux avec Aspose.Cells ?**
-   - Utilisez les capacités de streaming et assurez une gestion efficace de la mémoire pour traiter les fichiers volumineux en douceur.
+**Comment puis-je gérer efficacement des fichiers Excel volumineux avec Aspose.Cells ?**  
+Utilisez les capacités de streaming et assurez une gestion efficace de la mémoire pour traiter les fichiers volumineux en douceur.
 
-3. **Puis-je accéder aux tableaux croisés dynamiques à partir de plusieurs feuilles de calcul dans un classeur ?**
-   - Oui, parcourez la collection de feuilles de calcul et récupérez chaque tableau croisé dynamique selon vos besoins.
+**Puis-je accéder aux tableaux croisés dynamiques à partir de plusieurs feuilles de calcul dans un classeur ?**  
+Oui, parcourez la collection de feuilles de calcul et récupérez chaque tableau croisé dynamique selon vos besoins.
 
-4. **Existe-t-il un moyen de modifier les données d’un tableau croisé dynamique à l’aide d’Aspose.Cells ?**
-   - Bien que la modification directe de la structure du tableau croisé dynamique soit limitée, vous pouvez mettre à jour les données sources qui refléteront les modifications apportées au tableau croisé dynamique.
+**Existe-t-il un moyen de modifier les données d’un tableau croisé dynamique à l’aide d’Aspose.Cells ?**  
+Bien que la modification directe de la structure du tableau croisé dynamique soit limitée, vous pouvez mettre à jour les données sources qui refléteront les modifications apportées au tableau croisé dynamique.
 
-5. **Comment résoudre les problèmes de licence avec Aspose.Cells pour Java ?**
-   - Assurez-vous que le chemin de votre fichier de licence est correct et qu'il est correctement configuré comme indiqué dans la section d'initialisation.
+**Comment résoudre les problèmes de licence avec Aspose.Cells pour Java ?**  
+Assurez-vous que le chemin de votre fichier de licence est correct et qu'il est correctement configuré comme indiqué dans la section d'initialisation.
 
 ## Ressources
 - [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/java/)

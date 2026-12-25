@@ -150,16 +150,20 @@ Pronto para experimentar? Implemente esta solução no seu próximo projeto e ex
 
 ## Seção de perguntas frequentes
 
-1. **Como posso lidar com arquivos CSV grandes sem ficar sem memória?**
-   - Monitore o tamanho do heap da JVM e ajuste as configurações conforme necessário.
-2. **O Aspose.Cells pode carregar arquivos CSV com delimitadores não padrão?**
-   - Sim, configurar `LoadOptions` para especificar delimitadores personalizados.
-3. **E se meu arquivo CSV contiver tipos de dados complexos?**
-   - Utilize os recursos avançados de análise do Aspose para uma representação precisa de dados.
-4. **Como faço para converter um CSV carregado em um formato Excel?**
-   - Após o carregamento, utilize o `Workbook.save()` método com um formato de salvamento apropriado.
-5. **O Aspose.Cells é gratuito?**
-   - Uma licença temporária está disponível para avaliação; compre licenças para uso comercial.
+**Como posso lidar com arquivos CSV grandes sem ficar sem memória?**  
+Monitore o tamanho do heap da JVM e ajuste as configurações conforme necessário.
+
+**O Aspose.Cells pode carregar arquivos CSV com delimitadores não padrão?**  
+Sim, configurar `LoadOptions` para especificar delimitadores personalizados.
+
+**E se meu arquivo CSV contiver tipos de dados complexos?**  
+Utilize os recursos avançados de análise do Aspose para uma representação precisa de dados.
+
+**Como faço para converter um CSV carregado em um formato Excel?**  
+Após o carregamento, utilize o `Workbook.save()` método com um formato de salvamento apropriado.
+
+**O Aspose.Cells é gratuito?**  
+Uma licença temporária está disponível para avaliação; compre licenças para uso comercial.
 
 ## Recursos
 

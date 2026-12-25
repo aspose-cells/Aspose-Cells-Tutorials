@@ -163,16 +163,21 @@ Ya domina el arte del formato de columnas en Excel con Aspose.Cells para .NET. A
 **Llamada a la acción:** ¡Intenta implementar estas técnicas en tus proyectos para mejorar tu presentación de datos!
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo puedo aplicar varios estilos a la vez?**
-   - Utilice el `StyleFlag` clase para especificar qué atributos de estilo desea aplicar colectivamente.
-2. **¿Puede Aspose.Cells formatear filas además de columnas?**
-   - Sí, hay métodos similares disponibles para formatear filas usando el `Cells.Rows` recopilación.
-3. **¿Es posible guardar archivos en formatos distintos a .xls?**
-   - ¡Por supuesto! Aspose.Cells admite varios formatos de Excel, como .xlsx y .xlsm, entre otros.
-4. **¿Qué pasa si encuentro un error durante la instalación?**
-   - Asegúrese de que su proyecto tenga como objetivo una versión compatible de .NET Framework y verifique si hay conflictos de paquetes o problemas de red.
-5. **¿Cómo puedo personalizar aún más los bordes de las celdas?**
-   - Explorar `BorderType` opciones como TopBorder, LeftBorder, etc., para aplicar diferentes estilos en varios lados de las celdas.
+
+**¿Cómo puedo aplicar varios estilos a la vez?**  
+Utilice el `StyleFlag` clase para especificar qué atributos de estilo desea aplicar colectivamente.
+
+**¿Puede Aspose.Cells formatear filas además de columnas?**  
+Sí, hay métodos similares disponibles para formatear filas usando el `Cells.Rows` recopilación.
+
+**¿Es posible guardar archivos en formatos distintos a .xls?**  
+¡Por supuesto! Aspose.Cells admite varios formatos de Excel, como .xlsx y .xlsm, entre otros.
+
+**¿Qué pasa si encuentro un error durante la instalación?**  
+Asegúrese de que su proyecto tenga como objetivo una versión compatible de .NET Framework y verifique si hay conflictos de paquetes o problemas de red.
+
+**¿Cómo puedo personalizar aún más los bordes de las celdas?**  
+Explorar `BorderType` opciones como TopBorder, LeftBorder, etc., para aplicar diferentes estilos en varios lados de las celdas.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/cells/net/)

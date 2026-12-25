@@ -148,16 +148,20 @@ Pronto para encarar mais desafios? Implemente esta solução e veja como ela mel
 
 ## Seção de perguntas frequentes
 
-1. **Posso desproteger várias planilhas de uma só vez?**
-   - Sim, faça um loop `WorksheetCollection` para acessar e desproteger cada folha individualmente.
-2. **O que acontece se a senha estiver incorreta?**
-   - Uma exceção será lançada; trate esse cenário com uma lógica de tratamento de erros apropriada.
-3. **É possível proteger uma planilha novamente após remover a proteção?**
-   - Com certeza! Use `worksheet.protect("password")` para reaplicar a proteção.
-4. **Posso usar o Aspose.Cells sem comprar uma licença para fins comerciais?**
-   - Uma licença temporária ou adquirida é necessária para uso comercial além do período de avaliação.
-5. **Quais são alguns desafios comuns de integração com o Aspose.Cells?**
-   - Lidar com arquivos grandes de forma eficiente e garantir a compatibilidade entre diferentes versões do Excel pode ser desafiador, mas administrável com as melhores práticas implementadas.
+**Posso desproteger várias planilhas de uma só vez?**  
+Sim, faça um loop `WorksheetCollection` para acessar e desproteger cada folha individualmente.
+
+**O que acontece se a senha estiver incorreta?**  
+Uma exceção será lançada; trate esse cenário com uma lógica de tratamento de erros apropriada.
+
+**É possível proteger uma planilha novamente após remover a proteção?**  
+Com certeza! Use `worksheet.protect("password")` para reaplicar a proteção.
+
+**Posso usar o Aspose.Cells sem comprar uma licença para fins comerciais?**  
+Uma licença temporária ou adquirida é necessária para uso comercial além do período de avaliação.
+
+**Quais são alguns desafios comuns de integração com o Aspose.Cells?**  
+Lidar com arquivos grandes de forma eficiente e garantir a compatibilidade entre diferentes versões do Excel pode ser desafiador, mas administrável com as melhores práticas implementadas.
 
 ## Recursos
 - [Documentação do Aspose.Cells](https://reference.aspose.com/cells/java/)

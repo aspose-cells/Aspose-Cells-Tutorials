@@ -124,16 +124,20 @@ Entdecken Sie zusätzliche Funktionen von Aspose.Cells wie Diagrammkonvertierung
 
 ## FAQ-Bereich
 
-1. **Kann ich Aspose.Cells für große Datensätze verwenden?**
-   - Ja, mit der richtigen Konfiguration und Java-Speicherverwaltungstechniken.
-2. **Wie gehe ich mit überlappenden Daten während der Konvertierung von Excel in HTML um?**
-   - Verwenden `HtmlSaveOptions` mit der CrossHideRight-Methode wie gezeigt.
-3. **Welche Einschränkungen gibt es bei einer kostenlosen Testlizenz?**
-   - Die kostenlose Testversion ermöglicht den vollständigen Zugriff zur Evaluierung, bis Sie jedoch eine Lizenz erwerben, können auf den Ausgabedateien Wasserzeichen erscheinen.
-4. **Ist Aspose.Cells mit allen Versionen von Excel-Dateien kompatibel?**
-   - Ja, es unterstützt verschiedene Formate, einschließlich XLS und XLSX.
-5. **Wie kann ich die HTML-Ausgabe weiter anpassen?**
-   - Entdecken Sie weitere Eigenschaften in `HtmlSaveOptions` um Ihre Ausgaben nach Bedarf anzupassen.
+**Kann ich Aspose.Cells für große Datensätze verwenden?**  
+Ja, mit der richtigen Konfiguration und Java-Speicherverwaltungstechniken.
+
+**Wie gehe ich mit überlappenden Daten während der Konvertierung von Excel in HTML um?**  
+Verwenden `HtmlSaveOptions` mit der CrossHideRight-Methode wie gezeigt.
+
+**Welche Einschränkungen gibt es bei einer kostenlosen Testlizenz?**  
+Die kostenlose Testversion ermöglicht den vollständigen Zugriff zur Evaluierung, bis Sie jedoch eine Lizenz erwerben, können auf den Ausgabedateien Wasserzeichen erscheinen.
+
+**Ist Aspose.Cells mit allen Versionen von Excel-Dateien kompatibel?**  
+Ja, es unterstützt verschiedene Formate, einschließlich XLS und XLSX.
+
+**Wie kann ich die HTML-Ausgabe weiter anpassen?**  
+Entdecken Sie weitere Eigenschaften in `HtmlSaveOptions` um Ihre Ausgaben nach Bedarf anzupassen.
 
 ## Ressourcen
 - [Aspose.Cells Java-Dokumentation](https://reference.aspose.com/cells/java/)

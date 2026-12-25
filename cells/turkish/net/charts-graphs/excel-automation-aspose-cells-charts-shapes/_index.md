@@ -144,16 +144,21 @@ Bu eğitimde, Aspose.Cells for .NET kullanarak Excel çalışma kitabı oluştur
 **Harekete Geçme Çağrısı:** Bu çözümleri bir sonraki projenizde uygulayarak güçlü etkilerine ilk elden tanık olun!
 
 ## SSS Bölümü
-1. **Aspose.Cells'i diğer sistemlerle nasıl entegre edebilirim?**
-   - Veritabanı bağlantısı veya bulut depolama entegrasyonu için API'leri kullanın.
-2. **Aspose.Cells'i kullanmak için sistem gereksinimleri nelerdir?**
-   - Visual Studio gibi uyumlu bir IDE'nin yanı sıra .NET Framework 4.0+ gereklidir.
-3. **Aspose.Cells kullanarak pivot tablolar oluşturabilir miyim?**
-   - Evet, pivot tablolar programlı olarak oluşturulabilir ve değiştirilebilir.
-4. **Aspose.Cells büyük veri kümelerini nasıl işler?**
-   - Bellek kullanımını verimli bir şekilde yönetir ancak çok büyük dosyalar için veri akışı işlemeyi de dikkate alır.
-5. **Özel grafik türleri için destek var mı?**
-   - Standart grafikler, kapsamlı özelleştirme seçenekleriyle birlikte kullanıma hazır olarak desteklenir.
+
+**Aspose.Cells'i diğer sistemlerle nasıl entegre edebilirim?**  
+Veritabanı bağlantısı veya bulut depolama entegrasyonu için API'leri kullanın.
+
+**Aspose.Cells'i kullanmak için sistem gereksinimleri nelerdir?**  
+Visual Studio gibi uyumlu bir IDE'nin yanı sıra .NET Framework 4.0+ gereklidir.
+
+**Aspose.Cells kullanarak pivot tablolar oluşturabilir miyim?**  
+Evet, pivot tablolar programlı olarak oluşturulabilir ve değiştirilebilir.
+
+**Aspose.Cells büyük veri kümelerini nasıl işler?**  
+Bellek kullanımını verimli bir şekilde yönetir ancak çok büyük dosyalar için veri akışı işlemeyi de dikkate alır.
+
+**Özel grafik türleri için destek var mı?**  
+Standart grafikler, kapsamlı özelleştirme seçenekleriyle birlikte kullanıma hazır olarak desteklenir.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/)

@@ -129,20 +129,20 @@ Aprendió a renderizar una hoja de cálculo vacía como imagen PNG con Aspose.Ce
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué pasa si quiero renderizar varias hojas como imágenes?**
-   - Simplemente recorra cada hoja de trabajo en su libro de trabajo y aplique las `SheetRender` procesar individualmente.
+**¿Qué pasa si quiero renderizar varias hojas como imágenes?**  
+Simplemente recorra cada hoja de trabajo en su libro de trabajo y aplique las `SheetRender` procesar individualmente.
 
-2. **¿Puedo personalizar el tamaño de la imagen de salida?**
-   - Sí, ajuste las dimensiones usando propiedades como `HorizontalResolution` y `VerticalResolution`.
+**¿Puedo personalizar el tamaño de la imagen de salida?**  
+Sí, ajuste las dimensiones usando propiedades como `HorizontalResolution` y `VerticalResolution`.
 
-3. **¿Existe un límite en la cantidad de hojas que puedo renderizar?**
-   - No existe un límite inherente, pero asegúrese de que su sistema tenga suficientes recursos para manejar libros de trabajo grandes.
+**¿Existe un límite en la cantidad de hojas que puedo renderizar?**  
+No existe un límite inherente, pero asegúrese de que su sistema tenga suficientes recursos para manejar libros de trabajo grandes.
 
-4. **¿Cómo puedo solucionar errores de renderizado con Aspose.Cells?**
-   - Consulte los mensajes de excepción para obtener pistas y consulte la documentación oficial o los foros de soporte si es necesario.
+**¿Cómo puedo solucionar errores de renderizado con Aspose.Cells?**  
+Consulte los mensajes de excepción para obtener pistas y consulte la documentación oficial o los foros de soporte si es necesario.
 
-5. **¿Puedo utilizar este método en una aplicación web?**
-   - ¡Por supuesto! Asegúrate de gestionar adecuadamente los recursos para evitar fugas de memoria.
+**¿Puedo utilizar este método en una aplicación web?**  
+¡Por supuesto! Asegúrate de gestionar adecuadamente los recursos para evitar fugas de memoria.
 
 ## Recursos
 - [Documentación de Aspose.Cells](https://reference.aspose.com/cells/net/)

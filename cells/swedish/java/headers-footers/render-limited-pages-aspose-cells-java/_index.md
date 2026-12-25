@@ -145,16 +145,21 @@ Du har framgångsrikt lärt dig hur man renderar begränsade sekventiella sidor 
 - Utforska andra Aspose.Cells-funktioner som datamanipulation och diagramgenerering.
 
 ## FAQ-sektion
-1. **Hur renderar jag sidor som inte är i följd?**
-   - Använd flera `ImageOrPrintOptions` konfigurationer och loopa igenom dem för att uppnå icke-sekventiell rendering.
-2. **Kan jag använda den här metoden med stora Excel-filer?**
-   - Ja, men se till att dina systemresurser är tillräckliga för att hantera större arbetsböcker effektivt.
-3. **Är det möjligt att rendera till andra format än PNG?**
-   - Absolut! Aspose.Cells stöder flera bildformat som JPEG och BMP.
-4. **Vad händer om jag stöter på ett renderingsfel?**
-   - Kontrollera arbetsbokens sidlayoutinställningar och se till att de matchar dina renderingsalternativ.
-5. **Hur kan jag optimera prestandan ytterligare?**
-   - Experimentera med JVM-minnesparametrar och överväg att dela upp stora arbetsböcker i mindre delar för bearbetning.
+
+**Hur renderar jag sidor som inte är i följd?**  
+Använd flera `ImageOrPrintOptions` konfigurationer och loopa igenom dem för att uppnå icke-sekventiell rendering.
+
+**Kan jag använda den här metoden med stora Excel-filer?**  
+Ja, men se till att dina systemresurser är tillräckliga för att hantera större arbetsböcker effektivt.
+
+**Är det möjligt att rendera till andra format än PNG?**  
+Absolut! Aspose.Cells stöder flera bildformat som JPEG och BMP.
+
+**Vad händer om jag stöter på ett renderingsfel?**  
+Kontrollera arbetsbokens sidlayoutinställningar och se till att de matchar dina renderingsalternativ.
+
+**Hur kan jag optimera prestandan ytterligare?**  
+Experimentera med JVM-minnesparametrar och överväg att dela upp stora arbetsböcker i mindre delar för bearbetning.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/cells/java/)

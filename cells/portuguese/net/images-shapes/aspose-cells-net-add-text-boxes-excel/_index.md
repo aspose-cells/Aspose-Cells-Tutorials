@@ -161,20 +161,20 @@ Experimente integrar essas técnicas em seus projetos ou explore mais recursos o
 
 ## Seção de perguntas frequentes
 
-1. **Posso adicionar várias caixas de texto?**
-   - Sim, use `sheet.TextBoxes.Add()` repetidamente com diferentes posições e nomes.
-   
-2. **Como altero as propriedades da caixa de texto?**
-   - Acesse a caixa de texto por índice ou nome e modifique propriedades como `.Text`, `.Width`, `.Height`.
-   
-3. **Existe um limite para quantas caixas de texto posso adicionar?**
-   - Na prática, ele é limitado pelos recursos do sistema e considerações de desempenho.
+**Posso adicionar várias caixas de texto?**  
+Sim, use `sheet.TextBoxes.Add()` repetidamente com diferentes posições e nomes.
 
-4. **E se minha caixa de texto nomeada não for encontrada?**
-   - Certifique-se de que o nome esteja escrito corretamente e tenha sido definido antes de tentar acessá-lo.
+**Como altero as propriedades da caixa de texto?**  
+Acesse a caixa de texto por índice ou nome e modifique propriedades como `.Text`, `.Width`, `.Height`.
 
-5. **Posso usar isso em um aplicativo web?**
-   - Sim, o Aspose.Cells para .NET pode ser integrado a aplicativos do lado do servidor para geração dinâmica de arquivos do Excel.
+**Existe um limite para quantas caixas de texto posso adicionar?**  
+Na prática, ele é limitado pelos recursos do sistema e considerações de desempenho.
+
+**E se minha caixa de texto nomeada não for encontrada?**  
+Certifique-se de que o nome esteja escrito corretamente e tenha sido definido antes de tentar acessá-lo.
+
+**Posso usar isso em um aplicativo web?**  
+Sim, o Aspose.Cells para .NET pode ser integrado a aplicativos do lado do servidor para geração dinâmica de arquivos do Excel.
 
 ## Recursos
 

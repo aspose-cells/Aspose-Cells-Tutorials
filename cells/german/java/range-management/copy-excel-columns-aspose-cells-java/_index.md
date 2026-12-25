@@ -144,20 +144,20 @@ Dieses Tutorial hat Sie durch die Automatisierung des Spaltenkopierens in Excel 
 
 ## FAQ-Bereich
 
-1. **Wie gehe ich mit Fehlern beim Kopieren von Spalten um?**
-   - Sorgen Sie für eine ordnungsgemäße Ausnahmebehandlung in Ihrem Code bei Problemen wie „Datei nicht gefunden“ oder „ungültigen Spaltenindizes“.
+**Wie gehe ich mit Fehlern beim Kopieren von Spalten um?**  
+Sorgen Sie für eine ordnungsgemäße Ausnahmebehandlung in Ihrem Code bei Problemen wie „Datei nicht gefunden“ oder „ungültigen Spaltenindizes“.
 
-2. **Kann ich mehrere Spalten gleichzeitig kopieren?**
-   - Ja, iterieren Sie über die erforderlichen Spaltenindizes und verwenden Sie die `copyColumn` Methode für jeden.
+**Kann ich mehrere Spalten gleichzeitig kopieren?**  
+Ja, iterieren Sie über die erforderlichen Spaltenindizes und verwenden Sie die `copyColumn` Methode für jeden.
 
-3. **Was sind die Systemanforderungen für die Ausführung von Aspose.Cells?**
-   - Sie benötigen eine kompatible Java-Umgebung (JDK 8+) und ausreichend Speicher zur Verarbeitung Ihrer Excel-Arbeitsmappen.
+**Was sind die Systemanforderungen für die Ausführung von Aspose.Cells?**  
+Sie benötigen eine kompatible Java-Umgebung (JDK 8+) und ausreichend Speicher zur Verarbeitung Ihrer Excel-Arbeitsmappen.
 
-4. **Gibt es eine Begrenzung für die Anzahl der Spalten, die ich kopieren kann?**
-   - Nein, aber die Leistung kann je nach Arbeitsmappengröße und Systemressourcen variieren.
+**Gibt es eine Begrenzung für die Anzahl der Spalten, die ich kopieren kann?**  
+Nein, aber die Leistung kann je nach Arbeitsmappengröße und Systemressourcen variieren.
 
-5. **Kann Aspose.Cells in andere Datenverarbeitungsbibliotheken in Java integriert werden?**
-   - Ja, es ist mit verschiedenen Java-Frameworks zur Datenmanipulation und -analyse kompatibel.
+**Kann Aspose.Cells in andere Datenverarbeitungsbibliotheken in Java integriert werden?**  
+Ja, es ist mit verschiedenen Java-Frameworks zur Datenmanipulation und -analyse kompatibel.
 
 ## Ressourcen
 

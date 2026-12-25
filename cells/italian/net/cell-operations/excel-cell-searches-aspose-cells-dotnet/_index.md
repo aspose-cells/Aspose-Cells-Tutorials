@@ -189,20 +189,20 @@ Pronti a iniziare? Esplorate le nostre risorse e iniziate a implementare queste 
 
 ## Sezione FAQ
 
-1. **Che cos'è Aspose.Cells per .NET?**
-   - Una libreria che consente di lavorare con file Excel nelle applicazioni .NET, offrendo un'ampia gamma di funzionalità, tra cui la ricerca nelle celle.
+**Che cos'è Aspose.Cells per .NET?**  
+Una libreria che consente di lavorare con file Excel nelle applicazioni .NET, offrendo un'ampia gamma di funzionalità, tra cui la ricerca nelle celle.
 
-2. **Come faccio a installare Aspose.Cells nel mio progetto?**
-   - Utilizzare .NET CLI o Package Manager come mostrato sopra per aggiungerlo alle dipendenze del progetto.
+**Come faccio a installare Aspose.Cells nel mio progetto?**  
+Utilizzare .NET CLI o Package Manager come mostrato sopra per aggiungerlo alle dipendenze del progetto.
 
-3. **Posso usare Aspose.Cells gratuitamente?**
-   - Sì, puoi iniziare con una prova gratuita, ma per usufruire di tutte le funzionalità e del supporto avrai bisogno di una licenza.
+**Posso usare Aspose.Cells gratuitamente?**  
+Sì, puoi iniziare con una prova gratuita, ma per usufruire di tutte le funzionalità e del supporto avrai bisogno di una licenza.
 
-4. **Quali sono alcuni problemi comuni quando si utilizza FindOptions?**
-   - Assicurare che il `LookInType` E `LookAtType` le impostazioni siano conformi ai criteri di ricerca per evitare risultati inaspettati.
+**Quali sono alcuni problemi comuni quando si utilizza FindOptions?**  
+Assicurare che il `LookInType` E `LookAtType` le impostazioni siano conformi ai criteri di ricerca per evitare risultati inaspettati.
 
-5. **Come posso ottimizzare le prestazioni durante la ricerca in file Excel di grandi dimensioni?**
-   - Concentratevi su ricerche mirate, gestite la memoria in modo intelligente e utilizzate pratiche di codifica efficienti.
+**Come posso ottimizzare le prestazioni durante la ricerca in file Excel di grandi dimensioni?**  
+Concentratevi su ricerche mirate, gestite la memoria in modo intelligente e utilizzate pratiche di codifica efficienti.
 
 ## Risorse
 

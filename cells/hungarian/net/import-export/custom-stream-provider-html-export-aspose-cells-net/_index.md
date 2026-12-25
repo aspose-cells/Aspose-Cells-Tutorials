@@ -171,16 +171,20 @@ Javasoljuk, hogy próbálja meg megvalósítani ezt a megoldást a projektjeiben
 
 ## GYIK szekció
 
-1. **Mi az az egyéni streamszolgáltató?**
-   - Egy olyan komponens, amely az adatexportálási folyamatok során kezeli a fájlfolyamokat, lehetővé téve az elérési utak és az életciklus-kezelés testreszabását.
-2. **Hogyan tudom beállítani az Aspose.Cells-t .NET-hez?**
-   - Telepítse a NuGet Package Manager vagy a .NET CLI segítségével, majd konfigurálja a projektet a szükséges licenccel.
-3. **Használhatom az Aspose.Cells-t HTML-től eltérő formátumok exportálására?**
-   - Igen, több formátumot is támogat, például PDF-et és CSV-t.
-4. **Milyen gyakori problémák merülnek fel egyéni streamszolgáltatók használatakor?**
-   - Hibák, mint például `DirectoryNotFoundException` Vagy fájlhozzáférési kivételek fordulhatnak elő, ha az elérési utak nincsenek megfelelően beállítva.
-5. **Hol találok további forrásokat az Aspose.Cells .NET-tel kapcsolatban?**
-   - Ellenőrizze a [hivatalos dokumentáció](https://reference.aspose.com/cells/net/) és támogató fórumok átfogó útmutatókért és közösségi segítségnyújtásért.
+**Mi az az egyéni streamszolgáltató?**  
+Egy olyan komponens, amely az adatexportálási folyamatok során kezeli a fájlfolyamokat, lehetővé téve az elérési utak és az életciklus-kezelés testreszabását.
+
+**Hogyan tudom beállítani az Aspose.Cells-t .NET-hez?**  
+Telepítse a NuGet Package Manager vagy a .NET CLI segítségével, majd konfigurálja a projektet a szükséges licenccel.
+
+**Használhatom az Aspose.Cells-t HTML-től eltérő formátumok exportálására?**  
+Igen, több formátumot is támogat, például PDF-et és CSV-t.
+
+**Milyen gyakori problémák merülnek fel egyéni streamszolgáltatók használatakor?**  
+Hibák, mint például `DirectoryNotFoundException` Vagy fájlhozzáférési kivételek fordulhatnak elő, ha az elérési utak nincsenek megfelelően beállítva.
+
+**Hol találok további forrásokat az Aspose.Cells .NET-tel kapcsolatban?**  
+Ellenőrizze a [hivatalos dokumentáció](https://reference.aspose.com/cells/net/) és támogató fórumok átfogó útmutatókért és közösségi segítségnyújtásért.
 
 ## Erőforrás
 

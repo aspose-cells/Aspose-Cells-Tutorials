@@ -158,20 +158,20 @@ En esta guía, explicamos cómo usar Aspose.Cells para .NET para guardar libros 
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cuál es el beneficio principal de utilizar Aspose.Cells para .NET?**
-   - Proporciona soporte sólido para múltiples formatos de archivos, lo que lo hace ideal para compartir datos entre plataformas.
+**¿Cuál es el beneficio principal de utilizar Aspose.Cells para .NET?**  
+Proporciona soporte sólido para múltiples formatos de archivos, lo que lo hace ideal para compartir datos entre plataformas.
 
-2. **¿Cómo puedo manejar libros de trabajo grandes sin problemas de rendimiento?**
-   - Optimice el uso de la memoria eliminando objetos y procesando archivos en lotes.
+**¿Cómo puedo manejar libros de trabajo grandes sin problemas de rendimiento?**  
+Optimice el uso de la memoria eliminando objetos y procesando archivos en lotes.
 
-3. **¿Puede Aspose.Cells convertir archivos de Excel a formatos de imagen?**
-   - Sí, admite la conversión a varios formatos de imagen como PNG y JPEG.
+**¿Puede Aspose.Cells convertir archivos de Excel a formatos de imagen?**  
+Sí, admite la conversión a varios formatos de imagen como PNG y JPEG.
 
-4. **¿Hay alguna forma de automatizar el guardado de archivos en diferentes formatos?**
-   - Puede crear un script del proceso usando C# para convertir archivos por lotes mediante programación.
+**¿Hay alguna forma de automatizar el guardado de archivos en diferentes formatos?**  
+Puede crear un script del proceso usando C# para convertir archivos por lotes mediante programación.
 
-5. **¿Qué debo hacer si mi licencia expira durante el desarrollo?**
-   - Solicita una licencia temporal para continuar realizando pruebas sin interrupciones.
+**¿Qué debo hacer si mi licencia expira durante el desarrollo?**  
+Solicita una licencia temporal para continuar realizando pruebas sin interrupciones.
 
 ## Recursos
 - [Documentación de Aspose.Cells](https://reference.aspose.com/cells/net/)

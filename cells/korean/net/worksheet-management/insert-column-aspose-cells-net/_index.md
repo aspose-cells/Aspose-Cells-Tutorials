@@ -133,16 +133,21 @@ Aspose.Cells for .NET을 사용하여 Excel 파일에 열을 삽입하는 방법
 - 이 기능을 더 큰 자동화 프로젝트에 통합합니다.
 
 ## FAQ 섹션
-1. **Aspose.Cells의 주요 사용 사례는 무엇입니까?**
-   - 서버에 Microsoft Office를 설치하지 않고도 Excel 파일 조작을 자동화합니다.
-2. **클라우드 환경에서 Aspose.Cells를 사용할 수 있나요?**
-   - 네, .NET Core 애플리케이션과 웹 서비스를 포함한 다양한 환경을 지원합니다.
-3. **Aspose.Cells를 사용하여 대용량 데이터 세트를 효율적으로 처리하려면 어떻게 해야 하나요?**
-   - 일괄 처리 기술을 사용하고 객체를 즉시 삭제하여 메모리 사용을 최적화합니다.
-4. **Aspose.Cells를 사용하여 어떤 유형의 Excel 파일을 조작할 수 있나요?**
-   - XLS, XLSX 및 기타 지원되는 형식으로 작업할 수 있습니다.
-5. **Aspose.Cells를 구매하기 전에 미리 사용해 볼 수 있는 방법이 있나요?**
-   - 네, 무료 체험판을 통해 시작할 수 있습니다. [출시 페이지](https://releases.aspose.com/cells/net/).
+
+**Aspose.Cells의 주요 사용 사례는 무엇입니까?**  
+서버에 Microsoft Office를 설치하지 않고도 Excel 파일 조작을 자동화합니다.
+
+**클라우드 환경에서 Aspose.Cells를 사용할 수 있나요?**  
+네, .NET Core 애플리케이션과 웹 서비스를 포함한 다양한 환경을 지원합니다.
+
+**Aspose.Cells를 사용하여 대용량 데이터 세트를 효율적으로 처리하려면 어떻게 해야 하나요?**  
+일괄 처리 기술을 사용하고 객체를 즉시 삭제하여 메모리 사용을 최적화합니다.
+
+**Aspose.Cells를 사용하여 어떤 유형의 Excel 파일을 조작할 수 있나요?**  
+XLS, XLSX 및 기타 지원되는 형식으로 작업할 수 있습니다.
+
+**Aspose.Cells를 구매하기 전에 미리 사용해 볼 수 있는 방법이 있나요?**  
+네, 무료 체험판을 통해 시작할 수 있습니다. [출시 페이지](https://releases.aspose.com/cells/net/).
 
 ## 자원
 - **선적 서류 비치**: 자세한 API 참조는 다음을 방문하세요. [Aspose의 문서](https://reference.aspose.com/cells/net/).

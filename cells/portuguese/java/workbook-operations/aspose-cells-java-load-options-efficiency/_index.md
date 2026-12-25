@@ -110,16 +110,21 @@ Aproveitando as opções de carregamento personalizadas do Aspose.Cells, você p
 Explore recursos mais avançados do Aspose.Cells ou integre-o aos seus projetos para obter recursos aprimorados de processamento de dados.
 
 ## Seção de perguntas frequentes
-1. **Como é que `LightCellsDataHandler` melhorar o desempenho?**
-   - Ele permite lógica de visitação de células personalizada, reduzindo o uso de memória durante o processamento de grandes conjuntos de dados.
-2. **Posso usar o Aspose.Cells em um projeto comercial?**
-   - Sim, após adquirir a licença apropriada.
-3. **Quais são os problemas comuns ao usar LoadOptions?**
-   - Garanta caminhos e configurações corretos; configurações incorretas podem fazer com que os dados não sejam processados corretamente.
-4. **Como lidar com grandes conjuntos de dados sem ficar sem memória?**
-   - Usar `LightCellsDataHandler` para processamento celular eficiente e gerenciar recursos adequadamente.
-5. **O Aspose.Cells Java é adequado para aplicações em tempo real?**
-   - Sim, quando configurado com configurações ideais, ele pode processar dados com eficiência em cenários em tempo real.
+
+**Como é que `LightCellsDataHandler` melhorar o desempenho?**  
+Ele permite lógica de visitação de células personalizada, reduzindo o uso de memória durante o processamento de grandes conjuntos de dados.
+
+**Posso usar o Aspose.Cells em um projeto comercial?**  
+Sim, após adquirir a licença apropriada.
+
+**Quais são os problemas comuns ao usar LoadOptions?**  
+Garanta caminhos e configurações corretos; configurações incorretas podem fazer com que os dados não sejam processados corretamente.
+
+**Como lidar com grandes conjuntos de dados sem ficar sem memória?**  
+Usar `LightCellsDataHandler` para processamento celular eficiente e gerenciar recursos adequadamente.
+
+**O Aspose.Cells Java é adequado para aplicações em tempo real?**  
+Sim, quando configurado com configurações ideais, ele pode processar dados com eficiência em cenários em tempo real.
 
 ## Recursos
 - [Documentação do Aspose.Cells](https://reference.aspose.com/cells/java/)

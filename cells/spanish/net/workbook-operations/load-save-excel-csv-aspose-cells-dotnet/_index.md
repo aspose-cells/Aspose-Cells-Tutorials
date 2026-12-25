@@ -106,16 +106,21 @@ Este tutorial demostró cómo Aspose.Cells para .NET puede cargar y guardar libr
 Experimente con las diferentes opciones de ahorro que ofrece `TxtSaveOptions` Para personalizar aún más sus resultados. Explore la documentación de Aspose.Cells para obtener funciones más avanzadas.
 
 ## Sección de preguntas frecuentes
-1. **¿Cuál es la principal ventaja de utilizar Aspose.Cells para .NET para conversiones CSV?**
-   - Simplifica las manipulaciones complejas de Excel, incluidas las opciones de recorte durante la conversión.
-2. **¿Cómo manejo conjuntos de datos grandes con Aspose.Cells?**
-   - Optimice el uso de la memoria y deseche los objetos adecuadamente para mantener el rendimiento.
-3. **¿Puedo automatizar el proceso de conversión de forma programada?**
-   - Sí, integre esta funcionalidad dentro de scripts o aplicaciones que puedan ejecutarse según un cronograma.
-4. **¿Qué otros formatos de archivos puedo convertir usando Aspose.Cells?**
-   - Además de CSV, admite varios formatos relacionados con Excel como XLSX, XLSM y más.
-5. **¿Existe soporte para operaciones multiproceso con Aspose.Cells?**
-   - Si bien no es inherentemente seguro para subprocesos, diseñe su aplicación para manejar el procesamiento de libros de trabajo en subprocesos separados con cuidado.
+
+**¿Cuál es la principal ventaja de utilizar Aspose.Cells para .NET para conversiones CSV?**  
+Simplifica las manipulaciones complejas de Excel, incluidas las opciones de recorte durante la conversión.
+
+**¿Cómo manejo conjuntos de datos grandes con Aspose.Cells?**  
+Optimice el uso de la memoria y deseche los objetos adecuadamente para mantener el rendimiento.
+
+**¿Puedo automatizar el proceso de conversión de forma programada?**  
+Sí, integre esta funcionalidad dentro de scripts o aplicaciones que puedan ejecutarse según un cronograma.
+
+**¿Qué otros formatos de archivos puedo convertir usando Aspose.Cells?**  
+Además de CSV, admite varios formatos relacionados con Excel como XLSX, XLSM y más.
+
+**¿Existe soporte para operaciones multiproceso con Aspose.Cells?**  
+Si bien no es inherentemente seguro para subprocesos, diseñe su aplicación para manejar el procesamiento de libros de trabajo en subprocesos separados con cuidado.
 
 ## Recursos
 - [Documentación de Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

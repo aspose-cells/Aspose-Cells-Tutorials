@@ -190,8 +190,8 @@ Untuk mempelajari lebih dalam kemampuan Aspose.Cells, pertimbangkan untuk menjel
 
 ## GYIK szekció
 
-1. **Berapa versi Java minimum yang diperlukan untuk Aspose.Cells?**
-   - JDK 8 atau lebih baru.
+**Berapa versi Java minimum yang diperlukan untuk Aspose.Cells?**  
+JDK 8 atau lebih baru.
 
-2. **Bisakah saya menggunakan Aspose.Cells dengan alat pembangun lain selain Maven/Gradle?**
-   - Ya, Anda dapat mengunduh dan menambahkan file JAR secara manual ke classpath proyek Anda.
+**Bisakah saya menggunakan Aspose.Cells dengan alat pembangun lain selain Maven/Gradle?**  
+Ya, Anda dapat mengunduh dan menambahkan file JAR secara manual ke classpath proyek Anda.

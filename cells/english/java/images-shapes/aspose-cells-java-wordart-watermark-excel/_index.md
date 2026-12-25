@@ -214,16 +214,20 @@ Explore further features of Aspose.Cells by integrating it with other systems or
 
 ## FAQ Section
 
-1. **What is the best way to apply watermarks across multiple worksheets?**
-   - Iterate through each worksheet using a loop, applying the watermark similarly as demonstrated.
-2. **Can I change the font style or size in the WordArt?**
-   - Yes, adjust the parameters in `addTextEffect` for custom fonts and sizes.
-3. **How do I handle exceptions when saving files?**
-   - Use try-catch blocks to manage potential file I/O errors during save operations.
-4. **Is it possible to use watermarks without evaluation limitations?**
-   - Yes, apply a valid license as discussed in the setup section.
-5. **Where can I find more examples of Aspose.Cells features?**
-   - Visit [Aspose's Documentation](https://reference.aspose.com/cells/java/) for comprehensive guides and API references.
+**What is the best way to apply watermarks across multiple worksheets?**  
+Iterate through each worksheet using a loop, applying the watermark similarly as demonstrated.
+
+**Can I change the font style or size in the WordArt?**  
+Yes, adjust the parameters in `addTextEffect` for custom fonts and sizes.
+
+**How do I handle exceptions when saving files?**  
+Use try-catch blocks to manage potential file I/O errors during save operations.
+
+**Is it possible to use watermarks without evaluation limitations?**  
+Yes, apply a valid license as discussed in the setup section.
+
+**Where can I find more examples of Aspose.Cells features?**  
+Visit [Aspose's Documentation](https://reference.aspose.com/cells/java/) for comprehensive guides and API references.
 
 ## Resources
 

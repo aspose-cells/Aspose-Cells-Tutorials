@@ -137,16 +137,21 @@ workbook.save(dataDir + "InsertDeleteRows_out.xls");
 接下來，請考慮探索 Aspose.Cells 的其他功能，例如單元格格式化或圖表生成，以進一步擴展您的 Excel 管理工具包。
 
 ## 常見問題部分
-1. **什麼是 Aspose.Cells？** 
-   Aspose.Cells 是一個功能強大的函式庫，可以使用包括 Java 在內的各種程式語言以程式設計方式管理 Excel 檔案。
-2. **我可以將 Aspose.Cells 與其他電子表格格式一起使用嗎？**
-   是的，Aspose.Cells 支援多種格式，例如 XLSX、CSV 和 PDF 等。
-3. **插入或刪除行時如何處理異常？**
-   始終將您的操作包裝在 try-catch 區塊中，以便優雅地管理潛在錯誤。
-4. **插入或刪除的行數是否有限制？**
-   雖然 Aspose.Cells 支援大型資料集，但效能可能會因係統資源和 Excel 檔案的複雜性而異。
-5. **我可以同時為多個文件自動執行這些過程嗎？**
-   是的，您可以在應用程式中循環遍歷多個檔案以程式設計方式應用行操作。
+
+**什麼是 Aspose.Cells？**  
+Aspose.Cells 是一個功能強大的函式庫，可以使用包括 Java 在內的各種程式語言以程式設計方式管理 Excel 檔案。
+
+**我可以將 Aspose.Cells 與其他電子表格格式一起使用嗎？**  
+是的，Aspose.Cells 支援多種格式，例如 XLSX、CSV 和 PDF 等。
+
+**插入或刪除行時如何處理異常？**  
+始終將您的操作包裝在 try-catch 區塊中，以便優雅地管理潛在錯誤。
+
+**插入或刪除的行數是否有限制？**  
+雖然 Aspose.Cells 支援大型資料集，但效能可能會因係統資源和 Excel 檔案的複雜性而異。
+
+**我可以同時為多個文件自動執行這些過程嗎？**  
+是的，您可以在應用程式中循環遍歷多個檔案以程式設計方式應用行操作。
 
 ## 資源
 - [Aspose.Cells文檔](https://reference.aspose.com/cells/java/)

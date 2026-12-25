@@ -142,16 +142,21 @@ Anda kini telah menguasai cara mengakses bentuk non-primitif menggunakan Aspose.
 Siap untuk menyelami lebih dalam? Cobalah menerapkan solusi ini dalam proyek Anda hari ini!
 
 ## GYIK szekció
-1. **Apa bentuk non-primitif di Excel?**
-   - Bentuk non-primitif adalah grafik kompleks di luar bentuk geometris dasar, yang memungkinkan desain rumit.
-2. **Bagaimana cara menangani file Excel besar dengan banyak bentuk menggunakan Aspose.Cells?**
-   - Optimalkan dengan memproses bentuk secara batch dan memanfaatkan fitur caching Aspose.
-3. **Bisakah bentuk non-primitif diedit setelah diakses melalui Aspose.Cells?**
-   - Ya, Anda dapat mengubah properti seperti ukuran dan posisi setelah diakses.
-4. **Apa yang harus saya lakukan jika bentuk saya tidak dikenali sebagai non-primitif?**
-   - Verifikasi jenis bentuk menggunakan `AutoShapeType` dan pastikan itu didefinisikan dengan benar di Excel.
-5. **Apakah ada batasan saat mengakses bentuk dengan Aspose.Cells?**
-   - Meskipun komprehensif, Aspose.Cells mungkin memiliki dukungan terbatas untuk grafik yang sangat rumit atau khusus yang dibuat di luar alat standar.
+
+**Apa bentuk non-primitif di Excel?**  
+Bentuk non-primitif adalah grafik kompleks di luar bentuk geometris dasar, yang memungkinkan desain rumit.
+
+**Bagaimana cara menangani file Excel besar dengan banyak bentuk menggunakan Aspose.Cells?**  
+Optimalkan dengan memproses bentuk secara batch dan memanfaatkan fitur caching Aspose.
+
+**Bisakah bentuk non-primitif diedit setelah diakses melalui Aspose.Cells?**  
+Ya, Anda dapat mengubah properti seperti ukuran dan posisi setelah diakses.
+
+**Apa yang harus saya lakukan jika bentuk saya tidak dikenali sebagai non-primitif?**  
+Verifikasi jenis bentuk menggunakan `AutoShapeType` dan pastikan itu didefinisikan dengan benar di Excel.
+
+**Apakah ada batasan saat mengakses bentuk dengan Aspose.Cells?**  
+Meskipun komprehensif, Aspose.Cells mungkin memiliki dukungan terbatas untuk grafik yang sangat rumit atau khusus yang dibuat di luar alat standar.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

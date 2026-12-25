@@ -133,20 +133,20 @@ Bu teknikleri projelerinizde uygulamayı deneyin ve Excel otomasyon süreçlerin
 
 ## SSS Bölümü
 
-1. **Excel şekillerinden parıltı efektlerini okumanın amacı nedir?**
-   - Parıltı efektlerinin okunması, programlı manipülasyona olanak tanır ve belgeler arasında tutarlı bir stil sağlar.
+**Excel şekillerinden parıltı efektlerini okumanın amacı nedir?**  
+Parıltı efektlerinin okunması, programlı manipülasyona olanak tanır ve belgeler arasında tutarlı bir stil sağlar.
 
-2. **Lisans olmadan Aspose.Cells'i kullanabilir miyim?**
-   - Evet, özelliklerini değerlendirmek için ücretsiz deneme veya geçici lisansla başlayabilirsiniz.
+**Lisans olmadan Aspose.Cells'i kullanabilir miyim?**  
+Evet, özelliklerini değerlendirmek için ücretsiz deneme veya geçici lisansla başlayabilirsiniz.
 
-3. **Excel dosyasında birden fazla şekli nasıl işlerim?**
-   - Döngü boyunca `Shapes` Çalışma kağıtlarını toplayın ve mantığınızı her şekle uygulayın.
+**Excel dosyasında birden fazla şekli nasıl işlerim?**  
+Döngü boyunca `Shapes` Çalışma kağıtlarını toplayın ve mantığınızı her şekle uygulayın.
 
-4. **Aspose.Cells ile çalışırken karşılaşılan yaygın sorunlar nelerdir?**
-   - Sürümler arasında önemli değişiklikler olabileceğinden, kütüphanenin doğru sürümüne başvurduğunuzdan emin olun.
+**Aspose.Cells ile çalışırken karşılaşılan yaygın sorunlar nelerdir?**  
+Sürümler arasında önemli değişiklikler olabileceğinden, kütüphanenin doğru sürümüne başvurduğunuzdan emin olun.
 
-5. **Parıltı efektlerini okuduktan sonra değiştirmek mümkün müdür?**
-   - Evet, Aspose.Cells parıltı efektleri de dahil olmak üzere mevcut şekil özelliklerinin değiştirilmesine olanak tanır.
+**Parıltı efektlerini okuduktan sonra değiştirmek mümkün müdür?**  
+Evet, Aspose.Cells parıltı efektleri de dahil olmak üzere mevcut şekil özelliklerinin değiştirilmesine olanak tanır.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/)

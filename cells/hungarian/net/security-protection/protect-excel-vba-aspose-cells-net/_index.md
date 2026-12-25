@@ -136,20 +136,20 @@ Megtanulta, hogyan érheti el, védheti és ellenőrizheti a VBA-projektek véde
 
 ## GYIK szekció
 
-1. **Hogyan szerezhetek ideiglenes licencet az Aspose.Cells-hez?**
-   - Látogatás [ezt a linket](https://purchase.aspose.com/temporary-license/) ideiglenes engedélyt kérni.
+**Hogyan szerezhetek ideiglenes licencet az Aspose.Cells-hez?**  
+Látogatás [ezt a linket](https://purchase.aspose.com/temporary-license/) ideiglenes engedélyt kérni.
 
-2. **Használhatom az Aspose.Cells-t bármilyen .NET alkalmazásban?**
-   - Igen, különféle .NET alkalmazásokat támogat, beleértve a webes és asztali projekteket is.
+**Használhatom az Aspose.Cells-t bármilyen .NET alkalmazásban?**  
+Igen, különféle .NET alkalmazásokat támogat, beleértve a webes és asztali projekteket is.
 
-3. **Van támogatás mind a 32 bites, mind a 64 bites platformokhoz?**
-   - Abszolút! Az Aspose.Cells zökkenőmentesen működik különböző platformarchitektúrákon.
+**Van támogatás mind a 32 bites, mind a 64 bites platformokhoz?**  
+Abszolút! Az Aspose.Cells zökkenőmentesen működik különböző platformarchitektúrákon.
 
-4. **Milyen előnyei vannak egy VBA-projekt védelmének?**
-   - Megakadályozza a jogosulatlan módosításokat, biztosítva az adatok integritását és biztonságát.
+**Milyen előnyei vannak egy VBA-projekt védelmének?**  
+Megakadályozza a jogosulatlan módosításokat, biztosítva az adatok integritását és biztonságát.
 
-5. **Hogyan optimalizálhatom a teljesítményt nagy Excel fájlok használata esetén?**
-   - Alkalmazzon memóriakezelési legjobb gyakorlatokat, például a nem használt objektumok azonnali megsemmisítését.
+**Hogyan optimalizálhatom a teljesítményt nagy Excel fájlok használata esetén?**  
+Alkalmazzon memóriakezelési legjobb gyakorlatokat, például a nem használt objektumok azonnali megsemmisítését.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

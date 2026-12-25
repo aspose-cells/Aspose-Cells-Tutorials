@@ -119,16 +119,21 @@ wb.Save(outputDir + "outputAddWordArtTextWithBuiltinStyle.xlsx");
 Excel 문서를 더욱 멋지게 만들 준비가 되셨나요? [Aspose.Cells 문서](https://reference.aspose.com/cells/net/) 더욱 고급 기능을 원하시면!
 
 ## FAQ 섹션
-1. **Word Art 스타일을 추가로 사용자 정의할 수 있나요?**
-   - 기본 제공 스타일을 사용하면 빠르게 시작할 수 있지만, Aspose.Cells를 사용하면 필요한 경우 세부적인 사용자 정의가 가능합니다.
-2. **시트당 Word Art 요소 수에 제한이 있나요?**
-   - 명확한 제한은 없지만, 과도하게 사용하면 성능이 저하될 수 있습니다.
-3. **Aspose.Cells 라이브러리를 어떻게 업데이트하나요?**
-   - NuGet 명령을 사용하거나 다음에서 최신 버전을 다운로드하세요. [Aspose의 릴리스 페이지](https://releases.aspose.com/cells/net/).
-4. **Excel Online에서 Word Art를 사용할 수 있나요?**
-   - 네, .xlsx와 같은 호환되는 형식으로 저장한다면 가능합니다.
-5. **Aspose.Cells 라이선스가 없으면 어떻게 되나요?**
-   - 라이브러리는 계속 작동하지만 워터마크와 특정 기능의 제한 등의 제한 사항이 있습니다.
+
+**Word Art 스타일을 추가로 사용자 정의할 수 있나요?**  
+기본 제공 스타일을 사용하면 빠르게 시작할 수 있지만, Aspose.Cells를 사용하면 필요한 경우 세부적인 사용자 정의가 가능합니다.
+
+**시트당 Word Art 요소 수에 제한이 있나요?**  
+명확한 제한은 없지만, 과도하게 사용하면 성능이 저하될 수 있습니다.
+
+**Aspose.Cells 라이브러리를 어떻게 업데이트하나요?**  
+NuGet 명령을 사용하거나 다음에서 최신 버전을 다운로드하세요. [Aspose의 릴리스 페이지](https://releases.aspose.com/cells/net/).
+
+**Excel Online에서 Word Art를 사용할 수 있나요?**  
+네, .xlsx와 같은 호환되는 형식으로 저장한다면 가능합니다.
+
+**Aspose.Cells 라이선스가 없으면 어떻게 되나요?**  
+라이브러리는 계속 작동하지만 워터마크와 특정 기능의 제한 등의 제한 사항이 있습니다.
 
 ## 자원
 - **선적 서류 비치**: [Aspose.Cells 문서](https://reference.aspose.com/cells/net/)

@@ -133,16 +133,21 @@ Trong hướng dẫn này, chúng tôi đã khám phá cách Aspose.Cells for .N
 **Các bước tiếp theo**:Thử nghiệm các chức năng khác của Aspose.Cells hoặc khám phá các tính năng nâng cao hơn như thao tác dữ liệu và tạo biểu đồ.
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Cells dành cho .NET là gì?**
-   - Một thư viện cho phép các nhà phát triển tạo, sửa đổi và chuyển đổi các tệp Excel theo chương trình.
-2. **Làm thế nào để áp dụng thiết lập bảo vệ cho toàn bộ bảng tính?**
-   - Bảo vệ từng trang tính bằng cách sử dụng `worksheet.Protection` thuộc tính như được hiển thị ở trên.
-3. **Tôi có thể sử dụng Aspose.Cells với các ngôn ngữ lập trình khác không?**
-   - Có, Aspose cung cấp phiên bản cho Java, C++ và nhiều ngôn ngữ khác.
-4. **Aspose.Cells hỗ trợ những định dạng tệp nào?**
-   - Nó hỗ trợ XLS, XLSX, CSV, HTML, PDF và nhiều định dạng khác.
-5. **Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả?**
-   - Sử dụng FileStreams để quản lý hiệu quả việc sử dụng bộ nhớ trong quá trình xử lý.
+
+**Aspose.Cells dành cho .NET là gì?**  
+Một thư viện cho phép các nhà phát triển tạo, sửa đổi và chuyển đổi các tệp Excel theo chương trình.
+
+**Làm thế nào để áp dụng thiết lập bảo vệ cho toàn bộ bảng tính?**  
+Bảo vệ từng trang tính bằng cách sử dụng `worksheet.Protection` thuộc tính như được hiển thị ở trên.
+
+**Tôi có thể sử dụng Aspose.Cells với các ngôn ngữ lập trình khác không?**  
+Có, Aspose cung cấp phiên bản cho Java, C++ và nhiều ngôn ngữ khác.
+
+**Aspose.Cells hỗ trợ những định dạng tệp nào?**  
+Nó hỗ trợ XLS, XLSX, CSV, HTML, PDF và nhiều định dạng khác.
+
+**Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả?**  
+Sử dụng FileStreams để quản lý hiệu quả việc sử dụng bộ nhớ trong quá trình xử lý.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Aspose.Cells cho .NET](https://reference.aspose.com/cells/net/)

@@ -172,16 +172,20 @@ Fedezze fel az Aspose.Cells további funkcióit a következővel kapcsolatban: [
 
 ## GYIK szekció
 
-1. **Hogyan kezdhetem el az Aspose.Cells használatát Java-ban?**
-   - Kezdd a projektedben a könyvtár beállításával Maven vagy Gradle használatával, a fent látható módon.
-2. **Alkalmazhatok több stílust egy cellára?**
-   - Igen, beállíthat különféle stílustulajdonságokat a `Style` objektumot, mielőtt egy cellára alkalmazná.
-3. **Mit tegyek, ha a munkafüzetem túl nagy a memóriához képest?**
-   - Fontolja meg az adatok kisebb egységekben történő feldolgozását, vagy optimalizálja az erőforrás-felhasználást a fent vázolt teljesítménybeli szempontok szerint.
-4. **Van mód az Aspose.Cells funkcióinak tesztelésére licenc vásárlása nélkül?**
-   - Ideiglenes jogosítványt igényelhet a [Aspose weboldal](https://purchase.aspose.com/temporary-license/) hogy felmérje a teljes képességeit.
-5. **Integrálhatom az Aspose.Cells-t más Java könyvtárakkal vagy keretrendszerekkel?**
-   - Igen, kompatibilisre tervezték, és zökkenőmentesen integrálható különféle Java-alapú alkalmazásokba.
+**Hogyan kezdhetem el az Aspose.Cells használatát Java-ban?**  
+Kezdd a projektedben a könyvtár beállításával Maven vagy Gradle használatával, a fent látható módon.
+
+**Alkalmazhatok több stílust egy cellára?**  
+Igen, beállíthat különféle stílustulajdonságokat a `Style` objektumot, mielőtt egy cellára alkalmazná.
+
+**Mit tegyek, ha a munkafüzetem túl nagy a memóriához képest?**  
+Fontolja meg az adatok kisebb egységekben történő feldolgozását, vagy optimalizálja az erőforrás-felhasználást a fent vázolt teljesítménybeli szempontok szerint.
+
+**Van mód az Aspose.Cells funkcióinak tesztelésére licenc vásárlása nélkül?**  
+Ideiglenes jogosítványt igényelhet a [Aspose weboldal](https://purchase.aspose.com/temporary-license/) hogy felmérje a teljes képességeit.
+
+**Integrálhatom az Aspose.Cells-t más Java könyvtárakkal vagy keretrendszerekkel?**  
+Igen, kompatibilisre tervezték, és zökkenőmentesen integrálható különféle Java-alapú alkalmazásokba.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Cells Java dokumentáció](https://reference.aspose.com/cells/java/)

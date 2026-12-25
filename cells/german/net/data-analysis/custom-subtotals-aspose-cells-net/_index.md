@@ -139,16 +139,21 @@ In diesem Tutorial wurde die Implementierung benutzerdefinierter Zwischensummen 
 **Nächste Schritte:** Experimentieren Sie weiter, indem Sie andere Konsolidierungsfunktionen hinzufügen oder diese Funktionen in größere Anwendungen integrieren.
 
 ## FAQ-Bereich
-1. **Was ist Aspose.Cells für .NET?**
-   - Es handelt sich um eine Bibliothek, die es Entwicklern ermöglicht, programmgesteuert mit Excel-Dateien zu arbeiten, ohne dass Microsoft Office installiert sein muss.
-2. **Wie gehe ich mit Fehlern bei der Berechnung von Formeln um?**
-   - Stellen Sie sicher, dass alle Zellbereiche richtig angegeben sind, und prüfen Sie, ob Ihre Arbeitsmappe zirkuläre Referenzen enthält.
-3. **Kann ich benutzerdefinierte Zwischensummenbeschriftungen für verschiedene Funktionen anwenden?**
-   - Ja, verlängern Sie die `GetTotalName` Methode zur Handhabung verschiedener Konsolidierungsfunktionstypen über bloße Durchschnittswerte hinaus.
-4. **Ist die Nutzung von Aspose.Cells kostenlos?**
-   - Eine Testversion mit vollem Funktionsumfang ist 30 Tage lang verfügbar. Für die weitere Nutzung ist der Erwerb einer Lizenz erforderlich.
-5. **Kann ich mit dieser Bibliothek mehrere Arbeitsmappen gleichzeitig verarbeiten?**
-   - Ja, indem Sie in einer Schleife über jede Arbeitsmappe iterieren und ähnliche Operationen anwenden, wie oben gezeigt.
+
+**Was ist Aspose.Cells für .NET?**  
+Es handelt sich um eine Bibliothek, die es Entwicklern ermöglicht, programmgesteuert mit Excel-Dateien zu arbeiten, ohne dass Microsoft Office installiert sein muss.
+
+**Wie gehe ich mit Fehlern bei der Berechnung von Formeln um?**  
+Stellen Sie sicher, dass alle Zellbereiche richtig angegeben sind, und prüfen Sie, ob Ihre Arbeitsmappe zirkuläre Referenzen enthält.
+
+**Kann ich benutzerdefinierte Zwischensummenbeschriftungen für verschiedene Funktionen anwenden?**  
+Ja, verlängern Sie die `GetTotalName` Methode zur Handhabung verschiedener Konsolidierungsfunktionstypen über bloße Durchschnittswerte hinaus.
+
+**Ist die Nutzung von Aspose.Cells kostenlos?**  
+Eine Testversion mit vollem Funktionsumfang ist 30 Tage lang verfügbar. Für die weitere Nutzung ist der Erwerb einer Lizenz erforderlich.
+
+**Kann ich mit dieser Bibliothek mehrere Arbeitsmappen gleichzeitig verarbeiten?**  
+Ja, indem Sie in einer Schleife über jede Arbeitsmappe iterieren und ähnliche Operationen anwenden, wie oben gezeigt.
 
 ## Ressourcen
 - [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/)

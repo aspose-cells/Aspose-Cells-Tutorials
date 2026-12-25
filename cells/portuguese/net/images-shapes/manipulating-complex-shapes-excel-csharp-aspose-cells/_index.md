@@ -142,16 +142,21 @@ Agora você domina o acesso a formas não primitivas usando o Aspose.Cells para 
 Pronto para se aprofundar? Experimente implementar essas soluções em seus projetos hoje mesmo!
 
 ## Seção de perguntas frequentes
-1. **O que é uma forma não primitiva no Excel?**
-   - Formas não primitivas são gráficos complexos que vão além das formas geométricas básicas, permitindo designs intrincados.
-2. **Como lidar com arquivos grandes do Excel com muitas formas usando o Aspose.Cells?**
-   - Otimize processando formas em lotes e aproveitando os recursos de cache do Aspose.
-3. **Formas não primitivas podem ser editadas após serem acessadas através do Aspose.Cells?**
-   - Sim, você pode modificar propriedades como tamanho e posição quando elas forem acessadas.
-4. **O que devo fazer se minha forma não for reconhecida como não primitiva?**
-   - Verifique o tipo de forma usando `AutoShapeType` e garantir que ele esteja definido corretamente no Excel.
-5. **Há alguma limitação ao acessar formas com Aspose.Cells?**
-   - Embora abrangente, o Aspose.Cells pode ter suporte limitado para gráficos muito complexos ou personalizados criados fora das ferramentas padrões.
+
+**O que é uma forma não primitiva no Excel?**  
+Formas não primitivas são gráficos complexos que vão além das formas geométricas básicas, permitindo designs intrincados.
+
+**Como lidar com arquivos grandes do Excel com muitas formas usando o Aspose.Cells?**  
+Otimize processando formas em lotes e aproveitando os recursos de cache do Aspose.
+
+**Formas não primitivas podem ser editadas após serem acessadas através do Aspose.Cells?**  
+Sim, você pode modificar propriedades como tamanho e posição quando elas forem acessadas.
+
+**O que devo fazer se minha forma não for reconhecida como não primitiva?**  
+Verifique o tipo de forma usando `AutoShapeType` e garantir que ele esteja definido corretamente no Excel.
+
+**Há alguma limitação ao acessar formas com Aspose.Cells?**  
+Embora abrangente, o Aspose.Cells pode ter suporte limitado para gráficos muito complexos ou personalizados criados fora das ferramentas padrões.
 
 ## Recursos
 - [Documentação do Aspose.Cells](https://reference.aspose.com/cells/net/)

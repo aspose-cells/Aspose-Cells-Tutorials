@@ -181,20 +181,20 @@ Ebben az oktatóanyagban az Aspose.Cells .NET használatával létrehozott és h
 
 ## GYIK szekció
 
-1. **Mi az az uniótartomány az Excelben?**
-   - Egy egyesített tartomány lehetővé teszi több, nem összefüggő cellatartomány egyetlenként való kezelését, leegyszerűsítve az adatkezelési feladatokat a különböző oszlopok között.
+**Mi az az uniótartomány az Excelben?**  
+Egy egyesített tartomány lehetővé teszi több, nem összefüggő cellatartomány egyetlenként való kezelését, leegyszerűsítve az adatkezelési feladatokat a különböző oszlopok között.
 
-2. **Hogyan telepíthetem az Aspose.Cells for .NET-et?**
-   - Használja a megadott telepítési parancsokat a .NET CLI-n vagy a NuGet Package Manager konzolon keresztül.
+**Hogyan telepíthetem az Aspose.Cells for .NET-et?**  
+Használja a megadott telepítési parancsokat a .NET CLI-n vagy a NuGet Package Manager konzolon keresztül.
 
-3. **Használhatom az Aspose.Cells-t nagy adathalmazokkal?**
-   - Igen, de a memóriahasználat hatékony kezelése érdekében érdemes megfontolni a darabokban történő feldolgozást.
+**Használhatom az Aspose.Cells-t nagy adathalmazokkal?**  
+Igen, de a memóriahasználat hatékony kezelése érdekében érdemes megfontolni a darabokban történő feldolgozást.
 
-4. **Mi van, ha az egyesített tartományom több munkalapot is átfog?**
-   - Jelenleg az egyesítési tartományok az ugyanazon munkalapon belüli cellákra korlátozódnak. Több munkalapos műveletek esetén érdemes alternatív stratégiákat vagy manuális módszereket fontolóra venni.
+**Mi van, ha az egyesített tartományom több munkalapot is átfog?**  
+Jelenleg az egyesítési tartományok az ugyanazon munkalapon belüli cellákra korlátozódnak. Több munkalapos műveletek esetén érdemes alternatív stratégiákat vagy manuális módszereket fontolóra venni.
 
-5. **Van-e korlátozás arra vonatkozóan, hogy hány tartományt foglalhatok bele egy unióba?**
-   - Bár az Aspose.Cells nem korlátozza explicit módon a tartományok számát, a teljesítmény romolhat a túl sok nagy és összetett unió esetén.
+**Van-e korlátozás arra vonatkozóan, hogy hány tartományt foglalhatok bele egy unióba?**  
+Bár az Aspose.Cells nem korlátozza explicit módon a tartományok számát, a teljesítmény romolhat a túl sok nagy és összetett unió esetén.
 
 ## Erőforrás
 

@@ -147,16 +147,21 @@ Teraz wiesz, jak używać Aspose.Cells for Java do usuwania pustych wierszy z sk
 Eksperymentuj z innymi możliwościami, takimi jak formatowanie komórek lub łączenie arkuszy. Sprawdź [Dokumentacja Aspose](https://reference.aspose.com/cells/java/) aby uzyskać dostęp do dodatkowych metod i funkcjonalności.
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.Cells dla Java?**
-   Potężna biblioteka umożliwiająca programową pracę z plikami Excela w języku Java.
-2. **Jak efektywnie obsługiwać duże zbiory danych?**
-   Stosuj praktyki zarządzania pamięcią i rozważ przetwarzanie danych w blokach.
-3. **Czy mogę używać tego kodu z innymi formatami arkuszy kalkulacyjnych, np. CSV?**
-   Tak, Aspose.Cells obsługuje różne formaty, w tym XLSX, XLS i CSV.
-4. **Co zrobić, jeśli biblioteka nie działa prawidłowo?**
-   Sprawdź dokładnie konfigurację swojego środowiska i upewnij się, że używasz zgodnych wersji zależności.
-5. **Czy istnieją jakieś ograniczenia dotyczące usuwania pustych wierszy tą metodą?**
-   Podstawowym ograniczeniem jest wydajność; bardzo duże pliki mogą wymagać strategii optymalizacji.
+
+**Czym jest Aspose.Cells dla Java?**  
+Potężna biblioteka umożliwiająca programową pracę z plikami Excela w języku Java.
+
+**Jak efektywnie obsługiwać duże zbiory danych?**  
+Stosuj praktyki zarządzania pamięcią i rozważ przetwarzanie danych w blokach.
+
+**Czy mogę używać tego kodu z innymi formatami arkuszy kalkulacyjnych, np. CSV?**  
+Tak, Aspose.Cells obsługuje różne formaty, w tym XLSX, XLS i CSV.
+
+**Co zrobić, jeśli biblioteka nie działa prawidłowo?**  
+Sprawdź dokładnie konfigurację swojego środowiska i upewnij się, że używasz zgodnych wersji zależności.
+
+**Czy istnieją jakieś ograniczenia dotyczące usuwania pustych wierszy tą metodą?**  
+Podstawowym ograniczeniem jest wydajność; bardzo duże pliki mogą wymagać strategii optymalizacji.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells dla Java](https://reference.aspose.com/cells/java/)

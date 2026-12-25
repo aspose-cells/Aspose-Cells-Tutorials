@@ -126,16 +126,21 @@ Trong hướng dẫn này, chúng tôi đã khám phá cách sử dụng Aspose.
 **Kêu gọi hành động:** Hãy thử triển khai giải pháp này vào dự án tiếp theo của bạn để xem nó biến đổi báo cáo Excel của bạn như thế nào!
 
 ## Phần Câu hỏi thường gặp
-1. **Công dụng chính của việc ghép ảnh thành họa tiết là gì?**
-   - Tăng cường sức hấp dẫn về mặt thị giác và nhận diện thương hiệu bằng cách lặp lại các họa tiết bên trong hình dạng.
-2. **Tôi có thể sử dụng bất kỳ định dạng hình ảnh nào cho họa tiết không?**
-   - Có, Aspose.Cells hỗ trợ nhiều định dạng như PNG, JPEG, BMP, v.v., với tính năng hỗ trợ độ trong suốt trong PNG.
-3. **Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả?**
-   - Sử dụng các tính năng như cài đặt tối ưu hóa bộ nhớ và xử lý hàng loạt để quản lý việc sử dụng tài nguyên hiệu quả.
-4. **Có những tùy chọn cấp phép nào cho Aspose.Cells?**
-   - Các tùy chọn bao gồm bản dùng thử miễn phí, giấy phép tạm thời để thử nghiệm hoặc mua giấy phép đầy đủ để sử dụng cho mục đích sản xuất.
-5. **Tôi có thể tìm thêm tài nguyên về Aspose.Cells ở đâu?**
-   - Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/cells/net/) và diễn đàn cộng đồng để có hướng dẫn chi tiết và hỗ trợ.
+
+**Công dụng chính của việc ghép ảnh thành họa tiết là gì?**  
+Tăng cường sức hấp dẫn về mặt thị giác và nhận diện thương hiệu bằng cách lặp lại các họa tiết bên trong hình dạng.
+
+**Tôi có thể sử dụng bất kỳ định dạng hình ảnh nào cho họa tiết không?**  
+Có, Aspose.Cells hỗ trợ nhiều định dạng như PNG, JPEG, BMP, v.v., với tính năng hỗ trợ độ trong suốt trong PNG.
+
+**Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả?**  
+Sử dụng các tính năng như cài đặt tối ưu hóa bộ nhớ và xử lý hàng loạt để quản lý việc sử dụng tài nguyên hiệu quả.
+
+**Có những tùy chọn cấp phép nào cho Aspose.Cells?**  
+Các tùy chọn bao gồm bản dùng thử miễn phí, giấy phép tạm thời để thử nghiệm hoặc mua giấy phép đầy đủ để sử dụng cho mục đích sản xuất.
+
+**Tôi có thể tìm thêm tài nguyên về Aspose.Cells ở đâu?**  
+Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/cells/net/) và diễn đàn cộng đồng để có hướng dẫn chi tiết và hỗ trợ.
 
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu tham khảo Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

@@ -171,20 +171,21 @@ Bây giờ bạn đã thành thạo nghệ thuật sao chép và di chuyển cá
 Khám phá thêm các tính năng của Aspose.Cells, chẳng hạn như khả năng định dạng và thao tác dữ liệu, để tận dụng tối đa tiềm năng của công cụ này trong các dự án của bạn.
 
 ## Phần Câu hỏi thường gặp (H2)
-1. **Tôi có thể sao chép nhiều trang tính cùng một lúc không?**
-   - Có, lặp lại qua một tập hợp các bảng tính và sử dụng `Copy` phương pháp cho từng loại.
-   
-2. **Nếu trang tính đích đã tồn tại khi sao chép giữa các sổ làm việc thì sao?**
-   - Các `Add()` phương pháp này sẽ tạo một bảng tính mới bất kể tên hiện có; đảm bảo đặt tên duy nhất để tránh ghi đè.
-   
-3. **Làm thế nào để xử lý các tập tin lớn một cách hiệu quả?**
-   - Hãy cân nhắc chia nhỏ các nhiệm vụ thành nhiều phần nhỏ hơn và tận dụng các hoạt động không đồng bộ khi có thể.
 
-4. **Có thể chỉ sao chép dữ liệu đã chọn trong một trang tính không?**
-   - Aspose.Cells cho phép sao chép phạm vi ô, mang lại sự linh hoạt trong việc sao chép dữ liệu.
+**Tôi có thể sao chép nhiều trang tính cùng một lúc không?**  
+Có, lặp lại qua một tập hợp các bảng tính và sử dụng `Copy` phương pháp cho từng loại.
 
-5. **Có những lựa chọn cấp phép nào cho mục đích thương mại?**
-   - Aspose cung cấp nhiều mô hình định giá; hãy liên hệ với đội ngũ bán hàng của họ để biết thông tin chi tiết phù hợp với nhu cầu của bạn.
+**Nếu trang tính đích đã tồn tại khi sao chép giữa các sổ làm việc thì sao?**  
+Các `Add()` phương pháp này sẽ tạo một bảng tính mới bất kể tên hiện có; đảm bảo đặt tên duy nhất để tránh ghi đè.
+
+**Làm thế nào để xử lý các tập tin lớn một cách hiệu quả?**  
+Hãy cân nhắc chia nhỏ các nhiệm vụ thành nhiều phần nhỏ hơn và tận dụng các hoạt động không đồng bộ khi có thể.
+
+**Có thể chỉ sao chép dữ liệu đã chọn trong một trang tính không?**  
+Aspose.Cells cho phép sao chép phạm vi ô, mang lại sự linh hoạt trong việc sao chép dữ liệu.
+
+**Có những lựa chọn cấp phép nào cho mục đích thương mại?**  
+Aspose cung cấp nhiều mô hình định giá; hãy liên hệ với đội ngũ bán hàng của họ để biết thông tin chi tiết phù hợp với nhu cầu của bạn.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/cells/net/)

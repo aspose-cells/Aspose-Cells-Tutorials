@@ -135,16 +135,21 @@ Selamat! Anda telah menguasai cara mengonfigurasi Buku Kerja Aspose.Cells, mempr
 Siap untuk membawa kemampuan penanganan Excel Anda ke tingkat berikutnya? Cobalah menerapkan teknik-teknik ini dalam proyek Anda hari ini!
 
 ## GYIK szekció
-1. **Apa itu penanda pintar?**
-   - Penanda pintar adalah tempat penampung dalam berkas Excel yang dapat diganti secara dinamis dengan data aktual selama pemrosesan.
-2. **Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells segítségével?**
-   - Memproses data dalam potongan yang lebih kecil dan memanfaatkan praktik manajemen memori yang efisien.
-3. **Használhatom az Aspose.Cells-t kereskedelmi projektekhez?**
-   - Ya, tetapi Anda perlu membeli lisensi untuk lingkungan produksi.
-4. **Bagaimana jika buku kerja gagal disimpan?**
-   - Pastikan jalur keluaran Anda valid dan periksa izin berkas.
-5. **Apakah ada dukungan untuk format file lain selain Excel?**
-   - Aspose.Cells mendukung berbagai format spreadsheet termasuk XLSX, XLSB, CSV, dll.
+
+**Apa itu penanda pintar?**  
+Penanda pintar adalah tempat penampung dalam berkas Excel yang dapat diganti secara dinamis dengan data aktual selama pemrosesan.
+
+**Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells segítségével?**  
+Memproses data dalam potongan yang lebih kecil dan memanfaatkan praktik manajemen memori yang efisien.
+
+**Használhatom az Aspose.Cells-t kereskedelmi projektekhez?**  
+Ya, tetapi Anda perlu membeli lisensi untuk lingkungan produksi.
+
+**Bagaimana jika buku kerja gagal disimpan?**  
+Pastikan jalur keluaran Anda valid dan periksa izin berkas.
+
+**Apakah ada dukungan untuk format file lain selain Excel?**  
+Aspose.Cells mendukung berbagai format spreadsheet termasuk XLSX, XLSB, CSV, dll.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/java/)

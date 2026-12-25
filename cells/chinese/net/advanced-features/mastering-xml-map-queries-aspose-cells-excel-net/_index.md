@@ -126,16 +126,21 @@ foreach (var item in results)
 现在您已经学习了如何设置和使用 Aspose.Cells for .NET 在 Excel 中使用 C# 执行 XML 映射查询。掌握这些知识后，您将能够通过高效集成复杂的数据结构来增强您的应用程序。为了进一步探索，您可以尝试不同的查询路径，或将这些功能集成到更大的系统中。
 
 ## 常见问题解答部分
-1. **Excel 中的 XML 映射是什么？**
-   - XML 映射允许将 XML 数据元素映射到 Excel 工作表中的特定单元格。
-2. **我可以立即使用 Aspose.Cells for .NET 而不购买许可证吗？**
-   - 是的，您可以从免费试用版或临时许可证开始进行评估。
-3. **如何有效地处理大型 XML 文件？**
-   - 通过查询精确路径和在处理过程中有效地管理内存进行优化。
-4. **是否可以从 XML 源自动更新 Excel 数据？**
-   - 当然，利用 XML Map 功能可以实现基于 XML 数据变化的动态更新。
-5. **在哪里可以找到有关 Aspose.Cells 的更多资源或支持？**
-   - 访问 [Aspose 文档](https://reference.aspose.com/cells/net/) 和他们的 [支持论坛](https://forum.aspose.com/c/cells/9) 以获得广泛的指南和社区帮助。
+
+**Excel 中的 XML 映射是什么？**  
+XML 映射允许将 XML 数据元素映射到 Excel 工作表中的特定单元格。
+
+**我可以立即使用 Aspose.Cells for .NET 而不购买许可证吗？**  
+是的，您可以从免费试用版或临时许可证开始进行评估。
+
+**如何有效地处理大型 XML 文件？**  
+通过查询精确路径和在处理过程中有效地管理内存进行优化。
+
+**是否可以从 XML 源自动更新 Excel 数据？**  
+当然，利用 XML Map 功能可以实现基于 XML 数据变化的动态更新。
+
+**在哪里可以找到有关 Aspose.Cells 的更多资源或支持？**  
+访问 [Aspose 文档](https://reference.aspose.com/cells/net/) 和他们的 [支持论坛](https://forum.aspose.com/c/cells/9) 以获得广泛的指南和社区帮助。
 
 ## 资源
 - **文档**： [Aspose.Cells .NET参考](https://reference.aspose.com/cells/net/)

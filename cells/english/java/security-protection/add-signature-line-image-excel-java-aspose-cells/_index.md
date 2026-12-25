@@ -158,16 +158,21 @@ In this tutorial, we explored how to add a signature line to an image within an 
 We encourage you to try implementing these solutions and see how they can streamline your workflows. For further assistance, feel free to reach out to the Aspose community or check their comprehensive documentation.
 
 ## FAQ Section
-1. **How do I set up a temporary license for testing?**
-   - Visit [Aspose Temporary License](https://purchase.aspose.com/temporary-license/) and follow the instructions provided.
-2. **Can I add multiple signature lines to an image?**
-   - Currently, Aspose.Cells supports adding a single signature line per picture object.
-3. **What file formats does Aspose.Cells support?**
-   - It supports various Excel formats including XLSX, XLSM, and CSV.
-4. **Is it possible to manipulate existing images in Excel?**
-   - Yes, you can modify images using the `getPictures()` method after accessing them.
-5. **Where can I find detailed API documentation for Aspose.Cells?**
-   - Visit [Aspose Documentation](https://reference.aspose.com/cells/java/) for comprehensive guides and references.
+
+**How do I set up a temporary license for testing?**  
+Visit [Aspose Temporary License](https://purchase.aspose.com/temporary-license/) and follow the instructions provided.
+
+**Can I add multiple signature lines to an image?**  
+Currently, Aspose.Cells supports adding a single signature line per picture object.
+
+**What file formats does Aspose.Cells support?**  
+It supports various Excel formats including XLSX, XLSM, and CSV.
+
+**Is it possible to manipulate existing images in Excel?**  
+Yes, you can modify images using the `getPictures()` method after accessing them.
+
+**Where can I find detailed API documentation for Aspose.Cells?**  
+Visit [Aspose Documentation](https://reference.aspose.com/cells/java/) for comprehensive guides and references.
 
 ## Resources
 - **Documentation:** Explore detailed guides at [Aspose Reference](https://reference.aspose.com/cells/java/).

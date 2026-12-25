@@ -200,20 +200,20 @@ By now, you should have a solid understanding of how to create and manipulate Ex
 
 ## FAQ Section
 
-1. **How do I get started with Aspose.Cells for Java?**
-   - Begin by adding the library to your project via Maven or Gradle and exploring the [Aspose documentation](https://reference.aspose.com/cells/java/).
+**How do I get started with Aspose.Cells for Java?**  
+Begin by adding the library to your project via Maven or Gradle and exploring the [Aspose documentation](https://reference.aspose.com/cells/java/).
 
-2. **Can I use Aspose.Cells in a commercial application?**
-   - Yes, but you'll need to purchase a license for long-term usage.
+**Can I use Aspose.Cells in a commercial application?**  
+Yes, but you'll need to purchase a license for long-term usage.
 
-3. **What are some common issues when using Aspose.Cells?**
-   - Common issues include incorrect library versions or improper initialization. Ensure your setup matches the documentation guidelines.
+**What are some common issues when using Aspose.Cells?**  
+Common issues include incorrect library versions or improper initialization. Ensure your setup matches the documentation guidelines.
 
-4. **How can I optimize performance with large Excel files?**
-   - Utilize streaming APIs and manage memory by disposing of objects properly.
+**How can I optimize performance with large Excel files?**  
+Utilize streaming APIs and manage memory by disposing of objects properly.
 
-5. **Is there support available for troubleshooting?**
-   - Aspose offers a [support forum](https://forum.aspose.com/c/cells/9) where you can ask questions and get assistance from the community and developers.
+**Is there support available for troubleshooting?**  
+Aspose offers a [support forum](https://forum.aspose.com/c/cells/9) where you can ask questions and get assistance from the community and developers.
 
 ## Resources
 - [Aspose.Cells Documentation](https://reference.aspose.com/cells/java/)

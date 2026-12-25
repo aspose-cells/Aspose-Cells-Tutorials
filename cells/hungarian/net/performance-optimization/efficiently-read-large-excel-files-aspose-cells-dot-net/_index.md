@@ -124,16 +124,21 @@ Az útmutató követésével megtanultad, hogyan olvashatsz hatékonyan nagymér
 Nyugodtan alkalmazd ezt a megoldást a projektjeidben, és fedezd fel az Aspose.Cells teljes potenciálját!
 
 ## GYIK szekció
-1. **Hogyan kezeli az Aspose.Cells a nagyon nagy Excel fájlokat?**
-   - Optimalizált memóriabeállításokat használ az adatok hatékony betöltéséhez a rendszer erőforrásainak túlterhelése nélkül.
-2. **Milyen gyakori problémák merülhetnek fel nagy Excel fájlok olvasása közben?**
-   - A problémák közé tartozhatnak a lassú feldolgozási idők vagy az alkalmazások összeomlása a nem megfelelő memóriakezelés miatt.
-3. **Használhatom az Aspose.Cells-t egy kereskedelmi projektben?**
-   - Igen, miután megvásárolta a megfelelő licencet az Aspose weboldaláról.
-4. **Szükséges-e manuálisan eltávolítani az objektumokat az Aspose.Cells használatakor?**
-   - Jó gyakorlat, ha felhívjuk `Dispose()` objektumokon a memória hatékony kezelése érdekében.
-5. **Hogyan javíthatom tovább a teljesítményt nagyméretű Excel-fájlok kezelésekor?**
-   - Csak a legszükségesebb adatok betöltését érdemes megfontolni, és a hatékonyság növelése érdekében az Aspose.Cells legújabb verzióját kell használni.
+
+**Hogyan kezeli az Aspose.Cells a nagyon nagy Excel fájlokat?**  
+Optimalizált memóriabeállításokat használ az adatok hatékony betöltéséhez a rendszer erőforrásainak túlterhelése nélkül.
+
+**Milyen gyakori problémák merülhetnek fel nagy Excel fájlok olvasása közben?**  
+A problémák közé tartozhatnak a lassú feldolgozási idők vagy az alkalmazások összeomlása a nem megfelelő memóriakezelés miatt.
+
+**Használhatom az Aspose.Cells-t egy kereskedelmi projektben?**  
+Igen, miután megvásárolta a megfelelő licencet az Aspose weboldaláról.
+
+**Szükséges-e manuálisan eltávolítani az objektumokat az Aspose.Cells használatakor?**  
+Jó gyakorlat, ha felhívjuk `Dispose()` objektumokon a memória hatékony kezelése érdekében.
+
+**Hogyan javíthatom tovább a teljesítményt nagyméretű Excel-fájlok kezelésekor?**  
+Csak a legszükségesebb adatok betöltését érdemes megfontolni, és a hatékonyság növelése érdekében az Aspose.Cells legújabb verzióját kell használni.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells .NET dokumentáció](https://reference.aspose.com/cells/net/)

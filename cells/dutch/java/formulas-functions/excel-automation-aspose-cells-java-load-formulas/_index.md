@@ -144,16 +144,21 @@ Door deze tutorial te volgen, hebt u geleerd hoe u een Excel-werkmap laadt, gede
 Klaar om deze vaardigheden in de praktijk te brengen? Implementeer deze oplossing in uw projecten en ervaar de kracht van Excel-automatisering!
 
 ## FAQ-sectie
-1. **Wat is Aspose.Cells voor Java?**
-   - Een krachtige bibliotheek waarmee Excel-bestanden in Java-toepassingen programmatisch kunnen worden bewerkt.
-2. **Hoe installeer ik Aspose.Cells met Maven of Gradle?**
-   - Raadpleeg het bovenstaande installatiegedeelte voor afhankelijkheidsconfiguraties.
-3. **Kunnen gedeelde formules op elk bereik worden toegepast?**
-   - Ja, maar zorg ervoor dat uw systeembronnen voldoende zijn voor grote bereiken.
-4. **Welke bestandsformaten ondersteunt Aspose.Cells?**
-   - Ondersteunt een breed scala aan Excel-indelingen, waaronder XLSX, CSV en meer.
-5. **Waar kan ik meer documentatie over Aspose.Cells vinden?**
-   - Bezoek de [Aspose-documentatie](https://reference.aspose.com/cells/java/) voor uitgebreide handleidingen en API-referenties.
+
+**Wat is Aspose.Cells voor Java?**  
+Een krachtige bibliotheek waarmee Excel-bestanden in Java-toepassingen programmatisch kunnen worden bewerkt.
+
+**Hoe installeer ik Aspose.Cells met Maven of Gradle?**  
+Raadpleeg het bovenstaande installatiegedeelte voor afhankelijkheidsconfiguraties.
+
+**Kunnen gedeelde formules op elk bereik worden toegepast?**  
+Ja, maar zorg ervoor dat uw systeembronnen voldoende zijn voor grote bereiken.
+
+**Welke bestandsformaten ondersteunt Aspose.Cells?**  
+Ondersteunt een breed scala aan Excel-indelingen, waaronder XLSX, CSV en meer.
+
+**Waar kan ik meer documentatie over Aspose.Cells vinden?**  
+Bezoek de [Aspose-documentatie](https://reference.aspose.com/cells/java/) voor uitgebreide handleidingen en API-referenties.
 
 ## Bronnen
 - **Documentatie:** [Aspose.Cells Java-referentie](https://reference.aspose.com/cells/java/)

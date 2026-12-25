@@ -148,20 +148,20 @@ Ce guide vous permet de vérifier les signatures VBA dans les fichiers Excel et 
 
 ## Section FAQ (H2)
 
-1. **Quel est l’avantage d’utiliser Aspose.Cells pour modifier le code VBA ?**
-   - Il fournit une approche programmatique transparente pour la gestion des fichiers Excel, idéale pour les tâches d'automatisation à grande échelle.
+**Quel est l’avantage d’utiliser Aspose.Cells pour modifier le code VBA ?**  
+Il fournit une approche programmatique transparente pour la gestion des fichiers Excel, idéale pour les tâches d'automatisation à grande échelle.
 
-2. **Puis-je modifier plusieurs modules à la fois avec Aspose.Cells ?**
-   - Oui, vous pouvez parcourir et modifier chaque module selon vos besoins dans votre projet.
+**Puis-je modifier plusieurs modules à la fois avec Aspose.Cells ?**  
+Oui, vous pouvez parcourir et modifier chaque module selon vos besoins dans votre projet.
 
-3. **Quels sont les problèmes courants lors de la vérification des signatures VBA ?**
-   - Assurez-vous que le classeur n’est pas corrompu et contient un projet VBA valide pour commencer.
+**Quels sont les problèmes courants lors de la vérification des signatures VBA ?**  
+Assurez-vous que le classeur n’est pas corrompu et contient un projet VBA valide pour commencer.
 
-4. **Comment Aspose.Cells gère-t-il les fichiers Excel volumineux ?**
-   - Il offre des techniques efficaces de gestion de la mémoire pour gérer des ensembles de données plus volumineux sans dégradation significative des performances.
+**Comment Aspose.Cells gère-t-il les fichiers Excel volumineux ?**  
+Il offre des techniques efficaces de gestion de la mémoire pour gérer des ensembles de données plus volumineux sans dégradation significative des performances.
 
-5. **Existe-t-il un support pour les langues autres que l'anglais dans Aspose.Cells ?**
-   - Oui, Aspose.Cells prend en charge plusieurs langues et peut gérer les formats de données internationalisés.
+**Existe-t-il un support pour les langues autres que l'anglais dans Aspose.Cells ?**  
+Oui, Aspose.Cells prend en charge plusieurs langues et peut gérer les formats de données internationalisés.
 
 ## Ressources
 

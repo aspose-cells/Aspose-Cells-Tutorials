@@ -163,17 +163,18 @@ A következő lépések közé tartozik az Aspose.Cells további funkcióinak fe
 **Próbálja meg megvalósítani ezt a megoldást** vezesd be még ma a projektedbe, és tapasztald meg a globális adathalmazok kezelésének egyszerűségét!
 
 ## GYIK szekció
-1. **Mi az `CultureInfo`?**
-   - Ez egy .NET osztály, amely kultúra-specifikus formázási információkat biztosít, amelyek elengedhetetlenek a dátum-idő elemzéshez.
 
-2. **Használhatom az Aspose.Cells-t más programozási nyelvekkel?**
-   - Igen, az Aspose.Cells több platformot és nyelvet támogat, beleértve a Java-t, a Python-t stb.
+**Mi az `CultureInfo`?**  
+Ez egy .NET osztály, amely kultúra-specifikus formázási információkat biztosít, amelyek elengedhetetlenek a dátum-idő elemzéshez.
 
-3. **Hogyan kezelhetem a különböző területi beállításokat az Aspose.Cells-ben?**
-   - Konfigurálás `CultureInfo` ahogy az a területi beállításspecifikus dátumformátumok kezeléséhez látható.
+**Használhatom az Aspose.Cells-t más programozási nyelvekkel?**  
+Igen, az Aspose.Cells több platformot és nyelvet támogat, beleértve a Java-t, a Python-t stb.
 
-4. **Van-e korlátozás arra vonatkozóan, hogy hány munkafüzetet tudok egyszerre feldolgozni?**
-   - A nagyszámú adat feldolgozását kötegelt feldolgozással és memóriaoptimalizálási technikákkal kell kezelni.
+**Hogyan kezelhetem a különböző területi beállításokat az Aspose.Cells-ben?**  
+Konfigurálás `CultureInfo` ahogy az a területi beállításspecifikus dátumformátumok kezeléséhez látható.
 
-5. **Hol találok további forrásokat az Aspose.Cells-ről?**
-   - Látogassa meg a [hivatalos dokumentáció](https://reference.aspose.com/cells/net/) átfogó útmutatókért és API-referenciákért.
+**Van-e korlátozás arra vonatkozóan, hogy hány munkafüzetet tudok egyszerre feldolgozni?**  
+A nagyszámú adat feldolgozását kötegelt feldolgozással és memóriaoptimalizálási technikákkal kell kezelni.
+
+**Hol találok további forrásokat az Aspose.Cells-ről?**  
+Látogassa meg a [hivatalos dokumentáció](https://reference.aspose.com/cells/net/) átfogó útmutatókért és API-referenciákért.

@@ -159,16 +159,21 @@ Als u de mogelijkheden van Aspose.Cells verder wilt verkennen, kunt u zich verdi
 **Volgende stappen:** Experimenteer met verschillende pagina-instellingen en ontdek andere functionaliteiten die Aspose.Cells voor .NET biedt.
 
 ## FAQ-sectie
-1. **Kan ik de oriëntatie van meerdere werkbladen tegelijk wijzigen?**
-   - Ja, herhaal de `Worksheets` verzameling om elk blad individueel aan te passen.
-2. **Wat moet ik doen als er een fout optreedt tijdens de installatie?**
-   - Controleer uw omgeving en pakketinstallaties. Raadpleeg de Aspose-documentatie voor stappen voor probleemoplossing.
-3. **Hoe zorg ik voor compatibiliteit met verschillende Excel-versies?**
-   - Aspose.Cells ondersteunt een breed scala aan Excel-formaten. Test uw bestanden op meerdere versies voor extra zekerheid.
-4. **Is er ondersteuning beschikbaar als ik problemen ondervind?**
-   - Ja, bezoek de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9) voor hulp van experts uit de gemeenschap en Aspose-personeel.
-5. **Kan Aspose.Cells grote Excel-bestanden efficiënt verwerken?**
-   - Het is geoptimaliseerd voor prestaties, maar u kunt overwegen om extreem grote bestanden op te splitsen voor optimale verwerkingssnelheden.
+
+**Kan ik de oriëntatie van meerdere werkbladen tegelijk wijzigen?**  
+Ja, herhaal de `Worksheets` verzameling om elk blad individueel aan te passen.
+
+**Wat moet ik doen als er een fout optreedt tijdens de installatie?**  
+Controleer uw omgeving en pakketinstallaties. Raadpleeg de Aspose-documentatie voor stappen voor probleemoplossing.
+
+**Hoe zorg ik voor compatibiliteit met verschillende Excel-versies?**  
+Aspose.Cells ondersteunt een breed scala aan Excel-formaten. Test uw bestanden op meerdere versies voor extra zekerheid.
+
+**Is er ondersteuning beschikbaar als ik problemen ondervind?**  
+Ja, bezoek de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9) voor hulp van experts uit de gemeenschap en Aspose-personeel.
+
+**Kan Aspose.Cells grote Excel-bestanden efficiënt verwerken?**  
+Het is geoptimaliseerd voor prestaties, maar u kunt overwegen om extreem grote bestanden op te splitsen voor optimale verwerkingssnelheden.
 
 ## Bronnen
 Voor meer informatie over het gebruik van Aspose.Cells voor .NET:

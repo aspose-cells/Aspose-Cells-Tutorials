@@ -147,16 +147,20 @@ Siap untuk melangkah ke tahap berikutnya? Terapkan solusi ini dalam proyek Anda 
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells .NET-hez?**
-   - Pustaka yang memungkinkan pengembang untuk membuat, memanipulasi, dan menyajikan lembar kerja Excel secara terprogram.
-2. **Használhatom az Aspose.Cells-t más programozási nyelvekkel?**
-   - Ya, ini mendukung Java, C++, Python, dan banyak lagi.
-3. **Bagaimana cara mendapatkan lisensi untuk Aspose.Cells?**
-   - Látogassa meg a [Aspose vásárlási oldal](https://purchase.aspose.com/buy) untuk membeli lisensi penuh atau mengajukan lisensi sementara.
-4. **Apa masalah umum saat menyembunyikan baris/kolom?**
-   - Pastikan penggunaan indeks dan pengaturan jalur file yang benar untuk menghindari kesalahan runtime.
-5. **Az Aspose.Cells hatékonyan tudja kezelni a nagy Excel fájlokat?**
-   - Ya, ini dioptimalkan untuk kinerja dengan fitur-fitur seperti streaming baca/tulis.
+**Mi az Aspose.Cells .NET-hez?**  
+Pustaka yang memungkinkan pengembang untuk membuat, memanipulasi, dan menyajikan lembar kerja Excel secara terprogram.
+
+**Használhatom az Aspose.Cells-t más programozási nyelvekkel?**  
+Ya, ini mendukung Java, C++, Python, dan banyak lagi.
+
+**Bagaimana cara mendapatkan lisensi untuk Aspose.Cells?**  
+Látogassa meg a [Aspose vásárlási oldal](https://purchase.aspose.com/buy) untuk membeli lisensi penuh atau mengajukan lisensi sementara.
+
+**Apa masalah umum saat menyembunyikan baris/kolom?**  
+Pastikan penggunaan indeks dan pengaturan jalur file yang benar untuk menghindari kesalahan runtime.
+
+**Az Aspose.Cells hatékonyan tudja kezelni a nagy Excel fájlokat?**  
+Ya, ini dioptimalkan untuk kinerja dengan fitur-fitur seperti streaming baca/tulis.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/net/)

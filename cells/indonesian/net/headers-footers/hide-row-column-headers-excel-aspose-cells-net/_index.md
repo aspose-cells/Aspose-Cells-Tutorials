@@ -122,16 +122,21 @@ Sekarang, Anda seharusnya sudah memiliki pemahaman yang kuat tentang cara menyem
 Untuk terus menjelajahi Aspose.Cells, pertimbangkan untuk mempelajari fitur lain seperti validasi data atau manipulasi bagan. Bereksperimen lebih jauh akan membantu Anda memanfaatkan potensi penuh alat ini dalam proyek Anda.
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells .NET?**
-   - Pustaka untuk mengelola file Excel secara terprogram, menawarkan berbagai fungsi termasuk pembuatan, pengeditan, dan pemformatan file.
-2. **Bagaimana cara menginstal Aspose.Cells untuk proyek saya?**
-   - Gunakan Pengelola Paket NuGet dengan `Install-Package Aspose.Cells` atau melalui .NET CLI.
-3. **Használhatom az Aspose.Cells-t licenc vásárlása nélkül?**
-   - Ya, Anda dapat mencobanya secara gratis dengan batasan menggunakan versi uji cobanya.
-4. **Milyen fájlformátumokat támogat az Aspose.Cells?**
-   - Mendukung berbagai format Excel termasuk XLS dan XLSX.
-5. **Bagaimana cara mengelola file besar secara efisien di Aspose.Cells?**
-   - Mengoptimalkan kinerja dengan meminimalkan penggunaan sumber daya dan memanfaatkan metode pemrosesan data efisien yang disediakan oleh perpustakaan.
+
+**Mi az Aspose.Cells .NET?**  
+Pustaka untuk mengelola file Excel secara terprogram, menawarkan berbagai fungsi termasuk pembuatan, pengeditan, dan pemformatan file.
+
+**Bagaimana cara menginstal Aspose.Cells untuk proyek saya?**  
+Gunakan Pengelola Paket NuGet dengan `Install-Package Aspose.Cells` atau melalui .NET CLI.
+
+**Használhatom az Aspose.Cells-t licenc vásárlása nélkül?**  
+Ya, Anda dapat mencobanya secara gratis dengan batasan menggunakan versi uji cobanya.
+
+**Milyen fájlformátumokat támogat az Aspose.Cells?**  
+Mendukung berbagai format Excel termasuk XLS dan XLSX.
+
+**Bagaimana cara mengelola file besar secara efisien di Aspose.Cells?**  
+Mengoptimalkan kinerja dengan meminimalkan penggunaan sumber daya dan memanfaatkan metode pemrosesan data efisien yang disediakan oleh perpustakaan.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

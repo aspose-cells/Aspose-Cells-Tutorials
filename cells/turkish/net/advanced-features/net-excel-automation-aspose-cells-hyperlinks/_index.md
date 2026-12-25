@@ -167,20 +167,20 @@ Aspose.Cells'in diğer işlevlerini keşfedin veya bu çözümü daha büyük pr
 
 ## SSS Bölümü
 
-1. **Aspose.Cells for .NET nedir?**
-   - .NET uygulamalarında Excel dosyalarını yönetmek için bir kütüphane.
+**Aspose.Cells for .NET nedir?**  
+.NET uygulamalarında Excel dosyalarını yönetmek için bir kütüphane.
 
-2. **Aspose.Cells kullanarak hücrelere nasıl köprü eklerim?**
-   - Kullanın `Hyperlinks.Add` hücre konumunu ve URL'yi belirten yöntem.
+**Aspose.Cells kullanarak hücrelere nasıl köprü eklerim?**  
+Kullanın `Hyperlinks.Add` hücre konumunu ve URL'yi belirten yöntem.
 
-3. **Aspose.Cells ile köprü metinlerinin renklerini değiştirebilir miyim?**
-   - Evet, hücredeki bağlantılı metnin yazı rengini değiştirerek.
+**Aspose.Cells ile köprü metinlerinin renklerini değiştirebilir miyim?**  
+Evet, hücredeki bağlantılı metnin yazı rengini değiştirerek.
 
-4. **Çalışma kitaplarını kaydederken karşılaşılan yaygın sorunlar nelerdir?**
-   - Yolların doğru olduğundan ve dosya yazma izinlerinin ayarlandığından emin olun.
+**Çalışma kitaplarını kaydederken karşılaşılan yaygın sorunlar nelerdir?**  
+Yolların doğru olduğundan ve dosya yazma izinlerinin ayarlandığından emin olun.
 
-5. **Aspose.Cells hakkında daha fazla kaynağı nerede bulabilirim?**
-   - Ziyaret etmek [Aspose Belgeleri](https://reference.aspose.com/cells/net/).
+**Aspose.Cells hakkında daha fazla kaynağı nerede bulabilirim?**  
+Ziyaret etmek [Aspose Belgeleri](https://reference.aspose.com/cells/net/).
 
 ## Kaynaklar
 

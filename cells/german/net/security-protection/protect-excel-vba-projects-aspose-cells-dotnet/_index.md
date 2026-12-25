@@ -117,16 +117,21 @@ In dieser Anleitung erfahren Sie, wie Sie Ihre Excel-VBA-Projekte mit Aspose.Cel
 Entdecken Sie zusätzliche Funktionen von Aspose.Cells wie Datenmanipulation, Formatierungsmöglichkeiten und robustere Sicherheitsoptionen. So können Sie anspruchsvolle Excel-basierte Lösungen mit verbessertem Schutz und mehr Funktionalität erstellen.
 
 ## FAQ-Bereich
-1. **Was ist der primäre Anwendungsfall für den Schutz von VBA-Projekten in Excel?**
-   - Sichern Sie Geschäftslogik und proprietäre Berechnungen, um unbefugten Zugriff oder Änderungen zu verhindern.
-2. **Kann ich den Kennwortschutz eines VBA-Projekts nachträglich entfernen?**
-   - Ja, Sie können den Code ändern, um den Schutz bei Bedarf zu entfernen.
-3. **Unterstützt Aspose.Cells neben Excel auch andere Dateiformate?**
-   - Ja, es unterstützt verschiedene Tabellenkalkulationsformate wie CSV und OpenOffice-Tabellen.
-4. **Gibt es eine Begrenzung für die Anzahl der Arbeitsmappen, die ich mit Aspose.Cells verarbeiten kann?**
-   - Die Bibliothek ist für die effiziente Verarbeitung mehrerer Dateien optimiert. Die Leistung kann jedoch je nach Systemressourcen variieren.
-5. **Wie behebe ich Installationsprobleme mit Aspose.Cells?**
-   - Stellen Sie sicher, dass Sie das neueste .NET-Framework installiert haben, und überprüfen Sie den Netzwerkzugriff auf NuGet-Repositorys, wenn Sie den Paket-Manager verwenden.
+
+**Was ist der primäre Anwendungsfall für den Schutz von VBA-Projekten in Excel?**  
+Sichern Sie Geschäftslogik und proprietäre Berechnungen, um unbefugten Zugriff oder Änderungen zu verhindern.
+
+**Kann ich den Kennwortschutz eines VBA-Projekts nachträglich entfernen?**  
+Ja, Sie können den Code ändern, um den Schutz bei Bedarf zu entfernen.
+
+**Unterstützt Aspose.Cells neben Excel auch andere Dateiformate?**  
+Ja, es unterstützt verschiedene Tabellenkalkulationsformate wie CSV und OpenOffice-Tabellen.
+
+**Gibt es eine Begrenzung für die Anzahl der Arbeitsmappen, die ich mit Aspose.Cells verarbeiten kann?**  
+Die Bibliothek ist für die effiziente Verarbeitung mehrerer Dateien optimiert. Die Leistung kann jedoch je nach Systemressourcen variieren.
+
+**Wie behebe ich Installationsprobleme mit Aspose.Cells?**  
+Stellen Sie sicher, dass Sie das neueste .NET-Framework installiert haben, und überprüfen Sie den Netzwerkzugriff auf NuGet-Repositorys, wenn Sie den Paket-Manager verwenden.
 
 ## Ressourcen
 - [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/)

@@ -127,20 +127,20 @@ N'oubliez pas de télécharger un [essai gratuit](https://releases.aspose.com/ce
 
 ## Section FAQ (H2)
 
-1. **Q : Comment gérer les valeurs nulles dans mon tableau lors de l’importation ?**
-   - A : Aspose.Cells laissera les cellules vides si la valeur correspondante est `null`.
+**Comment gérer les valeurs nulles dans mon tableau lors de l’importation ?**  
+Aspose.Cells laissera les cellules vides si la valeur correspondante est `null`.
 
-2. **Q : Puis-je importer des tableaux dans des feuilles spécifiques autres que « Feuille1 » ?**
-   - R : Oui, créez ou accédez à n’importe quelle feuille en utilisant `workbook.getWorksheets().add("SheetName")`.
+**Puis-je importer des tableaux dans des feuilles spécifiques autres que « Feuille1 » ?**  
+Oui, créez ou accédez à n’importe quelle feuille en utilisant `workbook.getWorksheets().add("SheetName")`.
 
-3. **Q : Quels sont les problèmes courants liés à l’importation de grands ensembles de données ?**
-   - R : La consommation de mémoire est un problème fréquent ; assurez-vous d’une allocation de mémoire adéquate pour votre JVM.
+**Quels sont les problèmes courants liés à l’importation de grands ensembles de données ?**  
+La consommation de mémoire est un problème fréquent ; assurez-vous d’une allocation de mémoire adéquate pour votre JVM.
 
-4. **Q : Existe-t-il un support pour les types de données non-chaîne dans les tableaux ?**
-   - R : Oui, Aspose.Cells prend en charge différents types de données tels que les entiers et les dates.
+**Existe-t-il un support pour les types de données non-chaîne dans les tableaux ?**  
+Oui, Aspose.Cells prend en charge différents types de données tels que les entiers et les dates.
 
-5. **Q : Comment formater des cellules après l’importation d’un tableau ?**
-   - A : Utilisez le `Style` objet pour appliquer la mise en forme après l'importation à l'aide de `cells.get(rowIndex, colIndex).setStyle(style)`.
+**Comment formater des cellules après l’importation d’un tableau ?**  
+Utilisez le `Style` objet pour appliquer la mise en forme après l'importation à l'aide de `cells.get(rowIndex, colIndex).setStyle(style)`.
 
 ## Ressources
 - [Documentation Java d'Aspose.Cells](https://reference.aspose.com/cells/java/)

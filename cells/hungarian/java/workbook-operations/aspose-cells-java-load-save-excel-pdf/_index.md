@@ -126,16 +126,21 @@ Ebben az oktatóanyagban megtanultad, hogyan tölthetsz be hatékonyan Excel-mun
 A következő lépések közé tartozik az Aspose.Cells fejlettebb funkcióinak feltárása, vagy a megoldás integrálása nagyobb alkalmazásokba.
 
 ## GYIK szekció
-1. **Mi van, ha „a fájl nem található” hibát kapok?**
-   - Győződjön meg a fájlelérési utakat a `dataDir` és `outDir` helyesen vannak beállítva.
-2. **Hogyan menthetek el bizonyos munkalapokat PDF formátumban?**
-   - Használd `Workbook.save(String fileName, int[] sheetIndexes, PdfSaveOptions opts)` a lapindexek megadásához.
-3. **Van mód szűrők alkalmazására a diagramok kizárásán kívül?**
-   - Igen, módosítsa a `LoadFilter` Lehetőségek a különböző munkafüzet-összetevők kizárására vagy belefoglalására.
-4. **Használhatom az Aspose.Cells for Java-t kereskedelmi projektekben?**
-   - Természetesen! Az Aspose-tól vásárolhatsz a projekted igényeinek megfelelő licencet.
-5. **Hogyan kezeljem hatékonyan a nagy munkafüzeteket?**
-   - Érdemes lehet streamelési API-kat használni, és megfelelő betöltési beállításokat beállítani a memóriahasználat hatékony kezelése érdekében.
+
+**Mi van, ha „a fájl nem található” hibát kapok?**  
+Győződjön meg a fájlelérési utakat a `dataDir` és `outDir` helyesen vannak beállítva.
+
+**Hogyan menthetek el bizonyos munkalapokat PDF formátumban?**  
+Használd `Workbook.save(String fileName, int[] sheetIndexes, PdfSaveOptions opts)` a lapindexek megadásához.
+
+**Van mód szűrők alkalmazására a diagramok kizárásán kívül?**  
+Igen, módosítsa a `LoadFilter` Lehetőségek a különböző munkafüzet-összetevők kizárására vagy belefoglalására.
+
+**Használhatom az Aspose.Cells for Java-t kereskedelmi projektekben?**  
+Természetesen! Az Aspose-tól vásárolhatsz a projekted igényeinek megfelelő licencet.
+
+**Hogyan kezeljem hatékonyan a nagy munkafüzeteket?**  
+Érdemes lehet streamelési API-kat használni, és megfelelő betöltési beállításokat beállítani a memóriahasználat hatékony kezelése érdekében.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/java/)

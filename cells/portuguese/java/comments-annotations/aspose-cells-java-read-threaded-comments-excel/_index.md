@@ -123,16 +123,21 @@ Explore outros recursos do Aspose.Cells, como criar ou modificar comentários, e
 Pronto para se aprofundar? Experimente implementar esta solução nos seus próprios projetos!
 
 ## Seção de perguntas frequentes
-1. **Como lidar com várias planilhas para comentários encadeados?**
-   - Percorra cada planilha usando `workbook.getWorksheets().forEach()` e aplicar a mesma lógica.
-2. **O Aspose.Cells pode gerenciar arquivos do Excel que não sejam .xlsx?**
-   - Sim, ele suporta vários formatos, incluindo `.xls`, `.xlsm`, e muito mais.
-3. **E se eu encontrar erros ao ler comentários?**
-   - Certifique-se de que os caminhos dos arquivos estejam corretos e que você tenha as permissões necessárias para ler os arquivos.
-4. **Como faço para atualizar ou excluir um comentário encadeado usando o Aspose.Cells?**
-   - Usar `worksheet.getComments().add()` para atualizações e `worksheet.getComments().removeAt(index)` para exclusões.
-5. **Há suporte para outras linguagens de programação além de Java?**
-   - Sim, o Aspose.Cells está disponível em C#, .NET, Python e muito mais.
+
+**Como lidar com várias planilhas para comentários encadeados?**  
+Percorra cada planilha usando `workbook.getWorksheets().forEach()` e aplicar a mesma lógica.
+
+**O Aspose.Cells pode gerenciar arquivos do Excel que não sejam .xlsx?**  
+Sim, ele suporta vários formatos, incluindo `.xls`, `.xlsm`, e muito mais.
+
+**E se eu encontrar erros ao ler comentários?**  
+Certifique-se de que os caminhos dos arquivos estejam corretos e que você tenha as permissões necessárias para ler os arquivos.
+
+**Como faço para atualizar ou excluir um comentário encadeado usando o Aspose.Cells?**  
+Usar `worksheet.getComments().add()` para atualizações e `worksheet.getComments().removeAt(index)` para exclusões.
+
+**Há suporte para outras linguagens de programação além de Java?**  
+Sim, o Aspose.Cells está disponível em C#, .NET, Python e muito mais.
 
 ## Recursos
 - [Documentação do Aspose.Cells](https://reference.aspose.com/cells/java/)

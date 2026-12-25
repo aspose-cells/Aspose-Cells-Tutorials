@@ -215,20 +215,20 @@ Artık Java'da Aspose.Cells ile pivot tabloları kurma ve düzenleme temellerind
 
 ## SSS Bölümü
 
-1. **Aspose.Cells Nedir?**
-   - Geliştiricilerin Java'da Excel dosyaları oluşturmasına, değiştirmesine ve dönüştürmesine olanak tanıyan bir kütüphane.
-   
-2. **Java için Aspose.Cells'i nasıl kullanmaya başlarım?**
-   - Yukarıda gösterildiği gibi kütüphaneyi Maven veya Gradle aracılığıyla kurun ve Aspose web sitesinden lisans alın.
+**Aspose.Cells Nedir?**  
+Geliştiricilerin Java'da Excel dosyaları oluşturmasına, değiştirmesine ve dönüştürmesine olanak tanıyan bir kütüphane.
 
-3. **Lisans olmadan Aspose.Cells'i kullanabilir miyim?**
-   - Evet, ancak işlevsellikte kısıtlamalar olacak ve belgelerinizde bir değerlendirme filigranı bulunacak.
-   
-4. **Pivot tablo verilerimi nasıl yenilerim?**
-   - Kullanmak `pvtTable.refreshData()` takip eden `pvtTable.calculateData()` verileri güncellemek için.
+**Java için Aspose.Cells'i nasıl kullanmaya başlarım?**  
+Yukarıda gösterildiği gibi kütüphaneyi Maven veya Gradle aracılığıyla kurun ve Aspose web sitesinden lisans alın.
 
-5. **Aspose.Cells ile ilgili yaygın sorunlar nelerdir?**
-   - Büyük dosyalarda performans düşebilir; verimli bellek yönetimi sağlayın ve çalışma kitabınızın yapısını optimize edin.
+**Lisans olmadan Aspose.Cells'i kullanabilir miyim?**  
+Evet, ancak işlevsellikte kısıtlamalar olacak ve belgelerinizde bir değerlendirme filigranı bulunacak.
+
+**Pivot tablo verilerimi nasıl yenilerim?**  
+Kullanmak `pvtTable.refreshData()` takip eden `pvtTable.calculateData()` verileri güncellemek için.
+
+**Aspose.Cells ile ilgili yaygın sorunlar nelerdir?**  
+Büyük dosyalarda performans düşebilir; verimli bellek yönetimi sağlayın ve çalışma kitabınızın yapısını optimize edin.
 
 ## Kaynaklar
 

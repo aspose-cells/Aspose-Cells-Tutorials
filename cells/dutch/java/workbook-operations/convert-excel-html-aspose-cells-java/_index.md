@@ -130,16 +130,21 @@ Door deze handleiding te volgen, hebt u geleerd hoe u Excel-bestanden naar HTML 
 Als u de mogelijkheden van Aspose.Cells verder wilt verkennen, kunt u ook andere bestandsindelingen en geavanceerde functies, zoals diagrammen en formule-evaluatie, verkennen.
 
 ## FAQ-sectie
-1. **Kan ik meerdere bestanden tegelijk converteren?**
-   - Ja, doorloop uw bestandsmap en pas het conversieproces op elk bestand toe.
-2. **Hoe kan ik ervoor zorgen dat afbeeldingen in HTML van hoge kwaliteit zijn?**
-   - Gebruik `options.setExportImagesAsBase64(true);` om afbeeldingen rechtstreeks in het HTML-bestand in te sluiten.
-3. **Wat als mijn Excel-bestand macro's bevat?**
-   - Aspose.Cells richt zich op gegevens en structuur. Macro's worden daarom niet naar HTML geconverteerd.
-4. **Is er een manier om tabelstijlen in de HTML-uitvoer aan te passen?**
-   - Ja, dat kan door extra CSS-stijlen in uw HTML-bestand in te sluiten na de conversie.
-5. **Kan ik Excel-bestanden converteren zonder ze eerst te openen?**
-   - Jazeker, zolang ze toegankelijk zijn via een pad of URL, kan Aspose.Cells ze rechtstreeks verwerken.
+
+**Kan ik meerdere bestanden tegelijk converteren?**  
+Ja, doorloop uw bestandsmap en pas het conversieproces op elk bestand toe.
+
+**Hoe kan ik ervoor zorgen dat afbeeldingen in HTML van hoge kwaliteit zijn?**  
+Gebruik `options.setExportImagesAsBase64(true);` om afbeeldingen rechtstreeks in het HTML-bestand in te sluiten.
+
+**Wat als mijn Excel-bestand macro's bevat?**  
+Aspose.Cells richt zich op gegevens en structuur. Macro's worden daarom niet naar HTML geconverteerd.
+
+**Is er een manier om tabelstijlen in de HTML-uitvoer aan te passen?**  
+Ja, dat kan door extra CSS-stijlen in uw HTML-bestand in te sluiten na de conversie.
+
+**Kan ik Excel-bestanden converteren zonder ze eerst te openen?**  
+Jazeker, zolang ze toegankelijk zijn via een pad of URL, kan Aspose.Cells ze rechtstreeks verwerken.
 
 ## Bronnen
 Voor meer informatie en bronnen kunt u de volgende links raadplegen:

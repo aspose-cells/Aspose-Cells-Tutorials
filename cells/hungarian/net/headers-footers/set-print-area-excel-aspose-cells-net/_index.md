@@ -126,16 +126,21 @@ Az útmutató követésével megtanultad, hogyan állíthatsz be egy adott nyomt
 Készen állsz mélyebbre merülni? Alkalmazd ezeket a technikákat a projektjeidben, és nézd meg, hogyan alakíthatják át az Excel-fájlok kezelését!
 
 ## GYIK szekció
-1. **Hogyan telepíthetem az Aspose.Cells-t a projektemre?**
-   - fentiek szerint használd a NuGet csomagkezelőt vagy a .NET parancssori felületet az Aspose.Cells integrálásához a megoldásodba.
-2. **Ingyenesen használhatom az Aspose.Cells-t?**
-   - Igen, korlátozott funkciókkal elérhető ingyenes próbaverzió. A fejlesztés során érdemes lehet ideiglenes licencet kérni a teljes hozzáférés érdekében.
-3. **Milyen gyakori problémák merülnek fel a nyomtatási területek beállításakor?**
-   - Győződjön meg arról, hogy a munkalap indexe és cellatartománya a megadott `PrintArea` helyesek a hibák elkerülése érdekében.
-4. **Hogyan kezelhetem a memóriakezelést az Aspose.Cells segítségével?**
-   - Használat után, különösen nagyméretű alkalmazások esetén, megfelelően ártalmatlanítsa a munkafüzet-objektumokat a memóriaszivárgások megelőzése érdekében.
-5. **Milyen egyéb funkciókat kínál az Aspose.Cells?**
-   - A nyomtatási területek beállításán túl adatimportálást/exportálást, diagramkészítést és fejlett Excel-képlet-támogatást is tartalmaz.
+
+**Hogyan telepíthetem az Aspose.Cells-t a projektemre?**  
+fentiek szerint használd a NuGet csomagkezelőt vagy a .NET parancssori felületet az Aspose.Cells integrálásához a megoldásodba.
+
+**Ingyenesen használhatom az Aspose.Cells-t?**  
+Igen, korlátozott funkciókkal elérhető ingyenes próbaverzió. A fejlesztés során érdemes lehet ideiglenes licencet kérni a teljes hozzáférés érdekében.
+
+**Milyen gyakori problémák merülnek fel a nyomtatási területek beállításakor?**  
+Győződjön meg arról, hogy a munkalap indexe és cellatartománya a megadott `PrintArea` helyesek a hibák elkerülése érdekében.
+
+**Hogyan kezelhetem a memóriakezelést az Aspose.Cells segítségével?**  
+Használat után, különösen nagyméretű alkalmazások esetén, megfelelően ártalmatlanítsa a munkafüzet-objektumokat a memóriaszivárgások megelőzése érdekében.
+
+**Milyen egyéb funkciókat kínál az Aspose.Cells?**  
+A nyomtatási területek beállításán túl adatimportálást/exportálást, diagramkészítést és fejlett Excel-képlet-támogatást is tartalmaz.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Cells .NET referencia](https://reference.aspose.com/cells/net/)

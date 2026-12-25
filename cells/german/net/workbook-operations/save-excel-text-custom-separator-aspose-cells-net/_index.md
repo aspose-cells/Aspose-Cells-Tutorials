@@ -149,20 +149,20 @@ Sind Sie bereit, diese Lösung in Ihren Projekten zu implementieren? Starten Sie
 
 ## FAQ-Bereich
 
-1. **Wie installiere ich Aspose.Cells für .NET?**
-   - Verwenden Sie den NuGet-Paket-Manager oder die .NET-CLI wie oben beschrieben.
+**Wie installiere ich Aspose.Cells für .NET?**  
+Verwenden Sie den NuGet-Paket-Manager oder die .NET-CLI wie oben beschrieben.
 
-2. **Kann ich Aspose.Cells sowohl mit .NET Framework als auch mit .NET Core verwenden?**
-   - Ja, es unterstützt mehrere Frameworks, darunter .NET Core und .NET 5/6+.
+**Kann ich Aspose.Cells sowohl mit .NET Framework als auch mit .NET Core verwenden?**  
+Ja, es unterstützt mehrere Frameworks, darunter .NET Core und .NET 5/6+.
 
-3. **Welche Trennzeichen kann ich beim Speichern von Textdateien verwenden?**
-   - Zu den üblichen Trennzeichen gehören Kommas (`,`), Semikolons (`;`), Registerkarten (`\t`), usw.
+**Welche Trennzeichen kann ich beim Speichern von Textdateien verwenden?**  
+Zu den üblichen Trennzeichen gehören Kommas (`,`), Semikolons (`;`), Registerkarten (`\t`), usw.
 
-4. **Gibt es eine kostenlose Version von Aspose.Cells zum Testen?**
-   - Es ist eine Testversion verfügbar und Sie können auch eine temporäre Lizenz anfordern.
+**Gibt es eine kostenlose Version von Aspose.Cells zum Testen?**  
+Es ist eine Testversion verfügbar und Sie können auch eine temporäre Lizenz anfordern.
 
-5. **Was soll ich tun, wenn bei der Dateikonvertierung Fehler auftreten?**
-   - Überprüfen Sie Ihre Verzeichnispfade, stellen Sie sicher, dass auf die Excel-Datei zugegriffen werden kann, und überprüfen Sie, ob das Trennzeichen gültig ist.
+**Was soll ich tun, wenn bei der Dateikonvertierung Fehler auftreten?**  
+Überprüfen Sie Ihre Verzeichnispfade, stellen Sie sicher, dass auf die Excel-Datei zugegriffen werden kann, und überprüfen Sie, ob das Trennzeichen gültig ist.
 
 ## Ressourcen
 

@@ -94,16 +94,22 @@ Du har lärt dig hur du extraherar formkopplingspunkter med hjälp av Aspose.Cel
 - Experimentera med andra ritobjekt och deras egenskaper.
 - Utforska integration med databassystem för att automatisera datadrivna arbetsflöden.
 ## FAQ-sektion
-1. **Vad är kopplingspunkter?**
-   Kopplingspunkter är specifika platser på en form som används för att ansluta linjer eller pilar, avgörande i flödesscheman och diagram.
-2. **Hur kan jag hantera flera former samtidigt?**
-   Iterera över `Shapes` samlingen av ditt arbetsblad för att bearbeta varje form individuellt.
-3. **Är Aspose.Cells gratis att använda?**
-   Du kan börja med en gratis provperiod, men för längre tids användning måste du skaffa en licens.
-4. **Kan jag manipulera andra Excel-element med hjälp av Aspose.Cells?**
-   Ja, Aspose.Cells erbjuder omfattande funktioner utöver former, inklusive celler, kalkylblad och datamanipulation.
-5. **Vad ska jag göra om jag stöter på ett fel?**
-   Kontrollera syntaxen och se till att din biblioteksversion är uppdaterad. Se Asposes dokumentation eller forum för specifika problem.
+
+**Vad är kopplingspunkter?**  
+Kopplingspunkter är specifika platser på en form som används för att ansluta linjer eller pilar, avgörande i flödesscheman och diagram.
+
+**Hur kan jag hantera flera former samtidigt?**  
+Iterera över `Shapes` samlingen av ditt arbetsblad för att bearbeta varje form individuellt.
+
+**Är Aspose.Cells gratis att använda?**  
+Du kan börja med en gratis provperiod, men för längre tids användning måste du skaffa en licens.
+
+**Kan jag manipulera andra Excel-element med hjälp av Aspose.Cells?**  
+Ja, Aspose.Cells erbjuder omfattande funktioner utöver former, inklusive celler, kalkylblad och datamanipulation.
+
+**Vad ska jag göra om jag stöter på ett fel?**  
+Kontrollera syntaxen och se till att din biblioteksversion är uppdaterad. Se Asposes dokumentation eller forum för specifika problem.
+
 ## Resurser
 - [Aspose.Cells .NET-dokumentation](https://reference.aspose.com/cells/net/)
 - [Ladda ner Aspose.Cells .NET](https://releases.aspose.com/cells/net/)

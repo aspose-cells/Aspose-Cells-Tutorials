@@ -171,16 +171,21 @@ In diesem Tutorial haben Sie gelernt, wie Sie mit Aspose.Cells für Java eine Ar
 Entdecken Sie weitere Funktionen von Aspose.Cells, wie z. B. erweiterte Datenanalyse- oder Diagrammfunktionen, um Ihre Anwendungen zu verbessern.
 
 ## FAQ-Bereich
-1. **Was ist Aspose.Cells für Java?**
-   Aspose.Cells für Java ist eine leistungsstarke Bibliothek zur programmgesteuerten Verwaltung von Excel-Dateien in Java-Anwendungen.
-2. **Kann ich Aspose.Cells ohne Lizenz verwenden?**
-   Ja, Sie können es mit Einschränkungen verwenden, indem Sie eine kostenlose Testlizenz von der [Aspose-Website](https://releases.aspose.com/cells/java/).
-3. **Wie gehe ich mit ungültigen benutzerdefinierten Zahlenformaten um?**
-   Implementieren Sie die Ausnahmebehandlung rund um Ihre `setCustom` Methodenaufrufe, um Fehler ordnungsgemäß zu verwalten.
-4. **Welche häufigen Probleme treten bei der Verwendung von Aspose.Cells auf?**
-   Zu den üblichen Herausforderungen zählen die Verwaltung großer Datensätze und die Sicherstellung gültiger benutzerdefinierter Formate. Diese können durch die Befolgung bewährter Methoden zur Leistungsoptimierung gemildert werden.
-5. **Ist Aspose.Cells mit allen Excel-Versionen kompatibel?**
-   Ja, es unterstützt eine Vielzahl von Excel-Dateiformaten und -Versionen.
+
+**Was ist Aspose.Cells für Java?**  
+Aspose.Cells für Java ist eine leistungsstarke Bibliothek zur programmgesteuerten Verwaltung von Excel-Dateien in Java-Anwendungen.
+
+**Kann ich Aspose.Cells ohne Lizenz verwenden?**  
+Ja, Sie können es mit Einschränkungen verwenden, indem Sie eine kostenlose Testlizenz von der [Aspose-Website](https://releases.aspose.com/cells/java/).
+
+**Wie gehe ich mit ungültigen benutzerdefinierten Zahlenformaten um?**  
+Implementieren Sie die Ausnahmebehandlung rund um Ihre `setCustom` Methodenaufrufe, um Fehler ordnungsgemäß zu verwalten.
+
+**Welche häufigen Probleme treten bei der Verwendung von Aspose.Cells auf?**  
+Zu den üblichen Herausforderungen zählen die Verwaltung großer Datensätze und die Sicherstellung gültiger benutzerdefinierter Formate. Diese können durch die Befolgung bewährter Methoden zur Leistungsoptimierung gemildert werden.
+
+**Ist Aspose.Cells mit allen Excel-Versionen kompatibel?**  
+Ja, es unterstützt eine Vielzahl von Excel-Dateiformaten und -Versionen.
 
 ## Ressourcen
 - [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/java/)

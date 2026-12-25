@@ -174,20 +174,20 @@ Redo att implementera den här lösningen? Testa den i ditt nästa projekt!
 
 ## FAQ-sektion
 
-1. **Hur installerar jag Aspose.Cells för .NET på min dator?**
-   - Använd de medföljande CLI- eller Package Manager-kommandona för att lägga till Aspose.Cells till dina projektberoenden.
+**Hur installerar jag Aspose.Cells för .NET på min dator?**  
+Använd de medföljande CLI- eller Package Manager-kommandona för att lägga till Aspose.Cells till dina projektberoenden.
 
-2. **Kan jag använda den här metoden med stora datamängder?**
-   - Ja, men överväg prestandaoptimeringar som batching och asynkrona metoder för smidigare drift.
+**Kan jag använda den här metoden med stora datamängder?**  
+Ja, men överväg prestandaoptimeringar som batching och asynkrona metoder för smidigare drift.
 
-3. **Vad är `ImportTableOptions` används för i Aspose.Cells?**
-   - Det låter dig anpassa hur data från en datatabell importeras till Excel, till exempel genom att visa fältnamn eller välja specifika kolumner.
+**Vad är `ImportTableOptions` används för i Aspose.Cells?**  
+Det låter dig anpassa hur data från en datatabell importeras till Excel, till exempel genom att visa fältnamn eller välja specifika kolumner.
 
-4. **Är det möjligt att spara arbetsboken i andra format än `.xls`?**
-   - Absolut! Du kan spara din arbetsbok i olika format som `.xlsx`, `.csv`, etc., genom att ändra filändelsen i `Save` metod.
+**Är det möjligt att spara arbetsboken i andra format än `.xls`?**  
+Absolut! Du kan spara din arbetsbok i olika format som `.xlsx`, `.csv`, etc., genom att ändra filändelsen i `Save` metod.
 
-5. **Vad ska jag göra om en katalog inte finns när jag försöker spara min arbetsbok?**
-   - Använd metoderna Directory.Exists och Directory.CreateDirectory för att säkerställa att utdatasökvägen finns innan du sparar filen.
+**Vad ska jag göra om en katalog inte finns när jag försöker spara min arbetsbok?**  
+Använd metoderna Directory.Exists och Directory.CreateDirectory för att säkerställa att utdatasökvägen finns innan du sparar filen.
 
 ## Resurser
 - [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/)

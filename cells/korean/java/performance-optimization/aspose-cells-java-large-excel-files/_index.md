@@ -125,16 +125,21 @@ Aspose.Cells를 사용하여 여행을 더욱 발전시키려면 다음을 탐�
 다음 프로젝트에 이 기술을 적용할 준비가 되셨나요? 직접 구현해 보고 그 차이를 느껴보세요!
 
 ## FAQ 섹션
-1. **Aspose.Cells for Java는 무엇에 사용되나요?**
-   - Excel 파일을 관리하기 위한 강력한 라이브러리로, 대용량 데이터 세트를 효율적으로 처리하는 데 이상적입니다.
-2. **대용량 Excel 파일을 읽을 때 메모리 사용량을 최적화하려면 어떻게 해야 하나요?**
-   - 사용 `MemorySetting.MEMORY_PREFERENCE` 메모리를 효과적으로 관리하려면 로드 옵션을 선택하세요.
-3. **Aspose.Cells는 다양한 Excel 형식을 처리할 수 있나요?**
-   - 네, XLSX, CSV 등 다양한 Excel 파일 형식을 지원합니다.
-4. **Java에서 Aspose.Cells를 사용하는 데 비용이 발생합니까?**
-   - 무료 체험판이 제공되며, 체험 기간 이후에도 모든 기능을 사용하려면 라이선스를 구매해야 합니다.
-5. **Aspose.Cells에 대한 더 많은 자료는 어디에서 찾을 수 있나요?**
-   - 확인해 보세요 [공식 문서](https://reference.aspose.com/cells/java/) 그리고 아래에 나열된 다른 리소스도 있습니다.
+
+**Aspose.Cells for Java는 무엇에 사용되나요?**  
+Excel 파일을 관리하기 위한 강력한 라이브러리로, 대용량 데이터 세트를 효율적으로 처리하는 데 이상적입니다.
+
+**대용량 Excel 파일을 읽을 때 메모리 사용량을 최적화하려면 어떻게 해야 하나요?**  
+사용 `MemorySetting.MEMORY_PREFERENCE` 메모리를 효과적으로 관리하려면 로드 옵션을 선택하세요.
+
+**Aspose.Cells는 다양한 Excel 형식을 처리할 수 있나요?**  
+네, XLSX, CSV 등 다양한 Excel 파일 형식을 지원합니다.
+
+**Java에서 Aspose.Cells를 사용하는 데 비용이 발생합니까?**  
+무료 체험판이 제공되며, 체험 기간 이후에도 모든 기능을 사용하려면 라이선스를 구매해야 합니다.
+
+**Aspose.Cells에 대한 더 많은 자료는 어디에서 찾을 수 있나요?**  
+확인해 보세요 [공식 문서](https://reference.aspose.com/cells/java/) 그리고 아래에 나열된 다른 리소스도 있습니다.
 
 ## 자원
 - 선적 서류 비치: [자바용 Aspose.Cells](https://reference.aspose.com/cells/java/)

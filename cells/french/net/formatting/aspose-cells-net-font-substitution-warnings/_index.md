@@ -134,16 +134,21 @@ Vous savez maintenant comment implémenter des avertissements de substitution de
 Prêt à commencer ? Essayez d'implémenter cette solution dans votre prochain projet !
 
 ## Section FAQ
-1. **Qu'est-ce qu'un avertissement de substitution de police ?**
-   - Une notification qui se produit lorsqu'une police spécifiée n'est pas disponible et qu'une alternative est utilisée à la place.
-2. **Pourquoi utiliser Aspose.Cells pour .NET ?**
-   - Il fournit des outils robustes pour manipuler des fichiers Excel et les convertir en d'autres formats avec une grande précision.
-3. **Puis-je gérer d’autres avertissements que la substitution de police ?**
-   - Oui, Aspose.Cells prend en charge différents types d'avertissement ; vous pouvez étendre la méthode de rappel pour les traiter selon vos besoins.
-4. **Comment obtenir une licence temporaire pour un accès complet ?**
-   - Demander un permis temporaire sur [Site Web d'Aspose](https://purchase.aspose.com/temporary-license/).
-5. **Aspose.Cells est-il compatible avec toutes les versions de .NET ?**
-   - Oui, il prend en charge divers environnements .NET ; consultez la documentation pour plus de détails sur la compatibilité.
+
+**Qu'est-ce qu'un avertissement de substitution de police ?**  
+Une notification qui se produit lorsqu'une police spécifiée n'est pas disponible et qu'une alternative est utilisée à la place.
+
+**Pourquoi utiliser Aspose.Cells pour .NET ?**  
+Il fournit des outils robustes pour manipuler des fichiers Excel et les convertir en d'autres formats avec une grande précision.
+
+**Puis-je gérer d’autres avertissements que la substitution de police ?**  
+Oui, Aspose.Cells prend en charge différents types d'avertissement ; vous pouvez étendre la méthode de rappel pour les traiter selon vos besoins.
+
+**Comment obtenir une licence temporaire pour un accès complet ?**  
+Demander un permis temporaire sur [Site Web d'Aspose](https://purchase.aspose.com/temporary-license/).
+
+**Aspose.Cells est-il compatible avec toutes les versions de .NET ?**  
+Oui, il prend en charge divers environnements .NET ; consultez la documentation pour plus de détails sur la compatibilité.
 
 ## Ressources
 - **Documentation:** [Référence Aspose.Cells pour .NET](https://reference.aspose.com/cells/net/)

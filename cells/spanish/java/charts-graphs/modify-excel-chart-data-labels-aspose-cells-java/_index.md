@@ -170,20 +170,20 @@ Explore las funciones adicionales que ofrece Aspose.Cells, como la creación de 
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo manejo libros de trabajo grandes con Aspose.Cells?**
-   - Utilice la transmisión y optimice el uso de la memoria procesando una hoja de trabajo a la vez.
-   
-2. **¿Puedo modificar gráficos en archivos de Excel sin abrirlos?**
-   - Sí, Aspose.Cells le permite manipular contenido de Excel mediante programación.
+**¿Cómo manejo libros de trabajo grandes con Aspose.Cells?**  
+Utilice la transmisión y optimice el uso de la memoria procesando una hoja de trabajo a la vez.
 
-3. **¿Qué pasa si mis etiquetas de datos exceden el tamaño del gráfico?**
-   - Ajuste las opciones de formato de la etiqueta o considere métodos de visualización alternativos.
+**¿Puedo modificar gráficos en archivos de Excel sin abrirlos?**  
+Sí, Aspose.Cells le permite manipular contenido de Excel mediante programación.
 
-4. **¿Hay soporte para otros formatos de archivos además de XLS y XLSX?**
-   - Sí, Aspose.Cells admite una amplia gama de formatos de hojas de cálculo.
+**¿Qué pasa si mis etiquetas de datos exceden el tamaño del gráfico?**  
+Ajuste las opciones de formato de la etiqueta o considere métodos de visualización alternativos.
 
-5. **¿Cómo gestiono licencias en entornos de producción?**
-   - Utilice una licencia adquirida para garantizar acceso ininterrumpido a todas las funciones.
+**¿Hay soporte para otros formatos de archivos además de XLS y XLSX?**  
+Sí, Aspose.Cells admite una amplia gama de formatos de hojas de cálculo.
+
+**¿Cómo gestiono licencias en entornos de producción?**  
+Utilice una licencia adquirida para garantizar acceso ininterrumpido a todas las funciones.
 
 ## Recursos
 

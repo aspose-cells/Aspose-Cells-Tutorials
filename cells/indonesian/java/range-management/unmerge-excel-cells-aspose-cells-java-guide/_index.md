@@ -147,16 +147,21 @@ Anda kini telah menguasai proses pemisahan sel menggunakan Aspose.Cells untuk Ja
 Siap untuk mengembangkan keterampilan Anda lebih jauh? Cobalah menerapkan solusi ini dalam proyek Anda berikutnya!
 
 ## GYIK szekció
-1. **Apa kegunaan utama Aspose.Cells untuk Java?**
-   - Digunakan untuk membaca, menulis, dan memanipulasi file Excel secara terprogram.
-2. **Bisakah saya memisahkan semua sel sekaligus?**
-   - Ya, dengan mengulangi semua area sel yang digabungkan seperti yang ditunjukkan dalam panduan ini.
-3. **Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**
-   - Optimalkan penggunaan memori dengan memproses data dalam segmen yang lebih kecil.
-4. **Apakah diperlukan lisensi untuk menggunakan Aspose.Cells Java?**
-   - Uji coba gratis tersedia; namun, untuk penggunaan yang luas, disarankan untuk mendapatkan lisensi.
-5. **Hol találok további forrásokat az Aspose.Cells-szel kapcsolatban?**
-   - Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/java/) átfogó útmutatókért és példákért.
+
+**Apa kegunaan utama Aspose.Cells untuk Java?**  
+Digunakan untuk membaca, menulis, dan memanipulasi file Excel secara terprogram.
+
+**Bisakah saya memisahkan semua sel sekaligus?**  
+Ya, dengan mengulangi semua area sel yang digabungkan seperti yang ditunjukkan dalam panduan ini.
+
+**Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**  
+Optimalkan penggunaan memori dengan memproses data dalam segmen yang lebih kecil.
+
+**Apakah diperlukan lisensi untuk menggunakan Aspose.Cells Java?**  
+Uji coba gratis tersedia; namun, untuk penggunaan yang luas, disarankan untuk mendapatkan lisensi.
+
+**Hol találok további forrásokat az Aspose.Cells-szel kapcsolatban?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/java/) átfogó útmutatókért és példákért.
 
 ## Erőforrás
 - **Dokumentáció:** Jelajahi panduan terperinci di [Aspose dokumentáció](https://reference.aspose.com/cells/java/).

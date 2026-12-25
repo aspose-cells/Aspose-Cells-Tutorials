@@ -172,20 +172,20 @@ Ahora cuenta con las herramientas para automatizar la manipulación de Excel con
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo instalo Aspose.Cells?**
-   - Utilice los comandos CLI de .NET o del Administrador de paquetes proporcionados anteriormente.
+**¿Cómo instalo Aspose.Cells?**  
+Utilice los comandos CLI de .NET o del Administrador de paquetes proporcionados anteriormente.
 
-2. **¿Puedo utilizar Aspose.Cells sin licencia para fines comerciales?**
-   - Se requiere una licencia temporal para uso comercial más allá del período de prueba gratuito.
+**¿Puedo utilizar Aspose.Cells sin licencia para fines comerciales?**  
+Se requiere una licencia temporal para uso comercial más allá del período de prueba gratuito.
 
-3. **¿Cuáles son algunos problemas comunes con la carga de libros de trabajo?**
-   - Asegúrese de que las rutas de los archivos sean correctas y accesibles desde el entorno de su aplicación.
+**¿Cuáles son algunos problemas comunes con la carga de libros de trabajo?**  
+Asegúrese de que las rutas de los archivos sean correctas y accesibles desde el entorno de su aplicación.
 
-4. **¿Cómo puedo guardar los resultados del formato condicional como imágenes?**
-   - Utilice el `ConditionalFormattingIcon` Clase para extraer y guardar conjuntos de iconos.
+**¿Cómo puedo guardar los resultados del formato condicional como imágenes?**  
+Utilice el `ConditionalFormattingIcon` Clase para extraer y guardar conjuntos de iconos.
 
-5. **¿Dónde puedo encontrar funciones más avanzadas de Aspose.Cells?**
-   - Explora el [Documentación de Aspose.Cells](https://reference.aspose.com/cells/net/) para guías detalladas y ejemplos.
+**¿Dónde puedo encontrar funciones más avanzadas de Aspose.Cells?**  
+Explora el [Documentación de Aspose.Cells](https://reference.aspose.com/cells/net/) para guías detalladas y ejemplos.
 
 ## Recursos
 

@@ -123,16 +123,21 @@ W tym przewodniku przyjrzeliśmy się, w jaki sposób Aspose.Cells dla .NET upra
 **Następne kroki:** Poznaj dodatkowe funkcje, takie jak opcje eksportu danych i manipulowanie stylami, aby jeszcze lepiej wykorzystać potencjał pakietu Aspose.Cells.
 
 ## Sekcja FAQ
-1. **Jaka jest różnica między licencją tymczasową a zakupem pełnym?**
-   - Tymczasowa licencja umożliwia rozszerzone testowanie z pełnym dostępem do funkcji, natomiast zakupiona licencja umożliwia użytkowanie produkcyjne bez ograniczeń czasowych.
-2. **Czy mogę załadować wiele skoroszytów jednocześnie?**
-   - Tak, ale pamiętaj o wykorzystaniu pamięci. Każdy `Workbook` instancja zużywa zasoby.
-3. **Jak mogę śledzić precedensy dla całego zakresu, a nie pojedynczej komórki?**
-   - Użyj `GetPrecedents()` metodę na każdej komórce w żądanym zakresie lub iteruj komórki programowo.
-4. **Co zrobić, jeśli mój skoroszyt nie ładuje się prawidłowo?**
-   - Upewnij się, że ścieżki plików są poprawne i że masz wystarczające uprawnienia do odczytu plików. Sprawdź również, czy nie występują problemy ze zgodnością z wersjami programu Excel.
-5. **Czy Aspose.Cells .NET nadaje się do zastosowań korporacyjnych na dużą skalę?**
-   - Tak, optymalizacja wydajności i bogaty zestaw funkcji sprawiają, że idealnie nadaje się do projektów na poziomie korporacyjnym, wymagających solidnych możliwości przetwarzania danych.
+
+**Jaka jest różnica między licencją tymczasową a zakupem pełnym?**  
+Tymczasowa licencja umożliwia rozszerzone testowanie z pełnym dostępem do funkcji, natomiast zakupiona licencja umożliwia użytkowanie produkcyjne bez ograniczeń czasowych.
+
+**Czy mogę załadować wiele skoroszytów jednocześnie?**  
+Tak, ale pamiętaj o wykorzystaniu pamięci. Każdy `Workbook` instancja zużywa zasoby.
+
+**Jak mogę śledzić precedensy dla całego zakresu, a nie pojedynczej komórki?**  
+Użyj `GetPrecedents()` metodę na każdej komórce w żądanym zakresie lub iteruj komórki programowo.
+
+**Co zrobić, jeśli mój skoroszyt nie ładuje się prawidłowo?**  
+Upewnij się, że ścieżki plików są poprawne i że masz wystarczające uprawnienia do odczytu plików. Sprawdź również, czy nie występują problemy ze zgodnością z wersjami programu Excel.
+
+**Czy Aspose.Cells .NET nadaje się do zastosowań korporacyjnych na dużą skalę?**  
+Tak, optymalizacja wydajności i bogaty zestaw funkcji sprawiają, że idealnie nadaje się do projektów na poziomie korporacyjnym, wymagających solidnych możliwości przetwarzania danych.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/)

@@ -165,16 +165,20 @@ Kísérletezzen különböző `ImageOrPrintOptions` pengaturan atau mengintegras
 
 ## GYIK szekció
 
-1. **Dapatkah saya menggunakan Aspose.Cells untuk .NET dalam proyek komersial?**
-   Ya, tetapi Anda perlu membeli lisensi. Anda dapat memulai dengan lisensi sementara untuk evaluasi.
-2. **Format gambar apa yang didukung oleh Aspose.Cells?**
-   JPEG, PNG, BMP, dan lainnya. Periksa `ImageType` properti untuk rinciannya.
-3. **Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**
-   Pertimbangkan untuk memproses data dalam potongan-potongan atau menggunakan operasi asinkron untuk mengelola penggunaan memori secara efektif.
-4. **Bisakah metode ini mengonversi beberapa lembar sekaligus?**
-   Ya, Anda dapat melakukan pengulangan pada semua lembar kerja dalam buku kerja dan menerapkan proses rendering yang sama.
-5. **Apa sajakah kiat pemecahan masalah umum untuk masalah Aspose.Cells .NET?**
-   Pastikan versi perpustakaan Anda mutakhir dan verifikasi bahwa jalur berkas ditentukan dengan benar.
+**Dapatkah saya menggunakan Aspose.Cells untuk .NET dalam proyek komersial?**  
+Ya, tetapi Anda perlu membeli lisensi. Anda dapat memulai dengan lisensi sementara untuk evaluasi.
+
+**Format gambar apa yang didukung oleh Aspose.Cells?**  
+JPEG, PNG, BMP, dan lainnya. Periksa `ImageType` properti untuk rinciannya.
+
+**Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**  
+Pertimbangkan untuk memproses data dalam potongan-potongan atau menggunakan operasi asinkron untuk mengelola penggunaan memori secara efektif.
+
+**Bisakah metode ini mengonversi beberapa lembar sekaligus?**  
+Ya, Anda dapat melakukan pengulangan pada semua lembar kerja dalam buku kerja dan menerapkan proses rendering yang sama.
+
+**Apa sajakah kiat pemecahan masalah umum untuk masalah Aspose.Cells .NET?**  
+Pastikan versi perpustakaan Anda mutakhir dan verifikasi bahwa jalur berkas ditentukan dengan benar.
 
 ## Erőforrás
 - [Aspose dokumentáció](https://reference.aspose.com/cells/net/)

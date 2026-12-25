@@ -162,20 +162,20 @@ Bu eğitimde, .NET için Aspose.Cells kullanarak Excel çalışma sayfalarınız
 
 ## SSS Bölümü
 
-1. **Aspose.Cells Nedir?**
-   - .NET ortamlarında Excel dosyalarını yönetmek için sayfa koruması da dahil olmak üzere geniş bir işlevsellik yelpazesi sunan güçlü bir kütüphane.
+**Aspose.Cells Nedir?**  
+.NET ortamlarında Excel dosyalarını yönetmek için sayfa koruması da dahil olmak üzere geniş bir işlevsellik yelpazesi sunan güçlü bir kütüphane.
 
-2. **Şifre korumasını uygularken oluşan hataları nasıl çözebilirim?**
-   - Doğru dosya yollarına sahip olduğunuzdan ve lisansınızın (gerekirse) düzgün şekilde ayarlandığından emin olun.
+**Şifre korumasını uygularken oluşan hataları nasıl çözebilirim?**  
+Doğru dosya yollarına sahip olduğunuzdan ve lisansınızın (gerekirse) düzgün şekilde ayarlandığından emin olun.
 
-3. **Çalışma sayfasının yalnızca belirli bölümlerini koruyabilir miyim?**
-   - Evet, Aspose.Cells bir çalışma sayfasında hangi öğelerin korunacağı konusunda ayrıntılı kontrol sağlar.
+**Çalışma sayfasının yalnızca belirli bölümlerini koruyabilir miyim?**  
+Evet, Aspose.Cells bir çalışma sayfasında hangi öğelerin korunacağı konusunda ayrıntılı kontrol sağlar.
 
-4. **Bir çalışma sayfasından korumayı kaldırmak mümkün müdür?**
-   - Kesinlikle. Şunu kullanın: `Unprotect` Doğru şifre ile yöntemi kullanın.
+**Bir çalışma sayfasından korumayı kaldırmak mümkün müdür?**  
+Kesinlikle. Şunu kullanın: `Unprotect` Doğru şifre ile yöntemi kullanın.
 
-5. **Aspose.Cells sayfaları korumak için hangi dosya formatlarını destekler?**
-   - XLS, XLSX ve daha fazlası dahil olmak üzere çeşitli Excel formatlarını destekler.
+**Aspose.Cells sayfaları korumak için hangi dosya formatlarını destekler?**  
+XLS, XLSX ve daha fazlası dahil olmak üzere çeşitli Excel formatlarını destekler.
 
 ## Kaynaklar
 

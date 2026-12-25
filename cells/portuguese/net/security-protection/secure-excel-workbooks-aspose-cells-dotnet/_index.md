@@ -126,16 +126,22 @@ Para aprimorar ainda mais sua expertise:
 - Experimente outras linguagens de programação suportadas pelo Aspose.Cells.
 - Junte-se à comunidade em [Fóruns Aspose](https://forum.aspose.com/c/cells/9) para compartilhar ideias e obter suporte.
 ## Seção de perguntas frequentes
-1. **Como lidar com erros de proteção de pasta de trabalho?**
-   - Certifique-se de que a senha esteja correta e corresponda à usada durante a proteção.
-2. **O Aspose.Cells pode proteger pastas de trabalho não compartilhadas?**
-   - Sim, use `Protect` método para planilhas individuais ou pastas de trabalho inteiras.
-3. **Quais são alguns problemas comuns de desempenho com arquivos grandes do Excel?**
-   - Arquivos grandes podem tornar o processamento mais lento; considere dividir os dados em várias planilhas ou arquivos.
-4. **Como defino propriedades personalizadas em uma pasta de trabalho?**
-   - Use o `Workbook.Properties` coleção para adicionar ou modificar metadados.
-5. **O Aspose.Cells é compatível com todas as versões do .NET?**
-   - Sim, ele suporta vários frameworks .NET; verifique a compatibilidade no [Site Aspose](https://reference.aspose.com/cells/net/).
+
+**Como lidar com erros de proteção de pasta de trabalho?**  
+Certifique-se de que a senha esteja correta e corresponda à usada durante a proteção.
+
+**O Aspose.Cells pode proteger pastas de trabalho não compartilhadas?**  
+Sim, use `Protect` método para planilhas individuais ou pastas de trabalho inteiras.
+
+**Quais são alguns problemas comuns de desempenho com arquivos grandes do Excel?**  
+Arquivos grandes podem tornar o processamento mais lento; considere dividir os dados em várias planilhas ou arquivos.
+
+**Como defino propriedades personalizadas em uma pasta de trabalho?**  
+Use o `Workbook.Properties` coleção para adicionar ou modificar metadados.
+
+**O Aspose.Cells é compatível com todas as versões do .NET?**  
+Sim, ele suporta vários frameworks .NET; verifique a compatibilidade no [Site Aspose](https://reference.aspose.com/cells/net/).
+
 ## Recursos
 - **Documentação:** Explore guias detalhados e referências de API em [Documentação Aspose](https://reference.aspose.com/cells/net/).
 - **Download:** Acesse as últimas versões do Aspose.Cells para .NET [aqui](https://releases.aspose.com/cells/net/).

@@ -134,20 +134,20 @@ Ce tutoriel explique comment créer et enregistrer des fichiers Excel avec Aspos
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Cells pour .NET ?**
-   - Une bibliothèque permettant de créer, modifier et enregistrer des fichiers Excel par programmation dans un environnement .NET.
+**Qu'est-ce qu'Aspose.Cells pour .NET ?**  
+Une bibliothèque permettant de créer, modifier et enregistrer des fichiers Excel par programmation dans un environnement .NET.
 
-2. **Puis-je utiliser Aspose.Cells pour de grands ensembles de données ?**
-   - Oui, il est conçu pour gérer efficacement de grands ensembles de données avec des fonctionnalités de gestion de la mémoire optimisées.
+**Puis-je utiliser Aspose.Cells pour de grands ensembles de données ?**  
+Oui, il est conçu pour gérer efficacement de grands ensembles de données avec des fonctionnalités de gestion de la mémoire optimisées.
 
-3. **Aspose.Cells est-il gratuit à utiliser ?**
-   - Une version d'essai est disponible. Une licence est requise pour accéder à toutes les fonctionnalités.
+**Aspose.Cells est-il gratuit à utiliser ?**  
+Une version d'essai est disponible. Une licence est requise pour accéder à toutes les fonctionnalités.
 
-4. **Comment installer Aspose.Cells dans mon projet ?**
-   - Utilisez .NET CLI ou Package Manager comme détaillé ci-dessus.
+**Comment installer Aspose.Cells dans mon projet ?**  
+Utilisez .NET CLI ou Package Manager comme détaillé ci-dessus.
 
-5. **Puis-je personnaliser les formats de cellule avec Aspose.Cells ?**
-   - Oui, de nombreuses options sont disponibles pour formater les cellules, notamment les styles, les couleurs et les polices.
+**Puis-je personnaliser les formats de cellule avec Aspose.Cells ?**  
+Oui, de nombreuses options sont disponibles pour formater les cellules, notamment les styles, les couleurs et les polices.
 
 ## Ressources
 - [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/)

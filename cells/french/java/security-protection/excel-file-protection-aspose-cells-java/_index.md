@@ -156,16 +156,20 @@ Explorez des fonctionnalités plus avancées comme la manipulation de graphiques
 
 ## Section FAQ
 
-1. **Quelle est l’utilisation principale de la protection des feuilles de calcul dans Excel ?**
-   - La protection des feuilles de calcul empêche les modifications non autorisées, garantissant ainsi l'intégrité des données.
-2. **Comment puis-je gérer efficacement des fichiers Excel volumineux avec Aspose.Cells ?**
-   - Traitez les données en blocs gérables et exploitez le multithreading pour de meilleures performances.
-3. **Puis-je personnaliser la force du mot de passe lors de la protection d’une feuille de calcul ?**
-   - Oui, des mots de passe forts renforcent encore davantage la sécurité.
-4. **Que dois-je faire si je rencontre des erreurs lors de l’enregistrement d’un fichier Excel ?**
-   - Assurez-vous que votre répertoire de sortie est correct et accessible. Vérifiez qu'Aspose.Cells prend en charge le format d'enregistrement souhaité pour votre version Excel.
-5. **Existe-t-il une limite au nombre de feuilles de calcul que je peux protéger dans un classeur ?**
-   - Non, vous pouvez appliquer les paramètres de protection individuellement à chaque feuille de calcul selon vos besoins.
+**Quelle est l’utilisation principale de la protection des feuilles de calcul dans Excel ?**  
+La protection des feuilles de calcul empêche les modifications non autorisées, garantissant ainsi l'intégrité des données.
+
+**Comment puis-je gérer efficacement des fichiers Excel volumineux avec Aspose.Cells ?**  
+Traitez les données en blocs gérables et exploitez le multithreading pour de meilleures performances.
+
+**Puis-je personnaliser la force du mot de passe lors de la protection d’une feuille de calcul ?**  
+Oui, des mots de passe forts renforcent encore davantage la sécurité.
+
+**Que dois-je faire si je rencontre des erreurs lors de l’enregistrement d’un fichier Excel ?**  
+Assurez-vous que votre répertoire de sortie est correct et accessible. Vérifiez qu'Aspose.Cells prend en charge le format d'enregistrement souhaité pour votre version Excel.
+
+**Existe-t-il une limite au nombre de feuilles de calcul que je peux protéger dans un classeur ?**  
+Non, vous pouvez appliquer les paramètres de protection individuellement à chaque feuille de calcul selon vos besoins.
 
 ## Ressources
 - [Documentation Java d'Aspose.Cells](https://reference.aspose.com/cells/java/)

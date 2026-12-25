@@ -138,16 +138,21 @@ Pracując z dużymi zbiorami danych, należy wziąć pod uwagę następujące kw
 Opanowałeś już tworzenie i stylizowanie skoroszytów programu Excel za pomocą Aspose.Cells dla języka Java. Wykonując te kroki, możesz zautomatyzować i usprawnić zadania zarządzania plikami programu Excel. Aby lepiej poznać ofertę Aspose.Cells, zajrzyj do dokumentacji lub wypróbuj zaawansowane funkcje, takie jak tworzenie wykresów i tabele przestawne.
 
 ## Sekcja FAQ
-1. **Jak ustawić tekst w indeksie górnym zamiast dolnym?**
-   - Używać `font.setSuperscript(true);` zamiast `setSubscript()`.
-2. **Czy Aspose.Cells może wydajnie obsługiwać duże pliki Excela?**
-   - Tak, jest zoptymalizowany do obsługi dużych zbiorów danych, wykorzystując minimalną ilość pamięci.
-3. **Czy istnieje sposób na zastosowanie formatowania warunkowego za pomocą Aspose.Cells Java?**
-   - Tak, Aspose.Cells obsługuje formatowanie warunkowe, co pozwala na dynamiczne stylizowanie komórek na podstawie ich wartości.
-4. **Jak mogę zapisać skoroszyt w różnych formatach?**
-   - Używać `workbook.save("path/to/file", SaveFormat.XLSX);` Gdzie `SaveFormat` określa żądany format.
-5. **Czy Aspose.Cells można zintegrować z frameworkami Java, takimi jak Spring lub Hibernate?**
-   - Oczywiście, doskonale integruje się z dowolnym środowiskiem aplikacji opartym na Javie.
+
+**Jak ustawić tekst w indeksie górnym zamiast dolnym?**  
+Używać `font.setSuperscript(true);` zamiast `setSubscript()`.
+
+**Czy Aspose.Cells może wydajnie obsługiwać duże pliki Excela?**  
+Tak, jest zoptymalizowany do obsługi dużych zbiorów danych, wykorzystując minimalną ilość pamięci.
+
+**Czy istnieje sposób na zastosowanie formatowania warunkowego za pomocą Aspose.Cells Java?**  
+Tak, Aspose.Cells obsługuje formatowanie warunkowe, co pozwala na dynamiczne stylizowanie komórek na podstawie ich wartości.
+
+**Jak mogę zapisać skoroszyt w różnych formatach?**  
+Używać `workbook.save("path/to/file", SaveFormat.XLSX);` Gdzie `SaveFormat` określa żądany format.
+
+**Czy Aspose.Cells można zintegrować z frameworkami Java, takimi jak Spring lub Hibernate?**  
+Oczywiście, doskonale integruje się z dowolnym środowiskiem aplikacji opartym na Javie.
 
 ## Zasoby
 - **Dokumentacja**: [Aspose.Cells dla Java Reference](https://reference.aspose.com/cells/java/)

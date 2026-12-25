@@ -112,16 +112,21 @@ In diesem Tutorial haben Sie gelernt, wie Sie Arbeitsmappen mit optimierten Spei
 **Versuchen Sie, diese Techniken umzusetzen** in Ihren Projekten noch heute und schöpfen Sie das volle Potenzial der einfachen Handhabung großer Datensätze aus!
 
 ## FAQ-Bereich
-1. **Wie verwalte ich Speichereinstellungen für mehrere Arbeitsblätter?**
-   - Anwenden `MEMORY_PREFERENCE` einzeln zur Zellensammlung jedes Arbeitsblatts, wie oben gezeigt.
-2. **Was ist die beste Vorgehensweise beim Umgang mit sehr großen Tabellenkalkulationen?**
-   - Verwenden Sie Streaming-APIs und legen Sie die Speichereinstellungen der Arbeitsmappe fest, um die Ressourcennutzung zu optimieren.
-3. **Kann ich dynamisch zwischen verschiedenen Speichereinstellungen wechseln?**
-   - Ja, passen Sie die `MemorySetting` basierend auf den aktuellen Datenverarbeitungsanforderungen Ihrer Anwendung.
-4. **Was passiert, wenn bei meiner Anwendung weiterhin Leistungsprobleme auftreten?**
-   - Überprüfen Sie die Ressourcenzuweisung, optimieren Sie Datenvorgänge und ziehen Sie ein Upgrade Ihrer Hardware für eine bessere Leistung in Betracht.
-5. **Wo finde ich eine ausführlichere Dokumentation zu den Funktionen von Aspose.Cells?**
-   - Besuchen [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/java/) für umfassende Anleitungen und API-Referenzen.
+
+**Wie verwalte ich Speichereinstellungen für mehrere Arbeitsblätter?**  
+Anwenden `MEMORY_PREFERENCE` einzeln zur Zellensammlung jedes Arbeitsblatts, wie oben gezeigt.
+
+**Was ist die beste Vorgehensweise beim Umgang mit sehr großen Tabellenkalkulationen?**  
+Verwenden Sie Streaming-APIs und legen Sie die Speichereinstellungen der Arbeitsmappe fest, um die Ressourcennutzung zu optimieren.
+
+**Kann ich dynamisch zwischen verschiedenen Speichereinstellungen wechseln?**  
+Ja, passen Sie die `MemorySetting` basierend auf den aktuellen Datenverarbeitungsanforderungen Ihrer Anwendung.
+
+**Was passiert, wenn bei meiner Anwendung weiterhin Leistungsprobleme auftreten?**  
+Überprüfen Sie die Ressourcenzuweisung, optimieren Sie Datenvorgänge und ziehen Sie ein Upgrade Ihrer Hardware für eine bessere Leistung in Betracht.
+
+**Wo finde ich eine ausführlichere Dokumentation zu den Funktionen von Aspose.Cells?**  
+Besuchen [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/java/) für umfassende Anleitungen und API-Referenzen.
 
 ## Ressourcen
 - **Dokumentation:** [Umfassender Leitfaden](https://reference.aspose.com/cells/java/)

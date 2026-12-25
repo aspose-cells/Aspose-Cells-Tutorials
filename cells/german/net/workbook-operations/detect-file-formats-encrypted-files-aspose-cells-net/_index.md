@@ -122,16 +122,22 @@ Wir haben untersucht, wie sich das Format verschlüsselter Excel-Dateien mit Asp
 - Entdecken Sie weitere Funktionen von Aspose.Cells, um die Fähigkeiten Ihrer Anwendung weiter zu verbessern.
 **Handlungsaufforderung**: Versuchen Sie, diese Lösung in Ihrem nächsten Projekt zu implementieren – Ihre Datenverarbeitungsprozesse werden es Ihnen danken!
 ## FAQ-Bereich
-1. **Welche Dateiformate kann Aspose.Cells erkennen?**
-   - Aspose.Cells kann verschiedene Excel-Dateiformate erkennen, darunter XLSX, XLS und CSV.
-2. **Kann ich Aspose.Cells für .NET mit anderen verschlüsselten Dateien als Excel verwenden?**
-   - Dieses Tutorial behandelt speziell verschlüsselte Excel-Dateien mit Aspose.Cells für .NET.
-3. **Ist für die Verwendung von Aspose.Cells zur Erkennung von Dateiformaten eine Lizenz erforderlich?**
-   - Für die volle Funktionalität und zum Aufheben von Testeinschränkungen wird eine Lizenz empfohlen, grundlegende Funktionen sind jedoch auch in der kostenlosen Version verfügbar.
-4. **Wie gehe ich mit Fehlern bei der Formaterkennung um?**
-   - Stellen Sie sicher, dass Ihr Passwort korrekt ist. Verwenden Sie Try-Catch-Blöcke, um Ausnahmen ordnungsgemäß zu verwalten.
-5. **Kann ich Aspose.Cells in andere Dateiverwaltungsbibliotheken integrieren?**
-   - Ja, Aspose.Cells kann mit anderen Bibliotheken zusammenarbeiten, um die Dokumentverarbeitungsfunktionen zu verbessern.
+
+**Welche Dateiformate kann Aspose.Cells erkennen?**  
+Aspose.Cells kann verschiedene Excel-Dateiformate erkennen, darunter XLSX, XLS und CSV.
+
+**Kann ich Aspose.Cells für .NET mit anderen verschlüsselten Dateien als Excel verwenden?**  
+Dieses Tutorial behandelt speziell verschlüsselte Excel-Dateien mit Aspose.Cells für .NET.
+
+**Ist für die Verwendung von Aspose.Cells zur Erkennung von Dateiformaten eine Lizenz erforderlich?**  
+Für die volle Funktionalität und zum Aufheben von Testeinschränkungen wird eine Lizenz empfohlen, grundlegende Funktionen sind jedoch auch in der kostenlosen Version verfügbar.
+
+**Wie gehe ich mit Fehlern bei der Formaterkennung um?**  
+Stellen Sie sicher, dass Ihr Passwort korrekt ist. Verwenden Sie Try-Catch-Blöcke, um Ausnahmen ordnungsgemäß zu verwalten.
+
+**Kann ich Aspose.Cells in andere Dateiverwaltungsbibliotheken integrieren?**  
+Ja, Aspose.Cells kann mit anderen Bibliotheken zusammenarbeiten, um die Dokumentverarbeitungsfunktionen zu verbessern.
+
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/cells/net/)
 - [Herunterladen](https://releases.aspose.com/cells/net/)

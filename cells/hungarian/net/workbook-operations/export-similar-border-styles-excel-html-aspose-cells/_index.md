@@ -113,16 +113,21 @@ Az útmutató követésével megtanultad, hogyan használhatod az Aspose.Cells f
 Készségeid további fejlesztéséhez érdemes lehet az Aspose.Cells további funkcióit is megismerni, és más rendszerekkel vagy alkalmazásokkal integrálni.
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells használatának fő előnye stílusok exportálásához?**
-   - Ez biztosítja az egységes stílust a különböző formátumokban, időt takarítva meg a manuális beállításokkal.
-2. **Használhatom az Aspose.Cells-t licenc nélkül?**
-   - Igen, de korlátozásokkal kell majd szembenéznie, például az értékelési vízjelekkel és a fájlméretre vonatkozó korlátozásokkal.
-3. **Hogyan előnyös a hasonló szegélystílusok exportálása az üzleti prezentációim számára?**
-   - Javítja az adataid professzionális megjelenését, amikor online megosztod őket, vagy weboldalakba ágyazod.
-4. **Milyen gyakori problémákkal kell szembenézni az átalakítás során?**
-   - Gyakori problémák közé tartoznak a helytelen elérési út megadása, az engedélyezési hibák és a nagy fájlok teljesítményével kapcsolatos szűk keresztmetszetek.
-5. **Lehetséges ez a folyamat automatizálni több fájl esetében?**
-   - Igen, a folyamatot C# vagy más .NET nyelven szkriptelheti, így hatékonyan konvertálhat kötegelt Excel-fájlokat.
+
+**Mi az Aspose.Cells használatának fő előnye stílusok exportálásához?**  
+Ez biztosítja az egységes stílust a különböző formátumokban, időt takarítva meg a manuális beállításokkal.
+
+**Használhatom az Aspose.Cells-t licenc nélkül?**  
+Igen, de korlátozásokkal kell majd szembenéznie, például az értékelési vízjelekkel és a fájlméretre vonatkozó korlátozásokkal.
+
+**Hogyan előnyös a hasonló szegélystílusok exportálása az üzleti prezentációim számára?**  
+Javítja az adataid professzionális megjelenését, amikor online megosztod őket, vagy weboldalakba ágyazod.
+
+**Milyen gyakori problémákkal kell szembenézni az átalakítás során?**  
+Gyakori problémák közé tartoznak a helytelen elérési út megadása, az engedélyezési hibák és a nagy fájlok teljesítményével kapcsolatos szűk keresztmetszetek.
+
+**Lehetséges ez a folyamat automatizálni több fájl esetében?**  
+Igen, a folyamatot C# vagy más .NET nyelven szkriptelheti, így hatékonyan konvertálhat kötegelt Excel-fájlokat.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

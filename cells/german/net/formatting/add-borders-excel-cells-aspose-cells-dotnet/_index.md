@@ -124,16 +124,22 @@ Das Hinzufügen von Rahmen zu Zellen mit Aspose.Cells für .NET ist ein unkompli
 - Entdecken Sie zusätzliche Aspose.Cells-Funktionen wie Diagramme oder Formeln.
 **Bereit, Ihre Tabellen zu verbessern? Versuchen Sie noch heute, mit Aspose.Cells Rahmen hinzuzufügen!**
 ## FAQ-Bereich
-1. **Was ist Aspose.Cells für .NET?**
-   - Eine Bibliothek, die die Bearbeitung von Excel-Dateien in .NET-Anwendungen ermöglicht, ohne dass Microsoft Office installiert sein muss.
-2. **Wie füge ich benutzerdefinierte Rahmenstile hinzu?**
-   - Verwenden `LineStyle` Und `Color` Eigenschaften innerhalb der `Style.Borders` Array zum Anpassen von Rändern.
-3. **Kann Aspose.Cells große Excel-Dateien effizient verarbeiten?**
-   - Ja, es bietet verschiedene Optionen zur Leistungsoptimierung bei großen Datensätzen.
-4. **Wo finde ich zusätzliche Ressourcen zu Aspose.Cells?**
-   - Besuchen [Aspose-Dokumentation](https://reference.aspose.com/cells/net/) für umfassende Anleitungen und API-Referenzen.
-5. **Gibt es Support, wenn ich auf Probleme stoße?**
-   - Ja, Sie können Hilfe suchen auf der [Aspose Forum](https://forum.aspose.com/c/cells/9).
+
+**Was ist Aspose.Cells für .NET?**  
+Eine Bibliothek, die die Bearbeitung von Excel-Dateien in .NET-Anwendungen ermöglicht, ohne dass Microsoft Office installiert sein muss.
+
+**Wie füge ich benutzerdefinierte Rahmenstile hinzu?**  
+Verwenden `LineStyle` Und `Color` Eigenschaften innerhalb der `Style.Borders` Array zum Anpassen von Rändern.
+
+**Kann Aspose.Cells große Excel-Dateien effizient verarbeiten?**  
+Ja, es bietet verschiedene Optionen zur Leistungsoptimierung bei großen Datensätzen.
+
+**Wo finde ich zusätzliche Ressourcen zu Aspose.Cells?**  
+Besuchen [Aspose-Dokumentation](https://reference.aspose.com/cells/net/) für umfassende Anleitungen und API-Referenzen.
+
+**Gibt es Support, wenn ich auf Probleme stoße?**  
+Ja, Sie können Hilfe suchen auf der [Aspose Forum](https://forum.aspose.com/c/cells/9).
+
 ## Ressourcen
 - **Dokumentation**: Entdecken Sie detaillierte Anleitungen unter [Aspose-Dokumentation](https://reference.aspose.com/cells/net/)
 - **Herunterladen**: Erste Schritte mit Aspose.Cells von [Hier](https://releases.aspose.com/cells/net/)

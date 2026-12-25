@@ -147,20 +147,21 @@ Aspose.Cells 還可以與其他 .NET 應用程式順利集成，實現跨系統�
 準備好進行下一步了嗎？今天就嘗試在您的專案中實施這些解決方案吧！
 
 ## 常見問題部分
-1. **Aspose.Cells for .NET 用於什麼？**
-   - Aspose.Cells for .NET 是一個功能強大的程式庫，可讓您在 .NET 應用程式內以程式設計方式建立、操作和管理 Excel 檔案。
 
-2. **我可以免費使用 Aspose.Cells 嗎？**
-   - 是的，您可以免費試用，在有限的時間內不受限制地測試其功能。
+**Aspose.Cells for .NET 用於什麼？**  
+Aspose.Cells for .NET 是一個功能強大的程式庫，可讓您在 .NET 應用程式內以程式設計方式建立、操作和管理 Excel 檔案。
 
-3. **如何使用 C# 命名 Excel 檔案中的儲存格區域？**
-   - 使用 `CreateRange` 方法來定義單元格區域並為其指派一個名稱 `Name` 財產。
+**我可以免費使用 Aspose.Cells 嗎？**  
+是的，您可以免費試用，在有限的時間內不受限制地測試其功能。
 
-4. **如果我遇到 Aspose.Cells 問題，可以獲得支援嗎？**
-   - 是的，您可以造訪社群論壇和官方支援來解決任何問題或故障排除需求。
+**如何使用 C# 命名 Excel 檔案中的儲存格區域？**  
+使用 `CreateRange` 方法來定義單元格區域並為其指派一個名稱 `Name` 財產。
 
-5. **Aspose.Cells 如何與其他系統整合？**
-   - Aspose.Cells 可以整合到 .NET 應用程式中，從而允許 Excel 檔案和您的軟體解決方案之間無縫地進行資料交換。
+**如果我遇到 Aspose.Cells 問題，可以獲得支援嗎？**  
+是的，您可以造訪社群論壇和官方支援來解決任何問題或故障排除需求。
+
+**Aspose.Cells 如何與其他系統整合？**  
+Aspose.Cells 可以整合到 .NET 應用程式中，從而允許 Excel 檔案和您的軟體解決方案之間無縫地進行資料交換。
 
 ## 資源
 - [Aspose.Cells文檔](https://reference.aspose.com/cells/net/)

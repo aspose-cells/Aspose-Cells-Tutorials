@@ -136,20 +136,20 @@ Para explorar mais os recursos do Aspose.Cells ou integrar recursos mais avança
 
 ## Seção de perguntas frequentes
 
-1. **Posso usar o Aspose.Cells para Java com outras linguagens de programação?**
-   - Embora este guia se concentre em Java, o Aspose fornece bibliotecas para .NET, C++, Python, entre outros.
+**Posso usar o Aspose.Cells para Java com outras linguagens de programação?**  
+Embora este guia se concentre em Java, o Aspose fornece bibliotecas para .NET, C++, Python, entre outros.
 
-2. **O que devo fazer se minha operação de desagrupamento falhar?**
-   - Verifique o caminho do arquivo e certifique-se de que você tenha as permissões necessárias para ler/gravar arquivos.
+**O que devo fazer se minha operação de desagrupamento falhar?**  
+Verifique o caminho do arquivo e certifique-se de que você tenha as permissões necessárias para ler/gravar arquivos.
 
-3. **Como o Aspose.Cells lida com arquivos grandes do Excel de forma eficiente?**
-   - Use métodos de eficiência de memória fornecidos pela biblioteca para gerenciar melhor os recursos.
+**Como o Aspose.Cells lida com arquivos grandes do Excel de forma eficiente?**  
+Use métodos de eficiência de memória fornecidos pela biblioteca para gerenciar melhor os recursos.
 
-4. **Existe um limite de quantas linhas ou colunas posso desagrupar de uma vez?**
-   - A API oferece suporte ao desagrupamento dentro de intervalos definidos, mas sempre teste com seu conjunto de dados específico para verificar o desempenho.
+**Existe um limite de quantas linhas ou colunas posso desagrupar de uma vez?**  
+A API oferece suporte ao desagrupamento dentro de intervalos definidos, mas sempre teste com seu conjunto de dados específico para verificar o desempenho.
 
-5. **Quais são alguns recursos avançados do Aspose.Cells além de agrupar e desagrupar?**
-   - Explore funcionalidades como cálculo de fórmulas, criação de gráficos e conversão de PDF por meio da documentação oficial.
+**Quais são alguns recursos avançados do Aspose.Cells além de agrupar e desagrupar?**  
+Explore funcionalidades como cálculo de fórmulas, criação de gráficos e conversão de PDF por meio da documentação oficial.
 
 ## Recursos
 

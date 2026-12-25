@@ -183,11 +183,12 @@ Bu kılavuzda, Aspose.Cells for Java kullanarak VBA makrolarını Excel çalış
 Bu çözümü uygulamaya hazır mısınız? Bugün ücretsiz denemeyle başlayın!
 
 ## SSS Bölümü
-1. **Maven veya Gradle olmadan Aspose.Cells'i nasıl kurarım?**
-   - JAR'ı şuradan indirin: [Aspose İndirmeleri](https://releases.aspose.com/cells/java/)ve bunu projenizin derleme yoluna manuel olarak ekleyin.
 
-2. **VBA makrolarının dışında diğer bileşenleri hariç tutabilir miyim?**
-   - Evet, ayarla `LoadFilter` Farklı çalışma kitabı bileşenlerini filtrelemek için seçenekler.
+**Maven veya Gradle olmadan Aspose.Cells'i nasıl kurarım?**  
+JAR'ı şuradan indirin: [Aspose İndirmeleri](https://releases.aspose.com/cells/java/)ve bunu projenizin derleme yoluna manuel olarak ekleyin.
 
-3. **Filtrelemeden sonra çalışma kitabım hala VBA içeriyorsa ne olur?**
-   - Doğru dosya yolunu sağlayın ve doğrulayın `LoadOptions` düzgün bir şekilde yapılandırılmıştır.
+**VBA makrolarının dışında diğer bileşenleri hariç tutabilir miyim?**  
+Evet, ayarla `LoadFilter` Farklı çalışma kitabı bileşenlerini filtrelemek için seçenekler.
+
+**Filtrelemeden sonra çalışma kitabım hala VBA içeriyorsa ne olur?**  
+Doğru dosya yolunu sağlayın ve doğrulayın `LoadOptions` düzgün bir şekilde yapılandırılmıştır.

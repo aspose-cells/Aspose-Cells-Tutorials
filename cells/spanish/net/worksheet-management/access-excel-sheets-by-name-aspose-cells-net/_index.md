@@ -129,16 +129,21 @@ Explore funciones adicionales de Aspose.Cells, como la creación de gráficos o 
 **Intente implementar estas soluciones hoy mismo** ¡y vea cómo pueden transformar sus capacidades de manejo de Excel en .NET!
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.Cells para .NET?**
-   - Es una biblioteca que permite a los desarrolladores trabajar con archivos Excel mediante programación dentro de aplicaciones .NET.
-2. **¿Cómo instalo Aspose.Cells?**
-   - Utilice la CLI de .NET o el Administrador de paquetes como se muestra en la sección de configuración anterior.
-3. **¿Puedo utilizar este método con hojas protegidas con contraseña?**
-   - Sí, pero necesitarás desbloquear la hoja utilizando métodos adicionales proporcionados por Aspose.Cells.
-4. **¿Qué pasa si el nombre de mi hoja de trabajo contiene espacios?**
-   - Encierre el nombre de la hoja entre comillas al acceder a ella: `workbook.Worksheets["Sheet Name"]`.
-5. **¿Existe un límite en la cantidad de hojas de trabajo a las que puedo acceder de esta manera?**
-   - No existe un límite inherente, pero el rendimiento puede verse afectado con archivos muy grandes o con numerosas hojas.
+
+**¿Qué es Aspose.Cells para .NET?**  
+Es una biblioteca que permite a los desarrolladores trabajar con archivos Excel mediante programación dentro de aplicaciones .NET.
+
+**¿Cómo instalo Aspose.Cells?**  
+Utilice la CLI de .NET o el Administrador de paquetes como se muestra en la sección de configuración anterior.
+
+**¿Puedo utilizar este método con hojas protegidas con contraseña?**  
+Sí, pero necesitarás desbloquear la hoja utilizando métodos adicionales proporcionados por Aspose.Cells.
+
+**¿Qué pasa si el nombre de mi hoja de trabajo contiene espacios?**  
+Encierre el nombre de la hoja entre comillas al acceder a ella: `workbook.Worksheets["Sheet Name"]`.
+
+**¿Existe un límite en la cantidad de hojas de trabajo a las que puedo acceder de esta manera?**  
+No existe un límite inherente, pero el rendimiento puede verse afectado con archivos muy grandes o con numerosas hojas.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/cells/net/)

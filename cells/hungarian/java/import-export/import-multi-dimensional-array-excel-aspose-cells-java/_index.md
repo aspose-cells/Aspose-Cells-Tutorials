@@ -127,20 +127,20 @@ Ne felejts el letölteni egy [ingyenes próba](https://releases.aspose.com/cells
 
 ## GYIK szekció (H2)
 
-1. **K: Hogyan kezeljem a tömbömben lévő null értékeket importáláskor?**
-   - A: Az Aspose.Cells üresen hagyja a cellákat, ha a megfelelő érték `null`.
+**Hogyan kezeljem a tömbömben lévő null értékeket importáláskor?**  
+Az Aspose.Cells üresen hagyja a cellákat, ha a megfelelő érték `null`.
 
-2. **K: Importálhatok tömböket a „Munkalap1”-től eltérő munkalapokra?**
-   - V: Igen, létrehozhat vagy hozzáférhet bármelyik táblához a következővel: `workbook.getWorksheets().add("SheetName")`.
+**Importálhatok tömböket a „Munkalap1”-től eltérő munkalapokra?**  
+Igen, létrehozhat vagy hozzáférhet bármelyik táblához a következővel: `workbook.getWorksheets().add("SheetName")`.
 
-3. **K: Milyen gyakori problémák merülnek fel nagy adathalmazok importálásakor?**
-   - A: A memóriafelhasználás gyakori probléma; gondoskodjon megfelelő memória-allokációról a JVM számára.
+**Milyen gyakori problémák merülnek fel nagy adathalmazok importálásakor?**  
+A memóriafelhasználás gyakori probléma; gondoskodjon megfelelő memória-allokációról a JVM számára.
 
-4. **K: Támogatják a nem karakterlánc adattípusokat a tömbökben?**
-   - V: Igen, az Aspose.Cells különféle adattípusokat támogat, például egész számokat és dátumokat.
+**Támogatják a nem karakterlánc adattípusokat a tömbökben?**  
+Igen, az Aspose.Cells különféle adattípusokat támogat, például egész számokat és dátumokat.
 
-5. **K: Hogyan formázhatom a cellákat egy tömb importálása után?**
-   - V: Használja a `Style` objektum, amelyhez importálás után formázást kell alkalmazni `cells.get(rowIndex, colIndex).setStyle(style)`.
+**Hogyan formázhatom a cellákat egy tömb importálása után?**  
+Használja a `Style` objektum, amelyhez importálás után formázást kell alkalmazni `cells.get(rowIndex, colIndex).setStyle(style)`.
 
 ## Erőforrás
 - [Aspose.Cells Java dokumentáció](https://reference.aspose.com/cells/java/)

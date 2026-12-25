@@ -171,16 +171,20 @@ Opanowałeś już aktualizowanie komórek z tekstem sformatowanym przy użyciu A
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Cells dla .NET?**
-   - Biblioteka przeznaczona do tworzenia, edytowania i konwertowania plików Excel programowo przy użyciu języka C#.
-2. **Czy mogę używać Aspose.Cells bez licencji?**
-   - Tak, ale z ograniczeniami. Uzyskaj tymczasową lub pełną licencję na nieograniczony dostęp do wszystkich funkcji.
-3. **Jak zainstalować Aspose.Cells w moim projekcie?**
-   - Użyj .NET CLI: `dotnet add package Aspose.Cells` lub Menedżer pakietów: `NuGet\Install-Package Aspose.Cells`.
-4. **Jakie są najczęstsze problemy przy aktualizacji komórek z tekstem sformatowanym?**
-   - Zapomnienie o zastosowaniu zmian za pomocą `SetCharacters()` jest częstym przeoczeniem.
-5. **Jak mogę zoptymalizować wydajność w przypadku dużych plików Excela?**
-   - Użyj przetwarzania wsadowego i zapewnij właściwe zarządzanie zasobami, usuwając obiekty po użyciu.
+**Czym jest Aspose.Cells dla .NET?**  
+Biblioteka przeznaczona do tworzenia, edytowania i konwertowania plików Excel programowo przy użyciu języka C#.
+
+**Czy mogę używać Aspose.Cells bez licencji?**  
+Tak, ale z ograniczeniami. Uzyskaj tymczasową lub pełną licencję na nieograniczony dostęp do wszystkich funkcji.
+
+**Jak zainstalować Aspose.Cells w moim projekcie?**  
+Użyj .NET CLI: `dotnet add package Aspose.Cells` lub Menedżer pakietów: `NuGet\Install-Package Aspose.Cells`.
+
+**Jakie są najczęstsze problemy przy aktualizacji komórek z tekstem sformatowanym?**  
+Zapomnienie o zastosowaniu zmian za pomocą `SetCharacters()` jest częstym przeoczeniem.
+
+**Jak mogę zoptymalizować wydajność w przypadku dużych plików Excela?**  
+Użyj przetwarzania wsadowego i zapewnij właściwe zarządzanie zasobami, usuwając obiekty po użyciu.
 
 ## Zasoby
 

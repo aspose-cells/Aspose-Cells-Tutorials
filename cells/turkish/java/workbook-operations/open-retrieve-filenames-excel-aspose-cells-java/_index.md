@@ -108,16 +108,21 @@ Aspose.Cells for Java kullanarak bir Excel 2007 XLSX dosyasını nasıl açacağ
 Daha ileri gitmeye hazır mısınız? Aspose.Cells'in farklı yeteneklerini deneyin ve bunların Java uygulamalarınızı nasıl geliştirebileceğini görün.
 
 ## SSS Bölümü
-1. **XLS ve XLSX dosyaları arasındaki fark nedir?**
-   - XLS daha eski bir Excel biçimidir, XLSX ise Excel 2007'de tanıtılan daha yeni bir XML tabanlı biçimdir.
-2. **Aspose.Cells'i CSV veya ODS gibi diğer elektronik tablo formatlarıyla birlikte kullanabilir miyim?**
-   - Evet, Aspose.Cells Excel'in ötesinde çeşitli dosya formatlarını destekler.
-3. **Dosyaları açarken istisnaları nasıl ele alabilirim?**
-   - Aşağıdaki gibi istisnaları yönetmek için try-catch bloklarını kullanın: `FileNotFoundException`.
-4. **Aspose.Cells ile işleyebileceğim Excel dosyalarının boyutunda bir sınır var mı?**
-   - Kütüphane büyük veri kümelerini işlemek için tasarlanmıştır, ancak performans sistem kaynaklarınıza bağlı olarak değişebilir.
-5. **Aspose.Cells ile açtığım bir Excel dosyasını değiştirebilir miyim?**
-   - Kesinlikle! Aspose.Cells'in zengin özellik setini kullanarak çalışma kitabında düzenleme yapabilir ve değişiklikleri kaydedebilirsiniz.
+
+**XLS ve XLSX dosyaları arasındaki fark nedir?**  
+XLS daha eski bir Excel biçimidir, XLSX ise Excel 2007'de tanıtılan daha yeni bir XML tabanlı biçimdir.
+
+**Aspose.Cells'i CSV veya ODS gibi diğer elektronik tablo formatlarıyla birlikte kullanabilir miyim?**  
+Evet, Aspose.Cells Excel'in ötesinde çeşitli dosya formatlarını destekler.
+
+**Dosyaları açarken istisnaları nasıl ele alabilirim?**  
+Aşağıdaki gibi istisnaları yönetmek için try-catch bloklarını kullanın: `FileNotFoundException`.
+
+**Aspose.Cells ile işleyebileceğim Excel dosyalarının boyutunda bir sınır var mı?**  
+Kütüphane büyük veri kümelerini işlemek için tasarlanmıştır, ancak performans sistem kaynaklarınıza bağlı olarak değişebilir.
+
+**Aspose.Cells ile açtığım bir Excel dosyasını değiştirebilir miyim?**  
+Kesinlikle! Aspose.Cells'in zengin özellik setini kullanarak çalışma kitabında düzenleme yapabilir ve değişiklikleri kaydedebilirsiniz.
 
 ## Kaynaklar
 - [Aspose.Cells Java Belgeleri](https://reference.aspose.com/cells/java/)

@@ -77,24 +77,6 @@ Có, bạn có thể nhúng hình ảnh hoặc biểu tượng vào thông báo 
 
 Có, Aspose.Cells for Java cho phép bạn xác thực dữ liệu trong nhiều ô và xác định thông báo lỗi cho từng quy tắc xác thực.
 
-## Phần kết luận
-
-Thông báo lỗi xác thực dữ liệu rất cần thiết để cải thiện trải nghiệm người dùng và chất lượng dữ liệu trong ứng dụng của bạn. Với Aspose.Cells for Java, bạn có thể dễ dàng tạo và tùy chỉnh các thông báo này để cung cấp phản hồi có giá trị cho người dùng.
-
-## Câu hỏi thường gặp
-
-### Tôi có thể tùy chỉnh thông báo lỗi thêm như thế nào?
-
-Bạn có thể định dạng thông báo lỗi bằng thẻ HTML, thêm thông tin theo ngữ cảnh và thậm chí bản địa hóa thông báo cho nhiều ngôn ngữ khác nhau.
-
-### Tôi có thể sử dụng biểu tượng hoặc hình ảnh trong thông báo lỗi không?
-
-Có, bạn có thể nhúng hình ảnh hoặc biểu tượng vào thông báo lỗi để làm cho chúng hấp dẫn hơn về mặt thị giác và cung cấp nhiều thông tin hơn.
-
-### Có thể xác thực dữ liệu trong nhiều ô cùng lúc không?
-
-Có, Aspose.Cells for Java cho phép bạn xác thực dữ liệu trong nhiều ô và xác định thông báo lỗi cho từng quy tắc xác thực.
-
 ### Tôi có thể tự động tạo thông báo lỗi xác thực dữ liệu không?
 
 Có, bạn có thể tự động hóa quy trình tạo thông báo lỗi dựa trên các quy tắc xác thực cụ thể bằng Aspose.Cells cho Java.
@@ -102,3 +84,7 @@ Có, bạn có thể tự động hóa quy trình tạo thông báo lỗi dựa 
 ### Làm thế nào tôi có thể xử lý lỗi xác thực một cách khéo léo trong ứng dụng của mình?
 
 Bạn có thể phát hiện lỗi xác thực và hiển thị thông báo lỗi tùy chỉnh cho người dùng, hướng dẫn họ sửa lỗi nhập liệu.
+
+## Phần kết luận
+
+Thông báo lỗi xác thực dữ liệu rất cần thiết để cải thiện trải nghiệm người dùng và chất lượng dữ liệu trong ứng dụng của bạn. Với Aspose.Cells for Java, bạn có thể dễ dàng tạo và tùy chỉnh các thông báo này để cung cấp phản hồi có giá trị cho người dùng.

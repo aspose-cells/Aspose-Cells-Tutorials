@@ -126,20 +126,20 @@ Entdecken Sie weitere von Aspose.Cells bereitgestellte Funktionen, wie z. B. Arb
 
 ## FAQ-Bereich
 
-1. **Was ist ein VBA-Zertifikat?**
-   - Eine digitale Signatur zur Authentifizierung und zum Schutz der Integrität von VBA-Projekten in Excel-Dateien.
+**Was ist ein VBA-Zertifikat?**  
+Eine digitale Signatur zur Authentifizierung und zum Schutz der Integrität von VBA-Projekten in Excel-Dateien.
 
-2. **Wie behebe ich das Problem, wenn `CertRawData` gibt null zurück?**
-   - Stellen Sie sicher, dass Ihre Arbeitsmappe ein aktives VBA-Projekt mit einem gültigen digitalen Zertifikat enthält.
+**Wie behebe ich das Problem, wenn `CertRawData` gibt null zurück?**  
+Stellen Sie sicher, dass Ihre Arbeitsmappe ein aktives VBA-Projekt mit einem gültigen digitalen Zertifikat enthält.
 
-3. **Kann Aspose.Cells große Excel-Dateien effizient verwalten?**
-   - Ja, es ist auf hohe Leistung optimiert und kann große Datensätze effektiv verarbeiten.
+**Kann Aspose.Cells große Excel-Dateien effizient verwalten?**  
+Ja, es ist auf hohe Leistung optimiert und kann große Datensätze effektiv verarbeiten.
 
-4. **Welche Lizenzierungsoptionen gibt es für Aspose.Cells?**
-   - Zu den Optionen gehören kostenlose Testversionen, temporäre Lizenzen oder der Erwerb eines dauerhaften Zugriffs.
+**Welche Lizenzierungsoptionen gibt es für Aspose.Cells?**  
+Zu den Optionen gehören kostenlose Testversionen, temporäre Lizenzen oder der Erwerb eines dauerhaften Zugriffs.
 
-5. **Wo finde ich zusätzliche Ressourcen?**
-   - Besuchen [Offizielle Dokumentation von Aspose](https://reference.aspose.com/cells/net/) und Supportforen für umfassende Anleitungen und Community-Hilfe.
+**Wo finde ich zusätzliche Ressourcen?**  
+Besuchen [Offizielle Dokumentation von Aspose](https://reference.aspose.com/cells/net/) und Supportforen für umfassende Anleitungen und Community-Hilfe.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose.Cells .NET-Referenz](https://reference.aspose.com/cells/net/)

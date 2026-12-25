@@ -111,16 +111,21 @@ fstream.Close();
 - 探索将 Aspose.Cells 与其他 .NET 应用程序集成以增强功能。
 
 ## 常见问题解答部分
-1. **如何在我的系统上安装 Aspose.Cells？**
-   - 使用 NuGet 包管理器命令 `dotnet add package Aspose。Cells`.
-2. **我可以在没有许可证的情况下使用 Aspose.Cells 吗？**
-   - 是的，但试用模式下可用的功能有限。
-3. **处理大型 Excel 文件的最佳方法是什么？**
-   - 利用批处理操作并通过适当处理对象来优化内存使用。
-4. **如何根据特定条件删除行？**
-   - 调用之前实现逻辑 `DeleteRows` 选择符合条件的行。
-5. **Aspose.Cells 是否与所有版本的 .NET 兼容？**
-   - 是的，它支持包括 Core 和 Framework 在内的各种 .NET 框架。
+
+**如何在我的系统上安装 Aspose.Cells？**  
+使用 NuGet 包管理器命令 `dotnet add package Aspose。Cells`.
+
+**我可以在没有许可证的情况下使用 Aspose.Cells 吗？**  
+是的，但试用模式下可用的功能有限。
+
+**处理大型 Excel 文件的最佳方法是什么？**  
+利用批处理操作并通过适当处理对象来优化内存使用。
+
+**如何根据特定条件删除行？**  
+调用之前实现逻辑 `DeleteRows` 选择符合条件的行。
+
+**Aspose.Cells 是否与所有版本的 .NET 兼容？**  
+是的，它支持包括 Core 和 Framework 在内的各种 .NET 框架。
 
 ## 资源
 进一步阅读和探索：

@@ -146,16 +146,21 @@ En este tutorial, exploramos cómo administrar versiones de libros de trabajo y 
 Los próximos pasos incluyen experimentar con diferentes configuraciones o integrar estas funciones en proyectos más grandes. Explorar [Documentación de Aspose](https://reference.aspose.com/cells/java/) para capacidades más avanzadas.
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo puedo verificar si mi licencia de Aspose.Cells es válida?**
-   - Asegúrese de que la ruta del archivo de licencia esté configurada correctamente y llame `license.setLicense()` Para validar.
-2. **¿Puedo cargar varios libros de trabajo con diferentes filtros simultáneamente?**
-   - Sí, configurar por separado `LoadOptions` instancias para cada libro de trabajo según sea necesario.
-3. **¿Qué debo hacer si el libro no se puede guardar?**
-   - Verifique los permisos de archivos en su directorio de salida y asegúrese de que haya suficiente espacio en disco.
-4. **¿Cómo puedo excluir otros elementos como comentarios u hojas de trabajo mientras cargo?**
-   - Utilice filtros adicionales como `LoadDataFilterOptions.COMMENTS` dentro `LoadFilter`.
-5. **¿Cuáles son los beneficios de utilizar Aspose.Cells para la gestión de versiones?**
-   - Simplifica el seguimiento y garantiza la compatibilidad entre diferentes entornos.
+
+**¿Cómo puedo verificar si mi licencia de Aspose.Cells es válida?**  
+Asegúrese de que la ruta del archivo de licencia esté configurada correctamente y llame `license.setLicense()` Para validar.
+
+**¿Puedo cargar varios libros de trabajo con diferentes filtros simultáneamente?**  
+Sí, configurar por separado `LoadOptions` instancias para cada libro de trabajo según sea necesario.
+
+**¿Qué debo hacer si el libro no se puede guardar?**  
+Verifique los permisos de archivos en su directorio de salida y asegúrese de que haya suficiente espacio en disco.
+
+**¿Cómo puedo excluir otros elementos como comentarios u hojas de trabajo mientras cargo?**  
+Utilice filtros adicionales como `LoadDataFilterOptions.COMMENTS` dentro `LoadFilter`.
+
+**¿Cuáles son los beneficios de utilizar Aspose.Cells para la gestión de versiones?**  
+Simplifica el seguimiento y garantiza la compatibilidad entre diferentes entornos.
 
 ## Recursos
 - [Documentación de Aspose Cells](https://reference.aspose.com/cells/java/)

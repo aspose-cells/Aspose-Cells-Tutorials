@@ -148,16 +148,21 @@ Bây giờ bạn đã biết cách tự động tạo và chuyển đổi sổ l
 Khám phá các tính năng nâng cao như định dạng ô hoặc quản lý kiểu dữ liệu trong Aspose.Cells để làm phong phú thêm cho dự án của bạn.
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để xử lý ngoại lệ trong Aspose.Cells?**
-   - Sử dụng các khối try-catch xung quanh các hoạt động có thể ném `CellsException`, chẳng hạn như lưu tập tin.
-2. **Tôi có thể ngắt bất kỳ tác vụ nào trong Aspose.Cells không?**
-   - Có, sử dụng tính năng InterruptMonitor cho phép quản lý hiệu quả các tác vụ chạy lâu.
-3. **Những vấn đề thường gặp khi chuyển đổi sang PDF là gì?**
-   - Các vấn đề có thể bao gồm đường dẫn không chính xác hoặc không đủ quyền để ghi tệp.
-4. **Làm thế nào tôi có thể cải thiện hiệu suất chuyển đổi?**
-   - Tối ưu hóa cấu trúc dữ liệu bảng tính và sử dụng các phương pháp xử lý luồng hiệu quả.
-5. **Aspose.Cells có tương thích với tất cả các môi trường .NET không?**
-   - Có, nhưng hãy đảm bảo môi trường của bạn hỗ trợ các thư viện và phụ thuộc cần thiết.
+
+**Làm thế nào để xử lý ngoại lệ trong Aspose.Cells?**  
+Sử dụng các khối try-catch xung quanh các hoạt động có thể ném `CellsException`, chẳng hạn như lưu tập tin.
+
+**Tôi có thể ngắt bất kỳ tác vụ nào trong Aspose.Cells không?**  
+Có, sử dụng tính năng InterruptMonitor cho phép quản lý hiệu quả các tác vụ chạy lâu.
+
+**Những vấn đề thường gặp khi chuyển đổi sang PDF là gì?**  
+Các vấn đề có thể bao gồm đường dẫn không chính xác hoặc không đủ quyền để ghi tệp.
+
+**Làm thế nào tôi có thể cải thiện hiệu suất chuyển đổi?**  
+Tối ưu hóa cấu trúc dữ liệu bảng tính và sử dụng các phương pháp xử lý luồng hiệu quả.
+
+**Aspose.Cells có tương thích với tất cả các môi trường .NET không?**  
+Có, nhưng hãy đảm bảo môi trường của bạn hỗ trợ các thư viện và phụ thuộc cần thiết.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/)

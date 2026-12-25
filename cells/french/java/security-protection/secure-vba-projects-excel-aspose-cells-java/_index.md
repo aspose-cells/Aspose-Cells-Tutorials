@@ -187,20 +187,20 @@ Dans ce tutoriel, nous avons expliqué comment charger un classeur Excel, accéd
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'un projet VBA ?**
-   - Un projet VBA est un ensemble de macros, de modules et de procédures utilisés pour automatiser des tâches dans des fichiers Excel.
+**Qu'est-ce qu'un projet VBA ?**  
+Un projet VBA est un ensemble de macros, de modules et de procédures utilisés pour automatiser des tâches dans des fichiers Excel.
 
-2. **Comment puis-je protéger mon classeur sans Aspose.Cells ?**
-   - Bien que des fonctionnalités de protection natives existent, Aspose.Cells offre un contrôle avancé sur les paramètres de sécurité.
+**Comment puis-je protéger mon classeur sans Aspose.Cells ?**  
+Bien que des fonctionnalités de protection natives existent, Aspose.Cells offre un contrôle avancé sur les paramètres de sécurité.
 
-3. **Puis-je utiliser Aspose.Cells pour Java avec d’autres formats de feuille de calcul ?**
-   - Oui, Aspose.Cells prend en charge plusieurs formats, notamment XLS, XLSX, etc.
+**Puis-je utiliser Aspose.Cells pour Java avec d’autres formats de feuille de calcul ?**  
+Oui, Aspose.Cells prend en charge plusieurs formats, notamment XLS, XLSX, etc.
 
-4. **Quels sont les avantages de l’utilisation d’une licence temporaire pour Aspose.Cells ?**
-   - Une licence temporaire vous permet d'explorer toutes les fonctionnalités sans limitations pendant l'évaluation.
+**Quels sont les avantages de l’utilisation d’une licence temporaire pour Aspose.Cells ?**  
+Une licence temporaire vous permet d'explorer toutes les fonctionnalités sans limitations pendant l'évaluation.
 
-5. **Où puis-je trouver une assistance supplémentaire si nécessaire ?**
-   - Visitez le [Forum Aspose.Cells](https://forum.aspose.com/c/cells/9) pour le soutien communautaire et officiel.
+**Où puis-je trouver une assistance supplémentaire si nécessaire ?**  
+Visitez le [Forum Aspose.Cells](https://forum.aspose.com/c/cells/9) pour le soutien communautaire et officiel.
 
 ## Ressources
 - **Documentation**: [Documentation Java d'Aspose.Cells](https://docs.aspose.com/cells/java/)

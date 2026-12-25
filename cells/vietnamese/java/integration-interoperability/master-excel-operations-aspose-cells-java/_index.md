@@ -200,20 +200,20 @@ Trong hướng dẫn này, bạn đã học cách tận dụng Aspose.Cells for 
 
 ## Phần Câu hỏi thường gặp (H2)
 
-1. **Làm thế nào để cài đặt Aspose.Cells cho Java?**
-   Thêm phần phụ thuộc vào cấu hình công cụ xây dựng của dự án.
+**Làm thế nào để cài đặt Aspose.Cells cho Java?**  
+Thêm phần phụ thuộc vào cấu hình công cụ xây dựng của dự án.
 
-2. **Tôi có thể sử dụng Aspose.Cells với các tệp Excel có chứa macro không?**
-   Có, nhưng hãy nhớ rằng chức năng macro không được Aspose.Cells xử lý.
+**Tôi có thể sử dụng Aspose.Cells với các tệp Excel có chứa macro không?**  
+Có, nhưng hãy nhớ rằng chức năng macro không được Aspose.Cells xử lý.
 
-3. **Những lợi ích chính của việc sử dụng Aspose.Cells cho Java là gì?**
-   Nó cung cấp hỗ trợ toàn diện cho việc đọc, viết và xử lý các tệp Excel theo chương trình.
+**Những lợi ích chính của việc sử dụng Aspose.Cells cho Java là gì?**  
+Nó cung cấp hỗ trợ toàn diện cho việc đọc, viết và xử lý các tệp Excel theo chương trình.
 
-4. **Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả bằng Aspose.Cells?**
-   Xử lý dữ liệu thành các phần nhỏ hơn để quản lý việc sử dụng bộ nhớ hiệu quả.
+**Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả bằng Aspose.Cells?**  
+Xử lý dữ liệu thành các phần nhỏ hơn để quản lý việc sử dụng bộ nhớ hiệu quả.
 
-5. **Tôi nên cân nhắc những gì khi thiết lập cài đặt toàn cầu hóa?**
-   Hiểu rõ các yêu cầu về ngôn ngữ của tập dữ liệu để đảm bảo định dạng chính xác.
+**Tôi nên cân nhắc những gì khi thiết lập cài đặt toàn cầu hóa?**  
+Hiểu rõ các yêu cầu về ngôn ngữ của tập dữ liệu để đảm bảo định dạng chính xác.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/java)

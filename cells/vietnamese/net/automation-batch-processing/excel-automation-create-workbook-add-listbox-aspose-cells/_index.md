@@ -176,20 +176,20 @@ Sẵn sàng để tìm hiểu sâu hơn? Hãy thử áp dụng những khái ni�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Cells for .NET được sử dụng để làm gì?**
-   - Nó tự động hóa các tác vụ Excel, cho phép tạo và xử lý bảng tính theo chương trình.
+**Aspose.Cells for .NET được sử dụng để làm gì?**  
+Nó tự động hóa các tác vụ Excel, cho phép tạo và xử lý bảng tính theo chương trình.
 
-2. **Làm thế nào để cài đặt Aspose.Cells vào dự án của tôi?**
-   - Sử dụng lệnh NuGet hoặc .NET CLI để thêm gói vào dự án của bạn.
+**Làm thế nào để cài đặt Aspose.Cells vào dự án của tôi?**  
+Sử dụng lệnh NuGet hoặc .NET CLI để thêm gói vào dự án của bạn.
 
-3. **Tôi có thể sử dụng Aspose.Cells mà không cần giấy phép không?**
-   - Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí, nhưng để có đầy đủ tính năng thì cần phải mua giấy phép hoặc giấy phép tạm thời.
+**Tôi có thể sử dụng Aspose.Cells mà không cần giấy phép không?**  
+Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí, nhưng để có đầy đủ tính năng thì cần phải mua giấy phép hoặc giấy phép tạm thời.
 
-4. **Lợi ích của việc sử dụng ListBox trong Excel là gì?**
-   - Chúng cho phép người dùng lựa chọn từ danh sách được xác định trước, tăng cường tính tương tác và trải nghiệm của người dùng.
+**Lợi ích của việc sử dụng ListBox trong Excel là gì?**  
+Chúng cho phép người dùng lựa chọn từ danh sách được xác định trước, tăng cường tính tương tác và trải nghiệm của người dùng.
 
-5. **Làm thế nào để lưu bảng tính của tôi sau khi sửa đổi?**
-   - Sử dụng `Workbook.save()` phương pháp với đường dẫn tệp mong muốn của bạn để lưu trữ các thay đổi.
+**Làm thế nào để lưu bảng tính của tôi sau khi sửa đổi?**  
+Sử dụng `Workbook.save()` phương pháp với đường dẫn tệp mong muốn của bạn để lưu trữ các thay đổi.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/)

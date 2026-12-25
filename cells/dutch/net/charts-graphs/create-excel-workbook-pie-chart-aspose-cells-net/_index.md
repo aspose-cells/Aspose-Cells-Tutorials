@@ -208,20 +208,20 @@ Het maken van Excel-werkmappen met cirkeldiagrammen met Aspose.Cells voor .NET i
 
 ## FAQ-sectie
 
-1. **Hoe installeer ik Aspose.Cells voor .NET?**
-   - Gebruik de .NET CLI of Package Manager zoals beschreven in het installatiegedeelte.
+**Hoe installeer ik Aspose.Cells voor .NET?**  
+Gebruik de .NET CLI of Package Manager zoals beschreven in het installatiegedeelte.
 
-2. **Kan ik Aspose.Cells gratis gebruiken?**
-   - Er is een gratis proefversie beschikbaar, maar voor uitgebreide functies en commercieel gebruik is een licentie vereist.
+**Kan ik Aspose.Cells gratis gebruiken?**  
+Er is een gratis proefversie beschikbaar, maar voor uitgebreide functies en commercieel gebruik is een licentie vereist.
 
-3. **Welke diagramtypen kan ik maken met Aspose.Cells?**
-   - Naast cirkeldiagrammen kunt u met Aspose.Cells ook staafdiagrammen, lijndiagrammen, spreidingsdiagrammen, vlakdiagrammen en meer maken.
+**Welke diagramtypen kan ik maken met Aspose.Cells?**  
+Naast cirkeldiagrammen kunt u met Aspose.Cells ook staafdiagrammen, lijndiagrammen, spreidingsdiagrammen, vlakdiagrammen en meer maken.
 
-4. **Hoe verwerk ik grote datasets in Excel met Aspose.Cells?**
-   - Gebruik de efficiënte functies voor gegevensverwerking van de bibliotheek om grote datasets effectief te beheren en verwerken.
+**Hoe verwerk ik grote datasets in Excel met Aspose.Cells?**  
+Gebruik de efficiënte functies voor gegevensverwerking van de bibliotheek om grote datasets effectief te beheren en verwerken.
 
-5. **Is Aspose.Cells compatibel met alle versies van .NET?**
-   - Ja, het is compatibel met een breed scala aan .NET Frameworks en .NET Core-versies.
+**Is Aspose.Cells compatibel met alle versies van .NET?**  
+Ja, het is compatibel met een breed scala aan .NET Frameworks en .NET Core-versies.
 
 ## Aanbevelingen voor trefwoorden
 - "Aspose.Cells voor .NET"

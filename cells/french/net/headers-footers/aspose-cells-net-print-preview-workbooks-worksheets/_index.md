@@ -141,16 +141,21 @@ Nous avons expliqué comment implémenter des aperçus avant impression dans les
 Prêt à aller plus loin ? Essayez dès aujourd'hui d'intégrer ces solutions à vos projets !
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Cells pour .NET ?**
-   - Une bibliothèque complète qui permet aux développeurs de gérer les fichiers Excel par programmation dans les applications .NET.
-2. **Puis-je utiliser Aspose.Cells sans achat si mes besoins sont limités ?**
-   - Oui, vous pouvez commencer avec la version d'essai gratuite et évaluer ses fonctionnalités avant d'acheter une licence complète.
-3. **Est-il possible de personnaliser les options d'impression dans Aspose.Cells ?**
-   - Absolument ! Vous pouvez ajuster divers paramètres à l'aide du `ImageOrPrintOptions` cours adapté à vos besoins spécifiques.
-4. **Comment gérer des fichiers Excel volumineux avec Aspose.Cells ?**
-   - Utilisez des pratiques efficaces de gestion de la mémoire et envisagez de diviser les fichiers volumineux en segments plus petits si nécessaire.
-5. **Existe-t-il des limitations lors de la génération d’aperçus avant impression ?**
-   - Bien qu'Aspose.Cells soit puissant, assurez-vous de respecter les conditions de licence pour une utilisation commerciale afin de débloquer toutes les fonctionnalités.
+
+**Qu'est-ce qu'Aspose.Cells pour .NET ?**  
+Une bibliothèque complète qui permet aux développeurs de gérer les fichiers Excel par programmation dans les applications .NET.
+
+**Puis-je utiliser Aspose.Cells sans achat si mes besoins sont limités ?**  
+Oui, vous pouvez commencer avec la version d'essai gratuite et évaluer ses fonctionnalités avant d'acheter une licence complète.
+
+**Est-il possible de personnaliser les options d'impression dans Aspose.Cells ?**  
+Absolument ! Vous pouvez ajuster divers paramètres à l'aide du `ImageOrPrintOptions` cours adapté à vos besoins spécifiques.
+
+**Comment gérer des fichiers Excel volumineux avec Aspose.Cells ?**  
+Utilisez des pratiques efficaces de gestion de la mémoire et envisagez de diviser les fichiers volumineux en segments plus petits si nécessaire.
+
+**Existe-t-il des limitations lors de la génération d’aperçus avant impression ?**  
+Bien qu'Aspose.Cells soit puissant, assurez-vous de respecter les conditions de licence pour une utilisation commerciale afin de débloquer toutes les fonctionnalités.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/cells/net/)

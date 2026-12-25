@@ -158,16 +158,21 @@ Ebben a részben azt vizsgáljuk meg, hogyan lehet Excel fájlokat PNG, TIFF és
 Most már megtanultad, hogyan konvertálhatsz Excel fájlokat PNG, TIFF és PDF formátumba az Aspose.Cells for Java segítségével. Ezek a készségek jelentősen javítják majd az adatprezentációs képességeidet. Az Aspose.Cells további funkcióinak megismeréséhez tekintsd meg a [dokumentáció](https://reference.aspose.com/cells/java/) vagy próbáljon ki egy ingyenes próbaverziót.
 
 ## GYIK szekció
-1. **Hogyan kezeljem a nagy Excel fájlokat?**
-   - A feldolgozási hatékonyság növelése érdekében érdemes lehet a nagy munkafüzeteket kisebbekre bontani.
-2. **Testreszabhatom a kép felbontását rendereléskor?**
-   - Igen, módosítsa a DPI-beállításokat a `ImageOrPrintOptions`.
-3. **Mi van, ha az alapértelmezett betűtípusom nem érhető el minden rendszeren?**
-   - Győződjön meg arról, hogy a kiválasztott alapértelmezett betűtípus telepítve van az összes célrendszeren.
-4. **Hogyan igényelhetek ideiglenes jogosítványt?**
-   - Látogatás [Az Aspose ideiglenes licencoldala](https://purchase.aspose.com/temporary-license/) utasításokért.
-5. **Hol találok támogatást, ha problémákba ütközöm?**
-   - Használd a [Aspose fórumok](https://forum.aspose.com/c/cells/9) hogy segítséget kérjen a közösségtől és az Aspose szakértőitől.
+
+**Hogyan kezeljem a nagy Excel fájlokat?**  
+A feldolgozási hatékonyság növelése érdekében érdemes lehet a nagy munkafüzeteket kisebbekre bontani.
+
+**Testreszabhatom a kép felbontását rendereléskor?**  
+Igen, módosítsa a DPI-beállításokat a `ImageOrPrintOptions`.
+
+**Mi van, ha az alapértelmezett betűtípusom nem érhető el minden rendszeren?**  
+Győződjön meg arról, hogy a kiválasztott alapértelmezett betűtípus telepítve van az összes célrendszeren.
+
+**Hogyan igényelhetek ideiglenes jogosítványt?**  
+Látogatás [Az Aspose ideiglenes licencoldala](https://purchase.aspose.com/temporary-license/) utasításokért.
+
+**Hol találok támogatást, ha problémákba ütközöm?**  
+Használd a [Aspose fórumok](https://forum.aspose.com/c/cells/9) hogy segítséget kérjen a közösségtől és az Aspose szakértőitől.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Cells Java dokumentáció](https://reference.aspose.com/cells/java/)

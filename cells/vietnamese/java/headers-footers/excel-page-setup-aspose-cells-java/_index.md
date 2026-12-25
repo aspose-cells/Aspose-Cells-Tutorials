@@ -202,20 +202,20 @@ Bạn đã sẵn sàng triển khai giải pháp này chưa? Hãy thử cấu h�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Những lợi ích chính của việc sử dụng Aspose.Cells cho Java là gì?**
-   - Đơn giản hóa các thao tác phức tạp trong Excel, nâng cao hiệu suất và cung cấp nhiều tùy chọn định dạng.
+**Những lợi ích chính của việc sử dụng Aspose.Cells cho Java là gì?**  
+Đơn giản hóa các thao tác phức tạp trong Excel, nâng cao hiệu suất và cung cấp nhiều tùy chọn định dạng.
 
-2. **Tôi có thể sử dụng Aspose.Cells với các ứng dụng đám mây không?**
-   - Có! Aspose cung cấp Cloud API cho phép tích hợp vào các giải pháp dựa trên đám mây.
+**Tôi có thể sử dụng Aspose.Cells với các ứng dụng đám mây không?**  
+Có! Aspose cung cấp Cloud API cho phép tích hợp vào các giải pháp dựa trên đám mây.
 
-3. **Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả?**
-   - Xử lý dữ liệu theo từng phần và tận dụng luồng để quản lý việc sử dụng bộ nhớ hiệu quả.
+**Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả?**  
+Xử lý dữ liệu theo từng phần và tận dụng luồng để quản lý việc sử dụng bộ nhớ hiệu quả.
 
-4. **Có hỗ trợ nhiều ngôn ngữ trong tài liệu Excel khi sử dụng Aspose.Cells không?**
-   - Hoàn toàn có thể áp dụng các cài đặt ngôn ngữ khác nhau cho từng cấp độ bảng tính hoặc sổ làm việc.
+**Có hỗ trợ nhiều ngôn ngữ trong tài liệu Excel khi sử dụng Aspose.Cells không?**  
+Hoàn toàn có thể áp dụng các cài đặt ngôn ngữ khác nhau cho từng cấp độ bảng tính hoặc sổ làm việc.
 
-5. **Tôi phải làm sao nếu gặp lỗi khi thiết lập tùy chọn trang?**
-   - Kiểm tra chính thức [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9) để biết mẹo khắc phục sự cố và được cộng đồng hỗ trợ.
+**Tôi phải làm sao nếu gặp lỗi khi thiết lập tùy chọn trang?**  
+Kiểm tra chính thức [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9) để biết mẹo khắc phục sự cố và được cộng đồng hỗ trợ.
 
 ## Tài nguyên
 

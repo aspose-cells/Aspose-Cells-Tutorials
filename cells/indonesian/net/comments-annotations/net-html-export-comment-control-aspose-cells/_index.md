@@ -144,20 +144,20 @@ Jelajahi fitur Aspose.Cells lainnya untuk lebih menyempurnakan aplikasi Anda.
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells?** 
-   Pustaka yang canggih untuk bekerja dengan berkas Excel secara terprogram dalam .NET.
+**Mi az Aspose.Cells?**  
+Pustaka yang canggih untuk bekerja dengan berkas Excel secara terprogram dalam .NET.
 
-2. **Hogyan kezelhetek hatékonyan nagy Excel fájlokat?** 
-   Optimalkan penggunaan memori dan pertimbangkan untuk membagi buku kerja besar jika perlu.
+**Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**  
+Optimalkan penggunaan memori dan pertimbangkan untuk membagi buku kerja besar jika perlu.
 
-3. **Bisakah saya menggunakan Aspose.Cells untuk format lain selain HTML?** 
-   Ya, mendukung beberapa pilihan ekspor termasuk PDF, CSV, dan banyak lagi.
+**Bisakah saya menggunakan Aspose.Cells untuk format lain selain HTML?**  
+Ya, mendukung beberapa pilihan ekspor termasuk PDF, CSV, dan banyak lagi.
 
-4. **Bagaimana jika HTML yang saya ekspor masih menampilkan komentar?** 
-   Biztosítsa `DisableDownlevelRevealedComments` disetel ke benar dalam konfigurasi Anda.
+**Bagaimana jika HTML yang saya ekspor masih menampilkan komentar?**  
+Biztosítsa `DisableDownlevelRevealedComments` disetel ke benar dalam konfigurasi Anda.
 
-5. **Hol találok további forrásokat az Aspose.Cells-szel kapcsolatban?** 
-   Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/net/) részletes útmutatókért és példákért.
+**Hol találok további forrásokat az Aspose.Cells-szel kapcsolatban?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/net/) részletes útmutatókért és példákért.
 
 ## Erőforrás
 

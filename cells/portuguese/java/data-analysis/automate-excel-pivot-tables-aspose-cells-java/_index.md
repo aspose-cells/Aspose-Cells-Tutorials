@@ -153,16 +153,22 @@ Neste tutorial, exploramos como o Aspose.Cells para Java pode aprimorar signific
 - Integre o Aspose.Cells em projetos maiores
 Pronto para experimentar? Mergulhe no [Documentação do Aspose.Cells](https://reference.aspose.com/cells/java/) para mais informações!
 ## Seção de perguntas frequentes (H2)
-1. **Como instalo o Aspose.Cells no meu projeto Java?**
-   - Use a dependência Maven ou Gradle como mostrado acima.
-2. **Posso estilizar várias células simultaneamente?**
-   - Sim, itere sobre coleções de células e aplique estilos usando loops.
-3. **Quais são alguns problemas comuns ao acessar tabelas dinâmicas?**
-   - Certifique-se de que a pasta de trabalho contém tabelas dinâmicas antes de tentar acessá-las para evitar `NullPointerException`.
-4. **Como lidar com arquivos grandes do Excel de forma eficiente?**
-   - Considere ler e processar dados em blocos ou otimizar o uso da memória descartando objetos imediatamente.
-5. **Onde posso obter suporte se tiver problemas?**
-   - Visita [Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9) para assistência da comunidade e de especialistas.
+
+**Como instalo o Aspose.Cells no meu projeto Java?**  
+Use a dependência Maven ou Gradle como mostrado acima.
+
+**Posso estilizar várias células simultaneamente?**  
+Sim, itere sobre coleções de células e aplique estilos usando loops.
+
+**Quais são alguns problemas comuns ao acessar tabelas dinâmicas?**  
+Certifique-se de que a pasta de trabalho contém tabelas dinâmicas antes de tentar acessá-las para evitar `NullPointerException`.
+
+**Como lidar com arquivos grandes do Excel de forma eficiente?**  
+Considere ler e processar dados em blocos ou otimizar o uso da memória descartando objetos imediatamente.
+
+**Onde posso obter suporte se tiver problemas?**  
+Visita [Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9) para assistência da comunidade e de especialistas.
+
 ## Recursos
 - **Documentação:** Explore mais em [Documentação do Aspose.Cells](https://reference.aspose.com/cells/java/)
 - **Download:** Obtenha a versão mais recente [aqui](https://releases.aspose.com/cells/java/)

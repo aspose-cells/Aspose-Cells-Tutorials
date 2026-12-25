@@ -125,16 +125,20 @@ U begrijpt nu goed hoe u Aspose.Cells voor .NET kunt gebruiken om Excel-werkmapp
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Cells voor .NET?** 
-   Een krachtige bibliotheek voor het programmatisch maken, wijzigen en converteren van Excel-bestanden in .NET-toepassingen.
-2. **Kan ik Aspose.Cells op proefbasis gebruiken?**
-   Ja, download een gratis proefversie om de functies van Aspose.Cells te testen [hier](https://releases.aspose.com/cells/net/).
-3. **Hoe kan ik grote Excel-bestanden efficiënt verwerken met Aspose.Cells?**
-   Gebruik specifieke bereiken voor gegevensexport en beheer het geheugen door objecten op de juiste manier te verwijderen.
-4. **Is het mogelijk om alleen zichtbare rijen uit een Excel-sheet te exporteren?**
-   Absoluut, gebruik `ExportTableOptions` je kunt instellen `PlotVisibleRows` naar waar.
-5. **Waar kan ik ondersteuning krijgen als ik problemen ondervind met Aspose.Cells voor .NET?**
-   Bezoek de [Aspose-forum](https://forum.aspose.com/c/cells/9) voor steun van de gemeenschap en de overheid.
+**Wat is Aspose.Cells voor .NET?**  
+Een krachtige bibliotheek voor het programmatisch maken, wijzigen en converteren van Excel-bestanden in .NET-toepassingen.
+
+**Kan ik Aspose.Cells op proefbasis gebruiken?**  
+Ja, download een gratis proefversie om de functies van Aspose.Cells te testen [hier](https://releases.aspose.com/cells/net/).
+
+**Hoe kan ik grote Excel-bestanden efficiënt verwerken met Aspose.Cells?**  
+Gebruik specifieke bereiken voor gegevensexport en beheer het geheugen door objecten op de juiste manier te verwijderen.
+
+**Is het mogelijk om alleen zichtbare rijen uit een Excel-sheet te exporteren?**  
+Absoluut, gebruik `ExportTableOptions` je kunt instellen `PlotVisibleRows` naar waar.
+
+**Waar kan ik ondersteuning krijgen als ik problemen ondervind met Aspose.Cells voor .NET?**  
+Bezoek de [Aspose-forum](https://forum.aspose.com/c/cells/9) voor steun van de gemeenschap en de overheid.
 
 ## Bronnen
 

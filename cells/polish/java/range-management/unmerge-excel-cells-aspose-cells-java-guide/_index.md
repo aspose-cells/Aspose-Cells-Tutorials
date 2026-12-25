@@ -147,16 +147,21 @@ Opanowałeś już proces rozdzielania komórek za pomocą Aspose.Cells dla Java.
 Gotowy, aby rozwinąć swoje umiejętności? Spróbuj wdrożyć to rozwiązanie w swoim kolejnym projekcie!
 
 ## Sekcja FAQ
-1. **Jakie jest główne zastosowanie Aspose.Cells w Javie?**
-   - Służy do programistycznego odczytu, zapisu i edycji plików Excela.
-2. **Czy mogę rozdzielić wszystkie komórki na raz?**
-   - Tak, poprzez iterację po wszystkich połączonych obszarach komórek, jak pokazano w tym przewodniku.
-3. **Jak wydajnie obsługiwać duże pliki Excela?**
-   - Optymalizacja wykorzystania pamięci poprzez przetwarzanie danych w mniejszych segmentach.
-4. **Czy do korzystania z Aspose.Cells Java wymagana jest licencja?**
-   - Dostępna jest bezpłatna wersja próbna, jednak w celu dłuższego korzystania z programu zaleca się nabycie licencji.
-5. **Gdzie mogę znaleźć więcej materiałów na temat Aspose.Cells?**
-   - Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/cells/java/) aby uzyskać kompleksowe przewodniki i przykłady.
+
+**Jakie jest główne zastosowanie Aspose.Cells w Javie?**  
+Służy do programistycznego odczytu, zapisu i edycji plików Excela.
+
+**Czy mogę rozdzielić wszystkie komórki na raz?**  
+Tak, poprzez iterację po wszystkich połączonych obszarach komórek, jak pokazano w tym przewodniku.
+
+**Jak wydajnie obsługiwać duże pliki Excela?**  
+Optymalizacja wykorzystania pamięci poprzez przetwarzanie danych w mniejszych segmentach.
+
+**Czy do korzystania z Aspose.Cells Java wymagana jest licencja?**  
+Dostępna jest bezpłatna wersja próbna, jednak w celu dłuższego korzystania z programu zaleca się nabycie licencji.
+
+**Gdzie mogę znaleźć więcej materiałów na temat Aspose.Cells?**  
+Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/cells/java/) aby uzyskać kompleksowe przewodniki i przykłady.
 
 ## Zasoby
 - **Dokumentacja:** Przeglądaj szczegółowe przewodniki na stronie [Dokumentacja Aspose](https://reference.aspose.com/cells/java/).

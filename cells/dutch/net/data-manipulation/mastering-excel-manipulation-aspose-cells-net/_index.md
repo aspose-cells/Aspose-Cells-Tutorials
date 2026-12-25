@@ -172,20 +172,20 @@ beschikt nu over de tools om Excel-bewerking te automatiseren met Aspose.Cells v
 
 ## FAQ-sectie
 
-1. **Hoe installeer ik Aspose.Cells?**
-   - Gebruik de hierboven genoemde .NET CLI- of Package Manager-opdrachten.
+**Hoe installeer ik Aspose.Cells?**  
+Gebruik de hierboven genoemde .NET CLI- of Package Manager-opdrachten.
 
-2. **Kan ik Aspose.Cells zonder licentie gebruiken voor commerciële doeleinden?**
-   - Voor commercieel gebruik na de gratis proefperiode is een tijdelijke licentie vereist.
+**Kan ik Aspose.Cells zonder licentie gebruiken voor commerciële doeleinden?**  
+Voor commercieel gebruik na de gratis proefperiode is een tijdelijke licentie vereist.
 
-3. **Wat zijn enkele veelvoorkomende problemen bij het laden van werkmappen?**
-   - Zorg ervoor dat de bestandspaden correct zijn en toegankelijk zijn vanuit de omgeving van uw applicatie.
+**Wat zijn enkele veelvoorkomende problemen bij het laden van werkmappen?**  
+Zorg ervoor dat de bestandspaden correct zijn en toegankelijk zijn vanuit de omgeving van uw applicatie.
 
-4. **Hoe kan ik de resultaten van voorwaardelijke opmaak opslaan als afbeeldingen?**
-   - Gebruik de `ConditionalFormattingIcon` klasse om pictogrammensets te extraheren en op te slaan.
+**Hoe kan ik de resultaten van voorwaardelijke opmaak opslaan als afbeeldingen?**  
+Gebruik de `ConditionalFormattingIcon` klasse om pictogrammensets te extraheren en op te slaan.
 
-5. **Waar kan ik meer geavanceerde functies van Aspose.Cells vinden?**
-   - Ontdek de [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/) voor gedetailleerde handleidingen en voorbeelden.
+**Waar kan ik meer geavanceerde functies van Aspose.Cells vinden?**  
+Ontdek de [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/) voor gedetailleerde handleidingen en voorbeelden.
 
 ## Bronnen
 

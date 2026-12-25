@@ -179,20 +179,20 @@ pdfSaveOpt.CustomPropertiesExport = Rendering.PdfCustomPropertiesExport.Standard
 
 ## 常見問題部分
 
-1. **Excel 中的自訂屬性是什麼？**
-   - 自訂屬性是新增至 Excel 檔案中的元資料元素，用於儲存標準資料以外的附加資訊。
-   
-2. **我可以僅導出特定的自訂屬性嗎？**
-   - 是的，您可以配置要包含哪些屬性 `PdfSaveOptions`。
-   
-3. **Aspose.Cells 可以無限期免費使用嗎？**
-   - 有試用版可用，但完全存取需要購買許可證或申請臨時許可證。
+**Excel 中的自訂屬性是什麼？**  
+自訂屬性是新增至 Excel 檔案中的元資料元素，用於儲存標準資料以外的附加資訊。
 
-4. **如何使用 Aspose.Cells 高效處理大型 Excel 檔案？**
-   - 使用串流技術並優化您的 PdfSaveOptions 設定以獲得更好的效能。
+**我可以僅導出特定的自訂屬性嗎？**  
+是的，您可以配置要包含哪些屬性 `PdfSaveOptions`。
 
-5. **如果遇到問題，我可以在哪裡找到支援？**
-   - 訪問 [Aspose 論壇](https://forum.aspose.com/c/cells/9) 尋求社區和專業援助。
+**Aspose.Cells 可以無限期免費使用嗎？**  
+有試用版可用，但完全存取需要購買許可證或申請臨時許可證。
+
+**如何使用 Aspose.Cells 高效處理大型 Excel 檔案？**  
+使用串流技術並優化您的 PdfSaveOptions 設定以獲得更好的效能。
+
+**如果遇到問題，我可以在哪裡找到支援？**  
+訪問 [Aspose 論壇](https://forum.aspose.com/c/cells/9) 尋求社區和專業援助。
 
 ## 資源
 

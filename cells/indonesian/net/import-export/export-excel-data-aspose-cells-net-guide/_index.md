@@ -143,20 +143,20 @@ Sekarang, Anda seharusnya sudah memiliki pemahaman yang kuat tentang cara mengek
 
 ## GYIK szekció
 
-1. **Apa persyaratan sistem untuk menggunakan Aspose.Cells .NET?**
-   - Lingkungan Windows dengan .NET Framework atau .NET Core terpasang.
-   
-2. **Dapatkah saya menggunakan Aspose.Cells untuk menangani file Excel berukuran besar secara efisien?**
-   - Ya, ini dirancang untuk mengelola kumpulan data yang luas dengan penggunaan memori yang dioptimalkan.
+**Apa persyaratan sistem untuk menggunakan Aspose.Cells .NET?**  
+Lingkungan Windows dengan .NET Framework atau .NET Core terpasang.
 
-3. **Apakah ada dukungan untuk membaca dan menulis rumus Excel menggunakan Aspose.Cells?**
-   - Tentu saja! Aspose.Cells mendukung berbagai fungsi Excel termasuk kalkulasi rumus.
+**Dapatkah saya menggunakan Aspose.Cells untuk menangani file Excel berukuran besar secara efisien?**  
+Ya, ini dirancang untuk mengelola kumpulan data yang luas dengan penggunaan memori yang dioptimalkan.
 
-4. **Bagaimana cara menangani baris/kolom tersembunyi saat mengekspor tabel data?**
-   - Használd a `PlotVisibleColumns` pilihan untuk mengecualikannya dari ekspor Anda.
+**Apakah ada dukungan untuk membaca dan menulis rumus Excel menggunakan Aspose.Cells?**  
+Tentu saja! Aspose.Cells mendukung berbagai fungsi Excel termasuk kalkulasi rumus.
 
-5. **Jenis lisensi apa yang tersedia untuk Aspose.Cells .NET?**
-   - Anda dapat memilih lisensi sementara, uji coba gratis, atau membeli lisensi penuh untuk penggunaan komersial.
+**Bagaimana cara menangani baris/kolom tersembunyi saat mengekspor tabel data?**  
+Használd a `PlotVisibleColumns` pilihan untuk mengecualikannya dari ekspor Anda.
+
+**Jenis lisensi apa yang tersedia untuk Aspose.Cells .NET?**  
+Anda dapat memilih lisensi sementara, uji coba gratis, atau membeli lisensi penuh untuk penggunaan komersial.
 
 ## Erőforrás
 

@@ -99,16 +99,22 @@ Khi làm việc với các tập dữ liệu lớn trong Aspose.Cells, hãy cân
 Trong hướng dẫn này, chúng tôi đã khám phá cách triển khai các bộ phân cách số tùy chỉnh bằng Aspose.Cells for Java. Khả năng này rất quan trọng để đảm bảo dữ liệu rõ ràng và chính xác trên nhiều định dạng quốc tế khác nhau. Với các kỹ năng này, bạn có thể nâng cao khả năng đọc của các tệp Excel được điều chỉnh theo sở thích của nhiều khu vực.
 Bước tiếp theo, hãy cân nhắc khám phá các tính năng định dạng khác do Aspose.Cells cung cấp hoặc tích hợp nó vào các dự án lớn hơn yêu cầu khả năng thao tác bảng tính nâng cao.
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để cài đặt Aspose.Cells cho Java?**
-   - Thêm sự phụ thuộc thông qua Maven hoặc Gradle như được hiển thị trong phần thiết lập.
-2. **Tôi có thể thay đổi dấu phân cách sau khi tạo bảng tính không?**
-   - Có, bạn có thể thiết lập dấu phân cách tùy chỉnh bất kỳ lúc nào trước khi lưu sổ làm việc.
-3. **Tôi có thể lưu bảng tính của mình ở những định dạng nào khác?**
-   - Aspose.Cells hỗ trợ nhiều định dạng khác nhau bao gồm XLSX, CSV và PDF.
-4. **Có hạn chế nào khi dùng thử Aspose.Cells miễn phí không?**
-   - Bản dùng thử miễn phí có thể có một số hạn chế về sử dụng; hãy cân nhắc việc xin giấy phép tạm thời để có quyền truy cập đầy đủ trong quá trình đánh giá.
-5. **Làm thế nào để khắc phục sự cố định dạng trong tệp Excel?**
-   - Đảm bảo chuỗi định dạng tùy chỉnh của bạn là chính xác và kiểm tra xem chúng có phù hợp với cài đặt khu vực mà người dùng cuối mong đợi hay không.
+
+**Làm thế nào để cài đặt Aspose.Cells cho Java?**  
+Thêm sự phụ thuộc thông qua Maven hoặc Gradle như được hiển thị trong phần thiết lập.
+
+**Tôi có thể thay đổi dấu phân cách sau khi tạo bảng tính không?**  
+Có, bạn có thể thiết lập dấu phân cách tùy chỉnh bất kỳ lúc nào trước khi lưu sổ làm việc.
+
+**Tôi có thể lưu bảng tính của mình ở những định dạng nào khác?**  
+Aspose.Cells hỗ trợ nhiều định dạng khác nhau bao gồm XLSX, CSV và PDF.
+
+**Có hạn chế nào khi dùng thử Aspose.Cells miễn phí không?**  
+Bản dùng thử miễn phí có thể có một số hạn chế về sử dụng; hãy cân nhắc việc xin giấy phép tạm thời để có quyền truy cập đầy đủ trong quá trình đánh giá.
+
+**Làm thế nào để khắc phục sự cố định dạng trong tệp Excel?**  
+Đảm bảo chuỗi định dạng tùy chỉnh của bạn là chính xác và kiểm tra xem chúng có phù hợp với cài đặt khu vực mà người dùng cuối mong đợi hay không.
+
 ## Tài nguyên
 Để biết thêm thông tin, bạn có thể khám phá các nguồn sau:
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/java/)

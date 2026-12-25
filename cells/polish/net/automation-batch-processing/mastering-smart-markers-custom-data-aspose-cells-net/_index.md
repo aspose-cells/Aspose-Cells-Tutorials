@@ -172,16 +172,20 @@ Opanowałeś używanie inteligentnych znaczników z niestandardowym źródłem d
 
 ## Sekcja FAQ
 
-1. **Jak rozwiązywać problemy związane z inteligentnymi znacznikami?**
-   - Sprawdź, czy w nazwach znaczników nie ma literówek i upewnij się, że wszystkie pola danych są poprawnie zmapowane.
-2. **Czy mogę używać innych źródeł danych ze znacznikami inteligentnymi?**
-   - Tak, dostosuj to podejście do pracy z tablicami, bazami danych lub interfejsami API sieci Web.
-3. **Czy liczba inteligentnych znaczników na arkusz jest ograniczona?**
-   - Praktyczne ograniczenia zależą od zasobów systemowych; Aspose.Cells sprawnie obsługuje duże zbiory danych.
-4. **Co zrobić, jeśli muszę generować raporty w formacie PDF, a nie w formacie Excel?**
-   - Aspose.Cells obsługuje zapisywanie dokumentów w różnych formatach, w tym PDF. Zapoznaj się z dokumentacją, aby poznać opcje konwersji.
-5. **W jaki sposób mogę jeszcze bardziej udoskonalić personalizację raportów za pomocą Aspose.Cells?**
-   - Poznaj funkcje takie jak formatowanie warunkowe, formuły i integracja wykresów, aby wzbogacić swoje raporty.
+**Jak rozwiązywać problemy związane z inteligentnymi znacznikami?**  
+Sprawdź, czy w nazwach znaczników nie ma literówek i upewnij się, że wszystkie pola danych są poprawnie zmapowane.
+
+**Czy mogę używać innych źródeł danych ze znacznikami inteligentnymi?**  
+Tak, dostosuj to podejście do pracy z tablicami, bazami danych lub interfejsami API sieci Web.
+
+**Czy liczba inteligentnych znaczników na arkusz jest ograniczona?**  
+Praktyczne ograniczenia zależą od zasobów systemowych; Aspose.Cells sprawnie obsługuje duże zbiory danych.
+
+**Co zrobić, jeśli muszę generować raporty w formacie PDF, a nie w formacie Excel?**  
+Aspose.Cells obsługuje zapisywanie dokumentów w różnych formatach, w tym PDF. Zapoznaj się z dokumentacją, aby poznać opcje konwersji.
+
+**W jaki sposób mogę jeszcze bardziej udoskonalić personalizację raportów za pomocą Aspose.Cells?**  
+Poznaj funkcje takie jak formatowanie warunkowe, formuły i integracja wykresów, aby wzbogacić swoje raporty.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/cells/net/)

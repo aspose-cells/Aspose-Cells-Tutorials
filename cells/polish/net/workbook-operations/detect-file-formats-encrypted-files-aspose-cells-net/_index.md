@@ -122,16 +122,22 @@ Zbadaliśmy, jak wykrywać format zaszyfrowanych plików Excela za pomocą Aspos
 - Poznaj inne funkcje pakietu Aspose.Cells, aby jeszcze bardziej zwiększyć możliwości swojej aplikacji.
 **Wezwanie do działania**: Spróbuj wdrożyć to rozwiązanie w swoim kolejnym projekcie, a Twoje procesy przetwarzania danych będą Ci wdzięczne!
 ## Sekcja FAQ
-1. **Jakie formaty plików może wykryć Aspose.Cells?**
-   - Aspose.Cells potrafi wykrywać różne formaty plików Excel, w tym XLSX, XLS i CSV.
-2. **Czy mogę używać Aspose.Cells dla .NET z zaszyfrowanymi plikami innymi niż Excel?**
-   - W tym samouczku omówiono szyfrowanie plików Excela za pomocą Aspose.Cells dla .NET.
-3. **Czy do używania Aspose.Cells do wykrywania formatów plików wymagana jest licencja?**
-   - Aby uzyskać pełną funkcjonalność oraz usunąć ograniczenia wersji próbnej, zaleca się zakupienie licencji, jednak podstawowe funkcje są dostępne już w wersji bezpłatnej.
-4. **Jak poradzić sobie z błędami podczas wykrywania formatu?**
-   - Upewnij się, że Twoje hasło jest poprawne. Użyj bloków try-catch, aby zarządzać wyjątkami w sposób elegancki.
-5. **Czy mogę zintegrować Aspose.Cells z innymi bibliotekami do obsługi plików?**
-   - Tak, Aspose.Cells może współpracować z innymi bibliotekami w celu zwiększenia możliwości przetwarzania dokumentów.
+
+**Jakie formaty plików może wykryć Aspose.Cells?**  
+Aspose.Cells potrafi wykrywać różne formaty plików Excel, w tym XLSX, XLS i CSV.
+
+**Czy mogę używać Aspose.Cells dla .NET z zaszyfrowanymi plikami innymi niż Excel?**  
+W tym samouczku omówiono szyfrowanie plików Excela za pomocą Aspose.Cells dla .NET.
+
+**Czy do używania Aspose.Cells do wykrywania formatów plików wymagana jest licencja?**  
+Aby uzyskać pełną funkcjonalność oraz usunąć ograniczenia wersji próbnej, zaleca się zakupienie licencji, jednak podstawowe funkcje są dostępne już w wersji bezpłatnej.
+
+**Jak poradzić sobie z błędami podczas wykrywania formatu?**  
+Upewnij się, że Twoje hasło jest poprawne. Użyj bloków try-catch, aby zarządzać wyjątkami w sposób elegancki.
+
+**Czy mogę zintegrować Aspose.Cells z innymi bibliotekami do obsługi plików?**  
+Tak, Aspose.Cells może współpracować z innymi bibliotekami w celu zwiększenia możliwości przetwarzania dokumentów.
+
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/cells/net/)
 - [Pobierać](https://releases.aspose.com/cells/net/)

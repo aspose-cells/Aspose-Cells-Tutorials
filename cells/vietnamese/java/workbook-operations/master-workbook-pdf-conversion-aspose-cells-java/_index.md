@@ -171,16 +171,20 @@ Sẵn sàng để nâng cao kỹ năng của bạn hơn nữa? Hãy tham gia [T�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để thiết lập phiên bản dùng thử của Aspose.Cells Java?**
-   - Tải xuống từ [Trang dùng thử miễn phí Aspose](https://releases.aspose.com/cells/java/).
-2. **Tôi có thể lưu các trang cụ thể thành PDF bằng Aspose.Cells cho Java không?**
-   - Có, bằng cách thực hiện `IPageSavingCallback` giao diện.
-3. **Những vấn đề thường gặp khi lưu bảng tính dưới dạng PDF là gì?**
-   - Lỗi đường dẫn tệp và hạn chế giấy phép là những nguyên nhân thường gặp.
-4. **Làm thế nào để xử lý các tệp Excel lớn bằng Aspose.Cells?**
-   - Tối ưu hóa việc sử dụng bộ nhớ và cấu hình cài đặt JVM cho phù hợp.
-5. **Tôi có thể nhận hỗ trợ cho Aspose.Cells Java ở đâu?**
-   - Ghé thăm [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9) để được hỗ trợ.
+**Làm thế nào để thiết lập phiên bản dùng thử của Aspose.Cells Java?**  
+Tải xuống từ [Trang dùng thử miễn phí Aspose](https://releases.aspose.com/cells/java/).
+
+**Tôi có thể lưu các trang cụ thể thành PDF bằng Aspose.Cells cho Java không?**  
+Có, bằng cách thực hiện `IPageSavingCallback` giao diện.
+
+**Những vấn đề thường gặp khi lưu bảng tính dưới dạng PDF là gì?**  
+Lỗi đường dẫn tệp và hạn chế giấy phép là những nguyên nhân thường gặp.
+
+**Làm thế nào để xử lý các tệp Excel lớn bằng Aspose.Cells?**  
+Tối ưu hóa việc sử dụng bộ nhớ và cấu hình cài đặt JVM cho phù hợp.
+
+**Tôi có thể nhận hỗ trợ cho Aspose.Cells Java ở đâu?**  
+Ghé thăm [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9) để được hỗ trợ.
 
 ## Tài nguyên
 - **Tài liệu:** Hướng dẫn toàn diện tại [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/java)

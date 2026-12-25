@@ -128,20 +128,20 @@ Sẵn sàng áp dụng kiến thức mới học được vào thực tế? Hãy
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi có thể chuyển đổi nhiều bảng cùng lúc không?**
-   - Vâng, lặp lại thông qua `ListObjects` thu thập và áp dụng `ConvertToRange()` trên mỗi bảng.
-   
-2. **Việc chuyển đổi bảng thành phạm vi có ảnh hưởng đến các công thức hiện có không?**
-   - Các công thức vẫn được giữ nguyên khi tính toán lại dựa trên cấu trúc phạm vi mới.
+**Tôi có thể chuyển đổi nhiều bảng cùng lúc không?**  
+Vâng, lặp lại thông qua `ListObjects` thu thập và áp dụng `ConvertToRange()` trên mỗi bảng.
 
-3. **Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả bằng Aspose.Cells?**
-   - Sử dụng các kỹ thuật xử lý hàng loạt và phát trực tuyến để quản lý việc sử dụng bộ nhớ hiệu quả.
+**Việc chuyển đổi bảng thành phạm vi có ảnh hưởng đến các công thức hiện có không?**  
+Các công thức vẫn được giữ nguyên khi tính toán lại dựa trên cấu trúc phạm vi mới.
 
-4. **Có thể khôi phục một phạm vi trở lại thành bảng bằng Aspose.Cells không?**
-   - Mặc dù không được hỗ trợ trực tiếp, bạn có thể lập trình lại cấu trúc bảng bằng các phương pháp có sẵn.
+**Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả bằng Aspose.Cells?**  
+Sử dụng các kỹ thuật xử lý hàng loạt và phát trực tuyến để quản lý việc sử dụng bộ nhớ hiệu quả.
 
-5. **Một số vấn đề thường gặp khi chuyển đổi bảng thành phạm vi là gì?**
-   - Đảm bảo rằng tất cả dữ liệu trong bảng được định dạng thống nhất trước khi chuyển đổi để tránh những kết quả không mong muốn.
+**Có thể khôi phục một phạm vi trở lại thành bảng bằng Aspose.Cells không?**  
+Mặc dù không được hỗ trợ trực tiếp, bạn có thể lập trình lại cấu trúc bảng bằng các phương pháp có sẵn.
+
+**Một số vấn đề thường gặp khi chuyển đổi bảng thành phạm vi là gì?**  
+Đảm bảo rằng tất cả dữ liệu trong bảng được định dạng thống nhất trước khi chuyển đổi để tránh những kết quả không mong muốn.
 
 ## Tài nguyên
 

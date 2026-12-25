@@ -163,20 +163,20 @@ Pronto para aprimorar seus aplicativos .NET? Experimente implementar essas técn
 
 ## Seção de perguntas frequentes
 
-1. **Posso detectar formatos de arquivo para documentos que não sejam do Microsoft Office usando o Aspose.Cells?**
-   - Embora projetado principalmente para documentos do Microsoft Office, o Aspose.Cells pode oferecer funcionalidade limitada com outros formatos por meio de bibliotecas relacionadas, como Aspose.Cells ou Aspose.Slides.
+**Posso detectar formatos de arquivo para documentos que não sejam do Microsoft Office usando o Aspose.Cells?**  
+Embora projetado principalmente para documentos do Microsoft Office, o Aspose.Cells pode oferecer funcionalidade limitada com outros formatos por meio de bibliotecas relacionadas, como Aspose.Cells ou Aspose.Slides.
 
-2. **Há alguma diferença de desempenho ao detectar arquivos criptografados?**
-   - A detecção de formatos de arquivo de documentos criptografados pode demorar um pouco mais devido ao processo de descriptografia, mas geralmente permanece eficiente.
+**Há alguma diferença de desempenho ao detectar arquivos criptografados?**  
+A detecção de formatos de arquivo de documentos criptografados pode demorar um pouco mais devido ao processo de descriptografia, mas geralmente permanece eficiente.
 
-3. **Como lidar com formatos de arquivo não suportados?**
-   - O `DetectFileFormat` O método retorna um erro ou status apropriado se encontrar um formato não suportado.
+**Como lidar com formatos de arquivo não suportados?**  
+O `DetectFileFormat` O método retorna um erro ou status apropriado se encontrar um formato não suportado.
 
-4. **Quais são alguns problemas comuns ao detectar formatos de arquivo e como eles podem ser resolvidos?**
-   - Certifique-se de que sua biblioteca Aspose.Cells esteja atualizada para evitar problemas de compatibilidade. Sempre verifique se há permissões suficientes ao acessar arquivos criptografados.
+**Quais são alguns problemas comuns ao detectar formatos de arquivo e como eles podem ser resolvidos?**  
+Certifique-se de que sua biblioteca Aspose.Cells esteja atualizada para evitar problemas de compatibilidade. Sempre verifique se há permissões suficientes ao acessar arquivos criptografados.
 
-5. **Posso usar o Aspose.Cells em um ambiente de servidor web?**
-   - Sim, o Aspose.Cells pode ser implantado em vários ambientes, incluindo servidores web, desde que os requisitos do .NET Framework sejam atendidos.
+**Posso usar o Aspose.Cells em um ambiente de servidor web?**  
+Sim, o Aspose.Cells pode ser implantado em vários ambientes, incluindo servidores web, desde que os requisitos do .NET Framework sejam atendidos.
 
 ## Recursos
 - [Documentação do Aspose.Cells](https://reference.aspose.com/cells/net/)

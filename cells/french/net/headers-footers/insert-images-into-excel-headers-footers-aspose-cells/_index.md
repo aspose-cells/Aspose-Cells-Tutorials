@@ -151,20 +151,20 @@ Les prochaines étapes incluent l’expérimentation de différentes configurati
 
 ## Section FAQ
 
-1. **Puis-je utiliser cette méthode dans toutes les versions de .NET ?**
-   - Oui, mais assurez-vous de la compatibilité avec votre version d'Aspose.Cells.
-   
-2. **Quelles sont les limites de taille pour les images ?**
-   - Il n'y a pas de limites strictes, mais des images plus grandes peuvent affecter les performances.
+**Puis-je utiliser cette méthode dans toutes les versions de .NET ?**  
+Oui, mais assurez-vous de la compatibilité avec votre version d'Aspose.Cells.
 
-3. **Comment ajouter une image à un pied de page au lieu d'un en-tête ?**
-   - Utiliser `SetFooterPicture` et des méthodes similaires.
+**Quelles sont les limites de taille pour les images ?**  
+Il n'y a pas de limites strictes, mais des images plus grandes peuvent affecter les performances.
 
-4. **Est-il possible d'automatiser ce processus pour plusieurs feuilles ?**
-   - Oui, parcourez la collection de feuilles de calcul du classeur.
+**Comment ajouter une image à un pied de page au lieu d'un en-tête ?**  
+Utiliser `SetFooterPicture` et des méthodes similaires.
 
-5. **Que faire si mon image ne s'affiche pas correctement ?**
-   - Vérifiez le chemin et assurez-vous que votre tableau d’octets n’est pas vide ou corrompu.
+**Est-il possible d'automatiser ce processus pour plusieurs feuilles ?**  
+Oui, parcourez la collection de feuilles de calcul du classeur.
+
+**Que faire si mon image ne s'affiche pas correctement ?**  
+Vérifiez le chemin et assurez-vous que votre tableau d’octets n’est pas vide ou corrompu.
 
 ## Ressources
 

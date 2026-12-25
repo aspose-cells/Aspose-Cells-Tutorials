@@ -125,16 +125,20 @@ Neste guia, você aprendeu a usar o Aspose.Cells para .NET para adicionar planil
 
 ## Seção de perguntas frequentes
 
-1. **Como instalo o Aspose.Cells para .NET?**
-   - Use o .NET CLI ou o Gerenciador de Pacotes NuGet para adicioná-lo ao seu projeto.
-2. **Posso modificar planilhas existentes também?**
-   - Sim, você pode editar qualquer planilha usando o Aspose.Cells.
-3. **Existe algum custo associado ao uso do Aspose.Cells para .NET?**
-   - Um teste gratuito está disponível; considere comprar uma licença para uso de longo prazo.
-4. **E se eu encontrar erros ao adicionar planilhas?**
-   - Verifique se os caminhos dos arquivos estão corretos e se você tem as permissões necessárias para ler/gravar arquivos.
-5. **Como lidar com arquivos grandes do Excel de forma eficiente?**
-   - Utilize os recursos de streaming fornecidos pelo Aspose.Cells e siga as práticas recomendadas do .NET para gerenciamento de memória.
+**Como instalo o Aspose.Cells para .NET?**  
+Use o .NET CLI ou o Gerenciador de Pacotes NuGet para adicioná-lo ao seu projeto.
+
+**Posso modificar planilhas existentes também?**  
+Sim, você pode editar qualquer planilha usando o Aspose.Cells.
+
+**Existe algum custo associado ao uso do Aspose.Cells para .NET?**  
+Um teste gratuito está disponível; considere comprar uma licença para uso de longo prazo.
+
+**E se eu encontrar erros ao adicionar planilhas?**  
+Verifique se os caminhos dos arquivos estão corretos e se você tem as permissões necessárias para ler/gravar arquivos.
+
+**Como lidar com arquivos grandes do Excel de forma eficiente?**  
+Utilize os recursos de streaming fornecidos pelo Aspose.Cells e siga as práticas recomendadas do .NET para gerenciamento de memória.
 
 ## Recursos
 - [Documentação do Aspose.Cells](https://reference.aspose.com/cells/net/)

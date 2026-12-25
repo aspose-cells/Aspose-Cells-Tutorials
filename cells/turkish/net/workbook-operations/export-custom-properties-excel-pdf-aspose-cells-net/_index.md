@@ -179,20 +179,20 @@ Becerilerinizi bir üst seviyeye taşımaya hazır mısınız? Bu teknikleri bug
 
 ## SSS Bölümü
 
-1. **Excel'deki özel özellikler nelerdir?**
-   - Özel özellikler, standart verilerin ötesinde ek bilgi depolaması için bir Excel dosyasına eklenen meta veri öğeleridir.
-   
-2. **Sadece belirli özel özellikleri mi dışa aktarabilirim?**
-   - Evet, hangi özelliklerin dahil edileceğini kullanarak yapılandırabilirsiniz `PdfSaveOptions`.
-   
-3. **Aspose.Cells'i süresiz olarak ücretsiz kullanabilir miyim?**
-   - Deneme sürümü mevcut ancak tam erişim için lisans satın alınması veya geçici lisans başvurusu yapılması gerekiyor.
+**Excel'deki özel özellikler nelerdir?**  
+Özel özellikler, standart verilerin ötesinde ek bilgi depolaması için bir Excel dosyasına eklenen meta veri öğeleridir.
 
-4. **Aspose.Cells ile büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**
-   - Daha iyi performans için akış tekniklerini kullanın ve PdfSaveOptions ayarlarınızı optimize edin.
+**Sadece belirli özel özellikleri mi dışa aktarabilirim?**  
+Evet, hangi özelliklerin dahil edileceğini kullanarak yapılandırabilirsiniz `PdfSaveOptions`.
 
-5. **Sorun yaşarsam nereden destek alabilirim?**
-   - Ziyaret edin [Aspose forumu](https://forum.aspose.com/c/cells/9) Topluluk ve profesyonel yardım için.
+**Aspose.Cells'i süresiz olarak ücretsiz kullanabilir miyim?**  
+Deneme sürümü mevcut ancak tam erişim için lisans satın alınması veya geçici lisans başvurusu yapılması gerekiyor.
+
+**Aspose.Cells ile büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**  
+Daha iyi performans için akış tekniklerini kullanın ve PdfSaveOptions ayarlarınızı optimize edin.
+
+**Sorun yaşarsam nereden destek alabilirim?**  
+Ziyaret edin [Aspose forumu](https://forum.aspose.com/c/cells/9) Topluluk ve profesyonel yardım için.
 
 ## Kaynaklar
 

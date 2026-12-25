@@ -163,16 +163,21 @@ This tutorial guided you through reading and opening Excel files, as well as add
 Explore advanced features such as data manipulation, cell formatting, or database integration. Check the comprehensive documentation to discover additional functionalities that can further streamline your projects.
 
 ## FAQ Section
-1. **How do I handle large Excel files efficiently?**
-   - Use streaming techniques and optimize memory usage through proper object disposal.
-2. **Can I use Aspose.Cells for both .NET Framework and Core applications?**
-   - Yes, it supports multiple versions of .NET, including Core and Framework applications.
-3. **What is the difference between a temporary license and a full purchase?**
-   - A temporary license offers feature evaluation without limitations for a limited time, while purchasing grants permanent access with official support.
-4. **Is there a way to format cells when adding new sheets?**
-   - Aspose.Cells provides comprehensive styling options detailed in the documentation.
-5. **How do I ensure my application handles file permissions correctly?**
-   - Implement exception handling around file operations and verify directory permissions during setup.
+
+**How do I handle large Excel files efficiently?**  
+Use streaming techniques and optimize memory usage through proper object disposal.
+
+**Can I use Aspose.Cells for both .NET Framework and Core applications?**  
+Yes, it supports multiple versions of .NET, including Core and Framework applications.
+
+**What is the difference between a temporary license and a full purchase?**  
+A temporary license offers feature evaluation without limitations for a limited time, while purchasing grants permanent access with official support.
+
+**Is there a way to format cells when adding new sheets?**  
+Aspose.Cells provides comprehensive styling options detailed in the documentation.
+
+**How do I ensure my application handles file permissions correctly?**  
+Implement exception handling around file operations and verify directory permissions during setup.
 
 ## Resources
 For further exploration and support:

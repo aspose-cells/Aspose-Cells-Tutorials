@@ -171,20 +171,20 @@ Aspose.Cells 기능을 더 자세히 알아보려면 다음을 확인하세요. 
 
 ## FAQ 섹션
 
-1. **Java용 Aspose.Cells란 무엇인가요?**
-   - Aspose.Cells for Java는 개발자가 Microsoft Office가 없어도 Excel 파일을 만들고, 수정하고, 변환할 수 있는 라이브러리입니다.
+**Java용 Aspose.Cells란 무엇인가요?**  
+Aspose.Cells for Java는 개발자가 Microsoft Office가 없어도 Excel 파일을 만들고, 수정하고, 변환할 수 있는 라이브러리입니다.
 
-2. **Maven이나 Gradle을 사용하여 Aspose.Cells를 설치하려면 어떻게 해야 하나요?**
-   - 위의 "설정" 섹션에 표시된 대로 종속성을 추가합니다.
+**Maven이나 Gradle을 사용하여 Aspose.Cells를 설치하려면 어떻게 해야 하나요?**  
+위의 "설정" 섹션에 표시된 대로 종속성을 추가합니다.
 
-3. **소계 라벨을 사용자 정의할 수 있나요?**
-   - 네, 소계를 적용하기 전에 글로벌화 설정을 지정하면 됩니다.
+**소계 라벨을 사용자 정의할 수 있나요?**  
+네, 소계를 적용하기 전에 글로벌화 설정을 지정하면 됩니다.
 
-4. **Aspose.Cells 무료 평가판은 어디서 다운로드할 수 있나요?**
-   - 방문하다 [Aspose 릴리스](https://releases.aspose.com/cells/java/).
+**Aspose.Cells 무료 평가판은 어디서 다운로드할 수 있나요?**  
+방문하다 [Aspose 릴리스](https://releases.aspose.com/cells/java/).
 
-5. **내 애플리케이션에서 대용량 Excel 파일을 처리해야 하는 경우는 어떻게 되나요?**
-   - Aspose.Cells가 제공하는 효율적인 데이터 처리 방법을 사용하고 Java 메모리 관리를 최적화하세요.
+**내 애플리케이션에서 대용량 Excel 파일을 처리해야 하는 경우는 어떻게 되나요?**  
+Aspose.Cells가 제공하는 효율적인 데이터 처리 방법을 사용하고 Java 메모리 관리를 최적화하세요.
 
 ## 자원
 

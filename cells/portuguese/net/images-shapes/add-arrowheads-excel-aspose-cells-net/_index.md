@@ -163,20 +163,20 @@ Próximos passos? Experimente diferentes configurações de linha e integre essa
 
 ## Seção de perguntas frequentes
 
-1. **Posso mudar a cor das pontas de seta?**
-   - Sim, você pode personalizar as cores das linhas e das pontas de seta definindo `SolidFill.Color`.
+**Posso mudar a cor das pontas de seta?**  
+Sim, você pode personalizar as cores das linhas e das pontas de seta definindo `SolidFill.Color`.
 
-2. **Como adiciono várias linhas com pontas de seta diferentes?**
-   - Adicione cada linha usando o `worksheet.Shapes.AddLine` método, configurando pontas de seta individualmente.
+**Como adiciono várias linhas com pontas de seta diferentes?**  
+Adicione cada linha usando o `worksheet.Shapes.AddLine` método, configurando pontas de seta individualmente.
 
-3. **Quais são as melhores práticas para gerenciamento de memória no .NET ao usar Aspose.Cells?**
-   - Descarte objetos e use operações de arquivo eficientes para minimizar o uso de recursos.
+**Quais são as melhores práticas para gerenciamento de memória no .NET ao usar Aspose.Cells?**  
+Descarte objetos e use operações de arquivo eficientes para minimizar o uso de recursos.
 
-4. **É possível adicionar outras formas junto com as linhas?**
-   - Com certeza! O Aspose.Cells suporta uma ampla variedade de formas, incluindo retângulos, elipses, etc.
+**É possível adicionar outras formas junto com as linhas?**  
+Com certeza! O Aspose.Cells suporta uma ampla variedade de formas, incluindo retângulos, elipses, etc.
 
-5. **Como posso obter uma licença temporária para fins de avaliação?**
-   - Visite o [Site Aspose](https://purchase.aspose.com/temporary-license/) para solicitar uma licença temporária.
+**Como posso obter uma licença temporária para fins de avaliação?**  
+Visite o [Site Aspose](https://purchase.aspose.com/temporary-license/) para solicitar uma licença temporária.
 
 ## Recursos
 

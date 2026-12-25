@@ -139,16 +139,21 @@ Dans ce guide, vous avez appris à ouvrir et nettoyer des fichiers CSV avec Aspo
 Prêt à aller plus loin ? Essayez d'implémenter ces solutions dans votre prochain projet !
 
 ## Section FAQ
-1. **Puis-je charger des fichiers CSV directement à partir d'une URL ?**
-   - Oui, vous pouvez diffuser le fichier dans un objet Workbook en utilisant `Workbook` constructeur qui accepte un InputStream.
-2. **Quel encodage de caractères Aspose.Cells prend-il en charge ?**
-   - Il prend en charge divers encodages, notamment UTF-8, ISO-8859-1, etc.
-3. **Comment gérer efficacement les fichiers CSV volumineux ?**
-   - Traitez par morceaux ou utilisez des techniques de traitement parallèle pour optimiser l'utilisation de la mémoire.
-4. **Existe-t-il une version gratuite d'Aspose.Cells pour Java ?**
-   - Oui, vous pouvez commencer par un essai gratuit pour explorer ses fonctionnalités.
-5. **Aspose.Cells peut-il convertir entre différents formats de fichiers en plus du CSV ?**
-   - Absolument ! Il prend en charge une large gamme de formats comme XLSX, PDF, etc.
+
+**Puis-je charger des fichiers CSV directement à partir d'une URL ?**  
+Oui, vous pouvez diffuser le fichier dans un objet Workbook en utilisant `Workbook` constructeur qui accepte un InputStream.
+
+**Quel encodage de caractères Aspose.Cells prend-il en charge ?**  
+Il prend en charge divers encodages, notamment UTF-8, ISO-8859-1, etc.
+
+**Comment gérer efficacement les fichiers CSV volumineux ?**  
+Traitez par morceaux ou utilisez des techniques de traitement parallèle pour optimiser l'utilisation de la mémoire.
+
+**Existe-t-il une version gratuite d'Aspose.Cells pour Java ?**  
+Oui, vous pouvez commencer par un essai gratuit pour explorer ses fonctionnalités.
+
+**Aspose.Cells peut-il convertir entre différents formats de fichiers en plus du CSV ?**  
+Absolument ! Il prend en charge une large gamme de formats comme XLSX, PDF, etc.
 
 ## Ressources
 - [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/java/)

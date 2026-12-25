@@ -162,20 +162,20 @@ Het bewerken van reacties in Excel met Aspose.Cells vereenvoudigt samenwerking e
 
 ## FAQ-sectie
 
-1. **Wat is het voordeel van het gebruik van Aspose.Cells voor het bewerken van opmerkingen in een thread?**
-   - Automatiseert repetitieve taken, bespaart u tijd en vermindert u de kans op fouten in vergelijking met handmatige bewerkingen.
-   
-2. **Kan ik meerdere reacties tegelijk bewerken?**
-   - Hoewel deze tutorial zich richt op opmerkingen in afzonderlijke cellen, kunt u door meerdere cellen of werkbladen heen lussen om vergelijkbare logica toe te passen.
+**Wat is het voordeel van het gebruik van Aspose.Cells voor het bewerken van opmerkingen in een thread?**  
+Automatiseert repetitieve taken, bespaart u tijd en vermindert u de kans op fouten in vergelijking met handmatige bewerkingen.
 
-3. **Is Aspose.Cells .NET compatibel met alle Excel-bestandsindelingen?**
-   - Ja, het ondersteunt verschillende formaten zoals XLSX, XLS en CSV.
-   
-4. **Hoe ga ik om met licenties voor een commerciële toepassing?**
-   - Koop een volledige licentie via de [Aspose-aankooppagina](https://purchase.aspose.com/buy).
+**Kan ik meerdere reacties tegelijk bewerken?**  
+Hoewel deze tutorial zich richt op opmerkingen in afzonderlijke cellen, kunt u door meerdere cellen of werkbladen heen lussen om vergelijkbare logica toe te passen.
 
-5. **Wat moet ik doen als mijn opmerkingen toegankelijk moeten zijn voor gebruikers met verschillende versies van Excel?**
-   - Aspose.Cells zorgt voor compatibiliteit tussen verschillende Excel-versies en biedt consistente functionaliteit.
+**Is Aspose.Cells .NET compatibel met alle Excel-bestandsindelingen?**  
+Ja, het ondersteunt verschillende formaten zoals XLSX, XLS en CSV.
+
+**Hoe ga ik om met licenties voor een commerciële toepassing?**  
+Koop een volledige licentie via de [Aspose-aankooppagina](https://purchase.aspose.com/buy).
+
+**Wat moet ik doen als mijn opmerkingen toegankelijk moeten zijn voor gebruikers met verschillende versies van Excel?**  
+Aspose.Cells zorgt voor compatibiliteit tussen verschillende Excel-versies en biedt consistente functionaliteit.
 
 ## Bronnen
 

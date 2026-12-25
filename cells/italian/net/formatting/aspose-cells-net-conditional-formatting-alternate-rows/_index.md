@@ -161,20 +161,20 @@ Sperimenta stili e condizioni diversi per personalizzare ulteriormente la presen
 
 ## Sezione FAQ (H2)
 
-1. **Che cos'è Aspose.Cells per .NET?**
-   - Una libreria per la gestione programmatica dei file Excel, che offre un'ampia gamma di funzionalità, tra cui la formattazione condizionale.
+**Che cos'è Aspose.Cells per .NET?**  
+Una libreria per la gestione programmatica dei file Excel, che offre un'ampia gamma di funzionalità, tra cui la formattazione condizionale.
 
-2. **Come faccio a installare Aspose.Cells?**
-   - Utilizzare il gestore pacchetti NuGet o .NET CLI come descritto nella sezione di configurazione.
+**Come faccio a installare Aspose.Cells?**  
+Utilizzare il gestore pacchetti NuGet o .NET CLI come descritto nella sezione di configurazione.
 
-3. **Posso applicare stili diversi a righe alterne?**
-   - Sì, personalizza il `Style` oggetto con varie proprietà, come il colore del carattere e il tipo di motivo.
+**Posso applicare stili diversi a righe alterne?**  
+Sì, personalizza il `Style` oggetto con varie proprietà, come il colore del carattere e il tipo di motivo.
 
-4. **Quali sono alcuni problemi comuni quando si applica la formattazione condizionale?**
-   - Formule o percorsi errati possono causare errori; assicurarsi che tutti i parametri siano impostati correttamente.
+**Quali sono alcuni problemi comuni quando si applica la formattazione condizionale?**  
+Formule o percorsi errati possono causare errori; assicurarsi che tutti i parametri siano impostati correttamente.
 
-5. **Come posso estendere questa funzionalità per scenari più complessi?**
-   - Esplora la documentazione di Aspose.Cells per funzionalità avanzate come la convalida dei dati, la creazione di grafici e le tabelle pivot.
+**Come posso estendere questa funzionalità per scenari più complessi?**  
+Esplora la documentazione di Aspose.Cells per funzionalità avanzate come la convalida dei dati, la creazione di grafici e le tabelle pivot.
 
 ## Risorse
 - [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/net/)

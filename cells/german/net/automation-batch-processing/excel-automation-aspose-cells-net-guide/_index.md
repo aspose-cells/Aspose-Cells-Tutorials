@@ -193,20 +193,20 @@ Sind Sie bereit, Ihre Excel-Automatisierungskenntnisse zu verbessern? Beginnen S
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Cells für .NET?**
-   - Eine leistungsstarke Bibliothek zum Verwalten von Excel-Dateien in .NET-Anwendungen, die eine breite Palette von Funktionen bietet.
+**Was ist Aspose.Cells für .NET?**  
+Eine leistungsstarke Bibliothek zum Verwalten von Excel-Dateien in .NET-Anwendungen, die eine breite Palette von Funktionen bietet.
 
-2. **Wie installiere ich Aspose.Cells für .NET?**
-   - Verwenden Sie die .NET-CLI oder den Paket-Manager, wie im obigen Setup-Abschnitt gezeigt.
+**Wie installiere ich Aspose.Cells für .NET?**  
+Verwenden Sie die .NET-CLI oder den Paket-Manager, wie im obigen Setup-Abschnitt gezeigt.
 
-3. **Kann ich Aspose.Cells kostenlos nutzen?**
-   - Ja, Sie können mit einer kostenlosen Testversion beginnen, um die Funktionen kennenzulernen.
+**Kann ich Aspose.Cells kostenlos nutzen?**  
+Ja, Sie können mit einer kostenlosen Testversion beginnen, um die Funktionen kennenzulernen.
 
-4. **Was sind ListObjects in Aspose.Cells?**
-   - Sie stellen Tabellen in Excel-Tabellen dar, die Sie programmgesteuert bearbeiten können.
+**Was sind ListObjects in Aspose.Cells?**  
+Sie stellen Tabellen in Excel-Tabellen dar, die Sie programmgesteuert bearbeiten können.
 
-5. **Wie optimiere ich die Leistung beim Arbeiten mit großen Arbeitsmappen?**
-   - Befolgen Sie die unter „Leistungsüberlegungen“ beschriebenen Best Practices für eine effiziente Speicherverwaltung.
+**Wie optimiere ich die Leistung beim Arbeiten mit großen Arbeitsmappen?**  
+Befolgen Sie die unter „Leistungsüberlegungen“ beschriebenen Best Practices für eine effiziente Speicherverwaltung.
 
 ## Ressourcen
 

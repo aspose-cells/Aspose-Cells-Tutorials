@@ -157,16 +157,21 @@ workbook.Save(Path.Combine(outputDir, "output.xls"));
 探索 Aspose.Cells 的高級功能，如圖表建立、資料匯入/匯出以及與其他系統的集成，以進一步增強您的應用程式。
 
 ## 常見問題部分
-1. **如何有效率地處理大型 Excel 文件？**
-   - 考慮使用 Aspose.Cells 提供的串流 API 來處理大型資料集。
-2. **我可以自訂 Aspose.Cells 中單元格的格式嗎？**
-   - 是的，您可以套用各種樣式和格式來增強單元格外觀。
-3. **使用 Aspose.Cells 的先決條件是什麼？**
-   - 需要對 C# 和 .NET 有基本的了解，並擁有 Aspose.Cells 的授權版本。
-4. **如何將 Aspose.Cells 與其他資料來源整合？**
-   - 利用 Aspose 的廣泛 API 連線和操作來自資料庫、Web 服務等的 Excel 檔案。
-5. **如果我遇到問題，有哪些支援選項？**
-   - 訪問 [Aspose 的論壇](https://forum.aspose.com/c/cells/9) 尋求社群支援或聯繫其官方支援管道。
+
+**如何有效率地處理大型 Excel 文件？**  
+考慮使用 Aspose.Cells 提供的串流 API 來處理大型資料集。
+
+**我可以自訂 Aspose.Cells 中單元格的格式嗎？**  
+是的，您可以套用各種樣式和格式來增強單元格外觀。
+
+**使用 Aspose.Cells 的先決條件是什麼？**  
+需要對 C# 和 .NET 有基本的了解，並擁有 Aspose.Cells 的授權版本。
+
+**如何將 Aspose.Cells 與其他資料來源整合？**  
+利用 Aspose 的廣泛 API 連線和操作來自資料庫、Web 服務等的 Excel 檔案。
+
+**如果我遇到問題，有哪些支援選項？**  
+訪問 [Aspose 的論壇](https://forum.aspose.com/c/cells/9) 尋求社群支援或聯繫其官方支援管道。
 
 ## 資源
 - **文件:** [Aspose.Cells .NET文檔](https://reference.aspose.com/cells/net/)

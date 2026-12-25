@@ -150,16 +150,20 @@ Bằng cách thành thạo Aspose.Cells for Java, bạn có thể nâng cao trò
 
 ## Phần Câu hỏi thường gặp
 
-1. **Định dạng nào là tốt nhất để xuất bảng tính dưới dạng hình ảnh?**
-   - JPEG thường được sử dụng vì sự cân bằng giữa chất lượng và kích thước tệp.
-2. **Tôi có thể điều chỉnh độ phân giải của hình ảnh đầu ra không?**
-   - Có, sử dụng `setHorizontalResolution` Và `setVerticalResolution` phương pháp trong `ImageOrPrintOptions`.
-3. **Có thể chỉ hiển thị một số trang tính cụ thể không?**
-   - Chắc chắn rồi, hãy chọn các trang tính theo chỉ mục hoặc tên trong quá trình lặp lại.
-4. **Làm thế nào để khắc phục sự cố thường gặp khi kết xuất?**
-   - Đảm bảo tất cả các phụ thuộc được cài đặt đúng cách và kiểm tra xem có bất kỳ ngoại lệ nào được phát hiện trong quá trình thực thi không.
-5. **Aspose.Cells có thể xử lý các tệp Excel lớn một cách hiệu quả không?**
-   - Có, nó được tối ưu hóa về hiệu suất nhưng vẫn đảm bảo đủ tài nguyên hệ thống.
+**Định dạng nào là tốt nhất để xuất bảng tính dưới dạng hình ảnh?**  
+JPEG thường được sử dụng vì sự cân bằng giữa chất lượng và kích thước tệp.
+
+**Tôi có thể điều chỉnh độ phân giải của hình ảnh đầu ra không?**  
+Có, sử dụng `setHorizontalResolution` Và `setVerticalResolution` phương pháp trong `ImageOrPrintOptions`.
+
+**Có thể chỉ hiển thị một số trang tính cụ thể không?**  
+Chắc chắn rồi, hãy chọn các trang tính theo chỉ mục hoặc tên trong quá trình lặp lại.
+
+**Làm thế nào để khắc phục sự cố thường gặp khi kết xuất?**  
+Đảm bảo tất cả các phụ thuộc được cài đặt đúng cách và kiểm tra xem có bất kỳ ngoại lệ nào được phát hiện trong quá trình thực thi không.
+
+**Aspose.Cells có thể xử lý các tệp Excel lớn một cách hiệu quả không?**  
+Có, nó được tối ưu hóa về hiệu suất nhưng vẫn đảm bảo đủ tài nguyên hệ thống.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/cells/java/)

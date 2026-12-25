@@ -140,20 +140,20 @@ A következő lépések magukban foglalhatják az Aspose.Cells fejlettebb funkci
 
 ## GYIK szekció
 
-1. **Mi a cellaérvényesítés célja?**
-   - Annak biztosítása érdekében, hogy a cellákba bevitt adatok megfeleljenek a meghatározott kritériumoknak, megőrizve az adatok integritását.
-   
-2. **Érvényesíthetem a nem decimális értékeket az Aspose.Cells segítségével?**
-   - Igen, alkalmazhat és ellenőrizhet különböző típusú érvényesítéseket, például szöveghosszt vagy dátumformátumokat.
+**Mi a cellaérvényesítés célja?**  
+Annak biztosítása érdekében, hogy a cellákba bevitt adatok megfeleljenek a meghatározott kritériumoknak, megőrizve az adatok integritását.
 
-3. **Hogyan kezelhetek több érvényesítési szabályt egyetlen cellában?**
-   - Használd a `ValidationCollection` több szabály kezelésére egy adott cellához.
+**Érvényesíthetem a nem decimális értékeket az Aspose.Cells segítségével?**  
+Igen, alkalmazhat és ellenőrizhet különböző típusú érvényesítéseket, például szöveghosszt vagy dátumformátumokat.
 
-4. **Milyen licencelési lehetőségek állnak rendelkezésre az Aspose.Cells-hez?**
-   - lehetőségek közé tartoznak az ingyenes próbaverziók, az ideiglenes licencek kiértékelési célokra, valamint a kereskedelmi vásárlások folyamatos használatra.
+**Hogyan kezelhetek több érvényesítési szabályt egyetlen cellában?**  
+Használd a `ValidationCollection` több szabály kezelésére egy adott cellához.
 
-5. **Hogyan optimalizálhatom a teljesítményt nagy Excel-fájlok kezelésekor?**
-   - Korlátozza a szükséges adatokhoz való hozzáférést, hatékonyan kezelje a memóriát, és használja az Aspose optimalizált módszereit.
+**Milyen licencelési lehetőségek állnak rendelkezésre az Aspose.Cells-hez?**  
+lehetőségek közé tartoznak az ingyenes próbaverziók, az ideiglenes licencek kiértékelési célokra, valamint a kereskedelmi vásárlások folyamatos használatra.
+
+**Hogyan optimalizálhatom a teljesítményt nagy Excel-fájlok kezelésekor?**  
+Korlátozza a szükséges adatokhoz való hozzáférést, hatékonyan kezelje a memóriát, és használja az Aspose optimalizált módszereit.
 
 ## Erőforrás
 

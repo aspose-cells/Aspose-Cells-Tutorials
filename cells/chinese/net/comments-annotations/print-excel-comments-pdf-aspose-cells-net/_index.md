@@ -114,20 +114,21 @@ Console.WriteLine("PrintCommentWhileSavingToPdf executed successfully.");
 **后续步骤**：探索 Aspose.Cells 的其他功能，如数据处理或图表生成，以进一步丰富您的应用程序。
 
 ## 常见问题解答部分
-1. **如何在我的系统上安装 Aspose.Cells for .NET？**
-   - 使用 .NET CLI 或包管理器，如上所示。
 
-2. **我可以在工作表内而不是末尾打印注释吗？**
-   - 是的，使用 `PrintCommentsType.PrintInPlace` 来达到这个效果。
+**如何在我的系统上安装 Aspose.Cells for .NET？**  
+使用 .NET CLI 或包管理器，如上所示。
 
-3. **Aspose.Cells 可以免费使用吗？**
-   - 可以试用，但长期使用需要许可证。
+**我可以在工作表内而不是末尾打印注释吗？**  
+是的，使用 `PrintCommentsType.PrintInPlace` 来达到这个效果。
 
-4. **我可以使用 Aspose.Cells 从 Excel 导出哪些文件格式？**
-   - 它支持多种格式，包括 PDF、XLSX、CSV 等。
+**Aspose.Cells 可以免费使用吗？**  
+可以试用，但长期使用需要许可证。
 
-5. **如果遇到问题，我可以在哪里找到支持？**
-   - 访问官方 Aspose 论坛获取社区和专业支持。
+**我可以使用 Aspose.Cells 从 Excel 导出哪些文件格式？**  
+它支持多种格式，包括 PDF、XLSX、CSV 等。
+
+**如果遇到问题，我可以在哪里找到支持？**  
+访问官方 Aspose 论坛获取社区和专业支持。
 
 ## 资源
 - [Aspose.Cells文档](https://reference.aspose.com/cells/net/)

@@ -136,16 +136,21 @@ Artık Aspose.Cells for .NET kullanarak bir Excel çalışma kitabını nasıl o
 Becerilerinizi daha da geliştirmek için Aspose.Cells'in grafik oluşturma, veri içe/dışa aktarma ve gelişmiş biçimlendirme seçenekleri gibi ek özelliklerini keşfedin.
 
 ## SSS Bölümü
-1. **Birden fazla etiketi nasıl ekleyebilirim?**
-   - Her etiketi ayrı ayrı oluşturmak ve yapılandırmak için bir döngü kullanın.
-2. **Çalışma kitabının biçimini (örneğin XLSX) değiştirebilir miyim?**
-   - Evet, kaydetme yönteminde istediğiniz formatı belirtin: `workbook.Save(OutputDir + "/book1.xlsx");`.
-3. **Çalışma kitabım doğru şekilde kaydedilmezse ne olur?**
-   - Dosya izinlerini kontrol edin ve yolların doğru olduğundan emin olun.
-4. **Çalışma kitabı oluşturma sırasında oluşan hataları nasıl çözerim?**
-   - İstisnaları zarif bir şekilde yönetmek için try-catch bloklarını uygulayın.
-5. **Aspose.Cells, C# dışındaki diller için de mevcut mu?**
-   - Evet, birden fazla .NET uyumlu dili destekler.
+
+**Birden fazla etiketi nasıl ekleyebilirim?**  
+Her etiketi ayrı ayrı oluşturmak ve yapılandırmak için bir döngü kullanın.
+
+**Çalışma kitabının biçimini (örneğin XLSX) değiştirebilir miyim?**  
+Evet, kaydetme yönteminde istediğiniz formatı belirtin: `workbook.Save(OutputDir + "/book1.xlsx");`.
+
+**Çalışma kitabım doğru şekilde kaydedilmezse ne olur?**  
+Dosya izinlerini kontrol edin ve yolların doğru olduğundan emin olun.
+
+**Çalışma kitabı oluşturma sırasında oluşan hataları nasıl çözerim?**  
+İstisnaları zarif bir şekilde yönetmek için try-catch bloklarını uygulayın.
+
+**Aspose.Cells, C# dışındaki diller için de mevcut mu?**  
+Evet, birden fazla .NET uyumlu dili destekler.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/)

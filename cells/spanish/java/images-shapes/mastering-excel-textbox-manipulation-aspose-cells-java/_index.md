@@ -166,20 +166,20 @@ Considere explorar funcionalidades adicionales, como la manipulación de gráfic
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo instalo Aspose.Cells para Java?** 
-   Agréguelo como una dependencia usando Maven o Gradle incluyendo la versión especificada en su archivo de configuración de compilación.
+**¿Cómo instalo Aspose.Cells para Java?**  
+Agréguelo como una dependencia usando Maven o Gradle incluyendo la versión especificada en su archivo de configuración de compilación.
 
-2. **¿Puedo utilizar Aspose.Cells sin comprar una licencia?**
-   Sí, puedes empezar con una prueba gratuita, pero ten en cuenta las limitaciones de la evaluación. Para disfrutar de todas las funciones, compra una licencia o solicita una temporal.
+**¿Puedo utilizar Aspose.Cells sin comprar una licencia?**  
+Sí, puedes empezar con una prueba gratuita, pero ten en cuenta las limitaciones de la evaluación. Para disfrutar de todas las funciones, compra una licencia o solicita una temporal.
 
-3. **¿Cuáles son los problemas comunes al manipular cuadros de texto en Excel con Java?**
-   Los problemas comunes incluyen referencias de rutas incorrectas a libros de trabajo y olvidarse de guardar los cambios después de modificar el libro de trabajo.
+**¿Cuáles son los problemas comunes al manipular cuadros de texto en Excel con Java?**  
+Los problemas comunes incluyen referencias de rutas incorrectas a libros de trabajo y olvidarse de guardar los cambios después de modificar el libro de trabajo.
 
-4. **¿Cómo manejo varias hojas dentro de un archivo Excel usando Aspose.Cells?**
-   Usar `Workbook.getWorksheets()` para acceder a todas las hojas y luego iterarlas según sea necesario.
+**¿Cómo manejo varias hojas dentro de un archivo Excel usando Aspose.Cells?**  
+Usar `Workbook.getWorksheets()` para acceder a todas las hojas y luego iterarlas según sea necesario.
 
-5. **¿Es posible crear nuevos cuadros de texto en Excel usando Java?**
-   Sí, usa el `addTextBox` Método en una hoja de cálculo para agregar nuevos controles de cuadro de texto mediante programación.
+**¿Es posible crear nuevos cuadros de texto en Excel usando Java?**  
+Sí, usa el `addTextBox` Método en una hoja de cálculo para agregar nuevos controles de cuadro de texto mediante programación.
 
 ## Recursos
 - **Documentación**:Explora guías detalladas y 

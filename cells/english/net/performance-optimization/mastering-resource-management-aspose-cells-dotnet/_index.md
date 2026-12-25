@@ -128,16 +128,20 @@ Explore further functionalities of Aspose.Cells by delving into its comprehensiv
 
 ## FAQ Section
 
-1. **What is the difference between Dispose and 'using' statements?**
-   - `Dispose` manually releases resources, while 'using' handles disposal automatically when the scope ends.
-2. **Can I use Aspose.Cells without a license?**
-   - Yes, but with limitations. Consider obtaining a free trial or temporary license for full access.
-3. **How does resource management impact performance?**
-   - Proper management prevents memory leaks, ensuring applications run efficiently and smoothly.
-4. **What are the common issues when managing resources in Aspose.Cells?**
-   - Forgetting to dispose of objects manually can lead to memory leaks; using 'using' statements mitigates this risk.
-5. **Where can I find more examples of Aspose.Cells usage?**
-   - The official documentation and GitHub repositories provide numerous code samples and use cases.
+**What is the difference between Dispose and 'using' statements?**  
+`Dispose` manually releases resources, while 'using' handles disposal automatically when the scope ends.
+
+**Can I use Aspose.Cells without a license?**  
+Yes, but with limitations. Consider obtaining a free trial or temporary license for full access.
+
+**How does resource management impact performance?**  
+Proper management prevents memory leaks, ensuring applications run efficiently and smoothly.
+
+**What are the common issues when managing resources in Aspose.Cells?**  
+Forgetting to dispose of objects manually can lead to memory leaks; using 'using' statements mitigates this risk.
+
+**Where can I find more examples of Aspose.Cells usage?**  
+The official documentation and GitHub repositories provide numerous code samples and use cases.
 
 ## Resources
 - [Aspose.Cells Documentation](https://reference.aspose.com/cells/net/)

@@ -168,16 +168,21 @@ Explore funcionalidades adicionais do Aspose.Cells analisando a documentação o
 Experimente implementar essas técnicas em seus projetos hoje mesmo e confira a funcionalidade aprimorada que elas oferecem!
 
 ## Seção de perguntas frequentes
-1. **Como instalo o Aspose.Cells para Java?**
-   - Use Maven ou Gradle para incluí-lo como uma dependência no seu projeto, garantindo que você tenha a versão 25.3 ou superior.
-2. **É possível adicionar caixas de texto programaticamente sem o Excel instalado?**
-   - Sim, o Aspose.Cells gerencia todas as operações internamente, não exigindo instalação do Excel no servidor.
-3. **Existe um limite para quantas caixas de texto podem ser adicionadas?**
-   - Não há limite inerente, mas o desempenho pode variar com um grande número de formas complexas.
-4. **Como gerenciar estilos para várias caixas de texto de forma eficiente?**
-   - Use objetos de estilo e aplique-os a várias caixas de texto para manter a consistência e reduzir a redundância.
-5. **Quais são as melhores práticas para gerenciamento de memória ao usar Aspose.Cells?**
-   - Descarte pastas de trabalho e recursos imediatamente após o uso e monitore o uso de memória durante o processamento.
+
+**Como instalo o Aspose.Cells para Java?**  
+Use Maven ou Gradle para incluí-lo como uma dependência no seu projeto, garantindo que você tenha a versão 25.3 ou superior.
+
+**É possível adicionar caixas de texto programaticamente sem o Excel instalado?**  
+Sim, o Aspose.Cells gerencia todas as operações internamente, não exigindo instalação do Excel no servidor.
+
+**Existe um limite para quantas caixas de texto podem ser adicionadas?**  
+Não há limite inerente, mas o desempenho pode variar com um grande número de formas complexas.
+
+**Como gerenciar estilos para várias caixas de texto de forma eficiente?**  
+Use objetos de estilo e aplique-os a várias caixas de texto para manter a consistência e reduzir a redundância.
+
+**Quais são as melhores práticas para gerenciamento de memória ao usar Aspose.Cells?**  
+Descarte pastas de trabalho e recursos imediatamente após o uso e monitore o uso de memória durante o processamento.
 
 ## Recursos
 - [Documentação do Aspose.Cells](https://reference.aspose.com/cells/java/)

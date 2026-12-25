@@ -160,20 +160,20 @@ Klaar om je Java- en Excel-vaardigheden naar een hoger niveau te tillen? Probeer
 
 ## FAQ-sectie
 
-1. **Waarvoor wordt Aspose.Cells voor Java gebruikt?**
-   - Het is een krachtige bibliotheek voor het programmatisch beheren en manipuleren van Excel-bestanden, met functies zoals het lezen, schrijven en converteren van Excel-gegevens.
+**Waarvoor wordt Aspose.Cells voor Java gebruikt?**  
+Het is een krachtige bibliotheek voor het programmatisch beheren en manipuleren van Excel-bestanden, met functies zoals het lezen, schrijven en converteren van Excel-gegevens.
 
-2. **Hoe installeer ik Aspose.Cells in mijn Java-project?**
-   - Gebruik Maven of Gradle om de afhankelijkheid op te nemen zoals hierboven weergegeven. Zorg ervoor dat u de juiste versie opgeeft.
+**Hoe installeer ik Aspose.Cells in mijn Java-project?**  
+Gebruik Maven of Gradle om de afhankelijkheid op te nemen zoals hierboven weergegeven. Zorg ervoor dat u de juiste versie opgeeft.
 
-3. **Kan ik alleen specifieke bereiken binnen een werkblad laden?**
-   - Hoewel deze tutorial zich richt op het laden van hele werkbladen, ondersteunt Aspose.Cells indien nodig ook het laden van specifieke celbereiken.
+**Kan ik alleen specifieke bereiken binnen een werkblad laden?**  
+Hoewel deze tutorial zich richt op het laden van hele werkbladen, ondersteunt Aspose.Cells indien nodig ook het laden van specifieke celbereiken.
 
-4. **Wat moet ik doen als mijn applicatie crasht vanwege geheugenproblemen?**
-   - Overweeg aangepaste filters te gebruiken om de hoeveelheid gegevens die tegelijk wordt geladen te beperken en pas de JVM-geheugeninstellingen dienovereenkomstig aan.
+**Wat moet ik doen als mijn applicatie crasht vanwege geheugenproblemen?**  
+Overweeg aangepaste filters te gebruiken om de hoeveelheid gegevens die tegelijk wordt geladen te beperken en pas de JVM-geheugeninstellingen dienovereenkomstig aan.
 
-5. **Waar kan ik meer informatie vinden over Aspose.Cells voor Java?**
-   - Bezoek [Aspose's documentatie](https://reference.aspose.com/cells/java/) voor uitgebreide handleidingen en voorbeelden.
+**Waar kan ik meer informatie vinden over Aspose.Cells voor Java?**  
+Bezoek [Aspose's documentatie](https://reference.aspose.com/cells/java/) voor uitgebreide handleidingen en voorbeelden.
 
 ## Bronnen
 

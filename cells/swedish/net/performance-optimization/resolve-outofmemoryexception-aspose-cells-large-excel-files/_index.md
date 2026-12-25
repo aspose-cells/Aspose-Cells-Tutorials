@@ -135,20 +135,20 @@ Vi uppmuntrar dig att implementera dessa strategier och se skillnaden i att hant
 
 ## FAQ-sektion
 
-1. **Vad är `OutOfMemoryException`?** 
-   Ett fel som uppstår när ett program får slut på tillgängligt systemminne under datainläsning eller bearbetning.
+**Vad är `OutOfMemoryException`?**  
+Ett fel som uppstår när ett program får slut på tillgängligt systemminne under datainläsning eller bearbetning.
 
-2. **Hur hjälper Aspose.Cells med det här problemet?**
-   Genom att konfigurera minnesinställningar optimeras hur minnet används under filhantering.
+**Hur hjälper Aspose.Cells med det här problemet?**  
+Genom att konfigurera minnesinställningar optimeras hur minnet används under filhantering.
 
-3. **Kan jag använda Aspose.Cells gratis?**
-   Ja, en gratis provperiod är tillgänglig [här](https://releases.aspose.com/cells/net/).
+**Kan jag använda Aspose.Cells gratis?**  
+Ja, en gratis provperiod är tillgänglig [här](https://releases.aspose.com/cells/net/).
 
-4. **Vad ska jag göra om jag fortfarande har minnesproblem efter att jag har ställt in `MemoryPreference`?**
-   Kontrollera systemets RAM-tillgänglighet och överväg att bearbeta data i mindre bitar.
+**Vad ska jag göra om jag fortfarande har minnesproblem efter att jag har ställt in `MemoryPreference`?**  
+Kontrollera systemets RAM-tillgänglighet och överväg att bearbeta data i mindre bitar.
 
-5. **Var kan jag få support för Aspose.Cells?**
-   Gå med i [Aspose-forumet](https://forum.aspose.com/c/cells/9) att ställa frågor och dela insikter med andra användare.
+**Var kan jag få support för Aspose.Cells?**  
+Gå med i [Aspose-forumet](https://forum.aspose.com/c/cells/9) att ställa frågor och dela insikter med andra användare.
 
 ## Resurser
 - **Dokumentation**Utforska guider på [Aspose-dokumentation](https://reference.aspose.com/cells/net/)

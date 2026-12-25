@@ -178,20 +178,20 @@ Overweeg om verder te kijken door u te verdiepen in geavanceerdere functies of A
 
 ## FAQ-sectie
 
-1. **Hoe installeer ik Aspose.Cells voor .NET?**
-   - Gebruik de .NET CLI of Package Manager zoals beschreven in het installatiegedeelte.
-   
-2. **Kan ik een gratis proefversie van Aspose.Cells gebruiken?**
-   - Ja, u kunt de app downloaden en de functies onbeperkt verkennen.
+**Hoe installeer ik Aspose.Cells voor .NET?**  
+Gebruik de .NET CLI of Package Manager zoals beschreven in het installatiegedeelte.
 
-3. **Welke soorten grafieken kan ik maken met Aspose.Cells?**
-   - Naast kolomdiagrammen kunt u met de ChartType-enumeratie ook lijn-, cirkel-, spreidingsdiagrammen en meer maken.
-   
-4. **Hoe kan ik grote datasets efficiënt verwerken in Excel met Aspose.Cells?**
-   - Optimaliseer door alleen gewijzigde cellen bij te werken en batchbewerkingen te gebruiken.
+**Kan ik een gratis proefversie van Aspose.Cells gebruiken?**  
+Ja, u kunt de app downloaden en de functies onbeperkt verkennen.
 
-5. **Wat moet ik doen als er fouten optreden bij het opslaan van mijn werkmap?**
-   - Controleer of het bestandspad correct is en of u schrijfrechten hebt voor de opgegeven directory.
+**Welke soorten grafieken kan ik maken met Aspose.Cells?**  
+Naast kolomdiagrammen kunt u met de ChartType-enumeratie ook lijn-, cirkel-, spreidingsdiagrammen en meer maken.
+
+**Hoe kan ik grote datasets efficiënt verwerken in Excel met Aspose.Cells?**  
+Optimaliseer door alleen gewijzigde cellen bij te werken en batchbewerkingen te gebruiken.
+
+**Wat moet ik doen als er fouten optreden bij het opslaan van mijn werkmap?**  
+Controleer of het bestandspad correct is en of u schrijfrechten hebt voor de opgegeven directory.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/cells/net/)

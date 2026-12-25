@@ -110,16 +110,21 @@ Gefeliciteerd! U hebt succesvol opmerkingen toegevoegd aan tabellen of lijstobje
 Experimenteer met deze concepten om te zien hoe ze passen bij uw projecten.
 
 ## FAQ-sectie
-1. **Hoe installeer ik Aspose.Cells?** 
-   Installeren via NuGet met behulp van `dotnet add package Aspose.Cells` of via de Package Manager Console.
-2. **Kan ik deze bibliotheek gebruiken in een .NET Core-toepassing?**
-   Ja, Aspose.Cells ondersteunt zowel .NET Framework- als .NET Core-toepassingen.
-3. **Wat als mijn Excel-bestand meerdere lijstobjecten heeft?**
-   Krijg er toegang toe via hun indices zoals `worksheet.ListObjects[index]`.
-4. **Zijn er kosten verbonden aan het gebruik van Aspose.Cells?**
-   Er is een gratis proefversie beschikbaar, maar voor productiegebruik is mogelijk een licentieaankoop of aanvraag voor een tijdelijke licentie vereist.
-5. **Hoe kan ik de commentaartekst verder aanpassen?**
-   Ontdek aanvullende eigenschappen van `ListObject.Comment` om uw opmerkingen naar wens op te maken en vorm te geven.
+
+**Hoe installeer ik Aspose.Cells?**  
+Installeren via NuGet met behulp van `dotnet add package Aspose.Cells` of via de Package Manager Console.
+
+**Kan ik deze bibliotheek gebruiken in een .NET Core-toepassing?**  
+Ja, Aspose.Cells ondersteunt zowel .NET Framework- als .NET Core-toepassingen.
+
+**Wat als mijn Excel-bestand meerdere lijstobjecten heeft?**  
+Krijg er toegang toe via hun indices zoals `worksheet.ListObjects[index]`.
+
+**Zijn er kosten verbonden aan het gebruik van Aspose.Cells?**  
+Er is een gratis proefversie beschikbaar, maar voor productiegebruik is mogelijk een licentieaankoop of aanvraag voor een tijdelijke licentie vereist.
+
+**Hoe kan ik de commentaartekst verder aanpassen?**  
+Ontdek aanvullende eigenschappen van `ListObject.Comment` om uw opmerkingen naar wens op te maken en vorm te geven.
 
 ## Bronnen
 - [Aspose.Cells .NET-documentatie](https://reference.aspose.com/cells/net/)

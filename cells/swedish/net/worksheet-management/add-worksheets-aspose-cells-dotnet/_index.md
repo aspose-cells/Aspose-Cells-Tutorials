@@ -125,16 +125,20 @@ den här guiden har du lärt dig hur du använder Aspose.Cells för .NET för at
 
 ## FAQ-sektion
 
-1. **Hur installerar jag Aspose.Cells för .NET?**
-   - Använd antingen .NET CLI eller NuGet Package Manager för att lägga till den i ditt projekt.
-2. **Kan jag även ändra befintliga arbetsblad?**
-   - Ja, du kan redigera vilket kalkylblad som helst med Aspose.Cells.
-3. **Kostar det något att använda Aspose.Cells för .NET?**
-   - En gratis provperiod är tillgänglig; överväg att köpa en licens för långvarig användning.
-4. **Vad händer om jag stöter på fel när jag lägger till kalkylblad?**
-   - Se till att filsökvägarna är korrekta och att du har nödvändiga behörigheter för att läsa/skriva till filer.
-5. **Hur hanterar jag stora Excel-filer effektivt?**
-   - Använd streamingfunktionerna som tillhandahålls av Aspose.Cells och följ .NET:s bästa praxis för minneshantering.
+**Hur installerar jag Aspose.Cells för .NET?**  
+Använd antingen .NET CLI eller NuGet Package Manager för att lägga till den i ditt projekt.
+
+**Kan jag även ändra befintliga arbetsblad?**  
+Ja, du kan redigera vilket kalkylblad som helst med Aspose.Cells.
+
+**Kostar det något att använda Aspose.Cells för .NET?**  
+En gratis provperiod är tillgänglig; överväg att köpa en licens för långvarig användning.
+
+**Vad händer om jag stöter på fel när jag lägger till kalkylblad?**  
+Se till att filsökvägarna är korrekta och att du har nödvändiga behörigheter för att läsa/skriva till filer.
+
+**Hur hanterar jag stora Excel-filer effektivt?**  
+Använd streamingfunktionerna som tillhandahålls av Aspose.Cells och följ .NET:s bästa praxis för minneshantering.
 
 ## Resurser
 - [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/)

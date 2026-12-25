@@ -137,20 +137,20 @@ Hãy thử triển khai các giải pháp này vào dự án của bạn ngay h�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Lợi ích của việc đặt chữ số có nghĩa là gì?**
-   - Nó đảm bảo độ chính xác về số bằng cách kiểm soát số lượng chữ số có nghĩa được lưu trữ, giảm lỗi làm tròn và sự không nhất quán của dữ liệu.
+**Lợi ích của việc đặt chữ số có nghĩa là gì?**  
+Nó đảm bảo độ chính xác về số bằng cách kiểm soát số lượng chữ số có nghĩa được lưu trữ, giảm lỗi làm tròn và sự không nhất quán của dữ liệu.
 
-2. **Tôi có thể thay đổi chữ số có nghĩa sau khi tạo bảng tính không?**
-   - Đúng, `CellsHelper.SignificantDigits` có thể được thiết lập tại bất kỳ thời điểm nào trước khi lưu sổ làm việc của bạn.
+**Tôi có thể thay đổi chữ số có nghĩa sau khi tạo bảng tính không?**  
+Đúng, `CellsHelper.SignificantDigits` có thể được thiết lập tại bất kỳ thời điểm nào trước khi lưu sổ làm việc của bạn.
 
-3. **Aspose.Cells xử lý các tệp Excel lớn hiệu quả như thế nào?**
-   - Bằng cách sử dụng các kỹ thuật tiết kiệm bộ nhớ và cho phép xử lý theo từng phần để quản lý việc sử dụng tài nguyên một cách hiệu quả.
+**Aspose.Cells xử lý các tệp Excel lớn hiệu quả như thế nào?**  
+Bằng cách sử dụng các kỹ thuật tiết kiệm bộ nhớ và cho phép xử lý theo từng phần để quản lý việc sử dụng tài nguyên một cách hiệu quả.
 
-4. **Aspose.Cells có tương thích với tất cả các phiên bản .NET không?**
-   - Có, nó hỗ trợ nhiều phiên bản .NET Framework và Core.
+**Aspose.Cells có tương thích với tất cả các phiên bản .NET không?**  
+Có, nó hỗ trợ nhiều phiên bản .NET Framework và Core.
 
-5. **Tôi có thể tìm thêm tài nguyên về Aspose.Cells cho .NET ở đâu?**
-   - Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/cells/net/) và khám phá các diễn đàn cộng đồng để được hướng dẫn thêm.
+**Tôi có thể tìm thêm tài nguyên về Aspose.Cells cho .NET ở đâu?**  
+Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/cells/net/) và khám phá các diễn đàn cộng đồng để được hướng dẫn thêm.
 
 ## Tài nguyên
 

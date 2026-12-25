@@ -143,16 +143,21 @@ Seguindo este guia, você aprendeu a utilizar o Aspose.Cells para .NET para auto
 Experimente implementar essas técnicas hoje mesmo e experimente o poder do processamento automatizado do Excel em primeira mão!
 
 ## Seção de perguntas frequentes
-1. **O que é Aspose.Cells para .NET?**
-   - Uma biblioteca poderosa que permite que você trabalhe com arquivos do Excel programaticamente em um ambiente .NET.
-2. **Como instalo o Aspose.Cells para .NET?**
-   - Use o .NET CLI ou o Gerenciador de Pacotes NuGet, conforme detalhado acima.
-3. **Posso encontrar fórmulas usando Aspose.Cells?**
-   - Sim, você pode configurar opções de pesquisa para localizar fórmulas específicas em seus arquivos do Excel.
-4. **Quais são alguns problemas comuns de desempenho com grandes conjuntos de dados?**
-   - Pesquisar em grandes intervalos e gerenciamento de memória ineficiente pode tornar o tempo de processamento mais lento.
-5. **Como faço para comprar uma licença para o Aspose.Cells?**
-   - Visite o [Aspose Compra](https://purchase.aspose.com/buy) página para saber mais sobre as opções de licenciamento.
+
+**O que é Aspose.Cells para .NET?**  
+Uma biblioteca poderosa que permite que você trabalhe com arquivos do Excel programaticamente em um ambiente .NET.
+
+**Como instalo o Aspose.Cells para .NET?**  
+Use o .NET CLI ou o Gerenciador de Pacotes NuGet, conforme detalhado acima.
+
+**Posso encontrar fórmulas usando Aspose.Cells?**  
+Sim, você pode configurar opções de pesquisa para localizar fórmulas específicas em seus arquivos do Excel.
+
+**Quais são alguns problemas comuns de desempenho com grandes conjuntos de dados?**  
+Pesquisar em grandes intervalos e gerenciamento de memória ineficiente pode tornar o tempo de processamento mais lento.
+
+**Como faço para comprar uma licença para o Aspose.Cells?**  
+Visite o [Aspose Compra](https://purchase.aspose.com/buy) página para saber mais sobre as opções de licenciamento.
 
 ## Recursos
 - **Documentação:** Explore guias detalhados em [Documentação Aspose](https://reference.aspose.com/cells/net/).

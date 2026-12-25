@@ -140,20 +140,20 @@ A következő lépések közé tartozik az Aspose.Cells további funkcióinak fe
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells .NET-hez?**  
-   Egy olyan függvénytár, amely lehetővé teszi a fejlesztők számára, hogy programozottan hozzanak létre, szerkesszenek és konvertáljanak Excel-fájlokat .NET-alkalmazásokban.
+**Mi az Aspose.Cells .NET-hez?**  
+Egy olyan függvénytár, amely lehetővé teszi a fejlesztők számára, hogy programozottan hozzanak létre, szerkesszenek és konvertáljanak Excel-fájlokat .NET-alkalmazásokban.
 
-2. **Használhatom az Aspose.Cells-t ASP.NET projektekkel?**  
-   Igen, zökkenőmentesen integrálható webalapú .NET alkalmazásokkal.
+**Használhatom az Aspose.Cells-t ASP.NET projektekkel?**  
+Igen, zökkenőmentesen integrálható webalapú .NET alkalmazásokkal.
 
-3. **Hogyan javítják az elnevezett tartományok az adatkezelést?**  
-   Lehetővé teszik, hogy név szerint hivatkozzunk adott cellákra vagy cellatartományokra, így a képletek könnyebben olvashatók és kezelhetők.
+**Hogyan javítják az elnevezett tartományok az adatkezelést?**  
+Lehetővé teszik, hogy név szerint hivatkozzunk adott cellákra vagy cellatartományokra, így a képletek könnyebben olvashatók és kezelhetők.
 
-4. **Milyen előnyei vannak az összetett képletek használatának az Excel-munkafüzetekben?**  
-   Az összetett képletek fejlett számításokat és automatizálást tesznek lehetővé a táblázatokban, csökkentve a manuális hibákat és növelve a hatékonyságot.
+**Milyen előnyei vannak az összetett képletek használatának az Excel-munkafüzetekben?**  
+Az összetett képletek fejlett számításokat és automatizálást tesznek lehetővé a táblázatokban, csökkentve a manuális hibákat és növelve a hatékonyságot.
 
-5. **Hol találok további információt az Aspose.Cells for .NET-ről?**  
-   Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/net/) részletes útmutatókért és forrásokért.
+**Hol találok további információt az Aspose.Cells for .NET-ről?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/net/) részletes útmutatókért és forrásokért.
 
 ## Erőforrás
 

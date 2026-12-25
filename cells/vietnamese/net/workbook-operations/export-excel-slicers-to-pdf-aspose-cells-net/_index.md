@@ -76,16 +76,22 @@ Trong hướng dẫn này, chúng tôi đã đề cập đến các bước thi�
 - Thử nghiệm với các định dạng tệp khác nhau được Aspose.Cells hỗ trợ.
 Sẵn sàng triển khai chưa? Hãy thử giải pháp ngay hôm nay và xem nó có thể nâng cao năng suất của bạn như thế nào!
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể sử dụng Aspose.Cells miễn phí không?**
-   - Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí. Đối với các tính năng mở rộng, hãy cân nhắc mua hoặc lấy giấy phép tạm thời.
-2. **Aspose.Cells có tương thích với tất cả các phiên bản Excel không?**
-   - Aspose.Cells hỗ trợ nhiều định dạng Excel, bao gồm .xlsx và các phiên bản cũ hơn như .xls.
-3. **Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả?**
-   - Tối ưu hóa việc xử lý tệp bằng cách sử dụng đường dẫn thư mục hiệu quả và quản lý việc sử dụng bộ nhớ một cách hợp lý.
-4. **Tôi có thể tùy chỉnh tệp PDF đã xuất không?**
-   - Trong khi hướng dẫn này tập trung vào việc xuất trực tiếp, Aspose.Cells cung cấp các tùy chọn tùy chỉnh thông qua API mở rộng của nó.
-5. **Tôi có thể tìm thêm tài nguyên cho Aspose.Cells ở đâu?**
-   - Khám phá [Tài liệu của Aspose](https://reference.aspose.com/cells/net/) và diễn đàn hỗ trợ để được hướng dẫn chi tiết.
+
+**Tôi có thể sử dụng Aspose.Cells miễn phí không?**  
+Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí. Đối với các tính năng mở rộng, hãy cân nhắc mua hoặc lấy giấy phép tạm thời.
+
+**Aspose.Cells có tương thích với tất cả các phiên bản Excel không?**  
+Aspose.Cells hỗ trợ nhiều định dạng Excel, bao gồm .xlsx và các phiên bản cũ hơn như .xls.
+
+**Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả?**  
+Tối ưu hóa việc xử lý tệp bằng cách sử dụng đường dẫn thư mục hiệu quả và quản lý việc sử dụng bộ nhớ một cách hợp lý.
+
+**Tôi có thể tùy chỉnh tệp PDF đã xuất không?**  
+Trong khi hướng dẫn này tập trung vào việc xuất trực tiếp, Aspose.Cells cung cấp các tùy chọn tùy chỉnh thông qua API mở rộng của nó.
+
+**Tôi có thể tìm thêm tài nguyên cho Aspose.Cells ở đâu?**  
+Khám phá [Tài liệu của Aspose](https://reference.aspose.com/cells/net/) và diễn đàn hỗ trợ để được hướng dẫn chi tiết.
+
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Aspose.Cells .NET](https://reference.aspose.com/cells/net/)
 - **Tải về**: [Aspose.Cells phát hành](https://releases.aspose.com/cells/net/)

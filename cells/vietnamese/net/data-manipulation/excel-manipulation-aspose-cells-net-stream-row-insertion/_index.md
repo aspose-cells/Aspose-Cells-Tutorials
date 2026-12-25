@@ -183,16 +183,20 @@ Hãy thử áp dụng các giải pháp này vào dự án của bạn và xem s
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Cells là gì?**
-   - Một thư viện mạnh mẽ để thao tác với tệp Excel trong các ứng dụng .NET, cho phép thực hiện các thao tác phức tạp một cách dễ dàng.
-2. **Làm thế nào để bắt đầu sử dụng Aspose.Cells?**
-   - Cài đặt qua NuGet và làm theo hướng dẫn thiết lập chi tiết của chúng tôi.
-3. **Tôi có thể sử dụng Aspose.Cells miễn phí không?**
-   - Có, có phiên bản dùng thử. Để có quyền truy cập đầy đủ, hãy cân nhắc mua hoặc xin giấy phép tạm thời.
-4. **Những lợi ích chính của việc sử dụng Aspose.Cells là gì?**
-   - Nó cung cấp khả năng thao tác Excel toàn diện với hiệu suất và độ tin cậy cao.
-5. **Có hạn chế nào về định dạng tập tin không?**
-   - Hỗ trợ nhiều định dạng Excel, bao gồm XLS, XLSX và CSV, cùng nhiều định dạng khác.
+**Aspose.Cells là gì?**  
+Một thư viện mạnh mẽ để thao tác với tệp Excel trong các ứng dụng .NET, cho phép thực hiện các thao tác phức tạp một cách dễ dàng.
+
+**Làm thế nào để bắt đầu sử dụng Aspose.Cells?**  
+Cài đặt qua NuGet và làm theo hướng dẫn thiết lập chi tiết của chúng tôi.
+
+**Tôi có thể sử dụng Aspose.Cells miễn phí không?**  
+Có, có phiên bản dùng thử. Để có quyền truy cập đầy đủ, hãy cân nhắc mua hoặc xin giấy phép tạm thời.
+
+**Những lợi ích chính của việc sử dụng Aspose.Cells là gì?**  
+Nó cung cấp khả năng thao tác Excel toàn diện với hiệu suất và độ tin cậy cao.
+
+**Có hạn chế nào về định dạng tập tin không?**  
+Hỗ trợ nhiều định dạng Excel, bao gồm XLS, XLSX và CSV, cùng nhiều định dạng khác.
 
 ## Tài nguyên
 

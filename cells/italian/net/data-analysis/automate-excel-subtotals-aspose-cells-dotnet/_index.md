@@ -140,20 +140,20 @@ Prova a implementare questa soluzione oggi stesso e scopri quanto tempo puoi ris
 
 ## Sezione FAQ (H2)
 
-1. **Come posso gestire file Excel di grandi dimensioni con Aspose.Cells?** 
-   Si consiglia di adottare pratiche che consentano di utilizzare in modo efficiente la memoria, come lo streaming dei dati o l'ottimizzazione dei modelli di accesso alle celle.
-   
-2. **Posso utilizzare Aspose.Cells per .NET senza acquistare una licenza?**
-   Sì, puoi iniziare con una prova gratuita e in seguito ottenere una licenza temporanea o completa, a seconda delle tue esigenze.
+**Come posso gestire file Excel di grandi dimensioni con Aspose.Cells?**  
+Si consiglia di adottare pratiche che consentano di utilizzare in modo efficiente la memoria, come lo streaming dei dati o l'ottimizzazione dei modelli di accesso alle celle.
 
-3. **Quali sono gli errori più comuni quando si applicano i subtotali?**
-   Assicurati il tuo `CellArea` è definito correttamente per evitare eccezioni fuori limite.
+**Posso utilizzare Aspose.Cells per .NET senza acquistare una licenza?**  
+Sì, puoi iniziare con una prova gratuita e in seguito ottenere una licenza temporanea o completa, a seconda delle tue esigenze.
 
-4. **Aspose.Cells è compatibile con tutte le versioni di Excel?**
-   Sì, supporta vari formati, tra cui XLS, XLSX e CSV.
+**Quali sono gli errori più comuni quando si applicano i subtotali?**  
+Assicurati il tuo `CellArea` è definito correttamente per evitare eccezioni fuori limite.
 
-5. **Come posso dare il mio contributo alla community Aspose o ricevere supporto?**
-   Visita [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9) per ricevere assistenza o condividere le tue opinioni con altri utenti.
+**Aspose.Cells è compatibile con tutte le versioni di Excel?**  
+Sì, supporta vari formati, tra cui XLS, XLSX e CSV.
+
+**Come posso dare il mio contributo alla community Aspose o ricevere supporto?**  
+Visita [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9) per ricevere assistenza o condividere le tue opinioni con altri utenti.
 
 ## Risorse
 

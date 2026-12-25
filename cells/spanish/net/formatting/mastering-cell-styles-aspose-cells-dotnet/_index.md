@@ -155,20 +155,20 @@ Los próximos pasos podrían incluir explorar opciones de formato condicional o 
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cuál es el uso principal de Aspose.Cells para .NET?**
-   - Se utiliza para manipular archivos de Excel mediante programación y ofrece una amplia gama de funcionalidades, incluidas lectura, escritura y estilo de celdas.
-   
-2. **¿Puedo aplicar estilos a columnas o filas enteras usando Aspose.Cells?**
-   - Sí, puede ampliar la lógica de aplicación de estilo desde celdas individuales a rangos que abarquen filas o columnas completas.
+**¿Cuál es el uso principal de Aspose.Cells para .NET?**  
+Se utiliza para manipular archivos de Excel mediante programación y ofrece una amplia gama de funcionalidades, incluidas lectura, escritura y estilo de celdas.
 
-3. **¿Es posible guardar archivos en formatos distintos de Excel 97-2003?**
-   - ¡Por supuesto! Aspose.Cells admite varios formatos de archivo, incluidos XLSX y PDF.
+**¿Puedo aplicar estilos a columnas o filas enteras usando Aspose.Cells?**  
+Sí, puede ampliar la lógica de aplicación de estilo desde celdas individuales a rangos que abarquen filas o columnas completas.
 
-4. **¿Cómo puedo manejar grandes conjuntos de datos de manera eficiente con Aspose.Cells?**
-   - Utilice las API de transmisión proporcionadas por Aspose para manejar grandes conjuntos de datos sin consumir memoria excesiva.
+**¿Es posible guardar archivos en formatos distintos de Excel 97-2003?**  
+¡Por supuesto! Aspose.Cells admite varios formatos de archivo, incluidos XLSX y PDF.
 
-5. **¿Puedo aplicar formato condicional usando Aspose.Cells?**
-   - Sí, la biblioteca admite la configuración de estilos basados en reglas para mejorar la legibilidad de los informes y la extracción de información.
+**¿Cómo puedo manejar grandes conjuntos de datos de manera eficiente con Aspose.Cells?**  
+Utilice las API de transmisión proporcionadas por Aspose para manejar grandes conjuntos de datos sin consumir memoria excesiva.
+
+**¿Puedo aplicar formato condicional usando Aspose.Cells?**  
+Sí, la biblioteca admite la configuración de estilos basados en reglas para mejorar la legibilidad de los informes y la extracción de información.
 
 ## Recursos
 

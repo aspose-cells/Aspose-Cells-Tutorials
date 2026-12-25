@@ -144,16 +144,20 @@ Nauczyłeś się, jak skutecznie znaleźć nazwę elementu głównego mapy XML p
 
 ## Sekcja FAQ
 
-1. **Do czego przede wszystkim służy wyszukiwanie nazwy głównego elementu mapy XML?**
-   - Pomaga identyfikować węzeł główny i pracować z nim, ułatwiając integrację danych i zadania związane z przetwarzaniem danych.
-2. **Czy mogę wyodrębnić wiele map XML z jednego pliku Excel?**
-   - Tak, możesz to powtórzyć `workbook.Worksheets.XmlMaps` aby uzyskać dostęp do wszystkich dostępnych map.
-3. **Czy Aspose.Cells dla .NET jest kompatybilny tylko ze środowiskiem Windows?**
-   - Nie, obsługuje tworzenie oprogramowania międzyplatformowego z wykorzystaniem .NET Core, dzięki czemu działa także na systemach Linux i macOS.
-4. **Jak obsługiwać duże pliki Excela bez spadku wydajności?**
-   - Wdróż najlepsze praktyki zarządzania pamięcią i rozważ przetwarzanie danych w mniejszych partiach.
-5. **Gdzie mogę uzyskać pomoc, jeśli napotkam problemy?**
-   - Aspose'a [Forum wsparcia](https://forum.aspose.com/c/cells/9) jest doskonałym źródłem porad i pomocy w rozwiązywaniu problemów.
+**Do czego przede wszystkim służy wyszukiwanie nazwy głównego elementu mapy XML?**  
+Pomaga identyfikować węzeł główny i pracować z nim, ułatwiając integrację danych i zadania związane z przetwarzaniem danych.
+
+**Czy mogę wyodrębnić wiele map XML z jednego pliku Excel?**  
+Tak, możesz to powtórzyć `workbook.Worksheets.XmlMaps` aby uzyskać dostęp do wszystkich dostępnych map.
+
+**Czy Aspose.Cells dla .NET jest kompatybilny tylko ze środowiskiem Windows?**  
+Nie, obsługuje tworzenie oprogramowania międzyplatformowego z wykorzystaniem .NET Core, dzięki czemu działa także na systemach Linux i macOS.
+
+**Jak obsługiwać duże pliki Excela bez spadku wydajności?**  
+Wdróż najlepsze praktyki zarządzania pamięcią i rozważ przetwarzanie danych w mniejszych partiach.
+
+**Gdzie mogę uzyskać pomoc, jeśli napotkam problemy?**  
+Aspose'a [Forum wsparcia](https://forum.aspose.com/c/cells/9) jest doskonałym źródłem porad i pomocy w rozwiązywaniu problemów.
 
 ## Zasoby
 - **Dokumentacja**:Przeglądaj szczegółowe przewodniki na [Dokumentacja Aspose](https://reference.aspose.com/cells/net/)

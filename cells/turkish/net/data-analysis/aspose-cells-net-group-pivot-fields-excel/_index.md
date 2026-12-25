@@ -151,20 +151,20 @@ Bir sonraki adımı atmaya hazır mısınız? Aspose.Cells'in daha fazla özelli
 
 ## SSS Bölümü
 
-1. **Aspose.Cells for .NET'i nasıl kurarım?**
-   - Kurulum bölümünde özetlendiği gibi NuGet paket yöneticisini veya .NET CLI komutlarını kullanın.
+**Aspose.Cells for .NET'i nasıl kurarım?**  
+Kurulum bölümünde özetlendiği gibi NuGet paket yöneticisini veya .NET CLI komutlarını kullanın.
 
-2. **Aspose.Cells kullanarak alanları özel dönemlere göre gruplayabilir miyim?**
-   - Evet, herhangi bir zaman aralığını ayarlayarak belirtin `DateTime` aralık ve gruplama türü listesi.
+**Aspose.Cells kullanarak alanları özel dönemlere göre gruplayabilir miyim?**  
+Evet, herhangi bir zaman aralığını ayarlayarak belirtin `DateTime` aralık ve gruplama türü listesi.
 
-3. **Pivot tablom düzgün bir şekilde yenilenmiyorsa ne yapmalıyım?**
-   - Emin olun ki `RefreshDataFlag` Veriler yenilenmeden ve daha sonra yeniden hesaplanmadan önce true olarak ayarlanır.
+**Pivot tablom düzgün bir şekilde yenilenmiyorsa ne yapmalıyım?**  
+Emin olun ki `RefreshDataFlag` Veriler yenilenmeden ve daha sonra yeniden hesaplanmadan önce true olarak ayarlanır.
 
-4. **Bunu toplu işlem senaryolarında uygulamanın bir yolu var mı?**
-   - Aynı uygulama mantığı içerisinde birden fazla Excel dosyasını veya çalışma sayfasını yinelemeli olarak işleyin.
+**Bunu toplu işlem senaryolarında uygulamanın bir yolu var mı?**  
+Aynı uygulama mantığı içerisinde birden fazla Excel dosyasını veya çalışma sayfasını yinelemeli olarak işleyin.
 
-5. **Sorun yaşarsam nereden destek alabilirim?**
-   - Karşılaştığınız herhangi bir teknik sorunla ilgili yardım almak için Aspose'un resmi destek forumunu ziyaret edin.
+**Sorun yaşarsam nereden destek alabilirim?**  
+Karşılaştığınız herhangi bir teknik sorunla ilgili yardım almak için Aspose'un resmi destek forumunu ziyaret edin.
 
 ## Kaynaklar
 

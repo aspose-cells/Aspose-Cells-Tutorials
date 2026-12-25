@@ -119,20 +119,22 @@ Most már megtanultad, hogyan konvertálhatsz egy Excel-munkalapot TIFF-képpé 
 
 Próbáld meg megvalósítani ezt a megoldást a következő projektedben, hogy lásd, hogyan javítja az adatmegosztást és -megjelenítést!
 ## GYIK szekció
-1. **Hogyan konvertálhatok Excel fájlokat TIFF-től eltérő formátumba?**
-   - Beállíthatja a `ImageType` tulajdona `ImageOrPrintOptions` különféle támogatott típusokra, például JPEG-re vagy PNG-re.
 
-2. **Mi van, ha a kimeneti képem nem jó minőségű?**
-   - Győződjön meg arról, hogy a felbontási beállítások megfelelően vannak konfigurálva, jellemzően 300 DPI a kiváló minőségű képekhez.
+**Hogyan konvertálhatok Excel fájlokat TIFF-től eltérő formátumba?**  
+Beállíthatja a `ImageType` tulajdona `ImageOrPrintOptions` különféle támogatott típusokra, például JPEG-re vagy PNG-re.
 
-3. **Használhatom az Aspose.Cells-t licenc nélkül?**
-   - Igen, de olyan korlátozásokkal, mint a vízjel a kimeneten és a használati korlátozások.
+**Mi van, ha a kimeneti képem nem jó minőségű?**  
+Győződjön meg arról, hogy a felbontási beállítások megfelelően vannak konfigurálva, jellemzően 300 DPI a kiváló minőségű képekhez.
 
-4. **Lehetséges csak bizonyos cellákat vagy tartományokat konvertálni egy Excel táblázatban?**
-   - Bár bizonyos cellatartományok közvetlen konvertálása nem támogatott, a renderelés előtt ennek megfelelően módosíthatja a munkalapot.
+**Használhatom az Aspose.Cells-t licenc nélkül?**  
+Igen, de olyan korlátozásokkal, mint a vízjel a kimeneten és a használati korlátozások.
 
-5. **Hogyan kezelhetek nagyméretű Excel fájlokat hatékonyan az Aspose.Cells segítségével?**
-   - Fontold meg a memóriahasználat optimalizálását az adatok darabokban történő feldolgozásával és az Aspose.Cells teljesítménybeállításainak kihasználásával.
+**Lehetséges csak bizonyos cellákat vagy tartományokat konvertálni egy Excel táblázatban?**  
+Bár bizonyos cellatartományok közvetlen konvertálása nem támogatott, a renderelés előtt ennek megfelelően módosíthatja a munkalapot.
+
+**Hogyan kezelhetek nagyméretű Excel fájlokat hatékonyan az Aspose.Cells segítségével?**  
+Fontold meg a memóriahasználat optimalizálását az adatok darabokban történő feldolgozásával és az Aspose.Cells teljesítménybeállításainak kihasználásával.
+
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)
 - [Aspose.Cells letöltése .NET-hez](https://releases.aspose.com/cells/net/)

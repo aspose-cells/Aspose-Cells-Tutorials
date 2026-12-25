@@ -191,20 +191,20 @@ Siap untuk mengembangkan keterampilan Anda lebih jauh? Cobalah menerapkan teknik
 
 ## GYIK szekció
 
-1. **Bisakah saya menyajikan beberapa lembar menjadi satu gambar?**
-   - Igen, beállíthatja a `SheetRender` objek untuk menggabungkan beberapa lembar jika diperlukan.
+**Bisakah saya menyajikan beberapa lembar menjadi satu gambar?**  
+Igen, beállíthatja a `SheetRender` objek untuk menggabungkan beberapa lembar jika diperlukan.
 
-2. **Hogyan kezeljem a nagy Excel fájlokat?**
-   - Gunakan praktik manajemen memori yang efisien dan pertimbangkan untuk memecah file besar menjadi bagian-bagian yang lebih kecil untuk diproses.
+**Hogyan kezeljem a nagy Excel fájlokat?**  
+Gunakan praktik manajemen memori yang efisien dan pertimbangkan untuk memecah file besar menjadi bagian-bagian yang lebih kecil untuk diproses.
 
-3. **Ingyenesen használható az Aspose.Cells?**
-   - Versi uji coba tersedia, tetapi lisensi diperlukan untuk fungsionalitas penuh tanpa batasan.
+**Ingyenesen használható az Aspose.Cells?**  
+Versi uji coba tersedia, tetapi lisensi diperlukan untuk fungsionalitas penuh tanpa batasan.
 
-4. **Apa saja format gambar yang didukung?**
-   - Aspose.Cells mendukung berbagai format seperti PNG, JPEG, dan BMP.
+**Apa saja format gambar yang didukung?**  
+Aspose.Cells mendukung berbagai format seperti PNG, JPEG, dan BMP.
 
-5. **Bagaimana cara mengatasi kesalahan rendering?**
-   - Periksa opsi konfigurasi Anda dan pastikan jalur berkas Excel sudah benar. Konsultasikan forum dukungan Aspose jika masalah masih berlanjut.
+**Bagaimana cara mengatasi kesalahan rendering?**  
+Periksa opsi konfigurasi Anda dan pastikan jalur berkas Excel sudah benar. Konsultasikan forum dukungan Aspose jika masalah masih berlanjut.
 
 ## Erőforrás
 - Dokumentáció: [Referensi Java Aspose.Cells](https://reference.aspose.com/cells/java/)

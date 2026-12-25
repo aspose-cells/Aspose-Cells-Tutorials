@@ -146,16 +146,21 @@ När du arbetar med stora datamängder eller många filer, överväg dessa bäst
 Du har nu bemästrat hur du styr rullningslistens synlighet i Excel med hjälp av Aspose.Cells för .NET. Dessa tekniker förbättrar användbarheten i dina Excel-filer samtidigt som de optimerar resurshanteringen under filoperationer. Försök att integrera dessa funktioner i dina projekt eller utforska ytterligare funktioner som erbjuds av Aspose.Cells. Experimentera och anpassa kodavsnitten som tillhandahålls här för att passa dina behov!
 
 ## FAQ-sektion
-1. **Hur får jag en licens för Aspose.Cells?**
-   - Besök [Asposes köpsida](https://purchase.aspose.com/buy) för alternativ för att förvärva licenser.
-2. **Kan jag dölja rullningslister i Excel-filer utan att spara dem?**
-   - Ja, men ändringarna sparas inte på disken.
-3. **Vilka är fördelarna med att använda Aspose.Cells jämfört med andra bibliotek?**
-   - Den erbjuder omfattande funktioner och kräver inte installationer av Microsoft Office.
-4. **Är det möjligt att automatisera bearbetning av Excel-filer med Aspose.Cells?**
-   - Absolut! Dess robusta API stöder automatisering för olika uppgifter.
-5. **Hur hanterar jag resurser effektivt när jag arbetar med stora filer?**
-   - Använda `using` uttalanden för strömmar och stäng dem så snart operationerna är slutförda.
+
+**Hur får jag en licens för Aspose.Cells?**  
+Besök [Asposes köpsida](https://purchase.aspose.com/buy) för alternativ för att förvärva licenser.
+
+**Kan jag dölja rullningslister i Excel-filer utan att spara dem?**  
+Ja, men ändringarna sparas inte på disken.
+
+**Vilka är fördelarna med att använda Aspose.Cells jämfört med andra bibliotek?**  
+Den erbjuder omfattande funktioner och kräver inte installationer av Microsoft Office.
+
+**Är det möjligt att automatisera bearbetning av Excel-filer med Aspose.Cells?**  
+Absolut! Dess robusta API stöder automatisering för olika uppgifter.
+
+**Hur hanterar jag resurser effektivt när jag arbetar med stora filer?**  
+Använda `using` uttalanden för strömmar och stäng dem så snart operationerna är slutförda.
 
 ## Resurser
 - [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/)

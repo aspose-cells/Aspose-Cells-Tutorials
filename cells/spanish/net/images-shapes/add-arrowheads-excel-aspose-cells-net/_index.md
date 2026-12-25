@@ -163,20 +163,20 @@ Incorporar puntas de flecha en archivos de Excel con Aspose.Cells para .NET es u
 
 ## Sección de preguntas frecuentes
 
-1. **¿Puedo cambiar el color de las puntas de flecha?**
-   - Sí, puedes personalizar los colores de las líneas y las puntas de flecha configurando `SolidFill.Color`.
+**¿Puedo cambiar el color de las puntas de flecha?**  
+Sí, puedes personalizar los colores de las líneas y las puntas de flecha configurando `SolidFill.Color`.
 
-2. **¿Cómo agrego varias líneas con diferentes puntas de flecha?**
-   - Agregue cada línea usando el `worksheet.Shapes.AddLine` método, configurando puntas de flecha individualmente.
+**¿Cómo agrego varias líneas con diferentes puntas de flecha?**  
+Agregue cada línea usando el `worksheet.Shapes.AddLine` método, configurando puntas de flecha individualmente.
 
-3. **¿Cuáles son las mejores prácticas para la gestión de memoria en .NET cuando se utiliza Aspose.Cells?**
-   - Deseche objetos y utilice operaciones de archivos eficientes para minimizar el uso de recursos.
+**¿Cuáles son las mejores prácticas para la gestión de memoria en .NET cuando se utiliza Aspose.Cells?**  
+Deseche objetos y utilice operaciones de archivos eficientes para minimizar el uso de recursos.
 
-4. **¿Es posible agregar otras formas junto con las líneas?**
-   - ¡Por supuesto! Aspose.Cells admite una amplia gama de formas, como rectángulos, elipses, etc.
+**¿Es posible agregar otras formas junto con las líneas?**  
+¡Por supuesto! Aspose.Cells admite una amplia gama de formas, como rectángulos, elipses, etc.
 
-5. **¿Cómo puedo obtener una licencia temporal para fines de evaluación?**
-   - Visita el [Sitio de Aspose](https://purchase.aspose.com/temporary-license/) para solicitar una licencia temporal.
+**¿Cómo puedo obtener una licencia temporal para fines de evaluación?**  
+Visita el [Sitio de Aspose](https://purchase.aspose.com/temporary-license/) para solicitar una licencia temporal.
 
 ## Recursos
 

@@ -148,20 +148,20 @@ Seguir esta guía le permitirá comprobar las firmas VBA en archivos de Excel y 
 
 ## Sección de preguntas frecuentes (H2)
 
-1. **¿Cuál es el beneficio de utilizar Aspose.Cells para modificar el código VBA?**
-   - Proporciona un enfoque programático y continuo para gestionar archivos de Excel, ideal para tareas de automatización a gran escala.
+**¿Cuál es el beneficio de utilizar Aspose.Cells para modificar el código VBA?**  
+Proporciona un enfoque programático y continuo para gestionar archivos de Excel, ideal para tareas de automatización a gran escala.
 
-2. **¿Puedo modificar varios módulos a la vez con Aspose.Cells?**
-   - Sí, puedes iterar y modificar cada módulo según sea necesario dentro de tu proyecto.
+**¿Puedo modificar varios módulos a la vez con Aspose.Cells?**  
+Sí, puedes iterar y modificar cada módulo según sea necesario dentro de tu proyecto.
 
-3. **¿Cuáles son los problemas comunes al comprobar las firmas de VBA?**
-   - Asegúrese de que el libro de trabajo no esté dañado y que contenga un proyecto VBA válido para comenzar.
+**¿Cuáles son los problemas comunes al comprobar las firmas de VBA?**  
+Asegúrese de que el libro de trabajo no esté dañado y que contenga un proyecto VBA válido para comenzar.
 
-4. **¿Cómo maneja Aspose.Cells archivos grandes de Excel?**
-   - Ofrece técnicas eficientes de gestión de memoria para manejar conjuntos de datos más grandes sin una degradación significativa del rendimiento.
+**¿Cómo maneja Aspose.Cells archivos grandes de Excel?**  
+Ofrece técnicas eficientes de gestión de memoria para manejar conjuntos de datos más grandes sin una degradación significativa del rendimiento.
 
-5. **¿Hay soporte para idiomas distintos del inglés en Aspose.Cells?**
-   - Sí, Aspose.Cells admite varios idiomas y puede administrar formatos de datos internacionalizados.
+**¿Hay soporte para idiomas distintos del inglés en Aspose.Cells?**  
+Sí, Aspose.Cells admite varios idiomas y puede administrar formatos de datos internacionalizados.
 
 ## Recursos
 

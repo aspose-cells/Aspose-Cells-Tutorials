@@ -120,16 +120,21 @@ Ezzel az oktatóanyaggal megtanultad, hogyan állíthatod be és használhatod a
 - Fedezd fel az Aspose.Cells egyéb funkcióit, például a formázást vagy a diagramkezelést.
 
 ## GYIK szekció
-1. **Mi az a figyelmeztető visszahívás az Aspose.Cells-ben?**
-   - Ez egy mechanizmus az Excel-fájl betöltése során fellépő figyelmeztetések észlelésére és kezelésére.
-2. **Használhatom az Aspose.Cells-t Java-ban anélkül, hogy azonnal licencet vásárolnék?**
-   - Igen, ingyenes próbaverzióval is elkezdheted.
-3. **Hogyan állíthatom be a betöltési beállításokat a projektemben?**
-   - Használat `LoadOptions` és a munkafüzet betöltése előtt állítsa be a kívánt konfigurációkat.
-4. **Milyen gyakori figyelmeztetéseket észlel a figyelmeztető visszahívás?**
-   - Ismétlődő definiált nevek, helytelen adatformátumok stb.
-5. **Az Aspose.Cells kompatibilis az összes Java IDE-vel?**
-   - Igen, zökkenőmentesen integrálható a legtöbb népszerű Java fejlesztői környezettel, mint például az IntelliJ IDEA és az Eclipse.
+
+**Mi az a figyelmeztető visszahívás az Aspose.Cells-ben?**  
+Ez egy mechanizmus az Excel-fájl betöltése során fellépő figyelmeztetések észlelésére és kezelésére.
+
+**Használhatom az Aspose.Cells-t Java-ban anélkül, hogy azonnal licencet vásárolnék?**  
+Igen, ingyenes próbaverzióval is elkezdheted.
+
+**Hogyan állíthatom be a betöltési beállításokat a projektemben?**  
+Használat `LoadOptions` és a munkafüzet betöltése előtt állítsa be a kívánt konfigurációkat.
+
+**Milyen gyakori figyelmeztetéseket észlel a figyelmeztető visszahívás?**  
+Ismétlődő definiált nevek, helytelen adatformátumok stb.
+
+**Az Aspose.Cells kompatibilis az összes Java IDE-vel?**  
+Igen, zökkenőmentesen integrálható a legtöbb népszerű Java fejlesztői környezettel, mint például az IntelliJ IDEA és az Eclipse.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells Java-referenciához](https://reference.aspose.com/cells/java/)

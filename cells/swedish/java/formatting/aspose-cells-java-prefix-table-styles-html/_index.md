@@ -155,16 +155,21 @@ Den här handledningen visade hur man använder Aspose.Cells för Java för att 
 - Utforska ytterligare Aspose.Cells-funktioner för att ytterligare anpassa utdata.
 
 ## FAQ-sektion
-1. **Vad är Aspose.Cells för Java?** 
-   Ett bibliotek som gör det möjligt för utvecklare att hantera och konvertera Excel-filer i Java-applikationer.
-2. **Hur lägger jag till fler stilar i mina celler?**
-   Använd `Style` klass för att justera formateringsalternativ som teckenstorlek, bakgrundsfärg, ramar etc.
-3. **Kan jag använda olika CSS-ID:n för varje tabell i en arbetsbok?**
-   Ja, ange unika CSS-ID:n med `setTableCssId` för enskilda ark eller tabeller efter behov.
-4. **Vad händer om mitt Java-projekt inte använder Maven eller Gradle?**
-   Ladda ner JAR-filerna direkt från Aspose [nedladdningssida](https://releases.aspose.com/cells/java/) och inkludera dem i din projektbyggnadsväg.
-5. **Hur hanterar jag stora Excel-filer effektivt?**
-   Optimera genom att använda strömmar, bearbeta data i bitar eller utnyttja parallell bearbetning där det är möjligt.
+
+**Vad är Aspose.Cells för Java?**  
+Ett bibliotek som gör det möjligt för utvecklare att hantera och konvertera Excel-filer i Java-applikationer.
+
+**Hur lägger jag till fler stilar i mina celler?**  
+Använd `Style` klass för att justera formateringsalternativ som teckenstorlek, bakgrundsfärg, ramar etc.
+
+**Kan jag använda olika CSS-ID:n för varje tabell i en arbetsbok?**  
+Ja, ange unika CSS-ID:n med `setTableCssId` för enskilda ark eller tabeller efter behov.
+
+**Vad händer om mitt Java-projekt inte använder Maven eller Gradle?**  
+Ladda ner JAR-filerna direkt från Aspose [nedladdningssida](https://releases.aspose.com/cells/java/) och inkludera dem i din projektbyggnadsväg.
+
+**Hur hanterar jag stora Excel-filer effektivt?**  
+Optimera genom att använda strömmar, bearbeta data i bitar eller utnyttja parallell bearbetning där det är möjligt.
 
 ## Resurser
 - **Dokumentation:** [Aspose.Cells Java-referens](https://reference.aspose.com/cells/java/)

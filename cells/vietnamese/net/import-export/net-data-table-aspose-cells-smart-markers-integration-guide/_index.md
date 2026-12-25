@@ -153,16 +153,21 @@ Hướng dẫn này trình bày cách tạo và điền dữ liệu vào DataTab
 Để khám phá sâu hơn, hãy cân nhắc thử nghiệm các mẫu phức tạp hơn hoặc tích hợp các tính năng bổ sung do Aspose.Cells cung cấp, cho phép bạn tùy chỉnh các giải pháp phù hợp với nhu cầu kinh doanh cụ thể.
 
 ## Phần Câu hỏi thường gặp
-1. **Smart Marker là gì?**
-   - Một chỗ giữ chỗ trong mẫu Excel được tự động điền dữ liệu bằng Aspose.Cells.
-2. **Làm thế nào để xử lý các tập dữ liệu lớn bằng DataTables và Aspose.Cells?**
-   - Sử dụng các biện pháp quản lý bộ nhớ như loại bỏ các đối tượng và cân nhắc xử lý hàng loạt để đạt hiệu quả.
-3. **Tôi có thể sử dụng Aspose.Cells mà không cần giấy phép không?**
-   - Có, nhưng nó chạy ở chế độ đánh giá với những hạn chế. Hãy cân nhắc mua giấy phép tạm thời hoặc đầy đủ để có đầy đủ chức năng.
-4. **Lợi ích của việc sử dụng Smart Markers so với việc nhập dữ liệu thủ công là gì?**
-   - Tiết kiệm thời gian và giảm lỗi bằng cách tự động điền dữ liệu dựa trên mẫu.
-5. **Làm thế nào để tích hợp Aspose.Cells vào các ứng dụng .NET hiện có?**
-   - Cài đặt thông qua NuGet, bao gồm các không gian tên cần thiết và khởi tạo trong mã của bạn như đã trình bày.
+
+**Smart Marker là gì?**  
+Một chỗ giữ chỗ trong mẫu Excel được tự động điền dữ liệu bằng Aspose.Cells.
+
+**Làm thế nào để xử lý các tập dữ liệu lớn bằng DataTables và Aspose.Cells?**  
+Sử dụng các biện pháp quản lý bộ nhớ như loại bỏ các đối tượng và cân nhắc xử lý hàng loạt để đạt hiệu quả.
+
+**Tôi có thể sử dụng Aspose.Cells mà không cần giấy phép không?**  
+Có, nhưng nó chạy ở chế độ đánh giá với những hạn chế. Hãy cân nhắc mua giấy phép tạm thời hoặc đầy đủ để có đầy đủ chức năng.
+
+**Lợi ích của việc sử dụng Smart Markers so với việc nhập dữ liệu thủ công là gì?**  
+Tiết kiệm thời gian và giảm lỗi bằng cách tự động điền dữ liệu dựa trên mẫu.
+
+**Làm thế nào để tích hợp Aspose.Cells vào các ứng dụng .NET hiện có?**  
+Cài đặt thông qua NuGet, bao gồm các không gian tên cần thiết và khởi tạo trong mã của bạn như đã trình bày.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/)

@@ -159,16 +159,21 @@ Du har lärt dig hur du använder Aspose.Cells för .NET för att automatisera a
 Nästa steg kan innefatta att integrera dessa automatiseringsuppgifter i större arbetsflöden eller utforska andra avancerade Excel-operationer som stöds av biblioteket.
 
 ## FAQ-sektion
-1. **Vad är den primära användningen av Aspose.Cells för .NET?**
-   - Det används för att automatisera och manipulera Excel-filer programmatiskt, vilket ökar produktiviteten i datahanteringsuppgifter.
-2. **Hur kan jag anpassa delsummornas namn på olika språk?**
-   - Implementera en anpassad `GlobalizationSettings` klass- och override-metoder som `GetTotalName`.
-3. **Vilka prestandaaspekter bör jag tänka på?**
-   - Effektiv minneshantering och minimala operationer är nyckeln vid hantering av stora Excel-filer.
-4. **Kan Aspose.Cells hantera komplexa beräkningar i arbetsböcker?**
-   - Ja, den stöder ett brett utbud av funktioner, inklusive delsummeberäkningar och anpassade formler.
-5. **Var kan jag hitta ytterligare resurser för att lära mig mer om Aspose.Cells?**
-   - Besök [Aspose.Cells .NET-dokumentation](https://reference.aspose.com/cells/net/) och utforska tillgängliga [nedladdningar](https://releases.aspose.com/cells/net/).
+
+**Vad är den primära användningen av Aspose.Cells för .NET?**  
+Det används för att automatisera och manipulera Excel-filer programmatiskt, vilket ökar produktiviteten i datahanteringsuppgifter.
+
+**Hur kan jag anpassa delsummornas namn på olika språk?**  
+Implementera en anpassad `GlobalizationSettings` klass- och override-metoder som `GetTotalName`.
+
+**Vilka prestandaaspekter bör jag tänka på?**  
+Effektiv minneshantering och minimala operationer är nyckeln vid hantering av stora Excel-filer.
+
+**Kan Aspose.Cells hantera komplexa beräkningar i arbetsböcker?**  
+Ja, den stöder ett brett utbud av funktioner, inklusive delsummeberäkningar och anpassade formler.
+
+**Var kan jag hitta ytterligare resurser för att lära mig mer om Aspose.Cells?**  
+Besök [Aspose.Cells .NET-dokumentation](https://reference.aspose.com/cells/net/) och utforska tillgängliga [nedladdningar](https://releases.aspose.com/cells/net/).
 
 ## Resurser
 - Dokumentation: [Aspose.Cells .NET-dokumentation](https://reference.aspose.com/cells/net/)

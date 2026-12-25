@@ -145,20 +145,20 @@ Denemeye hazır mısınız? Çözümü bugün projelerinize uygulayın!
 
 ## SSS Bölümü
 
-1. **Sadece belirli çalışma sayfalarını HTML'e mi aktarabilirim?**  
-   Evet, yapılandırabilirsiniz `HtmlSaveOptions` çalışma sayfası dizinlerini kullanarak seçili çalışma sayfalarını dışa aktarmak için.
+**Sadece belirli çalışma sayfalarını HTML'e mi aktarabilirim?**  
+Evet, yapılandırabilirsiniz `HtmlSaveOptions` çalışma sayfası dizinlerini kullanarak seçili çalışma sayfalarını dışa aktarmak için.
 
-2. **Excel dosyam grafikler ve resimler içeriyorsa ne olur? Bunlar dışa aktarma sırasında nasıl işlenir?**  
-   Grafikler ve görseller web uyumluluğu için otomatik olarak HTML eşdeğerlerine dönüştürülür.
+**Excel dosyam grafikler ve resimler içeriyorsa ne olur? Bunlar dışa aktarma sırasında nasıl işlenir?**  
+Grafikler ve görseller web uyumluluğu için otomatik olarak HTML eşdeğerlerine dönüştürülür.
 
-3. **HTML'de orijinal biçimlendirmeyi korumak mümkün müdür?**  
-   Aspose.Cells mümkün olduğunca çok biçimlendirmeyi korumayı hedefler, ancak karmaşık Excel özellikleri dışa aktarmadan sonra manuel ayarlamalar gerektirebilir.
+**HTML'de orijinal biçimlendirmeyi korumak mümkün müdür?**  
+Aspose.Cells mümkün olduğunca çok biçimlendirmeyi korumayı hedefler, ancak karmaşık Excel özellikleri dışa aktarmadan sonra manuel ayarlamalar gerektirebilir.
 
-4. **Hafızam dolmadan büyük dosyalarla nasıl başa çıkabilirim?**  
-   Dosyaları parçalar halinde işlemeyi veya sürümünüz için mevcutsa Aspose.Cells'in akış yeteneklerini kullanmayı düşünün.
+**Hafızam dolmadan büyük dosyalarla nasıl başa çıkabilirim?**  
+Dosyaları parçalar halinde işlemeyi veya sürümünüz için mevcutsa Aspose.Cells'in akış yeteneklerini kullanmayı düşünün.
 
-5. **HTML dışa aktarma için daha gelişmiş özelleştirme seçeneklerini nerede bulabilirim?**  
-   Ziyaret edin [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/) Özelliklerin ve ayarların kapsamlı bir listesi için.
+**HTML dışa aktarma için daha gelişmiş özelleştirme seçeneklerini nerede bulabilirim?**  
+Ziyaret edin [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/) Özelliklerin ve ayarların kapsamlı bir listesi için.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Cells .NET Başvurusu](https://reference.aspose.com/cells/net/)

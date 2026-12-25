@@ -133,16 +133,21 @@ excel.Save(@"YOUR_OUTPUT_DIRECTORY\output.xls", SaveFormat.Excel97To2003);
 **後續步驟**：試驗其他 Aspose.Cells 功能或探索更進階的功能，如資料處理和圖表生成。
 
 ## 常見問題部分
-1. **什麼是 Aspose.Cells for .NET？**
-   - 允許開發人員以程式設計方式建立、修改和轉換 Excel 檔案的程式庫。
-2. **如何將保護設定套用至整個工作簿？**
-   - 使用以下方式保護單一工作表 `worksheet.Protection` 屬性如上所示。
-3. **我可以將 Aspose.Cells 與其他程式語言一起使用嗎？**
-   - 是的，Aspose 提供 Java、C++ 等版本。
-4. **Aspose.Cells 支援哪些檔案格式？**
-   - 它支援 XLS、XLSX、CSV、HTML、PDF 以及許多其他格式。
-5. **如何有效率地處理大型 Excel 文件？**
-   - 使用 FileStreams 在處理過程中有效地管理記憶體使用情況。
+
+**什麼是 Aspose.Cells for .NET？**  
+允許開發人員以程式設計方式建立、修改和轉換 Excel 檔案的程式庫。
+
+**如何將保護設定套用至整個工作簿？**  
+使用以下方式保護單一工作表 `worksheet.Protection` 屬性如上所示。
+
+**我可以將 Aspose.Cells 與其他程式語言一起使用嗎？**  
+是的，Aspose 提供 Java、C++ 等版本。
+
+**Aspose.Cells 支援哪些檔案格式？**  
+它支援 XLS、XLSX、CSV、HTML、PDF 以及許多其他格式。
+
+**如何有效率地處理大型 Excel 文件？**  
+使用 FileStreams 在處理過程中有效地管理記憶體使用情況。
 
 ## 資源
 - **文件**： [Aspose.Cells for .NET文檔](https://reference.aspose.com/cells/net/)

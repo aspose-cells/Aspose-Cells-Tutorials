@@ -127,20 +127,21 @@ Door deze handleiding te volgen, hebt u geleerd hoe u Aspose.Cells voor .NET eff
 Ontdek de verdere mogelijkheden van Aspose.Cells door de uitgebreide documentatie te raadplegen en te experimenteren met complexere stijlopties.
 
 ## FAQ-sectie (H2)
-1. **Wat zijn thema-kleuren?**
-   - Thema-kleuren zijn vooraf gedefinieerde kleurenpaletten die zorgen voor visuele consistentie in verschillende versies van Excel-documenten.
 
-2. **Hoe pas ik meerdere stijlen toe op een cel?**
-   - Koppel stijleigenschappen aan elkaar voordat u ze toepast met behulp van `SetStyle()`.
+**Wat zijn thema-kleuren?**  
+Thema-kleuren zijn vooraf gedefinieerde kleurenpaletten die zorgen voor visuele consistentie in verschillende versies van Excel-documenten.
 
-3. **Kan ik Aspose.Cells gebruiken met .NET Core?**
-   - Ja, Aspose.Cells is compatibel met zowel .NET Framework- als .NET Core-toepassingen.
+**Hoe pas ik meerdere stijlen toe op een cel?**  
+Koppel stijleigenschappen aan elkaar voordat u ze toepast met behulp van `SetStyle()`.
 
-4. **Wat moet ik doen als mijn bestand niet correct wordt opgeslagen?**
-   - Zorg ervoor dat u de juiste rechten hebt om bestanden naar schijf te schrijven en dat uw code geen syntaxisfouten bevat.
+**Kan ik Aspose.Cells gebruiken met .NET Core?**  
+Ja, Aspose.Cells is compatibel met zowel .NET Framework- als .NET Core-toepassingen.
 
-5. **Is het mogelijk om het genereren van Excel-rapporten te automatiseren met Aspose.Cells?**
-   - Absoluut! Aspose.Cells biedt een robuust raamwerk voor het automatiseren van diverse taken binnen Excel, waaronder het genereren van rapporten.
+**Wat moet ik doen als mijn bestand niet correct wordt opgeslagen?**  
+Zorg ervoor dat u de juiste rechten hebt om bestanden naar schijf te schrijven en dat uw code geen syntaxisfouten bevat.
+
+**Is het mogelijk om het genereren van Excel-rapporten te automatiseren met Aspose.Cells?**  
+Absoluut! Aspose.Cells biedt een robuust raamwerk voor het automatiseren van diverse taken binnen Excel, waaronder het genereren van rapporten.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/cells/net/)

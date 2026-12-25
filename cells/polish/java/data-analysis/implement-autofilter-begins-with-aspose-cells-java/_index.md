@@ -154,20 +154,20 @@ Gotowy na głębsze zanurzenie? Spróbuj wdrożyć te rozwiązania w swoich proj
 
 ## Sekcja FAQ
 
-1. **Do czego służy Aspose.Cells for Java?**
-   - To potężna biblioteka służąca do programowego tworzenia, modyfikowania i konwertowania plików Excel.
+**Do czego służy Aspose.Cells for Java?**  
+To potężna biblioteka służąca do programowego tworzenia, modyfikowania i konwertowania plików Excel.
 
-2. **Jak stosować inne typy filtrów za pomocą Aspose.Cells?**
-   - Użyj `custom` metoda z różnymi `FilterOperatorType` wartości takie jak `CONTAINS`, `ENDS_WITH`itd.
+**Jak stosować inne typy filtrów za pomocą Aspose.Cells?**  
+Użyj `custom` metoda z różnymi `FilterOperatorType` wartości takie jak `CONTAINS`, `ENDS_WITH`itd.
 
-3. **Czy mogę używać Aspose.Cells for Java w środowisku chmurowym?**
-   - Tak, można ją zintegrować z aplikacjami w chmurze, wykorzystując maszyny wirtualne lub kontenery obsługujące Javę.
+**Czy mogę używać Aspose.Cells for Java w środowisku chmurowym?**  
+Tak, można ją zintegrować z aplikacjami w chmurze, wykorzystując maszyny wirtualne lub kontenery obsługujące Javę.
 
-4. **Jakie są najczęstsze problemy występujące przy konfigurowaniu filtrów i jak mogę je rozwiązać?**
-   - Upewnij się, że określono prawidłowy zakres komórek. Sprawdź dwukrotnie kryteria filtrowania, aby dokładnie dopasować typy danych.
+**Jakie są najczęstsze problemy występujące przy konfigurowaniu filtrów i jak mogę je rozwiązać?**  
+Upewnij się, że określono prawidłowy zakres komórek. Sprawdź dwukrotnie kryteria filtrowania, aby dokładnie dopasować typy danych.
 
-5. **Czy Aspose.Cells dla Java jest dostępny bezpłatnie?**
-   - Dostępna jest wersja próbna z ograniczeniami, jednak w celu uzyskania pełnej funkcjonalności należy zakupić licencję.
+**Czy Aspose.Cells dla Java jest dostępny bezpłatnie?**  
+Dostępna jest wersja próbna z ograniczeniami, jednak w celu uzyskania pełnej funkcjonalności należy zakupić licencję.
 
 ## Zasoby
 

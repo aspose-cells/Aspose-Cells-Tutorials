@@ -177,16 +177,21 @@ Dalam tutorial ini, Anda telah mempelajari cara mengatur dan menampilkan berbaga
 **Panggilan untuk bertindak**:Coba terapkan solusi ini di proyek Anda berikutnya dan rasakan integrasi kustomisasi ukuran kertas yang mulus!
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells?**
-   - Pustaka untuk mengelola berkas Excel secara terprogram, menawarkan kemampuan manipulasi tingkat lanjut.
-2. **Bisakah saya mengatur ukuran kertas khusus yang tidak tercantum di sini?**
-   - Igen, a használatával `CustomPaperSize` ban `PageSetup`.
-3. **Hogyan kezeljem hatékonyan a nagy munkafüzeteket?**
-   - Muat hanya lembar kerja yang diperlukan dan manfaatkan fitur manajemen memori Aspose.
-4. **Milyen előnyei vannak az Aspose.Cells .NET-hez való használatának?**
-   - Ini menyederhanakan manipulasi file Excel, mendukung berbagai format, dan memastikan kinerja tinggi.
-5. **Hol találok további dokumentációt az Aspose.Cells-ről?**
-   - Látogatás [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/) átfogó útmutatókért és példákért.
+
+**Mi az Aspose.Cells?**  
+Pustaka untuk mengelola berkas Excel secara terprogram, menawarkan kemampuan manipulasi tingkat lanjut.
+
+**Bisakah saya mengatur ukuran kertas khusus yang tidak tercantum di sini?**  
+Igen, a használatával `CustomPaperSize` ban `PageSetup`.
+
+**Hogyan kezeljem hatékonyan a nagy munkafüzeteket?**  
+Muat hanya lembar kerja yang diperlukan dan manfaatkan fitur manajemen memori Aspose.
+
+**Milyen előnyei vannak az Aspose.Cells .NET-hez való használatának?**  
+Ini menyederhanakan manipulasi file Excel, mendukung berbagai format, dan memastikan kinerja tinggi.
+
+**Hol találok további dokumentációt az Aspose.Cells-ről?**  
+Látogatás [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/) átfogó útmutatókért és példákért.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells .NET referencia](https://reference.aspose.com/cells/net/)

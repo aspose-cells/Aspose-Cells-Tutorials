@@ -154,20 +154,20 @@ Aspose.Cells 功能多樣，為各行各業提供一系列應用程式：
 
 ## 常見問題部分
 
-1. **如何使用 Aspose.Cells 處理大型 Excel 檔案？**
-   - 如果可能的話，使用高效的記憶體管理技術並分塊處理資料。
+**如何使用 Aspose.Cells 處理大型 Excel 檔案？**  
+如果可能的話，使用高效的記憶體管理技術並分塊處理資料。
 
-2. **我可以使用 Aspose.Cells 修改圖表屬性嗎？**
-   - 是的，Aspose.Cells 提供了廣泛的圖表操作功能。
+**我可以使用 Aspose.Cells 修改圖表屬性嗎？**  
+是的，Aspose.Cells 提供了廣泛的圖表操作功能。
 
-3. **使用 Aspose.Cells 是否需要安裝 Microsoft Office？**
-   - 不，Aspose.Cells 獨立於 Microsoft Office 運作。
+**使用 Aspose.Cells 是否需要安裝 Microsoft Office？**  
+不，Aspose.Cells 獨立於 Microsoft Office 運作。
 
-4. **Aspose.Cells 有哪些授權選項？**
-   - 您可以選擇免費試用、臨時許可證或購買完整許可證。
+**Aspose.Cells 有哪些授權選項？**  
+您可以選擇免費試用、臨時許可證或購買完整許可證。
 
-5. **如何解決載入工作簿時出現的問題？**
-   - 確保檔案路徑正確並檢查載入過程中是否引發任何異常。
+**如何解決載入工作簿時出現的問題？**  
+確保檔案路徑正確並檢查載入過程中是否引發任何異常。
 
 ## 資源
 

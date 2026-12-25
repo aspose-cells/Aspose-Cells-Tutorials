@@ -110,16 +110,21 @@ using Aspose.Cells;
 **后续步骤**：通过深入了解其广泛的文档并尝试不同的文件格式来探索 Aspose.Cells 的更多功能。
 
 ## 常见问题解答部分
-1. **什么是 Aspose.Cells？**
-   - .NET 应用程序中用于 Excel 处理的综合库。
-2. **如何处理大型 Excel 文件？**
-   - 使用流式处理分块数据，减少内存占用。
-3. **我可以加载受密码保护的 Excel 文件吗？**
-   - 是的，使用 `Workbook` 构造函数 `LoadOptions` 指定密码的对象。
-4. **除了 HTML 之外，还支持其他文件格式吗？**
-   - Aspose.Cells 支持各种格式，如 PDF、CSV 和图像文件。
-5. **如果我在测试期间遇到许可证错误怎么办？**
-   - 确保您已在项目中正确设置试用或临时许可证。
+
+**什么是 Aspose.Cells？**  
+.NET 应用程序中用于 Excel 处理的综合库。
+
+**如何处理大型 Excel 文件？**  
+使用流式处理分块数据，减少内存占用。
+
+**我可以加载受密码保护的 Excel 文件吗？**  
+是的，使用 `Workbook` 构造函数 `LoadOptions` 指定密码的对象。
+
+**除了 HTML 之外，还支持其他文件格式吗？**  
+Aspose.Cells 支持各种格式，如 PDF、CSV 和图像文件。
+
+**如果我在测试期间遇到许可证错误怎么办？**  
+确保您已在项目中正确设置试用或临时许可证。
 
 ## 资源
 - **文档**： [Aspose.Cells for .NET文档](https://reference.aspose.com/cells/net/)

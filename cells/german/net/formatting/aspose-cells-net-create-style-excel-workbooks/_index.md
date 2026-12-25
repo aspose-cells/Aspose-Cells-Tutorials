@@ -164,16 +164,21 @@ So erweitern Sie Ihre Fähigkeiten:
 - Integrieren Sie Aspose.Cells in umfassendere Anwendungen, um sein volles Potenzial auszuschöpfen.
 
 ## FAQ-Bereich
-1. **Was ist Aspose.Cells für .NET?**
-   - Eine robuste Bibliothek zum Verwalten von Excel-Dateien in .NET-Anwendungen, die die programmgesteuerte Erstellung und Gestaltung von Arbeitsmappen ermöglicht.
-2. **Wie installiere ich Aspose.Cells für .NET?**
-   - Verwenden Sie den NuGet-Paketmanager oder die .NET-CLI wie zuvor gezeigt, um es Ihrem Projekt hinzuzufügen.
-3. **Kann ich Stile auf mehrere Zellen gleichzeitig anwenden?**
-   - Ja, indem Sie ein Stilobjekt erstellen und es auf einzelne Zellen anwenden.
-4. **Was sind einige gängige Verwendungszwecke für Aspose.Cells in Geschäftsanwendungen?**
-   - Finanzberichte, Datenanalysen und Bestandsverwaltung sind beliebte Anwendungsfälle.
-5. **Wie speichere ich eine Excel-Datei mit Aspose.Cells?**
-   - Verwenden Sie die `Save` Methode des Workbook-Objekts, um Ihre Arbeitsmappe an einem gewünschten Ort zu speichern.
+
+**Was ist Aspose.Cells für .NET?**  
+Eine robuste Bibliothek zum Verwalten von Excel-Dateien in .NET-Anwendungen, die die programmgesteuerte Erstellung und Gestaltung von Arbeitsmappen ermöglicht.
+
+**Wie installiere ich Aspose.Cells für .NET?**  
+Verwenden Sie den NuGet-Paketmanager oder die .NET-CLI wie zuvor gezeigt, um es Ihrem Projekt hinzuzufügen.
+
+**Kann ich Stile auf mehrere Zellen gleichzeitig anwenden?**  
+Ja, indem Sie ein Stilobjekt erstellen und es auf einzelne Zellen anwenden.
+
+**Was sind einige gängige Verwendungszwecke für Aspose.Cells in Geschäftsanwendungen?**  
+Finanzberichte, Datenanalysen und Bestandsverwaltung sind beliebte Anwendungsfälle.
+
+**Wie speichere ich eine Excel-Datei mit Aspose.Cells?**  
+Verwenden Sie die `Save` Methode des Workbook-Objekts, um Ihre Arbeitsmappe an einem gewünschten Ort zu speichern.
 
 ## Ressourcen
 Für weitere Informationen:

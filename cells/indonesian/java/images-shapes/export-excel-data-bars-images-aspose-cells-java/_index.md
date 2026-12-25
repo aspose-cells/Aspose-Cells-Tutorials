@@ -181,20 +181,20 @@ Dalam tutorial ini, Anda telah mempelajari cara memanfaatkan Aspose.Cells untuk 
 
 ## GYIK szekció
 
-1. **Bagaimana cara menginstal Aspose.Cells untuk jenis proyek yang berbeda?**
-   - Lihat panduan pengaturan Maven/Gradle dan sesuaikan dengan alat pembangunan Anda.
+**Bagaimana cara menginstal Aspose.Cells untuk jenis proyek yang berbeda?**  
+Lihat panduan pengaturan Maven/Gradle dan sesuaikan dengan alat pembangunan Anda.
 
-2. **Bisakah saya mengekspor data batangan ke format selain PNG?**
-   - Igen, módosítás `ImageOrPrintOptions` untuk menggunakan jenis gambar lain yang didukung seperti JPEG atau BMP.
+**Bisakah saya mengekspor data batangan ke format selain PNG?**  
+Igen, módosítás `ImageOrPrintOptions` untuk menggunakan jenis gambar lain yang didukung seperti JPEG atau BMP.
 
-3. **Apa sajakah alternatif jika Aspose.Cells terlalu mahal?**
-   - Pertimbangkan pustaka sumber terbuka seperti Apache POI untuk kebutuhan manipulasi Excel dasar.
+**Apa sajakah alternatif jika Aspose.Cells terlalu mahal?**  
+Pertimbangkan pustaka sumber terbuka seperti Apache POI untuk kebutuhan manipulasi Excel dasar.
 
-4. **Bagaimana cara memecahkan masalah dengan visibilitas bilah data?**
-   - Pastikan rentang sel yang ditentukan untuk pemformatan bersyarat sejajar dengan benar dan berisi nilai numerik.
+**Bagaimana cara memecahkan masalah dengan visibilitas bilah data?**  
+Pastikan rentang sel yang ditentukan untuk pemformatan bersyarat sejajar dengan benar dan berisi nilai numerik.
 
-5. **Bisakah saya menerapkan beberapa jenis pemformatan bersyarat?**
-   - Tentu saja, Aspose.Cells mendukung penumpukan format berbeda pada sel atau rentang yang sama.
+**Bisakah saya menerapkan beberapa jenis pemformatan bersyarat?**  
+Tentu saja, Aspose.Cells mendukung penumpukan format berbeda pada sel atau rentang yang sama.
 
 ## Erőforrás
 

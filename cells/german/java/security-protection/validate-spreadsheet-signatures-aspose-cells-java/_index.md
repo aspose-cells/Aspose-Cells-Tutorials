@@ -180,16 +180,20 @@ Um die Funktionen weiter zu vertiefen, sollten Sie tiefer in die Materie eintauc
 
 ## FAQ-Bereich
 
-1. **Kann ich Aspose.Cells ohne Lizenz verwenden?**
-   - Ja, aber die Testversion weist Einschränkungen hinsichtlich Funktionalität und Dateigröße auf.
-2. **Wie verarbeite ich mehrere digitale Signaturen in einer Tabelle?**
-   - Verwenden Sie die `DigitalSignatureCollection` um zur Validierung jede Signatur zu durchlaufen.
-3. **Was passiert, wenn meine Unterschrift ungültig ist?**
-   - Untersuchen Sie das Problem genauer, indem Sie die Zertifikatsdetails überprüfen oder sich an Ihre IT-Abteilung wenden.
-4. **Kann Aspose.Cells Excel-Dateien auf einem Server validieren?**
-   - Absolut, es ist sowohl für Desktop- als auch für serverseitige Anwendungen konzipiert.
-5. **Gibt es Unterstützung für andere Tabellenkalkulationsformate außer Excel?**
-   - Ja, Aspose.Cells unterstützt verschiedene Formate, darunter XLSX, CSV und mehr.
+**Kann ich Aspose.Cells ohne Lizenz verwenden?**  
+Ja, aber die Testversion weist Einschränkungen hinsichtlich Funktionalität und Dateigröße auf.
+
+**Wie verarbeite ich mehrere digitale Signaturen in einer Tabelle?**  
+Verwenden Sie die `DigitalSignatureCollection` um zur Validierung jede Signatur zu durchlaufen.
+
+**Was passiert, wenn meine Unterschrift ungültig ist?**  
+Untersuchen Sie das Problem genauer, indem Sie die Zertifikatsdetails überprüfen oder sich an Ihre IT-Abteilung wenden.
+
+**Kann Aspose.Cells Excel-Dateien auf einem Server validieren?**  
+Absolut, es ist sowohl für Desktop- als auch für serverseitige Anwendungen konzipiert.
+
+**Gibt es Unterstützung für andere Tabellenkalkulationsformate außer Excel?**  
+Ja, Aspose.Cells unterstützt verschiedene Formate, darunter XLSX, CSV und mehr.
 
 ## Ressourcen
 - [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/java/)

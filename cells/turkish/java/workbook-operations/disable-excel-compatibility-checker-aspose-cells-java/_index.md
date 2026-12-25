@@ -109,16 +109,21 @@ Bu kılavuzu takip ederek, Java için Aspose.Cells'i kullanarak uyumluluk denetl
 - Excel işlemlerini otomatikleştirmek için Aspose.Cells'i daha büyük bir Java projesine entegre edin.
 
 ## SSS Bölümü
-1. **Excel'deki uyumluluk denetleyicisi nedir?**
-   - Yeni sürümlerde oluşturulan bir Excel dosyası eski sürümlerde açıldığında olası sorunlar konusunda kullanıcıları uyarır.
-2. **Bunu devre dışı bırakmak dosyalarımı nasıl etkiler?**
-   - Bunu devre dışı bırakmak uyarıları engeller ancak desteklenmeyen özellikleri kaldırmaz, bu özellikler kullanıldığında hatalara neden olabilir.
-3. **Uyumluluk denetleyicisini devre dışı bıraktıktan sonra diğer Aspose.Cells özelliklerini kullanmaya devam edebilir miyim?**
-   - Evet, bu ayar yalnızca uyumluluk kontrollerini etkiler ve diğer özelliklere erişimi etkilemez.
-4. **Uyumluluk denetleyicisi devre dışı bırakıldığında performans farkı olur mu?**
-   - Devre dışı bırakılması, dosya kaydetme/yükleme sırasında ek kontrolleri atlayarak performansı biraz artırabilir.
-5. **Aspose.Cells'in tüm işlevleri için bir lisansa ihtiyacım var mı?**
-   - Gelişmiş özelliklerin sınırsız kullanılabilmesi için geçici veya tam lisansa ihtiyaç vardır.
+
+**Excel'deki uyumluluk denetleyicisi nedir?**  
+Yeni sürümlerde oluşturulan bir Excel dosyası eski sürümlerde açıldığında olası sorunlar konusunda kullanıcıları uyarır.
+
+**Bunu devre dışı bırakmak dosyalarımı nasıl etkiler?**  
+Bunu devre dışı bırakmak uyarıları engeller ancak desteklenmeyen özellikleri kaldırmaz, bu özellikler kullanıldığında hatalara neden olabilir.
+
+**Uyumluluk denetleyicisini devre dışı bıraktıktan sonra diğer Aspose.Cells özelliklerini kullanmaya devam edebilir miyim?**  
+Evet, bu ayar yalnızca uyumluluk kontrollerini etkiler ve diğer özelliklere erişimi etkilemez.
+
+**Uyumluluk denetleyicisi devre dışı bırakıldığında performans farkı olur mu?**  
+Devre dışı bırakılması, dosya kaydetme/yükleme sırasında ek kontrolleri atlayarak performansı biraz artırabilir.
+
+**Aspose.Cells'in tüm işlevleri için bir lisansa ihtiyacım var mı?**  
+Gelişmiş özelliklerin sınırsız kullanılabilmesi için geçici veya tam lisansa ihtiyaç vardır.
 
 ## Kaynaklar
 - [Aspose.Cells Java Belgeleri](https://reference.aspose.com/cells/java/)

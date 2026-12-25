@@ -120,16 +120,21 @@ Bây giờ bạn đã nắm vững những điều cơ bản về việc tạo v
 - Khám phá các định dạng tệp khác được Aspose.Cells hỗ trợ.
 Sẵn sàng đón nhận thử thách tiếp theo? Hãy thử triển khai giải pháp vào dự án của bạn ngay hôm nay!
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để cài đặt Aspose.Cells cho Java?**
-   - Sử dụng quản lý phụ thuộc Maven hoặc Gradle như đã nêu ở trên.
-2. **Tôi có thể định dạng ô theo chương trình bằng Aspose.Cells không?**
-   - Có, bạn có thể áp dụng nhiều kiểu khác nhau bao gồm phông chữ, màu sắc và đường viền để làm đẹp cho bảng tính của mình.
-3. **Có thể lưu file Excel ở định dạng khác ngoài PDF không?**
-   - Chắc chắn rồi! Aspose.Cells hỗ trợ nhiều định dạng tệp như XLSX, CSV, HTML, v.v.
-4. **Làm thế nào để xử lý các tập dữ liệu lớn bằng Aspose.Cells?**
-   - Hãy cân nhắc sử dụng API phát trực tuyến hoặc xử lý dữ liệu theo từng đợt để quản lý bộ nhớ hiệu quả.
-5. **Một số sai lầm thường gặp khi tạo kiểu cho ô là gì?**
-   - Đảm bảo các đối tượng kiểu được sao chép đúng cách trước khi áp dụng chúng vào nhiều ô để tránh những thay đổi không mong muốn.
+
+**Làm thế nào để cài đặt Aspose.Cells cho Java?**  
+Sử dụng quản lý phụ thuộc Maven hoặc Gradle như đã nêu ở trên.
+
+**Tôi có thể định dạng ô theo chương trình bằng Aspose.Cells không?**  
+Có, bạn có thể áp dụng nhiều kiểu khác nhau bao gồm phông chữ, màu sắc và đường viền để làm đẹp cho bảng tính của mình.
+
+**Có thể lưu file Excel ở định dạng khác ngoài PDF không?**  
+Chắc chắn rồi! Aspose.Cells hỗ trợ nhiều định dạng tệp như XLSX, CSV, HTML, v.v.
+
+**Làm thế nào để xử lý các tập dữ liệu lớn bằng Aspose.Cells?**  
+Hãy cân nhắc sử dụng API phát trực tuyến hoặc xử lý dữ liệu theo từng đợt để quản lý bộ nhớ hiệu quả.
+
+**Một số sai lầm thường gặp khi tạo kiểu cho ô là gì?**  
+Đảm bảo các đối tượng kiểu được sao chép đúng cách trước khi áp dụng chúng vào nhiều ô để tránh những thay đổi không mong muốn.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/cells/java/)

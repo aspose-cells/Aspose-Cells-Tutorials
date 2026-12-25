@@ -140,20 +140,20 @@ Chúng tôi khuyến khích bạn áp dụng những gì bạn đã học hôm n
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Cells dành cho Java là gì?**
-   - Đây là thư viện cho phép các nhà phát triển quản lý các tệp Excel theo chương trình trong các ứng dụng Java.
+**Aspose.Cells dành cho Java là gì?**  
+Đây là thư viện cho phép các nhà phát triển quản lý các tệp Excel theo chương trình trong các ứng dụng Java.
 
-2. **Làm thế nào để thiết lập dùng thử miễn phí Aspose.Cells?**
-   - Tải xuống từ [Trang dùng thử miễn phí của Aspose](https://releases.aspose.com/cells/java/).
+**Làm thế nào để thiết lập dùng thử miễn phí Aspose.Cells?**  
+Tải xuống từ [Trang dùng thử miễn phí của Aspose](https://releases.aspose.com/cells/java/).
 
-3. **Tôi có thể sử dụng Aspose.Cells với các ngôn ngữ lập trình khác không?**
-   - Có, Aspose cung cấp các thư viện tương tự cho .NET, C++, v.v.
+**Tôi có thể sử dụng Aspose.Cells với các ngôn ngữ lập trình khác không?**  
+Có, Aspose cung cấp các thư viện tương tự cho .NET, C++, v.v.
 
-4. **Có ảnh hưởng đến hiệu suất khi sử dụng mã hóa trong tệp Excel không?**
-   - Mã hóa làm tăng nhẹ kích thước tệp và thời gian tải nhưng vẫn bảo vệ dữ liệu cần thiết.
+**Có ảnh hưởng đến hiệu suất khi sử dụng mã hóa trong tệp Excel không?**  
+Mã hóa làm tăng nhẹ kích thước tệp và thời gian tải nhưng vẫn bảo vệ dữ liệu cần thiết.
 
-5. **Tôi có thể tìm thêm ví dụ về cách sử dụng Aspose.Cells ở đâu?**
-   - Kiểm tra [Tài liệu Aspose](https://reference.aspose.com/cells/java/) để có hướng dẫn toàn diện và mẫu mã.
+**Tôi có thể tìm thêm ví dụ về cách sử dụng Aspose.Cells ở đâu?**  
+Kiểm tra [Tài liệu Aspose](https://reference.aspose.com/cells/java/) để có hướng dẫn toàn diện và mẫu mã.
 
 ## Tài nguyên
 

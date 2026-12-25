@@ -139,16 +139,20 @@ Artık Aspose.Cells for .NET kullanarak kesişen aralıkları nasıl algılayaca
 
 ## SSS Bölümü
 
-1. **Aspose.Cells Nedir?**
-   - .NET ortamlarında Excel dosyalarını programlı olarak yönetmek için bir kütüphane.
-2. **Aspose.Cells'i nasıl kurarım?**
-   - Gösterildiği gibi NuGet Paket Yöneticisini veya .NET CLI'yi kullanın.
-3. **Bu yöntem büyük Excel sayfalarını işleyebilir mi?**
-   - Evet, uygun bellek yönetimi ve verimli aralık yönetimi ile.
-4. **Hangi stil seçenekleri mevcut?**
-   - Çeşitli özellikleri kullanarak özelleştirin: `ForegroundColor`, `PatternType`, vesaire.
-5. **Aspose.Cells'i kullanmak ücretsiz mi?**
-   - Deneme sürümü mevcut olup, daha uzun süreli kullanım için lisans satın alınması gerekmektedir.
+**Aspose.Cells Nedir?**  
+.NET ortamlarında Excel dosyalarını programlı olarak yönetmek için bir kütüphane.
+
+**Aspose.Cells'i nasıl kurarım?**  
+Gösterildiği gibi NuGet Paket Yöneticisini veya .NET CLI'yi kullanın.
+
+**Bu yöntem büyük Excel sayfalarını işleyebilir mi?**  
+Evet, uygun bellek yönetimi ve verimli aralık yönetimi ile.
+
+**Hangi stil seçenekleri mevcut?**  
+Çeşitli özellikleri kullanarak özelleştirin: `ForegroundColor`, `PatternType`, vesaire.
+
+**Aspose.Cells'i kullanmak ücretsiz mi?**  
+Deneme sürümü mevcut olup, daha uzun süreli kullanım için lisans satın alınması gerekmektedir.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/)

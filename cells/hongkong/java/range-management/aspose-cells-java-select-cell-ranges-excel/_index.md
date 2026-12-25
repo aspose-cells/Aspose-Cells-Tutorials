@@ -122,16 +122,22 @@ Aspose.Cells 與各種 Java 框架無縫集成，使其能夠適應涉及 Web �
 在本教學中，您學習如何使用 Aspose.Cells for Java 選擇 Excel 工作表中的特定儲存格範圍。透過遵循這些步驟，您可以自動執行電子表格任務並將其有效地整合到更大的系統中。
 為了進一步探索，請嘗試操作不同的資料類型或將您的解決方案與其他應用程式整合。如果您有任何疑問，請瀏覽下面提供的資源。
 ## 常見問題部分
-1. **如何在 Eclipse 中安裝 Aspose.Cells for Java？**
-   - 將 Maven 依賴項新增至您的 `pom.xml`，Eclipse 將處理其餘部分。
-2. **什麼是 `selectRange` 方法呢？**
-   - 它選擇指定範圍的儲存格，允許操作或格式化。
-3. **我可以在不購買許可證的情況下使用 Aspose.Cells 嗎？**
-   - 是的，但有限制。考慮取得擴充功能的臨時許可證。
-4. **處理大型 Excel 檔案時如何優化效能？**
-   - 僅載入必要的工作表並盡量減少基於範圍的操作。
-5. **在哪裡可以找到有關 Aspose.Cells 的更詳細文件？**
-   - 訪問 [Aspose.Cells Java文檔](https://reference.aspose.com/cells/java/) 以獲得全面的指南。
+
+**如何在 Eclipse 中安裝 Aspose.Cells for Java？**  
+將 Maven 依賴項新增至您的 `pom.xml`，Eclipse 將處理其餘部分。
+
+**什麼是 `selectRange` 方法呢？**  
+它選擇指定範圍的儲存格，允許操作或格式化。
+
+**我可以在不購買許可證的情況下使用 Aspose.Cells 嗎？**  
+是的，但有限制。考慮取得擴充功能的臨時許可證。
+
+**處理大型 Excel 檔案時如何優化效能？**  
+僅載入必要的工作表並盡量減少基於範圍的操作。
+
+**在哪裡可以找到有關 Aspose.Cells 的更詳細文件？**  
+訪問 [Aspose.Cells Java文檔](https://reference.aspose.com/cells/java/) 以獲得全面的指南。
+
 ## 資源
 - **文件:** [Aspose.Cells Java參考](https://reference.aspose.com/cells/java/)
 - **下載：** [最新發布](https://releases.aspose.com/cells/java/)

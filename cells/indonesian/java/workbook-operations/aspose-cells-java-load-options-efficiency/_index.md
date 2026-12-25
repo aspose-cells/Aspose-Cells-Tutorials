@@ -110,16 +110,21 @@ Dengan memanfaatkan opsi muat kustom Aspose.Cells, Anda dapat mengelola kumpulan
 Jelajahi fitur Aspose.Cells yang lebih canggih atau integrasikan ke dalam proyek Anda untuk kemampuan pemrosesan data yang lebih baik.
 
 ## GYIK szekció
-1. **Bagaimana caranya `LightCellsDataHandler` meningkatkan kinerja?**
-   - Memungkinkan logika kunjungan sel khusus, mengurangi penggunaan memori selama pemrosesan kumpulan data besar.
-2. **Használhatom az Aspose.Cells-t egy kereskedelmi projektben?**
-   - Ya, setelah membeli lisensi yang sesuai.
-3. **Apa saja masalah umum saat menggunakan LoadOptions?**
-   - Pastikan jalur dan konfigurasi yang benar; pengaturan yang salah dapat menyebabkan data tidak diproses dengan benar.
-4. **Bagaimana cara menangani kumpulan data besar tanpa kehabisan memori?**
-   - Használat `LightCellsDataHandler` untuk pemrosesan sel yang efisien, dan mengelola sumber daya dengan tepat.
-5. **Apakah Aspose.Cells Java cocok untuk aplikasi waktu nyata?**
-   - Ya, bila dikonfigurasikan dengan pengaturan optimal, ia dapat memproses data secara efisien dalam skenario waktu nyata.
+
+**Bagaimana caranya `LightCellsDataHandler` meningkatkan kinerja?**  
+Memungkinkan logika kunjungan sel khusus, mengurangi penggunaan memori selama pemrosesan kumpulan data besar.
+
+**Használhatom az Aspose.Cells-t egy kereskedelmi projektben?**  
+Ya, setelah membeli lisensi yang sesuai.
+
+**Apa saja masalah umum saat menggunakan LoadOptions?**  
+Pastikan jalur dan konfigurasi yang benar; pengaturan yang salah dapat menyebabkan data tidak diproses dengan benar.
+
+**Bagaimana cara menangani kumpulan data besar tanpa kehabisan memori?**  
+Használat `LightCellsDataHandler` untuk pemrosesan sel yang efisien, dan mengelola sumber daya dengan tepat.
+
+**Apakah Aspose.Cells Java cocok untuk aplikasi waktu nyata?**  
+Ya, bila dikonfigurasikan dengan pengaturan optimal, ia dapat memproses data secara efisien dalam skenario waktu nyata.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

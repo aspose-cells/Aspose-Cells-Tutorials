@@ -166,16 +166,20 @@ Daha fazla araştırma yapmanızı ve bu çözümleri kendi Java uygulamaların�
 
 ## SSS Bölümü
 
-1. **Aspose.Cells diğer dosya formatlarıyla çalışabilir mi?**
-   Evet, CSV, JSON, XML ve daha fazlası dahil olmak üzere çok çeşitli formatları destekler.
-2. **Hafızada işleyebileceğim çalışma kitabı boyutunun bir sınırı var mı?**
-   Tek sınır sisteminizin kullanılabilir belleği ve Java'nın yığın alanı yapılandırmasıdır.
-3. **Aspose.Cells ile ilgili performans sorunlarını nasıl giderebilirim?**
-   Uygun bellek tahsisini sağlayın ve darboğazlara karşı uygulamanızı profillemeyi düşünün.
-4. **Aspose.Cells bulut servisleriyle entegre olabilir mi?**
-   Evet, sorunsuz dosya yönetimi için çeşitli bulut depolama çözümleriyle birlikte kullanılabilir.
-5. **Aspose.Cells için hangi lisanslama seçenekleri mevcuttur?**
-   Seçenekler arasında ücretsiz deneme lisansı, değerlendirme için geçici lisanslar ve ticari satın alma planları yer alıyor.
+**Aspose.Cells diğer dosya formatlarıyla çalışabilir mi?**  
+Evet, CSV, JSON, XML ve daha fazlası dahil olmak üzere çok çeşitli formatları destekler.
+
+**Hafızada işleyebileceğim çalışma kitabı boyutunun bir sınırı var mı?**  
+Tek sınır sisteminizin kullanılabilir belleği ve Java'nın yığın alanı yapılandırmasıdır.
+
+**Aspose.Cells ile ilgili performans sorunlarını nasıl giderebilirim?**  
+Uygun bellek tahsisini sağlayın ve darboğazlara karşı uygulamanızı profillemeyi düşünün.
+
+**Aspose.Cells bulut servisleriyle entegre olabilir mi?**  
+Evet, sorunsuz dosya yönetimi için çeşitli bulut depolama çözümleriyle birlikte kullanılabilir.
+
+**Aspose.Cells için hangi lisanslama seçenekleri mevcuttur?**  
+Seçenekler arasında ücretsiz deneme lisansı, değerlendirme için geçici lisanslar ve ticari satın alma planları yer alıyor.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/java/)

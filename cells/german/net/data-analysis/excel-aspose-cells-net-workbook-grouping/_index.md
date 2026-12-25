@@ -159,20 +159,20 @@ Bereit, Ihre Excel-Kenntnisse auf das nächste Level zu bringen? Versuchen Sie n
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Cells für .NET?**  
-   Eine leistungsstarke Bibliothek zum programmgesteuerten Verwalten und Bearbeiten von Excel-Dateien.
-   
-2. **Wie installiere ich Aspose.Cells auf meinem Computer?**  
-   Verwenden Sie die .NET-CLI oder den Paket-Manager wie oben beschrieben.
+**Was ist Aspose.Cells für .NET?**  
+Eine leistungsstarke Bibliothek zum programmgesteuerten Verwalten und Bearbeiten von Excel-Dateien.
 
-3. **Kann ich mehr als Zeilen oder Spalten gleichzeitig gruppieren?**  
-   Ja, Sie können anpassen `StartRow`, `TotalCount` für Zeilen und `StartColumn`, `TotalCount` für Spalten entsprechend.
+**Wie installiere ich Aspose.Cells auf meinem Computer?**  
+Verwenden Sie die .NET-CLI oder den Paket-Manager wie oben beschrieben.
 
-4. **Was passiert, wenn meine Excel-Datei zu groß ist, um sie effizient zu verarbeiten?**  
-   Erwägen Sie die Optimierung der Datenverarbeitung in Blöcken oder die Nutzung der erweiterten Funktionen von Aspose.Cells wie Streaming.
+**Kann ich mehr als Zeilen oder Spalten gleichzeitig gruppieren?**  
+Ja, Sie können anpassen `StartRow`, `TotalCount` für Zeilen und `StartColumn`, `TotalCount` für Spalten entsprechend.
 
-5. **Wo finde ich weitere Ressourcen zu Aspose.Cells?**  
-   Überprüfen Sie die [Aspose-Dokumentation](https://reference.aspose.com/cells/net/) und andere Links für umfassende Anleitungen und Support.
+**Was passiert, wenn meine Excel-Datei zu groß ist, um sie effizient zu verarbeiten?**  
+Erwägen Sie die Optimierung der Datenverarbeitung in Blöcken oder die Nutzung der erweiterten Funktionen von Aspose.Cells wie Streaming.
+
+**Wo finde ich weitere Ressourcen zu Aspose.Cells?**  
+Überprüfen Sie die [Aspose-Dokumentation](https://reference.aspose.com/cells/net/) und andere Links für umfassende Anleitungen und Support.
 
 ## Ressourcen
 

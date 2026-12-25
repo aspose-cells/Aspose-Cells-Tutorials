@@ -176,16 +176,21 @@ Ebben az oktatóanyagban megtanultad, hogyan hozhatsz létre és formázhatsz Ex
 Készen állsz kipróbálni? Kezdd el bevezetni ezeket a megoldásokat a projektjeidben még ma!
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells .NET-hez?**
-   - Egy könyvtár Excel-fájlok programozott kezeléséhez.
-2. **Hogyan telepítsem az Aspose.Cells-t?**
-   - Használja a NuGetet vagy a csomagkezelő konzolt a korábban leírtak szerint.
-3. **Használhatom az Aspose.Cells-t egy webes alkalmazásban?**
-   - Igen, támogatja a különféle .NET-alapú alkalmazásokba való integrációt.
-4. **Vannak-e költségek az Aspose.Cells használatának?**
-   - Ingyenes próbaverzió érhető el; a teljes funkcionalitás eléréséhez vásárlás szükséges.
-5. **Hogyan igényelhetek licencet?**
-   - Kövesse a fenti „Licencbeszerzés” szakasz lépéseit.
+
+**Mi az Aspose.Cells .NET-hez?**  
+Egy könyvtár Excel-fájlok programozott kezeléséhez.
+
+**Hogyan telepítsem az Aspose.Cells-t?**  
+Használja a NuGetet vagy a csomagkezelő konzolt a korábban leírtak szerint.
+
+**Használhatom az Aspose.Cells-t egy webes alkalmazásban?**  
+Igen, támogatja a különféle .NET-alapú alkalmazásokba való integrációt.
+
+**Vannak-e költségek az Aspose.Cells használatának?**  
+Ingyenes próbaverzió érhető el; a teljes funkcionalitás eléréséhez vásárlás szükséges.
+
+**Hogyan igényelhetek licencet?**  
+Kövesse a fenti „Licencbeszerzés” szakasz lépéseit.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

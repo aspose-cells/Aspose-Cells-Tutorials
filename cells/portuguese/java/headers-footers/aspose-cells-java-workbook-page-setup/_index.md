@@ -126,16 +126,21 @@ Considere explorar recursos adicionais, como formatação de células ou manipul
 Pronto para aprimorar suas habilidades? Mergulhe fundo no [Documentação do Aspose.Cells](https://reference.aspose.com/cells/java/) e tente implementar essas técnicas em seus projetos hoje mesmo!
 
 ## Seção de perguntas frequentes
-1. **Para que é usado o Aspose.Cells para Java?**
-   - É uma biblioteca poderosa para manipulação de arquivos do Excel, permitindo que desenvolvedores criem, modifiquem e gerenciem pastas de trabalho programaticamente.
-2. **Posso usar o Aspose.Cells sem uma licença?**
-   - Sim, mas com recursos limitados. Uma licença temporária ou permanente é necessária para acesso total.
-3. **Como adiciono dados à minha pasta de trabalho depois de criada?**
-   - Utilize o `Worksheet` e `Cells` classes para inserir e manipular dados em suas planilhas.
-4. **O Aspose.Cells é compatível com todas as versões do Excel?**
-   - Ele suporta uma ampla variedade de formatos do Excel, garantindo compatibilidade entre diferentes versões.
-5. **Quais são alguns problemas comuns ao usar o Aspose.Cells?**
-   - Os desafios comuns incluem gerenciar grandes conjuntos de dados com eficiência e configurar as configurações de página corretamente — consulte a documentação para obter dicas de solução de problemas.
+
+**Para que é usado o Aspose.Cells para Java?**  
+É uma biblioteca poderosa para manipulação de arquivos do Excel, permitindo que desenvolvedores criem, modifiquem e gerenciem pastas de trabalho programaticamente.
+
+**Posso usar o Aspose.Cells sem uma licença?**  
+Sim, mas com recursos limitados. Uma licença temporária ou permanente é necessária para acesso total.
+
+**Como adiciono dados à minha pasta de trabalho depois de criada?**  
+Utilize o `Worksheet` e `Cells` classes para inserir e manipular dados em suas planilhas.
+
+**O Aspose.Cells é compatível com todas as versões do Excel?**  
+Ele suporta uma ampla variedade de formatos do Excel, garantindo compatibilidade entre diferentes versões.
+
+**Quais são alguns problemas comuns ao usar o Aspose.Cells?**  
+Os desafios comuns incluem gerenciar grandes conjuntos de dados com eficiência e configurar as configurações de página corretamente — consulte a documentação para obter dicas de solução de problemas.
 
 ## Recursos
 - [Documentação do Aspose.Cells](https://reference.aspose.com/cells/java/)

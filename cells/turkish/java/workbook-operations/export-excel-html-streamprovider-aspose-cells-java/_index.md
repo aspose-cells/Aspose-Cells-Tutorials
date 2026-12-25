@@ -175,16 +175,20 @@ Aspose.Cells özelliklerini daha fazla keşfetmek için daha gelişmiş işlevle
 
 ## SSS Bölümü
 
-1. **IStreamProvider ne için kullanılır?**
-   - Dosya dışa aktarımları sırasında özel akış işlemlerini yönetmek ve verilerin nasıl ve nereye yazılacağı üzerinde kontrol sağlamak için kullanılır.
-2. **Maven projesine Aspose.Cells nasıl kurulur?**
-   - Yukarıda verilen bağımlılık kod parçacığını şuraya ekleyin: `pom.xml`.
-3. **Excel dosyalarını HTML dışındaki formatlara aktarabilir miyim?**
-   - Evet, Aspose.Cells PDF, CSV ve daha fazlası gibi birden fazla dosya formatını destekler.
-4. **Java için Aspose.Cells kullanmanın faydaları nelerdir?**
-   - Java uygulamalarında Excel dosyalarını yönetmek için kapsamlı işlevsellik, yüksek performans ve kullanım kolaylığı sunar.
-5. **Büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**
-   - Bellek kullanımını etkili bir şekilde yönetmek için akış sağlayıcı uygulamanızı optimize edin ve gerekirse verileri parçalar halinde işlemeyi göz önünde bulundurun.
+**IStreamProvider ne için kullanılır?**  
+Dosya dışa aktarımları sırasında özel akış işlemlerini yönetmek ve verilerin nasıl ve nereye yazılacağı üzerinde kontrol sağlamak için kullanılır.
+
+**Maven projesine Aspose.Cells nasıl kurulur?**  
+Yukarıda verilen bağımlılık kod parçacığını şuraya ekleyin: `pom.xml`.
+
+**Excel dosyalarını HTML dışındaki formatlara aktarabilir miyim?**  
+Evet, Aspose.Cells PDF, CSV ve daha fazlası gibi birden fazla dosya formatını destekler.
+
+**Java için Aspose.Cells kullanmanın faydaları nelerdir?**  
+Java uygulamalarında Excel dosyalarını yönetmek için kapsamlı işlevsellik, yüksek performans ve kullanım kolaylığı sunar.
+
+**Büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**  
+Bellek kullanımını etkili bir şekilde yönetmek için akış sağlayıcı uygulamanızı optimize edin ve gerekirse verileri parçalar halinde işlemeyi göz önünde bulundurun.
 
 ## Kaynaklar
 

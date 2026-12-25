@@ -148,16 +148,20 @@ Aprendió a configurar carpetas de fuentes personalizadas y a gestionar la susti
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué pasa si mis fuentes personalizadas no se cargan?**
-   - Asegúrese de que los directorios de fuentes estén correctamente especificados y sean accesibles.
-2. **¿Puedo sustituir varias fuentes a la vez?**
-   - Sí, usar `SetFontSubstitutes` con una gama de alternativas.
-3. **¿Existe un impacto en el rendimiento al utilizar muchas carpetas de fuentes?**
-   - Minimiza la cantidad de directorios para obtener un rendimiento óptimo.
-4. **¿Cómo manejo los problemas de licencia durante el desarrollo?**
-   - Solicite una licencia temporal para utilizar completamente las funciones de Aspose.Cells.
-5. **¿Puedo administrar fuentes en aplicaciones que solo utilizan memoria?**
-   - Sí, usar `MemoryFontSource` para cargar fuentes directamente desde la memoria.
+**¿Qué pasa si mis fuentes personalizadas no se cargan?**  
+Asegúrese de que los directorios de fuentes estén correctamente especificados y sean accesibles.
+
+**¿Puedo sustituir varias fuentes a la vez?**  
+Sí, usar `SetFontSubstitutes` con una gama de alternativas.
+
+**¿Existe un impacto en el rendimiento al utilizar muchas carpetas de fuentes?**  
+Minimiza la cantidad de directorios para obtener un rendimiento óptimo.
+
+**¿Cómo manejo los problemas de licencia durante el desarrollo?**  
+Solicite una licencia temporal para utilizar completamente las funciones de Aspose.Cells.
+
+**¿Puedo administrar fuentes en aplicaciones que solo utilizan memoria?**  
+Sí, usar `MemoryFontSource` para cargar fuentes directamente desde la memoria.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/cells/net/)

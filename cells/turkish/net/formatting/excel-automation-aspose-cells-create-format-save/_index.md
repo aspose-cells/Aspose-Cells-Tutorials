@@ -172,20 +172,20 @@ Aspose.Cells özelliklerini daha fazla keşfetmek için kapsamlı incelemesine g
 
 ## SSS Bölümü
 
-1. **Aspose.Cells için geçici lisansı nasıl alabilirim?**
-   Ziyaret edin [geçici lisans sayfası](https://purchase.aspose.com/temporary-license/) başvurmak.
+**Aspose.Cells için geçici lisansı nasıl alabilirim?**  
+Ziyaret edin [geçici lisans sayfası](https://purchase.aspose.com/temporary-license/) başvurmak.
 
-2. **Aspose.Cells'i .NET Core veya .NET 5/6 ile kullanabilir miyim?**
-   Evet, Aspose.Cells .NET Standard'ı destekler ve bu sayede .NET Core ve daha yeni sürümlerle uyumludur.
+**Aspose.Cells'i .NET Core veya .NET 5/6 ile kullanabilir miyim?**  
+Evet, Aspose.Cells .NET Standard'ı destekler ve bu sayede .NET Core ve daha yeni sürümlerle uyumludur.
 
-3. **Koşullu biçimlendirmede iki renkli ve üç renkli ölçekler arasındaki fark nedir?**
-   İki renkli ölçekler iki renk arasında bir gradyan kullanırken, üç renkli ölçekler medyan değerleri temsil eden bir ara renk içerir.
+**Koşullu biçimlendirmede iki renkli ve üç renkli ölçekler arasındaki fark nedir?**  
+İki renkli ölçekler iki renk arasında bir gradyan kullanırken, üç renkli ölçekler medyan değerleri temsil eden bir ara renk içerir.
 
-4. **Çalışma kitabını kaydederken oluşan hataları nasıl giderebilirim?**
-   Dosya yollarının doğru olduğundan emin olun, çıktı dizininde yazma izinlerini kontrol edin ve Aspose.Cells lisansınızın geçerli olduğunu doğrulayın.
+**Çalışma kitabını kaydederken oluşan hataları nasıl giderebilirim?**  
+Dosya yollarının doğru olduğundan emin olun, çıktı dizininde yazma izinlerini kontrol edin ve Aspose.Cells lisansınızın geçerli olduğunu doğrulayın.
 
-5. **Aspose.Cells ile ilgili sorunlarla karşılaşırsam topluluk desteğini nerede bulabilirim?**
-   The [Aspose forumları](https://forum.aspose.com/c/cells/9) Geliştiriciler ve Aspose ekibinden sorun giderme ve ipuçları için harika bir kaynaktır.
+**Aspose.Cells ile ilgili sorunlarla karşılaşırsam topluluk desteğini nerede bulabilirim?**  
+The [Aspose forumları](https://forum.aspose.com/c/cells/9) Geliştiriciler ve Aspose ekibinden sorun giderme ve ipuçları için harika bir kaynaktır.
 
 ## Kaynaklar
 - **Belgeleme**: Kapsamlı kılavuzlar ve API referansları [Aspose Belgeleri](https://reference.aspose.com/cells/net/)

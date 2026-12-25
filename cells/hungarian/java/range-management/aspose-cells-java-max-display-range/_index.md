@@ -94,16 +94,22 @@ Az Aspose.Cells segítségével a Java munkalapok maximális megjelenítési tar
 - Fedezzen fel további funkciókat, például a cellaformázást és a diagramkészítést.
 Készen állsz a gyakorlatba ültetni? Próbáld meg megvalósítani a megoldást a következő projektedben!
 ## GYIK szekció
-1. **Mi a maximális megjelenítési tartomány az Aspose.Cells for Java fájlban?**
-   - Az Excel-munkalap egyetlen képernyőjén vagy oldalán látható legnagyobb összefüggő cellablokkra utal.
-2. **Használhatom az Aspose.Cells-t licenc nélkül?**
-   - Igen, de korlátozott funkcionalitással a próbaidőszak alatt.
-3. **Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**
-   - Az Aspose.Cells által biztosított streamelési lehetőségek használatával hatékonyan kezelheti a memóriahasználatot.
-4. **Milyen gyakori problémák merülnek fel a megjelenítési tartományok elérésekor?**
-   - A helytelen fájlelérési utak vagy a nem konfigurált licencek hibákhoz vezethetnek.
-5. **Hol találok további információt az Aspose.Cells for Java-ról?**
-   - Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/java/) és fedezze fel a weboldalukon elérhető különféle forrásokat.
+
+**Mi a maximális megjelenítési tartomány az Aspose.Cells for Java fájlban?**  
+Az Excel-munkalap egyetlen képernyőjén vagy oldalán látható legnagyobb összefüggő cellablokkra utal.
+
+**Használhatom az Aspose.Cells-t licenc nélkül?**  
+Igen, de korlátozott funkcionalitással a próbaidőszak alatt.
+
+**Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**  
+Az Aspose.Cells által biztosított streamelési lehetőségek használatával hatékonyan kezelheti a memóriahasználatot.
+
+**Milyen gyakori problémák merülnek fel a megjelenítési tartományok elérésekor?**  
+A helytelen fájlelérési utak vagy a nem konfigurált licencek hibákhoz vezethetnek.
+
+**Hol találok további információt az Aspose.Cells for Java-ról?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/java/) és fedezze fel a weboldalukon elérhető különféle forrásokat.
+
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Cells Java referencia](https://reference.aspose.com/cells/java/)
 - **Letöltés:** [Aspose kiadások](https://releases.aspose.com/cells/java/)

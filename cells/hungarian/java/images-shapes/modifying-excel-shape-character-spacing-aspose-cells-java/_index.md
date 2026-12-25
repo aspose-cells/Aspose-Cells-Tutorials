@@ -153,16 +153,21 @@ Gratulálunk! Megtanulta, hogyan tölthet be egy Excel-munkafüzetet, hogyan ér
 Próbáld ki ezeket a technikákat a mai projektjeidben is!
 
 ## GYIK szekció
-1. **Mi a különbség a karakterköz és a sorköz között?**
-   - A karakterköz a karakterek közötti térközt állítja be; a sorköz a szöveg sorai közötti térközt állítja be.
-2. **Használhatom az Aspose.Cells-t más programozási nyelvekkel?**
-   - Igen, az Aspose kínál könyvtárakat .NET, C++, Python stb. nyelvekhez.
-3. **Szükséges licenc az Aspose.Cells használatának megkezdéséhez?**
-   - Ingyenes próbaverzió érhető el, de a teljes funkciók használatához megvásárolt vagy ideiglenes licencre van szükség.
-4. **Hogyan kezelhetek nagyméretű Excel fájlokat hatékonyan az Aspose.Cells segítségével?**
-   - Használjon memóriakezelési technikákat, és fontolja meg a Java környezet beállításainak optimalizálását.
-5. **Testreszabhatom a karakterközön kívül más szövegtulajdonságokat is?**
-   - Természetesen! A betűméretet, színt, stílust és egyebeket hasonló metódusokkal módosíthatod az Aspose.Cells-ben.
+
+**Mi a különbség a karakterköz és a sorköz között?**  
+A karakterköz a karakterek közötti térközt állítja be; a sorköz a szöveg sorai közötti térközt állítja be.
+
+**Használhatom az Aspose.Cells-t más programozási nyelvekkel?**  
+Igen, az Aspose kínál könyvtárakat .NET, C++, Python stb. nyelvekhez.
+
+**Szükséges licenc az Aspose.Cells használatának megkezdéséhez?**  
+Ingyenes próbaverzió érhető el, de a teljes funkciók használatához megvásárolt vagy ideiglenes licencre van szükség.
+
+**Hogyan kezelhetek nagyméretű Excel fájlokat hatékonyan az Aspose.Cells segítségével?**  
+Használjon memóriakezelési technikákat, és fontolja meg a Java környezet beállításainak optimalizálását.
+
+**Testreszabhatom a karakterközön kívül más szövegtulajdonságokat is?**  
+Természetesen! A betűméretet, színt, stílust és egyebeket hasonló metódusokkal módosíthatod az Aspose.Cells-ben.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

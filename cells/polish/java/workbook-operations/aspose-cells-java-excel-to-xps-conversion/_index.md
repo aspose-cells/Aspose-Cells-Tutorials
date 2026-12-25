@@ -119,16 +119,20 @@ Aby dowiedzieć się więcej, rozważ eksperymentowanie z innymi formatami konwe
 
 ## Sekcja FAQ
 
-1. **Jaka jest różnica między XPS i PDF?**
-   - Oba formaty mają stały układ, ale XPS został opracowany przez Microsoft, a PDF przez Adobe.
-2. **Czy mogę przekonwertować wiele arkuszy w pliku Excel na jeden dokument XPS?**
-   - Tak, Aspose.Cells obsługuje wszystkie arkusze skoroszytu podczas konwersji.
-3. **Jak mogę mieć pewność, że przekonwertowany plik XPS zachowa formatowanie z programu Excel?**
-   - Aspose.Cells został zaprojektowany tak, aby zachować większość cech formatowania podczas konwersji.
-4. **Czy istnieje sposób na zbiorczą konwersję wielu plików na raz?**
-   - Zaimplementuj pętlę w swojej aplikacji Java, aby przetwarzać wiele plików sekwencyjnie.
-5. **Czy mogę stosować tę metodę w przypadku dużych zbiorów danych bez problemów z wydajnością?**
-   - Tak, optymalizacja wykorzystania pamięci i korzystanie z efektywnych praktyk przetwarzania danych może złagodzić problemy z wydajnością.
+**Jaka jest różnica między XPS i PDF?**  
+Oba formaty mają stały układ, ale XPS został opracowany przez Microsoft, a PDF przez Adobe.
+
+**Czy mogę przekonwertować wiele arkuszy w pliku Excel na jeden dokument XPS?**  
+Tak, Aspose.Cells obsługuje wszystkie arkusze skoroszytu podczas konwersji.
+
+**Jak mogę mieć pewność, że przekonwertowany plik XPS zachowa formatowanie z programu Excel?**  
+Aspose.Cells został zaprojektowany tak, aby zachować większość cech formatowania podczas konwersji.
+
+**Czy istnieje sposób na zbiorczą konwersję wielu plików na raz?**  
+Zaimplementuj pętlę w swojej aplikacji Java, aby przetwarzać wiele plików sekwencyjnie.
+
+**Czy mogę stosować tę metodę w przypadku dużych zbiorów danych bez problemów z wydajnością?**  
+Tak, optymalizacja wykorzystania pamięci i korzystanie z efektywnych praktyk przetwarzania danych może złagodzić problemy z wydajnością.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/java/)

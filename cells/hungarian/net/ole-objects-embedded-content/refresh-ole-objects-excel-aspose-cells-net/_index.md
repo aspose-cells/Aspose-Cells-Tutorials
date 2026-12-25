@@ -136,20 +136,20 @@ Készen állsz a megoldás gyakorlatba ültetésére? Próbáld ki a következő
 
 ## GYIK szekció (H2)
 
-1. **Mi az Aspose.Cells .NET-hez?**
-   - Ez egy olyan könyvtár, amely kiterjedt funkciókat biztosít az Excel-fájlok programozott kezeléséhez.
+**Mi az Aspose.Cells .NET-hez?**  
+Ez egy olyan könyvtár, amely kiterjedt funkciókat biztosít az Excel-fájlok programozott kezeléséhez.
 
-2. **Frissíthetek egyszerre több OLE objektumot?**
-   - Igen, iterálhatsz a következőn keresztül: `OleObjects` gyűjtemény a beállításhoz `AutoLoad` tulajdonság minden objektumhoz külön-külön.
+**Frissíthetek egyszerre több OLE objektumot?**  
+Igen, iterálhatsz a következőn keresztül: `OleObjects` gyűjtemény a beállításhoz `AutoLoad` tulajdonság minden objektumhoz külön-külön.
 
-3. **Az Aspose.Cells kompatibilis az Excel összes verziójával?**
-   - Számos Excel formátumot támogat, de mindig ellenőrizze a kompatibilitást az adott verzióval.
+**Az Aspose.Cells kompatibilis az Excel összes verziójával?**  
+Számos Excel formátumot támogat, de mindig ellenőrizze a kompatibilitást az adott verzióval.
 
-4. **Hogyan kezeljem a hibákat OLE objektumokkal való munka során?**
-   - Implementáljon robusztus hibakezelést try-catch blokkok használatával a kivételek szabályos kezeléséhez.
+**Hogyan kezeljem a hibákat OLE objektumokkal való munka során?**  
+Implementáljon robusztus hibakezelést try-catch blokkok használatával a kivételek szabályos kezeléséhez.
 
-5. **Milyen gyakori problémák merülhetnek fel az OLE objektumok frissítésekor?**
-   - A gyakori kihívások közé tartoznak a helytelen fájlelérési utak és engedélyek, amelyeket alapos ellenőrzésekkel lehet enyhíteni.
+**Milyen gyakori problémák merülhetnek fel az OLE objektumok frissítésekor?**  
+A gyakori kihívások közé tartoznak a helytelen fájlelérési utak és engedélyek, amelyeket alapos ellenőrzésekkel lehet enyhíteni.
 
 ## Erőforrás
 

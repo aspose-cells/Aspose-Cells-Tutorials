@@ -112,16 +112,21 @@ En suivant ce tutoriel, vous avez appris à étendre le moteur de calcul en util
 Pour explorer davantage les fonctionnalités d'Aspose.Cells, pensez à expérimenter d'autres fonctions ou à intégrer cette solution à des projets plus vastes. Les possibilités sont vastes !
 
 ## Section FAQ
-1. **Comment intégrer des moteurs de calcul personnalisés aux systèmes existants ?**
-   - Assurez la compatibilité en testant les points d’intégration et en adaptant les flux de données si nécessaire.
-2. **Puis-je modifier d’autres fonctions Excel en plus de SOMME en utilisant Aspose.Cells ?**
-   - Oui, vous pouvez étendre le moteur pour modifier le comportement de n'importe quelle fonction Excel.
-3. **Que faire si mes calculs nécessitent une logique plus complexe que l’ajout d’une valeur constante ?**
-   - Vous pouvez implémenter des instructions conditionnelles et une logique supplémentaire dans votre `calculate` méthode.
-4. **Comment gérer les erreurs dans les fonctions de calcul personnalisées ?**
-   - Implémentez la gestion des exceptions autour des opérations critiques pour gérer les entrées inattendues avec élégance.
-5. **Cette solution est-elle évolutive pour les applications d’entreprise ?**
-   - Avec une gestion appropriée des ressources, cette approche est hautement évolutive pour les applications à grande échelle.
+
+**Comment intégrer des moteurs de calcul personnalisés aux systèmes existants ?**  
+Assurez la compatibilité en testant les points d’intégration et en adaptant les flux de données si nécessaire.
+
+**Puis-je modifier d’autres fonctions Excel en plus de SOMME en utilisant Aspose.Cells ?**  
+Oui, vous pouvez étendre le moteur pour modifier le comportement de n'importe quelle fonction Excel.
+
+**Que faire si mes calculs nécessitent une logique plus complexe que l’ajout d’une valeur constante ?**  
+Vous pouvez implémenter des instructions conditionnelles et une logique supplémentaire dans votre `calculate` méthode.
+
+**Comment gérer les erreurs dans les fonctions de calcul personnalisées ?**  
+Implémentez la gestion des exceptions autour des opérations critiques pour gérer les entrées inattendues avec élégance.
+
+**Cette solution est-elle évolutive pour les applications d’entreprise ?**  
+Avec une gestion appropriée des ressources, cette approche est hautement évolutive pour les applications à grande échelle.
 
 ## Ressources
 - [Documentation Java d'Aspose.Cells](https://reference.aspose.com/cells/java/)

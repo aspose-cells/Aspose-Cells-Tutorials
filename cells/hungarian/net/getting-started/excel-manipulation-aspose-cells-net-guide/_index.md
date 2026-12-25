@@ -177,16 +177,20 @@ Következő lépésként érdemes lehet megfontolni az Aspose.Cells által kín�
 
 ## GYIK szekció
 
-1. **Hogyan kezelhetek nagy Excel fájlokat az Aspose.Cells segítségével?**
-   - A jobb teljesítmény érdekében érdemes lehet streamelési API-kat és kötegelt feldolgozást használni.
-2. **Módosíthatok csak bizonyos munkalapokat?**
-   - Igen, az egyes munkalapok eléréséhez index vagy név alapján kell hozzáférni a munkafüzetben. `Worksheets` gyűjtemény.
-3. **Mi van, ha licencelési problémákba ütközöm fejlesztés közben?**
-   - Győződjön meg arról, hogy az ideiglenes licence megfelelően van beállítva, és érvényes a projekt tesztelési fázisának időtartama alatt.
-4. **Képes az Aspose.Cells összetett Excel-képleteket kezelni?**
-   - Abszolút, a képletek széles skáláját támogatja, beleértve az egyéni függvényeket is.
-5. **Hogyan oldhatom meg az oldalbeállítás-módosításokkal kapcsolatos hibákat?**
-   - Ellenőrizze, hogy a `PageSetup` Az objektum nem null értékű, mielőtt megpróbálnánk módosítani a tulajdonságait.
+**Hogyan kezelhetek nagy Excel fájlokat az Aspose.Cells segítségével?**  
+A jobb teljesítmény érdekében érdemes lehet streamelési API-kat és kötegelt feldolgozást használni.
+
+**Módosíthatok csak bizonyos munkalapokat?**  
+Igen, az egyes munkalapok eléréséhez index vagy név alapján kell hozzáférni a munkafüzetben. `Worksheets` gyűjtemény.
+
+**Mi van, ha licencelési problémákba ütközöm fejlesztés közben?**  
+Győződjön meg arról, hogy az ideiglenes licence megfelelően van beállítva, és érvényes a projekt tesztelési fázisának időtartama alatt.
+
+**Képes az Aspose.Cells összetett Excel-képleteket kezelni?**  
+Abszolút, a képletek széles skáláját támogatja, beleértve az egyéni függvényeket is.
+
+**Hogyan oldhatom meg az oldalbeállítás-módosításokkal kapcsolatos hibákat?**  
+Ellenőrizze, hogy a `PageSetup` Az objektum nem null értékű, mielőtt megpróbálnánk módosítani a tulajdonságait.
 
 ## Erőforrás
 

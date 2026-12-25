@@ -227,5 +227,5 @@ Explore mais recursos do Aspose.Cells verificando o [documentação](https://ref
 
 ## Seção de perguntas frequentes
 
-1. **Como lidar com arquivos grandes do Excel?**
-   - Utilize processamento em lote e métodos assíncronos para gerenciar grandes conjuntos de dados com eficiência.
+**Como lidar com arquivos grandes do Excel?**  
+Utilize processamento em lote e métodos assíncronos para gerenciar grandes conjuntos de dados com eficiência.

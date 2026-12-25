@@ -141,16 +141,21 @@ Dans ce tutoriel, vous avez appris à charger un fichier Excel, à accéder à d
 **Prochaines étapes**:Essayez d'intégrer ces fonctionnalités dans une application plus grande ou explorez les fonctionnalités supplémentaires offertes par Aspose.Cells.
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Cells pour .NET ?**
-   - Une bibliothèque puissante pour la gestion des fichiers Excel dans les applications .NET.
-2. **Puis-je utiliser Aspose.Cells avec Java ?**
-   - Ce tutoriel se concentre sur l’utilisation d’Aspose.Cells pour .NET, mais la bibliothèque prend également en charge Java.
-3. **Comment gérer des fichiers Excel volumineux ?**
-   - Utilisez les flux et optimisez l’utilisation de la mémoire comme indiqué dans la section Considérations sur les performances.
-4. **Existe-t-il une version gratuite d'Aspose.Cells ?**
-   - Une version d'essai est disponible avec certaines limitations. Envisagez d'obtenir une licence temporaire ou complète pour une utilisation prolongée.
-5. **Où puis-je obtenir de l’aide si je rencontre des problèmes ?**
-   - Visitez le [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9) pour obtenir de l'aide.
+
+**Qu'est-ce qu'Aspose.Cells pour .NET ?**  
+Une bibliothèque puissante pour la gestion des fichiers Excel dans les applications .NET.
+
+**Puis-je utiliser Aspose.Cells avec Java ?**  
+Ce tutoriel se concentre sur l’utilisation d’Aspose.Cells pour .NET, mais la bibliothèque prend également en charge Java.
+
+**Comment gérer des fichiers Excel volumineux ?**  
+Utilisez les flux et optimisez l’utilisation de la mémoire comme indiqué dans la section Considérations sur les performances.
+
+**Existe-t-il une version gratuite d'Aspose.Cells ?**  
+Une version d'essai est disponible avec certaines limitations. Envisagez d'obtenir une licence temporaire ou complète pour une utilisation prolongée.
+
+**Où puis-je obtenir de l’aide si je rencontre des problèmes ?**  
+Visitez le [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9) pour obtenir de l'aide.
 
 ## Ressources
 - **Documentation**: [Documentation Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

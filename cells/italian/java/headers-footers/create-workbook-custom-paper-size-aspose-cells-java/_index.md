@@ -146,16 +146,21 @@ In questo tutorial, abbiamo esplorato come creare cartelle di lavoro, personaliz
 Per esplorare ulteriormente le funzionalità di Aspose.Cells, approfondisci [documentazione](https://reference.aspose.com/cells/java/) oppure sperimenta diverse configurazioni in base alle tue esigenze.
 
 ## Sezione FAQ
-1. **Come faccio a modificare il formato carta predefinito?**
-   - Utilizzo `customPaperSize()` metodo nella classe PageSetup.
-2. **Aspose.Cells è in grado di gestire in modo efficiente file Excel di grandi dimensioni?**
-   - Sì, è progettato per gestire grandi set di dati con prestazioni ottimizzate.
-3. **È necessaria una licenza per utilizzare Aspose.Cells?**
-   - È disponibile una prova gratuita; tuttavia, per l'uso commerciale è necessaria una licenza.
-4. **Come posso convertire un file Excel in PDF utilizzando Java?**
-   - Utilizzare il `save()` metodo con `SaveFormat.PDF`.
-5. **Quali sono alcuni problemi comuni quando si impostano formati di carta personalizzati?**
-   - Verificare che le dimensioni siano in linea con le capacità della stampante e controllare la configurazione dell'ambiente.
+
+**Come faccio a modificare il formato carta predefinito?**  
+Utilizzo `customPaperSize()` metodo nella classe PageSetup.
+
+**Aspose.Cells è in grado di gestire in modo efficiente file Excel di grandi dimensioni?**  
+Sì, è progettato per gestire grandi set di dati con prestazioni ottimizzate.
+
+**È necessaria una licenza per utilizzare Aspose.Cells?**  
+È disponibile una prova gratuita; tuttavia, per l'uso commerciale è necessaria una licenza.
+
+**Come posso convertire un file Excel in PDF utilizzando Java?**  
+Utilizzare il `save()` metodo con `SaveFormat.PDF`.
+
+**Quali sono alcuni problemi comuni quando si impostano formati di carta personalizzati?**  
+Verificare che le dimensioni siano in linea con le capacità della stampante e controllare la configurazione dell'ambiente.
 
 ## Risorse
 - [Documentazione](https://reference.aspose.com/cells/java/)

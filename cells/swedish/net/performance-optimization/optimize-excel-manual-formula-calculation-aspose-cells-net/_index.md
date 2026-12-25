@@ -128,16 +128,21 @@ Genom att ställa in formelberäkningsläget i din Excel-arbetsbok till manuellt
 **Nästa steg**Experimentera med olika arbetsböcker och utforska ytterligare funktioner i Aspose.Cells för att ytterligare optimera dina Excel-automatiseringsprojekt.
 
 ## FAQ-sektion
-1. **Vad är Aspose.Cells för .NET?**
-   - Det är ett robust bibliotek som låter utvecklare skapa, manipulera och konvertera Excel-filer programmatiskt utan att behöva installera Microsoft Office.
-2. **Hur förbättrar manuell beräkning prestandan?**
-   - Genom att förhindra automatiska omberäkningar vid varje ändring minskar det bearbetningstiden och ökar effektiviteten.
-3. **Kan jag växla tillbaka till automatiska beräkningar om det behövs?**
-   - Ja, du kan ställa in `CalculationMode` egendom tillbaka till `Automatic`.
-4. **Är Aspose.Cells gratis att använda?**
-   - En testversion finns tillgänglig för teständamål. För att få alla funktioner krävs en licens.
-5. **Var kan jag hitta fler resurser om hur man använder Aspose.Cells för .NET?**
-   - Besök [Aspose-dokumentation](https://reference.aspose.com/cells/net/) och utforska andra länkar i den här guiden för ytterligare support och nedladdningar.
+
+**Vad är Aspose.Cells för .NET?**  
+Det är ett robust bibliotek som låter utvecklare skapa, manipulera och konvertera Excel-filer programmatiskt utan att behöva installera Microsoft Office.
+
+**Hur förbättrar manuell beräkning prestandan?**  
+Genom att förhindra automatiska omberäkningar vid varje ändring minskar det bearbetningstiden och ökar effektiviteten.
+
+**Kan jag växla tillbaka till automatiska beräkningar om det behövs?**  
+Ja, du kan ställa in `CalculationMode` egendom tillbaka till `Automatic`.
+
+**Är Aspose.Cells gratis att använda?**  
+En testversion finns tillgänglig för teständamål. För att få alla funktioner krävs en licens.
+
+**Var kan jag hitta fler resurser om hur man använder Aspose.Cells för .NET?**  
+Besök [Aspose-dokumentation](https://reference.aspose.com/cells/net/) och utforska andra länkar i den här guiden för ytterligare support och nedladdningar.
 
 ## Resurser
 - [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/)

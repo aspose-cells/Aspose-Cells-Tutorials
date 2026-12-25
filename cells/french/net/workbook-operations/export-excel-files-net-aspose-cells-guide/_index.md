@@ -133,20 +133,21 @@ Envisagez d'explorer des fonctionnalités supplémentaires d'Aspose.Cells telles
 **Appel à l'action :** Essayez de mettre en œuvre cette solution dans votre prochain projet pour découvrir les avantages de première main !
 
 ## Section FAQ (H2)
-1. **Comment gérer des fichiers Excel volumineux avec Aspose.Cells ?**
-   - Utilisez les fonctionnalités de streaming et optimisez les paramètres de mémoire pour de meilleures performances.
 
-2. **Puis-je exporter des données d'une base de données directement vers un fichier Excel à l'aide d'Aspose.Cells ?**
-   - Oui, intégrez vos requêtes de base de données dans le processus de création du classeur.
+**Comment gérer des fichiers Excel volumineux avec Aspose.Cells ?**  
+Utilisez les fonctionnalités de streaming et optimisez les paramètres de mémoire pour de meilleures performances.
 
-3. **Dans quels formats Aspose.Cells peut-il enregistrer des fichiers ?**
-   - Prend en charge divers formats tels que XLSX, CSV, PDF, etc.
+**Puis-je exporter des données d'une base de données directement vers un fichier Excel à l'aide d'Aspose.Cells ?**  
+Oui, intégrez vos requêtes de base de données dans le processus de création du classeur.
 
-4. **Existe-t-il une prise en charge du formatage personnalisé dans les fichiers Excel exportés ?**
-   - Absolument, utilisez les options de style fournies par Aspose.Cells pour personnaliser vos feuilles de calcul.
+**Dans quels formats Aspose.Cells peut-il enregistrer des fichiers ?**  
+Prend en charge divers formats tels que XLSX, CSV, PDF, etc.
 
-5. **Comment résoudre les erreurs d’exportation de fichiers ?**
-   - Vérifiez les autorisations du serveur, assurez-vous d'une initialisation correcte du `HttpResponse` objet et consultez les journaux d'erreurs pour obtenir des messages détaillés.
+**Existe-t-il une prise en charge du formatage personnalisé dans les fichiers Excel exportés ?**  
+Absolument, utilisez les options de style fournies par Aspose.Cells pour personnaliser vos feuilles de calcul.
+
+**Comment résoudre les erreurs d’exportation de fichiers ?**  
+Vérifiez les autorisations du serveur, assurez-vous d'une initialisation correcte du `HttpResponse` objet et consultez les journaux d'erreurs pour obtenir des messages détaillés.
 
 ## Ressources
 - [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/)

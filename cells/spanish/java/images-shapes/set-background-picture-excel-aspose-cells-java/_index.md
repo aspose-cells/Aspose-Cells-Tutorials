@@ -136,16 +136,21 @@ En este tutorial, hemos explorado cómo configurar una imagen de fondo para una 
 **Próximos pasos**:Explore más opciones de personalización con Aspose.Cells o intente integrar esta función en sus proyectos existentes.
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo uso Aspose.Cells para archivos grandes de Excel?**
-   - Optimice el uso de la memoria mediante el uso de `Workbook` objetos de manera eficiente y minimizando el tamaño de las imágenes.
-2. **¿Puedo establecer una imagen de fondo en varias hojas de trabajo a la vez?**
-   - Sí, itere a través de la colección de hojas de trabajo y aplique imágenes según sea necesario.
-3. **¿Qué formatos son compatibles con las imágenes de fondo?**
-   - Se admiten formatos de imagen comunes como PNG, JPEG y BMP.
-4. **¿Cómo puedo solucionar errores en Aspose.Cells Java?**
-   - Verifique los registros y asegúrese de que su entorno cumpla con todos los requisitos de configuración.
-5. **¿Existe un límite en el tamaño del archivo de Excel cuando se utiliza Aspose.Cells?**
-   - Si bien el rendimiento puede degradarse con archivos muy grandes, no existe un límite estricto; optimice para obtener mejores resultados.
+
+**¿Cómo uso Aspose.Cells para archivos grandes de Excel?**  
+Optimice el uso de la memoria mediante el uso de `Workbook` objetos de manera eficiente y minimizando el tamaño de las imágenes.
+
+**¿Puedo establecer una imagen de fondo en varias hojas de trabajo a la vez?**  
+Sí, itere a través de la colección de hojas de trabajo y aplique imágenes según sea necesario.
+
+**¿Qué formatos son compatibles con las imágenes de fondo?**  
+Se admiten formatos de imagen comunes como PNG, JPEG y BMP.
+
+**¿Cómo puedo solucionar errores en Aspose.Cells Java?**  
+Verifique los registros y asegúrese de que su entorno cumpla con todos los requisitos de configuración.
+
+**¿Existe un límite en el tamaño del archivo de Excel cuando se utiliza Aspose.Cells?**  
+Si bien el rendimiento puede degradarse con archivos muy grandes, no existe un límite estricto; optimice para obtener mejores resultados.
 
 ## Recursos
 - [Documentación de Java de Aspose.Cells](https://reference.aspose.com/cells/java/)

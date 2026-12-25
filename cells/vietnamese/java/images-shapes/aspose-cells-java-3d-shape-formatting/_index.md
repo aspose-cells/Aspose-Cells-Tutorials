@@ -143,16 +143,21 @@ Bước tiếp theo, hãy cân nhắc khám phá các tính năng bổ sung do A
 **Kêu gọi hành động**:Hãy thử triển khai giải pháp này vào dự án của bạn ngay hôm nay và xem nó nâng cao khả năng trình bày dữ liệu của bạn như thế nào!
 
 ## Phần Câu hỏi thường gặp
-1. **Phiên bản Java nào tương thích với Aspose.Cells?**
-   - Nên sử dụng JDK 8 trở lên để có hiệu suất tối ưu.
-2. **Tôi có thể áp dụng định dạng 3D cho tất cả các loại hình dạng không?**
-   - Có, hầu hết các hình dạng trong Excel đều hỗ trợ hiệu ứng ba chiều.
-3. **Làm thế nào để xử lý các tệp Excel lớn mà không gặp phải vấn đề về bộ nhớ?**
-   - Sử dụng API phát trực tuyến và đảm bảo quản lý đối tượng hiệu quả.
-4. **Có cách nào để dễ dàng khôi phục lại những thay đổi về định dạng 3D không?**
-   - Bạn có thể thiết lập lại thuộc tính hoặc tải tệp sao lưu gốc để khôi phục nhanh chóng.
-5. **Aspose.Cells có thể tích hợp với các thư viện Java khác không?**
-   - Có, nó hoạt động liền mạch với nhiều thư viện và framework Java khác nhau.
+
+**Phiên bản Java nào tương thích với Aspose.Cells?**  
+Nên sử dụng JDK 8 trở lên để có hiệu suất tối ưu.
+
+**Tôi có thể áp dụng định dạng 3D cho tất cả các loại hình dạng không?**  
+Có, hầu hết các hình dạng trong Excel đều hỗ trợ hiệu ứng ba chiều.
+
+**Làm thế nào để xử lý các tệp Excel lớn mà không gặp phải vấn đề về bộ nhớ?**  
+Sử dụng API phát trực tuyến và đảm bảo quản lý đối tượng hiệu quả.
+
+**Có cách nào để dễ dàng khôi phục lại những thay đổi về định dạng 3D không?**  
+Bạn có thể thiết lập lại thuộc tính hoặc tải tệp sao lưu gốc để khôi phục nhanh chóng.
+
+**Aspose.Cells có thể tích hợp với các thư viện Java khác không?**  
+Có, nó hoạt động liền mạch với nhiều thư viện và framework Java khác nhau.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/java/)

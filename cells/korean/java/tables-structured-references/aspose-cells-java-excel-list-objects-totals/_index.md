@@ -148,20 +148,20 @@ Aspose.Cells for Java를 마스터하면 복잡한 Excel 작업을 손쉽게 자
 
 ## FAQ 섹션
 
-1. **Java용 Aspose.Cells란 무엇인가요?**
-   - Java 애플리케이션에서 Excel 파일을 프로그래밍 방식으로 관리할 수 있는 강력한 라이브러리입니다.
+**Java용 Aspose.Cells란 무엇인가요?**  
+Java 애플리케이션에서 Excel 파일을 프로그래밍 방식으로 관리할 수 있는 강력한 라이브러리입니다.
 
-2. **Aspose.Cells를 사용하여 대용량 데이터 세트를 처리하려면 어떻게 해야 하나요?**
-   - 메모리 할당을 늘리고 스트리밍 기능을 사용하여 성능을 향상시킵니다.
+**Aspose.Cells를 사용하여 대용량 데이터 세트를 처리하려면 어떻게 해야 하나요?**  
+메모리 할당을 늘리고 스트리밍 기능을 사용하여 성능을 향상시킵니다.
 
-3. **총 계산 방법을 사용자 지정할 수 있나요?**
-   - 네, 다양한 열에 대해 SUM, AVERAGE 등 다양한 계산을 설정할 수 있습니다.
+**총 계산 방법을 사용자 지정할 수 있나요?**  
+네, 다양한 열에 대해 SUM, AVERAGE 등 다양한 계산을 설정할 수 있습니다.
 
-4. **프로젝트에서 Aspose.Cells를 설정할 때 흔히 발생하는 문제는 무엇입니까?**
-   - 올바른 버전 관리 및 라이브러리 경로를 확인하고 종속성 충돌이 있는지 확인하세요.
+**프로젝트에서 Aspose.Cells를 설정할 때 흔히 발생하는 문제는 무엇입니까?**  
+올바른 버전 관리 및 라이브러리 경로를 확인하고 종속성 충돌이 있는지 확인하세요.
 
-5. **Aspose.Cells에서 목록 객체를 사용하는 더 많은 예는 어디에서 볼 수 있나요?**
-   - 방문하세요 [Aspose.Cells Java 문서](https://reference.aspose.com/cells/java/) 자세한 가이드와 샘플을 확인하세요.
+**Aspose.Cells에서 목록 객체를 사용하는 더 많은 예는 어디에서 볼 수 있나요?**  
+방문하세요 [Aspose.Cells Java 문서](https://reference.aspose.com/cells/java/) 자세한 가이드와 샘플을 확인하세요.
 
 ## 자원
 - **선적 서류 비치:** [Aspose.Cells Java 문서](https://reference.aspose.com/cells/java/)

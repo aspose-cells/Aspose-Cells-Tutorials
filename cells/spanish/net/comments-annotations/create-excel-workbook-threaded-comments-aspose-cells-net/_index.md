@@ -120,16 +120,20 @@ Para explorar más a fondo, considere explorar las funciones más avanzadas de A
 
 ## Sección de preguntas frecuentes
 
-1. **¿Puedo utilizar Aspose.Cells sin una licencia?**
-   - Sí, pero con algunas limitaciones. Considere solicitar una licencia temporal o completa para disfrutar de todas las funciones.
-2. **¿Cuáles son los beneficios clave de usar comentarios enhebrados?**
-   - Los comentarios en cadena permiten que varios usuarios agreguen notas y comentarios sobre celdas específicas sin sobrescribir las entradas de los demás.
-3. **¿Cómo manejo archivos grandes de Excel con Aspose.Cells?**
-   - Utilice estrategias de administración de memoria y lotes para gestionar eficientemente el uso de recursos.
-4. **¿Existen alternativas a Aspose.Cells para .NET?**
-   - Si bien existen otras bibliotecas, Aspose.Cells es conocida por su amplio conjunto de características y su sólido rendimiento.
-5. **¿Puedo personalizar la apariencia de los comentarios?**
-   - Sí, puede utilizar funciones adicionales en Aspose.Cells para formatear y diseñar comentarios según sea necesario.
+**¿Puedo utilizar Aspose.Cells sin una licencia?**  
+Sí, pero con algunas limitaciones. Considere solicitar una licencia temporal o completa para disfrutar de todas las funciones.
+
+**¿Cuáles son los beneficios clave de usar comentarios enhebrados?**  
+Los comentarios en cadena permiten que varios usuarios agreguen notas y comentarios sobre celdas específicas sin sobrescribir las entradas de los demás.
+
+**¿Cómo manejo archivos grandes de Excel con Aspose.Cells?**  
+Utilice estrategias de administración de memoria y lotes para gestionar eficientemente el uso de recursos.
+
+**¿Existen alternativas a Aspose.Cells para .NET?**  
+Si bien existen otras bibliotecas, Aspose.Cells es conocida por su amplio conjunto de características y su sólido rendimiento.
+
+**¿Puedo personalizar la apariencia de los comentarios?**  
+Sí, puede utilizar funciones adicionales en Aspose.Cells para formatear y diseñar comentarios según sea necesario.
 
 ## Recursos
 - **Documentación**: [Documentación de Aspose.Cells](https://reference.aspose.com/cells/net/)

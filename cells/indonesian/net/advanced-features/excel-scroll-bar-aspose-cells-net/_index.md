@@ -146,16 +146,21 @@ Saat bekerja dengan kumpulan data besar atau banyak file, pertimbangkan praktik 
 Anda kini telah menguasai cara mengendalikan visibilitas bilah gulir di Excel menggunakan Aspose.Cells untuk .NET. Teknik-teknik ini meningkatkan kegunaan file Excel Anda sekaligus mengoptimalkan pengelolaan sumber daya selama operasi file. Cobalah mengintegrasikan fitur-fitur ini ke dalam proyek Anda atau jelajahi lebih jauh fungsi-fungsi yang ditawarkan oleh Aspose.Cells. Bereksperimenlah dan sesuaikan potongan kode yang disediakan di sini agar sesuai dengan kebutuhan Anda!
 
 ## GYIK szekció
-1. **Bagaimana cara mendapatkan lisensi untuk Aspose.Cells?**
-   - Látogatás [Az Aspose vásárlási oldala](https://purchase.aspose.com/buy) untuk pilihan dalam memperoleh lisensi.
-2. **Bisakah saya menyembunyikan bilah gulir di file Excel tanpa menyimpannya?**
-   - Ya, tetapi perubahan tidak akan bertahan kecuali disimpan ke disk.
-3. **Milyen előnyei vannak az Aspose.Cells használatának más könyvtárakkal szemben?**
-   - Aplikasi ini menyediakan fitur yang lengkap dan tidak memerlukan instalasi Microsoft Office.
-4. **Apakah mungkin untuk mengotomatisasi pemrosesan berkas Excel dengan Aspose.Cells?**
-   - Tentu saja! API-nya yang tangguh mendukung otomatisasi untuk berbagai tugas.
-5. **Bagaimana cara mengelola sumber daya secara efisien saat bekerja dengan file besar?**
-   - Használat `using` pernyataan untuk aliran, dan menutupnya segera setelah operasi selesai.
+
+**Bagaimana cara mendapatkan lisensi untuk Aspose.Cells?**  
+Látogatás [Az Aspose vásárlási oldala](https://purchase.aspose.com/buy) untuk pilihan dalam memperoleh lisensi.
+
+**Bisakah saya menyembunyikan bilah gulir di file Excel tanpa menyimpannya?**  
+Ya, tetapi perubahan tidak akan bertahan kecuali disimpan ke disk.
+
+**Milyen előnyei vannak az Aspose.Cells használatának más könyvtárakkal szemben?**  
+Aplikasi ini menyediakan fitur yang lengkap dan tidak memerlukan instalasi Microsoft Office.
+
+**Apakah mungkin untuk mengotomatisasi pemrosesan berkas Excel dengan Aspose.Cells?**  
+Tentu saja! API-nya yang tangguh mendukung otomatisasi untuk berbagai tugas.
+
+**Bagaimana cara mengelola sumber daya secara efisien saat bekerja dengan file besar?**  
+Használat `using` pernyataan untuk aliran, dan menutupnya segera setelah operasi selesai.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

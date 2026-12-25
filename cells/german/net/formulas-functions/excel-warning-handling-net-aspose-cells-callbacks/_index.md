@@ -147,20 +147,20 @@ Bereit, Ihre Anwendung zu verbessern? Tauchen Sie tiefer in die Aspose.Cells-Dok
 
 ## FAQ-Bereich
 
-1. **Was ist der primäre Anwendungsfall für IWarningCallback in Aspose.Cells?**
-   - Es wird zum Abfangen und Behandeln von Warnungen während Arbeitsmappenvorgängen verwendet, beispielsweise beim Laden von Dateien mit doppelten Namen.
+**Was ist der primäre Anwendungsfall für IWarningCallback in Aspose.Cells?**  
+Es wird zum Abfangen und Behandeln von Warnungen während Arbeitsmappenvorgängen verwendet, beispielsweise beim Laden von Dateien mit doppelten Namen.
 
-2. **Kann ich mehrere Arten von Warnungen verarbeiten?**
-   - Ja, Sie können Ihre `Warning` Methode zur Verwaltung verschiedener Warntypen durch Überprüfung auf unterschiedliche `WarningType` Werte.
+**Kann ich mehrere Arten von Warnungen verarbeiten?**  
+Ja, Sie können Ihre `Warning` Methode zur Verwaltung verschiedener Warntypen durch Überprüfung auf unterschiedliche `WarningType` Werte.
 
-3. **Wie erhalte ich eine temporäre Lizenz für Aspose.Cells?**
-   - Besuchen Sie die [Seite mit temporärer Lizenz](https://purchase.aspose.com/temporary-license/) und befolgen Sie die Anweisungen.
+**Wie erhalte ich eine temporäre Lizenz für Aspose.Cells?**  
+Besuchen Sie die [Seite mit temporärer Lizenz](https://purchase.aspose.com/temporary-license/) und befolgen Sie die Anweisungen.
 
-4. **Was muss ich bei der Integration dieser Lösung in eine bestehende Anwendung beachten?**
-   - Stellen Sie sicher, dass die Fehlerbehandlungs- und Protokollierungsmechanismen Ihrer Anwendung mit der Warnungsverwaltung von Aspose.Cells kompatibel sind.
+**Was muss ich bei der Integration dieser Lösung in eine bestehende Anwendung beachten?**  
+Stellen Sie sicher, dass die Fehlerbehandlungs- und Protokollierungsmechanismen Ihrer Anwendung mit der Warnungsverwaltung von Aspose.Cells kompatibel sind.
 
-5. **Gibt es eine Begrenzung für die Anzahl der Excel-Dateien, die gleichzeitig mit Aspose.Cells verarbeitet werden können?**
-   - Obwohl es keine inhärente Begrenzung gibt, hängt die Leistung von den Systemressourcen und der Speicherverwaltung ab.
+**Gibt es eine Begrenzung für die Anzahl der Excel-Dateien, die gleichzeitig mit Aspose.Cells verarbeitet werden können?**  
+Obwohl es keine inhärente Begrenzung gibt, hängt die Leistung von den Systemressourcen und der Speicherverwaltung ab.
 
 ## Ressourcen
 

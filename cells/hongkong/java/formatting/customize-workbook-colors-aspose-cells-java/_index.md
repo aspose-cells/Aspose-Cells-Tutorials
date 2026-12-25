@@ -194,20 +194,20 @@ workbook.save("ColorsAndPalette_out.xls", SaveFormat.EXCEL_97_TO_2003);
 
 ## 常見問題部分（H2）
 
-1. **如何安裝 Aspose.Cells for Java？**
-   - 使用如上所述的 Maven 或 Gradle 依賴項。
-   
-2. **我可以一次訂製多種顏色嗎？**
-   - 是的，循環索引以添加多種自訂顏色。
+**如何安裝 Aspose.Cells for Java？**  
+使用如上所述的 Maven 或 Gradle 依賴項。
 
-3. **如果指定的索引已經被佔用怎麼辦？**
-   - 選擇可用索引或使用以下方法刪除現有顏色 `removePaletteColor`。
+**我可以一次訂製多種顏色嗎？**  
+是的，循環索引以添加多種自訂顏色。
 
-4. **Aspose.Cells 與其他 Java IDE 相容嗎？**
-   - 它與 IntelliJ IDEA 和 Eclipse 等流行的 IDE 相容。
-   
-5. **存取單元格時如何處理錯誤？**
-   - 使用 try-catch 區塊來優雅地管理異常。
+**如果指定的索引已經被佔用怎麼辦？**  
+選擇可用索引或使用以下方法刪除現有顏色 `removePaletteColor`。
+
+**Aspose.Cells 與其他 Java IDE 相容嗎？**  
+它與 IntelliJ IDEA 和 Eclipse 等流行的 IDE 相容。
+
+**存取單元格時如何處理錯誤？**  
+使用 try-catch 區塊來優雅地管理異常。
 
 ## 資源
 

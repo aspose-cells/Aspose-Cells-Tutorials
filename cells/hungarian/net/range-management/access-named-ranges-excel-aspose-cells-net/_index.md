@@ -122,16 +122,21 @@ Most már elsajátítottad az összes elnevezett tartomány elérését az Excel
 - Csatlakozz az Aspose közösségi fórumokhoz, hogy megosszd a tapasztalataidat és támogatást kapj.
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells .NET-hez?**
-   - Egy olyan függvénykönyvtár, amely lehetővé teszi az Excel-fájlok programozott kezelését .NET használatával.
-2. **Használhatom az Aspose.Cells-t licenc nélkül?**
-   - Igen, de korlátozásokkal. Fontolja meg egy ideiglenes vagy teljes licenc beszerzését a teljes hozzáférés érdekében.
-3. **Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**
-   - Optimalizálja a memóriahasználatot, és szabaduljon meg a már nem szükséges objektumoktól.
-4. **Milyen gyakori problémák merülhetnek fel a névvel ellátott tartományok elérésekor?**
-   - helytelen fájlelérési útvonalak vagy a hiányzó licencek hibákat okozhatnak.
-5. **Az Aspose.Cells kompatibilis a .NET összes verziójával?**
-   - Igen, számos .NET keretrendszert támogat.
+
+**Mi az Aspose.Cells .NET-hez?**  
+Egy olyan függvénykönyvtár, amely lehetővé teszi az Excel-fájlok programozott kezelését .NET használatával.
+
+**Használhatom az Aspose.Cells-t licenc nélkül?**  
+Igen, de korlátozásokkal. Fontolja meg egy ideiglenes vagy teljes licenc beszerzését a teljes hozzáférés érdekében.
+
+**Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**  
+Optimalizálja a memóriahasználatot, és szabaduljon meg a már nem szükséges objektumoktól.
+
+**Milyen gyakori problémák merülhetnek fel a névvel ellátott tartományok elérésekor?**  
+helytelen fájlelérési útvonalak vagy a hiányzó licencek hibákat okozhatnak.
+
+**Az Aspose.Cells kompatibilis a .NET összes verziójával?**  
+Igen, számos .NET keretrendszert támogat.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

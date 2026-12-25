@@ -115,16 +115,21 @@ Next steps? Explore further capabilities of Aspose.Cells, such as manipulating d
 **Call-to-Action:** Implement this solution in your projects today!
 
 ## FAQ Section
-1. **How do I extract images from multiple worksheets at once?**
-   - Iterate through each worksheet using a loop and apply the extraction logic to all pictures found.
-2. **Can I extract images other than JPEGs?**
-   - Yes, change the `ImageType` in `ImageOrPrintOptions` to formats like PNG or BMP.
-3. **What if my Excel file doesn't contain any images?**
-   - Ensure the worksheet has embedded images; otherwise, handle cases where no pictures are present.
-4. **How do I set up Aspose.Cells on Linux?**
-   - Follow similar installation steps using .NET Core and ensure compatibility with your Linux distribution.
-5. **What is the difference between a temporary license and a purchased one?**
-   - A temporary license allows testing for limited time, while a purchased license offers full access.
+
+**How do I extract images from multiple worksheets at once?**  
+Iterate through each worksheet using a loop and apply the extraction logic to all pictures found.
+
+**Can I extract images other than JPEGs?**  
+Yes, change the `ImageType` in `ImageOrPrintOptions` to formats like PNG or BMP.
+
+**What if my Excel file doesn't contain any images?**  
+Ensure the worksheet has embedded images; otherwise, handle cases where no pictures are present.
+
+**How do I set up Aspose.Cells on Linux?**  
+Follow similar installation steps using .NET Core and ensure compatibility with your Linux distribution.
+
+**What is the difference between a temporary license and a purchased one?**  
+A temporary license allows testing for limited time, while a purchased license offers full access.
 
 ## Resources
 - [Aspose.Cells Documentation](https://reference.aspose.com/cells/net/)

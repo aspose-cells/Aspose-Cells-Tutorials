@@ -112,20 +112,21 @@ Console.WriteLine("Ole Object Label - After: " + oleObject.Label);
 現在您已經了解如何使用 Aspose.Cells for .NET 存取和修改 OLE 物件的標籤。此功能可顯著增強您在應用程式中自動化和簡化 Excel 檔案管理的能力。為了進一步探索，請考慮深入了解 Aspose.Cells 提供的其他功能，如圖表操作或資料匯入/匯出功能。
 
 ## 常見問題部分
-1. **Excel 中的 OLE 物件是什麼？**
-   OLE（物件連結和嵌入）物件允許將來自不同應用程式的檔案嵌入到 Excel 表中。
 
-2. **我可以使用 Aspose.Cells 一次修改多個 OLE 物件嗎？**
-   是的，你可以迭代 `OleObjects` 集合來單獨存取和修改每個物件。
+**Excel 中的 OLE 物件是什麼？**  
+OLE（物件連結和嵌入）物件允許將來自不同應用程式的檔案嵌入到 Excel 表中。
 
-3. **使用 Aspose.Cells 在 Excel 檔案中處理的 OLE 物件數量是否有限制？**
-   雖然 Aspose.Cells 可以有效處理大文件，但效能可能會因係統資源而異。
+**我可以使用 Aspose.Cells 一次修改多個 OLE 物件嗎？**  
+是的，你可以迭代 `OleObjects` 集合來單獨存取和修改每個物件。
 
-4. **存取 OLE 物件時如何處理錯誤？**
-   實作 try-catch 區塊來優雅地管理檔案操作期間可能發生的異常。
+**使用 Aspose.Cells 在 Excel 檔案中處理的 OLE 物件數量是否有限制？**  
+雖然 Aspose.Cells 可以有效處理大文件，但效能可能會因係統資源而異。
 
-5. **我可以在非 .NET 環境中使用 Aspose.Cells for .NET 嗎？**
-   雖然 Aspose 主要為 .NET 設計，但它也為 Java 和 C++ 等其他環境提供了其程式庫的版本。
+**存取 OLE 物件時如何處理錯誤？**  
+實作 try-catch 區塊來優雅地管理檔案操作期間可能發生的異常。
+
+**我可以在非 .NET 環境中使用 Aspose.Cells for .NET 嗎？**  
+雖然 Aspose 主要為 .NET 設計，但它也為 Java 和 C++ 等其他環境提供了其程式庫的版本。
 
 ## 資源
 - **文件**： [Aspose.Cells文檔](https://reference.aspose.com/cells/net/)

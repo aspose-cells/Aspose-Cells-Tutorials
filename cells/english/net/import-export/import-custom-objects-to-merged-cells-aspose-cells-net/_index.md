@@ -162,20 +162,20 @@ By following this guide, you've learned how to effectively import custom objects
 
 ## FAQ Section
 
-1. **Can I import objects into non-merged cells?**
-   - Yes, adjust `ImportTableOptions` accordingly to skip merged cell checks.
-   
-2. **How do I handle large datasets with Aspose.Cells?**
-   - Utilize the streaming API for handling massive Excel files efficiently.
+**Can I import objects into non-merged cells?**  
+Yes, adjust `ImportTableOptions` accordingly to skip merged cell checks.
 
-3. **What if my data types don't match the template columns?**
-   - Ensure your custom object properties align with the expected data formats in Excel.
+**How do I handle large datasets with Aspose.Cells?**  
+Utilize the streaming API for handling massive Excel files efficiently.
 
-4. **Is there a limit to the number of objects I can import?**
-   - Performance may vary based on system resources; test with sample datasets first.
+**What if my data types don't match the template columns?**  
+Ensure your custom object properties align with the expected data formats in Excel.
 
-5. **How do I troubleshoot errors during import?**
-   - Check for template integrity and ensure proper configuration of `ImportTableOptions`.
+**Is there a limit to the number of objects I can import?**  
+Performance may vary based on system resources; test with sample datasets first.
+
+**How do I troubleshoot errors during import?**  
+Check for template integrity and ensure proper configuration of `ImportTableOptions`.
 
 ## Resources
 

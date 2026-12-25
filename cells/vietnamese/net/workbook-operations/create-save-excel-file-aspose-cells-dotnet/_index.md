@@ -134,20 +134,20 @@ Hướng dẫn này trình bày cách tạo và lưu tệp Excel bằng Aspose.C
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Cells dành cho .NET là gì?**
-   - Một thư viện để tạo, sửa đổi và lưu các tệp Excel theo chương trình trong môi trường .NET.
+**Aspose.Cells dành cho .NET là gì?**  
+Một thư viện để tạo, sửa đổi và lưu các tệp Excel theo chương trình trong môi trường .NET.
 
-2. **Tôi có thể sử dụng Aspose.Cells cho các tập dữ liệu lớn không?**
-   - Có, nó được thiết kế để xử lý các tập dữ liệu lớn một cách hiệu quả với các tính năng quản lý bộ nhớ được tối ưu hóa.
+**Tôi có thể sử dụng Aspose.Cells cho các tập dữ liệu lớn không?**  
+Có, nó được thiết kế để xử lý các tập dữ liệu lớn một cách hiệu quả với các tính năng quản lý bộ nhớ được tối ưu hóa.
 
-3. **Aspose.Cells có miễn phí sử dụng không?**
-   - Có phiên bản dùng thử để đánh giá. Cần có giấy phép để truy cập đầy đủ tính năng.
+**Aspose.Cells có miễn phí sử dụng không?**  
+Có phiên bản dùng thử để đánh giá. Cần có giấy phép để truy cập đầy đủ tính năng.
 
-4. **Làm thế nào để cài đặt Aspose.Cells vào dự án của tôi?**
-   - Sử dụng .NET CLI hoặc Package Manager như đã nêu chi tiết ở trên.
+**Làm thế nào để cài đặt Aspose.Cells vào dự án của tôi?**  
+Sử dụng .NET CLI hoặc Package Manager như đã nêu chi tiết ở trên.
 
-5. **Tôi có thể tùy chỉnh định dạng ô bằng Aspose.Cells không?**
-   - Có, có nhiều tùy chọn để định dạng ô bao gồm kiểu, màu sắc và phông chữ.
+**Tôi có thể tùy chỉnh định dạng ô bằng Aspose.Cells không?**  
+Có, có nhiều tùy chọn để định dạng ô bao gồm kiểu, màu sắc và phông chữ.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/)

@@ -172,16 +172,20 @@ Sie beherrschen die Verwendung intelligenter Marker mit einer benutzerdefinierte
 
 ## FAQ-Bereich
 
-1. **Wie behebe ich Smart-Marker-Fehler?**
-   - Überprüfen Sie die Markierungsnamen auf Tippfehler und stellen Sie sicher, dass alle Datenfelder richtig zugeordnet sind.
-2. **Kann ich mit Smart Markern andere Datenquellen verwenden?**
-   - Ja, passen Sie diesen Ansatz an, um mit Arrays, Datenbanken oder Web-APIs zu arbeiten.
-3. **Gibt es eine Begrenzung für die Anzahl der Smartmarker pro Arbeitsblatt?**
-   - Praktische Grenzen hängen von den Systemressourcen ab; Aspose.Cells verarbeitet große Datensätze effizient.
-4. **Was ist, wenn ich Berichte im PDF-Format statt im Excel-Format erstellen muss?**
-   - Aspose.Cells unterstützt das Speichern von Dokumenten in verschiedenen Formaten, einschließlich PDF. Informationen zu Konvertierungsoptionen finden Sie in der Dokumentation.
-5. **Wie kann ich die Berichtsanpassung mit Aspose.Cells weiter verbessern?**
-   - Entdecken Sie Funktionen wie bedingte Formatierung, Formeln und Diagrammintegration, um Ihre Berichte zu bereichern.
+**Wie behebe ich Smart-Marker-Fehler?**  
+Überprüfen Sie die Markierungsnamen auf Tippfehler und stellen Sie sicher, dass alle Datenfelder richtig zugeordnet sind.
+
+**Kann ich mit Smart Markern andere Datenquellen verwenden?**  
+Ja, passen Sie diesen Ansatz an, um mit Arrays, Datenbanken oder Web-APIs zu arbeiten.
+
+**Gibt es eine Begrenzung für die Anzahl der Smartmarker pro Arbeitsblatt?**  
+Praktische Grenzen hängen von den Systemressourcen ab; Aspose.Cells verarbeitet große Datensätze effizient.
+
+**Was ist, wenn ich Berichte im PDF-Format statt im Excel-Format erstellen muss?**  
+Aspose.Cells unterstützt das Speichern von Dokumenten in verschiedenen Formaten, einschließlich PDF. Informationen zu Konvertierungsoptionen finden Sie in der Dokumentation.
+
+**Wie kann ich die Berichtsanpassung mit Aspose.Cells weiter verbessern?**  
+Entdecken Sie Funktionen wie bedingte Formatierung, Formeln und Diagrammintegration, um Ihre Berichte zu bereichern.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/cells/net/)

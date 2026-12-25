@@ -144,16 +144,21 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách tải sổ l�
 Sẵn sàng áp dụng những kỹ năng này vào thực tế? Triển khai giải pháp này vào các dự án của bạn và trải nghiệm sức mạnh của tự động hóa Excel!
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Cells dành cho Java là gì?**
-   - Một thư viện mạnh mẽ cho phép thao tác theo chương trình các tệp Excel trong các ứng dụng Java.
-2. **Làm thế nào để cài đặt Aspose.Cells bằng Maven hoặc Gradle?**
-   - Tham khảo phần thiết lập ở trên để biết cấu hình phụ thuộc.
-3. **Công thức chung có thể áp dụng cho bất kỳ phạm vi nào không?**
-   - Có, nhưng hãy đảm bảo tài nguyên hệ thống của bạn đủ cho phạm vi rộng.
-4. **Aspose.Cells hỗ trợ những định dạng tệp nào?**
-   - Hỗ trợ nhiều định dạng Excel bao gồm XLSX, CSV, v.v.
-5. **Tôi có thể tìm thêm tài liệu về Aspose.Cells ở đâu?**
-   - Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/cells/java/) để có hướng dẫn toàn diện và tài liệu tham khảo API.
+
+**Aspose.Cells dành cho Java là gì?**  
+Một thư viện mạnh mẽ cho phép thao tác theo chương trình các tệp Excel trong các ứng dụng Java.
+
+**Làm thế nào để cài đặt Aspose.Cells bằng Maven hoặc Gradle?**  
+Tham khảo phần thiết lập ở trên để biết cấu hình phụ thuộc.
+
+**Công thức chung có thể áp dụng cho bất kỳ phạm vi nào không?**  
+Có, nhưng hãy đảm bảo tài nguyên hệ thống của bạn đủ cho phạm vi rộng.
+
+**Aspose.Cells hỗ trợ những định dạng tệp nào?**  
+Hỗ trợ nhiều định dạng Excel bao gồm XLSX, CSV, v.v.
+
+**Tôi có thể tìm thêm tài liệu về Aspose.Cells ở đâu?**  
+Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/cells/java/) để có hướng dẫn toàn diện và tài liệu tham khảo API.
 
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu tham khảo Java Aspose.Cells](https://reference.aspose.com/cells/java/)

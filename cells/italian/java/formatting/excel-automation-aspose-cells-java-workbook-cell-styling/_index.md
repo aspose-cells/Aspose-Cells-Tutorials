@@ -215,9 +215,11 @@ In questa guida, hai imparato come creare e configurare cartelle di lavoro di Ex
 
 ## Sezione FAQ
 
-1. **Come posso impostare Aspose.Cells nel mio progetto?**
-   - Utilizzare le dipendenze Maven o Gradle come descritto in questa guida.
-2. **Posso definire lo stile di intere righe o colonne con Aspose.Cells?**
-   - Sì, puoi applicare stili agli intervalli utilizzando `StyleFlag` classe.
-3. **Quali formati di file supporta Aspose.Cells per Java?**
-   - Supporta vari formati Excel, tra cui XLSX e CSV.
+**Come posso impostare Aspose.Cells nel mio progetto?**  
+Utilizzare le dipendenze Maven o Gradle come descritto in questa guida.
+
+**Posso definire lo stile di intere righe o colonne con Aspose.Cells?**  
+Sì, puoi applicare stili agli intervalli utilizzando `StyleFlag` classe.
+
+**Quali formati di file supporta Aspose.Cells per Java?**  
+Supporta vari formati Excel, tra cui XLSX e CSV.

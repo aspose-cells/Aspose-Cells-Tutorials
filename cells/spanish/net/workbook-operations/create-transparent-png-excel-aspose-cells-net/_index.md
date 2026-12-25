@@ -119,16 +119,21 @@ Ya domina la creación de imágenes PNG transparentes desde Excel con Aspose.Cel
 Pruebe a convertir diferentes tipos de hojas y explore las funciones de personalización adicionales que ofrece Aspose.Cells. Si tiene alguna dificultad, consulte el foro de Aspose para obtener ayuda.
 
 ## Sección de preguntas frecuentes
-1. **¿Puedo convertir varias hojas de trabajo en imágenes a la vez?**
-   - Sí, itere sobre cada hoja de cálculo usando un bucle y aplique `SheetRender` para cada uno.
-2. **¿Cómo manejo diferentes formatos de imagen?**
-   - Usar `ImageOrPrintOptions.ImageType` para especificar el formato deseado (por ejemplo, JPEG, BMP).
-3. **¿Qué debo hacer si mis PNG no se muestran correctamente en un sitio web?**
-   - Verifique la configuración de transparencia y asegúrese de que su página web admita la transparencia PNG.
-4. **¿Es posible procesar por lotes varios archivos de Excel?**
-   - Por supuesto. Utilice operaciones del sistema de archivos para iterar por los directorios de archivos de Excel.
-5. **¿Cómo puedo reducir el tamaño de la imagen de salida sin perder calidad?**
-   - Ajuste la resolución o comprima la imagen después de la generación utilizando una biblioteca externa.
+
+**¿Puedo convertir varias hojas de trabajo en imágenes a la vez?**  
+Sí, itere sobre cada hoja de cálculo usando un bucle y aplique `SheetRender` para cada uno.
+
+**¿Cómo manejo diferentes formatos de imagen?**  
+Usar `ImageOrPrintOptions.ImageType` para especificar el formato deseado (por ejemplo, JPEG, BMP).
+
+**¿Qué debo hacer si mis PNG no se muestran correctamente en un sitio web?**  
+Verifique la configuración de transparencia y asegúrese de que su página web admita la transparencia PNG.
+
+**¿Es posible procesar por lotes varios archivos de Excel?**  
+Por supuesto. Utilice operaciones del sistema de archivos para iterar por los directorios de archivos de Excel.
+
+**¿Cómo puedo reducir el tamaño de la imagen de salida sin perder calidad?**  
+Ajuste la resolución o comprima la imagen después de la generación utilizando una biblioteca externa.
 
 ## Recursos
 - **Documentación**: [Documentación de Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

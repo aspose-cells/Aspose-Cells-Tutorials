@@ -172,9 +172,12 @@ Pour garantir des performances optimales lors de l'utilisation d'Aspose.Cells :
 Vous avez appris à gérer des classeurs et des segments Excel avec Aspose.Cells pour Java. L'automatisation de ces tâches améliore la productivité et garantit la précision de vos processus de gestion des données. Poursuivez votre exploration des fonctionnalités et intégrations avancées de la bibliothèque.
 Prochaines étapes : implémentez un petit projet utilisant ces fonctionnalités pour approfondir votre compréhension.
 ## Section FAQ
-1. **Comment installer Aspose.Cells pour Java ?**
-   - Utilisez les dépendances Maven ou Gradle comme indiqué dans la section de configuration.
-2. **Qu'est-ce qu'un segment dans Excel ?**
-   - Un segment fournit un moyen interactif de filtrer les données et de les visualiser dans des tableaux croisés dynamiques.
-3. **Puis-je utiliser Aspose.Cells sans licence ?**
-   - Oui, mais avec certaines limitations. Envisagez de demander une licence temporaire ou permanente pour bénéficier de toutes les fonctionnalités.
+
+**Comment installer Aspose.Cells pour Java ?**  
+Utilisez les dépendances Maven ou Gradle comme indiqué dans la section de configuration.
+
+**Qu'est-ce qu'un segment dans Excel ?**  
+Un segment fournit un moyen interactif de filtrer les données et de les visualiser dans des tableaux croisés dynamiques.
+
+**Puis-je utiliser Aspose.Cells sans licence ?**  
+Oui, mais avec certaines limitations. Envisagez de demander une licence temporaire ou permanente pour bénéficier de toutes les fonctionnalités.

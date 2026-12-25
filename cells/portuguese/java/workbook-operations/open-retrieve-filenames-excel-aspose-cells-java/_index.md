@@ -108,16 +108,21 @@ Você aprendeu a abrir um arquivo XLSX do Excel 2007 e recuperar seu nome usando
 Pronto para ir mais longe? Experimente diferentes recursos do Aspose.Cells e veja como eles podem aprimorar seus aplicativos Java.
 
 ## Seção de perguntas frequentes
-1. **Qual é a diferença entre arquivos XLS e XLSX?**
-   - XLS é um formato mais antigo do Excel, enquanto XLSX é um formato mais novo baseado em XML introduzido no Excel 2007.
-2. **Posso usar o Aspose.Cells com outros formatos de planilha, como CSV ou ODS?**
-   - Sim, o Aspose.Cells suporta vários formatos de arquivo além do Excel.
-3. **Como lidar com exceções ao abrir arquivos?**
-   - Use blocos try-catch para gerenciar exceções como `FileNotFoundException`.
-4. **Existe um limite no tamanho dos arquivos do Excel que posso processar com o Aspose.Cells?**
-   - A biblioteca foi projetada para lidar com grandes conjuntos de dados, mas o desempenho pode variar dependendo dos recursos do sistema.
-5. **Posso modificar um arquivo do Excel depois de abri-lo com o Aspose.Cells?**
-   - Com certeza! Você pode editar e salvar alterações na pasta de trabalho usando o rico conjunto de recursos do Aspose.Cells.
+
+**Qual é a diferença entre arquivos XLS e XLSX?**  
+XLS é um formato mais antigo do Excel, enquanto XLSX é um formato mais novo baseado em XML introduzido no Excel 2007.
+
+**Posso usar o Aspose.Cells com outros formatos de planilha, como CSV ou ODS?**  
+Sim, o Aspose.Cells suporta vários formatos de arquivo além do Excel.
+
+**Como lidar com exceções ao abrir arquivos?**  
+Use blocos try-catch para gerenciar exceções como `FileNotFoundException`.
+
+**Existe um limite no tamanho dos arquivos do Excel que posso processar com o Aspose.Cells?**  
+A biblioteca foi projetada para lidar com grandes conjuntos de dados, mas o desempenho pode variar dependendo dos recursos do sistema.
+
+**Posso modificar um arquivo do Excel depois de abri-lo com o Aspose.Cells?**  
+Com certeza! Você pode editar e salvar alterações na pasta de trabalho usando o rico conjunto de recursos do Aspose.Cells.
 
 ## Recursos
 - [Documentação Java do Aspose.Cells](https://reference.aspose.com/cells/java/)

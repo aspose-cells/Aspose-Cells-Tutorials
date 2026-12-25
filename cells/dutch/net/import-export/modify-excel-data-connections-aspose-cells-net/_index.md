@@ -144,16 +144,20 @@ Je beheerst nu hoe je Excel-gegevensverbindingen kunt aanpassen met Aspose.Cells
 
 ## FAQ-sectie
 
-1. **Hoe ga ik om met meerdere gegevensverbindingen?**
-   - U kunt ze benaderen met behulp van een index, zoals `workbook.DataConnections[1]`en herhaal indien nodig de procedure over alle verbindingen.
-2. **Kan ik het gegevensbrontype dynamisch wijzigen?**
-   - Ja, door eigenschappen aan te passen zoals `ConnectionInfo` gebaseerd op de logica van uw applicatie.
-3. **Wat gebeurt er als een dataverbinding niet wordt bijgewerkt?**
-   - Zorg ervoor dat de paden en machtigingen juist zijn. Registreer eventuele uitzonderingen voor probleemoplossing.
-4. **Is het mogelijk om deze wijzigingen in batchprocessen te automatiseren?**
-   - Absoluut, integreer deze code in batch-scripts of geplande taken voor automatische updates.
-5. **Hoe kan ik problemen met Aspose.Cells oplossen?**
-   - Maak uitgebreid gebruik van logging en raadpleeg de [Aspose-forums](https://forum.aspose.com/c/cells/9) voor steun van de gemeenschap.
+**Hoe ga ik om met meerdere gegevensverbindingen?**  
+U kunt ze benaderen met behulp van een index, zoals `workbook.DataConnections[1]`en herhaal indien nodig de procedure over alle verbindingen.
+
+**Kan ik het gegevensbrontype dynamisch wijzigen?**  
+Ja, door eigenschappen aan te passen zoals `ConnectionInfo` gebaseerd op de logica van uw applicatie.
+
+**Wat gebeurt er als een dataverbinding niet wordt bijgewerkt?**  
+Zorg ervoor dat de paden en machtigingen juist zijn. Registreer eventuele uitzonderingen voor probleemoplossing.
+
+**Is het mogelijk om deze wijzigingen in batchprocessen te automatiseren?**  
+Absoluut, integreer deze code in batch-scripts of geplande taken voor automatische updates.
+
+**Hoe kan ik problemen met Aspose.Cells oplossen?**  
+Maak uitgebreid gebruik van logging en raadpleeg de [Aspose-forums](https://forum.aspose.com/c/cells/9) voor steun van de gemeenschap.
 
 ## Bronnen
 

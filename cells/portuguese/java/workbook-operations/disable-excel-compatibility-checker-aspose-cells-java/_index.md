@@ -109,16 +109,21 @@ Seguindo este guia, você aprendeu a desabilitar o verificador de compatibilidad
 - Integre o Aspose.Cells a um projeto Java maior para automatizar as operações do Excel.
 
 ## Seção de perguntas frequentes
-1. **O que é o verificador de compatibilidade no Excel?**
-   - Ele alerta os usuários sobre possíveis problemas quando um arquivo do Excel criado em versões mais recentes é aberto em versões mais antigas.
-2. **Como a desativação afeta meus arquivos?**
-   - Desabilitá-lo evita avisos, mas não remove recursos não suportados, que podem causar erros se usados.
-3. **Ainda posso usar outros recursos do Aspose.Cells depois de desabilitar o verificador de compatibilidade?**
-   - Sim, essa configuração afeta apenas as verificações de compatibilidade e não o acesso a outros recursos.
-4. **Há alguma diferença de desempenho quando o verificador de compatibilidade está desabilitado?**
-   - Desabilitá-lo pode melhorar um pouco o desempenho, ignorando verificações adicionais durante o salvamento/carregamento de arquivos.
-5. **Preciso de uma licença para todas as funcionalidades do Aspose.Cells?**
-   - Uma licença temporária ou completa é necessária para usar recursos avançados sem limitações.
+
+**O que é o verificador de compatibilidade no Excel?**  
+Ele alerta os usuários sobre possíveis problemas quando um arquivo do Excel criado em versões mais recentes é aberto em versões mais antigas.
+
+**Como a desativação afeta meus arquivos?**  
+Desabilitá-lo evita avisos, mas não remove recursos não suportados, que podem causar erros se usados.
+
+**Ainda posso usar outros recursos do Aspose.Cells depois de desabilitar o verificador de compatibilidade?**  
+Sim, essa configuração afeta apenas as verificações de compatibilidade e não o acesso a outros recursos.
+
+**Há alguma diferença de desempenho quando o verificador de compatibilidade está desabilitado?**  
+Desabilitá-lo pode melhorar um pouco o desempenho, ignorando verificações adicionais durante o salvamento/carregamento de arquivos.
+
+**Preciso de uma licença para todas as funcionalidades do Aspose.Cells?**  
+Uma licença temporária ou completa é necessária para usar recursos avançados sem limitações.
 
 ## Recursos
 - [Documentação Java do Aspose.Cells](https://reference.aspose.com/cells/java/)

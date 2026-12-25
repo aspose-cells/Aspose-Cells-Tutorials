@@ -174,20 +174,20 @@ Dalam tutorial ini, Anda telah mempelajari cara mengoptimalkan properti slicer E
 
 ## GYIK szekció
 
-1. **Apa perbedaan antara alat pengiris mengambang bebas dan alat pengiris tetap?**
-   - Pemotong yang mengambang bebas dapat dipindahkan di sekitar lembar kerja, sementara pemotong tetap tetap terikat pada sel tertentu.
+**Apa perbedaan antara alat pengiris mengambang bebas dan alat pengiris tetap?**  
+Pemotong yang mengambang bebas dapat dipindahkan di sekitar lembar kerja, sementara pemotong tetap tetap terikat pada sel tertentu.
 
-2. **Dapatkah saya menggunakan pemotong dalam file Excel yang dibuat tanpa tabel?**
-   - Pemotong biasanya dihubungkan ke tabel atau PivotTable. Anda mungkin perlu mengonversi data Anda ke dalam format tabel terlebih dahulu.
+**Dapatkah saya menggunakan pemotong dalam file Excel yang dibuat tanpa tabel?**  
+Pemotong biasanya dihubungkan ke tabel atau PivotTable. Anda mungkin perlu mengonversi data Anda ke dalam format tabel terlebih dahulu.
 
-3. **Hogyan szerezhetek ideiglenes licencet az Aspose.Cells-hez?**
-   - Látogatás [Az Aspose ideiglenes licencoldala](https://purchase.aspose.com/temporary-license/) és kövesse a megadott utasításokat.
+**Hogyan szerezhetek ideiglenes licencet az Aspose.Cells-hez?**  
+Látogatás [Az Aspose ideiglenes licencoldala](https://purchase.aspose.com/temporary-license/) és kövesse a megadott utasításokat.
 
-4. **Apa saja kesalahan umum saat menambahkan pemotong secara terprogram?**
-   - Pastikan file Excel Anda berisi tabel atau PivotTable yang valid. Referensi tabel yang salah dapat menyebabkan pengecualian saat dijalankan.
+**Apa saja kesalahan umum saat menambahkan pemotong secara terprogram?**  
+Pastikan file Excel Anda berisi tabel atau PivotTable yang valid. Referensi tabel yang salah dapat menyebabkan pengecualian saat dijalankan.
 
-5. **Bisakah saya mengubah gaya pemotong secara terprogram?**
-   - Ya, Aspose.Cells memungkinkan Anda menyesuaikan gaya pemotong menggunakan berbagai properti dan metode.
+**Bisakah saya mengubah gaya pemotong secara terprogram?**  
+Ya, Aspose.Cells memungkinkan Anda menyesuaikan gaya pemotong menggunakan berbagai properti dan metode.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

@@ -158,20 +158,20 @@ A készségeid további bővítéséhez:
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells Java-ban?**
-   - Ez egy hatékony könyvtár az Excel fájlok kezeléséhez anélkül, hogy telepíteni kellene a Microsoft Office-t.
-   
-2. **Módosíthatom a papírméretet egy Excel fájl létrehozása után?**
-   - Igen, a papírméretet bármikor módosíthatja a `PageSetup` objektum.
-   
-3. **Milyen más papírméretek támogatottak?**
-   - Az Aspose.Cells különféle szabványos és egyedi méretű papírokat támogat.
-   
-4. **Hogyan biztosíthatom, hogy a kódom hatékonyan fusson nagy fájlokkal?**
-   - Használjon teljesítményoptimalizálási technikákat, például a memóriakezelést és a legújabb könyvtárverzióra frissítést.
-   
-5. **Hol kaphatok további segítséget, ha szükségem van rá?**
-   - Látogass el az Aspose támogatási fórumra, ahol közösségi szakértőktől és fejlesztőktől kaphatsz segítséget.
+**Mi az Aspose.Cells Java-ban?**  
+Ez egy hatékony könyvtár az Excel fájlok kezeléséhez anélkül, hogy telepíteni kellene a Microsoft Office-t.
+
+**Módosíthatom a papírméretet egy Excel fájl létrehozása után?**  
+Igen, a papírméretet bármikor módosíthatja a `PageSetup` objektum.
+
+**Milyen más papírméretek támogatottak?**  
+Az Aspose.Cells különféle szabványos és egyedi méretű papírokat támogat.
+
+**Hogyan biztosíthatom, hogy a kódom hatékonyan fusson nagy fájlokkal?**  
+Használjon teljesítményoptimalizálási technikákat, például a memóriakezelést és a legújabb könyvtárverzióra frissítést.
+
+**Hol kaphatok további segítséget, ha szükségem van rá?**  
+Látogass el az Aspose támogatási fórumra, ahol közösségi szakértőktől és fejlesztőktől kaphatsz segítséget.
 
 ## Erőforrás
 - [Aspose.Cells Java dokumentáció](https://reference.aspose.com/cells/java/)

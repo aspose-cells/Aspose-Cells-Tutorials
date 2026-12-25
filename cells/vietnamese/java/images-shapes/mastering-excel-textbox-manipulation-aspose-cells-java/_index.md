@@ -166,20 +166,20 @@ Hãy cân nhắc khám phá các chức năng bổ sung như thao tác biểu đ
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để cài đặt Aspose.Cells cho Java?** 
-   Thêm nó dưới dạng phần phụ thuộc bằng Maven hoặc Gradle bằng cách đưa phiên bản đã chỉ định vào tệp cấu hình bản dựng của bạn.
+**Làm thế nào để cài đặt Aspose.Cells cho Java?**  
+Thêm nó dưới dạng phần phụ thuộc bằng Maven hoặc Gradle bằng cách đưa phiên bản đã chỉ định vào tệp cấu hình bản dựng của bạn.
 
-2. **Tôi có thể sử dụng Aspose.Cells mà không cần mua giấy phép không?**
-   Có, hãy bắt đầu bằng bản dùng thử miễn phí, nhưng hãy lưu ý đến những hạn chế trong đánh giá. Để có đầy đủ tính năng, hãy mua giấy phép hoặc yêu cầu giấy phép tạm thời.
+**Tôi có thể sử dụng Aspose.Cells mà không cần mua giấy phép không?**  
+Có, hãy bắt đầu bằng bản dùng thử miễn phí, nhưng hãy lưu ý đến những hạn chế trong đánh giá. Để có đầy đủ tính năng, hãy mua giấy phép hoặc yêu cầu giấy phép tạm thời.
 
-3. **Những vấn đề thường gặp khi thao tác hộp văn bản trong Excel bằng Java là gì?**
-   Các vấn đề thường gặp bao gồm tham chiếu đường dẫn không chính xác đến sổ làm việc và quên lưu thay đổi sau khi sửa đổi sổ làm việc.
+**Những vấn đề thường gặp khi thao tác hộp văn bản trong Excel bằng Java là gì?**  
+Các vấn đề thường gặp bao gồm tham chiếu đường dẫn không chính xác đến sổ làm việc và quên lưu thay đổi sau khi sửa đổi sổ làm việc.
 
-4. **Làm thế nào để xử lý nhiều trang tính trong một tệp Excel bằng Aspose.Cells?**
-   Sử dụng `Workbook.getWorksheets()` để truy cập tất cả các trang tính, sau đó lặp lại chúng nếu cần.
+**Làm thế nào để xử lý nhiều trang tính trong một tệp Excel bằng Aspose.Cells?**  
+Sử dụng `Workbook.getWorksheets()` để truy cập tất cả các trang tính, sau đó lặp lại chúng nếu cần.
 
-5. **Có thể tạo hộp văn bản mới trong Excel bằng Java không?**
-   Vâng, sử dụng `addTextBox` phương pháp trên một bảng tính để thêm các điều khiển hộp văn bản mới theo chương trình.
+**Có thể tạo hộp văn bản mới trong Excel bằng Java không?**  
+Vâng, sử dụng `addTextBox` phương pháp trên một bảng tính để thêm các điều khiển hộp văn bản mới theo chương trình.
 
 ## Tài nguyên
 - **Tài liệu**: Khám phá hướng dẫn chi tiết và 

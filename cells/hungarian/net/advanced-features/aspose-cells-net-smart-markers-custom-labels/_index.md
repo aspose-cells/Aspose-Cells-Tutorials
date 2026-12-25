@@ -156,20 +156,20 @@ Az Aspose.Cells funkcióinak további felfedezéséhez érdemes lehet áttanulm�
 
 ## GYIK szekció
 
-1. **Mik azok az intelligens jelölők?**
-   - Az Aspose.Cells for .NET intelligens jelölői helyőrzőkként működnek az Excel-sablonokban, amelyek a feldolgozás során automatikusan lecserélhetők a tényleges adatokra.
+**Mik azok az intelligens jelölők?**  
+Az Aspose.Cells for .NET intelligens jelölői helyőrzőkként működnek az Excel-sablonokban, amelyek a feldolgozás során automatikusan lecserélhetők a tényleges adatokra.
 
-2. **Hogyan kezeljem hatékonyan a nagy adathalmazokat?**
-   - Bontsd kisebb darabokra az adathalmazt, és dolgozd fel azokat fokozatosan a memória túlcsordulása elkerülése érdekében.
+**Hogyan kezeljem hatékonyan a nagy adathalmazokat?**  
+Bontsd kisebb darabokra az adathalmazt, és dolgozd fel azokat fokozatosan a memória túlcsordulása elkerülése érdekében.
 
-3. **Integrálhatom az Aspose.Cells-t más alkalmazásokkal?**
-   - Igen, az Aspose.Cells for .NET integrálható különféle rendszerekkel, például CRM-mel vagy ERP-vel az adatfolyamatok automatizálása érdekében.
+**Integrálhatom az Aspose.Cells-t más alkalmazásokkal?**  
+Igen, az Aspose.Cells for .NET integrálható különféle rendszerekkel, például CRM-mel vagy ERP-vel az adatfolyamatok automatizálása érdekében.
 
-4. **Van az Aspose.Cells ingyenes verziója?**
-   - Létezik egy próbaverzió, amely lehetővé teszi a funkciók tesztelését, bár a teljes licencelt verzióhoz képest vannak korlátozásai.
+**Van az Aspose.Cells ingyenes verziója?**  
+Létezik egy próbaverzió, amely lehetővé teszi a funkciók tesztelését, bár a teljes licencelt verzióhoz képest vannak korlátozásai.
 
-5. **Mit tegyek, ha az intelligens jelölők nem dolgoznak fel megfelelően?**
-   - Ellenőrizd a sablon helyőrző szintaxisát, és győződj meg róla, hogy pontosan megegyezik az adatforrás struktúrájával.
+**Mit tegyek, ha az intelligens jelölők nem dolgoznak fel megfelelően?**  
+Ellenőrizd a sablon helyőrző szintaxisát, és győződj meg róla, hogy pontosan megegyezik az adatforrás struktúrájával.
 
 ## Erőforrás
 

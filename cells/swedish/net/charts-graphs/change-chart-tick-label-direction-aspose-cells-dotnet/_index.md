@@ -150,20 +150,20 @@ För ytterligare utforskning kan du överväga att fördjupa dig i andra funktio
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Cells för .NET?**
-   - Det är ett kraftfullt bibliotek som används för manipulation av kalkylblad, inklusive diagram.
+**Vad är Aspose.Cells för .NET?**  
+Det är ett kraftfullt bibliotek som används för manipulation av kalkylblad, inklusive diagram.
 
-2. **Kan jag ändra tick-etiketter på flera diagram samtidigt?**
-   - Ja, loopa igenom diagramsamlingen i ditt kalkylblad för att tillämpa ändringarna på alla diagram.
+**Kan jag ändra tick-etiketter på flera diagram samtidigt?**  
+Ja, loopa igenom diagramsamlingen i ditt kalkylblad för att tillämpa ändringarna på alla diagram.
 
-3. **Behöver jag en licens för kommersiell användning av Aspose.Cells?**
-   - Ett köp eller en tillfällig licens krävs för kommersiella applikationer utöver testperiodens begränsningar.
+**Behöver jag en licens för kommersiell användning av Aspose.Cells?**  
+Ett köp eller en tillfällig licens krävs för kommersiella applikationer utöver testperiodens begränsningar.
 
-4. **Hur kan jag felsöka problem med diagrammanipulation?**
-   - Se till att du har rätt diagramindex och sökvägar angivna och läs dokumentationen för metodparametrar.
+**Hur kan jag felsöka problem med diagrammanipulation?**  
+Se till att du har rätt diagramindex och sökvägar angivna och läs dokumentationen för metodparametrar.
 
-5. **Kan Aspose.Cells hantera stora datamängder effektivt?**
-   - Ja, det är optimerat för prestanda, men överväg att bearbeta data i hanterbara bitar för bästa resultat.
+**Kan Aspose.Cells hantera stora datamängder effektivt?**  
+Ja, det är optimerat för prestanda, men överväg att bearbeta data i hanterbara bitar för bästa resultat.
 
 ## Resurser
 - **Dokumentation:** [Aspose.Cells .NET-dokumentation](https://reference.aspose.com/cells/net/)

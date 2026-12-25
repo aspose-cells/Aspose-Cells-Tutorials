@@ -135,20 +135,20 @@ Jelajahi fitur Aspose.Cells yang lebih canggih atau integrasikan pustaka ke dala
 
 ## GYIK szekció (H2)
 
-1. **Bisakah saya mengakses beberapa sel berdasarkan nama sekaligus?**
-   - Ya, gunakan metode seperti `Cells.GetByName("CellName")` untuk mengambil kumpulan sel bernama.
+**Bisakah saya mengakses beberapa sel berdasarkan nama sekaligus?**  
+Ya, gunakan metode seperti `Cells.GetByName("CellName")` untuk mengambil kumpulan sel bernama.
 
-2. **Bagaimana jika nama sel tidak ada?**
-   - Tangani pengecualian atau periksa nilai null untuk menghindari kesalahan runtime.
+**Bagaimana jika nama sel tidak ada?**  
+Tangani pengecualian atau periksa nilai null untuk menghindari kesalahan runtime.
 
-3. **Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**
-   - Gunakan teknik streaming dan pemrosesan batch seperti yang diuraikan dalam bagian pertimbangan kinerja.
+**Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**  
+Gunakan teknik streaming dan pemrosesan batch seperti yang diuraikan dalam bagian pertimbangan kinerja.
 
-4. **Az Aspose.Cells korlátlanul szabadon használható?**
-   - Versi uji coba tersedia; namun, lisensi diperlukan untuk penggunaan jangka panjang tanpa batasan.
+**Az Aspose.Cells korlátlanul szabadon használható?**  
+Versi uji coba tersedia; namun, lisensi diperlukan untuk penggunaan jangka panjang tanpa batasan.
 
-5. **Bisakah Aspose.Cells digunakan dengan bahasa pemrograman lain?**
-   - Ya, ini mendukung banyak platform dan bahasa termasuk Java, C++, dan Python.
+**Bisakah Aspose.Cells digunakan dengan bahasa pemrograman lain?**  
+Ya, ini mendukung banyak platform dan bahasa termasuk Java, C++, dan Python.
 
 ## Erőforrás
 

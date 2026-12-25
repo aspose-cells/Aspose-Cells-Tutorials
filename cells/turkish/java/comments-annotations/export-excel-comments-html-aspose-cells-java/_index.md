@@ -165,25 +165,20 @@ Denemeye hazır mısınız? Bu çözümü bugün uygulayın!
 
 ## SSS Bölümü
 
-1. **Yorumları Excel'den HTML'e aktarmanın temel amacı nedir?**
+**Yorumları Excel'den HTML'e aktarmanın temel amacı nedir?**  
+Yorumların dışa aktarılması, web tabanlı uygulamalar içerisinde doğrudan bağlam sağlayarak veri anlayışını geliştirebilir.
 
-   Yorumların dışa aktarılması, web tabanlı uygulamalar içerisinde doğrudan bağlam sağlayarak veri anlayışını geliştirebilir.
+**Hangi yorumların dışa aktarılacağını özelleştirebilir miyim?**  
+Evet, kaydetmeden önce çalışma kitabını değiştirerek veya verileri filtrelemek için Aspose.Cells'in ek özelliklerini kullanarak.
 
-2. **Hangi yorumların dışa aktarılacağını özelleştirebilir miyim?**
+**Aspose.Cells ticari projelerde ücretsiz olarak kullanılabilir mi?**  
+Ticari ortamlarda tam işlevsellik için satın alınmış bir lisansa ihtiyacınız olacak, ancak deneme sürümü de mevcut.
 
-   Evet, kaydetmeden önce çalışma kitabını değiştirerek veya verileri filtrelemek için Aspose.Cells'in ek özelliklerini kullanarak.
+**Çok sayıda açıklama içeren büyük Excel dosyalarını nasıl idare edebilirim?**  
+Performans bölümünde açıklandığı gibi akış yöntemlerini kullanın ve bellek yönetimi uygulamalarını optimize edin.
 
-3. **Aspose.Cells ticari projelerde ücretsiz olarak kullanılabilir mi?**
-
-   Ticari ortamlarda tam işlevsellik için satın alınmış bir lisansa ihtiyacınız olacak, ancak deneme sürümü de mevcut.
-
-4. **Çok sayıda açıklama içeren büyük Excel dosyalarını nasıl idare edebilirim?**
-
-   Performans bölümünde açıklandığı gibi akış yöntemlerini kullanın ve bellek yönetimi uygulamalarını optimize edin.
-
-5. **Aspose.Cells for Java hakkında daha fazla kaynağı nerede bulabilirim?**
-
-   Ziyaret edin [resmi belgeler](https://reference.aspose.com/cells/java/) veya destek için topluluk forumlarını keşfedin.
+**Aspose.Cells for Java hakkında daha fazla kaynağı nerede bulabilirim?**  
+Ziyaret edin [resmi belgeler](https://reference.aspose.com/cells/java/) veya destek için topluluk forumlarını keşfedin.
 
 ## Kaynaklar
 

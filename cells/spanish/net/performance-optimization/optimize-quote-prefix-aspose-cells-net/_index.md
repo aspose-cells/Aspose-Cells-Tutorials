@@ -149,16 +149,20 @@ Considere experimentar con otras propiedades de estilo y explorar posibilidades 
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es un prefijo de comillas en las hojas de cálculo?**
-   - Se utiliza un prefijo de comillas para encerrar texto entre comillas, lo que afecta la forma en que aplicaciones como Excel interpretan los datos.
-2. **¿Puedo aplicar múltiples estilos a la vez usando Aspose.Cells?**
-   - Sí, usar `StyleFlag` para controlar qué propiedades de estilo se aplican durante las actualizaciones.
-3. **¿Cómo administro la memoria cuando trabajo con hojas de cálculo grandes en .NET?**
-   - Deseche los objetos del libro y de la hoja de trabajo de forma adecuada después de su uso para liberar recursos.
-4. **¿Dónde puedo encontrar más ejemplos de uso de Aspose.Cells para formato avanzado?**
-   - El [Documentación de Aspose](https://reference.aspose.com/cells/net/) Proporciona guías detalladas y ejemplos de código.
-5. **¿Cuáles son los beneficios de utilizar una licencia temporal para Aspose.Cells?**
-   - Una licencia temporal le permite evaluar todas las funciones sin limitaciones, lo que le ayudará a decidir una compra.
+**¿Qué es un prefijo de comillas en las hojas de cálculo?**  
+Se utiliza un prefijo de comillas para encerrar texto entre comillas, lo que afecta la forma en que aplicaciones como Excel interpretan los datos.
+
+**¿Puedo aplicar múltiples estilos a la vez usando Aspose.Cells?**  
+Sí, usar `StyleFlag` para controlar qué propiedades de estilo se aplican durante las actualizaciones.
+
+**¿Cómo administro la memoria cuando trabajo con hojas de cálculo grandes en .NET?**  
+Deseche los objetos del libro y de la hoja de trabajo de forma adecuada después de su uso para liberar recursos.
+
+**¿Dónde puedo encontrar más ejemplos de uso de Aspose.Cells para formato avanzado?**  
+El [Documentación de Aspose](https://reference.aspose.com/cells/net/) Proporciona guías detalladas y ejemplos de código.
+
+**¿Cuáles son los beneficios de utilizar una licencia temporal para Aspose.Cells?**  
+Una licencia temporal le permite evaluar todas las funciones sin limitaciones, lo que le ayudará a decidir una compra.
 
 ## Recursos
 - [Documentación de Aspose.Cells](https://reference.aspose.com/cells/net/)

@@ -130,16 +130,21 @@ Artık Aspose.Cells for .NET kullanarak Excel Autofilter "EndsWith" uygulamasın
 Sonraki adımlarda farklı filtre ölçütlerini deneyin veya bu işlevselliği daha büyük uygulamalara entegre ederek iş akışlarınızı nasıl kolaylaştırabileceğini görün.
 
 ## SSS Bölümü
-1. **İlk sütun dışındaki sütunlar için Autofilter'ı kullanabilir miyim?**
-   - Evet! Sütun dizinini ayarlayın `worksheet.AutoFilter.Custom(0,...)` buna göre.
-2. **Birden fazla filtre kriterini aynı anda nasıl uygularım?**
-   - Kullanın `Add` AND/OR gibi mantıksal operatörleri kullanarak farklı filtreleri birleştirme yöntemi.
-3. **Veri setim olağandışı derecede büyükse ne olur?**
-   - Verileri parçalar halinde işlemeyi veya performans için filtre mantığınızı optimize etmeyi düşünün.
-4. **Aspose.Cells'i kullanmak ücretsiz mi?**
-   - Ücretsiz deneme sürümü mevcut, ancak tüm özelliklere erişmek için lisans gerekiyor.
-5. **Tam dize uzunluğunu bilmeden filtre uygulayabilir miyim?**
-   - Otomatik filtre, "EndsWith" gibi belirli ölçütlerle çalışmak üzere tasarlanmıştır, bu nedenle ölçütlerinizin beklenen veri kalıplarıyla eşleştiğinden emin olun.
+
+**İlk sütun dışındaki sütunlar için Autofilter'ı kullanabilir miyim?**  
+Evet! Sütun dizinini ayarlayın `worksheet.AutoFilter.Custom(0,...)` buna göre.
+
+**Birden fazla filtre kriterini aynı anda nasıl uygularım?**  
+Kullanın `Add` AND/OR gibi mantıksal operatörleri kullanarak farklı filtreleri birleştirme yöntemi.
+
+**Veri setim olağandışı derecede büyükse ne olur?**  
+Verileri parçalar halinde işlemeyi veya performans için filtre mantığınızı optimize etmeyi düşünün.
+
+**Aspose.Cells'i kullanmak ücretsiz mi?**  
+Ücretsiz deneme sürümü mevcut, ancak tüm özelliklere erişmek için lisans gerekiyor.
+
+**Tam dize uzunluğunu bilmeden filtre uygulayabilir miyim?**  
+Otomatik filtre, "EndsWith" gibi belirli ölçütlerle çalışmak üzere tasarlanmıştır, bu nedenle ölçütlerinizin beklenen veri kalıplarıyla eşleştiğinden emin olun.
 
 ## Kaynaklar
 Daha fazla araştırma ve destek için:

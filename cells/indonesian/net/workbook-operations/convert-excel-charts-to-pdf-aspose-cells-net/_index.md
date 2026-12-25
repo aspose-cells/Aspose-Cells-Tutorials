@@ -163,16 +163,20 @@ Az útmutató követésével megtanultad, hogyan konvertálhatsz Excel-diagramok
 
 ## GYIK szekció
 
-1. **Mi a legjobb módja a nagy Excel fájlok kezelésének?**
-   - Hatékony memóriakezelési gyakorlatokat alkalmazzon, például az objektumok megfelelő megsemmisítését és az adatfeldolgozási logika optimalizálását.
-2. **Több diagramot is konvertálhatok egyszerre?**
-   - Igen, ciklusok segítségével végigmegyek a munkalap összes diagramján, és alkalmazom a `ToPdf` módszert egyénileg.
-3. **Hogyan kezeljem a kivételeket az átalakítás során?**
-   - Implementáljon try-catch blokkokat a lehetséges hibák, például a fájlhozzáférési problémák vagy a formátumbeli eltérések kezelésére.
-4. **Az Aspose.Cells kompatibilis más programozási nyelvekkel a C#-on kívül?**
-   - Igen, több nyelvet is támogat a .NET és Java könyvtárain keresztül.
-5. **Mi van, ha teljesítménybeli szűk keresztmetszeteket tapasztalok?**
-   - Készítsen profilt az alkalmazásáról a lassú szakaszok azonosítása és optimalizálása érdekében a könyvtár frissítésével vagy az erőforrás-felhasználás módosításával.
+**Mi a legjobb módja a nagy Excel fájlok kezelésének?**  
+Hatékony memóriakezelési gyakorlatokat alkalmazzon, például az objektumok megfelelő megsemmisítését és az adatfeldolgozási logika optimalizálását.
+
+**Több diagramot is konvertálhatok egyszerre?**  
+Igen, ciklusok segítségével végigmegyek a munkalap összes diagramján, és alkalmazom a `ToPdf` módszert egyénileg.
+
+**Hogyan kezeljem a kivételeket az átalakítás során?**  
+Implementáljon try-catch blokkokat a lehetséges hibák, például a fájlhozzáférési problémák vagy a formátumbeli eltérések kezelésére.
+
+**Az Aspose.Cells kompatibilis más programozási nyelvekkel a C#-on kívül?**  
+Igen, több nyelvet is támogat a .NET és Java könyvtárain keresztül.
+
+**Mi van, ha teljesítménybeli szűk keresztmetszeteket tapasztalok?**  
+Készítsen profilt az alkalmazásáról a lassú szakaszok azonosítása és optimalizálása érdekében a könyvtár frissítésével vagy az erőforrás-felhasználás módosításával.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/net/)

@@ -176,16 +176,20 @@ Ready to take your skills further? Dive into the [Aspose.Cells documentation](ht
 
 ## FAQ Section
 
-1. **How do I set up a trial version of Aspose.Cells Java?**
-   - Download from [Aspose Free Trial Page](https://releases.aspose.com/cells/java/).
-2. **Can I save specific pages to PDF using Aspose.Cells for Java?**
-   - Yes, by implementing the `IPageSavingCallback` interface.
-3. **What are common issues when saving workbooks as PDF?**
-   - File path errors and license restrictions are frequent culprits.
-4. **How do I handle large Excel files with Aspose.Cells?**
-   - Optimize memory usage and configure JVM settings accordingly.
-5. **Where can I get support for Aspose.Cells Java?**
-   - Visit the [Aspose Support Forum](https://forum.aspose.com/c/cells/9) for assistance.
+**How do I set up a trial version of Aspose.Cells Java?**  
+Download from [Aspose Free Trial Page](https://releases.aspose.com/cells/java/).
+
+**Can I save specific pages to PDF using Aspose.Cells for Java?**  
+Yes, by implementing the `IPageSavingCallback` interface.
+
+**What are common issues when saving workbooks as PDF?**  
+File path errors and license restrictions are frequent culprits.
+
+**How do I handle large Excel files with Aspose.Cells?**  
+Optimize memory usage and configure JVM settings accordingly.
+
+**Where can I get support for Aspose.Cells Java?**  
+Visit the [Aspose Support Forum](https://forum.aspose.com/c/cells/9) for assistance.
 
 ## Resources
 - **Documentation:** Comprehensive guide at [Aspose.Cells Documentation](https://reference.aspose.com/cells/java)

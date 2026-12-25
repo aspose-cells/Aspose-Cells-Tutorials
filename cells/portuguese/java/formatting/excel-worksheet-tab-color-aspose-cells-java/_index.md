@@ -135,20 +135,21 @@ Neste guia, você aprendeu a definir as cores das guias da planilha usando o Asp
 Os próximos passos incluem experimentar outros recursos oferecidos pelo Aspose.Cells ou integrá-lo a fluxos de trabalho maiores de processamento de dados. Experimente implementar esses conceitos em seus projetos e veja a diferença!
 
 ## Seção de perguntas frequentes
-1. **Posso usar esse método em todas as versões do Excel?**
-   - Sim, o Aspose.Cells suporta vários formatos do Excel.
 
-2. **Como posso alterar as cores das guias de várias planilhas de uma só vez?**
-   - Percorra cada planilha usando `workbook.getWorksheets()` e aplique as configurações de cor individualmente.
+**Posso usar esse método em todas as versões do Excel?**  
+Sim, o Aspose.Cells suporta vários formatos do Excel.
 
-3. **Existe um limite para o número de abas que posso colorir?**
-   - A limitação depende principalmente dos recursos do seu sistema e não do Aspose.Cells em si.
+**Como posso alterar as cores das guias de várias planilhas de uma só vez?**  
+Percorra cada planilha usando `workbook.getWorksheets()` e aplique as configurações de cor individualmente.
 
-4. **Quais outras opções de personalização estão disponíveis para planilhas?**
-   - Além das cores das guias, você pode personalizar fontes, estilos e muito mais usando o Aspose.Cells.
+**Existe um limite para o número de abas que posso colorir?**  
+A limitação depende principalmente dos recursos do seu sistema e não do Aspose.Cells em si.
 
-5. **Como lidar com exceções durante operações de arquivo?**
-   - Implemente blocos try-catch em seu código para gerenciar possíveis erros com elegância.
+**Quais outras opções de personalização estão disponíveis para planilhas?**  
+Além das cores das guias, você pode personalizar fontes, estilos e muito mais usando o Aspose.Cells.
+
+**Como lidar com exceções durante operações de arquivo?**  
+Implemente blocos try-catch em seu código para gerenciar possíveis erros com elegância.
 
 ## Recursos
 - [Documentação do Aspose.Cells](https://reference.aspose.com/cells/java/)

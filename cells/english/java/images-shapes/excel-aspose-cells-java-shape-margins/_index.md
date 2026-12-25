@@ -188,20 +188,21 @@ As next steps, consider exploring more advanced features of Aspose.Cells or inte
 **Take Action**: Try implementing these techniques in your projects today!
 
 ## FAQ Section (H2)
-1. **How do I check the version of Aspose.Cells installed?**
-   - Use `CellsHelper.getVersion()` to display the current library version.
 
-2. **Can I adjust margins for all shapes in a workbook at once?**
-   - Yes, iterate through each worksheet and access its shapes using loops.
+**How do I check the version of Aspose.Cells installed?**  
+Use `CellsHelper.getVersion()` to display the current library version.
 
-3. **What are some common issues when setting shape margins?**
-   - Ensure paths are correct and that the workbook is properly loaded to avoid `FileNotFoundException`.
+**Can I adjust margins for all shapes in a workbook at once?**  
+Yes, iterate through each worksheet and access its shapes using loops.
 
-4. **Is it possible to automate this process for multiple files?**
-   - Absolutely, use Java's file I/O capabilities to iterate through directories of Excel files.
+**What are some common issues when setting shape margins?**  
+Ensure paths are correct and that the workbook is properly loaded to avoid `FileNotFoundException`.
 
-5. **How can I contribute to Aspose.Cells development or get help?**
-   - Engage with the community on their [support forum](https://forum.aspose.com/c/cells/9) for assistance and contributions.
+**Is it possible to automate this process for multiple files?**  
+Absolutely, use Java's file I/O capabilities to iterate through directories of Excel files.
+
+**How can I contribute to Aspose.Cells development or get help?**  
+Engage with the community on their [support forum](https://forum.aspose.com/c/cells/9) for assistance and contributions.
 
 ## Resources
 - **Documentation**: Explore detailed guides at [Aspose.Cells Java Documentation](https://reference.aspose.com/cells/java/)

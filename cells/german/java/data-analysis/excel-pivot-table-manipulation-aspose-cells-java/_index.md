@@ -189,15 +189,19 @@ Bereit, tiefer einzutauchen? Besuchen Sie die [Aspose-Dokumentation](https://ref
 
 ## FAQ-Bereich
 
-1. **Wie lade ich eine Excel-Datei, ohne ihren Pfad anzugeben?**
-   - Verwenden Sie Streams oder URLs anstelle von direkten Dateipfaden.
-2. **Kann Aspose.Cells sehr große Excel-Dateien effizient verarbeiten?**
-   - Ja, es ist für die Leistung bei großen Datensätzen optimiert, berücksichtigen Sie jedoch die Best Practices für die Speicherverwaltung.
-3. **Welche Fehler treten häufig beim Konfigurieren von Pivot-Tabellen auf?**
-   - Stellen Sie sicher, dass die Feldindizes mit Ihrer Datenstruktur übereinstimmen, und vermeiden Sie das Festlegen widersprüchlicher Optionen (z. B. Sortieren und Filtern nach demselben Feld).
-4. **Wie behebe ich Lizenzfehler in Aspose.Cells?**
-   - Überprüfen Sie den Pfad zu Ihrer Lizenzdatei noch einmal oder wenden Sie sich an den Aspose-Support, um Hilfe zu erhalten.
-5. **Kann ich Aspose.Cells mit anderen Java-Frameworks wie Spring Boot verwenden?**
-   - Absolut! Es lässt sich problemlos in verschiedene Java-Umgebungen und Frameworks integrieren.
+**Wie lade ich eine Excel-Datei, ohne ihren Pfad anzugeben?**  
+Verwenden Sie Streams oder URLs anstelle von direkten Dateipfaden.
+
+**Kann Aspose.Cells sehr große Excel-Dateien effizient verarbeiten?**  
+Ja, es ist für die Leistung bei großen Datensätzen optimiert, berücksichtigen Sie jedoch die Best Practices für die Speicherverwaltung.
+
+**Welche Fehler treten häufig beim Konfigurieren von Pivot-Tabellen auf?**  
+Stellen Sie sicher, dass die Feldindizes mit Ihrer Datenstruktur übereinstimmen, und vermeiden Sie das Festlegen widersprüchlicher Optionen (z. B. Sortieren und Filtern nach demselben Feld).
+
+**Wie behebe ich Lizenzfehler in Aspose.Cells?**  
+Überprüfen Sie den Pfad zu Ihrer Lizenzdatei noch einmal oder wenden Sie sich an den Aspose-Support, um Hilfe zu erhalten.
+
+**Kann ich Aspose.Cells mit anderen Java-Frameworks wie Spring Boot verwenden?**  
+Absolut! Es lässt sich problemlos in verschiedene Java-Umgebungen und Frameworks integrieren.
 
 Entdecken Sie mehr unter [Offizielle Ressourcen von Aspose](https://releases.aspose.com/cells/java/) und wenn Sie Hilfe benötigen, zögern Sie nicht, die Community auf ihrer [Support-Forum](https://forum.aspose.com/c/cells/9). Viel Spaß beim Programmieren!

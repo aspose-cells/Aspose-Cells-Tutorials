@@ -134,17 +134,22 @@ Bằng cách làm theo hướng dẫn này, bạn đã biết cách thiết lậ
 Để khám phá thêm, hãy cân nhắc tìm hiểu các tùy chọn chuyển đổi khác do Aspose.Cells cung cấp hoặc khám phá khả năng của nó với PDF và bảng tính.
 
 ## Phần Câu hỏi thường gặp
-1. **Những vấn đề thường gặp khi chuyển đổi Excel sang HTML là gì?**
-   - Đảm bảo tất cả đường dẫn tệp đều chính xác.
-   - Xác minh rằng mã hóa Base64 được bật cho hình ảnh.
-2. **Tôi có thể sử dụng phương pháp này cho các tập dữ liệu lớn không?**
-   - Có, nhưng hãy cân nhắc tối ưu hóa việc sử dụng bộ nhớ và thời gian xử lý.
-3. **Làm thế nào để nhúng biểu đồ dưới dạng hình ảnh vào đầu ra HTML?**
-   - Sử dụng `setExportImagesAsBase64(true)` để đảm bảo biểu đồ được nhúng chính xác.
-4. **Phải làm sao nếu mã HTML đã chuyển đổi của tôi không hiển thị đúng trên trình duyệt?**
-   - Kiểm tra xem cài đặt HtmlSaveOptions của bạn có phù hợp với yêu cầu của trình duyệt hay không.
-5. **Có cách nào để tùy chỉnh giao diện của hình ảnh trong HTML đầu ra không?**
-   - Tùy chỉnh bằng CSS trong tệp HTML được tạo để điều chỉnh kiểu dáng và bố cục.
+
+**Những vấn đề thường gặp khi chuyển đổi Excel sang HTML là gì?**  
+Đảm bảo tất cả đường dẫn tệp đều chính xác.
+- Xác minh rằng mã hóa Base64 được bật cho hình ảnh.
+
+**Tôi có thể sử dụng phương pháp này cho các tập dữ liệu lớn không?**  
+Có, nhưng hãy cân nhắc tối ưu hóa việc sử dụng bộ nhớ và thời gian xử lý.
+
+**Làm thế nào để nhúng biểu đồ dưới dạng hình ảnh vào đầu ra HTML?**  
+Sử dụng `setExportImagesAsBase64(true)` để đảm bảo biểu đồ được nhúng chính xác.
+
+**Phải làm sao nếu mã HTML đã chuyển đổi của tôi không hiển thị đúng trên trình duyệt?**  
+Kiểm tra xem cài đặt HtmlSaveOptions của bạn có phù hợp với yêu cầu của trình duyệt hay không.
+
+**Có cách nào để tùy chỉnh giao diện của hình ảnh trong HTML đầu ra không?**  
+Tùy chỉnh bằng CSS trong tệp HTML được tạo để điều chỉnh kiểu dáng và bố cục.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu tham khảo Java Aspose.Cells](https://reference.aspose.com/cells/java/)

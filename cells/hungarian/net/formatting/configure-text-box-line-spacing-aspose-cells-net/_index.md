@@ -136,17 +136,18 @@ Az útmutató követésével megtanultad, hogyan kezelheted hatékonyan az Excel
 A következő lépések magukban foglalhatják ezen technikák integrálását nagyobb adatfeldolgozási munkafolyamatokba, vagy más Aspose könyvtárak feltárását az átfogó dokumentumkezelési megoldások érdekében.
 
 ## GYIK szekció
-1. **Hogyan telepítsem az Aspose.Cells-t?**
-   - Használja a NuGet csomagkezelőt vagy a .NET parancssori felületet a beállítási részben látható módon.
-   
-2. **Használhatom az Aspose.Cells ingyenes próbaverzióját?**
-   - Igen, ingyenes próbaverzióval is elkezdheted, hogy felmérd a képességeit.
 
-3. **Milyen típusú dokumentumokat tudok manipulálni az Aspose.Cells segítségével?**
-   - Elsősorban Excel fájlokat (.xlsx) használ, de több formátumot is támogat a konverzió és a kezelés szempontjából.
+**Hogyan telepítsem az Aspose.Cells-t?**  
+Használja a NuGet csomagkezelőt vagy a .NET parancssori felületet a beállítási részben látható módon.
 
-4. **Van támogatás a .NET Core-hoz vagy a .NET Frameworkhöz?**
-   - Az Aspose.Cells kompatibilis mind a .NET Core, mind a .NET Framework projektekkel.
+**Használhatom az Aspose.Cells ingyenes próbaverzióját?**  
+Igen, ingyenes próbaverzióval is elkezdheted, hogy felmérd a képességeit.
 
-5. **Hogyan formázhatok szöveget egy alakzaton belül?**
-   - Hozzáférés a `TextBody` az alakzat tulajdonságát a szövegtulajdonságok, például a sorköz módosításához, ahogyan azt ebben az oktatóanyagban is bemutatjuk.
+**Milyen típusú dokumentumokat tudok manipulálni az Aspose.Cells segítségével?**  
+Elsősorban Excel fájlokat (.xlsx) használ, de több formátumot is támogat a konverzió és a kezelés szempontjából.
+
+**Van támogatás a .NET Core-hoz vagy a .NET Frameworkhöz?**  
+Az Aspose.Cells kompatibilis mind a .NET Core, mind a .NET Framework projektekkel.
+
+**Hogyan formázhatok szöveget egy alakzaton belül?**  
+Hozzáférés a `TextBody` az alakzat tulajdonságát a szövegtulajdonságok, például a sorköz módosításához, ahogyan azt ebben az oktatóanyagban is bemutatjuk.

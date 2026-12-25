@@ -151,16 +151,21 @@ In this tutorial, we've explored how to manage workbook versions and apply speci
 Next steps include experimenting with different configurations or integrating these features into larger projects. Explore the [Aspose documentation](https://reference.aspose.com/cells/java/) for more advanced capabilities.
 
 ## FAQ Section
-1. **How do I check if my Aspose.Cells license is valid?**
-   - Ensure your license file path is correctly set and call `license.setLicense()` to validate.
-2. **Can I load multiple workbooks with different filters simultaneously?**
-   - Yes, configure separate `LoadOptions` instances for each workbook as needed.
-3. **What should I do if the workbook fails to save?**
-   - Verify file permissions in your output directory and ensure there's enough disk space.
-4. **How can I exclude other elements like comments or worksheets while loading?**
-   - Use additional filters like `LoadDataFilterOptions.COMMENTS` within `LoadFilter`.
-5. **What are the benefits of using Aspose.Cells for version management?**
-   - It simplifies tracking and ensuring compatibility across different environments.
+
+**How do I check if my Aspose.Cells license is valid?**  
+Ensure your license file path is correctly set and call `license.setLicense()` to validate.
+
+**Can I load multiple workbooks with different filters simultaneously?**  
+Yes, configure separate `LoadOptions` instances for each workbook as needed.
+
+**What should I do if the workbook fails to save?**  
+Verify file permissions in your output directory and ensure there's enough disk space.
+
+**How can I exclude other elements like comments or worksheets while loading?**  
+Use additional filters like `LoadDataFilterOptions.COMMENTS` within `LoadFilter`.
+
+**What are the benefits of using Aspose.Cells for version management?**  
+It simplifies tracking and ensuring compatibility across different environments.
 
 ## Resources
 - [Aspose Cells Documentation](https://reference.aspose.com/cells/java/)

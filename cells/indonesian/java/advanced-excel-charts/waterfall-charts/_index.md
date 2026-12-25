@@ -142,22 +142,20 @@ Anda dapat menambahkan lebih banyak seri dengan memanggil `chart.getNSeries().ad
 ### Di mana saya dapat menemukan lebih banyak sumber daya dan contoh untuk Aspose.Cells untuk Java?
 Jelajahi dokumentasi lengkap di referensi API Aspose.Cells Java: [Aspose.Cells Java API reference](https://reference.aspose.com/cells/java/).
 
-## FAQ
+### Bagaimana cara mengatur rentang data diagram air terjun keuangan?
+Gunakan metode `add` pada seri diagram, dengan memberikan rentang sel yang berisi nilai Anda, misalnya `"B2:B6"`.
 
-**Q: Bagaimana cara mengatur rentang data diagram air terjun keuangan?**  
-A: Gunakan metode `add` pada seri diagram, dengan memberikan rentang sel yang berisi nilai Anda, misalnya `"B2:B6"`.
+### Bisakah saya mengekspor workbook ke PDF alih-alih XLSX?
+Ya, panggil `workbook.save("WaterfallChart.pdf", SaveFormat.PDF);` untuk menghasilkan versi PDF.
 
-**Q: Bisakah saya mengekspor workbook ke PDF alih-alih XLSX?**  
-A: Ya, panggil `workbook.save("WaterfallChart.pdf", SaveFormat.PDF);` untuk menghasilkan versi PDF.
+### Bagaimana jika saya perlu membuat diagram air terjun dengan lebih banyak kategori?
+Perluas rentang data di kedua kolom nilai dan kategori, lalu perbarui pemanggilan `add` dan `setCategoryData` sesuai.
 
-**Q: Bagaimana jika saya perlu membuat diagram air terjun dengan lebih banyak kategori?**  
-A: Perluas rentang data di kedua kolom nilai dan kategori, lalu perbarui pemanggilan `add` dan `setCategoryData` sesuai.
+### Apakah ada cara untuk secara otomatis memformat batang positif dan negatif?
+Iterasi melalui koleksi `Series` dan atur warna `FillFormat` berdasarkan tanda masing‑masing nilai; Aspose.Cells memungkinkan Anda menerapkan pemformatan bersyarat secara programatik.
 
-**Q: Apakah ada cara untuk secara otomatis memformat batang positif dan negatif?**  
-A: Iterasi melalui koleksi `Series` dan atur warna `FillFormat` berdasarkan tanda masing‑masing nilai; Aspose.Cells memungkinkan Anda menerapkan pemformatan bersyarat secara programatik.
-
-**Q: Apakah Aspose.Cells mendukung pembaruan data dinamis untuk diagram?**  
-A: Ya. Setelah memodifikasi nilai sel, cukup simpan kembali workbook—diagram akan secara otomatis mencerminkan data baru.
+### Apakah Aspose.Cells mendukung pembaruan data dinamis untuk diagram?
+Ya. Setelah memodifikasi nilai sel, cukup simpan kembali workbook—diagram akan secara otomatis mencerminkan data baru.
 
 ---
 

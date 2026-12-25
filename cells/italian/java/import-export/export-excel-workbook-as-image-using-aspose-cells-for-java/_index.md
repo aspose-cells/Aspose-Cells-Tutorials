@@ -110,16 +110,20 @@ Pronti a provarlo? Visitate il [Documentazione di Aspose](https://reference.aspo
 
 ## Sezione FAQ
 
-1. **Come faccio a convertire solo fogli specifici in un'immagine?**
-   - Utilizzo `WorkbookRender` con fogli di lavoro selezionati indicizzandoli prima del rendering.
-2. **Aspose.Cells è in grado di gestire in modo efficiente file Excel di grandi dimensioni?**
-   - Sì, ma assicurati di gestire in modo ottimale la memoria ed eventualmente modifica le impostazioni della JVM per ottenere prestazioni migliori.
-3. **In quali altri formati di file posso esportare oltre al TIFF?**
-   - Aspose.Cells supporta diversi tipi di immagini, tra cui PNG, JPEG e BMP.
-4. **Come posso risolvere i problemi di rendering con Aspose.Cells?**
-   - Controlla il tuo `ImageOrPrintOptions` configurazione e assicurarsi che la cartella di lavoro sia caricata correttamente prima del rendering.
-5. **È possibile automatizzare questo processo per le esigenze di rendicontazione ordinaria?**
-   - Assolutamente! Pianifica gli script usando Aspose.Cells per esportare report a intervalli specifici.
+**Come faccio a convertire solo fogli specifici in un'immagine?**  
+Utilizzo `WorkbookRender` con fogli di lavoro selezionati indicizzandoli prima del rendering.
+
+**Aspose.Cells è in grado di gestire in modo efficiente file Excel di grandi dimensioni?**  
+Sì, ma assicurati di gestire in modo ottimale la memoria ed eventualmente modifica le impostazioni della JVM per ottenere prestazioni migliori.
+
+**In quali altri formati di file posso esportare oltre al TIFF?**  
+Aspose.Cells supporta diversi tipi di immagini, tra cui PNG, JPEG e BMP.
+
+**Come posso risolvere i problemi di rendering con Aspose.Cells?**  
+Controlla il tuo `ImageOrPrintOptions` configurazione e assicurarsi che la cartella di lavoro sia caricata correttamente prima del rendering.
+
+**È possibile automatizzare questo processo per le esigenze di rendicontazione ordinaria?**  
+Assolutamente! Pianifica gli script usando Aspose.Cells per esportare report a intervalli specifici.
 
 ## Risorse
 - [Documentazione di Aspose](https://reference.aspose.com/cells/java/)

@@ -145,16 +145,21 @@ En esta guía, aprendió a crear una tabla dinámica con Aspose.Cells en .NET. S
 ¿Listo para llevar tus habilidades al siguiente nivel? ¡Prueba a implementar una solución con Aspose.Cells y descubre cómo transforma tus capacidades de visualización de datos!
 
 ## Sección de preguntas frecuentes
-1. **¿Cuál es el uso principal de Aspose.Cells en aplicaciones .NET?**
-   - Se utiliza principalmente para crear, modificar y exportar archivos Excel sin necesidad de tener instalado Microsoft Office.
-2. **¿Puedo crear tablas dinámicas complejas con múltiples campos?**
-   - Sí, puede arrastrar varios campos a diferentes áreas (fila, columna, datos) para crear tablas dinámicas completas.
-3. **¿Cómo administro las licencias de Aspose.Cells en mi proyecto?**
-   - Necesita un archivo de licencia válido incluido en el directorio de su proyecto y cargado en tiempo de ejecución.
-4. **¿Cuáles son algunos problemas comunes al configurar una tabla dinámica?**
-   - Los problemas comunes incluyen referencias de rango de datos incorrectas e índices de campo mal configurados.
-5. **¿Existen limitaciones con la prueba gratuita de Aspose.Cells?**
-   - La prueba gratuita le permite probar funciones, pero puede limitar la funcionalidad o agregar marcas de agua en sus documentos.
+
+**¿Cuál es el uso principal de Aspose.Cells en aplicaciones .NET?**  
+Se utiliza principalmente para crear, modificar y exportar archivos Excel sin necesidad de tener instalado Microsoft Office.
+
+**¿Puedo crear tablas dinámicas complejas con múltiples campos?**  
+Sí, puede arrastrar varios campos a diferentes áreas (fila, columna, datos) para crear tablas dinámicas completas.
+
+**¿Cómo administro las licencias de Aspose.Cells en mi proyecto?**  
+Necesita un archivo de licencia válido incluido en el directorio de su proyecto y cargado en tiempo de ejecución.
+
+**¿Cuáles son algunos problemas comunes al configurar una tabla dinámica?**  
+Los problemas comunes incluyen referencias de rango de datos incorrectas e índices de campo mal configurados.
+
+**¿Existen limitaciones con la prueba gratuita de Aspose.Cells?**  
+La prueba gratuita le permite probar funciones, pero puede limitar la funcionalidad o agregar marcas de agua en sus documentos.
 
 ## Recursos
 Para mayor exploración y soporte:

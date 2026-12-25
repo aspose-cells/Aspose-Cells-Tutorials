@@ -124,16 +124,20 @@ Ya ha aprendido a usar Aspose.Cells para .NET eficazmente para aplicar autofiltr
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Cells para .NET?**
-   - Una biblioteca para administrar archivos de Excel mediante programación, que ofrece funciones como Autofiltro sin necesidad de tener instalado Microsoft Office.
-2. **¿Cómo aplico filtros a varias columnas a la vez?**
-   - Establezca el `AutoFilter.Range` propiedad con un rango que incluye todas las columnas deseadas.
-3. **¿Puedo utilizar Aspose.Cells en proyectos comerciales?**
-   - Sí, pero necesitarás una licencia válida para uso comercial.
-4. **¿Cuáles son algunos problemas comunes al utilizar Aspose.Cells?**
-   - Los errores de rutas de archivos y los problemas de permisos son frecuentes; asegúrese de que las rutas sean correctas y accesibles.
-5. **¿Hay soporte disponible si encuentro problemas?**
-   - Sí, visita el [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9) para obtener ayuda de expertos de la comunidad y del personal de Aspose.
+**¿Qué es Aspose.Cells para .NET?**  
+Una biblioteca para administrar archivos de Excel mediante programación, que ofrece funciones como Autofiltro sin necesidad de tener instalado Microsoft Office.
+
+**¿Cómo aplico filtros a varias columnas a la vez?**  
+Establezca el `AutoFilter.Range` propiedad con un rango que incluye todas las columnas deseadas.
+
+**¿Puedo utilizar Aspose.Cells en proyectos comerciales?**  
+Sí, pero necesitarás una licencia válida para uso comercial.
+
+**¿Cuáles son algunos problemas comunes al utilizar Aspose.Cells?**  
+Los errores de rutas de archivos y los problemas de permisos son frecuentes; asegúrese de que las rutas sean correctas y accesibles.
+
+**¿Hay soporte disponible si encuentro problemas?**  
+Sí, visita el [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9) para obtener ayuda de expertos de la comunidad y del personal de Aspose.
 
 ## Recursos
 - **Documentación:** [Documentación de Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

@@ -183,23 +183,6 @@ Aspose.Cells에서 최적의 성능을 보장하려면:
 - 다양한 셀 범위를 시도하고 레이아웃이 어떻게 변하는지 확인하십시오.  
 - 조건부 서식 및 수식 삽입과 같은 고급 기능을 위해 [Aspose documentation](https://reference.aspose.com/cells/java/)을 탐색하십시오.
 
-## FAQ 섹션
-
-1. **Aspose.Cells를 사용하여 비연속 셀을 병합할 수 있나요?**  
-   - 아니요, 연속된 셀 범위만 병합할 수 있습니다.
-
-2. **병합 또는 해제 중에 예외를 어떻게 처리하나요?**  
-   - 잠재적인 오류를 관리하고 파일 무결성을 보장하기 위해 try‑catch 블록을 사용합니다.
-
-3. **파일을 저장하지 않고 병합 작업을 되돌릴 수 있나요?**  
-   - 변경 사항은 메모리에서 즉시 적용되지만 Excel 파일에 영구적으로 저장하려면 저장해야 합니다.
-
-4. **대용량 파일에서 성능 문제가 발생하면 어떻게 해야 하나요?**  
-   - 스트림을 사용하거나 성능 향상을 위해 Aspose.Cells 버전을 업데이트하는 것을 고려하십시오.
-
-5. **Aspose.Cells 기능에 대한 추가 리소스를 어디서 찾을 수 있나요?**  
-   - [Aspose documentation](https://reference.aspose.com/cells/java/)을 방문하고 지원을 위해 커뮤니티 포럼을 탐색하십시오.
-
 ## 자주 묻는 질문
 
 **Q: Aspose.Cells가 비밀번호로 보호된 워크북에서 셀 병합을 지원하나요?**  
@@ -216,6 +199,21 @@ A: `Cell` 객체의 `isMerged()` 메서드를 사용하여 해당 셀이 병합�
 
 **Q: 병합된 헤더 내부 텍스트 정렬을 어떻게 설정하나요?**  
 A: 병합 후 왼쪽 상단 셀을 가져와 `Style` 속성을 수정합니다(예: `setHorizontalAlignment(HorizontalAlignmentType.CENTER)`).
+
+**Q: Aspose.Cells를 사용하여 비연속 셀을 병합할 수 있나요?**  
+A: 아니요, 연속된 셀 범위만 병합할 수 있습니다.
+
+**Q: 병합 또는 해제 중에 예외를 어떻게 처리하나요?**  
+A: 잠재적인 오류를 관리하고 파일 무결성을 보장하기 위해 try‑catch 블록을 사용합니다.
+
+**Q: 파일을 저장하지 않고 병합 작업을 되돌릴 수 있나요?**  
+A: 변경 사항은 메모리에서 즉시 적용되지만 Excel 파일에 영구적으로 저장하려면 저장해야 합니다.
+
+**Q: 대용량 파일에서 성능 문제가 발생하면 어떻게 해야 하나요?**  
+A: 스트림을 사용하거나 성능 향상을 위해 Aspose.Cells 버전을 업데이트하는 것을 고려하십시오.
+
+**Q: Aspose.Cells 기능에 대한 추가 리소스를 어디서 찾을 수 있나요?**  
+A: [Aspose documentation](https://reference.aspose.com/cells/java/)을 방문하고 지원을 위해 커뮤니티 포럼을 탐색하십시오.
 
 ## 리소스
 - **Documentation:** 자세한 가이드는 [Aspose Documentation](https://reference.aspose.com/cells/java/)에서 확인하십시오.

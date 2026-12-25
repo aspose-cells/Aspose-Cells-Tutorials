@@ -126,16 +126,21 @@ Aspose.Cells for Java 可用于多种场景：
 - 尝试将此功能集成到您的项目中。
 
 ## 常见问题解答部分
-1. **什么是 Aspose.Cells for Java？**
-   - 一个使用 Java 以编程方式管理 Excel 文件的综合库。
-2. **如何获得 Aspose.Cells 的许可证？**
-   - 访问 [Aspose的购买页面](https://purchase.aspose.com/buy) 或通过他们的网站申请临时许可证。
-3. **我可以不购买就使用 Aspose.Cells 吗？**
-   - 是的，您可以先免费试用来评估其功能。
-4. **使用 Aspose.Cells 时如何管理内存？**
-   - 使用 `Workbook.dispose()` 并且仅加载必要的数据以提高效率。
-5. **将 HTML 跨类型转换为字符串的目的是什么？**
-   - 它有助于定制 Excel 内容如何呈现为 HTML 格式。
+
+**什么是 Aspose.Cells for Java？**  
+一个使用 Java 以编程方式管理 Excel 文件的综合库。
+
+**如何获得 Aspose.Cells 的许可证？**  
+访问 [Aspose的购买页面](https://purchase.aspose.com/buy) 或通过他们的网站申请临时许可证。
+
+**我可以不购买就使用 Aspose.Cells 吗？**  
+是的，您可以先免费试用来评估其功能。
+
+**使用 Aspose.Cells 时如何管理内存？**  
+使用 `Workbook.dispose()` 并且仅加载必要的数据以提高效率。
+
+**将 HTML 跨类型转换为字符串的目的是什么？**  
+它有助于定制 Excel 内容如何呈现为 HTML 格式。
 
 ## 资源
 - [Aspose.Cells文档](https://reference.aspose.com/cells/java/)

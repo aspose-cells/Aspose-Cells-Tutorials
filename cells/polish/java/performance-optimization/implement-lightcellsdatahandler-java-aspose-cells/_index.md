@@ -179,11 +179,21 @@ W tym przewodniku dowiesz się, jak wdrożyć `LightCellsDataHandler` w Javie pr
 - Współpracuj ze społecznością [Forum Aspose'a](https://forum.aspose.com/c/cells/9) aby podzielić się swoimi spostrzeżeniami lub zasięgnąć porady.
 
 ## Sekcja FAQ
-1. **Jak radzić sobie z błędami w czasie przetwarzania?** Zaimplementuj obsługę wyjątków w blokach kodu i zapoznaj się z dokumentacją Aspose w celu uzyskania informacji o konkretnych kodach błędów.
-2. **Czy mogę przetwarzać pliki Excela z poziomu bazy danych?** Tak, pobierz plik do pamięci lub na dysk przed załadowaniem go za pomocą Aspose.Cells.
-3. **Jakie są korzyści ze stosowania `LightCellsDataHandler`?** Umożliwia wydajne przetwarzanie przy minimalnym wykorzystaniu pamięci, co jest idealnym rozwiązaniem w przypadku dużych zbiorów danych.
-4. **Czy Aspose.Cells jest kompatybilny ze wszystkimi formatami Excela?** Tak, obsługuje szeroką gamę formatów Excel, w tym XLS, XLSX i inne.
-5. **W jaki sposób mogę rozszerzyć funkcjonalność poza podstawowe zliczanie komórek?** Poznaj API Aspose.Cells, aby skorzystać z zaawansowanych funkcji, takich jak obliczanie formuł lub stylizowanie.
+
+**Jak radzić sobie z błędami w czasie przetwarzania?**  
+Zaimplementuj obsługę wyjątków w blokach kodu i zapoznaj się z dokumentacją Aspose w celu uzyskania informacji o konkretnych kodach błędów.
+
+**Czy mogę przetwarzać pliki Excela z poziomu bazy danych?**  
+Tak, pobierz plik do pamięci lub na dysk przed załadowaniem go za pomocą Aspose.Cells.
+
+**Jakie są korzyści ze stosowania `LightCellsDataHandler`?**  
+Umożliwia wydajne przetwarzanie przy minimalnym wykorzystaniu pamięci, co jest idealnym rozwiązaniem w przypadku dużych zbiorów danych.
+
+**Czy Aspose.Cells jest kompatybilny ze wszystkimi formatami Excela?**  
+Tak, obsługuje szeroką gamę formatów Excel, w tym XLS, XLSX i inne.
+
+**W jaki sposób mogę rozszerzyć funkcjonalność poza podstawowe zliczanie komórek?**  
+Poznaj API Aspose.Cells, aby skorzystać z zaawansowanych funkcji, takich jak obliczanie formuł lub stylizowanie.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells Java](https://reference.aspose.com/cells/java/)

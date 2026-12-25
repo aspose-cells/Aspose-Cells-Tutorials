@@ -162,20 +162,20 @@ Sẵn sàng nâng cao kỹ năng của bạn lên một tầm cao mới? Hãy th
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Cells dành cho Java là gì?**
-   - Một API mạnh mẽ cho phép các nhà phát triển tạo, sửa đổi và chuyển đổi các tệp Excel theo chương trình mà không cần cài đặt Microsoft Office.
+**Aspose.Cells dành cho Java là gì?**  
+Một API mạnh mẽ cho phép các nhà phát triển tạo, sửa đổi và chuyển đổi các tệp Excel theo chương trình mà không cần cài đặt Microsoft Office.
 
-2. **Làm thế nào để tôi có được giấy phép dùng thử miễn phí cho Aspose.Cells?**
-   - Bạn có thể yêu cầu giấy phép tạm thời [đây](https://purchase.aspose.com/temporary-license/) để khám phá toàn bộ khả năng của Aspose.Cells.
+**Làm thế nào để tôi có được giấy phép dùng thử miễn phí cho Aspose.Cells?**  
+Bạn có thể yêu cầu giấy phép tạm thời [đây](https://purchase.aspose.com/temporary-license/) để khám phá toàn bộ khả năng của Aspose.Cells.
 
-3. **Tôi có thể sử dụng Aspose.Cells với các ngôn ngữ lập trình khác không?**
-   - Có, Aspose cung cấp các thư viện cho .NET, C++, v.v., cho phép tích hợp trên nhiều nền tảng công nghệ khác nhau.
+**Tôi có thể sử dụng Aspose.Cells với các ngôn ngữ lập trình khác không?**  
+Có, Aspose cung cấp các thư viện cho .NET, C++, v.v., cho phép tích hợp trên nhiều nền tảng công nghệ khác nhau.
 
-4. **Một số vấn đề phổ biến khi thiết lập kích thước phông chữ trong Excel bằng Java là gì?**
-   - Những thách thức phổ biến bao gồm phiên bản hoặc đường dẫn thư viện không chính xác. Đảm bảo tất cả các phụ thuộc đều được cập nhật và cấu hình đúng.
+**Một số vấn đề phổ biến khi thiết lập kích thước phông chữ trong Excel bằng Java là gì?**  
+Những thách thức phổ biến bao gồm phiên bản hoặc đường dẫn thư viện không chính xác. Đảm bảo tất cả các phụ thuộc đều được cập nhật và cấu hình đúng.
 
-5. **Tôi có thể tìm thêm hướng dẫn nâng cao về Aspose.Cells cho Java ở đâu?**
-   - Trang web tài liệu chính thức cung cấp hướng dẫn và ví dụ toàn diện: [Tài liệu Aspose](https://reference.aspose.com/cells/java/).
+**Tôi có thể tìm thêm hướng dẫn nâng cao về Aspose.Cells cho Java ở đâu?**  
+Trang web tài liệu chính thức cung cấp hướng dẫn và ví dụ toàn diện: [Tài liệu Aspose](https://reference.aspose.com/cells/java/).
 
 ## Tài nguyên
 - **Tài liệu:** Khám phá các tham chiếu API chi tiết tại [Tài liệu Java Aspose.Cells](https://reference.aspose.com/cells/java/).

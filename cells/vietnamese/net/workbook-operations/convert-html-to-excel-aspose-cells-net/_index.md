@@ -169,16 +169,21 @@ Bằng cách làm theo hướng dẫn này, giờ đây bạn đã có thể chu
 Sẵn sàng bắt đầu chuyển đổi các tệp HTML của bạn thành sổ làm việc Excel? Hãy đến [Trang web của Aspose](https://purchase.aspose.com/buy) và nhận giấy phép tạm thời để dùng thử Aspose.Cells ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Cells dành cho .NET là gì?**  
-   Một thư viện mạnh mẽ cho phép bạn tạo, sửa đổi và chuyển đổi các tệp Excel trong các ứng dụng .NET.
-2. **Tôi có thể sử dụng nó với các định dạng dữ liệu khác ngoài HTML không?**  
-   Có, Aspose.Cells hỗ trợ nhiều định dạng tệp khác nhau bao gồm CSV, PDF, JSON, v.v.
-3. **Có mất phí gì khi sử dụng Aspose.Cells cho .NET không?**  
-   Mặc dù có bản dùng thử miễn phí nhưng để sử dụng lâu dài, bạn cần phải mua giấy phép.
-4. **Tôi phải xử lý các tập tin HTML lớn như thế nào?**  
-   Tối ưu hóa mã của bạn để quản lý bộ nhớ hiệu quả và cân nhắc xử lý tệp thành từng phần nếu cần.
-5. **Tôi có thể tùy chỉnh cách tải dữ liệu từ tệp HTML không?**  
-   Có, bằng cách sử dụng `HtmlLoadOptions`, bạn có thể tùy chỉnh quy trình tải để phù hợp với nhu cầu của mình.
+
+**Aspose.Cells dành cho .NET là gì?**  
+Một thư viện mạnh mẽ cho phép bạn tạo, sửa đổi và chuyển đổi các tệp Excel trong các ứng dụng .NET.
+
+**Tôi có thể sử dụng nó với các định dạng dữ liệu khác ngoài HTML không?**  
+Có, Aspose.Cells hỗ trợ nhiều định dạng tệp khác nhau bao gồm CSV, PDF, JSON, v.v.
+
+**Có mất phí gì khi sử dụng Aspose.Cells cho .NET không?**  
+Mặc dù có bản dùng thử miễn phí nhưng để sử dụng lâu dài, bạn cần phải mua giấy phép.
+
+**Tôi phải xử lý các tập tin HTML lớn như thế nào?**  
+Tối ưu hóa mã của bạn để quản lý bộ nhớ hiệu quả và cân nhắc xử lý tệp thành từng phần nếu cần.
+
+**Tôi có thể tùy chỉnh cách tải dữ liệu từ tệp HTML không?**  
+Có, bằng cách sử dụng `HtmlLoadOptions`, bạn có thể tùy chỉnh quy trình tải để phù hợp với nhu cầu của mình.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

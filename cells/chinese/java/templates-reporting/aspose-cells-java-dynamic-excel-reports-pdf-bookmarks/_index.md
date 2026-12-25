@@ -175,16 +175,21 @@ workbook.save(outDir + "WorkbookWithBookmarks.pdf", options);
 如需进一步探索，请考虑深入研究 Aspose.Cells 中的更高级功能，例如图表操作或自定义样式。准备好迈出下一步了吗？立即将这些技术运用到您的项目中！
 
 ## 常见问题解答部分
-1. **如何使用 Gradle 设置 Aspose.Cells for Java？**
-   - 包括 `implementation 'com.aspose:aspose-cells:25.3'` 在你的 `build。gradle`.
-2. **我可以在没有许可证的情况下使用 Aspose.Cells 吗？**
-   - 是的，但输出结果会有评估限制。如需使用不受限制的功能，请获取临时或完整许可证。
-3. **如何高效地处理大型 Excel 文件？**
-   - 以更小的块处理数据并利用 Java 的垃圾收集来有效地管理内存使用。
-4. **管理工作表的最佳实践是什么？**
-   - 使用有意义的名称并按逻辑组织您的工作表以增强可读性和可访问性。
-5. **是否可以仅将特定页面导出为 PDF？**
-   - 是的，配置 `PdfSaveOptions` 指定指向工作簿特定部分的页面范围或书签。
+
+**如何使用 Gradle 设置 Aspose.Cells for Java？**  
+包括 `implementation 'com.aspose:aspose-cells:25.3'` 在你的 `build。gradle`.
+
+**我可以在没有许可证的情况下使用 Aspose.Cells 吗？**  
+是的，但输出结果会有评估限制。如需使用不受限制的功能，请获取临时或完整许可证。
+
+**如何高效地处理大型 Excel 文件？**  
+以更小的块处理数据并利用 Java 的垃圾收集来有效地管理内存使用。
+
+**管理工作表的最佳实践是什么？**  
+使用有意义的名称并按逻辑组织您的工作表以增强可读性和可访问性。
+
+**是否可以仅将特定页面导出为 PDF？**  
+是的，配置 `PdfSaveOptions` 指定指向工作簿特定部分的页面范围或书签。
 
 ## 资源
 - [Aspose.Cells文档](https://reference.aspose.com/cells/java/)

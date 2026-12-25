@@ -135,16 +135,20 @@ Részletesebb útmutatásért látogassa meg weboldalunkat [Aspose.Cells dokumen
 
 ## GYIK szekció
 
-1. **Mi a különbség az XLSB és az XLSM között?**
-   - Az XLSB egy méretre optimalizált bináris formátum; az XLSM támogatja az automatizáláshoz szükséges makrókat.
-2. **Az Aspose.Cells hatékonyan kezeli a nagy fájlokat?**
-   - Igen, nagy munkafüzeteket kezel teljesítményoptimalizálási funkciókkal.
-3. **Szükséges fizetős licenc az Aspose.Cells összes funkciójához?**
-   - A haladó funkciókhoz érvényes licenc szükséges, bár a könyvtár próbaverzióban is használható.
-4. **Hogyan biztosítja az Aspose.Cells az adatok integritását a konvertálás során?**
-   - Megőrzi az eredeti formázást és szerkezetet, hogy biztosítsa a formátumok közötti nagy pontosságot.
-5. **Milyen gyakori problémák merülnek fel a fájlformátumok Aspose.Cells segítségével történő konvertálásakor?**
-   - Az olyan problémák, mint a helytelen elérési útbeállítások vagy a memóriakezelési hibák, az itt ismertetett ajánlott gyakorlatok követésével enyhíthetők.
+**Mi a különbség az XLSB és az XLSM között?**  
+Az XLSB egy méretre optimalizált bináris formátum; az XLSM támogatja az automatizáláshoz szükséges makrókat.
+
+**Az Aspose.Cells hatékonyan kezeli a nagy fájlokat?**  
+Igen, nagy munkafüzeteket kezel teljesítményoptimalizálási funkciókkal.
+
+**Szükséges fizetős licenc az Aspose.Cells összes funkciójához?**  
+A haladó funkciókhoz érvényes licenc szükséges, bár a könyvtár próbaverzióban is használható.
+
+**Hogyan biztosítja az Aspose.Cells az adatok integritását a konvertálás során?**  
+Megőrzi az eredeti formázást és szerkezetet, hogy biztosítsa a formátumok közötti nagy pontosságot.
+
+**Milyen gyakori problémák merülnek fel a fájlformátumok Aspose.Cells segítségével történő konvertálásakor?**  
+Az olyan problémák, mint a helytelen elérési útbeállítások vagy a memóriakezelési hibák, az itt ismertetett ajánlott gyakorlatok követésével enyhíthetők.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

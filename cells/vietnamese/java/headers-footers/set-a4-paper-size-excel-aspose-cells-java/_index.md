@@ -158,20 +158,20 @@ Bây giờ bạn đã biết cách đặt kích thước giấy của bảng tí
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Cells Java là gì?**
-   - Đây là thư viện mạnh mẽ để thao tác với các tệp Excel mà không cần cài đặt Microsoft Office.
-   
-2. **Tôi có thể thay đổi kích thước giấy sau khi tạo tệp Excel không?**
-   - Có, bạn có thể sửa đổi kích thước giấy bất cứ lúc nào bằng cách truy cập `PageSetup` sự vật.
-   
-3. **Những kích thước giấy nào khác được hỗ trợ?**
-   - Aspose.Cells hỗ trợ nhiều loại giấy có kích thước chuẩn và tùy chỉnh.
-   
-4. **Làm thế nào để đảm bảo mã của tôi chạy hiệu quả với các tệp lớn?**
-   - Sử dụng các kỹ thuật tối ưu hóa hiệu suất như quản lý bộ nhớ và cập nhật lên phiên bản thư viện mới nhất.
-   
-5. **Tôi có thể nhận thêm trợ giúp ở đâu nếu cần?**
-   - Truy cập diễn đàn hỗ trợ Aspose để được các chuyên gia và nhà phát triển cộng đồng trợ giúp.
+**Aspose.Cells Java là gì?**  
+Đây là thư viện mạnh mẽ để thao tác với các tệp Excel mà không cần cài đặt Microsoft Office.
+
+**Tôi có thể thay đổi kích thước giấy sau khi tạo tệp Excel không?**  
+Có, bạn có thể sửa đổi kích thước giấy bất cứ lúc nào bằng cách truy cập `PageSetup` sự vật.
+
+**Những kích thước giấy nào khác được hỗ trợ?**  
+Aspose.Cells hỗ trợ nhiều loại giấy có kích thước chuẩn và tùy chỉnh.
+
+**Làm thế nào để đảm bảo mã của tôi chạy hiệu quả với các tệp lớn?**  
+Sử dụng các kỹ thuật tối ưu hóa hiệu suất như quản lý bộ nhớ và cập nhật lên phiên bản thư viện mới nhất.
+
+**Tôi có thể nhận thêm trợ giúp ở đâu nếu cần?**  
+Truy cập diễn đàn hỗ trợ Aspose để được các chuyên gia và nhà phát triển cộng đồng trợ giúp.
 
 ## Tài nguyên
 - [Tài liệu Java Aspose.Cells](https://reference.aspose.com/cells/java/)

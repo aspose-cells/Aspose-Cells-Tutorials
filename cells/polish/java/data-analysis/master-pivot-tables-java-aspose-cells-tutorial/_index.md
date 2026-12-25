@@ -158,16 +158,21 @@ Dzięki opanowaniu Aspose.Cells for Java możesz zautomatyzować złożone zadan
 **Wezwanie do działania:** Wypróbuj te techniki już dziś w swoich projektach i zobacz, jak znacząco usprawnisz obsługę danych z arkusza kalkulacyjnego!
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.Cells dla Java?**
-   - To potężna biblioteka umożliwiająca programowe manipulowanie plikami Excela w języku Java, oferująca rozbudowane funkcje do pracy z arkuszami kalkulacyjnymi.
-2. **Jak zainstalować Aspose.Cells w moim projekcie?**
-   - Użyj Maven lub Gradle, jak pokazano powyżej, aby dodać zależność i upewnić się, że środowisko jest skonfigurowane poprawnie.
-3. **Czy mogę używać Aspose.Cells bez zakupu licencji?**
-   - Tak, możesz zacząć od bezpłatnej licencji próbnej, aby poznać jej funkcje przed dokonaniem zakupu.
-4. **Jakie są najczęstsze problemy z wydajnością występujące podczas korzystania z dużych plików programu Excel?**
-   - Do potencjalnych problemów zaliczają się wycieki pamięci i długi czas przetwarzania; można je ograniczyć poprzez optymalizację kodu i efektywne zarządzanie zasobami.
-5. **Jak zapisać zmiany wprowadzone w pliku Excel?**
-   - Użyj `save` metoda na `Workbook` obiekt, określając żądaną ścieżkę wyjściową i nazwę pliku.
+
+**Czym jest Aspose.Cells dla Java?**  
+To potężna biblioteka umożliwiająca programowe manipulowanie plikami Excela w języku Java, oferująca rozbudowane funkcje do pracy z arkuszami kalkulacyjnymi.
+
+**Jak zainstalować Aspose.Cells w moim projekcie?**  
+Użyj Maven lub Gradle, jak pokazano powyżej, aby dodać zależność i upewnić się, że środowisko jest skonfigurowane poprawnie.
+
+**Czy mogę używać Aspose.Cells bez zakupu licencji?**  
+Tak, możesz zacząć od bezpłatnej licencji próbnej, aby poznać jej funkcje przed dokonaniem zakupu.
+
+**Jakie są najczęstsze problemy z wydajnością występujące podczas korzystania z dużych plików programu Excel?**  
+Do potencjalnych problemów zaliczają się wycieki pamięci i długi czas przetwarzania; można je ograniczyć poprzez optymalizację kodu i efektywne zarządzanie zasobami.
+
+**Jak zapisać zmiany wprowadzone w pliku Excel?**  
+Użyj `save` metoda na `Workbook` obiekt, określając żądaną ścieżkę wyjściową i nazwę pliku.
 
 ## Zasoby
 - **Dokumentacja:** [Aspose.Cells dla Java Reference](https://reference.aspose.com/cells/java/)

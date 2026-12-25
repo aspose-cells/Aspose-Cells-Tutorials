@@ -111,16 +111,21 @@ Ebben az oktatóanyagban megtanultad, hogyan tölthetsz be és módosíthatsz VB
 Próbálja meg megvalósítani ezt a megoldást egy valós helyzetben vagy kísérletben további logika hozzáadásával, amely a VBA-modulokat az adott üzleti követelmények alapján manipulálja.
 
 ## GYIK szekció
-1. **Használhatom az Aspose.Cells for .NET-et licenc vásárlása nélkül?**
-   - Igen, ingyenes próbaverzióval kipróbálhatja a könyvtár teljes funkcióit.
-2. **Hogyan kezeljem a hibákat Excel fájlok betöltésekor?**
-   - Csomagold a kódodat try-catch blokkokba, és kezeld megfelelően a kivételeket, például `FileLoadException`.
-3. **Lehetséges csak bizonyos típusú VBA modulokat módosítani?**
-   - Igen, feltételes ellenőrzéseket adhatsz hozzá a célmodulokhoz a nevük vagy más tulajdonságaik alapján.
-4. **Mi történik, ha a megadott karakterlánc nem található a modul kódjában?**
-   - A kód változatlan marad, mivel egyezés nélkül nem hajtódik végre csere.
-5. **Módosíthatom a VBA projektre való hivatkozásokat az Aspose.Cells segítségével?**
-   - Bár a referenciák közvetlen manipulálása nem támogatott, programozottan módosíthatja a modulkódokat a viselkedés közvetett megváltoztatásához.
+
+**Használhatom az Aspose.Cells for .NET-et licenc vásárlása nélkül?**  
+Igen, ingyenes próbaverzióval kipróbálhatja a könyvtár teljes funkcióit.
+
+**Hogyan kezeljem a hibákat Excel fájlok betöltésekor?**  
+Csomagold a kódodat try-catch blokkokba, és kezeld megfelelően a kivételeket, például `FileLoadException`.
+
+**Lehetséges csak bizonyos típusú VBA modulokat módosítani?**  
+Igen, feltételes ellenőrzéseket adhatsz hozzá a célmodulokhoz a nevük vagy más tulajdonságaik alapján.
+
+**Mi történik, ha a megadott karakterlánc nem található a modul kódjában?**  
+A kód változatlan marad, mivel egyezés nélkül nem hajtódik végre csere.
+
+**Módosíthatom a VBA projektre való hivatkozásokat az Aspose.Cells segítségével?**  
+Bár a referenciák közvetlen manipulálása nem támogatott, programozottan módosíthatja a modulkódokat a viselkedés közvetett megváltoztatásához.
 
 ## Erőforrás
 - [Aspose.Cells .NET dokumentációhoz](https://reference.aspose.com/cells/net/)

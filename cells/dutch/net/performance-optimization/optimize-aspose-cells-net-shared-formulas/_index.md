@@ -138,20 +138,20 @@ Door gedeelde formules in Aspose.Cells voor .NET onder de knie te krijgen, krijg
 
 ## FAQ-sectie
 
-1. **Wat is het voordeel van het gebruik van Aspose.Cells ten opzichte van andere Excel-bibliotheken?**
-   - Aspose.Cells biedt uitgebreide functies en hoge prestaties voor het programmatisch beheren van Excel-bestanden.
+**Wat is het voordeel van het gebruik van Aspose.Cells ten opzichte van andere Excel-bibliotheken?**  
+Aspose.Cells biedt uitgebreide functies en hoge prestaties voor het programmatisch beheren van Excel-bestanden.
 
-2. **Kan ik gedeelde formules toepassen op niet-aaneengesloten cellen?**
-   - Gedeelde formules zijn het meest geschikt voor aaneengesloten celbereiken. Alternatieve methoden, zoals benoemde bereiken, kunnen echter ook worden gebruikt.
+**Kan ik gedeelde formules toepassen op niet-aaneengesloten cellen?**  
+Gedeelde formules zijn het meest geschikt voor aaneengesloten celbereiken. Alternatieve methoden, zoals benoemde bereiken, kunnen echter ook worden gebruikt.
 
-3. **Hoe werk ik een gedeelde formule bij in Aspose.Cells?**
-   - Gebruik de `SetSharedFormula` Methode met bijgewerkte parameters om bestaande gedeelde formules te wijzigen.
+**Hoe werk ik een gedeelde formule bij in Aspose.Cells?**  
+Gebruik de `SetSharedFormula` Methode met bijgewerkte parameters om bestaande gedeelde formules te wijzigen.
 
-4. **Is het mogelijk om het geheugengebruik te beperken bij het werken met grote Excel-bestanden?**
-   - Ja, door efficiënt beheer van de bronnen en door het instellen van eigenschappen zoals `MaxRowsOfSharedFormula`.
+**Is het mogelijk om het geheugengebruik te beperken bij het werken met grote Excel-bestanden?**  
+Ja, door efficiënt beheer van de bronnen en door het instellen van eigenschappen zoals `MaxRowsOfSharedFormula`.
 
-5. **Waar kan ik meer gedetailleerde documentatie vinden voor Aspose.Cells-methoden?**
-   - Bezoek de [officiële documentatie](https://reference.aspose.com/cells/net/) voor uitgebreide handleidingen en voorbeelden.
+**Waar kan ik meer gedetailleerde documentatie vinden voor Aspose.Cells-methoden?**  
+Bezoek de [officiële documentatie](https://reference.aspose.com/cells/net/) voor uitgebreide handleidingen en voorbeelden.
 
 ## Bronnen
 - Documentatie: [Aspose.Cells .NET-referentie](https://reference.aspose.com/cells/net/)

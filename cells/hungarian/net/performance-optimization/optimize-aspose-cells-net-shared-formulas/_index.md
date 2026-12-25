@@ -138,20 +138,20 @@ Az Aspose.Cells for .NET megosztott képleteinek elsajátításával hatékony a
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells használatának előnye más Excel könyvtárakkal szemben?**
-   - Az Aspose.Cells átfogó funkciókat és nagy teljesítményt kínál az Excel-fájlok programozott kezeléséhez.
+**Mi az Aspose.Cells használatának előnye más Excel könyvtárakkal szemben?**  
+Az Aspose.Cells átfogó funkciókat és nagy teljesítményt kínál az Excel-fájlok programozott kezeléséhez.
 
-2. **Alkalmazhatok megosztott képleteket nem összefüggő cellákra?**
-   - A megosztott képletek leginkább összefüggő cellatartományokhoz alkalmasak; azonban alternatív módszerek, például az elnevezett tartományok is használhatók.
+**Alkalmazhatok megosztott képleteket nem összefüggő cellákra?**  
+A megosztott képletek leginkább összefüggő cellatartományokhoz alkalmasak; azonban alternatív módszerek, például az elnevezett tartományok is használhatók.
 
-3. **Hogyan frissíthetek egy megosztott képletet az Aspose.Cells-ben?**
-   - Használd a `SetSharedFormula` metódus frissített paraméterekkel a meglévő megosztott képletek módosításához.
+**Hogyan frissíthetek egy megosztott képletet az Aspose.Cells-ben?**  
+Használd a `SetSharedFormula` metódus frissített paraméterekkel a meglévő megosztott képletek módosításához.
 
-4. **Lehetséges-e korlátozni a memóriahasználatot nagy Excel fájlokkal való munka közben?**
-   - Igen, hatékony erőforrás-gazdálkodással és olyan tulajdonságok beállításával, mint például `MaxRowsOfSharedFormula`.
+**Lehetséges-e korlátozni a memóriahasználatot nagy Excel fájlokkal való munka közben?**  
+Igen, hatékony erőforrás-gazdálkodással és olyan tulajdonságok beállításával, mint például `MaxRowsOfSharedFormula`.
 
-5. **Hol találok részletesebb dokumentációt az Aspose.Cells metódusokról?**
-   - Látogassa meg a [hivatalos dokumentáció](https://reference.aspose.com/cells/net/) részletes útmutatókért és példákért.
+**Hol találok részletesebb dokumentációt az Aspose.Cells metódusokról?**  
+Látogassa meg a [hivatalos dokumentáció](https://reference.aspose.com/cells/net/) részletes útmutatókért és példákért.
 
 ## Erőforrás
 - Dokumentáció: [Aspose.Cells .NET referencia](https://reference.aspose.com/cells/net/)

@@ -126,16 +126,21 @@ Fedezze fel az Aspose.Cells további funkcióit, például a táblázatok kezel�
 Készen állsz arra, hogy ezt a megoldást a következő projektedben is megvalósítsd? Próbáld ki, és nézd meg, hogyan alakítja át a munkafolyamatodat!
 
 ## GYIK szekció
-1. **Ingyenesen használhatom az Aspose.Cells-t?**
-   - Igen, elkezdheted egy ingyenes próbaverzióval, amely elérhető a weboldalukon [kiadási oldal](https://releases.aspose.com/cells/net/).
-2. **Milyen fájlformátumokat támogat az Aspose.Cells?**
-   - Különböző táblázatformátumokat támogat, például XLSX-et, CSV-t és Numbers-t.
-3. **Hogyan kezeljem hatékonyan a nagy fájlokat?**
-   - Optimalizálja a teljesítményt az erőforrások hatékony kezelésével és a kötegelt feldolgozással.
-4. **Kompatibilis az összes .NET verzióval?**
-   - Igen, az Aspose.Cells kompatibilis mind a .NET Core-ral, mind a .NET Frameworkkel.
-5. **Hol találok további példákat az Aspose.Cells használatára?**
-   - A hivatalos [Aspose dokumentáció](https://reference.aspose.com/cells/net/) átfogó útmutatókat és mintákat kínál.
+
+**Ingyenesen használhatom az Aspose.Cells-t?**  
+Igen, elkezdheted egy ingyenes próbaverzióval, amely elérhető a weboldalukon [kiadási oldal](https://releases.aspose.com/cells/net/).
+
+**Milyen fájlformátumokat támogat az Aspose.Cells?**  
+Különböző táblázatformátumokat támogat, például XLSX-et, CSV-t és Numbers-t.
+
+**Hogyan kezeljem hatékonyan a nagy fájlokat?**  
+Optimalizálja a teljesítményt az erőforrások hatékony kezelésével és a kötegelt feldolgozással.
+
+**Kompatibilis az összes .NET verzióval?**  
+Igen, az Aspose.Cells kompatibilis mind a .NET Core-ral, mind a .NET Frameworkkel.
+
+**Hol találok további példákat az Aspose.Cells használatára?**  
+A hivatalos [Aspose dokumentáció](https://reference.aspose.com/cells/net/) átfogó útmutatókat és mintákat kínál.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

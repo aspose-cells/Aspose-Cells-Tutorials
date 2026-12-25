@@ -140,20 +140,20 @@ Nous vous encourageons à mettre en pratique ce que vous avez appris aujourd'hui
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Cells pour Java ?**
-   - C'est une bibliothèque qui permet aux développeurs de gérer les fichiers Excel par programmation dans les applications Java.
+**Qu'est-ce qu'Aspose.Cells pour Java ?**  
+C'est une bibliothèque qui permet aux développeurs de gérer les fichiers Excel par programmation dans les applications Java.
 
-2. **Comment configurer un essai gratuit d'Aspose.Cells ?**
-   - Téléchargez-le depuis [Page d'essai gratuite d'Aspose](https://releases.aspose.com/cells/java/).
+**Comment configurer un essai gratuit d'Aspose.Cells ?**  
+Téléchargez-le depuis [Page d'essai gratuite d'Aspose](https://releases.aspose.com/cells/java/).
 
-3. **Puis-je utiliser Aspose.Cells avec d’autres langages de programmation ?**
-   - Oui, Aspose propose des bibliothèques similaires pour .NET, C++ et plus encore.
+**Puis-je utiliser Aspose.Cells avec d’autres langages de programmation ?**  
+Oui, Aspose propose des bibliothèques similaires pour .NET, C++ et plus encore.
 
-4. **L’utilisation du chiffrement dans les fichiers Excel entraîne-t-elle un coût en termes de performances ?**
-   - Le cryptage augmente légèrement la taille du fichier et les temps de chargement, mais offre une protection essentielle des données.
+**L’utilisation du chiffrement dans les fichiers Excel entraîne-t-elle un coût en termes de performances ?**  
+Le cryptage augmente légèrement la taille du fichier et les temps de chargement, mais offre une protection essentielle des données.
 
-5. **Où puis-je trouver plus d'exemples d'utilisation d'Aspose.Cells ?**
-   - Vérifiez le [Documentation Aspose](https://reference.aspose.com/cells/java/) pour des guides complets et des exemples de code.
+**Où puis-je trouver plus d'exemples d'utilisation d'Aspose.Cells ?**  
+Vérifiez le [Documentation Aspose](https://reference.aspose.com/cells/java/) pour des guides complets et des exemples de code.
 
 ## Ressources
 

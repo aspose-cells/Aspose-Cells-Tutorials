@@ -176,16 +176,20 @@ Para mejorar su comprensión, explore más características de Aspose.Cells o in
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo actualizo la escala de una imagen copiada?**
-   - Puedes ajustar el `WidthScale` y `HeightScale` parámetros en el `add` Método para cambiar el tamaño proporcionalmente.
-2. **¿Puedo copiar varias imágenes a la vez?**
-   - Sí, recorra la colección usando `getPictures().size()` y aplicar la lógica de copia para cada imagen.
-3. **¿Qué pasa si la hoja de cálculo no existe?**
-   - Aspose.Cells lanzará una excepción; consúltela verificando si la hoja existe antes de intentar acceder a ella.
-4. **¿Hay alguna manera de automatizar este proceso para varios libros de trabajo?**
-   - Implemente un bucle que itere a través de todos los archivos de un directorio, aplicando estos pasos a cada archivo.
-5. **¿Cómo puedo resolver errores relacionados con la licencia?**
-   - Asegúrese de que la ruta del archivo de licencia sea correcta y de que lo haya inicializado antes de crear cualquier objeto del Libro de trabajo.
+**¿Cómo actualizo la escala de una imagen copiada?**  
+Puedes ajustar el `WidthScale` y `HeightScale` parámetros en el `add` Método para cambiar el tamaño proporcionalmente.
+
+**¿Puedo copiar varias imágenes a la vez?**  
+Sí, recorra la colección usando `getPictures().size()` y aplicar la lógica de copia para cada imagen.
+
+**¿Qué pasa si la hoja de cálculo no existe?**  
+Aspose.Cells lanzará una excepción; consúltela verificando si la hoja existe antes de intentar acceder a ella.
+
+**¿Hay alguna manera de automatizar este proceso para varios libros de trabajo?**  
+Implemente un bucle que itere a través de todos los archivos de un directorio, aplicando estos pasos a cada archivo.
+
+**¿Cómo puedo resolver errores relacionados con la licencia?**  
+Asegúrese de que la ruta del archivo de licencia sea correcta y de que lo haya inicializado antes de crear cualquier objeto del Libro de trabajo.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/cells/java/)

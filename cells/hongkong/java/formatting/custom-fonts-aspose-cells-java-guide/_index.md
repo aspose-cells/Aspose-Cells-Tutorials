@@ -182,14 +182,14 @@ public class SaveWorkbookAsPDF {
 
 ## 常見問題部分
 
-1. **如何取得臨時執照？**
-   - 訪問 [Aspose 的臨時許可證頁面](https://purchase.aspose.com/temporary-license/) 並依照指示申請免費試用。
+**如何取得臨時執照？**  
+訪問 [Aspose 的臨時許可證頁面](https://purchase.aspose.com/temporary-license/) 並依照指示申請免費試用。
 
-2. **我可以在 Excel 文件中使用自訂字體而不將其儲存為 PDF 嗎？**
-   - 是的，自訂字體可以直接在 Excel 工作簿中用於渲染目的。
+**我可以在 Excel 文件中使用自訂字體而不將其儲存為 PDF 嗎？**  
+是的，自訂字體可以直接在 Excel 工作簿中用於渲染目的。
 
-3. **如果我的自訂字體目錄不正確怎麼辦？**
-   - 確保路徑準確；否則，可能會使用預設字體，導致不一致。
+**如果我的自訂字體目錄不正確怎麼辦？**  
+確保路徑準確；否則，可能會使用預設字體，導致不一致。
 
-4. **如何在 Maven 中更新 Aspose.Cells？**
-   - 更改您的 `pom.xml` 文件到最新版本並刷新依賴項。
+**如何在 Maven 中更新 Aspose.Cells？**  
+更改您的 `pom.xml` 文件到最新版本並刷新依賴項。

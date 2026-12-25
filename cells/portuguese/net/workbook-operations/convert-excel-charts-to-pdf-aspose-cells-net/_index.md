@@ -163,16 +163,20 @@ Seguindo este guia, você aprendeu a converter gráficos do Excel em PDFs usando
 
 ## Seção de perguntas frequentes
 
-1. **Qual é a melhor maneira de lidar com arquivos grandes do Excel?**
-   - Use práticas eficientes de gerenciamento de memória, como descartar objetos corretamente e otimizar a lógica de processamento de dados.
-2. **Posso converter vários gráficos de uma só vez?**
-   - Sim, itere sobre todos os gráficos em uma planilha usando loops e aplique o `ToPdf` método individualmente.
-3. **Como lidar com exceções durante a conversão?**
-   - Implemente blocos try-catch para gerenciar possíveis erros, como problemas de acesso a arquivos ou incompatibilidades de formato.
-4. **O Aspose.Cells é compatível com outras linguagens de programação além de C#?**
-   - Sim, ele suporta vários idiomas por meio de suas bibliotecas .NET e Java.
-5. **E se eu encontrar gargalos de desempenho?**
-   - Crie um perfil do seu aplicativo para identificar seções lentas e otimizá-las atualizando a biblioteca ou ajustando o uso de recursos.
+**Qual é a melhor maneira de lidar com arquivos grandes do Excel?**  
+Use práticas eficientes de gerenciamento de memória, como descartar objetos corretamente e otimizar a lógica de processamento de dados.
+
+**Posso converter vários gráficos de uma só vez?**  
+Sim, itere sobre todos os gráficos em uma planilha usando loops e aplique o `ToPdf` método individualmente.
+
+**Como lidar com exceções durante a conversão?**  
+Implemente blocos try-catch para gerenciar possíveis erros, como problemas de acesso a arquivos ou incompatibilidades de formato.
+
+**O Aspose.Cells é compatível com outras linguagens de programação além de C#?**  
+Sim, ele suporta vários idiomas por meio de suas bibliotecas .NET e Java.
+
+**E se eu encontrar gargalos de desempenho?**  
+Crie um perfil do seu aplicativo para identificar seções lentas e otimizá-las atualizando a biblioteca ou ajustando o uso de recursos.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/cells/net/)

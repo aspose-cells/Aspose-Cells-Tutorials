@@ -150,20 +150,21 @@ Você aprendeu com sucesso como acessar e atualizar as configurações de fonte 
 - Experimente integrar o Aspose.Cells com bancos de dados para geração automatizada de relatórios.
 
 ## Seção de perguntas frequentes
-1. **Quais são os requisitos de sistema para usar o Aspose.Cells?**
-   - Uma máquina executando Java JDK e um IDE que suporta projetos Maven ou Gradle.
 
-2. **Posso modificar várias configurações de fonte de uma só vez?**
-   - Sim, você pode iterar sobre tudo `FontSetting` objetos dentro de uma célula para aplicar alterações coletivamente.
+**Quais são os requisitos de sistema para usar o Aspose.Cells?**  
+Uma máquina executando Java JDK e um IDE que suporta projetos Maven ou Gradle.
 
-3. **É possível reverter alterações de fonte feitas usando Aspose.Cells?**
-   - Claro, você pode restaurar as fontes originais salvando o estado inicial antes de fazer modificações.
+**Posso modificar várias configurações de fonte de uma só vez?**  
+Sim, você pode iterar sobre tudo `FontSetting` objetos dentro de uma célula para aplicar alterações coletivamente.
 
-4. **Como lidar com erros durante atualizações de fontes em arquivos do Excel?**
-   - Implemente o tratamento de exceções em torno da lógica do seu código para capturar e gerenciar quaisquer problemas de tempo de execução.
+**É possível reverter alterações de fonte feitas usando Aspose.Cells?**  
+Claro, você pode restaurar as fontes originais salvando o estado inicial antes de fazer modificações.
 
-5. **O Aspose.Cells pode ser usado para processamento de dados em larga escala?**
-   - Sim, mas considere otimizar o uso de recursos, conforme discutido anteriormente, para obter melhor desempenho.
+**Como lidar com erros durante atualizações de fontes em arquivos do Excel?**  
+Implemente o tratamento de exceções em torno da lógica do seu código para capturar e gerenciar quaisquer problemas de tempo de execução.
+
+**O Aspose.Cells pode ser usado para processamento de dados em larga escala?**  
+Sim, mas considere otimizar o uso de recursos, conforme discutido anteriormente, para obter melhor desempenho.
 
 ## Recursos
 - [Documentação do Aspose.Cells](https://reference.aspose.com/cells/java/)

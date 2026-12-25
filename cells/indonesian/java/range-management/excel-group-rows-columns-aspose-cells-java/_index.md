@@ -175,16 +175,20 @@ Kini Anda memiliki keterampilan untuk mengelompokkan baris dan kolom, serta meng
 
 ## GYIK szekció
 
-1. **Bagaimana cara menginstal Aspose.Cells untuk Java?**
-   - Gunakan Maven atau Gradle untuk menambahkan dependensi seperti yang ditunjukkan pada bagian pengaturan di atas.
-2. **Használhatom az Aspose.Cells-t licenc nélkül?**
-   - Ya, tetapi ada batasannya. Dapatkan lisensi sementara untuk akses penuh.
-3. **Bagaimana jika baris/kolom yang saya kelompokkan tidak tampak tersembunyi secara default?**
-   - Biztosítsa a `hidden` parameter diatur ke benar saat memanggil `groupRows()` vagy `groupColumns()`.
-4. **Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**
-   - Gunakan aliran dan optimalkan kode Anda untuk penggunaan memori seperti yang dirinci di bagian kinerja.
-5. **Hol találok támogatást, ha problémákba ütközöm?**
-   - Kunjungi Aspose [támogató fórum](https://forum.aspose.com/c/cells/9) untuk mendapatkan bantuan dari komunitas dan para ahli.
+**Bagaimana cara menginstal Aspose.Cells untuk Java?**  
+Gunakan Maven atau Gradle untuk menambahkan dependensi seperti yang ditunjukkan pada bagian pengaturan di atas.
+
+**Használhatom az Aspose.Cells-t licenc nélkül?**  
+Ya, tetapi ada batasannya. Dapatkan lisensi sementara untuk akses penuh.
+
+**Bagaimana jika baris/kolom yang saya kelompokkan tidak tampak tersembunyi secara default?**  
+Biztosítsa a `hidden` parameter diatur ke benar saat memanggil `groupRows()` vagy `groupColumns()`.
+
+**Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**  
+Gunakan aliran dan optimalkan kode Anda untuk penggunaan memori seperti yang dirinci di bagian kinerja.
+
+**Hol találok támogatást, ha problémákba ütközöm?**  
+Kunjungi Aspose [támogató fórum](https://forum.aspose.com/c/cells/9) untuk mendapatkan bantuan dari komunitas dan para ahli.
 
 ## Erőforrás
 - **Dokumentáció**: [Dokumentasi Java Aspose.Cells](https://reference.aspose.com/cells/java/)

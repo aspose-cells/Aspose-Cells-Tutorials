@@ -108,16 +108,21 @@ Agora você aprendeu a converter gráficos de pizza de arquivos do Excel em imag
 **Próximos passos**: Tente integrar esta solução aos seus projetos existentes ou explore técnicas mais avançadas de manipulação de gráficos com o Aspose.Cells.
 
 ## Seção de perguntas frequentes
-1. **Qual é o melhor formato de imagem em termos de qualidade?**
-   - O EMF fornece imagens vetoriais de alta qualidade adequadas para impressão.
-2. **Posso converter gráficos que não sejam de pizza?**
-   - Sim, o Aspose.Cells suporta vários tipos de gráficos, incluindo gráficos de barras, linhas e áreas.
-3. **Como lidar com arquivos grandes do Excel de forma eficiente?**
-   - Otimize o desempenho processando apenas os dados necessários e usando técnicas eficientes de gerenciamento de memória.
-4. **E se eu encontrar erros com caminhos de arquivo?**
-   - Verifique novamente as permissões de diretório e a exatidão do caminho no seu código.
-5. **O Aspose.Cells é compatível com todas as versões do .NET?**
-   - Ele suporta vários frameworks .NET; verifique a compatibilidade no [Site Aspose](https://reference.aspose.com/cells/net/).
+
+**Qual é o melhor formato de imagem em termos de qualidade?**  
+O EMF fornece imagens vetoriais de alta qualidade adequadas para impressão.
+
+**Posso converter gráficos que não sejam de pizza?**  
+Sim, o Aspose.Cells suporta vários tipos de gráficos, incluindo gráficos de barras, linhas e áreas.
+
+**Como lidar com arquivos grandes do Excel de forma eficiente?**  
+Otimize o desempenho processando apenas os dados necessários e usando técnicas eficientes de gerenciamento de memória.
+
+**E se eu encontrar erros com caminhos de arquivo?**  
+Verifique novamente as permissões de diretório e a exatidão do caminho no seu código.
+
+**O Aspose.Cells é compatível com todas as versões do .NET?**  
+Ele suporta vários frameworks .NET; verifique a compatibilidade no [Site Aspose](https://reference.aspose.com/cells/net/).
 
 ## Recursos
 - **Documentação**: [Documentação do Aspose.Cells](https://reference.aspose.com/cells/net/)

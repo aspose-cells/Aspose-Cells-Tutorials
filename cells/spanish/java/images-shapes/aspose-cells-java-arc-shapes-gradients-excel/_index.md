@@ -170,16 +170,21 @@ Ya aprendió a agregar formas de arco con rellenos degradados en Excel con Aspos
 **Próximos pasos:** Experimente agregando diferentes formas o integrando sus archivos de Excel en proyectos más grandes.
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo empiezo a utilizar Aspose.Cells para Java?**
-   - Instale la biblioteca a través de Maven/Gradle y aplique una licencia si es necesario.
-2. **¿Puedo agregar otras formas además de arcos?**
-   - Sí, explorar `MsoDrawingType` para varias opciones.
-3. **¿Cuáles son las mejores prácticas para administrar archivos grandes de Excel?**
-   - Utilice API de transmisión para gestionar datos de manera eficiente.
-4. **¿Cómo puedo personalizar aún más los degradados?**
-   - Experimente con diferentes estilos de degradado y paradas de color.
-5. **¿Aspose.Cells Java es de uso gratuito?**
-   - Hay una versión de prueba disponible, pero es posible que se requiera una licencia para obtener funcionalidad completa.
+
+**¿Cómo empiezo a utilizar Aspose.Cells para Java?**  
+Instale la biblioteca a través de Maven/Gradle y aplique una licencia si es necesario.
+
+**¿Puedo agregar otras formas además de arcos?**  
+Sí, explorar `MsoDrawingType` para varias opciones.
+
+**¿Cuáles son las mejores prácticas para administrar archivos grandes de Excel?**  
+Utilice API de transmisión para gestionar datos de manera eficiente.
+
+**¿Cómo puedo personalizar aún más los degradados?**  
+Experimente con diferentes estilos de degradado y paradas de color.
+
+**¿Aspose.Cells Java es de uso gratuito?**  
+Hay una versión de prueba disponible, pero es posible que se requiera una licencia para obtener funcionalidad completa.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/cells/java/)

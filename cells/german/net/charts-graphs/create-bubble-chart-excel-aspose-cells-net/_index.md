@@ -155,16 +155,21 @@ Wir haben die Grundlagen zur Erstellung eines Blasendiagramms mit Aspose.Cells f
 - Integrieren Sie diese Funktionalität in größere C#-Projekte oder automatisierte Berichtssysteme.
 
 ## FAQ-Bereich
-1. **Was ist ein Blasendiagramm?**
-   - Ein Blasendiagramm zeigt drei Datendimensionen an, wobei die X-Achse für eine Variable, die Y-Achse für eine andere und die Größe der Blasen zur Darstellung einer dritten Dimension verwendet wird.
-2. **Kann ich Aspose.Cells ohne Lizenz verwenden?**
-   - Ja, Sie können es mit einigen Einschränkungen im Testmodus nutzen. Für den vollen Funktionsumfang sollten Sie eine temporäre oder kostenpflichtige Lizenz erwerben.
-3. **Wie ändere ich die Blasenfarben?**
-   - Die Farben der Blasen können angepasst werden mit dem `chart.NSeries[0].Area.ForegroundColor` Eigenschaft innerhalb von Aspose.Cells.
-4. **Wird Aspose.Cells auf allen Plattformen unterstützt?**
-   - Aspose.Cells für .NET unterstützt Windows-, Linux- und macOS-Umgebungen, in denen .NET verfügbar ist.
-5. **Kann ich Diagramme in andere Formate exportieren?**
-   - Ja, Aspose.Cells ermöglicht den Export von Diagrammen in verschiedene Bildformate wie PNG oder JPEG mithilfe der `chart.ToImage()` Verfahren.
+
+**Was ist ein Blasendiagramm?**  
+Ein Blasendiagramm zeigt drei Datendimensionen an, wobei die X-Achse für eine Variable, die Y-Achse für eine andere und die Größe der Blasen zur Darstellung einer dritten Dimension verwendet wird.
+
+**Kann ich Aspose.Cells ohne Lizenz verwenden?**  
+Ja, Sie können es mit einigen Einschränkungen im Testmodus nutzen. Für den vollen Funktionsumfang sollten Sie eine temporäre oder kostenpflichtige Lizenz erwerben.
+
+**Wie ändere ich die Blasenfarben?**  
+Die Farben der Blasen können angepasst werden mit dem `chart.NSeries[0].Area.ForegroundColor` Eigenschaft innerhalb von Aspose.Cells.
+
+**Wird Aspose.Cells auf allen Plattformen unterstützt?**  
+Aspose.Cells für .NET unterstützt Windows-, Linux- und macOS-Umgebungen, in denen .NET verfügbar ist.
+
+**Kann ich Diagramme in andere Formate exportieren?**  
+Ja, Aspose.Cells ermöglicht den Export von Diagrammen in verschiedene Bildformate wie PNG oder JPEG mithilfe der `chart.ToImage()` Verfahren.
 
 ## Ressourcen
 - [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/)

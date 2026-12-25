@@ -141,16 +141,20 @@ Készen állsz a munkafüzet-kezelési készségeid fejlesztésére? Kísérlete
 
 ## GYIK szekció
 
-1. **Hogyan telepíthetem az Aspose.Cells for Java-t a projektembe?**
-   - Használj Maven vagy Gradle függőségeket a korábban bemutatott módon.
-2. **Beállíthatok egyszerre több sor/oszlop automatikus illesztését?**
-   - Igen, ismételje meg a sor- és oszlopindexeket az alkalmazáshoz `autoFitRow` és `autoFitColumn`.
-3. **Mi van, ha hibát tapasztalok egy munkafüzet mentése közben?**
-   - Győződjön meg arról, hogy rendelkezik írási jogosultságokkal a kimeneti könyvtárhoz.
-4. **Ingyenesen használható az Aspose.Cells Java?**
-   - Próbaverzió érhető el; a teljes hozzáféréshez vásároljon vagy szerezzen be ideiglenes licencet.
-5. **Hogyan kezeli hatékonyan az Aspose.Cells a nagy Excel fájlokat?**
-   - Optimalizált módszereket és memóriakezelési technikákat kínál.
+**Hogyan telepíthetem az Aspose.Cells for Java-t a projektembe?**  
+Használj Maven vagy Gradle függőségeket a korábban bemutatott módon.
+
+**Beállíthatok egyszerre több sor/oszlop automatikus illesztését?**  
+Igen, ismételje meg a sor- és oszlopindexeket az alkalmazáshoz `autoFitRow` és `autoFitColumn`.
+
+**Mi van, ha hibát tapasztalok egy munkafüzet mentése közben?**  
+Győződjön meg arról, hogy rendelkezik írási jogosultságokkal a kimeneti könyvtárhoz.
+
+**Ingyenesen használható az Aspose.Cells Java?**  
+Próbaverzió érhető el; a teljes hozzáféréshez vásároljon vagy szerezzen be ideiglenes licencet.
+
+**Hogyan kezeli hatékonyan az Aspose.Cells a nagy Excel fájlokat?**  
+Optimalizált módszereket és memóriakezelési technikákat kínál.
 
 ## Erőforrás
 

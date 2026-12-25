@@ -166,9 +166,11 @@ Versuchen Sie als Nächstes, diese Techniken in Ihren Projekten zu implementiere
 
 ## FAQ-Bereich
 
-1. **Wie stelle ich sicher, dass meine verschlüsselte Excel-Datei sicher bleibt?**
-   - Verwenden Sie sichere Passwörter und Verschlüsselungseinstellungen. Aktualisieren Sie diese regelmäßig gemäß Ihren Sicherheitsrichtlinien.
-2. **Was passiert, wenn Benutzer nicht auf die geschützte Excel-Datei zugreifen können?**
-   - Stellen Sie sicher, dass sie das richtige Passwort haben, und prüfen Sie, ob zusätzliche Berechtigungen festgelegt werden müssen.
-3. **Kann ich Aspose.Cells für die Stapelverarbeitung von Dateien verwenden?**
-   - Ja, es unterstützt Stapelverarbeitungsvorgänge, die die Produktivität bei der Verarbeitung mehrerer Dateien erheblich steigern können.
+**Wie stelle ich sicher, dass meine verschlüsselte Excel-Datei sicher bleibt?**  
+Verwenden Sie sichere Passwörter und Verschlüsselungseinstellungen. Aktualisieren Sie diese regelmäßig gemäß Ihren Sicherheitsrichtlinien.
+
+**Was passiert, wenn Benutzer nicht auf die geschützte Excel-Datei zugreifen können?**  
+Stellen Sie sicher, dass sie das richtige Passwort haben, und prüfen Sie, ob zusätzliche Berechtigungen festgelegt werden müssen.
+
+**Kann ich Aspose.Cells für die Stapelverarbeitung von Dateien verwenden?**  
+Ja, es unterstützt Stapelverarbeitungsvorgänge, die die Produktivität bei der Verarbeitung mehrerer Dateien erheblich steigern können.

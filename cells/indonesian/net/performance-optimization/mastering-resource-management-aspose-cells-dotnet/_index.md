@@ -123,16 +123,20 @@ Jelajahi lebih jauh fungsionalitas Aspose.Cells dengan mempelajari dokumentasiny
 
 ## GYIK szekció
 
-1. **Apa perbedaan antara pernyataan Dispose dan 'using'?**
-   - `Dispose` melepaskan sumber daya secara manual, sementara 'using' menangani pembuangan secara otomatis saat cakupannya berakhir.
-2. **Használhatom az Aspose.Cells-t licenc nélkül?**
-   - Ya, tetapi ada batasannya. Pertimbangkan untuk mendapatkan uji coba gratis atau lisensi sementara untuk akses penuh.
-3. **Bagaimana manajemen sumber daya memengaruhi kinerja?**
-   - Manajemen yang tepat mencegah kebocoran memori, memastikan aplikasi berjalan secara efisien dan lancar.
-4. **Apa saja masalah umum saat mengelola sumber daya di Aspose.Cells?**
-   - Lupa membuang objek secara manual dapat mengakibatkan kebocoran memori; penggunaan pernyataan 'using' mengurangi risiko ini.
-5. **Hol találok további példákat az Aspose.Cells használatára?**
-   - Dokumentasi resmi dan repositori GitHub menyediakan banyak contoh kode dan kasus penggunaan.
+**Apa perbedaan antara pernyataan Dispose dan 'using'?**  
+`Dispose` melepaskan sumber daya secara manual, sementara 'using' menangani pembuangan secara otomatis saat cakupannya berakhir.
+
+**Használhatom az Aspose.Cells-t licenc nélkül?**  
+Ya, tetapi ada batasannya. Pertimbangkan untuk mendapatkan uji coba gratis atau lisensi sementara untuk akses penuh.
+
+**Bagaimana manajemen sumber daya memengaruhi kinerja?**  
+Manajemen yang tepat mencegah kebocoran memori, memastikan aplikasi berjalan secara efisien dan lancar.
+
+**Apa saja masalah umum saat mengelola sumber daya di Aspose.Cells?**  
+Lupa membuang objek secara manual dapat mengakibatkan kebocoran memori; penggunaan pernyataan 'using' mengurangi risiko ini.
+
+**Hol találok további példákat az Aspose.Cells használatára?**  
+Dokumentasi resmi dan repositori GitHub menyediakan banyak contoh kode dan kasus penggunaan.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

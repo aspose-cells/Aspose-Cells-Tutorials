@@ -144,20 +144,20 @@ Experimente implementar esta solução em seu próximo projeto e melhore a acess
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.Cells para Java?**
-   - É uma biblioteca poderosa que permite conversões de formatos de arquivo, incluindo Excel para PDF, com opções avançadas, como conformidade de acessibilidade.
+**O que é Aspose.Cells para Java?**  
+É uma biblioteca poderosa que permite conversões de formatos de arquivo, incluindo Excel para PDF, com opções avançadas, como conformidade de acessibilidade.
 
-2. **Como lidar com arquivos grandes de forma eficiente com o Aspose.Cells?**
-   - Aumente a alocação de memória da sua JVM e use estruturas de dados eficientes para gerenciar recursos de forma eficaz.
+**Como lidar com arquivos grandes de forma eficiente com o Aspose.Cells?**  
+Aumente a alocação de memória da sua JVM e use estruturas de dados eficientes para gerenciar recursos de forma eficaz.
 
-3. **Posso personalizar ainda mais o PDF de saída?**
-   - Sim, `PdfSaveOptions` oferece uma ampla gama de configurações para ajustar a saída, desde níveis de conformidade até opções de criptografia.
+**Posso personalizar ainda mais o PDF de saída?**  
+Sim, `PdfSaveOptions` oferece uma ampla gama de configurações para ajustar a saída, desde níveis de conformidade até opções de criptografia.
 
-4. **Há suporte caso eu encontre problemas durante a implementação?**
-   - A Aspose fornece ampla documentação e um fórum da comunidade para solução de problemas e aconselhamento.
+**Há suporte caso eu encontre problemas durante a implementação?**  
+A Aspose fornece ampla documentação e um fórum da comunidade para solução de problemas e aconselhamento.
 
-5. **Há algum custo associado ao uso do Aspose.Cells?**
-   - Embora ofereça um teste gratuito, o uso contínuo exige a compra de uma licença ou a obtenção de uma licença temporária para fins de avaliação.
+**Há algum custo associado ao uso do Aspose.Cells?**  
+Embora ofereça um teste gratuito, o uso contínuo exige a compra de uma licença ou a obtenção de uma licença temporária para fins de avaliação.
 
 ## Recursos
 - [Documentação do Aspose.Cells](https://reference.aspose.com/cells/java/)

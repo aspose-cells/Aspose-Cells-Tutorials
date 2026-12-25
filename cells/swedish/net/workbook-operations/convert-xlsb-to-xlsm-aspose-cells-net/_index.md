@@ -135,16 +135,20 @@ För mer djupgående vägledning, besök vår [Aspose.Cells-dokumentation](https
 
 ## FAQ-sektion
 
-1. **Vad är skillnaden mellan XLSB och XLSM?**
-   - XLSB är ett binärt format optimerat för storlek; XLSM stöder makron för automatisering.
-2. **Hanterar Aspose.Cells stora filer effektivt?**
-   - Ja, den hanterar stora arbetsböcker med prestandaoptimeringsfunktioner.
-3. **Behövs en betald licens för alla funktioner i Aspose.Cells?**
-   - Avancerade funktioner kräver en giltig licens, men biblioteket kan användas i testläge.
-4. **Hur säkerställer Aspose.Cells dataintegritet under konvertering?**
-   - Den bibehåller originalformatering och struktur för att säkerställa hög återgivning mellan formaten.
-5. **Vilka är vanliga problem vid konvertering av filformat med Aspose.Cells?**
-   - Problem som felaktiga sökvägsinställningar eller minneshanteringsfel kan åtgärdas genom att följa de bästa metoderna som beskrivs här.
+**Vad är skillnaden mellan XLSB och XLSM?**  
+XLSB är ett binärt format optimerat för storlek; XLSM stöder makron för automatisering.
+
+**Hanterar Aspose.Cells stora filer effektivt?**  
+Ja, den hanterar stora arbetsböcker med prestandaoptimeringsfunktioner.
+
+**Behövs en betald licens för alla funktioner i Aspose.Cells?**  
+Avancerade funktioner kräver en giltig licens, men biblioteket kan användas i testläge.
+
+**Hur säkerställer Aspose.Cells dataintegritet under konvertering?**  
+Den bibehåller originalformatering och struktur för att säkerställa hög återgivning mellan formaten.
+
+**Vilka är vanliga problem vid konvertering av filformat med Aspose.Cells?**  
+Problem som felaktiga sökvägsinställningar eller minneshanteringsfel kan åtgärdas genom att följa de bästa metoderna som beskrivs här.
 
 ## Resurser
 - [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/)

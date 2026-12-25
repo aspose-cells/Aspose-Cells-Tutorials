@@ -146,20 +146,20 @@ Wypróbuj te rozwiązania i przekonaj się, jak mogą usprawnić Twoje zadania z
 
 ## Sekcja FAQ
 
-1. **Jak zainstalować Aspose.Cells dla .NET?**
-   - Zainstaluj za pomocą .NET CLI lub Menedżera pakietów, jak opisano wcześniej.
+**Jak zainstalować Aspose.Cells dla .NET?**  
+Zainstaluj za pomocą .NET CLI lub Menedżera pakietów, jak opisano wcześniej.
 
-2. **Czy mogę używać Aspose.Cells bez licencji?**
-   - Tak, ale z ograniczeniami. Uzyskaj wersję próbną lub tymczasową licencję, aby odblokować pełne funkcje.
+**Czy mogę używać Aspose.Cells bez licencji?**  
+Tak, ale z ograniczeniami. Uzyskaj wersję próbną lub tymczasową licencję, aby odblokować pełne funkcje.
 
-3. **Jakie są najczęstsze błędy występujące przy dostępie do nieruchomości?**
-   - Typowe problemy obejmują nieprawidłowe ścieżki plików i nieistniejące nazwy właściwości. Upewnij się, że konfiguracja jest poprawna przed uruchomieniem kodu.
+**Jakie są najczęstsze błędy występujące przy dostępie do nieruchomości?**  
+Typowe problemy obejmują nieprawidłowe ścieżki plików i nieistniejące nazwy właściwości. Upewnij się, że konfiguracja jest poprawna przed uruchomieniem kodu.
 
-4. **Jak mogę zintegrować Aspose.Cells z innymi systemami?**
-   - Obsługuje integrację za pomocą interfejsów API, umożliwiając bezproblemowe łączenie się z bazami danych i usługami sieciowymi.
+**Jak mogę zintegrować Aspose.Cells z innymi systemami?**  
+Obsługuje integrację za pomocą interfejsów API, umożliwiając bezproblemowe łączenie się z bazami danych i usługami sieciowymi.
 
-5. **Czy częsty dostęp do właściwości niestandardowych wiąże się z kosztami wydajności?**
-   - Uzyskiwanie dostępu do niestandardowych właściwości w trybie zbiorczym może mieć wpływ na wydajność. Dlatego należy optymalizować wydajność poprzez jednorazowy odczyt i buforowanie wyników, o ile to możliwe.
+**Czy częsty dostęp do właściwości niestandardowych wiąże się z kosztami wydajności?**  
+Uzyskiwanie dostępu do niestandardowych właściwości w trybie zbiorczym może mieć wpływ na wydajność. Dlatego należy optymalizować wydajność poprzez jednorazowy odczyt i buforowanie wyników, o ile to możliwe.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/)

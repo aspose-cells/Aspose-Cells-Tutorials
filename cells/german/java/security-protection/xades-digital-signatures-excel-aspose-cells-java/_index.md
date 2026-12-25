@@ -153,16 +153,20 @@ Möchten Sie Ihre Dokumentensicherheit verbessern? Beginnen Sie noch heute mit d
 
 ## FAQ-Bereich
 
-1. **Wofür wird Aspose.Cells für Java verwendet?**
-   - Aspose.Cells für Java ist eine Bibliothek zum Erstellen, Ändern und Konvertieren von Excel-Dateien in Java-Anwendungen.
-2. **Wie richte ich die Maven-Abhängigkeit für Aspose.Cells ein?**
-   - Fügen Sie die relevanten `<dependency>` Zugang zu Ihrem `pom.xml` Datei wie oben gezeigt.
-3. **Kann ich mit XAdES mehrere Dokumente gleichzeitig signieren?**
-   - Dieses Lernprogramm behandelt zwar ein einzelnes Dokument, Sie können es jedoch erweitern, um mithilfe von Schleifen und ähnlicher Logik mehrere Excel-Dateien im Stapel zu verarbeiten.
-4. **Wo erhalte ich Unterstützung bei Aspose.Cells-Problemen?**
-   - Besuchen Sie die [Aspose-Forum](https://forum.aspose.com/c/cells/9) für die Unterstützung durch die Community und von offizieller Seite.
-5. **Fallen für die Nutzung von Aspose.Cells Kosten an?**
-   - Eine kostenlose Testversion ist verfügbar, für die langfristige Nutzung ist jedoch der Kauf einer Lizenz oder der Erwerb einer temporären Lizenz erforderlich.
+**Wofür wird Aspose.Cells für Java verwendet?**  
+Aspose.Cells für Java ist eine Bibliothek zum Erstellen, Ändern und Konvertieren von Excel-Dateien in Java-Anwendungen.
+
+**Wie richte ich die Maven-Abhängigkeit für Aspose.Cells ein?**  
+Fügen Sie die relevanten `<dependency>` Zugang zu Ihrem `pom.xml` Datei wie oben gezeigt.
+
+**Kann ich mit XAdES mehrere Dokumente gleichzeitig signieren?**  
+Dieses Lernprogramm behandelt zwar ein einzelnes Dokument, Sie können es jedoch erweitern, um mithilfe von Schleifen und ähnlicher Logik mehrere Excel-Dateien im Stapel zu verarbeiten.
+
+**Wo erhalte ich Unterstützung bei Aspose.Cells-Problemen?**  
+Besuchen Sie die [Aspose-Forum](https://forum.aspose.com/c/cells/9) für die Unterstützung durch die Community und von offizieller Seite.
+
+**Fallen für die Nutzung von Aspose.Cells Kosten an?**  
+Eine kostenlose Testversion ist verfügbar, für die langfristige Nutzung ist jedoch der Kauf einer Lizenz oder der Erwerb einer temporären Lizenz erforderlich.
 
 ## Ressourcen
 - Dokumentation: [Aspose.Cells Java-Referenz](https://reference.aspose.com/cells/java/)

@@ -142,20 +142,20 @@ Készen állsz kipróbálni? Kezdd el alkalmazni ezeket a technikákat a projekt
 
 ## GYIK szekció
 
-1. **Mi a fő előnye a használatának `MinimumSize` PDF-ekre optimalizálás?**
-   Csökkenti a fájlméretet, így könnyebben tárolhatók és megoszthatók a nagyméretű Excel-dokumentumok PDF formátumban.
+**Mi a fő előnye a használatának `MinimumSize` PDF-ekre optimalizálás?**  
+Csökkenti a fájlméretet, így könnyebben tárolhatók és megoszthatók a nagyméretű Excel-dokumentumok PDF formátumban.
 
-2. **Hogyan szerezhetek ideiglenes licencet az Aspose.Cells-hez?**
-   A vásárlás előtt ideiglenes licencet kérhet a hivatalos weboldalukról, hogy kipróbálhassa az összes funkciót.
+**Hogyan szerezhetek ideiglenes licencet az Aspose.Cells-hez?**  
+A vásárlás előtt ideiglenes licencet kérhet a hivatalos weboldalukról, hogy kipróbálhassa az összes funkciót.
 
-3. **Testreszabhatom a PDF kimenet más aspektusait is a méretén kívül?**
-   Igen, módosíthatja a minőségi beállításokat, és további opciókat is megadhat, például betűtípusok beágyazását vagy biztonsági engedélyek beállítását.
+**Testreszabhatom a PDF kimenet más aspektusait is a méretén kívül?**  
+Igen, módosíthatja a minőségi beállításokat, és további opciókat is megadhat, például betűtípusok beágyazását vagy biztonsági engedélyek beállítását.
 
-4. **Mi van, ha a konverziós folyamatom sikertelen?**
-   Ellenőrizze a fájlelérési utakat, győződjön meg arról, hogy a függőségek megfelelően vannak telepítve, és ellenőrizze a környezeti konfigurációkat.
+**Mi van, ha a konverziós folyamatom sikertelen?**  
+Ellenőrizze a fájlelérési utakat, győződjön meg arról, hogy a függőségek megfelelően vannak telepítve, és ellenőrizze a környezeti konfigurációkat.
 
-5. **Alkalmas-e az Aspose.Cells for .NET vállalati szintű alkalmazásokhoz?**
-   Abszolút, úgy tervezték, hogy nagy mennyiségű adatot hatékonyan kezeljen éles környezetben.
+**Alkalmas-e az Aspose.Cells for .NET vállalati szintű alkalmazásokhoz?**  
+Abszolút, úgy tervezték, hogy nagy mennyiségű adatot hatékonyan kezeljen éles környezetben.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

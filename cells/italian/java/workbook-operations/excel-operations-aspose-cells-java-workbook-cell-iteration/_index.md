@@ -162,20 +162,21 @@ A questo punto, dovresti avere una solida conoscenza di come caricare cartelle d
 Ti invitiamo a provare a implementare queste soluzioni nei tuoi progetti!
 
 ## Sezione FAQ (H2)
-1. **Come faccio a installare Aspose.Cells per Java?**
-   - Puoi aggiungerlo tramite Maven o Gradle come mostrato nella sezione di configurazione.
 
-2. **Posso ripetere l'operazione su più fogli di lavoro?**
-   - Sì, utilizza un ciclo per accedere a ciascun foglio di lavoro e applica metodi di iterazione delle celle.
+**Come faccio a installare Aspose.Cells per Java?**  
+Puoi aggiungerlo tramite Maven o Gradle come mostrato nella sezione di configurazione.
 
-3. **Qual è il modo migliore per gestire file Excel di grandi dimensioni?**
-   - Utilizzare tecniche di streaming e di gestione efficiente della memoria.
+**Posso ripetere l'operazione su più fogli di lavoro?**  
+Sì, utilizza un ciclo per accedere a ciascun foglio di lavoro e applica metodi di iterazione delle celle.
 
-4. **Aspose.Cells Java è gratuito per uso commerciale?**
-   - È disponibile una versione di prova; per uso commerciale è necessaria una licenza.
+**Qual è il modo migliore per gestire file Excel di grandi dimensioni?**  
+Utilizzare tecniche di streaming e di gestione efficiente della memoria.
 
-5. **Come posso risolvere i problemi di iterazione delle celle?**
-   - Controllare le definizioni degli intervalli e accertarsi che la cartella di lavoro venga caricata correttamente.
+**Aspose.Cells Java è gratuito per uso commerciale?**  
+È disponibile una versione di prova; per uso commerciale è necessaria una licenza.
+
+**Come posso risolvere i problemi di iterazione delle celle?**  
+Controllare le definizioni degli intervalli e accertarsi che la cartella di lavoro venga caricata correttamente.
 
 ## Risorse
 - [Documentazione](https://reference.aspose.com/cells/java/)

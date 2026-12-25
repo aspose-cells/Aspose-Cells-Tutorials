@@ -139,16 +139,20 @@ Du har nu bemästrat hur man identifierar och markerar skärande områden med hj
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Cells?**
-   - Ett bibliotek för att hantera Excel-filer programmatiskt i .NET-miljöer.
-2. **Hur installerar jag Aspose.Cells?**
-   - Använd NuGet Package Manager eller .NET CLI som visas.
-3. **Kan den här metoden hantera stora Excel-ark?**
-   - Ja, med korrekt minneshantering och effektiv räckviddshantering.
-4. **Vilka stylingalternativ finns tillgängliga?**
-   - Anpassa med hjälp av olika egenskaper som `ForegroundColor`, `PatternType`, etc.
-5. **Är Aspose.Cells gratis att använda?**
-   - En testversion finns tillgänglig; för längre tids användning krävs köp av licens.
+**Vad är Aspose.Cells?**  
+Ett bibliotek för att hantera Excel-filer programmatiskt i .NET-miljöer.
+
+**Hur installerar jag Aspose.Cells?**  
+Använd NuGet Package Manager eller .NET CLI som visas.
+
+**Kan den här metoden hantera stora Excel-ark?**  
+Ja, med korrekt minneshantering och effektiv räckviddshantering.
+
+**Vilka stylingalternativ finns tillgängliga?**  
+Anpassa med hjälp av olika egenskaper som `ForegroundColor`, `PatternType`, etc.
+
+**Är Aspose.Cells gratis att använda?**  
+En testversion finns tillgänglig; för längre tids användning krävs köp av licens.
 
 ## Resurser
 - [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/)

@@ -120,20 +120,20 @@ Spróbuj zastosować to rozwiązanie w swoich projektach i zobacz, jak zmieni on
 
 ## Sekcja FAQ
 
-1. **Jakie jest główne zastosowanie podpowiedzi w konwersji HTML?**
-   - Podpowiedzi dostarczają dodatkowego kontekstu i informacji, usprawniając interakcję użytkownika bez zaśmiecania przestrzeni wizualnej.
+**Jakie jest główne zastosowanie podpowiedzi w konwersji HTML?**  
+Podpowiedzi dostarczają dodatkowego kontekstu i informacji, usprawniając interakcję użytkownika bez zaśmiecania przestrzeni wizualnej.
 
-2. **Jak rozwiązywać problemy z instalacją Aspose.Cells?**
-   - Upewnij się, że masz zainstalowaną właściwą wersję .NET i że odniesienia do projektu są aktualne.
+**Jak rozwiązywać problemy z instalacją Aspose.Cells?**  
+Upewnij się, że masz zainstalowaną właściwą wersję .NET i że odniesienia do projektu są aktualne.
 
-3. **Czy mogę wydajnie konwertować duże pliki Excela do formatu HTML?**
-   - Tak, poprzez optymalizację wykorzystania zasobów i efektywne zarządzanie pamięcią, jak omówiono w rozważaniach dotyczących wydajności.
+**Czy mogę wydajnie konwertować duże pliki Excela do formatu HTML?**  
+Tak, poprzez optymalizację wykorzystania zasobów i efektywne zarządzanie pamięcią, jak omówiono w rozważaniach dotyczących wydajności.
 
-4. **Czy istnieje limit rozmiaru pliku podlegającego konwersji?**
-   - Aspose.Cells obsługuje duże pliki, ale wydajność może się różnić w zależności od zasobów systemowych.
+**Czy istnieje limit rozmiaru pliku podlegającego konwersji?**  
+Aspose.Cells obsługuje duże pliki, ale wydajność może się różnić w zależności od zasobów systemowych.
 
-5. **Jak ubiegać się o tymczasową licencję?**
-   - Odwiedź [Strona internetowa Aspose](https://purchase.aspose.com/temporary-license/) aby poprosić o tymczasową licencję.
+**Jak ubiegać się o tymczasową licencję?**  
+Odwiedź [Strona internetowa Aspose](https://purchase.aspose.com/temporary-license/) aby poprosić o tymczasową licencję.
 
 ## Zasoby
 - **Dokumentacja**:Przeglądaj szczegółowe przewodniki i odniesienia do API na stronie [Dokumentacja Aspose](https://reference.aspose.com/cells/net/).

@@ -139,16 +139,21 @@ In deze tutorial heb je geleerd hoe je werkmappen vanuit een map laadt, werkblad
 Om Aspose.Cells verder te verkennen, kunt u de uitgebreide documentatie doornemen of experimenteren met geavanceerdere functies zoals datamanipulatie en diagrammen. Uw volgende stap zou kunnen zijn om deze vaardigheden te integreren in een grotere applicatie of bestaande workflows te optimaliseren.
 
 ## FAQ-sectie
-1. **Wat is Aspose.Cells voor Java?**
-   - Een krachtige bibliotheek om Excel-bestanden programmatisch te beheren in Java-toepassingen.
-2. **Hoe stel ik Aspose.Cells in mijn project in?**
-   - Gebruik Maven of Gradle om de afhankelijkheid op te nemen en configureer uw project dienovereenkomstig.
-3. **Kan ik Aspose.Cells gebruiken zonder een licentie aan te schaffen?**
-   - Ja, u kunt beginnen met een gratis proeflicentie die u op hun website kunt vinden.
-4. **Hoe controleer ik of het papierformaat van een werkblad automatisch wordt aangepast?**
-   - Gebruik de `isAutomaticPaperSize()` methode van de `PageSetup` klasse van een `Worksheet`.
-5. **Wat zijn veelvoorkomende problemen bij het gebruik van Aspose.Cells voor Java?**
-   - Onjuiste bestandspaden, ontbrekende afhankelijkheden en onjuist beheer van bronnen.
+
+**Wat is Aspose.Cells voor Java?**  
+Een krachtige bibliotheek om Excel-bestanden programmatisch te beheren in Java-toepassingen.
+
+**Hoe stel ik Aspose.Cells in mijn project in?**  
+Gebruik Maven of Gradle om de afhankelijkheid op te nemen en configureer uw project dienovereenkomstig.
+
+**Kan ik Aspose.Cells gebruiken zonder een licentie aan te schaffen?**  
+Ja, u kunt beginnen met een gratis proeflicentie die u op hun website kunt vinden.
+
+**Hoe controleer ik of het papierformaat van een werkblad automatisch wordt aangepast?**  
+Gebruik de `isAutomaticPaperSize()` methode van de `PageSetup` klasse van een `Worksheet`.
+
+**Wat zijn veelvoorkomende problemen bij het gebruik van Aspose.Cells voor Java?**  
+Onjuiste bestandspaden, ontbrekende afhankelijkheden en onjuist beheer van bronnen.
 
 ## Bronnen
 Voor meer informatie kunt u de volgende bronnen raadplegen:

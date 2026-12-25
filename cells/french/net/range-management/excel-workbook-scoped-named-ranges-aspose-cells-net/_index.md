@@ -136,16 +136,21 @@ Pour une exploration plus approfondie, envisagez d’intégrer Aspose.Cells avec
 - Explorez les fonctionnalités avancées d'Aspose.Cells pour des projets plus complexes.
 
 ## Section FAQ
-1. **Qu'est-ce qu'une plage nommée à l'échelle d'un classeur ?**
-   Une plage nommée accessible sur toutes les feuilles d'un classeur Excel, facilitant ainsi des références de données cohérentes.
-2. **Puis-je utiliser des plages nommées dans des formules et des graphiques ?**
-   Oui, les plages nommées simplifient la syntaxe des formules et peuvent être référencées dans les graphiques pour les mises à jour dynamiques.
-3. **Comment résoudre les conflits avec les plages nommées existantes ?**
-   Assurez-vous que votre nouvelle gamme a un nom unique ou mettez à jour les noms existants pour éviter les conflits.
-4. **Aspose.Cells est-il gratuit ?**
-   Une licence temporaire est disponible pour l'essai, mais un achat est requis pour une utilisation prolongée.
-5. **Où puis-je trouver plus de ressources sur Aspose.Cells ?**
-   Visitez le [Documentation Aspose](https://reference.aspose.com/cells/net/) pour des guides complets et des références API.
+
+**Qu'est-ce qu'une plage nommée à l'échelle d'un classeur ?**  
+Une plage nommée accessible sur toutes les feuilles d'un classeur Excel, facilitant ainsi des références de données cohérentes.
+
+**Puis-je utiliser des plages nommées dans des formules et des graphiques ?**  
+Oui, les plages nommées simplifient la syntaxe des formules et peuvent être référencées dans les graphiques pour les mises à jour dynamiques.
+
+**Comment résoudre les conflits avec les plages nommées existantes ?**  
+Assurez-vous que votre nouvelle gamme a un nom unique ou mettez à jour les noms existants pour éviter les conflits.
+
+**Aspose.Cells est-il gratuit ?**  
+Une licence temporaire est disponible pour l'essai, mais un achat est requis pour une utilisation prolongée.
+
+**Où puis-je trouver plus de ressources sur Aspose.Cells ?**  
+Visitez le [Documentation Aspose](https://reference.aspose.com/cells/net/) pour des guides complets et des références API.
 
 ## Ressources
 - **Documentation**: [Documentation Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

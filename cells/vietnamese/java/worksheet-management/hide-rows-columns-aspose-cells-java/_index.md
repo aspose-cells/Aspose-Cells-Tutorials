@@ -123,16 +123,20 @@ Bạn đã học cách sử dụng Aspose.Cells với Java để ẩn các hàng
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi có thể ẩn nhiều hàng hoặc cột cùng lúc không?**
-   - Có, bạn có thể lặp qua các chỉ mục và gọi `hideRow()` hoặc `hideColumn()` cho mỗi người.
-2. **Điều gì xảy ra với dữ liệu trong các hàng/cột ẩn?**
-   - Dữ liệu vẫn còn nguyên vẹn nhưng không hiển thị cho đến khi được hiện ra.
-3. **Làm thế nào để hiện lại một hàng hoặc một cột?**
-   - Sử dụng `unHideRow(index)` Và `unHideColumn(index)` phương pháp tương ứng.
-4. **Có hạn chế nào khi sử dụng Aspose.Cells với các tệp lớn không?**
-   - Mặc dù hiệu quả, hiệu suất có thể thay đổi tùy theo tài nguyên hệ thống và kích thước tệp.
-5. **Tôi có thể áp dụng phương pháp này vào ứng dụng web không?**
-   - Hoàn toàn có thể! Aspose.Cells có thể được tích hợp liền mạch vào các ứng dụng phía máy chủ dựa trên Java.
+**Tôi có thể ẩn nhiều hàng hoặc cột cùng lúc không?**  
+Có, bạn có thể lặp qua các chỉ mục và gọi `hideRow()` hoặc `hideColumn()` cho mỗi người.
+
+**Điều gì xảy ra với dữ liệu trong các hàng/cột ẩn?**  
+Dữ liệu vẫn còn nguyên vẹn nhưng không hiển thị cho đến khi được hiện ra.
+
+**Làm thế nào để hiện lại một hàng hoặc một cột?**  
+Sử dụng `unHideRow(index)` Và `unHideColumn(index)` phương pháp tương ứng.
+
+**Có hạn chế nào khi sử dụng Aspose.Cells với các tệp lớn không?**  
+Mặc dù hiệu quả, hiệu suất có thể thay đổi tùy theo tài nguyên hệ thống và kích thước tệp.
+
+**Tôi có thể áp dụng phương pháp này vào ứng dụng web không?**  
+Hoàn toàn có thể! Aspose.Cells có thể được tích hợp liền mạch vào các ứng dụng phía máy chủ dựa trên Java.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells cho Java](https://reference.aspose.com/cells/java/)

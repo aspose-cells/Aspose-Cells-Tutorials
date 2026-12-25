@@ -156,20 +156,20 @@ Bu bilgiyi uygulamaya koymaya hazır mısınız? Belirli ihtiyaçlarınıza gör
 
 ## SSS Bölümü
 
-1. **Aspose.Cells for .NET nedir?**
-   - Programlı Excel dosyası düzenlemeye olanak tanıyan güçlü bir kütüphane.
-   
-2. **Aspose.Cells'i diğer programlama dilleriyle birlikte kullanabilir miyim?**
-   - Evet, Java ve Python da dahil olmak üzere birçok dili destekliyor.
+**Aspose.Cells for .NET nedir?**  
+Programlı Excel dosyası düzenlemeye olanak tanıyan güçlü bir kütüphane.
 
-3. **Ekleyebileceğim grafik sayısında bir sınırlama var mı?**
-   - Teorik olarak hayır; ancak büyük çalışma kitapları için performans etkilerini göz önünde bulundurun.
+**Aspose.Cells'i diğer programlama dilleriyle birlikte kullanabilir miyim?**  
+Evet, Java ve Python da dahil olmak üzere birçok dili destekliyor.
 
-4. **Mevcut bir pivot grafiğinin veri kaynağını nasıl güncellerim?**
-   - Kullanın `PivotSource` Bağlantılı veri aralığını değiştirme özelliği.
+**Ekleyebileceğim grafik sayısında bir sınırlama var mı?**  
+Teorik olarak hayır; ancak büyük çalışma kitapları için performans etkilerini göz önünde bulundurun.
 
-5. **.NET uygulamalarında Aspose.Cells'i kullanmak için en iyi uygulamalar nelerdir?**
-   - İstisnaları düzenli olarak işleyin, belleği verimli bir şekilde yönetin ve bağımlılıkları güncel tutun.
+**Mevcut bir pivot grafiğinin veri kaynağını nasıl güncellerim?**  
+Kullanın `PivotSource` Bağlantılı veri aralığını değiştirme özelliği.
+
+**.NET uygulamalarında Aspose.Cells'i kullanmak için en iyi uygulamalar nelerdir?**  
+İstisnaları düzenli olarak işleyin, belleği verimli bir şekilde yönetin ve bağımlılıkları güncel tutun.
 
 ## Kaynaklar
 

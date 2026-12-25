@@ -155,13 +155,18 @@ Este tutorial exploró el uso de Aspose.Cells para Java para gestionar eficazmen
 - Profundice en el ajuste del rendimiento para el procesamiento de Excel a gran escala.
 **Llamada a la acción:** ¡Pruebe implementar esta solución en su próximo proyecto Java y vea cómo mejora la productividad!
 ## Sección de preguntas frecuentes
-1. **¿Cómo manejo los errores al cargar un libro de trabajo?**
-   - Asegúrese de que la ruta del archivo sea correcta y utilice bloques try-catch para administrar las excepciones con elegancia.
-2. **¿Puede Aspose.Cells funcionar con archivos de Excel basados en la nube?**
-   - Sí, mediante la integración con soluciones de almacenamiento en la nube como AWS S3 o Azure Blob Storage.
-3. **¿Qué pasa si necesito eliminar todos los comentarios de una hoja de cálculo?**
-   - Iterar sobre el `CommentCollection` y uso `removeAt(index)` para cada comentario.
-4. **¿Es posible agregar nuevos comentarios en hilo mediante programación?**
-   - Sí, utilizando métodos como `addThreadedComment(String cellName, String text)` en el `CommentCollection`.
-5. **¿Cómo puedo gestionar libros de trabajo grandes de manera eficiente?**
-   - Cargue únicamente las hojas necesarias y optimice el uso de la memoria procesando los datos en fragmentos.
+
+**¿Cómo manejo los errores al cargar un libro de trabajo?**  
+Asegúrese de que la ruta del archivo sea correcta y utilice bloques try-catch para administrar las excepciones con elegancia.
+
+**¿Puede Aspose.Cells funcionar con archivos de Excel basados en la nube?**  
+Sí, mediante la integración con soluciones de almacenamiento en la nube como AWS S3 o Azure Blob Storage.
+
+**¿Qué pasa si necesito eliminar todos los comentarios de una hoja de cálculo?**  
+Iterar sobre el `CommentCollection` y uso `removeAt(index)` para cada comentario.
+
+**¿Es posible agregar nuevos comentarios en hilo mediante programación?**  
+Sí, utilizando métodos como `addThreadedComment(String cellName, String text)` en el `CommentCollection`.
+
+**¿Cómo puedo gestionar libros de trabajo grandes de manera eficiente?**  
+Cargue únicamente las hojas necesarias y optimice el uso de la memoria procesando los datos en fragmentos.

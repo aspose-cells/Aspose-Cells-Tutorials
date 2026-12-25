@@ -161,20 +161,20 @@ Experimentera med olika stilar och villkor för att ytterligare anpassa din data
 
 ## Vanliga frågor (H2)
 
-1. **Vad är Aspose.Cells för .NET?**
-   - Ett bibliotek för att hantera Excel-filer programmatiskt, med ett brett utbud av funktioner inklusive villkorsstyrd formatering.
+**Vad är Aspose.Cells för .NET?**  
+Ett bibliotek för att hantera Excel-filer programmatiskt, med ett brett utbud av funktioner inklusive villkorsstyrd formatering.
 
-2. **Hur installerar jag Aspose.Cells?**
-   - Använd NuGet-pakethanteraren eller .NET CLI enligt beskrivningen i installationsavsnittet.
+**Hur installerar jag Aspose.Cells?**  
+Använd NuGet-pakethanteraren eller .NET CLI enligt beskrivningen i installationsavsnittet.
 
-3. **Kan jag använda olika stilar på alternerande rader?**
-   - Ja, anpassa `Style` objekt med olika egenskaper som teckenfärg och mönstertyp.
+**Kan jag använda olika stilar på alternerande rader?**  
+Ja, anpassa `Style` objekt med olika egenskaper som teckenfärg och mönstertyp.
 
-4. **Vilka är några vanliga problem när man använder villkorsstyrd formatering?**
-   - Felaktiga formler eller sökvägar kan leda till fel; se till att alla parametrar är korrekt inställda.
+**Vilka är några vanliga problem när man använder villkorsstyrd formatering?**  
+Felaktiga formler eller sökvägar kan leda till fel; se till att alla parametrar är korrekt inställda.
 
-5. **Hur utökar jag den här funktionen för mer komplexa scenarier?**
-   - Utforska Aspose.Cells-dokumentationen för avancerade funktioner som datavalidering, diagramskapande och pivottabeller.
+**Hur utökar jag den här funktionen för mer komplexa scenarier?**  
+Utforska Aspose.Cells-dokumentationen för avancerade funktioner som datavalidering, diagramskapande och pivottabeller.
 
 ## Resurser
 - [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/)

@@ -146,16 +146,20 @@ Dzięki wdrożeniu niestandardowego silnika obliczeniowego z Aspose.Cells dla .N
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Cells?**
-   - Kompleksowa biblioteka .NET umożliwiająca programowe manipulowanie arkuszami kalkulacyjnymi Excel.
-2. **Jak radzić sobie z dużymi zbiorami danych przy użyciu niestandardowych obliczeń?**
-   - Optymalizuj, ograniczając złożoną logikę i uważnie monitorując wykorzystanie pamięci.
-3. **Czy mogę zastosować to podejście w aplikacjach internetowych?**
-   - Tak, zintegruj Aspose.Cells ze swoimi procesami zaplecza, aby obsługiwać obliczenia w arkuszach kalkulacyjnych.
-4. **Jakie licencje są dostępne dla Aspose.Cells?**
-   - Bezpłatne wersje próbne, licencje tymczasowe do celów testowych i pełne licencje do użytku produkcyjnego.
-5. **Gdzie mogę znaleźć więcej przykładów wykorzystania niestandardowych obliczeń?**
-   - Sprawdź [Dokumentacja Aspose](https://reference.aspose.com/cells/net/) aby uzyskać kompleksowe przewodniki i przykłady kodu.
+**Czym jest Aspose.Cells?**  
+Kompleksowa biblioteka .NET umożliwiająca programowe manipulowanie arkuszami kalkulacyjnymi Excel.
+
+**Jak radzić sobie z dużymi zbiorami danych przy użyciu niestandardowych obliczeń?**  
+Optymalizuj, ograniczając złożoną logikę i uważnie monitorując wykorzystanie pamięci.
+
+**Czy mogę zastosować to podejście w aplikacjach internetowych?**  
+Tak, zintegruj Aspose.Cells ze swoimi procesami zaplecza, aby obsługiwać obliczenia w arkuszach kalkulacyjnych.
+
+**Jakie licencje są dostępne dla Aspose.Cells?**  
+Bezpłatne wersje próbne, licencje tymczasowe do celów testowych i pełne licencje do użytku produkcyjnego.
+
+**Gdzie mogę znaleźć więcej przykładów wykorzystania niestandardowych obliczeń?**  
+Sprawdź [Dokumentacja Aspose](https://reference.aspose.com/cells/net/) aby uzyskać kompleksowe przewodniki i przykłady kodu.
 
 ## Zasoby
 

@@ -147,16 +147,21 @@ Você aprendeu a inserir uma imagem vinculada de um endereço da web em um arqui
 Pronto para ir mais longe? Implemente essas soluções em seus projetos hoje mesmo!
 
 ## Seção de perguntas frequentes
-1. **O que é uma imagem vinculada no Excel?**
-   - Uma imagem vinculada exibe uma imagem armazenada fora do arquivo do Excel, atualizando-se automaticamente se a imagem externa for alterada.
-2. **Posso usar outros formatos de imagem além de JPEG e GIF?**
-   - Sim, o Aspose.Cells suporta vários formatos de imagem, incluindo PNG e BMP.
-3. **Como posso garantir que minha pasta de trabalho esteja segura ao usar links externos?**
-   - Valide URLs e use fontes confiáveis para evitar riscos de segurança.
-4. **O que devo fazer se a imagem vinculada não carregar?**
-   - Verifique sua conexão de rede, a validade da URL e a compatibilidade da versão do Aspose.Cells.
-5. **Esse método pode ser automatizado para grandes conjuntos de dados?**
-   - Sim, você pode automatizar a inserção de imagens usando loops ou processamento em lote em Java.
+
+**O que é uma imagem vinculada no Excel?**  
+Uma imagem vinculada exibe uma imagem armazenada fora do arquivo do Excel, atualizando-se automaticamente se a imagem externa for alterada.
+
+**Posso usar outros formatos de imagem além de JPEG e GIF?**  
+Sim, o Aspose.Cells suporta vários formatos de imagem, incluindo PNG e BMP.
+
+**Como posso garantir que minha pasta de trabalho esteja segura ao usar links externos?**  
+Valide URLs e use fontes confiáveis para evitar riscos de segurança.
+
+**O que devo fazer se a imagem vinculada não carregar?**  
+Verifique sua conexão de rede, a validade da URL e a compatibilidade da versão do Aspose.Cells.
+
+**Esse método pode ser automatizado para grandes conjuntos de dados?**  
+Sim, você pode automatizar a inserção de imagens usando loops ou processamento em lote em Java.
 
 ## Recursos
 - [Documentação do Aspose.Cells](https://reference.aspose.com/cells/java/)

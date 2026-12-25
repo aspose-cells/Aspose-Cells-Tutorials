@@ -135,20 +135,20 @@ Siap untuk menyelami lebih dalam? Terapkan solusi ini dalam proyek Anda hari ini
 
 ## GYIK szekció
 
-1. **Bagaimana cara menangani pengecualian saat memuat buku kerja?** 
-   Gunakan blok try-catch di sekitar kode pemuatan buku kerja untuk mengelola kesalahan file tidak ditemukan atau file rusak dengan baik.
+**Bagaimana cara menangani pengecualian saat memuat buku kerja?**  
+Gunakan blok try-catch di sekitar kode pemuatan buku kerja untuk mengelola kesalahan file tidak ditemukan atau file rusak dengan baik.
 
-2. **Bisakah saya mengekspor data ke format selain DataTables?**
-   Ya, Aspose.Cells mendukung ekspor ke berbagai format seperti CSV, JSON, dan XML menggunakan metode berbeda yang tersedia di pustaka.
+**Bisakah saya mengekspor data ke format selain DataTables?**  
+Ya, Aspose.Cells mendukung ekspor ke berbagai format seperti CSV, JSON, dan XML menggunakan metode berbeda yang tersedia di pustaka.
 
-3. **Bagaimana jika rentang bernama saya tidak ada dalam buku kerja?**
-   Selalu periksa nilai null setelah mencoba mengambil rentang bernama untuk menghindari kesalahan runtime.
+**Bagaimana jika rentang bernama saya tidak ada dalam buku kerja?**  
+Selalu periksa nilai null setelah mencoba mengambil rentang bernama untuk menghindari kesalahan runtime.
 
-4. **Bagaimana cara mengajukan lisensi sementara?**
-   Ikuti langkah-langkah yang diuraikan dalam "Akuisisi Lisensi" dan pastikan jalur aplikasi Anda mengarah ke lokasi file lisensi yang benar.
+**Bagaimana cara mengajukan lisensi sementara?**  
+Ikuti langkah-langkah yang diuraikan dalam "Akuisisi Lisensi" dan pastikan jalur aplikasi Anda mengarah ke lokasi file lisensi yang benar.
 
-5. **Milyen gyakori buktatók vannak az Aspose.Cells .NET-hez való használatakor?**
-   Masalah umum termasuk tidak menetapkan lisensi dengan benar, mengabaikan penanganan pengecualian, atau lupa membuang objek yang dapat menyebabkan kebocoran memori.
+**Milyen gyakori buktatók vannak az Aspose.Cells .NET-hez való használatakor?**  
+Masalah umum termasuk tidak menetapkan lisensi dengan benar, mengabaikan penanganan pengecualian, atau lupa membuang objek yang dapat menyebabkan kebocoran memori.
 
 ## Erőforrás
 

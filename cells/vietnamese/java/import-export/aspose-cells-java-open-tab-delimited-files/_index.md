@@ -109,16 +109,21 @@ Bằng cách làm theo hướng dẫn này, bạn đã học được cách khai
 Các bước tiếp theo bao gồm khám phá các tính năng nâng cao hơn của Aspose.Cells hoặc tích hợp nó với các công cụ khác để tạo ra các giải pháp dữ liệu toàn diện.
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể sử dụng Aspose.Cells mà không cần giấy phép không?**
-   - Có, nhưng có giới hạn. Hãy cân nhắc việc xin giấy phép tạm thời để có quyền truy cập đầy đủ.
-2. **Aspose.Cells có hỗ trợ tất cả các định dạng Excel không?**
-   - Nó hỗ trợ hầu hết các định dạng phổ biến như XLSX và CSV khi được cấu hình đúng.
-3. **Tôi phải xử lý lỗi trong quá trình tải tệp như thế nào?**
-   - Sử dụng các khối try-catch để quản lý các ngoại lệ như `FileNotFoundException`.
-4. **Aspose.Cells có thể sử dụng trong môi trường đám mây không?**
-   - Có, nó có thể được tích hợp vào nhiều môi trường khác nhau bao gồm AWS hoặc Azure.
-5. **Cách tốt nhất để tìm hiểu thêm về các tính năng của Aspose.Cells là gì?**
-   - Khám phá của họ [tài liệu chính thức](https://reference.aspose.com/cells/java/) để có hướng dẫn và ví dụ toàn diện.
+
+**Tôi có thể sử dụng Aspose.Cells mà không cần giấy phép không?**  
+Có, nhưng có giới hạn. Hãy cân nhắc việc xin giấy phép tạm thời để có quyền truy cập đầy đủ.
+
+**Aspose.Cells có hỗ trợ tất cả các định dạng Excel không?**  
+Nó hỗ trợ hầu hết các định dạng phổ biến như XLSX và CSV khi được cấu hình đúng.
+
+**Tôi phải xử lý lỗi trong quá trình tải tệp như thế nào?**  
+Sử dụng các khối try-catch để quản lý các ngoại lệ như `FileNotFoundException`.
+
+**Aspose.Cells có thể sử dụng trong môi trường đám mây không?**  
+Có, nó có thể được tích hợp vào nhiều môi trường khác nhau bao gồm AWS hoặc Azure.
+
+**Cách tốt nhất để tìm hiểu thêm về các tính năng của Aspose.Cells là gì?**  
+Khám phá của họ [tài liệu chính thức](https://reference.aspose.com/cells/java/) để có hướng dẫn và ví dụ toàn diện.
 
 ## Tài nguyên
 - **Tài liệu:** Hướng dẫn toàn diện có sẵn tại [Tài liệu Java của Aspose Cells](https://reference.aspose.com/cells/java/).

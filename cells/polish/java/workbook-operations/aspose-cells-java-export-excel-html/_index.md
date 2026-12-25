@@ -146,20 +146,20 @@ Zachęcamy do wypróbowania tego rozwiązania w swoich projektach i dzielenia si
 
 ## Sekcja FAQ
 
-1. **Jak uzyskać tymczasową licencję na Aspose.Cells?**
-   - Odwiedź [Strona licencji tymczasowej](https://purchase.aspose.com/temporary-license/) aby o to poprosić.
-   
-2. **Czy mogę eksportować arkusze kalkulacyjne z pliku Excel zapisanego na dysku sieciowym?**
-   - Tak, podaj prawidłową ścieżkę w kodzie podczas uzyskiwania dostępu do plików.
+**Jak uzyskać tymczasową licencję na Aspose.Cells?**  
+Odwiedź [Strona licencji tymczasowej](https://purchase.aspose.com/temporary-license/) aby o to poprosić.
 
-3. **Co zrobić, jeśli wyeksportowany plik HTML nie zachowuje formatowania?**
-   - Przed eksportem sprawdź, czy zastosowałeś wszystkie niezbędne style i formaty.
+**Czy mogę eksportować arkusze kalkulacyjne z pliku Excel zapisanego na dysku sieciowym?**  
+Tak, podaj prawidłową ścieżkę w kodzie podczas uzyskiwania dostępu do plików.
 
-4. **Czy istnieje wsparcie dla Java 8 lub nowszych wersji?**
-   - Aspose.Cells obsługuje język Java 8 i nowsze, co zapewnia zgodność z nowoczesnymi środowiskami.
+**Co zrobić, jeśli wyeksportowany plik HTML nie zachowuje formatowania?**  
+Przed eksportem sprawdź, czy zastosowałeś wszystkie niezbędne style i formaty.
 
-5. **Jak mogę wydajnie obsługiwać duże pliki?**
-   - Wykorzystaj interfejsy API przesyłania strumieniowego udostępniane przez Aspose, aby efektywnie zarządzać wykorzystaniem pamięci.
+**Czy istnieje wsparcie dla Java 8 lub nowszych wersji?**  
+Aspose.Cells obsługuje język Java 8 i nowsze, co zapewnia zgodność z nowoczesnymi środowiskami.
+
+**Jak mogę wydajnie obsługiwać duże pliki?**  
+Wykorzystaj interfejsy API przesyłania strumieniowego udostępniane przez Aspose, aby efektywnie zarządzać wykorzystaniem pamięci.
 
 ## Zasoby
 

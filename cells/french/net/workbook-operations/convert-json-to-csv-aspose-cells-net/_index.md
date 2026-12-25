@@ -169,20 +169,20 @@ Expérimentez avec différents `JsonLayoutOptions` Configurations pour voir leur
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Cells ?**
-   - Il s'agit d'une bibliothèque complète permettant de travailler avec des feuilles de calcul Excel dans .NET, y compris des tâches de conversion de données telles que JSON en CSV.
+**Qu'est-ce qu'Aspose.Cells ?**  
+Il s'agit d'une bibliothèque complète permettant de travailler avec des feuilles de calcul Excel dans .NET, y compris des tâches de conversion de données telles que JSON en CSV.
 
-2. **Puis-je convertir efficacement des fichiers JSON volumineux ?**
-   - Oui, en traitant par segments et en utilisant des techniques efficaces de gestion de la mémoire.
+**Puis-je convertir efficacement des fichiers JSON volumineux ?**  
+Oui, en traitant par segments et en utilisant des techniques efficaces de gestion de la mémoire.
 
-3. **Existe-t-il un support pour les structures JSON imbriquées ?**
-   - Aspose.Cells gère bien les structures complexes et imbriquées, en les aplatissant de manière appropriée lors de la conversion.
+**Existe-t-il un support pour les structures JSON imbriquées ?**  
+Aspose.Cells gère bien les structures complexes et imbriquées, en les aplatissant de manière appropriée lors de la conversion.
 
-4. **Comment puis-je gérer différents types de données lors de la conversion ?**
-   - Utiliser `JsonLayoutOptions` pour spécifier comment les formats numériques, de date et autres formats spéciaux doivent être traités.
+**Comment puis-je gérer différents types de données lors de la conversion ?**  
+Utiliser `JsonLayoutOptions` pour spécifier comment les formats numériques, de date et autres formats spéciaux doivent être traités.
 
-5. **Que faire si ma sortie CSV nécessite un formatage spécifique ?**
-   - Personnalisez le format CSV en modifiant les options d'enregistrement d'Aspose.Cells ou post-traitez le fichier résultant.
+**Que faire si ma sortie CSV nécessite un formatage spécifique ?**  
+Personnalisez le format CSV en modifiant les options d'enregistrement d'Aspose.Cells ou post-traitez le fichier résultant.
 
 ## Ressources
 

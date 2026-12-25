@@ -148,20 +148,20 @@ Các bước tiếp theo có thể bao gồm khám phá các chức năng bổ s
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Cells dành cho Java là gì?**
-   - Đây là một thư viện mạnh mẽ cho phép bạn quản lý các tệp Excel theo chương trình trong các ứng dụng Java.
+**Aspose.Cells dành cho Java là gì?**  
+Đây là một thư viện mạnh mẽ cho phép bạn quản lý các tệp Excel theo chương trình trong các ứng dụng Java.
 
-2. **Làm thế nào để xử lý các tập dữ liệu lớn bằng Aspose.Cells?**
-   - Tăng cường phân bổ bộ nhớ và sử dụng tính năng phát trực tuyến để nâng cao hiệu suất.
+**Làm thế nào để xử lý các tập dữ liệu lớn bằng Aspose.Cells?**  
+Tăng cường phân bổ bộ nhớ và sử dụng tính năng phát trực tuyến để nâng cao hiệu suất.
 
-3. **Tôi có thể tùy chỉnh phương pháp tính tổng không?**
-   - Có, bạn có thể thiết lập nhiều phép tính khác nhau như TỔNG, TRUNG BÌNH, v.v. cho các cột khác nhau.
+**Tôi có thể tùy chỉnh phương pháp tính tổng không?**  
+Có, bạn có thể thiết lập nhiều phép tính khác nhau như TỔNG, TRUNG BÌNH, v.v. cho các cột khác nhau.
 
-4. **Một số vấn đề thường gặp khi thiết lập Aspose.Cells trong dự án của tôi là gì?**
-   - Đảm bảo phiên bản và đường dẫn thư viện chính xác; kiểm tra xem có xung đột phụ thuộc nào không.
+**Một số vấn đề thường gặp khi thiết lập Aspose.Cells trong dự án của tôi là gì?**  
+Đảm bảo phiên bản và đường dẫn thư viện chính xác; kiểm tra xem có xung đột phụ thuộc nào không.
 
-5. **Tôi có thể tìm thêm ví dụ về cách sử dụng đối tượng danh sách với Aspose.Cells ở đâu?**
-   - Ghé thăm [Tài liệu Java Aspose.Cells](https://reference.aspose.com/cells/java/) để có hướng dẫn và mẫu chi tiết.
+**Tôi có thể tìm thêm ví dụ về cách sử dụng đối tượng danh sách với Aspose.Cells ở đâu?**  
+Ghé thăm [Tài liệu Java Aspose.Cells](https://reference.aspose.com/cells/java/) để có hướng dẫn và mẫu chi tiết.
 
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu Java Aspose.Cells](https://reference.aspose.com/cells/java/)

@@ -135,16 +135,21 @@ using Aspose.Cells;
 准备好将新知识付诸实践了吗？深入了解 Aspose.Cells，看看它如何提升您的 Excel 处理能力！
 
 ## 常见问题解答部分
-1. **什么是 Aspose.Cells for .NET？**
-   - 一个强大的库，允许开发人员以编程方式处理 Excel 文件，而无需安装 Microsoft Office。
-2. **如何在我的项目中应用临时许可证？**
-   - 按照 [Aspose 网站](https://purchase.aspose.com/temporary-license/) 获取并应用临时许可证文件。
-3. **Aspose.Cells 能有效处理大型 Excel 文件吗？**
-   - 是的，它是为高性能而设计的，但始终确保通过在不需要时处置对象来有效地管理内存。
-4. **在 Aspose.Cells 中使用 PageSetup 属性的主要好处是什么？**
-   - 它们可以精确控制文档在打印或在屏幕上查看时的外观，使其成为专业报告和演示文稿的理想选择。
-5. **使用 Aspose.Cells 时如何优化资源使用？**
-   - 利用内存管理技术，仅加载必要的工作簿，并策略性地访问属性以最大限度地减少开销。
+
+**什么是 Aspose.Cells for .NET？**  
+一个强大的库，允许开发人员以编程方式处理 Excel 文件，而无需安装 Microsoft Office。
+
+**如何在我的项目中应用临时许可证？**  
+按照 [Aspose 网站](https://purchase.aspose.com/temporary-license/) 获取并应用临时许可证文件。
+
+**Aspose.Cells 能有效处理大型 Excel 文件吗？**  
+是的，它是为高性能而设计的，但始终确保通过在不需要时处置对象来有效地管理内存。
+
+**在 Aspose.Cells 中使用 PageSetup 属性的主要好处是什么？**  
+它们可以精确控制文档在打印或在屏幕上查看时的外观，使其成为专业报告和演示文稿的理想选择。
+
+**使用 Aspose.Cells 时如何优化资源使用？**  
+利用内存管理技术，仅加载必要的工作簿，并策略性地访问属性以最大限度地减少开销。
 
 ## 资源
 - [Aspose.Cells文档](https://reference.aspose.com/cells/net/)

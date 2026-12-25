@@ -136,16 +136,21 @@ celu dalszego zgłębiania tematu, rozważ zintegrowanie Aspose.Cells z innymi b
 - Poznaj zaawansowane funkcje Aspose.Cells przydatne w bardziej złożonych projektach.
 
 ## Sekcja FAQ
-1. **Czym jest zakres nazwany o zakresie skoroszytu?**
-   Nazwany zakres, do którego można uzyskać dostęp we wszystkich arkuszach skoroszytu programu Excel, ułatwiający spójne odwoływanie się do danych.
-2. **Czy mogę używać zakresów nazwanych w formułach i wykresach?**
-   Tak, nazwane zakresy upraszczają składnię formuł i można się do nich odwoływać na wykresach w celu dynamicznego aktualizowania.
-3. **Jak rozwiązać konflikty z istniejącymi zakresami nazwanymi?**
-   Upewnij się, że nazwa nowego zakresu jest unikalna lub zaktualizuj istniejące nazwy, aby uniknąć konfliktów.
-4. **Czy Aspose.Cells jest darmowy?**
-   Dostępna jest tymczasowa licencja próbna, jednak w celu dłuższego użytkowania wymagany jest jej zakup.
-5. **Gdzie mogę znaleźć więcej materiałów na temat Aspose.Cells?**
-   Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/cells/net/) aby uzyskać kompleksowe przewodniki i odniesienia do API.
+
+**Czym jest zakres nazwany o zakresie skoroszytu?**  
+Nazwany zakres, do którego można uzyskać dostęp we wszystkich arkuszach skoroszytu programu Excel, ułatwiający spójne odwoływanie się do danych.
+
+**Czy mogę używać zakresów nazwanych w formułach i wykresach?**  
+Tak, nazwane zakresy upraszczają składnię formuł i można się do nich odwoływać na wykresach w celu dynamicznego aktualizowania.
+
+**Jak rozwiązać konflikty z istniejącymi zakresami nazwanymi?**  
+Upewnij się, że nazwa nowego zakresu jest unikalna lub zaktualizuj istniejące nazwy, aby uniknąć konfliktów.
+
+**Czy Aspose.Cells jest darmowy?**  
+Dostępna jest tymczasowa licencja próbna, jednak w celu dłuższego użytkowania wymagany jest jej zakup.
+
+**Gdzie mogę znaleźć więcej materiałów na temat Aspose.Cells?**  
+Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/cells/net/) aby uzyskać kompleksowe przewodniki i odniesienia do API.
 
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

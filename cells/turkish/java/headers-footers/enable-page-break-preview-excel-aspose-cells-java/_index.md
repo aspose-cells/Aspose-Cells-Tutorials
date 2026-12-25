@@ -162,20 +162,20 @@ Bu öğreticiyi takip ederek, Aspose.Cells for Java kullanarak Excel dosyaların
 
 ## SSS Bölümü (H2)
 
-1. **Java için Aspose.Cells nedir?**
-   - Java kullanarak Excel dosyalarını programlı bir şekilde oluşturmanıza, değiştirmenize ve dönüştürmenize olanak tanıyan güçlü bir kütüphanedir.
-   
-2. **Aspose.Cells ile büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**
-   - Tüm çalışma kitaplarını belleğe yüklemek yerine, verileri parçalar halinde işlemek için akış özelliklerini kullanın.
+**Java için Aspose.Cells nedir?**  
+Java kullanarak Excel dosyalarını programlı bir şekilde oluşturmanıza, değiştirmenize ve dönüştürmenize olanak tanıyan güçlü bir kütüphanedir.
 
-3. **Aspose.Cells'i ticari amaçlarla kullanabilir miyim?**
-   - Evet, ancak deneme süresinden sonra kullanmayı düşünüyorsanız geçerli bir lisansa ihtiyacınız olacak.
+**Aspose.Cells ile büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**  
+Tüm çalışma kitaplarını belleğe yüklemek yerine, verileri parçalar halinde işlemek için akış özelliklerini kullanın.
 
-4. **Aspose.Cells ile ilgili sorunlarla karşılaşırsam destek alabileceğim bir yer var mı?**
-   - Desteğe şu şekilde erişebilirsiniz: [Aspose Forum](https://forum.aspose.com/c/cells/9).
+**Aspose.Cells'i ticari amaçlarla kullanabilir miyim?**  
+Evet, ancak deneme süresinden sonra kullanmayı düşünüyorsanız geçerli bir lisansa ihtiyacınız olacak.
 
-5. **Aspose.Cells hangi dosya formatlarını destekler?**
-   - .xls, .xlsx ve daha fazlası dahil olmak üzere Excel ile ilgili birçok formatı destekler.
+**Aspose.Cells ile ilgili sorunlarla karşılaşırsam destek alabileceğim bir yer var mı?**  
+Desteğe şu şekilde erişebilirsiniz: [Aspose Forum](https://forum.aspose.com/c/cells/9).
+
+**Aspose.Cells hangi dosya formatlarını destekler?**  
+.xls, .xlsx ve daha fazlası dahil olmak üzere Excel ile ilgili birçok formatı destekler.
 
 ## Kaynaklar
 

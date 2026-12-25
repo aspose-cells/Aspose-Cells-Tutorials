@@ -161,16 +161,21 @@ Workbook workbook = new Workbook(sourceDir + "Book1.xls");
 **號召性用語：** 在您的下一個專案中實施此解決方案並更改您的 Excel 工作流程！
 
 ## 常見問題部分
-1. **如何安裝 Aspose.Cells for .NET？**
-   - 使用 NuGet 套件管理器或 .NET CLI 指令，如上所述。
-2. **我可以在沒有許可證的情況下使用 Aspose.Cells 嗎？**
-   - 是的，先免費試用一下，評估一下功能。
-3. **資料透視表中的總和和小計有什麼差別？**
-   - 總計提供所有資料行的總體摘要，而小計則提供資料層次結構中不同層級的摘要。
-4. **是否可以使用 Aspose.Cells 自動執行 Excel 任務？**
-   - 絕對地！ Aspose.Cells 允許在 Excel 工作簿中實現廣泛的自動化功能。
-5. **在哪裡可以找到更多有關 Aspose.Cells 的資源？**
-   - 探索 [官方文檔](https://reference.aspose.com/cells/net/) 以及社區支援論壇以獲得進一步的指導。
+
+**如何安裝 Aspose.Cells for .NET？**  
+使用 NuGet 套件管理器或 .NET CLI 指令，如上所述。
+
+**我可以在沒有許可證的情況下使用 Aspose.Cells 嗎？**  
+是的，先免費試用一下，評估一下功能。
+
+**資料透視表中的總和和小計有什麼差別？**  
+總計提供所有資料行的總體摘要，而小計則提供資料層次結構中不同層級的摘要。
+
+**是否可以使用 Aspose.Cells 自動執行 Excel 任務？**  
+絕對地！ Aspose.Cells 允許在 Excel 工作簿中實現廣泛的自動化功能。
+
+**在哪裡可以找到更多有關 Aspose.Cells 的資源？**  
+探索 [官方文檔](https://reference.aspose.com/cells/net/) 以及社區支援論壇以獲得進一步的指導。
 
 ## 資源
 - 文件: [Aspose.Cells .NET API參考](https://reference.aspose.com/cells/net/)

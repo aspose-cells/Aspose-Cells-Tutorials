@@ -110,16 +110,21 @@ Következő lépések? Fedezze fel az Aspose.Cells további képességeit, péld
 **Cselekvésre ösztönzés:** Alkalmazd ezt a megoldást még ma a projektjeidben!
 
 ## GYIK szekció
-1. **Hogyan tudok egyszerre több munkalapról képeket kiemelni?**
-   - Menj végig minden munkalapon egy ciklus segítségével, és alkalmazd a kinyerési logikát az összes megtalált képre.
-2. **Ki tudok nyerni JPEG formátumon kívül más képeket is?**
-   - Igen, változtasd meg a `ImageType` ban `ImageOrPrintOptions` olyan formátumokba, mint a PNG vagy a BMP.
-3. **Mi van, ha az Excel fájlom nem tartalmaz képeket?**
-   - Győződjön meg arról, hogy a munkalap tartalmaz beágyazott képeket; ellenkező esetben kezelje azokat az eseteket, amikor nincsenek képek.
-4. **Hogyan tudom beállítani az Aspose.Cells-t Linuxon?**
-   - Kövesse a hasonló telepítési lépéseket a .NET Core használatával, és biztosítsa a kompatibilitást a Linux disztribúciójával.
-5. **Mi a különbség az ideiglenes jogosítvány és a megvásárolt jogosítvány között?**
-   - Egy ideiglenes licenc korlátozott ideig történő tesztelést tesz lehetővé, míg a megvásárolt licenc teljes hozzáférést biztosít.
+
+**Hogyan tudok egyszerre több munkalapról képeket kiemelni?**  
+Menj végig minden munkalapon egy ciklus segítségével, és alkalmazd a kinyerési logikát az összes megtalált képre.
+
+**Ki tudok nyerni JPEG formátumon kívül más képeket is?**  
+Igen, változtasd meg a `ImageType` ban `ImageOrPrintOptions` olyan formátumokba, mint a PNG vagy a BMP.
+
+**Mi van, ha az Excel fájlom nem tartalmaz képeket?**  
+Győződjön meg arról, hogy a munkalap tartalmaz beágyazott képeket; ellenkező esetben kezelje azokat az eseteket, amikor nincsenek képek.
+
+**Hogyan tudom beállítani az Aspose.Cells-t Linuxon?**  
+Kövesse a hasonló telepítési lépéseket a .NET Core használatával, és biztosítsa a kompatibilitást a Linux disztribúciójával.
+
+**Mi a különbség az ideiglenes jogosítvány és a megvásárolt jogosítvány között?**  
+Egy ideiglenes licenc korlátozott ideig történő tesztelést tesz lehetővé, míg a megvásárolt licenc teljes hozzáférést biztosít.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

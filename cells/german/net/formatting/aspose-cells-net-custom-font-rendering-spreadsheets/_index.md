@@ -132,16 +132,21 @@ Diese Anleitung ermöglicht Ihnen das Rendern von Tabellenkalkulationen mit benu
 **Nächste Schritte:** Implementieren Sie diese Methoden in einem realen Szenario in Ihrem Unternehmen, um die Vorteile aus erster Hand zu erleben.
 
 ## FAQ-Bereich
-1. **Was ist Aspose.Cells .NET?**
-   - Eine leistungsstarke Bibliothek zum Verwalten von Tabellenkalkulationen, die es Entwicklern ermöglicht, Excel-Dateien programmgesteuert zu lesen, zu schreiben und zu bearbeiten.
-2. **Wie gehe ich mit fehlenden Schriftarten in meiner Tabellenkalkulationsdarstellung um?**
-   - Legen Sie eine Standardschriftart fest, indem Sie `DefaultFont` Eigentum in `ImageOrPrintOptions`, wodurch eine konsistente Textanzeige gewährleistet wird.
-3. **Kann Aspose.Cells auch PDFs rendern?**
-   - Ja, es unterstützt verschiedene Ausgabeformate, darunter PDF, Excel-Dateien und Bilder.
-4. **Was sind einige Best Practices zur Leistungsoptimierung mit Aspose.Cells?**
-   - Nutzen Sie effiziente Speicherverwaltungsverfahren und passen Sie die Rendering-Optionen an, um Qualität und Leistung in Einklang zu bringen.
-5. **Wo finde ich weitere Ressourcen zur Verwendung von Aspose.Cells .NET?**
-   - Besuchen Sie die [Aspose-Dokumentation](https://reference.aspose.com/cells/net/) für umfassende Anleitungen und Beispiele.
+
+**Was ist Aspose.Cells .NET?**  
+Eine leistungsstarke Bibliothek zum Verwalten von Tabellenkalkulationen, die es Entwicklern ermöglicht, Excel-Dateien programmgesteuert zu lesen, zu schreiben und zu bearbeiten.
+
+**Wie gehe ich mit fehlenden Schriftarten in meiner Tabellenkalkulationsdarstellung um?**  
+Legen Sie eine Standardschriftart fest, indem Sie `DefaultFont` Eigentum in `ImageOrPrintOptions`, wodurch eine konsistente Textanzeige gewährleistet wird.
+
+**Kann Aspose.Cells auch PDFs rendern?**  
+Ja, es unterstützt verschiedene Ausgabeformate, darunter PDF, Excel-Dateien und Bilder.
+
+**Was sind einige Best Practices zur Leistungsoptimierung mit Aspose.Cells?**  
+Nutzen Sie effiziente Speicherverwaltungsverfahren und passen Sie die Rendering-Optionen an, um Qualität und Leistung in Einklang zu bringen.
+
+**Wo finde ich weitere Ressourcen zur Verwendung von Aspose.Cells .NET?**  
+Besuchen Sie die [Aspose-Dokumentation](https://reference.aspose.com/cells/net/) für umfassende Anleitungen und Beispiele.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose.Cells für .NET-Dokumentation](https://reference.aspose.com/cells/net/)

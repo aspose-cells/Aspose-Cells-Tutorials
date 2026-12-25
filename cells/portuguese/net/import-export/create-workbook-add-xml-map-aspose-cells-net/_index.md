@@ -153,20 +153,20 @@ Seguindo este tutorial, você aprendeu a criar uma nova pasta de trabalho do Exc
 
 ## Seção de perguntas frequentes (H2)
 
-1. **Como lidar com arquivos XML grandes com Aspose.Cells?**
-   - Considere dividir arquivos XML maiores em pedaços menores ou otimizar o processo de carregamento para gerenciar a memória de forma eficiente.
+**Como lidar com arquivos XML grandes com Aspose.Cells?**  
+Considere dividir arquivos XML maiores em pedaços menores ou otimizar o processo de carregamento para gerenciar a memória de forma eficiente.
 
-2. **Posso modificar uma pasta de trabalho existente usando o Aspose.Cells?**
-   - Sim, você pode abrir e editar pastas de trabalho carregando-as usando `Workbook.Load()` método antes de adicionar quaisquer novos dados.
+**Posso modificar uma pasta de trabalho existente usando o Aspose.Cells?**  
+Sim, você pode abrir e editar pastas de trabalho carregando-as usando `Workbook.Load()` método antes de adicionar quaisquer novos dados.
 
-3. **É possível mapear vários arquivos XML em uma pasta de trabalho?**
-   - Com certeza! Você pode adicionar quantos mapas XML forem necessários usando o `XmlMaps.Add()` método para cada arquivo.
+**É possível mapear vários arquivos XML em uma pasta de trabalho?**  
+Com certeza! Você pode adicionar quantos mapas XML forem necessários usando o `XmlMaps.Add()` método para cada arquivo.
 
-4. **O que acontece se o caminho do meu arquivo XML estiver incorreto?**
-   - A biblioteca lançará uma exceção, portanto, certifique-se de que os caminhos sejam precisos e acessíveis antes de executar seu código.
+**O que acontece se o caminho do meu arquivo XML estiver incorreto?**  
+A biblioteca lançará uma exceção, portanto, certifique-se de que os caminhos sejam precisos e acessíveis antes de executar seu código.
 
-5. **Posso usar o Aspose.Cells sem uma licença?**
-   - Você pode executar a biblioteca no modo de avaliação com certas limitações; solicitar uma licença temporária ou comprar uma licença remove essas restrições.
+**Posso usar o Aspose.Cells sem uma licença?**  
+Você pode executar a biblioteca no modo de avaliação com certas limitações; solicitar uma licença temporária ou comprar uma licença remove essas restrições.
 
 ## Recursos
 

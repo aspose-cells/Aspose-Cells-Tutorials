@@ -171,20 +171,20 @@ Sind Sie bereit, Ihr neues Wissen in die Praxis umzusetzen? Versuchen Sie noch h
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Cells für .NET?**
-   - Eine Bibliothek, die es Entwicklern ermöglicht, Excel-Dateien in C# zu erstellen, zu bearbeiten und zu konvertieren, ohne dass Microsoft Office installiert sein muss.
+**Was ist Aspose.Cells für .NET?**  
+Eine Bibliothek, die es Entwicklern ermöglicht, Excel-Dateien in C# zu erstellen, zu bearbeiten und zu konvertieren, ohne dass Microsoft Office installiert sein muss.
 
-2. **Wie kann ich mit Aspose.Cells beginnen?**
-   - Installieren Sie es wie zuvor beschrieben über den NuGet-Paketmanager oder die .NET-CLI. Erstellen Sie zunächst eine einfache Arbeitsmappe, um sich mit den Funktionen vertraut zu machen.
+**Wie kann ich mit Aspose.Cells beginnen?**  
+Installieren Sie es wie zuvor beschrieben über den NuGet-Paketmanager oder die .NET-CLI. Erstellen Sie zunächst eine einfache Arbeitsmappe, um sich mit den Funktionen vertraut zu machen.
 
-3. **Kann ich Aspose.Cells für große Datensätze verwenden?**
-   - Ja, es ist auf Leistung optimiert und kann bei richtiger Verwendung große Datensätze effizient verarbeiten.
+**Kann ich Aspose.Cells für große Datensätze verwenden?**  
+Ja, es ist auf Leistung optimiert und kann bei richtiger Verwendung große Datensätze effizient verarbeiten.
 
-4. **Gibt es Support, wenn ich auf Probleme stoße?**
-   - Absolut! Besuchen Sie die [Aspose-Forum](https://forum.aspose.com/c/cells/9) für die Unterstützung durch die Community und von offizieller Seite.
+**Gibt es Support, wenn ich auf Probleme stoße?**  
+Absolut! Besuchen Sie die [Aspose-Forum](https://forum.aspose.com/c/cells/9) für die Unterstützung durch die Community und von offizieller Seite.
 
-5. **Wie funktionieren Formeln in Aspose.Cells?**
-   - Formeln können Zellen programmgesteuert zugewiesen werden, was dynamische Berechnungen in Ihren Excel-Dateien ermöglicht.
+**Wie funktionieren Formeln in Aspose.Cells?**  
+Formeln können Zellen programmgesteuert zugewiesen werden, was dynamische Berechnungen in Ihren Excel-Dateien ermöglicht.
 
 ## Ressourcen
 

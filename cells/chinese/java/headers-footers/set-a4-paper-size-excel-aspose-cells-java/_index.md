@@ -158,20 +158,20 @@ workbook.save(outDir + "/ManagePaperSize_out.xls");
 
 ## 常见问题解答部分
 
-1. **什么是 Aspose.Cells Java？**
-   - 它是一个功能强大的库，无需安装 Microsoft Office 即可操作 Excel 文件。
-   
-2. **创建 Excel 文件后我可以更改纸张尺寸吗？**
-   - 是的，您可以随时通过访问 `PageSetup` 目的。
-   
-3. **还支持哪些其他纸张尺寸？**
-   - Aspose.Cells 支持各种标准和自定义尺寸的纸张。
-   
-4. **如何确保我的代码能够高效运行大文件？**
-   - 使用性能优化技术，如内存管理和更新到最新的库版本。
-   
-5. **如果需要的话我可以在哪里获得更多帮助？**
-   - 访问 Aspose 支持论坛以获得社区专家和开发人员的帮助。
+**什么是 Aspose.Cells Java？**  
+它是一个功能强大的库，无需安装 Microsoft Office 即可操作 Excel 文件。
+
+**创建 Excel 文件后我可以更改纸张尺寸吗？**  
+是的，您可以随时通过访问 `PageSetup` 目的。
+
+**还支持哪些其他纸张尺寸？**  
+Aspose.Cells 支持各种标准和自定义尺寸的纸张。
+
+**如何确保我的代码能够高效运行大文件？**  
+使用性能优化技术，如内存管理和更新到最新的库版本。
+
+**如果需要的话我可以在哪里获得更多帮助？**  
+访问 Aspose 支持论坛以获得社区专家和开发人员的帮助。
 
 ## 资源
 - [Aspose.Cells Java文档](https://reference.aspose.com/cells/java/)

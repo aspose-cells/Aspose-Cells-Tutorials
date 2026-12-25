@@ -117,16 +117,21 @@ Bu eğitimde, .NET için Aspose.Cells kullanarak bir VBA projesine kayıtlı ref
 **Harekete geçirici mesaj**:Bu adımları bugün projenize uygulayın!
 
 ## SSS Bölümü
-1. **Aspose.Cells for .NET kullanmanın temel faydası nedir?**
-   - VBA projelerine referans ekleme gibi karmaşık görevleri basitleştirir ve otomasyon yeteneklerini geliştirir.
-2. **Aspose.Cells'i ücretsiz kullanabilir miyim?**
-   - Evet, ücretsiz denemeyle başlayabilirsiniz. Genişletilmiş özellikler için geçici veya kalıcı bir lisans edinmeyi düşünün.
-3. **Kayıtlı referans eklerken karşılaşılan genel sorunlar nelerdir?**
-   - DLL'lere veya TLB'lere giden yanlış yollar ve eşleşmeyen GUID'ler sıklıkla karşılaşılan sorunlardır.
-4. **Aspose.Cells for .NET Excel otomasyonunu nasıl iyileştirir?**
-   - Harici kütüphaneleri entegre etmek, görevleri otomatikleştirmek ve karmaşık verileri verimli bir şekilde işlemek için sağlam araçlar sağlar.
-5. **Aspose.Cells hakkında daha fazla kaynağı nerede bulabilirim?**
-   - Ziyaret edin [Aspose belgeleri](https://reference.aspose.com/cells/net/) veya ek indirmeleri ve destek forumlarını keşfedin.
+
+**Aspose.Cells for .NET kullanmanın temel faydası nedir?**  
+VBA projelerine referans ekleme gibi karmaşık görevleri basitleştirir ve otomasyon yeteneklerini geliştirir.
+
+**Aspose.Cells'i ücretsiz kullanabilir miyim?**  
+Evet, ücretsiz denemeyle başlayabilirsiniz. Genişletilmiş özellikler için geçici veya kalıcı bir lisans edinmeyi düşünün.
+
+**Kayıtlı referans eklerken karşılaşılan genel sorunlar nelerdir?**  
+DLL'lere veya TLB'lere giden yanlış yollar ve eşleşmeyen GUID'ler sıklıkla karşılaşılan sorunlardır.
+
+**Aspose.Cells for .NET Excel otomasyonunu nasıl iyileştirir?**  
+Harici kütüphaneleri entegre etmek, görevleri otomatikleştirmek ve karmaşık verileri verimli bir şekilde işlemek için sağlam araçlar sağlar.
+
+**Aspose.Cells hakkında daha fazla kaynağı nerede bulabilirim?**  
+Ziyaret edin [Aspose belgeleri](https://reference.aspose.com/cells/net/) veya ek indirmeleri ve destek forumlarını keşfedin.
 
 ## Kaynaklar
 - Belgeler: [.NET Belgeleri için Aspose.Cells](https://reference.aspose.com/cells/net/)

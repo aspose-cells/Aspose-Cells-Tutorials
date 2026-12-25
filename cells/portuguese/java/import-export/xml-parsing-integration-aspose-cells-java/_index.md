@@ -177,16 +177,20 @@ Experimente estruturas XML mais complexas ou outros formatos suportados pelo Asp
 
 ## Seção de perguntas frequentes
 
-1. **Como lidar com arquivos XML grandes?**
-   - Use analisadores de streaming como SAX para eficiência.
-2. **Posso integrar outros formatos de dados com o Aspose.Cells?**
-   - Sim, ele suporta CSV e JSON, entre outros.
-3. **E se a sequência XML estiver malformada?**
-   - Implemente o tratamento de erros para capturar exceções de análise.
-4. **Como atualizo minha biblioteca Aspose.Cells?**
-   - Verifique se há atualizações na sua ferramenta de gerenciamento de dependências (Maven/Gradle).
-5. **O Aspose.Cells é adequado para aplicações corporativas?**
-   - Com certeza, ele foi projetado com desempenho e escalabilidade em mente.
+**Como lidar com arquivos XML grandes?**  
+Use analisadores de streaming como SAX para eficiência.
+
+**Posso integrar outros formatos de dados com o Aspose.Cells?**  
+Sim, ele suporta CSV e JSON, entre outros.
+
+**E se a sequência XML estiver malformada?**  
+Implemente o tratamento de erros para capturar exceções de análise.
+
+**Como atualizo minha biblioteca Aspose.Cells?**  
+Verifique se há atualizações na sua ferramenta de gerenciamento de dependências (Maven/Gradle).
+
+**O Aspose.Cells é adequado para aplicações corporativas?**  
+Com certeza, ele foi projetado com desempenho e escalabilidade em mente.
 
 ## Recursos
 

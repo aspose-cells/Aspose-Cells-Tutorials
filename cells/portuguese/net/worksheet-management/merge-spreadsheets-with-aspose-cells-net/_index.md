@@ -138,20 +138,20 @@ Pronto para aprimorar suas habilidades em automação? Experimente implementar e
 
 ## Seção de perguntas frequentes
 
-1. **Como lidar com grandes conjuntos de dados ao mesclar planilhas?**
-   - Use cálculos de intervalo eficientes e considere o processamento assíncrono para o gerenciamento eficaz de grandes conjuntos de dados.
+**Como lidar com grandes conjuntos de dados ao mesclar planilhas?**  
+Use cálculos de intervalo eficientes e considere o processamento assíncrono para o gerenciamento eficaz de grandes conjuntos de dados.
 
-2. **Posso mesclar intervalos específicos de cada planilha em vez da planilha inteira?**
-   - Sim, modifique a lógica de seleção sourceRange para direcionar intervalos de células específicos.
+**Posso mesclar intervalos específicos de cada planilha em vez da planilha inteira?**  
+Sim, modifique a lógica de seleção sourceRange para direcionar intervalos de células específicos.
 
-3. **Quais são os problemas comuns ao usar o Aspose.Cells para mesclar planilhas?**
-   - Problemas comuns incluem erros de caminho de arquivo e incompatibilidades de intervalo; verifique novamente os caminhos e cálculos.
+**Quais são os problemas comuns ao usar o Aspose.Cells para mesclar planilhas?**  
+Problemas comuns incluem erros de caminho de arquivo e incompatibilidades de intervalo; verifique novamente os caminhos e cálculos.
 
-4. **Existe um limite para o número de planilhas que posso mesclar?**
-   - O limite prático depende da disponibilidade de memória e do desempenho do sistema, mas o Aspose.Cells lida com grandes números de forma eficiente.
+**Existe um limite para o número de planilhas que posso mesclar?**  
+O limite prático depende da disponibilidade de memória e do desempenho do sistema, mas o Aspose.Cells lida com grandes números de forma eficiente.
 
-5. **Posso automatizar esse processo para vários arquivos do Excel em um diretório?**
-   - Sim, faça um loop em cada arquivo no seu diretório e aplique a mesma lógica de mesclagem para automatizar o processamento.
+**Posso automatizar esse processo para vários arquivos do Excel em um diretório?**  
+Sim, faça um loop em cada arquivo no seu diretório e aplique a mesma lógica de mesclagem para automatizar o processamento.
 
 ## Recursos
 - [Documentação do Aspose.Cells](https://reference.aspose.com/cells/net/)

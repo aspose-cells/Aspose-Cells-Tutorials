@@ -158,16 +158,21 @@ Tutorial ini memandu Anda membaca dan membuka file Excel, serta menambahkan lemb
 Jelajahi fitur-fitur canggih seperti manipulasi data, pemformatan sel, atau integrasi basis data. Periksa dokumentasi lengkap untuk menemukan fungsi tambahan yang dapat lebih menyederhanakan proyek Anda.
 
 ## GYIK szekció
-1. **Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**
-   - Gunakan teknik streaming dan optimalkan penggunaan memori melalui pembuangan objek yang tepat.
-2. **Dapatkah saya menggunakan Aspose.Cells untuk aplikasi .NET Framework dan Core?**
-   - Ya, ini mendukung beberapa versi .NET, termasuk aplikasi Core dan Framework.
-3. **Mi a különbség az ideiglenes licenc és a teljes licenc megvásárlása között?**
-   - Lisensi sementara menawarkan evaluasi fitur tanpa batasan untuk waktu terbatas, sementara pembelian memberikan akses permanen dengan dukungan resmi.
-4. **Apakah ada cara untuk memformat sel saat menambahkan lembar baru?**
-   - Aspose.Cells menyediakan opsi gaya komprehensif yang dirinci dalam dokumentasi.
-5. **Bagaimana cara memastikan aplikasi saya menangani izin berkas dengan benar?**
-   - Terapkan penanganan pengecualian di sekitar operasi file dan verifikasi izin direktori selama penyiapan.
+
+**Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**  
+Gunakan teknik streaming dan optimalkan penggunaan memori melalui pembuangan objek yang tepat.
+
+**Dapatkah saya menggunakan Aspose.Cells untuk aplikasi .NET Framework dan Core?**  
+Ya, ini mendukung beberapa versi .NET, termasuk aplikasi Core dan Framework.
+
+**Mi a különbség az ideiglenes licenc és a teljes licenc megvásárlása között?**  
+Lisensi sementara menawarkan evaluasi fitur tanpa batasan untuk waktu terbatas, sementara pembelian memberikan akses permanen dengan dukungan resmi.
+
+**Apakah ada cara untuk memformat sel saat menambahkan lembar baru?**  
+Aspose.Cells menyediakan opsi gaya komprehensif yang dirinci dalam dokumentasi.
+
+**Bagaimana cara memastikan aplikasi saya menangani izin berkas dengan benar?**  
+Terapkan penanganan pengecualian di sekitar operasi file dan verifikasi izin direktori selama penyiapan.
 
 ## Erőforrás
 További információkért és támogatásért:

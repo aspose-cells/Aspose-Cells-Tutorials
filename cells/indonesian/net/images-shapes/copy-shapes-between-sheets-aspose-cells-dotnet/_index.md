@@ -116,20 +116,20 @@ Siap menerapkan apa yang telah Anda pelajari? Cobalah menerapkan teknik-teknik i
 
 ## GYIK szekció
 
-1. **Bagaimana cara menginstal Aspose.Cells untuk .NET jika saya tidak menggunakan .NET CLI?** 
-   Anda dapat menggunakan Konsol Manajer Paket dalam Visual Studio: `PM> NuGet\Install-Package Aspose.Cells`.
+**Bagaimana cara menginstal Aspose.Cells untuk .NET jika saya tidak menggunakan .NET CLI?**  
+Anda dapat menggunakan Konsol Manajer Paket dalam Visual Studio: `PM> NuGet\Install-Package Aspose.Cells`.
 
-2. **Bisakah saya menyalin jenis bentuk lain selain kotak teks dan oval?**
-   Tentu saja! Jelajahi berbagai indeks dalam koleksi bentuk untuk menemukan dan menyalin berbagai jenis bentuk.
+**Bisakah saya menyalin jenis bentuk lain selain kotak teks dan oval?**  
+Tentu saja! Jelajahi berbagai indeks dalam koleksi bentuk untuk menemukan dan menyalin berbagai jenis bentuk.
 
-3. **Bagaimana jika nama lembar kerja saya berbeda dari "Sheet1" dan "Result"?**
-   Ganti string ini dengan nama lembar Anda yang sebenarnya dalam kode.
+**Bagaimana jika nama lembar kerja saya berbeda dari "Sheet1" dan "Result"?**  
+Ganti string ini dengan nama lembar Anda yang sebenarnya dalam kode.
 
-4. **Bagaimana saya bisa mendapatkan bantuan jika saya menemui masalah?**
-   Látogassa meg a [Aspose.Cells Fórum](https://forum.aspose.com/c/cells/9) támogatásért.
+**Bagaimana saya bisa mendapatkan bantuan jika saya menemui masalah?**  
+Látogassa meg a [Aspose.Cells Fórum](https://forum.aspose.com/c/cells/9) támogatásért.
 
-5. **Apakah ada batasan berapa banyak bentuk yang dapat saya salin sekaligus?**
-   Secara umum, kinerja dapat menurun jika file berukuran sangat besar dan terdapat banyak operasi; pertimbangkan untuk melakukan pengoptimalan bila diperlukan.
+**Apakah ada batasan berapa banyak bentuk yang dapat saya salin sekaligus?**  
+Secara umum, kinerja dapat menurun jika file berukuran sangat besar dan terdapat banyak operasi; pertimbangkan untuk melakukan pengoptimalan bila diperlukan.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

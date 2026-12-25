@@ -147,16 +147,21 @@ Ahora puede imprimir páginas específicas de libros y hojas de cálculo de Exce
 - Integre estas funcionalidades en proyectos más grandes para automatizar los flujos de trabajo de documentos.
 
 ## Sección de preguntas frecuentes
-1. **¿Cuáles son los requisitos del sistema para utilizar Aspose.Cells para .NET?**
-   - Compatible con versiones .NET Framework 4.6 o superiores y aplicaciones .NET Core/Standard.
-2. **¿Cómo puedo manejar errores de impresora al utilizar Aspose.Cells?**
-   - Verifique la conectividad de la impresora, asegúrese de que la especificación del nombre de la impresora sea correcta y verifique la validez del rango de páginas en su código.
-3. **¿Puedo imprimir en un archivo PDF en lugar de en una impresora física?**
-   - Sí, configurar `ImageOrPrintOptions` para guardar la salida como PDF para su posterior distribución o con fines de archivo.
-4. **¿Qué debo hacer si encuentro problemas de licencia con Aspose.Cells?**
-   - Revise la configuración de su licencia y póngase en contacto [Soporte de Aspose](https://forum.aspose.com/c/cells/9) Si es necesario.
-5. **¿Existen limitaciones al imprimir libros de trabajo grandes?**
-   - El rendimiento puede variar según los recursos del sistema; considere dividir documentos muy grandes para un procesamiento óptimo.
+
+**¿Cuáles son los requisitos del sistema para utilizar Aspose.Cells para .NET?**  
+Compatible con versiones .NET Framework 4.6 o superiores y aplicaciones .NET Core/Standard.
+
+**¿Cómo puedo manejar errores de impresora al utilizar Aspose.Cells?**  
+Verifique la conectividad de la impresora, asegúrese de que la especificación del nombre de la impresora sea correcta y verifique la validez del rango de páginas en su código.
+
+**¿Puedo imprimir en un archivo PDF en lugar de en una impresora física?**  
+Sí, configurar `ImageOrPrintOptions` para guardar la salida como PDF para su posterior distribución o con fines de archivo.
+
+**¿Qué debo hacer si encuentro problemas de licencia con Aspose.Cells?**  
+Revise la configuración de su licencia y póngase en contacto [Soporte de Aspose](https://forum.aspose.com/c/cells/9) Si es necesario.
+
+**¿Existen limitaciones al imprimir libros de trabajo grandes?**  
+El rendimiento puede variar según los recursos del sistema; considere dividir documentos muy grandes para un procesamiento óptimo.
 
 ## Recursos
 - **Documentación**:Explora guías completas en el [Documentación de Aspose.Cells](https://reference.aspose.com/cells/net/).

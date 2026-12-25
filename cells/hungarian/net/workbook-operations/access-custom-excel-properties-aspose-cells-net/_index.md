@@ -146,20 +146,20 @@ Próbáld ki ezeket a megoldásokat, hogy lásd, hogyan tudják egyszerűsíteni
 
 ## GYIK szekció
 
-1. **Hogyan telepíthetem az Aspose.Cells for .NET-et?**
-   - Telepítse a .NET CLI-n vagy a Package Manageren keresztül a korábban leírtak szerint.
+**Hogyan telepíthetem az Aspose.Cells for .NET-et?**  
+Telepítse a .NET CLI-n vagy a Package Manageren keresztül a korábban leírtak szerint.
 
-2. **Használhatom az Aspose.Cells-t licenc nélkül?**
-   - Igen, de korlátozásokkal. A teljes funkciók eléréséhez szerezzen be próbaverziót vagy ideiglenes licencet.
+**Használhatom az Aspose.Cells-t licenc nélkül?**  
+Igen, de korlátozásokkal. A teljes funkciók eléréséhez szerezzen be próbaverziót vagy ideiglenes licencet.
 
-3. **Milyen gyakori hibák fordulnak elő a tulajdonságok elérésekor?**
-   - Gyakori problémák lehetnek a helytelen fájlelérési utak és a nem létező tulajdonságnevek. A kód futtatása előtt győződjön meg róla, hogy a beállítások megfelelőek.
+**Milyen gyakori hibák fordulnak elő a tulajdonságok elérésekor?**  
+Gyakori problémák lehetnek a helytelen fájlelérési utak és a nem létező tulajdonságnevek. A kód futtatása előtt győződjön meg róla, hogy a beállítások megfelelőek.
 
-4. **Hogyan integrálhatom az Aspose.Cells-t más rendszerekkel?**
-   - Támogatja az API-kon keresztüli integrációt, lehetővé téve az adatbázisokhoz vagy webszolgáltatásokhoz való zökkenőmentes csatlakozást.
+**Hogyan integrálhatom az Aspose.Cells-t más rendszerekkel?**  
+Támogatja az API-kon keresztüli integrációt, lehetővé téve az adatbázisokhoz vagy webszolgáltatásokhoz való zökkenőmentes csatlakozást.
 
-5. **Van-e teljesítménybeli költség, ha gyakran használjuk az egyéni tulajdonságokat?**
-   - Az egyéni tulajdonságok tömeges elérése teljesítménybeli hatással lehet; optimalizáljon egyszeri beolvasással és az eredmények gyorsítótárazásával, ahol lehetséges.
+**Van-e teljesítménybeli költség, ha gyakran használjuk az egyéni tulajdonságokat?**  
+Az egyéni tulajdonságok tömeges elérése teljesítménybeli hatással lehet; optimalizáljon egyszeri beolvasással és az eredmények gyorsítótárazásával, ahol lehetséges.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

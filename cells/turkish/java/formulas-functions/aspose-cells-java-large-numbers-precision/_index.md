@@ -126,16 +126,21 @@ Bu eğitimde, Excel dosyalarıyla çalışırken büyük sayıların kesinliğin
 Aspose.Cells'in sunduklarını keşfetmeye devam etmek için farklı özellikler ve yapılandırmalar denemeyi düşünebilirsiniz.
 
 ## SSS Bölümü
-1. **Aspose.Cells'in işleyebileceği maksimum sayı boyutu nedir?**
-   - Aspose.Cells, Java'nın sınırlarına uyduğu sürece varsayılan olarak çok büyük sayıları işler `BigDecimal` sınırlar.
-2. **Farklı sistemler arasında uyumluluğu nasıl sağlayabilirim?**
-   - Platformlar arası özelliklerden ve güncellemelerden faydalanmak için her zaman Aspose.Cells'in en son sürümünü kullanın.
-3. **Karmaşık yapıdaki HTML'i dönüştürebilir miyim?**
-   - Evet, Aspose.Cells çeşitli HTML yapılarını destekler, ancak `HtmlLoadOptions` uygun şekilde yapılandırılmıştır.
-4. **Büyük dosyaları işlerken bellek sorunlarıyla karşılaşırsam ne olur?**
-   - Java'nın yığın boyutu ayarlarını düzenleyin veya verileri daha küçük parçalar halinde işlemek için akış seçeneklerini kullanın.
-5. **Excel ve HTML dışında başka dosya formatları için destek var mı?**
-   - Evet, Aspose.Cells CSV, PDF ve daha fazlası dahil olmak üzere çok çeşitli dosya biçimlerini destekler.
+
+**Aspose.Cells'in işleyebileceği maksimum sayı boyutu nedir?**  
+Aspose.Cells, Java'nın sınırlarına uyduğu sürece varsayılan olarak çok büyük sayıları işler `BigDecimal` sınırlar.
+
+**Farklı sistemler arasında uyumluluğu nasıl sağlayabilirim?**  
+Platformlar arası özelliklerden ve güncellemelerden faydalanmak için her zaman Aspose.Cells'in en son sürümünü kullanın.
+
+**Karmaşık yapıdaki HTML'i dönüştürebilir miyim?**  
+Evet, Aspose.Cells çeşitli HTML yapılarını destekler, ancak `HtmlLoadOptions` uygun şekilde yapılandırılmıştır.
+
+**Büyük dosyaları işlerken bellek sorunlarıyla karşılaşırsam ne olur?**  
+Java'nın yığın boyutu ayarlarını düzenleyin veya verileri daha küçük parçalar halinde işlemek için akış seçeneklerini kullanın.
+
+**Excel ve HTML dışında başka dosya formatları için destek var mı?**  
+Evet, Aspose.Cells CSV, PDF ve daha fazlası dahil olmak üzere çok çeşitli dosya biçimlerini destekler.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Cells Java Referansı](https://reference.aspose.com/cells/java/)

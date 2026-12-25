@@ -147,16 +147,20 @@ Sẵn sàng thực hiện bước tiếp theo? Hãy triển khai các giải ph�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Cells dành cho .NET là gì?**
-   - Một thư viện cho phép các nhà phát triển tạo, thao tác và hiển thị bảng tính Excel theo chương trình.
-2. **Tôi có thể sử dụng Aspose.Cells với các ngôn ngữ lập trình khác không?**
-   - Có, nó hỗ trợ Java, C++, Python và nhiều ngôn ngữ khác.
-3. **Làm thế nào để tôi có được giấy phép sử dụng Aspose.Cells?**
-   - Ghé thăm [Trang mua hàng Aspose](https://purchase.aspose.com/buy) để mua giấy phép đầy đủ hoặc xin giấy phép tạm thời.
-4. **Những vấn đề thường gặp khi ẩn hàng/cột là gì?**
-   - Đảm bảo sử dụng chỉ mục và thiết lập đường dẫn tệp chính xác để tránh lỗi thời gian chạy.
-5. **Aspose.Cells có thể xử lý các tệp Excel lớn một cách hiệu quả không?**
-   - Có, nó được tối ưu hóa về hiệu suất với các tính năng như truyền phát dữ liệu đọc/ghi.
+**Aspose.Cells dành cho .NET là gì?**  
+Một thư viện cho phép các nhà phát triển tạo, thao tác và hiển thị bảng tính Excel theo chương trình.
+
+**Tôi có thể sử dụng Aspose.Cells với các ngôn ngữ lập trình khác không?**  
+Có, nó hỗ trợ Java, C++, Python và nhiều ngôn ngữ khác.
+
+**Làm thế nào để tôi có được giấy phép sử dụng Aspose.Cells?**  
+Ghé thăm [Trang mua hàng Aspose](https://purchase.aspose.com/buy) để mua giấy phép đầy đủ hoặc xin giấy phép tạm thời.
+
+**Những vấn đề thường gặp khi ẩn hàng/cột là gì?**  
+Đảm bảo sử dụng chỉ mục và thiết lập đường dẫn tệp chính xác để tránh lỗi thời gian chạy.
+
+**Aspose.Cells có thể xử lý các tệp Excel lớn một cách hiệu quả không?**  
+Có, nó được tối ưu hóa về hiệu suất với các tính năng như truyền phát dữ liệu đọc/ghi.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/cells/net/)

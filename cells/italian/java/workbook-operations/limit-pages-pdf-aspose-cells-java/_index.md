@@ -115,16 +115,20 @@ Per approfondire le tue conoscenze, esplora le funzionalità aggiuntive offerte 
 
 ## Sezione FAQ
 
-1. **Come posso iniziare a usare Aspose.Cells?**
-   - Per prima cosa scarica la libreria e integrala nel tuo progetto Java utilizzando Maven o Gradle.
-2. **Posso limitare le pagine a intervalli non sequenziali?**
-   - Sì, è possibile impostare indici di pagina specifici per raggiungere questo obiettivo.
-3. **Cosa succede se il mio PDF contiene ancora tutte le pagine?**
-   - Ricontrolla il tuo `PdfSaveOptions` configurazione per impostazioni corrette di indice e conteggio.
-4. **C'è un modo per visualizzare l'anteprima del PDF prima di salvarlo?**
-   - Potrebbero essere necessarie librerie o strumenti aggiuntivi per visualizzare le anteprime, poiché Aspose.Cells si concentra sulla creazione e sulla manipolazione dei file.
-5. **Come posso gestire i problemi di licenza con Aspose.Cells?**
-   - Utilizza la prova gratuita per il test iniziale, quindi richiedi una licenza temporanea, se necessario, prima dell'acquisto.
+**Come posso iniziare a usare Aspose.Cells?**  
+Per prima cosa scarica la libreria e integrala nel tuo progetto Java utilizzando Maven o Gradle.
+
+**Posso limitare le pagine a intervalli non sequenziali?**  
+Sì, è possibile impostare indici di pagina specifici per raggiungere questo obiettivo.
+
+**Cosa succede se il mio PDF contiene ancora tutte le pagine?**  
+Ricontrolla il tuo `PdfSaveOptions` configurazione per impostazioni corrette di indice e conteggio.
+
+**C'è un modo per visualizzare l'anteprima del PDF prima di salvarlo?**  
+Potrebbero essere necessarie librerie o strumenti aggiuntivi per visualizzare le anteprime, poiché Aspose.Cells si concentra sulla creazione e sulla manipolazione dei file.
+
+**Come posso gestire i problemi di licenza con Aspose.Cells?**  
+Utilizza la prova gratuita per il test iniziale, quindi richiedi una licenza temporanea, se necessario, prima dell'acquisto.
 
 ## Risorse
 - **Documentazione**: [Documentazione Java di Aspose.Cells](https://reference.aspose.com/cells/java/)

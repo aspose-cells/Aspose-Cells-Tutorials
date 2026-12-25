@@ -158,20 +158,20 @@ Siap menerapkan solusi ini? Mulailah dengan mencoba proyek sederhana hari ini!
 
 ## GYIK szekció
 
-1. **Bisakah saya menggunakan Aspose.Cells tanpa Java?**
-   - Tidak, panduan ini khusus untuk implementasi Java menggunakan Aspose.Cells untuk Java.
+**Bisakah saya menggunakan Aspose.Cells tanpa Java?**  
+Tidak, panduan ini khusus untuk implementasi Java menggunakan Aspose.Cells untuk Java.
 
-2. **Bagaimana cara memperbarui versi pustaka Aspose.Cells saya di Maven?**
-   - Perbarui `<version>` tag di kamu `pom.xml` file dengan nomor versi yang diinginkan.
+**Bagaimana cara memperbarui versi pustaka Aspose.Cells saya di Maven?**  
+Perbarui `<version>` tag di kamu `pom.xml` file dengan nomor versi yang diinginkan.
 
-3. **Apa saja masalah umum saat mengekspor PDF?**
-   - Pastikan semua data dihitung sebelum disimpan, dan periksa apakah semua pengaturan sesuai dengan kebutuhan ekspor Anda.
+**Apa saja masalah umum saat mengekspor PDF?**  
+Pastikan semua data dihitung sebelum disimpan, dan periksa apakah semua pengaturan sesuai dengan kebutuhan ekspor Anda.
 
-4. **Apakah ada batasan berapa banyak tabel pivot yang dapat saya sesuaikan per buku kerja?**
-   - Tidak ada batasan yang berarti, tetapi kelola sumber daya secara efisien untuk kinerja optimal.
+**Apakah ada batasan berapa banyak tabel pivot yang dapat saya sesuaikan per buku kerja?**  
+Tidak ada batasan yang berarti, tetapi kelola sumber daya secara efisien untuk kinerja optimal.
 
-5. **Bagaimana cara memecahkan masalah kesalahan kustomisasi label?**
-   - Periksa ulang metode penggantian di `GlobalizationSettings` ekstensi dan pastikan cocok dengan format yang diharapkan Aspose.Cells.
+**Bagaimana cara memecahkan masalah kesalahan kustomisasi label?**  
+Periksa ulang metode penggantian di `GlobalizationSettings` ekstensi dan pastikan cocok dengan format yang diharapkan Aspose.Cells.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

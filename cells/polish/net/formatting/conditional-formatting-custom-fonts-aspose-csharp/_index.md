@@ -152,20 +152,20 @@ Gotowy na transformację swoich umiejętności zarządzania arkuszami kalkulacyj
 
 ## Sekcja FAQ
 
-1. **Jak zainstalować Aspose.Cells dla .NET w moim projekcie?**
-   - Użyj menedżera pakietów NuGet lub interfejsu CLI, jak pokazano wcześniej.
+**Jak zainstalować Aspose.Cells dla .NET w moim projekcie?**  
+Użyj menedżera pakietów NuGet lub interfejsu CLI, jak pokazano wcześniej.
 
-2. **Czy mogę zastosować wiele stylów czcionek jednocześnie?**
-   - Tak, skonfiguruj każdą właściwość stylu, np. `IsBold`, `IsItalic` w tym samym stanie.
+**Czy mogę zastosować wiele stylów czcionek jednocześnie?**  
+Tak, skonfiguruj każdą właściwość stylu, np. `IsBold`, `IsItalic` w tym samym stanie.
 
-3. **Co zrobić, jeśli formatowanie warunkowe nie jest stosowane prawidłowo?**
-   - Sprawdź ustawienia zakresu i upewnij się, że wszystkie warunki są poprawnie zdefiniowane.
+**Co zrobić, jeśli formatowanie warunkowe nie jest stosowane prawidłowo?**  
+Sprawdź ustawienia zakresu i upewnij się, że wszystkie warunki są poprawnie zdefiniowane.
 
-4. **Czy istnieją jakieś ograniczenia w stosowaniu Aspose.Cells dla .NET z plikami Excel?**
-   - Mimo że jest to potężne narzędzie, należy pamiętać o ograniczeniach rozmiaru plików i wykorzystaniu pamięci.
+**Czy istnieją jakieś ograniczenia w stosowaniu Aspose.Cells dla .NET z plikami Excel?**  
+Mimo że jest to potężne narzędzie, należy pamiętać o ograniczeniach rozmiaru plików i wykorzystaniu pamięci.
 
-5. **Jak mogę dowiedzieć się więcej o innych opcjach formatowania w Aspose.Cells?**
-   - Odwiedź [oficjalna dokumentacja](https://reference.aspose.com/cells/net/) aby uzyskać kompleksowe przewodniki i przykłady.
+**Jak mogę dowiedzieć się więcej o innych opcjach formatowania w Aspose.Cells?**  
+Odwiedź [oficjalna dokumentacja](https://reference.aspose.com/cells/net/) aby uzyskać kompleksowe przewodniki i przykłady.
 
 ## Zasoby
 

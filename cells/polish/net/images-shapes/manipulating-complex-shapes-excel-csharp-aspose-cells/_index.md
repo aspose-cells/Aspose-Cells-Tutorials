@@ -142,16 +142,21 @@ Opanowałeś już dostęp do kształtów nieprymitywnych za pomocą Aspose.Cells
 Gotowy na głębsze zanurzenie? Spróbuj wdrożyć te rozwiązania w swoich projektach już dziś!
 
 ## Sekcja FAQ
-1. **Co to jest kształt nieprymitywny w programie Excel?**
-   - Kształty nieprymitywne to złożone elementy graficzne wykraczające poza podstawowe formy geometryczne, umożliwiające tworzenie skomplikowanych projektów.
-2. **Jak obsługiwać duże pliki Excela zawierające wiele kształtów za pomocą Aspose.Cells?**
-   - Zoptymalizuj, przetwarzając kształty w partiach i wykorzystując funkcje buforowania Aspose.
-3. **Czy kształty nieprymitywne można edytować po uzyskaniu do nich dostępu za pośrednictwem Aspose.Cells?**
-   - Tak, możesz modyfikować właściwości, takie jak rozmiar i położenie, po uzyskaniu do nich dostępu.
-4. **Co powinienem zrobić, jeśli mój kształt nie jest rozpoznawany jako nieprymitywny?**
-   - Sprawdź typ kształtu za pomocą `AutoShapeType` i upewnij się, że jest on poprawnie zdefiniowany w programie Excel.
-5. **Czy istnieją jakieś ograniczenia w dostępie do kształtów za pomocą Aspose.Cells?**
-   - Mimo że Aspose.Cells jest narzędziem kompleksowym, może mieć ograniczone wsparcie dla bardzo złożonych lub niestandardowych grafik tworzonych poza standardowymi narzędziami.
+
+**Co to jest kształt nieprymitywny w programie Excel?**  
+Kształty nieprymitywne to złożone elementy graficzne wykraczające poza podstawowe formy geometryczne, umożliwiające tworzenie skomplikowanych projektów.
+
+**Jak obsługiwać duże pliki Excela zawierające wiele kształtów za pomocą Aspose.Cells?**  
+Zoptymalizuj, przetwarzając kształty w partiach i wykorzystując funkcje buforowania Aspose.
+
+**Czy kształty nieprymitywne można edytować po uzyskaniu do nich dostępu za pośrednictwem Aspose.Cells?**  
+Tak, możesz modyfikować właściwości, takie jak rozmiar i położenie, po uzyskaniu do nich dostępu.
+
+**Co powinienem zrobić, jeśli mój kształt nie jest rozpoznawany jako nieprymitywny?**  
+Sprawdź typ kształtu za pomocą `AutoShapeType` i upewnij się, że jest on poprawnie zdefiniowany w programie Excel.
+
+**Czy istnieją jakieś ograniczenia w dostępie do kształtów za pomocą Aspose.Cells?**  
+Mimo że Aspose.Cells jest narzędziem kompleksowym, może mieć ograniczone wsparcie dla bardzo złożonych lub niestandardowych grafik tworzonych poza standardowymi narzędziami.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/)

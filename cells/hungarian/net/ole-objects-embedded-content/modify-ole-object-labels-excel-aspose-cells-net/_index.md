@@ -112,20 +112,21 @@ Nagy fájlokkal vagy számos OLE objektummal végzett munka esetén:
 Most már megtanultad, hogyan érheted el és módosíthatod az OLE objektumok címkéit az Aspose.Cells for .NET segítségével. Ez a képesség jelentősen javíthatja az Excel fájlok automatizálásának és egyszerűsítésének képességét az alkalmazásaidban. További információkért érdemes lehet megfontolni az Aspose.Cells által kínált egyéb funkciókat, például a diagramkezelést vagy az adatimportálási/exportálási funkciókat.
 
 ## GYIK szekció
-1. **Mi az OLE objektum az Excelben?**
-   Az OLE (Object Linking and Embedding) objektum lehetővé teszi fájlok beágyazását különböző alkalmazásokból Excel-táblázatokba.
 
-2. **Módosíthatok több OLE objektumot egyszerre az Aspose.Cells segítségével?**
-   Igen, végigmehetsz a `OleObjects` gyűjtemény, hogy minden objektumot egyenként elérhessen és módosíthasson.
+**Mi az OLE objektum az Excelben?**  
+Az OLE (Object Linking and Embedding) objektum lehetővé teszi fájlok beágyazását különböző alkalmazásokból Excel-táblázatokba.
 
-3. **Van-e korlátozás az Aspose.Cells használatával egy Excel-fájlban kezelhető OLE-objektumok számára?**
-   Bár az Aspose.Cells hatékonyan kezeli a nagy fájlokat, a teljesítménye a rendszer erőforrásaitól függően változhat.
+**Módosíthatok több OLE objektumot egyszerre az Aspose.Cells segítségével?**  
+Igen, végigmehetsz a `OleObjects` gyűjtemény, hogy minden objektumot egyenként elérhessen és módosíthasson.
 
-4. **Hogyan kezeljem a hibákat OLE objektumok elérésekor?**
-   Implementáljon try-catch blokkokat a fájlkezelés során esetlegesen előforduló kivételek szabályos kezeléséhez.
+**Van-e korlátozás az Aspose.Cells használatával egy Excel-fájlban kezelhető OLE-objektumok számára?**  
+Bár az Aspose.Cells hatékonyan kezeli a nagy fájlokat, a teljesítménye a rendszer erőforrásaitól függően változhat.
 
-5. **Használhatom az Aspose.Cells for .NET-et nem .NET környezetben?**
-   Bár elsősorban .NET-re tervezték, az Aspose a könyvtárainak más környezetekhez, például Java és C++ környezetekhez is kínál verzióit.
+**Hogyan kezeljem a hibákat OLE objektumok elérésekor?**  
+Implementáljon try-catch blokkokat a fájlkezelés során esetlegesen előforduló kivételek szabályos kezeléséhez.
+
+**Használhatom az Aspose.Cells for .NET-et nem .NET környezetben?**  
+Bár elsősorban .NET-re tervezték, az Aspose a könyvtárainak más környezetekhez, például Java és C++ környezetekhez is kínál verzióit.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

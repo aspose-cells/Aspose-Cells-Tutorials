@@ -183,20 +183,20 @@ In questo tutorial, hai imparato come utilizzare Aspose.Cells per Java per migli
 
 ## Sezione FAQ (H2)
 
-1. **Come faccio a installare Aspose.Cells per Java?** 
-   Per aggiungerlo come dipendenza, seguire le istruzioni Maven o Gradle fornite nella sezione di configurazione.
+**Come faccio a installare Aspose.Cells per Java?**  
+Per aggiungerlo come dipendenza, seguire le istruzioni Maven o Gradle fornite nella sezione di configurazione.
 
-2. **Posso utilizzare Aspose.Cells senza acquistare subito una licenza?**
-   Sì, puoi scaricare una versione di prova gratuita e ottenere una licenza temporanea dal sito web di Aspose.
+**Posso utilizzare Aspose.Cells senza acquistare subito una licenza?**  
+Sì, puoi scaricare una versione di prova gratuita e ottenere una licenza temporanea dal sito web di Aspose.
 
-3. **Quali sono alcuni problemi comuni quando si impostano i titoli dei grafici?**
-   Assicurati che l'intervallo di dati sia specificato correttamente e che l'oggetto grafico sia correttamente istanziato.
+**Quali sono alcuni problemi comuni quando si impostano i titoli dei grafici?**  
+Assicurati che l'intervallo di dati sia specificato correttamente e che l'oggetto grafico sia correttamente istanziato.
 
-4. **Come posso personalizzare i titoli degli assi nei miei grafici?**
-   Utilizzo `getCategoryAxis()` E `getValueAxis()` metodi per accedere e impostare i titoli per entrambi gli assi.
+**Come posso personalizzare i titoli degli assi nei miei grafici?**  
+Utilizzo `getCategoryAxis()` E `getValueAxis()` metodi per accedere e impostare i titoli per entrambi gli assi.
 
-5. **È possibile modificare dinamicamente i colori delle serie in base alle condizioni?**
-   Sì, puoi usare la logica condizionale all'interno del codice Java per impostare i colori delle serie a livello di programmazione.
+**È possibile modificare dinamicamente i colori delle serie in base alle condizioni?**  
+Sì, puoi usare la logica condizionale all'interno del codice Java per impostare i colori delle serie a livello di programmazione.
 
 ## Risorse
 - **Documentazione**: [API Java Aspose.Cells](https://reference.aspose.com/cells/java/)

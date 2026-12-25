@@ -108,16 +108,21 @@ Bu eğitim size Excel tablolarını biçimlendirmek ve bunları özel CSS ile HT
 - Grafikler veya pivot tablolar gibi diğer işlevleri keşfedin.
 
 ## SSS Bölümü
-1. **Birden fazla hücre için tablo stillerini nasıl değiştirebilirim?**
-   - İstenilen hücre aralığı üzerinde yineleme yapmak ve stilleri programlı olarak uygulamak için bir döngü kullanın.
-2. **Lisans satın almadan Aspose.Cells'i kullanabilir miyim?**
-   - Evet, geçici deneme lisansıyla özelliklerini deneyebilirsiniz.
-3. **Aspose.Cells tarafından dönüştürme için hangi dosya biçimleri destekleniyor?**
-   - XLSX, XLS ve CSV gibi Excel formatlarını destekler.
-4. **Aspose.Cells'te büyük veri kümelerini nasıl verimli bir şekilde işlerim?**
-   - Bellek yönetim tekniklerini kullanın ve veri işleme mantığını optimize edin.
-5. **Aspose.Cells hakkında daha fazla kaynağı nerede bulabilirim?**
-   - Ziyaret edin [Aspose belgeleri](https://reference.aspose.com/cells/net/) Kapsamlı kılavuzlar ve örnekler için.
+
+**Birden fazla hücre için tablo stillerini nasıl değiştirebilirim?**  
+İstenilen hücre aralığı üzerinde yineleme yapmak ve stilleri programlı olarak uygulamak için bir döngü kullanın.
+
+**Lisans satın almadan Aspose.Cells'i kullanabilir miyim?**  
+Evet, geçici deneme lisansıyla özelliklerini deneyebilirsiniz.
+
+**Aspose.Cells tarafından dönüştürme için hangi dosya biçimleri destekleniyor?**  
+XLSX, XLS ve CSV gibi Excel formatlarını destekler.
+
+**Aspose.Cells'te büyük veri kümelerini nasıl verimli bir şekilde işlerim?**  
+Bellek yönetim tekniklerini kullanın ve veri işleme mantığını optimize edin.
+
+**Aspose.Cells hakkında daha fazla kaynağı nerede bulabilirim?**  
+Ziyaret edin [Aspose belgeleri](https://reference.aspose.com/cells/net/) Kapsamlı kılavuzlar ve örnekler için.
 
 ## Kaynaklar
 - Belgeler: [Aspose.Cells .NET Başvurusu](https://reference.aspose.com/cells/net/)

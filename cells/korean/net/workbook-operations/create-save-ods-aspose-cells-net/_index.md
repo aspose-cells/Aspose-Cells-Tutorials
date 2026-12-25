@@ -166,20 +166,20 @@ Aspose.Cells를 사용할 때 성능을 최적화하려면 다음 사항을 고�
 
 ## FAQ 섹션
 
-1. **ODS란 무엇인가요?**
-   - ODS(OpenDocument Spreadsheet)는 스프레드시트 애플리케이션, 특히 LibreOffice와 OpenOffice 기반 애플리케이션에서 사용되는 개방형 XML 파일 형식입니다.
+**ODS란 무엇인가요?**  
+ODS(OpenDocument Spreadsheet)는 스프레드시트 애플리케이션, 특히 LibreOffice와 OpenOffice 기반 애플리케이션에서 사용되는 개방형 XML 파일 형식입니다.
 
-2. **.NET용 Aspose.Cells를 어떻게 설치하나요?**
-   - 이 튜토리얼에서 보여준 대로 NuGet 패키지 관리자나 .NET CLI를 사용하세요.
+**.NET용 Aspose.Cells를 어떻게 설치하나요?**  
+이 튜토리얼에서 보여준 대로 NuGet 패키지 관리자나 .NET CLI를 사용하세요.
 
-3. **ODF 사양은 무엇인가요?**
-   - ODF(OpenDocument Format)는 스프레드시트, 텍스트 문서, 프레젠테이션을 포함한 문서 파일에 대한 표준입니다.
+**ODF 사양은 무엇인가요?**  
+ODF(OpenDocument Format)는 스프레드시트, 텍스트 문서, 프레젠테이션을 포함한 문서 파일에 대한 표준입니다.
 
-4. **Aspose.Cells를 다른 스프레드시트 형식과 함께 사용할 수 있나요?**
-   - 네, Aspose.Cells는 XLSX, CSV, PDF 등 다양한 형식을 지원합니다.
+**Aspose.Cells를 다른 스프레드시트 형식과 함께 사용할 수 있나요?**  
+네, Aspose.Cells는 XLSX, CSV, PDF 등 다양한 형식을 지원합니다.
 
-5. **ODS 파일이 올바르게 저장되지 않으면 어떻게 되나요?**
-   - 디렉터리 경로가 올바르고 필요한 쓰기 권한이 있는지 확인하세요. 코드에 예외가 있는지 확인하세요.
+**ODS 파일이 올바르게 저장되지 않으면 어떻게 되나요?**  
+디렉터리 경로가 올바르고 필요한 쓰기 권한이 있는지 확인하세요. 코드에 예외가 있는지 확인하세요.
 
 ## 자원
 

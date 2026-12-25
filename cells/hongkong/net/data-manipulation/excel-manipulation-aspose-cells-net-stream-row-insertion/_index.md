@@ -183,16 +183,20 @@ workbook.Save("YOUR_OUTPUT_DIRECTORY/InsertingARowWithFormatting.out.xls");
 
 ## 常見問題部分
 
-1. **什麼是 Aspose.Cells？**
-   - .NET 應用程式中用於 Excel 檔案操作的強大程式庫，可輕鬆實現複雜的操作。
-2. **如何開始使用 Aspose.Cells？**
-   - 透過 NuGet 安裝並按照我們詳細的設定指南進行操作。
-3. **我可以免費使用 Aspose.Cells 嗎？**
-   - 是的，有試用版。要獲得完全存取權限，請考慮購買或取得臨時許可證。
-4. **使用 Aspose.Cells 的主要好處是什麼？**
-   - 它提供全面的 Excel 操作功能，具有高效能和可靠性。
-5. **文件格式方面有什麼限制嗎？**
-   - 支援多種 Excel 格式，包括 XLS、XLSX 和 CSV 等。
+**什麼是 Aspose.Cells？**  
+.NET 應用程式中用於 Excel 檔案操作的強大程式庫，可輕鬆實現複雜的操作。
+
+**如何開始使用 Aspose.Cells？**  
+透過 NuGet 安裝並按照我們詳細的設定指南進行操作。
+
+**我可以免費使用 Aspose.Cells 嗎？**  
+是的，有試用版。要獲得完全存取權限，請考慮購買或取得臨時許可證。
+
+**使用 Aspose.Cells 的主要好處是什麼？**  
+它提供全面的 Excel 操作功能，具有高效能和可靠性。
+
+**文件格式方面有什麼限制嗎？**  
+支援多種 Excel 格式，包括 XLS、XLSX 和 CSV 等。
 
 ## 資源
 

@@ -131,20 +131,20 @@ Pronto para começar? Experimente implementar esta solução no seu próximo pro
 
 ## Seção de perguntas frequentes
 
-1. **Para que é usado o Aspose.Cells for .NET?** 
-   Aspose.Cells para .NET é uma biblioteca projetada para manipulação de arquivos do Excel, incluindo leitura, gravação e modificação de planilhas programaticamente.
+**Para que é usado o Aspose.Cells for .NET?**  
+Aspose.Cells para .NET é uma biblioteca projetada para manipulação de arquivos do Excel, incluindo leitura, gravação e modificação de planilhas programaticamente.
 
-2. **Como posso verificar se uma pasta de trabalho inteira está protegida por senha?**
-   Você pode usar `Workbook.Settings.Password` para verificar se a própria pasta de trabalho tem uma senha definida.
+**Como posso verificar se uma pasta de trabalho inteira está protegida por senha?**  
+Você pode usar `Workbook.Settings.Password` para verificar se a própria pasta de trabalho tem uma senha definida.
 
-3. **O Aspose.Cells pode manipular arquivos grandes do Excel com eficiência?**
-   Sim, ele suporta manipulação de arquivos grandes com técnicas de desempenho otimizadas.
+**O Aspose.Cells pode manipular arquivos grandes do Excel com eficiência?**  
+Sim, ele suporta manipulação de arquivos grandes com técnicas de desempenho otimizadas.
 
-4. **Há suporte para diferentes versões do .NET?**
-   Aspose.Cells é compatível com vários frameworks .NET, incluindo .NET Core e .NET Framework.
+**Há suporte para diferentes versões do .NET?**  
+Aspose.Cells é compatível com vários frameworks .NET, incluindo .NET Core e .NET Framework.
 
-5. **Onde posso encontrar mais exemplos de uso do Aspose.Cells?**
-   Visite o [Documentação Aspose](https://reference.aspose.com/cells/net/) para explorar mais casos de uso e recursos.
+**Onde posso encontrar mais exemplos de uso do Aspose.Cells?**  
+Visite o [Documentação Aspose](https://reference.aspose.com/cells/net/) para explorar mais casos de uso e recursos.
 
 ## Recursos
 - **Documentação**: [Documentação do Aspose.Cells para .NET](https://reference.aspose.com/cells/net/)

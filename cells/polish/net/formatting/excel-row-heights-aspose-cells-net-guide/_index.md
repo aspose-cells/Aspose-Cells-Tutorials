@@ -146,16 +146,20 @@ Teraz widziałeś, jak używać Aspose.Cells .NET do ustawiania wysokości wiers
 
 ## Sekcja FAQ
 
-1. **Czy mogę ustawić różne wysokości dla poszczególnych wierszy, używając Aspose.Cells?**
-   - Tak, użyj `SetRowHeight()` metoda indywidualnej regulacji wierszy.
-2. **Czy korzystanie z Aspose.Cells dla .NET w aplikacjach komercyjnych wiąże się z jakimiś kosztami?**
-   - Do użytku komercyjnego po zakończeniu okresu próbnego wymagana jest licencja.
-3. **Jakie formaty plików obsługuje Aspose.Cells?**
-   - Obsługuje różne formaty Excela, w tym XLS i XLSX.
-4. **Jak rozwiązywać problemy z Aspose.Cells?**
-   - Aby poznać typowe problemy i rozwiązania, przejrzyj oficjalną dokumentację i fora.
-5. **Czy Aspose.Cells może działać w trybie offline?**
-   - Tak, po zainstalowaniu nie musisz mieć połączenia z Internetem, żeby korzystać z jego funkcji.
+**Czy mogę ustawić różne wysokości dla poszczególnych wierszy, używając Aspose.Cells?**  
+Tak, użyj `SetRowHeight()` metoda indywidualnej regulacji wierszy.
+
+**Czy korzystanie z Aspose.Cells dla .NET w aplikacjach komercyjnych wiąże się z jakimiś kosztami?**  
+Do użytku komercyjnego po zakończeniu okresu próbnego wymagana jest licencja.
+
+**Jakie formaty plików obsługuje Aspose.Cells?**  
+Obsługuje różne formaty Excela, w tym XLS i XLSX.
+
+**Jak rozwiązywać problemy z Aspose.Cells?**  
+Aby poznać typowe problemy i rozwiązania, przejrzyj oficjalną dokumentację i fora.
+
+**Czy Aspose.Cells może działać w trybie offline?**  
+Tak, po zainstalowaniu nie musisz mieć połączenia z Internetem, żeby korzystać z jego funkcji.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/)

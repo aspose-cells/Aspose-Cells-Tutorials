@@ -138,16 +138,20 @@ Explore more features of Aspose.Cells to further enhance your projects. Experime
 
 ## FAQ Section
 
-1. **How do I handle large TSV files efficiently?**
-   - Use streaming techniques provided by Aspose.Cells to process data incrementally.
-2. **Can I convert TSV files to another format using Aspose.Cells?**
-   - Yes, you can easily export your Workbook into various formats like XLSX or CSV.
-3. **What are the limitations of a free trial license?**
-   - Evaluation warnings may appear in documents created with a free trial license.
-4. **Is Aspose.Cells Java suitable for real-time data processing?**
-   - While it excels at batch processing, consider additional optimizations for real-time applications.
-5. **How do I resolve file format errors when opening TSV files?**
-   - Ensure the LoadOptions are set correctly to match your file's format.
+**How do I handle large TSV files efficiently?**  
+Use streaming techniques provided by Aspose.Cells to process data incrementally.
+
+**Can I convert TSV files to another format using Aspose.Cells?**  
+Yes, you can easily export your Workbook into various formats like XLSX or CSV.
+
+**What are the limitations of a free trial license?**  
+Evaluation warnings may appear in documents created with a free trial license.
+
+**Is Aspose.Cells Java suitable for real-time data processing?**  
+While it excels at batch processing, consider additional optimizations for real-time applications.
+
+**How do I resolve file format errors when opening TSV files?**  
+Ensure the LoadOptions are set correctly to match your file's format.
 
 ## Resources
 - [Aspose.Cells Documentation](https://reference.aspose.com/cells/java/)

@@ -141,16 +141,20 @@ Langkah selanjutnya dapat mencakup penjelajahan fitur lain seperti integrasi bag
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells?**
-   - Pustaka yang canggih untuk mengelola dokumen Excel dalam aplikasi Java.
-2. **Bagaimana cara menampilkan sel kosong sebagai "N/A"?**
-   - Használat `setDisplayNullString(true)` és `setNullString("N/A")`.
-3. **Használhatom az Aspose.Cells-t licenc nélkül?**
-   - Ya, tetapi ada batasannya. Pertimbangkan lisensi sementara atau penuh untuk fitur yang diperluas.
-4. **Hol kaphatok támogatást, ha problémákba ütközöm?**
-   - Látogassa meg a [Aspose Fórum](https://forum.aspose.com/c/cells/9) a közösségi és hivatalos támogatásért.
-5. **Az Aspose.Cells kompatibilis az összes Excel verzióval?**
-   - Ya, ini mendukung berbagai format Excel termasuk .xls dan .xlsx.
+**Mi az Aspose.Cells?**  
+Pustaka yang canggih untuk mengelola dokumen Excel dalam aplikasi Java.
+
+**Bagaimana cara menampilkan sel kosong sebagai "N/A"?**  
+Használat `setDisplayNullString(true)` és `setNullString("N/A")`.
+
+**Használhatom az Aspose.Cells-t licenc nélkül?**  
+Ya, tetapi ada batasannya. Pertimbangkan lisensi sementara atau penuh untuk fitur yang diperluas.
+
+**Hol kaphatok támogatást, ha problémákba ütközöm?**  
+Látogassa meg a [Aspose Fórum](https://forum.aspose.com/c/cells/9) a közösségi és hivatalos támogatásért.
+
+**Az Aspose.Cells kompatibilis az összes Excel verzióval?**  
+Ya, ini mendukung berbagai format Excel termasuk .xls dan .xlsx.
 
 ## Erőforrás
 

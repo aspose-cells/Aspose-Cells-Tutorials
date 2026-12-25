@@ -161,20 +161,20 @@ Experimente integrando estas técnicas en sus proyectos o explore más funciones
 
 ## Sección de preguntas frecuentes
 
-1. **¿Puedo agregar varios cuadros de texto?**
-   - Sí, usar `sheet.TextBoxes.Add()` repetidamente con diferentes posiciones y nombres.
-   
-2. **¿Cómo cambio las propiedades del cuadro de texto?**
-   - Acceda al cuadro de texto a través del índice o nombre y modifique propiedades como `.Text`, `.Width`, `.Height`.
-   
-3. **¿Existe un límite en la cantidad de cuadros de texto que puedo agregar?**
-   - En la práctica, está limitado por los recursos del sistema y consideraciones de rendimiento.
+**¿Puedo agregar varios cuadros de texto?**  
+Sí, usar `sheet.TextBoxes.Add()` repetidamente con diferentes posiciones y nombres.
 
-4. **¿Qué pasa si no se encuentra el cuadro de texto con mi nombre?**
-   - Asegúrese de que el nombre esté correctamente escrito y configurado antes de intentar acceder a él.
+**¿Cómo cambio las propiedades del cuadro de texto?**  
+Acceda al cuadro de texto a través del índice o nombre y modifique propiedades como `.Text`, `.Width`, `.Height`.
 
-5. **¿Puedo usar esto en una aplicación web?**
-   - Sí, Aspose.Cells para .NET se puede integrar en aplicaciones del lado del servidor para la generación dinámica de archivos Excel.
+**¿Existe un límite en la cantidad de cuadros de texto que puedo agregar?**  
+En la práctica, está limitado por los recursos del sistema y consideraciones de rendimiento.
+
+**¿Qué pasa si no se encuentra el cuadro de texto con mi nombre?**  
+Asegúrese de que el nombre esté correctamente escrito y configurado antes de intentar acceder a él.
+
+**¿Puedo usar esto en una aplicación web?**  
+Sí, Aspose.Cells para .NET se puede integrar en aplicaciones del lado del servidor para la generación dinámica de archivos Excel.
 
 ## Recursos
 

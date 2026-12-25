@@ -136,16 +136,21 @@ Je hebt nu geleerd hoe je een Excel-werkmap kunt maken, aanpassen en opslaan met
 Om uw vaardigheden verder te verbeteren, kunt u de extra functies van Aspose.Cells verkennen, zoals het maken van diagrammen, het importeren/exporteren van gegevens en geavanceerde opmaakopties.
 
 ## FAQ-sectie
-1. **Hoe kan ik meerdere labels toevoegen?**
-   - Gebruik een lus om elk label afzonderlijk te maken en configureren.
-2. **Kan ik de werkmapindeling wijzigen (bijvoorbeeld XLSX)?**
-   - Ja, geef het gewenste formaat op in de opslagmethode zoals `workbook.Save(OutputDir + "/book1.xlsx");`.
-3. **Wat moet ik doen als mijn werkmap niet correct is opgeslagen?**
-   - Controleer de bestandsrechten en zorg dat de paden correct zijn.
-4. **Hoe ga ik om met fouten tijdens het maken van een werkmap?**
-   - Implementeer try-catch-blokken om uitzonderingen op een elegante manier te beheren.
-5. **Is Aspose.Cells beschikbaar voor andere talen dan C#?**
-   - Ja, meerdere .NET-compatibele talen worden ondersteund.
+
+**Hoe kan ik meerdere labels toevoegen?**  
+Gebruik een lus om elk label afzonderlijk te maken en configureren.
+
+**Kan ik de werkmapindeling wijzigen (bijvoorbeeld XLSX)?**  
+Ja, geef het gewenste formaat op in de opslagmethode zoals `workbook.Save(OutputDir + "/book1.xlsx");`.
+
+**Wat moet ik doen als mijn werkmap niet correct is opgeslagen?**  
+Controleer de bestandsrechten en zorg dat de paden correct zijn.
+
+**Hoe ga ik om met fouten tijdens het maken van een werkmap?**  
+Implementeer try-catch-blokken om uitzonderingen op een elegante manier te beheren.
+
+**Is Aspose.Cells beschikbaar voor andere talen dan C#?**  
+Ja, meerdere .NET-compatibele talen worden ondersteund.
 
 ## Bronnen
 - [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/)

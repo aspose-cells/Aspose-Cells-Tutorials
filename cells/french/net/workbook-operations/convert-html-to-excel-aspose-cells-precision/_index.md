@@ -173,16 +173,21 @@ Dans ce tutoriel, vous avez appris à convertir du contenu HTML en un classeur E
 **Prêt à passer à l’étape suivante ?** Mettez en œuvre ces techniques dans vos projets dès aujourd’hui !
 
 ## Section FAQ
-1. **Comment conserver la précision des nombres lors de la conversion de HTML en Excel ?**
-   - Utiliser `HtmlLoadOptions` avec `KeepPrecision = true`.
-2. **Aspose.Cells peut-il gérer efficacement les fichiers HTML volumineux ?**
-   - Oui, il est optimisé pour les performances et peut traiter de grands ensembles de données.
-3. **Ai-je besoin d’une licence pour bénéficier de toutes les fonctionnalités ?**
-   - Une licence temporaire ou achetée débloque toutes les fonctionnalités sans limitations.
-4. **Cette solution est-elle compatible avec les projets .NET Core ?**
-   - Absolument, Aspose.Cells prend en charge à la fois .NET Framework et .NET Core.
-5. **Quels sont les problèmes courants lors de la conversion ?**
-   - Assurez-vous que votre code HTML est bien formé ; sinon, pensez à le prétraiter avant la conversion.
+
+**Comment conserver la précision des nombres lors de la conversion de HTML en Excel ?**  
+Utiliser `HtmlLoadOptions` avec `KeepPrecision = true`.
+
+**Aspose.Cells peut-il gérer efficacement les fichiers HTML volumineux ?**  
+Oui, il est optimisé pour les performances et peut traiter de grands ensembles de données.
+
+**Ai-je besoin d’une licence pour bénéficier de toutes les fonctionnalités ?**  
+Une licence temporaire ou achetée débloque toutes les fonctionnalités sans limitations.
+
+**Cette solution est-elle compatible avec les projets .NET Core ?**  
+Absolument, Aspose.Cells prend en charge à la fois .NET Framework et .NET Core.
+
+**Quels sont les problèmes courants lors de la conversion ?**  
+Assurez-vous que votre code HTML est bien formé ; sinon, pensez à le prétraiter avant la conversion.
 
 ## Ressources
 - [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/)

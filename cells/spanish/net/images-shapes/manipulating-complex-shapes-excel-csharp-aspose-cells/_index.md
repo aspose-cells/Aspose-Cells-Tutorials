@@ -142,16 +142,21 @@ Ya domina el acceso a formas no primitivas con Aspose.Cells para .NET. Al integr
 ¿Listo para profundizar? ¡Intenta implementar estas soluciones en tus proyectos hoy mismo!
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es una forma no primitiva en Excel?**
-   - Las formas no primitivas son gráficos complejos que van más allá de las formas geométricas básicas, lo que permite diseños intrincados.
-2. **¿Cómo manejo archivos grandes de Excel con muchas formas usando Aspose.Cells?**
-   - Optimice procesando formas en lotes y aprovechando las funciones de almacenamiento en caché de Aspose.
-3. **¿Es posible editar formas no primitivas después de acceder a ellas a través de Aspose.Cells?**
-   - Sí, puedes modificar propiedades como el tamaño y la posición una vez que se accede a ellas.
-4. **¿Qué debo hacer si mi forma no es reconocida como no primitiva?**
-   - Verifique el tipo de forma usando `AutoShapeType` y asegúrese de que esté correctamente definido en Excel.
-5. **¿Existen alguna limitación al acceder a formas con Aspose.Cells?**
-   - Si bien es completo, Aspose.Cells puede tener un soporte limitado para gráficos muy complejos o personalizados creados fuera de las herramientas estándar.
+
+**¿Qué es una forma no primitiva en Excel?**  
+Las formas no primitivas son gráficos complejos que van más allá de las formas geométricas básicas, lo que permite diseños intrincados.
+
+**¿Cómo manejo archivos grandes de Excel con muchas formas usando Aspose.Cells?**  
+Optimice procesando formas en lotes y aprovechando las funciones de almacenamiento en caché de Aspose.
+
+**¿Es posible editar formas no primitivas después de acceder a ellas a través de Aspose.Cells?**  
+Sí, puedes modificar propiedades como el tamaño y la posición una vez que se accede a ellas.
+
+**¿Qué debo hacer si mi forma no es reconocida como no primitiva?**  
+Verifique el tipo de forma usando `AutoShapeType` y asegúrese de que esté correctamente definido en Excel.
+
+**¿Existen alguna limitación al acceder a formas con Aspose.Cells?**  
+Si bien es completo, Aspose.Cells puede tener un soporte limitado para gráficos muy complejos o personalizados creados fuera de las herramientas estándar.
 
 ## Recursos
 - [Documentación de Aspose.Cells](https://reference.aspose.com/cells/net/)

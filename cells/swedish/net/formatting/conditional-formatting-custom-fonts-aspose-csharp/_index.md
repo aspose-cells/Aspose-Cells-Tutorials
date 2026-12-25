@@ -152,20 +152,20 @@ Redo att förbättra dina kunskaper i kalkylbladshantering? Börja implementera 
 
 ## FAQ-sektion
 
-1. **Hur installerar jag Aspose.Cells för .NET i mitt projekt?**
-   - Använd NuGet-pakethanteraren eller CLI som visats tidigare.
+**Hur installerar jag Aspose.Cells för .NET i mitt projekt?**  
+Använd NuGet-pakethanteraren eller CLI som visats tidigare.
 
-2. **Kan jag använda flera teckensnitt samtidigt?**
-   - Ja, konfigurera varje stilegenskap som `IsBold`, `IsItalic` inom samma tillstånd.
+**Kan jag använda flera teckensnitt samtidigt?**  
+Ja, konfigurera varje stilegenskap som `IsBold`, `IsItalic` inom samma tillstånd.
 
-3. **Vad händer om min villkorsstyrda formatering inte tillämpas korrekt?**
-   - Kontrollera dina intervallinställningar och se till att alla villkor är korrekt definierade.
+**Vad händer om min villkorsstyrda formatering inte tillämpas korrekt?**  
+Kontrollera dina intervallinställningar och se till att alla villkor är korrekt definierade.
 
-4. **Finns det några begränsningar för att använda Aspose.Cells för .NET med Excel-filer?**
-   - Även om det är kraftfullt, var medveten om filstorleksbegränsningar och minnesanvändning.
+**Finns det några begränsningar för att använda Aspose.Cells för .NET med Excel-filer?**  
+Även om det är kraftfullt, var medveten om filstorleksbegränsningar och minnesanvändning.
 
-5. **Hur kan jag lära mig mer om andra formateringsalternativ i Aspose.Cells?**
-   - Besök [officiell dokumentation](https://reference.aspose.com/cells/net/) för omfattande guider och exempel.
+**Hur kan jag lära mig mer om andra formateringsalternativ i Aspose.Cells?**  
+Besök [officiell dokumentation](https://reference.aspose.com/cells/net/) för omfattande guider och exempel.
 
 ## Resurser
 

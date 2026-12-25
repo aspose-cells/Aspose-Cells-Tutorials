@@ -176,17 +176,17 @@ Prêt à mettre en pratique ce que vous avez appris ? Essayez d'appliquer cette
 
 ## Section FAQ
 
-1. **Qu'est-ce que la conformité PDF/A ?**
-   - La conformité PDF/A garantit que les documents répondent aux normes de conservation à long terme, ce qui les rend adaptés à l'archivage.
+**Qu'est-ce que la conformité PDF/A ?**  
+La conformité PDF/A garantit que les documents répondent aux normes de conservation à long terme, ce qui les rend adaptés à l'archivage.
 
-2. **Puis-je convertir plusieurs fichiers Excel à la fois en utilisant Aspose.Cells ?**
-   - Oui, vous pouvez parcourir un répertoire de fichiers Excel et appliquer une logique de conversion similaire à chacun d’eux.
+**Puis-je convertir plusieurs fichiers Excel à la fois en utilisant Aspose.Cells ?**  
+Oui, vous pouvez parcourir un répertoire de fichiers Excel et appliquer une logique de conversion similaire à chacun d’eux.
 
-3. **Quels sont les problèmes courants lors de l’enregistrement de PDF avec Aspose.Cells ?**
-   - Les problèmes courants incluent des chemins de fichiers incorrects ou des options d'enregistrement mal configurées entraînant des erreurs lors de la conversion.
+**Quels sont les problèmes courants lors de l’enregistrement de PDF avec Aspose.Cells ?**  
+Les problèmes courants incluent des chemins de fichiers incorrects ou des options d'enregistrement mal configurées entraînant des erreurs lors de la conversion.
 
-4. **Comment gérer de grands ensembles de données dans Excel à l’aide d’Aspose.Cells ?**
-   - Utilisez les API de streaming et optimisez les paramètres de mémoire pour de meilleures performances.
+**Comment gérer de grands ensembles de données dans Excel à l’aide d’Aspose.Cells ?**  
+Utilisez les API de streaming et optimisez les paramètres de mémoire pour de meilleures performances.
 
-5. **Où puis-je trouver plus d’informations sur les différentes normes PDF/A ?**
-   - Vous pouvez explorer le [Organisation internationale de normalisation (ISO)](https://www.iso.org/standards.html) site Web pour une documentation détaillée sur les différents niveaux de conformité PDF/A.
+**Où puis-je trouver plus d’informations sur les différentes normes PDF/A ?**  
+Vous pouvez explorer le [Organisation internationale de normalisation (ISO)](https://www.iso.org/standards.html) site Web pour une documentation détaillée sur les différents niveaux de conformité PDF/A.

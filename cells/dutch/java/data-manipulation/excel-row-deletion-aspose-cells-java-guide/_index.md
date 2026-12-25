@@ -153,16 +153,21 @@ In deze zelfstudie leert u hoe u met Aspose.Cells voor Java op efficiënte wijze
 - Integreer deze bewerkingen in grotere toepassingen om complexe datasets te verwerken.
 
 ## FAQ-sectie
-1. **Hoe stel ik Aspose.Cells in voor een niet-Maven/Gradle-project?**
-   - Download het JAR-bestand van [Aspose's downloadpagina](https://releases.aspose.com/cells/java/) en neem het op in uw classpath.
-2. **Kan ik rijen verwijderen op basis van specifieke voorwaarden met Aspose.Cells?**
-   - Ja, u kunt door cellen itereren om de voorwaarden te controleren voordat u rijen programmatisch verwijdert.
-3. **Zit er een limiet aan het aantal rijen dat ik tegelijk kan verwijderen?**
-   - Praktische beperkingen zijn afhankelijk van de bronnen van uw machine; Aspose.Cells verwerkt grote datasets efficiënt met goed geheugenbeheer.
-4. **Hoe verwerk ik Excel-bestanden met meerdere werkbladen met Aspose.Cells?**
-   - U kunt elk blad openen op basis van de index of naam en indien nodig bewerkingen uitvoeren, vergelijkbaar met de hierboven gedemonstreerde methoden.
-5. **Wat zijn enkele veelvoorkomende problemen bij het programmatisch verwijderen van rijen in Excel-bestanden?**
-   - Problemen zijn onder andere onjuiste rij-indexen, toegangsrechten voor bestanden en geheugenbeperkingen tijdens grootschalige bewerkingen.
+
+**Hoe stel ik Aspose.Cells in voor een niet-Maven/Gradle-project?**  
+Download het JAR-bestand van [Aspose's downloadpagina](https://releases.aspose.com/cells/java/) en neem het op in uw classpath.
+
+**Kan ik rijen verwijderen op basis van specifieke voorwaarden met Aspose.Cells?**  
+Ja, u kunt door cellen itereren om de voorwaarden te controleren voordat u rijen programmatisch verwijdert.
+
+**Zit er een limiet aan het aantal rijen dat ik tegelijk kan verwijderen?**  
+Praktische beperkingen zijn afhankelijk van de bronnen van uw machine; Aspose.Cells verwerkt grote datasets efficiënt met goed geheugenbeheer.
+
+**Hoe verwerk ik Excel-bestanden met meerdere werkbladen met Aspose.Cells?**  
+U kunt elk blad openen op basis van de index of naam en indien nodig bewerkingen uitvoeren, vergelijkbaar met de hierboven gedemonstreerde methoden.
+
+**Wat zijn enkele veelvoorkomende problemen bij het programmatisch verwijderen van rijen in Excel-bestanden?**  
+Problemen zijn onder andere onjuiste rij-indexen, toegangsrechten voor bestanden en geheugenbeperkingen tijdens grootschalige bewerkingen.
 
 ## Bronnen
 - [Aspose.Cells voor Java-documentatie](https://reference.aspose.com/cells/java/)

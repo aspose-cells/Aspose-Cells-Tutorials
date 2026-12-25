@@ -120,16 +120,21 @@ Seguendo questo tutorial, hai imparato come configurare e utilizzare Aspose.Cell
 - Esplora altre funzionalità di Aspose.Cells come la formattazione o la manipolazione dei grafici.
 
 ## Sezione FAQ
-1. **Cos'è un callback di avviso in Aspose.Cells?**
-   - Si tratta di un meccanismo per rilevare e gestire gli avvisi che si verificano durante il caricamento di un file Excel.
-2. **Posso utilizzare Aspose.Cells per Java senza acquistare subito una licenza?**
-   - Sì, puoi iniziare con una prova gratuita.
-3. **Come posso impostare le opzioni di caricamento nel mio progetto?**
-   - Utilizzo `LoadOptions` e imposta le configurazioni desiderate prima di caricare una cartella di lavoro.
-4. **Quali sono alcuni degli avvisi più comuni rilevati dal callback di avviso?**
-   - Nomi definiti duplicati, formati di dati errati, ecc.
-5. **Aspose.Cells è compatibile con tutti gli IDE Java?**
-   - Sì, si integra perfettamente con la maggior parte degli ambienti di sviluppo Java più diffusi, come IntelliJ IDEA ed Eclipse.
+
+**Cos'è un callback di avviso in Aspose.Cells?**  
+Si tratta di un meccanismo per rilevare e gestire gli avvisi che si verificano durante il caricamento di un file Excel.
+
+**Posso utilizzare Aspose.Cells per Java senza acquistare subito una licenza?**  
+Sì, puoi iniziare con una prova gratuita.
+
+**Come posso impostare le opzioni di caricamento nel mio progetto?**  
+Utilizzo `LoadOptions` e imposta le configurazioni desiderate prima di caricare una cartella di lavoro.
+
+**Quali sono alcuni degli avvisi più comuni rilevati dal callback di avviso?**  
+Nomi definiti duplicati, formati di dati errati, ecc.
+
+**Aspose.Cells è compatibile con tutti gli IDE Java?**  
+Sì, si integra perfettamente con la maggior parte degli ambienti di sviluppo Java più diffusi, come IntelliJ IDEA ed Eclipse.
 
 ## Risorse
 - **Documentazione**: [Riferimento ad Aspose.Cells per Java](https://reference.aspose.com/cells/java/)

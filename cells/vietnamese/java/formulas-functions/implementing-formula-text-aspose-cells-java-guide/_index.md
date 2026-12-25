@@ -155,20 +155,20 @@ Sẵn sàng nâng cao kỹ năng tự động hóa bảng tính của bạn lên
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả bằng Aspose.Cells?**
-   Tối ưu hóa bằng cách chỉ tải các bảng tính cần thiết và sử dụng cấu trúc dữ liệu tiết kiệm bộ nhớ.
+**Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả bằng Aspose.Cells?**  
+Tối ưu hóa bằng cách chỉ tải các bảng tính cần thiết và sử dụng cấu trúc dữ liệu tiết kiệm bộ nhớ.
 
-2. **Tôi có thể sử dụng `FormulaText` đối với các ô chứa công thức mảng?**
-   Đúng, `FormulaText` có thể trích xuất văn bản từ cả công thức ô đơn và công thức mảng.
+**Tôi có thể sử dụng `FormulaText` đối với các ô chứa công thức mảng?**  
+Đúng, `FormulaText` có thể trích xuất văn bản từ cả công thức ô đơn và công thức mảng.
 
-3. **Những hạn chế khi sử dụng Aspose.Cells trong Java là gì?**
-   Mặc dù mạnh mẽ, nhưng hãy lưu ý đến những hạn chế về cấp phép nếu triển khai trên quy mô lớn mà không mua giấy phép đầy đủ.
+**Những hạn chế khi sử dụng Aspose.Cells trong Java là gì?**  
+Mặc dù mạnh mẽ, nhưng hãy lưu ý đến những hạn chế về cấp phép nếu triển khai trên quy mô lớn mà không mua giấy phép đầy đủ.
 
-4. **Có thể sửa đổi công thức văn bản theo chương trình được không?**
-   Có, bạn có thể thiết lập công thức dưới dạng chuỗi, cho phép tạo và sửa đổi động.
+**Có thể sửa đổi công thức văn bản theo chương trình được không?**  
+Có, bạn có thể thiết lập công thức dưới dạng chuỗi, cho phép tạo và sửa đổi động.
 
-5. **Làm thế nào để đảm bảo khả năng tương thích với các phiên bản Excel khác nhau?**
-   Aspose.Cells hỗ trợ nhiều định dạng Excel; hãy xác minh phiên bản cụ thể được hỗ trợ thông qua tài liệu.
+**Làm thế nào để đảm bảo khả năng tương thích với các phiên bản Excel khác nhau?**  
+Aspose.Cells hỗ trợ nhiều định dạng Excel; hãy xác minh phiên bản cụ thể được hỗ trợ thông qua tài liệu.
 
 ## Tài nguyên
 - [Tài liệu Java Aspose.Cells](https://reference.aspose.com/cells/java/)

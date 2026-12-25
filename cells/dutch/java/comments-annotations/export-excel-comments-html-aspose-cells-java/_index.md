@@ -165,25 +165,20 @@ Klaar om het uit te proberen? Implementeer deze oplossing vandaag nog!
 
 ## FAQ-sectie
 
-1. **Waarvoor dient het exporteren van opmerkingen van Excel naar HTML voornamelijk?**
+**Waarvoor dient het exporteren van opmerkingen van Excel naar HTML voornamelijk?**  
+Door opmerkingen te exporteren, kunt u het begrip van de gegevens verbeteren door rechtstreeks context te bieden in webgebaseerde toepassingen.
 
-   Door opmerkingen te exporteren, kunt u het begrip van de gegevens verbeteren door rechtstreeks context te bieden in webgebaseerde toepassingen.
+**Kan ik aanpassen welke opmerkingen worden geëxporteerd?**  
+Ja, door de werkmap aan te passen voordat u deze opslaat of door extra Aspose.Cells-functies te gebruiken om gegevens te filteren.
 
-2. **Kan ik aanpassen welke opmerkingen worden geëxporteerd?**
+**Is Aspose.Cells gratis te gebruiken voor commerciële projecten?**  
+Voor volledige functionaliteit in commerciële omgevingen hebt u een aangeschafte licentie nodig. Er is echter ook een proefversie beschikbaar.
 
-   Ja, door de werkmap aan te passen voordat u deze opslaat of door extra Aspose.Cells-functies te gebruiken om gegevens te filteren.
+**Hoe ga ik om met grote Excel-bestanden met veel opmerkingen?**  
+Maak gebruik van streamingmethoden en optimaliseer geheugenbeheerpraktijken zoals beschreven in het gedeelte over prestaties.
 
-3. **Is Aspose.Cells gratis te gebruiken voor commerciële projecten?**
-
-   Voor volledige functionaliteit in commerciële omgevingen hebt u een aangeschafte licentie nodig. Er is echter ook een proefversie beschikbaar.
-
-4. **Hoe ga ik om met grote Excel-bestanden met veel opmerkingen?**
-
-   Maak gebruik van streamingmethoden en optimaliseer geheugenbeheerpraktijken zoals beschreven in het gedeelte over prestaties.
-
-5. **Waar kan ik meer informatie vinden over Aspose.Cells voor Java?**
-
-   Bezoek de [officiële documentatie](https://reference.aspose.com/cells/java/) of raadpleeg communityforums voor ondersteuning.
+**Waar kan ik meer informatie vinden over Aspose.Cells voor Java?**  
+Bezoek de [officiële documentatie](https://reference.aspose.com/cells/java/) of raadpleeg communityforums voor ondersteuning.
 
 ## Bronnen
 

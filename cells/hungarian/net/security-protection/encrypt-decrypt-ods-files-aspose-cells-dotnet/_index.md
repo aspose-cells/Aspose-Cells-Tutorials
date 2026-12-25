@@ -162,20 +162,20 @@ Részletesebb dokumentációért és forrásokért látogassa meg a következőt
 
 ## GYIK szekció
 
-1. **Mi a különbség az ODS titkosítás és a jelszóvédelem között az Excelben?**
-   Bár mindkét módszer korlátozza a hozzáférést, az Aspose.Cells robusztus API-t biztosít az ODS-fájlok programozott vezérléséhez.
+**Mi a különbség az ODS titkosítás és a jelszóvédelem között az Excelben?**  
+Bár mindkét módszer korlátozza a hozzáférést, az Aspose.Cells robusztus API-t biztosít az ODS-fájlok programozott vezérléséhez.
 
-2. **Használhatom az Aspose.Cells-t PDF-ek titkosítására is?**
-   Igen, az Aspose.Cells különféle fájlformátumokat képes kezelni, beleértve a PDF fájlokat is, testvérkönyvtárával, az Aspose.PDF for .NET-tel.
+**Használhatom az Aspose.Cells-t PDF-ek titkosítására is?**  
+Igen, az Aspose.Cells különféle fájlformátumokat képes kezelni, beleértve a PDF fájlokat is, testvérkönyvtárával, az Aspose.PDF for .NET-tel.
 
-3. **Hogyan oldhatom meg a sikertelen titkosítási kísérletek hibáit?**
-   Ellenőrizd a jelszó pontosságát, és győződj meg arról, hogy a fájl elérési útja helyes.
+**Hogyan oldhatom meg a sikertelen titkosítási kísérletek hibáit?**  
+Ellenőrizd a jelszó pontosságát, és győződj meg arról, hogy a fájl elérési útja helyes.
 
-4. **Lehetséges az Aspose.Cells integrálása felhőszolgáltatásokkal?**
-   Abszolút! Zökkenőmentesen integrálható felhőalapú tárolási megoldásokkal, mint például az AWS S3 vagy az Azure Blob Storage, a továbbfejlesztett adatkezelés érdekében.
+**Lehetséges az Aspose.Cells integrálása felhőszolgáltatásokkal?**  
+Abszolút! Zökkenőmentesen integrálható felhőalapú tárolási megoldásokkal, mint például az AWS S3 vagy az Azure Blob Storage, a továbbfejlesztett adatkezelés érdekében.
 
-5. **Mit tegyek, ha a visszafejtett fájlom sérültnek tűnik?**
-   Ellenőrizze a jelszót, és győződjön meg arról, hogy nem történt hiba a visszafejtési folyamat során. Fontolja meg az újbóli titkosítást és visszafejtést a fájl integritásának tesztelése érdekében.
+**Mit tegyek, ha a visszafejtett fájlom sérültnek tűnik?**  
+Ellenőrizze a jelszót, és győződjön meg arról, hogy nem történt hiba a visszafejtési folyamat során. Fontolja meg az újbóli titkosítást és visszafejtést a fájl integritásának tesztelése érdekében.
 
 ## Erőforrás
 

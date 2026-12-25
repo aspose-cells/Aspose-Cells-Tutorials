@@ -175,20 +175,20 @@ Die nächsten Schritte könnten das Erkunden anderer Funktionen von Aspose.Cells
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Cells?**
-   - Aspose.Cells ist eine Bibliothek, die es Entwicklern ermöglicht, programmgesteuert in verschiedenen Programmiersprachen, einschließlich Java, mit Excel-Dateien zu arbeiten.
-   
-2. **Wie installiere ich Aspose.Cells für Java?**
-   - Verwenden Sie die oben gezeigten Maven- oder Gradle-Tools zur Abhängigkeitsverwaltung.
+**Was ist Aspose.Cells?**  
+Aspose.Cells ist eine Bibliothek, die es Entwicklern ermöglicht, programmgesteuert in verschiedenen Programmiersprachen, einschließlich Java, mit Excel-Dateien zu arbeiten.
 
-3. **Kann ich diese Lösung in kommerziellen Anwendungen verwenden?**
-   - Ja, aber Sie benötigen eine gültige Lizenz von Aspose, um Evaluierungsbeschränkungen zu vermeiden.
+**Wie installiere ich Aspose.Cells für Java?**  
+Verwenden Sie die oben gezeigten Maven- oder Gradle-Tools zur Abhängigkeitsverwaltung.
 
-4. **Warum sind skalierbare Spaltenbreiten wichtig?**
-   - Sie stellen sicher, dass sich Ihre HTML-Exporte gut an unterschiedliche Bildschirmgrößen und -auflösungen anpassen.
+**Kann ich diese Lösung in kommerziellen Anwendungen verwenden?**  
+Ja, aber Sie benötigen eine gültige Lizenz von Aspose, um Evaluierungsbeschränkungen zu vermeiden.
 
-5. **Welche anderen Formate kann Aspose.Cells außer Excel verarbeiten?**
-   - Neben Excel-Dateien (XLS, XLSX) unterstützt es CSV, PDF und mehr.
+**Warum sind skalierbare Spaltenbreiten wichtig?**  
+Sie stellen sicher, dass sich Ihre HTML-Exporte gut an unterschiedliche Bildschirmgrößen und -auflösungen anpassen.
+
+**Welche anderen Formate kann Aspose.Cells außer Excel verarbeiten?**  
+Neben Excel-Dateien (XLS, XLSX) unterstützt es CSV, PDF und mehr.
 
 Weitere Informationen und Dokumentationen finden Sie im [Aspose.Cells für Java-Dokumentation](https://reference.aspose.com/cells/java/).
 

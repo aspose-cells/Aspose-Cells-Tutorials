@@ -149,16 +149,20 @@ Den här handledningen vägledde dig genom hur du optimerar citatprefixet i .NET
 
 ## FAQ-sektion
 
-1. **Vad är ett citatprefix i kalkylblad?**
-   - Ett citatteckenprefix används för att omge text med citattecken, vilket påverkar hur data tolkas av program som Excel.
-2. **Kan jag använda flera stilar samtidigt med Aspose.Cells?**
-   - Ja, använd `StyleFlag` för att styra vilka stilegenskaper som tillämpas under uppdateringar.
-3. **Hur hanterar jag minne när jag arbetar med stora kalkylblad i .NET?**
-   - Kassera arbetsboken och arbetsbladsobjekt på rätt sätt efter användning för att frigöra resurser.
-4. **Var kan jag hitta fler exempel på hur man använder Aspose.Cells för avancerad formatering?**
-   - De [Aspose-dokumentation](https://reference.aspose.com/cells/net/) tillhandahåller omfattande guider och kodexempel.
-5. **Vilka är fördelarna med att använda en tillfällig licens för Aspose.Cells?**
-   - En tillfällig licens låter dig utvärdera alla funktioner utan begränsningar, vilket hjälper dig att fatta ett köpbeslut.
+**Vad är ett citatprefix i kalkylblad?**  
+Ett citatteckenprefix används för att omge text med citattecken, vilket påverkar hur data tolkas av program som Excel.
+
+**Kan jag använda flera stilar samtidigt med Aspose.Cells?**  
+Ja, använd `StyleFlag` för att styra vilka stilegenskaper som tillämpas under uppdateringar.
+
+**Hur hanterar jag minne när jag arbetar med stora kalkylblad i .NET?**  
+Kassera arbetsboken och arbetsbladsobjekt på rätt sätt efter användning för att frigöra resurser.
+
+**Var kan jag hitta fler exempel på hur man använder Aspose.Cells för avancerad formatering?**  
+De [Aspose-dokumentation](https://reference.aspose.com/cells/net/) tillhandahåller omfattande guider och kodexempel.
+
+**Vilka är fördelarna med att använda en tillfällig licens för Aspose.Cells?**  
+En tillfällig licens låter dig utvärdera alla funktioner utan begränsningar, vilket hjälper dig att fatta ett köpbeslut.
 
 ## Resurser
 - [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/)

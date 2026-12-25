@@ -160,16 +160,21 @@ Dalam tutorial ini, Anda telah mempelajari cara memanfaatkan Aspose.Cells untuk 
 Langkah selanjutnya termasuk bereksperimen dengan fitur Aspose.Cells lainnya atau mengintegrasikannya ke dalam proyek Anda yang sudah ada untuk penanganan data yang lancar.
 
 ## GYIK szekció
-1. **Apa itu filter beban khusus?**
-   - Filter beban kustom memungkinkan Anda mengontrol bagian mana dari buku kerja Excel yang dimuat, sehingga meningkatkan efisiensi.
-2. **Bisakah saya mengekspor lembar kerja dalam format selain PNG?**
-   - Ya, Aspose.Cells mendukung berbagai jenis gambar; sesuaikan `setImageType` parameter yang sesuai.
-3. **Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**
-   - Gunakan filter beban khusus untuk memuat hanya data yang diperlukan dan mengelola pengaturan memori secara efektif.
-4. **Apakah mungkin untuk menerapkan beberapa filter secara bersamaan?**
-   - Tentu saja, konfigurasikan beberapa kondisi di dalam `startSheet` metode untuk pengendalian yang komprehensif.
-5. **Apa yang harus saya lakukan jika buku kerja saya tidak dimuat dengan benar?**
-   - Periksa kembali konfigurasi filter Anda dan pastikan jalur file sudah benar.
+
+**Apa itu filter beban khusus?**  
+Filter beban kustom memungkinkan Anda mengontrol bagian mana dari buku kerja Excel yang dimuat, sehingga meningkatkan efisiensi.
+
+**Bisakah saya mengekspor lembar kerja dalam format selain PNG?**  
+Ya, Aspose.Cells mendukung berbagai jenis gambar; sesuaikan `setImageType` parameter yang sesuai.
+
+**Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**  
+Gunakan filter beban khusus untuk memuat hanya data yang diperlukan dan mengelola pengaturan memori secara efektif.
+
+**Apakah mungkin untuk menerapkan beberapa filter secara bersamaan?**  
+Tentu saja, konfigurasikan beberapa kondisi di dalam `startSheet` metode untuk pengendalian yang komprehensif.
+
+**Apa yang harus saya lakukan jika buku kerja saya tidak dimuat dengan benar?**  
+Periksa kembali konfigurasi filter Anda dan pastikan jalur file sudah benar.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

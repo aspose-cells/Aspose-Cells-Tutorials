@@ -171,16 +171,20 @@ Pronti a migliorare le vostre competenze? Immergetevi nel [Documentazione di Asp
 
 ## Sezione FAQ
 
-1. **Come posso configurare una versione di prova di Aspose.Cells Java?**
-   - Scarica da [Pagina di prova gratuita di Aspose](https://releases.aspose.com/cells/java/).
-2. **Posso salvare pagine specifiche in formato PDF utilizzando Aspose.Cells per Java?**
-   - Sì, implementando il `IPageSavingCallback` interfaccia.
-3. **Quali sono i problemi più comuni quando si salvano le cartelle di lavoro in formato PDF?**
-   - Errori nel percorso dei file e restrizioni di licenza sono tra le cause più frequenti.
-4. **Come posso gestire file Excel di grandi dimensioni con Aspose.Cells?**
-   - Ottimizzare l'utilizzo della memoria e configurare di conseguenza le impostazioni JVM.
-5. **Dove posso ottenere supporto per Aspose.Cells Java?**
-   - Visita il [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9) per assistenza.
+**Come posso configurare una versione di prova di Aspose.Cells Java?**  
+Scarica da [Pagina di prova gratuita di Aspose](https://releases.aspose.com/cells/java/).
+
+**Posso salvare pagine specifiche in formato PDF utilizzando Aspose.Cells per Java?**  
+Sì, implementando il `IPageSavingCallback` interfaccia.
+
+**Quali sono i problemi più comuni quando si salvano le cartelle di lavoro in formato PDF?**  
+Errori nel percorso dei file e restrizioni di licenza sono tra le cause più frequenti.
+
+**Come posso gestire file Excel di grandi dimensioni con Aspose.Cells?**  
+Ottimizzare l'utilizzo della memoria e configurare di conseguenza le impostazioni JVM.
+
+**Dove posso ottenere supporto per Aspose.Cells Java?**  
+Visita il [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9) per assistenza.
 
 ## Risorse
 - **Documentazione:** Guida completa a [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/java)

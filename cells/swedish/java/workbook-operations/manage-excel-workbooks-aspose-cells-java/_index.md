@@ -172,9 +172,12 @@ För att säkerställa optimal prestanda när du använder Aspose.Cells:
 Du har lärt dig hur du hanterar Excel-arbetsböcker och utskärare med Aspose.Cells för Java. Att automatisera dessa uppgifter ökar produktiviteten och säkerställer noggrannhet i dina datahanteringsprocesser. Fortsätt utforska bibliotekets möjligheter genom att fördjupa dig i mer avancerade funktioner och integrationer.
 Nästa steg: Implementera ett litet projekt med hjälp av dessa funktioner för att fördjupa din förståelse.
 ## FAQ-sektion
-1. **Hur installerar jag Aspose.Cells för Java?**
-   - Använd Maven- eller Gradle-beroenden som visas i installationsavsnittet.
-2. **Vad är en utskärare i Excel?**
-   - En utsnittare erbjuder ett interaktivt sätt att filtrera data och visualisera den i pivottabeller.
-3. **Kan jag använda Aspose.Cells utan licens?**
-   - Ja, men med begränsningar. Överväg att ansöka om en tillfällig eller permanent licens för alla funktioner.
+
+**Hur installerar jag Aspose.Cells för Java?**  
+Använd Maven- eller Gradle-beroenden som visas i installationsavsnittet.
+
+**Vad är en utskärare i Excel?**  
+En utsnittare erbjuder ett interaktivt sätt att filtrera data och visualisera den i pivottabeller.
+
+**Kan jag använda Aspose.Cells utan licens?**  
+Ja, men med begränsningar. Överväg att ansöka om en tillfällig eller permanent licens för alla funktioner.

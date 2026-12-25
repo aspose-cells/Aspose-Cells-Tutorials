@@ -163,16 +163,21 @@ Je beheerst nu de kunst van kolomopmaak in Excel met Aspose.Cells voor .NET. Doo
 **Oproep tot actie:** Probeer deze technieken in uw projecten te implementeren en verbeter uw datapresentatie!
 
 ## FAQ-sectie
-1. **Hoe pas ik meerdere stijlen tegelijk toe?**
-   - Gebruik de `StyleFlag` klasse om aan te geven welke stijlkenmerken u collectief wilt toepassen.
-2. **Kan Aspose.Cells zowel rijen als kolommen opmaken?**
-   - Ja, er zijn vergelijkbare methoden beschikbaar voor rijopmaak met behulp van de `Cells.Rows` verzameling.
-3. **Is het mogelijk om bestanden op te slaan in andere formaten dan .xls?**
-   - Absoluut! Aspose.Cells ondersteunt verschillende Excel-formaten, zoals .xlsx en .xlsm.
-4. **Wat moet ik doen als er tijdens de installatie een fout optreedt?**
-   - Zorg ervoor dat uw project een compatibele versie van het .NET Framework als doel heeft en controleer op pakketconflicten of netwerkproblemen.
-5. **Hoe kan ik celranden verder aanpassen?**
-   - Ontdekken `BorderType` Opties zoals TopBorder, LeftBorder, enz. om verschillende stijlen op verschillende zijden van de cellen toe te passen.
+
+**Hoe pas ik meerdere stijlen tegelijk toe?**  
+Gebruik de `StyleFlag` klasse om aan te geven welke stijlkenmerken u collectief wilt toepassen.
+
+**Kan Aspose.Cells zowel rijen als kolommen opmaken?**  
+Ja, er zijn vergelijkbare methoden beschikbaar voor rijopmaak met behulp van de `Cells.Rows` verzameling.
+
+**Is het mogelijk om bestanden op te slaan in andere formaten dan .xls?**  
+Absoluut! Aspose.Cells ondersteunt verschillende Excel-formaten, zoals .xlsx en .xlsm.
+
+**Wat moet ik doen als er tijdens de installatie een fout optreedt?**  
+Zorg ervoor dat uw project een compatibele versie van het .NET Framework als doel heeft en controleer op pakketconflicten of netwerkproblemen.
+
+**Hoe kan ik celranden verder aanpassen?**  
+Ontdekken `BorderType` Opties zoals TopBorder, LeftBorder, enz. om verschillende stijlen op verschillende zijden van de cellen toe te passen.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/cells/net/)

@@ -123,16 +123,21 @@ Explorez d’autres fonctionnalités d’Aspose.Cells, telles que la création o
 Prêt à aller plus loin ? Essayez d'implémenter cette solution dans vos propres projets !
 
 ## Section FAQ
-1. **Comment gérer plusieurs feuilles de calcul pour les commentaires en fil de discussion ?**
-   - Parcourez chaque feuille de calcul en utilisant `workbook.getWorksheets().forEach()` et appliquer la même logique.
-2. **Aspose.Cells peut-il gérer des fichiers Excel autres que .xlsx ?**
-   - Oui, il prend en charge divers formats, notamment `.xls`, `.xlsm`, et plus encore.
-3. **Que faire si je rencontre des erreurs lors de la lecture des commentaires ?**
-   - Assurez-vous que vos chemins de fichiers sont corrects et que vous disposez des autorisations nécessaires pour lire les fichiers.
-4. **Comment mettre à jour ou supprimer un commentaire fileté à l'aide d'Aspose.Cells ?**
-   - Utiliser `worksheet.getComments().add()` pour les mises à jour, et `worksheet.getComments().removeAt(index)` pour les suppressions.
-5. **Existe-t-il un support pour d’autres langages de programmation en plus de Java ?**
-   - Oui, Aspose.Cells est disponible en C#, .NET, Python et plus encore.
+
+**Comment gérer plusieurs feuilles de calcul pour les commentaires en fil de discussion ?**  
+Parcourez chaque feuille de calcul en utilisant `workbook.getWorksheets().forEach()` et appliquer la même logique.
+
+**Aspose.Cells peut-il gérer des fichiers Excel autres que .xlsx ?**  
+Oui, il prend en charge divers formats, notamment `.xls`, `.xlsm`, et plus encore.
+
+**Que faire si je rencontre des erreurs lors de la lecture des commentaires ?**  
+Assurez-vous que vos chemins de fichiers sont corrects et que vous disposez des autorisations nécessaires pour lire les fichiers.
+
+**Comment mettre à jour ou supprimer un commentaire fileté à l'aide d'Aspose.Cells ?**  
+Utiliser `worksheet.getComments().add()` pour les mises à jour, et `worksheet.getComments().removeAt(index)` pour les suppressions.
+
+**Existe-t-il un support pour d’autres langages de programmation en plus de Java ?**  
+Oui, Aspose.Cells est disponible en C#, .NET, Python et plus encore.
 
 ## Ressources
 - [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/java/)

@@ -143,16 +143,21 @@ Du har nu bemästrat hur du skapar, sparar och formaterar Excel-arbetsböcker me
 För att utforska ytterligare, överväg att integrera dessa tekniker i större applikationer eller utforska ytterligare funktioner som erbjuds av Aspose.Cells.
 
 ## FAQ-sektion
-1. **Vad är Aspose.Cells för Java?**
-   - Ett robust bibliotek för att hantera Excel-filer programmatiskt med Java.
-2. **Hur använder jag ett WordArt-format på text i en Excel-cell?**
-   - Hämta `FontSetting` av din text, använd sedan `setWordArtStyle()` metod.
-3. **Kan jag anpassa storleken och positionen på min textruta?**
-   - Ja, du kan ställa in måtten med hjälp av koordinater (x, y) och storleksparametrar (bredd, höjd).
-4. **Vilka är några användningsområden för Aspose.Cells i företagsmiljöer?**
-   - Automatisera finansiella rapporter, generera fakturor och skapa dynamiska dashboards.
-5. **Hur hanterar jag stora datamängder med Aspose.Cells?**
-   - Optimera minnesanvändningen genom att bearbeta data i batchar och använda effektiva resurshanteringstekniker.
+
+**Vad är Aspose.Cells för Java?**  
+Ett robust bibliotek för att hantera Excel-filer programmatiskt med Java.
+
+**Hur använder jag ett WordArt-format på text i en Excel-cell?**  
+Hämta `FontSetting` av din text, använd sedan `setWordArtStyle()` metod.
+
+**Kan jag anpassa storleken och positionen på min textruta?**  
+Ja, du kan ställa in måtten med hjälp av koordinater (x, y) och storleksparametrar (bredd, höjd).
+
+**Vilka är några användningsområden för Aspose.Cells i företagsmiljöer?**  
+Automatisera finansiella rapporter, generera fakturor och skapa dynamiska dashboards.
+
+**Hur hanterar jag stora datamängder med Aspose.Cells?**  
+Optimera minnesanvändningen genom att bearbeta data i batchar och använda effektiva resurshanteringstekniker.
 
 ## Resurser
 - **Dokumentation**: [Aspose.Cells Java-referens](https://reference.aspose.com/cells/java/)

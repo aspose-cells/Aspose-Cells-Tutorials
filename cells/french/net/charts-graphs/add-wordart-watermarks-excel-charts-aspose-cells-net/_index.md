@@ -166,16 +166,20 @@ Dans ce tutoriel, nous avons découvert comment ajouter des filigranes WordArt �
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Cells pour .NET ?**
-   - Une bibliothèque qui permet aux développeurs de créer, manipuler et convertir des fichiers Excel dans des applications .NET.
-2. **Comment puis-je obtenir une licence temporaire pour Aspose.Cells ?**
-   - Visitez le [Site Web d'Aspose](https://purchase.aspose.com/temporary-license/) pour demander un permis temporaire.
-3. **Puis-je ajouter des filigranes à plusieurs graphiques à la fois ?**
-   - Oui, parcourez les graphiques de votre feuille de calcul et appliquez des extraits de code similaires à chaque graphique.
-4. **Quels formats Aspose.Cells prend-il en charge pour l'enregistrement des fichiers ?**
-   - Il prend en charge divers formats de fichiers Excel tels que XLSX, XLS, CSV, entre autres.
-5. **Comment puis-je m’assurer que mon filigrane est visible mais pas intrusif ?**
-   - Ajustez la transparence et la taille de la police du WordArt pour obtenir un équilibre entre visibilité et subtilité.
+**Qu'est-ce qu'Aspose.Cells pour .NET ?**  
+Une bibliothèque qui permet aux développeurs de créer, manipuler et convertir des fichiers Excel dans des applications .NET.
+
+**Comment puis-je obtenir une licence temporaire pour Aspose.Cells ?**  
+Visitez le [Site Web d'Aspose](https://purchase.aspose.com/temporary-license/) pour demander un permis temporaire.
+
+**Puis-je ajouter des filigranes à plusieurs graphiques à la fois ?**  
+Oui, parcourez les graphiques de votre feuille de calcul et appliquez des extraits de code similaires à chaque graphique.
+
+**Quels formats Aspose.Cells prend-il en charge pour l'enregistrement des fichiers ?**  
+Il prend en charge divers formats de fichiers Excel tels que XLSX, XLS, CSV, entre autres.
+
+**Comment puis-je m’assurer que mon filigrane est visible mais pas intrusif ?**  
+Ajustez la transparence et la taille de la police du WordArt pour obtenir un équilibre entre visibilité et subtilité.
 
 ## Ressources
 - [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/)

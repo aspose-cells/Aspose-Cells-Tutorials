@@ -143,16 +143,21 @@ PDF 변환이나 스프레드시트 조작 등 Aspose.Cells의 추가 기능을 
 **행동 촉구:** 오늘 솔루션을 구현하여 데이터 처리 프로세스를 어떻게 변화시킬 수 있는지 확인해 보세요!
 
 ## FAQ 섹션
-1. **Java용 Aspose.Cells란 무엇인가요?**
-   - Excel 스프레드시트를 프로그래밍 방식으로 만들고, 조작하고, 렌더링하기 위해 설계된 라이브러리입니다.
-2. **여러 개의 시트를 한 번에 내보낼 수 있나요?**
-   - 네, 루프를 통해 `getWorksheets()` 각 시트를 개별적으로 렌더링하기 위한 컬렉션입니다.
-3. **이미지 크기를 동적으로 변경할 수 있나요?**
-   - 물론입니다! 조정하세요 `setDesiredSize(width, height)` 귀하의 요구 사항에 따라.
-4. **대용량 Excel 파일을 효율적으로 처리하려면 어떻게 해야 하나요?**
-   - Aspose.Cells의 메모리 효율적인 방법을 활용하고 Java의 가비지 수집을 효과적으로 관리합니다.
-5. **Aspose.Cells for Java에 대한 추가 리소스는 어디에서 찾을 수 있나요?**
-   - 방문하세요 [Aspose.Cells 문서](https://reference.aspose.com/cells/java/) 그리고 커뮤니티 지원을 위한 포럼을 탐색해보세요.
+
+**Java용 Aspose.Cells란 무엇인가요?**  
+Excel 스프레드시트를 프로그래밍 방식으로 만들고, 조작하고, 렌더링하기 위해 설계된 라이브러리입니다.
+
+**여러 개의 시트를 한 번에 내보낼 수 있나요?**  
+네, 루프를 통해 `getWorksheets()` 각 시트를 개별적으로 렌더링하기 위한 컬렉션입니다.
+
+**이미지 크기를 동적으로 변경할 수 있나요?**  
+물론입니다! 조정하세요 `setDesiredSize(width, height)` 귀하의 요구 사항에 따라.
+
+**대용량 Excel 파일을 효율적으로 처리하려면 어떻게 해야 하나요?**  
+Aspose.Cells의 메모리 효율적인 방법을 활용하고 Java의 가비지 수집을 효과적으로 관리합니다.
+
+**Aspose.Cells for Java에 대한 추가 리소스는 어디에서 찾을 수 있나요?**  
+방문하세요 [Aspose.Cells 문서](https://reference.aspose.com/cells/java/) 그리고 커뮤니티 지원을 위한 포럼을 탐색해보세요.
 
 ## 자원
 - **선적 서류 비치:** [Java용 Aspose.Cells 참조](https://reference.aspose.com/cells/java/)

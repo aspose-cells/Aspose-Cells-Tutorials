@@ -122,16 +122,21 @@ den här handledningen har vi utforskat hur man använder Aspose.Cells för .NET
 Redo att dyka djupare? Försök att implementera dessa lösningar och utforska Aspose.Cells fulla potential!
 
 ## FAQ-sektion
-1. **Vad är Aspose.Cells för .NET?**
-   - Ett bibliotek som gör det möjligt för utvecklare att hantera Excel-filer programmatiskt, med funktioner som att läsa, skriva och ändra kalkylblad.
-2. **Kan jag använda Aspose.Cells gratis?**
-   - Du kan prova det med en tillfällig licens eller en begränsad testversion.
-3. **Vilka versioner av .NET stöds?**
-   - Aspose.Cells stöder både .NET Framework 4.6.1+ och .NET Core.
-4. **Hur hanterar jag stora datamängder i Excel med hjälp av Aspose.Cells?**
-   - Använd effektiva metoder för minneshantering, som att kassera föremål efter användning.
-5. **Är Aspose.Cells lämpligt för företagsapplikationer?**
-   - Ja, den är utformad för att hantera komplexa databehandlingsuppgifter, vilket gör den idealisk för företagsmiljöer.
+
+**Vad är Aspose.Cells för .NET?**  
+Ett bibliotek som gör det möjligt för utvecklare att hantera Excel-filer programmatiskt, med funktioner som att läsa, skriva och ändra kalkylblad.
+
+**Kan jag använda Aspose.Cells gratis?**  
+Du kan prova det med en tillfällig licens eller en begränsad testversion.
+
+**Vilka versioner av .NET stöds?**  
+Aspose.Cells stöder både .NET Framework 4.6.1+ och .NET Core.
+
+**Hur hanterar jag stora datamängder i Excel med hjälp av Aspose.Cells?**  
+Använd effektiva metoder för minneshantering, som att kassera föremål efter användning.
+
+**Är Aspose.Cells lämpligt för företagsapplikationer?**  
+Ja, den är utformad för att hantera komplexa databehandlingsuppgifter, vilket gör den idealisk för företagsmiljöer.
 
 ## Resurser
 - [Aspose-dokumentation](https://reference.aspose.com/cells/net/)

@@ -155,16 +155,21 @@ Bu eğitimde, Java için Aspose.Cells ile çalışma kitabı Otomatik Kurtarma a
 Excel dosyalarınızın kontrolünü ele geçirmeye hazır mısınız? Bu çözümü bir sonraki projenizde uygulamaya çalışın!
 
 ## SSS Bölümü
-1. **Java için Aspose.Cells nedir?**
-   - Java'da Excel dosyalarıyla programlı olarak çalışmanıza olanak tanıyan, temel dosya düzenlemenin ötesinde kapsamlı özellikler sunan güçlü bir kütüphane.
-2. **Büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**
-   - Aspose.Cells tarafından sağlanan akış API'lerini kullanın ve verileri parçalar halinde işleyerek bellek kullanımını optimize edin.
-3. **Kaydedilen Excel dosyalarının çıktı formatını özelleştirebilir miyim?**
-   - Evet, sıkıştırma, biçimlendirme ve daha fazlası gibi yönleri kontrol etmek için çeşitli kaydetme seçeneklerini ayarlayabilirsiniz.
-4. **Aspose.Cells için geçici lisans nedir?**
-   - Geçerlilik süresi boyunca değerlendirme amaçlı tüm özelliklere sınırsız erişim sağlayan ücretsiz bir lisans.
-5. **Aspose.Cells'i diğer sistemlerle nasıl entegre edebilirim?**
-   - Excel çalışma kitapları ile uygulamalarınız veya veritabanlarınız arasındaki görevleri bağlamak ve otomatikleştirmek için kütüphanenin güçlü API'sini kullanın.
+
+**Java için Aspose.Cells nedir?**  
+Java'da Excel dosyalarıyla programlı olarak çalışmanıza olanak tanıyan, temel dosya düzenlemenin ötesinde kapsamlı özellikler sunan güçlü bir kütüphane.
+
+**Büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**  
+Aspose.Cells tarafından sağlanan akış API'lerini kullanın ve verileri parçalar halinde işleyerek bellek kullanımını optimize edin.
+
+**Kaydedilen Excel dosyalarının çıktı formatını özelleştirebilir miyim?**  
+Evet, sıkıştırma, biçimlendirme ve daha fazlası gibi yönleri kontrol etmek için çeşitli kaydetme seçeneklerini ayarlayabilirsiniz.
+
+**Aspose.Cells için geçici lisans nedir?**  
+Geçerlilik süresi boyunca değerlendirme amaçlı tüm özelliklere sınırsız erişim sağlayan ücretsiz bir lisans.
+
+**Aspose.Cells'i diğer sistemlerle nasıl entegre edebilirim?**  
+Excel çalışma kitapları ile uygulamalarınız veya veritabanlarınız arasındaki görevleri bağlamak ve otomatikleştirmek için kütüphanenin güçlü API'sini kullanın.
 
 ## Kaynaklar
 - **Belgeleme**: Kapsamlı kılavuzları keşfedin [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/java/).

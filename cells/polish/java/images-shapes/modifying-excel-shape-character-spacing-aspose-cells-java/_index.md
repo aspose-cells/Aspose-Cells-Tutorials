@@ -153,16 +153,21 @@ Gratulacje! Nauczyłeś się, jak ładować skoroszyt programu Excel, uzyskiwać
 Spróbuj zastosować te techniki w swoich projektach już dziś!
 
 ## Sekcja FAQ
-1. **Jaka jest różnica między odstępem między znakami a odstępem między wierszami?**
-   - Odstępy między znakami regulują odstępy między znakami; odstępy między wierszami regulują odstępy między wierszami tekstu.
-2. **Czy mogę używać Aspose.Cells z innymi językami programowania?**
-   - Tak, Aspose oferuje biblioteki dla .NET, C++, Python itp.
-3. **Czy licencja jest konieczna, aby zacząć korzystać z Aspose.Cells?**
-   - Dostępna jest bezpłatna wersja próbna, jednak aby korzystać ze wszystkich funkcji, należy zakupić licencję tymczasową.
-4. **Jak efektywnie obsługiwać duże pliki Excela za pomocą Aspose.Cells?**
-   - Wykorzystaj techniki zarządzania pamięcią i rozważ optymalizację ustawień środowiska Java.
-5. **Czy mogę dostosować inne właściwości tekstu oprócz odstępów między znakami?**
-   - Oczywiście! Możesz modyfikować rozmiar czcionki, kolor, styl i więcej, używając podobnych metod w Aspose.Cells.
+
+**Jaka jest różnica między odstępem między znakami a odstępem między wierszami?**  
+Odstępy między znakami regulują odstępy między znakami; odstępy między wierszami regulują odstępy między wierszami tekstu.
+
+**Czy mogę używać Aspose.Cells z innymi językami programowania?**  
+Tak, Aspose oferuje biblioteki dla .NET, C++, Python itp.
+
+**Czy licencja jest konieczna, aby zacząć korzystać z Aspose.Cells?**  
+Dostępna jest bezpłatna wersja próbna, jednak aby korzystać ze wszystkich funkcji, należy zakupić licencję tymczasową.
+
+**Jak efektywnie obsługiwać duże pliki Excela za pomocą Aspose.Cells?**  
+Wykorzystaj techniki zarządzania pamięcią i rozważ optymalizację ustawień środowiska Java.
+
+**Czy mogę dostosować inne właściwości tekstu oprócz odstępów między znakami?**  
+Oczywiście! Możesz modyfikować rozmiar czcionki, kolor, styl i więcej, używając podobnych metod w Aspose.Cells.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/java/)

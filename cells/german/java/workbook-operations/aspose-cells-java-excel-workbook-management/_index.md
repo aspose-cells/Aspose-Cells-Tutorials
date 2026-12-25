@@ -185,20 +185,20 @@ Bereit, tiefer einzutauchen? Versuchen Sie noch heute, diese Lösungen in Ihren 
 
 ## FAQ-Bereich
 
-1. **Wofür wird Aspose.Cells für Java verwendet?**
-   - Es handelt sich um eine leistungsstarke Bibliothek zum programmgesteuerten Erstellen, Ändern und Analysieren von Excel-Dateien, ohne dass Microsoft Office installiert sein muss.
-   
-2. **Wie beginne ich mit Aspose.Cells für Java?**
-   - Fügen Sie die Bibliothek mit Maven oder Gradle als Abhängigkeit zu Ihrem Projekt hinzu, laden Sie eine Lizenz herunter und folgen Sie diesem Tutorial, um zu beginnen.
+**Wofür wird Aspose.Cells für Java verwendet?**  
+Es handelt sich um eine leistungsstarke Bibliothek zum programmgesteuerten Erstellen, Ändern und Analysieren von Excel-Dateien, ohne dass Microsoft Office installiert sein muss.
 
-3. **Kann ich vorhandene Excel-Dateien mit Aspose.Cells bearbeiten?**
-   - Ja, Sie können vorhandene Excel-Arbeitsmappen mühelos öffnen, ändern und speichern.
+**Wie beginne ich mit Aspose.Cells für Java?**  
+Fügen Sie die Bibliothek mit Maven oder Gradle als Abhängigkeit zu Ihrem Projekt hinzu, laden Sie eine Lizenz herunter und folgen Sie diesem Tutorial, um zu beginnen.
 
-4. **Was sind benannte Bereiche und warum sind sie wichtig?**
-   - Benannte Bereiche ermöglichen eine einfache Referenzierung bestimmter Zellen oder Bereiche in einer Arbeitsmappe und vereinfachen so die Datenbearbeitung.
+**Kann ich vorhandene Excel-Dateien mit Aspose.Cells bearbeiten?**  
+Ja, Sie können vorhandene Excel-Arbeitsmappen mühelos öffnen, ändern und speichern.
 
-5. **Wie behebe ich häufige Probleme mit Aspose.Cells für Java?**
-   - Stellen Sie sicher, dass die Dateipfade korrekt sind, überprüfen Sie die Bibliotheksversionen und konsultieren Sie die offizielle Dokumentation und die Foren für Support.
+**Was sind benannte Bereiche und warum sind sie wichtig?**  
+Benannte Bereiche ermöglichen eine einfache Referenzierung bestimmter Zellen oder Bereiche in einer Arbeitsmappe und vereinfachen so die Datenbearbeitung.
+
+**Wie behebe ich häufige Probleme mit Aspose.Cells für Java?**  
+Stellen Sie sicher, dass die Dateipfade korrekt sind, überprüfen Sie die Bibliotheksversionen und konsultieren Sie die offizielle Dokumentation und die Foren für Support.
 
 ## Ressourcen
 

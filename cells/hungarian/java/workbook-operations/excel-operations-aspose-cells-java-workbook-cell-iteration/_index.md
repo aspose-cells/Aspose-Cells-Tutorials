@@ -162,20 +162,21 @@ Mostanra már alaposan el kell ismerned, hogyan kell munkafüzeteket betölteni,
 Javasoljuk, hogy próbálja meg ezeket a megoldásokat megvalósítani saját projektjeiben!
 
 ## GYIK szekció (H2)
-1. **Hogyan telepíthetem az Aspose.Cells-t Java-hoz?**
-   - Hozzáadhatod Maven vagy Gradle segítségével, ahogy az a beállítási részben látható.
 
-2. **Több munkalapon is végigmehetek iterálni?**
-   - Igen, ciklus használatával érhet el minden egyes munkalapot, és alkalmazhat cellasiterációs metódusokat.
+**Hogyan telepíthetem az Aspose.Cells-t Java-hoz?**  
+Hozzáadhatod Maven vagy Gradle segítségével, ahogy az a beállítási részben látható.
 
-3. **Mi a legjobb módja a nagy Excel fájlok kezelésének?**
-   - Használjon streaming és hatékony memóriakezelési technikákat.
+**Több munkalapon is végigmehetek iterálni?**  
+Igen, ciklus használatával érhet el minden egyes munkalapot, és alkalmazhat cellasiterációs metódusokat.
 
-4. **Ingyenes az Aspose.Cells Java kereskedelmi használatra?**
-   - Létezik próbaverzió; kereskedelmi célú felhasználáshoz licenc szükséges.
+**Mi a legjobb módja a nagy Excel fájlok kezelésének?**  
+Használjon streaming és hatékony memóriakezelési technikákat.
 
-5. **Hogyan tudom hibakeresni a cella iterációs problémáit?**
-   - Ellenőrizze a tartománydefiníciókat, és gondoskodjon a munkafüzet megfelelő betöltéséről.
+**Ingyenes az Aspose.Cells Java kereskedelmi használatra?**  
+Létezik próbaverzió; kereskedelmi célú felhasználáshoz licenc szükséges.
+
+**Hogyan tudom hibakeresni a cella iterációs problémáit?**  
+Ellenőrizze a tartománydefiníciókat, és gondoskodjon a munkafüzet megfelelő betöltéséről.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/java/)

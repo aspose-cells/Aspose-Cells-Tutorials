@@ -159,20 +159,20 @@ Redo att ta dina Excel-kunskaper till nästa nivå? Försök att implementera de
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Cells för .NET?**  
-   Ett kraftfullt bibliotek för att hantera och manipulera Excel-filer programmatiskt.
-   
-2. **Hur installerar jag Aspose.Cells på min dator?**  
-   Använd .NET CLI eller pakethanteraren enligt beskrivningen ovan.
+**Vad är Aspose.Cells för .NET?**  
+Ett kraftfullt bibliotek för att hantera och manipulera Excel-filer programmatiskt.
 
-3. **Kan jag gruppera fler än rader eller kolumner samtidigt?**  
-   Ja, du kan justera `StartRow`, `TotalCount` för rader och `StartColumn`, `TotalCount` för kolumner i enlighet därmed.
+**Hur installerar jag Aspose.Cells på min dator?**  
+Använd .NET CLI eller pakethanteraren enligt beskrivningen ovan.
 
-4. **Vad händer om min Excel-fil är för stor för att hanteras effektivt?**  
-   Överväg att optimera databehandling i bitar eller använda Aspose.Cells avancerade funktioner som streaming.
+**Kan jag gruppera fler än rader eller kolumner samtidigt?**  
+Ja, du kan justera `StartRow`, `TotalCount` för rader och `StartColumn`, `TotalCount` för kolumner i enlighet därmed.
 
-5. **Var kan jag hitta fler resurser om Aspose.Cells?**  
-   Kontrollera [Aspose-dokumentation](https://reference.aspose.com/cells/net/) och andra länkar som tillhandahålls för omfattande guider och support.
+**Vad händer om min Excel-fil är för stor för att hanteras effektivt?**  
+Överväg att optimera databehandling i bitar eller använda Aspose.Cells avancerade funktioner som streaming.
+
+**Var kan jag hitta fler resurser om Aspose.Cells?**  
+Kontrollera [Aspose-dokumentation](https://reference.aspose.com/cells/net/) och andra länkar som tillhandahålls för omfattande guider och support.
 
 ## Resurser
 

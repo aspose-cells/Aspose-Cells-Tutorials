@@ -135,20 +135,21 @@ Hướng dẫn này đã hướng dẫn bạn cách thiết lập Aspose.Cells c
 Để nâng cao kỹ năng của mình hơn nữa, hãy khám phá các tính năng nâng cao hơn của Aspose.Cells và xem xét cách chúng có thể áp dụng vào các khía cạnh khác của dự án của bạn.
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để xử lý các tệp Excel lớn bằng Aspose.Cells?**
-   - Chia nhỏ quá trình xử lý thành các tác vụ nhỏ hơn và tận dụng khả năng quản lý bộ nhớ của Java.
-  
-2. **Tôi có thể sử dụng Aspose.Cells mà không cần giấy phép sản xuất không?**
-   - Mặc dù bạn có thể sử dụng bản dùng thử miễn phí, nhưng việc mua giấy phép là cần thiết đối với các ứng dụng thương mại để loại bỏ những hạn chế khi đánh giá.
 
-3. **Một số lỗi thường gặp khi thiết lập phạm vi được đặt tên là gì?**
-   - Đảm bảo cú pháp công thức khớp với ngôn ngữ mong muốn và xác minh rằng tên phạm vi không xung đột với tên hiện có.
+**Làm thế nào để xử lý các tệp Excel lớn bằng Aspose.Cells?**  
+Chia nhỏ quá trình xử lý thành các tác vụ nhỏ hơn và tận dụng khả năng quản lý bộ nhớ của Java.
 
-4. **Aspose.Cells xử lý các định dạng tệp Excel khác nhau như thế nào?**
-   - Nó hỗ trợ nhiều định dạng, bao gồm XLSX, XLSM, CSV, v.v., cho phép xử lý dữ liệu một cách linh hoạt.
+**Tôi có thể sử dụng Aspose.Cells mà không cần giấy phép sản xuất không?**  
+Mặc dù bạn có thể sử dụng bản dùng thử miễn phí, nhưng việc mua giấy phép là cần thiết đối với các ứng dụng thương mại để loại bỏ những hạn chế khi đánh giá.
 
-5. **Có thể tự động hóa các tác vụ Excel mà không cần mở ứng dụng không?**
-   - Có, Aspose.Cells có thể thực hiện mọi hoạt động ở chế độ nền, loại bỏ nhu cầu sử dụng Microsoft Excel trên máy chủ hoặc máy khách của bạn.
+**Một số lỗi thường gặp khi thiết lập phạm vi được đặt tên là gì?**  
+Đảm bảo cú pháp công thức khớp với ngôn ngữ mong muốn và xác minh rằng tên phạm vi không xung đột với tên hiện có.
+
+**Aspose.Cells xử lý các định dạng tệp Excel khác nhau như thế nào?**  
+Nó hỗ trợ nhiều định dạng, bao gồm XLSX, XLSM, CSV, v.v., cho phép xử lý dữ liệu một cách linh hoạt.
+
+**Có thể tự động hóa các tác vụ Excel mà không cần mở ứng dụng không?**  
+Có, Aspose.Cells có thể thực hiện mọi hoạt động ở chế độ nền, loại bỏ nhu cầu sử dụng Microsoft Excel trên máy chủ hoặc máy khách của bạn.
 
 ## Tài nguyên
 - **Tài liệu**: Khám phá hướng dẫn chi tiết tại [Tài liệu Aspose](https://reference.aspose.com/cells/java/).

@@ -145,16 +145,21 @@ W tym przewodniku dowiedziałeś się, jak utworzyć tabelę przestawną przy u�
 Gotowy, aby rozwinąć swoje umiejętności? Spróbuj wdrożyć rozwiązanie za pomocą Aspose.Cells i zobacz, jak przekształca ono Twoje możliwości wizualizacji danych!
 
 ## Sekcja FAQ
-1. **Jakie jest główne zastosowanie Aspose.Cells w aplikacjach .NET?**
-   - Służy przede wszystkim do tworzenia, modyfikowania i eksportowania plików Excel bez konieczności instalowania pakietu Microsoft Office.
-2. **Czy mogę tworzyć złożone tabele przestawne z wieloma polami?**
-   - Tak, możesz przeciągać wiele pól do różnych obszarów (wiersza, kolumny, danych), aby tworzyć kompleksowe tabele przestawne.
-3. **Jak mogę zarządzać licencjami Aspose.Cells w moim projekcie?**
-   - Musisz mieć ważny plik licencji dołączony do katalogu projektu i wczytany w czasie wykonywania.
-4. **Jakie są najczęstsze problemy występujące podczas tworzenia tabeli przestawnej?**
-   - Do typowych problemów zaliczają się nieprawidłowe odwołania do zakresów danych i nieprawidłowo skonfigurowane indeksy pól.
-5. **Czy są jakieś ograniczenia bezpłatnej wersji próbnej Aspose.Cells?**
-   - Bezpłatna wersja próbna umożliwia testowanie funkcji, jednak może ograniczyć funkcjonalność lub dodać znaki wodne do dokumentów.
+
+**Jakie jest główne zastosowanie Aspose.Cells w aplikacjach .NET?**  
+Służy przede wszystkim do tworzenia, modyfikowania i eksportowania plików Excel bez konieczności instalowania pakietu Microsoft Office.
+
+**Czy mogę tworzyć złożone tabele przestawne z wieloma polami?**  
+Tak, możesz przeciągać wiele pól do różnych obszarów (wiersza, kolumny, danych), aby tworzyć kompleksowe tabele przestawne.
+
+**Jak mogę zarządzać licencjami Aspose.Cells w moim projekcie?**  
+Musisz mieć ważny plik licencji dołączony do katalogu projektu i wczytany w czasie wykonywania.
+
+**Jakie są najczęstsze problemy występujące podczas tworzenia tabeli przestawnej?**  
+Do typowych problemów zaliczają się nieprawidłowe odwołania do zakresów danych i nieprawidłowo skonfigurowane indeksy pól.
+
+**Czy są jakieś ograniczenia bezpłatnej wersji próbnej Aspose.Cells?**  
+Bezpłatna wersja próbna umożliwia testowanie funkcji, jednak może ograniczyć funkcjonalność lub dodać znaki wodne do dokumentów.
 
 ## Zasoby
 W celu dalszych poszukiwań i uzyskania wsparcia:

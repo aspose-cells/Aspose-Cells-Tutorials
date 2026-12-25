@@ -145,16 +145,20 @@ Untuk penjelajahan lebih jauh, pertimbangkan untuk mendalami dokumentasi Aspose.
 
 ## GYIK szekció
 
-1. **Bagaimana cara menyiapkan Aspose.Cells untuk proyek berskala besar?**
-   - Gunakan alat manajemen ketergantungan seperti Maven atau Gradle dan pertimbangkan praktik terbaik kinerja.
-2. **Bisakah saya memanipulasi beberapa tabel sekaligus?**
-   - Ya, ulangi melalui sel dan akses setiap tabel sesuai kebutuhan menggunakan metode yang serupa.
-3. **Bagaimana jika saya mengalami kesalahan saat mengakses sel?**
-   - Periksa indeks sel dan pastikan buku kerja berisi struktur yang diharapkan.
-4. **Apakah mungkin untuk mengintegrasikan Aspose.Cells dengan aplikasi web?**
-   - Tentu saja! Aspose.Cells dapat diintegrasikan ke dalam kerangka kerja web berbasis Java untuk pemrosesan file Excel di sisi server.
-5. **Bagaimana cara mengoptimalkan penggunaan memori saat bekerja dengan file Excel yang besar?**
-   - Buang objek yang tidak diperlukan dan gunakan struktur data optimal yang disediakan oleh Aspose.Cells.
+**Bagaimana cara menyiapkan Aspose.Cells untuk proyek berskala besar?**  
+Gunakan alat manajemen ketergantungan seperti Maven atau Gradle dan pertimbangkan praktik terbaik kinerja.
+
+**Bisakah saya memanipulasi beberapa tabel sekaligus?**  
+Ya, ulangi melalui sel dan akses setiap tabel sesuai kebutuhan menggunakan metode yang serupa.
+
+**Bagaimana jika saya mengalami kesalahan saat mengakses sel?**  
+Periksa indeks sel dan pastikan buku kerja berisi struktur yang diharapkan.
+
+**Apakah mungkin untuk mengintegrasikan Aspose.Cells dengan aplikasi web?**  
+Tentu saja! Aspose.Cells dapat diintegrasikan ke dalam kerangka kerja web berbasis Java untuk pemrosesan file Excel di sisi server.
+
+**Bagaimana cara mengoptimalkan penggunaan memori saat bekerja dengan file Excel yang besar?**  
+Buang objek yang tidak diperlukan dan gunakan struktur data optimal yang disediakan oleh Aspose.Cells.
 
 ## Erőforrás
 

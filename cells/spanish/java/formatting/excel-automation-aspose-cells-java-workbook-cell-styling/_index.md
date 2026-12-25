@@ -215,9 +215,11 @@ En esta guía, aprendiste a crear y configurar libros de Excel, agregar hojas de
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo configuro Aspose.Cells en mi proyecto?**
-   - Utilice las dependencias de Maven o Gradle como se describe en esta guía.
-2. **¿Puedo aplicar estilo a filas o columnas enteras con Aspose.Cells?**
-   - Sí, puedes aplicar estilos a rangos usando el `StyleFlag` clase.
-3. **¿Qué formatos de archivos admite Aspose.Cells para Java?**
-   - Admite varios formatos de Excel, incluidos XLSX y CSV.
+**¿Cómo configuro Aspose.Cells en mi proyecto?**  
+Utilice las dependencias de Maven o Gradle como se describe en esta guía.
+
+**¿Puedo aplicar estilo a filas o columnas enteras con Aspose.Cells?**  
+Sí, puedes aplicar estilos a rangos usando el `StyleFlag` clase.
+
+**¿Qué formatos de archivos admite Aspose.Cells para Java?**  
+Admite varios formatos de Excel, incluidos XLSX y CSV.

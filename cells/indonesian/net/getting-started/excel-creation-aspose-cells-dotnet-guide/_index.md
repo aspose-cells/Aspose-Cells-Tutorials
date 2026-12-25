@@ -169,20 +169,20 @@ Siap untuk memulai? Terjunlah ke dunia file Excel yang dikelola secara terprogra
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells .NET-hez?**
-   - Pustaka yang memungkinkan aplikasi .NET membaca, menulis, dan memanipulasi file Excel.
-   
-2. **Dapatkah saya menggunakan Aspose.Cells dalam proyek komersial?**
-   - Ya, tetapi lisensi yang dibeli diperlukan untuk penggunaan produksi.
+**Mi az Aspose.Cells .NET-hez?**  
+Pustaka yang memungkinkan aplikasi .NET membaca, menulis, dan memanipulasi file Excel.
 
-3. **Bagaimana cara menerapkan gaya khusus ke sel?**
-   - Használd a `Style` metode objek untuk menyesuaikan font, warna, dan atribut lainnya.
+**Dapatkah saya menggunakan Aspose.Cells dalam proyek komersial?**  
+Ya, tetapi lisensi yang dibeli diperlukan untuk penggunaan produksi.
 
-4. **Apakah mungkin untuk menangani file Excel besar dengan Aspose.Cells?**
-   - Tentu saja. Dirancang untuk mengelola kumpulan data besar secara efisien.
+**Bagaimana cara menerapkan gaya khusus ke sel?**  
+Használd a `Style` metode objek untuk menyesuaikan font, warna, dan atribut lainnya.
 
-5. **Apa saja masalah umum saat menyimpan file Excel?**
-   - Pastikan direktori ada, periksa jalur file untuk kesalahan, dan verifikasi bahwa izin yang diperlukan telah ditetapkan.
+**Apakah mungkin untuk menangani file Excel besar dengan Aspose.Cells?**  
+Tentu saja. Dirancang untuk mengelola kumpulan data besar secara efisien.
+
+**Apa saja masalah umum saat menyimpan file Excel?**  
+Pastikan direktori ada, periksa jalur file untuk kesalahan, dan verifikasi bahwa izin yang diperlukan telah ditetapkan.
 
 ## Erőforrás
 

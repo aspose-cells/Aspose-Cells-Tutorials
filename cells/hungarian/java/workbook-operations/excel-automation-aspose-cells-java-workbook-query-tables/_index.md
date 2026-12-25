@@ -159,16 +159,21 @@ Készen áll a következő lépésre? Próbálja ki ezeket a megoldásokat a pro
 ## GYIK szekció
 
 ### Gyakran Ismételt Kérdések:
-1. **Hogyan kezelhetek nagyméretű Excel fájlokat hatékonyan az Aspose.Cells használatával?**
-   - Használja a kötegelt feldolgozást és a memóriakezelési technikákat a teljesítmény optimalizálása érdekében.
-2. **Frissíthetem a lekérdezési táblázatokat programozottan?**
-   - Igen, használhatod `QueryTable.refresh()` módszer az adatok szükség szerinti frissítésére.
-3. **Mi a különbség az ideiglenes és a megvásárolt licenc között?**
-   - Egy ideiglenes licenc eltávolítja a tesztelési célú értékelési korlátozásokat, míg egy megvásárolt licenc teljes hozzáférést biztosít korlátozások nélkül.
-4. **Az Aspose.Cells Java kompatibilis az Excel fájlok összes verziójával?**
-   - Igen, támogatja a különféle Excel fájlformátumokat, beleértve az XLS-t, XLSX-et és egyebeket.
-5. **Hogyan oldhatom meg a munkafüzetek betöltésekor előforduló gyakori problémákat?**
-   - Győződjön meg a fájl elérési útjának helyességéről, ellenőrizze a fájlok sérülését, vagy frissítsen a legújabb Aspose.Cells verzióra a hibák javítása érdekében.
+
+**Hogyan kezelhetek nagyméretű Excel fájlokat hatékonyan az Aspose.Cells használatával?**  
+Használja a kötegelt feldolgozást és a memóriakezelési technikákat a teljesítmény optimalizálása érdekében.
+
+**Frissíthetem a lekérdezési táblázatokat programozottan?**  
+Igen, használhatod `QueryTable.refresh()` módszer az adatok szükség szerinti frissítésére.
+
+**Mi a különbség az ideiglenes és a megvásárolt licenc között?**  
+Egy ideiglenes licenc eltávolítja a tesztelési célú értékelési korlátozásokat, míg egy megvásárolt licenc teljes hozzáférést biztosít korlátozások nélkül.
+
+**Az Aspose.Cells Java kompatibilis az Excel fájlok összes verziójával?**  
+Igen, támogatja a különféle Excel fájlformátumokat, beleértve az XLS-t, XLSX-et és egyebeket.
+
+**Hogyan oldhatom meg a munkafüzetek betöltésekor előforduló gyakori problémákat?**  
+Győződjön meg a fájl elérési útjának helyességéről, ellenőrizze a fájlok sérülését, vagy frissítsen a legújabb Aspose.Cells verzióra a hibák javítása érdekében.
 
 ## Erőforrás
 - [Aspose.Cells Java dokumentáció](https://reference.aspose.com/cells/java/)

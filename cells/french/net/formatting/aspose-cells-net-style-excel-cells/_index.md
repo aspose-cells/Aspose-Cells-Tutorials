@@ -160,20 +160,20 @@ Vous savez maintenant comment créer et styliser une plage de cellules avec Aspo
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Cells pour .NET ?**
-   - Une bibliothèque qui vous permet de créer, modifier et styliser par programmation des fichiers Excel à l'aide de C#.
+**Qu'est-ce qu'Aspose.Cells pour .NET ?**  
+Une bibliothèque qui vous permet de créer, modifier et styliser par programmation des fichiers Excel à l'aide de C#.
 
-2. **Comment installer Aspose.Cells ?**
-   - Utilisez l’interface de ligne de commande .NET ou le gestionnaire de packages comme détaillé dans la section de configuration.
+**Comment installer Aspose.Cells ?**  
+Utilisez l’interface de ligne de commande .NET ou le gestionnaire de packages comme détaillé dans la section de configuration.
 
-3. **Puis-je appliquer différents styles à différentes cellules ?**
-   - Oui, en créant plusieurs `Style` objets et les appliquer individuellement.
+**Puis-je appliquer différents styles à différentes cellules ?**  
+Oui, en créant plusieurs `Style` objets et les appliquer individuellement.
 
-4. **Quels sont les problèmes courants lors du style des cellules Excel avec Aspose.Cells ?**
-   - Les problèmes courants incluent des définitions de plage incorrectes ou des indicateurs de style manquants pour des attributs spécifiques.
+**Quels sont les problèmes courants lors du style des cellules Excel avec Aspose.Cells ?**  
+Les problèmes courants incluent des définitions de plage incorrectes ou des indicateurs de style manquants pour des attributs spécifiques.
 
-5. **Où puis-je obtenir plus d’aide si nécessaire ?**
-   - Visitez le [Forum Aspose](https://forum.aspose.com/c/cells/9) pour obtenir de l'aide et d'autres questions.
+**Où puis-je obtenir plus d’aide si nécessaire ?**  
+Visitez le [Forum Aspose](https://forum.aspose.com/c/cells/9) pour obtenir de l'aide et d'autres questions.
 
 ## Ressources
 

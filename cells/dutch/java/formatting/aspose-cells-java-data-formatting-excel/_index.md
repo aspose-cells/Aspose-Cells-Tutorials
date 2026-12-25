@@ -148,16 +148,20 @@ Je hebt nu geleerd hoe je getalnotaties en aangepaste datumnotaties kunt toepass
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Cells voor Java?**
-   - Een bibliotheek om Excel-bestanden programmatisch te beheren in Java.
-2. **Hoe kan ik meerdere rijen met dezelfde stijl opmaken?**
-   - Loop door elke rij en pas de stijl toe met behulp van de `applyStyle` methode.
-3. **Kan ik deze bibliotheek gebruiken zonder een licentie aan te schaffen?**
-   - Ja, u kunt beginnen met een gratis proefperiode om de functies te verkennen.
-4. **Is het mogelijk om hele vellen in één keer op te maken?**
-   - Hoewel stijlen niet rechtstreeks voor hele vellen worden ondersteund, kunt u ze wel efficiënt op rijen of kolommen toepassen.
-5. **Wat zijn de systeemvereisten voor het gebruik van Aspose.Cells?**
-   - Een compatibele Java-omgeving (JDK 8+) en een IDE zoals IntelliJ IDEA of Eclipse.
+**Wat is Aspose.Cells voor Java?**  
+Een bibliotheek om Excel-bestanden programmatisch te beheren in Java.
+
+**Hoe kan ik meerdere rijen met dezelfde stijl opmaken?**  
+Loop door elke rij en pas de stijl toe met behulp van de `applyStyle` methode.
+
+**Kan ik deze bibliotheek gebruiken zonder een licentie aan te schaffen?**  
+Ja, u kunt beginnen met een gratis proefperiode om de functies te verkennen.
+
+**Is het mogelijk om hele vellen in één keer op te maken?**  
+Hoewel stijlen niet rechtstreeks voor hele vellen worden ondersteund, kunt u ze wel efficiënt op rijen of kolommen toepassen.
+
+**Wat zijn de systeemvereisten voor het gebruik van Aspose.Cells?**  
+Een compatibele Java-omgeving (JDK 8+) en een IDE zoals IntelliJ IDEA of Eclipse.
 
 ## Bronnen
 

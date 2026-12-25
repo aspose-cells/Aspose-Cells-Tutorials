@@ -110,16 +110,22 @@ Lorsque vous travaillez avec Aspose.Cells en Java, tenez compte des éléments s
 Dans ce tutoriel, vous avez appris à implémenter des couleurs de thème personnalisées dans Aspose.Cells avec Java. En suivant ces étapes, vous pourrez créer des rapports Excel visuellement attrayants et adaptés à vos besoins. Pour approfondir vos connaissances, vous pouvez expérimenter différentes combinaisons de couleurs ou intégrer Aspose.Cells à des workflows de traitement de données plus volumineux.
 **Prochaines étapes :** Explorez le [Documentation Aspose](https://reference.aspose.com/cells/java/) pour des fonctionnalités et fonctionnalités plus avancées d'Aspose.Cells.
 ## Section FAQ
-1. **Comment configurer Aspose.Cells pour un nouveau projet ?**
-   - Utilisez Maven ou Gradle pour inclure la dépendance, puis initialisez votre `Workbook` objet comme indiqué dans ce tutoriel.
-2. **Puis-je utiliser des thèmes personnalisés dans plusieurs classeurs ?**
-   - Oui, une fois défini, vous pouvez appliquer un tableau de thèmes personnalisé à n’importe quelle instance de classeur.
-3. **Que dois-je faire si mes couleurs n'apparaissent pas correctement ?**
-   - Assurez-vous que les attributions de couleurs correspondent aux positions des éléments thématiques telles que spécifiées par la documentation Aspose.Cells.
-4. **Existe-t-il une limite au nombre de thèmes personnalisés que je peux définir ?**
-   - Bien que vous puissiez créer de nombreux thèmes, leur gestion efficace au sein de votre application est essentielle pour les performances.
-5. **Où puis-je trouver plus de ressources ou de soutien si nécessaire ?**
-   - Visite [Assistance Aspose](https://forum.aspose.com/c/cells/9) pour obtenir de l'aide et des ressources supplémentaires telles que de la documentation et des forums communautaires.
+
+**Comment configurer Aspose.Cells pour un nouveau projet ?**  
+Utilisez Maven ou Gradle pour inclure la dépendance, puis initialisez votre `Workbook` objet comme indiqué dans ce tutoriel.
+
+**Puis-je utiliser des thèmes personnalisés dans plusieurs classeurs ?**  
+Oui, une fois défini, vous pouvez appliquer un tableau de thèmes personnalisé à n’importe quelle instance de classeur.
+
+**Que dois-je faire si mes couleurs n'apparaissent pas correctement ?**  
+Assurez-vous que les attributions de couleurs correspondent aux positions des éléments thématiques telles que spécifiées par la documentation Aspose.Cells.
+
+**Existe-t-il une limite au nombre de thèmes personnalisés que je peux définir ?**  
+Bien que vous puissiez créer de nombreux thèmes, leur gestion efficace au sein de votre application est essentielle pour les performances.
+
+**Où puis-je trouver plus de ressources ou de soutien si nécessaire ?**  
+Visite [Assistance Aspose](https://forum.aspose.com/c/cells/9) pour obtenir de l'aide et des ressources supplémentaires telles que de la documentation et des forums communautaires.
+
 ## Ressources
 - Documentation: [Référence Java Aspose.Cells](https://reference.aspose.com/cells/java/)
 - Télécharger Aspose.Cells : [Page des communiqués](https://releases.aspose.com/cells/java/)

@@ -155,20 +155,21 @@ countbook.Save(outputDir + "outputAddConditionalIconsSet.xlsx");
 立即嘗試實施這些步驟來增強您的 Excel 報表功能！
 
 ## 常見問題部分
-1. **如何安裝 Aspose.Cells for .NET？**
-   - 透過 NuGet 套件管理器安裝 `dotnet add package Aspose。Cells`.
 
-2. **我可以在沒有許可證的情況下使用 Aspose.Cells 嗎？**
-   - 是的，您可以先免費試用，但功能有所限制。
+**如何安裝 Aspose.Cells for .NET？**  
+透過 NuGet 套件管理器安裝 `dotnet add package Aspose。Cells`.
 
-3. **我可以向單元格添加哪些類型的圖示？**
-   - 交通號誌、箭頭、星星、符號和旗幟使用 `ConditionalFormattingIcon`。
+**我可以在沒有許可證的情況下使用 Aspose.Cells 嗎？**  
+是的，您可以先免費試用，但功能有所限制。
 
-4. **如何在 Aspose.Cells 中管理大型資料集？**
-   - 使用高效的記憶體管理實踐並優化您的工作簿。
+**我可以向單元格添加哪些類型的圖示？**  
+交通號誌、箭頭、星星、符號和旗幟使用 `ConditionalFormattingIcon`。
 
-5. **是否可以將 Aspose.Cells 與其他系統整合？**
-   - 是的，Aspose.Cells 可以與各種平台整合以增強資料處理。
+**如何在 Aspose.Cells 中管理大型資料集？**  
+使用高效的記憶體管理實踐並優化您的工作簿。
+
+**是否可以將 Aspose.Cells 與其他系統整合？**  
+是的，Aspose.Cells 可以與各種平台整合以增強資料處理。
 
 ## 資源
 - [文件](https://reference.aspose.com/cells/net/)

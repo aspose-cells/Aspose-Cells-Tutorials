@@ -163,20 +163,20 @@ Tedd meg a következő lépést: próbáld ki ezeket a megoldásokat a saját k�
 
 ## GYIK szekció
 
-1. **Milyen rendszerkövetelmények szükségesek az Aspose.Cells .NET-tel való használatához?**
-   - A .NET Framework (4.7.2+) és a Visual Studio vagy hasonló IDE kompatibilis verziója.
-   
-2. **Exportálhatok teljes munkalapokat HTML-be csak a nyomtatási területek helyett?**
-   - Igen, beállítva `ExportPrintAreaOnly` beletévedni `HtmlSaveOptions`.
+**Milyen rendszerkövetelmények szükségesek az Aspose.Cells .NET-tel való használatához?**  
+A .NET Framework (4.7.2+) és a Visual Studio vagy hasonló IDE kompatibilis verziója.
 
-3. **Hogyan kezelhetek nagy Excel fájlokat memóriaproblémák nélkül?**
-   - Hatékony adatfeldolgozási technikákat alkalmazzon, és az objektumok megfelelő megsemmisítésével kezelje az erőforrásokat.
+**Exportálhatok teljes munkalapokat HTML-be csak a nyomtatási területek helyett?**  
+Igen, beállítva `ExportPrintAreaOnly` beletévedni `HtmlSaveOptions`.
 
-4. **Lehetséges egyéni stílust alkalmazni HTML exportálás során?**
-   - Igen, a stílusokat a következőben elérhető tulajdonságok segítségével konfigurálhatja: `HtmlSaveOptions`.
+**Hogyan kezelhetek nagy Excel fájlokat memóriaproblémák nélkül?**  
+Hatékony adatfeldolgozási technikákat alkalmazzon, és az objektumok megfelelő megsemmisítésével kezelje az erőforrásokat.
 
-5. **Milyen támogatás érhető el, ha problémákba ütközöm az Aspose.Cells használatával?**
-   - Látogass el az Aspose fórumokra, vagy tekintsd meg a dokumentációjukat a hibaelhárításhoz és a közösségi segítségnyújtáshoz.
+**Lehetséges egyéni stílust alkalmazni HTML exportálás során?**  
+Igen, a stílusokat a következőben elérhető tulajdonságok segítségével konfigurálhatja: `HtmlSaveOptions`.
+
+**Milyen támogatás érhető el, ha problémákba ütközöm az Aspose.Cells használatával?**  
+Látogass el az Aspose fórumokra, vagy tekintsd meg a dokumentációjukat a hibaelhárításhoz és a közösségi segítségnyújtáshoz.
 
 ## Erőforrás
 

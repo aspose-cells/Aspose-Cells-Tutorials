@@ -76,16 +76,22 @@ In deze tutorial hebben we de essentiële stappen behandeld om Excel-slicers naa
 - Experimenteer met verschillende bestandsindelingen die door Aspose.Cells worden ondersteund.
 Klaar om te implementeren? Probeer de oplossing vandaag nog uit en ontdek hoe het uw productiviteit kan verbeteren!
 ## FAQ-sectie
-1. **Kan ik Aspose.Cells gratis gebruiken?**
-   - Ja, u kunt beginnen met een gratis proefperiode. Voor uitgebreidere functies kunt u overwegen een tijdelijke licentie aan te schaffen of te kopen.
-2. **Is Aspose.Cells compatibel met alle Excel-versies?**
-   - Aspose.Cells ondersteunt verschillende Excel-indelingen, waaronder .xlsx en oudere versies zoals .xls.
-3. **Hoe kan ik grote Excel-bestanden efficiënt verwerken?**
-   - Optimaliseer de bestandsverwerking door efficiënte directorypaden te gebruiken en het geheugengebruik op de juiste manier te beheren.
-4. **Kan ik de geëxporteerde PDF aanpassen?**
-   - Hoewel deze tutorial zich richt op directe export, biedt Aspose.Cells aanpassingsopties via de uitgebreide API.
-5. **Waar kan ik meer bronnen voor Aspose.Cells vinden?**
-   - Ontdekken [Aspose's documentatie](https://reference.aspose.com/cells/net/) en ondersteuningsforums voor gedetailleerde begeleiding.
+
+**Kan ik Aspose.Cells gratis gebruiken?**  
+Ja, u kunt beginnen met een gratis proefperiode. Voor uitgebreidere functies kunt u overwegen een tijdelijke licentie aan te schaffen of te kopen.
+
+**Is Aspose.Cells compatibel met alle Excel-versies?**  
+Aspose.Cells ondersteunt verschillende Excel-indelingen, waaronder .xlsx en oudere versies zoals .xls.
+
+**Hoe kan ik grote Excel-bestanden efficiënt verwerken?**  
+Optimaliseer de bestandsverwerking door efficiënte directorypaden te gebruiken en het geheugengebruik op de juiste manier te beheren.
+
+**Kan ik de geëxporteerde PDF aanpassen?**  
+Hoewel deze tutorial zich richt op directe export, biedt Aspose.Cells aanpassingsopties via de uitgebreide API.
+
+**Waar kan ik meer bronnen voor Aspose.Cells vinden?**  
+Ontdekken [Aspose's documentatie](https://reference.aspose.com/cells/net/) en ondersteuningsforums voor gedetailleerde begeleiding.
+
 ## Bronnen
 - **Documentatie**: [Aspose.Cells .NET-documentatie](https://reference.aspose.com/cells/net/)
 - **Download**: [Aspose.Cells-releases](https://releases.aspose.com/cells/net/)

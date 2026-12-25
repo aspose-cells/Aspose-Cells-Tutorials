@@ -138,20 +138,20 @@ wb.Save(outputDir + "outputApplySharedFormula.xlsx");
 
 ## SSS Bölümü
 
-1. **Aspose.Cells'i diğer Excel kütüphanelerine göre kullanmanın avantajı nedir?**
-   - Aspose.Cells, Excel dosyalarını programlı olarak yönetmek için kapsamlı özellikler ve yüksek performans sunar.
+**Aspose.Cells'i diğer Excel kütüphanelerine göre kullanmanın avantajı nedir?**  
+Aspose.Cells, Excel dosyalarını programlı olarak yönetmek için kapsamlı özellikler ve yüksek performans sunar.
 
-2. **Paylaşılan formülleri bitişik olmayan hücrelere uygulayabilir miyim?**
-   - Paylaşılan formüller bitişik hücre aralıkları için en uygunudur; ancak adlandırılmış aralıklar gibi alternatif yöntemler de kullanılabilir.
+**Paylaşılan formülleri bitişik olmayan hücrelere uygulayabilir miyim?**  
+Paylaşılan formüller bitişik hücre aralıkları için en uygunudur; ancak adlandırılmış aralıklar gibi alternatif yöntemler de kullanılabilir.
 
-3. **Aspose.Cells'te paylaşılan bir formülü nasıl güncellerim?**
-   - Kullanın `SetSharedFormula` Mevcut paylaşılan formülleri değiştirmek için güncellenmiş parametrelere sahip yöntem.
+**Aspose.Cells'te paylaşılan bir formülü nasıl güncellerim?**  
+Kullanın `SetSharedFormula` Mevcut paylaşılan formülleri değiştirmek için güncellenmiş parametrelere sahip yöntem.
 
-4. **Büyük Excel dosyalarıyla çalışırken bellek kullanımını sınırlamak mümkün müdür?**
-   - Evet, verimli kaynak yönetimi ve şu gibi özellikleri ayarlayarak: `MaxRowsOfSharedFormula`.
+**Büyük Excel dosyalarıyla çalışırken bellek kullanımını sınırlamak mümkün müdür?**  
+Evet, verimli kaynak yönetimi ve şu gibi özellikleri ayarlayarak: `MaxRowsOfSharedFormula`.
 
-5. **Aspose.Cells yöntemleri hakkında daha detaylı dokümanları nerede bulabilirim?**
-   - Ziyaret edin [resmi belgeler](https://reference.aspose.com/cells/net/) Ayrıntılı kılavuzlar ve örnekler için.
+**Aspose.Cells yöntemleri hakkında daha detaylı dokümanları nerede bulabilirim?**  
+Ziyaret edin [resmi belgeler](https://reference.aspose.com/cells/net/) Ayrıntılı kılavuzlar ve örnekler için.
 
 ## Kaynaklar
 - Belgeler: [Aspose.Cells .NET Başvurusu](https://reference.aspose.com/cells/net/)

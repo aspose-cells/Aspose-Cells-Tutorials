@@ -135,20 +135,21 @@ Aspose.Cells tarafından sunulan hücreleri biçimlendirme veya karmaşık rapor
 **Harekete Geçirici Mesaj**: Çözümü uygulamaya çalışın ve projelerinize nasıl uyduğunu keşfedin!
 
 ## SSS Bölümü
-1. **Aspose.Cells for .NET'i nasıl kurarım?**
-   - Bunu projenize eklemek için Visual Studio'daki .NET CLI'yi veya Paket Yöneticisini kullanın.
 
-2. **Bu kütüphaneyi büyük Excel dosyaları için kullanabilir miyim?**
-   - Evet, ancak verileri parçalar halinde işleyerek bellek kullanımını optimize etmeyi düşünün.
+**Aspose.Cells for .NET'i nasıl kurarım?**  
+Bunu projenize eklemek için Visual Studio'daki .NET CLI'yi veya Paket Yöneticisini kullanın.
 
-3. **Sütun kopyalamada karşılaşılan yaygın sorunlar nelerdir?**
-   - İstisnaları önlemek için sütun dizinlerinin ve çalışma kitabı yollarının doğru şekilde ayarlandığından emin olun.
+**Bu kütüphaneyi büyük Excel dosyaları için kullanabilir miyim?**  
+Evet, ancak verileri parçalar halinde işleyerek bellek kullanımını optimize etmeyi düşünün.
 
-4. **Kopyalayabileceğim sütun sayısında bir sınırlama var mı?**
-   - Teorik olarak hayır; ancak performans sistem yeteneklerine göre değişiklik gösterebilir.
+**Sütun kopyalamada karşılaşılan yaygın sorunlar nelerdir?**  
+İstisnaları önlemek için sütun dizinlerinin ve çalışma kitabı yollarının doğru şekilde ayarlandığından emin olun.
 
-5. **İşlem sırasında oluşan hataları nasıl çözerim?**
-   - İstisnaları yönetmek ve hataları etkili bir şekilde ayıklamak için try-catch bloklarını uygulayın.
+**Kopyalayabileceğim sütun sayısında bir sınırlama var mı?**  
+Teorik olarak hayır; ancak performans sistem yeteneklerine göre değişiklik gösterebilir.
+
+**İşlem sırasında oluşan hataları nasıl çözerim?**  
+İstisnaları yönetmek ve hataları etkili bir şekilde ayıklamak için try-catch bloklarını uygulayın.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/)

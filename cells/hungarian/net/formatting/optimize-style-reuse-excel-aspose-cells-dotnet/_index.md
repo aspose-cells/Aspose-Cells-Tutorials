@@ -136,20 +136,20 @@ Készen állsz, hogy az Excel-stílusodat a következő szintre emeld? Alkalmazd
 
 ## GYIK szekció
 
-1. **Használhatom az Aspose.Cells-t licenc vásárlása nélkül?**  
-   Igen, elkezdheti egy ingyenes próbaverzióval, vagy kérhet ideiglenes licencet kiértékelési célokra.
-   
-2. **Hogyan befolyásolja a stílusok újrafelhasználása a fájl teljesítményét?**  
-   A stílusok újrafelhasználása csökkenti a redundanciát és javítja a betöltési időket az erőforrás-felhasználás minimalizálásával.
+**Használhatom az Aspose.Cells-t licenc vásárlása nélkül?**  
+Igen, elkezdheti egy ingyenes próbaverzióval, vagy kérhet ideiglenes licencet kiértékelési célokra.
 
-3. **Milyen gyakori problémák merülhetnek fel a stílusok alkalmazása során?**  
-   Győződjön meg a helyes cellahivatkozásokról, és ellenőrizze, hogy a `Style` Az objektum megfelelően van konfigurálva az alkalmazás előtt.
+**Hogyan befolyásolja a stílusok újrafelhasználása a fájl teljesítményét?**  
+A stílusok újrafelhasználása csökkenti a redundanciát és javítja a betöltési időket az erőforrás-felhasználás minimalizálásával.
 
-4. **Alkalmazhatok stílusokat egyszerre több munkalapra?**  
-   Igen, haladjon végig minden egyes munkalapon, és alkalmazzon stílusokat a dokumentumok közötti egységesség érdekében.
+**Milyen gyakori problémák merülhetnek fel a stílusok alkalmazása során?**  
+Győződjön meg a helyes cellahivatkozásokról, és ellenőrizze, hogy a `Style` Az objektum megfelelően van konfigurálva az alkalmazás előtt.
 
-5. **Lehetséges az alkalmazott stílusok visszaállítása?**  
-   A stílusokat eltávolíthatja vagy felülírhatja új konfigurációk alkalmazásával a kívánt cellákon.
+**Alkalmazhatok stílusokat egyszerre több munkalapra?**  
+Igen, haladjon végig minden egyes munkalapon, és alkalmazzon stílusokat a dokumentumok közötti egységesség érdekében.
+
+**Lehetséges az alkalmazott stílusok visszaállítása?**  
+A stílusokat eltávolíthatja vagy felülírhatja új konfigurációk alkalmazásával a kívánt cellákon.
 
 ## Erőforrás
 

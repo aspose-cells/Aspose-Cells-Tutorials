@@ -145,16 +145,21 @@ Bu kılavuzda, .NET'te Aspose.Cells kullanarak PivotTable oluşturmayı öğrend
 Becerilerinizi daha da ileri götürmeye hazır mısınız? Aspose.Cells kullanarak bir çözüm uygulamayı deneyin ve veri görselleştirme yeteneklerinizi nasıl dönüştürdüğünü görün!
 
 ## SSS Bölümü
-1. **Aspose.Cells'in .NET uygulamalarındaki birincil kullanımı nedir?**
-   - Öncelikle Microsoft Office'in kurulmasına gerek kalmadan Excel dosyaları oluşturmak, düzenlemek ve dışa aktarmak için kullanılır.
-2. **Birden fazla alana sahip karmaşık pivot tablolar oluşturabilir miyim?**
-   - Evet, kapsamlı PivotTable'lar oluşturmak için birden fazla alanı farklı alanlara (satır, sütun, veri) sürükleyebilirsiniz.
-3. **Projemde Aspose.Cells için lisansları nasıl yönetebilirim?**
-   - Proje dizininize eklenmiş ve çalışma zamanında yüklenmiş geçerli bir lisans dosyasına ihtiyacınız var.
-4. **Pivot tablo kurulumunda karşılaşılan yaygın sorunlar nelerdir?**
-   - Yaygın sorunlar arasında yanlış veri aralığı referansları ve yanlış yapılandırılmış alan dizinleri yer alır.
-5. **Aspose.Cells'in ücretsiz deneme sürümünde herhangi bir sınırlama var mı?**
-   - Ücretsiz deneme sürümü özellikleri test etmenize olanak tanır; ancak işlevselliği sınırlayabilir veya belgelerinize filigran ekleyebilir.
+
+**Aspose.Cells'in .NET uygulamalarındaki birincil kullanımı nedir?**  
+Öncelikle Microsoft Office'in kurulmasına gerek kalmadan Excel dosyaları oluşturmak, düzenlemek ve dışa aktarmak için kullanılır.
+
+**Birden fazla alana sahip karmaşık pivot tablolar oluşturabilir miyim?**  
+Evet, kapsamlı PivotTable'lar oluşturmak için birden fazla alanı farklı alanlara (satır, sütun, veri) sürükleyebilirsiniz.
+
+**Projemde Aspose.Cells için lisansları nasıl yönetebilirim?**  
+Proje dizininize eklenmiş ve çalışma zamanında yüklenmiş geçerli bir lisans dosyasına ihtiyacınız var.
+
+**Pivot tablo kurulumunda karşılaşılan yaygın sorunlar nelerdir?**  
+Yaygın sorunlar arasında yanlış veri aralığı referansları ve yanlış yapılandırılmış alan dizinleri yer alır.
+
+**Aspose.Cells'in ücretsiz deneme sürümünde herhangi bir sınırlama var mı?**  
+Ücretsiz deneme sürümü özellikleri test etmenize olanak tanır; ancak işlevselliği sınırlayabilir veya belgelerinize filigran ekleyebilir.
 
 ## Kaynaklar
 Daha fazla araştırma ve destek için:

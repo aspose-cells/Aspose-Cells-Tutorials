@@ -135,16 +135,21 @@ In this guide, you’ve learned how to leverage Aspose.Cells for .NET to protect
 To further explore what Aspose.Cells can do, consider diving into more advanced features like conditional formatting and chart manipulation. Try implementing these skills in your next project and watch how they streamline your workflow!
 
 ## FAQ Section
-1. **How do I apply protection to multiple rows?**
-   - Use `ApplyRowStyle` within a loop for each row you wish to lock.
-2. **Can I protect both rows and columns simultaneously?**
-   - Yes, combine the techniques shown here to secure both rows and columns as needed.
-3. **Is it possible to selectively unlock certain cells in a locked row?**
-   - Absolutely, apply styles directly to specific cells even within protected rows.
-4. **What are some common issues when setting protection?**
-   - Ensure all necessary licenses and permissions are set correctly; otherwise, protection might not apply as expected.
-5. **How do I ensure my application handles large Excel files efficiently with Aspose.Cells?**
-   - Utilize memory management best practices such as disposing of unused objects promptly.
+
+**How do I apply protection to multiple rows?**  
+Use `ApplyRowStyle` within a loop for each row you wish to lock.
+
+**Can I protect both rows and columns simultaneously?**  
+Yes, combine the techniques shown here to secure both rows and columns as needed.
+
+**Is it possible to selectively unlock certain cells in a locked row?**  
+Absolutely, apply styles directly to specific cells even within protected rows.
+
+**What are some common issues when setting protection?**  
+Ensure all necessary licenses and permissions are set correctly; otherwise, protection might not apply as expected.
+
+**How do I ensure my application handles large Excel files efficiently with Aspose.Cells?**  
+Utilize memory management best practices such as disposing of unused objects promptly.
 
 ## Resources
 - [Aspose.Cells Documentation](https://reference.aspose.com/cells/net/)

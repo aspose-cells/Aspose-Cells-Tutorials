@@ -147,16 +147,20 @@ Trong hướng dẫn này, bạn đã học cách tạo và định dạng sổ 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Cells dành cho .NET là gì?**
-   - Một thư viện toàn diện để quản lý các tệp Excel theo chương trình trong môi trường .NET.
-2. **Làm thế nào để cài đặt Aspose.Cells cho .NET?**
-   - Sử dụng .NET CLI hoặc NuGet Package Manager để thêm nó dưới dạng phần phụ thuộc vào dự án của bạn.
-3. **Tôi có thể sử dụng Aspose.Cells mà không cần giấy phép không?**
-   - Có, nhưng chức năng bị hạn chế. Hãy cân nhắc việc mua giấy phép tạm thời hoặc mua giấy phép để có đầy đủ chức năng.
-4. **Những vấn đề thường gặp khi sử dụng Aspose.Cells là gì?**
-   - Đảm bảo bạn có phiên bản .NET chính xác và thư viện được cấp phép đầy đủ tính năng.
-5. **Tôi có thể tìm sự hỗ trợ ở đâu nếu gặp vấn đề?**
-   - Ghé thăm [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9) để được cộng đồng và chính quyền hỗ trợ.
+**Aspose.Cells dành cho .NET là gì?**  
+Một thư viện toàn diện để quản lý các tệp Excel theo chương trình trong môi trường .NET.
+
+**Làm thế nào để cài đặt Aspose.Cells cho .NET?**  
+Sử dụng .NET CLI hoặc NuGet Package Manager để thêm nó dưới dạng phần phụ thuộc vào dự án của bạn.
+
+**Tôi có thể sử dụng Aspose.Cells mà không cần giấy phép không?**  
+Có, nhưng chức năng bị hạn chế. Hãy cân nhắc việc mua giấy phép tạm thời hoặc mua giấy phép để có đầy đủ chức năng.
+
+**Những vấn đề thường gặp khi sử dụng Aspose.Cells là gì?**  
+Đảm bảo bạn có phiên bản .NET chính xác và thư viện được cấp phép đầy đủ tính năng.
+
+**Tôi có thể tìm sự hỗ trợ ở đâu nếu gặp vấn đề?**  
+Ghé thăm [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9) để được cộng đồng và chính quyền hỗ trợ.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/cells/net/)

@@ -139,16 +139,22 @@ Bu kılavuzu takip ederek, Aspose.Cells for Java kullanarak birleştirilmiş Exc
 - Grafik oluşturma ve formül değerlendirme gibi ek Aspose.Cells işlevlerini keşfedin.
 Daha ileri gitmeye hazır mısınız? Bu teknikleri projelerinizde uygulamaya çalışın!
 ## SSS Bölümü
-1. **Java için Aspose.Cells ne için kullanılır?**
-   - Aspose.Cells for Java, Excel dosyalarını programlı olarak oluşturmak, düzenlemek ve dönüştürmek için tasarlanmış bir kütüphanedir.
-2. **Aspose.Cells'i diğer programlama dilleriyle birlikte kullanabilir miyim?**
-   - Evet, C#, .NET, Python ve daha fazlası gibi birden fazla dili destekler.
-3. **Büyük veri kümelerini nasıl verimli bir şekilde yönetebilirim?**
-   - Aspose.Cells tarafından sağlanan parça işleme ve bellek açısından verimli yöntemleri kullanın.
-4. **Birleştirilmiş hücrelerde verilerim doğru şekilde hizalanmazsa ne yapmalıyım?**
-   - Emin olmak `setCheckMergedCells(true)` İçe aktarma sırasında hücre birleştirmeye saygı gösterilmesi etkinleştirildi.
-5. **Aspose.Cells for Java hakkında daha fazla kaynağı nerede bulabilirim?**
-   - Ayrıntılı kılavuzlar ve topluluk yardımı için aşağıdaki bağlantılardan resmi belgeleri ve destek forumlarını ziyaret edin.
+
+**Java için Aspose.Cells ne için kullanılır?**  
+Aspose.Cells for Java, Excel dosyalarını programlı olarak oluşturmak, düzenlemek ve dönüştürmek için tasarlanmış bir kütüphanedir.
+
+**Aspose.Cells'i diğer programlama dilleriyle birlikte kullanabilir miyim?**  
+Evet, C#, .NET, Python ve daha fazlası gibi birden fazla dili destekler.
+
+**Büyük veri kümelerini nasıl verimli bir şekilde yönetebilirim?**  
+Aspose.Cells tarafından sağlanan parça işleme ve bellek açısından verimli yöntemleri kullanın.
+
+**Birleştirilmiş hücrelerde verilerim doğru şekilde hizalanmazsa ne yapmalıyım?**  
+Emin olmak `setCheckMergedCells(true)` İçe aktarma sırasında hücre birleştirmeye saygı gösterilmesi etkinleştirildi.
+
+**Aspose.Cells for Java hakkında daha fazla kaynağı nerede bulabilirim?**  
+Ayrıntılı kılavuzlar ve topluluk yardımı için aşağıdaki bağlantılardan resmi belgeleri ve destek forumlarını ziyaret edin.
+
 ## Kaynaklar
 - **Belgeler:** [Java için Aspose.Cells Belgeleri](https://reference.aspose.com/cells/java/)
 - **İndirmek:** [Aspose.Cells Sürümleri](https://releases.aspose.com/cells/java/)

@@ -112,16 +112,21 @@ Seguindo este tutorial, você aprendeu a criar e configurar pastas de trabalho c
 **Tente implementar essas técnicas** em seus projetos hoje e libere todo o potencial de lidar com grandes conjuntos de dados com facilidade!
 
 ## Seção de perguntas frequentes
-1. **Como gerencio as configurações de memória para várias planilhas?**
-   - Aplicar `MEMORY_PREFERENCE` individualmente para cada coleção de células da planilha, conforme mostrado acima.
-2. **Qual é a melhor prática para lidar com planilhas muito grandes?**
-   - Use APIs de streaming e defina a preferência de memória da pasta de trabalho para otimizar o uso de recursos.
-3. **Posso alternar entre diferentes configurações de memória dinamicamente?**
-   - Sim, ajuste o `MemorySetting` com base nas necessidades atuais de processamento de dados do seu aplicativo.
-4. **E se meu aplicativo ainda apresentar problemas de desempenho?**
-   - Revise a alocação de recursos, simplifique as operações de dados e considere atualizar seu hardware para melhor desempenho.
-5. **Onde posso encontrar documentação mais detalhada sobre os recursos do Aspose.Cells?**
-   - Visita [Documentação do Aspose.Cells](https://reference.aspose.com/cells/java/) para guias abrangentes e referências de API.
+
+**Como gerencio as configurações de memória para várias planilhas?**  
+Aplicar `MEMORY_PREFERENCE` individualmente para cada coleção de células da planilha, conforme mostrado acima.
+
+**Qual é a melhor prática para lidar com planilhas muito grandes?**  
+Use APIs de streaming e defina a preferência de memória da pasta de trabalho para otimizar o uso de recursos.
+
+**Posso alternar entre diferentes configurações de memória dinamicamente?**  
+Sim, ajuste o `MemorySetting` com base nas necessidades atuais de processamento de dados do seu aplicativo.
+
+**E se meu aplicativo ainda apresentar problemas de desempenho?**  
+Revise a alocação de recursos, simplifique as operações de dados e considere atualizar seu hardware para melhor desempenho.
+
+**Onde posso encontrar documentação mais detalhada sobre os recursos do Aspose.Cells?**  
+Visita [Documentação do Aspose.Cells](https://reference.aspose.com/cells/java/) para guias abrangentes e referências de API.
 
 ## Recursos
 - **Documentação:** [Guia Completo](https://reference.aspose.com/cells/java/)

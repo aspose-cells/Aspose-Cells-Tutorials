@@ -129,16 +129,21 @@ Explorez des fonctionnalités supplémentaires d'Aspose.Cells telles que la cré
 **Essayez de mettre en œuvre ces solutions dès aujourd’hui** et voyez comment ils peuvent transformer vos capacités de gestion Excel en .NET !
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Cells pour .NET ?**
-   - Il s'agit d'une bibliothèque qui permet aux développeurs de travailler avec des fichiers Excel par programmation dans des applications .NET.
-2. **Comment installer Aspose.Cells ?**
-   - Utilisez l’interface de ligne de commande .NET ou le gestionnaire de packages comme indiqué dans la section de configuration ci-dessus.
-3. **Puis-je utiliser cette méthode avec des feuilles protégées par mot de passe ?**
-   - Oui, mais vous devrez déverrouiller la feuille à l’aide de méthodes supplémentaires fournies par Aspose.Cells.
-4. **Que faire si le nom de ma feuille de calcul contient des espaces ?**
-   - Placez le nom de la feuille entre guillemets lorsque vous y accédez : `workbook.Worksheets["Sheet Name"]`.
-5. **Existe-t-il une limite au nombre de feuilles de calcul auxquelles je peux accéder de cette manière ?**
-   - Il n'y a pas de limite inhérente, mais les performances peuvent être affectées avec des fichiers très volumineux ou de nombreuses feuilles.
+
+**Qu'est-ce qu'Aspose.Cells pour .NET ?**  
+Il s'agit d'une bibliothèque qui permet aux développeurs de travailler avec des fichiers Excel par programmation dans des applications .NET.
+
+**Comment installer Aspose.Cells ?**  
+Utilisez l’interface de ligne de commande .NET ou le gestionnaire de packages comme indiqué dans la section de configuration ci-dessus.
+
+**Puis-je utiliser cette méthode avec des feuilles protégées par mot de passe ?**  
+Oui, mais vous devrez déverrouiller la feuille à l’aide de méthodes supplémentaires fournies par Aspose.Cells.
+
+**Que faire si le nom de ma feuille de calcul contient des espaces ?**  
+Placez le nom de la feuille entre guillemets lorsque vous y accédez : `workbook.Worksheets["Sheet Name"]`.
+
+**Existe-t-il une limite au nombre de feuilles de calcul auxquelles je peux accéder de cette manière ?**  
+Il n'y a pas de limite inhérente, mais les performances peuvent être affectées avec des fichiers très volumineux ou de nombreuses feuilles.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/cells/net/)

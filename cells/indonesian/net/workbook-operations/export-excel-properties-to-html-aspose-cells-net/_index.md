@@ -145,20 +145,20 @@ Készen állsz kipróbálni? Alkalmazd a megoldást a projektjeidben még ma!
 
 ## GYIK szekció
 
-1. **Exportálhatok csak bizonyos munkalapokat HTML-be?**  
-   Igen, beállíthatja `HtmlSaveOptions` a kiválasztott munkalapok exportálásához munkalapindexek használatával.
+**Exportálhatok csak bizonyos munkalapokat HTML-be?**  
+Igen, beállíthatja `HtmlSaveOptions` a kiválasztott munkalapok exportálásához munkalapindexek használatával.
 
-2. **Mi van, ha az Excel fájlom diagramokat és képeket tartalmaz? Hogyan kezeli a rendszer ezeket az exportálás során?**  
-   A diagramok és képek automatikusan HTML-megfelelőikké konvertálódnak a webes kompatibilitás érdekében.
+**Mi van, ha az Excel fájlom diagramokat és képeket tartalmaz? Hogyan kezeli a rendszer ezeket az exportálás során?**  
+A diagramok és képek automatikusan HTML-megfelelőikké konvertálódnak a webes kompatibilitás érdekében.
 
-3. **Megtartható az eredeti formázás HTML-ben?**  
-   Az Aspose.Cells célja a lehető legtöbb formázás megőrzése, de az összetett Excel-funkciók manuális módosítást igényelhetnek az exportálás után.
+**Megtartható az eredeti formázás HTML-ben?**  
+Az Aspose.Cells célja a lehető legtöbb formázás megőrzése, de az összetett Excel-funkciók manuális módosítást igényelhetnek az exportálás után.
 
-4. **Hogyan kezelhetek nagy fájlokat anélkül, hogy elfogyna a memória?**  
-   Fontold meg a fájlok darabokban történő feldolgozását, vagy az Aspose.Cells streamelési képességeinek használatát, ha elérhetők az általad használt verzióban.
+**Hogyan kezelhetek nagy fájlokat anélkül, hogy elfogyna a memória?**  
+Fontold meg a fájlok darabokban történő feldolgozását, vagy az Aspose.Cells streamelési képességeinek használatát, ha elérhetők az általad használt verzióban.
 
-5. **Hol találok további, speciális testreszabási lehetőségeket a HTML exportáláshoz?**  
-   Látogassa meg a [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/) a funkciók és beállítások átfogó listájáért.
+**Hol találok további, speciális testreszabási lehetőségeket a HTML exportáláshoz?**  
+Látogassa meg a [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/) a funkciók és beállítások átfogó listájáért.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells .NET referencia](https://reference.aspose.com/cells/net/)

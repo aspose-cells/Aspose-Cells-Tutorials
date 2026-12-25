@@ -125,16 +125,21 @@ Bekijk vervolgens de andere opties voor het aanpassen van grafieken die Aspose.C
 Klaar om het uit te proberen? Duik in de [Aspose-documentatie](https://reference.aspose.com/cells/net/) voor meer gedetailleerde inzichten!
 
 ## FAQ-sectie
-1. **Wat is Aspose.Cells voor .NET?**
-   - Een bibliotheek waarmee Excel-bestanden in .NET-toepassingen kunnen worden bewerkt en die functies biedt zoals het maken van grafieken en het invoegen van afbeeldingen.
-2. **Kan ik meerdere afbeeldingen aan één grafiek toevoegen?**
-   - Ja, herhaal de `chart.Shapes` verzameling om zoveel afbeeldingen toe te voegen als nodig is.
-3. **Hoe kan ik grote afbeeldingen efficiënt verwerken?**
-   - Optimaliseer uw afbeeldingen voordat u ze toevoegt en beheer streambronnen effectief om geheugenlekken te voorkomen.
-4. **Is Aspose.Cells compatibel met alle .NET-versies?**
-   - Het ondersteunt verschillende .NET-frameworks; controleer de [documentatie](https://reference.aspose.com/cells/net/) voor specifieke compatibiliteitsdetails.
-5. **Wat zijn enkele veelvoorkomende problemen bij het toevoegen van afbeeldingen?**
-   - Veelvoorkomende valkuilen zijn onder meer onjuiste padverwijzingen en geheugenlekken doordat streams niet goed worden gesloten.
+
+**Wat is Aspose.Cells voor .NET?**  
+Een bibliotheek waarmee Excel-bestanden in .NET-toepassingen kunnen worden bewerkt en die functies biedt zoals het maken van grafieken en het invoegen van afbeeldingen.
+
+**Kan ik meerdere afbeeldingen aan één grafiek toevoegen?**  
+Ja, herhaal de `chart.Shapes` verzameling om zoveel afbeeldingen toe te voegen als nodig is.
+
+**Hoe kan ik grote afbeeldingen efficiënt verwerken?**  
+Optimaliseer uw afbeeldingen voordat u ze toevoegt en beheer streambronnen effectief om geheugenlekken te voorkomen.
+
+**Is Aspose.Cells compatibel met alle .NET-versies?**  
+Het ondersteunt verschillende .NET-frameworks; controleer de [documentatie](https://reference.aspose.com/cells/net/) voor specifieke compatibiliteitsdetails.
+
+**Wat zijn enkele veelvoorkomende problemen bij het toevoegen van afbeeldingen?**  
+Veelvoorkomende valkuilen zijn onder meer onjuiste padverwijzingen en geheugenlekken doordat streams niet goed worden gesloten.
 
 ## Bronnen
 - **Documentatie:** [Aspose.Cells .NET-referentie](https://reference.aspose.com/cells/net/)

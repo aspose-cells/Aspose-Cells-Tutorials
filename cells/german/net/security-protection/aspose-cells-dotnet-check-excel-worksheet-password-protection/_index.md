@@ -131,20 +131,20 @@ Bereit zum Einstieg? Versuchen Sie, diese Lösung in Ihrem nächsten Projekt zu 
 
 ## FAQ-Bereich
 
-1. **Wofür wird Aspose.Cells für .NET verwendet?** 
-   Aspose.Cells für .NET ist eine Bibliothek zur Bearbeitung von Excel-Dateien, einschließlich des programmgesteuerten Lesens, Schreibens und Änderns von Tabellenkalkulationen.
+**Wofür wird Aspose.Cells für .NET verwendet?**  
+Aspose.Cells für .NET ist eine Bibliothek zur Bearbeitung von Excel-Dateien, einschließlich des programmgesteuerten Lesens, Schreibens und Änderns von Tabellenkalkulationen.
 
-2. **Wie überprüfe ich, ob eine gesamte Arbeitsmappe kennwortgeschützt ist?**
-   Sie können `Workbook.Settings.Password` um zu überprüfen, ob für die Arbeitsmappe selbst ein Kennwort festgelegt ist.
+**Wie überprüfe ich, ob eine gesamte Arbeitsmappe kennwortgeschützt ist?**  
+Sie können `Workbook.Settings.Password` um zu überprüfen, ob für die Arbeitsmappe selbst ein Kennwort festgelegt ist.
 
-3. **Kann Aspose.Cells große Excel-Dateien effizient verarbeiten?**
-   Ja, es unterstützt die Verarbeitung großer Dateien mit optimierten Leistungstechniken.
+**Kann Aspose.Cells große Excel-Dateien effizient verarbeiten?**  
+Ja, es unterstützt die Verarbeitung großer Dateien mit optimierten Leistungstechniken.
 
-4. **Gibt es Unterstützung für verschiedene .NET-Versionen?**
-   Aspose.Cells ist mit mehreren .NET-Frameworks kompatibel, einschließlich .NET Core und .NET Framework.
+**Gibt es Unterstützung für verschiedene .NET-Versionen?**  
+Aspose.Cells ist mit mehreren .NET-Frameworks kompatibel, einschließlich .NET Core und .NET Framework.
 
-5. **Wo finde ich weitere Beispiele zur Verwendung von Aspose.Cells?**
-   Besuchen Sie die [Aspose-Dokumentation](https://reference.aspose.com/cells/net/) um weitere Anwendungsfälle und Funktionen zu erkunden.
+**Wo finde ich weitere Beispiele zur Verwendung von Aspose.Cells?**  
+Besuchen Sie die [Aspose-Dokumentation](https://reference.aspose.com/cells/net/) um weitere Anwendungsfälle und Funktionen zu erkunden.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose.Cells für .NET-Dokumentation](https://reference.aspose.com/cells/net/)

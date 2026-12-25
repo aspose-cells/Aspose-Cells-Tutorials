@@ -113,16 +113,21 @@ This tutorial showed you how to use Aspose.Cells for .NET to style Excel tables 
 - Explore other functionalities like charting or pivot tables.
 
 ## FAQ Section
-1. **How do I change table styles for multiple cells?**
-   - Use a loop to iterate over the desired range of cells and apply styles programmatically.
-2. **Can I use Aspose.Cells without purchasing a license?**
-   - Yes, you can try its features with a temporary trial license.
-3. **What file formats are supported by Aspose.Cells for conversion?**
-   - It supports Excel formats like XLSX, XLS, and CSV among others.
-4. **How do I handle large datasets efficiently in Aspose.Cells?**
-   - Utilize memory management techniques and optimize data processing logic.
-5. **Where can I find more resources on Aspose.Cells?**
-   - Visit the [Aspose documentation](https://reference.aspose.com/cells/net/) for comprehensive guides and examples.
+
+**How do I change table styles for multiple cells?**  
+Use a loop to iterate over the desired range of cells and apply styles programmatically.
+
+**Can I use Aspose.Cells without purchasing a license?**  
+Yes, you can try its features with a temporary trial license.
+
+**What file formats are supported by Aspose.Cells for conversion?**  
+It supports Excel formats like XLSX, XLS, and CSV among others.
+
+**How do I handle large datasets efficiently in Aspose.Cells?**  
+Utilize memory management techniques and optimize data processing logic.
+
+**Where can I find more resources on Aspose.Cells?**  
+Visit the [Aspose documentation](https://reference.aspose.com/cells/net/) for comprehensive guides and examples.
 
 ## Resources
 - Documentation: [Aspose.Cells .NET Reference](https://reference.aspose.com/cells/net/)

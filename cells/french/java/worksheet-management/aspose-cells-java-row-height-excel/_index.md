@@ -160,20 +160,20 @@ Prêt à essayer ? Mettez en pratique ce que vous avez appris aujourd'hui dans 
 
 ## Section FAQ
 
-1. **Quelle est la meilleure façon d’installer Aspose.Cells pour Java ?**
-   - Utilisez les dépendances Maven ou Gradle pour une intégration transparente dans votre processus de construction.
+**Quelle est la meilleure façon d’installer Aspose.Cells pour Java ?**  
+Utilisez les dépendances Maven ou Gradle pour une intégration transparente dans votre processus de construction.
 
-2. **Puis-je définir les hauteurs de ligne de manière dynamique en fonction du contenu ?**
-   - Oui, vous pouvez calculer et ajuster les hauteurs de ligne par programmation en analysant la taille du contenu.
+**Puis-je définir les hauteurs de ligne de manière dynamique en fonction du contenu ?**  
+Oui, vous pouvez calculer et ajuster les hauteurs de ligne par programmation en analysant la taille du contenu.
 
-3. **Que faire si mon fichier Excel est trop volumineux pour être traité efficacement ?**
-   - Envisagez d’optimiser la structure du classeur ou de traiter les données par blocs.
+**Que faire si mon fichier Excel est trop volumineux pour être traité efficacement ?**  
+Envisagez d’optimiser la structure du classeur ou de traiter les données par blocs.
 
-4. **Comment acquérir une licence temporaire pour Aspose.Cells ?**
-   - Visitez le [Page de licence temporaire](https://purchase.aspose.com/temporary-license/) sur leur site internet.
+**Comment acquérir une licence temporaire pour Aspose.Cells ?**  
+Visitez le [Page de licence temporaire](https://purchase.aspose.com/temporary-license/) sur leur site internet.
 
-5. **Où puis-je trouver plus d’exemples d’utilisation d’Aspose.Cells pour Java ?**
-   - Le [Documentation Aspose](https://reference.aspose.com/cells/java/) est une excellente ressource pour des guides détaillés et des exemples de code.
+**Où puis-je trouver plus d’exemples d’utilisation d’Aspose.Cells pour Java ?**  
+Le [Documentation Aspose](https://reference.aspose.com/cells/java/) est une excellente ressource pour des guides détaillés et des exemples de code.
 
 ## Ressources
 

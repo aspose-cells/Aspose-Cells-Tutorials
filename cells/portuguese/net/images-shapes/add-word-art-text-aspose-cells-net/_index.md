@@ -119,16 +119,21 @@ Agora você já domina como adicionar texto em Word Art com estilos integrados e
 Pronto para aprimorar seus documentos do Excel? Mergulhe no [Documentação do Aspose.Cells](https://reference.aspose.com/cells/net/) para recursos mais avançados!
 
 ## Seção de perguntas frequentes
-1. **Posso personalizar ainda mais os estilos do Word Art?**
-   - Enquanto os estilos integrados oferecem um início rápido, o Aspose.Cells permite personalização detalhada, se necessário.
-2. **Existe um limite para o número de elementos de Word Art por folha?**
-   - Não há limite rígido, mas o desempenho pode diminuir com o uso excessivo.
-3. **Como atualizo minha biblioteca Aspose.Cells?**
-   - Use os comandos NuGet ou baixe a versão mais recente em [Página de lançamentos da Aspose](https://releases.aspose.com/cells/net/).
-4. **O Word Art pode ser usado no Excel Online?**
-   - Sim, desde que você salve em um formato compatível, como .xlsx.
-5. **O que acontece se eu não tiver uma licença para o Aspose.Cells?**
-   - A biblioteca ainda funcionará, mas com limitações, como marcas d'água e restrições em determinados recursos.
+
+**Posso personalizar ainda mais os estilos do Word Art?**  
+Enquanto os estilos integrados oferecem um início rápido, o Aspose.Cells permite personalização detalhada, se necessário.
+
+**Existe um limite para o número de elementos de Word Art por folha?**  
+Não há limite rígido, mas o desempenho pode diminuir com o uso excessivo.
+
+**Como atualizo minha biblioteca Aspose.Cells?**  
+Use os comandos NuGet ou baixe a versão mais recente em [Página de lançamentos da Aspose](https://releases.aspose.com/cells/net/).
+
+**O Word Art pode ser usado no Excel Online?**  
+Sim, desde que você salve em um formato compatível, como .xlsx.
+
+**O que acontece se eu não tiver uma licença para o Aspose.Cells?**  
+A biblioteca ainda funcionará, mas com limitações, como marcas d'água e restrições em determinados recursos.
 
 ## Recursos
 - **Documentação**: [Documentação do Aspose.Cells](https://reference.aspose.com/cells/net/)

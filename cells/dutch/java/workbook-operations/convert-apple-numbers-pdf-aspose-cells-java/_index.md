@@ -155,16 +155,20 @@ Probeer de oplossing zelf uit met een gratis proefversie en ontdek meer op [Offi
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Cells voor Java?**
-   - Het is een robuuste bibliotheek waarmee u spreadsheets kunt verwerken in Java-toepassingen.
-2. **Kan ik Aspose.Cells ook gebruiken om Excel-bestanden te converteren?**
-   - Ja, het ondersteunt verschillende formaten, waaronder Excel en Numbers.
-3. **Zijn er kosten verbonden aan het gebruik van Aspose.Cells?**
-   - Er is een gratis proefversie beschikbaar. Voor uitgebreide functies is een licentie vereist.
-4. **Hoe ga ik om met fouten bij het laden van een spreadsheet?**
-   - Controleer of het bestandspad correct is en of u ondersteunde indelingen gebruikt.
-5. **Wat zijn de systeemvereisten voor het uitvoeren van Aspose.Cells?**
-   - Java 8 of hoger wordt aanbevolen; geen specifieke hardwarebeperkingen buiten de typische toepassingsvereisten.
+**Wat is Aspose.Cells voor Java?**  
+Het is een robuuste bibliotheek waarmee u spreadsheets kunt verwerken in Java-toepassingen.
+
+**Kan ik Aspose.Cells ook gebruiken om Excel-bestanden te converteren?**  
+Ja, het ondersteunt verschillende formaten, waaronder Excel en Numbers.
+
+**Zijn er kosten verbonden aan het gebruik van Aspose.Cells?**  
+Er is een gratis proefversie beschikbaar. Voor uitgebreide functies is een licentie vereist.
+
+**Hoe ga ik om met fouten bij het laden van een spreadsheet?**  
+Controleer of het bestandspad correct is en of u ondersteunde indelingen gebruikt.
+
+**Wat zijn de systeemvereisten voor het uitvoeren van Aspose.Cells?**  
+Java 8 of hoger wordt aanbevolen; geen specifieke hardwarebeperkingen buiten de typische toepassingsvereisten.
 
 ## Bronnen
 

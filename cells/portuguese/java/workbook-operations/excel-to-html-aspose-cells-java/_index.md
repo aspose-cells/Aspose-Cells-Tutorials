@@ -114,16 +114,21 @@ Utilizando o Aspose.Cells para Java, você pode converter planilhas do Excel par
 Pronto para converter suas próprias planilhas? Comece integrando os passos descritos acima ao seu projeto hoje mesmo!
 
 ## Seção de perguntas frequentes
-1. **Para que é usado o Aspose.Cells para Java?**
-   - É uma biblioteca que facilita a criação, manipulação e conversão de arquivos Excel em aplicativos Java.
-2. **Como posso garantir que minha saída HTML mantenha a formatação?**
-   - Usar `HtmlSaveOptions` com `setPresentationPreference(true)` para melhorar a apresentação visual do seu arquivo HTML.
-3. **O Aspose.Cells pode manipular arquivos grandes do Excel com eficiência?**
-   - Sim, usando APIs de streaming e otimizando o gerenciamento de memória em Java.
-4. **É possível converter várias planilhas em páginas HTML separadas?**
-   - Embora não seja abordado diretamente aqui, você pode iterar por cada planilha e salvá-las individualmente com suas opções específicas.
-5. **Como soluciono problemas comuns com o Aspose.Cells?**
-   - Verifique o [Fórum de suporte Aspose](https://forum.aspose.com/c/cells/9) para obter soluções ou entre em contato com a equipe de suporte.
+
+**Para que é usado o Aspose.Cells para Java?**  
+É uma biblioteca que facilita a criação, manipulação e conversão de arquivos Excel em aplicativos Java.
+
+**Como posso garantir que minha saída HTML mantenha a formatação?**  
+Usar `HtmlSaveOptions` com `setPresentationPreference(true)` para melhorar a apresentação visual do seu arquivo HTML.
+
+**O Aspose.Cells pode manipular arquivos grandes do Excel com eficiência?**  
+Sim, usando APIs de streaming e otimizando o gerenciamento de memória em Java.
+
+**É possível converter várias planilhas em páginas HTML separadas?**  
+Embora não seja abordado diretamente aqui, você pode iterar por cada planilha e salvá-las individualmente com suas opções específicas.
+
+**Como soluciono problemas comuns com o Aspose.Cells?**  
+Verifique o [Fórum de suporte Aspose](https://forum.aspose.com/c/cells/9) para obter soluções ou entre em contato com a equipe de suporte.
 
 ## Recursos
 - **Documentação**: [Referência Java Aspose.Cells](https://reference.aspose.com/cells/java/)

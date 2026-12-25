@@ -138,16 +138,21 @@ Nagy adathalmazokkal való munka során a következőket kell figyelembe venni:
 Most már elsajátítottad az Excel-munkafüzetek létrehozásának és formázásának az Aspose.Cells for Java segítségével. A következő lépéseket követve hatékonyan automatizálhatod és fejlesztheted az Excel-fájlkezelési feladataidat. Az Aspose.Cells további funkcióinak megismeréséhez merülj el a dokumentációban, vagy próbálj ki néhány speciális funkciót, például a diagramkészítést és a kimutatástáblákat.
 
 ## GYIK szekció
-1. **Hogyan állíthatok be felső indexű szöveget alsó index helyett?**
-   - Használat `font.setSuperscript(true);` helyett `setSubscript()`.
-2. **Az Aspose.Cells hatékonyan tudja kezelni a nagy Excel fájlokat?**
-   - Igen, nagy adathalmazok kezelésére van optimalizálva minimális memóriaigény mellett.
-3. **Van mód feltételes formázás alkalmazására az Aspose.Cells Java használatával?**
-   - Igen, az Aspose.Cells támogatja a feltételes formázást, amely lehetővé teszi a cellák dinamikus formázását az értékeik alapján.
-4. **Hogyan menthetem el a munkafüzetet különböző formátumokban?**
-   - Használat `workbook.save("path/to/file", SaveFormat.XLSX);` ahol `SaveFormat` megadja a kívánt formátumot.
-5. **Integrálható-e az Aspose.Cells Java keretrendszerekkel, mint például a Spring vagy a Hibernate?**
-   - Természetesen zökkenőmentesen integrálható bármilyen Java alapú alkalmazáskörnyezetbe.
+
+**Hogyan állíthatok be felső indexű szöveget alsó index helyett?**  
+Használat `font.setSuperscript(true);` helyett `setSubscript()`.
+
+**Az Aspose.Cells hatékonyan tudja kezelni a nagy Excel fájlokat?**  
+Igen, nagy adathalmazok kezelésére van optimalizálva minimális memóriaigény mellett.
+
+**Van mód feltételes formázás alkalmazására az Aspose.Cells Java használatával?**  
+Igen, az Aspose.Cells támogatja a feltételes formázást, amely lehetővé teszi a cellák dinamikus formázását az értékeik alapján.
+
+**Hogyan menthetem el a munkafüzetet különböző formátumokban?**  
+Használat `workbook.save("path/to/file", SaveFormat.XLSX);` ahol `SaveFormat` megadja a kívánt formátumot.
+
+**Integrálható-e az Aspose.Cells Java keretrendszerekkel, mint például a Spring vagy a Hibernate?**  
+Természetesen zökkenőmentesen integrálható bármilyen Java alapú alkalmazáskörnyezetbe.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells Java-referenciához](https://reference.aspose.com/cells/java/)

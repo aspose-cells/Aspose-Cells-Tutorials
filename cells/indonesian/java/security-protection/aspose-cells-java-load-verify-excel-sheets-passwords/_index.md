@@ -133,16 +133,21 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara memuat buku kerja Exce
 **Következő lépések:** Jelajahi fitur-fitur tambahan yang ditawarkan oleh Aspose.Cells untuk lebih meningkatkan fungsionalitas aplikasi Anda. Cobalah menerapkan solusi ini dalam sebuah proyek hari ini!
 
 ## GYIK szekció
-1. **Apa itu Aspose.Cells untuk Java?**
-   Pustaka canggih yang memungkinkan pengembang bekerja dengan berkas Excel secara terprogram tanpa perlu menginstal Microsoft Office.
-2. **Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**
-   Gunakan metode seperti `Workbook.setMemorySetting()` untuk mengelola penggunaan memori secara efektif saat bekerja dengan file besar.
-3. **Bisakah Aspose.Cells berjalan pada platform Java apa pun?**
-   Ya, ini kompatibel dengan semua platform Java utama, termasuk JDK 8 dan yang lebih tinggi.
-4. **Apa manfaat memverifikasi kata sandi lembar kerja secara terprogram?**
-   Ini meningkatkan keamanan data dengan memastikan hanya akses yang sah ke lembar yang dilindungi.
-5. **Bagaimana cara mengintegrasikan Aspose.Cells dengan sistem lain?**
-   Gunakan API yang luas untuk terhubung dengan basis data atau layanan web untuk solusi manajemen data yang komprehensif.
+
+**Apa itu Aspose.Cells untuk Java?**  
+Pustaka canggih yang memungkinkan pengembang bekerja dengan berkas Excel secara terprogram tanpa perlu menginstal Microsoft Office.
+
+**Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**  
+Gunakan metode seperti `Workbook.setMemorySetting()` untuk mengelola penggunaan memori secara efektif saat bekerja dengan file besar.
+
+**Bisakah Aspose.Cells berjalan pada platform Java apa pun?**  
+Ya, ini kompatibel dengan semua platform Java utama, termasuk JDK 8 dan yang lebih tinggi.
+
+**Apa manfaat memverifikasi kata sandi lembar kerja secara terprogram?**  
+Ini meningkatkan keamanan data dengan memastikan hanya akses yang sah ke lembar yang dilindungi.
+
+**Bagaimana cara mengintegrasikan Aspose.Cells dengan sistem lain?**  
+Gunakan API yang luas untuk terhubung dengan basis data atau layanan web untuk solusi manajemen data yang komprehensif.
 
 ## Erőforrás
 - **Dokumentáció:** [Referensi Java Aspose.Cells](https://reference.aspose.com/cells/java/)

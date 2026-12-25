@@ -138,16 +138,21 @@ Megtanultad, hogyan adhatsz hozzá képfejléceket az Excelben az Aspose.Cells f
 További olvasmányokért és támogatásért látogasson el a következő oldalra: [Az Aspose dokumentációja](https://reference.aspose.com/cells/java/).
 
 ## GYIK szekció
-1. **Használhatok más képformátumokat?**
-   - Igen, a JPEG, PNG és BMP formátumok támogatottak.
-2. **Hogyan lehet fejléceket alkalmazni az összes oldalra?**
-   - Eltávolítás `setHFDiffFirst(true)` és globálisan konfigurálható.
-3. **Mi a helyzet az online képekkel?**
-   - Használat előtt töltse le a képet a fent látható módon.
-4. **Hatékonyan kezeli a nagy fájlokat?**
-   - Igen, megfelelő memóriakezelési gyakorlatokkal.
-5. **További példák az Aspose.Cells funkcióira?**
-   - Ellenőrzés [Az Aspose hivatalos példái](https://reference.aspose.com/cells/java/).
+
+**Használhatok más képformátumokat?**  
+Igen, a JPEG, PNG és BMP formátumok támogatottak.
+
+**Hogyan lehet fejléceket alkalmazni az összes oldalra?**  
+Eltávolítás `setHFDiffFirst(true)` és globálisan konfigurálható.
+
+**Mi a helyzet az online képekkel?**  
+Használat előtt töltse le a képet a fent látható módon.
+
+**Hatékonyan kezeli a nagy fájlokat?**  
+Igen, megfelelő memóriakezelési gyakorlatokkal.
+
+**További példák az Aspose.Cells funkcióira?**  
+Ellenőrzés [Az Aspose hivatalos példái](https://reference.aspose.com/cells/java/).
 
 ## Erőforrás
 - Dokumentáció: [Aspose.Cells Java dokumentációkhoz](https://reference.aspose.com/cells/java/)

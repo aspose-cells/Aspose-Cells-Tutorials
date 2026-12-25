@@ -116,16 +116,22 @@ Durch die Integration von Aspose.Cells in andere Systeme können Sie die Bericht
 In dieser Anleitung haben Sie gelernt, wie Sie eine Excel-Datei laden, auf bestimmte Elemente darin zugreifen und Slicer programmgesteuert mit Aspose.Cells für .NET hinzufügen. Nachdem Sie diese Kenntnisse erworben haben, können Sie weitere Funktionen von Aspose.Cells erkunden, um Ihre Datenverwaltungsfunktionen zu verbessern.
 **Nächste Schritte:** Versuchen Sie, diese Techniken in ein größeres Projekt zu integrieren, oder erkunden Sie zusätzliche Aspose.Cells-Funktionen wie Diagramme und Pivot-Tabellen.
 ## FAQ-Bereich
-1. **Wie verarbeite ich große Excel-Dateien mit Slicern?**
-   - Verwenden Sie speichereffiziente Methoden von Aspose.Cells, z. B. Streaming-APIs.
-2. **Kann ich derselben Tabelle mehrere Slicer hinzufügen?**
-   - Ja, erstellen Sie zusätzliche Slicer durch Aufrufen `worksheet.Slicers.Add()` mit unterschiedlichen Parametern.
-3. **Was ist, wenn mein Slicer nicht in Excel angezeigt wird?**
-   - Stellen Sie sicher, dass der Ausgabeverzeichnispfad korrekt ist und Ihre Arbeitsmappe erfolgreich gespeichert wird.
-4. **Kann ich das Erscheinungsbild des Slicers programmgesteuert anpassen?**
-   - Ja, Aspose.Cells ermöglicht die Anpassung von Slicer-Stilen über zusätzliche Eigenschaften.
-5. **Gibt es mit Aspose.Cells Unterstützung für andere Dateiformate?**
-   - Ja, Aspose.Cells unterstützt verschiedene Dateiformate, darunter XLSX, CSV und mehr.
+
+**Wie verarbeite ich große Excel-Dateien mit Slicern?**  
+Verwenden Sie speichereffiziente Methoden von Aspose.Cells, z. B. Streaming-APIs.
+
+**Kann ich derselben Tabelle mehrere Slicer hinzufügen?**  
+Ja, erstellen Sie zusätzliche Slicer durch Aufrufen `worksheet.Slicers.Add()` mit unterschiedlichen Parametern.
+
+**Was ist, wenn mein Slicer nicht in Excel angezeigt wird?**  
+Stellen Sie sicher, dass der Ausgabeverzeichnispfad korrekt ist und Ihre Arbeitsmappe erfolgreich gespeichert wird.
+
+**Kann ich das Erscheinungsbild des Slicers programmgesteuert anpassen?**  
+Ja, Aspose.Cells ermöglicht die Anpassung von Slicer-Stilen über zusätzliche Eigenschaften.
+
+**Gibt es mit Aspose.Cells Unterstützung für andere Dateiformate?**  
+Ja, Aspose.Cells unterstützt verschiedene Dateiformate, darunter XLSX, CSV und mehr.
+
 ## Ressourcen
 - [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/)
 - [Laden Sie Aspose.Cells für .NET herunter](https://releases.aspose.com/cells/net/)

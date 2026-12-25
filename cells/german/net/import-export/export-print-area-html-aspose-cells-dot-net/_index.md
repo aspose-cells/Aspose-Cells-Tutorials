@@ -163,20 +163,20 @@ Machen Sie den nächsten Schritt: Versuchen Sie, diese Lösungen in Ihrer eigene
 
 ## FAQ-Bereich
 
-1. **Was sind die Systemanforderungen für die Verwendung von Aspose.Cells mit .NET?**
-   - Eine kompatible Version von .NET Framework (4.7.2+) und Visual Studio oder einer ähnlichen IDE.
-   
-2. **Kann ich ganze Arbeitsblätter als HTML exportieren, anstatt nur Druckbereiche?**
-   - Ja, eingestellt `ExportPrintAreaOnly` falsch in `HtmlSaveOptions`.
+**Was sind die Systemanforderungen für die Verwendung von Aspose.Cells mit .NET?**  
+Eine kompatible Version von .NET Framework (4.7.2+) und Visual Studio oder einer ähnlichen IDE.
 
-3. **Wie kann ich große Excel-Dateien verarbeiten, ohne dass es zu Speicherproblemen kommt?**
-   - Verwenden Sie effiziente Datenverarbeitungstechniken und verwalten Sie Ressourcen, indem Sie Objekte ordnungsgemäß entsorgen.
+**Kann ich ganze Arbeitsblätter als HTML exportieren, anstatt nur Druckbereiche?**  
+Ja, eingestellt `ExportPrintAreaOnly` falsch in `HtmlSaveOptions`.
 
-4. **Ist es möglich, beim HTML-Export benutzerdefinierte Stile anzuwenden?**
-   - Ja, Sie können Stile mithilfe der Eigenschaften konfigurieren, die in `HtmlSaveOptions`.
+**Wie kann ich große Excel-Dateien verarbeiten, ohne dass es zu Speicherproblemen kommt?**  
+Verwenden Sie effiziente Datenverarbeitungstechniken und verwalten Sie Ressourcen, indem Sie Objekte ordnungsgemäß entsorgen.
 
-5. **Welcher Support ist verfügbar, wenn ich Probleme mit Aspose.Cells habe?**
-   - Besuchen Sie die Aspose-Foren oder lesen Sie die Dokumentation zur Fehlerbehebung und Community-Unterstützung.
+**Ist es möglich, beim HTML-Export benutzerdefinierte Stile anzuwenden?**  
+Ja, Sie können Stile mithilfe der Eigenschaften konfigurieren, die in `HtmlSaveOptions`.
+
+**Welcher Support ist verfügbar, wenn ich Probleme mit Aspose.Cells habe?**  
+Besuchen Sie die Aspose-Foren oder lesen Sie die Dokumentation zur Fehlerbehebung und Community-Unterstützung.
 
 ## Ressourcen
 

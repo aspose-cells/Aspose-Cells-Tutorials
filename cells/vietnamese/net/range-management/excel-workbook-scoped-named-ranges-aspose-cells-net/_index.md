@@ -136,16 +136,21 @@ Trong hướng dẫn này, chúng tôi đã đề cập đến việc tạo ph�
 - Khám phá các tính năng nâng cao của Aspose.Cells cho các dự án phức tạp hơn.
 
 ## Phần Câu hỏi thường gặp
-1. **Phạm vi tên trong phạm vi sổ làm việc là gì?**
-   Một phạm vi được đặt tên có thể truy cập trên tất cả các trang tính trong một sổ làm việc Excel, giúp tham chiếu dữ liệu thống nhất.
-2. **Tôi có thể sử dụng phạm vi được đặt tên trong công thức và biểu đồ không?**
-   Có, phạm vi được đặt tên giúp đơn giản hóa cú pháp công thức và có thể được tham chiếu trong biểu đồ để cập nhật động.
-3. **Làm thế nào để giải quyết xung đột với các phạm vi được đặt tên hiện có?**
-   Đảm bảo phạm vi mới của bạn có tên duy nhất hoặc cập nhật tên hiện có để tránh xung đột.
-4. **Aspose.Cells có miễn phí không?**
-   Có thể dùng thử giấy phép tạm thời nhưng phải mua để sử dụng lâu dài.
-5. **Tôi có thể tìm thêm tài nguyên về Aspose.Cells ở đâu?**
-   Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/cells/net/) để có hướng dẫn toàn diện và tài liệu tham khảo API.
+
+**Phạm vi tên trong phạm vi sổ làm việc là gì?**  
+Một phạm vi được đặt tên có thể truy cập trên tất cả các trang tính trong một sổ làm việc Excel, giúp tham chiếu dữ liệu thống nhất.
+
+**Tôi có thể sử dụng phạm vi được đặt tên trong công thức và biểu đồ không?**  
+Có, phạm vi được đặt tên giúp đơn giản hóa cú pháp công thức và có thể được tham chiếu trong biểu đồ để cập nhật động.
+
+**Làm thế nào để giải quyết xung đột với các phạm vi được đặt tên hiện có?**  
+Đảm bảo phạm vi mới của bạn có tên duy nhất hoặc cập nhật tên hiện có để tránh xung đột.
+
+**Aspose.Cells có miễn phí không?**  
+Có thể dùng thử giấy phép tạm thời nhưng phải mua để sử dụng lâu dài.
+
+**Tôi có thể tìm thêm tài nguyên về Aspose.Cells ở đâu?**  
+Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/cells/net/) để có hướng dẫn toàn diện và tài liệu tham khảo API.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

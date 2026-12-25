@@ -150,20 +150,21 @@ Congratulazioni! Hai imparato a usare Aspose.Cells per .NET per aggiungere una p
 **Prossimi passi:** Sperimenta diversi tipi di formati condizionali ed esplora la vasta documentazione disponibile su [Documentazione di Aspose](https://reference.aspose.com/cells/net/).
 
 ## Sezione FAQ
-1. **Come posso applicare più condizioni a un intervallo di celle?**
-   - Utilizzare aggiuntivo `AddCondition()` richiede ogni regola all'interno di un singolo `FormatConditionCollection`.
 
-2. **La formattazione condizionale può influire sulle prestazioni con set di dati di grandi dimensioni?**
-   - Sì, ove possibile, limitare il numero di regole e la dimensione degli intervalli di celle.
+**Come posso applicare più condizioni a un intervallo di celle?**  
+Utilizzare aggiuntivo `AddCondition()` richiede ogni regola all'interno di un singolo `FormatConditionCollection`.
 
-3. **È possibile utilizzare Aspose.Cells senza acquistare una licenza?**
-   - È possibile utilizzare una prova gratuita o richiedere una licenza temporanea a scopo di valutazione.
+**La formattazione condizionale può influire sulle prestazioni con set di dati di grandi dimensioni?**  
+Sì, ove possibile, limitare il numero di regole e la dimensione degli intervalli di celle.
 
-4. **Quali sono alcuni errori comuni durante la configurazione di Aspose.Cells?**
-   - Assicurati che tutti gli spazi dei nomi siano importati correttamente e che la libreria sia installata correttamente nel tuo progetto.
+**È possibile utilizzare Aspose.Cells senza acquistare una licenza?**  
+È possibile utilizzare una prova gratuita o richiedere una licenza temporanea a scopo di valutazione.
 
-5. **Come posso reimpostare la formattazione condizionale, se necessario?**
-   - Rimuovi le regole esistenti utilizzando `sheet.ConditionalFormattings.RemoveAt(index)` o cancella tutto con `sheet.ConditionalFormattings.Clear()`.
+**Quali sono alcuni errori comuni durante la configurazione di Aspose.Cells?**  
+Assicurati che tutti gli spazi dei nomi siano importati correttamente e che la libreria sia installata correttamente nel tuo progetto.
+
+**Come posso reimpostare la formattazione condizionale, se necessario?**  
+Rimuovi le regole esistenti utilizzando `sheet.ConditionalFormattings.RemoveAt(index)` o cancella tutto con `sheet.ConditionalFormattings.Clear()`.
 
 ## Risorse
 - [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/net/)

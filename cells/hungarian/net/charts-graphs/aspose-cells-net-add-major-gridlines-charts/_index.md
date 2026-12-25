@@ -134,16 +134,21 @@ Az útmutató követésével megtanultad, hogyan egészítheted ki Excel-diagram
 Készen állsz egy lépéssel továbbmenni? Kísérletezz különböző diagramtípusokkal és testreszabásokkal, vagy integráld ezeket a diagramokat egy nagyobb alkalmazás-munkafolyamatba!
 
 ## GYIK szekció
-1. **Hogyan telepíthetem az Aspose.Cells for .NET-et, ha Visual Studio 2019-et használok?**
-   - A NuGet csomagkezelő használata a kereséshez és telepítéshez `Aspose.Cells`.
-2. **Használhatom az Aspose.Cells-t anélkül, hogy azonnal licencet vásárolnék?**
-   - Igen, elkezdheti egy ingyenes próbaverzióval, vagy kérhet ideiglenes licencet.
-3. **Milyen más diagramtípusokat támogat az Aspose.Cells for .NET?**
-   - Az oszlopdiagramok mellett az Aspose.Cells támogatja a kördiagramokat, vonaldiagramokat, oszlopdiagramokat, területdiagramokat és egyebeket.
-4. **Hogyan biztosíthatom, hogy a diagramjaim professzionálisan nézzenek ki az Aspose.Cells segítségével generált Excel fájlokban?**
-   - Szabja testre a színeket, használjon rácsvonalakat és sorozatformázási lehetőségeket a letisztult megjelenés érdekében.
-5. **Vannak-e korlátozások az Aspose.Cells .NET-hez való használatának az adatméret vagy a bonyolultság tekintetében?**
-   - Bár az Aspose.Cells hatékonyan kezeli a nagy adathalmazokat, mindig figyelje a teljesítményt, amikor nagyon összetett diagramokkal dolgozik.
+
+**Hogyan telepíthetem az Aspose.Cells for .NET-et, ha Visual Studio 2019-et használok?**  
+A NuGet csomagkezelő használata a kereséshez és telepítéshez `Aspose.Cells`.
+
+**Használhatom az Aspose.Cells-t anélkül, hogy azonnal licencet vásárolnék?**  
+Igen, elkezdheti egy ingyenes próbaverzióval, vagy kérhet ideiglenes licencet.
+
+**Milyen más diagramtípusokat támogat az Aspose.Cells for .NET?**  
+Az oszlopdiagramok mellett az Aspose.Cells támogatja a kördiagramokat, vonaldiagramokat, oszlopdiagramokat, területdiagramokat és egyebeket.
+
+**Hogyan biztosíthatom, hogy a diagramjaim professzionálisan nézzenek ki az Aspose.Cells segítségével generált Excel fájlokban?**  
+Szabja testre a színeket, használjon rácsvonalakat és sorozatformázási lehetőségeket a letisztult megjelenés érdekében.
+
+**Vannak-e korlátozások az Aspose.Cells .NET-hez való használatának az adatméret vagy a bonyolultság tekintetében?**  
+Bár az Aspose.Cells hatékonyan kezeli a nagy adathalmazokat, mindig figyelje a teljesítményt, amikor nagyon összetett diagramokkal dolgozik.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/net/)

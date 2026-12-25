@@ -116,20 +116,20 @@ workbook.Save(outputDir + "outputCopyControls.xlsx");
 
 ## FAQ 섹션
 
-1. **.NET CLI를 사용하지 않으면 Aspose.Cells for .NET을 어떻게 설치합니까?** 
-   Visual Studio 내에서 패키지 관리자 콘솔을 사용할 수 있습니다. `PM> NuGet\Install-Package Aspose.Cells`.
+**.NET CLI를 사용하지 않으면 Aspose.Cells for .NET을 어떻게 설치합니까?**  
+Visual Studio 내에서 패키지 관리자 콘솔을 사용할 수 있습니다. `PM> NuGet\Install-Package Aspose.Cells`.
 
-2. **텍스트 상자와 타원 외에 다른 유형의 도형을 복사할 수 있나요?**
-   물론입니다! 도형 컬렉션에서 다양한 색인을 탐색하여 다양한 도형 유형을 찾아 복사해 보세요.
+**텍스트 상자와 타원 외에 다른 유형의 도형을 복사할 수 있나요?**  
+물론입니다! 도형 컬렉션에서 다양한 색인을 탐색하여 다양한 도형 유형을 찾아 복사해 보세요.
 
-3. **내 워크시트 이름이 "Sheet1" 및 "Result"와 다른 경우는 어떻게 되나요?**
-   코드 내에서 이 문자열을 실제 시트 이름으로 바꾸세요.
+**내 워크시트 이름이 "Sheet1" 및 "Result"와 다른 경우는 어떻게 되나요?**  
+코드 내에서 이 문자열을 실제 시트 이름으로 바꾸세요.
 
-4. **문제가 발생하면 어떻게 도움을 받을 수 있나요?**
-   방문하세요 [Aspose.Cells 포럼](https://forum.aspose.com/c/cells/9) 지원을 위해.
+**문제가 발생하면 어떻게 도움을 받을 수 있나요?**  
+방문하세요 [Aspose.Cells 포럼](https://forum.aspose.com/c/cells/9) 지원을 위해.
 
-5. **한 번에 복사할 수 있는 도형의 수에 제한이 있나요?**
-   일반적으로 파일이 매우 크고 작업도 많으면 성능이 저하될 수 있습니다. 필요에 따라 최적화하는 것을 고려하세요.
+**한 번에 복사할 수 있는 도형의 수에 제한이 있나요?**  
+일반적으로 파일이 매우 크고 작업도 많으면 성능이 저하될 수 있습니다. 필요에 따라 최적화하는 것을 고려하세요.
 
 ## 자원
 - **선적 서류 비치**: [Aspose.Cells 문서](https://reference.aspose.com/cells/net/)

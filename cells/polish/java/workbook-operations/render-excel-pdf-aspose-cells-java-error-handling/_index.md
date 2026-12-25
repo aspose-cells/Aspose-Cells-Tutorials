@@ -119,16 +119,21 @@ Aby uzyskać optymalną wydajność podczas korzystania z Aspose.Cells:
 Ten samouczek przedstawia szczegółowe podejście do obsługi błędów podczas konwersji Excela do PDF przy użyciu Aspose.Cells for Java. Dzięki temu Twoja aplikacja będzie płynnie przetwarzać pliki, nawet gdy w danych źródłowych wystąpią drobne problemy. Zapoznaj się z bardziej zaawansowanymi funkcjami oferowanymi przez Aspose.Cells, takimi jak formatowanie i obsługa wykresów w plikach PDF, jako kolejnymi krokami.
 
 ## Sekcja FAQ
-1. **Co zrobić, jeśli wystąpią problemy z licencją Aspose.Cells?**
-   - Upewnij się, że poprawnie zastosowałeś swoją licencję. Odwiedź [Strona zakupu Aspose](https://purchase.aspose.com/buy) Aby uzyskać więcej szczegółów na temat uzyskania licencji.
-2. **Jak mogę zoptymalizować wykorzystanie pamięci podczas konwersji dużych plików Excela?**
-   - Podziel skoroszyt na mniejsze części lub zoptymalizuj dane przed konwersją.
-3. **Czy mogę przekonwertować do formatu PDF tylko wybrane arkusze?**
-   - Tak, ustaw konkretne arkusze do konwersji za pomocą `PdfSaveOptions`.
-4. **Które wersje Javy są zgodne z Aspose.Cells for Java?**
-   - Aspose.Cells obsługuje większość nowoczesnych wersji Java. Sprawdź [Dokumentacja Aspose](https://reference.aspose.com/cells/java/) po szczegóły.
-5. **Gdzie mogę znaleźć więcej przykładów i pomoc?**
-   - Odwiedź [Forum Aspose](https://forum.aspose.com/c/cells/9) lub sprawdź oficjalne [dokumentacja](https://reference.aspose.com/cells/java/).
+
+**Co zrobić, jeśli wystąpią problemy z licencją Aspose.Cells?**  
+Upewnij się, że poprawnie zastosowałeś swoją licencję. Odwiedź [Strona zakupu Aspose](https://purchase.aspose.com/buy) Aby uzyskać więcej szczegółów na temat uzyskania licencji.
+
+**Jak mogę zoptymalizować wykorzystanie pamięci podczas konwersji dużych plików Excela?**  
+Podziel skoroszyt na mniejsze części lub zoptymalizuj dane przed konwersją.
+
+**Czy mogę przekonwertować do formatu PDF tylko wybrane arkusze?**  
+Tak, ustaw konkretne arkusze do konwersji za pomocą `PdfSaveOptions`.
+
+**Które wersje Javy są zgodne z Aspose.Cells for Java?**  
+Aspose.Cells obsługuje większość nowoczesnych wersji Java. Sprawdź [Dokumentacja Aspose](https://reference.aspose.com/cells/java/) po szczegóły.
+
+**Gdzie mogę znaleźć więcej przykładów i pomoc?**  
+Odwiedź [Forum Aspose](https://forum.aspose.com/c/cells/9) lub sprawdź oficjalne [dokumentacja](https://reference.aspose.com/cells/java/).
 
 ## Zasoby
 - **Dokumentacja**: [Aspose.Cells Dokumentacja Java](https://reference.aspose.com/cells/java/)

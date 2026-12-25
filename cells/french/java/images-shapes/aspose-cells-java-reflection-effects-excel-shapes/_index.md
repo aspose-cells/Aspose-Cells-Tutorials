@@ -159,16 +159,21 @@ Vous avez appris à implémenter des effets de réflexion dans les formes Excel 
 Essayez d’implémenter cette solution dans votre prochain projet pour voir comment elle améliore vos fichiers Excel !
 
 ## Section FAQ
-1. **Puis-je appliquer plusieurs effets de réflexion sur une seule forme ?**
-   - Oui, vous pouvez modifier la même instance de forme avec des paramètres différents selon vos besoins.
-2. **Quelles sont les limites de l’utilisation d’Aspose.Cells pour Java ?**
-   - Bien que puissant, Aspose.Cells peut nécessiter une licence pour bénéficier de toutes les fonctionnalités et prendre en charge les fonctionnalités avancées.
-3. **Comment gérer les erreurs dans mon code de réflexion ?**
-   - Utilisez les blocs try-catch pour gérer les exceptions et garantir que vos chemins de fichiers et vos index sont corrects.
-4. **Est-il possible d'automatiser l'application d'effets de réflexion à plusieurs formes ?**
-   - Oui, parcourez les collections de formes et appliquez les paramètres par programmation.
-5. **Où puis-je trouver plus d'exemples pour Aspose.Cells ?**
-   - Explorer [Documentation Aspose](https://reference.aspose.com/cells/java/) et des forums communautaires pour des ressources et un soutien supplémentaires.
+
+**Puis-je appliquer plusieurs effets de réflexion sur une seule forme ?**  
+Oui, vous pouvez modifier la même instance de forme avec des paramètres différents selon vos besoins.
+
+**Quelles sont les limites de l’utilisation d’Aspose.Cells pour Java ?**  
+Bien que puissant, Aspose.Cells peut nécessiter une licence pour bénéficier de toutes les fonctionnalités et prendre en charge les fonctionnalités avancées.
+
+**Comment gérer les erreurs dans mon code de réflexion ?**  
+Utilisez les blocs try-catch pour gérer les exceptions et garantir que vos chemins de fichiers et vos index sont corrects.
+
+**Est-il possible d'automatiser l'application d'effets de réflexion à plusieurs formes ?**  
+Oui, parcourez les collections de formes et appliquez les paramètres par programmation.
+
+**Où puis-je trouver plus d'exemples pour Aspose.Cells ?**  
+Explorer [Documentation Aspose](https://reference.aspose.com/cells/java/) et des forums communautaires pour des ressources et un soutien supplémentaires.
 
 ## Ressources
 - **Documentation:** [Documentation d'Aspose.Cells pour Java](https://reference.aspose.com/cells/java/)

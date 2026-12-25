@@ -152,20 +152,20 @@ Probeer deze oplossing in uw projecten uit en zie hoe het werken met oudere Exce
 
 ## FAQ-sectie (H2)
 
-1. **Hoe converteer ik een Excel 97-2003-bestand naar een nieuwer formaat?**
-   - Gebruik de `Workbook.Save` methode met een ander bestandsformaat, zoals `SaveFormat.Xlsx`.
+**Hoe converteer ik een Excel 97-2003-bestand naar een nieuwer formaat?**  
+Gebruik de `Workbook.Save` methode met een ander bestandsformaat, zoals `SaveFormat.Xlsx`.
 
-2. **Kan Aspose.Cells omgaan met beschadigde Excel-bestanden?**
-   - Het biedt robuuste foutverwerking, maar zorgt altijd voor de integriteit van de gegevens voordat u ze verwerkt.
+**Kan Aspose.Cells omgaan met beschadigde Excel-bestanden?**  
+Het biedt robuuste foutverwerking, maar zorgt altijd voor de integriteit van de gegevens voordat u ze verwerkt.
 
-3. **Bestaat er ondersteuning voor multithreading in Aspose.Cells?**
-   - Hoewel Aspose.Cells thread-safe is, moeten bewerkingen op hetzelfde werkmapexemplaar zorgvuldig worden beheerd.
+**Bestaat er ondersteuning voor multithreading in Aspose.Cells?**  
+Hoewel Aspose.Cells thread-safe is, moeten bewerkingen op hetzelfde werkmapexemplaar zorgvuldig worden beheerd.
 
-4. **Wat zijn veelvoorkomende problemen bij het openen van Excel-bestanden met Aspose.Cells?**
-   - Onjuiste bestandspaden en niet-ondersteunde formaten kunnen fouten veroorzaken; zorg voor de juiste `LoadOptions` worden gebruikt.
+**Wat zijn veelvoorkomende problemen bij het openen van Excel-bestanden met Aspose.Cells?**  
+Onjuiste bestandspaden en niet-ondersteunde formaten kunnen fouten veroorzaken; zorg voor de juiste `LoadOptions` worden gebruikt.
 
-5. **Hoe kan ik mijn proeflicentie upgraden naar een volledige versie?**
-   - Bezoek [Aspose's aankooppagina](https://purchase.aspose.com/buy) om een licentie aan te schaffen of contact op te nemen met de verkoopafdeling voor meer informatie.
+**Hoe kan ik mijn proeflicentie upgraden naar een volledige versie?**  
+Bezoek [Aspose's aankooppagina](https://purchase.aspose.com/buy) om een licentie aan te schaffen of contact op te nemen met de verkoopafdeling voor meer informatie.
 
 ## Bronnen
 

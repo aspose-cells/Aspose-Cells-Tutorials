@@ -153,16 +153,20 @@ Redo att testa det? Implementera lösningen i dina projekt och se hur det fören
 
 ## FAQ-sektion
 
-1. **Vad är en trådad kommentar?**
-   - En funktion som möjliggör flera svar på en och samma kommentar, vilket underlättar diskussioner direkt i Excel-celler.
-2. **Hur hanterar jag stora arbetsböcker effektivt med Aspose.Cells?**
-   - Använd resurshanteringstekniker som att bearbeta i bitar och kassera objekt på rätt sätt.
-3. **Kan jag ta bort alla kommentarer på en gång?**
-   - Ja, iterera igenom `CommentCollection` och använda `RemoveAt` för varje kommentarreferens.
-4. **Vad händer om min licens löper ut under utvecklingen?**
-   - Använd en tillfällig licens för att fortsätta arbeta utan avbrott tills du köper en fullständig licens.
-5. **Hur integrerar jag Aspose.Cells med andra system?**
-   - Utnyttja dess robusta API-stöd för sömlös integration, oavsett om det är via webbtjänster eller direkt filmanipulation.
+**Vad är en trådad kommentar?**  
+En funktion som möjliggör flera svar på en och samma kommentar, vilket underlättar diskussioner direkt i Excel-celler.
+
+**Hur hanterar jag stora arbetsböcker effektivt med Aspose.Cells?**  
+Använd resurshanteringstekniker som att bearbeta i bitar och kassera objekt på rätt sätt.
+
+**Kan jag ta bort alla kommentarer på en gång?**  
+Ja, iterera igenom `CommentCollection` och använda `RemoveAt` för varje kommentarreferens.
+
+**Vad händer om min licens löper ut under utvecklingen?**  
+Använd en tillfällig licens för att fortsätta arbeta utan avbrott tills du köper en fullständig licens.
+
+**Hur integrerar jag Aspose.Cells med andra system?**  
+Utnyttja dess robusta API-stöd för sömlös integration, oavsett om det är via webbtjänster eller direkt filmanipulation.
 
 ## Resurser
 

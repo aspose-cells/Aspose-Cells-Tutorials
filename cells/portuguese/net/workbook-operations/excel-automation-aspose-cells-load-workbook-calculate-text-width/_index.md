@@ -136,20 +136,20 @@ Pronto para se aprofundar? Confira os recursos abaixo para ampliar seus conhecim
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.Cells para .NET?**
-   - Uma biblioteca poderosa para gerenciar arquivos do Excel programaticamente em ambientes .NET.
+**O que é Aspose.Cells para .NET?**  
+Uma biblioteca poderosa para gerenciar arquivos do Excel programaticamente em ambientes .NET.
 
-2. **Como instalo o Aspose.Cells?**
-   - Use o NuGet CLI ou o Gerenciador de Pacotes, conforme demonstrado acima.
+**Como instalo o Aspose.Cells?**  
+Use o NuGet CLI ou o Gerenciador de Pacotes, conforme demonstrado acima.
 
-3. **Posso usar o Aspose.Cells sem comprar uma licença?**
-   - Sim, para fins de teste por meio de uma avaliação gratuita, mas o uso a longo prazo requer uma licença adquirida.
+**Posso usar o Aspose.Cells sem comprar uma licença?**  
+Sim, para fins de teste por meio de uma avaliação gratuita, mas o uso a longo prazo requer uma licença adquirida.
 
-4. **Quais são alguns problemas comuns ao calcular a largura do texto?**
-   - Certifique-se de que os detalhes da fonte e o conteúdo da célula estejam especificados corretamente para evitar erros de cálculo.
+**Quais são alguns problemas comuns ao calcular a largura do texto?**  
+Certifique-se de que os detalhes da fonte e o conteúdo da célula estejam especificados corretamente para evitar erros de cálculo.
 
-5. **Como otimizar o desempenho com o Aspose.Cells?**
-   - Utilize práticas eficientes de gerenciamento de recursos e lide com operações em lotes.
+**Como otimizar o desempenho com o Aspose.Cells?**  
+Utilize práticas eficientes de gerenciamento de recursos e lide com operações em lotes.
 
 ## Recursos
 

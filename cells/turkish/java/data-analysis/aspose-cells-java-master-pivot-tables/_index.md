@@ -149,16 +149,20 @@ Aspose.Cells'in grafik oluşturma, formül hesaplamaları veya Excel otomasyonun
 
 ## SSS Bölümü
 
-1. **Aspose.Cells'i Spring Boot uygulamasına nasıl entegre edebilirim?**
-   - Bağımlılığınızı ekleyin `pom.xml` ve bunu servis katmanınız içerisinde yapılandırın.
-2. **Aspose.Cells büyük dosyaları verimli bir şekilde işleyebilir mi?**
-   - Evet, uygun bellek yönetimi ve akış API'leri ile büyük veri kümelerini etkili bir şekilde işleyebilir.
-3. **Pivot tabloları değiştirirken karşılaşılan yaygın sorunlar nelerdir?**
-   - Fonksiyonları uygulamadan önce veri alanlarının mevcut olduğundan emin olun; hatalardan kaçınmak için doğru endeksleri kontrol edin.
-4. **Excel rapor üretimini günlük olarak otomatikleştirmenin bir yolu var mı?**
-   - Görevleri cron işleri veya benzeri araçları kullanarak planlayın ve bu betiklerin içine Aspose.Cells'i entegre edin.
-5. **Aspose.Cells ile ilgili sorunlarla karşılaşırsam nasıl destek alabilirim?**
-   - Ziyaret edin [Aspose forumu](https://forum.aspose.com/c/cells/9) Toplum yardımı ve resmi destek için.
+**Aspose.Cells'i Spring Boot uygulamasına nasıl entegre edebilirim?**  
+Bağımlılığınızı ekleyin `pom.xml` ve bunu servis katmanınız içerisinde yapılandırın.
+
+**Aspose.Cells büyük dosyaları verimli bir şekilde işleyebilir mi?**  
+Evet, uygun bellek yönetimi ve akış API'leri ile büyük veri kümelerini etkili bir şekilde işleyebilir.
+
+**Pivot tabloları değiştirirken karşılaşılan yaygın sorunlar nelerdir?**  
+Fonksiyonları uygulamadan önce veri alanlarının mevcut olduğundan emin olun; hatalardan kaçınmak için doğru endeksleri kontrol edin.
+
+**Excel rapor üretimini günlük olarak otomatikleştirmenin bir yolu var mı?**  
+Görevleri cron işleri veya benzeri araçları kullanarak planlayın ve bu betiklerin içine Aspose.Cells'i entegre edin.
+
+**Aspose.Cells ile ilgili sorunlarla karşılaşırsam nasıl destek alabilirim?**  
+Ziyaret edin [Aspose forumu](https://forum.aspose.com/c/cells/9) Toplum yardımı ve resmi destek için.
 
 ## Kaynaklar
 - **Belgeler:** [Aspose.Cells Java Referansı](https://reference.aspose.com/cells/java/)

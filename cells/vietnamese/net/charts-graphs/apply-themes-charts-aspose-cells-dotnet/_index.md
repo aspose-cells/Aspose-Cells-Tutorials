@@ -131,16 +131,21 @@ Trong suốt hướng dẫn này, bạn đã học cách tận dụng Aspose.Cel
 Hãy bắt đầu thực hiện những kỹ thuật này ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để bắt đầu sử dụng Aspose.Cells cho .NET?**
-   - Cài đặt thông qua NuGet như đã nêu ở trên và bắt đầu bằng cách khám phá tài liệu hướng dẫn toàn diện của nó.
-2. **Tôi có thể áp dụng chủ đề cho tất cả các chuỗi biểu đồ cùng một lúc không?**
-   - Vâng, lặp lại `chart.NSeries` để áp dụng màu chủ đề cho nhiều chuỗi.
-3. **Aspose.Cells hỗ trợ những định dạng tệp nào cho các ứng dụng chủ đề?**
-   - Chủ yếu là các tệp Excel (.xlsx), nhưng nó cũng hỗ trợ nhiều định dạng khác nữa.
-4. **Tôi có thể khắc phục sự cố khi hiển thị biểu đồ như thế nào?**
-   - Kiểm tra lỗi đầu ra của bảng điều khiển, đảm bảo đường dẫn của bạn chính xác và tham khảo tài liệu Aspose.Cells để biết hướng dẫn.
-5. **Có cộng đồng hoặc diễn đàn hỗ trợ nào để được giúp đỡ không?**
-   - Thăm nom [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9) để tương tác với người dùng khác và tìm ra giải pháp.
+
+**Làm thế nào để bắt đầu sử dụng Aspose.Cells cho .NET?**  
+Cài đặt thông qua NuGet như đã nêu ở trên và bắt đầu bằng cách khám phá tài liệu hướng dẫn toàn diện của nó.
+
+**Tôi có thể áp dụng chủ đề cho tất cả các chuỗi biểu đồ cùng một lúc không?**  
+Vâng, lặp lại `chart.NSeries` để áp dụng màu chủ đề cho nhiều chuỗi.
+
+**Aspose.Cells hỗ trợ những định dạng tệp nào cho các ứng dụng chủ đề?**  
+Chủ yếu là các tệp Excel (.xlsx), nhưng nó cũng hỗ trợ nhiều định dạng khác nữa.
+
+**Tôi có thể khắc phục sự cố khi hiển thị biểu đồ như thế nào?**  
+Kiểm tra lỗi đầu ra của bảng điều khiển, đảm bảo đường dẫn của bạn chính xác và tham khảo tài liệu Aspose.Cells để biết hướng dẫn.
+
+**Có cộng đồng hoặc diễn đàn hỗ trợ nào để được giúp đỡ không?**  
+Thăm nom [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9) để tương tác với người dùng khác và tìm ra giải pháp.
 
 ## Tài nguyên
 - **Tài liệu**: Khám phá đầy đủ các khả năng của Aspose.Cells tại [Tài liệu Aspose](https://reference.aspose.com/cells/net/).

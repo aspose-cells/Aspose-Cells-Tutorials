@@ -172,20 +172,20 @@ Pour poursuivre votre exploration, pensez à intégrer Aspose.Cells à d'autres 
 
 ## Section FAQ
 
-1. **Comment gérer les grands classeurs avec Aspose.Cells ?**
-   - Utilisez des API de streaming pour traiter les données par blocs, réduisant ainsi l'utilisation de la mémoire.
+**Comment gérer les grands classeurs avec Aspose.Cells ?**  
+Utilisez des API de streaming pour traiter les données par blocs, réduisant ainsi l'utilisation de la mémoire.
 
-2. **Puis-je formater des cellules sans affecter les performances ?**
-   - Oui, les mises à jour par lots peuvent minimiser l’impact sur les performances lors du style de plusieurs cellules.
+**Puis-je formater des cellules sans affecter les performances ?**  
+Oui, les mises à jour par lots peuvent minimiser l’impact sur les performances lors du style de plusieurs cellules.
 
-3. **Que dois-je faire si mon classeur ne s'enregistre pas correctement ?**
-   - Assurez-vous que vous disposez des autorisations d'écriture pour votre répertoire cible et vérifiez les éventuelles exceptions levées lors de l'enregistrement.
+**Que dois-je faire si mon classeur ne s'enregistre pas correctement ?**  
+Assurez-vous que vous disposez des autorisations d'écriture pour votre répertoire cible et vérifiez les éventuelles exceptions levées lors de l'enregistrement.
 
-4. **Est-il possible d'utiliser Aspose.Cells sans licence complète ?**
-   - Oui, la bibliothèque peut être utilisée avec une licence temporaire ou d'essai à des fins de test.
+**Est-il possible d'utiliser Aspose.Cells sans licence complète ?**  
+Oui, la bibliothèque peut être utilisée avec une licence temporaire ou d'essai à des fins de test.
 
-5. **Comment intégrer Aspose.Cells avec des frameworks Java comme Spring Boot ?**
-   - Utilisez des outils de gestion des dépendances comme Maven ou Gradle pour inclure Aspose.Cells dans votre projet et gérer efficacement les dépendances.
+**Comment intégrer Aspose.Cells avec des frameworks Java comme Spring Boot ?**  
+Utilisez des outils de gestion des dépendances comme Maven ou Gradle pour inclure Aspose.Cells dans votre projet et gérer efficacement les dépendances.
 
 ## Ressources
 - [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/java/)

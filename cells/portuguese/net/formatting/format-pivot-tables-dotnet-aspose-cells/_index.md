@@ -130,20 +130,21 @@ Agora você aprendeu a formatar tabelas dinâmicas usando o Aspose.Cells para .N
 Pronto para colocar isso em prática? Experimente e veja como isso pode transformar seus aplicativos baseados em Excel!
 
 ## Seção de perguntas frequentes (H2)
-1. **O que é Aspose.Cells para .NET?**
-   - Uma biblioteca que permite a manipulação de arquivos do Excel em aplicativos .NET, oferecendo recursos como formatação de tabela dinâmica.
 
-2. **Como posso começar com uma avaliação gratuita do Aspose.Cells?**
-   - Visite o [página de teste gratuito](https://releases.aspose.com/cells/net/) para baixar e começar a experimentar o Aspose.Cells.
+**O que é Aspose.Cells para .NET?**  
+Uma biblioteca que permite a manipulação de arquivos do Excel em aplicativos .NET, oferecendo recursos como formatação de tabela dinâmica.
 
-3. **Posso formatar outros elementos no Excel usando Aspose.Cells?**
-   - Sim, você pode formatar planilhas, células, gráficos e muito mais, oferecendo amplo controle sobre seus arquivos do Excel.
+**Como posso começar com uma avaliação gratuita do Aspose.Cells?**  
+Visite o [página de teste gratuito](https://releases.aspose.com/cells/net/) para baixar e começar a experimentar o Aspose.Cells.
 
-4. **Quais são algumas armadilhas comuns ao formatar tabelas dinâmicas?**
-   - Certifique-se de que os estilos não entrem em conflito com os formatos existentes; sempre salve as alterações para preservar a formatação.
+**Posso formatar outros elementos no Excel usando Aspose.Cells?**  
+Sim, você pode formatar planilhas, células, gráficos e muito mais, oferecendo amplo controle sobre seus arquivos do Excel.
 
-5. **O Aspose.Cells é compatível com todas as versões do .NET?**
-   - O Aspose.Cells oferece suporte ao .NET Framework e ao .NET Core, garantindo compatibilidade entre vários ambientes.
+**Quais são algumas armadilhas comuns ao formatar tabelas dinâmicas?**  
+Certifique-se de que os estilos não entrem em conflito com os formatos existentes; sempre salve as alterações para preservar a formatação.
+
+**O Aspose.Cells é compatível com todas as versões do .NET?**  
+O Aspose.Cells oferece suporte ao .NET Framework e ao .NET Core, garantindo compatibilidade entre vários ambientes.
 
 ## Recursos
 - [Documentação do Aspose.Cells para .NET](https://reference.aspose.com/cells/net/)

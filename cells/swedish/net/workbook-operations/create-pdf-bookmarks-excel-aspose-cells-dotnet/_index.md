@@ -183,20 +183,20 @@ Du har lärt dig hur du implementerar enkla och kapslade PDF-bokmärken i Excel 
 
 ## FAQ-sektion
 
-1. **Vad är det primära användningsfallet för PDF-bokmärken i Excel-filer?**
-   - För att förbättra navigeringen i komplexa dokument, så att användare kan hoppa direkt till specifika avsnitt eller datapunkter.
+**Vad är det primära användningsfallet för PDF-bokmärken i Excel-filer?**  
+För att förbättra navigeringen i komplexa dokument, så att användare kan hoppa direkt till specifika avsnitt eller datapunkter.
 
-2. **Kan jag skapa bokmärken utan att skriva kod?**
-   - Aspose.Cells kräver programmatisk åtkomst; det förenklar dock processen genom sitt API jämfört med manuella metoder.
+**Kan jag skapa bokmärken utan att skriva kod?**  
+Aspose.Cells kräver programmatisk åtkomst; det förenklar dock processen genom sitt API jämfört med manuella metoder.
 
-3. **Hur hanterar jag stora Excel-filer när jag skapar PDF-filer med bokmärken?**
-   - Ladda endast nödvändiga arbetsblad och optimera din databearbetning för att hantera minnet effektivt.
+**Hur hanterar jag stora Excel-filer när jag skapar PDF-filer med bokmärken?**  
+Ladda endast nödvändiga arbetsblad och optimera din databearbetning för att hantera minnet effektivt.
 
-4. **Finns det några begränsningar för bokmärkeskapsnivåer i Aspose.Cells för .NET?**
-   - Även om det inte finns några uttryckliga begränsningar, bör användarupplevelse och dokumentläsbarhet beaktas när du utformar djupt kapslade strukturer.
+**Finns det några begränsningar för bokmärkeskapsnivåer i Aspose.Cells för .NET?**  
+Även om det inte finns några uttryckliga begränsningar, bör användarupplevelse och dokumentläsbarhet beaktas när du utformar djupt kapslade strukturer.
 
-5. **Vilka andra funktioner erbjuder Aspose.Cells för PDF-konvertering?**
-   - Den stöder olika alternativ som att anpassa sidinställningar, bädda in teckensnitt och lägga till vattenstämplar i dina PDF-filer.
+**Vilka andra funktioner erbjuder Aspose.Cells för PDF-konvertering?**  
+Den stöder olika alternativ som att anpassa sidinställningar, bädda in teckensnitt och lägga till vattenstämplar i dina PDF-filer.
 
 ## Resurser
 

@@ -139,16 +139,21 @@ Dalam panduan ini, Anda telah mempelajari cara membuka dan membersihkan file CSV
 Siap untuk menyelami lebih dalam? Cobalah menerapkan solusi ini di proyek Anda berikutnya!
 
 ## GYIK szekció
-1. **Bisakah saya memuat file CSV dari URL secara langsung?**
-   - Ya, Anda dapat mengalirkan file ke objek Buku Kerja menggunakan `Workbook` konstruktor yang menerima InputStream.
-2. **Pengkodean karakter apa yang didukung Aspose.Cells?**
-   - Mendukung berbagai pengkodean termasuk UTF-8, ISO-8859-1, dan banyak lagi.
-3. **Hogyan kezelhetem hatékonyan a nagy CSV fájlokat?**
-   - Proses dalam potongan atau gunakan teknik pemrosesan paralel untuk mengoptimalkan penggunaan memori.
-4. **Apakah ada versi gratis Aspose.Cells untuk Java?**
-   - Ya, Anda dapat memulai dengan uji coba gratis untuk menjelajahi fitur-fiturnya.
-5. **Bisakah Aspose.Cells mengkonversi berbagai format file selain CSV?**
-   - Tentu saja! Mendukung berbagai format seperti XLSX, PDF, dan banyak lagi.
+
+**Bisakah saya memuat file CSV dari URL secara langsung?**  
+Ya, Anda dapat mengalirkan file ke objek Buku Kerja menggunakan `Workbook` konstruktor yang menerima InputStream.
+
+**Pengkodean karakter apa yang didukung Aspose.Cells?**  
+Mendukung berbagai pengkodean termasuk UTF-8, ISO-8859-1, dan banyak lagi.
+
+**Hogyan kezelhetem hatékonyan a nagy CSV fájlokat?**  
+Proses dalam potongan atau gunakan teknik pemrosesan paralel untuk mengoptimalkan penggunaan memori.
+
+**Apakah ada versi gratis Aspose.Cells untuk Java?**  
+Ya, Anda dapat memulai dengan uji coba gratis untuk menjelajahi fitur-fiturnya.
+
+**Bisakah Aspose.Cells mengkonversi berbagai format file selain CSV?**  
+Tentu saja! Mendukung berbagai format seperti XLSX, PDF, dan banyak lagi.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

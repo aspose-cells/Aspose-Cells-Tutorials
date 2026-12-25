@@ -139,20 +139,20 @@ Bây giờ bạn đã học cách chuyển đổi các tệp Excel sang định 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Lợi ích của việc chuyển đổi sang XPS là gì?**
-   - XPS là định dạng có bố cục cố định, lý tưởng để duy trì tính trung thực của tài liệu trên nhiều nền tảng.
-   
-2. **Tôi có thể chuyển đổi nhiều trang tính cùng lúc không?**
-   - Có, lưu toàn bộ bảng tính dưới dạng XPS sẽ xử lý tất cả các trang tính một cách chung.
+**Lợi ích của việc chuyển đổi sang XPS là gì?**  
+XPS là định dạng có bố cục cố định, lý tưởng để duy trì tính trung thực của tài liệu trên nhiều nền tảng.
 
-3. **Làm thế nào để xử lý các tập tin lớn một cách hiệu quả?**
-   - Sử dụng các kỹ thuật quản lý bộ nhớ và tối ưu hóa cài đặt hình ảnh để cân bằng chất lượng và hiệu suất.
+**Tôi có thể chuyển đổi nhiều trang tính cùng lúc không?**  
+Có, lưu toàn bộ bảng tính dưới dạng XPS sẽ xử lý tất cả các trang tính một cách chung.
 
-4. **Aspose.Cells có tương thích với .NET không?**
-   - Mặc dù hướng dẫn này tập trung vào Java, Aspose.Cells cũng hỗ trợ các ứng dụng .NET một cách liền mạch.
+**Làm thế nào để xử lý các tập tin lớn một cách hiệu quả?**  
+Sử dụng các kỹ thuật quản lý bộ nhớ và tối ưu hóa cài đặt hình ảnh để cân bằng chất lượng và hiệu suất.
 
-5. **Nếu tệp XPS đầu ra của tôi quá lớn thì sao?**
-   - Điều chỉnh độ phân giải và độ nén trong `ImageOrPrintOptions` để giảm kích thước tệp mà không làm giảm chất lượng.
+**Aspose.Cells có tương thích với .NET không?**  
+Mặc dù hướng dẫn này tập trung vào Java, Aspose.Cells cũng hỗ trợ các ứng dụng .NET một cách liền mạch.
+
+**Nếu tệp XPS đầu ra của tôi quá lớn thì sao?**  
+Điều chỉnh độ phân giải và độ nén trong `ImageOrPrintOptions` để giảm kích thước tệp mà không làm giảm chất lượng.
 
 ## Tài nguyên
 

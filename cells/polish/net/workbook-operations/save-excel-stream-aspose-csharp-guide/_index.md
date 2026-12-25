@@ -130,20 +130,20 @@ Aby lepiej poznać możliwości pakietu Aspose.Cells, zapoznaj się z jego dokum
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Cells dla .NET?**
-   - Jest to biblioteka udostępniająca narzędzia do tworzenia i modyfikowania plików Excel w środowiskach .NET.
+**Czym jest Aspose.Cells dla .NET?**  
+Jest to biblioteka udostępniająca narzędzia do tworzenia i modyfikowania plików Excel w środowiskach .NET.
 
-2. **Czy mogę zapisać wiele arkuszy jednocześnie?**
-   - Tak, cały skoroszyt, łącznie ze wszystkimi arkuszami, można zapisać, jak pokazano powyżej.
+**Czy mogę zapisać wiele arkuszy jednocześnie?**  
+Tak, cały skoroszyt, łącznie ze wszystkimi arkuszami, można zapisać, jak pokazano powyżej.
 
-3. **Jak wydajnie obsługiwać duże pliki Excela?**
-   - Wykorzystaj strumienie w celu zwiększenia efektywności wykorzystania pamięci i rozważ optymalizację rozmiarów buforów.
+**Jak wydajnie obsługiwać duże pliki Excela?**  
+Wykorzystaj strumienie w celu zwiększenia efektywności wykorzystania pamięci i rozważ optymalizację rozmiarów buforów.
 
-4. **Czy istnieje ograniczenie rozmiaru pliku przy korzystaniu z Aspose.Cells?**
-   - Choć nie ma sztywnych ograniczeń, wydajność może się różnić w zależności od zasobów systemowych.
+**Czy istnieje ograniczenie rozmiaru pliku przy korzystaniu z Aspose.Cells?**  
+Choć nie ma sztywnych ograniczeń, wydajność może się różnić w zależności od zasobów systemowych.
 
-5. **Jakie formaty można zapisać za pomocą SaveFormat.Xlsx?**
-   - Format XLSX obsługuje nowoczesne funkcje programu Excel i jest zgodny z programem Excel 2007 i nowszymi.
+**Jakie formaty można zapisać za pomocą SaveFormat.Xlsx?**  
+Format XLSX obsługuje nowoczesne funkcje programu Excel i jest zgodny z programem Excel 2007 i nowszymi.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/)

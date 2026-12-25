@@ -144,16 +144,20 @@ Du har nu bemästrat hur man modifierar Excel-datakopplingar med hjälp av Aspos
 
 ## FAQ-sektion
 
-1. **Hur hanterar jag flera dataanslutningar?**
-   - Få åtkomst till dem med hjälp av ett index, som `workbook.DataConnections[1]`, och iterera över alla anslutningar om det behövs.
-2. **Kan jag ändra datakälltypen dynamiskt?**
-   - Ja, genom att justera egenskaper som t.ex. `ConnectionInfo` baserat på din applikations logik.
-3. **Vad händer om en dataanslutning inte uppdateras?**
-   - Se till att sökvägar och behörigheter är korrekta; logga eventuella undantag för felsökning.
-4. **Är det möjligt att automatisera dessa modifieringar i batchprocesser?**
-   - Absolut, integrera den här koden i batchskript eller schemalagda uppgifter för automatiserade uppdateringar.
-5. **Hur felsöker jag problem med Aspose.Cells?**
-   - Använd loggning i stor utsträckning och hänvisa till [Aspose-forum](https://forum.aspose.com/c/cells/9) för samhällsstöd.
+**Hur hanterar jag flera dataanslutningar?**  
+Få åtkomst till dem med hjälp av ett index, som `workbook.DataConnections[1]`, och iterera över alla anslutningar om det behövs.
+
+**Kan jag ändra datakälltypen dynamiskt?**  
+Ja, genom att justera egenskaper som t.ex. `ConnectionInfo` baserat på din applikations logik.
+
+**Vad händer om en dataanslutning inte uppdateras?**  
+Se till att sökvägar och behörigheter är korrekta; logga eventuella undantag för felsökning.
+
+**Är det möjligt att automatisera dessa modifieringar i batchprocesser?**  
+Absolut, integrera den här koden i batchskript eller schemalagda uppgifter för automatiserade uppdateringar.
+
+**Hur felsöker jag problem med Aspose.Cells?**  
+Använd loggning i stor utsträckning och hänvisa till [Aspose-forum](https://forum.aspose.com/c/cells/9) för samhällsstöd.
 
 ## Resurser
 

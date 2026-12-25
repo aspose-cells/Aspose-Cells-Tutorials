@@ -98,16 +98,21 @@ Per migliorare ulteriormente le tue competenze, esplora le funzionalità aggiunt
 **Prossimi passi**: Prova a implementare questa soluzione nei tuoi progetti e sperimenta altre opzioni di personalizzazione fornite da Aspose.Cells.
 
 ## Sezione FAQ
-1. **Quali formati di file posso utilizzare per i font personalizzati?**
-   - formati di font supportati includono i file .ttf e .otf.
-2. **Posso applicare queste impostazioni a più cartelle di lavoro contemporaneamente?**
-   - Sì, puoi configurare il `IndividualFontConfigs` una volta e riutilizzarlo in diverse cartelle di lavoro.
-3. **Aspose.Cells è gratuito?**
-   - È disponibile una versione di prova per la valutazione. Per usufruire di tutte le funzionalità, è necessaria una licenza.
-4. **Posso integrare questa funzionalità con altri sistemi?**
-   - Sì, puoi integrare facilmente Aspose.Cells nelle tue applicazioni e nei tuoi flussi di lavoro .NET esistenti.
-5. **Come posso gestire i problemi di licenza dei font?**
-   - Assicurati di disporre delle licenze necessarie per tutti i font personalizzati utilizzati nei tuoi documenti.
+
+**Quali formati di file posso utilizzare per i font personalizzati?**  
+formati di font supportati includono i file .ttf e .otf.
+
+**Posso applicare queste impostazioni a più cartelle di lavoro contemporaneamente?**  
+Sì, puoi configurare il `IndividualFontConfigs` una volta e riutilizzarlo in diverse cartelle di lavoro.
+
+**Aspose.Cells è gratuito?**  
+È disponibile una versione di prova per la valutazione. Per usufruire di tutte le funzionalità, è necessaria una licenza.
+
+**Posso integrare questa funzionalità con altri sistemi?**  
+Sì, puoi integrare facilmente Aspose.Cells nelle tue applicazioni e nei tuoi flussi di lavoro .NET esistenti.
+
+**Come posso gestire i problemi di licenza dei font?**  
+Assicurati di disporre delle licenze necessarie per tutti i font personalizzati utilizzati nei tuoi documenti.
 
 ## Risorse
 - [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/net/)

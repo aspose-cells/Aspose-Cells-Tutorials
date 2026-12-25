@@ -108,16 +108,21 @@ Vous maîtrisez les bases de l'utilisation d'Aspose.Cells pour .NET afin d'autom
 **Appel à l'action :** Essayez de mettre en œuvre cette solution dès aujourd’hui pour améliorer votre productivité et votre précision !
 
 ## Section FAQ
-1. **Quelle est la meilleure façon de gérer les fichiers Excel volumineux avec Aspose.Cells ?**
-   - Utilisez des techniques efficaces de gestion de la mémoire, comme l’élimination rapide des objets.
-2. **Puis-je appliquer des filtres automatiques sur plusieurs colonnes simultanément ?**
-   - Oui, spécifiez leurs indices dans votre code pour différentes colonnes.
-3. **Comment gérer les exceptions à l’aide d’Aspose.Cells ?**
-   - Implémentez des blocs try-catch pour gérer les erreurs de manière élégante lors des opérations sur les fichiers ou des manipulations de données.
-4. **Est-il possible d'utiliser Aspose.Cells sans licence ?**
-   - Bien que cela soit possible, la version d'évaluation présente des limitations telles que des filigranes sur les fichiers de sortie.
-5. **Puis-je automatiser d’autres tâches dans Excel en plus du filtrage ?**
-   - Absolument ! Aspose.Cells offre des fonctionnalités étendues pour lire, écrire et manipuler des données Excel par programmation.
+
+**Quelle est la meilleure façon de gérer les fichiers Excel volumineux avec Aspose.Cells ?**  
+Utilisez des techniques efficaces de gestion de la mémoire, comme l’élimination rapide des objets.
+
+**Puis-je appliquer des filtres automatiques sur plusieurs colonnes simultanément ?**  
+Oui, spécifiez leurs indices dans votre code pour différentes colonnes.
+
+**Comment gérer les exceptions à l’aide d’Aspose.Cells ?**  
+Implémentez des blocs try-catch pour gérer les erreurs de manière élégante lors des opérations sur les fichiers ou des manipulations de données.
+
+**Est-il possible d'utiliser Aspose.Cells sans licence ?**  
+Bien que cela soit possible, la version d'évaluation présente des limitations telles que des filigranes sur les fichiers de sortie.
+
+**Puis-je automatiser d’autres tâches dans Excel en plus du filtrage ?**  
+Absolument ! Aspose.Cells offre des fonctionnalités étendues pour lire, écrire et manipuler des données Excel par programmation.
 
 ## Ressources
 - [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/)

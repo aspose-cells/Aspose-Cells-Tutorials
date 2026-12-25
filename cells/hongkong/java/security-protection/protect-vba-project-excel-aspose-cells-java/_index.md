@@ -144,20 +144,20 @@ public class FindoutifVBAProjectisProtected {
 
 ## 常見問題部分
 
-1. **什麼是 Aspose.Cells？**
-   - 它是一個用於管理 Excel 檔案的強大的 Java 程式庫，包括 VBA 專案保護。
+**什麼是 Aspose.Cells？**  
+它是一個用於管理 Excel 檔案的強大的 Java 程式庫，包括 VBA 專案保護。
 
-2. **如何取得 Aspose.Cells 的授權？**
-   - 訪問 [購買頁面](https://purchase.aspose.com/buy) 或申請臨時許可證以開始使用所有功能。
+**如何取得 Aspose.Cells 的授權？**  
+訪問 [購買頁面](https://purchase.aspose.com/buy) 或申請臨時許可證以開始使用所有功能。
 
-3. **我可以將 Aspose.Cells 與其他 Java 框架一起使用嗎？**
-   - 是的，它與 Maven 和 Gradle 專案順利集成，使其能夠在不同的環境中靈活運用。
+**我可以將 Aspose.Cells 與其他 Java 框架一起使用嗎？**  
+是的，它與 Maven 和 Gradle 專案順利集成，使其能夠在不同的環境中靈活運用。
 
-4. **如果我的 VBA 專案已經受到保護怎麼辦？**
-   - 您仍然可以存取它的屬性；只需確保設定保護時密碼正確即可。
+**如果我的 VBA 專案已經受到保護怎麼辦？**  
+您仍然可以存取它的屬性；只需確保設定保護時密碼正確即可。
 
-5. **如何有效率地處理大型 Excel 文件？**
-   - 利用 Aspose.Cells 的記憶體管理功能和 Java 最佳實踐來優化效能。
+**如何有效率地處理大型 Excel 文件？**  
+利用 Aspose.Cells 的記憶體管理功能和 Java 最佳實踐來優化效能。
 
 ## 資源
 

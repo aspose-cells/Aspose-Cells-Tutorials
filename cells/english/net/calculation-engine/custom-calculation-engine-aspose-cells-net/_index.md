@@ -157,20 +157,20 @@ Ready to take your Excel integration skills to the next level? Try implementing 
 
 ## FAQ Section
 
-1. **Can I apply multiple custom calculation engines at once?**
-   - No, a workbook can only utilize one custom engine per calculation session. However, you can switch between different engines as needed.
+**Can I apply multiple custom calculation engines at once?**  
+No, a workbook can only utilize one custom engine per calculation session. However, you can switch between different engines as needed.
 
-2. **What are the performance impacts of using a custom calculation engine?**
-   - Custom logic may impact performance if not optimized properly. Ensure calculations are efficient and test with large datasets to identify potential bottlenecks.
+**What are the performance impacts of using a custom calculation engine?**  
+Custom logic may impact performance if not optimized properly. Ensure calculations are efficient and test with large datasets to identify potential bottlenecks.
 
-3. **How do I debug issues in my custom calculation engine?**
-   - Use logging within your `Calculate` method to trace data values and logic flow, helping you identify where errors occur.
+**How do I debug issues in my custom calculation engine?**  
+Use logging within your `Calculate` method to trace data values and logic flow, helping you identify where errors occur.
 
-4. **Is it possible to extend other Excel functions besides SUM?**
-   - Yes, you can override the `Calculate` method for any function name by checking `data.FunctionName` against the desired formula.
+**Is it possible to extend other Excel functions besides SUM?**  
+Yes, you can override the `Calculate` method for any function name by checking `data.FunctionName` against the desired formula.
 
-5. **Where can I find more examples of custom engines?**
-   - The Aspose.Cells documentation and forums are great resources to explore additional use cases and community solutions.
+**Where can I find more examples of custom engines?**  
+The Aspose.Cells documentation and forums are great resources to explore additional use cases and community solutions.
 
 ## Resources
 - [Aspose.Cells Documentation](https://reference.aspose.com/cells/net/)

@@ -178,16 +178,20 @@ Ora hai imparato come importare dati con formule in fogli di lavoro Excel utiliz
 
 ## Sezione FAQ
 
-1. **Come gestire set di dati di grandi dimensioni?**
-   - Utilizzare l'elaborazione batch per gestire in modo efficiente l'utilizzo della memoria.
-2. **Le formule possono essere dinamiche su più fogli?**
-   - Sì, assicuratevi di fare riferimenti corretti quando definite le formule.
-3. **Cosa succede se la sintassi della mia formula non è corretta dopo l'importazione?**
-   - Verifica il tuo `ImportTableOptions` impostazioni e stringhe di formule per gli errori.
-4. **Esiste un limite al numero di formule che posso importare?**
-   - Le prestazioni potrebbero peggiorare con un numero eccessivo di formule; ottimizzare ove possibile.
-5. **Come posso risolvere i problemi di importazione?**
-   - Controllare i registri e assicurarsi che i tipi di dati corrispondano ai formati previsti in Aspose.Cells.
+**Come gestire set di dati di grandi dimensioni?**  
+Utilizzare l'elaborazione batch per gestire in modo efficiente l'utilizzo della memoria.
+
+**Le formule possono essere dinamiche su più fogli?**  
+Sì, assicuratevi di fare riferimenti corretti quando definite le formule.
+
+**Cosa succede se la sintassi della mia formula non è corretta dopo l'importazione?**  
+Verifica il tuo `ImportTableOptions` impostazioni e stringhe di formule per gli errori.
+
+**Esiste un limite al numero di formule che posso importare?**  
+Le prestazioni potrebbero peggiorare con un numero eccessivo di formule; ottimizzare ove possibile.
+
+**Come posso risolvere i problemi di importazione?**  
+Controllare i registri e assicurarsi che i tipi di dati corrispondano ai formati previsti in Aspose.Cells.
 
 ## Risorse
 

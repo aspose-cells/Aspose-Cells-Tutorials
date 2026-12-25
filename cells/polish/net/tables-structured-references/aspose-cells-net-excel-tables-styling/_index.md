@@ -176,16 +176,21 @@ W tym samouczku nauczyłeś się, jak tworzyć i stylizować tabele Excela za po
 Gotowy, aby to wypróbować? Zacznij wdrażać te rozwiązania w swoich projektach już dziś!
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.Cells dla .NET?**
-   - Biblioteka umożliwiająca programowe zarządzanie plikami Excela.
-2. **Jak zainstalować Aspose.Cells?**
-   - Użyj NuGet lub konsoli menedżera pakietów, jak opisano wcześniej.
-3. **Czy mogę używać Aspose.Cells w aplikacji internetowej?**
-   - Tak, obsługuje integrację z różnymi aplikacjami opartymi na platformie .NET.
-4. **Czy korzystanie z Aspose.Cells wiąże się z jakimiś kosztami?**
-   - Dostępna jest bezpłatna wersja próbna; w celu uzyskania pełnej funkcjonalności wymagany jest zakup.
-5. **Jak ubiegać się o licencję?**
-   - Wykonaj czynności opisane powyżej w sekcji „Nabycie licencji”.
+
+**Czym jest Aspose.Cells dla .NET?**  
+Biblioteka umożliwiająca programowe zarządzanie plikami Excela.
+
+**Jak zainstalować Aspose.Cells?**  
+Użyj NuGet lub konsoli menedżera pakietów, jak opisano wcześniej.
+
+**Czy mogę używać Aspose.Cells w aplikacji internetowej?**  
+Tak, obsługuje integrację z różnymi aplikacjami opartymi na platformie .NET.
+
+**Czy korzystanie z Aspose.Cells wiąże się z jakimiś kosztami?**  
+Dostępna jest bezpłatna wersja próbna; w celu uzyskania pełnej funkcjonalności wymagany jest zakup.
+
+**Jak ubiegać się o licencję?**  
+Wykonaj czynności opisane powyżej w sekcji „Nabycie licencji”.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/)

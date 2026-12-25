@@ -137,16 +137,20 @@ Artık Java için Aspose.Cells'i kullanarak gölge efektlerini nasıl uygulayaca
 
 ## SSS Bölümü
 
-1. **Birden fazla şekle gölge efektleri nasıl uygularım?**
-   - Şekil koleksiyonunda döngü yapın ve uygulayın `ShadowEffect` her şekle.
-2. **Aspose.Cells'de gölge renklerini ayarlayabilir miyim?**
-   - Evet, kullanın `setColor()` yöntem üzerinde `ShadowEffect`.
-3. **Efektleri uyguladıktan sonra çalışma kitabım düzgün şekilde kaydedilmezse ne olur?**
-   - Dosya yolunuzun doğru olduğundan ve yazma izinlerinizin olduğundan emin olun.
-4. **Aspose.Cells ile büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**
-   - Akışlı veri işleme gibi hafızayı verimli kullanan teknikleri kullanın.
-5. **Aspose.Cells kullanarak başka görsel efektler uygulamak mümkün müdür?**
-   - Kesinlikle! Gradient dolguları, 3B efektleri ve daha fazlasını keşfedin [Aspose belgeleri](https://reference.aspose.com/cells/java/).
+**Birden fazla şekle gölge efektleri nasıl uygularım?**  
+Şekil koleksiyonunda döngü yapın ve uygulayın `ShadowEffect` her şekle.
+
+**Aspose.Cells'de gölge renklerini ayarlayabilir miyim?**  
+Evet, kullanın `setColor()` yöntem üzerinde `ShadowEffect`.
+
+**Efektleri uyguladıktan sonra çalışma kitabım düzgün şekilde kaydedilmezse ne olur?**  
+Dosya yolunuzun doğru olduğundan ve yazma izinlerinizin olduğundan emin olun.
+
+**Aspose.Cells ile büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**  
+Akışlı veri işleme gibi hafızayı verimli kullanan teknikleri kullanın.
+
+**Aspose.Cells kullanarak başka görsel efektler uygulamak mümkün müdür?**  
+Kesinlikle! Gradient dolguları, 3B efektleri ve daha fazlasını keşfedin [Aspose belgeleri](https://reference.aspose.com/cells/java/).
 
 ## Kaynaklar
 

@@ -148,16 +148,21 @@ Explore additional features of Aspose.Cells, such as PDF conversion or spreadshe
 **Call-to-Action:** Try implementing the solution today and see how it can transform your data handling processes!
 
 ## FAQ Section
-1. **What is Aspose.Cells for Java?**
-   - It's a library designed for creating, manipulating, and rendering Excel spreadsheets programmatically.
-2. **Can I export multiple sheets at once?**
-   - Yes, loop through the `getWorksheets()` collection to render each sheet individually.
-3. **Is it possible to change image dimensions dynamically?**
-   - Absolutely! Adjust `setDesiredSize(width, height)` based on your requirements.
-4. **How do I handle large Excel files efficiently?**
-   - Utilize Aspose.Cells' memory-efficient methods and manage Java's garbage collection effectively.
-5. **Where can I find more resources about Aspose.Cells for Java?**
-   - Visit the [Aspose.Cells documentation](https://reference.aspose.com/cells/java/) and explore their forums for community support.
+
+**What is Aspose.Cells for Java?**  
+It's a library designed for creating, manipulating, and rendering Excel spreadsheets programmatically.
+
+**Can I export multiple sheets at once?**  
+Yes, loop through the `getWorksheets()` collection to render each sheet individually.
+
+**Is it possible to change image dimensions dynamically?**  
+Absolutely! Adjust `setDesiredSize(width, height)` based on your requirements.
+
+**How do I handle large Excel files efficiently?**  
+Utilize Aspose.Cells' memory-efficient methods and manage Java's garbage collection effectively.
+
+**Where can I find more resources about Aspose.Cells for Java?**  
+Visit the [Aspose.Cells documentation](https://reference.aspose.com/cells/java/) and explore their forums for community support.
 
 ## Resources
 - **Documentation:** [Aspose.Cells for Java Reference](https://reference.aspose.com/cells/java/)

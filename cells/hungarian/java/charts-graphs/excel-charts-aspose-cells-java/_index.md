@@ -217,20 +217,20 @@ Készen állsz arra, hogy Excel-készségeidet a következő szintre emeld? Pró
 
 ## GYIK szekció
 
-1. **Hogyan telepíthetem az Aspose.Cells-t Java-hoz?**
-   - Használj Maven vagy Gradle függőségeket a fent látható módon.
+**Hogyan telepíthetem az Aspose.Cells-t Java-hoz?**  
+Használj Maven vagy Gradle függőségeket a fent látható módon.
 
-2. **Használhatom az Aspose.Cells-t licenc nélkül?**
-   - Igen, de korlátozásokkal. Fontolja meg egy ideiglenes licenc beszerzését a teljes hozzáférés érdekében.
+**Használhatom az Aspose.Cells-t licenc nélkül?**  
+Igen, de korlátozásokkal. Fontolja meg egy ideiglenes licenc beszerzését a teljes hozzáférés érdekében.
 
-3. **Mely Java verziók kompatibilisek az Aspose.Cells-szel?**
-   - A 8-as és újabb verziók ajánlottak.
+**Mely Java verziók kompatibilisek az Aspose.Cells-szel?**  
+A 8-as és újabb verziók ajánlottak.
 
-4. **Hogyan formázhatok diagramadatokat Excelben az Aspose.Cells használatával?**
-   - Használd a `setValuesFormatCode` módszer bizonyos formátumok alkalmazására.
+**Hogyan formázhatok diagramadatokat Excelben az Aspose.Cells használatával?**  
+Használd a `setValuesFormatCode` módszer bizonyos formátumok alkalmazására.
 
-5. **Hol találok további forrásokat az Aspose.Cells for Java-ról?**
-   - Látogassa meg a [hivatalos dokumentáció](https://reference.aspose.com/cells/java/) és [támogató fórum](https://forum.aspose.com/c/cells/9).
+**Hol találok további forrásokat az Aspose.Cells for Java-ról?**  
+Látogassa meg a [hivatalos dokumentáció](https://reference.aspose.com/cells/java/) és [támogató fórum](https://forum.aspose.com/c/cells/9).
 
 ## Erőforrás
 

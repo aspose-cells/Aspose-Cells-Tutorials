@@ -136,20 +136,20 @@ Bạn đã sẵn sàng đưa phong cách Excel của mình lên một tầm cao 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi có thể sử dụng Aspose.Cells mà không cần mua giấy phép không?**  
-   Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí hoặc yêu cầu cấp giấy phép tạm thời để đánh giá.
-   
-2. **Việc tái sử dụng kiểu ảnh hưởng đến hiệu suất tệp như thế nào?**  
-   Việc sử dụng lại các kiểu sẽ làm giảm sự trùng lặp và cải thiện thời gian tải bằng cách giảm thiểu việc sử dụng tài nguyên.
+**Tôi có thể sử dụng Aspose.Cells mà không cần mua giấy phép không?**  
+Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí hoặc yêu cầu cấp giấy phép tạm thời để đánh giá.
 
-3. **Một số vấn đề thường gặp khi áp dụng kiểu là gì?**  
-   Đảm bảo tham chiếu ô chính xác và xác minh rằng `Style` Đối tượng được cấu hình đúng trước khi áp dụng.
+**Việc tái sử dụng kiểu ảnh hưởng đến hiệu suất tệp như thế nào?**  
+Việc sử dụng lại các kiểu sẽ làm giảm sự trùng lặp và cải thiện thời gian tải bằng cách giảm thiểu việc sử dụng tài nguyên.
 
-4. **Tôi có thể áp dụng kiểu cho nhiều trang tính cùng lúc không?**  
-   Có, hãy lặp lại từng bảng tính và áp dụng các kiểu khi cần để đảm bảo tính nhất quán giữa các tài liệu.
+**Một số vấn đề thường gặp khi áp dụng kiểu là gì?**  
+Đảm bảo tham chiếu ô chính xác và xác minh rằng `Style` Đối tượng được cấu hình đúng trước khi áp dụng.
 
-5. **Có thể khôi phục lại các kiểu đã áp dụng không?**  
-   Bạn có thể xóa hoặc ghi đè kiểu bằng cách áp dụng cấu hình mới cho các ô mong muốn.
+**Tôi có thể áp dụng kiểu cho nhiều trang tính cùng lúc không?**  
+Có, hãy lặp lại từng bảng tính và áp dụng các kiểu khi cần để đảm bảo tính nhất quán giữa các tài liệu.
+
+**Có thể khôi phục lại các kiểu đã áp dụng không?**  
+Bạn có thể xóa hoặc ghi đè kiểu bằng cách áp dụng cấu hình mới cho các ô mong muốn.
 
 ## Tài nguyên
 

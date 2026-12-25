@@ -145,16 +145,20 @@ Fedezze fel az Aspose.Cells további funkcióit, például a diagramkezelést va
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells?**
-   - Java könyvtár Excel fájlok kezeléséhez Microsoft Office telepítése nélkül.
-2. **Hogyan kezeljem a kivételeket az Aspose.Cells használatakor?**
-   - A try-catch blokkok segítségével szabályosan kezelheti a hibákat a munkafüzet-műveletek során.
-3. **Használhatom az Aspose.Cells-t az Excel fájlok régebbi verzióival?**
-   - Igen, támogatja a különféle formátumokat, beleértve a régebbieket is, mint például `.xls`.
-4. **Van-e korlátozás a módosítható munkalapok számára?**
-   - könyvtár hatékonyan kezeli a nagy munkafüzeteket, de közben tekintettel van a rendszer erőforrásaira.
-5. **Hogyan optimalizálhatom a teljesítményt nagy fájlok feldolgozásakor?**
-   - Konkrét adattartományokra koncentráljon, és alkalmazza a memóriakezelés legjobb gyakorlatait.
+**Mi az Aspose.Cells?**  
+Java könyvtár Excel fájlok kezeléséhez Microsoft Office telepítése nélkül.
+
+**Hogyan kezeljem a kivételeket az Aspose.Cells használatakor?**  
+A try-catch blokkok segítségével szabályosan kezelheti a hibákat a munkafüzet-műveletek során.
+
+**Használhatom az Aspose.Cells-t az Excel fájlok régebbi verzióival?**  
+Igen, támogatja a különféle formátumokat, beleértve a régebbieket is, mint például `.xls`.
+
+**Van-e korlátozás a módosítható munkalapok számára?**  
+könyvtár hatékonyan kezeli a nagy munkafüzeteket, de közben tekintettel van a rendszer erőforrásaira.
+
+**Hogyan optimalizálhatom a teljesítményt nagy fájlok feldolgozásakor?**  
+Konkrét adattartományokra koncentráljon, és alkalmazza a memóriakezelés legjobb gyakorlatait.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

@@ -106,16 +106,21 @@ Sie beherrschen nun die Konvertierung von Excel-Dateien in HTML mit Aspose.Cells
 Sind Sie bereit, diese Techniken in Ihren Projekten zu implementieren? Probieren Sie es aus und sehen Sie, wie Aspose.Cells Ihre Datenverarbeitungsfunktionen transformieren kann!
 
 ## FAQ-Bereich
-1. **Wie verarbeite ich große Excel-Dateien mit Aspose.Cells?**
-   - Verwenden Sie die von Aspose.Cells bereitgestellten Streaming-Methoden, um den Speicher effizient zu verwalten.
-2. **Kann ich das HTML-Ausgabeformat anpassen?**
-   - Ja, Aspose.Cells bietet verschiedene Einstellungen zum Optimieren des Erscheinungsbilds und der Struktur Ihrer HTML-Ausgabe.
-3. **Ist Aspose.Cells mit allen Versionen von .NET kompatibel?**
-   - Es unterstützt eine breite Palette von .NET-Frameworks und gewährleistet so die Kompatibilität zwischen verschiedenen Umgebungen.
-4. **Was passiert, wenn meine Excel-Datei Makros enthält?**
-   - Aspose.Cells behält die Makrofunktionalität innerhalb des HTML bis zu einem gewissen Grad bei, die vollständige Interaktivität wird jedoch möglicherweise nicht unterstützt.
-5. **Wie behebe ich Konvertierungsfehler?**
-   - Überprüfen Sie die Fehlermeldungen und konsultieren Sie die [Aspose-Supportforen](https://forum.aspose.com/c/cells/9) zur Orientierung.
+
+**Wie verarbeite ich große Excel-Dateien mit Aspose.Cells?**  
+Verwenden Sie die von Aspose.Cells bereitgestellten Streaming-Methoden, um den Speicher effizient zu verwalten.
+
+**Kann ich das HTML-Ausgabeformat anpassen?**  
+Ja, Aspose.Cells bietet verschiedene Einstellungen zum Optimieren des Erscheinungsbilds und der Struktur Ihrer HTML-Ausgabe.
+
+**Ist Aspose.Cells mit allen Versionen von .NET kompatibel?**  
+Es unterstützt eine breite Palette von .NET-Frameworks und gewährleistet so die Kompatibilität zwischen verschiedenen Umgebungen.
+
+**Was passiert, wenn meine Excel-Datei Makros enthält?**  
+Aspose.Cells behält die Makrofunktionalität innerhalb des HTML bis zu einem gewissen Grad bei, die vollständige Interaktivität wird jedoch möglicherweise nicht unterstützt.
+
+**Wie behebe ich Konvertierungsfehler?**  
+Überprüfen Sie die Fehlermeldungen und konsultieren Sie die [Aspose-Supportforen](https://forum.aspose.com/c/cells/9) zur Orientierung.
 
 ## Ressourcen
 - **Dokumentation**: Entdecken Sie detaillierte Anleitungen unter [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/)

@@ -141,20 +141,20 @@ En suivant ce guide, vous avez appris à gérer efficacement les journaux de ré
 
 ## Section FAQ
 
-1. **Que faire si je rencontre des erreurs lors de l’enregistrement d’un classeur ?**
-   - Assurez-vous que tous les chemins sont correctement définis et que les autorisations permettent l'écriture de fichiers.
+**Que faire si je rencontre des erreurs lors de l’enregistrement d’un classeur ?**  
+Assurez-vous que tous les chemins sont correctement définis et que les autorisations permettent l'écriture de fichiers.
 
-2. **Comment puis-je ajuster le nombre de jours de manière dynamique ?**
-   - Modifier `DaysPreservingHistory` en fonction des entrées de l'utilisateur ou de conditions prédéfinies.
+**Comment puis-je ajuster le nombre de jours de manière dynamique ?**  
+Modifier `DaysPreservingHistory` en fonction des entrées de l'utilisateur ou de conditions prédéfinies.
 
-3. **Est-il possible de désactiver complètement les journaux de révision ?**
-   - Oui, en définissant `DaysPreservingHistory` à 0, vous désactivez effectivement la conservation du journal.
+**Est-il possible de désactiver complètement les journaux de révision ?**  
+Oui, en définissant `DaysPreservingHistory` à 0, vous désactivez effectivement la conservation du journal.
 
-4. **Puis-je appliquer cette fonctionnalité dans les processus par lots ?**
-   - Absolument ! Ceci peut être intégré à des scripts pour le traitement de plusieurs classeurs.
+**Puis-je appliquer cette fonctionnalité dans les processus par lots ?**  
+Absolument ! Ceci peut être intégré à des scripts pour le traitement de plusieurs classeurs.
 
-5. **Comment gérer efficacement les fichiers Excel volumineux ?**
-   - Utilisez les fonctionnalités d'Aspose.Cells conçues pour l'optimisation des performances avec des ensembles de données étendus.
+**Comment gérer efficacement les fichiers Excel volumineux ?**  
+Utilisez les fonctionnalités d'Aspose.Cells conçues pour l'optimisation des performances avec des ensembles de données étendus.
 
 ## Ressources
 

@@ -134,20 +134,20 @@ Deze tutorial laat zien hoe u Excel-bestanden kunt maken en opslaan met Aspose.C
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Cells voor .NET?**
-   - Een bibliotheek om programmatisch Excel-bestanden te maken, wijzigen en op te slaan in een .NET-omgeving.
+**Wat is Aspose.Cells voor .NET?**  
+Een bibliotheek om programmatisch Excel-bestanden te maken, wijzigen en op te slaan in een .NET-omgeving.
 
-2. **Kan ik Aspose.Cells gebruiken voor grote datasets?**
-   - Ja, het is ontworpen om grote datasets efficiënt te verwerken met geoptimaliseerde geheugenbeheerfuncties.
+**Kan ik Aspose.Cells gebruiken voor grote datasets?**  
+Ja, het is ontworpen om grote datasets efficiënt te verwerken met geoptimaliseerde geheugenbeheerfuncties.
 
-3. **Is Aspose.Cells gratis te gebruiken?**
-   - Er is een proefversie beschikbaar om te evalueren. Voor volledige toegang tot de functies is een licentie vereist.
+**Is Aspose.Cells gratis te gebruiken?**  
+Er is een proefversie beschikbaar om te evalueren. Voor volledige toegang tot de functies is een licentie vereist.
 
-4. **Hoe installeer ik Aspose.Cells in mijn project?**
-   - Gebruik .NET CLI of Package Manager zoals hierboven beschreven.
+**Hoe installeer ik Aspose.Cells in mijn project?**  
+Gebruik .NET CLI of Package Manager zoals hierboven beschreven.
 
-5. **Kan ik celopmaak aanpassen met Aspose.Cells?**
-   - Ja, er zijn uitgebreide opties beschikbaar om cellen op te maken, waaronder stijlen, kleuren en lettertypen.
+**Kan ik celopmaak aanpassen met Aspose.Cells?**  
+Ja, er zijn uitgebreide opties beschikbaar om cellen op te maken, waaronder stijlen, kleuren en lettertypen.
 
 ## Bronnen
 - [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/)

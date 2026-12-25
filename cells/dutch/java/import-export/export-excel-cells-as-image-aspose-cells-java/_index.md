@@ -177,20 +177,20 @@ Voor verdere verkenning kunt u dieper ingaan op de uitgebreide functieset van As
 
 ## FAQ-sectie
 
-1. **Hoe installeer ik Aspose.Cells voor Java?**
-   - Voeg de afhankelijkheid toe via Maven of Gradle zoals in deze handleiding wordt getoond.
+**Hoe installeer ik Aspose.Cells voor Java?**  
+Voeg de afhankelijkheid toe via Maven of Gradle zoals in deze handleiding wordt getoond.
 
-2. **Kan ik exporteren naar andere formaten dan JPEG?**
-   - Ja, aanpassen `setImageType()` met formaten zoals PNG of BMP ondersteund door Aspose.Cells.
+**Kan ik exporteren naar andere formaten dan JPEG?**  
+Ja, aanpassen `setImageType()` met formaten zoals PNG of BMP ondersteund door Aspose.Cells.
 
-3. **Wat als het afdrukgebied niet overeenkomt met het afbeeldingsformaat?**
-   - Zorg ervoor dat het opgegeven bereik en de marges juist zijn. Pas deze indien nodig aan om de gewenste uitvoer te verkrijgen.
+**Wat als het afdrukgebied niet overeenkomt met het afbeeldingsformaat?**  
+Zorg ervoor dat het opgegeven bereik en de marges juist zijn. Pas deze indien nodig aan om de gewenste uitvoer te verkrijgen.
 
-4. **Hoe kan ik een gratis proeflicentie verkrijgen?**
-   - Bezoek [Aspose gratis proefperiode](https://releases.aspose.com/cells/java/) om aan de slag te gaan met onbeperkte toegang.
+**Hoe kan ik een gratis proeflicentie verkrijgen?**  
+Bezoek [Aspose gratis proefperiode](https://releases.aspose.com/cells/java/) om aan de slag te gaan met onbeperkte toegang.
 
-5. **Waar kan ik meer documentatie over Aspose.Cells-functies vinden?**
-   - Ontdek de uitgebreide [Aspose.Cells-documentatie](https://reference.aspose.com/cells/java/).
+**Waar kan ik meer documentatie over Aspose.Cells-functies vinden?**  
+Ontdek de uitgebreide [Aspose.Cells-documentatie](https://reference.aspose.com/cells/java/).
 
 ## Bronnen
 

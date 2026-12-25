@@ -146,16 +146,21 @@ Ezt az útmutatót követve hatékonyan jeleníthetsz meg Excel-táblázatokat k
 A következő lépések magukban foglalhatják ezen képességek integrálását nagyobb alkalmazásokba, vagy a képalkotási folyamatok automatizálását.
 
 ## GYIK szekció
-1. **Hogyan kezeljem a nagy Excel fájlokat képek renderelésekor?**
-   - A memóriahasználat hatékony kezelése érdekében érdemes egyenként feldolgozni a lapokat.
-2. **Megjeleníthetek adott cellákat egy teljes munkalap helyett?**
-   - Igen, megadhat cellatartományokat a használatával. `SheetRender` célzottabb kimeneti lehetőségek.
-3. **Milyen képformátumokat támogat az Aspose.Cells?**
-   - Az olyan formátumok, mint a PNG, JPEG és BMP, gyakran használatosak; a teljes listát a dokumentációban találja.
-4. **Hogyan javíthatom ki a renderelési hibákat?**
-   - Ellenőrizd a fájlelérési utakat, győződj meg róla, hogy a munkafüzet megfelelően be van töltve, és érvényesítsd a renderelési beállításokat.
-5. **Lehetséges ezt a folyamatot kötegelt módban automatizálni?**
-   - Igen, a logika szkriptelésével és a .NET feladatautomatizálási képességeinek használatával.
+
+**Hogyan kezeljem a nagy Excel fájlokat képek renderelésekor?**  
+A memóriahasználat hatékony kezelése érdekében érdemes egyenként feldolgozni a lapokat.
+
+**Megjeleníthetek adott cellákat egy teljes munkalap helyett?**  
+Igen, megadhat cellatartományokat a használatával. `SheetRender` célzottabb kimeneti lehetőségek.
+
+**Milyen képformátumokat támogat az Aspose.Cells?**  
+Az olyan formátumok, mint a PNG, JPEG és BMP, gyakran használatosak; a teljes listát a dokumentációban találja.
+
+**Hogyan javíthatom ki a renderelési hibákat?**  
+Ellenőrizd a fájlelérési utakat, győződj meg róla, hogy a munkafüzet megfelelően be van töltve, és érvényesítsd a renderelési beállításokat.
+
+**Lehetséges ezt a folyamatot kötegelt módban automatizálni?**  
+Igen, a logika szkriptelésével és a .NET feladatautomatizálási képességeinek használatával.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

@@ -113,16 +113,20 @@ Gotowy na głębsze zanurzenie? Wdróż to rozwiązanie w swoim kolejnym projekc
 
 ## Sekcja FAQ
 
-1. **Jak wydajnie obsługiwać duże pliki Excela?**
-   - Używaj strumieni, aby efektywnie zarządzać wykorzystaniem pamięci podczas przetwarzania dużych plików.
-2. **Czy mogę używać Aspose.Cells w projektach komercyjnych?**
-   - Tak, ale aby korzystać ze wszystkich funkcji w aplikacjach komercyjnych, potrzebna jest zakupiona licencja.
-3. **Jakie są korzyści ze stosowania strumieni z Aspose.Cells?**
-   - Strumienie pozwalają na efektywną obsługę plików bez konieczności jednoczesnego ładowania całej zawartości do pamięci.
-4. **Czy potrzebuję specjalnej konfiguracji, aby używać Aspose.Cells w środowisku .NET Core?**
-   - Zapewniona jest zgodność, ale generalnie Aspose.Cells działa bezproblemowo w środowiskach .NET Framework i .NET Core.
-5. **Gdzie mogę znaleźć więcej przykładów użycia Aspose.Cells?**
-   - Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/cells/net/) aby uzyskać kompleksowe przewodniki i przykłady kodu.
+**Jak wydajnie obsługiwać duże pliki Excela?**  
+Używaj strumieni, aby efektywnie zarządzać wykorzystaniem pamięci podczas przetwarzania dużych plików.
+
+**Czy mogę używać Aspose.Cells w projektach komercyjnych?**  
+Tak, ale aby korzystać ze wszystkich funkcji w aplikacjach komercyjnych, potrzebna jest zakupiona licencja.
+
+**Jakie są korzyści ze stosowania strumieni z Aspose.Cells?**  
+Strumienie pozwalają na efektywną obsługę plików bez konieczności jednoczesnego ładowania całej zawartości do pamięci.
+
+**Czy potrzebuję specjalnej konfiguracji, aby używać Aspose.Cells w środowisku .NET Core?**  
+Zapewniona jest zgodność, ale generalnie Aspose.Cells działa bezproblemowo w środowiskach .NET Framework i .NET Core.
+
+**Gdzie mogę znaleźć więcej przykładów użycia Aspose.Cells?**  
+Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/cells/net/) aby uzyskać kompleksowe przewodniki i przykłady kodu.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/cells/net/)

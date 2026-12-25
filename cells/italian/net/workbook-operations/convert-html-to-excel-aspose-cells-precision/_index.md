@@ -173,16 +173,21 @@ In questo tutorial, hai imparato come convertire il contenuto HTML in una cartel
 **Pronti a fare il passo successivo?** Implementa queste tecniche nei tuoi progetti oggi stesso!
 
 ## Sezione FAQ
-1. **Come posso mantenere la precisione dei numeri quando converto HTML in Excel?**
-   - Utilizzo `HtmlLoadOptions` con `KeepPrecision = true`.
-2. **Aspose.Cells è in grado di gestire in modo efficiente file HTML di grandi dimensioni?**
-   - Sì, è ottimizzato per le prestazioni e può elaborare grandi set di dati.
-3. **Ho bisogno di una licenza per usufruire di tutte le funzionalità?**
-   - Una licenza temporanea o acquistata sblocca tutte le funzionalità senza limitazioni.
-4. **Questa soluzione è compatibile con i progetti .NET Core?**
-   - Assolutamente sì, Aspose.Cells supporta sia .NET Framework che .NET Core.
-5. **Quali sono alcuni problemi comuni durante la conversione?**
-   - Assicurati che il codice HTML sia ben formato; in caso contrario, valuta la possibilità di pre-elaborarlo prima della conversione.
+
+**Come posso mantenere la precisione dei numeri quando converto HTML in Excel?**  
+Utilizzo `HtmlLoadOptions` con `KeepPrecision = true`.
+
+**Aspose.Cells è in grado di gestire in modo efficiente file HTML di grandi dimensioni?**  
+Sì, è ottimizzato per le prestazioni e può elaborare grandi set di dati.
+
+**Ho bisogno di una licenza per usufruire di tutte le funzionalità?**  
+Una licenza temporanea o acquistata sblocca tutte le funzionalità senza limitazioni.
+
+**Questa soluzione è compatibile con i progetti .NET Core?**  
+Assolutamente sì, Aspose.Cells supporta sia .NET Framework che .NET Core.
+
+**Quali sono alcuni problemi comuni durante la conversione?**  
+Assicurati che il codice HTML sia ben formato; in caso contrario, valuta la possibilità di pre-elaborarlo prima della conversione.
 
 ## Risorse
 - [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/net/)

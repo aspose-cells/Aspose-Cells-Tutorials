@@ -148,16 +148,20 @@ Anda telah mempelajari cara mengatur folder font khusus dan menangani penggantia
 
 ## GYIK szekció
 
-1. **Bagaimana jika font khusus saya tidak dapat dimuat?**
-   - Pastikan direktori font ditentukan dengan benar dan dapat diakses.
-2. **Bisakah saya mengganti beberapa font sekaligus?**
-   - Igen, használom `SetFontSubstitutes` dengan berbagai alternatif.
-3. **Apakah ada dampak kinerja saat menggunakan banyak folder font?**
-   - Minimalkan jumlah direktori untuk kinerja optimal.
-4. **Bagaimana cara menangani masalah perizinan selama pengembangan?**
-   - Minta lisensi sementara untuk memanfaatkan fitur Aspose.Cells sepenuhnya.
-5. **Bisakah saya mengelola font dalam aplikasi yang hanya memiliki memori?**
-   - Igen, használom `MemoryFontSource` untuk memuat font langsung dari memori.
+**Bagaimana jika font khusus saya tidak dapat dimuat?**  
+Pastikan direktori font ditentukan dengan benar dan dapat diakses.
+
+**Bisakah saya mengganti beberapa font sekaligus?**  
+Igen, használom `SetFontSubstitutes` dengan berbagai alternatif.
+
+**Apakah ada dampak kinerja saat menggunakan banyak folder font?**  
+Minimalkan jumlah direktori untuk kinerja optimal.
+
+**Bagaimana cara menangani masalah perizinan selama pengembangan?**  
+Minta lisensi sementara untuk memanfaatkan fitur Aspose.Cells sepenuhnya.
+
+**Bisakah saya mengelola font dalam aplikasi yang hanya memiliki memori?**  
+Igen, használom `MemoryFontSource` untuk memuat font langsung dari memori.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/net/)

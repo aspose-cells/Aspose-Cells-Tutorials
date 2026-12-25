@@ -126,16 +126,21 @@ wb.Save(outputDir + "outputNumbersByAppleInc.pdf", SaveFormat.Pdf);
 準備好在下一個專案中實施此解決方案了嗎？試試一下，看看它如何改變您的工作流程！
 
 ## 常見問題部分
-1. **我可以免費使用 Aspose.Cells 嗎？**
-   - 是的，你可以先從他們的免費試用版開始 [發布頁面](https://releases。aspose.com/cells/net/).
-2. **Aspose.Cells 支援哪些檔案格式？**
-   - 它支援各種電子表格格式，如 XLSX、CSV 和 Numbers。
-3. **如何有效率地處理大文件？**
-   - 透過有效管理資源和批次處理來優化效能。
-4. **它與所有 .NET 版本相容嗎？**
-   - 是的，Aspose.Cells 與 .NET Core 和 .NET Framework 相容。
-5. **在哪裡可以找到更多使用 Aspose.Cells 的範例？**
-   - 官方 [Aspose 文檔](https://reference.aspose.com/cells/net/) 提供全面的指南和範例。
+
+**我可以免費使用 Aspose.Cells 嗎？**  
+是的，你可以先從他們的免費試用版開始 [發布頁面](https://releases。aspose.com/cells/net/).
+
+**Aspose.Cells 支援哪些檔案格式？**  
+它支援各種電子表格格式，如 XLSX、CSV 和 Numbers。
+
+**如何有效率地處理大文件？**  
+透過有效管理資源和批次處理來優化效能。
+
+**它與所有 .NET 版本相容嗎？**  
+是的，Aspose.Cells 與 .NET Core 和 .NET Framework 相容。
+
+**在哪裡可以找到更多使用 Aspose.Cells 的範例？**  
+官方 [Aspose 文檔](https://reference.aspose.com/cells/net/) 提供全面的指南和範例。
 
 ## 資源
 - **文件:** [Aspose.Cells文檔](https://reference.aspose.com/cells/net/)

@@ -129,16 +129,21 @@ Bu eğitimde, Aspose.Cells for Java kullanarak Excel grafiklerini SVG'ye nasıl 
 Bu özelliği bugün uygulamaya çalışın ve Java tabanlı veri işleme yeteneklerinizi geliştirin!
 
 ## SSS Bölümü
-1. **SVG nedir ve grafiklerde neden kullanılır?**
-   - SVG (Ölçeklenebilir Vektör Grafikleri), görsellerin her ölçekte net kalmasını sağlayarak, farklı cihazlarda veya baskı ortamlarında görüntülenen grafikler için idealdir.
-2. **Aspose.Cells kullanarak tek bir Excel dosyasından birden fazla grafiği dışa aktarabilir miyim?**
-   - Evet, her birini ayrı ayrı dışa aktarmak için bir çalışma sayfasındaki grafik koleksiyonunda yineleme yapın.
-3. **Grafikleri dışa aktarırken büyük veri kümelerini nasıl işlerim?**
-   - Sadece gerekli verileri işleyerek optimizasyon yapın ve verimlilik için Java'nın bellek yönetimi uygulamalarından faydalanın.
-4. **Aspose.Cells'i kullanmak ücretsiz mi?**
-   - Deneme lisansı mevcuttur, ancak ticari kullanım için tam lisans satın alınması gerekir.
-5. **Bu yöntem web uygulamalarında kullanılabilir mi?**
-   - Kesinlikle! Dışa aktarılan SVG'ler HTML sayfalarına veya diğer web teknolojilerine kolayca entegre edilebilir.
+
+**SVG nedir ve grafiklerde neden kullanılır?**  
+SVG (Ölçeklenebilir Vektör Grafikleri), görsellerin her ölçekte net kalmasını sağlayarak, farklı cihazlarda veya baskı ortamlarında görüntülenen grafikler için idealdir.
+
+**Aspose.Cells kullanarak tek bir Excel dosyasından birden fazla grafiği dışa aktarabilir miyim?**  
+Evet, her birini ayrı ayrı dışa aktarmak için bir çalışma sayfasındaki grafik koleksiyonunda yineleme yapın.
+
+**Grafikleri dışa aktarırken büyük veri kümelerini nasıl işlerim?**  
+Sadece gerekli verileri işleyerek optimizasyon yapın ve verimlilik için Java'nın bellek yönetimi uygulamalarından faydalanın.
+
+**Aspose.Cells'i kullanmak ücretsiz mi?**  
+Deneme lisansı mevcuttur, ancak ticari kullanım için tam lisans satın alınması gerekir.
+
+**Bu yöntem web uygulamalarında kullanılabilir mi?**  
+Kesinlikle! Dışa aktarılan SVG'ler HTML sayfalarına veya diğer web teknolojilerine kolayca entegre edilebilir.
 
 ## Kaynaklar
 - **Belgeler:** [Aspose.Cells Java Referansı](https://reference.aspose.com/cells/java/)

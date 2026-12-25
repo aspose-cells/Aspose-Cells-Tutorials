@@ -121,20 +121,21 @@ Most már elsajátítottad az Excel-cellák szétválasztásának alapjait az As
 Készen állsz arra, hogy a táblázatkezelési készségeidet a következő szintre emeld? Próbáld ki ezeket a technikákat a projektjeidben még ma!
 
 ## GYIK szekció
-1. **Használhatom az Aspose.Cells for Java-t kereskedelmi alkalmazásokban?**
-   Igen, kereskedelmi célú felhasználáshoz licenc szükséges. Ingyenes próbaverzióval kezdheti, vagy ideiglenes licencet szerezhet.
 
-2. **Milyen gyakori problémák merülnek fel az Aspose.Cells Java használatakor?**
-   Tipikus problémák lehetnek a helytelen fájlelérési utak és a memóriaszivárgások. Győződjön meg arról, hogy az elérési utak helyesek, és szabadítsa fel a nem használt objektumokat az erőforrások hatékony kezelése érdekében.
+**Használhatom az Aspose.Cells for Java-t kereskedelmi alkalmazásokban?**  
+Igen, kereskedelmi célú felhasználáshoz licenc szükséges. Ingyenes próbaverzióval kezdheti, vagy ideiglenes licencet szerezhet.
 
-3. **Hogyan kezelhetem a különböző Excel formátumokat, például a .xlsx vagy a .csv fájlokat az Aspose.Cells segítségével?**
-   Az Aspose.Cells számos formátumot támogat, beleértve a következőket: `.xls`, `.xlsx`, és `.csv`Használja a megfelelő `Workbook` konstruktor minden formátumhoz.
+**Milyen gyakori problémák merülnek fel az Aspose.Cells Java használatakor?**  
+Tipikus problémák lehetnek a helytelen fájlelérési utak és a memóriaszivárgások. Győződjön meg arról, hogy az elérési utak helyesek, és szabadítsa fel a nem használt objektumokat az erőforrások hatékony kezelése érdekében.
 
-4. **Használható az Aspose.Cells Java webes alkalmazásokban?**
-   Abszolút! Jól integrálható szerveroldali Java környezetekbe, mint például a Spring Boot vagy a Jakarta EE.
+**Hogyan kezelhetem a különböző Excel formátumokat, például a .xlsx vagy a .csv fájlokat az Aspose.Cells segítségével?**  
+Az Aspose.Cells számos formátumot támogat, beleértve a következőket: `.xls`, `.xlsx`, és `.csv`Használja a megfelelő `Workbook` konstruktor minden formátumhoz.
 
-5. **Mi van, ha hibába ütközöm az Aspose.Cells használata közben?**
-   Jelentsd be a következőn keresztül: [Aspose támogatás](https://forum.aspose.com/c/cells/9) segítségért és a hibajavításokkal kapcsolatos frissítésekért.
+**Használható az Aspose.Cells Java webes alkalmazásokban?**  
+Abszolút! Jól integrálható szerveroldali Java környezetekbe, mint például a Spring Boot vagy a Jakarta EE.
+
+**Mi van, ha hibába ütközöm az Aspose.Cells használata közben?**  
+Jelentsd be a következőn keresztül: [Aspose támogatás](https://forum.aspose.com/c/cells/9) segítségért és a hibajavításokkal kapcsolatos frissítésekért.
 
 ## Erőforrás
 - **Dokumentáció**Fedezze fel az átfogó [Aspose.Cells Java dokumentáció](https://reference.aspose.com/cells/java/)

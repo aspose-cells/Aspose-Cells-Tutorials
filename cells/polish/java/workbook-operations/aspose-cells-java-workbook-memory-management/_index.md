@@ -166,16 +166,20 @@ Zachęcamy do dalszego eksplorowania i wdrażania tych rozwiązań w Twoich wła
 
 ## Sekcja FAQ
 
-1. **Czy Aspose.Cells współpracuje z innymi formatami plików?**
-   Tak, obsługuje szeroką gamę formatów, w tym CSV, JSON, XML i inne.
-2. **Czy istnieje ograniczenie rozmiaru skoroszytu, jaki mogę obsłużyć w pamięci?**
-   Jedynym ograniczeniem jest dostępna pamięć systemu i konfiguracja przestrzeni sterty Java.
-3. **Jak rozwiązywać problemy z wydajnością Aspose.Cells?**
-   Zapewnij odpowiednią alokację pamięci i rozważ utworzenie profilu aplikacji pod kątem wąskich gardeł.
-4. **Czy Aspose.Cells można zintegrować z usługami w chmurze?**
-   Tak, można go używać w połączeniu z różnymi rozwiązaniami do przechowywania plików w chmurze, co pozwala na bezproblemową obsługę plików.
-5. **Jakie są dostępne opcje licencjonowania dla Aspose.Cells?**
-   Dostępne opcje obejmują bezpłatną licencję próbną, licencje tymczasowe w celu oceny oraz plany zakupu komercyjnego.
+**Czy Aspose.Cells współpracuje z innymi formatami plików?**  
+Tak, obsługuje szeroką gamę formatów, w tym CSV, JSON, XML i inne.
+
+**Czy istnieje ograniczenie rozmiaru skoroszytu, jaki mogę obsłużyć w pamięci?**  
+Jedynym ograniczeniem jest dostępna pamięć systemu i konfiguracja przestrzeni sterty Java.
+
+**Jak rozwiązywać problemy z wydajnością Aspose.Cells?**  
+Zapewnij odpowiednią alokację pamięci i rozważ utworzenie profilu aplikacji pod kątem wąskich gardeł.
+
+**Czy Aspose.Cells można zintegrować z usługami w chmurze?**  
+Tak, można go używać w połączeniu z różnymi rozwiązaniami do przechowywania plików w chmurze, co pozwala na bezproblemową obsługę plików.
+
+**Jakie są dostępne opcje licencjonowania dla Aspose.Cells?**  
+Dostępne opcje obejmują bezpłatną licencję próbną, licencje tymczasowe w celu oceny oraz plany zakupu komercyjnego.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/java/)

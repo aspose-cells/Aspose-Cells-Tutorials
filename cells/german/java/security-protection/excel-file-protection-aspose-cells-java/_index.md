@@ -156,16 +156,20 @@ Entdecken Sie erweiterte Funktionen wie Diagrammbearbeitung oder dynamische Date
 
 ## FAQ-Bereich
 
-1. **Was ist der Hauptzweck des Arbeitsblattschutzes in Excel?**
-   - Der Arbeitsblattschutz verhindert unbefugte Änderungen und gewährleistet die Datenintegrität.
-2. **Wie kann ich mit Aspose.Cells große Excel-Dateien effizient verarbeiten?**
-   - Verarbeiten Sie Daten in überschaubaren Blöcken und nutzen Sie Multithreading für eine bessere Leistung.
-3. **Kann ich die Kennwortstärke beim Schutz eines Arbeitsblatts anpassen?**
-   - Ja, starke Passwörter erhöhen die Sicherheit zusätzlich.
-4. **Was soll ich tun, wenn beim Speichern einer Excel-Datei Fehler auftreten?**
-   - Stellen Sie sicher, dass Ihr Ausgabeverzeichnis korrekt und zugänglich ist. Stellen Sie sicher, dass Aspose.Cells das gewünschte Speicherformat für Ihre Excel-Version unterstützt.
-5. **Gibt es eine Begrenzung für die Anzahl der Arbeitsblätter, die ich in einer Arbeitsmappe schützen kann?**
-   - Nein, Sie können die Schutzeinstellungen bei Bedarf individuell auf jedes Arbeitsblatt anwenden.
+**Was ist der Hauptzweck des Arbeitsblattschutzes in Excel?**  
+Der Arbeitsblattschutz verhindert unbefugte Änderungen und gewährleistet die Datenintegrität.
+
+**Wie kann ich mit Aspose.Cells große Excel-Dateien effizient verarbeiten?**  
+Verarbeiten Sie Daten in überschaubaren Blöcken und nutzen Sie Multithreading für eine bessere Leistung.
+
+**Kann ich die Kennwortstärke beim Schutz eines Arbeitsblatts anpassen?**  
+Ja, starke Passwörter erhöhen die Sicherheit zusätzlich.
+
+**Was soll ich tun, wenn beim Speichern einer Excel-Datei Fehler auftreten?**  
+Stellen Sie sicher, dass Ihr Ausgabeverzeichnis korrekt und zugänglich ist. Stellen Sie sicher, dass Aspose.Cells das gewünschte Speicherformat für Ihre Excel-Version unterstützt.
+
+**Gibt es eine Begrenzung für die Anzahl der Arbeitsblätter, die ich in einer Arbeitsmappe schützen kann?**  
+Nein, Sie können die Schutzeinstellungen bei Bedarf individuell auf jedes Arbeitsblatt anwenden.
 
 ## Ressourcen
 - [Aspose.Cells Java-Dokumentation](https://reference.aspose.com/cells/java/)

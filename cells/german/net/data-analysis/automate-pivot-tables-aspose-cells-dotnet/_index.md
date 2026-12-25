@@ -117,16 +117,21 @@ Sie haben nun gelernt, wie Sie Excel-Arbeitsmappen mit Aspose.Cells in .NET lade
 Entdecken Sie weitere Funktionen wie das Erstellen von Diagrammen oder das programmgesteuerte Anwenden von Stilen mit Aspose.Cells!
 
 ## FAQ-Bereich
-1. **Wie gehe ich mit Ausnahmen beim Laden einer Arbeitsmappe um?**
-   - Verwenden Sie Try-Catch-Blöcke, um potenzielle Dateizugriffsprobleme oder ungültige Pfade zu verwalten.
-2. **Kann ich mehrere Pivot-Tabellen in einer Arbeitsmappe ändern?**
-   - Ja, iterieren Sie durch die `PivotTables` Sammlung und wenden Sie bei Bedarf Änderungen an.
-3. **Was sind einige bewährte Methoden für die Verwendung von Aspose.Cells mit großen Excel-Dateien?**
-   - Erwägen Sie die Verwendung von Streaming-Methoden, um die Speichernutzung zu reduzieren und die Leistung zu verbessern.
-4. **Ist es möglich, programmgesteuert neue Pivot-Tabellen hinzuzufügen?**
-   - Absolut! Nutzen Sie die `Worksheet.PivotTables.Add` Methode zum Erstellen neuer.
-5. **Wie kann ich eine bedingte Formatierung auf Zellen in einer Pivot-Tabelle anwenden?**
-   - Nutzen Sie die umfangreiche API von Aspose.Cells zum Stylen und Formatieren von Excel-Inhalten nach Bedarf.
+
+**Wie gehe ich mit Ausnahmen beim Laden einer Arbeitsmappe um?**  
+Verwenden Sie Try-Catch-Blöcke, um potenzielle Dateizugriffsprobleme oder ungültige Pfade zu verwalten.
+
+**Kann ich mehrere Pivot-Tabellen in einer Arbeitsmappe ändern?**  
+Ja, iterieren Sie durch die `PivotTables` Sammlung und wenden Sie bei Bedarf Änderungen an.
+
+**Was sind einige bewährte Methoden für die Verwendung von Aspose.Cells mit großen Excel-Dateien?**  
+Erwägen Sie die Verwendung von Streaming-Methoden, um die Speichernutzung zu reduzieren und die Leistung zu verbessern.
+
+**Ist es möglich, programmgesteuert neue Pivot-Tabellen hinzuzufügen?**  
+Absolut! Nutzen Sie die `Worksheet.PivotTables.Add` Methode zum Erstellen neuer.
+
+**Wie kann ich eine bedingte Formatierung auf Zellen in einer Pivot-Tabelle anwenden?**  
+Nutzen Sie die umfangreiche API von Aspose.Cells zum Stylen und Formatieren von Excel-Inhalten nach Bedarf.
 
 ## Ressourcen
 - [Aspose.Cells .NET-Dokumentation](https://reference.aspose.com/cells/net/)

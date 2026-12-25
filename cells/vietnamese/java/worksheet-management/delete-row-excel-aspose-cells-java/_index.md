@@ -136,16 +136,20 @@ Trong hướng dẫn này, bạn đã học cách xóa các hàng khỏi tệp E
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để cài đặt Aspose.Cells cho Java?**
-   - Sử dụng quản lý phụ thuộc Maven/Gradle như được hiển thị trong phần thiết lập.
-2. **Tôi có thể xóa nhiều hàng cùng lúc không?**
-   - Có, bằng cách chỉ định một mức cao hơn `totalRows` tham số trong `deleteRows()` phương pháp.
-3. **Tác động của việc thiết lập là gì? `updateReference` sai?**
-   - Tham chiếu ô sẽ không được cập nhật; điều này có thể dẫn đến công thức bị hỏng nếu không được xử lý cẩn thận.
-4. **Tôi phải xử lý các ngoại lệ trong quá trình xử lý tệp như thế nào?**
-   - Sử dụng khối try-catch để quản lý các lỗi tiềm ẩn trong quá trình tải/lưu tệp.
-5. **Aspose.Cells for Java có phù hợp với các tệp Excel lớn không?**
-   - Có, nếu quản lý bộ nhớ và cân nhắc hiệu suất hợp lý.
+**Làm thế nào để cài đặt Aspose.Cells cho Java?**  
+Sử dụng quản lý phụ thuộc Maven/Gradle như được hiển thị trong phần thiết lập.
+
+**Tôi có thể xóa nhiều hàng cùng lúc không?**  
+Có, bằng cách chỉ định một mức cao hơn `totalRows` tham số trong `deleteRows()` phương pháp.
+
+**Tác động của việc thiết lập là gì? `updateReference` sai?**  
+Tham chiếu ô sẽ không được cập nhật; điều này có thể dẫn đến công thức bị hỏng nếu không được xử lý cẩn thận.
+
+**Tôi phải xử lý các ngoại lệ trong quá trình xử lý tệp như thế nào?**  
+Sử dụng khối try-catch để quản lý các lỗi tiềm ẩn trong quá trình tải/lưu tệp.
+
+**Aspose.Cells for Java có phù hợp với các tệp Excel lớn không?**  
+Có, nếu quản lý bộ nhớ và cân nhắc hiệu suất hợp lý.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells cho Java](https://reference.aspose.com/cells/java/)

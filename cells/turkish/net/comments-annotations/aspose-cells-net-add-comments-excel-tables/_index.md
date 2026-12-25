@@ -110,16 +110,21 @@ Tebrikler! Aspose.Cells .NET kullanarak tablolara veya liste nesnelerine yorumla
 Bu kavramları deneyerek projelerinize nasıl uyduğunu görün.
 
 ## SSS Bölümü
-1. **Aspose.Cells'i nasıl kurarım?** 
-   NuGet kullanarak yükleyin `dotnet add package Aspose.Cells` veya Paket Yöneticisi Konsolu aracılığıyla.
-2. **Bu kütüphaneyi bir .NET Core uygulamasında kullanabilir miyim?**
-   Evet, Aspose.Cells hem .NET Framework hem de .NET Core uygulamalarını destekler.
-3. **Excel dosyamda birden fazla liste nesnesi varsa ne yapmalıyım?**
-   Bunlara, şu gibi dizinleri kullanarak erişin: `worksheet.ListObjects[index]`.
-4. **Aspose.Cells'i kullanmanın herhangi bir maliyeti var mı?**
-   Ücretsiz deneme sürümü mevcuttur, ancak üretim amaçlı kullanım için lisans satın alınması veya geçici lisans başvurusu yapılması gerekebilir.
-5. **Yorum metnini daha fazla nasıl özelleştirebilirim?**
-   Ek özelliklerini keşfedin `ListObject.Comment` Yorumlarınızı gerektiği gibi biçimlendirmek ve biçimlendirmek için.
+
+**Aspose.Cells'i nasıl kurarım?**  
+NuGet kullanarak yükleyin `dotnet add package Aspose.Cells` veya Paket Yöneticisi Konsolu aracılığıyla.
+
+**Bu kütüphaneyi bir .NET Core uygulamasında kullanabilir miyim?**  
+Evet, Aspose.Cells hem .NET Framework hem de .NET Core uygulamalarını destekler.
+
+**Excel dosyamda birden fazla liste nesnesi varsa ne yapmalıyım?**  
+Bunlara, şu gibi dizinleri kullanarak erişin: `worksheet.ListObjects[index]`.
+
+**Aspose.Cells'i kullanmanın herhangi bir maliyeti var mı?**  
+Ücretsiz deneme sürümü mevcuttur, ancak üretim amaçlı kullanım için lisans satın alınması veya geçici lisans başvurusu yapılması gerekebilir.
+
+**Yorum metnini daha fazla nasıl özelleştirebilirim?**  
+Ek özelliklerini keşfedin `ListObject.Comment` Yorumlarınızı gerektiği gibi biçimlendirmek ve biçimlendirmek için.
 
 ## Kaynaklar
 - [Aspose.Cells .NET Belgeleri](https://reference.aspose.com/cells/net/)

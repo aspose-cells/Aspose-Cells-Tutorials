@@ -160,20 +160,20 @@ Opanowałeś już tworzenie i używanie nazwanych zakresów za pomocą Aspose.Ce
 
 ## Sekcja FAQ
 
-1. **Jak zaktualizować zakres nazwany?**
-   - Uzyskaj dostęp do `Name` obiekt używający `getNames().get(index)` i zmodyfikować go `RefersTo` nieruchomość.
-   
-2. **Czy nazwane zakresy mogą obejmować wiele komórek?**
-   - Tak, możesz ustawić `RefersTo` do zakresu komórek, takiego jak `"=Sheet1!$A$3:$B$10"`.
+**Jak zaktualizować zakres nazwany?**  
+Uzyskaj dostęp do `Name` obiekt używający `getNames().get(index)` i zmodyfikować go `RefersTo` nieruchomość.
 
-3. **Co zrobić, jeśli moja formuła nie zostanie automatycznie zaktualizowana?**
-   - Upewnij się, że dzwonisz `book.calculateFormula()` po ustawieniu wartości lub formuł.
+**Czy nazwane zakresy mogą obejmować wiele komórek?**  
+Tak, możesz ustawić `RefersTo` do zakresu komórek, takiego jak `"=Sheet1!$A$3:$B$10"`.
 
-4. **Jak usunąć zakres nazwany?**
-   - Używać `worksheets.getNames().remove(index)` Gdzie `index` jest pozycją nazwanego zakresu w zbiorze.
+**Co zrobić, jeśli moja formuła nie zostanie automatycznie zaktualizowana?**  
+Upewnij się, że dzwonisz `book.calculateFormula()` po ustawieniu wartości lub formuł.
 
-5. **Czy istnieje ograniczenie liczby nazwanych zakresów?**
-   - Choć ograniczenia techniczne są ograniczone, praktyczne zależą od złożoności i rozmiaru skoroszytu.
+**Jak usunąć zakres nazwany?**  
+Używać `worksheets.getNames().remove(index)` Gdzie `index` jest pozycją nazwanego zakresu w zbiorze.
+
+**Czy istnieje ograniczenie liczby nazwanych zakresów?**  
+Choć ograniczenia techniczne są ograniczone, praktyczne zależą od złożoności i rozmiaru skoroszytu.
 
 ## Zasoby
 

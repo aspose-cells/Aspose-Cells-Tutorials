@@ -151,20 +151,20 @@ Esplora ulteriormente le funzionalità e le potenzialità aggiuntive di Aspose.C
 
 ## Sezione FAQ
 
-1. **Qual è l'ultima versione di Aspose.Cells?**
-   - L'ultima versione stabile disponibile al momento in cui scrivo è la 25.3.
+**Qual è l'ultima versione di Aspose.Cells?**  
+L'ultima versione stabile disponibile al momento in cui scrivo è la 25.3.
 
-2. **Come posso gestire in modo efficiente file Excel di grandi dimensioni con Aspose.Cells?**
-   - Sfrutta le capacità di streaming e assicurati una gestione efficiente della memoria per elaborare senza problemi file di grandi dimensioni.
+**Come posso gestire in modo efficiente file Excel di grandi dimensioni con Aspose.Cells?**  
+Sfrutta le capacità di streaming e assicurati una gestione efficiente della memoria per elaborare senza problemi file di grandi dimensioni.
 
-3. **Posso accedere alle tabelle pivot da più fogli di lavoro in un'unica cartella di lavoro?**
-   - Sì, è possibile scorrere la raccolta di fogli di lavoro e recuperare ogni tabella pivot in base alle proprie esigenze.
+**Posso accedere alle tabelle pivot da più fogli di lavoro in un'unica cartella di lavoro?**  
+Sì, è possibile scorrere la raccolta di fogli di lavoro e recuperare ogni tabella pivot in base alle proprie esigenze.
 
-4. **Esiste un modo per modificare i dati all'interno di una tabella pivot utilizzando Aspose.Cells?**
-   - Sebbene la modifica diretta della struttura della tabella pivot sia limitata, è possibile aggiornare i dati di origine che rifletteranno le modifiche nella tabella pivot.
+**Esiste un modo per modificare i dati all'interno di una tabella pivot utilizzando Aspose.Cells?**  
+Sebbene la modifica diretta della struttura della tabella pivot sia limitata, è possibile aggiornare i dati di origine che rifletteranno le modifiche nella tabella pivot.
 
-5. **Come posso risolvere i problemi di licenza con Aspose.Cells per Java?**
-   - Assicurati che il percorso del file di licenza sia corretto e che sia impostato correttamente come mostrato nella sezione di inizializzazione.
+**Come posso risolvere i problemi di licenza con Aspose.Cells per Java?**  
+Assicurati che il percorso del file di licenza sia corretto e che sia impostato correttamente come mostrato nella sezione di inizializzazione.
 
 ## Risorse
 - [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/java/)

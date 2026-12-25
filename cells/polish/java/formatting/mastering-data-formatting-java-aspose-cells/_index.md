@@ -184,16 +184,20 @@ Dzięki Aspose.Cells możesz zmienić sposób obsługi danych Excela w Javie. Op
 
 ## Sekcja FAQ
 
-1. **Jak efektywnie stosować style do wielu komórek?**
-   - Twórz i ponownie wykorzystuj obiekty stylów zamiast definiować nowe dla każdej komórki.
-2. **Czy Aspose.Cells bezproblemowo obsługuje duże pliki Excela?**
-   - Tak, ale rozważ optymalizację kodu i wykorzystanie efektywnych praktyk zarządzania pamięcią.
-3. **Czy możliwe jest zautomatyzowanie sprawdzania poprawności danych w różnych arkuszach?**
-   - Oczywiście! Użyj metod walidacji danych w całym skoroszycie dostarczonych przez Aspose.Cells.
-4. **Jak mogę zagwarantować skalowalność mojej aplikacji przy użyciu Aspose.Cells?**
-   - Wykorzystaj przetwarzanie wsadowe i unikaj tworzenia zbędnych obiektów w pętlach.
-5. **Jakie są najczęstsze pułapki przy formatowaniu plików Excela za pomocą języka Java?**
-   - Ignorowanie ponownego wykorzystania stylów, niewłaściwa obsługa błędów i zaniedbywanie optymalizacji wydajności.
+**Jak efektywnie stosować style do wielu komórek?**  
+Twórz i ponownie wykorzystuj obiekty stylów zamiast definiować nowe dla każdej komórki.
+
+**Czy Aspose.Cells bezproblemowo obsługuje duże pliki Excela?**  
+Tak, ale rozważ optymalizację kodu i wykorzystanie efektywnych praktyk zarządzania pamięcią.
+
+**Czy możliwe jest zautomatyzowanie sprawdzania poprawności danych w różnych arkuszach?**  
+Oczywiście! Użyj metod walidacji danych w całym skoroszycie dostarczonych przez Aspose.Cells.
+
+**Jak mogę zagwarantować skalowalność mojej aplikacji przy użyciu Aspose.Cells?**  
+Wykorzystaj przetwarzanie wsadowe i unikaj tworzenia zbędnych obiektów w pętlach.
+
+**Jakie są najczęstsze pułapki przy formatowaniu plików Excela za pomocą języka Java?**  
+Ignorowanie ponownego wykorzystania stylów, niewłaściwa obsługa błędów i zaniedbywanie optymalizacji wydajności.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/cells/java/)

@@ -119,16 +119,22 @@ Bu bölümde çeşitli biçimlendirme seçenekleri kullanılarak bir hücrenin n
 Bu kılavuzu takip ederek artık Aspose.Cells for Java kullanarak Excel dosyalarındaki hücreleri etkili bir şekilde biçimlendirmek için araçlara sahipsiniz. Bu yalnızca veri sunumunuzu geliştirmekle kalmaz, aynı zamanda manuel ayarlamalara kıyasla zamandan da tasarruf sağlar. Aspose.Cells'in diğer özelliklerini keşfetmek için şu adresi ziyaret edin: [belgeleme](https://reference.aspose.com/cells/java/).
 Excel sayfalarınızı şekillendirmeye başlamaya hazır mısınız? Deneyin ve olasılıkları keşfedin!
 ## SSS Bölümü
-1. **Hücrelerde özel yazı tiplerini nasıl ayarlarım?**
-   - Kullanmak `Font` sınıf yöntemleri gibi `setFontName()` Ve `setBold()`.
-2. **Hücre değerlerine göre koşullu stiller uygulayabilir miyim?**
-   - Evet, stilleri uygulamadan önce koşulları belirlemek için Java mantığını kullanın.
-3. **Çalışma kitabım birden fazla sayfa içeriyorsa ne yapmalıyım?**
-   - Bunlara erişmek için şu yöntemi kullanın: `getWorksheets().get(index)` yöntem.
-4. **Büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**
-   - Aspose'un akış özellikleriyle verileri parçalar halinde işleyin ve bellek kullanımını optimize edin.
-5. **Ek stil seçeneklerini nerede bulabilirim?**
-   - Danışın [Java için Aspose.Cells belgeleri](https://reference.aspose.com/cells/java/).
+
+**Hücrelerde özel yazı tiplerini nasıl ayarlarım?**  
+Kullanmak `Font` sınıf yöntemleri gibi `setFontName()` Ve `setBold()`.
+
+**Hücre değerlerine göre koşullu stiller uygulayabilir miyim?**  
+Evet, stilleri uygulamadan önce koşulları belirlemek için Java mantığını kullanın.
+
+**Çalışma kitabım birden fazla sayfa içeriyorsa ne yapmalıyım?**  
+Bunlara erişmek için şu yöntemi kullanın: `getWorksheets().get(index)` yöntem.
+
+**Büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**  
+Aspose'un akış özellikleriyle verileri parçalar halinde işleyin ve bellek kullanımını optimize edin.
+
+**Ek stil seçeneklerini nerede bulabilirim?**  
+Danışın [Java için Aspose.Cells belgeleri](https://reference.aspose.com/cells/java/).
+
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/cells/java/)
 - [Kütüphaneyi İndir](https://releases.aspose.com/cells/java/)

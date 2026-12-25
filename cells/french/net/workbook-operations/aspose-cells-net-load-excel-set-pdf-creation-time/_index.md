@@ -148,16 +148,21 @@ Explorez les fonctionnalités d'Aspose.Cells en vous plongeant dans les options 
 **Appel à l'action :** Implémentez cette solution dans votre projet dès aujourd’hui et découvrez la puissance transformatrice d’Aspose.Cells dans la gestion des documents.
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Cells .NET ?**
-   - Une bibliothèque puissante pour travailler avec des fichiers Excel par programmation dans des applications .NET.
-2. **Comment définir l'heure de création du PDF à l'aide d'Aspose.Cells ?**
-   - Utiliser `PdfSaveOptions.CreatedTime` pour spécifier l'horodatage avant d'enregistrer au format PDF.
-3. **Puis-je utiliser Aspose.Cells sans acheter de licence ?**
-   - Oui, vous pouvez commencer avec un essai gratuit, mais celui-ci comporte des limitations d'évaluation. Une licence temporaire ou complète est recommandée pour la production.
-4. **Quels formats de fichiers puis-je convertir en PDF à l'aide d'Aspose.Cells ?**
-   - Outre les fichiers Excel, Aspose.Cells prend en charge la conversion de fichiers CSV et JSON au format PDF.
-5. **Où puis-je trouver plus de documentation sur Aspose.Cells .NET ?**
-   - Des guides complets et des références API sont disponibles sur [Documentation Aspose](https://reference.aspose.com/cells/net/).
+
+**Qu'est-ce qu'Aspose.Cells .NET ?**  
+Une bibliothèque puissante pour travailler avec des fichiers Excel par programmation dans des applications .NET.
+
+**Comment définir l'heure de création du PDF à l'aide d'Aspose.Cells ?**  
+Utiliser `PdfSaveOptions.CreatedTime` pour spécifier l'horodatage avant d'enregistrer au format PDF.
+
+**Puis-je utiliser Aspose.Cells sans acheter de licence ?**  
+Oui, vous pouvez commencer avec un essai gratuit, mais celui-ci comporte des limitations d'évaluation. Une licence temporaire ou complète est recommandée pour la production.
+
+**Quels formats de fichiers puis-je convertir en PDF à l'aide d'Aspose.Cells ?**  
+Outre les fichiers Excel, Aspose.Cells prend en charge la conversion de fichiers CSV et JSON au format PDF.
+
+**Où puis-je trouver plus de documentation sur Aspose.Cells .NET ?**  
+Des guides complets et des références API sont disponibles sur [Documentation Aspose](https://reference.aspose.com/cells/net/).
 
 ## Ressources
 - **Documentation:** Explorez les guides sur [Documentation des cellules Aspose .NET](https://reference.aspose.com/cells/net/)

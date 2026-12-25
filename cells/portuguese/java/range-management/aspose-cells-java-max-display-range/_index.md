@@ -94,16 +94,22 @@ Dominar como acessar o intervalo máximo de exibição de uma planilha em Java u
 - Explore recursos adicionais, como formatação de células e criação de gráficos.
 Pronto para colocar isso em prática? Experimente implementar a solução no seu próximo projeto!
 ## Seção de perguntas frequentes
-1. **Qual é o intervalo máximo de exibição no Aspose.Cells para Java?**
-   - Refere-se ao maior bloco contíguo de células visível em uma única tela ou página em uma planilha do Excel.
-2. **Posso usar o Aspose.Cells sem uma licença?**
-   - Sim, mas com funcionalidade limitada durante o período de avaliação.
-3. **Como lidar com arquivos grandes do Excel de forma eficiente?**
-   - Use as opções de streaming fornecidas pelo Aspose.Cells para gerenciar o uso de memória de forma eficaz.
-4. **Quais são alguns problemas comuns ao acessar intervalos de exibição?**
-   - Caminhos de arquivo incorretos ou licenças não configuradas podem levar a erros.
-5. **Onde posso encontrar mais informações sobre o Aspose.Cells para Java?**
-   - Visite o [Documentação Aspose](https://reference.aspose.com/cells/java/) e explorar vários recursos disponíveis em seu site.
+
+**Qual é o intervalo máximo de exibição no Aspose.Cells para Java?**  
+Refere-se ao maior bloco contíguo de células visível em uma única tela ou página em uma planilha do Excel.
+
+**Posso usar o Aspose.Cells sem uma licença?**  
+Sim, mas com funcionalidade limitada durante o período de avaliação.
+
+**Como lidar com arquivos grandes do Excel de forma eficiente?**  
+Use as opções de streaming fornecidas pelo Aspose.Cells para gerenciar o uso de memória de forma eficaz.
+
+**Quais são alguns problemas comuns ao acessar intervalos de exibição?**  
+Caminhos de arquivo incorretos ou licenças não configuradas podem levar a erros.
+
+**Onde posso encontrar mais informações sobre o Aspose.Cells para Java?**  
+Visite o [Documentação Aspose](https://reference.aspose.com/cells/java/) e explorar vários recursos disponíveis em seu site.
+
 ## Recursos
 - **Documentação:** [Referência Java Aspose.Cells](https://reference.aspose.com/cells/java/)
 - **Download:** [Lançamentos Aspose](https://releases.aspose.com/cells/java/)

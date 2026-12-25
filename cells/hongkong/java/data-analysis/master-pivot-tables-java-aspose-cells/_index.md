@@ -215,20 +215,20 @@ public class SaveWorkbook {
 
 ## 常見問題部分
 
-1. **什麼是 Aspose.Cells？**
-   - 一個允許開發人員使用 Java 建立、修改和轉換 Excel 檔案的程式庫。
-   
-2. **如何開始使用 Aspose.Cells for Java？**
-   - 請依照上面所示透過 Maven 或 Gradle 安裝庫，並從 Aspose 網站取得授權。
+**什麼是 Aspose.Cells？**  
+一個允許開發人員使用 Java 建立、修改和轉換 Excel 檔案的程式庫。
 
-3. **我可以在沒有許可證的情況下使用 Aspose.Cells 嗎？**
-   - 是的，但是功能會受到限制，並且您的文件中會有評估浮水印。
-   
-4. **如何刷新資料透視表資料？**
-   - 使用 `pvtTable.refreshData()` 其次是 `pvtTable.calculateData()` 更新數據。
+**如何開始使用 Aspose.Cells for Java？**  
+請依照上面所示透過 Maven 或 Gradle 安裝庫，並從 Aspose 網站取得授權。
 
-5. **Aspose.Cells 有哪些常見問題？**
-   - 文件較大時效能可能會下降；確保高效的記憶體管理並優化工作簿的結構。
+**我可以在沒有許可證的情況下使用 Aspose.Cells 嗎？**  
+是的，但是功能會受到限制，並且您的文件中會有評估浮水印。
+
+**如何刷新資料透視表資料？**  
+使用 `pvtTable.refreshData()` 其次是 `pvtTable.calculateData()` 更新數據。
+
+**Aspose.Cells 有哪些常見問題？**  
+文件較大時效能可能會下降；確保高效的記憶體管理並優化工作簿的結構。
 
 ## 資源
 

@@ -183,16 +183,20 @@ You've now learned how to import data with formulas into Excel worksheets using 
 
 ## FAQ Section
 
-1. **How do I handle large datasets?**
-   - Use batch processing to manage memory usage efficiently.
-2. **Can formulas be dynamic across multiple sheets?**
-   - Yes, ensure proper referencing when defining formulas.
-3. **What if my formula syntax is incorrect after import?**
-   - Verify your `ImportTableOptions` settings and formula strings for errors.
-4. **Is there a limit to the number of formulas I can import?**
-   - Performance may degrade with excessive formulas; optimize where possible.
-5. **How do I troubleshoot import issues?**
-   - Check logs and ensure that data types match expected formats in Aspose.Cells.
+**How do I handle large datasets?**  
+Use batch processing to manage memory usage efficiently.
+
+**Can formulas be dynamic across multiple sheets?**  
+Yes, ensure proper referencing when defining formulas.
+
+**What if my formula syntax is incorrect after import?**  
+Verify your `ImportTableOptions` settings and formula strings for errors.
+
+**Is there a limit to the number of formulas I can import?**  
+Performance may degrade with excessive formulas; optimize where possible.
+
+**How do I troubleshoot import issues?**  
+Check logs and ensure that data types match expected formats in Aspose.Cells.
 
 ## Resources
 

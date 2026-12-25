@@ -142,16 +142,21 @@ Ahora ha aprendido a cargar, acceder y analizar gráficos de Excel utilizando **
 Explore más integrando Aspose.Cells con otros sistemas o profundizando en su amplio conjunto de funciones. ¡Experimente con diferentes tipos de gráficos y conjuntos de datos para descubrir información valiosa!
 
 ## Sección de preguntas frecuentes
-1. **¿Puedo utilizar Aspose.Cells sin una licencia?**
-   - Sí, pero funciona en modo de evaluación con ciertas limitaciones.
-2. **¿Cómo manejo archivos grandes de Excel?**
-   - Utilice patrones de acceso a datos eficientes y considere optimizaciones en el uso de memoria.
-3. **¿Aspose.Cells es compatible con todas las versiones de .NET?**
-   - Es compatible con múltiples .NET Frameworks; verifique la compatibilidad en el sitio oficial.
-4. **¿Puedo manipular estilos de gráficos utilizando Aspose.Cells?**
-   - Sí, puedes personalizar ampliamente los estilos de gráficos a través de los métodos API.
-5. **¿Dónde puedo encontrar más ejemplos y documentación?**
-   - Visita [Documentación de Aspose](https://reference.aspose.com/cells/net/) para guías detalladas y ejemplos de código.
+
+**¿Puedo utilizar Aspose.Cells sin una licencia?**  
+Sí, pero funciona en modo de evaluación con ciertas limitaciones.
+
+**¿Cómo manejo archivos grandes de Excel?**  
+Utilice patrones de acceso a datos eficientes y considere optimizaciones en el uso de memoria.
+
+**¿Aspose.Cells es compatible con todas las versiones de .NET?**  
+Es compatible con múltiples .NET Frameworks; verifique la compatibilidad en el sitio oficial.
+
+**¿Puedo manipular estilos de gráficos utilizando Aspose.Cells?**  
+Sí, puedes personalizar ampliamente los estilos de gráficos a través de los métodos API.
+
+**¿Dónde puedo encontrar más ejemplos y documentación?**  
+Visita [Documentación de Aspose](https://reference.aspose.com/cells/net/) para guías detalladas y ejemplos de código.
 
 ## Recursos
 - **Documentación**: [Referencia de Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

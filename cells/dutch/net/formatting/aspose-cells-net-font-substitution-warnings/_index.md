@@ -134,16 +134,21 @@ Je hebt nu geleerd hoe je waarschuwingen voor lettertypevervanging implementeert
 Klaar om te beginnen? Probeer deze oplossing eens in uw volgende project!
 
 ## FAQ-sectie
-1. **Wat is een waarschuwing over lettertypevervanging?**
-   - Een melding die verschijnt wanneer een bepaald lettertype niet beschikbaar is en er een alternatief wordt gebruikt.
-2. **Waarom Aspose.Cells voor .NET gebruiken?**
-   - Het biedt robuuste hulpmiddelen voor het bewerken van Excel-bestanden en het met hoge nauwkeurigheid converteren naar andere formaten.
-3. **Kan ik ook andere waarschuwingen verwerken dan lettertypevervanging?**
-   - Ja, Aspose.Cells ondersteunt verschillende waarschuwingstypen. U kunt de callback-methode indien nodig uitbreiden om hiermee om te gaan.
-4. **Hoe krijg ik een tijdelijke licentie voor volledige toegang?**
-   - Vraag een tijdelijke vergunning aan op [De website van Aspose](https://purchase.aspose.com/temporary-license/).
-5. **Is Aspose.Cells compatibel met alle .NET-versies?**
-   - Ja, het ondersteunt verschillende .NET-omgevingen. Raadpleeg de documentatie voor specifieke compatibiliteitsdetails.
+
+**Wat is een waarschuwing over lettertypevervanging?**  
+Een melding die verschijnt wanneer een bepaald lettertype niet beschikbaar is en er een alternatief wordt gebruikt.
+
+**Waarom Aspose.Cells voor .NET gebruiken?**  
+Het biedt robuuste hulpmiddelen voor het bewerken van Excel-bestanden en het met hoge nauwkeurigheid converteren naar andere formaten.
+
+**Kan ik ook andere waarschuwingen verwerken dan lettertypevervanging?**  
+Ja, Aspose.Cells ondersteunt verschillende waarschuwingstypen. U kunt de callback-methode indien nodig uitbreiden om hiermee om te gaan.
+
+**Hoe krijg ik een tijdelijke licentie voor volledige toegang?**  
+Vraag een tijdelijke vergunning aan op [De website van Aspose](https://purchase.aspose.com/temporary-license/).
+
+**Is Aspose.Cells compatibel met alle .NET-versies?**  
+Ja, het ondersteunt verschillende .NET-omgevingen. Raadpleeg de documentatie voor specifieke compatibiliteitsdetails.
 
 ## Bronnen
 - **Documentatie:** [Aspose.Cells voor .NET-referentie](https://reference.aspose.com/cells/net/)

@@ -146,20 +146,20 @@ In this guide, we've covered how to open an Excel workbook from a stream using A
 
 ## FAQ Section
 
-1. **What is the primary advantage of using Aspose.Cells for Java?**
-   - It provides a comprehensive API for Excel file manipulation, supporting both legacy and modern formats seamlessly.
+**What is the primary advantage of using Aspose.Cells for Java?**  
+It provides a comprehensive API for Excel file manipulation, supporting both legacy and modern formats seamlessly.
 
-2. **Can I process an Excel file without saving it to disk first?**
-   - Yes, you can load files directly from streams, ideal for handling data over networks or in-memory applications.
+**Can I process an Excel file without saving it to disk first?**  
+Yes, you can load files directly from streams, ideal for handling data over networks or in-memory applications.
 
-3. **What are some common issues when working with streams?**
-   - Forgetting to close streams is a frequent mistake that can lead to resource leaks.
+**What are some common issues when working with streams?**  
+Forgetting to close streams is a frequent mistake that can lead to resource leaks.
 
-4. **How do I handle exceptions during stream operations?**
-   - Use try-with-resources or explicit `try-catch-finally` blocks to ensure resources are closed properly in case of errors.
+**How do I handle exceptions during stream operations?**  
+Use try-with-resources or explicit `try-catch-finally` blocks to ensure resources are closed properly in case of errors.
 
-5. **Is Aspose.Cells Java suitable for large-scale data processing?**
-   - Yes, its efficient handling and memory management make it ideal for enterprise-level applications.
+**Is Aspose.Cells Java suitable for large-scale data processing?**  
+Yes, its efficient handling and memory management make it ideal for enterprise-level applications.
 
 ## Resources
 

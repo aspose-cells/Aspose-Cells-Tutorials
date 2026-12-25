@@ -131,16 +131,21 @@ GlobalizationSettings.setInstance(globalizationSettings);
 尝试在您的下一个项目中实施这些解决方案，看看它们如何简化您的报告流程！
 
 ## 常见问题解答部分
-1. **如何更改总计的语言？**
-   - 延长 `GlobalizationSettings` 并覆盖类似以下的方法 `getTotalName`。
-2. **Aspose.Cells 用于什么？**
-   - 它是一个用于在 Java 中管理 Excel 文件的强大库，提供读取、写入和自定义电子表格等功能。
-3. **我可以将 Aspose.Cells 与其他 JVM 语言一起使用吗？**
-   - 是的，它可以集成到使用 Kotlin 或 Scala 的项目中。
-4. **与 Apache POI 相比，使用 Aspose.Cells 有哪些好处？**
-   - Aspose.Cells 提供高级功能，例如更好的性能和更广泛的复杂 Excel 操作功能。
-5. **如何解决 Aspose.Cells 的问题？**
-   - 检查您的许可证设置，确保您使用的是正确的版本，并咨询 [Aspose 论坛](https://forum.aspose.com/c/cells/9) 以获得支持。
+
+**如何更改总计的语言？**  
+延长 `GlobalizationSettings` 并覆盖类似以下的方法 `getTotalName`。
+
+**Aspose.Cells 用于什么？**  
+它是一个用于在 Java 中管理 Excel 文件的强大库，提供读取、写入和自定义电子表格等功能。
+
+**我可以将 Aspose.Cells 与其他 JVM 语言一起使用吗？**  
+是的，它可以集成到使用 Kotlin 或 Scala 的项目中。
+
+**与 Apache POI 相比，使用 Aspose.Cells 有哪些好处？**  
+Aspose.Cells 提供高级功能，例如更好的性能和更广泛的复杂 Excel 操作功能。
+
+**如何解决 Aspose.Cells 的问题？**  
+检查您的许可证设置，确保您使用的是正确的版本，并咨询 [Aspose 论坛](https://forum.aspose.com/c/cells/9) 以获得支持。
 
 ## 资源
 - **文档**：https://reference.aspose.com/cells/java/

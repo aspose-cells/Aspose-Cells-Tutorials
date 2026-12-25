@@ -120,20 +120,20 @@ Bu çözümü projelerinize uygulayarak Excel veri sunumlarınızı nasıl dön�
 
 ## SSS Bölümü
 
-1. **HTML dönüşümünde araç ipuçlarının temel kullanımı nedir?**
-   - Araç ipuçları, görsel alanı karıştırmadan kullanıcı etkileşimini geliştiren ek bağlam ve bilgi sağlar.
+**HTML dönüşümünde araç ipuçlarının temel kullanımı nedir?**  
+Araç ipuçları, görsel alanı karıştırmadan kullanıcı etkileşimini geliştiren ek bağlam ve bilgi sağlar.
 
-2. **Aspose.Cells kurulumuyla ilgili sorunları nasıl giderebilirim?**
-   - Doğru .NET sürümünün yüklü olduğundan ve proje referanslarınızın güncel olduğundan emin olun.
+**Aspose.Cells kurulumuyla ilgili sorunları nasıl giderebilirim?**  
+Doğru .NET sürümünün yüklü olduğundan ve proje referanslarınızın güncel olduğundan emin olun.
 
-3. **Büyük Excel dosyalarını HTML'e verimli bir şekilde dönüştürebilir miyim?**
-   - Evet, performans değerlendirmelerinde tartışıldığı gibi kaynak kullanımını optimize ederek ve belleği etkili bir şekilde yöneterek.
+**Büyük Excel dosyalarını HTML'e verimli bir şekilde dönüştürebilir miyim?**  
+Evet, performans değerlendirmelerinde tartışıldığı gibi kaynak kullanımını optimize ederek ve belleği etkili bir şekilde yöneterek.
 
-4. **Dönüştürme için dosya boyutunda bir sınır var mı?**
-   - Aspose.Cells büyük dosyaları destekler, ancak performans sistem kaynaklarına bağlı olarak değişebilir.
+**Dönüştürme için dosya boyutunda bir sınır var mı?**  
+Aspose.Cells büyük dosyaları destekler, ancak performans sistem kaynaklarına bağlı olarak değişebilir.
 
-5. **Geçici lisans başvurusu nasıl yapılır?**
-   - Ziyaret edin [Aspose web sitesi](https://purchase.aspose.com/temporary-license/) geçici lisans talebinde bulunmak.
+**Geçici lisans başvurusu nasıl yapılır?**  
+Ziyaret edin [Aspose web sitesi](https://purchase.aspose.com/temporary-license/) geçici lisans talebinde bulunmak.
 
 ## Kaynaklar
 - **Belgeleme**: Ayrıntılı kılavuzları ve API referanslarını şu adreste inceleyin: [Aspose Belgeleri](https://reference.aspose.com/cells/net/).

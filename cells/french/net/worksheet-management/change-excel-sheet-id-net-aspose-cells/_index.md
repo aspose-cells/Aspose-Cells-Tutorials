@@ -109,20 +109,21 @@ Dans ce tutoriel, vous avez appris à utiliser Aspose.Cells pour .NET pour modif
 Prêt à passer à l'étape suivante ? Mettez en œuvre ces techniques dans vos applications !
 
 ## Section FAQ
-1. **Qu'est-ce que TabId dans Excel ?**
-   - `TabId` est un identifiant unique attribué à chaque feuille de calcul, facilitant un référencement cohérent dans différents environnements.
 
-2. **Puis-je modifier les TabIds de plusieurs feuilles à la fois ?**
-   - Oui, parcourez la collection de feuilles de calcul et modifiez chacune d'elles `TabId` selon les besoins.
+**Qu'est-ce que TabId dans Excel ?**  
+`TabId` est un identifiant unique attribué à chaque feuille de calcul, facilitant un référencement cohérent dans différents environnements.
 
-3. **Existe-t-il une limite au nombre de fois que je peux modifier l'ID d'une feuille ?**
-   - Il n'existe pas de limite stricte, mais assurez-vous que les identifiants restent uniques dans le classeur pour éviter les conflits.
+**Puis-je modifier les TabIds de plusieurs feuilles à la fois ?**  
+Oui, parcourez la collection de feuilles de calcul et modifiez chacune d'elles `TabId` selon les besoins.
 
-4. **Que faire si je rencontre une erreur lors du changement des TabIds ?**
-   - Vérifiez les valeurs non valides ou les problèmes de chemin de fichier et assurez-vous que votre environnement est correctement configuré avec les dépendances nécessaires.
+**Existe-t-il une limite au nombre de fois que je peux modifier l'ID d'une feuille ?**  
+Il n'existe pas de limite stricte, mais assurez-vous que les identifiants restent uniques dans le classeur pour éviter les conflits.
 
-5. **Comment gérer efficacement les fichiers Excel volumineux avec Aspose.Cells ?**
-   - Utilisez les méthodes économes en mémoire fournies par Aspose.Cells et évitez d’ouvrir plusieurs classeurs simultanément.
+**Que faire si je rencontre une erreur lors du changement des TabIds ?**  
+Vérifiez les valeurs non valides ou les problèmes de chemin de fichier et assurez-vous que votre environnement est correctement configuré avec les dépendances nécessaires.
+
+**Comment gérer efficacement les fichiers Excel volumineux avec Aspose.Cells ?**  
+Utilisez les méthodes économes en mémoire fournies par Aspose.Cells et évitez d’ouvrir plusieurs classeurs simultanément.
 
 ## Ressources
 - [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/)

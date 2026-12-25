@@ -145,20 +145,20 @@ Agora você domina a criação e o estilo de intervalos nomeados no Excel usando
 
 ## Seção de perguntas frequentes
 
-1. **O que é um intervalo nomeado?**
-   Um intervalo nomeado permite que você atribua um nome descritivo a um conjunto específico de células em uma planilha do Excel, simplificando a referência de dados.
+**O que é um intervalo nomeado?**  
+Um intervalo nomeado permite que você atribua um nome descritivo a um conjunto específico de células em uma planilha do Excel, simplificando a referência de dados.
 
-2. **Como aplico vários estilos a um intervalo usando o Aspose.Cells .NET?**
-   Crie separado `Style` objetos para cada atributo de estilo e aplicá-los sequencialmente usando o `SetStyle` método.
+**Como aplico vários estilos a um intervalo usando o Aspose.Cells .NET?**  
+Crie separado `Style` objetos para cada atributo de estilo e aplicá-los sequencialmente usando o `SetStyle` método.
 
-3. **Posso usar intervalos nomeados em diferentes planilhas na mesma pasta de trabalho?**
-   Sim, intervalos nomeados podem ser definidos em qualquer planilha dentro da mesma pasta de trabalho, aprimorando as referências entre planilhas.
+**Posso usar intervalos nomeados em diferentes planilhas na mesma pasta de trabalho?**  
+Sim, intervalos nomeados podem ser definidos em qualquer planilha dentro da mesma pasta de trabalho, aprimorando as referências entre planilhas.
 
-4. **Quais são alguns problemas comuns ao estilizar intervalos com o Aspose.Cells .NET?**
-   Problemas comuns incluem esquecer de aplicar uma licença antes das operações ou definir incorretamente atributos de estilo devido a nomes de propriedade incorretos.
+**Quais são alguns problemas comuns ao estilizar intervalos com o Aspose.Cells .NET?**  
+Problemas comuns incluem esquecer de aplicar uma licença antes das operações ou definir incorretamente atributos de estilo devido a nomes de propriedade incorretos.
 
-5. **Como posso garantir que meus arquivos do Excel permaneçam otimizados após usar o Aspose.Cells para .NET?**
-   Limpe regularmente intervalos e estilos nomeados não utilizados e considere usar atualizações em lote para maior eficiência.
+**Como posso garantir que meus arquivos do Excel permaneçam otimizados após usar o Aspose.Cells para .NET?**  
+Limpe regularmente intervalos e estilos nomeados não utilizados e considere usar atualizações em lote para maior eficiência.
 
 ## Recursos
 

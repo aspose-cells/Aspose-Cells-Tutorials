@@ -148,16 +148,20 @@ Genom att följa den här guiden har du lärt dig hur du effektivt avskyddar Exc
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Cells?**
-   - Ett omfattande bibliotek för hantering av Excel-filer i .NET-miljöer.
-2. **Kan jag skydda ett kalkylblad efter att jag har avskyddat det?**
-   - Ja, du kan återanvända skyddet med hjälp av `Protect` metod med dina önskade parametrar.
-3. **Behöver jag ange ett lösenord när jag avaktiverar skyddet för ett ark?**
-   - Om inget lösenord är inställt behöver du inte ange ett när du ringer `Unprotect()`.
-4. **Vilka filformat stöder Aspose.Cells?**
-   - Den stöder flera Excel-format, inklusive XLS och XLSX.
-5. **Var kan jag hitta dokumentation för avancerade funktioner?**
-   - Besök [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/) för detaljerade guider om ytterligare funktioner.
+**Vad är Aspose.Cells?**  
+Ett omfattande bibliotek för hantering av Excel-filer i .NET-miljöer.
+
+**Kan jag skydda ett kalkylblad efter att jag har avskyddat det?**  
+Ja, du kan återanvända skyddet med hjälp av `Protect` metod med dina önskade parametrar.
+
+**Behöver jag ange ett lösenord när jag avaktiverar skyddet för ett ark?**  
+Om inget lösenord är inställt behöver du inte ange ett när du ringer `Unprotect()`.
+
+**Vilka filformat stöder Aspose.Cells?**  
+Den stöder flera Excel-format, inklusive XLS och XLSX.
+
+**Var kan jag hitta dokumentation för avancerade funktioner?**  
+Besök [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/) för detaljerade guider om ytterligare funktioner.
 
 ## Resurser
 - **Dokumentation:** [Besök här](https://reference.aspose.com/cells/net/)

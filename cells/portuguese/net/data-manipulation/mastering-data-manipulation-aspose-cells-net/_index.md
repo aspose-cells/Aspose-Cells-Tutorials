@@ -226,16 +226,20 @@ Pronto para se aprofundar? Experimente implementar essas soluções em seus proj
 
 ## Seção de perguntas frequentes
 
-1. **Para que é usado o Aspose.Cells .NET?**
-   - É uma biblioteca poderosa para gerenciar arquivos do Excel programaticamente, ideal para tarefas de manipulação de dados.
-2. **Posso formatar células em uma pasta de trabalho existente usando o Aspose.Cells?**
-   - Sim, você pode aplicar estilos às células em qualquer pasta de trabalho carregada.
-3. **Como lidar com grandes conjuntos de dados com o Aspose.Cells?**
-   - Utilize as melhores práticas de gerenciamento de memória e exporte apenas as partes necessárias dos dados.
-4. **É possível exportar linhas ou colunas específicas usando Aspose.Cells?**
-   - Claro, você pode especificar o intervalo ao exportar tabelas de dados.
-5. **Quais são alguns problemas comuns enfrentados ao usar o Aspose.Cells?**
-   - Problemas comuns incluem configurações de caminho incorretas e exceções não tratadas devido a dependências de biblioteca ausentes.
+**Para que é usado o Aspose.Cells .NET?**  
+É uma biblioteca poderosa para gerenciar arquivos do Excel programaticamente, ideal para tarefas de manipulação de dados.
+
+**Posso formatar células em uma pasta de trabalho existente usando o Aspose.Cells?**  
+Sim, você pode aplicar estilos às células em qualquer pasta de trabalho carregada.
+
+**Como lidar com grandes conjuntos de dados com o Aspose.Cells?**  
+Utilize as melhores práticas de gerenciamento de memória e exporte apenas as partes necessárias dos dados.
+
+**É possível exportar linhas ou colunas específicas usando Aspose.Cells?**  
+Claro, você pode especificar o intervalo ao exportar tabelas de dados.
+
+**Quais são alguns problemas comuns enfrentados ao usar o Aspose.Cells?**  
+Problemas comuns incluem configurações de caminho incorretas e exceções não tratadas devido a dependências de biblioteca ausentes.
 
 ## Recursos
 

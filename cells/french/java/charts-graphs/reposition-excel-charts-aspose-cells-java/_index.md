@@ -152,16 +152,21 @@ Dans ce tutoriel, nous avons expliqué comment repositionner des graphiques dans
 **Prochaines étapes :** Expérimentez d'autres fonctionnalités de manipulation de graphiques offertes par Aspose.Cells ou explorez ses capacités dans différents scénarios tels que la gestion de plusieurs feuilles ou l'automatisation de flux de travail entiers.
 
 ## Section FAQ
-1. **Comment installer Aspose.Cells pour les projets non-Maven/Gradle ?**
-   - Téléchargez le JAR à partir de [Téléchargements d'Aspose](https://releases.aspose.com/cells/java/) et ajoutez-le manuellement au chemin de construction de votre projet.
-2. **Puis-je repositionner plusieurs graphiques dans un classeur ?**
-   - Oui, itérer sur `worksheet.getCharts()` pour accéder et modifier chaque graphique individuellement.
-3. **Que faire si mon fichier Excel est protégé par mot de passe ?**
-   - Utilisez les fonctionnalités de décryptage d'Aspose.Cells pour déverrouiller le fichier avant de le charger.
-4. **Existe-t-il un support pour d’autres formats de fichiers comme CSV ou XLSX ?**
-   - Oui, Aspose.Cells prend en charge différents formats de fichiers ; assurez-vous d'utiliser les options de chargement appropriées pour chaque type.
-5. **Où puis-je trouver des techniques de manipulation de graphiques plus avancées ?**
-   - Vérifier [La documentation complète d'Aspose](https://reference.aspose.com/cells/java/) et explorez leurs forums communautaires pour des informations supplémentaires.
+
+**Comment installer Aspose.Cells pour les projets non-Maven/Gradle ?**  
+Téléchargez le JAR à partir de [Téléchargements d'Aspose](https://releases.aspose.com/cells/java/) et ajoutez-le manuellement au chemin de construction de votre projet.
+
+**Puis-je repositionner plusieurs graphiques dans un classeur ?**  
+Oui, itérer sur `worksheet.getCharts()` pour accéder et modifier chaque graphique individuellement.
+
+**Que faire si mon fichier Excel est protégé par mot de passe ?**  
+Utilisez les fonctionnalités de décryptage d'Aspose.Cells pour déverrouiller le fichier avant de le charger.
+
+**Existe-t-il un support pour d’autres formats de fichiers comme CSV ou XLSX ?**  
+Oui, Aspose.Cells prend en charge différents formats de fichiers ; assurez-vous d'utiliser les options de chargement appropriées pour chaque type.
+
+**Où puis-je trouver des techniques de manipulation de graphiques plus avancées ?**  
+Vérifier [La documentation complète d'Aspose](https://reference.aspose.com/cells/java/) et explorez leurs forums communautaires pour des informations supplémentaires.
 
 ## Ressources
 - **Documentation**: Explorez des guides détaillés sur [Documentation Aspose](https://reference.aspose.com/cells/java/).

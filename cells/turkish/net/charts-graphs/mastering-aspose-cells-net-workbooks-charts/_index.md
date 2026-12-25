@@ -199,17 +199,17 @@ Bir sonraki adım olarak, daha gelişmiş grafik türlerini keşfetmeyi, birden 
 
 ## SSS Bölümü
 
-1. **Aspose.Cells for .NET'i nasıl kurarım?**
-   - NuGet Paket Yöneticisini kullanın: `Install-Package Aspose.Cells`.
+**Aspose.Cells for .NET'i nasıl kurarım?**  
+NuGet Paket Yöneticisini kullanın: `Install-Package Aspose.Cells`.
 
-2. **Lisans olmadan Aspose.Cells'i kullanabilir miyim?**
-   - Evet, ancak değerlendirme filigranları gibi sınırlamalarla.
+**Lisans olmadan Aspose.Cells'i kullanabilir miyim?**  
+Evet, ancak değerlendirme filigranları gibi sınırlamalarla.
 
-3. **Aspose.Cells kullanılarak hangi tür grafikler oluşturulabilir?**
-   - Çizgi, çubuk, pasta, dağılım ve daha fazlası dahil olmak üzere çeşitli grafik türleri.
+**Aspose.Cells kullanılarak hangi tür grafikler oluşturulabilir?**  
+Çizgi, çubuk, pasta, dağılım ve daha fazlası dahil olmak üzere çeşitli grafik türleri.
 
-4. **Aspose.Cells'te büyük veri kümelerini nasıl verimli bir şekilde yönetebilirim?**
-   - Yalnızca gerekli veri aralıklarını yükleyin ve verimli bellek yönetimi uygulamalarını kullanın.
+**Aspose.Cells'te büyük veri kümelerini nasıl verimli bir şekilde yönetebilirim?**  
+Yalnızca gerekli veri aralıklarını yükleyin ve verimli bellek yönetimi uygulamalarını kullanın.
 
-5. **Aspose.Cells öğrenmek için ek kaynakları nerede bulabilirim?**
-   - Ziyaret edin [resmi belgeler](https://reference.aspose.com/cells/net/).
+**Aspose.Cells öğrenmek için ek kaynakları nerede bulabilirim?**  
+Ziyaret edin [resmi belgeler](https://reference.aspose.com/cells/net/).

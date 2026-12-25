@@ -187,16 +187,20 @@ Sonraki adımlar olarak, Aspose.Cells içinde koşullu biçimlendirme dışa akt
 
 ## SSS Bölümü
 
-1. **Aspose.Cells'i kullanmak için sistem gereksinimleri nelerdir?**
-   - .NET Framework 4.0+ veya .NET Core/5+/6+.
-2. **Aspose.Cells ile Excel sayfalarındaki grafikleri HTML'e aktarabilir miyim?**
-   - Evet, HTML dışa aktarımlarında grafikler desteklenmektedir.
-3. **Aspose.Cells ile ilgili lisans sorunlarını nasıl giderebilirim?**
-   - Yolun doğru ve erişilebilir olduğundan emin olun; yazım veya izin hatalarını kontrol edin.
-4. **Dosya boyutu sınırlamaları nedeniyle dışa aktarma işlemim başarısız olursa ne yapmalıyım?**
-   - Büyük dosyaları dışa aktarmadan önce daha küçük parçalara ayırmayı düşünün.
-5. **HTML dışa aktarımı sırasında stilleri nasıl koruyabilirim?**
-   - Kullanmak `HtmlSaveOptions` stil koruma ayarlarını özelleştirmek için.
+**Aspose.Cells'i kullanmak için sistem gereksinimleri nelerdir?**  
+.NET Framework 4.0+ veya .NET Core/5+/6+.
+
+**Aspose.Cells ile Excel sayfalarındaki grafikleri HTML'e aktarabilir miyim?**  
+Evet, HTML dışa aktarımlarında grafikler desteklenmektedir.
+
+**Aspose.Cells ile ilgili lisans sorunlarını nasıl giderebilirim?**  
+Yolun doğru ve erişilebilir olduğundan emin olun; yazım veya izin hatalarını kontrol edin.
+
+**Dosya boyutu sınırlamaları nedeniyle dışa aktarma işlemim başarısız olursa ne yapmalıyım?**  
+Büyük dosyaları dışa aktarmadan önce daha küçük parçalara ayırmayı düşünün.
+
+**HTML dışa aktarımı sırasında stilleri nasıl koruyabilirim?**  
+Kullanmak `HtmlSaveOptions` stil koruma ayarlarını özelleştirmek için.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/)

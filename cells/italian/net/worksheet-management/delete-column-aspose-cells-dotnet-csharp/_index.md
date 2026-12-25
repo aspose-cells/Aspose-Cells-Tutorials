@@ -141,20 +141,20 @@ Eliminare una colonna da un foglio di lavoro Excel utilizzando Aspose.Cells in C
 
 ## Sezione FAQ
 
-1. **Come faccio ad applicare una licenza in Aspose.Cells?**
-   - Ottieni una licenza temporanea o completa da [Posare](https://purchase.aspose.com/buy) e impostarlo utilizzando il `License` classe prima di creare la `Workbook` oggetto.
+**Come faccio ad applicare una licenza in Aspose.Cells?**  
+Ottieni una licenza temporanea o completa da [Posare](https://purchase.aspose.com/buy) e impostarlo utilizzando il `License` classe prima di creare la `Workbook` oggetto.
 
-2. **Posso eliminare più colonne contemporaneamente?**
-   - Sì, usa il metodo sovraccarico `DeleteColumns(startIndex, totalColumns, updateReference)` per rimuovere più colonne contigue.
+**Posso eliminare più colonne contemporaneamente?**  
+Sì, usa il metodo sovraccarico `DeleteColumns(startIndex, totalColumns, updateReference)` per rimuovere più colonne contigue.
 
-3. **Cosa succede se l'indice della colonna è fuori intervallo?**
-   - Aspose.Cells genererà un'eccezione; assicurarsi che gli indici siano validi prima dell'eliminazione.
+**Cosa succede se l'indice della colonna è fuori intervallo?**  
+Aspose.Cells genererà un'eccezione; assicurarsi che gli indici siano validi prima dell'eliminazione.
 
-4. **C'è un modo per visualizzare in anteprima le modifiche prima di salvarle?**
-   - Sebbene le anteprime dirette non siano disponibili, è possibile utilizzare percorsi di file temporanei per i salvataggi intermedi e rivederli manualmente.
+**C'è un modo per visualizzare in anteprima le modifiche prima di salvarle?**  
+Sebbene le anteprime dirette non siano disponibili, è possibile utilizzare percorsi di file temporanei per i salvataggi intermedi e rivederli manualmente.
 
-5. **Come posso gestire in modo efficiente file Excel di grandi dimensioni?**
-   - Utilizzare le funzionalità di ottimizzazione della memoria di Aspose e chiudere immediatamente tutti i flussi dopo l'elaborazione.
+**Come posso gestire in modo efficiente file Excel di grandi dimensioni?**  
+Utilizzare le funzionalità di ottimizzazione della memoria di Aspose e chiudere immediatamente tutti i flussi dopo l'elaborazione.
 
 ## Risorse
 

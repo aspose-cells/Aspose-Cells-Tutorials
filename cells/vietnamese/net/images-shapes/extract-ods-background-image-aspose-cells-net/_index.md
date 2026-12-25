@@ -126,16 +126,21 @@ Trong hướng dẫn này, chúng tôi đã đề cập đến cách trích xu�
 Bạn đã sẵn sàng thử chưa? Hãy tìm hiểu tài liệu và bắt đầu triển khai nhé!
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Cells for .NET được sử dụng để làm gì?**
-   - Đây là thư viện dùng để tạo, xử lý và chuyển đổi các tệp bảng tính trong các ứng dụng .NET.
-2. **Tôi có thể sử dụng Aspose.Cells với các định dạng tệp khác nhau không?**
-   - Có, nó hỗ trợ nhiều định dạng khác nhau bao gồm XLSX, CSV, ODS, v.v.
-3. **Có mất phí gì khi sử dụng Aspose.Cells không?**
-   - Bạn có thể bắt đầu bằng bản dùng thử miễn phí; để có quyền truy cập đầy đủ, bạn có thể mua hoặc mua giấy phép tạm thời.
-4. **Làm thế nào để xử lý các tệp lớn một cách hiệu quả trong .NET bằng Aspose.Cells?**
-   - Sử dụng các kỹ thuật tiết kiệm bộ nhớ như sắp xếp các đối tượng và luồng một cách hợp lý.
-5. **Tôi có thể trích xuất hình ảnh từ các phần khác của bảng tính ngoài phần nền không?**
-   - Có, Aspose.Cells cho phép trích xuất hình ảnh được nhúng trong ô hoặc như một phần của biểu đồ.
+
+**Aspose.Cells for .NET được sử dụng để làm gì?**  
+Đây là thư viện dùng để tạo, xử lý và chuyển đổi các tệp bảng tính trong các ứng dụng .NET.
+
+**Tôi có thể sử dụng Aspose.Cells với các định dạng tệp khác nhau không?**  
+Có, nó hỗ trợ nhiều định dạng khác nhau bao gồm XLSX, CSV, ODS, v.v.
+
+**Có mất phí gì khi sử dụng Aspose.Cells không?**  
+Bạn có thể bắt đầu bằng bản dùng thử miễn phí; để có quyền truy cập đầy đủ, bạn có thể mua hoặc mua giấy phép tạm thời.
+
+**Làm thế nào để xử lý các tệp lớn một cách hiệu quả trong .NET bằng Aspose.Cells?**  
+Sử dụng các kỹ thuật tiết kiệm bộ nhớ như sắp xếp các đối tượng và luồng một cách hợp lý.
+
+**Tôi có thể trích xuất hình ảnh từ các phần khác của bảng tính ngoài phần nền không?**  
+Có, Aspose.Cells cho phép trích xuất hình ảnh được nhúng trong ô hoặc như một phần của biểu đồ.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/)

@@ -159,20 +159,21 @@ book.Save(outputFilePath);
 通过本指南，您将了解如何使用 Aspose.Cells for .NET 设置目录、创建工作簿、管理受保护区域以及保存文件。这些技能对于任何在 .NET 环境中使用 Excel 的开发人员来说都至关重要。如需进一步探索 Aspose.Cells 的功能，请考虑深入了解其 [文档](https://reference.aspose.com/cells/net/) 或尝试其他功能。
 
 ## 常见问题解答部分
-1. **如何安装 Aspose.Cells for .NET？**
-   - 使用 .NET CLI 命令 `dotnet add package Aspose.Cells` 或包管理器的 `Install-Package Aspose。Cells`.
-   
-2. **我可以保护整个工作簿而不仅仅是工作表吗？**
-   - 是的，您可以使用类似的方法在工作表和工作簿级别应用保护。
-   
-3. **设置目录时有哪些常见问题？**
-   - 确保路径定义正确并且可供应用程序的运行环境访问。
-   
-4. **如何获得 Aspose.Cells 的免费试用许可证？**
-   - 访问 [临时执照](https://purchase.aspose.com/temporary-license/) 页面来申请临时许可证。
-   
-5. **Aspose.Cells 可以在 Web 应用程序中使用吗？**
-   - 当然！Aspose.Cells兼容各种.NET环境，包括用于Web应用程序开发的ASP.NET。
+
+**如何安装 Aspose.Cells for .NET？**  
+使用 .NET CLI 命令 `dotnet add package Aspose.Cells` 或包管理器的 `Install-Package Aspose。Cells`.
+
+**我可以保护整个工作簿而不仅仅是工作表吗？**  
+是的，您可以使用类似的方法在工作表和工作簿级别应用保护。
+
+**设置目录时有哪些常见问题？**  
+确保路径定义正确并且可供应用程序的运行环境访问。
+
+**如何获得 Aspose.Cells 的免费试用许可证？**  
+访问 [临时执照](https://purchase.aspose.com/temporary-license/) 页面来申请临时许可证。
+
+**Aspose.Cells 可以在 Web 应用程序中使用吗？**  
+当然！Aspose.Cells兼容各种.NET环境，包括用于Web应用程序开发的ASP.NET。
 
 ## 资源
 - **文档**： [Aspose.Cells for .NET文档](https://reference.aspose.com/cells/net/)

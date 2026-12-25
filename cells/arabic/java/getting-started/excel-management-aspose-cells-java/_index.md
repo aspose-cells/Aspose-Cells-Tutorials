@@ -176,16 +176,21 @@ System.out.println("Workbook saved successfully.");
 حاول تنفيذ الحل اليوم واكتشف المزيد حول ما يقدمه Aspose.Cells for Java!
 
 ## قسم الأسئلة الشائعة
-1. **ما هو Aspose.Cells لـ Java؟**
-   - مكتبة تسمح لك بقراءة وكتابة ومعالجة ملفات Excel في تطبيقات Java.
-2. **كيف أبدأ مع Aspose.Cells؟**
-   - تنزيل المكتبة من [تنزيلات Aspose](https://releases.aspose.com/cells/java/)، أضفه كتبعية، واتبع هذا البرنامج التعليمي للإعداد الأولي.
-3. **هل يمكنني استخدام Aspose.Cells بدون ترخيص؟**
-   - نعم، ولكن مع قيود. احصل على ترخيص مؤقت أو دائم للاستفادة من جميع الميزات.
-4. **ما هي تنسيقات الملفات التي يدعمها Aspose.Cells؟**
-   - إنه يدعم تنسيقات Excel المختلفة بما في ذلك XLS و XLSX و CSV والمزيد.
-5. **أين يمكنني العثور على وثائق لـ Aspose.Cells Java؟**
-   - قم بزيارة [وثائق Aspose](https://reference.aspose.com/cells/java/) للحصول على أدلة شاملة ومراجع API.
+
+**ما هو Aspose.Cells لـ Java؟**  
+مكتبة تسمح لك بقراءة وكتابة ومعالجة ملفات Excel في تطبيقات Java.
+
+**كيف أبدأ مع Aspose.Cells؟**  
+تنزيل المكتبة من [تنزيلات Aspose](https://releases.aspose.com/cells/java/)، أضفه كتبعية، واتبع هذا البرنامج التعليمي للإعداد الأولي.
+
+**هل يمكنني استخدام Aspose.Cells بدون ترخيص؟**  
+نعم، ولكن مع قيود. احصل على ترخيص مؤقت أو دائم للاستفادة من جميع الميزات.
+
+**ما هي تنسيقات الملفات التي يدعمها Aspose.Cells؟**  
+إنه يدعم تنسيقات Excel المختلفة بما في ذلك XLS و XLSX و CSV والمزيد.
+
+**أين يمكنني العثور على وثائق لـ Aspose.Cells Java؟**  
+قم بزيارة [وثائق Aspose](https://reference.aspose.com/cells/java/) للحصول على أدلة شاملة ومراجع API.
 
 ## موارد
 - **التوثيق:** [مرجع جافا لـ Aspose Cells](https://reference.aspose.com/cells/java/)

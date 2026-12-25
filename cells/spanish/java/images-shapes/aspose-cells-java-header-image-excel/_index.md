@@ -138,16 +138,21 @@ Siguiendo esta guía, ha aprendido a optimizar sus libros de Excel con Aspose.Ce
 **Próximos pasos:** Experimente con diferentes configuraciones de página o integre esta funcionalidad en proyectos más grandes para obtener una comprensión completa.
 
 ## Sección de preguntas frecuentes
-1. **¿Cuál es el propósito de utilizar “&G” en los encabezados?**
-   - Se utiliza para insertar imágenes en los encabezados de Excel, mejorando la estética del documento.
-2. **¿Cómo puedo asegurarme de que mi libro de trabajo se guarde correctamente?**
-   - Verifique la ruta del directorio de salida y los permisos; guarde los archivos con extensiones compatibles con Aspose.Cells (por ejemplo, `.xls`, `.xlsx`).
-3. **¿Puedo usar este código para conjuntos de datos grandes en Excel?**
-   - Sí, pero considere optimizar las imágenes y administrar el uso de la memoria para mantener el rendimiento.
-4. **¿Qué pasa si mi imagen no aparece después de guardarla?**
-   - Asegúrese de que la ruta de la imagen sea correcta y que su formato sea compatible con Excel.
-5. **¿Aspose.Cells Java es compatible con todos los sistemas operativos?**
-   - Aspose.Cells para Java se ejecuta en cualquier plataforma donde se admita Java, incluidos Windows, macOS y Linux.
+
+**¿Cuál es el propósito de utilizar “&G” en los encabezados?**  
+Se utiliza para insertar imágenes en los encabezados de Excel, mejorando la estética del documento.
+
+**¿Cómo puedo asegurarme de que mi libro de trabajo se guarde correctamente?**  
+Verifique la ruta del directorio de salida y los permisos; guarde los archivos con extensiones compatibles con Aspose.Cells (por ejemplo, `.xls`, `.xlsx`).
+
+**¿Puedo usar este código para conjuntos de datos grandes en Excel?**  
+Sí, pero considere optimizar las imágenes y administrar el uso de la memoria para mantener el rendimiento.
+
+**¿Qué pasa si mi imagen no aparece después de guardarla?**  
+Asegúrese de que la ruta de la imagen sea correcta y que su formato sea compatible con Excel.
+
+**¿Aspose.Cells Java es compatible con todos los sistemas operativos?**  
+Aspose.Cells para Java se ejecuta en cualquier plataforma donde se admita Java, incluidos Windows, macOS y Linux.
 
 ## Recursos
 - [Documentación de Aspose](https://reference.aspose.com/cells/java/)

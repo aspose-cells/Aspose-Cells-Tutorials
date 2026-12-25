@@ -137,20 +137,20 @@ Ora hai imparato a impostare i titoli di stampa nei fogli di lavoro Excel utiliz
 
 ## Sezione FAQ
 
-1. **Posso impostare titoli di stampa per più fogli di lavoro?**
-   - Sì, scorrere ogni foglio di lavoro e applicare il `PrintTitleColumns` E `PrintTitleRows` impostazioni singolarmente.
+**Posso impostare titoli di stampa per più fogli di lavoro?**  
+Sì, scorrere ogni foglio di lavoro e applicare il `PrintTitleColumns` E `PrintTitleRows` impostazioni singolarmente.
 
-2. **Cosa succede se la mia cartella di lavoro contiene più di un foglio?**
-   - Accedi a ciascun foglio tramite indice o nome all'interno del codice per configurare i titoli di stampa in base alle tue esigenze.
+**Cosa succede se la mia cartella di lavoro contiene più di un foglio?**  
+Accedi a ciascun foglio tramite indice o nome all'interno del codice per configurare i titoli di stampa in base alle tue esigenze.
 
-3. **Come gestisco le eccezioni nelle operazioni di Aspose.Cells?**
-   - Utilizzare blocchi try-catch nelle operazioni critiche per gestire e registrare gli errori in modo efficace.
+**Come gestisco le eccezioni nelle operazioni di Aspose.Cells?**  
+Utilizzare blocchi try-catch nelle operazioni critiche per gestire e registrare gli errori in modo efficace.
 
-4. **Aspose.Cells è compatibile con tutte le versioni di .NET?**
-   - Supporta una gamma di versioni di .NET Framework e Core; controlla il [documentazione](https://reference.aspose.com/cells/net/) per dettagli specifici.
+**Aspose.Cells è compatibile con tutte le versioni di .NET?**  
+Supporta una gamma di versioni di .NET Framework e Core; controlla il [documentazione](https://reference.aspose.com/cells/net/) per dettagli specifici.
 
-5. **Posso stampare direttamente dalla mia applicazione utilizzando Aspose.Cells?**
-   - Sebbene Aspose.Cells gestisca principalmente la manipolazione di file Excel, può essere utilizzato insieme ad altre librerie per gestire attività di stampa diretta.
+**Posso stampare direttamente dalla mia applicazione utilizzando Aspose.Cells?**  
+Sebbene Aspose.Cells gestisca principalmente la manipolazione di file Excel, può essere utilizzato insieme ad altre librerie per gestire attività di stampa diretta.
 
 ## Risorse
 - **Documentazione:** [Riferimento Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

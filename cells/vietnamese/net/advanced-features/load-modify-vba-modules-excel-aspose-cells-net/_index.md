@@ -111,16 +111,21 @@ Trong hướng dẫn này, bạn đã học cách tải và sửa đổi các m�
 Hãy thử triển khai giải pháp này trong một tình huống thực tế hoặc thử nghiệm bằng cách thêm logic bổ sung để thao tác các mô-đun VBA dựa trên các yêu cầu kinh doanh cụ thể.
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể sử dụng Aspose.Cells cho .NET mà không cần mua giấy phép không?**
-   - Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí để kiểm tra toàn bộ khả năng của thư viện.
-2. **Tôi phải xử lý lỗi như thế nào khi tải tệp Excel?**
-   - Bọc mã của bạn trong các khối try-catch và xử lý các ngoại lệ một cách thích hợp, chẳng hạn như `FileLoadException`.
-3. **Có thể chỉ sửa đổi một số loại mô-đun VBA nhất định không?**
-   - Có, bạn có thể thêm kiểm tra có điều kiện vào các mô-đun mục tiêu dựa trên tên hoặc các thuộc tính khác của chúng.
-4. **Điều gì xảy ra nếu chuỗi được chỉ định không có trong mã của mô-đun?**
-   - Mã vẫn không thay đổi vì không có lệnh thay thế nào được thực hiện nếu không có sự khớp.
-5. **Tôi có thể sửa đổi tham chiếu dự án VBA bằng Aspose.Cells không?**
-   - Mặc dù việc thao tác trực tiếp các tham chiếu không được hỗ trợ, bạn có thể điều chỉnh mã mô-đun theo chương trình để thay đổi hành vi một cách gián tiếp.
+
+**Tôi có thể sử dụng Aspose.Cells cho .NET mà không cần mua giấy phép không?**  
+Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí để kiểm tra toàn bộ khả năng của thư viện.
+
+**Tôi phải xử lý lỗi như thế nào khi tải tệp Excel?**  
+Bọc mã của bạn trong các khối try-catch và xử lý các ngoại lệ một cách thích hợp, chẳng hạn như `FileLoadException`.
+
+**Có thể chỉ sửa đổi một số loại mô-đun VBA nhất định không?**  
+Có, bạn có thể thêm kiểm tra có điều kiện vào các mô-đun mục tiêu dựa trên tên hoặc các thuộc tính khác của chúng.
+
+**Điều gì xảy ra nếu chuỗi được chỉ định không có trong mã của mô-đun?**  
+Mã vẫn không thay đổi vì không có lệnh thay thế nào được thực hiện nếu không có sự khớp.
+
+**Tôi có thể sửa đổi tham chiếu dự án VBA bằng Aspose.Cells không?**  
+Mặc dù việc thao tác trực tiếp các tham chiếu không được hỗ trợ, bạn có thể điều chỉnh mã mô-đun theo chương trình để thay đổi hành vi một cách gián tiếp.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells cho .NET](https://reference.aspose.com/cells/net/)

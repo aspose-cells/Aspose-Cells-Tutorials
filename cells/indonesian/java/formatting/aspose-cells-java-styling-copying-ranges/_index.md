@@ -149,20 +149,20 @@ Anda telah mempelajari cara membuat dan menata rentang, menyalin data, dan menyi
 
 ## GYIK szekció
 
-1. **Hogyan szerezhetek ideiglenes licencet az Aspose.Cells-hez?**
-   - Látogassa meg a [Ideiglenes licencoldal](https://purchase.aspose.com/temporary-license/) jelentkezni.
+**Hogyan szerezhetek ideiglenes licencet az Aspose.Cells-hez?**  
+Látogassa meg a [Ideiglenes licencoldal](https://purchase.aspose.com/temporary-license/) jelentkezni.
 
-2. **Használhatom az Aspose.Cells-t más programozási nyelvekkel?**
-   - Ya, tersedia untuk .NET dan C++. Periksa dokumentasinya.
+**Használhatom az Aspose.Cells-t más programozási nyelvekkel?**  
+Ya, tersedia untuk .NET dan C++. Periksa dokumentasinya.
 
-3. **Bagaimana jika gaya saya tidak diterapkan dengan benar?**
-   - Biztosítsa `StyleFlag` pengaturan sesuai dengan pilihan gaya Anda.
+**Bagaimana jika gaya saya tidak diterapkan dengan benar?**  
+Biztosítsa `StyleFlag` pengaturan sesuai dengan pilihan gaya Anda.
 
-4. **Apakah mungkin untuk menyalin rentang dengan format di Java?**
-   - Igen, a `copyData()` metode menyalin data dan pemformatan secara default.
+**Apakah mungkin untuk menyalin rentang dengan format di Java?**  
+Igen, a `copyData()` metode menyalin data dan pemformatan secara default.
 
-5. **Bagaimana cara memecahkan masalah kinerja?**
-   - Tinjau praktik manajemen memori dan pertimbangkan streaming API untuk file besar.
+**Bagaimana cara memecahkan masalah kinerja?**  
+Tinjau praktik manajemen memori dan pertimbangkan streaming API untuk file besar.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/java/)

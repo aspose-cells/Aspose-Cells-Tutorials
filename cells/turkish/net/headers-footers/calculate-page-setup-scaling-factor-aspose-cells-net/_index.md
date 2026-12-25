@@ -134,20 +134,20 @@ Bu eğitimde, .NET için Aspose.Cells kullanarak sayfa düzeni ölçekleme fakt�
 
 ## SSS Bölümü
 
-1. **Aspose.Cells for .NET nedir?**
-   - Geliştiricilerin .NET uygulamalarında çalışma sayfaları oluşturmasına, düzenlemesine ve işlemesine olanak tanıyan, Excel dosyalarını programlı bir şekilde yönetmeye yönelik güçlü bir kütüphane.
+**Aspose.Cells for .NET nedir?**  
+Geliştiricilerin .NET uygulamalarında çalışma sayfaları oluşturmasına, düzenlemesine ve işlemesine olanak tanıyan, Excel dosyalarını programlı bir şekilde yönetmeye yönelik güçlü bir kütüphane.
 
-2. **Çalışma sayfamın sayfaya tam olarak sığmasını nasıl sağlarım?**
-   - Kullanın `FitToPagesWide` İçeriği uygun şekilde ayarlamak için ölçekleme hesaplamalarının yanı sıra özellik.
+**Çalışma sayfamın sayfaya tam olarak sığmasını nasıl sağlarım?**  
+Kullanın `FitToPagesWide` İçeriği uygun şekilde ayarlamak için ölçekleme hesaplamalarının yanı sıra özellik.
 
-3. **Aspose.Cells büyük Excel dosyalarını verimli bir şekilde yönetebilir mi?**
-   - Evet, kaynak yoğun görevleri etkili bir şekilde yönetmek için tasarlanmış özelliklerle performans için optimize edilmiştir.
+**Aspose.Cells büyük Excel dosyalarını verimli bir şekilde yönetebilir mi?**  
+Evet, kaynak yoğun görevleri etkili bir şekilde yönetmek için tasarlanmış özelliklerle performans için optimize edilmiştir.
 
-4. **Aspose.Cells için hangi lisanslama seçenekleri mevcuttur?**
-   - Ücretsiz denemeyle başlayabilir ve ihtiyaç duyduğunuzda geçici veya tam lisansa yükseltebilirsiniz.
+**Aspose.Cells için hangi lisanslama seçenekleri mevcuttur?**  
+Ücretsiz denemeyle başlayabilir ve ihtiyaç duyduğunuzda geçici veya tam lisansa yükseltebilirsiniz.
 
-5. **Aspose.Cells hakkında daha fazla kaynağı nerede bulabilirim?**
-   - Ziyaret edin [resmi belgeler](https://reference.aspose.com/cells/net/) Kapsamlı kılavuzlar ve örnekler için.
+**Aspose.Cells hakkında daha fazla kaynağı nerede bulabilirim?**  
+Ziyaret edin [resmi belgeler](https://reference.aspose.com/cells/net/) Kapsamlı kılavuzlar ve örnekler için.
 
 ## Kaynaklar
 - **Belgeleme**: Ayrıntılı kılavuzları keşfedin [Aspose Belgeleri](https://reference.aspose.com/cells/net/).

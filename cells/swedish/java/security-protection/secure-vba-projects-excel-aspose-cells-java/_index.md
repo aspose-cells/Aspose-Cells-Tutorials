@@ -187,20 +187,20 @@ I den här handledningen går vi igenom hur man laddar en Excel-arbetsbok, öppn
 
 ## FAQ-sektion
 
-1. **Vad är ett VBA-projekt?**
-   - Ett VBA-projekt är en samling makron, moduler och procedurer som används för att automatisera uppgifter i Excel-filer.
+**Vad är ett VBA-projekt?**  
+Ett VBA-projekt är en samling makron, moduler och procedurer som används för att automatisera uppgifter i Excel-filer.
 
-2. **Hur kan jag skydda min arbetsbok utan Aspose.Cells?**
-   - Även om det finns inbyggda skyddsfunktioner, erbjuder Aspose.Cells avancerad kontroll över säkerhetsinställningar.
+**Hur kan jag skydda min arbetsbok utan Aspose.Cells?**  
+Även om det finns inbyggda skyddsfunktioner, erbjuder Aspose.Cells avancerad kontroll över säkerhetsinställningar.
 
-3. **Kan jag använda Aspose.Cells för Java med andra kalkylbladsformat?**
-   - Ja, Aspose.Cells stöder flera format inklusive XLS, XLSX och fler.
+**Kan jag använda Aspose.Cells för Java med andra kalkylbladsformat?**  
+Ja, Aspose.Cells stöder flera format inklusive XLS, XLSX och fler.
 
-4. **Vilka är fördelarna med att använda en tillfällig licens för Aspose.Cells?**
-   - En tillfällig licens låter dig utforska alla funktioner utan begränsningar under utvärderingen.
+**Vilka är fördelarna med att använda en tillfällig licens för Aspose.Cells?**  
+En tillfällig licens låter dig utforska alla funktioner utan begränsningar under utvärderingen.
 
-5. **Var kan jag hitta ytterligare stöd om det behövs?**
-   - Besök [Aspose.Cells Forum](https://forum.aspose.com/c/cells/9) för stöd från samhället och myndigheterna.
+**Var kan jag hitta ytterligare stöd om det behövs?**  
+Besök [Aspose.Cells Forum](https://forum.aspose.com/c/cells/9) för stöd från samhället och myndigheterna.
 
 ## Resurser
 - **Dokumentation**: [Aspose.Cells Java-dokumentation](https://docs.aspose.com/cells/java/)

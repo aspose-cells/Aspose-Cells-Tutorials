@@ -148,16 +148,20 @@ En suivant ce guide, vous avez appris à déprotéger efficacement des feuilles 
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Cells ?**
-   - Une bibliothèque complète pour la manipulation de fichiers Excel dans les environnements .NET.
-2. **Puis-je protéger une feuille de calcul après l’avoir déprotégée ?**
-   - Oui, vous pouvez réappliquer la protection en utilisant le `Protect` méthode avec vos paramètres souhaités.
-3. **Dois-je spécifier un mot de passe lors de la déprotection d'une feuille ?**
-   - Si aucun mot de passe n'est défini, vous n'avez pas besoin d'en fournir un lors de l'appel `Unprotect()`.
-4. **Quels formats de fichiers Aspose.Cells prend-il en charge ?**
-   - Il prend en charge plusieurs formats Excel, notamment XLS et XLSX.
-5. **Où puis-je trouver la documentation sur les fonctionnalités avancées ?**
-   - Visitez le [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/) pour des guides détaillés sur des fonctionnalités supplémentaires.
+**Qu'est-ce qu'Aspose.Cells ?**  
+Une bibliothèque complète pour la manipulation de fichiers Excel dans les environnements .NET.
+
+**Puis-je protéger une feuille de calcul après l’avoir déprotégée ?**  
+Oui, vous pouvez réappliquer la protection en utilisant le `Protect` méthode avec vos paramètres souhaités.
+
+**Dois-je spécifier un mot de passe lors de la déprotection d'une feuille ?**  
+Si aucun mot de passe n'est défini, vous n'avez pas besoin d'en fournir un lors de l'appel `Unprotect()`.
+
+**Quels formats de fichiers Aspose.Cells prend-il en charge ?**  
+Il prend en charge plusieurs formats Excel, notamment XLS et XLSX.
+
+**Où puis-je trouver la documentation sur les fonctionnalités avancées ?**  
+Visitez le [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/) pour des guides détaillés sur des fonctionnalités supplémentaires.
 
 ## Ressources
 - **Documentation:** [Visitez ici](https://reference.aspose.com/cells/net/)

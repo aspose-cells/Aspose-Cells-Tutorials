@@ -181,17 +181,17 @@ Ready to put what you've learned into practice? Try implementing this solution i
 
 ## FAQ Section
 
-1. **What is PDF/A compliance?**
-   - PDF/A compliance ensures that documents meet the standards for long-term preservation, making them suitable for archiving.
+**What is PDF/A compliance?**  
+PDF/A compliance ensures that documents meet the standards for long-term preservation, making them suitable for archiving.
 
-2. **Can I convert multiple Excel files at once using Aspose.Cells?**
-   - Yes, you can loop through a directory of Excel files and apply similar conversion logic to each one.
+**Can I convert multiple Excel files at once using Aspose.Cells?**  
+Yes, you can loop through a directory of Excel files and apply similar conversion logic to each one.
 
-3. **What are common issues when saving PDFs with Aspose.Cells?**
-   - Common issues include incorrect file paths or misconfigured save options leading to errors during conversion.
+**What are common issues when saving PDFs with Aspose.Cells?**  
+Common issues include incorrect file paths or misconfigured save options leading to errors during conversion.
 
-4. **How do I handle large datasets in Excel using Aspose.Cells?**
-   - Utilize streaming APIs and optimize memory settings for better performance.
+**How do I handle large datasets in Excel using Aspose.Cells?**  
+Utilize streaming APIs and optimize memory settings for better performance.
 
-5. **Where can I find more information on different PDF/A standards?**
-   - You can explore the [International Organization for Standardization (ISO)](https://www.iso.org/standards.html) website for detailed documentation on various PDF/A compliance levels.
+**Where can I find more information on different PDF/A standards?**  
+You can explore the [International Organization for Standardization (ISO)](https://www.iso.org/standards.html) website for detailed documentation on various PDF/A compliance levels.

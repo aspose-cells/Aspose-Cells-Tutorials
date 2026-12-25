@@ -155,20 +155,20 @@ Bu eğitim, Aspose.Cells kullanarak .NET'te özel bir hesaplama motoru uygulaman
 
 ## SSS Bölümü
 
-1. **Aspose.Cells for .NET'i nasıl kurarım?**
-   - Kurulum bölümünde ayrıntılı olarak açıklandığı gibi .NET CLI'yi veya Paket Yöneticisini kullanın.
+**Aspose.Cells for .NET'i nasıl kurarım?**  
+Kurulum bölümünde ayrıntılı olarak açıklandığı gibi .NET CLI'yi veya Paket Yöneticisini kullanın.
 
-2. **Aspose.Cells'in ücretsiz deneme sürümünü kullanabilir miyim?**
-   - Evet, ücretsiz deneme sürümüyle sınırlı işlevleri indirin ve keşfedin.
+**Aspose.Cells'in ücretsiz deneme sürümünü kullanabilir miyim?**  
+Evet, ücretsiz deneme sürümüyle sınırlı işlevleri indirin ve keşfedin.
 
-3. **Nedir? `CalcModeType.Manual` ne için kullanılır?**
-   - Çalışma kitabını manuel hesaplama moduna ayarlayarak formüllerin ne zaman yeniden hesaplanacağı üzerinde kontrol sağlar.
+**Nedir? `CalcModeType.Manual` ne için kullanılır?**  
+Çalışma kitabını manuel hesaplama moduna ayarlayarak formüllerin ne zaman yeniden hesaplanacağı üzerinde kontrol sağlar.
 
-4. **Çalışma kitabımı farklı formatlarda nasıl kaydedebilirim?**
-   - Kullanın `Save` Çalışma Kitabı sınıfının yöntemini kullanın ve istediğiniz dosya biçimini belirtin.
+**Çalışma kitabımı farklı formatlarda nasıl kaydedebilirim?**  
+Kullanın `Save` Çalışma Kitabı sınıfının yöntemini kullanın ve istediğiniz dosya biçimini belirtin.
 
-5. **Bu özellik diğer .NET uygulamalarıyla entegre edilebilir mi?**
-   - Kesinlikle! Aspose.Cells, .NET kütüphanelerini destekleyen herhangi bir uygulamaya dahil edilebilir.
+**Bu özellik diğer .NET uygulamalarıyla entegre edilebilir mi?**  
+Kesinlikle! Aspose.Cells, .NET kütüphanelerini destekleyen herhangi bir uygulamaya dahil edilebilir.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/)

@@ -163,16 +163,21 @@ Du har nu bemästrat konsten att formatera kolumner i Excel med hjälp av Aspose
 **Uppmaning till handling:** Försök att implementera dessa tekniker i dina projekt för att förbättra din datapresentationsförmåga!
 
 ## FAQ-sektion
-1. **Hur använder jag flera stilar samtidigt?**
-   - Använd `StyleFlag` klass för att ange vilka stilattribut du vill tillämpa gemensamt.
-2. **Kan Aspose.Cells formatera både rader och kolumner?**
-   - Ja, liknande metoder finns tillgängliga för radformatering med hjälp av `Cells.Rows` samling.
-3. **Är det möjligt att spara filer i andra format än .xls?**
-   - Absolut! Aspose.Cells stöder olika Excel-format som .xlsx och .xlsm, bland andra.
-4. **Vad händer om jag stöter på ett fel under installationen?**
-   - Se till att ditt projekt riktar sig mot en kompatibel .NET Framework-version och kontrollera om det finns några paketkonflikter eller nätverksproblem.
-5. **Hur kan jag anpassa cellkanterna ytterligare?**
-   - Utforska `BorderType` alternativ som TopBorder, LeftBorder, etc., för att tillämpa olika stilar på olika sidor av cellerna.
+
+**Hur använder jag flera stilar samtidigt?**  
+Använd `StyleFlag` klass för att ange vilka stilattribut du vill tillämpa gemensamt.
+
+**Kan Aspose.Cells formatera både rader och kolumner?**  
+Ja, liknande metoder finns tillgängliga för radformatering med hjälp av `Cells.Rows` samling.
+
+**Är det möjligt att spara filer i andra format än .xls?**  
+Absolut! Aspose.Cells stöder olika Excel-format som .xlsx och .xlsm, bland andra.
+
+**Vad händer om jag stöter på ett fel under installationen?**  
+Se till att ditt projekt riktar sig mot en kompatibel .NET Framework-version och kontrollera om det finns några paketkonflikter eller nätverksproblem.
+
+**Hur kan jag anpassa cellkanterna ytterligare?**  
+Utforska `BorderType` alternativ som TopBorder, LeftBorder, etc., för att tillämpa olika stilar på olika sidor av cellerna.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/cells/net/)

@@ -178,16 +178,20 @@ Bây giờ bạn đã học cách nhập dữ liệu có công thức vào bản
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi phải xử lý các tập dữ liệu lớn như thế nào?**
-   - Sử dụng xử lý hàng loạt để quản lý việc sử dụng bộ nhớ hiệu quả.
-2. **Công thức có thể động trên nhiều trang tính không?**
-   - Có, hãy đảm bảo tham chiếu đúng khi định nghĩa công thức.
-3. **Nếu cú pháp công thức của tôi không chính xác sau khi nhập thì sao?**
-   - Xác minh của bạn `ImportTableOptions` thiết lập và chuỗi công thức để tìm lỗi.
-4. **Có giới hạn số lượng công thức tôi có thể nhập không?**
-   - Hiệu suất có thể giảm khi sử dụng công thức quá mức; hãy tối ưu hóa nếu có thể.
-5. **Làm thế nào để khắc phục sự cố nhập khẩu?**
-   - Kiểm tra nhật ký và đảm bảo rằng kiểu dữ liệu khớp với định dạng mong muốn trong Aspose.Cells.
+**Tôi phải xử lý các tập dữ liệu lớn như thế nào?**  
+Sử dụng xử lý hàng loạt để quản lý việc sử dụng bộ nhớ hiệu quả.
+
+**Công thức có thể động trên nhiều trang tính không?**  
+Có, hãy đảm bảo tham chiếu đúng khi định nghĩa công thức.
+
+**Nếu cú pháp công thức của tôi không chính xác sau khi nhập thì sao?**  
+Xác minh của bạn `ImportTableOptions` thiết lập và chuỗi công thức để tìm lỗi.
+
+**Có giới hạn số lượng công thức tôi có thể nhập không?**  
+Hiệu suất có thể giảm khi sử dụng công thức quá mức; hãy tối ưu hóa nếu có thể.
+
+**Làm thế nào để khắc phục sự cố nhập khẩu?**  
+Kiểm tra nhật ký và đảm bảo rằng kiểu dữ liệu khớp với định dạng mong muốn trong Aspose.Cells.
 
 ## Tài nguyên
 

@@ -150,20 +150,20 @@ Um die Funktionen noch weiter zu erkunden, können Sie tiefer in die anderen Dia
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Cells für .NET?**
-   - Es handelt sich um eine leistungsstarke Bibliothek zur Bearbeitung von Tabellenkalkulationen, einschließlich Diagrammen.
+**Was ist Aspose.Cells für .NET?**  
+Es handelt sich um eine leistungsstarke Bibliothek zur Bearbeitung von Tabellenkalkulationen, einschließlich Diagrammen.
 
-2. **Kann ich die Teilstrichbeschriftungen in mehreren Diagrammen gleichzeitig ändern?**
-   - Ja, durchlaufen Sie die Diagrammsammlung in Ihrem Arbeitsblatt, um Änderungen auf alle Diagramme anzuwenden.
+**Kann ich die Teilstrichbeschriftungen in mehreren Diagrammen gleichzeitig ändern?**  
+Ja, durchlaufen Sie die Diagrammsammlung in Ihrem Arbeitsblatt, um Änderungen auf alle Diagramme anzuwenden.
 
-3. **Benötige ich eine Lizenz für die kommerzielle Nutzung von Aspose.Cells?**
-   - Für kommerzielle Anwendungen, die über die Testzeit hinausgehen, ist ein Kauf oder eine temporäre Lizenz erforderlich.
+**Benötige ich eine Lizenz für die kommerzielle Nutzung von Aspose.Cells?**  
+Für kommerzielle Anwendungen, die über die Testzeit hinausgehen, ist ein Kauf oder eine temporäre Lizenz erforderlich.
 
-4. **Wie kann ich Probleme bei der Diagrammmanipulation beheben?**
-   - Stellen Sie sicher, dass Sie die richtigen Diagrammindizes und -pfade festgelegt haben, und lesen Sie die Dokumentation zu den Methodenparametern.
+**Wie kann ich Probleme bei der Diagrammmanipulation beheben?**  
+Stellen Sie sicher, dass Sie die richtigen Diagrammindizes und -pfade festgelegt haben, und lesen Sie die Dokumentation zu den Methodenparametern.
 
-5. **Kann Aspose.Cells große Datensätze effizient verarbeiten?**
-   - Ja, es ist auf Leistung optimiert, aber für optimale Ergebnisse sollten Sie die Datenverarbeitung in überschaubaren Blöcken durchführen.
+**Kann Aspose.Cells große Datensätze effizient verarbeiten?**  
+Ja, es ist auf Leistung optimiert, aber für optimale Ergebnisse sollten Sie die Datenverarbeitung in überschaubaren Blöcken durchführen.
 
 ## Ressourcen
 - **Dokumentation:** [Aspose.Cells .NET-Dokumentation](https://reference.aspose.com/cells/net/)

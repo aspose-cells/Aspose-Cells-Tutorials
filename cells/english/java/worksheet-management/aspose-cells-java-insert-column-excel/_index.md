@@ -152,20 +152,21 @@ Experiment further by exploring other features of Aspose.Cells like row insertio
 **Call-to-Action**: Try implementing this solution in your projects and explore the full potential of Aspose.Cells!
 
 ## FAQ Section (H2)
-1. **How do I handle large Excel files with Aspose.Cells?**
-   - Use streaming APIs and adjust JVM settings for better memory management.
-   
-2. **Can I use Aspose.Cells without a license?**
-   - Yes, but the output will have evaluation watermarks. Consider obtaining a temporary or purchased license.
 
-3. **What is the difference between Maven and Gradle setups for Aspose.Cells?**
-   - Both manage dependencies; choose based on your project's build system preference.
+**How do I handle large Excel files with Aspose.Cells?**  
+Use streaming APIs and adjust JVM settings for better memory management.
 
-4. **How do I customize column insertion logic?**
-   - Utilize other methods in `Cells` class to manipulate workbook structures as needed.
+**Can I use Aspose.Cells without a license?**  
+Yes, but the output will have evaluation watermarks. Consider obtaining a temporary or purchased license.
 
-5. **Are there any limitations when inserting columns using Aspose.Cells?**
-   - Ensure that cell values and formulas adjust correctly post-insertion to avoid data inconsistencies.
+**What is the difference between Maven and Gradle setups for Aspose.Cells?**  
+Both manage dependencies; choose based on your project's build system preference.
+
+**How do I customize column insertion logic?**  
+Utilize other methods in `Cells` class to manipulate workbook structures as needed.
+
+**Are there any limitations when inserting columns using Aspose.Cells?**  
+Ensure that cell values and formulas adjust correctly post-insertion to avoid data inconsistencies.
 
 ## Resources
 - [Aspose.Cells Documentation](https://reference.aspose.com/cells/java/)

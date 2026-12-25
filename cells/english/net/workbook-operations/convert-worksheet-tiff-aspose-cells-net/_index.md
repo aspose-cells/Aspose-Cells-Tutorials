@@ -124,20 +124,22 @@ You've now learned how to convert an Excel worksheet into a TIFF image using Asp
 
 Try implementing this solution in your next project to see how it enhances data sharing and presentation!
 ## FAQ Section
-1. **How can I convert Excel files to formats other than TIFF?**
-   - You can set the `ImageType` property of `ImageOrPrintOptions` to various supported types like JPEG or PNG.
 
-2. **What if my output image is not high quality?**
-   - Ensure that your resolution settings are configured correctly, typically 300 DPI for high-quality images.
+**How can I convert Excel files to formats other than TIFF?**  
+You can set the `ImageType` property of `ImageOrPrintOptions` to various supported types like JPEG or PNG.
 
-3. **Can I use Aspose.Cells without a license?**
-   - Yes, but with limitations such as a watermark on the output and usage restrictions.
+**What if my output image is not high quality?**  
+Ensure that your resolution settings are configured correctly, typically 300 DPI for high-quality images.
 
-4. **Is it possible to convert only specific cells or ranges in an Excel sheet?**
-   - While direct conversion of specific cell ranges isn't supported, you can modify your worksheet accordingly before rendering.
+**Can I use Aspose.Cells without a license?**  
+Yes, but with limitations such as a watermark on the output and usage restrictions.
 
-5. **How do I handle large Excel files efficiently with Aspose.Cells?**
-   - Consider optimizing memory usage by processing data in chunks and leveraging Aspose.Cells' performance settings.
+**Is it possible to convert only specific cells or ranges in an Excel sheet?**  
+While direct conversion of specific cell ranges isn't supported, you can modify your worksheet accordingly before rendering.
+
+**How do I handle large Excel files efficiently with Aspose.Cells?**  
+Consider optimizing memory usage by processing data in chunks and leveraging Aspose.Cells' performance settings.
+
 ## Resources
 - [Aspose.Cells Documentation](https://reference.aspose.com/cells/net/)
 - [Download Aspose.Cells for .NET](https://releases.aspose.com/cells/net/)

@@ -135,20 +135,21 @@ Rozważ zapoznanie się z dodatkowymi funkcjonalnościami oferowanymi przez Aspo
 **Wezwanie do działania**:Wypróbuj rozwiązanie i sprawdź, czy pasuje do Twoich projektów!
 
 ## Sekcja FAQ
-1. **Jak zainstalować Aspose.Cells dla .NET?**
-   - Aby dodać go do projektu, użyj interfejsu wiersza poleceń .NET CLI lub Menedżera pakietów w programie Visual Studio.
 
-2. **Czy mogę używać tej biblioteki do dużych plików Excela?**
-   - Tak, ale warto rozważyć optymalizację wykorzystania pamięci poprzez przetwarzanie danych w blokach.
+**Jak zainstalować Aspose.Cells dla .NET?**  
+Aby dodać go do projektu, użyj interfejsu wiersza poleceń .NET CLI lub Menedżera pakietów w programie Visual Studio.
 
-3. **Jakie są najczęstsze problemy związane z kopiowaniem kolumn?**
-   - Upewnij się, że indeksy kolumn i ścieżki skoroszytów są ustawione poprawnie, aby uniknąć wyjątków.
+**Czy mogę używać tej biblioteki do dużych plików Excela?**  
+Tak, ale warto rozważyć optymalizację wykorzystania pamięci poprzez przetwarzanie danych w blokach.
 
-4. **Czy liczba kolumn, które mogę skopiować, jest ograniczona?**
-   - Teoretycznie nie, jednak wydajność może się różnić w zależności od możliwości systemu.
+**Jakie są najczęstsze problemy związane z kopiowaniem kolumn?**  
+Upewnij się, że indeksy kolumn i ścieżki skoroszytów są ustawione poprawnie, aby uniknąć wyjątków.
 
-5. **Jak radzić sobie z błędami w czasie pracy?**
-   - Zaimplementuj bloki try-catch, aby skutecznie zarządzać wyjątkami i debugować.
+**Czy liczba kolumn, które mogę skopiować, jest ograniczona?**  
+Teoretycznie nie, jednak wydajność może się różnić w zależności od możliwości systemu.
+
+**Jak radzić sobie z błędami w czasie pracy?**  
+Zaimplementuj bloki try-catch, aby skutecznie zarządzać wyjątkami i debugować.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/)

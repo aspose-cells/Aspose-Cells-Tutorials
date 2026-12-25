@@ -128,16 +128,21 @@ Teraz powinieneś mieć solidne zrozumienie, jak filtrować dane w programie Exc
 **Następne kroki**:Wypróbuj wdrożenie tego rozwiązania w swoim projekcie, aby zobaczyć korzyści na własne oczy!
 
 ## Sekcja FAQ
-1. **Czy mogę ładować pliki Excela bez wykresów za pomocą Aspose.Cells?**
-   Tak, poprzez odpowiednie ustawienie `LoadDataFilterOptions`.
-2. **W jakich formatach mogę zapisać swój skoroszyt?**
-   Obsługiwane są formaty PDF, XLSX i CSV.
-3. **Czy korzystanie z Aspose.Cells jest bezpłatne?**
-   Oferuje okres próbny; aby uzyskać pełny dostęp, należy dokonać zakupu.
-4. **Jak wydajnie obsługiwać duże pliki Excela?**
-   Użyj filtrów, aby załadować tylko niezbędne części skoroszytu.
-5. **Czy to podejście można zastosować w aplikacjach internetowych?**
-   Oczywiście! Jest idealny do selektywnego ładowania danych przed renderowaniem na stronach internetowych.
+
+**Czy mogę ładować pliki Excela bez wykresów za pomocą Aspose.Cells?**  
+Tak, poprzez odpowiednie ustawienie `LoadDataFilterOptions`.
+
+**W jakich formatach mogę zapisać swój skoroszyt?**  
+Obsługiwane są formaty PDF, XLSX i CSV.
+
+**Czy korzystanie z Aspose.Cells jest bezpłatne?**  
+Oferuje okres próbny; aby uzyskać pełny dostęp, należy dokonać zakupu.
+
+**Jak wydajnie obsługiwać duże pliki Excela?**  
+Użyj filtrów, aby załadować tylko niezbędne części skoroszytu.
+
+**Czy to podejście można zastosować w aplikacjach internetowych?**  
+Oczywiście! Jest idealny do selektywnego ładowania danych przed renderowaniem na stronach internetowych.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/java/)

@@ -149,20 +149,20 @@ excelBook.save(outDir + "/StyledRectangle_out.xls");
 
 ## 常見問題部分
 
-1. **哪些版本的 Aspose.Cells 與 Java 11 相容？**
-   - 25.3 及更高版本應該相容，但請務必檢查發行說明以了解任何特定要求。
-   
-2. **如何將漸層填滿應用於矩形以外的其他形狀？**
-   - 方法 `setOneColorGradient` 可以類似地應用於支援填充的不同形狀類型。
+**哪些版本的 Aspose.Cells 與 Java 11 相容？**  
+25.3 及更高版本應該相容，但請務必檢查發行說明以了解任何特定要求。
 
-3. **Aspose.Cells 能有效處理大型 Excel 檔案嗎？**
-   - 是的，透過適當的記憶體管理和庫更新，它可以很好地處理大檔案。
+**如何將漸層填滿應用於矩形以外的其他形狀？**  
+方法 `setOneColorGradient` 可以類似地應用於支援填充的不同形狀類型。
 
-4. **在 Aspose.Cells 中設計形狀時有哪些常見問題？**
-   - 常見的錯誤包括座標設定不正確或在儲存工作簿之前未套用樣式。
+**Aspose.Cells 能有效處理大型 Excel 檔案嗎？**  
+是的，透過適當的記憶體管理和庫更新，它可以很好地處理大檔案。
 
-5. **我如何為改進 Aspose.Cells 文件或功能做出貢獻？**
-   - 與社區互動 [支援論壇](https://forum.aspose.com/c/cells/9) 並分享回饋或改進建議。
+**在 Aspose.Cells 中設計形狀時有哪些常見問題？**  
+常見的錯誤包括座標設定不正確或在儲存工作簿之前未套用樣式。
+
+**我如何為改進 Aspose.Cells 文件或功能做出貢獻？**  
+與社區互動 [支援論壇](https://forum.aspose.com/c/cells/9) 並分享回饋或改進建議。
 
 ## 資源
 - **文件:** 詳細指南請見 [Aspose 文檔](https://reference。aspose.com/cells/java/).

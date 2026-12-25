@@ -167,16 +167,21 @@ Lorsqu'il s'agit de traiter de grands ensembles de données, l'optimisation des 
 Vous avez réussi à initialiser un classeur Excel, à ajouter une feuille de calcul et à personnaliser les styles de cellule avec Aspose.Cells pour Java. Cette bibliothèque permet des manipulations avancées de feuilles de calcul directement depuis vos applications Java, sans avoir recours à Microsoft Office. Poursuivez votre exploration en vous plongeant dans [Documentation Aspose](https://reference.aspose.com/cells/java/) pour plus de fonctionnalités.
 
 ## Section FAQ
-1. **Puis-je utiliser Aspose.Cells avec d’autres langages de programmation ?**
-   Oui, il est disponible pour .NET, C++, Python et plus encore.
-2. **Une licence est-elle requise pour utiliser Aspose.Cells pour Java en production ?**
-   Une licence achetée est nécessaire pour les applications commerciales sans limitations d'évaluation.
-3. **Puis-je modifier des fichiers Excel existants avec Aspose.Cells ?**
-   Absolument ! Vous pouvez ouvrir et modifier des fichiers existants comme vous en créez de nouveaux.
-4. **Aspose.Cells prend-il en charge tous les formats Excel ?**
-   Oui, il prend en charge XLS, XLSX, CSV et plus encore, permettant des conversions de fichiers transparentes.
-5. **Comment gérer de grands ensembles de données avec Aspose.Cells ?**
-   Utilisez des méthodes de streaming et optimisez la gestion de la mémoire pour traiter efficacement les fichiers volumineux.
+
+**Puis-je utiliser Aspose.Cells avec d’autres langages de programmation ?**  
+Oui, il est disponible pour .NET, C++, Python et plus encore.
+
+**Une licence est-elle requise pour utiliser Aspose.Cells pour Java en production ?**  
+Une licence achetée est nécessaire pour les applications commerciales sans limitations d'évaluation.
+
+**Puis-je modifier des fichiers Excel existants avec Aspose.Cells ?**  
+Absolument ! Vous pouvez ouvrir et modifier des fichiers existants comme vous en créez de nouveaux.
+
+**Aspose.Cells prend-il en charge tous les formats Excel ?**  
+Oui, il prend en charge XLS, XLSX, CSV et plus encore, permettant des conversions de fichiers transparentes.
+
+**Comment gérer de grands ensembles de données avec Aspose.Cells ?**  
+Utilisez des méthodes de streaming et optimisez la gestion de la mémoire pour traiter efficacement les fichiers volumineux.
 
 ## Ressources
 - [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/java/)

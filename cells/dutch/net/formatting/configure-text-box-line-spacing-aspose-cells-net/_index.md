@@ -136,17 +136,18 @@ Door deze handleiding te volgen, hebt u geleerd hoe u Excel-bestanden effectief 
 Volgende stappen kunnen bestaan uit het integreren van deze technieken in grotere gegevensverwerkingsworkflows of het verkennen van andere Aspose-bibliotheken voor uitgebreide oplossingen voor documentbeheer.
 
 ## FAQ-sectie
-1. **Hoe installeer ik Aspose.Cells?**
-   - Gebruik NuGet Package Manager of .NET CLI zoals beschreven in het installatiegedeelte.
-   
-2. **Kan ik een gratis proefversie van Aspose.Cells gebruiken?**
-   - Ja, u kunt beginnen met een gratis proefperiode om de mogelijkheden te evalueren.
 
-3. **Welke documenttypen kan ik bewerken met Aspose.Cells?**
-   - Voornamelijk Excel-bestanden (.xlsx), maar meerdere formaten worden ondersteund voor conversie en bewerking.
+**Hoe installeer ik Aspose.Cells?**  
+Gebruik NuGet Package Manager of .NET CLI zoals beschreven in het installatiegedeelte.
 
-4. **Is er ondersteuning voor .NET Core of .NET Framework?**
-   - Aspose.Cells is compatibel met zowel .NET Core- als .NET Framework-projecten.
+**Kan ik een gratis proefversie van Aspose.Cells gebruiken?**  
+Ja, u kunt beginnen met een gratis proefperiode om de mogelijkheden te evalueren.
 
-5. **Hoe kan ik tekst in een vorm opmaken?**
-   - Toegang tot de `TextBody` eigenschap van de vorm om teksteigenschappen zoals regelafstand te wijzigen, zoals in deze tutorial wordt gedemonstreerd.
+**Welke documenttypen kan ik bewerken met Aspose.Cells?**  
+Voornamelijk Excel-bestanden (.xlsx), maar meerdere formaten worden ondersteund voor conversie en bewerking.
+
+**Is er ondersteuning voor .NET Core of .NET Framework?**  
+Aspose.Cells is compatibel met zowel .NET Core- als .NET Framework-projecten.
+
+**Hoe kan ik tekst in een vorm opmaken?**  
+Toegang tot de `TextBody` eigenschap van de vorm om teksteigenschappen zoals regelafstand te wijzigen, zoals in deze tutorial wordt gedemonstreerd.

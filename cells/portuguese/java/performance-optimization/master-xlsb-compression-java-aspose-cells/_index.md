@@ -164,20 +164,20 @@ Pronto para experimentar? Acesse [Documentação oficial da Aspose](https://refe
 
 ## Seção de perguntas frequentes
 
-1. **Posso usar o Aspose.Cells sem uma licença?**
-   - Sim, você pode começar com um teste gratuito que inclui funcionalidade completa por 30 dias.
+**Posso usar o Aspose.Cells sem uma licença?**  
+Sim, você pode começar com um teste gratuito que inclui funcionalidade completa por 30 dias.
 
-2. **Como lidar com grandes conjuntos de dados de forma eficiente?**
-   - Considere usar processamento em lote e níveis de compactação apropriados para otimizar o desempenho.
+**Como lidar com grandes conjuntos de dados de forma eficiente?**  
+Considere usar processamento em lote e níveis de compactação apropriados para otimizar o desempenho.
 
-3. **O Aspose.Cells é compatível com todas as versões do Java?**
-   - Requer JDK 8 ou superior, garantindo compatibilidade entre ambientes Java modernos.
+**O Aspose.Cells é compatível com todas as versões do Java?**  
+Requer JDK 8 ou superior, garantindo compatibilidade entre ambientes Java modernos.
 
-4. **Quais são os benefícios de usar a compactação LEVEL_9?**
-   - Redução máxima do tamanho do arquivo, ideal para armazenamento de longo prazo e fins de arquivamento.
+**Quais são os benefícios de usar a compactação LEVEL_9?**  
+Redução máxima do tamanho do arquivo, ideal para armazenamento de longo prazo e fins de arquivamento.
 
-5. **Onde posso encontrar mais recursos no Aspose.Cells?**
-   - Visita [Documentação oficial da Aspose](https://reference.aspose.com/cells/java/) e fóruns de suporte para guias abrangentes e assistência comunitária.
+**Onde posso encontrar mais recursos no Aspose.Cells?**  
+Visita [Documentação oficial da Aspose](https://reference.aspose.com/cells/java/) e fóruns de suporte para guias abrangentes e assistência comunitária.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/cells/java/)

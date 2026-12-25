@@ -181,20 +181,20 @@ Poznaj więcej funkcji pakietu Aspose.Cells, zapoznając się z jego obszerną d
 
 ## Sekcja FAQ
 
-1. **Jak zainstalować Aspose.Cells dla Java?**
-   - Użyj Mavena lub Gradle, jak pokazano powyżej, aby dodać zależność do swojego projektu.
+**Jak zainstalować Aspose.Cells dla Java?**  
+Użyj Mavena lub Gradle, jak pokazano powyżej, aby dodać zależność do swojego projektu.
 
-2. **Czym jest scalona komórka?**
-   - Scalona komórka łączy dwie lub więcej komórek w jedną, co jest przydatne w przypadku nagłówków i tytułów.
+**Czym jest scalona komórka?**  
+Scalona komórka łączy dwie lub więcej komórek w jedną, co jest przydatne w przypadku nagłówków i tytułów.
 
-3. **Czy mogę nadać scalonym komórkom inny styl niż pozostałym?**
-   - Tak, zastosuj style specjalnie do scalonych komórek, używając obiektu Styl.
+**Czy mogę nadać scalonym komórkom inny styl niż pozostałym?**  
+Tak, zastosuj style specjalnie do scalonych komórek, używając obiektu Styl.
 
-4. **Jak obsługiwać duże pliki Excela za pomocą Aspose.Cells?**
-   - Stosuj techniki przetwarzania wsadowego i optymalizuj zarządzanie pamięcią zgodnie z sugestiami.
+**Jak obsługiwać duże pliki Excela za pomocą Aspose.Cells?**  
+Stosuj techniki przetwarzania wsadowego i optymalizuj zarządzanie pamięcią zgodnie z sugestiami.
 
-5. **Gdzie mogę otrzymać bezpłatną wersję próbną Aspose.Cells dla Java?**
-   - Pobierz z [Strona wydania Aspose](https://releases.aspose.com/cells/java/).
+**Gdzie mogę otrzymać bezpłatną wersję próbną Aspose.Cells dla Java?**  
+Pobierz z [Strona wydania Aspose](https://releases.aspose.com/cells/java/).
 
 ## Zasoby
 - **Dokumentacja**:Dowiedz się więcej o bibliotece na stronie [Dokumentacja Aspose Cells](https://reference.aspose.com/cells/java)

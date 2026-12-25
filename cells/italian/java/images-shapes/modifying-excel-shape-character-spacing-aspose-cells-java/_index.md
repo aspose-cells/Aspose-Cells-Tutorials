@@ -153,16 +153,21 @@ Congratulazioni! Hai imparato come caricare una cartella di lavoro di Excel, acc
 Prova a implementare queste tecniche nei tuoi progetti oggi stesso!
 
 ## Sezione FAQ
-1. **Qual è la differenza tra spaziatura dei caratteri e spaziatura delle righe?**
-   - La spaziatura dei caratteri regola lo spazio tra i caratteri; la spaziatura delle righe regola lo spazio tra le righe di testo.
-2. **Posso usare Aspose.Cells con altri linguaggi di programmazione?**
-   - Sì, Aspose offre librerie per .NET, C++, Python, ecc.
-3. **È necessaria una licenza per iniziare a utilizzare Aspose.Cells?**
-   - È disponibile una prova gratuita, ma per usufruire di tutte le funzionalità è necessaria una licenza acquistata o temporanea.
-4. **Come posso gestire in modo efficiente file Excel di grandi dimensioni con Aspose.Cells?**
-   - Utilizza tecniche di gestione della memoria e prendi in considerazione l'ottimizzazione delle impostazioni del tuo ambiente Java.
-5. **Posso personalizzare altre proprietà del testo oltre alla spaziatura dei caratteri?**
-   - Assolutamente! Puoi modificare dimensione, colore, stile e altro ancora del carattere utilizzando metodi simili in Aspose.Cells.
+
+**Qual è la differenza tra spaziatura dei caratteri e spaziatura delle righe?**  
+La spaziatura dei caratteri regola lo spazio tra i caratteri; la spaziatura delle righe regola lo spazio tra le righe di testo.
+
+**Posso usare Aspose.Cells con altri linguaggi di programmazione?**  
+Sì, Aspose offre librerie per .NET, C++, Python, ecc.
+
+**È necessaria una licenza per iniziare a utilizzare Aspose.Cells?**  
+È disponibile una prova gratuita, ma per usufruire di tutte le funzionalità è necessaria una licenza acquistata o temporanea.
+
+**Come posso gestire in modo efficiente file Excel di grandi dimensioni con Aspose.Cells?**  
+Utilizza tecniche di gestione della memoria e prendi in considerazione l'ottimizzazione delle impostazioni del tuo ambiente Java.
+
+**Posso personalizzare altre proprietà del testo oltre alla spaziatura dei caratteri?**  
+Assolutamente! Puoi modificare dimensione, colore, stile e altro ancora del carattere utilizzando metodi simili in Aspose.Cells.
 
 ## Risorse
 - [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/java/)

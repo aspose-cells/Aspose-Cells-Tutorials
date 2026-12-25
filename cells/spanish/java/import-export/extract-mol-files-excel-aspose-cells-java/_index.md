@@ -137,20 +137,20 @@ Ha aprendido a extraer archivos .mol incrustados de Excel con Aspose.Cells para 
 
 ## Sección de preguntas frecuentes (H2)
 
-1. **¿Puedo extraer archivos distintos a .mol usando Aspose.Cells?**
-   - Sí, puede extraer varios tipos de archivos incrustados como objetos OLE en libros de Excel.
+**¿Puedo extraer archivos distintos a .mol usando Aspose.Cells?**  
+Sí, puede extraer varios tipos de archivos incrustados como objetos OLE en libros de Excel.
 
-2. **¿Qué pasa si mi libro de trabajo contiene varias hojas con objetos incrustados?**
-   - El código itera a través de cada hoja y procesa todos los objetos OLE incrustados.
+**¿Qué pasa si mi libro de trabajo contiene varias hojas con objetos incrustados?**  
+El código itera a través de cada hoja y procesa todos los objetos OLE incrustados.
 
-3. **¿Cómo puedo manejar archivos grandes de manera eficiente?**
-   - Procese datos en fragmentos u optimice su entorno para una mejor gestión de la memoria.
+**¿Cómo puedo manejar archivos grandes de manera eficiente?**  
+Procese datos en fragmentos u optimice su entorno para una mejor gestión de la memoria.
 
-4. **¿Aspose.Cells es de uso gratuito?**
-   - Hay una prueba gratuita disponible, pero es posible que se requiera la compra de una licencia para continuar usándola más allá del período de prueba.
+**¿Aspose.Cells es de uso gratuito?**  
+Hay una prueba gratuita disponible, pero es posible que se requiera la compra de una licencia para continuar usándola más allá del período de prueba.
 
-5. **¿Puede este método integrarse con otros lenguajes de programación?**
-   - Sí, se puede lograr una funcionalidad similar utilizando Aspose.Cells en entornos .NET o C++.
+**¿Puede este método integrarse con otros lenguajes de programación?**  
+Sí, se puede lograr una funcionalidad similar utilizando Aspose.Cells en entornos .NET o C++.
 
 ## Recursos
 - **Documentación**: [Documentación de Java de Aspose.Cells](https://reference.aspose.com/cells/java/)

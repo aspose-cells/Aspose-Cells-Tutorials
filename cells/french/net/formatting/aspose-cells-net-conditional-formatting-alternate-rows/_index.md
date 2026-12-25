@@ -161,20 +161,20 @@ Expérimentez différents styles et conditions pour personnaliser davantage la p
 
 ## Section FAQ (H2)
 
-1. **Qu'est-ce qu'Aspose.Cells pour .NET ?**
-   - Une bibliothèque permettant de gérer des fichiers Excel par programmation, offrant une large gamme de fonctionnalités, notamment la mise en forme conditionnelle.
+**Qu'est-ce qu'Aspose.Cells pour .NET ?**  
+Une bibliothèque permettant de gérer des fichiers Excel par programmation, offrant une large gamme de fonctionnalités, notamment la mise en forme conditionnelle.
 
-2. **Comment installer Aspose.Cells ?**
-   - Utilisez le gestionnaire de packages NuGet ou .NET CLI comme décrit dans la section de configuration.
+**Comment installer Aspose.Cells ?**  
+Utilisez le gestionnaire de packages NuGet ou .NET CLI comme décrit dans la section de configuration.
 
-3. **Puis-je appliquer différents styles à des lignes alternées ?**
-   - Oui, personnalisez le `Style` objet avec diverses propriétés comme la couleur de police et le type de motif.
+**Puis-je appliquer différents styles à des lignes alternées ?**  
+Oui, personnalisez le `Style` objet avec diverses propriétés comme la couleur de police et le type de motif.
 
-4. **Quels sont les problèmes courants lors de l’application de la mise en forme conditionnelle ?**
-   - Des formules ou des chemins incorrects peuvent entraîner des erreurs ; assurez-vous que tous les paramètres sont correctement définis.
+**Quels sont les problèmes courants lors de l’application de la mise en forme conditionnelle ?**  
+Des formules ou des chemins incorrects peuvent entraîner des erreurs ; assurez-vous que tous les paramètres sont correctement définis.
 
-5. **Comment étendre cette fonctionnalité à des scénarios plus complexes ?**
-   - Explorez la documentation Aspose.Cells pour des fonctionnalités avancées telles que la validation des données, la création de graphiques et les tableaux croisés dynamiques.
+**Comment étendre cette fonctionnalité à des scénarios plus complexes ?**  
+Explorez la documentation Aspose.Cells pour des fonctionnalités avancées telles que la validation des données, la création de graphiques et les tableaux croisés dynamiques.
 
 ## Ressources
 - [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/)

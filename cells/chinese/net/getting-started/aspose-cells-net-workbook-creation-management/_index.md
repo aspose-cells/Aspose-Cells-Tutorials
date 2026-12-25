@@ -166,16 +166,20 @@ workbook.Save(outputDir + "/ScalingFactor_out.xls");
 
 ## 常见问题解答部分
 
-1. **什么是 Aspose.Cells？**
-   - 一个用于管理 Excel 文件的 .NET 库，无需安装 Microsoft Office。
-2. **如何在 Aspose.Cells 中处理大型数据集？**
-   - 利用库中提供的流和块处理功能。
-3. **我可以使用 Aspose.Cells 编辑现有的 Excel 工作簿吗？**
-   - 是的，您可以通过编程方式加载和修改现有工作簿的任何方面。
-4. **是否支持不同的 Excel 文件格式？**
-   - 当然！Aspose.Cells 支持多种格式，包括 `.xls`， `.xlsx`等等。
-5. **在哪里可以找到有关 Aspose.Cells 的高级文档？**
-   - 提供详细的 API 参考和指南 [这里](https://reference。aspose.com/cells/net/).
+**什么是 Aspose.Cells？**  
+一个用于管理 Excel 文件的 .NET 库，无需安装 Microsoft Office。
+
+**如何在 Aspose.Cells 中处理大型数据集？**  
+利用库中提供的流和块处理功能。
+
+**我可以使用 Aspose.Cells 编辑现有的 Excel 工作簿吗？**  
+是的，您可以通过编程方式加载和修改现有工作簿的任何方面。
+
+**是否支持不同的 Excel 文件格式？**  
+当然！Aspose.Cells 支持多种格式，包括 `.xls`， `.xlsx`等等。
+
+**在哪里可以找到有关 Aspose.Cells 的高级文档？**  
+提供详细的 API 参考和指南 [这里](https://reference。aspose.com/cells/net/).
 
 ## 资源
 - **文档**：详细信息请参阅 [Aspose.Cells文档](https://reference。aspose.com/cells/net/).

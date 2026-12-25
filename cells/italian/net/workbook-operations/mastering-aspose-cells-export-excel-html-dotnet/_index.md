@@ -187,16 +187,20 @@ Come passo successivo, esplorate ulteriori funzionalità come l'esportazione in 
 
 ## Sezione FAQ
 
-1. **Quali sono i requisiti di sistema per utilizzare Aspose.Cells?**
-   - .NET Framework 4.0+ o .NET Core/5+/6+.
-2. **Posso esportare grafici da fogli Excel in HTML con Aspose.Cells?**
-   - Sì, i grafici sono supportati nelle esportazioni HTML.
-3. **Come posso risolvere i problemi di licenza con Aspose.Cells?**
-   - Assicurarsi che il percorso sia corretto e accessibile; controllare eventuali errori di battitura o di autorizzazione.
-4. **Cosa devo fare se l'esportazione non riesce a causa dei limiti di dimensione del file?**
-   - Prima di esportare, si consiglia di suddividere i file di grandi dimensioni in segmenti più piccoli.
-5. **Come posso mantenere gli stili durante l'esportazione HTML?**
-   - Utilizzo `HtmlSaveOptions` per personalizzare le impostazioni di conservazione dello stile.
+**Quali sono i requisiti di sistema per utilizzare Aspose.Cells?**  
+.NET Framework 4.0+ o .NET Core/5+/6+.
+
+**Posso esportare grafici da fogli Excel in HTML con Aspose.Cells?**  
+Sì, i grafici sono supportati nelle esportazioni HTML.
+
+**Come posso risolvere i problemi di licenza con Aspose.Cells?**  
+Assicurarsi che il percorso sia corretto e accessibile; controllare eventuali errori di battitura o di autorizzazione.
+
+**Cosa devo fare se l'esportazione non riesce a causa dei limiti di dimensione del file?**  
+Prima di esportare, si consiglia di suddividere i file di grandi dimensioni in segmenti più piccoli.
+
+**Come posso mantenere gli stili durante l'esportazione HTML?**  
+Utilizzo `HtmlSaveOptions` per personalizzare le impostazioni di conservazione dello stile.
 
 ## Risorse
 - [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/net/)

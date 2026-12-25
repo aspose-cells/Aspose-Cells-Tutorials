@@ -163,16 +163,21 @@ Seguindo este guia, você aprendeu a desbloquear colunas, bloquear linhas e prot
 Para explorar ainda mais os recursos do Aspose.Cells, considere explorar funcionalidades mais avançadas, como criação de gráficos ou conversões de PDF. Implemente essas soluções em seus projetos hoje mesmo!
 
 ## Seção de perguntas frequentes
-1. **Como desbloqueio uma coluna específica em vez de todas?**
-   - Ajuste a condição do loop para atingir colunas específicas por seus índices.
-2. **Posso aplicar formatação condicional ao desbloquear células?**
-   - Sim, use as opções de estilo avançadas do Aspose.Cells juntamente com o desbloqueio de células.
-3. **Quais são as diferenças entre `ProtectionType` configurações?**
-   - Cada tipo restringe ações diferentes (por exemplo, editar conteúdo vs. inserir linhas).
-4. **Como posso otimizar o uso de memória com pastas de trabalho grandes?**
-   - Implemente técnicas de carregamento lento e descarte objetos quando não estiverem em uso.
-5. **Existe uma maneira de aplicar proteção sem alterar os estilos de células?**
-   - Use o `Protect` método diretamente em objetos de planilha, ignorando alterações de estilo.
+
+**Como desbloqueio uma coluna específica em vez de todas?**  
+Ajuste a condição do loop para atingir colunas específicas por seus índices.
+
+**Posso aplicar formatação condicional ao desbloquear células?**  
+Sim, use as opções de estilo avançadas do Aspose.Cells juntamente com o desbloqueio de células.
+
+**Quais são as diferenças entre `ProtectionType` configurações?**  
+Cada tipo restringe ações diferentes (por exemplo, editar conteúdo vs. inserir linhas).
+
+**Como posso otimizar o uso de memória com pastas de trabalho grandes?**  
+Implemente técnicas de carregamento lento e descarte objetos quando não estiverem em uso.
+
+**Existe uma maneira de aplicar proteção sem alterar os estilos de células?**  
+Use o `Protect` método diretamente em objetos de planilha, ignorando alterações de estilo.
 
 ## Recursos
 Para leitura adicional e recursos:

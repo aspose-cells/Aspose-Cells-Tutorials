@@ -145,20 +145,20 @@ Artık Aspose.Cells .NET kullanarak Excel'de adlandırılmış aralıklar oluşt
 
 ## SSS Bölümü
 
-1. **Adlandırılmış aralık nedir?**
-   Adlandırılmış aralık, Excel sayfasındaki belirli bir hücre kümesine açıklayıcı bir ad atamanıza olanak tanır ve böylece veri referanslarını basitleştirir.
+**Adlandırılmış aralık nedir?**  
+Adlandırılmış aralık, Excel sayfasındaki belirli bir hücre kümesine açıklayıcı bir ad atamanıza olanak tanır ve böylece veri referanslarını basitleştirir.
 
-2. **Aspose.Cells .NET kullanarak bir aralığa birden fazla stil nasıl uygularım?**
-   Ayrı oluştur `Style` her stil niteliği için nesneler ve bunları sırayla kullanarak uygulayın `SetStyle` yöntem.
+**Aspose.Cells .NET kullanarak bir aralığa birden fazla stil nasıl uygularım?**  
+Ayrı oluştur `Style` her stil niteliği için nesneler ve bunları sırayla kullanarak uygulayın `SetStyle` yöntem.
 
-3. **Aynı çalışma kitabındaki farklı çalışma sayfalarında adlandırılmış aralıkları kullanabilir miyim?**
-   Evet, adlandırılmış aralıklar aynı çalışma kitabındaki herhangi bir çalışma sayfasında tanımlanabilir ve bu sayede sayfalar arası referanslar iyileştirilebilir.
+**Aynı çalışma kitabındaki farklı çalışma sayfalarında adlandırılmış aralıkları kullanabilir miyim?**  
+Evet, adlandırılmış aralıklar aynı çalışma kitabındaki herhangi bir çalışma sayfasında tanımlanabilir ve bu sayede sayfalar arası referanslar iyileştirilebilir.
 
-4. **Aspose.Cells .NET ile aralıkları şekillendirirken karşılaşılan yaygın sorunlar nelerdir?**
-   Yaygın sorunlar arasında, işlemlerden önce bir lisansın uygulanmasının unutulması veya yanlış özellik adları nedeniyle stil niteliklerinin yanlış ayarlanması yer alır.
+**Aspose.Cells .NET ile aralıkları şekillendirirken karşılaşılan yaygın sorunlar nelerdir?**  
+Yaygın sorunlar arasında, işlemlerden önce bir lisansın uygulanmasının unutulması veya yanlış özellik adları nedeniyle stil niteliklerinin yanlış ayarlanması yer alır.
 
-5. **Aspose.Cells for .NET'i kullandıktan sonra Excel dosyalarımın optimize edilmiş kalmasını nasıl sağlayabilirim?**
-   Kullanılmayan adlandırılmış aralıkları ve stilleri düzenli olarak temizleyin ve verimlilik için toplu güncellemeleri kullanmayı düşünün.
+**Aspose.Cells for .NET'i kullandıktan sonra Excel dosyalarımın optimize edilmiş kalmasını nasıl sağlayabilirim?**  
+Kullanılmayan adlandırılmış aralıkları ve stilleri düzenli olarak temizleyin ve verimlilik için toplu güncellemeleri kullanmayı düşünün.
 
 ## Kaynaklar
 

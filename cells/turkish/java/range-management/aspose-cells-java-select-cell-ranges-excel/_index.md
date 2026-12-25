@@ -122,16 +122,22 @@ Java bellek yönetimi en iyi uygulamalarına bağlı kalmak, Aspose.Cells'i kull
 Bu eğitimde, bir Excel çalışma sayfasında belirli hücre aralıklarını seçmek için Java için Aspose.Cells'i nasıl kullanacağınızı öğrendiniz. Bu adımları izleyerek, elektronik tablo görevlerini otomatikleştirebilir ve bunları daha büyük sistemlere etkili bir şekilde entegre edebilirsiniz.
 Daha fazla araştırma için farklı veri türlerini işlemeyi veya çözümünüzü diğer uygulamalarla entegre etmeyi deneyin. Sorularınız varsa, aşağıda sağlanan kaynakları inceleyin.
 ## SSS Bölümü
-1. **Eclipse'de Java için Aspose.Cells'i nasıl yüklerim?**
-   - Maven bağımlılığını ekleyin `pom.xml`, gerisini Eclipse halledecektir.
-2. **Ne anlama geliyor? `selectRange` yöntem ne?**
-   - Belirli bir hücre aralığını seçerek, işlem veya biçimlendirme yapılmasına olanak sağlar.
-3. **Lisans satın almadan Aspose.Cells'i kullanabilir miyim?**
-   - Evet, ancak sınırlamalarla. Genişletilmiş özellikler için geçici bir lisans edinmeyi düşünün.
-4. **Büyük Excel dosyalarıyla çalışırken performansı nasıl optimize edebilirim?**
-   - Yalnızca gerekli çalışma sayfalarını yükleyin ve aralık tabanlı işlemleri en aza indirin.
-5. **Aspose.Cells hakkında daha detaylı dokümantasyonu nerede bulabilirim?**
-   - Ziyaret edin [Aspose.Cells Java Belgeleri](https://reference.aspose.com/cells/java/) Kapsamlı rehberler için.
+
+**Eclipse'de Java için Aspose.Cells'i nasıl yüklerim?**  
+Maven bağımlılığını ekleyin `pom.xml`, gerisini Eclipse halledecektir.
+
+**Ne anlama geliyor? `selectRange` yöntem ne?**  
+Belirli bir hücre aralığını seçerek, işlem veya biçimlendirme yapılmasına olanak sağlar.
+
+**Lisans satın almadan Aspose.Cells'i kullanabilir miyim?**  
+Evet, ancak sınırlamalarla. Genişletilmiş özellikler için geçici bir lisans edinmeyi düşünün.
+
+**Büyük Excel dosyalarıyla çalışırken performansı nasıl optimize edebilirim?**  
+Yalnızca gerekli çalışma sayfalarını yükleyin ve aralık tabanlı işlemleri en aza indirin.
+
+**Aspose.Cells hakkında daha detaylı dokümantasyonu nerede bulabilirim?**  
+Ziyaret edin [Aspose.Cells Java Belgeleri](https://reference.aspose.com/cells/java/) Kapsamlı rehberler için.
+
 ## Kaynaklar
 - **Belgeler:** [Aspose.Cells Java Referansı](https://reference.aspose.com/cells/java/)
 - **İndirmek:** [Son Sürümler](https://releases.aspose.com/cells/java/)

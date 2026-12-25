@@ -144,20 +144,21 @@ Anda kini telah mempelajari cara membuat dan menyimpan tabel pivot dalam file OD
 Langkah selanjutnya? Cobalah mengintegrasikan Aspose.Cells dengan sistem lain atau menjelajahi fungsi tambahan dalam pustaka. Selamat membuat kode!
 
 ## GYIK szekció (H2)
-1. **Bagaimana cara mengintegrasikan Aspose.Cells dengan aplikasi web?**
-   - Gunakan Aspose.Cells dalam kode sisi server untuk menghasilkan tabel pivot, lalu sajikan sebagai file ODS.
 
-2. **Bisakah saya memodifikasi tabel pivot yang ada menggunakan Aspose.Cells?**
-   - Ya, akses dan edit tabel pivot yang ada dengan merujuknya melalui PivotTableCollection.
+**Bagaimana cara mengintegrasikan Aspose.Cells dengan aplikasi web?**  
+Gunakan Aspose.Cells dalam kode sisi server untuk menghasilkan tabel pivot, lalu sajikan sebagai file ODS.
 
-3. **Apa saja masalah umum saat menyimpan file ODS?**
-   - Pastikan jalur keluaran Anda benar dan dapat diakses; periksa ruang disk yang cukup.
+**Bisakah saya memodifikasi tabel pivot yang ada menggunakan Aspose.Cells?**  
+Ya, akses dan edit tabel pivot yang ada dengan merujuknya melalui PivotTableCollection.
 
-4. **Apakah mungkin untuk menerapkan gaya atau pemformatan di Aspose.Cells?**
-   - Tentu saja, Anda dapat menyesuaikan gaya sel, font, batas, dan banyak lagi.
+**Apa saja masalah umum saat menyimpan file ODS?**  
+Pastikan jalur keluaran Anda benar dan dapat diakses; periksa ruang disk yang cukup.
 
-5. **Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells segítségével?**
-   - Optimalkan kinerja dengan memproses data dalam potongan-potongan dan memanfaatkan praktik manajemen memori yang efisien.
+**Apakah mungkin untuk menerapkan gaya atau pemformatan di Aspose.Cells?**  
+Tentu saja, Anda dapat menyesuaikan gaya sel, font, batas, dan banyak lagi.
+
+**Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells segítségével?**  
+Optimalkan kinerja dengan memproses data dalam potongan-potongan dan memanfaatkan praktik manajemen memori yang efisien.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

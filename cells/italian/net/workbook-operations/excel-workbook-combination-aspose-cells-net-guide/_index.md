@@ -139,16 +139,21 @@ Seguendo questa guida, hai imparato a definire, aprire, combinare e salvare più
 Per migliorare ulteriormente le tue competenze, esplora altre funzionalità di Aspose.Cells o integralo con altre librerie per ottenere soluzioni complete. 
 
 ## Sezione FAQ
-1. **Qual è l'utilizzo principale di Aspose.Cells per .NET?**
-   - Viene utilizzato per gestire e manipolare a livello di programmazione i file Excel all'interno delle applicazioni .NET.
-2. **Posso combinare più di due cartelle di lavoro contemporaneamente?**
-   - Sì, puoi scorrere più volte `Workbook` oggetti e combinarli in sequenza.
-3. **Cosa succede se il percorso del file di output non esiste?**
-   - Assicurarsi che la directory esista prima di salvarla o crearla a livello di programmazione utilizzando `Directory.CreateDirectory(outputDir);`.
-4. **Come gestisco le eccezioni durante le operazioni sulla cartella di lavoro?**
-   - Implementare blocchi try-catch attorno a sezioni di codice critiche per gestire in modo efficiente i potenziali errori.
-5. **Ci sono considerazioni da fare sulla gestione della memoria quando si lavora con cartelle di lavoro di grandi dimensioni?**
-   - Sì, smaltire tempestivamente gli oggetti e, se necessario, valutare la possibilità di elaborarli in lotti più piccoli.
+
+**Qual è l'utilizzo principale di Aspose.Cells per .NET?**  
+Viene utilizzato per gestire e manipolare a livello di programmazione i file Excel all'interno delle applicazioni .NET.
+
+**Posso combinare più di due cartelle di lavoro contemporaneamente?**  
+Sì, puoi scorrere più volte `Workbook` oggetti e combinarli in sequenza.
+
+**Cosa succede se il percorso del file di output non esiste?**  
+Assicurarsi che la directory esista prima di salvarla o crearla a livello di programmazione utilizzando `Directory.CreateDirectory(outputDir);`.
+
+**Come gestisco le eccezioni durante le operazioni sulla cartella di lavoro?**  
+Implementare blocchi try-catch attorno a sezioni di codice critiche per gestire in modo efficiente i potenziali errori.
+
+**Ci sono considerazioni da fare sulla gestione della memoria quando si lavora con cartelle di lavoro di grandi dimensioni?**  
+Sì, smaltire tempestivamente gli oggetti e, se necessario, valutare la possibilità di elaborarli in lotti più piccoli.
 
 ## Risorse
 - [Documentazione di Aspose.Cells per .NET](https://reference.aspose.com/cells/net/)

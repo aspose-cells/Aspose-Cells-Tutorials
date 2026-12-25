@@ -197,20 +197,20 @@ Experiment with additional chart styles and explore other features of Aspose.Cel
 
 ## FAQ Section
 
-1. **How do I install Aspose.Cells for .NET?**
-   - Use the NuGet Package Manager or .NET CLI as described in the setup section.
+**How do I install Aspose.Cells for .NET?**  
+Use the NuGet Package Manager or .NET CLI as described in the setup section.
 
-2. **Can I export charts to formats other than images and PDF?**
-   - Yes, you can explore additional exporting options available within Aspose.Cells documentation.
+**Can I export charts to formats other than images and PDF?**  
+Yes, you can explore additional exporting options available within Aspose.Cells documentation.
 
-3. **What chart types are supported by Aspose.Cells?**
-   - Aspose.Cells supports a wide range of chart types, from basic column charts to complex 3D visualizations.
+**What chart types are supported by Aspose.Cells?**  
+Aspose.Cells supports a wide range of chart types, from basic column charts to complex 3D visualizations.
 
-4. **Is it possible to customize the appearance of charts?**
-   - Absolutely! Aspose.Cells provides extensive customization options for chart styles and formats.
+**Is it possible to customize the appearance of charts?**  
+Absolutely! Aspose.Cells provides extensive customization options for chart styles and formats.
 
-5. **How do I troubleshoot rendering issues with charts?**
-   - Ensure your data is correctly formatted and check image rendering settings for quality adjustments.
+**How do I troubleshoot rendering issues with charts?**  
+Ensure your data is correctly formatted and check image rendering settings for quality adjustments.
 
 ## Resources
 

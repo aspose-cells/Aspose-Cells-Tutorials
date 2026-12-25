@@ -126,16 +126,21 @@ workbook.save(outputPath, SaveFormat.XLSX);
 Aspose.Cells가 제공하는 기능을 계속 탐색하려면 다양한 기능과 구성을 실험해 보세요.
 
 ## FAQ 섹션
-1. **Aspose.Cells가 처리할 수 있는 최대 숫자 크기는 얼마입니까?**
-   - Aspose.Cells는 기본적으로 Java의 범위 내에 있는 매우 큰 숫자를 처리합니다. `BigDecimal` 제한.
-2. **다양한 시스템 간의 호환성을 어떻게 보장할 수 있나요?**
-   - 크로스 플랫폼 기능과 업데이트를 활용하려면 항상 최신 버전의 Aspose.Cells를 사용하세요.
-3. **복잡한 구조를 가진 HTML을 변환할 수 있나요?**
-   - 예, Aspose.Cells는 다양한 HTML 구조를 지원하지만 다음을 확인하십시오. `HtmlLoadOptions` 적절하게 구성되었습니다.
-4. **대용량 파일을 처리하는 동안 메모리 문제가 발생하면 어떻게 해야 하나요?**
-   - Java의 힙 크기 설정을 조정하거나 스트리밍 옵션을 사용하여 더 작은 청크로 데이터를 처리합니다.
-5. **Excel과 HTML 외에 다른 파일 형식도 지원되나요?**
-   - 네, Aspose.Cells는 CSV, PDF 등 다양한 파일 형식을 지원합니다.
+
+**Aspose.Cells가 처리할 수 있는 최대 숫자 크기는 얼마입니까?**  
+Aspose.Cells는 기본적으로 Java의 범위 내에 있는 매우 큰 숫자를 처리합니다. `BigDecimal` 제한.
+
+**다양한 시스템 간의 호환성을 어떻게 보장할 수 있나요?**  
+크로스 플랫폼 기능과 업데이트를 활용하려면 항상 최신 버전의 Aspose.Cells를 사용하세요.
+
+**복잡한 구조를 가진 HTML을 변환할 수 있나요?**  
+예, Aspose.Cells는 다양한 HTML 구조를 지원하지만 다음을 확인하십시오. `HtmlLoadOptions` 적절하게 구성되었습니다.
+
+**대용량 파일을 처리하는 동안 메모리 문제가 발생하면 어떻게 해야 하나요?**  
+Java의 힙 크기 설정을 조정하거나 스트리밍 옵션을 사용하여 더 작은 청크로 데이터를 처리합니다.
+
+**Excel과 HTML 외에 다른 파일 형식도 지원되나요?**  
+네, Aspose.Cells는 CSV, PDF 등 다양한 파일 형식을 지원합니다.
 
 ## 자원
 - **선적 서류 비치**: [Aspose.Cells Java 참조](https://reference.aspose.com/cells/java/)

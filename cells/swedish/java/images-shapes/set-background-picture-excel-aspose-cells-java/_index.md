@@ -136,16 +136,21 @@ I den här handledningen har vi utforskat hur man ställer in en bakgrundsbild f
 **Nästa steg**Utforska ytterligare anpassningsalternativ med Aspose.Cells eller försök att integrera den här funktionen i dina befintliga projekt.
 
 ## FAQ-sektion
-1. **Hur använder jag Aspose.Cells för stora Excel-filer?**
-   - Optimera minnesanvändningen genom att använda `Workbook` objekt effektivt och minimera bildstorlekar.
-2. **Kan jag ställa in en bakgrundsbild på flera kalkylblad samtidigt?**
-   - Ja, iterera igenom kalkylbladssamlingen och använd bilder efter behov.
-3. **Vilka format stöds för bakgrundsbilder?**
-   - Vanliga bildformat som PNG, JPEG och BMP stöds.
-4. **Hur felsöker jag fel i Aspose.Cells Java?**
-   - Kontrollera loggarna och se till att din miljö uppfyller alla installationskrav.
-5. **Finns det en gräns för storleken på Excel-filen när man använder Aspose.Cells?**
-   - Även om prestandan kan försämras med mycket stora filer finns det ingen hård gräns; optimera för bättre resultat.
+
+**Hur använder jag Aspose.Cells för stora Excel-filer?**  
+Optimera minnesanvändningen genom att använda `Workbook` objekt effektivt och minimera bildstorlekar.
+
+**Kan jag ställa in en bakgrundsbild på flera kalkylblad samtidigt?**  
+Ja, iterera igenom kalkylbladssamlingen och använd bilder efter behov.
+
+**Vilka format stöds för bakgrundsbilder?**  
+Vanliga bildformat som PNG, JPEG och BMP stöds.
+
+**Hur felsöker jag fel i Aspose.Cells Java?**  
+Kontrollera loggarna och se till att din miljö uppfyller alla installationskrav.
+
+**Finns det en gräns för storleken på Excel-filen när man använder Aspose.Cells?**  
+Även om prestandan kan försämras med mycket stora filer finns det ingen hård gräns; optimera för bättre resultat.
 
 ## Resurser
 - [Aspose.Cells Java-dokumentation](https://reference.aspose.com/cells/java/)

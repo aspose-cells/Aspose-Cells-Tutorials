@@ -187,23 +187,6 @@ In diesem Tutorial haben Sie gelernt, wie man **java merge excel cells** zum **c
 - Probieren Sie verschiedene Zellbereiche aus und beobachten Sie, wie sich das Layout ändert.  
 - Durchsuchen Sie die [Aspose‑Dokumentation](https://reference.aspose.com/cells/java/) für weitere erweiterte Funktionen wie bedingte Formatierung und Formeleinfügung.
 
-## FAQ‑Abschnitt
-
-1. **Kann ich nicht zusammenhängende Zellen mit Aspose.Cells zusammenführen?**  
-   - Nein, es können nur zusammenhängende Zellbereiche zusammengeführt werden.
-
-2. **Wie gehe ich mit Ausnahmen beim Zusammenführen oder Aufteilen um?**  
-   - Verwenden Sie try‑catch‑Blöcke, um potenzielle Fehler zu verwalten und die Dateiintegrität sicherzustellen.
-
-3. **Ist es möglich, den Zusammenführungs‑Vorgang ohne Speichern der Datei rückgängig zu machen?**  
-   - Änderungen erfolgen sofort im Speicher, müssen jedoch gespeichert werden, um sie in der Excel‑Datei zu erhalten.
-
-4. **Was tun, wenn ich Leistungsprobleme bei großen Dateien habe?**  
-   - Erwägen Sie die Verwendung von Streams oder ein Update Ihrer Aspose.Cells‑Version für verbesserte Effizienz.
-
-5. **Wo finde ich weitere Ressourcen zu den Funktionen von Aspose.Cells?**  
-   - Besuchen Sie die [Aspose‑Dokumentation](https://reference.aspose.com/cells/java/) und erkunden Sie die Community‑Foren für Unterstützung.
-
 ## Häufig gestellte Fragen
 
 **F: Unterstützt Aspose.Cells das Zusammenführen von Zellen in passwortgeschützten Arbeitsmappen?**  
@@ -220,6 +203,21 @@ A: Verwenden Sie die Methode `isMerged()` eines `Cell`‑Objekts, um zu prüfen,
 
 **F: Wie stelle ich die Ausrichtung des Textes in einem merged header ein?**  
 A: Nach dem Zusammenführen rufen Sie die obere linke Zelle ab und ändern deren `Style`‑Eigenschaft (z. B. `setHorizontalAlignment(HorizontalAlignmentType.CENTER)`).
+
+**F: Kann ich nicht zusammenhängende Zellen mit Aspose.Cells zusammenführen?**  
+A: Nein, es können nur zusammenhängende Zellbereiche zusammengeführt werden.
+
+**F: Wie gehe ich mit Ausnahmen beim Zusammenführen oder Aufteilen um?**  
+A: Verwenden Sie try‑catch‑Blöcke, um potenzielle Fehler zu verwalten und die Dateiintegrität sicherzustellen.
+
+**F: Ist es möglich, den Zusammenführungs‑Vorgang ohne Speichern der Datei rückgängig zu machen?**  
+A: Änderungen erfolgen sofort im Speicher, müssen jedoch gespeichert werden, um sie in der Excel‑Datei zu erhalten.
+
+**F: Was tun, wenn ich Leistungsprobleme bei großen Dateien habe?**  
+A: Erwägen Sie die Verwendung von Streams oder ein Update Ihrer Aspose.Cells‑Version für verbesserte Effizienz.
+
+**F: Wo finde ich weitere Ressourcen zu den Funktionen von Aspose.Cells?**  
+A: Besuchen Sie die [Aspose‑Dokumentation](https://reference.aspose.com/cells/java/) und erkunden Sie die Community‑Foren für Unterstützung.
 
 ## Ressourcen
 - **Dokumentation:** Detaillierte Anleitungen finden Sie unter [Aspose‑Dokumentation](https://reference.aspose.com/cells/java/).  

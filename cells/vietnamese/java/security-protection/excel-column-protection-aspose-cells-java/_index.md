@@ -196,20 +196,20 @@ Bằng cách thành thạo Aspose.Cells for Java, bạn đã học được các
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi có thể mở khóa tối đa bao nhiêu cột?**
-   - Bạn có thể mở khóa tối đa 256 cột bằng cách sử dụng vòng lặp từ 0 đến 255.
+**Tôi có thể mở khóa tối đa bao nhiêu cột?**  
+Bạn có thể mở khóa tối đa 256 cột bằng cách sử dụng vòng lặp từ 0 đến 255.
 
-2. **Làm thế nào để áp dụng kiểu cho nhiều trang tính cùng một lúc?**
-   - Lặp lại từng trang tính trong sổ làm việc của bạn và áp dụng từng kiểu mong muốn.
+**Làm thế nào để áp dụng kiểu cho nhiều trang tính cùng một lúc?**  
+Lặp lại từng trang tính trong sổ làm việc của bạn và áp dụng từng kiểu mong muốn.
 
-3. **Aspose.Cells có thể bảo vệ cả hàng và cột cùng lúc không?**
-   - Có, bạn có thể thiết lập chế độ bảo vệ trên cả hai chiều bằng các phương pháp phù hợp cho hàng và cột.
+**Aspose.Cells có thể bảo vệ cả hàng và cột cùng lúc không?**  
+Có, bạn có thể thiết lập chế độ bảo vệ trên cả hai chiều bằng các phương pháp phù hợp cho hàng và cột.
 
-4. **Một số sai lầm thường gặp khi bảo vệ bảng tính là gì?**
-   - Đảm bảo rằng tính năng bảo vệ bằng mật khẩu không bị vô hiệu hóa nếu bạn muốn hạn chế quyền truy cập hơn nữa.
+**Một số sai lầm thường gặp khi bảo vệ bảng tính là gì?**  
+Đảm bảo rằng tính năng bảo vệ bằng mật khẩu không bị vô hiệu hóa nếu bạn muốn hạn chế quyền truy cập hơn nữa.
 
-5. **Aspose.Cells xử lý các tệp Excel lớn trong ứng dụng Java như thế nào?**
-   - Nó quản lý bộ nhớ hiệu quả, nhưng hãy cân nhắc tối ưu hóa mã của bạn để giảm thời gian xử lý trên các tập dữ liệu rất lớn.
+**Aspose.Cells xử lý các tệp Excel lớn trong ứng dụng Java như thế nào?**  
+Nó quản lý bộ nhớ hiệu quả, nhưng hãy cân nhắc tối ưu hóa mã của bạn để giảm thời gian xử lý trên các tập dữ liệu rất lớn.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/java/)

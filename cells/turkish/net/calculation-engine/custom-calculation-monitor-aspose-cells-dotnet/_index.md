@@ -154,20 +154,20 @@ Bu kılavuzu takip ederek artık Aspose.Cells for .NET ile özel bir hesaplama i
 
 ## SSS Bölümü
 
-1. **Hesaplama Monitörü Nedir?**
-   - Excel formüllerinin ne zaman yeniden hesaplanacağını kontrol etmeye yarayan ve belirli hücreler veya sayfalar için iyileştirmeler sağlayan bir araç.
+**Hesaplama Monitörü Nedir?**  
+Excel formüllerinin ne zaman yeniden hesaplanacağını kontrol etmeye yarayan ve belirli hücreler veya sayfalar için iyileştirmeler sağlayan bir araç.
 
-2. **Birden fazla hücre kesintisini nasıl yönetebilirim?**
-   - Uzatmak `if` durum `BeforeCalculate` mantıksal operatörler gibi ek hücreleri eşleştirmek için `||`.
+**Birden fazla hücre kesintisini nasıl yönetebilirim?**  
+Uzatmak `if` durum `BeforeCalculate` mantıksal operatörler gibi ek hücreleri eşleştirmek için `||`.
 
-3. **Aspose.Cells büyük çalışma kitaplarını verimli bir şekilde yönetebilir mi?**
-   - Evet, doğru bellek yönetimi ve optimizasyon teknikleriyle.
+**Aspose.Cells büyük çalışma kitaplarını verimli bir şekilde yönetebilir mi?**  
+Evet, doğru bellek yönetimi ve optimizasyon teknikleriyle.
 
-4. **Aspose.Cells kullanımına dair daha fazla örneği nerede bulabilirim?**
-   - The [Aspose Belgeleri](https://reference.aspose.com/cells/net/) kapsamlı kılavuzlar ve kod örnekleri sağlar.
+**Aspose.Cells kullanımına dair daha fazla örneği nerede bulabilirim?**  
+The [Aspose Belgeleri](https://reference.aspose.com/cells/net/) kapsamlı kılavuzlar ve kod örnekleri sağlar.
 
-5. **Lisansım doğru ayarlanmamışsa ne olur?**
-   - Lisans dosyanızın projenizde doğru şekilde referanslandığından emin olun veya test için geçici bir lisans talep edin.
+**Lisansım doğru ayarlanmamışsa ne olur?**  
+Lisans dosyanızın projenizde doğru şekilde referanslandığından emin olun veya test için geçici bir lisans talep edin.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Cells .NET Belgeleri](https://reference.aspose.com/cells/net/)

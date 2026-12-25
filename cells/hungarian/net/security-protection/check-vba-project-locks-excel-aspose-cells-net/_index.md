@@ -125,16 +125,21 @@ Ezután érdemes lehet megfontolni az Aspose.Cells által kínált további funk
 **Cselekvésre ösztönzés**: Alkalmazd ezeket a lépéseket még ma a környezetedben!
 
 ## GYIK szekció
-1. **Mit jelent a „megtekintésre zárolva”?**
-   - Ez azt jelenti, hogy a VBA-projekt jelszó nélkül nem tekinthető meg.
-2. **Hogyan tudom feloldani egy VBA projekt zárolását, ha szükséges?**
-   - feloldáshoz rendelkeznie kell a megfelelő engedélyekkel és esetleg a jelszóval is.
-3. **Az Aspose.Cells hatékonyan tudja kezelni a nagy Excel fájlokat?**
-   - Igen, megfelelő memóriakezelési technikákkal jól kezeli őket.
-4. **Ez a funkció az Aspose.Cells for .NET összes verziójában elérhető?**
-   - Igen, de győződjön meg arról, hogy olyan verziót használ, amely támogatja a VBA projekteket (ellenőrizze a dokumentációt).
-5. **Mit tegyek, ha a fájlom kivételt dob?**
-   - Győződjön meg arról, hogy a fájl megfelelően van formázva, és tartalmaz egy VBA-projektet.
+
+**Mit jelent a „megtekintésre zárolva”?**  
+Ez azt jelenti, hogy a VBA-projekt jelszó nélkül nem tekinthető meg.
+
+**Hogyan tudom feloldani egy VBA projekt zárolását, ha szükséges?**  
+feloldáshoz rendelkeznie kell a megfelelő engedélyekkel és esetleg a jelszóval is.
+
+**Az Aspose.Cells hatékonyan tudja kezelni a nagy Excel fájlokat?**  
+Igen, megfelelő memóriakezelési technikákkal jól kezeli őket.
+
+**Ez a funkció az Aspose.Cells for .NET összes verziójában elérhető?**  
+Igen, de győződjön meg arról, hogy olyan verziót használ, amely támogatja a VBA projekteket (ellenőrizze a dokumentációt).
+
+**Mit tegyek, ha a fájlom kivételt dob?**  
+Győződjön meg arról, hogy a fájl megfelelően van formázva, és tartalmaz egy VBA-projektet.
 
 ## Erőforrás
 Részletesebb információkért:

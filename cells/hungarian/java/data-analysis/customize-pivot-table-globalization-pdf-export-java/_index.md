@@ -158,20 +158,20 @@ Készen állsz a megoldások megvalósítására? Kezdj egy egyszerű projekt ki
 
 ## GYIK szekció
 
-1. **Használhatom az Aspose.Cells-t Java nélkül?**
-   - Nem, ez az útmutató kifejezetten az Aspose.Cells for Java használatával készült Java implementációkra vonatkozik.
+**Használhatom az Aspose.Cells-t Java nélkül?**  
+Nem, ez az útmutató kifejezetten az Aspose.Cells for Java használatával készült Java implementációkra vonatkozik.
 
-2. **Hogyan frissíthetem az Aspose.Cells könyvtár verzióját Mavenben?**
-   - Frissítse a `<version>` címke a `pom.xml` a kívánt verziószámú fájlt.
+**Hogyan frissíthetem az Aspose.Cells könyvtár verzióját Mavenben?**  
+Frissítse a `<version>` címke a `pom.xml` a kívánt verziószámú fájlt.
 
-3. **Milyen gyakori problémák merülhetnek fel PDF-ek exportálásakor?**
-   - Mentés előtt győződjön meg arról, hogy az összes adat kiszámításra került, és ellenőrizze, hogy az összes beállítás megfelel-e az exportálási igényeinek.
+**Milyen gyakori problémák merülhetnek fel PDF-ek exportálásakor?**  
+Mentés előtt győződjön meg arról, hogy az összes adat kiszámításra került, és ellenőrizze, hogy az összes beállítás megfelel-e az exportálási igényeinek.
 
-4. **Van-e korlátozás arra vonatkozóan, hogy munkafüzetenként hány pivottáblát szabhatok testre?**
-   - Nincsenek jelentős korlátozások, de az optimális teljesítmény érdekében hatékonyan kell kezelni az erőforrásokat.
+**Van-e korlátozás arra vonatkozóan, hogy munkafüzetenként hány pivottáblát szabhatok testre?**  
+Nincsenek jelentős korlátozások, de az optimális teljesítmény érdekében hatékonyan kell kezelni az erőforrásokat.
 
-5. **Hogyan javíthatom ki a címke testreszabási hibáit?**
-   - Ellenőrizd a metódusok felülírásait a `GlobalizationSettings` kiterjesztést, és győződjön meg arról, hogy megfelelnek az Aspose.Cells várt formátumának.
+**Hogyan javíthatom ki a címke testreszabási hibáit?**  
+Ellenőrizd a metódusok felülírásait a `GlobalizationSettings` kiterjesztést, és győződjön meg arról, hogy megfelelnek az Aspose.Cells várt formátumának.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

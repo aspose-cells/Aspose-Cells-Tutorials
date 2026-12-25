@@ -172,20 +172,21 @@ Vous maîtrisez désormais la validation dynamique des données de listes avec A
 Prêt à implémenter votre solution ? Consultez la documentation [ici](https://reference.aspose.com/cells/net/) pour plus de détails et commencez à explorer les capacités d'Aspose.Cells dès aujourd'hui !
 
 ## Section FAQ
-1. **Comment mettre à jour une plage nommée de manière dynamique ?**
-   - Utiliser `worksheet.Cells.RemoveRange()` pour effacer les noms existants avant de les redéfinir.
 
-2. **Puis-je appliquer la validation de liste sur plusieurs feuilles de calcul ?**
-   - Oui, répétez le processus pour chaque feuille de calcul pour laquelle vous avez besoin d’une validation.
+**Comment mettre à jour une plage nommée de manière dynamique ?**  
+Utiliser `worksheet.Cells.RemoveRange()` pour effacer les noms existants avant de les redéfinir.
 
-3. **Que faire si ma liste déroulante est grande ?**
-   - Envisagez de le diviser en catégories ou d’utiliser des listes hiérarchiques pour de meilleures performances.
+**Puis-je appliquer la validation de liste sur plusieurs feuilles de calcul ?**  
+Oui, répétez le processus pour chaque feuille de calcul pour laquelle vous avez besoin d’une validation.
 
-4. **Comment gérer les erreurs lors de l’application des validations ?**
-   - Implémentez des blocs try-catch pour gérer les exceptions et fournir des commentaires aux utilisateurs.
+**Que faire si ma liste déroulante est grande ?**  
+Envisagez de le diviser en catégories ou d’utiliser des listes hiérarchiques pour de meilleures performances.
 
-5. **Aspose.Cells peut-il fonctionner avec d’autres formats de fichiers ?**
-   - Absolument ! Il prend en charge différents formats, notamment XLSX, CSV, PDF, etc.
+**Comment gérer les erreurs lors de l’application des validations ?**  
+Implémentez des blocs try-catch pour gérer les exceptions et fournir des commentaires aux utilisateurs.
+
+**Aspose.Cells peut-il fonctionner avec d’autres formats de fichiers ?**  
+Absolument ! Il prend en charge différents formats, notamment XLSX, CSV, PDF, etc.
 
 Pour obtenir de l'aide, rejoignez le [Forum communautaire Aspose](https://forum.aspose.com/c/cells/9)Bon codage !
 

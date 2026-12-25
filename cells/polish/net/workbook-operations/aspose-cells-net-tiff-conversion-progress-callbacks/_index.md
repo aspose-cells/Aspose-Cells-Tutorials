@@ -114,16 +114,22 @@ Aby uzyskać optymalną wydajność:
 Udało Ci się nauczyć, jak wykorzystać Aspose.Cells dla .NET do konwersji dokumentów Excela na obrazy TIFF ze śledzeniem postępu. Wykorzystując wywołania zwrotne, możesz kontrolować, które strony są renderowane i uzyskać wgląd w proces konwersji w czasie rzeczywistym.
 Gotowy, aby wykorzystać swoje nowe umiejętności w praktyce? Eksperymentuj z różnymi konfiguracjami i odkrywaj dalsze funkcjonalności oferowane przez Aspose.Cells. Miłego kodowania!
 ## Sekcja FAQ
-1. **Do czego służy Aspose.Cells for .NET?**
-   - Jest to biblioteka przeznaczona do tworzenia, modyfikowania i renderowania plików Excel w różnych formatach.
-2. **Jak obsługiwać duże dokumenty Excela za pomocą Aspose.Cells?**
-   - Optymalizacja wykorzystania pamięci poprzez selektywne renderowanie stron i usuwanie obiektów, gdy nie są już potrzebne.
-3. **Czy mogę konwertować do formatów innych niż TIFF?**
-   - Tak, Aspose.Cells obsługuje wiele typów obrazów, w tym PNG, JPEG, BMP itp.
-4. **Jakie są korzyści ze stosowania wywołań zwrotnych w konwersji dokumentów?**
-   - Funkcje wywołań zwrotnych umożliwiają monitorowanie w czasie rzeczywistym i kontrolę nad tym, które strony są konwertowane, co zwiększa wydajność i elastyczność.
-5. **Gdzie mogę uzyskać pomoc, jeśli mam problemy z Aspose.Cells?**
-   - Odwiedź [Forum Aspose](https://forum.aspose.com/c/cells/9) w celu uzyskania wsparcia lub zapoznania się z ich kompleksową ofertą [dokumentacja](https://reference.aspose.com/cells/net/).
+
+**Do czego służy Aspose.Cells for .NET?**  
+Jest to biblioteka przeznaczona do tworzenia, modyfikowania i renderowania plików Excel w różnych formatach.
+
+**Jak obsługiwać duże dokumenty Excela za pomocą Aspose.Cells?**  
+Optymalizacja wykorzystania pamięci poprzez selektywne renderowanie stron i usuwanie obiektów, gdy nie są już potrzebne.
+
+**Czy mogę konwertować do formatów innych niż TIFF?**  
+Tak, Aspose.Cells obsługuje wiele typów obrazów, w tym PNG, JPEG, BMP itp.
+
+**Jakie są korzyści ze stosowania wywołań zwrotnych w konwersji dokumentów?**  
+Funkcje wywołań zwrotnych umożliwiają monitorowanie w czasie rzeczywistym i kontrolę nad tym, które strony są konwertowane, co zwiększa wydajność i elastyczność.
+
+**Gdzie mogę uzyskać pomoc, jeśli mam problemy z Aspose.Cells?**  
+Odwiedź [Forum Aspose](https://forum.aspose.com/c/cells/9) w celu uzyskania wsparcia lub zapoznania się z ich kompleksową ofertą [dokumentacja](https://reference.aspose.com/cells/net/).
+
 ## Zasoby
 - **Dokumentacja**:Przeglądaj szczegółowe przewodniki i odniesienia do API na stronie [Dokumentacja Aspose](https://reference.aspose.com/cells/net/)
 - **Pobierać**:Pobierz najnowszą wersję z [Wydania](https://releases.aspose.com/cells/net/)

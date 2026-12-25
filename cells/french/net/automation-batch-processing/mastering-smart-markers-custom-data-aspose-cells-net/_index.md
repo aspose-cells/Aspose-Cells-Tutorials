@@ -172,16 +172,20 @@ Vous maîtrisez l'utilisation des marqueurs intelligents avec une source de donn
 
 ## Section FAQ
 
-1. **Comment résoudre les erreurs de marqueur intelligent ?**
-   - Vérifiez les fautes de frappe dans les noms des marqueurs et assurez-vous que tous les champs de données sont correctement mappés.
-2. **Puis-je utiliser d’autres sources de données avec des marqueurs intelligents ?**
-   - Oui, adaptez cette approche pour travailler avec des tableaux, des bases de données ou des API Web.
-3. **Existe-t-il une limite au nombre de marqueurs intelligents par feuille de calcul ?**
-   - Les limites pratiques dépendent des ressources système ; Aspose.Cells gère efficacement les grands ensembles de données.
-4. **Que faire si j’ai besoin de générer des rapports au format PDF au lieu d’Excel ?**
-   - Aspose.Cells prend en charge l'enregistrement de documents dans différents formats, dont le format PDF. Consultez la documentation pour connaître les options de conversion.
-5. **Comment puis-je améliorer davantage la personnalisation des rapports avec Aspose.Cells ?**
-   - Explorez des fonctionnalités telles que la mise en forme conditionnelle, les formules et l’intégration de graphiques pour enrichir vos rapports.
+**Comment résoudre les erreurs de marqueur intelligent ?**  
+Vérifiez les fautes de frappe dans les noms des marqueurs et assurez-vous que tous les champs de données sont correctement mappés.
+
+**Puis-je utiliser d’autres sources de données avec des marqueurs intelligents ?**  
+Oui, adaptez cette approche pour travailler avec des tableaux, des bases de données ou des API Web.
+
+**Existe-t-il une limite au nombre de marqueurs intelligents par feuille de calcul ?**  
+Les limites pratiques dépendent des ressources système ; Aspose.Cells gère efficacement les grands ensembles de données.
+
+**Que faire si j’ai besoin de générer des rapports au format PDF au lieu d’Excel ?**  
+Aspose.Cells prend en charge l'enregistrement de documents dans différents formats, dont le format PDF. Consultez la documentation pour connaître les options de conversion.
+
+**Comment puis-je améliorer davantage la personnalisation des rapports avec Aspose.Cells ?**  
+Explorez des fonctionnalités telles que la mise en forme conditionnelle, les formules et l’intégration de graphiques pour enrichir vos rapports.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/cells/net/)

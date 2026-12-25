@@ -161,20 +161,20 @@ Wir ermutigen Sie [Versuchen Sie, diese Lösung zu implementieren](https://relea
 
 ## FAQ-Bereich (H2)
 
-1. **Wie kann ich stattdessen nicht leere Zellen herausfiltern?**
-   - Verwenden `matchNonBlanks` Methode zum Anvisieren nicht leerer Zellen.
+**Wie kann ich stattdessen nicht leere Zellen herausfiltern?**  
+Verwenden `matchNonBlanks` Methode zum Anvisieren nicht leerer Zellen.
 
-2. **Was ist, wenn ich Filter auf mehrere Spalten anwenden möchte?**
-   - Anruf `matchBlanks` oder `matchNonBlanks` für jeden Spaltenindex, den Sie filtern möchten.
+**Was ist, wenn ich Filter auf mehrere Spalten anwenden möchte?**  
+Anruf `matchBlanks` oder `matchNonBlanks` für jeden Spaltenindex, den Sie filtern möchten.
 
-3. **Kann Aspose.Cells große Excel-Dateien effizient verarbeiten?**
-   - Ja, es ist für die effiziente Arbeit mit umfangreichen Datensätzen konzipiert.
+**Kann Aspose.Cells große Excel-Dateien effizient verarbeiten?**  
+Ja, es ist für die effiziente Arbeit mit umfangreichen Datensätzen konzipiert.
 
-4. **Was passiert, wenn während der Einrichtung ein Lizenzierungsfehler auftritt?**
-   - Stellen Sie sicher, dass der Pfad Ihrer Lizenzdatei korrekt ist und die Bibliotheksversion mit Ihrer Lizenz übereinstimmt.
+**Was passiert, wenn während der Einrichtung ein Lizenzierungsfehler auftritt?**  
+Stellen Sie sicher, dass der Pfad Ihrer Lizenzdatei korrekt ist und die Bibliotheksversion mit Ihrer Lizenz übereinstimmt.
 
-5. **Gibt es Unterstützung für andere Tabellenkalkulationsformate?**
-   - Aspose.Cells unterstützt verschiedene Formate wie XLSX, CSV, ODS usw.
+**Gibt es Unterstützung für andere Tabellenkalkulationsformate?**  
+Aspose.Cells unterstützt verschiedene Formate wie XLSX, CSV, ODS usw.
 
 ## Ressourcen
 - [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/java/)

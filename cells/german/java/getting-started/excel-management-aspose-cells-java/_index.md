@@ -176,16 +176,21 @@ Experimentieren Sie mit zusätzlichen Funktionen wie Datenvalidierung oder Diagr
 Versuchen Sie noch heute, die Lösung zu implementieren, und erfahren Sie mehr darüber, was Aspose.Cells für Java zu bieten hat!
 
 ## FAQ-Bereich
-1. **Was ist Aspose.Cells für Java?**
-   - Eine Bibliothek, mit der Sie Excel-Dateien in Java-Anwendungen lesen, schreiben und bearbeiten können.
-2. **Wie beginne ich mit Aspose.Cells?**
-   - Laden Sie die Bibliothek herunter von [Aspose Downloads](https://releases.aspose.com/cells/java/), fügen Sie es als Abhängigkeit hinzu und folgen Sie diesem Tutorial für die Ersteinrichtung.
-3. **Kann ich Aspose.Cells ohne Lizenz verwenden?**
-   - Ja, allerdings mit Einschränkungen. Erwerben Sie eine temporäre oder permanente Lizenz, um alle Funktionen freizuschalten.
-4. **Welche Dateiformate unterstützt Aspose.Cells?**
-   - Es unterstützt verschiedene Excel-Formate, darunter XLS, XLSX, CSV und mehr.
-5. **Wo finde ich Dokumentation für Aspose.Cells Java?**
-   - Besuchen Sie die [Aspose-Dokumentation](https://reference.aspose.com/cells/java/) für umfassende Anleitungen und API-Referenzen.
+
+**Was ist Aspose.Cells für Java?**  
+Eine Bibliothek, mit der Sie Excel-Dateien in Java-Anwendungen lesen, schreiben und bearbeiten können.
+
+**Wie beginne ich mit Aspose.Cells?**  
+Laden Sie die Bibliothek herunter von [Aspose Downloads](https://releases.aspose.com/cells/java/), fügen Sie es als Abhängigkeit hinzu und folgen Sie diesem Tutorial für die Ersteinrichtung.
+
+**Kann ich Aspose.Cells ohne Lizenz verwenden?**  
+Ja, allerdings mit Einschränkungen. Erwerben Sie eine temporäre oder permanente Lizenz, um alle Funktionen freizuschalten.
+
+**Welche Dateiformate unterstützt Aspose.Cells?**  
+Es unterstützt verschiedene Excel-Formate, darunter XLS, XLSX, CSV und mehr.
+
+**Wo finde ich Dokumentation für Aspose.Cells Java?**  
+Besuchen Sie die [Aspose-Dokumentation](https://reference.aspose.com/cells/java/) für umfassende Anleitungen und API-Referenzen.
 
 ## Ressourcen
 - **Dokumentation:** [Aspose Cells Java-Referenz](https://reference.aspose.com/cells/java/)

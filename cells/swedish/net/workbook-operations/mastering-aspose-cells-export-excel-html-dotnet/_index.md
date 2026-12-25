@@ -187,16 +187,20 @@ Som nästa steg, utforska ytterligare funktioner som export av villkorsstyrd for
 
 ## FAQ-sektion
 
-1. **Vilka är systemkraven för att använda Aspose.Cells?**
-   - .NET Framework 4.0+ eller .NET Core/5+/6+.
-2. **Kan jag exportera diagram från Excel-ark till HTML med Aspose.Cells?**
-   - Ja, diagram stöds i HTML-exporter.
-3. **Hur felsöker jag licensproblem med Aspose.Cells?**
-   - Se till att sökvägen är korrekt och tillgänglig; kontrollera om det finns stavfel eller behörighetsfel.
-4. **Vad ska jag göra om min export misslyckas på grund av filstorleksbegränsningar?**
-   - Överväg att dela upp stora filer i mindre segment innan du exporterar.
-5. **Hur kan jag behålla stilar under HTML-export?**
-   - Använda `HtmlSaveOptions` för att anpassa inställningar för stilbevarande.
+**Vilka är systemkraven för att använda Aspose.Cells?**  
+.NET Framework 4.0+ eller .NET Core/5+/6+.
+
+**Kan jag exportera diagram från Excel-ark till HTML med Aspose.Cells?**  
+Ja, diagram stöds i HTML-exporter.
+
+**Hur felsöker jag licensproblem med Aspose.Cells?**  
+Se till att sökvägen är korrekt och tillgänglig; kontrollera om det finns stavfel eller behörighetsfel.
+
+**Vad ska jag göra om min export misslyckas på grund av filstorleksbegränsningar?**  
+Överväg att dela upp stora filer i mindre segment innan du exporterar.
+
+**Hur kan jag behålla stilar under HTML-export?**  
+Använda `HtmlSaveOptions` för att anpassa inställningar för stilbevarande.
 
 ## Resurser
 - [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/)

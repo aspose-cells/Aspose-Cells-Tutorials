@@ -134,16 +134,21 @@ Dalam tutorial ini, kami telah mempelajari cara memanfaatkan Aspose.Cells untuk 
 **Következő lépések**: Bereksperimenlah dengan fitur Aspose.Cells lainnya, seperti manipulasi bagan atau validasi data, untuk memperdalam pemahaman Anda.
 
 ## GYIK szekció
-1. **Bagaimana saya dapat menangani file Excel berukuran besar secara efisien?**
-   - Memanfaatkan teknik streaming dan manajemen memori yang disediakan oleh Aspose.Cells.
-2. **Dapatkah saya menggunakan Aspose.Cells untuk Java dalam aplikasi web?**
-   - Ya, ini terintegrasi secara mulus dengan sebagian besar teknologi sisi server.
-3. **Format apa yang dapat saya gunakan untuk menyimpan Buku Kerja Aspose.Cells?**
-   - Formatnya meliputi PDF, XLSX, CSV, dan banyak lagi.
-4. **Bagaimana cara menangani rumus yang bergantung pada sumber data eksternal?**
-   - Pastikan referensi eksternal dapat diakses atau berikan nilai tiruan untuk pengujian.
-5. **Apakah ada versi gratis Aspose.Cells Java yang tersedia?**
-   - Versi uji coba tersedia dengan fungsionalitas terbatas. Opsi pembelian menawarkan akses penuh.
+
+**Bagaimana saya dapat menangani file Excel berukuran besar secara efisien?**  
+Memanfaatkan teknik streaming dan manajemen memori yang disediakan oleh Aspose.Cells.
+
+**Dapatkah saya menggunakan Aspose.Cells untuk Java dalam aplikasi web?**  
+Ya, ini terintegrasi secara mulus dengan sebagian besar teknologi sisi server.
+
+**Format apa yang dapat saya gunakan untuk menyimpan Buku Kerja Aspose.Cells?**  
+Formatnya meliputi PDF, XLSX, CSV, dan banyak lagi.
+
+**Bagaimana cara menangani rumus yang bergantung pada sumber data eksternal?**  
+Pastikan referensi eksternal dapat diakses atau berikan nilai tiruan untuk pengujian.
+
+**Apakah ada versi gratis Aspose.Cells Java yang tersedia?**  
+Versi uji coba tersedia dengan fungsionalitas terbatas. Opsi pembelian menawarkan akses penuh.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose Cells dokumentáció](https://reference.aspose.com/cells/java/)

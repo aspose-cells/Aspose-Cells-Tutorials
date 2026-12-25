@@ -151,20 +151,20 @@ Prêt à passer à l'étape suivante ? Explorez les autres fonctionnalités d'A
 
 ## Section FAQ
 
-1. **Comment installer Aspose.Cells pour .NET ?**
-   - Utilisez le gestionnaire de packages NuGet ou les commandes .NET CLI comme indiqué dans la section de configuration.
+**Comment installer Aspose.Cells pour .NET ?**  
+Utilisez le gestionnaire de packages NuGet ou les commandes .NET CLI comme indiqué dans la section de configuration.
 
-2. **Puis-je regrouper des champs par périodes personnalisées à l'aide d'Aspose.Cells ?**
-   - Oui, spécifiez n'importe quelle période en ajustant le `DateTime` liste de types de plage et de regroupement.
+**Puis-je regrouper des champs par périodes personnalisées à l'aide d'Aspose.Cells ?**  
+Oui, spécifiez n'importe quelle période en ajustant le `DateTime` liste de types de plage et de regroupement.
 
-3. **Que dois-je faire si mon tableau croisé dynamique ne s'actualise pas correctement ?**
-   - Assurez-vous que `RefreshDataFlag` est défini sur vrai avant d'actualiser les données et de les recalculer par la suite.
+**Que dois-je faire si mon tableau croisé dynamique ne s'actualise pas correctement ?**  
+Assurez-vous que `RefreshDataFlag` est défini sur vrai avant d'actualiser les données et de les recalculer par la suite.
 
-4. **Existe-t-il un moyen d’appliquer cela dans des scénarios de traitement par lots ?**
-   - Traitez plusieurs fichiers ou feuilles de calcul Excel de manière itérative dans la même logique d'application.
+**Existe-t-il un moyen d’appliquer cela dans des scénarios de traitement par lots ?**  
+Traitez plusieurs fichiers ou feuilles de calcul Excel de manière itérative dans la même logique d'application.
 
-5. **Où puis-je obtenir de l’aide si je rencontre des problèmes ?**
-   - Visitez le forum d'assistance officiel d'Aspose pour obtenir de l'aide sur tous les défis techniques que vous rencontrez.
+**Où puis-je obtenir de l’aide si je rencontre des problèmes ?**  
+Visitez le forum d'assistance officiel d'Aspose pour obtenir de l'aide sur tous les défis techniques que vous rencontrez.
 
 ## Ressources
 

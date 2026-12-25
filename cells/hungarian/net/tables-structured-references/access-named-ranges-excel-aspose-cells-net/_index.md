@@ -106,16 +106,21 @@ Az útmutató követésével megtanultad, hogyan férhetsz hozzá adott elneveze
 Készen állsz a további felfedezésre? Próbáld ki ezt a megoldást a projektjeidben még ma!
 
 ## GYIK szekció
-1. **Mi az a névvel ellátott tartomány az Excelben?**
-   - Az elnevezett tartomány egy azonosítható címke egy adott cellához vagy cellacsoporthoz egy Excel-munkafüzetben.
-2. **Hogyan szerezhetek ideiglenes licencet az Aspose.Cells-hez?**
-   - Látogatás [Az Aspose ideiglenes licencoldala](https://purchase.aspose.com/temporary-license/) hogy kérjen egyet.
-3. **Hozzáférhetek több elnevezett tartományhoz egyetlen művelettel?**
-   - Igen, végigmehetsz az összes elnevezett tartományon a következő használatával: `workbook.Worksheets.Names` gyűjtemény.
-4. **Mi van, ha a megnevezett tartomány nem létezik?**
-   - A `GetRangeByName()` metódus visszaadja `null`, lehetővé téve az ilyen esetek elegáns kezelését.
-5. **Hogyan viszonyul az Aspose.Cells más könyvtárakhoz Excel-manipuláció szempontjából?**
-   - Az Aspose.Cells robusztus funkciókat és támogatást nyújt több platformon, így sokoldalú választás.
+
+**Mi az a névvel ellátott tartomány az Excelben?**  
+Az elnevezett tartomány egy azonosítható címke egy adott cellához vagy cellacsoporthoz egy Excel-munkafüzetben.
+
+**Hogyan szerezhetek ideiglenes licencet az Aspose.Cells-hez?**  
+Látogatás [Az Aspose ideiglenes licencoldala](https://purchase.aspose.com/temporary-license/) hogy kérjen egyet.
+
+**Hozzáférhetek több elnevezett tartományhoz egyetlen művelettel?**  
+Igen, végigmehetsz az összes elnevezett tartományon a következő használatával: `workbook.Worksheets.Names` gyűjtemény.
+
+**Mi van, ha a megnevezett tartomány nem létezik?**  
+A `GetRangeByName()` metódus visszaadja `null`, lehetővé téve az ilyen esetek elegáns kezelését.
+
+**Hogyan viszonyul az Aspose.Cells más könyvtárakhoz Excel-manipuláció szempontjából?**  
+Az Aspose.Cells robusztus funkciókat és támogatást nyújt több platformon, így sokoldalú választás.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

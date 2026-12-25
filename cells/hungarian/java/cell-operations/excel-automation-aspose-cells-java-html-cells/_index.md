@@ -167,23 +167,6 @@ workbook.save(outDir + "/DisplayBullets_out.xlsx");
 - **HTML Not Rendering** – Győződj meg róla, hogy a HTML jól formázott és támogatott CSS tulajdonságokat használ; az Aspose.Cells nem támogat minden CSS szabályt.  
 - **Bullets Not Showing** – A Wingdings betűtípusnak elérhetőnek kell lennie azon a gépen, ahol az Excel fájlt megnyitják.
 
-## FAQ Section
-
-1. **Hogyan kezelem a nagy adathalmazokat az Aspose.Cells for Java-val?**  
-   - Használj kötegelt feldolgozást és memória‑optimalizációs technikákat a nagy munkafüzetek hatékony kezeléséhez.
-
-2. **Testreszabhatom a betűstílusokat a HTML cellákban a bemutatotton túl?**  
-   - Igen, a `setHtmlString` számos CSS stílusopciót támogat a gazdag szövegformázáshoz.
-
-3. **Mi történik, ha a munkafüzet mentése jogosultsági problémák miatt sikertelen?**  
-   - Győződj meg róla, hogy az alkalmazásodnak írási jogosultsága van a megadott kimeneti könyvtárra.
-
-4. **Hogyan konvertálhatok Excel fájlokat különböző formátumok között az Aspose.Cells segítségével?**  
-   - Használd a `save` metódust a kívánt fájlkiterjesztéssel (pl. `.csv`, `.pdf`) vagy formátum‑specifikus mentési beállításokkal.
-
-5. **Támogatottak-e más szkriptnyelvek is az Aspose.Cells-nél a Java-n kívül?**  
-   - Igen, az Aspose.Cells elérhető .NET, Python és más platformok számára is.
-
 ## Frequently Asked Questions
 
 **Q: Hogyan **embed html in excel** cellákat használhatok Wingdings felsorolásjelek nélkül?**  
@@ -197,6 +180,21 @@ A: Igen – használhatod a `Cell.setValue` metódust Unicode bulletokkal vagy e
 
 **Q: Ez a megközelítés működik a **generate excel file java**-val felhőplatformokon?**  
 A: Teljesen. A könyvtár tiszta Java, és bármilyen környezetben működik, ahol elérhető a JRE, beleértve az AWS Lambda, Azure Functions és Google Cloud Run szolgáltatásokat.
+
+**Q: Hogyan kezelem a nagy adathalmazokat az Aspose.Cells for Java-val?**  
+Használj kötegelt feldolgozást és memória‑optimalizációs technikákat a nagy munkafüzetek hatékony kezeléséhez.
+
+**Q: Testreszabhatom a betűstílusokat a HTML cellákban a bemutatotton túl?**  
+Igen, a `setHtmlString` számos CSS stílusopciót támogat a gazdag szövegformázáshoz.
+
+**Q: Mi történik, ha a munkafüzet mentése jogosultsági problémák miatt sikertelen?**  
+Győződj meg róla, hogy az alkalmazásodnak írási jogosultsága van a megadott kimeneti könyvtárra.
+
+**Q: Hogyan konvertálhatok Excel fájlokat különböző formátumok között az Aspose.Cells segítségével?**  
+Használd a `save` metódust a kívánt fájlkiterjesztéssel (pl. `.csv`, `.pdf`) vagy formátum‑specifikus mentési beállításokkal.
+
+**Q: Támogatottak-e más szkriptnyelvek is az Aspose.Cells-nél a Java-n kívül?**  
+Igen, az Aspose.Cells elérhető .NET, Python és más platformok számára is.
 
 ## Resources
 

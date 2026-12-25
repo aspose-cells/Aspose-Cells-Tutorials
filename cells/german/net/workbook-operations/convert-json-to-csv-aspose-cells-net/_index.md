@@ -169,20 +169,20 @@ Experimentieren Sie mit verschiedenen `JsonLayoutOptions` Konfigurationen, um zu
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Cells?**
-   - Es handelt sich um eine umfassende Bibliothek für die Arbeit mit Excel-Tabellen in .NET, einschließlich Datenkonvertierungsaufgaben wie JSON in CSV.
+**Was ist Aspose.Cells?**  
+Es handelt sich um eine umfassende Bibliothek für die Arbeit mit Excel-Tabellen in .NET, einschließlich Datenkonvertierungsaufgaben wie JSON in CSV.
 
-2. **Kann ich große JSON-Dateien effizient konvertieren?**
-   - Ja, durch die Verarbeitung in Segmenten und den Einsatz effizienter Speicherverwaltungstechniken.
+**Kann ich große JSON-Dateien effizient konvertieren?**  
+Ja, durch die Verarbeitung in Segmenten und den Einsatz effizienter Speicherverwaltungstechniken.
 
-3. **Gibt es Unterstützung für verschachtelte JSON-Strukturen?**
-   - Aspose.Cells verarbeitet komplexe, verschachtelte Strukturen gut und flacht sie während der Konvertierung entsprechend ab.
+**Gibt es Unterstützung für verschachtelte JSON-Strukturen?**  
+Aspose.Cells verarbeitet komplexe, verschachtelte Strukturen gut und flacht sie während der Konvertierung entsprechend ab.
 
-4. **Wie kann ich bei der Konvertierung mit unterschiedlichen Datentypen umgehen?**
-   - Verwenden `JsonLayoutOptions` um anzugeben, wie numerische, Datums- und andere Sonderformate behandelt werden sollen.
+**Wie kann ich bei der Konvertierung mit unterschiedlichen Datentypen umgehen?**  
+Verwenden `JsonLayoutOptions` um anzugeben, wie numerische, Datums- und andere Sonderformate behandelt werden sollen.
 
-5. **Was ist, wenn meine CSV-Ausgabe eine bestimmte Formatierung benötigt?**
-   - Passen Sie das CSV-Format an, indem Sie die Speicheroptionen von Aspose.Cells optimieren oder die resultierende Datei nachbearbeiten.
+**Was ist, wenn meine CSV-Ausgabe eine bestimmte Formatierung benötigt?**  
+Passen Sie das CSV-Format an, indem Sie die Speicheroptionen von Aspose.Cells optimieren oder die resultierende Datei nachbearbeiten.
 
 ## Ressourcen
 

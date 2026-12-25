@@ -174,20 +174,20 @@ Pronto para implementar esta solução? Experimente no seu próximo projeto!
 
 ## Seção de perguntas frequentes
 
-1. **Como instalo o Aspose.Cells para .NET na minha máquina?**
-   - Use os comandos CLI ou do Gerenciador de Pacotes fornecidos para adicionar Aspose.Cells às dependências do seu projeto.
+**Como instalo o Aspose.Cells para .NET na minha máquina?**  
+Use os comandos CLI ou do Gerenciador de Pacotes fornecidos para adicionar Aspose.Cells às dependências do seu projeto.
 
-2. **Posso usar esse método com grandes conjuntos de dados?**
-   - Sim, mas considere otimizações de desempenho, como métodos em lote e assíncronos, para uma operação mais suave.
+**Posso usar esse método com grandes conjuntos de dados?**  
+Sim, mas considere otimizações de desempenho, como métodos em lote e assíncronos, para uma operação mais suave.
 
-3. **O que é `ImportTableOptions` usado em Aspose.Cells?**
-   - Ele permite que você personalize como os dados de um DataTable são importados para o Excel, como mostrar nomes de campos ou selecionar colunas específicas.
+**O que é `ImportTableOptions` usado em Aspose.Cells?**  
+Ele permite que você personalize como os dados de um DataTable são importados para o Excel, como mostrar nomes de campos ou selecionar colunas específicas.
 
-4. **É possível salvar a pasta de trabalho em formatos diferentes `.xls`?**
-   - Com certeza! Você pode salvar sua pasta de trabalho em vários formatos, como `.xlsx`, `.csv`, etc., alterando a extensão do arquivo no `Save` método.
+**É possível salvar a pasta de trabalho em formatos diferentes `.xls`?**  
+Com certeza! Você pode salvar sua pasta de trabalho em vários formatos, como `.xlsx`, `.csv`, etc., alterando a extensão do arquivo no `Save` método.
 
-5. **O que devo fazer se um diretório não existir ao tentar salvar minha pasta de trabalho?**
-   - Use os métodos Directory.Exists e Directory.CreateDirectory para garantir que o caminho de saída exista antes de salvar o arquivo.
+**O que devo fazer se um diretório não existir ao tentar salvar minha pasta de trabalho?**  
+Use os métodos Directory.Exists e Directory.CreateDirectory para garantir que o caminho de saída exista antes de salvar o arquivo.
 
 ## Recursos
 - [Documentação do Aspose.Cells](https://reference.aspose.com/cells/net/)

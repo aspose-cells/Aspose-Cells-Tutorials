@@ -150,16 +150,20 @@ workbook.Save(YOUR_OUTPUT_DIRECTORY + "/outputMergeFiles.xls");
 
 ## 常見問題部分
 
-1. **Aspose.Cells for .NET 用於什麼？**
-   - 它是一個強大的庫，用於以程式設計方式建立、修改和轉換 Excel 檔案。
-2. **如何有效率地合併大量Excel檔案？**
-   - 使用批次技術一次處理多個文件，而不會佔用過多的系統資源。
-3. **如果合併的文件超出了 Excel 的工作表限制怎麼辦？**
-   - 合併時請注意每個工作表的行數限制為 1,048,576 行，列數限制為 16,384 列。
-4. **我可以在任何平台上使用 Aspose.Cells for .NET 嗎？**
-   - 是的，只要您擁有受支援的 .NET 框架版本，它就與 Windows、Linux 和 macOS 相容。
-5. **如果我遇到問題，可以獲得支援嗎？**
-   - 訪問 [Aspose 的支援論壇](https://forum.aspose.com/c/cells/9) 尋求社區和 Aspose 支援團隊的幫助。
+**Aspose.Cells for .NET 用於什麼？**  
+它是一個強大的庫，用於以程式設計方式建立、修改和轉換 Excel 檔案。
+
+**如何有效率地合併大量Excel檔案？**  
+使用批次技術一次處理多個文件，而不會佔用過多的系統資源。
+
+**如果合併的文件超出了 Excel 的工作表限制怎麼辦？**  
+合併時請注意每個工作表的行數限制為 1,048,576 行，列數限制為 16,384 列。
+
+**我可以在任何平台上使用 Aspose.Cells for .NET 嗎？**  
+是的，只要您擁有受支援的 .NET 框架版本，它就與 Windows、Linux 和 macOS 相容。
+
+**如果我遇到問題，可以獲得支援嗎？**  
+訪問 [Aspose 的支援論壇](https://forum.aspose.com/c/cells/9) 尋求社區和 Aspose 支援團隊的幫助。
 
 ## 資源
 

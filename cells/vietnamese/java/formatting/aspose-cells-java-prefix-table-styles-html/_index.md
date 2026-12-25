@@ -155,16 +155,21 @@ Hướng dẫn này trình bày cách sử dụng Aspose.Cells for Java để đ
 - Khám phá thêm các tính năng của Aspose.Cells để tùy chỉnh đầu ra tốt hơn.
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Cells dành cho Java là gì?** 
-   Một thư viện cho phép các nhà phát triển quản lý và chuyển đổi các tệp Excel trong các ứng dụng Java.
-2. **Làm thế nào để thêm nhiều kiểu hơn vào ô của tôi?**
-   Sử dụng `Style` lớp để điều chỉnh các tùy chọn định dạng như kích thước phông chữ, màu nền, đường viền, v.v.
-3. **Tôi có thể áp dụng các ID CSS khác nhau cho mỗi bảng trong một bảng tính không?**
-   Có, đặt ID CSS duy nhất bằng cách sử dụng `setTableCssId` cho từng tờ hoặc bảng riêng lẻ khi cần.
-4. **Nếu dự án Java của tôi không sử dụng Maven hoặc Gradle thì sao?**
-   Tải xuống các tệp JAR trực tiếp từ Aspose [trang tải xuống](https://releases.aspose.com/cells/java/) và đưa chúng vào đường dẫn xây dựng dự án của bạn.
-5. **Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả?**
-   Tối ưu hóa bằng cách sử dụng luồng, xử lý dữ liệu theo từng phần hoặc tận dụng xử lý song song khi có thể.
+
+**Aspose.Cells dành cho Java là gì?**  
+Một thư viện cho phép các nhà phát triển quản lý và chuyển đổi các tệp Excel trong các ứng dụng Java.
+
+**Làm thế nào để thêm nhiều kiểu hơn vào ô của tôi?**  
+Sử dụng `Style` lớp để điều chỉnh các tùy chọn định dạng như kích thước phông chữ, màu nền, đường viền, v.v.
+
+**Tôi có thể áp dụng các ID CSS khác nhau cho mỗi bảng trong một bảng tính không?**  
+Có, đặt ID CSS duy nhất bằng cách sử dụng `setTableCssId` cho từng tờ hoặc bảng riêng lẻ khi cần.
+
+**Nếu dự án Java của tôi không sử dụng Maven hoặc Gradle thì sao?**  
+Tải xuống các tệp JAR trực tiếp từ Aspose [trang tải xuống](https://releases.aspose.com/cells/java/) và đưa chúng vào đường dẫn xây dựng dự án của bạn.
+
+**Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả?**  
+Tối ưu hóa bằng cách sử dụng luồng, xử lý dữ liệu theo từng phần hoặc tận dụng xử lý song song khi có thể.
 
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu tham khảo Java Aspose.Cells](https://reference.aspose.com/cells/java/)

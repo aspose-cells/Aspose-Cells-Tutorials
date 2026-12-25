@@ -170,20 +170,20 @@ Kolejne kroki obejmują eksperymentowanie z różnymi typami plików, integrowan
 
 ## Sekcja FAQ (H2)
 
-1. **Jak postępować w przypadku nieprawidłowych haseł?**
-   - Użyj obsługi wyjątków wokół `detectFileFormat` metoda pozwalająca na eleganckie zarządzanie błędami.
+**Jak postępować w przypadku nieprawidłowych haseł?**  
+Użyj obsługi wyjątków wokół `detectFileFormat` metoda pozwalająca na eleganckie zarządzanie błędami.
 
-2. **Czy Aspose.Cells wykrywa wszystkie formaty plików?**
-   - Obsługuje wiele formatów, ale zawsze sprawdzaj aktualizacje i dokumentację pod kątem ograniczeń.
+**Czy Aspose.Cells wykrywa wszystkie formaty plików?**  
+Obsługuje wiele formatów, ale zawsze sprawdzaj aktualizacje i dokumentację pod kątem ograniczeń.
 
-3. **Jaki jest najlepszy sposób zarządzania dużymi plikami za pomocą Aspose.Cells?**
-   - Przetwarzaj pliki partiami i wykorzystuj efektywne techniki zarządzania pamięcią.
+**Jaki jest najlepszy sposób zarządzania dużymi plikami za pomocą Aspose.Cells?**  
+Przetwarzaj pliki partiami i wykorzystuj efektywne techniki zarządzania pamięcią.
 
-4. **Czy możliwe jest zautomatyzowanie tego procesu w odniesieniu do wielu plików?**
-   - Tak, poprzez iterowanie po katalogu plików i programowe stosowanie logiki wykrywania.
+**Czy możliwe jest zautomatyzowanie tego procesu w odniesieniu do wielu plików?**  
+Tak, poprzez iterowanie po katalogu plików i programowe stosowanie logiki wykrywania.
 
-5. **A co, jeśli będę potrzebować wsparcia dla dodatkowych formatów plików?**
-   - Przeglądaj inne biblioteki Aspose lub skontaktuj się z nimi [forum wsparcia](https://forum.aspose.com/c/cells/9) w celu uzyskania wskazówek.
+**A co, jeśli będę potrzebować wsparcia dla dodatkowych formatów plików?**  
+Przeglądaj inne biblioteki Aspose lub skontaktuj się z nimi [forum wsparcia](https://forum.aspose.com/c/cells/9) w celu uzyskania wskazówek.
 
 ## Zasoby
 

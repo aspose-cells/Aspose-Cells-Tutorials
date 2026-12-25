@@ -147,20 +147,20 @@ Gotowy na głębsze zanurzenie? Wdróż to rozwiązanie w swoim kolejnym projekc
 
 ## Sekcja FAQ
 
-1. **Do czego służy Aspose.Cells for Java?**
-   - Jest to biblioteka umożliwiająca programowe przetwarzanie plików Excel, idealna do przetwarzania danych i automatyzacji.
+**Do czego służy Aspose.Cells for Java?**  
+Jest to biblioteka umożliwiająca programowe przetwarzanie plików Excel, idealna do przetwarzania danych i automatyzacji.
 
-2. **Jak obsługiwać wiele połączeń zewnętrznych?**
-   - Iteruj przez `getDataConnections()` tablica umożliwiająca zarządzanie każdym połączeniem indywidualnie.
+**Jak obsługiwać wiele połączeń zewnętrznych?**  
+Iteruj przez `getDataConnections()` tablica umożliwiająca zarządzanie każdym połączeniem indywidualnie.
 
-3. **Czy mogę uzyskać dostęp do połączeń zapytań innych niż internetowe?**
-   - Tak, rzuć je na ich konkretne typy, podobnie jak `WebQueryConnection`.
+**Czy mogę uzyskać dostęp do połączeń zapytań innych niż internetowe?**  
+Tak, rzuć je na ich konkretne typy, podobnie jak `WebQueryConnection`.
 
-4. **Co zrobić, jeśli mój skoroszyt nie ma połączeń zewnętrznych?**
-   - Kod zwróci pustą tablicę. Sprawdź, czy plik Excel jest poprawnie skonfigurowany.
+**Co zrobić, jeśli mój skoroszyt nie ma połączeń zewnętrznych?**  
+Kod zwróci pustą tablicę. Sprawdź, czy plik Excel jest poprawnie skonfigurowany.
 
-5. **Jak wydajnie zarządzać dużymi skoroszytami?**
-   - Zoptymalizuj środowisko Java i przetwarzaj dane partiami, aby zwiększyć wydajność.
+**Jak wydajnie zarządzać dużymi skoroszytami?**  
+Zoptymalizuj środowisko Java i przetwarzaj dane partiami, aby zwiększyć wydajność.
 
 ## Zasoby
 

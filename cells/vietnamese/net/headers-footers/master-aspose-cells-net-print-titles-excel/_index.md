@@ -137,20 +137,20 @@ Bây giờ bạn đã thành thạo việc thiết lập tiêu đề in trong b�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi có thể đặt tiêu đề in cho nhiều trang tính không?**
-   - Có, lặp lại qua từng bảng tính và áp dụng `PrintTitleColumns` Và `PrintTitleRows` cài đặt riêng lẻ.
+**Tôi có thể đặt tiêu đề in cho nhiều trang tính không?**  
+Có, lặp lại qua từng bảng tính và áp dụng `PrintTitleColumns` Và `PrintTitleRows` cài đặt riêng lẻ.
 
-2. **Nếu bảng tính của tôi có nhiều hơn một trang tính thì sao?**
-   - Truy cập từng trang tính theo chỉ mục hoặc tên trong mã của bạn để cấu hình tiêu đề in khi cần.
+**Nếu bảng tính của tôi có nhiều hơn một trang tính thì sao?**  
+Truy cập từng trang tính theo chỉ mục hoặc tên trong mã của bạn để cấu hình tiêu đề in khi cần.
 
-3. **Làm thế nào để xử lý các ngoại lệ trong hoạt động Aspose.Cells?**
-   - Sử dụng các khối try-catch xung quanh các hoạt động quan trọng để quản lý và ghi lại lỗi một cách hiệu quả.
+**Làm thế nào để xử lý các ngoại lệ trong hoạt động Aspose.Cells?**  
+Sử dụng các khối try-catch xung quanh các hoạt động quan trọng để quản lý và ghi lại lỗi một cách hiệu quả.
 
-4. **Aspose.Cells có tương thích với tất cả các phiên bản .NET không?**
-   - Nó hỗ trợ một loạt các phiên bản .NET Framework và Core; hãy kiểm tra [tài liệu](https://reference.aspose.com/cells/net/) để biết thông tin cụ thể.
+**Aspose.Cells có tương thích với tất cả các phiên bản .NET không?**  
+Nó hỗ trợ một loạt các phiên bản .NET Framework và Core; hãy kiểm tra [tài liệu](https://reference.aspose.com/cells/net/) để biết thông tin cụ thể.
 
-5. **Tôi có thể in trực tiếp từ ứng dụng của mình bằng Aspose.Cells không?**
-   - Trong khi Aspose.Cells chủ yếu xử lý thao tác trên tệp Excel, nó có thể được sử dụng cùng với các thư viện khác để xử lý các tác vụ in trực tiếp.
+**Tôi có thể in trực tiếp từ ứng dụng của mình bằng Aspose.Cells không?**  
+Trong khi Aspose.Cells chủ yếu xử lý thao tác trên tệp Excel, nó có thể được sử dụng cùng với các thư viện khác để xử lý các tác vụ in trực tiếp.
 
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu tham khảo Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

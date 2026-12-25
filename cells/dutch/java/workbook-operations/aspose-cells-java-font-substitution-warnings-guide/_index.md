@@ -144,20 +144,20 @@ Volgende stappen kunnen zijn het onderzoeken van andere waarschuwingstypen of he
 
 ## FAQ-sectie
 
-1. **Wat is een waarschuwing over lettertypevervanging?**
-   - U krijgt een waarschuwing wanneer een bepaald lettertype niet beschikbaar is tijdens de conversie. In dat geval wordt een vervangend lettertype gebruikt.
+**Wat is een waarschuwing over lettertypevervanging?**  
+U krijgt een waarschuwing wanneer een bepaald lettertype niet beschikbaar is tijdens de conversie. In dat geval wordt een vervangend lettertype gebruikt.
 
-2. **Hoe vraag ik een tijdelijke licentie voor Aspose.Cells aan?**
-   - Haal uw tijdelijke licentie bij [Aspose Tijdelijke Licentie](https://purchase.aspose.com/temporary-license/) en neem het op in uw projectinstellingen.
+**Hoe vraag ik een tijdelijke licentie voor Aspose.Cells aan?**  
+Haal uw tijdelijke licentie bij [Aspose Tijdelijke Licentie](https://purchase.aspose.com/temporary-license/) en neem het op in uw projectinstellingen.
 
-3. **Kan ik deze functie gebruiken met andere bestandsformaten dan PDF?**
-   - Ja, vergelijkbare callbacks kunnen worden gebruikt voor verschillende uitvoerformaten die door Aspose.Cells worden ondersteund.
+**Kan ik deze functie gebruiken met andere bestandsformaten dan PDF?**  
+Ja, vergelijkbare callbacks kunnen worden gebruikt voor verschillende uitvoerformaten die door Aspose.Cells worden ondersteund.
 
-4. **Wat moet ik doen als er geen waarschuwingen worden weergegeven tijdens de conversie?**
-   - Zorg ervoor dat de `WarningCallback` is correct ingesteld in uw opslagopties en controleer of er daadwerkelijk lettertypevervangingen plaatsvinden.
+**Wat moet ik doen als er geen waarschuwingen worden weergegeven tijdens de conversie?**  
+Zorg ervoor dat de `WarningCallback` is correct ingesteld in uw opslagopties en controleer of er daadwerkelijk lettertypevervangingen plaatsvinden.
 
-5. **Waar kan ik meer voorbeelden vinden van het gebruik van Aspose.Cells voor Java?**
-   - Uitchecken [Aspose-documentatie](https://reference.aspose.com/cells/java/) voor uitgebreide handleidingen en codevoorbeelden.
+**Waar kan ik meer voorbeelden vinden van het gebruik van Aspose.Cells voor Java?**  
+Uitchecken [Aspose-documentatie](https://reference.aspose.com/cells/java/) voor uitgebreide handleidingen en codevoorbeelden.
 
 ## Bronnen
 

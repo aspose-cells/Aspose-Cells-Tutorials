@@ -179,20 +179,20 @@ Volgende stappen:
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Cells?**  
-   Aspose.Cells is een bibliotheek waarmee ontwikkelaars programmatisch Excel-bestanden kunnen maken, bewerken en converteren in .NET-toepassingen.
+**Wat is Aspose.Cells?**  
+Aspose.Cells is een bibliotheek waarmee ontwikkelaars programmatisch Excel-bestanden kunnen maken, bewerken en converteren in .NET-toepassingen.
 
-2. **Hoe pas ik aangepaste filters toe op een hele werkmap?**  
-   Gebruik de `LoadOptions` klasse met uw gedefinieerde `CustomLoadFilter`.
+**Hoe pas ik aangepaste filters toe op een hele werkmap?**  
+Gebruik de `LoadOptions` klasse met uw gedefinieerde `CustomLoadFilter`.
 
-3. **Kan ik andere componenten, zoals gegevensvalidatie, uitsluiten van het laden?**  
-   Ja, door aanpassing `LoadDataFilterOptions` in uw aangepaste filterlogica.
+**Kan ik andere componenten, zoals gegevensvalidatie, uitsluiten van het laden?**  
+Ja, door aanpassing `LoadDataFilterOptions` in uw aangepaste filterlogica.
 
-4. **Wat zijn enkele veelvoorkomende problemen bij het weergeven van Excel-sheets als afbeeldingen?**  
-   Zorg ervoor dat de mappen bestaan en verwerk eventuele uitzonderingen tijdens het renderingproces om problemen efficiënt op te lossen.
+**Wat zijn enkele veelvoorkomende problemen bij het weergeven van Excel-sheets als afbeeldingen?**  
+Zorg ervoor dat de mappen bestaan en verwerk eventuele uitzonderingen tijdens het renderingproces om problemen efficiënt op te lossen.
 
-5. **Hoe kan ik de laadtijd van werkboeken verder optimaliseren?**  
-   Maak strategisch gebruik van aangepaste laadfilters en beheer geheugenbronnen zorgvuldig.
+**Hoe kan ik de laadtijd van werkboeken verder optimaliseren?**  
+Maak strategisch gebruik van aangepaste laadfilters en beheer geheugenbronnen zorgvuldig.
 
 ## Bronnen
 

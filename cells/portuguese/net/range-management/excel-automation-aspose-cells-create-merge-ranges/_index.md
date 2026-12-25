@@ -149,20 +149,20 @@ Ao dominar a criação de pastas de trabalho e a fusão de intervalos com **Aspo
 
 ## Seção de perguntas frequentes
 
-1. **Como instalo o Aspose.Cells para .NET?**  
-   Use o NuGet CLI ou o Package Manager Console, conforme mostrado acima.
+**Como instalo o Aspose.Cells para .NET?**  
+Use o NuGet CLI ou o Package Manager Console, conforme mostrado acima.
 
-2. **Posso mesclar vários intervalos de uma só vez?**  
-   Sim, criando separadamente `Range` objetos para cada seção que você deseja mesclar.
+**Posso mesclar vários intervalos de uma só vez?**  
+Sim, criando separadamente `Range` objetos para cada seção que você deseja mesclar.
 
-3. **O que acontece se o diretório especificado não existir?**  
-   A operação de salvamento falhará; verifique se o caminho do diretório está correto e acessível.
+**O que acontece se o diretório especificado não existir?**  
+A operação de salvamento falhará; verifique se o caminho do diretório está correto e acessível.
 
-4. **Existe um limite para quantas células posso mesclar?**  
-   O Aspose.Cells suporta grandes intervalos, mas o desempenho pode variar dependendo dos recursos do sistema.
+**Existe um limite para quantas células posso mesclar?**  
+O Aspose.Cells suporta grandes intervalos, mas o desempenho pode variar dependendo dos recursos do sistema.
 
-5. **Como aplico formatação às células mescladas?**  
-   Usar `Style` objetos disponíveis no Aspose.Cells para personalização após a mesclagem.
+**Como aplico formatação às células mescladas?**  
+Usar `Style` objetos disponíveis no Aspose.Cells para personalização após a mesclagem.
 
 ## Recursos
 

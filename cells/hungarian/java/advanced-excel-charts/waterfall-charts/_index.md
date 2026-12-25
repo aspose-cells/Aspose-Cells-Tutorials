@@ -144,22 +144,20 @@ További sorozatokat adhat hozzá a `chart.getNSeries().add("C2:C6", true)` hív
 ### Hol találok további forrásokat és példákat az Aspose.Cells for Java‑hoz?
 Fedezze fel a teljes dokumentációt az Aspose.Cells Java API referenciában: [Aspose.Cells Java API reference](https://reference.aspose.com/cells/java/).
 
-## GyIK
+### Hogyan állítom be a diagram adat‑tartományát egy pénzügyi vízárapály diagramhoz?
+Használja a `add` metódust a diagram sorozatán, megadva a cellatartományt, amely az értékeket tartalmazza, például `"B2:B6"`.
 
-**Q: Hogyan állítom be a diagram adat‑tartományát egy pénzügyi vízárapály diagramhoz?**  
-A: Használja a `add` metódust a diagram sorozatán, megadva a cellatartományt, amely az értékeket tartalmazza, például `"B2:B6"`.
+### Exportálhatom a munkafüzetet PDF‑be az XLSX helyett?
+Igen, hívja meg a `workbook.save("WaterfallChart.pdf", SaveFormat.PDF);`‑t PDF verzió generálásához.
 
-**Q: Exportálhatom a munkafüzetet PDF‑be az XLSX helyett?**  
-A: Igen, hívja meg a `workbook.save("WaterfallChart.pdf", SaveFormat.PDF);`‑t PDF verzió generálásához.
+### Mi a teendő, ha több kategóriával szeretnék vízárapály diagramot létrehozni?
+Bővítse a adat‑tartományt mind az érték‑oszlopban, mind a kategória‑oszlopban, majd ennek megfelelően frissítse az `add` és a `setCategoryData` hívásokat.
 
-**Q: Mi a teendő, ha több kategóriával szeretnék vízárapály diagramot létrehozni?**  
-A: Bővítse a adat‑tartományt mind az érték‑oszlopban, mind a kategória‑oszlopban, majd ennek megfelelően frissítse az `add` és a `setCategoryData` hívásokat.
+### Van mód a pozitív és negatív sávok automatikus formázására?
+Iteráljon a `Series` gyűjteményen, és állítsa be a `FillFormat` színt az egyes értékek előjelének megfelelően; az Aspose.Cells lehetővé teszi a feltételes formázás programozott alkalmazását.
 
-**Q: Van mód a pozitív és negatív sávok automatikus formázására?**  
-A: Iteráljon a `Series` gyűjteményen, és állítsa be a `FillFormat` színt az egyes értékek előjelének megfelelően; az Aspose.Cells lehetővé teszi a feltételes formázás programozott alkalmazását.
-
-**Q: Támogatja az Aspose.Cells a diagramok dinamikus adatfrissítését?**  
-A: Igen. A cellaértékek módosítása után egyszerűen mentse újra a munkafüzetet – a diagram automatikusan tükrözi az új adatokat.
+### Támogatja az Aspose.Cells a diagramok dinamikus adatfrissítését?
+Igen. A cellaértékek módosítása után egyszerűen mentse újra a munkafüzetet – a diagram automatikusan tükrözi az új adatokat.
 
 ---
 

@@ -173,16 +173,21 @@ Bu eğitimde, Aspose.Cells for .NET kullanarak Excel çalışma sayfalarının a
 **Sonraki Adımlar**: Bu teknikleri uygulamalarınıza entegre etmeyi deneyin veya Aspose.Cells tarafından sunulan ek özelleştirme seçeneklerini deneyin.
 
 ## SSS Bölümü
-1. **Büyük Excel dosyalarını nasıl idare edebilirim?**
-   - Verimli bellek yönetimi kullanın ve çok büyük çalışma kitaplarını birden fazla oturum arasında bölmeyi düşünün.
-2. **Belirli sayfaları yalnızca PDF'ye dönüştürebilir miyim?**
-   - Evet, döngünüzde işlemek istediğiniz sayfaları indekslerine veya adlarına göre belirtin.
-3. **Çıktı dizinim yoksa ne olacak?**
-   - İstisnaları önlemek için dosyaları kaydetmeden önce dizinin oluşturulduğundan emin olun.
-4. **PDF çıktısını nasıl özelleştirebilirim?**
-   - Aspose.Cells, PDF dönüştürme sürecinde sayfa düzenini, yönlendirmeyi ve kaliteyi özelleştirmek için çeşitli ayarlar sunar.
-5. **Excel ve PDF dışında başka dosya formatları için destek var mı?**
-   - Evet, Aspose.Cells XLSX, CSV, HTML ve daha fazlası dahil olmak üzere bir dizi elektronik tablo formatını destekler.
+
+**Büyük Excel dosyalarını nasıl idare edebilirim?**  
+Verimli bellek yönetimi kullanın ve çok büyük çalışma kitaplarını birden fazla oturum arasında bölmeyi düşünün.
+
+**Belirli sayfaları yalnızca PDF'ye dönüştürebilir miyim?**  
+Evet, döngünüzde işlemek istediğiniz sayfaları indekslerine veya adlarına göre belirtin.
+
+**Çıktı dizinim yoksa ne olacak?**  
+İstisnaları önlemek için dosyaları kaydetmeden önce dizinin oluşturulduğundan emin olun.
+
+**PDF çıktısını nasıl özelleştirebilirim?**  
+Aspose.Cells, PDF dönüştürme sürecinde sayfa düzenini, yönlendirmeyi ve kaliteyi özelleştirmek için çeşitli ayarlar sunar.
+
+**Excel ve PDF dışında başka dosya formatları için destek var mı?**  
+Evet, Aspose.Cells XLSX, CSV, HTML ve daha fazlası dahil olmak üzere bir dizi elektronik tablo formatını destekler.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/cells/net/)

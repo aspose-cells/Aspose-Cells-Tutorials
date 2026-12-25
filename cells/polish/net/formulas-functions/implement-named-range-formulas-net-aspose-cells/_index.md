@@ -146,16 +146,20 @@ Teraz wiesz, jak implementować formuły nazwanych zakresów w zlokalizowanym ko
 
 ## Sekcja FAQ
 
-1. **Jak obsługiwać różne ustawienia regionalne w programie Excel za pomocą Aspose.Cells?**
-   - Dostosuj formuły za pomocą funkcji takich jak `INDIRECT` które dostosowują się do ustawień regionalnych.
-2. **Czy mogę zautomatyzować wiele skoroszytów jednocześnie?**
-   - Tak, poprzez iterowanie po zbiorach skoroszytów i stosowanie tej samej logiki.
-3. **Co zrobić, jeśli mój wzór nie zostanie poprawnie obliczony w języku niemieckim?**
-   - Sprawdź, czy występują różnice w składni specyficzne dla ustawień regionalnych lub użyj wbudowanych funkcji Aspose.Cells do lokalizacji.
-4. **Czy używanie zakresów nazwanych z formułami wiąże się z kosztami wydajnościowymi?**
-   - Generalnie minimalne, ale zapewniające efektywne wykorzystanie pamięci i pozwalające uniknąć niepotrzebnych ponownych obliczeń.
-5. **W jaki sposób mogę rozszerzyć to rozwiązanie na inne języki niż niemiecki?**
-   - Dostosuj ciągi formuł tak, aby odpowiadały konkretnym wymaganiom każdej lokalizacji.
+**Jak obsługiwać różne ustawienia regionalne w programie Excel za pomocą Aspose.Cells?**  
+Dostosuj formuły za pomocą funkcji takich jak `INDIRECT` które dostosowują się do ustawień regionalnych.
+
+**Czy mogę zautomatyzować wiele skoroszytów jednocześnie?**  
+Tak, poprzez iterowanie po zbiorach skoroszytów i stosowanie tej samej logiki.
+
+**Co zrobić, jeśli mój wzór nie zostanie poprawnie obliczony w języku niemieckim?**  
+Sprawdź, czy występują różnice w składni specyficzne dla ustawień regionalnych lub użyj wbudowanych funkcji Aspose.Cells do lokalizacji.
+
+**Czy używanie zakresów nazwanych z formułami wiąże się z kosztami wydajnościowymi?**  
+Generalnie minimalne, ale zapewniające efektywne wykorzystanie pamięci i pozwalające uniknąć niepotrzebnych ponownych obliczeń.
+
+**W jaki sposób mogę rozszerzyć to rozwiązanie na inne języki niż niemiecki?**  
+Dostosuj ciągi formuł tak, aby odpowiadały konkretnym wymaganiom każdej lokalizacji.
 
 ## Zasoby
 

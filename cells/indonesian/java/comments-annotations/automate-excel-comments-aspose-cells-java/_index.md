@@ -166,16 +166,20 @@ Langkah selanjutnya termasuk menjelajahi fitur-fitur Aspose.Cells yang lebih can
 
 ## GYIK szekció
 
-1. **Bagaimana cara menginstal Aspose.Cells untuk Java?**
-   - Gunakan Maven atau Gradle untuk menambahkannya sebagai dependensi dalam proyek Anda.
-2. **Használhatom az Aspose.Cells-t licenc nélkül?**
-   - Ya, tetapi ada batasannya. Pertimbangkan untuk memperoleh lisensi sementara atau penuh untuk akses tanpa batas.
-3. **Milyen fájlformátumokat támogat az Aspose.Cells?**
-   - Mendukung berbagai format Excel termasuk XLSX dan CSV, antara lain.
-4. **Mungkinkah mengotomatiskan tugas yang lebih dari sekadar memberi komentar?**
-   - Tentu saja! Anda dapat membuat diagram, melakukan analisis data, dan banyak lagi.
-5. **Bagaimana cara menangani kesalahan saat bekerja dengan file besar?**
-   - Terapkan penanganan pengecualian dan optimalkan kode Anda untuk manajemen memori yang lebih baik.
+**Bagaimana cara menginstal Aspose.Cells untuk Java?**  
+Gunakan Maven atau Gradle untuk menambahkannya sebagai dependensi dalam proyek Anda.
+
+**Használhatom az Aspose.Cells-t licenc nélkül?**  
+Ya, tetapi ada batasannya. Pertimbangkan untuk memperoleh lisensi sementara atau penuh untuk akses tanpa batas.
+
+**Milyen fájlformátumokat támogat az Aspose.Cells?**  
+Mendukung berbagai format Excel termasuk XLSX dan CSV, antara lain.
+
+**Mungkinkah mengotomatiskan tugas yang lebih dari sekadar memberi komentar?**  
+Tentu saja! Anda dapat membuat diagram, melakukan analisis data, dan banyak lagi.
+
+**Bagaimana cara menangani kesalahan saat bekerja dengan file besar?**  
+Terapkan penanganan pengecualian dan optimalkan kode Anda untuk manajemen memori yang lebih baik.
 
 ## Erőforrás
 

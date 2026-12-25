@@ -172,20 +172,20 @@ Om de functies van Aspose.Cells verder te verkennen, kunt u overwegen om in de u
 
 ## FAQ-sectie
 
-1. **Hoe verkrijg ik een tijdelijke licentie voor Aspose.Cells?**
-   Bezoek de [tijdelijke licentiepagina](https://purchase.aspose.com/temporary-license/) toepassen.
+**Hoe verkrijg ik een tijdelijke licentie voor Aspose.Cells?**  
+Bezoek de [tijdelijke licentiepagina](https://purchase.aspose.com/temporary-license/) toepassen.
 
-2. **Kan ik Aspose.Cells gebruiken met .NET Core of .NET 5/6?**
-   Ja, Aspose.Cells ondersteunt .NET Standard, waardoor het compatibel is met .NET Core en nieuwere versies.
+**Kan ik Aspose.Cells gebruiken met .NET Core of .NET 5/6?**  
+Ja, Aspose.Cells ondersteunt .NET Standard, waardoor het compatibel is met .NET Core en nieuwere versies.
 
-3. **Wat is het verschil tussen twee- en driekleurenschalen bij voorwaardelijke opmaak?**
-   Bij tweekleurenschalen wordt een kleurovergang tussen twee kleuren gebruikt, terwijl bij driekleurenschalen een tussenliggende kleur wordt gebruikt om de mediaanwaarden weer te geven.
+**Wat is het verschil tussen twee- en driekleurenschalen bij voorwaardelijke opmaak?**  
+Bij tweekleurenschalen wordt een kleurovergang tussen twee kleuren gebruikt, terwijl bij driekleurenschalen een tussenliggende kleur wordt gebruikt om de mediaanwaarden weer te geven.
 
-4. **Hoe kan ik fouten tijdens het opslaan van een werkmap oplossen?**
-   Zorg ervoor dat de bestandspaden correct zijn, controleer de schrijfmachtigingen voor de uitvoermap en controleer of uw Aspose.Cells-licentie geldig is.
+**Hoe kan ik fouten tijdens het opslaan van een werkmap oplossen?**  
+Zorg ervoor dat de bestandspaden correct zijn, controleer de schrijfmachtigingen voor de uitvoermap en controleer of uw Aspose.Cells-licentie geldig is.
 
-5. **Waar kan ik ondersteuning van de community vinden als ik problemen ondervind met Aspose.Cells?**
-   De [Aspose-forums](https://forum.aspose.com/c/cells/9) zijn een geweldige bron voor probleemoplossing en tips van zowel ontwikkelaars als het Aspose-team.
+**Waar kan ik ondersteuning van de community vinden als ik problemen ondervind met Aspose.Cells?**  
+De [Aspose-forums](https://forum.aspose.com/c/cells/9) zijn een geweldige bron voor probleemoplossing en tips van zowel ontwikkelaars als het Aspose-team.
 
 ## Bronnen
 - **Documentatie**: Uitgebreide handleidingen en API-referenties op [Aspose-documentatie](https://reference.aspose.com/cells/net/)

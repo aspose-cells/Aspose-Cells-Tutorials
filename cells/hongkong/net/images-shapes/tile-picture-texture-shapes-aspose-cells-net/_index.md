@@ -126,16 +126,21 @@ Console.WriteLine("TilePictureAsTextureInsideShape executed successfully.\r\n");
 **號召性用語：** 嘗試在您的下一個專案中實施此解決方案，看看它如何轉換您的 Excel 報表！
 
 ## 常見問題部分
-1. **將圖片平鋪為紋理的主要用途是什麼？**
-   - 透過重複形狀內的圖案來增強視覺吸引力和品牌認知。
-2. **我可以使用任何圖像格式作為紋理嗎？**
-   - 是的，Aspose.Cells 支援各種格式，如 PNG、JPEG、BMP 等，並且 PNG 支援透明度。
-3. **如何有效率地處理大型 Excel 文件？**
-   - 利用記憶體最佳化設定和批次等功能來有效管理資源使用情況。
-4. **Aspose.Cells 有哪些授權選項？**
-   - 選項包括免費試用、測試臨時許可證或購買用於生產的完整許可證。
-5. **在哪裡可以找到更多有關 Aspose.Cells 的資源？**
-   - 訪問 [Aspose 文檔](https://reference.aspose.com/cells/net/) 以及社區論壇以獲取詳細的指南和支援。
+
+**將圖片平鋪為紋理的主要用途是什麼？**  
+透過重複形狀內的圖案來增強視覺吸引力和品牌認知。
+
+**我可以使用任何圖像格式作為紋理嗎？**  
+是的，Aspose.Cells 支援各種格式，如 PNG、JPEG、BMP 等，並且 PNG 支援透明度。
+
+**如何有效率地處理大型 Excel 文件？**  
+利用記憶體最佳化設定和批次等功能來有效管理資源使用情況。
+
+**Aspose.Cells 有哪些授權選項？**  
+選項包括免費試用、測試臨時許可證或購買用於生產的完整許可證。
+
+**在哪裡可以找到更多有關 Aspose.Cells 的資源？**  
+訪問 [Aspose 文檔](https://reference.aspose.com/cells/net/) 以及社區論壇以獲取詳細的指南和支援。
 
 ## 資源
 - **文件:** [Aspose.Cells .NET參考](https://reference.aspose.com/cells/net/)

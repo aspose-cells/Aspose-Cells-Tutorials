@@ -174,16 +174,21 @@ Cambiar los datos de origen de una tabla dinámica con Aspose.Cells se puede uti
 En esta guía, aprendió a cambiar los datos de origen de una tabla dinámica utilizando **Aspose.Cells para Java**Este enfoque garantiza que todas las configuraciones permanezcan intactas mientras se actualiza el conjunto de datos subyacente. Para una exploración más profunda, considere experimentar con otras funciones de Aspose.Cells para aprovechar al máximo sus capacidades en sus proyectos.
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.Cells?**
-   - Aspose.Cells para Java es una biblioteca para administrar archivos de Excel mediante programación sin necesidad de tener instalado Microsoft Office.
-2. **¿Puedo actualizar varias tablas dinámicas a la vez?**
-   - Sí, itere sobre las hojas de trabajo y aplique cambios a cada tabla dinámica según sea necesario.
-3. **¿Cómo manejo las excepciones al guardar el archivo?**
-   - Utilice bloques try-catch para administrar cualquier excepción relacionada con el formato o IO durante la operación de guardado.
-4. **¿Qué son los rangos con nombre en Excel?**
-   - Los rangos con nombre le permiten definir una etiqueta para una celda o rango de celdas específico, lo que hace que sus fórmulas y funciones sean más legibles.
-5. **¿Aspose.Cells es de uso gratuito?**
-   - Si bien hay una prueba gratuita disponible, las funciones completas requieren la compra de una licencia.
+
+**¿Qué es Aspose.Cells?**  
+Aspose.Cells para Java es una biblioteca para administrar archivos de Excel mediante programación sin necesidad de tener instalado Microsoft Office.
+
+**¿Puedo actualizar varias tablas dinámicas a la vez?**  
+Sí, itere sobre las hojas de trabajo y aplique cambios a cada tabla dinámica según sea necesario.
+
+**¿Cómo manejo las excepciones al guardar el archivo?**  
+Utilice bloques try-catch para administrar cualquier excepción relacionada con el formato o IO durante la operación de guardado.
+
+**¿Qué son los rangos con nombre en Excel?**  
+Los rangos con nombre le permiten definir una etiqueta para una celda o rango de celdas específico, lo que hace que sus fórmulas y funciones sean más legibles.
+
+**¿Aspose.Cells es de uso gratuito?**  
+Si bien hay una prueba gratuita disponible, las funciones completas requieren la compra de una licencia.
 
 ## Recursos
 - [Documentación de Aspose.Cells](https://reference.aspose.com/cells/java/)

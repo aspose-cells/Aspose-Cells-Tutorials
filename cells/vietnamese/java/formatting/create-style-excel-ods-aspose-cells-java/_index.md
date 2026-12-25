@@ -145,16 +145,21 @@ Trong hướng dẫn này, bạn đã học cách tạo và định dạng tệp
 Khám phá các tính năng nâng cao hơn của Aspose.Cells như tạo biểu đồ, tính toán công thức và kỹ thuật bảo vệ sổ làm việc. Tham gia [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9) để cộng đồng hỗ trợ và thảo luận về các biện pháp thực hành tốt nhất.
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Cells dành cho Java là gì?**
-   - Một thư viện cho phép tạo, chỉnh sửa và định dạng các tệp Excel trong các ứng dụng Java.
-2. **Làm thế nào để bắt đầu sử dụng Aspose.Cells?**
-   - Tải xuống từ [Trang Tải xuống Aspose](https://releases.aspose.com/cells/java/), thiết lập môi trường của bạn bằng Maven hoặc Gradle và lấy giấy phép tạm thời để truy cập đầy đủ.
-3. **Aspose.Cells có thể xử lý tập dữ liệu lớn một cách hiệu quả không?**
-   - Có, với các kỹ thuật quản lý bộ nhớ và điều chỉnh JVM phù hợp.
-4. **Tôi có thể làm việc với những định dạng tệp nào khi sử dụng Aspose.Cells?**
-   - Excel (XLS/XLSX) và OpenDocument Spreadsheet (ODS), cùng nhiều định dạng khác.
-5. **Làm thế nào để định dạng các ô trong tệp ODS?**
-   - Sử dụng các phương pháp như `OdsPageBackground` để thiết lập màu sắc, phông chữ và đường viền theo chương trình.
+
+**Aspose.Cells dành cho Java là gì?**  
+Một thư viện cho phép tạo, chỉnh sửa và định dạng các tệp Excel trong các ứng dụng Java.
+
+**Làm thế nào để bắt đầu sử dụng Aspose.Cells?**  
+Tải xuống từ [Trang Tải xuống Aspose](https://releases.aspose.com/cells/java/), thiết lập môi trường của bạn bằng Maven hoặc Gradle và lấy giấy phép tạm thời để truy cập đầy đủ.
+
+**Aspose.Cells có thể xử lý tập dữ liệu lớn một cách hiệu quả không?**  
+Có, với các kỹ thuật quản lý bộ nhớ và điều chỉnh JVM phù hợp.
+
+**Tôi có thể làm việc với những định dạng tệp nào khi sử dụng Aspose.Cells?**  
+Excel (XLS/XLSX) và OpenDocument Spreadsheet (ODS), cùng nhiều định dạng khác.
+
+**Làm thế nào để định dạng các ô trong tệp ODS?**  
+Sử dụng các phương pháp như `OdsPageBackground` để thiết lập màu sắc, phông chữ và đường viền theo chương trình.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Java Aspose.Cells](https://reference.aspose.com/cells/java/)

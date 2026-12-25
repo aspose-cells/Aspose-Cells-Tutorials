@@ -137,16 +137,20 @@ Per approfondire ulteriormente, si consiglia di approfondire le funzionalità pi
 
 ## Sezione FAQ
 
-1. **Che cos'è Aspose.Cells per .NET?**
-   - Una libreria progettata per manipolare programmaticamente i file Excel nelle applicazioni .NET.
-2. **Come posso gestire file Excel di grandi dimensioni con Aspose.Cells?**
-   - Elaborare i dati in blocchi e garantire che vengano seguite pratiche efficienti di gestione della memoria.
-3. **Posso utilizzare Aspose.Cells senza licenza per la produzione?**
-   - Per l'uso commerciale oltre il periodo di prova è necessaria una licenza temporanea o acquistata.
-4. **Cosa succede se l'indice del mio grafico non esiste?**
-   - Assicurati che il tuo codice controlli se il grafico esiste prima di accedervi per evitare errori di runtime.
-5. **Come posso personalizzare ulteriormente le etichette degli assi?**
-   - Esplora la documentazione di Aspose.Cells per scoprire metodi che consentono una personalizzazione dettagliata degli elementi del grafico.
+**Che cos'è Aspose.Cells per .NET?**  
+Una libreria progettata per manipolare programmaticamente i file Excel nelle applicazioni .NET.
+
+**Come posso gestire file Excel di grandi dimensioni con Aspose.Cells?**  
+Elaborare i dati in blocchi e garantire che vengano seguite pratiche efficienti di gestione della memoria.
+
+**Posso utilizzare Aspose.Cells senza licenza per la produzione?**  
+Per l'uso commerciale oltre il periodo di prova è necessaria una licenza temporanea o acquistata.
+
+**Cosa succede se l'indice del mio grafico non esiste?**  
+Assicurati che il tuo codice controlli se il grafico esiste prima di accedervi per evitare errori di runtime.
+
+**Come posso personalizzare ulteriormente le etichette degli assi?**  
+Esplora la documentazione di Aspose.Cells per scoprire metodi che consentono una personalizzazione dettagliata degli elementi del grafico.
 
 ## Risorse
 - [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/net/)

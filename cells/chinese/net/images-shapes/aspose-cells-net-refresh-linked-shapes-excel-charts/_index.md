@@ -156,20 +156,20 @@ workbook.Save(outputDir + "outputRefreshValueOfLinkedShapes.pdf", SaveFormat.Pdf
 
 ## 常见问题解答部分
 
-1. **Excel 中的链接形状是什么？**
-   - 链接形状是指根据特定单元格的数据动态更新的对象。
+**Excel 中的链接形状是什么？**  
+链接形状是指根据特定单元格的数据动态更新的对象。
 
-2. **我可以将 Aspose.Cells for .NET 与任何版本的 Excel 一起使用吗？**
-   - 是的，但请检查 Aspose.Cells 文档中支持的版本以确保兼容性。
+**我可以将 Aspose.Cells for .NET 与任何版本的 Excel 一起使用吗？**  
+是的，但请检查 Aspose.Cells 文档中支持的版本以确保兼容性。
 
-3. **如何处理工作簿加载期间的错误？**
-   - 使用 try-catch 块来捕获异常并有效地调试问题。
+**如何处理工作簿加载期间的错误？**  
+使用 try-catch 块来捕获异常并有效地调试问题。
 
-4. **有没有办法一次更新多个链接的形状？**
-   - 循环遍历每个形状并根据需要使用 Aspose.Cells API 方法应用更新。
+**有没有办法一次更新多个链接的形状？**  
+循环遍历每个形状并根据需要使用 Aspose.Cells API 方法应用更新。
 
-5. **Aspose.Cells 可以使用外部数据源刷新电子表格中的链接吗？**
-   - 是的，但请确保在执行更新时数据源是可访问的。
+**Aspose.Cells 可以使用外部数据源刷新电子表格中的链接吗？**  
+是的，但请确保在执行更新时数据源是可访问的。
 
 ## 资源
 - [Aspose.Cells文档](https://reference.aspose.com/cells/net/)

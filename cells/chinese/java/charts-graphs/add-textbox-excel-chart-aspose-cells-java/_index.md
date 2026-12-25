@@ -194,23 +194,6 @@ workbook.save(outDir + "/ATBoxControl_out.xls", SaveFormat.EXCEL_97_TO_2003);
 
 **下一步：** 进一步尝试不同样式或探索 Aspose.Cells 提供的其他图表类型。访问他们的文档于[Aspose 参考](https://reference.aspose.com/cells/java/)获取更高级的功能。
 
-## 常见问题解答
-
-1. **我可以向图表添加多个 TextBox 吗？**
-   - 可以，您可以根据需要使用不同坐标多次调用 `addTextBoxInChart` 方法。
-
-2. **如果我的 Excel 文件没有图表会怎样？**
-   - 试图访问不存在的图表会抛出异常。请确保工作簿中至少包含一个图表后再继续操作。
-
-3. **是否可以将文件保存为 .xls 之外的格式？**
-   - 可以，您可以使用不同的 `SaveFormat` 选项，如 `XLSX`，根据需求选择。
-
-4. **如何在文件操作期间处理异常？**
-   - 在文件加载和保存操作周围实现 try‑catch 块，以优雅地管理错误。
-
-5. **Aspose.Cells for Java 能否与其他编程语言一起使用？**
-   - 虽然本指南侧重于 Java，Aspose.Cells 也提供 .NET、C++ 等版本。查看他们的[文档](https://reference.aspose.com/cells/java/)获取针对特定语言的指南。
-
 ## 常见问答
 
 **Q: 添加 TextBox 会影响图表性能吗？**  
@@ -227,6 +210,21 @@ A: 购买的 Aspose.Cells 许可证会移除所有评估限制，是生产环境
 
 **Q: 在哪里可以找到更多图表操作示例？**  
 A: 官方 Aspose.Cells 文档和示例库包含大量场景，包括动态系列、图表类型和样式等。
+
+**Q: 我可以向图表添加多个 TextBox 吗？**  
+A: 可以，您可以根据需要使用不同坐标多次调用 `addTextBoxInChart` 方法。
+
+**Q: 如果我的 Excel 文件没有图表会怎样？**  
+A: 试图访问不存在的图表会抛出异常。请确保工作簿中至少包含一个图表后再继续操作。
+
+**Q: 是否可以将文件保存为 .xls 之外的格式？**  
+A: 可以，您可以使用不同的 `SaveFormat` 选项，如 `XLSX`，根据需求选择。
+
+**Q: 如何在文件操作期间处理异常？**  
+A: 在文件加载和保存操作周围实现 try‑catch 块，以优雅地管理错误。
+
+**Q: Aspose.Cells for Java 能否与其他编程语言一起使用？**  
+A: 虽然本指南侧重于 Java，Aspose.Cells 也提供 .NET、C++ 等版本。查看他们的[文档](https://reference.aspose.com/cells/java/)获取针对特定语言的指南。
 
 ## 资源
 

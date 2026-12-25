@@ -152,16 +152,21 @@ In deze tutorial hebben we uitgelegd hoe je grafieken in een Excel-werkmap kunt 
 **Volgende stappen:** Experimenteer met andere grafiekmanipulatiefuncties die Aspose.Cells biedt of ontdek de mogelijkheden ervan in verschillende scenario's, zoals het verwerken van meerdere bladen of het automatiseren van hele workflows.
 
 ## FAQ-sectie
-1. **Hoe installeer ik Aspose.Cells voor niet-Maven/Gradle-projecten?**
-   - Download de JAR van [Aspose-downloads](https://releases.aspose.com/cells/java/) en voeg het handmatig toe aan het buildpad van uw project.
-2. **Kan ik meerdere grafieken in één werkmap verplaatsen?**
-   - Ja, herhaal `worksheet.getCharts()` om elke grafiek afzonderlijk te openen en te wijzigen.
-3. **Wat als mijn Excel-bestand met een wachtwoord is beveiligd?**
-   - Gebruik de ontsleutelingsfuncties van Aspose.Cells om het bestand te ontgrendelen voordat u het laadt.
-4. **Wordt er ondersteuning geboden voor andere bestandsformaten, zoals CSV of XLSX?**
-   - Ja, Aspose.Cells ondersteunt verschillende bestandsindelingen. Zorg ervoor dat u de juiste laadopties voor elk type gebruikt.
-5. **Waar kan ik meer geavanceerde grafiekmanipulatietechnieken vinden?**
-   - Uitchecken [De uitgebreide documentatie van Aspose](https://reference.aspose.com/cells/java/) en verken hun communityforums voor aanvullende inzichten.
+
+**Hoe installeer ik Aspose.Cells voor niet-Maven/Gradle-projecten?**  
+Download de JAR van [Aspose-downloads](https://releases.aspose.com/cells/java/) en voeg het handmatig toe aan het buildpad van uw project.
+
+**Kan ik meerdere grafieken in één werkmap verplaatsen?**  
+Ja, herhaal `worksheet.getCharts()` om elke grafiek afzonderlijk te openen en te wijzigen.
+
+**Wat als mijn Excel-bestand met een wachtwoord is beveiligd?**  
+Gebruik de ontsleutelingsfuncties van Aspose.Cells om het bestand te ontgrendelen voordat u het laadt.
+
+**Wordt er ondersteuning geboden voor andere bestandsformaten, zoals CSV of XLSX?**  
+Ja, Aspose.Cells ondersteunt verschillende bestandsindelingen. Zorg ervoor dat u de juiste laadopties voor elk type gebruikt.
+
+**Waar kan ik meer geavanceerde grafiekmanipulatietechnieken vinden?**  
+Uitchecken [De uitgebreide documentatie van Aspose](https://reference.aspose.com/cells/java/) en verken hun communityforums voor aanvullende inzichten.
 
 ## Bronnen
 - **Documentatie**: Ontdek uitgebreide gidsen op [Aspose-documentatie](https://reference.aspose.com/cells/java/).

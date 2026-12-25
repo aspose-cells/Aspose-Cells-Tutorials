@@ -173,16 +173,20 @@ Je hebt nu geleerd hoe je Aspose.Cells voor .NET kunt gebruiken om specifieke ce
 
 ## FAQ-sectie
 
-1. **Kan ik Aspose.Cells gebruiken voor grote Excel-bestanden?**
-   - Ja, Aspose.Cells is geoptimaliseerd om grote bestanden efficiënt te verwerken.
-2. **Zijn er kosten verbonden aan het gebruik van Aspose.Cells?**
-   - Er zijn zowel gratis als betaalde opties beschikbaar, inclusief proeflicenties.
-3. **Hoe werk ik Aspose.Cells bij in mijn project?**
-   - Gebruik de NuGet Package Manager om uw pakket bij te werken naar de nieuwste versie.
-4. **Kan Aspose.Cells met andere programmeertalen dan C# werken?**
-   - Ja, het ondersteunt meerdere platforms en talen, zoals Java, Python, etc.
-5. **Welke ondersteuningsopties zijn beschikbaar als ik problemen ondervind?**
-   - Bekijk de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9) voor hulp.
+**Kan ik Aspose.Cells gebruiken voor grote Excel-bestanden?**  
+Ja, Aspose.Cells is geoptimaliseerd om grote bestanden efficiënt te verwerken.
+
+**Zijn er kosten verbonden aan het gebruik van Aspose.Cells?**  
+Er zijn zowel gratis als betaalde opties beschikbaar, inclusief proeflicenties.
+
+**Hoe werk ik Aspose.Cells bij in mijn project?**  
+Gebruik de NuGet Package Manager om uw pakket bij te werken naar de nieuwste versie.
+
+**Kan Aspose.Cells met andere programmeertalen dan C# werken?**  
+Ja, het ondersteunt meerdere platforms en talen, zoals Java, Python, etc.
+
+**Welke ondersteuningsopties zijn beschikbaar als ik problemen ondervind?**  
+Bekijk de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9) voor hulp.
 
 ## Bronnen
 

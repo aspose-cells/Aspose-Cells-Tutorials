@@ -132,16 +132,21 @@ Ce guide vous permet de générer des feuilles de calcul avec des polices par d�
 **Prochaines étapes :** Mettez en œuvre ces méthodes dans un scénario réel au sein de votre organisation pour en découvrir les avantages de première main.
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Cells .NET ?**
-   - Une bibliothèque puissante pour la gestion des feuilles de calcul, permettant aux développeurs de lire, d'écrire et de manipuler des fichiers Excel par programmation.
-2. **Comment gérer les polices manquantes dans le rendu de ma feuille de calcul ?**
-   - Définissez une police par défaut à l'aide de la `DefaultFont` propriété dans `ImageOrPrintOptions`, garantissant un affichage cohérent du texte.
-3. **Aspose.Cells peut-il également restituer des PDF ?**
-   - Oui, il prend en charge divers formats de sortie, notamment les fichiers PDF, Excel et les images.
-4. **Quelles sont les meilleures pratiques pour optimiser les performances avec Aspose.Cells ?**
-   - Utilisez des pratiques efficaces de gestion de la mémoire et ajustez les options de rendu pour équilibrer la qualité et les performances.
-5. **Où puis-je trouver plus de ressources sur l'utilisation d'Aspose.Cells .NET ?**
-   - Visitez le [Documentation Aspose](https://reference.aspose.com/cells/net/) pour des guides et des exemples complets.
+
+**Qu'est-ce qu'Aspose.Cells .NET ?**  
+Une bibliothèque puissante pour la gestion des feuilles de calcul, permettant aux développeurs de lire, d'écrire et de manipuler des fichiers Excel par programmation.
+
+**Comment gérer les polices manquantes dans le rendu de ma feuille de calcul ?**  
+Définissez une police par défaut à l'aide de la `DefaultFont` propriété dans `ImageOrPrintOptions`, garantissant un affichage cohérent du texte.
+
+**Aspose.Cells peut-il également restituer des PDF ?**  
+Oui, il prend en charge divers formats de sortie, notamment les fichiers PDF, Excel et les images.
+
+**Quelles sont les meilleures pratiques pour optimiser les performances avec Aspose.Cells ?**  
+Utilisez des pratiques efficaces de gestion de la mémoire et ajustez les options de rendu pour équilibrer la qualité et les performances.
+
+**Où puis-je trouver plus de ressources sur l'utilisation d'Aspose.Cells .NET ?**  
+Visitez le [Documentation Aspose](https://reference.aspose.com/cells/net/) pour des guides et des exemples complets.
 
 ## Ressources
 - **Documentation**: [Documentation d'Aspose.Cells pour .NET](https://reference.aspose.com/cells/net/)

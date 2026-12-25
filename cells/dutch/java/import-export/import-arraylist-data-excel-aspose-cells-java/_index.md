@@ -144,20 +144,20 @@ Voor verdere verkenning kunt u experimenteren met geavanceerdere functies van As
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Cells?**
-   - Aspose.Cells is een bibliotheek waarmee Java-toepassingen Excel-bestanden programmatisch kunnen lezen, schrijven en bewerken.
+**Wat is Aspose.Cells?**  
+Aspose.Cells is een bibliotheek waarmee Java-toepassingen Excel-bestanden programmatisch kunnen lezen, schrijven en bewerken.
 
-2. **Kan ik gegevens in meerdere werkbladen importeren?**
-   - Ja, u kunt elk werkblad openen via de index of naam en de `importArrayList` methode dienovereenkomstig.
+**Kan ik gegevens in meerdere werkbladen importeren?**  
+Ja, u kunt elk werkblad openen via de index of naam en de `importArrayList` methode dienovereenkomstig.
 
-3. **Wordt er ondersteuning geboden voor andere collecties naast ArrayList?**
-   - Aspose.Cells ondersteunt het importeren van verschillende Java-verzamelingen, zoals List, Vector, etc.
+**Wordt er ondersteuning geboden voor andere collecties naast ArrayList?**  
+Aspose.Cells ondersteunt het importeren van verschillende Java-verzamelingen, zoals List, Vector, etc.
 
-4. **Hoe ga ik om met grote datasets met Aspose.Cells?**
-   - Optimaliseer JVM-instellingen en verwerk gegevens in batches om het geheugen efficiënt te beheren.
+**Hoe ga ik om met grote datasets met Aspose.Cells?**  
+Optimaliseer JVM-instellingen en verwerk gegevens in batches om het geheugen efficiënt te beheren.
 
-5. **Waar kan ik hulp krijgen als ik problemen ondervind?**
-   - Bezoek de [Aspose-ondersteuningsforum](https://forum.aspose.com/c/cells/9) voor hulp van leden van de gemeenschap en deskundigen.
+**Waar kan ik hulp krijgen als ik problemen ondervind?**  
+Bezoek de [Aspose-ondersteuningsforum](https://forum.aspose.com/c/cells/9) voor hulp van leden van de gemeenschap en deskundigen.
 
 ## Bronnen
 

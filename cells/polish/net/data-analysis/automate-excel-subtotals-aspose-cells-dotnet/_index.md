@@ -140,20 +140,20 @@ Wypróbuj to rozwiązanie już dziś i zobacz, ile czasu możesz zaoszczędzić 
 
 ## Sekcja FAQ (H2)
 
-1. **Jak obsługiwać duże pliki Excela za pomocą Aspose.Cells?** 
-   Rozważ wykorzystanie praktyk oszczędzających pamięć, takich jak strumieniowe przesyłanie danych lub optymalizacja wzorców dostępu do komórek.
-   
-2. **Czy mogę używać Aspose.Cells dla .NET bez zakupu licencji?**
-   Tak, możesz zacząć od bezpłatnego okresu próbnego, a później uzyskać tymczasową lub pełną licencję, jeśli zajdzie taka potrzeba.
+**Jak obsługiwać duże pliki Excela za pomocą Aspose.Cells?**  
+Rozważ wykorzystanie praktyk oszczędzających pamięć, takich jak strumieniowe przesyłanie danych lub optymalizacja wzorców dostępu do komórek.
 
-3. **Jakie są najczęstsze błędy przy stosowaniu sum częściowych?**
-   Upewnij się, że `CellArea` jest poprawnie zdefiniowany, aby uniknąć wyjątków wykraczających poza zakres.
+**Czy mogę używać Aspose.Cells dla .NET bez zakupu licencji?**  
+Tak, możesz zacząć od bezpłatnego okresu próbnego, a później uzyskać tymczasową lub pełną licencję, jeśli zajdzie taka potrzeba.
 
-4. **Czy Aspose.Cells jest kompatybilny ze wszystkimi wersjami programu Excel?**
-   Tak, obsługuje różne formaty, w tym XLS, XLSX i CSV.
+**Jakie są najczęstsze błędy przy stosowaniu sum częściowych?**  
+Upewnij się, że `CellArea` jest poprawnie zdefiniowany, aby uniknąć wyjątków wykraczających poza zakres.
 
-5. **W jaki sposób mogę przyczynić się do rozwoju społeczności Aspose lub uzyskać wsparcie?**
-   Odwiedzać [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9) w celu uzyskania pomocy lub podzielenia się swoimi spostrzeżeniami z innymi użytkownikami.
+**Czy Aspose.Cells jest kompatybilny ze wszystkimi wersjami programu Excel?**  
+Tak, obsługuje różne formaty, w tym XLS, XLSX i CSV.
+
+**W jaki sposób mogę przyczynić się do rozwoju społeczności Aspose lub uzyskać wsparcie?**  
+Odwiedzać [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9) w celu uzyskania pomocy lub podzielenia się swoimi spostrzeżeniami z innymi użytkownikami.
 
 ## Zasoby
 

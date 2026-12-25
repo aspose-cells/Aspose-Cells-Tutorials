@@ -174,20 +174,20 @@ Bu eğitimde, Aspose.Cells for .NET kullanarak Excel dilimleyici özelliklerini 
 
 ## SSS Bölümü
 
-1. **Serbest yüzen ve sabit dilimleyiciler arasındaki fark nedir?**
-   - Serbestçe hareket eden dilimleyiciler çalışma sayfası üzerinde hareket ettirilebilirken, sabit dilimleyiciler belirli hücrelere sabitlenmiş halde kalır.
+**Serbest yüzen ve sabit dilimleyiciler arasındaki fark nedir?**  
+Serbestçe hareket eden dilimleyiciler çalışma sayfası üzerinde hareket ettirilebilirken, sabit dilimleyiciler belirli hücrelere sabitlenmiş halde kalır.
 
-2. **Tablo içermeyen Excel dosyalarında dilimleyicileri kullanabilir miyim?**
-   - Dilimleyiciler genellikle tablolara veya PivotTable'lara bağlanır. Önce verilerinizi bir tablo biçimine dönüştürmeniz gerekebilir.
+**Tablo içermeyen Excel dosyalarında dilimleyicileri kullanabilir miyim?**  
+Dilimleyiciler genellikle tablolara veya PivotTable'lara bağlanır. Önce verilerinizi bir tablo biçimine dönüştürmeniz gerekebilir.
 
-3. **Aspose.Cells için geçici lisansı nasıl alabilirim?**
-   - Ziyaret etmek [Aspose'un Geçici Lisans Sayfası](https://purchase.aspose.com/temporary-license/) ve verilen talimatları izleyin.
+**Aspose.Cells için geçici lisansı nasıl alabilirim?**  
+Ziyaret etmek [Aspose'un Geçici Lisans Sayfası](https://purchase.aspose.com/temporary-license/) ve verilen talimatları izleyin.
 
-4. **Dilimleyicileri program aracılığıyla eklerken yapılan yaygın hatalar nelerdir?**
-   - Excel dosyanızın geçerli tablolar veya PivotTable'lar içerdiğinden emin olun. Yanlış tablo başvuruları çalışma zamanı istisnalarına yol açabilir.
+**Dilimleyicileri program aracılığıyla eklerken yapılan yaygın hatalar nelerdir?**  
+Excel dosyanızın geçerli tablolar veya PivotTable'lar içerdiğinden emin olun. Yanlış tablo başvuruları çalışma zamanı istisnalarına yol açabilir.
 
-5. **Dilimleyici stillerini program aracılığıyla değiştirebilir miyim?**
-   - Evet, Aspose.Cells çeşitli özellikler ve yöntemler kullanarak dilimleyici stillerini özelleştirmenize olanak tanır.
+**Dilimleyici stillerini program aracılığıyla değiştirebilir miyim?**  
+Evet, Aspose.Cells çeşitli özellikler ve yöntemler kullanarak dilimleyici stillerini özelleştirmenize olanak tanır.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/)

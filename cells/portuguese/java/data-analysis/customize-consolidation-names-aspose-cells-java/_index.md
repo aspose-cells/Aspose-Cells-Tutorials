@@ -156,20 +156,20 @@ Experimente e veja como nomes de consolidação personalizados podem melhorar se
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.Cells?**  
-   Aspose.Cells é uma biblioteca poderosa que permite aos desenvolvedores trabalhar com arquivos do Excel programaticamente sem precisar instalar o Microsoft Office.
+**O que é Aspose.Cells?**  
+Aspose.Cells é uma biblioteca poderosa que permite aos desenvolvedores trabalhar com arquivos do Excel programaticamente sem precisar instalar o Microsoft Office.
 
-2. **Posso personalizar outros nomes de funções?**  
-   Sim, você pode estender o `GlobalizationSettings` classe para personalizar funções adicionais conforme necessário.
+**Posso personalizar outros nomes de funções?**  
+Sim, você pode estender o `GlobalizationSettings` classe para personalizar funções adicionais conforme necessário.
 
-3. **Como lidar com grandes conjuntos de dados de forma eficiente?**  
-   Monitore o uso de memória e ajuste as configurações da JVM para obter desempenho ideal ao processar arquivos grandes do Excel.
+**Como lidar com grandes conjuntos de dados de forma eficiente?**  
+Monitore o uso de memória e ajuste as configurações da JVM para obter desempenho ideal ao processar arquivos grandes do Excel.
 
-4. **Existe um limite para personalizar nomes no Aspose.Cells?**  
-   As personalizações estão sujeitas aos métodos disponíveis dentro `GlobalizationSettings`. Sempre verifique a documentação mais recente para atualizações.
+**Existe um limite para personalizar nomes no Aspose.Cells?**  
+As personalizações estão sujeitas aos métodos disponíveis dentro `GlobalizationSettings`. Sempre verifique a documentação mais recente para atualizações.
 
-5. **E se minha licença não for aplicada imediatamente?**  
-   Certifique-se de que seu arquivo de licença esteja localizado corretamente e acessível pelo ambiente de execução do seu aplicativo.
+**E se minha licença não for aplicada imediatamente?**  
+Certifique-se de que seu arquivo de licença esteja localizado corretamente e acessível pelo ambiente de execução do seu aplicativo.
 
 ## Recursos
 

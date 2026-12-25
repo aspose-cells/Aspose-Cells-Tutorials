@@ -177,16 +177,20 @@ Bu eğitimde, Java için Aspose.Cells'in çalışma sayfası işlemlerini etkili
 
 ## SSS Bölümü
 
-1. **Maven'da Aspose.Cells sürümünü nasıl değiştirebilirim?**
-   - Güncelle `<version>` etiketini ekle `pom.xml`.
-2. **Bir çalışma sayfasında yalnızca belirli işlemleri sınırlayabilir miyim?**
-   - Evet, Aspose.Cells her işlem için izinleri özelleştirmenize olanak tanır.
-3. **Koruma ayarları beklendiği gibi uygulanmazsa ne yapmalıyım?**
-   - Çalışma kitabını kaydetmeden önce tüm koruma yöntemlerinin çağrıldığından emin olun ve dosya yollarını doğrulayın.
-4. **Aspose.Cells'i Java ile kullanmanın herhangi bir sınırlaması var mı?**
-   - Güçlü olmasının yanı sıra, sisteminizin büyük dosyalar için bellek gereksinimlerini karşıladığından emin olun.
-5. **Sorun yaşarsam nasıl destek alabilirim?**
-   - Ziyaret etmek [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9) Topluluk ve uzman yardımı için.
+**Maven'da Aspose.Cells sürümünü nasıl değiştirebilirim?**  
+Güncelle `<version>` etiketini ekle `pom.xml`.
+
+**Bir çalışma sayfasında yalnızca belirli işlemleri sınırlayabilir miyim?**  
+Evet, Aspose.Cells her işlem için izinleri özelleştirmenize olanak tanır.
+
+**Koruma ayarları beklendiği gibi uygulanmazsa ne yapmalıyım?**  
+Çalışma kitabını kaydetmeden önce tüm koruma yöntemlerinin çağrıldığından emin olun ve dosya yollarını doğrulayın.
+
+**Aspose.Cells'i Java ile kullanmanın herhangi bir sınırlaması var mı?**  
+Güçlü olmasının yanı sıra, sisteminizin büyük dosyalar için bellek gereksinimlerini karşıladığından emin olun.
+
+**Sorun yaşarsam nasıl destek alabilirim?**  
+Ziyaret etmek [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9) Topluluk ve uzman yardımı için.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Cells Java Belgeleri](https://reference.aspose.com/cells/java/)

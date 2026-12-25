@@ -162,20 +162,21 @@ Agora, você já deve ter uma sólida compreensão de como carregar pastas de tr
 Nós encorajamos você a tentar implementar essas soluções em seus próprios projetos!
 
 ## Seção de perguntas frequentes (H2)
-1. **Como instalo o Aspose.Cells para Java?**
-   - Você pode adicioná-lo via Maven ou Gradle, conforme mostrado na seção de configuração.
 
-2. **Posso iterar em várias planilhas?**
-   - Sim, use um loop para acessar cada planilha e aplicar métodos de iteração de células.
+**Como instalo o Aspose.Cells para Java?**  
+Você pode adicioná-lo via Maven ou Gradle, conforme mostrado na seção de configuração.
 
-3. **Qual é a melhor maneira de lidar com arquivos grandes do Excel?**
-   - Utilize técnicas de streaming e gerenciamento eficiente de memória.
+**Posso iterar em várias planilhas?**  
+Sim, use um loop para acessar cada planilha e aplicar métodos de iteração de células.
 
-4. **O Aspose.Cells Java é gratuito para uso comercial?**
-   - Uma versão de teste está disponível; você precisa de uma licença para uso comercial.
+**Qual é a melhor maneira de lidar com arquivos grandes do Excel?**  
+Utilize técnicas de streaming e gerenciamento eficiente de memória.
 
-5. **Como depuro problemas de iteração de células?**
-   - Verifique as definições de intervalo e garanta o carregamento correto da pasta de trabalho.
+**O Aspose.Cells Java é gratuito para uso comercial?**  
+Uma versão de teste está disponível; você precisa de uma licença para uso comercial.
+
+**Como depuro problemas de iteração de células?**  
+Verifique as definições de intervalo e garanta o carregamento correto da pasta de trabalho.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/cells/java/)

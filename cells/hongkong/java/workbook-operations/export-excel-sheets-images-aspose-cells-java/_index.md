@@ -126,16 +126,22 @@ ImageIO.write(img1, "jpg", new File(dataDir + "/GTOfWorksheet_out.jpg"));
 現在，您已經掌握了使用 Aspose.Cells for Java 將 Excel 表格匯出為影像的方法。這項技能可以讓您將複雜的電子表格轉換為視覺上吸引人的圖像，適合用於簡報或報告。繼續探索 Aspose.Cells 的其他功能，並考慮將其與其他系統整合以增強資料管理功能。
 準備好在您的專案中實施這些解決方案了嗎？嘗試提供的程式碼片段並探索更多文檔 [Aspose 的文件頁面](https://reference。aspose.com/cells/java/).
 ## 常見問題部分
-1. **如何將影像格式從 JPEG 變更為 PNG？**
-   - 調整 `setImageType(ImageType.PNG);` 在影像選項配置中。
-2. **我可以將多個工作表匯出為單獨的圖像嗎？**
-   - 是的，使用循環遍歷每個工作表 `getWorksheets().toArray()` 並單獨渲染它們。
-3. **如果我匯出的影像品質較低怎麼辦？**
-   - 增加解析度設定以獲得更好的清晰度。
-4. **如何使用 Aspose.Cells 高效處理大型 Excel 檔案？**
-   - 考慮一次載入一張表或利用串流功能來管理記憶體使用量。
-5. **這個過程可以用批次腳本自動完成嗎？**
-   - 是的，將您的 Java 程式碼包裝在 shell 或批次腳本中以實現自動化。
+
+**如何將影像格式從 JPEG 變更為 PNG？**  
+調整 `setImageType(ImageType.PNG);` 在影像選項配置中。
+
+**我可以將多個工作表匯出為單獨的圖像嗎？**  
+是的，使用循環遍歷每個工作表 `getWorksheets().toArray()` 並單獨渲染它們。
+
+**如果我匯出的影像品質較低怎麼辦？**  
+增加解析度設定以獲得更好的清晰度。
+
+**如何使用 Aspose.Cells 高效處理大型 Excel 檔案？**  
+考慮一次載入一張表或利用串流功能來管理記憶體使用量。
+
+**這個過程可以用批次腳本自動完成嗎？**  
+是的，將您的 Java 程式碼包裝在 shell 或批次腳本中以實現自動化。
+
 ## 資源
 - [文件](https://reference.aspose.com/cells/java/)
 - [下載 Aspose.Cells](https://releases.aspose.com/cells/java/)

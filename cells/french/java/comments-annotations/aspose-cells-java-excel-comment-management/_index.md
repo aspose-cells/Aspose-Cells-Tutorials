@@ -155,13 +155,18 @@ Ce tutoriel a exploré l'utilisation d'Aspose.Cells pour Java pour gérer effica
 - Plongez plus profondément dans le réglage des performances pour le traitement Excel à grande échelle.
 **Appel à l'action :** Essayez d’implémenter cette solution dans votre prochain projet Java et voyez comment elle améliore la productivité !
 ## Section FAQ
-1. **Comment gérer les erreurs lors du chargement d’un classeur ?**
-   - Assurez-vous que le chemin du fichier est correct et utilisez les blocs try-catch pour gérer les exceptions avec élégance.
-2. **Aspose.Cells peut-il fonctionner avec des fichiers Excel basés sur le cloud ?**
-   - Oui, en s’intégrant à des solutions de stockage cloud comme AWS S3 ou Azure Blob Storage.
-3. **Que faire si je dois supprimer tous les commentaires d’une feuille de calcul ?**
-   - Itérer sur le `CommentCollection` et utiliser `removeAt(index)` pour chaque commentaire.
-4. **Est-il possible d'ajouter de nouveaux commentaires en fil de discussion par programmation ?**
-   - Oui, en utilisant des méthodes comme `addThreadedComment(String cellName, String text)` sur le `CommentCollection`.
-5. **Comment gérer efficacement les gros classeurs ?**
-   - Chargez uniquement les feuilles nécessaires et optimisez l'utilisation de la mémoire en traitant les données par blocs.
+
+**Comment gérer les erreurs lors du chargement d’un classeur ?**  
+Assurez-vous que le chemin du fichier est correct et utilisez les blocs try-catch pour gérer les exceptions avec élégance.
+
+**Aspose.Cells peut-il fonctionner avec des fichiers Excel basés sur le cloud ?**  
+Oui, en s’intégrant à des solutions de stockage cloud comme AWS S3 ou Azure Blob Storage.
+
+**Que faire si je dois supprimer tous les commentaires d’une feuille de calcul ?**  
+Itérer sur le `CommentCollection` et utiliser `removeAt(index)` pour chaque commentaire.
+
+**Est-il possible d'ajouter de nouveaux commentaires en fil de discussion par programmation ?**  
+Oui, en utilisant des méthodes comme `addThreadedComment(String cellName, String text)` sur le `CommentCollection`.
+
+**Comment gérer efficacement les gros classeurs ?**  
+Chargez uniquement les feuilles nécessaires et optimisez l'utilisation de la mémoire en traitant les données par blocs.

@@ -153,20 +153,20 @@ Pronti ad approfondire l'automazione di Excel? Provate a implementare questi pas
 
 ## Sezione FAQ
 
-1. **Che cos'è Aspose.Cells per .NET?**  
-   Una potente libreria per creare, modificare e convertire file Excel a livello di programmazione.
+**Che cos'è Aspose.Cells per .NET?**  
+Una potente libreria per creare, modificare e convertire file Excel a livello di programmazione.
 
-2. **Posso impostare la larghezza delle colonne senza una licenza?**  
-   Sì, ma con delle limitazioni. Valuta la possibilità di ottenere una licenza temporanea o permanente per l'accesso completo.
+**Posso impostare la larghezza delle colonne senza una licenza?**  
+Sì, ma con delle limitazioni. Valuta la possibilità di ottenere una licenza temporanea o permanente per l'accesso completo.
 
-3. **Come posso assicurarmi che le mie modifiche vengano salvate correttamente?**  
-   Chiama sempre il `Save` sull'oggetto cartella di lavoro per rendere persistenti le modifiche.
+**Come posso assicurarmi che le mie modifiche vengano salvate correttamente?**  
+Chiama sempre il `Save` sull'oggetto cartella di lavoro per rendere persistenti le modifiche.
 
-4. **Cosa succede se l'impostazione della larghezza delle colonne in pixel non funziona?**  
-   Controlla attentamente l'indice delle colonne e i valori dei pixel, assicurandoti che rientrino negli intervalli validi per il tuo documento.
+**Cosa succede se l'impostazione della larghezza delle colonne in pixel non funziona?**  
+Controlla attentamente l'indice delle colonne e i valori dei pixel, assicurandoti che rientrino negli intervalli validi per il tuo documento.
 
-5. **Posso usare Aspose.Cells con altri linguaggi di programmazione?**  
-   Sì, Aspose.Cells supporta diversi linguaggi, tra cui Java, Python e altri.
+**Posso usare Aspose.Cells con altri linguaggi di programmazione?**  
+Sì, Aspose.Cells supporta diversi linguaggi, tra cui Java, Python e altri.
 
 ## Risorse
 

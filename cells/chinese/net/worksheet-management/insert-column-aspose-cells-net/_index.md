@@ -133,16 +133,21 @@ Aspose.Cells for .NET 可用于各种实际场景：
 - 将此功能集成到更大的自动化项目中。
 
 ## 常见问题解答部分
-1. **Aspose.Cells 的主要用途是什么？**
-   - 无需在服务器上安装 Microsoft Office 即可自动执行 Excel 文件操作。
-2. **我可以在云环境中使用 Aspose.Cells 吗？**
-   - 是的，它支持各种环境，包括 .NET Core 应用程序和 Web 服务。
-3. **如何使用 Aspose.Cells 高效处理大型数据集？**
-   - 使用批处理技术并通过及时处理对象来优化内存使用。
-4. **使用 Aspose.Cells 可以操作哪些类型的 Excel 文件？**
-   - 您可以使用 XLS、XLSX 和其他支持的格式。
-5. **有没有办法在购买之前试用 Aspose.Cells？**
-   - 是的，你可以从他们的免费试用开始 [发布页面](https://releases。aspose.com/cells/net/).
+
+**Aspose.Cells 的主要用途是什么？**  
+无需在服务器上安装 Microsoft Office 即可自动执行 Excel 文件操作。
+
+**我可以在云环境中使用 Aspose.Cells 吗？**  
+是的，它支持各种环境，包括 .NET Core 应用程序和 Web 服务。
+
+**如何使用 Aspose.Cells 高效处理大型数据集？**  
+使用批处理技术并通过及时处理对象来优化内存使用。
+
+**使用 Aspose.Cells 可以操作哪些类型的 Excel 文件？**  
+您可以使用 XLS、XLSX 和其他支持的格式。
+
+**有没有办法在购买之前试用 Aspose.Cells？**  
+是的，你可以从他们的免费试用开始 [发布页面](https://releases。aspose.com/cells/net/).
 
 ## 资源
 - **文档**：有关详细的 API 参考，请访问 [Aspose 的文档](https://reference。aspose.com/cells/net/).

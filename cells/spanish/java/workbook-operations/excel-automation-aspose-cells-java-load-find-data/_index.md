@@ -131,20 +131,21 @@ A estas alturas, deberías sentirte cómodo cargando archivos de Excel en libros
 **Próximos pasos:** Explore todas las capacidades de Aspose.Cells profundizando en sus [documentación](https://reference.aspose.com/cells/java/)Considere experimentar con funciones más avanzadas para ampliar su conjunto de herramientas de automatización.
 
 ## Sección de preguntas frecuentes (H2)
-1. **¿Cómo puedo usar Aspose.Cells en un proyecto que no sea Maven?**
-   - Descargue el JAR desde el [Página de descarga de Aspose](https://releases.aspose.com/cells/java/) incluirlo en su classpath manualmente.
 
-2. **¿Qué pasa si mis criterios de búsqueda no coinciden con ninguna celda?**
-   - El `find` El método devuelve nulo si no se encuentran coincidencias. Verifique siempre si hay valores nulos antes de usar el objeto de celda devuelto.
+**¿Cómo puedo usar Aspose.Cells en un proyecto que no sea Maven?**  
+Descargue el JAR desde el [Página de descarga de Aspose](https://releases.aspose.com/cells/java/) incluirlo en su classpath manualmente.
 
-3. **¿Puedo usar Aspose.Cells para otros formatos de hojas de cálculo como XLSX?**
-   - Sí, Aspose.Cells admite varios formatos de archivos de Excel, incluidos `.xls`, `.xlsx`, y mucho más.
+**¿Qué pasa si mis criterios de búsqueda no coinciden con ninguna celda?**  
+El `find` El método devuelve nulo si no se encuentran coincidencias. Verifique siempre si hay valores nulos antes de usar el objeto de celda devuelto.
 
-4. **¿Cómo manejo archivos grandes de manera eficiente con Aspose.Cells?**
-   - Optimice el uso de la memoria procesando datos en fragmentos o utilizando la API de transmisión de Aspose si está disponible.
+**¿Puedo usar Aspose.Cells para otros formatos de hojas de cálculo como XLSX?**  
+Sí, Aspose.Cells admite varios formatos de archivos de Excel, incluidos `.xls`, `.xlsx`, y mucho más.
 
-5. **¿Qué pasos de solución de problemas debo seguir si encuentro errores durante la configuración?**
-   - Asegúrese de que todas las dependencias se hayan agregado correctamente, que las rutas sean precisas y que las licencias estén configuradas correctamente.
+**¿Cómo manejo archivos grandes de manera eficiente con Aspose.Cells?**  
+Optimice el uso de la memoria procesando datos en fragmentos o utilizando la API de transmisión de Aspose si está disponible.
+
+**¿Qué pasos de solución de problemas debo seguir si encuentro errores durante la configuración?**  
+Asegúrese de que todas las dependencias se hayan agregado correctamente, que las rutas sean precisas y que las licencias estén configuradas correctamente.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/cells/java/)

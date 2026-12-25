@@ -181,20 +181,20 @@ Jelajahi lebih jauh fungsionalitas Aspose.Cells dengan mempelajari dokumentasiny
 
 ## GYIK szekció
 
-1. **Bagaimana cara menginstal Aspose.Cells untuk Java?**
-   - Gunakan Maven atau Gradle seperti yang ditunjukkan di atas untuk menambahkan dependensi ke proyek Anda.
+**Bagaimana cara menginstal Aspose.Cells untuk Java?**  
+Gunakan Maven atau Gradle seperti yang ditunjukkan di atas untuk menambahkan dependensi ke proyek Anda.
 
-2. **Apa itu sel gabungan?**
-   - Sel gabungan menggabungkan dua sel atau lebih menjadi satu, berguna untuk judul dan tajuk.
+**Apa itu sel gabungan?**  
+Sel gabungan menggabungkan dua sel atau lebih menjadi satu, berguna untuk judul dan tajuk.
 
-3. **Bisakah saya memberi gaya berbeda pada sel yang digabungkan dari sel lain?**
-   - Ya, terapkan gaya khusus ke sel yang digabungkan menggunakan objek Gaya.
+**Bisakah saya memberi gaya berbeda pada sel yang digabungkan dari sel lain?**  
+Ya, terapkan gaya khusus ke sel yang digabungkan menggunakan objek Gaya.
 
-4. **Hogyan kezelhetek nagy Excel fájlokat az Aspose.Cells segítségével?**
-   - Gunakan teknik pemrosesan batch dan optimalkan manajemen memori seperti yang disarankan.
+**Hogyan kezelhetek nagy Excel fájlokat az Aspose.Cells segítségével?**  
+Gunakan teknik pemrosesan batch dan optimalkan manajemen memori seperti yang disarankan.
 
-5. **Di mana saya bisa mendapatkan uji coba gratis Aspose.Cells untuk Java?**
-   - Unduh dari [Az Aspose kiadási oldala](https://releases.aspose.com/cells/java/).
+**Di mana saya bisa mendapatkan uji coba gratis Aspose.Cells untuk Java?**  
+Unduh dari [Az Aspose kiadási oldala](https://releases.aspose.com/cells/java/).
 
 ## Erőforrás
 - **Dokumentáció**:Jelajahi lebih lanjut tentang perpustakaan di [Aspose Cells dokumentáció](https://reference.aspose.com/cells/java)

@@ -146,16 +146,21 @@ Việc cấu hình thư mục nguồn và đầu ra hiệu quả có thể hợp
 Bằng cách thành thạo việc tải các tệp văn bản với các bộ phân cách và mã hóa tùy chỉnh trong Aspose.Cells cho .NET, bạn có thể cải thiện đáng kể khả năng xử lý dữ liệu của mình. Khám phá thêm bằng cách tích hợp các kỹ thuật này vào các quy trình làm việc lớn hơn hoặc kết hợp chúng với các thư viện Aspose khác để có các giải pháp xử lý tệp toàn diện. Sẵn sàng tiến xa hơn một bước nữa? Hãy khám phá các tài nguyên của chúng tôi bên dưới!
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để xử lý các dấu phân cách khác nhau trong cùng một tập dữ liệu?**
-   - Sử dụng logic phân tích động để phát hiện và áp dụng dấu phân cách chính xác khi cần.
-2. **Nếu tệp văn bản của tôi không được mã hóa đúng cách thì sao?**
-   - Kiểm tra lại mã hóa gốc của tệp và đảm bảo nó khớp với mã hóa đã chỉ định `Encoding` tham số.
-3. **Aspose.Cells có thể xử lý hiệu quả các tệp CSV rất lớn không?**
-   - Có, với khả năng quản lý bộ nhớ và tùy chọn phát trực tuyến phù hợp, bạn có thể xử lý hiệu quả các tập dữ liệu lớn.
-4. **Có cách nào để tự động cấu hình đường dẫn thư mục để xử lý hàng loạt không?**
-   - Sử dụng các tệp cấu hình hoặc biến môi trường để hợp lý hóa thiết lập đường dẫn cho nhiều hoạt động tệp.
-5. **Yêu cầu hệ thống để sử dụng Aspose.Cells trên Linux là gì?**
-   - Đảm bảo .NET Core được cài đặt và tương thích với phiên bản phân phối của bạn.
+
+**Làm thế nào để xử lý các dấu phân cách khác nhau trong cùng một tập dữ liệu?**  
+Sử dụng logic phân tích động để phát hiện và áp dụng dấu phân cách chính xác khi cần.
+
+**Nếu tệp văn bản của tôi không được mã hóa đúng cách thì sao?**  
+Kiểm tra lại mã hóa gốc của tệp và đảm bảo nó khớp với mã hóa đã chỉ định `Encoding` tham số.
+
+**Aspose.Cells có thể xử lý hiệu quả các tệp CSV rất lớn không?**  
+Có, với khả năng quản lý bộ nhớ và tùy chọn phát trực tuyến phù hợp, bạn có thể xử lý hiệu quả các tập dữ liệu lớn.
+
+**Có cách nào để tự động cấu hình đường dẫn thư mục để xử lý hàng loạt không?**  
+Sử dụng các tệp cấu hình hoặc biến môi trường để hợp lý hóa thiết lập đường dẫn cho nhiều hoạt động tệp.
+
+**Yêu cầu hệ thống để sử dụng Aspose.Cells trên Linux là gì?**  
+Đảm bảo .NET Core được cài đặt và tương thích với phiên bản phân phối của bạn.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/)

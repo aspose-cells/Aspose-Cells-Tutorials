@@ -172,9 +172,12 @@ Per garantire prestazioni ottimali durante l'utilizzo di Aspose.Cells:
 Hai imparato a gestire cartelle di lavoro e slicer di Excel con Aspose.Cells per Java. L'automazione di queste attività aumenta la produttività e garantisce l'accuratezza dei processi di gestione dei dati. Continua a esplorare le funzionalità della libreria approfondendo funzionalità e integrazioni più avanzate.
 Passaggi successivi: implementa un piccolo progetto utilizzando queste funzionalità per approfondire la tua comprensione.
 ## Sezione FAQ
-1. **Come faccio a installare Aspose.Cells per Java?**
-   - Utilizzare le dipendenze Maven o Gradle come mostrato nella sezione di configurazione.
-2. **Cos'è un'affettatrice in Excel?**
-   - Uno slicer fornisce un modo interattivo per filtrare i dati e visualizzarli nelle tabelle pivot.
-3. **Posso usare Aspose.Cells senza licenza?**
-   - Sì, ma con delle limitazioni. Valuta la possibilità di richiedere una licenza temporanea o permanente per usufruire di tutte le funzionalità.
+
+**Come faccio a installare Aspose.Cells per Java?**  
+Utilizzare le dipendenze Maven o Gradle come mostrato nella sezione di configurazione.
+
+**Cos'è un'affettatrice in Excel?**  
+Uno slicer fornisce un modo interattivo per filtrare i dati e visualizzarli nelle tabelle pivot.
+
+**Posso usare Aspose.Cells senza licenza?**  
+Sì, ma con delle limitazioni. Valuta la possibilità di richiedere una licenza temporanea o permanente per usufruire di tutte le funzionalità.

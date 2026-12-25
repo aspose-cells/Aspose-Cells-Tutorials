@@ -147,16 +147,21 @@ Sie beherrschen nun das Aufheben von Zellen mithilfe von Aspose.Cells für Java.
 Bereit, Ihre Fähigkeiten zu erweitern? Versuchen Sie, diese Lösung in Ihrem nächsten Projekt zu implementieren!
 
 ## FAQ-Bereich
-1. **Was ist die Hauptverwendung von Aspose.Cells für Java?**
-   - Es wird zum programmgesteuerten Lesen, Schreiben und Bearbeiten von Excel-Dateien verwendet.
-2. **Kann ich alle Zellen auf einmal trennen?**
-   - Ja, indem Sie alle zusammengeführten Zellbereiche durchlaufen, wie in dieser Anleitung gezeigt.
-3. **Wie gehe ich effizient mit großen Excel-Dateien um?**
-   - Optimieren Sie die Speichernutzung, indem Sie Daten in kleineren Segmenten verarbeiten.
-4. **Ist für die Verwendung von Aspose.Cells Java eine Lizenz erforderlich?**
-   - Eine kostenlose Testversion ist verfügbar. Für eine umfassende Nutzung wird jedoch der Erwerb einer Lizenz empfohlen.
-5. **Wo finde ich weitere Ressourcen zu Aspose.Cells?**
-   - Besuchen Sie die [Aspose-Dokumentation](https://reference.aspose.com/cells/java/) für umfassende Anleitungen und Beispiele.
+
+**Was ist die Hauptverwendung von Aspose.Cells für Java?**  
+Es wird zum programmgesteuerten Lesen, Schreiben und Bearbeiten von Excel-Dateien verwendet.
+
+**Kann ich alle Zellen auf einmal trennen?**  
+Ja, indem Sie alle zusammengeführten Zellbereiche durchlaufen, wie in dieser Anleitung gezeigt.
+
+**Wie gehe ich effizient mit großen Excel-Dateien um?**  
+Optimieren Sie die Speichernutzung, indem Sie Daten in kleineren Segmenten verarbeiten.
+
+**Ist für die Verwendung von Aspose.Cells Java eine Lizenz erforderlich?**  
+Eine kostenlose Testversion ist verfügbar. Für eine umfassende Nutzung wird jedoch der Erwerb einer Lizenz empfohlen.
+
+**Wo finde ich weitere Ressourcen zu Aspose.Cells?**  
+Besuchen Sie die [Aspose-Dokumentation](https://reference.aspose.com/cells/java/) für umfassende Anleitungen und Beispiele.
 
 ## Ressourcen
 - **Dokumentation:** Entdecken Sie detaillierte Anleitungen unter [Aspose-Dokumentation](https://reference.aspose.com/cells/java/).

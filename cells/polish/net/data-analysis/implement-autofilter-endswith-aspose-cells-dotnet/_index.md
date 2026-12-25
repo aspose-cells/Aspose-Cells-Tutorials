@@ -130,16 +130,21 @@ Nauczyłeś się już, jak zaimplementować Excel Autofilter „EndsWith” przy
 W kolejnym kroku poeksperymentuj z różnymi kryteriami filtrowania lub zintegruj tę funkcjonalność z większymi aplikacjami, aby zobaczyć, jak może ona usprawnić Twoje przepływy pracy.
 
 ## Sekcja FAQ
-1. **Czy mogę użyć Autofiltru dla innych kolumn niż pierwsza?**
-   - Tak! Dostosuj indeks kolumny w `worksheet.AutoFilter.Custom(0,...)` odpowiednio.
-2. **Jak zastosować wiele kryteriów filtrowania jednocześnie?**
-   - Użyj `Add` metoda łączenia różnych filtrów za pomocą operatorów logicznych takich jak AND/OR.
-3. **Co zrobić, jeśli mój zbiór danych jest wyjątkowo duży?**
-   - Rozważ przetwarzanie danych w blokach lub zoptymalizowanie logiki filtrowania pod kątem wydajności.
-4. **Czy korzystanie z Aspose.Cells jest bezpłatne?**
-   - Dostępna jest bezpłatna wersja próbna, jednak dostęp do wszystkich funkcji wymaga licencji.
-5. **Czy mogę stosować filtry nie znając dokładnej długości ciągu znaków?**
-   - Funkcja autofiltru została zaprojektowana tak, aby działała na podstawie określonych kryteriów, np. „Kończy się na”, dlatego upewnij się, że kryteria pasują do oczekiwanych wzorców danych.
+
+**Czy mogę użyć Autofiltru dla innych kolumn niż pierwsza?**  
+Tak! Dostosuj indeks kolumny w `worksheet.AutoFilter.Custom(0,...)` odpowiednio.
+
+**Jak zastosować wiele kryteriów filtrowania jednocześnie?**  
+Użyj `Add` metoda łączenia różnych filtrów za pomocą operatorów logicznych takich jak AND/OR.
+
+**Co zrobić, jeśli mój zbiór danych jest wyjątkowo duży?**  
+Rozważ przetwarzanie danych w blokach lub zoptymalizowanie logiki filtrowania pod kątem wydajności.
+
+**Czy korzystanie z Aspose.Cells jest bezpłatne?**  
+Dostępna jest bezpłatna wersja próbna, jednak dostęp do wszystkich funkcji wymaga licencji.
+
+**Czy mogę stosować filtry nie znając dokładnej długości ciągu znaków?**  
+Funkcja autofiltru została zaprojektowana tak, aby działała na podstawie określonych kryteriów, np. „Kończy się na”, dlatego upewnij się, że kryteria pasują do oczekiwanych wzorców danych.
 
 ## Zasoby
 W celu dalszych poszukiwań i uzyskania wsparcia:

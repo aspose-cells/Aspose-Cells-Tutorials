@@ -126,16 +126,22 @@ Om uw expertise verder te vergroten:
 - Experimenteer met andere programmeertalen die door Aspose.Cells worden ondersteund.
 - Sluit je aan bij de community op [Aspose Forums](https://forum.aspose.com/c/cells/9) om inzichten te delen en ondersteuning te krijgen.
 ## FAQ-sectie
-1. **Hoe ga ik om met beveiligingsfouten in werkmappen?**
-   - Zorg ervoor dat het wachtwoord juist is en overeenkomt met het wachtwoord dat u tijdens de beveiliging hebt gebruikt.
-2. **Kan Aspose.Cells niet-gedeelde werkmappen beschermen?**
-   - Ja, gebruik `Protect` methode voor individuele vellen of hele werkmappen.
-3. **Wat zijn enkele veelvoorkomende prestatieproblemen bij grote Excel-bestanden?**
-   - Grote bestanden kunnen de verwerking vertragen. Overweeg daarom om de gegevens over meerdere bladen of bestanden te verdelen.
-4. **Hoe stel ik aangepaste eigenschappen in een werkmap in?**
-   - Gebruik de `Workbook.Properties` verzameling om metagegevens toe te voegen of te wijzigen.
-5. **Is Aspose.Cells compatibel met alle versies van .NET?**
-   - Ja, het ondersteunt verschillende .NET-frameworks; controleer de compatibiliteit op de [Aspose-website](https://reference.aspose.com/cells/net/).
+
+**Hoe ga ik om met beveiligingsfouten in werkmappen?**  
+Zorg ervoor dat het wachtwoord juist is en overeenkomt met het wachtwoord dat u tijdens de beveiliging hebt gebruikt.
+
+**Kan Aspose.Cells niet-gedeelde werkmappen beschermen?**  
+Ja, gebruik `Protect` methode voor individuele vellen of hele werkmappen.
+
+**Wat zijn enkele veelvoorkomende prestatieproblemen bij grote Excel-bestanden?**  
+Grote bestanden kunnen de verwerking vertragen. Overweeg daarom om de gegevens over meerdere bladen of bestanden te verdelen.
+
+**Hoe stel ik aangepaste eigenschappen in een werkmap in?**  
+Gebruik de `Workbook.Properties` verzameling om metagegevens toe te voegen of te wijzigen.
+
+**Is Aspose.Cells compatibel met alle versies van .NET?**  
+Ja, het ondersteunt verschillende .NET-frameworks; controleer de compatibiliteit op de [Aspose-website](https://reference.aspose.com/cells/net/).
+
 ## Bronnen
 - **Documentatie:** Ontdek gedetailleerde handleidingen en API-referenties op [Aspose-documentatie](https://reference.aspose.com/cells/net/).
 - **Downloaden:** Krijg toegang tot de nieuwste versies van Aspose.Cells voor .NET [hier](https://releases.aspose.com/cells/net/).

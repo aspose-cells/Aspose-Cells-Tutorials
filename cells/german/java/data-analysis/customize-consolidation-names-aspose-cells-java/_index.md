@@ -156,20 +156,20 @@ Probieren Sie es aus und sehen Sie, wie benutzerdefinierte Konsolidierungsnamen 
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Cells?**  
-   Aspose.Cells ist eine leistungsstarke Bibliothek, die es Entwicklern ermöglicht, programmgesteuert mit Excel-Dateien zu arbeiten, ohne dass Microsoft Office installiert sein muss.
+**Was ist Aspose.Cells?**  
+Aspose.Cells ist eine leistungsstarke Bibliothek, die es Entwicklern ermöglicht, programmgesteuert mit Excel-Dateien zu arbeiten, ohne dass Microsoft Office installiert sein muss.
 
-2. **Kann ich andere Funktionsnamen anpassen?**  
-   Ja, Sie können die `GlobalizationSettings` Klasse weiter, um bei Bedarf zusätzliche Funktionen anzupassen.
+**Kann ich andere Funktionsnamen anpassen?**  
+Ja, Sie können die `GlobalizationSettings` Klasse weiter, um bei Bedarf zusätzliche Funktionen anzupassen.
 
-3. **Wie gehe ich effizient mit großen Datensätzen um?**  
-   Überwachen Sie die Speichernutzung und passen Sie die JVM-Einstellungen für optimale Leistung bei der Verarbeitung großer Excel-Dateien an.
+**Wie gehe ich effizient mit großen Datensätzen um?**  
+Überwachen Sie die Speichernutzung und passen Sie die JVM-Einstellungen für optimale Leistung bei der Verarbeitung großer Excel-Dateien an.
 
-4. **Gibt es eine Beschränkung für die Anpassung von Namen in Aspose.Cells?**  
-   Anpassungen unterliegen den verfügbaren Methoden innerhalb `GlobalizationSettings`. Prüfen Sie immer, ob in der neuesten Dokumentation Aktualisierungen vorhanden sind.
+**Gibt es eine Beschränkung für die Anpassung von Namen in Aspose.Cells?**  
+Anpassungen unterliegen den verfügbaren Methoden innerhalb `GlobalizationSettings`. Prüfen Sie immer, ob in der neuesten Dokumentation Aktualisierungen vorhanden sind.
 
-5. **Was passiert, wenn meine Lizenz nicht sofort gültig ist?**  
-   Stellen Sie sicher, dass Ihre Lizenzdatei richtig lokalisiert ist und von der Laufzeitumgebung Ihrer Anwendung darauf zugegriffen werden kann.
+**Was passiert, wenn meine Lizenz nicht sofort gültig ist?**  
+Stellen Sie sicher, dass Ihre Lizenzdatei richtig lokalisiert ist und von der Laufzeitumgebung Ihrer Anwendung darauf zugegriffen werden kann.
 
 ## Ressourcen
 

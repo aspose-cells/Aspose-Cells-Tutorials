@@ -98,16 +98,21 @@ För att ytterligare förbättra dina färdigheter kan du utforska ytterligare f
 **Nästa steg**Försök att implementera den här lösningen i dina projekt och experimentera med andra anpassningsalternativ som tillhandahålls av Aspose.Cells.
 
 ## FAQ-sektion
-1. **Vilka filformat kan jag använda för anpassade teckensnitt?**
-   - Typsnittsformat som stöds inkluderar .ttf- och .otf-filer.
-2. **Kan jag tillämpa dessa inställningar på flera arbetsböcker samtidigt?**
-   - Ja, du kan konfigurera `IndividualFontConfigs` en gång och återanvända den i olika arbetsböcker.
-3. **Är Aspose.Cells gratis att använda?**
-   - En testversion finns tillgänglig för utvärdering. För full funktionalitet krävs en licens.
-4. **Kan jag integrera den här funktionen med andra system?**
-   - Ja, du kan enkelt integrera Aspose.Cells i dina befintliga .NET-applikationer och arbetsflöden.
-5. **Hur hanterar jag problem med typsnittslicenser?**
-   - Se till att du har nödvändiga licenser för alla anpassade teckensnitt som används i dina dokument.
+
+**Vilka filformat kan jag använda för anpassade teckensnitt?**  
+Typsnittsformat som stöds inkluderar .ttf- och .otf-filer.
+
+**Kan jag tillämpa dessa inställningar på flera arbetsböcker samtidigt?**  
+Ja, du kan konfigurera `IndividualFontConfigs` en gång och återanvända den i olika arbetsböcker.
+
+**Är Aspose.Cells gratis att använda?**  
+En testversion finns tillgänglig för utvärdering. För full funktionalitet krävs en licens.
+
+**Kan jag integrera den här funktionen med andra system?**  
+Ja, du kan enkelt integrera Aspose.Cells i dina befintliga .NET-applikationer och arbetsflöden.
+
+**Hur hanterar jag problem med typsnittslicenser?**  
+Se till att du har nödvändiga licenser för alla anpassade teckensnitt som används i dina dokument.
 
 ## Resurser
 - [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/)

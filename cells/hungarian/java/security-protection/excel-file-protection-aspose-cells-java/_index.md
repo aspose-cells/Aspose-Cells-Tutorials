@@ -156,16 +156,20 @@ Fedezze fel az Aspose.Cells által kínált fejlettebb funkciókat, mint példá
 
 ## GYIK szekció
 
-1. **Mi a munkalapvédelem elsődleges felhasználási módja az Excelben?**
-   - A munkalapvédelem megakadályozza a jogosulatlan módosításokat, biztosítva az adatok integritását.
-2. **Hogyan kezelhetek hatékonyan nagy Excel fájlokat az Aspose.Cells segítségével?**
-   - Az adatokat kezelhető darabokban dolgozza fel, és a többszálú feldolgozást használja ki a jobb teljesítmény érdekében.
-3. **Testreszabhatom a jelszó erősségét egy munkalap védelmekor?**
-   - Igen, az erős jelszavak tovább fokozzák a biztonságot.
-4. **Mit tegyek, ha hibákat tapasztalok egy Excel fájl mentése közben?**
-   - Győződjön meg arról, hogy a kimeneti könyvtár helyes és elérhető. Ellenőrizze, hogy az Aspose.Cells támogatja-e az Excel verziójához kívánt mentési formátumot.
-5. **Van-e korlátozás arra vonatkozóan, hogy hány munkalapot védhetek egy munkafüzetben?**
-   - Nem, a védelmi beállításokat szükség szerint egyenként alkalmazhatja az egyes munkalapokra.
+**Mi a munkalapvédelem elsődleges felhasználási módja az Excelben?**  
+A munkalapvédelem megakadályozza a jogosulatlan módosításokat, biztosítva az adatok integritását.
+
+**Hogyan kezelhetek hatékonyan nagy Excel fájlokat az Aspose.Cells segítségével?**  
+Az adatokat kezelhető darabokban dolgozza fel, és a többszálú feldolgozást használja ki a jobb teljesítmény érdekében.
+
+**Testreszabhatom a jelszó erősségét egy munkalap védelmekor?**  
+Igen, az erős jelszavak tovább fokozzák a biztonságot.
+
+**Mit tegyek, ha hibákat tapasztalok egy Excel fájl mentése közben?**  
+Győződjön meg arról, hogy a kimeneti könyvtár helyes és elérhető. Ellenőrizze, hogy az Aspose.Cells támogatja-e az Excel verziójához kívánt mentési formátumot.
+
+**Van-e korlátozás arra vonatkozóan, hogy hány munkalapot védhetek egy munkafüzetben?**  
+Nem, a védelmi beállításokat szükség szerint egyenként alkalmazhatja az egyes munkalapokra.
 
 ## Erőforrás
 - [Aspose.Cells Java dokumentáció](https://reference.aspose.com/cells/java/)

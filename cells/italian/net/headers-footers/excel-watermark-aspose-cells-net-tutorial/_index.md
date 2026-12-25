@@ -144,16 +144,21 @@ Imparando a usare Aspose.Cells per .NET per aggiungere filigrane e bloccare le f
 Esplora ulteriori opzioni di personalizzazione in [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/net/) oppure provare a integrare queste funzionalità in sistemi più ampi che richiedono una solida gestione dei documenti.
 
 ## Sezione FAQ
-1. **Come faccio a modificare il testo della filigrana?**
-   - Modificare il secondo parametro di `AddTextEffect()` metodo con il testo desiderato.
-2. **Posso usare font diversi per la mia filigrana?**
-   - Sì, specifica qualsiasi font modificando il terzo parametro in `AddTextEffect()`.
-3. **Cosa succede se il mio file Excel è di grandi dimensioni e il caricamento è lento?**
-   - Si consiglia di ottimizzare il codice per caricare solo le parti necessarie della cartella di lavoro o di utilizzare le opzioni di ottimizzazione delle prestazioni disponibili in Aspose.Cells.
-4. **È possibile rimuovere la filigrana in un secondo momento?**
-   - Sì, puoi eliminare le forme dalla raccolta di fogli di lavoro in cui risiedono.
-5. **Come posso applicare questa soluzione nell'elaborazione batch?**
-   - Eseguire l'iterazione su più cartelle di lavoro, applicando una logica simile all'interno di cicli o attività asincrone per migliorare l'efficienza.
+
+**Come faccio a modificare il testo della filigrana?**  
+Modificare il secondo parametro di `AddTextEffect()` metodo con il testo desiderato.
+
+**Posso usare font diversi per la mia filigrana?**  
+Sì, specifica qualsiasi font modificando il terzo parametro in `AddTextEffect()`.
+
+**Cosa succede se il mio file Excel è di grandi dimensioni e il caricamento è lento?**  
+Si consiglia di ottimizzare il codice per caricare solo le parti necessarie della cartella di lavoro o di utilizzare le opzioni di ottimizzazione delle prestazioni disponibili in Aspose.Cells.
+
+**È possibile rimuovere la filigrana in un secondo momento?**  
+Sì, puoi eliminare le forme dalla raccolta di fogli di lavoro in cui risiedono.
+
+**Come posso applicare questa soluzione nell'elaborazione batch?**  
+Eseguire l'iterazione su più cartelle di lavoro, applicando una logica simile all'interno di cicli o attività asincrone per migliorare l'efficienza.
 
 ## Risorse
 - [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/net/)

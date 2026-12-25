@@ -112,16 +112,21 @@ Dengan mengikuti tutorial ini, Anda telah mempelajari cara membuat dan mengonfig
 **Cobalah menerapkan teknik ini** dalam proyek Anda hari ini, dan membuka potensi penuh dalam menangani kumpulan data besar dengan mudah!
 
 ## GYIK szekció
-1. **Bagaimana cara mengelola pengaturan memori untuk beberapa lembar kerja?**
-   - Menerapkan `MEMORY_PREFERENCE` secara individual ke setiap koleksi sel lembar kerja seperti yang ditunjukkan di atas.
-2. **Apa praktik terbaik untuk menangani lembar kerja yang sangat besar?**
-   - Gunakan API streaming dan atur preferensi memori buku kerja untuk mengoptimalkan penggunaan sumber daya.
-3. **Dapatkah saya beralih di antara pengaturan memori yang berbeda secara dinamis?**
-   - Ya, sesuaikan `MemorySetting` berdasarkan kebutuhan pemrosesan data aplikasi Anda saat ini.
-4. **Bagaimana jika aplikasi saya masih mengalami masalah kinerja?**
-   - Tinjau alokasi sumber daya, sederhanakan operasi data, dan pertimbangkan untuk meningkatkan perangkat keras Anda untuk kinerja yang lebih baik.
-5. **Di mana saya dapat menemukan dokumentasi yang lebih rinci tentang fitur Aspose.Cells?**
-   - Látogatás [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/) átfogó útmutatókért és API-referenciákért.
+
+**Bagaimana cara mengelola pengaturan memori untuk beberapa lembar kerja?**  
+Menerapkan `MEMORY_PREFERENCE` secara individual ke setiap koleksi sel lembar kerja seperti yang ditunjukkan di atas.
+
+**Apa praktik terbaik untuk menangani lembar kerja yang sangat besar?**  
+Gunakan API streaming dan atur preferensi memori buku kerja untuk mengoptimalkan penggunaan sumber daya.
+
+**Dapatkah saya beralih di antara pengaturan memori yang berbeda secara dinamis?**  
+Ya, sesuaikan `MemorySetting` berdasarkan kebutuhan pemrosesan data aplikasi Anda saat ini.
+
+**Bagaimana jika aplikasi saya masih mengalami masalah kinerja?**  
+Tinjau alokasi sumber daya, sederhanakan operasi data, dan pertimbangkan untuk meningkatkan perangkat keras Anda untuk kinerja yang lebih baik.
+
+**Di mana saya dapat menemukan dokumentasi yang lebih rinci tentang fitur Aspose.Cells?**  
+Látogatás [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/) átfogó útmutatókért és API-referenciákért.
 
 ## Erőforrás
 - **Dokumentáció:** [Panduan Lengkap](https://reference.aspose.com/cells/java/)

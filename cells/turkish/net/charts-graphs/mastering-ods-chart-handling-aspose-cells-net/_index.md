@@ -146,20 +146,20 @@ Artık Aspose.Cells for .NET ile ODS dosyalarını işlemenin temellerine hakim 
 
 ## SSS Bölümü
 
-1. **Aspose.Cells'i farklı IDE'lere nasıl yüklerim?**
-   Paketi eklemek için Visual Studio'daki .NET CLI'yi veya Paket Yöneticisi Konsolu'nu kullanabilirsiniz.
+**Aspose.Cells'i farklı IDE'lere nasıl yüklerim?**  
+Paketi eklemek için Visual Studio'daki .NET CLI'yi veya Paket Yöneticisi Konsolu'nu kullanabilirsiniz.
 
-2. **Tek bir ODS dosyasında birden fazla grafiği işleyebilir miyim?**
-   Evet, tekrarla `worksheet.Charts` Mevcut tüm grafiklere erişmek için.
+**Tek bir ODS dosyasında birden fazla grafiği işleyebilir miyim?**  
+Evet, tekrarla `worksheet.Charts` Mevcut tüm grafiklere erişmek için.
 
-3. **Grafik endeksi aralık dışındaysa ne olur?**
-   Bir istisna atılacak. Endekslerinizin koleksiyonun sınırları içinde olduğundan emin olun.
+**Grafik endeksi aralık dışındaysa ne olur?**  
+Bir istisna atılacak. Endekslerinizin koleksiyonun sınırları içinde olduğundan emin olun.
 
-4. **Aspose.Cells ile büyük dosyaları nasıl yönetebilirim?**
-   Sadece gerekli parçaları yükleyerek ve nesneleri derhal elden çıkararak optimizasyon yapın.
+**Aspose.Cells ile büyük dosyaları nasıl yönetebilirim?**  
+Sadece gerekli parçaları yükleyerek ve nesneleri derhal elden çıkararak optimizasyon yapın.
 
-5. **Grafik işlemede istisnaları ele almanın bir yolu var mı?**
-   Sağlam hata yönetimi için kodunuzun etrafına try-catch blokları uygulayın.
+**Grafik işlemede istisnaları ele almanın bir yolu var mı?**  
+Sağlam hata yönetimi için kodunuzun etrafına try-catch blokları uygulayın.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/)

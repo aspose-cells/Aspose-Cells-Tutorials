@@ -182,16 +182,21 @@ Durch die Implementierung von Aspose.Cells für Java können Sie HTML-Bereiche e
 Bereit, Ihre Java-Projekte auf die nächste Stufe zu heben? Probieren Sie diese Lösungen noch heute aus und überzeugen Sie sich selbst vom Unterschied bei der Datenverarbeitung!
 
 ## FAQ-Bereich
-1. **Wofür wird Aspose.Cells für Java verwendet?**
-   - Es handelt sich um eine Bibliothek zum Erstellen, Ändern und Konvertieren von Excel-Dateien in Java-Anwendungen.
-2. **Wie verarbeite ich große Arbeitsmappen mit Aspose.Cells?**
-   - Optimieren Sie die Speichernutzung, indem Sie Daten in kleineren Blöcken verarbeiten oder die JVM-Heap-Größe erhöhen.
-3. **Kann ich Aspose.Cells verwenden, ohne eine Lizenz zu erwerben?**
-   - Ja, Sie können mit der kostenlosen Testversion beginnen, um die Funktionen kennenzulernen, für die langfristige kommerzielle Nutzung ist jedoch ein Kauf erforderlich.
-4. **Wie entferne ich mit Java redundante Leerzeichen aus HTML?**
-   - Verwenden `HtmlLoadOptions` und setzen `deleteRedundantSpaces(true)` beim Laden Ihres HTML-Inhalts in eine Aspose.Cells-Arbeitsmappe.
-5. **Beeinträchtigt die automatische Spaltenanpassung die Leistung?**
-   - Die automatische Anpassung kann bei großen Datensätzen sehr ressourcenintensiv sein. Verwenden Sie sie daher je nach Datengröße mit Bedacht.
+
+**Wofür wird Aspose.Cells für Java verwendet?**  
+Es handelt sich um eine Bibliothek zum Erstellen, Ändern und Konvertieren von Excel-Dateien in Java-Anwendungen.
+
+**Wie verarbeite ich große Arbeitsmappen mit Aspose.Cells?**  
+Optimieren Sie die Speichernutzung, indem Sie Daten in kleineren Blöcken verarbeiten oder die JVM-Heap-Größe erhöhen.
+
+**Kann ich Aspose.Cells verwenden, ohne eine Lizenz zu erwerben?**  
+Ja, Sie können mit der kostenlosen Testversion beginnen, um die Funktionen kennenzulernen, für die langfristige kommerzielle Nutzung ist jedoch ein Kauf erforderlich.
+
+**Wie entferne ich mit Java redundante Leerzeichen aus HTML?**  
+Verwenden `HtmlLoadOptions` und setzen `deleteRedundantSpaces(true)` beim Laden Ihres HTML-Inhalts in eine Aspose.Cells-Arbeitsmappe.
+
+**Beeinträchtigt die automatische Spaltenanpassung die Leistung?**  
+Die automatische Anpassung kann bei großen Datensätzen sehr ressourcenintensiv sein. Verwenden Sie sie daher je nach Datengröße mit Bedacht.
 
 ## Ressourcen
 - [Aspose.Cells Java-Dokumentation](https://reference.aspose.com/cells/java/)

@@ -246,8 +246,6 @@ The text should render exactly as it did in Excel, regardless of the client’s 
 
 클라이언트에 어떤 폰트가 설치되어 있든 텍스트는 Excel에서와 동일하게 렌더링되어야 합니다.
 
-## Frequently Asked Questions (FAQs)
-
 ## 자주 묻는 질문 (FAQs)
 
 **Q: Does this work with Excel formulas?**  

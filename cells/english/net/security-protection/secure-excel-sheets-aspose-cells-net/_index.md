@@ -167,20 +167,20 @@ In this tutorial, you've learned how to secure your Excel worksheets using Aspos
 
 ## FAQ Section
 
-1. **What is Aspose.Cells?**
-   - A powerful library for managing Excel files in .NET environments, offering a wide range of functionalities including sheet protection.
+**What is Aspose.Cells?**  
+A powerful library for managing Excel files in .NET environments, offering a wide range of functionalities including sheet protection.
 
-2. **How do I handle errors when applying password protection?**
-   - Ensure you have the correct file paths and that your license (if required) is set up properly.
+**How do I handle errors when applying password protection?**  
+Ensure you have the correct file paths and that your license (if required) is set up properly.
 
-3. **Can I protect only specific parts of a worksheet?**
-   - Yes, Aspose.Cells allows granular control over what elements are protected within a worksheet.
+**Can I protect only specific parts of a worksheet?**  
+Yes, Aspose.Cells allows granular control over what elements are protected within a worksheet.
 
-4. **Is it possible to remove protection from a worksheet?**
-   - Absolutely. Use the `Unprotect` method with the correct password.
+**Is it possible to remove protection from a worksheet?**  
+Absolutely. Use the `Unprotect` method with the correct password.
 
-5. **What file formats does Aspose.Cells support for protecting sheets?**
-   - It supports various Excel formats including XLS, XLSX, and more.
+**What file formats does Aspose.Cells support for protecting sheets?**  
+It supports various Excel formats including XLS, XLSX, and more.
 
 ## Resources
 

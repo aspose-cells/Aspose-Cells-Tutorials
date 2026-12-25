@@ -153,20 +153,20 @@ Al seguir este tutorial, aprendió a crear un nuevo libro de Excel con Aspose.Ce
 
 ## Sección de preguntas frecuentes (H2)
 
-1. **¿Cómo manejo archivos XML grandes con Aspose.Cells?**
-   - Considere dividir archivos XML más grandes en fragmentos más pequeños u optimizar el proceso de carga para administrar la memoria de manera eficiente.
+**¿Cómo manejo archivos XML grandes con Aspose.Cells?**  
+Considere dividir archivos XML más grandes en fragmentos más pequeños u optimizar el proceso de carga para administrar la memoria de manera eficiente.
 
-2. **¿Puedo modificar un libro de trabajo existente utilizando Aspose.Cells?**
-   - Sí, puedes abrir y editar libros de trabajo cargándolos mediante `Workbook.Load()` método antes de agregar cualquier dato nuevo.
+**¿Puedo modificar un libro de trabajo existente utilizando Aspose.Cells?**  
+Sí, puedes abrir y editar libros de trabajo cargándolos mediante `Workbook.Load()` método antes de agregar cualquier dato nuevo.
 
-3. **¿Es posible asignar varios archivos XML a un libro de trabajo?**
-   - ¡Por supuesto! Puedes agregar tantos mapas XML como necesites usando `XmlMaps.Add()` método para cada archivo.
+**¿Es posible asignar varios archivos XML a un libro de trabajo?**  
+¡Por supuesto! Puedes agregar tantos mapas XML como necesites usando `XmlMaps.Add()` método para cada archivo.
 
-4. **¿Qué sucede si la ruta de mi archivo XML es incorrecta?**
-   - La biblioteca lanzará una excepción, así que asegúrese de que las rutas sean precisas y accesibles antes de ejecutar su código.
+**¿Qué sucede si la ruta de mi archivo XML es incorrecta?**  
+La biblioteca lanzará una excepción, así que asegúrese de que las rutas sean precisas y accesibles antes de ejecutar su código.
 
-5. **¿Puedo utilizar Aspose.Cells sin una licencia?**
-   - Puede ejecutar la biblioteca en modo de evaluación con ciertas limitaciones; solicitar una licencia temporal o comprar una licencia elimina estas restricciones.
+**¿Puedo utilizar Aspose.Cells sin una licencia?**  
+Puede ejecutar la biblioteca en modo de evaluación con ciertas limitaciones; solicitar una licencia temporal o comprar una licencia elimina estas restricciones.
 
 ## Recursos
 

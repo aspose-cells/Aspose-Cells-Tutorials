@@ -141,20 +141,21 @@ We explored how to copy pictures between Excel worksheets using Aspose.Cells for
 Ready to try it out? Implement this solution in your next project and see how it streamlines your workflow!
 
 ## FAQ Section
-1. **How do I handle multiple images at once?**
-   - Iterate over the `Pictures` collection of a worksheet to manage each image individually.
 
-2. **What if my source picture is not found?**
-   - Ensure that the specified worksheet and index exist within your workbook.
+**How do I handle multiple images at once?**  
+Iterate over the `Pictures` collection of a worksheet to manage each image individually.
 
-3. **Can this method work with .NET Core projects?**
-   - Yes, Aspose.Cells for .NET supports both .NET Framework and .NET Core/5+.
+**What if my source picture is not found?**  
+Ensure that the specified worksheet and index exist within your workbook.
 
-4. **Is it possible to copy images without scaling them?**
-   - Set `WidthScale` and `HeightScale` parameters to 100% if you want the image size unchanged.
+**Can this method work with .NET Core projects?**  
+Yes, Aspose.Cells for .NET supports both .NET Framework and .NET Core/5+.
 
-5. **How do I integrate this functionality with other systems?**
-   - Aspose.Cells can be used alongside APIs or databases to automate data-driven Excel tasks.
+**Is it possible to copy images without scaling them?**  
+Set `WidthScale` and `HeightScale` parameters to 100% if you want the image size unchanged.
+
+**How do I integrate this functionality with other systems?**  
+Aspose.Cells can be used alongside APIs or databases to automate data-driven Excel tasks.
 
 ## Resources
 - [Aspose.Cells Documentation](https://reference.aspose.com/cells/net/)

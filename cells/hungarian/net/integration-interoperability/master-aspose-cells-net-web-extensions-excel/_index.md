@@ -150,20 +150,20 @@ Készen állsz Excel-alkalmazásaid fejlesztésére? Próbáld ki ezt a megoldá
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells .NET-hez?**
-   Az Aspose.Cells for .NET egy olyan függvénytár, amely lehetővé teszi a fejlesztők számára, hogy Excel-fájlokat hozzanak létre, módosítsanak és kezeljenek programozottan a .NET környezetben.
+**Mi az Aspose.Cells .NET-hez?**  
+Az Aspose.Cells for .NET egy olyan függvénytár, amely lehetővé teszi a fejlesztők számára, hogy Excel-fájlokat hozzanak létre, módosítsanak és kezeljenek programozottan a .NET környezetben.
 
-2. **Hozzáférhetek a webbővítményekhez az Excel régebbi verzióiban az Aspose.Cells segítségével?**
-   A webbővítmények eléréséhez az Aspose.Cells for .NET 22.3-as vagy újabb verziója szükséges.
+**Hozzáférhetek a webbővítményekhez az Excel régebbi verzióiban az Aspose.Cells segítségével?**  
+A webbővítmények eléréséhez az Aspose.Cells for .NET 22.3-as vagy újabb verziója szükséges.
 
-3. **Hogyan állíthatok be ideiglenes licencet az Aspose.Cells-hez?**
-   Látogatás [Aspose ideiglenes engedély](https://purchase.aspose.com/temporary-license/) hogy kérjen egyet.
+**Hogyan állíthatok be ideiglenes licencet az Aspose.Cells-hez?**  
+Látogatás [Aspose ideiglenes engedély](https://purchase.aspose.com/temporary-license/) hogy kérjen egyet.
 
-4. **Milyen gyakori problémák merülhetnek fel a feladatpanelek elérésekor?**
-   Győződjön meg arról, hogy az Excel-fájl érvényes webbővítményeket tartalmaz, és a kódban található elérési utak megfelelően vannak konfigurálva.
+**Milyen gyakori problémák merülhetnek fel a feladatpanelek elérésekor?**  
+Győződjön meg arról, hogy az Excel-fájl érvényes webbővítményeket tartalmaz, és a kódban található elérési utak megfelelően vannak konfigurálva.
 
-5. **Hol találok további forrásokat az Aspose.Cells for .NET-tel kapcsolatban?**
-   Látogatás [Aspose dokumentáció](https://reference.aspose.com/cells/net/) átfogó útmutatókért és API-referenciákért.
+**Hol találok további forrásokat az Aspose.Cells for .NET-tel kapcsolatban?**  
+Látogatás [Aspose dokumentáció](https://reference.aspose.com/cells/net/) átfogó útmutatókért és API-referenciákért.
 
 ## Erőforrás
 - **Dokumentáció**Részletes útmutatók itt: [Aspose dokumentáció](https://reference.aspose.com/cells/net/).

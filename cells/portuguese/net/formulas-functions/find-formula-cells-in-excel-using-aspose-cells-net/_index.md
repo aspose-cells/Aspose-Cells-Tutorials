@@ -92,16 +92,21 @@ Você aprendeu a usar o Aspose.Cells para .NET para encontrar células de fórmu
 **Próximos passos**: Explore outros recursos do Aspose.Cells, como criar ou modificar arquivos do Excel programaticamente. Consulte a documentação para obter mais informações.
 
 ## Seção de perguntas frequentes
-1. **Posso usar o Aspose.Cells para grandes conjuntos de dados?**
-   - Sim, ele é otimizado para desempenho. Considere práticas de gerenciamento de memória com arquivos muito grandes.
-2. **Existe algum custo para usar o Aspose.Cells?**
-   - Uma licença de teste gratuita está disponível. Compre uma licença para uso contínuo.
-3. **Como posso solucionar problemas comuns?**
-   - Consulte o [Fórum Aspose](https://forum.aspose.com/c/cells/9) para obter suporte da comunidade e dicas de solução de problemas.
-4. **O Aspose.Cells pode ser usado com outras linguagens de programação?**
-   - Ele suporta várias plataformas, incluindo Java, C++, Python, etc., mas este guia se concentra especificamente no .NET.
-5. **E se eu não conseguir encontrar uma célula de fórmula específica?**
-   - Certifique-se de que a sequência de pesquisa corresponda exatamente e verifique se a planilha contém a fórmula que você está procurando.
+
+**Posso usar o Aspose.Cells para grandes conjuntos de dados?**  
+Sim, ele é otimizado para desempenho. Considere práticas de gerenciamento de memória com arquivos muito grandes.
+
+**Existe algum custo para usar o Aspose.Cells?**  
+Uma licença de teste gratuita está disponível. Compre uma licença para uso contínuo.
+
+**Como posso solucionar problemas comuns?**  
+Consulte o [Fórum Aspose](https://forum.aspose.com/c/cells/9) para obter suporte da comunidade e dicas de solução de problemas.
+
+**O Aspose.Cells pode ser usado com outras linguagens de programação?**  
+Ele suporta várias plataformas, incluindo Java, C++, Python, etc., mas este guia se concentra especificamente no .NET.
+
+**E se eu não conseguir encontrar uma célula de fórmula específica?**  
+Certifique-se de que a sequência de pesquisa corresponda exatamente e verifique se a planilha contém a fórmula que você está procurando.
 
 ## Recursos
 Para mais exploração:

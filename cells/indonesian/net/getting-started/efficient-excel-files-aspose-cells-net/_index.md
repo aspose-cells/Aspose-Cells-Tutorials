@@ -142,20 +142,20 @@ Siap untuk membawa pembuatan file Excel Anda ke tingkat berikutnya? Cobalah hari
 
 ## GYIK szekció
 
-1. **Ingyenesen használhatom az Aspose.Cells-t?**  
-   Anda dapat mencoba uji coba gratis, tetapi fitur lengkap memerlukan lisensi.
+**Ingyenesen használhatom az Aspose.Cells-t?**  
+Anda dapat mencoba uji coba gratis, tetapi fitur lengkap memerlukan lisensi.
 
-2. **Bagaimana cara menangani kumpulan data besar secara efisien?**  
-   Optimalkan dengan mengelola penggunaan memori dan memanfaatkan pemrosesan paralel jika memungkinkan.
+**Bagaimana cara menangani kumpulan data besar secara efisien?**  
+Optimalkan dengan mengelola penggunaan memori dan memanfaatkan pemrosesan paralel jika memungkinkan.
 
-3. **Kompatibilis az összes .NET verzióval?**  
-   Ya, Aspose.Cells mendukung .NET Framework dan .NET Core.
+**Kompatibilis az összes .NET verzióval?**  
+Ya, Aspose.Cells mendukung .NET Framework dan .NET Core.
 
-4. **Bisakah saya membuat bagan dalam berkas Excel menggunakan Aspose.Cells?**  
-   Tentu saja! Aspose.Cells menyediakan dukungan yang kuat untuk menambahkan berbagai jenis grafik.
+**Bisakah saya membuat bagan dalam berkas Excel menggunakan Aspose.Cells?**  
+Tentu saja! Aspose.Cells menyediakan dukungan yang kuat untuk menambahkan berbagai jenis grafik.
 
-5. **Bagaimana jika jalur berkas saya salah saat menyimpan?**  
-   Periksa ulang direktori sumber dan keluaran pada kode Anda untuk memastikan keduanya telah ditetapkan dengan benar.
+**Bagaimana jika jalur berkas saya salah saat menyimpan?**  
+Periksa ulang direktori sumber dan keluaran pada kode Anda untuk memastikan keduanya telah ditetapkan dengan benar.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

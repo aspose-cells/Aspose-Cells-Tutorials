@@ -121,16 +121,21 @@ Console.WriteLine("A2 has a quote prefix: " + s2.QuotePrefix);
 **行动呼吁：** 尝试在下一个项目中实施此解决方案，以无缝处理前缀单元格值！
 
 ## 常见问题解答部分
-1. **什么是单引号前缀？**
-   - Excel 中文本开头的单引号会阻止其被识别为公式。
-2. **Aspose.Cells 如何检测这些前缀？**
-   - 它使用 `QuotePrefix` 单元格样式中的属性来识别前缀值。
-3. **我可以将此方法用于数值数据吗？**
-   - 虽然您可以检查，但单引号通常与文本一起使用，以防止 Excel 将其解释为公式。
-4. **如果我的 Aspose.Cells 版本过时了怎么办？**
-   - 通过 NuGet 检查更新并确保与您的项目设置兼容。
-5. **在哪里可以找到更多示例？**
-   - 访问 [Aspose 文档](https://reference.aspose.com/cells/net/) 提供全面的指南和教程。
+
+**什么是单引号前缀？**  
+Excel 中文本开头的单引号会阻止其被识别为公式。
+
+**Aspose.Cells 如何检测这些前缀？**  
+它使用 `QuotePrefix` 单元格样式中的属性来识别前缀值。
+
+**我可以将此方法用于数值数据吗？**  
+虽然您可以检查，但单引号通常与文本一起使用，以防止 Excel 将其解释为公式。
+
+**如果我的 Aspose.Cells 版本过时了怎么办？**  
+通过 NuGet 检查更新并确保与您的项目设置兼容。
+
+**在哪里可以找到更多示例？**  
+访问 [Aspose 文档](https://reference.aspose.com/cells/net/) 提供全面的指南和教程。
 
 ## 资源
 - [文档](https://reference.aspose.com/cells/net/)

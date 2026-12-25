@@ -133,16 +133,20 @@ System.out.println("Cell Name: " + cell.getName() + " Value: " + cell.getStringV
 
 ## 常见问题解答部分
 
-1. **如何有效地处理大型 TSV 文件？**
-   - 使用 Aspose.Cells 提供的流技术来逐步处理数据。
-2. **我可以使用 Aspose.Cells 将 TSV 文件转换为其他格式吗？**
-   - 是的，您可以轻松地将工作簿导出为各种格式，如 XLSX 或 CSV。
-3. **免费试用许可证有哪些限制？**
-   - 使用免费试用许可证创建的文档中可能会出现评估警告。
-4. **Aspose.Cells Java 适合实时数据处理吗？**
-   - 虽然它在批处理方面表现出色，但请考虑针对实时应用进行额外的优化。
-5. **如何解决打开 TSV 文件时的文件格式错误？**
-   - 确保正确设置 LoadOptions 以匹配文件的格式。
+**如何有效地处理大型 TSV 文件？**  
+使用 Aspose.Cells 提供的流技术来逐步处理数据。
+
+**我可以使用 Aspose.Cells 将 TSV 文件转换为其他格式吗？**  
+是的，您可以轻松地将工作簿导出为各种格式，如 XLSX 或 CSV。
+
+**免费试用许可证有哪些限制？**  
+使用免费试用许可证创建的文档中可能会出现评估警告。
+
+**Aspose.Cells Java 适合实时数据处理吗？**  
+虽然它在批处理方面表现出色，但请考虑针对实时应用进行额外的优化。
+
+**如何解决打开 TSV 文件时的文件格式错误？**  
+确保正确设置 LoadOptions 以匹配文件的格式。
 
 ## 资源
 - [Aspose.Cells文档](https://reference.aspose.com/cells/java/)

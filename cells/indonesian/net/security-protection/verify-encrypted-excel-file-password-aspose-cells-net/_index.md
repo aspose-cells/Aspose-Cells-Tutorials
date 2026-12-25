@@ -169,20 +169,20 @@ Készen állsz a mélyebb elmélyülésre? Próbáld ki a megoldás megvalósít
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells .NET-hez?**
-   - Ez egy hatékony könyvtár, amely lehetővé teszi a fejlesztők számára az Excel-fájlok programozott kezelését .NET-alkalmazásokban.
+**Mi az Aspose.Cells .NET-hez?**  
+Ez egy hatékony könyvtár, amely lehetővé teszi a fejlesztők számára az Excel-fájlok programozott kezelését .NET-alkalmazásokban.
 
-2. **Használhatom az Aspose.Cells-t a .NET bármely verziójával?**
-   - Igen, mind a .NET Framework, mind a .NET Core verziókat támogatja a 4.5-ös verziótól kezdődően.
+**Használhatom az Aspose.Cells-t a .NET bármely verziójával?**  
+Igen, mind a .NET Framework, mind a .NET Core verziókat támogatja a 4.5-ös verziótól kezdődően.
 
-3. **Hogyan kezeljem a kivételeket a jelszavak ellenőrzésekor?**
-   - A try-catch blokkok segítségével szabályosan kezelheti a hibákat, például a helytelen elérési utakat vagy az érvénytelen jelszavakat.
+**Hogyan kezeljem a kivételeket a jelszavak ellenőrzésekor?**  
+A try-catch blokkok segítségével szabályosan kezelheti a hibákat, például a helytelen elérési utakat vagy az érvénytelen jelszavakat.
 
-4. **Milyen gyakori problémák vannak a fájlfolyam-kezeléssel?**
-   - A streamek nem megfelelő lezárása erőforrás-szivárgásokhoz és adatvesztéshez vezethet.
+**Milyen gyakori problémák vannak a fájlfolyam-kezeléssel?**  
+A streamek nem megfelelő lezárása erőforrás-szivárgásokhoz és adatvesztéshez vezethet.
 
-5. **Van-e korlátozás a feldolgozható Excel-fájlok méretére vonatkozóan?**
-   - Bár az Aspose.Cells támogatja a nagy fájlokat, a teljesítmény a rendszer erőforrásaitól függően változhat.
+**Van-e korlátozás a feldolgozható Excel-fájlok méretére vonatkozóan?**  
+Bár az Aspose.Cells támogatja a nagy fájlokat, a teljesítmény a rendszer erőforrásaitól függően változhat.
 
 ## Erőforrás
 

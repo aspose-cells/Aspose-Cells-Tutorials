@@ -130,16 +130,21 @@ Ya domina la extracción de rutas XML de ListObjects de Excel con Aspose.Cells p
 ¿Listo para poner en práctica tus nuevas habilidades? ¡Intenta implementar esta solución en tu próximo proyecto!
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es un ListObject en Aspose.Cells?**
-   - Un ListObject representa una tabla de Excel o un rango de celdas que actúa como una colección de datos estructurados.
-2. **¿Puedo extraer rutas XML de varios ListObjects a la vez?**
-   - Sí, itere sobre todos los ListObjects en la hoja de cálculo y aplique la misma lógica.
-3. **¿Aspose.Cells es de uso gratuito?**
-   - Hay una versión de prueba disponible para fines de evaluación; para disfrutar de todas las funciones es necesario comprar una licencia.
-4. **¿Cómo puedo manejar archivos grandes de Excel con muchos ListObjects de manera eficiente?**
-   - Cargue únicamente las hojas de trabajo necesarias y utilice índices específicos en lugar de iterar sobre todos los objetos.
-5. **¿Dónde puedo encontrar más ejemplos del uso de Aspose.Cells?**
-   - Visita el [Documentación de Aspose](https://reference.aspose.com/cells/net/) para guías completas y ejemplos de código.
+
+**¿Qué es un ListObject en Aspose.Cells?**  
+Un ListObject representa una tabla de Excel o un rango de celdas que actúa como una colección de datos estructurados.
+
+**¿Puedo extraer rutas XML de varios ListObjects a la vez?**  
+Sí, itere sobre todos los ListObjects en la hoja de cálculo y aplique la misma lógica.
+
+**¿Aspose.Cells es de uso gratuito?**  
+Hay una versión de prueba disponible para fines de evaluación; para disfrutar de todas las funciones es necesario comprar una licencia.
+
+**¿Cómo puedo manejar archivos grandes de Excel con muchos ListObjects de manera eficiente?**  
+Cargue únicamente las hojas de trabajo necesarias y utilice índices específicos en lugar de iterar sobre todos los objetos.
+
+**¿Dónde puedo encontrar más ejemplos del uso de Aspose.Cells?**  
+Visita el [Documentación de Aspose](https://reference.aspose.com/cells/net/) para guías completas y ejemplos de código.
 
 ## Recursos
 - **Documentación**: [Referencia de la API de Aspose Cells .NET](https://reference.aspose.com/cells/net/)

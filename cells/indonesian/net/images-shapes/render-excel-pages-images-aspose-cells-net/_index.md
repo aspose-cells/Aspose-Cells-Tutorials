@@ -139,20 +139,21 @@ Anda telah mempelajari cara memanfaatkan Aspose.Cells untuk .NET guna mengubah l
 Siap untuk memulai? Terapkan langkah-langkah ini dan lihat bagaimana langkah-langkah ini dapat menyederhanakan tugas presentasi data Anda!
 
 ## GYIK szekció
-1. **Mire használják az Aspose.Cells for .NET-et?**
-   - Ini adalah pustaka yang hebat untuk mengelola berkas Excel secara terprogram, yang memungkinkan Anda untuk melakukan operasi kompleks seperti merender lembar sebagai gambar.
 
-2. **Hogyan szerezhetek ideiglenes licencet az Aspose.Cells-hez?**
-   - Anda dapat meminta [ideiglenes engedély](https://purchase.aspose.com/temporary-license/) untuk membuka fitur lengkap untuk tujuan uji coba.
+**Mire használják az Aspose.Cells for .NET-et?**  
+Ini adalah pustaka yang hebat untuk mengelola berkas Excel secara terprogram, yang memungkinkan Anda untuk melakukan operasi kompleks seperti merender lembar sebagai gambar.
 
-3. **Bisakah saya mengubah halaman tertentu dari berkas Excel menjadi gambar?**
-   - Ya, dengan pengaturan `PageIndex` és `PageCount` a `ImageOrPrintOptions`.
+**Hogyan szerezhetek ideiglenes licencet az Aspose.Cells-hez?**  
+Anda dapat meminta [ideiglenes engedély](https://purchase.aspose.com/temporary-license/) untuk membuka fitur lengkap untuk tujuan uji coba.
 
-4. **Format gambar apa yang didukung untuk rendering?**
-   - Aspose.Cells mendukung berbagai format seperti PNG, JPEG, BMP, dll.
+**Bisakah saya mengubah halaman tertentu dari berkas Excel menjadi gambar?**  
+Ya, dengan pengaturan `PageIndex` és `PageCount` a `ImageOrPrintOptions`.
 
-5. **Bagaimana cara memastikan kinerja optimal saat menggunakan Aspose.Cells?**
-   - Kelola memori dengan membuang objek dan memproses berkas besar dalam potongan-potongan yang dapat dikelola.
+**Format gambar apa yang didukung untuk rendering?**  
+Aspose.Cells mendukung berbagai format seperti PNG, JPEG, BMP, dll.
+
+**Bagaimana cara memastikan kinerja optimal saat menggunakan Aspose.Cells?**  
+Kelola memori dengan membuang objek dan memproses berkas besar dalam potongan-potongan yang dapat dikelola.
 
 ### Erőforrás
 - [Aspose.Cells .NET dokumentáció](https://reference.aspose.com/cells/net/)

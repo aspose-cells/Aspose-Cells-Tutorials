@@ -152,16 +152,21 @@ Az optimális teljesítmény érdekében az Aspose.Cells használatakor:
 Tutorial ini menunjukkan cara menggunakan rentang bernama dengan fungsi SUM di Aspose.Cells untuk Java. Anda mempelajari cara menyiapkan proyek, membuat buku kerja, mengelola lembar kerja, menambahkan rentang bernama, dan menyimpan file secara efisien. Untuk eksplorasi lebih lanjut, pertimbangkan untuk mempelajari lebih dalam fitur Aspose.Cells lainnya seperti pembuatan bagan atau validasi data. Bereksperimenlah dengan berbagai rumus dan konfigurasi untuk melihat apa yang paling sesuai dengan kebutuhan Anda.
 
 ## GYIK szekció
-1. **Bagaimana cara menginstal Aspose.Cells untuk Java?**
-   - Gunakan Maven atau Gradle seperti yang ditunjukkan di bagian pengaturan.
-2. **Apa itu rentang bernama, dan mengapa menggunakannya?**
-   - Rentang bernama menyediakan nama yang bermakna untuk referensi sel, meningkatkan kejelasan dan mengurangi kesalahan.
-3. **Bisakah saya menjumlahkan nilai dari lebih dari dua lembar?**
-   - Igen, módosítsa a `RefersTo` properti objek Nama untuk menyertakan referensi lembar tambahan.
-4. **Apa yang terjadi jika rentang bernama tidak ditemukan selama perhitungan?**
-   - Aspose.Cells akan memunculkan kesalahan; pastikan semua nama didefinisikan dengan benar sebelum melakukan perhitungan.
-5. **Hogyan kezelhetek nagy adathalmazokat hatékonyan az Aspose.Cells segítségével?**
-   - Gunakan struktur data yang optimal dan kelola memori secara efektif dengan membuang objek saat tidak lagi diperlukan.
+
+**Bagaimana cara menginstal Aspose.Cells untuk Java?**  
+Gunakan Maven atau Gradle seperti yang ditunjukkan di bagian pengaturan.
+
+**Apa itu rentang bernama, dan mengapa menggunakannya?**  
+Rentang bernama menyediakan nama yang bermakna untuk referensi sel, meningkatkan kejelasan dan mengurangi kesalahan.
+
+**Bisakah saya menjumlahkan nilai dari lebih dari dua lembar?**  
+Igen, módosítsa a `RefersTo` properti objek Nama untuk menyertakan referensi lembar tambahan.
+
+**Apa yang terjadi jika rentang bernama tidak ditemukan selama perhitungan?**  
+Aspose.Cells akan memunculkan kesalahan; pastikan semua nama didefinisikan dengan benar sebelum melakukan perhitungan.
+
+**Hogyan kezelhetek nagy adathalmazokat hatékonyan az Aspose.Cells segítségével?**  
+Gunakan struktur data yang optimal dan kelola memori secara efektif dengan membuang objek saat tidak lagi diperlukan.
 
 ## Erőforrás
 - [Dokumentasi Aspose.Cells untuk Java](https://reference.aspose.com/cells/java/)

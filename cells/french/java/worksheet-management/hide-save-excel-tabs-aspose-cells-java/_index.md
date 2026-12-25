@@ -138,16 +138,21 @@ En suivant ce guide, vous avez appris à utiliser efficacement Aspose.Cells Java
 Prêt à passer à l'étape suivante ? Explorez les autres fonctionnalités d'Aspose.Cells et intégrez-les à vos projets !
 
 ## Section FAQ
-1. **Comment installer Aspose.Cells pour Java dans un environnement non Maven ?**
-   - Vous pouvez télécharger les fichiers JAR directement depuis le site Web d'Aspose et les ajouter au classpath de votre projet.
-2. **Puis-je utiliser Aspose.Cells avec d’autres langages de programmation ?**
-   - Oui, Aspose propose des bibliothèques pour .NET, C++, Android et bien d'autres. Consultez leur documentation pour plus de détails.
-3. **Quelles sont les limites d’une licence d’essai gratuite ?**
-   - Les essais gratuits comportent souvent des filigranes d'évaluation sur les documents ou un nombre limité de pages de documents traitées.
-4. **Comment gérer des fichiers Excel volumineux sans manquer de mémoire ?**
-   - Utilisez des structures de données efficaces et libérez périodiquement les ressources inutilisées pour gérer efficacement l'espace de tas de Java.
-5. **Existe-t-il un support pour les anciennes versions des fichiers Excel (par exemple, .xls) ?**
-   - Oui, Aspose.Cells prend en charge divers formats, y compris les formats hérités comme .xls.
+
+**Comment installer Aspose.Cells pour Java dans un environnement non Maven ?**  
+Vous pouvez télécharger les fichiers JAR directement depuis le site Web d'Aspose et les ajouter au classpath de votre projet.
+
+**Puis-je utiliser Aspose.Cells avec d’autres langages de programmation ?**  
+Oui, Aspose propose des bibliothèques pour .NET, C++, Android et bien d'autres. Consultez leur documentation pour plus de détails.
+
+**Quelles sont les limites d’une licence d’essai gratuite ?**  
+Les essais gratuits comportent souvent des filigranes d'évaluation sur les documents ou un nombre limité de pages de documents traitées.
+
+**Comment gérer des fichiers Excel volumineux sans manquer de mémoire ?**  
+Utilisez des structures de données efficaces et libérez périodiquement les ressources inutilisées pour gérer efficacement l'espace de tas de Java.
+
+**Existe-t-il un support pour les anciennes versions des fichiers Excel (par exemple, .xls) ?**  
+Oui, Aspose.Cells prend en charge divers formats, y compris les formats hérités comme .xls.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/cells/java/)

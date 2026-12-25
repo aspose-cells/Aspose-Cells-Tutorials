@@ -168,20 +168,21 @@ In this guide, we explored how to implement master dual-sort functionality in Ex
 For further exploration of Aspose.Cells capabilities, consider delving into its extensive documentation or experimenting with additional features.
 
 ## FAQ Section
-1. **What is the best way to handle very large Excel files with Aspose.Cells for Java?**
-   - Consider using streaming APIs to minimize memory usage.
 
-2. **Can I sort data in different worksheets within the same workbook?**
-   - Yes, specify the target worksheet when calling the `sort` method.
+**What is the best way to handle very large Excel files with Aspose.Cells for Java?**  
+Consider using streaming APIs to minimize memory usage.
 
-3. **How do I troubleshoot sorting errors?**
-   - Ensure that your cell indices and range definitions are correct.
+**Can I sort data in different worksheets within the same workbook?**  
+Yes, specify the target worksheet when calling the `sort` method.
 
-4. **Is Aspose.Cells compatible with other Java frameworks or libraries?**
-   - It integrates well with various Java build tools like Maven and Gradle.
+**How do I troubleshoot sorting errors?**  
+Ensure that your cell indices and range definitions are correct.
 
-5. **What are the licensing options for Aspose.Cells?**
-   - Obtain a temporary license to explore features without limitations, or purchase a permanent license for long-term use.
+**Is Aspose.Cells compatible with other Java frameworks or libraries?**  
+It integrates well with various Java build tools like Maven and Gradle.
+
+**What are the licensing options for Aspose.Cells?**  
+Obtain a temporary license to explore features without limitations, or purchase a permanent license for long-term use.
 
 ## Resources
 - [Aspose.Cells Documentation](https://reference.aspose.com/cells/java/)

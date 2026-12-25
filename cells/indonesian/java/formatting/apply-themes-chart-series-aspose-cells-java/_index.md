@@ -156,20 +156,20 @@ Anda telah mempelajari cara menerapkan tema ke rangkaian bagan menggunakan Aspos
 
 ## GYIK szekció
 
-1. **Apa perbedaan antara Accent_6 dan ThemeColors lainnya?**
-   - Accent_6 adalah salah satu dari beberapa warna tema yang telah ditetapkan sebelumnya di Aspose.Cells, masing-masing menyediakan palet warna berbeda yang dapat disesuaikan untuk transparansi dan intensitas.
+**Apa perbedaan antara Accent_6 dan ThemeColors lainnya?**  
+Accent_6 adalah salah satu dari beberapa warna tema yang telah ditetapkan sebelumnya di Aspose.Cells, masing-masing menyediakan palet warna berbeda yang dapat disesuaikan untuk transparansi dan intensitas.
 
-2. **Dapatkah saya menerapkan tema ke beberapa rangkaian grafik sekaligus?**
-   - Ya, Anda dapat mengulangi koleksi seri dan menerapkan tema secara serupa seperti yang ditunjukkan pada seri pertama.
+**Dapatkah saya menerapkan tema ke beberapa rangkaian grafik sekaligus?**  
+Ya, Anda dapat mengulangi koleksi seri dan menerapkan tema secara serupa seperti yang ditunjukkan pada seri pertama.
 
-3. **Bagaimana cara mengubah jenis isian area bagan?**
-   - Használat `setFillType(FillType)` metode untuk menentukan gaya pengisian yang berbeda seperti pengisian Gradien atau Pola.
+**Bagaimana cara mengubah jenis isian area bagan?**  
+Használat `setFillType(FillType)` metode untuk menentukan gaya pengisian yang berbeda seperti pengisian Gradien atau Pola.
 
-4. **Apakah Aspose.Cells untuk Java kompatibel dengan semua versi file Excel?**
-   - Ya, Aspose.Cells mendukung berbagai versi format Excel, termasuk XLS dan XLSX.
+**Apakah Aspose.Cells untuk Java kompatibel dengan semua versi file Excel?**  
+Ya, Aspose.Cells mendukung berbagai versi format Excel, termasuk XLS dan XLSX.
 
-5. **Apa saja masalah umum yang ditemui saat mengatur tema?**
-   - Masalah mungkin timbul dari jalur berkas yang salah atau jenis pengisian yang tidak didukung; pastikan jalurnya akurat dan gunakan konfigurasi pengisian yang didukung.
+**Apa saja masalah umum yang ditemui saat mengatur tema?**  
+Masalah mungkin timbul dari jalur berkas yang salah atau jenis pengisian yang tidak didukung; pastikan jalurnya akurat dan gunakan konfigurasi pengisian yang didukung.
 
 ## Erőforrás
 - **Dokumentáció:** [Referensi Java Aspose Sel](https://reference.aspose.com/cells/java/)

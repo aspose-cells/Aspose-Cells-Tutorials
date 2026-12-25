@@ -166,16 +166,20 @@ Kolejne kroki mogą obejmować zapoznanie się z funkcjami zaawansowanymi, takim
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Cells?**
-   - Biblioteka .NET umożliwiająca zarządzanie plikami Excel bez konieczności instalowania pakietu Microsoft Office.
-2. **Jak obsługiwać duże zbiory danych w Aspose.Cells?**
-   - Wykorzystaj funkcje przesyłania strumieniowego i przetwarzania fragmentów dostępne w bibliotece.
-3. **Czy mogę edytować istniejące skoroszyty programu Excel za pomocą Aspose.Cells?**
-   - Tak, możesz programowo załadować i zmodyfikować dowolny aspekt istniejącego skoroszytu.
-4. **Czy są obsługiwane różne formaty plików Excel?**
-   - Oczywiście! Aspose.Cells obsługuje szeroki zakres formatów, w tym `.xls`, `.xlsx`i wiele więcej.
-5. **Gdzie mogę znaleźć zaawansowaną dokumentację dotyczącą Aspose.Cells?**
-   - Dostępne są szczegółowe odniesienia i przewodniki dotyczące interfejsu API [Tutaj](https://reference.aspose.com/cells/net/).
+**Czym jest Aspose.Cells?**  
+Biblioteka .NET umożliwiająca zarządzanie plikami Excel bez konieczności instalowania pakietu Microsoft Office.
+
+**Jak obsługiwać duże zbiory danych w Aspose.Cells?**  
+Wykorzystaj funkcje przesyłania strumieniowego i przetwarzania fragmentów dostępne w bibliotece.
+
+**Czy mogę edytować istniejące skoroszyty programu Excel za pomocą Aspose.Cells?**  
+Tak, możesz programowo załadować i zmodyfikować dowolny aspekt istniejącego skoroszytu.
+
+**Czy są obsługiwane różne formaty plików Excel?**  
+Oczywiście! Aspose.Cells obsługuje szeroki zakres formatów, w tym `.xls`, `.xlsx`i wiele więcej.
+
+**Gdzie mogę znaleźć zaawansowaną dokumentację dotyczącą Aspose.Cells?**  
+Dostępne są szczegółowe odniesienia i przewodniki dotyczące interfejsu API [Tutaj](https://reference.aspose.com/cells/net/).
 
 ## Zasoby
 - **Dokumentacja**:Szczegółowe informacje można znaleźć na stronie [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/).

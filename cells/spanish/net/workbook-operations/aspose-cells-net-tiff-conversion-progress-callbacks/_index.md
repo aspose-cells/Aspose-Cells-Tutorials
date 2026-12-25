@@ -114,16 +114,22 @@ Para un rendimiento óptimo:
 Has aprendido a usar Aspose.Cells para .NET para convertir documentos de Excel en imágenes TIFF con seguimiento del progreso. Mediante devoluciones de llamada, puedes controlar qué páginas se renderizan y obtener información sobre el proceso de conversión en tiempo real.
 ¿Listo para poner en práctica tus nuevas habilidades? Experimenta con diferentes configuraciones y explora las funcionalidades adicionales que ofrece Aspose.Cells. ¡Que disfrutes programando!
 ## Sección de preguntas frecuentes
-1. **¿Para qué se utiliza Aspose.Cells para .NET?**
-   - Es una biblioteca diseñada para crear, modificar y renderizar archivos de Excel en varios formatos.
-2. **¿Cómo manejo documentos grandes de Excel con Aspose.Cells?**
-   - Optimice el uso de la memoria procesando páginas de forma selectiva y eliminando objetos cuando ya no sean necesarios.
-3. **¿Puedo convertir a otros formatos que no sean TIFF?**
-   - Sí, Aspose.Cells admite varios tipos de imágenes, incluidos PNG, JPEG, BMP, etc.
-4. **¿Cuáles son los beneficios de utilizar devoluciones de llamadas en la conversión de documentos?**
-   - Las devoluciones de llamadas proporcionan monitoreo y control en tiempo real sobre qué páginas se convierten, lo que mejora el rendimiento y la flexibilidad.
-5. **¿Dónde puedo obtener ayuda si encuentro problemas con Aspose.Cells?**
-   - Visita el [Foro de Aspose](https://forum.aspose.com/c/cells/9) Para obtener ayuda o consultar su información completa [documentación](https://reference.aspose.com/cells/net/).
+
+**¿Para qué se utiliza Aspose.Cells para .NET?**  
+Es una biblioteca diseñada para crear, modificar y renderizar archivos de Excel en varios formatos.
+
+**¿Cómo manejo documentos grandes de Excel con Aspose.Cells?**  
+Optimice el uso de la memoria procesando páginas de forma selectiva y eliminando objetos cuando ya no sean necesarios.
+
+**¿Puedo convertir a otros formatos que no sean TIFF?**  
+Sí, Aspose.Cells admite varios tipos de imágenes, incluidos PNG, JPEG, BMP, etc.
+
+**¿Cuáles son los beneficios de utilizar devoluciones de llamadas en la conversión de documentos?**  
+Las devoluciones de llamadas proporcionan monitoreo y control en tiempo real sobre qué páginas se convierten, lo que mejora el rendimiento y la flexibilidad.
+
+**¿Dónde puedo obtener ayuda si encuentro problemas con Aspose.Cells?**  
+Visita el [Foro de Aspose](https://forum.aspose.com/c/cells/9) Para obtener ayuda o consultar su información completa [documentación](https://reference.aspose.com/cells/net/).
+
 ## Recursos
 - **Documentación**:Explore guías detalladas y referencias API en [Documentación de Aspose](https://reference.aspose.com/cells/net/)
 - **Descargar**: Obtenga la última versión de [Lanzamientos](https://releases.aspose.com/cells/net/)

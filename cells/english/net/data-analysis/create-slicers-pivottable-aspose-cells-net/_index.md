@@ -167,20 +167,20 @@ Ready to implement what you've learned? Start by trying out the provided code an
 
 ## FAQ Section
 
-1. **What is a slicer in Excel?**
-   - A slicer provides an interactive way to filter data in pivot tables, allowing users to quickly segment datasets visually.
+**What is a slicer in Excel?**  
+A slicer provides an interactive way to filter data in pivot tables, allowing users to quickly segment datasets visually.
 
-2. **Can I use Aspose.Cells with .NET Core?**
-   - Yes, Aspose.Cells supports both .NET Framework and .NET Core environments.
+**Can I use Aspose.Cells with .NET Core?**  
+Yes, Aspose.Cells supports both .NET Framework and .NET Core environments.
 
-3. **How do I obtain a free trial license for Aspose.Cells?**
-   - Visit the [Aspose website](https://releases.aspose.com/cells/net/) to download a trial version or request a temporary license.
+**How do I obtain a free trial license for Aspose.Cells?**  
+Visit the [Aspose website](https://releases.aspose.com/cells/net/) to download a trial version or request a temporary license.
 
-4. **What are some limitations of using a free trial?**
-   - The free trial may have restrictions on features and file size, which can be unlocked with a purchased license.
+**What are some limitations of using a free trial?**  
+The free trial may have restrictions on features and file size, which can be unlocked with a purchased license.
 
-5. **Can slicers handle large datasets efficiently in Aspose.Cells?**
-   - Yes, but performance depends on the complexity of your dataset. Optimize data ranges for best results.
+**Can slicers handle large datasets efficiently in Aspose.Cells?**  
+Yes, but performance depends on the complexity of your dataset. Optimize data ranges for best results.
 
 ## Resources
 

@@ -153,20 +153,20 @@ You've learned how to automate the configuration of print orders in Excel workbo
 
 ## FAQ Section
 
-1. **What is the primary use of Aspose.Cells for Java?**
-   - It's used for creating, modifying, and managing Excel files programmatically without needing Microsoft Office installed.
+**What is the primary use of Aspose.Cells for Java?**  
+It's used for creating, modifying, and managing Excel files programmatically without needing Microsoft Office installed.
 
-2. **Can I customize print settings for multiple worksheets?**
-   - Yes, you can iterate over `WorksheetCollection` to apply configurations individually or in bulk.
+**Can I customize print settings for multiple worksheets?**  
+Yes, you can iterate over `WorksheetCollection` to apply configurations individually or in bulk.
 
-3. **How does Aspose.Cells handle large data sets efficiently?**
-   - It supports memory-efficient operations and batch processing techniques to manage large datasets without performance degradation.
+**How does Aspose.Cells handle large data sets efficiently?**  
+It supports memory-efficient operations and batch processing techniques to manage large datasets without performance degradation.
 
-4. **What if my print order settings don't apply as expected?**
-   - Ensure you're setting the correct `PrintOrderType` and saving the workbook after changes. Check for any overriding configurations in your Excel files.
+**What if my print order settings don't apply as expected?**  
+Ensure you're setting the correct `PrintOrderType` and saving the workbook after changes. Check for any overriding configurations in your Excel files.
 
-5. **Is Aspose.Cells suitable for web applications?**
-   - Absolutely, it's designed to work seamlessly with server-side Java environments.
+**Is Aspose.Cells suitable for web applications?**  
+Absolutely, it's designed to work seamlessly with server-side Java environments.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/cells/java/)

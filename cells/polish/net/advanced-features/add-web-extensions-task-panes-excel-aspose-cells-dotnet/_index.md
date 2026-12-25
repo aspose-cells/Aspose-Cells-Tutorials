@@ -174,20 +174,20 @@ Teraz wiesz, jak wzbogacić skoroszyty programu Excel o rozszerzenia internetowe
 
 ## Sekcja FAQ
 
-1. **Czym jest rozszerzenie internetowe w programie Excel?**
-   - Rozszerzenie internetowe integruje zewnętrzną witrynę internetową lub aplikację ze skoroszytem programu Excel, umożliwiając użytkownikom dostęp do dodatkowych funkcji bez opuszczania programu Excel.
+**Czym jest rozszerzenie internetowe w programie Excel?**  
+Rozszerzenie internetowe integruje zewnętrzną witrynę internetową lub aplikację ze skoroszytem programu Excel, umożliwiając użytkownikom dostęp do dodatkowych funkcji bez opuszczania programu Excel.
 
-2. **Jak uzyskać licencję na Aspose.Cells?**
-   - Złóż wniosek o tymczasową licencję za pośrednictwem [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/) strona. Aby zakupić pełną licencję, odwiedź [Kup Aspose](https://purchase.aspose.com/buy).
+**Jak uzyskać licencję na Aspose.Cells?**  
+Złóż wniosek o tymczasową licencję za pośrednictwem [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/) strona. Aby zakupić pełną licencję, odwiedź [Kup Aspose](https://purchase.aspose.com/buy).
 
-3. **Czy mogę dodać wiele paneli zadań do skoroszytu?**
-   - Tak, możesz dodać wiele paneli zadań i skonfigurować je niezależnie dla różnych rozszerzeń internetowych.
+**Czy mogę dodać wiele paneli zadań do skoroszytu?**  
+Tak, możesz dodać wiele paneli zadań i skonfigurować je niezależnie dla różnych rozszerzeń internetowych.
 
-4. **Czy istnieją jakieś ograniczenia korzystania z Aspose.Cells dla .NET?**
-   - Chociaż Aspose.Cells oferuje rozbudowany zestaw funkcji, aby móc korzystać z pełnej funkcjonalności po zakończeniu okresu próbnego, wymagana jest odpowiednia licencja.
+**Czy istnieją jakieś ograniczenia korzystania z Aspose.Cells dla .NET?**  
+Chociaż Aspose.Cells oferuje rozbudowany zestaw funkcji, aby móc korzystać z pełnej funkcjonalności po zakończeniu okresu próbnego, wymagana jest odpowiednia licencja.
 
-5. **Jak rozwiązywać problemy z widocznością panelu zadań?**
-   - Zapewnić `IsVisible` jest ustawiony na true i sprawdź, czy Twoja wersja programu Excel obsługuje panele zadań.
+**Jak rozwiązywać problemy z widocznością panelu zadań?**  
+Zapewnić `IsVisible` jest ustawiony na true i sprawdź, czy Twoja wersja programu Excel obsługuje panele zadań.
 
 ## Zasoby
 

@@ -172,9 +172,12 @@ Aspose.Cells kullanırken optimum performansı sağlamak için:
 Aspose.Cells for Java ile Excel çalışma kitaplarını ve dilimleyicileri nasıl yöneteceğinizi öğrendiniz. Bu görevleri otomatikleştirmek üretkenliği artırır ve veri yönetimi süreçlerinizde doğruluğu garanti eder. Daha gelişmiş özellikler ve entegrasyonlara dalarak kütüphanenin yeteneklerini keşfetmeye devam edin.
 Sonraki Adımlar: Anlayışınızı derinleştirmek için bu işlevleri kullanarak küçük bir proje uygulayın.
 ## SSS Bölümü
-1. **Java için Aspose.Cells'i nasıl yüklerim?**
-   - Kurulum bölümünde gösterildiği gibi Maven veya Gradle bağımlılıklarını kullanın.
-2. **Excel'de dilimleyici nedir?**
-   - Dilimleyici, verileri filtrelemek ve pivot tablolarda görselleştirmek için etkileşimli bir yol sağlar.
-3. **Lisans olmadan Aspose.Cells'i kullanabilir miyim?**
-   - Evet, ancak sınırlamalarla. Tam özellikler için geçici veya kalıcı bir lisans başvurusunda bulunmayı düşünün.
+
+**Java için Aspose.Cells'i nasıl yüklerim?**  
+Kurulum bölümünde gösterildiği gibi Maven veya Gradle bağımlılıklarını kullanın.
+
+**Excel'de dilimleyici nedir?**  
+Dilimleyici, verileri filtrelemek ve pivot tablolarda görselleştirmek için etkileşimli bir yol sağlar.
+
+**Lisans olmadan Aspose.Cells'i kullanabilir miyim?**  
+Evet, ancak sınırlamalarla. Tam özellikler için geçici veya kalıcı bir lisans başvurusunda bulunmayı düşünün.

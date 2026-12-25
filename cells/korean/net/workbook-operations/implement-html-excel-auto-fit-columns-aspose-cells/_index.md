@@ -115,16 +115,22 @@ workbook.Save(outputDir + "AutoFittedColumns_out.xlsx");
 Aspose.Cells for .NET을 프로젝트에 통합하면 Excel의 프레젠테이션 기능을 손쉽게 향상시킬 수 있습니다. 풍부한 HTML 콘텐츠를 포함하거나 열 너비를 자동 조정하는 등 이러한 기능을 통해 스프레드시트의 기능성과 시각적 매력을 모두 확보할 수 있습니다. 
 **다음 단계:** 다른 Aspose.Cells 기능을 실험해 보면서 Excel 솔루션을 더욱 사용자 지정해 보세요.
 ## FAQ 섹션
-1. **.NET에서 Aspose.Cells를 사용하는 주요 이점은 무엇입니까?**
-   - 이 기능을 사용하면 풍부한 콘텐츠를 Excel 파일에 프로그래밍 방식으로 원활하게 통합할 수 있습니다.
-2. **모든 Excel 버전에서 HTML 스타일을 사용할 수 있나요?**
-   - 그만큼 `HtmlString` 이 기능은 서식 있는 텍스트 서식이 지원되는 Excel 2007 이상에서 작동합니다.
-3. **Aspose.Cells를 사용하여 대용량 데이터 세트를 어떻게 처리하나요?**
-   - 일괄 처리를 사용하고 리소스 사용량을 모니터링하여 성능을 최적화합니다.
-4. **Aspose.Cells를 프로덕션 환경에서 사용하려면 라이선스가 필요합니까?**
-   - 네, 무료 체험 기간 이후 장기간 사용하려면 유효한 라이선스가 필요합니다.
-5. **Aspose.Cells에 대한 추가 리소스는 어디에서 찾을 수 있나요?**
-   - 방문하다 [Aspose 문서](https://reference.aspose.com/cells/net/) 지원을 위해 커뮤니티 포럼을 탐색해 보세요.
+
+**.NET에서 Aspose.Cells를 사용하는 주요 이점은 무엇입니까?**  
+이 기능을 사용하면 풍부한 콘텐츠를 Excel 파일에 프로그래밍 방식으로 원활하게 통합할 수 있습니다.
+
+**모든 Excel 버전에서 HTML 스타일을 사용할 수 있나요?**  
+그만큼 `HtmlString` 이 기능은 서식 있는 텍스트 서식이 지원되는 Excel 2007 이상에서 작동합니다.
+
+**Aspose.Cells를 사용하여 대용량 데이터 세트를 어떻게 처리하나요?**  
+일괄 처리를 사용하고 리소스 사용량을 모니터링하여 성능을 최적화합니다.
+
+**Aspose.Cells를 프로덕션 환경에서 사용하려면 라이선스가 필요합니까?**  
+네, 무료 체험 기간 이후 장기간 사용하려면 유효한 라이선스가 필요합니다.
+
+**Aspose.Cells에 대한 추가 리소스는 어디에서 찾을 수 있나요?**  
+방문하다 [Aspose 문서](https://reference.aspose.com/cells/net/) 지원을 위해 커뮤니티 포럼을 탐색해 보세요.
+
 ## 자원
 - **선적 서류 비치:** https://reference.aspose.com/cells/net/
 - **다운로드:** https://releases.aspose.com/cells/net/

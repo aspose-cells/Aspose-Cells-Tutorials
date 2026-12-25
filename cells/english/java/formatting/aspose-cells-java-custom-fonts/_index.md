@@ -169,20 +169,20 @@ Ready to implement? Begin by setting up your environment and start customizing f
 
 ## FAQ Section
 
-1. **What is Aspose.Cells for Java?**
-   - It's a powerful library used for creating, modifying, and converting Excel files programmatically.
+**What is Aspose.Cells for Java?**  
+It's a powerful library used for creating, modifying, and converting Excel files programmatically.
 
-2. **How do I obtain a license for Aspose.Cells?**
-   - You can acquire a free trial or purchase a full license from the [Aspose website](https://purchase.aspose.com/buy).
+**How do I obtain a license for Aspose.Cells?**  
+You can acquire a free trial or purchase a full license from the [Aspose website](https://purchase.aspose.com/buy).
 
-3. **Can I use custom fonts in all types of Excel documents?**
-   - Yes, custom fonts can be applied to various document types as long as they are supported by Aspose.Cells.
+**Can I use custom fonts in all types of Excel documents?**  
+Yes, custom fonts can be applied to various document types as long as they are supported by Aspose.Cells.
 
-4. **What should I do if a font is not displaying correctly?**
-   - Ensure the font file path is correct and that it's accessible by your application.
+**What should I do if a font is not displaying correctly?**  
+Ensure the font file path is correct and that it's accessible by your application.
 
-5. **Are there limitations on the number of custom fonts I can use?**
-   - While there’s no explicit limit, be mindful of system resources when using numerous or large font files.
+**Are there limitations on the number of custom fonts I can use?**  
+While there’s no explicit limit, be mindful of system resources when using numerous or large font files.
 
 ## Resources
 - [Aspose.Cells Documentation](https://reference.aspose.com/cells/java/)

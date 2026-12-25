@@ -129,16 +129,21 @@ Seguindo este guia, você aprendeu a criar e gerenciar pastas de trabalho do Exc
 **Próximos passos:** Experimente diferentes recursos do Aspose.Cells para aprimorar ainda mais seus aplicativos.
 
 ## Seção de perguntas frequentes (H2)
-1. **Como soluciono erros ao salvar pastas de trabalho?**
-   - Certifique-se de que o diretório de saída exista e tenha permissões de gravação.
-2. **Posso usar intervalos nomeados em várias planilhas?**
-   - Sim, defina o intervalo usando nomes de planilhas no `setRefersTo` método.
-3. **Qual é a melhor maneira de lidar com arquivos grandes do Excel com o Aspose.Cells?**
-   - Use APIs de streaming ou processe dados em blocos para minimizar o uso de memória.
-4. **Existe um limite para o número de intervalos nomeados que posso criar?**
-   - Embora não exista um limite rígido, é aconselhável gerenciá-los de forma eficiente por questões de desempenho.
-5. **Como atualizo uma pasta de trabalho existente com o Aspose.Cells?**
-   - Carregue a pasta de trabalho em um `Workbook` objeto e aplique as alterações antes de salvar.
+
+**Como soluciono erros ao salvar pastas de trabalho?**  
+Certifique-se de que o diretório de saída exista e tenha permissões de gravação.
+
+**Posso usar intervalos nomeados em várias planilhas?**  
+Sim, defina o intervalo usando nomes de planilhas no `setRefersTo` método.
+
+**Qual é a melhor maneira de lidar com arquivos grandes do Excel com o Aspose.Cells?**  
+Use APIs de streaming ou processe dados em blocos para minimizar o uso de memória.
+
+**Existe um limite para o número de intervalos nomeados que posso criar?**  
+Embora não exista um limite rígido, é aconselhável gerenciá-los de forma eficiente por questões de desempenho.
+
+**Como atualizo uma pasta de trabalho existente com o Aspose.Cells?**  
+Carregue a pasta de trabalho em um `Workbook` objeto e aplique as alterações antes de salvar.
 
 ## Recursos
 - [Documentação do Aspose.Cells](https://reference.aspose.com/cells/java/)

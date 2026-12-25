@@ -139,20 +139,20 @@ Dans ce guide, nous avons expliqué comment ouvrir un classeur Excel à partir d
 
 ## Section FAQ
 
-1. **Quel est le principal avantage de l’utilisation d’Aspose.Cells pour Java ?**
-   - Il fournit une API complète pour la manipulation de fichiers Excel, prenant en charge de manière transparente les formats hérités et modernes.
+**Quel est le principal avantage de l’utilisation d’Aspose.Cells pour Java ?**  
+Il fournit une API complète pour la manipulation de fichiers Excel, prenant en charge de manière transparente les formats hérités et modernes.
 
-2. **Puis-je traiter un fichier Excel sans l’enregistrer d’abord sur le disque ?**
-   - Oui, vous pouvez charger des fichiers directement à partir de flux, idéal pour gérer des données sur des réseaux ou des applications en mémoire.
+**Puis-je traiter un fichier Excel sans l’enregistrer d’abord sur le disque ?**  
+Oui, vous pouvez charger des fichiers directement à partir de flux, idéal pour gérer des données sur des réseaux ou des applications en mémoire.
 
-3. **Quels sont les problèmes courants rencontrés lors de l’utilisation de flux ?**
-   - Oublier de fermer les flux est une erreur fréquente qui peut entraîner des fuites de ressources.
+**Quels sont les problèmes courants rencontrés lors de l’utilisation de flux ?**  
+Oublier de fermer les flux est une erreur fréquente qui peut entraîner des fuites de ressources.
 
-4. **Comment gérer les exceptions lors des opérations de flux ?**
-   - Utilisez try-with-resources ou explicit `try-catch-finally` des blocs pour garantir que les ressources sont correctement fermées en cas d'erreurs.
+**Comment gérer les exceptions lors des opérations de flux ?**  
+Utilisez try-with-resources ou explicit `try-catch-finally` des blocs pour garantir que les ressources sont correctement fermées en cas d'erreurs.
 
-5. **Aspose.Cells Java est-il adapté au traitement de données à grande échelle ?**
-   - Oui, sa gestion efficace de la gestion de la mémoire le rend idéal pour les applications de niveau entreprise.
+**Aspose.Cells Java est-il adapté au traitement de données à grande échelle ?**  
+Oui, sa gestion efficace de la gestion de la mémoire le rend idéal pour les applications de niveau entreprise.
 
 ## Ressources
 

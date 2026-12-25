@@ -130,16 +130,21 @@ Adherirse a las mejores prácticas de .NET garantizará un rendimiento fluido y 
 Siguiendo esta guía, ha aprendido a eliminar eficazmente los controles ActiveX de los libros de Excel con Aspose.Cells para .NET. Esta función puede simplificar significativamente su flujo de trabajo al trabajar con hojas de cálculo complejas. Para mejorar sus habilidades, explore más funciones de la biblioteca Aspose.Cells e intégrelas en sus proyectos.
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es un control ActiveX?**
-   - Un control ActiveX es un componente de software que se utiliza para agregar elementos interactivos como botones o cuadros combinados a archivos de Excel.
-2. **¿Puedo usar Aspose.Cells con .NET Core?**
-   - Sí, Aspose.Cells para .NET es compatible con .NET Core y versiones posteriores.
-3. **¿Existe algún costo al utilizar Aspose.Cells?**
-   - Hay una prueba gratuita disponible, pero para el uso a largo plazo es necesario comprar una licencia o obtener una temporal.
-4. **¿Cómo manejo los errores al eliminar controles ActiveX?**
-   - Utilice bloques try-catch para administrar con elegancia las excepciones y registrar errores para la resolución de problemas.
-5. **¿Puedo eliminar varios controles ActiveX a la vez?**
-   - Sí, iterar a través de la `Shapes` recopilación y aplicar la lógica de eliminación según sea necesario.
+
+**¿Qué es un control ActiveX?**  
+Un control ActiveX es un componente de software que se utiliza para agregar elementos interactivos como botones o cuadros combinados a archivos de Excel.
+
+**¿Puedo usar Aspose.Cells con .NET Core?**  
+Sí, Aspose.Cells para .NET es compatible con .NET Core y versiones posteriores.
+
+**¿Existe algún costo al utilizar Aspose.Cells?**  
+Hay una prueba gratuita disponible, pero para el uso a largo plazo es necesario comprar una licencia o obtener una temporal.
+
+**¿Cómo manejo los errores al eliminar controles ActiveX?**  
+Utilice bloques try-catch para administrar con elegancia las excepciones y registrar errores para la resolución de problemas.
+
+**¿Puedo eliminar varios controles ActiveX a la vez?**  
+Sí, iterar a través de la `Shapes` recopilación y aplicar la lógica de eliminación según sea necesario.
 
 ## Recursos
 - [Documentación de Aspose.Cells](https://reference.aspose.com/cells/net/)

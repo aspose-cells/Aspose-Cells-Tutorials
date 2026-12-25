@@ -135,20 +135,20 @@ Nauczyłeś się, jak konwertować wykres Excela na SVG za pomocą Aspose.Cells 
 
 ## Sekcja FAQ
 
-1. **Czym jest SVG?**
-   - SVG to skrót od Scalable Vector Graphics, formatu zapewniającego skalowalność obrazów bez utraty jakości.
+**Czym jest SVG?**  
+SVG to skrót od Scalable Vector Graphics, formatu zapewniającego skalowalność obrazów bez utraty jakości.
 
-2. **Czy mogę konwertować wiele wykresów jednocześnie?**
-   - Tak, powtórz `Charts` kolekcję i zastosuj logikę konwersji do każdego wykresu.
+**Czy mogę konwertować wiele wykresów jednocześnie?**  
+Tak, powtórz `Charts` kolekcję i zastosuj logikę konwersji do każdego wykresu.
 
-3. **Jak obsługiwać wyjątki podczas konwersji?**
-   - Stosuj bloki try-catch w kodzie, aby sprawnie zarządzać potencjalnymi błędami.
+**Jak obsługiwać wyjątki podczas konwersji?**  
+Stosuj bloki try-catch w kodzie, aby sprawnie zarządzać potencjalnymi błędami.
 
-4. **Czy Aspose.Cells jest darmowy do użytku komercyjnego?**
-   - Dostępna jest wersja próbna, jednak w przypadku zastosowań komercyjnych konieczne jest zakupienie licencji.
+**Czy Aspose.Cells jest darmowy do użytku komercyjnego?**  
+Dostępna jest wersja próbna, jednak w przypadku zastosowań komercyjnych konieczne jest zakupienie licencji.
 
-5. **W jakich innych formatach mogę zapisywać wykresy?**
-   - Aspose.Cells obsługuje różne formaty obrazów i dokumentów, w tym PNG, JPEG, PDF itp.
+**W jakich innych formatach mogę zapisywać wykresy?**  
+Aspose.Cells obsługuje różne formaty obrazów i dokumentów, w tym PNG, JPEG, PDF itp.
 
 ## Zasoby
 

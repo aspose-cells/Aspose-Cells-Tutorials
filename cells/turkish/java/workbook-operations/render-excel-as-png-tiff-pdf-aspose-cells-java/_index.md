@@ -158,16 +158,21 @@ Bu bölümde, Aspose.Cells for Java'yı kullanarak Excel dosyalarının PNG, TIF
 Artık Aspose.Cells for Java kullanarak Excel dosyalarını PNG, TIFF ve PDF formatlarına nasıl dönüştüreceğinizi öğrendiniz. Bu beceriler, veri sunum yeteneklerinizi önemli ölçüde artıracaktır. Aspose.Cells'in daha fazla işlevselliğini keşfetmek için, şuraya bakın: [belgeleme](https://reference.aspose.com/cells/java/) veya ücretsiz denemeyi deneyin.
 
 ## SSS Bölümü
-1. **Büyük Excel dosyalarını nasıl idare edebilirim?**
-   - İşlem verimliliğini artırmak için büyük çalışma kitaplarını daha küçük parçalara bölmeyi düşünün.
-2. **Render sırasında görüntü çözünürlüğünü özelleştirebilir miyim?**
-   - Evet, DPI ayarlarını düzenleyin `ImageOrPrintOptions`.
-3. **Varsayılan yazı tipim tüm sistemlerde kullanılamıyorsa ne olur?**
-   - Seçilen varsayılan yazı tipinin tüm hedef sistemlere yüklendiğinden emin olun.
-4. **Geçici lisans başvurusu nasıl yapılır?**
-   - Ziyaret etmek [Aspose'nin geçici lisans sayfası](https://purchase.aspose.com/temporary-license/) Talimatlar için.
-5. **Sorun yaşarsam nereden destek alabilirim?**
-   - Kullanın [Aspose forumları](https://forum.aspose.com/c/cells/9) Topluluktan ve Aspose uzmanlarından yardım istemek.
+
+**Büyük Excel dosyalarını nasıl idare edebilirim?**  
+İşlem verimliliğini artırmak için büyük çalışma kitaplarını daha küçük parçalara bölmeyi düşünün.
+
+**Render sırasında görüntü çözünürlüğünü özelleştirebilir miyim?**  
+Evet, DPI ayarlarını düzenleyin `ImageOrPrintOptions`.
+
+**Varsayılan yazı tipim tüm sistemlerde kullanılamıyorsa ne olur?**  
+Seçilen varsayılan yazı tipinin tüm hedef sistemlere yüklendiğinden emin olun.
+
+**Geçici lisans başvurusu nasıl yapılır?**  
+Ziyaret etmek [Aspose'nin geçici lisans sayfası](https://purchase.aspose.com/temporary-license/) Talimatlar için.
+
+**Sorun yaşarsam nereden destek alabilirim?**  
+Kullanın [Aspose forumları](https://forum.aspose.com/c/cells/9) Topluluktan ve Aspose uzmanlarından yardım istemek.
 
 ## Kaynaklar
 - **Belgeler:** [Aspose.Cells Java Belgeleri](https://reference.aspose.com/cells/java/)

@@ -163,16 +163,21 @@ You've now mastered the basics of creating and manipulating Excel workbooks with
 For assistance or feedback, join the [Aspose Forum](https://forum.aspose.com/c/cells/9).
 
 ## FAQ Section
-1. **What is Aspose.Cells for Java?**
-   - It's a powerful library for manipulating Excel files programmatically in Java applications.
-2. **How do I handle large Excel files with Aspose.Cells?**
-   - Optimize memory settings and use efficient data processing methods provided by the library.
-3. **Can I format cells using Aspose.Cells?**
-   - Yes, you can apply various formatting options to improve your workbook's appearance.
-4. **Is it possible to add formulas to cells?**
-   - Absolutely! Aspose.Cells supports adding and calculating Excel formulas within workbooks.
-5. **What should I do if my library version is outdated?**
-   - Check the [Aspose download page](https://releases.aspose.com/cells/java/) for updates and upgrade your dependencies accordingly.
+
+**What is Aspose.Cells for Java?**  
+It's a powerful library for manipulating Excel files programmatically in Java applications.
+
+**How do I handle large Excel files with Aspose.Cells?**  
+Optimize memory settings and use efficient data processing methods provided by the library.
+
+**Can I format cells using Aspose.Cells?**  
+Yes, you can apply various formatting options to improve your workbook's appearance.
+
+**Is it possible to add formulas to cells?**  
+Absolutely! Aspose.Cells supports adding and calculating Excel formulas within workbooks.
+
+**What should I do if my library version is outdated?**  
+Check the [Aspose download page](https://releases.aspose.com/cells/java/) for updates and upgrade your dependencies accordingly.
 
 ## Resources
 - **Documentation**: Explore detailed guides at [Aspose.Cells Java Documentation](https://reference.aspose.com/cells/java/).

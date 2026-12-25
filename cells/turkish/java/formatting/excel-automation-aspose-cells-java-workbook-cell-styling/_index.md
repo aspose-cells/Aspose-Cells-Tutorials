@@ -215,9 +215,11 @@ Bu kılavuzda, Java'da Aspose.Cells kullanarak Excel çalışma kitapları oluş
 
 ## SSS Bölümü
 
-1. **Projemde Aspose.Cells'i nasıl kurarım?**
-   - Bu kılavuzda özetlendiği gibi Maven veya Gradle bağımlılıklarını kullanın.
-2. **Aspose.Cells ile tüm satır veya sütunları biçimlendirebilir miyim?**
-   - Evet, aralıklara stilleri kullanarak uygulayabilirsiniz `StyleFlag` sınıf.
-3. **Aspose.Cells Java için hangi dosya formatlarını destekler?**
-   - XLSX ve CSV dahil olmak üzere çeşitli Excel formatlarını destekler.
+**Projemde Aspose.Cells'i nasıl kurarım?**  
+Bu kılavuzda özetlendiği gibi Maven veya Gradle bağımlılıklarını kullanın.
+
+**Aspose.Cells ile tüm satır veya sütunları biçimlendirebilir miyim?**  
+Evet, aralıklara stilleri kullanarak uygulayabilirsiniz `StyleFlag` sınıf.
+
+**Aspose.Cells Java için hangi dosya formatlarını destekler?**  
+XLSX ve CSV dahil olmak üzere çeşitli Excel formatlarını destekler.

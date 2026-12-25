@@ -175,16 +175,20 @@ Sie können nun Zeilen und Spalten gruppieren und die Einstellungen für Zusamme
 
 ## FAQ-Bereich
 
-1. **Wie installiere ich Aspose.Cells für Java?**
-   - Verwenden Sie Maven oder Gradle, um die Abhängigkeit wie im Setup-Abschnitt oben gezeigt hinzuzufügen.
-2. **Kann ich Aspose.Cells ohne Lizenz verwenden?**
-   - Ja, allerdings mit Einschränkungen. Für den vollständigen Zugriff benötigen Sie eine temporäre Lizenz.
-3. **Was passiert, wenn meine gruppierten Zeilen/Spalten nicht standardmäßig ausgeblendet werden?**
-   - Stellen Sie sicher, dass `hidden` Der Parameter wird beim Aufruf auf „true“ gesetzt. `groupRows()` oder `groupColumns()`.
-4. **Wie gehe ich effizient mit großen Excel-Dateien um?**
-   - Verwenden Sie Streams und optimieren Sie Ihren Code hinsichtlich der Speichernutzung, wie im Abschnitt „Leistung“ beschrieben.
-5. **Wo finde ich Unterstützung, wenn ich auf Probleme stoße?**
-   - Besuchen Sie Aspose's [Support-Forum](https://forum.aspose.com/c/cells/9) um Unterstützung von ihrer Community und Experten.
+**Wie installiere ich Aspose.Cells für Java?**  
+Verwenden Sie Maven oder Gradle, um die Abhängigkeit wie im Setup-Abschnitt oben gezeigt hinzuzufügen.
+
+**Kann ich Aspose.Cells ohne Lizenz verwenden?**  
+Ja, allerdings mit Einschränkungen. Für den vollständigen Zugriff benötigen Sie eine temporäre Lizenz.
+
+**Was passiert, wenn meine gruppierten Zeilen/Spalten nicht standardmäßig ausgeblendet werden?**  
+Stellen Sie sicher, dass `hidden` Der Parameter wird beim Aufruf auf „true“ gesetzt. `groupRows()` oder `groupColumns()`.
+
+**Wie gehe ich effizient mit großen Excel-Dateien um?**  
+Verwenden Sie Streams und optimieren Sie Ihren Code hinsichtlich der Speichernutzung, wie im Abschnitt „Leistung“ beschrieben.
+
+**Wo finde ich Unterstützung, wenn ich auf Probleme stoße?**  
+Besuchen Sie Aspose's [Support-Forum](https://forum.aspose.com/c/cells/9) um Unterstützung von ihrer Community und Experten.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose.Cells Java-Dokumentation](https://reference.aspose.com/cells/java/)

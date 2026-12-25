@@ -164,20 +164,20 @@ Pour une exploration plus approfondie, envisagez d'intégrer Aspose.Cells à d'a
 
 ## Section FAQ
 
-1. **Comment installer Aspose.Cells pour .NET ?**
-   - Utilisez l’interface de ligne de commande .NET ou le gestionnaire de packages comme indiqué dans la section des prérequis.
+**Comment installer Aspose.Cells pour .NET ?**  
+Utilisez l’interface de ligne de commande .NET ou le gestionnaire de packages comme indiqué dans la section des prérequis.
 
-2. **Puis-je appliquer plusieurs styles à une plage de cellules ?**
-   - Oui, utilisez `Range.ApplyStyle` avec un `StyleFlag` objet pour spécifier les propriétés de style à appliquer.
+**Puis-je appliquer plusieurs styles à une plage de cellules ?**  
+Oui, utilisez `Range.ApplyStyle` avec un `StyleFlag` objet pour spécifier les propriétés de style à appliquer.
 
-3. **Qu'est-ce que la mise en forme conditionnelle ?**
-   - La mise en forme conditionnelle applique dynamiquement des styles en fonction des valeurs ou des conditions des cellules.
+**Qu'est-ce que la mise en forme conditionnelle ?**  
+La mise en forme conditionnelle applique dynamiquement des styles en fonction des valeurs ou des conditions des cellules.
 
-4. **Comment gérer efficacement de grands ensembles de données ?**
-   - Regroupez les opérations de style et gérez soigneusement les ressources pour optimiser les performances.
+**Comment gérer efficacement de grands ensembles de données ?**  
+Regroupez les opérations de style et gérez soigneusement les ressources pour optimiser les performances.
 
-5. **Où puis-je trouver plus d'exemples d'utilisation d'Aspose.Cells ?**
-   - Visitez le [Documentation Aspose](https://reference.aspose.com/cells/net/) pour des guides complets et des exemples de code.
+**Où puis-je trouver plus d'exemples d'utilisation d'Aspose.Cells ?**  
+Visitez le [Documentation Aspose](https://reference.aspose.com/cells/net/) pour des guides complets et des exemples de code.
 
 ## Ressources
 

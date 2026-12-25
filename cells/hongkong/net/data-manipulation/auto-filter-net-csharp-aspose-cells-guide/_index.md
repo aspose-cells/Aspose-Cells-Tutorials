@@ -124,16 +124,20 @@ using Aspose.Cells;
 
 ## 常見問題部分
 
-1. **什麼是 Aspose.Cells for .NET？**
-   - 一個用於以程式設計方式管理 Excel 檔案的程式庫，提供自動篩選等功能，無需安裝 Microsoft Office。
-2. **如何一次將過濾器應用於多個列？**
-   - 設定 `AutoFilter.Range` 屬性的範圍包括所有所需的列。
-3. **我可以在商業專案中使用 Aspose.Cells 嗎？**
-   - 是的，但您需要有效的商業使用許可證。
-4. **使用 Aspose.Cells 時有哪些常見問題？**
-   - 檔案路徑錯誤和權限問題頻繁發生；確保路徑正確且可存取。
-5. **如果我遇到問題，可以獲得支援嗎？**
-   - 是的，請訪問 [Aspose 支援論壇](https://forum.aspose.com/c/cells/9) 尋求社區專家和 Aspose 員工的協助。
+**什麼是 Aspose.Cells for .NET？**  
+一個用於以程式設計方式管理 Excel 檔案的程式庫，提供自動篩選等功能，無需安裝 Microsoft Office。
+
+**如何一次將過濾器應用於多個列？**  
+設定 `AutoFilter.Range` 屬性的範圍包括所有所需的列。
+
+**我可以在商業專案中使用 Aspose.Cells 嗎？**  
+是的，但您需要有效的商業使用許可證。
+
+**使用 Aspose.Cells 時有哪些常見問題？**  
+檔案路徑錯誤和權限問題頻繁發生；確保路徑正確且可存取。
+
+**如果我遇到問題，可以獲得支援嗎？**  
+是的，請訪問 [Aspose 支援論壇](https://forum.aspose.com/c/cells/9) 尋求社區專家和 Aspose 員工的協助。
 
 ## 資源
 - **文件:** [Aspose.Cells .NET文檔](https://reference.aspose.com/cells/net/)

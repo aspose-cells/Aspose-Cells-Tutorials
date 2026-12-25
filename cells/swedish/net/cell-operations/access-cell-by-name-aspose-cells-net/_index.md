@@ -135,20 +135,20 @@ Utforska mer avancerade funktioner i Aspose.Cells eller integrera biblioteket i 
 
 ## Vanliga frågor (H2)
 
-1. **Kan jag komma åt flera celler efter namn samtidigt?**
-   - Ja, använd metoder som `Cells.GetByName("CellName")` för att hämta en samling namngivna celler.
+**Kan jag komma åt flera celler efter namn samtidigt?**  
+Ja, använd metoder som `Cells.GetByName("CellName")` för att hämta en samling namngivna celler.
 
-2. **Vad händer om cellnamnet inte finns?**
-   - Hantera undantag eller kontrollera om det finns nullvärden för att undvika körtidsfel.
+**Vad händer om cellnamnet inte finns?**  
+Hantera undantag eller kontrollera om det finns nullvärden för att undvika körtidsfel.
 
-3. **Hur hanterar jag stora Excel-filer effektivt?**
-   - Använd strömmande och batchbearbetningstekniker enligt beskrivningen i avsnittet om prestandaöverväganden.
+**Hur hanterar jag stora Excel-filer effektivt?**  
+Använd strömmande och batchbearbetningstekniker enligt beskrivningen i avsnittet om prestandaöverväganden.
 
-4. **Är Aspose.Cells fri att använda på obestämd tid?**
-   - En testversion finns tillgänglig, men för långvarig användning utan begränsningar krävs en licens.
+**Är Aspose.Cells fri att använda på obestämd tid?**  
+En testversion finns tillgänglig, men för långvarig användning utan begränsningar krävs en licens.
 
-5. **Kan Aspose.Cells användas med andra programmeringsspråk?**
-   - Ja, det stöder flera plattformar och språk, inklusive Java, C++ och Python.
+**Kan Aspose.Cells användas med andra programmeringsspråk?**  
+Ja, det stöder flera plattformar och språk, inklusive Java, C++ och Python.
 
 ## Resurser
 

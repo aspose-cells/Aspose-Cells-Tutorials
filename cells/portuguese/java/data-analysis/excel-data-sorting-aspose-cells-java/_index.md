@@ -205,16 +205,20 @@ Tente estender essa funcionalidade integrando-a em sistemas maiores ou experimen
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.Cells para Java?**
-   - Uma biblioteca que permite a manipulação programática de arquivos Excel em aplicativos Java.
-2. **Como configuro o Aspose.Cells no meu projeto?**
-   - Adicione a dependência à sua configuração de compilação do Maven ou Gradle e baixe o JAR do site da Aspose.
-3. **Posso classificar dados com base em vários critérios?**
-   - Sim, definindo várias chaves e ordens usando `DataSorter`.
-4. **O que é uma licença temporária para o Aspose.Cells?**
-   - Uma licença temporária fornece acesso total a todos os recursos, sem limitações, para fins de avaliação.
-5. **Como lidar com arquivos grandes do Excel de forma eficiente?**
-   - Gerencie a memória com cuidado e considere aumentar o tamanho do heap do Java, se necessário.
+**O que é Aspose.Cells para Java?**  
+Uma biblioteca que permite a manipulação programática de arquivos Excel em aplicativos Java.
+
+**Como configuro o Aspose.Cells no meu projeto?**  
+Adicione a dependência à sua configuração de compilação do Maven ou Gradle e baixe o JAR do site da Aspose.
+
+**Posso classificar dados com base em vários critérios?**  
+Sim, definindo várias chaves e ordens usando `DataSorter`.
+
+**O que é uma licença temporária para o Aspose.Cells?**  
+Uma licença temporária fornece acesso total a todos os recursos, sem limitações, para fins de avaliação.
+
+**Como lidar com arquivos grandes do Excel de forma eficiente?**  
+Gerencie a memória com cuidado e considere aumentar o tamanho do heap do Java, se necessário.
 
 ## Recursos
 - [Documentação do Aspose.Cells](https://reference.aspose.com/cells/java/)

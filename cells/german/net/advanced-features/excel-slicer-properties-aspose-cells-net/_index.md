@@ -174,20 +174,20 @@ In diesem Tutorial haben Sie gelernt, wie Sie Excel-Slicer-Eigenschaften mit Asp
 
 ## FAQ-Bereich
 
-1. **Was ist der Unterschied zwischen freischwebenden und festen Slicern?**
-   - Frei schwebende Slicer können im Arbeitsblatt verschoben werden, während feste Slicer an bestimmten Zellen verankert bleiben.
+**Was ist der Unterschied zwischen freischwebenden und festen Slicern?**  
+Frei schwebende Slicer können im Arbeitsblatt verschoben werden, während feste Slicer an bestimmten Zellen verankert bleiben.
 
-2. **Kann ich Slicer in Excel-Dateien verwenden, die ohne Tabellen erstellt wurden?**
-   - Datenschnitte sind in der Regel mit Tabellen oder PivotTables verknüpft. Möglicherweise müssen Sie Ihre Daten zunächst in ein Tabellenformat konvertieren.
+**Kann ich Slicer in Excel-Dateien verwenden, die ohne Tabellen erstellt wurden?**  
+Datenschnitte sind in der Regel mit Tabellen oder PivotTables verknüpft. Möglicherweise müssen Sie Ihre Daten zunächst in ein Tabellenformat konvertieren.
 
-3. **Wie erhalte ich eine temporäre Lizenz für Aspose.Cells?**
-   - Besuchen [Asposes temporäre Lizenzseite](https://purchase.aspose.com/temporary-license/) und befolgen Sie die Anweisungen.
+**Wie erhalte ich eine temporäre Lizenz für Aspose.Cells?**  
+Besuchen [Asposes temporäre Lizenzseite](https://purchase.aspose.com/temporary-license/) und befolgen Sie die Anweisungen.
 
-4. **Welche häufigen Fehler treten beim programmgesteuerten Hinzufügen von Slicern auf?**
-   - Stellen Sie sicher, dass Ihre Excel-Datei gültige Tabellen oder PivotTables enthält. Falsche Tabellenverweise können zu Laufzeitausnahmen führen.
+**Welche häufigen Fehler treten beim programmgesteuerten Hinzufügen von Slicern auf?**  
+Stellen Sie sicher, dass Ihre Excel-Datei gültige Tabellen oder PivotTables enthält. Falsche Tabellenverweise können zu Laufzeitausnahmen führen.
 
-5. **Kann ich Slicer-Stile programmgesteuert ändern?**
-   - Ja, mit Aspose.Cells können Sie Slicer-Stile mithilfe verschiedener Eigenschaften und Methoden anpassen.
+**Kann ich Slicer-Stile programmgesteuert ändern?**  
+Ja, mit Aspose.Cells können Sie Slicer-Stile mithilfe verschiedener Eigenschaften und Methoden anpassen.
 
 ## Ressourcen
 - [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/)

@@ -116,16 +116,22 @@ Mengintegrasikan Aspose.Cells dengan sistem lain dapat mengotomatiskan pembuatan
 Dengan mengikuti panduan ini, Anda telah mempelajari cara memuat file Excel, mengakses elemen tertentu di dalamnya, dan menambahkan pemotong secara terprogram menggunakan Aspose.Cells untuk .NET. Sekarang setelah Anda memiliki keterampilan ini, pertimbangkan untuk menjelajahi fitur Aspose.Cells lebih lanjut untuk meningkatkan kemampuan manajemen data Anda.
 **Következő lépések:** Cobalah integrasikan teknik ini ke dalam proyek yang lebih besar atau jelajahi fungsionalitas Aspose.Cells tambahan seperti bagan dan tabel pivot.
 ## GYIK szekció
-1. **Bagaimana cara menangani file Excel berukuran besar dengan pemotong?**
-   - Gunakan metode hemat memori yang disediakan oleh Aspose.Cells, seperti API streaming.
-2. **Bisakah saya menambahkan beberapa pemotong pada tabel yang sama?**
-   - Ya, buat pemotong tambahan dengan memanggil `worksheet.Slicers.Add()` dengan parameter yang berbeda.
-3. **Bagaimana jika pemotong saya tidak muncul di Excel?**
-   - Pastikan jalur direktori keluaran benar dan buku kerja Anda berhasil disimpan.
-4. **Dapatkah saya menyesuaikan tampilan slicer secara terprogram?**
-   - Ya, Aspose.Cells memungkinkan penyesuaian gaya pemotong melalui properti tambahan.
-5. **Apakah ada dukungan untuk format file lain dengan Aspose.Cells?**
-   - Ya, Aspose.Cells mendukung berbagai format file termasuk XLSX, CSV, dan banyak lagi.
+
+**Bagaimana cara menangani file Excel berukuran besar dengan pemotong?**  
+Gunakan metode hemat memori yang disediakan oleh Aspose.Cells, seperti API streaming.
+
+**Bisakah saya menambahkan beberapa pemotong pada tabel yang sama?**  
+Ya, buat pemotong tambahan dengan memanggil `worksheet.Slicers.Add()` dengan parameter yang berbeda.
+
+**Bagaimana jika pemotong saya tidak muncul di Excel?**  
+Pastikan jalur direktori keluaran benar dan buku kerja Anda berhasil disimpan.
+
+**Dapatkah saya menyesuaikan tampilan slicer secara terprogram?**  
+Ya, Aspose.Cells memungkinkan penyesuaian gaya pemotong melalui properti tambahan.
+
+**Apakah ada dukungan untuk format file lain dengan Aspose.Cells?**  
+Ya, Aspose.Cells mendukung berbagai format file termasuk XLSX, CSV, dan banyak lagi.
+
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)
 - [Aspose.Cells letöltése .NET-hez](https://releases.aspose.com/cells/net/)

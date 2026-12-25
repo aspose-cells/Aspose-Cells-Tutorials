@@ -164,20 +164,20 @@ Klaar om te implementeren? Begin met het instellen van je omgeving en begin vand
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Cells voor Java?**
-   - Het is een krachtige bibliotheek waarmee u programmatisch Excel-bestanden kunt maken, wijzigen en converteren.
+**Wat is Aspose.Cells voor Java?**  
+Het is een krachtige bibliotheek waarmee u programmatisch Excel-bestanden kunt maken, wijzigen en converteren.
 
-2. **Hoe verkrijg ik een licentie voor Aspose.Cells?**
-   - U kunt een gratis proefversie verkrijgen of een volledige licentie kopen via de [Aspose-website](https://purchase.aspose.com/buy).
+**Hoe verkrijg ik een licentie voor Aspose.Cells?**  
+U kunt een gratis proefversie verkrijgen of een volledige licentie kopen via de [Aspose-website](https://purchase.aspose.com/buy).
 
-3. **Kan ik aangepaste lettertypen in alle soorten Excel-documenten gebruiken?**
-   - Ja, aangepaste lettertypen kunnen worden toegepast op verschillende documenttypen, zolang ze door Aspose.Cells worden ondersteund.
+**Kan ik aangepaste lettertypen in alle soorten Excel-documenten gebruiken?**  
+Ja, aangepaste lettertypen kunnen worden toegepast op verschillende documenttypen, zolang ze door Aspose.Cells worden ondersteund.
 
-4. **Wat moet ik doen als een lettertype niet correct wordt weergegeven?**
-   - Zorg ervoor dat het pad naar het lettertypebestand correct is en dat het toegankelijk is voor uw toepassing.
+**Wat moet ik doen als een lettertype niet correct wordt weergegeven?**  
+Zorg ervoor dat het pad naar het lettertypebestand correct is en dat het toegankelijk is voor uw toepassing.
 
-5. **Zijn er beperkingen aan het aantal aangepaste lettertypen dat ik kan gebruiken?**
-   - Hoewel er geen expliciete limiet is, moet u rekening houden met de systeembronnen als u veel of grote lettertypebestanden gebruikt.
+**Zijn er beperkingen aan het aantal aangepaste lettertypen dat ik kan gebruiken?**  
+Hoewel er geen expliciete limiet is, moet u rekening houden met de systeembronnen als u veel of grote lettertypebestanden gebruikt.
 
 ## Bronnen
 - [Aspose.Cells-documentatie](https://reference.aspose.com/cells/java/)

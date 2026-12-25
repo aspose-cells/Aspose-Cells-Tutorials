@@ -174,16 +174,21 @@ Pivot tablo kaynak verilerini Aspose.Cells ile değiştirmek çeşitli gerçek d
 Bu kılavuzda, bir pivot tablonun kaynak verilerinin nasıl değiştirileceğini öğrendiniz **Java için Aspose.Cells**. Bu yaklaşım, temel veri kümesi güncellenirken tüm yapılandırmaların bozulmadan kalmasını sağlar. Daha fazla araştırma için, projelerinizde yeteneklerini tam olarak kullanmak üzere Aspose.Cells tarafından sunulan diğer özellikleri denemeyi düşünün.
 
 ## SSS Bölümü
-1. **Aspose.Cells Nedir?**
-   - Aspose.Cells for Java, Microsoft Office'in kurulmasına gerek kalmadan Excel dosyalarını program aracılığıyla yönetmeye yarayan bir kütüphanedir.
-2. **Birden fazla pivot tabloyu aynı anda güncelleyebilir miyim?**
-   - Evet, çalışma sayfaları üzerinde yineleme yapın ve gerektiği gibi her pivot tabloya değişiklikleri uygulayın.
-3. **Dosyayı kaydederken istisnaları nasıl ele alabilirim?**
-   - Kaydetme işlemi sırasında herhangi bir IO veya formatla ilgili istisnayı yönetmek için try-catch bloklarını kullanın.
-4. **Excel'de adlandırılmış aralıklar nelerdir?**
-   - Adlandırılmış aralıklar, belirli bir hücre veya hücre aralığı için bir etiket tanımlamanıza olanak tanır; böylece formülleriniz ve işlevleriniz daha okunabilir hale gelir.
-5. **Aspose.Cells'i kullanmak ücretsiz mi?**
-   - Ücretsiz deneme sürümü mevcut olsa da, tüm özellikleri kullanabilmek için lisans satın almanız gerekiyor.
+
+**Aspose.Cells Nedir?**  
+Aspose.Cells for Java, Microsoft Office'in kurulmasına gerek kalmadan Excel dosyalarını program aracılığıyla yönetmeye yarayan bir kütüphanedir.
+
+**Birden fazla pivot tabloyu aynı anda güncelleyebilir miyim?**  
+Evet, çalışma sayfaları üzerinde yineleme yapın ve gerektiği gibi her pivot tabloya değişiklikleri uygulayın.
+
+**Dosyayı kaydederken istisnaları nasıl ele alabilirim?**  
+Kaydetme işlemi sırasında herhangi bir IO veya formatla ilgili istisnayı yönetmek için try-catch bloklarını kullanın.
+
+**Excel'de adlandırılmış aralıklar nelerdir?**  
+Adlandırılmış aralıklar, belirli bir hücre veya hücre aralığı için bir etiket tanımlamanıza olanak tanır; böylece formülleriniz ve işlevleriniz daha okunabilir hale gelir.
+
+**Aspose.Cells'i kullanmak ücretsiz mi?**  
+Ücretsiz deneme sürümü mevcut olsa da, tüm özellikleri kullanabilmek için lisans satın almanız gerekiyor.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/java/)

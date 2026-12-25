@@ -179,20 +179,20 @@ Készen állsz arra, hogy a következő szintre emeld a képességeidet? Próbá
 
 ## GYIK szekció
 
-1. **Mik azok az egyéni tulajdonságok az Excelben?**
-   - Az egyéni tulajdonságok olyan metaadat-elemek, amelyeket egy Excel-fájlhoz adnak hozzá a szabványos adatokon túli további információtárolás céljából.
-   
-2. **Exportálhatok csak bizonyos egyéni tulajdonságokat?**
-   - Igen, beállíthatja, hogy mely tulajdonságokat szeretné belefoglalni a következő használatával: `PdfSaveOptions`.
-   
-3. **Az Aspose.Cells korlátlanul szabadon használható?**
-   - Próbaverzió elérhető, de a teljes hozzáféréshez licencvásárlás vagy ideiglenes licencigénylés szükséges.
+**Mik azok az egyéni tulajdonságok az Excelben?**  
+Az egyéni tulajdonságok olyan metaadat-elemek, amelyeket egy Excel-fájlhoz adnak hozzá a szabványos adatokon túli további információtárolás céljából.
 
-4. **Hogyan kezelhetek nagyméretű Excel fájlokat hatékonyan az Aspose.Cells segítségével?**
-   - Használjon folyamatos átviteli technikákat, és optimalizálja a PdfSaveOptions beállításait a jobb teljesítmény érdekében.
+**Exportálhatok csak bizonyos egyéni tulajdonságokat?**  
+Igen, beállíthatja, hogy mely tulajdonságokat szeretné belefoglalni a következő használatával: `PdfSaveOptions`.
 
-5. **Hol találok támogatást, ha problémákba ütközöm?**
-   - Látogassa meg a [Aspose fórum](https://forum.aspose.com/c/cells/9) közösségi és szakmai segítségért.
+**Az Aspose.Cells korlátlanul szabadon használható?**  
+Próbaverzió elérhető, de a teljes hozzáféréshez licencvásárlás vagy ideiglenes licencigénylés szükséges.
+
+**Hogyan kezelhetek nagyméretű Excel fájlokat hatékonyan az Aspose.Cells segítségével?**  
+Használjon folyamatos átviteli technikákat, és optimalizálja a PdfSaveOptions beállításait a jobb teljesítmény érdekében.
+
+**Hol találok támogatást, ha problémákba ütközöm?**  
+Látogassa meg a [Aspose fórum](https://forum.aspose.com/c/cells/9) közösségi és szakmai segítségért.
 
 ## Erőforrás
 

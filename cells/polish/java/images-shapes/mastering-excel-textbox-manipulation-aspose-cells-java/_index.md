@@ -166,20 +166,20 @@ Rozważ zbadanie dodatkowych funkcjonalności, takich jak manipulacja wykresami 
 
 ## Sekcja FAQ
 
-1. **Jak zainstalować Aspose.Cells dla Java?** 
-   Dodaj go jako zależność za pomocą Maven lub Gradle, dołączając określoną wersję do pliku konfiguracji kompilacji.
+**Jak zainstalować Aspose.Cells dla Java?**  
+Dodaj go jako zależność za pomocą Maven lub Gradle, dołączając określoną wersję do pliku konfiguracji kompilacji.
 
-2. **Czy mogę używać Aspose.Cells bez zakupu licencji?**
-   Tak, zacznij od bezpłatnego okresu próbnego, ale pamiętaj o ograniczeniach ewaluacyjnych. Aby uzyskać pełne funkcje, kup licencję lub poproś o tymczasową.
+**Czy mogę używać Aspose.Cells bez zakupu licencji?**  
+Tak, zacznij od bezpłatnego okresu próbnego, ale pamiętaj o ograniczeniach ewaluacyjnych. Aby uzyskać pełne funkcje, kup licencję lub poproś o tymczasową.
 
-3. **Jakie są najczęstsze problemy podczas manipulowania polami tekstowymi w programie Excel za pomocą języka Java?**
-   Do typowych problemów zaliczają się nieprawidłowe odwołania do ścieżek do skoroszytów i zapominanie o zapisaniu zmian po modyfikacji skoroszytu.
+**Jakie są najczęstsze problemy podczas manipulowania polami tekstowymi w programie Excel za pomocą języka Java?**  
+Do typowych problemów zaliczają się nieprawidłowe odwołania do ścieżek do skoroszytów i zapominanie o zapisaniu zmian po modyfikacji skoroszytu.
 
-4. **Jak obsługiwać wiele arkuszy w pliku Excel za pomocą Aspose.Cells?**
-   Używać `Workbook.getWorksheets()` aby uzyskać dostęp do wszystkich arkuszy, a następnie przeglądać je w razie potrzeby.
+**Jak obsługiwać wiele arkuszy w pliku Excel za pomocą Aspose.Cells?**  
+Używać `Workbook.getWorksheets()` aby uzyskać dostęp do wszystkich arkuszy, a następnie przeglądać je w razie potrzeby.
 
-5. **Czy można tworzyć nowe pola tekstowe w programie Excel używając języka Java?**
-   Tak, użyj `addTextBox` Metoda w arkuszu kalkulacyjnym umożliwiająca programowe dodawanie nowych kontrolek pola tekstowego.
+**Czy można tworzyć nowe pola tekstowe w programie Excel używając języka Java?**  
+Tak, użyj `addTextBox` Metoda w arkuszu kalkulacyjnym umożliwiająca programowe dodawanie nowych kontrolek pola tekstowego.
 
 ## Zasoby
 - **Dokumentacja**:Przeglądaj szczegółowe przewodniki i 

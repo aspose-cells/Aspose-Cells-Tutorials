@@ -174,20 +174,20 @@ Ebben az oktatóanyagban megtanultad, hogyan optimalizálhatod az Excel szeletel
 
 ## GYIK szekció
 
-1. **Mi a különbség a szabadon lebegő és a fix szeletelők között?**
-   - A szabadon lebegő szeletelők mozgathatók a munkalapon, míg a fix szeletelők adott cellákhoz rögzítve maradnak.
+**Mi a különbség a szabadon lebegő és a fix szeletelők között?**  
+A szabadon lebegő szeletelők mozgathatók a munkalapon, míg a fix szeletelők adott cellákhoz rögzítve maradnak.
 
-2. **Használhatok szeletelőket táblázatok nélkül létrehozott Excel-fájlokban?**
-   - A szeletelők általában táblázatokhoz vagy kimutatástáblákhoz vannak csatolva. Előfordulhat, hogy először táblázatos formátumba kell konvertálni az adatokat.
+**Használhatok szeletelőket táblázatok nélkül létrehozott Excel-fájlokban?**  
+A szeletelők általában táblázatokhoz vagy kimutatástáblákhoz vannak csatolva. Előfordulhat, hogy először táblázatos formátumba kell konvertálni az adatokat.
 
-3. **Hogyan szerezhetek ideiglenes licencet az Aspose.Cells-hez?**
-   - Látogatás [Az Aspose ideiglenes licencoldala](https://purchase.aspose.com/temporary-license/) és kövesse a megadott utasításokat.
+**Hogyan szerezhetek ideiglenes licencet az Aspose.Cells-hez?**  
+Látogatás [Az Aspose ideiglenes licencoldala](https://purchase.aspose.com/temporary-license/) és kövesse a megadott utasításokat.
 
-4. **Milyen gyakori hibák fordulnak elő szeletelők programozott hozzáadásakor?**
-   - Győződjön meg arról, hogy az Excel-fájl érvényes táblázatokat vagy kimutatástáblákat tartalmaz. A helytelen táblázathivatkozások futásidejű kivételekhez vezethetnek.
+**Milyen gyakori hibák fordulnak elő szeletelők programozott hozzáadásakor?**  
+Győződjön meg arról, hogy az Excel-fájl érvényes táblázatokat vagy kimutatástáblákat tartalmaz. A helytelen táblázathivatkozások futásidejű kivételekhez vezethetnek.
 
-5. **Módosíthatom a szeletelő stílusokat programozottan?**
-   - Igen, az Aspose.Cells lehetővé teszi a szeletelő stílusok testreszabását különféle tulajdonságok és metódusok használatával.
+**Módosíthatom a szeletelő stílusokat programozottan?**  
+Igen, az Aspose.Cells lehetővé teszi a szeletelő stílusok testreszabását különféle tulajdonságok és metódusok használatával.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

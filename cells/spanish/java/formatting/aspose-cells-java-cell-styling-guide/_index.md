@@ -119,16 +119,22 @@ Esta sección demuestra cómo diseñar una celda utilizando varias opciones de e
 Siguiendo esta guía, ahora cuenta con las herramientas para aplicar estilos de celdas de forma eficiente en archivos de Excel con Aspose.Cells para Java. Esto no solo mejora la presentación de sus datos, sino que también ahorra tiempo en comparación con los ajustes manuales. Explore más funciones de Aspose.Cells visitando su... [documentación](https://reference.aspose.com/cells/java/).
 ¿Listo para empezar a darle estilo a tus hojas de Excel? ¡Pruébalo y explora las posibilidades!
 ## Sección de preguntas frecuentes
-1. **¿Cómo configuro fuentes personalizadas en las celdas?**
-   - Usar `Font` métodos de clase como `setFontName()` y `setBold()`.
-2. **¿Puedo aplicar estilos condicionalmente en función de los valores de las celdas?**
-   - Sí, utilice la lógica Java para determinar las condiciones antes de aplicar estilos.
-3. **¿Qué pasa si mi libro de trabajo contiene varias hojas?**
-   - Acceda a ellos mediante el `getWorksheets().get(index)` método.
-4. **¿Cómo puedo manejar archivos grandes de Excel de manera eficiente?**
-   - Procese datos en fragmentos y optimice el uso de la memoria con las funciones de transmisión de Aspose.
-5. **¿Dónde puedo encontrar opciones de estilo adicionales?**
-   - Consultar el [Documentación de Aspose.Cells para Java](https://reference.aspose.com/cells/java/).
+
+**¿Cómo configuro fuentes personalizadas en las celdas?**  
+Usar `Font` métodos de clase como `setFontName()` y `setBold()`.
+
+**¿Puedo aplicar estilos condicionalmente en función de los valores de las celdas?**  
+Sí, utilice la lógica Java para determinar las condiciones antes de aplicar estilos.
+
+**¿Qué pasa si mi libro de trabajo contiene varias hojas?**  
+Acceda a ellos mediante el `getWorksheets().get(index)` método.
+
+**¿Cómo puedo manejar archivos grandes de Excel de manera eficiente?**  
+Procese datos en fragmentos y optimice el uso de la memoria con las funciones de transmisión de Aspose.
+
+**¿Dónde puedo encontrar opciones de estilo adicionales?**  
+Consultar el [Documentación de Aspose.Cells para Java](https://reference.aspose.com/cells/java/).
+
 ## Recursos
 - [Documentación](https://reference.aspose.com/cells/java/)
 - [Descargar biblioteca](https://releases.aspose.com/cells/java/)

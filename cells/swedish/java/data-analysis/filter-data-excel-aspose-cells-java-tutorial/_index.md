@@ -128,16 +128,21 @@ Vid det här laget bör du ha en god förståelse för hur man filtrerar Excel-d
 **Nästa steg**Försök att implementera den här lösningen i ditt eget projekt för att se fördelarna på första hand!
 
 ## FAQ-sektion
-1. **Kan jag läsa in Excel-filer utan diagram med Aspose.Cells?**
-   Ja, genom att ställa in lämpliga `LoadDataFilterOptions`.
-2. **I vilka format kan jag spara min arbetsbok?**
-   Format som PDF, XLSX och CSV stöds.
-3. **Är Aspose.Cells gratis att använda?**
-   Den erbjuder en provperiod; för fullständig åtkomst krävs köp.
-4. **Hur hanterar jag stora Excel-filer effektivt?**
-   Använd filter för att bara läsa in nödvändiga delar av arbetsboken.
-5. **Kan den här metoden användas i webbapplikationer?**
-   Absolut! Det är idealiskt för att selektivt ladda data innan rendering på webbsidor.
+
+**Kan jag läsa in Excel-filer utan diagram med Aspose.Cells?**  
+Ja, genom att ställa in lämpliga `LoadDataFilterOptions`.
+
+**I vilka format kan jag spara min arbetsbok?**  
+Format som PDF, XLSX och CSV stöds.
+
+**Är Aspose.Cells gratis att använda?**  
+Den erbjuder en provperiod; för fullständig åtkomst krävs köp.
+
+**Hur hanterar jag stora Excel-filer effektivt?**  
+Använd filter för att bara läsa in nödvändiga delar av arbetsboken.
+
+**Kan den här metoden användas i webbapplikationer?**  
+Absolut! Det är idealiskt för att selektivt ladda data innan rendering på webbsidor.
 
 ## Resurser
 - [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/java/)

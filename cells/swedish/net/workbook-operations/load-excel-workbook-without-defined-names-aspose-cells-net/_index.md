@@ -145,16 +145,20 @@ Genom att följa den här guiden har du lärt dig hur du laddar en Excel-arbetsb
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Cells för .NET?**
-   - Ett kraftfullt bibliotek för att hantera Excel-filer programmatiskt.
-2. **Hur utesluter jag namngivna områden när jag laddar en Excel-fil?**
-   - Använda `LoadFilter` med `DefinedNames` sätt till falskt.
-3. **Kan jag använda Aspose.Cells i ett kommersiellt projekt?**
-   - Ja, men du behöver en giltig licens för produktionsanvändning.
-4. **Vilka är fördelarna med att exkludera definierade namn från arbetsböcker?**
-   - Minskar potentiella konflikter och effektiviserar databehandlingsuppgifter.
-5. **Hur optimerar jag prestandan när jag laddar stora Excel-filer?**
-   - Använd specifika laddningsalternativ för att begränsa inläst data och hantera resurser effektivt.
+**Vad är Aspose.Cells för .NET?**  
+Ett kraftfullt bibliotek för att hantera Excel-filer programmatiskt.
+
+**Hur utesluter jag namngivna områden när jag laddar en Excel-fil?**  
+Använda `LoadFilter` med `DefinedNames` sätt till falskt.
+
+**Kan jag använda Aspose.Cells i ett kommersiellt projekt?**  
+Ja, men du behöver en giltig licens för produktionsanvändning.
+
+**Vilka är fördelarna med att exkludera definierade namn från arbetsböcker?**  
+Minskar potentiella konflikter och effektiviserar databehandlingsuppgifter.
+
+**Hur optimerar jag prestandan när jag laddar stora Excel-filer?**  
+Använd specifika laddningsalternativ för att begränsa inläst data och hantera resurser effektivt.
 
 ## Resurser
 

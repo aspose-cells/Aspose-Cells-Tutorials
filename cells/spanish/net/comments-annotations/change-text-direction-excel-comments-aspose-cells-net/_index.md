@@ -142,16 +142,20 @@ A estas alturas, deberías sentirte cómodo cambiando la dirección del texto en
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cuál es el caso de uso principal para cambiar la dirección del texto en los comentarios?**
-   - Ideal para documentos multilingües y soporte de idiomas RTL.
-2. **¿Puedo cambiar la alineación del texto sin alterar la dirección del texto?**
-   - Sí, las alineaciones verticales y horizontales se pueden configurar de forma independiente.
-3. **¿Aspose.Cells es de uso gratuito?**
-   - Hay una versión de prueba disponible; para disfrutar de todas las funciones es necesario comprar una licencia o solicitar una licencia temporal.
-4. **¿Qué debo hacer si mis cambios no se guardan correctamente?**
-   - Verifique los permisos de escritura en el directorio donde está guardando el archivo.
-5. **¿Cómo puedo integrar Aspose.Cells con otros sistemas de manera efectiva?**
-   - Aproveche su API para conectarse con bases de datos, herramientas de CRM o plataformas de informes sin problemas.
+**¿Cuál es el caso de uso principal para cambiar la dirección del texto en los comentarios?**  
+Ideal para documentos multilingües y soporte de idiomas RTL.
+
+**¿Puedo cambiar la alineación del texto sin alterar la dirección del texto?**  
+Sí, las alineaciones verticales y horizontales se pueden configurar de forma independiente.
+
+**¿Aspose.Cells es de uso gratuito?**  
+Hay una versión de prueba disponible; para disfrutar de todas las funciones es necesario comprar una licencia o solicitar una licencia temporal.
+
+**¿Qué debo hacer si mis cambios no se guardan correctamente?**  
+Verifique los permisos de escritura en el directorio donde está guardando el archivo.
+
+**¿Cómo puedo integrar Aspose.Cells con otros sistemas de manera efectiva?**  
+Aproveche su API para conectarse con bases de datos, herramientas de CRM o plataformas de informes sin problemas.
 
 ## Recursos
 

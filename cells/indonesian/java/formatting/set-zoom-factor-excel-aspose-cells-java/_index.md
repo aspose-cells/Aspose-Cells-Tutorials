@@ -115,20 +115,21 @@ Anda telah mempelajari cara mengatur faktor pembesaran lembar kerja menggunakan 
 Langkah selanjutnya dapat mencakup penjelajahan manipulasi Excel yang lebih kompleks atau mengotomatisasi proses pembuatan laporan.
 
 ## GYIK szekció
-1. **Berapa tingkat zoom maksimum yang dapat saya atur dengan Aspose.Cells?**
-   - Anda dapat menetapkan nilai integer antara 10 dan 400 sebagai faktor zoom.
 
-2. **Bisakah saya mengubah zoom beberapa lembar kerja sekaligus?**
-   - Ya, ulangi lagi `WorksheetCollection` untuk menerapkan perubahan pada semua lembar.
+**Berapa tingkat zoom maksimum yang dapat saya atur dengan Aspose.Cells?**  
+Anda dapat menetapkan nilai integer antara 10 dan 400 sebagai faktor zoom.
 
-3. **Apakah mungkin untuk kembali ke tingkat zoom default secara terprogram?**
-   - Mengembalikan faktor zoom ke 100 akan mengembalikan tampilan default.
+**Bisakah saya mengubah zoom beberapa lembar kerja sekaligus?**  
+Ya, ulangi lagi `WorksheetCollection` untuk menerapkan perubahan pada semua lembar.
 
-4. **Bagaimana Aspose.Cells menangani file Excel besar dalam hal kinerja?**
-   - Ini dioptimalkan untuk kinerja, tetapi pertimbangkan untuk memecah buku kerja yang sangat besar menjadi lebih kecil jika memungkinkan.
+**Apakah mungkin untuk kembali ke tingkat zoom default secara terprogram?**  
+Mengembalikan faktor zoom ke 100 akan mengembalikan tampilan default.
 
-5. **Dapatkah saya menggunakan fitur ini dengan bahasa pemrograman lain yang didukung oleh Aspose.Cells?**
-   - Ya, fungsi serupa tersedia untuk .NET dan platform lain yang didukung oleh Aspose.Cells.
+**Bagaimana Aspose.Cells menangani file Excel besar dalam hal kinerja?**  
+Ini dioptimalkan untuk kinerja, tetapi pertimbangkan untuk memecah buku kerja yang sangat besar menjadi lebih kecil jika memungkinkan.
+
+**Dapatkah saya menggunakan fitur ini dengan bahasa pemrograman lain yang didukung oleh Aspose.Cells?**  
+Ya, fungsi serupa tersedia untuk .NET dan platform lain yang didukung oleh Aspose.Cells.
 
 ## Erőforrás
 - **Dokumentáció:** [Dokumentasi Java Aspose.Cells](https://reference.aspose.com/cells/java/)

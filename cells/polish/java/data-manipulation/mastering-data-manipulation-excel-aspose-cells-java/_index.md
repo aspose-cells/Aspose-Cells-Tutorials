@@ -182,20 +182,20 @@ Aby pogłębić swoją wiedzę, rozważ zapoznanie się z bardziej zaawansowanym
 
 ## Sekcja FAQ
 
-1. **Jak radzić sobie z błędami podczas zapisywania pliku Excel?**
-   - Upewnij się, że masz uprawnienia do zapisu w katalogu docelowym i że plik nie jest otwarty w innej aplikacji.
+**Jak radzić sobie z błędami podczas zapisywania pliku Excel?**  
+Upewnij się, że masz uprawnienia do zapisu w katalogu docelowym i że plik nie jest otwarty w innej aplikacji.
 
-2. **Czy Aspose.Cells działa ze starszymi wersjami plików Excel (.xls)?**
-   - Tak, obsługuje szeroką gamę formatów, w tym .xls, ale warto rozważyć użycie formatu .xlsx, aby uzyskać dostęp do zaawansowanych funkcji.
+**Czy Aspose.Cells działa ze starszymi wersjami plików Excel (.xls)?**  
+Tak, obsługuje szeroką gamę formatów, w tym .xls, ale warto rozważyć użycie formatu .xlsx, aby uzyskać dostęp do zaawansowanych funkcji.
 
-3. **Czy istnieje limit liczby arkuszy, które mogę dodać?**
-   - Praktyczny limit zależy od pamięci systemu i możliwości obsługi Aspose.Cells.
+**Czy istnieje limit liczby arkuszy, które mogę dodać?**  
+Praktyczny limit zależy od pamięci systemu i możliwości obsługi Aspose.Cells.
 
-4. **Co zrobić, jeśli format daty nie wyświetla się prawidłowo?**
-   - Sprawdź dokładnie ustawienia stylu; nieprawidłowe kody formatu mogą prowadzić do nieoczekiwanych rezultatów.
+**Co zrobić, jeśli format daty nie wyświetla się prawidłowo?**  
+Sprawdź dokładnie ustawienia stylu; nieprawidłowe kody formatu mogą prowadzić do nieoczekiwanych rezultatów.
 
-5. **Gdzie mogę znaleźć więcej przykładów wykorzystania Aspose.Cells w Javie?**
-   - Ten [Repozytorium GitHub Aspose.Cells](https://github.com/aspose-cells) jest świetnym źródłem przykładów kodu i pomysłów na projekty.
+**Gdzie mogę znaleźć więcej przykładów wykorzystania Aspose.Cells w Javie?**  
+Ten [Repozytorium GitHub Aspose.Cells](https://github.com/aspose-cells) jest świetnym źródłem przykładów kodu i pomysłów na projekty.
 
 ## Zasoby
 

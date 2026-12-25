@@ -125,16 +125,21 @@ Bạn đã học cách áp dụng định dạng có điều kiện với đư�
 - Thử nghiệm nhiều kiểu đường viền và màu sắc khác nhau cho dự án của bạn.
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Cells là gì?**
-   - Một thư viện cho phép các nhà phát triển tạo, thao tác và định dạng các tệp Excel theo chương trình.
-2. **Làm thế nào để cài đặt Aspose.Cells cho .NET?**
-   - Sử dụng .NET CLI hoặc Package Manager Console như minh họa ở trên.
-3. **Tôi có thể áp dụng nhiều điều kiện trong một phạm vi không?**
-   - Có, thêm nhiều định dạng có điều kiện vào các vùng khác nhau trong cùng một trang tính.
-4. **Những vấn đề thường gặp khi định dạng có điều kiện là gì?**
-   - Phạm vi không chính xác và điều kiện cấu hình sai thường xuyên xảy ra. Hãy kiểm tra lại các thiết lập này.
-5. **Aspose.Cells xử lý các tập dữ liệu lớn như thế nào?**
-   - Được thiết kế để quản lý bộ nhớ hiệu quả nhưng vẫn theo dõi hiệu suất với dữ liệu mở rộng.
+
+**Aspose.Cells là gì?**  
+Một thư viện cho phép các nhà phát triển tạo, thao tác và định dạng các tệp Excel theo chương trình.
+
+**Làm thế nào để cài đặt Aspose.Cells cho .NET?**  
+Sử dụng .NET CLI hoặc Package Manager Console như minh họa ở trên.
+
+**Tôi có thể áp dụng nhiều điều kiện trong một phạm vi không?**  
+Có, thêm nhiều định dạng có điều kiện vào các vùng khác nhau trong cùng một trang tính.
+
+**Những vấn đề thường gặp khi định dạng có điều kiện là gì?**  
+Phạm vi không chính xác và điều kiện cấu hình sai thường xuyên xảy ra. Hãy kiểm tra lại các thiết lập này.
+
+**Aspose.Cells xử lý các tập dữ liệu lớn như thế nào?**  
+Được thiết kế để quản lý bộ nhớ hiệu quả nhưng vẫn theo dõi hiệu suất với dữ liệu mở rộng.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/)

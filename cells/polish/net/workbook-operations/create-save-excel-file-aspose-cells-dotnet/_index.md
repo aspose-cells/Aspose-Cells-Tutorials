@@ -134,20 +134,20 @@ W tym samouczku pokazano tworzenie i zapisywanie plików programu Excel przy uż
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Cells dla .NET?**
-   - Biblioteka umożliwiająca programowe tworzenie, modyfikowanie i zapisywanie plików Excela w środowisku .NET.
+**Czym jest Aspose.Cells dla .NET?**  
+Biblioteka umożliwiająca programowe tworzenie, modyfikowanie i zapisywanie plików Excela w środowisku .NET.
 
-2. **Czy mogę używać Aspose.Cells w przypadku dużych zbiorów danych?**
-   - Tak, jest on zaprojektowany do wydajnej obsługi dużych zbiorów danych, z wykorzystaniem zoptymalizowanych funkcji zarządzania pamięcią.
+**Czy mogę używać Aspose.Cells w przypadku dużych zbiorów danych?**  
+Tak, jest on zaprojektowany do wydajnej obsługi dużych zbiorów danych, z wykorzystaniem zoptymalizowanych funkcji zarządzania pamięcią.
 
-3. **Czy korzystanie z Aspose.Cells jest bezpłatne?**
-   - Dostępna jest wersja próbna do oceny. Aby uzyskać pełny dostęp do funkcji, wymagana jest licencja.
+**Czy korzystanie z Aspose.Cells jest bezpłatne?**  
+Dostępna jest wersja próbna do oceny. Aby uzyskać pełny dostęp do funkcji, wymagana jest licencja.
 
-4. **Jak zainstalować Aspose.Cells w moim projekcie?**
-   - Użyj .NET CLI lub Menedżera pakietów, jak opisano powyżej.
+**Jak zainstalować Aspose.Cells w moim projekcie?**  
+Użyj .NET CLI lub Menedżera pakietów, jak opisano powyżej.
 
-5. **Czy mogę dostosować formaty komórek za pomocą Aspose.Cells?**
-   - Tak, dostępne są rozbudowane opcje formatowania komórek, obejmujące style, kolory i czcionki.
+**Czy mogę dostosować formaty komórek za pomocą Aspose.Cells?**  
+Tak, dostępne są rozbudowane opcje formatowania komórek, obejmujące style, kolory i czcionki.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/)

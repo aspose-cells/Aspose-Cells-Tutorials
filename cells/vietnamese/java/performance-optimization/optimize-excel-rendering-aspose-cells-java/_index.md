@@ -191,20 +191,20 @@ Sẵn sàng nâng cao kỹ năng của bạn hơn nữa? Hãy thử áp dụng c
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi có thể kết xuất nhiều trang tính thành một hình ảnh không?**
-   - Có, bạn có thể cấu hình `SheetRender` đối tượng để kết hợp nhiều trang tính nếu cần.
+**Tôi có thể kết xuất nhiều trang tính thành một hình ảnh không?**  
+Có, bạn có thể cấu hình `SheetRender` đối tượng để kết hợp nhiều trang tính nếu cần.
 
-2. **Tôi phải xử lý các tệp Excel lớn như thế nào?**
-   - Sử dụng các biện pháp quản lý bộ nhớ hiệu quả và cân nhắc việc chia nhỏ các tệp lớn thành các phần nhỏ hơn để xử lý.
+**Tôi phải xử lý các tệp Excel lớn như thế nào?**  
+Sử dụng các biện pháp quản lý bộ nhớ hiệu quả và cân nhắc việc chia nhỏ các tệp lớn thành các phần nhỏ hơn để xử lý.
 
-3. **Aspose.Cells có miễn phí sử dụng không?**
-   - Có phiên bản dùng thử nhưng cần phải có giấy phép để sử dụng đầy đủ chức năng mà không bị giới hạn.
+**Aspose.Cells có miễn phí sử dụng không?**  
+Có phiên bản dùng thử nhưng cần phải có giấy phép để sử dụng đầy đủ chức năng mà không bị giới hạn.
 
-4. **Những định dạng hình ảnh nào được hỗ trợ?**
-   - Aspose.Cells hỗ trợ nhiều định dạng như PNG, JPEG và BMP.
+**Những định dạng hình ảnh nào được hỗ trợ?**  
+Aspose.Cells hỗ trợ nhiều định dạng như PNG, JPEG và BMP.
 
-5. **Làm thế nào để giải quyết lỗi hiển thị?**
-   - Kiểm tra tùy chọn cấu hình của bạn và đảm bảo đường dẫn tệp Excel là chính xác. Tham khảo diễn đàn hỗ trợ Aspose nếu sự cố vẫn tiếp diễn.
+**Làm thế nào để giải quyết lỗi hiển thị?**  
+Kiểm tra tùy chọn cấu hình của bạn và đảm bảo đường dẫn tệp Excel là chính xác. Tham khảo diễn đàn hỗ trợ Aspose nếu sự cố vẫn tiếp diễn.
 
 ## Tài nguyên
 - Tài liệu: [Tài liệu tham khảo Java Aspose.Cells](https://reference.aspose.com/cells/java/)

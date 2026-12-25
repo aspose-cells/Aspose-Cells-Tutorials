@@ -196,19 +196,6 @@ Nous avons parcouru l’ajout d’une zone de texte à un graphique Excel avec A
 
 **Prochaines étapes :** Expérimentez davantage en appliquant différents styles ou en explorant d’autres types de graphiques disponibles dans Aspose.Cells. Consultez leur documentation sur [Aspose Reference](https://reference.aspose.com/cells/java/) pour des fonctionnalités plus avancées.
 
-## Section FAQ
-
-1. **Puis‑je ajouter plusieurs zones de texte à un graphique ?**
-   - Oui, vous pouvez répéter la méthode `addTextBoxInChart` autant de fois que nécessaire avec des coordonnées différentes.
-2. **Que se passe‑t‑il si mon fichier Excel ne contient aucun graphique ?**
-   - Tenter d’accéder à un graphique inexistant déclenchera une exception. Assurez‑vous que votre classeur possède au moins un graphique avant de poursuivre.
-3. **Est‑il possible d’enregistrer les fichiers dans des formats autres que .xls ?**
-   - Oui, vous pouvez utiliser différentes options `SaveFormat` comme `XLSX`, selon vos besoins.
-4. **Comment gérer les exceptions lors des opérations de fichier ?**
-   - Implémentez des blocs try‑catch autour du chargement et de l’enregistrement des fichiers pour gérer les erreurs de façon élégante.
-5. **Aspose.Cells pour Java peut‑il être utilisé avec d’autres langages de programmation ?**
-   - Bien que ce guide se concentre sur Java, Aspose.Cells est également disponible pour .NET, C++, et d’autres. Consultez leur [documentation](https://reference.aspose.com/cells/java/) pour les guides spécifiques à chaque langage.
-
 ## Questions fréquemment posées
 
 **Q : L’ajout d’une zone de texte affecte‑t‑il les performances du graphique ?**  
@@ -225,6 +212,21 @@ R : Une licence Aspose.Cells achetée supprime toutes les restrictions d’év
 
 **Q : Où trouver davantage d’exemples de manipulation de graphiques ?**  
 R : La documentation officielle d’Aspose.Cells ainsi que le dépôt d’exemples contiennent de nombreux scénarios, incluant les séries dynamiques, les types de graphiques, et le stylisme.
+
+**Q: Puis‑je ajouter plusieurs zones de texte à un graphique ?**  
+R: Oui, vous pouvez répéter la méthode `addTextBoxInChart` autant de fois que nécessaire avec des coordonnées différentes.
+
+**Q: Que se passe‑t‑il si mon fichier Excel ne contient aucun graphique ?**  
+R: Tenter d’accéder à un graphique inexistant déclenchera une exception. Assurez‑vous que votre classeur possède au moins un graphique avant de poursuivre.
+
+**Q: Est‑il possible d’enregistrer les fichiers dans des formats autres que .xls ?**  
+R: Oui, vous pouvez utiliser différentes options `SaveFormat` comme `XLSX`, selon vos besoins.
+
+**Q: Comment gérer les exceptions lors des opérations de fichier ?**  
+R: Implémentez des blocs try‑catch autour du chargement et de l’enregistrement des fichiers pour gérer les erreurs de façon élégante.
+
+**Q: Aspose.Cells pour Java peut‑il être utilisé avec d’autres langages de programmation ?**  
+R: Bien que ce guide se concentre sur Java, Aspose.Cells est également disponible pour .NET, C++, et d’autres. Consultez leur [documentation](https://reference.aspose.com/cells/java/) pour les guides spécifiques à chaque langage.
 
 ## Ressources
 

@@ -146,16 +146,21 @@ Ao trabalhar com grandes conjuntos de dados ou vários arquivos, considere estas
 Agora você domina o controle da visibilidade da barra de rolagem no Excel usando o Aspose.Cells para .NET. Essas técnicas aprimoram a usabilidade dos seus arquivos do Excel e otimizam o gerenciamento de recursos durante as operações com arquivos. Experimente integrar esses recursos aos seus projetos ou explore outras funcionalidades oferecidas pelo Aspose.Cells. Experimente e adapte os trechos de código fornecidos aqui para atender às suas necessidades!
 
 ## Seção de perguntas frequentes
-1. **Como obtenho uma licença para o Aspose.Cells?**
-   - Visita [Página de compras da Aspose](https://purchase.aspose.com/buy) para opções de aquisição de licenças.
-2. **Posso ocultar barras de rolagem em arquivos do Excel sem salvá-los?**
-   - Sim, mas as alterações não persistirão a menos que sejam salvas no disco.
-3. **Quais são os benefícios de usar Aspose.Cells em relação a outras bibliotecas?**
-   - Ele oferece recursos abrangentes e não requer instalações do Microsoft Office.
-4. **É possível automatizar o processamento de arquivos do Excel com o Aspose.Cells?**
-   - Com certeza! Sua API robusta suporta automação para diversas tarefas.
-5. **Como gerenciar recursos de forma eficiente ao trabalhar com arquivos grandes?**
-   - Usar `using` instruções para fluxos e fechá-los assim que as operações forem concluídas.
+
+**Como obtenho uma licença para o Aspose.Cells?**  
+Visita [Página de compras da Aspose](https://purchase.aspose.com/buy) para opções de aquisição de licenças.
+
+**Posso ocultar barras de rolagem em arquivos do Excel sem salvá-los?**  
+Sim, mas as alterações não persistirão a menos que sejam salvas no disco.
+
+**Quais são os benefícios de usar Aspose.Cells em relação a outras bibliotecas?**  
+Ele oferece recursos abrangentes e não requer instalações do Microsoft Office.
+
+**É possível automatizar o processamento de arquivos do Excel com o Aspose.Cells?**  
+Com certeza! Sua API robusta suporta automação para diversas tarefas.
+
+**Como gerenciar recursos de forma eficiente ao trabalhar com arquivos grandes?**  
+Usar `using` instruções para fluxos e fechá-los assim que as operações forem concluídas.
 
 ## Recursos
 - [Documentação do Aspose.Cells](https://reference.aspose.com/cells/net/)

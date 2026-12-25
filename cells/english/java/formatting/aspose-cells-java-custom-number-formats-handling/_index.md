@@ -176,16 +176,21 @@ In this tutorial, you've learned how to create and configure a workbook using As
 Explore further functionalities provided by Aspose.Cells, such as advanced data analysis or charting capabilities, to enhance your applications.
 
 ## FAQ Section
-1. **What is Aspose.Cells for Java?**
-   Aspose.Cells for Java is a powerful library designed to manage Excel files programmatically in Java applications.
-2. **Can I use Aspose.Cells without a license?**
-   Yes, you can use it with limitations by obtaining a free trial license from the [Aspose website](https://releases.aspose.com/cells/java/).
-3. **How do I handle invalid custom number formats?**
-   Implement exception handling around your `setCustom` method calls to manage errors gracefully.
-4. **What are some common issues when using Aspose.Cells?**
-   Common challenges include managing large datasets and ensuring valid custom formats; these can be mitigated by following best practices for performance optimization.
-5. **Is Aspose.Cells compatible with all Excel versions?**
-   Yes, it supports a wide range of Excel file formats and versions.
+
+**What is Aspose.Cells for Java?**  
+Aspose.Cells for Java is a powerful library designed to manage Excel files programmatically in Java applications.
+
+**Can I use Aspose.Cells without a license?**  
+Yes, you can use it with limitations by obtaining a free trial license from the [Aspose website](https://releases.aspose.com/cells/java/).
+
+**How do I handle invalid custom number formats?**  
+Implement exception handling around your `setCustom` method calls to manage errors gracefully.
+
+**What are some common issues when using Aspose.Cells?**  
+Common challenges include managing large datasets and ensuring valid custom formats; these can be mitigated by following best practices for performance optimization.
+
+**Is Aspose.Cells compatible with all Excel versions?**  
+Yes, it supports a wide range of Excel file formats and versions.
 
 ## Resources
 - [Aspose.Cells Documentation](https://reference.aspose.com/cells/java/)

@@ -149,20 +149,20 @@ Megtanultad, hogyan hozhatsz létre és formázhatsz tartományokat, másolhatsz
 
 ## GYIK szekció
 
-1. **Hogyan szerezhetek ideiglenes licencet az Aspose.Cells-hez?**
-   - Látogassa meg a [Ideiglenes licencoldal](https://purchase.aspose.com/temporary-license/) jelentkezni.
+**Hogyan szerezhetek ideiglenes licencet az Aspose.Cells-hez?**  
+Látogassa meg a [Ideiglenes licencoldal](https://purchase.aspose.com/temporary-license/) jelentkezni.
 
-2. **Használhatom az Aspose.Cells-t más programozási nyelvekkel?**
-   - Igen, elérhető .NET és C++ nyelvekre. Nézd meg a dokumentációjukat.
+**Használhatom az Aspose.Cells-t más programozási nyelvekkel?**  
+Igen, elérhető .NET és C++ nyelvekre. Nézd meg a dokumentációjukat.
 
-3. **Mi van, ha a stílusaim nem megfelelően jelennek meg?**
-   - Biztosítsa `StyleFlag` a beállítások megfelelnek a stílusbeállításaidnak.
+**Mi van, ha a stílusaim nem megfelelően jelennek meg?**  
+Biztosítsa `StyleFlag` a beállítások megfelelnek a stílusbeállításaidnak.
 
-4. **Lehetséges Java-ban formázással ellátott tartományokat másolni?**
-   - Igen, a `copyData()` A metódus alapértelmezés szerint mind az adatokat, mind a formázást másolja.
+**Lehetséges Java-ban formázással ellátott tartományokat másolni?**  
+Igen, a `copyData()` A metódus alapértelmezés szerint mind az adatokat, mind a formázást másolja.
 
-5. **Hogyan oldhatom meg a teljesítményproblémákat?**
-   - Tekintse át a memóriakezelési gyakorlatokat, és fontolja meg a streamelési API-k használatát nagy fájlokhoz.
+**Hogyan oldhatom meg a teljesítményproblémákat?**  
+Tekintse át a memóriakezelési gyakorlatokat, és fontolja meg a streamelési API-k használatát nagy fájlokhoz.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/java/)

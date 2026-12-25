@@ -108,16 +108,21 @@ Aspose.Cells for .NET kullanarak Excel dosyalarını MHT formatına dönüştür
 Uygulamanızın yeteneklerini geliştirmeye hazır mısınız? Bu çözümü bir sonraki projenizde uygulamaya çalışın!
 
 ## SSS Bölümü
-1. **MHT formatı nedir ve neden kullanılır?**
-   - MHT (MIME HTML), bir web sayfasının tüm kaynaklarını kolay paylaşım ve çevrimdışı görüntüleme için tek bir dosyada birleştirir.
-2. **Aspose.Cells kullanarak Excel dosyalarını diğer formatlara dönüştürebilir miyim?**
-   - Evet! Aspose.Cells PDF, CSV ve daha fazlası gibi çeşitli formatları destekler.
-3. **Dönüştürebileceğim Excel dosyalarının boyutunda herhangi bir sınırlama var mı?**
-   - Aspose.Cells büyük dosyaları etkili bir şekilde işlerken, performans sistem kaynaklarına bağlı olarak değişebilir.
-4. **MHT dönüşümlerinde görselleri nasıl işlerim?**
-   - Görüntüler orijinal kalitelerini koruyarak otomatik olarak MHT dosyasına gömülür.
-5. **Dönüşümüm başarısız olursa ne yapmalıyım?**
-   - Ayrıntılar için hata mesajlarını kontrol edin, doğru yolları ve lisansları sağlayın ve yardım için Aspose'un destek forumuna başvurun.
+
+**MHT formatı nedir ve neden kullanılır?**  
+MHT (MIME HTML), bir web sayfasının tüm kaynaklarını kolay paylaşım ve çevrimdışı görüntüleme için tek bir dosyada birleştirir.
+
+**Aspose.Cells kullanarak Excel dosyalarını diğer formatlara dönüştürebilir miyim?**  
+Evet! Aspose.Cells PDF, CSV ve daha fazlası gibi çeşitli formatları destekler.
+
+**Dönüştürebileceğim Excel dosyalarının boyutunda herhangi bir sınırlama var mı?**  
+Aspose.Cells büyük dosyaları etkili bir şekilde işlerken, performans sistem kaynaklarına bağlı olarak değişebilir.
+
+**MHT dönüşümlerinde görselleri nasıl işlerim?**  
+Görüntüler orijinal kalitelerini koruyarak otomatik olarak MHT dosyasına gömülür.
+
+**Dönüşümüm başarısız olursa ne yapmalıyım?**  
+Ayrıntılar için hata mesajlarını kontrol edin, doğru yolları ve lisansları sağlayın ve yardım için Aspose'un destek forumuna başvurun.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/)

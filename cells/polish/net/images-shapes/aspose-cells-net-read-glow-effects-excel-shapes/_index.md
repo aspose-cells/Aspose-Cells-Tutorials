@@ -133,20 +133,20 @@ Spróbuj zastosować te techniki w swoich projektach i zobacz, jak usprawnią on
 
 ## Sekcja FAQ
 
-1. **Jaki jest cel odczytywania efektów świecenia z kształtów w programie Excel?**
-   - Efekty świetlne pozwalają na programową manipulację, zapewniając spójny styl w różnych dokumentach.
+**Jaki jest cel odczytywania efektów świecenia z kształtów w programie Excel?**  
+Efekty świetlne pozwalają na programową manipulację, zapewniając spójny styl w różnych dokumentach.
 
-2. **Czy mogę używać Aspose.Cells bez licencji?**
-   - Tak, możesz zacząć od bezpłatnego okresu próbnego lub licencji tymczasowej, aby zapoznać się z funkcjami programu.
+**Czy mogę używać Aspose.Cells bez licencji?**  
+Tak, możesz zacząć od bezpłatnego okresu próbnego lub licencji tymczasowej, aby zapoznać się z funkcjami programu.
 
-3. **Jak radzić sobie z wieloma kształtami w pliku Excela?**
-   - Przejrzyj pętlę `Shapes` zbiór arkuszy kalkulacyjnych i zastosuj swoją logikę do każdego kształtu.
+**Jak radzić sobie z wieloma kształtami w pliku Excela?**  
+Przejrzyj pętlę `Shapes` zbiór arkuszy kalkulacyjnych i zastosuj swoją logikę do każdego kształtu.
 
-4. **Jakie są najczęstsze problemy podczas pracy z Aspose.Cells?**
-   - Upewnij się, że odwołujesz się do prawidłowej wersji biblioteki, gdyż pomiędzy wersjami mogą występować zmiany powodujące przerwanie działania.
+**Jakie są najczęstsze problemy podczas pracy z Aspose.Cells?**  
+Upewnij się, że odwołujesz się do prawidłowej wersji biblioteki, gdyż pomiędzy wersjami mogą występować zmiany powodujące przerwanie działania.
 
-5. **Czy można modyfikować efekty świecenia po ich odczytaniu?**
-   - Tak, Aspose.Cells pozwala na modyfikację istniejących właściwości kształtu, w tym efektów świecenia.
+**Czy można modyfikować efekty świecenia po ich odczytaniu?**  
+Tak, Aspose.Cells pozwala na modyfikację istniejących właściwości kształtu, w tym efektów świecenia.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/)

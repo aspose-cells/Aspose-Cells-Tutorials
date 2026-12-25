@@ -199,5 +199,6 @@ Megvizsgáltuk, hogyan hozhatsz létre dinamikus Excel-munkafüzetet az Aspose.C
 Ne habozz kísérletezni és felfedezni az Aspose.Cells által kínált kiterjedt lehetőségeket. Jó kódolást!
 
 ## GYIK szekció
-1. **Mi az a szaporítóképlet az Excelben?**
-   Egy propagáló képlet automatikusan frissül az új adatsorok hozzáadásával, így biztosítva a folyamatos pontosságot manuális beavatkozás nélkül.
+
+**Mi az a szaporítóképlet az Excelben?**  
+Egy propagáló képlet automatikusan frissül az új adatsorok hozzáadásával, így biztosítva a folyamatos pontosságot manuális beavatkozás nélkül.

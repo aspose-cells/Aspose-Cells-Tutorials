@@ -123,16 +123,20 @@ Aspose.Cells'in kapsamlı belgelerini inceleyerek veya çalışma kitabı düzen
 
 ## SSS Bölümü
 
-1. **Dispose ve 'using' ifadeleri arasındaki fark nedir?**
-   - `Dispose` 'kullanma', kapsam sona erdiğinde kaynakları otomatik olarak serbest bırakırken, 'kullanma', kapsam sona erdiğinde kaynakları otomatik olarak serbest bırakır.
-2. **Lisans olmadan Aspose.Cells'i kullanabilir miyim?**
-   - Evet, ancak sınırlamalarla. Tam erişim için ücretsiz deneme veya geçici lisans edinmeyi düşünün.
-3. **Kaynak yönetimi performansı nasıl etkiler?**
-   - Uygun yönetim, bellek sızıntılarını önleyerek uygulamaların verimli ve sorunsuz çalışmasını sağlar.
-4. **Aspose.Cells'de kaynakları yönetirken karşılaşılan yaygın sorunlar nelerdir?**
-   - Nesneleri elle elden çıkarmayı unutmak bellek sızıntılarına yol açabilir; 'using' ifadelerinin kullanılması bu riski azaltır.
-5. **Aspose.Cells kullanımına dair daha fazla örneği nerede bulabilirim?**
-   - Resmi dokümanlar ve GitHub depoları çok sayıda kod örneği ve kullanım örneği sunmaktadır.
+**Dispose ve 'using' ifadeleri arasındaki fark nedir?**  
+`Dispose` 'kullanma', kapsam sona erdiğinde kaynakları otomatik olarak serbest bırakırken, 'kullanma', kapsam sona erdiğinde kaynakları otomatik olarak serbest bırakır.
+
+**Lisans olmadan Aspose.Cells'i kullanabilir miyim?**  
+Evet, ancak sınırlamalarla. Tam erişim için ücretsiz deneme veya geçici lisans edinmeyi düşünün.
+
+**Kaynak yönetimi performansı nasıl etkiler?**  
+Uygun yönetim, bellek sızıntılarını önleyerek uygulamaların verimli ve sorunsuz çalışmasını sağlar.
+
+**Aspose.Cells'de kaynakları yönetirken karşılaşılan yaygın sorunlar nelerdir?**  
+Nesneleri elle elden çıkarmayı unutmak bellek sızıntılarına yol açabilir; 'using' ifadelerinin kullanılması bu riski azaltır.
+
+**Aspose.Cells kullanımına dair daha fazla örneği nerede bulabilirim?**  
+Resmi dokümanlar ve GitHub depoları çok sayıda kod örneği ve kullanım örneği sunmaktadır.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/)

@@ -178,20 +178,20 @@ Explorez davantage de fonctionnalités offertes par Aspose.Cells ou intégrez-le
 
 ## Section FAQ
 
-1. **Quelles sont les conditions préalables à l’utilisation d’Aspose.Cells ?**
-   - Un environnement Java fonctionnel et des connaissances de base des opérations Excel sont requis.
+**Quelles sont les conditions préalables à l’utilisation d’Aspose.Cells ?**  
+Un environnement Java fonctionnel et des connaissances de base des opérations Excel sont requis.
 
-2. **Comment gérer les erreurs lors de l’enregistrement d’une fonction complémentaire ?**
-   - Assurez-vous que le chemin du fichier est correct et que les noms de fonction correspondent exactement à ceux de votre complément.
+**Comment gérer les erreurs lors de l’enregistrement d’une fonction complémentaire ?**  
+Assurez-vous que le chemin du fichier est correct et que les noms de fonction correspondent exactement à ceux de votre complément.
 
-3. **Puis-je également utiliser cette fonctionnalité pour les projets .NET ?**
-   - Ce tutoriel se concentre sur Aspose.Cells pour Java ; cependant, des fonctionnalités similaires existent dans Aspose.Cells pour .NET.
+**Puis-je également utiliser cette fonctionnalité pour les projets .NET ?**  
+Ce tutoriel se concentre sur Aspose.Cells pour Java ; cependant, des fonctionnalités similaires existent dans Aspose.Cells pour .NET.
 
-4. **Où puis-je trouver plus d’exemples d’utilisation des fonctions Excel en Java ?**
-   - Le [Documentation Aspose](https://reference.aspose.com/cells/java/) propose des guides complets et des exemples de code.
+**Où puis-je trouver plus d’exemples d’utilisation des fonctions Excel en Java ?**  
+Le [Documentation Aspose](https://reference.aspose.com/cells/java/) propose des guides complets et des exemples de code.
 
-5. **Que dois-je faire si la fonction ne s’exécute pas comme prévu ?**
-   - Vérifiez la syntaxe de votre formule, assurez-vous que le complément est correctement chargé et vérifiez toutes les dépendances qu'il pourrait avoir.
+**Que dois-je faire si la fonction ne s’exécute pas comme prévu ?**  
+Vérifiez la syntaxe de votre formule, assurez-vous que le complément est correctement chargé et vérifiez toutes les dépendances qu'il pourrait avoir.
 
 ## Ressources
 

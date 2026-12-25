@@ -161,16 +161,20 @@ Ha aprendido a usar Aspose.Cells para .NET eficazmente para copiar hojas de cál
 
 ## Sección de preguntas frecuentes
 
-1. **¿Puedo copiar celdas formateadas usando Aspose.Cells?**
-   - Sí, el formato de celda se conserva al copiar hojas de cálculo.
-2. **¿Cómo manejo los errores durante la carga de archivos?**
-   - Asegúrese de que las rutas de sus archivos sean correctas y utilice bloques try-catch para administrar las excepciones.
-3. **¿Es posible copiar reglas de formato condicional?**
-   - ¡Por supuesto! Aspose.Cells permite copiar todos los elementos de la hoja de cálculo, incluidos los formatos condicionales.
-4. **¿Puedo automatizar este proceso para varios archivos?**
-   - Sí, puedes recorrer un directorio de libros de trabajo y aplicar la misma lógica programáticamente.
-5. **¿Qué pasa si mi libro de trabajo tiene más de una hoja para copiar?**
-   - Iterar sobre el `Worksheets` Recopilación y uso de la `Copy` método en cada hoja de trabajo según sea necesario.
+**¿Puedo copiar celdas formateadas usando Aspose.Cells?**  
+Sí, el formato de celda se conserva al copiar hojas de cálculo.
+
+**¿Cómo manejo los errores durante la carga de archivos?**  
+Asegúrese de que las rutas de sus archivos sean correctas y utilice bloques try-catch para administrar las excepciones.
+
+**¿Es posible copiar reglas de formato condicional?**  
+¡Por supuesto! Aspose.Cells permite copiar todos los elementos de la hoja de cálculo, incluidos los formatos condicionales.
+
+**¿Puedo automatizar este proceso para varios archivos?**  
+Sí, puedes recorrer un directorio de libros de trabajo y aplicar la misma lógica programáticamente.
+
+**¿Qué pasa si mi libro de trabajo tiene más de una hoja para copiar?**  
+Iterar sobre el `Worksheets` Recopilación y uso de la `Copy` método en cada hoja de trabajo según sea necesario.
 
 ## Recursos
 - [Documentación de Aspose.Cells](https://reference.aspose.com/cells/net/)

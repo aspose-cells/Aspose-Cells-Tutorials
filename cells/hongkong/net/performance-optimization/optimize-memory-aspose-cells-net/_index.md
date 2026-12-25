@@ -131,20 +131,21 @@ Workbook wb = new Workbook();
 **號召性用語：** 嘗試實施這些解決方案，親身體驗效率的提升！
 
 ## 常見問題部分
-1. **什麼是 Aspose.Cells？**
-   - 用於處理 Excel 檔案的 .NET 程式庫，提供強大的記憶體優化功能。
 
-2. **如何取得 Aspose.Cells 授權？**
-   - 取得免費試用或臨時許可證 [Aspose 購買](https://purchase。aspose.com/temporary-license/).
+**什麼是 Aspose.Cells？**  
+用於處理 Excel 檔案的 .NET 程式庫，提供強大的記憶體優化功能。
 
-3. **我可以在商業專案中使用 Aspose.Cells 嗎？**
-   - 是的，但您需要購買商業用途的許可證。
+**如何取得 Aspose.Cells 授權？**  
+取得免費試用或臨時許可證 [Aspose 購買](https://purchase。aspose.com/temporary-license/).
 
-4. **設定記憶體首選項時常見問題有哪些？**
-   - 確保庫配置正確並驗證目錄路徑。
+**我可以在商業專案中使用 Aspose.Cells 嗎？**  
+是的，但您需要購買商業用途的許可證。
 
-5. **在哪裡可以找到更多有關使用 Aspose.Cells 的資源？**
-   - 訪問 [Aspose 文檔](https://reference.aspose.com/cells/net/) 以獲得全面的指南和範例。
+**設定記憶體首選項時常見問題有哪些？**  
+確保庫配置正確並驗證目錄路徑。
+
+**在哪裡可以找到更多有關使用 Aspose.Cells 的資源？**  
+訪問 [Aspose 文檔](https://reference.aspose.com/cells/net/) 以獲得全面的指南和範例。
 
 ## 資源
 - **文件:** 綜合指南和 API 參考 [Aspose 文檔](https://reference。aspose.com/cells/net/).

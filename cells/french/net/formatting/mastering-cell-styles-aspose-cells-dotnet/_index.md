@@ -155,20 +155,20 @@ Les prochaines étapes pourraient inclure l’exploration des options de mise en
 
 ## Section FAQ
 
-1. **Quelle est l’utilisation principale d’Aspose.Cells pour .NET ?**
-   - Il est utilisé pour manipuler des fichiers Excel par programmation, offrant une large gamme de fonctionnalités, notamment la lecture, l'écriture et le style des cellules.
-   
-2. **Puis-je appliquer des styles à des colonnes ou des lignes entières à l'aide d'Aspose.Cells ?**
-   - Oui, vous pouvez étendre la logique d’application de style des cellules individuelles aux plages englobant des lignes ou des colonnes entières.
+**Quelle est l’utilisation principale d’Aspose.Cells pour .NET ?**  
+Il est utilisé pour manipuler des fichiers Excel par programmation, offrant une large gamme de fonctionnalités, notamment la lecture, l'écriture et le style des cellules.
 
-3. **Est-il possible d'enregistrer des fichiers dans d'autres formats qu'Excel 97-2003 ?**
-   - Absolument ! Aspose.Cells prend en charge divers formats de fichiers, notamment XLSX et PDF.
+**Puis-je appliquer des styles à des colonnes ou des lignes entières à l'aide d'Aspose.Cells ?**  
+Oui, vous pouvez étendre la logique d’application de style des cellules individuelles aux plages englobant des lignes ou des colonnes entières.
 
-4. **Comment gérer efficacement de grands ensembles de données avec Aspose.Cells ?**
-   - Utilisez les API de streaming fournies par Aspose pour gérer de grands ensembles de données sans consommer de mémoire excessive.
+**Est-il possible d'enregistrer des fichiers dans d'autres formats qu'Excel 97-2003 ?**  
+Absolument ! Aspose.Cells prend en charge divers formats de fichiers, notamment XLSX et PDF.
 
-5. **Puis-je appliquer une mise en forme conditionnelle à l’aide d’Aspose.Cells ?**
-   - Oui, la bibliothèque prend en charge la définition d’un style basé sur des règles pour améliorer la lisibilité des rapports et l’extraction d’informations.
+**Comment gérer efficacement de grands ensembles de données avec Aspose.Cells ?**  
+Utilisez les API de streaming fournies par Aspose pour gérer de grands ensembles de données sans consommer de mémoire excessive.
+
+**Puis-je appliquer une mise en forme conditionnelle à l’aide d’Aspose.Cells ?**  
+Oui, la bibliothèque prend en charge la définition d’un style basé sur des règles pour améliorer la lisibilité des rapports et l’extraction d’informations.
 
 ## Ressources
 

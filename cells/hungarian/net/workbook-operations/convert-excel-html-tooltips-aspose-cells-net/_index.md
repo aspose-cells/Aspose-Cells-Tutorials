@@ -120,20 +120,20 @@ Próbáld meg megvalósítani ezt a megoldást a projektjeidben, és nézd meg, 
 
 ## GYIK szekció
 
-1. **Mi a tooltipek elsődleges felhasználása a HTML konverzióban?**
-   - Az elemleírások további kontextust és információkat biztosítanak, javítva a felhasználói interakciót anélkül, hogy elárasztanák a vizuális teret.
+**Mi a tooltipek elsődleges felhasználása a HTML konverzióban?**  
+Az elemleírások további kontextust és információkat biztosítanak, javítva a felhasználói interakciót anélkül, hogy elárasztanák a vizuális teret.
 
-2. **Hogyan oldhatom meg az Aspose.Cells telepítésével kapcsolatos problémákat?**
-   - Győződjön meg arról, hogy a megfelelő .NET verzió van telepítve, és hogy a projektreferenciái naprakészek.
+**Hogyan oldhatom meg az Aspose.Cells telepítésével kapcsolatos problémákat?**  
+Győződjön meg arról, hogy a megfelelő .NET verzió van telepítve, és hogy a projektreferenciái naprakészek.
 
-3. **Hatékonyan konvertálhatok nagy Excel fájlokat HTML-be?**
-   - Igen, az erőforrás-felhasználás optimalizálásával és a memória hatékony kezelésével, a teljesítményszempontokban tárgyaltak szerint.
+**Hatékonyan konvertálhatok nagy Excel fájlokat HTML-be?**  
+Igen, az erőforrás-felhasználás optimalizálásával és a memória hatékony kezelésével, a teljesítményszempontokban tárgyaltak szerint.
 
-4. **Van-e korlátozás a konvertálandó fájlok méretére?**
-   - Az Aspose.Cells támogatja a nagy fájlokat, de a teljesítmény a rendszer erőforrásaitól függően változhat.
+**Van-e korlátozás a konvertálandó fájlok méretére?**  
+Az Aspose.Cells támogatja a nagy fájlokat, de a teljesítmény a rendszer erőforrásaitól függően változhat.
 
-5. **Hogyan igényelhetek ideiglenes jogosítványt?**
-   - Látogassa meg a [Aspose weboldal](https://purchase.aspose.com/temporary-license/) ideiglenes engedélyt kérni.
+**Hogyan igényelhetek ideiglenes jogosítványt?**  
+Látogassa meg a [Aspose weboldal](https://purchase.aspose.com/temporary-license/) ideiglenes engedélyt kérni.
 
 ## Erőforrás
 - **Dokumentáció**Részletes útmutatókat és API-referenciákat itt talál: [Aspose dokumentáció](https://reference.aspose.com/cells/net/).

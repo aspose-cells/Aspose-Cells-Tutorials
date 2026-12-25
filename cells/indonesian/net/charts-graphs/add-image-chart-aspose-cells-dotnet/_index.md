@@ -125,16 +125,21 @@ Berikutnya, jelajahi opsi penyesuaian bagan lain yang disediakan oleh Aspose.Cel
 Siap untuk mencobanya? Terjunlah ke dalam [Aspose dokumentáció](https://reference.aspose.com/cells/net/) untuk wawasan lebih rinci!
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells .NET-hez?**
-   - Pustaka yang memungkinkan manipulasi berkas Excel dalam aplikasi .NET, menyediakan fitur seperti pembuatan bagan dan penyisipan gambar.
-2. **Bisakah saya menambahkan beberapa gambar ke satu bagan?**
-   - Ya, ulangi lagi `chart.Shapes` koleksi untuk menambahkan gambar sebanyak yang diperlukan.
-3. **Bagaimana cara menangani gambar besar secara efisien?**
-   - Optimalkan gambar Anda sebelum menambahkannya dan kelola sumber daya aliran secara efektif untuk mencegah kebocoran memori.
-4. **Az Aspose.Cells kompatibilis az összes .NET verzióval?**
-   - Ini mendukung berbagai kerangka kerja .NET; periksa [dokumentáció](https://reference.aspose.com/cells/net/) untuk detail kompatibilitas spesifik.
-5. **Apa saja masalah umum saat menambahkan gambar?**
-   - Kendala yang umum terjadi meliputi referensi jalur yang salah dan kebocoran memori karena tidak menutup aliran dengan benar.
+
+**Mi az Aspose.Cells .NET-hez?**  
+Pustaka yang memungkinkan manipulasi berkas Excel dalam aplikasi .NET, menyediakan fitur seperti pembuatan bagan dan penyisipan gambar.
+
+**Bisakah saya menambahkan beberapa gambar ke satu bagan?**  
+Ya, ulangi lagi `chart.Shapes` koleksi untuk menambahkan gambar sebanyak yang diperlukan.
+
+**Bagaimana cara menangani gambar besar secara efisien?**  
+Optimalkan gambar Anda sebelum menambahkannya dan kelola sumber daya aliran secara efektif untuk mencegah kebocoran memori.
+
+**Az Aspose.Cells kompatibilis az összes .NET verzióval?**  
+Ini mendukung berbagai kerangka kerja .NET; periksa [dokumentáció](https://reference.aspose.com/cells/net/) untuk detail kompatibilitas spesifik.
+
+**Apa saja masalah umum saat menambahkan gambar?**  
+Kendala yang umum terjadi meliputi referensi jalur yang salah dan kebocoran memori karena tidak menutup aliran dengan benar.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Cells .NET referencia](https://reference.aspose.com/cells/net/)

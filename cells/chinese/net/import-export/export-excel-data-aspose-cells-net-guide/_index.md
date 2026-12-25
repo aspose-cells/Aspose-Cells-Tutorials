@@ -143,20 +143,20 @@ DataTable dt = worksheet.Cells.ExportDataTable(0, 0, totalRows, totalColumns, op
 
 ## 常见问题解答部分
 
-1. **使用 Aspose.Cells .NET 的系统要求是什么？**
-   - 安装了 .NET Framework 或 .NET Core 的 Windows 环境。
-   
-2. **我可以使用 Aspose.Cells 有效地处理大型 Excel 文件吗？**
-   - 是的，它旨在通过优化内存使用来管理大量数据集。
+**使用 Aspose.Cells .NET 的系统要求是什么？**  
+安装了 .NET Framework 或 .NET Core 的 Windows 环境。
 
-3. **是否支持使用 Aspose.Cells 读取和写入 Excel 公式？**
-   - 当然！Aspose.Cells 支持多种 Excel 功能，包括公式计算。
+**我可以使用 Aspose.Cells 有效地处理大型 Excel 文件吗？**  
+是的，它旨在通过优化内存使用来管理大量数据集。
 
-4. **导出数据表时如何处理隐藏的行/列？**
-   - 使用 `PlotVisibleColumns` 将其从导出中排除的选项。
+**是否支持使用 Aspose.Cells 读取和写入 Excel 公式？**  
+当然！Aspose.Cells 支持多种 Excel 功能，包括公式计算。
 
-5. **Aspose.Cells .NET 有哪些类型的许可证？**
-   - 您可以选择临时许可证、免费试用版，或购买完整许可证用于商业用途。
+**导出数据表时如何处理隐藏的行/列？**  
+使用 `PlotVisibleColumns` 将其从导出中排除的选项。
+
+**Aspose.Cells .NET 有哪些类型的许可证？**  
+您可以选择临时许可证、免费试用版，或购买完整许可证用于商业用途。
 
 ## 资源
 

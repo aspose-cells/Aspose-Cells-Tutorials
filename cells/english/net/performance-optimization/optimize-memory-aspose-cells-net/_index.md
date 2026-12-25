@@ -136,20 +136,21 @@ This tutorial explored optimizing memory usage in .NET workbooks and worksheets 
 **Call-to-Action:** Try implementing these solutions to experience improved efficiency firsthand!
 
 ## FAQ Section
-1. **What is Aspose.Cells?**
-   - A .NET library for working with Excel files, offering powerful memory optimization features.
 
-2. **How do I acquire an Aspose.Cells license?**
-   - Obtain a free trial or temporary license from [Aspose Purchase](https://purchase.aspose.com/temporary-license/).
+**What is Aspose.Cells?**  
+A .NET library for working with Excel files, offering powerful memory optimization features.
 
-3. **Can I use Aspose.Cells in commercial projects?**
-   - Yes, but you need to purchase a license for commercial use.
+**How do I acquire an Aspose.Cells license?**  
+Obtain a free trial or temporary license from [Aspose Purchase](https://purchase.aspose.com/temporary-license/).
 
-4. **What are common issues when setting memory preferences?**
-   - Ensure correct library configuration and verify directory paths.
+**Can I use Aspose.Cells in commercial projects?**  
+Yes, but you need to purchase a license for commercial use.
 
-5. **Where can I find more resources on using Aspose.Cells?**
-   - Visit [Aspose Documentation](https://reference.aspose.com/cells/net/) for comprehensive guides and examples.
+**What are common issues when setting memory preferences?**  
+Ensure correct library configuration and verify directory paths.
+
+**Where can I find more resources on using Aspose.Cells?**  
+Visit [Aspose Documentation](https://reference.aspose.com/cells/net/) for comprehensive guides and examples.
 
 ## Resources
 - **Documentation:** Comprehensive guides and API references at [Aspose Documentation](https://reference.aspose.com/cells/net/).

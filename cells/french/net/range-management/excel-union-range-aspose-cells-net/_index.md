@@ -181,20 +181,20 @@ Dans ce tutoriel, nous avons abordé la création et l'utilisation de plages d'u
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'une plage d'union dans Excel ?**
-   - Une plage d'union vous permet de traiter plusieurs plages de cellules non contiguës comme une seule, simplifiant ainsi les tâches de manipulation de données sur différentes colonnes.
+**Qu'est-ce qu'une plage d'union dans Excel ?**  
+Une plage d'union vous permet de traiter plusieurs plages de cellules non contiguës comme une seule, simplifiant ainsi les tâches de manipulation de données sur différentes colonnes.
 
-2. **Comment installer Aspose.Cells pour .NET ?**
-   - Utilisez les commandes d’installation fournies via .NET CLI ou la console NuGet Package Manager.
+**Comment installer Aspose.Cells pour .NET ?**  
+Utilisez les commandes d’installation fournies via .NET CLI ou la console NuGet Package Manager.
 
-3. **Puis-je utiliser Aspose.Cells avec de grands ensembles de données ?**
-   - Oui, mais envisagez de traiter par morceaux pour gérer efficacement l’utilisation de la mémoire.
+**Puis-je utiliser Aspose.Cells avec de grands ensembles de données ?**  
+Oui, mais envisagez de traiter par morceaux pour gérer efficacement l’utilisation de la mémoire.
 
-4. **Que se passe-t-il si ma plage d’union s’étend sur plusieurs feuilles ?**
-   - Actuellement, les plages d'union sont limitées aux cellules d'une même feuille de calcul. Pour les opérations multi-feuilles, envisagez d'autres stratégies ou des méthodes manuelles.
+**Que se passe-t-il si ma plage d’union s’étend sur plusieurs feuilles ?**  
+Actuellement, les plages d'union sont limitées aux cellules d'une même feuille de calcul. Pour les opérations multi-feuilles, envisagez d'autres stratégies ou des méthodes manuelles.
 
-5. **Existe-t-il une limite au nombre de plages que je peux inclure dans une union ?**
-   - Bien qu'Aspose.Cells ne limite pas explicitement le nombre de plages, les performances peuvent se dégrader avec un nombre excessif d'unions volumineuses et complexes.
+**Existe-t-il une limite au nombre de plages que je peux inclure dans une union ?**  
+Bien qu'Aspose.Cells ne limite pas explicitement le nombre de plages, les performances peuvent se dégrader avec un nombre excessif d'unions volumineuses et complexes.
 
 ## Ressources
 

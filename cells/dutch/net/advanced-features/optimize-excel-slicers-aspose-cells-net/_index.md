@@ -159,20 +159,20 @@ In deze tutorial heb je geleerd hoe je Excel-slicers optimaliseert met Aspose.Ce
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Cells voor .NET?**
-   - Een krachtige bibliotheek voor het programmatisch beheren van Excel-bestanden in .NET-omgevingen.
+**Wat is Aspose.Cells voor .NET?**  
+Een krachtige bibliotheek voor het programmatisch beheren van Excel-bestanden in .NET-omgevingen.
 
-2. **Hoe installeer ik Aspose.Cells voor mijn project?**
-   - Gebruik de .NET CLI of Package Manager om het als afhankelijkheid toe te voegen.
+**Hoe installeer ik Aspose.Cells voor mijn project?**  
+Gebruik de .NET CLI of Package Manager om het als afhankelijkheid toe te voegen.
 
-3. **Kan ik grote werkmappen efficiënt bewerken met Aspose.Cells?**
-   - Ja, door de aanbevolen procedures voor geheugenbeheer en resourcegebruik te volgen.
+**Kan ik grote werkmappen efficiënt bewerken met Aspose.Cells?**  
+Ja, door de aanbevolen procedures voor geheugenbeheer en resourcegebruik te volgen.
 
-4. **Waar kan ik meer voorbeelden vinden van het gebruik van Aspose.Cells?**
-   - Bekijk de officiële documentatie en codevoorbeelden op hun website.
+**Waar kan ik meer voorbeelden vinden van het gebruik van Aspose.Cells?**  
+Bekijk de officiële documentatie en codevoorbeelden op hun website.
 
-5. **Wat moet ik doen als ik problemen tegenkom bij het configureren van slicers?**
-   - Raadpleeg de FAQ of zoek ondersteuning op de communityforums.
+**Wat moet ik doen als ik problemen tegenkom bij het configureren van slicers?**  
+Raadpleeg de FAQ of zoek ondersteuning op de communityforums.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/cells/net/)

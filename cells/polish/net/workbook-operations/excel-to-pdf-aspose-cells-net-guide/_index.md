@@ -148,16 +148,21 @@ Teraz wiesz, jak zautomatyzować tworzenie skoroszytów programu Excel i konwers
 Poznaj zaawansowane funkcje, takie jak stylizowanie komórek i zarządzanie typami danych w Aspose.Cells, aby jeszcze bardziej wzbogacić swoje projekty.
 
 ## Sekcja FAQ
-1. **Jak obsługiwać wyjątki w Aspose.Cells?**
-   - Używaj bloków try-catch w przypadku operacji, które mogą powodować błędy `CellsException`, takie jak zapisywanie plików.
-2. **Czy mogę przerwać dowolne zadanie w Aspose.Cells?**
-   - Tak, korzystanie z funkcji InterruptMonitor pozwala na efektywne zarządzanie długotrwałymi zadaniami.
-3. **Jakie są najczęstsze problemy przy konwersji do plików PDF?**
-   - Problemy mogą obejmować nieprawidłowe ścieżki lub niewystarczające uprawnienia do zapisu pliku.
-4. **Jak mogę poprawić skuteczność konwersji?**
-   - Optymalizacja struktur danych skoroszytu i wykorzystanie efektywnych praktyk wątków.
-5. **Czy Aspose.Cells jest kompatybilny ze wszystkimi środowiskami .NET?**
-   - Tak, ale upewnij się, że Twoje środowisko obsługuje niezbędne biblioteki i zależności.
+
+**Jak obsługiwać wyjątki w Aspose.Cells?**  
+Używaj bloków try-catch w przypadku operacji, które mogą powodować błędy `CellsException`, takie jak zapisywanie plików.
+
+**Czy mogę przerwać dowolne zadanie w Aspose.Cells?**  
+Tak, korzystanie z funkcji InterruptMonitor pozwala na efektywne zarządzanie długotrwałymi zadaniami.
+
+**Jakie są najczęstsze problemy przy konwersji do plików PDF?**  
+Problemy mogą obejmować nieprawidłowe ścieżki lub niewystarczające uprawnienia do zapisu pliku.
+
+**Jak mogę poprawić skuteczność konwersji?**  
+Optymalizacja struktur danych skoroszytu i wykorzystanie efektywnych praktyk wątków.
+
+**Czy Aspose.Cells jest kompatybilny ze wszystkimi środowiskami .NET?**  
+Tak, ale upewnij się, że Twoje środowisko obsługuje niezbędne biblioteki i zależności.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/)

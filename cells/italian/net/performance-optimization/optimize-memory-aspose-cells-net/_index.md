@@ -131,20 +131,21 @@ Questo tutorial ha esplorato l'ottimizzazione dell'utilizzo della memoria nelle 
 **Invito all'azione:** Prova a implementare queste soluzioni per sperimentare in prima persona una maggiore efficienza!
 
 ## Sezione FAQ
-1. **Che cosa è Aspose.Cells?**
-   - Una libreria .NET per lavorare con file Excel, che offre potenti funzionalità di ottimizzazione della memoria.
 
-2. **Come posso acquisire una licenza Aspose.Cells?**
-   - Ottieni una prova gratuita o una licenza temporanea da [Acquisto Aspose](https://purchase.aspose.com/temporary-license/).
+**Che cosa è Aspose.Cells?**  
+Una libreria .NET per lavorare con file Excel, che offre potenti funzionalità di ottimizzazione della memoria.
 
-3. **Posso utilizzare Aspose.Cells in progetti commerciali?**
-   - Sì, ma per uso commerciale è necessario acquistare una licenza.
+**Come posso acquisire una licenza Aspose.Cells?**  
+Ottieni una prova gratuita o una licenza temporanea da [Acquisto Aspose](https://purchase.aspose.com/temporary-license/).
 
-4. **Quali sono i problemi più comuni quando si impostano le preferenze di memoria?**
-   - Verificare la corretta configurazione della libreria e i percorsi delle directory.
+**Posso utilizzare Aspose.Cells in progetti commerciali?**  
+Sì, ma per uso commerciale è necessario acquistare una licenza.
 
-5. **Dove posso trovare altre risorse sull'uso di Aspose.Cells?**
-   - Visita [Documentazione di Aspose](https://reference.aspose.com/cells/net/) per guide ed esempi completi.
+**Quali sono i problemi più comuni quando si impostano le preferenze di memoria?**  
+Verificare la corretta configurazione della libreria e i percorsi delle directory.
+
+**Dove posso trovare altre risorse sull'uso di Aspose.Cells?**  
+Visita [Documentazione di Aspose](https://reference.aspose.com/cells/net/) per guide ed esempi completi.
 
 ## Risorse
 - **Documentazione:** Guide complete e riferimenti API su [Documentazione di Aspose](https://reference.aspose.com/cells/net/).

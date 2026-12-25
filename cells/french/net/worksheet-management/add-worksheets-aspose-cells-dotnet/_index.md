@@ -125,16 +125,20 @@ Dans ce guide, vous avez appris à utiliser Aspose.Cells pour .NET pour ajouter 
 
 ## Section FAQ
 
-1. **Comment installer Aspose.Cells pour .NET ?**
-   - Utilisez l’interface de ligne de commande .NET ou le gestionnaire de packages NuGet pour l’ajouter à votre projet.
-2. **Puis-je également modifier des feuilles de calcul existantes ?**
-   - Oui, vous pouvez modifier n’importe quelle feuille de calcul à l’aide d’Aspose.Cells.
-3. **Y a-t-il un coût associé à l’utilisation d’Aspose.Cells pour .NET ?**
-   - Un essai gratuit est disponible ; envisagez d'acheter une licence pour une utilisation à long terme.
-4. **Que faire si je rencontre des erreurs lors de l’ajout de feuilles de calcul ?**
-   - Assurez-vous que les chemins d’accès aux fichiers sont corrects et que vous disposez des autorisations nécessaires pour lire/écrire des fichiers.
-5. **Comment gérer efficacement les fichiers Excel volumineux ?**
-   - Utilisez les fonctionnalités de streaming fournies par Aspose.Cells et suivez les meilleures pratiques .NET pour la gestion de la mémoire.
+**Comment installer Aspose.Cells pour .NET ?**  
+Utilisez l’interface de ligne de commande .NET ou le gestionnaire de packages NuGet pour l’ajouter à votre projet.
+
+**Puis-je également modifier des feuilles de calcul existantes ?**  
+Oui, vous pouvez modifier n’importe quelle feuille de calcul à l’aide d’Aspose.Cells.
+
+**Y a-t-il un coût associé à l’utilisation d’Aspose.Cells pour .NET ?**  
+Un essai gratuit est disponible ; envisagez d'acheter une licence pour une utilisation à long terme.
+
+**Que faire si je rencontre des erreurs lors de l’ajout de feuilles de calcul ?**  
+Assurez-vous que les chemins d’accès aux fichiers sont corrects et que vous disposez des autorisations nécessaires pour lire/écrire des fichiers.
+
+**Comment gérer efficacement les fichiers Excel volumineux ?**  
+Utilisez les fonctionnalités de streaming fournies par Aspose.Cells et suivez les meilleures pratiques .NET pour la gestion de la mémoire.
 
 ## Ressources
 - [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/)

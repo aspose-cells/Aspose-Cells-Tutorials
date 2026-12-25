@@ -148,16 +148,21 @@ Nauczyłeś się, jak wydajnie pobierać informacje o wersji z plików Excela za
 Gotowy na kolejny krok? Wdróż to rozwiązanie w swoich projektach i odkryj [Dokumentacja Aspose](https://reference.aspose.com/cells/net/).
 
 ## Sekcja FAQ
-1. **Jakie formaty obsługuje Aspose.Cells w zakresie pobierania wersji?**
-   - Formaty XLS i XLSX.
-2. **Czy mogę używać tej funkcji w aplikacji internetowej?**
-   - Tak, można go zintegrować z aplikacjami ASP.NET w celu zarządzania plikami Excel online.
-3. **Czy potrzebuję licencji do użytku produkcyjnego?**
-   - Do korzystania z pełnej funkcjonalności w środowiskach produkcyjnych wymagana jest ważna licencja.
-4. **Co zrobić, jeśli w pliku Excel brakuje informacji o wersji?**
-   - `BuiltInDocumentProperties.Version` może zwrócić wartość null lub wartość domyślną.
-5. **W jaki sposób mogę obsługiwać różne ustawienia regionalne w ciągach wersji?**
-   - Wykorzystaj funkcje globalizacji platformy .NET do prawidłowego formatowania i interpretowania numerów wersji.
+
+**Jakie formaty obsługuje Aspose.Cells w zakresie pobierania wersji?**  
+Formaty XLS i XLSX.
+
+**Czy mogę używać tej funkcji w aplikacji internetowej?**  
+Tak, można go zintegrować z aplikacjami ASP.NET w celu zarządzania plikami Excel online.
+
+**Czy potrzebuję licencji do użytku produkcyjnego?**  
+Do korzystania z pełnej funkcjonalności w środowiskach produkcyjnych wymagana jest ważna licencja.
+
+**Co zrobić, jeśli w pliku Excel brakuje informacji o wersji?**  
+`BuiltInDocumentProperties.Version` może zwrócić wartość null lub wartość domyślną.
+
+**W jaki sposób mogę obsługiwać różne ustawienia regionalne w ciągach wersji?**  
+Wykorzystaj funkcje globalizacji platformy .NET do prawidłowego formatowania i interpretowania numerów wersji.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/)

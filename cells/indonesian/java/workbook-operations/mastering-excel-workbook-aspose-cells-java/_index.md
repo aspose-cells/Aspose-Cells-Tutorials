@@ -232,16 +232,20 @@ Untuk eksplorasi lebih lanjut, pertimbangkan untuk mendalami fitur yang lebih ca
 
 ## GYIK szekció
 
-1. **Bagaimana cara menginstal Aspose.Cells untuk Java?**
-   - Anda dapat memasukkannya ke dalam proyek Anda menggunakan Maven atau Gradle seperti yang dijelaskan di atas.
-2. **Bisakah saya menata beberapa sel sekaligus?**
-   - Ya, ulangi rentang sel dan terapkan gaya secara terprogram.
-3. **Bagaimana jika buku kerja saya terlalu besar untuk ditangani secara efisien?**
-   - Gunakan metode streaming dan pastikan Anda mengelola memori dengan tepat.
-4. **Apakah Aspose.Cells kompatibel dengan semua versi Java?**
-   - Ini telah diuji pada JDK 8 dan versi yang lebih baru; namun, selalu verifikasi kompatibilitas untuk pengaturan spesifik Anda.
-5. **Dapatkah saya menggunakan pustaka ini dalam aplikasi komersial?**
-   - Ya, tetapi pastikan untuk mendapatkan lisensi yang sesuai dari Aspose.
+**Bagaimana cara menginstal Aspose.Cells untuk Java?**  
+Anda dapat memasukkannya ke dalam proyek Anda menggunakan Maven atau Gradle seperti yang dijelaskan di atas.
+
+**Bisakah saya menata beberapa sel sekaligus?**  
+Ya, ulangi rentang sel dan terapkan gaya secara terprogram.
+
+**Bagaimana jika buku kerja saya terlalu besar untuk ditangani secara efisien?**  
+Gunakan metode streaming dan pastikan Anda mengelola memori dengan tepat.
+
+**Apakah Aspose.Cells kompatibel dengan semua versi Java?**  
+Ini telah diuji pada JDK 8 dan versi yang lebih baru; namun, selalu verifikasi kompatibilitas untuk pengaturan spesifik Anda.
+
+**Dapatkah saya menggunakan pustaka ini dalam aplikasi komersial?**  
+Ya, tetapi pastikan untuk mendapatkan lisensi yang sesuai dari Aspose.
 
 ## Rekomendasi Kata Kunci
 - Kata kunci utama: "Aspose.Cells Java"

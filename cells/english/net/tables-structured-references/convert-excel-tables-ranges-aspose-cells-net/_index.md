@@ -135,20 +135,20 @@ Ready to put your newfound knowledge into practice? Get started by implementing 
 
 ## FAQ Section
 
-1. **Can I convert multiple tables at once?**
-   - Yes, iterate through the `ListObjects` collection and apply `ConvertToRange()` on each table.
-   
-2. **Does converting a table to range affect existing formulas?**
-   - Formulas remain intact as they are recalculated based on the new range structure.
+**Can I convert multiple tables at once?**  
+Yes, iterate through the `ListObjects` collection and apply `ConvertToRange()` on each table.
 
-3. **How do I handle large Excel files efficiently with Aspose.Cells?**
-   - Utilize streaming and batch processing techniques to manage memory usage effectively.
+**Does converting a table to range affect existing formulas?**  
+Formulas remain intact as they are recalculated based on the new range structure.
 
-4. **Is it possible to revert a range back into a table using Aspose.Cells?**
-   - While not directly supported, you can programmatically recreate the table structure using available methods.
+**How do I handle large Excel files efficiently with Aspose.Cells?**  
+Utilize streaming and batch processing techniques to manage memory usage effectively.
 
-5. **What are some common issues when converting tables to ranges?**
-   - Ensure that all data in the table is formatted consistently before conversion to avoid unexpected results.
+**Is it possible to revert a range back into a table using Aspose.Cells?**  
+While not directly supported, you can programmatically recreate the table structure using available methods.
+
+**What are some common issues when converting tables to ranges?**  
+Ensure that all data in the table is formatted consistently before conversion to avoid unexpected results.
 
 ## Resources
 

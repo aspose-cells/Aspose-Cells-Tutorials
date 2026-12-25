@@ -166,16 +166,20 @@ Door rij- en kolomgroepering in Aspose.Cells onder de knie te krijgen, kunt u uw
 
 ## FAQ-sectie
 
-1. **Hoe ga ik om met uitzonderingen bij gebruik van FileStream?**
-   - Gebruik try-catch-blokken rondom bestandsbewerkingen om uitzonderingen op een elegante manier te beheren.
-2. **Kan ik rijen en kolommen in één bewerking groeperen?**
-   - Ja, maar het is vaak duidelijker om deze acties afzonderlijk uit te voeren, vanwege de leesbaarheid.
-3. **Wat als mijn bestand te groot is om snel te openen?**
-   - Overweeg om de streaming-laadopties van Aspose.Cells te gebruiken om grote bestanden efficiënter te verwerken.
-4. **Hoe herstel ik verborgen rijen/kolommen?** 
-   - Gebruik `wofksheet.Cells.UngroupRows` or `worksheet.Cells.UngroupColumns`.
-5. **Wat zijn de licentievereisten voor commercieel gebruik?**
-   - Voor commerciële toepassingen is een aan te schaffen licentie vereist; zie [Aspose Aankoop](https://purchase.aspose.com/buy).
+**Hoe ga ik om met uitzonderingen bij gebruik van FileStream?**  
+Gebruik try-catch-blokken rondom bestandsbewerkingen om uitzonderingen op een elegante manier te beheren.
+
+**Kan ik rijen en kolommen in één bewerking groeperen?**  
+Ja, maar het is vaak duidelijker om deze acties afzonderlijk uit te voeren, vanwege de leesbaarheid.
+
+**Wat als mijn bestand te groot is om snel te openen?**  
+Overweeg om de streaming-laadopties van Aspose.Cells te gebruiken om grote bestanden efficiënter te verwerken.
+
+**Hoe herstel ik verborgen rijen/kolommen?**  
+Gebruik `wofksheet.Cells.UngroupRows` or `worksheet.Cells.UngroupColumns`.
+
+**Wat zijn de licentievereisten voor commercieel gebruik?**  
+Voor commerciële toepassingen is een aan te schaffen licentie vereist; zie [Aspose Aankoop](https://purchase.aspose.com/buy).
 
 ## Bronnen
 

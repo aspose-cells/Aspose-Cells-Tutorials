@@ -172,16 +172,20 @@ In questo tutorial, abbiamo esplorato come manipolare il testo all'interno di fo
 
 ## Sezione FAQ
 
-1. **Come faccio a installare Aspose.Cells per Java?**
-   - Installare tramite Maven o Gradle come mostrato nella sezione di installazione.
-2. **Posso usare questo approccio con i vecchi formati Excel?**
-   - Sì, Aspose.Cells supporta diversi formati di file, tra cui XLS e XLSX.
-3. **Cosa succede se le mie forme si sovrappongono dopo aver modificato la rotazione del testo?**
-   - Regolare manualmente le proprietà della forma per evitare che si sovrappongano.
-4. **Come posso ruotare il testo di un grado specifico?**
-   - Utilizzo `setRotationAngle` sul `TextBody` per regolazioni angolari precise.
-5. **C'è supporto disponibile se riscontro problemi?**
-   - Sì, Aspose offre una soluzione completa [supporto](https://forum.aspose.com/c/cells/9).
+**Come faccio a installare Aspose.Cells per Java?**  
+Installare tramite Maven o Gradle come mostrato nella sezione di installazione.
+
+**Posso usare questo approccio con i vecchi formati Excel?**  
+Sì, Aspose.Cells supporta diversi formati di file, tra cui XLS e XLSX.
+
+**Cosa succede se le mie forme si sovrappongono dopo aver modificato la rotazione del testo?**  
+Regolare manualmente le proprietà della forma per evitare che si sovrappongano.
+
+**Come posso ruotare il testo di un grado specifico?**  
+Utilizzo `setRotationAngle` sul `TextBody` per regolazioni angolari precise.
+
+**C'è supporto disponibile se riscontro problemi?**  
+Sì, Aspose offre una soluzione completa [supporto](https://forum.aspose.com/c/cells/9).
 
 ## Risorse
 

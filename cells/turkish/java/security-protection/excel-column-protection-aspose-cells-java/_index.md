@@ -196,20 +196,20 @@ Java için Aspose.Cells'te ustalaşarak, sütunları etkili bir şekilde nasıl 
 
 ## SSS Bölümü
 
-1. **Kilidini açabileceğim maksimum sütun sayısı nedir?**
-   - 0'dan 255'e kadar bir döngü kullanarak 256'ya kadar sütunun kilidini açabilirsiniz.
+**Kilidini açabileceğim maksimum sütun sayısı nedir?**  
+0'dan 255'e kadar bir döngü kullanarak 256'ya kadar sütunun kilidini açabilirsiniz.
 
-2. **Birden fazla çalışma sayfasına aynı anda nasıl stil uygulayabilirim?**
-   - Çalışma kitabınızdaki her çalışma sayfasını dolaşın ve istediğiniz stilleri tek tek uygulayın.
+**Birden fazla çalışma sayfasına aynı anda nasıl stil uygulayabilirim?**  
+Çalışma kitabınızdaki her çalışma sayfasını dolaşın ve istediğiniz stilleri tek tek uygulayın.
 
-3. **Aspose.Cells hem satırları hem de sütunları aynı anda koruyabilir mi?**
-   - Evet, satırlar ve sütunlar için uygun yöntemleri kullanarak her iki boyutta da koruma ayarlayabilirsiniz.
+**Aspose.Cells hem satırları hem de sütunları aynı anda koruyabilir mi?**  
+Evet, satırlar ve sütunlar için uygun yöntemleri kullanarak her iki boyutta da koruma ayarlayabilirsiniz.
 
-4. **Çalışma sayfalarını korurken sık karşılaşılan tuzaklar nelerdir?**
-   - Erişimi daha fazla kısıtlamak isterseniz, parola korumasının devre dışı olmadığından emin olun.
+**Çalışma sayfalarını korurken sık karşılaşılan tuzaklar nelerdir?**  
+Erişimi daha fazla kısıtlamak isterseniz, parola korumasının devre dışı olmadığından emin olun.
 
-5. **Aspose.Cells, Java uygulamalarında büyük Excel dosyalarını nasıl işler?**
-   - Belleği verimli bir şekilde yönetir, ancak çok büyük veri kümelerinde işlem süresini azaltmak için kodunuzu optimize etmeyi düşünün.
+**Aspose.Cells, Java uygulamalarında büyük Excel dosyalarını nasıl işler?**  
+Belleği verimli bir şekilde yönetir, ancak çok büyük veri kümelerinde işlem süresini azaltmak için kodunuzu optimize etmeyi düşünün.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/java/)

@@ -142,20 +142,20 @@ Denemeye hazır mısınız? Bu teknikleri bugün projelerinizde uygulamaya başl
 
 ## SSS Bölümü
 
-1. **Kullanmanın birincil avantajı nedir? `MinimumSize` PDF'ler için optimizasyon?**
-   Dosya boyutunu küçülterek büyük Excel belgelerini PDF olarak saklamayı ve paylaşmayı kolaylaştırır.
+**Kullanmanın birincil avantajı nedir? `MinimumSize` PDF'ler için optimizasyon?**  
+Dosya boyutunu küçülterek büyük Excel belgelerini PDF olarak saklamayı ve paylaşmayı kolaylaştırır.
 
-2. **Aspose.Cells için geçici lisansı nasıl alabilirim?**
-   Satın almadan önce tüm özelliklerini test etmek için resmi web sitesinden geçici lisans talebinde bulunabilirsiniz.
+**Aspose.Cells için geçici lisansı nasıl alabilirim?**  
+Satın almadan önce tüm özelliklerini test etmek için resmi web sitesinden geçici lisans talebinde bulunabilirsiniz.
 
-3. **PDF çıktısının boyutunun yanı sıra diğer özelliklerini de özelleştirebilir miyim?**
-   Evet, kalite ayarlarını düzenleyebilir ve yazı tiplerini yerleştirme veya güvenlik izinlerini ayarlama gibi ek seçenekler ekleyebilirsiniz.
+**PDF çıktısının boyutunun yanı sıra diğer özelliklerini de özelleştirebilir miyim?**  
+Evet, kalite ayarlarını düzenleyebilir ve yazı tiplerini yerleştirme veya güvenlik izinlerini ayarlama gibi ek seçenekler ekleyebilirsiniz.
 
-4. **Dönüştürme işlemim başarısız olursa ne olur?**
-   Dosya yollarını kontrol edin, bağımlılıkların doğru şekilde yüklendiğinden emin olun ve ortam yapılandırmalarını doğrulayın.
+**Dönüştürme işlemim başarısız olursa ne olur?**  
+Dosya yollarını kontrol edin, bağımlılıkların doğru şekilde yüklendiğinden emin olun ve ortam yapılandırmalarını doğrulayın.
 
-5. **Aspose.Cells for .NET kurumsal düzeydeki uygulamalar için uygun mudur?**
-   Kesinlikle, üretim ortamında büyük miktarda veriyi verimli bir şekilde işlemek için tasarlanmıştır.
+**Aspose.Cells for .NET kurumsal düzeydeki uygulamalar için uygun mudur?**  
+Kesinlikle, üretim ortamında büyük miktarda veriyi verimli bir şekilde işlemek için tasarlanmıştır.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/)

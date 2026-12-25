@@ -173,16 +173,20 @@ W tym samouczku dowiedziałeś się, jak załadować skoroszyt programu Excel za
 
 ## Sekcja FAQ
 
-1. **Jak obsługiwać duże pliki Excela za pomocą Aspose.Cells?**
-   - Stosuj efektywne techniki zarządzania pamięcią i optymalizuj operacje odczytu/zapisu.
-2. **Czy mogę zmodyfikować istniejący plik Excel za pomocą Aspose.Cells Java?**
-   - Tak, możesz bez problemu załadować plik, wprowadzić zmiany i zapisać go z powrotem na dysku.
-3. **Jakie są wymagania systemowe do uruchomienia Aspose.Cells Java?**
-   - Zalecane jest korzystanie z pakietu JDK w wersji 8 lub nowszej, a także wybranego środowiska IDE.
-4. **Czy istnieje sposób na obsługę błędów podczas ładowania skoroszytu?**
-   - Wdróż obsługę wyjątków w swoim kodzie, aby skutecznie wykrywać i zarządzać wszelkimi problemami.
-5. **Jak mogę sprawdzić, czy zakres nazwany ma linki zewnętrzne?**
-   - Użyj `getReferredAreas(true)` metodę i sprawdź każdą `ReferredArea` dla linków zewnętrznych.
+**Jak obsługiwać duże pliki Excela za pomocą Aspose.Cells?**  
+Stosuj efektywne techniki zarządzania pamięcią i optymalizuj operacje odczytu/zapisu.
+
+**Czy mogę zmodyfikować istniejący plik Excel za pomocą Aspose.Cells Java?**  
+Tak, możesz bez problemu załadować plik, wprowadzić zmiany i zapisać go z powrotem na dysku.
+
+**Jakie są wymagania systemowe do uruchomienia Aspose.Cells Java?**  
+Zalecane jest korzystanie z pakietu JDK w wersji 8 lub nowszej, a także wybranego środowiska IDE.
+
+**Czy istnieje sposób na obsługę błędów podczas ładowania skoroszytu?**  
+Wdróż obsługę wyjątków w swoim kodzie, aby skutecznie wykrywać i zarządzać wszelkimi problemami.
+
+**Jak mogę sprawdzić, czy zakres nazwany ma linki zewnętrzne?**  
+Użyj `getReferredAreas(true)` metodę i sprawdź każdą `ReferredArea` dla linków zewnętrznych.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/java)

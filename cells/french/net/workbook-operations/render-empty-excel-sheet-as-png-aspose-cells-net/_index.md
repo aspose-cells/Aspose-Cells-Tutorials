@@ -129,20 +129,20 @@ Prêt à essayer la solution ? Explorez plus en détail les fonctionnalités d'
 
 ## Section FAQ
 
-1. **Que faire si je souhaite rendre plusieurs feuilles sous forme d’images ?**
-   - Parcourez simplement chaque feuille de calcul de votre classeur et appliquez les `SheetRender` traiter individuellement.
+**Que faire si je souhaite rendre plusieurs feuilles sous forme d’images ?**  
+Parcourez simplement chaque feuille de calcul de votre classeur et appliquez les `SheetRender` traiter individuellement.
 
-2. **Puis-je personnaliser la taille de l'image de sortie ?**
-   - Oui, ajustez les dimensions à l'aide de propriétés telles que `HorizontalResolution` et `VerticalResolution`.
+**Puis-je personnaliser la taille de l'image de sortie ?**  
+Oui, ajustez les dimensions à l'aide de propriétés telles que `HorizontalResolution` et `VerticalResolution`.
 
-3. **Y a-t-il une limite au nombre de feuilles que je peux rendre ?**
-   - Il n’existe aucune limite inhérente, mais assurez-vous que votre système dispose de suffisamment de ressources pour gérer des classeurs volumineux.
+**Y a-t-il une limite au nombre de feuilles que je peux rendre ?**  
+Il n’existe aucune limite inhérente, mais assurez-vous que votre système dispose de suffisamment de ressources pour gérer des classeurs volumineux.
 
-4. **Comment résoudre les erreurs de rendu avec Aspose.Cells ?**
-   - Vérifiez les messages d’exception pour obtenir des indices et consultez la documentation officielle ou les forums d’assistance si nécessaire.
+**Comment résoudre les erreurs de rendu avec Aspose.Cells ?**  
+Vérifiez les messages d’exception pour obtenir des indices et consultez la documentation officielle ou les forums d’assistance si nécessaire.
 
-5. **Puis-je utiliser cette méthode dans une application Web ?**
-   - Absolument ! Assurez-vous d'avoir une gestion adéquate des ressources pour éviter les fuites de mémoire.
+**Puis-je utiliser cette méthode dans une application Web ?**  
+Absolument ! Assurez-vous d'avoir une gestion adéquate des ressources pour éviter les fuites de mémoire.
 
 ## Ressources
 - [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/)

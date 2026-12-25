@@ -175,16 +175,20 @@ Artık satırları ve sütunları gruplama ve Java için Aspose.Cells kullanarak
 
 ## SSS Bölümü
 
-1. **Java için Aspose.Cells'i nasıl yüklerim?**
-   - Yukarıdaki kurulum bölümünde gösterildiği gibi bağımlılığı eklemek için Maven veya Gradle'ı kullanın.
-2. **Lisans olmadan Aspose.Cells'i kullanabilir miyim?**
-   - Evet, ancak sınırlamalarla. Tam erişim için geçici bir lisans edinin.
-3. **Gruplanmış satırlarım/sütunlarım varsayılan olarak gizli görünmüyorsa ne olur?**
-   - Sağlamak `hidden` çağrılırken parametre true olarak ayarlanır `groupRows()` veya `groupColumns()`.
-4. **Büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**
-   - Performans bölümünde ayrıntılı olarak açıklandığı gibi akışları kullanın ve kodunuzu bellek kullanımına göre optimize edin.
-5. **Sorun yaşarsam nereden destek alabilirim?**
-   - Aspose'u ziyaret edin [destek forumu](https://forum.aspose.com/c/cells/9) Topluluklarından ve uzmanlardan yardım talep ediyorlar.
+**Java için Aspose.Cells'i nasıl yüklerim?**  
+Yukarıdaki kurulum bölümünde gösterildiği gibi bağımlılığı eklemek için Maven veya Gradle'ı kullanın.
+
+**Lisans olmadan Aspose.Cells'i kullanabilir miyim?**  
+Evet, ancak sınırlamalarla. Tam erişim için geçici bir lisans edinin.
+
+**Gruplanmış satırlarım/sütunlarım varsayılan olarak gizli görünmüyorsa ne olur?**  
+Sağlamak `hidden` çağrılırken parametre true olarak ayarlanır `groupRows()` veya `groupColumns()`.
+
+**Büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**  
+Performans bölümünde ayrıntılı olarak açıklandığı gibi akışları kullanın ve kodunuzu bellek kullanımına göre optimize edin.
+
+**Sorun yaşarsam nereden destek alabilirim?**  
+Aspose'u ziyaret edin [destek forumu](https://forum.aspose.com/c/cells/9) Topluluklarından ve uzmanlardan yardım talep ediyorlar.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Cells Java Belgeleri](https://reference.aspose.com/cells/java/)

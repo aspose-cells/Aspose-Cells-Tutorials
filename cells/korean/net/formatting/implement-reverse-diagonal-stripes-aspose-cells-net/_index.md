@@ -138,16 +138,20 @@ workbook.Save("output.xlsx");
 
 ## FAQ 섹션
 
-1. **Aspose.Cells for .NET이란 무엇인가요?**
-   - Microsoft Office를 설치하지 않고도 개발자가 Excel 파일을 만들고, 수정하고, 변환하고, 렌더링할 수 있는 강력한 스프레드시트 조작 API입니다.
-2. **Aspose.Cells를 상업용 프로젝트에서 사용할 수 있나요?**
-   - 네, 적절한 라이선스를 취득한 후 상업적으로 사용할 수 있습니다.
-3. **하나의 범위에 여러 조건을 적용하려면 어떻게 해야 하나요?**
-   - 여러개 추가 `FormatCondition` 동일한 객체 `FormatConditionCollection`.
-4. **추가할 수 있는 조건부 서식의 수에 제한이 있나요?**
-   - 이러한 제한은 주로 시스템의 메모리와 성능 용량에 따라 제한됩니다.
-5. **Aspose.Cells 기능에 대한 더 많은 예는 어디에서 볼 수 있나요?**
-   - 체크 아웃 [Aspose의 문서](https://reference.aspose.com/cells/net/) 포괄적인 가이드와 예시를 확인하세요.
+**Aspose.Cells for .NET이란 무엇인가요?**  
+Microsoft Office를 설치하지 않고도 개발자가 Excel 파일을 만들고, 수정하고, 변환하고, 렌더링할 수 있는 강력한 스프레드시트 조작 API입니다.
+
+**Aspose.Cells를 상업용 프로젝트에서 사용할 수 있나요?**  
+네, 적절한 라이선스를 취득한 후 상업적으로 사용할 수 있습니다.
+
+**하나의 범위에 여러 조건을 적용하려면 어떻게 해야 하나요?**  
+여러개 추가 `FormatCondition` 동일한 객체 `FormatConditionCollection`.
+
+**추가할 수 있는 조건부 서식의 수에 제한이 있나요?**  
+이러한 제한은 주로 시스템의 메모리와 성능 용량에 따라 제한됩니다.
+
+**Aspose.Cells 기능에 대한 더 많은 예는 어디에서 볼 수 있나요?**  
+체크 아웃 [Aspose의 문서](https://reference.aspose.com/cells/net/) 포괄적인 가이드와 예시를 확인하세요.
 
 ## 자원
 

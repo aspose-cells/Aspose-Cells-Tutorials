@@ -147,20 +147,20 @@ Pronti ad approfondire? Implementate questa soluzione nel vostro prossimo proget
 
 ## Sezione FAQ
 
-1. **A cosa serve Aspose.Cells per Java?**
-   - È una libreria per la manipolazione programmatica dei file Excel, ideale per l'elaborazione e l'automazione dei dati.
+**A cosa serve Aspose.Cells per Java?**  
+È una libreria per la manipolazione programmatica dei file Excel, ideale per l'elaborazione e l'automazione dei dati.
 
-2. **Come posso gestire più connessioni esterne?**
-   - Iterare attraverso il `getDataConnections()` array per gestire ogni connessione singolarmente.
+**Come posso gestire più connessioni esterne?**  
+Iterare attraverso il `getDataConnections()` array per gestire ogni connessione singolarmente.
 
-3. **Posso accedere a connessioni di query non web?**
-   - Sì, trasformali nei loro tipi specifici, simili a `WebQueryConnection`.
+**Posso accedere a connessioni di query non web?**  
+Sì, trasformali nei loro tipi specifici, simili a `WebQueryConnection`.
 
-4. **Cosa succede se la mia cartella di lavoro non ha connessioni esterne?**
-   - Il codice restituirà un array vuoto; assicurati che il file Excel sia impostato correttamente.
+**Cosa succede se la mia cartella di lavoro non ha connessioni esterne?**  
+Il codice restituirà un array vuoto; assicurati che il file Excel sia impostato correttamente.
 
-5. **Come posso gestire in modo efficiente cartelle di lavoro di grandi dimensioni?**
-   - Ottimizza l'ambiente Java ed elabora i dati in blocchi per migliorare le prestazioni.
+**Come posso gestire in modo efficiente cartelle di lavoro di grandi dimensioni?**  
+Ottimizza l'ambiente Java ed elabora i dati in blocchi per migliorare le prestazioni.
 
 ## Risorse
 

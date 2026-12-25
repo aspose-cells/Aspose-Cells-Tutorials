@@ -168,16 +168,21 @@ Fedezd fel az Aspose.Cells további funkcióit a hivatalos dokumentáció elolva
 Próbálja ki ezeket a technikákat a projektjeiben még ma, és tapasztalja meg a általuk kínált kibővített funkciókat!
 
 ## GYIK szekció
-1. **Hogyan telepíthetem az Aspose.Cells-t Java-hoz?**
-   - Használj Mavent vagy Gradle-t, hogy függőségként szerepeltesd a projektedben, ügyelve arra, hogy a 25.3-as vagy újabb verzióval rendelkezz.
-2. **Programozottan is hozzáadhatók szövegdobozok Excel telepítése nélkül?**
-   - Igen, az Aspose.Cells belsőleg kezeli az összes műveletet, így nincs szükség Excel telepítésére a szerveren.
-3. **Van-e korlátozás arra vonatkozóan, hogy hány szövegdoboz adható hozzá?**
-   - Nincsenek inherens korlátok, de a teljesítmény változhat nagyszámú összetett alakzat esetén.
-4. **Hogyan kezelhetem hatékonyan a stílusokat több szövegdobozhoz?**
-   - Használjon stílusobjektumokat, és alkalmazza azokat több szövegdobozra az egységesség megőrzése és a redundancia csökkentése érdekében.
-5. **Melyek a memóriakezelés legjobb gyakorlatai az Aspose.Cells használatakor?**
-   - Használat után haladéktalanul selejtezze a munkafüzeteket és az erőforrásokat, és figyelje a memóriahasználatot a feldolgozás során.
+
+**Hogyan telepíthetem az Aspose.Cells-t Java-hoz?**  
+Használj Mavent vagy Gradle-t, hogy függőségként szerepeltesd a projektedben, ügyelve arra, hogy a 25.3-as vagy újabb verzióval rendelkezz.
+
+**Programozottan is hozzáadhatók szövegdobozok Excel telepítése nélkül?**  
+Igen, az Aspose.Cells belsőleg kezeli az összes műveletet, így nincs szükség Excel telepítésére a szerveren.
+
+**Van-e korlátozás arra vonatkozóan, hogy hány szövegdoboz adható hozzá?**  
+Nincsenek inherens korlátok, de a teljesítmény változhat nagyszámú összetett alakzat esetén.
+
+**Hogyan kezelhetem hatékonyan a stílusokat több szövegdobozhoz?**  
+Használjon stílusobjektumokat, és alkalmazza azokat több szövegdobozra az egységesség megőrzése és a redundancia csökkentése érdekében.
+
+**Melyek a memóriakezelés legjobb gyakorlatai az Aspose.Cells használatakor?**  
+Használat után haladéktalanul selejtezze a munkafüzeteket és az erőforrásokat, és figyelje a memóriahasználatot a feldolgozás során.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

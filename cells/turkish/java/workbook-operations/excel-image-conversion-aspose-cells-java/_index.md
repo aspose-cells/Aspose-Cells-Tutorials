@@ -114,16 +114,21 @@ Java için Aspose.Cells ile Excel çalışma sayfalarını resimlere dönüştü
 **Sonraki Adımlar:** Projenizin işlevselliğini genişletmek için birden fazla sayfanın toplu işlenmesi veya çıktı formatlarının özelleştirilmesi gibi ek özellikler uygulamayı deneyin.
 
 ## SSS Bölümü
-1. **Java için Aspose.Cells nedir?**
-   - Java uygulamalarında Excel dosyalarını yönetmenizi ve dönüştürmenizi sağlayan bir kütüphanedir.
-2. **Aspose.Cells ile büyük Excel dosyalarını nasıl işlerim?**
-   - Nesne yaşam döngülerini yöneterek ve mümkünse akış API'lerini kullanarak bellek kullanımını optimize edin.
-3. **Sayfaları görsellere dönüştürürken görsel boyutlarını özelleştirebilir miyim?**
-   - Evet, belirli boyut gereksinimleri için gerektiği şekilde işleme seçeneklerini ayarlayın veya görüntüleri sonradan işleyin.
-4. **Dönüştürme sırasında sık karşılaşılan hatalar nelerdir?**
-   - Yolların doğru olduğundan emin olun ve dosyaların okunması/yazılmasında kullanılan dizinlerde yeterli izinlerin olup olmadığını kontrol edin.
-5. **Görüntü kalitesini nasıl artırabilirim?**
-   - DPI ayarlarını artırın `ImageOrPrintOptions` ancak performans farklarını da göz önünde bulundurun.
+
+**Java için Aspose.Cells nedir?**  
+Java uygulamalarında Excel dosyalarını yönetmenizi ve dönüştürmenizi sağlayan bir kütüphanedir.
+
+**Aspose.Cells ile büyük Excel dosyalarını nasıl işlerim?**  
+Nesne yaşam döngülerini yöneterek ve mümkünse akış API'lerini kullanarak bellek kullanımını optimize edin.
+
+**Sayfaları görsellere dönüştürürken görsel boyutlarını özelleştirebilir miyim?**  
+Evet, belirli boyut gereksinimleri için gerektiği şekilde işleme seçeneklerini ayarlayın veya görüntüleri sonradan işleyin.
+
+**Dönüştürme sırasında sık karşılaşılan hatalar nelerdir?**  
+Yolların doğru olduğundan emin olun ve dosyaların okunması/yazılmasında kullanılan dizinlerde yeterli izinlerin olup olmadığını kontrol edin.
+
+**Görüntü kalitesini nasıl artırabilirim?**  
+DPI ayarlarını artırın `ImageOrPrintOptions` ancak performans farklarını da göz önünde bulundurun.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/java/)

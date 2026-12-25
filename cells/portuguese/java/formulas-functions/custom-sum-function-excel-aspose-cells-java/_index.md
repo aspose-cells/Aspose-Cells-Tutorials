@@ -112,16 +112,21 @@ Ao seguir este tutorial, você aprendeu como estender o mecanismo de cálculo us
 Para explorar ainda mais os recursos do Aspose.Cells, considere experimentar outras funções ou integrar esta solução a projetos maiores. As possibilidades são imensas!
 
 ## Seção de perguntas frequentes
-1. **Como integro mecanismos de cálculo personalizados com sistemas existentes?**
-   - Garanta a compatibilidade testando pontos de integração e adaptando fluxos de dados conforme necessário.
-2. **Posso modificar outras funções do Excel além de SOMA usando Aspose.Cells?**
-   - Sim, você pode estender o mecanismo para alterar o comportamento de qualquer função do Excel.
-3. **se meus cálculos precisarem de uma lógica mais complexa do que adicionar um valor constante?**
-   - Você pode implementar instruções condicionais e lógica adicional em seu `calculate` método.
-4. **Como lidar com erros em funções de cálculo personalizadas?**
-   - Implemente o tratamento de exceções em torno de operações críticas para gerenciar entradas inesperadas com elegância.
-5. **Esta solução é escalável para aplicativos corporativos?**
-   - Com o gerenciamento adequado de recursos, essa abordagem é altamente escalável para aplicações de larga escala.
+
+**Como integro mecanismos de cálculo personalizados com sistemas existentes?**  
+Garanta a compatibilidade testando pontos de integração e adaptando fluxos de dados conforme necessário.
+
+**Posso modificar outras funções do Excel além de SOMA usando Aspose.Cells?**  
+Sim, você pode estender o mecanismo para alterar o comportamento de qualquer função do Excel.
+
+**se meus cálculos precisarem de uma lógica mais complexa do que adicionar um valor constante?**  
+Você pode implementar instruções condicionais e lógica adicional em seu `calculate` método.
+
+**Como lidar com erros em funções de cálculo personalizadas?**  
+Implemente o tratamento de exceções em torno de operações críticas para gerenciar entradas inesperadas com elegância.
+
+**Esta solução é escalável para aplicativos corporativos?**  
+Com o gerenciamento adequado de recursos, essa abordagem é altamente escalável para aplicações de larga escala.
 
 ## Recursos
 - [Documentação Java do Aspose.Cells](https://reference.aspose.com/cells/java/)

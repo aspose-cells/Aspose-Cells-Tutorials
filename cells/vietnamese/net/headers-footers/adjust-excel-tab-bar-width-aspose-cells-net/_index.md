@@ -154,20 +154,20 @@ Chúng tôi khuyến khích bạn triển khai các giải pháp này vào dự 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Cells dành cho .NET là gì?**
-   - Một thư viện toàn diện để quản lý các tệp Excel theo chương trình, cung cấp nhiều tính năng vượt xa chức năng điều chỉnh độ rộng tab.
+**Aspose.Cells dành cho .NET là gì?**  
+Một thư viện toàn diện để quản lý các tệp Excel theo chương trình, cung cấp nhiều tính năng vượt xa chức năng điều chỉnh độ rộng tab.
 
-2. **Tôi có thể điều chỉnh độ rộng của thanh tab theo bất kỳ kích thước nào không?**
-   - Có, bạn có thể chỉ định bất kỳ giá trị pixel nào bằng cách sử dụng `SheetTabBarWidth`, mặc dù kích thước cực lớn có thể ảnh hưởng đến khả năng sử dụng.
+**Tôi có thể điều chỉnh độ rộng của thanh tab theo bất kỳ kích thước nào không?**  
+Có, bạn có thể chỉ định bất kỳ giá trị pixel nào bằng cách sử dụng `SheetTabBarWidth`, mặc dù kích thước cực lớn có thể ảnh hưởng đến khả năng sử dụng.
 
-3. **Có thể ẩn các tab cụ thể không?**
-   - Trong khi Aspose.Cells cho phép kiểm soát khả năng hiển thị cho tất cả các tab thông qua `ShowTabs`, việc ẩn từng tab đòi hỏi phải có giải pháp tùy chỉnh.
+**Có thể ẩn các tab cụ thể không?**  
+Trong khi Aspose.Cells cho phép kiểm soát khả năng hiển thị cho tất cả các tab thông qua `ShowTabs`, việc ẩn từng tab đòi hỏi phải có giải pháp tùy chỉnh.
 
-4. **Việc điều chỉnh độ rộng thanh tab ảnh hưởng đến hiệu suất như thế nào?**
-   - Quản lý độ rộng tab hợp lý có thể nâng cao trải nghiệm của người dùng mà không gây ra nhược điểm đáng kể nào về hiệu suất; tuy nhiên, hãy cân nhắc đến kích thước và độ phức tạp tổng thể của bảng tính.
+**Việc điều chỉnh độ rộng thanh tab ảnh hưởng đến hiệu suất như thế nào?**  
+Quản lý độ rộng tab hợp lý có thể nâng cao trải nghiệm của người dùng mà không gây ra nhược điểm đáng kể nào về hiệu suất; tuy nhiên, hãy cân nhắc đến kích thước và độ phức tạp tổng thể của bảng tính.
 
-5. **Aspose.Cells còn cung cấp những tính năng nào khác để thao tác trên Excel?**
-   - Các tính năng bao gồm nhập/xuất dữ liệu, định dạng ô, tạo biểu đồ và nhiều tính năng khác.
+**Aspose.Cells còn cung cấp những tính năng nào khác để thao tác trên Excel?**  
+Các tính năng bao gồm nhập/xuất dữ liệu, định dạng ô, tạo biểu đồ và nhiều tính năng khác.
 
 ## Tài nguyên
 

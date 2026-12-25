@@ -150,16 +150,21 @@ För att ta det vidare, utforska ytterligare sorteringsfunktioner som erbjuds av
 Redo att förbättra dina Excel-bearbetningsmöjligheter? Testa den här lösningen idag!
 
 ## FAQ-sektion
-1. **Hur sorterar jag efter flera kolumner i olika ordning?**
-   - Använd `addKey` metoden flera gånger med olika parametrar för att definiera varje sorteringskriterium.
-2. **Kan jag använda Aspose.Cells för Java utan licens?**
-   - Ja, men den fungerar i utvärderingsläge med begränsningar för antalet rader och celler som bearbetas.
-3. **Vilka är några vanliga fel när man konfigurerar Aspose.Cells med Maven/Gradle?**
-   - Se till att din `pom.xml` eller `build.gradle` filen har rätt version angiven för beroenden.
-4. **Hur ansöker jag om en tillfällig licens för mitt projekt?**
-   - Ladda ner den tillfälliga licensen från [Aspose webbplats](https://purchase.aspose.com/temporary-license/) och använd `setLicense` metod som visas i installationsguiden.
-5. **Är det möjligt att sortera data baserat på andra cellegenskaper?**
-   - Ja, Aspose.Cells stöder sortering efter värden, teckensnitt och till och med anpassade kriterier genom sitt mångsidiga API.
+
+**Hur sorterar jag efter flera kolumner i olika ordning?**  
+Använd `addKey` metoden flera gånger med olika parametrar för att definiera varje sorteringskriterium.
+
+**Kan jag använda Aspose.Cells för Java utan licens?**  
+Ja, men den fungerar i utvärderingsläge med begränsningar för antalet rader och celler som bearbetas.
+
+**Vilka är några vanliga fel när man konfigurerar Aspose.Cells med Maven/Gradle?**  
+Se till att din `pom.xml` eller `build.gradle` filen har rätt version angiven för beroenden.
+
+**Hur ansöker jag om en tillfällig licens för mitt projekt?**  
+Ladda ner den tillfälliga licensen från [Aspose webbplats](https://purchase.aspose.com/temporary-license/) och använd `setLicense` metod som visas i installationsguiden.
+
+**Är det möjligt att sortera data baserat på andra cellegenskaper?**  
+Ja, Aspose.Cells stöder sortering efter värden, teckensnitt och till och med anpassade kriterier genom sitt mångsidiga API.
 
 ## Resurser
 - [Aspose.Cells Java-dokumentation](https://reference.aspose.com/cells/java/)

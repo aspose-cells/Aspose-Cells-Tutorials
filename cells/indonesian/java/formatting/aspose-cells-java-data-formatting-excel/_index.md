@@ -148,16 +148,20 @@ Anda kini telah mempelajari cara menerapkan format angka dan tanggal kustom meng
 
 ## GYIK szekció
 
-1. **Apa itu Aspose.Cells untuk Java?**
-   - Pustaka untuk mengelola berkas Excel secara terprogram dalam Java.
-2. **Bagaimana cara memformat beberapa baris dengan gaya yang sama?**
-   - Ulangi setiap baris dan terapkan gaya menggunakan `applyStyle` módszer.
-3. **Bisakah saya menggunakan perpustakaan ini tanpa membeli lisensi?**
-   - Ya, Anda dapat memulai dengan uji coba gratis untuk menjelajahi fitur-fiturnya.
-4. **Apakah mungkin untuk memformat seluruh lembar sekaligus?**
-   - Meskipun tidak secara langsung didukung untuk seluruh lembar, terapkan gaya ke baris atau kolom secara efisien.
-5. **Milyen rendszerkövetelmények szükségesek az Aspose.Cells használatához?**
-   - Lingkungan Java yang kompatibel (JDK 8+) dan IDE seperti IntelliJ IDEA atau Eclipse.
+**Apa itu Aspose.Cells untuk Java?**  
+Pustaka untuk mengelola berkas Excel secara terprogram dalam Java.
+
+**Bagaimana cara memformat beberapa baris dengan gaya yang sama?**  
+Ulangi setiap baris dan terapkan gaya menggunakan `applyStyle` módszer.
+
+**Bisakah saya menggunakan perpustakaan ini tanpa membeli lisensi?**  
+Ya, Anda dapat memulai dengan uji coba gratis untuk menjelajahi fitur-fiturnya.
+
+**Apakah mungkin untuk memformat seluruh lembar sekaligus?**  
+Meskipun tidak secara langsung didukung untuk seluruh lembar, terapkan gaya ke baris atau kolom secara efisien.
+
+**Milyen rendszerkövetelmények szükségesek az Aspose.Cells használatához?**  
+Lingkungan Java yang kompatibel (JDK 8+) dan IDE seperti IntelliJ IDEA atau Eclipse.
 
 ## Erőforrás
 

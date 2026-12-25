@@ -149,16 +149,20 @@ Siap menerapkan strategi ini dalam proyek Anda? Mulailah hari ini!
 
 ## GYIK szekció
 
-1. **Untuk apa Aspose.Cells for Java digunakan?**
-   - Ini adalah pustaka yang hebat untuk mengelola berkas Excel secara terprogram, sempurna untuk mengotomatisasi tugas dan berintegrasi dengan aplikasi lain.
-2. **Bagaimana cara mengelola memori saat menggunakan Aspose.Cells?**
-   - Selalu menelepon `dispose()` metode setelah menyelesaikan operasi buku kerja untuk mengosongkan sumber daya.
-3. **Használhatom az Aspose.Cells-t licenc vásárlása nélkül?**
-   - Igen, elkezdheted egy [ingyenes próba](https://releases.aspose.com/cells/java/) értékelési célokra.
-4. **Apa saja masalah umum saat menggunakan Aspose.Cells?**
-   - Tantangan umum meliputi manajemen memori dan kebocoran sumber daya, yang dapat diatasi dengan pembuangan instans buku kerja yang tepat.
-5. **Bagaimana cara mengintegrasikan Aspose.Cells dengan aplikasi Java lainnya?**
-   - Gunakan Maven atau Gradle untuk menambahkan dependensi dan ikuti langkah-langkah inisialisasi yang diuraikan dalam panduan ini.
+**Untuk apa Aspose.Cells for Java digunakan?**  
+Ini adalah pustaka yang hebat untuk mengelola berkas Excel secara terprogram, sempurna untuk mengotomatisasi tugas dan berintegrasi dengan aplikasi lain.
+
+**Bagaimana cara mengelola memori saat menggunakan Aspose.Cells?**  
+Selalu menelepon `dispose()` metode setelah menyelesaikan operasi buku kerja untuk mengosongkan sumber daya.
+
+**Használhatom az Aspose.Cells-t licenc vásárlása nélkül?**  
+Igen, elkezdheted egy [ingyenes próba](https://releases.aspose.com/cells/java/) értékelési célokra.
+
+**Apa saja masalah umum saat menggunakan Aspose.Cells?**  
+Tantangan umum meliputi manajemen memori dan kebocoran sumber daya, yang dapat diatasi dengan pembuangan instans buku kerja yang tepat.
+
+**Bagaimana cara mengintegrasikan Aspose.Cells dengan aplikasi Java lainnya?**  
+Gunakan Maven atau Gradle untuk menambahkan dependensi dan ikuti langkah-langkah inisialisasi yang diuraikan dalam panduan ini.
 
 ## Erőforrás
 

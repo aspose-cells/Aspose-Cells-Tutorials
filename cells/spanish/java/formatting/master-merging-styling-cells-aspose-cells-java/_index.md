@@ -144,16 +144,21 @@ En esta guía, explicamos cómo combinar y aplicar estilos a celdas eficazmente 
 **Próximos pasos:** Explore funcionalidades adicionales como manipulación de gráficos, formato condicional y validación de datos con Aspose.Cells para mejorar sus capacidades de procesamiento de Excel.
 
 ## Sección de preguntas frecuentes
-1. **¿Puedo fusionar celdas en varias hojas de cálculo?**
-   - Sí, pero es necesario manejar cada hoja de trabajo por separado dentro del mismo libro.
-2. **¿El ajuste de texto está disponible para todos los tipos de celdas?**
-   - El ajuste de texto está diseñado principalmente para celdas basadas en texto y puede no afectar a las celdas de fórmula o imagen.
-3. **¿Cómo afecta el ajuste automático al rendimiento con conjuntos de datos grandes?**
-   - Si bien el ajuste automático mejora la legibilidad, puede aumentar el tiempo de procesamiento de datos extensos; optimice su uso de manera selectiva.
-4. **¿Puedo deshacer una operación de fusión en el código?**
-   - Sí, puedes separar celdas usando `range.unMerge()` Si es necesario.
-5. **¿Cuáles son algunos problemas comunes con el estilo de celdas fusionadas?**
-   - Asegúrese de que los estilos se apliquen después de la fusión para evitar desalineaciones o formatos incorrectos.
+
+**¿Puedo fusionar celdas en varias hojas de cálculo?**  
+Sí, pero es necesario manejar cada hoja de trabajo por separado dentro del mismo libro.
+
+**¿El ajuste de texto está disponible para todos los tipos de celdas?**  
+El ajuste de texto está diseñado principalmente para celdas basadas en texto y puede no afectar a las celdas de fórmula o imagen.
+
+**¿Cómo afecta el ajuste automático al rendimiento con conjuntos de datos grandes?**  
+Si bien el ajuste automático mejora la legibilidad, puede aumentar el tiempo de procesamiento de datos extensos; optimice su uso de manera selectiva.
+
+**¿Puedo deshacer una operación de fusión en el código?**  
+Sí, puedes separar celdas usando `range.unMerge()` Si es necesario.
+
+**¿Cuáles son algunos problemas comunes con el estilo de celdas fusionadas?**  
+Asegúrese de que los estilos se apliquen después de la fusión para evitar desalineaciones o formatos incorrectos.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/cells/java/)

@@ -154,20 +154,20 @@ Esta guía ha demostrado cómo recuperar datos de conexión SQL mediante Aspose.
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo puedo manejar archivos grandes de Excel de manera eficiente?**
-   - Utilice las opciones de transmisión proporcionadas por Aspose.Cells para procesar grandes conjuntos de datos de forma incremental.
+**¿Cómo puedo manejar archivos grandes de Excel de manera eficiente?**  
+Utilice las opciones de transmisión proporcionadas por Aspose.Cells para procesar grandes conjuntos de datos de forma incremental.
 
-2. **¿Puedo utilizar Aspose.Cells para aplicaciones multiplataforma?**
-   - Sí, siempre que la plataforma admita entornos de ejecución .NET como .NET Core o Mono.
+**¿Puedo utilizar Aspose.Cells para aplicaciones multiplataforma?**  
+Sí, siempre que la plataforma admita entornos de ejecución .NET como .NET Core o Mono.
 
-3. **¿Cuáles son algunos problemas comunes con la recuperación de conexión SQL?**
-   - Asegúrese de que todas las conexiones en Excel estén correctamente definidas y sean compatibles con la configuración de su base de datos.
+**¿Cuáles son algunos problemas comunes con la recuperación de conexión SQL?**  
+Asegúrese de que todas las conexiones en Excel estén correctamente definidas y sean compatibles con la configuración de su base de datos.
 
-4. **¿Cómo puedo solucionar errores relacionados con la licencia?**
-   - Verifique que la ruta del archivo de licencia sea correcta y accesible durante el tiempo de ejecución.
+**¿Cómo puedo solucionar errores relacionados con la licencia?**  
+Verifique que la ruta del archivo de licencia sea correcta y accesible durante el tiempo de ejecución.
 
-5. **¿Es posible actualizar conexiones de datos existentes mediante programación?**
-   - Sí, puede modificar los detalles de conexión utilizando los métodos de API de Aspose.Cells.
+**¿Es posible actualizar conexiones de datos existentes mediante programación?**  
+Sí, puede modificar los detalles de conexión utilizando los métodos de API de Aspose.Cells.
 
 ## Recursos
 - **Documentación**: [Documentación de Aspose.Cells para .NET](https://reference.aspose.com/cells/net/)

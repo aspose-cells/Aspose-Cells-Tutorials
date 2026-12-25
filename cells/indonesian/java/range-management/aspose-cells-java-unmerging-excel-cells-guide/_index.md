@@ -121,20 +121,21 @@ Anda kini telah menguasai dasar-dasar pemisahan sel Excel menggunakan Aspose.Cel
 Siap untuk meningkatkan keterampilan manajemen spreadsheet Anda ke tingkat berikutnya? Cobalah menerapkan teknik-teknik ini dalam proyek Anda hari ini!
 
 ## GYIK szekció
-1. **Dapatkah saya menggunakan Aspose.Cells untuk Java dalam aplikasi komersial?**
-   Ya, lisensi diperlukan untuk penggunaan komersial. Anda dapat memulai dengan uji coba gratis atau memperoleh lisensi sementara.
 
-2. **Apa saja masalah umum saat menggunakan Aspose.Cells Java?**
-   Masalah yang umum terjadi meliputi jalur berkas yang salah dan kebocoran memori. Pastikan jalur sudah benar dan lepaskan objek yang tidak digunakan untuk mengelola sumber daya secara efisien.
+**Dapatkah saya menggunakan Aspose.Cells untuk Java dalam aplikasi komersial?**  
+Ya, lisensi diperlukan untuk penggunaan komersial. Anda dapat memulai dengan uji coba gratis atau memperoleh lisensi sementara.
 
-3. **Bagaimana cara menangani format Excel yang berbeda seperti .xlsx atau .csv dengan Aspose.Cells?**
-   Aspose.Cells mendukung berbagai format, termasuk `.xls`, `.xlsx`, és `.csv`Gunakan yang sesuai `Workbook` konstruktor untuk setiap format.
+**Apa saja masalah umum saat menggunakan Aspose.Cells Java?**  
+Masalah yang umum terjadi meliputi jalur berkas yang salah dan kebocoran memori. Pastikan jalur sudah benar dan lepaskan objek yang tidak digunakan untuk mengelola sumber daya secara efisien.
 
-4. **Bisakah Aspose.Cells Java digunakan dalam aplikasi web?**
-   Tentu saja! Ia terintegrasi dengan baik ke dalam lingkungan Java sisi server seperti Spring Boot atau Jakarta EE.
+**Bagaimana cara menangani format Excel yang berbeda seperti .xlsx atau .csv dengan Aspose.Cells?**  
+Aspose.Cells mendukung berbagai format, termasuk `.xls`, `.xlsx`, és `.csv`Gunakan yang sesuai `Workbook` konstruktor untuk setiap format.
 
-5. **Bagaimana jika saya menemukan bug saat menggunakan Aspose.Cells?**
-   Laporkan melalui [Aspose támogatás](https://forum.aspose.com/c/cells/9) untuk bantuan dan pembaruan perbaikan.
+**Bisakah Aspose.Cells Java digunakan dalam aplikasi web?**  
+Tentu saja! Ia terintegrasi dengan baik ke dalam lingkungan Java sisi server seperti Spring Boot atau Jakarta EE.
+
+**Bagaimana jika saya menemukan bug saat menggunakan Aspose.Cells?**  
+Laporkan melalui [Aspose támogatás](https://forum.aspose.com/c/cells/9) untuk bantuan dan pembaruan perbaikan.
 
 ## Erőforrás
 - **Dokumentáció**:Jelajahi yang komprehensif [Dokumentasi Java Aspose.Cells](https://reference.aspose.com/cells/java/)

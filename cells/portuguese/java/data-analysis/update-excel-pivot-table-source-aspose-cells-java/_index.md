@@ -174,16 +174,21 @@ Alterar os dados de origem da tabela dinâmica com o Aspose.Cells pode ser usado
 Neste guia, você aprendeu como alterar os dados de origem de uma tabela dinâmica usando **Aspose.Cells para Java**Essa abordagem garante que todas as configurações permaneçam intactas durante a atualização do conjunto de dados subjacente. Para uma exploração mais aprofundada, considere experimentar outros recursos oferecidos pelo Aspose.Cells para aproveitar ao máximo seus recursos em seus projetos.
 
 ## Seção de perguntas frequentes
-1. **O que é Aspose.Cells?**
-   - Aspose.Cells para Java é uma biblioteca para gerenciar arquivos do Excel programaticamente, sem precisar instalar o Microsoft Office.
-2. **Posso atualizar várias tabelas dinâmicas de uma só vez?**
-   - Sim, itere nas planilhas e aplique as alterações em cada tabela dinâmica conforme necessário.
-3. **Como lidar com exceções ao salvar o arquivo?**
-   - Use blocos try-catch para gerenciar quaisquer exceções relacionadas a E/S ou formato durante a operação de salvamento.
-4. **O que são intervalos nomeados no Excel?**
-   - Intervalos nomeados permitem que você defina um rótulo para uma célula ou intervalo de células específico, tornando suas fórmulas e funções mais legíveis.
-5. **O Aspose.Cells é gratuito?**
-   - Embora haja um teste gratuito disponível, para usar todos os recursos é necessário comprar uma licença.
+
+**O que é Aspose.Cells?**  
+Aspose.Cells para Java é uma biblioteca para gerenciar arquivos do Excel programaticamente, sem precisar instalar o Microsoft Office.
+
+**Posso atualizar várias tabelas dinâmicas de uma só vez?**  
+Sim, itere nas planilhas e aplique as alterações em cada tabela dinâmica conforme necessário.
+
+**Como lidar com exceções ao salvar o arquivo?**  
+Use blocos try-catch para gerenciar quaisquer exceções relacionadas a E/S ou formato durante a operação de salvamento.
+
+**O que são intervalos nomeados no Excel?**  
+Intervalos nomeados permitem que você defina um rótulo para uma célula ou intervalo de células específico, tornando suas fórmulas e funções mais legíveis.
+
+**O Aspose.Cells é gratuito?**  
+Embora haja um teste gratuito disponível, para usar todos os recursos é necessário comprar uma licença.
 
 ## Recursos
 - [Documentação do Aspose.Cells](https://reference.aspose.com/cells/java/)

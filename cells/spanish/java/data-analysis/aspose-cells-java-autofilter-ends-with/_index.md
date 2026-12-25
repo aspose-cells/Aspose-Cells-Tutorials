@@ -132,16 +132,20 @@ Ahora sabe cómo implementar un autofiltro "Termina con" en Excel con Aspose.Cel
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo puedo empezar a utilizar Aspose.Cells para Java?** 
-   Agregue la dependencia de la biblioteca usando Maven o Gradle, luego obtenga una licencia de Aspose.
-2. **¿Puedo aplicar varios filtros a la vez?**
-   Sí, puede encadenar diferentes criterios de filtro para refinar aún más su conjunto de datos.
-3. **¿Qué pasa si mis datos no se filtran como se espera?**
-   Asegúrese de que su rango esté configurado correctamente y que el texto coincida exactamente con distinción entre mayúsculas y minúsculas.
-4. **¿Es Aspose.Cells adecuado para aplicaciones a gran escala?**
-   ¡Por supuesto! Está diseñado para ser robusto, lo que lo hace ideal para soluciones empresariales.
-5. **¿Dónde puedo encontrar más ejemplos del uso de autofiltros?**
-   Explore la documentación oficial y los foros de la comunidad para obtener casos de uso avanzados y ejemplos de código.
+**¿Cómo puedo empezar a utilizar Aspose.Cells para Java?**  
+Agregue la dependencia de la biblioteca usando Maven o Gradle, luego obtenga una licencia de Aspose.
+
+**¿Puedo aplicar varios filtros a la vez?**  
+Sí, puede encadenar diferentes criterios de filtro para refinar aún más su conjunto de datos.
+
+**¿Qué pasa si mis datos no se filtran como se espera?**  
+Asegúrese de que su rango esté configurado correctamente y que el texto coincida exactamente con distinción entre mayúsculas y minúsculas.
+
+**¿Es Aspose.Cells adecuado para aplicaciones a gran escala?**  
+¡Por supuesto! Está diseñado para ser robusto, lo que lo hace ideal para soluciones empresariales.
+
+**¿Dónde puedo encontrar más ejemplos del uso de autofiltros?**  
+Explore la documentación oficial y los foros de la comunidad para obtener casos de uso avanzados y ejemplos de código.
 
 ## Recursos
 - [Documentación de Aspose.Cells](https://reference.aspose.com/cells/java/)

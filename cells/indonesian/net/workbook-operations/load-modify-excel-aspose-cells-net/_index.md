@@ -139,20 +139,20 @@ Az Aspose.Cells for .NET elsajátítása új lehetőségeket nyit meg az Excel f
 
 ## GYIK szekció
 
-1. **Hogyan kezelhetek nagy Excel fájlokat az Aspose.Cells segítségével?**
-   - Használjon memóriahatékony módszereket, például a streamekkel való munkát és az objektumok gyors megsemmisítését.
+**Hogyan kezelhetek nagy Excel fájlokat az Aspose.Cells segítségével?**  
+Használjon memóriahatékony módszereket, például a streamekkel való munkát és az objektumok gyors megsemmisítését.
 
-2. **Átalakíthatok Excel fájlokat PDF-en kívül más formátumba is?**
-   - Igen, az Aspose.Cells különféle formátumokat támogat, például XLSX, CSV, HTML stb.
+**Átalakíthatok Excel fájlokat PDF-en kívül más formátumba is?**  
+Igen, az Aspose.Cells különféle formátumokat támogat, például XLSX, CSV, HTML stb.
 
-3. **Mi van, ha a pivot táblázatomban újra kell számolni a képleteket?**
-   - Mindenképpen hívd fel `pt.CalculateData()` az adatok frissítése után a pontos eredmények érdekében.
+**Mi van, ha a pivot táblázatomban újra kell számolni a képleteket?**  
+Mindenképpen hívd fel `pt.CalculateData()` az adatok frissítése után a pontos eredmények érdekében.
 
-4. **Van mód az Excel fájlok frissítésének ütemezés szerinti automatizálására?**
-   - Igen, integráld a kódodat kötegelt szkriptekbe, vagy használj feladatütemezőket.
+**Van mód az Excel fájlok frissítésének ütemezés szerinti automatizálására?**  
+Igen, integráld a kódodat kötegelt szkriptekbe, vagy használj feladatütemezőket.
 
-5. **Módosíthatok egyszerre több cellát az Aspose.Cells segítségével?**
-   - Feltétlenül! Használj cellatartományokat, és alkalmazd a módosításokat tömegesen a hatékonyság érdekében.
+**Módosíthatok egyszerre több cellát az Aspose.Cells segítségével?**  
+Feltétlenül! Használj cellatartományokat, és alkalmazd a módosításokat tömegesen a hatékonyság érdekében.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose Cells dokumentáció](https://reference.aspose.com/cells/net/)

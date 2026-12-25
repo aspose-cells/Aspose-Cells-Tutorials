@@ -145,16 +145,21 @@ Je hebt nu geleerd hoe je ODS-bestanden kunt versleutelen en ontsleutelen met As
 **Volgende stappen**: Experimenteer met verschillende configuraties en integreer deze functies in uw projecten.
 
 ## FAQ-sectie
-1. **Kan ik dit gebruiken met Excel-bestanden?**
-   - Ja, Aspose.Cells ondersteunt zowel ODS- als Excel-formaten.
-2. **Wat als het wachtwoord verloren gaat tijdens het ontsleutelen?**
-   - Zonder het juiste wachtwoord kunt u het bestand niet ontsleutelen. Bewaar wachtwoorden altijd veilig.
-3. **Welke invloed heeft encryptie op de bestandsgrootte?**
-   - Versleuteling kan de bestandsgrootte enigszins vergroten vanwege toegevoegde beveiligingslagen.
-4. **Is Aspose.Cells gratis?**
-   - Er is een proefversie beschikbaar, maar voor alle functies kunt u overwegen een licentie aan te schaffen.
-5. **Wat zijn de systeemvereisten?**
-   - Zorg ervoor dat u Java en een IDE gebruikt die compatibel zijn met de behoeften van uw project.
+
+**Kan ik dit gebruiken met Excel-bestanden?**  
+Ja, Aspose.Cells ondersteunt zowel ODS- als Excel-formaten.
+
+**Wat als het wachtwoord verloren gaat tijdens het ontsleutelen?**  
+Zonder het juiste wachtwoord kunt u het bestand niet ontsleutelen. Bewaar wachtwoorden altijd veilig.
+
+**Welke invloed heeft encryptie op de bestandsgrootte?**  
+Versleuteling kan de bestandsgrootte enigszins vergroten vanwege toegevoegde beveiligingslagen.
+
+**Is Aspose.Cells gratis?**  
+Er is een proefversie beschikbaar, maar voor alle functies kunt u overwegen een licentie aan te schaffen.
+
+**Wat zijn de systeemvereisten?**  
+Zorg ervoor dat u Java en een IDE gebruikt die compatibel zijn met de behoeften van uw project.
 
 ## Bronnen
 - **Documentatie**: [Aspose.Cells-documentatie](https://reference.aspose.com/cells/java/)

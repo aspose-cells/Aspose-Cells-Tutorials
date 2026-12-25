@@ -155,16 +155,21 @@ Tutorial ini menunjukkan cara menggunakan Aspose.Cells untuk Java guna memformat
 - Jelajahi fitur Aspose.Cells tambahan untuk menyesuaikan keluaran lebih lanjut.
 
 ## GYIK szekció
-1. **Apa itu Aspose.Cells untuk Java?** 
-   Sebuah pustaka yang memungkinkan pengembang untuk mengelola dan mengonversi berkas Excel dalam aplikasi Java.
-2. **Bagaimana cara menambahkan lebih banyak gaya ke sel saya?**
-   Használd a `Style` kelas untuk menyesuaikan opsi pemformatan seperti ukuran font, warna latar belakang, batas, dll.
-3. **Bisakah saya menerapkan ID CSS yang berbeda untuk setiap tabel dalam buku kerja?**
-   Ya, tetapkan ID CSS unik menggunakan `setTableCssId` untuk lembar atau tabel individual sesuai kebutuhan.
-4. **Bagaimana jika proyek Java saya tidak menggunakan Maven atau Gradle?**
-   Unduh file JAR langsung dari Aspose [letöltési oldal](https://releases.aspose.com/cells/java/) dan memasukkannya ke dalam jalur pembangunan proyek Anda.
-5. **Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**
-   Optimalkan dengan menggunakan aliran, memproses data dalam potongan, atau memanfaatkan pemrosesan paralel jika memungkinkan.
+
+**Apa itu Aspose.Cells untuk Java?**  
+Sebuah pustaka yang memungkinkan pengembang untuk mengelola dan mengonversi berkas Excel dalam aplikasi Java.
+
+**Bagaimana cara menambahkan lebih banyak gaya ke sel saya?**  
+Használd a `Style` kelas untuk menyesuaikan opsi pemformatan seperti ukuran font, warna latar belakang, batas, dll.
+
+**Bisakah saya menerapkan ID CSS yang berbeda untuk setiap tabel dalam buku kerja?**  
+Ya, tetapkan ID CSS unik menggunakan `setTableCssId` untuk lembar atau tabel individual sesuai kebutuhan.
+
+**Bagaimana jika proyek Java saya tidak menggunakan Maven atau Gradle?**  
+Unduh file JAR langsung dari Aspose [letöltési oldal](https://releases.aspose.com/cells/java/) dan memasukkannya ke dalam jalur pembangunan proyek Anda.
+
+**Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**  
+Optimalkan dengan menggunakan aliran, memproses data dalam potongan, atau memanfaatkan pemrosesan paralel jika memungkinkan.
 
 ## Erőforrás
 - **Dokumentáció:** [Referensi Java Aspose.Cells](https://reference.aspose.com/cells/java/)

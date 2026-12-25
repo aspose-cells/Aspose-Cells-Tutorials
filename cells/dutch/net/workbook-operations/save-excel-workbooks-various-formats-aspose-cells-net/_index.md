@@ -158,16 +158,22 @@ Deze tutorial heeft je laten zien hoe je Aspose.Cells voor .NET kunt gebruiken o
 - Ontdek andere bestandsbewerkingen die beschikbaar zijn in Aspose.Cells voor .NET.
 **Oproep tot actie:** Probeer deze oplossingen in uw volgende project te implementeren om de gegevensverwerkingsprocessen te stroomlijnen!
 ## FAQ-sectie
-1. **In welke formaten kan ik Excel-werkmappen opslaan met Aspose.Cells?**
-   - XLS, XLSX, XLSB, ODS, PDF, HTML en SpreadsheetML.
-2. **Zijn er kosten verbonden aan het gebruik van Aspose.Cells voor .NET?**
-   - Ja, er is een gratis proefperiode beschikbaar, maar voor uitgebreid gebruik moet u mogelijk een licentie aanschaffen.
-3. **Kan ik werkmappen met complexe formules in deze formaten opslaan?**
-   - De meeste formaten behouden formules. Sommige, zoals PDF, ondersteunen echter geen interactieve elementen.
-4. **Hoe kan ik grote Excel-bestanden efficiënt beheren?**
-   - Optimaliseer uw code met Aspose.Cells-functies die zijn ontworpen voor prestatieverbetering.
-5. **Wat moet ik doen als mijn opgeslagen bestand niet correct wordt weergegeven in een ander formaat?**
-   - Controleer of alle gegevens compatibel zijn met het doelformaat en pas de instellingen indien nodig aan.
+
+**In welke formaten kan ik Excel-werkmappen opslaan met Aspose.Cells?**  
+XLS, XLSX, XLSB, ODS, PDF, HTML en SpreadsheetML.
+
+**Zijn er kosten verbonden aan het gebruik van Aspose.Cells voor .NET?**  
+Ja, er is een gratis proefperiode beschikbaar, maar voor uitgebreid gebruik moet u mogelijk een licentie aanschaffen.
+
+**Kan ik werkmappen met complexe formules in deze formaten opslaan?**  
+De meeste formaten behouden formules. Sommige, zoals PDF, ondersteunen echter geen interactieve elementen.
+
+**Hoe kan ik grote Excel-bestanden efficiënt beheren?**  
+Optimaliseer uw code met Aspose.Cells-functies die zijn ontworpen voor prestatieverbetering.
+
+**Wat moet ik doen als mijn opgeslagen bestand niet correct wordt weergegeven in een ander formaat?**  
+Controleer of alle gegevens compatibel zijn met het doelformaat en pas de instellingen indien nodig aan.
+
 ## Bronnen
 - **Documentatie:** [Aspose.Cells .NET-documentatie](https://reference.aspose.com/cells/net/)
 - **Downloaden:** [Aspose.Cells-releases](https://releases.aspose.com/cells/net/)

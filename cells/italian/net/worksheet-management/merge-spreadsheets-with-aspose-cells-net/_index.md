@@ -138,20 +138,20 @@ Pronti a migliorare ulteriormente le vostre competenze di automazione? Provate a
 
 ## Sezione FAQ
 
-1. **Come posso gestire set di dati di grandi dimensioni quando unisco i fogli di lavoro?**
-   - Utilizzare calcoli di intervallo efficienti e prendere in considerazione l'elaborazione asincrona per una gestione efficace di grandi set di dati.
+**Come posso gestire set di dati di grandi dimensioni quando unisco i fogli di lavoro?**  
+Utilizzare calcoli di intervallo efficienti e prendere in considerazione l'elaborazione asincrona per una gestione efficace di grandi set di dati.
 
-2. **Posso unire intervalli specifici di ciascun foglio di lavoro anziché dell'intero foglio?**
-   - Sì, modifica la logica di selezione sourceRange per selezionare intervalli di celle specifici.
+**Posso unire intervalli specifici di ciascun foglio di lavoro anziché dell'intero foglio?**  
+Sì, modifica la logica di selezione sourceRange per selezionare intervalli di celle specifici.
 
-3. **Quali sono i problemi più comuni quando si utilizza Aspose.Cells per unire i fogli di lavoro?**
-   - I problemi più comuni includono errori nel percorso dei file e mancate corrispondenze di intervallo; ricontrollare i percorsi e i calcoli.
+**Quali sono i problemi più comuni quando si utilizza Aspose.Cells per unire i fogli di lavoro?**  
+I problemi più comuni includono errori nel percorso dei file e mancate corrispondenze di intervallo; ricontrollare i percorsi e i calcoli.
 
-4. **C'è un limite al numero di fogli di lavoro che posso unire?**
-   - Il limite pratico dipende dalla disponibilità di memoria e dalle prestazioni del sistema, ma Aspose.Cells gestisce numeri di grandi dimensioni in modo efficiente.
+**C'è un limite al numero di fogli di lavoro che posso unire?**  
+Il limite pratico dipende dalla disponibilità di memoria e dalle prestazioni del sistema, ma Aspose.Cells gestisce numeri di grandi dimensioni in modo efficiente.
 
-5. **Posso automatizzare questo processo per più file Excel in una directory?**
-   - Sì, esegui un ciclo su ogni file nella tua directory e applica la stessa logica di unione per automatizzare l'elaborazione.
+**Posso automatizzare questo processo per più file Excel in una directory?**  
+Sì, esegui un ciclo su ogni file nella tua directory e applica la stessa logica di unione per automatizzare l'elaborazione.
 
 ## Risorse
 - [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/net/)

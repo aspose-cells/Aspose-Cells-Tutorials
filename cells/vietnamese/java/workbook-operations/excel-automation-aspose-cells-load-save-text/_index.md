@@ -218,20 +218,20 @@ Bằng cách thành thạo Aspose.Cells for Java, bạn đã mở khóa các kh�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào tôi có thể xử lý các tệp Excel lớn một cách hiệu quả?**
-   - Sử dụng các kỹ thuật quản lý bộ nhớ Java và cân nhắc chia nhỏ các tác vụ nếu cần.
+**Làm thế nào tôi có thể xử lý các tệp Excel lớn một cách hiệu quả?**  
+Sử dụng các kỹ thuật quản lý bộ nhớ Java và cân nhắc chia nhỏ các tác vụ nếu cần.
 
-2. **Aspose.Cells có thể xử lý các công thức phức tạp trong quá trình chuyển đổi sang PDF không?**
-   - Có, nó sẽ giữ nguyên công thức tính toán trong tệp PDF kết quả.
+**Aspose.Cells có thể xử lý các công thức phức tạp trong quá trình chuyển đổi sang PDF không?**  
+Có, nó sẽ giữ nguyên công thức tính toán trong tệp PDF kết quả.
 
-3. **Một số vấn đề thường gặp khi thay thế văn bản ở phần đầu trang/chân trang là gì?**
-   - Đảm bảo rằng các dấu phân cách trong thẻ và phần thay thế không xung đột với nội dung thực tế.
+**Một số vấn đề thường gặp khi thay thế văn bản ở phần đầu trang/chân trang là gì?**  
+Đảm bảo rằng các dấu phân cách trong thẻ và phần thay thế không xung đột với nội dung thực tế.
 
-4. **Có cách nào để tự động tạo tệp Excel từ đầu bằng Aspose.Cells không?**
-   - Hoàn toàn có thể, bạn có thể lập trình để tạo các bảng tính mới và nhập dữ liệu vào đó.
+**Có cách nào để tự động tạo tệp Excel từ đầu bằng Aspose.Cells không?**  
+Hoàn toàn có thể, bạn có thể lập trình để tạo các bảng tính mới và nhập dữ liệu vào đó.
 
-5. **Làm thế nào để khắc phục lỗi trong quá trình chuyển đổi PDF?**
-   - Kiểm tra xem có bất kỳ sự khác biệt nào trong đường dẫn tệp hoặc quyền hay không và đảm bảo tất cả các phụ thuộc được cấu hình chính xác.
+**Làm thế nào để khắc phục lỗi trong quá trình chuyển đổi PDF?**  
+Kiểm tra xem có bất kỳ sự khác biệt nào trong đường dẫn tệp hoặc quyền hay không và đảm bảo tất cả các phụ thuộc được cấu hình chính xác.
 
 ## Tài nguyên
 

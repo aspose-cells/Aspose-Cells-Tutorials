@@ -137,16 +137,21 @@ Hãy cân nhắc khám phá các tính năng khác như thao tác biểu đồ h
 **Kêu gọi hành động:** Hãy thử triển khai giải pháp này vào dự án tiếp theo của bạn và xem nó cải thiện quy trình làm việc của bạn như thế nào!
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Cells là gì?**
-   - Một thư viện Java mạnh mẽ để quản lý các tệp Excel, cung cấp các tính năng như đọc, viết và sửa đổi bảng tính.
-2. **Tôi có thể sử dụng Aspose.Cells với các định dạng tệp khác ngoài XLSB không?**
-   - Có, nó hỗ trợ nhiều định dạng Excel bao gồm XLSX, CSV, v.v.
-3. **Sự khác biệt giữa SaveFormat.AUTO và các định dạng lưu khác là gì?**
-   - SaveFormat.AUTO tự động xác định định dạng tốt nhất để sử dụng khi lưu sổ làm việc dựa trên loại tệp gốc.
-4. **Làm thế nào để xử lý các tập dữ liệu lớn trong Aspose.Cells?**
-   - Chia nhỏ tập dữ liệu thành các phần nhỏ hơn hoặc tối ưu hóa cài đặt bộ nhớ Java để có hiệu suất tốt hơn.
-5. **Có mất phí gì khi sử dụng Aspose.Cells không?**
-   - Mặc dù có bản dùng thử miễn phí, nhưng để tiếp tục sử dụng, bạn cần phải mua giấy phép hoặc xin giấy phép tạm thời để đánh giá.
+
+**Aspose.Cells là gì?**  
+Một thư viện Java mạnh mẽ để quản lý các tệp Excel, cung cấp các tính năng như đọc, viết và sửa đổi bảng tính.
+
+**Tôi có thể sử dụng Aspose.Cells với các định dạng tệp khác ngoài XLSB không?**  
+Có, nó hỗ trợ nhiều định dạng Excel bao gồm XLSX, CSV, v.v.
+
+**Sự khác biệt giữa SaveFormat.AUTO và các định dạng lưu khác là gì?**  
+SaveFormat.AUTO tự động xác định định dạng tốt nhất để sử dụng khi lưu sổ làm việc dựa trên loại tệp gốc.
+
+**Làm thế nào để xử lý các tập dữ liệu lớn trong Aspose.Cells?**  
+Chia nhỏ tập dữ liệu thành các phần nhỏ hơn hoặc tối ưu hóa cài đặt bộ nhớ Java để có hiệu suất tốt hơn.
+
+**Có mất phí gì khi sử dụng Aspose.Cells không?**  
+Mặc dù có bản dùng thử miễn phí, nhưng để tiếp tục sử dụng, bạn cần phải mua giấy phép hoặc xin giấy phép tạm thời để đánh giá.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/java/)

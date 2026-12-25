@@ -148,16 +148,21 @@ Du har nu lärt dig hur du automatiserar skapande och konvertering av Excel-arbe
 Utforska avancerade funktioner som cellformatering eller datatypshantering i Aspose.Cells för att ytterligare berika dina projekt.
 
 ## FAQ-sektion
-1. **Hur hanterar jag undantag i Aspose.Cells?**
-   - Använd try-catch-block runt operationer som kan utlösa `CellsException`, såsom att spara filer.
-2. **Kan jag avbryta någon uppgift i Aspose.Cells?**
-   - Ja, med hjälp av InterruptMonitor-funktionen kan man hantera långvariga uppgifter effektivt.
-3. **Vilka är vanliga problem vid konvertering till PDF-filer?**
-   - Problem kan inkludera felaktiga sökvägar eller otillräckliga behörigheter för filskrivning.
-4. **Hur kan jag förbättra konverteringsprestanda?**
-   - Optimera arbetsboksdatastrukturer och använd effektiva trådningsprocesser.
-5. **Är Aspose.Cells kompatibelt med alla .NET-miljöer?**
-   - Ja, men se till att din miljö har stöd för nödvändiga bibliotek och beroenden.
+
+**Hur hanterar jag undantag i Aspose.Cells?**  
+Använd try-catch-block runt operationer som kan utlösa `CellsException`, såsom att spara filer.
+
+**Kan jag avbryta någon uppgift i Aspose.Cells?**  
+Ja, med hjälp av InterruptMonitor-funktionen kan man hantera långvariga uppgifter effektivt.
+
+**Vilka är vanliga problem vid konvertering till PDF-filer?**  
+Problem kan inkludera felaktiga sökvägar eller otillräckliga behörigheter för filskrivning.
+
+**Hur kan jag förbättra konverteringsprestanda?**  
+Optimera arbetsboksdatastrukturer och använd effektiva trådningsprocesser.
+
+**Är Aspose.Cells kompatibelt med alla .NET-miljöer?**  
+Ja, men se till att din miljö har stöd för nödvändiga bibliotek och beroenden.
 
 ## Resurser
 - [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/)

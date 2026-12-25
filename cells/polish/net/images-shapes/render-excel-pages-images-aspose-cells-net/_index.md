@@ -139,20 +139,21 @@ Nauczyłeś się, jak wykorzystać Aspose.Cells dla .NET do konwersji arkuszy Ex
 Gotowy do rozpoczęcia? Wdróż te kroki i zobacz, jak mogą usprawnić zadania prezentacji danych!
 
 ## Sekcja FAQ
-1. **Do czego służy Aspose.Cells for .NET?**
-   - To potężna biblioteka do programowego zarządzania plikami Excela, umożliwiająca wykonywanie złożonych operacji, takich jak renderowanie arkuszy jako obrazów.
 
-2. **Jak uzyskać tymczasową licencję na Aspose.Cells?**
-   - Możesz poprosić o [licencja tymczasowa](https://purchase.aspose.com/temporary-license/) aby odblokować pełne funkcje na potrzeby wersji próbnej.
+**Do czego służy Aspose.Cells for .NET?**  
+To potężna biblioteka do programowego zarządzania plikami Excela, umożliwiająca wykonywanie złożonych operacji, takich jak renderowanie arkuszy jako obrazów.
 
-3. **Czy mogę przekształcić określone strony pliku Excel w obrazy?**
-   - Tak, poprzez ustawienie `PageIndex` I `PageCount` w `ImageOrPrintOptions`.
+**Jak uzyskać tymczasową licencję na Aspose.Cells?**  
+Możesz poprosić o [licencja tymczasowa](https://purchase.aspose.com/temporary-license/) aby odblokować pełne funkcje na potrzeby wersji próbnej.
 
-4. **Jakie formaty obrazów są obsługiwane przy renderowaniu?**
-   - Aspose.Cells obsługuje różne formaty, takie jak PNG, JPEG, BMP itp.
+**Czy mogę przekształcić określone strony pliku Excel w obrazy?**  
+Tak, poprzez ustawienie `PageIndex` I `PageCount` w `ImageOrPrintOptions`.
 
-5. **Jak zapewnić optymalną wydajność podczas korzystania z Aspose.Cells?**
-   - Zarządzaj pamięcią, usuwając obiekty i przetwarzając duże pliki w łatwych do zarządzania fragmentach.
+**Jakie formaty obrazów są obsługiwane przy renderowaniu?**  
+Aspose.Cells obsługuje różne formaty, takie jak PNG, JPEG, BMP itp.
+
+**Jak zapewnić optymalną wydajność podczas korzystania z Aspose.Cells?**  
+Zarządzaj pamięcią, usuwając obiekty i przetwarzając duże pliki w łatwych do zarządzania fragmentach.
 
 ### Zasoby
 - [Dokumentacja Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

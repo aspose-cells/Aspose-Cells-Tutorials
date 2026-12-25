@@ -158,16 +158,21 @@ Most már rendelkezik azzal a tudással, hogy VBA modulokat adjon Excel fájlokh
 **Következő lépések**Kísérletezz összetettebb VBA szkriptekkel, vagy fedezd fel az Aspose.Cells további funkcióit, például a diagramkezelést vagy az adatelemző eszközöket.
 
 ## GYIK szekció
-1. **Mi a minimális Java verzió, amire szüksége van az Aspose.Cells-hez?**
-   - A kompatibilitási problémák elkerülése érdekében győződjön meg arról, hogy kompatibilis JDK verziót (Java 8 vagy újabb) használ.
-2. **Hogyan háríthatom el a hibát, ha a VBA-kódom nem a várt módon fut?**
-   - Ellenőrizze a VBA-szkriptben található szintaktikai hibákat, és győződjön meg arról, hogy a munkafüzet a következővel van mentve: `.xlsm` kiterjesztés.
-3. **Az Aspose.Cells hatékonyan tudja kezelni a nagy Excel fájlokat?**
-   - Igen, úgy tervezték, hogy hatékonyan kezelje a nagy adathalmazokat, bár a teljesítmény a rendszer erőforrásaitól függően változhat.
-4. **Van-e korlátozás a hozzáadható VBA modulok számára?**
-   - Az Aspose.Cells nem szab szigorú korlátot; azonban ne feledkezzen meg a gyakorlati korlátokról, amelyek az adott felhasználási esettől és az Excel verziójától függenek.
-5. **Hol találok további példákat vagy dokumentációt az Aspose.Cells-hez?**
-   - Látogatás [Aspose dokumentáció](https://reference.aspose.com/cells/java/) részletes útmutatók és kódminták böngészéséhez.
+
+**Mi a minimális Java verzió, amire szüksége van az Aspose.Cells-hez?**  
+A kompatibilitási problémák elkerülése érdekében győződjön meg arról, hogy kompatibilis JDK verziót (Java 8 vagy újabb) használ.
+
+**Hogyan háríthatom el a hibát, ha a VBA-kódom nem a várt módon fut?**  
+Ellenőrizze a VBA-szkriptben található szintaktikai hibákat, és győződjön meg arról, hogy a munkafüzet a következővel van mentve: `.xlsm` kiterjesztés.
+
+**Az Aspose.Cells hatékonyan tudja kezelni a nagy Excel fájlokat?**  
+Igen, úgy tervezték, hogy hatékonyan kezelje a nagy adathalmazokat, bár a teljesítmény a rendszer erőforrásaitól függően változhat.
+
+**Van-e korlátozás a hozzáadható VBA modulok számára?**  
+Az Aspose.Cells nem szab szigorú korlátot; azonban ne feledkezzen meg a gyakorlati korlátokról, amelyek az adott felhasználási esettől és az Excel verziójától függenek.
+
+**Hol találok további példákat vagy dokumentációt az Aspose.Cells-hez?**  
+Látogatás [Aspose dokumentáció](https://reference.aspose.com/cells/java/) részletes útmutatók és kódminták böngészéséhez.
 
 ## Erőforrás
 - **Dokumentáció**Merüljön el az átfogó útmutatókban a következő címen: [Aspose.Cells Java referencia](https://reference.aspose.com/cells/java/).

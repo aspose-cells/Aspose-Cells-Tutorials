@@ -124,16 +124,20 @@ Khám phá các tính năng bổ sung của Aspose.Cells như chuyển đổi bi
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi có thể sử dụng Aspose.Cells cho các tập dữ liệu lớn không?**
-   - Có, với cấu hình phù hợp và kỹ thuật quản lý bộ nhớ Java.
-2. **Tôi phải xử lý dữ liệu chồng chéo trong quá trình chuyển đổi Excel sang HTML như thế nào?**
-   - Sử dụng `HtmlSaveOptions` với phương pháp CrossHideRight như đã trình bày.
-3. **Giấy phép dùng thử miễn phí có những hạn chế gì?**
-   - Bản dùng thử miễn phí cho phép truy cập đầy đủ để đánh giá, nhưng hình mờ có thể xuất hiện trên các tệp đầu ra cho đến khi bạn mua giấy phép.
-4. **Aspose.Cells có tương thích với mọi phiên bản tệp Excel không?**
-   - Có, nó hỗ trợ nhiều định dạng khác nhau bao gồm XLS và XLSX.
-5. **Tôi có thể tùy chỉnh đầu ra HTML như thế nào?**
-   - Khám phá các thuộc tính bổ sung trong `HtmlSaveOptions` để điều chỉnh đầu ra của bạn khi cần thiết.
+**Tôi có thể sử dụng Aspose.Cells cho các tập dữ liệu lớn không?**  
+Có, với cấu hình phù hợp và kỹ thuật quản lý bộ nhớ Java.
+
+**Tôi phải xử lý dữ liệu chồng chéo trong quá trình chuyển đổi Excel sang HTML như thế nào?**  
+Sử dụng `HtmlSaveOptions` với phương pháp CrossHideRight như đã trình bày.
+
+**Giấy phép dùng thử miễn phí có những hạn chế gì?**  
+Bản dùng thử miễn phí cho phép truy cập đầy đủ để đánh giá, nhưng hình mờ có thể xuất hiện trên các tệp đầu ra cho đến khi bạn mua giấy phép.
+
+**Aspose.Cells có tương thích với mọi phiên bản tệp Excel không?**  
+Có, nó hỗ trợ nhiều định dạng khác nhau bao gồm XLS và XLSX.
+
+**Tôi có thể tùy chỉnh đầu ra HTML như thế nào?**  
+Khám phá các thuộc tính bổ sung trong `HtmlSaveOptions` để điều chỉnh đầu ra của bạn khi cần thiết.
 
 ## Tài nguyên
 - [Tài liệu Java Aspose.Cells](https://reference.aspose.com/cells/java/)

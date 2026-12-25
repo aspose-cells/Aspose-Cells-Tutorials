@@ -138,16 +138,21 @@ In dieser Anleitung haben Sie gelernt, wie Sie Aspose.Cells Java effektiv nutzen
 Bereit für den nächsten Schritt? Entdecken Sie weitere Funktionen von Aspose.Cells und integrieren Sie sie in Ihre Projekte!
 
 ## FAQ-Bereich
-1. **Wie installiere ich Aspose.Cells für Java in einer Nicht-Maven-Umgebung?**
-   - Sie können die JAR-Dateien direkt von der Aspose-Website herunterladen und sie dem Klassenpfad Ihres Projekts hinzufügen.
-2. **Kann ich Aspose.Cells mit anderen Programmiersprachen verwenden?**
-   - Ja, Aspose bietet Bibliotheken für .NET, C++, Android und mehr. Weitere Informationen finden Sie in der Dokumentation.
-3. **Welche Einschränkungen gibt es bei einer kostenlosen Testlizenz?**
-   - Bei kostenlosen Testversionen sind die Dokumente häufig mit Evaluierungswasserzeichen versehen oder es wird nur eine begrenzte Anzahl von Dokumentseiten verarbeitet.
-4. **Wie verarbeite ich große Excel-Dateien, ohne dass der Speicher ausgeht?**
-   - Verwenden Sie effiziente Datenstrukturen und geben Sie ungenutzte Ressourcen regelmäßig frei, um den Heap-Speicherplatz von Java effektiv zu verwalten.
-5. **Gibt es Unterstützung für ältere Versionen von Excel-Dateien (z. B. .xls)?**
-   - Ja, Aspose.Cells unterstützt verschiedene Formate, darunter auch ältere Formate wie .xls.
+
+**Wie installiere ich Aspose.Cells für Java in einer Nicht-Maven-Umgebung?**  
+Sie können die JAR-Dateien direkt von der Aspose-Website herunterladen und sie dem Klassenpfad Ihres Projekts hinzufügen.
+
+**Kann ich Aspose.Cells mit anderen Programmiersprachen verwenden?**  
+Ja, Aspose bietet Bibliotheken für .NET, C++, Android und mehr. Weitere Informationen finden Sie in der Dokumentation.
+
+**Welche Einschränkungen gibt es bei einer kostenlosen Testlizenz?**  
+Bei kostenlosen Testversionen sind die Dokumente häufig mit Evaluierungswasserzeichen versehen oder es wird nur eine begrenzte Anzahl von Dokumentseiten verarbeitet.
+
+**Wie verarbeite ich große Excel-Dateien, ohne dass der Speicher ausgeht?**  
+Verwenden Sie effiziente Datenstrukturen und geben Sie ungenutzte Ressourcen regelmäßig frei, um den Heap-Speicherplatz von Java effektiv zu verwalten.
+
+**Gibt es Unterstützung für ältere Versionen von Excel-Dateien (z. B. .xls)?**  
+Ja, Aspose.Cells unterstützt verschiedene Formate, darunter auch ältere Formate wie .xls.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/cells/java/)

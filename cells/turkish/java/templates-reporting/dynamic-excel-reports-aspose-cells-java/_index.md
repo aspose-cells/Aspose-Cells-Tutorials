@@ -148,20 +148,20 @@ Adlandırılmış aralıkları kullanarak karmaşık formüller ayarlamak için 
 
 ## SSS Bölümü
 
-1. **Java için Aspose.Cells kullanırken bağımlılıkları nasıl yönetebilirim?**
-   - Kütüphane bağımlılıklarını etkin bir şekilde yönetmek için Maven veya Gradle kullanın.
+**Java için Aspose.Cells kullanırken bağımlılıkları nasıl yönetebilirim?**  
+Kütüphane bağımlılıklarını etkin bir şekilde yönetmek için Maven veya Gradle kullanın.
 
-2. **Adlandırılmış aralık formülüm çalışmıyorsa ne yapmalıyım?**
-   - Formüllerinizdeki hücre referanslarını ve sayfa adlarını iki kez kontrol edin.
+**Adlandırılmış aralık formülüm çalışmıyorsa ne yapmalıyım?**  
+Formüllerinizdeki hücre referanslarını ve sayfa adlarını iki kez kontrol edin.
 
-3. **Aspose.Cells büyük Excel dosyalarını işleyebilir mi?**
-   - Evet, doğru bellek yönetimi ve etkili kodlama uygulamalarıyla.
+**Aspose.Cells büyük Excel dosyalarını işleyebilir mi?**  
+Evet, doğru bellek yönetimi ve etkili kodlama uygulamalarıyla.
 
-4. **Aspose.Cells'i ücretsiz kullanmak mümkün mü?**
-   - Deneme sürümünü indirebilir veya değerlendirme amaçlı geçici lisans alabilirsiniz.
+**Aspose.Cells'i ücretsiz kullanmak mümkün mü?**  
+Deneme sürümünü indirebilir veya değerlendirme amaçlı geçici lisans alabilirsiniz.
 
-5. **Aspose.Cells kullanımı hakkında daha fazla kaynağı nerede bulabilirim?**
-   - Resmi dokümanları ve destek forumunu şu adresten ziyaret edin: [Aspose Belgeleri](https://reference.aspose.com/cells/java/).
+**Aspose.Cells kullanımı hakkında daha fazla kaynağı nerede bulabilirim?**  
+Resmi dokümanları ve destek forumunu şu adresten ziyaret edin: [Aspose Belgeleri](https://reference.aspose.com/cells/java/).
 
 ## Kaynaklar
 - **Belgeler:** [Burayı ziyaret edin](https://reference.aspose.com/cells/java/)

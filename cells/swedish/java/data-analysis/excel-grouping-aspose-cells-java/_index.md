@@ -154,16 +154,21 @@ den här handledningen har vi gått igenom stegen för att gruppera och dölja r
 **Nästa steg:** Experimentera med olika grupperingar eller integrera dessa funktioner i dina befintliga Java-applikationer.
 
 ## FAQ-sektion
-1. **Vad är syftet med att gruppera rader/kolumner?**
-   - Gruppering organiserar data för bättre läsbarhet och analys.
-2. **Kan jag avgruppera rader efter att de har grupperats?**
-   - Ja, du kan använda `cells.ungroupRows()` eller `cells.ungroupColumns()` att vända grupperingen.
-3. **Vad händer om jag försöker gruppera rader/kolumner som inte ligger intill varandra?**
-   - Gruppering gäller endast sammanhängande områden; försök att gruppera områden som inte ligger angränsande kommer att resultera i ett fel.
-4. **Hur kan jag säkerställa att min licens är korrekt konfigurerad för Aspose.Cells?**
-   - Följ instruktionerna på Asposes webbplats för att ladda ner och tillämpa din licensfil korrekt.
-5. **Är det möjligt att gruppera rader/kolumner över flera kalkylblad?**
-   - Även om du kan iterera över flera ark, utförs gruppering per kalkylbladsinstans.
+
+**Vad är syftet med att gruppera rader/kolumner?**  
+Gruppering organiserar data för bättre läsbarhet och analys.
+
+**Kan jag avgruppera rader efter att de har grupperats?**  
+Ja, du kan använda `cells.ungroupRows()` eller `cells.ungroupColumns()` att vända grupperingen.
+
+**Vad händer om jag försöker gruppera rader/kolumner som inte ligger intill varandra?**  
+Gruppering gäller endast sammanhängande områden; försök att gruppera områden som inte ligger angränsande kommer att resultera i ett fel.
+
+**Hur kan jag säkerställa att min licens är korrekt konfigurerad för Aspose.Cells?**  
+Följ instruktionerna på Asposes webbplats för att ladda ner och tillämpa din licensfil korrekt.
+
+**Är det möjligt att gruppera rader/kolumner över flera kalkylblad?**  
+Även om du kan iterera över flera ark, utförs gruppering per kalkylbladsinstans.
 
 ## Resurser
 - [Aspose.Cells Java-dokumentation](https://reference.aspose.com/cells/java/)

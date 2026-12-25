@@ -169,20 +169,20 @@ Je hebt nu ontdekt hoe je Excel-querytabellen kunt lezen, wijzigen en schrijven 
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Cells voor Java?**
-   - Een bibliotheek waarmee u met Excel-bestanden in Java kunt werken en deze kunt maken, wijzigen en converteren zonder dat u Microsoft Office hoeft te installeren.
+**Wat is Aspose.Cells voor Java?**  
+Een bibliotheek waarmee u met Excel-bestanden in Java kunt werken en deze kunt maken, wijzigen en converteren zonder dat u Microsoft Office hoeft te installeren.
 
-2. **Hoe installeer ik Aspose.Cells voor Java met Maven?**
-   - Voeg de afhankelijkheid toe aan uw `pom.xml` zoals hierboven in het installatiegedeelte is weergegeven.
+**Hoe installeer ik Aspose.Cells voor Java met Maven?**  
+Voeg de afhankelijkheid toe aan uw `pom.xml` zoals hierboven in het installatiegedeelte is weergegeven.
 
-3. **Kan ik meerdere querytabellen tegelijk wijzigen?**
-   - Ja, u kunt over alle querytabellen in een werkblad itereren en wijzigingen programmatisch toepassen.
+**Kan ik meerdere querytabellen tegelijk wijzigen?**  
+Ja, u kunt over alle querytabellen in een werkblad itereren en wijzigingen programmatisch toepassen.
 
-4. **Wat zijn enkele veelvoorkomende problemen bij het gebruik van Aspose.Cells?**
-   - Veelvoorkomende problemen zijn onder andere fouten in het bestandspad of licentieproblemen. Zorg ervoor dat de paden correct zijn en de licentie correct is ingesteld.
+**Wat zijn enkele veelvoorkomende problemen bij het gebruik van Aspose.Cells?**  
+Veelvoorkomende problemen zijn onder andere fouten in het bestandspad of licentieproblemen. Zorg ervoor dat de paden correct zijn en de licentie correct is ingesteld.
 
-5. **Hoe krijg ik ondersteuning voor Aspose.Cells?**
-   - Bezoek de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9) om vragen te stellen of bestaande discussies te doorzoeken.
+**Hoe krijg ik ondersteuning voor Aspose.Cells?**  
+Bezoek de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9) om vragen te stellen of bestaande discussies te doorzoeken.
 
 ## Bronnen
 - **Documentatie:** Ontdek gedetailleerde gidsen op [Aspose Cells-documentatie](https://reference.aspose.com/cells/java/)

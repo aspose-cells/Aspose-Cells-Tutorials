@@ -133,16 +133,21 @@ Az Aspose.Cells optimális teljesítményének biztosítása érdekében:
 Dengan mengikuti tutorial ini, Anda telah mempelajari cara menambahkan teks WordArt ke file Excel menggunakan Aspose.Cells untuk Java. Fitur ini dapat meningkatkan daya tarik visual lembar kerja Anda secara signifikan, membuatnya lebih menarik dan informatif. Untuk mempelajari lebih lanjut apa yang ditawarkan Aspose.Cells, pertimbangkan untuk mempelajari dokumentasinya yang lengkap.
 
 ## GYIK szekció
-1. **Bagaimana cara mengubah ukuran font di WordArt?**
-   - Saat ini, gaya prasetel menentukan gaya; font khusus memerlukan penyesuaian manual menggunakan properti bentuk.
-2. **Integrálhatom az Aspose.Cells-t más rendszerekkel?**
-   - Ya! Aspose.Cells dapat diintegrasikan ke dalam berbagai aplikasi Java dan alur pemrosesan data.
-3. **Bagaimana jika file Excel saya berisi makro? Apakah makro tersebut akan berfungsi setelah menambahkan WordArt?**
-   - Makro tidak terpengaruh oleh penambahan elemen WordArt, memastikan fungsionalitas penuh.
-4. **Apakah ada batasan jumlah bentuk yang dapat saya tambahkan ke lembar Excel?**
-   - Tidak ada batasan yang jelas, tetapi kinerja dapat menurun jika bentuknya terlalu rumit.
-5. **Dapatkah saya menggunakan Aspose.Cells secara gratis untuk tujuan komersial?**
-   - Uji coba gratis tersedia, tetapi untuk penggunaan komersial, Anda harus memperoleh lisensi.
+
+**Bagaimana cara mengubah ukuran font di WordArt?**  
+Saat ini, gaya prasetel menentukan gaya; font khusus memerlukan penyesuaian manual menggunakan properti bentuk.
+
+**Integrálhatom az Aspose.Cells-t más rendszerekkel?**  
+Ya! Aspose.Cells dapat diintegrasikan ke dalam berbagai aplikasi Java dan alur pemrosesan data.
+
+**Bagaimana jika file Excel saya berisi makro? Apakah makro tersebut akan berfungsi setelah menambahkan WordArt?**  
+Makro tidak terpengaruh oleh penambahan elemen WordArt, memastikan fungsionalitas penuh.
+
+**Apakah ada batasan jumlah bentuk yang dapat saya tambahkan ke lembar Excel?**  
+Tidak ada batasan yang jelas, tetapi kinerja dapat menurun jika bentuknya terlalu rumit.
+
+**Dapatkah saya menggunakan Aspose.Cells secara gratis untuk tujuan komersial?**  
+Uji coba gratis tersedia, tetapi untuk penggunaan komersial, Anda harus memperoleh lisensi.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

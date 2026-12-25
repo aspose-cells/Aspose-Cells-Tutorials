@@ -134,16 +134,21 @@ Dzięki temu przewodnikowi nauczyłeś się, jak ulepszyć wykresy Excela za pom
 Gotowy pójść o krok dalej? Eksperymentuj z różnymi typami wykresów i dostosowaniami lub zintegruj te wykresy z większym przepływem pracy aplikacji!
 
 ## Sekcja FAQ
-1. **Jak zainstalować Aspose.Cells dla platformy .NET, jeśli używam programu Visual Studio 2019?**
-   - Użyj Menedżera pakietów NuGet do wyszukiwania i instalowania `Aspose.Cells`.
-2. **Czy mogę używać Aspose.Cells bez konieczności natychmiastowego zakupu licencji?**
-   - Tak, możesz zacząć od bezpłatnego okresu próbnego lub poprosić o licencję tymczasową.
-3. **Jakie inne typy wykresów są obsługiwane przez Aspose.Cells dla platformy .NET?**
-   - Oprócz wykresów kolumnowych Aspose.Cells obsługuje także wykresy kołowe, liniowe, słupkowe, warstwowe i inne.
-4. **Jak sprawić, by wykresy w plikach Excel wygenerowanych za pomocą Aspose.Cells wyglądały profesjonalnie?**
-   - Dostosuj kolory, użyj linii siatki i wykorzystaj opcje formatowania serii, aby uzyskać dopracowany wygląd.
-5. **Czy istnieją jakieś ograniczenia w korzystaniu z Aspose.Cells dla .NET pod względem rozmiaru lub złożoności danych?**
-   - Chociaż Aspose.Cells sprawnie obsługuje duże zbiory danych, należy zawsze monitorować wydajność podczas pracy z bardzo złożonymi wykresami.
+
+**Jak zainstalować Aspose.Cells dla platformy .NET, jeśli używam programu Visual Studio 2019?**  
+Użyj Menedżera pakietów NuGet do wyszukiwania i instalowania `Aspose.Cells`.
+
+**Czy mogę używać Aspose.Cells bez konieczności natychmiastowego zakupu licencji?**  
+Tak, możesz zacząć od bezpłatnego okresu próbnego lub poprosić o licencję tymczasową.
+
+**Jakie inne typy wykresów są obsługiwane przez Aspose.Cells dla platformy .NET?**  
+Oprócz wykresów kolumnowych Aspose.Cells obsługuje także wykresy kołowe, liniowe, słupkowe, warstwowe i inne.
+
+**Jak sprawić, by wykresy w plikach Excel wygenerowanych za pomocą Aspose.Cells wyglądały profesjonalnie?**  
+Dostosuj kolory, użyj linii siatki i wykorzystaj opcje formatowania serii, aby uzyskać dopracowany wygląd.
+
+**Czy istnieją jakieś ograniczenia w korzystaniu z Aspose.Cells dla .NET pod względem rozmiaru lub złożoności danych?**  
+Chociaż Aspose.Cells sprawnie obsługuje duże zbiory danych, należy zawsze monitorować wydajność podczas pracy z bardzo złożonymi wykresami.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/cells/net/)

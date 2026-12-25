@@ -179,11 +179,21 @@ Bu kılavuzda, nasıl uygulanacağını öğrendiniz `LightCellsDataHandler` Jav
 - Toplulukla etkileşim kurun [Aspose'nin forumu](https://forum.aspose.com/c/cells/9) fikir paylaşmak veya tavsiye almak.
 
 ## SSS Bölümü
-1. **İşlem sırasında oluşan hataları nasıl çözerim?** Kod bloklarınız etrafında istisna işleme uygulayın ve belirli hata kodları için Aspose belgelerine bakın.
-2. **Veritabanından Excel dosyalarını işleyebilir miyim?** Evet, dosyayı Aspose.Cells ile yüklemeden önce belleğe veya disk depolama alanına indirin.
-3. **Kullanmanın faydaları nelerdir? `LightCellsDataHandler`?** Minimum bellek kullanımıyla verimli işleme olanağı sağlar, büyük veri kümeleri için idealdir.
-4. **Aspose.Cells tüm Excel formatlarıyla uyumlu mudur?** Evet, XLS, XLSX ve daha fazlası dahil olmak üzere çok çeşitli Excel formatlarını destekler.
-5. **Temel hücre sayımının ötesine geçen işlevselliği nasıl genişletebilirim?** Formül hesaplama veya stil gibi gelişmiş özelliklerden yararlanmak için Aspose.Cells API'sini keşfedin.
+
+**İşlem sırasında oluşan hataları nasıl çözerim?**  
+Kod bloklarınız etrafında istisna işleme uygulayın ve belirli hata kodları için Aspose belgelerine bakın.
+
+**Veritabanından Excel dosyalarını işleyebilir miyim?**  
+Evet, dosyayı Aspose.Cells ile yüklemeden önce belleğe veya disk depolama alanına indirin.
+
+**Kullanmanın faydaları nelerdir? `LightCellsDataHandler`?**  
+Minimum bellek kullanımıyla verimli işleme olanağı sağlar, büyük veri kümeleri için idealdir.
+
+**Aspose.Cells tüm Excel formatlarıyla uyumlu mudur?**  
+Evet, XLS, XLSX ve daha fazlası dahil olmak üzere çok çeşitli Excel formatlarını destekler.
+
+**Temel hücre sayımının ötesine geçen işlevselliği nasıl genişletebilirim?**  
+Formül hesaplama veya stil gibi gelişmiş özelliklerden yararlanmak için Aspose.Cells API'sini keşfedin.
 
 ## Kaynaklar
 - [Aspose.Cells Java Belgeleri](https://reference.aspose.com/cells/java/)

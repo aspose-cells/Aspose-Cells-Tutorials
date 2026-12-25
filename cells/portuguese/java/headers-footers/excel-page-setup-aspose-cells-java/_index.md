@@ -202,20 +202,20 @@ Pronto para implementar esta solução? Experimente configurar um arquivo do Exc
 
 ## Seção de perguntas frequentes
 
-1. **Quais são os principais benefícios de usar o Aspose.Cells para Java?**
-   - Simplifica operações complexas do Excel, melhora o desempenho e oferece amplas opções de formatação.
+**Quais são os principais benefícios de usar o Aspose.Cells para Java?**  
+Simplifica operações complexas do Excel, melhora o desempenho e oferece amplas opções de formatação.
 
-2. **Posso usar o Aspose.Cells com aplicativos em nuvem?**
-   - Sim! A Aspose oferece uma API em nuvem que permite a integração com soluções baseadas em nuvem.
+**Posso usar o Aspose.Cells com aplicativos em nuvem?**  
+Sim! A Aspose oferece uma API em nuvem que permite a integração com soluções baseadas em nuvem.
 
-3. **Como lidar com arquivos grandes do Excel de forma eficiente?**
-   - Processe dados em blocos e aproveite fluxos para gerenciar o uso de memória de forma eficaz.
+**Como lidar com arquivos grandes do Excel de forma eficiente?**  
+Processe dados em blocos e aproveite fluxos para gerenciar o uso de memória de forma eficaz.
 
-4. **Há suporte para vários idiomas em documentos do Excel usando Aspose.Cells?**
-   - Claro, você pode aplicar diferentes configurações de idioma por nível de planilha ou pasta de trabalho.
+**Há suporte para vários idiomas em documentos do Excel usando Aspose.Cells?**  
+Claro, você pode aplicar diferentes configurações de idioma por nível de planilha ou pasta de trabalho.
 
-5. **E se eu encontrar erros ao definir opções de página?**
-   - Verifique o oficial [Fórum Aspose](https://forum.aspose.com/c/cells/9) para dicas de solução de problemas e suporte da comunidade.
+**E se eu encontrar erros ao definir opções de página?**  
+Verifique o oficial [Fórum Aspose](https://forum.aspose.com/c/cells/9) para dicas de solução de problemas e suporte da comunidade.
 
 ## Recursos
 

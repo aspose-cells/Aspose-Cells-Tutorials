@@ -112,20 +112,21 @@ Você aprendeu a abrir e gerenciar arquivos TSV usando o Aspose.Cells para .NET.
 Pronto para aprimorar suas habilidades em gerenciamento de dados? Experimente implementar esta solução hoje mesmo!
 
 ## Seção de perguntas frequentes
-1. **Qual é a melhor maneira de lidar com arquivos TSV grandes com o Aspose.Cells?**
-   - Use carregamento e descarregamento baseados em fluxo para gerenciar a memória com eficiência.
 
-2. **Posso converter um arquivo TSV para outro formato usando o Aspose.Cells?**
-   - Sim, depois de carregado, você pode salvá-lo em vários formatos, como XLSX ou CSV.
+**Qual é a melhor maneira de lidar com arquivos TSV grandes com o Aspose.Cells?**  
+Use carregamento e descarregamento baseados em fluxo para gerenciar a memória com eficiência.
 
-3. **Preciso de uma licença para todos os recursos do Aspose.Cells?**
-   - Uma licença temporária cobre a funcionalidade completa durante o período de teste; a compra é necessária para uso contínuo.
+**Posso converter um arquivo TSV para outro formato usando o Aspose.Cells?**  
+Sim, depois de carregado, você pode salvá-lo em vários formatos, como XLSX ou CSV.
 
-4. **Há suporte disponível caso eu encontre problemas?**
-   - Sim, visite [Suporte Aspose](https://forum.aspose.com/c/cells/9) para assistência.
+**Preciso de uma licença para todos os recursos do Aspose.Cells?**  
+Uma licença temporária cobre a funcionalidade completa durante o período de teste; a compra é necessária para uso contínuo.
 
-5. **Como lidar com caracteres especiais em arquivos TSV usando Aspose.Cells?**
-   - Certifique-se de que suas opções de carregamento estejam configuradas para interpretar corretamente a codificação de caracteres.
+**Há suporte disponível caso eu encontre problemas?**  
+Sim, visite [Suporte Aspose](https://forum.aspose.com/c/cells/9) para assistência.
+
+**Como lidar com caracteres especiais em arquivos TSV usando Aspose.Cells?**  
+Certifique-se de que suas opções de carregamento estejam configuradas para interpretar corretamente a codificação de caracteres.
 
 ## Recursos
 - **Documentação**: [Documentação do Aspose.Cells](https://reference.aspose.com/cells/net/)

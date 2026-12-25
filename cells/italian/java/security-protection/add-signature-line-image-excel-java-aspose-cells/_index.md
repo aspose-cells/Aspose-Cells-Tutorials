@@ -153,16 +153,21 @@ In questo tutorial abbiamo spiegato come aggiungere una riga per la firma a un'i
 Ti invitiamo a provare a implementare queste soluzioni e a scoprire come possono semplificare i tuoi flussi di lavoro. Per ulteriore assistenza, non esitare a contattare la community di Aspose o a consultare la loro documentazione completa.
 
 ## Sezione FAQ
-1. **Come posso impostare una licenza temporanea per i test?**
-   - Visita [Licenza temporanea Aspose](https://purchase.aspose.com/temporary-license/) e seguire le istruzioni fornite.
-2. **Posso aggiungere più righe di firma a un'immagine?**
-   - Attualmente, Aspose.Cells supporta l'aggiunta di una singola riga di firma per ogni oggetto immagine.
-3. **Quali formati di file supporta Aspose.Cells?**
-   - Supporta vari formati Excel, tra cui XLSX, XLSM e CSV.
-4. **È possibile manipolare immagini esistenti in Excel?**
-   - Sì, puoi modificare le immagini utilizzando `getPictures()` metodo dopo avervi avuto accesso.
-5. **Dove posso trovare la documentazione API dettagliata per Aspose.Cells?**
-   - Visita [Documentazione di Aspose](https://reference.aspose.com/cells/java/) per guide e riferimenti completi.
+
+**Come posso impostare una licenza temporanea per i test?**  
+Visita [Licenza temporanea Aspose](https://purchase.aspose.com/temporary-license/) e seguire le istruzioni fornite.
+
+**Posso aggiungere più righe di firma a un'immagine?**  
+Attualmente, Aspose.Cells supporta l'aggiunta di una singola riga di firma per ogni oggetto immagine.
+
+**Quali formati di file supporta Aspose.Cells?**  
+Supporta vari formati Excel, tra cui XLSX, XLSM e CSV.
+
+**È possibile manipolare immagini esistenti in Excel?**  
+Sì, puoi modificare le immagini utilizzando `getPictures()` metodo dopo avervi avuto accesso.
+
+**Dove posso trovare la documentazione API dettagliata per Aspose.Cells?**  
+Visita [Documentazione di Aspose](https://reference.aspose.com/cells/java/) per guide e riferimenti completi.
 
 ## Risorse
 - **Documentazione:** Esplora le guide dettagliate su [Riferimento Aspose](https://reference.aspose.com/cells/java/).

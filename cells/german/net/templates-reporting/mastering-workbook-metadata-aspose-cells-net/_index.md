@@ -146,20 +146,20 @@ Bereit, tiefer einzutauchen? Schauen Sie sich die [Aspose.Cells-Dokumentation](h
 
 ## FAQ-Bereich
 
-1. **Was sind Metadaten in Excel-Dateien?**
-   - Metadaten umfassen Informationen zu einer Excel-Datei, z. B. Angaben zum Autor, Erstellungsdatum und benutzerdefinierte Eigenschaften, die für bestimmte Zwecke hinzugefügt wurden.
+**Was sind Metadaten in Excel-Dateien?**  
+Metadaten umfassen Informationen zu einer Excel-Datei, z. B. Angaben zum Autor, Erstellungsdatum und benutzerdefinierte Eigenschaften, die für bestimmte Zwecke hinzugefügt wurden.
 
-2. **Wie füge ich Aspose.Cells eine temporäre Lizenz hinzu?**
-   - Besuchen Sie die [Seite mit temporärer Lizenz](https://purchase.aspose.com/temporary-license/) um eines anzufordern. Folgen Sie den dort angegebenen Anweisungen.
+**Wie füge ich Aspose.Cells eine temporäre Lizenz hinzu?**  
+Besuchen Sie die [Seite mit temporärer Lizenz](https://purchase.aspose.com/temporary-license/) um eines anzufordern. Folgen Sie den dort angegebenen Anweisungen.
 
-3. **Kann ich Aspose.Cells mit .NET Core-Projekten verwenden?**
-   - Ja, Aspose.Cells ist sowohl mit .NET Framework- als auch mit .NET Core-Anwendungen kompatibel.
+**Kann ich Aspose.Cells mit .NET Core-Projekten verwenden?**  
+Ja, Aspose.Cells ist sowohl mit .NET Framework- als auch mit .NET Core-Anwendungen kompatibel.
 
-4. **Welche Probleme treten häufig beim Festlegen von Metadaten auf?**
-   - Stellen Sie sicher, dass Ihre Dateipfade korrekt sind und dass Sie über die erforderlichen Berechtigungen zum Lesen/Schreiben von Dateien an diesen Speicherorten verfügen.
+**Welche Probleme treten häufig beim Festlegen von Metadaten auf?**  
+Stellen Sie sicher, dass Ihre Dateipfade korrekt sind und dass Sie über die erforderlichen Berechtigungen zum Lesen/Schreiben von Dateien an diesen Speicherorten verfügen.
 
-5. **Wie kann ich benutzerdefinierte Dokumenteigenschaften entfernen?**
-   - Verwenden `meta.CustomDocumentProperties.Remove("PropertyName")` um bestimmte Eigenschaften zu löschen.
+**Wie kann ich benutzerdefinierte Dokumenteigenschaften entfernen?**  
+Verwenden `meta.CustomDocumentProperties.Remove("PropertyName")` um bestimmte Eigenschaften zu löschen.
 
 ## Ressourcen
 

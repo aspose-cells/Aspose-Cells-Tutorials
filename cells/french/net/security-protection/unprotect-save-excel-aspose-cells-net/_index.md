@@ -142,20 +142,20 @@ Les prochaines étapes incluent l'exploration de fonctionnalités plus avancées
 
 ## Section FAQ
 
-1. **Que se passe-t-il si la feuille de calcul est toujours protégée après l'exécution ? `Unprotect()`?**
-   - Assurez-vous qu’il n’existe pas de protections supplémentaires telles que des mots de passe au niveau du classeur.
-   
-2. **Puis-je enregistrer des fichiers Excel dans des formats autres qu'Excel 97-2003 ?**
-   - Oui, Aspose.Cells prend en charge divers formats, notamment XLSX, CSV, etc.
+**Que se passe-t-il si la feuille de calcul est toujours protégée après l'exécution ? `Unprotect()`?**  
+Assurez-vous qu’il n’existe pas de protections supplémentaires telles que des mots de passe au niveau du classeur.
 
-3. **Comment gérer efficacement les fichiers Excel volumineux avec Aspose.Cells ?**
-   - Utilisez des pratiques efficaces en termes de mémoire, comme le streaming de données au lieu de charger des classeurs entiers en mémoire.
+**Puis-je enregistrer des fichiers Excel dans des formats autres qu'Excel 97-2003 ?**  
+Oui, Aspose.Cells prend en charge divers formats, notamment XLSX, CSV, etc.
 
-4. **Est-il nécessaire d'avoir une licence pour toutes les fonctionnalités ?**
-   - Certaines fonctionnalités avancées nécessitent une licence valide, mais les opérations de base peuvent être testées à l'aide de la version d'essai gratuite.
+**Comment gérer efficacement les fichiers Excel volumineux avec Aspose.Cells ?**  
+Utilisez des pratiques efficaces en termes de mémoire, comme le streaming de données au lieu de charger des classeurs entiers en mémoire.
 
-5. **Que faire si je rencontre des erreurs lors de la manipulation du classeur ?**
-   - Vérifiez les messages d'erreur pour obtenir des indices et reportez-vous à [Documentation d'Aspose](https://reference.aspose.com/cells/net/) ou [forum d'assistance](https://forum.aspose.com/c/cells/9).
+**Est-il nécessaire d'avoir une licence pour toutes les fonctionnalités ?**  
+Certaines fonctionnalités avancées nécessitent une licence valide, mais les opérations de base peuvent être testées à l'aide de la version d'essai gratuite.
+
+**Que faire si je rencontre des erreurs lors de la manipulation du classeur ?**  
+Vérifiez les messages d'erreur pour obtenir des indices et reportez-vous à [Documentation d'Aspose](https://reference.aspose.com/cells/net/) ou [forum d'assistance](https://forum.aspose.com/c/cells/9).
 
 ## Ressources
 

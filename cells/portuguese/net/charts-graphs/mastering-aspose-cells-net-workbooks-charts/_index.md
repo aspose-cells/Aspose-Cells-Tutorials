@@ -199,17 +199,17 @@ Como próximo passo, considere explorar tipos de gráficos mais avançados, trab
 
 ## Seção de perguntas frequentes
 
-1. **Como instalo o Aspose.Cells para .NET?**
-   - Use o Gerenciador de Pacotes NuGet: `Install-Package Aspose.Cells`.
+**Como instalo o Aspose.Cells para .NET?**  
+Use o Gerenciador de Pacotes NuGet: `Install-Package Aspose.Cells`.
 
-2. **Posso usar o Aspose.Cells sem uma licença?**
-   - Sim, mas com limitações, como marcas d'água de avaliação.
+**Posso usar o Aspose.Cells sem uma licença?**  
+Sim, mas com limitações, como marcas d'água de avaliação.
 
-3. **Que tipos de gráficos podem ser criados usando o Aspose.Cells?**
-   - Vários tipos de gráficos, incluindo linhas, barras, pizza, dispersão e muito mais.
+**Que tipos de gráficos podem ser criados usando o Aspose.Cells?**  
+Vários tipos de gráficos, incluindo linhas, barras, pizza, dispersão e muito mais.
 
-4. **Como gerenciar grandes conjuntos de dados com eficiência no Aspose.Cells?**
-   - Carregue apenas os intervalos de dados necessários e use práticas eficientes de gerenciamento de memória.
+**Como gerenciar grandes conjuntos de dados com eficiência no Aspose.Cells?**  
+Carregue apenas os intervalos de dados necessários e use práticas eficientes de gerenciamento de memória.
 
-5. **Onde posso encontrar recursos adicionais para aprender Aspose.Cells?**
-   - Visite o [documentação oficial](https://reference.aspose.com/cells/net/).
+**Onde posso encontrar recursos adicionais para aprender Aspose.Cells?**  
+Visite o [documentação oficial](https://reference.aspose.com/cells/net/).

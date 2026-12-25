@@ -124,16 +124,21 @@ Ya aprendió a acceder a las celdas por nombre con Aspose.Cells para Java, lo qu
 Explore funcionalidades adicionales de Aspose.Cells, como la creación de gráficos o la automatización de actualizaciones de archivos Excel en sus aplicaciones Java.
 
 ## Sección de preguntas frecuentes
-1. **¿Cuál es la ventaja de acceder a las celdas por nombre?**
-   - Hace que el código sea más legible y más fácil de mantener.
-2. **¿Puedo utilizar Aspose.Cells sin una licencia completa?**
-   - Sí, puedes comenzar con una licencia de prueba gratuita para fines de evaluación.
-3. **¿Cómo manejo rangos con nombre en Aspose.Cells?**
-   - Los rangos con nombre deben estar predefinidos en Excel o crearse programáticamente utilizando la API de Aspose.
-4. **¿Cuáles son las mejores prácticas para la gestión de memoria cuando se trabaja con archivos grandes?**
-   - Deseche los objetos de forma adecuada y considere procesar los datos en lotes.
-5. **¿Puede Aspose.Cells integrarse con otras bibliotecas Java?**
-   - Sí, se integra bien con varios marcos y bibliotecas de Java.
+
+**¿Cuál es la ventaja de acceder a las celdas por nombre?**  
+Hace que el código sea más legible y más fácil de mantener.
+
+**¿Puedo utilizar Aspose.Cells sin una licencia completa?**  
+Sí, puedes comenzar con una licencia de prueba gratuita para fines de evaluación.
+
+**¿Cómo manejo rangos con nombre en Aspose.Cells?**  
+Los rangos con nombre deben estar predefinidos en Excel o crearse programáticamente utilizando la API de Aspose.
+
+**¿Cuáles son las mejores prácticas para la gestión de memoria cuando se trabaja con archivos grandes?**  
+Deseche los objetos de forma adecuada y considere procesar los datos en lotes.
+
+**¿Puede Aspose.Cells integrarse con otras bibliotecas Java?**  
+Sí, se integra bien con varios marcos y bibliotecas de Java.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/cells/java/)

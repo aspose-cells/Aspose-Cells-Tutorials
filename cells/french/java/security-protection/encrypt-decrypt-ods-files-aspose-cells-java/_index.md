@@ -145,16 +145,21 @@ Vous savez maintenant comment chiffrer et déchiffrer des fichiers ODS avec Aspo
 **Prochaines étapes**:Expérimentez différentes configurations et intégrez ces fonctionnalités dans vos projets.
 
 ## Section FAQ
-1. **Puis-je l'utiliser avec des fichiers Excel ?**
-   - Oui, Aspose.Cells prend en charge les formats ODS et Excel.
-2. **Que faire si le mot de passe est perdu lors du décryptage ?**
-   - Sans le mot de passe correct, vous ne pourrez pas déchiffrer le fichier. Conservez toujours vos mots de passe en lieu sûr.
-3. **Comment le cryptage affecte-t-il la taille du fichier ?**
-   - Le cryptage peut légèrement augmenter la taille du fichier en raison de couches de sécurité supplémentaires.
-4. **Aspose.Cells est-il gratuit ?**
-   - Une version d'essai est disponible, mais pour bénéficier de toutes les fonctionnalités, pensez à acheter une licence.
-5. **Quelle est la configuration système requise ?**
-   - Assurez-vous d’avoir Java et un IDE compatibles avec les besoins de votre projet.
+
+**Puis-je l'utiliser avec des fichiers Excel ?**  
+Oui, Aspose.Cells prend en charge les formats ODS et Excel.
+
+**Que faire si le mot de passe est perdu lors du décryptage ?**  
+Sans le mot de passe correct, vous ne pourrez pas déchiffrer le fichier. Conservez toujours vos mots de passe en lieu sûr.
+
+**Comment le cryptage affecte-t-il la taille du fichier ?**  
+Le cryptage peut légèrement augmenter la taille du fichier en raison de couches de sécurité supplémentaires.
+
+**Aspose.Cells est-il gratuit ?**  
+Une version d'essai est disponible, mais pour bénéficier de toutes les fonctionnalités, pensez à acheter une licence.
+
+**Quelle est la configuration système requise ?**  
+Assurez-vous d’avoir Java et un IDE compatibles avec les besoins de votre projet.
 
 ## Ressources
 - **Documentation**: [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/java/)

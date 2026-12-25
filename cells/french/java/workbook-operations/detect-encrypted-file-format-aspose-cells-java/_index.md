@@ -170,20 +170,20 @@ Les prochaines étapes incluent l’expérimentation de différents types de fic
 
 ## Section FAQ (H2)
 
-1. **Comment gérer les mots de passe incorrects ?**
-   - Utiliser la gestion des exceptions autour du `detectFileFormat` méthode pour gérer les erreurs avec élégance.
+**Comment gérer les mots de passe incorrects ?**  
+Utiliser la gestion des exceptions autour du `detectFileFormat` méthode pour gérer les erreurs avec élégance.
 
-2. **Aspose.Cells peut-il détecter tous les formats de fichiers ?**
-   - Il prend en charge de nombreux formats, mais vérifiez toujours les mises à jour ou la documentation pour connaître les éventuelles limitations.
+**Aspose.Cells peut-il détecter tous les formats de fichiers ?**  
+Il prend en charge de nombreux formats, mais vérifiez toujours les mises à jour ou la documentation pour connaître les éventuelles limitations.
 
-3. **Quelle est la meilleure façon de gérer des fichiers volumineux avec Aspose.Cells ?**
-   - Traitez les fichiers par morceaux et utilisez des techniques efficaces de gestion de la mémoire.
+**Quelle est la meilleure façon de gérer des fichiers volumineux avec Aspose.Cells ?**  
+Traitez les fichiers par morceaux et utilisez des techniques efficaces de gestion de la mémoire.
 
-4. **Est-il possible d’automatiser ce processus sur plusieurs fichiers ?**
-   - Oui, en parcourant un répertoire de fichiers et en appliquant la logique de détection par programmation.
+**Est-il possible d’automatiser ce processus sur plusieurs fichiers ?**  
+Oui, en parcourant un répertoire de fichiers et en appliquant la logique de détection par programmation.
 
-5. **Que faire si j’ai besoin d’assistance pour des formats de fichiers supplémentaires ?**
-   - Explorez les autres bibliothèques d'Aspose ou contactez-les [forum d'assistance](https://forum.aspose.com/c/cells/9) à titre indicatif.
+**Que faire si j’ai besoin d’assistance pour des formats de fichiers supplémentaires ?**  
+Explorez les autres bibliothèques d'Aspose ou contactez-les [forum d'assistance](https://forum.aspose.com/c/cells/9) à titre indicatif.
 
 ## Ressources
 

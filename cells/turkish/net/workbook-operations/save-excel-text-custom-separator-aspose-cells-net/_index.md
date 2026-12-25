@@ -149,20 +149,20 @@ Bu çözümü projelerinize uygulamaya hazır mısınız? Bugün başlayın!
 
 ## SSS Bölümü
 
-1. **Aspose.Cells for .NET'i nasıl kurarım?**
-   - Yukarıda açıklandığı gibi NuGet Paket Yöneticisini veya .NET CLI'yi kullanın.
+**Aspose.Cells for .NET'i nasıl kurarım?**  
+Yukarıda açıklandığı gibi NuGet Paket Yöneticisini veya .NET CLI'yi kullanın.
 
-2. **Aspose.Cells'i hem .NET Framework hem de .NET Core ile kullanabilir miyim?**
-   - Evet, .NET Core ve .NET 5/6+ dahil olmak üzere birden fazla framework'ü destekler.
+**Aspose.Cells'i hem .NET Framework hem de .NET Core ile kullanabilir miyim?**  
+Evet, .NET Core ve .NET 5/6+ dahil olmak üzere birden fazla framework'ü destekler.
 
-3. **Metin dosyalarını kaydederken hangi ayırıcıları kullanabilirim?**
-   - Yaygın ayırıcılar arasında virgül (`,`), noktalı virgül (`;`), sekmeler (`\t`), vesaire.
+**Metin dosyalarını kaydederken hangi ayırıcıları kullanabilirim?**  
+Yaygın ayırıcılar arasında virgül (`,`), noktalı virgül (`;`), sekmeler (`\t`), vesaire.
 
-4. **Aspose.Cells'in test için ücretsiz bir sürümü var mı?**
-   - Deneme sürümü mevcut olup, geçici lisans talebinde de bulunabilirsiniz.
+**Aspose.Cells'in test için ücretsiz bir sürümü var mı?**  
+Deneme sürümü mevcut olup, geçici lisans talebinde de bulunabilirsiniz.
 
-5. **Dosya dönüştürme sırasında hatalarla karşılaşırsam ne yapmalıyım?**
-   - Dizin yollarınızı kontrol edin, Excel dosyasının erişilebilir olduğundan emin olun ve ayırıcı karakterin geçerli olduğundan emin olun.
+**Dosya dönüştürme sırasında hatalarla karşılaşırsam ne yapmalıyım?**  
+Dizin yollarınızı kontrol edin, Excel dosyasının erişilebilir olduğundan emin olun ve ayırıcı karakterin geçerli olduğundan emin olun.
 
 ## Kaynaklar
 

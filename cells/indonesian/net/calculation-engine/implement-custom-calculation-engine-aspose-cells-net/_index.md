@@ -155,20 +155,20 @@ Tutorial ini memandu Anda dalam menerapkan mesin kalkulasi kustom di .NET menggu
 
 ## GYIK szekció
 
-1. **Hogyan telepíthetem az Aspose.Cells for .NET-et?**
-   - Gunakan .NET CLI atau Manajer Paket seperti yang dijelaskan di bagian Penyiapan.
+**Hogyan telepíthetem az Aspose.Cells for .NET-et?**  
+Gunakan .NET CLI atau Manajer Paket seperti yang dijelaskan di bagian Penyiapan.
 
-2. **Dapatkah saya menggunakan uji coba gratis Aspose.Cells?**
-   - Ya, unduh dan jelajahi fungsionalitas terbatas dengan uji coba gratis.
+**Dapatkah saya menggunakan uji coba gratis Aspose.Cells?**  
+Ya, unduh dan jelajahi fungsionalitas terbatas dengan uji coba gratis.
 
-3. **Mi az `CalcModeType.Manual` digunakan untuk?**
-   - Fitur ini mengatur buku kerja ke mode perhitungan manual yang memungkinkan kontrol kapan rumus dihitung ulang.
+**Mi az `CalcModeType.Manual` digunakan untuk?**  
+Fitur ini mengatur buku kerja ke mode perhitungan manual yang memungkinkan kontrol kapan rumus dihitung ulang.
 
-4. **Bagaimana cara menyimpan buku kerja saya dalam format yang berbeda?**
-   - Használd a `Save` metode kelas Buku Kerja dan tentukan format file yang diinginkan.
+**Bagaimana cara menyimpan buku kerja saya dalam format yang berbeda?**  
+Használd a `Save` metode kelas Buku Kerja dan tentukan format file yang diinginkan.
 
-5. **Bisakah fitur ini diintegrasikan dengan aplikasi .NET lainnya?**
-   - Tentu saja! Aspose.Cells dapat dimasukkan ke dalam aplikasi apa pun yang mendukung pustaka .NET.
+**Bisakah fitur ini diintegrasikan dengan aplikasi .NET lainnya?**  
+Tentu saja! Aspose.Cells dapat dimasukkan ke dalam aplikasi apa pun yang mendukung pustaka .NET.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

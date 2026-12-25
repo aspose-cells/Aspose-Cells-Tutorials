@@ -176,20 +176,20 @@ wr.ToImage(outputDir + "out_whole_printingxps.out.xps");
 
 ## 常见问题解答部分
 
-1. **XPS 和 PDF 有什么区别？**
-   - 两者都是固定布局的文档格式，但 XPS 与 Windows 的打印架构更加一致。
+**XPS 和 PDF 有什么区别？**  
+两者都是固定布局的文档格式，但 XPS 与 Windows 的打印架构更加一致。
 
-2. **我可以使用 Aspose.Cells 将 Excel 转换为其他图像格式吗？**
-   - 是的，您可以配置 `ImageOrPrintOptions` 以 PNG 或 JPEG 等各种图像格式保存。
+**我可以使用 Aspose.Cells 将 Excel 转换为其他图像格式吗？**  
+是的，您可以配置 `ImageOrPrintOptions` 以 PNG 或 JPEG 等各种图像格式保存。
 
-3. **如何处理大型应用程序的许可？**
-   - 对于企业使用，请考虑从购买商业许可证 [Aspose](https://purchase。aspose.com/buy).
+**如何处理大型应用程序的许可？**  
+对于企业使用，请考虑从购买商业许可证 [Aspose](https://purchase。aspose.com/buy).
 
-4. **渲染大型工作簿时有什么限制吗？**
-   - 渲染非常大的工作簿可能需要优化以有效地管理内存使用情况。
+**渲染大型工作簿时有什么限制吗？**  
+渲染非常大的工作簿可能需要优化以有效地管理内存使用情况。
 
-5. **如何解决 Aspose.Cells 的问题？**
-   - 查阅综合文档或与 [Aspose 社区论坛](https://forum.aspose.com/c/cells/9) 以获得支持。
+**如何解决 Aspose.Cells 的问题？**  
+查阅综合文档或与 [Aspose 社区论坛](https://forum.aspose.com/c/cells/9) 以获得支持。
 
 ## 资源
 

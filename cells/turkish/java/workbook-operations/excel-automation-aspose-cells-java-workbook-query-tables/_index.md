@@ -159,16 +159,21 @@ Bir sonraki adımı atmaya hazır mısınız? Bu çözümleri bugün projelerini
 ## SSS Bölümü
 
 ### Sıkça Sorulan Sorular:
-1. **Aspose.Cells'i kullanarak büyük Excel dosyalarını nasıl verimli bir şekilde işleyebilirim?**
-   - Performansı optimize etmek için toplu işlem ve bellek yönetimi tekniklerini kullanın.
-2. **Sorgu tablolarını programlı olarak yenileyebilir miyim?**
-   - Evet, kullanabilirsiniz `QueryTable.refresh()` Gerektiğinde verileri güncelleme yöntemi.
-3. **Geçici lisans ile satın alınan lisans arasındaki fark nedir?**
-   - Geçici lisans, test amaçlı değerlendirme sınırlamalarını ortadan kaldırırken, satın alınan lisans kısıtlama olmaksızın tam erişim sağlar.
-4. **Aspose.Cells Java Excel dosyalarının tüm sürümleriyle uyumlu mudur?**
-   - Evet, XLS, XLSX ve daha fazlası dahil olmak üzere çeşitli Excel dosya formatlarını destekler.
-5. **Çalışma kitaplarını yüklerken karşılaşılan genel sorunları nasıl çözebilirim?**
-   - Dosya yolunun doğru olduğundan emin olun, dosya bozulmasını kontrol edin veya hata düzeltmeleri için en son Aspose.Cells sürümüne güncelleyin.
+
+**Aspose.Cells'i kullanarak büyük Excel dosyalarını nasıl verimli bir şekilde işleyebilirim?**  
+Performansı optimize etmek için toplu işlem ve bellek yönetimi tekniklerini kullanın.
+
+**Sorgu tablolarını programlı olarak yenileyebilir miyim?**  
+Evet, kullanabilirsiniz `QueryTable.refresh()` Gerektiğinde verileri güncelleme yöntemi.
+
+**Geçici lisans ile satın alınan lisans arasındaki fark nedir?**  
+Geçici lisans, test amaçlı değerlendirme sınırlamalarını ortadan kaldırırken, satın alınan lisans kısıtlama olmaksızın tam erişim sağlar.
+
+**Aspose.Cells Java Excel dosyalarının tüm sürümleriyle uyumlu mudur?**  
+Evet, XLS, XLSX ve daha fazlası dahil olmak üzere çeşitli Excel dosya formatlarını destekler.
+
+**Çalışma kitaplarını yüklerken karşılaşılan genel sorunları nasıl çözebilirim?**  
+Dosya yolunun doğru olduğundan emin olun, dosya bozulmasını kontrol edin veya hata düzeltmeleri için en son Aspose.Cells sürümüne güncelleyin.
 
 ## Kaynaklar
 - [Aspose.Cells Java Belgeleri](https://reference.aspose.com/cells/java/)

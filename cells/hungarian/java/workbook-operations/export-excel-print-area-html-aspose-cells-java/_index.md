@@ -198,20 +198,20 @@ Készen áll a megoldások megvalósítására? Merüljön el a(z) ... által bi
 
 ## GYIK szekció
 
-1. **Hogyan kezelhetek nagy Excel fájlokat az Aspose.Cells segítségével?**  
-   Használjon streamelési API-kat, vagy dolgozza fel az adatokat darabokban a memória hatékony kezeléséhez.
+**Hogyan kezelhetek nagy Excel fájlokat az Aspose.Cells segítségével?**  
+Használjon streamelési API-kat, vagy dolgozza fel az adatokat darabokban a memória hatékony kezeléséhez.
 
-2. **Exportálhatok egyszerre több munkalapot?**  
-   Igen, ismételje meg a `WorksheetCollection` és a beállításokat egyenként alkalmazza.
+**Exportálhatok egyszerre több munkalapot?**  
+Igen, ismételje meg a `WorksheetCollection` és a beállításokat egyenként alkalmazza.
 
-3. **Mit tegyek, ha a nyomtatási terület exportálása hibás?**  
-   Mentés előtt ellenőrizze a tartomány szintaxisát, és győződjön meg arról, hogy helyesen van beállítva.
+**Mit tegyek, ha a nyomtatási terület exportálása hibás?**  
+Mentés előtt ellenőrizze a tartomány szintaxisát, és győződjön meg arról, hogy helyesen van beállítva.
 
-4. **Az Aspose.Cells kompatibilis az összes Excel formátummal?**  
-   Igen, támogatja a különféle formátumokat, például az XLS, XLSX, CSV és egyebeket.
+**Az Aspose.Cells kompatibilis az összes Excel formátummal?**  
+Igen, támogatja a különféle formátumokat, például az XLS, XLSX, CSV és egyebeket.
 
-5. **Hol találok további példákat az Aspose.Cells Java-hoz?**  
-   Látogassa meg a [hivatalos dokumentáció](https://reference.aspose.com/cells/java/) vagy böngésszen a kódmintáikon [GitHub adattár](https://github.com/aspose-cells/Aspose.Cells-for-Java).
+**Hol találok további példákat az Aspose.Cells Java-hoz?**  
+Látogassa meg a [hivatalos dokumentáció](https://reference.aspose.com/cells/java/) vagy böngésszen a kódmintáikon [GitHub adattár](https://github.com/aspose-cells/Aspose.Cells-for-Java).
 
 ## Erőforrás
 

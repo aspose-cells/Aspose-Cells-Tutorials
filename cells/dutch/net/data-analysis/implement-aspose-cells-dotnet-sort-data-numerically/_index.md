@@ -141,20 +141,20 @@ Klaar om deze oplossing te implementeren? Probeer het vandaag nog!
 
 ## FAQ-sectie
 
-1. **Wat is het belangrijkste voordeel van het gebruik van Aspose.Cells voor .NET voor het sorteren van gegevens?**
-   - Het biedt een robuust raamwerk voor het programmatisch verwerken van Excel-bestanden met hoge prestaties en nauwkeurigheid, wat vooral handig is bij grote datasets.
+**Wat is het belangrijkste voordeel van het gebruik van Aspose.Cells voor .NET voor het sorteren van gegevens?**  
+Het biedt een robuust raamwerk voor het programmatisch verwerken van Excel-bestanden met hoge prestaties en nauwkeurigheid, wat vooral handig is bij grote datasets.
 
-2. **Kan ik gegevens tegelijkertijd over meerdere kolommen sorteren?**
-   - Ja, u kunt meerdere sleutels aan uw sorteerobject toevoegen om sortering over meerdere kolommen te realiseren.
+**Kan ik gegevens tegelijkertijd over meerdere kolommen sorteren?**  
+Ja, u kunt meerdere sleutels aan uw sorteerobject toevoegen om sortering over meerdere kolommen te realiseren.
 
-3. **Hoe zorg ik ervoor dat mijn gegevens numeriek in plaats van alfabetisch worden gesorteerd?**
-   - Gebruik de `SortAsNumber` Eigenschap van de klasse DataSorter om numerieke sortering af te dwingen.
+**Hoe zorg ik ervoor dat mijn gegevens numeriek in plaats van alfabetisch worden gesorteerd?**  
+Gebruik de `SortAsNumber` Eigenschap van de klasse DataSorter om numerieke sortering af te dwingen.
 
-4. **Wat moet ik doen als mijn dataset te groot is en prestatieproblemen veroorzaakt?**
-   - Optimaliseer door het sorteerbereik te beperken en beheer het geheugengebruik effectief.
+**Wat moet ik doen als mijn dataset te groot is en prestatieproblemen veroorzaakt?**  
+Optimaliseer door het sorteerbereik te beperken en beheer het geheugengebruik effectief.
 
-5. **Is Aspose.Cells compatibel met alle versies van Excel-bestanden?**
-   - Ja, het ondersteunt een breed scala aan Excel-bestandsindelingen, inclusief oudere versies zoals XLS.
+**Is Aspose.Cells compatibel met alle versies van Excel-bestanden?**  
+Ja, het ondersteunt een breed scala aan Excel-bestandsindelingen, inclusief oudere versies zoals XLS.
 
 ## Bronnen
 - [Aspose.Cells voor .NET-documentatie](https://reference.aspose.com/cells/net/)

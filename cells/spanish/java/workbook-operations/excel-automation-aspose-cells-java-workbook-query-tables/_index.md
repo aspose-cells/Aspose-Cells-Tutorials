@@ -159,16 +159,21 @@ En este tutorial, hemos explorado cómo cargar libros de trabajo desde archivos 
 ## Sección de preguntas frecuentes
 
 ### Preguntas frecuentes:
-1. **¿Cómo puedo manejar archivos grandes de Excel de manera eficiente usando Aspose.Cells?**
-   - Utilice técnicas de procesamiento por lotes y gestión de memoria para optimizar el rendimiento.
-2. **¿Puedo actualizar las tablas de consulta mediante programación?**
-   - Sí, puedes utilizarlo `QueryTable.refresh()` Método para actualizar los datos según sea necesario.
-3. **¿Cuál es la diferencia entre una licencia temporal y una licencia comprada?**
-   - Una licencia temporal elimina las limitaciones de evaluación para fines de prueba, mientras que una licencia comprada proporciona acceso completo sin restricciones.
-4. **¿Aspose.Cells Java es compatible con todas las versiones de archivos Excel?**
-   - Sí, admite varios formatos de archivos Excel, incluidos XLS, XLSX y más.
-5. **¿Cómo resuelvo problemas comunes al cargar libros de trabajo?**
-   - Asegúrese de que la ruta del archivo sea correcta, verifique si hay daños en el archivo o actualice a la última versión de Aspose.Cells para corregir errores.
+
+**¿Cómo puedo manejar archivos grandes de Excel de manera eficiente usando Aspose.Cells?**  
+Utilice técnicas de procesamiento por lotes y gestión de memoria para optimizar el rendimiento.
+
+**¿Puedo actualizar las tablas de consulta mediante programación?**  
+Sí, puedes utilizarlo `QueryTable.refresh()` Método para actualizar los datos según sea necesario.
+
+**¿Cuál es la diferencia entre una licencia temporal y una licencia comprada?**  
+Una licencia temporal elimina las limitaciones de evaluación para fines de prueba, mientras que una licencia comprada proporciona acceso completo sin restricciones.
+
+**¿Aspose.Cells Java es compatible con todas las versiones de archivos Excel?**  
+Sí, admite varios formatos de archivos Excel, incluidos XLS, XLSX y más.
+
+**¿Cómo resuelvo problemas comunes al cargar libros de trabajo?**  
+Asegúrese de que la ruta del archivo sea correcta, verifique si hay daños en el archivo o actualice a la última versión de Aspose.Cells para corregir errores.
 
 ## Recursos
 - [Documentación de Java de Aspose.Cells](https://reference.aspose.com/cells/java/)

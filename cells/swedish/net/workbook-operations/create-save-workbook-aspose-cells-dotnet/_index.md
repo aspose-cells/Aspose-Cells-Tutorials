@@ -136,16 +136,21 @@ Du har nu lärt dig hur du skapar, anpassar och sparar en Excel-arbetsbok med As
 För att ytterligare förbättra dina färdigheter kan du utforska ytterligare funktioner i Aspose.Cells, såsom diagramskapande, dataimport/export och avancerade formateringsalternativ.
 
 ## FAQ-sektion
-1. **Hur kan jag lägga till flera etiketter?**
-   - Använd en loop för att skapa och konfigurera varje etikett individuellt.
-2. **Kan jag ändra arbetsbokens format (t.ex. XLSX)?**
-   - Ja, ange önskat format i sparmetoden som `workbook.Save(OutputDir + "/book1.xlsx");`.
-3. **Vad händer om min arbetsbok inte sparas korrekt?**
-   - Kontrollera filbehörigheterna och se till att sökvägarna är korrekta.
-4. **Hur hanterar jag fel när jag skapar en arbetsbok?**
-   - Implementera try-catch-block för att hantera undantag på ett smidigt sätt.
-5. **Är Aspose.Cells tillgängligt för andra språk än C#?**
-   - Ja, den stöder flera .NET-kompatibla språk.
+
+**Hur kan jag lägga till flera etiketter?**  
+Använd en loop för att skapa och konfigurera varje etikett individuellt.
+
+**Kan jag ändra arbetsbokens format (t.ex. XLSX)?**  
+Ja, ange önskat format i sparmetoden som `workbook.Save(OutputDir + "/book1.xlsx");`.
+
+**Vad händer om min arbetsbok inte sparas korrekt?**  
+Kontrollera filbehörigheterna och se till att sökvägarna är korrekta.
+
+**Hur hanterar jag fel när jag skapar en arbetsbok?**  
+Implementera try-catch-block för att hantera undantag på ett smidigt sätt.
+
+**Är Aspose.Cells tillgängligt för andra språk än C#?**  
+Ja, den stöder flera .NET-kompatibla språk.
 
 ## Resurser
 - [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/)

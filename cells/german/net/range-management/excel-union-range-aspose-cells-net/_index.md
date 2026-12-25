@@ -181,20 +181,20 @@ In diesem Tutorial haben wir die Erstellung und Verwendung von Union-Bereichen i
 
 ## FAQ-Bereich
 
-1. **Was ist ein Vereinigungsbereich in Excel?**
-   - Mit einem Vereinigungsbereich können Sie mehrere nicht zusammenhängende Zellbereiche als einen einzigen behandeln, wodurch die Datenmanipulation über verschiedene Spalten hinweg vereinfacht wird.
+**Was ist ein Vereinigungsbereich in Excel?**  
+Mit einem Vereinigungsbereich können Sie mehrere nicht zusammenhängende Zellbereiche als einen einzigen behandeln, wodurch die Datenmanipulation über verschiedene Spalten hinweg vereinfacht wird.
 
-2. **Wie installiere ich Aspose.Cells für .NET?**
-   - Verwenden Sie die bereitgestellten Installationsbefehle über die .NET CLI oder die NuGet Package Manager-Konsole.
+**Wie installiere ich Aspose.Cells für .NET?**  
+Verwenden Sie die bereitgestellten Installationsbefehle über die .NET CLI oder die NuGet Package Manager-Konsole.
 
-3. **Kann ich Aspose.Cells mit großen Datensätzen verwenden?**
-   - Ja, aber ziehen Sie die Verarbeitung in Blöcken in Betracht, um die Speichernutzung effektiv zu verwalten.
+**Kann ich Aspose.Cells mit großen Datensätzen verwenden?**  
+Ja, aber ziehen Sie die Verarbeitung in Blöcken in Betracht, um die Speichernutzung effektiv zu verwalten.
 
-4. **Was passiert, wenn sich mein Vereinigungsbereich über mehrere Blätter erstreckt?**
-   - Derzeit sind Vereinigungsbereiche auf Zellen innerhalb desselben Arbeitsblatts beschränkt. Erwägen Sie für Operationen mit mehreren Blättern alternative Strategien oder manuelle Methoden.
+**Was passiert, wenn sich mein Vereinigungsbereich über mehrere Blätter erstreckt?**  
+Derzeit sind Vereinigungsbereiche auf Zellen innerhalb desselben Arbeitsblatts beschränkt. Erwägen Sie für Operationen mit mehreren Blättern alternative Strategien oder manuelle Methoden.
 
-5. **Gibt es eine Begrenzung für die Anzahl der Bereiche, die ich in eine Union einschließen kann?**
-   - Obwohl Aspose.Cells die Anzahl der Bereiche nicht explizit begrenzt, kann es bei einer übermäßigen Anzahl großer und komplexer Vereinigungen zu Leistungseinbußen kommen.
+**Gibt es eine Begrenzung für die Anzahl der Bereiche, die ich in eine Union einschließen kann?**  
+Obwohl Aspose.Cells die Anzahl der Bereiche nicht explizit begrenzt, kann es bei einer übermäßigen Anzahl großer und komplexer Vereinigungen zu Leistungseinbußen kommen.
 
 ## Ressourcen
 

@@ -123,16 +123,21 @@ You've learned how to manipulate Excel tab visibility using Aspose.Cells for Jav
 **Next Steps**: Integrate tab display functionality into a larger application or automate your report generation process with this new capability!
 
 ## FAQ Section
-1. **How do I hide tabs instead of showing them?**
-   - Set `showTabs` to `false`: `workbook.getSettings().setShowTabs(false);`
-2. **What file formats does Aspose.Cells support?**
-   - It supports various formats like XLS, XLSX, CSV, and more.
-3. **Can I use Aspose.Cells with other Java libraries?**
-   - Yes, it integrates well with libraries for tasks like database connectivity or web service creation.
-4. **What if my application throws a `FileNotFoundException` when loading an Excel file?**
-   - Ensure the file path is correct and that the file exists at the specified location.
-5. **How can I optimize performance when processing large files?**
-   - Consider using Aspose.Cells' streaming API to handle data in chunks rather than loading entire workbooks into memory.
+
+**How do I hide tabs instead of showing them?**  
+Set `showTabs` to `false`: `workbook.getSettings().setShowTabs(false);`
+
+**What file formats does Aspose.Cells support?**  
+It supports various formats like XLS, XLSX, CSV, and more.
+
+**Can I use Aspose.Cells with other Java libraries?**  
+Yes, it integrates well with libraries for tasks like database connectivity or web service creation.
+
+**What if my application throws a `FileNotFoundException` when loading an Excel file?**  
+Ensure the file path is correct and that the file exists at the specified location.
+
+**How can I optimize performance when processing large files?**  
+Consider using Aspose.Cells' streaming API to handle data in chunks rather than loading entire workbooks into memory.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/cells/java/)

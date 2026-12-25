@@ -174,20 +174,20 @@ Neste tutorial, você aprendeu a otimizar as propriedades do segmentador do Exce
 
 ## Seção de perguntas frequentes
 
-1. **Qual é a diferença entre fatiadores flutuantes e fixos?**
-   - Segmentadores flutuantes podem ser movidos pela planilha, enquanto segmentadores fixos permanecem ancorados em células específicas.
+**Qual é a diferença entre fatiadores flutuantes e fixos?**  
+Segmentadores flutuantes podem ser movidos pela planilha, enquanto segmentadores fixos permanecem ancorados em células específicas.
 
-2. **Posso usar segmentadores em arquivos do Excel criados sem tabelas?**
-   - Segmentadores geralmente são vinculados a tabelas ou tabelas dinâmicas. Talvez seja necessário converter seus dados para um formato de tabela primeiro.
+**Posso usar segmentadores em arquivos do Excel criados sem tabelas?**  
+Segmentadores geralmente são vinculados a tabelas ou tabelas dinâmicas. Talvez seja necessário converter seus dados para um formato de tabela primeiro.
 
-3. **Como obtenho uma licença temporária para o Aspose.Cells?**
-   - Visita [Página de licença temporária da Aspose](https://purchase.aspose.com/temporary-license/) e siga as instruções fornecidas.
+**Como obtenho uma licença temporária para o Aspose.Cells?**  
+Visita [Página de licença temporária da Aspose](https://purchase.aspose.com/temporary-license/) e siga as instruções fornecidas.
 
-4. **Quais são alguns erros comuns ao adicionar segmentadores programaticamente?**
-   - Certifique-se de que seu arquivo Excel contenha tabelas ou tabelas dinâmicas válidas. Referências de tabela incorretas podem levar a exceções de tempo de execução.
+**Quais são alguns erros comuns ao adicionar segmentadores programaticamente?**  
+Certifique-se de que seu arquivo Excel contenha tabelas ou tabelas dinâmicas válidas. Referências de tabela incorretas podem levar a exceções de tempo de execução.
 
-5. **Posso alterar os estilos do segmentador programaticamente?**
-   - Sim, o Aspose.Cells permite que você personalize estilos de segmentação usando várias propriedades e métodos.
+**Posso alterar os estilos do segmentador programaticamente?**  
+Sim, o Aspose.Cells permite que você personalize estilos de segmentação usando várias propriedades e métodos.
 
 ## Recursos
 - [Documentação do Aspose.Cells](https://reference.aspose.com/cells/net/)

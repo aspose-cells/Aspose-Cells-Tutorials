@@ -174,20 +174,20 @@ workbook.Save(outputDir + "AddWebExtension_Out.xlsx");
 
 ## 常見問題部分
 
-1. **Excel 中的 Web 擴充功能是什麼？**
-   - Web 擴充功能將外部網站或應用程式整合到 Excel 工作簿中，讓使用者無需離開 Excel 即可存取其他功能。
+**Excel 中的 Web 擴充功能是什麼？**  
+Web 擴充功能將外部網站或應用程式整合到 Excel 工作簿中，讓使用者無需離開 Excel 即可存取其他功能。
 
-2. **如何取得 Aspose.Cells 的授權？**
-   - 透過申請臨時許可證 [臨時執照](https://purchase.aspose.com/temporary-license/) 頁。要購買完整許可證，請訪問 [購買 Aspose](https://purchase。aspose.com/buy).
+**如何取得 Aspose.Cells 的授權？**  
+透過申請臨時許可證 [臨時執照](https://purchase.aspose.com/temporary-license/) 頁。要購買完整許可證，請訪問 [購買 Aspose](https://purchase。aspose.com/buy).
 
-3. **我可以為工作簿新增多個任務窗格嗎？**
-   - 是的，您可以新增多個任務窗格並針對不同的 Web 擴充功能獨立配置它們。
+**我可以為工作簿新增多個任務窗格嗎？**  
+是的，您可以新增多個任務窗格並針對不同的 Web 擴充功能獨立配置它們。
 
-4. **使用 Aspose.Cells for .NET 有限制嗎？**
-   - 雖然 Aspose.Cells 提供了廣泛的功能，但它需要適當的許可才能在試用期之後使用全部功能。
+**使用 Aspose.Cells for .NET 有限制嗎？**  
+雖然 Aspose.Cells 提供了廣泛的功能，但它需要適當的許可才能在試用期之後使用全部功能。
 
-5. **如何解決任務窗格可見性問題？**
-   - 確保 `IsVisible` 設定為 true 並驗證您的 Excel 版本是否支援任務窗格。
+**如何解決任務窗格可見性問題？**  
+確保 `IsVisible` 設定為 true 並驗證您的 Excel 版本是否支援任務窗格。
 
 ## 資源
 

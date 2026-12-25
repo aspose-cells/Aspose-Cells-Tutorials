@@ -132,16 +132,21 @@ Du har lärt dig hur du skapar och konfigurerar en Excel-arbetsbok med Aspose.Ce
 - Utforska Aspose.Cells-dokumentationen för ytterligare funktioner.
 
 ## FAQ-sektion
-1. **Hur installerar jag Aspose.Cells i Visual Studio?**
-   - Använd .NET CLI eller pakethanteraren som visas ovan.
-2. **Kan jag ändra befintliga Excel-filer?**
-   - Ja, ladda en befintlig fil med `new Workbook("path_to_file.xlsx")`.
-3. **Vilka är de primära funktionerna hos Aspose.Cells för .NET?**
-   - Det gör det möjligt att skapa, modifiera och spara Excel-kalkylblad programmatiskt.
-4. **Hur hanterar jag stora datamängder effektivt?**
-   - Använd strömmar och batch-operationer för att hantera minnesanvändningen effektivt.
-5. **Är Aspose.Cells gratis att använda?**
-   - En testversion finns tillgänglig, men en licens krävs för kommersiellt bruk.
+
+**Hur installerar jag Aspose.Cells i Visual Studio?**  
+Använd .NET CLI eller pakethanteraren som visas ovan.
+
+**Kan jag ändra befintliga Excel-filer?**  
+Ja, ladda en befintlig fil med `new Workbook("path_to_file.xlsx")`.
+
+**Vilka är de primära funktionerna hos Aspose.Cells för .NET?**  
+Det gör det möjligt att skapa, modifiera och spara Excel-kalkylblad programmatiskt.
+
+**Hur hanterar jag stora datamängder effektivt?**  
+Använd strömmar och batch-operationer för att hantera minnesanvändningen effektivt.
+
+**Är Aspose.Cells gratis att använda?**  
+En testversion finns tillgänglig, men en licens krävs för kommersiellt bruk.
 
 ## Resurser
 - [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/)

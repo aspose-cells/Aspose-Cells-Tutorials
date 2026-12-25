@@ -194,20 +194,20 @@ Cobalah menerapkan penyesuaian ini dalam proyek Anda dan lihat bagaimana penyesu
 
 ## GYIK szekció (H2)
 
-1. **Bagaimana cara menginstal Aspose.Cells untuk Java?**
-   - Gunakan dependensi Maven atau Gradle seperti diuraikan di atas.
-   
-2. **Bisakah saya menyesuaikan lebih dari satu warna dalam satu waktu?**
-   - Ya, ulangi indeks untuk menambahkan beberapa warna khusus.
+**Bagaimana cara menginstal Aspose.Cells untuk Java?**  
+Gunakan dependensi Maven atau Gradle seperti diuraikan di atas.
 
-3. **Bagaimana jika indeks yang ditentukan sudah terisi?**
-   - Pilih indeks yang tersedia atau hapus warna yang ada menggunakan `removePaletteColor`.
+**Bisakah saya menyesuaikan lebih dari satu warna dalam satu waktu?**  
+Ya, ulangi indeks untuk menambahkan beberapa warna khusus.
 
-4. **Apakah Aspose.Cells kompatibel dengan IDE Java lainnya?**
-   - Kompatibel dengan IDE populer seperti IntelliJ IDEA dan Eclipse.
-   
-5. **Bagaimana cara menangani kesalahan saat mengakses sel?**
-   - Gunakan blok try-catch untuk mengelola pengecualian dengan baik.
+**Bagaimana jika indeks yang ditentukan sudah terisi?**  
+Pilih indeks yang tersedia atau hapus warna yang ada menggunakan `removePaletteColor`.
+
+**Apakah Aspose.Cells kompatibel dengan IDE Java lainnya?**  
+Kompatibel dengan IDE populer seperti IntelliJ IDEA dan Eclipse.
+
+**Bagaimana cara menangani kesalahan saat mengakses sel?**  
+Gunakan blok try-catch untuk mengelola pengecualian dengan baik.
 
 ## Erőforrás
 

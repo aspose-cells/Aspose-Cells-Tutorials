@@ -156,16 +156,21 @@ Otimizar o desempenho ao trabalhar com arquivos grandes do Excel é essencial:
 Ao dominar o Aspose.Cells para Java, você desbloqueia um poderoso conjunto de ferramentas para manipulação de arquivos do Excel. Seja automatizando relatórios ou consolidando dados, essas habilidades podem otimizar significativamente seu fluxo de trabalho. Para explorar ainda mais os recursos do Aspose.Cells, considere explorar o [documentação oficial](https://reference.aspose.com/cells/java/).
 
 ## Seção de perguntas frequentes
-1. **Como lidar com erros ao carregar arquivos?**
-   - Use blocos try-catch para gerenciar exceções como `FileNotFoundException`.
-2. **Posso converter arquivos do Excel para outros formatos usando o Aspose.Cells?**
-   - Sim, o Aspose.Cells suporta a exportação de pastas de trabalho para vários formatos, como PDF e CSV.
-3. **O que devo fazer se os nomes das minhas planilhas contiverem espaços?**
-   - Use aspas ao redor do nome da planilha ao chamar métodos como `addCopy`.
-4. **É possível manipular arquivos do Excel sem primeiro salvá-los no disco?**
-   - Sim, você pode trabalhar com fluxos diretamente usando o suporte do Aspose.Cells para manipulação de arquivos na memória.
-5. **Como posso garantir que meu aplicativo seja dimensionado de forma eficiente com arquivos grandes do Excel?**
-   - Otimize reduzindo operações desnecessárias e aproveitando técnicas de processamento em lote.
+
+**Como lidar com erros ao carregar arquivos?**  
+Use blocos try-catch para gerenciar exceções como `FileNotFoundException`.
+
+**Posso converter arquivos do Excel para outros formatos usando o Aspose.Cells?**  
+Sim, o Aspose.Cells suporta a exportação de pastas de trabalho para vários formatos, como PDF e CSV.
+
+**O que devo fazer se os nomes das minhas planilhas contiverem espaços?**  
+Use aspas ao redor do nome da planilha ao chamar métodos como `addCopy`.
+
+**É possível manipular arquivos do Excel sem primeiro salvá-los no disco?**  
+Sim, você pode trabalhar com fluxos diretamente usando o suporte do Aspose.Cells para manipulação de arquivos na memória.
+
+**Como posso garantir que meu aplicativo seja dimensionado de forma eficiente com arquivos grandes do Excel?**  
+Otimize reduzindo operações desnecessárias e aproveitando técnicas de processamento em lote.
 
 ## Recursos
 Para mais exploração:

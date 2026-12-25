@@ -136,20 +136,20 @@ Siap untuk membawa gaya Excel Anda ke tingkat berikutnya? Terapkan teknik ini ha
 
 ## GYIK szekció
 
-1. **Használhatom az Aspose.Cells-t licenc vásárlása nélkül?**  
-   Ya, Anda dapat memulai dengan uji coba gratis atau meminta lisensi sementara untuk tujuan evaluasi.
-   
-2. **Bagaimana penggunaan kembali gaya memengaruhi kinerja file?**  
-   Penggunaan kembali gaya mengurangi redundansi dan meningkatkan waktu muat dengan meminimalkan penggunaan sumber daya.
+**Használhatom az Aspose.Cells-t licenc vásárlása nélkül?**  
+Ya, Anda dapat memulai dengan uji coba gratis atau meminta lisensi sementara untuk tujuan evaluasi.
 
-3. **Apa saja masalah umum saat menerapkan gaya?**  
-   Pastikan referensi sel yang benar dan verifikasi bahwa `Style` objek dikonfigurasikan dengan benar sebelum aplikasi.
+**Bagaimana penggunaan kembali gaya memengaruhi kinerja file?**  
+Penggunaan kembali gaya mengurangi redundansi dan meningkatkan waktu muat dengan meminimalkan penggunaan sumber daya.
 
-4. **Bisakah saya menerapkan gaya ke beberapa lembar kerja sekaligus?**  
-   Ya, ulangi setiap lembar kerja dan terapkan gaya sesuai kebutuhan untuk konsistensi di seluruh dokumen.
+**Apa saja masalah umum saat menerapkan gaya?**  
+Pastikan referensi sel yang benar dan verifikasi bahwa `Style` objek dikonfigurasikan dengan benar sebelum aplikasi.
 
-5. **Apakah mungkin untuk mengembalikan gaya yang diterapkan?**  
-   Anda dapat menghapus atau mengganti gaya dengan menerapkan konfigurasi baru ke sel yang diinginkan.
+**Bisakah saya menerapkan gaya ke beberapa lembar kerja sekaligus?**  
+Ya, ulangi setiap lembar kerja dan terapkan gaya sesuai kebutuhan untuk konsistensi di seluruh dokumen.
+
+**Apakah mungkin untuk mengembalikan gaya yang diterapkan?**  
+Anda dapat menghapus atau mengganti gaya dengan menerapkan konfigurasi baru ke sel yang diinginkan.
 
 ## Erőforrás
 

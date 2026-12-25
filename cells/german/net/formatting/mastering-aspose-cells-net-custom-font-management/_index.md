@@ -148,16 +148,20 @@ Sie haben gelernt, wie Sie benutzerdefinierte Schriftartenordner einrichten und 
 
 ## FAQ-Bereich
 
-1. **Was ist, wenn meine benutzerdefinierten Schriftarten nicht geladen werden?**
-   - Stellen Sie sicher, dass die Schriftartverzeichnisse richtig angegeben und zugänglich sind.
-2. **Kann ich mehrere Schriftarten gleichzeitig ersetzen?**
-   - Ja, verwenden `SetFontSubstitutes` mit einer Reihe von Alternativen.
-3. **Gibt es Leistungseinbußen bei der Verwendung vieler Schriftartenordner?**
-   - Minimieren Sie die Anzahl der Verzeichnisse für eine optimale Leistung.
-4. **Wie gehe ich während der Entwicklung mit Lizenzproblemen um?**
-   - Fordern Sie eine temporäre Lizenz an, um die Funktionen von Aspose.Cells vollständig nutzen zu können.
-5. **Kann ich Schriftarten in Nur-Speicher-Anwendungen verwalten?**
-   - Ja, verwenden `MemoryFontSource` um Schriftarten direkt aus dem Speicher zu laden.
+**Was ist, wenn meine benutzerdefinierten Schriftarten nicht geladen werden?**  
+Stellen Sie sicher, dass die Schriftartverzeichnisse richtig angegeben und zugänglich sind.
+
+**Kann ich mehrere Schriftarten gleichzeitig ersetzen?**  
+Ja, verwenden `SetFontSubstitutes` mit einer Reihe von Alternativen.
+
+**Gibt es Leistungseinbußen bei der Verwendung vieler Schriftartenordner?**  
+Minimieren Sie die Anzahl der Verzeichnisse für eine optimale Leistung.
+
+**Wie gehe ich während der Entwicklung mit Lizenzproblemen um?**  
+Fordern Sie eine temporäre Lizenz an, um die Funktionen von Aspose.Cells vollständig nutzen zu können.
+
+**Kann ich Schriftarten in Nur-Speicher-Anwendungen verwalten?**  
+Ja, verwenden `MemoryFontSource` um Schriftarten direkt aus dem Speicher zu laden.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/cells/net/)

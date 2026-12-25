@@ -148,16 +148,20 @@ Fedezze fel az Aspose.Cells további formázási lehetőségeit, például a bet
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells .NET-hez?**
-   - Robusztus függvénytár Excel-fájlok programozott kezeléséhez.
-2. **Elforgathatom a szöveget bármilyen szöggel az Aspose.Cells segítségével?**
-   - Igen, a `RotationAngle` tulajdonság lehetővé teszi az egyéni szögek beállítását.
-3. **Szükséges licenc az Aspose.Cells használatához?**
-   - Bár próbaverzióval kiértékelhető, éles használathoz teljes licenc szükséges.
-4. **Hogyan menthetem el az Excel fájlt a módosítások után?**
-   - Használd a `Save()` a módszer `Workbook` osztályt a kívánt formátummal és elérési úttal.
-5. **Lehet egyszerre több cellára is szövegforgatást alkalmazni?**
-   - Igen, cellatartományon keresztül iterálhat, és stílusokat alkalmazhat egyenként vagy tömegesen.
+**Mi az Aspose.Cells .NET-hez?**  
+Robusztus függvénytár Excel-fájlok programozott kezeléséhez.
+
+**Elforgathatom a szöveget bármilyen szöggel az Aspose.Cells segítségével?**  
+Igen, a `RotationAngle` tulajdonság lehetővé teszi az egyéni szögek beállítását.
+
+**Szükséges licenc az Aspose.Cells használatához?**  
+Bár próbaverzióval kiértékelhető, éles használathoz teljes licenc szükséges.
+
+**Hogyan menthetem el az Excel fájlt a módosítások után?**  
+Használd a `Save()` a módszer `Workbook` osztályt a kívánt formátummal és elérési úttal.
+
+**Lehet egyszerre több cellára is szövegforgatást alkalmazni?**  
+Igen, cellatartományon keresztül iterálhat, és stílusokat alkalmazhat egyenként vagy tömegesen.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

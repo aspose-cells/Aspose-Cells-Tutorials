@@ -129,16 +129,21 @@ In diesem Tutorial haben wir gezeigt, wie Sie Excel-Diagramme mit Aspose.Cells f
 Versuchen Sie noch heute, diese Funktion zu implementieren und verbessern Sie Ihre Java-basierten Datenverarbeitungsfunktionen!
 
 ## FAQ-Bereich
-1. **Was ist SVG und warum wird es für Diagramme verwendet?**
-   - SVG (Scalable Vector Graphics) stellt sicher, dass die Bilder in jedem Maßstab klar bleiben, und ist daher ideal für Diagramme, die auf verschiedenen Geräten oder Druckmedien angezeigt werden.
-2. **Kann ich mit Aspose.Cells mehrere Diagramme aus einer einzigen Excel-Datei exportieren?**
-   - Ja, durchlaufen Sie die Diagrammsammlung in einem Arbeitsblatt, um jedes Diagramm einzeln zu exportieren.
-3. **Wie gehe ich beim Exportieren von Diagrammen mit großen Datensätzen um?**
-   - Optimieren Sie, indem Sie nur die wichtigsten Daten verarbeiten und zur Steigerung der Effizienz die Speicherverwaltungspraktiken von Java nutzen.
-4. **Ist die Nutzung von Aspose.Cells kostenlos?**
-   - Eine Testlizenz ist verfügbar, für die kommerzielle Nutzung ist jedoch der Kauf einer Volllizenz erforderlich.
-5. **Kann diese Methode in Webanwendungen verwendet werden?**
-   - Absolut! Exportierte SVGs lassen sich problemlos in HTML-Seiten oder andere Webtechnologien integrieren.
+
+**Was ist SVG und warum wird es für Diagramme verwendet?**  
+SVG (Scalable Vector Graphics) stellt sicher, dass die Bilder in jedem Maßstab klar bleiben, und ist daher ideal für Diagramme, die auf verschiedenen Geräten oder Druckmedien angezeigt werden.
+
+**Kann ich mit Aspose.Cells mehrere Diagramme aus einer einzigen Excel-Datei exportieren?**  
+Ja, durchlaufen Sie die Diagrammsammlung in einem Arbeitsblatt, um jedes Diagramm einzeln zu exportieren.
+
+**Wie gehe ich beim Exportieren von Diagrammen mit großen Datensätzen um?**  
+Optimieren Sie, indem Sie nur die wichtigsten Daten verarbeiten und zur Steigerung der Effizienz die Speicherverwaltungspraktiken von Java nutzen.
+
+**Ist die Nutzung von Aspose.Cells kostenlos?**  
+Eine Testlizenz ist verfügbar, für die kommerzielle Nutzung ist jedoch der Kauf einer Volllizenz erforderlich.
+
+**Kann diese Methode in Webanwendungen verwendet werden?**  
+Absolut! Exportierte SVGs lassen sich problemlos in HTML-Seiten oder andere Webtechnologien integrieren.
 
 ## Ressourcen
 - **Dokumentation:** [Aspose.Cells Java-Referenz](https://reference.aspose.com/cells/java/)

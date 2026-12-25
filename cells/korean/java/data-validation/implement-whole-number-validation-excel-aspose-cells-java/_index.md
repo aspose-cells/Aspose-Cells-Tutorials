@@ -162,16 +162,21 @@ tWorkbook.save(dataDir + "WNDValidation_out.xls", SaveFormat.EXCEL_97_TO_2003);
 다음 단계로는 Aspose.Cells가 제공하는 다른 유형의 데이터 검증을 탐색하거나 이러한 기능을 대규모 프로젝트에 통합하는 것이 포함될 수 있습니다.
 
 ## FAQ 섹션
-1. **Java용 Aspose.Cells란 무엇인가요?**
-   - Microsoft Office를 설치하지 않고도 Excel 파일을 프로그래밍 방식으로 관리할 수 있는 강력한 라이브러리입니다.
-2. **Aspose.Cells 기능을 어떻게 테스트할 수 있나요?**
-   - 무료 체험판을 사용해 기능을 자세히 살펴보고 테스트해 보세요.
-3. **Aspose.Cells를 사용하여 다양한 유형의 검증을 적용할 수 있나요?**
-   - 네, 정수 검증 외에도 날짜, 목록, 텍스트 길이, 사용자 정의 수식을 사용하여 데이터 검증을 수행할 수 있습니다.
-4. **Aspose.Cells를 설정할 때 흔히 발생하는 문제는 무엇인가요?**
-   - 프로젝트 종속성에 올바른 라이브러리 버전이 포함되어 있는지 확인하세요. 라이선스 파일(해당하는 경우)이 올바르게 구성되었는지 확인하세요.
-5. **Aspose.Cells에 대한 더 자세한 문서는 어디에서 찾을 수 있나요?**
-   - 방문하세요 [Java용 Aspose.Cells 문서](https://reference.aspose.com/cells/java/) 포괄적인 가이드와 API 참조를 확인하세요.
+
+**Java용 Aspose.Cells란 무엇인가요?**  
+Microsoft Office를 설치하지 않고도 Excel 파일을 프로그래밍 방식으로 관리할 수 있는 강력한 라이브러리입니다.
+
+**Aspose.Cells 기능을 어떻게 테스트할 수 있나요?**  
+무료 체험판을 사용해 기능을 자세히 살펴보고 테스트해 보세요.
+
+**Aspose.Cells를 사용하여 다양한 유형의 검증을 적용할 수 있나요?**  
+네, 정수 검증 외에도 날짜, 목록, 텍스트 길이, 사용자 정의 수식을 사용하여 데이터 검증을 수행할 수 있습니다.
+
+**Aspose.Cells를 설정할 때 흔히 발생하는 문제는 무엇인가요?**  
+프로젝트 종속성에 올바른 라이브러리 버전이 포함되어 있는지 확인하세요. 라이선스 파일(해당하는 경우)이 올바르게 구성되었는지 확인하세요.
+
+**Aspose.Cells에 대한 더 자세한 문서는 어디에서 찾을 수 있나요?**  
+방문하세요 [Java용 Aspose.Cells 문서](https://reference.aspose.com/cells/java/) 포괄적인 가이드와 API 참조를 확인하세요.
 
 ## 자원
 - **선적 서류 비치:** https://reference.aspose.com/cells/java/

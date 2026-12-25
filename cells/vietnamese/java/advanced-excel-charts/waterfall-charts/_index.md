@@ -139,21 +139,20 @@ Bạn có thể thêm nhiều series bằng cách gọi `chart.getNSeries().add(
 ### Tôi có thể tìm thêm tài nguyên và ví dụ cho Aspose.Cells cho Java ở đâu?
 Khám phá tài liệu đầy đủ tại tham chiếu API Aspose.Cells Java: [Aspose.Cells Java API reference](https://reference.aspose.com/cells/java/).
 
-## Câu hỏi thường gặp
-**Q: Làm thế nào để đặt phạm vi dữ liệu cho biểu đồ thác nước tài chính?**  
-A: Sử dụng phương thức `add` trên series của biểu đồ, truyền phạm vi ô chứa giá trị của bạn, ví dụ, `"B2:B6"`.
+### Làm thế nào để đặt phạm vi dữ liệu cho biểu đồ thác nước tài chính?
+Sử dụng phương thức `add` trên series của biểu đồ, truyền phạm vi ô chứa giá trị của bạn, ví dụ, `"B2:B6"`.
 
-**Q: Tôi có thể xuất workbook ra PDF thay vì XLSX không?**  
-A: Có, gọi `workbook.save("WaterfallChart.pdf", SaveFormat.PDF);` để tạo phiên bản PDF.
+### Tôi có thể xuất workbook ra PDF thay vì XLSX không?
+Có, gọi `workbook.save("WaterfallChart.pdf", SaveFormat.PDF);` để tạo phiên bản PDF.
 
-**Q: Nếu tôi cần tạo biểu đồ thác nước với nhiều danh mục hơn thì sao?**  
-A: Mở rộng phạm vi dữ liệu trong cả cột giá trị và cột danh mục, sau đó cập nhật các lời gọi `add` và `setCategoryData` cho phù hợp.
+### Nếu tôi cần tạo biểu đồ thác nước với nhiều danh mục hơn thì sao?
+Mở rộng phạm vi dữ liệu trong cả cột giá trị và cột danh mục, sau đó cập nhật các lời gọi `add` và `setCategoryData` cho phù hợp.
 
-**Q: Có cách nào để tự động định dạng các thanh dương và âm không?**  
-A: Duyệt qua bộ sưu tập `Series` và đặt màu `FillFormat` dựa trên dấu của mỗi giá trị; Aspose.Cells cho phép bạn áp dụng định dạng có điều kiện bằng lập trình.
+### Có cách nào để tự động định dạng các thanh dương và âm không?
+Duyệt qua bộ sưu tập `Series` và đặt màu `FillFormat` dựa trên dấu của mỗi giá trị; Aspose.Cells cho phép bạn áp dụng định dạng có điều kiện bằng lập trình.
 
-**Q: Aspose.Cells có hỗ trợ cập nhật dữ liệu động cho biểu đồ không?**  
-A: Có. Sau khi sửa đổi giá trị ô, chỉ cần lưu lại workbook—biểu đồ sẽ tự động phản ánh dữ liệu mới.
+### Aspose.Cells có hỗ trợ cập nhật dữ liệu động cho biểu đồ không?
+Có. Sau khi sửa đổi giá trị ô, chỉ cần lưu lại workbook—biểu đồ sẽ tự động phản ánh dữ liệu mới.
 
 ---
 

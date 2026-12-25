@@ -122,16 +122,21 @@ Door deze handleiding te volgen, hebt u geleerd hoe u Excel-bestanden efficiënt
 Om uw mogelijkheden verder te vergroten, kunt u de extra functies van Aspose.Cells verkennen of het integreren met andere systemen zoals databases of webapplicaties. De mogelijkheden zijn enorm!
 
 ## FAQ-sectie
-1. **Hoe ga ik om met grote Excel-bestanden?** 
-   Overweeg om het bestand in delen te verwerken en gebruik te maken van de geoptimaliseerde methoden van Aspose voor het verwerken van grote datasets.
-2. **Kan ik deze methode ook gebruiken voor .xlsx-bestanden?**
-   Ja, Aspose.Cells ondersteunt beide `.xls` En `.xlsx` formaten naadloos.
-3. **Wat gebeurt er als mijn Excel-bestand door een ander proces wordt vergrendeld?**
-   Zorg ervoor dat er geen andere toepassing of proces tegelijkertijd het bestand gebruikt om streamfouten te voorkomen.
-4. **Is er een manier om pagina-einden rechtstreeks in .NET-toepassingen te bekijken?**
-   Hoewel Aspose.Cells geen directe visualisatie biedt, kunt u `IsPageBreakPreview` voor Excel-rendering in compatibele viewers.
-5. **Waar kan ik meer informatie over Aspose.Cells vinden?**
-   Bezoek de [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/) en een ondersteuningsforum voor aanvullende begeleiding.
+
+**Hoe ga ik om met grote Excel-bestanden?**  
+Overweeg om het bestand in delen te verwerken en gebruik te maken van de geoptimaliseerde methoden van Aspose voor het verwerken van grote datasets.
+
+**Kan ik deze methode ook gebruiken voor .xlsx-bestanden?**  
+Ja, Aspose.Cells ondersteunt beide `.xls` En `.xlsx` formaten naadloos.
+
+**Wat gebeurt er als mijn Excel-bestand door een ander proces wordt vergrendeld?**  
+Zorg ervoor dat er geen andere toepassing of proces tegelijkertijd het bestand gebruikt om streamfouten te voorkomen.
+
+**Is er een manier om pagina-einden rechtstreeks in .NET-toepassingen te bekijken?**  
+Hoewel Aspose.Cells geen directe visualisatie biedt, kunt u `IsPageBreakPreview` voor Excel-rendering in compatibele viewers.
+
+**Waar kan ik meer informatie over Aspose.Cells vinden?**  
+Bezoek de [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/) en een ondersteuningsforum voor aanvullende begeleiding.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/cells/net/)

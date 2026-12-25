@@ -120,16 +120,21 @@ En suivant ce tutoriel, vous avez appris à configurer et utiliser Aspose.Cells 
 - Découvrez d'autres fonctionnalités d'Aspose.Cells telles que la mise en forme ou la manipulation de graphiques.
 
 ## Section FAQ
-1. **Qu'est-ce qu'un rappel d'avertissement dans Aspose.Cells ?**
-   - Il s'agit d'un mécanisme permettant de détecter et de gérer les avertissements qui surviennent lors du chargement d'un fichier Excel.
-2. **Puis-je utiliser Aspose.Cells pour Java sans acheter immédiatement une licence ?**
-   - Oui, vous pouvez commencer par un essai gratuit.
-3. **Comment configurer les options de chargement dans mon projet ?**
-   - Utiliser `LoadOptions` et définissez vos configurations souhaitées avant de charger un classeur.
-4. **Quels sont les avertissements courants détectés par le rappel d’avertissement ?**
-   - Noms définis en double, formats de données incorrects, etc.
-5. **Aspose.Cells est-il compatible avec tous les IDE Java ?**
-   - Oui, il s’intègre parfaitement à la plupart des environnements de développement Java populaires comme IntelliJ IDEA et Eclipse.
+
+**Qu'est-ce qu'un rappel d'avertissement dans Aspose.Cells ?**  
+Il s'agit d'un mécanisme permettant de détecter et de gérer les avertissements qui surviennent lors du chargement d'un fichier Excel.
+
+**Puis-je utiliser Aspose.Cells pour Java sans acheter immédiatement une licence ?**  
+Oui, vous pouvez commencer par un essai gratuit.
+
+**Comment configurer les options de chargement dans mon projet ?**  
+Utiliser `LoadOptions` et définissez vos configurations souhaitées avant de charger un classeur.
+
+**Quels sont les avertissements courants détectés par le rappel d’avertissement ?**  
+Noms définis en double, formats de données incorrects, etc.
+
+**Aspose.Cells est-il compatible avec tous les IDE Java ?**  
+Oui, il s’intègre parfaitement à la plupart des environnements de développement Java populaires comme IntelliJ IDEA et Eclipse.
 
 ## Ressources
 - **Documentation**: [Référence Aspose.Cells pour Java](https://reference.aspose.com/cells/java/)

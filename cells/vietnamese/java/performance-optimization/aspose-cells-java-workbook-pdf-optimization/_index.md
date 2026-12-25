@@ -157,16 +157,21 @@ Bằng cách tích hợp các tính năng này, bạn đã nâng cao khả năng
 **Các bước tiếp theo:** Tìm hiểu sâu hơn về tài liệu API mở rộng và thử nghiệm các tính năng khác như công cụ tạo biểu đồ hoặc phân tích dữ liệu.
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Cells for Java được sử dụng để làm gì?**
-   - Nó chủ yếu được sử dụng để tạo, sửa đổi và chuyển đổi các tệp Excel trong các ứng dụng Java.
-2. **Làm thế nào để tránh trang trắng khi lưu dưới dạng PDF?**
-   - Sử dụng `setOutputBlankPageWhenNothingToPrint(false)` tùy chọn trong `PdfSaveOptions`.
-3. **Aspose.Cells có thể xử lý tập dữ liệu lớn một cách hiệu quả không?**
-   - Có, nó được tối ưu hóa cho hiệu suất, nhưng hãy luôn cân nhắc đến các biện pháp quản lý bộ nhớ.
-4. **Sử dụng Aspose.Cells cho Java có mất phí không?**
-   - Có bản dùng thử miễn phí; bạn có thể mua hoặc mua giấy phép tạm thời từ trang web Aspose.
-5. **Làm thế nào để tích hợp Aspose.Cells với các hệ thống khác?**
-   - Bạn có thể sử dụng các tính năng API mở rộng của nó để kết nối với cơ sở dữ liệu, dịch vụ web, v.v.
+
+**Aspose.Cells for Java được sử dụng để làm gì?**  
+Nó chủ yếu được sử dụng để tạo, sửa đổi và chuyển đổi các tệp Excel trong các ứng dụng Java.
+
+**Làm thế nào để tránh trang trắng khi lưu dưới dạng PDF?**  
+Sử dụng `setOutputBlankPageWhenNothingToPrint(false)` tùy chọn trong `PdfSaveOptions`.
+
+**Aspose.Cells có thể xử lý tập dữ liệu lớn một cách hiệu quả không?**  
+Có, nó được tối ưu hóa cho hiệu suất, nhưng hãy luôn cân nhắc đến các biện pháp quản lý bộ nhớ.
+
+**Sử dụng Aspose.Cells cho Java có mất phí không?**  
+Có bản dùng thử miễn phí; bạn có thể mua hoặc mua giấy phép tạm thời từ trang web Aspose.
+
+**Làm thế nào để tích hợp Aspose.Cells với các hệ thống khác?**  
+Bạn có thể sử dụng các tính năng API mở rộng của nó để kết nối với cơ sở dữ liệu, dịch vụ web, v.v.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/java/)

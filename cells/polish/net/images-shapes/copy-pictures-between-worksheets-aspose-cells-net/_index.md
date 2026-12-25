@@ -136,20 +136,21 @@ Przyjrzeliśmy się, jak kopiować obrazy między arkuszami kalkulacyjnymi progr
 Gotowy, aby to wypróbować? Wdróż to rozwiązanie w swoim kolejnym projekcie i zobacz, jak usprawnia ono Twój przepływ pracy!
 
 ## Sekcja FAQ
-1. **Jak obsługiwać wiele obrazów jednocześnie?**
-   - Iteruj po `Pictures` zbiór arkuszy kalkulacyjnych umożliwiających zarządzanie każdym obrazem indywidualnie.
 
-2. **Co zrobić, jeśli moje zdjęcie źródłowe nie zostanie znalezione?**
-   - Upewnij się, że określony arkusz kalkulacyjny i indeks istnieją w skoroszycie.
+**Jak obsługiwać wiele obrazów jednocześnie?**  
+Iteruj po `Pictures` zbiór arkuszy kalkulacyjnych umożliwiających zarządzanie każdym obrazem indywidualnie.
 
-3. **Czy ta metoda może działać w przypadku projektów .NET Core?**
-   - Tak, Aspose.Cells dla .NET obsługuje zarówno .NET Framework, jak i .NET Core/5+.
+**Co zrobić, jeśli moje zdjęcie źródłowe nie zostanie znalezione?**  
+Upewnij się, że określony arkusz kalkulacyjny i indeks istnieją w skoroszycie.
 
-4. **Czy można kopiować obrazy bez ich skalowania?**
-   - Ustawić `WidthScale` I `HeightScale` ustaw parametry na 100% jeśli chcesz, aby rozmiar obrazu pozostał niezmieniony.
+**Czy ta metoda może działać w przypadku projektów .NET Core?**  
+Tak, Aspose.Cells dla .NET obsługuje zarówno .NET Framework, jak i .NET Core/5+.
 
-5. **Jak zintegrować tę funkcjonalność z innymi systemami?**
-   - Aspose.Cells można używać wraz z interfejsami API i bazami danych w celu automatyzacji zadań programu Excel opartych na danych.
+**Czy można kopiować obrazy bez ich skalowania?**  
+Ustawić `WidthScale` I `HeightScale` ustaw parametry na 100% jeśli chcesz, aby rozmiar obrazu pozostał niezmieniony.
+
+**Jak zintegrować tę funkcjonalność z innymi systemami?**  
+Aspose.Cells można używać wraz z interfejsami API i bazami danych w celu automatyzacji zadań programu Excel opartych na danych.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/)

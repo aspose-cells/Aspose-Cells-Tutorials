@@ -172,20 +172,20 @@ tym samouczku nauczyłeś się, jak tworzyć katalogi, konfigurować nowy skoros
 
 ## Sekcja FAQ
 
-1. **Czy mogę zastosować wiele reguł walidacji do jednej komórki?**
-   - Tak, możesz dodać różne walidacje za pomocą oddzielnych `Validation` obiektów w tym samym arkuszu kalkulacyjnym.
-   
-2. **Czy możliwe jest sprawdzenie poprawności danych w wielu arkuszach w jednym skoroszycie?**
-   - Oczywiście! Uzyskaj dostęp do każdego arkusza poprzez jego indeks lub nazwę i zastosuj niezbędne walidacje indywidualnie.
+**Czy mogę zastosować wiele reguł walidacji do jednej komórki?**  
+Tak, możesz dodać różne walidacje za pomocą oddzielnych `Validation` obiektów w tym samym arkuszu kalkulacyjnym.
 
-3. **Jak postępować w przypadku wyjątków, gdy naruszona zostanie reguła walidacji?**
-   - Użyj bloków try-catch w kodzie, aby wychwycić konkretne wyjątki Aspose.Cells i na tej podstawie zapewnić użytkownikowi odpowiednią informację zwrotną.
-   
-4. **Co mam zrobić, jeśli skoroszyt nie zapisuje się prawidłowo?**
-   - Upewnij się, że wszystkie ścieżki są prawidłowe i sprawdź, czy nie ma problemów z uprawnieniami. Jeśli problemy będą się powtarzać, sprawdź, czy używasz zgodnego formatu pliku.
+**Czy możliwe jest sprawdzenie poprawności danych w wielu arkuszach w jednym skoroszycie?**  
+Oczywiście! Uzyskaj dostęp do każdego arkusza poprzez jego indeks lub nazwę i zastosuj niezbędne walidacje indywidualnie.
 
-5. **Czy Aspose.Cells obsługuje pliki Excela zawierające złożone formuły?**
-   - Tak, w pełni obsługuje ocenę formuł i manipulowanie nimi w skoroszytach programu Excel.
+**Jak postępować w przypadku wyjątków, gdy naruszona zostanie reguła walidacji?**  
+Użyj bloków try-catch w kodzie, aby wychwycić konkretne wyjątki Aspose.Cells i na tej podstawie zapewnić użytkownikowi odpowiednią informację zwrotną.
+
+**Co mam zrobić, jeśli skoroszyt nie zapisuje się prawidłowo?**  
+Upewnij się, że wszystkie ścieżki są prawidłowe i sprawdź, czy nie ma problemów z uprawnieniami. Jeśli problemy będą się powtarzać, sprawdź, czy używasz zgodnego formatu pliku.
+
+**Czy Aspose.Cells obsługuje pliki Excela zawierające złożone formuły?**  
+Tak, w pełni obsługuje ocenę formuł i manipulowanie nimi w skoroszytach programu Excel.
 
 ## Zasoby
 

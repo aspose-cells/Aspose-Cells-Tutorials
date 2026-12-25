@@ -125,16 +125,21 @@ Successivamente, esplora le altre opzioni di personalizzazione dei grafici forni
 Pronti a provarlo? Immergetevi nel [Documentazione di Aspose](https://reference.aspose.com/cells/net/) per approfondimenti più dettagliati!
 
 ## Sezione FAQ
-1. **Che cos'è Aspose.Cells per .NET?**
-   - Una libreria che consente la manipolazione di file Excel nelle applicazioni .NET, offrendo funzionalità come la creazione di grafici e l'inserimento di immagini.
-2. **Posso aggiungere più immagini a un singolo grafico?**
-   - Sì, iterare su `chart.Shapes` raccolta per aggiungere tutte le immagini necessarie.
-3. **Come posso gestire in modo efficiente le immagini di grandi dimensioni?**
-   - Ottimizza le tue immagini prima di aggiungerle e gestisci efficacemente le risorse del flusso per evitare perdite di memoria.
-4. **Aspose.Cells è compatibile con tutte le versioni di .NET?**
-   - Supporta vari framework .NET; controlla il [documentazione](https://reference.aspose.com/cells/net/) per dettagli specifici sulla compatibilità.
-5. **Quali sono alcuni problemi comuni quando si aggiungono immagini?**
-   - Tra le insidie più comuni rientrano riferimenti a percorsi errati e perdite di memoria dovute alla chiusura non corretta dei flussi.
+
+**Che cos'è Aspose.Cells per .NET?**  
+Una libreria che consente la manipolazione di file Excel nelle applicazioni .NET, offrendo funzionalità come la creazione di grafici e l'inserimento di immagini.
+
+**Posso aggiungere più immagini a un singolo grafico?**  
+Sì, iterare su `chart.Shapes` raccolta per aggiungere tutte le immagini necessarie.
+
+**Come posso gestire in modo efficiente le immagini di grandi dimensioni?**  
+Ottimizza le tue immagini prima di aggiungerle e gestisci efficacemente le risorse del flusso per evitare perdite di memoria.
+
+**Aspose.Cells è compatibile con tutte le versioni di .NET?**  
+Supporta vari framework .NET; controlla il [documentazione](https://reference.aspose.com/cells/net/) per dettagli specifici sulla compatibilità.
+
+**Quali sono alcuni problemi comuni quando si aggiungono immagini?**  
+Tra le insidie più comuni rientrano riferimenti a percorsi errati e perdite di memoria dovute alla chiusura non corretta dei flussi.
 
 ## Risorse
 - **Documentazione:** [Riferimento Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

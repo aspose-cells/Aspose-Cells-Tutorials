@@ -141,26 +141,6 @@ Az Aspose.Cells használatakor vegye figyelembe:
 ## Következtetés
 Most már funkcionálisan érti, **hogyan adjon hozzá bizalmas vízjelet Excel** diagramhoz az Aspose.Cells for Java használatával. Ez a funkció növeli a vizuális vonzerőt és egy biztonsági réteget ad a dokumentumokhoz. További felfedezéshez kísérletezzen különböző szövegeffektusokkal, vagy integrálja ezt a funkciót nagyobb alkalmazásokba.
 
-## GyIK szakasz
-1. **Mi az az Aspose.Cells?**  
-   - Egy erőteljes könyvtár Excel fájlok Java‑ban történő kezelésére.  
-2. **Hogyan kezdjek hozzá az Aspose.Cells használatához?**  
-   - Telepítse Maven/Gradle‑on keresztül, és állítson be licencet, ha szükséges.  
-3. **Hozzáadhatok különböző szövegeffektusokat a vízjelhez?**  
-   - Igen, a `MsoPresetTextEffect` opciókat használva különböző stílusok érhetők el.  
-4. **Mik a gyakori problémák az átlátszóság beállításakor?**  
-   - Győződjön meg róla, hogy az átlátszósági szint 0 (átlátszatlan) és 1 (teljesen átlátszó) között van.  
-5. **Hol találok további forrásokat az Aspose.Cells‑ről?**  
-   - Látogassa meg a [dokumentációt](https://reference.aspose.com/cells/java/) a részletes útmutatókért.
-
-## Források
-- [Dokumentáció](https://reference.aspose.com/cells/java/)
-- [Legújabb verzió letöltése](https://releases.aspose.com/cells/java/)
-- [Licenc vásárlása](https://purchase.aspose.com/buy)
-- [Ingyenes próba](https://releases.aspose.com/cells/java/)
-- [Ideiglenes licenc](https://purchase.aspose.com/temporary-license/)
-- [Támogatási fórum](https://forum.aspose.com/c/cells/9)
-
 ## Gyakran Ismételt Kérdések
 
 **Q: Megjelenik-e a vízjel nyomtatott Excel lapokon?**  
@@ -177,6 +157,29 @@ A: A növekedés minimális, mivel csak egyetlen alakzat objektum kerül hozzáa
 
 **Q: Hogyan távolíthatom el később a vízjelet?**  
 A: Keresse meg az alakzatot a neve vagy indexe alapján a `chart.getShapes()`‑ben, majd hívja a `shape.delete()` metódust.
+
+**Q: Mi az az Aspose.Cells?**  
+A: Egy erőteljes könyvtár Excel fájlok Java‑ban történő kezelésére.  
+
+**Q: Hogyan kezdjek hozzá az Aspose.Cells használatához?**  
+A: Telepítse Maven/Gradle‑on keresztül, és állítson be licencet, ha szükséges.  
+
+**Q: Hozzáadhatok különböző szövegeffektusokat a vízjelhez?**  
+A: Igen, a `MsoPresetTextEffect` opciókat használva különböző stílusok érhetők el.  
+
+**Q: Mik a gyakori problémák az átlátszóság beállításakor?**  
+A: Győződjön meg róla, hogy az átlátszósági szint 0 (átlátszatlan) és 1 (teljesen átlátszó) között van.  
+
+**Q: Hol találok további forrásokat az Aspose.Cells‑ről?**  
+A: Látogassa meg a [dokumentációt](https://reference.aspose.com/cells/java/) a részletes útmutatókért.
+
+## Források
+- [Dokumentáció](https://reference.aspose.com/cells/java/)
+- [Legújabb verzió letöltése](https://releases.aspose.com/cells/java/)
+- [Licenc vásárlása](https://purchase.aspose.com/buy)
+- [Ingyenes próba](https://releases.aspose.com/cells/java/)
+- [Ideiglenes licenc](https://purchase.aspose.com/temporary-license/)
+- [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 ---
 

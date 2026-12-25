@@ -150,20 +150,21 @@ Sie haben erfolgreich gelernt, wie Sie mit Aspose.Cells für Java auf Schriftein
 - Experimentieren Sie mit der Integration von Aspose.Cells mit Datenbanken zur automatischen Berichterstellung.
 
 ## FAQ-Bereich
-1. **Was sind die Systemanforderungen für die Verwendung von Aspose.Cells?**
-   - Eine Maschine, auf der Java JDK und eine IDE ausgeführt werden, die Maven- oder Gradle-Projekte unterstützt.
 
-2. **Kann ich mehrere Schrifteinstellungen gleichzeitig ändern?**
-   - Ja, Sie können über alle iterieren `FontSetting` Objekte innerhalb einer Zelle, um Änderungen gemeinsam anzuwenden.
+**Was sind die Systemanforderungen für die Verwendung von Aspose.Cells?**  
+Eine Maschine, auf der Java JDK und eine IDE ausgeführt werden, die Maven- oder Gradle-Projekte unterstützt.
 
-3. **Ist es möglich, mit Aspose.Cells vorgenommene Schriftartänderungen rückgängig zu machen?**
-   - Natürlich können Sie die Originalschriftarten wiederherstellen, indem Sie den Ausgangszustand speichern, bevor Sie Änderungen vornehmen.
+**Kann ich mehrere Schrifteinstellungen gleichzeitig ändern?**  
+Ja, Sie können über alle iterieren `FontSetting` Objekte innerhalb einer Zelle, um Änderungen gemeinsam anzuwenden.
 
-4. **Wie gehe ich mit Fehlern bei Schriftartaktualisierungen in Excel-Dateien um?**
-   - Implementieren Sie eine Ausnahmebehandlung rund um Ihre Codelogik, um etwaige Laufzeitprobleme zu erkennen und zu bewältigen.
+**Ist es möglich, mit Aspose.Cells vorgenommene Schriftartänderungen rückgängig zu machen?**  
+Natürlich können Sie die Originalschriftarten wiederherstellen, indem Sie den Ausgangszustand speichern, bevor Sie Änderungen vornehmen.
 
-5. **Kann Aspose.Cells für die Datenverarbeitung im großen Maßstab verwendet werden?**
-   - Ja, aber ziehen Sie für eine optimale Leistung eine Optimierung der Ressourcennutzung in Betracht, wie zuvor besprochen.
+**Wie gehe ich mit Fehlern bei Schriftartaktualisierungen in Excel-Dateien um?**  
+Implementieren Sie eine Ausnahmebehandlung rund um Ihre Codelogik, um etwaige Laufzeitprobleme zu erkennen und zu bewältigen.
+
+**Kann Aspose.Cells für die Datenverarbeitung im großen Maßstab verwendet werden?**  
+Ja, aber ziehen Sie für eine optimale Leistung eine Optimierung der Ressourcennutzung in Betracht, wie zuvor besprochen.
 
 ## Ressourcen
 - [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/java/)

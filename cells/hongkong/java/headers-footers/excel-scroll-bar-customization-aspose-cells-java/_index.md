@@ -143,16 +143,21 @@ workbook.getSettings().setHScrollBarVisible(false);
 - 加入 [Aspose 支援論壇](https://forum.aspose.com/c/cells/9) 獲取社區援助和更新
 
 ## 常見問題部分
-1. **如何在我的 Java 專案中設定 Aspose.Cells？**
-   - 使用 Maven 或 Gradle 依賴項新增 Aspose.Cells，確保您的 `pom.xml` 或者 `build.gradle` 已相應更新。
-2. **我可以將此功能與其他版本的 Excel 檔案（例如 .xlsx）一起使用嗎？**
-   - 是的，Aspose.Cells 支援多種檔案格式，包括 `.xls` 和 `。xlsx`.
-3. **如果捲軸沒有如預期隱藏怎麼辦？**
-   - 檢查您的工作簿路徑，確保依賴項配置正確，並查閱 Aspose 文件進行故障排除。
-4. **使用 Aspose.Cells 需要付費嗎？**
-   - 可免費試用；您還可以根據需要獲得臨時許可證或購買完全訪問權限。
-5. **如何將這些設定整合到我現有的 Java 應用程式中？**
-   - 結合提供的範例程式碼，根據需要調整文件路徑和設置，實現無縫整合。
+
+**如何在我的 Java 專案中設定 Aspose.Cells？**  
+使用 Maven 或 Gradle 依賴項新增 Aspose.Cells，確保您的 `pom.xml` 或者 `build.gradle` 已相應更新。
+
+**我可以將此功能與其他版本的 Excel 檔案（例如 .xlsx）一起使用嗎？**  
+是的，Aspose.Cells 支援多種檔案格式，包括 `.xls` 和 `。xlsx`.
+
+**如果捲軸沒有如預期隱藏怎麼辦？**  
+檢查您的工作簿路徑，確保依賴項配置正確，並查閱 Aspose 文件進行故障排除。
+
+**使用 Aspose.Cells 需要付費嗎？**  
+可免費試用；您還可以根據需要獲得臨時許可證或購買完全訪問權限。
+
+**如何將這些設定整合到我現有的 Java 應用程式中？**  
+結合提供的範例程式碼，根據需要調整文件路徑和設置，實現無縫整合。
 
 ## 資源
 - [Aspose.Cells文檔](https://reference.aspose.com/cells/java/)

@@ -147,16 +147,20 @@ Bu kılavuzu takip ederek, Aspose.Cells for .NET kullanarak Excel dosyalarını 
 
 ## SSS Bölümü
 
-1. **Aspose.Cells ile çok büyük Excel dosyalarını nasıl işlerim?**
-   - Büyük veri kümelerinin bellek açısından verimli işlenmesi için akış API'lerini kullanın.
-2. **Aspose.Cells hem .xls hem de .xlsx formatlarıyla çalışabilir mi?**
-   - Evet, .xls ve .xlsx dahil olmak üzere birden fazla Excel dosya formatını destekler.
-3. **Üretimde Aspose.Cells kullanmanın bir maliyeti var mı?**
-   - Üretim amaçlı kullanım için ticari lisans gereklidir, ancak ücretsiz deneme sürümü mevcuttur.
-4. **Aspose.Cells ile grafikleri düzenleyebilir miyim?**
-   - Kesinlikle! Kütüphane kapsamlı grafik manipülasyon yetenekleri sağlar.
-5. **Satır eklerken hatayla karşılaşırsam ne olur?**
-   - Dosyanın bozuk olmadığından ve onu değiştirmek için yeterli izinlere sahip olduğunuzdan emin olun.
+**Aspose.Cells ile çok büyük Excel dosyalarını nasıl işlerim?**  
+Büyük veri kümelerinin bellek açısından verimli işlenmesi için akış API'lerini kullanın.
+
+**Aspose.Cells hem .xls hem de .xlsx formatlarıyla çalışabilir mi?**  
+Evet, .xls ve .xlsx dahil olmak üzere birden fazla Excel dosya formatını destekler.
+
+**Üretimde Aspose.Cells kullanmanın bir maliyeti var mı?**  
+Üretim amaçlı kullanım için ticari lisans gereklidir, ancak ücretsiz deneme sürümü mevcuttur.
+
+**Aspose.Cells ile grafikleri düzenleyebilir miyim?**  
+Kesinlikle! Kütüphane kapsamlı grafik manipülasyon yetenekleri sağlar.
+
+**Satır eklerken hatayla karşılaşırsam ne olur?**  
+Dosyanın bozuk olmadığından ve onu değiştirmek için yeterli izinlere sahip olduğunuzdan emin olun.
 
 ## Kaynaklar
 

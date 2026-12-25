@@ -125,16 +125,21 @@ Następnie zapoznaj się z innymi opcjami dostosowywania wykresów udostępniany
 Gotowy, żeby to wypróbować? Zanurz się w [Dokumentacja Aspose](https://reference.aspose.com/cells/net/) po więcej szczegółów!
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.Cells dla .NET?**
-   - Biblioteka umożliwiająca manipulowanie plikami Excela w aplikacjach .NET, udostępniająca funkcje takie jak tworzenie wykresów i wstawianie obrazów.
-2. **Czy mogę dodać wiele obrazów do jednego wykresu?**
-   - Tak, powtórz `chart.Shapes` kolekcja umożliwiająca dodanie tylu obrazów, ile potrzeba.
-3. **Jak efektywnie obsługiwać duże obrazy?**
-   - Zoptymalizuj obrazy przed ich dodaniem i efektywnie zarządzaj zasobami strumieniowymi, aby zapobiec wyciekom pamięci.
-4. **Czy Aspose.Cells jest kompatybilny ze wszystkimi wersjami .NET?**
-   - Obsługuje różne struktury .NET; sprawdź [dokumentacja](https://reference.aspose.com/cells/net/) aby uzyskać szczegółowe informacje na temat zgodności.
-5. **Jakie są najczęstsze problemy występujące przy dodawaniu obrazów?**
-   - Do typowych pułapek zaliczają się nieprawidłowe odwołania do ścieżek i wycieki pamięci spowodowane nieprawidłowym zamykaniem strumieni.
+
+**Czym jest Aspose.Cells dla .NET?**  
+Biblioteka umożliwiająca manipulowanie plikami Excela w aplikacjach .NET, udostępniająca funkcje takie jak tworzenie wykresów i wstawianie obrazów.
+
+**Czy mogę dodać wiele obrazów do jednego wykresu?**  
+Tak, powtórz `chart.Shapes` kolekcja umożliwiająca dodanie tylu obrazów, ile potrzeba.
+
+**Jak efektywnie obsługiwać duże obrazy?**  
+Zoptymalizuj obrazy przed ich dodaniem i efektywnie zarządzaj zasobami strumieniowymi, aby zapobiec wyciekom pamięci.
+
+**Czy Aspose.Cells jest kompatybilny ze wszystkimi wersjami .NET?**  
+Obsługuje różne struktury .NET; sprawdź [dokumentacja](https://reference.aspose.com/cells/net/) aby uzyskać szczegółowe informacje na temat zgodności.
+
+**Jakie są najczęstsze problemy występujące przy dodawaniu obrazów?**  
+Do typowych pułapek zaliczają się nieprawidłowe odwołania do ścieżek i wycieki pamięci spowodowane nieprawidłowym zamykaniem strumieni.
 
 ## Zasoby
 - **Dokumentacja:** [Aspose.Cells .NET Dokumentacja](https://reference.aspose.com/cells/net/)

@@ -158,20 +158,20 @@ Untuk mengembangkan keterampilan Anda lebih jauh:
 
 ## GYIK szekció
 
-1. **Apa itu Aspose.Cells Java?**
-   - Ini adalah pustaka yang hebat untuk memanipulasi berkas Excel tanpa perlu menginstal Microsoft Office.
-   
-2. **Bisakah saya mengubah ukuran kertas setelah membuat file Excel?**
-   - Ya, Anda dapat mengubah ukuran kertas kapan saja dengan mengakses `PageSetup` objektum.
-   
-3. **Ukuran kertas apa lagi yang didukung?**
-   - Aspose.Cells mendukung berbagai kertas standar dan berukuran khusus.
-   
-4. **Bagaimana cara memastikan kode saya berjalan efisien dengan file besar?**
-   - Gunakan teknik pengoptimalan kinerja seperti manajemen memori dan memperbarui ke versi pustaka terbaru.
-   
-5. **Di mana saya bisa mendapatkan bantuan lebih lanjut jika diperlukan?**
-   - Kunjungi forum dukungan Aspose untuk mendapatkan bantuan dari pakar dan pengembang komunitas.
+**Apa itu Aspose.Cells Java?**  
+Ini adalah pustaka yang hebat untuk memanipulasi berkas Excel tanpa perlu menginstal Microsoft Office.
+
+**Bisakah saya mengubah ukuran kertas setelah membuat file Excel?**  
+Ya, Anda dapat mengubah ukuran kertas kapan saja dengan mengakses `PageSetup` objektum.
+
+**Ukuran kertas apa lagi yang didukung?**  
+Aspose.Cells mendukung berbagai kertas standar dan berukuran khusus.
+
+**Bagaimana cara memastikan kode saya berjalan efisien dengan file besar?**  
+Gunakan teknik pengoptimalan kinerja seperti manajemen memori dan memperbarui ke versi pustaka terbaru.
+
+**Di mana saya bisa mendapatkan bantuan lebih lanjut jika diperlukan?**  
+Kunjungi forum dukungan Aspose untuk mendapatkan bantuan dari pakar dan pengembang komunitas.
 
 ## Erőforrás
 - [Dokumentasi Java Aspose.Cells](https://reference.aspose.com/cells/java/)

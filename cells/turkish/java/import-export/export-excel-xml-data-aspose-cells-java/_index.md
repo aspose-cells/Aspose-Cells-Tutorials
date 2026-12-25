@@ -129,16 +129,21 @@ Bu eğitimde, Aspose.Cells for Java kullanarak bir Excel çalışma kitabını n
 Aspose.Cells'i kullanarak Excel dosyalarını çeşitli formatlarda okuma, değiştirme veya kaydetme gibi ek işlevleri keşfetmeyi düşünün.
 
 ## SSS Bölümü
-1. **Lisans olmadan Aspose.Cells for Java'yı kullanabilir miyim?**
-   - Evet, ücretsiz denemeyle başlayabilirsiniz ancak bunun sınırlamaları olabilir. Tam işlevsellik için geçici veya ticari bir lisans edinmeyi düşünün.
-2. **Aspose.Cells başka hangi dosya formatlarını destekliyor?**
-   - Excel dosyalarının yanı sıra Aspose.Cells, CSV, ODS ve daha fazlasını destekler. [belgeleme](https://reference.aspose.com/cells/java/) Ayrıntılar için.
-3. **Aspose.Cells'i kullanarak Java'da büyük veri kümelerini nasıl verimli bir şekilde işleyebilirim?**
-   - Yeterli bellek ayırın ve verileri daha küçük parçalar veya gruplar halinde işlemeyi düşünün.
-4. **Verileri dışa aktarırken özel XML yapıları için destek var mı?**
-   - Evet, dışa aktarmadan önce çalışma kitabını ve içeriğini düzenleyerek XML çıktısını gerektiği gibi özelleştirebilirsiniz.
-5. **Sorunla karşılaşırsam nereden yardım alabilirim?**
-   - Yardım için şu adresi ziyaret edin: [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9) Sorularınızı sorabileceğiniz veya diğer kullanıcıların çözümlerini bulabileceğiniz yer.
+
+**Lisans olmadan Aspose.Cells for Java'yı kullanabilir miyim?**  
+Evet, ücretsiz denemeyle başlayabilirsiniz ancak bunun sınırlamaları olabilir. Tam işlevsellik için geçici veya ticari bir lisans edinmeyi düşünün.
+
+**Aspose.Cells başka hangi dosya formatlarını destekliyor?**  
+Excel dosyalarının yanı sıra Aspose.Cells, CSV, ODS ve daha fazlasını destekler. [belgeleme](https://reference.aspose.com/cells/java/) Ayrıntılar için.
+
+**Aspose.Cells'i kullanarak Java'da büyük veri kümelerini nasıl verimli bir şekilde işleyebilirim?**  
+Yeterli bellek ayırın ve verileri daha küçük parçalar veya gruplar halinde işlemeyi düşünün.
+
+**Verileri dışa aktarırken özel XML yapıları için destek var mı?**  
+Evet, dışa aktarmadan önce çalışma kitabını ve içeriğini düzenleyerek XML çıktısını gerektiği gibi özelleştirebilirsiniz.
+
+**Sorunla karşılaşırsam nereden yardım alabilirim?**  
+Yardım için şu adresi ziyaret edin: [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9) Sorularınızı sorabileceğiniz veya diğer kullanıcıların çözümlerini bulabileceğiniz yer.
 
 ## Kaynaklar
 - **Belgeleme**: Ayrıntılı kılavuzları ve API referanslarını şu adreste inceleyin: [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/java/).

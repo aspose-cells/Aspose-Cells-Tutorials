@@ -163,20 +163,21 @@ Dans ce guide, nous avons exploré comment implémenter la fonctionnalité de tr
 Pour une exploration plus approfondie des fonctionnalités d'Aspose.Cells, pensez à vous plonger dans sa documentation complète ou à expérimenter des fonctionnalités supplémentaires.
 
 ## Section FAQ
-1. **Quelle est la meilleure façon de gérer des fichiers Excel très volumineux avec Aspose.Cells pour Java ?**
-   - Envisagez d’utiliser des API de streaming pour minimiser l’utilisation de la mémoire.
 
-2. **Puis-je trier les données dans différentes feuilles de calcul au sein du même classeur ?**
-   - Oui, spécifiez la feuille de calcul cible lors de l'appel du `sort` méthode.
+**Quelle est la meilleure façon de gérer des fichiers Excel très volumineux avec Aspose.Cells pour Java ?**  
+Envisagez d’utiliser des API de streaming pour minimiser l’utilisation de la mémoire.
 
-3. **Comment résoudre les erreurs de tri ?**
-   - Assurez-vous que vos indices de cellules et vos définitions de plage sont corrects.
+**Puis-je trier les données dans différentes feuilles de calcul au sein du même classeur ?**  
+Oui, spécifiez la feuille de calcul cible lors de l'appel du `sort` méthode.
 
-4. **Aspose.Cells est-il compatible avec d’autres frameworks ou bibliothèques Java ?**
-   - Il s'intègre bien avec divers outils de construction Java comme Maven et Gradle.
+**Comment résoudre les erreurs de tri ?**  
+Assurez-vous que vos indices de cellules et vos définitions de plage sont corrects.
 
-5. **Quelles sont les options de licence pour Aspose.Cells ?**
-   - Obtenez une licence temporaire pour explorer les fonctionnalités sans limitations, ou achetez une licence permanente pour une utilisation à long terme.
+**Aspose.Cells est-il compatible avec d’autres frameworks ou bibliothèques Java ?**  
+Il s'intègre bien avec divers outils de construction Java comme Maven et Gradle.
+
+**Quelles sont les options de licence pour Aspose.Cells ?**  
+Obtenez une licence temporaire pour explorer les fonctionnalités sans limitations, ou achetez une licence permanente pour une utilisation à long terme.
 
 ## Ressources
 - [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/java/)

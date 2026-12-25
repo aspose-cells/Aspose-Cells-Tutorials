@@ -131,16 +131,21 @@ Entdecken Sie weitere Funktionen von Aspose.Cells, wie Datenvalidierung und Form
 Versuchen Sie, diese Lösungen in Ihrem nächsten Projekt zu implementieren, um zu sehen, wie sie Ihre Berichtsprozesse optimieren können!
 
 ## FAQ-Bereich
-1. **Wie ändere ich die Sprache für Summen?**
-   - Verlängern `GlobalizationSettings` und Überschreibungsmethoden wie `getTotalName`.
-2. **Wofür wird Aspose.Cells verwendet?**
-   - Es handelt sich um eine leistungsstarke Bibliothek zum Verwalten von Excel-Dateien in Java, die Funktionen wie das Lesen, Schreiben und Anpassen von Tabellen bietet.
-3. **Kann ich Aspose.Cells mit anderen JVM-Sprachen verwenden?**
-   - Ja, es kann in Projekte integriert werden, die Kotlin oder Scala verwenden.
-4. **Welche Vorteile bietet die Verwendung von Aspose.Cells gegenüber Apache POI?**
-   - Aspose.Cells bietet erweiterte Funktionen wie eine bessere Leistung und einen umfangreicheren Funktionsumfang für komplexe Excel-Operationen.
-5. **Wie behebe ich Probleme mit Aspose.Cells?**
-   - Überprüfen Sie Ihre Lizenzeinstellungen, stellen Sie sicher, dass Sie die richtige Version verwenden, und konsultieren Sie die [Aspose-Forum](https://forum.aspose.com/c/cells/9) für Unterstützung.
+
+**Wie ändere ich die Sprache für Summen?**  
+Verlängern `GlobalizationSettings` und Überschreibungsmethoden wie `getTotalName`.
+
+**Wofür wird Aspose.Cells verwendet?**  
+Es handelt sich um eine leistungsstarke Bibliothek zum Verwalten von Excel-Dateien in Java, die Funktionen wie das Lesen, Schreiben und Anpassen von Tabellen bietet.
+
+**Kann ich Aspose.Cells mit anderen JVM-Sprachen verwenden?**  
+Ja, es kann in Projekte integriert werden, die Kotlin oder Scala verwenden.
+
+**Welche Vorteile bietet die Verwendung von Aspose.Cells gegenüber Apache POI?**  
+Aspose.Cells bietet erweiterte Funktionen wie eine bessere Leistung und einen umfangreicheren Funktionsumfang für komplexe Excel-Operationen.
+
+**Wie behebe ich Probleme mit Aspose.Cells?**  
+Überprüfen Sie Ihre Lizenzeinstellungen, stellen Sie sicher, dass Sie die richtige Version verwenden, und konsultieren Sie die [Aspose-Forum](https://forum.aspose.com/c/cells/9) für Unterstützung.
 
 ## Ressourcen
 - **Dokumentation**: https://reference.aspose.com/cells/java/

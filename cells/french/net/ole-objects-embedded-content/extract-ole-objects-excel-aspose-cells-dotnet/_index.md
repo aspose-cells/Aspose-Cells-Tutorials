@@ -164,20 +164,20 @@ Pour explorer davantage les capacités d'Aspose.Cells, envisagez d'expérimenter
 
 ## Section FAQ (H2)
 
-1. **Quels formats de fichiers puis-je extraire en tant qu'objets OLE ?**
-   - Les formats couramment pris en charge sont DOC, XLSX, PPT et PDF. Les formats non reconnus sont enregistrés par défaut au format JPG.
-   
-2. **Comment gérer des fichiers Excel volumineux contenant de nombreux objets intégrés ?**
-   - Optimisez les performances en traitant par blocs ou lots gérables.
+**Quels formats de fichiers puis-je extraire en tant qu'objets OLE ?**  
+Les formats couramment pris en charge sont DOC, XLSX, PPT et PDF. Les formats non reconnus sont enregistrés par défaut au format JPG.
 
-3. **Cette méthode peut-elle extraire des images à partir de feuilles Excel ?**
-   - Oui, les images peuvent être extraites et enregistrées séparément à l'aide des fonctionnalités d'Aspose.Cells.
+**Comment gérer des fichiers Excel volumineux contenant de nombreux objets intégrés ?**  
+Optimisez les performances en traitant par blocs ou lots gérables.
 
-4. **Existe-t-il une limite au nombre d’objets OLE pouvant être extraits à la fois ?**
-   - Il n'y a pas de limite spécifique, mais les contraintes de ressources peuvent nécessiter un traitement par lots pour de grands nombres.
+**Cette méthode peut-elle extraire des images à partir de feuilles Excel ?**  
+Oui, les images peuvent être extraites et enregistrées séparément à l'aide des fonctionnalités d'Aspose.Cells.
 
-5. **Comment gérer les erreurs lors de l'extraction ?**
-   - Implémentez des blocs try-catch autour de votre code pour gérer les exceptions et garantir une exécution fluide.
+**Existe-t-il une limite au nombre d’objets OLE pouvant être extraits à la fois ?**  
+Il n'y a pas de limite spécifique, mais les contraintes de ressources peuvent nécessiter un traitement par lots pour de grands nombres.
+
+**Comment gérer les erreurs lors de l'extraction ?**  
+Implémentez des blocs try-catch autour de votre code pour gérer les exceptions et garantir une exécution fluide.
 
 ## Ressources
 

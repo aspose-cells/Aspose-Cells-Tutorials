@@ -150,16 +150,21 @@ You've successfully learned how to render limited sequential pages from an Excel
 - Explore other Aspose.Cells capabilities like data manipulation and chart generation.
 
 ## FAQ Section
-1. **How do I render non-sequential pages?**
-   - Use multiple `ImageOrPrintOptions` configurations and loop through them to achieve non-sequential rendering.
-2. **Can I use this method with large Excel files?**
-   - Yes, but ensure your system resources are adequate for handling larger workbooks efficiently.
-3. **Is it possible to render to formats other than PNG?**
-   - Absolutely! Aspose.Cells supports multiple image formats like JPEG and BMP.
-4. **What if I encounter a rendering error?**
-   - Check the workbook’s page layout settings and ensure they match your rendering options.
-5. **How can I optimize performance further?**
-   - Experiment with JVM memory parameters and consider breaking down large workbooks into smaller parts for processing.
+
+**How do I render non-sequential pages?**  
+Use multiple `ImageOrPrintOptions` configurations and loop through them to achieve non-sequential rendering.
+
+**Can I use this method with large Excel files?**  
+Yes, but ensure your system resources are adequate for handling larger workbooks efficiently.
+
+**Is it possible to render to formats other than PNG?**  
+Absolutely! Aspose.Cells supports multiple image formats like JPEG and BMP.
+
+**What if I encounter a rendering error?**  
+Check the workbook’s page layout settings and ensure they match your rendering options.
+
+**How can I optimize performance further?**  
+Experiment with JVM memory parameters and consider breaking down large workbooks into smaller parts for processing.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/cells/java/)

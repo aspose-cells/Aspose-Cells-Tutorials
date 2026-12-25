@@ -150,16 +150,21 @@ Para ir mais longe, explore recursos de classificação adicionais oferecidos pe
 Pronto para aprimorar seus recursos de processamento do Excel? Experimente esta solução hoje mesmo!
 
 ## Seção de perguntas frequentes
-1. **Como classificar por várias colunas em ordens diferentes?**
-   - Use o `addKey` método várias vezes com parâmetros diferentes para definir cada critério de classificação.
-2. **Posso usar o Aspose.Cells para Java sem uma licença?**
-   - Sim, mas opera em modo de avaliação com limitações no número de linhas e células processadas.
-3. **Quais são alguns erros comuns ao configurar o Aspose.Cells com Maven/Gradle?**
-   - Certifique-se de que seu `pom.xml` ou `build.gradle` o arquivo tem a versão correta especificada para dependências.
-4. **Como aplico uma licença temporária ao meu projeto?**
-   - Baixe a licença temporária do [Site Aspose](https://purchase.aspose.com/temporary-license/) e usar o `setLicense` método conforme mostrado no guia de configuração.
-5. **É possível classificar dados com base em outras propriedades da célula?**
-   - Sim, o Aspose.Cells suporta classificação por valores, fontes e até critérios personalizados por meio de sua API versátil.
+
+**Como classificar por várias colunas em ordens diferentes?**  
+Use o `addKey` método várias vezes com parâmetros diferentes para definir cada critério de classificação.
+
+**Posso usar o Aspose.Cells para Java sem uma licença?**  
+Sim, mas opera em modo de avaliação com limitações no número de linhas e células processadas.
+
+**Quais são alguns erros comuns ao configurar o Aspose.Cells com Maven/Gradle?**  
+Certifique-se de que seu `pom.xml` ou `build.gradle` o arquivo tem a versão correta especificada para dependências.
+
+**Como aplico uma licença temporária ao meu projeto?**  
+Baixe a licença temporária do [Site Aspose](https://purchase.aspose.com/temporary-license/) e usar o `setLicense` método conforme mostrado no guia de configuração.
+
+**É possível classificar dados com base em outras propriedades da célula?**  
+Sim, o Aspose.Cells suporta classificação por valores, fontes e até critérios personalizados por meio de sua API versátil.
 
 ## Recursos
 - [Documentação Java do Aspose.Cells](https://reference.aspose.com/cells/java/)

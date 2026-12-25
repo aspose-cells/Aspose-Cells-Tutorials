@@ -120,20 +120,21 @@ You’ve learned how to set the zoom factor of a worksheet using Aspose.Cells fo
 Next steps could include exploring more complex Excel manipulations or automating report generation processes.
 
 ## FAQ Section
-1. **What is the maximum zoom level I can set with Aspose.Cells?**
-   - You can set any integer value between 10 and 400 as a zoom factor.
 
-2. **Can I change the zoom of multiple worksheets at once?**
-   - Yes, iterate over your `WorksheetCollection` to apply changes across all sheets.
+**What is the maximum zoom level I can set with Aspose.Cells?**  
+You can set any integer value between 10 and 400 as a zoom factor.
 
-3. **Is it possible to revert to the default zoom level programmatically?**
-   - Setting the zoom factor back to 100 restores the default view.
+**Can I change the zoom of multiple worksheets at once?**  
+Yes, iterate over your `WorksheetCollection` to apply changes across all sheets.
 
-4. **How does Aspose.Cells handle large Excel files in terms of performance?**
-   - It is optimized for performance, but consider breaking down very large workbooks into smaller ones if possible.
+**Is it possible to revert to the default zoom level programmatically?**  
+Setting the zoom factor back to 100 restores the default view.
 
-5. **Can I use this feature with other programming languages supported by Aspose.Cells?**
-   - Yes, similar functionality exists for .NET and other platforms supported by Aspose.Cells.
+**How does Aspose.Cells handle large Excel files in terms of performance?**  
+It is optimized for performance, but consider breaking down very large workbooks into smaller ones if possible.
+
+**Can I use this feature with other programming languages supported by Aspose.Cells?**  
+Yes, similar functionality exists for .NET and other platforms supported by Aspose.Cells.
 
 ## Resources
 - **Documentation:** [Aspose.Cells Java Documentation](https://reference.aspose.com/cells/java/)

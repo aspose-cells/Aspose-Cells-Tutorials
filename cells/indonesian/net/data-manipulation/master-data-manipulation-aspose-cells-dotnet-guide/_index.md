@@ -208,14 +208,14 @@ Untuk mengeksplorasi lebih jauh kemampuan Aspose.Cells, pertimbangkan:
 
 ## GYIK szekció
 
-1. **Használhatom az Aspose.Cells for .NET-et licenc nélkül?**
-   - Ya, Anda dapat menggunakannya dalam mode uji coba dengan batasan atau memperoleh lisensi sementara untuk fungsionalitas penuh.
+**Használhatom az Aspose.Cells for .NET-et licenc nélkül?**  
+Ya, Anda dapat menggunakannya dalam mode uji coba dengan batasan atau memperoleh lisensi sementara untuk fungsionalitas penuh.
 
-2. **Bagaimana cara menangani kumpulan data besar secara efisien?**
-   - Gunakan pemrosesan batch dan optimalkan struktur DataTable Anda untuk mengelola penggunaan memori secara efektif.
+**Bagaimana cara menangani kumpulan data besar secara efisien?**  
+Gunakan pemrosesan batch dan optimalkan struktur DataTable Anda untuk mengelola penggunaan memori secara efektif.
 
-3. **Az Aspose.Cells kompatibilis az összes .NET verzióval?**
-   - Ya, ini mendukung versi .NET Framework dan .NET Core/5+.
+**Az Aspose.Cells kompatibilis az összes .NET verzióval?**  
+Ya, ini mendukung versi .NET Framework dan .NET Core/5+.
 
-4. **Bisakah saya menyesuaikan format keluaran laporan saya?**
-   - Tentu saja! Aspose.Cells menawarkan opsi pemformatan yang luas untuk menyesuaikan laporan Anda sesuai kebutuhan.
+**Bisakah saya menyesuaikan format keluaran laporan saya?**  
+Tentu saja! Aspose.Cells menawarkan opsi pemformatan yang luas untuk menyesuaikan laporan Anda sesuai kebutuhan.

@@ -148,16 +148,21 @@ Voor verdere verkenning kunt u zich verdiepen in de uitgebreide API-documentatie
 - Neem contact op met de community voor ondersteuning en nieuwe ideeën via forums.
 
 ## FAQ-sectie
-1. **Wat is Aspose.Cells?**
-   - Een krachtige .NET-bibliotheek voor het programmatisch werken met Excel-bestanden, met functies die verder gaan dan de functies die in Excel zelf beschikbaar zijn.
-2. **Hoe kan ik verschillende visuele effecten op vormen toepassen?**
-   - Naast gloed, kunt u ook eigenschappen als schaduw en reflectie onder de `Shape` klas.
-3. **Kan Aspose.Cells grote Excel-bestanden efficiënt verwerken?**
-   - Ja, met de juiste geheugenbeheermethoden kunt u grote bestanden effectief verwerken.
-4. **Wat moet ik doen als er fouten optreden bij het opslaan van een werkmap?**
-   - Zorg ervoor dat de bestandspaden juist zijn en dat u schrijfrechten hebt voor de opgegeven directory.
-5. **Is er een manier om effecten voorwaardelijk toe te passen?**
-   - U kunt C#-logica gebruiken om voorwaarden toe te passen voordat u de vormeigenschappen wijzigt, waardoor de aanpassingsmogelijkheden worden verbeterd.
+
+**Wat is Aspose.Cells?**  
+Een krachtige .NET-bibliotheek voor het programmatisch werken met Excel-bestanden, met functies die verder gaan dan de functies die in Excel zelf beschikbaar zijn.
+
+**Hoe kan ik verschillende visuele effecten op vormen toepassen?**  
+Naast gloed, kunt u ook eigenschappen als schaduw en reflectie onder de `Shape` klas.
+
+**Kan Aspose.Cells grote Excel-bestanden efficiënt verwerken?**  
+Ja, met de juiste geheugenbeheermethoden kunt u grote bestanden effectief verwerken.
+
+**Wat moet ik doen als er fouten optreden bij het opslaan van een werkmap?**  
+Zorg ervoor dat de bestandspaden juist zijn en dat u schrijfrechten hebt voor de opgegeven directory.
+
+**Is er een manier om effecten voorwaardelijk toe te passen?**  
+U kunt C#-logica gebruiken om voorwaarden toe te passen voordat u de vormeigenschappen wijzigt, waardoor de aanpassingsmogelijkheden worden verbeterd.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/cells/net/)

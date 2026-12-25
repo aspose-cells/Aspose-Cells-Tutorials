@@ -119,20 +119,22 @@ Vous savez maintenant comment convertir une feuille de calcul Excel en image TIF
 
 Essayez d’implémenter cette solution dans votre prochain projet pour voir comment elle améliore le partage et la présentation des données !
 ## Section FAQ
-1. **Comment puis-je convertir des fichiers Excel vers des formats autres que TIFF ?**
-   - Vous pouvez définir le `ImageType` propriété de `ImageOrPrintOptions` vers différents types pris en charge comme JPEG ou PNG.
 
-2. **Que faire si mon image de sortie n’est pas de haute qualité ?**
-   - Assurez-vous que vos paramètres de résolution sont correctement configurés, généralement 300 DPI pour des images de haute qualité.
+**Comment puis-je convertir des fichiers Excel vers des formats autres que TIFF ?**  
+Vous pouvez définir le `ImageType` propriété de `ImageOrPrintOptions` vers différents types pris en charge comme JPEG ou PNG.
 
-3. **Puis-je utiliser Aspose.Cells sans licence ?**
-   - Oui, mais avec des limitations telles qu'un filigrane sur la sortie et des restrictions d'utilisation.
+**Que faire si mon image de sortie n’est pas de haute qualité ?**  
+Assurez-vous que vos paramètres de résolution sont correctement configurés, généralement 300 DPI pour des images de haute qualité.
 
-4. **Est-il possible de convertir uniquement des cellules ou des plages spécifiques dans une feuille Excel ?**
-   - Bien que la conversion directe de plages de cellules spécifiques ne soit pas prise en charge, vous pouvez modifier votre feuille de calcul en conséquence avant le rendu.
+**Puis-je utiliser Aspose.Cells sans licence ?**  
+Oui, mais avec des limitations telles qu'un filigrane sur la sortie et des restrictions d'utilisation.
 
-5. **Comment gérer efficacement les fichiers Excel volumineux avec Aspose.Cells ?**
-   - Envisagez d'optimiser l'utilisation de la mémoire en traitant les données par blocs et en exploitant les paramètres de performances d'Aspose.Cells.
+**Est-il possible de convertir uniquement des cellules ou des plages spécifiques dans une feuille Excel ?**  
+Bien que la conversion directe de plages de cellules spécifiques ne soit pas prise en charge, vous pouvez modifier votre feuille de calcul en conséquence avant le rendu.
+
+**Comment gérer efficacement les fichiers Excel volumineux avec Aspose.Cells ?**  
+Envisagez d'optimiser l'utilisation de la mémoire en traitant les données par blocs et en exploitant les paramètres de performances d'Aspose.Cells.
+
 ## Ressources
 - [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/)
 - [Télécharger Aspose.Cells pour .NET](https://releases.aspose.com/cells/net/)

@@ -187,20 +187,20 @@ Bu eğitimde, bir Excel çalışma kitabını nasıl yükleyeceğinizi, VBA proj
 
 ## SSS Bölümü
 
-1. **VBA projesi nedir?**
-   - VBA projesi, Excel dosyalarındaki görevleri otomatikleştirmek için kullanılan makrolar, modüller ve prosedürlerin bir koleksiyonudur.
+**VBA projesi nedir?**  
+VBA projesi, Excel dosyalarındaki görevleri otomatikleştirmek için kullanılan makrolar, modüller ve prosedürlerin bir koleksiyonudur.
 
-2. **Aspose.Cells olmadan çalışma kitabımı nasıl koruyabilirim?**
-   - Yerel koruma özellikleri mevcut olsa da Aspose.Cells, güvenlik ayarları üzerinde gelişmiş kontrol olanağı sunar.
+**Aspose.Cells olmadan çalışma kitabımı nasıl koruyabilirim?**  
+Yerel koruma özellikleri mevcut olsa da Aspose.Cells, güvenlik ayarları üzerinde gelişmiş kontrol olanağı sunar.
 
-3. **Aspose.Cells for Java'yı diğer elektronik tablo formatlarıyla birlikte kullanabilir miyim?**
-   - Evet, Aspose.Cells XLS, XLSX ve daha fazlası dahil olmak üzere birden fazla formatı destekler.
+**Aspose.Cells for Java'yı diğer elektronik tablo formatlarıyla birlikte kullanabilir miyim?**  
+Evet, Aspose.Cells XLS, XLSX ve daha fazlası dahil olmak üzere birden fazla formatı destekler.
 
-4. **Aspose.Cells için geçici lisans kullanmanın faydaları nelerdir?**
-   - Geçici lisans, değerlendirme süresince tüm özellikleri sınırlama olmaksızın keşfetmenize olanak tanır.
+**Aspose.Cells için geçici lisans kullanmanın faydaları nelerdir?**  
+Geçici lisans, değerlendirme süresince tüm özellikleri sınırlama olmaksızın keşfetmenize olanak tanır.
 
-5. **Gerektiğinde ek desteği nereden bulabilirim?**
-   - Ziyaret edin [Aspose.Cells Forum](https://forum.aspose.com/c/cells/9) Topluluk ve resmi destek için.
+**Gerektiğinde ek desteği nereden bulabilirim?**  
+Ziyaret edin [Aspose.Cells Forum](https://forum.aspose.com/c/cells/9) Topluluk ve resmi destek için.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Cells Java Belgeleri](https://docs.aspose.com/cells/java/)

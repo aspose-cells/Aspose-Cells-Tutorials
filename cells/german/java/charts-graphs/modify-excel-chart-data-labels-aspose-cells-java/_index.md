@@ -170,20 +170,20 @@ Entdecken Sie zusätzliche Funktionen von Aspose.Cells, z. B. das Erstellen von 
 
 ## FAQ-Bereich
 
-1. **Wie verarbeite ich große Arbeitsmappen mit Aspose.Cells?**
-   - Verwenden Sie Streaming und optimieren Sie die Speichernutzung, indem Sie jeweils ein Arbeitsblatt verarbeiten.
-   
-2. **Kann ich Diagramme in Excel-Dateien ändern, ohne sie zu öffnen?**
-   - Ja, mit Aspose.Cells können Sie Excel-Inhalte programmgesteuert bearbeiten.
+**Wie verarbeite ich große Arbeitsmappen mit Aspose.Cells?**  
+Verwenden Sie Streaming und optimieren Sie die Speichernutzung, indem Sie jeweils ein Arbeitsblatt verarbeiten.
 
-3. **Was passiert, wenn meine Datenbeschriftungen die Diagrammgröße überschreiten?**
-   - Passen Sie die Optionen zur Etikettenformatierung an oder ziehen Sie alternative Visualisierungsmethoden in Betracht.
+**Kann ich Diagramme in Excel-Dateien ändern, ohne sie zu öffnen?**  
+Ja, mit Aspose.Cells können Sie Excel-Inhalte programmgesteuert bearbeiten.
 
-4. **Gibt es Unterstützung für andere Dateiformate außer XLS und XLSX?**
-   - Ja, Aspose.Cells unterstützt eine Vielzahl von Tabellenkalkulationsformaten.
+**Was passiert, wenn meine Datenbeschriftungen die Diagrammgröße überschreiten?**  
+Passen Sie die Optionen zur Etikettenformatierung an oder ziehen Sie alternative Visualisierungsmethoden in Betracht.
 
-5. **Wie verwalte ich Lizenzen in Produktionsumgebungen?**
-   - Verwenden Sie eine erworbene Lizenz, um einen unterbrechungsfreien Zugriff auf alle Funktionen sicherzustellen.
+**Gibt es Unterstützung für andere Dateiformate außer XLS und XLSX?**  
+Ja, Aspose.Cells unterstützt eine Vielzahl von Tabellenkalkulationsformaten.
+
+**Wie verwalte ich Lizenzen in Produktionsumgebungen?**  
+Verwenden Sie eine erworbene Lizenz, um einen unterbrechungsfreien Zugriff auf alle Funktionen sicherzustellen.
 
 ## Ressourcen
 

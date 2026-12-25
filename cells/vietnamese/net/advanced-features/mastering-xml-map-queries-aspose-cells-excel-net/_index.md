@@ -126,16 +126,21 @@ Sau đây là một số tình huống thực tế mà việc truy vấn bản �
 Bây giờ bạn đã học cách thiết lập và sử dụng Aspose.Cells cho .NET để thực hiện truy vấn bản đồ XML trong Excel bằng C#. Với kiến thức này, bạn được trang bị để nâng cao ứng dụng của mình bằng cách tích hợp các cấu trúc dữ liệu phức tạp một cách hiệu quả. Để khám phá thêm, hãy cân nhắc thử nghiệm với các đường dẫn truy vấn khác nhau hoặc tích hợp các khả năng này vào các hệ thống lớn hơn.
 
 ## Phần Câu hỏi thường gặp
-1. **Bản đồ XML trong Excel là gì?**
-   - Bản đồ XML cho phép ánh xạ các phần tử dữ liệu XML vào các ô cụ thể trong bảng tính Excel.
-2. **Tôi có thể sử dụng Aspose.Cells cho .NET mà không cần mua giấy phép ngay lập tức không?**
-   - Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí hoặc giấy phép tạm thời để đánh giá.
-3. **Làm thế nào để xử lý các tệp XML lớn một cách hiệu quả?**
-   - Tối ưu hóa bằng cách truy vấn các đường dẫn chính xác và quản lý bộ nhớ hiệu quả trong quá trình xử lý.
-4. **Có thể tự động cập nhật dữ liệu Excel từ nguồn XML không?**
-   - Hoàn toàn đúng, việc tận dụng tính năng XML Map cho phép cập nhật động dựa trên những thay đổi của dữ liệu XML.
-5. **Tôi có thể tìm thêm tài nguyên hoặc hỗ trợ cho Aspose.Cells ở đâu?**
-   - Thăm nom [Tài liệu Aspose](https://reference.aspose.com/cells/net/) và của họ [Diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9) để có hướng dẫn chi tiết và trợ giúp từ cộng đồng.
+
+**Bản đồ XML trong Excel là gì?**  
+Bản đồ XML cho phép ánh xạ các phần tử dữ liệu XML vào các ô cụ thể trong bảng tính Excel.
+
+**Tôi có thể sử dụng Aspose.Cells cho .NET mà không cần mua giấy phép ngay lập tức không?**  
+Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí hoặc giấy phép tạm thời để đánh giá.
+
+**Làm thế nào để xử lý các tệp XML lớn một cách hiệu quả?**  
+Tối ưu hóa bằng cách truy vấn các đường dẫn chính xác và quản lý bộ nhớ hiệu quả trong quá trình xử lý.
+
+**Có thể tự động cập nhật dữ liệu Excel từ nguồn XML không?**  
+Hoàn toàn đúng, việc tận dụng tính năng XML Map cho phép cập nhật động dựa trên những thay đổi của dữ liệu XML.
+
+**Tôi có thể tìm thêm tài nguyên hoặc hỗ trợ cho Aspose.Cells ở đâu?**  
+Thăm nom [Tài liệu Aspose](https://reference.aspose.com/cells/net/) và của họ [Diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9) để có hướng dẫn chi tiết và trợ giúp từ cộng đồng.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu tham khảo Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

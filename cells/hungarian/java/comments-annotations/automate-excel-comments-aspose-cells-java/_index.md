@@ -166,16 +166,20 @@ A következő lépések közé tartozik az Aspose.Cells fejlettebb funkcióinak 
 
 ## GYIK szekció
 
-1. **Hogyan telepíthetem az Aspose.Cells-t Java-hoz?**
-   - Használj Mavent vagy Gradle-t, hogy függőségként add hozzá a projektedhez.
-2. **Használhatom az Aspose.Cells-t licenc nélkül?**
-   - Igen, de korlátozásokkal. Fontolja meg egy ideiglenes vagy teljes licenc beszerzését a korlátlan hozzáférés érdekében.
-3. **Milyen fájlformátumokat támogat az Aspose.Cells?**
-   - Különböző Excel formátumokat támogat, többek között az XLSX-et és a CSV-t.
-4. **Lehetséges automatizálni a feladatokat a kommentelésen túl is?**
-   - Természetesen! Létrehozhatsz diagramokat, elvégezhetsz adatelemzést és még sok minden mást.
-5. **Hogyan kezeljem a hibákat nagy fájlokkal való munka során?**
-   - Implementálj kivételkezelést és optimalizáld a kódodat a jobb memóriakezelés érdekében.
+**Hogyan telepíthetem az Aspose.Cells-t Java-hoz?**  
+Használj Mavent vagy Gradle-t, hogy függőségként add hozzá a projektedhez.
+
+**Használhatom az Aspose.Cells-t licenc nélkül?**  
+Igen, de korlátozásokkal. Fontolja meg egy ideiglenes vagy teljes licenc beszerzését a korlátlan hozzáférés érdekében.
+
+**Milyen fájlformátumokat támogat az Aspose.Cells?**  
+Különböző Excel formátumokat támogat, többek között az XLSX-et és a CSV-t.
+
+**Lehetséges automatizálni a feladatokat a kommentelésen túl is?**  
+Természetesen! Létrehozhatsz diagramokat, elvégezhetsz adatelemzést és még sok minden mást.
+
+**Hogyan kezeljem a hibákat nagy fájlokkal való munka során?**  
+Implementálj kivételkezelést és optimalizáld a kódodat a jobb memóriakezelés érdekében.
 
 ## Erőforrás
 

@@ -143,20 +143,20 @@ Rozważ eksperymentowanie z innymi formatami, zbadaj opcje integracji z różnym
 
 ## Sekcja FAQ (H2)
 
-1. **Jak stosować różne formaty niestandardowe?**
-   - Użyj określonych kodów formatu w `st.Custom` zgodnie z dokumentacją formatowania programu Excel.
+**Jak stosować różne formaty niestandardowe?**  
+Użyj określonych kodów formatu w `st.Custom` zgodnie z dokumentacją formatowania programu Excel.
 
-2. **Czy mogę pracować na wielu arkuszach kalkulacyjnych jednocześnie?**
-   - Tak, powtórz `Worksheets` kolekcję i zastosować zmiany do każdego arkusza osobno.
+**Czy mogę pracować na wielu arkuszach kalkulacyjnych jednocześnie?**  
+Tak, powtórz `Worksheets` kolekcję i zastosować zmiany do każdego arkusza osobno.
 
-3. **Co zrobić, jeśli mój niestandardowy wzór nie wyświetla się prawidłowo?**
-   - Sprawdź dokładnie swój kod pod kątem błędów składniowych i upewnij się, że używasz prawidłowych formatów kodów.
+**Co zrobić, jeśli mój niestandardowy wzór nie wyświetla się prawidłowo?**  
+Sprawdź dokładnie swój kod pod kątem błędów składniowych i upewnij się, że używasz prawidłowych formatów kodów.
 
-4. **Czy Aspose.Cells jest kompatybilny ze wszystkimi wersjami programu Excel?**
-   - Tak, obsługuje szeroką gamę formatów plików Excel, w tym XLS, XLSX i inne.
+**Czy Aspose.Cells jest kompatybilny ze wszystkimi wersjami programu Excel?**  
+Tak, obsługuje szeroką gamę formatów plików Excel, w tym XLS, XLSX i inne.
 
-5. **Jak efektywnie obsługiwać duże zbiory danych?**
-   - Stosuj techniki przetwarzania strumieniowego i optymalizuj wykorzystanie pamięci, szybko zwalniając nieużywane obiekty.
+**Jak efektywnie obsługiwać duże zbiory danych?**  
+Stosuj techniki przetwarzania strumieniowego i optymalizuj wykorzystanie pamięci, szybko zwalniając nieużywane obiekty.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/)

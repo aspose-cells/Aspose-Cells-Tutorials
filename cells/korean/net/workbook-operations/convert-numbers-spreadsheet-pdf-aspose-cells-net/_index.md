@@ -126,16 +126,21 @@ Aspose.Cells for .NET을 사용하여 Numbers 스프레드시트를 PDF로 변�
 다음 프로젝트에 이 솔루션을 구현할 준비가 되셨나요? 직접 사용해 보고 워크플로우가 어떻게 바뀌는지 직접 확인해 보세요!
 
 ## FAQ 섹션
-1. **Aspose.Cells를 무료로 사용할 수 있나요?**
-   - 네, 무료 체험판을 통해 시작할 수 있습니다. [출시 페이지](https://releases.aspose.com/cells/net/).
-2. **Aspose.Cells는 어떤 파일 형식을 지원하나요?**
-   - XLSX, CSV, Numbers 등 다양한 스프레드시트 형식을 지원합니다.
-3. **대용량 파일을 효율적으로 처리하려면 어떻게 해야 하나요?**
-   - 리소스를 효과적으로 관리하고 배치 단위로 처리하여 성능을 최적화합니다.
-4. **모든 .NET 버전과 호환되나요?**
-   - 네, Aspose.Cells는 .NET Core와 .NET Framework와 모두 호환됩니다.
-5. **Aspose.Cells를 사용한 더 많은 예는 어디에서 볼 수 있나요?**
-   - 공식 [Aspose 문서](https://reference.aspose.com/cells/net/) 포괄적인 가이드와 샘플을 제공합니다.
+
+**Aspose.Cells를 무료로 사용할 수 있나요?**  
+네, 무료 체험판을 통해 시작할 수 있습니다. [출시 페이지](https://releases.aspose.com/cells/net/).
+
+**Aspose.Cells는 어떤 파일 형식을 지원하나요?**  
+XLSX, CSV, Numbers 등 다양한 스프레드시트 형식을 지원합니다.
+
+**대용량 파일을 효율적으로 처리하려면 어떻게 해야 하나요?**  
+리소스를 효과적으로 관리하고 배치 단위로 처리하여 성능을 최적화합니다.
+
+**모든 .NET 버전과 호환되나요?**  
+네, Aspose.Cells는 .NET Core와 .NET Framework와 모두 호환됩니다.
+
+**Aspose.Cells를 사용한 더 많은 예는 어디에서 볼 수 있나요?**  
+공식 [Aspose 문서](https://reference.aspose.com/cells/net/) 포괄적인 가이드와 샘플을 제공합니다.
 
 ## 자원
 - **선적 서류 비치:** [Aspose.Cells 문서](https://reference.aspose.com/cells/net/)

@@ -135,16 +135,21 @@ You've now successfully learned how to identify and convert SmartArt shapes into
 Try implementing these techniques in your projects and see how they streamline your workflow!
 
 ## FAQ Section
-1. **How do I install Aspose.Cells for .NET?**
-   - Use NuGet Package Manager or the .NET CLI as shown above.
-2. **Can I convert multiple SmartArt shapes at once?**
-   - Yes, loop through the `Worksheet.Shapes` collection to process each shape individually.
-3. **What is a Group Shape in Excel?**
-   - A Group Shape allows you to treat multiple elements as one unit for easier manipulation.
-4. **How can I apply styles to converted group shapes?**
-   - Use Aspose.Cells' styling methods post-conversion to customize appearances.
-5. **Is there support if I encounter issues?**
-   - Yes, visit the [Aspose Support Forum](https://forum.aspose.com/c/cells/9) for assistance.
+
+**How do I install Aspose.Cells for .NET?**  
+Use NuGet Package Manager or the .NET CLI as shown above.
+
+**Can I convert multiple SmartArt shapes at once?**  
+Yes, loop through the `Worksheet.Shapes` collection to process each shape individually.
+
+**What is a Group Shape in Excel?**  
+A Group Shape allows you to treat multiple elements as one unit for easier manipulation.
+
+**How can I apply styles to converted group shapes?**  
+Use Aspose.Cells' styling methods post-conversion to customize appearances.
+
+**Is there support if I encounter issues?**  
+Yes, visit the [Aspose Support Forum](https://forum.aspose.com/c/cells/9) for assistance.
 
 ## Resources
 - Documentation: [Aspose.Cells .NET Reference](https://reference.aspose.com/cells/net/)

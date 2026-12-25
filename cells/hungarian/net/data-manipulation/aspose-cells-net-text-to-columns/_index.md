@@ -134,16 +134,21 @@ Mostanra már jó ismeretekkel kell rendelkezned arról, hogyan lehet szövegosz
 Próbáld ki, és nézd meg, hogyan egyszerűsítheti ez a funkció az adatfeldolgozási feladataidat!
 
 ## GYIK szekció
-1. **Használhatok vesszőt elválasztóként?**
-   - Igen, egyszerűen beállítható `opts.Separator = ',';` vesszővel elválasztani.
-2. **Mi történik, ha a szövegemben nincs elválasztójel?**
-   - A metódus nem hoz létre további oszlopokat az elválasztó nélküli sorokhoz.
-3. **Lehetséges az XLSX-en kívül más formátumban is menteni?**
-   - Igen, az Aspose.Cells több fájlformátumot is támogat; állítsa be a `Save` módszer ennek megfelelően.
-4. **Hogyan kezeljem a konvertálás során fellépő hibákat?**
-   - Implementálj try-catch blokkokat a kódod köré a kivételek szabályos kezelése érdekében.
-5. **Használható ez a funkció valós idejű adatfeldolgozásra?**
-   - Bár lehetséges, nagy mennyiségű adat esetén figyelembe kell venni a teljesítménybeli szempontokat.
+
+**Használhatok vesszőt elválasztóként?**  
+Igen, egyszerűen beállítható `opts.Separator = ',';` vesszővel elválasztani.
+
+**Mi történik, ha a szövegemben nincs elválasztójel?**  
+A metódus nem hoz létre további oszlopokat az elválasztó nélküli sorokhoz.
+
+**Lehetséges az XLSX-en kívül más formátumban is menteni?**  
+Igen, az Aspose.Cells több fájlformátumot is támogat; állítsa be a `Save` módszer ennek megfelelően.
+
+**Hogyan kezeljem a konvertálás során fellépő hibákat?**  
+Implementálj try-catch blokkokat a kódod köré a kivételek szabályos kezelése érdekében.
+
+**Használható ez a funkció valós idejű adatfeldolgozásra?**  
+Bár lehetséges, nagy mennyiségű adat esetén figyelembe kell venni a teljesítménybeli szempontokat.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

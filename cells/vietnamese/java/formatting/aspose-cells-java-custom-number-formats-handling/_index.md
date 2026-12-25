@@ -171,16 +171,21 @@ Trong hướng dẫn này, bạn đã học cách tạo và cấu hình sổ là
 Khám phá thêm các chức năng do Aspose.Cells cung cấp, chẳng hạn như khả năng phân tích dữ liệu nâng cao hoặc lập biểu đồ, để nâng cao ứng dụng của bạn.
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Cells dành cho Java là gì?**
-   Aspose.Cells for Java là một thư viện mạnh mẽ được thiết kế để quản lý các tệp Excel theo chương trình trong các ứng dụng Java.
-2. **Tôi có thể sử dụng Aspose.Cells mà không cần giấy phép không?**
-   Có, bạn có thể sử dụng nó với những hạn chế bằng cách lấy giấy phép dùng thử miễn phí từ [Trang web Aspose](https://releases.aspose.com/cells/java/).
-3. **Tôi phải xử lý định dạng số tùy chỉnh không hợp lệ như thế nào?**
-   Thực hiện xử lý ngoại lệ xung quanh bạn `setCustom` phương thức gọi để quản lý lỗi một cách khéo léo.
-4. **Một số vấn đề thường gặp khi sử dụng Aspose.Cells là gì?**
-   Những thách thức phổ biến bao gồm quản lý các tập dữ liệu lớn và đảm bảo các định dạng tùy chỉnh hợp lệ; những thách thức này có thể được giảm thiểu bằng cách tuân theo các biện pháp tốt nhất để tối ưu hóa hiệu suất.
-5. **Aspose.Cells có tương thích với tất cả các phiên bản Excel không?**
-   Có, nó hỗ trợ nhiều định dạng và phiên bản tệp Excel.
+
+**Aspose.Cells dành cho Java là gì?**  
+Aspose.Cells for Java là một thư viện mạnh mẽ được thiết kế để quản lý các tệp Excel theo chương trình trong các ứng dụng Java.
+
+**Tôi có thể sử dụng Aspose.Cells mà không cần giấy phép không?**  
+Có, bạn có thể sử dụng nó với những hạn chế bằng cách lấy giấy phép dùng thử miễn phí từ [Trang web Aspose](https://releases.aspose.com/cells/java/).
+
+**Tôi phải xử lý định dạng số tùy chỉnh không hợp lệ như thế nào?**  
+Thực hiện xử lý ngoại lệ xung quanh bạn `setCustom` phương thức gọi để quản lý lỗi một cách khéo léo.
+
+**Một số vấn đề thường gặp khi sử dụng Aspose.Cells là gì?**  
+Những thách thức phổ biến bao gồm quản lý các tập dữ liệu lớn và đảm bảo các định dạng tùy chỉnh hợp lệ; những thách thức này có thể được giảm thiểu bằng cách tuân theo các biện pháp tốt nhất để tối ưu hóa hiệu suất.
+
+**Aspose.Cells có tương thích với tất cả các phiên bản Excel không?**  
+Có, nó hỗ trợ nhiều định dạng và phiên bản tệp Excel.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/java/)

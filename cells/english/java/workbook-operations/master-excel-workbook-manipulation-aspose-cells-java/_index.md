@@ -233,5 +233,5 @@ In this guide, we explored the essentials of using Aspose.Cells for Java to mani
 
 ## FAQ Section
 
-1. **How do I install Aspose.Cells for Java?**
-   - Use Maven or Gradle to include it in your project directly from the repository.
+**How do I install Aspose.Cells for Java?**  
+Use Maven or Gradle to include it in your project directly from the repository.

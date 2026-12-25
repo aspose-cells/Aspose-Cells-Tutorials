@@ -172,20 +172,20 @@ För att fortsätta utforska vad Aspose.Cells erbjuder, överväg att utforska m
 
 ## FAQ-sektion
 
-1. **Kan jag använda HTML-formatering för hela rader eller kolumner?**
-   - Även om enskilda celler stöder HTML kan du tillämpa stilar på flera celler med hjälp av cellintervall.
+**Kan jag använda HTML-formatering för hela rader eller kolumner?**  
+Även om enskilda celler stöder HTML kan du tillämpa stilar på flera celler med hjälp av cellintervall.
 
-2. **Vilka typer av HTML-taggar stöds av Aspose.Cells?**
-   - Grundläggande textformatering och teckensnittsegenskaper som fetstil, kursiv stil, understrykning, färg och familj stöds.
+**Vilka typer av HTML-taggar stöds av Aspose.Cells?**  
+Grundläggande textformatering och teckensnittsegenskaper som fetstil, kursiv stil, understrykning, färg och familj stöds.
 
-3. **Är det möjligt att sammanfoga celler med rik formatering i Excel?**
-   - Ja, du kan sammanfoga celler med hjälp av `Merge` metod på ett cellområde innan HTML-stilar tillämpas.
+**Är det möjligt att sammanfoga celler med rik formatering i Excel?**  
+Ja, du kan sammanfoga celler med hjälp av `Merge` metod på ett cellområde innan HTML-stilar tillämpas.
 
-4. **Hur hanterar jag stora Excel-filer effektivt med Aspose.Cells?**
-   - Använd effektiva databehandlingstekniker och utnyttja Aspose.Cells minnesoptimeringsfunktioner för stora arbetsböcker.
+**Hur hanterar jag stora Excel-filer effektivt med Aspose.Cells?**  
+Använd effektiva databehandlingstekniker och utnyttja Aspose.Cells minnesoptimeringsfunktioner för stora arbetsböcker.
 
-5. **Kan jag använda villkorsstyrd formatering tillsammans med HTML-text i celler?**
-   - Villkorsstyrd formatering kan tillämpas separat från HTML-stilar, vilket gör att du kan använda båda effektivt.
+**Kan jag använda villkorsstyrd formatering tillsammans med HTML-text i celler?**  
+Villkorsstyrd formatering kan tillämpas separat från HTML-stilar, vilket gör att du kan använda båda effektivt.
 
 ## Resurser
 

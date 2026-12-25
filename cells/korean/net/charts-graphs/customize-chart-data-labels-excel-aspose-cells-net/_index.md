@@ -126,16 +126,20 @@ Aspose.Cells for .NET을 사용하여 Excel 차트의 데이터 레이블 모양
 
 ## FAQ 섹션(H2)
 
-1. **Aspose.Cells for .NET이란 무엇인가요?**
-   - Microsoft Office가 없어도 Excel 파일을 조작할 수 있는 라이브러리입니다.
-2. **Aspose.Cells를 다른 프로그래밍 언어와 함께 사용할 수 있나요?**
-   - 네, Java, C++, Python 등을 지원합니다.
-3. **대용량 Excel 파일을 효율적으로 처리하려면 어떻게 해야 하나요?**
-   - 효과적인 메모리 관리를 위해 최적화된 방법을 활용하세요.
-4. **데이터 레이블 외에 차트 사용자 정의에 대한 지원이 있습니까?**
-   - 물론입니다! Aspose.Cells에서 제공하는 다양한 차트 서식 옵션을 살펴보세요.
-5. **Aspose.Cells를 사용한 더 많은 예는 어디에서 볼 수 있나요?**
-   - 방문하세요 [Aspose 문서](https://reference.aspose.com/cells/net/) GitHub 저장소에서 샘플 프로젝트를 살펴보세요.
+**Aspose.Cells for .NET이란 무엇인가요?**  
+Microsoft Office가 없어도 Excel 파일을 조작할 수 있는 라이브러리입니다.
+
+**Aspose.Cells를 다른 프로그래밍 언어와 함께 사용할 수 있나요?**  
+네, Java, C++, Python 등을 지원합니다.
+
+**대용량 Excel 파일을 효율적으로 처리하려면 어떻게 해야 하나요?**  
+효과적인 메모리 관리를 위해 최적화된 방법을 활용하세요.
+
+**데이터 레이블 외에 차트 사용자 정의에 대한 지원이 있습니까?**  
+물론입니다! Aspose.Cells에서 제공하는 다양한 차트 서식 옵션을 살펴보세요.
+
+**Aspose.Cells를 사용한 더 많은 예는 어디에서 볼 수 있나요?**  
+방문하세요 [Aspose 문서](https://reference.aspose.com/cells/net/) GitHub 저장소에서 샘플 프로젝트를 살펴보세요.
 
 ## 자원
 - **선적 서류 비치**: 자세한 내용은 여기에서 확인하세요. [Aspose.Cells .NET 참조](https://reference.aspose.com/cells/net/).

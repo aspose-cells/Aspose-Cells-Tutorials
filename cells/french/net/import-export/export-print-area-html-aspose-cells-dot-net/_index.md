@@ -163,20 +163,20 @@ Passez à l’étape suivante : essayez d’implémenter ces solutions dans votr
 
 ## Section FAQ
 
-1. **Quelle est la configuration système requise pour utiliser Aspose.Cells avec .NET ?**
-   - Une version compatible de .NET Framework (4.7.2+) et de Visual Studio ou d'un IDE similaire.
-   
-2. **Puis-je exporter des feuilles de calcul entières au format HTML au lieu de simplement imprimer des zones ?**
-   - Oui, ensemble `ExportPrintAreaOnly` à faux dans `HtmlSaveOptions`.
+**Quelle est la configuration système requise pour utiliser Aspose.Cells avec .NET ?**  
+Une version compatible de .NET Framework (4.7.2+) et de Visual Studio ou d'un IDE similaire.
 
-3. **Comment puis-je gérer des fichiers Excel volumineux sans rencontrer de problèmes de mémoire ?**
-   - Utiliser des techniques efficaces de traitement des données et gérer les ressources en éliminant les objets correctement.
+**Puis-je exporter des feuilles de calcul entières au format HTML au lieu de simplement imprimer des zones ?**  
+Oui, ensemble `ExportPrintAreaOnly` à faux dans `HtmlSaveOptions`.
 
-4. **Est-il possible d'appliquer un style personnalisé lors de l'exportation HTML ?**
-   - Oui, vous pouvez configurer les styles en utilisant les propriétés disponibles dans `HtmlSaveOptions`.
+**Comment puis-je gérer des fichiers Excel volumineux sans rencontrer de problèmes de mémoire ?**  
+Utiliser des techniques efficaces de traitement des données et gérer les ressources en éliminant les objets correctement.
 
-5. **Quel support est disponible si je rencontre des problèmes avec Aspose.Cells ?**
-   - Visitez les forums Aspose ou reportez-vous à leur documentation pour le dépannage et l'assistance communautaire.
+**Est-il possible d'appliquer un style personnalisé lors de l'exportation HTML ?**  
+Oui, vous pouvez configurer les styles en utilisant les propriétés disponibles dans `HtmlSaveOptions`.
+
+**Quel support est disponible si je rencontre des problèmes avec Aspose.Cells ?**  
+Visitez les forums Aspose ou reportez-vous à leur documentation pour le dépannage et l'assistance communautaire.
 
 ## Ressources
 

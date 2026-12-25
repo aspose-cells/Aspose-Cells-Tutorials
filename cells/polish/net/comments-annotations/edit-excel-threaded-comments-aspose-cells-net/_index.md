@@ -162,20 +162,20 @@ Edytowanie wątków komentarzy w programie Excel za pomocą Aspose.Cells upraszc
 
 ## Sekcja FAQ
 
-1. **Jaka jest zaleta korzystania z Aspose.Cells do edycji komentarzy wątkowych?**
-   - Automatyzuje powtarzalne zadania, oszczędzając czas i zmniejszając liczbę błędów w porównaniu z edycją ręczną.
-   
-2. **Czy mogę edytować wiele wątków komentarzy jednocześnie?**
-   - Choć ten samouczek skupia się na komentarzach pojedynczych komórek, możesz zastosować podobną logikę w pętlach dla komórek lub arkuszy kalkulacyjnych.
+**Jaka jest zaleta korzystania z Aspose.Cells do edycji komentarzy wątkowych?**  
+Automatyzuje powtarzalne zadania, oszczędzając czas i zmniejszając liczbę błędów w porównaniu z edycją ręczną.
 
-3. **Czy Aspose.Cells .NET jest kompatybilny ze wszystkimi formatami plików Excel?**
-   - Tak, obsługuje różne formaty, takie jak XLSX, XLS i CSV.
-   
-4. **Jak postępować w przypadku licencjonowania aplikacji komercyjnej?**
-   - Kup pełną licencję za pośrednictwem [Strona zakupu Aspose](https://purchase.aspose.com/buy).
+**Czy mogę edytować wiele wątków komentarzy jednocześnie?**  
+Choć ten samouczek skupia się na komentarzach pojedynczych komórek, możesz zastosować podobną logikę w pętlach dla komórek lub arkuszy kalkulacyjnych.
 
-5. **Co zrobić, jeśli do moich komentarzy podzielonych na wątki będą musieli uzyskać dostęp użytkownicy różnych wersji programu Excel?**
-   - Aspose.Cells gwarantuje kompatybilność z różnymi wersjami programu Excel, oferując spójną funkcjonalność.
+**Czy Aspose.Cells .NET jest kompatybilny ze wszystkimi formatami plików Excel?**  
+Tak, obsługuje różne formaty, takie jak XLSX, XLS i CSV.
+
+**Jak postępować w przypadku licencjonowania aplikacji komercyjnej?**  
+Kup pełną licencję za pośrednictwem [Strona zakupu Aspose](https://purchase.aspose.com/buy).
+
+**Co zrobić, jeśli do moich komentarzy podzielonych na wątki będą musieli uzyskać dostęp użytkownicy różnych wersji programu Excel?**  
+Aspose.Cells gwarantuje kompatybilność z różnymi wersjami programu Excel, oferując spójną funkcjonalność.
 
 ## Zasoby
 

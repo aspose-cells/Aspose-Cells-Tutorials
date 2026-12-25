@@ -124,16 +124,21 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách đọc hiệu
 Hãy thoải mái triển khai giải pháp này vào dự án của bạn và khám phá toàn bộ tiềm năng của Aspose.Cells!
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Cells xử lý các tệp Excel rất lớn như thế nào?**
-   - Nó sử dụng các thiết lập bộ nhớ được tối ưu hóa để tải dữ liệu hiệu quả mà không làm quá tải tài nguyên hệ thống.
-2. **Một số vấn đề thường gặp khi đọc tệp Excel lớn là gì?**
-   - Các vấn đề có thể bao gồm thời gian xử lý chậm hoặc ứng dụng bị sập do quản lý bộ nhớ không đủ.
-3. **Tôi có thể sử dụng Aspose.Cells trong dự án thương mại không?**
-   - Có, sau khi mua giấy phép phù hợp từ trang web của Aspose.
-4. **Có cần phải loại bỏ các đối tượng theo cách thủ công khi sử dụng Aspose.Cells không?**
-   - Gọi là một thói quen tốt `Dispose()` về các đối tượng để quản lý bộ nhớ hiệu quả.
-5. **Làm thế nào tôi có thể cải thiện hiệu suất hơn nữa khi làm việc với các tệp Excel lớn?**
-   - Chỉ nên tải dữ liệu cần thiết và sử dụng phiên bản mới nhất của Aspose.Cells để cải thiện hiệu quả.
+
+**Aspose.Cells xử lý các tệp Excel rất lớn như thế nào?**  
+Nó sử dụng các thiết lập bộ nhớ được tối ưu hóa để tải dữ liệu hiệu quả mà không làm quá tải tài nguyên hệ thống.
+
+**Một số vấn đề thường gặp khi đọc tệp Excel lớn là gì?**  
+Các vấn đề có thể bao gồm thời gian xử lý chậm hoặc ứng dụng bị sập do quản lý bộ nhớ không đủ.
+
+**Tôi có thể sử dụng Aspose.Cells trong dự án thương mại không?**  
+Có, sau khi mua giấy phép phù hợp từ trang web của Aspose.
+
+**Có cần phải loại bỏ các đối tượng theo cách thủ công khi sử dụng Aspose.Cells không?**  
+Gọi là một thói quen tốt `Dispose()` về các đối tượng để quản lý bộ nhớ hiệu quả.
+
+**Làm thế nào tôi có thể cải thiện hiệu suất hơn nữa khi làm việc với các tệp Excel lớn?**  
+Chỉ nên tải dữ liệu cần thiết và sử dụng phiên bản mới nhất của Aspose.Cells để cải thiện hiệu quả.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

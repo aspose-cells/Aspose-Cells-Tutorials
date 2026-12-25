@@ -119,16 +119,22 @@ Impostare un formato carta personalizzato con Aspose.Cells è semplice ma potent
 
 Pronti a provarlo? Iniziate a implementare le vostre impostazioni personalizzate per il formato carta oggi stesso!
 ## Sezione FAQ
-1. **Come faccio a impostare un formato carta personalizzato in pollici?**
-   - Utilizzare il `PageSetup.CustomPaperSize` metodo, specificando le dimensioni come parametri.
-2. **Aspose.Cells può gestire formati di file diversi dal PDF?**
-   - Sì, supporta vari formati come Excel, CSV e altri.
-3. **Cosa succede se i miei documenti superano i limiti di memoria?**
-   - Si consiglia di ottimizzare il codice o di utilizzare una licenza temporanea per una maggiore capacità.
-4. **Dove posso trovare supporto se riscontro dei problemi?**
-   - Visita il [Forum di Aspose](https://forum.aspose.com/c/cells/9) per l'assistenza alla comunità e ai professionisti.
-5. **Esiste un modo per testare le funzionalità di Aspose.Cells prima di acquistarlo?**
-   - Sì, puoi iniziare con una prova gratuita o richiedere una licenza temporanea.
+
+**Come faccio a impostare un formato carta personalizzato in pollici?**  
+Utilizzare il `PageSetup.CustomPaperSize` metodo, specificando le dimensioni come parametri.
+
+**Aspose.Cells può gestire formati di file diversi dal PDF?**  
+Sì, supporta vari formati come Excel, CSV e altri.
+
+**Cosa succede se i miei documenti superano i limiti di memoria?**  
+Si consiglia di ottimizzare il codice o di utilizzare una licenza temporanea per una maggiore capacità.
+
+**Dove posso trovare supporto se riscontro dei problemi?**  
+Visita il [Forum di Aspose](https://forum.aspose.com/c/cells/9) per l'assistenza alla comunità e ai professionisti.
+
+**Esiste un modo per testare le funzionalità di Aspose.Cells prima di acquistarlo?**  
+Sì, puoi iniziare con una prova gratuita o richiedere una licenza temporanea.
+
 ## Risorse
 - **Documentazione**: [Riferimento Aspose.Cells .NET](https://reference.aspose.com/cells/net/)
 - **Scaricamento**: [Versioni di Aspose per .NET](https://releases.aspose.com/cells/net/)

@@ -133,20 +133,20 @@ Ya aprendió a usar Aspose.Cells para .NET para leer el efecto de brillo de las 
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cuál es el propósito de leer los efectos de brillo de las formas de Excel?**
-   - La lectura de efectos de brillo permite la manipulación programática, lo que garantiza un estilo consistente en todos los documentos.
+**¿Cuál es el propósito de leer los efectos de brillo de las formas de Excel?**  
+La lectura de efectos de brillo permite la manipulación programática, lo que garantiza un estilo consistente en todos los documentos.
 
-2. **¿Puedo utilizar Aspose.Cells sin una licencia?**
-   - Sí, puedes comenzar con una prueba gratuita o una licencia temporal para evaluar sus funciones.
+**¿Puedo utilizar Aspose.Cells sin una licencia?**  
+Sí, puedes comenzar con una prueba gratuita o una licencia temporal para evaluar sus funciones.
 
-3. **¿Cómo puedo manejar múltiples formas en un archivo de Excel?**
-   - Recorrer el bucle `Shapes` Recopila la hoja de trabajo y aplica tu lógica a cada forma.
+**¿Cómo puedo manejar múltiples formas en un archivo de Excel?**  
+Recorrer el bucle `Shapes` Recopila la hoja de trabajo y aplica tu lógica a cada forma.
 
-4. **¿Cuáles son algunos problemas comunes al trabajar con Aspose.Cells?**
-   - Asegúrese de haber hecho referencia a la versión correcta de la biblioteca, ya que podría haber cambios importantes entre versiones.
+**¿Cuáles son algunos problemas comunes al trabajar con Aspose.Cells?**  
+Asegúrese de haber hecho referencia a la versión correcta de la biblioteca, ya que podría haber cambios importantes entre versiones.
 
-5. **¿Es posible modificar los efectos de brillo después de leerlos?**
-   - Sí, Aspose.Cells permite modificar las propiedades de formas existentes, incluidos los efectos de brillo.
+**¿Es posible modificar los efectos de brillo después de leerlos?**  
+Sí, Aspose.Cells permite modificar las propiedades de formas existentes, incluidos los efectos de brillo.
 
 ## Recursos
 - [Documentación de Aspose.Cells](https://reference.aspose.com/cells/net/)

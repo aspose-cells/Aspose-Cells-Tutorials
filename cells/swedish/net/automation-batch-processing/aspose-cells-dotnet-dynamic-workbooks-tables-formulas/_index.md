@@ -171,7 +171,9 @@ Den här handledningen gav en omfattande guide till hur du skapar dynamiska arbe
 **Uppmaning till handling:** Försök att implementera dessa lösningar i ditt nästa projekt och upplev hur enkelt det är att hantera Excel-filer programmatiskt!
 
 ## FAQ-sektion
-1. **Vad är Aspose.Cells för .NET?**
-   - Ett kraftfullt bibliotek som gör det möjligt för utvecklare att arbeta med Excel-kalkylblad i en .NET-miljö, med funktioner som skapande av arbetsböcker, datamanipulation och formelberäkningar.
-2. **Hur installerar jag Aspose.Cells för .NET?**
-   - Använd .NET CLI- eller Package Manager-konsolkommandona som anges ovan.
+
+**Vad är Aspose.Cells för .NET?**  
+Ett kraftfullt bibliotek som gör det möjligt för utvecklare att arbeta med Excel-kalkylblad i en .NET-miljö, med funktioner som skapande av arbetsböcker, datamanipulation och formelberäkningar.
+
+**Hur installerar jag Aspose.Cells för .NET?**  
+Använd .NET CLI- eller Package Manager-konsolkommandona som anges ovan.

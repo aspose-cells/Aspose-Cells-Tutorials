@@ -159,20 +159,20 @@ Siap untuk mencobanya? Unduh versi terbaru Aspose.Cells dan mulailah menyempurna
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells .NET-hez?**
-   - Pustaka yang memungkinkan pengembang untuk mengelola dan memanipulasi file Excel secara terprogram dalam aplikasi .NET.
+**Mi az Aspose.Cells .NET-hez?**  
+Pustaka yang memungkinkan pengembang untuk mengelola dan memanipulasi file Excel secara terprogram dalam aplikasi .NET.
 
-2. **Bisakah saya menerapkan efek 3D ke semua bentuk dalam berkas Excel?**
-   - Ya, Anda dapat mengakses dan memodifikasi bentuk apa pun yang ada di buku kerja Anda menggunakan metode yang sama yang diuraikan di atas.
+**Bisakah saya menerapkan efek 3D ke semua bentuk dalam berkas Excel?**  
+Ya, Anda dapat mengakses dan memodifikasi bentuk apa pun yang ada di buku kerja Anda menggunakan metode yang sama yang diuraikan di atas.
 
-3. **Apakah ada dampak kinerja saat menerapkan efek 3D?**
-   - Meskipun penambahan efek dapat sedikit meningkatkan waktu pemrosesan, Aspose.Cells dioptimalkan untuk penanganan file besar yang efisien.
+**Apakah ada dampak kinerja saat menerapkan efek 3D?**  
+Meskipun penambahan efek dapat sedikit meningkatkan waktu pemrosesan, Aspose.Cells dioptimalkan untuk penanganan file besar yang efisien.
 
-4. **Bagaimana cara memperoleh lisensi Aspose.Cells?**
-   - Kunjungi situs web mereka untuk membeli atau memperoleh lisensi sementara untuk tujuan pengujian.
+**Bagaimana cara memperoleh lisensi Aspose.Cells?**  
+Kunjungi situs web mereka untuk membeli atau memperoleh lisensi sementara untuk tujuan pengujian.
 
-5. **Bisakah Aspose.Cells terintegrasi dengan perangkat lunak lain?**
-   - Ya, dapat diintegrasikan ke berbagai lingkungan dan sistem yang mendukung pengembangan .NET.
+**Bisakah Aspose.Cells terintegrasi dengan perangkat lunak lain?**  
+Ya, dapat diintegrasikan ke berbagai lingkungan dan sistem yang mendukung pengembangan .NET.
 
 ## Erőforrás
 

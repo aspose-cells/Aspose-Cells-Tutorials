@@ -159,20 +159,21 @@ book.Save(outputFilePath);
 Dengan mengikuti panduan ini, Anda telah memperoleh wawasan tentang cara menyiapkan direktori, membuat buku kerja, mengelola rentang yang dilindungi, dan menyimpan file menggunakan Aspose.Cells untuk .NET. Keterampilan ini penting bagi pengembang mana pun yang bekerja dengan Excel di lingkungan .NET. Untuk lebih mengeksplorasi kemampuan Aspose.Cells, pertimbangkan untuk mempelajarinya [dokumentáció](https://reference.aspose.com/cells/net/) atau bereksperimen dengan fitur lainnya.
 
 ## GYIK szekció
-1. **Hogyan telepíthetem az Aspose.Cells for .NET-et?**
-   - Gunakan perintah .NET CLI `dotnet add package Aspose.Cells` atau Manajer Paket `Install-Package Aspose.Cells`.
-   
-2. **Bisakah saya melindungi seluruh buku kerja, bukan hanya lembar kerja?**
-   - Ya, Anda dapat menerapkan proteksi pada tingkat lembar kerja dan buku kerja menggunakan metode serupa.
-   
-3. **Apa saja masalah umum saat menyiapkan direktori?**
-   - Pastikan jalur didefinisikan dengan benar dan dapat diakses oleh lingkungan aplikasi yang sedang berjalan.
-   
-4. **Bagaimana cara mendapatkan lisensi uji coba gratis untuk Aspose.Cells?**
-   - Látogassa meg a [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/) halaman untuk meminta lisensi sementara.
-   
-5. **Használható az Aspose.Cells webes alkalmazásokban?**
-   - Tentu saja! Aspose.Cells kompatibel dengan berbagai lingkungan .NET, termasuk ASP.NET untuk pengembangan aplikasi web.
+
+**Hogyan telepíthetem az Aspose.Cells for .NET-et?**  
+Gunakan perintah .NET CLI `dotnet add package Aspose.Cells` atau Manajer Paket `Install-Package Aspose.Cells`.
+
+**Bisakah saya melindungi seluruh buku kerja, bukan hanya lembar kerja?**  
+Ya, Anda dapat menerapkan proteksi pada tingkat lembar kerja dan buku kerja menggunakan metode serupa.
+
+**Apa saja masalah umum saat menyiapkan direktori?**  
+Pastikan jalur didefinisikan dengan benar dan dapat diakses oleh lingkungan aplikasi yang sedang berjalan.
+
+**Bagaimana cara mendapatkan lisensi uji coba gratis untuk Aspose.Cells?**  
+Látogassa meg a [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/) halaman untuk meminta lisensi sementara.
+
+**Használható az Aspose.Cells webes alkalmazásokban?**  
+Tentu saja! Aspose.Cells kompatibel dengan berbagai lingkungan .NET, termasuk ASP.NET untuk pengembangan aplikasi web.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells .NET dokumentációhoz](https://reference.aspose.com/cells/net/)

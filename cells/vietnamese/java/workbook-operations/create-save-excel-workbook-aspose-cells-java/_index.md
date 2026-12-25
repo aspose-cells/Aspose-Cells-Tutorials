@@ -110,16 +110,22 @@ Khi sử dụng Aspose.Cells, việc tối ưu hóa hiệu suất là rất quan
 Bây giờ bạn đã có hiểu biết cơ bản về việc tạo và lưu sổ làm việc Excel bằng Aspose.Cells trong Java. Để nâng cao hơn nữa kỹ năng của mình, hãy khám phá các tính năng bổ sung như tính toán công thức, tạo biểu đồ và các tùy chọn kiểu dáng có sẵn trong thư viện.
 Các bước tiếp theo có thể bao gồm việc tích hợp các chức năng này vào các dự án lớn hơn hoặc khám phá các thư viện khác để tìm ra giải pháp quản lý dữ liệu toàn diện.
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Cells dành cho Java là gì?**
-   - Đây là thư viện cho phép thao tác với tệp Excel trong các ứng dụng Java.
-2. **Làm thế nào để cài đặt Aspose.Cells bằng Gradle?**
-   - Thêm vào `aspose-cells` phụ thuộc vào bạn `build.gradle`.
-3. **Tôi có thể tạo biểu đồ bằng Aspose.Cells không?**
-   - Có, nó hỗ trợ việc tạo và tùy chỉnh biểu đồ.
-4. **Có phiên bản miễn phí của Aspose.Cells không?**
-   - Có sẵn giấy phép dùng thử để kiểm tra đầy đủ tính năng mà không có giới hạn.
-5. **Tôi phải xử lý lỗi như thế nào khi lưu bảng tính?**
-   - Đảm bảo đường dẫn thư mục đầu ra của bạn là chính xác và bạn có quyền ghi.
+
+**Aspose.Cells dành cho Java là gì?**  
+Đây là thư viện cho phép thao tác với tệp Excel trong các ứng dụng Java.
+
+**Làm thế nào để cài đặt Aspose.Cells bằng Gradle?**  
+Thêm vào `aspose-cells` phụ thuộc vào bạn `build.gradle`.
+
+**Tôi có thể tạo biểu đồ bằng Aspose.Cells không?**  
+Có, nó hỗ trợ việc tạo và tùy chỉnh biểu đồ.
+
+**Có phiên bản miễn phí của Aspose.Cells không?**  
+Có sẵn giấy phép dùng thử để kiểm tra đầy đủ tính năng mà không có giới hạn.
+
+**Tôi phải xử lý lỗi như thế nào khi lưu bảng tính?**  
+Đảm bảo đường dẫn thư mục đầu ra của bạn là chính xác và bạn có quyền ghi.
+
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/cells/java/)
 - [Tải về](https://releases.aspose.com/cells/java/)

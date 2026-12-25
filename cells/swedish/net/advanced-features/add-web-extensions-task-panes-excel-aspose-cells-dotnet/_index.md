@@ -174,20 +174,20 @@ Nu vet du hur du berikar Excel-arbetsböcker med webbtillägg och aktivitetsfön
 
 ## FAQ-sektion
 
-1. **Vad är ett webbtillägg i Excel?**
-   - Ett webbtillägg integrerar en extern webbplats eller ett program i en Excel-arbetsbok, vilket gör det möjligt för användare att komma åt ytterligare funktioner utan att lämna Excel.
+**Vad är ett webbtillägg i Excel?**  
+Ett webbtillägg integrerar en extern webbplats eller ett program i en Excel-arbetsbok, vilket gör det möjligt för användare att komma åt ytterligare funktioner utan att lämna Excel.
 
-2. **Hur får jag en licens för Aspose.Cells?**
-   - Ansök om en tillfällig licens via [Tillfällig licens](https://purchase.aspose.com/temporary-license/) sida. För att köpa en fullständig licens, besök [Köp Aspose](https://purchase.aspose.com/buy).
+**Hur får jag en licens för Aspose.Cells?**  
+Ansök om en tillfällig licens via [Tillfällig licens](https://purchase.aspose.com/temporary-license/) sida. För att köpa en fullständig licens, besök [Köp Aspose](https://purchase.aspose.com/buy).
 
-3. **Kan jag lägga till flera åtgärdsfönster i en arbetsbok?**
-   - Ja, du kan lägga till flera åtgärdsfönster och konfigurera dem oberoende av varandra för olika webbtillägg.
+**Kan jag lägga till flera åtgärdsfönster i en arbetsbok?**  
+Ja, du kan lägga till flera åtgärdsfönster och konfigurera dem oberoende av varandra för olika webbtillägg.
 
-4. **Finns det några begränsningar med att använda Aspose.Cells för .NET?**
-   - Även om Aspose.Cells erbjuder omfattande funktioner kräver det korrekt licens för full funktionalitet efter provperioden.
+**Finns det några begränsningar med att använda Aspose.Cells för .NET?**  
+Även om Aspose.Cells erbjuder omfattande funktioner kräver det korrekt licens för full funktionalitet efter provperioden.
 
-5. **Hur felsöker jag problem med synligheten i aktivitetsfönstret?**
-   - Säkerställa `IsVisible` är satt till sant och verifiera att din Excel-version stöder åtgärdsfönster.
+**Hur felsöker jag problem med synligheten i aktivitetsfönstret?**  
+Säkerställa `IsVisible` är satt till sant och verifiera att din Excel-version stöder åtgärdsfönster.
 
 ## Resurser
 

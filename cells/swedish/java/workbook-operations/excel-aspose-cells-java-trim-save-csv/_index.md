@@ -129,16 +129,21 @@ Vi har utforskat hur man kan utnyttja de kraftfulla funktionerna i Aspose.Cells 
 För vidare utforskning, överväg att dyka in i mer avancerade funktioner som erbjuds av Aspose.Cells.
 
 ## FAQ-sektion
-1. **Vilka är systemkraven för att använda Aspose.Cells i Java?**
-   - JDK 8 eller högre och alla moderna IDE som IntelliJ IDEA eller Eclipse.
-2. **Hur kan jag få en gratis provversion av Aspose.Cells för Java?**
-   - Ladda ner den direkt från [Asposes utgivningssida](https://releases.aspose.com/cells/java/).
-3. **Kan Aspose.Cells hantera stora Excel-filer effektivt?**
-   - Ja, men att övervaka minnesanvändningen och optimera kodvägar är avgörande.
-4. **Vilka format kan jag konvertera Excel till med Aspose.Cells?**
-   - Förutom CSV kan du spara som XLSX, PDF, HTML och mer.
-5. **Hur adresserar jag tomma rader och kolumner när jag sparar till CSV?**
-   - Använda `TxtSaveOptions` med `setTrimLeadingBlankRowAndColumn(true)` för beskärningsalternativ.
+
+**Vilka är systemkraven för att använda Aspose.Cells i Java?**  
+JDK 8 eller högre och alla moderna IDE som IntelliJ IDEA eller Eclipse.
+
+**Hur kan jag få en gratis provversion av Aspose.Cells för Java?**  
+Ladda ner den direkt från [Asposes utgivningssida](https://releases.aspose.com/cells/java/).
+
+**Kan Aspose.Cells hantera stora Excel-filer effektivt?**  
+Ja, men att övervaka minnesanvändningen och optimera kodvägar är avgörande.
+
+**Vilka format kan jag konvertera Excel till med Aspose.Cells?**  
+Förutom CSV kan du spara som XLSX, PDF, HTML och mer.
+
+**Hur adresserar jag tomma rader och kolumner när jag sparar till CSV?**  
+Använda `TxtSaveOptions` med `setTrimLeadingBlankRowAndColumn(true)` för beskärningsalternativ.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/cells/java/)

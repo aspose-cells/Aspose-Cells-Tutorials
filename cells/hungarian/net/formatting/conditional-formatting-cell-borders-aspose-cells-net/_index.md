@@ -125,16 +125,21 @@ Megtanultad, hogyan alkalmazhatsz feltételes formázást szaggatott szegéllyel
 - Kísérletezzen különböző szegélystílusokkal és színekkel a projektjeihez.
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells?**
-   - Egy könyvtár, amely lehetővé teszi a fejlesztők számára Excel-fájlok programozott létrehozását, kezelését és formázását.
-2. **Hogyan telepíthetem az Aspose.Cells for .NET-et?**
-   - Használja a .NET CLI-t vagy a Package Manager Console-t a fent látható módon.
-3. **Alkalmazhatok több feltételt egyetlen tartományon belül?**
-   - Igen, több feltételes formázást is hozzáadhat ugyanazon a munkalapon belüli különböző területekhez.
-4. **Milyen gyakori problémák vannak a feltételes formázással?**
-   - A helytelen tartományok és a rosszul konfigurált feltételek gyakoriak. Ellenőrizze ezeket a beállításokat.
-5. **Hogyan kezeli az Aspose.Cells a nagy adathalmazokat?**
-   - Hatékony memóriakezelésre tervezték, de a teljesítményt kiterjedt adatokkal figyeli.
+
+**Mi az Aspose.Cells?**  
+Egy könyvtár, amely lehetővé teszi a fejlesztők számára Excel-fájlok programozott létrehozását, kezelését és formázását.
+
+**Hogyan telepíthetem az Aspose.Cells for .NET-et?**  
+Használja a .NET CLI-t vagy a Package Manager Console-t a fent látható módon.
+
+**Alkalmazhatok több feltételt egyetlen tartományon belül?**  
+Igen, több feltételes formázást is hozzáadhat ugyanazon a munkalapon belüli különböző területekhez.
+
+**Milyen gyakori problémák vannak a feltételes formázással?**  
+A helytelen tartományok és a rosszul konfigurált feltételek gyakoriak. Ellenőrizze ezeket a beállításokat.
+
+**Hogyan kezeli az Aspose.Cells a nagy adathalmazokat?**  
+Hatékony memóriakezelésre tervezték, de a teljesítményt kiterjedt adatokkal figyeli.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

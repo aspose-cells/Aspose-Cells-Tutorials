@@ -146,20 +146,20 @@ Excel ile ilgili görevlerinizi nasıl kolaylaştırabileceğini görmek için b
 
 ## SSS Bölümü
 
-1. **Aspose.Cells for .NET'i nasıl kurarım?**
-   - Daha önce anlatıldığı gibi .NET CLI veya Paket Yöneticisi aracılığıyla kurulum yapın.
+**Aspose.Cells for .NET'i nasıl kurarım?**  
+Daha önce anlatıldığı gibi .NET CLI veya Paket Yöneticisi aracılığıyla kurulum yapın.
 
-2. **Lisans olmadan Aspose.Cells'i kullanabilir miyim?**
-   - Evet, ancak sınırlamalarla. Tam özelliklerin kilidini açmak için deneme veya geçici lisans edinin.
+**Lisans olmadan Aspose.Cells'i kullanabilir miyim?**  
+Evet, ancak sınırlamalarla. Tam özelliklerin kilidini açmak için deneme veya geçici lisans edinin.
 
-3. **Emlaklara erişirken sık karşılaşılan hatalar nelerdir?**
-   - Yaygın sorunlar arasında yanlış dosya yolları ve var olmayan özellik adları bulunur. Kodu çalıştırmadan önce kurulumunuzun doğru olduğundan emin olun.
+**Emlaklara erişirken sık karşılaşılan hatalar nelerdir?**  
+Yaygın sorunlar arasında yanlış dosya yolları ve var olmayan özellik adları bulunur. Kodu çalıştırmadan önce kurulumunuzun doğru olduğundan emin olun.
 
-4. **Aspose.Cells'i diğer sistemlerle nasıl entegre edebilirim?**
-   - API'ler aracılığıyla entegrasyonu destekler, veritabanlarına veya web servislerine sorunsuz bir şekilde bağlanmanızı sağlar.
+**Aspose.Cells'i diğer sistemlerle nasıl entegre edebilirim?**  
+API'ler aracılığıyla entegrasyonu destekler, veritabanlarına veya web servislerine sorunsuz bir şekilde bağlanmanızı sağlar.
 
-5. **Özel özelliklere sık sık erişmenin bir performans maliyeti var mıdır?**
-   - Özel özelliklere toplu olarak erişim performans sorunlarına yol açabilir; mümkün olduğunda bir kez okuyarak ve sonuçları önbelleğe alarak optimize edin.
+**Özel özelliklere sık sık erişmenin bir performans maliyeti var mıdır?**  
+Özel özelliklere toplu olarak erişim performans sorunlarına yol açabilir; mümkün olduğunda bir kez okuyarak ve sonuçları önbelleğe alarak optimize edin.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/)

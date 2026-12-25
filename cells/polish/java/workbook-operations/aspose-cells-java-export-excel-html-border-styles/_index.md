@@ -182,20 +182,20 @@ Gotowy na głębsze zanurzenie? Spróbuj wdrożyć te rozwiązania w swoich proj
 
 ## Sekcja FAQ
 
-1. **Do czego służy Aspose.Cells for Java?**
-   - Jest to biblioteka umożliwiająca programowe zarządzanie arkuszami kalkulacyjnymi programu Excel, oferująca takie funkcje, jak odczytywanie, zapisywanie i konwertowanie plików.
+**Do czego służy Aspose.Cells for Java?**  
+Jest to biblioteka umożliwiająca programowe zarządzanie arkuszami kalkulacyjnymi programu Excel, oferująca takie funkcje, jak odczytywanie, zapisywanie i konwertowanie plików.
 
-2. **Jak zapewnić spójny styl podczas eksportowania do HTML?**
-   - Użyj `HtmlSaveOptions` Klasa umożliwiająca skonfigurowanie określonych ustawień eksportu, takich jak podobne style obramowania.
+**Jak zapewnić spójny styl podczas eksportowania do HTML?**  
+Użyj `HtmlSaveOptions` Klasa umożliwiająca skonfigurowanie określonych ustawień eksportu, takich jak podobne style obramowania.
 
-3. **Czy Aspose.Cells może wydajnie obsługiwać duże pliki Excela?**
-   - Tak, jest on zaprojektowany z myślą o wydajności, ale w przypadku bardzo dużych zbiorów danych może zaistnieć konieczność dostosowania ustawień pamięci JVM.
+**Czy Aspose.Cells może wydajnie obsługiwać duże pliki Excela?**  
+Tak, jest on zaprojektowany z myślą o wydajności, ale w przypadku bardzo dużych zbiorów danych może zaistnieć konieczność dostosowania ustawień pamięci JVM.
 
-4. **Czy Aspose.Cells for Java wymaga licencji?**
-   - Dostępna jest bezpłatna wersja próbna, a w celu dłuższego użytkowania można uzyskać od Aspose tymczasową lub pełną licencję.
+**Czy Aspose.Cells for Java wymaga licencji?**  
+Dostępna jest bezpłatna wersja próbna, a w celu dłuższego użytkowania można uzyskać od Aspose tymczasową lub pełną licencję.
 
-5. **Gdzie mogę znaleźć więcej informacji o Aspose.Cells dla Java?**
-   - Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/cells/java/) aby uzyskać kompleksowe przewodniki i odniesienia do API.
+**Gdzie mogę znaleźć więcej informacji o Aspose.Cells dla Java?**  
+Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/cells/java/) aby uzyskać kompleksowe przewodniki i odniesienia do API.
 
 ## Zasoby
 - **Dokumentacja**:Przeglądaj szczegółowe przewodniki na [Witryna referencyjna Aspose](https://reference.aspose.com/cells/java/).

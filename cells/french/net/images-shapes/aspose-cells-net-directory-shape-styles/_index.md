@@ -207,11 +207,12 @@ Tout au long de ce tutoriel, nous avons exploré comment intégrer efficacement 
 **Appel à l'action :** Essayez d’implémenter ces solutions dans votre projet dès aujourd’hui !
 
 ## Section FAQ
-1. **Comment garantir la compatibilité entre Java et .NET lors de l'utilisation d'Aspose.Cells ?**
-   - Assurez-vous que les deux environnements sont correctement configurés, en vous concentrant sur les dépendances et les versions de la bibliothèque.
 
-2. **Quels sont les problèmes courants lors de la création de répertoires en Java ?**
-   - Vérifiez les erreurs d’autorisation et vérifiez l’exactitude du chemin pour éviter les exceptions.
+**Comment garantir la compatibilité entre Java et .NET lors de l'utilisation d'Aspose.Cells ?**  
+Assurez-vous que les deux environnements sont correctement configurés, en vous concentrant sur les dépendances et les versions de la bibliothèque.
 
-3. **Puis-je personnaliser le style du tableau de bord au-delà des options prédéfinies dans Aspose.Cells ?**
-   - Bien qu'il existe des styles standards tels que le style plein ou le style en pointillés, les personnalisations peuvent nécessiter une logique supplémentaire en dehors des méthodes intégrées.
+**Quels sont les problèmes courants lors de la création de répertoires en Java ?**  
+Vérifiez les erreurs d’autorisation et vérifiez l’exactitude du chemin pour éviter les exceptions.
+
+**Puis-je personnaliser le style du tableau de bord au-delà des options prédéfinies dans Aspose.Cells ?**  
+Bien qu'il existe des styles standards tels que le style plein ou le style en pointillés, les personnalisations peuvent nécessiter une logique supplémentaire en dehors des méthodes intégrées.

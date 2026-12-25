@@ -129,16 +129,21 @@ En este tutorial, aprendió a cargar un libro de Excel y exportar sus datos XML 
 Considere explorar funcionalidades adicionales como leer, modificar o guardar archivos de Excel en varios formatos usando Aspose.Cells.
 
 ## Sección de preguntas frecuentes
-1. **¿Puedo usar Aspose.Cells para Java sin una licencia?**
-   - Sí, puedes empezar con una prueba gratuita, pero puede tener limitaciones. Considera obtener una licencia temporal o comercial para disfrutar de todas las funciones.
-2. **¿Qué otros formatos de archivos admite Aspose.Cells?**
-   - Además de archivos de Excel, Aspose.Cells admite archivos CSV, ODS y más. Consulte [documentación](https://reference.aspose.com/cells/java/) Para más detalles.
-3. **¿Cómo manejo grandes conjuntos de datos de manera eficiente en Java usando Aspose.Cells?**
-   - Asigne suficiente memoria y considere procesar los datos en fragmentos o lotes más pequeños.
-4. **¿Existe soporte para estructuras XML personalizadas al exportar datos?**
-   - Sí, puede personalizar la salida XML según sea necesario manipulando el libro de trabajo y su contenido antes de exportar.
-5. **¿Dónde puedo obtener ayuda si tengo problemas?**
-   - Para obtener ayuda, visite el [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9) donde podrás hacer preguntas o encontrar soluciones de otros usuarios.
+
+**¿Puedo usar Aspose.Cells para Java sin una licencia?**  
+Sí, puedes empezar con una prueba gratuita, pero puede tener limitaciones. Considera obtener una licencia temporal o comercial para disfrutar de todas las funciones.
+
+**¿Qué otros formatos de archivos admite Aspose.Cells?**  
+Además de archivos de Excel, Aspose.Cells admite archivos CSV, ODS y más. Consulte [documentación](https://reference.aspose.com/cells/java/) Para más detalles.
+
+**¿Cómo manejo grandes conjuntos de datos de manera eficiente en Java usando Aspose.Cells?**  
+Asigne suficiente memoria y considere procesar los datos en fragmentos o lotes más pequeños.
+
+**¿Existe soporte para estructuras XML personalizadas al exportar datos?**  
+Sí, puede personalizar la salida XML según sea necesario manipulando el libro de trabajo y su contenido antes de exportar.
+
+**¿Dónde puedo obtener ayuda si tengo problemas?**  
+Para obtener ayuda, visite el [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9) donde podrás hacer preguntas o encontrar soluciones de otros usuarios.
 
 ## Recursos
 - **Documentación**:Explore guías detalladas y referencias API en [Documentación de Aspose.Cells](https://reference.aspose.com/cells/java/).

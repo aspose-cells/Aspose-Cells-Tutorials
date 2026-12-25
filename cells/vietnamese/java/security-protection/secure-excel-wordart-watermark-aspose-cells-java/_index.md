@@ -161,16 +161,21 @@ Các bước tiếp theo có thể bao gồm khám phá các chức năng nâng 
 Hãy thử triển khai giải pháp này ngay hôm nay và xem nó thay đổi hoạt động quản lý tài liệu của bạn như thế nào!
 
 ## Phần Câu hỏi thường gặp
-1. **Tôi có thể sử dụng kiểu văn bản khác cho hình mờ của mình không?**
-   - Có, tùy chỉnh kiểu phông chữ, kích thước và hiệu ứng bằng cách sử dụng `MsoPresetTextEffect`.
-2. **Làm sao để đảm bảo hình mờ vẫn hiển thị trên tất cả các trang tính?**
-   - Thêm hình mờ vào từng trang tính riêng lẻ hoặc sao chép vào nhiều trang tính.
-3. **Có thể thay đổi màu sắc của gradient trong hình mờ không?**
-   - Chắc chắn rồi! Sử dụng các màu sắc khác nhau với `setOneColorGradient` để có nhiều hiệu ứng khác nhau.
-4. **Tôi phải làm sao nếu gặp phải sự cố về hiệu suất khi xử lý các tệp lớn?**
-   - Hãy cân nhắc việc tối ưu hóa kích thước sổ làm việc và khám phá cách xử lý tác vụ không đồng bộ.
-5. **Aspose.Cells có thể xử lý các tệp Excel được mã hóa không?**
-   - Có, nó hỗ trợ mở và thao tác các bảng tính được bảo vệ bằng các giấy phép phù hợp.
+
+**Tôi có thể sử dụng kiểu văn bản khác cho hình mờ của mình không?**  
+Có, tùy chỉnh kiểu phông chữ, kích thước và hiệu ứng bằng cách sử dụng `MsoPresetTextEffect`.
+
+**Làm sao để đảm bảo hình mờ vẫn hiển thị trên tất cả các trang tính?**  
+Thêm hình mờ vào từng trang tính riêng lẻ hoặc sao chép vào nhiều trang tính.
+
+**Có thể thay đổi màu sắc của gradient trong hình mờ không?**  
+Chắc chắn rồi! Sử dụng các màu sắc khác nhau với `setOneColorGradient` để có nhiều hiệu ứng khác nhau.
+
+**Tôi phải làm sao nếu gặp phải sự cố về hiệu suất khi xử lý các tệp lớn?**  
+Hãy cân nhắc việc tối ưu hóa kích thước sổ làm việc và khám phá cách xử lý tác vụ không đồng bộ.
+
+**Aspose.Cells có thể xử lý các tệp Excel được mã hóa không?**  
+Có, nó hỗ trợ mở và thao tác các bảng tính được bảo vệ bằng các giấy phép phù hợp.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells cho Java](https://reference.aspose.com/cells/java/)

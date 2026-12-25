@@ -148,16 +148,21 @@ Ontdek de verdere functionaliteiten van Aspose.Cells door u te verdiepen in diag
 **Oproep tot actie:** Implementeer deze oplossing vandaag nog in uw project en ervaar de transformerende kracht van Aspose.Cells bij documentverwerking.
 
 ## FAQ-sectie
-1. **Wat is Aspose.Cells .NET?**
-   - Een krachtige bibliotheek voor het programmatisch werken met Excel-bestanden binnen .NET-toepassingen.
-2. **Hoe stel ik de PDF-creatietijd in met Aspose.Cells?**
-   - Gebruik `PdfSaveOptions.CreatedTime` om het tijdstempel op te geven voordat het als PDF wordt opgeslagen.
-3. **Kan ik Aspose.Cells gebruiken zonder een licentie aan te schaffen?**
-   - Ja, u kunt beginnen met een gratis proefperiode, maar deze kent beperkingen wat betreft de evaluatie. Voor productie wordt een tijdelijke of volledige licentie aanbevolen.
-4. **Welke bestandsformaten kan ik met Aspose.Cells naar PDF converteren?**
-   - Naast Excel-bestanden ondersteunt Aspose.Cells het converteren van CSV en JSON naar PDF-formaat.
-5. **Waar kan ik meer documentatie over Aspose.Cells .NET vinden?**
-   - Uitgebreide handleidingen en API-referenties zijn beschikbaar op [Aspose-documentatie](https://reference.aspose.com/cells/net/).
+
+**Wat is Aspose.Cells .NET?**  
+Een krachtige bibliotheek voor het programmatisch werken met Excel-bestanden binnen .NET-toepassingen.
+
+**Hoe stel ik de PDF-creatietijd in met Aspose.Cells?**  
+Gebruik `PdfSaveOptions.CreatedTime` om het tijdstempel op te geven voordat het als PDF wordt opgeslagen.
+
+**Kan ik Aspose.Cells gebruiken zonder een licentie aan te schaffen?**  
+Ja, u kunt beginnen met een gratis proefperiode, maar deze kent beperkingen wat betreft de evaluatie. Voor productie wordt een tijdelijke of volledige licentie aanbevolen.
+
+**Welke bestandsformaten kan ik met Aspose.Cells naar PDF converteren?**  
+Naast Excel-bestanden ondersteunt Aspose.Cells het converteren van CSV en JSON naar PDF-formaat.
+
+**Waar kan ik meer documentatie over Aspose.Cells .NET vinden?**  
+Uitgebreide handleidingen en API-referenties zijn beschikbaar op [Aspose-documentatie](https://reference.aspose.com/cells/net/).
 
 ## Bronnen
 - **Documentatie:** Ontdek gidsen op [Aspose Cells .NET-documentatie](https://reference.aspose.com/cells/net/)

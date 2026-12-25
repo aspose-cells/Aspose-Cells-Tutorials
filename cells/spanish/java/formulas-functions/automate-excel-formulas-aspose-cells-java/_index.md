@@ -199,5 +199,6 @@ Hemos explorado cómo crear un libro dinámico de Excel con Aspose.Cells para Ja
 No dudes en experimentar y explorar las amplias posibilidades que ofrece Aspose.Cells. ¡Que disfrutes programando!
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es una fórmula de propagación en Excel?**
-   Una fórmula de propagación se actualiza automáticamente a medida que se agregan nuevas filas de datos, lo que garantiza una precisión continua sin intervención manual.
+
+**¿Qué es una fórmula de propagación en Excel?**  
+Una fórmula de propagación se actualiza automáticamente a medida que se agregan nuevas filas de datos, lo que garantiza una precisión continua sin intervención manual.

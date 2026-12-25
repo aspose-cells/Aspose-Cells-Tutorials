@@ -217,20 +217,20 @@ Sind Sie bereit, Ihre Excel-Kenntnisse zu verbessern? Setzen Sie diese Lösungen
 
 ## FAQ-Bereich
 
-1. **Wie installiere ich Aspose.Cells für Java?**
-   - Verwenden Sie Maven- oder Gradle-Abhängigkeiten wie oben gezeigt.
+**Wie installiere ich Aspose.Cells für Java?**  
+Verwenden Sie Maven- oder Gradle-Abhängigkeiten wie oben gezeigt.
 
-2. **Kann ich Aspose.Cells ohne Lizenz verwenden?**
-   - Ja, allerdings mit Einschränkungen. Erwägen Sie den Erwerb einer temporären Lizenz für den Vollzugriff.
+**Kann ich Aspose.Cells ohne Lizenz verwenden?**  
+Ja, allerdings mit Einschränkungen. Erwägen Sie den Erwerb einer temporären Lizenz für den Vollzugriff.
 
-3. **Welche Java-Versionen sind mit Aspose.Cells kompatibel?**
-   - Empfohlen wird Version 8 und höher.
+**Welche Java-Versionen sind mit Aspose.Cells kompatibel?**  
+Empfohlen wird Version 8 und höher.
 
-4. **Wie formatiere ich Diagrammdaten in Excel mit Aspose.Cells?**
-   - Verwenden Sie die `setValuesFormatCode` Methode zum Anwenden bestimmter Formate.
+**Wie formatiere ich Diagrammdaten in Excel mit Aspose.Cells?**  
+Verwenden Sie die `setValuesFormatCode` Methode zum Anwenden bestimmter Formate.
 
-5. **Wo finde ich weitere Ressourcen zu Aspose.Cells für Java?**
-   - Besuchen Sie die [offizielle Dokumentation](https://reference.aspose.com/cells/java/) Und [Support-Forum](https://forum.aspose.com/c/cells/9).
+**Wo finde ich weitere Ressourcen zu Aspose.Cells für Java?**  
+Besuchen Sie die [offizielle Dokumentation](https://reference.aspose.com/cells/java/) Und [Support-Forum](https://forum.aspose.com/c/cells/9).
 
 ## Ressourcen
 

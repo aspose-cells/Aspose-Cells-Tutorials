@@ -177,20 +177,20 @@ További felfedezéshez érdemes lehet mélyebben belemerülni az Aspose.Cells g
 
 ## GYIK szekció
 
-1. **Hogyan telepíthetem az Aspose.Cells-t Java-hoz?**
-   - Adja hozzá a függőséget Maven vagy Gradle segítségével, ahogy az ebben az útmutatóban látható.
+**Hogyan telepíthetem az Aspose.Cells-t Java-hoz?**  
+Adja hozzá a függőséget Maven vagy Gradle segítségével, ahogy az ebben az útmutatóban látható.
 
-2. **Exportálhatok JPEG-től eltérő formátumba?**
-   - Igen, módosítás `setImageType()` az Aspose.Cells által támogatott formátumokkal, mint a PNG vagy a BMP.
+**Exportálhatok JPEG-től eltérő formátumba?**  
+Igen, módosítás `setImageType()` az Aspose.Cells által támogatott formátumokkal, mint a PNG vagy a BMP.
 
-3. **Mi van, ha a nyomtatási terület nem egyezik a kép méretével?**
-   - Győződjön meg arról, hogy a megadott tartomány és margók helyesek; szükség szerint állítsa be a kívánt kimenet eléréséhez.
+**Mi van, ha a nyomtatási terület nem egyezik a kép méretével?**  
+Győződjön meg arról, hogy a megadott tartomány és margók helyesek; szükség szerint állítsa be a kívánt kimenet eléréséhez.
 
-4. **Hogyan szerezhetek ingyenes próbalicencet?**
-   - Látogatás [Aspose ingyenes próbaverzió](https://releases.aspose.com/cells/java/) korlátlan hozzáféréssel kezdeni.
+**Hogyan szerezhetek ingyenes próbalicencet?**  
+Látogatás [Aspose ingyenes próbaverzió](https://releases.aspose.com/cells/java/) korlátlan hozzáféréssel kezdeni.
 
-5. **Hol találok további dokumentációt az Aspose.Cells funkcióiról?**
-   - Fedezze fel az átfogó [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/).
+**Hol találok további dokumentációt az Aspose.Cells funkcióiról?**  
+Fedezze fel az átfogó [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/).
 
 ## Erőforrás
 

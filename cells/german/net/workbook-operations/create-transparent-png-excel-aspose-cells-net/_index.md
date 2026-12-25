@@ -119,16 +119,21 @@ Sie beherrschen nun die Erstellung transparenter PNG-Bilder aus Excel mit Aspose
 Konvertieren Sie verschiedene Blatttypen und entdecken Sie die zusätzlichen Anpassungsfunktionen von Aspose.Cells. Bei Problemen wenden Sie sich bitte an das Aspose-Forum.
 
 ## FAQ-Bereich
-1. **Kann ich mehrere Arbeitsblätter gleichzeitig in Bilder umwandeln?**
-   - Ja, iterieren Sie über jedes Arbeitsblatt mit einer Schleife und wenden Sie `SheetRender` für jeden.
-2. **Wie gehe ich mit unterschiedlichen Bildformaten um?**
-   - Verwenden `ImageOrPrintOptions.ImageType` um das gewünschte Format anzugeben (z. B. JPEG, BMP).
-3. **Was soll ich tun, wenn meine PNGs auf einer Website nicht richtig angezeigt werden?**
-   - Überprüfen Sie die Transparenzeinstellungen und stellen Sie sicher, dass Ihre Webseite PNG-Transparenz unterstützt.
-4. **Ist es möglich, mehrere Excel-Dateien stapelweise zu verarbeiten?**
-   - Absolut. Verwenden Sie Dateisystemoperationen, um Verzeichnisse mit Excel-Dateien zu durchlaufen.
-5. **Wie kann ich die Größe des Ausgabebilds ohne Qualitätsverlust reduzieren?**
-   - Passen Sie die Auflösung an oder komprimieren Sie das Bild nach der Generierung mithilfe einer externen Bibliothek.
+
+**Kann ich mehrere Arbeitsblätter gleichzeitig in Bilder umwandeln?**  
+Ja, iterieren Sie über jedes Arbeitsblatt mit einer Schleife und wenden Sie `SheetRender` für jeden.
+
+**Wie gehe ich mit unterschiedlichen Bildformaten um?**  
+Verwenden `ImageOrPrintOptions.ImageType` um das gewünschte Format anzugeben (z. B. JPEG, BMP).
+
+**Was soll ich tun, wenn meine PNGs auf einer Website nicht richtig angezeigt werden?**  
+Überprüfen Sie die Transparenzeinstellungen und stellen Sie sicher, dass Ihre Webseite PNG-Transparenz unterstützt.
+
+**Ist es möglich, mehrere Excel-Dateien stapelweise zu verarbeiten?**  
+Absolut. Verwenden Sie Dateisystemoperationen, um Verzeichnisse mit Excel-Dateien zu durchlaufen.
+
+**Wie kann ich die Größe des Ausgabebilds ohne Qualitätsverlust reduzieren?**  
+Passen Sie die Auflösung an oder komprimieren Sie das Bild nach der Generierung mithilfe einer externen Bibliothek.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose.Cells .NET-Dokumentation](https://reference.aspose.com/cells/net/)

@@ -116,16 +116,21 @@ Agora você sabe como desabilitar a quebra automática de texto para rótulos de
 Explore mais com [Documentação do Aspose.Cells](https://reference.aspose.com/cells/net/) e experimente outros recursos. Experimente implementar esta solução em seus projetos hoje mesmo!
 
 ## Seção de perguntas frequentes
-1. **Quais são os benefícios de usar o Aspose.Cells para .NET?**
-   - Ele permite manipulações perfeitas de arquivos do Excel sem a necessidade de instalar o Microsoft Office.
-2. **Como faço para atualizar para uma versão mais recente do Aspose.Cells?**
-   - Use o NuGet ou baixe do site oficial.
-3. **Posso usar o Aspose.Cells em meus projetos comerciais?**
-   - Sim, com uma licença apropriada; veja [Aspose Compra](https://purchase.aspose.com/buy) para mais detalhes.
-4. **E se o ajuste de texto ainda estiver visível após a configuração `IsTextWrapped` para falso?**
-   - Certifique-se de que as séries de gráficos estejam atualizadas e salvas corretamente. Verifique também a lógica do seu código.
-5. **Onde posso encontrar mais exemplos de funcionalidades do Aspose.Cells?**
-   - Explorar [Documentação oficial da Aspose](https://reference.aspose.com/cells/net/) para vários casos de uso e exemplos de código.
+
+**Quais são os benefícios de usar o Aspose.Cells para .NET?**  
+Ele permite manipulações perfeitas de arquivos do Excel sem a necessidade de instalar o Microsoft Office.
+
+**Como faço para atualizar para uma versão mais recente do Aspose.Cells?**  
+Use o NuGet ou baixe do site oficial.
+
+**Posso usar o Aspose.Cells em meus projetos comerciais?**  
+Sim, com uma licença apropriada; veja [Aspose Compra](https://purchase.aspose.com/buy) para mais detalhes.
+
+**E se o ajuste de texto ainda estiver visível após a configuração `IsTextWrapped` para falso?**  
+Certifique-se de que as séries de gráficos estejam atualizadas e salvas corretamente. Verifique também a lógica do seu código.
+
+**Onde posso encontrar mais exemplos de funcionalidades do Aspose.Cells?**  
+Explorar [Documentação oficial da Aspose](https://reference.aspose.com/cells/net/) para vários casos de uso e exemplos de código.
 
 ## Recursos
 - **Documentação:** [Documentação do Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

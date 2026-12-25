@@ -120,16 +120,21 @@ Vous savez maintenant comment masquer des feuilles de calcul dans des fichiers E
 - Explorez la documentation Aspose.Cells pour libérer davantage de potentiel.
 
 ## Section FAQ
-1. **Comment installer Aspose.Cells pour Java ?**
-   - Utilisez Maven ou Gradle pour ajouter des dépendances, ou téléchargez le fichier JAR depuis [Téléchargements d'Aspose](https://releases.aspose.com/cells/java/).
-2. **Puis-je masquer plusieurs feuilles de calcul à la fois ?**
-   - Oui, parcourez la boucle `WorksheetCollection` et appliquer `setVisible(false)` à chacun.
-3. **Dans quels formats puis-je enregistrer mon classeur ?**
-   - Aspose.Cells prend en charge divers formats tels que XLSX, PDF, CSV, etc.
-4. **Ai-je besoin d’une licence pour toutes les fonctionnalités ?**
-   - Un essai gratuit ou une licence temporaire permet d'accéder à la plupart des fonctionnalités ; cependant, certaines fonctionnalités avancées nécessitent une licence payante.
-5. **Comment puis-je résoudre les problèmes de chargement du classeur ?**
-   - Assurez-vous que le chemin d'accès au fichier est correct et accessible. Vérifiez les autorisations de lecture sur votre système.
+
+**Comment installer Aspose.Cells pour Java ?**  
+Utilisez Maven ou Gradle pour ajouter des dépendances, ou téléchargez le fichier JAR depuis [Téléchargements d'Aspose](https://releases.aspose.com/cells/java/).
+
+**Puis-je masquer plusieurs feuilles de calcul à la fois ?**  
+Oui, parcourez la boucle `WorksheetCollection` et appliquer `setVisible(false)` à chacun.
+
+**Dans quels formats puis-je enregistrer mon classeur ?**  
+Aspose.Cells prend en charge divers formats tels que XLSX, PDF, CSV, etc.
+
+**Ai-je besoin d’une licence pour toutes les fonctionnalités ?**  
+Un essai gratuit ou une licence temporaire permet d'accéder à la plupart des fonctionnalités ; cependant, certaines fonctionnalités avancées nécessitent une licence payante.
+
+**Comment puis-je résoudre les problèmes de chargement du classeur ?**  
+Assurez-vous que le chemin d'accès au fichier est correct et accessible. Vérifiez les autorisations de lecture sur votre système.
 
 ## Ressources
 - [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/java/)

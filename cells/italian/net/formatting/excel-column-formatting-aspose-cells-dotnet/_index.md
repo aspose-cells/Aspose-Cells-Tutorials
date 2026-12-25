@@ -163,16 +163,21 @@ Ora hai imparato a formattare le colonne in Excel utilizzando Aspose.Cells per .
 **Invito all'azione:** Prova ad implementare queste tecniche nei tuoi progetti per migliorare la tua presentazione dei dati!
 
 ## Sezione FAQ
-1. **Come faccio ad applicare più stili contemporaneamente?**
-   - Utilizzare il `StyleFlag` classe per specificare quali attributi di stile desideri applicare collettivamente.
-2. **Aspose.Cells può formattare sia le righe che le colonne?**
-   - Sì, sono disponibili metodi simili per la formattazione delle righe utilizzando `Cells.Rows` collezione.
-3. **È possibile salvare i file in formati diversi da .xls?**
-   - Assolutamente! Aspose.Cells supporta vari formati Excel come .xlsx e .xlsm, tra gli altri.
-4. **Cosa succede se riscontro un errore durante l'installazione?**
-   - Assicurati che il tuo progetto sia destinato a una versione compatibile del framework .NET e controlla eventuali conflitti di pacchetti o problemi di rete.
-5. **Come posso personalizzare ulteriormente i bordi delle celle?**
-   - Esplorare `BorderType` Opzioni come TopBorder, LeftBorder, ecc., per applicare stili diversi ai vari lati delle celle.
+
+**Come faccio ad applicare più stili contemporaneamente?**  
+Utilizzare il `StyleFlag` classe per specificare quali attributi di stile desideri applicare collettivamente.
+
+**Aspose.Cells può formattare sia le righe che le colonne?**  
+Sì, sono disponibili metodi simili per la formattazione delle righe utilizzando `Cells.Rows` collezione.
+
+**È possibile salvare i file in formati diversi da .xls?**  
+Assolutamente! Aspose.Cells supporta vari formati Excel come .xlsx e .xlsm, tra gli altri.
+
+**Cosa succede se riscontro un errore durante l'installazione?**  
+Assicurati che il tuo progetto sia destinato a una versione compatibile del framework .NET e controlla eventuali conflitti di pacchetti o problemi di rete.
+
+**Come posso personalizzare ulteriormente i bordi delle celle?**  
+Esplorare `BorderType` Opzioni come TopBorder, LeftBorder, ecc., per applicare stili diversi ai vari lati delle celle.
 
 ## Risorse
 - [Documentazione](https://reference.aspose.com/cells/net/)

@@ -121,16 +121,21 @@ Explore recursos adicionais do Aspose.Cells, como criação de gráficos dinâmi
 Pronto para aprimorar suas habilidades? Implemente essas técnicas em seus projetos hoje mesmo!
 
 ## Seção de perguntas frequentes
-1. **O que é Aspose.Cells?**
-   - Uma biblioteca para gerenciar arquivos do Excel programaticamente.
-2. **Como lidar com grandes conjuntos de dados com links externos?**
-   - Otimize as configurações de memória e processe os dados em blocos.
-3. **Posso usar Aspose.Cells em projetos .NET Core?**
-   - Sim, ele suporta tanto o .NET Framework quanto o .NET Core.
-4. **Quais são os erros comuns ao trabalhar com links externos?**
-   - Arquivos ausentes ou caminhos incorretos podem causar problemas.
-5. **Como posso solicitar uma licença temporária para desenvolvimento?**
-   - Solicite um no site da Aspose para desbloquear todos os recursos durante o teste.
+
+**O que é Aspose.Cells?**  
+Uma biblioteca para gerenciar arquivos do Excel programaticamente.
+
+**Como lidar com grandes conjuntos de dados com links externos?**  
+Otimize as configurações de memória e processe os dados em blocos.
+
+**Posso usar Aspose.Cells em projetos .NET Core?**  
+Sim, ele suporta tanto o .NET Framework quanto o .NET Core.
+
+**Quais são os erros comuns ao trabalhar com links externos?**  
+Arquivos ausentes ou caminhos incorretos podem causar problemas.
+
+**Como posso solicitar uma licença temporária para desenvolvimento?**  
+Solicite um no site da Aspose para desbloquear todos os recursos durante o teste.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/cells/net/)

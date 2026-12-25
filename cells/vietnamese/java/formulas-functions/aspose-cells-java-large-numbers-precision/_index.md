@@ -126,16 +126,21 @@ Trong hướng dẫn này, bạn đã học cách sử dụng Aspose.Cells for J
 Để tiếp tục khám phá những gì Aspose.Cells cung cấp, hãy cân nhắc thử nghiệm các tính năng và cấu hình khác nhau.
 
 ## Phần Câu hỏi thường gặp
-1. **Kích thước số lượng tối đa mà Aspose.Cells có thể xử lý là bao nhiêu?**
-   - Aspose.Cells xử lý các số rất lớn theo mặc định miễn là chúng nằm trong phạm vi của Java `BigDecimal` giới hạn.
-2. **Làm thế nào để đảm bảo khả năng tương thích giữa các hệ thống khác nhau?**
-   - Luôn sử dụng phiên bản mới nhất của Aspose.Cells để tận dụng các tính năng và bản cập nhật đa nền tảng.
-3. **Tôi có thể chuyển đổi HTML có cấu trúc phức tạp không?**
-   - Có, Aspose.Cells hỗ trợ nhiều cấu trúc HTML khác nhau, nhưng hãy đảm bảo `HtmlLoadOptions` được cấu hình phù hợp.
-4. **Tôi phải làm sao nếu gặp vấn đề về bộ nhớ khi xử lý các tệp lớn?**
-   - Điều chỉnh cài đặt kích thước heap của Java hoặc sử dụng tùy chọn phát trực tuyến để xử lý dữ liệu thành các phần nhỏ hơn.
-5. **Có hỗ trợ các định dạng tệp khác ngoài Excel và HTML không?**
-   - Có, Aspose.Cells hỗ trợ nhiều định dạng tệp khác nhau bao gồm CSV, PDF, v.v.
+
+**Kích thước số lượng tối đa mà Aspose.Cells có thể xử lý là bao nhiêu?**  
+Aspose.Cells xử lý các số rất lớn theo mặc định miễn là chúng nằm trong phạm vi của Java `BigDecimal` giới hạn.
+
+**Làm thế nào để đảm bảo khả năng tương thích giữa các hệ thống khác nhau?**  
+Luôn sử dụng phiên bản mới nhất của Aspose.Cells để tận dụng các tính năng và bản cập nhật đa nền tảng.
+
+**Tôi có thể chuyển đổi HTML có cấu trúc phức tạp không?**  
+Có, Aspose.Cells hỗ trợ nhiều cấu trúc HTML khác nhau, nhưng hãy đảm bảo `HtmlLoadOptions` được cấu hình phù hợp.
+
+**Tôi phải làm sao nếu gặp vấn đề về bộ nhớ khi xử lý các tệp lớn?**  
+Điều chỉnh cài đặt kích thước heap của Java hoặc sử dụng tùy chọn phát trực tuyến để xử lý dữ liệu thành các phần nhỏ hơn.
+
+**Có hỗ trợ các định dạng tệp khác ngoài Excel và HTML không?**  
+Có, Aspose.Cells hỗ trợ nhiều định dạng tệp khác nhau bao gồm CSV, PDF, v.v.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu tham khảo Java Aspose.Cells](https://reference.aspose.com/cells/java/)

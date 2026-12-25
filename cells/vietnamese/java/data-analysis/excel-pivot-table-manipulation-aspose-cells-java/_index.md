@@ -189,15 +189,19 @@ Sẵn sàng để lặn sâu hơn? Truy cập [Tài liệu Aspose](https://refer
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để tải tệp Excel mà không chỉ định đường dẫn của tệp?**
-   - Sử dụng luồng hoặc URL thay vì đường dẫn tệp trực tiếp.
-2. **Aspose.Cells có thể xử lý hiệu quả các tệp Excel rất lớn không?**
-   - Có, nó được tối ưu hóa để tăng hiệu suất với các tập dữ liệu lớn nhưng hãy cân nhắc đến các biện pháp quản lý bộ nhớ tốt nhất.
-3. **Những sai lầm thường gặp khi cấu hình bảng trục là gì?**
-   - Đảm bảo rằng chỉ mục trường khớp với cấu trúc dữ liệu của bạn và tránh đặt các tùy chọn xung đột (ví dụ: sắp xếp và lọc trên cùng một trường).
-4. **Làm thế nào để giải quyết lỗi giấy phép trong Aspose.Cells?**
-   - Kiểm tra lại đường dẫn đến tệp giấy phép của bạn hoặc liên hệ với bộ phận hỗ trợ của Aspose để được trợ giúp.
-5. **Tôi có thể sử dụng Aspose.Cells với các framework Java khác như Spring Boot không?**
-   - Chắc chắn rồi! Nó tích hợp tốt với nhiều môi trường và khuôn khổ Java khác nhau.
+**Làm thế nào để tải tệp Excel mà không chỉ định đường dẫn của tệp?**  
+Sử dụng luồng hoặc URL thay vì đường dẫn tệp trực tiếp.
+
+**Aspose.Cells có thể xử lý hiệu quả các tệp Excel rất lớn không?**  
+Có, nó được tối ưu hóa để tăng hiệu suất với các tập dữ liệu lớn nhưng hãy cân nhắc đến các biện pháp quản lý bộ nhớ tốt nhất.
+
+**Những sai lầm thường gặp khi cấu hình bảng trục là gì?**  
+Đảm bảo rằng chỉ mục trường khớp với cấu trúc dữ liệu của bạn và tránh đặt các tùy chọn xung đột (ví dụ: sắp xếp và lọc trên cùng một trường).
+
+**Làm thế nào để giải quyết lỗi giấy phép trong Aspose.Cells?**  
+Kiểm tra lại đường dẫn đến tệp giấy phép của bạn hoặc liên hệ với bộ phận hỗ trợ của Aspose để được trợ giúp.
+
+**Tôi có thể sử dụng Aspose.Cells với các framework Java khác như Spring Boot không?**  
+Chắc chắn rồi! Nó tích hợp tốt với nhiều môi trường và khuôn khổ Java khác nhau.
 
 Khám phá thêm tại [Tài nguyên chính thức của Aspose](https://releases.aspose.com/cells/java/) và nếu bạn cần giúp đỡ, đừng ngần ngại hỏi cộng đồng trên [diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9). Chúc bạn viết mã vui vẻ!

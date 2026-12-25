@@ -137,20 +137,21 @@ workbook.Save(OutputDir + "outputSettingStrongEncryptionType.xlsx");
 다음으로, Aspose.Cells의 더 많은 기능을 살펴보거나, 애플리케이션에 더욱 통합하여 문서 관리 기능을 강화해 보세요.
 
 ## FAQ 섹션(H2)
-1. **강력한 암호화란 무엇인가요?**
-   - 강력한 암호화는 복잡한 알고리즘과 키 길이를 사용하여 데이터를 보호하고, 권한이 없는 당사자가 콘텐츠를 해독하기 어렵게 만드는 것을 말합니다.
 
-2. **Aspose.Cells에 대한 임시 라이선스를 얻으려면 어떻게 해야 하나요?**
-   - 방문하다 [Aspose의 임시 라이센스 페이지](https://purchase.aspose.com/temporary-license/) 모든 기능을 사용할 수 있는 체험판을 신청하세요.
+**강력한 암호화란 무엇인가요?**  
+강력한 암호화는 복잡한 알고리즘과 키 길이를 사용하여 데이터를 보호하고, 권한이 없는 당사자가 콘텐츠를 해독하기 어렵게 만드는 것을 말합니다.
 
-3. **.NET Core 프로젝트에서 Aspose.Cells를 사용할 수 있나요?**
-   - 네, Aspose.Cells는 .NET Framework와 .NET Core 애플리케이션 모두와 호환됩니다.
+**Aspose.Cells에 대한 임시 라이선스를 얻으려면 어떻게 해야 하나요?**  
+방문하다 [Aspose의 임시 라이센스 페이지](https://purchase.aspose.com/temporary-license/) 모든 기능을 사용할 수 있는 체험판을 신청하세요.
 
-4. **Aspose.Cells에서 암호화를 사용할 때 일반적으로 발생하는 오류는 무엇입니까?**
-   - 일반적인 문제로는 잘못된 파일 경로나 누락된 DLL 참조 등이 있습니다. 프로젝트 설정이 올바른지 확인하세요.
+**.NET Core 프로젝트에서 Aspose.Cells를 사용할 수 있나요?**  
+네, Aspose.Cells는 .NET Framework와 .NET Core 애플리케이션 모두와 호환됩니다.
 
-5. **비밀번호를 설정하면 Excel 파일 보안이 어떻게 강화되나요?**
-   - 비밀번호는 파일에 대한 액세스를 제한하여 파일을 열거나 수정하기 전에 인증이 필요합니다.
+**Aspose.Cells에서 암호화를 사용할 때 일반적으로 발생하는 오류는 무엇입니까?**  
+일반적인 문제로는 잘못된 파일 경로나 누락된 DLL 참조 등이 있습니다. 프로젝트 설정이 올바른지 확인하세요.
+
+**비밀번호를 설정하면 Excel 파일 보안이 어떻게 강화되나요?**  
+비밀번호는 파일에 대한 액세스를 제한하여 파일을 열거나 수정하기 전에 인증이 필요합니다.
 
 ## 자원
 - [Aspose.Cells 문서](https://reference.aspose.com/cells/net/)

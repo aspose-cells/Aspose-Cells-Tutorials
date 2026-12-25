@@ -129,16 +129,21 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara membuat dan mengelola 
 **Következő lépések:** Bereksperimenlah dengan berbagai fitur Aspose.Cells untuk lebih menyempurnakan aplikasi Anda.
 
 ## GYIK szekció (H2)
-1. **Bagaimana cara memecahkan masalah kesalahan penyimpanan buku kerja?**
-   - Pastikan direktori keluaran ada dan memiliki izin menulis.
-2. **Bisakah saya menggunakan rentang bernama di beberapa lembar?**
-   - Ya, tentukan rentang menggunakan nama lembar di `setRefersTo` módszer.
-3. **Apa cara terbaik untuk menangani file Excel besar dengan Aspose.Cells?**
-   - Gunakan API streaming atau proses data dalam potongan-potongan untuk meminimalkan penggunaan memori.
-4. **Apakah ada batasan jumlah rentang bernama yang dapat saya buat?**
-   - Meskipun tidak ada batasan yang tegas, disarankan untuk mengelolanya secara efisien demi alasan kinerja.
-5. **Bagaimana cara memperbarui buku kerja yang ada dengan Aspose.Cells?**
-   - Muat buku kerja ke dalam `Workbook` objek dan terapkan perubahan sebelum menyimpan.
+
+**Bagaimana cara memecahkan masalah kesalahan penyimpanan buku kerja?**  
+Pastikan direktori keluaran ada dan memiliki izin menulis.
+
+**Bisakah saya menggunakan rentang bernama di beberapa lembar?**  
+Ya, tentukan rentang menggunakan nama lembar di `setRefersTo` módszer.
+
+**Apa cara terbaik untuk menangani file Excel besar dengan Aspose.Cells?**  
+Gunakan API streaming atau proses data dalam potongan-potongan untuk meminimalkan penggunaan memori.
+
+**Apakah ada batasan jumlah rentang bernama yang dapat saya buat?**  
+Meskipun tidak ada batasan yang tegas, disarankan untuk mengelolanya secara efisien demi alasan kinerja.
+
+**Bagaimana cara memperbarui buku kerja yang ada dengan Aspose.Cells?**  
+Muat buku kerja ke dalam `Workbook` objek dan terapkan perubahan sebelum menyimpan.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

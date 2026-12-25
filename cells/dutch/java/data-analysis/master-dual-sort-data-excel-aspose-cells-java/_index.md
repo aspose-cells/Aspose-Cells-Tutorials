@@ -163,20 +163,21 @@ In deze handleiding hebben we besproken hoe je de functionaliteit voor dubbel so
 Voor verdere verkenning van de mogelijkheden van Aspose.Cells kunt u de uitgebreide documentatie raadplegen of experimenteren met extra functies.
 
 ## FAQ-sectie
-1. **Wat is de beste manier om zeer grote Excel-bestanden te verwerken met Aspose.Cells voor Java?**
-   - Overweeg het gebruik van streaming-API's om het geheugengebruik te minimaliseren.
 
-2. **Kan ik gegevens in verschillende werkbladen binnen dezelfde werkmap sorteren?**
-   - Ja, geef het doelwerkblad op bij het aanroepen van de `sort` methode.
+**Wat is de beste manier om zeer grote Excel-bestanden te verwerken met Aspose.Cells voor Java?**  
+Overweeg het gebruik van streaming-API's om het geheugengebruik te minimaliseren.
 
-3. **Hoe los ik sorteerfouten op?**
-   - Zorg ervoor dat uw celindices en bereikdefinities correct zijn.
+**Kan ik gegevens in verschillende werkbladen binnen dezelfde werkmap sorteren?**  
+Ja, geef het doelwerkblad op bij het aanroepen van de `sort` methode.
 
-4. **Is Aspose.Cells compatibel met andere Java-frameworks of -bibliotheken?**
-   - Het integreert goed met diverse Java-buildtools zoals Maven en Gradle.
+**Hoe los ik sorteerfouten op?**  
+Zorg ervoor dat uw celindices en bereikdefinities correct zijn.
 
-5. **Wat zijn de licentieopties voor Aspose.Cells?**
-   - Koop een tijdelijke licentie om onbeperkt nieuwe functies te ontdekken, of koop een permanente licentie voor langdurig gebruik.
+**Is Aspose.Cells compatibel met andere Java-frameworks of -bibliotheken?**  
+Het integreert goed met diverse Java-buildtools zoals Maven en Gradle.
+
+**Wat zijn de licentieopties voor Aspose.Cells?**  
+Koop een tijdelijke licentie om onbeperkt nieuwe functies te ontdekken, of koop een permanente licentie voor langdurig gebruik.
 
 ## Bronnen
 - [Aspose.Cells-documentatie](https://reference.aspose.com/cells/java/)

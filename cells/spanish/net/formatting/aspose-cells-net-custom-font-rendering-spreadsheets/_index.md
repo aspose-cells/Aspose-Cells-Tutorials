@@ -132,16 +132,21 @@ Esta guía le permite renderizar hojas de cálculo con fuentes predeterminadas p
 **Próximos pasos:** Implemente estos métodos en un escenario real dentro de su organización para experimentar los beneficios de primera mano.
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.Cells .NET?**
-   - Una potente biblioteca para administrar hojas de cálculo, que permite a los desarrolladores leer, escribir y manipular archivos de Excel mediante programación.
-2. **¿Cómo puedo gestionar las fuentes faltantes en la representación de mi hoja de cálculo?**
-   - Establezca una fuente predeterminada utilizando el `DefaultFont` propiedad en `ImageOrPrintOptions`, garantizando una visualización del texto coherente.
-3. **¿Aspose.Cells también puede renderizar archivos PDF?**
-   - Sí, admite varios formatos de salida, incluidos PDF, archivos Excel e imágenes.
-4. **¿Cuáles son algunas de las mejores prácticas para optimizar el rendimiento con Aspose.Cells?**
-   - Utilice prácticas de gestión de memoria eficientes y ajuste las opciones de renderizado para equilibrar la calidad y el rendimiento.
-5. **¿Dónde puedo encontrar más recursos sobre el uso de Aspose.Cells .NET?**
-   - Visita el [Documentación de Aspose](https://reference.aspose.com/cells/net/) para guías completas y ejemplos.
+
+**¿Qué es Aspose.Cells .NET?**  
+Una potente biblioteca para administrar hojas de cálculo, que permite a los desarrolladores leer, escribir y manipular archivos de Excel mediante programación.
+
+**¿Cómo puedo gestionar las fuentes faltantes en la representación de mi hoja de cálculo?**  
+Establezca una fuente predeterminada utilizando el `DefaultFont` propiedad en `ImageOrPrintOptions`, garantizando una visualización del texto coherente.
+
+**¿Aspose.Cells también puede renderizar archivos PDF?**  
+Sí, admite varios formatos de salida, incluidos PDF, archivos Excel e imágenes.
+
+**¿Cuáles son algunas de las mejores prácticas para optimizar el rendimiento con Aspose.Cells?**  
+Utilice prácticas de gestión de memoria eficientes y ajuste las opciones de renderizado para equilibrar la calidad y el rendimiento.
+
+**¿Dónde puedo encontrar más recursos sobre el uso de Aspose.Cells .NET?**  
+Visita el [Documentación de Aspose](https://reference.aspose.com/cells/net/) para guías completas y ejemplos.
 
 ## Recursos
 - **Documentación**: [Documentación de Aspose.Cells para .NET](https://reference.aspose.com/cells/net/)

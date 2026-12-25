@@ -126,16 +126,20 @@ Ontdek de extra functies van Aspose.Cells, zoals het maken van nieuwe grafieken 
 
 ## FAQ-sectie
 
-1. **Hoe verkrijg ik een tijdelijke licentie voor Aspose.Cells?**
-   - Bezoek de [tijdelijke licentiepagina](https://purchase.aspose.com/temporary-license/) toepassen.
-2. **Kan ik meerdere grafieken tegelijk exporteren?**
-   - Ja, herhaal de `Charts` verzameling in uw werkblad en exporteer ze elk.
-3. **Naar welke bestandsformaten kan Aspose.Cells exporteren naast PDF?**
-   - Het ondersteunt verschillende formaten, waaronder XPS, HTML, CSV en meer.
-4. **Hoe kan ik grote Excel-bestanden verwerken zonder prestatieproblemen?**
-   - Optimaliseer het gebruik van bronnen door gegevens in delen te verwerken en efficiënte geheugenbeheertechnieken te gebruiken.
-5. **Is er een manier om de PDF-uitvoer aan te passen?**
-   - Met Aspose.Cells kunt u de PDF-instellingen aanpassen via aanvullende configuratieopties die beschikbaar zijn in de documentatie.
+**Hoe verkrijg ik een tijdelijke licentie voor Aspose.Cells?**  
+Bezoek de [tijdelijke licentiepagina](https://purchase.aspose.com/temporary-license/) toepassen.
+
+**Kan ik meerdere grafieken tegelijk exporteren?**  
+Ja, herhaal de `Charts` verzameling in uw werkblad en exporteer ze elk.
+
+**Naar welke bestandsformaten kan Aspose.Cells exporteren naast PDF?**  
+Het ondersteunt verschillende formaten, waaronder XPS, HTML, CSV en meer.
+
+**Hoe kan ik grote Excel-bestanden verwerken zonder prestatieproblemen?**  
+Optimaliseer het gebruik van bronnen door gegevens in delen te verwerken en efficiënte geheugenbeheertechnieken te gebruiken.
+
+**Is er een manier om de PDF-uitvoer aan te passen?**  
+Met Aspose.Cells kunt u de PDF-instellingen aanpassen via aanvullende configuratieopties die beschikbaar zijn in de documentatie.
 
 ## Bronnen
 - [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/)

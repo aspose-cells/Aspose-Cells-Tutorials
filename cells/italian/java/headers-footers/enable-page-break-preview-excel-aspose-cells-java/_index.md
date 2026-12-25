@@ -162,20 +162,20 @@ Seguendo questo tutorial, hai imparato come abilitare l'anteprima delle interruz
 
 ## Sezione FAQ (H2)
 
-1. **Che cos'è Aspose.Cells per Java?**
-   - È una potente libreria che consente di creare, modificare e convertire file Excel a livello di programmazione utilizzando Java.
-   
-2. **Come posso gestire in modo efficiente file Excel di grandi dimensioni con Aspose.Cells?**
-   - Utilizzare le funzionalità di streaming per elaborare i dati in blocchi anziché caricare intere cartelle di lavoro nella memoria.
+**Che cos'è Aspose.Cells per Java?**  
+È una potente libreria che consente di creare, modificare e convertire file Excel a livello di programmazione utilizzando Java.
 
-3. **Posso utilizzare Aspose.Cells per scopi commerciali?**
-   - Sì, ma se intendi utilizzarlo oltre il periodo di prova avrai bisogno di una licenza valida.
+**Come posso gestire in modo efficiente file Excel di grandi dimensioni con Aspose.Cells?**  
+Utilizzare le funzionalità di streaming per elaborare i dati in blocchi anziché caricare intere cartelle di lavoro nella memoria.
 
-4. **È disponibile supporto se riscontro problemi con Aspose.Cells?**
-   - Puoi accedere al supporto tramite [Forum Aspose](https://forum.aspose.com/c/cells/9).
+**Posso utilizzare Aspose.Cells per scopi commerciali?**  
+Sì, ma se intendi utilizzarlo oltre il periodo di prova avrai bisogno di una licenza valida.
 
-5. **Quali formati di file supporta Aspose.Cells?**
-   - Supporta un'ampia gamma di formati correlati a Excel, tra cui .xls, .xlsx e altri.
+**È disponibile supporto se riscontro problemi con Aspose.Cells?**  
+Puoi accedere al supporto tramite [Forum Aspose](https://forum.aspose.com/c/cells/9).
+
+**Quali formati di file supporta Aspose.Cells?**  
+Supporta un'ampia gamma di formati correlati a Excel, tra cui .xls, .xlsx e altri.
 
 ## Risorse
 

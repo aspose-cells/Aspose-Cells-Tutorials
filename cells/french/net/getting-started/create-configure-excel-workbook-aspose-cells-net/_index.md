@@ -132,16 +132,21 @@ Vous avez appris à créer et configurer un classeur Excel avec Aspose.Cells dan
 - Explorez la documentation Aspose.Cells pour des fonctionnalités supplémentaires.
 
 ## Section FAQ
-1. **Comment installer Aspose.Cells dans Visual Studio ?**
-   - Utilisez l’interface de ligne de commande .NET ou le gestionnaire de packages comme indiqué ci-dessus.
-2. **Puis-je modifier des fichiers Excel existants ?**
-   - Oui, charger un fichier existant avec `new Workbook("path_to_file.xlsx")`.
-3. **Quelles sont les principales fonctions d’Aspose.Cells pour .NET ?**
-   - Il permet de créer, modifier et enregistrer des feuilles de calcul Excel par programmation.
-4. **Comment gérer efficacement de grands ensembles de données ?**
-   - Utilisez des flux et des opérations par lots pour gérer efficacement l’utilisation de la mémoire.
-5. **Aspose.Cells est-il gratuit à utiliser ?**
-   - Une version d'essai est disponible, mais une licence est requise pour une utilisation commerciale.
+
+**Comment installer Aspose.Cells dans Visual Studio ?**  
+Utilisez l’interface de ligne de commande .NET ou le gestionnaire de packages comme indiqué ci-dessus.
+
+**Puis-je modifier des fichiers Excel existants ?**  
+Oui, charger un fichier existant avec `new Workbook("path_to_file.xlsx")`.
+
+**Quelles sont les principales fonctions d’Aspose.Cells pour .NET ?**  
+Il permet de créer, modifier et enregistrer des feuilles de calcul Excel par programmation.
+
+**Comment gérer efficacement de grands ensembles de données ?**  
+Utilisez des flux et des opérations par lots pour gérer efficacement l’utilisation de la mémoire.
+
+**Aspose.Cells est-il gratuit à utiliser ?**  
+Une version d'essai est disponible, mais une licence est requise pour une utilisation commerciale.
 
 ## Ressources
 - [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/)

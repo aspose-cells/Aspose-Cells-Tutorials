@@ -134,16 +134,21 @@ Agora você aprendeu a implementar avisos de substituição de fonte no Aspose.C
 Pronto para começar? Experimente implementar esta solução no seu próximo projeto!
 
 ## Seção de perguntas frequentes
-1. **O que é um aviso de substituição de fonte?**
-   - Uma notificação que ocorre quando uma fonte especificada não está disponível e uma alternativa é usada em seu lugar.
-2. **Por que usar Aspose.Cells para .NET?**
-   - Ele fornece ferramentas robustas para manipular arquivos do Excel e convertê-los para outros formatos com alta precisão.
-3. **Posso lidar com avisos além da substituição de fonte?**
-   - Sim, o Aspose.Cells suporta vários tipos de avisos; você pode estender o método de retorno de chamada para lidar com eles conforme necessário.
-4. **Como obtenho uma licença temporária para acesso total?**
-   - Solicitar uma licença temporária em [Site da Aspose](https://purchase.aspose.com/temporary-license/).
-5. **O Aspose.Cells é compatível com todas as versões do .NET?**
-   - Sim, ele suporta vários ambientes .NET; verifique a documentação para obter detalhes específicos de compatibilidade.
+
+**O que é um aviso de substituição de fonte?**  
+Uma notificação que ocorre quando uma fonte especificada não está disponível e uma alternativa é usada em seu lugar.
+
+**Por que usar Aspose.Cells para .NET?**  
+Ele fornece ferramentas robustas para manipular arquivos do Excel e convertê-los para outros formatos com alta precisão.
+
+**Posso lidar com avisos além da substituição de fonte?**  
+Sim, o Aspose.Cells suporta vários tipos de avisos; você pode estender o método de retorno de chamada para lidar com eles conforme necessário.
+
+**Como obtenho uma licença temporária para acesso total?**  
+Solicitar uma licença temporária em [Site da Aspose](https://purchase.aspose.com/temporary-license/).
+
+**O Aspose.Cells é compatível com todas as versões do .NET?**  
+Sim, ele suporta vários ambientes .NET; verifique a documentação para obter detalhes específicos de compatibilidade.
 
 ## Recursos
 - **Documentação:** [Referência do Aspose.Cells para .NET](https://reference.aspose.com/cells/net/)

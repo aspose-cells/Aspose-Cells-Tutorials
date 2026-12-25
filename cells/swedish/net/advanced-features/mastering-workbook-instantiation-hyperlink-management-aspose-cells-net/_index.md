@@ -136,20 +136,20 @@ Utforska mer avancerade funktioner i [Aspose.Cells-dokumentation](https://refere
 
 ## FAQ-sektion
 
-1. **Vad är en arbetsbok i Aspose.Cells?**
-   - En `Workbook` representerar en Excel-fil som kan innehålla flera kalkylblad och dataposter.
-   
-2. **Hur lägger jag till fler hyperlänkar i ett kalkylblad?**
-   - Använd `Hyperlinks.Add()` metod med olika cellreferenser och URL:er.
+**Vad är en arbetsbok i Aspose.Cells?**  
+En `Workbook` representerar en Excel-fil som kan innehålla flera kalkylblad och dataposter.
 
-3. **Kan jag ändra befintliga arbetsböcker istället för att skapa nya?**
-   - Ja, ladda en befintlig arbetsbok med `new Workbook("existingFile.xlsx")`.
+**Hur lägger jag till fler hyperlänkar i ett kalkylblad?**  
+Använd `Hyperlinks.Add()` metod med olika cellreferenser och URL:er.
 
-4. **Finns det några begränsningar för längden på hyperlänktexter i Aspose.Cells?**
-   - Det finns generellt sett ingen hård gräns, men det är bra att hålla texterna koncisa.
+**Kan jag ändra befintliga arbetsböcker istället för att skapa nya?**  
+Ja, ladda en befintlig arbetsbok med `new Workbook("existingFile.xlsx")`.
 
-5. **Vilka är några vanliga problem när man sparar en arbetsbok?**
-   - Säkerställ att alla datamanipulationer är slutförda och att utdatakatalogen är korrekt angiven.
+**Finns det några begränsningar för längden på hyperlänktexter i Aspose.Cells?**  
+Det finns generellt sett ingen hård gräns, men det är bra att hålla texterna koncisa.
+
+**Vilka är några vanliga problem när man sparar en arbetsbok?**  
+Säkerställ att alla datamanipulationer är slutförda och att utdatakatalogen är korrekt angiven.
 
 ## Resurser
 

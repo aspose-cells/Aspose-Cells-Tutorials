@@ -181,20 +181,20 @@ In deze tutorial hebben we het maken en gebruiken van verbindingsbereiken in Exc
 
 ## FAQ-sectie
 
-1. **Wat is een verenigingsbereik in Excel?**
-   - Met een verenigingsbereik kunt u meerdere, niet-aangrenzende celbereiken als één bereik behandelen. Hierdoor worden taken voor gegevensmanipulatie in verschillende kolommen eenvoudiger.
+**Wat is een verenigingsbereik in Excel?**  
+Met een verenigingsbereik kunt u meerdere, niet-aangrenzende celbereiken als één bereik behandelen. Hierdoor worden taken voor gegevensmanipulatie in verschillende kolommen eenvoudiger.
 
-2. **Hoe installeer ik Aspose.Cells voor .NET?**
-   - Gebruik de meegeleverde installatieopdrachten via .NET CLI of NuGet Package Manager Console.
+**Hoe installeer ik Aspose.Cells voor .NET?**  
+Gebruik de meegeleverde installatieopdrachten via .NET CLI of NuGet Package Manager Console.
 
-3. **Kan ik Aspose.Cells gebruiken met grote datasets?**
-   - Ja, maar overweeg om de verwerking in delen te doen om het geheugengebruik effectief te beheren.
+**Kan ik Aspose.Cells gebruiken met grote datasets?**  
+Ja, maar overweeg om de verwerking in delen te doen om het geheugengebruik effectief te beheren.
 
-4. **Wat als mijn verbindingsbereik meerdere vellen omvat?**
-   - Momenteel zijn uniebereiken beperkt tot cellen binnen hetzelfde werkblad. Overweeg alternatieve strategieën of handmatige methoden voor bewerkingen met meerdere werkbladen.
+**Wat als mijn verbindingsbereik meerdere vellen omvat?**  
+Momenteel zijn uniebereiken beperkt tot cellen binnen hetzelfde werkblad. Overweeg alternatieve strategieën of handmatige methoden voor bewerkingen met meerdere werkbladen.
 
-5. **Zit er een limiet aan het aantal bereiken dat ik in een unie kan opnemen?**
-   - Hoewel Aspose.Cells het aantal bereiken niet expliciet beperkt, kunnen de prestaties verslechteren bij een te groot aantal grote en complexe unies.
+**Zit er een limiet aan het aantal bereiken dat ik in een unie kan opnemen?**  
+Hoewel Aspose.Cells het aantal bereiken niet expliciet beperkt, kunnen de prestaties verslechteren bij een te groot aantal grote en complexe unies.
 
 ## Bronnen
 

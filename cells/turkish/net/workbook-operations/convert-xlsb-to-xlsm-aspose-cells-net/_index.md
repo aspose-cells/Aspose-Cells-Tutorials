@@ -135,16 +135,20 @@ Daha ayrıntılı rehberlik için şu adresi ziyaret edin: [Aspose.Cells Belgele
 
 ## SSS Bölümü
 
-1. **XLSB ile XLSM arasındaki fark nedir?**
-   - XLSB, boyuta göre optimize edilmiş bir ikili formattır; XLSM otomasyon için makroları destekler.
-2. **Aspose.Cells büyük dosyaları verimli bir şekilde işleyebiliyor mu?**
-   - Evet, performans iyileştirme özellikleriyle büyük çalışma kitaplarını yönetir.
-3. **Aspose.Cells'in tüm özellikleri için ücretli lisansa ihtiyaç var mı?**
-   - Gelişmiş özellikler geçerli bir lisans gerektirir, ancak kütüphane deneme modunda kullanılabilir.
-4. **Aspose.Cells dönüştürme sırasında veri bütünlüğünü nasıl sağlar?**
-   - Formatlar arasında yüksek sadakati garantilemek için orijinal biçimlendirmeyi ve yapıyı korur.
-5. **Aspose.Cells ile dosya formatlarını dönüştürürken karşılaşılan yaygın sorunlar nelerdir?**
-   - Yanlış yol ayarları veya bellek yönetimi hataları gibi sorunlar, burada özetlenen en iyi uygulamaları izleyerek azaltılabilir.
+**XLSB ile XLSM arasındaki fark nedir?**  
+XLSB, boyuta göre optimize edilmiş bir ikili formattır; XLSM otomasyon için makroları destekler.
+
+**Aspose.Cells büyük dosyaları verimli bir şekilde işleyebiliyor mu?**  
+Evet, performans iyileştirme özellikleriyle büyük çalışma kitaplarını yönetir.
+
+**Aspose.Cells'in tüm özellikleri için ücretli lisansa ihtiyaç var mı?**  
+Gelişmiş özellikler geçerli bir lisans gerektirir, ancak kütüphane deneme modunda kullanılabilir.
+
+**Aspose.Cells dönüştürme sırasında veri bütünlüğünü nasıl sağlar?**  
+Formatlar arasında yüksek sadakati garantilemek için orijinal biçimlendirmeyi ve yapıyı korur.
+
+**Aspose.Cells ile dosya formatlarını dönüştürürken karşılaşılan yaygın sorunlar nelerdir?**  
+Yanlış yol ayarları veya bellek yönetimi hataları gibi sorunlar, burada özetlenen en iyi uygulamaları izleyerek azaltılabilir.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/)

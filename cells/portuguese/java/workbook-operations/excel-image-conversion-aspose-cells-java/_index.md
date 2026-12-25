@@ -114,16 +114,21 @@ Com o Aspose.Cells para Java, converter planilhas do Excel em imagens é simples
 **Próximos passos:** Tente implementar recursos adicionais, como processamento em lote de várias planilhas ou personalização de formatos de saída para expandir a funcionalidade do seu projeto.
 
 ## Seção de perguntas frequentes
-1. **O que é Aspose.Cells para Java?**
-   - É uma biblioteca que permite gerenciar e converter arquivos do Excel em aplicativos Java.
-2. **Como lidar com arquivos grandes do Excel com o Aspose.Cells?**
-   - Otimize o uso de memória gerenciando os ciclos de vida dos objetos e usando APIs de streaming, se disponíveis.
-3. **Posso personalizar as dimensões da imagem ao converter planilhas em imagens?**
-   - Sim, ajuste as opções de renderização ou pós-processe as imagens conforme necessário para requisitos de dimensão específicos.
-4. **Quais são alguns erros comuns durante a conversão?**
-   - Certifique-se de que os caminhos estejam corretos e verifique se há permissões suficientes nos diretórios envolvidos na leitura/gravação de arquivos.
-5. **Como posso melhorar a qualidade da imagem?**
-   - Aumentar as configurações de DPI em `ImageOrPrintOptions` mas tenha em mente as compensações de desempenho.
+
+**O que é Aspose.Cells para Java?**  
+É uma biblioteca que permite gerenciar e converter arquivos do Excel em aplicativos Java.
+
+**Como lidar com arquivos grandes do Excel com o Aspose.Cells?**  
+Otimize o uso de memória gerenciando os ciclos de vida dos objetos e usando APIs de streaming, se disponíveis.
+
+**Posso personalizar as dimensões da imagem ao converter planilhas em imagens?**  
+Sim, ajuste as opções de renderização ou pós-processe as imagens conforme necessário para requisitos de dimensão específicos.
+
+**Quais são alguns erros comuns durante a conversão?**  
+Certifique-se de que os caminhos estejam corretos e verifique se há permissões suficientes nos diretórios envolvidos na leitura/gravação de arquivos.
+
+**Como posso melhorar a qualidade da imagem?**  
+Aumentar as configurações de DPI em `ImageOrPrintOptions` mas tenha em mente as compensações de desempenho.
 
 ## Recursos
 - [Documentação do Aspose.Cells](https://reference.aspose.com/cells/java/)

@@ -147,16 +147,21 @@ Agora você domina o processo de desmesclar células usando o Aspose.Cells para 
 Pronto para aprimorar suas habilidades? Experimente implementar esta solução no seu próximo projeto!
 
 ## Seção de perguntas frequentes
-1. **Qual é o uso principal do Aspose.Cells para Java?**
-   - Ele é usado para ler, escrever e manipular arquivos do Excel programaticamente.
-2. **Posso desfazer a mesclagem de todas as células de uma só vez?**
-   - Sim, iterando sobre todas as áreas de células mescladas, conforme mostrado neste guia.
-3. **Como lidar com arquivos grandes do Excel de forma eficiente?**
-   - Otimize o uso da memória processando dados em segmentos menores.
-4. **É necessária uma licença para usar o Aspose.Cells Java?**
-   - Uma avaliação gratuita está disponível; no entanto, para uso extensivo, é recomendável obter uma licença.
-5. **Onde posso encontrar mais recursos no Aspose.Cells?**
-   - Visite o [Documentação Aspose](https://reference.aspose.com/cells/java/) para guias e exemplos abrangentes.
+
+**Qual é o uso principal do Aspose.Cells para Java?**  
+Ele é usado para ler, escrever e manipular arquivos do Excel programaticamente.
+
+**Posso desfazer a mesclagem de todas as células de uma só vez?**  
+Sim, iterando sobre todas as áreas de células mescladas, conforme mostrado neste guia.
+
+**Como lidar com arquivos grandes do Excel de forma eficiente?**  
+Otimize o uso da memória processando dados em segmentos menores.
+
+**É necessária uma licença para usar o Aspose.Cells Java?**  
+Uma avaliação gratuita está disponível; no entanto, para uso extensivo, é recomendável obter uma licença.
+
+**Onde posso encontrar mais recursos no Aspose.Cells?**  
+Visite o [Documentação Aspose](https://reference.aspose.com/cells/java/) para guias e exemplos abrangentes.
 
 ## Recursos
 - **Documentação:** Explore guias detalhados em [Documentação Aspose](https://reference.aspose.com/cells/java/).

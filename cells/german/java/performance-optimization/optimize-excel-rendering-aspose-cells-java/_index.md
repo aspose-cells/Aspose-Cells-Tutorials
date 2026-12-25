@@ -191,20 +191,20 @@ Bereit, Ihre Fähigkeiten zu erweitern? Versuchen Sie, diese Techniken in einem 
 
 ## FAQ-Bereich
 
-1. **Kann ich mehrere Blätter in einem Bild rendern?**
-   - Ja, Sie können die `SheetRender` Objekt, um bei Bedarf mehrere Blätter zu kombinieren.
+**Kann ich mehrere Blätter in einem Bild rendern?**  
+Ja, Sie können die `SheetRender` Objekt, um bei Bedarf mehrere Blätter zu kombinieren.
 
-2. **Wie gehe ich mit großen Excel-Dateien um?**
-   - Verwenden Sie effiziente Speicherverwaltungsverfahren und erwägen Sie, große Dateien zur Verarbeitung in kleinere Abschnitte aufzuteilen.
+**Wie gehe ich mit großen Excel-Dateien um?**  
+Verwenden Sie effiziente Speicherverwaltungsverfahren und erwägen Sie, große Dateien zur Verarbeitung in kleinere Abschnitte aufzuteilen.
 
-3. **Ist die Nutzung von Aspose.Cells kostenlos?**
-   - Eine Testversion ist verfügbar, für die volle Funktionalität ohne Einschränkungen ist jedoch eine Lizenz erforderlich.
+**Ist die Nutzung von Aspose.Cells kostenlos?**  
+Eine Testversion ist verfügbar, für die volle Funktionalität ohne Einschränkungen ist jedoch eine Lizenz erforderlich.
 
-4. **Welche Bildformate werden unterstützt?**
-   - Aspose.Cells unterstützt verschiedene Formate wie PNG, JPEG und BMP.
+**Welche Bildformate werden unterstützt?**  
+Aspose.Cells unterstützt verschiedene Formate wie PNG, JPEG und BMP.
 
-5. **Wie behebe ich Rendering-Fehler?**
-   - Überprüfen Sie Ihre Konfigurationsoptionen und stellen Sie sicher, dass der Excel-Dateipfad korrekt ist. Wenden Sie sich an die Aspose-Supportforen, wenn das Problem weiterhin besteht.
+**Wie behebe ich Rendering-Fehler?**  
+Überprüfen Sie Ihre Konfigurationsoptionen und stellen Sie sicher, dass der Excel-Dateipfad korrekt ist. Wenden Sie sich an die Aspose-Supportforen, wenn das Problem weiterhin besteht.
 
 ## Ressourcen
 - Dokumentation: [Aspose.Cells Java-Referenz](https://reference.aspose.com/cells/java/)

@@ -146,16 +146,21 @@ Seguindo este guia, você poderá renderizar planilhas do Excel como imagens com
 Os próximos passos podem incluir a integração desses recursos em aplicativos maiores ou a automatização de processos de geração de imagens.
 
 ## Seção de perguntas frequentes
-1. **Como lidar com arquivos grandes do Excel ao renderizar imagens?**
-   - Considere processar as planilhas individualmente para gerenciar o uso da memória de forma eficaz.
-2. **Posso renderizar células específicas em vez de uma planilha inteira?**
-   - Sim, você pode especificar intervalos de células usando o `SheetRender` opções para resultados mais direcionados.
-3. **Quais formatos de imagem são suportados pelo Aspose.Cells?**
-   - Formatos como PNG, JPEG e BMP são comumente usados; consulte a documentação para obter uma lista completa.
-4. **Como soluciono erros de renderização?**
-   - Verifique os caminhos dos arquivos, certifique-se de que a pasta de trabalho esteja carregada corretamente e valide suas opções de renderização.
-5. **É possível automatizar esse processo em lote?**
-   - Sim, criando um script de lógica e usando os recursos de automação de tarefas do .NET.
+
+**Como lidar com arquivos grandes do Excel ao renderizar imagens?**  
+Considere processar as planilhas individualmente para gerenciar o uso da memória de forma eficaz.
+
+**Posso renderizar células específicas em vez de uma planilha inteira?**  
+Sim, você pode especificar intervalos de células usando o `SheetRender` opções para resultados mais direcionados.
+
+**Quais formatos de imagem são suportados pelo Aspose.Cells?**  
+Formatos como PNG, JPEG e BMP são comumente usados; consulte a documentação para obter uma lista completa.
+
+**Como soluciono erros de renderização?**  
+Verifique os caminhos dos arquivos, certifique-se de que a pasta de trabalho esteja carregada corretamente e valide suas opções de renderização.
+
+**É possível automatizar esse processo em lote?**  
+Sim, criando um script de lógica e usando os recursos de automação de tarefas do .NET.
 
 ## Recursos
 - [Documentação do Aspose.Cells](https://reference.aspose.com/cells/net/)

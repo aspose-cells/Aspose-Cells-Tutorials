@@ -171,20 +171,21 @@ Most már elsajátítottad a munkalapok másolásának és áthelyezésének mű
 Fedezze fel az Aspose.Cells további funkcióit, például az adatkezelési és formázási lehetőségeket, hogy teljes mértékben kihasználhassa a benne rejlő lehetőségeket projektjeiben.
 
 ## GYIK szekció (H2)
-1. **Több munkalapot is lehet egyszerre másolni?**
-   - Igen, menj végig egy munkalapgyűjteményen, és használd a `Copy` módszer mindegyikhez.
-   
-2. **Mi van, ha a céllap már létezik munkafüzetek közötti másoláskor?**
-   - A `Add()` metódus új munkalapot hoz létre a meglévő nevektől függetlenül; ügyeljen az egyedi elnevezésekre a felülírás elkerülése érdekében.
-   
-3. **Hogyan kezeljem hatékonyan a nagy fájlokat?**
-   - Fontolja meg a feladatok kisebb részekre bontását, és ahol lehetséges, az aszinkron műveletek kihasználását.
 
-4. **Lehetséges csak a kijelölt adatokat másolni egy munkalapon belül?**
-   - Az Aspose.Cells lehetővé teszi a cellatartomány másolását, így rugalmasságot biztosít a másolandó adatok tekintetében.
+**Több munkalapot is lehet egyszerre másolni?**  
+Igen, menj végig egy munkalapgyűjteményen, és használd a `Copy` módszer mindegyikhez.
 
-5. **Milyen licencelési lehetőségek vannak kereskedelmi felhasználásra?**
-   - Az Aspose számos árképzési modellt kínál; vegye fel a kapcsolatot az értékesítési csapatukkal az Ön igényeire szabott részletes információkért.
+**Mi van, ha a céllap már létezik munkafüzetek közötti másoláskor?**  
+A `Add()` metódus új munkalapot hoz létre a meglévő nevektől függetlenül; ügyeljen az egyedi elnevezésekre a felülírás elkerülése érdekében.
+
+**Hogyan kezeljem hatékonyan a nagy fájlokat?**  
+Fontolja meg a feladatok kisebb részekre bontását, és ahol lehetséges, az aszinkron műveletek kihasználását.
+
+**Lehetséges csak a kijelölt adatokat másolni egy munkalapon belül?**  
+Az Aspose.Cells lehetővé teszi a cellatartomány másolását, így rugalmasságot biztosít a másolandó adatok tekintetében.
+
+**Milyen licencelési lehetőségek vannak kereskedelmi felhasználásra?**  
+Az Aspose számos árképzési modellt kínál; vegye fel a kapcsolatot az értékesítési csapatukkal az Ön igényeire szabott részletes információkért.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/net/)

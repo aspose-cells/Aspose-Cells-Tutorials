@@ -136,16 +136,21 @@ Untuk eksplorasi lebih lanjut, pertimbangkan untuk mengintegrasikan Aspose.Cells
 - Jelajahi fitur-fitur canggih Aspose.Cells untuk proyek yang lebih kompleks.
 
 ## GYIK szekció
-1. **Apa itu rentang bernama yang dicakup buku kerja?**
-   Rentang bernama yang dapat diakses di semua lembar dalam buku kerja Excel, memfasilitasi referensi data yang konsisten.
-2. **Dapatkah saya menggunakan rentang bernama dalam rumus dan bagan?**
-   Ya, rentang bernama menyederhanakan sintaksis rumus dan dapat direferensikan dalam bagan untuk pembaruan dinamis.
-3. **Bagaimana cara mengatasi konflik dengan rentang bernama yang ada?**
-   Pastikan rentang baru Anda memiliki nama yang unik atau perbarui nama yang ada untuk menghindari konflik.
-4. **Ingyenes az Aspose.Cells?**
-   Lisensi sementara tersedia untuk uji coba, tetapi pembelian diperlukan untuk penggunaan jangka panjang.
-5. **Hol találok további forrásokat az Aspose.Cells-szel kapcsolatban?**
-   Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/net/) átfogó útmutatókért és API-referenciákért.
+
+**Apa itu rentang bernama yang dicakup buku kerja?**  
+Rentang bernama yang dapat diakses di semua lembar dalam buku kerja Excel, memfasilitasi referensi data yang konsisten.
+
+**Dapatkah saya menggunakan rentang bernama dalam rumus dan bagan?**  
+Ya, rentang bernama menyederhanakan sintaksis rumus dan dapat direferensikan dalam bagan untuk pembaruan dinamis.
+
+**Bagaimana cara mengatasi konflik dengan rentang bernama yang ada?**  
+Pastikan rentang baru Anda memiliki nama yang unik atau perbarui nama yang ada untuk menghindari konflik.
+
+**Ingyenes az Aspose.Cells?**  
+Lisensi sementara tersedia untuk uji coba, tetapi pembelian diperlukan untuk penggunaan jangka panjang.
+
+**Hol találok további forrásokat az Aspose.Cells-szel kapcsolatban?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/net/) átfogó útmutatókért és API-referenciákért.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells .NET dokumentáció](https://reference.aspose.com/cells/net/)

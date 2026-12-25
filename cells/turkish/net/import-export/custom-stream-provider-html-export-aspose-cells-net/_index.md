@@ -171,16 +171,20 @@ Bu çözümü projelerinizde uygulamaya çalışmanızı öneririz. Herhangi bir
 
 ## SSS Bölümü
 
-1. **Özel yayın sağlayıcısı nedir?**
-   - Veri dışa aktarma işlemleri sırasında dosya akışlarını yöneten, yolların özelleştirilmesine ve yaşam döngüsü yönetimine olanak tanıyan bir bileşen.
-2. **Aspose.Cells'i .NET için nasıl kurarım?**
-   - NuGet Paket Yöneticisi veya .NET CLI üzerinden kurulumu yapın, ardından projenizi gerekli lisansla yapılandırın.
-3. **Aspose.Cells'i HTML dışındaki formatları dışa aktarmak için kullanabilir miyim?**
-   - Evet, PDF ve CSV gibi birden fazla formatı destekliyor.
-4. **Özel akış sağlayıcılarını kullanırken karşılaşılan yaygın sorunlar nelerdir?**
-   - Şu tür hatalar: `DirectoryNotFoundException` veya yollar doğru şekilde ayarlanmamışsa dosya erişim istisnaları oluşabilir.
-5. **Aspose.Cells .NET hakkında daha fazla kaynağı nerede bulabilirim?**
-   - Kontrol et [resmi belgeler](https://reference.aspose.com/cells/net/) ve kapsamlı rehberler ve topluluk yardımı için destek forumları.
+**Özel yayın sağlayıcısı nedir?**  
+Veri dışa aktarma işlemleri sırasında dosya akışlarını yöneten, yolların özelleştirilmesine ve yaşam döngüsü yönetimine olanak tanıyan bir bileşen.
+
+**Aspose.Cells'i .NET için nasıl kurarım?**  
+NuGet Paket Yöneticisi veya .NET CLI üzerinden kurulumu yapın, ardından projenizi gerekli lisansla yapılandırın.
+
+**Aspose.Cells'i HTML dışındaki formatları dışa aktarmak için kullanabilir miyim?**  
+Evet, PDF ve CSV gibi birden fazla formatı destekliyor.
+
+**Özel akış sağlayıcılarını kullanırken karşılaşılan yaygın sorunlar nelerdir?**  
+Şu tür hatalar: `DirectoryNotFoundException` veya yollar doğru şekilde ayarlanmamışsa dosya erişim istisnaları oluşabilir.
+
+**Aspose.Cells .NET hakkında daha fazla kaynağı nerede bulabilirim?**  
+Kontrol et [resmi belgeler](https://reference.aspose.com/cells/net/) ve kapsamlı rehberler ve topluluk yardımı için destek forumları.
 
 ## Kaynaklar
 

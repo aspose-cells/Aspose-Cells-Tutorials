@@ -163,20 +163,20 @@ Ta nästa steg: försök att implementera dessa lösningar i din egen miljö och
 
 ## FAQ-sektion
 
-1. **Vilka systemkrav finns det för att använda Aspose.Cells med .NET?**
-   - En kompatibel version av .NET Framework (4.7.2+) och Visual Studio eller liknande IDE.
-   
-2. **Kan jag exportera hela kalkylblad till HTML istället för bara utskriftsområden?**
-   - Ja, ställ in `ExportPrintAreaOnly` att falska in `HtmlSaveOptions`.
+**Vilka systemkrav finns det för att använda Aspose.Cells med .NET?**  
+En kompatibel version av .NET Framework (4.7.2+) och Visual Studio eller liknande IDE.
 
-3. **Hur kan jag hantera stora Excel-filer utan att stöta på minnesproblem?**
-   - Använd effektiva databehandlingstekniker och hantera resurser genom att kassera föremål på rätt sätt.
+**Kan jag exportera hela kalkylblad till HTML istället för bara utskriftsområden?**  
+Ja, ställ in `ExportPrintAreaOnly` att falska in `HtmlSaveOptions`.
 
-4. **Är det möjligt att tillämpa anpassad stil vid HTML-export?**
-   - Ja, du kan konfigurera stilar med hjälp av egenskaperna som finns i `HtmlSaveOptions`.
+**Hur kan jag hantera stora Excel-filer utan att stöta på minnesproblem?**  
+Använd effektiva databehandlingstekniker och hantera resurser genom att kassera föremål på rätt sätt.
 
-5. **Vilken support finns tillgänglig om jag stöter på problem med Aspose.Cells?**
-   - Besök Aspose-forumen eller läs deras dokumentation för felsökning och community-hjälp.
+**Är det möjligt att tillämpa anpassad stil vid HTML-export?**  
+Ja, du kan konfigurera stilar med hjälp av egenskaperna som finns i `HtmlSaveOptions`.
+
+**Vilken support finns tillgänglig om jag stöter på problem med Aspose.Cells?**  
+Besök Aspose-forumen eller läs deras dokumentation för felsökning och community-hjälp.
 
 ## Resurser
 

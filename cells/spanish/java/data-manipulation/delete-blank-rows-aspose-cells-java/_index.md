@@ -147,16 +147,21 @@ Ahora ya sabe cómo usar Aspose.Cells para Java para eliminar filas en blanco de
 Experimente con otras funciones, como formatear celdas o combinar hojas. Consulte [Documentación de Aspose](https://reference.aspose.com/cells/java/) para métodos y funcionalidades adicionales.
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.Cells para Java?**
-   Una potente biblioteca que le permite trabajar con archivos Excel mediante programación en Java.
-2. **¿Cómo puedo manejar grandes conjuntos de datos de manera eficiente?**
-   Utilice prácticas de gestión de memoria y considere procesar datos en fragmentos.
-3. **¿Puedo usar este código con otros formatos de hojas de cálculo como CSV?**
-   Sí, Aspose.Cells admite varios formatos, incluidos XLSX, XLS y CSV.
-4. **¿Qué debo hacer si la biblioteca no funciona como se espera?**
-   Verifique nuevamente la configuración de su entorno y asegúrese de estar usando versiones compatibles de las dependencias.
-5. **¿Existen limitaciones para eliminar filas en blanco con este método?**
-   La limitación principal es el rendimiento; los archivos muy grandes pueden requerir estrategias de optimización.
+
+**¿Qué es Aspose.Cells para Java?**  
+Una potente biblioteca que le permite trabajar con archivos Excel mediante programación en Java.
+
+**¿Cómo puedo manejar grandes conjuntos de datos de manera eficiente?**  
+Utilice prácticas de gestión de memoria y considere procesar datos en fragmentos.
+
+**¿Puedo usar este código con otros formatos de hojas de cálculo como CSV?**  
+Sí, Aspose.Cells admite varios formatos, incluidos XLSX, XLS y CSV.
+
+**¿Qué debo hacer si la biblioteca no funciona como se espera?**  
+Verifique nuevamente la configuración de su entorno y asegúrese de estar usando versiones compatibles de las dependencias.
+
+**¿Existen limitaciones para eliminar filas en blanco con este método?**  
+La limitación principal es el rendimiento; los archivos muy grandes pueden requerir estrategias de optimización.
 
 ## Recursos
 - [Documentación de Aspose.Cells para Java](https://reference.aspose.com/cells/java/)

@@ -162,20 +162,20 @@ W tym samouczku dowiedziałeś się, jak zabezpieczyć arkusze kalkulacyjne prog
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Cells?**
-   - Potężna biblioteka do zarządzania plikami Excel w środowiskach .NET, oferująca szeroki zakres funkcjonalności, w tym ochronę arkuszy.
+**Czym jest Aspose.Cells?**  
+Potężna biblioteka do zarządzania plikami Excel w środowiskach .NET, oferująca szeroki zakres funkcjonalności, w tym ochronę arkuszy.
 
-2. **Jak radzić sobie z błędami podczas stosowania ochrony hasłem?**
-   - Sprawdź, czy ścieżki do plików są prawidłowe i czy licencja (jeśli jest wymagana) jest poprawnie skonfigurowana.
+**Jak radzić sobie z błędami podczas stosowania ochrony hasłem?**  
+Sprawdź, czy ścieżki do plików są prawidłowe i czy licencja (jeśli jest wymagana) jest poprawnie skonfigurowana.
 
-3. **Czy mogę chronić tylko wybrane części arkusza kalkulacyjnego?**
-   - Tak, Aspose.Cells pozwala na szczegółową kontrolę nad tym, które elementy są chronione w arkuszu kalkulacyjnym.
+**Czy mogę chronić tylko wybrane części arkusza kalkulacyjnego?**  
+Tak, Aspose.Cells pozwala na szczegółową kontrolę nad tym, które elementy są chronione w arkuszu kalkulacyjnym.
 
-4. **Czy można usunąć ochronę z arkusza kalkulacyjnego?**
-   - Oczywiście. Użyj `Unprotect` metodę z prawidłowym hasłem.
+**Czy można usunąć ochronę z arkusza kalkulacyjnego?**  
+Oczywiście. Użyj `Unprotect` metodę z prawidłowym hasłem.
 
-5. **Jakie formaty plików obsługuje Aspose.Cells w celu ochrony arkuszy?**
-   - Obsługuje różne formaty Excela, w tym XLS, XLSX i inne.
+**Jakie formaty plików obsługuje Aspose.Cells w celu ochrony arkuszy?**  
+Obsługuje różne formaty Excela, w tym XLS, XLSX i inne.
 
 ## Zasoby
 

@@ -178,20 +178,20 @@ Explore mais recursos oferecidos pelo Aspose.Cells ou integre-o com outros siste
 
 ## Seção de perguntas frequentes
 
-1. **Quais são os pré-requisitos para usar o Aspose.Cells?**
-   - É necessário um ambiente Java funcional e conhecimento básico de operações do Excel.
+**Quais são os pré-requisitos para usar o Aspose.Cells?**  
+É necessário um ambiente Java funcional e conhecimento básico de operações do Excel.
 
-2. **Como lidar com erros ao registrar uma função de suplemento?**
-   - Certifique-se de que o caminho do arquivo esteja correto e que os nomes das funções correspondam exatamente aos do seu suplemento.
+**Como lidar com erros ao registrar uma função de suplemento?**  
+Certifique-se de que o caminho do arquivo esteja correto e que os nomes das funções correspondam exatamente aos do seu suplemento.
 
-3. **Posso usar esse recurso também para projetos .NET?**
-   - Este tutorial se concentra no Aspose.Cells para Java; no entanto, existe uma funcionalidade semelhante no Aspose.Cells para .NET.
+**Posso usar esse recurso também para projetos .NET?**  
+Este tutorial se concentra no Aspose.Cells para Java; no entanto, existe uma funcionalidade semelhante no Aspose.Cells para .NET.
 
-4. **Onde posso encontrar mais exemplos de uso de funções do Excel em Java?**
-   - O [Documentação Aspose](https://reference.aspose.com/cells/java/) oferece guias abrangentes e exemplos de código.
+**Onde posso encontrar mais exemplos de uso de funções do Excel em Java?**  
+O [Documentação Aspose](https://reference.aspose.com/cells/java/) oferece guias abrangentes e exemplos de código.
 
-5. **O que devo fazer se a função não for executada conforme o esperado?**
-   - Verifique novamente a sintaxe da sua fórmula, certifique-se de que o suplemento esteja carregado corretamente e verifique quaisquer dependências que ele possa ter.
+**O que devo fazer se a função não for executada conforme o esperado?**  
+Verifique novamente a sintaxe da sua fórmula, certifique-se de que o suplemento esteja carregado corretamente e verifique quaisquer dependências que ele possa ter.
 
 ## Recursos
 

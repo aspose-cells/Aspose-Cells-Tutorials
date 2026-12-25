@@ -119,16 +119,21 @@ wb.Save(outputDir + "outputAddWordArtTextWithBuiltinStyle.xlsx");
 准备好增强你的 Excel 文档了吗？深入了解 [Aspose.Cells 文档](https://reference.aspose.com/cells/net/) 获得更多高级功能！
 
 ## 常见问题解答部分
-1. **我可以进一步自定义艺术字样式吗？**
-   - 虽然内置样式提供了快速启动，但如果您需要，Aspose.Cells 还允许进行详细的自定义。
-2. **每张纸上的艺术字元素数量有限制吗？**
-   - 没有硬性限制，但过度使用可能会降低性能。
-3. **如何更新我的 Aspose.Cells 库？**
-   - 使用 NuGet 命令或从下载最新版本 [Aspose 的发布页面](https://releases。aspose.com/cells/net/).
-4. **Word Art 可以在 Excel Online 中使用吗？**
-   - 是的，只要您将其保存为兼容格式（如 .xlsx）。
-5. **如果我没有 Aspose.Cells 许可证会怎样？**
-   - 该图书馆仍将运行，但受到一些限制，例如水印和某些功能的限制。
+
+**我可以进一步自定义艺术字样式吗？**  
+虽然内置样式提供了快速启动，但如果您需要，Aspose.Cells 还允许进行详细的自定义。
+
+**每张纸上的艺术字元素数量有限制吗？**  
+没有硬性限制，但过度使用可能会降低性能。
+
+**如何更新我的 Aspose.Cells 库？**  
+使用 NuGet 命令或从下载最新版本 [Aspose 的发布页面](https://releases。aspose.com/cells/net/).
+
+**Word Art 可以在 Excel Online 中使用吗？**  
+是的，只要您将其保存为兼容格式（如 .xlsx）。
+
+**如果我没有 Aspose.Cells 许可证会怎样？**  
+该图书馆仍将运行，但受到一些限制，例如水印和某些功能的限制。
 
 ## 资源
 - **文档**： [Aspose.Cells文档](https://reference.aspose.com/cells/net/)

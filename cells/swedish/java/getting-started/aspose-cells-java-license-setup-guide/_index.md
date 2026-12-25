@@ -168,20 +168,20 @@ Redo att implementera dessa lösningar i dina projekt? Gå till [Aspose-dokument
 
 ## FAQ-sektion
 
-1. **Vad händer om jag inte ställer in en licens för Aspose.Cells?**
-   - Utan en giltig licens fungerar Aspose.Cells i utvärderingsläge med vissa begränsningar vad gäller funktioner och filstorlek.
+**Vad händer om jag inte ställer in en licens för Aspose.Cells?**  
+Utan en giltig licens fungerar Aspose.Cells i utvärderingsläge med vissa begränsningar vad gäller funktioner och filstorlek.
 
-2. **Kan jag uppdatera min licens efter köpet?**
-   - Ja, du kan förnya eller uppdatera din licens via Asposes webbplats för att utöka supporten eller uppgradera versioner.
+**Kan jag uppdatera min licens efter köpet?**  
+Ja, du kan förnya eller uppdatera din licens via Asposes webbplats för att utöka supporten eller uppgradera versioner.
 
-3. **Var hittar jag detaljerad dokumentation för avancerade funktioner?**
-   - Detaljerade guider och API-referenser finns tillgängliga på [Aspose-dokumentation](https://reference.aspose.com/cells/java/).
+**Var hittar jag detaljerad dokumentation för avancerade funktioner?**  
+Detaljerade guider och API-referenser finns tillgängliga på [Aspose-dokumentation](https://reference.aspose.com/cells/java/).
 
-4. **Vad händer om mitt program ger ett licensfel?**
-   - Kontrollera sökvägen till licensfilen, se till att din Aspose.Cells-version är kompatibel med din licens och verifiera att du har tillämpat den korrekt.
+**Vad händer om mitt program ger ett licensfel?**  
+Kontrollera sökvägen till licensfilen, se till att din Aspose.Cells-version är kompatibel med din licens och verifiera att du har tillämpat den korrekt.
 
-5. **Hur kan jag få support om jag stöter på problem?**
-   - Besök [Aspose Supportforum](https://forum.aspose.com/c/cells/9) för hjälp från samhällsmedlemmar och officiell stödpersonal.
+**Hur kan jag få support om jag stöter på problem?**  
+Besök [Aspose Supportforum](https://forum.aspose.com/c/cells/9) för hjälp från samhällsmedlemmar och officiell stödpersonal.
 
 ## Resurser
 - **Dokumentation**Fördjupa dig i Aspose.Cells funktioner på [Aspose-dokumentation](https://reference.aspose.com/cells/java/).

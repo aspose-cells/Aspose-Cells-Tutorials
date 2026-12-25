@@ -150,16 +150,20 @@ Siap untuk mencobanya? Terapkan solusi ini pada proyek Anda berikutnya dan rasak
 
 ## GYIK szekció
 
-1. **Bagaimana cara menangani file CSV besar tanpa kehabisan memori?**
-   - Pantau ukuran tumpukan JVM dan sesuaikan konfigurasi sesuai kebutuhan.
-2. **Bisakah Aspose.Cells memuat file CSV dengan pembatas nonstandar?**
-   - Ya, konfigurasikan `LoadOptions` untuk menentukan pembatas khusus.
-3. **Bagaimana jika berkas CSV saya berisi tipe data yang kompleks?**
-   - Memanfaatkan fitur penguraian tingkat lanjut Aspose untuk representasi data yang akurat.
-4. **Bagaimana cara mengonversi CSV yang dimuat ke dalam format Excel?**
-   - Setelah memuat, gunakan `Workbook.save()` metode dengan format penyimpanan yang sesuai.
-5. **Ingyenesen használható az Aspose.Cells?**
-   - Lisensi sementara tersedia untuk evaluasi; beli lisensi untuk penggunaan komersial.
+**Bagaimana cara menangani file CSV besar tanpa kehabisan memori?**  
+Pantau ukuran tumpukan JVM dan sesuaikan konfigurasi sesuai kebutuhan.
+
+**Bisakah Aspose.Cells memuat file CSV dengan pembatas nonstandar?**  
+Ya, konfigurasikan `LoadOptions` untuk menentukan pembatas khusus.
+
+**Bagaimana jika berkas CSV saya berisi tipe data yang kompleks?**  
+Memanfaatkan fitur penguraian tingkat lanjut Aspose untuk representasi data yang akurat.
+
+**Bagaimana cara mengonversi CSV yang dimuat ke dalam format Excel?**  
+Setelah memuat, gunakan `Workbook.save()` metode dengan format penyimpanan yang sesuai.
+
+**Ingyenesen használható az Aspose.Cells?**  
+Lisensi sementara tersedia untuk evaluasi; beli lisensi untuk penggunaan komersial.
 
 ## Erőforrás
 

@@ -114,20 +114,21 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara mencetak komentar dari
 **Következő lépések**: Jelajahi fitur tambahan Aspose.Cells seperti manipulasi data atau pembuatan bagan untuk lebih memperkaya aplikasi Anda.
 
 ## GYIK szekció
-1. **Bagaimana cara menginstal Aspose.Cells untuk .NET di sistem saya?**
-   - Gunakan .NET CLI atau Package Manager seperti yang ditunjukkan di atas.
 
-2. **Bisakah saya mencetak komentar di dalam lembar dan bukan di akhir?**
-   - Igen, használom `PrintCommentsType.PrintInPlace` untuk mencapai efek ini.
+**Bagaimana cara menginstal Aspose.Cells untuk .NET di sistem saya?**  
+Gunakan .NET CLI atau Package Manager seperti yang ditunjukkan di atas.
 
-3. **Ingyenesen használható az Aspose.Cells?**
-   - Uji coba tersedia, tetapi lisensi diperlukan untuk penggunaan jangka panjang.
+**Bisakah saya mencetak komentar di dalam lembar dan bukan di akhir?**  
+Igen, használom `PrintCommentsType.PrintInPlace` untuk mencapai efek ini.
 
-4. **Format file apa yang dapat saya ekspor dari Excel menggunakan Aspose.Cells?**
-   - Mendukung berbagai format termasuk PDF, XLSX, CSV, dan banyak lagi.
+**Ingyenesen használható az Aspose.Cells?**  
+Uji coba tersedia, tetapi lisensi diperlukan untuk penggunaan jangka panjang.
 
-5. **Hol találok támogatást, ha problémákba ütközöm?**
-   - Kunjungi forum Aspose resmi untuk dukungan komunitas dan profesional.
+**Format file apa yang dapat saya ekspor dari Excel menggunakan Aspose.Cells?**  
+Mendukung berbagai format termasuk PDF, XLSX, CSV, dan banyak lagi.
+
+**Hol találok támogatást, ha problémákba ütközöm?**  
+Kunjungi forum Aspose resmi untuk dukungan komunitas dan profesional.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

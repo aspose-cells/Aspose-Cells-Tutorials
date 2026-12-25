@@ -178,16 +178,20 @@ Artık Aspose.Cells for .NET kullanarak formüllerle verileri Excel çalışma s
 
 ## SSS Bölümü
 
-1. **Büyük veri kümelerini nasıl idare edebilirim?**
-   - Bellek kullanımını etkin bir şekilde yönetmek için toplu işlemeyi kullanın.
-2. **Formüller birden fazla sayfada dinamik olabilir mi?**
-   - Evet, formülleri tanımlarken uygun referanslamaya dikkat edin.
-3. **İçe aktarma işleminden sonra formül sözdizimim yanlışsa ne olur?**
-   - Doğrulayın `ImportTableOptions` ayarlar ve formül dizelerinde hatalar.
-4. **İçe aktarabileceğim formül sayısında bir sınırlama var mı?**
-   - Aşırı formüller performansı düşürebilir; mümkün olduğunca optimize edin.
-5. **İçe aktarma sorunlarını nasıl giderebilirim?**
-   - Günlükleri kontrol edin ve veri türlerinin Aspose.Cells'de beklenen biçimlerle eşleştiğinden emin olun.
+**Büyük veri kümelerini nasıl idare edebilirim?**  
+Bellek kullanımını etkin bir şekilde yönetmek için toplu işlemeyi kullanın.
+
+**Formüller birden fazla sayfada dinamik olabilir mi?**  
+Evet, formülleri tanımlarken uygun referanslamaya dikkat edin.
+
+**İçe aktarma işleminden sonra formül sözdizimim yanlışsa ne olur?**  
+Doğrulayın `ImportTableOptions` ayarlar ve formül dizelerinde hatalar.
+
+**İçe aktarabileceğim formül sayısında bir sınırlama var mı?**  
+Aşırı formüller performansı düşürebilir; mümkün olduğunca optimize edin.
+
+**İçe aktarma sorunlarını nasıl giderebilirim?**  
+Günlükleri kontrol edin ve veri türlerinin Aspose.Cells'de beklenen biçimlerle eşleştiğinden emin olun.
 
 ## Kaynaklar
 

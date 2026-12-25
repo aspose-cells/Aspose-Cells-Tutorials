@@ -148,20 +148,20 @@ A következő lépések magukban foglalhatják az Aspose.Cells további funkció
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells Java-hoz?**
-   - Ez egy hatékony könyvtár, amely lehetővé teszi az Excel-fájlok programozott kezelését Java-alkalmazásokban.
+**Mi az Aspose.Cells Java-hoz?**  
+Ez egy hatékony könyvtár, amely lehetővé teszi az Excel-fájlok programozott kezelését Java-alkalmazásokban.
 
-2. **Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells segítségével?**
-   - Növelje a memória-kiosztást és használjon streaming funkciókat a teljesítmény javítása érdekében.
+**Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells segítségével?**  
+Növelje a memória-kiosztást és használjon streaming funkciókat a teljesítmény javítása érdekében.
 
-3. **Testreszabhatom az összegzési módszert?**
-   - Igen, különböző oszlopokhoz beállíthat különféle számításokat, például SZUM, ÁTLAG stb.
+**Testreszabhatom az összegzési módszert?**  
+Igen, különböző oszlopokhoz beállíthat különféle számításokat, például SZUM, ÁTLAG stb.
 
-4. **Milyen gyakori problémák merülhetnek fel az Aspose.Cells beállításakor a projektemben?**
-   - Biztosítsa a helyes verziózást és a függvénytár-elérési utakat; ellenőrizze az esetleges függőségi ütközéseket.
+**Milyen gyakori problémák merülhetnek fel az Aspose.Cells beállításakor a projektemben?**  
+Biztosítsa a helyes verziózást és a függvénytár-elérési utakat; ellenőrizze az esetleges függőségi ütközéseket.
 
-5. **Hol találok további példákat a listaobjektumok Aspose.Cells-szel való használatára?**
-   - Látogassa meg a [Aspose.Cells Java dokumentáció](https://reference.aspose.com/cells/java/) részletes útmutatókért és mintákért.
+**Hol találok további példákat a listaobjektumok Aspose.Cells-szel való használatára?**  
+Látogassa meg a [Aspose.Cells Java dokumentáció](https://reference.aspose.com/cells/java/) részletes útmutatókért és mintákért.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Cells Java dokumentáció](https://reference.aspose.com/cells/java/)

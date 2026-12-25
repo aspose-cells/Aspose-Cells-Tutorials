@@ -106,16 +106,21 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách truy cập c�
 Sẵn sàng khám phá thêm? Hãy thử triển khai giải pháp này vào dự án của bạn ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp
-1. **Phạm vi được đặt tên trong Excel là gì?**
-   - Phạm vi được đặt tên là nhãn có thể nhận dạng được cho một ô hoặc nhóm ô cụ thể trong sổ làm việc Excel.
-2. **Làm thế nào để tôi có được giấy phép tạm thời cho Aspose.Cells?**
-   - Thăm nom [Trang giấy phép tạm thời của Aspose](https://purchase.aspose.com/temporary-license/) để yêu cầu một.
-3. **Tôi có thể truy cập nhiều phạm vi được đặt tên trong một thao tác duy nhất không?**
-   - Có, bạn có thể lặp qua tất cả các phạm vi được đặt tên bằng cách sử dụng `workbook.Worksheets.Names` bộ sưu tập.
-4. **Nếu phạm vi được đặt tên không tồn tại thì sao?**
-   - Các `GetRangeByName()` phương pháp sẽ trả về `null`, cho phép bạn xử lý những trường hợp như vậy một cách nhẹ nhàng.
-5. **Aspose.Cells so sánh với các thư viện khác trong thao tác Excel như thế nào?**
-   - Aspose.Cells cung cấp các tính năng mạnh mẽ và hỗ trợ trên nhiều nền tảng, khiến nó trở thành lựa chọn đa năng.
+
+**Phạm vi được đặt tên trong Excel là gì?**  
+Phạm vi được đặt tên là nhãn có thể nhận dạng được cho một ô hoặc nhóm ô cụ thể trong sổ làm việc Excel.
+
+**Làm thế nào để tôi có được giấy phép tạm thời cho Aspose.Cells?**  
+Thăm nom [Trang giấy phép tạm thời của Aspose](https://purchase.aspose.com/temporary-license/) để yêu cầu một.
+
+**Tôi có thể truy cập nhiều phạm vi được đặt tên trong một thao tác duy nhất không?**  
+Có, bạn có thể lặp qua tất cả các phạm vi được đặt tên bằng cách sử dụng `workbook.Worksheets.Names` bộ sưu tập.
+
+**Nếu phạm vi được đặt tên không tồn tại thì sao?**  
+Các `GetRangeByName()` phương pháp sẽ trả về `null`, cho phép bạn xử lý những trường hợp như vậy một cách nhẹ nhàng.
+
+**Aspose.Cells so sánh với các thư viện khác trong thao tác Excel như thế nào?**  
+Aspose.Cells cung cấp các tính năng mạnh mẽ và hỗ trợ trên nhiều nền tảng, khiến nó trở thành lựa chọn đa năng.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/)

@@ -174,20 +174,20 @@ book.Save(outputDir + "/DataImport.out.xls");
 
 ## FAQ 섹션
 
-1. **내 컴퓨터에 Aspose.Cells for .NET을 설치하려면 어떻게 해야 하나요?**
-   - 제공된 CLI 또는 패키지 관리자 명령을 사용하여 Aspose.Cells를 프로젝트 종속성에 추가합니다.
+**내 컴퓨터에 Aspose.Cells for .NET을 설치하려면 어떻게 해야 하나요?**  
+제공된 CLI 또는 패키지 관리자 명령을 사용하여 Aspose.Cells를 프로젝트 종속성에 추가합니다.
 
-2. **이 방법을 대용량 데이터 세트에도 사용할 수 있나요?**
-   - 네, 하지만 원활한 작업을 위해 일괄 처리 및 비동기 방식과 같은 성능 최적화를 고려하세요.
+**이 방법을 대용량 데이터 세트에도 사용할 수 있나요?**  
+네, 하지만 원활한 작업을 위해 일괄 처리 및 비동기 방식과 같은 성능 최적화를 고려하세요.
 
-3. **무엇인가요 `ImportTableOptions` Aspose.Cells에서 사용되나요?**
-   - DataTable의 데이터를 Excel로 가져오는 방식(필드 이름 표시 또는 특정 열 선택 등)을 사용자 지정할 수 있습니다.
+**무엇인가요 `ImportTableOptions` Aspose.Cells에서 사용되나요?**  
+DataTable의 데이터를 Excel로 가져오는 방식(필드 이름 표시 또는 특정 열 선택 등)을 사용자 지정할 수 있습니다.
 
-4. **통합 문서를 다른 형식으로 저장할 수 있습니까? `.xls`?**
-   - 물론입니다! 통합 문서를 다음과 같은 다양한 형식으로 저장할 수 있습니다. `.xlsx`, `.csv`, 등 파일 확장자를 변경하여 `Save` 방법.
+**통합 문서를 다른 형식으로 저장할 수 있습니까? `.xls`?**  
+물론입니다! 통합 문서를 다음과 같은 다양한 형식으로 저장할 수 있습니다. `.xlsx`, `.csv`, 등 파일 확장자를 변경하여 `Save` 방법.
 
-5. **통합 문서를 저장하려고 할 때 디렉토리가 존재하지 않으면 어떻게 해야 합니까?**
-   - 파일을 저장하기 전에 Directory.Exists 및 Directory.CreateDirectory 메서드를 사용하여 출력 경로가 존재하는지 확인하세요.
+**통합 문서를 저장하려고 할 때 디렉토리가 존재하지 않으면 어떻게 해야 합니까?**  
+파일을 저장하기 전에 Directory.Exists 및 Directory.CreateDirectory 메서드를 사용하여 출력 경로가 존재하는지 확인하세요.
 
 ## 자원
 - [Aspose.Cells 문서](https://reference.aspose.com/cells/net/)

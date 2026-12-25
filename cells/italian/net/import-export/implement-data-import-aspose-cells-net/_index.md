@@ -174,20 +174,20 @@ Pronto a implementare questa soluzione? Provala nel tuo prossimo progetto!
 
 ## Sezione FAQ
 
-1. **Come faccio a installare Aspose.Cells per .NET sul mio computer?**
-   - Utilizzare i comandi CLI o Package Manager forniti per aggiungere Aspose.Cells alle dipendenze del progetto.
+**Come faccio a installare Aspose.Cells per .NET sul mio computer?**  
+Utilizzare i comandi CLI o Package Manager forniti per aggiungere Aspose.Cells alle dipendenze del progetto.
 
-2. **Posso usare questo metodo con set di dati di grandi dimensioni?**
-   - Sì, ma per un funzionamento più fluido è opportuno prendere in considerazione ottimizzazioni delle prestazioni come l'elaborazione in batch e i metodi asincroni.
+**Posso usare questo metodo con set di dati di grandi dimensioni?**  
+Sì, ma per un funzionamento più fluido è opportuno prendere in considerazione ottimizzazioni delle prestazioni come l'elaborazione in batch e i metodi asincroni.
 
-3. **Cosa è `ImportTableOptions` utilizzato in Aspose.Cells?**
-   - Consente di personalizzare il modo in cui i dati di una DataTable vengono importati in Excel, ad esempio mostrando i nomi dei campi o selezionando colonne specifiche.
+**Cosa è `ImportTableOptions` utilizzato in Aspose.Cells?**  
+Consente di personalizzare il modo in cui i dati di una DataTable vengono importati in Excel, ad esempio mostrando i nomi dei campi o selezionando colonne specifiche.
 
-4. **È possibile salvare la cartella di lavoro in formati diversi da `.xls`?**
-   - Assolutamente! Puoi salvare la tua cartella di lavoro in vari formati come `.xlsx`, `.csv`, ecc., modificando l'estensione del file in `Save` metodo.
+**È possibile salvare la cartella di lavoro in formati diversi da `.xls`?**  
+Assolutamente! Puoi salvare la tua cartella di lavoro in vari formati come `.xlsx`, `.csv`, ecc., modificando l'estensione del file in `Save` metodo.
 
-5. **Cosa devo fare se una directory non esiste quando provo a salvare la mia cartella di lavoro?**
-   - Utilizzare i metodi Directory.Exists e Directory.CreateDirectory per assicurarsi che il percorso di output esista prima di salvare il file.
+**Cosa devo fare se una directory non esiste quando provo a salvare la mia cartella di lavoro?**  
+Utilizzare i metodi Directory.Exists e Directory.CreateDirectory per assicurarsi che il percorso di output esista prima di salvare il file.
 
 ## Risorse
 - [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/net/)

@@ -149,20 +149,20 @@ Al dominar la creación de libros de trabajo y la fusión de rangos con **Aspose
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo instalo Aspose.Cells para .NET?**  
-   Utilice la CLI de NuGet o la consola del administrador de paquetes como se muestra arriba.
+**¿Cómo instalo Aspose.Cells para .NET?**  
+Utilice la CLI de NuGet o la consola del administrador de paquetes como se muestra arriba.
 
-2. **¿Puedo fusionar varios rangos a la vez?**  
-   Sí, creando áreas separadas `Range` objetos para cada sección que desee fusionar.
+**¿Puedo fusionar varios rangos a la vez?**  
+Sí, creando áreas separadas `Range` objetos para cada sección que desee fusionar.
 
-3. **¿Qué sucede si el directorio especificado no existe?**  
-   La operación de guardar fallará; asegúrese de que la ruta de su directorio sea correcta y accesible.
+**¿Qué sucede si el directorio especificado no existe?**  
+La operación de guardar fallará; asegúrese de que la ruta de su directorio sea correcta y accesible.
 
-4. **¿Existe un límite en la cantidad de celdas que puedo fusionar?**  
-   Aspose.Cells admite rangos grandes, pero el rendimiento puede variar según los recursos del sistema.
+**¿Existe un límite en la cantidad de celdas que puedo fusionar?**  
+Aspose.Cells admite rangos grandes, pero el rendimiento puede variar según los recursos del sistema.
 
-5. **¿Cómo aplico formato a las celdas fusionadas?**  
-   Usar `Style` objetos disponibles en Aspose.Cells para personalización después de la fusión.
+**¿Cómo aplico formato a las celdas fusionadas?**  
+Usar `Style` objetos disponibles en Aspose.Cells para personalización después de la fusión.
 
 ## Recursos
 

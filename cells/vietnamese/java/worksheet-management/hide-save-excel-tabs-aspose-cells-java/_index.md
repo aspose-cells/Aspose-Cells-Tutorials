@@ -138,16 +138,21 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách sử dụng h
 Sẵn sàng thực hiện bước tiếp theo? Khám phá thêm các tính năng của Aspose.Cells và tích hợp chúng vào các dự án của bạn!
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để cài đặt Aspose.Cells cho Java trong môi trường không phải Maven?**
-   - Bạn có thể tải xuống các tệp JAR trực tiếp từ trang web của Aspose và thêm chúng vào classpath của dự án.
-2. **Tôi có thể sử dụng Aspose.Cells với các ngôn ngữ lập trình khác không?**
-   - Có, Aspose cung cấp các thư viện cho .NET, C++, Android và nhiều ngôn ngữ khác. Hãy kiểm tra tài liệu của họ để biết thông tin chi tiết.
-3. **Giấy phép dùng thử miễn phí có những hạn chế gì?**
-   - Bản dùng thử miễn phí thường có hình mờ đánh giá trên tài liệu hoặc số lượng trang tài liệu được xử lý hạn chế.
-4. **Làm thế nào để xử lý các tệp Excel lớn mà không bị hết bộ nhớ?**
-   - Sử dụng cấu trúc dữ liệu hiệu quả và giải phóng định kỳ các tài nguyên chưa sử dụng để quản lý không gian heap của Java một cách hiệu quả.
-5. **Có hỗ trợ cho các phiên bản tệp Excel cũ hơn (ví dụ: .xls) không?**
-   - Có, Aspose.Cells hỗ trợ nhiều định dạng khác nhau, bao gồm cả những định dạng cũ như .xls.
+
+**Làm thế nào để cài đặt Aspose.Cells cho Java trong môi trường không phải Maven?**  
+Bạn có thể tải xuống các tệp JAR trực tiếp từ trang web của Aspose và thêm chúng vào classpath của dự án.
+
+**Tôi có thể sử dụng Aspose.Cells với các ngôn ngữ lập trình khác không?**  
+Có, Aspose cung cấp các thư viện cho .NET, C++, Android và nhiều ngôn ngữ khác. Hãy kiểm tra tài liệu của họ để biết thông tin chi tiết.
+
+**Giấy phép dùng thử miễn phí có những hạn chế gì?**  
+Bản dùng thử miễn phí thường có hình mờ đánh giá trên tài liệu hoặc số lượng trang tài liệu được xử lý hạn chế.
+
+**Làm thế nào để xử lý các tệp Excel lớn mà không bị hết bộ nhớ?**  
+Sử dụng cấu trúc dữ liệu hiệu quả và giải phóng định kỳ các tài nguyên chưa sử dụng để quản lý không gian heap của Java một cách hiệu quả.
+
+**Có hỗ trợ cho các phiên bản tệp Excel cũ hơn (ví dụ: .xls) không?**  
+Có, Aspose.Cells hỗ trợ nhiều định dạng khác nhau, bao gồm cả những định dạng cũ như .xls.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/cells/java/)

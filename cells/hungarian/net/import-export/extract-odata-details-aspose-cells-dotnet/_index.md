@@ -122,16 +122,21 @@ Ebben az oktatóanyagban azt vizsgáltuk meg, hogyan használható az Aspose.Cel
 Készen állsz mélyebbre merülni? Próbáld ki ezeket a megoldásokat, és fedezd fel az Aspose.Cells teljes potenciálját!
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells .NET-hez?**
-   - Egy olyan könyvtár, amely lehetővé teszi a fejlesztők számára az Excel-fájlok programozott kezelését, olyan funkciókat kínálva, mint a táblázatok olvasása, írása és módosítása.
-2. **Ingyenesen használhatom az Aspose.Cells-t?**
-   - Kipróbálhatod ideiglenes licenccel vagy korlátozott próbaverzióval.
-3. **A .NET mely verziói támogatottak?**
-   - Az Aspose.Cells támogatja mind a .NET Framework 4.6.1+, mind a .NET Core rendszereket.
-4. **Hogyan kezelhetek nagy adathalmazokat Excelben az Aspose.Cells használatával?**
-   - Használjon hatékony memóriakezelési gyakorlatokat, például a tárgyak használat utáni selejtezését.
-5. **Alkalmas az Aspose.Cells vállalati alkalmazásokhoz?**
-   - Igen, összetett adatfeldolgozási feladatok kezelésére tervezték, így ideális vállalati környezetekbe.
+
+**Mi az Aspose.Cells .NET-hez?**  
+Egy olyan könyvtár, amely lehetővé teszi a fejlesztők számára az Excel-fájlok programozott kezelését, olyan funkciókat kínálva, mint a táblázatok olvasása, írása és módosítása.
+
+**Ingyenesen használhatom az Aspose.Cells-t?**  
+Kipróbálhatod ideiglenes licenccel vagy korlátozott próbaverzióval.
+
+**A .NET mely verziói támogatottak?**  
+Az Aspose.Cells támogatja mind a .NET Framework 4.6.1+, mind a .NET Core rendszereket.
+
+**Hogyan kezelhetek nagy adathalmazokat Excelben az Aspose.Cells használatával?**  
+Használjon hatékony memóriakezelési gyakorlatokat, például a tárgyak használat utáni selejtezését.
+
+**Alkalmas az Aspose.Cells vállalati alkalmazásokhoz?**  
+Igen, összetett adatfeldolgozási feladatok kezelésére tervezték, így ideális vállalati környezetekbe.
 
 ## Erőforrás
 - [Aspose dokumentáció](https://reference.aspose.com/cells/net/)

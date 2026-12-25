@@ -132,20 +132,20 @@ Probeer deze technieken eens uit en ontdek hoe ze uw Excel-gebaseerde applicatie
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Cells voor .NET?**
-   - Een krachtige bibliotheek voor het programmatisch beheren en manipuleren van Excel-bestanden met ondersteuning voor diverse functies, waaronder het aanpassen van grafieken.
+**Wat is Aspose.Cells voor .NET?**  
+Een krachtige bibliotheek voor het programmatisch beheren en manipuleren van Excel-bestanden met ondersteuning voor diverse functies, waaronder het aanpassen van grafieken.
 
-2. **Hoe stel ik een tijdelijke licentie in voor Aspose.Cells?**
-   - U kunt een tijdelijke vergunning aanvragen via de [Aspose-website](https://purchase.aspose.com/temporary-license/).
+**Hoe stel ik een tijdelijke licentie in voor Aspose.Cells?**  
+U kunt een tijdelijke vergunning aanvragen via de [Aspose-website](https://purchase.aspose.com/temporary-license/).
 
-3. **Kan ik Aspose.Cells gebruiken om grafieken helemaal opnieuw te maken?**
-   - Ja, u kunt programmatisch Excel-grafieken maken en bewerken met behulp van Aspose.Cells.
+**Kan ik Aspose.Cells gebruiken om grafieken helemaal opnieuw te maken?**  
+Ja, u kunt programmatisch Excel-grafieken maken en bewerken met behulp van Aspose.Cells.
 
-4. **Wat zijn enkele veelvoorkomende prestatieproblemen met Aspose.Cells?**
-   - Het verwerken van grote bestanden en het geheugengebruik kunnen de prestaties beïnvloeden. Het is daarom raadzaam om uw code te optimaliseren voor efficiëntie.
+**Wat zijn enkele veelvoorkomende prestatieproblemen met Aspose.Cells?**  
+Het verwerken van grote bestanden en het geheugengebruik kunnen de prestaties beïnvloeden. Het is daarom raadzaam om uw code te optimaliseren voor efficiëntie.
 
-5. **Hoe los ik problemen op met de weergave van gegevenslabels in mijn grafiek?**
-   - Zorg ervoor dat het opgegeven celbereik correct is, controleer of `ShowCellRange` is ingesteld op waar en controleer de bladnaam die in de `LinkedSource`.
+**Hoe los ik problemen op met de weergave van gegevenslabels in mijn grafiek?**  
+Zorg ervoor dat het opgegeven celbereik correct is, controleer of `ShowCellRange` is ingesteld op waar en controleer de bladnaam die in de `LinkedSource`.
 
 ## Bronnen
 

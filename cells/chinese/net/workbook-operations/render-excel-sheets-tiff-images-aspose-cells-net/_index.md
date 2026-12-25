@@ -167,16 +167,21 @@ sr.ToImage(pageIndex, outputFile);
 准备好深入了解了吗？立即尝试在您的项目中实施该解决方案！
 
 ## 常见问题解答部分
-1. **我如何处理多张表？**
-   - 迭代 `book.Worksheets` 集合来单独访问每张表。
-2. **我可以仅将特定单元格渲染到图像中吗？**
-   - 是的，通过在工作表中指定一个范围 `SheetRender` 选项。
-3. **Aspose.Cells 可以免费用于商业用途吗？**
-   - 可以使用试用许可证；但是，您需要购买用于生产环境的许可证。
-4. **TIFF 压缩的替代方案有哪些？**
-   - 根据您的需要考虑 Aspose 支持的其他格式，如 PNG 或 JPEG。
-5. **如何解决渲染错误？**
-   - 仔细检查错误消息并确保所有路径和索引正确；查阅 [Aspose 文档](https://reference.aspose.com/cells/net/) 以获得故障排除提示。
+
+**我如何处理多张表？**  
+迭代 `book.Worksheets` 集合来单独访问每张表。
+
+**我可以仅将特定单元格渲染到图像中吗？**  
+是的，通过在工作表中指定一个范围 `SheetRender` 选项。
+
+**Aspose.Cells 可以免费用于商业用途吗？**  
+可以使用试用许可证；但是，您需要购买用于生产环境的许可证。
+
+**TIFF 压缩的替代方案有哪些？**  
+根据您的需要考虑 Aspose 支持的其他格式，如 PNG 或 JPEG。
+
+**如何解决渲染错误？**  
+仔细检查错误消息并确保所有路径和索引正确；查阅 [Aspose 文档](https://reference.aspose.com/cells/net/) 以获得故障排除提示。
 
 ## 资源
 - **文档**：探索综合指南 [Aspose.Cells文档](https://docs。aspose.com/cells/net/).

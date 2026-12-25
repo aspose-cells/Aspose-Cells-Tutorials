@@ -139,16 +139,22 @@ Genom att följa den här guiden har du lärt dig hur du importerar anpassade ob
 - Utforska ytterligare Aspose.Cells-funktioner som att skapa diagram och utvärdera formeln.
 Redo att ta det vidare? Försök att implementera dessa tekniker i dina projekt!
 ## FAQ-sektion
-1. **Vad används Aspose.Cells för Java till?**
-   - Aspose.Cells för Java är ett bibliotek utformat för att skapa, manipulera och konvertera Excel-filer programmatiskt.
-2. **Kan jag använda Aspose.Cells med andra programmeringsspråk?**
-   - Ja, det stöder flera språk som C#, .NET, Python och mer.
-3. **Hur hanterar jag stora datamängder effektivt?**
-   - Använd chunkbearbetning och minneseffektiva metoder som tillhandahålls av Aspose.Cells.
-4. **Vad ska jag göra om mina data inte justeras korrekt i sammanfogade celler?**
-   - Säkerställa `setCheckMergedCells(true)` är aktiverat för att respektera cellsammanslagning under import.
-5. **Var kan jag hitta fler resurser om Aspose.Cells för Java?**
-   - Besök den officiella dokumentationen och supportforumen som är länkade nedan för detaljerade guider och community-stöd.
+
+**Vad används Aspose.Cells för Java till?**  
+Aspose.Cells för Java är ett bibliotek utformat för att skapa, manipulera och konvertera Excel-filer programmatiskt.
+
+**Kan jag använda Aspose.Cells med andra programmeringsspråk?**  
+Ja, det stöder flera språk som C#, .NET, Python och mer.
+
+**Hur hanterar jag stora datamängder effektivt?**  
+Använd chunkbearbetning och minneseffektiva metoder som tillhandahålls av Aspose.Cells.
+
+**Vad ska jag göra om mina data inte justeras korrekt i sammanfogade celler?**  
+Säkerställa `setCheckMergedCells(true)` är aktiverat för att respektera cellsammanslagning under import.
+
+**Var kan jag hitta fler resurser om Aspose.Cells för Java?**  
+Besök den officiella dokumentationen och supportforumen som är länkade nedan för detaljerade guider och community-stöd.
+
 ## Resurser
 - **Dokumentation:** [Aspose.Cells för Java-dokumentation](https://reference.aspose.com/cells/java/)
 - **Ladda ner:** [Aspose.Cells-utgåvor](https://releases.aspose.com/cells/java/)

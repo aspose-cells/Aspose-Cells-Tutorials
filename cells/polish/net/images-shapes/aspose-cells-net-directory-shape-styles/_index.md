@@ -207,11 +207,12 @@ W tym samouczku zbadaliśmy, jak Java może być skutecznie zintegrowana z Aspos
 **Wezwanie do działania:** Wypróbuj te rozwiązania w swoim projekcie już dziś!
 
 ## Sekcja FAQ
-1. **Jak zapewnić zgodność między Java i .NET podczas korzystania z Aspose.Cells?**
-   - Upewnij się, że oba środowiska są prawidłowo skonfigurowane, zwracając uwagę na zależności i wersje bibliotek.
 
-2. **Jakie są najczęstsze problemy występujące przy tworzeniu katalogów w Javie?**
-   - Sprawdź, czy nie występują błędy uprawnień i zweryfikuj poprawność ścieżki, aby uniknąć wyjątków.
+**Jak zapewnić zgodność między Java i .NET podczas korzystania z Aspose.Cells?**  
+Upewnij się, że oba środowiska są prawidłowo skonfigurowane, zwracając uwagę na zależności i wersje bibliotek.
 
-3. **Czy mogę dostosować styl myślnika poza wstępnie zdefiniowanymi opcjami w Aspose.Cells?**
-   - Choć istnieją standardowe style, takie jak linia ciągła lub linia przerywana, dostosowania mogą wymagać dodatkowej logiki poza wbudowanymi metodami.
+**Jakie są najczęstsze problemy występujące przy tworzeniu katalogów w Javie?**  
+Sprawdź, czy nie występują błędy uprawnień i zweryfikuj poprawność ścieżki, aby uniknąć wyjątków.
+
+**Czy mogę dostosować styl myślnika poza wstępnie zdefiniowanymi opcjami w Aspose.Cells?**  
+Choć istnieją standardowe style, takie jak linia ciągła lub linia przerywana, dostosowania mogą wymagać dodatkowej logiki poza wbudowanymi metodami.

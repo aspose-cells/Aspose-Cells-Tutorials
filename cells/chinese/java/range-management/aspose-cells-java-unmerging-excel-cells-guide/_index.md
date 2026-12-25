@@ -121,20 +121,21 @@ Aspose.Cells Java 可用于各种实际场景：
 准备好提升你的电子表格管理技能了吗？今天就尝试在你的项目中运用这些技巧吧！
 
 ## 常见问题解答部分
-1. **我可以在商业应用程序中使用 Aspose.Cells for Java 吗？**
-   是的，商业用途需要许可证。您可以先免费试用，也可以申请临时许可证。
 
-2. **使用 Aspose.Cells Java 时有哪些常见问题？**
-   典型问题包括文件路径错误和内存泄漏。请确保路径正确，并释放未使用的对象以有效管理资源。
+**我可以在商业应用程序中使用 Aspose.Cells for Java 吗？**  
+是的，商业用途需要许可证。您可以先免费试用，也可以申请临时许可证。
 
-3. **如何使用 Aspose.Cells 处理不同的 Excel 格式（如 .xlsx 或 .csv）？**
-   Aspose.Cells 支持多种格式，包括 `.xls`， `.xlsx`， 和 `.csv`使用适当的 `Workbook` 每种格式的构造函数。
+**使用 Aspose.Cells Java 时有哪些常见问题？**  
+典型问题包括文件路径错误和内存泄漏。请确保路径正确，并释放未使用的对象以有效管理资源。
 
-4. **Aspose.Cells Java 可以在 Web 应用程序中使用吗？**
-   当然！它可以很好地集成到 Spring Boot 或 Jakarta EE 等服务器端 Java 环境。
+**如何使用 Aspose.Cells 处理不同的 Excel 格式（如 .xlsx 或 .csv）？**  
+Aspose.Cells 支持多种格式，包括 `.xls`， `.xlsx`， 和 `.csv`使用适当的 `Workbook` 每种格式的构造函数。
 
-5. **如果我在使用 Aspose.Cells 时遇到错误怎么办？**
-   通过以下方式举报 [Aspose 支持](https://forum.aspose.com/c/cells/9) 寻求帮助和修复更新。
+**Aspose.Cells Java 可以在 Web 应用程序中使用吗？**  
+当然！它可以很好地集成到 Spring Boot 或 Jakarta EE 等服务器端 Java 环境。
+
+**如果我在使用 Aspose.Cells 时遇到错误怎么办？**  
+通过以下方式举报 [Aspose 支持](https://forum.aspose.com/c/cells/9) 寻求帮助和修复更新。
 
 ## 资源
 - **文档**：探索综合 [Aspose.Cells Java文档](https://reference.aspose.com/cells/java/)

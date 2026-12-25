@@ -176,17 +176,17 @@ Bạn đã sẵn sàng áp dụng những gì đã học vào thực tế chưa?
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tuân thủ PDF/A là gì?**
-   - Việc tuân thủ PDF/A đảm bảo rằng các tài liệu đáp ứng các tiêu chuẩn bảo quản lâu dài, phù hợp để lưu trữ.
+**Tuân thủ PDF/A là gì?**  
+Việc tuân thủ PDF/A đảm bảo rằng các tài liệu đáp ứng các tiêu chuẩn bảo quản lâu dài, phù hợp để lưu trữ.
 
-2. **Tôi có thể chuyển đổi nhiều tệp Excel cùng lúc bằng Aspose.Cells không?**
-   - Có, bạn có thể lặp qua một thư mục các tệp Excel và áp dụng logic chuyển đổi tương tự cho từng tệp.
+**Tôi có thể chuyển đổi nhiều tệp Excel cùng lúc bằng Aspose.Cells không?**  
+Có, bạn có thể lặp qua một thư mục các tệp Excel và áp dụng logic chuyển đổi tương tự cho từng tệp.
 
-3. **Những vấn đề thường gặp khi lưu tệp PDF bằng Aspose.Cells là gì?**
-   - Các vấn đề thường gặp bao gồm đường dẫn tệp không chính xác hoặc tùy chọn lưu được cấu hình sai dẫn đến lỗi trong quá trình chuyển đổi.
+**Những vấn đề thường gặp khi lưu tệp PDF bằng Aspose.Cells là gì?**  
+Các vấn đề thường gặp bao gồm đường dẫn tệp không chính xác hoặc tùy chọn lưu được cấu hình sai dẫn đến lỗi trong quá trình chuyển đổi.
 
-4. **Làm thế nào để xử lý các tập dữ liệu lớn trong Excel bằng Aspose.Cells?**
-   - Sử dụng API phát trực tuyến và tối ưu hóa cài đặt bộ nhớ để có hiệu suất tốt hơn.
+**Làm thế nào để xử lý các tập dữ liệu lớn trong Excel bằng Aspose.Cells?**  
+Sử dụng API phát trực tuyến và tối ưu hóa cài đặt bộ nhớ để có hiệu suất tốt hơn.
 
-5. **Tôi có thể tìm thêm thông tin về các tiêu chuẩn PDF/A khác nhau ở đâu?**
-   - Bạn có thể khám phá [Tổ chức Tiêu chuẩn hóa Quốc tế (ISO)](https://www.iso.org/standards.html) trang web cung cấp tài liệu chi tiết về nhiều cấp độ tuân thủ PDF/A.
+**Tôi có thể tìm thêm thông tin về các tiêu chuẩn PDF/A khác nhau ở đâu?**  
+Bạn có thể khám phá [Tổ chức Tiêu chuẩn hóa Quốc tế (ISO)](https://www.iso.org/standards.html) trang web cung cấp tài liệu chi tiết về nhiều cấp độ tuân thủ PDF/A.

@@ -141,20 +141,20 @@ Este tutorial exploró la representación de caracteres Unicode utilizando **Asp
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo puedo asegurarme de que todos los caracteres Unicode se representen correctamente?**
-   - Verifique la codificación en su archivo Excel de origen y utilice la última versión de Aspose.Cells.
+**¿Cómo puedo asegurarme de que todos los caracteres Unicode se representen correctamente?**  
+Verifique la codificación en su archivo Excel de origen y utilice la última versión de Aspose.Cells.
 
-2. **¿Puede Aspose.Cells manejar archivos grandes de manera eficiente?**
-   - Sí, pero considere optimizar el uso de la memoria como se describe anteriormente para obtener el mejor rendimiento.
+**¿Puede Aspose.Cells manejar archivos grandes de manera eficiente?**  
+Sí, pero considere optimizar el uso de la memoria como se describe anteriormente para obtener el mejor rendimiento.
 
-3. **¿Se requiere una licencia para utilizar Aspose.Cells para .NET?**
-   - Se recomienda una licencia para obtener una funcionalidad completa sin limitaciones; sin embargo, se puede obtener una prueba gratuita o una licencia temporal.
+**¿Se requiere una licencia para utilizar Aspose.Cells para .NET?**  
+Se recomienda una licencia para obtener una funcionalidad completa sin limitaciones; sin embargo, se puede obtener una prueba gratuita o una licencia temporal.
 
-4. **¿Puedo integrar Aspose.Cells con otros sistemas como CRM o ERP?**
-   - ¡Por supuesto! Ofrece posibilidades de integración perfectas.
+**¿Puedo integrar Aspose.Cells con otros sistemas como CRM o ERP?**  
+¡Por supuesto! Ofrece posibilidades de integración perfectas.
 
-5. **¿Qué debo hacer si mis caracteres Unicode no aparecen en la salida PDF?**
-   - Verifique si hay problemas de codificación en su archivo Excel y asegúrese de que su biblioteca Aspose.Cells esté actualizada.
+**¿Qué debo hacer si mis caracteres Unicode no aparecen en la salida PDF?**  
+Verifique si hay problemas de codificación en su archivo Excel y asegúrese de que su biblioteca Aspose.Cells esté actualizada.
 
 ## Recursos
 - [Documentación de Aspose.Cells](https://reference.aspose.com/cells/net/)

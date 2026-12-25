@@ -146,16 +146,21 @@ Lorsque vous travaillez avec de grands ensembles de données ou de nombreux fich
 Vous maîtrisez désormais le contrôle de la visibilité de la barre de défilement dans Excel grâce à Aspose.Cells pour .NET. Ces techniques améliorent l'ergonomie de vos fichiers Excel tout en optimisant la gestion des ressources lors des opérations sur les fichiers. Essayez d'intégrer ces fonctionnalités à vos projets ou explorez celles d'Aspose.Cells. Expérimentez et adaptez les extraits de code fournis ici à vos besoins !
 
 ## Section FAQ
-1. **Comment obtenir une licence pour Aspose.Cells ?**
-   - Visite [Page d'achat d'Aspose](https://purchase.aspose.com/buy) pour les options d'acquisition de licences.
-2. **Puis-je masquer les barres de défilement dans les fichiers Excel sans les enregistrer ?**
-   - Oui, mais les modifications ne seront pas conservées à moins d'être enregistrées sur le disque.
-3. **Quels sont les avantages de l’utilisation d’Aspose.Cells par rapport à d’autres bibliothèques ?**
-   - Il offre des fonctionnalités complètes et ne nécessite pas d'installation de Microsoft Office.
-4. **Est-il possible d'automatiser le traitement des fichiers Excel avec Aspose.Cells ?**
-   - Absolument ! Son API robuste prend en charge l'automatisation de diverses tâches.
-5. **Comment gérer efficacement les ressources lorsque je travaille avec des fichiers volumineux ?**
-   - Utiliser `using` instructions pour les flux et fermez-les dès que les opérations sont terminées.
+
+**Comment obtenir une licence pour Aspose.Cells ?**  
+Visite [Page d'achat d'Aspose](https://purchase.aspose.com/buy) pour les options d'acquisition de licences.
+
+**Puis-je masquer les barres de défilement dans les fichiers Excel sans les enregistrer ?**  
+Oui, mais les modifications ne seront pas conservées à moins d'être enregistrées sur le disque.
+
+**Quels sont les avantages de l’utilisation d’Aspose.Cells par rapport à d’autres bibliothèques ?**  
+Il offre des fonctionnalités complètes et ne nécessite pas d'installation de Microsoft Office.
+
+**Est-il possible d'automatiser le traitement des fichiers Excel avec Aspose.Cells ?**  
+Absolument ! Son API robuste prend en charge l'automatisation de diverses tâches.
+
+**Comment gérer efficacement les ressources lorsque je travaille avec des fichiers volumineux ?**  
+Utiliser `using` instructions pour les flux et fermez-les dès que les opérations sont terminées.
 
 ## Ressources
 - [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/)

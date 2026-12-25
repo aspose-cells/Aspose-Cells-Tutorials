@@ -134,16 +134,21 @@ Vous devriez maintenant maîtriser le fractionnement des colonnes de texte avec 
 Essayez-le et voyez comment cette fonctionnalité peut rationaliser vos tâches de traitement de données !
 
 ## Section FAQ
-1. **Puis-je utiliser une virgule comme séparateur ?**
-   - Oui, il suffit de régler `opts.Separator = ',';` diviser par des virgules.
-2. **Que se passe-t-il si mon texte n'a pas de séparateur ?**
-   - La méthode ne créera pas de colonnes supplémentaires pour les lignes sans séparateur.
-3. **Est-il possible de sauvegarder dans d'autres formats que XLSX ?**
-   - Oui, Aspose.Cells prend en charge plusieurs formats de fichiers ; ajustez le `Save` méthode en conséquence.
-4. **Comment gérer les erreurs lors de la conversion ?**
-   - Implémentez des blocs try-catch autour de votre code pour gérer les exceptions avec élégance.
-5. **Cette fonctionnalité peut-elle être utilisée pour le traitement des données en temps réel ?**
-   - Bien que cela soit possible, des considérations de performances doivent être prises en compte pour les gros volumes de données.
+
+**Puis-je utiliser une virgule comme séparateur ?**  
+Oui, il suffit de régler `opts.Separator = ',';` diviser par des virgules.
+
+**Que se passe-t-il si mon texte n'a pas de séparateur ?**  
+La méthode ne créera pas de colonnes supplémentaires pour les lignes sans séparateur.
+
+**Est-il possible de sauvegarder dans d'autres formats que XLSX ?**  
+Oui, Aspose.Cells prend en charge plusieurs formats de fichiers ; ajustez le `Save` méthode en conséquence.
+
+**Comment gérer les erreurs lors de la conversion ?**  
+Implémentez des blocs try-catch autour de votre code pour gérer les exceptions avec élégance.
+
+**Cette fonctionnalité peut-elle être utilisée pour le traitement des données en temps réel ?**  
+Bien que cela soit possible, des considérations de performances doivent être prises en compte pour les gros volumes de données.
 
 ## Ressources
 - [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/)

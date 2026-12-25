@@ -153,20 +153,20 @@ Ready to implement what you've learned? Start building dynamic reports today!
 
 ## FAQ Section
 
-1. **How do I manage dependencies when using Aspose.Cells for Java?**
-   - Use Maven or Gradle to handle library dependencies efficiently.
+**How do I manage dependencies when using Aspose.Cells for Java?**  
+Use Maven or Gradle to handle library dependencies efficiently.
 
-2. **What should I do if my named range formula doesn't work?**
-   - Double-check cell references and sheet names in your formulas.
+**What should I do if my named range formula doesn't work?**  
+Double-check cell references and sheet names in your formulas.
 
-3. **Can Aspose.Cells handle large Excel files?**
-   - Yes, with proper memory management and efficient coding practices.
+**Can Aspose.Cells handle large Excel files?**  
+Yes, with proper memory management and efficient coding practices.
 
-4. **Is it possible to use Aspose.Cells for free?**
-   - You can download a trial version or obtain a temporary license for evaluation purposes.
+**Is it possible to use Aspose.Cells for free?**  
+You can download a trial version or obtain a temporary license for evaluation purposes.
 
-5. **Where can I find more resources on using Aspose.Cells?**
-   - Visit the official documentation and support forum at [Aspose Documentation](https://reference.aspose.com/cells/java/).
+**Where can I find more resources on using Aspose.Cells?**  
+Visit the official documentation and support forum at [Aspose Documentation](https://reference.aspose.com/cells/java/).
 
 ## Resources
 - **Documentation:** [Visit here](https://reference.aspose.com/cells/java/)

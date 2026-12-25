@@ -146,16 +146,20 @@ Az útmutató követésével megtanultad, hogyan távolíthatsz el ablaktáblák
 
 ## GYIK szekció
 
-1. **Hogyan telepíthetem az Aspose.Cells for .NET-et?**
-   - Használja a .NET CLI parancsot `dotnet add package Aspose.Cells` vagy a Csomagkezelő konzolon `Install-Package Aspose.Cells`.
-2. **Eltávolíthatok ablaktáblákat egyszerre több munkalapról?**
-   - Igen, ismételje meg az egyes munkalapokat a következővel: `Workbook.Worksheets` és alkalmazza `RemoveSplit()` mindegyikhez.
-3. **Mi van, ha az Excel fájlom jelszóval védett?**
-   - A munkafüzet betöltésekor meg kell adnia a jelszót: `new Workbook("path", new LoadOptions { Password = "yourpassword" });`.
-4. **Hogyan kezelhetek nagy adathalmazokat hatékonyan az Aspose.Cells segítségével?**
-   - Optimalizálja kódját a memóriahasználat kezelésével, a kötegelt adatfeldolgozással és a fájlműveletek minimalizálásával.
-5. **Van mód arra, hogy automatizáljam a panelek eltávolítását több fájlban?**
-   - Igen, implementálj egy ciklust a C# alkalmazásodban, amely végigmegy egy Excel fájlokból álló könyvtáron, alkalmazva a `RemoveSplit()` módszer mindegyikhez.
+**Hogyan telepíthetem az Aspose.Cells for .NET-et?**  
+Használja a .NET CLI parancsot `dotnet add package Aspose.Cells` vagy a Csomagkezelő konzolon `Install-Package Aspose.Cells`.
+
+**Eltávolíthatok ablaktáblákat egyszerre több munkalapról?**  
+Igen, ismételje meg az egyes munkalapokat a következővel: `Workbook.Worksheets` és alkalmazza `RemoveSplit()` mindegyikhez.
+
+**Mi van, ha az Excel fájlom jelszóval védett?**  
+A munkafüzet betöltésekor meg kell adnia a jelszót: `new Workbook("path", new LoadOptions { Password = "yourpassword" });`.
+
+**Hogyan kezelhetek nagy adathalmazokat hatékonyan az Aspose.Cells segítségével?**  
+Optimalizálja kódját a memóriahasználat kezelésével, a kötegelt adatfeldolgozással és a fájlműveletek minimalizálásával.
+
+**Van mód arra, hogy automatizáljam a panelek eltávolítását több fájlban?**  
+Igen, implementálj egy ciklust a C# alkalmazásodban, amely végigmegy egy Excel fájlokból álló könyvtáron, alkalmazva a `RemoveSplit()` módszer mindegyikhez.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

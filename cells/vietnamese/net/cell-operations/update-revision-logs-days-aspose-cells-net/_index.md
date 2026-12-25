@@ -141,20 +141,20 @@ Bằng cách làm theo hướng dẫn này, bạn đã học được cách qu�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi phải làm gì nếu gặp lỗi khi lưu bảng tính?**
-   - Đảm bảo tất cả đường dẫn được thiết lập chính xác và quyền cho phép ghi tệp.
+**Tôi phải làm gì nếu gặp lỗi khi lưu bảng tính?**  
+Đảm bảo tất cả đường dẫn được thiết lập chính xác và quyền cho phép ghi tệp.
 
-2. **Làm thế nào tôi có thể điều chỉnh số ngày một cách linh hoạt?**
-   - Biến đổi `DaysPreservingHistory` dựa trên thông tin đầu vào của người dùng hoặc các điều kiện được xác định trước.
+**Làm thế nào tôi có thể điều chỉnh số ngày một cách linh hoạt?**  
+Biến đổi `DaysPreservingHistory` dựa trên thông tin đầu vào của người dùng hoặc các điều kiện được xác định trước.
 
-3. **Có thể tắt hoàn toàn nhật ký sửa đổi không?**
-   - Có, bằng cách thiết lập `DaysPreservingHistory` đến 0, về cơ bản bạn đã vô hiệu hóa việc lưu giữ nhật ký.
+**Có thể tắt hoàn toàn nhật ký sửa đổi không?**  
+Có, bằng cách thiết lập `DaysPreservingHistory` đến 0, về cơ bản bạn đã vô hiệu hóa việc lưu giữ nhật ký.
 
-4. **Tôi có thể áp dụng tính năng này trong quy trình hàng loạt không?**
-   - Hoàn toàn có thể! Tính năng này có thể được tích hợp vào các tập lệnh để xử lý nhiều sổ làm việc.
+**Tôi có thể áp dụng tính năng này trong quy trình hàng loạt không?**  
+Hoàn toàn có thể! Tính năng này có thể được tích hợp vào các tập lệnh để xử lý nhiều sổ làm việc.
 
-5. **Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả?**
-   - Sử dụng các tính năng của Aspose.Cells được thiết kế để tối ưu hóa hiệu suất với các tập dữ liệu mở rộng.
+**Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả?**  
+Sử dụng các tính năng của Aspose.Cells được thiết kế để tối ưu hóa hiệu suất với các tập dữ liệu mở rộng.
 
 ## Tài nguyên
 

@@ -144,16 +144,21 @@ Para garantizar un rendimiento óptimo al utilizar Aspose.Cells, tenga en cuenta
 **Próximos pasos:** Intente implementar estas funciones en sus proyectos para optimizar los procesos de gestión de datos.
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo solicito una licencia para Aspose.Cells?**
-   - Descargue el archivo de licencia y utilice el `License` clase como se mostró anteriormente.
-2. **¿Puedo establecer comentarios en varios objetos de lista a la vez?**
-   - Sí, itere sobre todos los objetos de lista en su hoja de cálculo usando un bucle.
-3. **¿Cuáles son los problemas comunes al configurar comentarios?**
-   - Asegúrese de que el libro de trabajo no sea de sólo lectura y verifique que haya directorios de datos válidos.
-4. **¿Es Aspose.Cells compatible con otros frameworks Java?**
-   - ¡Por supuesto! Se integra perfectamente con Maven, Gradle y varios IDE.
-5. **¿Cómo puedo manejar grandes conjuntos de datos de manera eficiente?**
-   - Utilice el procesamiento por lotes y administre la configuración de memoria de forma adecuada.
+
+**¿Cómo solicito una licencia para Aspose.Cells?**  
+Descargue el archivo de licencia y utilice el `License` clase como se mostró anteriormente.
+
+**¿Puedo establecer comentarios en varios objetos de lista a la vez?**  
+Sí, itere sobre todos los objetos de lista en su hoja de cálculo usando un bucle.
+
+**¿Cuáles son los problemas comunes al configurar comentarios?**  
+Asegúrese de que el libro de trabajo no sea de sólo lectura y verifique que haya directorios de datos válidos.
+
+**¿Es Aspose.Cells compatible con otros frameworks Java?**  
+¡Por supuesto! Se integra perfectamente con Maven, Gradle y varios IDE.
+
+**¿Cómo puedo manejar grandes conjuntos de datos de manera eficiente?**  
+Utilice el procesamiento por lotes y administre la configuración de memoria de forma adecuada.
 
 ## Recursos
 - [Documentación de Aspose.Cells](https://reference.aspose.com/cells/java/)

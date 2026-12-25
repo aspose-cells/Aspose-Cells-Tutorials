@@ -211,16 +211,21 @@ workbook.save(outDir + "output.pdf");
 准备好迈出下一步了吗？深入研究更高级的主题，或将这些解决方案集成到您当前的项目中！
 
 ## 常见问题解答部分
-1. **Excel 中的数组公式是什么？**
-   - 数组公式对区域中的一个或多个项目执行多个计算。
-2. **如何使用 Aspose.Cells 应用数字样式？**
-   - 使用 `setNumber` 方法对单元格的样式对象进行格式化。
-3. **我可以使用 Aspose.Cells 自定义计算逻辑吗？**
-   - 是的，通过设置自定义函数并使用 `CalculationOptions`。
-4. **手动计算模式有什么好处？**
-   - 它通过防止不必要的重新计算来提高性能。
-5. **如何使用 Aspose.Cells 将工作簿保存为 PDF？**
-   - 使用 `save` 方法，并采用适当的文件扩展名（`.pdf`）。
+
+**Excel 中的数组公式是什么？**  
+数组公式对区域中的一个或多个项目执行多个计算。
+
+**如何使用 Aspose.Cells 应用数字样式？**  
+使用 `setNumber` 方法对单元格的样式对象进行格式化。
+
+**我可以使用 Aspose.Cells 自定义计算逻辑吗？**  
+是的，通过设置自定义函数并使用 `CalculationOptions`。
+
+**手动计算模式有什么好处？**  
+它通过防止不必要的重新计算来提高性能。
+
+**如何使用 Aspose.Cells 将工作簿保存为 PDF？**  
+使用 `save` 方法，并采用适当的文件扩展名（`.pdf`）。
 
 ## 资源
 - [Aspose.Cells文档](https://reference.aspose.com/cells/java/)

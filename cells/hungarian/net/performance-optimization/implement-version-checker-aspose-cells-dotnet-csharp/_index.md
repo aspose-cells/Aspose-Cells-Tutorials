@@ -120,16 +120,20 @@ Ez az oktatóanyag az Aspose.Cells for .NET verzióellenőrzőjének beállítá
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells .NET-hez?**
-   - Egy nagy teljesítményű függvénytár Excel fájlok .NET alkalmazásokon belüli feldolgozásához.
-2. **Hogyan telepíthetem az Aspose.Cells-t NuGet használatával?**
-   - Használat `dotnet add package Aspose.Cells` vagy `Install-Package Aspose.Cells` a Csomagkezelő konzolban.
-3. **Miért kell ellenőrizni egy könyvtár verziószámát?**
-   - A kompatibilitás biztosítása és a különböző szoftververziók közötti eltérésekből adódó lehetséges problémák azonosítása.
-4. **Ingyenesen használhatom az Aspose.Cells-t?**
-   - Igen, van egy ingyenes próbaverzió, amellyel a licenc megvásárlása előtt kipróbálhatja a funkcióit.
-5. **Milyen gyakori problémák merülhetnek fel az Aspose.Cells .NET projektekben történő használatával kapcsolatban?**
-   - Gyakori problémák lehetnek a hiányzó függőségek vagy a helytelen verzióhivatkozások, amelyek a csomagok megfelelő telepítésével és kezelésével oldhatók meg.
+**Mi az Aspose.Cells .NET-hez?**  
+Egy nagy teljesítményű függvénytár Excel fájlok .NET alkalmazásokon belüli feldolgozásához.
+
+**Hogyan telepíthetem az Aspose.Cells-t NuGet használatával?**  
+Használat `dotnet add package Aspose.Cells` vagy `Install-Package Aspose.Cells` a Csomagkezelő konzolban.
+
+**Miért kell ellenőrizni egy könyvtár verziószámát?**  
+A kompatibilitás biztosítása és a különböző szoftververziók közötti eltérésekből adódó lehetséges problémák azonosítása.
+
+**Ingyenesen használhatom az Aspose.Cells-t?**  
+Igen, van egy ingyenes próbaverzió, amellyel a licenc megvásárlása előtt kipróbálhatja a funkcióit.
+
+**Milyen gyakori problémák merülhetnek fel az Aspose.Cells .NET projektekben történő használatával kapcsolatban?**  
+Gyakori problémák lehetnek a hiányzó függőségek vagy a helytelen verzióhivatkozások, amelyek a csomagok megfelelő telepítésével és kezelésével oldhatók meg.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/net/)

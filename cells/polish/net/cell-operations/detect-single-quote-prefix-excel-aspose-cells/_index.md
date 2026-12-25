@@ -121,16 +121,21 @@ Teraz wiesz, jak wykrywać wartości komórek z prefiksem pojedynczego cudzysło
 **Wezwanie do działania:** Spróbuj zastosować to rozwiązanie w swoim kolejnym projekcie, aby bezproblemowo obsługiwać wartości komórek z prefiksami!
 
 ## Sekcja FAQ
-1. **Czym jest prefiks pojedynczego cudzysłowu?**
-   - Pojedynczy cudzysłów na początku tekstu w programie Excel uniemożliwia rozpoznanie go jako formuły.
-2. **W jaki sposób Aspose.Cells wykrywa te prefiksy?**
-   - Używa `QuotePrefix` Właściwość w stylu komórki służąca do identyfikacji wartości prefiksowych.
-3. **Czy mogę stosować tę metodę w przypadku danych liczbowych?**
-   - Choć można to sprawdzić, pojedyncze cudzysłowy są zwykle używane w tekście, aby zapobiec interpretowaniu go przez program Excel jako formuły.
-4. **Co zrobić, jeśli moja wersja Aspose.Cells jest nieaktualna?**
-   - Sprawdź dostępność aktualizacji za pomocą NuGet i upewnij się, że są one zgodne z konfiguracją Twojego projektu.
-5. **Gdzie mogę znaleźć więcej przykładów?**
-   - Odwiedzać [Dokumentacja Aspose](https://reference.aspose.com/cells/net/) aby uzyskać kompleksowe przewodniki i samouczki.
+
+**Czym jest prefiks pojedynczego cudzysłowu?**  
+Pojedynczy cudzysłów na początku tekstu w programie Excel uniemożliwia rozpoznanie go jako formuły.
+
+**W jaki sposób Aspose.Cells wykrywa te prefiksy?**  
+Używa `QuotePrefix` Właściwość w stylu komórki służąca do identyfikacji wartości prefiksowych.
+
+**Czy mogę stosować tę metodę w przypadku danych liczbowych?**  
+Choć można to sprawdzić, pojedyncze cudzysłowy są zwykle używane w tekście, aby zapobiec interpretowaniu go przez program Excel jako formuły.
+
+**Co zrobić, jeśli moja wersja Aspose.Cells jest nieaktualna?**  
+Sprawdź dostępność aktualizacji za pomocą NuGet i upewnij się, że są one zgodne z konfiguracją Twojego projektu.
+
+**Gdzie mogę znaleźć więcej przykładów?**  
+Odwiedzać [Dokumentacja Aspose](https://reference.aspose.com/cells/net/) aby uzyskać kompleksowe przewodniki i samouczki.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/cells/net/)

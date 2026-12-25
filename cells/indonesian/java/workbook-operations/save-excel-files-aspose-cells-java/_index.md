@@ -143,20 +143,20 @@ Siap untuk mulai menyimpan buku kerja Anda dalam berbagai format? Cobalah Aspose
 
 ## GYIK szekció
 
-1. **Bagaimana cara mengatur Aspose.Cells untuk Java di sistem saya?**
-   - Ikuti petunjuk pengaturan Maven atau Gradle yang disediakan di atas.
+**Bagaimana cara mengatur Aspose.Cells untuk Java di sistem saya?**  
+Ikuti petunjuk pengaturan Maven atau Gradle yang disediakan di atas.
 
-2. **Bisakah saya menyimpan file Excel dalam format khusus menggunakan Aspose.Cells?**
-   - Ya, Aspose.Cells mendukung berbagai format standar dan khusus.
+**Bisakah saya menyimpan file Excel dalam format khusus menggunakan Aspose.Cells?**  
+Ya, Aspose.Cells mendukung berbagai format standar dan khusus.
 
-3. **Apa yang harus saya lakukan jika saya menemui kesalahan saat menyimpan berkas?**
-   - Pastikan semua dependensi telah disiapkan dengan benar dan lisensi Anda dikonfigurasi dengan benar.
+**Apa yang harus saya lakukan jika saya menemui kesalahan saat menyimpan berkas?**  
+Pastikan semua dependensi telah disiapkan dengan benar dan lisensi Anda dikonfigurasi dengan benar.
 
-4. **Apakah Aspose.Cells cocok untuk file Excel berukuran besar?**
-   - Tentu saja, dengan teknik manajemen memori yang tepat, ia menangani file besar secara efisien.
+**Apakah Aspose.Cells cocok untuk file Excel berukuran besar?**  
+Tentu saja, dengan teknik manajemen memori yang tepat, ia menangani file besar secara efisien.
 
-5. **Di mana saya dapat menemukan informasi lebih lanjut tentang fitur Aspose.Cells?**
-   - Látogassa meg a [Referensi Java Aspose.Cells](https://reference.aspose.com/cells/java/) átfogó útmutatókért és példákért.
+**Di mana saya dapat menemukan informasi lebih lanjut tentang fitur Aspose.Cells?**  
+Látogassa meg a [Referensi Java Aspose.Cells](https://reference.aspose.com/cells/java/) átfogó útmutatókért és példákért.
 
 ## Erőforrás
 - **Dokumentáció**: [Referensi Java Aspose.Cells](https://reference.aspose.com/cells/java/)

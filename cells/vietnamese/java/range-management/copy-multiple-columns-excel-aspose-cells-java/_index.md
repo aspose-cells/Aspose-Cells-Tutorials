@@ -102,16 +102,22 @@ Khám phá các tình huống thực tế mà chức năng này có lợi:
 Hướng dẫn này đề cập đến cách sao chép nhiều cột trong một bảng tính bằng Aspose.Cells Java, từ thiết lập môi trường đến triển khai mã. Tự động hóa các tác vụ lặp lại trong Excel và hợp lý hóa quy trình quản lý dữ liệu của bạn.
 **Các bước tiếp theo**:Khám phá các tính năng khác của Aspose.Cells for Java, chẳng hạn như định dạng có điều kiện hoặc tạo biểu đồ, để nâng cao hơn nữa kỹ năng tự động hóa Excel của bạn.
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để giải quyết lỗi khi sao chép cột?**
-   - Đảm bảo chỉ mục nguồn và đích là chính xác và nằm trong giới hạn dữ liệu có sẵn.
-2. **Tôi có thể sao chép các cột trên nhiều trang tính khác nhau bằng Aspose.Cells không?**
-   - Có, bằng cách truy cập vào bảng tính khác `Cells` bộ sưu tập tương tự như cách chúng ta truy cập vào trang tính "Cột".
-3. **Tôi phải làm gì nếu các cột đã sao chép của tôi chứa công thức cần cập nhật?**
-   - Tính toán lại hoặc làm mới các ô phụ thuộc sau khi sao chép bằng các phương pháp sổ làm việc như `calculateFormula()`.
-4. **Có giới hạn số cột tôi có thể sao chép không?**
-   - Nhìn chung, không có giới hạn cứng nào ngoại trừ các hạn chế về bộ nhớ và giới hạn cột của Excel (ví dụ: 16.384 trong các phiên bản hiện đại).
-5. **Làm thế nào để tích hợp chức năng này vào ứng dụng Java hiện có?**
-   - Nhập các lớp Aspose.Cells, khởi tạo một `Workbook` đối tượng với đường dẫn tệp của bạn và áp dụng các phương pháp như đã trình bày.
+
+**Làm thế nào để giải quyết lỗi khi sao chép cột?**  
+Đảm bảo chỉ mục nguồn và đích là chính xác và nằm trong giới hạn dữ liệu có sẵn.
+
+**Tôi có thể sao chép các cột trên nhiều trang tính khác nhau bằng Aspose.Cells không?**  
+Có, bằng cách truy cập vào bảng tính khác `Cells` bộ sưu tập tương tự như cách chúng ta truy cập vào trang tính "Cột".
+
+**Tôi phải làm gì nếu các cột đã sao chép của tôi chứa công thức cần cập nhật?**  
+Tính toán lại hoặc làm mới các ô phụ thuộc sau khi sao chép bằng các phương pháp sổ làm việc như `calculateFormula()`.
+
+**Có giới hạn số cột tôi có thể sao chép không?**  
+Nhìn chung, không có giới hạn cứng nào ngoại trừ các hạn chế về bộ nhớ và giới hạn cột của Excel (ví dụ: 16.384 trong các phiên bản hiện đại).
+
+**Làm thế nào để tích hợp chức năng này vào ứng dụng Java hiện có?**  
+Nhập các lớp Aspose.Cells, khởi tạo một `Workbook` đối tượng với đường dẫn tệp của bạn và áp dụng các phương pháp như đã trình bày.
+
 ## Tài nguyên
 - [Tài liệu Aspose.Cells cho Java](https://reference.aspose.com/cells/java/)
 - [Tải xuống bản phát hành mới nhất](https://releases.aspose.com/cells/java/)

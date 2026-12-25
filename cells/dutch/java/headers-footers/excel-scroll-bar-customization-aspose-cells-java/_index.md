@@ -143,16 +143,21 @@ Met Aspose.Cells voor Java kunt u eenvoudig de instellingen van de schuifbalk in
 - Doe mee met de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9) voor hulp en updates van de gemeenschap
 
 ## FAQ-sectie
-1. **Hoe stel ik Aspose.Cells in mijn Java-project in?**
-   - Gebruik Maven- of Gradle-afhankelijkheden om Aspose.Cells toe te voegen, zodat uw `pom.xml` of `build.gradle` wordt dienovereenkomstig bijgewerkt.
-2. **Kan ik deze functie gebruiken met andere versies van Excel-bestanden (bijv. .xlsx)?**
-   - Ja, Aspose.Cells ondersteunt meerdere bestandsformaten, waaronder `.xls` En `.xlsx`.
-3. **Wat moet ik doen als de schuifbalken niet worden verborgen zoals verwacht?**
-   - Controleer het pad van uw werkmap, zorg ervoor dat de afhankelijkheden correct zijn geconfigureerd en raadpleeg de Aspose-documentatie voor probleemoplossing.
-4. **Zijn er kosten verbonden aan het gebruik van Aspose.Cells?**
-   - Er is een gratis proefversie beschikbaar. U kunt ook een tijdelijke licentie aanschaffen of volledige toegang kopen, afhankelijk van uw behoeften.
-5. **Hoe integreer ik deze instellingen in mijn bestaande Java-applicatie?**
-   - Neem de meegeleverde voorbeeldcode over en pas indien nodig de bestandspaden en instellingen aan voor een naadloze integratie.
+
+**Hoe stel ik Aspose.Cells in mijn Java-project in?**  
+Gebruik Maven- of Gradle-afhankelijkheden om Aspose.Cells toe te voegen, zodat uw `pom.xml` of `build.gradle` wordt dienovereenkomstig bijgewerkt.
+
+**Kan ik deze functie gebruiken met andere versies van Excel-bestanden (bijv. .xlsx)?**  
+Ja, Aspose.Cells ondersteunt meerdere bestandsformaten, waaronder `.xls` En `.xlsx`.
+
+**Wat moet ik doen als de schuifbalken niet worden verborgen zoals verwacht?**  
+Controleer het pad van uw werkmap, zorg ervoor dat de afhankelijkheden correct zijn geconfigureerd en raadpleeg de Aspose-documentatie voor probleemoplossing.
+
+**Zijn er kosten verbonden aan het gebruik van Aspose.Cells?**  
+Er is een gratis proefversie beschikbaar. U kunt ook een tijdelijke licentie aanschaffen of volledige toegang kopen, afhankelijk van uw behoeften.
+
+**Hoe integreer ik deze instellingen in mijn bestaande Java-applicatie?**  
+Neem de meegeleverde voorbeeldcode over en pas indien nodig de bestandspaden en instellingen aan voor een naadloze integratie.
 
 ## Bronnen
 - [Aspose.Cells-documentatie](https://reference.aspose.com/cells/java/)

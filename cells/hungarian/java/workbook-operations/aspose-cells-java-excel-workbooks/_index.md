@@ -199,11 +199,11 @@ Most már elsajátítottad az Excel-munkafüzetek létrehozását és kezelésé
 
 ## GYIK szekció
 
-1. **Hogyan telepíthetem az Aspose.Cells for Java-t a projektembe?**
-   - Add hozzá függőségként Maven vagy Gradle használatával, ahogy az ebben az oktatóanyagban látható.
+**Hogyan telepíthetem az Aspose.Cells for Java-t a projektembe?**  
+Add hozzá függőségként Maven vagy Gradle használatával, ahogy az ebben az oktatóanyagban látható.
 
-2. **Másolhatom a cellaformátumokat a sormagasságokkal együtt?**
-   - Igen, használom `PasteType.FORMATS` hogy a formázási attribútumok másolás közben is megmaradjanak.
+**Másolhatom a cellaformátumokat a sormagasságokkal együtt?**  
+Igen, használom `PasteType.FORMATS` hogy a formázási attribútumok másolás közben is megmaradjanak.
 
-3. **Az XLSX-en kívül más Excel fájlformátumok is támogatottak?**
-   - Abszolút! Az Aspose.Cells számos formátumot támogat, beleértve az XLS-t és a CSV-t is.
+**Az XLSX-en kívül más Excel fájlformátumok is támogatottak?**  
+Abszolút! Az Aspose.Cells számos formátumot támogat, beleértve az XLS-t és a CSV-t is.

@@ -166,16 +166,20 @@ Aspose.Cells'de satır ve sütun gruplandırmasında ustalaşarak Excel veri yö
 
 ## SSS Bölümü
 
-1. **FileStream kullanırken istisnaları nasıl ele alırım?**
-   - İstisnaları zarif bir şekilde yönetmek için dosya işlemleri etrafında try-catch bloklarını kullanın.
-2. **Tek bir işlemde satır ve sütunları gruplayabilir miyim?**
-   - Evet, ancak okunabilirlik açısından bu işlemleri ayrı ayrı gerçekleştirmek genellikle daha anlaşılırdır.
-3. **Ya dosyam hızlı bir şekilde açılamayacak kadar büyükse?**
-   - Büyük dosyaları daha verimli bir şekilde işlemek için Aspose.Cells'in akışlı yükleme seçeneklerini kullanmayı düşünün.
-4. **Gizli satırları/sütunları nasıl geri yüklerim?** 
-   - Kullanmak `wveyaksheet.Cells.UngroupRows` or `worksheet.Cells.UngroupColumns`.
-5. **Ticari kullanım için lisanslama şartları nelerdir?**
-   - Ticari uygulamalar için satın alınmış bir lisans gerekir; bkz. [Aspose Satın Alma](https://purchase.aspose.com/buy).
+**FileStream kullanırken istisnaları nasıl ele alırım?**  
+İstisnaları zarif bir şekilde yönetmek için dosya işlemleri etrafında try-catch bloklarını kullanın.
+
+**Tek bir işlemde satır ve sütunları gruplayabilir miyim?**  
+Evet, ancak okunabilirlik açısından bu işlemleri ayrı ayrı gerçekleştirmek genellikle daha anlaşılırdır.
+
+**Ya dosyam hızlı bir şekilde açılamayacak kadar büyükse?**  
+Büyük dosyaları daha verimli bir şekilde işlemek için Aspose.Cells'in akışlı yükleme seçeneklerini kullanmayı düşünün.
+
+**Gizli satırları/sütunları nasıl geri yüklerim?**  
+Kullanmak `wveyaksheet.Cells.UngroupRows` or `worksheet.Cells.UngroupColumns`.
+
+**Ticari kullanım için lisanslama şartları nelerdir?**  
+Ticari uygulamalar için satın alınmış bir lisans gerekir; bkz. [Aspose Satın Alma](https://purchase.aspose.com/buy).
 
 ## Kaynaklar
 

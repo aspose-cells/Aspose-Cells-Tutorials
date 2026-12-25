@@ -188,20 +188,20 @@ Bunu kendiniz denemeye hazır mısınız? Bu çözümü bugün projelerinizde uy
 
 ## SSS Bölümü
 
-1. **Lisans olmadan Aspose.Cells'i kullanabilir miyim?**
-   - Evet, ancak sınırlamalarla. Ücretsiz deneme veya geçici lisans, değerlendirme amaçları için tam erişime izin verir.
+**Lisans olmadan Aspose.Cells'i kullanabilir miyim?**  
+Evet, ancak sınırlamalarla. Ücretsiz deneme veya geçici lisans, değerlendirme amaçları için tam erişime izin verir.
 
-2. **Büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**
-   - Sayfaları tek tek işleyin ve Java'da bellek yönetim tekniklerini optimize ederek sorunsuz bir çalışma sağlayın.
+**Büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**  
+Sayfaları tek tek işleyin ve Java'da bellek yönetim tekniklerini optimize ederek sorunsuz bir çalışma sağlayın.
 
-3. **Aspose.Cells hangi görüntü formatlarını destekliyor?**
-   - PNG'nin yanı sıra JPEG, BMP, GIF, TIFF ve daha fazlasını kullanabilirsiniz.
+**Aspose.Cells hangi görüntü formatlarını destekliyor?**  
+PNG'nin yanı sıra JPEG, BMP, GIF, TIFF ve daha fazlasını kullanabilirsiniz.
 
-4. **Bir sayfanın sadece belirli kısımlarını oluşturmak mümkün müdür?**
-   - Evet, yapılandırın `ImageOrPrintOptions` gerektiğinde belirli hücre aralıklarını hedeflemek için.
+**Bir sayfanın sadece belirli kısımlarını oluşturmak mümkün müdür?**  
+Evet, yapılandırın `ImageOrPrintOptions` gerektiğinde belirli hücre aralıklarını hedeflemek için.
 
-5. **Oluşturduğum görseller net değilse ne yapmalıyım?**
-   - Çözünürlük ayarlarını artırın veya Java ortamınızla uyumluluk sorunları olup olmadığını kontrol edin.
+**Oluşturduğum görseller net değilse ne yapmalıyım?**  
+Çözünürlük ayarlarını artırın veya Java ortamınızla uyumluluk sorunları olup olmadığını kontrol edin.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/cells/java/)

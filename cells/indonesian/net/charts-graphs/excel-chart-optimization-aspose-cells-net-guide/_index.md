@@ -136,16 +136,21 @@ Melalui panduan ini, Anda telah memperoleh wawasan berharga tentang mengoptimalk
 Langkah selanjutnya termasuk mengeksplorasi fungsionalitas Aspose.Cells yang lebih canggih atau mengintegrasikan solusi ini dengan sistem bisnis lain untuk kemampuan visualisasi data yang lebih baik.
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells .NET?**
-   - Pustaka canggih untuk mengelola dan memanipulasi berkas Excel dalam aplikasi .NET, menawarkan fitur-fitur ekstensif melampaui operasi Excel dasar.
-2. **Bisakah saya mengubah ukuran grafik secara dinamis berdasarkan ukuran konten?**
-   - Ya, Anda dapat mengonfigurasi elemen bagan seperti label data agar sesuai dengan konten secara dinamis menggunakan `IsResizeShapeToFitText` ingatlan.
-3. **Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells segítségével?**
-   - Pertimbangkan pemrosesan data dalam potongan-potongan dan manfaatkan struktur data yang efisien untuk mengelola penggunaan memori secara efektif.
-4. **Apakah ada batasan saat menyimpan buku kerja dengan bagan yang dioptimalkan?**
-   - Pastikan direktori keluaran Anda memiliki izin menulis yang diperlukan; jika tidak, Anda mungkin mengalami masalah akses file.
-5. **Pilihan dukungan apa yang tersedia jika saya menghadapi tantangan?**
-   - Aspose menyediakan dokumentasi yang komprehensif dan forum komunitas yang mendukung untuk pemecahan masalah ([Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)).
+
+**Mi az Aspose.Cells .NET?**  
+Pustaka canggih untuk mengelola dan memanipulasi berkas Excel dalam aplikasi .NET, menawarkan fitur-fitur ekstensif melampaui operasi Excel dasar.
+
+**Bisakah saya mengubah ukuran grafik secara dinamis berdasarkan ukuran konten?**  
+Ya, Anda dapat mengonfigurasi elemen bagan seperti label data agar sesuai dengan konten secara dinamis menggunakan `IsResizeShapeToFitText` ingatlan.
+
+**Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells segítségével?**  
+Pertimbangkan pemrosesan data dalam potongan-potongan dan manfaatkan struktur data yang efisien untuk mengelola penggunaan memori secara efektif.
+
+**Apakah ada batasan saat menyimpan buku kerja dengan bagan yang dioptimalkan?**  
+Pastikan direktori keluaran Anda memiliki izin menulis yang diperlukan; jika tidak, Anda mungkin mengalami masalah akses file.
+
+**Pilihan dukungan apa yang tersedia jika saya menghadapi tantangan?**  
+Aspose menyediakan dokumentasi yang komprehensif dan forum komunitas yang mendukung untuk pemecahan masalah ([Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)).
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/net/)

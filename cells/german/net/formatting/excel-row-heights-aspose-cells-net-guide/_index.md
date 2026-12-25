@@ -146,16 +146,20 @@ Sie haben nun erfahren, wie Sie mit Aspose.Cells .NET Zeilenhöhen in einem gesa
 
 ## FAQ-Bereich
 
-1. **Kann ich mit Aspose.Cells unterschiedliche Höhen für bestimmte Zeilen festlegen?**
-   - Ja, verwenden Sie die `SetRowHeight()` Methode zur Anpassung einzelner Zeilen.
-2. **Fallen Kosten für die Verwendung von Aspose.Cells für .NET in einer kommerziellen Anwendung an?**
-   - Für die kommerzielle Nutzung über den Testzeitraum hinaus ist eine Lizenz erforderlich.
-3. **Welche Dateiformate unterstützt Aspose.Cells?**
-   - Es unterstützt verschiedene Excel-Formate, einschließlich XLS und XLSX.
-4. **Wie kann ich Fehler mit Aspose.Cells beheben?**
-   - Informieren Sie sich in der offiziellen Dokumentation und in den Foren über häufige Probleme und deren Lösungen.
-5. **Kann Aspose.Cells offline arbeiten?**
-   - Ja, nach der Installation benötigen Sie keine Internetverbindung, um die Funktionen zu nutzen.
+**Kann ich mit Aspose.Cells unterschiedliche Höhen für bestimmte Zeilen festlegen?**  
+Ja, verwenden Sie die `SetRowHeight()` Methode zur Anpassung einzelner Zeilen.
+
+**Fallen Kosten für die Verwendung von Aspose.Cells für .NET in einer kommerziellen Anwendung an?**  
+Für die kommerzielle Nutzung über den Testzeitraum hinaus ist eine Lizenz erforderlich.
+
+**Welche Dateiformate unterstützt Aspose.Cells?**  
+Es unterstützt verschiedene Excel-Formate, einschließlich XLS und XLSX.
+
+**Wie kann ich Fehler mit Aspose.Cells beheben?**  
+Informieren Sie sich in der offiziellen Dokumentation und in den Foren über häufige Probleme und deren Lösungen.
+
+**Kann Aspose.Cells offline arbeiten?**  
+Ja, nach der Installation benötigen Sie keine Internetverbindung, um die Funktionen zu nutzen.
 
 ## Ressourcen
 - [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/)

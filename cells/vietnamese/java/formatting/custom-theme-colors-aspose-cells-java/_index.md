@@ -110,16 +110,22 @@ Khi làm việc với Aspose.Cells trong Java, hãy cân nhắc những điều 
 Trong hướng dẫn này, bạn đã học cách triển khai màu chủ đề tùy chỉnh trong Aspose.Cells bằng Java. Bằng cách làm theo các bước này, bạn có thể tạo các báo cáo Excel hấp dẫn về mặt hình ảnh, phù hợp với nhu cầu của mình. Để khám phá thêm, hãy cân nhắc thử nghiệm các kết hợp màu khác nhau hoặc tích hợp Aspose.Cells vào các quy trình xử lý dữ liệu lớn hơn.
 **Các bước tiếp theo:** Khám phá [Tài liệu Aspose](https://reference.aspose.com/cells/java/) để biết thêm các tính năng và chức năng nâng cao của Aspose.Cells.
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để thiết lập Aspose.Cells cho một dự án mới?**
-   - Sử dụng Maven hoặc Gradle để bao gồm sự phụ thuộc, sau đó khởi tạo `Workbook` đối tượng như được hiển thị trong hướng dẫn này.
-2. **Tôi có thể sử dụng chủ đề tùy chỉnh trên nhiều sổ làm việc không?**
-   - Có, sau khi xác định, bạn có thể áp dụng mảng chủ đề tùy chỉnh cho bất kỳ phiên bản sổ làm việc nào.
-3. **Tôi phải làm gì nếu màu sắc của tôi không hiển thị đúng?**
-   - Đảm bảo rằng các chỉ định màu khớp với vị trí thành phần chủ đề theo quy định trong tài liệu Aspose.Cells.
-4. **Có giới hạn số lượng chủ đề tùy chỉnh mà tôi có thể xác định không?**
-   - Mặc dù bạn có thể tạo nhiều chủ đề, nhưng việc quản lý chúng hiệu quả trong ứng dụng là rất quan trọng để đảm bảo hiệu suất.
-5. **Tôi có thể tìm thêm tài nguyên hoặc hỗ trợ ở đâu nếu cần?**
-   - Thăm nom [Hỗ trợ Aspose](https://forum.aspose.com/c/cells/9) để được hỗ trợ và cung cấp thêm tài nguyên như tài liệu và diễn đàn cộng đồng.
+
+**Làm thế nào để thiết lập Aspose.Cells cho một dự án mới?**  
+Sử dụng Maven hoặc Gradle để bao gồm sự phụ thuộc, sau đó khởi tạo `Workbook` đối tượng như được hiển thị trong hướng dẫn này.
+
+**Tôi có thể sử dụng chủ đề tùy chỉnh trên nhiều sổ làm việc không?**  
+Có, sau khi xác định, bạn có thể áp dụng mảng chủ đề tùy chỉnh cho bất kỳ phiên bản sổ làm việc nào.
+
+**Tôi phải làm gì nếu màu sắc của tôi không hiển thị đúng?**  
+Đảm bảo rằng các chỉ định màu khớp với vị trí thành phần chủ đề theo quy định trong tài liệu Aspose.Cells.
+
+**Có giới hạn số lượng chủ đề tùy chỉnh mà tôi có thể xác định không?**  
+Mặc dù bạn có thể tạo nhiều chủ đề, nhưng việc quản lý chúng hiệu quả trong ứng dụng là rất quan trọng để đảm bảo hiệu suất.
+
+**Tôi có thể tìm thêm tài nguyên hoặc hỗ trợ ở đâu nếu cần?**  
+Thăm nom [Hỗ trợ Aspose](https://forum.aspose.com/c/cells/9) để được hỗ trợ và cung cấp thêm tài nguyên như tài liệu và diễn đàn cộng đồng.
+
 ## Tài nguyên
 - Tài liệu: [Tài liệu tham khảo Java Aspose.Cells](https://reference.aspose.com/cells/java/)
 - Tải xuống Aspose.Cells: [Trang phát hành](https://releases.aspose.com/cells/java/)

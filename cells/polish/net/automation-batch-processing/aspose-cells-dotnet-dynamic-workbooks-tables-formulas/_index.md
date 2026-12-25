@@ -171,7 +171,9 @@ Ten samouczek zawiera kompleksowy przewodnik po tworzeniu dynamicznych skoroszyt
 **Wezwanie do działania:** Wypróbuj te rozwiązania w swoim kolejnym projekcie i przekonaj się, jak łatwo jest programowo zarządzać plikami Excela!
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.Cells dla .NET?**
-   - Potężna biblioteka umożliwiająca programistom pracę z arkuszami kalkulacyjnymi Excel w środowisku .NET, oferująca funkcje takie jak tworzenie skoroszytów, manipulowanie danymi i obliczanie formuł.
-2. **Jak zainstalować Aspose.Cells dla .NET?**
-   - Użyj poleceń .NET CLI lub konsoli Menedżera pakietów podanych powyżej.
+
+**Czym jest Aspose.Cells dla .NET?**  
+Potężna biblioteka umożliwiająca programistom pracę z arkuszami kalkulacyjnymi Excel w środowisku .NET, oferująca funkcje takie jak tworzenie skoroszytów, manipulowanie danymi i obliczanie formuł.
+
+**Jak zainstalować Aspose.Cells dla .NET?**  
+Użyj poleceń .NET CLI lub konsoli Menedżera pakietów podanych powyżej.

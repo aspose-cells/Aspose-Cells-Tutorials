@@ -131,16 +131,21 @@ In diesem Tutorial haben Sie gelernt, wie Sie Excel-Designs mit Aspose.Cells fü
 
 ## FAQ-Bereich
 ### Häufig gestellte Fragen
-1. **Wie viele Farben kann ich in einem benutzerdefinierten Design maximal verwenden?**
-   - Ein Design kann bis zu 12 bestimmte Farben verwenden, wie in der Designstruktur von Excel definiert.
-2. **Kann ich Designs auf mehrere Arbeitsblätter innerhalb einer Excel-Datei anwenden?**
-   - Ja, Sie können Designs für alle Blätter in der Arbeitsmappe definieren und anwenden.
-3. **Wie aktualisiere ich ein vorhandenes Design mit neuen Farben?**
-   - Definieren Sie Ihr Farbspektrum neu und rufen Sie `CustomTheme` erneut in Ihrer Arbeitsmappe.
-4. **Gibt es Einschränkungen bei der Verwendung von Aspose.Cells für .NET?**
-   - Obwohl leistungsstark, kann die Leistung je nach Systemressourcen und Dateikomplexität variieren.
-5. **Wo erhalte ich Unterstützung, wenn Probleme auftreten?**
-   - Besuchen Sie die [Aspose Support Forum](https://forum.aspose.com/c/cells/9) um Hilfe.
+
+**Wie viele Farben kann ich in einem benutzerdefinierten Design maximal verwenden?**  
+Ein Design kann bis zu 12 bestimmte Farben verwenden, wie in der Designstruktur von Excel definiert.
+
+**Kann ich Designs auf mehrere Arbeitsblätter innerhalb einer Excel-Datei anwenden?**  
+Ja, Sie können Designs für alle Blätter in der Arbeitsmappe definieren und anwenden.
+
+**Wie aktualisiere ich ein vorhandenes Design mit neuen Farben?**  
+Definieren Sie Ihr Farbspektrum neu und rufen Sie `CustomTheme` erneut in Ihrer Arbeitsmappe.
+
+**Gibt es Einschränkungen bei der Verwendung von Aspose.Cells für .NET?**  
+Obwohl leistungsstark, kann die Leistung je nach Systemressourcen und Dateikomplexität variieren.
+
+**Wo erhalte ich Unterstützung, wenn Probleme auftreten?**  
+Besuchen Sie die [Aspose Support Forum](https://forum.aspose.com/c/cells/9) um Hilfe.
 
 ## Ressourcen
 - **Dokumentation:** Entdecken Sie detaillierte Anleitungen unter [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/)

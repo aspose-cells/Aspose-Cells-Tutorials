@@ -162,20 +162,20 @@ Neste tutorial, você aprendeu a proteger suas planilhas do Excel usando o Aspos
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.Cells?**
-   - Uma biblioteca poderosa para gerenciar arquivos do Excel em ambientes .NET, oferecendo uma ampla gama de funcionalidades, incluindo proteção de planilhas.
+**O que é Aspose.Cells?**  
+Uma biblioteca poderosa para gerenciar arquivos do Excel em ambientes .NET, oferecendo uma ampla gama de funcionalidades, incluindo proteção de planilhas.
 
-2. **Como lidar com erros ao aplicar proteção por senha?**
-   - Certifique-se de ter os caminhos de arquivo corretos e que sua licença (se necessária) esteja configurada corretamente.
+**Como lidar com erros ao aplicar proteção por senha?**  
+Certifique-se de ter os caminhos de arquivo corretos e que sua licença (se necessária) esteja configurada corretamente.
 
-3. **Posso proteger apenas partes específicas de uma planilha?**
-   - Sim, o Aspose.Cells permite controle granular sobre quais elementos são protegidos em uma planilha.
+**Posso proteger apenas partes específicas de uma planilha?**  
+Sim, o Aspose.Cells permite controle granular sobre quais elementos são protegidos em uma planilha.
 
-4. **É possível remover a proteção de uma planilha?**
-   - Com certeza. Use o `Unprotect` método com a senha correta.
+**É possível remover a proteção de uma planilha?**  
+Com certeza. Use o `Unprotect` método com a senha correta.
 
-5. **Quais formatos de arquivo o Aspose.Cells suporta para proteger planilhas?**
-   - Ele suporta vários formatos do Excel, incluindo XLS, XLSX e mais.
+**Quais formatos de arquivo o Aspose.Cells suporta para proteger planilhas?**  
+Ele suporta vários formatos do Excel, incluindo XLS, XLSX e mais.
 
 ## Recursos
 

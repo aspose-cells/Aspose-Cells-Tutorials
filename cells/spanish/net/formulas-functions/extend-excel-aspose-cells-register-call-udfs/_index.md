@@ -121,16 +121,21 @@ Para optimizar el rendimiento:
 Ahora puede ampliar las capacidades de Excel con Aspose.Cells para registrar y llamar UDF desde complementos. Explore funciones más avanzadas, como el formato condicional o la importación/exportación de datos, con Aspose.Cells para obtener más mejoras.
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo manejo los errores en mi UDF?**
-   - Implemente el manejo de errores dentro de la función misma para administrar las excepciones con elegancia.
-2. **¿Puedo utilizar estas UDF en diferentes versiones de Excel?**
-   - Sí, siempre que sean compatibles con la versión de Excel de destino.
-3. **¿Cuál es la mejor manera de depurar UDF en Aspose.Cells?**
-   - Utilice celdas de registro o de salida dentro de su libro de trabajo para obtener resultados intermedios durante las pruebas.
-4. **¿Puedo registrar varios complementos a la vez?**
-   - Sí, llama `RegisterAddInFunction` varias veces con diferentes rutas y nombres.
-5. **¿Cómo puedo garantizar que mis UDF sean seguras?**
-   - Siga las mejores prácticas para codificar la seguridad dentro de sus funciones para evitar vulnerabilidades.
+
+**¿Cómo manejo los errores en mi UDF?**  
+Implemente el manejo de errores dentro de la función misma para administrar las excepciones con elegancia.
+
+**¿Puedo utilizar estas UDF en diferentes versiones de Excel?**  
+Sí, siempre que sean compatibles con la versión de Excel de destino.
+
+**¿Cuál es la mejor manera de depurar UDF en Aspose.Cells?**  
+Utilice celdas de registro o de salida dentro de su libro de trabajo para obtener resultados intermedios durante las pruebas.
+
+**¿Puedo registrar varios complementos a la vez?**  
+Sí, llama `RegisterAddInFunction` varias veces con diferentes rutas y nombres.
+
+**¿Cómo puedo garantizar que mis UDF sean seguras?**  
+Siga las mejores prácticas para codificar la seguridad dentro de sus funciones para evitar vulnerabilidades.
 
 ## Recursos
 - [Documentación de Aspose.Cells](https://reference.aspose.com/cells/net/)

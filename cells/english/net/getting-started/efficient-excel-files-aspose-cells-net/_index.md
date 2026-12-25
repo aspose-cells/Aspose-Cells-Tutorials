@@ -147,20 +147,20 @@ Ready to take your Excel file generation to the next level? Try it out today!
 
 ## FAQ Section
 
-1. **Can I use Aspose.Cells for free?**  
-   You can try a free trial, but full features require a license.
+**Can I use Aspose.Cells for free?**  
+You can try a free trial, but full features require a license.
 
-2. **How do I handle large data sets efficiently?**  
-   Optimize by managing memory usage and leveraging parallel processing where possible.
+**How do I handle large data sets efficiently?**  
+Optimize by managing memory usage and leveraging parallel processing where possible.
 
-3. **Is it compatible with all .NET versions?**  
-   Yes, Aspose.Cells supports both .NET Framework and .NET Core.
+**Is it compatible with all .NET versions?**  
+Yes, Aspose.Cells supports both .NET Framework and .NET Core.
 
-4. **Can I generate charts in Excel files using Aspose.Cells?**  
-   Absolutely! Aspose.Cells provides robust support for adding various chart types.
+**Can I generate charts in Excel files using Aspose.Cells?**  
+Absolutely! Aspose.Cells provides robust support for adding various chart types.
 
-5. **What if my file paths are incorrect during saving?**  
-   Double-check the source and output directories in your code to ensure they're set correctly.
+**What if my file paths are incorrect during saving?**  
+Double-check the source and output directories in your code to ensure they're set correctly.
 
 ## Resources
 - [Aspose.Cells Documentation](https://reference.aspose.com/cells/net/)

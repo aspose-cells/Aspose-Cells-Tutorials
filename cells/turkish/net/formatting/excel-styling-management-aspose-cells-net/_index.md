@@ -139,20 +139,20 @@ Aspose.Cells'in daha gelişmiş özelliklerini keşfetmek için derinlemesine in
 
 ## SSS Bölümü
 
-1. **Aspose.Cells for .NET nedir?**
-   - .NET'te Excel dosya düzenleme için güçlü bir kütüphane olup, Excel dosyalarını program aracılığıyla oluşturmanıza ve değiştirmenize olanak tanır.
+**Aspose.Cells for .NET nedir?**  
+.NET'te Excel dosya düzenleme için güçlü bir kütüphane olup, Excel dosyalarını program aracılığıyla oluşturmanıza ve değiştirmenize olanak tanır.
 
-2. **NuGet kullanarak Aspose.Cells'i nasıl kurarım?**
-   - Kullanmak `dotnet add package Aspose.Cells` veya `PM> NuGet\Install-Package Aspose.Cells`.
+**NuGet kullanarak Aspose.Cells'i nasıl kurarım?**  
+Kullanmak `dotnet add package Aspose.Cells` veya `PM> NuGet\Install-Package Aspose.Cells`.
 
-3. **Aspose.Cells ile tek bir hücreye birden fazla stil uygulayabilir miyim?**
-   - Evet, Excel dosyalarınızı geliştirmek için çeşitli biçimlendirme seçeneklerini uygulayabilirsiniz.
+**Aspose.Cells ile tek bir hücreye birden fazla stil uygulayabilir miyim?**  
+Evet, Excel dosyalarınızı geliştirmek için çeşitli biçimlendirme seçeneklerini uygulayabilirsiniz.
 
-4. **Dizin oluşturma işlemi başarısız olursa ne yapmalıyım?**
-   - İzinleri kontrol edin ve yolun doğru olduğundan emin olun. Kodunuzda istisnaları zarif bir şekilde işleyin.
+**Dizin oluşturma işlemi başarısız olursa ne yapmalıyım?**  
+İzinleri kontrol edin ve yolun doğru olduğundan emin olun. Kodunuzda istisnaları zarif bir şekilde işleyin.
 
-5. **Aspose.Cells for .NET kullanımı hakkında daha fazla kaynağı nerede bulabilirim?**
-   - Ziyaret edin [Aspose belgeleri](https://reference.aspose.com/cells/net/) Kapsamlı kılavuzlar ve örnekler için.
+**Aspose.Cells for .NET kullanımı hakkında daha fazla kaynağı nerede bulabilirim?**  
+Ziyaret edin [Aspose belgeleri](https://reference.aspose.com/cells/net/) Kapsamlı kılavuzlar ve örnekler için.
 
 ## Kaynaklar
 - **Belgeler:** Ayrıntılı API referanslarını şu adreste keşfedin: [Aspose Belgeleri](https://reference.aspose.com/cells/net/).

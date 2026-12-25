@@ -180,20 +180,20 @@ Bây giờ bạn đã có nền tảng vững chắc, tại sao không thử tri
 
 ## Phần Câu hỏi thường gặp
 
-1. **Cái gì là một `IStreamProvider` trong Aspose.Cells?**
-   - Đây là giao diện được sử dụng để quản lý các tài nguyên bên ngoài trong quá trình chuyển đổi tài liệu.
+**Cái gì là một `IStreamProvider` trong Aspose.Cells?**  
+Đây là giao diện được sử dụng để quản lý các tài nguyên bên ngoài trong quá trình chuyển đổi tài liệu.
 
-2. **Tôi có thể sử dụng phương pháp này với các tệp khác ngoài Excel không?**
-   - Trọng tâm chính ở đây là Excel, nhưng khái niệm này có thể được điều chỉnh cho các định dạng được hỗ trợ khác.
+**Tôi có thể sử dụng phương pháp này với các tệp khác ngoài Excel không?**  
+Trọng tâm chính ở đây là Excel, nhưng khái niệm này có thể được điều chỉnh cho các định dạng được hỗ trợ khác.
 
-3. **Làm thế nào để xử lý các tệp hình ảnh lớn trong luồng?**
-   - Hãy cân nhắc việc nén hình ảnh trước khi nhúng để tối ưu hóa việc sử dụng bộ nhớ.
+**Làm thế nào để xử lý các tệp hình ảnh lớn trong luồng?**  
+Hãy cân nhắc việc nén hình ảnh trước khi nhúng để tối ưu hóa việc sử dụng bộ nhớ.
 
-4. **Một số lỗi thường gặp khi triển khai là gì? `IStreamProvider`?**
-   - Các vấn đề thường gặp bao gồm thông số đường dẫn không chính xác và các ngoại lệ chưa được xử lý trong quá trình truyền phát.
+**Một số lỗi thường gặp khi triển khai là gì? `IStreamProvider`?**  
+Các vấn đề thường gặp bao gồm thông số đường dẫn không chính xác và các ngoại lệ chưa được xử lý trong quá trình truyền phát.
 
-5. **Tôi có thể tìm thêm tài nguyên về Aspose.Cells cho .NET ở đâu?**
-   - Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/cells/net/) để có hướng dẫn toàn diện và tài liệu tham khảo API.
+**Tôi có thể tìm thêm tài nguyên về Aspose.Cells cho .NET ở đâu?**  
+Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/cells/net/) để có hướng dẫn toàn diện và tài liệu tham khảo API.
 
 ## Tài nguyên
 

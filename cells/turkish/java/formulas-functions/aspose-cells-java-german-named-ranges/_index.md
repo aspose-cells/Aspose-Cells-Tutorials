@@ -135,20 +135,21 @@ Bu eğitim, Java için Aspose.Cells'i kurma, Almanca formüllerle adlandırılm�
 Becerilerinizi daha da ileriye taşımak için Aspose.Cells'in daha gelişmiş özelliklerini keşfedin ve bunların projelerinizin diğer yönlerine nasıl uygulanabileceğini düşünün.
 
 ## SSS Bölümü
-1. **Aspose.Cells ile büyük Excel dosyalarını nasıl işlerim?**
-   - İşlemi daha küçük görevlere bölün ve Java'nın bellek yönetimi yeteneklerinden yararlanın.
-  
-2. **Lisans olmadan Aspose.Cells'i üretim amaçlı kullanabilir miyim?**
-   - Ücretsiz deneme sürümünü kullanabilirsiniz ancak ticari uygulamalarda değerlendirme sınırlamalarını kaldırmak için lisans satın almak gerekir.
 
-3. **Adlandırılmış aralıkları ayarlarken yapılan yaygın hatalar nelerdir?**
-   - Formül sözdiziminin amaçlanan yerel ayarla eşleştiğinden emin olun ve aralık adlarının mevcut adlarla çakışmadığını doğrulayın.
+**Aspose.Cells ile büyük Excel dosyalarını nasıl işlerim?**  
+İşlemi daha küçük görevlere bölün ve Java'nın bellek yönetimi yeteneklerinden yararlanın.
 
-4. **Aspose.Cells farklı Excel dosya biçimlerini nasıl işler?**
-   - XLSX, XLSM, CSV ve daha fazlası dahil olmak üzere çok çeşitli formatları destekleyerek esnek veri işleme olanağı sağlar.
+**Lisans olmadan Aspose.Cells'i üretim amaçlı kullanabilir miyim?**  
+Ücretsiz deneme sürümünü kullanabilirsiniz ancak ticari uygulamalarda değerlendirme sınırlamalarını kaldırmak için lisans satın almak gerekir.
 
-5. **Uygulamayı açmadan Excel görevlerini otomatikleştirmek mümkün müdür?**
-   - Evet, Aspose.Cells tüm işlemleri arka planda gerçekleştirebilir ve bu sayede sunucunuzda veya istemci makinenizde Microsoft Excel'e ihtiyaç duymazsınız.
+**Adlandırılmış aralıkları ayarlarken yapılan yaygın hatalar nelerdir?**  
+Formül sözdiziminin amaçlanan yerel ayarla eşleştiğinden emin olun ve aralık adlarının mevcut adlarla çakışmadığını doğrulayın.
+
+**Aspose.Cells farklı Excel dosya biçimlerini nasıl işler?**  
+XLSX, XLSM, CSV ve daha fazlası dahil olmak üzere çok çeşitli formatları destekleyerek esnek veri işleme olanağı sağlar.
+
+**Uygulamayı açmadan Excel görevlerini otomatikleştirmek mümkün müdür?**  
+Evet, Aspose.Cells tüm işlemleri arka planda gerçekleştirebilir ve bu sayede sunucunuzda veya istemci makinenizde Microsoft Excel'e ihtiyaç duymazsınız.
 
 ## Kaynaklar
 - **Belgeleme**: Ayrıntılı kılavuzları keşfedin [Aspose Belgeleri](https://reference.aspose.com/cells/java/).

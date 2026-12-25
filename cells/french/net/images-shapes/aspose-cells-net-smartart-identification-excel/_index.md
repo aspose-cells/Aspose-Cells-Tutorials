@@ -130,16 +130,20 @@ Nous vous encourageons à mettre en œuvre cette solution et à voir comment ell
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Cells .NET ?**
-   - Aspose.Cells pour .NET vous permet de gérer les fichiers Excel par programmation sans avoir besoin d'installer Microsoft Office.
-2. **Puis-je utiliser Aspose.Cells dans des projets commerciaux ?**
-   - Oui, mais l'achat d'une licence est requis après la période d'essai.
-3. **Comment gérer efficacement les fichiers Excel volumineux ?**
-   - Optimisez en chargeant uniquement les données nécessaires et en utilisant des pratiques efficaces de gestion de la mémoire.
-4. **Quels sont les problèmes courants lors de l’identification des formes SmartArt ?**
-   - Les problèmes courants incluent des chemins de fichiers incorrects ou l'accès à des indices de forme inexistants.
-5. **Où puis-je trouver plus de ressources sur Aspose.Cells pour .NET ?**
-   - Visitez le [Documentation Aspose](https://reference.aspose.com/cells/net/) et leur [forum d'assistance](https://forum.aspose.com/c/cells/9).
+**Qu'est-ce qu'Aspose.Cells .NET ?**  
+Aspose.Cells pour .NET vous permet de gérer les fichiers Excel par programmation sans avoir besoin d'installer Microsoft Office.
+
+**Puis-je utiliser Aspose.Cells dans des projets commerciaux ?**  
+Oui, mais l'achat d'une licence est requis après la période d'essai.
+
+**Comment gérer efficacement les fichiers Excel volumineux ?**  
+Optimisez en chargeant uniquement les données nécessaires et en utilisant des pratiques efficaces de gestion de la mémoire.
+
+**Quels sont les problèmes courants lors de l’identification des formes SmartArt ?**  
+Les problèmes courants incluent des chemins de fichiers incorrects ou l'accès à des indices de forme inexistants.
+
+**Où puis-je trouver plus de ressources sur Aspose.Cells pour .NET ?**  
+Visitez le [Documentation Aspose](https://reference.aspose.com/cells/net/) et leur [forum d'assistance](https://forum.aspose.com/c/cells/9).
 
 ## Ressources
 - **Documentation:** [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/)

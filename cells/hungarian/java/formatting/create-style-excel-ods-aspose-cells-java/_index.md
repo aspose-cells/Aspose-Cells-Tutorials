@@ -145,16 +145,21 @@ Ebben az oktatóanyagban megtanultad, hogyan hozhatsz létre és formázhatsz Ex
 Fedezze fel az Aspose.Cells további fejlett funkcióit, mint például a diagramkészítés, a képletszámítás és a munkafüzet-védelmi technikák. Csatlakozzon a [Aspose Fórum](https://forum.aspose.com/c/cells/9) a közösségi támogatásért és a legjobb gyakorlatokról szóló megbeszélésekért.
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells Java-hoz?**
-   - Egy olyan könyvtár, amely lehetővé teszi Excel fájlok létrehozását, kezelését és formázását Java alkalmazásokban.
-2. **Hogyan kezdjem el az Aspose.Cells használatát?**
-   - Letöltés innen: [Aspose letöltési oldal](https://releases.aspose.com/cells/java/), állítsd be a környezetedet Maven vagy Gradle használatával, és szerezz be egy ideiglenes licencet a teljes hozzáféréshez.
-3. **Az Aspose.Cells hatékonyan tudja kezelni a nagy adathalmazokat?**
-   - Igen, megfelelő JVM hangolással és memóriakezelési technikákkal.
-4. **Milyen fájlformátumokkal dolgozhatok az Aspose.Cells segítségével?**
-   - Többek között az Excel (XLS/XLSX) és az OpenDocument Spreadsheet (ODS).
-5. **Hogyan formázhatok cellákat egy ODS fájlban?**
-   - Használjon olyan módszereket, mint `OdsPageBackground` színek, betűtípusok és szegélyek programozott beállításához.
+
+**Mi az Aspose.Cells Java-hoz?**  
+Egy olyan könyvtár, amely lehetővé teszi Excel fájlok létrehozását, kezelését és formázását Java alkalmazásokban.
+
+**Hogyan kezdjem el az Aspose.Cells használatát?**  
+Letöltés innen: [Aspose letöltési oldal](https://releases.aspose.com/cells/java/), állítsd be a környezetedet Maven vagy Gradle használatával, és szerezz be egy ideiglenes licencet a teljes hozzáféréshez.
+
+**Az Aspose.Cells hatékonyan tudja kezelni a nagy adathalmazokat?**  
+Igen, megfelelő JVM hangolással és memóriakezelési technikákkal.
+
+**Milyen fájlformátumokkal dolgozhatok az Aspose.Cells segítségével?**  
+Többek között az Excel (XLS/XLSX) és az OpenDocument Spreadsheet (ODS).
+
+**Hogyan formázhatok cellákat egy ODS fájlban?**  
+Használjon olyan módszereket, mint `OdsPageBackground` színek, betűtípusok és szegélyek programozott beállításához.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells Java dokumentáció](https://reference.aspose.com/cells/java/)

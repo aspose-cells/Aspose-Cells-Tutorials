@@ -106,16 +106,21 @@ Ce didacticiel a montré comment Aspose.Cells pour .NET peut charger et enregist
 Expérimentez différentes options d'épargne proposées par `TxtSaveOptions` Pour personnaliser davantage vos résultats. Explorez la documentation d'Aspose.Cells pour découvrir des fonctionnalités plus avancées.
 
 ## Section FAQ
-1. **Quel est le principal avantage de l’utilisation d’Aspose.Cells pour .NET pour les conversions CSV ?**
-   - Simplifie les manipulations Excel complexes, y compris les options de rognage lors de la conversion.
-2. **Comment gérer de grands ensembles de données avec Aspose.Cells ?**
-   - Optimisez l'utilisation de la mémoire et supprimez les objets correctement pour maintenir les performances.
-3. **Puis-je automatiser le processus de conversion de manière programmée ?**
-   - Oui, intégrez cette fonctionnalité dans des scripts ou des applications qui peuvent être exécutés selon un calendrier.
-4. **Quels autres formats de fichiers puis-je convertir à l’aide d’Aspose.Cells ?**
-   - Au-delà du CSV, il prend en charge divers formats liés à Excel tels que XLSX, XLSM, etc.
-5. **Existe-t-il un support pour les opérations multithread avec Aspose.Cells ?**
-   - Bien que cela ne soit pas intrinsèquement thread-safe, concevez votre application pour gérer soigneusement le traitement des classeurs dans des threads séparés.
+
+**Quel est le principal avantage de l’utilisation d’Aspose.Cells pour .NET pour les conversions CSV ?**  
+Simplifie les manipulations Excel complexes, y compris les options de rognage lors de la conversion.
+
+**Comment gérer de grands ensembles de données avec Aspose.Cells ?**  
+Optimisez l'utilisation de la mémoire et supprimez les objets correctement pour maintenir les performances.
+
+**Puis-je automatiser le processus de conversion de manière programmée ?**  
+Oui, intégrez cette fonctionnalité dans des scripts ou des applications qui peuvent être exécutés selon un calendrier.
+
+**Quels autres formats de fichiers puis-je convertir à l’aide d’Aspose.Cells ?**  
+Au-delà du CSV, il prend en charge divers formats liés à Excel tels que XLSX, XLSM, etc.
+
+**Existe-t-il un support pour les opérations multithread avec Aspose.Cells ?**  
+Bien que cela ne soit pas intrinsèquement thread-safe, concevez votre application pour gérer soigneusement le traitement des classeurs dans des threads séparés.
 
 ## Ressources
 - [Documentation Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

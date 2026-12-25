@@ -155,20 +155,20 @@ Siap untuk meningkatkan keterampilan otomatisasi spreadsheet Anda ke tingkat ber
 
 ## GYIK szekció
 
-1. **Hogyan kezelhetek nagyméretű Excel fájlokat hatékonyan az Aspose.Cells segítségével?**
-   Optimalkan dengan hanya memuat lembar kerja yang diperlukan dan menggunakan struktur data yang hemat memori.
+**Hogyan kezelhetek nagyméretű Excel fájlokat hatékonyan az Aspose.Cells segítségével?**  
+Optimalkan dengan hanya memuat lembar kerja yang diperlukan dan menggunakan struktur data yang hemat memori.
 
-2. **Bisakah saya menggunakan `FormulaText` untuk sel yang berisi rumus array?**
-   Ya, `FormulaText` dapat mengekstrak teks dari rumus sel tunggal dan array.
+**Bisakah saya menggunakan `FormulaText` untuk sel yang berisi rumus array?**  
+Ya, `FormulaText` dapat mengekstrak teks dari rumus sel tunggal dan array.
 
-3. **Apa saja batasan penggunaan Aspose.Cells di Java?**
-   Meskipun hebat, waspadalah terhadap pembatasan lisensi jika menyebarkan dalam skala besar tanpa membeli lisensi penuh.
+**Apa saja batasan penggunaan Aspose.Cells di Java?**  
+Meskipun hebat, waspadalah terhadap pembatasan lisensi jika menyebarkan dalam skala besar tanpa membeli lisensi penuh.
 
-4. **Apakah mungkin untuk memodifikasi teks rumus secara terprogram?**
-   Ya, Anda dapat mengatur rumus sebagai string, yang memungkinkan pembuatan dan modifikasi yang dinamis.
+**Apakah mungkin untuk memodifikasi teks rumus secara terprogram?**  
+Ya, Anda dapat mengatur rumus sebagai string, yang memungkinkan pembuatan dan modifikasi yang dinamis.
 
-5. **Bagaimana cara memastikan kompatibilitas dengan versi Excel yang berbeda?**
-   Aspose.Cells mendukung berbagai format Excel; verifikasi dukungan versi spesifik melalui dokumentasi.
+**Bagaimana cara memastikan kompatibilitas dengan versi Excel yang berbeda?**  
+Aspose.Cells mendukung berbagai format Excel; verifikasi dukungan versi spesifik melalui dokumentasi.
 
 ## Erőforrás
 - [Dokumentasi Java Aspose.Cells](https://reference.aspose.com/cells/java/)

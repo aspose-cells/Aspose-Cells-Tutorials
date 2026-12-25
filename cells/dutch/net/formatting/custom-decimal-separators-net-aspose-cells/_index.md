@@ -123,16 +123,20 @@ Het aanpassen van decimale en groepsscheidingstekens met Aspose.Cells voor .NET 
 
 ## FAQ-sectie
 
-1. **Kan ik scheidingstekens wijzigen nadat ik een werkmap heb gemaakt?**
-   - Ja, u kunt de instellingen op elk gewenst moment wijzigen voordat u het bestand opslaat.
-2. **Welke indelingen worden ondersteund voor decimalen en groepsscheidingstekens?**
-   - De meest voorkomende tekens, zoals punten, komma's en spaties, worden ondersteund, afhankelijk van de regionale vereisten.
-3. **Hoe kan ik grote Excel-bestanden efficiënt verwerken?**
-   - Maak gebruik van de geheugenoptimalisatiefuncties van Aspose.Cells en verwerk gegevens indien nodig in delen.
-4. **Zijn er beperkingen aan het gebruik van een tijdelijke licentie voor ontwikkeling?**
-   - Met een tijdelijke licentie hebt u toegang tot alle functies, maar deze verlopen na 30 dagen. Voor voortgezet gebruik dient u de licentie te verlengen of aan te schaffen.
-5. **Kan ik deze oplossing integreren met andere .NET-toepassingen?**
-   - Absoluut, Aspose.Cells integreert naadloos met elke .NET-gebaseerde toepassing.
+**Kan ik scheidingstekens wijzigen nadat ik een werkmap heb gemaakt?**  
+Ja, u kunt de instellingen op elk gewenst moment wijzigen voordat u het bestand opslaat.
+
+**Welke indelingen worden ondersteund voor decimalen en groepsscheidingstekens?**  
+De meest voorkomende tekens, zoals punten, komma's en spaties, worden ondersteund, afhankelijk van de regionale vereisten.
+
+**Hoe kan ik grote Excel-bestanden efficiënt verwerken?**  
+Maak gebruik van de geheugenoptimalisatiefuncties van Aspose.Cells en verwerk gegevens indien nodig in delen.
+
+**Zijn er beperkingen aan het gebruik van een tijdelijke licentie voor ontwikkeling?**  
+Met een tijdelijke licentie hebt u toegang tot alle functies, maar deze verlopen na 30 dagen. Voor voortgezet gebruik dient u de licentie te verlengen of aan te schaffen.
+
+**Kan ik deze oplossing integreren met andere .NET-toepassingen?**  
+Absoluut, Aspose.Cells integreert naadloos met elke .NET-gebaseerde toepassing.
 
 ## Bronnen
 - [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/)

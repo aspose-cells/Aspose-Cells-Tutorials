@@ -152,16 +152,21 @@ Aby uzyskać optymalną wydajność podczas korzystania z Aspose.Cells:
 Ten samouczek pokazał, jak używać nazwanych zakresów z funkcjami SUMA w Aspose.Cells dla Java. Dowiedziałeś się, jak skonfigurować projekt, tworzyć skoroszyty, zarządzać arkuszami, dodawać nazwane zakresy i wydajnie zapisywać pliki. Aby uzyskać więcej informacji, rozważ zagłębienie się w inne funkcje Aspose.Cells, takie jak wykresy lub walidacja danych. Eksperymentuj z różnymi formułami i konfiguracjami, aby zobaczyć, co najlepiej odpowiada Twoim potrzebom.
 
 ## Sekcja FAQ
-1. **Jak zainstalować Aspose.Cells dla Java?**
-   - Użyj Mavena lub Gradle, jak pokazano w sekcji konfiguracji.
-2. **Czym są zakresy nazwane i dlaczego warto ich używać?**
-   - Nazwane zakresy nadają sensowne nazwy odwołaniom do komórek, zwiększając przejrzystość i zmniejszając liczbę błędów.
-3. **Czy mogę sumować wartości z więcej niż dwóch arkuszy?**
-   - Tak, zmodyfikuj `RefersTo` Właściwość obiektu Nazwa umożliwiająca dołączenie dodatkowych odwołań do arkuszy.
-4. **Co się stanie, jeżeli podczas obliczeń nie zostanie znaleziony nazwany zakres?**
-   - Aspose.Cells zgłosi błąd. Przed wykonaniem obliczeń należy sprawdzić, czy wszystkie nazwy są zdefiniowane poprawnie.
-5. **Jak efektywnie obsługiwać duże zbiory danych za pomocą Aspose.Cells?**
-   - Używaj optymalnych struktur danych i efektywnie zarządzaj pamięcią, usuwając obiekty, gdy nie są już potrzebne.
+
+**Jak zainstalować Aspose.Cells dla Java?**  
+Użyj Mavena lub Gradle, jak pokazano w sekcji konfiguracji.
+
+**Czym są zakresy nazwane i dlaczego warto ich używać?**  
+Nazwane zakresy nadają sensowne nazwy odwołaniom do komórek, zwiększając przejrzystość i zmniejszając liczbę błędów.
+
+**Czy mogę sumować wartości z więcej niż dwóch arkuszy?**  
+Tak, zmodyfikuj `RefersTo` Właściwość obiektu Nazwa umożliwiająca dołączenie dodatkowych odwołań do arkuszy.
+
+**Co się stanie, jeżeli podczas obliczeń nie zostanie znaleziony nazwany zakres?**  
+Aspose.Cells zgłosi błąd. Przed wykonaniem obliczeń należy sprawdzić, czy wszystkie nazwy są zdefiniowane poprawnie.
+
+**Jak efektywnie obsługiwać duże zbiory danych za pomocą Aspose.Cells?**  
+Używaj optymalnych struktur danych i efektywnie zarządzaj pamięcią, usuwając obiekty, gdy nie są już potrzebne.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells dla Java](https://reference.aspose.com/cells/java/)

@@ -123,16 +123,21 @@ Dalam tutorial ini, Anda telah mempelajari cara mengekstrak dan menampilkan subj
 Untuk lebih mengeksplorasi kemampuan Aspose.Cells, pertimbangkan untuk mendalami fitur yang lebih canggih seperti pemformatan sel dan manipulasi data.
 
 ## GYIK szekció
-1. **Bagaimana jika bagan saya memiliki beberapa subjudul?**
-   - Akses setiap subtitle menggunakan indeks masing-masing melalui `chart.getSubTitle().get(index).getText()`.
-2. **Bagaimana cara menangani berkas ODS dengan penyandian yang berbeda?**
-   - Aspose.Cells menangani berbagai pengodean file dengan mulus, tetapi pastikan pengaturan lingkungan Anda sesuai dengan pengodean file untuk hasil yang optimal.
-3. **Bisakah ini diintegrasikan ke aplikasi web?**
-   - Ya, integrasikan dengan menyiapkan layanan backend yang memproses file ODS menggunakan Aspose.Cells dan mengembalikan data yang diperlukan ke frontend Anda.
-4. **Apa sajakah alternatif Aspose.Cells untuk menangani berkas ODS di Java?**
-   - Apache POI adalah pustaka lain yang mendukung format ODS tetapi mungkin tidak menawarkan fitur luas yang tersedia dengan Aspose.Cells.
-5. **Bagaimana cara memecahkan masalah kesalahan umum dengan Aspose.Cells?**
-   - Ellenőrizze a [Aspose fórum](https://forum.aspose.com/c/cells/9) untuk solusi dan memastikan dependensi Anda dikonfigurasi dengan benar.
+
+**Bagaimana jika bagan saya memiliki beberapa subjudul?**  
+Akses setiap subtitle menggunakan indeks masing-masing melalui `chart.getSubTitle().get(index).getText()`.
+
+**Bagaimana cara menangani berkas ODS dengan penyandian yang berbeda?**  
+Aspose.Cells menangani berbagai pengodean file dengan mulus, tetapi pastikan pengaturan lingkungan Anda sesuai dengan pengodean file untuk hasil yang optimal.
+
+**Bisakah ini diintegrasikan ke aplikasi web?**  
+Ya, integrasikan dengan menyiapkan layanan backend yang memproses file ODS menggunakan Aspose.Cells dan mengembalikan data yang diperlukan ke frontend Anda.
+
+**Apa sajakah alternatif Aspose.Cells untuk menangani berkas ODS di Java?**  
+Apache POI adalah pustaka lain yang mendukung format ODS tetapi mungkin tidak menawarkan fitur luas yang tersedia dengan Aspose.Cells.
+
+**Bagaimana cara memecahkan masalah kesalahan umum dengan Aspose.Cells?**  
+Ellenőrizze a [Aspose fórum](https://forum.aspose.com/c/cells/9) untuk solusi dan memastikan dependensi Anda dikonfigurasi dengan benar.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/java/)

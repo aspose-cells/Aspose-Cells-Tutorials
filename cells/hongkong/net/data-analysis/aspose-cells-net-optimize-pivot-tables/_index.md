@@ -129,20 +129,20 @@ Console.WriteLine("Pivot table options set successfully.");
 
 ## 常見問題部分
 
-1. **什麼是 Aspose.Cells for .NET？**
-   - 它是一個允許開發人員以程式設計方式處理 Excel 檔案的函式庫。
+**什麼是 Aspose.Cells for .NET？**  
+它是一個允許開發人員以程式設計方式處理 Excel 檔案的函式庫。
 
-2. **如何使用 Aspose.Cells 有效處理大型資料集？**
-   - 優化資料處理並遵循記憶體管理最佳實踐。
+**如何使用 Aspose.Cells 有效處理大型資料集？**  
+優化資料處理並遵循記憶體管理最佳實踐。
 
-3. **我可以自訂資料透視表中的空字串以外的內容嗎？**
-   - 是的，探索各種屬性，例如 `DisplayNullString` 以進行進一步定制。
+**我可以自訂資料透視表中的空字串以外的內容嗎？**  
+是的，探索各種屬性，例如 `DisplayNullString` 以進行進一步定制。
 
-4. **使用 Aspose.Cells 是否需要許可證？**
-   - 可免費試用；但是，試用期結束後繼續使用需要許可證。
+**使用 Aspose.Cells 是否需要許可證？**  
+可免費試用；但是，試用期結束後繼續使用需要許可證。
 
-5. **在哪裡可以找到有關使用 Aspose.Cells for .NET 的更多資源？**
-   - 參觀他們的 [文件](https://reference.aspose.com/cells/net/) 並探索本指南提供的其他連結。
+**在哪裡可以找到有關使用 Aspose.Cells for .NET 的更多資源？**  
+參觀他們的 [文件](https://reference.aspose.com/cells/net/) 並探索本指南提供的其他連結。
 
 ## 資源
 

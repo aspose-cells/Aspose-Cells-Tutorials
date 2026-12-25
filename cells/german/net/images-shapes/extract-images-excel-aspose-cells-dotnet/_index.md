@@ -110,16 +110,21 @@ Nächste Schritte? Entdecken Sie weitere Funktionen von Aspose.Cells, z. B. die 
 **Handlungsaufforderung:** Implementieren Sie diese Lösung noch heute in Ihren Projekten!
 
 ## FAQ-Bereich
-1. **Wie extrahiere ich Bilder aus mehreren Arbeitsblättern gleichzeitig?**
-   - Durchlaufen Sie jedes Arbeitsblatt mithilfe einer Schleife und wenden Sie die Extraktionslogik auf alle gefundenen Bilder an.
-2. **Kann ich andere Bilder als JPEGs extrahieren?**
-   - Ja, ändern Sie die `ImageType` In `ImageOrPrintOptions` in Formate wie PNG oder BMP.
-3. **Was ist, wenn meine Excel-Datei keine Bilder enthält?**
-   - Stellen Sie sicher, dass das Arbeitsblatt eingebettete Bilder enthält. Andernfalls behandeln Sie Fälle, in denen keine Bilder vorhanden sind.
-4. **Wie richte ich Aspose.Cells unter Linux ein?**
-   - Befolgen Sie ähnliche Installationsschritte mit .NET Core und stellen Sie die Kompatibilität mit Ihrer Linux-Distribution sicher.
-5. **Was ist der Unterschied zwischen einer temporären Lizenz und einer gekauften Lizenz?**
-   - Eine temporäre Lizenz ermöglicht das Testen für eine begrenzte Zeit, während eine gekaufte Lizenz vollen Zugriff bietet.
+
+**Wie extrahiere ich Bilder aus mehreren Arbeitsblättern gleichzeitig?**  
+Durchlaufen Sie jedes Arbeitsblatt mithilfe einer Schleife und wenden Sie die Extraktionslogik auf alle gefundenen Bilder an.
+
+**Kann ich andere Bilder als JPEGs extrahieren?**  
+Ja, ändern Sie die `ImageType` In `ImageOrPrintOptions` in Formate wie PNG oder BMP.
+
+**Was ist, wenn meine Excel-Datei keine Bilder enthält?**  
+Stellen Sie sicher, dass das Arbeitsblatt eingebettete Bilder enthält. Andernfalls behandeln Sie Fälle, in denen keine Bilder vorhanden sind.
+
+**Wie richte ich Aspose.Cells unter Linux ein?**  
+Befolgen Sie ähnliche Installationsschritte mit .NET Core und stellen Sie die Kompatibilität mit Ihrer Linux-Distribution sicher.
+
+**Was ist der Unterschied zwischen einer temporären Lizenz und einer gekauften Lizenz?**  
+Eine temporäre Lizenz ermöglicht das Testen für eine begrenzte Zeit, während eine gekaufte Lizenz vollen Zugriff bietet.
 
 ## Ressourcen
 - [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/)

@@ -125,16 +125,21 @@ Sie haben gelernt, wie Sie mit Aspose.Cells für .NET bedingte Formatierung mit 
 - Experimentieren Sie mit verschiedenen Rahmenstilen und Farben für Ihre Projekte.
 
 ## FAQ-Bereich
-1. **Was ist Aspose.Cells?**
-   - Eine Bibliothek, die es Entwicklern ermöglicht, Excel-Dateien programmgesteuert zu erstellen, zu bearbeiten und zu formatieren.
-2. **Wie installiere ich Aspose.Cells für .NET?**
-   - Verwenden Sie die .NET-CLI oder die Paket-Manager-Konsole wie oben gezeigt.
-3. **Kann ich in einem einzigen Bereich mehrere Bedingungen anwenden?**
-   - Ja, fügen Sie mehrere bedingte Formate zu verschiedenen Bereichen innerhalb desselben Blattes hinzu.
-4. **Welche Probleme treten häufig bei der bedingten Formatierung auf?**
-   - Falsche Bereiche und falsch konfigurierte Bedingungen kommen häufig vor. Überprüfen Sie diese Einstellungen.
-5. **Wie verarbeitet Aspose.Cells große Datensätze?**
-   - Entwickelt für effizientes Speichermanagement, aber überwachen Sie die Leistung mit umfangreichen Daten.
+
+**Was ist Aspose.Cells?**  
+Eine Bibliothek, die es Entwicklern ermöglicht, Excel-Dateien programmgesteuert zu erstellen, zu bearbeiten und zu formatieren.
+
+**Wie installiere ich Aspose.Cells für .NET?**  
+Verwenden Sie die .NET-CLI oder die Paket-Manager-Konsole wie oben gezeigt.
+
+**Kann ich in einem einzigen Bereich mehrere Bedingungen anwenden?**  
+Ja, fügen Sie mehrere bedingte Formate zu verschiedenen Bereichen innerhalb desselben Blattes hinzu.
+
+**Welche Probleme treten häufig bei der bedingten Formatierung auf?**  
+Falsche Bereiche und falsch konfigurierte Bedingungen kommen häufig vor. Überprüfen Sie diese Einstellungen.
+
+**Wie verarbeitet Aspose.Cells große Datensätze?**  
+Entwickelt für effizientes Speichermanagement, aber überwachen Sie die Leistung mit umfangreichen Daten.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/)

@@ -163,20 +163,21 @@ Genom att följa den här guiden har du lärt dig hur du konfigurerar kataloger 
 Försök att implementera dessa lösningar i ditt nästa projekt och se vilken skillnad de gör!
 
 ## FAQ-sektion
-1. **Vad är Aspose.Cells för .NET?**
-   - Ett bibliotek som låter dig arbeta med Excel-filer programmatiskt, med funktioner som att skapa, manipulera och utforma arbetsböcker.
 
-2. **Hur installerar jag Aspose.Cells i mitt projekt?**
-   - Använd .NET CLI eller pakethanteraren med `dotnet add package Aspose.Cells` eller `PM> NuGet\Install-Package Aspose.Cells`.
+**Vad är Aspose.Cells för .NET?**  
+Ett bibliotek som låter dig arbeta med Excel-filer programmatiskt, med funktioner som att skapa, manipulera och utforma arbetsböcker.
 
-3. **Kan jag formatera hela rader eller kolumner?**
-   - Ja, du kan tillämpa stilar på hela rader och kolumner med hjälp av metoder som tillhandahålls av Aspose.Cells.
+**Hur installerar jag Aspose.Cells i mitt projekt?**  
+Använd .NET CLI eller pakethanteraren med `dotnet add package Aspose.Cells` eller `PM> NuGet\Install-Package Aspose.Cells`.
 
-4. **Vilka är några vanliga problem när man sparar arbetsböcker?**
-   - Se till att det finns kataloger innan du försöker spara filer och hantera undantag relaterade till filbehörigheter.
+**Kan jag formatera hela rader eller kolumner?**  
+Ja, du kan tillämpa stilar på hela rader och kolumner med hjälp av metoder som tillhandahålls av Aspose.Cells.
 
-5. **Hur optimerar jag prestandan med stora Excel-filer?**
-   - Använd minneseffektiva metoder som att strömma data istället för att läsa in hela filer i minnet.
+**Vilka är några vanliga problem när man sparar arbetsböcker?**  
+Se till att det finns kataloger innan du försöker spara filer och hantera undantag relaterade till filbehörigheter.
+
+**Hur optimerar jag prestandan med stora Excel-filer?**  
+Använd minneseffektiva metoder som att strömma data istället för att läsa in hela filer i minnet.
 
 ## Resurser
 - [Aspose.Cells .NET-dokumentation](https://reference.aspose.com/cells/net/)

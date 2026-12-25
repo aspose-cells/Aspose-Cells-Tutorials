@@ -136,16 +136,20 @@ Untuk lebih mengeksplorasi kemampuan Aspose.Cells untuk Java, pertimbangkan untu
 
 ## GYIK szekció
 
-1. **Bagaimana cara menginstal Aspose.Cells untuk Java?**
-   - Gunakan manajemen dependensi Maven/Gradle seperti yang ditunjukkan di bagian pengaturan.
-2. **Bisakah saya menghapus beberapa baris sekaligus?**
-   - Ya, dengan menentukan tingkat yang lebih tinggi `totalRows` parameternya di dalam `deleteRows()` módszer.
-3. **Apa dampak dari pengaturan `updateReference` hamisnak lenni?**
-   - Referensi sel tidak akan diperbarui; ini dapat menyebabkan rumus rusak jika tidak ditangani dengan hati-hati.
-4. **Bagaimana cara menangani pengecualian selama operasi file?**
-   - Gunakan blok try-catch untuk mengelola potensi kesalahan dalam proses pemuatan/penyimpanan berkas.
-5. **Apakah Aspose.Cells untuk Java cocok untuk file Excel berukuran besar?**
-   - Ya, dengan manajemen memori dan pertimbangan kinerja yang tepat.
+**Bagaimana cara menginstal Aspose.Cells untuk Java?**  
+Gunakan manajemen dependensi Maven/Gradle seperti yang ditunjukkan di bagian pengaturan.
+
+**Bisakah saya menghapus beberapa baris sekaligus?**  
+Ya, dengan menentukan tingkat yang lebih tinggi `totalRows` parameternya di dalam `deleteRows()` módszer.
+
+**Apa dampak dari pengaturan `updateReference` hamisnak lenni?**  
+Referensi sel tidak akan diperbarui; ini dapat menyebabkan rumus rusak jika tidak ditangani dengan hati-hati.
+
+**Bagaimana cara menangani pengecualian selama operasi file?**  
+Gunakan blok try-catch untuk mengelola potensi kesalahan dalam proses pemuatan/penyimpanan berkas.
+
+**Apakah Aspose.Cells untuk Java cocok untuk file Excel berukuran besar?**  
+Ya, dengan manajemen memori dan pertimbangan kinerja yang tepat.
 
 ## Erőforrás
 - [Dokumentasi Aspose.Cells untuk Java](https://reference.aspose.com/cells/java/)

@@ -130,16 +130,21 @@ Most már elsajátítottad a kimutatástáblák létrehozását és mentését a
 - Fedezze fel az Aspose.Cells további funkcióit, például a diagramkészítést és a formázást.
 
 ## GYIK szekció
-1. **Hogyan telepíthetem az Aspose.Cells-t Java-hoz?**
-   - A függőségek hozzáadásához használd a Mavent vagy a Gradle-t a beállítási részben látható módon.
-2. **Használhatom az Aspose.Cells ingyenes verzióját?**
-   - Igen, van egy korlátozott funkciókkal rendelkező próbaverzió.
-3. **Milyen fájlformátumokat támogat az Aspose.Cells?**
-   - Különböző formátumokat támogat, többek között az XLSX-et, a CSV-t és az ODS-t.
-4. **Lehetséges diagramokat létrehozni az Aspose.Cells-ben?**
-   - Abszolút, az Aspose.Cells kiterjedt diagramkészítési lehetőségeket kínál.
-5. **Hogyan optimalizálhatom a teljesítményt nagy adathalmazok esetén?**
-   - Optimalizálja a memóriahasználatot az objektumok életciklusainak kezelésével és hatékony adatstruktúrák használatával.
+
+**Hogyan telepíthetem az Aspose.Cells-t Java-hoz?**  
+A függőségek hozzáadásához használd a Mavent vagy a Gradle-t a beállítási részben látható módon.
+
+**Használhatom az Aspose.Cells ingyenes verzióját?**  
+Igen, van egy korlátozott funkciókkal rendelkező próbaverzió.
+
+**Milyen fájlformátumokat támogat az Aspose.Cells?**  
+Különböző formátumokat támogat, többek között az XLSX-et, a CSV-t és az ODS-t.
+
+**Lehetséges diagramokat létrehozni az Aspose.Cells-ben?**  
+Abszolút, az Aspose.Cells kiterjedt diagramkészítési lehetőségeket kínál.
+
+**Hogyan optimalizálhatom a teljesítményt nagy adathalmazok esetén?**  
+Optimalizálja a memóriahasználatot az objektumok életciklusainak kezelésével és hatékony adatstruktúrák használatával.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

@@ -147,20 +147,20 @@ Bereit, tiefer einzutauchen? Implementieren Sie diese Lösung in Ihrem nächsten
 
 ## FAQ-Bereich
 
-1. **Wofür wird Aspose.Cells für Java verwendet?**
-   - Es handelt sich um eine Bibliothek zur programmgesteuerten Bearbeitung von Excel-Dateien, ideal für die Datenverarbeitung und Automatisierung.
+**Wofür wird Aspose.Cells für Java verwendet?**  
+Es handelt sich um eine Bibliothek zur programmgesteuerten Bearbeitung von Excel-Dateien, ideal für die Datenverarbeitung und Automatisierung.
 
-2. **Wie gehe ich mit mehreren externen Verbindungen um?**
-   - Iterieren Sie durch die `getDataConnections()` Array, um jede Verbindung einzeln zu verwalten.
+**Wie gehe ich mit mehreren externen Verbindungen um?**  
+Iterieren Sie durch die `getDataConnections()` Array, um jede Verbindung einzeln zu verwalten.
 
-3. **Kann ich auf Nicht-Web-Abfrageverbindungen zugreifen?**
-   - Ja, wandeln Sie sie in ihre spezifischen Typen um, ähnlich wie `WebQueryConnection`.
+**Kann ich auf Nicht-Web-Abfrageverbindungen zugreifen?**  
+Ja, wandeln Sie sie in ihre spezifischen Typen um, ähnlich wie `WebQueryConnection`.
 
-4. **Was ist, wenn meine Arbeitsmappe keine externen Verbindungen hat?**
-   - Der Code gibt ein leeres Array zurück. Stellen Sie sicher, dass Ihre Excel-Datei richtig eingerichtet ist.
+**Was ist, wenn meine Arbeitsmappe keine externen Verbindungen hat?**  
+Der Code gibt ein leeres Array zurück. Stellen Sie sicher, dass Ihre Excel-Datei richtig eingerichtet ist.
 
-5. **Wie verwalte ich große Arbeitsmappen effizient?**
-   - Optimieren Sie die Java-Umgebung und verarbeiten Sie Daten in Blöcken, um die Leistung zu verbessern.
+**Wie verwalte ich große Arbeitsmappen effizient?**  
+Optimieren Sie die Java-Umgebung und verarbeiten Sie Daten in Blöcken, um die Leistung zu verbessern.
 
 ## Ressourcen
 

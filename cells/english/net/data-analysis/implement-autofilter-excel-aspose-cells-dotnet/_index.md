@@ -168,16 +168,20 @@ Consider exploring more advanced filtering options or integrating Aspose.Cells w
 
 ## FAQ Section
 
-1. **How do I install Aspose.Cells for .NET?**
-   - Use NuGet Package Manager or the .NET CLI as demonstrated above.
-2. **Can I filter data in multiple columns at once?**
-   - Yes, you can apply filters across different columns by specifying their respective ranges and conditions.
-3. **What if my range exceeds available worksheet rows?**
-   - Ensure your specified range is within the current worksheet's dimensions to avoid errors.
-4. **How do I obtain a free trial license for Aspose.Cells?**
-   - Visit the official website and request a temporary license for evaluation purposes.
-5. **Is it possible to undo changes if something goes wrong?**
-   - Yes, maintain backup copies of your workbooks before applying filters or other modifications.
+**How do I install Aspose.Cells for .NET?**  
+Use NuGet Package Manager or the .NET CLI as demonstrated above.
+
+**Can I filter data in multiple columns at once?**  
+Yes, you can apply filters across different columns by specifying their respective ranges and conditions.
+
+**What if my range exceeds available worksheet rows?**  
+Ensure your specified range is within the current worksheet's dimensions to avoid errors.
+
+**How do I obtain a free trial license for Aspose.Cells?**  
+Visit the official website and request a temporary license for evaluation purposes.
+
+**Is it possible to undo changes if something goes wrong?**  
+Yes, maintain backup copies of your workbooks before applying filters or other modifications.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/cells/net/)

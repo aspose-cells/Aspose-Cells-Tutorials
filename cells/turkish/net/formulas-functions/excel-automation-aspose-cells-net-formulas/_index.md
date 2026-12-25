@@ -171,20 +171,20 @@ Yeni bilginizi uygulamaya koymaya hazır mısınız? Bugün bir çözüm uygulam
 
 ## SSS Bölümü
 
-1. **Aspose.Cells for .NET nedir?**
-   - Geliştiricilerin Microsoft Office'i yüklemeye ihtiyaç duymadan C# dilinde Excel dosyaları oluşturmalarına, düzenlemelerine ve dönüştürmelerine olanak tanıyan bir kütüphane.
+**Aspose.Cells for .NET nedir?**  
+Geliştiricilerin Microsoft Office'i yüklemeye ihtiyaç duymadan C# dilinde Excel dosyaları oluşturmalarına, düzenlemelerine ve dönüştürmelerine olanak tanıyan bir kütüphane.
 
-2. **Aspose.Cells'i kullanmaya nasıl başlayabilirim?**
-   - Daha önce açıklandığı gibi NuGet paket yöneticisi veya .NET CLI aracılığıyla yükleyin. Özelliklerine aşina olmak için basit bir çalışma kitabı oluşturarak başlayın.
+**Aspose.Cells'i kullanmaya nasıl başlayabilirim?**  
+Daha önce açıklandığı gibi NuGet paket yöneticisi veya .NET CLI aracılığıyla yükleyin. Özelliklerine aşina olmak için basit bir çalışma kitabı oluşturarak başlayın.
 
-3. **Büyük veri kümeleri için Aspose.Cells'i kullanabilir miyim?**
-   - Evet, performans açısından optimize edilmiştir ve doğru kullanıldığında büyük veri kümelerini verimli bir şekilde işleyebilir.
+**Büyük veri kümeleri için Aspose.Cells'i kullanabilir miyim?**  
+Evet, performans açısından optimize edilmiştir ve doğru kullanıldığında büyük veri kümelerini verimli bir şekilde işleyebilir.
 
-4. **Sorunla karşılaşırsam destek alabileceğim bir yer var mı?**
-   - Kesinlikle! Ziyaret edin [Aspose forumu](https://forum.aspose.com/c/cells/9) Topluluk ve resmi destek için.
+**Sorunla karşılaşırsam destek alabileceğim bir yer var mı?**  
+Kesinlikle! Ziyaret edin [Aspose forumu](https://forum.aspose.com/c/cells/9) Topluluk ve resmi destek için.
 
-5. **Aspose.Cells'te formüller nasıl çalışır?**
-   - Formüller hücrelere programlı olarak atanabilir, böylece Excel dosyalarınızda dinamik hesaplamalar yapabilirsiniz.
+**Aspose.Cells'te formüller nasıl çalışır?**  
+Formüller hücrelere programlı olarak atanabilir, böylece Excel dosyalarınızda dinamik hesaplamalar yapabilirsiniz.
 
 ## Kaynaklar
 

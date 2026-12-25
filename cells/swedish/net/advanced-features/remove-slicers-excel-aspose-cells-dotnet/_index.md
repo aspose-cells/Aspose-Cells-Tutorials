@@ -138,20 +138,20 @@ Utforska andra funktioner i Aspose.Cells, som att skapa dynamiska diagram eller 
 
 ## FAQ-sektion
 
-1. **Vad är en utskärare i Excel?**
-   - En utsnittare är ett visuellt filter som gör det möjligt för användare att enkelt filtrera data i pivottabeller genom att klicka på objekt de vill inkludera eller exkludera.
+**Vad är en utskärare i Excel?**  
+En utsnittare är ett visuellt filter som gör det möjligt för användare att enkelt filtrera data i pivottabeller genom att klicka på objekt de vill inkludera eller exkludera.
 
-2. **Kan jag ta bort flera utsnitt samtidigt med Aspose.Cells för .NET?**
-   - Ja, iterera över `Slicers` insamling och användning av `Remove` metod i en loop.
+**Kan jag ta bort flera utsnitt samtidigt med Aspose.Cells för .NET?**  
+Ja, iterera över `Slicers` insamling och användning av `Remove` metod i en loop.
 
-3. **Kostar det någon licens för att använda Aspose.Cells för .NET?**
-   - En gratis provperiod är tillgänglig; överväg dock att skaffa en tillfällig eller fullständig licens för utökade funktioner.
+**Kostar det någon licens för att använda Aspose.Cells för .NET?**  
+En gratis provperiod är tillgänglig; överväg dock att skaffa en tillfällig eller fullständig licens för utökade funktioner.
 
-4. **Hur hanterar jag fel när jag tar bort utsnitt?**
-   - Se till att arbetsbokens och kalkylbladets sökvägar är korrekta och verifiera att det finns utsnitt innan du försöker ta bort dem.
+**Hur hanterar jag fel när jag tar bort utsnitt?**  
+Se till att arbetsbokens och kalkylbladets sökvägar är korrekta och verifiera att det finns utsnitt innan du försöker ta bort dem.
 
-5. **Kan Aspose.Cells användas i miljöer som inte använder .NET?**
-   - Aspose.Cells är designat för .NET-applikationer, men motsvarande bibliotek finns för andra plattformar som Java eller Python.
+**Kan Aspose.Cells användas i miljöer som inte använder .NET?**  
+Aspose.Cells är designat för .NET-applikationer, men motsvarande bibliotek finns för andra plattformar som Java eller Python.
 
 ## Resurser
 - **Dokumentation**: [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/)

@@ -163,20 +163,21 @@ In dieser Anleitung haben wir untersucht, wie Sie die Master-Dual-Sort-Funktiona
 Um die Funktionen von Aspose.Cells weiter zu erkunden, können Sie in die umfangreiche Dokumentation eintauchen oder mit zusätzlichen Funktionen experimentieren.
 
 ## FAQ-Bereich
-1. **Wie lassen sich sehr große Excel-Dateien mit Aspose.Cells für Java am besten verarbeiten?**
-   - Erwägen Sie die Verwendung von Streaming-APIs, um die Speichernutzung zu minimieren.
 
-2. **Kann ich Daten in verschiedenen Arbeitsblättern innerhalb derselben Arbeitsmappe sortieren?**
-   - Ja, geben Sie beim Aufruf des `sort` Verfahren.
+**Wie lassen sich sehr große Excel-Dateien mit Aspose.Cells für Java am besten verarbeiten?**  
+Erwägen Sie die Verwendung von Streaming-APIs, um die Speichernutzung zu minimieren.
 
-3. **Wie behebe ich Sortierfehler?**
-   - Stellen Sie sicher, dass Ihre Zellenindizes und Bereichsdefinitionen korrekt sind.
+**Kann ich Daten in verschiedenen Arbeitsblättern innerhalb derselben Arbeitsmappe sortieren?**  
+Ja, geben Sie beim Aufruf des `sort` Verfahren.
 
-4. **Ist Aspose.Cells mit anderen Java-Frameworks oder -Bibliotheken kompatibel?**
-   - Es lässt sich gut in verschiedene Java-Build-Tools wie Maven und Gradle integrieren.
+**Wie behebe ich Sortierfehler?**  
+Stellen Sie sicher, dass Ihre Zellenindizes und Bereichsdefinitionen korrekt sind.
 
-5. **Welche Lizenzierungsoptionen gibt es für Aspose.Cells?**
-   - Erwerben Sie eine temporäre Lizenz, um die Funktionen ohne Einschränkungen zu erkunden, oder erwerben Sie eine permanente Lizenz für die langfristige Nutzung.
+**Ist Aspose.Cells mit anderen Java-Frameworks oder -Bibliotheken kompatibel?**  
+Es lässt sich gut in verschiedene Java-Build-Tools wie Maven und Gradle integrieren.
+
+**Welche Lizenzierungsoptionen gibt es für Aspose.Cells?**  
+Erwerben Sie eine temporäre Lizenz, um die Funktionen ohne Einschränkungen zu erkunden, oder erwerben Sie eine permanente Lizenz für die langfristige Nutzung.
 
 ## Ressourcen
 - [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/java/)

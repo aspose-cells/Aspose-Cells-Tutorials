@@ -142,16 +142,20 @@ Gotowy, aby rozwinąć swoje umiejętności dostosowywania programu Excel? Spró
 
 ## Sekcja FAQ
 
-1. **Jaki jest główny powód wykorzystania zmiany kierunku tekstu w komentarzach?**
-   - Idealny do dokumentów wielojęzycznych i obsługi języków RTL.
-2. **Czy mogę zmienić wyrównanie tekstu bez zmiany jego kierunku?**
-   - Tak, zarówno wyrównanie pionowe, jak i poziome można konfigurować niezależnie.
-3. **Czy korzystanie z Aspose.Cells jest bezpłatne?**
-   - Dostępna jest wersja próbna. Pełny dostęp do funkcji wymaga zakupu licencji lub złożenia wniosku o licencję tymczasową.
-4. **Co zrobić, jeśli zmiany nie są zapisywane prawidłowo?**
-   - Sprawdź uprawnienia zapisu w katalogu, w którym zapisujesz plik.
-5. **Jak mogę skutecznie zintegrować Aspose.Cells z innymi systemami?**
-   - Wykorzystaj API do płynnego łączenia się z bazami danych, narzędziami CRM i platformami raportowania.
+**Jaki jest główny powód wykorzystania zmiany kierunku tekstu w komentarzach?**  
+Idealny do dokumentów wielojęzycznych i obsługi języków RTL.
+
+**Czy mogę zmienić wyrównanie tekstu bez zmiany jego kierunku?**  
+Tak, zarówno wyrównanie pionowe, jak i poziome można konfigurować niezależnie.
+
+**Czy korzystanie z Aspose.Cells jest bezpłatne?**  
+Dostępna jest wersja próbna. Pełny dostęp do funkcji wymaga zakupu licencji lub złożenia wniosku o licencję tymczasową.
+
+**Co zrobić, jeśli zmiany nie są zapisywane prawidłowo?**  
+Sprawdź uprawnienia zapisu w katalogu, w którym zapisujesz plik.
+
+**Jak mogę skutecznie zintegrować Aspose.Cells z innymi systemami?**  
+Wykorzystaj API do płynnego łączenia się z bazami danych, narzędziami CRM i platformami raportowania.
 
 ## Zasoby
 

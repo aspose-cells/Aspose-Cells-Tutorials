@@ -204,5 +204,6 @@ We've explored how to create a dynamic Excel workbook using Aspose.Cells for Jav
 Don't hesitate to experiment and explore the extensive capabilities that Aspose.Cells offers. Happy coding!
 
 ## FAQ Section
-1. **What is a propagating formula in Excel?**
-   A propagating formula automatically updates as new data rows are added, ensuring continuous accuracy without manual intervention.
+
+**What is a propagating formula in Excel?**  
+A propagating formula automatically updates as new data rows are added, ensuring continuous accuracy without manual intervention.

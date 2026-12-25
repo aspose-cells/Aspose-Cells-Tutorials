@@ -183,20 +183,20 @@ I den här handledningen har du lärt dig hur du använder Aspose.Cells för Jav
 
 ## Vanliga frågor (H2)
 
-1. **Hur installerar jag Aspose.Cells för Java?** 
-   Följ instruktionerna för Maven eller Gradle som finns i installationsavsnittet för att lägga till det som ett beroende.
+**Hur installerar jag Aspose.Cells för Java?**  
+Följ instruktionerna för Maven eller Gradle som finns i installationsavsnittet för att lägga till det som ett beroende.
 
-2. **Kan jag använda Aspose.Cells utan att köpa en licens omedelbart?**
-   Ja, du kan ladda ner en gratis provversion och få en tillfällig licens från Asposes webbplats.
+**Kan jag använda Aspose.Cells utan att köpa en licens omedelbart?**  
+Ja, du kan ladda ner en gratis provversion och få en tillfällig licens från Asposes webbplats.
 
-3. **Vilka är några vanliga problem när man ställer in diagramtitlar?**
-   Se till att ditt dataområde är korrekt angett och att diagramobjektet är korrekt instansierat.
+**Vilka är några vanliga problem när man ställer in diagramtitlar?**  
+Se till att ditt dataområde är korrekt angett och att diagramobjektet är korrekt instansierat.
 
-4. **Hur anpassar jag axeltitlar i mina diagram?**
-   Använda `getCategoryAxis()` och `getValueAxis()` metoder för att komma åt och ställa in titlar för båda axlarna.
+**Hur anpassar jag axeltitlar i mina diagram?**  
+Använda `getCategoryAxis()` och `getValueAxis()` metoder för att komma åt och ställa in titlar för båda axlarna.
 
-5. **Är det möjligt att ändra seriefärger dynamiskt baserat på villkor?**
-   Ja, du kan använda villkorlig logik i din Java-kod för att ställa in seriefärger programmatiskt.
+**Är det möjligt att ändra seriefärger dynamiskt baserat på villkor?**  
+Ja, du kan använda villkorlig logik i din Java-kod för att ställa in seriefärger programmatiskt.
 
 ## Resurser
 - **Dokumentation**: [Aspose.Cells Java API](https://reference.aspose.com/cells/java/)

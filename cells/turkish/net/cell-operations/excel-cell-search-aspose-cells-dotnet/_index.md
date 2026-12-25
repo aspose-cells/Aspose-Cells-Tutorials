@@ -129,20 +129,20 @@ Artık Aspose.Cells for .NET kullanarak sayılar ve dizeler içeren hücreleri e
 
 ## SSS Bölümü
 
-1. **Aspose.Cells for .NET ne için kullanılır?**
-   - Excel dosyalarını yönetmek, verileri programlı olarak oluşturmak, değiştirmek ve çıkarmak için kullanılan bir kütüphanedir.
+**Aspose.Cells for .NET ne için kullanılır?**  
+Excel dosyalarını yönetmek, verileri programlı olarak oluşturmak, değiştirmek ve çıkarmak için kullanılan bir kütüphanedir.
 
-2. **.NET projeme Aspose.Cells'i nasıl yüklerim?**
-   - Yukarıda verilen .NET CLI veya Paket Yöneticisi Konsolu komutlarını kullanarak bunu bir bağımlılık olarak ekleyin.
+**.NET projeme Aspose.Cells'i nasıl yüklerim?**  
+Yukarıda verilen .NET CLI veya Paket Yöneticisi Konsolu komutlarını kullanarak bunu bir bağımlılık olarak ekleyin.
 
-3. **Kısmi dizeleri kullanarak hücrelerde arama yapabilir miyim?**
-   - Evet, ayarlayarak `opts.LookAtType` ile `LookAtType.Contains`.
+**Kısmi dizeleri kullanarak hücrelerde arama yapabilir miyim?**  
+Evet, ayarlayarak `opts.LookAtType` ile `LookAtType.Contains`.
 
-4. **Aramam sonuç vermezse ne yapmalıyım?**
-   - Aradığınız veri türünü ve değerleri iki kez kontrol edin; bunların veri kümenizde mevcut olduğundan emin olun.
+**Aramam sonuç vermezse ne yapmalıyım?**  
+Aradığınız veri türünü ve değerleri iki kez kontrol edin; bunların veri kümenizde mevcut olduğundan emin olun.
 
-5. **Aspose.Cells sadece .NET uygulamaları için mi?**
-   - Bu eğitim .NET'e odaklansa da Aspose, Java ve Python gibi diğer platformlar için de kütüphaneler sağlıyor.
+**Aspose.Cells sadece .NET uygulamaları için mi?**  
+Bu eğitim .NET'e odaklansa da Aspose, Java ve Python gibi diğer platformlar için de kütüphaneler sağlıyor.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/)

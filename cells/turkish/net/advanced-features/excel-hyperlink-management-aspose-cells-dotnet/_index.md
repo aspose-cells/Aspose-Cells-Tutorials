@@ -131,20 +131,20 @@ Daha derine dalmaya hazır mısınız? Bu çözümleri projelerinize uygulamaya 
 
 ## SSS Bölümü
 
-1. **Büyük Excel dosyalarını hiperlinklerle nasıl etkili bir şekilde işleyebilirim?**
-   - Aspose'un bellek açısından verimli yöntemlerini kullanın ve verileri daha küçük gruplar halinde işleyin.
+**Büyük Excel dosyalarını hiperlinklerle nasıl etkili bir şekilde işleyebilirim?**  
+Aspose'un bellek açısından verimli yöntemlerini kullanın ve verileri daha küçük gruplar halinde işleyin.
 
-2. **Birden fazla bağlantıyı aynı anda düzenleyebilir miyim?**
-   - Evet, yinelemeyi deneyin `Hyperlink[]` Bir aralıktaki değişiklikleri uygulamak için dizi.
+**Birden fazla bağlantıyı aynı anda düzenleyebilir miyim?**  
+Evet, yinelemeyi deneyin `Hyperlink[]` Bir aralıktaki değişiklikleri uygulamak için dizi.
 
-3. **Peki ya hiperlink aralığım dinamikse?**
-   - Kriterlerinize göre aralıkları dinamik olarak belirlemek için çalışma sayfası yöntemlerini kullanın.
+**Peki ya hiperlink aralığım dinamikse?**  
+Kriterlerinize göre aralıkları dinamik olarak belirlemek için çalışma sayfası yöntemlerini kullanın.
 
-4. **Diğer elektronik tablo formatları için destek var mı?**
-   - Aspose.Cells CSV, PDF ve daha fazlası dahil olmak üzere çeşitli formatları destekler.
+**Diğer elektronik tablo formatları için destek var mı?**  
+Aspose.Cells CSV, PDF ve daha fazlası dahil olmak üzere çeşitli formatları destekler.
 
-5. **Aspose.Cells'deki köprü metinleriyle ilgili yaygın sorunları nasıl giderebilirim?**
-   - Hata mesajları veya beklenmeyen davranışlar konusunda rehberlik için resmi belgeleri ve forumları kontrol edin.
+**Aspose.Cells'deki köprü metinleriyle ilgili yaygın sorunları nasıl giderebilirim?**  
+Hata mesajları veya beklenmeyen davranışlar konusunda rehberlik için resmi belgeleri ve forumları kontrol edin.
 
 ## Kaynaklar
 

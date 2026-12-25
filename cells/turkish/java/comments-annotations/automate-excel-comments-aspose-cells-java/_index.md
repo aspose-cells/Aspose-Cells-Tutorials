@@ -166,16 +166,20 @@ Sonraki adımlar arasında Aspose.Cells'in daha gelişmiş özelliklerini keşfe
 
 ## SSS Bölümü
 
-1. **Java için Aspose.Cells'i nasıl yüklerim?**
-   - Bunu projenize bağımlılık olarak eklemek için Maven veya Gradle'ı kullanabilirsiniz.
-2. **Lisans olmadan Aspose.Cells'i kullanabilir miyim?**
-   - Evet, ancak sınırlamalarla. Sınırsız erişim için geçici veya tam lisans edinmeyi düşünün.
-3. **Aspose.Cells hangi dosya formatlarını destekler?**
-   - XLSX ve CSV dahil olmak üzere çeşitli Excel formatlarını destekler.
-4. **Yorumlamanın ötesinde görevleri otomatikleştirmek mümkün mü?**
-   - Kesinlikle! Grafikler oluşturabilir, veri analizi yapabilir ve çok daha fazlasını yapabilirsiniz.
-5. **Büyük dosyalarla çalışırken hataları nasıl halledebilirim?**
-   - İstisna işlemeyi uygulayın ve kodunuzu daha iyi bellek yönetimi için optimize edin.
+**Java için Aspose.Cells'i nasıl yüklerim?**  
+Bunu projenize bağımlılık olarak eklemek için Maven veya Gradle'ı kullanabilirsiniz.
+
+**Lisans olmadan Aspose.Cells'i kullanabilir miyim?**  
+Evet, ancak sınırlamalarla. Sınırsız erişim için geçici veya tam lisans edinmeyi düşünün.
+
+**Aspose.Cells hangi dosya formatlarını destekler?**  
+XLSX ve CSV dahil olmak üzere çeşitli Excel formatlarını destekler.
+
+**Yorumlamanın ötesinde görevleri otomatikleştirmek mümkün mü?**  
+Kesinlikle! Grafikler oluşturabilir, veri analizi yapabilir ve çok daha fazlasını yapabilirsiniz.
+
+**Büyük dosyalarla çalışırken hataları nasıl halledebilirim?**  
+İstisna işlemeyi uygulayın ve kodunuzu daha iyi bellek yönetimi için optimize edin.
 
 ## Kaynaklar
 

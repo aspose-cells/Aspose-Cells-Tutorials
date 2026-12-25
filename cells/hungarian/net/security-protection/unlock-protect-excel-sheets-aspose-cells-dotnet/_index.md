@@ -176,16 +176,21 @@ Az útmutató követésével megtanultad, hogyan oldhatod fel hatékonyan az ös
 Következő lépésként fedezze fel az Aspose.Cells fejlettebb funkcióit, vagy integrálja ezeket a technikákat nagyobb alkalmazásokba a termelékenység növelése érdekében.
 
 ## GYIK szekció
-1. **Hogyan kezdjem el az Aspose.Cells használatát?**
-   - Töltsd le a könyvtárat a NuGet segítségével, és állíts be egy alapvető projektet az ebben az útmutatóban leírtak szerint.
-2. **Feloldhatom az oszlopok zárolását anélkül, hogy ez más beállításokat befolyásolna?**
-   - Igen, csak a `IsLocked` tulajdonság az egyes oszlopok stílusán belül.
-3. **Mi van, ha a munkafüzetem a stílusok alkalmazása után nem menti el megfelelően a fájlt?**
-   - Győződjön meg róla, hogy felhívja a `Save` metódus megfelelő paraméterekkel és formátummal.
-4. **Vannak-e korlátozások az oszlopok zárolására az Aspose.Cells-ben?**
-   - zárolás csak a felhasználói interakciókra van hatással; nem titkosítja vagy védi eredendően az adatokat.
-5. **Hogyan tudom jobban megvédeni a munkalapjaimat?**
-   - Kombinálja az oszlopszintű védelmet a munkalapszintű jelszóvédelemmel a `Protect` módszer.
+
+**Hogyan kezdjem el az Aspose.Cells használatát?**  
+Töltsd le a könyvtárat a NuGet segítségével, és állíts be egy alapvető projektet az ebben az útmutatóban leírtak szerint.
+
+**Feloldhatom az oszlopok zárolását anélkül, hogy ez más beállításokat befolyásolna?**  
+Igen, csak a `IsLocked` tulajdonság az egyes oszlopok stílusán belül.
+
+**Mi van, ha a munkafüzetem a stílusok alkalmazása után nem menti el megfelelően a fájlt?**  
+Győződjön meg róla, hogy felhívja a `Save` metódus megfelelő paraméterekkel és formátummal.
+
+**Vannak-e korlátozások az oszlopok zárolására az Aspose.Cells-ben?**  
+zárolás csak a felhasználói interakciókra van hatással; nem titkosítja vagy védi eredendően az adatokat.
+
+**Hogyan tudom jobban megvédeni a munkalapjaimat?**  
+Kombinálja az oszlopszintű védelmet a munkalapszintű jelszóvédelemmel a `Protect` módszer.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

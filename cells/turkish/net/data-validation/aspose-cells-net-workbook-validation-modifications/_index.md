@@ -136,16 +136,21 @@ Artık Aspose.Cells for .NET kullanarak çalışma kitabı doğrulamalarını de
 Excel otomasyon becerilerinizi bir üst seviyeye taşımaya hazır mısınız? Bu çözümleri bugün uygulamaya çalışın!
 
 ## SSS Bölümü
-1. **Genişletilmiş test için geçici lisansı nasıl alabilirim?**  
-   Ziyaret etmek [Aspose Geçici Lisans](https://purchase.aspose.com/temporary-license/) Ücretsiz geçici lisans edinme hakkında daha fazla bilgi için.
-2. **Aspose.Cells büyük Excel dosyalarını verimli bir şekilde yönetebilir mi?**  
-   Evet, optimize edilmiş bellek yönetimi teknikleri ve verimli veri işleme uygulamalarıyla Aspose.Cells, önemli miktarda Excel çalışma kitaplarını etkili bir şekilde işleyebilir.
-3. **Doğrulamaları değiştirirken yapılan yaygın hatalar nelerdir?**  
-   Çalışma sayfasının ve doğrulama endekslerinin mevcut olduğundan emin olun ve böylece önleyin `IndexOutOfRangeException`. Kaynak ve çıktı dizinleri için yolları her zaman doğrulayın.
-4. **Dosyaları kaydederken oluşan sorunları nasıl giderebilirim?**  
-   Dosya yolu izinlerini kontrol edin ve uygulamanızın belirtilen dizine yazma erişimine sahip olduğundan emin olun.
-5. **Aspose.Cells tarafından desteklenen Excel sürümlerinde sınırlamalar var mı?**  
-   Aspose.Cells, Excel 97-2003 gibi eski sürümler ve XLSX ve XLSM gibi yeni sürümler de dahil olmak üzere çok çeşitli Excel formatlarını destekler.
+
+**Genişletilmiş test için geçici lisansı nasıl alabilirim?**  
+Ziyaret etmek [Aspose Geçici Lisans](https://purchase.aspose.com/temporary-license/) Ücretsiz geçici lisans edinme hakkında daha fazla bilgi için.
+
+**Aspose.Cells büyük Excel dosyalarını verimli bir şekilde yönetebilir mi?**  
+Evet, optimize edilmiş bellek yönetimi teknikleri ve verimli veri işleme uygulamalarıyla Aspose.Cells, önemli miktarda Excel çalışma kitaplarını etkili bir şekilde işleyebilir.
+
+**Doğrulamaları değiştirirken yapılan yaygın hatalar nelerdir?**  
+Çalışma sayfasının ve doğrulama endekslerinin mevcut olduğundan emin olun ve böylece önleyin `IndexOutOfRangeException`. Kaynak ve çıktı dizinleri için yolları her zaman doğrulayın.
+
+**Dosyaları kaydederken oluşan sorunları nasıl giderebilirim?**  
+Dosya yolu izinlerini kontrol edin ve uygulamanızın belirtilen dizine yazma erişimine sahip olduğundan emin olun.
+
+**Aspose.Cells tarafından desteklenen Excel sürümlerinde sınırlamalar var mı?**  
+Aspose.Cells, Excel 97-2003 gibi eski sürümler ve XLSX ve XLSM gibi yeni sürümler de dahil olmak üzere çok çeşitli Excel formatlarını destekler.
 
 ## Kaynaklar
 Bu değerli kaynaklarla daha fazlasını keşfedin:

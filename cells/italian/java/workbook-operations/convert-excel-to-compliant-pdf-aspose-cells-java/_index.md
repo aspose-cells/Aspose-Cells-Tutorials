@@ -176,17 +176,17 @@ Pronti a mettere in pratica ciò che avete imparato? Provate a implementare ques
 
 ## Sezione FAQ
 
-1. **Che cosa si intende per conformità PDF/A?**
-   - La conformità PDF/A garantisce che i documenti rispettino gli standard per la conservazione a lungo termine, rendendoli adatti all'archiviazione.
+**Che cosa si intende per conformità PDF/A?**  
+La conformità PDF/A garantisce che i documenti rispettino gli standard per la conservazione a lungo termine, rendendoli adatti all'archiviazione.
 
-2. **Posso convertire più file Excel contemporaneamente utilizzando Aspose.Cells?**
-   - Sì, è possibile scorrere una directory di file Excel e applicare una logica di conversione simile a ciascuno di essi.
+**Posso convertire più file Excel contemporaneamente utilizzando Aspose.Cells?**  
+Sì, è possibile scorrere una directory di file Excel e applicare una logica di conversione simile a ciascuno di essi.
 
-3. **Quali sono i problemi più comuni quando si salvano i PDF con Aspose.Cells?**
-   - Tra i problemi più comuni rientrano percorsi di file errati o opzioni di salvataggio non configurate correttamente, che causano errori durante la conversione.
+**Quali sono i problemi più comuni quando si salvano i PDF con Aspose.Cells?**  
+Tra i problemi più comuni rientrano percorsi di file errati o opzioni di salvataggio non configurate correttamente, che causano errori durante la conversione.
 
-4. **Come posso gestire grandi set di dati in Excel utilizzando Aspose.Cells?**
-   - Utilizza le API di streaming e ottimizza le impostazioni di memoria per ottenere prestazioni migliori.
+**Come posso gestire grandi set di dati in Excel utilizzando Aspose.Cells?**  
+Utilizza le API di streaming e ottimizza le impostazioni di memoria per ottenere prestazioni migliori.
 
-5. **Dove posso trovare maggiori informazioni sui diversi standard PDF/A?**
-   - Puoi esplorare il [Organizzazione internazionale per la normazione (ISO)](https://www.iso.org/standards.html) sito web per la documentazione dettagliata sui vari livelli di conformità PDF/A.
+**Dove posso trovare maggiori informazioni sui diversi standard PDF/A?**  
+Puoi esplorare il [Organizzazione internazionale per la normazione (ISO)](https://www.iso.org/standards.html) sito web per la documentazione dettagliata sui vari livelli di conformità PDF/A.

@@ -199,20 +199,20 @@ Klaar om deze oplossingen te implementeren? Probeer het uit en ontdek hoe Aspose
 
 ## FAQ-sectie
 
-1. **Hoe verkrijg ik een tijdelijke licentie voor Aspose.Cells?**
-   - Bezoek de [Tijdelijke licentiepagina](https://purchase.aspose.com/temporary-license/) en volg de instructies om het toe te passen.
+**Hoe verkrijg ik een tijdelijke licentie voor Aspose.Cells?**  
+Bezoek de [Tijdelijke licentiepagina](https://purchase.aspose.com/temporary-license/) en volg de instructies om het toe te passen.
 
-2. **Kan ik alleen specifieke rijen vergrendelen in plaats van hele kolommen?**
-   - Ja, gebruik `sheet.Cells.Rows[index].SetStyle(lockStyle);` om afzonderlijke rijen te vergrendelen.
+**Kan ik alleen specifieke rijen vergrendelen in plaats van hele kolommen?**  
+Ja, gebruik `sheet.Cells.Rows[index].SetStyle(lockStyle);` om afzonderlijke rijen te vergrendelen.
 
-3. **Wat gebeurt er als ik een cel probeer te ontgrendelen die al ontgrendeld is?**
-   - De operatie heeft geen nadelige gevolgen. Het bevestigt enkel de toestand van de cel.
+**Wat gebeurt er als ik een cel probeer te ontgrendelen die al ontgrendeld is?**  
+De operatie heeft geen nadelige gevolgen. Het bevestigt enkel de toestand van de cel.
 
-4. **Zit er een limiet aan het aantal cellen dat ik in een werkblad kan vergrendelen?**
-   - Aspose.Cells legt geen specifieke limieten op, maar houdt rekening met prestatiegevolgen bij het vergrendelen van een groot aantal cellen.
+**Zit er een limiet aan het aantal cellen dat ik in een werkblad kan vergrendelen?**  
+Aspose.Cells legt geen specifieke limieten op, maar houdt rekening met prestatiegevolgen bij het vergrendelen van een groot aantal cellen.
 
-5. **Kan ik Aspose.Cells integreren met andere programmeertalen of platforms?**
-   - Ja, Aspose.Cells is beschikbaar voor verschillende platforms, waaronder Java, Python en meer.
+**Kan ik Aspose.Cells integreren met andere programmeertalen of platforms?**  
+Ja, Aspose.Cells is beschikbaar voor verschillende platforms, waaronder Java, Python en meer.
 
 ## Bronnen
 

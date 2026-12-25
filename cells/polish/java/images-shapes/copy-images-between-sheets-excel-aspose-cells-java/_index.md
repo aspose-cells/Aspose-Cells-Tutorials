@@ -176,16 +176,20 @@ Aby lepiej zrozumieć istotę Aspose.Cells, zapoznaj się z innymi funkcjami teg
 
 ## Sekcja FAQ
 
-1. **Jak zaktualizować skalę kopiowanego obrazu?**
-   - Możesz dostosować `WidthScale` I `HeightScale` parametry w `add` metoda proporcjonalnej zmiany rozmiaru.
-2. **Czy mogę kopiować wiele zdjęć jednocześnie?**
-   - Tak, przejdź przez kolekcję za pomocą `getPictures().size()` i zastosuj logikę kopiowania do każdego obrazu.
-3. **A co jeśli arkusz kalkulacyjny nie istnieje?**
-   - Aspose.Cells wygeneruje wyjątek; należy go obsłużyć, sprawdzając, czy arkusz istnieje, przed próbą uzyskania do niego dostępu.
-4. **Czy istnieje sposób na zautomatyzowanie tego procesu dla wielu skoroszytów?**
-   - Zaimplementuj pętlę, która przechodzi przez wszystkie pliki w katalogu, stosując te kroki do każdego pliku.
-5. **Jak mogę rozwiązać błędy związane z licencją?**
-   - Przed utworzeniem jakichkolwiek obiektów skoroszytu upewnij się, że ścieżka do pliku licencji jest prawidłowa i że została ona zainicjowana.
+**Jak zaktualizować skalę kopiowanego obrazu?**  
+Możesz dostosować `WidthScale` I `HeightScale` parametry w `add` metoda proporcjonalnej zmiany rozmiaru.
+
+**Czy mogę kopiować wiele zdjęć jednocześnie?**  
+Tak, przejdź przez kolekcję za pomocą `getPictures().size()` i zastosuj logikę kopiowania do każdego obrazu.
+
+**A co jeśli arkusz kalkulacyjny nie istnieje?**  
+Aspose.Cells wygeneruje wyjątek; należy go obsłużyć, sprawdzając, czy arkusz istnieje, przed próbą uzyskania do niego dostępu.
+
+**Czy istnieje sposób na zautomatyzowanie tego procesu dla wielu skoroszytów?**  
+Zaimplementuj pętlę, która przechodzi przez wszystkie pliki w katalogu, stosując te kroki do każdego pliku.
+
+**Jak mogę rozwiązać błędy związane z licencją?**  
+Przed utworzeniem jakichkolwiek obiektów skoroszytu upewnij się, że ścieżka do pliku licencji jest prawidłowa i że została ona zainicjowana.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/cells/java/)

@@ -109,16 +109,21 @@ Beim Umgang mit großen Datensätzen:
 Sie sollten nun gut verstehen, wie Sie CSV-Dateien mit Formeln mit Aspose.Cells für .NET in Excel importieren. Diese Funktion ist entscheidend für die Integrität und Funktionalität Ihrer Daten beim Wechsel zwischen Formaten oder Plattformen. Um die Möglichkeiten von Aspose.Cells noch weiter zu erkunden, können Sie mit weiteren Funktionen wie Diagrammerstellung und erweiterter Datenbearbeitung experimentieren.
 
 ## FAQ-Bereich
-1. **Kann ich CSV-Dateien mit Formeln in Excel importieren, ohne sie zu verlieren?**
-   - Ja, mit dem `HasFormula` Die Option in TxtLoadOptions stellt sicher, dass Formeln beim Importieren erhalten bleiben.
-2. **Wie verarbeite ich große CSV-Dateien mit Aspose.Cells für .NET?**
-   - Passen Sie die Speichereinstellungen an und erwägen Sie zur Leistungsoptimierung gegebenenfalls die Verarbeitung von Daten in Blöcken.
-3. **Ist es möglich, mit Aspose.Cells eine CSV-Datei ab einer bestimmten Zelle in Excel zu importieren?**
-   - Nutzen Sie unbedingt die `ImportCSV` Methode mit angegebenen Zeilen- und Spaltenindizes, um dies zu erreichen.
-4. **Was soll ich tun, wenn meine Formeln nach dem Importieren nicht funktionieren?**
-   - Überprüfen Sie die TxtLoadOptions-Konfiguration noch einmal und stellen Sie sicher, dass Ihre Formeln für die Excel-Kompatibilität richtig formatiert sind.
-5. **Kann Aspose.Cells CSV-Dateien mit unterschiedlichen Trennzeichen verarbeiten?**
-   - Ja, stellen Sie die `Separator` -Eigenschaft in TxtLoadOptions, damit sie mit dem Trennzeichen Ihrer Datei übereinstimmt (z. B. Semikolon oder Tabulator).
+
+**Kann ich CSV-Dateien mit Formeln in Excel importieren, ohne sie zu verlieren?**  
+Ja, mit dem `HasFormula` Die Option in TxtLoadOptions stellt sicher, dass Formeln beim Importieren erhalten bleiben.
+
+**Wie verarbeite ich große CSV-Dateien mit Aspose.Cells für .NET?**  
+Passen Sie die Speichereinstellungen an und erwägen Sie zur Leistungsoptimierung gegebenenfalls die Verarbeitung von Daten in Blöcken.
+
+**Ist es möglich, mit Aspose.Cells eine CSV-Datei ab einer bestimmten Zelle in Excel zu importieren?**  
+Nutzen Sie unbedingt die `ImportCSV` Methode mit angegebenen Zeilen- und Spaltenindizes, um dies zu erreichen.
+
+**Was soll ich tun, wenn meine Formeln nach dem Importieren nicht funktionieren?**  
+Überprüfen Sie die TxtLoadOptions-Konfiguration noch einmal und stellen Sie sicher, dass Ihre Formeln für die Excel-Kompatibilität richtig formatiert sind.
+
+**Kann Aspose.Cells CSV-Dateien mit unterschiedlichen Trennzeichen verarbeiten?**  
+Ja, stellen Sie die `Separator` -Eigenschaft in TxtLoadOptions, damit sie mit dem Trennzeichen Ihrer Datei übereinstimmt (z. B. Semikolon oder Tabulator).
 
 ## Ressourcen
 - [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/)

@@ -144,20 +144,20 @@ Console.WriteLine("Export completed successfully.");
 
 ## 常見問題部分
 
-1. **什麼是 Aspose.Cells？** 
-   一個強大的函式庫，用於在 .NET 中以程式設計方式處理 Excel 檔案。
+**什麼是 Aspose.Cells？**  
+一個強大的函式庫，用於在 .NET 中以程式設計方式處理 Excel 檔案。
 
-2. **如何有效率地處理大型 Excel 文件？** 
-   優化記憶體使用情況，並考慮在必要時拆分大型工作簿。
+**如何有效率地處理大型 Excel 文件？**  
+優化記憶體使用情況，並考慮在必要時拆分大型工作簿。
 
-3. **除了 HTML 之外，我還可以使用 Aspose.Cells 用於其他格式嗎？** 
-   是的，它支援多種匯出選項，包括 PDF、CSV 等。
+**除了 HTML 之外，我還可以使用 Aspose.Cells 用於其他格式嗎？**  
+是的，它支援多種匯出選項，包括 PDF、CSV 等。
 
-4. **如果我匯出的 HTML 仍然顯示註解怎麼辦？** 
-   確保 `DisableDownlevelRevealedComments` 在您的配置中設定為 true。
+**如果我匯出的 HTML 仍然顯示註解怎麼辦？**  
+確保 `DisableDownlevelRevealedComments` 在您的配置中設定為 true。
 
-5. **在哪裡可以找到更多有關 Aspose.Cells 的資源？** 
-   訪問 [Aspose 文檔](https://reference.aspose.com/cells/net/) 以獲得詳細的指南和範例。
+**在哪裡可以找到更多有關 Aspose.Cells 的資源？**  
+訪問 [Aspose 文檔](https://reference.aspose.com/cells/net/) 以獲得詳細的指南和範例。
 
 ## 資源
 

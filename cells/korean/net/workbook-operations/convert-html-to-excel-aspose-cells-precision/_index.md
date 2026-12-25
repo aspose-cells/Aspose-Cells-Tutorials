@@ -173,16 +173,21 @@ workbook.Save(outputDir + "/outputAvoidExponentialNotationWhileImportingFromHtml
 **다음 단계로 나아갈 준비가 되셨나요?** 오늘 여러분의 프로젝트에 이 기술을 구현해보세요!
 
 ## FAQ 섹션
-1. **HTML을 Excel로 변환할 때 숫자의 정밀도를 유지하려면 어떻게 해야 합니까?**
-   - 사용 `HtmlLoadOptions` ~와 함께 `KeepPrecision = true`.
-2. **Aspose.Cells는 대용량 HTML 파일을 효율적으로 처리할 수 있나요?**
-   - 네, 성능이 최적화되어 있으며 대용량 데이터 세트를 처리할 수 있습니다.
-3. **모든 기능을 사용하려면 라이센스가 필요한가요?**
-   - 임시 라이선스나 구매한 라이선스를 사용하면 제한 없이 모든 기능을 사용할 수 있습니다.
-4. **이 솔루션은 .NET Core 프로젝트와 호환됩니까?**
-   - 물론입니다. Aspose.Cells는 .NET Framework와 .NET Core를 모두 지원합니다.
-5. **변환하는 동안 흔히 발생하는 문제는 무엇입니까?**
-   - HTML이 제대로 구성되었는지 확인하세요. 그렇지 않은 경우 변환하기 전에 사전 처리를 고려하세요.
+
+**HTML을 Excel로 변환할 때 숫자의 정밀도를 유지하려면 어떻게 해야 합니까?**  
+사용 `HtmlLoadOptions` ~와 함께 `KeepPrecision = true`.
+
+**Aspose.Cells는 대용량 HTML 파일을 효율적으로 처리할 수 있나요?**  
+네, 성능이 최적화되어 있으며 대용량 데이터 세트를 처리할 수 있습니다.
+
+**모든 기능을 사용하려면 라이센스가 필요한가요?**  
+임시 라이선스나 구매한 라이선스를 사용하면 제한 없이 모든 기능을 사용할 수 있습니다.
+
+**이 솔루션은 .NET Core 프로젝트와 호환됩니까?**  
+물론입니다. Aspose.Cells는 .NET Framework와 .NET Core를 모두 지원합니다.
+
+**변환하는 동안 흔히 발생하는 문제는 무엇입니까?**  
+HTML이 제대로 구성되었는지 확인하세요. 그렇지 않은 경우 변환하기 전에 사전 처리를 고려하세요.
 
 ## 자원
 - [Aspose.Cells 문서](https://reference.aspose.com/cells/net/)

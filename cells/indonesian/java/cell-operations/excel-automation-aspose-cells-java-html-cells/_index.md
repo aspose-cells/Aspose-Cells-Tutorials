@@ -175,23 +175,6 @@ workbook.save(outDir + "/DisplayBullets_out.xlsx");
 - **HTML Tidak Ter-render** – Pastikan HTML terstruktur dengan baik dan menggunakan properti CSS yang didukung; Aspose.Cells tidak mendukung semua aturan CSS.  
 - **Poin Tidak Muncul** – Font Wingdings harus tersedia pada mesin tempat file Excel dibuka.  
 
-## Bagian FAQ
-
-1. **Bagaimana cara menangani dataset besar dengan Aspose.Cells untuk Java?**  
-   - Gunakan pemrosesan batch dan teknik optimalisasi memori untuk mengelola workbook besar secara efektif.
-
-2. **Bisakah saya menyesuaikan gaya font di sel HTML lebih dari yang ditunjukkan di sini?**  
-   - Ya, `setHtmlString` mendukung berbagai opsi styling CSS untuk pemformatan teks kaya.
-
-3. **Bagaimana jika workbook saya gagal disimpan karena masalah izin?**  
-   - Pastikan aplikasi Anda memiliki izin menulis untuk direktori output yang ditentukan.
-
-4. **Bagaimana cara mengonversi file Excel ke format lain menggunakan Aspose.Cells?**  
-   - Gunakan metode `save` dengan ekstensi file yang diinginkan (mis., `.csv`, `.pdf`) atau opsi penyimpanan khusus format.
-
-5. **Apakah ada dukungan untuk bahasa skrip selain Java dengan Aspose.Cells?**  
-   - Ya, Aspose.Cells tersedia untuk .NET, Python, dan platform lainnya.
-
 ## Pertanyaan yang Sering Diajukan
 
 **Q: Bagaimana cara **embed html in excel** sel tanpa menggunakan Wingdings untuk poin?**  
@@ -205,6 +188,21 @@ A: Ya—gunakan metode `Cell.setValue` dengan bullet Unicode atau terapkan forma
 
 **Q: Apakah pendekatan ini bekerja dengan **generate excel file java** di platform cloud?**  
 A: Tentu saja. Perpustakaan ini murni Java dan berfungsi di lingkungan apa pun yang memiliki JRE, termasuk AWS Lambda, Azure Functions, dan Google Cloud Run.
+
+**Q: Bagaimana cara menangani dataset besar dengan Aspose.Cells untuk Java?**  
+Gunakan pemrosesan batch dan teknik optimalisasi memori untuk mengelola workbook besar secara efektif.
+
+**Q: Bisakah saya menyesuaikan gaya font di sel HTML lebih dari yang ditunjukkan di sini?**  
+Ya, `setHtmlString` mendukung berbagai opsi styling CSS untuk pemformatan teks kaya.
+
+**Q: Bagaimana jika workbook saya gagal disimpan karena masalah izin?**  
+Pastikan aplikasi Anda memiliki izin menulis untuk direktori output yang ditentukan.
+
+**Q: Bagaimana cara mengonversi file Excel ke format lain menggunakan Aspose.Cells?**  
+Gunakan metode `save` dengan ekstensi file yang diinginkan (mis., `.csv`, `.pdf`) atau opsi penyimpanan khusus format.
+
+**Q: Apakah ada dukungan untuk bahasa skrip selain Java dengan Aspose.Cells?**  
+Ya, Aspose.Cells tersedia untuk .NET, Python, dan platform lainnya.
 
 ## Sumber Daya
 

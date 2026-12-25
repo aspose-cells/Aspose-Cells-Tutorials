@@ -185,20 +185,20 @@ By following this guide, you now have the tools needed to effectively manage Exc
 
 ## FAQ Section
 
-1. **What is Aspose.Cells?**
-   - A library for managing Excel files programmatically in various programming languages including Java.
-   
-2. **How do I handle multiple pivot tables in a worksheet?**
-   - Use loop structures to iterate over the collection returned by `getPivotTables()`.
+**What is Aspose.Cells?**  
+A library for managing Excel files programmatically in various programming languages including Java.
 
-3. **Can I update data sources of pivot tables dynamically?**
-   - Yes, Aspose.Cells allows dynamic updates to the data source range of pivot tables.
-   
-4. **Is there any performance difference between removing pivot tables by reference and position?**
-   - Generally negligible for small workbooks; however, object reference removal can be more intuitive.
+**How do I handle multiple pivot tables in a worksheet?**  
+Use loop structures to iterate over the collection returned by `getPivotTables()`.
 
-5. **Can I use Aspose.Cells for large Excel files efficiently?**
-   - Yes, employing memory optimization techniques ensures efficient handling of larger files.
+**Can I update data sources of pivot tables dynamically?**  
+Yes, Aspose.Cells allows dynamic updates to the data source range of pivot tables.
+
+**Is there any performance difference between removing pivot tables by reference and position?**  
+Generally negligible for small workbooks; however, object reference removal can be more intuitive.
+
+**Can I use Aspose.Cells for large Excel files efficiently?**  
+Yes, employing memory optimization techniques ensures efficient handling of larger files.
 
 ## Resources
 

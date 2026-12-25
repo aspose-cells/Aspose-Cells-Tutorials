@@ -154,20 +154,20 @@ Pronti ad approfondire? Provate a implementare queste soluzioni nei vostri proge
 
 ## Sezione FAQ
 
-1. **A cosa serve Aspose.Cells per Java?**
-   - Si tratta di una potente libreria utilizzata per creare, modificare e convertire file Excel a livello di programmazione.
+**A cosa serve Aspose.Cells per Java?**  
+Si tratta di una potente libreria utilizzata per creare, modificare e convertire file Excel a livello di programmazione.
 
-2. **Come posso applicare altri tipi di filtri con Aspose.Cells?**
-   - Utilizzare il `custom` metodo con diverso `FilterOperatorType` valori come `CONTAINS`, `ENDS_WITH`, ecc.
+**Come posso applicare altri tipi di filtri con Aspose.Cells?**  
+Utilizzare il `custom` metodo con diverso `FilterOperatorType` valori come `CONTAINS`, `ENDS_WITH`, ecc.
 
-3. **Posso utilizzare Aspose.Cells per Java in un ambiente cloud?**
-   - Sì, può essere integrato in applicazioni basate su cloud utilizzando macchine virtuali o contenitori che supportano Java.
+**Posso utilizzare Aspose.Cells per Java in un ambiente cloud?**  
+Sì, può essere integrato in applicazioni basate su cloud utilizzando macchine virtuali o contenitori che supportano Java.
 
-4. **Quali sono i problemi più comuni che si verificano durante l'impostazione dei filtri e come posso risolverli?**
-   - Assicurati di aver specificato l'intervallo di celle corretto. Controlla attentamente i criteri di filtro per verificare che i tipi di dati corrispondano correttamente.
+**Quali sono i problemi più comuni che si verificano durante l'impostazione dei filtri e come posso risolverli?**  
+Assicurati di aver specificato l'intervallo di celle corretto. Controlla attentamente i criteri di filtro per verificare che i tipi di dati corrispondano correttamente.
 
-5. **Aspose.Cells per Java è disponibile gratuitamente?**
-   - È disponibile una versione di prova con limitazioni, ma per usufruire di tutte le funzionalità è necessario acquistare una licenza.
+**Aspose.Cells per Java è disponibile gratuitamente?**  
+È disponibile una versione di prova con limitazioni, ma per usufruire di tutte le funzionalità è necessario acquistare una licenza.
 
 ## Risorse
 

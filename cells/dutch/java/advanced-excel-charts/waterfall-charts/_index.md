@@ -143,22 +143,20 @@ Je kunt meer reeksen toevoegen door `chart.getNSeries().add("C2:C6", true)` aan 
 ### Waar kan ik meer bronnen en voorbeelden vinden voor Aspose.Cells voor Java?
 Verken de volledige documentatie op de Aspose.Cells Java API‑referentie: [Aspose.Cells Java API reference](https://reference.aspose.com/cells/java/).
 
-## FAQ
+### Hoe stel ik het gegevensbereik van een financiële watervalgrafiek in?
+Gebruik de `add`‑methode op de reeksen van de grafiek en geef het celbereik op dat je waarden bevat, bijvoorbeeld `"B2:B6"`.
 
-**Q: Hoe stel ik het gegevensbereik van een financiële watervalgrafiek in?**  
-A: Gebruik de `add`‑methode op de reeksen van de grafiek en geef het celbereik op dat je waarden bevat, bijvoorbeeld `"B2:B6"`.
+### Kan ik het werkboek exporteren naar PDF in plaats van XLSX?
+Ja, roep `workbook.save("WaterfallChart.pdf", SaveFormat.PDF);` aan om een PDF‑versie te genereren.
 
-**Q: Kan ik het werkboek exporteren naar PDF in plaats van XLSX?**  
-A: Ja, roep `workbook.save("WaterfallChart.pdf", SaveFormat.PDF);` aan om een PDF‑versie te genereren.
+### Wat als ik een watervalgrafiek met meer categorieën moet maken?
+Breid het gegevensbereik uit in zowel de waardekolom als de categoriekolom, en werk vervolgens de `add`‑ en `setCategoryData`‑aanroepen bij.
 
-**Q: Wat als ik een watervalgrafiek met meer categorieën moet maken?**  
-A: Breid het gegevensbereik uit in zowel de waardekolom als de categoriekolom, en werk vervolgens de `add`‑ en `setCategoryData`‑aanroepen bij.
+### Is er een manier om positieve en negatieve balken automatisch te formatteren?
+Loop door de `Series`‑collectie en stel de `FillFormat`‑kleur in op basis van het teken van elke waarde; Aspose.Cells laat je conditionele opmaak programmatisch toepassen.
 
-**Q: Is er een manier om positieve en negatieve balken automatisch te formatteren?**  
-A: Loop door de `Series`‑collectie en stel de `FillFormat`‑kleur in op basis van het teken van elke waarde; Aspose.Cells laat je conditionele opmaak programmatisch toepassen.
-
-**Q: Ondersteunt Aspose.Cells dynamische gegevensupdates voor grafieken?**  
-A: Ja. Na het wijzigen van celwaarden hoef je alleen het werkboek opnieuw op te slaan – de grafiek zal automatisch de nieuwe gegevens weergeven.
+### Ondersteunt Aspose.Cells dynamische gegevensupdates voor grafieken?
+Ja. Na het wijzigen van celwaarden hoef je alleen het werkboek opnieuw op te slaan – de grafiek zal automatisch de nieuwe gegevens weergeven.
 
 ---
 

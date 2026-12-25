@@ -146,20 +146,20 @@ Sind Sie bereit, das volle Potenzial von Aspose.Cells auszuprobieren? Beginnen S
 
 ## FAQ-Bereich
 
-1. **Wie erhalte ich eine Aspose.Cells-Lizenz?**
-   - Besuchen [Asposes Kaufseite](https://purchase.aspose.com/buy) für Lizenzierungsoptionen.
-   
-2. **Kann ich Aspose.Cells ohne Lizenz verwenden?**
-   - Ja, allerdings mit Einschränkungen. Beginnen Sie mit einer kostenlosen Testversion.
+**Wie erhalte ich eine Aspose.Cells-Lizenz?**  
+Besuchen [Asposes Kaufseite](https://purchase.aspose.com/buy) für Lizenzierungsoptionen.
 
-3. **Was ist, wenn mein gerendertes PNG leer ist?**
-   - Sicherstellen `opts.setOutputBlankPageWhenNothingToPrint(true);` ist in Ihrer Konfiguration auf „true“ gesetzt.
+**Kann ich Aspose.Cells ohne Lizenz verwenden?**  
+Ja, allerdings mit Einschränkungen. Beginnen Sie mit einer kostenlosen Testversion.
 
-4. **Wie kann ich Probleme mit der Bibliotheksversion beheben?**
-   - Überprüfen Sie, ob im Abhängigkeitsmanager Ihres Projekts (Maven/Gradle) die richtige Aspose.Cells-Version angegeben ist.
+**Was ist, wenn mein gerendertes PNG leer ist?**  
+Sicherstellen `opts.setOutputBlankPageWhenNothingToPrint(true);` ist in Ihrer Konfiguration auf „true“ gesetzt.
 
-5. **Gibt es Leistungstipps für große Excel-Dateien?**
-   - Optimieren Sie, indem Sie Arbeitsblätter einzeln verarbeiten und den Speicher effizient verwalten.
+**Wie kann ich Probleme mit der Bibliotheksversion beheben?**  
+Überprüfen Sie, ob im Abhängigkeitsmanager Ihres Projekts (Maven/Gradle) die richtige Aspose.Cells-Version angegeben ist.
+
+**Gibt es Leistungstipps für große Excel-Dateien?**  
+Optimieren Sie, indem Sie Arbeitsblätter einzeln verarbeiten und den Speicher effizient verwalten.
 
 ## Ressourcen
 

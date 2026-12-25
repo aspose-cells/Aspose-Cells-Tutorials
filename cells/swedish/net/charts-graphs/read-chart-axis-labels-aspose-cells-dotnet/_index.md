@@ -137,16 +137,20 @@ För vidare utforskning kan du överväga att dyka ner i mer avancerade funktion
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Cells för .NET?**
-   - Ett bibliotek utformat för att manipulera Excel-filer programmatiskt i .NET-applikationer.
-2. **Hur hanterar jag stora Excel-filer med Aspose.Cells?**
-   - Bearbeta data i bitar och säkerställa att effektiva minneshanteringsmetoder följs.
-3. **Kan jag använda Aspose.Cells utan produktionslicens?**
-   - En tillfällig eller köpt licens krävs för kommersiell användning utöver provperioden.
-4. **Vad händer om mitt diagramindex inte finns?**
-   - Se till att din kod kontrollerar om diagrammet finns innan du öppnar det för att undvika körtidsfel.
-5. **Hur kan jag anpassa axeletiketter ytterligare?**
-   - Utforska Aspose.Cells-dokumentationen för metoder som möjliggör detaljerad anpassning av diagramelement.
+**Vad är Aspose.Cells för .NET?**  
+Ett bibliotek utformat för att manipulera Excel-filer programmatiskt i .NET-applikationer.
+
+**Hur hanterar jag stora Excel-filer med Aspose.Cells?**  
+Bearbeta data i bitar och säkerställa att effektiva minneshanteringsmetoder följs.
+
+**Kan jag använda Aspose.Cells utan produktionslicens?**  
+En tillfällig eller köpt licens krävs för kommersiell användning utöver provperioden.
+
+**Vad händer om mitt diagramindex inte finns?**  
+Se till att din kod kontrollerar om diagrammet finns innan du öppnar det för att undvika körtidsfel.
+
+**Hur kan jag anpassa axeletiketter ytterligare?**  
+Utforska Aspose.Cells-dokumentationen för metoder som möjliggör detaljerad anpassning av diagramelement.
 
 ## Resurser
 - [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/)

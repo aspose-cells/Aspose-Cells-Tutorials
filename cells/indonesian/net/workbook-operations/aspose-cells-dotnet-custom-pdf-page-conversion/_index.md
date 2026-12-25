@@ -130,16 +130,21 @@ Megtanultad, hogyan használhatod az Aspose.Cells for .NET-et Excel dokumentumok
 Kísérletezzen más funkciókkal, például diagramexportálással vagy képletszámítással a konverziók során, hogy továbbfejlessze alkalmazásait.
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells?**
-   - Egy robusztus függvénykönyvtár a .NET táblázatkezeléshez, amely lehetővé teszi az Excel fájlok kezelését Microsoft Office nélkül.
-2. **Konvertálhatok Excel fájlokat PDF formátumba anélkül, hogy telepítenem kellene a teljes Excel csomagot?**
-   - Igen, az Aspose.Cells lehetővé teszi az Excel fájlokkal való programozott munkát anélkül, hogy az Excelt telepíteni kellene a gépedre.
-3. **Hogyan kezeljem a nagy adathalmazokat a konvertálás során?**
-   - Használjon hatékony memóriakezelési technikákat és kötegelt feldolgozást az optimális teljesítmény érdekében.
-4. **Van-e korlátozás arra vonatkozóan, hogy hány oldalt konvertálhatok?**
-   - Nincs inherens korlát, de nagyon nagy fájlok esetén vegye figyelembe az erőforrás-korlátokat.
-5. **Használható az Aspose.Cells felhőalkalmazásokban?**
-   - Igen, az Aspose olyan felhőalapú API-kat kínál, amelyek zökkenőmentesen integrálhatók a felhőalapú munkafolyamatokba.
+
+**Mi az Aspose.Cells?**  
+Egy robusztus függvénykönyvtár a .NET táblázatkezeléshez, amely lehetővé teszi az Excel fájlok kezelését Microsoft Office nélkül.
+
+**Konvertálhatok Excel fájlokat PDF formátumba anélkül, hogy telepítenem kellene a teljes Excel csomagot?**  
+Igen, az Aspose.Cells lehetővé teszi az Excel fájlokkal való programozott munkát anélkül, hogy az Excelt telepíteni kellene a gépedre.
+
+**Hogyan kezeljem a nagy adathalmazokat a konvertálás során?**  
+Használjon hatékony memóriakezelési technikákat és kötegelt feldolgozást az optimális teljesítmény érdekében.
+
+**Van-e korlátozás arra vonatkozóan, hogy hány oldalt konvertálhatok?**  
+Nincs inherens korlát, de nagyon nagy fájlok esetén vegye figyelembe az erőforrás-korlátokat.
+
+**Használható az Aspose.Cells felhőalkalmazásokban?**  
+Igen, az Aspose olyan felhőalapú API-kat kínál, amelyek zökkenőmentesen integrálhatók a felhőalapú munkafolyamatokba.
 
 ## Erőforrás
 - [Aspose.Cells .NET dokumentáció](https://reference.aspose.com/cells/net/)

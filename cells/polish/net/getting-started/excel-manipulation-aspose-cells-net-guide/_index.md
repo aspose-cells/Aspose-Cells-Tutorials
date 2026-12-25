@@ -177,16 +177,20 @@ W kolejnych krokach rozważ zbadanie innych zaawansowanych funkcji oferowanych p
 
 ## Sekcja FAQ
 
-1. **Jak obsługiwać duże pliki Excela za pomocą Aspose.Cells?**
-   - Aby uzyskać lepszą wydajność, warto rozważyć użycie interfejsów API przesyłania strumieniowego i przetwarzania wsadowego.
-2. **Czy mogę modyfikować tylko wybrane arkusze kalkulacyjne?**
-   - Tak, dostęp do poszczególnych arkuszy roboczych można uzyskać według ich indeksu lub nazwy w skoroszycie. `Worksheets` kolekcja.
-3. **Co zrobić, jeśli w trakcie tworzenia aplikacji napotkam problemy z licencją?**
-   - Upewnij się, że Twoja tymczasowa licencja jest poprawnie skonfigurowana i ważna przez cały okres testowania projektu.
-4. **Czy Aspose.Cells obsługuje złożone formuły programu Excel?**
-   - Oczywiście, obsługuje szeroką gamę typów formuł, w tym funkcje niestandardowe.
-5. **Jak rozwiązywać błędy związane ze zmianami w ustawieniach strony?**
-   - Sprawdź, czy `PageSetup` obiekt nie jest nullem przed próbą modyfikacji jego właściwości.
+**Jak obsługiwać duże pliki Excela za pomocą Aspose.Cells?**  
+Aby uzyskać lepszą wydajność, warto rozważyć użycie interfejsów API przesyłania strumieniowego i przetwarzania wsadowego.
+
+**Czy mogę modyfikować tylko wybrane arkusze kalkulacyjne?**  
+Tak, dostęp do poszczególnych arkuszy roboczych można uzyskać według ich indeksu lub nazwy w skoroszycie. `Worksheets` kolekcja.
+
+**Co zrobić, jeśli w trakcie tworzenia aplikacji napotkam problemy z licencją?**  
+Upewnij się, że Twoja tymczasowa licencja jest poprawnie skonfigurowana i ważna przez cały okres testowania projektu.
+
+**Czy Aspose.Cells obsługuje złożone formuły programu Excel?**  
+Oczywiście, obsługuje szeroką gamę typów formuł, w tym funkcje niestandardowe.
+
+**Jak rozwiązywać błędy związane ze zmianami w ustawieniach strony?**  
+Sprawdź, czy `PageSetup` obiekt nie jest nullem przed próbą modyfikacji jego właściwości.
 
 ## Zasoby
 

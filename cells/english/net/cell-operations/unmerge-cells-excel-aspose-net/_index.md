@@ -132,20 +132,20 @@ In this guide, you've learned how to use Aspose.Cells for .NET to unmerge merged
 
 ## FAQ Section
 
-1. **What versions of .NET does Aspose.Cells support?**
-   - Aspose.Cells supports various .NET Framework and .NET Core versions. Check the [documentation](https://reference.aspose.com/cells/net/) for specifics.
+**What versions of .NET does Aspose.Cells support?**  
+Aspose.Cells supports various .NET Framework and .NET Core versions. Check the [documentation](https://reference.aspose.com/cells/net/) for specifics.
 
-2. **How can I get a temporary license for Aspose.Cells?**
-   - Apply for a temporary license via the [purchase page](https://purchase.aspose.com/temporary-license/).
+**How can I get a temporary license for Aspose.Cells?**  
+Apply for a temporary license via the [purchase page](https://purchase.aspose.com/temporary-license/).
 
-3. **Can I unmerge cells in large Excel files without performance issues?**
-   - Yes, by optimizing memory usage and processing only necessary parts of the workbook.
+**Can I unmerge cells in large Excel files without performance issues?**  
+Yes, by optimizing memory usage and processing only necessary parts of the workbook.
 
-4. **Is Aspose.Cells compatible with cloud-based applications?**
-   - Absolutely, it can be integrated into various environments, including cloud services.
+**Is Aspose.Cells compatible with cloud-based applications?**  
+Absolutely, it can be integrated into various environments, including cloud services.
 
-5. **Where can I find more advanced features of Aspose.Cells?**
-   - Dive deeper into [Aspose's documentation](https://reference.aspose.com/cells/net/) for a comprehensive understanding of its capabilities.
+**Where can I find more advanced features of Aspose.Cells?**  
+Dive deeper into [Aspose's documentation](https://reference.aspose.com/cells/net/) for a comprehensive understanding of its capabilities.
 
 ## Resources
 - **Documentation**: [Aspose.Cells .NET Reference](https://reference.aspose.com/cells/net/)

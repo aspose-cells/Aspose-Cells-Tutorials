@@ -174,19 +174,6 @@ Você agora domina **como copiar gráfico** entre planilhas usando Aspose.Cells 
 
 Pronto para colocar seu conhecimento em prática? [Experimente implementar a solução agora](https://reference.aspose.com/cells/java/).
 
-## Seção de Perguntas Frequentes
-
-1. **Para que serve o Aspose.Cells para Java?**  
-   - É uma biblioteca que permite criar, modificar e converter arquivos Excel programaticamente.  
-2. **Posso usar o Aspose.Cells em aplicações comerciais?**  
-   - Sim, mas certifique‑se de possuir a licença apropriada.  
-3. **Como lidar com arquivos Excel grandes usando o Aspose.Cells?**  
-   - Use técnicas de gerenciamento de memória, como descartar objetos não utilizados.  
-4. **É possível copiar gráficos entre workbooks?**  
-   - Embora este tutorial cubra a cópia dentro de um workbook, métodos semelhantes se aplicam a operações entre workbooks.  
-5. **Quais são os requisitos de sistema para usar o Aspose.Cells?**  
-   - Um SDK Java compatível e uma IDE que suporte desenvolvimento Java.  
-
 ## Perguntas Frequentes
 
 **Q: O método `addCopy` preserva a formatação do gráfico?**  
@@ -203,6 +190,21 @@ A: Exporte o gráfico como imagem usando `chart.toImage()` e então insira‑a n
 
 **Q: Quais versões do Java são suportadas?**  
 A: Aspose.Cells para Java suporta JDK 8 e posteriores.
+
+**Q: Para que serve o Aspose.Cells para Java?**  
+A: É uma biblioteca que permite criar, modificar e converter arquivos Excel programaticamente.  
+
+**Q: Posso usar o Aspose.Cells em aplicações comerciais?**  
+A: Sim, mas certifique‑se de possuir a licença apropriada.  
+
+**Q: Como lidar com arquivos Excel grandes usando o Aspose.Cells?**  
+A: Use técnicas de gerenciamento de memória, como descartar objetos não utilizados.  
+
+**Q: É possível copiar gráficos entre workbooks?**  
+A: Embora este tutorial cubra a cópia dentro de um workbook, métodos semelhantes se aplicam a operações entre workbooks.  
+
+**Q: Quais são os requisitos de sistema para usar o Aspose.Cells?**  
+A: Um SDK Java compatível e uma IDE que suporte desenvolvimento Java.  
 
 ## Recursos
 - [Aspose.Cells Documentation](https://reference.aspose.com/cells/java/)

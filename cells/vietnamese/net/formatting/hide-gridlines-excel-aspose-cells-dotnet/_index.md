@@ -123,16 +123,21 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách sử dụng A
 **Các bước tiếp theo**:Thử nghiệm các tính năng khác do Aspose.Cells cung cấp, như thao tác dữ liệu hoặc lập biểu đồ, để cải thiện hơn nữa các tệp Excel của bạn.
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Cells dành cho .NET là gì?**
-   - Đây là thư viện cho phép các nhà phát triển thao tác các tệp Excel theo chương trình trong các ứng dụng C# và .NET.
-2. **Tôi có cần giấy phép để sử dụng Aspose.Cells không?**
-   - Mặc dù bạn có thể bắt đầu bằng bản dùng thử miễn phí, nhưng bạn vẫn cần phải có giấy phép để tiếp tục sử dụng hoặc sử dụng nâng cao.
-3. **Làm thế nào để thiết lập Aspose.Cells trong dự án của tôi?**
-   - Cài đặt thông qua .NET CLI hoặc Package Manager Console như minh họa ở trên.
-4. **Tôi có thể ẩn đường lưới khỏi tất cả các trang tính cùng một lúc không?**
-   - Hiện tại, bạn cần truy cập từng bảng tính riêng lẻ và thiết lập `IsGridlinesVisible` thành sai.
-5. **Một số tùy chọn tùy chỉnh khác trong Aspose.Cells là gì?**
-   - Bạn có thể định dạng ô, tạo biểu đồ, áp dụng công thức và nhiều chức năng khác.
+
+**Aspose.Cells dành cho .NET là gì?**  
+Đây là thư viện cho phép các nhà phát triển thao tác các tệp Excel theo chương trình trong các ứng dụng C# và .NET.
+
+**Tôi có cần giấy phép để sử dụng Aspose.Cells không?**  
+Mặc dù bạn có thể bắt đầu bằng bản dùng thử miễn phí, nhưng bạn vẫn cần phải có giấy phép để tiếp tục sử dụng hoặc sử dụng nâng cao.
+
+**Làm thế nào để thiết lập Aspose.Cells trong dự án của tôi?**  
+Cài đặt thông qua .NET CLI hoặc Package Manager Console như minh họa ở trên.
+
+**Tôi có thể ẩn đường lưới khỏi tất cả các trang tính cùng một lúc không?**  
+Hiện tại, bạn cần truy cập từng bảng tính riêng lẻ và thiết lập `IsGridlinesVisible` thành sai.
+
+**Một số tùy chọn tùy chỉnh khác trong Aspose.Cells là gì?**  
+Bạn có thể định dạng ô, tạo biểu đồ, áp dụng công thức và nhiều chức năng khác.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/cells/net/)

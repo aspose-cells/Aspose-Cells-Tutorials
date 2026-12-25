@@ -147,16 +147,21 @@ Du har nu bemästrat processen att separera celler med hjälp av Aspose.Cells f�
 Redo att utveckla dina kunskaper ytterligare? Försök att implementera den här lösningen i ditt nästa projekt!
 
 ## FAQ-sektion
-1. **Vad är den primära användningen av Aspose.Cells för Java?**
-   - Den används för att läsa, skriva och manipulera Excel-filer programmatiskt.
-2. **Kan jag avsammanfoga alla celler samtidigt?**
-   - Ja, genom att iterera över alla sammanslagna cellområden som visas i den här guiden.
-3. **Hur hanterar jag stora Excel-filer effektivt?**
-   - Optimera minnesanvändningen genom att bearbeta data i mindre segment.
-4. **Krävs en licens för att använda Aspose.Cells Java?**
-   - En gratis provperiod är tillgänglig, men för omfattande användning rekommenderas det att skaffa en licens.
-5. **Var kan jag hitta fler resurser om Aspose.Cells?**
-   - Besök [Aspose-dokumentation](https://reference.aspose.com/cells/java/) för omfattande guider och exempel.
+
+**Vad är den primära användningen av Aspose.Cells för Java?**  
+Den används för att läsa, skriva och manipulera Excel-filer programmatiskt.
+
+**Kan jag avsammanfoga alla celler samtidigt?**  
+Ja, genom att iterera över alla sammanslagna cellområden som visas i den här guiden.
+
+**Hur hanterar jag stora Excel-filer effektivt?**  
+Optimera minnesanvändningen genom att bearbeta data i mindre segment.
+
+**Krävs en licens för att använda Aspose.Cells Java?**  
+En gratis provperiod är tillgänglig, men för omfattande användning rekommenderas det att skaffa en licens.
+
+**Var kan jag hitta fler resurser om Aspose.Cells?**  
+Besök [Aspose-dokumentation](https://reference.aspose.com/cells/java/) för omfattande guider och exempel.
 
 ## Resurser
 - **Dokumentation:** Utforska detaljerade guider på [Aspose-dokumentation](https://reference.aspose.com/cells/java/).

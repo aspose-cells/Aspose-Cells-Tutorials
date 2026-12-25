@@ -172,16 +172,20 @@ Gotowy na więcej? Poznaj zaawansowane funkcje, takie jak wykresy i walidacja da
 
 ## Sekcja FAQ
 
-1. **Jak obsługiwać duże zbiory danych za pomocą Aspose.Cells?**
-   - Wykorzystaj strumienie i przetwarzanie wsadowe do efektywnego zarządzania pamięcią.
-2. **Czy mogę używać Aspose.Cells z innymi frameworkami Java?**
-   - Tak, integruje się bezproblemowo ze Spring Boot, Hibernate itp.
-3. **Czym są SmartMarkers?**
-   - Umożliwiają dynamiczne wiązanie danych w szablonach Excela za pomocą specjalnych znaczników.
-4. **Jak rozwiązywać problemy występujące w trakcie przetwarzania?**
-   - Sprawdź, czy składnia znaczników jest brakująca lub nieprawidłowa i upewnij się, że wszystkie zależności są poprawnie skonfigurowane.
-5. **Czy Aspose.Cells nadaje się do zastosowań wymagających wysokiej wydajności?**
-   - Tak, przy zastosowaniu odpowiednich technik optymalizacji, takich jak te wymienione powyżej.
+**Jak obsługiwać duże zbiory danych za pomocą Aspose.Cells?**  
+Wykorzystaj strumienie i przetwarzanie wsadowe do efektywnego zarządzania pamięcią.
+
+**Czy mogę używać Aspose.Cells z innymi frameworkami Java?**  
+Tak, integruje się bezproblemowo ze Spring Boot, Hibernate itp.
+
+**Czym są SmartMarkers?**  
+Umożliwiają dynamiczne wiązanie danych w szablonach Excela za pomocą specjalnych znaczników.
+
+**Jak rozwiązywać problemy występujące w trakcie przetwarzania?**  
+Sprawdź, czy składnia znaczników jest brakująca lub nieprawidłowa i upewnij się, że wszystkie zależności są poprawnie skonfigurowane.
+
+**Czy Aspose.Cells nadaje się do zastosowań wymagających wysokiej wydajności?**  
+Tak, przy zastosowaniu odpowiednich technik optymalizacji, takich jak te wymienione powyżej.
 
 ## Zasoby
 

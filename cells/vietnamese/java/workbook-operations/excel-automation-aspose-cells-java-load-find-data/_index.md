@@ -131,20 +131,21 @@ Bây giờ, bạn đã có thể thoải mái tải các tệp Excel vào sổ l
 **Các bước tiếp theo:** Khám phá đầy đủ các khả năng của Aspose.Cells bằng cách tìm hiểu sâu hơn về nó [tài liệu](https://reference.aspose.com/cells/java/). Hãy cân nhắc thử nghiệm các tính năng nâng cao hơn để mở rộng bộ công cụ tự động hóa của bạn.
 
 ## Phần Câu hỏi thường gặp (H2)
-1. **Làm thế nào tôi có thể sử dụng Aspose.Cells trong một dự án không phải Maven?**
-   - Tải JAR từ [Trang tải xuống Aspose](https://releases.aspose.com/cells/java/) và đưa nó vào classpath của bạn theo cách thủ công.
 
-2. **Nếu tiêu chí tìm kiếm của tôi không khớp với bất kỳ ô nào thì sao?**
-   - Các `find` phương thức trả về null nếu không tìm thấy kết quả khớp. Luôn kiểm tra null trước khi sử dụng đối tượng ô được trả về.
+**Làm thế nào tôi có thể sử dụng Aspose.Cells trong một dự án không phải Maven?**  
+Tải JAR từ [Trang tải xuống Aspose](https://releases.aspose.com/cells/java/) và đưa nó vào classpath của bạn theo cách thủ công.
 
-3. **Tôi có thể sử dụng Aspose.Cells cho các định dạng bảng tính khác như XLSX không?**
-   - Có, Aspose.Cells hỗ trợ nhiều định dạng tệp Excel bao gồm `.xls`, `.xlsx`và nhiều hơn nữa.
+**Nếu tiêu chí tìm kiếm của tôi không khớp với bất kỳ ô nào thì sao?**  
+Các `find` phương thức trả về null nếu không tìm thấy kết quả khớp. Luôn kiểm tra null trước khi sử dụng đối tượng ô được trả về.
 
-4. **Làm thế nào để xử lý các tệp lớn một cách hiệu quả bằng Aspose.Cells?**
-   - Tối ưu hóa việc sử dụng bộ nhớ bằng cách xử lý dữ liệu theo từng phần hoặc sử dụng API phát trực tuyến của Aspose nếu có.
+**Tôi có thể sử dụng Aspose.Cells cho các định dạng bảng tính khác như XLSX không?**  
+Có, Aspose.Cells hỗ trợ nhiều định dạng tệp Excel bao gồm `.xls`, `.xlsx`và nhiều hơn nữa.
 
-5. **Tôi nên thực hiện các bước khắc phục sự cố nào nếu gặp lỗi trong quá trình thiết lập?**
-   - Đảm bảo tất cả các phụ thuộc được thêm đúng cách, đường dẫn chính xác và giấy phép được cấu hình đúng cách.
+**Làm thế nào để xử lý các tệp lớn một cách hiệu quả bằng Aspose.Cells?**  
+Tối ưu hóa việc sử dụng bộ nhớ bằng cách xử lý dữ liệu theo từng phần hoặc sử dụng API phát trực tuyến của Aspose nếu có.
+
+**Tôi nên thực hiện các bước khắc phục sự cố nào nếu gặp lỗi trong quá trình thiết lập?**  
+Đảm bảo tất cả các phụ thuộc được thêm đúng cách, đường dẫn chính xác và giấy phép được cấu hình đúng cách.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/cells/java/)

@@ -153,20 +153,20 @@ Az Aspose.Cells további funkcióinak felfedezéséhez érdemes áttanulmányozn
 
 ## GYIK szekció
 
-1. **Hogyan biztosíthatom a Java és a .NET projektek kompatibilitását?**
-   - Használjon platformfüggetlen könyvtárakat, mint például az Aspose.Cells for .NET, amelyek támogatják a környezetek közötti integrációt.
-   
-2. **Exportálhatok összetett adattípusokat Excelbe?**
-   - Igen, az Aspose.Cells különféle adattípusokat és összetett struktúrákat támogat.
+**Hogyan biztosíthatom a Java és a .NET projektek kompatibilitását?**  
+Használjon platformfüggetlen könyvtárakat, mint például az Aspose.Cells for .NET, amelyek támogatják a környezetek közötti integrációt.
 
-3. **Mi van, ha az adattáblám több mint 1000 sorból áll?**
-   - Fontolja meg a kötegelt feldolgozás használatát a nagy adathalmazok hatékony kezeléséhez.
+**Exportálhatok összetett adattípusokat Excelbe?**  
+Igen, az Aspose.Cells különféle adattípusokat és összetett struktúrákat támogat.
 
-4. **Van mód az Excel kimeneti formátumának testreszabására?**
-   - Abszolút! Az Aspose.Cells-ben formázhatod a cellákat, képleteket adhatsz hozzá és diagramokat hozhatsz létre.
+**Mi van, ha az adattáblám több mint 1000 sorból áll?**  
+Fontolja meg a kötegelt feldolgozás használatát a nagy adathalmazok hatékony kezeléséhez.
 
-5. **Hogyan kezeljem a kivételeket az adatexportálás során?**
-   - Implementálj try-catch blokkokat a kódod köré a hibák szabályos kezelése érdekében.
+**Van mód az Excel kimeneti formátumának testreszabására?**  
+Abszolút! Az Aspose.Cells-ben formázhatod a cellákat, képleteket adhatsz hozzá és diagramokat hozhatsz létre.
+
+**Hogyan kezeljem a kivételeket az adatexportálás során?**  
+Implementálj try-catch blokkokat a kódod köré a hibák szabályos kezelése érdekében.
 
 ## Erőforrás
 

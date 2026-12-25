@@ -130,16 +130,21 @@ W tym przewodniku dowiedziałeś się, jak wykorzystać Aspose.Cells dla .NET do
 Aby lepiej poznać możliwości Aspose.Cells, rozważ zagłębienie się w bardziej zaawansowane funkcje, takie jak formatowanie warunkowe i manipulacja wykresami. Spróbuj wdrożyć te umiejętności w swoim kolejnym projekcie i zobacz, jak usprawniają one Twój przepływ pracy!
 
 ## Sekcja FAQ
-1. **Jak zastosować ochronę do wielu wierszy?**
-   - Używać `ApplyRowStyle` w pętli dla każdego wiersza, który chcesz zablokować.
-2. **Czy mogę chronić jednocześnie wiersze i kolumny?**
-   - Tak, w razie potrzeby połącz pokazane tutaj techniki, aby zabezpieczyć zarówno rzędy, jak i kolumny.
-3. **Czy można selektywnie odblokować określone komórki w zablokowanym rzędzie?**
-   - Oczywiście, stosuj style bezpośrednio do konkretnych komórek, nawet w chronionych wierszach.
-4. **Jakie są najczęstsze problemy przy ustawianiu ochrony?**
-   - Sprawdź, czy wszystkie niezbędne licencje i uprawnienia są ustawione poprawnie; w przeciwnym razie ochrona może nie działać zgodnie z oczekiwaniami.
-5. **Jak mogę mieć pewność, że moja aplikacja będzie wydajnie obsługiwać duże pliki Excela za pomocą Aspose.Cells?**
-   - Stosuj najlepsze praktyki zarządzania pamięcią, np. niezwłocznie pozbuj się nieużywanych obiektów.
+
+**Jak zastosować ochronę do wielu wierszy?**  
+Używać `ApplyRowStyle` w pętli dla każdego wiersza, który chcesz zablokować.
+
+**Czy mogę chronić jednocześnie wiersze i kolumny?**  
+Tak, w razie potrzeby połącz pokazane tutaj techniki, aby zabezpieczyć zarówno rzędy, jak i kolumny.
+
+**Czy można selektywnie odblokować określone komórki w zablokowanym rzędzie?**  
+Oczywiście, stosuj style bezpośrednio do konkretnych komórek, nawet w chronionych wierszach.
+
+**Jakie są najczęstsze problemy przy ustawianiu ochrony?**  
+Sprawdź, czy wszystkie niezbędne licencje i uprawnienia są ustawione poprawnie; w przeciwnym razie ochrona może nie działać zgodnie z oczekiwaniami.
+
+**Jak mogę mieć pewność, że moja aplikacja będzie wydajnie obsługiwać duże pliki Excela za pomocą Aspose.Cells?**  
+Stosuj najlepsze praktyki zarządzania pamięcią, np. niezwłocznie pozbuj się nieużywanych obiektów.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/)

@@ -137,16 +137,20 @@ Kini Anda tahu cara menerapkan efek bayangan menggunakan Aspose.Cells untuk Java
 
 ## GYIK szekció
 
-1. **Bagaimana cara menerapkan efek bayangan ke beberapa bentuk?**
-   - Ulangi koleksi bentuk dan terapkan `ShadowEffect` untuk setiap bentuk.
-2. **Bisakah saya menyesuaikan warna bayangan di Aspose.Cells?**
-   - Igen, használd a `setColor()` módszer bekapcsolva `ShadowEffect`.
-3. **Bagaimana jika buku kerja saya tidak tersimpan dengan benar setelah menerapkan efek?**
-   - Pastikan jalur berkas Anda benar dan Anda memiliki izin menulis.
-4. **Hogyan kezelhetek nagyméretű Excel fájlokat hatékonyan az Aspose.Cells segítségével?**
-   - Gunakan teknik yang menghemat memori, seperti pemrosesan data streaming.
-5. **Apakah mungkin untuk menerapkan efek visual lain menggunakan Aspose.Cells?**
-   - Tentu saja! Jelajahi isian gradien, efek 3D, dan banyak lagi di [Aspose dokumentáció](https://reference.aspose.com/cells/java/).
+**Bagaimana cara menerapkan efek bayangan ke beberapa bentuk?**  
+Ulangi koleksi bentuk dan terapkan `ShadowEffect` untuk setiap bentuk.
+
+**Bisakah saya menyesuaikan warna bayangan di Aspose.Cells?**  
+Igen, használd a `setColor()` módszer bekapcsolva `ShadowEffect`.
+
+**Bagaimana jika buku kerja saya tidak tersimpan dengan benar setelah menerapkan efek?**  
+Pastikan jalur berkas Anda benar dan Anda memiliki izin menulis.
+
+**Hogyan kezelhetek nagyméretű Excel fájlokat hatékonyan az Aspose.Cells segítségével?**  
+Gunakan teknik yang menghemat memori, seperti pemrosesan data streaming.
+
+**Apakah mungkin untuk menerapkan efek visual lain menggunakan Aspose.Cells?**  
+Tentu saja! Jelajahi isian gradien, efek 3D, dan banyak lagi di [Aspose dokumentáció](https://reference.aspose.com/cells/java/).
 
 ## Erőforrás
 

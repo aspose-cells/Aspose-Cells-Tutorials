@@ -160,20 +160,20 @@ Ya aprendió a establecer la altura de las filas en archivos de Excel con Aspose
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cuál es la mejor manera de instalar Aspose.Cells para Java?**
-   - Utilice dependencias de Maven o Gradle para una integración perfecta en su proceso de compilación.
+**¿Cuál es la mejor manera de instalar Aspose.Cells para Java?**  
+Utilice dependencias de Maven o Gradle para una integración perfecta en su proceso de compilación.
 
-2. **¿Puedo establecer alturas de fila dinámicamente en función del contenido?**
-   - Sí, puede calcular y ajustar la altura de las filas mediante programación analizando el tamaño del contenido.
+**¿Puedo establecer alturas de fila dinámicamente en función del contenido?**  
+Sí, puede calcular y ajustar la altura de las filas mediante programación analizando el tamaño del contenido.
 
-3. **¿Qué pasa si mi archivo de Excel es demasiado grande para manejarlo de manera eficiente?**
-   - Considere optimizar la estructura del libro de trabajo o procesar los datos en fragmentos.
+**¿Qué pasa si mi archivo de Excel es demasiado grande para manejarlo de manera eficiente?**  
+Considere optimizar la estructura del libro de trabajo o procesar los datos en fragmentos.
 
-4. **¿Cómo adquiero una licencia temporal para Aspose.Cells?**
-   - Visita el [Página de Licencia Temporal](https://purchase.aspose.com/temporary-license/) en su sitio web.
+**¿Cómo adquiero una licencia temporal para Aspose.Cells?**  
+Visita el [Página de Licencia Temporal](https://purchase.aspose.com/temporary-license/) en su sitio web.
 
-5. **¿Dónde puedo encontrar más ejemplos del uso de Aspose.Cells para Java?**
-   - El [Documentación de Aspose](https://reference.aspose.com/cells/java/) Es un gran recurso para obtener guías detalladas y ejemplos de código.
+**¿Dónde puedo encontrar más ejemplos del uso de Aspose.Cells para Java?**  
+El [Documentación de Aspose](https://reference.aspose.com/cells/java/) Es un gran recurso para obtener guías detalladas y ejemplos de código.
 
 ## Recursos
 

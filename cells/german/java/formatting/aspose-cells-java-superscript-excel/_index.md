@@ -157,16 +157,20 @@ Implementieren Sie diese Lösung in Ihrem nächsten Projekt, um die Dokumentenve
 
 ## FAQ-Bereich
 
-1. **Wie wende ich eine tiefgestellte Formatierung an?**
-   - Ähnlich wie bei hochgestellten Zeichen, `font.setSubscript(true)` vom Schriftstil der Zelle.
-2. **Kann ich die Schriftgröße und -farbe sowie die hochgestellte Schrift ändern?**
-   - Ja, ändern Sie andere Eigenschaften des `Font` Objekt wie `setSize()` oder `setColor()` bevor Sie den Stil festlegen.
-3. **Was ist, wenn meine Arbeitsmappe nicht richtig gespeichert wird?**
-   - Stellen Sie sicher, dass Sie über Schreibberechtigungen für das Verzeichnis verfügen, in dem Ihre Anwendung versucht, die Datei zu speichern.
-4. **Wie kann ich einen Zellbereich hochstellen?**
-   - Iterieren Sie über den gewünschten Zellbereich und wenden Sie die Formatierung einzeln an.
-5. **Ist Aspose.Cells kostenlos?**
-   - Es ist eine kostenlose Testversion mit Einschränkungen verfügbar. Für den vollständigen Zugriff sollten Sie eine Lizenz erwerben.
+**Wie wende ich eine tiefgestellte Formatierung an?**  
+Ähnlich wie bei hochgestellten Zeichen, `font.setSubscript(true)` vom Schriftstil der Zelle.
+
+**Kann ich die Schriftgröße und -farbe sowie die hochgestellte Schrift ändern?**  
+Ja, ändern Sie andere Eigenschaften des `Font` Objekt wie `setSize()` oder `setColor()` bevor Sie den Stil festlegen.
+
+**Was ist, wenn meine Arbeitsmappe nicht richtig gespeichert wird?**  
+Stellen Sie sicher, dass Sie über Schreibberechtigungen für das Verzeichnis verfügen, in dem Ihre Anwendung versucht, die Datei zu speichern.
+
+**Wie kann ich einen Zellbereich hochstellen?**  
+Iterieren Sie über den gewünschten Zellbereich und wenden Sie die Formatierung einzeln an.
+
+**Ist Aspose.Cells kostenlos?**  
+Es ist eine kostenlose Testversion mit Einschränkungen verfügbar. Für den vollständigen Zugriff sollten Sie eine Lizenz erwerben.
 
 ## Ressourcen
 

@@ -168,20 +168,20 @@ Gotowy do wdrożenia tych rozwiązań w swoich projektach? Przejdź do [Dokument
 
 ## Sekcja FAQ
 
-1. **Co się stanie, jeśli nie ustawię licencji dla Aspose.Cells?**
-   - Bez ważnej licencji Aspose.Cells działa w trybie ewaluacyjnym, z pewnymi ograniczeniami dotyczącymi funkcji i rozmiaru pliku.
+**Co się stanie, jeśli nie ustawię licencji dla Aspose.Cells?**  
+Bez ważnej licencji Aspose.Cells działa w trybie ewaluacyjnym, z pewnymi ograniczeniami dotyczącymi funkcji i rozmiaru pliku.
 
-2. **Czy mogę uaktualnić licencję po zakupie?**
-   - Tak, możesz odnowić lub zaktualizować licencję za pośrednictwem witryny Aspose w celu przedłużenia wsparcia lub uaktualnienia wersji.
+**Czy mogę uaktualnić licencję po zakupie?**  
+Tak, możesz odnowić lub zaktualizować licencję za pośrednictwem witryny Aspose w celu przedłużenia wsparcia lub uaktualnienia wersji.
 
-3. **Gdzie znajdę szczegółową dokumentację zaawansowanych funkcji?**
-   - Szczegółowe przewodniki i odniesienia do API są dostępne pod adresem [Dokumentacja Aspose](https://reference.aspose.com/cells/java/).
+**Gdzie znajdę szczegółową dokumentację zaawansowanych funkcji?**  
+Szczegółowe przewodniki i odniesienia do API są dostępne pod adresem [Dokumentacja Aspose](https://reference.aspose.com/cells/java/).
 
-4. **Co zrobić, jeśli moja aplikacja zgłosi błąd licencjonowania?**
-   - Sprawdź ścieżkę pliku licencji, upewnij się, że wersja Aspose.Cells jest zgodna z licencją i potwierdź, że została ona prawidłowo zastosowana.
+**Co zrobić, jeśli moja aplikacja zgłosi błąd licencjonowania?**  
+Sprawdź ścieżkę pliku licencji, upewnij się, że wersja Aspose.Cells jest zgodna z licencją i potwierdź, że została ona prawidłowo zastosowana.
 
-5. **Jak mogę uzyskać pomoc, jeśli napotkam problemy?**
-   - Odwiedź [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9) o pomoc ze strony członków społeczności i oficjalnego personelu pomocniczego.
+**Jak mogę uzyskać pomoc, jeśli napotkam problemy?**  
+Odwiedź [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9) o pomoc ze strony członków społeczności i oficjalnego personelu pomocniczego.
 
 ## Zasoby
 - **Dokumentacja**:Zanurz się głębiej w funkcjach Aspose.Cells na [Dokumentacja Aspose](https://reference.aspose.com/cells/java/).

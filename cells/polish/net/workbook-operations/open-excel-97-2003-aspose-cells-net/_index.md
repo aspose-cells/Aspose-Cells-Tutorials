@@ -152,20 +152,20 @@ Spróbuj zastosować to rozwiązanie w swoich projektach i zobacz, jak ułatwi o
 
 ## Sekcja FAQ (H2)
 
-1. **Jak przekonwertować plik Excel 97-2003 na nowszy format?**
-   - Użyj `Workbook.Save` metoda z innym formatem pliku, takim jak `SaveFormat.Xlsx`.
+**Jak przekonwertować plik Excel 97-2003 na nowszy format?**  
+Użyj `Workbook.Save` metoda z innym formatem pliku, takim jak `SaveFormat.Xlsx`.
 
-2. **Czy Aspose.Cells radzi sobie z uszkodzonymi plikami Excela?**
-   - Zapewnia niezawodną obsługę błędów, ale zawsze gwarantuje integralność danych przed przetworzeniem.
+**Czy Aspose.Cells radzi sobie z uszkodzonymi plikami Excela?**  
+Zapewnia niezawodną obsługę błędów, ale zawsze gwarantuje integralność danych przed przetworzeniem.
 
-3. **Czy Aspose.Cells obsługuje wielowątkowość?**
-   - Chociaż Aspose.Cells jest bezpieczny dla wątków, operacje na tej samej instancji skoroszytu powinny być zarządzane ostrożnie.
+**Czy Aspose.Cells obsługuje wielowątkowość?**  
+Chociaż Aspose.Cells jest bezpieczny dla wątków, operacje na tej samej instancji skoroszytu powinny być zarządzane ostrożnie.
 
-4. **Jakie typowe problemy występują przy otwieraniu plików Excel za pomocą Aspose.Cells?**
-   - Nieprawidłowe ścieżki plików i nieobsługiwane formaty mogą powodować błędy; upewnij się, że są poprawne `LoadOptions` są używane.
+**Jakie typowe problemy występują przy otwieraniu plików Excel za pomocą Aspose.Cells?**  
+Nieprawidłowe ścieżki plików i nieobsługiwane formaty mogą powodować błędy; upewnij się, że są poprawne `LoadOptions` są używane.
 
-5. **Jak mogę uaktualnić licencję próbną do wersji pełnej?**
-   - Odwiedzać [Strona zakupów Aspose](https://purchase.aspose.com/buy) aby zakupić licencję lub skontaktować się z działem sprzedaży, aby uzyskać więcej szczegółów.
+**Jak mogę uaktualnić licencję próbną do wersji pełnej?**  
+Odwiedzać [Strona zakupów Aspose](https://purchase.aspose.com/buy) aby zakupić licencję lub skontaktować się z działem sprzedaży, aby uzyskać więcej szczegółów.
 
 ## Zasoby
 

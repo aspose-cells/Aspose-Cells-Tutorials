@@ -111,16 +111,21 @@ Sie haben nun gelernt, wie Sie mit Aspose.Cells für .NET Schriftarten aus einer
 **Nächste Schritte**: Versuchen Sie, dieses Wissen in einem eigenen Projekt anzuwenden, um die Vorteile aus erster Hand zu erleben!
 
 ## FAQ-Bereich
-1. **Was ist Aspose.Cells für .NET?**
-   - Eine umfassende Bibliothek zur programmgesteuerten Bearbeitung von Excel-Dateien in .NET-Anwendungen.
-2. **Kann ich Aspose.Cells mit anderen Programmiersprachen verwenden?**
-   - Ja, Aspose bietet Bibliotheken für Java, Python und mehr. Weitere Informationen finden Sie in der Dokumentation.
-3. **Was sind die Systemanforderungen für die Verwendung von Aspose.Cells?**
-   - Erfordert eine kompatible .NET-Umgebung (Framework oder Core), die auf Ihrem Computer installiert ist.
-4. **Wie kann ich mit Aspose.Cells große Excel-Dateien effizient verarbeiten?**
-   - Nutzen Sie speichereffiziente Methoden und entsorgen Sie Objekte, wenn sie nicht benötigt werden, um die Leistung zu optimieren.
-5. **Gibt es Unterstützung für das Extrahieren von Bildern zusammen mit Schriftarten?**
-   - Ja, Aspose.Cells bietet umfangreiche Funktionen zum Verwalten aller Arbeitsmappenelemente, einschließlich Bilder.
+
+**Was ist Aspose.Cells für .NET?**  
+Eine umfassende Bibliothek zur programmgesteuerten Bearbeitung von Excel-Dateien in .NET-Anwendungen.
+
+**Kann ich Aspose.Cells mit anderen Programmiersprachen verwenden?**  
+Ja, Aspose bietet Bibliotheken für Java, Python und mehr. Weitere Informationen finden Sie in der Dokumentation.
+
+**Was sind die Systemanforderungen für die Verwendung von Aspose.Cells?**  
+Erfordert eine kompatible .NET-Umgebung (Framework oder Core), die auf Ihrem Computer installiert ist.
+
+**Wie kann ich mit Aspose.Cells große Excel-Dateien effizient verarbeiten?**  
+Nutzen Sie speichereffiziente Methoden und entsorgen Sie Objekte, wenn sie nicht benötigt werden, um die Leistung zu optimieren.
+
+**Gibt es Unterstützung für das Extrahieren von Bildern zusammen mit Schriftarten?**  
+Ja, Aspose.Cells bietet umfangreiche Funktionen zum Verwalten aller Arbeitsmappenelemente, einschließlich Bilder.
 
 ## Ressourcen
 - [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/)

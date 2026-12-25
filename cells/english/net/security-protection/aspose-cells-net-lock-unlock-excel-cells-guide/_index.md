@@ -206,20 +206,20 @@ Ready to implement these solutions? Try it out and see how Aspose.Cells for .NET
 
 ## FAQ Section
 
-1. **How do I obtain a temporary license for Aspose.Cells?**
-   - Visit the [Temporary License Page](https://purchase.aspose.com/temporary-license/) and follow the instructions to apply.
+**How do I obtain a temporary license for Aspose.Cells?**  
+Visit the [Temporary License Page](https://purchase.aspose.com/temporary-license/) and follow the instructions to apply.
 
-2. **Can I lock only specific rows instead of entire columns?**
-   - Yes, use `sheet.Cells.Rows[index].SetStyle(lockStyle);` to lock individual rows.
+**Can I lock only specific rows instead of entire columns?**  
+Yes, use `sheet.Cells.Rows[index].SetStyle(lockStyle);` to lock individual rows.
 
-3. **What happens if I try to unlock a cell that's already unlocked?**
-   - The operation has no adverse effect; it simply reaffirms the cell’s state.
+**What happens if I try to unlock a cell that's already unlocked?**  
+The operation has no adverse effect; it simply reaffirms the cell’s state.
 
-4. **Is there a limit on how many cells I can lock in a worksheet?**
-   - Aspose.Cells doesn’t impose specific limits, but consider performance implications when locking numerous cells.
+**Is there a limit on how many cells I can lock in a worksheet?**  
+Aspose.Cells doesn’t impose specific limits, but consider performance implications when locking numerous cells.
 
-5. **Can I integrate Aspose.Cells with other programming languages or platforms?**
-   - Yes, Aspose.Cells is available for various platforms including Java, Python, and more.
+**Can I integrate Aspose.Cells with other programming languages or platforms?**  
+Yes, Aspose.Cells is available for various platforms including Java, Python, and more.
 
 ## Resources
 

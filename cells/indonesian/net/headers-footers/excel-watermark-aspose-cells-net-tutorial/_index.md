@@ -144,16 +144,21 @@ Dengan menguasai penggunaan Aspose.Cells for .NET untuk menambahkan tanda air da
 Fedezze fel a további testreszabási lehetőségeket a [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/) atau mencoba mengintegrasikan fungsi ini ke dalam sistem yang lebih besar yang memerlukan manajemen dokumen yang kuat.
 
 ## GYIK szekció
-1. **Bagaimana cara mengubah teks tanda air?**
-   - Ubah parameter kedua dari `AddTextEffect()` metode dengan teks yang Anda inginkan.
-2. **Bisakah saya menggunakan font yang berbeda untuk tanda air saya?**
-   - Ya, tentukan font apa pun dengan mengubah parameter ketiga di `AddTextEffect()`.
-3. **Bagaimana jika file Excel saya besar dan pemuatannya lambat?**
-   - Pertimbangkan untuk mengoptimalkan kode Anda untuk memuat hanya bagian-bagian yang diperlukan dari buku kerja atau menggunakan opsi penyetelan kinerja yang tersedia di Aspose.Cells.
-4. **Bisakah tanda air dihilangkan nanti?**
-   - Ya, Anda dapat menghapus bentuk dari koleksi lembar kerja tempat bentuk tersebut berada.
-5. **Bagaimana cara menerapkan solusi ini dalam pemrosesan batch?**
-   - Ulangi beberapa buku kerja, terapkan logika serupa dalam loop atau tugas asinkron untuk efisiensi.
+
+**Bagaimana cara mengubah teks tanda air?**  
+Ubah parameter kedua dari `AddTextEffect()` metode dengan teks yang Anda inginkan.
+
+**Bisakah saya menggunakan font yang berbeda untuk tanda air saya?**  
+Ya, tentukan font apa pun dengan mengubah parameter ketiga di `AddTextEffect()`.
+
+**Bagaimana jika file Excel saya besar dan pemuatannya lambat?**  
+Pertimbangkan untuk mengoptimalkan kode Anda untuk memuat hanya bagian-bagian yang diperlukan dari buku kerja atau menggunakan opsi penyetelan kinerja yang tersedia di Aspose.Cells.
+
+**Bisakah tanda air dihilangkan nanti?**  
+Ya, Anda dapat menghapus bentuk dari koleksi lembar kerja tempat bentuk tersebut berada.
+
+**Bagaimana cara menerapkan solusi ini dalam pemrosesan batch?**  
+Ulangi beberapa buku kerja, terapkan logika serupa dalam loop atau tugas asinkron untuk efisiensi.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

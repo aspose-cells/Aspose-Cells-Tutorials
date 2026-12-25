@@ -125,16 +125,20 @@ Artık Excel çalışma kitaplarını yüklemek ve görünür satırları veriml
 
 ## SSS Bölümü
 
-1. **Aspose.Cells for .NET nedir?** 
-   .NET uygulamalarında Excel dosyalarını programlı olarak oluşturmak, değiştirmek ve dönüştürmek için güçlü bir kütüphane.
-2. **Aspose.Cells'i deneme amaçlı kullanabilir miyim?**
-   Evet, Aspose.Cells'in özelliklerini test etmek için ücretsiz deneme sürümünü indirin [Burada](https://releases.aspose.com/cells/net/).
-3. **Aspose.Cells ile büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**
-   Veri aktarımı için belirli aralıkları kullanın ve nesneleri düzgün bir şekilde düzenleyerek belleği yönetin.
-4. **Excel dosyasından sadece görünen satırları dışarı aktarmak mümkün müdür?**
-   Kesinlikle, kullanarak `ExportTableOptions` ayarlayabilirsiniz `PlotVisibleRows` doğruya.
-5. **Aspose.Cells for .NET ile ilgili sorunlarla karşılaşırsam nereden destek alabilirim?**
-   Ziyaret edin [Aspose forumu](https://forum.aspose.com/c/cells/9) Topluluk ve resmi destek için.
+**Aspose.Cells for .NET nedir?**  
+.NET uygulamalarında Excel dosyalarını programlı olarak oluşturmak, değiştirmek ve dönüştürmek için güçlü bir kütüphane.
+
+**Aspose.Cells'i deneme amaçlı kullanabilir miyim?**  
+Evet, Aspose.Cells'in özelliklerini test etmek için ücretsiz deneme sürümünü indirin [Burada](https://releases.aspose.com/cells/net/).
+
+**Aspose.Cells ile büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**  
+Veri aktarımı için belirli aralıkları kullanın ve nesneleri düzgün bir şekilde düzenleyerek belleği yönetin.
+
+**Excel dosyasından sadece görünen satırları dışarı aktarmak mümkün müdür?**  
+Kesinlikle, kullanarak `ExportTableOptions` ayarlayabilirsiniz `PlotVisibleRows` doğruya.
+
+**Aspose.Cells for .NET ile ilgili sorunlarla karşılaşırsam nereden destek alabilirim?**  
+Ziyaret edin [Aspose forumu](https://forum.aspose.com/c/cells/9) Topluluk ve resmi destek için.
 
 ## Kaynaklar
 

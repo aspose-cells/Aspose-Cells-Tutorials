@@ -148,20 +148,20 @@ Cobalah menerapkan solusi ini dalam proyek Anda berikutnya dan rasakan bagaimana
 
 ## GYIK szekció
 
-1. **Hogyan kezeljem hatékonyan a nagy fájlokat?**
-   - Gunakan API streaming yang disediakan oleh Aspose.Cells untuk memproses kumpulan data besar tanpa menghabiskan memori berlebihan.
+**Hogyan kezeljem hatékonyan a nagy fájlokat?**  
+Gunakan API streaming yang disediakan oleh Aspose.Cells untuk memproses kumpulan data besar tanpa menghabiskan memori berlebihan.
 
-2. **Bisakah saya memodifikasi beberapa bentuk sekaligus?**
-   - Igen, ismételje meg a `getShapes()` koleksi dan terapkan perubahan pada setiap bentuk secara terprogram.
+**Bisakah saya memodifikasi beberapa bentuk sekaligus?**  
+Igen, ismételje meg a `getShapes()` koleksi dan terapkan perubahan pada setiap bentuk secara terprogram.
 
-3. **Bagaimana jika tipe bentuk tidak didukung di Java?**
-   - Memeriksa [Aspose dokumentáció](https://reference.aspose.com/cells/java/) untuk daftar kompatibilitas atau pertimbangkan pendekatan alternatif seperti hamparan gambar.
+**Bagaimana jika tipe bentuk tidak didukung di Java?**  
+Memeriksa [Aspose dokumentáció](https://reference.aspose.com/cells/java/) untuk daftar kompatibilitas atau pertimbangkan pendekatan alternatif seperti hamparan gambar.
 
-4. **Bagaimana cara memastikan kode saya berjalan pada sistem operasi yang berbeda?**
-   - Aspose.Cells mengabstraksikan penanganan berkas tingkat OS, menjadikannya lintas platform. Pastikan JDK Anda telah diatur dengan benar di setiap sistem.
+**Bagaimana cara memastikan kode saya berjalan pada sistem operasi yang berbeda?**  
+Aspose.Cells mengabstraksikan penanganan berkas tingkat OS, menjadikannya lintas platform. Pastikan JDK Anda telah diatur dengan benar di setiap sistem.
 
-5. **Apakah ada cara untuk mengotomatiskan tugas Excel tanpa coding?**
-   - Sementara Aspose.Cells berfokus pada solusi terprogram, pertimbangkan untuk menggunakan skrip VBA untuk otomatisasi non-coding dalam Excel itu sendiri.
+**Apakah ada cara untuk mengotomatiskan tugas Excel tanpa coding?**  
+Sementara Aspose.Cells berfokus pada solusi terprogram, pertimbangkan untuk menggunakan skrip VBA untuk otomatisasi non-coding dalam Excel itu sendiri.
 
 ## Erőforrás
 - **Dokumentáció**: [Referensi Java Aspose.Cells](https://reference.aspose.com/cells/java/)

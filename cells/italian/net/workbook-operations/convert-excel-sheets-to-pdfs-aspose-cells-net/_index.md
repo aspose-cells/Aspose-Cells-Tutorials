@@ -173,16 +173,21 @@ In questo tutorial, hai imparato come automatizzare la conversione di fogli di l
 **Prossimi passi**: Prova a integrare queste tecniche nelle tue applicazioni o sperimenta le opzioni di personalizzazione aggiuntive offerte da Aspose.Cells.
 
 ## Sezione FAQ
-1. **Come gestire file Excel di grandi dimensioni?**
-   - Utilizzare una gestione efficiente della memoria e valutare la possibilità di suddividere cartelle di lavoro molto grandi in più sessioni.
-2. **Posso convertire solo fogli specifici in PDF?**
-   - Sì, specifica i fogli che vuoi elaborare nel tuo ciclo tramite i loro indici o nomi.
-3. **Cosa succede se la mia directory di output non esiste?**
-   - Per evitare eccezioni, assicurarsi che la directory venga creata prima di salvare i file.
-4. **Come posso personalizzare l'output PDF?**
-   - Aspose.Cells offre diverse impostazioni per personalizzare il layout di pagina, l'orientamento e la qualità nel processo di conversione PDF.
-5. **Sono supportati altri formati di file oltre a Excel e PDF?**
-   - Sì, Aspose.Cells supporta un'ampia gamma di formati di fogli di calcolo, tra cui XLSX, CSV, HTML e altri.
+
+**Come gestire file Excel di grandi dimensioni?**  
+Utilizzare una gestione efficiente della memoria e valutare la possibilità di suddividere cartelle di lavoro molto grandi in più sessioni.
+
+**Posso convertire solo fogli specifici in PDF?**  
+Sì, specifica i fogli che vuoi elaborare nel tuo ciclo tramite i loro indici o nomi.
+
+**Cosa succede se la mia directory di output non esiste?**  
+Per evitare eccezioni, assicurarsi che la directory venga creata prima di salvare i file.
+
+**Come posso personalizzare l'output PDF?**  
+Aspose.Cells offre diverse impostazioni per personalizzare il layout di pagina, l'orientamento e la qualità nel processo di conversione PDF.
+
+**Sono supportati altri formati di file oltre a Excel e PDF?**  
+Sì, Aspose.Cells supporta un'ampia gamma di formati di fogli di calcolo, tra cui XLSX, CSV, HTML e altri.
 
 ## Risorse
 - [Documentazione](https://reference.aspose.com/cells/net/)

@@ -167,20 +167,20 @@ Jelajahi lebih jauh fungsi Aspose.Cells atau integrasikan solusi ini ke dalam pr
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells .NET-hez?**
-   - Egy könyvtár Excel fájlok kezeléséhez .NET alkalmazásokban.
+**Mi az Aspose.Cells .NET-hez?**  
+Egy könyvtár Excel fájlok kezeléséhez .NET alkalmazásokban.
 
-2. **Bagaimana cara menambahkan hyperlink ke sel menggunakan Aspose.Cells?**
-   - Használd a `Hyperlinks.Add` metode yang menentukan lokasi sel dan URL.
+**Bagaimana cara menambahkan hyperlink ke sel menggunakan Aspose.Cells?**  
+Használd a `Hyperlinks.Add` metode yang menentukan lokasi sel dan URL.
 
-3. **Bisakah saya mengubah warna hyperlink dengan Aspose.Cells?**
-   - Ya, dengan mengubah warna font teks yang ditautkan dalam sel.
+**Bisakah saya mengubah warna hyperlink dengan Aspose.Cells?**  
+Ya, dengan mengubah warna font teks yang ditautkan dalam sel.
 
-4. **Apa saja masalah umum saat menyimpan buku kerja?**
-   - Pastikan jalur sudah benar dan izin ditetapkan untuk menulis berkas.
+**Apa saja masalah umum saat menyimpan buku kerja?**  
+Pastikan jalur sudah benar dan izin ditetapkan untuk menulis berkas.
 
-5. **Hol találok további forrásokat az Aspose.Cells-szel kapcsolatban?**
-   - Látogatás [Aspose dokumentáció](https://reference.aspose.com/cells/net/).
+**Hol találok további forrásokat az Aspose.Cells-szel kapcsolatban?**  
+Látogatás [Aspose dokumentáció](https://reference.aspose.com/cells/net/).
 
 ## Erőforrás
 

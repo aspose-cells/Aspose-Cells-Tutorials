@@ -133,16 +133,21 @@ Bereit zum Ausprobieren? Implementieren Sie diese Schritte in Ihrem Projekt und 
 ## FAQ-Bereich
 
 ### Häufig gestellte Fragen
-1. **Wie kann ich eine temporäre Lizenz für Aspose.Cells erhalten?**
-   - Besuchen Sie die [Seite „Temporäre Lizenz“](https://purchase.aspose.com/temporary-license/) auf der Website von Aspose.
-2. **Kann ich mehrere Excel-Dateien gleichzeitig exportieren?**
-   - Ja, durchlaufen Sie Ihre Dateisammlung und wenden Sie die gleiche Logik auf jede Arbeitsmappe an.
-3. **Was soll ich tun, wenn mein HTML-Ausgabeformat nicht den Erwartungen entspricht?**
-   - Überprüfen Sie, ob `ExportFrameScriptsAndProperties` ist auf „false“ gesetzt und überprüft die Verzeichnispfade auf Fehler.
-4. **Gibt es Einschränkungen bei der Verwendung von Aspose.Cells für .NET?**
-   - Obwohl die Bibliothek leistungsstark ist, sollten Sie die Dokumentation zu spezifischen Funktionseinschränkungen lesen.
-5. **Wie kann ich diese Lösung in eine größere Anwendung integrieren?**
-   - Erwägen Sie, Ihre Logik in einer Serviceklasse zu kapseln und sie per Abhängigkeitsinjektion zu integrieren.
+
+**Wie kann ich eine temporäre Lizenz für Aspose.Cells erhalten?**  
+Besuchen Sie die [Seite „Temporäre Lizenz“](https://purchase.aspose.com/temporary-license/) auf der Website von Aspose.
+
+**Kann ich mehrere Excel-Dateien gleichzeitig exportieren?**  
+Ja, durchlaufen Sie Ihre Dateisammlung und wenden Sie die gleiche Logik auf jede Arbeitsmappe an.
+
+**Was soll ich tun, wenn mein HTML-Ausgabeformat nicht den Erwartungen entspricht?**  
+Überprüfen Sie, ob `ExportFrameScriptsAndProperties` ist auf „false“ gesetzt und überprüft die Verzeichnispfade auf Fehler.
+
+**Gibt es Einschränkungen bei der Verwendung von Aspose.Cells für .NET?**  
+Obwohl die Bibliothek leistungsstark ist, sollten Sie die Dokumentation zu spezifischen Funktionseinschränkungen lesen.
+
+**Wie kann ich diese Lösung in eine größere Anwendung integrieren?**  
+Erwägen Sie, Ihre Logik in einer Serviceklasse zu kapseln und sie per Abhängigkeitsinjektion zu integrieren.
 
 ## Ressourcen
 - [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/)

@@ -147,16 +147,20 @@ Acabas de aprender a manipular archivos de Excel ocultando filas y columnas con 
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es Aspose.Cells para .NET?**
-   - Una biblioteca que permite a los desarrolladores crear, manipular y renderizar hojas de cálculo de Excel mediante programación.
-2. **¿Puedo utilizar Aspose.Cells con otros lenguajes de programación?**
-   - Sí, es compatible con Java, C++, Python y más.
-3. **¿Cómo obtengo una licencia para Aspose.Cells?**
-   - Visita el [Página de compra de Aspose](https://purchase.aspose.com/buy) comprar una licencia completa o solicitar una temporal.
-4. **¿Cuáles son los problemas comunes al ocultar filas/columnas?**
-   - Asegúrese de que el uso del índice y la configuración de la ruta de archivo sean correctos para evitar errores de tiempo de ejecución.
-5. **¿Puede Aspose.Cells manejar archivos grandes de Excel de manera eficiente?**
-   - Sí, está optimizado para el rendimiento con funciones como lecturas y escrituras en tiempo real.
+**¿Qué es Aspose.Cells para .NET?**  
+Una biblioteca que permite a los desarrolladores crear, manipular y renderizar hojas de cálculo de Excel mediante programación.
+
+**¿Puedo utilizar Aspose.Cells con otros lenguajes de programación?**  
+Sí, es compatible con Java, C++, Python y más.
+
+**¿Cómo obtengo una licencia para Aspose.Cells?**  
+Visita el [Página de compra de Aspose](https://purchase.aspose.com/buy) comprar una licencia completa o solicitar una temporal.
+
+**¿Cuáles son los problemas comunes al ocultar filas/columnas?**  
+Asegúrese de que el uso del índice y la configuración de la ruta de archivo sean correctos para evitar errores de tiempo de ejecución.
+
+**¿Puede Aspose.Cells manejar archivos grandes de Excel de manera eficiente?**  
+Sí, está optimizado para el rendimiento con funciones como lecturas y escrituras en tiempo real.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/cells/net/)

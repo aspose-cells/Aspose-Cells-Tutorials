@@ -202,20 +202,20 @@ Ya domina la configuración de las opciones de configuración de página de Exce
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cuáles son los principales beneficios de utilizar Aspose.Cells para Java?**
-   - Simplifica operaciones complejas de Excel, mejora el rendimiento y proporciona amplias opciones de formato.
+**¿Cuáles son los principales beneficios de utilizar Aspose.Cells para Java?**  
+Simplifica operaciones complejas de Excel, mejora el rendimiento y proporciona amplias opciones de formato.
 
-2. **¿Puedo utilizar Aspose.Cells con aplicaciones en la nube?**
-   - ¡Sí! Aspose ofrece una API en la nube que permite la integración con soluciones basadas en la nube.
+**¿Puedo utilizar Aspose.Cells con aplicaciones en la nube?**  
+¡Sí! Aspose ofrece una API en la nube que permite la integración con soluciones basadas en la nube.
 
-3. **¿Cómo puedo manejar archivos grandes de Excel de manera eficiente?**
-   - Procese datos en fragmentos y aproveche los flujos para administrar el uso de la memoria de manera eficaz.
+**¿Cómo puedo manejar archivos grandes de Excel de manera eficiente?**  
+Procese datos en fragmentos y aproveche los flujos para administrar el uso de la memoria de manera eficaz.
 
-4. **¿Existe soporte para múltiples idiomas en documentos de Excel usando Aspose.Cells?**
-   - Por supuesto, puedes aplicar diferentes configuraciones de idioma por hoja de trabajo o nivel de libro de trabajo.
+**¿Existe soporte para múltiples idiomas en documentos de Excel usando Aspose.Cells?**  
+Por supuesto, puedes aplicar diferentes configuraciones de idioma por hoja de trabajo o nivel de libro de trabajo.
 
-5. **¿Qué pasa si encuentro errores al configurar las opciones de página?**
-   - Consulta el oficial [Foro de Aspose](https://forum.aspose.com/c/cells/9) para obtener sugerencias para la solución de problemas y soporte de la comunidad.
+**¿Qué pasa si encuentro errores al configurar las opciones de página?**  
+Consulta el oficial [Foro de Aspose](https://forum.aspose.com/c/cells/9) para obtener sugerencias para la solución de problemas y soporte de la comunidad.
 
 ## Recursos
 

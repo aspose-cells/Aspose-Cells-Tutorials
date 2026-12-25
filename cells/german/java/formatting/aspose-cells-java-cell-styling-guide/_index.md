@@ -119,16 +119,22 @@ In diesem Abschnitt wird gezeigt, wie Sie eine Zelle mithilfe verschiedener Gest
 Mit dieser Anleitung verfügen Sie nun über die Werkzeuge, um Zellen in Excel-Dateien mit Aspose.Cells für Java effizient zu formatieren. Dies verbessert nicht nur Ihre Datenpräsentation, sondern spart auch Zeit im Vergleich zu manuellen Anpassungen. Entdecken Sie weitere Funktionen von Aspose.Cells auf deren [Dokumentation](https://reference.aspose.com/cells/java/).
 Bereit, Ihre Excel-Tabellen zu gestalten? Probieren Sie es aus und entdecken Sie die Möglichkeiten!
 ## FAQ-Bereich
-1. **Wie lege ich benutzerdefinierte Schriftarten in Zellen fest?**
-   - Verwenden `Font` Klassenmethoden wie `setFontName()` Und `setBold()`.
-2. **Kann ich Stile bedingt basierend auf Zellenwerten anwenden?**
-   - Ja, verwenden Sie Java-Logik, um Bedingungen zu bestimmen, bevor Sie Stile anwenden.
-3. **Was ist, wenn meine Arbeitsmappe mehrere Blätter enthält?**
-   - Zugriff darauf über die `getWorksheets().get(index)` Verfahren.
-4. **Wie gehe ich effizient mit großen Excel-Dateien um?**
-   - Verarbeiten Sie Daten in Blöcken und optimieren Sie die Speichernutzung mit den Streaming-Funktionen von Aspose.
-5. **Wo finde ich zusätzliche Styling-Optionen?**
-   - Konsultieren Sie die [Aspose.Cells für Java-Dokumentation](https://reference.aspose.com/cells/java/).
+
+**Wie lege ich benutzerdefinierte Schriftarten in Zellen fest?**  
+Verwenden `Font` Klassenmethoden wie `setFontName()` Und `setBold()`.
+
+**Kann ich Stile bedingt basierend auf Zellenwerten anwenden?**  
+Ja, verwenden Sie Java-Logik, um Bedingungen zu bestimmen, bevor Sie Stile anwenden.
+
+**Was ist, wenn meine Arbeitsmappe mehrere Blätter enthält?**  
+Zugriff darauf über die `getWorksheets().get(index)` Verfahren.
+
+**Wie gehe ich effizient mit großen Excel-Dateien um?**  
+Verarbeiten Sie Daten in Blöcken und optimieren Sie die Speichernutzung mit den Streaming-Funktionen von Aspose.
+
+**Wo finde ich zusätzliche Styling-Optionen?**  
+Konsultieren Sie die [Aspose.Cells für Java-Dokumentation](https://reference.aspose.com/cells/java/).
+
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/cells/java/)
 - [Download-Bibliothek](https://releases.aspose.com/cells/java/)

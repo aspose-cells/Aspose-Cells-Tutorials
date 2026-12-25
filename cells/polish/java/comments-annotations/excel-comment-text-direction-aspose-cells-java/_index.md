@@ -126,16 +126,21 @@ Podczas pracy z Aspose.Cells i Java, należy wziąć pod uwagę następujące ws
 Postępując zgodnie z tym przewodnikiem, nauczyłeś się, jak manipulować kierunkiem tekstu w komentarzach Excela za pomocą Aspose.Cells dla Java. Ta funkcja znacznie poprawia przejrzystość dokumentu, szczególnie w środowiskach wielojęzycznych. Poznaj inne funkcjonalności Aspose.Cells lub zintegruj swoje rozwiązanie z większymi systemami!
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.Cells dla Java?**
-   - Biblioteka umożliwiająca pracę z plikami Excela w aplikacjach Java.
-2. **Czy mogę zmienić kierunek tekstu w istniejących komentarzach?**
-   - Tak, możesz modyfikować właściwości istniejących komentarzy, jak pokazano powyżej.
-3. **Jak wydajnie obsługiwać duże pliki Excela?**
-   - Użyj funkcji przesyłania strumieniowego Aspose.Cells i ładuj tylko niezbędne części pliku, aby zaoszczędzić pamięć.
-4. **Co zrobić, jeśli wyrównanie tekstu nie działa zgodnie z oczekiwaniami?**
-   - Sprawdź dokładnie ustawienia wyrównania, upewnij się, że używasz prawidłowych typów wyliczeniowych i upewnij się, że obiekt komentarza jest poprawnie odwoływany.
-5. **Czy istnieje sposób na zautomatyzowanie tego procesu dla wielu plików?**
-   - Tak, poprzez iterację po kolekcji plików w Javie można programowo wprowadzić te zmiany we wszystkich dokumentach.
+
+**Czym jest Aspose.Cells dla Java?**  
+Biblioteka umożliwiająca pracę z plikami Excela w aplikacjach Java.
+
+**Czy mogę zmienić kierunek tekstu w istniejących komentarzach?**  
+Tak, możesz modyfikować właściwości istniejących komentarzy, jak pokazano powyżej.
+
+**Jak wydajnie obsługiwać duże pliki Excela?**  
+Użyj funkcji przesyłania strumieniowego Aspose.Cells i ładuj tylko niezbędne części pliku, aby zaoszczędzić pamięć.
+
+**Co zrobić, jeśli wyrównanie tekstu nie działa zgodnie z oczekiwaniami?**  
+Sprawdź dokładnie ustawienia wyrównania, upewnij się, że używasz prawidłowych typów wyliczeniowych i upewnij się, że obiekt komentarza jest poprawnie odwoływany.
+
+**Czy istnieje sposób na zautomatyzowanie tego procesu dla wielu plików?**  
+Tak, poprzez iterację po kolekcji plików w Javie można programowo wprowadzić te zmiany we wszystkich dokumentach.
 
 ## Zasoby
 Aby uzyskać bardziej szczegółowe informacje, odwiedź oficjalną dokumentację Aspose i poznaj dodatkowe funkcje:

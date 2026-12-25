@@ -185,17 +185,17 @@ Dalam tutorial ini, kami telah mempelajari cara memanfaatkan Aspose.Cells untuk 
 
 ## GYIK szekció
 
-1. **Apa keuntungan utama menggunakan Aspose.Cells untuk Java?**
-   - Mengotomatiskan tugas Excel di lingkungan Java, meningkatkan produktivitas dan mengurangi kesalahan manual.
+**Apa keuntungan utama menggunakan Aspose.Cells untuk Java?**  
+Mengotomatiskan tugas Excel di lingkungan Java, meningkatkan produktivitas dan mengurangi kesalahan manual.
 
-2. **Bagaimana cara menginstal Aspose.Cells jika saya tidak menggunakan Maven atau Gradle?**
-   - Unduh file JAR langsung dari [Aspose letöltések](https://releases.aspose.com/cells/java/) dan memasukkannya ke dalam classpath proyek Anda.
+**Bagaimana cara menginstal Aspose.Cells jika saya tidak menggunakan Maven atau Gradle?**  
+Unduh file JAR langsung dari [Aspose letöltések](https://releases.aspose.com/cells/java/) dan memasukkannya ke dalam classpath proyek Anda.
 
-3. **Dapatkah saya menerapkan beberapa aturan pemformatan bersyarat ke rentang sel tunggal?**
-   - Ya, Aspose.Cells memungkinkan konfigurasi aturan yang kompleks pada rentang yang ditentukan.
+**Dapatkah saya menerapkan beberapa aturan pemformatan bersyarat ke rentang sel tunggal?**  
+Ya, Aspose.Cells memungkinkan konfigurasi aturan yang kompleks pada rentang yang ditentukan.
 
-4. **Bagaimana cara mengubah tipe kondisi dari BETWEEN menjadi GREATER_THAN?**
-   - Ubah `addCondition` parameter metode:
-     ```java
-     fcs.addCondition(FormatConditionType.CELL_VALUE, OperatorType.GREATER, "100", null);
-     ```
+**Bagaimana cara mengubah tipe kondisi dari BETWEEN menjadi GREATER_THAN?**  
+Ubah `addCondition` parameter metode:
+ ```java
+ fcs.addCondition(FormatConditionType.CELL_VALUE, OperatorType.GREATER, "100", null);
+ ```

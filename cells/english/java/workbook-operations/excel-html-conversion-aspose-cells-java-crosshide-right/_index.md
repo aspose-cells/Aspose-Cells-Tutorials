@@ -129,16 +129,20 @@ Explore additional features of Aspose.Cells such as chart conversion or conditio
 
 ## FAQ Section
 
-1. **Can I use Aspose.Cells for large datasets?**
-   - Yes, with proper configuration and Java memory management techniques.
-2. **How do I handle overlapping data during Excel to HTML conversion?**
-   - Use `HtmlSaveOptions` with the CrossHideRight method as demonstrated.
-3. **What are the limitations of a free trial license?**
-   - The free trial allows full access for evaluation, but watermarks may appear on output files until you purchase a license.
-4. **Is Aspose.Cells compatible with all versions of Excel files?**
-   - Yes, it supports various formats including XLS and XLSX.
-5. **How can I customize the HTML output further?**
-   - Explore additional properties within `HtmlSaveOptions` to tailor your outputs as needed.
+**Can I use Aspose.Cells for large datasets?**  
+Yes, with proper configuration and Java memory management techniques.
+
+**How do I handle overlapping data during Excel to HTML conversion?**  
+Use `HtmlSaveOptions` with the CrossHideRight method as demonstrated.
+
+**What are the limitations of a free trial license?**  
+The free trial allows full access for evaluation, but watermarks may appear on output files until you purchase a license.
+
+**Is Aspose.Cells compatible with all versions of Excel files?**  
+Yes, it supports various formats including XLS and XLSX.
+
+**How can I customize the HTML output further?**  
+Explore additional properties within `HtmlSaveOptions` to tailor your outputs as needed.
 
 ## Resources
 - [Aspose.Cells Java Documentation](https://reference.aspose.com/cells/java/)

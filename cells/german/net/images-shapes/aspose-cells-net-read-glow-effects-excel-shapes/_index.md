@@ -133,20 +133,20 @@ Versuchen Sie, diese Techniken in Ihren Projekten zu implementieren, um zu sehen
 
 ## FAQ-Bereich
 
-1. **Was ist der Zweck des Lesens von Leuchteffekten aus Excel-Formen?**
-   - Das Lesen von Leuchteffekten ermöglicht eine programmgesteuerte Manipulation und gewährleistet so eine konsistente Gestaltung aller Dokumente.
+**Was ist der Zweck des Lesens von Leuchteffekten aus Excel-Formen?**  
+Das Lesen von Leuchteffekten ermöglicht eine programmgesteuerte Manipulation und gewährleistet so eine konsistente Gestaltung aller Dokumente.
 
-2. **Kann ich Aspose.Cells ohne Lizenz verwenden?**
-   - Ja, Sie können mit einer kostenlosen Testversion oder einer temporären Lizenz beginnen, um die Funktionen zu testen.
+**Kann ich Aspose.Cells ohne Lizenz verwenden?**  
+Ja, Sie können mit einer kostenlosen Testversion oder einer temporären Lizenz beginnen, um die Funktionen zu testen.
 
-3. **Wie gehe ich mit mehreren Formen in einer Excel-Datei um?**
-   - Schleife durch die `Shapes` Sammlung des Arbeitsblatts und wenden Sie Ihre Logik auf jede Form an.
+**Wie gehe ich mit mehreren Formen in einer Excel-Datei um?**  
+Schleife durch die `Shapes` Sammlung des Arbeitsblatts und wenden Sie Ihre Logik auf jede Form an.
 
-4. **Welche häufigen Probleme treten bei der Arbeit mit Aspose.Cells auf?**
-   - Stellen Sie sicher, dass Sie auf die richtige Version der Bibliothek verwiesen haben, da es zwischen den Versionen zu schwerwiegenden Änderungen kommen kann.
+**Welche häufigen Probleme treten bei der Arbeit mit Aspose.Cells auf?**  
+Stellen Sie sicher, dass Sie auf die richtige Version der Bibliothek verwiesen haben, da es zwischen den Versionen zu schwerwiegenden Änderungen kommen kann.
 
-5. **Ist es möglich, Leuchteffekte nach dem Lesen zu ändern?**
-   - Ja, Aspose.Cells ermöglicht die Änderung vorhandener Formeigenschaften, einschließlich Leuchteffekten.
+**Ist es möglich, Leuchteffekte nach dem Lesen zu ändern?**  
+Ja, Aspose.Cells ermöglicht die Änderung vorhandener Formeigenschaften, einschließlich Leuchteffekten.
 
 ## Ressourcen
 - [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/)

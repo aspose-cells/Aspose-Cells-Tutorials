@@ -112,16 +112,21 @@ Ezzel az oktatóanyaggal megtanultad, hogyan hozhatsz létre és konfigurálhats
 **Próbáld meg alkalmazni ezeket a technikákat** mai projektjeidben, és aknázd ki a nagy adathalmazok egyszerű kezelésében rejlő lehetőségeket!
 
 ## GYIK szekció
-1. **Hogyan kezelhetem több munkalap memóriabeállításait?**
-   - Jelentkezés `MEMORY_PREFERENCE` egyenként az egyes munkalapok cellagyűjteményéhez, a fent látható módon.
-2. **Mi a legjobb gyakorlat nagyon nagy táblázatok kezelésére?**
-   - Használjon folyamatos átviteli API-kat, és állítsa be a munkafüzet memóriabeállításait az erőforrás-felhasználás optimalizálása érdekében.
-3. **Dinamikusan válthatok a különböző memóriabeállítások között?**
-   - Igen, állítsa be a `MemorySetting` az alkalmazás aktuális adatfeldolgozási igényei alapján.
-4. **Mi van, ha az alkalmazásom továbbra is teljesítményproblémákat tapasztal?**
-   - Tekintse át az erőforrás-elosztást, korszerűsítse az adatműveleteket, és fontolja meg a hardver frissítését a jobb teljesítmény érdekében.
-5. **Hol találok részletesebb dokumentációt az Aspose.Cells funkcióiról?**
-   - Látogatás [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/) átfogó útmutatókért és API-referenciákért.
+
+**Hogyan kezelhetem több munkalap memóriabeállításait?**  
+Jelentkezés `MEMORY_PREFERENCE` egyenként az egyes munkalapok cellagyűjteményéhez, a fent látható módon.
+
+**Mi a legjobb gyakorlat nagyon nagy táblázatok kezelésére?**  
+Használjon folyamatos átviteli API-kat, és állítsa be a munkafüzet memóriabeállításait az erőforrás-felhasználás optimalizálása érdekében.
+
+**Dinamikusan válthatok a különböző memóriabeállítások között?**  
+Igen, állítsa be a `MemorySetting` az alkalmazás aktuális adatfeldolgozási igényei alapján.
+
+**Mi van, ha az alkalmazásom továbbra is teljesítményproblémákat tapasztal?**  
+Tekintse át az erőforrás-elosztást, korszerűsítse az adatműveleteket, és fontolja meg a hardver frissítését a jobb teljesítmény érdekében.
+
+**Hol találok részletesebb dokumentációt az Aspose.Cells funkcióiról?**  
+Látogatás [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/) átfogó útmutatókért és API-referenciákért.
 
 ## Erőforrás
 - **Dokumentáció:** [Átfogó útmutató](https://reference.aspose.com/cells/java/)

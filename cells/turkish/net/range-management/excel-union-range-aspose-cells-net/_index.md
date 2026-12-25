@@ -181,20 +181,20 @@ Bu eğitimde, Aspose.Cells .NET kullanarak Excel çalışma kitaplarında birle�
 
 ## SSS Bölümü
 
-1. **Excel'de birleşim aralığı nedir?**
-   - Birleşim aralığı, birden fazla bitişik olmayan hücre aralığını tek bir aralık olarak ele almanızı sağlayarak farklı sütunlardaki veri işleme görevlerini basitleştirir.
+**Excel'de birleşim aralığı nedir?**  
+Birleşim aralığı, birden fazla bitişik olmayan hücre aralığını tek bir aralık olarak ele almanızı sağlayarak farklı sütunlardaki veri işleme görevlerini basitleştirir.
 
-2. **Aspose.Cells for .NET'i nasıl kurarım?**
-   - Sağlanan kurulum komutlarını .NET CLI veya NuGet Paket Yöneticisi Konsolu aracılığıyla kullanın.
+**Aspose.Cells for .NET'i nasıl kurarım?**  
+Sağlanan kurulum komutlarını .NET CLI veya NuGet Paket Yöneticisi Konsolu aracılığıyla kullanın.
 
-3. **Büyük veri kümelerinde Aspose.Cells'i kullanabilir miyim?**
-   - Evet, ancak bellek kullanımını etkili bir şekilde yönetmek için işlemleri parçalar halinde yapmayı düşünün.
+**Büyük veri kümelerinde Aspose.Cells'i kullanabilir miyim?**  
+Evet, ancak bellek kullanımını etkili bir şekilde yönetmek için işlemleri parçalar halinde yapmayı düşünün.
 
-4. **Birleşim aralığım birden fazla sayfayı kapsıyorsa ne olur?**
-   - Şu anda, birleşim aralıkları aynı çalışma sayfasındaki hücrelerle sınırlıdır. Çok sayfalı işlemler için alternatif stratejileri veya manuel yöntemleri göz önünde bulundurun.
+**Birleşim aralığım birden fazla sayfayı kapsıyorsa ne olur?**  
+Şu anda, birleşim aralıkları aynı çalışma sayfasındaki hücrelerle sınırlıdır. Çok sayfalı işlemler için alternatif stratejileri veya manuel yöntemleri göz önünde bulundurun.
 
-5. **Bir birliğe dahil edebileceğim aralık sayısında bir sınırlama var mı?**
-   - Aspose.Cells aralık sayısını açıkça sınırlamasa da, çok sayıda büyük ve karmaşık birleşim performans kaybına yol açabilir.
+**Bir birliğe dahil edebileceğim aralık sayısında bir sınırlama var mı?**  
+Aspose.Cells aralık sayısını açıkça sınırlamasa da, çok sayıda büyük ve karmaşık birleşim performans kaybına yol açabilir.
 
 ## Kaynaklar
 

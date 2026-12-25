@@ -172,16 +172,20 @@ W tym samouczku zbadaliśmy, jak manipulować tekstem w kształtach w programie 
 
 ## Sekcja FAQ
 
-1. **Jak zainstalować Aspose.Cells dla Java?**
-   - Zainstaluj za pomocą Maven lub Gradle, tak jak pokazano w sekcji dotyczącej konfiguracji.
-2. **Czy mogę stosować to podejście w przypadku starszych formatów programu Excel?**
-   - Tak, Aspose.Cells obsługuje wiele formatów plików, w tym XLS i XLSX.
-3. **Co się stanie, jeśli po obróceniu tekstu moje kształty zaczną się na siebie nachodzić?**
-   - Ręcznie dostosuj właściwości kształtu, aby mieć pewność, że się nie nakładają.
-4. **Jak mogę obrócić tekst o określony stopień?**
-   - Używać `setRotationAngle` na `TextBody` do precyzyjnej regulacji kąta.
-5. **Czy mogę liczyć na pomoc, jeśli wystąpią jakieś problemy?**
-   - Tak, Aspose oferuje kompleksowe [wsparcie](https://forum.aspose.com/c/cells/9).
+**Jak zainstalować Aspose.Cells dla Java?**  
+Zainstaluj za pomocą Maven lub Gradle, tak jak pokazano w sekcji dotyczącej konfiguracji.
+
+**Czy mogę stosować to podejście w przypadku starszych formatów programu Excel?**  
+Tak, Aspose.Cells obsługuje wiele formatów plików, w tym XLS i XLSX.
+
+**Co się stanie, jeśli po obróceniu tekstu moje kształty zaczną się na siebie nachodzić?**  
+Ręcznie dostosuj właściwości kształtu, aby mieć pewność, że się nie nakładają.
+
+**Jak mogę obrócić tekst o określony stopień?**  
+Używać `setRotationAngle` na `TextBody` do precyzyjnej regulacji kąta.
+
+**Czy mogę liczyć na pomoc, jeśli wystąpią jakieś problemy?**  
+Tak, Aspose oferuje kompleksowe [wsparcie](https://forum.aspose.com/c/cells/9).
 
 ## Zasoby
 

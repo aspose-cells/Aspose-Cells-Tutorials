@@ -150,16 +150,20 @@ Prêt à vous lancer ? Implémentez cette solution dans votre prochain projet e
 
 ## Section FAQ
 
-1. **À quoi sert Aspose.Cells pour .NET ?**
-   - C'est une bibliothèque puissante utilisée pour créer, modifier et convertir des fichiers Excel par programmation.
-2. **Comment puis-je fusionner efficacement un grand nombre de fichiers Excel ?**
-   - Utilisez des techniques de traitement par lots pour gérer plusieurs fichiers à la fois sans surcharger les ressources système.
-3. **Que se passe-t-il si mon fichier fusionné dépasse les limites de la feuille Excel ?**
-   - Tenez compte des limites de 1 048 576 lignes et de 16 384 colonnes par feuille de calcul lors de la fusion.
-4. **Puis-je utiliser Aspose.Cells pour .NET sur n’importe quelle plate-forme ?**
-   - Oui, il est compatible avec Windows, Linux et macOS à condition que vous disposiez d'une version prise en charge du framework .NET.
-5. **Existe-t-il une assistance disponible si je rencontre des problèmes ?**
-   - Visite [Forum d'assistance d'Aspose](https://forum.aspose.com/c/cells/9) pour l'aide de la communauté et de l'équipe de support d'Aspose.
+**À quoi sert Aspose.Cells pour .NET ?**  
+C'est une bibliothèque puissante utilisée pour créer, modifier et convertir des fichiers Excel par programmation.
+
+**Comment puis-je fusionner efficacement un grand nombre de fichiers Excel ?**  
+Utilisez des techniques de traitement par lots pour gérer plusieurs fichiers à la fois sans surcharger les ressources système.
+
+**Que se passe-t-il si mon fichier fusionné dépasse les limites de la feuille Excel ?**  
+Tenez compte des limites de 1 048 576 lignes et de 16 384 colonnes par feuille de calcul lors de la fusion.
+
+**Puis-je utiliser Aspose.Cells pour .NET sur n’importe quelle plate-forme ?**  
+Oui, il est compatible avec Windows, Linux et macOS à condition que vous disposiez d'une version prise en charge du framework .NET.
+
+**Existe-t-il une assistance disponible si je rencontre des problèmes ?**  
+Visite [Forum d'assistance d'Aspose](https://forum.aspose.com/c/cells/9) pour l'aide de la communauté et de l'équipe de support d'Aspose.
 
 ## Ressources
 

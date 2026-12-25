@@ -227,8 +227,8 @@ Nós encorajamos você a experimentar essas técnicas em seus projetos!
 
 ## Seção de perguntas frequentes (H2)
 
-1. **Como configuro uma mensagem de validação personalizada?**
-   Usar `validation.ErrorMessage` propriedade para definir uma mensagem de erro amigável.
+**Como configuro uma mensagem de validação personalizada?**  
+Usar `validation.ErrorMessage` propriedade para definir uma mensagem de erro amigável.
 
-2. **As validações podem ser aplicadas dinamicamente com base em alterações de dados?**
-   Sim, use manipuladores de eventos para tratamento dinâmico de alterações de dados.
+**As validações podem ser aplicadas dinamicamente com base em alterações de dados?**  
+Sim, use manipuladores de eventos para tratamento dinâmico de alterações de dados.

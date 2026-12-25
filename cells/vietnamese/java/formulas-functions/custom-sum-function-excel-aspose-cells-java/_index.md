@@ -112,16 +112,21 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách mở rộng c
 Để khám phá thêm các tính năng của Aspose.Cells, hãy cân nhắc thử nghiệm các chức năng khác hoặc tích hợp giải pháp này vào các dự án lớn hơn. Khả năng là rất lớn!
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để tích hợp công cụ tính toán tùy chỉnh với các hệ thống hiện có?**
-   - Đảm bảo khả năng tương thích bằng cách kiểm tra các điểm tích hợp và điều chỉnh luồng dữ liệu khi cần thiết.
-2. **Tôi có thể sửa đổi các hàm Excel khác ngoài hàm SUM bằng Aspose.Cells không?**
-   - Có, bạn có thể mở rộng công cụ này để thay đổi hành vi của bất kỳ hàm Excel nào.
-3. **Nếu phép tính của tôi cần logic phức tạp hơn là thêm một giá trị hằng số thì sao?**
-   - Bạn có thể triển khai các câu lệnh có điều kiện và logic bổ sung trong `calculate` phương pháp.
-4. **Tôi phải xử lý lỗi trong các hàm tính toán tùy chỉnh như thế nào?**
-   - Triển khai xử lý ngoại lệ xung quanh các hoạt động quan trọng để quản lý các dữ liệu đầu vào không mong muốn một cách hợp lý.
-5. **Giải pháp này có thể mở rộng cho các ứng dụng doanh nghiệp không?**
-   - Với việc quản lý tài nguyên hợp lý, phương pháp này có khả năng mở rộng cao cho các ứng dụng quy mô lớn.
+
+**Làm thế nào để tích hợp công cụ tính toán tùy chỉnh với các hệ thống hiện có?**  
+Đảm bảo khả năng tương thích bằng cách kiểm tra các điểm tích hợp và điều chỉnh luồng dữ liệu khi cần thiết.
+
+**Tôi có thể sửa đổi các hàm Excel khác ngoài hàm SUM bằng Aspose.Cells không?**  
+Có, bạn có thể mở rộng công cụ này để thay đổi hành vi của bất kỳ hàm Excel nào.
+
+**Nếu phép tính của tôi cần logic phức tạp hơn là thêm một giá trị hằng số thì sao?**  
+Bạn có thể triển khai các câu lệnh có điều kiện và logic bổ sung trong `calculate` phương pháp.
+
+**Tôi phải xử lý lỗi trong các hàm tính toán tùy chỉnh như thế nào?**  
+Triển khai xử lý ngoại lệ xung quanh các hoạt động quan trọng để quản lý các dữ liệu đầu vào không mong muốn một cách hợp lý.
+
+**Giải pháp này có thể mở rộng cho các ứng dụng doanh nghiệp không?**  
+Với việc quản lý tài nguyên hợp lý, phương pháp này có khả năng mở rộng cao cho các ứng dụng quy mô lớn.
 
 ## Tài nguyên
 - [Tài liệu Java Aspose.Cells](https://reference.aspose.com/cells/java/)

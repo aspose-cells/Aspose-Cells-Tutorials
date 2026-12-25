@@ -153,16 +153,22 @@ Du har nu bemästrat hur man lägger till sidbrytningar i Excel-arbetsböcker me
 Utforska vidare genom att experimentera med andra funktioner som erbjuds av Aspose.Cells, såsom diagrammanipulation eller komplexa formelberäkningar.
 **Uppmaning till handling**Försök att implementera dessa lösningar i dina projekt för att se vilken skillnad de kan göra!
 ## FAQ-sektion
-1. **Vad är Aspose.Cells för .NET?**
-   - Ett kraftfullt bibliotek som tillhandahåller omfattande funktioner för hantering av Excel-filer inom .NET-applikationer.
-2. **Hur får jag en licens för Aspose.Cells?**
-   - Skaffa en gratis provperiod eller köp en licens via länkarna i resursavsnittet.
-3. **Kan jag använda Aspose.Cells med olika versioner av .NET?**
-   - Ja, den stöder både .NET Framework- och .NET Core-applikationer.
-4. **Vilka är några vanliga problem när man lägger till sidbrytningar?**
-   - Felaktiga cellreferenser eller brist på behörigheter i utdatakatalogen kan orsaka fel.
-5. **Hur optimerar jag prestandan med Aspose.Cells?**
-   - Använd minneshanteringsmetoder, minimera filstorleken genom att endast spara nödvändig data och använd massoperationer där det är möjligt.
+
+**Vad är Aspose.Cells för .NET?**  
+Ett kraftfullt bibliotek som tillhandahåller omfattande funktioner för hantering av Excel-filer inom .NET-applikationer.
+
+**Hur får jag en licens för Aspose.Cells?**  
+Skaffa en gratis provperiod eller köp en licens via länkarna i resursavsnittet.
+
+**Kan jag använda Aspose.Cells med olika versioner av .NET?**  
+Ja, den stöder både .NET Framework- och .NET Core-applikationer.
+
+**Vilka är några vanliga problem när man lägger till sidbrytningar?**  
+Felaktiga cellreferenser eller brist på behörigheter i utdatakatalogen kan orsaka fel.
+
+**Hur optimerar jag prestandan med Aspose.Cells?**  
+Använd minneshanteringsmetoder, minimera filstorleken genom att endast spara nödvändig data och använd massoperationer där det är möjligt.
+
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/cells/net/)
 - [Ladda ner Aspose.Cells för .NET](https://releases.aspose.com/cells/net/)

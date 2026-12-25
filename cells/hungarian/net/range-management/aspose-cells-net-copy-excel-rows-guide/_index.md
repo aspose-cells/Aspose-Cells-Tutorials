@@ -138,20 +138,20 @@ Most már megtanultad, hogyan másolhatsz hatékonyan sorokat az Excelben az Asp
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells .NET-hez?**
-   - Ez egy hatékony könyvtár az Excel fájlok kezeléséhez, amely lehetővé teszi a táblázatok programozott létrehozását, módosítását és konvertálását.
+**Mi az Aspose.Cells .NET-hez?**  
+Ez egy hatékony könyvtár az Excel fájlok kezeléséhez, amely lehetővé teszi a táblázatok programozott létrehozását, módosítását és konvertálását.
 
-2. **Több sort is másolhatok egyszerre?**
-   - Igen, módosítsa a ciklusfeltételeket több sor megadásához.
+**Több sort is másolhatok egyszerre?**  
+Igen, módosítsa a ciklusfeltételeket több sor megadásához.
 
-3. **Hogyan kezeljem a végrehajtás során fellépő hibákat?**
-   - Implementálj try-catch blokkokat a kódod köré a kivételek szabályos kezelése érdekében.
+**Hogyan kezeljem a végrehajtás során fellépő hibákat?**  
+Implementálj try-catch blokkokat a kódod köré a kivételek szabályos kezelése érdekében.
 
-4. **Ez a módszer alkalmas nagy Excel fájlokhoz?**
-   - Az Aspose.Cells hatékonyan kezeli a nagy fájlokat, de mindig figyelembe veszi a memóriakezelési gyakorlatokat.
+**Ez a módszer alkalmas nagy Excel fájlokhoz?**  
+Az Aspose.Cells hatékonyan kezeli a nagy fájlokat, de mindig figyelembe veszi a memóriakezelési gyakorlatokat.
 
-5. **Hol találok további forrásokat az Aspose.Cells-ről?**
-   - Látogatás [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/) és fedezze fel további információit a támogatói fórumokon.
+**Hol találok további forrásokat az Aspose.Cells-ről?**  
+Látogatás [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/) és fedezze fel további információit a támogatói fórumokon.
 
 ## Erőforrás
 

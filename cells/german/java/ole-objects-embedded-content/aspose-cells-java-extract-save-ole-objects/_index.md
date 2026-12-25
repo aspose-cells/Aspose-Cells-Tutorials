@@ -171,16 +171,20 @@ Erwägen Sie die Erkundung zusätzlicher Funktionen von Aspose.Cells wie Diagram
 
 ## FAQ-Bereich
 
-1. **Wie gehe ich mit nicht unterstützten OLE-Objektformaten um?**
-   - Verwenden Sie für unbekannte Objekte ein Standardformat (wie JPG).
-2. **Kann ich OLE-Objekte aus mehreren Blättern extrahieren?**
-   - Ja, durchlaufen Sie jedes Arbeitsblatt in der Arbeitsmappe und wiederholen Sie den Extraktionsprozess.
-3. **Was passiert, wenn ein OLE-Objekt nicht richtig gespeichert wird?**
-   - Überprüfen Sie die Dateiberechtigungen und stellen Sie sicher, dass die Ausgabeverzeichnispfade korrekt sind.
-4. **Unterstützt Aspose.Cells alle Excel-Versionen?**
-   - Aspose.Cells unterstützt eine Vielzahl von Excel-Formaten, darunter auch ältere Formate wie XLS.
-5. **Wie optimiere ich die Leistung beim Umgang mit großen Dateien?**
-   - Erwägen Sie die Verarbeitung in Blöcken oder die Verwendung von Datei-Streaming-Techniken, um die Speichernutzung effektiv zu verwalten.
+**Wie gehe ich mit nicht unterstützten OLE-Objektformaten um?**  
+Verwenden Sie für unbekannte Objekte ein Standardformat (wie JPG).
+
+**Kann ich OLE-Objekte aus mehreren Blättern extrahieren?**  
+Ja, durchlaufen Sie jedes Arbeitsblatt in der Arbeitsmappe und wiederholen Sie den Extraktionsprozess.
+
+**Was passiert, wenn ein OLE-Objekt nicht richtig gespeichert wird?**  
+Überprüfen Sie die Dateiberechtigungen und stellen Sie sicher, dass die Ausgabeverzeichnispfade korrekt sind.
+
+**Unterstützt Aspose.Cells alle Excel-Versionen?**  
+Aspose.Cells unterstützt eine Vielzahl von Excel-Formaten, darunter auch ältere Formate wie XLS.
+
+**Wie optimiere ich die Leistung beim Umgang mit großen Dateien?**  
+Erwägen Sie die Verarbeitung in Blöcken oder die Verwendung von Datei-Streaming-Techniken, um die Speichernutzung effektiv zu verwalten.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/cells/java/)

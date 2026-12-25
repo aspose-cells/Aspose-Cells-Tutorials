@@ -132,20 +132,20 @@ Siap untuk melangkah ke tahap selanjutnya? Kunjungi [Az Aspose dokumentációja]
 
 ## GYIK szekció
 
-1. **Mi az a névvel ellátott tartomány az Excelben?**
-   - Rentang bernama memungkinkan Anda merujuk ke sel atau grup sel berdasarkan nama, bukan referensi sel, sehingga menyederhanakan operasi data yang rumit.
+**Mi az a névvel ellátott tartomány az Excelben?**  
+Rentang bernama memungkinkan Anda merujuk ke sel atau grup sel berdasarkan nama, bukan referensi sel, sehingga menyederhanakan operasi data yang rumit.
 
-2. **Bagaimana cara menangani buku kerja besar secara efisien dengan Aspose.Cells?**
-   - Gunakan praktik manajemen memori dan pemrosesan batch jika berlaku untuk meningkatkan kinerja.
+**Bagaimana cara menangani buku kerja besar secara efisien dengan Aspose.Cells?**  
+Gunakan praktik manajemen memori dan pemrosesan batch jika berlaku untuk meningkatkan kinerja.
 
-3. **Használhatom az Aspose.Cells-t egy webes alkalmazásban?**
-   - Ya, Aspose.Cells dapat diintegrasikan ke aplikasi desktop dan sisi server, termasuk aplikasi web.
+**Használhatom az Aspose.Cells-t egy webes alkalmazásban?**  
+Ya, Aspose.Cells dapat diintegrasikan ke aplikasi desktop dan sisi server, termasuk aplikasi web.
 
-4. **Apakah ada dukungan untuk format file Excel yang berbeda?**
-   - Tentu saja! Aspose.Cells mendukung berbagai format seperti XLS, XLSX, CSV, dan banyak lagi.
+**Apakah ada dukungan untuk format file Excel yang berbeda?**  
+Tentu saja! Aspose.Cells mendukung berbagai format seperti XLS, XLSX, CSV, dan banyak lagi.
 
-5. **Bagaimana cara menangani pengecualian saat memuat berkas?**
-   - Terapkan blok try-catch untuk mengelola potensi pengecualian terkait IO atau format selama operasi buku kerja.
+**Bagaimana cara menangani pengecualian saat memuat berkas?**  
+Terapkan blok try-catch untuk mengelola potensi pengecualian terkait IO atau format selama operasi buku kerja.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

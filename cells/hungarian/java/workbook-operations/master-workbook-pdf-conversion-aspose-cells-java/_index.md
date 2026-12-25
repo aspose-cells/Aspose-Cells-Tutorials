@@ -171,16 +171,20 @@ Készen állsz, hogy továbbfejleszd a képességeidet? Merülj el a [Aspose.Cel
 
 ## GYIK szekció
 
-1. **Hogyan állíthatom be az Aspose.Cells Java próbaverzióját?**
-   - Letöltés innen [Aspose ingyenes próbaoldal](https://releases.aspose.com/cells/java/).
-2. **Elmenthetek bizonyos oldalakat PDF-be az Aspose.Cells for Java használatával?**
-   - Igen, a megvalósításával `IPageSavingCallback` felület.
-3. **Milyen gyakori problémák merülnek fel a munkafüzetek PDF formátumban történő mentésekor?**
-   - A fájlelérési útvonal hibák és a licenckorlátozások gyakori bűnösök.
-4. **Hogyan kezelhetek nagy Excel fájlokat az Aspose.Cells segítségével?**
-   - Optimalizálja a memóriahasználatot, és ennek megfelelően konfigurálja a JVM beállításait.
-5. **Hol kaphatok támogatást az Aspose.Cells Java-hoz?**
-   - Látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9) segítségért.
+**Hogyan állíthatom be az Aspose.Cells Java próbaverzióját?**  
+Letöltés innen [Aspose ingyenes próbaoldal](https://releases.aspose.com/cells/java/).
+
+**Elmenthetek bizonyos oldalakat PDF-be az Aspose.Cells for Java használatával?**  
+Igen, a megvalósításával `IPageSavingCallback` felület.
+
+**Milyen gyakori problémák merülnek fel a munkafüzetek PDF formátumban történő mentésekor?**  
+A fájlelérési útvonal hibák és a licenckorlátozások gyakori bűnösök.
+
+**Hogyan kezelhetek nagy Excel fájlokat az Aspose.Cells segítségével?**  
+Optimalizálja a memóriahasználatot, és ennek megfelelően konfigurálja a JVM beállításait.
+
+**Hol kaphatok támogatást az Aspose.Cells Java-hoz?**  
+Látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9) segítségért.
 
 ## Erőforrás
 - **Dokumentáció:** Átfogó útmutató a következő címen: [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java)

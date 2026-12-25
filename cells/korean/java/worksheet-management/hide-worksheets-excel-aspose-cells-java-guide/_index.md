@@ -120,16 +120,21 @@ Aspose.Cells Java를 사용하여 Excel 파일에서 워크시트를 숨기는 �
 - Aspose.Cells 문서를 탐색하여 더 많은 잠재력을 발휘해 보세요.
 
 ## FAQ 섹션
-1. **Java용 Aspose.Cells를 어떻게 설치하나요?**
-   - Maven 또는 Gradle을 사용하여 종속성을 추가하거나 JAR 파일을 다운로드하세요. [Aspose 다운로드](https://releases.aspose.com/cells/java/).
-2. **여러 워크시트를 한 번에 숨길 수 있나요?**
-   - 네, 루프를 통해 `WorksheetCollection` 그리고 적용하다 `setVisible(false)` 각자에게.
-3. **통합 문서를 어떤 형식으로 저장할 수 있나요?**
-   - Aspose.Cells는 XLSX, PDF, CSV 등 다양한 형식을 지원합니다.
-4. **모든 기능을 사용하려면 라이센스가 필요한가요?**
-   - 무료 체험판이나 임시 라이선스를 이용하면 대부분 기능을 사용할 수 있지만, 일부 고급 기능을 사용하려면 유료 라이선스가 필요합니다.
-5. **통합 문서 로딩 문제를 어떻게 해결할 수 있나요?**
-   - 파일 경로가 올바르고 접근 가능한지 확인하세요. 시스템에 읽기 권한이 있는지 확인하세요.
+
+**Java용 Aspose.Cells를 어떻게 설치하나요?**  
+Maven 또는 Gradle을 사용하여 종속성을 추가하거나 JAR 파일을 다운로드하세요. [Aspose 다운로드](https://releases.aspose.com/cells/java/).
+
+**여러 워크시트를 한 번에 숨길 수 있나요?**  
+네, 루프를 통해 `WorksheetCollection` 그리고 적용하다 `setVisible(false)` 각자에게.
+
+**통합 문서를 어떤 형식으로 저장할 수 있나요?**  
+Aspose.Cells는 XLSX, PDF, CSV 등 다양한 형식을 지원합니다.
+
+**모든 기능을 사용하려면 라이센스가 필요한가요?**  
+무료 체험판이나 임시 라이선스를 이용하면 대부분 기능을 사용할 수 있지만, 일부 고급 기능을 사용하려면 유료 라이선스가 필요합니다.
+
+**통합 문서 로딩 문제를 어떻게 해결할 수 있나요?**  
+파일 경로가 올바르고 접근 가능한지 확인하세요. 시스템에 읽기 권한이 있는지 확인하세요.
 
 ## 자원
 - [Aspose.Cells 문서](https://reference.aspose.com/cells/java/)

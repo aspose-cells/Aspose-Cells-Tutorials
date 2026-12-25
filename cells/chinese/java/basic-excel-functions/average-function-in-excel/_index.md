@@ -57,7 +57,23 @@ weight: 15
 
 Excel 电子表格是许多组织进行数据分析的基石。通过使用内置的 AVERAGE 函数 **在 Excel 中计算平均值**，并使用 Aspose.Cells for Java 自动化整个过程。本教程将逐步引导您完成环境设置、工作簿创建、数据输入、公式插入、格式设置以及错误处理——全部以对话式、一步一步的方式进行。
 
-## 常见问题快速解答
+## 常见问题
+
+**Q: 如何安装 Aspose.Cells for Java？**  
+A: 要安装 Aspose.Cells for Java，请访问网站 [here](https://reference.aspose.com/cells/java/) 并按照安装说明进行操作。
+
+**Q: 我可以将 Excel 工作簿导出为除 PDF 之外的其他格式吗？**  
+A: 可以，Aspose.Cells for Java 允许将 Excel 工作簿导出为多种格式，包括 CSV、XLSX、HTML 等。
+
+**Q: 使用 Aspose.Cells for Java 相比手动操作 Excel 有何优势？**  
+A: Aspose.Cells for Java 简化了 Excel 自动化，节省时间和精力。它提供高级功能和错误处理能力，是 Excel 自动化的强大工具。
+
+**Q: 如何自定义 Excel 单元格的外观？**  
+A: 您可以使用 Aspose.Cells for Java 更改字体、颜色和样式来自定义单元格外观。请参阅文档获取详细说明。
+
+**Q: 在哪里可以获取 Aspose.Cells for Java 的更多高级功能？**  
+A: 请参考 Aspose.Cells for Java 文档，获取功能完整列表和高级功能说明。
+
 - **AVERAGE 函数的主要用途是什么？** 它返回数值范围的算术平均值。  
 - **哪个库可以实现 Java 的 Excel 自动化？** Aspose.Cells for Java。  
 - **运行示例是否需要许可证？** 免费试用可用于开发；生产环境需要商业许可证。  
@@ -175,23 +191,6 @@ Aspose.Cells for Java 提供了超出本教程范围的广泛功能。您可以�
 ## 结论
 
 在本文中，我们探讨了如何使用 Aspose.Cells for Java **在 Excel 中计算平均值**。我们完成了开发环境的搭建、新建工作簿、添加数据、应用 AVERAGE 公式、格式化工作表以及处理潜在错误。Aspose.Cells for Java 提供了强大且高性能的 Excel 自动化解决方案，是任何使用电子表格的 Java 开发者的必备工具。
-
-## 常见问题
-
-**Q: 如何安装 Aspose.Cells for Java？**  
-A: 要安装 Aspose.Cells for Java，请访问网站 [here](https://reference.aspose.com/cells/java/) 并按照安装说明进行操作。
-
-**Q: 我可以将 Excel 工作簿导出为除 PDF 之外的其他格式吗？**  
-A: 可以，Aspose.Cells for Java 允许将 Excel 工作簿导出为多种格式，包括 CSV、XLSX、HTML 等。
-
-**Q: 使用 Aspose.Cells for Java 相比手动操作 Excel 有何优势？**  
-A: Aspose.Cells for Java 简化了 Excel 自动化，节省时间和精力。它提供高级功能和错误处理能力，是 Excel 自动化的强大工具。
-
-**Q: 如何自定义 Excel 单元格的外观？**  
-A: 您可以使用 Aspose.Cells for Java 更改字体、颜色和样式来自定义单元格外观。请参阅文档获取详细说明。
-
-**Q: 在哪里可以获取 Aspose.Cells for Java 的更多高级功能？**  
-A: 请参考 Aspose.Cells for Java 文档，获取功能完整列表和高级功能说明。
 
 ---
 

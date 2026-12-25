@@ -133,20 +133,20 @@ Cobalah menerapkan teknik ini dalam proyek Anda untuk melihat bagaimana teknik i
 
 ## GYIK szekció
 
-1. **Apa tujuan membaca efek cahaya dari bentuk Excel?**
-   - Membaca efek cahaya memungkinkan manipulasi terprogram, memastikan gaya yang konsisten di seluruh dokumen.
+**Apa tujuan membaca efek cahaya dari bentuk Excel?**  
+Membaca efek cahaya memungkinkan manipulasi terprogram, memastikan gaya yang konsisten di seluruh dokumen.
 
-2. **Használhatom az Aspose.Cells-t licenc nélkül?**
-   - Ya, Anda dapat memulai dengan uji coba gratis atau lisensi sementara untuk mengevaluasi fitur-fiturnya.
+**Használhatom az Aspose.Cells-t licenc nélkül?**  
+Ya, Anda dapat memulai dengan uji coba gratis atau lisensi sementara untuk mengevaluasi fitur-fiturnya.
 
-3. **Bagaimana cara menangani beberapa bentuk dalam file Excel?**
-   - Ulangi melalui `Shapes` kumpulan lembar kerja dan terapkan logika Anda pada setiap bentuk.
+**Bagaimana cara menangani beberapa bentuk dalam file Excel?**  
+Ulangi melalui `Shapes` kumpulan lembar kerja dan terapkan logika Anda pada setiap bentuk.
 
-4. **Apa saja masalah umum saat bekerja dengan Aspose.Cells?**
-   - Pastikan Anda telah merujuk ke versi pustaka yang benar, karena mungkin ada perubahan yang merusak antar versi.
+**Apa saja masalah umum saat bekerja dengan Aspose.Cells?**  
+Pastikan Anda telah merujuk ke versi pustaka yang benar, karena mungkin ada perubahan yang merusak antar versi.
 
-5. **Apakah mungkin untuk mengubah efek cahaya setelah membacanya?**
-   - Ya, Aspose.Cells memungkinkan modifikasi properti bentuk yang ada, termasuk efek cahaya.
+**Apakah mungkin untuk mengubah efek cahaya setelah membacanya?**  
+Ya, Aspose.Cells memungkinkan modifikasi properti bentuk yang ada, termasuk efek cahaya.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

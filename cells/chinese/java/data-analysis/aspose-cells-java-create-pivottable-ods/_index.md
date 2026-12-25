@@ -130,16 +130,21 @@ Aspose.Cells for Java 可用于各种场景，例如：
 - 探索 Aspose.Cells 的其他功能，如图表和格式化。
 
 ## 常见问题解答部分
-1. **如何安装 Aspose.Cells for Java？**
-   - 使用 Maven 或 Gradle 添加依赖项，如设置部分所示。
-2. **我可以使用免费版本的 Aspose.Cells 吗？**
-   - 是的，有一个功能有限的试用版。
-3. **Aspose.Cells 支持哪些文件格式？**
-   - 它支持各种格式，包括 XLSX、CSV 和 ODS 等。
-4. **是否可以在 Aspose.Cells 中创建图表？**
-   - 当然，Aspose.Cells 具有广泛的图表功能。
-5. **如何优化大型数据集的性能？**
-   - 通过管理对象生命周期和使用高效的数据结构来优化内存使用情况。
+
+**如何安装 Aspose.Cells for Java？**  
+使用 Maven 或 Gradle 添加依赖项，如设置部分所示。
+
+**我可以使用免费版本的 Aspose.Cells 吗？**  
+是的，有一个功能有限的试用版。
+
+**Aspose.Cells 支持哪些文件格式？**  
+它支持各种格式，包括 XLSX、CSV 和 ODS 等。
+
+**是否可以在 Aspose.Cells 中创建图表？**  
+当然，Aspose.Cells 具有广泛的图表功能。
+
+**如何优化大型数据集的性能？**  
+通过管理对象生命周期和使用高效的数据结构来优化内存使用情况。
 
 ## 资源
 - [Aspose.Cells文档](https://reference.aspose.com/cells/java/)

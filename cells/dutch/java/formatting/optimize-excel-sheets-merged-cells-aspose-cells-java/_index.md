@@ -181,20 +181,20 @@ Ontdek de verdere functionaliteiten van Aspose.Cells door de uitgebreide documen
 
 ## FAQ-sectie
 
-1. **Hoe installeer ik Aspose.Cells voor Java?**
-   - Gebruik Maven of Gradle zoals hierboven weergegeven om de afhankelijkheid aan uw project toe te voegen.
+**Hoe installeer ik Aspose.Cells voor Java?**  
+Gebruik Maven of Gradle zoals hierboven weergegeven om de afhankelijkheid aan uw project toe te voegen.
 
-2. **Wat is een samengevoegde cel?**
-   - Een samengevoegde cel combineert twee of meer cellen tot één cel. Dit is handig voor koppen en titels.
+**Wat is een samengevoegde cel?**  
+Een samengevoegde cel combineert twee of meer cellen tot één cel. Dit is handig voor koppen en titels.
 
-3. **Kan ik samengevoegde cellen anders opmaken dan andere cellen?**
-   - Ja, u kunt stijlen specifiek op samengevoegde cellen toepassen met behulp van het Style-object.
+**Kan ik samengevoegde cellen anders opmaken dan andere cellen?**  
+Ja, u kunt stijlen specifiek op samengevoegde cellen toepassen met behulp van het Style-object.
 
-4. **Hoe werk ik met grote Excel-bestanden met Aspose.Cells?**
-   - Gebruik batchverwerkingstechnieken en optimaliseer het geheugenbeheer zoals wordt voorgesteld.
+**Hoe werk ik met grote Excel-bestanden met Aspose.Cells?**  
+Gebruik batchverwerkingstechnieken en optimaliseer het geheugenbeheer zoals wordt voorgesteld.
 
-5. **Waar kan ik een gratis proefversie van Aspose.Cells voor Java krijgen?**
-   - Download het van [Aspose's releasepagina](https://releases.aspose.com/cells/java/).
+**Waar kan ik een gratis proefversie van Aspose.Cells voor Java krijgen?**  
+Download het van [Aspose's releasepagina](https://releases.aspose.com/cells/java/).
 
 ## Bronnen
 - **Documentatie**Ontdek meer over de bibliotheek op [Aspose Cells-documentatie](https://reference.aspose.com/cells/java)

@@ -165,16 +165,20 @@ Essayez d’implémenter ces solutions dans vos projets et voyez comment elles r
 
 ## Section FAQ
 
-1. **Quel est l’avantage d’utiliser Aspose.Cells pour Java pour les opérations Excel ?**
-   - Il fournit une API robuste pour gérer efficacement les tâches complexes des feuilles de calcul.
-2. **Puis-je enregistrer des fichiers avec des séparateurs différents de « ; » ?**
-   - Oui, `TxtSaveOptions` permet la personnalisation de n'importe quel caractère comme séparateur.
-3. **Que dois-je faire si mon classeur se charge lentement ?**
-   - Vérifiez la taille de votre fichier Excel et envisagez d’optimiser l’utilisation de la mémoire dans votre application.
-4. **Comment puis-je obtenir de l'aide pour Aspose.Cells Java ?**
-   - Visitez le [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9) pour obtenir de l'aide.
-5. **Existe-t-il un moyen de gérer des fichiers Excel volumineux sans rencontrer de problèmes de mémoire ?**
-   - Utilisez les API de streaming et gérez efficacement les ressources pour gérer des ensembles de données plus volumineux.
+**Quel est l’avantage d’utiliser Aspose.Cells pour Java pour les opérations Excel ?**  
+Il fournit une API robuste pour gérer efficacement les tâches complexes des feuilles de calcul.
+
+**Puis-je enregistrer des fichiers avec des séparateurs différents de « ; » ?**  
+Oui, `TxtSaveOptions` permet la personnalisation de n'importe quel caractère comme séparateur.
+
+**Que dois-je faire si mon classeur se charge lentement ?**  
+Vérifiez la taille de votre fichier Excel et envisagez d’optimiser l’utilisation de la mémoire dans votre application.
+
+**Comment puis-je obtenir de l'aide pour Aspose.Cells Java ?**  
+Visitez le [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9) pour obtenir de l'aide.
+
+**Existe-t-il un moyen de gérer des fichiers Excel volumineux sans rencontrer de problèmes de mémoire ?**  
+Utilisez les API de streaming et gérez efficacement les ressources pour gérer des ensembles de données plus volumineux.
 
 ## Ressources
 

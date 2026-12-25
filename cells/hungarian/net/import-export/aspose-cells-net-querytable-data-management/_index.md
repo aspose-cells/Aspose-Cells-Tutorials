@@ -140,20 +140,20 @@ Most már megtanultad, hogyan kezelheted hatékonyan az Excel-táblázatokat egy
 
 ## GYIK szekció
 
-1. **Hogyan kezeljem a hibákat egy Excel fájl betöltésekor?**
-   - Győződjön meg arról, hogy a fájl elérési útja helyes, és hogy az Aspose.Cells támogatja a fájlformátumot.
+**Hogyan kezeljem a hibákat egy Excel fájl betöltésekor?**  
+Győződjön meg arról, hogy a fájl elérési útja helyes, és hogy az Aspose.Cells támogatja a fájlformátumot.
 
-2. **Módosíthatom a lekérdezési táblázatokat a webes lekérdezéseken kívül más adatforrásokkal is?**
-   - Igen, amennyiben elismerik őket `TableDataSourceType.QueryTable`.
+**Módosíthatom a lekérdezési táblázatokat a webes lekérdezéseken kívül más adatforrásokkal is?**  
+Igen, amennyiben elismerik őket `TableDataSourceType.QueryTable`.
 
-3. **Mi van, ha a táblámnak nincs QueryTable DataSource-a?**
-   - Ellenőrizd az Excel-fájl forrását, és alakítsd át lekérdezésalapú forrás használatára.
+**Mi van, ha a táblámnak nincs QueryTable DataSource-a?**  
+Ellenőrizd az Excel-fájl forrását, és alakítsd át lekérdezésalapú forrás használatára.
 
-4. **Hogyan biztosíthatom az Aspose.Cells különböző verziói közötti kompatibilitást?**
-   - Mindig tekintse meg a [hivatalos dokumentáció](https://reference.aspose.com/cells/net/) verzióspecifikus funkciókhoz.
+**Hogyan biztosíthatom az Aspose.Cells különböző verziói közötti kompatibilitást?**  
+Mindig tekintse meg a [hivatalos dokumentáció](https://reference.aspose.com/cells/net/) verzióspecifikus funkciókhoz.
 
-5. **Használhatom az Aspose.Cells for .NET-et más programozási nyelvekkel?**
-   - Bár ez az útmutató a C#-ra összpontosít, az Aspose.Cells Java, Python és más nyelvekhez is kínál könyvtárakat.
+**Használhatom az Aspose.Cells for .NET-et más programozási nyelvekkel?**  
+Bár ez az útmutató a C#-ra összpontosít, az Aspose.Cells Java, Python és más nyelvekhez is kínál könyvtárakat.
 
 ## Erőforrás
 

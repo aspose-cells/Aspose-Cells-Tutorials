@@ -160,16 +160,21 @@ den här handledningen har du lärt dig hur du använder Aspose.Cells för Java 
 Nästa steg inkluderar att experimentera med andra funktioner i Aspose.Cells eller integrera det i dina befintliga projekt för sömlös datahantering.
 
 ## FAQ-sektion
-1. **Vad är ett anpassat belastningsfilter?**
-   - Ett anpassat laddningsfilter låter dig styra vilka delar av en Excel-arbetsbok som laddas, vilket förbättrar effektiviteten.
-2. **Kan jag exportera kalkylblad i andra format än PNG?**
-   - Ja, Aspose.Cells stöder olika bildtyper; justera `setImageType` parametern i enlighet därmed.
-3. **Hur hanterar jag stora Excel-filer effektivt?**
-   - Använd anpassade laddningsfilter för att endast ladda nödvändig data och hantera minnesinställningar effektivt.
-4. **Är det möjligt att använda flera filter samtidigt?**
-   - Absolut, konfigurera flera villkor inom `startSheet` metod för heltäckande kontroll.
-5. **Vad ska jag göra om min arbetsbok inte laddas korrekt?**
-   - Dubbelkolla dina filterkonfigurationer och se till att filsökvägarna är korrekta.
+
+**Vad är ett anpassat belastningsfilter?**  
+Ett anpassat laddningsfilter låter dig styra vilka delar av en Excel-arbetsbok som laddas, vilket förbättrar effektiviteten.
+
+**Kan jag exportera kalkylblad i andra format än PNG?**  
+Ja, Aspose.Cells stöder olika bildtyper; justera `setImageType` parametern i enlighet därmed.
+
+**Hur hanterar jag stora Excel-filer effektivt?**  
+Använd anpassade laddningsfilter för att endast ladda nödvändig data och hantera minnesinställningar effektivt.
+
+**Är det möjligt att använda flera filter samtidigt?**  
+Absolut, konfigurera flera villkor inom `startSheet` metod för heltäckande kontroll.
+
+**Vad ska jag göra om min arbetsbok inte laddas korrekt?**  
+Dubbelkolla dina filterkonfigurationer och se till att filsökvägarna är korrekta.
 
 ## Resurser
 - [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/java/)

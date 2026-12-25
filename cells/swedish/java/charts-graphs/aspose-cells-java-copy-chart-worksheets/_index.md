@@ -170,18 +170,6 @@ Du har nu bemästrat **hur man kopierar diagram** mellan arbetsblad med Aspose.C
 
 Redo att omsätta din kunskap i handling? [Prova att implementera lösningen nu](https://reference.aspose.com/cells/java/).
 
-## FAQ‑sektion
-1. **Vad används Aspose.Cells för Java till?**  
-   - Det är ett bibliotek som låter dig skapa, modifiera och konvertera Excel‑filer programatiskt.  
-2. **Kan jag använda Aspose.Cells i kommersiella applikationer?**  
-   - Ja, men se till att du har rätt licens.  
-3. **Hur hanterar jag stora Excel‑filer med Aspose.Cells?**  
-   - Använd minneshanteringstekniker som att frigöra oanvända objekt.  
-4. **Är det möjligt att kopiera diagram mellan arbetsböcker?**  
-   - Även om denna handledning täcker kopiering inom en arbetsbok, gäller liknande metoder för inter‑arbetsboksoperationer.  
-5. **Vilka systemkrav finns för att använda Aspose.Cells?**  
-   - En kompatibel Java‑SDK och en IDE som stödjer Java‑utveckling.  
-
 ## Vanliga frågor
 
 **Q: Bevarar `addCopy`‑metoden diagramformatering?**  
@@ -198,6 +186,21 @@ A: Exportera diagrammet som en bild med `chart.toImage()` och infoga det i måla
 
 **Q: Vilka Java‑versioner stöds?**  
 A: Aspose.Cells för Java stöder JDK 8 och senare.
+
+**Q: Vad används Aspose.Cells för Java till?**  
+A: Det är ett bibliotek som låter dig skapa, modifiera och konvertera Excel‑filer programatiskt.  
+
+**Q: Kan jag använda Aspose.Cells i kommersiella applikationer?**  
+A: Ja, men se till att du har rätt licens.  
+
+**Q: Hur hanterar jag stora Excel‑filer med Aspose.Cells?**  
+A: Använd minneshanteringstekniker som att frigöra oanvända objekt.  
+
+**Q: Är det möjligt att kopiera diagram mellan arbetsböcker?**  
+A: Även om denna handledning täcker kopiering inom en arbetsbok, gäller liknande metoder för inter‑arbetsboksoperationer.  
+
+**Q: Vilka systemkrav finns för att använda Aspose.Cells?**  
+A: En kompatibel Java‑SDK och en IDE som stödjer Java‑utveckling.  
 
 ## Resurser
 - [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/java/)

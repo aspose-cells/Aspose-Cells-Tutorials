@@ -201,22 +201,20 @@ Bu öğreticide, **java merge excel cells** kullanarak **create merged header ex
 **Aspose.Cells işlevleriyle ilgili daha fazla kaynağa nereden ulaşabilirim?**  
    - Destek için [Aspose documentation](https://reference.aspose.com/cells/java/) adresini ziyaret edin ve topluluk forumlarını keşfedin.
 
-## Sıkça Sorulan Sorular
+**Aspose.Cells, şifre korumalı çalışma kitaplarında hücre birleştirmeyi destekliyor mu?**  
+Evet, şifreyi sağlayarak korumalı bir çalışma kitabını açabilir ve ardından birleştirme veya ayırma işlemlerini gerçekleştirebilirsiniz.
 
-**Q: Aspose.Cells, şifre korumalı çalışma kitaplarında hücre birleştirmeyi destekliyor mu?**  
-A: Evet, şifreyi sağlayarak korumalı bir çalışma kitabını açabilir ve ardından birleştirme veya ayırma işlemlerini gerçekleştirebilirsiniz.
+**Tek bir çağrıyla birden fazla çalışma sayfasında hücreleri birleştirebilir miyim?**  
+Birleştirme yalnızca tek bir çalışma sayfası için geçerlidir; değiştirmek istediğiniz her sayfa için işlemi tekrarlamanız gerekir.
 
-**Q: Tek bir çağrıyla birden fazla çalışma sayfasında hücreleri birleştirebilir miyim?**  
-A: Birleştirme yalnızca tek bir çalışma sayfası için geçerlidir; değiştirmek istediğiniz her sayfa için işlemi tekrarlamanız gerekir.
+**Birleştirilmiş hücreler, aralığı referans alan formülleri etkiler mi?**  
+Formüller çalışmaya devam eder, ancak birleştirilmiş alanın sol‑üst hücresine referans verir. Gerekirse formülleri buna göre ayarlayın.
 
-**Q: Birleştirilmiş hücreler, aralığı referans alan formülleri etkiler mi?**  
-A: Formüller çalışmaya devam eder, ancak birleştirilmiş alanın sol‑üst hücresine referans verir. Gerekirse formülleri buna göre ayarlayın.
+**Zaten birleştirilmiş hücreleri programlı olarak tespit etmenin bir yolu var mı?**  
+Bir `Cell` nesnesinde `isMerged()` metodunu kullanarak hücrenin birleştirilmiş bir aralığa ait olup olmadığını kontrol edebilirsiniz.
 
-**Q: Zaten birleştirilmiş hücreleri programlı olarak tespit etmenin bir yolu var mı?**  
-A: Bir `Cell` nesnesinde `isMerged()` metodunu kullanarak hücrenin birleştirilmiş bir aralığa ait olup olmadığını kontrol edebilirsiniz.
-
-**Q: Birleştirilmiş başlık içindeki metnin hizalamasını nasıl ayarlarım?**  
-A: Birleştirme sonrası, sol‑üst hücreyi alın ve `Style` özelliğini değiştirin (ör. `setHorizontalAlignment(HorizontalAlignmentType.CENTER)`).
+**Birleştirilmiş başlık içindeki metnin hizalamasını nasıl ayarlarım?**  
+Birleştirme sonrası, sol‑üst hücreyi alın ve `Style` özelliğini değiştirin (ör. `setHorizontalAlignment(HorizontalAlignmentType.CENTER)`).
 
 ## Kaynaklar
 - **Dokümantasyon:** Ayrıntılı kılavuzları [Aspose Documentation](https://reference.aspose.com/cells/java/) adresinde keşfedin.

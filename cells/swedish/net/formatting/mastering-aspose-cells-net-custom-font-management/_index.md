@@ -148,16 +148,20 @@ Du har lärt dig hur du ställer in anpassade teckensnittsmappar och hanterar te
 
 ## FAQ-sektion
 
-1. **Vad händer om mina anpassade teckensnitt inte laddas?**
-   - Se till att teckensnittskataloger är korrekt angivna och tillgängliga.
-2. **Kan jag ersätta flera teckensnitt samtidigt?**
-   - Ja, använd `SetFontSubstitutes` med en rad alternativ.
-3. **Påverkar det prestandan när man använder många teckensnittsmappar?**
-   - Minimera antalet kataloger för optimal prestanda.
-4. **Hur hanterar jag licensproblem under utveckling?**
-   - Begär en tillfällig licens för att fullt ut kunna använda Aspose.Cells funktioner.
-5. **Kan jag hantera teckensnitt i program som endast använder minne?**
-   - Ja, använd `MemoryFontSource` för att ladda teckensnitt direkt från minnet.
+**Vad händer om mina anpassade teckensnitt inte laddas?**  
+Se till att teckensnittskataloger är korrekt angivna och tillgängliga.
+
+**Kan jag ersätta flera teckensnitt samtidigt?**  
+Ja, använd `SetFontSubstitutes` med en rad alternativ.
+
+**Påverkar det prestandan när man använder många teckensnittsmappar?**  
+Minimera antalet kataloger för optimal prestanda.
+
+**Hur hanterar jag licensproblem under utveckling?**  
+Begär en tillfällig licens för att fullt ut kunna använda Aspose.Cells funktioner.
+
+**Kan jag hantera teckensnitt i program som endast använder minne?**  
+Ja, använd `MemoryFontSource` för att ladda teckensnitt direkt från minnet.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/cells/net/)

@@ -162,20 +162,21 @@ Artık Aspose.Cells for .NET kullanarak bir grafik serisindeki veri noktalarına
 Bu çözümü projelerinize uygulamaya çalışın ve farklı grafik türleri ve yapılandırmaları deneyin!
 
 ## SSS Bölümü
-1. **Aspose.Cells for .NET nedir?**  
-   Geliştiricilerin Excel dosyalarıyla programlı bir şekilde çalışmasına olanak tanıyan, elektronik tabloları okuma, yazma ve değiştirme gibi özellikler sunan bir kütüphanedir.
 
-2. **Aspose.Cells'deki tüm grafik türlerine etiket ekleyebilir miyim?**  
-   Evet, çubuk, çizgi, pasta ve dağılım grafikleri dahil olmak üzere çeşitli grafik türlerinde veri noktası etiketlerini özelleştirebilirsiniz.
+**Aspose.Cells for .NET nedir?**  
+Geliştiricilerin Excel dosyalarıyla programlı bir şekilde çalışmasına olanak tanıyan, elektronik tabloları okuma, yazma ve değiştirme gibi özellikler sunan bir kütüphanedir.
 
-3. **Özel etiketler eklerken büyük veri kümelerini nasıl işlerim?**  
-   Verileri verimli bir şekilde işleyerek ve Aspose.Cells'in büyük dosyaları işlemek için tasarlanmış özelliklerini kullanarak performansı optimize edin.
+**Aspose.Cells'deki tüm grafik türlerine etiket ekleyebilir miyim?**  
+Evet, çubuk, çizgi, pasta ve dağılım grafikleri dahil olmak üzere çeşitli grafik türlerinde veri noktası etiketlerini özelleştirebilirsiniz.
 
-4. **Ekleyebileceğim özel etiket sayısında bir sınırlama var mı?**  
-   Açık bir sınırlama yoktur, ancak kapsamlı veri kümeleriyle çalışırken Excel'in satır ve hücre kısıtlamalarına dikkat etmelisiniz.
+**Özel etiketler eklerken büyük veri kümelerini nasıl işlerim?**  
+Verileri verimli bir şekilde işleyerek ve Aspose.Cells'in büyük dosyaları işlemek için tasarlanmış özelliklerini kullanarak performansı optimize edin.
 
-5. **Aspose.Cells'de etiket biçimlendirmesini değiştirebilir miyim?**  
-   Evet, Aspose.Cells, etiket yazı tiplerini, renklerini ve konumlarını stil ihtiyaçlarınıza uyacak şekilde değiştirmek için seçenekler sunar.
+**Ekleyebileceğim özel etiket sayısında bir sınırlama var mı?**  
+Açık bir sınırlama yoktur, ancak kapsamlı veri kümeleriyle çalışırken Excel'in satır ve hücre kısıtlamalarına dikkat etmelisiniz.
+
+**Aspose.Cells'de etiket biçimlendirmesini değiştirebilir miyim?**  
+Evet, Aspose.Cells, etiket yazı tiplerini, renklerini ve konumlarını stil ihtiyaçlarınıza uyacak şekilde değiştirmek için seçenekler sunar.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/cells/net/)

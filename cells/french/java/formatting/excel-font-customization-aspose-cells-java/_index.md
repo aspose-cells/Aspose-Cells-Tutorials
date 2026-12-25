@@ -150,20 +150,21 @@ Vous avez appris à accéder aux paramètres de police et à les modifier dans d
 - Expérimentez l'intégration d'Aspose.Cells avec des bases de données pour la génération automatisée de rapports.
 
 ## Section FAQ
-1. **Quelle est la configuration système requise pour utiliser Aspose.Cells ?**
-   - Une machine exécutant Java JDK et un IDE prenant en charge les projets Maven ou Gradle.
 
-2. **Puis-je modifier plusieurs paramètres de police à la fois ?**
-   - Oui, vous pouvez itérer sur tous les éléments `FontSetting` objets dans une cellule pour appliquer les modifications collectivement.
+**Quelle est la configuration système requise pour utiliser Aspose.Cells ?**  
+Une machine exécutant Java JDK et un IDE prenant en charge les projets Maven ou Gradle.
 
-3. **Est-il possible d’annuler les modifications de police effectuées à l’aide d’Aspose.Cells ?**
-   - Absolument, vous pouvez restaurer les polices d'origine en sauvegardant l'état initial avant d'effectuer des modifications.
+**Puis-je modifier plusieurs paramètres de police à la fois ?**  
+Oui, vous pouvez itérer sur tous les éléments `FontSetting` objets dans une cellule pour appliquer les modifications collectivement.
 
-4. **Comment gérer les erreurs lors des mises à jour de polices dans les fichiers Excel ?**
-   - Implémentez la gestion des exceptions autour de votre logique de code pour détecter et gérer tous les problèmes d’exécution.
+**Est-il possible d’annuler les modifications de police effectuées à l’aide d’Aspose.Cells ?**  
+Absolument, vous pouvez restaurer les polices d'origine en sauvegardant l'état initial avant d'effectuer des modifications.
 
-5. **Aspose.Cells peut-il être utilisé pour le traitement de données à grande échelle ?**
-   - Oui, mais pensez à optimiser l’utilisation des ressources comme indiqué précédemment pour de meilleures performances.
+**Comment gérer les erreurs lors des mises à jour de polices dans les fichiers Excel ?**  
+Implémentez la gestion des exceptions autour de votre logique de code pour détecter et gérer tous les problèmes d’exécution.
+
+**Aspose.Cells peut-il être utilisé pour le traitement de données à grande échelle ?**  
+Oui, mais pensez à optimiser l’utilisation des ressources comme indiqué précédemment pour de meilleures performances.
 
 ## Ressources
 - [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/java/)

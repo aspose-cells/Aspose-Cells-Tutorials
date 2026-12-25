@@ -153,20 +153,20 @@ Siguiendo esta guía, ha aprendido a crear y aplicar estilos a celdas con Aspose
 
 ## Sección de preguntas frecuentes
 
-1. **¿Para qué se utiliza Aspose.Cells para .NET?**
-   - Una biblioteca completa para administrar hojas de cálculo, que permite a los desarrolladores crear, editar y manipular archivos de Excel mediante programación.
+**¿Para qué se utiliza Aspose.Cells para .NET?**  
+Una biblioteca completa para administrar hojas de cálculo, que permite a los desarrolladores crear, editar y manipular archivos de Excel mediante programación.
 
-2. **¿Cómo configuro Aspose.Cells en mi proyecto?**
-   - Instalar a través del Administrador de paquetes NuGet con `Install-Package Aspose.Cells`.
+**¿Cómo configuro Aspose.Cells en mi proyecto?**  
+Instalar a través del Administrador de paquetes NuGet con `Install-Package Aspose.Cells`.
 
-3. **¿Puedo utilizar Aspose.Cells sin una licencia?**
-   - Sí, hay una prueba gratuita disponible para explorar las funciones básicas.
+**¿Puedo utilizar Aspose.Cells sin una licencia?**  
+Sí, hay una prueba gratuita disponible para explorar las funciones básicas.
 
-4. **¿Cuáles son los beneficios de exportar archivos Excel como HTML?**
-   - La exportación como HTML permite una fácil integración web y mejora la accesibilidad a través de presentaciones con estilo.
+**¿Cuáles son los beneficios de exportar archivos Excel como HTML?**  
+La exportación como HTML permite una fácil integración web y mejora la accesibilidad a través de presentaciones con estilo.
 
-5. **¿Cómo manejo conjuntos de datos grandes con Aspose.Cells?**
-   - Utilice prácticas de codificación eficientes, como desechar objetos rápidamente y optimizar las operaciones del libro de trabajo.
+**¿Cómo manejo conjuntos de datos grandes con Aspose.Cells?**  
+Utilice prácticas de codificación eficientes, como desechar objetos rápidamente y optimizar las operaciones del libro de trabajo.
 
 ## Recursos
 - [Documentación de Aspose.Cells](https://reference.aspose.com/cells/net/)

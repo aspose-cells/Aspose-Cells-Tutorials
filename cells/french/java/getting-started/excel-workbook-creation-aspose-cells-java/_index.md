@@ -143,16 +143,21 @@ Vous maîtrisez désormais la création, l'enregistrement et la mise en forme de
 Pour approfondir vos recherches, envisagez d’intégrer ces techniques dans des applications plus vastes ou d’explorer des fonctionnalités supplémentaires offertes par Aspose.Cells.
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Cells pour Java ?**
-   - Une bibliothèque robuste pour gérer les fichiers Excel par programmation avec Java.
-2. **Comment appliquer un style WordArt au texte d'une cellule Excel ?**
-   - Récupérer le `FontSetting` de votre texte, puis utilisez le `setWordArtStyle()` méthode.
-3. **Puis-je personnaliser la taille et la position de ma zone de texte ?**
-   - Oui, vous pouvez définir les dimensions à l'aide de coordonnées (x, y) et de paramètres de taille (largeur, hauteur).
-4. **Quels sont les cas d’utilisation d’Aspose.Cells dans les environnements d’entreprise ?**
-   - Automatisation des rapports financiers, génération de factures et création de tableaux de bord dynamiques.
-5. **Comment gérer de grands ensembles de données avec Aspose.Cells ?**
-   - Optimisez l’utilisation de la mémoire en traitant les données par lots et en utilisant des techniques efficaces de gestion des ressources.
+
+**Qu'est-ce qu'Aspose.Cells pour Java ?**  
+Une bibliothèque robuste pour gérer les fichiers Excel par programmation avec Java.
+
+**Comment appliquer un style WordArt au texte d'une cellule Excel ?**  
+Récupérer le `FontSetting` de votre texte, puis utilisez le `setWordArtStyle()` méthode.
+
+**Puis-je personnaliser la taille et la position de ma zone de texte ?**  
+Oui, vous pouvez définir les dimensions à l'aide de coordonnées (x, y) et de paramètres de taille (largeur, hauteur).
+
+**Quels sont les cas d’utilisation d’Aspose.Cells dans les environnements d’entreprise ?**  
+Automatisation des rapports financiers, génération de factures et création de tableaux de bord dynamiques.
+
+**Comment gérer de grands ensembles de données avec Aspose.Cells ?**  
+Optimisez l’utilisation de la mémoire en traitant les données par lots et en utilisant des techniques efficaces de gestion des ressources.
 
 ## Ressources
 - **Documentation**: [Référence Java Aspose.Cells](https://reference.aspose.com/cells/java/)

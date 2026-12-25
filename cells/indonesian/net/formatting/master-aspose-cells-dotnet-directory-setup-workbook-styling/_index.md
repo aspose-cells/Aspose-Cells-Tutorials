@@ -163,20 +163,21 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara menyiapkan direktori u
 Cobalah menerapkan solusi ini pada proyek Anda berikutnya dan lihat perbedaannya!
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells .NET-hez?**
-   - Pustaka yang memungkinkan Anda bekerja dengan file Excel secara terprogram, menawarkan fitur-fitur seperti pembuatan buku kerja, manipulasi, dan penataan gaya.
 
-2. **Hogyan telepíthetem az Aspose.Cells-t a projektembe?**
-   - Gunakan .NET CLI atau Package Manager dengan `dotnet add package Aspose.Cells` vagy `PM> NuGet\Install-Package Aspose.Cells`.
+**Mi az Aspose.Cells .NET-hez?**  
+Pustaka yang memungkinkan Anda bekerja dengan file Excel secara terprogram, menawarkan fitur-fitur seperti pembuatan buku kerja, manipulasi, dan penataan gaya.
 
-3. **Bisakah saya menata seluruh baris atau kolom?**
-   - Ya, Anda dapat menerapkan gaya ke seluruh baris dan kolom menggunakan metode yang disediakan oleh Aspose.Cells.
+**Hogyan telepíthetem az Aspose.Cells-t a projektembe?**  
+Gunakan .NET CLI atau Package Manager dengan `dotnet add package Aspose.Cells` vagy `PM> NuGet\Install-Package Aspose.Cells`.
 
-4. **Apa saja masalah umum saat menyimpan buku kerja?**
-   - Pastikan direktori ada sebelum mencoba menyimpan file, dan tangani pengecualian yang terkait dengan izin file.
+**Bisakah saya menata seluruh baris atau kolom?**  
+Ya, Anda dapat menerapkan gaya ke seluruh baris dan kolom menggunakan metode yang disediakan oleh Aspose.Cells.
 
-5. **Bagaimana cara mengoptimalkan kinerja dengan file Excel yang besar?**
-   - Gunakan praktik yang menghemat memori seperti streaming data alih-alih memuat seluruh file ke dalam memori.
+**Apa saja masalah umum saat menyimpan buku kerja?**  
+Pastikan direktori ada sebelum mencoba menyimpan file, dan tangani pengecualian yang terkait dengan izin file.
+
+**Bagaimana cara mengoptimalkan kinerja dengan file Excel yang besar?**  
+Gunakan praktik yang menghemat memori seperti streaming data alih-alih memuat seluruh file ke dalam memori.
 
 ## Erőforrás
 - [Aspose.Cells .NET dokumentáció](https://reference.aspose.com/cells/net/)

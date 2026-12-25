@@ -167,16 +167,21 @@ By following this tutorial, you have learned how to initialize an Excel workbook
 Next steps could include exploring other types of data validation provided by Aspose.Cells or integrating these functionalities into larger projects.
 
 ## FAQ Section
-1. **What is Aspose.Cells for Java?**
-   - It's a robust library for managing Excel files programmatically without needing Microsoft Office installed.
-2. **How can I test Aspose.Cells features?**
-   - Use the free trial version to explore and test its functionalities extensively.
-3. **Can I apply different types of validations using Aspose.Cells?**
-   - Yes, besides whole number validation, you can use date, list, text length, and custom formulas for data validation.
-4. **What are some common issues when setting up Aspose.Cells?**
-   - Ensure the correct library version is included in your project dependencies. Verify that your license file (if applicable) is properly configured.
-5. **Where can I find more detailed documentation on Aspose.Cells?**
-   - Visit the [Aspose.Cells for Java Documentation](https://reference.aspose.com/cells/java/) for comprehensive guides and API references.
+
+**What is Aspose.Cells for Java?**  
+It's a robust library for managing Excel files programmatically without needing Microsoft Office installed.
+
+**How can I test Aspose.Cells features?**  
+Use the free trial version to explore and test its functionalities extensively.
+
+**Can I apply different types of validations using Aspose.Cells?**  
+Yes, besides whole number validation, you can use date, list, text length, and custom formulas for data validation.
+
+**What are some common issues when setting up Aspose.Cells?**  
+Ensure the correct library version is included in your project dependencies. Verify that your license file (if applicable) is properly configured.
+
+**Where can I find more detailed documentation on Aspose.Cells?**  
+Visit the [Aspose.Cells for Java Documentation](https://reference.aspose.com/cells/java/) for comprehensive guides and API references.
 
 ## Resources
 - **Documentation:** https://reference.aspose.com/cells/java/

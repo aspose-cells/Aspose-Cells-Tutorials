@@ -181,20 +181,20 @@ In questo tutorial, hai imparato come sfruttare Aspose.Cells per Java per esport
 
 ## Sezione FAQ
 
-1. **Come faccio a installare Aspose.Cells per un tipo di progetto diverso?**
-   - Fare riferimento alle guide di configurazione di Maven/Gradle e adattare in base allo strumento di compilazione in uso.
+**Come faccio a installare Aspose.Cells per un tipo di progetto diverso?**  
+Fare riferimento alle guide di configurazione di Maven/Gradle e adattare in base allo strumento di compilazione in uso.
 
-2. **Posso esportare le barre dati in formati diversi da PNG?**
-   - Sì, modifica `ImageOrPrintOptions` per utilizzare altri tipi di immagine supportati come JPEG o BMP.
+**Posso esportare le barre dati in formati diversi da PNG?**  
+Sì, modifica `ImageOrPrintOptions` per utilizzare altri tipi di immagine supportati come JPEG o BMP.
 
-3. **Quali sono le alternative se Aspose.Cells è troppo costoso?**
-   - Per le esigenze di manipolazione di base di Excel, si possono prendere in considerazione librerie open source come Apache POI.
+**Quali sono le alternative se Aspose.Cells è troppo costoso?**  
+Per le esigenze di manipolazione di base di Excel, si possono prendere in considerazione librerie open source come Apache POI.
 
-4. **Come posso risolvere i problemi di visibilità della barra dati?**
-   - Assicurarsi che l'intervallo di celle specificato per la formattazione condizionale sia allineato correttamente e contenga valori numerici.
+**Come posso risolvere i problemi di visibilità della barra dati?**  
+Assicurarsi che l'intervallo di celle specificato per la formattazione condizionale sia allineato correttamente e contenga valori numerici.
 
-5. **Posso applicare più tipi di formattazione condizionale?**
-   - Certamente, Aspose.Cells supporta l'impilamento di formati diversi sulla stessa cella o intervallo.
+**Posso applicare più tipi di formattazione condizionale?**  
+Certamente, Aspose.Cells supporta l'impilamento di formati diversi sulla stessa cella o intervallo.
 
 ## Risorse
 

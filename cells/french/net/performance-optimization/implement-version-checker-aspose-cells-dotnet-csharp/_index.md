@@ -120,16 +120,20 @@ Ce tutoriel explique comment configurer et utiliser un vérificateur de version 
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Cells pour .NET ?**
-   - Une bibliothèque puissante pour le traitement des fichiers Excel dans les applications .NET.
-2. **Comment installer Aspose.Cells à l'aide de NuGet ?**
-   - Utiliser `dotnet add package Aspose.Cells` ou `Install-Package Aspose.Cells` dans la console du gestionnaire de paquets.
-3. **Pourquoi vérifier le numéro de version d’une bibliothèque ?**
-   - Pour assurer la compatibilité et identifier les problèmes potentiels résultant d’incompatibilités entre différentes versions de logiciels.
-4. **Puis-je utiliser Aspose.Cells gratuitement ?**
-   - Oui, un essai gratuit est disponible pour tester ses fonctionnalités avant d'acheter une licence.
-5. **Quels sont les problèmes courants liés à l’utilisation d’Aspose.Cells dans les projets .NET ?**
-   - Les problèmes courants incluent des dépendances manquantes ou des références de version incorrectes, qui peuvent être résolus en garantissant une installation et une gestion appropriées des packages.
+**Qu'est-ce qu'Aspose.Cells pour .NET ?**  
+Une bibliothèque puissante pour le traitement des fichiers Excel dans les applications .NET.
+
+**Comment installer Aspose.Cells à l'aide de NuGet ?**  
+Utiliser `dotnet add package Aspose.Cells` ou `Install-Package Aspose.Cells` dans la console du gestionnaire de paquets.
+
+**Pourquoi vérifier le numéro de version d’une bibliothèque ?**  
+Pour assurer la compatibilité et identifier les problèmes potentiels résultant d’incompatibilités entre différentes versions de logiciels.
+
+**Puis-je utiliser Aspose.Cells gratuitement ?**  
+Oui, un essai gratuit est disponible pour tester ses fonctionnalités avant d'acheter une licence.
+
+**Quels sont les problèmes courants liés à l’utilisation d’Aspose.Cells dans les projets .NET ?**  
+Les problèmes courants incluent des dépendances manquantes ou des références de version incorrectes, qui peuvent être résolus en garantissant une installation et une gestion appropriées des packages.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/cells/net/)

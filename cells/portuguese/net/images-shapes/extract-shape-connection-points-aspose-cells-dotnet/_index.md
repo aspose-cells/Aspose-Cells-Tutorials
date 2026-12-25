@@ -94,16 +94,22 @@ Você aprendeu a extrair pontos de conexão de formas usando o Aspose.Cells para
 - Experimente com outros objetos de desenho e suas propriedades.
 - Explore a integração com sistemas de banco de dados para automatizar fluxos de trabalho orientados por dados.
 ## Seção de perguntas frequentes
-1. **O que são pontos de conexão?**
-   Pontos de conexão são locais específicos em uma forma usados para conectar linhas ou setas, cruciais em fluxogramas e diagramas.
-2. **Como posso manipular várias formas ao mesmo tempo?**
-   Iterar sobre o `Shapes` coleção de sua planilha para processar cada forma individualmente.
-3. **O Aspose.Cells é gratuito?**
-   Você pode começar com um teste gratuito, mas para uso prolongado, precisará obter uma licença.
-4. **Posso manipular outros elementos do Excel usando Aspose.Cells?**
-   Sim, o Aspose.Cells oferece funcionalidades abrangentes além de formas, incluindo células, planilhas e manipulação de dados.
-5. **O que devo fazer se encontrar um erro?**
-   Verifique a sintaxe e certifique-se de que a versão da sua biblioteca esteja atualizada. Consulte a documentação ou os fóruns do Aspose para problemas específicos.
+
+**O que são pontos de conexão?**  
+Pontos de conexão são locais específicos em uma forma usados para conectar linhas ou setas, cruciais em fluxogramas e diagramas.
+
+**Como posso manipular várias formas ao mesmo tempo?**  
+Iterar sobre o `Shapes` coleção de sua planilha para processar cada forma individualmente.
+
+**O Aspose.Cells é gratuito?**  
+Você pode começar com um teste gratuito, mas para uso prolongado, precisará obter uma licença.
+
+**Posso manipular outros elementos do Excel usando Aspose.Cells?**  
+Sim, o Aspose.Cells oferece funcionalidades abrangentes além de formas, incluindo células, planilhas e manipulação de dados.
+
+**O que devo fazer se encontrar um erro?**  
+Verifique a sintaxe e certifique-se de que a versão da sua biblioteca esteja atualizada. Consulte a documentação ou os fóruns do Aspose para problemas específicos.
+
 ## Recursos
 - [Documentação do Aspose.Cells .NET](https://reference.aspose.com/cells/net/)
 - [Baixe Aspose.Cells .NET](https://releases.aspose.com/cells/net/)

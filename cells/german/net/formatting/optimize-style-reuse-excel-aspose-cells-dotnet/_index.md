@@ -136,20 +136,20 @@ Sind Sie bereit, Ihr Excel-Styling auf die nächste Stufe zu heben? Setzen Sie d
 
 ## FAQ-Bereich
 
-1. **Kann ich Aspose.Cells verwenden, ohne eine Lizenz zu erwerben?**  
-   Ja, Sie können mit einer kostenlosen Testversion beginnen oder eine temporäre Lizenz zu Evaluierungszwecken anfordern.
-   
-2. **Welche Auswirkungen hat die Wiederverwendung von Stilen auf die Dateileistung?**  
-   Durch die Wiederverwendung von Stilen wird Redundanz reduziert und die Ladezeiten durch Minimierung der Ressourcennutzung verbessert.
+**Kann ich Aspose.Cells verwenden, ohne eine Lizenz zu erwerben?**  
+Ja, Sie können mit einer kostenlosen Testversion beginnen oder eine temporäre Lizenz zu Evaluierungszwecken anfordern.
 
-3. **Welche Probleme treten häufig beim Anwenden von Stilen auf?**  
-   Stellen Sie sicher, dass die Zellbezüge korrekt sind und überprüfen Sie, ob `Style` Das Objekt muss vor der Anwendung ordnungsgemäß konfiguriert sein.
+**Welche Auswirkungen hat die Wiederverwendung von Stilen auf die Dateileistung?**  
+Durch die Wiederverwendung von Stilen wird Redundanz reduziert und die Ladezeiten durch Minimierung der Ressourcennutzung verbessert.
 
-4. **Kann ich Stile auf mehrere Arbeitsblätter gleichzeitig anwenden?**  
-   Ja, durchlaufen Sie jedes Arbeitsblatt und wenden Sie nach Bedarf Stile an, um die Konsistenz zwischen den Dokumenten zu gewährleisten.
+**Welche Probleme treten häufig beim Anwenden von Stilen auf?**  
+Stellen Sie sicher, dass die Zellbezüge korrekt sind und überprüfen Sie, ob `Style` Das Objekt muss vor der Anwendung ordnungsgemäß konfiguriert sein.
 
-5. **Ist es möglich, angewendete Stile rückgängig zu machen?**  
-   Sie können Stile entfernen oder überschreiben, indem Sie neue Konfigurationen auf die gewünschten Zellen anwenden.
+**Kann ich Stile auf mehrere Arbeitsblätter gleichzeitig anwenden?**  
+Ja, durchlaufen Sie jedes Arbeitsblatt und wenden Sie nach Bedarf Stile an, um die Konsistenz zwischen den Dokumenten zu gewährleisten.
+
+**Ist es möglich, angewendete Stile rückgängig zu machen?**  
+Sie können Stile entfernen oder überschreiben, indem Sie neue Konfigurationen auf die gewünschten Zellen anwenden.
 
 ## Ressourcen
 

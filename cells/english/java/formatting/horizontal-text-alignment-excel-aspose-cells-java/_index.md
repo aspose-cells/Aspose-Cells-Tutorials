@@ -167,16 +167,20 @@ Ready to take it a step further? Implement these techniques in your next project
 
 ## FAQ Section
 
-1. **How do I install Aspose.Cells for Java?**
-   - Use Maven or Gradle dependencies as shown above.
-2. **Can I align text vertically using Aspose.Cells?**
-   - Yes, use the `setVerticalAlignment` method with appropriate alignment types.
-3. **What if the Excel file doesn't save correctly?**
-   - Ensure you have write permissions and check for any exceptions in your code.
-4. **Is there a limit to the number of worksheets I can create?**
-   - Aspose.Cells supports up to 1,048,576 sheets per workbook.
-5. **How do I handle large datasets with Aspose.Cells?**
-   - Use batch processing and optimize memory settings for better performance.
+**How do I install Aspose.Cells for Java?**  
+Use Maven or Gradle dependencies as shown above.
+
+**Can I align text vertically using Aspose.Cells?**  
+Yes, use the `setVerticalAlignment` method with appropriate alignment types.
+
+**What if the Excel file doesn't save correctly?**  
+Ensure you have write permissions and check for any exceptions in your code.
+
+**Is there a limit to the number of worksheets I can create?**  
+Aspose.Cells supports up to 1,048,576 sheets per workbook.
+
+**How do I handle large datasets with Aspose.Cells?**  
+Use batch processing and optimize memory settings for better performance.
 
 ## Resources
 

@@ -124,16 +124,20 @@ Fedezze fel az Aspose.Cells további funkcióit, például a diagramkonvertálá
 
 ## GYIK szekció
 
-1. **Használhatom az Aspose.Cells-t nagy adathalmazokhoz?**
-   - Igen, megfelelő konfigurációval és Java memóriakezelési technikákkal.
-2. **Hogyan kezeljem az átfedő adatokat az Excel HTML-be konvertálása során?**
-   - Használat `HtmlSaveOptions` a CrossHideRight metódussal, ahogy az bemutatásra került.
-3. **Milyen korlátai vannak az ingyenes próbalicencnek?**
-   - Az ingyenes próbaverzió teljes hozzáférést biztosít az értékeléshez, de vízjelek jelenhetnek meg a kimeneti fájlokon, amíg meg nem vásárolja a licencet.
-4. **Az Aspose.Cells kompatibilis az Excel fájlok összes verziójával?**
-   - Igen, támogatja a különféle formátumokat, beleértve az XLS-t és az XLSX-et is.
-5. **Hogyan tudom tovább testreszabni a HTML kimenetet?**
-   - Fedezzen fel további ingatlanokat belül `HtmlSaveOptions` hogy szükség szerint testre szabhassa a kimeneteket.
+**Használhatom az Aspose.Cells-t nagy adathalmazokhoz?**  
+Igen, megfelelő konfigurációval és Java memóriakezelési technikákkal.
+
+**Hogyan kezeljem az átfedő adatokat az Excel HTML-be konvertálása során?**  
+Használat `HtmlSaveOptions` a CrossHideRight metódussal, ahogy az bemutatásra került.
+
+**Milyen korlátai vannak az ingyenes próbalicencnek?**  
+Az ingyenes próbaverzió teljes hozzáférést biztosít az értékeléshez, de vízjelek jelenhetnek meg a kimeneti fájlokon, amíg meg nem vásárolja a licencet.
+
+**Az Aspose.Cells kompatibilis az Excel fájlok összes verziójával?**  
+Igen, támogatja a különféle formátumokat, beleértve az XLS-t és az XLSX-et is.
+
+**Hogyan tudom tovább testreszabni a HTML kimenetet?**  
+Fedezzen fel további ingatlanokat belül `HtmlSaveOptions` hogy szükség szerint testre szabhassa a kimeneteket.
 
 ## Erőforrás
 - [Aspose.Cells Java dokumentáció](https://reference.aspose.com/cells/java/)

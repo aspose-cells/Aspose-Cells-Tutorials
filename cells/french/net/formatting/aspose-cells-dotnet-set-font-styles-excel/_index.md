@@ -144,20 +144,20 @@ Prêt à améliorer vos fichiers Excel ? Commencez à expérimenter avec Aspose
 
 ## Section FAQ
 
-1. **À quoi sert Aspose.Cells pour .NET ?**
-   - Il s'agit d'une bibliothèque conçue pour créer, modifier et convertir des feuilles de calcul Excel par programmation.
+**À quoi sert Aspose.Cells pour .NET ?**  
+Il s'agit d'une bibliothèque conçue pour créer, modifier et convertir des feuilles de calcul Excel par programmation.
 
-2. **Puis-je modifier les styles de police autres que le gras ?**
-   - Oui ! Vous pouvez modifier divers aspects tels que la couleur, la taille et l'italique en utilisant des méthodes similaires.
+**Puis-je modifier les styles de police autres que le gras ?**  
+Oui ! Vous pouvez modifier divers aspects tels que la couleur, la taille et l'italique en utilisant des méthodes similaires.
 
-3. **Comment appliquer plusieurs styles à différentes cellules à la fois ?**
-   - Parcourez la plage de cellules souhaitée et appliquez vos paramètres de style individuellement ou en masse.
+**Comment appliquer plusieurs styles à différentes cellules à la fois ?**  
+Parcourez la plage de cellules souhaitée et appliquez vos paramètres de style individuellement ou en masse.
 
-4. **Aspose.Cells est-il compatible avec toutes les versions d'Excel ?**
-   - Il prend en charge une large gamme, d'Excel 97/2000 aux formats plus récents comme XLSX.
+**Aspose.Cells est-il compatible avec toutes les versions d'Excel ?**  
+Il prend en charge une large gamme, d'Excel 97/2000 aux formats plus récents comme XLSX.
 
-5. **Où puis-je trouver plus de ressources sur Aspose.Cells pour .NET ?**
-   - Découvrez le [documentation officielle](https://reference.aspose.com/cells/net/) et des forums communautaires pour des guides détaillés et une assistance.
+**Où puis-je trouver plus de ressources sur Aspose.Cells pour .NET ?**  
+Découvrez le [documentation officielle](https://reference.aspose.com/cells/net/) et des forums communautaires pour des guides détaillés et une assistance.
 
 ## Ressources
 - **Documentation**:Guide complet sur l'utilisation des fonctionnalités d'Aspose.Cells. [Visitez ici](https://reference.aspose.com/cells/net/)

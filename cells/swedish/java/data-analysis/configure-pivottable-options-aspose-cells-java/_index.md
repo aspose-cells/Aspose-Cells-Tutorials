@@ -141,16 +141,20 @@ Nästa steg kan inkludera att utforska andra funktioner som diagramintegration e
 
 ## FAQ-sektion
 
-1. **Vad är Aspose.Cells?**
-   - Ett kraftfullt bibliotek för att hantera Excel-dokument i Java-applikationer.
-2. **Hur visar jag tomma celler som "N/A"?**
-   - Använda `setDisplayNullString(true)` och `setNullString("N/A")`.
-3. **Kan jag använda Aspose.Cells utan licens?**
-   - Ja, men med begränsningar. Överväg en tillfällig eller fullständig licens för utökade funktioner.
-4. **Var kan jag få stöd om jag stöter på problem?**
-   - Besök [Aspose-forumet](https://forum.aspose.com/c/cells/9) för stöd från samhället och myndigheterna.
-5. **Är Aspose.Cells kompatibelt med alla Excel-versioner?**
-   - Ja, den stöder ett brett utbud av Excel-format, inklusive .xls och .xlsx.
+**Vad är Aspose.Cells?**  
+Ett kraftfullt bibliotek för att hantera Excel-dokument i Java-applikationer.
+
+**Hur visar jag tomma celler som "N/A"?**  
+Använda `setDisplayNullString(true)` och `setNullString("N/A")`.
+
+**Kan jag använda Aspose.Cells utan licens?**  
+Ja, men med begränsningar. Överväg en tillfällig eller fullständig licens för utökade funktioner.
+
+**Var kan jag få stöd om jag stöter på problem?**  
+Besök [Aspose-forumet](https://forum.aspose.com/c/cells/9) för stöd från samhället och myndigheterna.
+
+**Är Aspose.Cells kompatibelt med alla Excel-versioner?**  
+Ja, den stöder ett brett utbud av Excel-format, inklusive .xls och .xlsx.
 
 ## Resurser
 

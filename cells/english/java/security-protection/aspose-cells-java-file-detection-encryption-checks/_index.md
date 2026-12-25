@@ -163,20 +163,20 @@ Ready to put these skills into action? Try implementing them in your next projec
 
 ## FAQ Section
 
-1. **What is Aspose.Cells for Java?**
-   - A powerful library for working with spreadsheet files in Java.
-   
-2. **How do I check if a file is encrypted using Aspose.Cells?**
-   - Use the `isEncrypted` method from the `FileFormatInfo` object.
+**What is Aspose.Cells for Java?**  
+A powerful library for working with spreadsheet files in Java.
 
-3. **Can I detect multiple file formats at once?**
-   - Yes, iterate over a directory to apply format detection on each file.
+**How do I check if a file is encrypted using Aspose.Cells?**  
+Use the `isEncrypted` method from the `FileFormatInfo` object.
 
-4. **What are common issues when detecting file formats?**
-   - Ensure the correct path and valid file types; check for exceptions related to file access permissions.
+**Can I detect multiple file formats at once?**  
+Yes, iterate over a directory to apply format detection on each file.
 
-5. **Is Aspose.Cells compatible with all Java versions?**
-   - It supports Java 8 and later versions, ensuring broad compatibility.
+**What are common issues when detecting file formats?**  
+Ensure the correct path and valid file types; check for exceptions related to file access permissions.
+
+**Is Aspose.Cells compatible with all Java versions?**  
+It supports Java 8 and later versions, ensuring broad compatibility.
 
 ## Resources
 

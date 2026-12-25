@@ -150,16 +150,21 @@ Opanowując funkcje i techniki opisane w tym przewodniku, możesz skutecznie uż
 - Odkryj możliwości integracji łącząc swoje aplikacje z innymi systemami przy użyciu rozbudowanego interfejsu API Aspose.Cells.
 
 ## Sekcja FAQ
-1. **Jak mogę zastosować różne efekty tekstowe w komórkach programu Excel?**
-   - Użyj `Style` obiekt umożliwiający modyfikację właściwości czcionki, w tym indeksu górnego, indeksu dolnego, pogrubienia, kursywy itp.
-2. **Czy można pracować z istniejącymi plikami Excela używając Aspose.Cells?**
-   - Tak, możesz załadować i manipulować dowolnym istniejącym plikiem Excela, przekazując jego ścieżkę do `Workbook` konstruktor.
-3. **Jakie są najczęstsze problemy występujące podczas zapisywania skoroszytu?**
-   - Sprawdź, czy wszystkie ścieżki są prawidłowe i czy masz uprawnienia do zapisu w określonym katalogu.
-4. **Czy mogę używać Aspose.Cells w językach innych niż .NET?**
-   - Tak, Aspose oferuje wersje swoich bibliotek dla Javy, C++ i innych. Sprawdź ich dokumentację, aby uzyskać szczegółowe informacje.
-5. **Jak wydajnie obsługiwać duże pliki Excela?**
-   - Korzystaj z interfejsów API przesyłania strumieniowego i optymalizuj przetwarzanie danych, aby skutecznie zarządzać wykorzystaniem pamięci.
+
+**Jak mogę zastosować różne efekty tekstowe w komórkach programu Excel?**  
+Użyj `Style` obiekt umożliwiający modyfikację właściwości czcionki, w tym indeksu górnego, indeksu dolnego, pogrubienia, kursywy itp.
+
+**Czy można pracować z istniejącymi plikami Excela używając Aspose.Cells?**  
+Tak, możesz załadować i manipulować dowolnym istniejącym plikiem Excela, przekazując jego ścieżkę do `Workbook` konstruktor.
+
+**Jakie są najczęstsze problemy występujące podczas zapisywania skoroszytu?**  
+Sprawdź, czy wszystkie ścieżki są prawidłowe i czy masz uprawnienia do zapisu w określonym katalogu.
+
+**Czy mogę używać Aspose.Cells w językach innych niż .NET?**  
+Tak, Aspose oferuje wersje swoich bibliotek dla Javy, C++ i innych. Sprawdź ich dokumentację, aby uzyskać szczegółowe informacje.
+
+**Jak wydajnie obsługiwać duże pliki Excela?**  
+Korzystaj z interfejsów API przesyłania strumieniowego i optymalizuj przetwarzanie danych, aby skutecznie zarządzać wykorzystaniem pamięci.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/)

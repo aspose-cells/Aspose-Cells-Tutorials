@@ -153,16 +153,20 @@ Gotowy na zwiększenie bezpieczeństwa dokumentów? Zacznij wdrażać już dziś
 
 ## Sekcja FAQ
 
-1. **Do czego służy Aspose.Cells for Java?**
-   - Aspose.Cells for Java to biblioteka przeznaczona do tworzenia, modyfikowania i konwertowania plików Excel w aplikacjach Java.
-2. **Jak skonfigurować zależność Maven dla Aspose.Cells?**
-   - Dodaj odpowiednie `<dependency>` wejście do twojego `pom.xml` plik jak pokazano powyżej.
-3. **Czy mogę podpisać wiele dokumentów jednocześnie za pomocą XAdES?**
-   - Choć ten samouczek dotyczy pojedynczego dokumentu, można go rozszerzyć o przetwarzanie wsadowe wielu plików programu Excel, stosując pętle i podobną logikę.
-4. **Gdzie mogę uzyskać pomoc w kwestiach związanych z Aspose.Cells?**
-   - Odwiedź [Forum Aspose](https://forum.aspose.com/c/cells/9) o wsparcie społeczności i władz.
-5. **Czy korzystanie z Aspose.Cells jest płatne?**
-   - Dostępna jest bezpłatna wersja próbna, jednak długoterminowe korzystanie z usługi wymaga zakupu licencji lub uzyskania licencji tymczasowej.
+**Do czego służy Aspose.Cells for Java?**  
+Aspose.Cells for Java to biblioteka przeznaczona do tworzenia, modyfikowania i konwertowania plików Excel w aplikacjach Java.
+
+**Jak skonfigurować zależność Maven dla Aspose.Cells?**  
+Dodaj odpowiednie `<dependency>` wejście do twojego `pom.xml` plik jak pokazano powyżej.
+
+**Czy mogę podpisać wiele dokumentów jednocześnie za pomocą XAdES?**  
+Choć ten samouczek dotyczy pojedynczego dokumentu, można go rozszerzyć o przetwarzanie wsadowe wielu plików programu Excel, stosując pętle i podobną logikę.
+
+**Gdzie mogę uzyskać pomoc w kwestiach związanych z Aspose.Cells?**  
+Odwiedź [Forum Aspose](https://forum.aspose.com/c/cells/9) o wsparcie społeczności i władz.
+
+**Czy korzystanie z Aspose.Cells jest płatne?**  
+Dostępna jest bezpłatna wersja próbna, jednak długoterminowe korzystanie z usługi wymaga zakupu licencji lub uzyskania licencji tymczasowej.
 
 ## Zasoby
 - Dokumentacja: [Aspose.Cells Dokumentacja Java](https://reference.aspose.com/cells/java/)

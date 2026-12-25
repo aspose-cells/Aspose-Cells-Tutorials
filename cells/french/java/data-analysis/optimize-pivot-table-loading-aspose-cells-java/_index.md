@@ -132,16 +132,21 @@ Envisagez d’explorer davantage de fonctionnalités d’Aspose.Cells, telles qu
 **Appel à l'action**:Essayez d'implémenter cette solution dans vos projets et partagez votre expérience avec nous !
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Cells pour Java ?**
-   - Une bibliothèque permettant de créer, modifier et manipuler des fichiers Excel par programmation dans des applications Java.
-2. **Comment configurer un essai gratuit d'Aspose.Cells ?**
-   - Téléchargez la version d'essai depuis [Page de sortie d'Aspose](https://releases.aspose.com/cells/java/).
-3. **Puis-je utiliser Aspose.Cells à des fins commerciales ?**
-   - Oui, après avoir acheté une licence via [Portail d'achat d'Aspose](https://purchase.aspose.com/buy).
-4. **Où puis-je trouver la documentation pour Aspose.Cells ?**
-   - Visitez le [page de documentation officielle](https://reference.aspose.com/cells/java/).
-5. **Que faire si je rencontre des problèmes lors de l’utilisation d’Aspose.Cells ?**
-   - Recherchez de l'aide à [Forum d'Aspose](https://forum.aspose.com/c/cells/9) pour obtenir de l'aide.
+
+**Qu'est-ce qu'Aspose.Cells pour Java ?**  
+Une bibliothèque permettant de créer, modifier et manipuler des fichiers Excel par programmation dans des applications Java.
+
+**Comment configurer un essai gratuit d'Aspose.Cells ?**  
+Téléchargez la version d'essai depuis [Page de sortie d'Aspose](https://releases.aspose.com/cells/java/).
+
+**Puis-je utiliser Aspose.Cells à des fins commerciales ?**  
+Oui, après avoir acheté une licence via [Portail d'achat d'Aspose](https://purchase.aspose.com/buy).
+
+**Où puis-je trouver la documentation pour Aspose.Cells ?**  
+Visitez le [page de documentation officielle](https://reference.aspose.com/cells/java/).
+
+**Que faire si je rencontre des problèmes lors de l’utilisation d’Aspose.Cells ?**  
+Recherchez de l'aide à [Forum d'Aspose](https://forum.aspose.com/c/cells/9) pour obtenir de l'aide.
 
 ## Ressources
 - **Documentation**: [Documentation d'Aspose.Cells pour Java](https://reference.aspose.com/cells/java/)

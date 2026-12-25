@@ -193,20 +193,20 @@ Excel otomasyon becerilerinizi geliştirmeye hazır mısınız? Bu teknikleri bu
 
 ## SSS Bölümü
 
-1. **Aspose.Cells for .NET nedir?**
-   - .NET uygulamalarında Excel dosyalarını yönetmek için geniş yelpazede işlevler sunan güçlü bir kütüphane.
+**Aspose.Cells for .NET nedir?**  
+.NET uygulamalarında Excel dosyalarını yönetmek için geniş yelpazede işlevler sunan güçlü bir kütüphane.
 
-2. **Aspose.Cells for .NET'i nasıl kurarım?**
-   - Yukarıdaki kurulum bölümünde gösterildiği gibi .NET CLI veya Paket Yöneticisini kullanın.
+**Aspose.Cells for .NET'i nasıl kurarım?**  
+Yukarıdaki kurulum bölümünde gösterildiği gibi .NET CLI veya Paket Yöneticisini kullanın.
 
-3. **Aspose.Cells'i ücretsiz kullanabilir miyim?**
-   - Evet, özelliklerini keşfetmek için ücretsiz denemeye başlayabilirsiniz.
+**Aspose.Cells'i ücretsiz kullanabilir miyim?**  
+Evet, özelliklerini keşfetmek için ücretsiz denemeye başlayabilirsiniz.
 
-4. **Aspose.Cells'deki ListObjects nedir?**
-   - Excel sayfalarında programlı olarak düzenleyebileceğiniz tabloları temsil ederler.
+**Aspose.Cells'deki ListObjects nedir?**  
+Excel sayfalarında programlı olarak düzenleyebileceğiniz tabloları temsil ederler.
 
-5. **Büyük çalışma kitaplarıyla çalışırken performansı nasıl optimize edebilirim?**
-   - Verimli bellek yönetimi için Performans Hususları başlığı altında özetlenen en iyi uygulamaları izleyin.
+**Büyük çalışma kitaplarıyla çalışırken performansı nasıl optimize edebilirim?**  
+Verimli bellek yönetimi için Performans Hususları başlığı altında özetlenen en iyi uygulamaları izleyin.
 
 ## Kaynaklar
 

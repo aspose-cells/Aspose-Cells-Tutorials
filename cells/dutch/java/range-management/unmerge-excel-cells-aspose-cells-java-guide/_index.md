@@ -147,16 +147,21 @@ Je beheerst nu het proces van het ontkoppelen van cellen met Aspose.Cells voor J
 Klaar om je vaardigheden verder te ontwikkelen? Probeer deze oplossing eens in je volgende project!
 
 ## FAQ-sectie
-1. **Wat is het primaire gebruik van Aspose.Cells voor Java?**
-   - Het wordt gebruikt om Excel-bestanden programmatisch te lezen, schrijven en manipuleren.
-2. **Kan ik alle cellen in één keer samenvoegen?**
-   - Ja, door over alle samengevoegde celgebieden te itereren zoals getoond in deze handleiding.
-3. **Hoe kan ik grote Excel-bestanden efficiënt verwerken?**
-   - Optimaliseer het geheugengebruik door gegevens in kleinere segmenten te verwerken.
-4. **Is er een licentie vereist voor het gebruik van Aspose.Cells Java?**
-   - Er is een gratis proefversie beschikbaar, maar voor uitgebreid gebruik is het raadzaam een licentie aan te schaffen.
-5. **Waar kan ik meer informatie over Aspose.Cells vinden?**
-   - Bezoek de [Aspose-documentatie](https://reference.aspose.com/cells/java/) voor uitgebreide handleidingen en voorbeelden.
+
+**Wat is het primaire gebruik van Aspose.Cells voor Java?**  
+Het wordt gebruikt om Excel-bestanden programmatisch te lezen, schrijven en manipuleren.
+
+**Kan ik alle cellen in één keer samenvoegen?**  
+Ja, door over alle samengevoegde celgebieden te itereren zoals getoond in deze handleiding.
+
+**Hoe kan ik grote Excel-bestanden efficiënt verwerken?**  
+Optimaliseer het geheugengebruik door gegevens in kleinere segmenten te verwerken.
+
+**Is er een licentie vereist voor het gebruik van Aspose.Cells Java?**  
+Er is een gratis proefversie beschikbaar, maar voor uitgebreid gebruik is het raadzaam een licentie aan te schaffen.
+
+**Waar kan ik meer informatie over Aspose.Cells vinden?**  
+Bezoek de [Aspose-documentatie](https://reference.aspose.com/cells/java/) voor uitgebreide handleidingen en voorbeelden.
 
 ## Bronnen
 - **Documentatie:** Ontdek gedetailleerde gidsen op [Aspose-documentatie](https://reference.aspose.com/cells/java/).

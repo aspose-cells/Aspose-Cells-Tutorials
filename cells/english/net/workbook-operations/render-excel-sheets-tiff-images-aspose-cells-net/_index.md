@@ -172,16 +172,21 @@ By following this guide, you’ve learned how to use Aspose.Cells for .NET to re
 Ready to dive deeper? Try implementing the solution in your projects today!
 
 ## FAQ Section
-1. **How do I handle multiple sheets?**
-   - Iterate over `book.Worksheets` collection to access each sheet individually.
-2. **Can I render only specific cells into an image?**
-   - Yes, by specifying a range within the worksheet using `SheetRender` options.
-3. **Is Aspose.Cells free for commercial use?**
-   - A trial license is available; however, you need a purchased license for production environments.
-4. **What are alternatives to TIFF compression?**
-   - Consider other formats supported by Aspose like PNG or JPEG based on your needs.
-5. **How do I troubleshoot rendering errors?**
-   - Check error messages carefully and ensure all paths and indexes are correct; consult the [Aspose documentation](https://reference.aspose.com/cells/net/) for troubleshooting tips.
+
+**How do I handle multiple sheets?**  
+Iterate over `book.Worksheets` collection to access each sheet individually.
+
+**Can I render only specific cells into an image?**  
+Yes, by specifying a range within the worksheet using `SheetRender` options.
+
+**Is Aspose.Cells free for commercial use?**  
+A trial license is available; however, you need a purchased license for production environments.
+
+**What are alternatives to TIFF compression?**  
+Consider other formats supported by Aspose like PNG or JPEG based on your needs.
+
+**How do I troubleshoot rendering errors?**  
+Check error messages carefully and ensure all paths and indexes are correct; consult the [Aspose documentation](https://reference.aspose.com/cells/net/) for troubleshooting tips.
 
 ## Resources
 - **Documentation**: Explore comprehensive guides at [Aspose.Cells Documentation](https://docs.aspose.com/cells/net/).

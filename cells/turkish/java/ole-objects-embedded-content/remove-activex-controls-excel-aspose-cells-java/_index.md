@@ -159,20 +159,20 @@ Neden bekliyorsunuz? Bu teknikleri bugünden itibaren projelerinize uygulamaya b
 
 ## SSS Bölümü (H2)
 
-1. **Excel'de ActiveX denetimi nedir?**
-   - ActiveX denetimi, düğmeler ve formlar gibi etkileşimli öğeler sağlayarak Excel'in işlevselliğini genişleten bir bileşendir.
-   
-2. **ActiveX denetimlerinin yanı sıra diğer şekil türlerini de kaldırabilir miyim?**
-   - Evet, Aspose.Cells Excel çalışma kitabındaki çeşitli şekil türlerine erişmenizi ve bunları düzenlemenizi sağlar.
+**Excel'de ActiveX denetimi nedir?**  
+ActiveX denetimi, düğmeler ve formlar gibi etkileşimli öğeler sağlayarak Excel'in işlevselliğini genişleten bir bileşendir.
 
-3. **Bu işlemi birden fazla dosya için otomatikleştirmek mümkün müdür?**
-   - Kesinlikle! Birden fazla çalışma kitabı üzerinde yineleme yapmak ve aynı mantığı programatik olarak uygulamak için bir betik yazabilirsiniz.
+**ActiveX denetimlerinin yanı sıra diğer şekil türlerini de kaldırabilir miyim?**  
+Evet, Aspose.Cells Excel çalışma kitabındaki çeşitli şekil türlerine erişmenizi ve bunları düzenlemenizi sağlar.
 
-4. **Aspose.Cells kullanırken karşılaşılan yaygın sorunlar nelerdir?**
-   - Yaygın sorunlar arasında eksik bağımlılıklar veya yanlış dosya yolları yer alır; bunları projenizin kurulumunu ve yapılandırmalarını doğrulayarak çözebilirsiniz.
+**Bu işlemi birden fazla dosya için otomatikleştirmek mümkün müdür?**  
+Kesinlikle! Birden fazla çalışma kitabı üzerinde yineleme yapmak ve aynı mantığı programatik olarak uygulamak için bir betik yazabilirsiniz.
 
-5. **Aspose.Cells ile büyük Excel dosyalarını nasıl işlerim?**
-   - Büyük dosyaları verimli bir şekilde işlemek için Aspose.Cells tarafından sağlanan akış yöntemlerinden yararlanarak bellek kullanımını optimize etmeyi düşünün.
+**Aspose.Cells kullanırken karşılaşılan yaygın sorunlar nelerdir?**  
+Yaygın sorunlar arasında eksik bağımlılıklar veya yanlış dosya yolları yer alır; bunları projenizin kurulumunu ve yapılandırmalarını doğrulayarak çözebilirsiniz.
+
+**Aspose.Cells ile büyük Excel dosyalarını nasıl işlerim?**  
+Büyük dosyaları verimli bir şekilde işlemek için Aspose.Cells tarafından sağlanan akış yöntemlerinden yararlanarak bellek kullanımını optimize etmeyi düşünün.
 
 ## Kaynaklar
 

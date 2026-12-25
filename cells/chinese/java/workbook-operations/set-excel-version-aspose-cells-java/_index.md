@@ -142,16 +142,21 @@ dwb.save(outDir + "outputSpecifyDocumentVersionOfExcelFile.xlsx", dSaveFormat.XL
 - 探索全面的 [Aspose.Cells文档](https://reference.aspose.com/cells/java/) 了解更多功能。
 
 ## 常见问题解答部分
-1. **什么是 Aspose.Cells for Java？**
-   - 用于在 Java 应用程序中管理 Excel 文件的强大库，支持多种格式和功能。
-2. **我可以在没有互联网连接的情况下使用 Aspose.Cells 吗？**
-   - 是的，一旦安装，它就会在您的系统上本地运行。
-3. **如何使用 Aspose.Cells 处理大型 Excel 文件？**
-   - 通过分块处理数据或使用新版本中提供的流式 API 来优化内存使用情况。
-4. **设置文档属性（如版本控制）有什么好处？**
-   - 它有助于保持多个文档之间的一致性和可追溯性，对于协作项目特别有用。
-5. **使用 Aspose.Cells for Java 需要付费吗？**
-   - 可以免费试用，但生产使用需要许可证。
+
+**什么是 Aspose.Cells for Java？**  
+用于在 Java 应用程序中管理 Excel 文件的强大库，支持多种格式和功能。
+
+**我可以在没有互联网连接的情况下使用 Aspose.Cells 吗？**  
+是的，一旦安装，它就会在您的系统上本地运行。
+
+**如何使用 Aspose.Cells 处理大型 Excel 文件？**  
+通过分块处理数据或使用新版本中提供的流式 API 来优化内存使用情况。
+
+**设置文档属性（如版本控制）有什么好处？**  
+它有助于保持多个文档之间的一致性和可追溯性，对于协作项目特别有用。
+
+**使用 Aspose.Cells for Java 需要付费吗？**  
+可以免费试用，但生产使用需要许可证。
 
 ## 资源
 - [Aspose.Cells文档](https://reference.aspose.com/cells/java/)

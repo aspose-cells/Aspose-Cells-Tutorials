@@ -217,9 +217,11 @@ Ready to start implementing this solution in your projects? Try it out today!
 
 ## FAQ Section
 
-1. **How do I handle errors when retrieving Excel file versions?**
-   - Ensure proper exception handling around the code that accesses workbook properties.
-2. **Can Aspose.Cells for Java retrieve information from password-protected files?**
-   - Yes, you can use `Workbook` with a `LoadOptions` object to specify passwords.
-3. **What are some common pitfalls when working with different Excel versions?**
-   - Be aware of differences in file format specifications across versions, such as handling VBA projects or macros.
+**How do I handle errors when retrieving Excel file versions?**  
+Ensure proper exception handling around the code that accesses workbook properties.
+
+**Can Aspose.Cells for Java retrieve information from password-protected files?**  
+Yes, you can use `Workbook` with a `LoadOptions` object to specify passwords.
+
+**What are some common pitfalls when working with different Excel versions?**  
+Be aware of differences in file format specifications across versions, such as handling VBA projects or macros.

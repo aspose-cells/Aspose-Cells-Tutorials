@@ -147,16 +147,21 @@ Megtanultad, hogyan szúrhatsz be egy webcímből származó linkelt képet egy 
 Készen áll a továbblépésre? Alkalmazza ezeket a megoldásokat projektjeiben még ma!
 
 ## GYIK szekció
-1. **Mi az a csatolt kép az Excelben?**
-   - A csatolt kép az Excel-fájlon kívül tárolt képet jeleníti meg, és automatikusan frissül, ha a külső kép megváltozik.
-2. **Használhatok más képformátumokat is a JPEG és a GIF mellett?**
-   - Igen, az Aspose.Cells különféle képformátumokat támogat, beleértve a PNG-t és a BMP-t.
-3. **Hogyan biztosíthatom a munkafüzetem biztonságát külső hivatkozások használata esetén?**
-   - Érvényesítse az URL-eket és használjon megbízható forrásokat a biztonsági kockázatok megelőzése érdekében.
-4. **Mit tegyek, ha a linkelt kép nem töltődik be?**
-   - Ellenőrizd a hálózati kapcsolatot, az URL érvényességét és az Aspose.Cells verziókompatibilitását.
-5. **Automatizálható ez a módszer nagy adathalmazok esetén?**
-   - Igen, automatizálhatod a képek beszúrását ciklusok vagy kötegelt feldolgozás segítségével Java-ban.
+
+**Mi az a csatolt kép az Excelben?**  
+A csatolt kép az Excel-fájlon kívül tárolt képet jeleníti meg, és automatikusan frissül, ha a külső kép megváltozik.
+
+**Használhatok más képformátumokat is a JPEG és a GIF mellett?**  
+Igen, az Aspose.Cells különféle képformátumokat támogat, beleértve a PNG-t és a BMP-t.
+
+**Hogyan biztosíthatom a munkafüzetem biztonságát külső hivatkozások használata esetén?**  
+Érvényesítse az URL-eket és használjon megbízható forrásokat a biztonsági kockázatok megelőzése érdekében.
+
+**Mit tegyek, ha a linkelt kép nem töltődik be?**  
+Ellenőrizd a hálózati kapcsolatot, az URL érvényességét és az Aspose.Cells verziókompatibilitását.
+
+**Automatizálható ez a módszer nagy adathalmazok esetén?**  
+Igen, automatizálhatod a képek beszúrását ciklusok vagy kötegelt feldolgozás segítségével Java-ban.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)

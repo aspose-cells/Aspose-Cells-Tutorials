@@ -122,16 +122,21 @@ Je beheerst nu de toegang tot alle benoemde bereiken in Excel met Aspose.Cells v
 - Sluit u aan bij de Aspose-communityforums om inzichten te delen en ondersteuning te krijgen.
 
 ## FAQ-sectie
-1. **Wat is Aspose.Cells voor .NET?**
-   - Een bibliotheek waarmee Excel-bestanden programmatisch kunnen worden bewerkt met behulp van .NET.
-2. **Kan ik Aspose.Cells gebruiken zonder licentie?**
-   - Ja, maar met beperkingen. Overweeg een tijdelijke of volledige licentie aan te schaffen voor volledige toegang.
-3. **Hoe kan ik grote Excel-bestanden efficiënt verwerken?**
-   - Optimaliseer het geheugengebruik en verwijder objecten wanneer u ze niet meer nodig hebt.
-4. **Wat zijn enkele veelvoorkomende problemen bij het benaderen van benoemde bereiken?**
-   - Onjuiste bestandspaden of ontbrekende licenties kunnen fouten veroorzaken.
-5. **Is Aspose.Cells compatibel met alle versies van .NET?**
-   - Ja, het ondersteunt een breed scala aan .NET-frameworks.
+
+**Wat is Aspose.Cells voor .NET?**  
+Een bibliotheek waarmee Excel-bestanden programmatisch kunnen worden bewerkt met behulp van .NET.
+
+**Kan ik Aspose.Cells gebruiken zonder licentie?**  
+Ja, maar met beperkingen. Overweeg een tijdelijke of volledige licentie aan te schaffen voor volledige toegang.
+
+**Hoe kan ik grote Excel-bestanden efficiënt verwerken?**  
+Optimaliseer het geheugengebruik en verwijder objecten wanneer u ze niet meer nodig hebt.
+
+**Wat zijn enkele veelvoorkomende problemen bij het benaderen van benoemde bereiken?**  
+Onjuiste bestandspaden of ontbrekende licenties kunnen fouten veroorzaken.
+
+**Is Aspose.Cells compatibel met alle versies van .NET?**  
+Ja, het ondersteunt een breed scala aan .NET-frameworks.
 
 ## Bronnen
 - [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/)

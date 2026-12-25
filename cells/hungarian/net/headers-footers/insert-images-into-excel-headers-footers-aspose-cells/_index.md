@@ -151,20 +151,20 @@ következő lépések közé tartozik a különböző fejléc/lábléc konfigur�
 
 ## GYIK szekció
 
-1. **Használhatom ezt a módszert a .NET összes verziójában?**
-   - Igen, de győződjön meg róla, hogy kompatibilis az Aspose.Cells verziójával.
-   
-2. **Milyen méretkorlátozások vonatkoznak a képekre?**
-   - Nincsenek szigorú korlátozások, de a nagyobb képek befolyásolhatják a teljesítményt.
+**Használhatom ezt a módszert a .NET összes verziójában?**  
+Igen, de győződjön meg róla, hogy kompatibilis az Aspose.Cells verziójával.
 
-3. **Hogyan tudok képet hozzáadni a lábléchez fejléc helyett?**
-   - Használat `SetFooterPicture` és hasonlóképpen kapcsolódó módszerek.
+**Milyen méretkorlátozások vonatkoznak a képekre?**  
+Nincsenek szigorú korlátozások, de a nagyobb képek befolyásolhatják a teljesítményt.
 
-4. **Lehetséges ez a folyamat automatizálni több lapra vonatkozóan?**
-   - Igen, menj végig a munkafüzet munkalapjainak gyűjteményén.
+**Hogyan tudok képet hozzáadni a lábléchez fejléc helyett?**  
+Használat `SetFooterPicture` és hasonlóképpen kapcsolódó módszerek.
 
-5. **Mi van, ha a képem nem jelenik meg megfelelően?**
-   - Ellenőrizd az elérési utat, és győződj meg róla, hogy a bájttömb nem üres vagy sérült.
+**Lehetséges ez a folyamat automatizálni több lapra vonatkozóan?**  
+Igen, menj végig a munkafüzet munkalapjainak gyűjteményén.
+
+**Mi van, ha a képem nem jelenik meg megfelelően?**  
+Ellenőrizd az elérési utat, és győződj meg róla, hogy a bájttömb nem üres vagy sérült.
 
 ## Erőforrás
 

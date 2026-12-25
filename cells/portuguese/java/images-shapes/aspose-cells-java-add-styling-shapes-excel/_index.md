@@ -149,20 +149,20 @@ Experimente diferentes tipos e estilos de formas ou integre a biblioteca em apli
 
 ## Seção de perguntas frequentes
 
-1. **Quais versões do Aspose.Cells são compatíveis com o Java 11?**
-   - versão 25.3 e posteriores devem ser compatíveis, mas sempre verifique as notas de versão para quaisquer requisitos específicos.
-   
-2. **Como aplico um preenchimento de gradiente a outras formas além de retângulos?**
-   - O método `setOneColorGradient` pode ser aplicado de forma semelhante em diferentes tipos de formas que suportam preenchimentos.
+**Quais versões do Aspose.Cells são compatíveis com o Java 11?**  
+versão 25.3 e posteriores devem ser compatíveis, mas sempre verifique as notas de versão para quaisquer requisitos específicos.
 
-3. **O Aspose.Cells pode manipular arquivos grandes do Excel com eficiência?**
-   - Sim, com gerenciamento de memória adequado e atualizações de biblioteca, ele lida bem com arquivos grandes.
+**Como aplico um preenchimento de gradiente a outras formas além de retângulos?**  
+O método `setOneColorGradient` pode ser aplicado de forma semelhante em diferentes tipos de formas que suportam preenchimentos.
 
-4. **Quais são alguns problemas comuns ao estilizar formas no Aspose.Cells?**
-   - As armadilhas comuns incluem configurações de coordenadas incorretas ou não aplicar estilos antes de salvar a pasta de trabalho.
+**O Aspose.Cells pode manipular arquivos grandes do Excel com eficiência?**  
+Sim, com gerenciamento de memória adequado e atualizações de biblioteca, ele lida bem com arquivos grandes.
 
-5. **Como posso contribuir para melhorar a documentação ou os recursos do Aspose.Cells?**
-   - Envolva-se com a comunidade em seu [fórum de suporte](https://forum.aspose.com/c/cells/9) e compartilhar feedback ou sugestões de melhorias.
+**Quais são alguns problemas comuns ao estilizar formas no Aspose.Cells?**  
+As armadilhas comuns incluem configurações de coordenadas incorretas ou não aplicar estilos antes de salvar a pasta de trabalho.
+
+**Como posso contribuir para melhorar a documentação ou os recursos do Aspose.Cells?**  
+Envolva-se com a comunidade em seu [fórum de suporte](https://forum.aspose.com/c/cells/9) e compartilhar feedback ou sugestões de melhorias.
 
 ## Recursos
 - **Documentação:** Explore guias detalhados em [Documentação Aspose](https://reference.aspose.com/cells/java/).

@@ -124,16 +124,20 @@ HTML çıktılarında grafik dönüştürme veya koşullu biçimlendirme gibi As
 
 ## SSS Bölümü
 
-1. **Büyük veri kümeleri için Aspose.Cells'i kullanabilir miyim?**
-   - Evet, uygun yapılandırma ve Java bellek yönetim teknikleriyle.
-2. **Excel'den HTML'e dönüştürme sırasında üst üste binen verileri nasıl hallederim?**
-   - Kullanmak `HtmlSaveOptions` CrossHideRight yöntemi ile gösterildiği gibi.
-3. **Ücretsiz deneme lisansının sınırlamaları nelerdir?**
-   - Ücretsiz deneme sürümü değerlendirme için tam erişime izin verir, ancak lisans satın alana kadar çıktı dosyalarında filigran görünebilir.
-4. **Aspose.Cells Excel dosyalarının tüm sürümleriyle uyumlu mudur?**
-   - Evet, XLS ve XLSX dahil olmak üzere çeşitli formatları destekler.
-5. **HTML çıktısını daha fazla nasıl özelleştirebilirim?**
-   - İçindeki ek özellikleri keşfedin `HtmlSaveOptions` Çıktılarınızı ihtiyaca göre uyarlamak için.
+**Büyük veri kümeleri için Aspose.Cells'i kullanabilir miyim?**  
+Evet, uygun yapılandırma ve Java bellek yönetim teknikleriyle.
+
+**Excel'den HTML'e dönüştürme sırasında üst üste binen verileri nasıl hallederim?**  
+Kullanmak `HtmlSaveOptions` CrossHideRight yöntemi ile gösterildiği gibi.
+
+**Ücretsiz deneme lisansının sınırlamaları nelerdir?**  
+Ücretsiz deneme sürümü değerlendirme için tam erişime izin verir, ancak lisans satın alana kadar çıktı dosyalarında filigran görünebilir.
+
+**Aspose.Cells Excel dosyalarının tüm sürümleriyle uyumlu mudur?**  
+Evet, XLS ve XLSX dahil olmak üzere çeşitli formatları destekler.
+
+**HTML çıktısını daha fazla nasıl özelleştirebilirim?**  
+İçindeki ek özellikleri keşfedin `HtmlSaveOptions` Çıktılarınızı ihtiyaca göre uyarlamak için.
 
 ## Kaynaklar
 - [Aspose.Cells Java Belgeleri](https://reference.aspose.com/cells/java/)

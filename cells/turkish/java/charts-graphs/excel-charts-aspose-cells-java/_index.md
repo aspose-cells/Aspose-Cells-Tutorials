@@ -217,20 +217,20 @@ Excel becerilerinizi bir üst seviyeye taşımaya hazır mısınız? Bu çözüm
 
 ## SSS Bölümü
 
-1. **Java için Aspose.Cells'i nasıl yüklerim?**
-   - Yukarıda gösterildiği gibi Maven veya Gradle bağımlılıklarını kullanın.
+**Java için Aspose.Cells'i nasıl yüklerim?**  
+Yukarıda gösterildiği gibi Maven veya Gradle bağımlılıklarını kullanın.
 
-2. **Lisans olmadan Aspose.Cells'i kullanabilir miyim?**
-   - Evet, ancak sınırlamalarla. Tam erişim için geçici bir lisans edinmeyi düşünün.
+**Lisans olmadan Aspose.Cells'i kullanabilir miyim?**  
+Evet, ancak sınırlamalarla. Tam erişim için geçici bir lisans edinmeyi düşünün.
 
-3. **Aspose.Cells ile hangi Java sürümleri uyumludur?**
-   - Sürüm 8 ve üzeri önerilir.
+**Aspose.Cells ile hangi Java sürümleri uyumludur?**  
+Sürüm 8 ve üzeri önerilir.
 
-4. **Aspose.Cells kullanarak Excel'de grafik verilerini nasıl biçimlendirebilirim?**
-   - Kullanın `setValuesFormatCode` Belirli formatları uygulama yöntemi.
+**Aspose.Cells kullanarak Excel'de grafik verilerini nasıl biçimlendirebilirim?**  
+Kullanın `setValuesFormatCode` Belirli formatları uygulama yöntemi.
 
-5. **Aspose.Cells for Java hakkında daha fazla kaynağı nerede bulabilirim?**
-   - Ziyaret edin [resmi belgeler](https://reference.aspose.com/cells/java/) Ve [destek forumu](https://forum.aspose.com/c/cells/9).
+**Aspose.Cells for Java hakkında daha fazla kaynağı nerede bulabilirim?**  
+Ziyaret edin [resmi belgeler](https://reference.aspose.com/cells/java/) Ve [destek forumu](https://forum.aspose.com/c/cells/9).
 
 ## Kaynaklar
 

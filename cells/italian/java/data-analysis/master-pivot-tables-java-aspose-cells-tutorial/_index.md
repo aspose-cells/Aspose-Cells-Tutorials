@@ -158,16 +158,21 @@ Padroneggiando Aspose.Cells per Java, è possibile automatizzare attività compl
 **Invito all'azione:** Prova oggi stesso a implementare queste tecniche nei tuoi progetti e scoprirai un miglioramento significativo nella gestione dei dati dei fogli di calcolo!
 
 ## Sezione FAQ
-1. **Che cos'è Aspose.Cells per Java?**
-   - Si tratta di una potente libreria che consente di manipolare i file Excel a livello di programmazione in Java, offrendo funzionalità estese per lavorare con i fogli di calcolo.
-2. **Come faccio a installare Aspose.Cells nel mio progetto?**
-   - Utilizzare Maven o Gradle come mostrato sopra per aggiungere la dipendenza e assicurarsi che l'ambiente sia configurato correttamente.
-3. **Posso utilizzare Aspose.Cells senza acquistare una licenza?**
-   - Sì, puoi iniziare con una licenza di prova gratuita per esplorarne le funzionalità prima di procedere all'acquisto.
-4. **Quali sono alcuni problemi di prestazioni comuni quando si utilizzano file Excel di grandi dimensioni?**
-   - I potenziali problemi includono perdite di memoria e tempi di elaborazione lenti; questi possono essere mitigati ottimizzando il codice e gestendo le risorse in modo efficiente.
-5. **Come posso salvare le modifiche apportate a un file Excel?**
-   - Utilizzare il `save` metodo su un `Workbook` oggetto, specificando il percorso di output e il nome file desiderati.
+
+**Che cos'è Aspose.Cells per Java?**  
+Si tratta di una potente libreria che consente di manipolare i file Excel a livello di programmazione in Java, offrendo funzionalità estese per lavorare con i fogli di calcolo.
+
+**Come faccio a installare Aspose.Cells nel mio progetto?**  
+Utilizzare Maven o Gradle come mostrato sopra per aggiungere la dipendenza e assicurarsi che l'ambiente sia configurato correttamente.
+
+**Posso utilizzare Aspose.Cells senza acquistare una licenza?**  
+Sì, puoi iniziare con una licenza di prova gratuita per esplorarne le funzionalità prima di procedere all'acquisto.
+
+**Quali sono alcuni problemi di prestazioni comuni quando si utilizzano file Excel di grandi dimensioni?**  
+I potenziali problemi includono perdite di memoria e tempi di elaborazione lenti; questi possono essere mitigati ottimizzando il codice e gestendo le risorse in modo efficiente.
+
+**Come posso salvare le modifiche apportate a un file Excel?**  
+Utilizzare il `save` metodo su un `Workbook` oggetto, specificando il percorso di output e il nome file desiderati.
 
 ## Risorse
 - **Documentazione:** [Riferimento ad Aspose.Cells per Java](https://reference.aspose.com/cells/java/)

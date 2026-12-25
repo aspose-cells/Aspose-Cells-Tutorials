@@ -134,16 +134,21 @@ Ya aprendió a implementar advertencias de sustitución de fuentes en Aspose.Cel
 ¿Listo para empezar? ¡Intenta implementar esta solución en tu próximo proyecto!
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es una advertencia de sustitución de fuente?**
-   - Una notificación que aparece cuando una fuente específica no está disponible y se utiliza una alternativa en su lugar.
-2. **¿Por qué utilizar Aspose.Cells para .NET?**
-   - Proporciona herramientas robustas para manipular archivos Excel y convertirlos a otros formatos con alta precisión.
-3. **¿Puedo gestionar otras advertencias además de la sustitución de fuentes?**
-   - Sí, Aspose.Cells admite varios tipos de advertencias; puede ampliar el método de devolución de llamada para abordarlos según sea necesario.
-4. **¿Cómo obtengo una licencia temporal para acceso completo?**
-   - Solicitar una licencia temporal en [El sitio web de Aspose](https://purchase.aspose.com/temporary-license/).
-5. **¿Aspose.Cells es compatible con todas las versiones .NET?**
-   - Sí, es compatible con varios entornos .NET; consulte la documentación para obtener detalles de compatibilidad específicos.
+
+**¿Qué es una advertencia de sustitución de fuente?**  
+Una notificación que aparece cuando una fuente específica no está disponible y se utiliza una alternativa en su lugar.
+
+**¿Por qué utilizar Aspose.Cells para .NET?**  
+Proporciona herramientas robustas para manipular archivos Excel y convertirlos a otros formatos con alta precisión.
+
+**¿Puedo gestionar otras advertencias además de la sustitución de fuentes?**  
+Sí, Aspose.Cells admite varios tipos de advertencias; puede ampliar el método de devolución de llamada para abordarlos según sea necesario.
+
+**¿Cómo obtengo una licencia temporal para acceso completo?**  
+Solicitar una licencia temporal en [El sitio web de Aspose](https://purchase.aspose.com/temporary-license/).
+
+**¿Aspose.Cells es compatible con todas las versiones .NET?**  
+Sí, es compatible con varios entornos .NET; consulte la documentación para obtener detalles de compatibilidad específicos.
 
 ## Recursos
 - **Documentación:** [Referencia de Aspose.Cells para .NET](https://reference.aspose.com/cells/net/)

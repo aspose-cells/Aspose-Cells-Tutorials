@@ -162,20 +162,20 @@ Crear segmentaciones de datos para tablas dinámicas con Aspose.Cells para .NET 
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué es una segmentación de datos en Excel?**
-   - Una segmentación de datos proporciona una forma interactiva de filtrar datos en tablas dinámicas, lo que permite a los usuarios segmentar rápidamente conjuntos de datos de forma visual.
+**¿Qué es una segmentación de datos en Excel?**  
+Una segmentación de datos proporciona una forma interactiva de filtrar datos en tablas dinámicas, lo que permite a los usuarios segmentar rápidamente conjuntos de datos de forma visual.
 
-2. **¿Puedo usar Aspose.Cells con .NET Core?**
-   - Sí, Aspose.Cells es compatible con entornos .NET Framework y .NET Core.
+**¿Puedo usar Aspose.Cells con .NET Core?**  
+Sí, Aspose.Cells es compatible con entornos .NET Framework y .NET Core.
 
-3. **¿Cómo puedo obtener una licencia de prueba gratuita para Aspose.Cells?**
-   - Visita el [Sitio web de Aspose](https://releases.aspose.com/cells/net/) para descargar una versión de prueba o solicitar una licencia temporal.
+**¿Cómo puedo obtener una licencia de prueba gratuita para Aspose.Cells?**  
+Visita el [Sitio web de Aspose](https://releases.aspose.com/cells/net/) para descargar una versión de prueba o solicitar una licencia temporal.
 
-4. **¿Cuáles son algunas limitaciones del uso de una prueba gratuita?**
-   - La prueba gratuita puede tener restricciones en cuanto a funciones y tamaño de archivo, que se pueden desbloquear con una licencia comprada.
+**¿Cuáles son algunas limitaciones del uso de una prueba gratuita?**  
+La prueba gratuita puede tener restricciones en cuanto a funciones y tamaño de archivo, que se pueden desbloquear con una licencia comprada.
 
-5. **¿Pueden las segmentaciones de datos manejar grandes conjuntos de datos de manera eficiente en Aspose.Cells?**
-   - Sí, pero el rendimiento depende de la complejidad de su conjunto de datos. Optimice los rangos de datos para obtener los mejores resultados.
+**¿Pueden las segmentaciones de datos manejar grandes conjuntos de datos de manera eficiente en Aspose.Cells?**  
+Sí, pero el rendimiento depende de la complejidad de su conjunto de datos. Optimice los rangos de datos para obtener los mejores resultados.
 
 ## Recursos
 

@@ -169,20 +169,20 @@ Aspose.Cells for .NET 可用于各种实际场景：
 
 ## 常见问题解答部分
 
-1. **什么是 Aspose.Cells for .NET？**
-   - 用于在 .NET 应用程序中管理和自动化 Excel 文件的强大库。
+**什么是 Aspose.Cells for .NET？**  
+用于在 .NET 应用程序中管理和自动化 Excel 文件的强大库。
 
-2. **如何在数据透视表中应用不同的合并函数？**
-   - 访问 `DataFields` 数据透视表的集合并设置所需的函数，例如 `ConsolidationFunction。Average`.
+**如何在数据透视表中应用不同的合并函数？**  
+访问 `DataFields` 数据透视表的集合并设置所需的函数，例如 `ConsolidationFunction。Average`.
 
-3. **我可以将 Aspose.Cells for .NET 与其他编程语言一起使用吗？**
-   - 是的，虽然本教程重点介绍 C#，但 Aspose.Cells 也适用于 Java、Python 等。
+**我可以将 Aspose.Cells for .NET 与其他编程语言一起使用吗？**  
+是的，虽然本教程重点介绍 C#，但 Aspose.Cells 也适用于 Java、Python 等。
 
-4. **创建工作簿时有哪些常见问题？**
-   - 确保文件路径正确并处理与文件访问权限相关的异常。
+**创建工作簿时有哪些常见问题？**  
+确保文件路径正确并处理与文件访问权限相关的异常。
 
-5. **如何在我的应用程序中优化 Aspose.Cells 的性能？**
-   - 通过正确处置对象并以可管理的批次处理数据来有效地管理内存。
+**如何在我的应用程序中优化 Aspose.Cells 的性能？**  
+通过正确处置对象并以可管理的批次处理数据来有效地管理内存。
 
 ## 资源
 - **文档：** [Aspose.Cells .NET文档](https://reference.aspose.com/cells/net/)

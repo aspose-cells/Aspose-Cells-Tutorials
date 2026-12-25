@@ -130,16 +130,21 @@ Seguendo questa guida, hai imparato a convertire file Excel in HTML utilizzando 
 Per esplorare ulteriormente le funzionalità di Aspose.Cells, potresti provare ad analizzare altri formati di file e funzionalità avanzate come la creazione di grafici e la valutazione delle formule.
 
 ## Sezione FAQ
-1. **Posso convertire più file contemporaneamente?**
-   - Sì, scorri la directory dei file e applica il processo di conversione a ciascuno di essi.
-2. **Come posso garantire immagini di alta qualità in HTML?**
-   - Utilizzo `options.setExportImagesAsBase64(true);` per incorporare le immagini direttamente nel file HTML.
-3. **Cosa succede se il mio file Excel contiene macro?**
-   - Aspose.Cells si concentra sui dati e sulla struttura, quindi le macro non vengono convertite in HTML.
-4. **Esiste un modo per personalizzare gli stili delle tabelle nell'output HTML?**
-   - Sì, tramite l'aggiunta di stile CSS nel file HTML dopo la conversione.
-5. **Posso convertire i file Excel senza prima aprirli?**
-   - Certamente, finché sono accessibili tramite percorso o URL, Aspose.Cells può elaborarli direttamente.
+
+**Posso convertire più file contemporaneamente?**  
+Sì, scorri la directory dei file e applica il processo di conversione a ciascuno di essi.
+
+**Come posso garantire immagini di alta qualità in HTML?**  
+Utilizzo `options.setExportImagesAsBase64(true);` per incorporare le immagini direttamente nel file HTML.
+
+**Cosa succede se il mio file Excel contiene macro?**  
+Aspose.Cells si concentra sui dati e sulla struttura, quindi le macro non vengono convertite in HTML.
+
+**Esiste un modo per personalizzare gli stili delle tabelle nell'output HTML?**  
+Sì, tramite l'aggiunta di stile CSS nel file HTML dopo la conversione.
+
+**Posso convertire i file Excel senza prima aprirli?**  
+Certamente, finché sono accessibili tramite percorso o URL, Aspose.Cells può elaborarli direttamente.
 
 ## Risorse
 Per ulteriori informazioni e risorse, consulta i seguenti link:

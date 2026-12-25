@@ -108,16 +108,21 @@ Bạn đã nắm vững những điều cơ bản khi sử dụng Aspose.Cells c
 **Kêu gọi hành động:** Hãy thử triển khai giải pháp này ngay hôm nay để nâng cao năng suất và độ chính xác!
 
 ## Phần Câu hỏi thường gặp
-1. **Cách tốt nhất để xử lý các tệp Excel lớn bằng Aspose.Cells là gì?**
-   - Sử dụng các kỹ thuật quản lý bộ nhớ hiệu quả, như loại bỏ các đối tượng ngay lập tức.
-2. **Tôi có thể áp dụng bộ lọc tự động cho nhiều cột cùng lúc không?**
-   - Có, hãy chỉ định chỉ mục của chúng trong mã của bạn cho các cột khác nhau.
-3. **Làm thế nào để xử lý ngoại lệ khi sử dụng Aspose.Cells?**
-   - Triển khai các khối try-catch để quản lý lỗi một cách hiệu quả trong quá trình xử lý tệp hoặc dữ liệu.
-4. **Tôi có thể sử dụng Aspose.Cells mà không cần giấy phép không?**
-   - Mặc dù có thể, phiên bản đánh giá có một số hạn chế như có hình mờ trên tệp đầu ra.
-5. **Tôi có thể tự động hóa các tác vụ khác trong Excel ngoài việc lọc không?**
-   - Chắc chắn rồi! Aspose.Cells cung cấp khả năng mở rộng để đọc, ghi và xử lý dữ liệu Excel theo chương trình.
+
+**Cách tốt nhất để xử lý các tệp Excel lớn bằng Aspose.Cells là gì?**  
+Sử dụng các kỹ thuật quản lý bộ nhớ hiệu quả, như loại bỏ các đối tượng ngay lập tức.
+
+**Tôi có thể áp dụng bộ lọc tự động cho nhiều cột cùng lúc không?**  
+Có, hãy chỉ định chỉ mục của chúng trong mã của bạn cho các cột khác nhau.
+
+**Làm thế nào để xử lý ngoại lệ khi sử dụng Aspose.Cells?**  
+Triển khai các khối try-catch để quản lý lỗi một cách hiệu quả trong quá trình xử lý tệp hoặc dữ liệu.
+
+**Tôi có thể sử dụng Aspose.Cells mà không cần giấy phép không?**  
+Mặc dù có thể, phiên bản đánh giá có một số hạn chế như có hình mờ trên tệp đầu ra.
+
+**Tôi có thể tự động hóa các tác vụ khác trong Excel ngoài việc lọc không?**  
+Chắc chắn rồi! Aspose.Cells cung cấp khả năng mở rộng để đọc, ghi và xử lý dữ liệu Excel theo chương trình.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/)

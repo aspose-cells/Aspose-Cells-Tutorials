@@ -143,22 +143,20 @@ Możesz dodać więcej serii, wywołując `chart.getNSeries().add("C2:C6", true)
 ### Gdzie mogę znaleźć więcej zasobów i przykładów dla Aspose.Cells for Java?
 Przeglądaj pełną dokumentację w odniesieniu do API Aspose.Cells Java: [Aspose.Cells Java API reference](https://reference.aspose.com/cells/java/).
 
-## FAQ
+### Jak ustawić zakres danych wykresu wodospadowego finansowego?
+Użyj metody `add` na serii wykresu, przekazując zakres komórek zawierający Twoje wartości, np. `"B2:B6"`.
 
-**Q: Jak ustawić zakres danych wykresu wodospadowego finansowego?**  
-A: Użyj metody `add` na serii wykresu, przekazując zakres komórek zawierający Twoje wartości, np. `"B2:B6"`.
+### Czy mogę wyeksportować skoroszyt do PDF zamiast XLSX?
+Tak, wywołaj `workbook.save("WaterfallChart.pdf", SaveFormat.PDF);`, aby wygenerować wersję PDF.
 
-**Q: Czy mogę wyeksportować skoroszyt do PDF zamiast XLSX?**  
-A: Tak, wywołaj `workbook.save("WaterfallChart.pdf", SaveFormat.PDF);`, aby wygenerować wersję PDF.
+### Co zrobić, jeśli potrzebuję utworzyć wykres wodospadowy z większą liczbą kategorii?
+Rozszerz zakres danych zarówno w kolumnie wartości, jak i w kolumnie kategorii, a następnie odpowiednio zaktualizuj wywołania `add` i `setCategoryData`.
 
-**Q: Co zrobić, jeśli potrzebuję utworzyć wykres wodospadowy z większą liczbą kategorii?**  
-A: Rozszerz zakres danych zarówno w kolumnie wartości, jak i w kolumnie kategorii, a następnie odpowiednio zaktualizuj wywołania `add` i `setCategoryData`.
+### Czy istnieje sposób na automatyczne formatowanie słupków dodatnich i ujemnych?
+Przejdź przez kolekcję `Series` i ustaw kolor `FillFormat` w zależności od znaku każdej wartości; Aspose.Cells umożliwia programowe stosowanie formatowania warunkowego.
 
-**Q: Czy istnieje sposób na automatyczne formatowanie słupków dodatnich i ujemnych?**  
-A: Przejdź przez kolekcję `Series` i ustaw kolor `FillFormat` w zależności od znaku każdej wartości; Aspose.Cells umożliwia programowe stosowanie formatowania warunkowego.
-
-**Q: Czy Aspose.Cells obsługuje dynamiczne aktualizacje danych dla wykresów?**  
-A: Tak. Po modyfikacji wartości komórek, po prostu ponownie zapisz skoroszyt — wykres automatycznie odzwierciedli nowe dane.
+### Czy Aspose.Cells obsługuje dynamiczne aktualizacje danych dla wykresów?
+Tak. Po modyfikacji wartości komórek, po prostu ponownie zapisz skoroszyt — wykres automatycznie odzwierciedli nowe dane.
 
 ---
 

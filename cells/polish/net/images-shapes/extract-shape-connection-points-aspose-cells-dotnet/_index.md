@@ -94,16 +94,22 @@ Nauczyłeś się, jak wyodrębniać punkty połączeń kształtów za pomocą As
 - Eksperymentuj z innymi obiektami rysunkowymi i ich właściwościami.
 - Poznaj integrację z systemami baz danych w celu automatyzacji przepływów pracy opartych na danych.
 ## Sekcja FAQ
-1. **Czym są punkty połączeń?**
-   Punkty połączeń to określone miejsca na figurze służące do łączenia linii lub strzałek, mające kluczowe znaczenie w schematach blokowych i diagramach.
-2. **Jak mogę obsługiwać wiele kształtów jednocześnie?**
-   Iteruj po `Shapes` zbiór arkuszy kalkulacyjnych umożliwiających indywidualną obróbkę każdego kształtu.
-3. **Czy korzystanie z Aspose.Cells jest bezpłatne?**
-   Możesz zacząć od bezpłatnego okresu próbnego, ale do dłuższego użytkowania będziesz potrzebować licencji.
-4. **Czy mogę manipulować innymi elementami programu Excel za pomocą Aspose.Cells?**
-   Tak, Aspose.Cells oferuje rozbudowane funkcjonalności wykraczające poza kształty, obejmujące komórki, arkusze kalkulacyjne i manipulację danymi.
-5. **Co zrobić, jeśli wystąpi błąd?**
-   Sprawdź składnię i upewnij się, że Twoja wersja biblioteki jest aktualna. Zapoznaj się z dokumentacją Aspose lub forami w przypadku konkretnych problemów.
+
+**Czym są punkty połączeń?**  
+Punkty połączeń to określone miejsca na figurze służące do łączenia linii lub strzałek, mające kluczowe znaczenie w schematach blokowych i diagramach.
+
+**Jak mogę obsługiwać wiele kształtów jednocześnie?**  
+Iteruj po `Shapes` zbiór arkuszy kalkulacyjnych umożliwiających indywidualną obróbkę każdego kształtu.
+
+**Czy korzystanie z Aspose.Cells jest bezpłatne?**  
+Możesz zacząć od bezpłatnego okresu próbnego, ale do dłuższego użytkowania będziesz potrzebować licencji.
+
+**Czy mogę manipulować innymi elementami programu Excel za pomocą Aspose.Cells?**  
+Tak, Aspose.Cells oferuje rozbudowane funkcjonalności wykraczające poza kształty, obejmujące komórki, arkusze kalkulacyjne i manipulację danymi.
+
+**Co zrobić, jeśli wystąpi błąd?**  
+Sprawdź składnię i upewnij się, że Twoja wersja biblioteki jest aktualna. Zapoznaj się z dokumentacją Aspose lub forami w przypadku konkretnych problemów.
+
 ## Zasoby
 - [Dokumentacja Aspose.Cells .NET](https://reference.aspose.com/cells/net/)
 - [Pobierz Aspose.Cells .NET](https://releases.aspose.com/cells/net/)

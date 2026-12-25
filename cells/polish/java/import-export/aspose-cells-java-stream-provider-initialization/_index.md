@@ -153,16 +153,21 @@ W tym samouczku przyjrzeliśmy się inicjalizacji niestandardowego dostawcy stru
 Gotowy do wdrożenia tego rozwiązania? Spróbuj skonfigurować Stream Provider w swoim projekcie już dziś!
 
 ## Sekcja FAQ
-1. **Czym jest dostawca transmisji strumieniowej i dlaczego go potrzebuję?**
-   - Dostawca strumienia dynamicznie zarządza ścieżkami wyjściowymi plików, co jest niezwykle istotne w przypadku aplikacji obsługujących dużą liczbę plików.
-2. **Jak mogę rozwiązać problemy z nieutworzonymi ścieżkami plików?**
-   - Sprawdź uprawnienia do katalogu i upewnij się, że ścieżka do niego jest prawidłowa. `FileOutputStream` jest ważny.
-3. **Czy w Javie konieczne jest ręczne zamykanie strumieni?**
-   - Tak, zamknięcie strumieni pomaga zapobiegać wyciekom zasobów i zapewnia integralność danych.
-4. **Czy tę implementację można stosować do innych formatów plików poza Excelem?**
-   - Aspose.Cells obsługuje głównie pliki Excela, ale podobne koncepcje mają zastosowanie w przypadku innych bibliotek.
-5. **W jaki sposób korzystanie z niestandardowego dostawcy strumienia poprawia wydajność?**
-   - Optymalizuje sposób i miejsce zapisywania plików, zmniejszając liczbę operacji wejścia/wyjścia na dysku i zwiększając wydajność.
+
+**Czym jest dostawca transmisji strumieniowej i dlaczego go potrzebuję?**  
+Dostawca strumienia dynamicznie zarządza ścieżkami wyjściowymi plików, co jest niezwykle istotne w przypadku aplikacji obsługujących dużą liczbę plików.
+
+**Jak mogę rozwiązać problemy z nieutworzonymi ścieżkami plików?**  
+Sprawdź uprawnienia do katalogu i upewnij się, że ścieżka do niego jest prawidłowa. `FileOutputStream` jest ważny.
+
+**Czy w Javie konieczne jest ręczne zamykanie strumieni?**  
+Tak, zamknięcie strumieni pomaga zapobiegać wyciekom zasobów i zapewnia integralność danych.
+
+**Czy tę implementację można stosować do innych formatów plików poza Excelem?**  
+Aspose.Cells obsługuje głównie pliki Excela, ale podobne koncepcje mają zastosowanie w przypadku innych bibliotek.
+
+**W jaki sposób korzystanie z niestandardowego dostawcy strumienia poprawia wydajność?**  
+Optymalizuje sposób i miejsce zapisywania plików, zmniejszając liczbę operacji wejścia/wyjścia na dysku i zwiększając wydajność.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/cells/java/)

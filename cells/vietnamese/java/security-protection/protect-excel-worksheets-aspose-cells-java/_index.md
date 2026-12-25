@@ -177,16 +177,20 @@ Trong hướng dẫn này, chúng tôi đã khám phá cách sử dụng Aspose.
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để thay đổi phiên bản Aspose.Cells trong Maven?**
-   - Cập nhật `<version>` gắn thẻ vào `pom.xml`.
-2. **Tôi có thể chỉ hạn chế một số thao tác nhất định trên một bảng tính không?**
-   - Có, Aspose.Cells cho phép bạn tùy chỉnh quyền cho từng thao tác.
-3. **Tôi phải làm gì nếu cài đặt bảo vệ không có hiệu lực như mong đợi?**
-   - Đảm bảo rằng tất cả các phương pháp bảo vệ được gọi trước khi lưu sổ làm việc và xác minh đường dẫn tệp.
-4. **Có hạn chế nào khi sử dụng Aspose.Cells với Java không?**
-   - Mặc dù mạnh mẽ, hãy đảm bảo hệ thống của bạn đáp ứng được yêu cầu về bộ nhớ cho các tệp lớn.
-5. **Tôi có thể nhận được hỗ trợ như thế nào nếu gặp vấn đề?**
-   - Thăm nom [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9) để được cộng đồng và chuyên gia hỗ trợ.
+**Làm thế nào để thay đổi phiên bản Aspose.Cells trong Maven?**  
+Cập nhật `<version>` gắn thẻ vào `pom.xml`.
+
+**Tôi có thể chỉ hạn chế một số thao tác nhất định trên một bảng tính không?**  
+Có, Aspose.Cells cho phép bạn tùy chỉnh quyền cho từng thao tác.
+
+**Tôi phải làm gì nếu cài đặt bảo vệ không có hiệu lực như mong đợi?**  
+Đảm bảo rằng tất cả các phương pháp bảo vệ được gọi trước khi lưu sổ làm việc và xác minh đường dẫn tệp.
+
+**Có hạn chế nào khi sử dụng Aspose.Cells với Java không?**  
+Mặc dù mạnh mẽ, hãy đảm bảo hệ thống của bạn đáp ứng được yêu cầu về bộ nhớ cho các tệp lớn.
+
+**Tôi có thể nhận được hỗ trợ như thế nào nếu gặp vấn đề?**  
+Thăm nom [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9) để được cộng đồng và chuyên gia hỗ trợ.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Java Aspose.Cells](https://reference.aspose.com/cells/java/)

@@ -142,16 +142,21 @@ Nauczyłeś się, jak skonfigurować i używać Aspose.Cells for Java do otwiera
 Gotowy do rozpoczęcia? Wdróż te kroki w swoim projekcie i zobacz, jak Aspose.Cells zwiększa możliwości przetwarzania danych!
 
 ## Sekcja FAQ
-1. **Czym jest plik FODS i dlaczego do jego otwarcia należy użyć Aspose.Cells for Java?**
-   - Plik FODS to format używany do przechowywania ustrukturyzowanych danych. Aspose.Cells zapewnia solidne wsparcie dla otwierania tych plików w Javie.
-2. **Czy mogę efektywnie przetwarzać duże pliki FODS za pomocą Aspose.Cells?**
-   - Tak, stosując najlepsze praktyki zarządzania pamięcią i efektywne opcje ładowania.
-3. **Czy muszę zakupić Aspose.Cells, aby korzystać z niego przez okres próbny?**
-   - Nie, możesz pobrać bezpłatną wersję próbną ze strony internetowej Aspose.
-4. **Jak poradzić sobie z błędami podczas otwierania plików FODS?**
-   - Sprawdź ścieżki plików i upewnij się, że używasz zgodnych wersji bibliotek.
-5. **Jakie inne funkcje oferuje Aspose.Cells programistom Java?**
-   - Oprócz otwierania plików obsługuje również manipulację danymi, konwersję do różnych formatów i wiele więcej.
+
+**Czym jest plik FODS i dlaczego do jego otwarcia należy użyć Aspose.Cells for Java?**  
+Plik FODS to format używany do przechowywania ustrukturyzowanych danych. Aspose.Cells zapewnia solidne wsparcie dla otwierania tych plików w Javie.
+
+**Czy mogę efektywnie przetwarzać duże pliki FODS za pomocą Aspose.Cells?**  
+Tak, stosując najlepsze praktyki zarządzania pamięcią i efektywne opcje ładowania.
+
+**Czy muszę zakupić Aspose.Cells, aby korzystać z niego przez okres próbny?**  
+Nie, możesz pobrać bezpłatną wersję próbną ze strony internetowej Aspose.
+
+**Jak poradzić sobie z błędami podczas otwierania plików FODS?**  
+Sprawdź ścieżki plików i upewnij się, że używasz zgodnych wersji bibliotek.
+
+**Jakie inne funkcje oferuje Aspose.Cells programistom Java?**  
+Oprócz otwierania plików obsługuje również manipulację danymi, konwersję do różnych formatów i wiele więcej.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/cells/java/)

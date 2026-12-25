@@ -131,13 +131,18 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara memanfaatkan Aspose.Ce
 - Jelajahi pustaka Aspose lainnya untuk solusi manajemen dokumen yang komprehensif.
 
 ## GYIK szekció
-1. **Bagaimana cara menginstal Aspose.Cells di lingkungan Linux?**
-   - Anda dapat menggunakan .NET Core untuk menjalankan aplikasi C#, termasuk aplikasi dengan paket Aspose.Cells.
-2. **Bisakah saya menambahkan beberapa gambar ke satu lembar kerja?**
-   - Ya, Anda bisa menelepon `worksheet.Pictures.Add` beberapa kali untuk gambar dan posisi yang berbeda.
-3. **Format gambar apa yang didukung oleh Aspose.Cells?**
-   - Format umum seperti JPEG, PNG, BMP, dll. didukung.
-4. **Bagaimana cara memastikan buku kerja saya tersimpan dengan benar?**
-   - Verifikasi apakah jalur direktori keluaran sudah benar dan memiliki izin menulis.
-5. **Bisakah saya mengubah ukuran gambar secara terprogram?**
-   - Ya, gunakan properti seperti `picture.WidthScale` és `picture.HeightScale`.
+
+**Bagaimana cara menginstal Aspose.Cells di lingkungan Linux?**  
+Anda dapat menggunakan .NET Core untuk menjalankan aplikasi C#, termasuk aplikasi dengan paket Aspose.Cells.
+
+**Bisakah saya menambahkan beberapa gambar ke satu lembar kerja?**  
+Ya, Anda bisa menelepon `worksheet.Pictures.Add` beberapa kali untuk gambar dan posisi yang berbeda.
+
+**Format gambar apa yang didukung oleh Aspose.Cells?**  
+Format umum seperti JPEG, PNG, BMP, dll. didukung.
+
+**Bagaimana cara memastikan buku kerja saya tersimpan dengan benar?**  
+Verifikasi apakah jalur direktori keluaran sudah benar dan memiliki izin menulis.
+
+**Bisakah saya mengubah ukuran gambar secara terprogram?**  
+Ya, gunakan properti seperti `picture.WidthScale` és `picture.HeightScale`.

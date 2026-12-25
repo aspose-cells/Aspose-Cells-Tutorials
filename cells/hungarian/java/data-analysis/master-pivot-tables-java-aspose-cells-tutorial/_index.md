@@ -158,16 +158,21 @@ Az Aspose.Cells Java-beli elsajátításával automatizálhatja a pivot táblák
 **Cselekvésre ösztönzés:** Próbáld ki ezeket a technikákat a projektjeidben még ma, és tapasztald meg a táblázatkezelő adatok kezelésének jelentős javulását!
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells Java-hoz?**
-   - Ez egy hatékony könyvtár, amely lehetővé teszi az Excel-fájlok programozott kezelését Java-ban, és kiterjedt funkciókat kínál a táblázatokkal való munkához.
-2. **Hogyan telepíthetem az Aspose.Cells-t a projektembe?**
-   - Használd a Mavent vagy a Gradle-t a fent látható módon a függőség hozzáadásához és a környezet megfelelő beállításának biztosításához.
-3. **Használhatom az Aspose.Cells-t licenc vásárlása nélkül?**
-   - Igen, kipróbálhatod egy ingyenes próbalicenccel, hogy felfedezd a funkcióit a vásárlás előtt.
-4. **Milyen gyakori teljesítményproblémák merülhetnek fel nagyméretű Excel-fájlok használatakor?**
-   - A lehetséges problémák közé tartoznak a memóriaszivárgások és a lassú feldolgozási idők; ezek a kód optimalizálásával és az erőforrások hatékony kezelésével mérsékelhetők.
-5. **Hogyan menthetem el az Excel fájlban végrehajtott módosításokat?**
-   - Használd a `save` módszer egy `Workbook` objektumot, megadva a kívánt kimeneti elérési utat és fájlnevet.
+
+**Mi az Aspose.Cells Java-hoz?**  
+Ez egy hatékony könyvtár, amely lehetővé teszi az Excel-fájlok programozott kezelését Java-ban, és kiterjedt funkciókat kínál a táblázatokkal való munkához.
+
+**Hogyan telepíthetem az Aspose.Cells-t a projektembe?**  
+Használd a Mavent vagy a Gradle-t a fent látható módon a függőség hozzáadásához és a környezet megfelelő beállításának biztosításához.
+
+**Használhatom az Aspose.Cells-t licenc vásárlása nélkül?**  
+Igen, kipróbálhatod egy ingyenes próbalicenccel, hogy felfedezd a funkcióit a vásárlás előtt.
+
+**Milyen gyakori teljesítményproblémák merülhetnek fel nagyméretű Excel-fájlok használatakor?**  
+A lehetséges problémák közé tartoznak a memóriaszivárgások és a lassú feldolgozási idők; ezek a kód optimalizálásával és az erőforrások hatékony kezelésével mérsékelhetők.
+
+**Hogyan menthetem el az Excel fájlban végrehajtott módosításokat?**  
+Használd a `save` módszer egy `Workbook` objektumot, megadva a kívánt kimeneti elérési utat és fájlnevet.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Cells Java-referenciához](https://reference.aspose.com/cells/java/)

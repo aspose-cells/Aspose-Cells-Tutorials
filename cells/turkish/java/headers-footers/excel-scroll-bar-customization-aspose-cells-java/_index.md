@@ -143,16 +143,21 @@ Java için Aspose.Cells'i kullanarak Excel çalışma kitaplarındaki kaydırma 
 - Katıl [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9) Topluluk yardımı ve güncellemeleri için
 
 ## SSS Bölümü
-1. **Java projemde Aspose.Cells'i nasıl kurarım?**
-   - Aspose.Cells'i eklemek için Maven veya Gradle bağımlılıklarını kullanın, böylece `pom.xml` veya `build.gradle` buna göre güncellenmektedir.
-2. **Bu özelliği Excel dosyalarının diğer versiyonlarında (örneğin .xlsx) kullanabilir miyim?**
-   - Evet, Aspose.Cells aşağıdakiler de dahil olmak üzere birden fazla dosya biçimini destekler: `.xls` Ve `.xlsx`.
-3. **Kaydırma çubukları beklendiği gibi gizlenmezse ne olur?**
-   - Çalışma kitabı yolunuzu kontrol edin, bağımlılıkların doğru şekilde yapılandırıldığından emin olun ve sorun giderme için Aspose belgelerine başvurun.
-4. **Aspose.Cells'i kullanmanın bir maliyeti var mı?**
-   - Ücretsiz deneme sürümü mevcut; ayrıca ihtiyaçlarınıza göre geçici lisans alabilir veya tam erişim satın alabilirsiniz.
-5. **Bu ayarları mevcut Java uygulamamla nasıl bütünleştirebilirim?**
-   - Sorunsuz entegrasyon için gereken şekilde dosya yollarını ve ayarları düzenleyerek sağlanan örnek kodu ekleyin.
+
+**Java projemde Aspose.Cells'i nasıl kurarım?**  
+Aspose.Cells'i eklemek için Maven veya Gradle bağımlılıklarını kullanın, böylece `pom.xml` veya `build.gradle` buna göre güncellenmektedir.
+
+**Bu özelliği Excel dosyalarının diğer versiyonlarında (örneğin .xlsx) kullanabilir miyim?**  
+Evet, Aspose.Cells aşağıdakiler de dahil olmak üzere birden fazla dosya biçimini destekler: `.xls` Ve `.xlsx`.
+
+**Kaydırma çubukları beklendiği gibi gizlenmezse ne olur?**  
+Çalışma kitabı yolunuzu kontrol edin, bağımlılıkların doğru şekilde yapılandırıldığından emin olun ve sorun giderme için Aspose belgelerine başvurun.
+
+**Aspose.Cells'i kullanmanın bir maliyeti var mı?**  
+Ücretsiz deneme sürümü mevcut; ayrıca ihtiyaçlarınıza göre geçici lisans alabilir veya tam erişim satın alabilirsiniz.
+
+**Bu ayarları mevcut Java uygulamamla nasıl bütünleştirebilirim?**  
+Sorunsuz entegrasyon için gereken şekilde dosya yollarını ve ayarları düzenleyerek sağlanan örnek kodu ekleyin.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/java/)

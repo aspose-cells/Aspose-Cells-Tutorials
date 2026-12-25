@@ -156,20 +156,20 @@ GlobalizationSettings.setInstance(new CustomSettings());
 
 ## 常见问题解答部分
 
-1. **什么是 Aspose.Cells？**  
-   Aspose.Cells 是一个功能强大的库，使开发人员能够以编程方式处理 Excel 文件，而无需安装 Microsoft Office。
+**什么是 Aspose.Cells？**  
+Aspose.Cells 是一个功能强大的库，使开发人员能够以编程方式处理 Excel 文件，而无需安装 Microsoft Office。
 
-2. **我可以自定义其他函数名称吗？**  
-   是的，你可以延长 `GlobalizationSettings` 类进一步根据需要定制附加功能。
+**我可以自定义其他函数名称吗？**  
+是的，你可以延长 `GlobalizationSettings` 类进一步根据需要定制附加功能。
 
-3. **如何有效地处理大型数据集？**  
-   监控内存使用情况并调整 JVM 设置以获得处理大型 Excel 文件时的最佳性能。
+**如何有效地处理大型数据集？**  
+监控内存使用情况并调整 JVM 设置以获得处理大型 Excel 文件时的最佳性能。
 
-4. **Aspose.Cells 中自定义名称是否有限制？**  
-   定制取决于可用的方法 `GlobalizationSettings`请务必检查最新文档以获取更新。
+**Aspose.Cells 中自定义名称是否有限制？**  
+定制取决于可用的方法 `GlobalizationSettings`请务必检查最新文档以获取更新。
 
-5. **如果我的许可证不能立即适用怎么办？**  
-   确保您的许可证文件位于正确的位置并且可供应用程序的运行时环境访问。
+**如果我的许可证不能立即适用怎么办？**  
+确保您的许可证文件位于正确的位置并且可供应用程序的运行时环境访问。
 
 ## 资源
 

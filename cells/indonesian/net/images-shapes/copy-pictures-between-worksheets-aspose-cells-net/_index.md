@@ -136,20 +136,21 @@ Kami menjajaki cara menyalin gambar antar lembar kerja Excel menggunakan Aspose.
 Siap untuk mencobanya? Terapkan solusi ini pada proyek Anda berikutnya dan lihat bagaimana solusi ini memperlancar alur kerja Anda!
 
 ## GYIK szekció
-1. **Bagaimana cara menangani beberapa gambar sekaligus?**
-   - Ismételje át a `Pictures` kumpulan lembar kerja untuk mengelola setiap gambar secara individual.
 
-2. **Bagaimana jika gambar sumber saya tidak ditemukan?**
-   - Pastikan lembar kerja dan indeks yang ditentukan ada dalam buku kerja Anda.
+**Bagaimana cara menangani beberapa gambar sekaligus?**  
+Ismételje át a `Pictures` kumpulan lembar kerja untuk mengelola setiap gambar secara individual.
 
-3. **Apakah metode ini dapat bekerja dengan proyek .NET Core?**
-   - Ya, Aspose.Cells untuk .NET mendukung .NET Framework dan .NET Core/5+.
+**Bagaimana jika gambar sumber saya tidak ditemukan?**  
+Pastikan lembar kerja dan indeks yang ditentukan ada dalam buku kerja Anda.
 
-4. **Bisakah saya menyalin gambar tanpa mengubah skalanya?**
-   - Készlet `WidthScale` és `HeightScale` parameter menjadi 100% jika Anda ingin ukuran gambar tidak berubah.
+**Apakah metode ini dapat bekerja dengan proyek .NET Core?**  
+Ya, Aspose.Cells untuk .NET mendukung .NET Framework dan .NET Core/5+.
 
-5. **Bagaimana cara mengintegrasikan fungsi ini dengan sistem lain?**
-   - Aspose.Cells dapat digunakan bersama API atau database untuk mengotomatiskan tugas Excel berbasis data.
+**Bisakah saya menyalin gambar tanpa mengubah skalanya?**  
+Készlet `WidthScale` és `HeightScale` parameter menjadi 100% jika Anda ingin ukuran gambar tidak berubah.
+
+**Bagaimana cara mengintegrasikan fungsi ini dengan sistem lain?**  
+Aspose.Cells dapat digunakan bersama API atau database untuk mengotomatiskan tugas Excel berbasis data.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

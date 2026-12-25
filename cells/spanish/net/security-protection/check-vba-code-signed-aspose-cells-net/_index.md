@@ -127,20 +127,20 @@ Siguiendo esta guía, ha aprendido a comprobar si el código VBA está firmado c
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué significa si un proyecto VBA está firmado?**
-   - Un proyecto VBA firmado indica que el código ha sido verificado digitalmente, lo que garantiza la integridad y la confiabilidad del origen.
+**¿Qué significa si un proyecto VBA está firmado?**  
+Un proyecto VBA firmado indica que el código ha sido verificado digitalmente, lo que garantiza la integridad y la confiabilidad del origen.
 
-2. **¿Cómo puedo automatizar la verificación de proyectos VBA firmados?**
-   - Integre esta comprobación en su proceso de compilación o auditorías de seguridad utilizando la API de Aspose.Cells.
+**¿Cómo puedo automatizar la verificación de proyectos VBA firmados?**  
+Integre esta comprobación en su proceso de compilación o auditorías de seguridad utilizando la API de Aspose.Cells.
 
-3. **¿Puede Aspose.Cells manejar archivos grandes de Excel de manera eficiente?**
-   - Sí, con una gestión adecuada de los recursos, está diseñado para gestionar libros de trabajo grandes de forma eficaz.
+**¿Puede Aspose.Cells manejar archivos grandes de Excel de manera eficiente?**  
+Sí, con una gestión adecuada de los recursos, está diseñado para gestionar libros de trabajo grandes de forma eficaz.
 
-4. **¿Se requiere una licencia para todas las funciones de Aspose.Cells?**
-   - Algunas funciones avanzadas requieren una licencia comprada, pero muchas funcionalidades están disponibles en la prueba gratuita.
+**¿Se requiere una licencia para todas las funciones de Aspose.Cells?**  
+Algunas funciones avanzadas requieren una licencia comprada, pero muchas funcionalidades están disponibles en la prueba gratuita.
 
-5. **¿Cómo puedo obtener ayuda si encuentro problemas?**
-   - Visita [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9) para obtener ayuda y sugerencias para la solución de problemas.
+**¿Cómo puedo obtener ayuda si encuentro problemas?**  
+Visita [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9) para obtener ayuda y sugerencias para la solución de problemas.
 
 ## Recursos
 

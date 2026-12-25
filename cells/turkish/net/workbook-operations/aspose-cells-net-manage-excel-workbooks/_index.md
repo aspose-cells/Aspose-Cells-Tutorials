@@ -130,16 +130,21 @@ Bu eğitimde, Aspose.Cells for .NET kullanarak Excel çalışma kitaplarını na
 **Sonraki Adımlar**: Aspose.Cells for .NET kullanarak mevcut iş akışınızın bir yönünü otomatikleştiren küçük bir projeyi uygulamaya çalışın. Araç setinizi genişletmek için grafik oluşturma veya veri doğrulama gibi ek özellikleri keşfedin.
 
 ## SSS Bölümü
-1. **Aspose.Cells for .NET nedir?**
-   - .NET uygulamalarında Excel dosyalarını yönetmek için sağlam bir kütüphanedir; çalışma kitabı oluşturma, formül hesaplama ve sayfa yönetimi gibi işlevler sunar.
-2. **Aspose.Cells for .NET'i nasıl kurarım?**
-   - Bunu projenize eklemek için daha önce gösterildiği gibi NuGet paket yöneticisini veya .NET CLI'yi kullanın.
-3. **Lisans satın almadan Aspose.Cells'i kullanabilir miyim?**
-   - Evet, ücretsiz denemeyle başlayabilir ve ihtiyaç duymanız halinde geçici lisans talebinde bulunabilirsiniz.
-4. **Excel'de Aspose.Cells kullanarak satırları/sütunları silerken referansları nasıl güncellerim?**
-   - Kullanmak `DeleteOptions` ile `UpdateReference` özellik true olarak ayarlandı.
-5. **Aspose.Cells for .NET hakkında daha fazla dokümanı nerede bulabilirim?**
-   - Ziyaret etmek [Aspose'un resmi belgeleri](https://reference.aspose.com/cells/net/) Kapsamlı kılavuzlar ve örnekler için.
+
+**Aspose.Cells for .NET nedir?**  
+.NET uygulamalarında Excel dosyalarını yönetmek için sağlam bir kütüphanedir; çalışma kitabı oluşturma, formül hesaplama ve sayfa yönetimi gibi işlevler sunar.
+
+**Aspose.Cells for .NET'i nasıl kurarım?**  
+Bunu projenize eklemek için daha önce gösterildiği gibi NuGet paket yöneticisini veya .NET CLI'yi kullanın.
+
+**Lisans satın almadan Aspose.Cells'i kullanabilir miyim?**  
+Evet, ücretsiz denemeyle başlayabilir ve ihtiyaç duymanız halinde geçici lisans talebinde bulunabilirsiniz.
+
+**Excel'de Aspose.Cells kullanarak satırları/sütunları silerken referansları nasıl güncellerim?**  
+Kullanmak `DeleteOptions` ile `UpdateReference` özellik true olarak ayarlandı.
+
+**Aspose.Cells for .NET hakkında daha fazla dokümanı nerede bulabilirim?**  
+Ziyaret etmek [Aspose'un resmi belgeleri](https://reference.aspose.com/cells/net/) Kapsamlı kılavuzlar ve örnekler için.
 
 ## Kaynaklar
 - **Belgeleme**: Ayrıntılı kılavuzları keşfedin [Aspose Belgeleri](https://reference.aspose.com/cells/net/)

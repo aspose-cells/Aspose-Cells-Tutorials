@@ -139,16 +139,21 @@ Ez az oktatóanyag azt vizsgálta, hogyan lehet egyéni részösszegeket megval�
 **Következő lépések:** Kísérletezz tovább más konszolidációs függvények hozzáadásával, vagy ezen funkciók nagyobb alkalmazásokba integrálásával.
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells .NET-hez?**
-   - Ez egy olyan könyvtár, amely lehetővé teszi a fejlesztők számára, hogy programozottan dolgozzanak Excel fájlokkal anélkül, hogy telepíteniük kellene a Microsoft Office-t.
-2. **Hogyan kezeljem a hibákat a képletek kiszámításakor?**
-   - Győződjön meg arról, hogy minden cellatartomány helyesen van megadva, és ellenőrizze a munkafüzetben a körkörös hivatkozásokat.
-3. **Alkalmazhatok egyéni részösszeg-címkéket különböző függvényekhez?**
-   - Igen, hosszabbítsa meg `GetTotalName` módszer a különféle konszolidációs függvénytípusok kezelésére az átlagokon túl.
-4. **Ingyenesen használható az Aspose.Cells?**
-   - próbaverzió 30 napig teljes funkcionalitási hozzáférést biztosít. A folyamatos használathoz licenc vásárlása szükséges.
-5. **Feldolgozhatok egyszerre több munkafüzetet ezzel a könyvtárral?**
-   - Igen, úgy, hogy minden munkafüzeten végigmegyünk egy ciklusban, és hasonló műveleteket alkalmazunk, mint a fent bemutattuk.
+
+**Mi az Aspose.Cells .NET-hez?**  
+Ez egy olyan könyvtár, amely lehetővé teszi a fejlesztők számára, hogy programozottan dolgozzanak Excel fájlokkal anélkül, hogy telepíteniük kellene a Microsoft Office-t.
+
+**Hogyan kezeljem a hibákat a képletek kiszámításakor?**  
+Győződjön meg arról, hogy minden cellatartomány helyesen van megadva, és ellenőrizze a munkafüzetben a körkörös hivatkozásokat.
+
+**Alkalmazhatok egyéni részösszeg-címkéket különböző függvényekhez?**  
+Igen, hosszabbítsa meg `GetTotalName` módszer a különféle konszolidációs függvénytípusok kezelésére az átlagokon túl.
+
+**Ingyenesen használható az Aspose.Cells?**  
+próbaverzió 30 napig teljes funkcionalitási hozzáférést biztosít. A folyamatos használathoz licenc vásárlása szükséges.
+
+**Feldolgozhatok egyszerre több munkafüzetet ezzel a könyvtárral?**  
+Igen, úgy, hogy minden munkafüzeten végigmegyünk egy ciklusban, és hasonló műveleteket alkalmazunk, mint a fent bemutattuk.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

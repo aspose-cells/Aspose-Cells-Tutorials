@@ -180,20 +180,20 @@ Agora que você tem uma base sólida, por que não tentar implementar esta solu�
 
 ## Seção de perguntas frequentes
 
-1. **O que é um `IStreamProvider` em Aspose.Cells?**
-   - É uma interface usada para gerenciar recursos externos durante a conversão de documentos.
+**O que é um `IStreamProvider` em Aspose.Cells?**  
+É uma interface usada para gerenciar recursos externos durante a conversão de documentos.
 
-2. **Posso usar esse método com arquivos diferentes do Excel?**
-   - O foco principal aqui é o Excel, mas o conceito pode ser adaptado para outros formatos suportados.
+**Posso usar esse método com arquivos diferentes do Excel?**  
+O foco principal aqui é o Excel, mas o conceito pode ser adaptado para outros formatos suportados.
 
-3. **Como lidar com arquivos de imagem grandes em fluxos?**
-   - Considere compactar as imagens antes de incorporá-las para otimizar o uso da memória.
+**Como lidar com arquivos de imagem grandes em fluxos?**  
+Considere compactar as imagens antes de incorporá-las para otimizar o uso da memória.
 
-4. **Quais são alguns erros comuns ao implementar `IStreamProvider`?**
-   - Problemas comuns incluem especificações de caminho incorretas e exceções não tratadas durante operações de fluxo.
+**Quais são alguns erros comuns ao implementar `IStreamProvider`?**  
+Problemas comuns incluem especificações de caminho incorretas e exceções não tratadas durante operações de fluxo.
 
-5. **Onde posso encontrar mais recursos sobre Aspose.Cells para .NET?**
-   - Visite o [Documentação Aspose](https://reference.aspose.com/cells/net/) para guias abrangentes e referências de API.
+**Onde posso encontrar mais recursos sobre Aspose.Cells para .NET?**  
+Visite o [Documentação Aspose](https://reference.aspose.com/cells/net/) para guias abrangentes e referências de API.
 
 ## Recursos
 

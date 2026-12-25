@@ -130,16 +130,21 @@ In diesem Handbuch erfahren Sie, wie Sie Aspose.Cells für .NET nutzen, um Zeile
 Um die Möglichkeiten von Aspose.Cells noch weiter zu erkunden, sollten Sie sich mit erweiterten Funktionen wie bedingter Formatierung und Diagrammbearbeitung befassen. Setzen Sie diese Fähigkeiten in Ihrem nächsten Projekt ein und erleben Sie, wie sie Ihren Workflow optimieren!
 
 ## FAQ-Bereich
-1. **Wie wende ich Schutz auf mehrere Zeilen an?**
-   - Verwenden `ApplyRowStyle` innerhalb einer Schleife für jede Zeile, die Sie sperren möchten.
-2. **Kann ich Zeilen und Spalten gleichzeitig schützen?**
-   - Ja, kombinieren Sie die hier gezeigten Techniken, um bei Bedarf sowohl Zeilen als auch Spalten zu sichern.
-3. **Ist es möglich, bestimmte Zellen in einer gesperrten Reihe selektiv zu entsperren?**
-   - Wenden Sie Stile unbedingt direkt auf bestimmte Zellen an, auch innerhalb geschützter Zeilen.
-4. **Welche Probleme treten häufig beim Einrichten des Schutzes auf?**
-   - Stellen Sie sicher, dass alle erforderlichen Lizenzen und Berechtigungen richtig eingestellt sind. Andernfalls wird der Schutz möglicherweise nicht wie erwartet angewendet.
-5. **Wie stelle ich sicher, dass meine Anwendung mit Aspose.Cells große Excel-Dateien effizient verarbeitet?**
-   - Nutzen Sie bewährte Methoden der Speicherverwaltung, beispielsweise das umgehende Entsorgen nicht verwendeter Objekte.
+
+**Wie wende ich Schutz auf mehrere Zeilen an?**  
+Verwenden `ApplyRowStyle` innerhalb einer Schleife für jede Zeile, die Sie sperren möchten.
+
+**Kann ich Zeilen und Spalten gleichzeitig schützen?**  
+Ja, kombinieren Sie die hier gezeigten Techniken, um bei Bedarf sowohl Zeilen als auch Spalten zu sichern.
+
+**Ist es möglich, bestimmte Zellen in einer gesperrten Reihe selektiv zu entsperren?**  
+Wenden Sie Stile unbedingt direkt auf bestimmte Zellen an, auch innerhalb geschützter Zeilen.
+
+**Welche Probleme treten häufig beim Einrichten des Schutzes auf?**  
+Stellen Sie sicher, dass alle erforderlichen Lizenzen und Berechtigungen richtig eingestellt sind. Andernfalls wird der Schutz möglicherweise nicht wie erwartet angewendet.
+
+**Wie stelle ich sicher, dass meine Anwendung mit Aspose.Cells große Excel-Dateien effizient verarbeitet?**  
+Nutzen Sie bewährte Methoden der Speicherverwaltung, beispielsweise das umgehende Entsorgen nicht verwendeter Objekte.
 
 ## Ressourcen
 - [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/)

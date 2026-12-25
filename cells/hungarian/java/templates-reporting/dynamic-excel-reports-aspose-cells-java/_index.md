@@ -148,20 +148,20 @@ Készen állsz a tanultak alkalmazására? Kezdj el dinamikus jelentéseket kés
 
 ## GYIK szekció
 
-1. **Hogyan kezelhetem a függőségeket az Aspose.Cells for Java használatakor?**
-   - Használj Mavent vagy Gradle-t a könyvtárfüggőségek hatékony kezeléséhez.
+**Hogyan kezelhetem a függőségeket az Aspose.Cells for Java használatakor?**  
+Használj Mavent vagy Gradle-t a könyvtárfüggőségek hatékony kezeléséhez.
 
-2. **Mit tegyek, ha a névvel ellátott tartományképletem nem működik?**
-   - Ellenőrizd a cellahivatkozásokat és a munkalapok nevét a képletekben.
+**Mit tegyek, ha a névvel ellátott tartományképletem nem működik?**  
+Ellenőrizd a cellahivatkozásokat és a munkalapok nevét a képletekben.
 
-3. **Képes az Aspose.Cells nagy Excel fájlokat kezelni?**
-   - Igen, megfelelő memóriakezeléssel és hatékony kódolási gyakorlatokkal.
+**Képes az Aspose.Cells nagy Excel fájlokat kezelni?**  
+Igen, megfelelő memóriakezeléssel és hatékony kódolási gyakorlatokkal.
 
-4. **Ingyenesen használható az Aspose.Cells?**
-   - Letölthet próbaverziót, vagy ideiglenes licencet szerezhet be kiértékelési célokra.
+**Ingyenesen használható az Aspose.Cells?**  
+Letölthet próbaverziót, vagy ideiglenes licencet szerezhet be kiértékelési célokra.
 
-5. **Hol találok további forrásokat az Aspose.Cells használatával kapcsolatban?**
-   - Látogassa meg a hivatalos dokumentációs és támogatási fórumot a következő címen: [Aspose dokumentáció](https://reference.aspose.com/cells/java/).
+**Hol találok további forrásokat az Aspose.Cells használatával kapcsolatban?**  
+Látogassa meg a hivatalos dokumentációs és támogatási fórumot a következő címen: [Aspose dokumentáció](https://reference.aspose.com/cells/java/).
 
 ## Erőforrás
 - **Dokumentáció:** [Látogasson el ide](https://reference.aspose.com/cells/java/)

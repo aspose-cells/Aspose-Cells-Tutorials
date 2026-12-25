@@ -117,16 +117,21 @@ Sie haben nun gelernt, wie Sie externe Links in Excel mit Aspose.Cells für .NET
 **Nächste Schritte**Experimentieren Sie mit verschiedenen Linkverwaltungsszenarien oder tauchen Sie tiefer in die umfassende Dokumentation von Aspose.Cells ein, um erweiterte Funktionen freizuschalten.
 
 ## FAQ-Bereich
-1. **Wie gehe ich mit mehreren externen Links in einer Arbeitsmappe um?**
-   - Verwenden Sie eine Schleife zum Durchlaufen `Worksheets.ExternalLinks`.
-2. **Kann ich die Datenquelle aller externen Links auf einmal ändern?**
-   - Ja, verwenden Sie eine Schleife für Batchänderungen.
-3. **Was ist, wenn meine Arbeitsmappe keine externen Links enthält?**
-   - Überprüfen Sie die Anzahl vor dem Zugriff und behandeln Sie Ausnahmen entsprechend.
-4. **Wie stelle ich sicher, dass mein Code große Dateien effizient verarbeitet?**
-   - Optimieren Sie die Speichernutzung und berücksichtigen Sie die asynchrone Verarbeitung.
-5. **Ist Aspose.Cells .NET für Anwendungen auf Unternehmensebene geeignet?**
-   - Ja, es ist darauf ausgelegt, robuste, skalierbare Lösungen zu unterstützen.
+
+**Wie gehe ich mit mehreren externen Links in einer Arbeitsmappe um?**  
+Verwenden Sie eine Schleife zum Durchlaufen `Worksheets.ExternalLinks`.
+
+**Kann ich die Datenquelle aller externen Links auf einmal ändern?**  
+Ja, verwenden Sie eine Schleife für Batchänderungen.
+
+**Was ist, wenn meine Arbeitsmappe keine externen Links enthält?**  
+Überprüfen Sie die Anzahl vor dem Zugriff und behandeln Sie Ausnahmen entsprechend.
+
+**Wie stelle ich sicher, dass mein Code große Dateien effizient verarbeitet?**  
+Optimieren Sie die Speichernutzung und berücksichtigen Sie die asynchrone Verarbeitung.
+
+**Ist Aspose.Cells .NET für Anwendungen auf Unternehmensebene geeignet?**  
+Ja, es ist darauf ausgelegt, robuste, skalierbare Lösungen zu unterstützen.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/cells/net/)

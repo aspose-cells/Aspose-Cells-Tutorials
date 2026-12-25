@@ -177,16 +177,21 @@ Dans ce tutoriel, vous avez appris à définir et afficher différents formats d
 **Appel à l'action**:Essayez d'implémenter cette solution dans votre prochain projet et découvrez l'intégration transparente de la personnalisation du format de papier !
 
 ## Section FAQ
-1. **Qu'est-ce qu'Aspose.Cells ?**
-   - Une bibliothèque permettant de gérer des fichiers Excel par programmation, offrant des capacités de manipulation avancées.
-2. **Puis-je définir des formats de papier personnalisés non répertoriés ici ?**
-   - Oui, en utilisant `CustomPaperSize` dans `PageSetup`.
-3. **Comment gérer efficacement les gros classeurs ?**
-   - Chargez uniquement les feuilles de calcul nécessaires et utilisez les fonctionnalités de gestion de la mémoire d'Aspose.
-4. **Quels sont les avantages de l’utilisation d’Aspose.Cells pour .NET ?**
-   - Il simplifie les manipulations de fichiers Excel, prend en charge plusieurs formats et garantit des performances élevées.
-5. **Où puis-je trouver plus de documentation sur Aspose.Cells ?**
-   - Visite [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/) pour des guides et des exemples complets.
+
+**Qu'est-ce qu'Aspose.Cells ?**  
+Une bibliothèque permettant de gérer des fichiers Excel par programmation, offrant des capacités de manipulation avancées.
+
+**Puis-je définir des formats de papier personnalisés non répertoriés ici ?**  
+Oui, en utilisant `CustomPaperSize` dans `PageSetup`.
+
+**Comment gérer efficacement les gros classeurs ?**  
+Chargez uniquement les feuilles de calcul nécessaires et utilisez les fonctionnalités de gestion de la mémoire d'Aspose.
+
+**Quels sont les avantages de l’utilisation d’Aspose.Cells pour .NET ?**  
+Il simplifie les manipulations de fichiers Excel, prend en charge plusieurs formats et garantit des performances élevées.
+
+**Où puis-je trouver plus de documentation sur Aspose.Cells ?**  
+Visite [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/) pour des guides et des exemples complets.
 
 ## Ressources
 - **Documentation**: [Référence Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

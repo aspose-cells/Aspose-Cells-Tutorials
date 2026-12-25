@@ -119,16 +119,21 @@ Per prestazioni ottimali quando si utilizza Aspose.Cells:
 Questo tutorial ha fornito un approccio dettagliato alla gestione degli errori durante la conversione da Excel a PDF utilizzando Aspose.Cells per Java. Questo garantisce che l'applicazione elabori i file senza problemi, anche in caso di problemi minori nei dati di origine. Nei passaggi successivi, scoprirai le funzionalità più avanzate offerte da Aspose.Cells, come la formattazione e la gestione dei grafici nei PDF.
 
 ## Sezione FAQ
-1. **Cosa succede se riscontro problemi di licenza con Aspose.Cells?**
-   - Assicurati di aver applicato correttamente la tua licenza. Visita [Pagina di acquisto di Aspose](https://purchase.aspose.com/buy) per maggiori dettagli sull'acquisizione di una licenza.
-2. **Come posso ottimizzare l'utilizzo della memoria durante la conversione di file Excel di grandi dimensioni?**
-   - Suddividere la cartella di lavoro in parti più piccole oppure ottimizzare i dati prima della conversione.
-3. **Posso convertire solo fogli specifici in PDF?**
-   - Sì, imposta fogli specifici per la conversione utilizzando `PdfSaveOptions`.
-4. **Quali versioni di Java sono compatibili con Aspose.Cells per Java?**
-   - Aspose.Cells supporta la maggior parte delle versioni Java moderne. Controlla [Documentazione di Aspose](https://reference.aspose.com/cells/java/) per dettagli specifici.
-5. **Dove posso trovare altri esempi e supporto?**
-   - Visita il [Forum di Aspose](https://forum.aspose.com/c/cells/9) o controlla l'ufficiale [documentazione](https://reference.aspose.com/cells/java/).
+
+**Cosa succede se riscontro problemi di licenza con Aspose.Cells?**  
+Assicurati di aver applicato correttamente la tua licenza. Visita [Pagina di acquisto di Aspose](https://purchase.aspose.com/buy) per maggiori dettagli sull'acquisizione di una licenza.
+
+**Come posso ottimizzare l'utilizzo della memoria durante la conversione di file Excel di grandi dimensioni?**  
+Suddividere la cartella di lavoro in parti più piccole oppure ottimizzare i dati prima della conversione.
+
+**Posso convertire solo fogli specifici in PDF?**  
+Sì, imposta fogli specifici per la conversione utilizzando `PdfSaveOptions`.
+
+**Quali versioni di Java sono compatibili con Aspose.Cells per Java?**  
+Aspose.Cells supporta la maggior parte delle versioni Java moderne. Controlla [Documentazione di Aspose](https://reference.aspose.com/cells/java/) per dettagli specifici.
+
+**Dove posso trovare altri esempi e supporto?**  
+Visita il [Forum di Aspose](https://forum.aspose.com/c/cells/9) o controlla l'ufficiale [documentazione](https://reference.aspose.com/cells/java/).
 
 ## Risorse
 - **Documentazione**: [Riferimento Java per Aspose.Cells](https://reference.aspose.com/cells/java/)

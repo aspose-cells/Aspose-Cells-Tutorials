@@ -165,20 +165,20 @@ Explore additional features of Aspose.Cells by diving into the documentation or 
 
 ## FAQ Section
 
-1. **What is Aspose.Cells for .NET?**
-   - A powerful library designed for Excel file manipulation in .NET applications.
+**What is Aspose.Cells for .NET?**  
+A powerful library designed for Excel file manipulation in .NET applications.
 
-2. **How do I install Aspose.Cells in my project?**
-   - Use the .NET CLI or Package Manager as shown earlier.
+**How do I install Aspose.Cells in my project?**  
+Use the .NET CLI or Package Manager as shown earlier.
 
-3. **Can I convert only a part of an Excel table to a range?**
-   - Yes, by using `TableToRangeOptions` to specify custom configurations.
+**Can I convert only a part of an Excel table to a range?**  
+Yes, by using `TableToRangeOptions` to specify custom configurations.
 
-4. **What should I do if my directory paths are incorrect?**
-   - Verify and correct the paths in your code before execution.
+**What should I do if my directory paths are incorrect?**  
+Verify and correct the paths in your code before execution.
 
-5. **Are there any limitations when converting tables to ranges?**
-   - Ensure you understand table structures as they may change post-conversion.
+**Are there any limitations when converting tables to ranges?**  
+Ensure you understand table structures as they may change post-conversion.
 
 ## Resources
 

@@ -128,20 +128,20 @@ A következő lépések közé tartozik az Aspose.Cells további funkcióinak fe
 
 ## GYIK szekció
 
-1. **Hogyan telepítsem az Aspose.Cells-t?**
-   - A .NET CLI vagy a csomagkezelő segítségével add hozzá az Aspose.Cells-t a projektedhez.
+**Hogyan telepítsem az Aspose.Cells-t?**  
+A .NET CLI vagy a csomagkezelő segítségével add hozzá az Aspose.Cells-t a projektedhez.
 
-2. **Mi az `SmoothingMode` amiért?**
-   - Javítja a képminőséget azáltal, hogy csökkenti a grafikák és szövegek szaggatott széleit.
+**Mi az `SmoothingMode` amiért?**  
+Javítja a képminőséget azáltal, hogy csökkenti a grafikák és szövegek szaggatott széleit.
 
-3. **Több táblázatot is konvertálhatok egyszerre?**
-   - Igen, ciklusok segítségével haladjon végig a könyvtárban lévő fájlokon a kötegelt feldolgozáshoz.
+**Több táblázatot is konvertálhatok egyszerre?**  
+Igen, ciklusok segítségével haladjon végig a könyvtárban lévő fájlokon a kötegelt feldolgozáshoz.
 
-4. **Mi van, ha a képeim továbbra is pixelesnek tűnnek?**
-   - Biztosítsa `TextRenderingHint` erre van beállítva `AntiAlias`.
+**Mi van, ha a képeim továbbra is pixelesnek tűnnek?**  
+Biztosítsa `TextRenderingHint` erre van beállítva `AntiAlias`.
 
-5. **Ingyenesen használható az Aspose.Cells?**
-   - Próbaverziót kínál; vásárlási vagy ideiglenes licencek állnak rendelkezésre a hosszabb használathoz.
+**Ingyenesen használható az Aspose.Cells?**  
+Próbaverziót kínál; vásárlási vagy ideiglenes licencek állnak rendelkezésre a hosszabb használathoz.
 
 ## Erőforrás
 

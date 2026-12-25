@@ -158,16 +158,21 @@ Workbook workbook = new Workbook(dataDir + "/sample.xlsx");
 이제 Aspose.Cells for Java를 사용하여 Excel 파일을 PNG, TIFF, PDF 형식으로 변환하는 방법을 알아보았습니다. 이 기술은 데이터 표현 능력을 크게 향상시켜 줄 것입니다. Aspose.Cells의 더 많은 기능을 살펴보려면 관련 문서를 참조하세요. [선적 서류 비치](https://reference.aspose.com/cells/java/) 또는 무료 체험판을 이용해 보세요.
 
 ## FAQ 섹션
-1. **대용량 Excel 파일을 어떻게 처리하나요?**
-   - 처리 효율성을 위해 큰 작업 문서를 작은 작업 문서로 나누는 것을 고려하세요.
-2. **렌더링할 때 이미지 해상도를 사용자 지정할 수 있나요?**
-   - 네, DPI 설정을 조정하세요. `ImageOrPrintOptions`.
-3. **모든 시스템에서 기본 글꼴을 사용할 수 없는 경우는 어떻게 되나요?**
-   - 선택한 기본 글꼴이 모든 대상 시스템에 설치되어 있는지 확인하세요.
-4. **임시면허를 신청하려면 어떻게 해야 하나요?**
-   - 방문하다 [Aspose의 임시 라이센스 페이지](https://purchase.aspose.com/temporary-license/) 지침을 보려면 클릭하세요.
-5. **문제가 발생하면 어디에서 지원을 받을 수 있나요?**
-   - 사용하세요 [Aspose 포럼](https://forum.aspose.com/c/cells/9) 커뮤니티와 Aspose 전문가에게 도움을 요청하세요.
+
+**대용량 Excel 파일을 어떻게 처리하나요?**  
+처리 효율성을 위해 큰 작업 문서를 작은 작업 문서로 나누는 것을 고려하세요.
+
+**렌더링할 때 이미지 해상도를 사용자 지정할 수 있나요?**  
+네, DPI 설정을 조정하세요. `ImageOrPrintOptions`.
+
+**모든 시스템에서 기본 글꼴을 사용할 수 없는 경우는 어떻게 되나요?**  
+선택한 기본 글꼴이 모든 대상 시스템에 설치되어 있는지 확인하세요.
+
+**임시면허를 신청하려면 어떻게 해야 하나요?**  
+방문하다 [Aspose의 임시 라이센스 페이지](https://purchase.aspose.com/temporary-license/) 지침을 보려면 클릭하세요.
+
+**문제가 발생하면 어디에서 지원을 받을 수 있나요?**  
+사용하세요 [Aspose 포럼](https://forum.aspose.com/c/cells/9) 커뮤니티와 Aspose 전문가에게 도움을 요청하세요.
 
 ## 자원
 - **선적 서류 비치:** [Aspose.Cells Java 문서](https://reference.aspose.com/cells/java/)

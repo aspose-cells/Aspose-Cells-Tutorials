@@ -108,16 +108,21 @@ Ce tutoriel vous a montré comment utiliser Aspose.Cells pour .NET pour styliser
 - Explorez d’autres fonctionnalités telles que la création de graphiques ou de tableaux croisés dynamiques.
 
 ## Section FAQ
-1. **Comment modifier les styles de tableau pour plusieurs cellules ?**
-   - Utilisez une boucle pour parcourir la plage de cellules souhaitée et appliquer des styles par programmation.
-2. **Puis-je utiliser Aspose.Cells sans acheter de licence ?**
-   - Oui, vous pouvez essayer ses fonctionnalités avec une licence d'essai temporaire.
-3. **Quels formats de fichiers sont pris en charge par Aspose.Cells pour la conversion ?**
-   - Il prend en charge les formats Excel tels que XLSX, XLS et CSV, entre autres.
-4. **Comment gérer efficacement de grands ensembles de données dans Aspose.Cells ?**
-   - Utiliser des techniques de gestion de la mémoire et optimiser la logique de traitement des données.
-5. **Où puis-je trouver plus de ressources sur Aspose.Cells ?**
-   - Visitez le [Documentation Aspose](https://reference.aspose.com/cells/net/) pour des guides et des exemples complets.
+
+**Comment modifier les styles de tableau pour plusieurs cellules ?**  
+Utilisez une boucle pour parcourir la plage de cellules souhaitée et appliquer des styles par programmation.
+
+**Puis-je utiliser Aspose.Cells sans acheter de licence ?**  
+Oui, vous pouvez essayer ses fonctionnalités avec une licence d'essai temporaire.
+
+**Quels formats de fichiers sont pris en charge par Aspose.Cells pour la conversion ?**  
+Il prend en charge les formats Excel tels que XLSX, XLS et CSV, entre autres.
+
+**Comment gérer efficacement de grands ensembles de données dans Aspose.Cells ?**  
+Utiliser des techniques de gestion de la mémoire et optimiser la logique de traitement des données.
+
+**Où puis-je trouver plus de ressources sur Aspose.Cells ?**  
+Visitez le [Documentation Aspose](https://reference.aspose.com/cells/net/) pour des guides et des exemples complets.
 
 ## Ressources
 - Documentation: [Référence Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

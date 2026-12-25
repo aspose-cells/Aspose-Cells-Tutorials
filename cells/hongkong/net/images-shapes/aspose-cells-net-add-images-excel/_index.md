@@ -131,13 +131,18 @@ workbook.Save(outputPath); // 儲存工作簿
 - 探索其他 Aspose 程式庫以獲得全面的文件管理解決方案。
 
 ## 常見問題部分
-1. **如何在 Linux 環境中安裝 Aspose.Cells？**
-   - 您可以使用 .NET Core 來執行 C# 應用程序，包括帶有 Aspose.Cells 套件的應用程式。
-2. **我可以在一張工作表中新增多張圖片嗎？**
-   - 是的，你可以打電話 `worksheet.Pictures.Add` 針對不同的影像和位置進行多次。
-3. **Aspose.Cells 支援哪些圖像格式？**
-   - 支援 JPEG、PNG、BMP 等常見格式。
-4. **如何確保我的工作簿正確保存？**
-   - 驗證輸出目錄路徑是否正確且具有寫入權限。
-5. **我可以透過程式設計改變圖像的大小嗎？**
-   - 是的，使用類似屬性 `picture.WidthScale` 和 `picture。HeightScale`.
+
+**如何在 Linux 環境中安裝 Aspose.Cells？**  
+您可以使用 .NET Core 來執行 C# 應用程序，包括帶有 Aspose.Cells 套件的應用程式。
+
+**我可以在一張工作表中新增多張圖片嗎？**  
+是的，你可以打電話 `worksheet.Pictures.Add` 針對不同的影像和位置進行多次。
+
+**Aspose.Cells 支援哪些圖像格式？**  
+支援 JPEG、PNG、BMP 等常見格式。
+
+**如何確保我的工作簿正確保存？**  
+驗證輸出目錄路徑是否正確且具有寫入權限。
+
+**我可以透過程式設計改變圖像的大小嗎？**  
+是的，使用類似屬性 `picture.WidthScale` 和 `picture。HeightScale`.

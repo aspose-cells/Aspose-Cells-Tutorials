@@ -132,20 +132,20 @@ String refersTo = namedRange.getRefersTo();
 
 ## 常見問題部分
 
-1. **Excel 中的命名範圍是什麼？**
-   - 命名範圍可讓您透過名稱而不是儲存格參考來引用儲存格或儲存格群組，從而簡化複雜的資料操作。
+**Excel 中的命名範圍是什麼？**  
+命名範圍可讓您透過名稱而不是儲存格參考來引用儲存格或儲存格群組，從而簡化複雜的資料操作。
 
-2. **如何使用 Aspose.Cells 有效處理大型工作簿？**
-   - 在適用的情況下使用記憶體管理實務和批次來提高效能。
+**如何使用 Aspose.Cells 有效處理大型工作簿？**  
+在適用的情況下使用記憶體管理實務和批次來提高效能。
 
-3. **我可以在 Web 應用程式中使用 Aspose.Cells 嗎？**
-   - 是的，Aspose.Cells 可以整合到桌面和伺服器端應用程序，包括 Web 應用程式。
+**我可以在 Web 應用程式中使用 Aspose.Cells 嗎？**  
+是的，Aspose.Cells 可以整合到桌面和伺服器端應用程序，包括 Web 應用程式。
 
-4. **是否支援不同的 Excel 文件格式？**
-   - 絕對地！ Aspose.Cells 支援各種格式，如 XLS、XLSX、CSV 等。
+**是否支援不同的 Excel 文件格式？**  
+絕對地！ Aspose.Cells 支援各種格式，如 XLS、XLSX、CSV 等。
 
-5. **如何處理載入檔案時的異常？**
-   - 實作 try-catch 區塊來管理工作簿操作期間潛在的 IO 或格式相關異常。
+**如何處理載入檔案時的異常？**  
+實作 try-catch 區塊來管理工作簿操作期間潛在的 IO 或格式相關異常。
 
 ## 資源
 - [Aspose.Cells文檔](https://reference.aspose.com/cells/java/)

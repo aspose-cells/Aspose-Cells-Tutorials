@@ -153,16 +153,21 @@ Teraz wiesz, jak ładować, konfigurować i drukować skoroszyty programu Excel 
 Wypróbuj te rozwiązania już dziś i zobacz, jak mogą zrewolucjonizować Twoje procesy przetwarzania danych!
 
 ## Sekcja FAQ
-1. **Jak uzyskać tymczasową licencję na Aspose.Cells?**
-   - Odwiedź [Strona licencji tymczasowej](https://purchase.aspose.com/temporary-license/), wypełnij formularz i postępuj zgodnie z instrukcjami.
-2. **Czy mogę drukować na różnych drukarkach za pomocą Aspose.Cells?**
-   - Tak, podaj dowolną nazwę zainstalowanej drukarki w `ToPrinter` metoda.
-3. **Jakie formaty obrazów są obsługiwane przez Aspose.Cells przy drukowaniu?**
-   - Obsługiwane są formaty PNG, JPEG, BMP i TIFF `ImageOrPrintOptions`.
-4. **Jak rozwiązywać problemy ze ścieżką pliku w moim projekcie?**
-   - Sprawdź, czy katalog źródłowy jest poprawnie ustawiony i dostępny z poziomu aplikacji.
-5. **Czy można zintegrować Aspose.Cells z usługami w chmurze?**
-   - Tak, sprawdź możliwości integracji przy użyciu interfejsów API w chmurze Aspose, aby uzyskać bardziej skalowalne rozwiązania.
+
+**Jak uzyskać tymczasową licencję na Aspose.Cells?**  
+Odwiedź [Strona licencji tymczasowej](https://purchase.aspose.com/temporary-license/), wypełnij formularz i postępuj zgodnie z instrukcjami.
+
+**Czy mogę drukować na różnych drukarkach za pomocą Aspose.Cells?**  
+Tak, podaj dowolną nazwę zainstalowanej drukarki w `ToPrinter` metoda.
+
+**Jakie formaty obrazów są obsługiwane przez Aspose.Cells przy drukowaniu?**  
+Obsługiwane są formaty PNG, JPEG, BMP i TIFF `ImageOrPrintOptions`.
+
+**Jak rozwiązywać problemy ze ścieżką pliku w moim projekcie?**  
+Sprawdź, czy katalog źródłowy jest poprawnie ustawiony i dostępny z poziomu aplikacji.
+
+**Czy można zintegrować Aspose.Cells z usługami w chmurze?**  
+Tak, sprawdź możliwości integracji przy użyciu interfejsów API w chmurze Aspose, aby uzyskać bardziej skalowalne rozwiązania.
 
 ## Zasoby
 - [Dokumentacja Aspose](https://reference.aspose.com/cells/net/)

@@ -152,16 +152,20 @@ Gotowy, aby to wypróbować? Implementacja funkcji FORMULA TEXT w Twoich projekt
 
 ## Sekcja FAQ
 
-1. **Jakie są najczęstsze zastosowania wyodrębniania tekstu formuły?**
-   - Audyt, dokumentowanie i debugowanie plików Excel.
-2. **Jak efektywnie obsługiwać duże pliki Excela za pomocą Aspose.Cells?**
-   - Aby zaoszczędzić pamięć, zamiast operacji na plikach używaj strumieni.
-3. **Czy mogę zintegrować Aspose.Cells z innymi językami programowania?**
-   - Tak, Aspose udostępnia biblioteki dla języków Java, C++ i innych.
-4. **Co mam zrobić, jeśli mój wzór nie oblicza się prawidłowo?**
-   - Upewnij się, że składnia jest poprawna, a odniesienia dokładne.
-5. **Gdzie mogę znaleźć pomoc, jeśli napotkam problemy?**
-   - Odwiedź forum Aspose lub zapoznaj się z oficjalną dokumentacją, aby uzyskać wskazówki.
+**Jakie są najczęstsze zastosowania wyodrębniania tekstu formuły?**  
+Audyt, dokumentowanie i debugowanie plików Excel.
+
+**Jak efektywnie obsługiwać duże pliki Excela za pomocą Aspose.Cells?**  
+Aby zaoszczędzić pamięć, zamiast operacji na plikach używaj strumieni.
+
+**Czy mogę zintegrować Aspose.Cells z innymi językami programowania?**  
+Tak, Aspose udostępnia biblioteki dla języków Java, C++ i innych.
+
+**Co mam zrobić, jeśli mój wzór nie oblicza się prawidłowo?**  
+Upewnij się, że składnia jest poprawna, a odniesienia dokładne.
+
+**Gdzie mogę znaleźć pomoc, jeśli napotkam problemy?**  
+Odwiedź forum Aspose lub zapoznaj się z oficjalną dokumentacją, aby uzyskać wskazówki.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/cells/net/)

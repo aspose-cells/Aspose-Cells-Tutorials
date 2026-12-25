@@ -185,20 +185,20 @@ Most már megtanultad, hogyan állítsd be az Aspose.Cells-t Java-ban, hogyan ny
 
 ## GYIK szekció
 
-1. **Hogyan szerezhetek licencet az Aspose.Cells-hez?**
-   - Ingyenes próbaverzióval kezdheted, vagy ideiglenes licencet igényelhetsz az Aspose weboldalán.
+**Hogyan szerezhetek licencet az Aspose.Cells-hez?**  
+Ingyenes próbaverzióval kezdheted, vagy ideiglenes licencet igényelhetsz az Aspose weboldalán.
 
-2. **Milyen rendszerkövetelmények szükségesek az Aspose.Cells használatához Java-ban?**
-   - Kompatibilis JDK verzióra és Maven vagy Gradle támogatású IDE-re van szükség.
+**Milyen rendszerkövetelmények szükségesek az Aspose.Cells használatához Java-ban?**  
+Kompatibilis JDK verzióra és Maven vagy Gradle támogatású IDE-re van szükség.
 
-3. **Használhatom az Aspose.Cells-t Excel fájlok PDF-be konvertálásához?**
-   - Igen, az Aspose.Cells támogatja az Excel fájlok PDF formátumban történő mentését, többek között.
+**Használhatom az Aspose.Cells-t Excel fájlok PDF-be konvertálásához?**  
+Igen, az Aspose.Cells támogatja az Excel fájlok PDF formátumban történő mentését, többek között.
 
-4. **Lehetséges-e diagramokat módosítani egy Excel fájlban az Aspose.Cells segítségével?**
-   - Természetesen hozzáférhetsz és módosíthatod a diagramadatokat a munkalapjaidon belül.
+**Lehetséges-e diagramokat módosítani egy Excel fájlban az Aspose.Cells segítségével?**  
+Természetesen hozzáférhetsz és módosíthatod a diagramadatokat a munkalapjaidon belül.
 
-5. **Hogyan kezelhetek nagyméretű Excel fájlokat hatékonyan az Aspose.Cells segítségével?**
-   - Használjon adatfolyam-alapú műveleteket, és kezelje az erőforrásokat körültekintően a jobb teljesítmény érdekében.
+**Hogyan kezelhetek nagyméretű Excel fájlokat hatékonyan az Aspose.Cells segítségével?**  
+Használjon adatfolyam-alapú műveleteket, és kezelje az erőforrásokat körültekintően a jobb teljesítmény érdekében.
 
 ## Erőforrás
 

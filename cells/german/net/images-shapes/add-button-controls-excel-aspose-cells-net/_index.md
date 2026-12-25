@@ -136,20 +136,21 @@ In dieser Anleitung haben Sie gelernt, wie Sie mit Aspose.Cells für .NET intera
 Bereit zum Ausprobieren? Implementieren Sie diese Techniken in Ihren Projekten und erleben Sie die Leistungsfähigkeit automatisierter Excel-Funktionen!
 
 ## FAQ-Bereich
-1. **Was ist Aspose.Cells für .NET?** 
-   Eine Bibliothek, die es Entwicklern ermöglicht, Excel-Dateien programmgesteuert zu erstellen, zu ändern und zu konvertieren.
 
-2. **Wie installiere ich Aspose.Cells für .NET?**
-   Verwenden Sie den NuGet-Paket-Manager oder die .NET-CLI, wie in diesem Tutorial gezeigt.
+**Was ist Aspose.Cells für .NET?**  
+Eine Bibliothek, die es Entwicklern ermöglicht, Excel-Dateien programmgesteuert zu erstellen, zu ändern und zu konvertieren.
 
-3. **Kann ich Schaltflächen in Excel ohne Programmierkenntnisse verwenden?**
-   Obwohl Aspose.Cells etwas Codierung erfordert, ermöglicht es eine leistungsstarke Automatisierung, die von jedem verwendet werden kann, der bereit ist, grundlegende C#-Konzepte zu erlernen.
+**Wie installiere ich Aspose.Cells für .NET?**  
+Verwenden Sie den NuGet-Paket-Manager oder die .NET-CLI, wie in diesem Tutorial gezeigt.
 
-4. **Welche Probleme treten häufig beim Hinzufügen von Schaltflächensteuerelementen auf?**
-   Stellen Sie sicher, dass der Pfad zum Speichern der Dateien korrekt ist und dass Schriftarten oder Ressourcen auf Ihrem System verfügbar sind.
+**Kann ich Schaltflächen in Excel ohne Programmierkenntnisse verwenden?**  
+Obwohl Aspose.Cells etwas Codierung erfordert, ermöglicht es eine leistungsstarke Automatisierung, die von jedem verwendet werden kann, der bereit ist, grundlegende C#-Konzepte zu erlernen.
 
-5. **Wo finde ich weitere Ressourcen zu Aspose.Cells?**
-   Besuchen Sie die [Aspose-Dokumentation](https://reference.aspose.com/cells/net/) für ausführliche Anleitungen und API-Referenzen.
+**Welche Probleme treten häufig beim Hinzufügen von Schaltflächensteuerelementen auf?**  
+Stellen Sie sicher, dass der Pfad zum Speichern der Dateien korrekt ist und dass Schriftarten oder Ressourcen auf Ihrem System verfügbar sind.
+
+**Wo finde ich weitere Ressourcen zu Aspose.Cells?**  
+Besuchen Sie die [Aspose-Dokumentation](https://reference.aspose.com/cells/net/) für ausführliche Anleitungen und API-Referenzen.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/cells/net/)

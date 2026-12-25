@@ -110,16 +110,21 @@ Aspose.Cells'in özel yükleme seçeneklerinden yararlanarak, büyük Excel veri
 Aspose.Cells'in daha gelişmiş özelliklerini keşfedin veya gelişmiş veri işleme yetenekleri için projelerinize entegre edin.
 
 ## SSS Bölümü
-1. **Nasıl? `LightCellsDataHandler` Performansı iyileştirmek mi?**
-   - Büyük veri kümelerinin işlenmesi sırasında bellek kullanımını azaltarak özel hücre ziyaret mantığına izin verir.
-2. **Aspose.Cells'i ticari bir projede kullanabilir miyim?**
-   - Evet, uygun lisansı satın aldıktan sonra.
-3. **LoadOptions kullanırken karşılaşılan yaygın sorunlar nelerdir?**
-   - Doğru yolların ve yapılandırmaların olduğundan emin olun; yanlış ayarlar verilerin doğru şekilde işlenmemesine yol açabilir.
-4. **Bellek tükenmeden büyük veri kümelerini nasıl yönetebilirim?**
-   - Kullanmak `LightCellsDataHandler` verimli hücre işleme ve kaynakların düzgün yönetimi için.
-5. **Aspose.Cells Java gerçek zamanlı uygulamalar için uygun mudur?**
-   - Evet, optimum ayarlarla yapılandırıldığında gerçek zamanlı senaryolarda verileri verimli bir şekilde işleyebilir.
+
+**Nasıl? `LightCellsDataHandler` Performansı iyileştirmek mi?**  
+Büyük veri kümelerinin işlenmesi sırasında bellek kullanımını azaltarak özel hücre ziyaret mantığına izin verir.
+
+**Aspose.Cells'i ticari bir projede kullanabilir miyim?**  
+Evet, uygun lisansı satın aldıktan sonra.
+
+**LoadOptions kullanırken karşılaşılan yaygın sorunlar nelerdir?**  
+Doğru yolların ve yapılandırmaların olduğundan emin olun; yanlış ayarlar verilerin doğru şekilde işlenmemesine yol açabilir.
+
+**Bellek tükenmeden büyük veri kümelerini nasıl yönetebilirim?**  
+Kullanmak `LightCellsDataHandler` verimli hücre işleme ve kaynakların düzgün yönetimi için.
+
+**Aspose.Cells Java gerçek zamanlı uygulamalar için uygun mudur?**  
+Evet, optimum ayarlarla yapılandırıldığında gerçek zamanlı senaryolarda verileri verimli bir şekilde işleyebilir.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/java/)

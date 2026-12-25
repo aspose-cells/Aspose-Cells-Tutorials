@@ -110,16 +110,20 @@ Bereit es auszuprobieren? Besuchen Sie die [Aspose-Dokumentation](https://refere
 
 ## FAQ-Bereich
 
-1. **Wie konvertiere ich nur bestimmte Blätter in ein Bild?**
-   - Verwenden `WorkbookRender` mit ausgewählten Arbeitsblättern, indem Sie sie vor dem Rendern indizieren.
-2. **Kann Aspose.Cells große Excel-Dateien effizient verarbeiten?**
-   - Ja, aber stellen Sie eine optimale Speicherverwaltung sicher und passen Sie möglicherweise die JVM-Einstellungen für eine bessere Leistung an.
-3. **In welche anderen Dateiformate außer TIFF kann ich exportieren?**
-   - Aspose.Cells unterstützt mehrere Bildtypen, darunter PNG, JPEG und BMP.
-4. **Wie behebe ich Rendering-Probleme mit Aspose.Cells?**
-   - Überprüfen Sie Ihre `ImageOrPrintOptions` Konfiguration und stellen Sie sicher, dass die Arbeitsmappe vor dem Rendern ordnungsgemäß geladen wird.
-5. **Ist es möglich, diesen Prozess für regelmäßige Berichtsanforderungen zu automatisieren?**
-   - Absolut! Planen Sie Skripte mit Aspose.Cells, um Berichte in festgelegten Intervallen zu exportieren.
+**Wie konvertiere ich nur bestimmte Blätter in ein Bild?**  
+Verwenden `WorkbookRender` mit ausgewählten Arbeitsblättern, indem Sie sie vor dem Rendern indizieren.
+
+**Kann Aspose.Cells große Excel-Dateien effizient verarbeiten?**  
+Ja, aber stellen Sie eine optimale Speicherverwaltung sicher und passen Sie möglicherweise die JVM-Einstellungen für eine bessere Leistung an.
+
+**In welche anderen Dateiformate außer TIFF kann ich exportieren?**  
+Aspose.Cells unterstützt mehrere Bildtypen, darunter PNG, JPEG und BMP.
+
+**Wie behebe ich Rendering-Probleme mit Aspose.Cells?**  
+Überprüfen Sie Ihre `ImageOrPrintOptions` Konfiguration und stellen Sie sicher, dass die Arbeitsmappe vor dem Rendern ordnungsgemäß geladen wird.
+
+**Ist es möglich, diesen Prozess für regelmäßige Berichtsanforderungen zu automatisieren?**  
+Absolut! Planen Sie Skripte mit Aspose.Cells, um Berichte in festgelegten Intervallen zu exportieren.
 
 ## Ressourcen
 - [Aspose-Dokumentation](https://reference.aspose.com/cells/java/)

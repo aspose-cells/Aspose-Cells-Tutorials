@@ -139,16 +139,21 @@ Bu eğitim, Java için Aspose.Cells ile çalışma kitaplarının nasıl oluştu
 - Formül hesaplamaları ve pivot tablolar gibi gelişmiş işlevler için Aspose.Cells belgelerini inceleyin.
 
 ## SSS Bölümü
-1. **Lisans olmadan Aspose.Cells'i kullanabilir miyim?**
-   - Evet, işlem yeteneklerinde kısıtlamalar olan deneme modunda kullanabilirsiniz.
-2. **Aspose.Cells ile büyük veri kümelerini nasıl işlerim?**
-   - Veri yapınızı optimize etmeyi ve verimli bellek yönetimi uygulamalarını kullanmayı düşünün.
-3. **Çalışma kitabında grafik oluşturmak mümkün müdür?**
-   - Kesinlikle! Aspose.Cells grafik oluşturmayı destekleyerek verilerinizi etkili bir şekilde görselleştirmenize olanak tanır.
-4. **Birden fazla sayfa aynı anda SVG olarak kaydedilebilir mi?**
-   - Her sayfanın SVG formatına kaydedilmeden önce ayrı ayrı aktif olarak ayarlanması gerekir.
-5. **Java için Aspose.Cells kullanırken karşılaşılan yaygın tuzaklar nelerdir?**
-   - Belleği yönetmeyi unutmak kaynak sızıntılarına yol açabilir; çalışma kitabı nesnelerini doğru şekilde elden çıkardığınızdan emin olun.
+
+**Lisans olmadan Aspose.Cells'i kullanabilir miyim?**  
+Evet, işlem yeteneklerinde kısıtlamalar olan deneme modunda kullanabilirsiniz.
+
+**Aspose.Cells ile büyük veri kümelerini nasıl işlerim?**  
+Veri yapınızı optimize etmeyi ve verimli bellek yönetimi uygulamalarını kullanmayı düşünün.
+
+**Çalışma kitabında grafik oluşturmak mümkün müdür?**  
+Kesinlikle! Aspose.Cells grafik oluşturmayı destekleyerek verilerinizi etkili bir şekilde görselleştirmenize olanak tanır.
+
+**Birden fazla sayfa aynı anda SVG olarak kaydedilebilir mi?**  
+Her sayfanın SVG formatına kaydedilmeden önce ayrı ayrı aktif olarak ayarlanması gerekir.
+
+**Java için Aspose.Cells kullanırken karşılaşılan yaygın tuzaklar nelerdir?**  
+Belleği yönetmeyi unutmak kaynak sızıntılarına yol açabilir; çalışma kitabı nesnelerini doğru şekilde elden çıkardığınızdan emin olun.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/cells/java/)

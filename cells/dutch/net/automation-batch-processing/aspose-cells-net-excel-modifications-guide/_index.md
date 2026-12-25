@@ -115,16 +115,21 @@ In deze handleiding hebben we onderzocht hoe Aspose.Cells voor .NET kan worden g
 Klaar om je Excel-taken te automatiseren? Duik vandaag nog in de wereld van Aspose.Cells voor .NET en verander je spreadsheetgebruik radicaal!
 
 ## FAQ-sectie
-1. **Wat is Aspose.Cells voor .NET?**
-   - Een krachtige bibliotheek waarmee ontwikkelaars programmatisch Excel-bestanden kunnen maken, bewerken en converteren.
-2. **Kan ik Aspose.Cells gebruiken zonder licentie?**
-   - Ja, maar met beperkingen. Overweeg een tijdelijke of volledige licentie aan te schaffen voor onbeperkt gebruik.
-3. **Is het mogelijk om meerdere kolommen tegelijk in te voegen?**
-   - Ja, u kunt het aantal kolommen en hun posities opgeven met behulp van `Cells.InsertColumn`.
-4. **Hoe kan ik grote Excel-bestanden efficiënt verwerken?**
-   - Optimaliseer het beheer van bronnen door objecten te verwijderen wanneer u klaar bent en door gegevens in beheersbare delen te verwerken.
-5. **Wat zijn de geavanceerde functies van Aspose.Cells voor .NET?**
-   - Naast de basisaanpassingen ondersteunt het onder andere het maken van grafieken, draaitabellen en voorwaardelijke opmaak.
+
+**Wat is Aspose.Cells voor .NET?**  
+Een krachtige bibliotheek waarmee ontwikkelaars programmatisch Excel-bestanden kunnen maken, bewerken en converteren.
+
+**Kan ik Aspose.Cells gebruiken zonder licentie?**  
+Ja, maar met beperkingen. Overweeg een tijdelijke of volledige licentie aan te schaffen voor onbeperkt gebruik.
+
+**Is het mogelijk om meerdere kolommen tegelijk in te voegen?**  
+Ja, u kunt het aantal kolommen en hun posities opgeven met behulp van `Cells.InsertColumn`.
+
+**Hoe kan ik grote Excel-bestanden efficiënt verwerken?**  
+Optimaliseer het beheer van bronnen door objecten te verwijderen wanneer u klaar bent en door gegevens in beheersbare delen te verwerken.
+
+**Wat zijn de geavanceerde functies van Aspose.Cells voor .NET?**  
+Naast de basisaanpassingen ondersteunt het onder andere het maken van grafieken, draaitabellen en voorwaardelijke opmaak.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/cells/net/)

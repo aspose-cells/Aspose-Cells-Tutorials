@@ -169,16 +169,21 @@ Most már megtanultad, hogyan validálhatod az Excel legördülő menüit az Asp
 **Cselekvésre ösztönzés:** Alkalmazd ezeket a megoldásokat a következő projektedben, és nézd meg, milyen hatékonyan kezelik az Excel fájlokat!
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells Java-hoz?**
-   - Egy hatékony könyvtár az Excel-fájlok programozott kezeléséhez, amely különféle funkciókat támogat, például Excel-dokumentumok létrehozását, szerkesztését és érvényesítését.
-2. **Hogyan telepíthetem az Aspose.Cells-t a projektemhez?**
-   - Használj Mavent vagy Gradle-t a fent látható módon, hogy az Aspose.Cells-t függőségként add hozzá a projekt konfigurációs fájlodhoz.
-3. **Használhatom az Aspose.Cells-t licenc vásárlása nélkül?**
-   - Igen, kipróbálhatod ingyenes próbaverzióval, de egyes funkciók korlátozottak lehetnek, amíg ideiglenes vagy megvásárolt licencet nem szerzel.
-4. **Melyek a legördülő menükből származó ellenőrzések használatának fő előnyei az Excel fájlokban?**
-   - A legördülő menük segítenek biztosítani a következetes és pontos adatbevitelt azáltal, hogy az előre meghatározott lehetőségekre korlátozzák a beviteli adatokat.
-5. **Hogyan oldhatom meg a legördülő menük érvényesítésével kapcsolatos problémákat?**
-   - Ellenőrizze a fájlelérési utakat, a munkalapneveket és a cellahivatkozásokat a helyesség szempontjából; a speciális hibaelhárítási tippekért lásd az Aspose.Cells dokumentációját.
+
+**Mi az Aspose.Cells Java-hoz?**  
+Egy hatékony könyvtár az Excel-fájlok programozott kezeléséhez, amely különféle funkciókat támogat, például Excel-dokumentumok létrehozását, szerkesztését és érvényesítését.
+
+**Hogyan telepíthetem az Aspose.Cells-t a projektemhez?**  
+Használj Mavent vagy Gradle-t a fent látható módon, hogy az Aspose.Cells-t függőségként add hozzá a projekt konfigurációs fájlodhoz.
+
+**Használhatom az Aspose.Cells-t licenc vásárlása nélkül?**  
+Igen, kipróbálhatod ingyenes próbaverzióval, de egyes funkciók korlátozottak lehetnek, amíg ideiglenes vagy megvásárolt licencet nem szerzel.
+
+**Melyek a legördülő menükből származó ellenőrzések használatának fő előnyei az Excel fájlokban?**  
+A legördülő menük segítenek biztosítani a következetes és pontos adatbevitelt azáltal, hogy az előre meghatározott lehetőségekre korlátozzák a beviteli adatokat.
+
+**Hogyan oldhatom meg a legördülő menük érvényesítésével kapcsolatos problémákat?**  
+Ellenőrizze a fájlelérési utakat, a munkalapneveket és a cellahivatkozásokat a helyesség szempontjából; a speciális hibaelhárítási tippekért lásd az Aspose.Cells dokumentációját.
 
 ## Erőforrás
 - [Aspose.Cells Java dokumentáció](https://reference.aspose.com/cells/java/)

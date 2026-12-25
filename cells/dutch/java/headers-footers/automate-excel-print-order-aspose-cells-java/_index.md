@@ -148,20 +148,20 @@ Je hebt geleerd hoe je de configuratie van afdrukopdrachten in Excel-werkmappen 
 
 ## FAQ-sectie
 
-1. **Wat is het primaire gebruik van Aspose.Cells voor Java?**
-   - Het wordt gebruikt voor het programmatisch maken, wijzigen en beheren van Excel-bestanden zonder dat Microsoft Office geïnstalleerd hoeft te worden.
+**Wat is het primaire gebruik van Aspose.Cells voor Java?**  
+Het wordt gebruikt voor het programmatisch maken, wijzigen en beheren van Excel-bestanden zonder dat Microsoft Office geïnstalleerd hoeft te worden.
 
-2. **Kan ik afdrukinstellingen voor meerdere werkbladen aanpassen?**
-   - Ja, je kunt itereren over `WorksheetCollection` om configuraties afzonderlijk of in bulk toe te passen.
+**Kan ik afdrukinstellingen voor meerdere werkbladen aanpassen?**  
+Ja, je kunt itereren over `WorksheetCollection` om configuraties afzonderlijk of in bulk toe te passen.
 
-3. **Hoe verwerkt Aspose.Cells grote datasets efficiënt?**
-   - Het ondersteunt geheugenefficiënte bewerkingen en batchverwerkingstechnieken om grote datasets te beheren zonder dat de prestaties verslechteren.
+**Hoe verwerkt Aspose.Cells grote datasets efficiënt?**  
+Het ondersteunt geheugenefficiënte bewerkingen en batchverwerkingstechnieken om grote datasets te beheren zonder dat de prestaties verslechteren.
 
-4. **Wat moet ik doen als mijn instellingen voor de afdrukvolgorde niet worden toegepast zoals verwacht?**
-   - Zorg ervoor dat u de juiste instellingen gebruikt `PrintOrderType` en sla de werkmap na wijzigingen op. Controleer of er overschrijvende configuraties in uw Excel-bestanden staan.
+**Wat moet ik doen als mijn instellingen voor de afdrukvolgorde niet worden toegepast zoals verwacht?**  
+Zorg ervoor dat u de juiste instellingen gebruikt `PrintOrderType` en sla de werkmap na wijzigingen op. Controleer of er overschrijvende configuraties in uw Excel-bestanden staan.
 
-5. **Is Aspose.Cells geschikt voor webapplicaties?**
-   - Absoluut, het is ontworpen om naadloos te werken met Java-omgevingen aan de serverzijde.
+**Is Aspose.Cells geschikt voor webapplicaties?**  
+Absoluut, het is ontworpen om naadloos te werken met Java-omgevingen aan de serverzijde.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/cells/java/)

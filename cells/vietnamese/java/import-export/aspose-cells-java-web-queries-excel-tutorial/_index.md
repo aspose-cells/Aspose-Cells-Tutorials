@@ -147,20 +147,20 @@ Sẵn sàng để tìm hiểu sâu hơn? Triển khai giải pháp này vào d�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Cells for Java được sử dụng để làm gì?**
-   - Đây là thư viện dùng để thao tác các tệp Excel theo chương trình, lý tưởng cho việc xử lý dữ liệu và tự động hóa.
+**Aspose.Cells for Java được sử dụng để làm gì?**  
+Đây là thư viện dùng để thao tác các tệp Excel theo chương trình, lý tưởng cho việc xử lý dữ liệu và tự động hóa.
 
-2. **Tôi phải xử lý nhiều kết nối bên ngoài như thế nào?**
-   - Lặp lại thông qua `getDataConnections()` mảng để quản lý từng kết nối riêng lẻ.
+**Tôi phải xử lý nhiều kết nối bên ngoài như thế nào?**  
+Lặp lại thông qua `getDataConnections()` mảng để quản lý từng kết nối riêng lẻ.
 
-3. **Tôi có thể truy cập các kết nối truy vấn không phải trên web không?**
-   - Vâng, hãy chuyển chúng thành các loại cụ thể của chúng, tương tự như `WebQueryConnection`.
+**Tôi có thể truy cập các kết nối truy vấn không phải trên web không?**  
+Vâng, hãy chuyển chúng thành các loại cụ thể của chúng, tương tự như `WebQueryConnection`.
 
-4. **Nếu sổ làm việc của tôi không có kết nối bên ngoài thì sao?**
-   - Mã này sẽ trả về một mảng trống; hãy đảm bảo tệp Excel của bạn được thiết lập đúng cách.
+**Nếu sổ làm việc của tôi không có kết nối bên ngoài thì sao?**  
+Mã này sẽ trả về một mảng trống; hãy đảm bảo tệp Excel của bạn được thiết lập đúng cách.
 
-5. **Làm thế nào để quản lý các bảng tính lớn một cách hiệu quả?**
-   - Tối ưu hóa môi trường Java và xử lý dữ liệu theo từng phần để cải thiện hiệu suất.
+**Làm thế nào để quản lý các bảng tính lớn một cách hiệu quả?**  
+Tối ưu hóa môi trường Java và xử lý dữ liệu theo từng phần để cải thiện hiệu suất.
 
 ## Tài nguyên
 

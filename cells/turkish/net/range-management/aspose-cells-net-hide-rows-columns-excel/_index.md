@@ -147,16 +147,20 @@ Bir sonraki adımı atmaya hazır mısınız? Bu çözümleri bugün projelerini
 
 ## SSS Bölümü
 
-1. **Aspose.Cells for .NET nedir?**
-   - Geliştiricilerin Excel elektronik tablolarını programlı bir şekilde oluşturmalarına, düzenlemelerine ve sunmalarına olanak tanıyan bir kütüphane.
-2. **Aspose.Cells'i diğer programlama dilleriyle birlikte kullanabilir miyim?**
-   - Evet, Java, C++, Python ve daha fazlasını destekler.
-3. **Aspose.Cells için lisans nasıl alabilirim?**
-   - Ziyaret edin [Aspose satın alma sayfası](https://purchase.aspose.com/buy) Tam lisans satın almak veya geçici lisans başvurusunda bulunmak.
-4. **Satırları/sütunları gizlerken karşılaşılan yaygın sorunlar nelerdir?**
-   - Çalışma zamanı hatalarını önlemek için doğru dizin kullanımını ve dosya yolu ayarlarını sağlayın.
-5. **Aspose.Cells büyük Excel dosyalarını verimli bir şekilde yönetebilir mi?**
-   - Evet, okuma/yazma akışının akışı gibi özelliklerle performans için optimize edilmiştir.
+**Aspose.Cells for .NET nedir?**  
+Geliştiricilerin Excel elektronik tablolarını programlı bir şekilde oluşturmalarına, düzenlemelerine ve sunmalarına olanak tanıyan bir kütüphane.
+
+**Aspose.Cells'i diğer programlama dilleriyle birlikte kullanabilir miyim?**  
+Evet, Java, C++, Python ve daha fazlasını destekler.
+
+**Aspose.Cells için lisans nasıl alabilirim?**  
+Ziyaret edin [Aspose satın alma sayfası](https://purchase.aspose.com/buy) Tam lisans satın almak veya geçici lisans başvurusunda bulunmak.
+
+**Satırları/sütunları gizlerken karşılaşılan yaygın sorunlar nelerdir?**  
+Çalışma zamanı hatalarını önlemek için doğru dizin kullanımını ve dosya yolu ayarlarını sağlayın.
+
+**Aspose.Cells büyük Excel dosyalarını verimli bir şekilde yönetebilir mi?**  
+Evet, okuma/yazma akışının akışı gibi özelliklerle performans için optimize edilmiştir.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/cells/net/)

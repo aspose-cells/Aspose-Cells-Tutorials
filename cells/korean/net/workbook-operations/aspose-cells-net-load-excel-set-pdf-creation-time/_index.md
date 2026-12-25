@@ -148,16 +148,21 @@ Aspose.Cells의 차트 옵션이나 고급 데이터 조작 기술을 자세히 
 **행동 촉구:** 오늘 귀하의 프로젝트에 이 솔루션을 구현하여 문서 처리에서 Aspose.Cells의 혁신적인 힘을 경험해 보세요.
 
 ## FAQ 섹션
-1. **Aspose.Cells .NET이란 무엇인가요?**
-   - .NET 애플리케이션 내에서 Excel 파일을 프로그래밍 방식으로 작업하기 위한 강력한 라이브러리입니다.
-2. **Aspose.Cells를 사용하여 PDF 생성 시간을 어떻게 설정합니까?**
-   - 사용 `PdfSaveOptions.CreatedTime` PDF로 저장하기 전에 타임스탬프를 지정합니다.
-3. **라이선스를 구매하지 않고도 Aspose.Cells를 사용할 수 있나요?**
-   - 네, 무료 체험판으로 시작하실 수 있지만 평가판에는 제약이 있습니다. 프로덕션 환경에서는 임시 또는 정식 라이선스를 구매하시는 것이 좋습니다.
-4. **Aspose.Cells를 사용하여 어떤 파일 형식을 PDF로 변환할 수 있나요?**
-   - Aspose.Cells는 Excel 파일 외에도 CSV 및 JSON을 PDF 형식으로 변환하는 기능을 지원합니다.
-5. **Aspose.Cells .NET에 대한 추가 문서는 어디에서 찾을 수 있나요?**
-   - 포괄적인 가이드와 API 참조는 다음에서 제공됩니다. [Aspose 문서](https://reference.aspose.com/cells/net/).
+
+**Aspose.Cells .NET이란 무엇인가요?**  
+.NET 애플리케이션 내에서 Excel 파일을 프로그래밍 방식으로 작업하기 위한 강력한 라이브러리입니다.
+
+**Aspose.Cells를 사용하여 PDF 생성 시간을 어떻게 설정합니까?**  
+사용 `PdfSaveOptions.CreatedTime` PDF로 저장하기 전에 타임스탬프를 지정합니다.
+
+**라이선스를 구매하지 않고도 Aspose.Cells를 사용할 수 있나요?**  
+네, 무료 체험판으로 시작하실 수 있지만 평가판에는 제약이 있습니다. 프로덕션 환경에서는 임시 또는 정식 라이선스를 구매하시는 것이 좋습니다.
+
+**Aspose.Cells를 사용하여 어떤 파일 형식을 PDF로 변환할 수 있나요?**  
+Aspose.Cells는 Excel 파일 외에도 CSV 및 JSON을 PDF 형식으로 변환하는 기능을 지원합니다.
+
+**Aspose.Cells .NET에 대한 추가 문서는 어디에서 찾을 수 있나요?**  
+포괄적인 가이드와 API 참조는 다음에서 제공됩니다. [Aspose 문서](https://reference.aspose.com/cells/net/).
 
 ## 자원
 - **선적 서류 비치:** 가이드를 탐색하세요 [Aspose Cells .NET 설명서](https://reference.aspose.com/cells/net/)

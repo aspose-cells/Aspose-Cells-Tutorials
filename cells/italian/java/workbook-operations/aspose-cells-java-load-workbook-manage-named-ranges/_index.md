@@ -132,20 +132,20 @@ Pronti a fare il passo successivo? Andate su [Documentazione di Aspose](https://
 
 ## Sezione FAQ
 
-1. **Che cos'è un intervallo denominato in Excel?**
-   - Un intervallo denominato consente di fare riferimento a celle o gruppi di celle tramite il nome anziché tramite riferimenti di cella, semplificando così le operazioni sui dati complesse.
+**Che cos'è un intervallo denominato in Excel?**  
+Un intervallo denominato consente di fare riferimento a celle o gruppi di celle tramite il nome anziché tramite riferimenti di cella, semplificando così le operazioni sui dati complesse.
 
-2. **Come posso gestire in modo efficiente cartelle di lavoro di grandi dimensioni con Aspose.Cells?**
-   - Ove applicabile, utilizzare pratiche di gestione della memoria ed elaborazione batch per migliorare le prestazioni.
+**Come posso gestire in modo efficiente cartelle di lavoro di grandi dimensioni con Aspose.Cells?**  
+Ove applicabile, utilizzare pratiche di gestione della memoria ed elaborazione batch per migliorare le prestazioni.
 
-3. **Posso utilizzare Aspose.Cells in un'applicazione web?**
-   - Sì, Aspose.Cells può essere integrato sia nelle applicazioni desktop che in quelle lato server, comprese le app web.
+**Posso utilizzare Aspose.Cells in un'applicazione web?**  
+Sì, Aspose.Cells può essere integrato sia nelle applicazioni desktop che in quelle lato server, comprese le app web.
 
-4. **Sono supportati diversi formati di file Excel?**
-   - Assolutamente sì! Aspose.Cells supporta vari formati come XLS, XLSX, CSV e altri.
+**Sono supportati diversi formati di file Excel?**  
+Assolutamente sì! Aspose.Cells supporta vari formati come XLS, XLSX, CSV e altri.
 
-5. **Come gestisco le eccezioni durante il caricamento dei file?**
-   - Implementare blocchi try-catch per gestire potenziali eccezioni IO o relative al formato durante le operazioni sulla cartella di lavoro.
+**Come gestisco le eccezioni durante il caricamento dei file?**  
+Implementare blocchi try-catch per gestire potenziali eccezioni IO o relative al formato durante le operazioni sulla cartella di lavoro.
 
 ## Risorse
 - [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/java/)

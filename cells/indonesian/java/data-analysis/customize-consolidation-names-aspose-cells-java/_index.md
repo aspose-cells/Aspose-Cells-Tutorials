@@ -156,20 +156,20 @@ Cobalah dan lihat bagaimana nama konsolidasi yang disesuaikan dapat meningkatkan
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells?**  
-   Aspose.Cells adalah pustaka hebat yang memungkinkan pengembang bekerja dengan file Excel secara terprogram tanpa perlu menginstal Microsoft Office.
+**Mi az Aspose.Cells?**  
+Aspose.Cells adalah pustaka hebat yang memungkinkan pengembang bekerja dengan file Excel secara terprogram tanpa perlu menginstal Microsoft Office.
 
-2. **Bisakah saya menyesuaikan nama fungsi lainnya?**  
-   Ya, Anda dapat memperpanjang `GlobalizationSettings` kelas lebih lanjut untuk menyesuaikan fungsi tambahan sesuai kebutuhan.
+**Bisakah saya menyesuaikan nama fungsi lainnya?**  
+Ya, Anda dapat memperpanjang `GlobalizationSettings` kelas lebih lanjut untuk menyesuaikan fungsi tambahan sesuai kebutuhan.
 
-3. **Bagaimana cara menangani kumpulan data besar secara efisien?**  
-   Pantau penggunaan memori dan sesuaikan pengaturan JVM untuk kinerja optimal saat memproses file Excel berukuran besar.
+**Bagaimana cara menangani kumpulan data besar secara efisien?**  
+Pantau penggunaan memori dan sesuaikan pengaturan JVM untuk kinerja optimal saat memproses file Excel berukuran besar.
 
-4. **Apakah ada batasan untuk menyesuaikan nama di Aspose.Cells?**  
-   Kustomisasi tergantung pada metode yang tersedia di dalam `GlobalizationSettings`Selalu periksa dokumentasi terbaru untuk mengetahui pembaruan.
+**Apakah ada batasan untuk menyesuaikan nama di Aspose.Cells?**  
+Kustomisasi tergantung pada metode yang tersedia di dalam `GlobalizationSettings`Selalu periksa dokumentasi terbaru untuk mengetahui pembaruan.
 
-5. **Bagaimana jika lisensi saya tidak berlaku segera?**  
-   Pastikan berkas lisensi Anda berada di lokasi yang benar dan dapat diakses oleh lingkungan runtime aplikasi Anda.
+**Bagaimana jika lisensi saya tidak berlaku segera?**  
+Pastikan berkas lisensi Anda berada di lokasi yang benar dan dapat diakses oleh lingkungan runtime aplikasi Anda.
 
 ## Erőforrás
 

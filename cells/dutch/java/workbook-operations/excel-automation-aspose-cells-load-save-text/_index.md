@@ -218,20 +218,20 @@ Door Aspose.Cells voor Java onder de knie te krijgen, hebt u toegang tot krachti
 
 ## FAQ-sectie
 
-1. **Hoe kan ik grote Excel-bestanden efficiënt verwerken?**
-   - Gebruik Java-geheugenbeheertechnieken en overweeg indien nodig taken in kleinere stukken te splitsen.
+**Hoe kan ik grote Excel-bestanden efficiënt verwerken?**  
+Gebruik Java-geheugenbeheertechnieken en overweeg indien nodig taken in kleinere stukken te splitsen.
 
-2. **Kan Aspose.Cells complexe formules verwerken tijdens de conversie naar PDF?**
-   - Ja, de formuleberekeningen blijven behouden in de resulterende PDF.
+**Kan Aspose.Cells complexe formules verwerken tijdens de conversie naar PDF?**  
+Ja, de formuleberekeningen blijven behouden in de resulterende PDF.
 
-3. **Wat zijn enkele veelvoorkomende problemen bij het vervangen van tekst in kop- en voetteksten?**
-   - Zorg ervoor dat de scheidingstekens in tags en vervangingen niet in conflict komen met de werkelijke inhoud.
+**Wat zijn enkele veelvoorkomende problemen bij het vervangen van tekst in kop- en voetteksten?**  
+Zorg ervoor dat de scheidingstekens in tags en vervangingen niet in conflict komen met de werkelijke inhoud.
 
-4. **Is er een manier om het maken van Excel-bestanden vanaf nul te automatiseren met behulp van Aspose.Cells?**
-   - Jazeker, u kunt programmatisch nieuwe werkmappen maken en deze vullen met gegevens.
+**Is er een manier om het maken van Excel-bestanden vanaf nul te automatiseren met behulp van Aspose.Cells?**  
+Jazeker, u kunt programmatisch nieuwe werkmappen maken en deze vullen met gegevens.
 
-5. **Hoe los ik fouten op tijdens de PDF-conversie?**
-   - Controleer of er verschillen zijn in bestandspaden of machtigingen en zorg dat alle afhankelijkheden correct zijn geconfigureerd.
+**Hoe los ik fouten op tijdens de PDF-conversie?**  
+Controleer of er verschillen zijn in bestandspaden of machtigingen en zorg dat alle afhankelijkheden correct zijn geconfigureerd.
 
 ## Bronnen
 

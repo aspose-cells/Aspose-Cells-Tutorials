@@ -126,16 +126,20 @@ Próbálja ki ezt a megoldást még ma, hogy átalakítsa adatprezentációit!
 
 ## GYIK szekció (H2)
 
-1. **Mi az Aspose.Cells .NET-hez?**
-   - Egy könyvtár Excel fájlok kezeléséhez Microsoft Office nélkül.
-2. **Használhatom az Aspose.Cells-t más programozási nyelvekkel?**
-   - Igen, támogatja többek között a Java, C++ és Python nyelveket.
-3. **Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**
-   - Optimalizált módszereket alkalmazzon a hatékony memóriakezeléshez.
-4. **Van-e támogatás a diagramok testreszabásához az adatcímkéken túl is?**
-   - Természetesen! Fedezd fel az Aspose.Cells-ben elérhető különféle diagramformázási lehetőségeket.
-5. **Hol találok további példákat az Aspose.Cells használatára?**
-   - Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/net/) és fedezzen fel mintaprojekteket a GitHub adattárukban.
+**Mi az Aspose.Cells .NET-hez?**  
+Egy könyvtár Excel fájlok kezeléséhez Microsoft Office nélkül.
+
+**Használhatom az Aspose.Cells-t más programozási nyelvekkel?**  
+Igen, támogatja többek között a Java, C++ és Python nyelveket.
+
+**Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**  
+Optimalizált módszereket alkalmazzon a hatékony memóriakezeléshez.
+
+**Van-e támogatás a diagramok testreszabásához az adatcímkéken túl is?**  
+Természetesen! Fedezd fel az Aspose.Cells-ben elérhető különféle diagramformázási lehetőségeket.
+
+**Hol találok további példákat az Aspose.Cells használatára?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/net/) és fedezzen fel mintaprojekteket a GitHub adattárukban.
 
 ## Erőforrás
 - **Dokumentáció**További információért látogasson el a következő oldalra: [Aspose.Cells .NET referencia](https://reference.aspose.com/cells/net/).

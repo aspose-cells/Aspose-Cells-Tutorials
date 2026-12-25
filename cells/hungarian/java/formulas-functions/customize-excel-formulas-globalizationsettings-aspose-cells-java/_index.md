@@ -122,16 +122,22 @@ public class WorkbookFormulaLocalization {
 Mostanra már alaposan ismernie kell az Excel-képletek testreszabásának módját a következő használatával: `GlobalizationSettings` Az Aspose.Cells Java-ban. Ez a funkció javítja a szoftverek alkalmazkodóképességét a különböző régiók között azáltal, hogy lehetővé teszi, hogy a képletek nevei illeszkedjenek a helyi nyelvekhez. Az Aspose.Cells képességeinek további felfedezéséhez érdemes áttanulmányozni a kiterjedt dokumentációját, és kipróbálni a fejlettebb funkciókat.
 **Következő lépések**Próbálja meg integrálni ezt a megoldást a meglévő projektjeibe, vagy fejlesszen ki egy kisebb alkalmazást, amely lokalizált képleteket használ a jobb felhasználói elköteleződés érdekében.
 ## GYIK szekció
-1. **Mi az `GlobalizationSettings` az Aspose.Cells-ben?**
-   - Lehetővé teszi a függvénynevek testreszabását a lokalizációs követelmények alapján, javítva a szoftverek régiók közötti alkalmazkodóképességét.
-2. **Hogyan tudom beállítani az Aspose.Cells-t Mavennel?**
-   - Adja hozzá a függőséget `<artifactId>aspose-cells</artifactId>` a tiédhez `pom.xml` fájl a függőségek alatt.
-3. **Ingyenesen használhatom az Aspose.Cells-t?**
-   - Igen, letölthet egy ingyenes próbaverziót az Aspose weboldaláról, és ideiglenes licencet kaphat értékelési célokra.
-4. **Milyen teljesítménynövelő tippeket adhatunk az Aspose.Cells használatához?**
-   - Optimalizálja a munkafüzetek betöltési idejét, hatékonyan kezelje a memóriát a Java ajánlott eljárásaival, és gyorsítótározza a képletek eredményeit a teljesítmény fokozása érdekében.
-5. **Hogyan segít a képletek testreszabása a valós alkalmazásokban?**
-   - Biztosítja, hogy a szoftver felhasználóbarát legyen a különböző helyszíneken azáltal, hogy a függvényneveket a helyi nyelvekhez igazítja, javítva a használhatóságot és az érthetőséget.
+
+**Mi az `GlobalizationSettings` az Aspose.Cells-ben?**  
+Lehetővé teszi a függvénynevek testreszabását a lokalizációs követelmények alapján, javítva a szoftverek régiók közötti alkalmazkodóképességét.
+
+**Hogyan tudom beállítani az Aspose.Cells-t Mavennel?**  
+Adja hozzá a függőséget `<artifactId>aspose-cells</artifactId>` a tiédhez `pom.xml` fájl a függőségek alatt.
+
+**Ingyenesen használhatom az Aspose.Cells-t?**  
+Igen, letölthet egy ingyenes próbaverziót az Aspose weboldaláról, és ideiglenes licencet kaphat értékelési célokra.
+
+**Milyen teljesítménynövelő tippeket adhatunk az Aspose.Cells használatához?**  
+Optimalizálja a munkafüzetek betöltési idejét, hatékonyan kezelje a memóriát a Java ajánlott eljárásaival, és gyorsítótározza a képletek eredményeit a teljesítmény fokozása érdekében.
+
+**Hogyan segít a képletek testreszabása a valós alkalmazásokban?**  
+Biztosítja, hogy a szoftver felhasználóbarát legyen a különböző helyszíneken azáltal, hogy a függvényneveket a helyi nyelvekhez igazítja, javítva a használhatóságot és az érthetőséget.
+
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/java/)
 - [Aspose.Cells letöltése Java-hoz](https://releases.aspose.com/cells/java/)

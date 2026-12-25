@@ -129,16 +129,21 @@ In dieser Anleitung haben Sie gelernt, wie Sie Frame-Skripte und Dokumenteigensc
 Entdecken Sie weitere Funktionen von Aspose.Cells, indem Sie die [offizielle Dokumentation](https://reference.aspose.com/cells/java/) oder mit verschiedenen Arbeitsmappenmanipulationen experimentieren.
 
 ## FAQ-Bereich
-1. **Was sind Frame-Skripte?**
-   - Frame-Skripte sind in HTML-Dateien eingebettete JavaScript-Codesegmente, die beim Laden in einen Browser verschiedene Funktionen ausführen können.
-2. **Kann ich Arbeitsmappen nach dem Deaktivieren des Skriptexports weiterhin bearbeiten?**
-   - Ja, die Arbeitsmappenmanipulation ist unabhängig von den Skriptexporteinstellungen.
-3. **Muss ich Aspose.Cells kaufen, um alle Funktionen nutzen zu können?**
-   - Während viele Funktionen im Testmodus verfügbar sind, ist für einige erweiterte Funktionen eine Lizenz erforderlich.
-4. **Ist Aspose.Cells für große Datensätze geeignet?**
-   - Absolut. Es verarbeitet große Arbeitsmappen effizient mit den richtigen Ressourcenverwaltungspraktiken.
-5. **Wo erhalte ich Unterstützung, wenn Probleme auftreten?**
-   - Besuchen Sie die [Aspose-Forum](https://forum.aspose.com/c/cells/9) für gemeinschaftliche und professionelle Unterstützung.
+
+**Was sind Frame-Skripte?**  
+Frame-Skripte sind in HTML-Dateien eingebettete JavaScript-Codesegmente, die beim Laden in einen Browser verschiedene Funktionen ausführen können.
+
+**Kann ich Arbeitsmappen nach dem Deaktivieren des Skriptexports weiterhin bearbeiten?**  
+Ja, die Arbeitsmappenmanipulation ist unabhängig von den Skriptexporteinstellungen.
+
+**Muss ich Aspose.Cells kaufen, um alle Funktionen nutzen zu können?**  
+Während viele Funktionen im Testmodus verfügbar sind, ist für einige erweiterte Funktionen eine Lizenz erforderlich.
+
+**Ist Aspose.Cells für große Datensätze geeignet?**  
+Absolut. Es verarbeitet große Arbeitsmappen effizient mit den richtigen Ressourcenverwaltungspraktiken.
+
+**Wo erhalte ich Unterstützung, wenn Probleme auftreten?**  
+Besuchen Sie die [Aspose-Forum](https://forum.aspose.com/c/cells/9) für gemeinschaftliche und professionelle Unterstützung.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose.Cells Java-Referenz](https://reference.aspose.com/cells/java/)

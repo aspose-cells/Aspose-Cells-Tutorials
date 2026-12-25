@@ -134,16 +134,21 @@ public static class ConvertWorkbookToPdfWithWarnings
 准备好了吗？试试在你的下一个项目中实施这个解决方案！
 
 ## 常见问题解答部分
-1. **什么是字体替换警告？**
-   - 当指定字体不可用时出现通知，并使用替代字体代替。
-2. **为什么要使用 Aspose.Cells for .NET？**
-   - 它提供了强大的工具来操作 Excel 文件并将其高精度地转换为其他格式。
-3. **我可以处理字体替换以外的警告吗？**
-   - 是的，Aspose.Cells 支持各种警告类型；您可以扩展回调方法来根据需要解决这些问题。
-4. **如何获得完全访问权限的临时许可证？**
-   - 申请临时驾照 [Aspose的网站](https://purchase。aspose.com/temporary-license/).
-5. **Aspose.Cells 是否与所有 .NET 版本兼容？**
-   - 是的，它支持各种 .NET 环境；请查看文档了解具体的兼容性详细信息。
+
+**什么是字体替换警告？**  
+当指定字体不可用时出现通知，并使用替代字体代替。
+
+**为什么要使用 Aspose.Cells for .NET？**  
+它提供了强大的工具来操作 Excel 文件并将其高精度地转换为其他格式。
+
+**我可以处理字体替换以外的警告吗？**  
+是的，Aspose.Cells 支持各种警告类型；您可以扩展回调方法来根据需要解决这些问题。
+
+**如何获得完全访问权限的临时许可证？**  
+申请临时驾照 [Aspose的网站](https://purchase。aspose.com/temporary-license/).
+
+**Aspose.Cells 是否与所有 .NET 版本兼容？**  
+是的，它支持各种 .NET 环境；请查看文档了解具体的兼容性详细信息。
 
 ## 资源
 - **文档：** [Aspose.Cells for .NET参考](https://reference.aspose.com/cells/net/)

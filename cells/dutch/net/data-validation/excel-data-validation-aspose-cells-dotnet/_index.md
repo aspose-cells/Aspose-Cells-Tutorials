@@ -227,8 +227,8 @@ Wij moedigen u aan om deze technieken in uw projecten uit te proberen!
 
 ## FAQ-sectie (H2)
 
-1. **Hoe configureer ik een aangepast validatiebericht?**
-   Gebruik `validation.ErrorMessage` eigenschap om een gebruiksvriendelijk foutbericht in te stellen.
+**Hoe configureer ik een aangepast validatiebericht?**  
+Gebruik `validation.ErrorMessage` eigenschap om een gebruiksvriendelijk foutbericht in te stellen.
 
-2. **Kunnen validaties dynamisch worden toegepast op basis van gegevenswijzigingen?**
-   Ja, gebruik gebeurtenis-handlers voor dynamische verwerking van gegevenswijzigingen.
+**Kunnen validaties dynamisch worden toegepast op basis van gegevenswijzigingen?**  
+Ja, gebruik gebeurtenis-handlers voor dynamische verwerking van gegevenswijzigingen.

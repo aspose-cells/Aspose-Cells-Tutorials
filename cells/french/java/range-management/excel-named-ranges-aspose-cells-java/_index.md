@@ -160,20 +160,20 @@ Vous maîtrisez désormais la création et l'utilisation de plages nommées avec
 
 ## Section FAQ
 
-1. **Comment mettre à jour une plage nommée ?**
-   - Accéder au `Name` objet utilisant `getNames().get(index)` et modifier son `RefersTo` propriété.
-   
-2. **Les plages nommées peuvent-elles s'étendre sur plusieurs cellules ?**
-   - Oui, vous pouvez définir `RefersTo` à une plage de cellules comme `"=Sheet1!$A$3:$B$10"`.
+**Comment mettre à jour une plage nommée ?**  
+Accéder au `Name` objet utilisant `getNames().get(index)` et modifier son `RefersTo` propriété.
 
-3. **Que faire si ma formule ne se met pas à jour automatiquement ?**
-   - Assurez-vous d'appeler `book.calculateFormula()` après avoir défini des valeurs ou des formules.
+**Les plages nommées peuvent-elles s'étendre sur plusieurs cellules ?**  
+Oui, vous pouvez définir `RefersTo` à une plage de cellules comme `"=Sheet1!$A$3:$B$10"`.
 
-4. **Comment supprimer une plage nommée ?**
-   - Utiliser `worksheets.getNames().remove(index)` où `index` est la position de la plage nommée dans la collection.
+**Que faire si ma formule ne se met pas à jour automatiquement ?**  
+Assurez-vous d'appeler `book.calculateFormula()` après avoir défini des valeurs ou des formules.
 
-5. **Existe-t-il une limite au nombre de plages nommées ?**
-   - Bien que techniquement limitées, les contraintes pratiques dépendent de la complexité et de la taille de votre classeur.
+**Comment supprimer une plage nommée ?**  
+Utiliser `worksheets.getNames().remove(index)` où `index` est la position de la plage nommée dans la collection.
+
+**Existe-t-il une limite au nombre de plages nommées ?**  
+Bien que techniquement limitées, les contraintes pratiques dépendent de la complexité et de la taille de votre classeur.
 
 ## Ressources
 

@@ -133,20 +133,20 @@ Bereit, es auszuprobieren? Implementieren Sie diese Lösung und sehen Sie, wie s
 
 ## FAQ-Bereich
 
-1. **Was ist LoadDataFilterOptions?**
-   - Es handelt sich um eine Aufzählung, mit der Sie angeben können, welche Teile der Arbeitsmappe geladen werden sollen, beispielsweise Arbeitsblätter oder Diagramme.
-   
-2. **Kann ich mit Aspose.Cells Arbeitsmappen aus einer Datenbank laden?**
-   - Ja, nachdem Sie die Daten in den Speicher abgerufen haben, können Sie Aspose.Cells verwenden, um sie auf ähnliche Weise zu verarbeiten.
+**Was ist LoadDataFilterOptions?**  
+Es handelt sich um eine Aufzählung, mit der Sie angeben können, welche Teile der Arbeitsmappe geladen werden sollen, beispielsweise Arbeitsblätter oder Diagramme.
 
-3. **Wie verarbeite ich große Excel-Dateien effizient mit Aspose.Cells?**
-   - Nutzen `LoadFilter` Optionen zum Ausschließen unnötiger Elemente und erwägen Sie, große Dateien nach Möglichkeit in kleinere aufzuteilen.
+**Kann ich mit Aspose.Cells Arbeitsmappen aus einer Datenbank laden?**  
+Ja, nachdem Sie die Daten in den Speicher abgerufen haben, können Sie Aspose.Cells verwenden, um sie auf ähnliche Weise zu verarbeiten.
 
-4. **In welchen Formaten kann ich eine Arbeitsmappe mit Aspose.Cells speichern?**
-   - Neben PDF können Sie Arbeitsmappen in verschiedenen Formaten speichern, darunter Excel, CSV, HTML und mehr.
+**Wie verarbeite ich große Excel-Dateien effizient mit Aspose.Cells?**  
+Nutzen `LoadFilter` Optionen zum Ausschließen unnötiger Elemente und erwägen Sie, große Dateien nach Möglichkeit in kleinere aufzuteilen.
 
-5. **Gibt es Unterstützung für die Diagrammbearbeitung mit Aspose.Cells?**
-   - Während sich dieses Tutorial auf das Ausschließen von Diagrammen konzentriert, bietet Aspose.Cells umfangreiche Funktionen zum Bearbeiten von Diagrammdaten bei Bedarf.
+**In welchen Formaten kann ich eine Arbeitsmappe mit Aspose.Cells speichern?**  
+Neben PDF können Sie Arbeitsmappen in verschiedenen Formaten speichern, darunter Excel, CSV, HTML und mehr.
+
+**Gibt es Unterstützung für die Diagrammbearbeitung mit Aspose.Cells?**  
+Während sich dieses Tutorial auf das Ausschließen von Diagrammen konzentriert, bietet Aspose.Cells umfangreiche Funktionen zum Bearbeiten von Diagrammdaten bei Bedarf.
 
 ## Ressourcen
 

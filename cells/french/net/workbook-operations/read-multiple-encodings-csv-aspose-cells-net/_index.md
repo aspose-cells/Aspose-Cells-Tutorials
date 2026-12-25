@@ -175,20 +175,20 @@ Pour aller plus loin, envisagez d’explorer d’autres fonctionnalités d’Asp
 
 ## Section FAQ
 
-1. **Que faire si mon fichier CSV présente toujours des problèmes d’encodage ?**
-   - Assurez-vous que tous les encodages de caractères sont correctement identifiés et pris en charge par les paramètres TxtLoadOptions.
-   
-2. **Puis-je traiter efficacement des fichiers CSV volumineux avec Aspose.Cells ?**
-   - Oui, l’utilisation de stratégies telles que le traitement par blocs ou l’optimisation de l’utilisation de la mémoire peut aider à gérer efficacement des ensembles de données plus volumineux.
+**Que faire si mon fichier CSV présente toujours des problèmes d’encodage ?**  
+Assurez-vous que tous les encodages de caractères sont correctement identifiés et pris en charge par les paramètres TxtLoadOptions.
 
-3. **Est-il possible de gérer d’autres formats de fichiers en plus du CSV ?**
-   - Absolument ! Aspose.Cells prend en charge différents types de fichiers, dont les classeurs Excel, et vous permet de convertir facilement entre eux.
+**Puis-je traiter efficacement des fichiers CSV volumineux avec Aspose.Cells ?**  
+Oui, l’utilisation de stratégies telles que le traitement par blocs ou l’optimisation de l’utilisation de la mémoire peut aider à gérer efficacement des ensembles de données plus volumineux.
 
-4. **Comment intégrer cette solution aux pipelines de données existants ?**
-   - Aspose.Cells peut faire partie de votre processus ETL ; assurez-vous que la logique de votre application prend en charge les capacités de la bibliothèque pour une intégration transparente.
+**Est-il possible de gérer d’autres formats de fichiers en plus du CSV ?**  
+Absolument ! Aspose.Cells prend en charge différents types de fichiers, dont les classeurs Excel, et vous permet de convertir facilement entre eux.
 
-5. **Quels sont les pièges courants lors de l’utilisation d’Aspose.Cells pour .NET ?**
-   - Les problèmes courants incluent une gestion incorrecte des chemins et la négligence de définir des options d'encodage appropriées, ce qui peut entraîner une corruption des données ou des erreurs.
+**Comment intégrer cette solution aux pipelines de données existants ?**  
+Aspose.Cells peut faire partie de votre processus ETL ; assurez-vous que la logique de votre application prend en charge les capacités de la bibliothèque pour une intégration transparente.
+
+**Quels sont les pièges courants lors de l’utilisation d’Aspose.Cells pour .NET ?**  
+Les problèmes courants incluent une gestion incorrecte des chemins et la négligence de définir des options d'encodage appropriées, ce qui peut entraîner une corruption des données ou des erreurs.
 
 ## Ressources
 

@@ -180,16 +180,21 @@ Aspose.Cells 提供超越基本工作簿操作的多种功能：
 为了进一步提高您的技能，请考虑探索 Aspose.Cells 库的其他功能，例如公式计算或图表创建。
 
 ## 常见问题解答部分
-1. **什么是 Aspose.Cells？**
-   - 用于高级电子表格操作的强大 Java 库，旨在以编程方式处理 Excel 文件。
-2. **如何在 Aspose.Cells 中处理大型数据集？**
-   - 使用库提供的工作表缓存和内存优化技术来实现最佳性能。
-3. **我可以使用 Aspose.Cells for Java 修改现有的 Excel 文件吗？**
-   - 是的，打开并编辑现有的工作簿，使其能够灵活地完成创建和修改任务。
-4. **如果我在 Aspose.Cells 中遇到评估限制怎么办？**
-   - 申请临时许可证，以便在测试阶段不受限制地探索全部功能。
-5. **在哪里可以找到有关 Aspose.Cells for Java 的更多文档？**
-   - 访问 [Aspose.Cells文档](https://reference.aspose.com/cells/java/) 以获得全面的指南和示例。
+
+**什么是 Aspose.Cells？**  
+用于高级电子表格操作的强大 Java 库，旨在以编程方式处理 Excel 文件。
+
+**如何在 Aspose.Cells 中处理大型数据集？**  
+使用库提供的工作表缓存和内存优化技术来实现最佳性能。
+
+**我可以使用 Aspose.Cells for Java 修改现有的 Excel 文件吗？**  
+是的，打开并编辑现有的工作簿，使其能够灵活地完成创建和修改任务。
+
+**如果我在 Aspose.Cells 中遇到评估限制怎么办？**  
+申请临时许可证，以便在测试阶段不受限制地探索全部功能。
+
+**在哪里可以找到有关 Aspose.Cells for Java 的更多文档？**  
+访问 [Aspose.Cells文档](https://reference.aspose.com/cells/java/) 以获得全面的指南和示例。
 
 ## 资源
 - **文档：** 详细指南请见 [Aspose.Cells文档](https://reference。aspose.com/cells/java/).

@@ -191,17 +191,17 @@ Sie haben erfolgreich gelernt, wie Sie PivotTables mit Aspose.Cells für .NET er
 
 ## FAQ-Bereich (H2)
 
-1. **Wie verarbeite ich große Datensätze mit Aspose.Cells?**
-   - Erwägen Sie bei großen Datensätzen die Verarbeitung in kleineren Blöcken, um die Leistung zu optimieren.
+**Wie verarbeite ich große Datensätze mit Aspose.Cells?**  
+Erwägen Sie bei großen Datensätzen die Verarbeitung in kleineren Blöcken, um die Leistung zu optimieren.
 
-2. **Kann ich Aspose.Cells für .NET auf verschiedenen Plattformen verwenden?**
-   - Ja, es unterstützt .NET Framework- und .NET Core-Anwendungen auf verschiedenen Betriebssystemen.
+**Kann ich Aspose.Cells für .NET auf verschiedenen Plattformen verwenden?**  
+Ja, es unterstützt .NET Framework- und .NET Core-Anwendungen auf verschiedenen Betriebssystemen.
 
-3. **Welche Lizenzierungsoptionen gibt es für Aspose.Cells?**
-   - Sie können zwischen einer kostenlosen Testversion wählen, eine temporäre Lizenz zur Evaluierung anfordern oder ein Abonnement für die langfristige Nutzung erwerben.
+**Welche Lizenzierungsoptionen gibt es für Aspose.Cells?**  
+Sie können zwischen einer kostenlosen Testversion wählen, eine temporäre Lizenz zur Evaluierung anfordern oder ein Abonnement für die langfristige Nutzung erwerben.
 
-4. **Wo finde ich zusätzliche Ressourcen und Unterstützung?**
-   - Erkunden [Offizielle Dokumentation von Aspose](https://docs.aspose.com/cells/net/) und treten Sie dem Community-Forum bei, um weitere Unterstützung zu erhalten.
+**Wo finde ich zusätzliche Ressourcen und Unterstützung?**  
+Erkunden [Offizielle Dokumentation von Aspose](https://docs.aspose.com/cells/net/) und treten Sie dem Community-Forum bei, um weitere Unterstützung zu erhalten.
 
 ## Keyword-Empfehlungen
 - „Erstellen Sie PivotTables mit Aspose.Cells“

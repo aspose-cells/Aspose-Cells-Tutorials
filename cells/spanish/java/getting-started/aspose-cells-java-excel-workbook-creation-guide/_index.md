@@ -129,16 +129,21 @@ Siguiendo esta guía, ha aprendido a crear y administrar libros de Excel con Asp
 **Próximos pasos:** Experimente con diferentes características de Aspose.Cells para mejorar aún más sus aplicaciones.
 
 ## Sección de preguntas frecuentes (H2)
-1. **¿Cómo puedo solucionar errores al guardar un libro de trabajo?**
-   - Asegúrese de que el directorio de salida exista y tenga permisos de escritura.
-2. **¿Puedo utilizar rangos con nombre en varias hojas?**
-   - Sí, defina el rango usando los nombres de las hojas en el `setRefersTo` método.
-3. **¿Cuál es la mejor manera de manejar archivos grandes de Excel con Aspose.Cells?**
-   - Utilice API de transmisión o procese datos en fragmentos para minimizar el uso de memoria.
-4. **¿Existe un límite en la cantidad de rangos con nombre que puedo crear?**
-   - Si bien no existe un límite estricto, es aconsejable administrarlos de manera eficiente por razones de rendimiento.
-5. **¿Cómo actualizo un libro de trabajo existente con Aspose.Cells?**
-   - Cargue el libro de trabajo en un `Workbook` objeto y aplicar los cambios antes de guardar.
+
+**¿Cómo puedo solucionar errores al guardar un libro de trabajo?**  
+Asegúrese de que el directorio de salida exista y tenga permisos de escritura.
+
+**¿Puedo utilizar rangos con nombre en varias hojas?**  
+Sí, defina el rango usando los nombres de las hojas en el `setRefersTo` método.
+
+**¿Cuál es la mejor manera de manejar archivos grandes de Excel con Aspose.Cells?**  
+Utilice API de transmisión o procese datos en fragmentos para minimizar el uso de memoria.
+
+**¿Existe un límite en la cantidad de rangos con nombre que puedo crear?**  
+Si bien no existe un límite estricto, es aconsejable administrarlos de manera eficiente por razones de rendimiento.
+
+**¿Cómo actualizo un libro de trabajo existente con Aspose.Cells?**  
+Cargue el libro de trabajo en un `Workbook` objeto y aplicar los cambios antes de guardar.
 
 ## Recursos
 - [Documentación de Aspose.Cells](https://reference.aspose.com/cells/java/)

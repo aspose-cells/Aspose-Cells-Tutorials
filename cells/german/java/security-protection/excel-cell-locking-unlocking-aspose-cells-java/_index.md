@@ -170,16 +170,21 @@ Sie beherrschen nun das Erstellen, Entsperren und Sperren von Zellen in Excel-Ar
 Entdecken Sie weitere Funktionen der Aspose.Cells-Bibliothek, um Ihre Datenverarbeitungsfunktionen in Java zu verbessern.
 
 ## FAQ-Bereich
-1. **Was ist Aspose.Cells für Java?**
-   - Eine leistungsstarke Bibliothek zum programmgesteuerten Erstellen und Bearbeiten von Excel-Dateien mit Java.
-2. **Wie entsperre ich alle Zellen in einem Blatt?**
-   - Iterieren Sie durch Spalten oder Zeilen und wenden Sie `style.setLocked(false)` zu jedem.
-3. **Kann ich bestimmte Zellbereiche statt einzelner Zellen sperren?**
-   - Ja, indem Sie auf den Bereich zugreifen und Stile ähnlich wie beim Sperren einzelner Zellen festlegen.
-4. **Wo finde ich Dokumentation zur Java-Bibliothek Aspose.Cells?**
-   - Besuchen [Aspose Cells Dokumentation](https://reference.aspose.com/cells/java/).
-5. **Wie verarbeite ich große Excel-Dateien effizient mit Aspose.Cells?**
-   - Verwenden Sie Speicherverwaltungstechniken wie das Entsorgen von Arbeitsmappenobjekten, wenn diese nicht mehr benötigt werden.
+
+**Was ist Aspose.Cells für Java?**  
+Eine leistungsstarke Bibliothek zum programmgesteuerten Erstellen und Bearbeiten von Excel-Dateien mit Java.
+
+**Wie entsperre ich alle Zellen in einem Blatt?**  
+Iterieren Sie durch Spalten oder Zeilen und wenden Sie `style.setLocked(false)` zu jedem.
+
+**Kann ich bestimmte Zellbereiche statt einzelner Zellen sperren?**  
+Ja, indem Sie auf den Bereich zugreifen und Stile ähnlich wie beim Sperren einzelner Zellen festlegen.
+
+**Wo finde ich Dokumentation zur Java-Bibliothek Aspose.Cells?**  
+Besuchen [Aspose Cells Dokumentation](https://reference.aspose.com/cells/java/).
+
+**Wie verarbeite ich große Excel-Dateien effizient mit Aspose.Cells?**  
+Verwenden Sie Speicherverwaltungstechniken wie das Entsorgen von Arbeitsmappenobjekten, wenn diese nicht mehr benötigt werden.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose Cells Java-Referenz](https://reference.aspose.com/cells/java/)

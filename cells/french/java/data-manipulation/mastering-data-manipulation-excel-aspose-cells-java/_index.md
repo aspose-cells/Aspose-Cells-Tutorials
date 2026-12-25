@@ -182,20 +182,20 @@ Pour approfondir vos connaissances, explorez des fonctionnalités plus avancées
 
 ## Section FAQ
 
-1. **Comment gérer les erreurs lors de l’enregistrement d’un fichier Excel ?**
-   - Assurez-vous que vous disposez des autorisations d’écriture sur le répertoire cible et que le fichier n’est pas ouvert dans une autre application.
+**Comment gérer les erreurs lors de l’enregistrement d’un fichier Excel ?**  
+Assurez-vous que vous disposez des autorisations d’écriture sur le répertoire cible et que le fichier n’est pas ouvert dans une autre application.
 
-2. **Aspose.Cells peut-il fonctionner avec les anciennes versions de fichiers Excel (.xls) ?**
-   - Oui, il prend en charge une large gamme de formats, y compris .xls, mais envisagez d'utiliser .xlsx pour des fonctionnalités améliorées.
+**Aspose.Cells peut-il fonctionner avec les anciennes versions de fichiers Excel (.xls) ?**  
+Oui, il prend en charge une large gamme de formats, y compris .xls, mais envisagez d'utiliser .xlsx pour des fonctionnalités améliorées.
 
-3. **Y a-t-il une limite au nombre de feuilles de calcul que je peux ajouter ?**
-   - La limite pratique est déterminée par la mémoire de votre système et les capacités de gestion d'Aspose.Cells.
+**Y a-t-il une limite au nombre de feuilles de calcul que je peux ajouter ?**  
+La limite pratique est déterminée par la mémoire de votre système et les capacités de gestion d'Aspose.Cells.
 
-4. **Que faire si le formatage de ma date ne s'affiche pas correctement ?**
-   - Vérifiez les paramètres de style ; des codes de format incorrects peuvent entraîner des résultats inattendus.
+**Que faire si le formatage de ma date ne s'affiche pas correctement ?**  
+Vérifiez les paramètres de style ; des codes de format incorrects peuvent entraîner des résultats inattendus.
 
-5. **Où puis-je trouver plus d’exemples d’utilisation d’Aspose.Cells pour Java ?**
-   - Le [Dépôt GitHub Aspose.Cells](https://github.com/aspose-cells) est une excellente ressource pour des exemples de code et des idées de projets.
+**Où puis-je trouver plus d’exemples d’utilisation d’Aspose.Cells pour Java ?**  
+Le [Dépôt GitHub Aspose.Cells](https://github.com/aspose-cells) est une excellente ressource pour des exemples de code et des idées de projets.
 
 ## Ressources
 

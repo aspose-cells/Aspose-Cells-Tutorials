@@ -191,20 +191,20 @@ Prêt à développer vos compétences ? Essayez d'appliquer ces techniques dans
 
 ## Section FAQ
 
-1. **Puis-je rendre plusieurs feuilles dans une seule image ?**
-   - Oui, vous pouvez configurer le `SheetRender` objet permettant de combiner plusieurs feuilles si besoin.
+**Puis-je rendre plusieurs feuilles dans une seule image ?**  
+Oui, vous pouvez configurer le `SheetRender` objet permettant de combiner plusieurs feuilles si besoin.
 
-2. **Comment gérer des fichiers Excel volumineux ?**
-   - Utilisez des pratiques efficaces de gestion de la mémoire et envisagez de diviser les fichiers volumineux en sections plus petites pour le traitement.
+**Comment gérer des fichiers Excel volumineux ?**  
+Utilisez des pratiques efficaces de gestion de la mémoire et envisagez de diviser les fichiers volumineux en sections plus petites pour le traitement.
 
-3. **Aspose.Cells est-il gratuit à utiliser ?**
-   - Une version d'essai est disponible, mais une licence est requise pour bénéficier de toutes les fonctionnalités sans limitations.
+**Aspose.Cells est-il gratuit à utiliser ?**  
+Une version d'essai est disponible, mais une licence est requise pour bénéficier de toutes les fonctionnalités sans limitations.
 
-4. **Quels sont les formats d’image pris en charge ?**
-   - Aspose.Cells prend en charge divers formats tels que PNG, JPEG et BMP.
+**Quels sont les formats d’image pris en charge ?**  
+Aspose.Cells prend en charge divers formats tels que PNG, JPEG et BMP.
 
-5. **Comment résoudre les erreurs de rendu ?**
-   - Vérifiez vos options de configuration et assurez-vous que le chemin d'accès au fichier Excel est correct. Consultez les forums d'assistance Aspose si les problèmes persistent.
+**Comment résoudre les erreurs de rendu ?**  
+Vérifiez vos options de configuration et assurez-vous que le chemin d'accès au fichier Excel est correct. Consultez les forums d'assistance Aspose si les problèmes persistent.
 
 ## Ressources
 - Documentation: [Référence Java Aspose.Cells](https://reference.aspose.com/cells/java/)

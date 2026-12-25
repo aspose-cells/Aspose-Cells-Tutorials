@@ -112,20 +112,21 @@ Aspose.Cells for .NET kullanarak TSV dosyalarını nasıl açacağınızı ve y�
 Veri yönetimi becerilerinizi yükseltmeye hazır mısınız? Bu çözümü bugün uygulamaya çalışın!
 
 ## SSS Bölümü
-1. **Aspose.Cells ile büyük TSV dosyalarını işlemenin en iyi yolu nedir?**
-   - Belleği verimli bir şekilde yönetmek için akış tabanlı yükleme ve boşaltmayı kullanın.
 
-2. **Aspose.Cells kullanarak bir TSV dosyasını başka bir formata dönüştürebilir miyim?**
-   - Evet, yükledikten sonra XLSX veya CSV gibi çeşitli formatlarda kaydedebilirsiniz.
+**Aspose.Cells ile büyük TSV dosyalarını işlemenin en iyi yolu nedir?**  
+Belleği verimli bir şekilde yönetmek için akış tabanlı yükleme ve boşaltmayı kullanın.
 
-3. **Aspose.Cells'in tüm özellikleri için lisansa ihtiyacım var mı?**
-   - Geçici lisans deneme süresi boyunca tüm işlevleri kapsar; devam eden kullanım için satın alma gereklidir.
+**Aspose.Cells kullanarak bir TSV dosyasını başka bir formata dönüştürebilir miyim?**  
+Evet, yükledikten sonra XLSX veya CSV gibi çeşitli formatlarda kaydedebilirsiniz.
 
-4. **Sorunla karşılaşırsam destek alabileceğim bir yer var mı?**
-   - Evet, ziyaret edin [Aspose Desteği](https://forum.aspose.com/c/cells/9) yardım için.
+**Aspose.Cells'in tüm özellikleri için lisansa ihtiyacım var mı?**  
+Geçici lisans deneme süresi boyunca tüm işlevleri kapsar; devam eden kullanım için satın alma gereklidir.
 
-5. **Aspose.Cells kullanarak TSV dosyalarındaki özel karakterleri nasıl işlerim?**
-   - Yükleme seçeneklerinizin karakter kodlamasını doğru şekilde yorumlayacak şekilde yapılandırıldığından emin olun.
+**Sorunla karşılaşırsam destek alabileceğim bir yer var mı?**  
+Evet, ziyaret edin [Aspose Desteği](https://forum.aspose.com/c/cells/9) yardım için.
+
+**Aspose.Cells kullanarak TSV dosyalarındaki özel karakterleri nasıl işlerim?**  
+Yükleme seçeneklerinizin karakter kodlamasını doğru şekilde yorumlayacak şekilde yapılandırıldığından emin olun.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/)

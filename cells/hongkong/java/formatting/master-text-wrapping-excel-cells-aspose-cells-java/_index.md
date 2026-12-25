@@ -149,20 +149,20 @@ document.save("WrapTextinCell_out.xls");
 
 ## 常見問題部分
 
-1. **使用 Aspose.Cells 在 Java 中使用換行文字動態調整儲存格大小的最佳方法是什麼？**
-   - 使用 `autoFitRow` 和 `autoFitColumn` 根據內容自動調整大小的方法。
+**使用 Aspose.Cells 在 Java 中使用換行文字動態調整儲存格大小的最佳方法是什麼？**  
+使用 `autoFitRow` 和 `autoFitColumn` 根據內容自動調整大小的方法。
 
-2. **我可以對跨多個單元格的換行文字套用不同的樣式嗎？**
-   - 是的，創建各種 Style 物件並根據需要單獨應用它們。
+**我可以對跨多個單元格的換行文字套用不同的樣式嗎？**  
+是的，創建各種 Style 物件並根據需要單獨應用它們。
 
-3. **使用 Java 中的 Aspose.Cells 儲存 Excel 檔案時如何處理異常？**
-   - 使用 try-catch 區塊 `save` 方法來捕獲可能發生的任何 IOException。
+**使用 Java 中的 Aspose.Cells 儲存 Excel 檔案時如何處理異常？**  
+使用 try-catch 區塊 `save` 方法來捕獲可能發生的任何 IOException。
 
-4. **有沒有辦法在使用 Aspose.Cells 儲存工作簿之前預覽變更？**
-   - 雖然無法直接預覽，但您可以在儲存之前以程式設計方式查看儲存格值和樣式。
+**有沒有辦法在使用 Aspose.Cells 儲存工作簿之前預覽變更？**  
+雖然無法直接預覽，但您可以在儲存之前以程式設計方式查看儲存格值和樣式。
 
-5. **是否可以使用 Aspose.Cells 根據 Java 中的內容長度有條件地應用文字換行？**
-   - 是的，實作檢查內容長度並相應地應用文字換行的邏輯。
+**是否可以使用 Aspose.Cells 根據 Java 中的內容長度有條件地應用文字換行？**  
+是的，實作檢查內容長度並相應地應用文字換行的邏輯。
 
 ## 資源
 

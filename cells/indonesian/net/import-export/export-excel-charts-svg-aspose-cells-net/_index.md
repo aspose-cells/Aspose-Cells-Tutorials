@@ -101,16 +101,21 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara mengekspor grafik Exce
 Untuk mengeksplorasi lebih jauh apa yang ditawarkan Aspose.Cells, pertimbangkan untuk memeriksa dokumentasinya atau bereksperimen dengan fitur pembuatan grafik tambahan.
 
 ## GYIK szekció
-1. **Bisakah saya mengekspor beberapa bagan dari satu lembar kerja?**
-   - Ya, ulangi lagi `Charts` koleksi untuk mengakses setiap bagan secara individual.
-2. **Untuk apa SVGFitToViewPort digunakan?**
-   - Ini memastikan SVG yang Anda ekspor sesuai dalam dimensi viewport, mempertahankan rasio aspek.
-3. **Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**
-   - Gunakan aliran dan metode yang hemat memori saat memproses kumpulan data yang lebih besar.
-4. **Az Aspose.Cells kompatibilis az összes .NET verzióval?**
-   - Ya, ini mendukung berbagai versi .NET Framework dan .NET Core.
-5. **Apa keuntungan menggunakan SVG dibandingkan format lain seperti PNG?**
-   - File SVG dapat diskalakan tanpa kehilangan kualitas dan biasanya memiliki ukuran file yang lebih kecil untuk grafik vektor.
+
+**Bisakah saya mengekspor beberapa bagan dari satu lembar kerja?**  
+Ya, ulangi lagi `Charts` koleksi untuk mengakses setiap bagan secara individual.
+
+**Untuk apa SVGFitToViewPort digunakan?**  
+Ini memastikan SVG yang Anda ekspor sesuai dalam dimensi viewport, mempertahankan rasio aspek.
+
+**Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**  
+Gunakan aliran dan metode yang hemat memori saat memproses kumpulan data yang lebih besar.
+
+**Az Aspose.Cells kompatibilis az összes .NET verzióval?**  
+Ya, ini mendukung berbagai versi .NET Framework dan .NET Core.
+
+**Apa keuntungan menggunakan SVG dibandingkan format lain seperti PNG?**  
+File SVG dapat diskalakan tanpa kehilangan kualitas dan biasanya memiliki ukuran file yang lebih kecil untuk grafik vektor.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

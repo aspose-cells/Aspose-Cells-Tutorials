@@ -161,16 +161,20 @@ Bereit zum Ausprobieren? Implementieren Sie die Lösung in Ihrem nächsten Proje
 
 ## FAQ-Bereich
 
-1. **Kann ich formatierte Zellen mit Aspose.Cells kopieren?**
-   - Ja, die Zellenformatierung bleibt beim Kopieren von Arbeitsblättern erhalten.
-2. **Wie gehe ich mit Fehlern beim Laden von Dateien um?**
-   - Stellen Sie sicher, dass Ihre Dateipfade korrekt sind, und verwenden Sie Try-Catch-Blöcke, um Ausnahmen zu verwalten.
-3. **Ist es möglich, Regeln zur bedingten Formatierung zu kopieren?**
-   - Absolut! Aspose.Cells unterstützt das Kopieren aller Arbeitsblattelemente, einschließlich bedingter Formate.
-4. **Kann ich diesen Vorgang für mehrere Dateien automatisieren?**
-   - Ja, Sie können ein Verzeichnis mit Arbeitsmappen durchlaufen und die gleiche Logik programmgesteuert anwenden.
-5. **Was passiert, wenn meine Arbeitsmappe mehr als ein zu kopierendes Blatt enthält?**
-   - Iterieren Sie über die `Worksheets` Sammlung und Nutzung der `Copy` Methode nach Bedarf auf jedem Arbeitsblatt.
+**Kann ich formatierte Zellen mit Aspose.Cells kopieren?**  
+Ja, die Zellenformatierung bleibt beim Kopieren von Arbeitsblättern erhalten.
+
+**Wie gehe ich mit Fehlern beim Laden von Dateien um?**  
+Stellen Sie sicher, dass Ihre Dateipfade korrekt sind, und verwenden Sie Try-Catch-Blöcke, um Ausnahmen zu verwalten.
+
+**Ist es möglich, Regeln zur bedingten Formatierung zu kopieren?**  
+Absolut! Aspose.Cells unterstützt das Kopieren aller Arbeitsblattelemente, einschließlich bedingter Formate.
+
+**Kann ich diesen Vorgang für mehrere Dateien automatisieren?**  
+Ja, Sie können ein Verzeichnis mit Arbeitsmappen durchlaufen und die gleiche Logik programmgesteuert anwenden.
+
+**Was passiert, wenn meine Arbeitsmappe mehr als ein zu kopierendes Blatt enthält?**  
+Iterieren Sie über die `Worksheets` Sammlung und Nutzung der `Copy` Methode nach Bedarf auf jedem Arbeitsblatt.
 
 ## Ressourcen
 - [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/)

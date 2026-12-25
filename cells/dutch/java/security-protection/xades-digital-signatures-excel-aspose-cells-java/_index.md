@@ -153,16 +153,20 @@ Klaar om uw documentbeveiliging te verbeteren? Start vandaag nog met de implemen
 
 ## FAQ-sectie
 
-1. **Waarvoor wordt Aspose.Cells voor Java gebruikt?**
-   - Aspose.Cells voor Java is een bibliotheek die is ontworpen voor het maken, wijzigen en converteren van Excel-bestanden in Java-toepassingen.
-2. **Hoe stel ik de Maven-afhankelijkheid voor Aspose.Cells in?**
-   - Voeg de relevante toe `<dependency>` toegang tot uw `pom.xml` bestand zoals hierboven weergegeven.
-3. **Kan ik met XAdES meerdere documenten tegelijk ondertekenen?**
-   - Hoewel deze tutorial één document behandelt, kunt u deze uitbreiden naar batchverwerking van meerdere Excel-bestanden met behulp van lussen en vergelijkbare logica.
-4. **Waar kan ik ondersteuning krijgen voor Aspose.Cells-problemen?**
-   - Bezoek de [Aspose-forum](https://forum.aspose.com/c/cells/9) voor steun van de gemeenschap en de overheid.
-5. **Zijn er kosten verbonden aan het gebruik van Aspose.Cells?**
-   - Er is een gratis proefversie beschikbaar, maar voor langdurig gebruik moet u een licentie aanschaffen of een tijdelijke licentie aanvragen.
+**Waarvoor wordt Aspose.Cells voor Java gebruikt?**  
+Aspose.Cells voor Java is een bibliotheek die is ontworpen voor het maken, wijzigen en converteren van Excel-bestanden in Java-toepassingen.
+
+**Hoe stel ik de Maven-afhankelijkheid voor Aspose.Cells in?**  
+Voeg de relevante toe `<dependency>` toegang tot uw `pom.xml` bestand zoals hierboven weergegeven.
+
+**Kan ik met XAdES meerdere documenten tegelijk ondertekenen?**  
+Hoewel deze tutorial één document behandelt, kunt u deze uitbreiden naar batchverwerking van meerdere Excel-bestanden met behulp van lussen en vergelijkbare logica.
+
+**Waar kan ik ondersteuning krijgen voor Aspose.Cells-problemen?**  
+Bezoek de [Aspose-forum](https://forum.aspose.com/c/cells/9) voor steun van de gemeenschap en de overheid.
+
+**Zijn er kosten verbonden aan het gebruik van Aspose.Cells?**  
+Er is een gratis proefversie beschikbaar, maar voor langdurig gebruik moet u een licentie aanschaffen of een tijdelijke licentie aanvragen.
 
 ## Bronnen
 - Documentatie: [Aspose.Cells Java-referentie](https://reference.aspose.com/cells/java/)

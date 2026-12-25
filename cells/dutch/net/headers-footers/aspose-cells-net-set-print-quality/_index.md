@@ -144,20 +144,20 @@ Onderneem vandaag nog actie en implementeer deze krachtige functie in uw project
 
 ## FAQ-sectie
 
-1. **Wat is de maximale afdrukkwaliteit die ik kan instellen?**
-   - U kunt maximaal 600 dpi instellen, waarmee u gedetailleerde documenten met een hoge resolutie krijgt.
+**Wat is de maximale afdrukkwaliteit die ik kan instellen?**  
+U kunt maximaal 600 dpi instellen, waarmee u gedetailleerde documenten met een hoge resolutie krijgt.
 
-2. **Kan ik Aspose.Cells gebruiken zonder een licentie aan te schaffen?**
-   - Ja, u kunt beginnen met een gratis proefversie of een tijdelijke licentie, maar hieraan zijn beperkingen wat betreft functies en gebruiksduur.
+**Kan ik Aspose.Cells gebruiken zonder een licentie aan te schaffen?**  
+Ja, u kunt beginnen met een gratis proefversie of een tijdelijke licentie, maar hieraan zijn beperkingen wat betreft functies en gebruiksduur.
 
-3. **Hoe kan ik grote Excel-bestanden efficiënt verwerken in .NET met behulp van Aspose.Cells?**
-   - Maak gebruik van efficiënte geheugenbeheertechnieken zoals objectverwijdering en streamverwerking om de prestaties te optimaliseren.
+**Hoe kan ik grote Excel-bestanden efficiënt verwerken in .NET met behulp van Aspose.Cells?**  
+Maak gebruik van efficiënte geheugenbeheertechnieken zoals objectverwijdering en streamverwerking om de prestaties te optimaliseren.
 
-4. **Wordt er ondersteuning geboden voor andere bestandsformaten dan Excel?**
-   - Ja, Aspose.Cells ondersteunt verschillende formaten, waaronder CSV, JSON, PDF en meer.
+**Wordt er ondersteuning geboden voor andere bestandsformaten dan Excel?**  
+Ja, Aspose.Cells ondersteunt verschillende formaten, waaronder CSV, JSON, PDF en meer.
 
-5. **Kan ik afdrukinstellingen programmatisch wijzigen in bestaande bestanden?**
-   - Absoluut! U kunt een bestaande werkmap laden en de afdrukkwaliteit aanpassen zoals hierboven gedemonstreerd.
+**Kan ik afdrukinstellingen programmatisch wijzigen in bestaande bestanden?**  
+Absoluut! U kunt een bestaande werkmap laden en de afdrukkwaliteit aanpassen zoals hierboven gedemonstreerd.
 
 ## Bronnen
 - [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/)

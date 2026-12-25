@@ -232,20 +232,20 @@ Prêt à améliorer vos compétences en visualisation de données ? Explorez le
 
 ## Section FAQ
 
-1. **À quoi sert Aspose.Cells ?**
-   - Il s'agit d'une bibliothèque permettant de gérer des fichiers Excel par programmation, vous permettant de créer, modifier et analyser des feuilles de calcul.
+**À quoi sert Aspose.Cells ?**  
+Il s'agit d'une bibliothèque permettant de gérer des fichiers Excel par programmation, vous permettant de créer, modifier et analyser des feuilles de calcul.
 
-2. **Puis-je utiliser Aspose.Cells sans licence ?**
-   - Oui, mais avec certaines limitations. Un essai gratuit ou une licence temporaire permet d'accéder à toutes les fonctionnalités.
+**Puis-je utiliser Aspose.Cells sans licence ?**  
+Oui, mais avec certaines limitations. Un essai gratuit ou une licence temporaire permet d'accéder à toutes les fonctionnalités.
 
-3. **Comment personnaliser davantage l’apparence de mon graphique à secteurs ?**
-   - Utilisez des propriétés supplémentaires comme `pie.NSeries[0].Area.Formatting` pour plus de contrôle sur l'esthétique.
+**Comment personnaliser davantage l’apparence de mon graphique à secteurs ?**  
+Utilisez des propriétés supplémentaires comme `pie.NSeries[0].Area.Formatting` pour plus de contrôle sur l'esthétique.
 
-4. **Quels sont les problèmes courants lors de la création de graphiques dans Aspose.Cells ?**
-   - Assurez-vous que les plages de données sont correctement spécifiées et que vous avez configuré toutes les propriétés de graphique nécessaires avant le rendu.
+**Quels sont les problèmes courants lors de la création de graphiques dans Aspose.Cells ?**  
+Assurez-vous que les plages de données sont correctement spécifiées et que vous avez configuré toutes les propriétés de graphique nécessaires avant le rendu.
 
-5. **Comment puis-je intégrer Aspose.Cells avec d’autres bibliothèques .NET ?**
-   - Utilisez Aspose.Cells dans le cadre d’une solution .NET plus vaste, en exploitant ses capacités aux côtés d’autres bibliothèques pour des applications complètes.
+**Comment puis-je intégrer Aspose.Cells avec d’autres bibliothèques .NET ?**  
+Utilisez Aspose.Cells dans le cadre d’une solution .NET plus vaste, en exploitant ses capacités aux côtés d’autres bibliothèques pour des applications complètes.
 
 ## Ressources
 

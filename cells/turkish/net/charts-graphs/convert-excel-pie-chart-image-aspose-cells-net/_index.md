@@ -108,16 +108,21 @@ Artık Aspose.Cells for .NET kullanarak Excel dosyalarından pasta grafiklerini 
 **Sonraki Adımlar**: Bu çözümü mevcut projelerinize entegre etmeyi veya Aspose.Cells ile daha gelişmiş grafik işleme tekniklerini keşfetmeyi deneyin.
 
 ## SSS Bölümü
-1. **Kalite açısından en iyi görüntü formatı hangisidir?**
-   - EMF baskıya uygun yüksek kaliteli vektörel görüntüler sağlar.
-2. **Pasta grafikleri dışındaki grafikleri dönüştürebilir miyim?**
-   - Evet, Aspose.Cells çubuk, çizgi ve alan grafikleri de dahil olmak üzere çeşitli grafik türlerini destekler.
-3. **Büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**
-   - Yalnızca gerekli verileri işleyerek ve verimli bellek yönetimi tekniklerini kullanarak performansı optimize edin.
-4. **Dosya yollarında hatalarla karşılaşırsam ne olur?**
-   - Kodunuzdaki dizin izinlerini ve yol doğruluğunu iki kez kontrol edin.
-5. **Aspose.Cells tüm .NET sürümleriyle uyumlu mudur?**
-   - Çeşitli .NET çerçevelerini destekler; uyumluluğu kontrol edin [Aspose web sitesi](https://reference.aspose.com/cells/net/).
+
+**Kalite açısından en iyi görüntü formatı hangisidir?**  
+EMF baskıya uygun yüksek kaliteli vektörel görüntüler sağlar.
+
+**Pasta grafikleri dışındaki grafikleri dönüştürebilir miyim?**  
+Evet, Aspose.Cells çubuk, çizgi ve alan grafikleri de dahil olmak üzere çeşitli grafik türlerini destekler.
+
+**Büyük Excel dosyalarını nasıl verimli bir şekilde yönetebilirim?**  
+Yalnızca gerekli verileri işleyerek ve verimli bellek yönetimi tekniklerini kullanarak performansı optimize edin.
+
+**Dosya yollarında hatalarla karşılaşırsam ne olur?**  
+Kodunuzdaki dizin izinlerini ve yol doğruluğunu iki kez kontrol edin.
+
+**Aspose.Cells tüm .NET sürümleriyle uyumlu mudur?**  
+Çeşitli .NET çerçevelerini destekler; uyumluluğu kontrol edin [Aspose web sitesi](https://reference.aspose.com/cells/net/).
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/)

@@ -168,11 +168,15 @@ Az Aspose.Cells Java ezen nyomtatási beállítási funkcióinak elsajátítás�
 **Következő lépések**Kísérletezzen a különböző beállításokkal, hogy lássa, hogyan befolyásolják az Ön konkrét felhasználási eseteit. További testreszabáshoz érdemes lehet megfontolni az Aspose.Cellsben elérhető fejlettebb funkciók felfedezését.
 
 ## GYIK szekció
-1. **Beállíthatom a nyomtatási területeket dinamikusan az adatok alapján?**
-   - Igen, programozottan meghatározhatja és beállíthatja a nyomtatási területet adatvezérelt logika segítségével.
-2. **Hogyan kezelhetek több, eltérő nyomtatási beállításokkal rendelkező munkalapot?**
-   - munkafüzetben minden egyes munkalapon végigmehet, és szükség szerint alkalmazhat adott nyomtatási beállításokat.
-3. **Mi van, ha a kinyomtatott dokumentumom nem néz ki megfelelően?**
-   - Ellenőrizze a nyomtatási beállításokat, például az oldalméretet, a tájolást és a margókat, hogy azok megfeleljenek az elvárásainak.
-4. **Alkalmas az Aspose.Cells nagyméretű Excel-feldolgozásra?**
-   - Abszolút! Úgy tervezték, hogy hatékonyan kezelje a nagy adathalmazokat.
+
+**Beállíthatom a nyomtatási területeket dinamikusan az adatok alapján?**  
+Igen, programozottan meghatározhatja és beállíthatja a nyomtatási területet adatvezérelt logika segítségével.
+
+**Hogyan kezelhetek több, eltérő nyomtatási beállításokkal rendelkező munkalapot?**  
+munkafüzetben minden egyes munkalapon végigmehet, és szükség szerint alkalmazhat adott nyomtatási beállításokat.
+
+**Mi van, ha a kinyomtatott dokumentumom nem néz ki megfelelően?**  
+Ellenőrizze a nyomtatási beállításokat, például az oldalméretet, a tájolást és a margókat, hogy azok megfeleljenek az elvárásainak.
+
+**Alkalmas az Aspose.Cells nagyméretű Excel-feldolgozásra?**  
+Abszolút! Úgy tervezték, hogy hatékonyan kezelje a nagy adathalmazokat.

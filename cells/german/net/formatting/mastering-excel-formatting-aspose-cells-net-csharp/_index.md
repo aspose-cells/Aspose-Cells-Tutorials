@@ -164,20 +164,20 @@ Erwägen Sie für weitere Erkundungen die Integration von Aspose.Cells mit ander
 
 ## FAQ-Bereich
 
-1. **Wie installiere ich Aspose.Cells für .NET?**
-   - Verwenden Sie die .NET-CLI oder den Paket-Manager, wie im Abschnitt „Voraussetzungen“ gezeigt.
+**Wie installiere ich Aspose.Cells für .NET?**  
+Verwenden Sie die .NET-CLI oder den Paket-Manager, wie im Abschnitt „Voraussetzungen“ gezeigt.
 
-2. **Kann ich mehrere Stile auf einen Zellbereich anwenden?**
-   - Ja, verwenden `Range.ApplyStyle` mit einem `StyleFlag` Objekt, um anzugeben, welche Stileigenschaften angewendet werden sollen.
+**Kann ich mehrere Stile auf einen Zellbereich anwenden?**  
+Ja, verwenden `Range.ApplyStyle` mit einem `StyleFlag` Objekt, um anzugeben, welche Stileigenschaften angewendet werden sollen.
 
-3. **Was ist bedingte Formatierung?**
-   - Bei der bedingten Formatierung werden Stile dynamisch basierend auf Zellenwerten oder Bedingungen angewendet.
+**Was ist bedingte Formatierung?**  
+Bei der bedingten Formatierung werden Stile dynamisch basierend auf Zellenwerten oder Bedingungen angewendet.
 
-4. **Wie gehe ich effizient mit großen Datensätzen um?**
-   - Gruppieren Sie Styling-Vorgänge und verwalten Sie Ressourcen sorgfältig, um die Leistung zu optimieren.
+**Wie gehe ich effizient mit großen Datensätzen um?**  
+Gruppieren Sie Styling-Vorgänge und verwalten Sie Ressourcen sorgfältig, um die Leistung zu optimieren.
 
-5. **Wo finde ich weitere Beispiele zur Verwendung von Aspose.Cells?**
-   - Besuchen Sie die [Aspose-Dokumentation](https://reference.aspose.com/cells/net/) für umfassende Anleitungen und Codebeispiele.
+**Wo finde ich weitere Beispiele zur Verwendung von Aspose.Cells?**  
+Besuchen Sie die [Aspose-Dokumentation](https://reference.aspose.com/cells/net/) für umfassende Anleitungen und Codebeispiele.
 
 ## Ressourcen
 

@@ -143,16 +143,21 @@ Artık Aspose.Cells for Java kullanarak Excel çalışma kitapları oluşturma, 
 Daha fazla araştırma yapmak için bu teknikleri daha büyük uygulamalara entegre etmeyi veya Aspose.Cells tarafından sunulan ek özellikleri keşfetmeyi düşünebilirsiniz.
 
 ## SSS Bölümü
-1. **Java için Aspose.Cells nedir?**
-   - Excel dosyalarını Java ile programlı olarak yönetmek için sağlam bir kütüphane.
-2. **Excel hücresindeki metne WordArt stilini nasıl uygularım?**
-   - Almak `FontSetting` Metninizin ardından şunu kullanın `setWordArtStyle()` yöntem.
-3. **Metin kutumun boyutunu ve konumunu özelleştirebilir miyim?**
-   - Evet, boyutları koordinatları (x, y) ve boyut parametrelerini (genişlik, yükseklik) kullanarak ayarlayabilirsiniz.
-4. **Aspose.Cells'in kurumsal ortamlardaki kullanım örnekleri nelerdir?**
-   - Finansal raporların otomatikleştirilmesi, fatura oluşturulması ve dinamik gösterge panellerinin oluşturulması.
-5. **Aspose.Cells ile büyük veri kümelerini nasıl işlerim?**
-   - Verileri toplu olarak işleyerek ve verimli kaynak yönetimi tekniklerini kullanarak bellek kullanımını optimize edin.
+
+**Java için Aspose.Cells nedir?**  
+Excel dosyalarını Java ile programlı olarak yönetmek için sağlam bir kütüphane.
+
+**Excel hücresindeki metne WordArt stilini nasıl uygularım?**  
+Almak `FontSetting` Metninizin ardından şunu kullanın `setWordArtStyle()` yöntem.
+
+**Metin kutumun boyutunu ve konumunu özelleştirebilir miyim?**  
+Evet, boyutları koordinatları (x, y) ve boyut parametrelerini (genişlik, yükseklik) kullanarak ayarlayabilirsiniz.
+
+**Aspose.Cells'in kurumsal ortamlardaki kullanım örnekleri nelerdir?**  
+Finansal raporların otomatikleştirilmesi, fatura oluşturulması ve dinamik gösterge panellerinin oluşturulması.
+
+**Aspose.Cells ile büyük veri kümelerini nasıl işlerim?**  
+Verileri toplu olarak işleyerek ve verimli kaynak yönetimi tekniklerini kullanarak bellek kullanımını optimize edin.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Cells Java Referansı](https://reference.aspose.com/cells/java/)

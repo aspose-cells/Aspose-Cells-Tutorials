@@ -163,20 +163,21 @@ tym przewodniku przyjrzeliśmy się, jak zaimplementować główną funkcjonalno
 Jeśli chcesz dowiedzieć się więcej na temat możliwości pakietu Aspose.Cells, zapoznaj się z jego obszerną dokumentacją lub poeksperymentuj z dodatkowymi funkcjami.
 
 ## Sekcja FAQ
-1. **Jaki jest najlepszy sposób obsługi bardzo dużych plików Excela przy użyciu Aspose.Cells dla Java?**
-   - Rozważ użycie interfejsów API przesyłania strumieniowego w celu zminimalizowania wykorzystania pamięci.
 
-2. **Czy mogę sortować dane w różnych arkuszach w ramach tego samego skoroszytu?**
-   - Tak, określ arkusz docelowy podczas wywoływania `sort` metoda.
+**Jaki jest najlepszy sposób obsługi bardzo dużych plików Excela przy użyciu Aspose.Cells dla Java?**  
+Rozważ użycie interfejsów API przesyłania strumieniowego w celu zminimalizowania wykorzystania pamięci.
 
-3. **Jak rozwiązywać problemy z sortowaniem?**
-   - Upewnij się, że indeksy komórek i definicje zakresów są poprawne.
+**Czy mogę sortować dane w różnych arkuszach w ramach tego samego skoroszytu?**  
+Tak, określ arkusz docelowy podczas wywoływania `sort` metoda.
 
-4. **Czy Aspose.Cells jest kompatybilny z innymi frameworkami i bibliotekami Java?**
-   - Dobrze integruje się z różnymi narzędziami do kompilacji w Javie, takimi jak Maven i Gradle.
+**Jak rozwiązywać problemy z sortowaniem?**  
+Upewnij się, że indeksy komórek i definicje zakresów są poprawne.
 
-5. **Jakie są opcje licencjonowania Aspose.Cells?**
-   - Uzyskaj tymczasową licencję, aby korzystać z funkcji bez ograniczeń, lub kup stałą licencję do długoterminowego użytkowania.
+**Czy Aspose.Cells jest kompatybilny z innymi frameworkami i bibliotekami Java?**  
+Dobrze integruje się z różnymi narzędziami do kompilacji w Javie, takimi jak Maven i Gradle.
+
+**Jakie są opcje licencjonowania Aspose.Cells?**  
+Uzyskaj tymczasową licencję, aby korzystać z funkcji bez ograniczeń, lub kup stałą licencję do długoterminowego użytkowania.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/java/)

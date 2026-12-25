@@ -147,16 +147,20 @@ Klaar voor de volgende stap? Implementeer deze oplossingen vandaag nog in uw pro
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Cells voor .NET?**
-   - Een bibliotheek waarmee ontwikkelaars programmatisch Excel-spreadsheets kunnen maken, bewerken en weergeven.
-2. **Kan ik Aspose.Cells gebruiken met andere programmeertalen?**
-   - Ja, Java, C++, Python en meer worden ondersteund.
-3. **Hoe verkrijg ik een licentie voor Aspose.Cells?**
-   - Bezoek de [Aspose-aankooppagina](https://purchase.aspose.com/buy) om een volledige licentie te kopen of een tijdelijke licentie aan te vragen.
-4. **Wat zijn veelvoorkomende problemen bij het verbergen van rijen/kolommen?**
-   - Zorg voor het juiste indexgebruik en de juiste bestandspadinstellingen om runtimefouten te voorkomen.
-5. **Kan Aspose.Cells grote Excel-bestanden efficiënt verwerken?**
-   - Ja, het is geoptimaliseerd voor prestaties met functies zoals streaming lezen/schrijven.
+**Wat is Aspose.Cells voor .NET?**  
+Een bibliotheek waarmee ontwikkelaars programmatisch Excel-spreadsheets kunnen maken, bewerken en weergeven.
+
+**Kan ik Aspose.Cells gebruiken met andere programmeertalen?**  
+Ja, Java, C++, Python en meer worden ondersteund.
+
+**Hoe verkrijg ik een licentie voor Aspose.Cells?**  
+Bezoek de [Aspose-aankooppagina](https://purchase.aspose.com/buy) om een volledige licentie te kopen of een tijdelijke licentie aan te vragen.
+
+**Wat zijn veelvoorkomende problemen bij het verbergen van rijen/kolommen?**  
+Zorg voor het juiste indexgebruik en de juiste bestandspadinstellingen om runtimefouten te voorkomen.
+
+**Kan Aspose.Cells grote Excel-bestanden efficiënt verwerken?**  
+Ja, het is geoptimaliseerd voor prestaties met functies zoals streaming lezen/schrijven.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/cells/net/)

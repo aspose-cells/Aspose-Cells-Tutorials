@@ -152,16 +152,21 @@ W tym samouczku przeprowadziliśmy Cię przez proces zmiany położenia wykresó
 **Następne kroki:** Eksperymentuj z innymi funkcjami manipulowania wykresami oferowanymi przez Aspose.Cells lub poznaj jego możliwości w różnych scenariuszach, np. przy obsłudze wielu arkuszy lub automatyzacji całych przepływów pracy.
 
 ## Sekcja FAQ
-1. **Jak zainstalować Aspose.Cells w projektach, które nie korzystają z Maven/Gradle?**
-   - Pobierz plik JAR z [Pobieranie Aspose](https://releases.aspose.com/cells/java/) i ręcznie dodaj go do ścieżki kompilacji swojego projektu.
-2. **Czy mogę zmieniać położenie wielu wykresów w jednym skoroszycie?**
-   - Tak, powtórz `worksheet.getCharts()` aby uzyskać dostęp i modyfikować każdy wykres indywidualnie.
-3. **Co zrobić, jeśli mój plik Excel jest chroniony hasłem?**
-   - Przed załadowaniem pliku należy skorzystać z funkcji odszyfrowywania Aspose.Cells, aby go odblokować.
-4. **Czy są obsługiwane inne formaty plików, np. CSV lub XLSX?**
-   - Tak, Aspose.Cells obsługuje różne formaty plików. Upewnij się, że używasz właściwych opcji ładowania dla każdego typu.
-5. **Gdzie mogę znaleźć bardziej zaawansowane techniki manipulacji wykresami?**
-   - Wymeldować się [Kompleksowa dokumentacja Aspose](https://reference.aspose.com/cells/java/) i przejrzyj fora społecznościowe, aby uzyskać dodatkowe informacje.
+
+**Jak zainstalować Aspose.Cells w projektach, które nie korzystają z Maven/Gradle?**  
+Pobierz plik JAR z [Pobieranie Aspose](https://releases.aspose.com/cells/java/) i ręcznie dodaj go do ścieżki kompilacji swojego projektu.
+
+**Czy mogę zmieniać położenie wielu wykresów w jednym skoroszycie?**  
+Tak, powtórz `worksheet.getCharts()` aby uzyskać dostęp i modyfikować każdy wykres indywidualnie.
+
+**Co zrobić, jeśli mój plik Excel jest chroniony hasłem?**  
+Przed załadowaniem pliku należy skorzystać z funkcji odszyfrowywania Aspose.Cells, aby go odblokować.
+
+**Czy są obsługiwane inne formaty plików, np. CSV lub XLSX?**  
+Tak, Aspose.Cells obsługuje różne formaty plików. Upewnij się, że używasz właściwych opcji ładowania dla każdego typu.
+
+**Gdzie mogę znaleźć bardziej zaawansowane techniki manipulacji wykresami?**  
+Wymeldować się [Kompleksowa dokumentacja Aspose](https://reference.aspose.com/cells/java/) i przejrzyj fora społecznościowe, aby uzyskać dodatkowe informacje.
 
 ## Zasoby
 - **Dokumentacja**:Przeglądaj szczegółowe przewodniki na [Dokumentacja Aspose](https://reference.aspose.com/cells/java/).

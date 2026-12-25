@@ -163,20 +163,21 @@ Neste guia, exploramos como implementar a funcionalidade de classificação dupl
 Para explorar mais a fundo os recursos do Aspose.Cells, considere consultar sua extensa documentação ou experimentar recursos adicionais.
 
 ## Seção de perguntas frequentes
-1. **Qual é a melhor maneira de lidar com arquivos Excel muito grandes com o Aspose.Cells para Java?**
-   - Considere usar APIs de streaming para minimizar o uso de memória.
 
-2. **Posso classificar dados em planilhas diferentes dentro da mesma pasta de trabalho?**
-   - Sim, especifique a planilha de destino ao chamar o `sort` método.
+**Qual é a melhor maneira de lidar com arquivos Excel muito grandes com o Aspose.Cells para Java?**  
+Considere usar APIs de streaming para minimizar o uso de memória.
 
-3. **Como soluciono erros de classificação?**
-   - Certifique-se de que os índices de células e as definições de intervalo estejam corretos.
+**Posso classificar dados em planilhas diferentes dentro da mesma pasta de trabalho?**  
+Sim, especifique a planilha de destino ao chamar o `sort` método.
 
-4. **O Aspose.Cells é compatível com outras estruturas ou bibliotecas Java?**
-   - Ele se integra bem com várias ferramentas de construção Java, como Maven e Gradle.
+**Como soluciono erros de classificação?**  
+Certifique-se de que os índices de células e as definições de intervalo estejam corretos.
 
-5. **Quais são as opções de licenciamento para o Aspose.Cells?**
-   - Obtenha uma licença temporária para explorar recursos sem limitações ou compre uma licença permanente para uso de longo prazo.
+**O Aspose.Cells é compatível com outras estruturas ou bibliotecas Java?**  
+Ele se integra bem com várias ferramentas de construção Java, como Maven e Gradle.
+
+**Quais são as opções de licenciamento para o Aspose.Cells?**  
+Obtenha uma licença temporária para explorar recursos sem limitações ou compre uma licença permanente para uso de longo prazo.
 
 ## Recursos
 - [Documentação do Aspose.Cells](https://reference.aspose.com/cells/java/)

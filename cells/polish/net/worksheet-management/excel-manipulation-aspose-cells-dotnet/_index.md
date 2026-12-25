@@ -171,20 +171,21 @@ Opanowałeś już sztukę kopiowania i przenoszenia arkuszy kalkulacyjnych w obr
 Poznaj inne funkcje pakietu Aspose.Cells, takie jak możliwości manipulowania danymi i formatowania, aby w pełni wykorzystać jego potencjał w swoich projektach.
 
 ## Sekcja FAQ (H2)
-1. **Czy mogę kopiować wiele arkuszy jednocześnie?**
-   - Tak, przejrzyj zbiór arkuszy roboczych i użyj `Copy` metoda dla każdego.
-   
-2. **Co się stanie, jeśli arkusz docelowy już istnieje podczas kopiowania między skoroszytami?**
-   - Ten `Add()` Metoda ta utworzy nowy arkusz niezależnie od istniejących nazw; zapewnia unikalność nazw, aby uniknąć nadpisania.
-   
-3. **Jak wydajnie obsługiwać duże pliki?**
-   - Warto podzielić zadania na mniejsze części i w miarę możliwości stosować operacje asynchroniczne.
 
-4. **Czy można skopiować tylko wybrane dane w obrębie arkusza?**
-   - Aspose.Cells umożliwia kopiowanie zakresów komórek, zapewniając elastyczność w zakresie duplikowania danych.
+**Czy mogę kopiować wiele arkuszy jednocześnie?**  
+Tak, przejrzyj zbiór arkuszy roboczych i użyj `Copy` metoda dla każdego.
 
-5. **Jakie opcje licencjonowania są dostępne do użytku komercyjnego?**
-   - Aspose oferuje kilka modeli cenowych. Skontaktuj się z działem sprzedaży, aby uzyskać szczegółowe informacje dostosowane do Twoich potrzeb.
+**Co się stanie, jeśli arkusz docelowy już istnieje podczas kopiowania między skoroszytami?**  
+Ten `Add()` Metoda ta utworzy nowy arkusz niezależnie od istniejących nazw; zapewnia unikalność nazw, aby uniknąć nadpisania.
+
+**Jak wydajnie obsługiwać duże pliki?**  
+Warto podzielić zadania na mniejsze części i w miarę możliwości stosować operacje asynchroniczne.
+
+**Czy można skopiować tylko wybrane dane w obrębie arkusza?**  
+Aspose.Cells umożliwia kopiowanie zakresów komórek, zapewniając elastyczność w zakresie duplikowania danych.
+
+**Jakie opcje licencjonowania są dostępne do użytku komercyjnego?**  
+Aspose oferuje kilka modeli cenowych. Skontaktuj się z działem sprzedaży, aby uzyskać szczegółowe informacje dostosowane do Twoich potrzeb.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/cells/net/)

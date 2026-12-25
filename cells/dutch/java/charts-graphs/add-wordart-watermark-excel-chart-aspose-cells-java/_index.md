@@ -140,26 +140,6 @@ Bij het gebruik van Aspose.Cells, let op:
 ## Conclusie
 Nu heb je een functioneel begrip van **hoe een vertrouwelijk watermerk toe te voegen aan een Excel‑grafiek** met Aspose.Cells voor Java. Deze functie verbetert de visuele aantrekkingskracht en voegt een beveiligingslaag toe aan je documenten. Voor verdere verkenning, experimenteer met verschillende teksteffecten of integreer deze functionaliteit in grotere toepassingen.
 
-## FAQ‑sectie
-1. **Wat is Aspose.Cells?**  
-   - Een krachtige bibliotheek voor het beheren van Excel‑bestanden in Java.  
-2. **Hoe begin ik met Aspose.Cells?**  
-   - Installeer het via Maven/Gradle en stel een licentie in indien nodig.  
-3. **Kan ik verschillende teksteffecten aan het watermerk toevoegen?**  
-   - Ja, verken `MsoPresetTextEffect`‑opties voor diverse stijlen.  
-4. **Wat zijn veelvoorkomende problemen bij het instellen van transparantie?**  
-   - Zorg ervoor dat het transparantieniveau tussen 0 (ondoorzichtig) en 1 (volledig transparant) ligt.  
-5. **Waar vind ik meer bronnen over Aspose.Cells?**  
-   - Bezoek hun [documentation](https://reference.aspose.com/cells/java/) voor uitgebreide handleidingen.
-
-## Bronnen
-- [Documentation](https://reference.aspose.com/cells/java/)
-- [Download Latest Version](https://releases.aspose.com/cells/java/)
-- [Purchase License](https://purchase.aspose.com/buy)
-- [Free Trial](https://releases.aspose.com/cells/java/)
-- [Temporary License](https://purchase.aspose.com/temporary-license/)
-- [Support Forum](https://forum.aspose.com/c/cells/9)
-
 ## Veelgestelde vragen
 
 **Q: Verschijnt het watermerk op afgedrukte Excel‑bladen?**  
@@ -176,6 +156,29 @@ A: De toename is minimaal, aangezien er slechts één vormobject wordt toegevoeg
 
 **Q: Hoe verwijder ik later het watermerk?**  
 A: Zoek de vorm op basis van naam of index in `chart.getShapes()` en roep `shape.delete()` aan.
+
+**Q: Wat is Aspose.Cells?**  
+A: Een krachtige bibliotheek voor het beheren van Excel‑bestanden in Java.  
+
+**Q: Hoe begin ik met Aspose.Cells?**  
+A: Installeer het via Maven/Gradle en stel een licentie in indien nodig.  
+
+**Q: Kan ik verschillende teksteffecten aan het watermerk toevoegen?**  
+A: Ja, verken `MsoPresetTextEffect`‑opties voor diverse stijlen.  
+
+**Q: Wat zijn veelvoorkomende problemen bij het instellen van transparantie?**  
+A: Zorg ervoor dat het transparantieniveau tussen 0 (ondoorzichtig) en 1 (volledig transparant) ligt.  
+
+**Q: Waar vind ik meer bronnen over Aspose.Cells?**  
+A: Bezoek hun [documentation](https://reference.aspose.com/cells/java/) voor uitgebreide handleidingen.
+
+## Bronnen
+- [Documentation](https://reference.aspose.com/cells/java/)
+- [Download Latest Version](https://releases.aspose.com/cells/java/)
+- [Purchase License](https://purchase.aspose.com/buy)
+- [Free Trial](https://releases.aspose.com/cells/java/)
+- [Temporary License](https://purchase.aspose.com/temporary-license/)
+- [Support Forum](https://forum.aspose.com/c/cells/9)
 
 ---
 

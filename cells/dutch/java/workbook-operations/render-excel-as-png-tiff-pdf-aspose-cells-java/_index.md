@@ -158,16 +158,21 @@ In deze sectie leggen we uit hoe u Excel-bestanden kunt weergeven in de indeling
 Je hebt nu geleerd hoe je Excel-bestanden kunt converteren naar PNG-, TIFF- en PDF-formaten met Aspose.Cells voor Java. Deze vaardigheden zullen je mogelijkheden voor datapresentatie aanzienlijk verbeteren. Raadpleeg de bijbehorende informatie voor meer informatie over de functionaliteiten van Aspose.Cells. [documentatie](https://reference.aspose.com/cells/java/) of probeer een gratis proefperiode.
 
 ## FAQ-sectie
-1. **Hoe ga ik om met grote Excel-bestanden?**
-   - Overweeg om grote werkmappen op te splitsen in kleinere werkmappen, zodat u de verwerking efficiënter kunt laten verlopen.
-2. **Kan ik de beeldresolutie aanpassen tijdens het renderen?**
-   - Ja, pas de DPI-instellingen aan in `ImageOrPrintOptions`.
-3. **Wat als mijn standaardlettertype niet op alle systemen beschikbaar is?**
-   - Zorg ervoor dat het gekozen standaardlettertype op alle doelsystemen is geïnstalleerd.
-4. **Hoe vraag ik een tijdelijke vergunning aan?**
-   - Bezoek [Aspose's tijdelijke licentiepagina](https://purchase.aspose.com/temporary-license/) voor instructies.
-5. **Waar kan ik ondersteuning vinden als ik problemen ondervind?**
-   - Gebruik de [Aspose-forums](https://forum.aspose.com/c/cells/9) om hulp te vragen aan de community en Aspose-experts.
+
+**Hoe ga ik om met grote Excel-bestanden?**  
+Overweeg om grote werkmappen op te splitsen in kleinere werkmappen, zodat u de verwerking efficiënter kunt laten verlopen.
+
+**Kan ik de beeldresolutie aanpassen tijdens het renderen?**  
+Ja, pas de DPI-instellingen aan in `ImageOrPrintOptions`.
+
+**Wat als mijn standaardlettertype niet op alle systemen beschikbaar is?**  
+Zorg ervoor dat het gekozen standaardlettertype op alle doelsystemen is geïnstalleerd.
+
+**Hoe vraag ik een tijdelijke vergunning aan?**  
+Bezoek [Aspose's tijdelijke licentiepagina](https://purchase.aspose.com/temporary-license/) voor instructies.
+
+**Waar kan ik ondersteuning vinden als ik problemen ondervind?**  
+Gebruik de [Aspose-forums](https://forum.aspose.com/c/cells/9) om hulp te vragen aan de community en Aspose-experts.
 
 ## Bronnen
 - **Documentatie:** [Aspose.Cells Java-documentatie](https://reference.aspose.com/cells/java/)

@@ -136,20 +136,21 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara mengintegrasikan kontr
 Siap untuk mencobanya? Terapkan teknik-teknik ini dalam proyek Anda dan rasakan kekuatan fungsi Excel otomatis!
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells .NET-hez?** 
-   Pustaka yang memungkinkan pengembang untuk membuat, memodifikasi, dan mengonversi file Excel secara terprogram.
 
-2. **Hogyan telepíthetem az Aspose.Cells for .NET-et?**
-   Gunakan NuGet Package Manager atau .NET CLI seperti yang ditunjukkan dalam tutorial ini.
+**Mi az Aspose.Cells .NET-hez?**  
+Pustaka yang memungkinkan pengembang untuk membuat, memodifikasi, dan mengonversi file Excel secara terprogram.
 
-3. **Bisakah saya menggunakan tombol di Excel tanpa keterampilan pemrograman?**
-   Meskipun Aspose.Cells memerlukan beberapa pengkodean, ia memungkinkan otomatisasi canggih yang dapat digunakan oleh siapa saja yang ingin mempelajari konsep dasar C#.
+**Hogyan telepíthetem az Aspose.Cells for .NET-et?**  
+Gunakan NuGet Package Manager atau .NET CLI seperti yang ditunjukkan dalam tutorial ini.
 
-4. **Apa saja masalah umum saat menambahkan kontrol tombol?**
-   Pastikan jalur untuk menyimpan file sudah benar dan font atau sumber daya tersedia di sistem Anda.
+**Bisakah saya menggunakan tombol di Excel tanpa keterampilan pemrograman?**  
+Meskipun Aspose.Cells memerlukan beberapa pengkodean, ia memungkinkan otomatisasi canggih yang dapat digunakan oleh siapa saja yang ingin mempelajari konsep dasar C#.
 
-5. **Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.Cells?**
-   Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/net/) részletes útmutatókért és API-referenciákért.
+**Apa saja masalah umum saat menambahkan kontrol tombol?**  
+Pastikan jalur untuk menyimpan file sudah benar dan font atau sumber daya tersedia di sistem Anda.
+
+**Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.Cells?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/net/) részletes útmutatókért és API-referenciákért.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/net/)

@@ -146,20 +146,20 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách đọc tệp 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Cells là gì?**
-   - Thư viện .NET để làm việc với các tệp Excel, cung cấp các tính năng như đọc, viết và tùy chỉnh tài liệu Excel theo chương trình.
+**Aspose.Cells là gì?**  
+Thư viện .NET để làm việc với các tệp Excel, cung cấp các tính năng như đọc, viết và tùy chỉnh tài liệu Excel theo chương trình.
 
-2. **Làm thế nào để tôi bắt đầu dùng thử Aspose.Cells miễn phí?**
-   - Tải xuống một [dùng thử miễn phí](https://releases.aspose.com/cells/net/) từ trang web chính thức để khám phá các chức năng của nó trước khi mua.
+**Làm thế nào để tôi bắt đầu dùng thử Aspose.Cells miễn phí?**  
+Tải xuống một [dùng thử miễn phí](https://releases.aspose.com/cells/net/) từ trang web chính thức để khám phá các chức năng của nó trước khi mua.
 
-3. **Tôi có thể tùy chỉnh các phần khác của Excel ngoài thanh Ribbon không?**
-   - Có, Aspose.Cells cho phép bạn thao tác nhiều khía cạnh khác nhau của tệp Excel, bao gồm định dạng ô và xử lý dữ liệu.
+**Tôi có thể tùy chỉnh các phần khác của Excel ngoài thanh Ribbon không?**  
+Có, Aspose.Cells cho phép bạn thao tác nhiều khía cạnh khác nhau của tệp Excel, bao gồm định dạng ô và xử lý dữ liệu.
 
-4. **Có thể tự động hóa quy trình này cho nhiều bảng tính không?**
-   - Hoàn toàn có thể! Sử dụng vòng lặp hoặc kỹ thuật xử lý hàng loạt trong mã của bạn để áp dụng tùy chỉnh XML trên nhiều tệp Excel một cách hiệu quả.
+**Có thể tự động hóa quy trình này cho nhiều bảng tính không?**  
+Hoàn toàn có thể! Sử dụng vòng lặp hoặc kỹ thuật xử lý hàng loạt trong mã của bạn để áp dụng tùy chỉnh XML trên nhiều tệp Excel một cách hiệu quả.
 
-5. **Tôi phải làm gì nếu tệp XML của tôi không được áp dụng đúng cách?**
-   - Kiểm tra lại cấu trúc XML và đảm bảo rằng các đường dẫn là chính xác. Tham khảo Aspose.Cells [diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9) để được hỗ trợ về các vấn đề cụ thể.
+**Tôi phải làm gì nếu tệp XML của tôi không được áp dụng đúng cách?**  
+Kiểm tra lại cấu trúc XML và đảm bảo rằng các đường dẫn là chính xác. Tham khảo Aspose.Cells [diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9) để được hỗ trợ về các vấn đề cụ thể.
 
 ## Tài nguyên
 

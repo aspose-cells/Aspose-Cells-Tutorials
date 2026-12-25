@@ -232,20 +232,20 @@ Gotowy, aby przenieść swoje umiejętności wizualizacji danych na wyższy pozi
 
 ## Sekcja FAQ
 
-1. **Do czego służy Aspose.Cells?**
-   - Jest to biblioteka umożliwiająca programowe zarządzanie plikami Excela, umożliwiająca tworzenie, modyfikowanie i analizowanie arkuszy kalkulacyjnych.
+**Do czego służy Aspose.Cells?**  
+Jest to biblioteka umożliwiająca programowe zarządzanie plikami Excela, umożliwiająca tworzenie, modyfikowanie i analizowanie arkuszy kalkulacyjnych.
 
-2. **Czy mogę używać Aspose.Cells bez licencji?**
-   - Tak, ale z ograniczeniami. Bezpłatna wersja próbna lub tymczasowa licencja umożliwia pełny dostęp do funkcji.
+**Czy mogę używać Aspose.Cells bez licencji?**  
+Tak, ale z ograniczeniami. Bezpłatna wersja próbna lub tymczasowa licencja umożliwia pełny dostęp do funkcji.
 
-3. **Jak mogę jeszcze bardziej dostosować wygląd wykresu kołowego?**
-   - Użyj dodatkowych właściwości, takich jak `pie.NSeries[0].Area.Formatting` dla większej kontroli nad estetyką.
+**Jak mogę jeszcze bardziej dostosować wygląd wykresu kołowego?**  
+Użyj dodatkowych właściwości, takich jak `pie.NSeries[0].Area.Formatting` dla większej kontroli nad estetyką.
 
-4. **Jakie są najczęstsze problemy podczas tworzenia wykresów w Aspose.Cells?**
-   - Przed renderowaniem sprawdź, czy zakresy danych są poprawnie określone i czy skonfigurowano wszystkie niezbędne właściwości wykresu.
+**Jakie są najczęstsze problemy podczas tworzenia wykresów w Aspose.Cells?**  
+Przed renderowaniem sprawdź, czy zakresy danych są poprawnie określone i czy skonfigurowano wszystkie niezbędne właściwości wykresu.
 
-5. **Jak mogę zintegrować Aspose.Cells z innymi bibliotekami .NET?**
-   - Użyj Aspose.Cells jako części większego rozwiązania .NET, wykorzystując jego możliwości wraz z innymi bibliotekami do tworzenia kompleksowych aplikacji.
+**Jak mogę zintegrować Aspose.Cells z innymi bibliotekami .NET?**  
+Użyj Aspose.Cells jako części większego rozwiązania .NET, wykorzystując jego możliwości wraz z innymi bibliotekami do tworzenia kompleksowych aplikacji.
 
 ## Zasoby
 

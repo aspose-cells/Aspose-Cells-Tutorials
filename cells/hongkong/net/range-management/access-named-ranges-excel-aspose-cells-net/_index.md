@@ -122,16 +122,21 @@ Console.WriteLine("Total Number of Named Ranges: " + rangeArray.Length);
 - 加入 Aspose 社群論壇分享見解並獲得支持。
 
 ## 常見問題部分
-1. **什麼是 Aspose.Cells for .NET？**
-   - 允許使用 .NET 以程式設計方式操作 Excel 檔案的程式庫。
-2. **我可以在沒有許可證的情況下使用 Aspose.Cells 嗎？**
-   - 是的，但有限制。考慮取得臨時或完整許可證以獲得完全存取權限。
-3. **如何有效率地處理大型 Excel 文件？**
-   - 優化記憶體使用並處理不再需要的物件。
-4. **存取命名範圍時有哪些常見問題？**
-   - 文件路徑不正確或缺少許可證可能會導致錯誤。
-5. **Aspose.Cells 是否與所有版本的 .NET 相容？**
-   - 是的，它支援廣泛的.NET框架。
+
+**什麼是 Aspose.Cells for .NET？**  
+允許使用 .NET 以程式設計方式操作 Excel 檔案的程式庫。
+
+**我可以在沒有許可證的情況下使用 Aspose.Cells 嗎？**  
+是的，但有限制。考慮取得臨時或完整許可證以獲得完全存取權限。
+
+**如何有效率地處理大型 Excel 文件？**  
+優化記憶體使用並處理不再需要的物件。
+
+**存取命名範圍時有哪些常見問題？**  
+文件路徑不正確或缺少許可證可能會導致錯誤。
+
+**Aspose.Cells 是否與所有版本的 .NET 相容？**  
+是的，它支援廣泛的.NET框架。
 
 ## 資源
 - [Aspose.Cells文檔](https://reference.aspose.com/cells/net/)

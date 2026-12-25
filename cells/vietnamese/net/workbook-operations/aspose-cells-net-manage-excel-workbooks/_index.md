@@ -130,16 +130,21 @@ Trong hướng dẫn này, bạn đã học cách tạo và quản lý sổ làm
 **Các bước tiếp theo**: Hãy thử triển khai một dự án nhỏ tự động hóa một khía cạnh của quy trình làm việc hiện tại của bạn bằng Aspose.Cells cho .NET. Khám phá các tính năng bổ sung như tạo biểu đồ hoặc xác thực dữ liệu để mở rộng bộ công cụ của bạn.
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Cells dành cho .NET là gì?**
-   - Đây là thư viện mạnh mẽ để quản lý các tệp Excel trong các ứng dụng .NET, cung cấp các chức năng như tạo bảng tính, tính toán công thức và quản lý trang tính.
-2. **Làm thế nào để cài đặt Aspose.Cells cho .NET?**
-   - Sử dụng trình quản lý gói NuGet hoặc .NET CLI như đã trình bày trước đó để thêm vào dự án của bạn.
-3. **Tôi có thể sử dụng Aspose.Cells mà không cần mua giấy phép không?**
-   - Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí và yêu cầu cấp giấy phép tạm thời nếu cần.
-4. **Làm thế nào để cập nhật tham chiếu khi xóa hàng/cột trong Excel bằng Aspose.Cells?**
-   - Sử dụng `DeleteOptions` với `UpdateReference` thuộc tính được đặt thành đúng.
-5. **Tôi có thể tìm thêm tài liệu về Aspose.Cells cho .NET ở đâu?**
-   - Thăm nom [Tài liệu chính thức của Aspose](https://reference.aspose.com/cells/net/) để có hướng dẫn và ví dụ toàn diện.
+
+**Aspose.Cells dành cho .NET là gì?**  
+Đây là thư viện mạnh mẽ để quản lý các tệp Excel trong các ứng dụng .NET, cung cấp các chức năng như tạo bảng tính, tính toán công thức và quản lý trang tính.
+
+**Làm thế nào để cài đặt Aspose.Cells cho .NET?**  
+Sử dụng trình quản lý gói NuGet hoặc .NET CLI như đã trình bày trước đó để thêm vào dự án của bạn.
+
+**Tôi có thể sử dụng Aspose.Cells mà không cần mua giấy phép không?**  
+Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí và yêu cầu cấp giấy phép tạm thời nếu cần.
+
+**Làm thế nào để cập nhật tham chiếu khi xóa hàng/cột trong Excel bằng Aspose.Cells?**  
+Sử dụng `DeleteOptions` với `UpdateReference` thuộc tính được đặt thành đúng.
+
+**Tôi có thể tìm thêm tài liệu về Aspose.Cells cho .NET ở đâu?**  
+Thăm nom [Tài liệu chính thức của Aspose](https://reference.aspose.com/cells/net/) để có hướng dẫn và ví dụ toàn diện.
 
 ## Tài nguyên
 - **Tài liệu**: Khám phá hướng dẫn chi tiết tại [Tài liệu Aspose](https://reference.aspose.com/cells/net/)

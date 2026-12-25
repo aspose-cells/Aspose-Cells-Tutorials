@@ -152,16 +152,20 @@ Bereit zum Ausprobieren? Die Implementierung der FORMELTEXT-Funktion in Ihren Pr
 
 ## FAQ-Bereich
 
-1. **Welche häufigen Verwendungszwecke gibt es für das Extrahieren von Formeltext?**
-   - Auditing, Dokumentation und Debugging von Excel-Dateien.
-2. **Wie verarbeite ich große Excel-Dateien effizient mit Aspose.Cells?**
-   - Verwenden Sie Streams anstelle von Dateioperationen, um Speicherplatz zu sparen.
-3. **Kann ich Aspose.Cells in andere Programmiersprachen integrieren?**
-   - Ja, Aspose bietet Bibliotheken für Java, C++ und mehr.
-4. **Was soll ich tun, wenn meine Formel nicht richtig berechnet wird?**
-   - Stellen Sie sicher, dass die Syntax richtig und die Referenzen genau sind.
-5. **Wo finde ich Unterstützung, wenn ich auf Probleme stoße?**
-   - Besuchen Sie das Aspose-Forum oder sehen Sie sich die offizielle Dokumentation an, um weitere Informationen zu erhalten.
+**Welche häufigen Verwendungszwecke gibt es für das Extrahieren von Formeltext?**  
+Auditing, Dokumentation und Debugging von Excel-Dateien.
+
+**Wie verarbeite ich große Excel-Dateien effizient mit Aspose.Cells?**  
+Verwenden Sie Streams anstelle von Dateioperationen, um Speicherplatz zu sparen.
+
+**Kann ich Aspose.Cells in andere Programmiersprachen integrieren?**  
+Ja, Aspose bietet Bibliotheken für Java, C++ und mehr.
+
+**Was soll ich tun, wenn meine Formel nicht richtig berechnet wird?**  
+Stellen Sie sicher, dass die Syntax richtig und die Referenzen genau sind.
+
+**Wo finde ich Unterstützung, wenn ich auf Probleme stoße?**  
+Besuchen Sie das Aspose-Forum oder sehen Sie sich die offizielle Dokumentation an, um weitere Informationen zu erhalten.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/cells/net/)

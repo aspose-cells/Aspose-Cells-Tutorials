@@ -167,20 +167,20 @@ Parabéns! Você aprendeu a inserir linhas em pastas de trabalho do Excel com ef
 
 ## Seção de perguntas frequentes
 
-1. **O que é Aspose.Cells para Java?**
-   - Uma biblioteca que permite a manipulação programática de arquivos do Excel sem a necessidade de instalar o Microsoft Office.
-   
-2. **Posso modificar outros aspectos de um arquivo Excel usando o Aspose.Cells?**
-   - Sim, você pode atualizar valores de células, formatar células e até mesmo criar gráficos complexos programaticamente.
+**O que é Aspose.Cells para Java?**  
+Uma biblioteca que permite a manipulação programática de arquivos do Excel sem a necessidade de instalar o Microsoft Office.
 
-3. **Como lidar com arquivos grandes do Excel com o Aspose.Cells?**
-   - Processe em seções menores ou use técnicas de gerenciamento de memória para otimizar o desempenho.
+**Posso modificar outros aspectos de um arquivo Excel usando o Aspose.Cells?**  
+Sim, você pode atualizar valores de células, formatar células e até mesmo criar gráficos complexos programaticamente.
 
-4. **Há suporte para outros formatos de arquivo além de .xls e .xlsx?**
-   - Sim, o Aspose.Cells suporta uma variedade de formatos de planilhas, como CSV, JSON e muito mais.
+**Como lidar com arquivos grandes do Excel com o Aspose.Cells?**  
+Processe em seções menores ou use técnicas de gerenciamento de memória para otimizar o desempenho.
 
-5. **E se eu encontrar erros durante a implementação?**
-   - Verifique a documentação em [Documentação Aspose](https://reference.aspose.com/cells/java/) ou entre em contato com o fórum da comunidade para obter assistência.
+**Há suporte para outros formatos de arquivo além de .xls e .xlsx?**  
+Sim, o Aspose.Cells suporta uma variedade de formatos de planilhas, como CSV, JSON e muito mais.
+
+**E se eu encontrar erros durante a implementação?**  
+Verifique a documentação em [Documentação Aspose](https://reference.aspose.com/cells/java/) ou entre em contato com o fórum da comunidade para obter assistência.
 
 ## Recursos
 

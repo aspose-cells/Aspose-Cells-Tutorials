@@ -183,20 +183,20 @@ Hãy cân nhắc thực hiện thêm một bước nữa bằng cách tích hợ
 
 ## Phần Câu hỏi thường gặp
 
-1. **Công dụng chính của dấu trang PDF trong tệp Excel là gì?**
-   - Cải thiện khả năng điều hướng trong các tài liệu phức tạp, cho phép người dùng nhảy trực tiếp đến các phần hoặc điểm dữ liệu cụ thể.
+**Công dụng chính của dấu trang PDF trong tệp Excel là gì?**  
+Cải thiện khả năng điều hướng trong các tài liệu phức tạp, cho phép người dùng nhảy trực tiếp đến các phần hoặc điểm dữ liệu cụ thể.
 
-2. **Tôi có thể tạo dấu trang mà không cần viết mã không?**
-   - Aspose.Cells yêu cầu quyền truy cập theo chương trình; tuy nhiên, nó đơn giản hóa quy trình thông qua API so với các phương pháp thủ công.
+**Tôi có thể tạo dấu trang mà không cần viết mã không?**  
+Aspose.Cells yêu cầu quyền truy cập theo chương trình; tuy nhiên, nó đơn giản hóa quy trình thông qua API so với các phương pháp thủ công.
 
-3. **Làm thế nào để xử lý các tệp Excel lớn khi tạo tệp PDF có dấu trang?**
-   - Chỉ tải các bảng tính cần thiết và tối ưu hóa quá trình xử lý dữ liệu để quản lý bộ nhớ hiệu quả.
+**Làm thế nào để xử lý các tệp Excel lớn khi tạo tệp PDF có dấu trang?**  
+Chỉ tải các bảng tính cần thiết và tối ưu hóa quá trình xử lý dữ liệu để quản lý bộ nhớ hiệu quả.
 
-4. **Có bất kỳ giới hạn nào về mức độ lồng nhau của dấu trang trong Aspose.Cells dành cho .NET không?**
-   - Mặc dù không có giới hạn rõ ràng, hãy cân nhắc đến trải nghiệm của người dùng và khả năng đọc tài liệu khi thiết kế các cấu trúc lồng nhau sâu.
+**Có bất kỳ giới hạn nào về mức độ lồng nhau của dấu trang trong Aspose.Cells dành cho .NET không?**  
+Mặc dù không có giới hạn rõ ràng, hãy cân nhắc đến trải nghiệm của người dùng và khả năng đọc tài liệu khi thiết kế các cấu trúc lồng nhau sâu.
 
-5. **Aspose.Cells còn cung cấp những tính năng nào khác để chuyển đổi PDF?**
-   - Nó hỗ trợ nhiều tùy chọn như tùy chỉnh cài đặt trang, nhúng phông chữ và thêm hình mờ vào tệp PDF của bạn.
+**Aspose.Cells còn cung cấp những tính năng nào khác để chuyển đổi PDF?**  
+Nó hỗ trợ nhiều tùy chọn như tùy chỉnh cài đặt trang, nhúng phông chữ và thêm hình mờ vào tệp PDF của bạn.
 
 ## Tài nguyên
 

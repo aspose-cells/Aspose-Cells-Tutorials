@@ -162,20 +162,20 @@ Pronto para implementar o que aprendeu? Comece testando o código fornecido e ve
 
 ## Seção de perguntas frequentes
 
-1. **O que é um segmentador no Excel?**
-   - Um segmentador fornece uma maneira interativa de filtrar dados em tabelas dinâmicas, permitindo que os usuários segmentem rapidamente conjuntos de dados visualmente.
+**O que é um segmentador no Excel?**  
+Um segmentador fornece uma maneira interativa de filtrar dados em tabelas dinâmicas, permitindo que os usuários segmentem rapidamente conjuntos de dados visualmente.
 
-2. **Posso usar o Aspose.Cells com o .NET Core?**
-   - Sim, o Aspose.Cells suporta ambientes .NET Framework e .NET Core.
+**Posso usar o Aspose.Cells com o .NET Core?**  
+Sim, o Aspose.Cells suporta ambientes .NET Framework e .NET Core.
 
-3. **Como obtenho uma licença de teste gratuita para o Aspose.Cells?**
-   - Visite o [Site Aspose](https://releases.aspose.com/cells/net/) para baixar uma versão de teste ou solicitar uma licença temporária.
+**Como obtenho uma licença de teste gratuita para o Aspose.Cells?**  
+Visite o [Site Aspose](https://releases.aspose.com/cells/net/) para baixar uma versão de teste ou solicitar uma licença temporária.
 
-4. **Quais são algumas limitações do uso de uma avaliação gratuita?**
-   - O teste gratuito pode ter restrições de recursos e tamanho de arquivo, que podem ser desbloqueados com uma licença adquirida.
+**Quais são algumas limitações do uso de uma avaliação gratuita?**  
+O teste gratuito pode ter restrições de recursos e tamanho de arquivo, que podem ser desbloqueados com uma licença adquirida.
 
-5. **Os segmentadores podem manipular grandes conjuntos de dados com eficiência no Aspose.Cells?**
-   - Sim, mas o desempenho depende da complexidade do seu conjunto de dados. Otimize os intervalos de dados para obter melhores resultados.
+**Os segmentadores podem manipular grandes conjuntos de dados com eficiência no Aspose.Cells?**  
+Sim, mas o desempenho depende da complexidade do seu conjunto de dados. Otimize os intervalos de dados para obter melhores resultados.
 
 ## Recursos
 

@@ -139,16 +139,21 @@ En suivant ce guide, vous avez appris à définir, ouvrir, combiner et enregistr
 Pour améliorer davantage votre expertise, explorez davantage de fonctionnalités d'Aspose.Cells ou intégrez-le à d'autres bibliothèques pour des solutions complètes. 
 
 ## Section FAQ
-1. **Quelle est l’utilisation principale d’Aspose.Cells pour .NET ?**
-   - Il est utilisé pour gérer et manipuler par programmation des fichiers Excel dans des applications .NET.
-2. **Puis-je combiner plus de deux classeurs à la fois ?**
-   - Oui, vous pouvez parcourir plusieurs `Workbook` objets et les combiner séquentiellement.
-3. **Que faire si le chemin du fichier de sortie n'existe pas ?**
-   - Assurez-vous que le répertoire existe avant de l'enregistrer ou créez-le par programmation à l'aide de `Directory.CreateDirectory(outputDir);`.
-4. **Comment gérer les exceptions lors des opérations du classeur ?**
-   - Implémentez des blocs try-catch autour des sections de code critiques pour gérer les erreurs potentielles avec élégance.
-5. **Existe-t-il des considérations de gestion de la mémoire lorsque vous travaillez avec des classeurs volumineux ?**
-   - Oui, jetez les objets rapidement et envisagez de les traiter en lots plus petits si nécessaire.
+
+**Quelle est l’utilisation principale d’Aspose.Cells pour .NET ?**  
+Il est utilisé pour gérer et manipuler par programmation des fichiers Excel dans des applications .NET.
+
+**Puis-je combiner plus de deux classeurs à la fois ?**  
+Oui, vous pouvez parcourir plusieurs `Workbook` objets et les combiner séquentiellement.
+
+**Que faire si le chemin du fichier de sortie n'existe pas ?**  
+Assurez-vous que le répertoire existe avant de l'enregistrer ou créez-le par programmation à l'aide de `Directory.CreateDirectory(outputDir);`.
+
+**Comment gérer les exceptions lors des opérations du classeur ?**  
+Implémentez des blocs try-catch autour des sections de code critiques pour gérer les erreurs potentielles avec élégance.
+
+**Existe-t-il des considérations de gestion de la mémoire lorsque vous travaillez avec des classeurs volumineux ?**  
+Oui, jetez les objets rapidement et envisagez de les traiter en lots plus petits si nécessaire.
 
 ## Ressources
 - [Documentation d'Aspose.Cells pour .NET](https://reference.aspose.com/cells/net/)

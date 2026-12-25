@@ -168,23 +168,6 @@ workbook.save(outDir + "/DisplayBullets_out.xlsx");
 - **HTML wird nicht gerendert** – Vergewissern Sie sich, dass das HTML wohlgeformt ist und unterstützte CSS‑Eigenschaften verwendet; Aspose.Cells unterstützt nicht jede CSS‑Regel.  
 - **Aufzählungszeichen werden nicht angezeigt** – Die Wingdings‑Schriftart muss auf dem Rechner, auf dem die Excel‑Datei geöffnet wird, verfügbar sein.
 
-## FAQ‑Abschnitt
-
-1. **Wie gehe ich mit großen Datensätzen in Aspose.Cells für Java um?**  
-   - Verwenden Sie Batch‑Verarbeitung und Speicher‑Optimierungstechniken, um große Arbeitsmappen effektiv zu verwalten.
-
-2. **Kann ich Schriftstil‑Anpassungen in HTML‑Zellen über das hier Gezeigte hinaus vornehmen?**  
-   - Ja, `setHtmlString` unterstützt eine breite Palette von CSS‑Styling‑Optionen für die Formatierung von Rich‑Text.
-
-3. **Was passiert, wenn mein Arbeitsbuch wegen Berechtigungsproblemen nicht gespeichert werden kann?**  
-   - Stellen Sie sicher, dass Ihre Anwendung Schreibrechte für das angegebene Ausgabeverzeichnis hat.
-
-4. **Wie kann ich Excel‑Dateien mit Aspose.Cells zwischen verschiedenen Formaten konvertieren?**  
-   - Verwenden Sie die Methode `save` mit der gewünschten Dateierweiterung (z. B. `.csv`, `.pdf`) oder format‑spezifischen Speicheroptionen.
-
-5. **Gibt es Unterstützung für andere Skriptsprachen als Java mit Aspose.Cells?**  
-   - Ja, Aspose.Cells ist für .NET, Python und weitere Plattformen verfügbar.
-
 ## Häufig gestellte Fragen
 
 **F: Wie bette ich **embed html in excel** Zellen ein, ohne Wingdings für Aufzählungen zu verwenden?**  
@@ -198,6 +181,21 @@ A: Ja – verwenden Sie die Methode `Cell.setValue` mit Unicode‑Aufzählungsze
 
 **F: Funktioniert dieser Ansatz mit **generate excel file java** auf Cloud‑Plattformen?**  
 A: Absolut. Die Bibliothek ist reines Java und funktioniert in jeder Umgebung, in der die JRE verfügbar ist, einschließlich AWS Lambda, Azure Functions und Google Cloud Run.
+
+**F: Wie gehe ich mit großen Datensätzen in Aspose.Cells für Java um?**  
+Verwenden Sie Batch‑Verarbeitung und Speicher‑Optimierungstechniken, um große Arbeitsmappen effektiv zu verwalten.
+
+**F: Kann ich Schriftstil‑Anpassungen in HTML‑Zellen über das hier Gezeigte hinaus vornehmen?**  
+Ja, `setHtmlString` unterstützt eine breite Palette von CSS‑Styling‑Optionen für die Formatierung von Rich‑Text.
+
+**F: Was passiert, wenn mein Arbeitsbuch wegen Berechtigungsproblemen nicht gespeichert werden kann?**  
+Stellen Sie sicher, dass Ihre Anwendung Schreibrechte für das angegebene Ausgabeverzeichnis hat.
+
+**F: Wie kann ich Excel‑Dateien mit Aspose.Cells zwischen verschiedenen Formaten konvertieren?**  
+Verwenden Sie die Methode `save` mit der gewünschten Dateierweiterung (z. B. `.csv`, `.pdf`) oder format‑spezifischen Speicheroptionen.
+
+**F: Gibt es Unterstützung für andere Skriptsprachen als Java mit Aspose.Cells?**  
+Ja, Aspose.Cells ist für .NET, Python und weitere Plattformen verfügbar.
 
 ## Ressourcen
 

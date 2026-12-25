@@ -199,11 +199,11 @@ Anda kini telah menguasai pembuatan dan pengelolaan buku kerja Excel menggunakan
 
 ## GYIK szekció
 
-1. **Bagaimana cara menginstal Aspose.Cells untuk Java di proyek saya?**
-   - Tambahkannya sebagai dependensi menggunakan Maven atau Gradle, seperti yang ditunjukkan dalam tutorial ini.
+**Bagaimana cara menginstal Aspose.Cells untuk Java di proyek saya?**  
+Tambahkannya sebagai dependensi menggunakan Maven atau Gradle, seperti yang ditunjukkan dalam tutorial ini.
 
-2. **Bisakah saya menyalin format sel beserta tinggi baris?**
-   - Igen, használom `PasteType.FORMATS` untuk mempertahankan atribut pemformatan selama penyalinan.
+**Bisakah saya menyalin format sel beserta tinggi baris?**  
+Igen, használom `PasteType.FORMATS` untuk mempertahankan atribut pemformatan selama penyalinan.
 
-3. **Apakah ada dukungan untuk format file Excel lain selain XLSX?**
-   - Tentu saja! Aspose.Cells mendukung berbagai format termasuk XLS dan CSV.
+**Apakah ada dukungan untuk format file Excel lain selain XLSX?**  
+Tentu saja! Aspose.Cells mendukung berbagai format termasuk XLS dan CSV.

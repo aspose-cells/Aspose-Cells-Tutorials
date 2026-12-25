@@ -135,16 +135,20 @@ Om het potentieel van de bibliotheek verder te verkennen, kunt u experimenteren 
 
 ## FAQ-sectie
 
-1. **Hoe werk ik met grote Excel-werkmappen met Aspose.Cells?**
-   - Gebruik efficiënte geheugenbeheertechnieken, zoals het weggooien van voorwerpen na gebruik.
-2. **Kan ik meer HTML-opslagopties aanpassen?**
-   - Ja, verkennen `HtmlSaveOptions` voor extra configuraties zoals CSS-styling en metatags.
-3. **Wat moet ik doen als mijn Excel-bestand formules bevat die in HTML bewaard moeten blijven?**
-   - Zorg ervoor dat de formuleresultaten zichtbaar zijn door de werkmap te evalueren vóór de conversie.
-4. **Hoe kan ik een permanente licentie voor Aspose.Cells verkrijgen?**
-   - Bezoek [De aankooppagina van Aspose](https://purchase.aspose.com/buy) om licentieopties te verkennen.
-5. **Wat moet ik doen als mijn HTML-uitvoerbestand niet correct wordt weergegeven in browsers?**
-   - Controleer de compatibiliteit van uw browser en zorg dat uw HTML-opslagopties correct zijn ingesteld.
+**Hoe werk ik met grote Excel-werkmappen met Aspose.Cells?**  
+Gebruik efficiënte geheugenbeheertechnieken, zoals het weggooien van voorwerpen na gebruik.
+
+**Kan ik meer HTML-opslagopties aanpassen?**  
+Ja, verkennen `HtmlSaveOptions` voor extra configuraties zoals CSS-styling en metatags.
+
+**Wat moet ik doen als mijn Excel-bestand formules bevat die in HTML bewaard moeten blijven?**  
+Zorg ervoor dat de formuleresultaten zichtbaar zijn door de werkmap te evalueren vóór de conversie.
+
+**Hoe kan ik een permanente licentie voor Aspose.Cells verkrijgen?**  
+Bezoek [De aankooppagina van Aspose](https://purchase.aspose.com/buy) om licentieopties te verkennen.
+
+**Wat moet ik doen als mijn HTML-uitvoerbestand niet correct wordt weergegeven in browsers?**  
+Controleer de compatibiliteit van uw browser en zorg dat uw HTML-opslagopties correct zijn ingesteld.
 
 ## Bronnen
 

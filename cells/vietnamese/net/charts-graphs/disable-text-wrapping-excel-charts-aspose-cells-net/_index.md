@@ -116,16 +116,21 @@ Bây giờ bạn đã biết cách vô hiệu hóa việc ngắt dòng văn bả
 Khám phá thêm với [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/) và thử nghiệm các tính năng khác. Hãy thử triển khai giải pháp này vào dự án của bạn ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp
-1. **Lợi ích của việc sử dụng Aspose.Cells cho .NET là gì?**
-   - Nó cho phép thao tác trên tệp Excel một cách liền mạch mà không cần cài đặt Microsoft Office.
-2. **Làm thế nào để cập nhật lên phiên bản mới hơn của Aspose.Cells?**
-   - Sử dụng NuGet hoặc tải xuống từ trang web chính thức.
-3. **Tôi có thể sử dụng Aspose.Cells trong các dự án thương mại của mình không?**
-   - Có, với giấy phép phù hợp; xem [Mua Aspose](https://purchase.aspose.com/buy) để biết thêm chi tiết.
-4. **Nếu việc ngắt dòng văn bản vẫn hiển thị sau khi thiết lập thì sao? `IsTextWrapped` sai?**
-   - Đảm bảo chuỗi biểu đồ được cập nhật và lưu đúng cách. Kiểm tra lại logic mã của bạn.
-5. **Tôi có thể tìm thêm ví dụ về chức năng của Aspose.Cells ở đâu?**
-   - Khám phá [Tài liệu chính thức của Aspose](https://reference.aspose.com/cells/net/) cho nhiều trường hợp sử dụng và mẫu mã khác nhau.
+
+**Lợi ích của việc sử dụng Aspose.Cells cho .NET là gì?**  
+Nó cho phép thao tác trên tệp Excel một cách liền mạch mà không cần cài đặt Microsoft Office.
+
+**Làm thế nào để cập nhật lên phiên bản mới hơn của Aspose.Cells?**  
+Sử dụng NuGet hoặc tải xuống từ trang web chính thức.
+
+**Tôi có thể sử dụng Aspose.Cells trong các dự án thương mại của mình không?**  
+Có, với giấy phép phù hợp; xem [Mua Aspose](https://purchase.aspose.com/buy) để biết thêm chi tiết.
+
+**Nếu việc ngắt dòng văn bản vẫn hiển thị sau khi thiết lập thì sao? `IsTextWrapped` sai?**  
+Đảm bảo chuỗi biểu đồ được cập nhật và lưu đúng cách. Kiểm tra lại logic mã của bạn.
+
+**Tôi có thể tìm thêm ví dụ về chức năng của Aspose.Cells ở đâu?**  
+Khám phá [Tài liệu chính thức của Aspose](https://reference.aspose.com/cells/net/) cho nhiều trường hợp sử dụng và mẫu mã khác nhau.
 
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

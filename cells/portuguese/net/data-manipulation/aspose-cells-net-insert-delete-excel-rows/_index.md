@@ -143,16 +143,21 @@ Agora você domina a inserção e exclusão de linhas em pastas de trabalho do E
 Para uma exploração mais aprofundada, considere explorar outros recursos oferecidos pelo Aspose.Cells ou integrá-lo com sistemas adicionais, como bancos de dados ou aplicativos da web.
 
 ## Seção de perguntas frequentes
-1. **Qual é a versão mínima do .NET necessária?**
-   - Aspose.Cells é compatível com o .NET Framework 4.0 e versões posteriores, incluindo o .NET Core.
-2. **Como lidar com arquivos grandes do Excel de forma eficiente?**
-   - Utilize métodos de streaming fornecidos pelo Aspose.Cells para gerenciar o uso de memória de forma eficaz.
-3. **Posso manipular várias planilhas simultaneamente?**
-   - Sim, itere através do `Worksheets` coleção para acessar e modificar cada folha conforme necessário.
-4. **Há suporte para diferentes formatos do Excel?**
-   - O Aspose.Cells suporta vários formatos, incluindo XLSX, XLSM e CSV.
-5. **Onde posso encontrar exemplos mais avançados de uso do Aspose.Cells?**
-   - Visite o [Documentação do Aspose.Cells](https://reference.aspose.com/cells/net/) para guias e exemplos abrangentes.
+
+**Qual é a versão mínima do .NET necessária?**  
+Aspose.Cells é compatível com o .NET Framework 4.0 e versões posteriores, incluindo o .NET Core.
+
+**Como lidar com arquivos grandes do Excel de forma eficiente?**  
+Utilize métodos de streaming fornecidos pelo Aspose.Cells para gerenciar o uso de memória de forma eficaz.
+
+**Posso manipular várias planilhas simultaneamente?**  
+Sim, itere através do `Worksheets` coleção para acessar e modificar cada folha conforme necessário.
+
+**Há suporte para diferentes formatos do Excel?**  
+O Aspose.Cells suporta vários formatos, incluindo XLSX, XLSM e CSV.
+
+**Onde posso encontrar exemplos mais avançados de uso do Aspose.Cells?**  
+Visite o [Documentação do Aspose.Cells](https://reference.aspose.com/cells/net/) para guias e exemplos abrangentes.
 
 ## Recursos
 - **Documentação:** Explore guias detalhados em [Documentação do Aspose.Cells](https://reference.aspose.com/cells/net/).

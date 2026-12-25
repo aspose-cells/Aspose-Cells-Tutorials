@@ -199,11 +199,11 @@ Ya domina la creación y administración de libros de Excel con Aspose.Cells par
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo instalo Aspose.Cells para Java en mi proyecto?**
-   - Agreguelo como una dependencia usando Maven o Gradle, como se muestra en este tutorial.
+**¿Cómo instalo Aspose.Cells para Java en mi proyecto?**  
+Agreguelo como una dependencia usando Maven o Gradle, como se muestra en este tutorial.
 
-2. **¿Puedo copiar formatos de celdas junto con las alturas de fila?**
-   - Sí, usar `PasteType.FORMATS` para conservar los atributos de formato durante la copia.
+**¿Puedo copiar formatos de celdas junto con las alturas de fila?**  
+Sí, usar `PasteType.FORMATS` para conservar los atributos de formato durante la copia.
 
-3. **¿Existe soporte para otros formatos de archivos de Excel además de XLSX?**
-   - ¡Por supuesto! Aspose.Cells admite varios formatos, incluidos XLS y CSV.
+**¿Existe soporte para otros formatos de archivos de Excel además de XLSX?**  
+¡Por supuesto! Aspose.Cells admite varios formatos, incluidos XLS y CSV.

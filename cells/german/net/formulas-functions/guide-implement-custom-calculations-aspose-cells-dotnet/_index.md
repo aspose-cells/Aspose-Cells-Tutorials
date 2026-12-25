@@ -146,16 +146,20 @@ Durch die Implementierung einer benutzerdefinierten Berechnungs-Engine mit Aspos
 
 ## FAQ-Bereich
 
-1. **Was ist Aspose.Cells?**
-   - Eine umfassende .NET-Bibliothek, die die programmgesteuerte Bearbeitung von Excel-Tabellen ermöglicht.
-2. **Wie gehe ich mit großen Datensätzen mit benutzerdefinierten Berechnungen um?**
-   - Optimieren Sie, indem Sie komplexe Logik einschränken und die Speichernutzung genau überwachen.
-3. **Kann ich diesen Ansatz in Webanwendungen verwenden?**
-   - Ja, integrieren Sie Aspose.Cells in Ihre Backend-Prozesse, um Tabellenkalkulationsberechnungen durchzuführen.
-4. **Welche Lizenzen sind für Aspose.Cells verfügbar?**
-   - Kostenlose Testversionen, temporäre Lizenzen zum Testen und Volllizenzen für den Produktionseinsatz.
-5. **Wo finde ich weitere Beispiele zur Verwendung benutzerdefinierter Berechnungen?**
-   - Überprüfen Sie die [Aspose-Dokumentation](https://reference.aspose.com/cells/net/) für umfassende Anleitungen und Codebeispiele.
+**Was ist Aspose.Cells?**  
+Eine umfassende .NET-Bibliothek, die die programmgesteuerte Bearbeitung von Excel-Tabellen ermöglicht.
+
+**Wie gehe ich mit großen Datensätzen mit benutzerdefinierten Berechnungen um?**  
+Optimieren Sie, indem Sie komplexe Logik einschränken und die Speichernutzung genau überwachen.
+
+**Kann ich diesen Ansatz in Webanwendungen verwenden?**  
+Ja, integrieren Sie Aspose.Cells in Ihre Backend-Prozesse, um Tabellenkalkulationsberechnungen durchzuführen.
+
+**Welche Lizenzen sind für Aspose.Cells verfügbar?**  
+Kostenlose Testversionen, temporäre Lizenzen zum Testen und Volllizenzen für den Produktionseinsatz.
+
+**Wo finde ich weitere Beispiele zur Verwendung benutzerdefinierter Berechnungen?**  
+Überprüfen Sie die [Aspose-Dokumentation](https://reference.aspose.com/cells/net/) für umfassende Anleitungen und Codebeispiele.
 
 ## Ressourcen
 

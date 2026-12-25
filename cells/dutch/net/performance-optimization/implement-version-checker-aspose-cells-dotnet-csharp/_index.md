@@ -120,16 +120,20 @@ In deze tutorial werd het instellen en gebruiken van een versiecontrole voor Asp
 
 ## FAQ-sectie
 
-1. **Wat is Aspose.Cells voor .NET?**
-   - Een krachtige bibliotheek voor het verwerken van Excel-bestanden binnen .NET-toepassingen.
-2. **Hoe installeer ik Aspose.Cells met NuGet?**
-   - Gebruik `dotnet add package Aspose.Cells` of `Install-Package Aspose.Cells` in de Pakketbeheerconsole.
-3. **Waarom moet ik het versienummer van een bibliotheek controleren?**
-   - Om de compatibiliteit te garanderen en mogelijke problemen te identificeren die kunnen ontstaan door verschillen tussen verschillende softwareversies.
-4. **Kan ik Aspose.Cells gratis gebruiken?**
-   - Ja, er is een gratis proefversie beschikbaar zodat u de functies kunt uitproberen voordat u een licentie koopt.
-5. **Wat zijn enkele veelvoorkomende problemen bij het gebruik van Aspose.Cells in .NET-projecten?**
-   - Veelvoorkomende problemen zijn onder andere ontbrekende afhankelijkheden of onjuiste versieverwijzingen. Deze kunnen worden opgelost door ervoor te zorgen dat het pakket correct wordt geïnstalleerd en beheerd.
+**Wat is Aspose.Cells voor .NET?**  
+Een krachtige bibliotheek voor het verwerken van Excel-bestanden binnen .NET-toepassingen.
+
+**Hoe installeer ik Aspose.Cells met NuGet?**  
+Gebruik `dotnet add package Aspose.Cells` of `Install-Package Aspose.Cells` in de Pakketbeheerconsole.
+
+**Waarom moet ik het versienummer van een bibliotheek controleren?**  
+Om de compatibiliteit te garanderen en mogelijke problemen te identificeren die kunnen ontstaan door verschillen tussen verschillende softwareversies.
+
+**Kan ik Aspose.Cells gratis gebruiken?**  
+Ja, er is een gratis proefversie beschikbaar zodat u de functies kunt uitproberen voordat u een licentie koopt.
+
+**Wat zijn enkele veelvoorkomende problemen bij het gebruik van Aspose.Cells in .NET-projecten?**  
+Veelvoorkomende problemen zijn onder andere ontbrekende afhankelijkheden of onjuiste versieverwijzingen. Deze kunnen worden opgelost door ervoor te zorgen dat het pakket correct wordt geïnstalleerd en beheerd.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/cells/net/)

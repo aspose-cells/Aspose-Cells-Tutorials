@@ -158,20 +158,20 @@ Dieses Tutorial behandelte grundlegende Techniken zum Erstellen und Verwalten vo
 
 ## FAQ-Bereich
 
-1. **Wie gehe ich am besten mit großen Excel-Dateien um?**
-   - Verwenden Sie speichereffiziente Methoden wie Streaming-Daten, wenn Sie mit großen Datensätzen arbeiten.
-   
-2. **Kann ich Aspose.Cells in einer Cloud-Umgebung verwenden?**
-   - Ja, Aspose bietet Cloud-APIs, die in Ihre Anwendungen integriert werden können.
+**Wie gehe ich am besten mit großen Excel-Dateien um?**  
+Verwenden Sie speichereffiziente Methoden wie Streaming-Daten, wenn Sie mit großen Datensätzen arbeiten.
 
-3. **Wie behebe ich Fehler beim Speichern der Arbeitsmappe?**
-   - Stellen Sie sicher, dass die Dateipfade korrekt sind und die Berechtigungen zum Schreiben von Dateien entsprechend eingestellt sind.
+**Kann ich Aspose.Cells in einer Cloud-Umgebung verwenden?**  
+Ja, Aspose bietet Cloud-APIs, die in Ihre Anwendungen integriert werden können.
 
-4. **Was ist, wenn der Hyperlink nach dem Speichern nicht funktioniert?**
-   - Überprüfen Sie den Zielpfad in `Hyperlinks.Add` und stellen Sie sicher, dass es nach dem Speichern gültig ist.
-   
-5. **Ist Aspose.Cells für Anwendungen auf Unternehmensebene geeignet?**
-   - Auf jeden Fall, sein robuster Funktionsumfang macht es ideal für die Bearbeitung komplexer Excel-Aufgaben im großen Maßstab.
+**Wie behebe ich Fehler beim Speichern der Arbeitsmappe?**  
+Stellen Sie sicher, dass die Dateipfade korrekt sind und die Berechtigungen zum Schreiben von Dateien entsprechend eingestellt sind.
+
+**Was ist, wenn der Hyperlink nach dem Speichern nicht funktioniert?**  
+Überprüfen Sie den Zielpfad in `Hyperlinks.Add` und stellen Sie sicher, dass es nach dem Speichern gültig ist.
+
+**Ist Aspose.Cells für Anwendungen auf Unternehmensebene geeignet?**  
+Auf jeden Fall, sein robuster Funktionsumfang macht es ideal für die Bearbeitung komplexer Excel-Aufgaben im großen Maßstab.
 
 ## Ressourcen
 

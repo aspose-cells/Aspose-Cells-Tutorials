@@ -166,20 +166,20 @@ För att utforska Aspose.Cells ytterligare, överväg att experimentera med andr
 
 ## FAQ-sektion
 
-1. **Kan jag länka flera egenskaper till samma intervall?**
-   - Ja, du kan koppla flera egenskaper till ett enda innehållsområde i din Excel-fil.
+**Kan jag länka flera egenskaper till samma intervall?**  
+Ja, du kan koppla flera egenskaper till ett enda innehållsområde i din Excel-fil.
 
-2. **Vad händer om mitt länkade intervall tas bort?**
-   - Egenskapen kommer att finnas kvar men förlora sin dynamiska koppling tills den länkas på nytt till ett befintligt intervall.
+**Vad händer om mitt länkade intervall tas bort?**  
+Egenskapen kommer att finnas kvar men förlora sin dynamiska koppling tills den länkas på nytt till ett befintligt intervall.
 
-3. **Hur tar jag bort en länk från en dokumentegenskap?**
-   - Ställ helt enkelt in fastighetens `IsLinkedToContent` attribut till `false`.
+**Hur tar jag bort en länk från en dokumentegenskap?**  
+Ställ helt enkelt in fastighetens `IsLinkedToContent` attribut till `false`.
 
-4. **Kan detta automatiseras för flera filer samtidigt?**
-   - Ja, genom att iterera över en katalog med Excel-filer och tillämpa samma länkningslogik.
+**Kan detta automatiseras för flera filer samtidigt?**  
+Ja, genom att iterera över en katalog med Excel-filer och tillämpa samma länkningslogik.
 
-5. **Vilka är några long-tail-nyckelord relaterade till Aspose.Cells .NET-länkningsegenskaper?**
-   - "Aspose.Cells dynamisk dokumentegenskapskoppling", "Automatisering av Excel-innehållsområdesegenskaper med Aspose".
+**Vilka är några long-tail-nyckelord relaterade till Aspose.Cells .NET-länkningsegenskaper?**  
+"Aspose.Cells dynamisk dokumentegenskapskoppling", "Automatisering av Excel-innehållsområdesegenskaper med Aspose".
 
 ## Resurser
 

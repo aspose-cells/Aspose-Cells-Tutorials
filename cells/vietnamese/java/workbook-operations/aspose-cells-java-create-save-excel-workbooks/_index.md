@@ -190,8 +190,8 @@ Trong hướng dẫn này, chúng tôi đã khám phá cách tận dụng Aspose
 
 ## Phần Câu hỏi thường gặp
 
-1. **Phiên bản Java tối thiểu cần có cho Aspose.Cells là bao nhiêu?**
-   - JDK 8 trở lên.
+**Phiên bản Java tối thiểu cần có cho Aspose.Cells là bao nhiêu?**  
+JDK 8 trở lên.
 
-2. **Tôi có thể sử dụng Aspose.Cells với các công cụ xây dựng khác ngoài Maven/Gradle không?**
-   - Có, bạn có thể tải xuống và thêm thủ công các tệp JAR vào classpath của dự án.
+**Tôi có thể sử dụng Aspose.Cells với các công cụ xây dựng khác ngoài Maven/Gradle không?**  
+Có, bạn có thể tải xuống và thêm thủ công các tệp JAR vào classpath của dự án.

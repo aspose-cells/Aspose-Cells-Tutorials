@@ -147,16 +147,20 @@ Prêt à passer à l'étape suivante ? Mettez en œuvre ces solutions dans vos 
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Cells pour .NET ?**
-   - Une bibliothèque qui permet aux développeurs de créer, manipuler et restituer des feuilles de calcul Excel par programmation.
-2. **Puis-je utiliser Aspose.Cells avec d’autres langages de programmation ?**
-   - Oui, il prend en charge Java, C++, Python et plus encore.
-3. **Comment obtenir une licence pour Aspose.Cells ?**
-   - Visitez le [Page d'achat Aspose](https://purchase.aspose.com/buy) pour acheter une licence complète ou demander une licence temporaire.
-4. **Quels sont les problèmes courants lors du masquage de lignes/colonnes ?**
-   - Assurez-vous que l'utilisation de l'index et les paramètres de chemin de fichier sont corrects pour éviter les erreurs d'exécution.
-5. **Aspose.Cells peut-il gérer efficacement les fichiers Excel volumineux ?**
-   - Oui, il est optimisé pour les performances avec des fonctionnalités telles que les lectures/écritures en streaming.
+**Qu'est-ce qu'Aspose.Cells pour .NET ?**  
+Une bibliothèque qui permet aux développeurs de créer, manipuler et restituer des feuilles de calcul Excel par programmation.
+
+**Puis-je utiliser Aspose.Cells avec d’autres langages de programmation ?**  
+Oui, il prend en charge Java, C++, Python et plus encore.
+
+**Comment obtenir une licence pour Aspose.Cells ?**  
+Visitez le [Page d'achat Aspose](https://purchase.aspose.com/buy) pour acheter une licence complète ou demander une licence temporaire.
+
+**Quels sont les problèmes courants lors du masquage de lignes/colonnes ?**  
+Assurez-vous que l'utilisation de l'index et les paramètres de chemin de fichier sont corrects pour éviter les erreurs d'exécution.
+
+**Aspose.Cells peut-il gérer efficacement les fichiers Excel volumineux ?**  
+Oui, il est optimisé pour les performances avec des fonctionnalités telles que les lectures/écritures en streaming.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/cells/net/)

@@ -130,20 +130,21 @@ Bây giờ bạn đã học cách định dạng bảng trục bằng Aspose.Cel
 Sẵn sàng áp dụng vào thực tế chưa? Hãy thử và xem nó có thể biến đổi các ứng dụng dựa trên Excel của bạn như thế nào!
 
 ## Phần Câu hỏi thường gặp (H2)
-1. **Aspose.Cells dành cho .NET là gì?**
-   - Một thư viện cho phép thao tác các tệp Excel trong các ứng dụng .NET, cung cấp các tính năng như định dạng bảng trục.
 
-2. **Làm thế nào để tôi bắt đầu dùng thử Aspose.Cells miễn phí?**
-   - Ghé thăm [trang dùng thử miễn phí](https://releases.aspose.com/cells/net/) để tải xuống và bắt đầu thử nghiệm với Aspose.Cells.
+**Aspose.Cells dành cho .NET là gì?**  
+Một thư viện cho phép thao tác các tệp Excel trong các ứng dụng .NET, cung cấp các tính năng như định dạng bảng trục.
 
-3. **Tôi có thể định dạng các phần tử khác trong Excel bằng Aspose.Cells không?**
-   - Có, bạn có thể định dạng bảng tính, ô, biểu đồ, v.v., mang lại khả năng kiểm soát toàn diện đối với các tệp Excel của bạn.
+**Làm thế nào để tôi bắt đầu dùng thử Aspose.Cells miễn phí?**  
+Ghé thăm [trang dùng thử miễn phí](https://releases.aspose.com/cells/net/) để tải xuống và bắt đầu thử nghiệm với Aspose.Cells.
 
-4. **Một số lỗi thường gặp khi định dạng bảng trục là gì?**
-   - Đảm bảo các kiểu không xung đột với các định dạng hiện có; luôn lưu các thay đổi để giữ nguyên định dạng.
+**Tôi có thể định dạng các phần tử khác trong Excel bằng Aspose.Cells không?**  
+Có, bạn có thể định dạng bảng tính, ô, biểu đồ, v.v., mang lại khả năng kiểm soát toàn diện đối với các tệp Excel của bạn.
 
-5. **Aspose.Cells có tương thích với tất cả các phiên bản .NET không?**
-   - Aspose.Cells hỗ trợ cả .NET Framework và .NET Core, đảm bảo khả năng tương thích trên nhiều môi trường khác nhau.
+**Một số lỗi thường gặp khi định dạng bảng trục là gì?**  
+Đảm bảo các kiểu không xung đột với các định dạng hiện có; luôn lưu các thay đổi để giữ nguyên định dạng.
+
+**Aspose.Cells có tương thích với tất cả các phiên bản .NET không?**  
+Aspose.Cells hỗ trợ cả .NET Framework và .NET Core, đảm bảo khả năng tương thích trên nhiều môi trường khác nhau.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells cho .NET](https://reference.aspose.com/cells/net/)

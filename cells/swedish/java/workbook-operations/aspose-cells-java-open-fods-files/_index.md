@@ -142,16 +142,21 @@ Du har lärt dig hur du konfigurerar och använder Aspose.Cells för Java för a
 Redo att komma igång? Implementera dessa steg i ditt projekt och se hur Aspose.Cells förbättrar dina databehandlingsmöjligheter!
 
 ## FAQ-sektion
-1. **Vad är en FODS-fil, och varför ska man använda Aspose.Cells för Java för att öppna den?**
-   - En FODS-fil är ett format som används för att lagra strukturerad data. Aspose.Cells har robust stöd för att öppna dessa filer i Java.
-2. **Kan jag bearbeta stora FODS-filer effektivt med Aspose.Cells?**
-   - Ja, genom att följa bästa praxis för minneshantering och effektiva laddningsalternativ.
-3. **Måste jag köpa Aspose.Cells för att kunna använda det under en provperiod?**
-   - Nej, du kan ladda ner en gratis provversion från Asposes webbplats.
-4. **Hur hanterar jag fel när jag öppnar FODS-filer?**
-   - Kontrollera dina filsökvägar och se till att du använder kompatibla biblioteksversioner.
-5. **Vilka andra funktioner erbjuder Aspose.Cells för Java-utvecklare?**
-   - Utöver att öppna filer stöder den datamanipulation, konvertering till olika format och mycket mer.
+
+**Vad är en FODS-fil, och varför ska man använda Aspose.Cells för Java för att öppna den?**  
+En FODS-fil är ett format som används för att lagra strukturerad data. Aspose.Cells har robust stöd för att öppna dessa filer i Java.
+
+**Kan jag bearbeta stora FODS-filer effektivt med Aspose.Cells?**  
+Ja, genom att följa bästa praxis för minneshantering och effektiva laddningsalternativ.
+
+**Måste jag köpa Aspose.Cells för att kunna använda det under en provperiod?**  
+Nej, du kan ladda ner en gratis provversion från Asposes webbplats.
+
+**Hur hanterar jag fel när jag öppnar FODS-filer?**  
+Kontrollera dina filsökvägar och se till att du använder kompatibla biblioteksversioner.
+
+**Vilka andra funktioner erbjuder Aspose.Cells för Java-utvecklare?**  
+Utöver att öppna filer stöder den datamanipulation, konvertering till olika format och mycket mer.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/cells/java/)

@@ -137,20 +137,21 @@ In questo tutorial, hai imparato come proteggere i tuoi file Excel utilizzando u
 Successivamente, esplora altre funzionalità di Aspose.Cells o integralo ulteriormente nelle tue applicazioni per migliorare le capacità di gestione dei documenti.
 
 ## Sezione FAQ (H2)
-1. **Cos'è la crittografia avanzata?**
-   - La crittografia avanzata prevede l'utilizzo di algoritmi e lunghezze di chiave complesse per proteggere i dati, rendendo difficile la decifrabilità del contenuto da parte di soggetti non autorizzati.
 
-2. **Come posso ottenere una licenza temporanea per Aspose.Cells?**
-   - Visita [Pagina della licenza temporanea di Aspose](https://purchase.aspose.com/temporary-license/) per richiedere una versione di prova con accesso a tutte le funzionalità.
+**Cos'è la crittografia avanzata?**  
+La crittografia avanzata prevede l'utilizzo di algoritmi e lunghezze di chiave complesse per proteggere i dati, rendendo difficile la decifrabilità del contenuto da parte di soggetti non autorizzati.
 
-3. **Posso usare Aspose.Cells nei progetti .NET Core?**
-   - Sì, Aspose.Cells è compatibile sia con le applicazioni .NET Framework che .NET Core.
+**Come posso ottenere una licenza temporanea per Aspose.Cells?**  
+Visita [Pagina della licenza temporanea di Aspose](https://purchase.aspose.com/temporary-license/) per richiedere una versione di prova con accesso a tutte le funzionalità.
 
-4. **Quali sono gli errori più comuni quando si utilizza la crittografia con Aspose.Cells?**
-   - Tra i problemi più comuni rientrano percorsi di file errati o riferimenti DLL mancanti: assicurati che la configurazione del progetto sia corretta.
+**Posso usare Aspose.Cells nei progetti .NET Core?**  
+Sì, Aspose.Cells è compatibile sia con le applicazioni .NET Framework che .NET Core.
 
-5. **In che modo l'impostazione di una password migliora la sicurezza dei file Excel?**
-   - Una password limita l'accesso al file, richiedendo l'autenticazione prima di poterlo aprire o modificare.
+**Quali sono gli errori più comuni quando si utilizza la crittografia con Aspose.Cells?**  
+Tra i problemi più comuni rientrano percorsi di file errati o riferimenti DLL mancanti: assicurati che la configurazione del progetto sia corretta.
+
+**In che modo l'impostazione di una password migliora la sicurezza dei file Excel?**  
+Una password limita l'accesso al file, richiedendo l'autenticazione prima di poterlo aprire o modificare.
 
 ## Risorse
 - [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/net/)

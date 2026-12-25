@@ -163,20 +163,21 @@ workbook.Save(Path.Combine(outputDir, "styled_workbook.xlsx"), SaveFormat.Xlsx);
 尝试在您的下一个项目中实施这些解决方案并看看它们带来的不同！
 
 ## 常见问题解答部分
-1. **什么是 Aspose.Cells for .NET？**
-   - 一个允许您以编程方式处理 Excel 文件的库，提供工作簿创建、操作和样式等功能。
 
-2. **如何在我的项目中安装 Aspose.Cells？**
-   - 使用 .NET CLI 或包管理器 `dotnet add package Aspose.Cells` 或者 `PM> NuGet\Install-Package Aspose。Cells`.
+**什么是 Aspose.Cells for .NET？**  
+一个允许您以编程方式处理 Excel 文件的库，提供工作簿创建、操作和样式等功能。
 
-3. **我可以设置整行或整列的样式吗？**
-   - 是的，您可以使用 Aspose.Cells 提供的方法将样式应用于整行和整列。
+**如何在我的项目中安装 Aspose.Cells？**  
+使用 .NET CLI 或包管理器 `dotnet add package Aspose.Cells` 或者 `PM> NuGet\Install-Package Aspose。Cells`.
 
-4. **保存工作簿时有哪些常见问题？**
-   - 在尝试保存文件之前确保目录存在，并处理与文件权限相关的异常。
+**我可以设置整行或整列的样式吗？**  
+是的，您可以使用 Aspose.Cells 提供的方法将样式应用于整行和整列。
 
-5. **如何优化大型 Excel 文件的性能？**
-   - 使用流数据等节省内存的做法，而不是将整个文件加载到内存中。
+**保存工作簿时有哪些常见问题？**  
+在尝试保存文件之前确保目录存在，并处理与文件权限相关的异常。
+
+**如何优化大型 Excel 文件的性能？**  
+使用流数据等节省内存的做法，而不是将整个文件加载到内存中。
 
 ## 资源
 - [Aspose.Cells .NET文档](https://reference.aspose.com/cells/net/)

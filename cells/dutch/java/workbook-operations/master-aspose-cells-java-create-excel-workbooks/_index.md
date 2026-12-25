@@ -147,16 +147,21 @@ In deze tutorial heb je geleerd hoe je Excel-werkmappen kunt maken, opslaan en b
 Om uw vaardigheden verder te verbeteren, kunt u de aanvullende functies van Aspose.Cells verkennen en overwegen deze te integreren in complexere systemen of workflows.
 
 ## FAQ-sectie
-1. **Wat is Aspose.Cells voor Java?**
-   - Een bibliotheek waarmee ontwikkelaars Excel-bestanden kunnen maken en bewerken met behulp van Java.
-2. **Hoe voeg ik een geregistreerde referentie toe in VBA?**
-   - Gebruik de `addRegisteredReference` methode met geschikte parameters, zoals GUID's en bestandspaden.
-3. **Kan ik Aspose.Cells gebruiken zonder licentie?**
-   - U kunt beginnen met een gratis proefversie, maar er gelden beperkingen totdat u een volledige licentie aanschaft.
-4. **Wat zijn enkele veelvoorkomende problemen bij het opslaan van werkmappen?**
-   - Zorg voor de juiste directorypaden en voldoende rechten om bestanden te schrijven.
-5. **Hoe beheer ik het geheugengebruik in Aspose.Cells?**
-   - Configureer geheugeninstellingen via `Workbook.setMemorySetting`.
+
+**Wat is Aspose.Cells voor Java?**  
+Een bibliotheek waarmee ontwikkelaars Excel-bestanden kunnen maken en bewerken met behulp van Java.
+
+**Hoe voeg ik een geregistreerde referentie toe in VBA?**  
+Gebruik de `addRegisteredReference` methode met geschikte parameters, zoals GUID's en bestandspaden.
+
+**Kan ik Aspose.Cells gebruiken zonder licentie?**  
+U kunt beginnen met een gratis proefversie, maar er gelden beperkingen totdat u een volledige licentie aanschaft.
+
+**Wat zijn enkele veelvoorkomende problemen bij het opslaan van werkmappen?**  
+Zorg voor de juiste directorypaden en voldoende rechten om bestanden te schrijven.
+
+**Hoe beheer ik het geheugengebruik in Aspose.Cells?**  
+Configureer geheugeninstellingen via `Workbook.setMemorySetting`.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/cells/java/)

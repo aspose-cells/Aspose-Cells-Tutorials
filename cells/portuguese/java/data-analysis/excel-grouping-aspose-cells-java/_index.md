@@ -154,16 +154,21 @@ Neste tutorial, abordamos as etapas de agrupamento e ocultação de linhas e col
 **Próximos passos:** Experimente diferentes agrupamentos ou integre esses recursos em seus aplicativos Java existentes.
 
 ## Seção de perguntas frequentes
-1. **Qual é o propósito de agrupar linhas/colunas?**
-   - O agrupamento organiza os dados para melhor legibilidade e análise.
-2. **Posso desagrupar linhas depois que elas forem agrupadas?**
-   - Sim, você pode usar `cells.ungroupRows()` ou `cells.ungroupColumns()` para reverter o agrupamento.
-3. **O que acontece se eu tentar agrupar linhas/colunas não adjacentes?**
-   - O agrupamento só se aplica a intervalos contíguos; tentar agrupar intervalos não adjacentes resultará em erro.
-4. **Como posso garantir que minha licença esteja configurada corretamente para o Aspose.Cells?**
-   - Siga as instruções no site da Aspose para baixar e aplicar seu arquivo de licença corretamente.
-5. **É possível agrupar linhas/colunas em várias planilhas?**
-   - Embora você possa iterar em várias planilhas, o agrupamento é realizado por instância da planilha.
+
+**Qual é o propósito de agrupar linhas/colunas?**  
+O agrupamento organiza os dados para melhor legibilidade e análise.
+
+**Posso desagrupar linhas depois que elas forem agrupadas?**  
+Sim, você pode usar `cells.ungroupRows()` ou `cells.ungroupColumns()` para reverter o agrupamento.
+
+**O que acontece se eu tentar agrupar linhas/colunas não adjacentes?**  
+O agrupamento só se aplica a intervalos contíguos; tentar agrupar intervalos não adjacentes resultará em erro.
+
+**Como posso garantir que minha licença esteja configurada corretamente para o Aspose.Cells?**  
+Siga as instruções no site da Aspose para baixar e aplicar seu arquivo de licença corretamente.
+
+**É possível agrupar linhas/colunas em várias planilhas?**  
+Embora você possa iterar em várias planilhas, o agrupamento é realizado por instância da planilha.
 
 ## Recursos
 - [Documentação Java do Aspose.Cells](https://reference.aspose.com/cells/java/)

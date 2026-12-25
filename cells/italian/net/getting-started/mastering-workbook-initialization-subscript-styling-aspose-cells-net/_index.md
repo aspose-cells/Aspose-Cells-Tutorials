@@ -141,20 +141,20 @@ Hai imparato come inizializzare una cartella di lavoro e applicare lo stile di p
 
 ## Sezione FAQ
 
-1. **Che cos'è Aspose.Cells per .NET?**
-   - Una libreria che consente agli sviluppatori di leggere, scrivere e manipolare file Excel a livello di programmazione nelle applicazioni .NET.
+**Che cos'è Aspose.Cells per .NET?**  
+Una libreria che consente agli sviluppatori di leggere, scrivere e manipolare file Excel a livello di programmazione nelle applicazioni .NET.
 
-2. **Come faccio ad applicare lo stile apice anziché pedice?**
-   - Imposta il `style.Font.IsSuperscript` proprietà a `true`.
+**Come faccio ad applicare lo stile apice anziché pedice?**  
+Imposta il `style.Font.IsSuperscript` proprietà a `true`.
 
-3. **Aspose.Cells è in grado di gestire in modo efficiente file Excel di grandi dimensioni?**
-   - Sì, con un'adeguata gestione della memoria e tecniche di elaborazione batch.
+**Aspose.Cells è in grado di gestire in modo efficiente file Excel di grandi dimensioni?**  
+Sì, con un'adeguata gestione della memoria e tecniche di elaborazione batch.
 
-4. **Esiste una versione gratuita di Aspose.Cells per .NET?**
-   - È disponibile una licenza di prova limitata, ma per usufruire di tutte le funzionalità negli ambienti di produzione è necessaria una licenza a pagamento.
+**Esiste una versione gratuita di Aspose.Cells per .NET?**  
+È disponibile una licenza di prova limitata, ma per usufruire di tutte le funzionalità negli ambienti di produzione è necessaria una licenza a pagamento.
 
-5. **Come posso convertire un file Excel in un altro formato utilizzando Aspose.Cells?**
-   - Utilizzare il `Workbook.Save()` metodo con il formato di output desiderato specificato.
+**Come posso convertire un file Excel in un altro formato utilizzando Aspose.Cells?**  
+Utilizzare il `Workbook.Save()` metodo con il formato di output desiderato specificato.
 
 ## Risorse
 

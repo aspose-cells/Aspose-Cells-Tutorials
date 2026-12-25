@@ -138,20 +138,20 @@ Bạn đã sẵn sàng để nâng cao kỹ năng tự động hóa của mình 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi phải xử lý các tập dữ liệu lớn như thế nào khi hợp nhất các bảng tính?**
-   - Sử dụng các phép tính phạm vi hiệu quả và cân nhắc xử lý không đồng bộ để quản lý hiệu quả các tập dữ liệu lớn.
+**Tôi phải xử lý các tập dữ liệu lớn như thế nào khi hợp nhất các bảng tính?**  
+Sử dụng các phép tính phạm vi hiệu quả và cân nhắc xử lý không đồng bộ để quản lý hiệu quả các tập dữ liệu lớn.
 
-2. **Tôi có thể hợp nhất các phạm vi cụ thể từ mỗi bảng tính thay vì toàn bộ bảng tính không?**
-   - Có, hãy sửa đổi logic lựa chọn sourceRange để nhắm mục tiêu vào các phạm vi ô cụ thể.
+**Tôi có thể hợp nhất các phạm vi cụ thể từ mỗi bảng tính thay vì toàn bộ bảng tính không?**  
+Có, hãy sửa đổi logic lựa chọn sourceRange để nhắm mục tiêu vào các phạm vi ô cụ thể.
 
-3. **Những vấn đề thường gặp khi sử dụng Aspose.Cells để hợp nhất các bảng tính là gì?**
-   - Các vấn đề thường gặp bao gồm lỗi đường dẫn tệp và phạm vi không khớp; hãy kiểm tra lại đường dẫn và phép tính.
+**Những vấn đề thường gặp khi sử dụng Aspose.Cells để hợp nhất các bảng tính là gì?**  
+Các vấn đề thường gặp bao gồm lỗi đường dẫn tệp và phạm vi không khớp; hãy kiểm tra lại đường dẫn và phép tính.
 
-4. **Có giới hạn số lượng bài tập tôi có thể gộp không?**
-   - Giới hạn thực tế phụ thuộc vào tính khả dụng của bộ nhớ và hiệu suất hệ thống, nhưng Aspose.Cells xử lý số lượng lớn một cách hiệu quả.
+**Có giới hạn số lượng bài tập tôi có thể gộp không?**  
+Giới hạn thực tế phụ thuộc vào tính khả dụng của bộ nhớ và hiệu suất hệ thống, nhưng Aspose.Cells xử lý số lượng lớn một cách hiệu quả.
 
-5. **Tôi có thể tự động hóa quy trình này cho nhiều tệp Excel trong một thư mục không?**
-   - Có, lặp qua từng tệp trong thư mục của bạn và áp dụng cùng một logic hợp nhất để tự động xử lý.
+**Tôi có thể tự động hóa quy trình này cho nhiều tệp Excel trong một thư mục không?**  
+Có, lặp qua từng tệp trong thư mục của bạn và áp dụng cùng một logic hợp nhất để tự động xử lý.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/)

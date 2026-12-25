@@ -136,16 +136,21 @@ Anda kini telah menguasai dasar-dasar memodifikasi validasi buku kerja menggunak
 Siap untuk meningkatkan keterampilan otomatisasi Excel Anda ke tingkat berikutnya? Cobalah menerapkan solusi ini hari ini!
 
 ## GYIK szekció
-1. **Bagaimana cara memperoleh lisensi sementara untuk pengujian lanjutan?**  
-   Látogatás [Aspose ideiglenes engedély](https://purchase.aspose.com/temporary-license/) untuk informasi lebih lanjut tentang cara memperoleh lisensi sementara gratis.
-2. **Az Aspose.Cells hatékonyan tudja kezelni a nagy Excel fájlokat?**  
-   Ya, dengan teknik manajemen memori yang dioptimalkan dan praktik penanganan data yang efisien, Aspose.Cells dapat memproses buku kerja Excel yang substansial secara efektif.
-3. **Apa saja kesalahan umum saat memodifikasi validasi?**  
-   Pastikan lembar kerja dan indeks validasi ada untuk menghindari `IndexOutOfRangeException`Selalu verifikasi jalur untuk direktori sumber dan keluaran.
-4. **Bagaimana cara memecahkan masalah saat menyimpan file?**  
-   Periksa izin jalur file dan pastikan aplikasi Anda memiliki akses tulis ke direktori yang ditentukan.
-5. **Apakah ada batasan pada versi Excel yang didukung oleh Aspose.Cells?**  
-   Aspose.Cells mendukung berbagai format Excel, termasuk versi lama seperti Excel 97-2003 dan versi baru seperti XLSX dan XLSM.
+
+**Bagaimana cara memperoleh lisensi sementara untuk pengujian lanjutan?**  
+Látogatás [Aspose ideiglenes engedély](https://purchase.aspose.com/temporary-license/) untuk informasi lebih lanjut tentang cara memperoleh lisensi sementara gratis.
+
+**Az Aspose.Cells hatékonyan tudja kezelni a nagy Excel fájlokat?**  
+Ya, dengan teknik manajemen memori yang dioptimalkan dan praktik penanganan data yang efisien, Aspose.Cells dapat memproses buku kerja Excel yang substansial secara efektif.
+
+**Apa saja kesalahan umum saat memodifikasi validasi?**  
+Pastikan lembar kerja dan indeks validasi ada untuk menghindari `IndexOutOfRangeException`Selalu verifikasi jalur untuk direktori sumber dan keluaran.
+
+**Bagaimana cara memecahkan masalah saat menyimpan file?**  
+Periksa izin jalur file dan pastikan aplikasi Anda memiliki akses tulis ke direktori yang ditentukan.
+
+**Apakah ada batasan pada versi Excel yang didukung oleh Aspose.Cells?**  
+Aspose.Cells mendukung berbagai format Excel, termasuk versi lama seperti Excel 97-2003 dan versi baru seperti XLSX dan XLSM.
 
 ## Erőforrás
 Jelajahi lebih jauh dengan sumber daya berharga ini:

@@ -187,20 +187,20 @@ To deepen your knowledge, consider exploring more advanced features like chart c
 
 ## FAQ Section
 
-1. **How do I handle errors when saving an Excel file?**
-   - Ensure you have write permissions to the target directory and that the file is not open in another application.
+**How do I handle errors when saving an Excel file?**  
+Ensure you have write permissions to the target directory and that the file is not open in another application.
 
-2. **Can Aspose.Cells work with older versions of Excel files (.xls)?**
-   - Yes, it supports a wide range of formats including .xls, but consider using .xlsx for enhanced features.
+**Can Aspose.Cells work with older versions of Excel files (.xls)?**  
+Yes, it supports a wide range of formats including .xls, but consider using .xlsx for enhanced features.
 
-3. **Is there a limit to how many worksheets I can add?**
-   - The practical limit is determined by your system's memory and Aspose.Cells' handling capabilities.
+**Is there a limit to how many worksheets I can add?**  
+The practical limit is determined by your system's memory and Aspose.Cells' handling capabilities.
 
-4. **What if my date formatting doesn't display correctly?**
-   - Double-check the style settings; incorrect format codes might lead to unexpected results.
+**What if my date formatting doesn't display correctly?**  
+Double-check the style settings; incorrect format codes might lead to unexpected results.
 
-5. **Where can I find more examples of using Aspose.Cells for Java?**
-   - The [Aspose.Cells GitHub Repository](https://github.com/aspose-cells) is a great resource for code samples and project ideas.
+**Where can I find more examples of using Aspose.Cells for Java?**  
+The [Aspose.Cells GitHub Repository](https://github.com/aspose-cells) is a great resource for code samples and project ideas.
 
 ## Resources
 

@@ -163,16 +163,21 @@ Artık Java için Aspose.Cells'in çalışma kitaplarını başlatmaktan satır 
 Daha derine dalmaya hazır mısınız? Bu özellikleri bir sonraki projenize uygulamaya çalışın!
 
 ## SSS Bölümü
-1. **Java için Aspose.Cells nedir?**
-   - Java uygulamalarında Excel dosyalarıyla çalışmak için kapsamlı yetenekler sağlayan bir kütüphane.
-2. **Maven kullanarak Aspose.Cells'i nasıl kurarım?**
-   - Yukarıda verilen bağımlılık kod parçacığını şuraya ekleyin: `pom.xml`.
-3. **Aspose.Cells'i ücretsiz kullanabilir miyim?**
-   - Ücretsiz denemeyle başlayabilir ve daha uzun süreli değerlendirme için geçici lisans alabilirsiniz.
-4. **Aspose.Cells hangi dosya formatlarını destekliyor?**
-   - Excel formatlarının geniş bir yelpazesini destekler; bunlar arasında şunlar yer alır: `.xls`, `.xlsx`ve daha fazlası.
-5. **Aspose.Cells'de satırların grubunu nasıl kaldırabilirim?**
-   - Kullanın `ungroupRows(int firstRow, int totalRows)` yönteminiz `Cells` nesne.
+
+**Java için Aspose.Cells nedir?**  
+Java uygulamalarında Excel dosyalarıyla çalışmak için kapsamlı yetenekler sağlayan bir kütüphane.
+
+**Maven kullanarak Aspose.Cells'i nasıl kurarım?**  
+Yukarıda verilen bağımlılık kod parçacığını şuraya ekleyin: `pom.xml`.
+
+**Aspose.Cells'i ücretsiz kullanabilir miyim?**  
+Ücretsiz denemeyle başlayabilir ve daha uzun süreli değerlendirme için geçici lisans alabilirsiniz.
+
+**Aspose.Cells hangi dosya formatlarını destekliyor?**  
+Excel formatlarının geniş bir yelpazesini destekler; bunlar arasında şunlar yer alır: `.xls`, `.xlsx`ve daha fazlası.
+
+**Aspose.Cells'de satırların grubunu nasıl kaldırabilirim?**  
+Kullanın `ungroupRows(int firstRow, int totalRows)` yönteminiz `Cells` nesne.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/java/)

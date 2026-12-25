@@ -149,16 +149,20 @@ Découvrez d'autres fonctionnalités d'Aspose.Cells telles que la création de g
 
 ## Section FAQ
 
-1. **Comment intégrer Aspose.Cells dans une application Spring Boot ?**
-   - Ajoutez la dépendance à votre `pom.xml` et configurez-le dans votre couche de service.
-2. **Aspose.Cells peut-il gérer efficacement les fichiers volumineux ?**
-   - Oui, avec une gestion appropriée de la mémoire et des API de streaming, il peut traiter efficacement de grands ensembles de données.
-3. **Quels sont les problèmes courants lors de la modification de tableaux croisés dynamiques ?**
-   - Assurez-vous que les champs de données existent avant d'appliquer les fonctions ; vérifiez les indices corrects pour éviter les erreurs.
-4. **Existe-t-il un moyen d’automatiser la génération quotidienne de rapports Excel ?**
-   - Planifiez des tâches à l'aide de tâches cron ou d'outils similaires, en intégrant Aspose.Cells dans ces scripts.
-5. **Comment puis-je obtenir de l'aide si je rencontre des problèmes avec Aspose.Cells ?**
-   - Visitez le [Forum Aspose](https://forum.aspose.com/c/cells/9) pour l'aide communautaire et le soutien officiel.
+**Comment intégrer Aspose.Cells dans une application Spring Boot ?**  
+Ajoutez la dépendance à votre `pom.xml` et configurez-le dans votre couche de service.
+
+**Aspose.Cells peut-il gérer efficacement les fichiers volumineux ?**  
+Oui, avec une gestion appropriée de la mémoire et des API de streaming, il peut traiter efficacement de grands ensembles de données.
+
+**Quels sont les problèmes courants lors de la modification de tableaux croisés dynamiques ?**  
+Assurez-vous que les champs de données existent avant d'appliquer les fonctions ; vérifiez les indices corrects pour éviter les erreurs.
+
+**Existe-t-il un moyen d’automatiser la génération quotidienne de rapports Excel ?**  
+Planifiez des tâches à l'aide de tâches cron ou d'outils similaires, en intégrant Aspose.Cells dans ces scripts.
+
+**Comment puis-je obtenir de l'aide si je rencontre des problèmes avec Aspose.Cells ?**  
+Visitez le [Forum Aspose](https://forum.aspose.com/c/cells/9) pour l'aide communautaire et le soutien officiel.
 
 ## Ressources
 - **Documentation:** [Référence Java Aspose.Cells](https://reference.aspose.com/cells/java/)

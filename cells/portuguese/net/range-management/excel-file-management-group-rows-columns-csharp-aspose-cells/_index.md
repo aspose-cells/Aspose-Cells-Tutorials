@@ -166,16 +166,20 @@ Ao dominar o agrupamento de linhas e colunas no Aspose.Cells, você pode aprimor
 
 ## Seção de perguntas frequentes
 
-1. **Como lidar com exceções ao usar FileStream?**
-   - Use blocos try-catch em torno de operações de arquivo para gerenciar exceções com elegância.
-2. **Posso agrupar linhas e colunas em uma única operação?**
-   - Sim, mas geralmente é mais claro executar essas ações separadamente para facilitar a leitura.
-3. **E se meu arquivo for muito grande para abrir rapidamente?**
-   - Considere usar as opções de carregamento de streaming do Aspose.Cells para lidar com arquivos grandes de forma mais eficiente.
-4. **Como restauro linhas/colunas ocultas?** 
-   - Usar `wouksheet.Cells.UngroupRows` or `worksheet.Cells.UngroupColumns`.
-5. **Quais são os requisitos de licenciamento para uso comercial?**
-   - As aplicações comerciais requerem uma licença adquirida; consulte [Aspose Compra](https://purchase.aspose.com/buy).
+**Como lidar com exceções ao usar FileStream?**  
+Use blocos try-catch em torno de operações de arquivo para gerenciar exceções com elegância.
+
+**Posso agrupar linhas e colunas em uma única operação?**  
+Sim, mas geralmente é mais claro executar essas ações separadamente para facilitar a leitura.
+
+**E se meu arquivo for muito grande para abrir rapidamente?**  
+Considere usar as opções de carregamento de streaming do Aspose.Cells para lidar com arquivos grandes de forma mais eficiente.
+
+**Como restauro linhas/colunas ocultas?**  
+Usar `wouksheet.Cells.UngroupRows` or `worksheet.Cells.UngroupColumns`.
+
+**Quais são os requisitos de licenciamento para uso comercial?**  
+As aplicações comerciais requerem uma licença adquirida; consulte [Aspose Compra](https://purchase.aspose.com/buy).
 
 ## Recursos
 

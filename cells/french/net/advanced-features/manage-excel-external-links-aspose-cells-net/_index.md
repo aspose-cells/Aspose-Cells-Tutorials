@@ -117,16 +117,21 @@ Vous savez maintenant comment gérer efficacement les liens externes dans Excel 
 **Prochaines étapes**Expérimentez différents scénarios de gestion de liens ou approfondissez la documentation complète d'Aspose.Cells pour débloquer des fonctionnalités plus avancées.
 
 ## Section FAQ
-1. **Comment gérer plusieurs liens externes dans un classeur ?**
-   - Utiliser une boucle pour parcourir `Worksheets.ExternalLinks`.
-2. **Puis-je modifier la source de données de tous les liens externes à la fois ?**
-   - Oui, utilisez une boucle pour les modifications par lots.
-3. **Que faire si mon classeur ne contient aucun lien externe ?**
-   - Vérifiez le nombre avant d'accéder ; gérez les exceptions de manière appropriée.
-4. **Comment puis-je garantir que mon code gère efficacement les fichiers volumineux ?**
-   - Optimisez l’utilisation de la mémoire et envisagez le traitement asynchrone.
-5. **Aspose.Cells .NET est-il adapté aux applications de niveau entreprise ?**
-   - Oui, il est conçu pour prendre en charge des solutions robustes et évolutives.
+
+**Comment gérer plusieurs liens externes dans un classeur ?**  
+Utiliser une boucle pour parcourir `Worksheets.ExternalLinks`.
+
+**Puis-je modifier la source de données de tous les liens externes à la fois ?**  
+Oui, utilisez une boucle pour les modifications par lots.
+
+**Que faire si mon classeur ne contient aucun lien externe ?**  
+Vérifiez le nombre avant d'accéder ; gérez les exceptions de manière appropriée.
+
+**Comment puis-je garantir que mon code gère efficacement les fichiers volumineux ?**  
+Optimisez l’utilisation de la mémoire et envisagez le traitement asynchrone.
+
+**Aspose.Cells .NET est-il adapté aux applications de niveau entreprise ?**  
+Oui, il est conçu pour prendre en charge des solutions robustes et évolutives.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/cells/net/)

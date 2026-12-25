@@ -146,20 +146,20 @@ Javasoljuk, hogy próbálja ki ezt a megoldást a projektjeiben, és ossza meg t
 
 ## GYIK szekció
 
-1. **Hogyan szerezhetek ideiglenes licencet az Aspose.Cells-hez?**
-   - Látogassa meg a [Ideiglenes licencoldal](https://purchase.aspose.com/temporary-license/) hogy kérje azt.
-   
-2. **Exportálhatok munkalapokat egy hálózati meghajtón tárolt Excel-fájlból?**
-   - Igen, a fájlok elérésekor a kódban a helyes elérési utat kell megadni.
+**Hogyan szerezhetek ideiglenes licencet az Aspose.Cells-hez?**  
+Látogassa meg a [Ideiglenes licencoldal](https://purchase.aspose.com/temporary-license/) hogy kérje azt.
 
-3. **Mi van, ha az exportált HTML-fájlom nem őrzi meg a formázást?**
-   - Exportálás előtt ellenőrizd, hogy minden szükséges stílust és formátumot alkalmaztál-e.
+**Exportálhatok munkalapokat egy hálózati meghajtón tárolt Excel-fájlból?**  
+Igen, a fájlok elérésekor a kódban a helyes elérési utat kell megadni.
 
-4. **Van támogatás a Java 8-hoz vagy újabb verziókhoz?**
-   - Az Aspose.Cells támogatja a Java 8-as és újabb verzióit, biztosítva a kompatibilitást a modern környezetekkel.
+**Mi van, ha az exportált HTML-fájlom nem őrzi meg a formázást?**  
+Exportálás előtt ellenőrizd, hogy minden szükséges stílust és formátumot alkalmaztál-e.
 
-5. **Hogyan kezelhetem hatékonyan a nagy fájlokat?**
-   - Használja az Aspose által biztosított streaming API-kat a memóriahasználat hatékony kezeléséhez.
+**Van támogatás a Java 8-hoz vagy újabb verziókhoz?**  
+Az Aspose.Cells támogatja a Java 8-as és újabb verzióit, biztosítva a kompatibilitást a modern környezetekkel.
+
+**Hogyan kezelhetem hatékonyan a nagy fájlokat?**  
+Használja az Aspose által biztosított streaming API-kat a memóriahasználat hatékony kezeléséhez.
 
 ## Erőforrás
 

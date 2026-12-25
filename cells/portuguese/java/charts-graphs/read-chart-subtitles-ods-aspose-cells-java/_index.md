@@ -123,16 +123,21 @@ Neste tutorial, você aprendeu como extrair e exibir legendas de gráficos de um
 Para explorar mais os recursos do Aspose.Cells, considere explorar recursos mais avançados, como formatação de células e manipulação de dados.
 
 ## Seção de perguntas frequentes
-1. **E se meu gráfico tiver várias legendas?**
-   - Acesse cada legenda usando seus respectivos índices via `chart.getSubTitle().get(index).getText()`.
-2. **Como lidar com arquivos ODS com codificações diferentes?**
-   - Aspose.Cells lida perfeitamente com várias codificações de arquivos, mas certifique-se de que as configurações do seu ambiente correspondam à codificação do arquivo para obter resultados ideais.
-3. **Isso pode ser integrado a um aplicativo web?**
-   - Sim, integre configurando um serviço de backend que processe arquivos ODS usando Aspose.Cells e retorne os dados necessários ao seu frontend.
-4. **Quais são algumas alternativas ao Aspose.Cells para manipular arquivos ODS em Java?**
-   - Apache POI é outra biblioteca que suporta formatos ODS, mas pode não oferecer os recursos abrangentes disponíveis com Aspose.Cells.
-5. **Como soluciono erros comuns com o Aspose.Cells?**
-   - Verifique o [Fórum Aspose](https://forum.aspose.com/c/cells/9) para soluções e garantir que suas dependências estejam configuradas corretamente.
+
+**E se meu gráfico tiver várias legendas?**  
+Acesse cada legenda usando seus respectivos índices via `chart.getSubTitle().get(index).getText()`.
+
+**Como lidar com arquivos ODS com codificações diferentes?**  
+Aspose.Cells lida perfeitamente com várias codificações de arquivos, mas certifique-se de que as configurações do seu ambiente correspondam à codificação do arquivo para obter resultados ideais.
+
+**Isso pode ser integrado a um aplicativo web?**  
+Sim, integre configurando um serviço de backend que processe arquivos ODS usando Aspose.Cells e retorne os dados necessários ao seu frontend.
+
+**Quais são algumas alternativas ao Aspose.Cells para manipular arquivos ODS em Java?**  
+Apache POI é outra biblioteca que suporta formatos ODS, mas pode não oferecer os recursos abrangentes disponíveis com Aspose.Cells.
+
+**Como soluciono erros comuns com o Aspose.Cells?**  
+Verifique o [Fórum Aspose](https://forum.aspose.com/c/cells/9) para soluções e garantir que suas dependências estejam configuradas corretamente.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/cells/java/)

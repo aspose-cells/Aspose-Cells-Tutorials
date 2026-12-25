@@ -137,20 +137,21 @@ In deze tutorial heb je geleerd hoe je je Excel-bestanden kunt beveiligen met st
 Ontdek vervolgens meer functies van Aspose.Cells of integreer het verder in uw toepassingen voor uitgebreidere mogelijkheden voor documentbeheer.
 
 ## FAQ-sectie (H2)
-1. **Wat is sterke encryptie?**
-   - Sterke encryptie houdt in dat er complexe algoritmes en sleutellengtes worden gebruikt om gegevens te beveiligen, waardoor het voor onbevoegden lastiger wordt om de inhoud te ontcijferen.
 
-2. **Hoe verkrijg ik een tijdelijke licentie voor Aspose.Cells?**
-   - Bezoek [Aspose's tijdelijke licentiepagina](https://purchase.aspose.com/temporary-license/) om een proefversie met volledige toegang tot de functies aan te vragen.
+**Wat is sterke encryptie?**  
+Sterke encryptie houdt in dat er complexe algoritmes en sleutellengtes worden gebruikt om gegevens te beveiligen, waardoor het voor onbevoegden lastiger wordt om de inhoud te ontcijferen.
 
-3. **Kan ik Aspose.Cells gebruiken in .NET Core-projecten?**
-   - Ja, Aspose.Cells is compatibel met zowel .NET Framework- als .NET Core-toepassingen.
+**Hoe verkrijg ik een tijdelijke licentie voor Aspose.Cells?**  
+Bezoek [Aspose's tijdelijke licentiepagina](https://purchase.aspose.com/temporary-license/) om een proefversie met volledige toegang tot de functies aan te vragen.
 
-4. **Wat zijn veelvoorkomende fouten bij het gebruik van encryptie met Aspose.Cells?**
-   - Veelvoorkomende problemen zijn onder meer onjuiste bestandspaden of ontbrekende DLL-verwijzingen. Controleer of uw project correct is ingesteld.
+**Kan ik Aspose.Cells gebruiken in .NET Core-projecten?**  
+Ja, Aspose.Cells is compatibel met zowel .NET Framework- als .NET Core-toepassingen.
 
-5. **Hoe verbetert het instellen van een wachtwoord de beveiliging van Excel-bestanden?**
-   - Met een wachtwoord beperkt u de toegang tot het bestand. Voordat u het bestand kunt openen of wijzigen, is authenticatie vereist.
+**Wat zijn veelvoorkomende fouten bij het gebruik van encryptie met Aspose.Cells?**  
+Veelvoorkomende problemen zijn onder meer onjuiste bestandspaden of ontbrekende DLL-verwijzingen. Controleer of uw project correct is ingesteld.
+
+**Hoe verbetert het instellen van een wachtwoord de beveiliging van Excel-bestanden?**  
+Met een wachtwoord beperkt u de toegang tot het bestand. Voordat u het bestand kunt openen of wijzigen, is authenticatie vereist.
 
 ## Bronnen
 - [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/)

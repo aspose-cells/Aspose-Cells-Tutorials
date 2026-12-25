@@ -170,16 +170,21 @@ Bây giờ bạn đã thành thạo việc tạo, mở khóa và khóa ô trong 
 Khám phá thêm các chức năng của thư viện Aspose.Cells để nâng cao khả năng xử lý dữ liệu của bạn trong Java.
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Cells dành cho Java là gì?**
-   - Một thư viện mạnh mẽ để tạo và xử lý các tệp Excel theo chương trình bằng Java.
-2. **Làm thế nào để mở khóa tất cả các ô trong một trang tính?**
-   - Lặp lại qua các cột hoặc hàng, áp dụng `style.setLocked(false)` cho mỗi người.
-3. **Tôi có thể khóa các phạm vi ô cụ thể thay vì từng ô riêng lẻ không?**
-   - Có, bằng cách truy cập phạm vi và thiết lập kiểu tương tự như khóa các ô riêng lẻ.
-4. **Tôi có thể tìm tài liệu về thư viện Java Aspose.Cells ở đâu?**
-   - Thăm nom [Tài liệu về Aspose Cells](https://reference.aspose.com/cells/java/).
-5. **Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả bằng Aspose.Cells?**
-   - Sử dụng các kỹ thuật quản lý bộ nhớ như loại bỏ các đối tượng trong sổ làm việc khi không còn cần thiết.
+
+**Aspose.Cells dành cho Java là gì?**  
+Một thư viện mạnh mẽ để tạo và xử lý các tệp Excel theo chương trình bằng Java.
+
+**Làm thế nào để mở khóa tất cả các ô trong một trang tính?**  
+Lặp lại qua các cột hoặc hàng, áp dụng `style.setLocked(false)` cho mỗi người.
+
+**Tôi có thể khóa các phạm vi ô cụ thể thay vì từng ô riêng lẻ không?**  
+Có, bằng cách truy cập phạm vi và thiết lập kiểu tương tự như khóa các ô riêng lẻ.
+
+**Tôi có thể tìm tài liệu về thư viện Java Aspose.Cells ở đâu?**  
+Thăm nom [Tài liệu về Aspose Cells](https://reference.aspose.com/cells/java/).
+
+**Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả bằng Aspose.Cells?**  
+Sử dụng các kỹ thuật quản lý bộ nhớ như loại bỏ các đối tượng trong sổ làm việc khi không còn cần thiết.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu tham khảo Java Aspose Cells](https://reference.aspose.com/cells/java/)

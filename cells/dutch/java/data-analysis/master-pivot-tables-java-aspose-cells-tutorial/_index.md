@@ -158,16 +158,21 @@ Door Aspose.Cells voor Java onder de knie te krijgen, kunt u complexe taken met 
 **Oproep tot actie:** Probeer deze technieken vandaag nog in uw projecten uit en zie een aanzienlijke verbetering in de verwerking van spreadsheetgegevens!
 
 ## FAQ-sectie
-1. **Wat is Aspose.Cells voor Java?**
-   - Het is een krachtige bibliotheek waarmee u Excel-bestanden programmatisch in Java kunt bewerken en die uitgebreide functies biedt voor het werken met spreadsheets.
-2. **Hoe installeer ik Aspose.Cells in mijn project?**
-   - Gebruik Maven of Gradle zoals hierboven weergegeven om de afhankelijkheid toe te voegen en zorg ervoor dat uw omgeving correct is ingesteld.
-3. **Kan ik Aspose.Cells gebruiken zonder een licentie aan te schaffen?**
-   - Ja, u kunt beginnen met een gratis proeflicentie om de functionaliteiten uit te proberen voordat u tot aankoop overgaat.
-4. **Wat zijn enkele veelvoorkomende prestatieproblemen bij het gebruik van grote Excel-bestanden?**
-   - Mogelijke problemen zijn onder meer geheugenlekken en trage verwerkingstijden. Deze kunnen worden opgelost door de code te optimaliseren en bronnen efficiënt te beheren.
-5. **Hoe sla ik wijzigingen in een Excel-bestand op?**
-   - Gebruik de `save` methode op een `Workbook` object, waarbij u het gewenste uitvoerpad en de bestandsnaam opgeeft.
+
+**Wat is Aspose.Cells voor Java?**  
+Het is een krachtige bibliotheek waarmee u Excel-bestanden programmatisch in Java kunt bewerken en die uitgebreide functies biedt voor het werken met spreadsheets.
+
+**Hoe installeer ik Aspose.Cells in mijn project?**  
+Gebruik Maven of Gradle zoals hierboven weergegeven om de afhankelijkheid toe te voegen en zorg ervoor dat uw omgeving correct is ingesteld.
+
+**Kan ik Aspose.Cells gebruiken zonder een licentie aan te schaffen?**  
+Ja, u kunt beginnen met een gratis proeflicentie om de functionaliteiten uit te proberen voordat u tot aankoop overgaat.
+
+**Wat zijn enkele veelvoorkomende prestatieproblemen bij het gebruik van grote Excel-bestanden?**  
+Mogelijke problemen zijn onder meer geheugenlekken en trage verwerkingstijden. Deze kunnen worden opgelost door de code te optimaliseren en bronnen efficiënt te beheren.
+
+**Hoe sla ik wijzigingen in een Excel-bestand op?**  
+Gebruik de `save` methode op een `Workbook` object, waarbij u het gewenste uitvoerpad en de bestandsnaam opgeeft.
 
 ## Bronnen
 - **Documentatie:** [Aspose.Cells voor Java-referentie](https://reference.aspose.com/cells/java/)

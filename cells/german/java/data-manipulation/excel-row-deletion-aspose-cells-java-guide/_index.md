@@ -153,16 +153,21 @@ Dieses Tutorial hat Ihnen gezeigt, wie Sie mit Aspose.Cells für Java effizient 
 - Integrieren Sie diese Vorgänge in größere Anwendungen, um komplexe Datensätze zu verarbeiten.
 
 ## FAQ-Bereich
-1. **Wie richte ich Aspose.Cells für ein Nicht-Maven/Gradle-Projekt ein?**
-   - Laden Sie die JAR-Datei herunter von [Asposes Download-Seite](https://releases.aspose.com/cells/java/) und fügen Sie es in Ihren Klassenpfad ein.
-2. **Kann ich mit Aspose.Cells Zeilen basierend auf bestimmten Bedingungen löschen?**
-   - Ja, durchlaufen Sie die Zellen, um die Bedingungen zu überprüfen, bevor Sie Zeilen programmgesteuert löschen.
-3. **Gibt es eine Begrenzung für die Anzahl der Zeilen, die ich gleichzeitig löschen kann?**
-   - Praktische Grenzen hängen von den Ressourcen Ihres Computers ab; Aspose.Cells verarbeitet große Datensätze effizient mit der richtigen Speicherverwaltung.
-4. **Wie verarbeite ich Excel-Dateien mit mehreren Blättern mithilfe von Aspose.Cells?**
-   - Greifen Sie auf jedes Blatt über den Index oder Namen zu und führen Sie die erforderlichen Vorgänge aus, ähnlich den oben gezeigten Methoden.
-5. **Welche Probleme treten häufig beim programmgesteuerten Löschen von Zeilen in Excel-Dateien auf?**
-   - Zu den Problemen zählen falsche Zeilenindizes, Dateizugriffsberechtigungen und Speicherbeschränkungen bei umfangreichen Vorgängen.
+
+**Wie richte ich Aspose.Cells für ein Nicht-Maven/Gradle-Projekt ein?**  
+Laden Sie die JAR-Datei herunter von [Asposes Download-Seite](https://releases.aspose.com/cells/java/) und fügen Sie es in Ihren Klassenpfad ein.
+
+**Kann ich mit Aspose.Cells Zeilen basierend auf bestimmten Bedingungen löschen?**  
+Ja, durchlaufen Sie die Zellen, um die Bedingungen zu überprüfen, bevor Sie Zeilen programmgesteuert löschen.
+
+**Gibt es eine Begrenzung für die Anzahl der Zeilen, die ich gleichzeitig löschen kann?**  
+Praktische Grenzen hängen von den Ressourcen Ihres Computers ab; Aspose.Cells verarbeitet große Datensätze effizient mit der richtigen Speicherverwaltung.
+
+**Wie verarbeite ich Excel-Dateien mit mehreren Blättern mithilfe von Aspose.Cells?**  
+Greifen Sie auf jedes Blatt über den Index oder Namen zu und führen Sie die erforderlichen Vorgänge aus, ähnlich den oben gezeigten Methoden.
+
+**Welche Probleme treten häufig beim programmgesteuerten Löschen von Zeilen in Excel-Dateien auf?**  
+Zu den Problemen zählen falsche Zeilenindizes, Dateizugriffsberechtigungen und Speicherbeschränkungen bei umfangreichen Vorgängen.
 
 ## Ressourcen
 - [Aspose.Cells für Java-Dokumentation](https://reference.aspose.com/cells/java/)

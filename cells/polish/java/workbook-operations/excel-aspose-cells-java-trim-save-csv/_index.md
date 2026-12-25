@@ -129,16 +129,21 @@ Przyjrzeliśmy się, jak wykorzystać potężne funkcje Aspose.Cells for Java, a
 Jeśli chcesz dowiedzieć się więcej, rozważ zapoznanie się z bardziej zaawansowanymi funkcjonalnościami oferowanymi przez Aspose.Cells.
 
 ## Sekcja FAQ
-1. **Jakie są wymagania systemowe do korzystania z Aspose.Cells w Javie?**
-   - JDK 8 lub nowszy i dowolne nowoczesne środowisko IDE, np. IntelliJ IDEA lub Eclipse.
-2. **Jak mogę uzyskać bezpłatną wersję próbną Aspose.Cells dla Java?**
-   - Pobierz bezpośrednio z [Strona wydań Aspose](https://releases.aspose.com/cells/java/).
-3. **Czy Aspose.Cells może wydajnie obsługiwać duże pliki Excela?**
-   - Tak, ale kluczowe znaczenie ma monitorowanie wykorzystania pamięci i optymalizacja ścieżek kodu.
-4. **Do jakich formatów mogę przekonwertować plik Excel za pomocą Aspose.Cells?**
-   - Oprócz formatu CSV, plik można zapisać także w formatach XLSX, PDF, HTML i innych.
-5. **Jak poradzić sobie z pustymi wierszami i kolumnami podczas zapisywania w formacie CSV?**
-   - Używać `TxtSaveOptions` z `setTrimLeadingBlankRowAndColumn(true)` aby uzyskać opcje przycinania.
+
+**Jakie są wymagania systemowe do korzystania z Aspose.Cells w Javie?**  
+JDK 8 lub nowszy i dowolne nowoczesne środowisko IDE, np. IntelliJ IDEA lub Eclipse.
+
+**Jak mogę uzyskać bezpłatną wersję próbną Aspose.Cells dla Java?**  
+Pobierz bezpośrednio z [Strona wydań Aspose](https://releases.aspose.com/cells/java/).
+
+**Czy Aspose.Cells może wydajnie obsługiwać duże pliki Excela?**  
+Tak, ale kluczowe znaczenie ma monitorowanie wykorzystania pamięci i optymalizacja ścieżek kodu.
+
+**Do jakich formatów mogę przekonwertować plik Excel za pomocą Aspose.Cells?**  
+Oprócz formatu CSV, plik można zapisać także w formatach XLSX, PDF, HTML i innych.
+
+**Jak poradzić sobie z pustymi wierszami i kolumnami podczas zapisywania w formacie CSV?**  
+Używać `TxtSaveOptions` z `setTrimLeadingBlankRowAndColumn(true)` aby uzyskać opcje przycinania.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/cells/java/)

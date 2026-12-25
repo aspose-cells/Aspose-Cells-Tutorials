@@ -117,16 +117,21 @@ Seguindo este tutorial, você agora tem as ferramentas para criar e salvar pasta
 Pronto para colocar esta solução em prática? Experimente criar diferentes tipos de pastas de trabalho e formatos!
 
 ## Seção de perguntas frequentes
-1. **Qual é a principal vantagem de salvar uma pasta de trabalho como ODS?**
-   - Ele oferece compatibilidade entre plataformas e opções de formato leves.
-2. **Posso converter arquivos Excel existentes em ODS usando o Aspose.Cells?**
-   - Sim, você pode carregar um arquivo XLSX existente e salvá-lo como ODS.
-3. **Existe algum custo associado ao uso do Aspose.Cells para .NET?**
-   - Embora um teste gratuito esteja disponível, os recursos completos exigem a compra de uma licença ou a solicitação de uma temporária.
-4. **Como lidar com grandes conjuntos de dados no Aspose.Cells para evitar problemas de desempenho?**
-   - Utilize métodos eficientes de processamento de dados e garanta o descarte adequado de recursos.
-5. **Posso personalizar o conteúdo de um arquivo ODS usando Aspose.Cells?**
-   - Com certeza! Você pode manipular planilhas, células, estilos e muito mais antes de salvar.
+
+**Qual é a principal vantagem de salvar uma pasta de trabalho como ODS?**  
+Ele oferece compatibilidade entre plataformas e opções de formato leves.
+
+**Posso converter arquivos Excel existentes em ODS usando o Aspose.Cells?**  
+Sim, você pode carregar um arquivo XLSX existente e salvá-lo como ODS.
+
+**Existe algum custo associado ao uso do Aspose.Cells para .NET?**  
+Embora um teste gratuito esteja disponível, os recursos completos exigem a compra de uma licença ou a solicitação de uma temporária.
+
+**Como lidar com grandes conjuntos de dados no Aspose.Cells para evitar problemas de desempenho?**  
+Utilize métodos eficientes de processamento de dados e garanta o descarte adequado de recursos.
+
+**Posso personalizar o conteúdo de um arquivo ODS usando Aspose.Cells?**  
+Com certeza! Você pode manipular planilhas, células, estilos e muito mais antes de salvar.
 
 ## Recursos
 - [Documentação do Aspose.Cells](https://reference.aspose.com/cells/net/)

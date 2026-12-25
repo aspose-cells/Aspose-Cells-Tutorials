@@ -134,20 +134,20 @@ Essayez de mettre en œuvre la solution vous-même et voyez comment elle amélio
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Cells pour .NET ?**
-   - Une bibliothèque puissante pour gérer les fichiers Excel par programmation, permettant aux développeurs de créer, manipuler et restituer des feuilles de calcul dans des applications .NET.
+**Qu'est-ce qu'Aspose.Cells pour .NET ?**  
+Une bibliothèque puissante pour gérer les fichiers Excel par programmation, permettant aux développeurs de créer, manipuler et restituer des feuilles de calcul dans des applications .NET.
 
-2. **Comment puis-je m’assurer que ma feuille de calcul s’adapte parfaitement à une page ?**
-   - Utilisez le `FitToPagesWide` propriété ainsi que des calculs de mise à l'échelle pour ajuster le contenu de manière appropriée.
+**Comment puis-je m’assurer que ma feuille de calcul s’adapte parfaitement à une page ?**  
+Utilisez le `FitToPagesWide` propriété ainsi que des calculs de mise à l'échelle pour ajuster le contenu de manière appropriée.
 
-3. **Aspose.Cells peut-il gérer efficacement les fichiers Excel volumineux ?**
-   - Oui, il est optimisé pour les performances avec des fonctionnalités conçues pour gérer efficacement les tâches gourmandes en ressources.
+**Aspose.Cells peut-il gérer efficacement les fichiers Excel volumineux ?**  
+Oui, il est optimisé pour les performances avec des fonctionnalités conçues pour gérer efficacement les tâches gourmandes en ressources.
 
-4. **Quelles options de licence sont disponibles pour Aspose.Cells ?**
-   - Vous pouvez commencer par un essai gratuit et passer à une licence temporaire ou complète selon vos besoins.
+**Quelles options de licence sont disponibles pour Aspose.Cells ?**  
+Vous pouvez commencer par un essai gratuit et passer à une licence temporaire ou complète selon vos besoins.
 
-5. **Où puis-je trouver plus de ressources sur Aspose.Cells ?**
-   - Visitez le [documentation officielle](https://reference.aspose.com/cells/net/) pour des guides et des exemples complets.
+**Où puis-je trouver plus de ressources sur Aspose.Cells ?**  
+Visitez le [documentation officielle](https://reference.aspose.com/cells/net/) pour des guides et des exemples complets.
 
 ## Ressources
 - **Documentation**: Explorez des guides détaillés sur [Documentation Aspose](https://reference.aspose.com/cells/net/).

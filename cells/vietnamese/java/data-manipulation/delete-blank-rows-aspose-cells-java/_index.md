@@ -147,16 +147,21 @@ Bây giờ bạn đã biết cách sử dụng Aspose.Cells for Java để xóa 
 Thử nghiệm với các khả năng khác như định dạng ô hoặc hợp nhất các trang tính. Kiểm tra [Tài liệu Aspose](https://reference.aspose.com/cells/java/) để biết thêm các phương pháp và chức năng bổ sung.
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Cells dành cho Java là gì?**
-   Một thư viện mạnh mẽ cho phép bạn làm việc với các tệp Excel theo cách lập trình trong Java.
-2. **Làm thế nào để xử lý các tập dữ liệu lớn một cách hiệu quả?**
-   Sử dụng các biện pháp quản lý bộ nhớ và cân nhắc xử lý dữ liệu theo từng phần.
-3. **Tôi có thể sử dụng mã này với các định dạng bảng tính khác như CSV không?**
-   Có, Aspose.Cells hỗ trợ nhiều định dạng khác nhau bao gồm XLSX, XLS và CSV.
-4. **Tôi phải làm gì nếu thư viện không hoạt động như mong đợi?**
-   Kiểm tra lại thiết lập môi trường của bạn và đảm bảo bạn đang sử dụng các phiên bản phụ thuộc tương thích.
-5. **Có hạn chế nào khi xóa các hàng trống bằng phương pháp này không?**
-   Hạn chế chính là hiệu suất; các tệp rất lớn có thể yêu cầu các chiến lược tối ưu hóa.
+
+**Aspose.Cells dành cho Java là gì?**  
+Một thư viện mạnh mẽ cho phép bạn làm việc với các tệp Excel theo cách lập trình trong Java.
+
+**Làm thế nào để xử lý các tập dữ liệu lớn một cách hiệu quả?**  
+Sử dụng các biện pháp quản lý bộ nhớ và cân nhắc xử lý dữ liệu theo từng phần.
+
+**Tôi có thể sử dụng mã này với các định dạng bảng tính khác như CSV không?**  
+Có, Aspose.Cells hỗ trợ nhiều định dạng khác nhau bao gồm XLSX, XLS và CSV.
+
+**Tôi phải làm gì nếu thư viện không hoạt động như mong đợi?**  
+Kiểm tra lại thiết lập môi trường của bạn và đảm bảo bạn đang sử dụng các phiên bản phụ thuộc tương thích.
+
+**Có hạn chế nào khi xóa các hàng trống bằng phương pháp này không?**  
+Hạn chế chính là hiệu suất; các tệp rất lớn có thể yêu cầu các chiến lược tối ưu hóa.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells cho Java](https://reference.aspose.com/cells/java/)

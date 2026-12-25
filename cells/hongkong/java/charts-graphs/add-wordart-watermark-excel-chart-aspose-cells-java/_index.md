@@ -139,26 +139,6 @@ workbook.save(dataDir + "AWArtWToC_out.xlsx");
 ## 結論
 現在您已掌握 **如何使用 Aspose.Cells for Java 為 Excel 圖表新增機密浮水印**。此功能不僅提升視覺效果，亦為文件增添一層安全保護。欲進一步探索，可嘗試不同的文字效果，或將此功能整合至更大型的應用程式中。
 
-## 常見問答
-1. **什麼是 Aspose.Cells？**  
-   - 一套功能強大的 Java Excel 檔案管理程式庫。  
-2. **如何開始使用 Aspose.Cells？**  
-   - 透過 Maven/Gradle 安裝，必要時設定授權。  
-3. **我可以為浮水印加入不同的文字效果嗎？**  
-   - 可以，使用 `MsoPresetTextEffect` 取得各種樣式。  
-4. **設定透明度時常見的問題是什麼？**  
-   - 請確保透明度值介於 0（不透明）與 1（完全透明）之間。  
-5. **在哪裡可以找到更多 Aspose.Cells 資源？**  
-   - 前往他們的[文件說明](https://reference.aspose.com/cells/java/)取得完整指南。
-
-## 資源
-- [文件說明](https://reference.aspose.com/cells/java/)
-- [下載最新版本](https://releases.aspose.com/cells/java/)
-- [購買授權](https://purchase.aspose.com/buy)
-- [免費試用](https://releases.aspose.com/cells/java/)
-- [臨時授權](https://purchase.aspose.com/temporary-license/)
-- [支援論壇](https://forum.aspose.com/c/cells/9)
-
 ## 常見問題
 
 **Q: 浮水印會出現在列印的 Excel 工作表上嗎？**  
@@ -175,6 +155,29 @@ A: 增幅極小，僅會多出一個形狀物件。
 
 **Q: 如何日後移除浮水印？**  
 A: 依名稱或索引在 `chart.getShapes()` 中找到該形狀，呼叫 `shape.delete()` 即可。
+
+**Q: 什麼是 Aspose.Cells？**  
+A: 一套功能強大的 Java Excel 檔案管理程式庫。  
+
+**Q: 如何開始使用 Aspose.Cells？**  
+A: 透過 Maven/Gradle 安裝，必要時設定授權。  
+
+**Q: 我可以為浮水印加入不同的文字效果嗎？**  
+A: 可以，使用 `MsoPresetTextEffect` 取得各種樣式。  
+
+**Q: 設定透明度時常見的問題是什麼？**  
+A: 請確保透明度值介於 0（不透明）與 1（完全透明）之間。  
+
+**Q: 在哪裡可以找到更多 Aspose.Cells 資源？**  
+A: 前往他們的[文件說明](https://reference.aspose.com/cells/java/)取得完整指南。
+
+## 資源
+- [文件說明](https://reference.aspose.com/cells/java/)
+- [下載最新版本](https://releases.aspose.com/cells/java/)
+- [購買授權](https://purchase.aspose.com/buy)
+- [免費試用](https://releases.aspose.com/cells/java/)
+- [臨時授權](https://purchase.aspose.com/temporary-license/)
+- [支援論壇](https://forum.aspose.com/c/cells/9)
 
 ---
 

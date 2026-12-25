@@ -165,16 +165,20 @@ Sperimenta con diversi `ImageOrPrintOptions` impostazioni o integrare questa fun
 
 ## Sezione FAQ
 
-1. **Posso utilizzare Aspose.Cells per .NET in progetti commerciali?**
-   Sì, ma dovrai acquistare una licenza. Puoi iniziare con una licenza temporanea per la valutazione.
-2. **Quali formati di immagine sono supportati da Aspose.Cells?**
-   JPEG, PNG, BMP e altro. Controlla il `ImageType` proprietà per maggiori dettagli.
-3. **Come posso gestire in modo efficiente file Excel di grandi dimensioni?**
-   Si consiglia di elaborare i dati in blocchi o di utilizzare operazioni asincrone per gestire in modo efficace l'utilizzo della memoria.
-4. **Questo metodo può convertire più fogli contemporaneamente?**
-   Sì, è possibile scorrere tutti i fogli di lavoro in una cartella di lavoro e applicare lo stesso processo di rendering.
-5. **Quali sono alcuni suggerimenti comuni per la risoluzione dei problemi relativi ad Aspose.Cells .NET?**
-   Assicurati che la versione della tua libreria sia aggiornata e verifica che i percorsi dei file siano specificati correttamente.
+**Posso utilizzare Aspose.Cells per .NET in progetti commerciali?**  
+Sì, ma dovrai acquistare una licenza. Puoi iniziare con una licenza temporanea per la valutazione.
+
+**Quali formati di immagine sono supportati da Aspose.Cells?**  
+JPEG, PNG, BMP e altro. Controlla il `ImageType` proprietà per maggiori dettagli.
+
+**Come posso gestire in modo efficiente file Excel di grandi dimensioni?**  
+Si consiglia di elaborare i dati in blocchi o di utilizzare operazioni asincrone per gestire in modo efficace l'utilizzo della memoria.
+
+**Questo metodo può convertire più fogli contemporaneamente?**  
+Sì, è possibile scorrere tutti i fogli di lavoro in una cartella di lavoro e applicare lo stesso processo di rendering.
+
+**Quali sono alcuni suggerimenti comuni per la risoluzione dei problemi relativi ad Aspose.Cells .NET?**  
+Assicurati che la versione della tua libreria sia aggiornata e verifica che i percorsi dei file siano specificati correttamente.
 
 ## Risorse
 - [Documentazione di Aspose](https://reference.aspose.com/cells/net/)

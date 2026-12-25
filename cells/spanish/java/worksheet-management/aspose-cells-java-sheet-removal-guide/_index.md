@@ -163,20 +163,20 @@ Ya aprendió a eliminar una hoja de cálculo por su nombre con Aspose.Cells para
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cuál es la última versión de Aspose.Cells para Java?**
-   - Versión 25.3 a partir de ahora; comprobar [Supongamos](https://reference.aspose.com/cells/java/) para actualizaciones.
+**¿Cuál es la última versión de Aspose.Cells para Java?**  
+Versión 25.3 a partir de ahora; comprobar [Supongamos](https://reference.aspose.com/cells/java/) para actualizaciones.
 
-2. **¿Cómo manejo las excepciones al eliminar hojas de trabajo?**
-   - Utilice bloques try-catch para administrar `IOException` y otros errores potenciales.
+**¿Cómo manejo las excepciones al eliminar hojas de trabajo?**  
+Utilice bloques try-catch para administrar `IOException` y otros errores potenciales.
 
-3. **¿Puedo quitar varias hojas en una sola operación?**
-   - Sí, itere a través de la colección de hojas de trabajo y aplique `removeAt()` según sea necesario.
+**¿Puedo quitar varias hojas en una sola operación?**  
+Sí, itere a través de la colección de hojas de trabajo y aplique `removeAt()` según sea necesario.
 
-4. **¿Aspose.Cells es gratuito para uso comercial?**
-   - Hay una versión de prueba disponible; se requiere una licencia para uso comercial.
+**¿Aspose.Cells es gratuito para uso comercial?**  
+Hay una versión de prueba disponible; se requiere una licencia para uso comercial.
 
-5. **¿Dónde puedo encontrar recursos adicionales sobre Aspose.Cells?**
-   - Visita [Documentación de Aspose](https://reference.aspose.com/cells/java/) y otros recursos vinculados arriba.
+**¿Dónde puedo encontrar recursos adicionales sobre Aspose.Cells?**  
+Visita [Documentación de Aspose](https://reference.aspose.com/cells/java/) y otros recursos vinculados arriba.
 
 ## Recursos
 

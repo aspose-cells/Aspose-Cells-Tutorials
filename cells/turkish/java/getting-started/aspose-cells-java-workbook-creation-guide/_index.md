@@ -162,16 +162,21 @@ Bu eğitim boyunca, Aspose.Cells for Java kullanarak Excel çalışma kitapları
 Aspose.Cells hakkındaki anlayışınızı derinleştirmek için şunları keşfedin: [resmi belgeler](https://reference.aspose.com/cells/java/) veya kendi başınıza daha karmaşık senaryolar uygulamaya çalışın. Katılmaktan çekinmeyin [Aspose forumu](https://forum.aspose.com/c/cells/9) Topluluk desteği ve ek bilgiler için.
 
 ## SSS Bölümü
-1. **Java projeme Aspose.Cells'i nasıl yüklerim?**
-   - Daha önce anlatıldığı gibi Maven veya Gradle bağımlılıklarını kullanın.
-2. **Stilleri kullanmadan hücreleri biçimlendirebilir miyim?**
-   - Doğrudan biçimlendirme mümkün olsa da, stiller kullanmak çalışma kitabınız genelinde tutarlılığı sağlar.
-3. **Geçici lisans kullanmanın faydaları nelerdir?**
-   - Geçici lisans, değerlendirme sınırlamalarını ortadan kaldırır ve test amaçlı tüm özelliklere erişime olanak tanır.
-4. **Aspose.Cells ile büyük veri kümelerini nasıl işlerim?**
-   - Bellek kullanımını optimize edin ve performansı etkili bir şekilde yönetmek için sayfalama tekniklerini kullanın.
-5. **Aspose.Cells ile çoklu iş parçacığı desteği var mı?**
-   - Aspose.Cells işlemleri iş parçacığı güvenli olsa da, uygulamanıza bağlı olarak belirli tasarım kalıpları gerekebilir.
+
+**Java projeme Aspose.Cells'i nasıl yüklerim?**  
+Daha önce anlatıldığı gibi Maven veya Gradle bağımlılıklarını kullanın.
+
+**Stilleri kullanmadan hücreleri biçimlendirebilir miyim?**  
+Doğrudan biçimlendirme mümkün olsa da, stiller kullanmak çalışma kitabınız genelinde tutarlılığı sağlar.
+
+**Geçici lisans kullanmanın faydaları nelerdir?**  
+Geçici lisans, değerlendirme sınırlamalarını ortadan kaldırır ve test amaçlı tüm özelliklere erişime olanak tanır.
+
+**Aspose.Cells ile büyük veri kümelerini nasıl işlerim?**  
+Bellek kullanımını optimize edin ve performansı etkili bir şekilde yönetmek için sayfalama tekniklerini kullanın.
+
+**Aspose.Cells ile çoklu iş parçacığı desteği var mı?**  
+Aspose.Cells işlemleri iş parçacığı güvenli olsa da, uygulamanıza bağlı olarak belirli tasarım kalıpları gerekebilir.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/cells/java/)

@@ -129,16 +129,21 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách tạo và qu�
 **Các bước tiếp theo:** Thử nghiệm các tính năng khác nhau của Aspose.Cells để nâng cao hơn nữa ứng dụng của bạn.
 
 ## Phần Câu hỏi thường gặp (H2)
-1. **Làm thế nào để khắc phục lỗi lưu bảng tính?**
-   - Đảm bảo thư mục đầu ra tồn tại và có quyền ghi.
-2. **Tôi có thể sử dụng các phạm vi được đặt tên trên nhiều trang tính không?**
-   - Có, hãy xác định phạm vi bằng cách sử dụng tên trang tính trong `setRefersTo` phương pháp.
-3. **Cách tốt nhất để xử lý các tệp Excel lớn bằng Aspose.Cells là gì?**
-   - Sử dụng API phát trực tuyến hoặc xử lý dữ liệu theo từng phần để giảm thiểu việc sử dụng bộ nhớ.
-4. **Có giới hạn về số lượng phạm vi được đặt tên mà tôi có thể tạo không?**
-   - Mặc dù không có giới hạn cứng nào, nhưng bạn nên quản lý chúng một cách hiệu quả vì lý do hiệu suất.
-5. **Làm thế nào để cập nhật sổ làm việc hiện có bằng Aspose.Cells?**
-   - Tải sổ làm việc vào một `Workbook` đối tượng và áp dụng các thay đổi trước khi lưu.
+
+**Làm thế nào để khắc phục lỗi lưu bảng tính?**  
+Đảm bảo thư mục đầu ra tồn tại và có quyền ghi.
+
+**Tôi có thể sử dụng các phạm vi được đặt tên trên nhiều trang tính không?**  
+Có, hãy xác định phạm vi bằng cách sử dụng tên trang tính trong `setRefersTo` phương pháp.
+
+**Cách tốt nhất để xử lý các tệp Excel lớn bằng Aspose.Cells là gì?**  
+Sử dụng API phát trực tuyến hoặc xử lý dữ liệu theo từng phần để giảm thiểu việc sử dụng bộ nhớ.
+
+**Có giới hạn về số lượng phạm vi được đặt tên mà tôi có thể tạo không?**  
+Mặc dù không có giới hạn cứng nào, nhưng bạn nên quản lý chúng một cách hiệu quả vì lý do hiệu suất.
+
+**Làm thế nào để cập nhật sổ làm việc hiện có bằng Aspose.Cells?**  
+Tải sổ làm việc vào một `Workbook` đối tượng và áp dụng các thay đổi trước khi lưu.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/java/)

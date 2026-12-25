@@ -211,20 +211,20 @@ Workbook workbook = new Workbook();
 
 ## 常见问题解答部分
 
-1. **什么是 Aspose.Cells for .NET？**
-   - 它是一个功能强大的库，允许以编程方式操作 Excel 文件，提供读取、写入、编辑和在不同格式之间转换等功能。
+**什么是 Aspose.Cells for .NET？**  
+它是一个功能强大的库，允许以编程方式操作 Excel 文件，提供读取、写入、编辑和在不同格式之间转换等功能。
 
-2. **如何在我的项目中安装 Aspose.Cells？**
-   - 使用 NuGet 包管理器或 .NET CLI 按照前面所述添加它。
+**如何在我的项目中安装 Aspose.Cells？**  
+使用 NuGet 包管理器或 .NET CLI 按照前面所述添加它。
 
-3. **我可以将 Aspose.Cells 用于商业用途吗？**
-   - 是的，但您需要购买许可证才能用于商业用途。您可以获取免费试用版或临时许可证来评估其功能。
+**我可以将 Aspose.Cells 用于商业用途吗？**  
+是的，但您需要购买许可证才能用于商业用途。您可以获取免费试用版或临时许可证来评估其功能。
 
-4. **Aspose.Cells 是否与所有 Excel 版本兼容？**
-   - Aspose.Cells 支持多种 Excel 格式，包括 XLSX、XLS 和 CSV 等。
+**Aspose.Cells 是否与所有 Excel 版本兼容？**  
+Aspose.Cells 支持多种 Excel 格式，包括 XLSX、XLS 和 CSV 等。
 
-5. **如果遇到性能问题该怎么办？**
-   - 检查代码以确保内存使用效率，考虑优化排序逻辑，或查阅 [Aspose 文档](https://reference.aspose.com/cells/net/) 以获得最佳实践。
+**如果遇到性能问题该怎么办？**  
+检查代码以确保内存使用效率，考虑优化排序逻辑，或查阅 [Aspose 文档](https://reference.aspose.com/cells/net/) 以获得最佳实践。
 
 ## 资源
 

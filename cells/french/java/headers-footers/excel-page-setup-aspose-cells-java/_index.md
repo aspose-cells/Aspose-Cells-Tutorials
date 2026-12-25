@@ -202,20 +202,20 @@ Prêt à mettre en œuvre cette solution ? Essayez de configurer un fichier Exc
 
 ## Section FAQ
 
-1. **Quels sont les principaux avantages de l’utilisation d’Aspose.Cells pour Java ?**
-   - Simplifie les opérations Excel complexes, améliore les performances et offre de nombreuses options de formatage.
+**Quels sont les principaux avantages de l’utilisation d’Aspose.Cells pour Java ?**  
+Simplifie les opérations Excel complexes, améliore les performances et offre de nombreuses options de formatage.
 
-2. **Puis-je utiliser Aspose.Cells avec des applications cloud ?**
-   - Oui ! Aspose propose une API Cloud permettant l'intégration dans des solutions cloud.
+**Puis-je utiliser Aspose.Cells avec des applications cloud ?**  
+Oui ! Aspose propose une API Cloud permettant l'intégration dans des solutions cloud.
 
-3. **Comment gérer efficacement les fichiers Excel volumineux ?**
-   - Traitez les données par blocs et exploitez les flux pour gérer efficacement l'utilisation de la mémoire.
+**Comment gérer efficacement les fichiers Excel volumineux ?**  
+Traitez les données par blocs et exploitez les flux pour gérer efficacement l'utilisation de la mémoire.
 
-4. **Existe-t-il une prise en charge de plusieurs langues dans les documents Excel à l’aide d’Aspose.Cells ?**
-   - Absolument, vous pouvez appliquer différents paramètres de langue par niveau de feuille de calcul ou de classeur.
+**Existe-t-il une prise en charge de plusieurs langues dans les documents Excel à l’aide d’Aspose.Cells ?**  
+Absolument, vous pouvez appliquer différents paramètres de langue par niveau de feuille de calcul ou de classeur.
 
-5. **Que faire si je rencontre des erreurs lors de la définition des options de page ?**
-   - Vérifiez le site officiel [Forum Aspose](https://forum.aspose.com/c/cells/9) pour des conseils de dépannage et un support communautaire.
+**Que faire si je rencontre des erreurs lors de la définition des options de page ?**  
+Vérifiez le site officiel [Forum Aspose](https://forum.aspose.com/c/cells/9) pour des conseils de dépannage et un support communautaire.
 
 ## Ressources
 

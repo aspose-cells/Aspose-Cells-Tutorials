@@ -134,16 +134,21 @@ In this tutorial, we've covered how to export Excel charts to SVG using Aspose.C
 Try implementing this feature today and enhance your Java-based data handling capabilities!
 
 ## FAQ Section
-1. **What is SVG, and why use it for charts?**
-   - SVG (Scalable Vector Graphics) ensures that images remain clear at any scale, making them ideal for charts viewed on different devices or print mediums.
-2. **Can I export multiple charts from a single Excel file using Aspose.Cells?**
-   - Yes, iterate through the chart collection in a worksheet to export each one individually.
-3. **How do I handle large datasets when exporting charts?**
-   - Optimize by processing only essential data and utilize Java's memory management practices for efficiency.
-4. **Is Aspose.Cells free to use?**
-   - A trial license is available, but commercial usage requires purchasing a full license.
-5. **Can this method be used in web applications?**
-   - Absolutely! Exported SVGs can be easily integrated into HTML pages or other web technologies.
+
+**What is SVG, and why use it for charts?**  
+SVG (Scalable Vector Graphics) ensures that images remain clear at any scale, making them ideal for charts viewed on different devices or print mediums.
+
+**Can I export multiple charts from a single Excel file using Aspose.Cells?**  
+Yes, iterate through the chart collection in a worksheet to export each one individually.
+
+**How do I handle large datasets when exporting charts?**  
+Optimize by processing only essential data and utilize Java's memory management practices for efficiency.
+
+**Is Aspose.Cells free to use?**  
+A trial license is available, but commercial usage requires purchasing a full license.
+
+**Can this method be used in web applications?**  
+Absolutely! Exported SVGs can be easily integrated into HTML pages or other web technologies.
 
 ## Resources
 - **Documentation:** [Aspose.Cells Java Reference](https://reference.aspose.com/cells/java/)

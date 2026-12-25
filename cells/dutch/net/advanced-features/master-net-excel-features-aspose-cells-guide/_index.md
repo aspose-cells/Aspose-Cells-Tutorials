@@ -159,20 +159,21 @@ book.Save(outputFilePath);
 Door deze handleiding te volgen, hebt u inzicht gekregen in het instellen van mappen, het maken van werkmappen, het beheren van beveiligde bereiken en het opslaan van bestanden met Aspose.Cells voor .NET. Deze vaardigheden zijn cruciaal voor elke ontwikkelaar die met Excel in een .NET-omgeving werkt. Om de mogelijkheden van Aspose.Cells verder te verkennen, kunt u zich verdiepen in de mogelijkheden ervan. [documentatie](https://reference.aspose.com/cells/net/) of experimenteren met andere functies.
 
 ## FAQ-sectie
-1. **Hoe installeer ik Aspose.Cells voor .NET?**
-   - Gebruik de .NET CLI-opdracht `dotnet add package Aspose.Cells` of die van de pakketbeheerder `Install-Package Aspose.Cells`.
-   
-2. **Kan ik een hele werkmap beveiligen, niet alleen een werkblad?**
-   - Ja, u kunt beveiliging toepassen op werkblad- en werkmapniveau met behulp van vergelijkbare methoden.
-   
-3. **Wat zijn enkele veelvoorkomende problemen bij het instellen van mappen?**
-   - Zorg ervoor dat paden correct zijn gedefinieerd en toegankelijk zijn voor de omgeving waarin uw toepassing wordt uitgevoerd.
-   
-4. **Hoe kan ik een gratis proeflicentie voor Aspose.Cells verkrijgen?**
-   - Bezoek de [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/) pagina om een tijdelijke licentie aan te vragen.
-   
-5. **Kan Aspose.Cells gebruikt worden in webapplicaties?**
-   - Absoluut! Aspose.Cells is compatibel met diverse .NET-omgevingen, waaronder ASP.NET voor de ontwikkeling van webapplicaties.
+
+**Hoe installeer ik Aspose.Cells voor .NET?**  
+Gebruik de .NET CLI-opdracht `dotnet add package Aspose.Cells` of die van de pakketbeheerder `Install-Package Aspose.Cells`.
+
+**Kan ik een hele werkmap beveiligen, niet alleen een werkblad?**  
+Ja, u kunt beveiliging toepassen op werkblad- en werkmapniveau met behulp van vergelijkbare methoden.
+
+**Wat zijn enkele veelvoorkomende problemen bij het instellen van mappen?**  
+Zorg ervoor dat paden correct zijn gedefinieerd en toegankelijk zijn voor de omgeving waarin uw toepassing wordt uitgevoerd.
+
+**Hoe kan ik een gratis proeflicentie voor Aspose.Cells verkrijgen?**  
+Bezoek de [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/) pagina om een tijdelijke licentie aan te vragen.
+
+**Kan Aspose.Cells gebruikt worden in webapplicaties?**  
+Absoluut! Aspose.Cells is compatibel met diverse .NET-omgevingen, waaronder ASP.NET voor de ontwikkeling van webapplicaties.
 
 ## Bronnen
 - **Documentatie**: [Aspose.Cells voor .NET-documentatie](https://reference.aspose.com/cells/net/)

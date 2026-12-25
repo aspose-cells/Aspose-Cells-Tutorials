@@ -149,20 +149,20 @@ Thử nghiệm với nhiều loại hình dạng và kiểu dáng khác nhau ho�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Phiên bản Aspose.Cells nào tương thích với Java 11?**
-   - Phiên bản 25.3 trở lên sẽ tương thích, nhưng hãy luôn kiểm tra ghi chú phát hành để biết bất kỳ yêu cầu cụ thể nào.
-   
-2. **Làm thế nào để áp dụng hiệu ứng tô màu chuyển sắc cho các hình dạng khác ngoài hình chữ nhật?**
-   - Phương pháp `setOneColorGradient` có thể được áp dụng tương tự trên các loại hình dạng khác nhau hỗ trợ phần tô.
+**Phiên bản Aspose.Cells nào tương thích với Java 11?**  
+Phiên bản 25.3 trở lên sẽ tương thích, nhưng hãy luôn kiểm tra ghi chú phát hành để biết bất kỳ yêu cầu cụ thể nào.
 
-3. **Aspose.Cells có thể xử lý các tệp Excel lớn một cách hiệu quả không?**
-   - Có, với khả năng quản lý bộ nhớ và cập nhật thư viện phù hợp, nó có thể xử lý tốt các tệp lớn.
+**Làm thế nào để áp dụng hiệu ứng tô màu chuyển sắc cho các hình dạng khác ngoài hình chữ nhật?**  
+Phương pháp `setOneColorGradient` có thể được áp dụng tương tự trên các loại hình dạng khác nhau hỗ trợ phần tô.
 
-4. **Một số vấn đề thường gặp khi tạo kiểu hình dạng trong Aspose.Cells là gì?**
-   - Những lỗi thường gặp bao gồm cài đặt tọa độ không chính xác hoặc không áp dụng kiểu trước khi lưu sổ làm việc.
+**Aspose.Cells có thể xử lý các tệp Excel lớn một cách hiệu quả không?**  
+Có, với khả năng quản lý bộ nhớ và cập nhật thư viện phù hợp, nó có thể xử lý tốt các tệp lớn.
 
-5. **Tôi có thể đóng góp gì để cải thiện tài liệu hoặc tính năng của Aspose.Cells?**
-   - Tham gia với cộng đồng trên [diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9) và chia sẻ phản hồi hoặc đề xuất cải tiến.
+**Một số vấn đề thường gặp khi tạo kiểu hình dạng trong Aspose.Cells là gì?**  
+Những lỗi thường gặp bao gồm cài đặt tọa độ không chính xác hoặc không áp dụng kiểu trước khi lưu sổ làm việc.
+
+**Tôi có thể đóng góp gì để cải thiện tài liệu hoặc tính năng của Aspose.Cells?**  
+Tham gia với cộng đồng trên [diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9) và chia sẻ phản hồi hoặc đề xuất cải tiến.
 
 ## Tài nguyên
 - **Tài liệu:** Khám phá hướng dẫn chi tiết tại [Tài liệu Aspose](https://reference.aspose.com/cells/java/).

@@ -163,20 +163,20 @@ Teraz wiesz, jak usunąć arkusz kalkulacyjny według jego nazwy, używając Asp
 
 ## Sekcja FAQ
 
-1. **Jaka jest najnowsza wersja Aspose.Cells dla Java?**
-   - Wersja 25.3 na chwilę obecną; sprawdź [Postawić](https://reference.aspose.com/cells/java/) aby uzyskać aktualizacje.
+**Jaka jest najnowsza wersja Aspose.Cells dla Java?**  
+Wersja 25.3 na chwilę obecną; sprawdź [Postawić](https://reference.aspose.com/cells/java/) aby uzyskać aktualizacje.
 
-2. **Jak obsługiwać wyjątki podczas usuwania arkuszy kalkulacyjnych?**
-   - Użyj bloków try-catch do zarządzania `IOException` i inne potencjalne błędy.
+**Jak obsługiwać wyjątki podczas usuwania arkuszy kalkulacyjnych?**  
+Użyj bloków try-catch do zarządzania `IOException` i inne potencjalne błędy.
 
-3. **Czy mogę usunąć kilka arkuszy za jednym razem?**
-   - Tak, przejrzyj zbiór arkuszy i zastosuj `removeAt()` w razie potrzeby.
+**Czy mogę usunąć kilka arkuszy za jednym razem?**  
+Tak, przejrzyj zbiór arkuszy i zastosuj `removeAt()` w razie potrzeby.
 
-4. **Czy Aspose.Cells jest darmowy do użytku komercyjnego?**
-   - Dostępna jest wersja próbna; do użytku komercyjnego wymagana jest licencja.
+**Czy Aspose.Cells jest darmowy do użytku komercyjnego?**  
+Dostępna jest wersja próbna; do użytku komercyjnego wymagana jest licencja.
 
-5. **Gdzie mogę znaleźć dodatkowe materiały na temat Aspose.Cells?**
-   - Odwiedzać [Dokumentacja Aspose](https://reference.aspose.com/cells/java/) i inne powiązane zasoby powyżej.
+**Gdzie mogę znaleźć dodatkowe materiały na temat Aspose.Cells?**  
+Odwiedzać [Dokumentacja Aspose](https://reference.aspose.com/cells/java/) i inne powiązane zasoby powyżej.
 
 ## Zasoby
 

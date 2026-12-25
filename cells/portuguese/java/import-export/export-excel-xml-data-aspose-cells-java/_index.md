@@ -129,16 +129,21 @@ Neste tutorial, você aprendeu a carregar uma pasta de trabalho do Excel e expor
 Considere explorar funcionalidades adicionais, como ler, modificar ou salvar arquivos do Excel em vários formatos usando o Aspose.Cells.
 
 ## Seção de perguntas frequentes
-1. **Posso usar o Aspose.Cells para Java sem uma licença?**
-   - Sim, você pode começar com um teste gratuito, mas pode haver limitações. Considere obter uma licença temporária ou comercial para obter a funcionalidade completa.
-2. **Quais outros formatos de arquivo o Aspose.Cells suporta?**
-   - Além de arquivos Excel, o Aspose.Cells suporta CSV, ODS e muito mais. Consulte a [documentação](https://reference.aspose.com/cells/java/) para mais detalhes.
-3. **Como lidar com grandes conjuntos de dados de forma eficiente em Java usando Aspose.Cells?**
-   - Aloque memória suficiente e considere processar dados em pedaços ou lotes menores.
-4. **Há suporte para estruturas XML personalizadas ao exportar dados?**
-   - Sim, você pode personalizar a saída XML conforme necessário, manipulando a pasta de trabalho e seu conteúdo antes da exportação.
-5. **Onde posso obter ajuda se tiver problemas?**
-   - Para obter assistência, visite o [Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9) onde você pode fazer perguntas ou encontrar soluções de outros usuários.
+
+**Posso usar o Aspose.Cells para Java sem uma licença?**  
+Sim, você pode começar com um teste gratuito, mas pode haver limitações. Considere obter uma licença temporária ou comercial para obter a funcionalidade completa.
+
+**Quais outros formatos de arquivo o Aspose.Cells suporta?**  
+Além de arquivos Excel, o Aspose.Cells suporta CSV, ODS e muito mais. Consulte a [documentação](https://reference.aspose.com/cells/java/) para mais detalhes.
+
+**Como lidar com grandes conjuntos de dados de forma eficiente em Java usando Aspose.Cells?**  
+Aloque memória suficiente e considere processar dados em pedaços ou lotes menores.
+
+**Há suporte para estruturas XML personalizadas ao exportar dados?**  
+Sim, você pode personalizar a saída XML conforme necessário, manipulando a pasta de trabalho e seu conteúdo antes da exportação.
+
+**Onde posso obter ajuda se tiver problemas?**  
+Para obter assistência, visite o [Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9) onde você pode fazer perguntas ou encontrar soluções de outros usuários.
 
 ## Recursos
 - **Documentação**: Explore guias detalhados e referências de API em [Documentação do Aspose.Cells](https://reference.aspose.com/cells/java/).

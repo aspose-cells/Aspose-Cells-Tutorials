@@ -135,20 +135,20 @@ Siguiendo esta guía, podrá manejar archivos grandes de Excel sin encontrarse c
 
 ## Sección de preguntas frecuentes
 
-1. **Qué es `OutOfMemoryException`?** 
-   Un error que ocurre cuando un programa se queda sin memoria del sistema disponible durante la carga o el procesamiento de datos.
+**Qué es `OutOfMemoryException`?**  
+Un error que ocurre cuando un programa se queda sin memoria del sistema disponible durante la carga o el procesamiento de datos.
 
-2. **¿Cómo ayuda Aspose.Cells con este problema?**
-   Al configurar los ajustes de memoria, se optimiza el modo en que se utiliza la memoria durante las operaciones de archivos.
+**¿Cómo ayuda Aspose.Cells con este problema?**  
+Al configurar los ajustes de memoria, se optimiza el modo en que se utiliza la memoria durante las operaciones de archivos.
 
-3. **¿Puedo utilizar Aspose.Cells gratis?**
-   Sí, hay una prueba gratuita disponible. [aquí](https://releases.aspose.com/cells/net/).
+**¿Puedo utilizar Aspose.Cells gratis?**  
+Sí, hay una prueba gratuita disponible. [aquí](https://releases.aspose.com/cells/net/).
 
-4. **¿Qué debo hacer si sigo teniendo problemas de memoria después de configurar? `MemoryPreference`?**
-   Verifique la disponibilidad de RAM de su sistema y considere procesar los datos en fragmentos más pequeños.
+**¿Qué debo hacer si sigo teniendo problemas de memoria después de configurar? `MemoryPreference`?**  
+Verifique la disponibilidad de RAM de su sistema y considere procesar los datos en fragmentos más pequeños.
 
-5. **¿Dónde puedo obtener soporte para Aspose.Cells?**
-   Únete a la [Foro de Aspose](https://forum.aspose.com/c/cells/9) Para hacer preguntas y compartir ideas con otros usuarios.
+**¿Dónde puedo obtener soporte para Aspose.Cells?**  
+Únete a la [Foro de Aspose](https://forum.aspose.com/c/cells/9) Para hacer preguntas y compartir ideas con otros usuarios.
 
 ## Recursos
 - **Documentación**:Explora las guías en [Documentación de Aspose](https://reference.aspose.com/cells/net/)

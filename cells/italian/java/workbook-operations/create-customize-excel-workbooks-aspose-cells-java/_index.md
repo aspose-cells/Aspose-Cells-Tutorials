@@ -159,16 +159,21 @@ Abbiamo spiegato come creare, salvare e personalizzare cartelle di lavoro utiliz
 Pronti a iniziare l'implementazione? Richiedete subito una prova gratuita o una licenza temporanea!
 
 ## Sezione FAQ
-1. **Qual è il modo migliore per installare Aspose.Cells per Java nel mio progetto?**
-   - Utilizzare la gestione delle dipendenze Maven o Gradle come mostrato in precedenza.
-2. **Posso personalizzare proprietà aggiuntive in una cartella di lavoro utilizzando Aspose.Cells?**
-   - Sì, oltre alle proprietà predefinite, puoi anche impostare proprietà personalizzate del documento.
-3. **Esiste un limite al numero di cartelle di lavoro che posso creare contemporaneamente?**
-   - Non esistono limiti intrinseci: gestisci le risorse in base alla capacità del tuo sistema.
-4. **Come gestire grandi set di dati in Aspose.Cells?**
-   - Ottimizzare la gestione della memoria e prendere in considerazione l'utilizzo di flussi per l'elaborazione di file di grandi dimensioni.
-5. **Dove posso trovare esempi più avanzati sull'uso di Aspose.Cells?**
-   - Visita il [Documentazione di Aspose](https://reference.aspose.com/cells/java/) per guide e tutorial completi.
+
+**Qual è il modo migliore per installare Aspose.Cells per Java nel mio progetto?**  
+Utilizzare la gestione delle dipendenze Maven o Gradle come mostrato in precedenza.
+
+**Posso personalizzare proprietà aggiuntive in una cartella di lavoro utilizzando Aspose.Cells?**  
+Sì, oltre alle proprietà predefinite, puoi anche impostare proprietà personalizzate del documento.
+
+**Esiste un limite al numero di cartelle di lavoro che posso creare contemporaneamente?**  
+Non esistono limiti intrinseci: gestisci le risorse in base alla capacità del tuo sistema.
+
+**Come gestire grandi set di dati in Aspose.Cells?**  
+Ottimizzare la gestione della memoria e prendere in considerazione l'utilizzo di flussi per l'elaborazione di file di grandi dimensioni.
+
+**Dove posso trovare esempi più avanzati sull'uso di Aspose.Cells?**  
+Visita il [Documentazione di Aspose](https://reference.aspose.com/cells/java/) per guide e tutorial completi.
 
 ## Risorse
 - **Documentazione**: [Riferimento Java per Aspose.Cells](https://reference.aspose.com/cells/java/)

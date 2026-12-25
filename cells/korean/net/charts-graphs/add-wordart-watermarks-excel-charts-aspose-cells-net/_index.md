@@ -166,16 +166,20 @@ Aspose.Cells를 사용할 때 다음과 같은 성능 팁을 고려하세요.
 
 ## FAQ 섹션
 
-1. **Aspose.Cells for .NET이란 무엇인가요?**
-   - 개발자가 .NET 애플리케이션에서 Excel 파일을 만들고, 조작하고, 변환할 수 있도록 해주는 라이브러리입니다.
-2. **Aspose.Cells에 대한 임시 라이선스를 어떻게 얻을 수 있나요?**
-   - 방문하세요 [Aspose 웹사이트](https://purchase.aspose.com/temporary-license/) 임시 면허를 요청합니다.
-3. **여러 차트에 워터마크를 한 번에 추가할 수 있나요?**
-   - 네, 워크시트의 차트를 반복하고 각 차트에 비슷한 코드 조각을 적용합니다.
-4. **Aspose.Cells는 어떤 형식의 파일을 저장할 수 있나요?**
-   - XLSX, XLS, CSV 등 다양한 Excel 파일 형식을 지원합니다.
-5. **워터마크가 눈에 띄면서도 방해가 되지 않도록 하려면 어떻게 해야 하나요?**
-   - WordArt의 투명도와 글꼴 크기를 조정하여 가시성과 미묘함의 균형을 맞추세요.
+**Aspose.Cells for .NET이란 무엇인가요?**  
+개발자가 .NET 애플리케이션에서 Excel 파일을 만들고, 조작하고, 변환할 수 있도록 해주는 라이브러리입니다.
+
+**Aspose.Cells에 대한 임시 라이선스를 어떻게 얻을 수 있나요?**  
+방문하세요 [Aspose 웹사이트](https://purchase.aspose.com/temporary-license/) 임시 면허를 요청합니다.
+
+**여러 차트에 워터마크를 한 번에 추가할 수 있나요?**  
+네, 워크시트의 차트를 반복하고 각 차트에 비슷한 코드 조각을 적용합니다.
+
+**Aspose.Cells는 어떤 형식의 파일을 저장할 수 있나요?**  
+XLSX, XLS, CSV 등 다양한 Excel 파일 형식을 지원합니다.
+
+**워터마크가 눈에 띄면서도 방해가 되지 않도록 하려면 어떻게 해야 하나요?**  
+WordArt의 투명도와 글꼴 크기를 조정하여 가시성과 미묘함의 균형을 맞추세요.
 
 ## 자원
 - [Aspose.Cells 문서](https://reference.aspose.com/cells/net/)

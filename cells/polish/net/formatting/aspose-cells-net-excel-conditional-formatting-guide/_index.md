@@ -150,20 +150,21 @@ Gratulacje! Nauczyłeś się, jak używać Aspose.Cells dla .NET, aby dodać pot
 **Następne kroki:** Eksperymentuj z różnymi typami formatów warunkowych i zapoznaj się z obszerną dokumentacją na stronie [Dokumentacja Aspose](https://reference.aspose.com/cells/net/).
 
 ## Sekcja FAQ
-1. **Jak mogę zastosować wiele warunków do jednego zakresu komórek?**
-   - Użyj dodatkowego `AddCondition()` wzywa do każdej reguły w ramach jednego `FormatConditionCollection`.
 
-2. **Czy formatowanie warunkowe może mieć wpływ na wydajność dużych zbiorów danych?**
-   - Tak, w miarę możliwości ogranicz liczbę reguł i rozmiar zakresów komórek.
+**Jak mogę zastosować wiele warunków do jednego zakresu komórek?**  
+Użyj dodatkowego `AddCondition()` wzywa do każdej reguły w ramach jednego `FormatConditionCollection`.
 
-3. **Czy można używać Aspose.Cells bez zakupu licencji?**
-   - Możesz skorzystać z bezpłatnej wersji próbnej lub poprosić o tymczasową licencję w celach ewaluacyjnych.
+**Czy formatowanie warunkowe może mieć wpływ na wydajność dużych zbiorów danych?**  
+Tak, w miarę możliwości ogranicz liczbę reguł i rozmiar zakresów komórek.
 
-4. **Jakie są najczęstsze błędy występujące podczas konfigurowania Aspose.Cells?**
-   - Sprawdź, czy wszystkie przestrzenie nazw zostały poprawnie zaimportowane i czy biblioteka została poprawnie zainstalowana w projekcie.
+**Czy można używać Aspose.Cells bez zakupu licencji?**  
+Możesz skorzystać z bezpłatnej wersji próbnej lub poprosić o tymczasową licencję w celach ewaluacyjnych.
 
-5. **Jak w razie potrzeby zresetować formatowanie warunkowe?**
-   - Usuń istniejące reguły za pomocą `sheet.ConditionalFormattings.RemoveAt(index)` lub wyczyść wszystko za pomocą `sheet.ConditionalFormattings.Clear()`.
+**Jakie są najczęstsze błędy występujące podczas konfigurowania Aspose.Cells?**  
+Sprawdź, czy wszystkie przestrzenie nazw zostały poprawnie zaimportowane i czy biblioteka została poprawnie zainstalowana w projekcie.
+
+**Jak w razie potrzeby zresetować formatowanie warunkowe?**  
+Usuń istniejące reguły za pomocą `sheet.ConditionalFormattings.RemoveAt(index)` lub wyczyść wszystko za pomocą `sheet.ConditionalFormattings.Clear()`.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/)

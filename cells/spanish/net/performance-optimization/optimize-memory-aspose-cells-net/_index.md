@@ -131,20 +131,21 @@ Este tutorial exploró la optimización del uso de memoria en libros y hojas de 
 **Llamada a la acción:** ¡Pruebe implementar estas soluciones para experimentar de primera mano una mejora en la eficiencia!
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.Cells?**
-   - Una biblioteca .NET para trabajar con archivos Excel, que ofrece potentes funciones de optimización de memoria.
 
-2. **¿Cómo adquiero una licencia de Aspose.Cells?**
-   - Obtenga una prueba gratuita o una licencia temporal de [Compra de Aspose](https://purchase.aspose.com/temporary-license/).
+**¿Qué es Aspose.Cells?**  
+Una biblioteca .NET para trabajar con archivos Excel, que ofrece potentes funciones de optimización de memoria.
 
-3. **¿Puedo utilizar Aspose.Cells en proyectos comerciales?**
-   - Sí, pero es necesario adquirir una licencia para uso comercial.
+**¿Cómo adquiero una licencia de Aspose.Cells?**  
+Obtenga una prueba gratuita o una licencia temporal de [Compra de Aspose](https://purchase.aspose.com/temporary-license/).
 
-4. **¿Cuáles son los problemas comunes al configurar las preferencias de memoria?**
-   - Asegúrese de que la configuración de la biblioteca sea correcta y verifique las rutas de directorio.
+**¿Puedo utilizar Aspose.Cells en proyectos comerciales?**  
+Sí, pero es necesario adquirir una licencia para uso comercial.
 
-5. **¿Dónde puedo encontrar más recursos sobre el uso de Aspose.Cells?**
-   - Visita [Documentación de Aspose](https://reference.aspose.com/cells/net/) para guías completas y ejemplos.
+**¿Cuáles son los problemas comunes al configurar las preferencias de memoria?**  
+Asegúrese de que la configuración de la biblioteca sea correcta y verifique las rutas de directorio.
+
+**¿Dónde puedo encontrar más recursos sobre el uso de Aspose.Cells?**  
+Visita [Documentación de Aspose](https://reference.aspose.com/cells/net/) para guías completas y ejemplos.
 
 ## Recursos
 - **Documentación:** Guías completas y referencias API en [Documentación de Aspose](https://reference.aspose.com/cells/net/).

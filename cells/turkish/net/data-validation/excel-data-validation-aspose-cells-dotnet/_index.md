@@ -227,8 +227,8 @@ Bu teknikleri projelerinizde denemenizi öneririz!
 
 ## SSS Bölümü (H2)
 
-1. **Özel bir doğrulama mesajı nasıl yapılandırabilirim?**
-   Kullanmak `validation.ErrorMessage` Kullanıcı dostu bir hata mesajı ayarlamak için kullanılan özellik.
+**Özel bir doğrulama mesajı nasıl yapılandırabilirim?**  
+Kullanmak `validation.ErrorMessage` Kullanıcı dostu bir hata mesajı ayarlamak için kullanılan özellik.
 
-2. **Veri değişikliklerine göre doğrulamalar dinamik olarak uygulanabilir mi?**
-   Evet, dinamik veri değişikliği işleme için olay işleyicilerini kullanın.
+**Veri değişikliklerine göre doğrulamalar dinamik olarak uygulanabilir mi?**  
+Evet, dinamik veri değişikliği işleme için olay işleyicilerini kullanın.

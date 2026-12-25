@@ -131,16 +131,21 @@ When working with Aspose.Cells and Java, consider these tips:
 By following this guide, you've learned how to manipulate text direction in Excel comments using Aspose.Cells for Java. This feature significantly enhances document clarity, especially in multilingual environments. Explore other Aspose.Cells functionalities or integrate your solution with larger systems next!
 
 ## FAQ Section
-1. **What is Aspose.Cells for Java?**
-   - A library that provides capabilities to work with Excel files in Java applications.
-2. **Can I change text direction in existing comments?**
-   - Yes, you can modify properties of existing comments as demonstrated above.
-3. **How do I handle large Excel files efficiently?**
-   - Use Aspose.Cells' streaming features and load only necessary parts of the file to save memory.
-4. **What if my text alignment isn't working as expected?**
-   - Double-check your alignment settings, ensure you're using correct enums, and verify that the comment object is correctly referenced.
-5. **Is there a way to automate this process for multiple files?**
-   - Yes, by iterating over a collection of files in Java, apply these changes programmatically across all documents.
+
+**What is Aspose.Cells for Java?**  
+A library that provides capabilities to work with Excel files in Java applications.
+
+**Can I change text direction in existing comments?**  
+Yes, you can modify properties of existing comments as demonstrated above.
+
+**How do I handle large Excel files efficiently?**  
+Use Aspose.Cells' streaming features and load only necessary parts of the file to save memory.
+
+**What if my text alignment isn't working as expected?**  
+Double-check your alignment settings, ensure you're using correct enums, and verify that the comment object is correctly referenced.
+
+**Is there a way to automate this process for multiple files?**  
+Yes, by iterating over a collection of files in Java, apply these changes programmatically across all documents.
 
 ## Resources
 For more detailed information, visit the official Aspose documentation and explore additional features:

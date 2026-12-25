@@ -166,23 +166,6 @@ workbook.save(outDir + "/DisplayBullets_out.xlsx");
 - **HTML이 렌더링되지 않음** – HTML이 올바르게 형성되고 지원되는 CSS 속성을 사용하는지 확인하세요; Aspose.Cells는 모든 CSS 규칙을 지원하지 않습니다.  
 - **글머리표가 표시되지 않음** – Excel 파일을 여는 컴퓨터에 Wingdings 글꼴이 설치되어 있어야 합니다.  
 
-## FAQ Section
-
-1. **Aspose.Cells for Java로 대용량 데이터셋을 어떻게 처리하나요?**  
-   - 배치 처리와 메모리 최적화 기법을 사용하여 대규모 워크북을 효율적으로 관리합니다.  
-
-2. **여기서 보여준 것보다 HTML 셀의 글꼴 스타일을 더 커스터마이즈할 수 있나요?**  
-   - 네, `setHtmlString`은 풍부한 텍스트 서식을 위한 다양한 CSS 스타일 옵션을 지원합니다.  
-
-3. **권한 문제로 워크북 저장에 실패하면 어떻게 해야 하나요?**  
-   - 지정된 출력 디렉터리에 대한 쓰기 권한이 애플리케이션에 있는지 확인하세요.  
-
-4. **Aspose.Cells를 사용해 Excel 파일을 다른 형식으로 변환하려면 어떻게 하나요?**  
-   - 원하는 파일 확장자(예: `.csv`, `.pdf`)를 지정하거나 형식별 저장 옵션을 사용하여 `save` 메서드를 호출합니다.  
-
-5. **Aspose.Cells가 Java 외에 다른 스크립팅 언어도 지원하나요?**  
-   - 네, Aspose.Cells는 .NET, Python 등 다양한 플랫폼에서도 사용할 수 있습니다.  
-
 ## Frequently Asked Questions
 
 **Q: **embed html in excel** 셀에 Wingdings 없이 글머리표를 넣으려면 어떻게 하나요?**  
@@ -196,6 +179,21 @@ A: 네—Unicode 글머리표를 사용하거나 `Cell.setValue`와 사용자 �
 
 **Q: **generate excel file java**를 클라우드 플랫폼에서 사용할 수 있나요?**  
 A: 물론입니다. 이 라이브러리는 순수 Java이며 JRE가 설치된 모든 환경(AWS Lambda, Azure Functions, Google Cloud Run 등)에서 동작합니다.  
+
+**Q: Aspose.Cells for Java로 대용량 데이터셋을 어떻게 처리하나요?**  
+A: 배치 처리와 메모리 최적화 기법을 사용하여 대규모 워크북을 효율적으로 관리합니다.  
+
+**Q: 여기서 보여준 것보다 HTML 셀의 글꼴 스타일을 더 커스터마이즈할 수 있나요?**  
+A: 네, `setHtmlString`은 풍부한 텍스트 서식을 위한 다양한 CSS 스타일 옵션을 지원합니다.  
+
+**Q: 권한 문제로 워크북 저장에 실패하면 어떻게 해야 하나요?**  
+A: 지정된 출력 디렉터리에 대한 쓰기 권한이 애플리케이션에 있는지 확인하세요.  
+
+**Q: Aspose.Cells를 사용해 Excel 파일을 다른 형식으로 변환하려면 어떻게 하나요?**  
+A: 원하는 파일 확장자(예: `.csv`, `.pdf`)를 지정하거나 형식별 저장 옵션을 사용하여 `save` 메서드를 호출합니다.  
+
+**Q: Aspose.Cells가 Java 외에 다른 스크립팅 언어도 지원하나요?**  
+A: 네, Aspose.Cells는 .NET, Python 등 다양한 플랫폼에서도 사용할 수 있습니다.  
 
 ## Resources
 

@@ -166,16 +166,20 @@ Các bước tiếp theo có thể bao gồm khám phá các tính năng nâng c
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Cells là gì?**
-   - Thư viện .NET để quản lý các tệp Excel mà không cần cài đặt Microsoft Office.
-2. **Làm thế nào để xử lý các tập dữ liệu lớn trong Aspose.Cells?**
-   - Sử dụng các tính năng xử lý luồng và khối có sẵn trong thư viện.
-3. **Tôi có thể chỉnh sửa bảng tính Excel hiện có bằng Aspose.Cells không?**
-   - Có, bạn có thể tải và sửa đổi bất kỳ khía cạnh nào của bảng tính hiện có theo cách lập trình.
-4. **Có hỗ trợ nhiều định dạng tệp Excel khác nhau không?**
-   - Chắc chắn rồi! Aspose.Cells hỗ trợ nhiều định dạng bao gồm `.xls`, `.xlsx`và nhiều hơn nữa.
-5. **Tôi có thể tìm tài liệu nâng cao về Aspose.Cells ở đâu?**
-   - Tài liệu tham khảo và hướng dẫn API chi tiết có sẵn [đây](https://reference.aspose.com/cells/net/).
+**Aspose.Cells là gì?**  
+Thư viện .NET để quản lý các tệp Excel mà không cần cài đặt Microsoft Office.
+
+**Làm thế nào để xử lý các tập dữ liệu lớn trong Aspose.Cells?**  
+Sử dụng các tính năng xử lý luồng và khối có sẵn trong thư viện.
+
+**Tôi có thể chỉnh sửa bảng tính Excel hiện có bằng Aspose.Cells không?**  
+Có, bạn có thể tải và sửa đổi bất kỳ khía cạnh nào của bảng tính hiện có theo cách lập trình.
+
+**Có hỗ trợ nhiều định dạng tệp Excel khác nhau không?**  
+Chắc chắn rồi! Aspose.Cells hỗ trợ nhiều định dạng bao gồm `.xls`, `.xlsx`và nhiều hơn nữa.
+
+**Tôi có thể tìm tài liệu nâng cao về Aspose.Cells ở đâu?**  
+Tài liệu tham khảo và hướng dẫn API chi tiết có sẵn [đây](https://reference.aspose.com/cells/net/).
 
 ## Tài nguyên
 - **Tài liệu**: Chi tiết toàn diện có thể được tìm thấy tại [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/).

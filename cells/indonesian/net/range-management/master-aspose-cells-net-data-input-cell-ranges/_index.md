@@ -103,16 +103,21 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara mengotomatiskan proses
 Siap untuk mencobanya? Terapkan teknik ini hari ini, dan rasakan kekuatan otomatisasi dengan Aspose.Cells .NET!
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells?**
-   - Pustaka canggih yang digunakan untuk manipulasi spreadsheet dalam aplikasi .NET.
-2. **Használhatom az Aspose.Cells-t licenc vásárlása nélkül?**
-   - Ya, mulailah dengan uji coba gratis untuk menjelajahi fitur-fiturnya.
-3. **Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**
-   - Optimalkan penggunaan memori dan pertimbangkan pemrosesan asinkron untuk kinerja yang lebih baik.
-4. **Apa saja penggunaan umum Aspose.Cells dalam bisnis?**
-   - Mengotomatiskan pembuatan laporan, mengelola data keuangan, menyederhanakan pelacakan inventaris.
-5. **Van elérhető támogatás, ha problémákba ütközöm az Aspose.Cells használatával?**
-   - Ya, kunjungi [Aspose Fórum](https://forum.aspose.com/c/cells/9) untuk dukungan komunitas atau hubungi layanan pelanggan mereka secara langsung.
+
+**Mi az Aspose.Cells?**  
+Pustaka canggih yang digunakan untuk manipulasi spreadsheet dalam aplikasi .NET.
+
+**Használhatom az Aspose.Cells-t licenc vásárlása nélkül?**  
+Ya, mulailah dengan uji coba gratis untuk menjelajahi fitur-fiturnya.
+
+**Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**  
+Optimalkan penggunaan memori dan pertimbangkan pemrosesan asinkron untuk kinerja yang lebih baik.
+
+**Apa saja penggunaan umum Aspose.Cells dalam bisnis?**  
+Mengotomatiskan pembuatan laporan, mengelola data keuangan, menyederhanakan pelacakan inventaris.
+
+**Van elérhető támogatás, ha problémákba ütközöm az Aspose.Cells használatával?**  
+Ya, kunjungi [Aspose Fórum](https://forum.aspose.com/c/cells/9) untuk dukungan komunitas atau hubungi layanan pelanggan mereka secara langsung.
 
 ## Erőforrás
 - Dokumentáció: [Aspose Cells .NET referencia](https://reference.aspose.com/cells/net/)

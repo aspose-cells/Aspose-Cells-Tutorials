@@ -130,16 +130,21 @@ System.out.println("Excel to HTML conversion performed successfully.");
 为了进一步探索 Aspose.Cells 的功能，请考虑深入研究其他文件格式和高级功能，如图表和公式评估。
 
 ## 常见问题解答部分
-1. **我可以一次转换多个文件吗？**
-   - 是的，循环遍历文件目录并将转换过程应用于每个文件。
-2. **如何确保 HTML 中的图像高质量？**
-   - 使用 `options.setExportImagesAsBase64(true);` 用于将图像直接嵌入 HTML 文件中。
-3. **如果我的 Excel 文件有宏怎么办？**
-   - Aspose.Cells 专注于数据和结构，因此宏不会转换为 HTML。
-4. **有没有办法在 HTML 输出中自定义表格样式？**
-   - 是的，通过在转换后将额外的 CSS 样式嵌入到您的 HTML 文件中。
-5. **我可以先不打开 Excel 文件来转换它们吗？**
-   - 当然，只要可以通过路径或 URL 访问它们，Aspose.Cells 就可以直接处理它们。
+
+**我可以一次转换多个文件吗？**  
+是的，循环遍历文件目录并将转换过程应用于每个文件。
+
+**如何确保 HTML 中的图像高质量？**  
+使用 `options.setExportImagesAsBase64(true);` 用于将图像直接嵌入 HTML 文件中。
+
+**如果我的 Excel 文件有宏怎么办？**  
+Aspose.Cells 专注于数据和结构，因此宏不会转换为 HTML。
+
+**有没有办法在 HTML 输出中自定义表格样式？**  
+是的，通过在转换后将额外的 CSS 样式嵌入到您的 HTML 文件中。
+
+**我可以先不打开 Excel 文件来转换它们吗？**  
+当然，只要可以通过路径或 URL 访问它们，Aspose.Cells 就可以直接处理它们。
 
 ## 资源
 欲了解更多信息和资源，请查看以下链接：

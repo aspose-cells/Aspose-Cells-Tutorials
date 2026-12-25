@@ -116,16 +116,21 @@ Artık Aspose.Cells for .NET kullanarak Excel grafiklerindeki veri etiketleri i�
 Daha fazlasını keşfedin [Aspose.Cells belgeleri](https://reference.aspose.com/cells/net/) ve diğer özellikleri deneyin. Bu çözümü bugün projelerinize uygulamayı deneyin!
 
 ## SSS Bölümü
-1. **Aspose.Cells for .NET kullanmanın faydaları nelerdir?**
-   - Microsoft Office kurulumuna ihtiyaç duymadan sorunsuz Excel dosyası manipülasyonlarına olanak tanır.
-2. **Aspose.Cells'in daha yeni bir sürümüne nasıl güncelleyebilirim?**
-   - NuGet'i kullanın veya resmi siteden indirin.
-3. **Aspose.Cells'i ticari projelerimde kullanabilir miyim?**
-   - Evet, uygun bir lisansla; bkz. [Aspose Satın Alma](https://purchase.aspose.com/buy) Ayrıntılar için.
-4. **Metin kaydırma ayarlandıktan sonra hala görünür durumdaysa ne olur? `IsTextWrapped` yanlış mı?**
-   - Grafik serilerinin güncellendiğinden ve doğru şekilde kaydedildiğinden emin olun. Kod mantığınızı da tekrar kontrol edin.
-5. **Aspose.Cells işlevlerine ilişkin daha fazla örneği nerede bulabilirim?**
-   - Keşfetmek [Aspose'un resmi belgeleri](https://reference.aspose.com/cells/net/) Çeşitli kullanım örnekleri ve kod örnekleri için.
+
+**Aspose.Cells for .NET kullanmanın faydaları nelerdir?**  
+Microsoft Office kurulumuna ihtiyaç duymadan sorunsuz Excel dosyası manipülasyonlarına olanak tanır.
+
+**Aspose.Cells'in daha yeni bir sürümüne nasıl güncelleyebilirim?**  
+NuGet'i kullanın veya resmi siteden indirin.
+
+**Aspose.Cells'i ticari projelerimde kullanabilir miyim?**  
+Evet, uygun bir lisansla; bkz. [Aspose Satın Alma](https://purchase.aspose.com/buy) Ayrıntılar için.
+
+**Metin kaydırma ayarlandıktan sonra hala görünür durumdaysa ne olur? `IsTextWrapped` yanlış mı?**  
+Grafik serilerinin güncellendiğinden ve doğru şekilde kaydedildiğinden emin olun. Kod mantığınızı da tekrar kontrol edin.
+
+**Aspose.Cells işlevlerine ilişkin daha fazla örneği nerede bulabilirim?**  
+Keşfetmek [Aspose'un resmi belgeleri](https://reference.aspose.com/cells/net/) Çeşitli kullanım örnekleri ve kod örnekleri için.
 
 ## Kaynaklar
 - **Belgeler:** [Aspose.Cells .NET Belgeleri](https://reference.aspose.com/cells/net/)

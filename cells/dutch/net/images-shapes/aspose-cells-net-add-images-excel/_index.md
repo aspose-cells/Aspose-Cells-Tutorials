@@ -131,13 +131,18 @@ Door deze handleiding te volgen, hebt u geleerd hoe u Aspose.Cells kunt gebruike
 - Ontdek andere Aspose-bibliotheken voor uitgebreide oplossingen voor documentbeheer.
 
 ## FAQ-sectie
-1. **Hoe installeer ik Aspose.Cells in een Linux-omgeving?**
-   - U kunt .NET Core gebruiken om C#-toepassingen uit te voeren, inclusief toepassingen met het Aspose.Cells-pakket.
-2. **Kan ik meerdere afbeeldingen aan één werkblad toevoegen?**
-   - Ja, u kunt bellen `worksheet.Pictures.Add` meerdere keren voor verschillende afbeeldingen en posities.
-3. **Welke afbeeldingformaten worden door Aspose.Cells ondersteund?**
-   - Veelgebruikte formaten zoals JPEG, PNG, BMP, etc. worden ondersteund.
-4. **Hoe zorg ik ervoor dat mijn werkmap correct wordt opgeslagen?**
-   - Controleer of het pad naar de uitvoermap correct is en of de map schrijfrechten heeft.
-5. **Kan ik de grootte van een afbeelding programmatisch wijzigen?**
-   - Ja, gebruik eigenschappen zoals `picture.WidthScale` En `picture.HeightScale`.
+
+**Hoe installeer ik Aspose.Cells in een Linux-omgeving?**  
+U kunt .NET Core gebruiken om C#-toepassingen uit te voeren, inclusief toepassingen met het Aspose.Cells-pakket.
+
+**Kan ik meerdere afbeeldingen aan één werkblad toevoegen?**  
+Ja, u kunt bellen `worksheet.Pictures.Add` meerdere keren voor verschillende afbeeldingen en posities.
+
+**Welke afbeeldingformaten worden door Aspose.Cells ondersteund?**  
+Veelgebruikte formaten zoals JPEG, PNG, BMP, etc. worden ondersteund.
+
+**Hoe zorg ik ervoor dat mijn werkmap correct wordt opgeslagen?**  
+Controleer of het pad naar de uitvoermap correct is en of de map schrijfrechten heeft.
+
+**Kan ik de grootte van een afbeelding programmatisch wijzigen?**  
+Ja, gebruik eigenschappen zoals `picture.WidthScale` En `picture.HeightScale`.

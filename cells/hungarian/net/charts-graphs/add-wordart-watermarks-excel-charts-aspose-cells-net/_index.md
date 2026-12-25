@@ -166,16 +166,20 @@ Ebben az oktatóanyagban azt vizsgáltuk meg, hogyan adhatunk WordArt vízjeleke
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells .NET-hez?**
-   - Egy olyan függvénytár, amely lehetővé teszi a fejlesztők számára Excel-fájlok létrehozását, kezelését és konvertálását .NET-alkalmazásokban.
-2. **Hogyan szerezhetek ideiglenes licencet az Aspose.Cells-hez?**
-   - Látogassa meg a [Aspose weboldal](https://purchase.aspose.com/temporary-license/) ideiglenes engedélyt kérni.
-3. **Hozzáadhatok vízjelet egyszerre több diagramhoz?**
-   - Igen, menj végig a munkalapodban lévő diagramokon, és alkalmazz hasonló kódrészleteket mindegyikre.
-4. **Milyen formátumokat támogat az Aspose.Cells a fájlok mentéséhez?**
-   - Különböző Excel fájlformátumokat támogat, például XLSX, XLS, CSV és másokat.
-5. **Hogyan biztosíthatom, hogy a vízjelem látható legyen, de ne legyen tolakodó?**
-   - Módosítsa a WordArt átlátszóságát és betűméretét a láthatóság és a finomság közötti egyensúly eléréséhez.
+**Mi az Aspose.Cells .NET-hez?**  
+Egy olyan függvénytár, amely lehetővé teszi a fejlesztők számára Excel-fájlok létrehozását, kezelését és konvertálását .NET-alkalmazásokban.
+
+**Hogyan szerezhetek ideiglenes licencet az Aspose.Cells-hez?**  
+Látogassa meg a [Aspose weboldal](https://purchase.aspose.com/temporary-license/) ideiglenes engedélyt kérni.
+
+**Hozzáadhatok vízjelet egyszerre több diagramhoz?**  
+Igen, menj végig a munkalapodban lévő diagramokon, és alkalmazz hasonló kódrészleteket mindegyikre.
+
+**Milyen formátumokat támogat az Aspose.Cells a fájlok mentéséhez?**  
+Különböző Excel fájlformátumokat támogat, például XLSX, XLS, CSV és másokat.
+
+**Hogyan biztosíthatom, hogy a vízjelem látható legyen, de ne legyen tolakodó?**  
+Módosítsa a WordArt átlátszóságát és betűméretét a láthatóság és a finomság közötti egyensúly eléréséhez.
 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)

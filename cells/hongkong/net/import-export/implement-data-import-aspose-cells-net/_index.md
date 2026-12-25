@@ -174,20 +174,20 @@ book.Save(outputDir + "/DataImport.out.xls");
 
 ## 常見問題部分
 
-1. **如何在我的電腦上安裝 Aspose.Cells for .NET？**
-   - 使用提供的 CLI 或套件管理器命令將 Aspose.Cells 新增至您的專案依賴項。
+**如何在我的電腦上安裝 Aspose.Cells for .NET？**  
+使用提供的 CLI 或套件管理器命令將 Aspose.Cells 新增至您的專案依賴項。
 
-2. **我可以將此方法用於大型資料集嗎？**
-   - 是的，但請考慮批次和非同步方法等效能最佳化，以實現更順暢的操作。
+**我可以將此方法用於大型資料集嗎？**  
+是的，但請考慮批次和非同步方法等效能最佳化，以實現更順暢的操作。
 
-3. **什麼是 `ImportTableOptions` 用於 Aspose.Cells？**
-   - 它允許您自訂如何將 DataTable 中的資料匯入 Excel，例如顯示欄位名稱或選擇特定列。
+**什麼是 `ImportTableOptions` 用於 Aspose.Cells？**  
+它允許您自訂如何將 DataTable 中的資料匯入 Excel，例如顯示欄位名稱或選擇特定列。
 
-4. **是否可以將工作簿儲存為 `.xls`？**
-   - 絕對地！您可以以多種格式儲存工作簿，例如 `.xlsx`， `.csv`等，透過更改檔案副檔名 `Save` 方法。
+**是否可以將工作簿儲存為 `.xls`？**  
+絕對地！您可以以多種格式儲存工作簿，例如 `.xlsx`， `.csv`等，透過更改檔案副檔名 `Save` 方法。
 
-5. **如果在嘗試儲存工作簿時目錄不存在，我該怎麼辦？**
-   - 使用 Directory.Exists 和 Directory.CreateDirectory 方法來確保在儲存檔案之前輸出路徑存在。
+**如果在嘗試儲存工作簿時目錄不存在，我該怎麼辦？**  
+使用 Directory.Exists 和 Directory.CreateDirectory 方法來確保在儲存檔案之前輸出路徑存在。
 
 ## 資源
 - [Aspose.Cells文檔](https://reference.aspose.com/cells/net/)

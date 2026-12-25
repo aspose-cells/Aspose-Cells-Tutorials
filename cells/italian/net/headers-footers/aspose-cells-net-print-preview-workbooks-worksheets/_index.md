@@ -141,16 +141,21 @@ Abbiamo spiegato come implementare le anteprime di stampa sia nelle cartelle di 
 Pronti a fare un ulteriore passo avanti? Provate a implementare queste soluzioni nei vostri progetti oggi stesso!
 
 ## Sezione FAQ
-1. **Che cos'è Aspose.Cells per .NET?**
-   - Una libreria completa che consente agli sviluppatori di gestire i file Excel a livello di programmazione all'interno delle applicazioni .NET.
-2. **Posso utilizzare Aspose.Cells senza acquistarlo se le mie esigenze sono limitate?**
-   - Sì, puoi iniziare con la versione di prova gratuita e valutarne le funzionalità prima di acquistare una licenza completa.
-3. **È possibile personalizzare le opzioni di stampa in Aspose.Cells?**
-   - Assolutamente! Puoi regolare varie impostazioni utilizzando `ImageOrPrintOptions` classe adatta alle tue esigenze specifiche.
-4. **Come posso gestire file Excel di grandi dimensioni con Aspose.Cells?**
-   - Utilizzare pratiche di gestione efficiente della memoria e, se necessario, valutare la possibilità di suddividere i file di grandi dimensioni in segmenti più piccoli.
-5. **Ci sono delle limitazioni nella generazione delle anteprime di stampa?**
-   - Nonostante Aspose.Cells sia uno strumento potente, assicuratevi di rispettare i termini di licenza per l'uso commerciale per sfruttarne tutte le funzionalità.
+
+**Che cos'è Aspose.Cells per .NET?**  
+Una libreria completa che consente agli sviluppatori di gestire i file Excel a livello di programmazione all'interno delle applicazioni .NET.
+
+**Posso utilizzare Aspose.Cells senza acquistarlo se le mie esigenze sono limitate?**  
+Sì, puoi iniziare con la versione di prova gratuita e valutarne le funzionalità prima di acquistare una licenza completa.
+
+**È possibile personalizzare le opzioni di stampa in Aspose.Cells?**  
+Assolutamente! Puoi regolare varie impostazioni utilizzando `ImageOrPrintOptions` classe adatta alle tue esigenze specifiche.
+
+**Come posso gestire file Excel di grandi dimensioni con Aspose.Cells?**  
+Utilizzare pratiche di gestione efficiente della memoria e, se necessario, valutare la possibilità di suddividere i file di grandi dimensioni in segmenti più piccoli.
+
+**Ci sono delle limitazioni nella generazione delle anteprime di stampa?**  
+Nonostante Aspose.Cells sia uno strumento potente, assicuratevi di rispettare i termini di licenza per l'uso commerciale per sfruttarne tutte le funzionalità.
 
 ## Risorse
 - [Documentazione](https://reference.aspose.com/cells/net/)

@@ -208,20 +208,20 @@ Az Aspose.Cells for .NET használatával kördiagramokat tartalmazó Excel-munka
 
 ## GYIK szekció
 
-1. **Hogyan telepíthetem az Aspose.Cells for .NET-et?**
-   - Használja a .NET CLI-t vagy a csomagkezelőt a beállítási szakaszban leírtak szerint.
+**Hogyan telepíthetem az Aspose.Cells for .NET-et?**  
+Használja a .NET CLI-t vagy a csomagkezelőt a beállítási szakaszban leírtak szerint.
 
-2. **Ingyenesen használhatom az Aspose.Cells-t?**
-   - Ingyenes próbaverzió érhető el, de a kibővített funkciókhoz és a kereskedelmi felhasználáshoz licenc szükséges.
+**Ingyenesen használhatom az Aspose.Cells-t?**  
+Ingyenes próbaverzió érhető el, de a kibővített funkciókhoz és a kereskedelmi felhasználáshoz licenc szükséges.
 
-3. **Milyen diagramtípusokat hozhatok létre az Aspose.Cells segítségével?**
-   - A kördiagramok mellett sáv-, vonal-, szórás-, terület- és egyéb diagramokat is létrehozhatsz az Aspose.Cells segítségével.
+**Milyen diagramtípusokat hozhatok létre az Aspose.Cells segítségével?**  
+A kördiagramok mellett sáv-, vonal-, szórás-, terület- és egyéb diagramokat is létrehozhatsz az Aspose.Cells segítségével.
 
-4. **Hogyan kezelhetek nagy adathalmazokat Excelben az Aspose.Cells segítségével?**
-   - Használja ki a könyvtár hatékony adatkezelési funkcióit a nagy adathalmazok hatékony kezeléséhez és feldolgozásához.
+**Hogyan kezelhetek nagy adathalmazokat Excelben az Aspose.Cells segítségével?**  
+Használja ki a könyvtár hatékony adatkezelési funkcióit a nagy adathalmazok hatékony kezeléséhez és feldolgozásához.
 
-5. **Az Aspose.Cells kompatibilis a .NET összes verziójával?**
-   - Igen, számos .NET keretrendszerrel és .NET Core verzióval kompatibilis.
+**Az Aspose.Cells kompatibilis a .NET összes verziójával?**  
+Igen, számos .NET keretrendszerrel és .NET Core verzióval kompatibilis.
 
 ## Kulcsszóajánlások
 - "Aspose.Cells .NET-hez"

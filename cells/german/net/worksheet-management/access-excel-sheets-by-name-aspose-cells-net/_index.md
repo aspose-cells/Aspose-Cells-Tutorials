@@ -129,16 +129,21 @@ Entdecken Sie zusätzliche Funktionen von Aspose.Cells, z. B. das Erstellen von 
 **Versuchen Sie, diese Lösungen noch heute zu implementieren** und sehen Sie, wie sie Ihre Excel-Verarbeitungsfunktionen in .NET transformieren können!
 
 ## FAQ-Bereich
-1. **Was ist Aspose.Cells für .NET?**
-   - Es handelt sich um eine Bibliothek, die es Entwicklern ermöglicht, programmgesteuert in .NET-Anwendungen mit Excel-Dateien zu arbeiten.
-2. **Wie installiere ich Aspose.Cells?**
-   - Verwenden Sie die .NET-CLI oder den Paket-Manager, wie im obigen Setup-Abschnitt gezeigt.
-3. **Kann ich diese Methode mit passwortgeschützten Blättern verwenden?**
-   - Ja, aber Sie müssen das Blatt mithilfe zusätzlicher Methoden von Aspose.Cells entsperren.
-4. **Was ist, wenn mein Arbeitsblattname Leerzeichen enthält?**
-   - Setzen Sie den Blattnamen beim Zugriff in Anführungszeichen: `workbook.Worksheets["Sheet Name"]`.
-5. **Gibt es eine Begrenzung für die Anzahl der Arbeitsblätter, auf die ich auf diese Weise zugreifen kann?**
-   - Es gibt keine inhärente Begrenzung, aber die Leistung kann bei sehr großen Dateien oder zahlreichen Blättern beeinträchtigt sein.
+
+**Was ist Aspose.Cells für .NET?**  
+Es handelt sich um eine Bibliothek, die es Entwicklern ermöglicht, programmgesteuert in .NET-Anwendungen mit Excel-Dateien zu arbeiten.
+
+**Wie installiere ich Aspose.Cells?**  
+Verwenden Sie die .NET-CLI oder den Paket-Manager, wie im obigen Setup-Abschnitt gezeigt.
+
+**Kann ich diese Methode mit passwortgeschützten Blättern verwenden?**  
+Ja, aber Sie müssen das Blatt mithilfe zusätzlicher Methoden von Aspose.Cells entsperren.
+
+**Was ist, wenn mein Arbeitsblattname Leerzeichen enthält?**  
+Setzen Sie den Blattnamen beim Zugriff in Anführungszeichen: `workbook.Worksheets["Sheet Name"]`.
+
+**Gibt es eine Begrenzung für die Anzahl der Arbeitsblätter, auf die ich auf diese Weise zugreifen kann?**  
+Es gibt keine inhärente Begrenzung, aber die Leistung kann bei sehr großen Dateien oder zahlreichen Blättern beeinträchtigt sein.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/cells/net/)

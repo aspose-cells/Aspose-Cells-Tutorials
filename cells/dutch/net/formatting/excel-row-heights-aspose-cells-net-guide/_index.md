@@ -146,16 +146,20 @@ Je hebt nu gezien hoe je Aspose.Cells .NET kunt gebruiken om rijhoogtes in een h
 
 ## FAQ-sectie
 
-1. **Kan ik met Aspose.Cells verschillende hoogtes instellen voor specifieke rijen?**
-   - Ja, gebruik de `SetRowHeight()` Methode voor individuele rij-aanpassingen.
-2. **Zijn er kosten verbonden aan het gebruik van Aspose.Cells voor .NET in een commerciële toepassing?**
-   - Voor commercieel gebruik na de proefperiode is een licentie vereist.
-3. **Welke bestandsformaten ondersteunt Aspose.Cells?**
-   - Het ondersteunt verschillende Excel-formaten, waaronder XLS en XLSX.
-4. **Hoe kan ik fouten met Aspose.Cells oplossen?**
-   - Raadpleeg de officiële documentatie en forums voor veelvoorkomende problemen en oplossingen.
-5. **Kan Aspose.Cells offline werken?**
-   - Ja, na de installatie hebt u geen internetverbinding meer nodig om de functies te gebruiken.
+**Kan ik met Aspose.Cells verschillende hoogtes instellen voor specifieke rijen?**  
+Ja, gebruik de `SetRowHeight()` Methode voor individuele rij-aanpassingen.
+
+**Zijn er kosten verbonden aan het gebruik van Aspose.Cells voor .NET in een commerciële toepassing?**  
+Voor commercieel gebruik na de proefperiode is een licentie vereist.
+
+**Welke bestandsformaten ondersteunt Aspose.Cells?**  
+Het ondersteunt verschillende Excel-formaten, waaronder XLS en XLSX.
+
+**Hoe kan ik fouten met Aspose.Cells oplossen?**  
+Raadpleeg de officiële documentatie en forums voor veelvoorkomende problemen en oplossingen.
+
+**Kan Aspose.Cells offline werken?**  
+Ja, na de installatie hebt u geen internetverbinding meer nodig om de functies te gebruiken.
 
 ## Bronnen
 - [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/)

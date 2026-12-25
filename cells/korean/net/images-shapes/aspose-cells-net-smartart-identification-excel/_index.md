@@ -130,16 +130,20 @@ Aspose.Cells가 제공하는 추가 기능을 살펴보세요. 예를 들어, �
 
 ## FAQ 섹션
 
-1. **Aspose.Cells .NET이란 무엇인가요?**
-   - Aspose.Cells for .NET을 사용하면 Microsoft Office를 설치하지 않고도 Excel 파일을 프로그래밍 방식으로 관리할 수 있습니다.
-2. **Aspose.Cells를 상업용 프로젝트에서 사용할 수 있나요?**
-   - 네, 하지만 체험 기간이 끝나면 라이선스를 구매해야 합니다.
-3. **대용량 Excel 파일을 효율적으로 처리하려면 어떻게 해야 하나요?**
-   - 필요한 데이터만 로드하고 효율적인 메모리 관리 방식을 사용하여 최적화합니다.
-4. **SmartArt 도형을 식별할 때 흔히 발생하는 문제는 무엇입니까?**
-   - 일반적인 문제로는 잘못된 파일 경로나 존재하지 않는 모양 인덱스에 액세스하는 것이 있습니다.
-5. **Aspose.Cells for .NET에 대한 추가 리소스는 어디에서 찾을 수 있나요?**
-   - 방문하세요 [Aspose 문서](https://reference.aspose.com/cells/net/) 그리고 그들의 [지원 포럼](https://forum.aspose.com/c/cells/9).
+**Aspose.Cells .NET이란 무엇인가요?**  
+Aspose.Cells for .NET을 사용하면 Microsoft Office를 설치하지 않고도 Excel 파일을 프로그래밍 방식으로 관리할 수 있습니다.
+
+**Aspose.Cells를 상업용 프로젝트에서 사용할 수 있나요?**  
+네, 하지만 체험 기간이 끝나면 라이선스를 구매해야 합니다.
+
+**대용량 Excel 파일을 효율적으로 처리하려면 어떻게 해야 하나요?**  
+필요한 데이터만 로드하고 효율적인 메모리 관리 방식을 사용하여 최적화합니다.
+
+**SmartArt 도형을 식별할 때 흔히 발생하는 문제는 무엇입니까?**  
+일반적인 문제로는 잘못된 파일 경로나 존재하지 않는 모양 인덱스에 액세스하는 것이 있습니다.
+
+**Aspose.Cells for .NET에 대한 추가 리소스는 어디에서 찾을 수 있나요?**  
+방문하세요 [Aspose 문서](https://reference.aspose.com/cells/net/) 그리고 그들의 [지원 포럼](https://forum.aspose.com/c/cells/9).
 
 ## 자원
 - **선적 서류 비치:** [Aspose.Cells 문서](https://reference.aspose.com/cells/net/)

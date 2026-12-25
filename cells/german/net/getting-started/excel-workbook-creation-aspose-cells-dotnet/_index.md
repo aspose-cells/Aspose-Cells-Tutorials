@@ -159,16 +159,20 @@ Bereit für den nächsten Schritt? [Versuchen Sie, Aspose.Cells zu implementiere
 
 ## FAQ-Bereich
 
-1. **Kann ich Aspose.Cells für .NET mit älteren Excel-Versionen verwenden?**
-   - Ja, es unterstützt eine Vielzahl von Excel-Formaten, einschließlich älterer Formate.
-2. **Wie gehe ich mit Fehlern bei der Arbeitsmappenerstellung um?**
-   - Implementieren Sie Try-Catch-Blöcke, um Ausnahmen ordnungsgemäß zu verwalten.
-3. **Gibt es Unterstützung für bedingte Formatierung?**
-   - Aspose.Cells bietet umfangreiche Funktionen für erweitertes Styling, einschließlich bedingter Formatierung.
-4. **Kann ich vorhandene Excel-Dateien ändern?**
-   - Absolut! Sie können jede von der Bibliothek unterstützte Excel-Datei laden und bearbeiten.
-5. **Wo finde ich weitere Dokumentation zu Aspose.Cells?**
-   - Besuchen [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/) für eine ausführliche Anleitung.
+**Kann ich Aspose.Cells für .NET mit älteren Excel-Versionen verwenden?**  
+Ja, es unterstützt eine Vielzahl von Excel-Formaten, einschließlich älterer Formate.
+
+**Wie gehe ich mit Fehlern bei der Arbeitsmappenerstellung um?**  
+Implementieren Sie Try-Catch-Blöcke, um Ausnahmen ordnungsgemäß zu verwalten.
+
+**Gibt es Unterstützung für bedingte Formatierung?**  
+Aspose.Cells bietet umfangreiche Funktionen für erweitertes Styling, einschließlich bedingter Formatierung.
+
+**Kann ich vorhandene Excel-Dateien ändern?**  
+Absolut! Sie können jede von der Bibliothek unterstützte Excel-Datei laden und bearbeiten.
+
+**Wo finde ich weitere Dokumentation zu Aspose.Cells?**  
+Besuchen [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/) für eine ausführliche Anleitung.
 
 ## Ressourcen
 - **Dokumentation**: https://reference.aspose.com/cells/net/

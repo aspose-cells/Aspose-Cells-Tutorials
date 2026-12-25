@@ -196,13 +196,18 @@ public class SaveWorkbookToFile {
 深入探索 Aspose.Cells 的廣泛 [文件](https://reference.aspose.com/cells/java/) 或嘗試將其與其他 Java 系統整合以增強功能。
 
 ## 常見問題部分
-1. **什麼是 Aspose.Cells for Java？**
-   - 它是一個強大的庫，用於在 Java 應用程式中管理 Excel 文件，促進資料操作和自動化任務。
-2. **如何使用 Aspose.Cells 設定列印標題？**
-   - 使用 `PageSetup.setPrintTitleColumns()` 和 `setPrintTitleRows()` 將列和行定義為列印標題的方法。
-3. **Aspose.Cells 能有效處理大型 Excel 檔案嗎？**
-   - 是的，透過適當的資源管理並遵循記憶體使用的最佳實踐。
-4. **Java 中 Aspose.Cells 的一些常見用例有哪些？**
-   - 財務報告、數據匯出和動態模板生成是流行的應用程式。
-5. **如何解決 Aspose.Cells 的問題？**
-   - 諮詢 [官方文檔](https://reference.aspose.com/cells/java/) 或尋求社群論壇的支援。
+
+**什麼是 Aspose.Cells for Java？**  
+它是一個強大的庫，用於在 Java 應用程式中管理 Excel 文件，促進資料操作和自動化任務。
+
+**如何使用 Aspose.Cells 設定列印標題？**  
+使用 `PageSetup.setPrintTitleColumns()` 和 `setPrintTitleRows()` 將列和行定義為列印標題的方法。
+
+**Aspose.Cells 能有效處理大型 Excel 檔案嗎？**  
+是的，透過適當的資源管理並遵循記憶體使用的最佳實踐。
+
+**Java 中 Aspose.Cells 的一些常見用例有哪些？**  
+財務報告、數據匯出和動態模板生成是流行的應用程式。
+
+**如何解決 Aspose.Cells 的問題？**  
+諮詢 [官方文檔](https://reference.aspose.com/cells/java/) 或尋求社群論壇的支援。

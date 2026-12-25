@@ -146,16 +146,20 @@ book.Save(dataDir + "output.xls");
 
 ## FAQ 섹션
 
-1. **.NET용 Aspose.Cells를 어떻게 설치하나요?**
-   - .NET CLI 명령을 사용하세요 `dotnet add package Aspose.Cells` 또는 패키지 관리자 콘솔을 사용하여 `Install-Package Aspose.Cells`.
-2. **여러 워크시트의 창을 한 번에 제거할 수 있나요?**
-   - 예, 다음을 사용하여 각 워크시트를 반복합니다. `Workbook.Worksheets` 그리고 적용하다 `RemoveSplit()` 각자에게.
-3. **Excel 파일이 암호로 보호되어 있는 경우는 어떻게 되나요?**
-   - 통합 문서를 로드할 때 비밀번호를 제공해야 합니다. `new Workbook("path", new LoadOptions { Password = "yourpassword" });`.
-4. **Aspose.Cells를 사용하여 대용량 데이터 세트를 효율적으로 처리하려면 어떻게 해야 하나요?**
-   - 메모리 사용량 관리, 데이터 일괄 처리, 파일 작업 최소화를 통해 코드를 최적화하세요.
-5. **여러 파일에서 창 제거를 자동화하는 방법이 있나요?**
-   - 예, Excel 파일 디렉토리를 반복하는 루프를 C# 애플리케이션에 구현합니다. `RemoveSplit()` 각각의 방법.
+**.NET용 Aspose.Cells를 어떻게 설치하나요?**  
+.NET CLI 명령을 사용하세요 `dotnet add package Aspose.Cells` 또는 패키지 관리자 콘솔을 사용하여 `Install-Package Aspose.Cells`.
+
+**여러 워크시트의 창을 한 번에 제거할 수 있나요?**  
+예, 다음을 사용하여 각 워크시트를 반복합니다. `Workbook.Worksheets` 그리고 적용하다 `RemoveSplit()` 각자에게.
+
+**Excel 파일이 암호로 보호되어 있는 경우는 어떻게 되나요?**  
+통합 문서를 로드할 때 비밀번호를 제공해야 합니다. `new Workbook("path", new LoadOptions { Password = "yourpassword" });`.
+
+**Aspose.Cells를 사용하여 대용량 데이터 세트를 효율적으로 처리하려면 어떻게 해야 하나요?**  
+메모리 사용량 관리, 데이터 일괄 처리, 파일 작업 최소화를 통해 코드를 최적화하세요.
+
+**여러 파일에서 창 제거를 자동화하는 방법이 있나요?**  
+예, Excel 파일 디렉토리를 반복하는 루프를 C# 애플리케이션에 구현합니다. `RemoveSplit()` 각각의 방법.
 
 ## 자원
 - [Aspose.Cells 문서](https://reference.aspose.com/cells/net/)

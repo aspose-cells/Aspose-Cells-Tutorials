@@ -179,23 +179,6 @@ workbook.save(outDir + "/DisplayBullets_out.xlsx");
 - **HTML Não Renderiza** – Certifique‑se de que o HTML está bem‑formado e usa propriedades CSS suportadas; Aspose.Cells não suporta todas as regras CSS.  
 - **Marcadores Não Aparecem** – A fonte Wingdings deve estar disponível na máquina onde o arquivo Excel for aberto.
 
-## Seção de FAQ
-
-1. **Como lidar com grandes conjuntos de dados com Aspose.Cells para Java?**  
-   - Use processamento em lote e técnicas de otimização de memória para gerenciar workbooks grandes de forma eficaz.
-
-2. **Posso personalizar estilos de fonte em células HTML além do mostrado aqui?**  
-   - Sim, `setHtmlString` suporta uma ampla gama de opções de estilização CSS para formatação de texto rico.
-
-3. **E se meu workbook falhar ao salvar por questões de permissão?**  
-   - Garanta que sua aplicação tenha permissões de gravação para o diretório de saída especificado.
-
-4. **Como converter arquivos Excel entre diferentes formatos usando Aspose.Cells?**  
-   - Use o método `save` com a extensão de arquivo desejada (por exemplo, `.csv`, `.pdf`) ou opções de salvamento específicas de formato.
-
-5. **Existe suporte para linguagens de script além de Java com Aspose.Cells?**  
-   - Sim, Aspose.Cells está disponível para .NET, Python e outras plataformas.
-
 ## Perguntas Frequentes
 
 **Q: Como faço **embed html in excel** em células sem usar Wingdings para marcadores?**  
@@ -209,6 +192,21 @@ A: Sim — use o método `Cell.setValue` com marcadores Unicode ou aplique um fo
 
 **Q: Essa abordagem funciona com **generate excel file java** em plataformas de nuvem?**  
 A: Absolutamente. A biblioteca é pura Java e funciona em qualquer ambiente onde o JRE esteja disponível, incluindo AWS Lambda, Azure Functions e Google Cloud Run.
+
+**Q: Como lidar com grandes conjuntos de dados com Aspose.Cells para Java?**  
+Use processamento em lote e técnicas de otimização de memória para gerenciar workbooks grandes de forma eficaz.
+
+**Q: Posso personalizar estilos de fonte em células HTML além do mostrado aqui?**  
+Sim, `setHtmlString` suporta uma ampla gama de opções de estilização CSS para formatação de texto rico.
+
+**Q: E se meu workbook falhar ao salvar por questões de permissão?**  
+Garanta que sua aplicação tenha permissões de gravação para o diretório de saída especificado.
+
+**Q: Como converter arquivos Excel entre diferentes formatos usando Aspose.Cells?**  
+Use o método `save` com a extensão de arquivo desejada (por exemplo, `.csv`, `.pdf`) ou opções de salvamento específicas de formato.
+
+**Q: Existe suporte para linguagens de script além de Java com Aspose.Cells?**  
+Sim, Aspose.Cells está disponível para .NET, Python e outras plataformas.
 
 ## Recursos
 

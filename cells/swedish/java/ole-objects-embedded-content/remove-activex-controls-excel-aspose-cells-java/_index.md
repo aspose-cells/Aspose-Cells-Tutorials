@@ -159,20 +159,20 @@ Varför vänta? Börja implementera dessa tekniker i dina projekt idag!
 
 ## Vanliga frågor (H2)
 
-1. **Vad är en ActiveX-kontroll i Excel?**
-   - En ActiveX-kontroll är en komponent som utökar funktionaliteten i Excel genom att tillhandahålla interaktiva element som knappar och formulär.
-   
-2. **Kan jag ta bort andra typer av former förutom ActiveX-kontroller?**
-   - Ja, Aspose.Cells låter dig komma åt och manipulera olika formtyper i en Excel-arbetsbok.
+**Vad är en ActiveX-kontroll i Excel?**  
+En ActiveX-kontroll är en komponent som utökar funktionaliteten i Excel genom att tillhandahålla interaktiva element som knappar och formulär.
 
-3. **Är det möjligt att automatisera den här processen för flera filer?**
-   - Absolut! Du kan skriva ett skript för att iterera över flera arbetsböcker och tillämpa samma logik programmatiskt.
+**Kan jag ta bort andra typer av former förutom ActiveX-kontroller?**  
+Ja, Aspose.Cells låter dig komma åt och manipulera olika formtyper i en Excel-arbetsbok.
 
-4. **Vilka är några vanliga problem när man använder Aspose.Cells?**
-   - Vanliga problem inkluderar saknade beroenden eller felaktiga filsökvägar, vilket du kan lösa genom att verifiera dina projektinställningar och konfigurationer.
+**Är det möjligt att automatisera den här processen för flera filer?**  
+Absolut! Du kan skriva ett skript för att iterera över flera arbetsböcker och tillämpa samma logik programmatiskt.
 
-5. **Hur hanterar jag stora Excel-filer med Aspose.Cells?**
-   - För att hantera stora filer effektivt, överväg att optimera minnesanvändningen genom att utnyttja strömningsmetoder som tillhandahålls av Aspose.Cells.
+**Vilka är några vanliga problem när man använder Aspose.Cells?**  
+Vanliga problem inkluderar saknade beroenden eller felaktiga filsökvägar, vilket du kan lösa genom att verifiera dina projektinställningar och konfigurationer.
+
+**Hur hanterar jag stora Excel-filer med Aspose.Cells?**  
+För att hantera stora filer effektivt, överväg att optimera minnesanvändningen genom att utnyttja strömningsmetoder som tillhandahålls av Aspose.Cells.
 
 ## Resurser
 

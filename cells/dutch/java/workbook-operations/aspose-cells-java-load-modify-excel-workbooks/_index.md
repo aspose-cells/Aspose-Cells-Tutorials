@@ -171,20 +171,20 @@ Voor verdere verkenning kunt u zich verdiepen in geavanceerde functies zoals for
 
 ## FAQ-sectie
 
-1. **Wat is de minimale Java-versie die vereist is voor Aspose.Cells?**
-   - Aspose.Cells ondersteunt Java 8 en latere versies.
+**Wat is de minimale Java-versie die vereist is voor Aspose.Cells?**  
+Aspose.Cells ondersteunt Java 8 en latere versies.
 
-2. **Kan ik Aspose.Cells gebruiken om Excel-bestanden helemaal opnieuw te maken?**
-   - Ja, u kunt een nieuwe aanvraag indienen `Workbook` object zonder een bestaand bestand te laden.
+**Kan ik Aspose.Cells gebruiken om Excel-bestanden helemaal opnieuw te maken?**  
+Ja, u kunt een nieuwe aanvraag indienen `Workbook` object zonder een bestaand bestand te laden.
 
-3. **Hoe kan ik grote Excel-bestanden efficiënt verwerken met Aspose.Cells?**
-   - Verwerk gegevens in kleinere segmenten en optimaliseer geheugeninstellingen voor betere prestaties.
+**Hoe kan ik grote Excel-bestanden efficiënt verwerken met Aspose.Cells?**  
+Verwerk gegevens in kleinere segmenten en optimaliseer geheugeninstellingen voor betere prestaties.
 
-4. **Is er ondersteuning voor verschillende Excel-formaten zoals .xlsx of .xlsm?**
-   - Ja, Aspose.Cells ondersteunt verschillende Excel-formaten, waaronder `.xls`, `.xlsx`, En `.xlsm`.
+**Is er ondersteuning voor verschillende Excel-formaten zoals .xlsx of .xlsm?**  
+Ja, Aspose.Cells ondersteunt verschillende Excel-formaten, waaronder `.xls`, `.xlsx`, En `.xlsm`.
 
-5. **Kan ik bewerkingen op meerdere werkbladen tegelijk uitvoeren?**
-   - Hoewel directe multi-sheet-bewerkingen niet beschikbaar zijn, kan iteratie door de `WorksheetCollection` maakt batchverwerking mogelijk.
+**Kan ik bewerkingen op meerdere werkbladen tegelijk uitvoeren?**  
+Hoewel directe multi-sheet-bewerkingen niet beschikbaar zijn, kan iteratie door de `WorksheetCollection` maakt batchverwerking mogelijk.
 
 ## Bronnen
 

@@ -137,20 +137,20 @@ Testa att implementera den här extraktionsfunktionen idag och ta dina datahante
 
 ## Vanliga frågor (H2)
 
-1. **Kan jag extrahera andra filer än .mol med hjälp av Aspose.Cells?**
-   - Ja, du kan extrahera olika filtyper som är inbäddade som OLE-objekt i Excel-arbetsböcker.
+**Kan jag extrahera andra filer än .mol med hjälp av Aspose.Cells?**  
+Ja, du kan extrahera olika filtyper som är inbäddade som OLE-objekt i Excel-arbetsböcker.
 
-2. **Vad händer om min arbetsbok innehåller flera blad med inbäddade objekt?**
-   - Koden itererar genom varje ark och bearbetar alla inbäddade OLE-objekt.
+**Vad händer om min arbetsbok innehåller flera blad med inbäddade objekt?**  
+Koden itererar genom varje ark och bearbetar alla inbäddade OLE-objekt.
 
-3. **Hur hanterar jag stora filer effektivt?**
-   - Bearbeta data i bitar eller optimera din miljö för bättre minneshantering.
+**Hur hanterar jag stora filer effektivt?**  
+Bearbeta data i bitar eller optimera din miljö för bättre minneshantering.
 
-4. **Är Aspose.Cells gratis att använda?**
-   - En gratis provperiod är tillgänglig, men ett licensköp kan krävas för fortsatt användning efter provperioden.
+**Är Aspose.Cells gratis att använda?**  
+En gratis provperiod är tillgänglig, men ett licensköp kan krävas för fortsatt användning efter provperioden.
 
-5. **Kan den här metoden integreras med andra programmeringsspråk?**
-   - Ja, liknande funktioner kan uppnås med Aspose.Cells i .NET- eller C++-miljöer.
+**Kan den här metoden integreras med andra programmeringsspråk?**  
+Ja, liknande funktioner kan uppnås med Aspose.Cells i .NET- eller C++-miljöer.
 
 ## Resurser
 - **Dokumentation**: [Aspose.Cells Java-dokumentation](https://reference.aspose.com/cells/java/)

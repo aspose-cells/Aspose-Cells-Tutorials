@@ -213,7 +213,8 @@ Az Aspose.Cells képességeinek további felfedezéséhez érdemes áttanulmány
 
 ## GYIK szekció
 
-1. **Melyik a Java minimális verziója, ami az Aspose.Cells használatához szükséges?**
-   - JDK 8 vagy újabb verzió ajánlott.
-2. **Menthetek egy Excel fájlt különböző formátumokban az Aspose.Cells segítségével?**
-   - Igen, az Aspose.Cells több kimeneti formátumot is támogat, beleértve az XLSX-et, PDF-et, CSV-t és egyebeket.
+**Melyik a Java minimális verziója, ami az Aspose.Cells használatához szükséges?**  
+JDK 8 vagy újabb verzió ajánlott.
+
+**Menthetek egy Excel fájlt különböző formátumokban az Aspose.Cells segítségével?**  
+Igen, az Aspose.Cells több kimeneti formátumot is támogat, beleértve az XLSX-et, PDF-et, CSV-t és egyebeket.

@@ -145,16 +145,20 @@ További információkért érdemes lehet mélyebben is elolvasni az Aspose.Cell
 
 ## GYIK szekció
 
-1. **Hogyan állítsam be az Aspose.Cells-t egy nagyszabású projekthez?**
-   - Használjon függőségkezelő eszközöket, mint például a Maven vagy a Gradle, és vegye figyelembe a teljesítményre vonatkozó ajánlott gyakorlatokat.
-2. **Tudok egyszerre több táblát is manipulálni?**
-   - Igen, iteráljon a cellákon keresztül, és szükség szerint hasonló módszerekkel érje el az egyes táblázatokat.
-3. **Mi van, ha hibákba ütközöm a cellák elérésekor?**
-   - Ellenőrizze a cellaindexeket, és győződjön meg arról, hogy a munkafüzet tartalmazza a várt struktúrát.
-4. **Lehetséges az Aspose.Cells integrálása webes alkalmazásokkal?**
-   - Abszolút! Az Aspose.Cells integrálható Java-alapú webes keretrendszerekbe az Excel-fájlok szerveroldali feldolgozásához.
-5. **Hogyan optimalizálhatom a memóriahasználatot nagy Excel-fájlok kezelésekor?**
-   - Szüntesd meg a felesleges objektumokat, és használd az Aspose.Cells által biztosított optimalizált adatstruktúrákat.
+**Hogyan állítsam be az Aspose.Cells-t egy nagyszabású projekthez?**  
+Használjon függőségkezelő eszközöket, mint például a Maven vagy a Gradle, és vegye figyelembe a teljesítményre vonatkozó ajánlott gyakorlatokat.
+
+**Tudok egyszerre több táblát is manipulálni?**  
+Igen, iteráljon a cellákon keresztül, és szükség szerint hasonló módszerekkel érje el az egyes táblázatokat.
+
+**Mi van, ha hibákba ütközöm a cellák elérésekor?**  
+Ellenőrizze a cellaindexeket, és győződjön meg arról, hogy a munkafüzet tartalmazza a várt struktúrát.
+
+**Lehetséges az Aspose.Cells integrálása webes alkalmazásokkal?**  
+Abszolút! Az Aspose.Cells integrálható Java-alapú webes keretrendszerekbe az Excel-fájlok szerveroldali feldolgozásához.
+
+**Hogyan optimalizálhatom a memóriahasználatot nagy Excel-fájlok kezelésekor?**  
+Szüntesd meg a felesleges objektumokat, és használd az Aspose.Cells által biztosított optimalizált adatstruktúrákat.
 
 ## Erőforrás
 

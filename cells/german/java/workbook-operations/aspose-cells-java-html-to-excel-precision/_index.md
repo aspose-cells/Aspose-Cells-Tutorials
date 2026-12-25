@@ -137,16 +137,21 @@ In dieser Anleitung haben Sie gelernt, wie Sie HTML-Dateien mit Aspose.Cells fü
 **Nächste Schritte**: Experimentieren Sie mit verschiedenen Konfigurationen von `HtmlLoadOptions` um den HTML-Parsing-Prozess an Ihre spezifischen Bedürfnisse anzupassen. Tauchen Sie tiefer in die Aspose-Dokumentation ein, um erweiterte Funktionen zu erfahren.
 
 ## FAQ-Bereich
-1. **Wie verarbeite ich große HTML-Dateien mit Aspose.Cells?**
-   - Teilen Sie große HTML-Dokumente auf oder erhöhen Sie die Java-Heap-Größe für eine bessere Leistung.
-2. **Kann ich mit Aspose.Cells nicht standardmäßige HTML-Tags analysieren?**
-   - Passen Sie HtmlLoadOptions an, um bestimmten Analyseanforderungen gerecht zu werden.
-3. **Ist es möglich, mehrere HTML-Dateien gleichzeitig zu konvertieren?**
-   - Implementieren Sie die Stapelverarbeitung, indem Sie eine Liste von Dateien durchlaufen und dieselben Lade- und Speichervorgänge anwenden.
-4. **Wie verwalte ich Lizenzen für Aspose.Cells in meiner Anwendung?**
-   - Befolgen Sie die Lizenzdokumentation von Aspose, um Ihre Lizenz programmgesteuert in Ihr Java-Projekt einzubetten oder anzuwenden.
-5. **Welche häufigen Probleme treten beim Laden von HTML mit Aspose.Cells auf?**
-   - Nicht übereinstimmende Tags und nicht unterstützte Attribute können zu Analysefehlern führen. Stellen Sie vor der Konvertierung sicher, dass Ihr HTML wohlgeformt ist.
+
+**Wie verarbeite ich große HTML-Dateien mit Aspose.Cells?**  
+Teilen Sie große HTML-Dokumente auf oder erhöhen Sie die Java-Heap-Größe für eine bessere Leistung.
+
+**Kann ich mit Aspose.Cells nicht standardmäßige HTML-Tags analysieren?**  
+Passen Sie HtmlLoadOptions an, um bestimmten Analyseanforderungen gerecht zu werden.
+
+**Ist es möglich, mehrere HTML-Dateien gleichzeitig zu konvertieren?**  
+Implementieren Sie die Stapelverarbeitung, indem Sie eine Liste von Dateien durchlaufen und dieselben Lade- und Speichervorgänge anwenden.
+
+**Wie verwalte ich Lizenzen für Aspose.Cells in meiner Anwendung?**  
+Befolgen Sie die Lizenzdokumentation von Aspose, um Ihre Lizenz programmgesteuert in Ihr Java-Projekt einzubetten oder anzuwenden.
+
+**Welche häufigen Probleme treten beim Laden von HTML mit Aspose.Cells auf?**  
+Nicht übereinstimmende Tags und nicht unterstützte Attribute können zu Analysefehlern führen. Stellen Sie vor der Konvertierung sicher, dass Ihr HTML wohlgeformt ist.
 
 ## Ressourcen
 - [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/java/)

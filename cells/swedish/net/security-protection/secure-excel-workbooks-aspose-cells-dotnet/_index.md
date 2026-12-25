@@ -126,16 +126,22 @@ För att ytterligare förbättra din expertis:
 - Experimentera med andra programmeringsspråk som stöds av Aspose.Cells.
 - Gå med i gemenskapen på [Aspose-forum](https://forum.aspose.com/c/cells/9) att dela insikter och få stöd.
 ## FAQ-sektion
-1. **Hur hanterar jag fel i arbetsboksskyddet?**
-   - Se till att lösenordet är korrekt och matchar det som användes under skyddet.
-2. **Kan Aspose.Cells skydda icke-delade arbetsböcker?**
-   - Ja, använd `Protect` metod för enskilda ark eller hela arbetsböcker.
-3. **Vilka är några vanliga prestandaproblem med stora Excel-filer?**
-   - Stora filer kan göra bearbetningen långsammare; överväg att dela upp data i flera ark eller filer.
-4. **Hur ställer jag in anpassade egenskaper i en arbetsbok?**
-   - Använd `Workbook.Properties` samling för att lägga till eller ändra metadata.
-5. **Är Aspose.Cells kompatibelt med alla versioner av .NET?**
-   - Ja, den stöder olika .NET-ramverk; kontrollera kompatibiliteten på [Aspose webbplats](https://reference.aspose.com/cells/net/).
+
+**Hur hanterar jag fel i arbetsboksskyddet?**  
+Se till att lösenordet är korrekt och matchar det som användes under skyddet.
+
+**Kan Aspose.Cells skydda icke-delade arbetsböcker?**  
+Ja, använd `Protect` metod för enskilda ark eller hela arbetsböcker.
+
+**Vilka är några vanliga prestandaproblem med stora Excel-filer?**  
+Stora filer kan göra bearbetningen långsammare; överväg att dela upp data i flera ark eller filer.
+
+**Hur ställer jag in anpassade egenskaper i en arbetsbok?**  
+Använd `Workbook.Properties` samling för att lägga till eller ändra metadata.
+
+**Är Aspose.Cells kompatibelt med alla versioner av .NET?**  
+Ja, den stöder olika .NET-ramverk; kontrollera kompatibiliteten på [Aspose webbplats](https://reference.aspose.com/cells/net/).
+
 ## Resurser
 - **Dokumentation:** Utforska detaljerade guider och API-referenser på [Aspose-dokumentation](https://reference.aspose.com/cells/net/).
 - **Ladda ner:** Få tillgång till de senaste versionerna av Aspose.Cells för .NET [här](https://releases.aspose.com/cells/net/).

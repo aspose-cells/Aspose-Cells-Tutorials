@@ -177,16 +177,20 @@ Sebagai langkah selanjutnya, pertimbangkan untuk menjelajahi fitur-fitur canggih
 
 ## GYIK szekció
 
-1. **Hogyan kezelhetek nagy Excel fájlokat az Aspose.Cells segítségével?**
-   - Pertimbangkan untuk menggunakan API streaming dan pemrosesan secara batch untuk kinerja yang lebih baik.
-2. **Bisakah saya mengubah lembar kerja tertentu saja?**
-   - Ya, akses lembar kerja individual berdasarkan indeks atau nama dalam buku kerja. `Worksheets` gyűjtemény.
-3. **Bagaimana jika saya mengalami masalah perizinan selama pengembangan?**
-   - Pastikan lisensi sementara Anda telah disiapkan dengan benar dan berlaku selama fase pengujian proyek Anda.
-4. **Bisakah Aspose.Cells menangani rumus Excel yang rumit?**
-   - Tentu saja, ia mendukung berbagai jenis rumus, termasuk fungsi khusus.
-5. **Bagaimana cara memecahkan masalah kesalahan dengan modifikasi pengaturan halaman?**
-   - Ellenőrizze, hogy a `PageSetup` objek tidak bernilai null sebelum mencoba mengubah propertinya.
+**Hogyan kezelhetek nagy Excel fájlokat az Aspose.Cells segítségével?**  
+Pertimbangkan untuk menggunakan API streaming dan pemrosesan secara batch untuk kinerja yang lebih baik.
+
+**Bisakah saya mengubah lembar kerja tertentu saja?**  
+Ya, akses lembar kerja individual berdasarkan indeks atau nama dalam buku kerja. `Worksheets` gyűjtemény.
+
+**Bagaimana jika saya mengalami masalah perizinan selama pengembangan?**  
+Pastikan lisensi sementara Anda telah disiapkan dengan benar dan berlaku selama fase pengujian proyek Anda.
+
+**Bisakah Aspose.Cells menangani rumus Excel yang rumit?**  
+Tentu saja, ia mendukung berbagai jenis rumus, termasuk fungsi khusus.
+
+**Bagaimana cara memecahkan masalah kesalahan dengan modifikasi pengaturan halaman?**  
+Ellenőrizze, hogy a `PageSetup` objek tidak bernilai null sebelum mencoba mengubah propertinya.
 
 ## Erőforrás
 

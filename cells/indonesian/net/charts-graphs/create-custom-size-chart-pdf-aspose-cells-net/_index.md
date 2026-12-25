@@ -113,16 +113,21 @@ Dengan mengikuti tutorial ini, Anda telah mempelajari cara menyiapkan Aspose.Cel
 Siap untuk menyelami lebih dalam? Cobalah menerapkan teknik ini dalam proyek Anda hari ini!
 
 ## GYIK szekció
-1. **Mi az Aspose.Cells fő felhasználási módja .NET-ben?**
-   - Digunakan untuk mengelola lembar kerja Excel, termasuk membaca, memodifikasi, dan mengonversinya ke berbagai format seperti PDF.
-2. **Bisakah saya mengekspor bagan ke format file lain menggunakan Aspose.Cells?**
-   - Ya, Aspose.Cells mendukung beberapa opsi ekspor, termasuk gambar dan berbagai jenis dokumen.
-3. **Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells segítségével?**
-   - Optimalkan dengan mengelola memori secara efektif, memecah tugas menjadi operasi yang lebih kecil, dan memanfaatkan metode penanganan data efisien yang disediakan oleh perpustakaan.
-4. **Apakah ada batasan jumlah grafik yang dapat saya ekspor sekaligus?**
-   - Meskipun Aspose.Cells tangguh, selalu pantau penggunaan sumber daya saat bekerja dengan kumpulan data yang luas atau beberapa ekspor secara bersamaan.
-5. **Di mana saya dapat menemukan sumber daya tambahan untuk manipulasi grafik tingkat lanjut?**
-   - Felfedezés [Az Aspose dokumentációja](https://reference.aspose.com/cells/net/) dan forum komunitas untuk panduan dan dukungan mendalam.
+
+**Mi az Aspose.Cells fő felhasználási módja .NET-ben?**  
+Digunakan untuk mengelola lembar kerja Excel, termasuk membaca, memodifikasi, dan mengonversinya ke berbagai format seperti PDF.
+
+**Bisakah saya mengekspor bagan ke format file lain menggunakan Aspose.Cells?**  
+Ya, Aspose.Cells mendukung beberapa opsi ekspor, termasuk gambar dan berbagai jenis dokumen.
+
+**Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells segítségével?**  
+Optimalkan dengan mengelola memori secara efektif, memecah tugas menjadi operasi yang lebih kecil, dan memanfaatkan metode penanganan data efisien yang disediakan oleh perpustakaan.
+
+**Apakah ada batasan jumlah grafik yang dapat saya ekspor sekaligus?**  
+Meskipun Aspose.Cells tangguh, selalu pantau penggunaan sumber daya saat bekerja dengan kumpulan data yang luas atau beberapa ekspor secara bersamaan.
+
+**Di mana saya dapat menemukan sumber daya tambahan untuk manipulasi grafik tingkat lanjut?**  
+Felfedezés [Az Aspose dokumentációja](https://reference.aspose.com/cells/net/) dan forum komunitas untuk panduan dan dukungan mendalam.
 
 ## Erőforrás
 - **Dokumentáció:** Panduan lengkap di [Aspose Cells dokumentáció](https://reference.aspose.com/cells/net/)

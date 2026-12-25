@@ -146,20 +146,20 @@ Vi uppmuntrar dig att testa den här lösningen i dina projekt och dela med dig 
 
 ## FAQ-sektion
 
-1. **Hur får jag en tillfällig licens för Aspose.Cells?**
-   - Besök [Sida för tillfällig licens](https://purchase.aspose.com/temporary-license/) att begära det.
-   
-2. **Kan jag exportera kalkylblad från en Excel-fil som är lagrad på en nätverksenhet?**
-   - Ja, ange rätt sökväg i din kod när du öppnar filer.
+**Hur får jag en tillfällig licens för Aspose.Cells?**  
+Besök [Sida för tillfällig licens](https://purchase.aspose.com/temporary-license/) att begära det.
 
-3. **Vad händer om min exporterade HTML-kod inte behåller formateringen?**
-   - Kontrollera att du har tillämpat alla nödvändiga stilar och format innan du exporterar.
+**Kan jag exportera kalkylblad från en Excel-fil som är lagrad på en nätverksenhet?**  
+Ja, ange rätt sökväg i din kod när du öppnar filer.
 
-4. **Finns det stöd för Java 8 eller senare versioner?**
-   - Aspose.Cells stöder Java 8 och senare, vilket säkerställer kompatibilitet med moderna miljöer.
+**Vad händer om min exporterade HTML-kod inte behåller formateringen?**  
+Kontrollera att du har tillämpat alla nödvändiga stilar och format innan du exporterar.
 
-5. **Hur kan jag hantera stora filer effektivt?**
-   - Använd streaming-API:er från Aspose för att hantera minnesanvändningen effektivt.
+**Finns det stöd för Java 8 eller senare versioner?**  
+Aspose.Cells stöder Java 8 och senare, vilket säkerställer kompatibilitet med moderna miljöer.
+
+**Hur kan jag hantera stora filer effektivt?**  
+Använd streaming-API:er från Aspose för att hantera minnesanvändningen effektivt.
 
 ## Resurser
 

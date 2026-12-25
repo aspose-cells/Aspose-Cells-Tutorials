@@ -144,20 +144,20 @@ Poznaj inne funkcje Aspose.Cells, aby jeszcze bardziej udoskonalić swoje aplika
 
 ## Sekcja FAQ
 
-1. **Czym jest Aspose.Cells?** 
-   Potężna biblioteka umożliwiająca programową pracę z plikami Excel w środowisku .NET.
+**Czym jest Aspose.Cells?**  
+Potężna biblioteka umożliwiająca programową pracę z plikami Excel w środowisku .NET.
 
-2. **Jak wydajnie obsługiwać duże pliki Excela?** 
-   Zoptymalizuj wykorzystanie pamięci i rozważ podzielenie dużych skoroszytów, jeśli to konieczne.
+**Jak wydajnie obsługiwać duże pliki Excela?**  
+Zoptymalizuj wykorzystanie pamięci i rozważ podzielenie dużych skoroszytów, jeśli to konieczne.
 
-3. **Czy mogę używać Aspose.Cells do innych formatów niż HTML?** 
-   Tak, obsługuje wiele opcji eksportu, w tym PDF, CSV i inne.
+**Czy mogę używać Aspose.Cells do innych formatów niż HTML?**  
+Tak, obsługuje wiele opcji eksportu, w tym PDF, CSV i inne.
 
-4. **Co zrobić, jeśli w wyeksportowanym pliku HTML nadal znajdują się komentarze?** 
-   Zapewnić `DisableDownlevelRevealedComments` jest ustawiona na true w Twojej konfiguracji.
+**Co zrobić, jeśli w wyeksportowanym pliku HTML nadal znajdują się komentarze?**  
+Zapewnić `DisableDownlevelRevealedComments` jest ustawiona na true w Twojej konfiguracji.
 
-5. **Gdzie mogę znaleźć więcej materiałów na temat Aspose.Cells?** 
-   Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/cells/net/) aby uzyskać szczegółowe wskazówki i przykłady.
+**Gdzie mogę znaleźć więcej materiałów na temat Aspose.Cells?**  
+Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/cells/net/) aby uzyskać szczegółowe wskazówki i przykłady.
 
 ## Zasoby
 

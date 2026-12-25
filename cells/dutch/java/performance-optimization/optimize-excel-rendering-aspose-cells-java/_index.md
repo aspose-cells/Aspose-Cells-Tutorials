@@ -191,20 +191,20 @@ Klaar om je vaardigheden verder te ontwikkelen? Probeer deze technieken eens in 
 
 ## FAQ-sectie
 
-1. **Kan ik meerdere vellen in één afbeelding weergeven?**
-   - Ja, u kunt de `SheetRender` object om indien nodig meerdere bladen te combineren.
+**Kan ik meerdere vellen in één afbeelding weergeven?**  
+Ja, u kunt de `SheetRender` object om indien nodig meerdere bladen te combineren.
 
-2. **Hoe ga ik om met grote Excel-bestanden?**
-   - Maak gebruik van efficiënte geheugenbeheermethoden en overweeg om grote bestanden op te delen in kleinere secties voor verwerking.
+**Hoe ga ik om met grote Excel-bestanden?**  
+Maak gebruik van efficiënte geheugenbeheermethoden en overweeg om grote bestanden op te delen in kleinere secties voor verwerking.
 
-3. **Is Aspose.Cells gratis te gebruiken?**
-   - Er is een proefversie beschikbaar, maar voor volledige functionaliteit zonder beperkingen is een licentie vereist.
+**Is Aspose.Cells gratis te gebruiken?**  
+Er is een proefversie beschikbaar, maar voor volledige functionaliteit zonder beperkingen is een licentie vereist.
 
-4. **Welke afbeeldingsformaten worden ondersteund?**
-   - Aspose.Cells ondersteunt verschillende formaten, zoals PNG, JPEG en BMP.
+**Welke afbeeldingsformaten worden ondersteund?**  
+Aspose.Cells ondersteunt verschillende formaten, zoals PNG, JPEG en BMP.
 
-5. **Hoe los ik renderingfouten op?**
-   - Controleer uw configuratieopties en zorg ervoor dat het Excel-bestandspad correct is. Raadpleeg de Aspose-ondersteuningsforums als de problemen aanhouden.
+**Hoe los ik renderingfouten op?**  
+Controleer uw configuratieopties en zorg ervoor dat het Excel-bestandspad correct is. Raadpleeg de Aspose-ondersteuningsforums als de problemen aanhouden.
 
 ## Bronnen
 - Documentatie: [Aspose.Cells Java-referentie](https://reference.aspose.com/cells/java/)

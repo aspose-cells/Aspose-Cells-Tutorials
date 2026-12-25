@@ -123,16 +123,20 @@ Personalizar separadores decimais e de grupo usando o Aspose.Cells para .NET é 
 
 ## Seção de perguntas frequentes
 
-1. **Posso alterar os separadores depois de criar uma pasta de trabalho?**
-   - Sim, as configurações podem ser modificadas a qualquer momento antes de salvar o arquivo.
-2. **Quais formatos são suportados para separadores decimais e de grupo?**
-   - A maioria dos caracteres comuns, como pontos, vírgulas e espaços, são suportados, dependendo dos requisitos regionais.
-3. **Como lidar com arquivos grandes do Excel de forma eficiente?**
-   - Utilize os recursos de otimização de memória do Aspose.Cells e processe dados em blocos, se necessário.
-4. **Existem limitações para usar uma licença temporária para desenvolvimento?**
-   - As licenças temporárias permitem acesso a todos os recursos, mas expiram após 30 dias; a renovação ou compra é necessária para uso contínuo.
-5. **Posso integrar esta solução com outros aplicativos .NET?**
-   - Com certeza, o Aspose.Cells se integra perfeitamente a qualquer aplicativo baseado em .NET.
+**Posso alterar os separadores depois de criar uma pasta de trabalho?**  
+Sim, as configurações podem ser modificadas a qualquer momento antes de salvar o arquivo.
+
+**Quais formatos são suportados para separadores decimais e de grupo?**  
+A maioria dos caracteres comuns, como pontos, vírgulas e espaços, são suportados, dependendo dos requisitos regionais.
+
+**Como lidar com arquivos grandes do Excel de forma eficiente?**  
+Utilize os recursos de otimização de memória do Aspose.Cells e processe dados em blocos, se necessário.
+
+**Existem limitações para usar uma licença temporária para desenvolvimento?**  
+As licenças temporárias permitem acesso a todos os recursos, mas expiram após 30 dias; a renovação ou compra é necessária para uso contínuo.
+
+**Posso integrar esta solução com outros aplicativos .NET?**  
+Com certeza, o Aspose.Cells se integra perfeitamente a qualquer aplicativo baseado em .NET.
 
 ## Recursos
 - [Documentação do Aspose.Cells](https://reference.aspose.com/cells/net/)

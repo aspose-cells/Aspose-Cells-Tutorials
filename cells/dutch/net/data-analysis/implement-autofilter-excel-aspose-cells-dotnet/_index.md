@@ -163,16 +163,20 @@ Overweeg om geavanceerdere filteropties te verkennen of Aspose.Cells te integrer
 
 ## FAQ-sectie
 
-1. **Hoe installeer ik Aspose.Cells voor .NET?**
-   - Gebruik NuGet Package Manager of de .NET CLI zoals hierboven gedemonstreerd.
-2. **Kan ik gegevens in meerdere kolommen tegelijk filteren?**
-   - Ja, u kunt filters toepassen op verschillende kolommen door de respectievelijke bereiken en voorwaarden op te geven.
-3. **Wat moet ik doen als mijn bereik groter is dan de beschikbare werkbladrijen?**
-   - Zorg ervoor dat het opgegeven bereik binnen de afmetingen van het huidige werkblad valt om fouten te voorkomen.
-4. **Hoe kan ik een gratis proeflicentie voor Aspose.Cells verkrijgen?**
-   - Bezoek de officiële website en vraag een tijdelijke licentie aan voor evaluatiedoeleinden.
-5. **Is het mogelijk om wijzigingen ongedaan te maken als er iets misgaat?**
-   - Ja, maak een reservekopie van uw werkmappen voordat u filters toepast of andere wijzigingen aanbrengt.
+**Hoe installeer ik Aspose.Cells voor .NET?**  
+Gebruik NuGet Package Manager of de .NET CLI zoals hierboven gedemonstreerd.
+
+**Kan ik gegevens in meerdere kolommen tegelijk filteren?**  
+Ja, u kunt filters toepassen op verschillende kolommen door de respectievelijke bereiken en voorwaarden op te geven.
+
+**Wat moet ik doen als mijn bereik groter is dan de beschikbare werkbladrijen?**  
+Zorg ervoor dat het opgegeven bereik binnen de afmetingen van het huidige werkblad valt om fouten te voorkomen.
+
+**Hoe kan ik een gratis proeflicentie voor Aspose.Cells verkrijgen?**  
+Bezoek de officiële website en vraag een tijdelijke licentie aan voor evaluatiedoeleinden.
+
+**Is het mogelijk om wijzigingen ongedaan te maken als er iets misgaat?**  
+Ja, maak een reservekopie van uw werkmappen voordat u filters toepast of andere wijzigingen aanbrengt.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/cells/net/)

@@ -202,20 +202,20 @@ Készen áll a megoldás megvalósítására? Próbáljon ki egy Excel fájl kon
 
 ## GYIK szekció
 
-1. **Melyek az Aspose.Cells Java-ban való használatának fő előnyei?**
-   - Leegyszerűsíti az összetett Excel-műveleteket, növeli a teljesítményt, és kiterjedt formázási lehetőségeket biztosít.
+**Melyek az Aspose.Cells Java-ban való használatának fő előnyei?**  
+Leegyszerűsíti az összetett Excel-műveleteket, növeli a teljesítményt, és kiterjedt formázási lehetőségeket biztosít.
 
-2. **Használhatom az Aspose.Cells-t felhőalapú alkalmazásokkal?**
-   - Igen! Az Aspose egy felhőalapú API-t kínál, amely lehetővé teszi a felhőalapú megoldásokba való integrációt.
+**Használhatom az Aspose.Cells-t felhőalapú alkalmazásokkal?**  
+Igen! Az Aspose egy felhőalapú API-t kínál, amely lehetővé teszi a felhőalapú megoldásokba való integrációt.
 
-3. **Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**
-   - Adatfeldolgozás darabokban és adatfolyamok kiaknázása a memóriahasználat hatékony kezeléséhez.
+**Hogyan kezelhetek hatékonyan nagy Excel fájlokat?**  
+Adatfeldolgozás darabokban és adatfolyamok kiaknázása a memóriahasználat hatékony kezeléséhez.
 
-4. **Több nyelv is támogatott az Aspose.Cells használatával készült Excel dokumentumokban?**
-   - Természetesen munkalaponként vagy munkafüzet-szintenként eltérő nyelvi beállításokat alkalmazhat.
+**Több nyelv is támogatott az Aspose.Cells használatával készült Excel dokumentumokban?**  
+Természetesen munkalaponként vagy munkafüzet-szintenként eltérő nyelvi beállításokat alkalmazhat.
 
-5. **Mi van, ha hibákba ütközöm az oldalbeállítások megadása során?**
-   - Ellenőrizze a hivatalos [Aspose Fórum](https://forum.aspose.com/c/cells/9) hibaelhárítási tippekért és közösségi támogatásért.
+**Mi van, ha hibákba ütközöm az oldalbeállítások megadása során?**  
+Ellenőrizze a hivatalos [Aspose Fórum](https://forum.aspose.com/c/cells/9) hibaelhárítási tippekért és közösségi támogatásért.
 
 ## Erőforrás
 

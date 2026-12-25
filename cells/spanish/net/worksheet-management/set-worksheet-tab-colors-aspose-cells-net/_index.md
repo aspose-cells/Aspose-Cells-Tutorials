@@ -134,20 +134,20 @@ Ha aprendido a abrir, acceder y modificar libros de Excel con Aspose.Cells para 
 
 ## Sección de preguntas frecuentes
 
-1. **P: ¿Cómo configuro los colores de las pestañas para varias hojas de trabajo?**
-   - A: Recorrer el bucle `Worksheets` Recopila y aplica colores individualmente usando su índice o nombre.
+**¿Cómo configuro los colores de las pestañas para varias hojas de trabajo?**  
+Recorrer el bucle `Worksheets` Recopila y aplica colores individualmente usando su índice o nombre.
 
-2. **P: ¿Puedo usar cualquier color o hay limitaciones?**
-   - A: Puedes utilizar cualquier color disponible en `System.Drawing.Color`, pero asegúrese de que contraste bien para facilitar la lectura.
+**¿Puedo usar cualquier color o hay limitaciones?**  
+Puedes utilizar cualquier color disponible en `System.Drawing.Color`, pero asegúrese de que contraste bien para facilitar la lectura.
 
-3. **P: ¿Qué pasa si mi archivo de Excel está protegido con contraseña?**
-   - A: Utilice los métodos de descifrado de Aspose.Cells para abrir el libro antes de realizar operaciones.
+**¿Qué pasa si mi archivo de Excel está protegido con contraseña?**  
+Utilice los métodos de descifrado de Aspose.Cells para abrir el libro antes de realizar operaciones.
 
-4. **P: ¿Cómo puedo manejar archivos grandes de Excel de manera eficiente?**
-   - A: Cargue únicamente las hojas de trabajo necesarias y deseche los objetos rápidamente para administrar el uso de la memoria de manera eficaz.
+**¿Cómo puedo manejar archivos grandes de Excel de manera eficiente?**  
+Cargue únicamente las hojas de trabajo necesarias y deseche los objetos rápidamente para administrar el uso de la memoria de manera eficaz.
 
-5. **P: ¿Existen alternativas para configurar los colores de las pestañas manualmente?**
-   - R: Si bien Aspose.Cells no automatiza esto, usted puede programar la configuración de color según criterios o metadatos específicos en su libro de trabajo.
+**¿Existen alternativas para configurar los colores de las pestañas manualmente?**  
+Si bien Aspose.Cells no automatiza esto, usted puede programar la configuración de color según criterios o metadatos específicos en su libro de trabajo.
 
 ## Recursos
 - **Documentación:** [Referencia de Aspose.Cells para .NET](https://reference.aspose.com/cells/net/)

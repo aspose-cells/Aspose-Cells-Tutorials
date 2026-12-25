@@ -208,20 +208,20 @@ Criar pastas de trabalho do Excel com gráficos de pizza usando o Aspose.Cells p
 
 ## Seção de perguntas frequentes
 
-1. **Como instalo o Aspose.Cells para .NET?**
-   - Use o .NET CLI ou o Gerenciador de Pacotes, conforme descrito na seção de configuração.
+**Como instalo o Aspose.Cells para .NET?**  
+Use o .NET CLI ou o Gerenciador de Pacotes, conforme descrito na seção de configuração.
 
-2. **Posso usar o Aspose.Cells gratuitamente?**
-   - Um teste gratuito está disponível, mas uma licença é necessária para recursos estendidos e uso comercial.
+**Posso usar o Aspose.Cells gratuitamente?**  
+Um teste gratuito está disponível, mas uma licença é necessária para recursos estendidos e uso comercial.
 
-3. **Que tipos de gráficos posso criar com o Aspose.Cells?**
-   - Além de gráficos de pizza, você pode criar gráficos de barras, linhas, dispersão, áreas e muito mais usando o Aspose.Cells.
+**Que tipos de gráficos posso criar com o Aspose.Cells?**  
+Além de gráficos de pizza, você pode criar gráficos de barras, linhas, dispersão, áreas e muito mais usando o Aspose.Cells.
 
-4. **Como lidar com grandes conjuntos de dados no Excel com Aspose.Cells?**
-   - Use os recursos eficientes de manipulação de dados da biblioteca para gerenciar e processar grandes conjuntos de dados de forma eficaz.
+**Como lidar com grandes conjuntos de dados no Excel com Aspose.Cells?**  
+Use os recursos eficientes de manipulação de dados da biblioteca para gerenciar e processar grandes conjuntos de dados de forma eficaz.
 
-5. **O Aspose.Cells é compatível com todas as versões do .NET?**
-   - Sim, ele é compatível com uma ampla variedade de versões do .NET Frameworks e do .NET Core.
+**O Aspose.Cells é compatível com todas as versões do .NET?**  
+Sim, ele é compatível com uma ampla variedade de versões do .NET Frameworks e do .NET Core.
 
 ## Recomendações de palavras-chave
 - "Aspose.Cells para .NET"

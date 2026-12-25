@@ -119,16 +119,22 @@ Thiết lập kích thước giấy tùy chỉnh với Aspose.Cells đơn giản
 
 Bạn đã sẵn sàng thử chưa? Hãy bắt đầu thực hiện cài đặt kích thước giấy tùy chỉnh của bạn ngay hôm nay!
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để thiết lập kích thước giấy tùy chỉnh theo inch?**
-   - Sử dụng `PageSetup.CustomPaperSize` phương pháp, chỉ định kích thước làm tham số.
-2. **Aspose.Cells có thể xử lý các định dạng tệp khác ngoài PDF không?**
-   - Có, nó hỗ trợ nhiều định dạng khác nhau như Excel, CSV, v.v.
-3. **Phải làm sao nếu tài liệu của tôi vượt quá giới hạn bộ nhớ?**
-   - Hãy cân nhắc việc tối ưu hóa mã của bạn hoặc sử dụng giấy phép tạm thời để có dung lượng cao hơn.
-4. **Tôi có thể tìm sự hỗ trợ ở đâu nếu gặp vấn đề?**
-   - Ghé thăm [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9) để được cộng đồng và chuyên gia hỗ trợ.
-5. **Có cách nào để kiểm tra tính năng của Aspose.Cells trước khi mua không?**
-   - Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí hoặc yêu cầu cấp giấy phép tạm thời.
+
+**Làm thế nào để thiết lập kích thước giấy tùy chỉnh theo inch?**  
+Sử dụng `PageSetup.CustomPaperSize` phương pháp, chỉ định kích thước làm tham số.
+
+**Aspose.Cells có thể xử lý các định dạng tệp khác ngoài PDF không?**  
+Có, nó hỗ trợ nhiều định dạng khác nhau như Excel, CSV, v.v.
+
+**Phải làm sao nếu tài liệu của tôi vượt quá giới hạn bộ nhớ?**  
+Hãy cân nhắc việc tối ưu hóa mã của bạn hoặc sử dụng giấy phép tạm thời để có dung lượng cao hơn.
+
+**Tôi có thể tìm sự hỗ trợ ở đâu nếu gặp vấn đề?**  
+Ghé thăm [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9) để được cộng đồng và chuyên gia hỗ trợ.
+
+**Có cách nào để kiểm tra tính năng của Aspose.Cells trước khi mua không?**  
+Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí hoặc yêu cầu cấp giấy phép tạm thời.
+
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu tham khảo Aspose.Cells .NET](https://reference.aspose.com/cells/net/)
 - **Tải về**: [Aspose phát hành cho .NET](https://releases.aspose.com/cells/net/)

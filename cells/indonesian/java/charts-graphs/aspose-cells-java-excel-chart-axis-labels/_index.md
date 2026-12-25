@@ -134,18 +134,6 @@ ArrayList<String> lstLabels = ch.getCategoryAxis().getAxisLabels();
 ## Kesimpulan
 Anda kini memiliki metode lengkap dan siap produksi untuk **menangani file Excel besar** serta mengekstrak label sumbu chart mereka menggunakan Aspose.Cells untuk Java. Dari memuat workbook hingga membaca label setelah perhitungan chart, setiap langkah telah dibahas. Jangan ragu untuk bereksperimen dengan tipe chart tambahan, sumbu sekunder, atau format khusus saat Anda mengintegrasikannya ke dalam aplikasi Anda.
 
-## Bagian FAQ
-1. **Bagaimana cara menangani file Excel besar secara efisien?**  
-   - Pertimbangkan membagi pemrosesan menjadi tugas yang lebih kecil, gunakan API streaming, dan buang objek secara eksplisit.  
-2. **Bisakah saya menggunakan Aspose.Cells dengan bahasa pemrograman lain?**  
-   - Ya, Aspose menyediakan pustaka untuk .NET, C++, Python, dan lainnya.  
-3. **Bagaimana jika chart saya memiliki beberapa sumbu?**  
-   - Akses setiap sumbu melalui metode seperti `getSecondaryCategoryAxis()`.  
-4. **Bagaimana cara memformat label yang diambil?**  
-   - Gunakan API pemformatan Aspose.Cells setelah Anda memiliki string label.  
-5. **Apakah ada dukungan untuk chart 3D?**  
-   - Ya, Aspose.Cells mendukung tipe chart 3D; ekstraksi sumbu bekerja serupa.
-
 ## Pertanyaan yang Sering Diajukan
 **T: Apakah pendekatan ini bekerja dengan workbook yang dilindungi kata sandi?**  
 J: Ya. Buka workbook dengan objek `LoadOptions` yang menyertakan kata sandi.
@@ -161,6 +149,21 @@ J: Ya, lisensi permanen menghapus batas evaluasi dan menyediakan dukungan teknis
 
 **T: Di mana saya dapat menemukan contoh lebih banyak untuk manipulasi chart?**  
 J: Dokumentasi resmi dan proyek contoh berisi banyak skenario tambahan.
+
+**T: Bagaimana cara menangani file Excel besar secara efisien?**  
+J: Pertimbangkan membagi pemrosesan menjadi tugas yang lebih kecil, gunakan API streaming, dan buang objek secara eksplisit.  
+
+**T: Bisakah saya menggunakan Aspose.Cells dengan bahasa pemrograman lain?**  
+J: Ya, Aspose menyediakan pustaka untuk .NET, C++, Python, dan lainnya.  
+
+**T: Bagaimana jika chart saya memiliki beberapa sumbu?**  
+J: Akses setiap sumbu melalui metode seperti `getSecondaryCategoryAxis()`.  
+
+**T: Bagaimana cara memformat label yang diambil?**  
+J: Gunakan API pemformatan Aspose.Cells setelah Anda memiliki string label.  
+
+**T: Apakah ada dukungan untuk chart 3D?**  
+J: Ya, Aspose.Cells mendukung tipe chart 3D; ekstraksi sumbu bekerja serupa.
 
 ## Sumber Daya
 - **Dokumentasi:** [Aspose.Cells Java Reference](https://reference.aspose.com/cells/java/)  

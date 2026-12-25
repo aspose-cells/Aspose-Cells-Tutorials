@@ -177,20 +177,20 @@ Prêt à améliorer vos compétences en automatisation Excel avec Java ? Essaye
 
 ## Section FAQ
 
-1. **À quoi sert Aspose.Cells pour Java ?**  
-   Il s'agit d'une bibliothèque permettant de créer, d'éditer et de convertir des fichiers Excel par programmation dans des applications Java.
+**À quoi sert Aspose.Cells pour Java ?**  
+Il s'agit d'une bibliothèque permettant de créer, d'éditer et de convertir des fichiers Excel par programmation dans des applications Java.
 
-2. **Comment ajouter différentes formes à une feuille de calcul Excel à l’aide d’Aspose.Cells ?**  
-   Utiliser des méthodes comme `addTextBox()`, `addChart()`, ou `addPicture()` sur la collection de formes de la feuille de calcul.
+**Comment ajouter différentes formes à une feuille de calcul Excel à l’aide d’Aspose.Cells ?**  
+Utiliser des méthodes comme `addTextBox()`, `addChart()`, ou `addPicture()` sur la collection de formes de la feuille de calcul.
 
-3. **Puis-je gérer des fichiers Excel volumineux avec Aspose.Cells ?**  
-   Oui, mais pour des performances optimales, gérez efficacement la mémoire et envisagez le traitement par morceaux.
+**Puis-je gérer des fichiers Excel volumineux avec Aspose.Cells ?**  
+Oui, mais pour des performances optimales, gérez efficacement la mémoire et envisagez le traitement par morceaux.
 
-4. **Existe-t-il une assistance disponible si je rencontre des problèmes avec Aspose.Cells ?**  
-   Absolument ! Visitez le [Forums Aspose](https://forum.aspose.com/c/cells/9) pour obtenir de l'aide auprès de la communauté ou contactez leur équipe d'assistance.
+**Existe-t-il une assistance disponible si je rencontre des problèmes avec Aspose.Cells ?**  
+Absolument ! Visitez le [Forums Aspose](https://forum.aspose.com/c/cells/9) pour obtenir de l'aide auprès de la communauté ou contactez leur équipe d'assistance.
 
-5. **Quelles sont les utilisations courantes d’Aspose.Cells dans les applications d’entreprise ?**  
-   Il est souvent utilisé pour la génération de rapports, l'analyse de données et les intégrations de systèmes nécessitant la manipulation de fichiers Excel.
+**Quelles sont les utilisations courantes d’Aspose.Cells dans les applications d’entreprise ?**  
+Il est souvent utilisé pour la génération de rapports, l'analyse de données et les intégrations de systèmes nécessitant la manipulation de fichiers Excel.
 
 ## Ressources
 - [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/java/)

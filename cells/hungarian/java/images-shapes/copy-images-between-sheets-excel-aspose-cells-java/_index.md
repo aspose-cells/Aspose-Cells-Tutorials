@@ -176,16 +176,20 @@ A jobb megértés érdekében fedezd fel az Aspose.Cells további funkcióit, va
 
 ## GYIK szekció
 
-1. **Hogyan frissíthetem egy másolt kép méretarányát?**
-   - Beállíthatja a `WidthScale` és `HeightScale` paraméterek a `add` Módszer a méret arányos megváltoztatására.
-2. **Több képet is lehet egyszerre másolni?**
-   - Igen, ismételje meg a gyűjteményt a következővel: `getPictures().size()` és alkalmazza a másolási logikát minden képre.
-3. **Mi van, ha a munkalap nem létezik?**
-   - Az Aspose.Cells kivételt dob; ezt úgy kezeljük, hogy ellenőrizzük, létezik-e a munkalap, mielőtt megpróbálnánk elérni.
-4. **Van mód arra, hogy ezt a folyamatot több munkafüzet esetében automatizáljam?**
-   - Implementáljon egy ciklust, amely végigmegy egy könyvtár összes fájlján, és minden fájlra alkalmazza ezeket a lépéseket.
-5. **Hogyan tudom megoldani a licenccel kapcsolatos hibákat?**
-   - Győződjön meg arról, hogy a licencfájl elérési útja helyes, és hogy inicializálta, mielőtt bármilyen munkafüzet-objektumot létrehozna.
+**Hogyan frissíthetem egy másolt kép méretarányát?**  
+Beállíthatja a `WidthScale` és `HeightScale` paraméterek a `add` Módszer a méret arányos megváltoztatására.
+
+**Több képet is lehet egyszerre másolni?**  
+Igen, ismételje meg a gyűjteményt a következővel: `getPictures().size()` és alkalmazza a másolási logikát minden képre.
+
+**Mi van, ha a munkalap nem létezik?**  
+Az Aspose.Cells kivételt dob; ezt úgy kezeljük, hogy ellenőrizzük, létezik-e a munkalap, mielőtt megpróbálnánk elérni.
+
+**Van mód arra, hogy ezt a folyamatot több munkafüzet esetében automatizáljam?**  
+Implementáljon egy ciklust, amely végigmegy egy könyvtár összes fájlján, és minden fájlra alkalmazza ezeket a lépéseket.
+
+**Hogyan tudom megoldani a licenccel kapcsolatos hibákat?**  
+Győződjön meg arról, hogy a licencfájl elérési útja helyes, és hogy inicializálta, mielőtt bármilyen munkafüzet-objektumot létrehozna.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/java/)

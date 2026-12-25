@@ -140,16 +140,21 @@ Ontdek de extra functies van Aspose.Cells, zoals diagrammogelijkheden of geavanc
 Klaar om deze technieken in uw projecten te implementeren? Experimenteer met verschillende datasets en voorwaardelijke formaten om het volledige potentieel van databars te ontdekken!
 
 ## FAQ-sectie
-1. **Waarvoor wordt Aspose.Cells voor .NET gebruikt?**
-   - Het is een bibliotheek voor het programmatisch beheren van Excel-bestanden, waarmee ontwikkelaars eenvoudig gegevens kunnen maken, wijzigen en visualiseren.
-2. **Kan ik afbeeldingen genereren vanuit andere typen voorwaardelijke opmaak?**
-   - Ja, Aspose.Cells ondersteunt verschillende formaten, zoals kleurenschalen en pictogrammen. Deze kunnen ook naar afbeeldingen worden omgezet.
-3. **Hoe verbeteren databars datavisualisatie?**
-   - Met databalken kunt u snel en visueel waarden vergelijken binnen een bereik. Zo kunt u trends en uitschieters in één oogopslag identificeren.
-4. **Is Aspose.Cells compatibel met alle .NET-versies?**
-   - Ja, er worden meerdere versies van het .NET Framework ondersteund, waardoor brede compatibiliteit in verschillende omgevingen wordt gegarandeerd.
-5. **Wat zijn enkele veelvoorkomende problemen bij het gebruik van Aspose.Cells voor het genereren van databalken?**
-   - Veelvoorkomende problemen zijn onder andere onjuiste celverwijzingen en licentiebeperkingen tijdens proefperiodes. Zorg ervoor dat uw configuratie nauwkeurig is om deze valkuilen te vermijden.
+
+**Waarvoor wordt Aspose.Cells voor .NET gebruikt?**  
+Het is een bibliotheek voor het programmatisch beheren van Excel-bestanden, waarmee ontwikkelaars eenvoudig gegevens kunnen maken, wijzigen en visualiseren.
+
+**Kan ik afbeeldingen genereren vanuit andere typen voorwaardelijke opmaak?**  
+Ja, Aspose.Cells ondersteunt verschillende formaten, zoals kleurenschalen en pictogrammen. Deze kunnen ook naar afbeeldingen worden omgezet.
+
+**Hoe verbeteren databars datavisualisatie?**  
+Met databalken kunt u snel en visueel waarden vergelijken binnen een bereik. Zo kunt u trends en uitschieters in één oogopslag identificeren.
+
+**Is Aspose.Cells compatibel met alle .NET-versies?**  
+Ja, er worden meerdere versies van het .NET Framework ondersteund, waardoor brede compatibiliteit in verschillende omgevingen wordt gegarandeerd.
+
+**Wat zijn enkele veelvoorkomende problemen bij het gebruik van Aspose.Cells voor het genereren van databalken?**  
+Veelvoorkomende problemen zijn onder andere onjuiste celverwijzingen en licentiebeperkingen tijdens proefperiodes. Zorg ervoor dat uw configuratie nauwkeurig is om deze valkuilen te vermijden.
 
 ## Bronnen
 Voor meer gedetailleerde informatie kunt u de volgende bronnen bezoeken:

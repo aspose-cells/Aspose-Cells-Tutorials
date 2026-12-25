@@ -140,20 +140,20 @@ Daha fazla keşif için Aspose.Cells içinde koşullu biçimlendirme veya grafik
 
 ## SSS Bölümü
 
-1. **Birleşim aralığı oluştururken istisnaları nasıl ele alırım?**
-   - Olası hataları zarif bir şekilde yönetmek için kodunuzun etrafında try-catch blokları kullanın.
+**Birleşim aralığı oluştururken istisnaları nasıl ele alırım?**  
+Olası hataları zarif bir şekilde yönetmek için kodunuzun etrafında try-catch blokları kullanın.
 
-2. **Aspose.Cells kullanarak farklı sayfalardaki aralıkları birleştirebilir miyim?**
-   - Hayır, birleşim aralıkları aynı çalışma sayfasında olmalıdır.
+**Aspose.Cells kullanarak farklı sayfalardaki aralıkları birleştirebilir miyim?**  
+Hayır, birleşim aralıkları aynı çalışma sayfasında olmalıdır.
 
-3. **Belirtilen aralıklar birleşimde çakışırsa ne olur?**
-   - Çakışan hücreler, birleşim aralığı için ayarlanan değeri içerecektir.
+**Belirtilen aralıklar birleşimde çakışırsa ne olur?**  
+Çakışan hücreler, birleşim aralığı için ayarlanan değeri içerecektir.
 
-4. **Dikdörtgen olmayan şekilleri birleştirme desteği var mı?**
-   - Evet, Aspose.Cells karmaşık şekil birleşimlerini kusursuz bir şekilde işler.
+**Dikdörtgen olmayan şekilleri birleştirme desteği var mı?**  
+Evet, Aspose.Cells karmaşık şekil birleşimlerini kusursuz bir şekilde işler.
 
-5. **Mevcut birleşim aralıklarını dinamik olarak nasıl güncellerim?**
-   - Yeniden yaratın veya değiştirin `UnionRange` gerektiği gibi nesneyi değiştirin ve çalışma kitabının kullanarak değişiklikleri kaydedin `save` yöntem.
+**Mevcut birleşim aralıklarını dinamik olarak nasıl güncellerim?**  
+Yeniden yaratın veya değiştirin `UnionRange` gerektiği gibi nesneyi değiştirin ve çalışma kitabının kullanarak değişiklikleri kaydedin `save` yöntem.
 
 ## Kaynaklar
 

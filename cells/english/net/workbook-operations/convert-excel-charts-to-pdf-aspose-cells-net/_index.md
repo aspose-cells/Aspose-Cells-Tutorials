@@ -168,16 +168,20 @@ By following this guide, you've learned how to convert Excel charts into PDFs us
 
 ## FAQ Section
 
-1. **What is the best way to handle large Excel files?**
-   - Use efficient memory management practices, such as disposing of objects properly and optimizing data processing logic.
-2. **Can I convert multiple charts at once?**
-   - Yes, iterate over all charts in a worksheet using loops and apply the `ToPdf` method individually.
-3. **How do I handle exceptions during conversion?**
-   - Implement try-catch blocks to manage potential errors like file access issues or format mismatches.
-4. **Is Aspose.Cells compatible with other programming languages besides C#?**
-   - Yes, it supports multiple languages through its .NET and Java libraries.
-5. **What if I encounter performance bottlenecks?**
-   - Profile your application to identify slow sections and optimize them by updating the library or adjusting resource usage.
+**What is the best way to handle large Excel files?**  
+Use efficient memory management practices, such as disposing of objects properly and optimizing data processing logic.
+
+**Can I convert multiple charts at once?**  
+Yes, iterate over all charts in a worksheet using loops and apply the `ToPdf` method individually.
+
+**How do I handle exceptions during conversion?**  
+Implement try-catch blocks to manage potential errors like file access issues or format mismatches.
+
+**Is Aspose.Cells compatible with other programming languages besides C#?**  
+Yes, it supports multiple languages through its .NET and Java libraries.
+
+**What if I encounter performance bottlenecks?**  
+Profile your application to identify slow sections and optimize them by updating the library or adjusting resource usage.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/cells/net/)

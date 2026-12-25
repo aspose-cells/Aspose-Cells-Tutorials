@@ -147,20 +147,20 @@ Siap untuk menyelami lebih dalam? Terapkan solusi ini pada proyek Anda berikutny
 
 ## GYIK szekció
 
-1. **Untuk apa Aspose.Cells for Java digunakan?**
-   - Ini adalah pustaka untuk memanipulasi file Excel secara terprogram, ideal untuk pemrosesan dan otomatisasi data.
+**Untuk apa Aspose.Cells for Java digunakan?**  
+Ini adalah pustaka untuk memanipulasi file Excel secara terprogram, ideal untuk pemrosesan dan otomatisasi data.
 
-2. **Bagaimana cara menangani beberapa koneksi eksternal?**
-   - Ulangi melalui `getDataConnections()` array untuk mengelola setiap koneksi secara individual.
+**Bagaimana cara menangani beberapa koneksi eksternal?**  
+Ulangi melalui `getDataConnections()` array untuk mengelola setiap koneksi secara individual.
 
-3. **Dapatkah saya mengakses koneksi kueri non-web?**
-   - Ya, ubah mereka ke tipe spesifiknya, mirip dengan `WebQueryConnection`.
+**Dapatkah saya mengakses koneksi kueri non-web?**  
+Ya, ubah mereka ke tipe spesifiknya, mirip dengan `WebQueryConnection`.
 
-4. **Bagaimana jika buku kerja saya tidak memiliki koneksi eksternal?**
-   - Kode akan mengembalikan array kosong; pastikan berkas Excel Anda disiapkan dengan benar.
+**Bagaimana jika buku kerja saya tidak memiliki koneksi eksternal?**  
+Kode akan mengembalikan array kosong; pastikan berkas Excel Anda disiapkan dengan benar.
 
-5. **Bagaimana cara mengelola buku kerja besar secara efisien?**
-   - Mengoptimalkan lingkungan Java dan memproses data dalam potongan-potongan untuk meningkatkan kinerja.
+**Bagaimana cara mengelola buku kerja besar secara efisien?**  
+Mengoptimalkan lingkungan Java dan memproses data dalam potongan-potongan untuk meningkatkan kinerja.
 
 ## Erőforrás
 

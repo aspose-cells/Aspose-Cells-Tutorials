@@ -156,20 +156,20 @@ Sie haben gelernt, wie Sie mit Aspose.Cells für Java Themen auf eine Diagrammre
 
 ## FAQ-Bereich
 
-1. **Was ist der Unterschied zwischen Accent_6 und anderen ThemeColors?**
-   - Accent_6 ist eine von mehreren vordefinierten Designfarben in Aspose.Cells, die jeweils eine eigene Farbpalette bieten, deren Transparenz und Intensität angepasst werden können.
+**Was ist der Unterschied zwischen Accent_6 und anderen ThemeColors?**  
+Accent_6 ist eine von mehreren vordefinierten Designfarben in Aspose.Cells, die jeweils eine eigene Farbpalette bieten, deren Transparenz und Intensität angepasst werden können.
 
-2. **Kann ich Themen auf mehrere Diagrammreihen gleichzeitig anwenden?**
-   - Ja, Sie können die Seriensammlung durchlaufen und Themen auf ähnliche Weise anwenden, wie es bei der ersten Serie gezeigt wurde.
+**Kann ich Themen auf mehrere Diagrammreihen gleichzeitig anwenden?**  
+Ja, Sie können die Seriensammlung durchlaufen und Themen auf ähnliche Weise anwenden, wie es bei der ersten Serie gezeigt wurde.
 
-3. **Wie ändere ich den Fülltyp eines Diagrammbereichs?**
-   - Verwenden `setFillType(FillType)` Methode zum Angeben verschiedener Füllstile wie Farbverlaufs- oder Musterfüllungen.
+**Wie ändere ich den Fülltyp eines Diagrammbereichs?**  
+Verwenden `setFillType(FillType)` Methode zum Angeben verschiedener Füllstile wie Farbverlaufs- oder Musterfüllungen.
 
-4. **Ist Aspose.Cells für Java mit allen Versionen von Excel-Dateien kompatibel?**
-   - Ja, Aspose.Cells unterstützt verschiedene Versionen von Excel-Formaten, einschließlich XLS und XLSX.
+**Ist Aspose.Cells für Java mit allen Versionen von Excel-Dateien kompatibel?**  
+Ja, Aspose.Cells unterstützt verschiedene Versionen von Excel-Formaten, einschließlich XLS und XLSX.
 
-5. **Welche Probleme treten beim Festlegen von Designs häufig auf?**
-   - Probleme können durch falsche Dateipfade oder nicht unterstützte Fülltypen entstehen. Stellen Sie sicher, dass die Pfade korrekt sind und verwenden Sie unterstützte Füllkonfigurationen.
+**Welche Probleme treten beim Festlegen von Designs häufig auf?**  
+Probleme können durch falsche Dateipfade oder nicht unterstützte Fülltypen entstehen. Stellen Sie sicher, dass die Pfade korrekt sind und verwenden Sie unterstützte Füllkonfigurationen.
 
 ## Ressourcen
 - **Dokumentation:** [Aspose Cells Java-Referenz](https://reference.aspose.com/cells/java/)

@@ -135,20 +135,20 @@ Ti invitiamo a mettere in pratica queste strategie e a notare la differenza nell
 
 ## Sezione FAQ
 
-1. **Cosa è `OutOfMemoryException`?** 
-   Errore che si verifica quando un programma esaurisce la memoria di sistema disponibile durante il caricamento o l'elaborazione dei dati.
+**Cosa è `OutOfMemoryException`?**  
+Errore che si verifica quando un programma esaurisce la memoria di sistema disponibile durante il caricamento o l'elaborazione dei dati.
 
-2. **In che modo Aspose.Cells aiuta a risolvere questo problema?**
-   Configurando le impostazioni della memoria, si ottimizza il modo in cui la memoria viene utilizzata durante le operazioni sui file.
+**In che modo Aspose.Cells aiuta a risolvere questo problema?**  
+Configurando le impostazioni della memoria, si ottimizza il modo in cui la memoria viene utilizzata durante le operazioni sui file.
 
-3. **Posso usare Aspose.Cells gratuitamente?**
-   Sì, è disponibile una prova gratuita [Qui](https://releases.aspose.com/cells/net/).
+**Posso usare Aspose.Cells gratuitamente?**  
+Sì, è disponibile una prova gratuita [Qui](https://releases.aspose.com/cells/net/).
 
-4. **Cosa devo fare se riscontro ancora problemi di memoria dopo l'impostazione `MemoryPreference`?**
-   Controlla la disponibilità di RAM del tuo sistema e valuta la possibilità di elaborare i dati in blocchi più piccoli.
+**Cosa devo fare se riscontro ancora problemi di memoria dopo l'impostazione `MemoryPreference`?**  
+Controlla la disponibilità di RAM del tuo sistema e valuta la possibilità di elaborare i dati in blocchi più piccoli.
 
-5. **Dove posso ottenere supporto per Aspose.Cells?**
-   Unisciti al [Forum Aspose](https://forum.aspose.com/c/cells/9) per porre domande e condividere opinioni con altri utenti.
+**Dove posso ottenere supporto per Aspose.Cells?**  
+Unisciti al [Forum Aspose](https://forum.aspose.com/c/cells/9) per porre domande e condividere opinioni con altri utenti.
 
 ## Risorse
 - **Documentazione**: Esplora le guide su [Documentazione di Aspose](https://reference.aspose.com/cells/net/)

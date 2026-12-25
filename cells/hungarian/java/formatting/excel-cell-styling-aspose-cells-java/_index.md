@@ -168,20 +168,20 @@ Készen állsz az Excel-munkafolyamataid fejlesztésére? Próbáld ki ezeket a 
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells legújabb verziója Java-hoz?**
-   - A jelenlegi stabil kiadás a 25.3, de mindig ellenőrizd [Aspose weboldala](https://releases.aspose.com/cells/java/) frissítésekért.
+**Mi az Aspose.Cells legújabb verziója Java-hoz?**  
+A jelenlegi stabil kiadás a 25.3, de mindig ellenőrizd [Aspose weboldala](https://releases.aspose.com/cells/java/) frissítésekért.
 
-2. **Hogyan oldhatom meg az Aspose.Cells licencelési problémáit?**
-   - Győződjön meg arról, hogy a licencfájl megfelelően van konfigurálva a projektben. Látogassa meg a [licencoldal](https://purchase.aspose.com/temporary-license/) ha átmeneti vagy végleges megoldásra van szüksége.
+**Hogyan oldhatom meg az Aspose.Cells licencelési problémáit?**  
+Győződjön meg arról, hogy a licencfájl megfelelően van konfigurálva a projektben. Látogassa meg a [licencoldal](https://purchase.aspose.com/temporary-license/) ha átmeneti vagy végleges megoldásra van szüksége.
 
-3. **Alkalmazhatok több stílust egyetlen cellatartományra?**
-   - Igen, továbbiak létrehozása és konfigurálása `Style` objektumokat szükség szerint, mielőtt azokat a `applyStyle()`.
+**Alkalmazhatok több stílust egyetlen cellatartományra?**  
+Igen, továbbiak létrehozása és konfigurálása `Style` objektumokat szükség szerint, mielőtt azokat a `applyStyle()`.
 
-4. **Milyen teljesítménybeli következményekkel jár a nagyméretű Excel-fájlok formázása?**
-   - Ügyeljen a memóriahasználatra; fontolja meg a nagy adathalmazok darabokban történő feldolgozását, vagy az erőforrás-gazdálkodás optimalizálását olyan módszerekkel, mint a `Workbook.dispose()`.
+**Milyen teljesítménybeli következményekkel jár a nagyméretű Excel-fájlok formázása?**  
+Ügyeljen a memóriahasználatra; fontolja meg a nagy adathalmazok darabokban történő feldolgozását, vagy az erőforrás-gazdálkodás optimalizálását olyan módszerekkel, mint a `Workbook.dispose()`.
 
-5. **Alkalmas az Aspose.Cells Java kereskedelmi alkalmazásokhoz?**
-   - Természetesen, széles körben használják vállalati környezetben robusztus funkciói és megbízható teljesítménye miatt. A licencelési részletekért látogasson el ide: [Az Aspose vásárlási oldala](https://purchase.aspose.com/buy).
+**Alkalmas az Aspose.Cells Java kereskedelmi alkalmazásokhoz?**  
+Természetesen, széles körben használják vállalati környezetben robusztus funkciói és megbízható teljesítménye miatt. A licencelési részletekért látogasson el ide: [Az Aspose vásárlási oldala](https://purchase.aspose.com/buy).
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose Cells dokumentáció](https://reference.aspose.com/cells/java/)

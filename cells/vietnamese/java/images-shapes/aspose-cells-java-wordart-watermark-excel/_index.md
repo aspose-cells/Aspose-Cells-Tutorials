@@ -209,16 +209,20 @@ Khám phá thêm các tính năng của Aspose.Cells bằng cách tích hợp n�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Cách tốt nhất để áp dụng hình mờ trên nhiều trang tính là gì?**
-   - Lặp lại từng bảng tính bằng cách sử dụng vòng lặp, áp dụng hình mờ tương tự như minh họa.
-2. **Tôi có thể thay đổi kiểu phông chữ hoặc kích thước trong WordArt không?**
-   - Có, điều chỉnh các thông số trong `addTextEffect` để tùy chỉnh phông chữ và kích thước.
-3. **Tôi phải xử lý ngoại lệ như thế nào khi lưu tệp?**
-   - Sử dụng khối try-catch để quản lý các lỗi I/O tệp tiềm ẩn trong quá trình lưu.
-4. **Có thể sử dụng hình mờ mà không có giới hạn đánh giá không?**
-   - Có, hãy áp dụng giấy phép hợp lệ như đã thảo luận trong phần thiết lập.
-5. **Tôi có thể tìm thêm ví dụ về tính năng của Aspose.Cells ở đâu?**
-   - Thăm nom [Tài liệu của Aspose](https://reference.aspose.com/cells/java/) để có hướng dẫn toàn diện và tài liệu tham khảo API.
+**Cách tốt nhất để áp dụng hình mờ trên nhiều trang tính là gì?**  
+Lặp lại từng bảng tính bằng cách sử dụng vòng lặp, áp dụng hình mờ tương tự như minh họa.
+
+**Tôi có thể thay đổi kiểu phông chữ hoặc kích thước trong WordArt không?**  
+Có, điều chỉnh các thông số trong `addTextEffect` để tùy chỉnh phông chữ và kích thước.
+
+**Tôi phải xử lý ngoại lệ như thế nào khi lưu tệp?**  
+Sử dụng khối try-catch để quản lý các lỗi I/O tệp tiềm ẩn trong quá trình lưu.
+
+**Có thể sử dụng hình mờ mà không có giới hạn đánh giá không?**  
+Có, hãy áp dụng giấy phép hợp lệ như đã thảo luận trong phần thiết lập.
+
+**Tôi có thể tìm thêm ví dụ về tính năng của Aspose.Cells ở đâu?**  
+Thăm nom [Tài liệu của Aspose](https://reference.aspose.com/cells/java/) để có hướng dẫn toàn diện và tài liệu tham khảo API.
 
 ## Tài nguyên
 

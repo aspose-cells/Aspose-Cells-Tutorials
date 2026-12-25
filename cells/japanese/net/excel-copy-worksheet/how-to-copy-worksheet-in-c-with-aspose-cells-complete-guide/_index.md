@@ -337,12 +337,7 @@ class Program
 
 **Expected result:** `Destination.xlsx` を開くと、**Copy** という名前のシートが `Source.xlsx` の最初のシートと同一に表示されます—ピボットテーブル、書式設定、列幅すべてがコピーされています。元のファイルは変更されません。
 
-## Frequently Asked Questions
-
 ## よくある質問
-
-**Q: Does this work with .xlsx files created by Excel 2019?**  
-A: Absolutely. Aspose.Cells supports all modern Excel formats, so the same code works for `.xlsx`, `.xlsm`, and even older `.xls` files
 
 **Q: Does this work with .xlsx files created by Excel 2019?**  
 A: Absolutely. Aspose.Cells supports all modern Excel formats, so the same code works for `.xlsx`, `.xlsm`, and even older `.xls` files

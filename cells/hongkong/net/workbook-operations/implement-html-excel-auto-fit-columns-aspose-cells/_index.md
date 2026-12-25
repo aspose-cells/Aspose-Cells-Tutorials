@@ -115,16 +115,22 @@ workbook.Save(outputDir + "AutoFittedColumns_out.xlsx");
 透過將 Aspose.Cells for .NET 整合到您的專案中，您可以毫不費力地增強 Excel 的簡報功能。無論是嵌入豐富的 HTML 內容或自動調整列寬，這些功能都能確保您的電子表格既實用又美觀。 
 **後續步驟：** 嘗試其他 Aspose.Cells 功能來進一步自訂您的 Excel 解決方案。
 ## 常見問題部分
-1. **使用 Aspose.Cells for .NET 的主要好處是什麼？**
-   - 它允許以編程方式將豐富的內容無縫整合到 Excel 文件中。
-2. **我可以在所有 Excel 版本中使用 HTML 樣式嗎？**
-   - 這 `HtmlString` 此功能適用於 Excel 2007 及更高版本，支援富文本格式。
-3. **如何使用 Aspose.Cells 處理大型資料集？**
-   - 使用批次並監控資源使用情況以優化效能。
-4. **在生產中使用 Aspose.Cells 是否需要許可證？**
-   - 是的，您需要有效的許可證才能在免費試用期之後長期使用。
-5. **在哪裡可以找到有關 Aspose.Cells 的其他資源？**
-   - 訪問 [Aspose 文檔](https://reference.aspose.com/cells/net/) 並探索社區論壇以獲得支援。
+
+**使用 Aspose.Cells for .NET 的主要好處是什麼？**  
+它允許以編程方式將豐富的內容無縫整合到 Excel 文件中。
+
+**我可以在所有 Excel 版本中使用 HTML 樣式嗎？**  
+這 `HtmlString` 此功能適用於 Excel 2007 及更高版本，支援富文本格式。
+
+**如何使用 Aspose.Cells 處理大型資料集？**  
+使用批次並監控資源使用情況以優化效能。
+
+**在生產中使用 Aspose.Cells 是否需要許可證？**  
+是的，您需要有效的許可證才能在免費試用期之後長期使用。
+
+**在哪裡可以找到有關 Aspose.Cells 的其他資源？**  
+訪問 [Aspose 文檔](https://reference.aspose.com/cells/net/) 並探索社區論壇以獲得支援。
+
 ## 資源
 - **文件:** https://reference.aspose.com/cells/net/
 - **下載：** https://releases.aspose.com/cells/net/

@@ -140,13 +140,18 @@ Khi sử dụng Aspose.Cells cho Java:
 Trong hướng dẫn này, bạn đã học cách bảo mật sổ làm việc Excel của mình bằng Aspose.Cells for Java. Bằng cách áp dụng bảo vệ bằng mật khẩu và mã hóa, bạn có thể bảo vệ thông tin nhạy cảm một cách hiệu quả. Để khám phá thêm, hãy cân nhắc thử nghiệm các tính năng khác của Aspose.Cells hoặc tích hợp nó vào các ứng dụng lớn hơn. Chúc bạn viết mã vui vẻ!
 
 ## Phần Câu hỏi thường gặp
-1. **Mục đích của việc đặt mật khẩu trên bảng tính Excel là gì?**
-   - Đặt mật khẩu sẽ hạn chế quyền truy cập vào sổ làm việc, đảm bảo rằng chỉ những người dùng được ủy quyền mới có thể mở và xem nội dung của sổ làm việc.
-2. **Mã hóa tăng cường bảo mật sổ làm việc như thế nào?**
-   - Mã hóa chuyển đổi dữ liệu thành định dạng không thể đọc được nếu không có khóa giải mã, bảo vệ dữ liệu khỏi bị truy cập trái phép ngay cả khi tệp bị chặn hoặc bị đánh cắp.
-3. **Tôi có thể sử dụng Aspose.Cells cho Java trong các dự án thương mại không?**
-   - Có, Aspose.Cells có thể được sử dụng cho mục đích thương mại với giấy phép phù hợp được mua từ [Đặt ra](https://purchase.aspose.com/buy).
-4. **Tôi phải làm gì nếu bảng tính của tôi không lưu sau khi mã hóa?**
-   - Đảm bảo rằng tất cả đường dẫn được chỉ định chính xác và bạn có quyền ghi vào thư mục đầu ra.
-5. **Aspose.Cells có tương thích với các phiên bản tệp Excel khác nhau không?**
-   - Có, Aspose.Cells hỗ trợ nhiều định dạng tệp Excel, bao gồm các phiên bản cũ hơn như `.xls` và những cái mới hơn như `.xlsx`.
+
+**Mục đích của việc đặt mật khẩu trên bảng tính Excel là gì?**  
+Đặt mật khẩu sẽ hạn chế quyền truy cập vào sổ làm việc, đảm bảo rằng chỉ những người dùng được ủy quyền mới có thể mở và xem nội dung của sổ làm việc.
+
+**Mã hóa tăng cường bảo mật sổ làm việc như thế nào?**  
+Mã hóa chuyển đổi dữ liệu thành định dạng không thể đọc được nếu không có khóa giải mã, bảo vệ dữ liệu khỏi bị truy cập trái phép ngay cả khi tệp bị chặn hoặc bị đánh cắp.
+
+**Tôi có thể sử dụng Aspose.Cells cho Java trong các dự án thương mại không?**  
+Có, Aspose.Cells có thể được sử dụng cho mục đích thương mại với giấy phép phù hợp được mua từ [Đặt ra](https://purchase.aspose.com/buy).
+
+**Tôi phải làm gì nếu bảng tính của tôi không lưu sau khi mã hóa?**  
+Đảm bảo rằng tất cả đường dẫn được chỉ định chính xác và bạn có quyền ghi vào thư mục đầu ra.
+
+**Aspose.Cells có tương thích với các phiên bản tệp Excel khác nhau không?**  
+Có, Aspose.Cells hỗ trợ nhiều định dạng tệp Excel, bao gồm các phiên bản cũ hơn như `.xls` và những cái mới hơn như `.xlsx`.

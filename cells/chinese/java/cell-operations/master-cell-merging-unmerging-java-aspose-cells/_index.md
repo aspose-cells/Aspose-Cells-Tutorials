@@ -182,23 +182,6 @@ workbook.save(outDir + "UnMURangeofCells_out.xlsx");
 - 尝试不同的单元格范围，观察布局变化。  
 - 浏览[Aspose 文档](https://reference.aspose.com/cells/java/)以了解更多高级特性，如条件格式和公式插入。
 
-## 常见问题
-
-1. **我可以使用 Aspose.Cells 合并非连续单元格吗？**  
-   - 不可以，仅能合并连续的单元格范围。
-
-2. **合并或取消合并时如何处理异常？**  
-   - 使用 try‑catch 块管理潜在错误，确保文件完整性。
-
-3. **是否可以在不保存文件的情况下撤销合并操作？**  
-   - 更改会立即在内存中生效，但必须保存才能持久化到 Excel 文件。
-
-4. **处理大文件时出现性能问题怎么办？**  
-   - 考虑使用流式处理或升级 Aspose.Cells 版本以提升效率。
-
-5. **在哪里可以找到更多关于 Aspose.Cells 功能的资源？**  
-   - 访问[Aspose 文档](https://reference.aspose.com/cells/java/)并浏览社区论坛获取支持。
-
 ## 常见问题解答
 
 **Q: Aspose.Cells 是否支持在受密码保护的工作簿中合并单元格？**  
@@ -215,6 +198,21 @@ A: 可以在 `Cell` 对象上使用 `isMerged()` 方法检查其是否属于合�
 
 **Q: 如何设置合并标题内部文本的对齐方式？**  
 A: 合并后获取左上角单元格，修改其 `Style` 属性，例如 `setHorizontalAlignment(HorizontalAlignmentType.CENTER)`。
+
+**Q: 我可以使用 Aspose.Cells 合并非连续单元格吗？**  
+A: 不可以，仅能合并连续的单元格范围。
+
+**Q: 合并或取消合并时如何处理异常？**  
+A: 使用 try‑catch 块管理潜在错误，确保文件完整性。
+
+**Q: 是否可以在不保存文件的情况下撤销合并操作？**  
+A: 更改会立即在内存中生效，但必须保存才能持久化到 Excel 文件。
+
+**Q: 处理大文件时出现性能问题怎么办？**  
+A: 考虑使用流式处理或升级 Aspose.Cells 版本以提升效率。
+
+**Q: 在哪里可以找到更多关于 Aspose.Cells 功能的资源？**  
+A: 访问[Aspose 文档](https://reference.aspose.com/cells/java/)并浏览社区论坛获取支持。
 
 ## 资源
 - **文档：** 在[Aspose 文档](https://reference.aspose.com/cells/java/)中探索详细指南。  

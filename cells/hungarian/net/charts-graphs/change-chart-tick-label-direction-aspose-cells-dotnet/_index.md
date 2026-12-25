@@ -150,20 +150,20 @@ További kutatáshoz érdemes lehet mélyebben beleásni az Aspose.Cells által 
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells .NET-hez?**
-   - Ez egy hatékony könyvtár, amelyet táblázatkezeléshez használnak, beleértve a diagramokat is.
+**Mi az Aspose.Cells .NET-hez?**  
+Ez egy hatékony könyvtár, amelyet táblázatkezeléshez használnak, beleértve a diagramokat is.
 
-2. **Módosíthatom a tick címkéket több grafikonon egyszerre?**
-   - Igen, a munkalap diagramgyűjteményének ismétlése az összes diagramra érvényesítéséhez.
+**Módosíthatom a tick címkéket több grafikonon egyszerre?**  
+Igen, a munkalap diagramgyűjteményének ismétlése az összes diagramra érvényesítéséhez.
 
-3. **Szükségem van licencre az Aspose.Cells kereskedelmi célú felhasználásához?**
-   - A próbaverziós korlátozásokon túlmutató kereskedelmi alkalmazásokhoz vásárlás vagy ideiglenes licenc szükséges.
+**Szükségem van licencre az Aspose.Cells kereskedelmi célú felhasználásához?**  
+A próbaverziós korlátozásokon túlmutató kereskedelmi alkalmazásokhoz vásárlás vagy ideiglenes licenc szükséges.
 
-4. **Hogyan oldhatom meg a diagrammanipulációval kapcsolatos problémákat?**
-   - Győződjön meg arról, hogy a megfelelő diagramindexek és elérési utak vannak beállítva, és a metódus paramétereit a dokumentációban találja.
+**Hogyan oldhatom meg a diagrammanipulációval kapcsolatos problémákat?**  
+Győződjön meg arról, hogy a megfelelő diagramindexek és elérési utak vannak beállítva, és a metódus paramétereit a dokumentációban találja.
 
-5. **Az Aspose.Cells hatékonyan tudja kezelni a nagy adathalmazokat?**
-   - Igen, teljesítményre van optimalizálva, de a legjobb eredmény elérése érdekében érdemes kezelhető méretű adatcsomagokban feldolgozni az adatokat.
+**Az Aspose.Cells hatékonyan tudja kezelni a nagy adathalmazokat?**  
+Igen, teljesítményre van optimalizálva, de a legjobb eredmény elérése érdekében érdemes kezelhető méretű adatcsomagokban feldolgozni az adatokat.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Cells .NET dokumentáció](https://reference.aspose.com/cells/net/)

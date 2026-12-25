@@ -144,20 +144,20 @@ Hướng dẫn này đã hướng dẫn bạn cách tự động sao chép cột
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi phải xử lý lỗi khi sao chép cột như thế nào?**
-   - Đảm bảo xử lý ngoại lệ phù hợp trong mã của bạn đối với các vấn đề như không tìm thấy tệp hoặc chỉ mục cột không hợp lệ.
+**Tôi phải xử lý lỗi khi sao chép cột như thế nào?**  
+Đảm bảo xử lý ngoại lệ phù hợp trong mã của bạn đối với các vấn đề như không tìm thấy tệp hoặc chỉ mục cột không hợp lệ.
 
-2. **Tôi có thể sao chép nhiều cột cùng một lúc không?**
-   - Có, lặp lại các chỉ mục cột bắt buộc và sử dụng `copyColumn` phương pháp cho từng cái.
+**Tôi có thể sao chép nhiều cột cùng một lúc không?**  
+Có, lặp lại các chỉ mục cột bắt buộc và sử dụng `copyColumn` phương pháp cho từng cái.
 
-3. **Yêu cầu hệ thống để chạy Aspose.Cells là gì?**
-   - Bạn cần có môi trường Java tương thích (JDK 8+) và bộ nhớ đủ để xử lý bảng tính Excel của mình.
+**Yêu cầu hệ thống để chạy Aspose.Cells là gì?**  
+Bạn cần có môi trường Java tương thích (JDK 8+) và bộ nhớ đủ để xử lý bảng tính Excel của mình.
 
-4. **Có giới hạn số cột tôi có thể sao chép không?**
-   - Không, nhưng hiệu suất có thể thay đổi tùy thuộc vào kích thước sổ làm việc và tài nguyên hệ thống.
+**Có giới hạn số cột tôi có thể sao chép không?**  
+Không, nhưng hiệu suất có thể thay đổi tùy thuộc vào kích thước sổ làm việc và tài nguyên hệ thống.
 
-5. **Aspose.Cells có thể tích hợp với các thư viện xử lý dữ liệu khác trong Java không?**
-   - Có, nó tương thích với nhiều nền tảng Java khác nhau để xử lý và phân tích dữ liệu.
+**Aspose.Cells có thể tích hợp với các thư viện xử lý dữ liệu khác trong Java không?**  
+Có, nó tương thích với nhiều nền tảng Java khác nhau để xử lý và phân tích dữ liệu.
 
 ## Tài nguyên
 

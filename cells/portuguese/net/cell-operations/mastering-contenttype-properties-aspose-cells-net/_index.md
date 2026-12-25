@@ -141,16 +141,21 @@ Agora você domina a adição e o gerenciamento de Propriedades de ContentType c
 Pronto para aprimorar suas soluções em Excel? Implemente esta solução no seu próximo projeto e veja a diferença!
 
 ## Seção de perguntas frequentes
-1. **O que é uma propriedade ContentType em Aspose.Cells para .NET?**
-   - É uma propriedade personalizada que você pode adicionar a uma pasta de trabalho do Excel para metadados ou gerenciamento de informações adicionais.
-2. **Posso usar propriedades ContentType com outras linguagens de programação suportadas pelo Aspose.Cells?**
-   - Sim, funcionalidades semelhantes estão disponíveis em várias linguagens de programação, como Java e C++.
-3. **Como lidar com erros ao adicionar propriedades ContentType?**
-   - Envolva seu código em blocos try-catch para gerenciar exceções com elegância.
-4. **Qual é o número máximo de propriedades ContentType permitidas por pasta de trabalho?**
-   - Não há um limite específico, mas certifique-se de que eles sejam usados criteriosamente por questões de desempenho.
-5. **Posso remover propriedades de ContentType de uma pasta de trabalho existente?**
-   - Sim, você pode usar métodos fornecidos pelo Aspose.Cells para excluir ou modificar essas propriedades.
+
+**O que é uma propriedade ContentType em Aspose.Cells para .NET?**  
+É uma propriedade personalizada que você pode adicionar a uma pasta de trabalho do Excel para metadados ou gerenciamento de informações adicionais.
+
+**Posso usar propriedades ContentType com outras linguagens de programação suportadas pelo Aspose.Cells?**  
+Sim, funcionalidades semelhantes estão disponíveis em várias linguagens de programação, como Java e C++.
+
+**Como lidar com erros ao adicionar propriedades ContentType?**  
+Envolva seu código em blocos try-catch para gerenciar exceções com elegância.
+
+**Qual é o número máximo de propriedades ContentType permitidas por pasta de trabalho?**  
+Não há um limite específico, mas certifique-se de que eles sejam usados criteriosamente por questões de desempenho.
+
+**Posso remover propriedades de ContentType de uma pasta de trabalho existente?**  
+Sim, você pode usar métodos fornecidos pelo Aspose.Cells para excluir ou modificar essas propriedades.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/cells/net/)

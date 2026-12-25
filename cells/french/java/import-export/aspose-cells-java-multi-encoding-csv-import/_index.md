@@ -123,16 +123,21 @@ Nous avons exploré comment Aspose.Cells Java simplifie la gestion des fichiers 
 Essayez de mettre en œuvre cette solution dès aujourd’hui et rationalisez vos processus d’importation de données !
 
 ## Section FAQ
-1. **Que faire si mon fichier CSV ne se charge pas correctement ?**
-   - Assurer `setMultiEncoded(true)` est utilisé si le fichier contient plusieurs encodages.
-2. **Puis-je gérer différents formats de fichiers avec Aspose.Cells ?**
-   - Oui, Aspose.Cells prend en charge une variété de formats, notamment XLSX, CSV, etc.
-3. **Existe-t-il une différence de performances entre l’utilisation de TxtLoadOptions pour les fichiers à encodage unique et à encodage multiple ?**
-   - Les options multi-codées peuvent légèrement augmenter le temps de traitement en raison de la détection d'encodage supplémentaire, mais sont nécessaires pour une interprétation correcte des données.
-4. **Puis-je utiliser Aspose.Cells sans licence ?**
-   - Un essai gratuit est disponible et vous pouvez également demander une licence temporaire.
-5. **Où puis-je trouver plus d’exemples d’utilisation d’Aspose.Cells avec Java ?**
-   - Visitez le [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/java/) et explorez divers exemples de code.
+
+**Que faire si mon fichier CSV ne se charge pas correctement ?**  
+Assurer `setMultiEncoded(true)` est utilisé si le fichier contient plusieurs encodages.
+
+**Puis-je gérer différents formats de fichiers avec Aspose.Cells ?**  
+Oui, Aspose.Cells prend en charge une variété de formats, notamment XLSX, CSV, etc.
+
+**Existe-t-il une différence de performances entre l’utilisation de TxtLoadOptions pour les fichiers à encodage unique et à encodage multiple ?**  
+Les options multi-codées peuvent légèrement augmenter le temps de traitement en raison de la détection d'encodage supplémentaire, mais sont nécessaires pour une interprétation correcte des données.
+
+**Puis-je utiliser Aspose.Cells sans licence ?**  
+Un essai gratuit est disponible et vous pouvez également demander une licence temporaire.
+
+**Où puis-je trouver plus d’exemples d’utilisation d’Aspose.Cells avec Java ?**  
+Visitez le [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/java/) et explorez divers exemples de code.
 
 ## Ressources
 - **Documentation**: [Référence de l'API Java Aspose.Cells](https://reference.aspose.com/cells/java/)

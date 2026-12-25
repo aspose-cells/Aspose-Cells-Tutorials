@@ -144,20 +144,20 @@ További felfedezéshez érdemes lehet kipróbálni az Aspose.Cells fejlettebb f
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells?**
-   - Az Aspose.Cells egy olyan függvénykönyvtár, amely lehetővé teszi a Java alkalmazások számára az Excel fájlok programozott olvasását, írását és kezelését.
+**Mi az Aspose.Cells?**  
+Az Aspose.Cells egy olyan függvénykönyvtár, amely lehetővé teszi a Java alkalmazások számára az Excel fájlok programozott olvasását, írását és kezelését.
 
-2. **Importálhatok adatokat több munkalapra?**
-   - Igen, bármelyik munkalapot elérheti az indexe vagy a neve alapján, és használhatja a `importArrayList` módszer ennek megfelelően.
+**Importálhatok adatokat több munkalapra?**  
+Igen, bármelyik munkalapot elérheti az indexe vagy a neve alapján, és használhatja a `importArrayList` módszer ennek megfelelően.
 
-3. **Van támogatás más gyűjteményekhez is az ArrayList mellett?**
-   - Az Aspose.Cells támogatja az importálást különféle Java gyűjteményekből, például List, Vector stb.
+**Van támogatás más gyűjteményekhez is az ArrayList mellett?**  
+Az Aspose.Cells támogatja az importálást különféle Java gyűjteményekből, például List, Vector stb.
 
-4. **Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells segítségével?**
-   - Optimalizálja a JVM beállításait és dolgozza fel az adatokat kötegekben a memória hatékony kezelése érdekében.
+**Hogyan kezelhetek nagy adathalmazokat az Aspose.Cells segítségével?**  
+Optimalizálja a JVM beállításait és dolgozza fel az adatokat kötegekben a memória hatékony kezelése érdekében.
 
-5. **Hol kérhetek segítséget, ha problémákba ütközöm?**
-   - Látogassa meg a [Aspose támogatói fórum](https://forum.aspose.com/c/cells/9) segítséget kérni a közösség tagjaitól és a szakértőktől.
+**Hol kérhetek segítséget, ha problémákba ütközöm?**  
+Látogassa meg a [Aspose támogatói fórum](https://forum.aspose.com/c/cells/9) segítséget kérni a közösség tagjaitól és a szakértőktől.
 
 ## Erőforrás
 

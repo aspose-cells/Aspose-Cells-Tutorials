@@ -122,16 +122,21 @@ Siguiendo esta guía, ha aprendido a borrar todos los saltos de página en una h
 Te animamos a probar esta solución y a explorar las amplias capacidades de Aspose.Cells. ¡Que disfrutes programando!
 
 ## Sección de preguntas frecuentes
-1. **¿Qué es Aspose.Cells para .NET?**
-   - Una potente biblioteca para manipular programáticamente archivos de Excel usando C#.
-2. **¿Cómo instalo Aspose.Cells en mi proyecto?**
-   - Utilice la CLI de .NET o el Administrador de paquetes para agregarlo como una dependencia.
-3. **¿Puedo utilizar Aspose.Cells sin comprar una licencia?**
-   - Sí, comience con una prueba gratuita u obtenga una licencia temporal para acceso extendido.
-4. **¿Este método es compatible con todas las versiones de archivos Excel?**
-   - Sí, Aspose.Cells admite varios formatos, incluidos .xls y .xlsx.
-5. **¿Qué pasa si encuentro errores al guardar el archivo?**
-   - Asegúrese de que las rutas de directorio sean correctas y verifique que haya suficientes permisos de escritura.
+
+**¿Qué es Aspose.Cells para .NET?**  
+Una potente biblioteca para manipular programáticamente archivos de Excel usando C#.
+
+**¿Cómo instalo Aspose.Cells en mi proyecto?**  
+Utilice la CLI de .NET o el Administrador de paquetes para agregarlo como una dependencia.
+
+**¿Puedo utilizar Aspose.Cells sin comprar una licencia?**  
+Sí, comience con una prueba gratuita u obtenga una licencia temporal para acceso extendido.
+
+**¿Este método es compatible con todas las versiones de archivos Excel?**  
+Sí, Aspose.Cells admite varios formatos, incluidos .xls y .xlsx.
+
+**¿Qué pasa si encuentro errores al guardar el archivo?**  
+Asegúrese de que las rutas de directorio sean correctas y verifique que haya suficientes permisos de escritura.
 
 ## Recursos
 - **Documentación:** [Documentación de Aspose.Cells](https://reference.aspose.com/cells/net/)

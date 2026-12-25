@@ -166,20 +166,20 @@ Aby lepiej poznać możliwości Aspose.Cells, rozważ eksperymentowanie z innymi
 
 ## Sekcja FAQ
 
-1. **Czy mogę połączyć wiele nieruchomości z tym samym zakresem?**
-   - Tak, w pliku Excel można powiązać kilka właściwości z jednym obszarem zawartości.
+**Czy mogę połączyć wiele nieruchomości z tym samym zakresem?**  
+Tak, w pliku Excel można powiązać kilka właściwości z jednym obszarem zawartości.
 
-2. **Co się stanie, jeśli mój powiązany zakres zostanie usunięty?**
-   - Właściwość pozostanie na swoim miejscu, ale utraci swoje dynamiczne powiązanie do czasu ponownego połączenia z istniejącym zakresem.
+**Co się stanie, jeśli mój powiązany zakres zostanie usunięty?**  
+Właściwość pozostanie na swoim miejscu, ale utraci swoje dynamiczne powiązanie do czasu ponownego połączenia z istniejącym zakresem.
 
-3. **Jak usunąć łącze z właściwości dokumentu?**
-   - Wystarczy ustawić właściwość `IsLinkedToContent` przypisać `false`.
+**Jak usunąć łącze z właściwości dokumentu?**  
+Wystarczy ustawić właściwość `IsLinkedToContent` przypisać `false`.
 
-4. **Czy można to zautomatyzować dla wielu plików jednocześnie?**
-   - Tak, poprzez iterację po katalogu plików Excela i zastosowanie tej samej logiki łączenia.
+**Czy można to zautomatyzować dla wielu plików jednocześnie?**  
+Tak, poprzez iterację po katalogu plików Excela i zastosowanie tej samej logiki łączenia.
 
-5. **Jakie są długie słowa kluczowe związane z właściwościami łączenia Aspose.Cells .NET?**
-   - „Aspose.Cells dynamic document property linking”, „Automatyzacja właściwości zakresu zawartości programu Excel za pomocą Aspose”.
+**Jakie są długie słowa kluczowe związane z właściwościami łączenia Aspose.Cells .NET?**  
+„Aspose.Cells dynamic document property linking”, „Automatyzacja właściwości zakresu zawartości programu Excel za pomocą Aspose”.
 
 ## Zasoby
 

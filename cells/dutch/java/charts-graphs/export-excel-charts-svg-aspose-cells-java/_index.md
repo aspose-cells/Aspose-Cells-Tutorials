@@ -129,16 +129,21 @@ In deze tutorial hebben we behandeld hoe je Excel-grafieken naar SVG exporteert 
 Probeer deze functie vandaag nog uit en verbeter uw Java-gebaseerde gegevensverwerkingsmogelijkheden!
 
 ## FAQ-sectie
-1. **Wat is SVG en waarom zou je het gebruiken voor grafieken?**
-   - SVG (Scalable Vector Graphics) zorgt ervoor dat afbeeldingen op elke schaal duidelijk zichtbaar blijven. Hierdoor zijn ze ideaal voor grafieken die op verschillende apparaten of afdrukmedia worden bekeken.
-2. **Kan ik meerdere grafieken uit één Excel-bestand exporteren met Aspose.Cells?**
-   - Ja, u kunt door de grafiekverzameling in een werkblad itereren om elke grafiek afzonderlijk te exporteren.
-3. **Hoe ga ik om met grote datasets bij het exporteren van grafieken?**
-   - Optimaliseer door alleen essentiële gegevens te verwerken en maak gebruik van Java's geheugenbeheerpraktijken voor efficiëntie.
-4. **Is Aspose.Cells gratis te gebruiken?**
-   - Er is een proeflicentie beschikbaar, maar voor commercieel gebruik moet u een volledige licentie aanschaffen.
-5. **Kan deze methode gebruikt worden in webapplicaties?**
-   - Absoluut! Geëxporteerde SVG's kunnen eenvoudig worden geïntegreerd in HTML-pagina's of andere webtechnologieën.
+
+**Wat is SVG en waarom zou je het gebruiken voor grafieken?**  
+SVG (Scalable Vector Graphics) zorgt ervoor dat afbeeldingen op elke schaal duidelijk zichtbaar blijven. Hierdoor zijn ze ideaal voor grafieken die op verschillende apparaten of afdrukmedia worden bekeken.
+
+**Kan ik meerdere grafieken uit één Excel-bestand exporteren met Aspose.Cells?**  
+Ja, u kunt door de grafiekverzameling in een werkblad itereren om elke grafiek afzonderlijk te exporteren.
+
+**Hoe ga ik om met grote datasets bij het exporteren van grafieken?**  
+Optimaliseer door alleen essentiële gegevens te verwerken en maak gebruik van Java's geheugenbeheerpraktijken voor efficiëntie.
+
+**Is Aspose.Cells gratis te gebruiken?**  
+Er is een proeflicentie beschikbaar, maar voor commercieel gebruik moet u een volledige licentie aanschaffen.
+
+**Kan deze methode gebruikt worden in webapplicaties?**  
+Absoluut! Geëxporteerde SVG's kunnen eenvoudig worden geïntegreerd in HTML-pagina's of andere webtechnologieën.
 
 ## Bronnen
 - **Documentatie:** [Aspose.Cells Java-referentie](https://reference.aspose.com/cells/java/)

@@ -153,16 +153,21 @@ Bây giờ bạn đã biết cách tải, cấu hình và in sổ làm việc Ex
 Hãy thử triển khai các giải pháp này ngay hôm nay và xem chúng có thể cách mạng hóa quy trình xử lý dữ liệu của bạn như thế nào!
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để tôi có được giấy phép tạm thời cho Aspose.Cells?**
-   - Ghé thăm [Trang Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/), điền vào mẫu và làm theo hướng dẫn.
-2. **Tôi có thể in trên nhiều máy in khác nhau bằng Aspose.Cells không?**
-   - Có, hãy chỉ định bất kỳ tên máy in nào đã cài đặt trong `ToPrinter` phương pháp.
-3. **Aspose.Cells hỗ trợ những định dạng hình ảnh nào để in?**
-   - Các định dạng như PNG, JPEG, BMP và TIFF được hỗ trợ thông qua `ImageOrPrintOptions`.
-4. **Làm thế nào để khắc phục sự cố đường dẫn tệp trong dự án của tôi?**
-   - Xác minh rằng thư mục nguồn của bạn được thiết lập chính xác và có thể truy cập được từ ứng dụng.
-5. **Có thể tích hợp Aspose.Cells với các dịch vụ đám mây không?**
-   - Có, hãy khám phá các khả năng tích hợp bằng cách sử dụng API đám mây của Aspose để có các giải pháp có khả năng mở rộng hơn.
+
+**Làm thế nào để tôi có được giấy phép tạm thời cho Aspose.Cells?**  
+Ghé thăm [Trang Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/), điền vào mẫu và làm theo hướng dẫn.
+
+**Tôi có thể in trên nhiều máy in khác nhau bằng Aspose.Cells không?**  
+Có, hãy chỉ định bất kỳ tên máy in nào đã cài đặt trong `ToPrinter` phương pháp.
+
+**Aspose.Cells hỗ trợ những định dạng hình ảnh nào để in?**  
+Các định dạng như PNG, JPEG, BMP và TIFF được hỗ trợ thông qua `ImageOrPrintOptions`.
+
+**Làm thế nào để khắc phục sự cố đường dẫn tệp trong dự án của tôi?**  
+Xác minh rằng thư mục nguồn của bạn được thiết lập chính xác và có thể truy cập được từ ứng dụng.
+
+**Có thể tích hợp Aspose.Cells với các dịch vụ đám mây không?**  
+Có, hãy khám phá các khả năng tích hợp bằng cách sử dụng API đám mây của Aspose để có các giải pháp có khả năng mở rộng hơn.
 
 ## Tài nguyên
 - [Tài liệu Aspose](https://reference.aspose.com/cells/net/)

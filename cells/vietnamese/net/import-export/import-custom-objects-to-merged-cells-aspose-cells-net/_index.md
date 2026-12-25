@@ -155,20 +155,20 @@ Bằng cách làm theo hướng dẫn này, bạn đã học được cách nh�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Tôi có thể nhập đối tượng vào các ô chưa được hợp nhất không?**
-   - Vâng, điều chỉnh `ImportTableOptions` theo đó bỏ qua việc kiểm tra ô đã hợp nhất.
-   
-2. **Làm thế nào để xử lý các tập dữ liệu lớn bằng Aspose.Cells?**
-   - Sử dụng API phát trực tuyến để xử lý hiệu quả các tệp Excel lớn.
+**Tôi có thể nhập đối tượng vào các ô chưa được hợp nhất không?**  
+Vâng, điều chỉnh `ImportTableOptions` theo đó bỏ qua việc kiểm tra ô đã hợp nhất.
 
-3. **Nếu kiểu dữ liệu của tôi không khớp với các cột mẫu thì sao?**
-   - Đảm bảo các thuộc tính đối tượng tùy chỉnh của bạn phù hợp với định dạng dữ liệu mong muốn trong Excel.
+**Làm thế nào để xử lý các tập dữ liệu lớn bằng Aspose.Cells?**  
+Sử dụng API phát trực tuyến để xử lý hiệu quả các tệp Excel lớn.
 
-4. **Có giới hạn số lượng đối tượng tôi có thể nhập không?**
-   - Hiệu suất có thể thay đổi tùy theo tài nguyên hệ thống; trước tiên hãy thử nghiệm với các tập dữ liệu mẫu.
+**Nếu kiểu dữ liệu của tôi không khớp với các cột mẫu thì sao?**  
+Đảm bảo các thuộc tính đối tượng tùy chỉnh của bạn phù hợp với định dạng dữ liệu mong muốn trong Excel.
 
-5. **Làm thế nào để khắc phục lỗi trong quá trình nhập?**
-   - Kiểm tra tính toàn vẹn của mẫu và đảm bảo cấu hình đúng `ImportTableOptions`.
+**Có giới hạn số lượng đối tượng tôi có thể nhập không?**  
+Hiệu suất có thể thay đổi tùy theo tài nguyên hệ thống; trước tiên hãy thử nghiệm với các tập dữ liệu mẫu.
+
+**Làm thế nào để khắc phục lỗi trong quá trình nhập?**  
+Kiểm tra tính toàn vẹn của mẫu và đảm bảo cấu hình đúng `ImportTableOptions`.
 
 ## Tài nguyên
 

@@ -136,16 +136,21 @@ Trong hướng dẫn này, chúng tôi đã khám phá cách đặt ảnh nền 
 **Các bước tiếp theo**: Khám phá thêm các tùy chọn tùy chỉnh với Aspose.Cells hoặc thử tích hợp tính năng này vào các dự án hiện tại của bạn.
 
 ## Phần Câu hỏi thường gặp
-1. **Làm thế nào để sử dụng Aspose.Cells cho các tệp Excel lớn?**
-   - Tối ưu hóa việc sử dụng bộ nhớ bằng cách sử dụng `Workbook` các đối tượng một cách hiệu quả và giảm thiểu kích thước hình ảnh.
-2. **Tôi có thể đặt hình nền cho nhiều trang tính cùng một lúc không?**
-   - Có, hãy lặp lại bộ sưu tập bảng tính và áp dụng hình ảnh khi cần.
-3. **Những định dạng nào được hỗ trợ cho hình nền?**
-   - Các định dạng hình ảnh phổ biến như PNG, JPEG và BMP đều được hỗ trợ.
-4. **Làm thế nào để khắc phục lỗi trong Aspose.Cells Java?**
-   - Kiểm tra nhật ký và đảm bảo môi trường của bạn đáp ứng mọi yêu cầu thiết lập.
-5. **Có giới hạn kích thước tệp Excel khi sử dụng Aspose.Cells không?**
-   - Mặc dù hiệu suất có thể giảm khi xử lý các tệp rất lớn, nhưng không có giới hạn cứng nào; hãy tối ưu hóa để có kết quả tốt hơn.
+
+**Làm thế nào để sử dụng Aspose.Cells cho các tệp Excel lớn?**  
+Tối ưu hóa việc sử dụng bộ nhớ bằng cách sử dụng `Workbook` các đối tượng một cách hiệu quả và giảm thiểu kích thước hình ảnh.
+
+**Tôi có thể đặt hình nền cho nhiều trang tính cùng một lúc không?**  
+Có, hãy lặp lại bộ sưu tập bảng tính và áp dụng hình ảnh khi cần.
+
+**Những định dạng nào được hỗ trợ cho hình nền?**  
+Các định dạng hình ảnh phổ biến như PNG, JPEG và BMP đều được hỗ trợ.
+
+**Làm thế nào để khắc phục lỗi trong Aspose.Cells Java?**  
+Kiểm tra nhật ký và đảm bảo môi trường của bạn đáp ứng mọi yêu cầu thiết lập.
+
+**Có giới hạn kích thước tệp Excel khi sử dụng Aspose.Cells không?**  
+Mặc dù hiệu suất có thể giảm khi xử lý các tệp rất lớn, nhưng không có giới hạn cứng nào; hãy tối ưu hóa để có kết quả tốt hơn.
 
 ## Tài nguyên
 - [Tài liệu Java Aspose.Cells](https://reference.aspose.com/cells/java/)

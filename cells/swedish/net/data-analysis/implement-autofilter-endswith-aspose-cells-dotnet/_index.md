@@ -130,16 +130,21 @@ Du har nu lärt dig hur du implementerar Excel Autofilter "EndsWith" med Aspose.
 Som nästa steg, experimentera med olika filterkriterier eller integrera den här funktionen i större applikationer för att se hur det kan effektivisera dina arbetsflöden.
 
 ## FAQ-sektion
-1. **Kan jag använda autofilter för andra kolumner än den första?**
-   - Ja! Justera kolumnindexet i `worksheet.AutoFilter.Custom(0,...)` följaktligen.
-2. **Hur tillämpar jag flera filterkriterier samtidigt?**
-   - Använd `Add` metod för att kombinera olika filter med hjälp av logiska operatorer som OCH/ELLER.
-3. **Vad händer om min datamängd är exceptionellt stor?**
-   - Överväg att bearbeta data i bitar eller optimera din filterlogik för prestanda.
-4. **Är Aspose.Cells gratis att använda?**
-   - Det finns en gratis provperiod tillgänglig, men åtkomst till alla funktioner kräver en licens.
-5. **Kan jag använda filter utan att veta den exakta stränglängden?**
-   - Autofilter är utformat för att fungera med specifika kriterier som "EndsWith", så se till att dina kriterier matchar förväntade datamönster.
+
+**Kan jag använda autofilter för andra kolumner än den första?**  
+Ja! Justera kolumnindexet i `worksheet.AutoFilter.Custom(0,...)` följaktligen.
+
+**Hur tillämpar jag flera filterkriterier samtidigt?**  
+Använd `Add` metod för att kombinera olika filter med hjälp av logiska operatorer som OCH/ELLER.
+
+**Vad händer om min datamängd är exceptionellt stor?**  
+Överväg att bearbeta data i bitar eller optimera din filterlogik för prestanda.
+
+**Är Aspose.Cells gratis att använda?**  
+Det finns en gratis provperiod tillgänglig, men åtkomst till alla funktioner kräver en licens.
+
+**Kan jag använda filter utan att veta den exakta stränglängden?**  
+Autofilter är utformat för att fungera med specifika kriterier som "EndsWith", så se till att dina kriterier matchar förväntade datamönster.
 
 ## Resurser
 För vidare utforskning och stöd:

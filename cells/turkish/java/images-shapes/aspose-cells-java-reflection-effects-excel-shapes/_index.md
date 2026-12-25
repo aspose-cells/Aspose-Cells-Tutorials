@@ -159,16 +159,21 @@ Aspose.Cells for Java kullanarak Excel şekillerinde yansıma efektlerini nasıl
 Bu çözümü bir sonraki projenizde uygulamayı deneyin ve Excel dosyalarınızın ne kadar iyileştiğini görün!
 
 ## SSS Bölümü
-1. **Tek bir şekle birden fazla yansıma efekti uygulayabilir miyim?**
-   - Evet, aynı şekil örneğini ihtiyaç duyduğunuzda farklı ayarlarla değiştirebilirsiniz.
-2. **Java için Aspose.Cells'i kullanmanın sınırlamaları nelerdir?**
-   - Aspose.Cells güçlü bir yazılım olmasına rağmen tam işlevsellik ve gelişmiş özellikleri desteklemek için lisans gerektirebilir.
-3. **Yansıma kodumdaki hataları nasıl hallederim?**
-   - İstisnaları yönetmek ve dosya yollarınızın ve dizinlerinizin doğru olduğundan emin olmak için try-catch bloklarını kullanın.
-4. **Yansıma efektlerinin birden fazla şekle uygulanmasını otomatikleştirmek mümkün müdür?**
-   - Evet, şekil koleksiyonları arasında dolaşın ve ayarları programlı olarak uygulayın.
-5. **Aspose.Cells için daha fazla örneği nerede bulabilirim?**
-   - Keşfetmek [Aspose belgeleri](https://reference.aspose.com/cells/java/) ve ek kaynaklar ve destek için topluluk forumları.
+
+**Tek bir şekle birden fazla yansıma efekti uygulayabilir miyim?**  
+Evet, aynı şekil örneğini ihtiyaç duyduğunuzda farklı ayarlarla değiştirebilirsiniz.
+
+**Java için Aspose.Cells'i kullanmanın sınırlamaları nelerdir?**  
+Aspose.Cells güçlü bir yazılım olmasına rağmen tam işlevsellik ve gelişmiş özellikleri desteklemek için lisans gerektirebilir.
+
+**Yansıma kodumdaki hataları nasıl hallederim?**  
+İstisnaları yönetmek ve dosya yollarınızın ve dizinlerinizin doğru olduğundan emin olmak için try-catch bloklarını kullanın.
+
+**Yansıma efektlerinin birden fazla şekle uygulanmasını otomatikleştirmek mümkün müdür?**  
+Evet, şekil koleksiyonları arasında dolaşın ve ayarları programlı olarak uygulayın.
+
+**Aspose.Cells için daha fazla örneği nerede bulabilirim?**  
+Keşfetmek [Aspose belgeleri](https://reference.aspose.com/cells/java/) ve ek kaynaklar ve destek için topluluk forumları.
 
 ## Kaynaklar
 - **Belgeler:** [Java için Aspose.Cells Belgeleri](https://reference.aspose.com/cells/java/)

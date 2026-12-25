@@ -163,16 +163,21 @@ Genom att följa den här guiden har du lärt dig hur du låser upp kolumner, l�
 För att utforska Aspose.Cells möjligheter ytterligare, överväg att fördjupa dig i mer avancerade funktioner som att skapa diagram eller PDF-konvertera. Implementera dessa lösningar i dina projekt idag!
 
 ## FAQ-sektion
-1. **Hur låser jag upp en specifik kolumn istället för alla?**
-   - Justera loopvillkoret för att rikta in sig på specifika kolumner efter deras index.
-2. **Kan jag använda villkorsstyrd formatering när jag låser upp celler?**
-   - Ja, använd Aspose.Cells omfattande stylingalternativ tillsammans med cellupplåsning.
-3. **Vilka är skillnaderna mellan `ProtectionType` inställningar?**
-   - Varje typ begränsar olika åtgärder (t.ex. redigering av innehåll kontra infogning av rader).
-4. **Hur kan jag optimera minnesanvändningen med stora arbetsböcker?**
-   - Implementera lata lastningstekniker och kassera föremål när de inte används.
-5. **Finns det ett sätt att tillämpa skydd utan att ändra cellformat?**
-   - Använd `Protect` metod direkt på kalkylbladsobjekt, och kringgår stiländringar.
+
+**Hur låser jag upp en specifik kolumn istället för alla?**  
+Justera loopvillkoret för att rikta in sig på specifika kolumner efter deras index.
+
+**Kan jag använda villkorsstyrd formatering när jag låser upp celler?**  
+Ja, använd Aspose.Cells omfattande stylingalternativ tillsammans med cellupplåsning.
+
+**Vilka är skillnaderna mellan `ProtectionType` inställningar?**  
+Varje typ begränsar olika åtgärder (t.ex. redigering av innehåll kontra infogning av rader).
+
+**Hur kan jag optimera minnesanvändningen med stora arbetsböcker?**  
+Implementera lata lastningstekniker och kassera föremål när de inte används.
+
+**Finns det ett sätt att tillämpa skydd utan att ändra cellformat?**  
+Använd `Protect` metod direkt på kalkylbladsobjekt, och kringgår stiländringar.
 
 ## Resurser
 För vidare läsning och resurser:

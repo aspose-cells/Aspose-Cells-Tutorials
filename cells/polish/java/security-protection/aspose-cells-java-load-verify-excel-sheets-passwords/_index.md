@@ -133,16 +133,21 @@ Dzięki temu przewodnikowi nauczyłeś się, jak ładować skoroszyt programu Ex
 **Następne kroki:** Poznaj dodatkowe funkcje oferowane przez Aspose.Cells, aby jeszcze bardziej udoskonalić funkcjonalność swojej aplikacji. Spróbuj wdrożyć to rozwiązanie w projekcie już dziś!
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.Cells dla Java?**
-   Potężna biblioteka umożliwiająca programistom pracę z plikami Excela programowo, bez konieczności instalowania pakietu Microsoft Office.
-2. **Jak wydajnie obsługiwać duże pliki Excela?**
-   Użyj metod takich jak `Workbook.setMemorySetting()` aby efektywnie zarządzać wykorzystaniem pamięci podczas pracy z dużymi plikami.
-3. **Czy Aspose.Cells może działać na dowolnej platformie Java?**
-   Tak, jest kompatybilny ze wszystkimi głównymi platformami Java, w tym JDK 8 i nowszymi.
-4. **Jakie są korzyści z programowego weryfikowania haseł do arkuszy kalkulacyjnych?**
-   Zwiększa bezpieczeństwo danych, zapewniając dostęp wyłącznie upoważnionym osobom do chronionych arkuszy.
-5. **Jak zintegrować Aspose.Cells z innymi systemami?**
-   Użyj rozbudowanego interfejsu API, aby połączyć się z bazami danych lub usługami sieciowymi i uzyskać kompleksowe rozwiązania w zakresie zarządzania danymi.
+
+**Czym jest Aspose.Cells dla Java?**  
+Potężna biblioteka umożliwiająca programistom pracę z plikami Excela programowo, bez konieczności instalowania pakietu Microsoft Office.
+
+**Jak wydajnie obsługiwać duże pliki Excela?**  
+Użyj metod takich jak `Workbook.setMemorySetting()` aby efektywnie zarządzać wykorzystaniem pamięci podczas pracy z dużymi plikami.
+
+**Czy Aspose.Cells może działać na dowolnej platformie Java?**  
+Tak, jest kompatybilny ze wszystkimi głównymi platformami Java, w tym JDK 8 i nowszymi.
+
+**Jakie są korzyści z programowego weryfikowania haseł do arkuszy kalkulacyjnych?**  
+Zwiększa bezpieczeństwo danych, zapewniając dostęp wyłącznie upoważnionym osobom do chronionych arkuszy.
+
+**Jak zintegrować Aspose.Cells z innymi systemami?**  
+Użyj rozbudowanego interfejsu API, aby połączyć się z bazami danych lub usługami sieciowymi i uzyskać kompleksowe rozwiązania w zakresie zarządzania danymi.
 
 ## Zasoby
 - **Dokumentacja:** [Aspose.Cells Dokumentacja Java](https://reference.aspose.com/cells/java/)

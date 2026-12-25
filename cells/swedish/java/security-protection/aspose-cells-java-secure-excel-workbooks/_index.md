@@ -140,13 +140,18 @@ När du använder Aspose.Cells för Java:
 den här handledningen har du lärt dig hur du säkrar dina Excel-arbetsböcker med Aspose.Cells för Java. Genom att använda lösenordsskydd och kryptering kan du skydda känslig information effektivt. För vidare utforskning kan du experimentera med andra funktioner i Aspose.Cells eller integrera det i större applikationer. Lycka till med kodningen!
 
 ## FAQ-sektion
-1. **Vad är syftet med att ställa in ett lösenord i en Excel-arbetsbok?**
-   - Att ange ett lösenord begränsar åtkomsten till arbetsboken, vilket säkerställer att endast behöriga användare kan öppna och visa dess innehåll.
-2. **Hur förbättrar kryptering säkerheten i arbetsböcker?**
-   - Kryptering omvandlar data till ett format som är oläsligt utan dekrypteringsnycklar, vilket skyddar data från obehörig åtkomst även om filer avlyssnas eller stjäls.
-3. **Kan jag använda Aspose.Cells för Java i kommersiella projekt?**
-   - Ja, Aspose.Cells kan användas kommersiellt med lämplig licens som köpts från [Aspose](https://purchase.aspose.com/buy).
-4. **Vad ska jag göra om min arbetsbok inte sparas efter kryptering?**
-   - Se till att alla sökvägar är korrekt angivna och att du har skrivbehörighet för din utdatakatalog.
-5. **Är Aspose.Cells kompatibelt med olika versioner av Excel-filer?**
-   - Ja, Aspose.Cells stöder ett brett utbud av Excel-filformat, inklusive äldre versioner som `.xls` och nyare sådana som `.xlsx`.
+
+**Vad är syftet med att ställa in ett lösenord i en Excel-arbetsbok?**  
+Att ange ett lösenord begränsar åtkomsten till arbetsboken, vilket säkerställer att endast behöriga användare kan öppna och visa dess innehåll.
+
+**Hur förbättrar kryptering säkerheten i arbetsböcker?**  
+Kryptering omvandlar data till ett format som är oläsligt utan dekrypteringsnycklar, vilket skyddar data från obehörig åtkomst även om filer avlyssnas eller stjäls.
+
+**Kan jag använda Aspose.Cells för Java i kommersiella projekt?**  
+Ja, Aspose.Cells kan användas kommersiellt med lämplig licens som köpts från [Aspose](https://purchase.aspose.com/buy).
+
+**Vad ska jag göra om min arbetsbok inte sparas efter kryptering?**  
+Se till att alla sökvägar är korrekt angivna och att du har skrivbehörighet för din utdatakatalog.
+
+**Är Aspose.Cells kompatibelt med olika versioner av Excel-filer?**  
+Ja, Aspose.Cells stöder ett brett utbud av Excel-filformat, inklusive äldre versioner som `.xls` och nyare sådana som `.xlsx`.

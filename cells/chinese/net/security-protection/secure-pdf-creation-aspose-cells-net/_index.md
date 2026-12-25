@@ -121,16 +121,22 @@ Console.WriteLine("SecurePDFDocuments executed successfully.");
 下一步包括探索 Aspose.Cells 的其他功能或将其集成到您现有的文档管理系统中。
 **号召性用语：** 立即开始实施这些技术来增强您的 PDF 文档的安全性！
 ## 常见问题解答部分
-1. **如何为 Aspose.Cells 设置临时许可证？**
-   - 访问 [Aspose 的临时许可证页面](https://purchase.aspose.com/temporary-license/) 并按照提供的说明进行操作。
-2. **我可以在不购买许可证的情况下使用 Aspose.Cells 吗？**
-   - 是的，你可以尝试一下他们的免费试用版 [发布页面](https://releases。aspose.com/cells/net/).
-3. **如果我遇到 .NET 版本的兼容性问题怎么办？**
-   - 确保您已安装最新版本的 Aspose.Cells 并检查 [Aspose 文档](https://reference.aspose.com/cells/net/) 了解具体的兼容性说明。
-4. **使用 Aspose.Cells 时文档大小有任何限制吗？**
-   - 虽然 Aspose.Cells 支持大文件，但请注意“性能考虑”部分中讨论的性能考虑。
-5. **如何将 Aspose.Cells 与其他系统（如 CRM）集成？**
-   - 利用 Aspose.Cells 的 API 自动生成安全文档并将其集成到您现有的工作流程中，以实现无缝数据处理。
+
+**如何为 Aspose.Cells 设置临时许可证？**  
+访问 [Aspose 的临时许可证页面](https://purchase.aspose.com/temporary-license/) 并按照提供的说明进行操作。
+
+**我可以在不购买许可证的情况下使用 Aspose.Cells 吗？**  
+是的，你可以尝试一下他们的免费试用版 [发布页面](https://releases。aspose.com/cells/net/).
+
+**如果我遇到 .NET 版本的兼容性问题怎么办？**  
+确保您已安装最新版本的 Aspose.Cells 并检查 [Aspose 文档](https://reference.aspose.com/cells/net/) 了解具体的兼容性说明。
+
+**使用 Aspose.Cells 时文档大小有任何限制吗？**  
+虽然 Aspose.Cells 支持大文件，但请注意“性能考虑”部分中讨论的性能考虑。
+
+**如何将 Aspose.Cells 与其他系统（如 CRM）集成？**  
+利用 Aspose.Cells 的 API 自动生成安全文档并将其集成到您现有的工作流程中，以实现无缝数据处理。
+
 ## 资源
 - **文档：** [Aspose.Cells .NET文档](https://reference.aspose.com/cells/net/)
 - **下载：** [Aspose.Cells 发布](https://releases.aspose.com/cells/net/)

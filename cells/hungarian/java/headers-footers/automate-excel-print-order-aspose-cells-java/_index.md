@@ -148,20 +148,20 @@ Megtanultad, hogyan automatizálhatod a nyomtatási sorrendek konfigurálását 
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells elsődleges felhasználása Java-ban?**
-   - Excel-fájlok programozott létrehozására, módosítására és kezelésére szolgál, anélkül, hogy telepíteni kellene a Microsoft Office-t.
+**Mi az Aspose.Cells elsődleges felhasználása Java-ban?**  
+Excel-fájlok programozott létrehozására, módosítására és kezelésére szolgál, anélkül, hogy telepíteni kellene a Microsoft Office-t.
 
-2. **Testreszabhatom a nyomtatási beállításokat több munkalaphoz?**
-   - Igen, iterálhatsz újra és újra `WorksheetCollection` konfigurációk egyenként vagy tömegesen történő alkalmazásához.
+**Testreszabhatom a nyomtatási beállításokat több munkalaphoz?**  
+Igen, iterálhatsz újra és újra `WorksheetCollection` konfigurációk egyenként vagy tömegesen történő alkalmazásához.
 
-3. **Hogyan kezeli hatékonyan az Aspose.Cells a nagy adathalmazokat?**
-   - Támogatja a memóriahatékony műveleteket és a kötegelt feldolgozási technikákat a nagy adathalmazok teljesítményromlás nélküli kezeléséhez.
+**Hogyan kezeli hatékonyan az Aspose.Cells a nagy adathalmazokat?**  
+Támogatja a memóriahatékony műveleteket és a kötegelt feldolgozási technikákat a nagy adathalmazok teljesítményromlás nélküli kezeléséhez.
 
-4. **Mi van, ha a nyomtatási sorrend beállításai nem a várt módon érvényesülnek?**
-   - Győződjön meg róla, hogy a helyes beállítást `PrintOrderType` és a munkafüzet mentése a módosítások után. Ellenőrizze az Excel-fájlokban az esetlegesen érvénytelen konfigurációkat.
+**Mi van, ha a nyomtatási sorrend beállításai nem a várt módon érvényesülnek?**  
+Győződjön meg róla, hogy a helyes beállítást `PrintOrderType` és a munkafüzet mentése a módosítások után. Ellenőrizze az Excel-fájlokban az esetlegesen érvénytelen konfigurációkat.
 
-5. **Alkalmas az Aspose.Cells webes alkalmazásokhoz?**
-   - Abszolút, úgy tervezték, hogy zökkenőmentesen működjön a szerveroldali Java környezetekkel.
+**Alkalmas az Aspose.Cells webes alkalmazásokhoz?**  
+Abszolút, úgy tervezték, hogy zökkenőmentesen működjön a szerveroldali Java környezetekkel.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/cells/java/)

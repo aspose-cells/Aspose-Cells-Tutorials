@@ -140,20 +140,20 @@ Volgende stappen kunnen bestaan uit het verkennen van geavanceerdere functies va
 
 ## FAQ-sectie
 
-1. **Wat is het doel van celvalidatie?**
-   - Om ervoor te zorgen dat de in cellen ingevoerde gegevens aan specifieke criteria voldoen, zodat de integriteit van de gegevens behouden blijft.
-   
-2. **Kan ik niet-decimale waarden valideren met Aspose.Cells?**
-   - Ja, u kunt verschillende soorten validaties toepassen en verifiëren, zoals tekstlengte of datumnotatie.
+**Wat is het doel van celvalidatie?**  
+Om ervoor te zorgen dat de in cellen ingevoerde gegevens aan specifieke criteria voldoen, zodat de integriteit van de gegevens behouden blijft.
 
-3. **Hoe ga ik om met meerdere validatieregels in één cel?**
-   - Gebruik de `ValidationCollection` om meerdere regels voor een bepaalde cel te beheren.
+**Kan ik niet-decimale waarden valideren met Aspose.Cells?**  
+Ja, u kunt verschillende soorten validaties toepassen en verifiëren, zoals tekstlengte of datumnotatie.
 
-4. **Welke licentieopties zijn beschikbaar voor Aspose.Cells?**
-   - Opties zijn onder andere gratis proefversies, tijdelijke licenties voor evaluatiedoeleinden en commerciële aankopen voor doorlopend gebruik.
+**Hoe ga ik om met meerdere validatieregels in één cel?**  
+Gebruik de `ValidationCollection` om meerdere regels voor een bepaalde cel te beheren.
 
-5. **Hoe optimaliseer ik de prestaties bij het werken met grote Excel-bestanden?**
-   - Beperk de toegang tot de benodigde gegevens, beheer het geheugen efficiënt en maak gebruik van de geoptimaliseerde methoden van Aspose.
+**Welke licentieopties zijn beschikbaar voor Aspose.Cells?**  
+Opties zijn onder andere gratis proefversies, tijdelijke licenties voor evaluatiedoeleinden en commerciële aankopen voor doorlopend gebruik.
+
+**Hoe optimaliseer ik de prestaties bij het werken met grote Excel-bestanden?**  
+Beperk de toegang tot de benodigde gegevens, beheer het geheugen efficiënt en maak gebruik van de geoptimaliseerde methoden van Aspose.
 
 ## Bronnen
 

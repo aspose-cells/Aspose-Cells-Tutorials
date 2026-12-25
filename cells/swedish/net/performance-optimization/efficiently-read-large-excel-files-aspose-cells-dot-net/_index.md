@@ -124,16 +124,21 @@ Genom att följa den här guiden har du lärt dig hur du effektivt läser stora 
 Implementera gärna den här lösningen i dina projekt och utforska Aspose.Cells fulla potential!
 
 ## FAQ-sektion
-1. **Hur hanterar Aspose.Cells mycket stora Excel-filer?**
-   - Den använder optimerade minnesinställningar för att ladda data effektivt utan att överbelasta systemresurser.
-2. **Vilka är några vanliga problem när man läser stora Excel-filer?**
-   - Problem kan inkludera långsamma bearbetningstider eller programkrascher på grund av otillräcklig minneshantering.
-3. **Kan jag använda Aspose.Cells i ett kommersiellt projekt?**
-   - Ja, efter att ha köpt lämplig licens från Asposes webbplats.
-4. **Är det nödvändigt att kassera objekt manuellt när man använder Aspose.Cells?**
-   - Det är god praxis att ringa `Dispose()` på objekt för att hantera minnet effektivt.
-5. **Hur kan jag ytterligare förbättra prestandan när jag arbetar med stora Excel-filer?**
-   - Överväg att endast ladda viktig data och använd den senaste versionen av Aspose.Cells för effektivitetsförbättringar.
+
+**Hur hanterar Aspose.Cells mycket stora Excel-filer?**  
+Den använder optimerade minnesinställningar för att ladda data effektivt utan att överbelasta systemresurser.
+
+**Vilka är några vanliga problem när man läser stora Excel-filer?**  
+Problem kan inkludera långsamma bearbetningstider eller programkrascher på grund av otillräcklig minneshantering.
+
+**Kan jag använda Aspose.Cells i ett kommersiellt projekt?**  
+Ja, efter att ha köpt lämplig licens från Asposes webbplats.
+
+**Är det nödvändigt att kassera objekt manuellt när man använder Aspose.Cells?**  
+Det är god praxis att ringa `Dispose()` på objekt för att hantera minnet effektivt.
+
+**Hur kan jag ytterligare förbättra prestandan när jag arbetar med stora Excel-filer?**  
+Överväg att endast ladda viktig data och använd den senaste versionen av Aspose.Cells för effektivitetsförbättringar.
 
 ## Resurser
 - **Dokumentation**: [Aspose.Cells .NET-dokumentation](https://reference.aspose.com/cells/net/)

@@ -134,20 +134,20 @@ Próbálja ki saját maga a megoldás bevezetését, és nézze meg, hogyan jav�
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells .NET-hez?**
-   - Egy hatékony függvénykönyvtár az Excel-fájlok programozott kezeléséhez, amely lehetővé teszi a fejlesztők számára munkalapok létrehozását, kezelését és megjelenítését .NET-alkalmazásokban.
+**Mi az Aspose.Cells .NET-hez?**  
+Egy hatékony függvénykönyvtár az Excel-fájlok programozott kezeléséhez, amely lehetővé teszi a fejlesztők számára munkalapok létrehozását, kezelését és megjelenítését .NET-alkalmazásokban.
 
-2. **Hogyan biztosíthatom, hogy a munkalapom tökéletesen illeszkedjen egy oldalra?**
-   - Használd ki a `FitToPagesWide` tulajdonság a méretezési számítások mellett a tartalom megfelelő beállításához.
+**Hogyan biztosíthatom, hogy a munkalapom tökéletesen illeszkedjen egy oldalra?**  
+Használd ki a `FitToPagesWide` tulajdonság a méretezési számítások mellett a tartalom megfelelő beállításához.
 
-3. **Az Aspose.Cells hatékonyan tudja kezelni a nagy Excel fájlokat?**
-   - Igen, teljesítményre optimalizált, olyan funkciókkal, amelyek az erőforrás-igényes feladatok hatékony kezelését szolgálják.
+**Az Aspose.Cells hatékonyan tudja kezelni a nagy Excel fájlokat?**  
+Igen, teljesítményre optimalizált, olyan funkciókkal, amelyek az erőforrás-igényes feladatok hatékony kezelését szolgálják.
 
-4. **Milyen licencelési lehetőségek érhetők el az Aspose.Cells-hez?**
-   - Ingyenes próbaverzióval kezdheted, majd szükség szerint ideiglenes vagy teljes licencre frissíthetsz.
+**Milyen licencelési lehetőségek érhetők el az Aspose.Cells-hez?**  
+Ingyenes próbaverzióval kezdheted, majd szükség szerint ideiglenes vagy teljes licencre frissíthetsz.
 
-5. **Hol találok további forrásokat az Aspose.Cells-szel kapcsolatban?**
-   - Látogassa meg a [hivatalos dokumentáció](https://reference.aspose.com/cells/net/) átfogó útmutatókért és példákért.
+**Hol találok további forrásokat az Aspose.Cells-szel kapcsolatban?**  
+Látogassa meg a [hivatalos dokumentáció](https://reference.aspose.com/cells/net/) átfogó útmutatókért és példákért.
 
 ## Erőforrás
 - **Dokumentáció**Részletes útmutatók itt: [Aspose dokumentáció](https://reference.aspose.com/cells/net/).

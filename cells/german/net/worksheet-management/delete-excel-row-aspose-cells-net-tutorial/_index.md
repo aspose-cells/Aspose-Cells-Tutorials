@@ -158,28 +158,23 @@ Um die Möglichkeiten von Aspose.Cells weiter zu erkunden, sollten Sie in die um
 
 ## FAQ-Bereich
 
-1. **Wie lösche ich mehrere Zeilen gleichzeitig?**
-   
-   Verwenden Sie die `DeleteRows` Methode, wobei der Startindex und die Anzahl der zu löschenden Zeilen angegeben werden:
-   ```csharp
+**Wie lösche ich mehrere Zeilen gleichzeitig?**  
+Verwenden Sie die `DeleteRows` Methode, wobei der Startindex und die Anzahl der zu löschenden Zeilen angegeben werden:
+```csharp
    worksheet.Cells.DeleteRows(2, 3); // Löscht 3 Zeilen beginnend mit Zeilenindex 2
    ```
 
-2. **Kann Aspose.Cells große Excel-Dateien effizient verarbeiten?**
-   
-   Ja, es ist auf Leistung mit effizienten Speicherverwaltungstechniken ausgelegt.
+**Kann Aspose.Cells große Excel-Dateien effizient verarbeiten?**  
+Ja, es ist auf Leistung mit effizienten Speicherverwaltungstechniken ausgelegt.
 
-3. **Welche Lizenzierungsoptionen gibt es für Aspose.Cells?**
-   
-   Sie können mit einer kostenlosen Testversion beginnen und Lizenzen entsprechend Ihren Anforderungen erwerben.
+**Welche Lizenzierungsoptionen gibt es für Aspose.Cells?**  
+Sie können mit einer kostenlosen Testversion beginnen und Lizenzen entsprechend Ihren Anforderungen erwerben.
 
-4. **Gibt es Support, wenn ich auf Probleme stoße?**
-   
-   Der [Aspose-Forum](https://forum.aspose.com/c/cells/9) ist eine hervorragende Ressource für Unterstützung und Gemeinschaftshilfe.
+**Gibt es Support, wenn ich auf Probleme stoße?**  
+Der [Aspose-Forum](https://forum.aspose.com/c/cells/9) ist eine hervorragende Ressource für Unterstützung und Gemeinschaftshilfe.
 
-5. **Wie formatiere ich Zellen nach dem Löschen von Zeilen?**
-   
-   Verwenden Sie die `Cells` -Eigenschaft, um nach Bedarf auf die Zellen Ihres Arbeitsblatts zuzugreifen und sie zu formatieren.
+**Wie formatiere ich Zellen nach dem Löschen von Zeilen?**  
+Verwenden Sie die `Cells` -Eigenschaft, um nach Bedarf auf die Zellen Ihres Arbeitsblatts zuzugreifen und sie zu formatieren.
 
 ## Ressourcen
 

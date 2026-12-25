@@ -126,16 +126,21 @@ public class Feature_SetTextOfChartLegend {
 **後續步驟**：嘗試在您的下一個專案中實施此解決方案或探索 Aspose.Cells 中提供的更多進階自訂選項。
 
 ## 常見問題部分
-1. **如何申請臨時駕照？**
-   - 訪問 [Aspose臨時許可證](https://purchase.aspose.com/temporary-license/) 頁面並按照說明將其應用到您的程式碼中。
-2. **我可以將此功能用於不同版本的 Excel 檔案嗎？**
-   - 是的，Aspose.Cells 支援各種 Excel 格式，包括 XLSX、XLS 等。
-3. **如果我的圖表索引不正確，我該怎麼辦？**
-   - 仔細檢查工作簿以確保您透過索引存取正確的圖表。
-4. **如何優化大型資料集的效能？**
-   - 考慮使用 Aspose.Cells 的串流選項並僅載入資料的必要部分。
-5. **在哪裡可以找到有關 Aspose.Cells 的更多文件？**
-   - 訪問 [Aspose 文檔](https://reference.aspose.com/cells/java/) 以獲得全面的指南和 API 參考。
+
+**如何申請臨時駕照？**  
+訪問 [Aspose臨時許可證](https://purchase.aspose.com/temporary-license/) 頁面並按照說明將其應用到您的程式碼中。
+
+**我可以將此功能用於不同版本的 Excel 檔案嗎？**  
+是的，Aspose.Cells 支援各種 Excel 格式，包括 XLSX、XLS 等。
+
+**如果我的圖表索引不正確，我該怎麼辦？**  
+仔細檢查工作簿以確保您透過索引存取正確的圖表。
+
+**如何優化大型資料集的效能？**  
+考慮使用 Aspose.Cells 的串流選項並僅載入資料的必要部分。
+
+**在哪裡可以找到有關 Aspose.Cells 的更多文件？**  
+訪問 [Aspose 文檔](https://reference.aspose.com/cells/java/) 以獲得全面的指南和 API 參考。
 
 ## 資源
 - **文件**：探索全部功能 [Aspose Cells Java 參考](https://reference。aspose.com/cells/java/).

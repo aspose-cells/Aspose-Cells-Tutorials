@@ -137,16 +137,21 @@ Excel dosya işleme yeteneklerinizi geliştirmek için grafik düzenleme veya fo
 **Harekete Geçme Çağrısı:** Bu çözümü bir sonraki projenizde uygulamayı deneyin ve iş akışınızı nasıl iyileştirdiğini görün!
 
 ## SSS Bölümü
-1. **Aspose.Cells Nedir?**
-   - Excel dosyalarını yönetmek için güçlü bir Java kütüphanesi; elektronik tabloları okuma, yazma ve değiştirme gibi özellikler sunuyor.
-2. **Aspose.Cells'i XLSB dışındaki diğer dosya formatlarıyla kullanabilir miyim?**
-   - Evet, XLSX, CSV vb. dahil olmak üzere birden fazla Excel formatını destekler.
-3. **SaveFormat.AUTO ile diğer kayıt biçimleri arasındaki fark nedir?**
-   - SaveFormat.AUTO, bir çalışma kitabını kaydederken orijinal dosya türüne göre kullanılacak en iyi biçimi otomatik olarak belirler.
-4. **Aspose.Cells'te büyük veri kümelerini nasıl işlerim?**
-   - Veri setini daha küçük parçalara bölün veya daha iyi performans için Java bellek ayarlarınızı optimize edin.
-5. **Aspose.Cells'i kullanmanın herhangi bir maliyeti var mı?**
-   - Ücretsiz deneme sürümü mevcut olmakla birlikte, sürekli kullanım için değerlendirme amaçlı lisans satın alınması veya geçici lisans edinilmesi gerekmektedir.
+
+**Aspose.Cells Nedir?**  
+Excel dosyalarını yönetmek için güçlü bir Java kütüphanesi; elektronik tabloları okuma, yazma ve değiştirme gibi özellikler sunuyor.
+
+**Aspose.Cells'i XLSB dışındaki diğer dosya formatlarıyla kullanabilir miyim?**  
+Evet, XLSX, CSV vb. dahil olmak üzere birden fazla Excel formatını destekler.
+
+**SaveFormat.AUTO ile diğer kayıt biçimleri arasındaki fark nedir?**  
+SaveFormat.AUTO, bir çalışma kitabını kaydederken orijinal dosya türüne göre kullanılacak en iyi biçimi otomatik olarak belirler.
+
+**Aspose.Cells'te büyük veri kümelerini nasıl işlerim?**  
+Veri setini daha küçük parçalara bölün veya daha iyi performans için Java bellek ayarlarınızı optimize edin.
+
+**Aspose.Cells'i kullanmanın herhangi bir maliyeti var mı?**  
+Ücretsiz deneme sürümü mevcut olmakla birlikte, sürekli kullanım için değerlendirme amaçlı lisans satın alınması veya geçici lisans edinilmesi gerekmektedir.
 
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/java/)

@@ -185,14 +185,6 @@ Aspose.Cells 可應用於多種真實情境：
 
 **Next Steps:** 建立一個小型專案，將 **retrieve excel data java** 與資料庫持久化結合，或嘗試將公式寫回活頁簿。
 
-## FAQ Section
-
-1. **如何處理大型 Excel 檔案？** 使用 Aspose.Cells 提供的串流 API 以記憶體效能為優先。  
-2. **我可以同時取得公式與值嗎？** 可以，使用儲存格的 `getFormula()` 方法取得公式。  
-3. **如果資料以字串形式呈現卻代表日期，該怎麼辦？** 使用適當的解析技巧或 Aspose.Cells 工具將其正確轉換。  
-4. **可以將此解決方案與資料庫整合嗎？** 可以，擷取 Excel 資料後使用 Java Database Connectivity (JDBC) 進行存取或操作。  
-5. **支援多執行緒操作嗎？** 雖然 Aspose.Cells 為執行緒安全，但請確保您的實作正確管理同時存取。  
-
 ## Frequently Asked Questions
 
 **Q: 讀取 **read date excel** 儲存格時，如何避免遺失時區資訊？**  
@@ -209,6 +201,21 @@ A: 函式庫本身能處理大型檔案，但建議使用串流 API，避免一�
 
 **Q: 只需從巨量工作表中讀取少數欄位時，如何提升 **aspose cells performance**？**  
 A: 使用 `LoadOptions.setLoadFilter(new LoadFilter())` 指定所需的列與欄，減少 I/O 與記憶體開銷。
+
+**Q: 如何處理大型 Excel 檔案？**  
+使用 Aspose.Cells 提供的串流 API 以記憶體效能為優先。
+
+**Q: 我可以同時取得公式與值嗎？**  
+可以，使用儲存格的 `getFormula()` 方法取得公式。
+
+**Q: 如果資料以字串形式呈現卻代表日期，該怎麼辦？**  
+使用適當的解析技巧或 Aspose.Cells 工具將其正確轉換。
+
+**Q: 可以將此解決方案與資料庫整合嗎？**  
+可以，擷取 Excel 資料後使用 Java Database Connectivity (JDBC) 進行存取或操作。
+
+**Q: 支援多執行緒操作嗎？**  
+雖然 Aspose.Cells 為執行緒安全，但請確保您的實作正確管理同時存取。
 
 ## Resources
 

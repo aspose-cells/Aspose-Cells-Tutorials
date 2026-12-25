@@ -171,16 +171,21 @@ I den här handledningen har du lärt dig hur du skapar och konfigurerar en arbe
 Utforska ytterligare funktioner som Aspose.Cells erbjuder, såsom avancerad dataanalys eller diagramfunktioner, för att förbättra dina applikationer.
 
 ## FAQ-sektion
-1. **Vad är Aspose.Cells för Java?**
-   Aspose.Cells för Java är ett kraftfullt bibliotek utformat för att hantera Excel-filer programmatiskt i Java-applikationer.
-2. **Kan jag använda Aspose.Cells utan licens?**
-   Ja, du kan använda det med begränsningar genom att skaffa en gratis provlicens från [Aspose webbplats](https://releases.aspose.com/cells/java/).
-3. **Hur hanterar jag ogiltiga anpassade nummerformat?**
-   Implementera undantagshantering runt din `setCustom` metodanrop för att hantera fel på ett smidigt sätt.
-4. **Vilka är några vanliga problem när man använder Aspose.Cells?**
-   Vanliga utmaningar inkluderar hantering av stora datamängder och att säkerställa giltiga anpassade format; dessa kan mildras genom att följa bästa praxis för prestandaoptimering.
-5. **Är Aspose.Cells kompatibelt med alla Excel-versioner?**
-   Ja, den stöder ett brett utbud av Excel-filformat och -versioner.
+
+**Vad är Aspose.Cells för Java?**  
+Aspose.Cells för Java är ett kraftfullt bibliotek utformat för att hantera Excel-filer programmatiskt i Java-applikationer.
+
+**Kan jag använda Aspose.Cells utan licens?**  
+Ja, du kan använda det med begränsningar genom att skaffa en gratis provlicens från [Aspose webbplats](https://releases.aspose.com/cells/java/).
+
+**Hur hanterar jag ogiltiga anpassade nummerformat?**  
+Implementera undantagshantering runt din `setCustom` metodanrop för att hantera fel på ett smidigt sätt.
+
+**Vilka är några vanliga problem när man använder Aspose.Cells?**  
+Vanliga utmaningar inkluderar hantering av stora datamängder och att säkerställa giltiga anpassade format; dessa kan mildras genom att följa bästa praxis för prestandaoptimering.
+
+**Är Aspose.Cells kompatibelt med alla Excel-versioner?**  
+Ja, den stöder ett brett utbud av Excel-filformat och -versioner.
 
 ## Resurser
 - [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/java/)

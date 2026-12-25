@@ -131,13 +131,18 @@ Bu kılavuzu takip ederek, Excel çalışma kitaplarına programatik olarak resi
 - Kapsamlı belge yönetimi çözümleri için diğer Aspose kütüphanelerini keşfedin.
 
 ## SSS Bölümü
-1. **Linux ortamına Aspose.Cells'i nasıl kurarım?**
-   - Aspose.Cells paketini içerenler de dahil olmak üzere C# uygulamalarını çalıştırmak için .NET Core'u kullanabilirsiniz.
-2. **Tek bir çalışma sayfasına birden fazla resim ekleyebilir miyim?**
-   - Evet, arayabilirsiniz `worksheet.Pictures.Add` Farklı görseller ve pozisyonlar için birden fazla kez.
-3. **Aspose.Cells hangi görüntü formatlarını destekliyor?**
-   - JPEG, PNG, BMP vb. yaygın formatlar desteklenmektedir.
-4. **Çalışma kitabımın doğru şekilde kaydedildiğinden nasıl emin olabilirim?**
-   - Çıktı dizini yolunun doğru olduğunu ve yazma izinlerine sahip olduğunu doğrulayın.
-5. **Bir resmin boyutunu programlı olarak değiştirebilir miyim?**
-   - Evet, şu gibi özellikleri kullanın: `picture.WidthScale` Ve `picture.HeightScale`.
+
+**Linux ortamına Aspose.Cells'i nasıl kurarım?**  
+Aspose.Cells paketini içerenler de dahil olmak üzere C# uygulamalarını çalıştırmak için .NET Core'u kullanabilirsiniz.
+
+**Tek bir çalışma sayfasına birden fazla resim ekleyebilir miyim?**  
+Evet, arayabilirsiniz `worksheet.Pictures.Add` Farklı görseller ve pozisyonlar için birden fazla kez.
+
+**Aspose.Cells hangi görüntü formatlarını destekliyor?**  
+JPEG, PNG, BMP vb. yaygın formatlar desteklenmektedir.
+
+**Çalışma kitabımın doğru şekilde kaydedildiğinden nasıl emin olabilirim?**  
+Çıktı dizini yolunun doğru olduğunu ve yazma izinlerine sahip olduğunu doğrulayın.
+
+**Bir resmin boyutunu programlı olarak değiştirebilir miyim?**  
+Evet, şu gibi özellikleri kullanın: `picture.WidthScale` Ve `picture.HeightScale`.

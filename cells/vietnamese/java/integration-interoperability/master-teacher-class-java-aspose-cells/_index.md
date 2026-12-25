@@ -125,12 +125,14 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách triển khai 
 
 ## Phần Câu hỏi thường gặp
 
-1. **Làm thế nào để đảm bảo khả năng tương thích giữa các phiên bản JDK và Aspose.Cells?**
-   - Luôn kiểm tra tài liệu thư viện để biết phiên bản JDK tương thích.
-2. **Tôi có thể quản lý nhiều lớp học sinh (ví dụ: nhiều khối lớp khác nhau) bằng cấu trúc này không?**
-   - Vâng, bằng cách mở rộng `Teacher` lớp để bao gồm các thuộc tính hoặc phương thức bổ sung.
-3. **Một số cạm bẫy thường gặp khi tích hợp Aspose.Cells là gì?**
-   - Đảm bảo tất cả các phụ thuộc được thêm đúng cách và giấy phép được cấu hình đúng.
+**Làm thế nào để đảm bảo khả năng tương thích giữa các phiên bản JDK và Aspose.Cells?**  
+Luôn kiểm tra tài liệu thư viện để biết phiên bản JDK tương thích.
+
+**Tôi có thể quản lý nhiều lớp học sinh (ví dụ: nhiều khối lớp khác nhau) bằng cấu trúc này không?**  
+Vâng, bằng cách mở rộng `Teacher` lớp để bao gồm các thuộc tính hoặc phương thức bổ sung.
+
+**Một số cạm bẫy thường gặp khi tích hợp Aspose.Cells là gì?**  
+Đảm bảo tất cả các phụ thuộc được thêm đúng cách và giấy phép được cấu hình đúng.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Cells cho Java](https://reference.aspose.com/cells/java/)

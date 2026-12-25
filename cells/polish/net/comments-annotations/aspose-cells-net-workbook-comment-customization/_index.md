@@ -128,16 +128,21 @@ W tym samouczku dowiedziałeś się, jak wykorzystać moc Aspose.Cells dla .NET 
 Kolejne kroki obejmują dokładniejsze zapoznanie się z innymi funkcjonalnościami Aspose.Cells lub integrację tego rozwiązania z większymi projektami.
 
 ## Sekcja FAQ
-1. **Czym jest Aspose.Cells dla .NET?**
-   - Solidna biblioteka do programistycznego manipulowania plikami Excela, oferująca szeroki zakres funkcji, takich jak tworzenie skoroszytów, zarządzanie danymi i formatowanie.
-2. **Jak zainstalować Aspose.Cells w moim projekcie?**
-   - Użyj interfejsu wiersza poleceń .NET CLI lub konsoli Menedżera pakietów, jak opisano powyżej w sekcji dotyczącej konfiguracji.
-3. **Czy mogę dodawać komentarze do wielu komórek jednocześnie?**
-   - Tak, przejrzyj zakres komórek i użyj `Comments.Add` dla każdej komórki docelowej.
-4. **Jakie opcje dostosowywania są dostępne dla komentarzy?**
-   - Za pomocą rozbudowanego interfejsu API Aspose.Cells można dostosować wyrównanie tekstu, kolor czcionki, kolor tła i wiele innych ustawień.
-5. **Jak wydajnie obsługiwać duże pliki Excela?**
-   - Wykorzystaj funkcje przesyłania strumieniowego i efektywnie zarządzaj pamięcią, usuwając obiekty, gdy nie są już potrzebne.
+
+**Czym jest Aspose.Cells dla .NET?**  
+Solidna biblioteka do programistycznego manipulowania plikami Excela, oferująca szeroki zakres funkcji, takich jak tworzenie skoroszytów, zarządzanie danymi i formatowanie.
+
+**Jak zainstalować Aspose.Cells w moim projekcie?**  
+Użyj interfejsu wiersza poleceń .NET CLI lub konsoli Menedżera pakietów, jak opisano powyżej w sekcji dotyczącej konfiguracji.
+
+**Czy mogę dodawać komentarze do wielu komórek jednocześnie?**  
+Tak, przejrzyj zakres komórek i użyj `Comments.Add` dla każdej komórki docelowej.
+
+**Jakie opcje dostosowywania są dostępne dla komentarzy?**  
+Za pomocą rozbudowanego interfejsu API Aspose.Cells można dostosować wyrównanie tekstu, kolor czcionki, kolor tła i wiele innych ustawień.
+
+**Jak wydajnie obsługiwać duże pliki Excela?**  
+Wykorzystaj funkcje przesyłania strumieniowego i efektywnie zarządzaj pamięcią, usuwając obiekty, gdy nie są już potrzebne.
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/)

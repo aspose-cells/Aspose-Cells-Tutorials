@@ -182,20 +182,20 @@ Sẵn sàng để tìm hiểu sâu hơn? Hãy thử triển khai các giải ph�
 
 ## Phần Câu hỏi thường gặp
 
-1. **Aspose.Cells for Java được sử dụng để làm gì?**
-   - Đây là thư viện dùng để quản lý bảng tính Excel theo chương trình, cung cấp các chức năng như đọc, viết và chuyển đổi tệp.
+**Aspose.Cells for Java được sử dụng để làm gì?**  
+Đây là thư viện dùng để quản lý bảng tính Excel theo chương trình, cung cấp các chức năng như đọc, viết và chuyển đổi tệp.
 
-2. **Làm thế nào để đảm bảo kiểu dáng nhất quán khi xuất sang HTML?**
-   - Sử dụng `HtmlSaveOptions` lớp để cấu hình các thiết lập xuất cụ thể, chẳng hạn như kiểu đường viền tương tự.
+**Làm thế nào để đảm bảo kiểu dáng nhất quán khi xuất sang HTML?**  
+Sử dụng `HtmlSaveOptions` lớp để cấu hình các thiết lập xuất cụ thể, chẳng hạn như kiểu đường viền tương tự.
 
-3. **Aspose.Cells có thể xử lý các tệp Excel lớn một cách hiệu quả không?**
-   - Có, nó được thiết kế để tăng hiệu suất, nhưng bạn có thể cần phải điều chỉnh cài đặt bộ nhớ JVM cho các tập dữ liệu rất lớn.
+**Aspose.Cells có thể xử lý các tệp Excel lớn một cách hiệu quả không?**  
+Có, nó được thiết kế để tăng hiệu suất, nhưng bạn có thể cần phải điều chỉnh cài đặt bộ nhớ JVM cho các tập dữ liệu rất lớn.
 
-4. **Aspose.Cells cho Java có cần giấy phép không?**
-   - Có bản dùng thử miễn phí và có thể xin giấy phép tạm thời hoặc đầy đủ từ Aspose để sử dụng lâu dài.
+**Aspose.Cells cho Java có cần giấy phép không?**  
+Có bản dùng thử miễn phí và có thể xin giấy phép tạm thời hoặc đầy đủ từ Aspose để sử dụng lâu dài.
 
-5. **Tôi có thể tìm thêm thông tin về Aspose.Cells cho Java ở đâu?**
-   - Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/cells/java/) để có hướng dẫn toàn diện và tài liệu tham khảo API.
+**Tôi có thể tìm thêm thông tin về Aspose.Cells cho Java ở đâu?**  
+Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/cells/java/) để có hướng dẫn toàn diện và tài liệu tham khảo API.
 
 ## Tài nguyên
 - **Tài liệu**: Khám phá hướng dẫn chi tiết tại [Trang web tham khảo của Aspose](https://reference.aspose.com/cells/java/).

@@ -219,20 +219,20 @@ Készségeid további fejlesztéséhez fedezd fel az Aspose.Cells által kínál
 
 ## GYIK szekció (H2)
 
-1. **Hogyan telepíthetem az Aspose.Cells-t Java-hoz?**
-   - Használj Mavent vagy Gradle-t a függőség hozzáadásához, és ennek megfelelően konfiguráld a projektedet.
+**Hogyan telepíthetem az Aspose.Cells-t Java-hoz?**  
+Használj Mavent vagy Gradle-t a függőség hozzáadásához, és ennek megfelelően konfiguráld a projektedet.
 
-2. **Alkalmazhatok több érvényesítést egyetlen cellatartományra?**
-   - Igen, több érvényesítési szabályt is definiálhat ugyanazon belül `ValidationCollection`.
+**Alkalmazhatok több érvényesítést egyetlen cellatartományra?**  
+Igen, több érvényesítési szabályt is definiálhat ugyanazon belül `ValidationCollection`.
 
-3. **Milyen típusú adatokat lehet validálni az Aspose.Cells segítségével?**
-   - Dátumok, időpontok, számok, listák és egyebek ellenőrzése a különféle ellenőrzési típusok beépített támogatásával.
+**Milyen típusú adatokat lehet validálni az Aspose.Cells segítségével?**  
+Dátumok, időpontok, számok, listák és egyebek ellenőrzése a különféle ellenőrzési típusok beépített támogatásával.
 
-4. **Hogyan kezelhetek hatékonyan nagy Excel fájlokat Java-ban?**
-   - Optimalizáld a kódodat a cellák kötegelt feldolgozásával és a memóriahasználat gondos kezelésével.
+**Hogyan kezelhetek hatékonyan nagy Excel fájlokat Java-ban?**  
+Optimalizáld a kódodat a cellák kötegelt feldolgozásával és a memóriahasználat gondos kezelésével.
 
-5. **Vannak-e korlátozások az Aspose.Cells Java-ban való használatának?**
-   - Bár hatékony, ügyeljen a kereskedelmi felhasználás licencelési követelményeire, és ellenőrizze a könyvtár dokumentációját a konkrét funkciótámogatással kapcsolatban.
+**Vannak-e korlátozások az Aspose.Cells Java-ban való használatának?**  
+Bár hatékony, ügyeljen a kereskedelmi felhasználás licencelési követelményeire, és ellenőrizze a könyvtár dokumentációját a konkrét funkciótámogatással kapcsolatban.
 
 ## Erőforrás
 

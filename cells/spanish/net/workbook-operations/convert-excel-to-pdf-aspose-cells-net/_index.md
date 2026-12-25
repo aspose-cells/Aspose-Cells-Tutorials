@@ -156,20 +156,21 @@ Este tutorial le guiará en la creación y el diseño de libros de Excel con Asp
 **Llamada a la acción**¡Implementa estas técnicas en tu próximo proyecto y verás la diferencia que hacen!
 
 ## Sección de preguntas frecuentes
-1. **¿Cómo puedo manejar las fuentes faltantes al convertir a PDF?**
-   - Asegúrese de que las fuentes necesarias estén instaladas en su sistema y utilice la configuración de sustitución de fuentes si es necesario.
-  
-2. **¿Puedo convertir varios libros de trabajo a la vez?**
-   - Sí, itere a través de una colección de rutas de libros de trabajo y aplique la misma lógica de conversión para el procesamiento por lotes.
 
-3. **¿Qué es el uso del guión no divisible en las celdas de Excel?**
-   - Un guión indivisible evita saltos de línea en ese punto del texto, lo que resulta útil para mantener la integridad de los datos durante las conversiones.
+**¿Cómo puedo manejar las fuentes faltantes al convertir a PDF?**  
+Asegúrese de que las fuentes necesarias estén instaladas en su sistema y utilice la configuración de sustitución de fuentes si es necesario.
 
-4. **¿Cómo adquiero una licencia temporal de Aspose.Cells?**
-   - Solicite una licencia temporal a través de su [portal de compras](https://purchase.aspose.com/temporary-license/).
+**¿Puedo convertir varios libros de trabajo a la vez?**  
+Sí, itere a través de una colección de rutas de libros de trabajo y aplique la misma lógica de conversión para el procesamiento por lotes.
 
-5. **¿Cuáles son los beneficios de utilizar PdfSaveOptions con Aspose.Cells?**
-   - Permite personalizar el guardado de documentos, incluidas las opciones de sustitución de fuentes y renderizado.
+**¿Qué es el uso del guión no divisible en las celdas de Excel?**  
+Un guión indivisible evita saltos de línea en ese punto del texto, lo que resulta útil para mantener la integridad de los datos durante las conversiones.
+
+**¿Cómo adquiero una licencia temporal de Aspose.Cells?**  
+Solicite una licencia temporal a través de su [portal de compras](https://purchase.aspose.com/temporary-license/).
+
+**¿Cuáles son los beneficios de utilizar PdfSaveOptions con Aspose.Cells?**  
+Permite personalizar el guardado de documentos, incluidas las opciones de sustitución de fuentes y renderizado.
 
 ## Recursos
 - **Documentación**:Explora guías de uso detalladas en [Documentación de Aspose](https://docs.aspose.com/cells/net/)

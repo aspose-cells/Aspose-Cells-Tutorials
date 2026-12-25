@@ -116,16 +116,21 @@ Teraz wiesz, jak wyłączyć zawijanie tekstu dla etykiet danych na wykresach Ex
 Odkryj więcej dzięki [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/) i eksperymentuj z innymi funkcjami. Spróbuj wdrożyć to rozwiązanie w swoich projektach już dziś!
 
 ## Sekcja FAQ
-1. **Jakie są korzyści ze stosowania Aspose.Cells dla .NET?**
-   - Umożliwia bezproblemową pracę z plikami Excela bez konieczności instalowania pakietu Microsoft Office.
-2. **Jak dokonać aktualizacji do nowszej wersji Aspose.Cells?**
-   - Użyj NuGet lub pobierz z oficjalnej strony.
-3. **Czy mogę używać Aspose.Cells w moich projektach komercyjnych?**
-   - Tak, z odpowiednią licencją; zobacz [Zakup Aspose](https://purchase.aspose.com/buy) Więcej szczegółów.
-4. **Co zrobić, jeśli zawijanie tekstu jest nadal widoczne po ustawieniu `IsTextWrapped` za fałszywe?**
-   - Upewnij się, że serie wykresów są aktualizowane i poprawnie zapisywane. Sprawdź również logikę swojego kodu.
-5. **Gdzie mogę znaleźć więcej przykładów funkcjonalności Aspose.Cells?**
-   - Badać [Oficjalna dokumentacja Aspose](https://reference.aspose.com/cells/net/) dla różnych przypadków użycia i przykładów kodu.
+
+**Jakie są korzyści ze stosowania Aspose.Cells dla .NET?**  
+Umożliwia bezproblemową pracę z plikami Excela bez konieczności instalowania pakietu Microsoft Office.
+
+**Jak dokonać aktualizacji do nowszej wersji Aspose.Cells?**  
+Użyj NuGet lub pobierz z oficjalnej strony.
+
+**Czy mogę używać Aspose.Cells w moich projektach komercyjnych?**  
+Tak, z odpowiednią licencją; zobacz [Zakup Aspose](https://purchase.aspose.com/buy) Więcej szczegółów.
+
+**Co zrobić, jeśli zawijanie tekstu jest nadal widoczne po ustawieniu `IsTextWrapped` za fałszywe?**  
+Upewnij się, że serie wykresów są aktualizowane i poprawnie zapisywane. Sprawdź również logikę swojego kodu.
+
+**Gdzie mogę znaleźć więcej przykładów funkcjonalności Aspose.Cells?**  
+Badać [Oficjalna dokumentacja Aspose](https://reference.aspose.com/cells/net/) dla różnych przypadków użycia i przykładów kodu.
 
 ## Zasoby
 - **Dokumentacja:** [Dokumentacja Aspose.Cells .NET](https://reference.aspose.com/cells/net/)

@@ -152,16 +152,21 @@ Door deze handleiding te volgen, beheerst u het converteren van CSV naar JSON me
 Experimenteer gerust en breid deze basis uit om aan uw specifieke behoeften te voldoen!
 
 ## FAQ-sectie
-1. **Wat is het belangrijkste voordeel van het gebruik van Aspose.Cells voor CSV naar JSON-conversie?**
-   - Het vereenvoudigt gegevenstransformatie met robuuste ondersteuning voor verschillende Excel-gerelateerde taken, waardoor de productiviteit en compatibiliteit worden verbeterd.
-2. **Kan ik grote CSV-bestanden converteren zonder dat er geheugenproblemen optreden?**
-   - Ja, door het geheugengebruik te optimaliseren via batchverwerking en efficiënte technieken voor resourcebeheer.
-3. **Is het mogelijk om het JSON-uitvoerformaat aan te passen?**
-   - Absoluut, gebruik `ExportRangeToJsonOptions` maakt aangepaste configuraties van de JSON-structuur mogelijk.
-4. **Hoe ga ik om met CSV-bestanden met verschillende scheidingstekens?**
-   - Pas de `LoadOptions` om aangepaste scheidingstekens op te geven indien nodig tijdens het laden van het bestand.
-5. **Wat als mijn Java-omgeving bepaalde bibliotheekversies niet ondersteunt?**
-   - Zorg voor compatibiliteit door de documentatie van Aspose te raadplegen en overweeg om uw JDK bij te werken of compatibele bibliotheekversies te gebruiken.
+
+**Wat is het belangrijkste voordeel van het gebruik van Aspose.Cells voor CSV naar JSON-conversie?**  
+Het vereenvoudigt gegevenstransformatie met robuuste ondersteuning voor verschillende Excel-gerelateerde taken, waardoor de productiviteit en compatibiliteit worden verbeterd.
+
+**Kan ik grote CSV-bestanden converteren zonder dat er geheugenproblemen optreden?**  
+Ja, door het geheugengebruik te optimaliseren via batchverwerking en efficiënte technieken voor resourcebeheer.
+
+**Is het mogelijk om het JSON-uitvoerformaat aan te passen?**  
+Absoluut, gebruik `ExportRangeToJsonOptions` maakt aangepaste configuraties van de JSON-structuur mogelijk.
+
+**Hoe ga ik om met CSV-bestanden met verschillende scheidingstekens?**  
+Pas de `LoadOptions` om aangepaste scheidingstekens op te geven indien nodig tijdens het laden van het bestand.
+
+**Wat als mijn Java-omgeving bepaalde bibliotheekversies niet ondersteunt?**  
+Zorg voor compatibiliteit door de documentatie van Aspose te raadplegen en overweeg om uw JDK bij te werken of compatibele bibliotheekversies te gebruiken.
 
 ## Bronnen
 - [Aspose.Cells-documentatie](https://reference.aspose.com/cells/java/)

@@ -134,20 +134,20 @@ Prêt à améliorer vos capacités de traitement Excel ? Essayez ces solutions 
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Cells pour .NET ?**
-   - Une bibliothèque puissante pour gérer et manipuler des fichiers Excel dans des applications .NET.
+**Qu'est-ce qu'Aspose.Cells pour .NET ?**  
+Une bibliothèque puissante pour gérer et manipuler des fichiers Excel dans des applications .NET.
 
-2. **Comment démarrer avec Aspose.Cells ?**
-   - Installez via NuGet Package Manager ou .NET CLI, comme indiqué ci-dessus.
+**Comment démarrer avec Aspose.Cells ?**  
+Installez via NuGet Package Manager ou .NET CLI, comme indiqué ci-dessus.
 
-3. **Puis-je calculer des formules sans activer la chaîne de calcul ?**
-   - Oui, le désactiver peut optimiser les performances pour des cas d’utilisation spécifiques.
+**Puis-je calculer des formules sans activer la chaîne de calcul ?**  
+Oui, le désactiver peut optimiser les performances pour des cas d’utilisation spécifiques.
 
-4. **Quelles sont les meilleures pratiques pour utiliser Aspose.Cells ?**
-   - Optimisez les calculs de formules et gérez efficacement l'utilisation de la mémoire.
+**Quelles sont les meilleures pratiques pour utiliser Aspose.Cells ?**  
+Optimisez les calculs de formules et gérez efficacement l'utilisation de la mémoire.
 
-5. **Où puis-je trouver plus de ressources sur Aspose.Cells ?**
-   - Visite [Documentation Aspose](https://reference.aspose.com/cells/net/) pour des guides et des exemples complets.
+**Où puis-je trouver plus de ressources sur Aspose.Cells ?**  
+Visite [Documentation Aspose](https://reference.aspose.com/cells/net/) pour des guides et des exemples complets.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/cells/net/)

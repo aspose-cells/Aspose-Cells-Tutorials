@@ -192,20 +192,20 @@ In this tutorial, we covered how to load an Excel workbook, access and protect i
 
 ## FAQ Section
 
-1. **What is a VBA project?**
-   - A VBA project is a collection of macros, modules, and procedures used to automate tasks in Excel files.
+**What is a VBA project?**  
+A VBA project is a collection of macros, modules, and procedures used to automate tasks in Excel files.
 
-2. **How can I protect my workbook without Aspose.Cells?**
-   - While native protection features exist, Aspose.Cells offers advanced control over security settings.
+**How can I protect my workbook without Aspose.Cells?**  
+While native protection features exist, Aspose.Cells offers advanced control over security settings.
 
-3. **Can I use Aspose.Cells for Java with other spreadsheet formats?**
-   - Yes, Aspose.Cells supports multiple formats including XLS, XLSX, and more.
+**Can I use Aspose.Cells for Java with other spreadsheet formats?**  
+Yes, Aspose.Cells supports multiple formats including XLS, XLSX, and more.
 
-4. **What are the benefits of using a temporary license for Aspose.Cells?**
-   - A temporary license allows you to explore full features without limitations during evaluation.
+**What are the benefits of using a temporary license for Aspose.Cells?**  
+A temporary license allows you to explore full features without limitations during evaluation.
 
-5. **Where can I find additional support if needed?**
-   - Visit the [Aspose.Cells Forum](https://forum.aspose.com/c/cells/9) for community and official support.
+**Where can I find additional support if needed?**  
+Visit the [Aspose.Cells Forum](https://forum.aspose.com/c/cells/9) for community and official support.
 
 ## Resources
 - **Documentation**: [Aspose.Cells Java Documentation](https://docs.aspose.com/cells/java/)

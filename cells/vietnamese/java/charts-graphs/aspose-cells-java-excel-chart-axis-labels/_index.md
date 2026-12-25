@@ -131,18 +131,6 @@ ArrayList<String> lstLabels = ch.getCategoryAxis().getAxisLabels();
 ## Kết luận
 Bây giờ bạn đã có một phương pháp hoàn chỉnh, sẵn sàng cho sản xuất để **xử lý các tệp Excel lớn** và trích xuất nhãn trục biểu đồ của chúng bằng Aspose.Cells cho Java. Từ việc tải workbook đến đọc các nhãn sau khi tính toán biểu đồ, mọi bước đều được bao phủ. Hãy tự do thử nghiệm với các loại biểu đồ bổ sung, trục phụ hoặc định dạng tùy chỉnh khi bạn tích hợp chúng vào ứng dụng của mình.
 
-## Phần Câu hỏi thường gặp
-1. **Làm thế nào để tôi xử lý các tệp Excel lớn một cách hiệu quả?**  
-   - Xem xét chia quá trình xử lý thành các nhiệm vụ nhỏ hơn, sử dụng API streaming và giải phóng các đối tượng một cách rõ ràng.  
-2. **Tôi có thể sử dụng Aspose.Cells với các ngôn ngữ lập trình khác không?**  
-   - Có, Aspose cung cấp các thư viện cho .NET, C++, Python và nhiều ngôn ngữ khác.  
-3. **Nếu biểu đồ của tôi có nhiều trục thì sao?**  
-   - Truy cập mỗi trục qua các phương thức như `getSecondaryCategoryAxis()`.  
-4. **Làm sao tôi có thể định dạng các nhãn đã lấy?**  
-   - Sử dụng API định dạng của Aspose.Cells sau khi bạn có các chuỗi nhãn.  
-5. **Có hỗ trợ biểu đồ 3D không?**  
-   - Có, Aspose.Cells hỗ trợ các loại biểu đồ 3D; việc trích xuất trục hoạt động tương tự.
-
 ## Câu hỏi thường gặp
 **Q: Phương pháp này có hoạt động với sổ làm việc được bảo mật bằng mật khẩu không?**  
 A: Có. Mở workbook bằng đối tượng `LoadOptions` bao gồm mật khẩu.
@@ -158,6 +146,21 @@ A: Có, giấy phép vĩnh viễn loại bỏ giới hạn đánh giá và cung 
 
 **Q: Tôi có thể tìm thêm ví dụ về thao tác biểu đồ ở đâu?**  
 A: Tài liệu chính thức và các dự án mẫu chứa nhiều kịch bản bổ sung.
+
+**Q: Làm thế nào để tôi xử lý các tệp Excel lớn một cách hiệu quả?**  
+A: Xem xét chia quá trình xử lý thành các nhiệm vụ nhỏ hơn, sử dụng API streaming và giải phóng các đối tượng một cách rõ ràng.  
+
+**Q: Tôi có thể sử dụng Aspose.Cells với các ngôn ngữ lập trình khác không?**  
+A: Có, Aspose cung cấp các thư viện cho .NET, C++, Python và nhiều ngôn ngữ khác.  
+
+**Q: Nếu biểu đồ của tôi có nhiều trục thì sao?**  
+A: Truy cập mỗi trục qua các phương thức như `getSecondaryCategoryAxis()`.  
+
+**Q: Làm sao tôi có thể định dạng các nhãn đã lấy?**  
+A: Sử dụng API định dạng của Aspose.Cells sau khi bạn có các chuỗi nhãn.  
+
+**Q: Có hỗ trợ biểu đồ 3D không?**  
+A: Có, Aspose.Cells hỗ trợ các loại biểu đồ 3D; việc trích xuất trục hoạt động tương tự.
 
 ## Tài nguyên
 - **Tài liệu:** [Aspose.Cells Java Reference](https://reference.aspose.com/cells/java/)  

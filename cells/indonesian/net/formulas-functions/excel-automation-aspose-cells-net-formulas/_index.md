@@ -171,20 +171,20 @@ Siap untuk menerapkan pengetahuan baru Anda? Cobalah menerapkan solusi hari ini 
 
 ## GYIK szekció
 
-1. **Mi az Aspose.Cells .NET-hez?**
-   - Pustaka yang memungkinkan pengembang untuk membuat, memanipulasi, dan mengonversi file Excel dalam C# tanpa perlu menginstal Microsoft Office.
+**Mi az Aspose.Cells .NET-hez?**  
+Pustaka yang memungkinkan pengembang untuk membuat, memanipulasi, dan mengonversi file Excel dalam C# tanpa perlu menginstal Microsoft Office.
 
-2. **Hogyan kezdhetem el az Aspose.Cells használatát?**
-   - Instal melalui pengelola paket NuGet atau .NET CLI seperti yang dijelaskan sebelumnya. Mulailah dengan membuat buku kerja sederhana untuk membiasakan diri dengan fitur-fiturnya.
+**Hogyan kezdhetem el az Aspose.Cells használatát?**  
+Instal melalui pengelola paket NuGet atau .NET CLI seperti yang dijelaskan sebelumnya. Mulailah dengan membuat buku kerja sederhana untuk membiasakan diri dengan fitur-fiturnya.
 
-3. **Használhatom az Aspose.Cells-t nagy adathalmazokhoz?**
-   - Ya, ini dioptimalkan untuk kinerja dan dapat menangani kumpulan data besar secara efisien jika digunakan dengan benar.
+**Használhatom az Aspose.Cells-t nagy adathalmazokhoz?**  
+Ya, ini dioptimalkan untuk kinerja dan dapat menangani kumpulan data besar secara efisien jika digunakan dengan benar.
 
-4. **Van elérhető támogatás, ha problémákba ütközöm?**
-   - Tentu saja! Kunjungi [Aspose fórum](https://forum.aspose.com/c/cells/9) a közösségi és hivatalos támogatásért.
+**Van elérhető támogatás, ha problémákba ütközöm?**  
+Tentu saja! Kunjungi [Aspose fórum](https://forum.aspose.com/c/cells/9) a közösségi és hivatalos támogatásért.
 
-5. **Bagaimana rumus bekerja di Aspose.Cells?**
-   - Rumus dapat ditetapkan ke sel secara terprogram, yang memungkinkan perhitungan dinamis dalam berkas Excel Anda.
+**Bagaimana rumus bekerja di Aspose.Cells?**  
+Rumus dapat ditetapkan ke sel secara terprogram, yang memungkinkan perhitungan dinamis dalam berkas Excel Anda.
 
 ## Erőforrás
 

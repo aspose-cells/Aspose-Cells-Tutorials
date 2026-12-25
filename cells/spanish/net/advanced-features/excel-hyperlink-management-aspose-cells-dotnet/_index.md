@@ -131,20 +131,20 @@ Al dominar el uso de Aspose.Cells para .NET, podrá mejorar significativamente s
 
 ## Sección de preguntas frecuentes
 
-1. **¿Cómo puedo manejar archivos grandes de Excel con hipervínculos de manera eficiente?**
-   - Utilice los métodos de uso eficiente de la memoria de Aspose y procese los datos en lotes más pequeños.
+**¿Cómo puedo manejar archivos grandes de Excel con hipervínculos de manera eficiente?**  
+Utilice los métodos de uso eficiente de la memoria de Aspose y procese los datos en lotes más pequeños.
 
-2. **¿Puedo modificar varios hipervínculos a la vez?**
-   - Sí, iterar a través de la `Hyperlink[]` matriz para aplicar cambios en un rango.
+**¿Puedo modificar varios hipervínculos a la vez?**  
+Sí, iterar a través de la `Hyperlink[]` matriz para aplicar cambios en un rango.
 
-3. **¿Qué pasa si mi rango de hipervínculos es dinámico?**
-   - Utilice métodos de hoja de cálculo para determinar rangos de forma dinámica según sus criterios.
+**¿Qué pasa si mi rango de hipervínculos es dinámico?**  
+Utilice métodos de hoja de cálculo para determinar rangos de forma dinámica según sus criterios.
 
-4. **¿Hay soporte para otros formatos de hojas de cálculo?**
-   - Aspose.Cells admite varios formatos, incluidos CSV, PDF y más.
+**¿Hay soporte para otros formatos de hojas de cálculo?**  
+Aspose.Cells admite varios formatos, incluidos CSV, PDF y más.
 
-5. **¿Cómo puedo solucionar problemas comunes con hipervínculos en Aspose.Cells?**
-   - Consulte la documentación oficial y los foros para obtener orientación sobre mensajes de error o comportamiento inesperado.
+**¿Cómo puedo solucionar problemas comunes con hipervínculos en Aspose.Cells?**  
+Consulte la documentación oficial y los foros para obtener orientación sobre mensajes de error o comportamiento inesperado.
 
 ## Recursos
 

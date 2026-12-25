@@ -137,16 +137,20 @@ Pour une exploration plus approfondie, envisagez de vous plonger dans des foncti
 
 ## Section FAQ
 
-1. **Qu'est-ce qu'Aspose.Cells pour .NET ?**
-   - Une bibliothèque conçue pour manipuler des fichiers Excel par programmation dans des applications .NET.
-2. **Comment gérer des fichiers Excel volumineux avec Aspose.Cells ?**
-   - Traitez les données par blocs et assurez-vous que des pratiques efficaces de gestion de la mémoire sont suivies.
-3. **Puis-je utiliser Aspose.Cells sans licence pour la production ?**
-   - Une licence temporaire ou achetée est requise pour une utilisation commerciale au-delà de la période d'essai.
-4. **Que faire si mon index de carte n'existe pas ?**
-   - Assurez-vous que votre code vérifie si le graphique existe avant d'y accéder pour éviter les erreurs d'exécution.
-5. **Comment puis-je personnaliser davantage les étiquettes des axes ?**
-   - Explorez la documentation Aspose.Cells pour les méthodes qui permettent une personnalisation détaillée des éléments du graphique.
+**Qu'est-ce qu'Aspose.Cells pour .NET ?**  
+Une bibliothèque conçue pour manipuler des fichiers Excel par programmation dans des applications .NET.
+
+**Comment gérer des fichiers Excel volumineux avec Aspose.Cells ?**  
+Traitez les données par blocs et assurez-vous que des pratiques efficaces de gestion de la mémoire sont suivies.
+
+**Puis-je utiliser Aspose.Cells sans licence pour la production ?**  
+Une licence temporaire ou achetée est requise pour une utilisation commerciale au-delà de la période d'essai.
+
+**Que faire si mon index de carte n'existe pas ?**  
+Assurez-vous que votre code vérifie si le graphique existe avant d'y accéder pour éviter les erreurs d'exécution.
+
+**Comment puis-je personnaliser davantage les étiquettes des axes ?**  
+Explorez la documentation Aspose.Cells pour les méthodes qui permettent une personnalisation détaillée des éléments du graphique.
 
 ## Ressources
 - [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/)

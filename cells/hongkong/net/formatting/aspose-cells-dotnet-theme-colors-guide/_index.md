@@ -127,20 +127,21 @@ workbook.Save(dataDir + "output.out.xlsx");
 深入研究 Aspose.Cells 的廣泛文件並嘗試更複雜的樣式選項，探索其更多功能。
 
 ## 常見問題部分（H2）
-1. **什麼是主題顏色？**
-   - 主題顏色是預先定義的調色板，可確保不同版本的 Excel 文件之間的視覺一致性。
 
-2. **如何將多種樣式套用至儲存格？**
-   - 在套用樣式屬性之前，先將它們連結在一起，使用 `SetStyle()`。
+**什麼是主題顏色？**  
+主題顏色是預先定義的調色板，可確保不同版本的 Excel 文件之間的視覺一致性。
 
-3. **我可以將 Aspose.Cells 與 .NET Core 一起使用嗎？**
-   - 是的，Aspose.Cells 與 .NET Framework 和 .NET Core 應用程式相容。
+**如何將多種樣式套用至儲存格？**  
+在套用樣式屬性之前，先將它們連結在一起，使用 `SetStyle()`。
 
-4. **如果我的文件無法正確保存怎麼辦？**
-   - 確保您具有將檔案寫入磁碟的正確權限，且程式碼中沒有語法錯誤。
+**我可以將 Aspose.Cells 與 .NET Core 一起使用嗎？**  
+是的，Aspose.Cells 與 .NET Framework 和 .NET Core 應用程式相容。
 
-5. **是否可以使用 Aspose.Cells 自動產生 Excel 報表？**
-   - 絕對地！ Aspose.Cells 提供了一個強大的框架，用於自動執行 Excel 中的各種任務，包括報告產生。
+**如果我的文件無法正確保存怎麼辦？**  
+確保您具有將檔案寫入磁碟的正確權限，且程式碼中沒有語法錯誤。
+
+**是否可以使用 Aspose.Cells 自動產生 Excel 報表？**  
+絕對地！ Aspose.Cells 提供了一個強大的框架，用於自動執行 Excel 中的各種任務，包括報告產生。
 
 ## 資源
 - [文件](https://reference.aspose.com/cells/net/)

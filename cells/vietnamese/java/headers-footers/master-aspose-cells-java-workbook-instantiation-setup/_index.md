@@ -180,16 +180,21 @@ Trong hướng dẫn này, bạn đã học cách tạo một bảng tính Excel
 Để nâng cao hơn nữa kỹ năng của bạn, hãy cân nhắc khám phá các tính năng bổ sung của thư viện Aspose.Cells, chẳng hạn như tính toán công thức hoặc tạo biểu đồ.
 
 ## Phần Câu hỏi thường gặp
-1. **Aspose.Cells là gì?**
-   - Một thư viện Java mạnh mẽ để xử lý bảng tính nâng cao, được thiết kế để làm việc với các tệp Excel theo chương trình.
-2. **Làm thế nào để xử lý các tập dữ liệu lớn trong Aspose.Cells?**
-   - Sử dụng kỹ thuật lưu trữ đệm bảng tính và tối ưu hóa bộ nhớ do thư viện cung cấp để có hiệu suất tối ưu.
-3. **Tôi có thể sửa đổi các tệp Excel hiện có bằng Aspose.Cells cho Java không?**
-   - Có, mở và chỉnh sửa các bảng tính hiện có, giúp linh hoạt cho các tác vụ tạo và sửa đổi.
-4. **Tôi phải làm sao nếu gặp phải giới hạn đánh giá trong Aspose.Cells?**
-   - Xin giấy phép tạm thời để khám phá đầy đủ tính năng mà không bị hạn chế trong giai đoạn thử nghiệm.
-5. **Tôi có thể tìm thêm tài liệu về Aspose.Cells cho Java ở đâu?**
-   - Thăm nom [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/java/) để có hướng dẫn và ví dụ toàn diện.
+
+**Aspose.Cells là gì?**  
+Một thư viện Java mạnh mẽ để xử lý bảng tính nâng cao, được thiết kế để làm việc với các tệp Excel theo chương trình.
+
+**Làm thế nào để xử lý các tập dữ liệu lớn trong Aspose.Cells?**  
+Sử dụng kỹ thuật lưu trữ đệm bảng tính và tối ưu hóa bộ nhớ do thư viện cung cấp để có hiệu suất tối ưu.
+
+**Tôi có thể sửa đổi các tệp Excel hiện có bằng Aspose.Cells cho Java không?**  
+Có, mở và chỉnh sửa các bảng tính hiện có, giúp linh hoạt cho các tác vụ tạo và sửa đổi.
+
+**Tôi phải làm sao nếu gặp phải giới hạn đánh giá trong Aspose.Cells?**  
+Xin giấy phép tạm thời để khám phá đầy đủ tính năng mà không bị hạn chế trong giai đoạn thử nghiệm.
+
+**Tôi có thể tìm thêm tài liệu về Aspose.Cells cho Java ở đâu?**  
+Thăm nom [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/java/) để có hướng dẫn và ví dụ toàn diện.
 
 ## Tài nguyên
 - **Tài liệu:** Khám phá hướng dẫn chi tiết tại [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/java/).

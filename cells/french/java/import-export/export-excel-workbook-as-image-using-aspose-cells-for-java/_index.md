@@ -110,16 +110,20 @@ Prêt à l'essayer ? Visitez le [Documentation Aspose](https://reference.aspose.
 
 ## Section FAQ
 
-1. **Comment convertir uniquement des feuilles spécifiques en image ?**
-   - Utiliser `WorkbookRender` avec des feuilles de calcul sélectionnées en les indexant avant le rendu.
-2. **Aspose.Cells peut-il gérer efficacement les fichiers Excel volumineux ?**
-   - Oui, mais assurez-vous d'une gestion optimale de la mémoire et ajustez éventuellement les paramètres JVM pour de meilleures performances.
-3. **Vers quels autres formats de fichiers puis-je exporter en plus du TIFF ?**
-   - Aspose.Cells prend en charge plusieurs types d'images, notamment PNG, JPEG et BMP.
-4. **Comment résoudre les problèmes de rendu avec Aspose.Cells ?**
-   - Vérifiez votre `ImageOrPrintOptions` configuration et assurez-vous que le classeur est correctement chargé avant le rendu.
-5. **Est-il possible d'automatiser ce processus pour les besoins de reporting réguliers ?**
-   - Absolument ! Planifiez des scripts avec Aspose.Cells pour exporter des rapports à intervalles réguliers.
+**Comment convertir uniquement des feuilles spécifiques en image ?**  
+Utiliser `WorkbookRender` avec des feuilles de calcul sélectionnées en les indexant avant le rendu.
+
+**Aspose.Cells peut-il gérer efficacement les fichiers Excel volumineux ?**  
+Oui, mais assurez-vous d'une gestion optimale de la mémoire et ajustez éventuellement les paramètres JVM pour de meilleures performances.
+
+**Vers quels autres formats de fichiers puis-je exporter en plus du TIFF ?**  
+Aspose.Cells prend en charge plusieurs types d'images, notamment PNG, JPEG et BMP.
+
+**Comment résoudre les problèmes de rendu avec Aspose.Cells ?**  
+Vérifiez votre `ImageOrPrintOptions` configuration et assurez-vous que le classeur est correctement chargé avant le rendu.
+
+**Est-il possible d'automatiser ce processus pour les besoins de reporting réguliers ?**  
+Absolument ! Planifiez des scripts avec Aspose.Cells pour exporter des rapports à intervalles réguliers.
 
 ## Ressources
 - [Documentation Aspose](https://reference.aspose.com/cells/java/)
